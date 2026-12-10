@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineListResponse : AbstractModel
+    public class DescribeBaselineListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总量</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>基线标准列表</p>
         /// </summary>
-        [JsonProperty("BaselineList")]
+        [Newtonsoft.Json.JsonProperty("BaselineList")]
         public Baseline[] BaselineList{ get; set; }
 
         /// <summary>
         /// <p>供应商列表</p>
         /// </summary>
-        [JsonProperty("SupplierList")]
+        [Newtonsoft.Json.JsonProperty("SupplierList")]
         public string[] SupplierList{ get; set; }
 
         /// <summary>
         /// <p>模型名称列表</p>
         /// </summary>
-        [JsonProperty("ModelNameList")]
+        [Newtonsoft.Json.JsonProperty("ModelNameList")]
         public string[] ModelNameList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

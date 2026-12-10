@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceDataDiskMountSetting : AbstractModel
+    public class InstanceDataDiskMountSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CVM实例类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 数据盘挂载信息
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DataDisk[] DataDisks{ get; set; }
 
         /// <summary>
         /// CVM实例所属可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

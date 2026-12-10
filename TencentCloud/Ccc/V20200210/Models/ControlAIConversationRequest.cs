@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlAIConversationRequest : AbstractModel
+    public class ControlAIConversationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话 ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
@@ -42,19 +40,19 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// - ServerPushText，服务端发送文本给AI机器人，AI机器人会播报该文本
         /// - InvokeLLM，服务端发送文本给大模型，触发对话
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 服务端发送播报文本命令，当Command为ServerPushText时必填
         /// </summary>
-        [JsonProperty("ServerPushText")]
+        [Newtonsoft.Json.JsonProperty("ServerPushText")]
         public ServerPushText ServerPushText{ get; set; }
 
         /// <summary>
         /// 服务端发送命令主动请求大模型,当Command为InvokeLLM时会把content请求到大模型,头部增加X-Invoke-LLM="1"
         /// </summary>
-        [JsonProperty("InvokeLLM")]
+        [Newtonsoft.Json.JsonProperty("InvokeLLM")]
         public InvokeLLM InvokeLLM{ get; set; }
 
 

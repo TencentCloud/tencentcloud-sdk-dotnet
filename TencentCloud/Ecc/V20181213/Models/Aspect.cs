@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecc.V20181213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Aspect : AbstractModel
+    public class Aspect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 维度名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 维度得分
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// 维度分数占比
         /// </summary>
-        [JsonProperty("Percentage")]
+        [Newtonsoft.Json.JsonProperty("Percentage")]
         public float? Percentage{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportInstanceErrorLogsRequest : AbstractModel
+    public class ExportInstanceErrorLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 日志最早时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 日志最晚时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 限制条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 日志等级
         /// </summary>
-        [JsonProperty("LogLevels")]
+        [Newtonsoft.Json.JsonProperty("LogLevels")]
         public string[] LogLevels{ get; set; }
 
         /// <summary>
         /// 关键字
         /// </summary>
-        [JsonProperty("KeyWords")]
+        [Newtonsoft.Json.JsonProperty("KeyWords")]
         public string[] KeyWords{ get; set; }
 
         /// <summary>
         /// 文件类型，可选值：csv, original
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 可选值Timestamp
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 排序类型，ASC 或 DESC。
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstancesRequest : AbstractModel
+    public class DescribeDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 独享集群实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 独享集群主机Id
         /// </summary>
-        [JsonProperty("HostId")]
+        [Newtonsoft.Json.JsonProperty("HostId")]
         public string HostId{ get; set; }
 
         /// <summary>
         /// 分页返回数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 实例类型,0:mariadb, 1:tdsql
         /// </summary>
-        [JsonProperty("ShardType")]
+        [Newtonsoft.Json.JsonProperty("ShardType")]
         public long?[] ShardType{ get; set; }
 
 

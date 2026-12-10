@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessControlRuleInfo : AbstractModel
+    public class AccessControlRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户策略的子策略数组
         /// </summary>
-        [JsonProperty("ChildRules")]
+        [Newtonsoft.Json.JsonProperty("ChildRules")]
         public AccessControlChildRuleInfo[] ChildRules{ get; set; }
 
         /// <summary>
         /// 生效镜像id，空数组代表全部镜像
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
         /// <summary>
         /// 开关,true:开启，false:禁用
         /// </summary>
-        [JsonProperty("IsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsEnable")]
         public bool? IsEnable{ get; set; }
 
         /// <summary>
         /// 策略名字
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 是否是系统默认策略
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// true:全部镜像，false:指定镜像。IsGlobal=true时ImageIds返回空数组
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public bool? IsGlobal{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 系统策略的子策略数组
         /// </summary>
-        [JsonProperty("SystemChildRules")]
+        [Newtonsoft.Json.JsonProperty("SystemChildRules")]
         public AccessControlSystemChildRuleInfo[] SystemChildRules{ get; set; }
 
 

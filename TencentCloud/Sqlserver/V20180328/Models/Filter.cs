@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Filter : AbstractModel
+    public class Filter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -42,19 +40,19 @@ namespace TencentCloud.Sqlserver.V20180328.Models
         ///     - false = 模糊匹配
         /// 
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 值
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
         /// 开关
         /// </summary>
-        [JsonProperty("ExactMatch")]
+        [Newtonsoft.Json.JsonProperty("ExactMatch")]
         public bool? ExactMatch{ get; set; }
 
 

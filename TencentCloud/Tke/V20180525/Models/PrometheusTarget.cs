@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusTarget : AbstractModel
+    public class PrometheusTarget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 抓取目标的URL
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -36,31 +34,31 @@ namespace TencentCloud.Tke.V20180525.Models
         /// down = 不健康
         /// unknown = 未知
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// target的元label
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// 上一次抓取的时间
         /// </summary>
-        [JsonProperty("LastScrape")]
+        [Newtonsoft.Json.JsonProperty("LastScrape")]
         public string LastScrape{ get; set; }
 
         /// <summary>
         /// 上一次抓取的耗时，单位是s
         /// </summary>
-        [JsonProperty("ScrapeDuration")]
+        [Newtonsoft.Json.JsonProperty("ScrapeDuration")]
         public float? ScrapeDuration{ get; set; }
 
         /// <summary>
         /// 上一次抓取如果错误，该字段存储错误信息
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloneListRequest : AbstractModel
+    public class DescribeCloneListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询指定源实例的克隆任务列表。可通过 [DescribeDBInstances](https://cloud.tencent.com/document/api/236/15872) 接口获取实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 分页查询时的偏移量，默认值为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页查询时的每页条目数，默认值为20，建议最大取值100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

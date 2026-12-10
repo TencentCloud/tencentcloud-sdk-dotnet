@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessStatistics : AbstractModel
+    public class ProcessStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 进程名。
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// 主机数量。
         /// </summary>
-        [JsonProperty("MachineNum")]
+        [Newtonsoft.Json.JsonProperty("MachineNum")]
         public ulong? MachineNum{ get; set; }
 
 

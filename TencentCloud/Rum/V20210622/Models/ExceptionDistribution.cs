@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExceptionDistribution : AbstractModel
+    public class ExceptionDistribution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>按 TotalCount 降序、归一化值升序返回的完整维度行，行数不超过Limit；无数据返回空数组。</p>
         /// </summary>
-        [JsonProperty("Rows")]
+        [Newtonsoft.Json.JsonProperty("Rows")]
         public ExceptionDimensionRow[] Rows{ get; set; }
 
 

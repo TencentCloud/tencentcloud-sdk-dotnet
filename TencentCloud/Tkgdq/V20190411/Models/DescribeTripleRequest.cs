@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tkgdq.V20190411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTripleRequest : AbstractModel
+    public class DescribeTripleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 三元组查询条件
         /// </summary>
-        [JsonProperty("TripleCondition")]
+        [Newtonsoft.Json.JsonProperty("TripleCondition")]
         public string TripleCondition{ get; set; }
 
 

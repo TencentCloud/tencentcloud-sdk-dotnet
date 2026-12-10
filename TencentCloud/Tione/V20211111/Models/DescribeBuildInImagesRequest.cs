@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBuildInImagesRequest : AbstractModel
+    public class DescribeBuildInImagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像过滤器
         /// </summary>
-        [JsonProperty("ImageFilters")]
+        [Newtonsoft.Json.JsonProperty("ImageFilters")]
         public ImageFIlter[] ImageFilters{ get; set; }
 
 

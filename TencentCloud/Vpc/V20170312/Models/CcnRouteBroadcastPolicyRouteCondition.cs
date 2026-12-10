@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnRouteBroadcastPolicyRouteCondition : AbstractModel
+    public class CcnRouteBroadcastPolicyRouteCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 条件类型
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 条件值列表
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
         /// 匹配模式，`1` 精确匹配，`0` 模糊匹配
         /// </summary>
-        [JsonProperty("MatchPattern")]
+        [Newtonsoft.Json.JsonProperty("MatchPattern")]
         public ulong? MatchPattern{ get; set; }
 
 

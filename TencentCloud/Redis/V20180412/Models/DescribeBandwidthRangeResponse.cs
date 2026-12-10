@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBandwidthRangeResponse : AbstractModel
+    public class DescribeBandwidthRangeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标准带宽。指购买实例时，系统为每个节点分配的带宽。</p>单位： MB/s。
         /// </summary>
-        [JsonProperty("BaseBandwidth")]
+        [Newtonsoft.Json.JsonProperty("BaseBandwidth")]
         public long? BaseBandwidth{ get; set; }
 
         /// <summary>
         /// <p>指实例的附加带宽。标准带宽不满足需求的情况下，用户可自行增加的带宽。</p><ul><li>开启副本只读时，实例总带宽 = 附加带宽 * 分片数 + 标准带宽 * 分片数 * Max ([只读副本数量, 1])，标准架构的分片数 = 1。</li><li>没有开启副本只读时，实例总带宽 = 附加带宽 * 分片数 + 标准带宽 * 分片数，标准架构的分片数 = 1。</li></ul>单位： MB/s。
         /// </summary>
-        [JsonProperty("AddBandwidth")]
+        [Newtonsoft.Json.JsonProperty("AddBandwidth")]
         public long? AddBandwidth{ get; set; }
 
         /// <summary>
         /// <p>附加带宽设置下限。</p>单位： MB/s。
         /// </summary>
-        [JsonProperty("MinAddBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MinAddBandwidth")]
         public long? MinAddBandwidth{ get; set; }
 
         /// <summary>
         /// <p>附加带宽设置上限。</p>单位： MB/s。
         /// </summary>
-        [JsonProperty("MaxAddBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxAddBandwidth")]
         public long? MaxAddBandwidth{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

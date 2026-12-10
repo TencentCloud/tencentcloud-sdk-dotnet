@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Yunsou.V20191115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchResultSeg : AbstractModel
+    public class SearchResultSeg : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分词
         /// </summary>
-        [JsonProperty("SegStr")]
+        [Newtonsoft.Json.JsonProperty("SegStr")]
         public string SegStr{ get; set; }
 
 

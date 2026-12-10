@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileOutputConf : AbstractModel
+    public class FileOutputConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 单元格 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CellId")]
+        [Newtonsoft.Json.JsonProperty("CellId")]
         public string CellId{ get; set; }
 
         /// <summary>
         /// Dashboard 图表配置，JSON 字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DashboardConf")]
+        [Newtonsoft.Json.JsonProperty("DashboardConf")]
         public string DashboardConf{ get; set; }
 
         /// <summary>
         /// 执行结果文件的预签名下载链接
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputPath")]
+        [Newtonsoft.Json.JsonProperty("OutputPath")]
         public string OutputPath{ get; set; }
 
 

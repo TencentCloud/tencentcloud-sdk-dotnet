@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IocListData : AbstractModel
+    public class IocListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待处置IP地址，IP/Domain字段二选一
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// 只能为0或者1   0代表出站 1代表入站
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public long? Direction{ get; set; }
 
         /// <summary>
         /// 待处置域名，IP/Domain字段二选一
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

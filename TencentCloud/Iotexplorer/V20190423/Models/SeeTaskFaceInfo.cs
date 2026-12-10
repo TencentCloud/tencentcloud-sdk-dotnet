@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeTaskFaceInfo : AbstractModel
+    public class SeeTaskFaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人脸裁剪图下载 URL，仅在请求 FileURLExpireTime 时返回
         /// </summary>
-        [JsonProperty("CropImageURL")]
+        [Newtonsoft.Json.JsonProperty("CropImageURL")]
         public string CropImageURL{ get; set; }
 
         /// <summary>
         /// 人脸 ID
         /// </summary>
-        [JsonProperty("FaceId")]
+        [Newtonsoft.Json.JsonProperty("FaceId")]
         public string FaceId{ get; set; }
 
         /// <summary>
         /// 人员 ID
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// 人脸所在画面的毫秒级 UNIX 时间戳
         /// </summary>
-        [JsonProperty("TimestampMs")]
+        [Newtonsoft.Json.JsonProperty("TimestampMs")]
         public long? TimestampMs{ get; set; }
 
 

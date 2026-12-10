@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVpcRequest : AbstractModel
+    public class CreateVpcRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc名称，最大长度不能超过60个字节。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// vpc的cidr，只能为10.*.0.0/16，172.[16-31].0.0/16，192.168.0.0/16这三个内网网段内。
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// ECM 地域
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// 是否开启组播。true: 开启, false: 不开启。暂不支持
         /// </summary>
-        [JsonProperty("EnableMulticast")]
+        [Newtonsoft.Json.JsonProperty("EnableMulticast")]
         public string EnableMulticast{ get; set; }
 
         /// <summary>
         /// DNS地址，最多支持4个，暂不支持
         /// </summary>
-        [JsonProperty("DnsServers")]
+        [Newtonsoft.Json.JsonProperty("DnsServers")]
         public string[] DnsServers{ get; set; }
 
         /// <summary>
         /// 域名，暂不支持
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 网络运营商类型 取值范围:'CMCC'-中国移动, 'CTCC'-中国电信, 'CUCC'-中国联调	
         /// </summary>
-        [JsonProperty("ISPTypes")]
+        [Newtonsoft.Json.JsonProperty("ISPTypes")]
         public ISPTypeItem[] ISPTypes{ get; set; }
 
 

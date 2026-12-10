@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotIdConfig : AbstractModel
+    public class BotIdConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 规则开关
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// 动作配置
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("BotId")]
+        [Newtonsoft.Json.JsonProperty("BotId")]
         public string BotId{ get; set; }
 
         /// <summary>
         /// 重定向路径
         /// </summary>
-        [JsonProperty("Redirect")]
+        [Newtonsoft.Json.JsonProperty("Redirect")]
         public string Redirect{ get; set; }
 
 

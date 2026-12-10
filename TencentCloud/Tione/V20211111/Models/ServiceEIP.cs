@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceEIP : AbstractModel
+    public class ServiceEIP : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启TIONE内网到外部的访问
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableEIP")]
+        [Newtonsoft.Json.JsonProperty("EnableEIP")]
         public bool? EnableEIP{ get; set; }
 
         /// <summary>
         /// 用户VpcId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 用户subnetId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
 

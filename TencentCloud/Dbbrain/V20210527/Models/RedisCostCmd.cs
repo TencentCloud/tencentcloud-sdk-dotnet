@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedisCostCmd : AbstractModel
+    public class RedisCostCmd : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命令
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public string Cmd{ get; set; }
 
         /// <summary>
         /// 最大cost
         /// </summary>
-        [JsonProperty("MaxCost")]
+        [Newtonsoft.Json.JsonProperty("MaxCost")]
         public ulong? MaxCost{ get; set; }
 
 

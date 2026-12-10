@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDDoSAttackSourceRequest : AbstractModel
+    public class DescribeDDoSAttackSourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大禹子产品代号（bgpip表示高防IP；bgp表示独享包；bgp-multip表示共享包；net表示高防IP专业版）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 起始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 一页条数，填0表示不分页
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 页起始偏移，取值为(页码-1)*一页条数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 获取指定资源的特定ip的攻击源，可选
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGlobalRoutesRequest : AbstractModel
+    public class DeleteGlobalRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC唯一Id。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 全局路由实例唯一Id列表。
         /// </summary>
-        [JsonProperty("GlobalRouteIds")]
+        [Newtonsoft.Json.JsonProperty("GlobalRouteIds")]
         public string[] GlobalRouteIds{ get; set; }
 
 

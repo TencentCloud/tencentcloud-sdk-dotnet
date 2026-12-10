@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserVO : AbstractModel
+    public class UserVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// u1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// zhang
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
 

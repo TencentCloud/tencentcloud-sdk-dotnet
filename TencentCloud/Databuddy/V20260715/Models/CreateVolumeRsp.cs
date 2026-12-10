@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVolumeRsp : AbstractModel
+    public class CreateVolumeRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据卷信息
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public Volume Volume{ get; set; }
 
 

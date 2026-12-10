@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SocComplianceInfoResp : AbstractModel
+    public class SocComplianceInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合格项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public SocComplianceItem[] Items{ get; set; }
 
 

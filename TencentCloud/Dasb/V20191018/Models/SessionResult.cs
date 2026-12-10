@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionResult : AbstractModel
+    public class SessionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 姓名
         /// </summary>
-        [JsonProperty("RealName")]
+        [Newtonsoft.Json.JsonProperty("RealName")]
         public string RealName{ get; set; }
 
         /// <summary>
         /// 主机账号
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 会话大小
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 设备名
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 内部Ip
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 外部Ip
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 来源Ip
         /// </summary>
-        [JsonProperty("FromIp")]
+        [Newtonsoft.Json.JsonProperty("FromIp")]
         public string FromIp{ get; set; }
 
         /// <summary>
         /// 会话持续时长
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// 该会话内命令数量 ，搜索图形会话时该字段无意义
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 该会话内高危命令数，搜索图形时该字段无意义
         /// </summary>
-        [JsonProperty("DangerCount")]
+        [Newtonsoft.Json.JsonProperty("DangerCount")]
         public ulong? DangerCount{ get; set; }
 
         /// <summary>
         /// 会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 会话Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 设备所属的地域
         /// </summary>
-        [JsonProperty("ApCode")]
+        [Newtonsoft.Json.JsonProperty("ApCode")]
         public string ApCode{ get; set; }
 
         /// <summary>
         /// 会话协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
 

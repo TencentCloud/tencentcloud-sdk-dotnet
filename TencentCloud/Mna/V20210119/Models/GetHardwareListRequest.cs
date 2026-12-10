@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetHardwareListRequest : AbstractModel
+    public class GetHardwareListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 页面设备数量
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 关键字
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

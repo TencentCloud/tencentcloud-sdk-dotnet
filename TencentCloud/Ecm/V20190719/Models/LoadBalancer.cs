@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancer : AbstractModel
+    public class LoadBalancer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 区域。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 位置信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public Position Position{ get; set; }
 
         /// <summary>
         /// 负载均衡实例 ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的网络类型：OPEN：公网属性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的 VIP 列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancerVips")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerVips")]
         public string[] LoadBalancerVips{ get; set; }
 
         /// <summary>
@@ -71,70 +69,70 @@ namespace TencentCloud.Ecm.V20190719.Models
         ///  0：创建中，1：正常运行。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的创建时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的上次状态转换时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusTime")]
+        [Newtonsoft.Json.JsonProperty("StatusTime")]
         public string StatusTime{ get; set; }
 
         /// <summary>
         /// 私有网络的 ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的标签信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 负载均衡IP地址所属的ISP。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VipIsp")]
+        [Newtonsoft.Json.JsonProperty("VipIsp")]
         public string VipIsp{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的网络属性。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetworkAttributes")]
+        [Newtonsoft.Json.JsonProperty("NetworkAttributes")]
         public LoadBalancerInternetAccessible NetworkAttributes{ get; set; }
 
         /// <summary>
         /// 安全组。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecureGroups")]
+        [Newtonsoft.Json.JsonProperty("SecureGroups")]
         public string[] SecureGroups{ get; set; }
 
         /// <summary>
         /// 后端机器是否放通来自ELB的流量。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancerPassToTarget")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerPassToTarget")]
         public bool? LoadBalancerPassToTarget{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的IPv6地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AddressIPv6")]
+        [Newtonsoft.Json.JsonProperty("AddressIPv6")]
         public string AddressIPv6{ get; set; }
 
 

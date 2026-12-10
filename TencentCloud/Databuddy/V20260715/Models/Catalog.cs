@@ -17,124 +17,122 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Catalog : AbstractModel
+    public class Catalog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据目录唯一id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>数据目录名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>数据目录类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>数据目录描述信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>状态信息：注册中0，待测试1，连接成功2，连接失败3，删除中4，已删除5</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>数据目录属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public KVPair[] Properties{ get; set; }
 
         /// <summary>
         /// <p>操作人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// <p>责任人信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaOwner")]
+        [Newtonsoft.Json.JsonProperty("MetaOwner")]
         public MetaOwner MetaOwner{ get; set; }
 
         /// <summary>
         /// <p>审计信息</p>
         /// </summary>
-        [JsonProperty("Audit")]
+        [Newtonsoft.Json.JsonProperty("Audit")]
         public Audit Audit{ get; set; }
 
         /// <summary>
         /// <p>资产全局唯一ID</p>
         /// </summary>
-        [JsonProperty("AssetGuid")]
+        [Newtonsoft.Json.JsonProperty("AssetGuid")]
         public string AssetGuid{ get; set; }
 
         /// <summary>
         /// <p>当前workspace权限级别，取值对应PermissionLevel，0-无权限，1-只读，2-读写</p>
         /// </summary>
-        [JsonProperty("CurrentWorkspacePermissionLevel")]
+        [Newtonsoft.Json.JsonProperty("CurrentWorkspacePermissionLevel")]
         public long? CurrentWorkspacePermissionLevel{ get; set; }
 
         /// <summary>
         /// <p>tccatalog属性中的tccatalog.identifier</p>
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
         /// <p>当前用户对该实体的权限信息</p>
         /// </summary>
-        [JsonProperty("PermissionDetail")]
+        [Newtonsoft.Json.JsonProperty("PermissionDetail")]
         public PermissionDetail PermissionDetail{ get; set; }
 
         /// <summary>
         /// <p>是否为外部数据目录（基于数据源连接创建的Catalog，如MYSQL、EMR_HIVE、TCHOUSE_D、POSTGRESQL、DLC等）。true:外部目录, false:内置目录（TABLE/MODEL/VOLUME）</p>
         /// </summary>
-        [JsonProperty("IsExternal")]
+        [Newtonsoft.Json.JsonProperty("IsExternal")]
         public bool? IsExternal{ get; set; }
 
         /// <summary>
         /// <p>标签信息列表。注意：仅当请求中 FetchTags=true 时返回，默认不返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public CommonTagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>数据目录来源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogSource")]
+        [Newtonsoft.Json.JsonProperty("CatalogSource")]
         public string CatalogSource{ get; set; }
 
         /// <summary>
         /// <p>连接侧数据目录名或数据库名（仅分析版三段式数据源有值，二段式数据源为空字符串）。Doris/StarRocks/TChouse-D 等 MySQL 内核三段式数据源：external catalog 名称；PostgreSQL/Tencent PG/GaussDB/Hologres 等 PG 内核三段式数据源：databaseName；MySQL 等二段式数据源：空字符串。注意：此字段仅分析版（CatalogSource=CONNECTION）有效，专业版（METALAKE）不填充。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConnectionCatalogName")]
+        [Newtonsoft.Json.JsonProperty("ConnectionCatalogName")]
         public string ConnectionCatalogName{ get; set; }
 
 

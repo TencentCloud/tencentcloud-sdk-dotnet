@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChcHostDeniedActions : AbstractModel
+    public class ChcHostDeniedActions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CHC物理服务器的实例id
         /// </summary>
-        [JsonProperty("ChcId")]
+        [Newtonsoft.Json.JsonProperty("ChcId")]
         public string ChcId{ get; set; }
 
         /// <summary>
         /// CHC物理服务器的状态
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 当前CHC物理服务器禁止做的操作
         /// </summary>
-        [JsonProperty("DenyActions")]
+        [Newtonsoft.Json.JsonProperty("DenyActions")]
         public string[] DenyActions{ get; set; }
 
 

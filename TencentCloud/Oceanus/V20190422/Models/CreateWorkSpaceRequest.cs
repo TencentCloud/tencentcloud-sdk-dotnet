@@ -17,24 +17,28 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWorkSpaceRequest : AbstractModel
+    public class CreateWorkSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 工作空间名称
+        /// <p>工作空间名称</p>
         /// </summary>
-        [JsonProperty("WorkSpaceName")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceName")]
         public string WorkSpaceName{ get; set; }
 
         /// <summary>
-        /// 项目空间备注
+        /// <p>项目空间备注</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
+
+        /// <summary>
+        /// <p>空间标签</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Tags")]
+        public Tag[] Tags{ get; set; }
 
 
         /// <summary>
@@ -44,6 +48,7 @@ namespace TencentCloud.Oceanus.V20190422.Models
         {
             this.SetParamSimple(map, prefix + "WorkSpaceName", this.WorkSpaceName);
             this.SetParamSimple(map, prefix + "Description", this.Description);
+            this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
         }
     }
 }

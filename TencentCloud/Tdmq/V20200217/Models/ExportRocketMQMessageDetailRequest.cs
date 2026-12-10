@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportRocketMQMessageDetailRequest : AbstractModel
+    public class ExportRocketMQMessageDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 应用命名空间
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Topic名称
         /// 如果是死信消息 isDlqMsg=true
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 消息id
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// 是否包含消息体
         /// </summary>
-        [JsonProperty("IncludeMsgBody")]
+        [Newtonsoft.Json.JsonProperty("IncludeMsgBody")]
         public bool? IncludeMsgBody{ get; set; }
 
         /// <summary>
         /// 是否死信消息
         /// </summary>
-        [JsonProperty("DeadLetterMsg")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterMsg")]
         public bool? DeadLetterMsg{ get; set; }
 
 

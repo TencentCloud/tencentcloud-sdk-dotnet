@@ -17,187 +17,185 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecGroupRuleResp : AbstractModel
+    public class SecGroupRuleResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>排序</p>
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public long? OrderIndex{ get; set; }
 
         /// <summary>
         /// <p>主键id</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>ip类型</p>
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
         /// <summary>
         /// <p>源规则内容</p>
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// <p>源规则类型<br>取值范围 0/1/2/3/4/5/6/7/8/9/100<br>0表示ip(net),<br>1表示VPC实例(instance)<br>2表示子网实例(instance)<br>3表示CVM实例(instance)<br>4表示CLB实例(instance)<br>5表示ENI实例(instance)<br>6表示数据库实例(instance)<br>7表示模板(template)<br>8表示标签(tag)<br>9表示地域(region)<br>100表示资产分组(resourcegroup)</p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }
 
         /// <summary>
         /// <p>目的规则内容</p>
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
         /// <p>目的规则类型<br>取值范围 0/1/2/3/4/5/6/7/8/9/100<br>0表示ip(net),<br>1表示VPC实例(instance)<br>2表示子网实例(instance)<br>3表示CVM实例(instance)<br>4表示CLB实例(instance)<br>5表示ENI实例(instance)<br>6表示数据库实例(instance)<br>7表示模板(template)<br>8表示标签(tag)<br>9表示地域(region)<br>100表示资产分组(resourcegroup)</p>
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public long? TargetType{ get; set; }
 
         /// <summary>
         /// <p>协议名称<br>取值范围:TCP/ANY/ICMP/UDP<br>ANY:表示所有</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>端口</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// <p>策略</p>
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public long? Strategy{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>服务模板id</p>
         /// </summary>
-        [JsonProperty("ServiceTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateId")]
         public string ServiceTemplateId{ get; set; }
 
         /// <summary>
         /// <p>源资产名称</p>
         /// </summary>
-        [JsonProperty("SouInstanceName")]
+        [Newtonsoft.Json.JsonProperty("SouInstanceName")]
         public string SouInstanceName{ get; set; }
 
         /// <summary>
         /// <p>源资产公网ip</p>
         /// </summary>
-        [JsonProperty("SouPublicIp")]
+        [Newtonsoft.Json.JsonProperty("SouPublicIp")]
         public string SouPublicIp{ get; set; }
 
         /// <summary>
         /// <p>源资产内网ip</p>
         /// </summary>
-        [JsonProperty("SouPrivateIp")]
+        [Newtonsoft.Json.JsonProperty("SouPrivateIp")]
         public string SouPrivateIp{ get; set; }
 
         /// <summary>
         /// <p>源资产网段信息</p>
         /// </summary>
-        [JsonProperty("SouCidr")]
+        [Newtonsoft.Json.JsonProperty("SouCidr")]
         public string SouCidr{ get; set; }
 
         /// <summary>
         /// <p>源模板名称</p>
         /// </summary>
-        [JsonProperty("SouParameterName")]
+        [Newtonsoft.Json.JsonProperty("SouParameterName")]
         public string SouParameterName{ get; set; }
 
         /// <summary>
         /// <p>目的资产名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>目的资产公网ip</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>目的资产内网ip</p>
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// <p>目的资产网段信息</p>
         /// </summary>
-        [JsonProperty("Cidr")]
+        [Newtonsoft.Json.JsonProperty("Cidr")]
         public string Cidr{ get; set; }
 
         /// <summary>
         /// <p>目的模板名称</p>
         /// </summary>
-        [JsonProperty("ParameterName")]
+        [Newtonsoft.Json.JsonProperty("ParameterName")]
         public string ParameterName{ get; set; }
 
         /// <summary>
         /// <p>端口模板名称</p>
         /// </summary>
-        [JsonProperty("ProtocolPortName")]
+        [Newtonsoft.Json.JsonProperty("ProtocolPortName")]
         public string ProtocolPortName{ get; set; }
 
         /// <summary>
         /// <p>规则id  等同RuleUuid</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>域名解析的IP统计</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DnsParseCount")]
+        [Newtonsoft.Json.JsonProperty("DnsParseCount")]
         public SgDnsParseCount DnsParseCount{ get; set; }
 
         /// <summary>
         /// <p>规则生效范围</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// <p>规则最近一次是否有改动 取值范围：0/1 0:否 1:是</p>
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public long? IsNew{ get; set; }
 
         /// <summary>
         /// <p>规则归属的成员账号（当FwGroupId为cfwg-xxx或SourceType/DestType为instance/tag时必填)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BelongMember")]
+        [Newtonsoft.Json.JsonProperty("BelongMember")]
         public MemberInfo BelongMember{ get; set; }
 
 

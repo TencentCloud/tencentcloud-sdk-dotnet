@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefererAuthPolicy : AbstractModel
+    public class RefererAuthPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Enabled: 启用；</li>
         /// <li>Disabled: 禁用。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -38,13 +36,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>White：白名单方式校验。HTTP 请求携带了 Referers 列表中的 Referer 时才允许访问。</li>
         /// 当 Status 取值为 Enabled 时，AuthType 必须赋值。
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// 用于校验的 Referer 列表，最大支持  400 个 Referer。当 Status 取值为 Enabled 时， Referers 不能为空数组。Referer 的格式参考域名的格式。
         /// </summary>
-        [JsonProperty("Referers")]
+        [Newtonsoft.Json.JsonProperty("Referers")]
         public string[] Referers{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>No： 否。</li>
         /// 当 Status 取值为 Enabled 时，BlankRefererAllowed 必须赋值。
         /// </summary>
-        [JsonProperty("BlankRefererAllowed")]
+        [Newtonsoft.Json.JsonProperty("BlankRefererAllowed")]
         public string BlankRefererAllowed{ get; set; }
 
 

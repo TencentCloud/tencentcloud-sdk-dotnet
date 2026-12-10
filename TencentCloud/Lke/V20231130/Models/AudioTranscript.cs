@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioTranscript : AbstractModel
+    public class AudioTranscript : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频的发言者
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Speaker")]
+        [Newtonsoft.Json.JsonProperty("Speaker")]
         public string Speaker{ get; set; }
 
         /// <summary>
         /// 音频转录为文字后的内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Transcript")]
+        [Newtonsoft.Json.JsonProperty("Transcript")]
         public string Transcript{ get; set; }
 
 

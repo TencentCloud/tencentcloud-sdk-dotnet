@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryFabricChaincodeRequest : AbstractModel
+    public class QueryFabricChaincodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络ID，可在区块链网络详情获取
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 通道ID，可在通道列表或通道详情获取
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// 合约名称，可在合约列表或合约详情获取
         /// </summary>
-        [JsonProperty("ChaincodeName")]
+        [Newtonsoft.Json.JsonProperty("ChaincodeName")]
         public string ChaincodeName{ get; set; }
 
         /// <summary>
         /// 合约方法
         /// </summary>
-        [JsonProperty("FuncName")]
+        [Newtonsoft.Json.JsonProperty("FuncName")]
         public string FuncName{ get; set; }
 
         /// <summary>
         /// 合约方法入参
         /// </summary>
-        [JsonProperty("FuncParam")]
+        [Newtonsoft.Json.JsonProperty("FuncParam")]
         public string[] FuncParam{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateOrganizationMembersPolicyRequest : AbstractModel
+    public class UpdateOrganizationMembersPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成员Uin列表。最多10个
         /// </summary>
-        [JsonProperty("MemberUins")]
+        [Newtonsoft.Json.JsonProperty("MemberUins")]
         public long?[] MemberUins{ get; set; }
 
         /// <summary>
         /// 成员访问策略Id。可通过DescribeOrganizationMemberPolicies获取
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// 成员访问身份ID。可通过ListOrganizationIdentity获取
         /// </summary>
-        [JsonProperty("IdentityId")]
+        [Newtonsoft.Json.JsonProperty("IdentityId")]
         public long? IdentityId{ get; set; }
 
         /// <summary>
         /// 策略描述。最大长度为128个字符
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

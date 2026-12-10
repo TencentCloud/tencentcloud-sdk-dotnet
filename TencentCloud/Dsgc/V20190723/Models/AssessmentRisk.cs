@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssessmentRisk : AbstractModel
+    public class AssessmentRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险项Id
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
         /// <summary>
         /// 风险项描述
         /// </summary>
-        [JsonProperty("RiskDescription")]
+        [Newtonsoft.Json.JsonProperty("RiskDescription")]
         public string RiskDescription{ get; set; }
 
         /// <summary>
         /// 评估模板Id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 评估模板名称
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 评估项Id
         /// </summary>
-        [JsonProperty("ControlItemId")]
+        [Newtonsoft.Json.JsonProperty("ControlItemId")]
         public string ControlItemId{ get; set; }
 
         /// <summary>
         /// 评估项名称
         /// </summary>
-        [JsonProperty("ControlItemName")]
+        [Newtonsoft.Json.JsonProperty("ControlItemName")]
         public string ControlItemName{ get; set; }
 
         /// <summary>
         /// 评估描述
         /// </summary>
-        [JsonProperty("ControlItemDesc")]
+        [Newtonsoft.Json.JsonProperty("ControlItemDesc")]
         public string ControlItemDesc{ get; set; }
 
         /// <summary>
         /// 风险等级，取值（high，medium，low）
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// 风险缓解措施
         /// </summary>
-        [JsonProperty("RiskMitigation")]
+        [Newtonsoft.Json.JsonProperty("RiskMitigation")]
         public string RiskMitigation{ get; set; }
 
         /// <summary>
         /// 风险处理状态。(waiting待处理, processing处理中, finished已处理)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 风险生成时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 风险负责人
         /// </summary>
-        [JsonProperty("RiskOwner")]
+        [Newtonsoft.Json.JsonProperty("RiskOwner")]
         public string RiskOwner{ get; set; }
 
         /// <summary>
         /// 风险涉及资产
         /// </summary>
-        [JsonProperty("RelatedAsset")]
+        [Newtonsoft.Json.JsonProperty("RelatedAsset")]
         public string RelatedAsset{ get; set; }
 
         /// <summary>
         /// 风险涉及资产id
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// 风险涉及资产名称
         /// </summary>
-        [JsonProperty("DataSourceName")]
+        [Newtonsoft.Json.JsonProperty("DataSourceName")]
         public string DataSourceName{ get; set; }
 
         /// <summary>
         /// 资产名称
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// 建议使用安全产品
         /// </summary>
-        [JsonProperty("SecurityProduct")]
+        [Newtonsoft.Json.JsonProperty("SecurityProduct")]
         public SecurityProduct[] SecurityProduct{ get; set; }
 
         /// <summary>
         /// 风险类型
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// 风险面
         /// </summary>
-        [JsonProperty("RiskSide")]
+        [Newtonsoft.Json.JsonProperty("RiskSide")]
         public string RiskSide{ get; set; }
 
         /// <summary>
         /// 数据源类型
         /// </summary>
-        [JsonProperty("DataSourceType")]
+        [Newtonsoft.Json.JsonProperty("DataSourceType")]
         public string DataSourceType{ get; set; }
 
 

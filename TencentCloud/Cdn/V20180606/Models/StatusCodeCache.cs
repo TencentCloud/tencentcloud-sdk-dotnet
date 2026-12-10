@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatusCodeCache : AbstractModel
+    public class StatusCodeCache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// off：关闭
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 状态码缓存过期规则明细
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CacheRules")]
+        [Newtonsoft.Json.JsonProperty("CacheRules")]
         public StatusCodeCacheRule[] CacheRules{ get; set; }
 
 

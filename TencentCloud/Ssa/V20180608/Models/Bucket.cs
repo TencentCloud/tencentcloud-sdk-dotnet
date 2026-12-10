@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Bucket : AbstractModel
+    public class Bucket : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// key
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

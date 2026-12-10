@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryExternalUserMappingInfoRequest : AbstractModel
+    public class QueryExternalUserMappingInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业主体对应的外部联系人id列表，列表长度限制最大为50。
         /// </summary>
-        [JsonProperty("CorpExternalUserIdList")]
+        [Newtonsoft.Json.JsonProperty("CorpExternalUserIdList")]
         public string[] CorpExternalUserIdList{ get; set; }
 
 

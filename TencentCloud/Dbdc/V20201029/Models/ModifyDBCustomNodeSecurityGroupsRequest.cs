@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBCustomNodeSecurityGroupsRequest : AbstractModel
+    public class ModifyDBCustomNodeSecurityGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>节点id</p>
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// <p>安全组id，数组格式，根据内部安全组ID的顺序来确认优先级。</p>
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQDataPoint : AbstractModel
+    public class RocketMQDataPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监控值数组，该数组和Timestamps一一对应
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timestamps")]
+        [Newtonsoft.Json.JsonProperty("Timestamps")]
         public long?[] Timestamps{ get; set; }
 
         /// <summary>
         /// 监控数据点位置，比如一天按分钟划分有1440个点，每个点的序号是0 - 1439之间的一个数，当某个序号不在该数组中，说明掉点了
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public float?[] Values{ get; set; }
 
 

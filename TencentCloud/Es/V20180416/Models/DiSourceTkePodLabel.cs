@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiSourceTkePodLabel : AbstractModel
+    public class DiSourceTkePodLabel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 标签value
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

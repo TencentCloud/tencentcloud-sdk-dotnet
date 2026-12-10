@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchPositionSpaceRequest : AbstractModel
+    public class SearchPositionSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 位置空间名字
         /// </summary>
-        [JsonProperty("SpaceName")]
+        [Newtonsoft.Json.JsonProperty("SpaceName")]
         public string SpaceName{ get; set; }
 
         /// <summary>
         /// 偏移量，从0开始
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 最大获取数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

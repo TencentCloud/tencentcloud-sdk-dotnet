@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLogStorageConfigResponse : AbstractModel
+    public class DescribeLogStorageConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储类型，string数组
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
         /// <summary>
         /// 日志存储时长，3640表示不限
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 本月Period的修改次数
         /// </summary>
-        [JsonProperty("PeriodModifyCount")]
+        [Newtonsoft.Json.JsonProperty("PeriodModifyCount")]
         public long? PeriodModifyCount{ get; set; }
 
         /// <summary>
         /// 日志存储时长单位，年year/月month/天day
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public string Granularity{ get; set; }
 
         /// <summary>
         /// 语言类型
         /// </summary>
-        [JsonProperty("MsgLanguage")]
+        [Newtonsoft.Json.JsonProperty("MsgLanguage")]
         public string MsgLanguage{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

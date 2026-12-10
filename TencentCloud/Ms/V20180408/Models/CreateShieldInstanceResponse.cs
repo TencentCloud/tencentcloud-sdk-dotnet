@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateShieldInstanceResponse : AbstractModel
+    public class CreateShieldInstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务状态: 1-已完成,2-处理中,3-处理出错,4-处理超时
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// 任务唯一标识
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

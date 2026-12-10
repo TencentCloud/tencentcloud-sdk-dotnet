@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tkgdq.V20190411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEntityRequest : AbstractModel
+    public class DescribeEntityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实体名称
         /// </summary>
-        [JsonProperty("EntityName")]
+        [Newtonsoft.Json.JsonProperty("EntityName")]
         public string EntityName{ get; set; }
 
 

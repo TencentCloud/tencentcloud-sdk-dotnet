@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationProxy : AbstractModel
+    public class ApplicationProxy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 站点名称。
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 代理ID。
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// 当ProxyType=hostname时，表示域名或子域名；
         /// 当ProxyType=instance时，表示代理名称。
         /// </summary>
-        [JsonProperty("ProxyName")]
+        [Newtonsoft.Json.JsonProperty("ProxyName")]
         public string ProxyName{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>hostname：表示子域名模式；</li>
         /// <li>instance：表示实例模式。</li>
         /// </summary>
-        [JsonProperty("ProxyType")]
+        [Newtonsoft.Json.JsonProperty("ProxyType")]
         public string ProxyType{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>ip：表示Anycast IP调度；</li>
         /// <li>domain：表示CNAME调度。</li>
         /// </summary>
-        [JsonProperty("PlatType")]
+        [Newtonsoft.Json.JsonProperty("PlatType")]
         public string PlatType{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>overseas：全球（不含中国大陆）。</li>
         /// 默认值：overseas
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>0：关闭安全；</li>
         /// <li>1：开启安全。</li>
         /// </summary>
-        [JsonProperty("SecurityType")]
+        [Newtonsoft.Json.JsonProperty("SecurityType")]
         public long? SecurityType{ get; set; }
 
         /// <summary>
@@ -87,13 +85,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>0：关闭加速；</li>
         /// <li>1：开启加速。</li>
         /// </summary>
-        [JsonProperty("AccelerateType")]
+        [Newtonsoft.Json.JsonProperty("AccelerateType")]
         public long? AccelerateType{ get; set; }
 
         /// <summary>
         /// 会话保持时间，单位为秒。
         /// </summary>
-        [JsonProperty("SessionPersistTime")]
+        [Newtonsoft.Json.JsonProperty("SessionPersistTime")]
         public ulong? SessionPersistTime{ get; set; }
 
         /// <summary>
@@ -104,7 +102,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>stopping：停用中；</li>
         /// <li>fail：部署失败/停用失败。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -114,44 +112,44 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>recover：已解封；</li>
         /// <li>recovering：解封禁中。</li>
         /// </summary>
-        [JsonProperty("BanStatus")]
+        [Newtonsoft.Json.JsonProperty("BanStatus")]
         public string BanStatus{ get; set; }
 
         /// <summary>
         /// 调度信息。
         /// </summary>
-        [JsonProperty("ScheduleValue")]
+        [Newtonsoft.Json.JsonProperty("ScheduleValue")]
         public string[] ScheduleValue{ get; set; }
 
         /// <summary>
         /// 当ProxyType=hostname时：
         /// 表示代理加速唯一标识。
         /// </summary>
-        [JsonProperty("HostId")]
+        [Newtonsoft.Json.JsonProperty("HostId")]
         public string HostId{ get; set; }
 
         /// <summary>
         /// Ipv6访问配置。
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public Ipv6 Ipv6{ get; set; }
 
         /// <summary>
         /// 更新时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 规则列表。
         /// </summary>
-        [JsonProperty("ApplicationProxyRules")]
+        [Newtonsoft.Json.JsonProperty("ApplicationProxyRules")]
         public ApplicationProxyRule[] ApplicationProxyRules{ get; set; }
 
         /// <summary>
         /// 中国大陆加速优化配置。
         /// </summary>
-        [JsonProperty("AccelerateMainland")]
+        [Newtonsoft.Json.JsonProperty("AccelerateMainland")]
         public AccelerateMainland AccelerateMainland{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenValidation : AbstractModel
+    public class TokenValidation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启token有效性校验
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// token有效性的校验方式，可选值为：jws、jwe、contains、len、regex
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
         /// <summary>
         /// 有效性校验配置和规则
         /// </summary>
-        [JsonProperty("VerifyRule")]
+        [Newtonsoft.Json.JsonProperty("VerifyRule")]
         public TokenVerifyRule VerifyRule{ get; set; }
 
         /// <summary>
         /// Token显示设置（只有当校验方式为jws/jwe的时候才会有该配置信息）
         /// </summary>
-        [JsonProperty("DisplaySetting")]
+        [Newtonsoft.Json.JsonProperty("DisplaySetting")]
         public TokenDisplaySetting DisplaySetting{ get; set; }
 
 

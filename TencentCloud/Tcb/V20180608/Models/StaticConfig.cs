@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaticConfig : AbstractModel
+    public class StaticConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 框架类型：vue、react、nextjs 等
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Framework")]
+        [Newtonsoft.Json.JsonProperty("Framework")]
         public string Framework{ get; set; }
 
         /// <summary>
         /// Node.js 版本，默认 20
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeJsVersion")]
+        [Newtonsoft.Json.JsonProperty("NodeJsVersion")]
         public string NodeJsVersion{ get; set; }
 
         /// <summary>
         /// 访问路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppPath")]
+        [Newtonsoft.Json.JsonProperty("AppPath")]
         public string AppPath{ get; set; }
 
         /// <summary>
         /// 构建目录
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BuildPath")]
+        [Newtonsoft.Json.JsonProperty("BuildPath")]
         public string BuildPath{ get; set; }
 
         /// <summary>
         /// ZIP 文件地址（BuildType=ZIP/TEMPLATE 时使用）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZipFileUrl")]
+        [Newtonsoft.Json.JsonProperty("ZipFileUrl")]
         public string ZipFileUrl{ get; set; }
 
         /// <summary>
         /// COS 时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CosTimestamp")]
         public string CosTimestamp{ get; set; }
 
         /// <summary>
         /// COS 文件后缀
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosSuffix")]
+        [Newtonsoft.Json.JsonProperty("CosSuffix")]
         public string CosSuffix{ get; set; }
 
         /// <summary>
         /// 代码源平台：github、gitlab、gitee
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeSource")]
+        [Newtonsoft.Json.JsonProperty("CodeSource")]
         public string CodeSource{ get; set; }
 
         /// <summary>
         /// 代码仓库
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeRepo")]
+        [Newtonsoft.Json.JsonProperty("CodeRepo")]
         public string CodeRepo{ get; set; }
 
         /// <summary>
         /// 代码分支
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeBranch")]
+        [Newtonsoft.Json.JsonProperty("CodeBranch")]
         public string CodeBranch{ get; set; }
 
         /// <summary>
         /// 构建参数 JSON 字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StaticCmd")]
+        [Newtonsoft.Json.JsonProperty("StaticCmd")]
         public StaticCmd StaticCmd{ get; set; }
 
         /// <summary>
         /// 构建环境变量 JSON 字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StaticEnv")]
+        [Newtonsoft.Json.JsonProperty("StaticEnv")]
         public StaticEnvironment StaticEnv{ get; set; }
 
 

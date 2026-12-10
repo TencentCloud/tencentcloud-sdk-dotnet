@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPDetail : AbstractModel
+    public class IPDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP字符串
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// 供应商，BGP表示默认，CMCC表示中国移动，CUCC表示中国联通，CTCC表示中国电信
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// 带宽
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
 

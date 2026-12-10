@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HttpCodeInfo : AbstractModel
+    public class HttpCodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HTTP协议返回码。
         /// 例："2xx", "3xx", "4xx", "5xx"。
         /// </summary>
-        [JsonProperty("HttpCode")]
+        [Newtonsoft.Json.JsonProperty("HttpCode")]
         public string HttpCode{ get; set; }
 
         /// <summary>
         /// 统计信息，对于无数据的时间点，会补0。
         /// </summary>
-        [JsonProperty("ValueList")]
+        [Newtonsoft.Json.JsonProperty("ValueList")]
         public HttpCodeValue[] ValueList{ get; set; }
 
 

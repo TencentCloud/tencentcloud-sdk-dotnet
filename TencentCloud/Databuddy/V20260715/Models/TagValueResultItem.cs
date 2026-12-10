@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagValueResultItem : AbstractModel
+    public class TagValueResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签值ID；对应 ListTags 返回的 Items[].TagValues[].TagValueId
         /// </summary>
-        [JsonProperty("TagValueId")]
+        [Newtonsoft.Json.JsonProperty("TagValueId")]
         public string TagValueId{ get; set; }
 
         /// <summary>
         /// 标签值内容；对应 ListTags 返回的 Items[].TagValues[].TagValue
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
 

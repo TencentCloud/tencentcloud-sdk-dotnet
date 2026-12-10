@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AscriptionInfo : AbstractModel
+    public class AscriptionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机记录。
         /// </summary>
-        [JsonProperty("Subdomain")]
+        [Newtonsoft.Json.JsonProperty("Subdomain")]
         public string Subdomain{ get; set; }
 
         /// <summary>
         /// 记录类型。
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
         /// <summary>
         /// 记录值。
         /// </summary>
-        [JsonProperty("RecordValue")]
+        [Newtonsoft.Json.JsonProperty("RecordValue")]
         public string RecordValue{ get; set; }
 
 

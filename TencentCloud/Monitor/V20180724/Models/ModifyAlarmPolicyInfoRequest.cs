@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAlarmPolicyInfoRequest : AbstractModel
+    public class ModifyAlarmPolicyInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名，这里填“monitor”
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 告警策略 ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// 要修改的字段 NAME=策略名称 REMARK=策略备注
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 修改后的值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

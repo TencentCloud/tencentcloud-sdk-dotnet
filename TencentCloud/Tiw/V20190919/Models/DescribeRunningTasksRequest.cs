@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRunningTasksRequest : AbstractModel
+    public class DescribeRunningTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用的SdkAppID
         /// </summary>
-        [JsonProperty("SdkAppID")]
+        [Newtonsoft.Json.JsonProperty("SdkAppID")]
         public long? SdkAppID{ get; set; }
 
         /// <summary>
@@ -38,20 +36,20 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - WhiteboardPush: 白板推流任务
         /// - OnlineRecord: 实时录制任务
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 分页获取时的任务偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 每次获取任务列表时最大获取任务数，默认值为100。
         /// 有效取值范围：[1, 500]
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

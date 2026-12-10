@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransferItem : AbstractModel
+    public class TransferItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转存状态， 1正常 2停用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public ulong? State{ get; set; }
 
 

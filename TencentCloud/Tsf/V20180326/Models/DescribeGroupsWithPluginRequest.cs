@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGroupsWithPluginRequest : AbstractModel
+    public class DescribeGroupsWithPluginRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 插件ID
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// 翻页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 每页记录数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 绑定/未绑定: true / false
         /// </summary>
-        [JsonProperty("Bound")]
+        [Newtonsoft.Json.JsonProperty("Bound")]
         public bool? Bound{ get; set; }
 
         /// <summary>
         /// 搜索关键字
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// 网关实体ID
         /// </summary>
-        [JsonProperty("GatewayInstanceId")]
+        [Newtonsoft.Json.JsonProperty("GatewayInstanceId")]
         public string GatewayInstanceId{ get; set; }
 
 

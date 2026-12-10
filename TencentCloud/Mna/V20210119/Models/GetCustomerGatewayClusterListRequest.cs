@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCustomerGatewayClusterListRequest : AbstractModel
+    public class GetCustomerGatewayClusterListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>按集群名称模糊匹配的关键字。最大 64 字符。</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>当前查看页码。</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页显示记录数。</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

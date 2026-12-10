@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExpandCfwVerticalRequest : AbstractModel
+    public class ExpandCfwVerticalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>nat：nat防火墙，ew：东西向防火墙</p>
         /// </summary>
-        [JsonProperty("FwType")]
+        [Newtonsoft.Json.JsonProperty("FwType")]
         public string FwType{ get; set; }
 
         /// <summary>
         /// <p>带宽值</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// <p>防火墙实例id</p>
         /// </summary>
-        [JsonProperty("CfwInstance")]
+        [Newtonsoft.Json.JsonProperty("CfwInstance")]
         public string CfwInstance{ get; set; }
 
         /// <summary>
         /// <p>弹性开关 1打开 0 关闭</p>
         /// </summary>
-        [JsonProperty("ElasticSwitch")]
+        [Newtonsoft.Json.JsonProperty("ElasticSwitch")]
         public long? ElasticSwitch{ get; set; }
 
         /// <summary>
         /// <p>弹性带宽上限，单位Mbps</p>
         /// </summary>
-        [JsonProperty("ElasticBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidth")]
         public long? ElasticBandwidth{ get; set; }
 
         /// <summary>
         /// <p>按量计费标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("ElasticTrafficSwitch")]
+        [Newtonsoft.Json.JsonProperty("ElasticTrafficSwitch")]
         public long? ElasticTrafficSwitch{ get; set; }
 
 

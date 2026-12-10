@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Organization.V20181225.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetOrganizationResponse : AbstractModel
+    public class GetOrganizationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业组织ID
         /// </summary>
-        [JsonProperty("OrgId")]
+        [Newtonsoft.Json.JsonProperty("OrgId")]
         public ulong? OrgId{ get; set; }
 
         /// <summary>
         /// 创建者UIN
         /// </summary>
-        [JsonProperty("HostUin")]
+        [Newtonsoft.Json.JsonProperty("HostUin")]
         public ulong? HostUin{ get; set; }
 
         /// <summary>
         /// 创建者昵称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 创建者邮箱
         /// </summary>
-        [JsonProperty("Mail")]
+        [Newtonsoft.Json.JsonProperty("Mail")]
         public string Mail{ get; set; }
 
         /// <summary>
         /// 企业组织类型
         /// </summary>
-        [JsonProperty("OrgType")]
+        [Newtonsoft.Json.JsonProperty("OrgType")]
         public ulong? OrgType{ get; set; }
 
         /// <summary>
         /// 是否为空
         /// </summary>
-        [JsonProperty("IsEmpty")]
+        [Newtonsoft.Json.JsonProperty("IsEmpty")]
         public ulong? IsEmpty{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationListRequest : AbstractModel
+    public class DescribeApplicationListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目空间id，本次查询返回的应用均关联至该空间
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public ulong? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 应用token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
         /// <summary>
         /// 应用id数组，可选，填了则表示根据id批量查询
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public ulong?[] ApplicationId{ get; set; }
 
         /// <summary>
         /// 请求页号
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 页容量，默认为10
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

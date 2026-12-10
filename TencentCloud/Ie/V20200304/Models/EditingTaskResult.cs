@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditingTaskResult : AbstractModel
+    public class EditingTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 编辑任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 编辑任务状态。 
         /// 1：执行中；2：已完成。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 视频标签识别结果。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagTaskResult")]
+        [Newtonsoft.Json.JsonProperty("TagTaskResult")]
         public TagTaskResult TagTaskResult{ get; set; }
 
         /// <summary>
         /// 视频分类识别结果。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClassificationTaskResult")]
+        [Newtonsoft.Json.JsonProperty("ClassificationTaskResult")]
         public ClassificationTaskResult ClassificationTaskResult{ get; set; }
 
         /// <summary>
         /// 智能拆条结果。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StripTaskResult")]
+        [Newtonsoft.Json.JsonProperty("StripTaskResult")]
         public StripTaskResult StripTaskResult{ get; set; }
 
         /// <summary>
         /// 智能集锦结果。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HighlightsTaskResult")]
+        [Newtonsoft.Json.JsonProperty("HighlightsTaskResult")]
         public HighlightsTaskResult HighlightsTaskResult{ get; set; }
 
         /// <summary>
         /// 智能封面结果。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CoverTaskResult")]
+        [Newtonsoft.Json.JsonProperty("CoverTaskResult")]
         public CoverTaskResult CoverTaskResult{ get; set; }
 
         /// <summary>
         /// 片头片尾识别结果。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OpeningEndingTaskResult")]
+        [Newtonsoft.Json.JsonProperty("OpeningEndingTaskResult")]
         public OpeningEndingTaskResult OpeningEndingTaskResult{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSampleQueryRequest : AbstractModel
+    public class DescribeSampleQueryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// job id
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 场景Id
         /// </summary>
-        [JsonProperty("ScenarioId")]
+        [Newtonsoft.Json.JsonProperty("ScenarioId")]
         public string ScenarioId{ get; set; }
 
         /// <summary>
         /// 指标名。取值范围参见 DescribeMetricLabelWithValues 接口返回的所有指标名
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 聚合函数。取值范围：Rate,Count,Avg,P90,P95,P99,Gauge
         /// </summary>
-        [JsonProperty("Aggregation")]
+        [Newtonsoft.Json.JsonProperty("Aggregation")]
         public string Aggregation{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 标签过滤条件。各指标支持的标签参见 DescribeMetricLabelWithValues 接口返回的所有指标及其支持的标签
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
 

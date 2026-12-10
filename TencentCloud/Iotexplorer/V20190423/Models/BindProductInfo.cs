@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindProductInfo : AbstractModel
+    public class BindProductInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID。
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 产品名称。
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 产品所属项目ID。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 物模型类型。
         /// </summary>
-        [JsonProperty("DataProtocol")]
+        [Newtonsoft.Json.JsonProperty("DataProtocol")]
         public long? DataProtocol{ get; set; }
 
         /// <summary>
         /// 产品分组模板ID
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public long? CategoryId{ get; set; }
 
         /// <summary>
         /// 产品类型
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public long? ProductType{ get; set; }
 
         /// <summary>
         /// 连接类型
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("DevStatus")]
+        [Newtonsoft.Json.JsonProperty("DevStatus")]
         public string DevStatus{ get; set; }
 
         /// <summary>
         /// 产品拥有者名称
         /// </summary>
-        [JsonProperty("ProductOwnerName")]
+        [Newtonsoft.Json.JsonProperty("ProductOwnerName")]
         public string ProductOwnerName{ get; set; }
 
 

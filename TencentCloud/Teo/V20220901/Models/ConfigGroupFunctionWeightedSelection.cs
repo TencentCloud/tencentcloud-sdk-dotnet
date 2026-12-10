@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigGroupFunctionWeightedSelection : AbstractModel
+    public class ConfigGroupFunctionWeightedSelection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定执行的函数，取值为函数在站点内的唯一标识。当 TriggerType 为 direct 时生效。</p>
         /// </summary>
-        [JsonProperty("Function")]
+        [Newtonsoft.Json.JsonProperty("Function")]
         public string Function{ get; set; }
 
         /// <summary>
         /// <p>选中权重。取值范围0-100，所有的权重之和需要为100。 选中概率计算方式为： weight/100。例如设置了两个函数 A 和 B ，其中 A 的权重为30，那么 B 的权重必须为70，最终选中 A 的概率为30%，选中 B 的概率为70%。</p>
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
 

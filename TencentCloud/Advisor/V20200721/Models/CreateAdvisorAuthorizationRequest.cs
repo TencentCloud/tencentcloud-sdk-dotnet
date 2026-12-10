@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Advisor.V20200721.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAdvisorAuthorizationRequest : AbstractModel
+    public class CreateAdvisorAuthorizationRequest : TencentCloud.Common.AbstractModel
     {
         
 

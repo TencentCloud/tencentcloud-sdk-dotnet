@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnReleaseServiceRequest : AbstractModel
+    public class UnReleaseServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待下线服务的唯一 ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 待下线的环境名称，当前支持三个环境，test（测试环境）、prepub（预发布环境）和 release（发布环境）。
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// 保留字段，待下线的API列表。
         /// </summary>
-        [JsonProperty("ApiIds")]
+        [Newtonsoft.Json.JsonProperty("ApiIds")]
         public string[] ApiIds{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateFolderRsp : AbstractModel
+    public class UpdateFolderRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>更新文件夹结果，true为成功</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

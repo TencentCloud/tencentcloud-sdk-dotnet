@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeACLRequest : AbstractModel
+    public class DescribeACLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ckafka集群实例Id，可通过[DescribeInstances](https://cloud.tencent.com/document/product/597/40835)接口获取
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Acl资源类型，(2:TOPIC，3:GROUP，4:CLUSTER)
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public long? ResourceType{ get; set; }
 
         /// <summary>
         /// 资源名称，和resourceType相关，如当resourceType为TOPIC时，则该字段表示topic名称，当resourceType为GROUP时，该字段表示group名称，当resourceType为CLUSTER时，该字段可为空。
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 偏移位置
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 个数限制，默认值为50，最大值为50。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 关键字匹配
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         [System.Obsolete]
         public string SearchWord{ get; set; }
 

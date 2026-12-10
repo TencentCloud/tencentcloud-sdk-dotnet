@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CropImageResponse : AbstractModel
+    public class CropImageResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 裁剪区域左上角X坐标值
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public long? X{ get; set; }
 
         /// <summary>
         /// 裁剪区域左上角Y坐标值
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public long? Y{ get; set; }
 
         /// <summary>
         /// 裁剪区域的宽度，单位为像素
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 裁剪区域的高度，单位为像素
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// 原图宽度，单位为像素
         /// </summary>
-        [JsonProperty("OriginalWidth")]
+        [Newtonsoft.Json.JsonProperty("OriginalWidth")]
         public long? OriginalWidth{ get; set; }
 
         /// <summary>
         /// 原图高度，单位为像素
         /// </summary>
-        [JsonProperty("OriginalHeight")]
+        [Newtonsoft.Json.JsonProperty("OriginalHeight")]
         public long? OriginalHeight{ get; set; }
 
         /// <summary>
@@ -71,13 +69,13 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 
         /// 以上是辅助决策的参考建议，可以根据业务需求选择采纳或忽视。
         /// </summary>
-        [JsonProperty("CropResult")]
+        [Newtonsoft.Json.JsonProperty("CropResult")]
         public long? CropResult{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

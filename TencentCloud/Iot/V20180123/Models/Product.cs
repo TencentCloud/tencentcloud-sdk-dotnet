@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Product : AbstractModel
+    public class Product : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品Id
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 产品Key
         /// </summary>
-        [JsonProperty("ProductKey")]
+        [Newtonsoft.Json.JsonProperty("ProductKey")]
         public string ProductKey{ get; set; }
 
         /// <summary>
         /// AppId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 产品描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 连接域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 产品规格
         /// </summary>
-        [JsonProperty("Standard")]
+        [Newtonsoft.Json.JsonProperty("Standard")]
         public ulong? Standard{ get; set; }
 
         /// <summary>
         /// 鉴权类型（0：直连，1：Token）
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public ulong? AuthType{ get; set; }
 
         /// <summary>
         /// 删除（0未删除）
         /// </summary>
-        [JsonProperty("Deleted")]
+        [Newtonsoft.Json.JsonProperty("Deleted")]
         public ulong? Deleted{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 数据模版
         /// </summary>
-        [JsonProperty("DataTemplate")]
+        [Newtonsoft.Json.JsonProperty("DataTemplate")]
         public DataTemplate[] DataTemplate{ get; set; }
 
         /// <summary>
         /// 数据协议（native/template）
         /// </summary>
-        [JsonProperty("DataProtocol")]
+        [Newtonsoft.Json.JsonProperty("DataProtocol")]
         public string DataProtocol{ get; set; }
 
         /// <summary>
         /// 直连用户名
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// 直连密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 通信方式
         /// </summary>
-        [JsonProperty("CommProtocol")]
+        [Newtonsoft.Json.JsonProperty("CommProtocol")]
         public string CommProtocol{ get; set; }
 
         /// <summary>
         /// qps
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public ulong? Qps{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 产品的设备类型
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 关联的产品列表
         /// </summary>
-        [JsonProperty("AssociatedProducts")]
+        [Newtonsoft.Json.JsonProperty("AssociatedProducts")]
         public string[] AssociatedProducts{ get; set; }
 
 

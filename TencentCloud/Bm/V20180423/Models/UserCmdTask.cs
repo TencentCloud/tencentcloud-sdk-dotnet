@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserCmdTask : AbstractModel
+    public class UserCmdTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务状态ID，取值: -1(进行中) 0(结束)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 脚本名称
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 脚本ID
         /// </summary>
-        [JsonProperty("CmdId")]
+        [Newtonsoft.Json.JsonProperty("CmdId")]
         public string CmdId{ get; set; }
 
         /// <summary>
         /// 运行实例数量
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
         /// 运行成功数量
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public ulong? SuccessCount{ get; set; }
 
         /// <summary>
         /// 运行失败数量
         /// </summary>
-        [JsonProperty("FailureCount")]
+        [Newtonsoft.Json.JsonProperty("FailureCount")]
         public ulong? FailureCount{ get; set; }
 
         /// <summary>
         /// 执行开始时间
         /// </summary>
-        [JsonProperty("RunBeginTime")]
+        [Newtonsoft.Json.JsonProperty("RunBeginTime")]
         public string RunBeginTime{ get; set; }
 
         /// <summary>
         /// 执行结束时间
         /// </summary>
-        [JsonProperty("RunEndTime")]
+        [Newtonsoft.Json.JsonProperty("RunEndTime")]
         public string RunEndTime{ get; set; }
 
 

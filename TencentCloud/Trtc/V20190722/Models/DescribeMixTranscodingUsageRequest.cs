@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMixTranscodingUsageRequest : AbstractModel
+    public class DescribeMixTranscodingUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询开始时间，格式为YYYY-MM-DD。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 查询结束时间，格式为YYYY-MM-DD。
         /// 单次查询统计区间最多不能超过31天。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// TRTC的SdkAppId，和房间所对应的SdkAppId相同。如果没有这个参数，返回用户下全部实时音视频应用的汇总。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FetchLatestDatahubMessageListRequest : AbstractModel
+    public class FetchLatestDatahubMessageListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>弹性topic名称</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/597/86863">DescribeDatahubTopics</a></p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>分区id</p>
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public long? Partition{ get; set; }
 
         /// <summary>
         /// <p>位点信息</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>最大查询条数</p><p>取值范围：[1, 100]</p>
         /// </summary>
-        [JsonProperty("MessageCount")]
+        [Newtonsoft.Json.JsonProperty("MessageCount")]
         public long? MessageCount{ get; set; }
 
 

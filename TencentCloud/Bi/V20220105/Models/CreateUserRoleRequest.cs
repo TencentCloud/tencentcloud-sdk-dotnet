@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserRoleRequest : AbstractModel
+    public class CreateUserRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色ID列表
         /// </summary>
-        [JsonProperty("RoleIdList")]
+        [Newtonsoft.Json.JsonProperty("RoleIdList")]
         public long?[] RoleIdList{ get; set; }
 
         /// <summary>
         /// 用户列表（废弃）
         /// </summary>
-        [JsonProperty("UserList")]
+        [Newtonsoft.Json.JsonProperty("UserList")]
         [System.Obsolete]
         public UserIdAndUserName[] UserList{ get; set; }
 
         /// <summary>
         /// 用户列表（新）
         /// </summary>
-        [JsonProperty("UserInfoList")]
+        [Newtonsoft.Json.JsonProperty("UserInfoList")]
         public UserInfo[] UserInfoList{ get; set; }
 
         /// <summary>
         /// 用户组id列表
         /// </summary>
-        [JsonProperty("UserGroups")]
+        [Newtonsoft.Json.JsonProperty("UserGroups")]
         public ulong?[] UserGroups{ get; set; }
 
 

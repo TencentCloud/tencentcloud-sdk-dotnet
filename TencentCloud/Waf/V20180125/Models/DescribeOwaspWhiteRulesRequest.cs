@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOwaspWhiteRulesRequest : AbstractModel
+    public class DescribeOwaspWhiteRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要查询的域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 分页分页，默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页容量，默认为10
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 排序的字段，支持CreateTime：新建时间、UpdateTime：修改时间
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// 排序方式，支持asc、desc
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 筛选条件，支持RuleId：加白规则ID、 Name：规则名称、RuleType：加白的规则类型、Status：规则开关状态、ValidStatus：规则生效状态、TimerType：生效方式、ID：具体的加白id，根据RuleType来判断是规则id还是类型id
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public FiltersItemNew[] Filters{ get; set; }
 
 

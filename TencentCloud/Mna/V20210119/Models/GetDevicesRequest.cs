@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDevicesRequest : AbstractModel
+    public class GetDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 搜索设备的关键字（ID或者设备名），为空时匹配所有设备
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 1:自有设备；
         /// 2:三方设备
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public long? DeviceType{ get; set; }
 
 

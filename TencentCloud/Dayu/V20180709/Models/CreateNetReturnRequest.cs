@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNetReturnRequest : AbstractModel
+    public class CreateNetReturnRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大禹子产品代号（net表示高防IP专业版）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 资源实例ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

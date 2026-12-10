@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRotationPasswordRequest : AbstractModel
+    public class DeleteRotationPasswordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，格式如：cdb-c1nl9rpv，与云数据库控制台页面中显示的实例 ID 相同
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 关闭密码轮转的实例账户名,例如root
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 关闭密码轮转的实例账户域名，例如%
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 关闭密码轮转后实例账户的最新密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 传入不为空则对密码进行了加密处理
         /// </summary>
-        [JsonProperty("EncryptMethod")]
+        [Newtonsoft.Json.JsonProperty("EncryptMethod")]
         public string EncryptMethod{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcGeoIpPolicyNew : AbstractModel
+    public class CcGeoIpPolicyNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略Id
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// IP地址
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 协议，可取值HTTP，HTTPS
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 用户动作，drop或alg
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 地域类型，分为china, oversea与customized
         /// </summary>
-        [JsonProperty("RegionType")]
+        [Newtonsoft.Json.JsonProperty("RegionType")]
         public string RegionType{ get; set; }
 
         /// <summary>
         /// 用户选择封禁的地域ID列表
         /// </summary>
-        [JsonProperty("AreaList")]
+        [Newtonsoft.Json.JsonProperty("AreaList")]
         public ulong?[] AreaList{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

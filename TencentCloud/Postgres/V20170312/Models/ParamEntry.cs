@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamEntry : AbstractModel
+    public class ParamEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 修改参数值。入参均以字符串形式传递，例如：小数”0.1“、整数”1000“、枚举”replica“
         /// </summary>
-        [JsonProperty("ExpectedValue")]
+        [Newtonsoft.Json.JsonProperty("ExpectedValue")]
         public string ExpectedValue{ get; set; }
 
 

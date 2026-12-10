@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventFrame : AbstractModel
+    public class EventFrame : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>绝对路径</p>
         /// </summary>
-        [JsonProperty("AbsPath")]
+        [Newtonsoft.Json.JsonProperty("AbsPath")]
         public string AbsPath{ get; set; }
 
         /// <summary>
         /// <p>列号</p>
         /// </summary>
-        [JsonProperty("ColNo")]
+        [Newtonsoft.Json.JsonProperty("ColNo")]
         public long? ColNo{ get; set; }
 
         /// <summary>
         /// <p>文件名</p>
         /// </summary>
-        [JsonProperty("Filename")]
+        [Newtonsoft.Json.JsonProperty("Filename")]
         public string Filename{ get; set; }
 
         /// <summary>
         /// <p>函数名</p>
         /// </summary>
-        [JsonProperty("Function")]
+        [Newtonsoft.Json.JsonProperty("Function")]
         public string Function{ get; set; }
 
         /// <summary>
         /// <p>行号</p>
         /// </summary>
-        [JsonProperty("LineNo")]
+        [Newtonsoft.Json.JsonProperty("LineNo")]
         public long? LineNo{ get; set; }
 
         /// <summary>
         /// <p>是否应用内 0/1</p>
         /// </summary>
-        [JsonProperty("InApp")]
+        [Newtonsoft.Json.JsonProperty("InApp")]
         public long? InApp{ get; set; }
 
         /// <summary>
         /// <p>模块</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>包名</p>
         /// </summary>
-        [JsonProperty("Package")]
+        [Newtonsoft.Json.JsonProperty("Package")]
         public string Package{ get; set; }
 
         /// <summary>
         /// <p>栈层级</p>
         /// </summary>
-        [JsonProperty("StackLevel")]
+        [Newtonsoft.Json.JsonProperty("StackLevel")]
         public long? StackLevel{ get; set; }
 
 

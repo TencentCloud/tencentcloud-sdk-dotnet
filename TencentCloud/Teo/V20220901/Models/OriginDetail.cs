@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginDetail : AbstractModel
+    public class OriginDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>SPACE：源站卸载，当前仅白名单开放；</li>
         /// <li>LB：负载均衡，当前仅白名单开放。</li>
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
@@ -47,25 +45,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>当 OriginType = LB 时，该参数请填写负载均衡实例 ID，该功能当前仅白名单开放；如果引用了其它站点的负载均衡，格式为{负载均衡 ID}@{ZoneID}。例如：lb-2rxpamcyqfzg@zone-38moq1z10wwwy</li>
         /// <li>当 OriginType = SPACE 时，该参数请填写源站卸载空间 ID，该功能当前仅白名单开放。</li>
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public string Origin{ get; set; }
 
         /// <summary>
         /// 备用源站组 ID，该参数仅在 OriginType = ORIGIN_GROUP 且配置了备源站组时会生效。
         /// </summary>
-        [JsonProperty("BackupOrigin")]
+        [Newtonsoft.Json.JsonProperty("BackupOrigin")]
         public string BackupOrigin{ get; set; }
 
         /// <summary>
         /// 主源源站组名称，当 OriginType = ORIGIN_GROUP 时该参数会返回值。
         /// </summary>
-        [JsonProperty("OriginGroupName")]
+        [Newtonsoft.Json.JsonProperty("OriginGroupName")]
         public string OriginGroupName{ get; set; }
 
         /// <summary>
         /// 备用源站组名称，该参数仅当 OriginType = ORIGIN_GROUP 且配置了备用源站组时会生效。
         /// </summary>
-        [JsonProperty("BackOriginGroupName")]
+        [Newtonsoft.Json.JsonProperty("BackOriginGroupName")]
         public string BackOriginGroupName{ get; set; }
 
         /// <summary>
@@ -74,40 +72,40 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>off：不使用私有鉴权。</li>
         /// 不填写，默认值为 off。
         /// </summary>
-        [JsonProperty("PrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("PrivateAccess")]
         public string PrivateAccess{ get; set; }
 
         /// <summary>
         /// 私有鉴权使用参数，该参数仅当源站类型 PrivateAccess = on 时会生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateParameters")]
+        [Newtonsoft.Json.JsonProperty("PrivateParameters")]
         public PrivateParameter[] PrivateParameters{ get; set; }
 
         /// <summary>
         /// 当前配置的回源 HOST 头。
         /// </summary>
-        [JsonProperty("HostHeader")]
+        [Newtonsoft.Json.JsonProperty("HostHeader")]
         public string HostHeader{ get; set; }
 
         /// <summary>
         /// MO 子应用 ID
         /// </summary>
-        [JsonProperty("VodeoSubAppId")]
+        [Newtonsoft.Json.JsonProperty("VodeoSubAppId")]
         [System.Obsolete]
         public long? VodeoSubAppId{ get; set; }
 
         /// <summary>
         /// MO 分发范围，取值有： <li>All：全部</li> <li>Bucket：存储桶</li>
         /// </summary>
-        [JsonProperty("VodeoDistributionRange")]
+        [Newtonsoft.Json.JsonProperty("VodeoDistributionRange")]
         [System.Obsolete]
         public string VodeoDistributionRange{ get; set; }
 
         /// <summary>
         /// MO 存储桶 ID，分发范围(DistributionRange)为存储桶(Bucket)时必填
         /// </summary>
-        [JsonProperty("VodeoBucketId")]
+        [Newtonsoft.Json.JsonProperty("VodeoBucketId")]
         [System.Obsolete]
         public string VodeoBucketId{ get; set; }
 
@@ -115,13 +113,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 云点播回源范围，当 OriginType = VOD 时该参数会返回值。取值有:<li>all：当前源站对应的云点播应用内所有文件，默认值为 all；</li> <li>bucket：当前源站对应的云点播应用下指定某一个存储桶内的文件。通过参数 VodBucketId 来指定存储桶。
         /// </li>
         /// </summary>
-        [JsonProperty("VodOriginScope")]
+        [Newtonsoft.Json.JsonProperty("VodOriginScope")]
         public string VodOriginScope{ get; set; }
 
         /// <summary>
         /// 云点播存储桶 ID，该参数当 OriginType = VOD 且 VodOriginScope = bucket 时必填。数据来源：云点播专业版应用下存储桶的存储 ID 。
         /// </summary>
-        [JsonProperty("VodBucketId")]
+        [Newtonsoft.Json.JsonProperty("VodBucketId")]
         public string VodBucketId{ get; set; }
 
 

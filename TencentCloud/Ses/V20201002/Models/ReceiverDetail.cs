@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReceiverDetail : AbstractModel
+    public class ReceiverDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 收件人地址
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 模板参数
         /// </summary>
-        [JsonProperty("TemplateData")]
+        [Newtonsoft.Json.JsonProperty("TemplateData")]
         public string TemplateData{ get; set; }
 
         /// <summary>
         /// 无效原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 1:有效，2:无效
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 收件人地址id
         /// </summary>
-        [JsonProperty("EmailId")]
+        [Newtonsoft.Json.JsonProperty("EmailId")]
         public ulong? EmailId{ get; set; }
 
 

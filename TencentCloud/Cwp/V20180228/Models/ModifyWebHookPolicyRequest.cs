@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWebHookPolicyRequest : AbstractModel
+    public class ModifyWebHookPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 事件类型
         /// </summary>
-        [JsonProperty("Events")]
+        [Newtonsoft.Json.JsonProperty("Events")]
         public WebHookEventKv[] Events{ get; set; }
 
         /// <summary>
         /// 主机范围
         /// </summary>
-        [JsonProperty("HostLabels")]
+        [Newtonsoft.Json.JsonProperty("HostLabels")]
         public WebHookHostLabel[] HostLabels{ get; set; }
 
         /// <summary>
         /// 接收人
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public WebHookReceiver[] Receivers{ get; set; }
 
         /// <summary>
         /// 格式 0text 1json
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public long? Format{ get; set; }
 
         /// <summary>
         /// 自定义透传字段
         /// </summary>
-        [JsonProperty("CustomFields")]
+        [Newtonsoft.Json.JsonProperty("CustomFields")]
         public WebHookCustomField[] CustomFields{ get; set; }
 
         /// <summary>
         /// 是否启用[1:禁用|0:启用]
         /// </summary>
-        [JsonProperty("IsDisabled")]
+        [Newtonsoft.Json.JsonProperty("IsDisabled")]
         public long? IsDisabled{ get; set; }
 
         /// <summary>
         /// 主机列表
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
         /// <summary>
         /// 需排除的机器列表	
         /// </summary>
-        [JsonProperty("ExcludedQuuids")]
+        [Newtonsoft.Json.JsonProperty("ExcludedQuuids")]
         public string[] ExcludedQuuids{ get; set; }
 
         /// <summary>
         /// 推送语言类型，中文zh，英文en
         /// </summary>
-        [JsonProperty("MsgLanguage")]
+        [Newtonsoft.Json.JsonProperty("MsgLanguage")]
         public string MsgLanguage{ get; set; }
 
 

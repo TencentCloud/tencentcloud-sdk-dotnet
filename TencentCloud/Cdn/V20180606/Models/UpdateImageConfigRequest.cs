@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateImageConfigRequest : AbstractModel
+    public class UpdateImageConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// WebpAdapter配置项
         /// </summary>
-        [JsonProperty("WebpAdapter")]
+        [Newtonsoft.Json.JsonProperty("WebpAdapter")]
         public WebpAdapter WebpAdapter{ get; set; }
 
         /// <summary>
         /// TpgAdapter配置项
         /// </summary>
-        [JsonProperty("TpgAdapter")]
+        [Newtonsoft.Json.JsonProperty("TpgAdapter")]
         public TpgAdapter TpgAdapter{ get; set; }
 
         /// <summary>
         /// GuetzliAdapter配置项
         /// </summary>
-        [JsonProperty("GuetzliAdapter")]
+        [Newtonsoft.Json.JsonProperty("GuetzliAdapter")]
         public GuetzliAdapter GuetzliAdapter{ get; set; }
 
         /// <summary>
         /// AvifAdapter配置项
         /// </summary>
-        [JsonProperty("AvifAdapter")]
+        [Newtonsoft.Json.JsonProperty("AvifAdapter")]
         public AvifAdapter AvifAdapter{ get; set; }
 
 

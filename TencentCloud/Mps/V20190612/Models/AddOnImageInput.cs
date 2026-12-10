@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddOnImageInput : AbstractModel
+    public class AddOnImageInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>图片类型。</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>图片路径。</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public MediaInputInfo Image{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrModifyCloudNativeAPIGatewayIPRestrictionRequest : AbstractModel
+    public class CreateOrModifyCloudNativeAPIGatewayIPRestrictionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cidr｜ip
         /// </summary>
-        [JsonProperty("AddressList")]
+        [Newtonsoft.Json.JsonProperty("AddressList")]
         public string[] AddressList{ get; set; }
 
         /// <summary>
         /// 是否启用插件
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 网关ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 访问控制类型：whiteList｜blackList
         /// </summary>
-        [JsonProperty("RestrictionType")]
+        [Newtonsoft.Json.JsonProperty("RestrictionType")]
         public string RestrictionType{ get; set; }
 
         /// <summary>
         /// 路由或服务的id
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// 访问控制插件绑定的资源类型：route|service
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncCompareAbstractInfo : AbstractModel
+    public class IncCompareAbstractInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 增量起始位点
         /// </summary>
-        [JsonProperty("StartPosition")]
+        [Newtonsoft.Json.JsonProperty("StartPosition")]
         public string StartPosition{ get; set; }
 
         /// <summary>
         /// 增量当前位点
         /// </summary>
-        [JsonProperty("CurrentPosition")]
+        [Newtonsoft.Json.JsonProperty("CurrentPosition")]
         public string CurrentPosition{ get; set; }
 
         /// <summary>
         /// 已校验行数
         /// </summary>
-        [JsonProperty("CheckedRecord")]
+        [Newtonsoft.Json.JsonProperty("CheckedRecord")]
         public ulong? CheckedRecord{ get; set; }
 
         /// <summary>
         /// 不一致行数
         /// </summary>
-        [JsonProperty("DiffRecord")]
+        [Newtonsoft.Json.JsonProperty("DiffRecord")]
         public ulong? DiffRecord{ get; set; }
 
         /// <summary>
         /// 不一致表的数量
         /// </summary>
-        [JsonProperty("DiffTable")]
+        [Newtonsoft.Json.JsonProperty("DiffTable")]
         public ulong? DiffTable{ get; set; }
 
 

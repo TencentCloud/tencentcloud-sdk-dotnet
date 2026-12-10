@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppPluginConfig : AbstractModel
+    public class AppPluginConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基于发布应用创建插件的应用ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
 

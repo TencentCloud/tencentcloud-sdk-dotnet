@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EipConfigOut : AbstractModel
+    public class EipConfigOut : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否是固定IP，["ENABLE","DISABLE"]
         /// </summary>
-        [JsonProperty("EipStatus")]
+        [Newtonsoft.Json.JsonProperty("EipStatus")]
         public string EipStatus{ get; set; }
 
         /// <summary>
         /// IP列表
         /// </summary>
-        [JsonProperty("EipAddress")]
+        [Newtonsoft.Json.JsonProperty("EipAddress")]
         public string[] EipAddress{ get; set; }
 
 

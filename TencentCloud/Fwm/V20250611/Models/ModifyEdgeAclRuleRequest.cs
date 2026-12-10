@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEdgeAclRuleRequest : AbstractModel
+    public class ModifyEdgeAclRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 要修改的规则，必须包含RuleId
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public EdgeAclRuleInfo Rule{ get; set; }
 
 

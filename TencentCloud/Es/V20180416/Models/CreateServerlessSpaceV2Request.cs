@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateServerlessSpaceV2Request : AbstractModel
+    public class CreateServerlessSpaceV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc信息
         /// </summary>
-        [JsonProperty("VpcInfo")]
+        [Newtonsoft.Json.JsonProperty("VpcInfo")]
         public VpcInfo[] VpcInfo{ get; set; }
 
         /// <summary>
         /// 索引空间名
         /// </summary>
-        [JsonProperty("SpaceName")]
+        [Newtonsoft.Json.JsonProperty("SpaceName")]
         public string SpaceName{ get; set; }
 
         /// <summary>
         /// 空间名称
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 白名单列表
         /// </summary>
-        [JsonProperty("KibanaWhiteIpList")]
+        [Newtonsoft.Json.JsonProperty("KibanaWhiteIpList")]
         public string[] KibanaWhiteIpList{ get; set; }
 
         /// <summary>
         /// 空间id
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// 标签信息
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public TagInfo[] TagList{ get; set; }
 
 

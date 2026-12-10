@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpngwBandwidthData : AbstractModel
+    public class VpngwBandwidthData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 出带宽流量
         /// </summary>
-        [JsonProperty("OutBandwidth")]
+        [Newtonsoft.Json.JsonProperty("OutBandwidth")]
         public OutBandwidth OutBandwidth{ get; set; }
 
         /// <summary>
         /// 入带宽流量
         /// </summary>
-        [JsonProperty("InBandwidth")]
+        [Newtonsoft.Json.JsonProperty("InBandwidth")]
         public InBandwidth InBandwidth{ get; set; }
 
 

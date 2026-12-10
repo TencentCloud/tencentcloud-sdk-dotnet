@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tourism.V20230215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDrawResourceListRequest : AbstractModel
+    public class DescribeDrawResourceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// PageNumber
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// PageSize
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

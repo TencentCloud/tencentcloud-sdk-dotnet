@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaDiscoveryRuleDetail : AbstractModel
+    public class DspaDiscoveryRuleDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 规则来源，取值：0 内置, 1 自定义
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
         /// <summary>
         /// RDB规则详情
         /// </summary>
-        [JsonProperty("RDBRules")]
+        [Newtonsoft.Json.JsonProperty("RDBRules")]
         public DspaDiscoveryRDBRules RDBRules{ get; set; }
 
         /// <summary>
         /// COS规则详情
         /// </summary>
-        [JsonProperty("COSRules")]
+        [Newtonsoft.Json.JsonProperty("COSRules")]
         public DspaDiscoveryCOSRules COSRules{ get; set; }
 
         /// <summary>
         /// 0关闭，1开启
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

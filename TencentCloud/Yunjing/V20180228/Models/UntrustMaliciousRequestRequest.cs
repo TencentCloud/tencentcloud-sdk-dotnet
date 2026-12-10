@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UntrustMaliciousRequestRequest : AbstractModel
+    public class UntrustMaliciousRequestRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 受信任记录ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

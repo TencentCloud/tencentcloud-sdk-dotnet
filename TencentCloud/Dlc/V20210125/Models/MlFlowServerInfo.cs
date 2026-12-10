@@ -17,174 +17,172 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MlFlowServerInfo : AbstractModel
+    public class MlFlowServerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>MLflow 实例的 ID</p>
         /// </summary>
-        [JsonProperty("ServerId")]
+        [Newtonsoft.Json.JsonProperty("ServerId")]
         public string ServerId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
         /// <p>资源分区 ID</p>
         /// </summary>
-        [JsonProperty("ResourcePartitionId")]
+        [Newtonsoft.Json.JsonProperty("ResourcePartitionId")]
         public string ResourcePartitionId{ get; set; }
 
         /// <summary>
         /// <p>资源包名</p>
         /// </summary>
-        [JsonProperty("ResourcePartitionName")]
+        [Newtonsoft.Json.JsonProperty("ResourcePartitionName")]
         public string ResourcePartitionName{ get; set; }
 
         /// <summary>
         /// <p>资源组（逻辑队列名，可选）</p>
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// <p>集群内MLflow访问地址。用于训练作业上报 metrics</p>
         /// </summary>
-        [JsonProperty("TrackingUri")]
+        [Newtonsoft.Json.JsonProperty("TrackingUri")]
         public string TrackingUri{ get; set; }
 
         /// <summary>
         /// <p>集群外访问地址（Ingress URL）</p>
         /// </summary>
-        [JsonProperty("UiUrl")]
+        [Newtonsoft.Json.JsonProperty("UiUrl")]
         public string UiUrl{ get; set; }
 
         /// <summary>
         /// <p>状态：CREATED / CREATING / RUNNING / FAILED / STOPPED</p><p>枚举值：</p><ul><li>CREATED： 已创建</li><li>CREATING： 创建中</li><li>RUNNING： 运行中</li><li>FAILED： 失败</li><li>STOPPED： 已停止</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>仅失败时展示错误信息</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>MLflow 镜像地址</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>存储配置 JSON，具体结构按 storageMode 解释（cos / cfs / local）</p>
         /// </summary>
-        [JsonProperty("StorageConfig")]
+        [Newtonsoft.Json.JsonProperty("StorageConfig")]
         public string StorageConfig{ get; set; }
 
         /// <summary>
         /// <p>存储模式</p><p>枚举值：</p><ul><li>cos： cos 对象存储</li><li>cfs： cfs 文件系统存储</li></ul>
         /// </summary>
-        [JsonProperty("StorageMode")]
+        [Newtonsoft.Json.JsonProperty("StorageMode")]
         public string StorageMode{ get; set; }
 
         /// <summary>
         /// <p>启动参数（用户自定义；null = 默认命令，编辑弹窗预填用）</p>
         /// </summary>
-        [JsonProperty("ServerArgs")]
+        [Newtonsoft.Json.JsonProperty("ServerArgs")]
         public string ServerArgs{ get; set; }
 
         /// <summary>
         /// <p>描述信息（纯文本；null = 未填写）</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>创建者 UIN</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>创建人子账号 UIN（实际提交者，存量数据可能为空）</p>
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// <p>创建人子账号名称（CAM 动态回填，非持久化；查询失败时为空）</p>
         /// </summary>
-        [JsonProperty("SubAccountName")]
+        [Newtonsoft.Json.JsonProperty("SubAccountName")]
         public string SubAccountName{ get; set; }
 
         /// <summary>
         /// <p>创建时间（epoch 毫秒）</p><p>单位：毫秒</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间（epoch 毫秒）</p><p>单位：毫秒</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>资源配置 JSON</p>
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public string ResourceConfig{ get; set; }
 
         /// <summary>
         /// <p>标签列表（TagKey-TagValue）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>最近一次成功探测 Deployment 的时间（epoch millis，Neutrino 透传）；NULL=尚未成功探测过。</p>
         /// </summary>
-        [JsonProperty("LastProbeSuccessTime")]
+        [Newtonsoft.Json.JsonProperty("LastProbeSuccessTime")]
         public long? LastProbeSuccessTime{ get; set; }
 
         /// <summary>
         /// <p>最近一次成功探测后的连续失败次数（&gt;0 表示当前 Status 可能过期）</p>
         /// </summary>
-        [JsonProperty("ConsecutiveProbeFailures")]
+        [Newtonsoft.Json.JsonProperty("ConsecutiveProbeFailures")]
         public long? ConsecutiveProbeFailures{ get; set; }
 
         /// <summary>
         /// <p>最近一次探测失败原因（Neutrino 透传，仅诊断展示）</p>
         /// </summary>
-        [JsonProperty("LastProbeError")]
+        [Newtonsoft.Json.JsonProperty("LastProbeError")]
         public string LastProbeError{ get; set; }
 
         /// <summary>
         /// <p>关联训练实例总数（ray-nexus 侧统计，仅 ListMlflowServers 返回；详情/监控请用 QueryMlFlowServerInstanceStats）</p>
         /// </summary>
-        [JsonProperty("TotalInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("TotalInstanceCount")]
         public long? TotalInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>关联的运行中（RUNNING）训练实例数（仅 ListMlflowServers 返回；详情/监控请用 QueryMlflowServerInstanceStats）</p>
         /// </summary>
-        [JsonProperty("RunningInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("RunningInstanceCount")]
         public long? RunningInstanceCount{ get; set; }
 
 

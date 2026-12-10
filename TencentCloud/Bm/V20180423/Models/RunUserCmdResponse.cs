@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunUserCmdResponse : AbstractModel
+    public class RunUserCmdResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 运行成功的任务信息列表
         /// </summary>
-        [JsonProperty("SuccessTaskInfoSet")]
+        [Newtonsoft.Json.JsonProperty("SuccessTaskInfoSet")]
         public SuccessTaskInfo[] SuccessTaskInfoSet{ get; set; }
 
         /// <summary>
         /// 运行失败的任务信息列表
         /// </summary>
-        [JsonProperty("FailedTaskInfoSet")]
+        [Newtonsoft.Json.JsonProperty("FailedTaskInfoSet")]
         public FailedTaskInfo[] FailedTaskInfoSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

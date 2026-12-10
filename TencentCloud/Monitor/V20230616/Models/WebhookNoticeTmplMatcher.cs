@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebhookNoticeTmplMatcher : AbstractModel
+    public class WebhookNoticeTmplMatcher : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 匹配状态 Invalid; Trigger 告警触发; Recovery 告警恢复
         /// </summary>
-        [JsonProperty("MatchingStatus")]
+        [Newtonsoft.Json.JsonProperty("MatchingStatus")]
         public string[] MatchingStatus{ get; set; }
 
         /// <summary>
         /// 自定义Webhook内容模板
         /// </summary>
-        [JsonProperty("Template")]
+        [Newtonsoft.Json.JsonProperty("Template")]
         public WebhookNoticeTmpl Template{ get; set; }
 
 

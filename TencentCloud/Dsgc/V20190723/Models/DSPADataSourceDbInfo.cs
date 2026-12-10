@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DSPADataSourceDbInfo : AbstractModel
+    public class DSPADataSourceDbInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
 

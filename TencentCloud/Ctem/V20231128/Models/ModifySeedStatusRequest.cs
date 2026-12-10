@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySeedStatusRequest : AbstractModel
+    public class ModifySeedStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 是否可信
         /// </summary>
-        [JsonProperty("IsValid")]
+        [Newtonsoft.Json.JsonProperty("IsValid")]
         public bool? IsValid{ get; set; }
 
 

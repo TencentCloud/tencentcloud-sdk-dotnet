@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioTrackItem : AbstractModel
+    public class AudioTrackItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>其他媒体文件的下载 URL。</li>
         /// 注意：当使用其他媒体文件的下载 URL 作为素材来源，且开启了访问控制（如防盗链）时，需要在 URL 携带访问控制参数（如防盗链签名）。
         /// </summary>
-        [JsonProperty("SourceMedia")]
+        [Newtonsoft.Json.JsonProperty("SourceMedia")]
         public string SourceMedia{ get; set; }
 
         /// <summary>
         /// 音频片段取自素材文件的起始时间，单位为秒。0 表示从素材开始位置截取。默认为0。
         /// </summary>
-        [JsonProperty("SourceMediaStartTime")]
+        [Newtonsoft.Json.JsonProperty("SourceMediaStartTime")]
         public float? SourceMediaStartTime{ get; set; }
 
         /// <summary>
         /// 音频片段的时长，单位为秒。默认和素材本身长度一致，表示截取全部素材。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
@@ -50,13 +48,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当 TargetDuration 不填或填0时，表示目标时长和 Duration 一致；</li>
         /// <li>当 TargetDuration 取大于0的值时，将对音频片段做快进或慢放等处理，使得输出片段的时长等于 TargetDuration。</li>
         /// </summary>
-        [JsonProperty("TargetDuration")]
+        [Newtonsoft.Json.JsonProperty("TargetDuration")]
         public float? TargetDuration{ get; set; }
 
         /// <summary>
         /// 对音频片段进行的操作，如音量调节等。
         /// </summary>
-        [JsonProperty("AudioOperations")]
+        [Newtonsoft.Json.JsonProperty("AudioOperations")]
         public AudioTransform[] AudioOperations{ get; set; }
 
 

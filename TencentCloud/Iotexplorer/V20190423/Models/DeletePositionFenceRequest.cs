@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePositionFenceRequest : AbstractModel
+    public class DeletePositionFenceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 位置空间Id
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// 围栏Id
         /// </summary>
-        [JsonProperty("FenceId")]
+        [Newtonsoft.Json.JsonProperty("FenceId")]
         public long? FenceId{ get; set; }
 
 

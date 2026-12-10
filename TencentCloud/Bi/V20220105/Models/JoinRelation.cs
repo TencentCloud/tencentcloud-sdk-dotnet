@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JoinRelation : AbstractModel
+    public class JoinRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表关联关系id,前端使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JoinId")]
+        [Newtonsoft.Json.JsonProperty("JoinId")]
         public string JoinId{ get; set; }
 
         /// <summary>
         /// 原表节点id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceTableNodeId")]
+        [Newtonsoft.Json.JsonProperty("SourceTableNodeId")]
         public string SourceTableNodeId{ get; set; }
 
         /// <summary>
         /// 目标表节点id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetTableNodeId")]
+        [Newtonsoft.Json.JsonProperty("TargetTableNodeId")]
         public string TargetTableNodeId{ get; set; }
 
         /// <summary>
         /// 多表关联的关联类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JoinType")]
+        [Newtonsoft.Json.JsonProperty("JoinType")]
         public string JoinType{ get; set; }
 
         /// <summary>
         /// 多表关联的字段列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public JoinRelationField[] Fields{ get; set; }
 
 

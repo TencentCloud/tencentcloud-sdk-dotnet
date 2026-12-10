@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIAnalysisRobotInfoRequest : AbstractModel
+    public class DescribeAIAnalysisRobotInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>接入类型，0/不传入：企业微信url配置接入 1:企业微信扫码接入 2:微信扫码接入 3:QQ 账密接入 4:飞书 账密接入 5:钉钉 账密接入</p>
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public long? AccessType{ get; set; }
 
         /// <summary>
         /// <p>QQ/飞书/钉钉 创建Bot账号ID</p>
         /// </summary>
-        [JsonProperty("AccountId")]
+        [Newtonsoft.Json.JsonProperty("AccountId")]
         public string AccountId{ get; set; }
 
         /// <summary>
         /// <p>QQ/飞书/钉钉 创建Bot密钥</p>
         /// </summary>
-        [JsonProperty("Secret")]
+        [Newtonsoft.Json.JsonProperty("Secret")]
         public string Secret{ get; set; }
 
         /// <summary>
         /// <p>预设机器人名称，为空时则后台生成</p>
         /// </summary>
-        [JsonProperty("BotName")]
+        [Newtonsoft.Json.JsonProperty("BotName")]
         public string BotName{ get; set; }
 
 

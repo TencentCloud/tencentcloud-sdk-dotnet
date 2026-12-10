@@ -17,124 +17,122 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OfflineInstance : AbstractModel
+    public class OfflineInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建账号sub uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public string CreateUin{ get; set; }
 
         /// <summary>
         /// 操作账号sub uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperatorUin")]
+        [Newtonsoft.Json.JsonProperty("OperatorUin")]
         public string OperatorUin{ get; set; }
 
         /// <summary>
         /// 主账号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// 账号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// 任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 数据时间
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// 下发时间
         /// </summary>
-        [JsonProperty("IssueId")]
+        [Newtonsoft.Json.JsonProperty("IssueId")]
         public string IssueId{ get; set; }
 
         /// <summary>
         /// 下发资源组id，非传入项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InlongTaskId")]
+        [Newtonsoft.Json.JsonProperty("InlongTaskId")]
         public string InlongTaskId{ get; set; }
 
         /// <summary>
         /// 资源组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroup")]
         public string ResourceGroup{ get; set; }
 
         /// <summary>
         /// 任务类型(1 调试运行,2 调度执行)
         /// </summary>
-        [JsonProperty("TaskRunType")]
+        [Newtonsoft.Json.JsonProperty("TaskRunType")]
         public ulong? TaskRunType{ get; set; }
 
         /// <summary>
         /// 实例状态 EVENT_LISTENING|DEPENDENCE|BEFORE_ASPECT|ALLOCATED|LAUNCHED|KILL|SNAP_STATE_SAVING|ISSUED|RUNNING|AFTER_ASPECT|PENDING|KILLING|FINAL_STATE_SAVING|FAILED|KILL_FAILED| COMPLETED|EXPIRED|KILL_EXPIRED|DELETED
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 最后更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 唯一key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
 

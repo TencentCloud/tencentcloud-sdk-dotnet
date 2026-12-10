@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CountryAreaMap : AbstractModel
+    public class CountryAreaMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 国家名称。
         /// </summary>
-        [JsonProperty("NationCountryName")]
+        [Newtonsoft.Json.JsonProperty("NationCountryName")]
         public string NationCountryName{ get; set; }
 
         /// <summary>
         /// 国家编码。
         /// </summary>
-        [JsonProperty("NationCountryInnerCode")]
+        [Newtonsoft.Json.JsonProperty("NationCountryInnerCode")]
         public string NationCountryInnerCode{ get; set; }
 
         /// <summary>
         /// 地区名称。
         /// </summary>
-        [JsonProperty("GeographicalZoneName")]
+        [Newtonsoft.Json.JsonProperty("GeographicalZoneName")]
         public string GeographicalZoneName{ get; set; }
 
         /// <summary>
         /// 地区编码。
         /// </summary>
-        [JsonProperty("GeographicalZoneInnerCode")]
+        [Newtonsoft.Json.JsonProperty("GeographicalZoneInnerCode")]
         public string GeographicalZoneInnerCode{ get; set; }
 
         /// <summary>
         /// 大洲名称。
         /// </summary>
-        [JsonProperty("ContinentName")]
+        [Newtonsoft.Json.JsonProperty("ContinentName")]
         public string ContinentName{ get; set; }
 
         /// <summary>
         /// 大洲编码。
         /// </summary>
-        [JsonProperty("ContinentInnerCode")]
+        [Newtonsoft.Json.JsonProperty("ContinentInnerCode")]
         public string ContinentInnerCode{ get; set; }
 
         /// <summary>
         /// 标注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

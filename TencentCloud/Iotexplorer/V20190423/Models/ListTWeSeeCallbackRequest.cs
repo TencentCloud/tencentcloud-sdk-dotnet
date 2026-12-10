@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTWeSeeCallbackRequest : AbstractModel
+    public class ListTWeSeeCallbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页大小，范围 1-100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移量，范围 0-10000
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CachePrefresh : AbstractModel
+    public class CachePrefresh : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 缓存预刷新百分比，取值范围：1-99。
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public long? Percent{ get; set; }
 
 

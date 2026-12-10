@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DutyScheduleDetailsInfo : AbstractModel
+    public class DutyScheduleDetailsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 值班日期
         /// </summary>
-        [JsonProperty("Day")]
+        [Newtonsoft.Json.JsonProperty("Day")]
         public string Day{ get; set; }
 
         /// <summary>
         /// 值班信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duty")]
+        [Newtonsoft.Json.JsonProperty("Duty")]
         public Duty[] Duty{ get; set; }
 
 

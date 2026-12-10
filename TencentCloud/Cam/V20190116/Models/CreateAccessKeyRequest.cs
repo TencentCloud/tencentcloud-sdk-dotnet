@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccessKeyRequest : AbstractModel
+    public class CreateAccessKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定用户Uin，不填默认为当前用户创建访问密钥
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public ulong? TargetUin{ get; set; }
 
         /// <summary>
         /// 密钥描述，长度在1到1024之间，可包含大小写字符，数字以及特殊字符：=,.@:/-。 正则为：[\w+=,.@:/-]*。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

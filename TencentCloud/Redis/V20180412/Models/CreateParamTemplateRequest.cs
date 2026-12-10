@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateParamTemplateRequest : AbstractModel
+    public class CreateParamTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数模板名称。字符长度要求为[2,64]。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 参数模板描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 17：Redis 7.0 内存版（标准架构）。
         /// - 18：Redis 7.0 内存版（集群架构）。
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public ulong? ProductType{ get; set; }
 
         /// <summary>
         /// 源参数模板 ID。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 参数列表。
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public InstanceParam[] ParamList{ get; set; }
 
 

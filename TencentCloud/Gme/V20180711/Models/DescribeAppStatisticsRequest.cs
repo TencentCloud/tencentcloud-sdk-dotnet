@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppStatisticsRequest : AbstractModel
+    public class DescribeAppStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>GME应用ID</p>
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public ulong? BizId{ get; set; }
 
         /// <summary>
         /// <p>数据开始时间，东八区时间，格式: 年-月-日，如: 2018-07-13</p>
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// <p>数据结束时间，东八区时间，格式: 年-月-日，如: 2018-07-13</p>
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// <p>要查询的服务列表，取值：RealTimeSpeech/VoiceMessage/VoiceFilter/SpeechToText</p>
         /// </summary>
-        [JsonProperty("Services")]
+        [Newtonsoft.Json.JsonProperty("Services")]
         public string[] Services{ get; set; }
 
 

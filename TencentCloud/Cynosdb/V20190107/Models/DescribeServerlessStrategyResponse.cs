@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServerlessStrategyResponse : AbstractModel
+    public class DescribeServerlessStrategyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cpu负载为 0 时持续多久（秒）发起自动暂停
         /// </summary>
-        [JsonProperty("AutoPauseDelay")]
+        [Newtonsoft.Json.JsonProperty("AutoPauseDelay")]
         public long? AutoPauseDelay{ get; set; }
 
         /// <summary>
         /// cpu负载超过当前规格核数时，持续多久（秒）发起自动扩容
         /// </summary>
-        [JsonProperty("AutoScaleUpDelay")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleUpDelay")]
         public long? AutoScaleUpDelay{ get; set; }
 
         /// <summary>
         /// cpu 负载低于低一级规格核数时，持续多久（秒）发起自动缩容
         /// </summary>
-        [JsonProperty("AutoScaleDownDelay")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleDownDelay")]
         public long? AutoScaleDownDelay{ get; set; }
 
         /// <summary>
@@ -47,31 +45,31 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// yes
         /// no
         /// </summary>
-        [JsonProperty("AutoPause")]
+        [Newtonsoft.Json.JsonProperty("AutoPause")]
         public string AutoPause{ get; set; }
 
         /// <summary>
         /// 集群是否允许向上扩容，可选范围<li>yes</li><li>no</li>
         /// </summary>
-        [JsonProperty("AutoScaleUp")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleUp")]
         public string AutoScaleUp{ get; set; }
 
         /// <summary>
         /// 集群是否允许向下缩容，可选范围<li>yes</li><li>no</li>
         /// </summary>
-        [JsonProperty("AutoScaleDown")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleDown")]
         public string AutoScaleDown{ get; set; }
 
         /// <summary>
         /// 是否开启归档，可选范围<li>yes</li><li>no</li>默认值:yes
         /// </summary>
-        [JsonProperty("AutoArchive")]
+        [Newtonsoft.Json.JsonProperty("AutoArchive")]
         public string AutoArchive{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

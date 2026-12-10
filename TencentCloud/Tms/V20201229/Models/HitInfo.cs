@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tms.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HitInfo : AbstractModel
+    public class HitInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标识模型命中还是关键词命中
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 命中关键词
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 自定义词库名称
         /// </summary>
-        [JsonProperty("LibName")]
+        [Newtonsoft.Json.JsonProperty("LibName")]
         public string LibName{ get; set; }
 
         /// <summary>
         /// 位置信息
         /// </summary>
-        [JsonProperty("Positions")]
+        [Newtonsoft.Json.JsonProperty("Positions")]
         public Positions[] Positions{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchEvent : AbstractModel
+    public class SearchEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>查询场景。例如：查询航班、查询库存等。</p>
         /// </summary>
-        [JsonProperty("SearchScene")]
+        [Newtonsoft.Json.JsonProperty("SearchScene")]
         public string SearchScene{ get; set; }
 
         /// <summary>
         /// <p>查询参数。查询时输入的参数。</p>
         /// </summary>
-        [JsonProperty("SearchParam")]
+        [Newtonsoft.Json.JsonProperty("SearchParam")]
         public string SearchParam{ get; set; }
 
         /// <summary>
         /// <p>上一个网页URL</p>
         /// </summary>
-        [JsonProperty("ReferPageUrl")]
+        [Newtonsoft.Json.JsonProperty("ReferPageUrl")]
         public string ReferPageUrl{ get; set; }
 
         /// <summary>
         /// <p>游客账号ID</p>
         /// </summary>
-        [JsonProperty("GuestId")]
+        [Newtonsoft.Json.JsonProperty("GuestId")]
         public string GuestId{ get; set; }
 
         /// <summary>
         /// <p>与RCE-PRO约定的定制化信息。为K:V 格式的对象数组。<br>示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

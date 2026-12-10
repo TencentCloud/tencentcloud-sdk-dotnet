@@ -17,315 +17,313 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterInstancesInfo : AbstractModel
+    public class ClusterInstancesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID号</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>标题</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ftitle")]
+        [Newtonsoft.Json.JsonProperty("Ftitle")]
         [System.Obsolete]
         public string Ftitle{ get; set; }
 
         /// <summary>
         /// <p>集群名</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>地域ID</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// <p>地区ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>用户APPID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>用户UIN</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>项目Id</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>集群VPCID</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public long? VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网ID</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public long? SubnetId{ get; set; }
 
         /// <summary>
         /// <p>实例的状态码。取值范围：</p><li>2：表示集群运行中。</li><li>3：表示集群创建中。</li><li>4：表示集群扩容中。</li><li>5：表示集群增加router节点中。</li><li>6：表示集群安装组件中。</li><li>7：表示集群执行命令中。</li><li>8：表示重启服务中。</li><li>9：表示进入维护中。</li><li>10：表示服务暂停中。</li><li>11：表示退出维护中。</li><li>12：表示退出暂停中。</li><li>13：表示配置下发中。</li><li>14：表示销毁集群中。</li><li>15：表示销毁core节点中。</li><li>16：销毁task节点中。</li><li>17：表示销毁router节点中。</li><li>18：表示更改webproxy密码中。</li><li>19：表示集群隔离中。</li><li>20：表示集群冲正中。</li><li>21：表示集群回收中。</li><li>22：表示变配等待中。</li><li>23：表示集群已隔离。</li><li>24：表示缩容节点中。</li><li>33：表示集群等待退费中。</li><li>34：表示集群已退费。</li><li>301：表示创建失败。</li><li>302：表示扩容失败。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>添加时间</p>
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// <p>已经运行时间</p>
         /// </summary>
-        [JsonProperty("RunTime")]
+        [Newtonsoft.Json.JsonProperty("RunTime")]
         public string RunTime{ get; set; }
 
         /// <summary>
         /// <p>集群产品配置信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         [System.Obsolete]
         public EmrProductConfigOutter Config{ get; set; }
 
         /// <summary>
         /// <p>主节点外网IP</p>
         /// </summary>
-        [JsonProperty("MasterIp")]
+        [Newtonsoft.Json.JsonProperty("MasterIp")]
         public string MasterIp{ get; set; }
 
         /// <summary>
         /// <p>EMR版本</p>
         /// </summary>
-        [JsonProperty("EmrVersion")]
+        [Newtonsoft.Json.JsonProperty("EmrVersion")]
         public string EmrVersion{ get; set; }
 
         /// <summary>
         /// <p>收费类型</p>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public long? ChargeType{ get; set; }
 
         /// <summary>
         /// <p>交易版本</p>
         /// </summary>
-        [JsonProperty("TradeVersion")]
+        [Newtonsoft.Json.JsonProperty("TradeVersion")]
         public long? TradeVersion{ get; set; }
 
         /// <summary>
         /// <p>资源订单ID</p>
         /// </summary>
-        [JsonProperty("ResourceOrderId")]
+        [Newtonsoft.Json.JsonProperty("ResourceOrderId")]
         public long? ResourceOrderId{ get; set; }
 
         /// <summary>
         /// <p>是否计费集群</p>
         /// </summary>
-        [JsonProperty("IsTradeCluster")]
+        [Newtonsoft.Json.JsonProperty("IsTradeCluster")]
         public long? IsTradeCluster{ get; set; }
 
         /// <summary>
         /// <p>集群错误状态告警信息</p>
         /// </summary>
-        [JsonProperty("AlarmInfo")]
+        [Newtonsoft.Json.JsonProperty("AlarmInfo")]
         public string AlarmInfo{ get; set; }
 
         /// <summary>
         /// <p>是否采用新架构</p>
         /// </summary>
-        [JsonProperty("IsWoodpeckerCluster")]
+        [Newtonsoft.Json.JsonProperty("IsWoodpeckerCluster")]
         public long? IsWoodpeckerCluster{ get; set; }
 
         /// <summary>
         /// <p>元数据库信息</p>
         /// </summary>
-        [JsonProperty("MetaDb")]
+        [Newtonsoft.Json.JsonProperty("MetaDb")]
         public string MetaDb{ get; set; }
 
         /// <summary>
         /// <p>标签信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Hive元数据信息</p>
         /// </summary>
-        [JsonProperty("HiveMetaDb")]
+        [Newtonsoft.Json.JsonProperty("HiveMetaDb")]
         public string HiveMetaDb{ get; set; }
 
         /// <summary>
         /// <p>集群类型:EMR,CLICKHOUSE,DRUID</p>
         /// </summary>
-        [JsonProperty("ServiceClass")]
+        [Newtonsoft.Json.JsonProperty("ServiceClass")]
         public string ServiceClass{ get; set; }
 
         /// <summary>
         /// <p>集群所有节点的别名序列化</p>
         /// </summary>
-        [JsonProperty("AliasInfo")]
+        [Newtonsoft.Json.JsonProperty("AliasInfo")]
         public string AliasInfo{ get; set; }
 
         /// <summary>
         /// <p>集群版本Id</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public long? ProductId{ get; set; }
 
         /// <summary>
         /// <p>地区ID</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>场景名称</p>
         /// </summary>
-        [JsonProperty("SceneName")]
+        [Newtonsoft.Json.JsonProperty("SceneName")]
         public string SceneName{ get; set; }
 
         /// <summary>
         /// <p>场景化集群类型</p>
         /// </summary>
-        [JsonProperty("SceneServiceClass")]
+        [Newtonsoft.Json.JsonProperty("SceneServiceClass")]
         public string SceneServiceClass{ get; set; }
 
         /// <summary>
         /// <p>场景化EMR版本</p>
         /// </summary>
-        [JsonProperty("SceneEmrVersion")]
+        [Newtonsoft.Json.JsonProperty("SceneEmrVersion")]
         public string SceneEmrVersion{ get; set; }
 
         /// <summary>
         /// <p>场景化集群类型</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>vpc name</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>subnet name</p>
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// <p>集群依赖关系</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterExternalServiceInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterExternalServiceInfo")]
         public ClusterExternalServiceInfo[] ClusterExternalServiceInfo{ get; set; }
 
         /// <summary>
         /// <p>集群vpcid 字符串类型</p>
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// <p>子网id 字符串类型</p>
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// <p>节点信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopologyInfoList")]
+        [Newtonsoft.Json.JsonProperty("TopologyInfoList")]
         public TopologyInfo[] TopologyInfoList{ get; set; }
 
         /// <summary>
         /// <p>是否是跨AZ集群</p>
         /// </summary>
-        [JsonProperty("IsMultiZoneCluster")]
+        [Newtonsoft.Json.JsonProperty("IsMultiZoneCluster")]
         public bool? IsMultiZoneCluster{ get; set; }
 
         /// <summary>
         /// <p>是否开通异常节点自动补偿</p>
         /// </summary>
-        [JsonProperty("IsCvmReplace")]
+        [Newtonsoft.Json.JsonProperty("IsCvmReplace")]
         public bool? IsCvmReplace{ get; set; }
 
         /// <summary>
         /// <p>标题</p>
         /// </summary>
-        [JsonProperty("ClusterTitle")]
+        [Newtonsoft.Json.JsonProperty("ClusterTitle")]
         public string ClusterTitle{ get; set; }
 
         /// <summary>
         /// <p>集群产品配置信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigDetail")]
+        [Newtonsoft.Json.JsonProperty("ConfigDetail")]
         public EmrProductConfigDetail ConfigDetail{ get; set; }
 
         /// <summary>
         /// <p>集群绑定的文件系统数</p>
         /// </summary>
-        [JsonProperty("BindFileSystemNum")]
+        [Newtonsoft.Json.JsonProperty("BindFileSystemNum")]
         public long? BindFileSystemNum{ get; set; }
 
         /// <summary>
         /// <p>rss集群的绑定列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterRelationInfoList")]
+        [Newtonsoft.Json.JsonProperty("ClusterRelationInfoList")]
         public ClusterRelationMeta[] ClusterRelationInfoList{ get; set; }
 
         /// <summary>
         /// <p>Redis信息</p>
         /// </summary>
-        [JsonProperty("RedisId")]
+        [Newtonsoft.Json.JsonProperty("RedisId")]
         public string RedisId{ get; set; }
 
         /// <summary>
         /// <p>是否开启IO故障自愈</p>
         /// </summary>
-        [JsonProperty("IsIOHungSelfRecovery")]
+        [Newtonsoft.Json.JsonProperty("IsIOHungSelfRecovery")]
         public bool? IsIOHungSelfRecovery{ get; set; }
 
         /// <summary>
         /// <p>元数据信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaDBGroupInfo")]
+        [Newtonsoft.Json.JsonProperty("MetaDBGroupInfo")]
         public CustomMetaDBInfo[] MetaDBGroupInfo{ get; set; }
 
 

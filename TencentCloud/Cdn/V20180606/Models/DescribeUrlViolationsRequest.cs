@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUrlViolationsRequest : AbstractModel
+    public class DescribeUrlViolationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页查询偏移量，默认为 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页查询限制数目，默认为 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 指定的域名查询
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
 

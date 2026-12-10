@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePackageConsumeTasksRequest : AbstractModel
+    public class DescribePackageConsumeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页单页量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页的偏移量，第一页为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

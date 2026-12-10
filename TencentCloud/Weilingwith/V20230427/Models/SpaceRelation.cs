@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpaceRelation : AbstractModel
+    public class SpaceRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 构件id
         /// </summary>
-        [JsonProperty("ElementId")]
+        [Newtonsoft.Json.JsonProperty("ElementId")]
         public string ElementId{ get; set; }
 
         /// <summary>
         /// 构件名称
         /// </summary>
-        [JsonProperty("ElementName")]
+        [Newtonsoft.Json.JsonProperty("ElementName")]
         public string ElementName{ get; set; }
 
         /// <summary>
         /// 空间层级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 空间编码
         /// </summary>
-        [JsonProperty("SpaceCode")]
+        [Newtonsoft.Json.JsonProperty("SpaceCode")]
         public string SpaceCode{ get; set; }
 
         /// <summary>
         /// 父级空间编码
         /// </summary>
-        [JsonProperty("ParentSpaceCode")]
+        [Newtonsoft.Json.JsonProperty("ParentSpaceCode")]
         public string ParentSpaceCode{ get; set; }
 
         /// <summary>
         /// 子构件信息
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public SpaceRelation[] Children{ get; set; }
 
 

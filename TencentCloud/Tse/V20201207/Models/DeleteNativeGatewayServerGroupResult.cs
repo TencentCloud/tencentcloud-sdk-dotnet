@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNativeGatewayServerGroupResult : AbstractModel
+    public class DeleteNativeGatewayServerGroupResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关实例id
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 网关分组id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 删除状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountAccountGroupsData : AbstractModel
+    public class DescribeAccountAccountGroupsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>组Id(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public long? AccountGroupId{ get; set; }
 
         /// <summary>
         /// <p>组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountGroupName")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupName")]
         public string AccountGroupName{ get; set; }
 
         /// <summary>
         /// <p>主组标识(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MasterFlag")]
+        [Newtonsoft.Json.JsonProperty("MasterFlag")]
         public long? MasterFlag{ get; set; }
 
         /// <summary>
         /// <p>组路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountGroupNamePaths")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupNamePaths")]
         public string[] AccountGroupNamePaths{ get; set; }
 
         /// <summary>
         /// <p>组路径Id(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountGroupPathIds")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupPathIds")]
         public long?[] AccountGroupPathIds{ get; set; }
 
 

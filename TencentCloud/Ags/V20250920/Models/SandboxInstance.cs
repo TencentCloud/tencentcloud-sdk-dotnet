@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SandboxInstance : AbstractModel
+    public class SandboxInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>沙箱实例唯一标识符</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>所属沙箱工具 ID</p>
         /// </summary>
-        [JsonProperty("ToolId")]
+        [Newtonsoft.Json.JsonProperty("ToolId")]
         public string ToolId{ get; set; }
 
         /// <summary>
         /// <p>所属沙箱工具名称</p>
         /// </summary>
-        [JsonProperty("ToolName")]
+        [Newtonsoft.Json.JsonProperty("ToolName")]
         public string ToolName{ get; set; }
 
         /// <summary>
         /// <p>实例状态：STARTING（启动中）、RUNNING（运行中）、STOPPING（停止中）、STOPPED（已停止）、STOP_FAILED（停止失败）、FAILED（失败状态）、RESIZING（规格配置更新中）</p><p>枚举值：</p><ul><li>STARTING： 启动中</li><li>RUNNING： 运行中</li><li>STOPPING： 停止中</li><li>STOPPED： 已停止</li><li>STOP_FAILED： 停止失败</li><li>FAILED： 失败状态</li><li>RESIZING： 规格配置更新中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>是否常驻实例</p>
         /// </summary>
-        [JsonProperty("Persistent")]
+        [Newtonsoft.Json.JsonProperty("Persistent")]
         public bool? Persistent{ get; set; }
 
         /// <summary>
         /// <p>超时时间（秒），null 表示无超时设置</p>
         /// </summary>
-        [JsonProperty("TimeoutSeconds")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSeconds")]
         public ulong? TimeoutSeconds{ get; set; }
 
         /// <summary>
         /// <p>过期时间（ISO 8601 格式），null 表示无过期时间</p>
         /// </summary>
-        [JsonProperty("ExpiresAt")]
+        [Newtonsoft.Json.JsonProperty("ExpiresAt")]
         public string ExpiresAt{ get; set; }
 
         /// <summary>
         /// <p>停止原因：manual（手动）、timeout（超时）、error（错误）、system（系统），仅在状态为 STOPPED、STOP_FAILED 或 FAILED 时有值。当 provider 停止失败时，状态为 STOP_FAILED，原因为 error</p>
         /// </summary>
-        [JsonProperty("StopReason")]
+        [Newtonsoft.Json.JsonProperty("StopReason")]
         public string StopReason{ get; set; }
 
         /// <summary>
         /// <p>创建时间（ISO 8601 格式）</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间（ISO 8601 格式）</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>存储挂载选项</p>
         /// </summary>
-        [JsonProperty("MountOptions")]
+        [Newtonsoft.Json.JsonProperty("MountOptions")]
         public MountOption[] MountOptions{ get; set; }
 
         /// <summary>
         /// <p>沙箱实例自定义配置</p>
         /// </summary>
-        [JsonProperty("CustomConfiguration")]
+        [Newtonsoft.Json.JsonProperty("CustomConfiguration")]
         public CustomConfigurationDetail CustomConfiguration{ get; set; }
 
         /// <summary>
         /// <p>桌面电脑环境类沙箱配置</p>
         /// </summary>
-        [JsonProperty("ComputerConfiguration")]
+        [Newtonsoft.Json.JsonProperty("ComputerConfiguration")]
         public ComputerConfiguration ComputerConfiguration{ get; set; }
 
         /// <summary>
         /// <p>网络模式</p><p>枚举值：</p><ul><li>PUBLIC： 公网访问</li><li>SANDBOX： 无网络</li><li>INTERNAL_SERVICE： 腾讯云内部公共服务</li></ul><p>可以覆盖工具级别的网络配置。但如果一个工具本身就不支持 VPC 网络，那么即便在实例设置里选了 VPC 模式，也是无效的</p>
         /// </summary>
-        [JsonProperty("NetworkMode")]
+        [Newtonsoft.Json.JsonProperty("NetworkMode")]
         public string NetworkMode{ get; set; }
 
         /// <summary>
         /// <p>沙箱实例元数据</p>
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public MetadataVar[] Metadata{ get; set; }
 
         /// <summary>
         /// <p>沙箱访问认证模式</p><p>枚举值：</p><ul><li>DEFAULT： 默认，即 TOKEN 认证</li><li>TOKEN： Token认证，即所有端口访问都需携带TOKEN</li><li>NONE： 免认证，即所有端口访问无需携带TOKEN</li><li>PUBLIC： 公开模式，即ENVD管理端口（49983）访问需携带TOKEN，其他端口无需携带TOKEN</li></ul><p>默认值：DEFAULT</p>
         /// </summary>
-        [JsonProperty("AuthMode")]
+        [Newtonsoft.Json.JsonProperty("AuthMode")]
         public string AuthMode{ get; set; }
 
         /// <summary>
         /// <p>表示发起实例启动并取得该实例的账号 UIN</p>
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
 

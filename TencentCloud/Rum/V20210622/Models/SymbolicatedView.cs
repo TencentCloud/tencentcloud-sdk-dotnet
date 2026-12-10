@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SymbolicatedView : AbstractModel
+    public class SymbolicatedView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>符号化版本</p>
         /// </summary>
-        [JsonProperty("SymbolicationVersion")]
+        [Newtonsoft.Json.JsonProperty("SymbolicationVersion")]
         public long? SymbolicationVersion{ get; set; }
 
         /// <summary>
         /// <p>符号化时间</p>
         /// </summary>
-        [JsonProperty("SymbolicatedAt")]
+        [Newtonsoft.Json.JsonProperty("SymbolicatedAt")]
         public string SymbolicatedAt{ get; set; }
 
         /// <summary>
         /// <p>状态：success / missing / skipped</p>
         /// </summary>
-        [JsonProperty("SymbolicationStatus")]
+        [Newtonsoft.Json.JsonProperty("SymbolicationStatus")]
         public string SymbolicationStatus{ get; set; }
 
         /// <summary>
         /// <p>跳过原因</p>
         /// </summary>
-        [JsonProperty("SymbolicationSkipReason")]
+        [Newtonsoft.Json.JsonProperty("SymbolicationSkipReason")]
         public string SymbolicationSkipReason{ get; set; }
 
         /// <summary>
         /// <p>来源</p>
         /// </summary>
-        [JsonProperty("SymbolicationSource")]
+        [Newtonsoft.Json.JsonProperty("SymbolicationSource")]
         public string SymbolicationSource{ get; set; }
 
         /// <summary>
         /// <p>release</p>
         /// </summary>
-        [JsonProperty("SymbolicationRelease")]
+        [Newtonsoft.Json.JsonProperty("SymbolicationRelease")]
         public string SymbolicationRelease{ get; set; }
 
         /// <summary>
         /// <p>dist</p>
         /// </summary>
-        [JsonProperty("SymbolicationDist")]
+        [Newtonsoft.Json.JsonProperty("SymbolicationDist")]
         public string SymbolicationDist{ get; set; }
 
         /// <summary>
         /// <p>耗时毫秒</p>
         /// </summary>
-        [JsonProperty("SymbolicationDurationMs")]
+        [Newtonsoft.Json.JsonProperty("SymbolicationDurationMs")]
         public long? SymbolicationDurationMs{ get; set; }
 
         /// <summary>
         /// <p>Symbolicator 请求 ID</p>
         /// </summary>
-        [JsonProperty("SymbolicatorRequestId")]
+        [Newtonsoft.Json.JsonProperty("SymbolicatorRequestId")]
         public string SymbolicatorRequestId{ get; set; }
 
         /// <summary>
         /// <p>翻译后堆栈帧</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Frames")]
+        [Newtonsoft.Json.JsonProperty("Frames")]
         public EventFrame[] Frames{ get; set; }
 
 

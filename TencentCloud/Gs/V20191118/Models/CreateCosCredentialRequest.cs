@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCosCredentialRequest : AbstractModel
+    public class CreateCosCredentialRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cos 密钥类型，取值： Mobile 云手游、PC 云端游、AndroidApp 云手机应用管理、AndroidAppFile 云手机文件管理、AndroidAppBackup 云手机备份还原
         /// </summary>
-        [JsonProperty("CosType")]
+        [Newtonsoft.Json.JsonProperty("CosType")]
         public string CosType{ get; set; }
 
         /// <summary>
         /// 云手机应用管理 Cos 数据
         /// </summary>
-        [JsonProperty("AndroidAppCosInfo")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppCosInfo")]
         public AndroidAppCosInfo AndroidAppCosInfo{ get; set; }
 
         /// <summary>
         /// 云手机文件管理 Cos 数据
         /// </summary>
-        [JsonProperty("AndroidAppFileCosInfo")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppFileCosInfo")]
         public FileCosInfo AndroidAppFileCosInfo{ get; set; }
 
 

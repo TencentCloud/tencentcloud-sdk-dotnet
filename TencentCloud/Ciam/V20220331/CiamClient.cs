@@ -18,25 +18,22 @@
 namespace TencentCloud.Ciam.V20220331
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Ciam.V20220331.Models;
 
-   public class CiamClient : AbstractClient{
+   public class CiamClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "ciam.tencentcloudapi.com";
        private const string version = "2022-03-31";
-       private const string sdkVersion = "SDK_NET_3.0.1427";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public CiamClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public CiamClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Ciam.V20220331
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public CiamClient(Credential credential, string region, ClientProfile profile)
+        public CiamClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;

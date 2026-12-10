@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWorkflowByIdRequest : AbstractModel
+    public class DeleteWorkflowByIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作流id
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 删除后下游任务的处理方式，true:下游任务均正常运行 false:下游任务均运行失败
         /// </summary>
-        [JsonProperty("DeleteMode")]
+        [Newtonsoft.Json.JsonProperty("DeleteMode")]
         public bool? DeleteMode{ get; set; }
 
         /// <summary>
         /// 删除任务后是否通知下游任务责任人, true:通知 false:不通知
         /// </summary>
-        [JsonProperty("EnableNotify")]
+        [Newtonsoft.Json.JsonProperty("EnableNotify")]
         public bool? EnableNotify{ get; set; }
 
 

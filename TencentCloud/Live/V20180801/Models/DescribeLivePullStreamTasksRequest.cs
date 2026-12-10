@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLivePullStreamTasksRequest : AbstractModel
+    public class DescribeLivePullStreamTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,27 +27,27 @@ namespace TencentCloud.Live.V20180801.Models
         /// 来源：调用 CreateLivePullStreamTask 接口时返回。
         /// 不填默认查询所有任务，按更新时间倒序排序。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 取得第几页，默认值：1。
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// 分页大小，默认值：10。
         /// 取值范围：1~20 之前的任意整数。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 使用指定任务 ID 查询任务信息。
         /// 注意：仅供使用指定 ID 创建的任务查询。
         /// </summary>
-        [JsonProperty("SpecifyTaskId")]
+        [Newtonsoft.Json.JsonProperty("SpecifyTaskId")]
         public string SpecifyTaskId{ get; set; }
 
 

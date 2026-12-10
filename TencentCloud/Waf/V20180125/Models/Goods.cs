@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Goods : AbstractModel
+    public class Goods : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 付费类型，1:预付费，0:后付费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 商品数量
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public long? GoodsNum{ get; set; }
 
         /// <summary>
         /// 商品明细
         /// </summary>
-        [JsonProperty("GoodsDetail")]
+        [Newtonsoft.Json.JsonProperty("GoodsDetail")]
         public GoodsDetail GoodsDetail{ get; set; }
 
         /// <summary>
         /// 默认为0
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 计费类目ID，对应cid
         /// </summary>
-        [JsonProperty("GoodsCategoryId")]
+        [Newtonsoft.Json.JsonProperty("GoodsCategoryId")]
         public long? GoodsCategoryId{ get; set; }
 
         /// <summary>
         /// 平台类型，默认1
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public long? Platform{ get; set; }
 
         /// <summary>
         /// 购买waf实例区域ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
 

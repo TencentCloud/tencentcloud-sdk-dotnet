@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddShareUnitResourcesRequest : AbstractModel
+    public class AddShareUnitResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享单元ID。
         /// </summary>
-        [JsonProperty("UnitId")]
+        [Newtonsoft.Json.JsonProperty("UnitId")]
         public string UnitId{ get; set; }
 
         /// <summary>
         /// 共享单元地域。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 共享资源类型。支持共享的资源类型,请参见[资源共享概述](https://cloud.tencent.com/document/product/850/59489)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 共享资源列表。最大10个。
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public ProductResource[] Resources{ get; set; }
 
 

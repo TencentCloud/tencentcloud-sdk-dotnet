@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongServicePreview : AbstractModel
+    public class KongServicePreview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>服务名字</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>后端配置</p>
         /// </summary>
-        [JsonProperty("UpstreamInfo")]
+        [Newtonsoft.Json.JsonProperty("UpstreamInfo")]
         public KongUpstreamInfo UpstreamInfo{ get; set; }
 
         /// <summary>
         /// <p>后端类型</p>
         /// </summary>
-        [JsonProperty("UpstreamType")]
+        [Newtonsoft.Json.JsonProperty("UpstreamType")]
         public string UpstreamType{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>是否可编辑</p>
         /// </summary>
-        [JsonProperty("Editable")]
+        [Newtonsoft.Json.JsonProperty("Editable")]
         public bool? Editable{ get; set; }
 
         /// <summary>
         /// <p>请求路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
 

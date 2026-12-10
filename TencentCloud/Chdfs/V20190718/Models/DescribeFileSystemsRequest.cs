@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chdfs.V20190718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFileSystemsRequest : AbstractModel
+    public class DescribeFileSystemsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移量，默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为所有
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

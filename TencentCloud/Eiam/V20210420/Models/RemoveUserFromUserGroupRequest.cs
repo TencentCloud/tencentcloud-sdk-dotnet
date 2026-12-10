@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveUserFromUserGroupRequest : AbstractModel
+    public class RemoveUserFromUserGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要加入用户组的用户ID列表。
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// 用户组ID，是用户组的全局唯一标识。
         /// </summary>
-        [JsonProperty("UserGroupId")]
+        [Newtonsoft.Json.JsonProperty("UserGroupId")]
         public string UserGroupId{ get; set; }
 
 

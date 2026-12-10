@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceAgent : AbstractModel
+    public class InstanceAgent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 添加InstanceAgent的参数名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceAgentItem")]
+        [Newtonsoft.Json.JsonProperty("InstanceAgentItem")]
         public InstanceAgentItem[] InstanceAgentItem{ get; set; }
 
 

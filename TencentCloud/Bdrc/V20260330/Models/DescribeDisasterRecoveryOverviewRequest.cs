@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDisasterRecoveryOverviewRequest : AbstractModel
+    public class DescribeDisasterRecoveryOverviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要查询的产品/复制对的类型，枚举值：• DISK：云硬盘类型复制对• INSTANCE：CVM 实例复制对• CFS：文件存储复制对• ALL：聚合当前支持的类型；默认为CFS
         /// </summary>
-        [JsonProperty("CopyPairType")]
+        [Newtonsoft.Json.JsonProperty("CopyPairType")]
         public string CopyPairType{ get; set; }
 
 

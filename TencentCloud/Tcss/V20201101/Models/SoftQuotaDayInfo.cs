@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SoftQuotaDayInfo : AbstractModel
+    public class SoftQuotaDayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 扣费时间
         /// </summary>
-        [JsonProperty("PayTime")]
+        [Newtonsoft.Json.JsonProperty("PayTime")]
         public string PayTime{ get; set; }
 
         /// <summary>
         /// 计费核数(已废弃)
         /// </summary>
-        [JsonProperty("CoresCnt")]
+        [Newtonsoft.Json.JsonProperty("CoresCnt")]
         public ulong? CoresCnt{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVariableRequest : AbstractModel
+    public class DescribeVariableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// app_id
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// variable_id
         /// </summary>
-        [JsonProperty("VariableId")]
+        [Newtonsoft.Json.JsonProperty("VariableId")]
         public string VariableId{ get; set; }
 
         /// <summary>
         /// module_type。枚举值: 1:环境参数, 2:应用参数, 3:系统参数, -1:所有参数
         /// </summary>
-        [JsonProperty("ModuleType")]
+        [Newtonsoft.Json.JsonProperty("ModuleType")]
         public long? ModuleType{ get; set; }
 
 

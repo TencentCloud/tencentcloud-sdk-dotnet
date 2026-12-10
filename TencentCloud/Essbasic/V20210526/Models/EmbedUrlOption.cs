@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmbedUrlOption : AbstractModel
+    public class EmbedUrlOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li><b>false</b>：（默认）不允许在合同详情页展示控件</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("ShowFlowDetailComponent")]
+        [Newtonsoft.Json.JsonProperty("ShowFlowDetailComponent")]
         public bool? ShowFlowDetailComponent{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <ul><li> <b>true</b> :允许在模板预览页展示控件</li>
         /// <li> <b>false</b> :（默认）不允许在模板预览页展示控件</li></ul>
         /// </summary>
-        [JsonProperty("ShowTemplateComponent")]
+        [Newtonsoft.Json.JsonProperty("ShowTemplateComponent")]
         public bool? ShowTemplateComponent{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 
         /// 注意: 此参数仅针对**EmbedType=CREATE_TEMPLATE(创建模板)有效**，
         /// </summary>
-        [JsonProperty("SkipUploadFile")]
+        [Newtonsoft.Json.JsonProperty("SkipUploadFile")]
         public bool? SkipUploadFile{ get; set; }
 
         /// <summary>
@@ -63,27 +61,27 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 
         /// 注意: 此参数仅针对**EmbedType=PREVIEW_FLOW_DETAIL(查看合同详情)**有效
         /// </summary>
-        [JsonProperty("SkipDownloadFile")]
+        [Newtonsoft.Json.JsonProperty("SkipDownloadFile")]
         public bool? SkipDownloadFile{ get; set; }
 
         /// <summary>
         /// 是否禁止编辑（展示）水印控件属性
         /// <ul><li>（默认） false -否</li> <li> true - 禁止编辑</li></ul>
         /// </summary>
-        [JsonProperty("ForbidEditWatermark")]
+        [Newtonsoft.Json.JsonProperty("ForbidEditWatermark")]
         public bool? ForbidEditWatermark{ get; set; }
 
         /// <summary>
         /// 印章描述
         /// </summary>
-        [JsonProperty("SealDescription")]
+        [Newtonsoft.Json.JsonProperty("SealDescription")]
         public string SealDescription{ get; set; }
 
         /// <summary>
         /// 是否禁止编辑印章描述内容
         /// <ul><li>（默认） false -否</li> <li> true - 禁止编辑</li></ul>
         /// </summary>
-        [JsonProperty("ForbidEditSealDescription")]
+        [Newtonsoft.Json.JsonProperty("ForbidEditSealDescription")]
         public bool? ForbidEditSealDescription{ get; set; }
 
 

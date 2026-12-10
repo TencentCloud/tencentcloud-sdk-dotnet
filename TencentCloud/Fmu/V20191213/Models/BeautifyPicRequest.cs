@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Fmu.V20191213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BeautifyPicRequest : AbstractModel
+    public class BeautifyPicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Fmu.V20191213.Models
         /// 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// 暂不支持带有alpha透明通道的图片。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -40,37 +38,37 @@ namespace TencentCloud.Fmu.V20191213.Models
         /// 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// 暂不支持带有alpha透明通道的图片。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 美白程度，取值范围[0,100]。0不美白，100代表最高程度。默认值30。
         /// </summary>
-        [JsonProperty("Whitening")]
+        [Newtonsoft.Json.JsonProperty("Whitening")]
         public ulong? Whitening{ get; set; }
 
         /// <summary>
         /// 磨皮程度，取值范围[0,100]。0不磨皮，100代表最高程度。默认值10。
         /// </summary>
-        [JsonProperty("Smoothing")]
+        [Newtonsoft.Json.JsonProperty("Smoothing")]
         public ulong? Smoothing{ get; set; }
 
         /// <summary>
         /// 瘦脸程度，取值范围[0,100]。0不瘦脸，100代表最高程度。默认值70。
         /// </summary>
-        [JsonProperty("FaceLifting")]
+        [Newtonsoft.Json.JsonProperty("FaceLifting")]
         public ulong? FaceLifting{ get; set; }
 
         /// <summary>
         /// 大眼程度，取值范围[0,100]。0不大眼，100代表最高程度。默认值70。
         /// </summary>
-        [JsonProperty("EyeEnlarging")]
+        [Newtonsoft.Json.JsonProperty("EyeEnlarging")]
         public ulong? EyeEnlarging{ get; set; }
 
         /// <summary>
         /// 返回图像方式（base64 或 url ) ，二选一。url有效期为1天。
         /// </summary>
-        [JsonProperty("RspImgType")]
+        [Newtonsoft.Json.JsonProperty("RspImgType")]
         public string RspImgType{ get; set; }
 
 

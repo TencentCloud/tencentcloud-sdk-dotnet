@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cds.V20180420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReportListRequest : AbstractModel
+    public class DescribeReportListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>限制数目</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>报告名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>报告类型</p>
         /// </summary>
-        [JsonProperty("ReportType")]
+        [Newtonsoft.Json.JsonProperty("ReportType")]
         public long? ReportType{ get; set; }
 
         /// <summary>
         /// <p>报告状态</p>
         /// </summary>
-        [JsonProperty("ReportStatus")]
+        [Newtonsoft.Json.JsonProperty("ReportStatus")]
         public long? ReportStatus{ get; set; }
 
         /// <summary>
         /// <p>报表模板id</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// <p>需要排序的字段</p>
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// <p>排序顺序 asc desc</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// <p>时间范围 1:24小时 7:近一周 30:近30天 90:近90天 180:近180天 不变更为0</p>
         /// </summary>
-        [JsonProperty("CntDay")]
+        [Newtonsoft.Json.JsonProperty("CntDay")]
         public long? CntDay{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConnectorListResponse : AbstractModel
+    public class DescribeConnectorListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合条件的连接器总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 连接器列表（分页后）；连接器挂调用方主账号 UIN 下，不挂 OneID 企业
         /// </summary>
-        [JsonProperty("ConnectorSet")]
+        [Newtonsoft.Json.JsonProperty("ConnectorSet")]
         public ConnectorInfo[] ConnectorSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

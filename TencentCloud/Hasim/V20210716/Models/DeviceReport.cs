@@ -17,136 +17,134 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceReport : AbstractModel
+    public class DeviceReport : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 移动设备ID
         /// </summary>
-        [JsonProperty("Imei")]
+        [Newtonsoft.Json.JsonProperty("Imei")]
         public string Imei{ get; set; }
 
         /// <summary>
         /// 经度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Lng")]
+        [Newtonsoft.Json.JsonProperty("Lng")]
         public string Lng{ get; set; }
 
         /// <summary>
         /// 维度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Lat")]
+        [Newtonsoft.Json.JsonProperty("Lat")]
         public string Lat{ get; set; }
 
         /// <summary>
         /// 运营商基站ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Lac")]
+        [Newtonsoft.Json.JsonProperty("Lac")]
         public string Lac{ get; set; }
 
         /// <summary>
         /// 小区CellID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cell")]
+        [Newtonsoft.Json.JsonProperty("Cell")]
         public string Cell{ get; set; }
 
         /// <summary>
         /// 当前上报运营商ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Iccid")]
+        [Newtonsoft.Json.JsonProperty("Iccid")]
         public string Iccid{ get; set; }
 
         /// <summary>
         /// 信号强度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Rss")]
+        [Newtonsoft.Json.JsonProperty("Rss")]
         public long? Rss{ get; set; }
 
         /// <summary>
         /// 运营商: 1 移动 2 联通 3 电信
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tele")]
+        [Newtonsoft.Json.JsonProperty("Tele")]
         public long? Tele{ get; set; }
 
         /// <summary>
         /// 当前设备策略ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public long? Tid{ get; set; }
 
         /// <summary>
         /// 心跳间隔,单位秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ping")]
+        [Newtonsoft.Json.JsonProperty("Ping")]
         public long? Ping{ get; set; }
 
         /// <summary>
         /// 网络延迟,单位毫秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Delay")]
+        [Newtonsoft.Json.JsonProperty("Delay")]
         public long? Delay{ get; set; }
 
         /// <summary>
         /// 高级日志启停状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public long? Log{ get; set; }
 
         /// <summary>
         /// 设备型号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DevType")]
+        [Newtonsoft.Json.JsonProperty("DevType")]
         public string DevType{ get; set; }
 
         /// <summary>
         /// 设备型号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DevModel")]
+        [Newtonsoft.Json.JsonProperty("DevModel")]
         public string DevModel{ get; set; }
 
         /// <summary>
         /// 设备版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 设备刷新时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UploadTime")]
+        [Newtonsoft.Json.JsonProperty("UploadTime")]
         public string UploadTime{ get; set; }
 
         /// <summary>
         /// 网络环境: 0 正常 1 弱网
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 每月第一次上报心跳时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MonthFirstTime")]
+        [Newtonsoft.Json.JsonProperty("MonthFirstTime")]
         public string MonthFirstTime{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IgnoreBaselineRule : AbstractModel
+    public class IgnoreBaselineRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基线检测项名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 基线检测项id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 修复建议
         /// </summary>
-        [JsonProperty("Fix")]
+        [Newtonsoft.Json.JsonProperty("Fix")]
         public string Fix{ get; set; }
 
         /// <summary>
         /// 影响主机数
         /// </summary>
-        [JsonProperty("EffectHostCount")]
+        [Newtonsoft.Json.JsonProperty("EffectHostCount")]
         public ulong? EffectHostCount{ get; set; }
 
 

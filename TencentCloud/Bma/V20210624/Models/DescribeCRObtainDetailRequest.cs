@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCRObtainDetailRequest : AbstractModel
+    public class DescribeCRObtainDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 侵权ID
         /// </summary>
-        [JsonProperty("TortId")]
+        [Newtonsoft.Json.JsonProperty("TortId")]
         public long? TortId{ get; set; }
 
 

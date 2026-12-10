@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleConfig : AbstractModel
+    public class RuleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 规则检测范围类型 1.全表  2.条件扫描
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConditionType")]
+        [Newtonsoft.Json.JsonProperty("ConditionType")]
         public ulong? ConditionType{ get; set; }
 
         /// <summary>
         /// 检测范围表达式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public string Condition{ get; set; }
 
         /// <summary>
         /// 目标检测范围表达式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetCondition")]
+        [Newtonsoft.Json.JsonProperty("TargetCondition")]
         public string TargetCondition{ get; set; }
 
 

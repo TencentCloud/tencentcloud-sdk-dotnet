@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyResourcePackagesDeductionPriorityRequest : AbstractModel
+    public class ModifyResourcePackagesDeductionPriorityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要修改优先级的资源包类型，CCU：计算资源包，DISK：存储资源包
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// 修改后的抵扣优先级对于哪个cynos资源生效
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 资源包抵扣优先级
         /// </summary>
-        [JsonProperty("DeductionPriorities")]
+        [Newtonsoft.Json.JsonProperty("DeductionPriorities")]
         public PackagePriority[] DeductionPriorities{ get; set; }
 
 

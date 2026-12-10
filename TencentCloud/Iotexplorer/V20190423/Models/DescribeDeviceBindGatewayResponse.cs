@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceBindGatewayResponse : AbstractModel
+    public class DescribeDeviceBindGatewayResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关产品ID
         /// </summary>
-        [JsonProperty("GatewayProductId")]
+        [Newtonsoft.Json.JsonProperty("GatewayProductId")]
         public string GatewayProductId{ get; set; }
 
         /// <summary>
         /// 网关设备名
         /// </summary>
-        [JsonProperty("GatewayDeviceName")]
+        [Newtonsoft.Json.JsonProperty("GatewayDeviceName")]
         public string GatewayDeviceName{ get; set; }
 
         /// <summary>
         /// 网关产品名称
         /// </summary>
-        [JsonProperty("GatewayName")]
+        [Newtonsoft.Json.JsonProperty("GatewayName")]
         public string GatewayName{ get; set; }
 
         /// <summary>
         /// 设备对应产品所属的主账号名称
         /// </summary>
-        [JsonProperty("GatewayProductOwnerName")]
+        [Newtonsoft.Json.JsonProperty("GatewayProductOwnerName")]
         public string GatewayProductOwnerName{ get; set; }
 
         /// <summary>
         /// 设备对应产品所属的主账号 UIN
         /// </summary>
-        [JsonProperty("GatewayProductOwnerUin")]
+        [Newtonsoft.Json.JsonProperty("GatewayProductOwnerUin")]
         public string GatewayProductOwnerUin{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

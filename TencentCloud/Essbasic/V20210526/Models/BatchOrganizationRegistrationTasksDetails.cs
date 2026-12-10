@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchOrganizationRegistrationTasksDetails : AbstractModel
+    public class BatchOrganizationRegistrationTasksDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生成注册链接的任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -58,13 +56,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// </tbody>
         /// </table>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 如果任务失败,会返回错误信息
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

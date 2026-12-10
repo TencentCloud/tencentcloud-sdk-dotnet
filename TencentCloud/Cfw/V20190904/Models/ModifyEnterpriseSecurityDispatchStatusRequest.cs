@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEnterpriseSecurityDispatchStatusRequest : AbstractModel
+    public class ModifyEnterpriseSecurityDispatchStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>0：打开立即下发开关；</p><p>1：关闭立即下发开关；</p><p>2：关闭立即下发开关情况下，触发开始下发</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>开启自动下发时，注明本次修改是否为空绑资产绑定兜底安全组</p>
         /// </summary>
-        [JsonProperty("BindFallbackOnce")]
+        [Newtonsoft.Json.JsonProperty("BindFallbackOnce")]
         public long? BindFallbackOnce{ get; set; }
 
 

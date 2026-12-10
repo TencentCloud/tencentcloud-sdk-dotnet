@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopTableStatItem : AbstractModel
+    public class TopTableStatItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表Id
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 表名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 数
         /// </summary>
-        [JsonProperty("Cnt")]
+        [Newtonsoft.Json.JsonProperty("Cnt")]
         public ulong? Cnt{ get; set; }
 
 

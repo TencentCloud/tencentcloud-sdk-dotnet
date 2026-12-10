@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClawAgentChannelContextTimeoutConfig : AbstractModel
+    public class ClawAgentChannelContextTimeoutConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启渠道上下文超时清空</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>渠道上下文超时时长</p><p>取值范围：[1, 99]</p>
         /// </summary>
-        [JsonProperty("TimeoutHour")]
+        [Newtonsoft.Json.JsonProperty("TimeoutHour")]
         public long? TimeoutHour{ get; set; }
 
 

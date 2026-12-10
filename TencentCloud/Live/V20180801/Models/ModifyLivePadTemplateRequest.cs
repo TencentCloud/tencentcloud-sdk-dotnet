@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLivePadTemplateRequest : AbstractModel
+    public class ModifyLivePadTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模板id。</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public ulong? TemplateId{ get; set; }
 
         /// <summary>
         /// <p>垫片内容。</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>断流等待时间。<br>取值范围：0-30000。<br>单位：ms。</p>
         /// </summary>
-        [JsonProperty("WaitDuration")]
+        [Newtonsoft.Json.JsonProperty("WaitDuration")]
         public ulong? WaitDuration{ get; set; }
 
         /// <summary>
         /// <p>最大垫片时长。<br>取值范围：0 - 正无穷。<br>单位：ms。</p>
         /// </summary>
-        [JsonProperty("MaxDuration")]
+        [Newtonsoft.Json.JsonProperty("MaxDuration")]
         public ulong? MaxDuration{ get; set; }
 
         /// <summary>
         /// <p>模板名称。<br>长度上限：255字节。<br>仅支持中文、英文、数字、_、-。</p>
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// <p>描述信息。<br>长度上限：1024字节。<br>仅支持中文、英文、数字、_、-。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>垫片内容类型： 1：图片，2：视频。 默认值：1。</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// <p>断流垫片触发条件</p><p>枚举值：</p><ul><li>0： 主动及异常断流</li><li>1： 异常断流</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("TriggerCondition")]
+        [Newtonsoft.Json.JsonProperty("TriggerCondition")]
         public ulong? TriggerCondition{ get; set; }
 
 

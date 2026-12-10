@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSubtitleTemplateRequest : AbstractModel
+    public class CreateSubtitleTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>字幕模板。</p>
         /// </summary>
-        [JsonProperty("SubtitleTemplate")]
+        [Newtonsoft.Json.JsonProperty("SubtitleTemplate")]
         public SubtitleTemplate SubtitleTemplate{ get; set; }
 
 

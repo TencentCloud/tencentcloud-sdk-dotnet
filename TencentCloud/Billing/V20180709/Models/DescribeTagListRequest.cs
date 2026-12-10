@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTagListRequest : AbstractModel
+    public class DescribeTagListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数量，最大值为1000
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，依次类推
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分账标签键，用作模糊搜索
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// 标签类型，枚举值：0普通标签，1分账标签，用作筛选，不传获取全部标签键
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 排序方式，枚举值：asc排升序，desc排降序
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
 

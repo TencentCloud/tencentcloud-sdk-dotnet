@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribleNewL7RulesResponse : AbstractModel
+    public class DescribleNewL7RulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发规则列表
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public NewL7RuleEntry[] Rules{ get; set; }
 
         /// <summary>
         /// 总规则数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 健康检查配置列表
         /// </summary>
-        [JsonProperty("Healths")]
+        [Newtonsoft.Json.JsonProperty("Healths")]
         public L7RuleHealth[] Healths{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

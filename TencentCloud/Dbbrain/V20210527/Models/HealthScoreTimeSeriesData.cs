@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthScoreTimeSeriesData : AbstractModel
+    public class HealthScoreTimeSeriesData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平均得分
         /// </summary>
-        [JsonProperty("Avg")]
+        [Newtonsoft.Json.JsonProperty("Avg")]
         public float? Avg{ get; set; }
 
         /// <summary>
@@ -36,31 +34,31 @@ namespace TencentCloud.Dbbrain.V20210527.Models
         /// 2-warning
         /// 3-critical
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public ulong? HealthStatus{ get; set; }
 
         /// <summary>
         /// 指标名称
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 得分序列
         /// </summary>
-        [JsonProperty("Series")]
+        [Newtonsoft.Json.JsonProperty("Series")]
         public ulong?[] Series{ get; set; }
 
         /// <summary>
         /// 时间序列，单位：毫秒数
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong?[] Timestamp{ get; set; }
 
         /// <summary>
         /// 单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
 

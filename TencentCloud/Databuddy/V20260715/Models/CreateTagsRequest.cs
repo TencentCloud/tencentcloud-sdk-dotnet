@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTagsRequest : AbstractModel
+    public class CreateTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID（必填）</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>要创建的标签列表（必填）</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public CreateTagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>请求来源（可选，内部标识，外部调用无需填写）</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>是否为租户共享标签（可选，默认false）；true=跨工作空间共享，false=当前工作空间私有</p>
         /// </summary>
-        [JsonProperty("Shared")]
+        [Newtonsoft.Json.JsonProperty("Shared")]
         public bool? Shared{ get; set; }
 
 

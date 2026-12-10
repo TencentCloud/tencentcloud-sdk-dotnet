@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateContentReviewTemplateRequest : AbstractModel
+    public class CreateContentReviewTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,43 +27,43 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON：是；</li>
         /// <li>OFF：否。</li>
         /// </summary>
-        [JsonProperty("ReviewWallSwitch")]
+        [Newtonsoft.Json.JsonProperty("ReviewWallSwitch")]
         public string ReviewWallSwitch{ get; set; }
 
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// 内容审核模板名称，长度限制：64 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 内容审核模板描述信息，长度限制：256 个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 令人反感的信息的控制参数。
         /// </summary>
-        [JsonProperty("PornConfigure")]
+        [Newtonsoft.Json.JsonProperty("PornConfigure")]
         public PornConfigureInfo PornConfigure{ get; set; }
 
         /// <summary>
         /// 令人不安全的信息的控制参数。
         /// </summary>
-        [JsonProperty("TerrorismConfigure")]
+        [Newtonsoft.Json.JsonProperty("TerrorismConfigure")]
         public TerrorismConfigureInfo TerrorismConfigure{ get; set; }
 
         /// <summary>
         /// 令人不适宜的控制参数。
         /// </summary>
-        [JsonProperty("PoliticalConfigure")]
+        [Newtonsoft.Json.JsonProperty("PoliticalConfigure")]
         public PoliticalConfigureInfo PoliticalConfigure{ get; set; }
 
         /// <summary>
@@ -73,19 +71,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>谩骂；</li>
         /// <li>涉毒违法。</li>
         /// </summary>
-        [JsonProperty("ProhibitedConfigure")]
+        [Newtonsoft.Json.JsonProperty("ProhibitedConfigure")]
         public ProhibitedConfigureInfo ProhibitedConfigure{ get; set; }
 
         /// <summary>
         /// 用户自定义内容审核控制参数。
         /// </summary>
-        [JsonProperty("UserDefineConfigure")]
+        [Newtonsoft.Json.JsonProperty("UserDefineConfigure")]
         public UserDefineConfigureInfo UserDefineConfigure{ get; set; }
 
         /// <summary>
         /// 截帧间隔，单位为秒。当不填时，默认截帧间隔为 1 秒，最小值为 0.5 秒。
         /// </summary>
-        [JsonProperty("ScreenshotInterval")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotInterval")]
         public float? ScreenshotInterval{ get; set; }
 
 

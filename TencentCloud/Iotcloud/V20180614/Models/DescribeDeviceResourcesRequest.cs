@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceResourcesRequest : AbstractModel
+    public class DescribeDeviceResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移量，Offset从0开始
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页的大小，数值范围 10-250
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductID")]
+        [Newtonsoft.Json.JsonProperty("ProductID")]
         public string ProductID{ get; set; }
 
         /// <summary>
         /// 需要过滤的设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 资源搜索开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 资源搜索结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

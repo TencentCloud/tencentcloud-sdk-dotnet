@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteScenariosRequest : AbstractModel
+    public class DeleteScenariosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景ID数组
         /// </summary>
-        [JsonProperty("ScenarioIds")]
+        [Newtonsoft.Json.JsonProperty("ScenarioIds")]
         public string[] ScenarioIds{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 是否删除场景相关的任务。默认为否。
         /// </summary>
-        [JsonProperty("DeleteJobs")]
+        [Newtonsoft.Json.JsonProperty("DeleteJobs")]
         public bool? DeleteJobs{ get; set; }
 
 

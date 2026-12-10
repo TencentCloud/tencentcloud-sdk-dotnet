@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndexInfo : AbstractModel
+    public class IndexInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 索引名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 索引大小，单位: 字节
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 索引键值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public Indexkey[] Keys{ get; set; }
 
         /// <summary>
         /// 索引使用信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Accesses")]
+        [Newtonsoft.Json.JsonProperty("Accesses")]
         public IndexAccesses Accesses{ get; set; }
 
         /// <summary>
         /// 是否为唯一索引
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Unique")]
+        [Newtonsoft.Json.JsonProperty("Unique")]
         public bool? Unique{ get; set; }
 
 

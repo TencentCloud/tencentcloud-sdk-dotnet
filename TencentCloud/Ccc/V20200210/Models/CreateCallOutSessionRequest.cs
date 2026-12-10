@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCallOutSessionRequest : AbstractModel
+    public class CreateCallOutSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 座席邮箱，确保已经绑定了手机号 https://cloud.tencent.com/document/product/679/76067#.E6.AD.A5.E9.AA.A42.EF.BC.9A.E5.AE.8C.E5.96.84.E8.B4.A6.E5.8F.B7.E4.BF.A1.E6.81.AF
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 被叫号码，须带 0086 前缀
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// 主叫号码（废弃，使用Callers），须带 0086 前缀
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public string Caller{ get; set; }
 
         /// <summary>
         /// 指定主叫号码列表，如果前面的号码失败了会自动换成下一个号码，须带 0086 前缀
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// 是否强制使用手机外呼，当前只支持 true，若为 true 请确保已配置白名单 https://cloud.tencent.com/document/product/679/76744#.E6.93.8D.E4.BD.9C.E6.AD.A5.E9.AA.A4
         /// </summary>
-        [JsonProperty("IsForceUseMobile")]
+        [Newtonsoft.Json.JsonProperty("IsForceUseMobile")]
         public bool? IsForceUseMobile{ get; set; }
 
         /// <summary>
         /// 自定义数据，长度限制 1024 字节
         /// </summary>
-        [JsonProperty("Uui")]
+        [Newtonsoft.Json.JsonProperty("Uui")]
         [System.Obsolete]
         public string Uui{ get; set; }
 
         /// <summary>
         /// 自定义数据，长度限制 1024 字节
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
 

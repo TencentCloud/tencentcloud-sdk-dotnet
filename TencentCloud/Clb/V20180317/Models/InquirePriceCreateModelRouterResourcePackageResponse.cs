@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceCreateModelRouterResourcePackageResponse : AbstractModel
+    public class InquirePriceCreateModelRouterResourcePackageResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由资源包价格</p>
         /// </summary>
-        [JsonProperty("ModelRouterResourcePackagePrice")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterResourcePackagePrice")]
         public ItemPrice ModelRouterResourcePackagePrice{ get; set; }
 
         /// <summary>
         /// <p>本次购买资源包是否可享受首购优惠</p><p>1:可享受首购优惠，0:不可享受首购优惠</p>
         /// </summary>
-        [JsonProperty("FirstBuy")]
+        [Newtonsoft.Json.JsonProperty("FirstBuy")]
         public ulong? FirstBuy{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

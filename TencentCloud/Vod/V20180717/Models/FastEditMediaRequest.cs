@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FastEditMediaRequest : AbstractModel
+    public class FastEditMediaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入的媒体文件信息。最多支持传入100个媒体。
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public FastEditMediaFileInfo[] FileInfos{ get; set; }
 
         /// <summary>
         /// ClipMode 用来表示剪辑时间点落在一个 TS 分片中间时，是否包含这个分片。共有两种取值： <li>StartInclusiveEndInclusive：当剪辑起始时间点和结束时间点落在一个分片的中间时，都会包含这个分片；</li> <li>StartInclusiveEndExclusive：当起始时间点落在一个分片的中间时，会包含这个分片；而当结束时间点落在一个分片的中间时，不会包含这个分片。</li> 不填时，默认为 StartInclusiveEndInclusive。
         /// </summary>
-        [JsonProperty("ClipMode")]
+        [Newtonsoft.Json.JsonProperty("ClipMode")]
         public string ClipMode{ get; set; }
 
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
 

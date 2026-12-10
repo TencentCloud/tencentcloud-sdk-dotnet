@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFolderRsp : AbstractModel
+    public class CreateFolderRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件夹 ID</p>
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
 

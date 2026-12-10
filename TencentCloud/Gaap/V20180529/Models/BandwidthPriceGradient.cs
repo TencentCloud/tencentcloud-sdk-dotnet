@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BandwidthPriceGradient : AbstractModel
+    public class BandwidthPriceGradient : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 带宽范围。
         /// </summary>
-        [JsonProperty("BandwidthRange")]
+        [Newtonsoft.Json.JsonProperty("BandwidthRange")]
         public long?[] BandwidthRange{ get; set; }
 
         /// <summary>
         /// 在对应带宽范围内的单宽单价，单位：元/Mbps/天。
         /// </summary>
-        [JsonProperty("BandwidthUnitPrice")]
+        [Newtonsoft.Json.JsonProperty("BandwidthUnitPrice")]
         public float? BandwidthUnitPrice{ get; set; }
 
         /// <summary>
         /// 带宽折扣价，单位：元/Mbps/天。
         /// </summary>
-        [JsonProperty("DiscountBandwidthUnitPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountBandwidthUnitPrice")]
         public float? DiscountBandwidthUnitPrice{ get; set; }
 
 

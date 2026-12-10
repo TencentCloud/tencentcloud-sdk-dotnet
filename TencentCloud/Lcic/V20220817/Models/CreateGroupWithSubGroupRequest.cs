@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGroupWithSubGroupRequest : AbstractModel
+    public class CreateGroupWithSubGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待创建的新群组名
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 低代码平台应用ID
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 子群组ID列表，子群组ID不能重复，最多40个
         /// </summary>
-        [JsonProperty("SubGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SubGroupIds")]
         public string[] SubGroupIds{ get; set; }
 
         /// <summary>
         /// 群组默认主讲老师ID
         /// </summary>
-        [JsonProperty("TeacherId")]
+        [Newtonsoft.Json.JsonProperty("TeacherId")]
         public string TeacherId{ get; set; }
 
 

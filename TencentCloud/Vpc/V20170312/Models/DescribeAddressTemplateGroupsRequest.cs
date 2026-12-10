@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAddressTemplateGroupsRequest : AbstractModel
+    public class DescribeAddressTemplateGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,49 +27,49 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>address-template-group-name - String - （过滤条件）IP地址模板集合名称。</li>
         /// <li>address-template-group-id - String - （过滤条件）IP地址模板实集合例ID，例如：ipmg-mdunqeb6。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public string Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public string Limit{ get; set; }
 
         /// <summary>
         /// 是否查询IP地址模板成员标识。
         /// </summary>
-        [JsonProperty("NeedMemberInfo")]
+        [Newtonsoft.Json.JsonProperty("NeedMemberInfo")]
         public bool? NeedMemberInfo{ get; set; }
 
         /// <summary>
         /// 排序字段。支持：`AddressTemplateGroupId ` `CreatedTime` `UpdateTime`。注意：该字段没有默认值。
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序方法。升序：`ASC`，倒序：`DESC`。注意：该字段没有默认值。
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// IP地址成员排序字段。支持：`AddressTemplateId` `UpdateTime`。注意：该字段没有默认值。
         /// </summary>
-        [JsonProperty("MemberOrderField")]
+        [Newtonsoft.Json.JsonProperty("MemberOrderField")]
         public string MemberOrderField{ get; set; }
 
         /// <summary>
         /// IP地址成员排序方法。升序：`ASC`，倒序：`DESC`。注意：该字段没有默认值。
         /// </summary>
-        [JsonProperty("MemberOrderDirection")]
+        [Newtonsoft.Json.JsonProperty("MemberOrderDirection")]
         public string MemberOrderDirection{ get; set; }
 
 

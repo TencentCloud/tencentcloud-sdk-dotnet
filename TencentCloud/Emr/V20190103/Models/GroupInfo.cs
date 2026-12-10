@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupInfo : AbstractModel
+    public class GroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组名
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 用户列表
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public string[] Users{ get; set; }
 
 

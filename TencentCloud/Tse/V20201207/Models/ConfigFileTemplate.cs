@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigFileTemplate : AbstractModel
+    public class ConfigFileTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配置文件模板id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>配置文件模板名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>配置文件模板内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>配置文件模板格式</p>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// <p>配置文件模板注释</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>配置文件模板创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>配置文件模板创建者</p>
         /// </summary>
-        [JsonProperty("CreateBy")]
+        [Newtonsoft.Json.JsonProperty("CreateBy")]
         public string CreateBy{ get; set; }
 
         /// <summary>
         /// <p>配置文件模板修改时间</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>配置文件模板修改者</p>
         /// </summary>
-        [JsonProperty("ModifyBy")]
+        [Newtonsoft.Json.JsonProperty("ModifyBy")]
         public string ModifyBy{ get; set; }
 
 

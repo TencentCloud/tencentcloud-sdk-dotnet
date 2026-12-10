@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceSecurityGroupRequest : AbstractModel
+    public class DescribeInstanceSecurityGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID 列表，数组长度限制[0,100]。请登录 [Redis 控制台](https://console.cloud.tencent.com/redis/instance/list)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

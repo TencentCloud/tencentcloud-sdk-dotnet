@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBlockByIpTimesListRequest : AbstractModel
+    public class DescribeBlockByIpTimesListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// ip查询条件
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 方向
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// vpc间防火墙开关边id
         /// </summary>
-        [JsonProperty("EdgeId")]
+        [Newtonsoft.Json.JsonProperty("EdgeId")]
         public string EdgeId{ get; set; }
 
         /// <summary>
         /// 日志来源 move：vpc间防火墙
         /// </summary>
-        [JsonProperty("LogSource")]
+        [Newtonsoft.Json.JsonProperty("LogSource")]
         public string LogSource{ get; set; }
 
         /// <summary>
         /// 来源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

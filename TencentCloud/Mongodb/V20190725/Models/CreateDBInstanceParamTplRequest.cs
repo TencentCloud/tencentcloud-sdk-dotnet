@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDBInstanceParamTplRequest : AbstractModel
+    public class CreateDBInstanceParamTplRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数模板名称。
         /// </summary>
-        [JsonProperty("TplName")]
+        [Newtonsoft.Json.JsonProperty("TplName")]
         public string TplName{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MONGO_70_WT：MongoDB 7.0 WiredTiger存储引擎版本。
         /// - MONGO_80_WT：MongoDB 8.0 WiredTiger存储引擎版本。
         /// </summary>
-        [JsonProperty("MongoVersion")]
+        [Newtonsoft.Json.JsonProperty("MongoVersion")]
         public string MongoVersion{ get; set; }
 
         /// <summary>
@@ -50,26 +48,26 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - SHARD：分片实例。
         /// - STANDALONE：单节点实例。
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 模板描述信息。
         /// </summary>
-        [JsonProperty("TplDesc")]
+        [Newtonsoft.Json.JsonProperty("TplDesc")]
         public string TplDesc{ get; set; }
 
         /// <summary>
         /// 模板参数，若不配置该参数，则以系统默认模板作为新版本参数。
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public ParamType[] Params{ get; set; }
 
         /// <summary>
         /// 镜像模板 ID。若指定镜像模板，则以该模板为镜像，克隆出一个新的模板。
         /// **注意**：MirrorTplId 不为空值时，MongoVersion 及 ClusterType 将以 MirrorTpl 模板的版本及实例类型为准。
         /// </summary>
-        [JsonProperty("MirrorTplId")]
+        [Newtonsoft.Json.JsonProperty("MirrorTplId")]
         public string MirrorTplId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetLoadDetail : AbstractModel
+    public class AssetLoadDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机名称
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 负载
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
         /// <summary>
         /// 主机Quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 主机Uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
 

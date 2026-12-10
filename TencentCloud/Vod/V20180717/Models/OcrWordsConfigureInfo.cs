@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OcrWordsConfigureInfo : AbstractModel
+    public class OcrWordsConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON：开启文本关键词识别任务；</li>
         /// <li>OFF：关闭文本关键词识别任务。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 关键词过滤标签，指定需要返回的关键词的标签。如果未填或者为空，则全部结果都返回。
         /// 标签个数最多 10 个，每个标签长度最多 16 个字符。
         /// </summary>
-        [JsonProperty("LabelSet")]
+        [Newtonsoft.Json.JsonProperty("LabelSet")]
         public string[] LabelSet{ get; set; }
 
 

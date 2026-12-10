@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Irp.V20220324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecItemData : AbstractModel
+    public class RecItemData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推荐的内容id，即用户行为上报中的itemId
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// 物料子类型，包括如下： 1-图文、2-长视频（横视频）、3-短视频（横视频）、4-小说、5-小视频（竖视频）、6-纯文本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ItemType")]
+        [Newtonsoft.Json.JsonProperty("ItemType")]
         public long? ItemType{ get; set; }
 
         /// <summary>
         /// 推荐内容的权重，取值范围[0,1000000]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// 推荐预测分
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// 关键词，多个用英文分号分割，和物料上传的keyword一致
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

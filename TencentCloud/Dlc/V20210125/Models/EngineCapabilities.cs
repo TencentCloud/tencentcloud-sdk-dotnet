@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EngineCapabilities : AbstractModel
+    public class EngineCapabilities : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>GPU 是否可选</p>
         /// </summary>
-        [JsonProperty("GpuOptional")]
+        [Newtonsoft.Json.JsonProperty("GpuOptional")]
         public bool? GpuOptional{ get; set; }
 
         /// <summary>
         /// <p>是否支持并行配置</p>
         /// </summary>
-        [JsonProperty("SupportsParallelConfig")]
+        [Newtonsoft.Json.JsonProperty("SupportsParallelConfig")]
         public bool? SupportsParallelConfig{ get; set; }
 
         /// <summary>
         /// <p>是否支持远程代码</p>
         /// </summary>
-        [JsonProperty("SupportsRemoteCode")]
+        [Newtonsoft.Json.JsonProperty("SupportsRemoteCode")]
         public bool? SupportsRemoteCode{ get; set; }
 
         /// <summary>
         /// <p>GPU 显存配置键名</p>
         /// </summary>
-        [JsonProperty("GpuMemoryKey")]
+        [Newtonsoft.Json.JsonProperty("GpuMemoryKey")]
         public string GpuMemoryKey{ get; set; }
 
         /// <summary>
         /// <p>并行配置键名列表</p>
         /// </summary>
-        [JsonProperty("ParallelKeys")]
+        [Newtonsoft.Json.JsonProperty("ParallelKeys")]
         public ParallelKeyMapping[] ParallelKeys{ get; set; }
 
 

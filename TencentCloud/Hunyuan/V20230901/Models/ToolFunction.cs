@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ToolFunction : AbstractModel
+    public class ToolFunction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// function名称，只能包含a-z，A-Z，0-9，\_或-
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// function参数，一般为json字符串
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public string Parameters{ get; set; }
 
         /// <summary>
         /// function的简单描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ai3d.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitHunyuanTo3DMotionJobResponse : AbstractModel
+    public class SubmitHunyuanTo3DMotionJobResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID（有效期24小时）</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

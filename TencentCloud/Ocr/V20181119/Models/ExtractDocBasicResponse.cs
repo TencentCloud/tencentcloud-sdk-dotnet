@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractDocBasicResponse : AbstractModel
+    public class ExtractDocBasicResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片旋转角度(角度制)，文本的水平方向
         /// 为 0；顺时针为正，逆时针为负
         /// </summary>
-        [JsonProperty("Angle")]
+        [Newtonsoft.Json.JsonProperty("Angle")]
         public float? Angle{ get; set; }
 
         /// <summary>
         /// 配置结构化文本信息
         /// </summary>
-        [JsonProperty("StructuralList")]
+        [Newtonsoft.Json.JsonProperty("StructuralList")]
         public GroupInfo[] StructuralList{ get; set; }
 
         /// <summary>
         /// 还原文本信息
         /// </summary>
-        [JsonProperty("WordList")]
+        [Newtonsoft.Json.JsonProperty("WordList")]
         public WordItem[] WordList{ get; set; }
 
         /// <summary>
         /// 全部印章信息
         /// </summary>
-        [JsonProperty("SealInfos")]
+        [Newtonsoft.Json.JsonProperty("SealInfos")]
         public SealInfo[] SealInfos{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

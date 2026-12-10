@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoRaFrequencyRequest : AbstractModel
+    public class ModifyLoRaFrequencyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 频点唯一ID
         /// </summary>
-        [JsonProperty("FreqId")]
+        [Newtonsoft.Json.JsonProperty("FreqId")]
         public string FreqId{ get; set; }
 
         /// <summary>
         /// 频点名称
         /// </summary>
-        [JsonProperty("FreqName")]
+        [Newtonsoft.Json.JsonProperty("FreqName")]
         public string FreqName{ get; set; }
 
         /// <summary>
         /// 频点描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 数据上行信道
         /// </summary>
-        [JsonProperty("ChannelsDataUp")]
+        [Newtonsoft.Json.JsonProperty("ChannelsDataUp")]
         public ulong?[] ChannelsDataUp{ get; set; }
 
         /// <summary>
         /// 数据下行信道RX1
         /// </summary>
-        [JsonProperty("ChannelsDataRX1")]
+        [Newtonsoft.Json.JsonProperty("ChannelsDataRX1")]
         public ulong?[] ChannelsDataRX1{ get; set; }
 
         /// <summary>
         /// 数据下行信道RX2
         /// </summary>
-        [JsonProperty("ChannelsDataRX2")]
+        [Newtonsoft.Json.JsonProperty("ChannelsDataRX2")]
         public ulong?[] ChannelsDataRX2{ get; set; }
 
         /// <summary>
         /// 入网上行信道
         /// </summary>
-        [JsonProperty("ChannelsJoinUp")]
+        [Newtonsoft.Json.JsonProperty("ChannelsJoinUp")]
         public ulong?[] ChannelsJoinUp{ get; set; }
 
         /// <summary>
         /// 入网下行信道RX1
         /// </summary>
-        [JsonProperty("ChannelsJoinRX1")]
+        [Newtonsoft.Json.JsonProperty("ChannelsJoinRX1")]
         public ulong?[] ChannelsJoinRX1{ get; set; }
 
         /// <summary>
         /// 入网下行信道RX2
         /// </summary>
-        [JsonProperty("ChannelsJoinRX2")]
+        [Newtonsoft.Json.JsonProperty("ChannelsJoinRX2")]
         public ulong?[] ChannelsJoinRX2{ get; set; }
 
 

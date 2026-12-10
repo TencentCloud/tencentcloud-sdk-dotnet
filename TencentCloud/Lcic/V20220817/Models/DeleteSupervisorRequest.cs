@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSupervisorRequest : AbstractModel
+    public class DeleteSupervisorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 用户ID列表
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public string[] Users{ get; set; }
 
 

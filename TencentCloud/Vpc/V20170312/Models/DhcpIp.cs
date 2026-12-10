@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DhcpIp : AbstractModel
+    public class DhcpIp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `DhcpIp`的`ID`，是`DhcpIp`的唯一标识。
         /// </summary>
-        [JsonProperty("DhcpIpId")]
+        [Newtonsoft.Json.JsonProperty("DhcpIpId")]
         public string DhcpIpId{ get; set; }
 
         /// <summary>
         /// `DhcpIp`所在私有网络`ID`。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// `DhcpIp`所在子网`ID`。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// `DhcpIp`的名称。
         /// </summary>
-        [JsonProperty("DhcpIpName")]
+        [Newtonsoft.Json.JsonProperty("DhcpIpName")]
         public string DhcpIpName{ get; set; }
 
         /// <summary>
         /// IP地址。
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
         /// <summary>
         /// 绑定`EIP`。
         /// </summary>
-        [JsonProperty("AddressIp")]
+        [Newtonsoft.Json.JsonProperty("AddressIp")]
         public string AddressIp{ get; set; }
 
         /// <summary>
         /// `DhcpIp`关联弹性网卡`ID`。
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 被绑定的实例`ID`。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -77,19 +75,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>`AVAILABLE`：运行中</li>
         /// <li>`UNBIND`：未绑定</li>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 标签键值对。	
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

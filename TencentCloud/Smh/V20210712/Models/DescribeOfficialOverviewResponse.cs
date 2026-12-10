@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOfficialOverviewResponse : AbstractModel
+    public class DescribeOfficialOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云盘实例数量
         /// </summary>
-        [JsonProperty("Quantity")]
+        [Newtonsoft.Json.JsonProperty("Quantity")]
         public ulong? Quantity{ get; set; }
 
         /// <summary>
         /// 已经使用的总存储量，单位为 Bytes，由于数字类型精度限制，该字段为 String 类型。
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public string Storage{ get; set; }
 
         /// <summary>
         /// 已经分配和使用的总用户数
         /// </summary>
-        [JsonProperty("UserCount")]
+        [Newtonsoft.Json.JsonProperty("UserCount")]
         public ulong? UserCount{ get; set; }
 
         /// <summary>
         /// 本月外网下行流量，单位为 Bytes，由于数字类型精度限制，该字段为 String 类型。
         /// </summary>
-        [JsonProperty("InternetTraffic")]
+        [Newtonsoft.Json.JsonProperty("InternetTraffic")]
         public string InternetTraffic{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

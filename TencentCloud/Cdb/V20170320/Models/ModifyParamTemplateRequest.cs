@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyParamTemplateRequest : AbstractModel
+    public class ModifyParamTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板 ID。可通过 [DescribeParamTemplates](https://cloud.tencent.com/document/api/236/32659) 接口获取。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// 模板名称，仅支持数字、英文大小写字母、中文以及特殊字符_-./()（）[]+=：:@,且长度不能超过60。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模板描述，长度不超过255。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 参数列表。
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public Parameter[] ParamList{ get; set; }
 
 

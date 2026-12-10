@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVolumeRequest : AbstractModel
+    public class DeleteVolumeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 缓存卷ID。
         /// </summary>
-        [JsonProperty("VolumeId")]
+        [Newtonsoft.Json.JsonProperty("VolumeId")]
         public string VolumeId{ get; set; }
 
 

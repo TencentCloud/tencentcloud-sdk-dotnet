@@ -17,129 +17,127 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaseRole : AbstractModel
+    public class BaseRole : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色id
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public string RoleId{ get; set; }
 
         /// <summary>
         /// 角色名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// 角色昵称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 角色类型, 分为System,Tenant,Project,Commercial
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoleType")]
+        [Newtonsoft.Json.JsonProperty("RoleType")]
         public string RoleType{ get; set; }
 
         /// <summary>
         /// 系统预设
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SystemDefault")]
+        [Newtonsoft.Json.JsonProperty("SystemDefault")]
         public bool? SystemDefault{ get; set; }
 
         /// <summary>
         /// 自定义参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public string Parameters{ get; set; }
 
         /// <summary>
         /// 成员统计
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemberCount")]
+        [Newtonsoft.Json.JsonProperty("MemberCount")]
         public long? MemberCount{ get; set; }
 
         /// <summary>
         /// 权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public RolePrivilege[] Privileges{ get; set; }
 
         /// <summary>
         /// 操作者
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public BaseUser Operator{ get; set; }
 
         /// <summary>
         /// 操作时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperateTime")]
+        [Newtonsoft.Json.JsonProperty("OperateTime")]
         public ulong? OperateTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTimeStr")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeStr")]
         public string CreateTimeStr{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTimeStr")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimeStr")]
         public string UpdateTimeStr{ get; set; }
 
         /// <summary>
         /// 项目id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 创建人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
 

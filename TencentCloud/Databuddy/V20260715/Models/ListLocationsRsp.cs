@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListLocationsRsp : AbstractModel
+    public class ListLocationsRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储位置详情列表（Deprecated: 请使用 Items，平铺含订阅状态；前端切换完成后移除）
         /// </summary>
-        [JsonProperty("Locations")]
+        [Newtonsoft.Json.JsonProperty("Locations")]
         public LocationInfo[] Locations{ get; set; }
 
         /// <summary>
         /// 结果总条数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 快照ID
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// 存储位置 + 订阅平铺列表（与 Locations 同序同长，前端优先使用本字段）；订阅状态判断：FileEventSubscription 非空即已开启
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public ListLocationItem[] Items{ get; set; }
 
 

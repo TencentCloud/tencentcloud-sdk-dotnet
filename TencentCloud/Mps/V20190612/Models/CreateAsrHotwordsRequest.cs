@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAsrHotwordsRequest : AbstractModel
+    public class CreateAsrHotwordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>0 临时热词 1 文件热词</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// <p>热词库名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>热词库文本，Type为 0 必选</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>热词库文件的 base64 的内容（可携带 data URI），Type 为 1 必选</p>
         /// </summary>
-        [JsonProperty("FileContent")]
+        [Newtonsoft.Json.JsonProperty("FileContent")]
         public string FileContent{ get; set; }
 
         /// <summary>
         /// <p>上传的文件名</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
 

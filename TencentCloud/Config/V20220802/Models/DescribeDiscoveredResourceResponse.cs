@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDiscoveredResourceResponse : AbstractModel
+    public class DescribeDiscoveredResourceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源Id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源类型
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 资源名
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 资源地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// 资源可用区
         /// </summary>
-        [JsonProperty("ResourceZone")]
+        [Newtonsoft.Json.JsonProperty("ResourceZone")]
         public string ResourceZone{ get; set; }
 
         /// <summary>
         /// 资源配置
         /// </summary>
-        [JsonProperty("Configuration")]
+        [Newtonsoft.Json.JsonProperty("Configuration")]
         public string Configuration{ get; set; }
 
         /// <summary>
         /// 资源创建时间
         /// </summary>
-        [JsonProperty("ResourceCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ResourceCreateTime")]
         public string ResourceCreateTime{ get; set; }
 
         /// <summary>
         /// 资源标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 资源更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

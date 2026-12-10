@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowResourceUrlInfo : AbstractModel
+    public class FlowResourceUrlInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同流程的ID
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 对应的合同流程的PDF下载链接
         /// </summary>
-        [JsonProperty("ResourceUrlInfos")]
+        [Newtonsoft.Json.JsonProperty("ResourceUrlInfos")]
         public ResourceUrlInfo[] ResourceUrlInfos{ get; set; }
 
 

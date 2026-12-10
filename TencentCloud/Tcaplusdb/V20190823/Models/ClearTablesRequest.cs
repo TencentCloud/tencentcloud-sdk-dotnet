@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClearTablesRequest : AbstractModel
+    public class ClearTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表所属集群实例ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 待清理表信息列表
         /// </summary>
-        [JsonProperty("SelectedTables")]
+        [Newtonsoft.Json.JsonProperty("SelectedTables")]
         public SelectedTableInfoNew[] SelectedTables{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetNatGatewayConnectionRequest : AbstractModel
+    public class ResetNatGatewayConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT网关ID。
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// NAT网关并发连接上限，形如：1000000、3000000、10000000。
         /// </summary>
-        [JsonProperty("MaxConcurrentConnection")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrentConnection")]
         public ulong? MaxConcurrentConnection{ get; set; }
 
         /// <summary>
         /// 独享实例规格。如果要变配到独享实例，此参数必选，取值范围：ExclusiveSmall/ExclusiveMedium1/ExclusiveLarge1
         /// </summary>
-        [JsonProperty("ExclusiveType")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveType")]
         public string ExclusiveType{ get; set; }
 
 

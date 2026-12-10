@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MusicAlbumInfo : AbstractModel
+    public class MusicAlbumInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专辑名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 封面列表。
         /// </summary>
-        [JsonProperty("CoverInfoSet")]
+        [Newtonsoft.Json.JsonProperty("CoverInfoSet")]
         public MusicAlbumCoverInfo[] CoverInfoSet{ get; set; }
 
 

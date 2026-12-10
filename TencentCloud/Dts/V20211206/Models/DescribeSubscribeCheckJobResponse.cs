@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSubscribeCheckJobResponse : AbstractModel
+    public class DescribeSubscribeCheckJobResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订阅实例ID
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
         /// <summary>
         /// 失败或者报错提示，成功则提示success。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 任务运行状态，可能值为 running(运行中),failed(失败),success(成功),unknown(未知状态)。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 当前总体进度，范围 0~100
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// 校验总步骤数
         /// </summary>
-        [JsonProperty("StepAll")]
+        [Newtonsoft.Json.JsonProperty("StepAll")]
         public ulong? StepAll{ get; set; }
 
         /// <summary>
         /// 当前执行步骤
         /// </summary>
-        [JsonProperty("StepNow")]
+        [Newtonsoft.Json.JsonProperty("StepNow")]
         public ulong? StepNow{ get; set; }
 
         /// <summary>
         /// 各个步骤运行状态
         /// </summary>
-        [JsonProperty("Steps")]
+        [Newtonsoft.Json.JsonProperty("Steps")]
         public SubscribeCheckStepInfo[] Steps{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

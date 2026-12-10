@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DedicatedClusterType : AbstractModel
+    public class DedicatedClusterType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置id
         /// </summary>
-        [JsonProperty("DedicatedClusterTypeId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterTypeId")]
         public string DedicatedClusterTypeId{ get; set; }
 
         /// <summary>
         /// 配置描述，对应描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 配置名称，对应计算资源类型
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 创建配置的时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 支持的存储类型列表
         /// </summary>
-        [JsonProperty("SupportedStorageType")]
+        [Newtonsoft.Json.JsonProperty("SupportedStorageType")]
         public string[] SupportedStorageType{ get; set; }
 
         /// <summary>
         /// 支持的上连交换机的链路传输速率
         /// </summary>
-        [JsonProperty("SupportedUplinkGiB")]
+        [Newtonsoft.Json.JsonProperty("SupportedUplinkGiB")]
         public long?[] SupportedUplinkGiB{ get; set; }
 
         /// <summary>
         /// 支持的实例族列表
         /// </summary>
-        [JsonProperty("SupportedInstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("SupportedInstanceFamily")]
         public string[] SupportedInstanceFamily{ get; set; }
 
         /// <summary>
         /// 地板承重要求(KG)
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// 功率要求(KW)
         /// </summary>
-        [JsonProperty("PowerDrawKva")]
+        [Newtonsoft.Json.JsonProperty("PowerDrawKva")]
         public float? PowerDrawKva{ get; set; }
 
         /// <summary>
         /// 显示计算资源规格详情，存储等资源不显示
         /// </summary>
-        [JsonProperty("ComputeFormatDesc")]
+        [Newtonsoft.Json.JsonProperty("ComputeFormatDesc")]
         public string ComputeFormatDesc{ get; set; }
 
 

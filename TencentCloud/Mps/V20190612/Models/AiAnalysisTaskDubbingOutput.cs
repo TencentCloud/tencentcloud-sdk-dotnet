@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskDubbingOutput : AbstractModel
+    public class AiAnalysisTaskDubbingOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>译制视频路径。</p>
         /// </summary>
-        [JsonProperty("VideoPath")]
+        [Newtonsoft.Json.JsonProperty("VideoPath")]
         public string VideoPath{ get; set; }
 
         /// <summary>
         /// <p>标记文件路径</p>
         /// </summary>
-        [JsonProperty("SpeakerPath")]
+        [Newtonsoft.Json.JsonProperty("SpeakerPath")]
         public string SpeakerPath{ get; set; }
 
         /// <summary>
         /// <p>音色id</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>译制视频存储位置。</p>
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
         /// <p>额外结果，目前包含字幕文件结果 Url</p>
         /// </summary>
-        [JsonProperty("ExtraOutput")]
+        [Newtonsoft.Json.JsonProperty("ExtraOutput")]
         public string ExtraOutput{ get; set; }
 
         /// <summary>
         /// <p>译制视频FileId。</p>
         /// </summary>
-        [JsonProperty("VideoFileId")]
+        [Newtonsoft.Json.JsonProperty("VideoFileId")]
         public string VideoFileId{ get; set; }
 
         /// <summary>
         /// <p>标记文件FileId。</p>
         /// </summary>
-        [JsonProperty("SpeakerFileId")]
+        [Newtonsoft.Json.JsonProperty("SpeakerFileId")]
         public string SpeakerFileId{ get; set; }
 
 

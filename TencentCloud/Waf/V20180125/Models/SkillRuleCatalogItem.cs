@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillRuleCatalogItem : AbstractModel
+    public class SkillRuleCatalogItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则分类标识（如 static_analysis、ai_analysis）</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>规则分类中文名称</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

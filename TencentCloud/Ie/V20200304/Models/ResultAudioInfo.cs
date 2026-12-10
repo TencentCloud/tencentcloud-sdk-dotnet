@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResultAudioInfo : AbstractModel
+    public class ResultAudioInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流在媒体文件中的流ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StreamId")]
+        [Newtonsoft.Json.JsonProperty("StreamId")]
         public long? StreamId{ get; set; }
 
         /// <summary>
         /// 流的时长，单位：毫秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceMonitorDataResponse : AbstractModel
+    public class DescribeInstanceMonitorDataResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指标名</p>
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// <p>统计周期</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>数据点数组</p>
         /// </summary>
-        [JsonProperty("DataPoints")]
+        [Newtonsoft.Json.JsonProperty("DataPoints")]
         public DataPoint[] DataPoints{ get; set; }
 
         /// <summary>
         /// <p>message信息</p>
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiSampleFailFaceInfo : AbstractModel
+    public class AiSampleFailFaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对应入参 FaceContents 中错误图片下标，从 0 开始。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public ulong? Index{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0：成功；</li>
         /// <li>其他：失败。</li>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// 错误描述。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

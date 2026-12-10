@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimingL7CacheDataRequest : AbstractModel
+    public class DescribeTimingL7CacheDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>l7Cache_request：响应请求数；</li>
         /// <li> l7Cache_outBandwidth：响应带宽。</li>
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
         /// <summary>
         /// 站点 ID 集合，此参数必填。
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>tagKey<br>   按照【<strong>标签Key</strong>】进行过滤。<br>   类型：String<br>   必选：否</li>
         /// <li>tagValue<br>   按照【<strong>标签Value</strong>】进行过滤。<br>   类型：String<br>   必选：否</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public QueryCondition[] Filters{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>hour：1小时的时间粒度；</li>
         /// <li>day：1天的时间粒度。</li>不填将根据开始时间跟结束时间的间距自动推算粒度，具体为：一小时范围内以min粒度查询，两天范围内以5min粒度查询，七天范围内以hour粒度查询，超过七天以day粒度查询。
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
         /// <summary>
@@ -80,7 +78,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>mainland：中国大陆地区数据；</li>
         /// <li>global：全球数据。</li>不填默认取值为global。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

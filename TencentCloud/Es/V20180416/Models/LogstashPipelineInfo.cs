@@ -17,93 +17,91 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogstashPipelineInfo : AbstractModel
+    public class LogstashPipelineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 管道ID
         /// </summary>
-        [JsonProperty("PipelineId")]
+        [Newtonsoft.Json.JsonProperty("PipelineId")]
         public string PipelineId{ get; set; }
 
         /// <summary>
         /// 管道描述信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PipelineDesc")]
+        [Newtonsoft.Json.JsonProperty("PipelineDesc")]
         public string PipelineDesc{ get; set; }
 
         /// <summary>
         /// 管道配置内容
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// 管道状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 管道的Worker数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Workers")]
+        [Newtonsoft.Json.JsonProperty("Workers")]
         public ulong? Workers{ get; set; }
 
         /// <summary>
         /// 管道批处理大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BatchSize")]
+        [Newtonsoft.Json.JsonProperty("BatchSize")]
         public ulong? BatchSize{ get; set; }
 
         /// <summary>
         /// 管道批处理延迟
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BatchDelay")]
+        [Newtonsoft.Json.JsonProperty("BatchDelay")]
         public ulong? BatchDelay{ get; set; }
 
         /// <summary>
         /// 管道缓冲队列类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueueType")]
+        [Newtonsoft.Json.JsonProperty("QueueType")]
         public string QueueType{ get; set; }
 
         /// <summary>
         /// 管道缓冲队列大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueueMaxBytes")]
+        [Newtonsoft.Json.JsonProperty("QueueMaxBytes")]
         public string QueueMaxBytes{ get; set; }
 
         /// <summary>
         /// 管道缓冲队列检查点写入数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueueCheckPointWrites")]
+        [Newtonsoft.Json.JsonProperty("QueueCheckPointWrites")]
         public ulong? QueueCheckPointWrites{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadInfo : AbstractModel
+    public class DownloadInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>下载链接地址.</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>文件格式（如 CSV / JSON）.</p>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// <p>文件大小（字节）.</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// <p>链接有效时长（秒）.</p>
         /// </summary>
-        [JsonProperty("ExpireSeconds")]
+        [Newtonsoft.Json.JsonProperty("ExpireSeconds")]
         public long? ExpireSeconds{ get; set; }
 
 

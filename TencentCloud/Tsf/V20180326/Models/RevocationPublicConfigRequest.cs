@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RevocationPublicConfigRequest : AbstractModel
+    public class RevocationPublicConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置项发布ID
         /// </summary>
-        [JsonProperty("ConfigReleaseId")]
+        [Newtonsoft.Json.JsonProperty("ConfigReleaseId")]
         public string ConfigReleaseId{ get; set; }
 
 

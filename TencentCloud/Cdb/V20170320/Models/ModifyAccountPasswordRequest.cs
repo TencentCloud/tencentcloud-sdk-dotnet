@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccountPasswordRequest : AbstractModel
+    public class ModifyAccountPasswordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例 ID，格式如：cdb-c1nl9rpv，与云数据库控制台页面中显示的实例 ID 相同。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>数据库账号的新密码。密码应至少包含字母、数字和字符（_+-&amp;=!@#$%^*()）中的两种，长度为8-64个字符。</p>
         /// </summary>
-        [JsonProperty("NewPassword")]
+        [Newtonsoft.Json.JsonProperty("NewPassword")]
         public string NewPassword{ get; set; }
 
         /// <summary>
         /// <p>云数据库账号。可通过 <a href="https://cloud.tencent.com/document/api/236/17499">DescribeAccounts</a> 接口获取。</p>
         /// </summary>
-        [JsonProperty("Accounts")]
+        [Newtonsoft.Json.JsonProperty("Accounts")]
         public Account[] Accounts{ get; set; }
 
         /// <summary>
         /// <p>该字段已废弃。</p>
         /// </summary>
-        [JsonProperty("SkipValidatePassword")]
+        [Newtonsoft.Json.JsonProperty("SkipValidatePassword")]
         [System.Obsolete]
         public bool? SkipValidatePassword{ get; set; }
 

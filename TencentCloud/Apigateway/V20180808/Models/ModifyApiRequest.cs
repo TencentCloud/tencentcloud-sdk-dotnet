@@ -17,341 +17,339 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApiRequest : AbstractModel
+    public class ModifyApiRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API 所在的服务唯一 ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// API 的后端服务类型。支持HTTP、MOCK、TSF、CLB、SCF、WEBSOCKET、TARGET（内测）。
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 请求的前端配置。
         /// </summary>
-        [JsonProperty("RequestConfig")]
+        [Newtonsoft.Json.JsonProperty("RequestConfig")]
         public RequestConfig RequestConfig{ get; set; }
 
         /// <summary>
         /// API 接口唯一 ID。
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// 用户自定义的 API 名称。
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// 用户自定义的 API 接口描述。
         /// </summary>
-        [JsonProperty("ApiDesc")]
+        [Newtonsoft.Json.JsonProperty("ApiDesc")]
         public string ApiDesc{ get; set; }
 
         /// <summary>
         /// API 类型，支持NORMAL和TSF，默认为NORMAL。
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public string ApiType{ get; set; }
 
         /// <summary>
         /// API 鉴权类型。支持SECRET、NONE、OAUTH、APP。默认为NONE。
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// 是否需要签名认证，True 表示需要，False 表示不需要。待废弃。
         /// </summary>
-        [JsonProperty("AuthRequired")]
+        [Newtonsoft.Json.JsonProperty("AuthRequired")]
         public bool? AuthRequired{ get; set; }
 
         /// <summary>
         /// API 的后端服务超时时间，单位是秒。
         /// </summary>
-        [JsonProperty("ServiceTimeout")]
+        [Newtonsoft.Json.JsonProperty("ServiceTimeout")]
         public long? ServiceTimeout{ get; set; }
 
         /// <summary>
         /// API 的前端请求类型，如 HTTP 或 HTTPS 或者 HTTP 和 HTTPS。修改api时推荐必填
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 是否需要开启跨域，Ture 表示需要，False 表示不需要。
         /// </summary>
-        [JsonProperty("EnableCORS")]
+        [Newtonsoft.Json.JsonProperty("EnableCORS")]
         public bool? EnableCORS{ get; set; }
 
         /// <summary>
         /// 常量参数。
         /// </summary>
-        [JsonProperty("ConstantParameters")]
+        [Newtonsoft.Json.JsonProperty("ConstantParameters")]
         public ConstantParameter[] ConstantParameters{ get; set; }
 
         /// <summary>
         /// 前端请求参数。
         /// </summary>
-        [JsonProperty("RequestParameters")]
+        [Newtonsoft.Json.JsonProperty("RequestParameters")]
         public ReqParameter[] RequestParameters{ get; set; }
 
         /// <summary>
         /// 当AuthType 为 OAUTH时，该字段有效， NORMAL：业务api   OAUTH：授权API。
         /// </summary>
-        [JsonProperty("ApiBusinessType")]
+        [Newtonsoft.Json.JsonProperty("ApiBusinessType")]
         public string ApiBusinessType{ get; set; }
 
         /// <summary>
         /// API 的后端 Mock 返回信息。如果 ServiceType 是 Mock，则此参数必传。
         /// </summary>
-        [JsonProperty("ServiceMockReturnMessage")]
+        [Newtonsoft.Json.JsonProperty("ServiceMockReturnMessage")]
         public string ServiceMockReturnMessage{ get; set; }
 
         /// <summary>
         /// API绑定微服务列表。
         /// </summary>
-        [JsonProperty("MicroServices")]
+        [Newtonsoft.Json.JsonProperty("MicroServices")]
         public MicroServiceReq[] MicroServices{ get; set; }
 
         /// <summary>
         /// 微服务的负载均衡配置。
         /// </summary>
-        [JsonProperty("ServiceTsfLoadBalanceConf")]
+        [Newtonsoft.Json.JsonProperty("ServiceTsfLoadBalanceConf")]
         public TsfLoadBalanceConfResp ServiceTsfLoadBalanceConf{ get; set; }
 
         /// <summary>
         /// 微服务的健康检查配置。
         /// </summary>
-        [JsonProperty("ServiceTsfHealthCheckConf")]
+        [Newtonsoft.Json.JsonProperty("ServiceTsfHealthCheckConf")]
         public HealthCheckConf ServiceTsfHealthCheckConf{ get; set; }
 
         /// <summary>
         /// target类型负载均衡配置。（内测阶段）
         /// </summary>
-        [JsonProperty("TargetServicesLoadBalanceConf")]
+        [Newtonsoft.Json.JsonProperty("TargetServicesLoadBalanceConf")]
         public long? TargetServicesLoadBalanceConf{ get; set; }
 
         /// <summary>
         /// target健康检查配置。（内测阶段）
         /// </summary>
-        [JsonProperty("TargetServicesHealthCheckConf")]
+        [Newtonsoft.Json.JsonProperty("TargetServicesHealthCheckConf")]
         public HealthCheckConf TargetServicesHealthCheckConf{ get; set; }
 
         /// <summary>
         /// scf 函数名称。当后端类型是SCF时生效。
         /// </summary>
-        [JsonProperty("ServiceScfFunctionName")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfFunctionName")]
         public string ServiceScfFunctionName{ get; set; }
 
         /// <summary>
         /// scf websocket注册函数。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// </summary>
-        [JsonProperty("ServiceWebsocketRegisterFunctionName")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketRegisterFunctionName")]
         public string ServiceWebsocketRegisterFunctionName{ get; set; }
 
         /// <summary>
         /// scf websocket清理函数。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// </summary>
-        [JsonProperty("ServiceWebsocketCleanupFunctionName")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketCleanupFunctionName")]
         public string ServiceWebsocketCleanupFunctionName{ get; set; }
 
         /// <summary>
         /// scf websocket传输函数。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// </summary>
-        [JsonProperty("ServiceWebsocketTransportFunctionName")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketTransportFunctionName")]
         public string ServiceWebsocketTransportFunctionName{ get; set; }
 
         /// <summary>
         /// scf 函数命名空间。当后端类型是SCF时生效。
         /// </summary>
-        [JsonProperty("ServiceScfFunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfFunctionNamespace")]
         public string ServiceScfFunctionNamespace{ get; set; }
 
         /// <summary>
         /// scf函数版本。当后端类型是SCF时生效。
         /// </summary>
-        [JsonProperty("ServiceScfFunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfFunctionQualifier")]
         public string ServiceScfFunctionQualifier{ get; set; }
 
         /// <summary>
         /// scf websocket注册函数命名空间。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// </summary>
-        [JsonProperty("ServiceWebsocketRegisterFunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketRegisterFunctionNamespace")]
         public string ServiceWebsocketRegisterFunctionNamespace{ get; set; }
 
         /// <summary>
         /// scf websocket传输函数版本。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// </summary>
-        [JsonProperty("ServiceWebsocketRegisterFunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketRegisterFunctionQualifier")]
         public string ServiceWebsocketRegisterFunctionQualifier{ get; set; }
 
         /// <summary>
         /// scf websocket传输函数命名空间。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// </summary>
-        [JsonProperty("ServiceWebsocketTransportFunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketTransportFunctionNamespace")]
         public string ServiceWebsocketTransportFunctionNamespace{ get; set; }
 
         /// <summary>
         /// scf websocket传输函数版本。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// </summary>
-        [JsonProperty("ServiceWebsocketTransportFunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketTransportFunctionQualifier")]
         public string ServiceWebsocketTransportFunctionQualifier{ get; set; }
 
         /// <summary>
         /// scf websocket清理函数命名空间。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// </summary>
-        [JsonProperty("ServiceWebsocketCleanupFunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketCleanupFunctionNamespace")]
         public string ServiceWebsocketCleanupFunctionNamespace{ get; set; }
 
         /// <summary>
         /// scf websocket清理函数版本。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// </summary>
-        [JsonProperty("ServiceWebsocketCleanupFunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketCleanupFunctionQualifier")]
         public string ServiceWebsocketCleanupFunctionQualifier{ get; set; }
 
         /// <summary>
         /// 是否开启响应集成。当后端类型是SCF时生效。
         /// </summary>
-        [JsonProperty("ServiceScfIsIntegratedResponse")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfIsIntegratedResponse")]
         public bool? ServiceScfIsIntegratedResponse{ get; set; }
 
         /// <summary>
         /// 开始调试后计费。（云市场预留字段）
         /// </summary>
-        [JsonProperty("IsDebugAfterCharge")]
+        [Newtonsoft.Json.JsonProperty("IsDebugAfterCharge")]
         public bool? IsDebugAfterCharge{ get; set; }
 
         /// <summary>
         /// 标签。
         /// </summary>
-        [JsonProperty("TagSpecifications")]
+        [Newtonsoft.Json.JsonProperty("TagSpecifications")]
         public Tag TagSpecifications{ get; set; }
 
         /// <summary>
         /// 是否删除自定义响应配置错误码，如果不传或者传 False，不删除，当传 True 时，则删除此 API 所有自定义响应配置错误码。
         /// </summary>
-        [JsonProperty("IsDeleteResponseErrorCodes")]
+        [Newtonsoft.Json.JsonProperty("IsDeleteResponseErrorCodes")]
         public bool? IsDeleteResponseErrorCodes{ get; set; }
 
         /// <summary>
         /// 返回类型。
         /// </summary>
-        [JsonProperty("ResponseType")]
+        [Newtonsoft.Json.JsonProperty("ResponseType")]
         public string ResponseType{ get; set; }
 
         /// <summary>
         /// 自定义响应配置成功响应示例。
         /// </summary>
-        [JsonProperty("ResponseSuccessExample")]
+        [Newtonsoft.Json.JsonProperty("ResponseSuccessExample")]
         public string ResponseSuccessExample{ get; set; }
 
         /// <summary>
         /// 自定义响应配置失败响应示例。
         /// </summary>
-        [JsonProperty("ResponseFailExample")]
+        [Newtonsoft.Json.JsonProperty("ResponseFailExample")]
         public string ResponseFailExample{ get; set; }
 
         /// <summary>
         /// API 的后端服务配置。
         /// </summary>
-        [JsonProperty("ServiceConfig")]
+        [Newtonsoft.Json.JsonProperty("ServiceConfig")]
         public ServiceConfig ServiceConfig{ get; set; }
 
         /// <summary>
         /// 关联的授权API 唯一 ID，当AuthType为OAUTH且ApiBusinessType为NORMAL时生效。标示业务API绑定的oauth2.0授权API唯一ID。
         /// </summary>
-        [JsonProperty("AuthRelationApiId")]
+        [Newtonsoft.Json.JsonProperty("AuthRelationApiId")]
         public string AuthRelationApiId{ get; set; }
 
         /// <summary>
         /// API的后端服务参数。
         /// </summary>
-        [JsonProperty("ServiceParameters")]
+        [Newtonsoft.Json.JsonProperty("ServiceParameters")]
         public ServiceParameter[] ServiceParameters{ get; set; }
 
         /// <summary>
         /// oauth配置。当AuthType是OAUTH时生效。
         /// </summary>
-        [JsonProperty("OauthConfig")]
+        [Newtonsoft.Json.JsonProperty("OauthConfig")]
         public OauthConfig OauthConfig{ get; set; }
 
         /// <summary>
         /// 用户自定义错误码配置。
         /// </summary>
-        [JsonProperty("ResponseErrorCodes")]
+        [Newtonsoft.Json.JsonProperty("ResponseErrorCodes")]
         public ResponseErrorCodeReq[] ResponseErrorCodes{ get; set; }
 
         /// <summary>
         /// 是否开启Base64编码，只有后端为scf时才会生效。
         /// </summary>
-        [JsonProperty("IsBase64Encoded")]
+        [Newtonsoft.Json.JsonProperty("IsBase64Encoded")]
         public bool? IsBase64Encoded{ get; set; }
 
         /// <summary>
         /// 是否开启Base64编码的header触发，只有后端为scf时才会生效。
         /// </summary>
-        [JsonProperty("IsBase64Trigger")]
+        [Newtonsoft.Json.JsonProperty("IsBase64Trigger")]
         public bool? IsBase64Trigger{ get; set; }
 
         /// <summary>
         /// Header触发规则，总规则数不能超过10。
         /// </summary>
-        [JsonProperty("Base64EncodedTriggerRules")]
+        [Newtonsoft.Json.JsonProperty("Base64EncodedTriggerRules")]
         public Base64EncodedTriggerRule[] Base64EncodedTriggerRules{ get; set; }
 
         /// <summary>
         /// 事件总线ID。
         /// </summary>
-        [JsonProperty("EventBusId")]
+        [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }
 
         /// <summary>
         /// scf函数类型。当后端类型是SCF时生效。支持事件触发(EVENT)，http直通云函数(HTTP)。
         /// </summary>
-        [JsonProperty("ServiceScfFunctionType")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfFunctionType")]
         public string ServiceScfFunctionType{ get; set; }
 
         /// <summary>
         /// 是否开启SCF Event异步调用。
         /// </summary>
-        [JsonProperty("ServiceScfEventIsAsyncCall")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfEventIsAsyncCall")]
         public bool? ServiceScfEventIsAsyncCall{ get; set; }
 
         /// <summary>
         /// EIAM应用类型。
         /// </summary>
-        [JsonProperty("EIAMAppType")]
+        [Newtonsoft.Json.JsonProperty("EIAMAppType")]
         public string EIAMAppType{ get; set; }
 
         /// <summary>
         /// EIAM应用认证类型，支持仅认证（AuthenticationOnly）、认证和鉴权（Authorization）。
         /// </summary>
-        [JsonProperty("EIAMAuthType")]
+        [Newtonsoft.Json.JsonProperty("EIAMAuthType")]
         public string EIAMAuthType{ get; set; }
 
         /// <summary>
         /// EIAM应用Token 有效时间，单位为秒，默认为7200秒。
         /// </summary>
-        [JsonProperty("EIAMAppId")]
+        [Newtonsoft.Json.JsonProperty("EIAMAppId")]
         public string EIAMAppId{ get; set; }
 
         /// <summary>
         /// EIAM应用ID。
         /// </summary>
-        [JsonProperty("TokenTimeout")]
+        [Newtonsoft.Json.JsonProperty("TokenTimeout")]
         public long? TokenTimeout{ get; set; }
 
 

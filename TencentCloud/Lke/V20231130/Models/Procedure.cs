@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Procedure : AbstractModel
+    public class Procedure : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行过程英语名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 中文名, 用于展示
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 状态常量: 使用中: processing, 成功: success, 失败: failed
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 消耗 token 数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 调试信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Debugging")]
+        [Newtonsoft.Json.JsonProperty("Debugging")]
         public ProcedureDebugging Debugging{ get; set; }
 
         /// <summary>
         /// 计费资源状态，1：可用，2：不可用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public ulong? ResourceStatus{ get; set; }
 
         /// <summary>
         /// 输入消耗 token 数
         /// </summary>
-        [JsonProperty("InputCount")]
+        [Newtonsoft.Json.JsonProperty("InputCount")]
         public ulong? InputCount{ get; set; }
 
         /// <summary>
         /// 输出消耗 token 数
         /// </summary>
-        [JsonProperty("OutputCount")]
+        [Newtonsoft.Json.JsonProperty("OutputCount")]
         public ulong? OutputCount{ get; set; }
 
 

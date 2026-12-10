@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileInfo : AbstractModel
+    public class FileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 完整路径：浏览路径 + "/" + 名称（浏览根目录时为 "/名称"）
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 文件大小，单位是Bytes
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 文件mtime
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public long? ModifyTime{ get; set; }
 
         /// <summary>
         /// 文件ctime
         /// </summary>
-        [JsonProperty("ChangeTime")]
+        [Newtonsoft.Json.JsonProperty("ChangeTime")]
         public long? ChangeTime{ get; set; }
 
         /// <summary>
         /// 文件类型。取值包含"dir"、"file"、"symlink"
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

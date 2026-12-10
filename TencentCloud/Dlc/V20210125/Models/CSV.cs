@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CSV : AbstractModel
+    public class CSV : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 压缩格式，["Snappy", "Gzip", "None"选一]。
         /// </summary>
-        [JsonProperty("CodeCompress")]
+        [Newtonsoft.Json.JsonProperty("CodeCompress")]
         public string CodeCompress{ get; set; }
 
         /// <summary>
         /// CSV序列化及反序列化数据结构。
         /// </summary>
-        [JsonProperty("CSVSerde")]
+        [Newtonsoft.Json.JsonProperty("CSVSerde")]
         public CSVSerde CSVSerde{ get; set; }
 
         /// <summary>
         /// 标题行，默认为0。
         /// </summary>
-        [JsonProperty("HeadLines")]
+        [Newtonsoft.Json.JsonProperty("HeadLines")]
         public long? HeadLines{ get; set; }
 
         /// <summary>
         /// 格式，默认值为CSV
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDocAttrRangeRequest : AbstractModel
+    public class ModifyDocAttrRangeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID，获取方法参看[如何获取   BotBizId](https://cloud.tencent.com/document/product/1759/109469#4eecb8c1-6ce4-45f5-8fa2-b269449d8efa)
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// 文档ID
         /// </summary>
-        [JsonProperty("DocBizIds")]
+        [Newtonsoft.Json.JsonProperty("DocBizIds")]
         public string[] DocBizIds{ get; set; }
 
         /// <summary>
         /// 属性标签适用范围 1：全部，2：按条件
         /// </summary>
-        [JsonProperty("AttrRange")]
+        [Newtonsoft.Json.JsonProperty("AttrRange")]
         public ulong? AttrRange{ get; set; }
 
         /// <summary>
         /// 属性标签引用，LabelBizIds可通过 DescribeAttributeLabel 接口获取
         /// </summary>
-        [JsonProperty("AttrLabels")]
+        [Newtonsoft.Json.JsonProperty("AttrLabels")]
         public AttrLabelRefer[] AttrLabels{ get; set; }
 
 

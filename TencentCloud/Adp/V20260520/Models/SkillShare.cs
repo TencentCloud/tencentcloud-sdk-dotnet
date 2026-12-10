@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillShare : AbstractModel
+    public class SkillShare : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>审批ID</p>
         /// </summary>
-        [JsonProperty("ApprovalId")]
+        [Newtonsoft.Json.JsonProperty("ApprovalId")]
         public string ApprovalId{ get; set; }
 
         /// <summary>
         /// <p>共享后关联的新 skill_id</p>
         /// </summary>
-        [JsonProperty("ShareSkillId")]
+        [Newtonsoft.Json.JsonProperty("ShareSkillId")]
         public string ShareSkillId{ get; set; }
 
         /// <summary>
         /// <p>共享版本，如 1.0.0</p>
         /// </summary>
-        [JsonProperty("ShareVersion")]
+        [Newtonsoft.Json.JsonProperty("ShareVersion")]
         public string ShareVersion{ get; set; }
 
         /// <summary>
         /// <p>共享版本ID</p>
         /// </summary>
-        [JsonProperty("ShareVersionId")]
+        [Newtonsoft.Json.JsonProperty("ShareVersionId")]
         public string ShareVersionId{ get; set; }
 
         /// <summary>
         /// <p>原 skill_id</p>
         /// </summary>
-        [JsonProperty("SkillId")]
+        [Newtonsoft.Json.JsonProperty("SkillId")]
         public string SkillId{ get; set; }
 
         /// <summary>
         /// <p>共享状态</p><p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 | 未共享 |<br>| 1 | 已共享 |<br>| 2 | 审批中 |</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>企业共享范围</p>
         /// </summary>
-        [JsonProperty("CorpShareConfig")]
+        [Newtonsoft.Json.JsonProperty("CorpShareConfig")]
         public SkillCorpShareConfig CorpShareConfig{ get; set; }
 
 

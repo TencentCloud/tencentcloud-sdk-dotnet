@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeletePolicyRequest : AbstractModel
+    public class BatchDeletePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除权限配置的项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 删除权限配置的远端设备ID列表
         /// </summary>
-        [JsonProperty("RemoteDeviceIds")]
+        [Newtonsoft.Json.JsonProperty("RemoteDeviceIds")]
         public string[] RemoteDeviceIds{ get; set; }
 
         /// <summary>
         /// 删除权限配置的权限模式, black为黑名单，white为白名单
         /// </summary>
-        [JsonProperty("PolicyMode")]
+        [Newtonsoft.Json.JsonProperty("PolicyMode")]
         public string PolicyMode{ get; set; }
 
 

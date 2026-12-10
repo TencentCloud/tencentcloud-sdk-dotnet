@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkGroupIdSetOfUserId : AbstractModel
+    public class WorkGroupIdSetOfUserId : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户Id，和CAM侧Uin匹配
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 工作组Id集合
         /// </summary>
-        [JsonProperty("WorkGroupIds")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupIds")]
         public long?[] WorkGroupIds{ get; set; }
 
 

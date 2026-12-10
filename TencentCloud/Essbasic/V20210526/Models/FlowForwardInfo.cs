@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowForwardInfo : AbstractModel
+    public class FlowForwardInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同流程ID，为32位字符串。此接口的合同流程ID需要由[创建签署流程](https://qian.tencent.com/developers/companyApis/startFlows/CreateFlow)接口创建得到。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 签署方经办人在合同中的参与方ID，为32位字符串。
         /// </summary>
-        [JsonProperty("RecipientId")]
+        [Newtonsoft.Json.JsonProperty("RecipientId")]
         public string RecipientId{ get; set; }
 
 

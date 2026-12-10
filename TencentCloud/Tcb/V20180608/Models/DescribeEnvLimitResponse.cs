@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEnvLimitResponse : AbstractModel
+    public class DescribeEnvLimitResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境总数上限
         /// </summary>
-        [JsonProperty("MaxEnvNum")]
+        [Newtonsoft.Json.JsonProperty("MaxEnvNum")]
         public long? MaxEnvNum{ get; set; }
 
         /// <summary>
         /// 目前环境总数
         /// </summary>
-        [JsonProperty("CurrentEnvNum")]
+        [Newtonsoft.Json.JsonProperty("CurrentEnvNum")]
         public long? CurrentEnvNum{ get; set; }
 
         /// <summary>
         /// 免费环境数量上限
         /// </summary>
-        [JsonProperty("MaxFreeEnvNum")]
+        [Newtonsoft.Json.JsonProperty("MaxFreeEnvNum")]
         public long? MaxFreeEnvNum{ get; set; }
 
         /// <summary>
         /// 目前免费环境数量
         /// </summary>
-        [JsonProperty("CurrentFreeEnvNum")]
+        [Newtonsoft.Json.JsonProperty("CurrentFreeEnvNum")]
         public long? CurrentFreeEnvNum{ get; set; }
 
         /// <summary>
         /// 总计允许销毁环境次数上限
         /// </summary>
-        [JsonProperty("MaxDeleteTotal")]
+        [Newtonsoft.Json.JsonProperty("MaxDeleteTotal")]
         public long? MaxDeleteTotal{ get; set; }
 
         /// <summary>
         /// 目前已销毁环境次数
         /// </summary>
-        [JsonProperty("CurrentDeleteTotal")]
+        [Newtonsoft.Json.JsonProperty("CurrentDeleteTotal")]
         public long? CurrentDeleteTotal{ get; set; }
 
         /// <summary>
         /// 每月允许销毁环境次数上限
         /// </summary>
-        [JsonProperty("MaxDeleteMonthly")]
+        [Newtonsoft.Json.JsonProperty("MaxDeleteMonthly")]
         public long? MaxDeleteMonthly{ get; set; }
 
         /// <summary>
         /// 本月已销毁环境次数
         /// </summary>
-        [JsonProperty("CurrentDeleteMonthly")]
+        [Newtonsoft.Json.JsonProperty("CurrentDeleteMonthly")]
         public long? CurrentDeleteMonthly{ get; set; }
 
         /// <summary>
         /// 微信网关体验版可购买月份数
         /// </summary>
-        [JsonProperty("MaxFreeTrialNum")]
+        [Newtonsoft.Json.JsonProperty("MaxFreeTrialNum")]
         public long? MaxFreeTrialNum{ get; set; }
 
         /// <summary>
         /// 微信网关体验版已购买月份数
         /// </summary>
-        [JsonProperty("CurrentFreeTrialNum")]
+        [Newtonsoft.Json.JsonProperty("CurrentFreeTrialNum")]
         public long? CurrentFreeTrialNum{ get; set; }
 
         /// <summary>
         /// 转支付限额总数
         /// </summary>
-        [JsonProperty("ChangePayTotal")]
+        [Newtonsoft.Json.JsonProperty("ChangePayTotal")]
         public long? ChangePayTotal{ get; set; }
 
         /// <summary>
         /// 当前已用转支付次数
         /// </summary>
-        [JsonProperty("CurrentChangePayTotal")]
+        [Newtonsoft.Json.JsonProperty("CurrentChangePayTotal")]
         public long? CurrentChangePayTotal{ get; set; }
 
         /// <summary>
         /// 转支付每月限额
         /// </summary>
-        [JsonProperty("ChangePayMonthly")]
+        [Newtonsoft.Json.JsonProperty("ChangePayMonthly")]
         public long? ChangePayMonthly{ get; set; }
 
         /// <summary>
         /// 本月已用转支付额度
         /// </summary>
-        [JsonProperty("CurrentChangePayMonthly")]
+        [Newtonsoft.Json.JsonProperty("CurrentChangePayMonthly")]
         public long? CurrentChangePayMonthly{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

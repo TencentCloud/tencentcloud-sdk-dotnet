@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PushTrainingMetricsRequest : AbstractModel
+    public class PushTrainingMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TI工作空间ID</p><p>仅用于“工作空间”白名单功能。如需使用，请联系TI管理员开通白名单。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// 指标数据
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public MetricData[] Data{ get; set; }
 
 

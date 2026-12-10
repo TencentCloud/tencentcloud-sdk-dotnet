@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Vrs.V20200824.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Words : AbstractModel
+    public class Words : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 准确度 (小于75则认为不合格)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PronAccuracy")]
+        [Newtonsoft.Json.JsonProperty("PronAccuracy")]
         public float? PronAccuracy{ get; set; }
 
         /// <summary>
         /// 流畅度 (小于0.95则认为不合格)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PronFluency")]
+        [Newtonsoft.Json.JsonProperty("PronFluency")]
         public float? PronFluency{ get; set; }
 
         /// <summary>
@@ -48,14 +46,14 @@ namespace TencentCloud.Vrs.V20200824.Models
         /// 5: unknown 未知错误
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public long? Tag{ get; set; }
 
         /// <summary>
         /// 字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Word")]
+        [Newtonsoft.Json.JsonProperty("Word")]
         public string Word{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrganizationAuthUrl : AbstractModel
+    public class OrganizationAuthUrl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,25 +29,25 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// `1.链接仅单次有效，每次登录需要需要重新创建新的链接`
         /// `2.创建的链接应避免被转义，如：&被转义为\u0026；如使用Postman请求后，请选择响应类型为 JSON，否则链接将被转义`
         /// </summary>
-        [JsonProperty("AuthUrl")]
+        [Newtonsoft.Json.JsonProperty("AuthUrl")]
         public string AuthUrl{ get; set; }
 
         /// <summary>
         /// 企业批量注册的错误信息，例如：企业三要素不通过
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 企业批量注册 传递过来的企业名称，方便客户定位企业	
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// 企业批量注册的唯一 Id， 此 Id 可以用在[创建企业批量认证链接-单链接](https://qian.tencent.com/developers/partnerApis/accounts/CreateBatchOrganizationRegistrationTasks)。
         /// </summary>
-        [JsonProperty("SubTaskId")]
+        [Newtonsoft.Json.JsonProperty("SubTaskId")]
         public string SubTaskId{ get; set; }
 
 

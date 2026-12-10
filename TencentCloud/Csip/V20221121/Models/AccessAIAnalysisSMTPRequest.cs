@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessAIAnalysisSMTPRequest : AbstractModel
+    public class AccessAIAnalysisSMTPRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>邮箱账号</p>
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// <p>邮箱类型</p><p>枚举值：</p><ul><li>1： QQ邮箱</li><li>2： GMail</li><li>3： OutLook</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>邮箱授权密码</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

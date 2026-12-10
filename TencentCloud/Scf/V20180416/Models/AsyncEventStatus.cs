@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsyncEventStatus : AbstractModel
+    public class AsyncEventStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异步事件状态，RUNNING 表示运行中, FINISHED 表示调用成功, ABORTED 表示调用终止, FAILED 表示调用失败。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 请求状态码
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// 异步执行请求 Id
         /// </summary>
-        [JsonProperty("InvokeRequestId")]
+        [Newtonsoft.Json.JsonProperty("InvokeRequestId")]
         public string InvokeRequestId{ get; set; }
 
 

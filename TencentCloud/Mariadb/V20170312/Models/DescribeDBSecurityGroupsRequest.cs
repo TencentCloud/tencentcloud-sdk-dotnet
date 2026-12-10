@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBSecurityGroupsRequest : AbstractModel
+    public class DescribeDBSecurityGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库引擎名称，本接口取值：mariadb。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

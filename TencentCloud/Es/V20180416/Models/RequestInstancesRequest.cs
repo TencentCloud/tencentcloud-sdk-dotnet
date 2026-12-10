@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestInstancesRequest : AbstractModel
+    public class RequestInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRegisterCodeRequest : AbstractModel
+    public class CreateRegisterCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 注册码描述。最大长度为 128 字符。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 注册实例名称前缀。最大长度为 32 字符。
         /// </summary>
-        [JsonProperty("InstanceNamePrefix")]
+        [Newtonsoft.Json.JsonProperty("InstanceNamePrefix")]
         public string InstanceNamePrefix{ get; set; }
 
         /// <summary>
         /// 该注册码允许注册的实例数目。默认值为 10，最小值为 1，最大值为 10000。
         /// </summary>
-        [JsonProperty("RegisterLimit")]
+        [Newtonsoft.Json.JsonProperty("RegisterLimit")]
         public long? RegisterLimit{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - 若传入值小于等于 99999，则以小时为单位设置有效时间。
         /// - 若传入值大于 99999，则设置为长期有效。
         /// </summary>
-        [JsonProperty("EffectiveTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveTime")]
         public long? EffectiveTime{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// 取值应为标准 IPv4 或 CIDRv4 格式。例如 192.168.1.1 或 192.168.0.0/16。
         /// </summary>
-        [JsonProperty("IpAddressRange")]
+        [Newtonsoft.Json.JsonProperty("IpAddressRange")]
         public string IpAddressRange{ get; set; }
 
 

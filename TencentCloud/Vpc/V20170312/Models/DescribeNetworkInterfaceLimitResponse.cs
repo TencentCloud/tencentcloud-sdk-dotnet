@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNetworkInterfaceLimitResponse : AbstractModel
+    public class DescribeNetworkInterfaceLimitResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标准型弹性网卡配额。
         /// </summary>
-        [JsonProperty("EniQuantity")]
+        [Newtonsoft.Json.JsonProperty("EniQuantity")]
         public long? EniQuantity{ get; set; }
 
         /// <summary>
         /// 每个标准型弹性网卡可以分配的IP配额。
         /// </summary>
-        [JsonProperty("EniPrivateIpAddressQuantity")]
+        [Newtonsoft.Json.JsonProperty("EniPrivateIpAddressQuantity")]
         public long? EniPrivateIpAddressQuantity{ get; set; }
 
         /// <summary>
         /// 扩展型网卡配额。
         /// </summary>
-        [JsonProperty("ExtendEniQuantity")]
+        [Newtonsoft.Json.JsonProperty("ExtendEniQuantity")]
         public long? ExtendEniQuantity{ get; set; }
 
         /// <summary>
         /// 每个扩展型弹性网卡可以分配的IP配额。
         /// </summary>
-        [JsonProperty("ExtendEniPrivateIpAddressQuantity")]
+        [Newtonsoft.Json.JsonProperty("ExtendEniPrivateIpAddressQuantity")]
         public long? ExtendEniPrivateIpAddressQuantity{ get; set; }
 
         /// <summary>
         /// 中继网卡配额。
         /// </summary>
-        [JsonProperty("SubEniQuantity")]
+        [Newtonsoft.Json.JsonProperty("SubEniQuantity")]
         public long? SubEniQuantity{ get; set; }
 
         /// <summary>
         /// 每个中继网卡可以分配的IP配额。
         /// </summary>
-        [JsonProperty("SubEniPrivateIpAddressQuantity")]
+        [Newtonsoft.Json.JsonProperty("SubEniPrivateIpAddressQuantity")]
         public long? SubEniPrivateIpAddressQuantity{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

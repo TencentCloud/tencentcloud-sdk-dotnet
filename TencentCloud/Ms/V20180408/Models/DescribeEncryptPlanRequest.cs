@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEncryptPlanRequest : AbstractModel
+    public class DescribeEncryptPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台类型  1.android加固   2.ios源码混淆  3.sdk加固  4.applet小程序加固
         /// </summary>
-        [JsonProperty("PlatformType")]
+        [Newtonsoft.Json.JsonProperty("PlatformType")]
         public long? PlatformType{ get; set; }
 
         /// <summary>
         /// 订单采购类型 1-免费试用 2-按年收费 3-按次收费
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public long? OrderType{ get; set; }
 
         /// <summary>
         /// 1-在线加固；2-输出工具
         /// </summary>
-        [JsonProperty("EncryptOpType")]
+        [Newtonsoft.Json.JsonProperty("EncryptOpType")]
         public long? EncryptOpType{ get; set; }
 
         /// <summary>
         /// 本次加固使用的资源id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// （条件过滤字段）加固查询时，根据包名查询
         /// </summary>
-        [JsonProperty("AppPkgName")]
+        [Newtonsoft.Json.JsonProperty("AppPkgName")]
         public string AppPkgName{ get; set; }
 
         /// <summary>
         /// （条件过滤字段）加固查询时，根据应用格式查询，枚举值：“apk”、“aab”
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
 

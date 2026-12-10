@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteConsoleSharingRequest : AbstractModel
+    public class DeleteConsoleSharingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 通过 [获取免密分享列表](https://cloud.tencent.com/document/product/614/109798) 获取免密分享Id。 
         /// - 通过 [创建免密分享](https://cloud.tencent.com/document/product/614/109800) 获取免密分享Id。
         /// </summary>
-        [JsonProperty("SharingId")]
+        [Newtonsoft.Json.JsonProperty("SharingId")]
         public string SharingId{ get; set; }
 
 

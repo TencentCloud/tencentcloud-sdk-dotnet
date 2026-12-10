@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaDivulgeScanRuleSetList : AbstractModel
+    public class SaDivulgeScanRuleSetList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Value
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Code
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// Message
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

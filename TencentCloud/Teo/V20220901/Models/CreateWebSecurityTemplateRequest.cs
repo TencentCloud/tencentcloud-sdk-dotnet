@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWebSecurityTemplateRequest : AbstractModel
+    public class CreateWebSecurityTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。该参数明确策略模板在访问权限上归属的站点。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 策略模板名称。由中文、英文、数字和下划线组成，不能以下划线开头，且长度不能超过 32 个字符。
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 安全策略模板配置内容，字段为空时生成默认配置。目前支持 Web 防护模块中的例外规则、自定义规则、速率限制规则和托管规则配置，通过表达式语法对安全策略进行配置。 Bot 管理规则配置暂不支持，正在开发中。
         /// </summary>
-        [JsonProperty("SecurityPolicy")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicy")]
         public SecurityPolicy SecurityPolicy{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceUsageResponse : AbstractModel
+    public class DescribeResourceUsageResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CRD使用量
         /// </summary>
-        [JsonProperty("CRDUsage")]
+        [Newtonsoft.Json.JsonProperty("CRDUsage")]
         public ResourceUsage CRDUsage{ get; set; }
 
         /// <summary>
         /// Pod使用量，单位：个数
         /// </summary>
-        [JsonProperty("PodUsage")]
+        [Newtonsoft.Json.JsonProperty("PodUsage")]
         public ulong? PodUsage{ get; set; }
 
         /// <summary>
         /// ReplicaSet使用量，单位：个数
         /// </summary>
-        [JsonProperty("RSUsage")]
+        [Newtonsoft.Json.JsonProperty("RSUsage")]
         public ulong? RSUsage{ get; set; }
 
         /// <summary>
         /// ConfigMap使用量，单位：个数
         /// </summary>
-        [JsonProperty("ConfigMapUsage")]
+        [Newtonsoft.Json.JsonProperty("ConfigMapUsage")]
         public ulong? ConfigMapUsage{ get; set; }
 
         /// <summary>
         /// 其他资源使用量
         /// </summary>
-        [JsonProperty("OtherUsage")]
+        [Newtonsoft.Json.JsonProperty("OtherUsage")]
         public ResourceUsage OtherUsage{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

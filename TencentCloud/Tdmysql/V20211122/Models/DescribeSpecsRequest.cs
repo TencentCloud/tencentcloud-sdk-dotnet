@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpecsRequest : AbstractModel
+    public class DescribeSpecsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全能型副本数，当前支持范围：1-3，默认为3</p>
         /// </summary>
-        [JsonProperty("FullReplications")]
+        [Newtonsoft.Json.JsonProperty("FullReplications")]
         public long? FullReplications{ get; set; }
 
         /// <summary>
         /// <p>独享实例</p>
         /// </summary>
-        [JsonProperty("IsExclusiveInstance")]
+        [Newtonsoft.Json.JsonProperty("IsExclusiveInstance")]
         public long? IsExclusiveInstance{ get; set; }
 
         /// <summary>
         /// <p>可用区组合列表</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

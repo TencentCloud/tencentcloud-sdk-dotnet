@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeInstanceVersionRequest : AbstractModel
+    public class UpgradeInstanceVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 不支持 Redis 2.8 版本升级架构。
         /// - 不支持从集群架构降级至标准架构。
         /// </summary>
-        [JsonProperty("TargetInstanceType")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceType")]
         public string TargetInstanceType{ get; set; }
 
         /// <summary>
@@ -39,13 +37,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 1：维护时间窗切换。
         /// - 2：立即切换。
         /// </summary>
-        [JsonProperty("SwitchOption")]
+        [Newtonsoft.Json.JsonProperty("SwitchOption")]
         public long? SwitchOption{ get; set; }
 
         /// <summary>
         /// 指定实例 ID。例如：crs-xjhsdj****，请登录[Redis控制台](https://console.cloud.tencent.com/redis#/)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

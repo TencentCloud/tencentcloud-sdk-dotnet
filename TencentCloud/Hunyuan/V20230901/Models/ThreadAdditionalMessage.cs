@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThreadAdditionalMessage : AbstractModel
+    public class ThreadAdditionalMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 附件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Attachments")]
+        [Newtonsoft.Json.JsonProperty("Attachments")]
         public ThreadMessageAttachmentObject[] Attachments{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteServiceAccountRequest : AbstractModel
+    public class DeleteServiceAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id	
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// 服务级账号名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceDetail : AbstractModel
+    public class InstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群状态，0：运行中，1：不在运行
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 读写集群剩余内存容量，单位GB
         /// </summary>
-        [JsonProperty("ReadWriteTotalLeaveMemory")]
+        [Newtonsoft.Json.JsonProperty("ReadWriteTotalLeaveMemory")]
         public float? ReadWriteTotalLeaveMemory{ get; set; }
 
         /// <summary>
         /// 读写集群剩余磁盘容量，单位GB
         /// </summary>
-        [JsonProperty("ReadWriteTotalLeaveDisk")]
+        [Newtonsoft.Json.JsonProperty("ReadWriteTotalLeaveDisk")]
         public float? ReadWriteTotalLeaveDisk{ get; set; }
 
         /// <summary>
         /// 读写集群总内存容量，单位GB
         /// </summary>
-        [JsonProperty("ReadWriteTotalMemory")]
+        [Newtonsoft.Json.JsonProperty("ReadWriteTotalMemory")]
         public float? ReadWriteTotalMemory{ get; set; }
 
         /// <summary>
         /// 读写集群总磁盘容量，单位GB
         /// </summary>
-        [JsonProperty("ReadWriteTotalDisk")]
+        [Newtonsoft.Json.JsonProperty("ReadWriteTotalDisk")]
         public float? ReadWriteTotalDisk{ get; set; }
 
         /// <summary>
         /// 只读集群剩余内存容量，单位GB
         /// </summary>
-        [JsonProperty("ReadOnlyTotalLeaveMemory")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyTotalLeaveMemory")]
         public float? ReadOnlyTotalLeaveMemory{ get; set; }
 
         /// <summary>
         /// 只读集群剩余磁盘容量，单位GB
         /// </summary>
-        [JsonProperty("ReadOnlyTotalLeaveDisk")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyTotalLeaveDisk")]
         public float? ReadOnlyTotalLeaveDisk{ get; set; }
 
         /// <summary>
         /// 只读集群总内存容量，单位GB
         /// </summary>
-        [JsonProperty("ReadOnlyTotalMemory")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyTotalMemory")]
         public float? ReadOnlyTotalMemory{ get; set; }
 
         /// <summary>
         /// 只读集群总磁盘容量，单位GB
         /// </summary>
-        [JsonProperty("ReadOnlyTotalDisk")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyTotalDisk")]
         public float? ReadOnlyTotalDisk{ get; set; }
 
         /// <summary>
         /// 集群设备详情
         /// </summary>
-        [JsonProperty("InstanceDeviceInfos")]
+        [Newtonsoft.Json.JsonProperty("InstanceDeviceInfos")]
         public InstanceDeviceInfo[] InstanceDeviceInfos{ get; set; }
 
 

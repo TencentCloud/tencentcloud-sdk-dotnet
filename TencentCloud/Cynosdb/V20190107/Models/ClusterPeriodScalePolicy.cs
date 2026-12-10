@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterPeriodScalePolicy : AbstractModel
+    public class ClusterPeriodScalePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略ID</p>
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// <p>实例类型。rw-读写类型，ro-只读类型。</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>弹性下限, 后续废弃, 请使用MinCcu</p>
         /// </summary>
-        [JsonProperty("MinCpu")]
+        [Newtonsoft.Json.JsonProperty("MinCpu")]
         public float? MinCpu{ get; set; }
 
         /// <summary>
         /// <p>弹性上限,后续废弃，请使用MaxCcu</p>
         /// </summary>
-        [JsonProperty("MaxCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxCpu")]
         public float? MaxCpu{ get; set; }
 
         /// <summary>
         /// <p>弹性开始时间</p>
         /// </summary>
-        [JsonProperty("ScaleStartTime")]
+        [Newtonsoft.Json.JsonProperty("ScaleStartTime")]
         public string ScaleStartTime{ get; set; }
 
         /// <summary>
         /// <p>弹性结束时间</p>
         /// </summary>
-        [JsonProperty("ScaleEndTime")]
+        [Newtonsoft.Json.JsonProperty("ScaleEndTime")]
         public string ScaleEndTime{ get; set; }
 
         /// <summary>
         /// <p>策略有效起始日期时间</p>
         /// </summary>
-        [JsonProperty("PolicyStartTime")]
+        [Newtonsoft.Json.JsonProperty("PolicyStartTime")]
         public string PolicyStartTime{ get; set; }
 
         /// <summary>
         /// <p>策略有效截止日期时间</p>
         /// </summary>
-        [JsonProperty("PolicyEndTime")]
+        [Newtonsoft.Json.JsonProperty("PolicyEndTime")]
         public string PolicyEndTime{ get; set; }
 
         /// <summary>
         /// <p>周期类型。day-天， week-星期，month-月</p>
         /// </summary>
-        [JsonProperty("PeriodType")]
+        [Newtonsoft.Json.JsonProperty("PeriodType")]
         public string PeriodType{ get; set; }
 
         /// <summary>
         /// <p>在周期内的时间配置。对于week，表示星期几；对于month，表示几号。对于day，此参数不生效。</p>
         /// </summary>
-        [JsonProperty("PeriodConfig")]
+        [Newtonsoft.Json.JsonProperty("PeriodConfig")]
         public long?[] PeriodConfig{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>策略状态。normal-正常，expired-过期, deleted-删除</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyResourceRenewFlagRequest : AbstractModel
+    public class ModifyResourceRenewFlagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大禹子产品代号（bgpip表示高防IP；net表示高防IP专业版；shield表示棋牌盾；bgp表示独享包；bgp-multip表示共享包；insurance表示保险包；staticpack表示三网套餐包）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 资源Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 自动续费标记（0手动续费；1自动续费；2到期不续费）
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public ulong? RenewFlag{ get; set; }
 
 

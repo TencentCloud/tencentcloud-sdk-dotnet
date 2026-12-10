@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterFwBypassRequest : AbstractModel
+    public class ModifyClusterFwBypassRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>防火墙类型，&quot;VPC_FW&quot;-VPC防火墙，&quot;NAT_FW&quot;-NAT防火墙</p>
         /// </summary>
-        [JsonProperty("FwType")]
+        [Newtonsoft.Json.JsonProperty("FwType")]
         public string FwType{ get; set; }
 
         /// <summary>
         /// <p>云联网实例ID</p>
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// <p>Bypass开关，true-开启Bypass（禁用正常下一跳，流量绕过防火墙），false-关闭Bypass（启用正常下一跳，流量经过防火墙）</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>NAT防火墙实例ID，FwType为nat时必填</p>
         /// </summary>
-        [JsonProperty("NatInsId")]
+        [Newtonsoft.Json.JsonProperty("NatInsId")]
         public string NatInsId{ get; set; }
 
 

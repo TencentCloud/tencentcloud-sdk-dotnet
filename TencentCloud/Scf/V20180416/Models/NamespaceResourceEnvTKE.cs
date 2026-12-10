@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamespaceResourceEnvTKE : AbstractModel
+    public class NamespaceResourceEnvTKE : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetID")]
+        [Newtonsoft.Json.JsonProperty("SubnetID")]
         public string SubnetID{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 数据存储地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataPath")]
+        [Newtonsoft.Json.JsonProperty("DataPath")]
         public string DataPath{ get; set; }
 
         /// <summary>
         /// node选择器
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeSelector")]
+        [Newtonsoft.Json.JsonProperty("NodeSelector")]
         public K8SLabel[] NodeSelector{ get; set; }
 
         /// <summary>
         /// 污点容忍
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tolerations")]
+        [Newtonsoft.Json.JsonProperty("Tolerations")]
         public K8SToleration[] Tolerations{ get; set; }
 
         /// <summary>
         /// scf组件将占用的节点端口起始号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Scf.V20180416.Models
         ///     key: value
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodTemplatePatch")]
+        [Newtonsoft.Json.JsonProperty("PodTemplatePatch")]
         public string PodTemplatePatch{ get; set; }
 
 

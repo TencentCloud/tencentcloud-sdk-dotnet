@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupRecords : AbstractModel
+    public class BackupRecords : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表格组ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// 表名称
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 备份源
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// 文件标签：TCAPLUS_FULL或OSDATA
         /// </summary>
-        [JsonProperty("FileTag")]
+        [Newtonsoft.Json.JsonProperty("FileTag")]
         public string FileTag{ get; set; }
 
         /// <summary>
         /// 分片数量
         /// </summary>
-        [JsonProperty("ShardCount")]
+        [Newtonsoft.Json.JsonProperty("ShardCount")]
         public ulong? ShardCount{ get; set; }
 
         /// <summary>
         /// 备份批次日期
         /// </summary>
-        [JsonProperty("BackupBatchTime")]
+        [Newtonsoft.Json.JsonProperty("BackupBatchTime")]
         public string BackupBatchTime{ get; set; }
 
         /// <summary>
         /// 备份文件汇总大小
         /// </summary>
-        [JsonProperty("BackupFileSize")]
+        [Newtonsoft.Json.JsonProperty("BackupFileSize")]
         public ulong? BackupFileSize{ get; set; }
 
         /// <summary>
         /// 备份成功率
         /// </summary>
-        [JsonProperty("BackupSuccRate")]
+        [Newtonsoft.Json.JsonProperty("BackupSuccRate")]
         public string BackupSuccRate{ get; set; }
 
         /// <summary>
         /// 备份文件过期时间
         /// </summary>
-        [JsonProperty("BackupExpireTime")]
+        [Newtonsoft.Json.JsonProperty("BackupExpireTime")]
         public string BackupExpireTime{ get; set; }
 
         /// <summary>
         /// 业务ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
 

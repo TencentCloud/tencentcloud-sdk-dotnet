@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractDocAgentResponse : AbstractModel
+    public class ExtractDocAgentResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>图片旋转角度(角度制)，文本的水平方向为 0；顺时针为正，逆时针为负。</p>
         /// </summary>
-        [JsonProperty("Angle")]
+        [Newtonsoft.Json.JsonProperty("Angle")]
         public float? Angle{ get; set; }
 
         /// <summary>
         /// <p>配置结构化文本信息。</p>
         /// </summary>
-        [JsonProperty("StructuralList")]
+        [Newtonsoft.Json.JsonProperty("StructuralList")]
         public GroupInfo[] StructuralList{ get; set; }
 
         /// <summary>
         /// <p>任务执行错误码。当任务状态不为 FAIL 时，该值为&quot;&quot;。</p>
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// <p>任务执行错误信息。当任务状态不为 FAIL 时，该值为&quot;&quot;。</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

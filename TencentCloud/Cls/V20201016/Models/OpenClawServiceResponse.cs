@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenClawServiceResponse : AbstractModel
+    public class OpenClawServiceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志集id</p><p><a href="https://cloud.tencent.com/document/product/614/41034">日志集文档</a></p>
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// <p>日志集名称</p>
         /// </summary>
-        [JsonProperty("LogsetName")]
+        [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
         /// <summary>
         /// <p>日志主题id</p><p><a href="https://cloud.tencent.com/document/product/614/41035">日志主题文档</a></p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>日志主题名称</p>
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// <p>指标主题id</p><p><a href="https://cloud.tencent.com/document/product/614/90328">指标主题文档</a></p>
         /// </summary>
-        [JsonProperty("MetricTopicId")]
+        [Newtonsoft.Json.JsonProperty("MetricTopicId")]
         public string MetricTopicId{ get; set; }
 
         /// <summary>
         /// <p>指标主题名称</p>
         /// </summary>
-        [JsonProperty("MetricTopicName")]
+        [Newtonsoft.Json.JsonProperty("MetricTopicName")]
         public string MetricTopicName{ get; set; }
 
         /// <summary>
         /// <p>机器组id</p><p><a href="https://cloud.tencent.com/document/product/614/17412">机器组文档</a></p>
         /// </summary>
-        [JsonProperty("MachineGroupId")]
+        [Newtonsoft.Json.JsonProperty("MachineGroupId")]
         public string MachineGroupId{ get; set; }
 
         /// <summary>
         /// <p>机器组名称</p>
         /// </summary>
-        [JsonProperty("MachineGroupName")]
+        [Newtonsoft.Json.JsonProperty("MachineGroupName")]
         public string MachineGroupName{ get; set; }
 
         /// <summary>
         /// <p>采集配置id。应用日志</p><p><a href="https://cloud.tencent.com/document/product/614/33494">采集概述文档</a> - <a href="https://cloud.tencent.com/document/product/614/57497">LogListener 采集配置导入</a></p>
         /// </summary>
-        [JsonProperty("AppLogConfigId")]
+        [Newtonsoft.Json.JsonProperty("AppLogConfigId")]
         public string AppLogConfigId{ get; set; }
 
         /// <summary>
         /// <p>采集配置名称。应用日志</p>
         /// </summary>
-        [JsonProperty("AppLogConfigName")]
+        [Newtonsoft.Json.JsonProperty("AppLogConfigName")]
         public string AppLogConfigName{ get; set; }
 
         /// <summary>
         /// <p>采集配置id。会话日志</p><p><a href="https://cloud.tencent.com/document/product/614/33494">采集概述文档</a> - <a href="https://cloud.tencent.com/document/product/614/57497">LogListener 采集配置导入</a></p>
         /// </summary>
-        [JsonProperty("SessionLogConfigId")]
+        [Newtonsoft.Json.JsonProperty("SessionLogConfigId")]
         public string SessionLogConfigId{ get; set; }
 
         /// <summary>
         /// <p>采集配置名称。会话日志</p>
         /// </summary>
-        [JsonProperty("SessionLogConfigName")]
+        [Newtonsoft.Json.JsonProperty("SessionLogConfigName")]
         public string SessionLogConfigName{ get; set; }
 
         /// <summary>
         /// <p>trace 主题 ID</p>
         /// </summary>
-        [JsonProperty("TraceTopicId")]
+        [Newtonsoft.Json.JsonProperty("TraceTopicId")]
         public string TraceTopicId{ get; set; }
 
         /// <summary>
         /// <p>trace 主题名称</p>
         /// </summary>
-        [JsonProperty("TraceTopicName")]
+        [Newtonsoft.Json.JsonProperty("TraceTopicName")]
         public string TraceTopicName{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

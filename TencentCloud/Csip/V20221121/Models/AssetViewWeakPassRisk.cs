@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetViewWeakPassRisk : AbstractModel
+    public class AssetViewWeakPassRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 影响资产
         /// </summary>
-        [JsonProperty("AffectAsset")]
+        [Newtonsoft.Json.JsonProperty("AffectAsset")]
         public string AffectAsset{ get; set; }
 
         /// <summary>
         /// 风险等级，low-低危，high-高危，middle-中危，info-提示，extreme-严重。
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 资产类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 组件
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
         /// <summary>
         /// 服务
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// 最近识别时间
         /// </summary>
-        [JsonProperty("RecentTime")]
+        [Newtonsoft.Json.JsonProperty("RecentTime")]
         public string RecentTime{ get; set; }
 
         /// <summary>
         /// 首次识别时间
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// 状态，0未处理、1已处置、2已忽略
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// ID，处理风险使用
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 前端索引
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 用户appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 用户昵称
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// 用户uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 弱口令类型
         /// </summary>
-        [JsonProperty("PasswordType")]
+        [Newtonsoft.Json.JsonProperty("PasswordType")]
         public string PasswordType{ get; set; }
 
         /// <summary>
         /// 来源
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// 漏洞类型
         /// </summary>
-        [JsonProperty("VULType")]
+        [Newtonsoft.Json.JsonProperty("VULType")]
         public string VULType{ get; set; }
 
         /// <summary>
         /// 漏洞url
         /// </summary>
-        [JsonProperty("VULURL")]
+        [Newtonsoft.Json.JsonProperty("VULURL")]
         public string VULURL{ get; set; }
 
         /// <summary>
         /// 修复建议
         /// </summary>
-        [JsonProperty("Fix")]
+        [Newtonsoft.Json.JsonProperty("Fix")]
         public string Fix{ get; set; }
 
         /// <summary>
         /// 证明
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventEscapeImageInfo : AbstractModel
+    public class EventEscapeImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像id，用于跳转
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 唯一值
         /// </summary>
-        [JsonProperty("UniqueKey")]
+        [Newtonsoft.Json.JsonProperty("UniqueKey")]
         public string UniqueKey{ get; set; }
 
         /// <summary>
@@ -46,61 +44,61 @@ namespace TencentCloud.Tcss.V20201101.Models
         ///    PRIVILEGE_CONTAINER_START：特权容器
         ///    PRIVILEGE：程序提权逃逸
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// 原始事件类型
         /// </summary>
-        [JsonProperty("OriginEventType")]
+        [Newtonsoft.Json.JsonProperty("OriginEventType")]
         public string OriginEventType{ get; set; }
 
         /// <summary>
         /// 镜像名
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 容器数量
         /// </summary>
-        [JsonProperty("ContainerCount")]
+        [Newtonsoft.Json.JsonProperty("ContainerCount")]
         public long? ContainerCount{ get; set; }
 
         /// <summary>
         /// 生成时间
         /// </summary>
-        [JsonProperty("FoundTime")]
+        [Newtonsoft.Json.JsonProperty("FoundTime")]
         public string FoundTime{ get; set; }
 
         /// <summary>
         /// 最近生成时间
         /// </summary>
-        [JsonProperty("LatestFoundTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFoundTime")]
         public string LatestFoundTime{ get; set; }
 
         /// <summary>
         /// 事件数量
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public long? EventCount{ get; set; }
 
         /// <summary>
         /// 状态，EVENT_UNDEAL:未处理，EVENT_DEALED:已处理，EVENT_INGNORE:忽略
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 风险描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 解决方案
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
 

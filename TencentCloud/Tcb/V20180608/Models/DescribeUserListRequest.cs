@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserListRequest : AbstractModel
+    public class DescribeUserListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>环境id</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>页码，从1开始，默认1</p>
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// <p>每页数量，默认20，最大100</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>用户名，模糊查询</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>用户昵称，模糊查询</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>手机号，模糊查询</p>
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// <p>邮箱，模糊查询</p>
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// <p>用户id列表，根据id过滤用户</p>
         /// </summary>
-        [JsonProperty("UidList")]
+        [Newtonsoft.Json.JsonProperty("UidList")]
         public string[] UidList{ get; set; }
 
 

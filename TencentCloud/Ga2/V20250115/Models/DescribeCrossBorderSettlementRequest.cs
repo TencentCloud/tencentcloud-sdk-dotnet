@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCrossBorderSettlementRequest : AbstractModel
+    public class DescribeCrossBorderSettlementRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全球加速实例ID。
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// 加速地域。
         /// </summary>
-        [JsonProperty("AccelerateRegion")]
+        [Newtonsoft.Json.JsonProperty("AccelerateRegion")]
         public string AccelerateRegion{ get; set; }
 
         /// <summary>
         /// 终端节点组地域。
         /// </summary>
-        [JsonProperty("EndpointGroupRegion")]
+        [Newtonsoft.Json.JsonProperty("EndpointGroupRegion")]
         public string EndpointGroupRegion{ get; set; }
 
         /// <summary>
         /// 账单年月时间。
         /// </summary>
-        [JsonProperty("SettlementMonth")]
+        [Newtonsoft.Json.JsonProperty("SettlementMonth")]
         public ulong? SettlementMonth{ get; set; }
 
 

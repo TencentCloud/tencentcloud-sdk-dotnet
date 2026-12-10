@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiParam : AbstractModel
+    public class ApiParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>接口Method</p>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// <p>接口Path</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
 

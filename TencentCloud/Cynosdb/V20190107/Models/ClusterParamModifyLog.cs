@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterParamModifyLog : AbstractModel
+    public class ClusterParamModifyLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名称
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// 当前值
         /// </summary>
-        [JsonProperty("CurrentValue")]
+        [Newtonsoft.Json.JsonProperty("CurrentValue")]
         public string CurrentValue{ get; set; }
 
         /// <summary>
         /// 修改后的值
         /// </summary>
-        [JsonProperty("UpdateValue")]
+        [Newtonsoft.Json.JsonProperty("UpdateValue")]
         public string UpdateValue{ get; set; }
 
         /// <summary>
         /// 修改状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

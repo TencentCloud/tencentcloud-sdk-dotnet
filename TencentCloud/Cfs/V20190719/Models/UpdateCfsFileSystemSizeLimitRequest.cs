@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCfsFileSystemSizeLimitRequest : AbstractModel
+    public class UpdateCfsFileSystemSizeLimitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统容量限制大小，输入范围0-1073741824, 单位为GB；其中输入值为0时，表示不限制文件系统容量。
         /// </summary>
-        [JsonProperty("FsLimit")]
+        [Newtonsoft.Json.JsonProperty("FsLimit")]
         public ulong? FsLimit{ get; set; }
 
         /// <summary>
         /// 文件系统 ID，此功能需要开白使用，请[提交工单](https://console.cloud.tencent.com/workorder/category?from=ticket-tab)进行申请。当前仅支持通用标准型文件系统设置存储容量上限。该参数通过[查询文件系统](https://cloud.tencent.com/document/product/582/38170)获取。
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
 

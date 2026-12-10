@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBaselineSyncConfRequest : AbstractModel
+    public class ModifyBaselineSyncConfRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待更新的基线同步配置。</p>
         /// </summary>
-        [JsonProperty("SyncConf")]
+        [Newtonsoft.Json.JsonProperty("SyncConf")]
         public BaselineSyncConf SyncConf{ get; set; }
 
         /// <summary>
         /// 集团账号场景下的成员账号 Appid 列表。非集团账号或仅查询当前账号时传空。
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

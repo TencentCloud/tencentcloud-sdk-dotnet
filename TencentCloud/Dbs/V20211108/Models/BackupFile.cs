@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupFile : AbstractModel
+    public class BackupFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件名。
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 备份集 ID。
         /// </summary>
-        [JsonProperty("BackupSetId")]
+        [Newtonsoft.Json.JsonProperty("BackupSetId")]
         public string BackupSetId{ get; set; }
 
         /// <summary>
@@ -43,49 +41,49 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// - finished：备份完成
         /// - failed：备份失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 源库连接信息。云数据库实例为实例 ID，其余为 ip:port。
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public string SourceInfo{ get; set; }
 
         /// <summary>
         /// 开始时间。格式为 YYYY-MM-DD hh:mm:ss。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间。格式为 YYYY-MM-DD hh:mm:ss，备份集尚未结束时返回 0000-00-00 00:00:00。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 过期时间。格式为 YYYY-MM-DD hh:mm:ss。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 文件大小，单位：字节。
         /// </summary>
-        [JsonProperty("BackupSize")]
+        [Newtonsoft.Json.JsonProperty("BackupSize")]
         public long? BackupSize{ get; set; }
 
         /// <summary>
         /// 备份方式。取值：logical（逻辑备份）。
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// 存储类型。取值：DBSStorage（内置存储）。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
@@ -93,37 +91,37 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// - standard：标准存储
         /// - tiered：分级存储
         /// </summary>
-        [JsonProperty("RetentionType")]
+        [Newtonsoft.Json.JsonProperty("RetentionType")]
         public string RetentionType{ get; set; }
 
         /// <summary>
         /// 备份集存储详情。
         /// </summary>
-        [JsonProperty("ResourceDetail")]
+        [Newtonsoft.Json.JsonProperty("ResourceDetail")]
         public ResourceDetail ResourceDetail{ get; set; }
 
         /// <summary>
         /// 备份池。
         /// </summary>
-        [JsonProperty("BackupPool")]
+        [Newtonsoft.Json.JsonProperty("BackupPool")]
         public string BackupPool{ get; set; }
 
         /// <summary>
         /// 当前状态下允许的操作。取值：download。
         /// </summary>
-        [JsonProperty("AllowedActions")]
+        [Newtonsoft.Json.JsonProperty("AllowedActions")]
         public string[] AllowedActions{ get; set; }
 
         /// <summary>
         /// 支持的全部操作。
         /// </summary>
-        [JsonProperty("AllActions")]
+        [Newtonsoft.Json.JsonProperty("AllActions")]
         public string[] AllActions{ get; set; }
 
         /// <summary>
         /// 文件最后修改时间。格式为 YYYY-MM-DD hh:mm:ss。
         /// </summary>
-        [JsonProperty("LastModified")]
+        [Newtonsoft.Json.JsonProperty("LastModified")]
         public string LastModified{ get; set; }
 
 

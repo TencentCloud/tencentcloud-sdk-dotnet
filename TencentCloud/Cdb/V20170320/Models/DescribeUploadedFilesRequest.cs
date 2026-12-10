@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUploadedFilesRequest : AbstractModel
+    public class DescribeUploadedFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件路径。该字段应填用户主账号的OwnerUin信息。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 记录偏移量，默认值为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 单次请求返回的数量，默认值为20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

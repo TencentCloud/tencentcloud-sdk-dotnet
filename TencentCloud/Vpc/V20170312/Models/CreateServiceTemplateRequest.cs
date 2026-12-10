@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateServiceTemplateRequest : AbstractModel
+    public class CreateServiceTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协议端口模板名称。
         /// </summary>
-        [JsonProperty("ServiceTemplateName")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateName")]
         public string ServiceTemplateName{ get; set; }
 
         /// <summary>
         /// 支持单个端口、多个端口、连续端口及所有端口，协议支持：TCP、UDP、ICMP、GRE 协议。Services与ServicesExtra必填其一。
         /// </summary>
-        [JsonProperty("Services")]
+        [Newtonsoft.Json.JsonProperty("Services")]
         public string[] Services{ get; set; }
 
         /// <summary>
         /// 支持添加备注，单个端口、多个端口、连续端口及所有端口，协议支持：TCP、UDP、ICMP、GRE 协议。Services与ServicesExtra必填其一。
         /// </summary>
-        [JsonProperty("ServicesExtra")]
+        [Newtonsoft.Json.JsonProperty("ServicesExtra")]
         public ServicesInfo[] ServicesExtra{ get; set; }
 
         /// <summary>
         /// 指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

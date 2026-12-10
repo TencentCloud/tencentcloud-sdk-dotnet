@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDrugIndicationsReqData : AbstractModel
+    public class GetDrugIndicationsReqData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询药品列表
         /// </summary>
-        [JsonProperty("Drugs")]
+        [Newtonsoft.Json.JsonProperty("Drugs")]
         public IndicationsDrug[] Drugs{ get; set; }
 
 

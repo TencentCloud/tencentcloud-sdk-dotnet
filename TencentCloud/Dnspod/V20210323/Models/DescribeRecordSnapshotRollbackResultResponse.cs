@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordSnapshotRollbackResultResponse : AbstractModel
+    public class DescribeRecordSnapshotRollbackResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回滚任务 ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public ulong? JobId{ get; set; }
 
         /// <summary>
         /// 回滚状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 失败的记录信息
         /// </summary>
-        [JsonProperty("FailedRecordList")]
+        [Newtonsoft.Json.JsonProperty("FailedRecordList")]
         public SnapshotRecord[] FailedRecordList{ get; set; }
 
         /// <summary>
         /// 所属域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 回滚进度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// 回滚剩余时间（单位：分钟）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LeftMinutes")]
+        [Newtonsoft.Json.JsonProperty("LeftMinutes")]
         public ulong? LeftMinutes{ get; set; }
 
         /// <summary>
         /// 总记录数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 失败记录数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Failed")]
+        [Newtonsoft.Json.JsonProperty("Failed")]
         public ulong? Failed{ get; set; }
 
         /// <summary>
         /// 成功记录数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public ulong? Success{ get; set; }
 
         /// <summary>
         /// 快照下载地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosUrl")]
+        [Newtonsoft.Json.JsonProperty("CosUrl")]
         public string CosUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

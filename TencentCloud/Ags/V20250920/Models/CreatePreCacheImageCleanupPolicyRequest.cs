@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePreCacheImageCleanupPolicyRequest : AbstractModel
+    public class CreatePreCacheImageCleanupPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>闲置过期时间</p><p>参数格式：正数 m/h/d</p>
         /// </summary>
-        [JsonProperty("IdleTTL")]
+        [Newtonsoft.Json.JsonProperty("IdleTTL")]
         public string IdleTTL{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库地址</p><p>入参限制：精准匹配，不传或空串表示不限，最多 255 字符</p>
         /// </summary>
-        [JsonProperty("RegistryHost")]
+        [Newtonsoft.Json.JsonProperty("RegistryHost")]
         public string RegistryHost{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库名</p><p>入参限制：正则匹配，最多 256 字符，编译后指令数不超过 128，账号全部启用策略合计不超过 1280；不传或空串表示全部 Repo</p>
         /// </summary>
-        [JsonProperty("RepoPattern")]
+        [Newtonsoft.Json.JsonProperty("RepoPattern")]
         public string RepoPattern{ get; set; }
 
         /// <summary>
         /// <p>策略启用配置</p><p>枚举值：</p><ul><li>true： 启用策略</li><li>false： 禁用策略</li></ul><p>默认值：true</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

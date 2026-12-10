@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRocketMQEnvironmentRolesRequest : AbstractModel
+    public class DescribeRocketMQEnvironmentRolesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 必填字段，RocketMQ集群的ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 命名空间，4.x 通用集群命名空间固定为: tdmq_default
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 起始下标，不填默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，不填则默认为10，最大值为20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 角色名称
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// RoleName按照角色名进行过滤，精确查询。类型：String必选：否
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

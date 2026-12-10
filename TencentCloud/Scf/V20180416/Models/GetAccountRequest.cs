@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAccountRequest : AbstractModel
+    public class GetAccountRequest : TencentCloud.Common.AbstractModel
     {
         
 

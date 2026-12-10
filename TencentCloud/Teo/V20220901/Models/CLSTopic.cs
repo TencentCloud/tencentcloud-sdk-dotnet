@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CLSTopic : AbstractModel
+    public class CLSTopic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云 CLS 日志集 ID。	
         /// </summary>
-        [JsonProperty("LogSetId")]
+        [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
         /// 腾讯云 CLS 日志主题 ID。
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 腾讯云 CLS 日志集所在的地域。
         /// </summary>
-        [JsonProperty("LogSetRegion")]
+        [Newtonsoft.Json.JsonProperty("LogSetRegion")]
         public string LogSetRegion{ get; set; }
 
 

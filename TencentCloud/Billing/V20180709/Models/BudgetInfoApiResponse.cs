@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BudgetInfoApiResponse : AbstractModel
+    public class BudgetInfoApiResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预算项目id
         /// </summary>
-        [JsonProperty("BudgetId")]
+        [Newtonsoft.Json.JsonProperty("BudgetId")]
         public string BudgetId{ get; set; }
 
         /// <summary>
         /// 更新预算时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventInfo : AbstractModel
+    public class EventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>事件 ID。为空时由服务生成。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// <p>调用 ID，最大长度 128 字符。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InvocationId")]
+        [Newtonsoft.Json.JsonProperty("InvocationId")]
         public string InvocationId{ get; set; }
 
         /// <summary>
         /// <p>事件作者，最大长度 128 字符。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Author")]
+        [Newtonsoft.Json.JsonProperty("Author")]
         public string Author{ get; set; }
 
         /// <summary>
         /// <p>事件内容。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public EventContentInfo Content{ get; set; }
 
         /// <summary>
         /// <p>事件动作信息。StateDelta 为 JSON 对象字符串</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Actions")]
+        [Newtonsoft.Json.JsonProperty("Actions")]
         public EventActionsInfo Actions{ get; set; }
 
         /// <summary>
         /// <p>事件元数据。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public string Metadata{ get; set; }
 
         /// <summary>
         /// <p>事件扩展信息 JSON 对象字符串，最大长度 8192 字符。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Extensions")]
+        [Newtonsoft.Json.JsonProperty("Extensions")]
         public string Extensions{ get; set; }
 
         /// <summary>
         /// <p>错误码，最大长度 128 字符。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// <p>错误信息，最大长度 2048 字符。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>事件时间。</p>
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
 

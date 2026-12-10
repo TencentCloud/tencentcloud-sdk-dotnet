@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemovePermissionPolicyFromRoleConfigurationRequest : AbstractModel
+    public class RemovePermissionPolicyFromRoleConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间 ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 权限配置 ID
         /// </summary>
-        [JsonProperty("RoleConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationId")]
         public string RoleConfigurationId{ get; set; }
 
         /// <summary>
         /// 权限策略类型。取值：  System：系统策略。复用 CAM 的系统策略。 Custom: 自定义策略。按照 CAM 权限策略语法和结构编写的自定义策略。
         /// </summary>
-        [JsonProperty("RolePolicyType")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyType")]
         public string RolePolicyType{ get; set; }
 
         /// <summary>
         /// 权限策略名称，长度最大为 32 个字符。
         /// </summary>
-        [JsonProperty("RolePolicyName")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyName")]
         public string RolePolicyName{ get; set; }
 
         /// <summary>
         /// 策略ID。
         /// </summary>
-        [JsonProperty("RolePolicyId")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyId")]
         public long? RolePolicyId{ get; set; }
 
 

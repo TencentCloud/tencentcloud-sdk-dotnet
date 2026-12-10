@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterUserRequest : AbstractModel
+    public class RegisterUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 低代码互动课堂的SdkAppId。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 对应用户昵称。对应修改用户信息下“nickname“字段，在修改用户信息时，可以对该字段进行调整，从而更改用户的昵称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 用户在客户系统的Id，需要在同一应用下唯一。入参为空时默认赋值为UserId。
         /// </summary>
-        [JsonProperty("OriginId")]
+        [Newtonsoft.Json.JsonProperty("OriginId")]
         public string OriginId{ get; set; }
 
         /// <summary>
         /// 用户头像。
         /// </summary>
-        [JsonProperty("Avatar")]
+        [Newtonsoft.Json.JsonProperty("Avatar")]
         public string Avatar{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoginConfigRequest : AbstractModel
+    public class ModifyLoginConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>环境 ID，用于指定需要修改登录策略的云开发环境。</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>手机号短信登录开关。设置为 true 开启手机号短信登录，允许用户使用手机号和短信验证码进行登录和注册；设置为 false 关闭手机号短信登录。</p>
         /// </summary>
-        [JsonProperty("PhoneNumberLogin")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumberLogin")]
         public bool? PhoneNumberLogin{ get; set; }
 
         /// <summary>
         /// <p>邮箱登录开关。设置为 true 开启邮箱登录，允许用户使用邮箱和密码进行登录和注册；设置为 false 关闭邮箱登录。</p>
         /// </summary>
-        [JsonProperty("EmailLogin")]
+        [Newtonsoft.Json.JsonProperty("EmailLogin")]
         public bool? EmailLogin{ get; set; }
 
         /// <summary>
         /// <p>用户名密码登录开关。设置为 true 开启用户名密码登录，允许用户使用用户名和密码进行登录和注册；设置为 false 关闭用户名密码登录。</p>
         /// </summary>
-        [JsonProperty("UserNameLogin")]
+        [Newtonsoft.Json.JsonProperty("UserNameLogin")]
         public bool? UserNameLogin{ get; set; }
 
         /// <summary>
         /// <p>匿名登录开关。设置为 true 开启匿名登录，允许用户无需注册即可以匿名身份访问应用；设置为 false 关闭匿名登录。</p>
         /// </summary>
-        [JsonProperty("AnonymousLogin")]
+        [Newtonsoft.Json.JsonProperty("AnonymousLogin")]
         public bool? AnonymousLogin{ get; set; }
 
         /// <summary>
         /// <p>短信验证码发送配置，用于设置短信验证码的发送通道类型和日发送限额。不传则不修改当前配置。</p>
         /// </summary>
-        [JsonProperty("SmsVerificationConfig")]
+        [Newtonsoft.Json.JsonProperty("SmsVerificationConfig")]
         public VerificationConfig SmsVerificationConfig{ get; set; }
 
         /// <summary>
         /// <p>MFA 多因子认证登录配置，用于设置多因子认证开关及验证方式（短信、邮箱、TOTP、强制绑定手机号）。不传则不修改当前配置。</p>
         /// </summary>
-        [JsonProperty("MfaConfig")]
+        [Newtonsoft.Json.JsonProperty("MfaConfig")]
         public MFALoginConfig MfaConfig{ get; set; }
 
         /// <summary>
         /// <p>密码更新策略配置，用于设置首次登录强制修改密码和定期强制修改密码策略。不传则不修改当前配置。</p>
         /// </summary>
-        [JsonProperty("PwdUpdateStrategy")]
+        [Newtonsoft.Json.JsonProperty("PwdUpdateStrategy")]
         public PasswordUpdateLoginConfig PwdUpdateStrategy{ get; set; }
 
 

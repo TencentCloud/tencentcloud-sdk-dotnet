@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveAvatarScriptsResponse : AbstractModel
+    public class DescribeLiveAvatarScriptsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数字人直播间话术信息列表。</p>
         /// </summary>
-        [JsonProperty("InfoList")]
+        [Newtonsoft.Json.JsonProperty("InfoList")]
         public AvatarScriptInfo[] InfoList{ get; set; }
 
         /// <summary>
         /// <p>限制可创建的数字人直播间话术总条数。</p>
         /// </summary>
-        [JsonProperty("LimitCreateNum")]
+        [Newtonsoft.Json.JsonProperty("LimitCreateNum")]
         public long? LimitCreateNum{ get; set; }
 
         /// <summary>
         /// <p>当前数字人直播间话术总条数。</p>
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public long? TotalNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

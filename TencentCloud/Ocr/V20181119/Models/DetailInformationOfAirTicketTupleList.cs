@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailInformationOfAirTicketTupleList : AbstractModel
+    public class DetailInformationOfAirTicketTupleList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 出发站（自）
         /// </summary>
-        [JsonProperty("DepartureStation")]
+        [Newtonsoft.Json.JsonProperty("DepartureStation")]
         public string DepartureStation{ get; set; }
 
         /// <summary>
         /// 目的地（至）
         /// </summary>
-        [JsonProperty("DestinationStation")]
+        [Newtonsoft.Json.JsonProperty("DestinationStation")]
         public string DestinationStation{ get; set; }
 
         /// <summary>
         /// 航班
         /// </summary>
-        [JsonProperty("FlightSegment")]
+        [Newtonsoft.Json.JsonProperty("FlightSegment")]
         public string FlightSegment{ get; set; }
 
         /// <summary>
         /// 航班
         /// </summary>
-        [JsonProperty("Carrier")]
+        [Newtonsoft.Json.JsonProperty("Carrier")]
         public string Carrier{ get; set; }
 
         /// <summary>
         /// 航班号
         /// </summary>
-        [JsonProperty("Flight")]
+        [Newtonsoft.Json.JsonProperty("Flight")]
         public string Flight{ get; set; }
 
         /// <summary>
         /// 座位等级
         /// </summary>
-        [JsonProperty("SeatClass")]
+        [Newtonsoft.Json.JsonProperty("SeatClass")]
         public string SeatClass{ get; set; }
 
         /// <summary>
         /// 日期
         /// </summary>
-        [JsonProperty("CarrierDate")]
+        [Newtonsoft.Json.JsonProperty("CarrierDate")]
         public string CarrierDate{ get; set; }
 
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("DepartureTime")]
+        [Newtonsoft.Json.JsonProperty("DepartureTime")]
         public string DepartureTime{ get; set; }
 
         /// <summary>
         /// 客票级别/客票类别
         /// </summary>
-        [JsonProperty("FareBasis")]
+        [Newtonsoft.Json.JsonProperty("FareBasis")]
         public string FareBasis{ get; set; }
 
         /// <summary>
         /// 客票生效日期
         /// </summary>
-        [JsonProperty("EffectiveDate")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDate")]
         public string EffectiveDate{ get; set; }
 
         /// <summary>
         /// 有效截止日期
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
         /// 免费行李
         /// </summary>
-        [JsonProperty("FreeBaggageAllowance")]
+        [Newtonsoft.Json.JsonProperty("FreeBaggageAllowance")]
         public string FreeBaggageAllowance{ get; set; }
 
 

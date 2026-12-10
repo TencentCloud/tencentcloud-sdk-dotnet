@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppCustomContent : AbstractModel
+    public class AppCustomContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景参数，一个应用下可以设置多个不同场景。
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// logo地址，用于上课时展示的课堂或平台图标，支持开发商自定义业务品牌展示。
         /// </summary>
-        [JsonProperty("LogoUrl")]
+        [Newtonsoft.Json.JsonProperty("LogoUrl")]
         public string LogoUrl{ get; set; }
 
         /// <summary>
         /// HomeUrl：主页地址，用于上课结束后课堂跳转，支持跳转到自己的业务系统。如果配置为空则下课后关闭课堂页面。
         /// </summary>
-        [JsonProperty("HomeUrl")]
+        [Newtonsoft.Json.JsonProperty("HomeUrl")]
         public string HomeUrl{ get; set; }
 
         /// <summary>
         /// JsUrl ：自定义js。针对应用用于开发上自定义课堂界面、模块功能、监控操作，支持数据请求与响应处理。
         /// </summary>
-        [JsonProperty("JsUrl")]
+        [Newtonsoft.Json.JsonProperty("JsUrl")]
         public string JsUrl{ get; set; }
 
         /// <summary>
         /// Css : 自定义的css。针对应用用于支持课堂界面的、模块的UI渲染修改、皮肤配色修改、功能模块的隐藏和展示。
         /// </summary>
-        [JsonProperty("CssUrl")]
+        [Newtonsoft.Json.JsonProperty("CssUrl")]
         public string CssUrl{ get; set; }
 
 

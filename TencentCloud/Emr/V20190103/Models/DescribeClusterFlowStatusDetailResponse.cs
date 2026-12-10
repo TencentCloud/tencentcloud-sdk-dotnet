@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterFlowStatusDetailResponse : AbstractModel
+    public class DescribeClusterFlowStatusDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务步骤详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StageDetails")]
+        [Newtonsoft.Json.JsonProperty("StageDetails")]
         public StageInfoDetail[] StageDetails{ get; set; }
 
         /// <summary>
         /// 任务参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlowDesc")]
+        [Newtonsoft.Json.JsonProperty("FlowDesc")]
         public FlowParamsDesc[] FlowDesc{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// 总任务流程进度：
         /// 例如：0.8
         /// </summary>
-        [JsonProperty("FlowTotalProgress")]
+        [Newtonsoft.Json.JsonProperty("FlowTotalProgress")]
         public float? FlowTotalProgress{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// -1:失败，
         /// -3:阻塞，
         /// </summary>
-        [JsonProperty("FlowTotalStatus")]
+        [Newtonsoft.Json.JsonProperty("FlowTotalStatus")]
         public long? FlowTotalStatus{ get; set; }
 
         /// <summary>
@@ -68,19 +66,19 @@ namespace TencentCloud.Emr.V20190103.Models
         /// NeedExtraDetail为true时返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlowExtraDetail")]
+        [Newtonsoft.Json.JsonProperty("FlowExtraDetail")]
         public FlowExtraDetail[] FlowExtraDetail{ get; set; }
 
         /// <summary>
         /// 流程描述
         /// </summary>
-        [JsonProperty("FlowInfo")]
+        [Newtonsoft.Json.JsonProperty("FlowInfo")]
         public string FlowInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

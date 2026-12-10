@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BidDetailPageRequest : AbstractModel
+    public class BidDetailPageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预约ID
         /// 可通过[DescribeBiddingList](https://cloud.tencent.com/document/api/242/106598)接口获取
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
 

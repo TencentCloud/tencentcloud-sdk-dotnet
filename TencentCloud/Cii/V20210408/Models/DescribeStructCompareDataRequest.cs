@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStructCompareDataRequest : AbstractModel
+    public class DescribeStructCompareDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主任务号
         /// </summary>
-        [JsonProperty("MainTaskId")]
+        [Newtonsoft.Json.JsonProperty("MainTaskId")]
         public string MainTaskId{ get; set; }
 
         /// <summary>
         /// 子任务号
         /// </summary>
-        [JsonProperty("SubTaskId")]
+        [Newtonsoft.Json.JsonProperty("SubTaskId")]
         public string SubTaskId{ get; set; }
 
 

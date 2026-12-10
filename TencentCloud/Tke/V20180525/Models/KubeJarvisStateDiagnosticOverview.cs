@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KubeJarvisStateDiagnosticOverview : AbstractModel
+    public class KubeJarvisStateDiagnosticOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 诊断目录
         /// </summary>
-        [JsonProperty("Catalogues")]
+        [Newtonsoft.Json.JsonProperty("Catalogues")]
         public KubeJarvisStateCatalogue[] Catalogues{ get; set; }
 
         /// <summary>
         /// 诊断结果统计
         /// </summary>
-        [JsonProperty("Statistics")]
+        [Newtonsoft.Json.JsonProperty("Statistics")]
         public KubeJarvisStateStatistic[] Statistics{ get; set; }
 
 

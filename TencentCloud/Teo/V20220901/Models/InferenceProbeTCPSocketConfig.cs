@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceProbeTCPSocketConfig : AbstractModel
+    public class InferenceProbeTCPSocketConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TCP 套接字探测端口。</p><p>默认值：0</p><p>若不填充或填充 <code>0</code> 时，则跟随服务 <code>ListenPort</code>；若填充，端口有效取值范围：<code>[1024, 9999]</code>。</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
 

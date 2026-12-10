@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Denoising : AbstractModel
+    public class Denoising : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,19 +31,19 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 1.type:"templ,spatial" ;
         /// 2.type:"templ,fast-spatial"。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 时域去噪强度，可选值：0.0-1.0 。小于0.0的默认为0.0，大于1.0的默认为1.0。
         /// </summary>
-        [JsonProperty("TemplStrength")]
+        [Newtonsoft.Json.JsonProperty("TemplStrength")]
         public float? TemplStrength{ get; set; }
 
         /// <summary>
         /// 空域去噪强度，可选值：0.0-1.0 。小于0.0的默认为0.0，大于1.0的默认为1.0。
         /// </summary>
-        [JsonProperty("SpatialStrength")]
+        [Newtonsoft.Json.JsonProperty("SpatialStrength")]
         public float? SpatialStrength{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTargetGroupsRequest : AbstractModel
+    public class DeleteTargetGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标组的ID数组，单次最多支持删除20个。
         /// </summary>
-        [JsonProperty("TargetGroupIds")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupIds")]
         public string[] TargetGroupIds{ get; set; }
 
 

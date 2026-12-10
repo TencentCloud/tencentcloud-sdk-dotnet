@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vdb.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePriceCreateInstanceResponse : AbstractModel
+    public class DescribePriceCreateInstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 优惠后价格，单位：分
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public float? Price{ get; set; }
 
         /// <summary>
         /// 原价格，单位：分
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// 币种。CNY-人民币，USD-美元
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

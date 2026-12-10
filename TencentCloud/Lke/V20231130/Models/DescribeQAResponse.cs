@@ -17,225 +17,223 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeQAResponse : AbstractModel
+    public class DescribeQAResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// QA业务ID
         /// </summary>
-        [JsonProperty("QaBizId")]
+        [Newtonsoft.Json.JsonProperty("QaBizId")]
         public string QaBizId{ get; set; }
 
         /// <summary>
         /// 问题
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// 答案
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
         /// <summary>
         /// 自定义参数
         /// </summary>
-        [JsonProperty("CustomParam")]
+        [Newtonsoft.Json.JsonProperty("CustomParam")]
         public string CustomParam{ get; set; }
 
         /// <summary>
         /// 来源 1-文档生成问答对  2-批量导入问答对  3-单条手动录入问答对
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
         /// <summary>
         /// 来源描述
         /// </summary>
-        [JsonProperty("SourceDesc")]
+        [Newtonsoft.Json.JsonProperty("SourceDesc")]
         public string SourceDesc{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 状态 <br>1-未校验  2,4-导入完成  5-发布失败 6-不采纳 7-审核中  8-审核失败  9-审核失败申诉后人工审核中  11-审核失败申诉后人工审核不通过  12-已过期  13-超量失效  14-超量失效恢复 19-学习中  20-学习失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 状态描述
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 分类ID
         /// </summary>
-        [JsonProperty("CateBizId")]
+        [Newtonsoft.Json.JsonProperty("CateBizId")]
         public string CateBizId{ get; set; }
 
         /// <summary>
         /// 是否允许校验
         /// </summary>
-        [JsonProperty("IsAllowAccept")]
+        [Newtonsoft.Json.JsonProperty("IsAllowAccept")]
         public bool? IsAllowAccept{ get; set; }
 
         /// <summary>
         /// 是否允许删除
         /// </summary>
-        [JsonProperty("IsAllowDelete")]
+        [Newtonsoft.Json.JsonProperty("IsAllowDelete")]
         public bool? IsAllowDelete{ get; set; }
 
         /// <summary>
         /// 是否允许编辑
         /// </summary>
-        [JsonProperty("IsAllowEdit")]
+        [Newtonsoft.Json.JsonProperty("IsAllowEdit")]
         public bool? IsAllowEdit{ get; set; }
 
         /// <summary>
         /// 文档id
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
         /// <summary>
         /// 文档名称
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文档类型
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 分片ID
         /// </summary>
-        [JsonProperty("SegmentBizId")]
+        [Newtonsoft.Json.JsonProperty("SegmentBizId")]
         public string SegmentBizId{ get; set; }
 
         /// <summary>
         /// 分片内容
         /// </summary>
-        [JsonProperty("PageContent")]
+        [Newtonsoft.Json.JsonProperty("PageContent")]
         public string PageContent{ get; set; }
 
         /// <summary>
         /// 分片高亮内容
         /// </summary>
-        [JsonProperty("Highlights")]
+        [Newtonsoft.Json.JsonProperty("Highlights")]
         public Highlight[] Highlights{ get; set; }
 
         /// <summary>
         /// 分片内容
         /// </summary>
-        [JsonProperty("OrgData")]
+        [Newtonsoft.Json.JsonProperty("OrgData")]
         public string OrgData{ get; set; }
 
         /// <summary>
         /// 标签适用范围
         /// </summary>
-        [JsonProperty("AttrRange")]
+        [Newtonsoft.Json.JsonProperty("AttrRange")]
         public long? AttrRange{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("AttrLabels")]
+        [Newtonsoft.Json.JsonProperty("AttrLabels")]
         public AttrLabel[] AttrLabels{ get; set; }
 
         /// <summary>
         /// 有效开始时间，unix时间戳
         /// </summary>
-        [JsonProperty("ExpireStart")]
+        [Newtonsoft.Json.JsonProperty("ExpireStart")]
         public string ExpireStart{ get; set; }
 
         /// <summary>
         /// 有效结束时间，unix时间戳，0代表永久有效
         /// </summary>
-        [JsonProperty("ExpireEnd")]
+        [Newtonsoft.Json.JsonProperty("ExpireEnd")]
         public string ExpireEnd{ get; set; }
 
         /// <summary>
         /// 相似问列表信息
         /// </summary>
-        [JsonProperty("SimilarQuestions")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestions")]
         public SimilarQuestion[] SimilarQuestions{ get; set; }
 
         /// <summary>
         /// 问题和答案文本审核状态 1审核失败
         /// </summary>
-        [JsonProperty("QaAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("QaAuditStatus")]
         public ulong? QaAuditStatus{ get; set; }
 
         /// <summary>
         /// 答案中的图片审核状态 1审核失败
         /// </summary>
-        [JsonProperty("PicAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("PicAuditStatus")]
         public ulong? PicAuditStatus{ get; set; }
 
         /// <summary>
         /// 答案中的视频审核状态 1审核失败
         /// </summary>
-        [JsonProperty("VideoAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("VideoAuditStatus")]
         public ulong? VideoAuditStatus{ get; set; }
 
         /// <summary>
         /// 问题描述
         /// </summary>
-        [JsonProperty("QuestionDesc")]
+        [Newtonsoft.Json.JsonProperty("QuestionDesc")]
         public string QuestionDesc{ get; set; }
 
         /// <summary>
         /// 问答是否停用，false:未停用，true已停用
         /// </summary>
-        [JsonProperty("IsDisabled")]
+        [Newtonsoft.Json.JsonProperty("IsDisabled")]
         public bool? IsDisabled{ get; set; }
 
         /// <summary>
         /// 从根节点开始的路径分类ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CateBizIdPath")]
+        [Newtonsoft.Json.JsonProperty("CateBizIdPath")]
         public string[] CateBizIdPath{ get; set; }
 
         /// <summary>
         /// 从根节点开始的路径分类名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CateNamePath")]
+        [Newtonsoft.Json.JsonProperty("CateNamePath")]
         public string[] CateNamePath{ get; set; }
 
         /// <summary>
         /// 问答生效域: 1-不生效；2-仅开发域生效；3-仅发布域生效；4-开发域和发布域均生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableScope")]
+        [Newtonsoft.Json.JsonProperty("EnableScope")]
         public long? EnableScope{ get; set; }
 
         /// <summary>
         /// 问答关联的文档生效域:1-不生效；2-仅开发域生效；3-仅发布域生效；4-开发域和发布域均生效.
         /// 若问答未关联文档，则该字段值同问答生效域
         /// </summary>
-        [JsonProperty("DocEnableScope")]
+        [Newtonsoft.Json.JsonProperty("DocEnableScope")]
         public long? DocEnableScope{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

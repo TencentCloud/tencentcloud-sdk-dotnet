@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteFaceRequest : AbstractModel
+    public class DeleteFaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人员ID
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// 待删除的人脸ID列表
         /// </summary>
-        [JsonProperty("FaceIds")]
+        [Newtonsoft.Json.JsonProperty("FaceIds")]
         public string[] FaceIds{ get; set; }
 
 

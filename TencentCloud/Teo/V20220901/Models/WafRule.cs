@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WafRule : AbstractModel
+    public class WafRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> on：开启；</li>
         /// <li> off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 黑名单ID列表，将规则ID加入本参数列表中代表该ID关闭，即该规则ID不再生效。
         /// </summary>
-        [JsonProperty("BlockRuleIDs")]
+        [Newtonsoft.Json.JsonProperty("BlockRuleIDs")]
         public long?[] BlockRuleIDs{ get; set; }
 
         /// <summary>
         /// 观察模式ID列表，将规则ID加入本参数列表中代表该ID使用观察模式生效，即该规则ID进入观察模式。
         /// </summary>
-        [JsonProperty("ObserveRuleIDs")]
+        [Newtonsoft.Json.JsonProperty("ObserveRuleIDs")]
         public long?[] ObserveRuleIDs{ get; set; }
 
 

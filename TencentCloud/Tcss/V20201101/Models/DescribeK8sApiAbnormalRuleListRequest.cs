@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeK8sApiAbnormalRuleListRequest : AbstractModel
+    public class DescribeK8sApiAbnormalRuleListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// <li>UpdateTime - string  - 是否必填: 否 -最后更新时间</li>
         /// <li>EffectClusterCount - string  - 是否必填: 否 -影响集群数</li>
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
@@ -41,25 +39,25 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// <li>ClusterID - string  - 是否必填: 否 -集群ID，模糊查找绑定了该集群的规则（含全集群规则）</li>
         /// <li>RuleAction - string  - 是否必填: 否 -执行动作过滤，取值：RULE_MODE_ALERT（告警）、RULE_MODE_HOLDUP（拦截）</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public RunTimeFilters[] Filters{ get; set; }
 
         /// <summary>
         /// 需要返回的数量，默认为10，最大值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 排序方式
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
 

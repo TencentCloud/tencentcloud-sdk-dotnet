@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Choice : AbstractModel
+    public class Choice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对话结果
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public Message Message{ get; set; }
 
         /// <summary>
         /// 结束理由: stop, length, content_filter, null
         /// </summary>
-        [JsonProperty("FinishReason")]
+        [Newtonsoft.Json.JsonProperty("FinishReason")]
         public string FinishReason{ get; set; }
 
         /// <summary>
         /// 序号
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentVul : AbstractModel
+    public class AgentVul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 主机IP。
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// 漏洞名称。
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
@@ -49,25 +47,25 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>LOW：低危</li>
         /// <li>NOTICE：提示</li>
         /// </summary>
-        [JsonProperty("VulLevel")]
+        [Newtonsoft.Json.JsonProperty("VulLevel")]
         public string VulLevel{ get; set; }
 
         /// <summary>
         /// 最后扫描时间。
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// 漏洞描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 漏洞种类ID。
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>UN_OPERATED : 待处理</li>
         /// <li>FIXED : 已修复</li>
         /// </summary>
-        [JsonProperty("VulStatus")]
+        [Newtonsoft.Json.JsonProperty("VulStatus")]
         public string VulStatus{ get; set; }
 
 

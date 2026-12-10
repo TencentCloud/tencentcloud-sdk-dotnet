@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageCache : AbstractModel
+    public class ImageCache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像缓存Id
         /// </summary>
-        [JsonProperty("ImageCacheId")]
+        [Newtonsoft.Json.JsonProperty("ImageCacheId")]
         public string ImageCacheId{ get; set; }
 
         /// <summary>
         /// 镜像缓存名称
         /// </summary>
-        [JsonProperty("ImageCacheName")]
+        [Newtonsoft.Json.JsonProperty("ImageCacheName")]
         public string ImageCacheName{ get; set; }
 
         /// <summary>
         /// 镜像缓存大小。单位：GiB
         /// </summary>
-        [JsonProperty("ImageCacheSize")]
+        [Newtonsoft.Json.JsonProperty("ImageCacheSize")]
         public ulong? ImageCacheSize{ get; set; }
 
         /// <summary>
         /// 镜像缓存包含的镜像列表
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public string[] Images{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// </summary>
-        [JsonProperty("ExpireDateTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireDateTime")]
         public string ExpireDateTime{ get; set; }
 
         /// <summary>
         /// 镜像缓存事件信息
         /// </summary>
-        [JsonProperty("Events")]
+        [Newtonsoft.Json.JsonProperty("Events")]
         public ImageCacheEvent[] Events{ get; set; }
 
         /// <summary>
         /// 最新一次匹配到镜像缓存的时间
         /// </summary>
-        [JsonProperty("LastMatchedTime")]
+        [Newtonsoft.Json.JsonProperty("LastMatchedTime")]
         public string LastMatchedTime{ get; set; }
 
         /// <summary>
         /// 镜像缓存对应的快照Id
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
@@ -87,37 +85,37 @@ namespace TencentCloud.Tke.V20180525.Models
         /// UpdateFailed：更新失败
         /// 只有状态为Ready时，才能正常使用镜像缓存
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
         /// </summary>
-        [JsonProperty("RetentionDays")]
+        [Newtonsoft.Json.JsonProperty("RetentionDays")]
         public ulong? RetentionDays{ get; set; }
 
         /// <summary>
         /// 镜像拉取凭证
         /// </summary>
-        [JsonProperty("ImageRegistryCredentials")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryCredentials")]
         public ImageRegistryCredential[] ImageRegistryCredentials{ get; set; }
 
         /// <summary>
         /// 腾讯云标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 镜像缓存类型
         /// </summary>
-        [JsonProperty("ImageCacheType")]
+        [Newtonsoft.Json.JsonProperty("ImageCacheType")]
         public string ImageCacheType{ get; set; }
 
         /// <summary>
         /// 镜像缓存所属snapshotter类型
         /// </summary>
-        [JsonProperty("Snapshotter")]
+        [Newtonsoft.Json.JsonProperty("Snapshotter")]
         public string Snapshotter{ get; set; }
 
 

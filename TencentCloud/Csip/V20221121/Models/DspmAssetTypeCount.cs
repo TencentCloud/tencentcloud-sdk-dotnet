@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAssetTypeCount : AbstractModel
+    public class DspmAssetTypeCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产类型
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 资产安全分析开启数
         /// </summary>
-        [JsonProperty("OpenCount")]
+        [Newtonsoft.Json.JsonProperty("OpenCount")]
         public long? OpenCount{ get; set; }
 
         /// <summary>
         /// 资产安全分析开启中数
         /// </summary>
-        [JsonProperty("OpeningCount")]
+        [Newtonsoft.Json.JsonProperty("OpeningCount")]
         public long? OpeningCount{ get; set; }
 
         /// <summary>
         /// 资产安全分析关闭中数
         /// </summary>
-        [JsonProperty("ClosingCount")]
+        [Newtonsoft.Json.JsonProperty("ClosingCount")]
         public long? ClosingCount{ get; set; }
 
         /// <summary>
         /// 资产安全分析未开启数
         /// </summary>
-        [JsonProperty("CloseCount")]
+        [Newtonsoft.Json.JsonProperty("CloseCount")]
         public long? CloseCount{ get; set; }
 
 

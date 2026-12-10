@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Notification : AbstractModel
+    public class Notification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发生事件
         /// </summary>
-        [JsonProperty("Events")]
+        [Newtonsoft.Json.JsonProperty("Events")]
         public string[] Events{ get; set; }
 
         /// <summary>
         /// webhook的网址
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
 

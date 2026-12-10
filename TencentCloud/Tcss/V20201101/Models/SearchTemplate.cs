@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchTemplate : AbstractModel
+    public class SearchTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检索名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 检索索引类型
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// 检索语句
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public string Condition{ get; set; }
 
         /// <summary>
         /// 时间范围
         /// </summary>
-        [JsonProperty("TimeRange")]
+        [Newtonsoft.Json.JsonProperty("TimeRange")]
         public string TimeRange{ get; set; }
 
         /// <summary>
         /// 转换的检索语句内容
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// 检索方式。输入框检索：standard,过滤，检索：simple
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public string Flag{ get; set; }
 
         /// <summary>
         /// 展示数据
         /// </summary>
-        [JsonProperty("DisplayData")]
+        [Newtonsoft.Json.JsonProperty("DisplayData")]
         public string DisplayData{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

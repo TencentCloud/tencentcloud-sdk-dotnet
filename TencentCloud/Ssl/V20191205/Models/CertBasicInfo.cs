@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertBasicInfo : AbstractModel
+    public class CertBasicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 颁发者
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// 颁发给
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
         /// <summary>
         /// 证书指纹
         /// </summary>
-        [JsonProperty("Fingerprint")]
+        [Newtonsoft.Json.JsonProperty("Fingerprint")]
         public string Fingerprint{ get; set; }
 
         /// <summary>
         /// 证书有效期开始时间
         /// </summary>
-        [JsonProperty("ValidFrom")]
+        [Newtonsoft.Json.JsonProperty("ValidFrom")]
         public string ValidFrom{ get; set; }
 
         /// <summary>
         /// 证书有效期结束时间
         /// </summary>
-        [JsonProperty("ValidTo")]
+        [Newtonsoft.Json.JsonProperty("ValidTo")]
         public string ValidTo{ get; set; }
 
 

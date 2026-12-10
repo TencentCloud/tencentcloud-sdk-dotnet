@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskDetailRequest : AbstractModel
+    public class DescribeTaskDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID，创建任务后返回的TaskId字段</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>是否展示所有分片，默认只展示命中规则的分片</p>
         /// </summary>
-        [JsonProperty("ShowAllSegments")]
+        [Newtonsoft.Json.JsonProperty("ShowAllSegments")]
         public bool? ShowAllSegments{ get; set; }
 
 

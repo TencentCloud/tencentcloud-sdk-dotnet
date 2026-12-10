@@ -17,187 +17,185 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmRisk : AbstractModel
+    public class DspmRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>风险id</p>
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
         /// <summary>
         /// <p>风险名称</p>
         /// </summary>
-        [JsonProperty("RiskName")]
+        [Newtonsoft.Json.JsonProperty("RiskName")]
         public string RiskName{ get; set; }
 
         /// <summary>
         /// <p>风险英文名称</p>
         /// </summary>
-        [JsonProperty("RiskNameEn")]
+        [Newtonsoft.Json.JsonProperty("RiskNameEn")]
         public string RiskNameEn{ get; set; }
 
         /// <summary>
         /// <p>策略类型</p>
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public string StrategyType{ get; set; }
 
         /// <summary>
         /// <p>策略类别</p>
         /// </summary>
-        [JsonProperty("StrategyCategory")]
+        [Newtonsoft.Json.JsonProperty("StrategyCategory")]
         public string StrategyCategory{ get; set; }
 
         /// <summary>
         /// <p>风险等级</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>资产实例Id</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>资产类型</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>资产名</p>
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("AssetRegion")]
+        [Newtonsoft.Json.JsonProperty("AssetRegion")]
         public string AssetRegion{ get; set; }
 
         /// <summary>
         /// <p>资产账号</p>
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// <p>主机地址</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>账号类型</p>
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public long? AccountType{ get; set; }
 
         /// <summary>
         /// <p>风险检出时间</p>
         /// </summary>
-        [JsonProperty("DetectTime")]
+        [Newtonsoft.Json.JsonProperty("DetectTime")]
         public string DetectTime{ get; set; }
 
         /// <summary>
         /// <p>处理状态 0-未处理 1-已处置 2-已忽略</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>身份id</p>
         /// </summary>
-        [JsonProperty("IdentifyId")]
+        [Newtonsoft.Json.JsonProperty("IdentifyId")]
         public string IdentifyId{ get; set; }
 
         /// <summary>
         /// <p>所属云账号uin用户</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public DspmUinUser OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>所属个人用户信息</p>
         /// </summary>
-        [JsonProperty("Person")]
+        [Newtonsoft.Json.JsonProperty("Person")]
         public DspmPersonUser Person{ get; set; }
 
         /// <summary>
         /// <p>风险数据。</p>
         /// </summary>
-        [JsonProperty("RiskData")]
+        [Newtonsoft.Json.JsonProperty("RiskData")]
         public string RiskData{ get; set; }
 
         /// <summary>
         /// <p>是否资产管理员</p>
         /// </summary>
-        [JsonProperty("IsAssetManager")]
+        [Newtonsoft.Json.JsonProperty("IsAssetManager")]
         public long? IsAssetManager{ get; set; }
 
         /// <summary>
         /// <p>数据起始时间</p>
         /// </summary>
-        [JsonProperty("DataBeginTime")]
+        [Newtonsoft.Json.JsonProperty("DataBeginTime")]
         public string DataBeginTime{ get; set; }
 
         /// <summary>
         /// <p>数据结束时间</p>
         /// </summary>
-        [JsonProperty("DataEndTime")]
+        [Newtonsoft.Json.JsonProperty("DataEndTime")]
         public string DataEndTime{ get; set; }
 
         /// <summary>
         /// <p>风险类型。risk-风险；alarm-告警。</p>
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// <p>资产所属账号app id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>账号昵称</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>资产所属账号uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>MongoDb的集群类型，非 MongoDB 资产固定 0</p><p>枚举值：</p><ul><li>0： 副本集</li><li>1： 分片</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public long? ClusterType{ get; set; }
 
         /// <summary>
         /// <p>集群ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
 

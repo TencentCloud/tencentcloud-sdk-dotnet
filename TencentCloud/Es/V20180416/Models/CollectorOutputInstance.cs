@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CollectorOutputInstance : AbstractModel
+    public class CollectorOutputInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>采集器输出的实例类型（支持elasticsearch、logstash）</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>采集器输出的实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>采集器输出到的ES实例的用户名</p>
         /// </summary>
-        [JsonProperty("ESUserName")]
+        [Newtonsoft.Json.JsonProperty("ESUserName")]
         public string ESUserName{ get; set; }
 
         /// <summary>
         /// <p>采集器输出到的ES实例的密码</p>
         /// </summary>
-        [JsonProperty("ESUserPasswd")]
+        [Newtonsoft.Json.JsonProperty("ESUserPasswd")]
         public string ESUserPasswd{ get; set; }
 
         /// <summary>
         /// <p>采集器输出到ES实例时，是否开启监控（1为开启，0为不开启，默认为0）</p>
         /// </summary>
-        [JsonProperty("EnableMonitoring")]
+        [Newtonsoft.Json.JsonProperty("EnableMonitoring")]
         public long? EnableMonitoring{ get; set; }
 
         /// <summary>
         /// <p>采集器输出到ES实例时，是否开启自动在kibana中生成Dashboard（1为开启，0为不开启，默认为0）</p>
         /// </summary>
-        [JsonProperty("EnableDashboard")]
+        [Newtonsoft.Json.JsonProperty("EnableDashboard")]
         public long? EnableDashboard{ get; set; }
 
         /// <summary>
         /// <p>Ckafka实例的vip</p>
         /// </summary>
-        [JsonProperty("KafkaEndpoint")]
+        [Newtonsoft.Json.JsonProperty("KafkaEndpoint")]
         public string KafkaEndpoint{ get; set; }
 
         /// <summary>
         /// <p>Ckafka实例中的Topic</p>
         /// </summary>
-        [JsonProperty("KafkaTopic")]
+        [Newtonsoft.Json.JsonProperty("KafkaTopic")]
         public string KafkaTopic{ get; set; }
 
         /// <summary>
         /// <p>Ckafka实例的版本号</p>
         /// </summary>
-        [JsonProperty("KafkaVersion")]
+        [Newtonsoft.Json.JsonProperty("KafkaVersion")]
         public string KafkaVersion{ get; set; }
 
         /// <summary>
         /// <p>topic id</p>
         /// </summary>
-        [JsonProperty("SesTopicId")]
+        [Newtonsoft.Json.JsonProperty("SesTopicId")]
         public string SesTopicId{ get; set; }
 
         /// <summary>
         /// <p>topic name</p>
         /// </summary>
-        [JsonProperty("SesTopicName")]
+        [Newtonsoft.Json.JsonProperty("SesTopicName")]
         public string SesTopicName{ get; set; }
 
         /// <summary>
         /// <p>topic address</p>
         /// </summary>
-        [JsonProperty("SesTopicAddress")]
+        [Newtonsoft.Json.JsonProperty("SesTopicAddress")]
         public string SesTopicAddress{ get; set; }
 
         /// <summary>
         /// <p>/</p>
         /// </summary>
-        [JsonProperty("SesTopicUserName")]
+        [Newtonsoft.Json.JsonProperty("SesTopicUserName")]
         public string SesTopicUserName{ get; set; }
 
         /// <summary>
         /// <p>/</p>
         /// </summary>
-        [JsonProperty("SesTopicPasswd")]
+        [Newtonsoft.Json.JsonProperty("SesTopicPasswd")]
         public string SesTopicPasswd{ get; set; }
 
         /// <summary>
         /// <p>/</p>
         /// </summary>
-        [JsonProperty("LogstashListenPort")]
+        [Newtonsoft.Json.JsonProperty("LogstashListenPort")]
         public ulong? LogstashListenPort{ get; set; }
 
         /// <summary>
         /// <p>serverless 的 spaceid</p>
         /// </summary>
-        [JsonProperty("SesSpaceId")]
+        [Newtonsoft.Json.JsonProperty("SesSpaceId")]
         public string SesSpaceId{ get; set; }
 
 

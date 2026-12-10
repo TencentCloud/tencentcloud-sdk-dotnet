@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchStartStreamLinkFlowRequest : AbstractModel
+    public class BatchStartStreamLinkFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EventId。
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// Event关联的流Id数组，如果不传默认启动Event下面的所有媒体传输流。
         /// </summary>
-        [JsonProperty("FlowIds")]
+        [Newtonsoft.Json.JsonProperty("FlowIds")]
         public string[] FlowIds{ get; set; }
 
 

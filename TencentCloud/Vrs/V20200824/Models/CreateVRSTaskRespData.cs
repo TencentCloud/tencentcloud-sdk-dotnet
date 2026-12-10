@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Vrs.V20200824.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVRSTaskRespData : AbstractModel
+    public class CreateVRSTaskRespData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

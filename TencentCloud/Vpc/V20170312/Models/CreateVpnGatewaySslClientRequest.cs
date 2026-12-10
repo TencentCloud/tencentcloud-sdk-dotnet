@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVpnGatewaySslClientRequest : AbstractModel
+    public class CreateVpnGatewaySslClientRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SSL-VPN-SERVER 实例ID。</p>
         /// </summary>
-        [JsonProperty("SslVpnServerId")]
+        [Newtonsoft.Json.JsonProperty("SslVpnServerId")]
         public string SslVpnServerId{ get; set; }
 
         /// <summary>
         /// <p>SSL-VPN-CLIENT实例Name。不可和SslVpnClientNames同时使用。</p>
         /// </summary>
-        [JsonProperty("SslVpnClientName")]
+        [Newtonsoft.Json.JsonProperty("SslVpnClientName")]
         public string SslVpnClientName{ get; set; }
 
         /// <summary>
         /// <p>SSL-VPN-CLIENT实例Name数字。批量创建时使用。不可和SslVpnClientName同时使用。</p>
         /// </summary>
-        [JsonProperty("SslVpnClientNames")]
+        [Newtonsoft.Json.JsonProperty("SslVpnClientNames")]
         public string[] SslVpnClientNames{ get; set; }
 
         /// <summary>
         /// <p>指定绑定的标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

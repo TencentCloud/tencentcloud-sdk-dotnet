@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddBandwidthPackageResourcesRequest : AbstractModel
+    public class AddBandwidthPackageResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源唯一ID，当前支持EIP资源和LB资源，形如'eip-xxxx', 'lb-xxxx'。EIP资源列表可通过[DescribeAddresses](https://cloud.tencent.com/document/product/215/16702)接口获取，LB资源列表可通过[DescribeLoadBalancers](https://cloud.tencent.com/document/api/214/30685)接口获取。
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
         /// <summary>
         /// 带宽包唯一标识ID，形如'bwp-xxxx'，可以使用[DescribeBandwidthPackages](https://cloud.tencent.com/document/product/215/19209)接口查询BandwidthPackageId。
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>SINGLEISP_CTCC: 中国电信共享带宽包</li>
         /// <li>SINGLEISP_CUCC: 中国联通共享带宽包</li>
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
@@ -53,19 +51,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>Address：弹性公网IP</li>
         /// <li>LoadBalance：负载均衡</li>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 带宽包协议类型。当前支持'ipv4'和'ipv6'协议类型。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 用于带宽包内添加IP资源时指定IP带宽值。<p>说明：当前功能处于内测中，如需使用，请提交[工单申请](https://console.cloud.tencent.com/workorder/category)。</p>
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
 

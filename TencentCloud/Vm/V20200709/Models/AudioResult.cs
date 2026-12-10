@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vm.V20200709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioResult : AbstractModel
+    public class AudioResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Vm.V20200709.Models
         /// 1 命中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HitFlag")]
+        [Newtonsoft.Json.JsonProperty("HitFlag")]
         public long? HitFlag{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Vm.V20200709.Models
         /// Moan 呻吟
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
@@ -54,63 +52,63 @@ namespace TencentCloud.Vm.V20200709.Models
         /// Block 确认违规
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 得分，0-100
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 音频ASR文本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 音频片段存储URL，有效期为1天
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 音频时长
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// 拓展字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Extra")]
+        [Newtonsoft.Json.JsonProperty("Extra")]
         public string Extra{ get; set; }
 
         /// <summary>
         /// 文本审核结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextResults")]
+        [Newtonsoft.Json.JsonProperty("TextResults")]
         public AudioResultDetailTextResult[] TextResults{ get; set; }
 
         /// <summary>
         /// 音频呻吟审核结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MoanResults")]
+        [Newtonsoft.Json.JsonProperty("MoanResults")]
         public AudioResultDetailMoanResult[] MoanResults{ get; set; }
 
         /// <summary>
         /// 音频语种检测结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LanguageResults")]
+        [Newtonsoft.Json.JsonProperty("LanguageResults")]
         public AudioResultDetailLanguageResult[] LanguageResults{ get; set; }
 
 

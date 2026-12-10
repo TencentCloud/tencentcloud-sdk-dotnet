@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaveInfo : AbstractModel
+    public class SaveInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储类型，可选值： 
         /// 1：CosInfo。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Cos形式存储信息，当Type等于1时必选。
         /// </summary>
-        [JsonProperty("CosInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInfo")]
         public CosInfo CosInfo{ get; set; }
 
         /// <summary>
         /// 存储信息ID标记，用于多个输出场景。部分任务支持多输出时，一般要求必选。
         /// ID只能包含字母、数字、下划线、中划线，长读不能超过128。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

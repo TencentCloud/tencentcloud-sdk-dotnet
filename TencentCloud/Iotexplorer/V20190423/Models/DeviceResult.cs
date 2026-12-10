@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceResult : AbstractModel
+    public class DeviceResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备名称</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>设备状态</p><p>枚举值：</p><ul><li>SUCCESS： 下发成功    </li><li>PENDING： 存入离线存储</li><li>OFFLINE： 设备离线</li><li>FAILED： 下发失败</li><li>TIMEOUT： 下发超时</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>错误码</p>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// <p>错误信息</p>
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
 

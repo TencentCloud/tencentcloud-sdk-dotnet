@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompressionParameters : AbstractModel
+    public class CompressionParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>brotli：brotli 算法；</li>
         /// <li>gzip：gzip 算法。</li>
         /// </summary>
-        [JsonProperty("Algorithms")]
+        [Newtonsoft.Json.JsonProperty("Algorithms")]
         public string[] Algorithms{ get; set; }
 
 

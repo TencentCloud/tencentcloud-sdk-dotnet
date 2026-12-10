@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClsTopicItem : AbstractModel
+    public class ClsTopicItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志主题 ID</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>日志主题名称</p>
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
 

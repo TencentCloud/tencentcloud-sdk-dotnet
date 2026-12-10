@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageSourcesRequest : AbstractModel
+    public class DescribeStreamPackageSourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页数，取值范围为[1, 1000]。
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// 每页大小，取值范围为[1, 1000]。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Location Id，查询该location下面所有source。
         /// </summary>
-        [JsonProperty("LocationId")]
+        [Newtonsoft.Json.JsonProperty("LocationId")]
         public string LocationId{ get; set; }
 
         /// <summary>
         /// Source的类型，分直播Live和点播VOD。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

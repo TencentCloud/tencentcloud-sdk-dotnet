@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseBindTaskDetail : AbstractModel
+    public class LicenseBindTaskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云服务器UUID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// 0 执行中, 1 成功,2失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 修复建议
         /// </summary>
-        [JsonProperty("FixMessage")]
+        [Newtonsoft.Json.JsonProperty("FixMessage")]
         public string FixMessage{ get; set; }
 
         /// <summary>
         /// 机器额外信息
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
 

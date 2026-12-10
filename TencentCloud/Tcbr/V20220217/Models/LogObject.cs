@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogObject : AbstractModel
+    public class LogObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志属于的 topic ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 日志主题的名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 日志时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// 日志内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 采集路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 日志来源设备
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 日志唯一标识
         /// </summary>
-        [JsonProperty("PkgLogId")]
+        [Newtonsoft.Json.JsonProperty("PkgLogId")]
         public string PkgLogId{ get; set; }
 
 

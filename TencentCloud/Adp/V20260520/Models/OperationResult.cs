@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperationResult : AbstractModel
+    public class OperationResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源 ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 失败原因（succeeded=false 时填充）
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 是否成功
         /// </summary>
-        [JsonProperty("Succeeded")]
+        [Newtonsoft.Json.JsonProperty("Succeeded")]
         public bool? Succeeded{ get; set; }
 
 

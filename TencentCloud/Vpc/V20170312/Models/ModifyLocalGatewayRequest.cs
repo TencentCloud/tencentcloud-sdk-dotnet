@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLocalGatewayRequest : AbstractModel
+    public class ModifyLocalGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本地网关名称。
         /// </summary>
-        [JsonProperty("LocalGatewayName")]
+        [Newtonsoft.Json.JsonProperty("LocalGatewayName")]
         public string LocalGatewayName{ get; set; }
 
         /// <summary>
         /// CDC实例ID。
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// 本地网关实例ID。
         /// </summary>
-        [JsonProperty("LocalGatewayId")]
+        [Newtonsoft.Json.JsonProperty("LocalGatewayId")]
         public string LocalGatewayId{ get; set; }
 
         /// <summary>
         /// VPC实例ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

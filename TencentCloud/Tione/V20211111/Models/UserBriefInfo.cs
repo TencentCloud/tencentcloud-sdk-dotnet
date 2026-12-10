@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserBriefInfo : AbstractModel
+    public class UserBriefInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>子用户uin</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// <p>子用户名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubUinName")]
+        [Newtonsoft.Json.JsonProperty("SubUinName")]
         public string SubUinName{ get; set; }
 
 

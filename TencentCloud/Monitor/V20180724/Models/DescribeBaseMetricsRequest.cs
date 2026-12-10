@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaseMetricsRequest : AbstractModel
+    public class DescribeBaseMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务命名空间，各个云产品的业务命名空间不同。如需获取业务命名空间，请前往各产品监控指标文档，例如云服务器的命名空间，可参见 [云服务器监控指标](https://cloud.tencent.com/document/product/248/6843)
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 指标名，各个云产品的指标名不同。如需获取指标名，请前往各产品监控指标文档，例如云服务器的指标名，可参见 [云服务器监控指标](https://cloud.tencent.com/document/product/248/6843)
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 可选参数，按照维度过滤
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string[] Dimensions{ get; set; }
 
 

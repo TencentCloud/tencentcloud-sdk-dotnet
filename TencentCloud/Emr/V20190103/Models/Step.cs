@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Step : AbstractModel
+    public class Step : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行步骤名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 执行动作。
         /// </summary>
-        [JsonProperty("ExecutionStep")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStep")]
         public Execution ExecutionStep{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Emr.V20190103.Models
         /// 1. TERMINATE_CLUSTER 执行失败时退出并销毁集群。
         /// 2. CONTINUE 执行失败时跳过并执行后续步骤。
         /// </summary>
-        [JsonProperty("ActionOnFailure")]
+        [Newtonsoft.Json.JsonProperty("ActionOnFailure")]
         public string ActionOnFailure{ get; set; }
 
         /// <summary>
         /// 指定执行Step时的用户名，非必须，默认为hadoop。
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
 

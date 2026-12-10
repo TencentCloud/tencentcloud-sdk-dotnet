@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElementProfilePageRes : AbstractModel
+    public class ElementProfilePageRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 构件总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 构件列表
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public ElementProfile[] List{ get; set; }
 
 

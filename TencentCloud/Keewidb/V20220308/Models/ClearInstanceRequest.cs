@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClearInstanceRequest : AbstractModel
+    public class ClearInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，如：kee-6ubhg****。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例访问密码。
         /// 实例为免密访问，则无需设置该参数。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

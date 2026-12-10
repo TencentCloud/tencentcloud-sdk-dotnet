@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewDBInstancesRequest : AbstractModel
+    public class RenewDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 可通过[DescribeDBInstances](https://cloud.tencent.com/document/product/240/38568)接口返回值中的**InstanceId**获取。
         /// - 每次续费请求的实例数量上限为100。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月实例的续费时长、是否设置自动续费等属性。包年包月实例该参数为必传参数。
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vcg.V20240404.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitVideoStylizationJobRequest : AbstractModel
+    public class SubmitVideoStylizationJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风格ID，取值说明：2d_anime 2D动漫；3d_cartoon 3D卡通；3d_china 3D国潮；pixel_art	像素风。
         /// </summary>
-        [JsonProperty("StyleId")]
+        [Newtonsoft.Json.JsonProperty("StyleId")]
         public string StyleId{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Vcg.V20240404.Models
         /// - 视频大小：不超过200M；
         /// - 视频FPS：15～60fps。
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
 

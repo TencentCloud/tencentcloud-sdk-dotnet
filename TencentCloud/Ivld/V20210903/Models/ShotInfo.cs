@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShotInfo : AbstractModel
+    public class ShotInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜头开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimeStamp")]
         public float? StartTimeStamp{ get; set; }
 
         /// <summary>
         /// 镜头结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimeStamp")]
         public float? EndTimeStamp{ get; set; }
 
 

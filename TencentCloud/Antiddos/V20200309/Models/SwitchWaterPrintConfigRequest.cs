@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchWaterPrintConfigRequest : AbstractModel
+    public class SwitchWaterPrintConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 水印开启/关闭状态，1表示开启；0表示关闭
         /// </summary>
-        [JsonProperty("OpenStatus")]
+        [Newtonsoft.Json.JsonProperty("OpenStatus")]
         public long? OpenStatus{ get; set; }
 
         /// <summary>
         /// 是否开启代理，1开启则忽略IP+端口校验；0关闭则需要IP+端口校验
         /// </summary>
-        [JsonProperty("CloudSdkProxy")]
+        [Newtonsoft.Json.JsonProperty("CloudSdkProxy")]
         public long? CloudSdkProxy{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPARDBDataAssetDetailResponse : AbstractModel
+    public class DescribeDSPARDBDataAssetDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RDB关系数据库敏感数据资产详情列表
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public DspaRDBDataAssetDetail[] Details{ get; set; }
 
         /// <summary>
         /// 符合条件的RDB关系数据库敏感数据资产数量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextType : AbstractModel
+    public class TextType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类别Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 类别层级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 类别名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

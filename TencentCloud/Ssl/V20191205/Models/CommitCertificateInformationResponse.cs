@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommitCertificateInformationResponse : AbstractModel
+    public class CommitCertificateInformationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CA机构侧订单号。
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// 证书状态：0 = 审核中，1 = 已通过，2 = 审核失败，3 = 已过期，4 = 已添加DNS记录，5 = 企业证书，待提交，6 = 订单取消中，7 = 已取消，8 = 已提交资料， 待上传确认函，9 = 证书吊销中，10 = 已吊销，11 = 重颁发中，12 = 待上传吊销确认函，13 = 免费证书待提交资料。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

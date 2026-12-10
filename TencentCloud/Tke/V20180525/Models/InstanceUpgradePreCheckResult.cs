@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceUpgradePreCheckResult : AbstractModel
+    public class InstanceUpgradePreCheckResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检查是否通过
         /// </summary>
-        [JsonProperty("CheckPass")]
+        [Newtonsoft.Json.JsonProperty("CheckPass")]
         public bool? CheckPass{ get; set; }
 
         /// <summary>
         /// 检查项数组
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public InstanceUpgradePreCheckResultItem[] Items{ get; set; }
 
         /// <summary>
         /// 本节点独立pod列表
         /// </summary>
-        [JsonProperty("SinglePods")]
+        [Newtonsoft.Json.JsonProperty("SinglePods")]
         public string[] SinglePods{ get; set; }
 
 

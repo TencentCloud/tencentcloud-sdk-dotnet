@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoadBalancerAttributesRequest : AbstractModel
+    public class ModifyLoadBalancerAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡的唯一ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 负载均衡实例名称
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// 网络计费及带宽相关参数
         /// </summary>
-        [JsonProperty("InternetChargeInfo")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeInfo")]
         public LoadBalancerInternetAccessible InternetChargeInfo{ get; set; }
 
         /// <summary>
         /// Target是否放通来自ELB的流量。开启放通（true）：只验证ELB上的安全组；不开启放通（false）：需同时验证ELB和后端实例上的安全组。
         /// </summary>
-        [JsonProperty("LoadBalancerPassToTarget")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerPassToTarget")]
         public bool? LoadBalancerPassToTarget{ get; set; }
 
 

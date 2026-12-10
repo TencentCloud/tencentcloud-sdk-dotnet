@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDLPFileDetectTaskRequest : AbstractModel
+    public class CreateDLPFileDetectTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件下载Url
         /// </summary>
-        [JsonProperty("DownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("DownloadUrl")]
         public string DownloadUrl{ get; set; }
 
         /// <summary>
         /// 文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件Md5
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// 负载类型  1 从GroupId中选一节点 鉴定  2使用所有SelectNodeIds节点鉴定
         /// </summary>
-        [JsonProperty("BalanceType")]
+        [Newtonsoft.Json.JsonProperty("BalanceType")]
         public long? BalanceType{ get; set; }
 
         /// <summary>
         /// 管理域实例ID，用于CAM管理域权限分配。若企业未进行管理域的划分，可直接传入根域"1"，此时表示针对当前企业的全部设备和账号进行接口CRUD，具体CRUD的影响范围限制于相应接口的入参。
         /// </summary>
-        [JsonProperty("DomainInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DomainInstanceId")]
         public string DomainInstanceId{ get; set; }
 
         /// <summary>
         /// 选中节点唯一Id列表,BalanceType=2时必填
         /// </summary>
-        [JsonProperty("SelectNodeIds")]
+        [Newtonsoft.Json.JsonProperty("SelectNodeIds")]
         public string[] SelectNodeIds{ get; set; }
 
         /// <summary>
         /// 节点组唯一Id,BalanceType=1时必填
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

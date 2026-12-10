@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskGroupConfig : AbstractModel
+    public class TaskGroupConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -46,31 +44,31 @@ namespace TencentCloud.Cfg.V20210820.Models
         /// Elasticsearch集群 es-xxxx
         /// RabbitMQ amqp-xxxx
         /// </summary>
-        [JsonProperty("TaskGroupInstances")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstances")]
         public string[] TaskGroupInstances{ get; set; }
 
         /// <summary>
         /// 动作组标题，不填默认取经验中的动作组名称
         /// </summary>
-        [JsonProperty("TaskGroupTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupTitle")]
         public string TaskGroupTitle{ get; set; }
 
         /// <summary>
         /// 动作组描述，不填默认取经验中的动作组描述
         /// </summary>
-        [JsonProperty("TaskGroupDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupDescription")]
         public string TaskGroupDescription{ get; set; }
 
         /// <summary>
         /// 动作执行模式。1 --- 顺序执行，2 --- 阶段执行, 不填默认取经验中的动作组执行模式
         /// </summary>
-        [JsonProperty("TaskGroupMode")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupMode")]
         public ulong? TaskGroupMode{ get; set; }
 
         /// <summary>
         /// 动作组中的动作参数，不填默认使用经验中的动作参数，配置时可以只指定想要修改参数的动作
         /// </summary>
-        [JsonProperty("TaskGroupActionsConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionsConfig")]
         public TaskGroupActionConfig[] TaskGroupActionsConfig{ get; set; }
 
 

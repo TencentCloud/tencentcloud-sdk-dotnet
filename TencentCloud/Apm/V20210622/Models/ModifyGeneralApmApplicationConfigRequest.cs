@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGeneralApmApplicationConfigRequest : AbstractModel
+    public class ModifyGeneralApmApplicationConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务系统Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 需要修改的字段key value分别指定字段名、字段值
         /// [具体字段请见](https://cloud.tencent.com/document/product/248/111241)
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
         /// <summary>
         /// 需要修改配置的应用列表名称	
         /// </summary>
-        [JsonProperty("ServiceNames")]
+        [Newtonsoft.Json.JsonProperty("ServiceNames")]
         public string[] ServiceNames{ get; set; }
 
 

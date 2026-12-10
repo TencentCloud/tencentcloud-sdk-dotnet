@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityAuditLogDownloadUrlsRequest : AbstractModel
+    public class DescribeSecurityAuditLogDownloadUrlsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全审计组Id。
         /// </summary>
-        [JsonProperty("SecAuditGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecAuditGroupId")]
         public string SecAuditGroupId{ get; set; }
 
         /// <summary>
         /// 异步任务Id。
         /// </summary>
-        [JsonProperty("AsyncRequestId")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestId")]
         public ulong? AsyncRequestId{ get; set; }
 
         /// <summary>
         /// 服务产品类型，支持值："mysql" - 云数据库 MySQL。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

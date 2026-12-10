@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadDelta : AbstractModel
+    public class UploadDelta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 步骤摘要
         /// </summary>
-        [JsonProperty("StepBrief")]
+        [Newtonsoft.Json.JsonProperty("StepBrief")]
         public string StepBrief{ get; set; }
 
         /// <summary>
         /// 步骤详情
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBatchInitOrganizationUrlRequest : AbstractModel
+    public class CreateBatchInitOrganizationUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用相关信息。 此接口Agent.AppId 必填。</p>
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// <p>初始化操作类型<ul><li>CREATE_SEAL : 创建印章</li><li>OPEN_AUTO_SIGN :开通企业授权签署</li><li>PARTNER_AUTO_SIGN_AUTH :合作方企业或应用平台方授权“授权签”</li></ul></p>
         /// </summary>
-        [JsonProperty("OperateTypes")]
+        [Newtonsoft.Json.JsonProperty("OperateTypes")]
         public string[] OperateTypes{ get; set; }
 
         /// <summary>
         /// <p>批量操作的企业列表在第三方平台的企业Id列表，即ProxyOrganizationOpenId列表,最大支持50个</p>
         /// </summary>
-        [JsonProperty("ProxyOrganizationOpenIds")]
+        [Newtonsoft.Json.JsonProperty("ProxyOrganizationOpenIds")]
         public string[] ProxyOrganizationOpenIds{ get; set; }
 
         /// <summary>
         /// <p>当操作类型包含 PARTNER_AUTO_SIGN_AUTH 且是给应用平台方授权【授权签】时传true。<br><img src="https://qcloudimg.tencent-cloud.cn/raw/f9aba7c999a6d79ada20b4384520e120.png" alt="image"></p>
         /// </summary>
-        [JsonProperty("IsAuthorizePlatformApplication")]
+        [Newtonsoft.Json.JsonProperty("IsAuthorizePlatformApplication")]
         public bool? IsAuthorizePlatformApplication{ get; set; }
 
         /// <summary>
         /// <p>被授权的合作方企业在第三方平台子客企业标识，即ProxyOrganizationOpenId，当操作类型包含 PARTNER_AUTO_SIGN_AUTH 且要进行合作方企业授权【授权签】时必传。</p>
         /// </summary>
-        [JsonProperty("AuthorizedProxyOrganizationOpenId")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedProxyOrganizationOpenId")]
         public string AuthorizedProxyOrganizationOpenId{ get; set; }
 
 

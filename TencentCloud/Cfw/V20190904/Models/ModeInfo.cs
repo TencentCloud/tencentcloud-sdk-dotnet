@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModeInfo : AbstractModel
+    public class ModeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0-观察模式, 1-拦截模式, 2-严格模式
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
 

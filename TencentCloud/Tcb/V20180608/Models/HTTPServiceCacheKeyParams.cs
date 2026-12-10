@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPServiceCacheKeyParams : AbstractModel
+    public class HTTPServiceCacheKeyParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全 URL 缓存开关</p><p>枚举值：</p><ul><li>on： 开启</li><li>off： 关闭</li></ul>
         /// </summary>
-        [JsonProperty("FullURLCache")]
+        [Newtonsoft.Json.JsonProperty("FullURLCache")]
         public string FullURLCache{ get; set; }
 
         /// <summary>
         /// <p>查询参数是否参与缓存键</p><p>枚举值：</p><ul><li>on： 开启</li><li>off： 关闭</li></ul>
         /// </summary>
-        [JsonProperty("QueryStringSwitch")]
+        [Newtonsoft.Json.JsonProperty("QueryStringSwitch")]
         public string QueryStringSwitch{ get; set; }
 
         /// <summary>
         /// <p>QueryStringSwitch=on 时必填</p><p>枚举值：</p><ul><li>includeCustom： 白名单</li><li>excludeCustom： 黑名单</li></ul>
         /// </summary>
-        [JsonProperty("QueryStringAction")]
+        [Newtonsoft.Json.JsonProperty("QueryStringAction")]
         public string QueryStringAction{ get; set; }
 
         /// <summary>
-        /// <p>参数名列表</p><p>入参限制：最多 30 项，单项 1~128 字节</p>
+        /// <p>参数名列表</p><p>入参限制：最多 100 项，单项 1～128 字节，仅支持大小写字母、数字、下划线（_）和连字符（-）</p>
         /// </summary>
-        [JsonProperty("QueryStringValues")]
+        [Newtonsoft.Json.JsonProperty("QueryStringValues")]
         public string[] QueryStringValues{ get; set; }
 
 

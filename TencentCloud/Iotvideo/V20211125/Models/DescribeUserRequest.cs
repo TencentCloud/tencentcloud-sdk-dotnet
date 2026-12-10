@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserRequest : AbstractModel
+    public class DescribeUserRequest : TencentCloud.Common.AbstractModel
     {
         
 

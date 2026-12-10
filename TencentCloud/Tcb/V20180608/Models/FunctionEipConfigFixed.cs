@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionEipConfigFixed : AbstractModel
+    public class FunctionEipConfigFixed : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否固定 IP，TRUE / FALSE</p>
         /// </summary>
-        [JsonProperty("EipFixed")]
+        [Newtonsoft.Json.JsonProperty("EipFixed")]
         public string EipFixed{ get; set; }
 
 

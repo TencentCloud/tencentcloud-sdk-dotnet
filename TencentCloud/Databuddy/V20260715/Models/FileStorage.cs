@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileStorage : AbstractModel
+    public class FileStorage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储类型
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public long? StorageType{ get; set; }
 
         /// <summary>
         /// 存储路径
         /// </summary>
-        [JsonProperty("StoragePath")]
+        [Newtonsoft.Json.JsonProperty("StoragePath")]
         public string StoragePath{ get; set; }
 
         /// <summary>
         /// 文件内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

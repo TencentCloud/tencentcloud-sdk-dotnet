@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcFaceIdentityInfo : AbstractModel
+    public class AigcFaceIdentityInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频中的人脸 ID。同一个人脸在视频中间隔超过1s时会视作不同 ID。
         /// </summary>
-        [JsonProperty("FaceId")]
+        [Newtonsoft.Json.JsonProperty("FaceId")]
         public string FaceId{ get; set; }
 
         /// <summary>
         /// 从视频中截取的人脸示意图。
         /// </summary>
-        [JsonProperty("FaceImage")]
+        [Newtonsoft.Json.JsonProperty("FaceImage")]
         public string FaceImage{ get; set; }
 
         /// <summary>
         /// 该人脸可对口型区间的起点时间，可作为对口型最佳开始时间。单位：毫秒。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 该人脸可对口型区间的终点时间；注：此结果存在毫秒级误差，会长于实际区间终点。单位：毫秒。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

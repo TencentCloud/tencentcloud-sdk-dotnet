@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClassicalLBByInstanceIdRequest : AbstractModel
+    public class DescribeClassicalLBByInstanceIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 后端实例ID列表。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

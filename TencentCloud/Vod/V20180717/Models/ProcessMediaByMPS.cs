@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessMediaByMPS : AbstractModel
+    public class ProcessMediaByMPS : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务状态，取值：<li>PROCESSING：处理中；</li><li>FINISH：已完成。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 错误码。源异常时返回非0错误码，返回0时请使用各个具体任务的 ErrCode。
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// 错误信息。源异常时返回对应异常 Message，否则请使用各个具体任务的 Message。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// MPS 视频处理任务。
         /// </summary>
-        [JsonProperty("SubTaskSet")]
+        [Newtonsoft.Json.JsonProperty("SubTaskSet")]
         public MPSSubTaskResult[] SubTaskSet{ get; set; }
 
 

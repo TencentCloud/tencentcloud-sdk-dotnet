@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterNamespaceListExportJobRequest : AbstractModel
+    public class CreateClusterNamespaceListExportJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群CA证书MD5</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5")]
         public string ClusterCaMD5{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>通用过滤条件列表。支持的过滤字段：<br>Name：命名空间名称，模糊匹配。<br>Label：标签，模糊匹配（对标签的 key 或 value 做匹配，任一命中即匹配）。</p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
         /// <summary>
         /// <p>导出字段列表（不传则导出全部字段）<br>枚举值：<br>Name：命名空间名称<br>Labels：标签（格式：key1=value1;key2=value2）<br>CreateTime：创建时间</p>
         /// </summary>
-        [JsonProperty("ExportFields")]
+        [Newtonsoft.Json.JsonProperty("ExportFields")]
         public string[] ExportFields{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIntegrationDepartmentResponse : AbstractModel
+    public class CreateIntegrationDepartmentResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 电子签部门ID。建议开发者保存此部门ID，方便后续查询或修改部门信息。
         /// </summary>
-        [JsonProperty("DeptId")]
+        [Newtonsoft.Json.JsonProperty("DeptId")]
         public string DeptId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

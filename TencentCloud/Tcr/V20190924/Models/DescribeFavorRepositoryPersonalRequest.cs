@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFavorRepositoryPersonalRequest : AbstractModel
+    public class DescribeFavorRepositoryPersonalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库名称
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// 分页Limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset用于分页
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

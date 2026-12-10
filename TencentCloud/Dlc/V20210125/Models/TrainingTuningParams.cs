@@ -17,239 +17,237 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrainingTuningParams : AbstractModel
+    public class TrainingTuningParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>微调方式：lora / full / freeze；默认由算法决定（SFT/DPO=lora，CPT/GRPO=full）</p>
         /// </summary>
-        [JsonProperty("FineTuneType")]
+        [Newtonsoft.Json.JsonProperty("FineTuneType")]
         public string FineTuneType{ get; set; }
 
         /// <summary>
         /// <p>LoRA rank，仅 finetuneType=lora 时生效</p>
         /// </summary>
-        [JsonProperty("LoraRank")]
+        [Newtonsoft.Json.JsonProperty("LoraRank")]
         public long? LoraRank{ get; set; }
 
         /// <summary>
         /// <p>LoRA alpha</p>
         /// </summary>
-        [JsonProperty("LoraAlpha")]
+        [Newtonsoft.Json.JsonProperty("LoraAlpha")]
         public long? LoraAlpha{ get; set; }
 
         /// <summary>
         /// <p>LoRA dropout</p>
         /// </summary>
-        [JsonProperty("LoraDropout")]
+        [Newtonsoft.Json.JsonProperty("LoraDropout")]
         public float? LoraDropout{ get; set; }
 
         /// <summary>
         /// <p>LoRA 目标层，默认 all</p>
         /// </summary>
-        [JsonProperty("LoraTarget")]
+        [Newtonsoft.Json.JsonProperty("LoraTarget")]
         public string LoraTarget{ get; set; }
 
         /// <summary>
         /// <p>训练模式：balanced / quality / speed / custom</p>
         /// </summary>
-        [JsonProperty("TrainingMode")]
+        [Newtonsoft.Json.JsonProperty("TrainingMode")]
         public string TrainingMode{ get; set; }
 
         /// <summary>
         /// <p>训练轮数</p>
         /// </summary>
-        [JsonProperty("Epochs")]
+        [Newtonsoft.Json.JsonProperty("Epochs")]
         public long? Epochs{ get; set; }
 
         /// <summary>
         /// <p>学习率</p>
         /// </summary>
-        [JsonProperty("LearningRate")]
+        [Newtonsoft.Json.JsonProperty("LearningRate")]
         public float? LearningRate{ get; set; }
 
         /// <summary>
         /// <p>每卡 batch size</p>
         /// </summary>
-        [JsonProperty("PerDeviceBatchSize")]
+        [Newtonsoft.Json.JsonProperty("PerDeviceBatchSize")]
         public long? PerDeviceBatchSize{ get; set; }
 
         /// <summary>
         /// <p>梯度累积步数</p>
         /// </summary>
-        [JsonProperty("GradientAccumulationSteps")]
+        [Newtonsoft.Json.JsonProperty("GradientAccumulationSteps")]
         public long? GradientAccumulationSteps{ get; set; }
 
         /// <summary>
         /// <p>上下文长度</p>
         /// </summary>
-        [JsonProperty("CutoffLen")]
+        [Newtonsoft.Json.JsonProperty("CutoffLen")]
         public long? CutoffLen{ get; set; }
 
         /// <summary>
         /// <p>最大样本数</p>
         /// </summary>
-        [JsonProperty("MaxSamples")]
+        [Newtonsoft.Json.JsonProperty("MaxSamples")]
         public long? MaxSamples{ get; set; }
 
         /// <summary>
         /// <p>是否启用 gradient checkpointing，默认 true</p>
         /// </summary>
-        [JsonProperty("GradientCheckPointing")]
+        [Newtonsoft.Json.JsonProperty("GradientCheckPointing")]
         public bool? GradientCheckPointing{ get; set; }
 
         /// <summary>
         /// <p>学习率调度器类型，默认 cosine</p>
         /// </summary>
-        [JsonProperty("LrScheduler")]
+        [Newtonsoft.Json.JsonProperty("LrScheduler")]
         public string LrScheduler{ get; set; }
 
         /// <summary>
         /// <p>warmup 比例，默认 0.03</p>
         /// </summary>
-        [JsonProperty("WarmupRatio")]
+        [Newtonsoft.Json.JsonProperty("WarmupRatio")]
         public float? WarmupRatio{ get; set; }
 
         /// <summary>
         /// <p>DPO beta，仅 mode=dpo 时生效</p>
         /// </summary>
-        [JsonProperty("DPOBeta")]
+        [Newtonsoft.Json.JsonProperty("DPOBeta")]
         public float? DPOBeta{ get; set; }
 
         /// <summary>
         /// <p>DPO loss：sigmoid / hinge / ipo / kto_pair</p>
         /// </summary>
-        [JsonProperty("DPOLoss")]
+        [Newtonsoft.Json.JsonProperty("DPOLoss")]
         public string DPOLoss{ get; set; }
 
         /// <summary>
         /// <p>兼容旧请求；当前 GRPO 默认使用 verl 内置 rule reward</p>
         /// </summary>
-        [JsonProperty("RewardFunctionCode")]
+        [Newtonsoft.Json.JsonProperty("RewardFunctionCode")]
         public string RewardFunctionCode{ get; set; }
 
         /// <summary>
         /// <p>兼容旧请求；当前 GRPO 默认使用 verl 内置 rule reward</p>
         /// </summary>
-        [JsonProperty("RewardFunctionCosPath")]
+        [Newtonsoft.Json.JsonProperty("RewardFunctionCosPath")]
         public string RewardFunctionCosPath{ get; set; }
 
         /// <summary>
         /// <p>GRPO KL 系数，默认 0.001</p>
         /// </summary>
-        [JsonProperty("KLCoefficient")]
+        [Newtonsoft.Json.JsonProperty("KLCoefficient")]
         public float? KLCoefficient{ get; set; }
 
         /// <summary>
         /// <p>每个 prompt 的采样数（group size），默认 8</p>
         /// </summary>
-        [JsonProperty("NumSamplesPerPrompt")]
+        [Newtonsoft.Json.JsonProperty("NumSamplesPerPrompt")]
         public long? NumSamplesPerPrompt{ get; set; }
 
         /// <summary>
         /// <p>最大响应生成长度，默认 1024</p>
         /// </summary>
-        [JsonProperty("MaxResponseLength")]
+        [Newtonsoft.Json.JsonProperty("MaxResponseLength")]
         public long? MaxResponseLength{ get; set; }
 
         /// <summary>
         /// <p>rollout 生成温度，默认 1.0</p>
         /// </summary>
-        [JsonProperty("RollOutTemperature")]
+        [Newtonsoft.Json.JsonProperty("RollOutTemperature")]
         public float? RollOutTemperature{ get; set; }
 
         /// <summary>
         /// <p>rollout backend：vllm / sglang，默认 vllm</p>
         /// </summary>
-        [JsonProperty("RollOutBackend")]
+        [Newtonsoft.Json.JsonProperty("RollOutBackend")]
         public string RollOutBackend{ get; set; }
 
         /// <summary>
         /// <p>PPO clip ratio，默认 0.2</p>
         /// </summary>
-        [JsonProperty("ClipRatio")]
+        [Newtonsoft.Json.JsonProperty("ClipRatio")]
         public float? ClipRatio{ get; set; }
 
         /// <summary>
         /// <p>PPO mini batch size，默认 128</p>
         /// </summary>
-        [JsonProperty("PPOMiniBatchSize")]
+        [Newtonsoft.Json.JsonProperty("PPOMiniBatchSize")]
         public long? PPOMiniBatchSize{ get; set; }
 
         /// <summary>
         /// <p>PPO epochs（每批数据的更新轮数），默认 1</p>
         /// </summary>
-        [JsonProperty("PPOEpochs")]
+        [Newtonsoft.Json.JsonProperty("PPOEpochs")]
         public long? PPOEpochs{ get; set; }
 
         /// <summary>
         /// <p>训练总 batch size（每步 prompt 数量），默认 128</p>
         /// </summary>
-        [JsonProperty("TrainBatchSize")]
+        [Newtonsoft.Json.JsonProperty("TrainBatchSize")]
         public long? TrainBatchSize{ get; set; }
 
         /// <summary>
         /// <p>rollout tensor model parallel size，默认 1</p>
         /// </summary>
-        [JsonProperty("TensorModelParallelSize")]
+        [Newtonsoft.Json.JsonProperty("TensorModelParallelSize")]
         public long? TensorModelParallelSize{ get; set; }
 
         /// <summary>
         /// <p>vLLM GPU memory utilization，默认 0.5</p>
         /// </summary>
-        [JsonProperty("GpuMemoryUtilization")]
+        [Newtonsoft.Json.JsonProperty("GpuMemoryUtilization")]
         public float? GpuMemoryUtilization{ get; set; }
 
         /// <summary>
         /// <p>Actor Token 上限 / GPU</p>
         /// </summary>
-        [JsonProperty("PPOMaxTokenLenPerGpu")]
+        [Newtonsoft.Json.JsonProperty("PPOMaxTokenLenPerGpu")]
         public long? PPOMaxTokenLenPerGpu{ get; set; }
 
         /// <summary>
         /// <p>LogProb Token 上限 / GPU</p>
         /// </summary>
-        [JsonProperty("LogProbMaxTokenLenPerGpu")]
+        [Newtonsoft.Json.JsonProperty("LogProbMaxTokenLenPerGpu")]
         public long? LogProbMaxTokenLenPerGpu{ get; set; }
 
         /// <summary>
         /// <p>Actor 参数 Offload</p>
         /// </summary>
-        [JsonProperty("ActorParamOffload")]
+        [Newtonsoft.Json.JsonProperty("ActorParamOffload")]
         public bool? ActorParamOffload{ get; set; }
 
         /// <summary>
         /// <p>优化器 Offload</p>
         /// </summary>
-        [JsonProperty("ActorOptimizerOffload")]
+        [Newtonsoft.Json.JsonProperty("ActorOptimizerOffload")]
         public bool? ActorOptimizerOffload{ get; set; }
 
         /// <summary>
         /// <p>Ref 参数 Offload</p>
         /// </summary>
-        [JsonProperty("RefParamOffload")]
+        [Newtonsoft.Json.JsonProperty("RefParamOffload")]
         public bool? RefParamOffload{ get; set; }
 
         /// <summary>
         /// <p>Actor Micro Batch / GPU</p>
         /// </summary>
-        [JsonProperty("PPOMicroBatchSizePerGpu")]
+        [Newtonsoft.Json.JsonProperty("PPOMicroBatchSizePerGpu")]
         public long? PPOMicroBatchSizePerGpu{ get; set; }
 
         /// <summary>
         /// <p>LogProb Micro Batch / GPU</p>
         /// </summary>
-        [JsonProperty("RollOutLogProbMicroBatchSizePerGpu")]
+        [Newtonsoft.Json.JsonProperty("RollOutLogProbMicroBatchSizePerGpu")]
         public long? RollOutLogProbMicroBatchSizePerGpu{ get; set; }
 
         /// <summary>
         /// <p>直接追加为命令行 override，优先级最高</p>
         /// </summary>
-        [JsonProperty("GRPORawOverrides")]
+        [Newtonsoft.Json.JsonProperty("GRPORawOverrides")]
         public string GRPORawOverrides{ get; set; }
 
 

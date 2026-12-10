@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareQualityResult : AbstractModel
+    public class CompareQualityResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对比结果项列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public CompareQualityResultItem[] Items{ get; set; }
 
         /// <summary>
         /// 检测总行数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalRows")]
+        [Newtonsoft.Json.JsonProperty("TotalRows")]
         public ulong? TotalRows{ get; set; }
 
         /// <summary>
         /// 检测通过行数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PassRows")]
+        [Newtonsoft.Json.JsonProperty("PassRows")]
         public ulong? PassRows{ get; set; }
 
         /// <summary>
         /// 检测不通过行数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerRows")]
+        [Newtonsoft.Json.JsonProperty("TriggerRows")]
         public ulong? TriggerRows{ get; set; }
 
         /// <summary>
         /// 比较关系
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComputeExpression")]
+        [Newtonsoft.Json.JsonProperty("ComputeExpression")]
         public string ComputeExpression{ get; set; }
 
 

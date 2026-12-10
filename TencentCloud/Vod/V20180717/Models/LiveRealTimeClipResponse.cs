@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveRealTimeClipResponse : AbstractModel
+    public class LiveRealTimeClipResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>剪辑后的视频播放 URL。</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>剪辑固化后的视频的媒体文件的唯一标识。</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>剪辑固化后的视频任务流 ID。</p>
         /// </summary>
-        [JsonProperty("VodTaskId")]
+        [Newtonsoft.Json.JsonProperty("VodTaskId")]
         public string VodTaskId{ get; set; }
 
         /// <summary>
         /// <p>剪辑后的视频元信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public MediaMetaData MetaData{ get; set; }
 
         /// <summary>
         /// <p><span id="p_segmentset">剪辑后的视频片段信息。</span></p>
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public LiveRealTimeClipMediaSegmentInfo[] SegmentSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

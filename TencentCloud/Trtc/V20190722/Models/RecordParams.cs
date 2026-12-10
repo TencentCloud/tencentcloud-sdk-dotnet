@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordParams : AbstractModel
+    public class RecordParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 1：单流录制，分别录制房间的订阅UserId的音频和视频，将录制文件上传至云存储；
         /// 2：合流录制，将房间内订阅UserId的音视频混录成一个音视频文件，将录制文件上传至云存储；
         /// </summary>
-        [JsonProperty("RecordMode")]
+        [Newtonsoft.Json.JsonProperty("RecordMode")]
         public ulong? RecordMode{ get; set; }
 
         /// <summary>
         /// 房间内持续没有主播的状态超过MaxIdleTime的时长，自动停止录制，单位：秒。默认值为 30 秒，该值需大于等于 5秒，且小于等于 86400秒(24小时)。
         /// </summary>
-        [JsonProperty("MaxIdleTime")]
+        [Newtonsoft.Json.JsonProperty("MaxIdleTime")]
         public ulong? MaxIdleTime{ get; set; }
 
         /// <summary>
@@ -44,13 +42,13 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 1：仅录制音频流；
         /// 2：仅录制视频流，
         /// </summary>
-        [JsonProperty("StreamType")]
+        [Newtonsoft.Json.JsonProperty("StreamType")]
         public ulong? StreamType{ get; set; }
 
         /// <summary>
         /// 指定订阅流白名单或者黑名单。
         /// </summary>
-        [JsonProperty("SubscribeStreamUserIds")]
+        [Newtonsoft.Json.JsonProperty("SubscribeStreamUserIds")]
         public SubscribeStreamUserIds SubscribeStreamUserIds{ get; set; }
 
         /// <summary>
@@ -58,38 +56,38 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 
         /// 存储到云点播VOD时此参数无效，存储到VOD时请通过TencentVod（https://cloud.tencent.com/document/api/647/44055#TencentVod）内的MediaType设置。
         /// </summary>
-        [JsonProperty("OutputFormat")]
+        [Newtonsoft.Json.JsonProperty("OutputFormat")]
         public ulong? OutputFormat{ get; set; }
 
         /// <summary>
         /// 单流录制模式下，用户的音视频是否合并，0：单流音视频不合并（默认）。1：单流音视频合并成一个ts。合流录制此参数无需设置，默认音视频合并。
         /// </summary>
-        [JsonProperty("AvMerge")]
+        [Newtonsoft.Json.JsonProperty("AvMerge")]
         public ulong? AvMerge{ get; set; }
 
         /// <summary>
         /// 如果是aac或者mp4文件格式，超过长度限制后，系统会自动拆分视频文件。单位：分钟。默认为1440min（24h），取值范围为1-1440。【单文件限制最大为2G，满足文件大小 >2G 或录制时长度 > 24h任意一个条件，文件都会自动切分】
         /// Hls 格式录制此参数不生效。
         /// </summary>
-        [JsonProperty("MaxMediaFileDuration")]
+        [Newtonsoft.Json.JsonProperty("MaxMediaFileDuration")]
         public ulong? MaxMediaFileDuration{ get; set; }
 
         /// <summary>
         /// 指定录制主辅流，0：主流+辅流（默认）；1:主流；2:辅流。
         /// </summary>
-        [JsonProperty("MediaId")]
+        [Newtonsoft.Json.JsonProperty("MediaId")]
         public ulong? MediaId{ get; set; }
 
         /// <summary>
         /// 上行视频停止时，录制的补帧类型，0：补最后一帧 1：补黑帧
         /// </summary>
-        [JsonProperty("FillType")]
+        [Newtonsoft.Json.JsonProperty("FillType")]
         public ulong? FillType{ get; set; }
 
         /// <summary>
         /// 控制录制任务是否订阅混流回推机器人，1是订阅，0是不订阅，默认是0。如果是混流录制任务，建议用订阅白名单控制订阅用户，防止同时订阅混流回推机器人和上行主播，以避免混音效果。
         /// </summary>
-        [JsonProperty("SubscribeAbility")]
+        [Newtonsoft.Json.JsonProperty("SubscribeAbility")]
         public ulong? SubscribeAbility{ get; set; }
 
 

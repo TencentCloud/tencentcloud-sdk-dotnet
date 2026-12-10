@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetOutBandVpnAuthPasswordRequest : AbstractModel
+    public class SetOutBandVpnAuthPasswordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设置的Vpn认证密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 操作字段，取值为：Create（创建）或Update（修改）
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public string Operate{ get; set; }
 
 

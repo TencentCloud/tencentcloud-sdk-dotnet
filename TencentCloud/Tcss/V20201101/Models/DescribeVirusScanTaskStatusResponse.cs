@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVirusScanTaskStatusResponse : AbstractModel
+    public class DescribeVirusScanTaskStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查杀容器个数
         /// </summary>
-        [JsonProperty("ContainerTotal")]
+        [Newtonsoft.Json.JsonProperty("ContainerTotal")]
         public ulong? ContainerTotal{ get; set; }
 
         /// <summary>
         /// 风险容器个数
         /// </summary>
-        [JsonProperty("RiskContainerCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskContainerCnt")]
         public ulong? RiskContainerCnt{ get; set; }
 
         /// <summary>
@@ -45,55 +43,55 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// SCAN_CANCELING: 取消中
         /// SCAN_CANCELED:已取消
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 扫描进度 I
         /// </summary>
-        [JsonProperty("Schedule")]
+        [Newtonsoft.Json.JsonProperty("Schedule")]
         public ulong? Schedule{ get; set; }
 
         /// <summary>
         /// 已经扫描了的容器个数
         /// </summary>
-        [JsonProperty("ContainerScanCnt")]
+        [Newtonsoft.Json.JsonProperty("ContainerScanCnt")]
         public ulong? ContainerScanCnt{ get; set; }
 
         /// <summary>
         /// 风险个数
         /// </summary>
-        [JsonProperty("RiskCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskCnt")]
         public ulong? RiskCnt{ get; set; }
 
         /// <summary>
         /// 剩余扫描时间
         /// </summary>
-        [JsonProperty("LeftSeconds")]
+        [Newtonsoft.Json.JsonProperty("LeftSeconds")]
         public ulong? LeftSeconds{ get; set; }
 
         /// <summary>
         /// 扫描开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 扫描结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 扫描类型，"CYCLE"：周期扫描， "MANUAL"：手动扫描
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string ScanType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddOrganizationNodeRequest : AbstractModel
+    public class AddOrganizationNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 父节点ID。可以通过[DescribeOrganizationNodes](https://cloud.tencent.com/document/product/850/82926)获取
         /// </summary>
-        [JsonProperty("ParentNodeId")]
+        [Newtonsoft.Json.JsonProperty("ParentNodeId")]
         public ulong? ParentNodeId{ get; set; }
 
         /// <summary>
         /// 节点名称。最大长度为40个字符，支持英文字母、数字、汉字、符号+@、&._[]-
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 备注。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 部门标签列表。最大10个
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

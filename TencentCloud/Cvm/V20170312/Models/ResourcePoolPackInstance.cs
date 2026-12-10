@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourcePoolPackInstance : AbstractModel
+    public class ResourcePoolPackInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例资源池ID。形如：rpp-fb7bzcyt。
         /// </summary>
-        [JsonProperty("DedicatedResourcePackId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedResourcePackId")]
         public string DedicatedResourcePackId{ get; set; }
 
         /// <summary>
         /// 实例资源池内的实例ID列表。形如：["ins-5u8lxsum"]。
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// 实例族。形如：SA9。
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// 实例规格。形如：SA9.96XLARGE1152。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 可用区。形如：ap-guangzhou-6。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

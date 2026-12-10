@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvInfo : AbstractModel
+    public class EnvInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境 ID。
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 环境类型，取值有：
         /// <li>production: 生产环境；</li><li>staging: 测试环境。</li>
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>running：稳定运行中，可进行版本变更；</li>
         /// <li>version_deploying：版本部署中，不能进行新的变更。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>当 EnvType 取值为 production 时，该参数值为 ["ALL"]，代表全网生效；</li>
         /// <li>当 EnvType 取值为 staging 时，会返回测试节点 IP，可用于绑定 host 测试。</li>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string[] Scope{ get; set; }
 
         /// <summary>
@@ -59,19 +57,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>当 Status 取值为 version_deploying 时，本字段返回的值为执行变更动作之前生效的版本，即新版本部署期间，实际生效的版本为执行变更动作之前的版本；</li>
         /// <li>当 Status 取值为 running 时，本字段返回的值即为当前实际生效的版本。</li>
         /// </summary>
-        [JsonProperty("CurrentConfigGroupVersionInfos")]
+        [Newtonsoft.Json.JsonProperty("CurrentConfigGroupVersionInfos")]
         public ConfigGroupVersionInfo[] CurrentConfigGroupVersionInfos{ get; set; }
 
         /// <summary>
         /// 创建时间。时间为世界标准时间（UTC）， 遵循 ISO 8601 标准的日期和时间格式。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间。时间为世界标准时间（UTC）， 遵循 ISO 8601 标准的日期和时间格式。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleGroupTable : AbstractModel
+    public class RuleGroupTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableInfo")]
+        [Newtonsoft.Json.JsonProperty("TableInfo")]
         public RuleGroupTableInnerInfo TableInfo{ get; set; }
 
         /// <summary>
         /// 规则组调度信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleGroups")]
+        [Newtonsoft.Json.JsonProperty("RuleGroups")]
         public RuleGroupSchedulerInfo[] RuleGroups{ get; set; }
 
         /// <summary>
         /// 订阅者信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Subscriptions")]
+        [Newtonsoft.Json.JsonProperty("Subscriptions")]
         public RuleGroupSubscribe[] Subscriptions{ get; set; }
 
 

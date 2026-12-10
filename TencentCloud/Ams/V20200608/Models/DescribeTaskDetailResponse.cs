@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ams.V20200608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskDetailResponse : AbstractModel
+    public class DescribeTaskDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 审核时传入的数据Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataId")]
+        [Newtonsoft.Json.JsonProperty("DataId")]
         public string DataId{ get; set; }
 
         /// <summary>
@@ -43,14 +41,14 @@ namespace TencentCloud.Ams.V20200608.Models
         /// （暂未发布功能，敬请期待）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public string BizType{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -62,14 +60,14 @@ namespace TencentCloud.Ams.V20200608.Models
         /// CANCELLED 已取消
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 任务类型：可选AUDIO（点播音频），LIVE_AUDIO（直播音频）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Ams.V20200608.Models
         /// Block 建议屏蔽；
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
@@ -87,69 +85,69 @@ namespace TencentCloud.Ams.V20200608.Models
         /// 如：Label：Porn（色情）；
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public TaskLabel[] Labels{ get; set; }
 
         /// <summary>
         /// 传入媒体的解码信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MediaInfo")]
+        [Newtonsoft.Json.JsonProperty("MediaInfo")]
         public MediaInfo MediaInfo{ get; set; }
 
         /// <summary>
         /// 审核任务的信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public InputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// 审核任务的创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 审核任务的更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 在N秒后重试
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TryInSeconds")]
+        [Newtonsoft.Json.JsonProperty("TryInSeconds")]
         public long? TryInSeconds{ get; set; }
 
         /// <summary>
         /// 视频/音频审核中的音频结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioSegments")]
+        [Newtonsoft.Json.JsonProperty("AudioSegments")]
         public AudioSegments[] AudioSegments{ get; set; }
 
         /// <summary>
         /// 视频审核中的图片结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageSegments")]
+        [Newtonsoft.Json.JsonProperty("ImageSegments")]
         public ImageSegments[] ImageSegments{ get; set; }
 
         /// <summary>
         /// 音频识别总文本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioText")]
+        [Newtonsoft.Json.JsonProperty("AudioText")]
         public string AudioText{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

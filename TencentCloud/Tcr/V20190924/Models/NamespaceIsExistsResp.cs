@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamespaceIsExistsResp : AbstractModel
+    public class NamespaceIsExistsResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间是否存在
         /// </summary>
-        [JsonProperty("IsExist")]
+        [Newtonsoft.Json.JsonProperty("IsExist")]
         public bool? IsExist{ get; set; }
 
         /// <summary>
         /// 是否为保留命名空间
         /// </summary>
-        [JsonProperty("IsPreserved")]
+        [Newtonsoft.Json.JsonProperty("IsPreserved")]
         public bool? IsPreserved{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrganizationGroupOrganizationsRequest : AbstractModel
+    public class DescribeOrganizationGroupOrganizationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息,userId必填。
         /// 注: `在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 指定分页每页返回的数据条数，单页最大支持 200。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0，最大20000。关于<code>Offset</code>的更进一步介绍请参考 API <a href="https://cloud.tencent.com/document/api/213/15688" target="_blank">简介</a>中的相关小节。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 查询成员企业的企业名，模糊匹配
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         [System.Obsolete]
         public string Name{ get; set; }
 
@@ -59,7 +57,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li> **5**：已加入</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
@@ -70,13 +68,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// p.s.
         /// 若传入此参数， LImit参数将无效，导出的为全量数据。
         /// </summary>
-        [JsonProperty("Export")]
+        [Newtonsoft.Json.JsonProperty("Export")]
         public bool? Export{ get; set; }
 
         /// <summary>
         /// 成员企业机构 ID，32 位字符串，在PC控制台 集团管理可获取
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

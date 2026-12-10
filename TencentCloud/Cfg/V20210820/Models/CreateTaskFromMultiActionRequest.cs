@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTaskFromMultiActionRequest : AbstractModel
+    public class CreateTaskFromMultiActionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -47,31 +45,31 @@ namespace TencentCloud.Cfg.V20210820.Models
         /// Elasticsearch集群 es-xxxx
         /// RabbitMQ amqp-xxxx
         /// </summary>
-        [JsonProperty("TaskInstances")]
+        [Newtonsoft.Json.JsonProperty("TaskInstances")]
         public string[] TaskInstances{ get; set; }
 
         /// <summary>
         /// 演练名称，不填则默认取动作名称
         /// </summary>
-        [JsonProperty("TaskTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskTitle")]
         public string TaskTitle{ get; set; }
 
         /// <summary>
         /// 演练描述，不填则默认取动作描述
         /// </summary>
-        [JsonProperty("TaskDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskDescription")]
         public string TaskDescription{ get; set; }
 
         /// <summary>
         /// 演练自动暂停时间，单位分钟, 不填则默认为60
         /// </summary>
-        [JsonProperty("TaskPauseDuration")]
+        [Newtonsoft.Json.JsonProperty("TaskPauseDuration")]
         public ulong? TaskPauseDuration{ get; set; }
 
         /// <summary>
         /// 演练动作组配置
         /// </summary>
-        [JsonProperty("TaskAction")]
+        [Newtonsoft.Json.JsonProperty("TaskAction")]
         public TaskGroupForAction[] TaskAction{ get; set; }
 
 

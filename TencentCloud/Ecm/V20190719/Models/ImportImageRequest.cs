@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportImageRequest : AbstractModel
+    public class ImportImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像的Id。
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 镜像的描述。
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// 源地域
         /// </summary>
-        [JsonProperty("SourceRegion")]
+        [Newtonsoft.Json.JsonProperty("SourceRegion")]
         public string SourceRegion{ get; set; }
 
 

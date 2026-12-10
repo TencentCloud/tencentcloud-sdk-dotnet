@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertificateInfo : AbstractModel
+    public class CertificateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

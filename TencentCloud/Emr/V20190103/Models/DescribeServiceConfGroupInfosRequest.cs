@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServiceConfGroupInfosRequest : AbstractModel
+    public class DescribeServiceConfGroupInfosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 组件名
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 配置组名称
         /// </summary>
-        [JsonProperty("ConfGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConfGroupName")]
         public string ConfGroupName{ get; set; }
 
         /// <summary>
         /// 页码，从1开始
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// 页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

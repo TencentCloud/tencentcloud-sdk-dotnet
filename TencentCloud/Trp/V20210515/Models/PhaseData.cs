@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhaseData : AbstractModel
+    public class PhaseData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 启用头
         /// </summary>
-        [JsonProperty("HeadEnabled")]
+        [Newtonsoft.Json.JsonProperty("HeadEnabled")]
         public bool? HeadEnabled{ get; set; }
 
         /// <summary>
         /// 标题
         /// </summary>
-        [JsonProperty("HeadTitle")]
+        [Newtonsoft.Json.JsonProperty("HeadTitle")]
         public string HeadTitle{ get; set; }
 
         /// <summary>
         /// 标识符
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 小程序AppId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 小程序AppPath
         /// </summary>
-        [JsonProperty("AppPath")]
+        [Newtonsoft.Json.JsonProperty("AppPath")]
         public string AppPath{ get; set; }
 
         /// <summary>
         /// 小程序名称AppName
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
 

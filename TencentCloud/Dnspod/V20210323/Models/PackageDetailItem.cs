@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackageDetailItem : AbstractModel
+    public class PackageDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 套餐原价
         /// </summary>
-        [JsonProperty("RealPrice")]
+        [Newtonsoft.Json.JsonProperty("RealPrice")]
         public ulong? RealPrice{ get; set; }
 
         /// <summary>
         /// 可更换域名次数
         /// </summary>
-        [JsonProperty("ChangedTimes")]
+        [Newtonsoft.Json.JsonProperty("ChangedTimes")]
         public ulong? ChangedTimes{ get; set; }
 
         /// <summary>
         /// 允许设置的最小 TTL 值
         /// </summary>
-        [JsonProperty("MinTtl")]
+        [Newtonsoft.Json.JsonProperty("MinTtl")]
         public ulong? MinTtl{ get; set; }
 
         /// <summary>
         /// 负载均衡数量
         /// </summary>
-        [JsonProperty("RecordRoll")]
+        [Newtonsoft.Json.JsonProperty("RecordRoll")]
         public ulong? RecordRoll{ get; set; }
 
         /// <summary>
         /// 子域名级数
         /// </summary>
-        [JsonProperty("SubDomainLevel")]
+        [Newtonsoft.Json.JsonProperty("SubDomainLevel")]
         public ulong? SubDomainLevel{ get; set; }
 
         /// <summary>
         /// 泛解析级数
         /// </summary>
-        [JsonProperty("MaxWildcard")]
+        [Newtonsoft.Json.JsonProperty("MaxWildcard")]
         public ulong? MaxWildcard{ get; set; }
 
         /// <summary>
         /// DNS 服务集群个数
         /// </summary>
-        [JsonProperty("DnsServerRegion")]
+        [Newtonsoft.Json.JsonProperty("DnsServerRegion")]
         public string DnsServerRegion{ get; set; }
 
         /// <summary>
         /// 套餐名称
         /// </summary>
-        [JsonProperty("DomainGradeCn")]
+        [Newtonsoft.Json.JsonProperty("DomainGradeCn")]
         public string DomainGradeCn{ get; set; }
 
         /// <summary>
         /// 套餐代号
         /// </summary>
-        [JsonProperty("GradeLevel")]
+        [Newtonsoft.Json.JsonProperty("GradeLevel")]
         public ulong? GradeLevel{ get; set; }
 
         /// <summary>
         /// 套餐对应的 NS
         /// </summary>
-        [JsonProperty("Ns")]
+        [Newtonsoft.Json.JsonProperty("Ns")]
         public string[] Ns{ get; set; }
 
         /// <summary>
         /// 套餐代码
         /// </summary>
-        [JsonProperty("DomainGrade")]
+        [Newtonsoft.Json.JsonProperty("DomainGrade")]
         public string DomainGrade{ get; set; }
 
 

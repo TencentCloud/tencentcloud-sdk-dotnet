@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTagRetentionExecutionRequest : AbstractModel
+    public class CreateTagRetentionExecutionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主实例iD
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// 版本保留规则Id
         /// </summary>
-        [JsonProperty("RetentionId")]
+        [Newtonsoft.Json.JsonProperty("RetentionId")]
         public long? RetentionId{ get; set; }
 
         /// <summary>
         /// 是否模拟执行，默认值为false，即非模拟执行
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

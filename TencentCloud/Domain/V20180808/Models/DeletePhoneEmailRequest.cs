@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePhoneEmailRequest : AbstractModel
+    public class DeletePhoneEmailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 手机或者邮箱
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 1：手机  2：邮箱
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRocketMQTopicRequest : AbstractModel
+    public class DeleteRocketMQTopicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 主题名称
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
 

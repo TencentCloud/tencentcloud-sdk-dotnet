@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePlanForZoneRequest : AbstractModel
+    public class CreatePlanForZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> ent_global ：全球内容分发网络（包括中国大陆）企业版套餐； </li>
         /// <li> ent_global_with_bot ：全球内容分发网络（包括中国大陆）企业版套餐附带bot管理。</li>当前账户可购买套餐类型请以<a href="https://cloud.tencent.com/document/product/1552/80606">DescribeAvailablePlans</a>返回为准。
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
 

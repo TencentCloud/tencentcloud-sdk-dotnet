@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LevelOption : AbstractModel
+    public class LevelOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警/风险类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 告警等级 (1: 提示, 2: 低危, 3: 中危, 4: 高危, 5: 严重)
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long?[] Level{ get; set; }
 
 

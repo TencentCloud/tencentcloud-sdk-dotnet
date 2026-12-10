@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cmq.V20190304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicSet : AbstractModel
+    public class TopicSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前该主题中消息数目（消息堆积数）。
         /// </summary>
-        [JsonProperty("MsgCount")]
+        [Newtonsoft.Json.JsonProperty("MsgCount")]
         public ulong? MsgCount{ get; set; }
 
         /// <summary>
         /// 主题的 ID。
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 消息最大长度。取值范围1024 - 1048576Byte（即1 - 1024K），默认值为65536。
         /// </summary>
-        [JsonProperty("MaxMsgSize")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgSize")]
         public ulong? MaxMsgSize{ get; set; }
 
         /// <summary>
         /// 消息轨迹。true表示开启，false表示不开启。
         /// </summary>
-        [JsonProperty("Trace")]
+        [Newtonsoft.Json.JsonProperty("Trace")]
         public bool? Trace{ get; set; }
 
         /// <summary>
         /// 关联的标签。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 创建者 Uin，CAM 鉴权 resource 由该字段组合而成。
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public ulong? CreateUin{ get; set; }
 
         /// <summary>
@@ -65,43 +63,43 @@ namespace TencentCloud.Cmq.V20190304.Models
         /// FilterType = 1表示用户使用 FilterTag 标签过滤;
         /// FilterType = 2表示用户使用 BindingKey 过滤。
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public ulong? FilterType{ get; set; }
 
         /// <summary>
         /// 主题名称。
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 最后一次修改主题属性的时间。返回 Unix 时间戳，精确到秒。
         /// </summary>
-        [JsonProperty("LastModifyTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTime")]
         public ulong? LastModifyTime{ get; set; }
 
         /// <summary>
         /// 消息在主题中最长存活时间，从发送到该主题开始经过此参数指定的时间后，不论消息是否被成功推送给用户都将被删除，单位为秒。固定为一天（86400秒），该属性不能修改。
         /// </summary>
-        [JsonProperty("MsgRetentionSeconds")]
+        [Newtonsoft.Json.JsonProperty("MsgRetentionSeconds")]
         public ulong? MsgRetentionSeconds{ get; set; }
 
         /// <summary>
         /// 每秒钟发布消息的条数。
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public ulong? Qps{ get; set; }
 
         /// <summary>
         /// 主题的创建时间。返回 Unix 时间戳，精确到秒。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 是否迁移到新版本。0 表示未迁移，1 表示迁移中，2 表示已经迁移完毕，3 表示回切状态，曾经迁移过，4 未知状态。
         /// </summary>
-        [JsonProperty("Migrate")]
+        [Newtonsoft.Json.JsonProperty("Migrate")]
         public long? Migrate{ get; set; }
 
 

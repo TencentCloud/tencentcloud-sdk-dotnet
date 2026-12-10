@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewCommonRuleQuotaDetail : AbstractModel
+    public class OverviewCommonRuleQuotaDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>允许使用的规则总数。</p>
         /// </summary>
-        [JsonProperty("AllowedNum")]
+        [Newtonsoft.Json.JsonProperty("AllowedNum")]
         public long? AllowedNum{ get; set; }
 
         /// <summary>
         /// <p>已使用规则数量。</p>
         /// </summary>
-        [JsonProperty("UsedNum")]
+        [Newtonsoft.Json.JsonProperty("UsedNum")]
         public long? UsedNum{ get; set; }
 
         /// <summary>
         /// <p>剩余规则配额数量。</p>
         /// </summary>
-        [JsonProperty("RemainQuota")]
+        [Newtonsoft.Json.JsonProperty("RemainQuota")]
         public long? RemainQuota{ get; set; }
 
         /// <summary>
         /// <p>剩余扩容规则数量。</p>
         /// </summary>
-        [JsonProperty("RemainExtensionNum")]
+        [Newtonsoft.Json.JsonProperty("RemainExtensionNum")]
         public long? RemainExtensionNum{ get; set; }
 
         /// <summary>
         /// <p>入方向规则总数。</p>
         /// </summary>
-        [JsonProperty("InTotal")]
+        [Newtonsoft.Json.JsonProperty("InTotal")]
         public long? InTotal{ get; set; }
 
         /// <summary>
         /// <p>入方向启用规则数。</p>
         /// </summary>
-        [JsonProperty("InEnableNum")]
+        [Newtonsoft.Json.JsonProperty("InEnableNum")]
         public long? InEnableNum{ get; set; }
 
         /// <summary>
         /// <p>出方向规则总数。</p>
         /// </summary>
-        [JsonProperty("OutTotal")]
+        [Newtonsoft.Json.JsonProperty("OutTotal")]
         public long? OutTotal{ get; set; }
 
         /// <summary>
         /// <p>出方向启用规则数。</p>
         /// </summary>
-        [JsonProperty("OutEnableNum")]
+        [Newtonsoft.Json.JsonProperty("OutEnableNum")]
         public long? OutEnableNum{ get; set; }
 
 

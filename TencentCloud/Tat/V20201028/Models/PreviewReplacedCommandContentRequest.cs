@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreviewReplacedCommandContentRequest : AbstractModel
+    public class PreviewReplacedCommandContentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 自定义参数名称需符合以下规范：字符数目上限 64，可选范围【a-zA-Z0-9-_】。
         /// 如果将预览的 CommandId 设置过 DefaultParameters，本参数可以为空。
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public string Parameters{ get; set; }
 
         /// <summary>
@@ -42,14 +40,14 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 可通过 [DescribeCommands(查询命令详情)](https://cloud.tencent.com/document/api/1340/52681) 接口获取。
         /// CommandId 与 Content，必须且只能提供一个。
         /// </summary>
-        [JsonProperty("CommandId")]
+        [Newtonsoft.Json.JsonProperty("CommandId")]
         public string CommandId{ get; set; }
 
         /// <summary>
         /// 要预览的命令内容，经 Base64 编码，长度不可超过 64KB。
         /// CommandId 与 Content，必须且只能提供一个。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

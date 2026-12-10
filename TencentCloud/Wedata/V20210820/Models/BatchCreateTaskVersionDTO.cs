@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchCreateTaskVersionDTO : AbstractModel
+    public class BatchCreateTaskVersionDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// VersionRemark
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionRemark")]
+        [Newtonsoft.Json.JsonProperty("VersionRemark")]
         public string VersionRemark{ get; set; }
 
         /// <summary>
         /// 文件夹ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeploymentRequest : AbstractModel
+    public class CreateDeploymentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Makers 站点 ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>项目 ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>触发来源。Github、ReDeploy、Api、Webhook、Upload、Coding、Gitee、Gitlab</p>
         /// </summary>
-        [JsonProperty("ViaMeta")]
+        [Newtonsoft.Json.JsonProperty("ViaMeta")]
         public string ViaMeta{ get; set; }
 
         /// <summary>
         /// <p>环境 slug。Production、Preview 或自定义环境</p>
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
         /// <p>代码来源。上传制品传 Upload</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>制品类型。Zip 或 Folder</p>
         /// </summary>
-        [JsonProperty("DistType")]
+        [Newtonsoft.Json.JsonProperty("DistType")]
         public string DistType{ get; set; }
 
         /// <summary>
         /// <p>已上传制品在临时桶中的对象路径</p>
         /// </summary>
-        [JsonProperty("TempBucketPath")]
+        [Newtonsoft.Json.JsonProperty("TempBucketPath")]
         public string TempBucketPath{ get; set; }
 
         /// <summary>
         /// <p>构建分支</p>
         /// </summary>
-        [JsonProperty("RepoBranch")]
+        [Newtonsoft.Json.JsonProperty("RepoBranch")]
         public string RepoBranch{ get; set; }
 
         /// <summary>
         /// <p>提交哈希</p>
         /// </summary>
-        [JsonProperty("RepoCommitHash")]
+        [Newtonsoft.Json.JsonProperty("RepoCommitHash")]
         public string RepoCommitHash{ get; set; }
 
         /// <summary>
         /// <p>提交说明</p>
         /// </summary>
-        [JsonProperty("RepoCommitMsg")]
+        [Newtonsoft.Json.JsonProperty("RepoCommitMsg")]
         public string RepoCommitMsg{ get; set; }
 
         /// <summary>
         /// <p>构建来源</p>
         /// </summary>
-        [JsonProperty("BuildFrom")]
+        [Newtonsoft.Json.JsonProperty("BuildFrom")]
         public string BuildFrom{ get; set; }
 
         /// <summary>
         /// <p>模板 ID</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>构建规格。当前服务端仍从 edgeone.json 读取，此字段先保留</p>
         /// </summary>
-        [JsonProperty("CiSpec")]
+        [Newtonsoft.Json.JsonProperty("CiSpec")]
         public string CiSpec{ get; set; }
 
 

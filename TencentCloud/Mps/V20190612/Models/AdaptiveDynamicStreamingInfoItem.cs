@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdaptiveDynamicStreamingInfoItem : AbstractModel
+    public class AdaptiveDynamicStreamingInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转自适应码流规格。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// 打包格式，可能为 HLS和 MPEG-DASH 两种。
         /// </summary>
-        [JsonProperty("Package")]
+        [Newtonsoft.Json.JsonProperty("Package")]
         public string Package{ get; set; }
 
         /// <summary>
         /// 播放路径。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 自适应码流文件的存储位置。
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public TaskOutputStorage Storage{ get; set; }
 
 

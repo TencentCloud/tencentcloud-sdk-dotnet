@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceParam : AbstractModel
+    public class InstanceParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设置参数的名字
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 设置参数的值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

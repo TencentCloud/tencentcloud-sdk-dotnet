@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRealViewSchemaPageRequest : AbstractModel
+    public class DescribeRealViewSchemaPageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页记录数
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 数据源id
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// 数据type
         /// </summary>
-        [JsonProperty("DataSourceType")]
+        [Newtonsoft.Json.JsonProperty("DataSourceType")]
         public string DataSourceType{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 环境信息
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
         /// 项目model
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// dev的数据源Id
         /// </summary>
-        [JsonProperty("DevDatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DevDatasourceId")]
         public string DevDatasourceId{ get; set; }
 
         /// <summary>
         /// 过滤字段
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAlarmPolicyRequest : AbstractModel
+    public class UpdateAlarmPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警策略id
         /// </summary>
-        [JsonProperty("AlarmPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AlarmPolicyId")]
         public ulong? AlarmPolicyId{ get; set; }
 
         /// <summary>
         /// 告警策略名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 事件范围  1：当前账号  2：多账号
         /// </summary>
-        [JsonProperty("EventScope")]
+        [Newtonsoft.Json.JsonProperty("EventScope")]
         public long?[] EventScope{ get; set; }
 
         /// <summary>
         /// 风险等级 1：高风险  2：中风险 3：低风险
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long?[] RiskLevel{ get; set; }
 
         /// <summary>
         /// 通知时间段
         /// </summary>
-        [JsonProperty("NoticeTime")]
+        [Newtonsoft.Json.JsonProperty("NoticeTime")]
         public string NoticeTime{ get; set; }
 
         /// <summary>
         /// 通知机制
         /// </summary>
-        [JsonProperty("NotificationMechanism")]
+        [Newtonsoft.Json.JsonProperty("NotificationMechanism")]
         public string NotificationMechanism{ get; set; }
 
         /// <summary>
         /// 状态 1：启用 2：停用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 通知周期,1-7数字分别代表周一到周日
         /// </summary>
-        [JsonProperty("NoticePeriod")]
+        [Newtonsoft.Json.JsonProperty("NoticePeriod")]
         public long?[] NoticePeriod{ get; set; }
 
         /// <summary>
         /// 策略描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

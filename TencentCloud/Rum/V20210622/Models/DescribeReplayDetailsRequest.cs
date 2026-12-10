@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReplayDetailsRequest : AbstractModel
+    public class DescribeReplayDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>会话id</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>回放id</p>
         /// </summary>
-        [JsonProperty("ReplayId")]
+        [Newtonsoft.Json.JsonProperty("ReplayId")]
         public string ReplayId{ get; set; }
 
         /// <summary>
         /// <p>事件类别， 默认为all</p>
         /// </summary>
-        [JsonProperty("Categories")]
+        [Newtonsoft.Json.JsonProperty("Categories")]
         public string Categories{ get; set; }
 
         /// <summary>
         /// <p>每页返回数量</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>游标分页，传上一次返回的 NextCursor 值。首次请求不传</p>
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public long? Cursor{ get; set; }
 
         /// <summary>
         /// <p>起始偏移（毫秒），相对于录屏开始时间。用于只查某个时间段的事件</p>
         /// </summary>
-        [JsonProperty("StartOffsetMs")]
+        [Newtonsoft.Json.JsonProperty("StartOffsetMs")]
         public long? StartOffsetMs{ get; set; }
 
         /// <summary>
         /// <p>结束偏移（毫秒），必须 ≥ StartOffsetMs</p>
         /// </summary>
-        [JsonProperty("EndOffsetMs")]
+        [Newtonsoft.Json.JsonProperty("EndOffsetMs")]
         public long? EndOffsetMs{ get; set; }
 
 

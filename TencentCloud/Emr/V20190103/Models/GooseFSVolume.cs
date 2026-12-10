@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GooseFSVolume : AbstractModel
+    public class GooseFSVolume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>存储卷名</p>
         /// </summary>
-        [JsonProperty("VolumeName")]
+        [Newtonsoft.Json.JsonProperty("VolumeName")]
         public string VolumeName{ get; set; }
 
         /// <summary>
         /// <p>gooseFS实例ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>gooseFS 命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>在命名空间中的挂载路径</p>
         /// </summary>
-        [JsonProperty("SubPath")]
+        [Newtonsoft.Json.JsonProperty("SubPath")]
         public string SubPath{ get; set; }
 
         /// <summary>
         /// <p>FuseVERSION描述</p>
         /// </summary>
-        [JsonProperty("FuseVersion")]
+        [Newtonsoft.Json.JsonProperty("FuseVersion")]
         public string FuseVersion{ get; set; }
 
         /// <summary>
         /// <p>Client Version描述，例如 GOOSE-1.5.2</p>
         /// </summary>
-        [JsonProperty("ClientVersion")]
+        [Newtonsoft.Json.JsonProperty("ClientVersion")]
         public string ClientVersion{ get; set; }
 
         /// <summary>
         /// <p>默认挂载参数</p>
         /// </summary>
-        [JsonProperty("MountOptions")]
+        [Newtonsoft.Json.JsonProperty("MountOptions")]
         public string MountOptions{ get; set; }
 
         /// <summary>
         /// <p>默认JVM参数</p>
         /// </summary>
-        [JsonProperty("JvmOptions")]
+        [Newtonsoft.Json.JsonProperty("JvmOptions")]
         public string JvmOptions{ get; set; }
 
 

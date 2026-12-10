@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BinlogInfo : AbstractModel
+    public class BinlogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志服务的唯一 ID
         /// </summary>
-        [JsonProperty("Sid")]
+        [Newtonsoft.Json.JsonProperty("Sid")]
         public string Sid{ get; set; }
 
         /// <summary>
         /// 日志服务的类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 实例的唯一 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

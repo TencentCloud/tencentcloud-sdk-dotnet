@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MinimalRequestBodyTransferRate : AbstractModel
+    public class MinimalRequestBodyTransferRate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 正文传输最小速率阈值，单位仅支持bps。
         /// </summary>
-        [JsonProperty("MinimalAvgTransferRateThreshold")]
+        [Newtonsoft.Json.JsonProperty("MinimalAvgTransferRateThreshold")]
         public string MinimalAvgTransferRateThreshold{ get; set; }
 
         /// <summary>
         /// 正文传输最小速率统计时间范围，取值有：<li>10s：10秒；</li><li>30s：30秒；</li><li>60s：60秒；</li><li>120s：120秒。</li> 
         /// </summary>
-        [JsonProperty("CountingPeriod")]
+        [Newtonsoft.Json.JsonProperty("CountingPeriod")]
         public string CountingPeriod{ get; set; }
 
         /// <summary>
         /// 正文传输最小速率阈值是否开启。取值有：<li>on：开启；</li><li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
 

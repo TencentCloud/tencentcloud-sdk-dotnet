@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserRequest : AbstractModel
+    public class DescribeUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户目录ID
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
         /// 分页数据
         /// </summary>
-        [JsonProperty("Pageable")]
+        [Newtonsoft.Json.JsonProperty("Pageable")]
         public Pageable Pageable{ get; set; }
 
         /// <summary>
         /// 查询条件，根据propertycode和propertykey
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public QueryUserFilter[] Filters{ get; set; }
 
         /// <summary>
         /// 是否返回明文
         /// </summary>
-        [JsonProperty("Original")]
+        [Newtonsoft.Json.JsonProperty("Original")]
         public bool? Original{ get; set; }
 
         /// <summary>
         /// 排序设置
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public Sort Sort{ get; set; }
 
 

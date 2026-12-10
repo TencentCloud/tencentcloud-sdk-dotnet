@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeveloperRequest : AbstractModel
+    public class DescribeDeveloperRequest : TencentCloud.Common.AbstractModel
     {
         
 

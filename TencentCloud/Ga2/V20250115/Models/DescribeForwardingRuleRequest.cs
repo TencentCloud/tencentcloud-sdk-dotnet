@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeForwardingRuleRequest : AbstractModel
+    public class DescribeForwardingRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全球加速实例ID。</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>监听器ID。</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>七层转发规则ID。</p>
         /// </summary>
-        [JsonProperty("ForwardingPolicyId")]
+        [Newtonsoft.Json.JsonProperty("ForwardingPolicyId")]
         public string ForwardingPolicyId{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认为0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>返回数量，默认为20，最大值为200。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>过滤条件。<li>forwarding-rule-id - String -（过滤条件）规则ID。</li></p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

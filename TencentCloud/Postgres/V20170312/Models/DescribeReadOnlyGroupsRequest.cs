@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReadOnlyGroupsRequest : AbstractModel
+    public class DescribeReadOnlyGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,31 +28,31 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// read-only-group-id：按照只读组ID过滤，类型为string。
         /// 注：该参数的过滤条件中，db-master-instance-id为必须指定项。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 查询每一页的条数，默认为10，最大值99。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 查询的页码，默认为1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 查询排序依据，目前支持:ROGroupId,CreateTime,Name。默认值CreateTime
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 查询排序依据类型，目前支持:desc,asc。默认值asc。
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

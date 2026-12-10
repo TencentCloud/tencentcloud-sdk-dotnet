@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterAgentCreatingProgressRequest : AbstractModel
+    public class DescribeClusterAgentCreatingProgressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// prom实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 集群ids
         /// </summary>
-        [JsonProperty("ClusterIds")]
+        [Newtonsoft.Json.JsonProperty("ClusterIds")]
         public string[] ClusterIds{ get; set; }
 
 

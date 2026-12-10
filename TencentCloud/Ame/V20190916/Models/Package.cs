@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Package : AbstractModel
+    public class Package : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单id
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// 曲库包名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 授权地区-global: 全球  CN: 中国
         /// </summary>
-        [JsonProperty("AuthorizedArea")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedArea")]
         public string AuthorizedArea{ get; set; }
 
         /// <summary>
         /// 授权次数
         /// </summary>
-        [JsonProperty("AuthorizedLimit")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedLimit")]
         public long? AuthorizedLimit{ get; set; }
 
         /// <summary>
         /// 套餐有效期，单位:天
         /// </summary>
-        [JsonProperty("TermOfValidity")]
+        [Newtonsoft.Json.JsonProperty("TermOfValidity")]
         public long? TermOfValidity{ get; set; }
 
         /// <summary>
         /// 0:不可商业化；1:可商业化
         /// </summary>
-        [JsonProperty("Commercial")]
+        [Newtonsoft.Json.JsonProperty("Commercial")]
         public long? Commercial{ get; set; }
 
         /// <summary>
         /// 套餐价格，单位：元
         /// </summary>
-        [JsonProperty("PackagePrice")]
+        [Newtonsoft.Json.JsonProperty("PackagePrice")]
         public float? PackagePrice{ get; set; }
 
         /// <summary>
         /// 生效开始时间,格式yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("EffectTime")]
+        [Newtonsoft.Json.JsonProperty("EffectTime")]
         public string EffectTime{ get; set; }
 
         /// <summary>
         /// 生效结束时间,格式yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 剩余授权次数
         /// </summary>
-        [JsonProperty("UsedCount")]
+        [Newtonsoft.Json.JsonProperty("UsedCount")]
         public long? UsedCount{ get; set; }
 
         /// <summary>
         /// 曲库包用途信息
         /// </summary>
-        [JsonProperty("UseRanges")]
+        [Newtonsoft.Json.JsonProperty("UseRanges")]
         public UseRange[] UseRanges{ get; set; }
 
 

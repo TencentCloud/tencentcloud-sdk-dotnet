@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskTypeConfigItem : AbstractModel
+    public class DiskTypeConfigItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 磁盘对应的实例类型。仅支持单节点（云盘）和云盘版。
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 可以选择的磁盘类型列表。
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string[] DiskType{ get; set; }
 
 

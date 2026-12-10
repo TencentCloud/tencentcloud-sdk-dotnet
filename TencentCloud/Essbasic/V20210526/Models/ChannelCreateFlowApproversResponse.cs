@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelCreateFlowApproversResponse : AbstractModel
+    public class ChannelCreateFlowApproversResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量补充签署人时，补充失败的报错说明 
         /// 注:`目前仅补充动态签署人时会返回补充失败的原因`	
         /// </summary>
-        [JsonProperty("FillError")]
+        [Newtonsoft.Json.JsonProperty("FillError")]
         public FillError[] FillError{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

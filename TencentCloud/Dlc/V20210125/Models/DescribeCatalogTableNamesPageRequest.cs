@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCatalogTableNamesPageRequest : AbstractModel
+    public class DescribeCatalogTableNamesPageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>catalog名称</p>
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// <p>Schema名称</p>
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// <p>每页大小</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>页数</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>是否基于快照</p>
         /// </summary>
-        [JsonProperty("SnapshotBased")]
+        [Newtonsoft.Json.JsonProperty("SnapshotBased")]
         public bool? SnapshotBased{ get; set; }
 
         /// <summary>
         /// <p>快照id</p>
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// <p>table匹配规则</p>
         /// </summary>
-        [JsonProperty("TableNamePattern")]
+        [Newtonsoft.Json.JsonProperty("TableNamePattern")]
         public string TableNamePattern{ get; set; }
 
 

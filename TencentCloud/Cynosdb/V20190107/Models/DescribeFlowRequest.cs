@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlowRequest : AbstractModel
+    public class DescribeFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务流ID
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StandardItem : AbstractModel
+    public class StandardItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规范ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// 规范名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

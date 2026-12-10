@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDeliveryStrategyData : AbstractModel
+    public class ModifyDeliveryStrategyData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
 

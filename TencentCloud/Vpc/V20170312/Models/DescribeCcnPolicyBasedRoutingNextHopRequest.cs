@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCcnPolicyBasedRoutingNextHopRequest : AbstractModel
+    public class DescribeCcnPolicyBasedRoutingNextHopRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云联网 ID
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public string Offset{ get; set; }
 
         /// <summary>
         /// 返回数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public string Limit{ get; set; }
 
 

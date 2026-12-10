@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteScreenshotTaskRequest : AbstractModel
+    public class DeleteScreenshotTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID，CreateScreenshotTask返回。删除TaskId指定的截图任务。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

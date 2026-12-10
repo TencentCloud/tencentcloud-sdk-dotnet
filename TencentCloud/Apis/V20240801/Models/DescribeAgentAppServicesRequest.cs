@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentAppServicesRequest : AbstractModel
+    public class DescribeAgentAppServicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据量</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>IDs</p>
         /// </summary>
-        [JsonProperty("IDs")]
+        [Newtonsoft.Json.JsonProperty("IDs")]
         public string[] IDs{ get; set; }
 
         /// <summary>
         /// <p>应用IDs</p>
         /// </summary>
-        [JsonProperty("AgentAppIDs")]
+        [Newtonsoft.Json.JsonProperty("AgentAppIDs")]
         public string[] AgentAppIDs{ get; set; }
 
         /// <summary>
         /// <p>服务IDs</p>
         /// </summary>
-        [JsonProperty("ServiceIDs")]
+        [Newtonsoft.Json.JsonProperty("ServiceIDs")]
         public string[] ServiceIDs{ get; set; }
 
         /// <summary>
         /// <p>关键字</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>是否有凭据</p>
         /// </summary>
-        [JsonProperty("AgentCredentialExist")]
+        [Newtonsoft.Json.JsonProperty("AgentCredentialExist")]
         public bool? AgentCredentialExist{ get; set; }
 
         /// <summary>
         /// <p>凭据ID</p>
         /// </summary>
-        [JsonProperty("AgentCredentialIDs")]
+        [Newtonsoft.Json.JsonProperty("AgentCredentialIDs")]
         public string[] AgentCredentialIDs{ get; set; }
 
 

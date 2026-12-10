@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRuleRequest : AbstractModel
+    public class DeleteRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 7层监听器ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 转发规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 是否可以强制删除已绑定源站的转发规则，0非强制，1强制
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public ulong? Force{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddCrossVpcSubnetSupportForClientNodeRequest : AbstractModel
+    public class AddCrossVpcSubnetSupportForClientNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统ID
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 子网信息
         /// </summary>
-        [JsonProperty("SubnetInfo")]
+        [Newtonsoft.Json.JsonProperty("SubnetInfo")]
         public SubnetInfo SubnetInfo{ get; set; }
 
 

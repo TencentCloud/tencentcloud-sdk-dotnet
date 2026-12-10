@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ToolCallResult : AbstractModel
+    public class ToolCallResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>命中规则名称</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>规则动作</p>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>风险等级</p><p>枚举值：</p><ul><li>critical： 严重</li><li>high： 高危    </li><li>medium： 中危    </li><li>low： 低危</li></ul>
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
 

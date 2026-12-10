@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConsumerPreviewRequest : AbstractModel
+    public class DescribeConsumerPreviewRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckModifyPartitionResponse : AbstractModel
+    public class CheckModifyPartitionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否允许变配：true-允许，false-不允许</p>
         /// </summary>
-        [JsonProperty("CanModify")]
+        [Newtonsoft.Json.JsonProperty("CanModify")]
         public bool? CanModify{ get; set; }
 
         /// <summary>
         /// <p>校验失败时的不足资源描述信息列表，校验通过时为null</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MessageList")]
+        [Newtonsoft.Json.JsonProperty("MessageList")]
         public MessageItem[] MessageList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

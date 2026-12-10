@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CVSSV3Info : AbstractModel
+    public class CVSSV3Info : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CVE评分。
         /// </summary>
-        [JsonProperty("CVSS")]
+        [Newtonsoft.Json.JsonProperty("CVSS")]
         public float? CVSS{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>LOCAL 本地</li>
         /// <li>PHYSICAL 物理</li>
         /// </summary>
-        [JsonProperty("AttackVector")]
+        [Newtonsoft.Json.JsonProperty("AttackVector")]
         public string AttackVector{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>HIGH 高</li>
         /// <li>LOW 低</li>
         /// </summary>
-        [JsonProperty("AttackComplexity")]
+        [Newtonsoft.Json.JsonProperty("AttackComplexity")]
         public string AttackComplexity{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>LOW 低</li>
         /// <li>NONE 无</li>
         /// </summary>
-        [JsonProperty("PrivilegesRequired")]
+        [Newtonsoft.Json.JsonProperty("PrivilegesRequired")]
         public string PrivilegesRequired{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>NONE 无</li>
         /// <li>REQUIRED 需要</li>
         /// </summary>
-        [JsonProperty("UserInteraction")]
+        [Newtonsoft.Json.JsonProperty("UserInteraction")]
         public string UserInteraction{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>UNCHANGED 否</li>
         /// <li>CHANGED 能</li>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>LOW 低</li>
         /// <li>HIGH 高</li>
         /// </summary>
-        [JsonProperty("ConImpact")]
+        [Newtonsoft.Json.JsonProperty("ConImpact")]
         public string ConImpact{ get; set; }
 
         /// <summary>
@@ -95,7 +93,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>LOW 低</li>
         /// <li>HIGH 高</li>
         /// </summary>
-        [JsonProperty("IntegrityImpact")]
+        [Newtonsoft.Json.JsonProperty("IntegrityImpact")]
         public string IntegrityImpact{ get; set; }
 
         /// <summary>
@@ -105,7 +103,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>LOW 低</li>
         /// <li>HIGH 高</li>
         /// </summary>
-        [JsonProperty("AvailabilityImpact")]
+        [Newtonsoft.Json.JsonProperty("AvailabilityImpact")]
         public string AvailabilityImpact{ get; set; }
 
 

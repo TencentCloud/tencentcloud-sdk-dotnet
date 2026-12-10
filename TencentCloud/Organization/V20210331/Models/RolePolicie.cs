@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RolePolicie : AbstractModel
+    public class RolePolicie : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略ID。
         /// </summary>
-        [JsonProperty("RolePolicyId")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyId")]
         public long? RolePolicyId{ get; set; }
 
         /// <summary>
         /// 权限策略名称
         /// </summary>
-        [JsonProperty("RolePolicyName")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyName")]
         public string RolePolicyName{ get; set; }
 
         /// <summary>
         /// 权限策略类型
         /// </summary>
-        [JsonProperty("RolePolicyType")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyType")]
         public string RolePolicyType{ get; set; }
 
         /// <summary>
         /// 自定义策略内容。仅自定义策略返回该参数。
         /// </summary>
-        [JsonProperty("RolePolicyDocument")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyDocument")]
         public string RolePolicyDocument{ get; set; }
 
         /// <summary>
         /// 权限策略被添加到权限配置的时间。
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
 

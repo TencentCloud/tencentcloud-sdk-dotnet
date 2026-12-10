@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchedulingDomainInfo : AbstractModel
+    public class SchedulingDomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调度域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 线路IP列表
         /// </summary>
-        [JsonProperty("LineIPList")]
+        [Newtonsoft.Json.JsonProperty("LineIPList")]
         public IPLineInfo[] LineIPList{ get; set; }
 
         /// <summary>
         /// 调度方式，当前仅支持优先级的方式，取值[priority]
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 调度域名解析记录的TTL值
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public ulong? TTL{ get; set; }
 
         /// <summary>
@@ -55,25 +53,25 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 2：运行异常
         /// ]
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 最后修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 域名名称
         /// </summary>
-        [JsonProperty("UsrDomainName")]
+        [Newtonsoft.Json.JsonProperty("UsrDomainName")]
         public string UsrDomainName{ get; set; }
 
 

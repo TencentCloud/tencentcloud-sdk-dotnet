@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSearchBugInfoRequest : AbstractModel
+    public class DescribeSearchBugInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 1的时候返回应急漏洞，2的时候返回应急漏洞列表，3的时候搭配输入CVEId字段展示该漏洞数据
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// id=3时传入该参数
         /// </summary>
-        [JsonProperty("CVEId")]
+        [Newtonsoft.Json.JsonProperty("CVEId")]
         public string CVEId{ get; set; }
 
 

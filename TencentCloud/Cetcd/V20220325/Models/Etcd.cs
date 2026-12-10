@@ -17,69 +17,67 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Etcd : AbstractModel
+    public class Etcd : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 实例描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 实例所属vpcId
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// etcd版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 实例状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// etcd成员信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Members")]
+        [Newtonsoft.Json.JsonProperty("Members")]
         public EtcdMember[] Members{ get; set; }
 
         /// <summary>
         /// 对外访问地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
         /// 删除保护，true 删除保护开启；false删除保护关闭
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
 

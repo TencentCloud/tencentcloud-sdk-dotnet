@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectUsersRequest : AbstractModel
+    public class DescribeProjectUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 分页号
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 【过滤参数】自定义条件查询
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public FilterOptional[] Filters{ get; set; }
 
         /// <summary>
         /// 【排序参数】排序字段
         /// </summary>
-        [JsonProperty("OrderFields")]
+        [Newtonsoft.Json.JsonProperty("OrderFields")]
         public OrderFieldOptional[] OrderFields{ get; set; }
 
         /// <summary>
         /// 是否项目管理员
         /// </summary>
-        [JsonProperty("IsProjectAdmin")]
+        [Newtonsoft.Json.JsonProperty("IsProjectAdmin")]
         public bool? IsProjectAdmin{ get; set; }
 
 

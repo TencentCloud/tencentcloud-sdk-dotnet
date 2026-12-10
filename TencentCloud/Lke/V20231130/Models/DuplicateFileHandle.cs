@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DuplicateFileHandle : AbstractModel
+    public class DuplicateFileHandle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 重复文档判断方式，1：按文档内容，即cos_hash字段判断是否重复
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public ulong? CheckType{ get; set; }
 
         /// <summary>
         /// 重复文档处理方式，1：返回报错，2：跳过，返回重复的文档业务ID
         /// </summary>
-        [JsonProperty("HandleType")]
+        [Newtonsoft.Json.JsonProperty("HandleType")]
         public ulong? HandleType{ get; set; }
 
 

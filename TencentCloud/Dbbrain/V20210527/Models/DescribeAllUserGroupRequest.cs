@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllUserGroupRequest : AbstractModel
+    public class DescribeAllUserGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务产品类型，固定值：mysql。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 联系组名称数组，支持模糊搜索。
         /// </summary>
-        [JsonProperty("Names")]
+        [Newtonsoft.Json.JsonProperty("Names")]
         public string[] Names{ get; set; }
 
 

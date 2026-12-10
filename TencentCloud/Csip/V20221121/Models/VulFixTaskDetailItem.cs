@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixTaskDetailItem : AbstractModel
+    public class VulFixTaskDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>明细记录ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>关联的修复任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// <p>修复的漏洞ID</p>
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public long? VulId{ get; set; }
 
         /// <summary>
         /// <p>修复的KB补丁ID</p>
         /// </summary>
-        [JsonProperty("KBId")]
+        [Newtonsoft.Json.JsonProperty("KBId")]
         public long? KBId{ get; set; }
 
         /// <summary>
         /// <p>主机实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>主机名称</p>
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// <p>主机内网IP</p>
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// <p>漏洞名称</p>
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// <p>执行状态<br>枚举值：<br>0：初始状态<br>1：已下发任务<br>11：客户端已确认<br>2：修复完成<br>3：客户端离线<br>4：超时<br>5：失败<br>6：不支持<br>9：等待快照创建完成中<br>10：快照创建失败</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>修复结果</p><p>枚举值：</p><ul><li>0： 初始状态</li><li>1： 修复成功</li><li>2： 修复失败</li><li>3： 修复中</li></ul>
         /// </summary>
-        [JsonProperty("FixStatus")]
+        [Newtonsoft.Json.JsonProperty("FixStatus")]
         public long? FixStatus{ get; set; }
 
         /// <summary>
         /// <p>快照状态<br>枚举值：<br>-1：无需创建快照<br>0：未开始<br>1：进行中<br>2：已完成<br>3：创建失败</p>
         /// </summary>
-        [JsonProperty("SnapshotStatus")]
+        [Newtonsoft.Json.JsonProperty("SnapshotStatus")]
         public long? SnapshotStatus{ get; set; }
 
         /// <summary>
         /// <p>异常提示信息</p>
         /// </summary>
-        [JsonProperty("ExceptionMessage")]
+        [Newtonsoft.Json.JsonProperty("ExceptionMessage")]
         public string ExceptionMessage{ get; set; }
 
         /// <summary>
         /// <p>结构化错误码（如 VF-INS-002、VF-AG-013）</p>
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// <p>结构化失败原因</p>
         /// </summary>
-        [JsonProperty("ErrorReason")]
+        [Newtonsoft.Json.JsonProperty("ErrorReason")]
         public string ErrorReason{ get; set; }
 
         /// <summary>
         /// <p>结构化解决方案</p>
         /// </summary>
-        [JsonProperty("ErrorSolution")]
+        [Newtonsoft.Json.JsonProperty("ErrorSolution")]
         public string ErrorSolution{ get; set; }
 
         /// <summary>
         /// <p>原始错误信息（不做翻译）</p>
         /// </summary>
-        [JsonProperty("RawErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("RawErrorMessage")]
         public string RawErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>修复启动时间<br>参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>修复结束时间<br>参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>快照创建时间<br>参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）</p>
         /// </summary>
-        [JsonProperty("SnapshotCreateTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotCreateTime")]
         public string SnapshotCreateTime{ get; set; }
 
         /// <summary>
         /// <p>快照到期时间<br>参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）</p>
         /// </summary>
-        [JsonProperty("SnapshotExpireTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotExpireTime")]
         public string SnapshotExpireTime{ get; set; }
 
         /// <summary>
         /// <p>快照创建失败原因（当 SnapshotStatus=3 时有值）</p>
         /// </summary>
-        [JsonProperty("SnapshotFailReason")]
+        [Newtonsoft.Json.JsonProperty("SnapshotFailReason")]
         public string SnapshotFailReason{ get; set; }
 
         /// <summary>
         /// <p>机器类型</p><p>枚举值：</p><ul><li>CVM： 腾讯云cvm</li><li>Other： 混合云机器</li></ul>
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// <p>快照是否复用</p><p>枚举值：</p><ul><li>true： 是</li><li>false： 否</li></ul>
         /// </summary>
-        [JsonProperty("SnapshotReused")]
+        [Newtonsoft.Json.JsonProperty("SnapshotReused")]
         public bool? SnapshotReused{ get; set; }
 
 

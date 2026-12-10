@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClassificationTaskResultItem : AbstractModel
+    public class ClassificationTaskResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分类名称。
         /// </summary>
-        [JsonProperty("Classification")]
+        [Newtonsoft.Json.JsonProperty("Classification")]
         public string Classification{ get; set; }
 
         /// <summary>
         /// 置信度，取值范围是 0 到 100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
 

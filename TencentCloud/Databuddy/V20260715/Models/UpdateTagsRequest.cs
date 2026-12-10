@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTagsRequest : AbstractModel
+    public class UpdateTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID（必填）</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>要修改的标签列表（必填）</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public UpdateTagInfo[] Tags{ get; set; }
 
 

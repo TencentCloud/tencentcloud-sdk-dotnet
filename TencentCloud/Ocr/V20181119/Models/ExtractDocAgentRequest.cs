@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractDocAgentRequest : AbstractModel
+    public class ExtractDocAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>图片/PDF的 Base64 值。 要求图片/PDF经Base64编码后不超过 10M，分辨率建议600*800以上，支持PNG、JPG、JPEG、BMP、PDF格式。 图片支持的像素范围：需介于20-10000px之间。 图片的 ImageUrl、ImageBase64 必须提供一个，如果都提供，只使用 ImageUrl。</p>
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// <p>图片/PDF的 Url 地址。 要求图片/PDF经Base64编码后不超过 10M，分辨率建议600*800以上，支持PNG、JPG、JPEG、BMP、PDF格式。 图片支持的像素范围：需介于20-10000px之间。 图片存储于腾讯云的 Url 可保障更高的下载速度和稳定性，建议图片存储于腾讯云。非腾讯云存储的 Url 速度和稳定性可能受一定影响。</p>
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// <p>自定义抽取需要的字段名称、字段类型、字段提示词。</p>
         /// </summary>
-        [JsonProperty("ItemNames")]
+        [Newtonsoft.Json.JsonProperty("ItemNames")]
         public ItemNames[] ItemNames{ get; set; }
 
         /// <summary>
         /// <p>需要识别的PDF页面的对应页码，仅支持PDF单页识别，当上传文件为PDF时有效。</p>
         /// </summary>
-        [JsonProperty("PdfPageNumber")]
+        [Newtonsoft.Json.JsonProperty("PdfPageNumber")]
         public long? PdfPageNumber{ get; set; }
 
         /// <summary>
         /// <p>是否需要返回坐标</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("EnableCoord")]
+        [Newtonsoft.Json.JsonProperty("EnableCoord")]
         public bool? EnableCoord{ get; set; }
 
         /// <summary>
         /// <p>是否需要开启审核逻辑(支持对字段配置比对内容和比对的语意规则)</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("EnableAudit")]
+        [Newtonsoft.Json.JsonProperty("EnableAudit")]
         public bool? EnableAudit{ get; set; }
 
 

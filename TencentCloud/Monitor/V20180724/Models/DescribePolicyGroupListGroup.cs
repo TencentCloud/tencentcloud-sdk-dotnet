@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyGroupListGroup : AbstractModel
+    public class DescribePolicyGroupListGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略组id</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// <p>策略组名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>是否开启</p>
         /// </summary>
-        [JsonProperty("IsOpen")]
+        [Newtonsoft.Json.JsonProperty("IsOpen")]
         public bool? IsOpen{ get; set; }
 
         /// <summary>
         /// <p>策略视图名称</p>
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// <p>最近编辑的用户uin</p>
         /// </summary>
-        [JsonProperty("LastEditUin")]
+        [Newtonsoft.Json.JsonProperty("LastEditUin")]
         public string LastEditUin{ get; set; }
 
         /// <summary>
         /// <p>最后修改时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public long? InsertTime{ get; set; }
 
         /// <summary>
         /// <p>策略组绑定的实例数</p>
         /// </summary>
-        [JsonProperty("UseSum")]
+        [Newtonsoft.Json.JsonProperty("UseSum")]
         public long? UseSum{ get; set; }
 
         /// <summary>
         /// <p>策略组绑定的未屏蔽实例数</p>
         /// </summary>
-        [JsonProperty("NoShieldedSum")]
+        [Newtonsoft.Json.JsonProperty("NoShieldedSum")]
         public long? NoShieldedSum{ get; set; }
 
         /// <summary>
         /// <p>是否为默认策略，0表示非默认策略，1表示默认策略</p>
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
         /// <summary>
         /// <p>是否可以设置成默认策略</p>
         /// </summary>
-        [JsonProperty("CanSetDefault")]
+        [Newtonsoft.Json.JsonProperty("CanSetDefault")]
         public bool? CanSetDefault{ get; set; }
 
         /// <summary>
         /// <p>父策略组id</p>
         /// </summary>
-        [JsonProperty("ParentGroupId")]
+        [Newtonsoft.Json.JsonProperty("ParentGroupId")]
         public long? ParentGroupId{ get; set; }
 
         /// <summary>
         /// <p>策略组备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>策略组所属项目id</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>阈值规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public DescribePolicyGroupInfoCondition[] Conditions{ get; set; }
 
         /// <summary>
         /// <p>产品事件规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventConditions")]
+        [Newtonsoft.Json.JsonProperty("EventConditions")]
         public DescribePolicyGroupInfoEventCondition[] EventConditions{ get; set; }
 
         /// <summary>
         /// <p>用户接收人列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiverInfos")]
+        [Newtonsoft.Json.JsonProperty("ReceiverInfos")]
         public DescribePolicyGroupInfoReceiverInfo[] ReceiverInfos{ get; set; }
 
         /// <summary>
         /// <p>模板策略组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConditionsTemp")]
+        [Newtonsoft.Json.JsonProperty("ConditionsTemp")]
         public DescribePolicyGroupInfoConditionTpl ConditionsTemp{ get; set; }
 
         /// <summary>
         /// <p>策略组绑定的实例组信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceGroup")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroup")]
         public DescribePolicyGroupListGroupInstanceGroup InstanceGroup{ get; set; }
 
         /// <summary>
         /// <p>且或规则标识, 0表示或规则(任意一条规则满足阈值条件就告警), 1表示且规则(所有规则都满足阈值条件才告警)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsUnionRule")]
+        [Newtonsoft.Json.JsonProperty("IsUnionRule")]
         public long? IsUnionRule{ get; set; }
 
 

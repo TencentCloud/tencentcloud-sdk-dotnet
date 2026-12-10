@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyWordLibIdData : AbstractModel
+    public class KeyWordLibIdData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关键词ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KeyWordLibId")]
+        [Newtonsoft.Json.JsonProperty("KeyWordLibId")]
         public string KeyWordLibId{ get; set; }
 
 

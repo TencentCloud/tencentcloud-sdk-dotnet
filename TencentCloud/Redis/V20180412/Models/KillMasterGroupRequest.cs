@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KillMasterGroupRequest : AbstractModel
+    public class KillMasterGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定实例 ID。例如：crs-xjhsdj****。请登录[Redis控制台](https://console.cloud.tencent.com/redis)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 不能以"/"开头
         /// - 至少包含小写字母a-z、大写字母A-Z、数字0-9及其 ()`~!@#$%^&*-+=_|{}[]:;<>,.?/中的两项。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 分片集群的分片 ID。请通过接口[DescribeInstanceNodeInfo](https://cloud.tencent.com/document/product/239/48603) 的返回参数 **Redis** 中的 **ClusterId** 获取。
         /// </summary>
-        [JsonProperty("ShardIds")]
+        [Newtonsoft.Json.JsonProperty("ShardIds")]
         public long?[] ShardIds{ get; set; }
 
 

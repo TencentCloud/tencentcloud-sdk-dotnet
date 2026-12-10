@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateOrganizationRequest : AbstractModel
+    public class UpdateOrganizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组织ID（从查询组织接口DescribeOrganization中获取）
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
         /// <summary>
         /// 组织名称，支持中文、英文、数字、空格、中英文括号、_、-, 长度不超过64位，且组织名称不能重复
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BuildingModelRes : AbstractModel
+    public class BuildingModelRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 建模模型信息出参
         /// </summary>
-        [JsonProperty("Models")]
+        [Newtonsoft.Json.JsonProperty("Models")]
         public BuildingModel[] Models{ get; set; }
 
 

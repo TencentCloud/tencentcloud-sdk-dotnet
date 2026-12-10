@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunMetadata : AbstractModel
+    public class RunMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务类型。
         /// </summary>
-        [JsonProperty("RunType")]
+        [Newtonsoft.Json.JsonProperty("RunType")]
         public string RunType{ get; set; }
 
         /// <summary>
         /// 任务ID。
         /// </summary>
-        [JsonProperty("RunId")]
+        [Newtonsoft.Json.JsonProperty("RunId")]
         public string RunId{ get; set; }
 
         /// <summary>
         /// 父层ID。
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public string ParentId{ get; set; }
 
         /// <summary>
         /// 作业ID。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 作业名称。
         /// </summary>
-        [JsonProperty("CallName")]
+        [Newtonsoft.Json.JsonProperty("CallName")]
         public string CallName{ get; set; }
 
         /// <summary>
         /// Scatter索引。
         /// </summary>
-        [JsonProperty("ScatterIndex")]
+        [Newtonsoft.Json.JsonProperty("ScatterIndex")]
         public string ScatterIndex{ get; set; }
 
         /// <summary>
         /// 输入。
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// 输出。
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 错误信息。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 提交时间。
         /// </summary>
-        [JsonProperty("SubmitTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitTime")]
         public string SubmitTime{ get; set; }
 
         /// <summary>
         /// 结束时间。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 命令行。
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 运行时。
         /// </summary>
-        [JsonProperty("Runtime")]
+        [Newtonsoft.Json.JsonProperty("Runtime")]
         public string Runtime{ get; set; }
 
         /// <summary>
         /// 预处理。
         /// </summary>
-        [JsonProperty("Preprocess")]
+        [Newtonsoft.Json.JsonProperty("Preprocess")]
         public bool? Preprocess{ get; set; }
 
         /// <summary>
         /// 后处理。
         /// </summary>
-        [JsonProperty("PostProcess")]
+        [Newtonsoft.Json.JsonProperty("PostProcess")]
         public bool? PostProcess{ get; set; }
 
         /// <summary>
         /// Cache命中
         /// </summary>
-        [JsonProperty("CallCached")]
+        [Newtonsoft.Json.JsonProperty("CallCached")]
         public bool? CallCached{ get; set; }
 
         /// <summary>
         /// 工作目录。
         /// </summary>
-        [JsonProperty("WorkDir")]
+        [Newtonsoft.Json.JsonProperty("WorkDir")]
         public string WorkDir{ get; set; }
 
         /// <summary>
         /// 标准输出。
         /// </summary>
-        [JsonProperty("Stdout")]
+        [Newtonsoft.Json.JsonProperty("Stdout")]
         public string Stdout{ get; set; }
 
         /// <summary>
         /// 错误输出。
         /// </summary>
-        [JsonProperty("Stderr")]
+        [Newtonsoft.Json.JsonProperty("Stderr")]
         public string Stderr{ get; set; }
 
         /// <summary>
         /// 其他信息。
         /// </summary>
-        [JsonProperty("Meta")]
+        [Newtonsoft.Json.JsonProperty("Meta")]
         public string Meta{ get; set; }
 
 

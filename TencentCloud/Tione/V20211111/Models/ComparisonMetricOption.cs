@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComparisonMetricOption : AbstractModel
+    public class ComparisonMetricOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 指标单位；效果指标取落库结果里的单位，性能指标按既有约定含在指标名中，此时为空
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
 

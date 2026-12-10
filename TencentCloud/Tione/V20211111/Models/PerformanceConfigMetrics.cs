@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PerformanceConfigMetrics : AbstractModel
+    public class PerformanceConfigMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>压测配置名称</p>
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// <p>该配置下的评测状态</p><p>枚举值：</p><ul><li>COMPLETED： 配置任务完成</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>失败时的错误码</p>
         /// </summary>
-        [JsonProperty("FailureCode")]
+        [Newtonsoft.Json.JsonProperty("FailureCode")]
         public string FailureCode{ get; set; }
 
         /// <summary>
         /// <p>失败后的详细错误信息</p>
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
         /// <summary>
         /// <p>该配置的评测模式</p><p>枚举值：</p><ul><li>CONCURRENCY_TEST： 多并发压测</li></ul>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>各阶段（并发数/梯度）的指标结果</p>
         /// </summary>
-        [JsonProperty("StageMetrics")]
+        [Newtonsoft.Json.JsonProperty("StageMetrics")]
         public PerformanceStageMetrics[] StageMetrics{ get; set; }
 
         /// <summary>
         /// <p>配置压测执行时长</p>
         /// </summary>
-        [JsonProperty("DurationInSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationInSeconds")]
         public ulong? DurationInSeconds{ get; set; }
 
         /// <summary>
         /// 仅 LOG_REPLAY 模式有值：本次回放结果与 CLS 原始日志记录值的聚合对比
         /// </summary>
-        [JsonProperty("ReplayComparison")]
+        [Newtonsoft.Json.JsonProperty("ReplayComparison")]
         public ReplayComparison ReplayComparison{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceChargeParam : AbstractModel
+    public class InstanceChargeParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例付费类型: PREPAID(包年包月), POSTPAID_BY_HOUR(按量付费)
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// 购买时长: 包年包月时需要填写, 按量计费无需填写
         /// </summary>
-        [JsonProperty("InstanceChargePeriod")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePeriod")]
         public long? InstanceChargePeriod{ get; set; }
 
 

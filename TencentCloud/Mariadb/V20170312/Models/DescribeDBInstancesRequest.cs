@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstancesRequest : AbstractModel
+    public class DescribeDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 按照一个或者多个实例 ID 查询。实例 ID 形如：tdsql-ow728lmc。每次请求的实例的上限为100。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 搜索的字段名，当前支持的值有：instancename、vip、all。传 instancename 表示按实例名进行搜索；传 vip 表示按内网IP进行搜索；传 all 将会按实例ID、实例名和内网IP进行搜索。
         /// </summary>
-        [JsonProperty("SearchName")]
+        [Newtonsoft.Json.JsonProperty("SearchName")]
         public string SearchName{ get; set; }
 
         /// <summary>
         /// 搜索的关键字，支持模糊搜索。多个关键字使用换行符（'\n'）分割。
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// 按项目 ID 查询
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public long?[] ProjectIds{ get; set; }
 
         /// <summary>
         /// 是否根据 VPC 网络来搜索
         /// </summary>
-        [JsonProperty("IsFilterVpc")]
+        [Newtonsoft.Json.JsonProperty("IsFilterVpc")]
         public bool? IsFilterVpc{ get; set; }
 
         /// <summary>
         /// 私有网络 ID， IsFilterVpc 为 1 时有效
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络的子网 ID， IsFilterVpc 为 1 时有效
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 排序字段， projectId， createtime， instancename 三者之一
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 排序类型， desc 或者 asc
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为 20，最大值为 100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 按 OriginSerialId 查询
         /// </summary>
-        [JsonProperty("OriginSerialIds")]
+        [Newtonsoft.Json.JsonProperty("OriginSerialIds")]
         public string[] OriginSerialIds{ get; set; }
 
         /// <summary>
         /// 标识是否使用ExclusterType字段, false不使用，true使用
         /// </summary>
-        [JsonProperty("IsFilterExcluster")]
+        [Newtonsoft.Json.JsonProperty("IsFilterExcluster")]
         public bool? IsFilterExcluster{ get; set; }
 
         /// <summary>
         /// 实例所属独享集群类型。取值范围：1-非独享集群，2-独享集群， 0-全部
         /// </summary>
-        [JsonProperty("ExclusterType")]
+        [Newtonsoft.Json.JsonProperty("ExclusterType")]
         public long? ExclusterType{ get; set; }
 
         /// <summary>
         /// 按独享集群ID过滤实例，独享集群ID形如dbdc-4ih6uct9
         /// </summary>
-        [JsonProperty("ExclusterIds")]
+        [Newtonsoft.Json.JsonProperty("ExclusterIds")]
         public string[] ExclusterIds{ get; set; }
 
         /// <summary>
         /// 按标签key查询
         /// </summary>
-        [JsonProperty("TagKeys")]
+        [Newtonsoft.Json.JsonProperty("TagKeys")]
         public string[] TagKeys{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 实例类型过滤，1-独享实例，2-主实例，3-灾备实例，多个按逗号分隔
         /// </summary>
-        [JsonProperty("FilterInstanceType")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceType")]
         public string FilterInstanceType{ get; set; }
 
         /// <summary>
         /// 按照实例状态进行筛选。状态值 -2：已删除； -1：已隔离；0：创建中；1：流程处理中；2：运行中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long?[] Status{ get; set; }
 
         /// <summary>
         /// 排除实例状态。状态值 -2：已删除； -1：已隔离；0：创建中；1：流程处理中；2：运行中
         /// </summary>
-        [JsonProperty("ExcludeStatus")]
+        [Newtonsoft.Json.JsonProperty("ExcludeStatus")]
         public long?[] ExcludeStatus{ get; set; }
 
 

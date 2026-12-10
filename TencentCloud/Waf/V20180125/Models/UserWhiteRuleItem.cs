@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserWhiteRuleItem : AbstractModel
+    public class UserWhiteRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 匹配域
         /// </summary>
-        [JsonProperty("MatchField")]
+        [Newtonsoft.Json.JsonProperty("MatchField")]
         public string MatchField{ get; set; }
 
         /// <summary>
         /// 匹配方法
         /// </summary>
-        [JsonProperty("MatchMethod")]
+        [Newtonsoft.Json.JsonProperty("MatchMethod")]
         public string MatchMethod{ get; set; }
 
         /// <summary>
         /// 匹配内容
         /// </summary>
-        [JsonProperty("MatchContent")]
+        [Newtonsoft.Json.JsonProperty("MatchContent")]
         public string MatchContent{ get; set; }
 
         /// <summary>
         /// 匹配参数名
         /// </summary>
-        [JsonProperty("MatchParams")]
+        [Newtonsoft.Json.JsonProperty("MatchParams")]
         public string MatchParams{ get; set; }
 
 

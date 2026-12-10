@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRegistryRequest : AbstractModel
+    public class CreateRegistryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>同一 AppId + Region 唯一、长度 1–255</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>描述文本；最长 4096。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>审批模式；创建时确定，创建后不可修改；省略时默认为 AUTO，枚举值区分大小写。</p>
         /// </summary>
-        [JsonProperty("ApprovalMode")]
+        [Newtonsoft.Json.JsonProperty("ApprovalMode")]
         public string ApprovalMode{ get; set; }
 
         /// <summary>
         /// <p>创建时绑定的腾讯云自定义标签；Key 不可重复；最多 10 个。</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public CloudTag[] Tags{ get; set; }
 
 

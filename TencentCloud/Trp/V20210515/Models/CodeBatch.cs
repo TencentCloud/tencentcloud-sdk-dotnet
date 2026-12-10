@@ -17,136 +17,134 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CodeBatch : AbstractModel
+    public class CodeBatch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批次号
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public long? CorpId{ get; set; }
 
         /// <summary>
         /// 批次编码(未使用)
         /// </summary>
-        [JsonProperty("BatchCode")]
+        [Newtonsoft.Json.JsonProperty("BatchCode")]
         public string BatchCode{ get; set; }
 
         /// <summary>
         /// 码数量
         /// </summary>
-        [JsonProperty("CodeCnt")]
+        [Newtonsoft.Json.JsonProperty("CodeCnt")]
         public long? CodeCnt{ get; set; }
 
         /// <summary>
         /// 所属商户ID
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 批次类型
         /// </summary>
-        [JsonProperty("BatchType")]
+        [Newtonsoft.Json.JsonProperty("BatchType")]
         public long? BatchType{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 微信模板
         /// </summary>
-        [JsonProperty("MpTpl")]
+        [Newtonsoft.Json.JsonProperty("MpTpl")]
         public string MpTpl{ get; set; }
 
         /// <summary>
         /// 批次状态 0: 未激活 1: 已激活 -1: 已冻结
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 所属商户名称
         /// </summary>
-        [JsonProperty("MerchantName")]
+        [Newtonsoft.Json.JsonProperty("MerchantName")]
         public string MerchantName{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 未使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ext")]
+        [Newtonsoft.Json.JsonProperty("Ext")]
         [System.Obsolete]
         public Ext Ext{ get; set; }
 
         /// <summary>
         /// 模板名称
         /// </summary>
-        [JsonProperty("TplName")]
+        [Newtonsoft.Json.JsonProperty("TplName")]
         public string TplName{ get; set; }
 
         /// <summary>
         /// 调度任务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Job")]
+        [Newtonsoft.Json.JsonProperty("Job")]
         public Job Job{ get; set; }
 
         /// <summary>
         /// 生产日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductionDate")]
+        [Newtonsoft.Json.JsonProperty("ProductionDate")]
         public string ProductionDate{ get; set; }
 
         /// <summary>
         /// 有效期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValidDate")]
+        [Newtonsoft.Json.JsonProperty("ValidDate")]
         public string ValidDate{ get; set; }
 
         /// <summary>
         /// 扩展属性
         /// </summary>
-        [JsonProperty("Attrs")]
+        [Newtonsoft.Json.JsonProperty("Attrs")]
         public AttrItem[] Attrs{ get; set; }
 
 

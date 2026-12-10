@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MQTTClientSubscription : AbstractModel
+    public class MQTTClientSubscription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// topic 订阅
         /// </summary>
-        [JsonProperty("TopicFilter")]
+        [Newtonsoft.Json.JsonProperty("TopicFilter")]
         public string TopicFilter{ get; set; }
 
         /// <summary>
@@ -36,25 +34,25 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// 1: 至少一次
         /// 2: 恰好一次
         /// </summary>
-        [JsonProperty("Qos")]
+        [Newtonsoft.Json.JsonProperty("Qos")]
         public long? Qos{ get; set; }
 
         /// <summary>
         /// 堆积数量
         /// </summary>
-        [JsonProperty("Lag")]
+        [Newtonsoft.Json.JsonProperty("Lag")]
         public long? Lag{ get; set; }
 
         /// <summary>
         /// 投递未确认数量
         /// </summary>
-        [JsonProperty("Inflight")]
+        [Newtonsoft.Json.JsonProperty("Inflight")]
         public long? Inflight{ get; set; }
 
         /// <summary>
         /// 用户属性
         /// </summary>
-        [JsonProperty("UserProperties")]
+        [Newtonsoft.Json.JsonProperty("UserProperties")]
         public SubscriptionUserProperty[] UserProperties{ get; set; }
 
 

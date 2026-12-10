@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TenantTokenData : AbstractModel
+    public class TenantTokenData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Token ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TokenId")]
+        [Newtonsoft.Json.JsonProperty("TokenId")]
         public string TokenId{ get; set; }
 
         /// <summary>
         /// <p>Token 明文。沙箱里的 CLI 用它调 Token 网关</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// <p>Token 名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Token 类型，恒为 tenant</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>最近活跃时间，Unix 秒。从未使用时为空</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Active")]
+        [Newtonsoft.Json.JsonProperty("Active")]
         public long? Active{ get; set; }
 
         /// <summary>
         /// <p>过期时间，Unix 秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Expired")]
+        [Newtonsoft.Json.JsonProperty("Expired")]
         public long? Expired{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
 

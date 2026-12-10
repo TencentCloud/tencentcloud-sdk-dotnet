@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRecordBatchV3Request : AbstractModel
+    public class ModifyRecordBatchV3Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要修改的记录列表
         /// </summary>
-        [JsonProperty("ModifyRecordList")]
+        [Newtonsoft.Json.JsonProperty("ModifyRecordList")]
         public ModifyRecordItem[] ModifyRecordList{ get; set; }
 
 

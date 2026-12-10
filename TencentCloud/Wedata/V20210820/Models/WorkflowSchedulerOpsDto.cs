@@ -17,151 +17,149 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowSchedulerOpsDto : AbstractModel
+    public class WorkflowSchedulerOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 创建人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 延迟时间, unit=minute
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public ulong? DelayTime{ get; set; }
 
         /// <summary>
         /// 启动时间,unit=minute
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartupTime")]
+        [Newtonsoft.Json.JsonProperty("StartupTime")]
         public ulong? StartupTime{ get; set; }
 
         /// <summary>
         /// 任务自依赖类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SelfDepend")]
+        [Newtonsoft.Json.JsonProperty("SelfDepend")]
         public string SelfDepend{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 指定运行时间, 指定时间：如周一：1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskAction")]
+        [Newtonsoft.Json.JsonProperty("TaskAction")]
         public string TaskAction{ get; set; }
 
         /// <summary>
         /// 调度周期类型，时间单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// 调度周期，间隔步长 unit=minute
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CycleStep")]
+        [Newtonsoft.Json.JsonProperty("CycleStep")]
         public ulong? CycleStep{ get; set; }
 
         /// <summary>
         /// 调度cron表达式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CrontabExpression")]
+        [Newtonsoft.Json.JsonProperty("CrontabExpression")]
         public string CrontabExpression{ get; set; }
 
         /// <summary>
         /// 执行时间左闭区间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStartTime")]
         public string ExecutionStartTime{ get; set; }
 
         /// <summary>
         /// 执行时间右闭区间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionEndTime")]
         public string ExecutionEndTime{ get; set; }
 
         /// <summary>
         /// 任务实例初始化策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceInitStrategy")]
+        [Newtonsoft.Json.JsonProperty("InstanceInitStrategy")]
         public string InstanceInitStrategy{ get; set; }
 
         /// <summary>
         /// 工作流ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 工作流自依赖
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DependencyWorkflow")]
+        [Newtonsoft.Json.JsonProperty("DependencyWorkflow")]
         public string DependencyWorkflow{ get; set; }
 
         /// <summary>
         /// 调度计划释义
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchedulerDesc")]
+        [Newtonsoft.Json.JsonProperty("SchedulerDesc")]
         public string SchedulerDesc{ get; set; }
 
         /// <summary>
         /// 工作流首次提交时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstSubmitTime")]
+        [Newtonsoft.Json.JsonProperty("FirstSubmitTime")]
         public string FirstSubmitTime{ get; set; }
 
         /// <summary>
         /// 工作流最近提交时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatestSubmitTime")]
+        [Newtonsoft.Json.JsonProperty("LatestSubmitTime")]
         public string LatestSubmitTime{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadAndCommitFileRequest : AbstractModel
+    public class UploadAndCommitFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 上传文件列表
         /// </summary>
-        [JsonProperty("CosFiles")]
+        [Newtonsoft.Json.JsonProperty("CosFiles")]
         public CosFileInfo[] CosFiles{ get; set; }
 
         /// <summary>
         /// 知识库id
         /// </summary>
-        [JsonProperty("KnowledgeBaseId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseId")]
         public string KnowledgeBaseId{ get; set; }
 
 

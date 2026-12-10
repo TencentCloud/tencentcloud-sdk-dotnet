@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordStreamRequest : AbstractModel
+    public class DescribeRecordStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 学校ID
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 房间ID
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
 

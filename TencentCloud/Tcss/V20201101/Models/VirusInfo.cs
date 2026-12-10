@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VirusInfo : AbstractModel
+    public class VirusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件名称
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件路径
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// 病毒名称
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string VirusName{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 容器名称
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// 容器id
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
@@ -76,19 +74,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 正在重启中: RESTARTING
         /// 迁移中: REMOVING
         /// </summary>
-        [JsonProperty("ContainerStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerStatus")]
         public string ContainerStatus{ get; set; }
 
         /// <summary>
         /// 镜像名称
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 镜像id
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
@@ -102,25 +100,25 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// DEAL_RECOVERING:恢复中
         /// DEAL_RECOVER_FAILED: 恢复失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 事件id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 事件描述
         /// </summary>
-        [JsonProperty("HarmDescribe")]
+        [Newtonsoft.Json.JsonProperty("HarmDescribe")]
         public string HarmDescribe{ get; set; }
 
         /// <summary>
         /// 建议方案
         /// </summary>
-        [JsonProperty("SuggestScheme")]
+        [Newtonsoft.Json.JsonProperty("SuggestScheme")]
         public string SuggestScheme{ get; set; }
 
         /// <summary>
@@ -137,7 +135,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// INTERNAL: 服务内部错误
         /// VALIDATION: 参数非法
         /// </summary>
-        [JsonProperty("SubStatus")]
+        [Newtonsoft.Json.JsonProperty("SubStatus")]
         public string SubStatus{ get; set; }
 
         /// <summary>
@@ -149,7 +147,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 解除隔离中  RESTORING
         /// 解除隔离失败 RESTORE_FAILED
         /// </summary>
-        [JsonProperty("ContainerNetStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerNetStatus")]
         public string ContainerNetStatus{ get; set; }
 
         /// <summary>
@@ -162,25 +160,25 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 	"RESOURCE_LIMIT"      //隔离操作资源超限
         /// 	"UNKNOW"              // 原因未知
         /// </summary>
-        [JsonProperty("ContainerNetSubStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerNetSubStatus")]
         public string ContainerNetSubStatus{ get; set; }
 
         /// <summary>
         /// 容器隔离操作来源
         /// </summary>
-        [JsonProperty("ContainerIsolateOperationSrc")]
+        [Newtonsoft.Json.JsonProperty("ContainerIsolateOperationSrc")]
         public string ContainerIsolateOperationSrc{ get; set; }
 
         /// <summary>
         /// md5值
         /// </summary>
-        [JsonProperty("MD5")]
+        [Newtonsoft.Json.JsonProperty("MD5")]
         public string MD5{ get; set; }
 
         /// <summary>
         /// 风险等级 RISK_CRITICAL, RISK_HIGH, RISK_MEDIUM, RISK_LOW, RISK_NOTICE。
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
@@ -191,79 +189,79 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 4: 异常行为
         /// 5: 威胁情报
         /// </summary>
-        [JsonProperty("CheckPlatform")]
+        [Newtonsoft.Json.JsonProperty("CheckPlatform")]
         public string[] CheckPlatform{ get; set; }
 
         /// <summary>
         /// 节点ID
         /// </summary>
-        [JsonProperty("NodeID")]
+        [Newtonsoft.Json.JsonProperty("NodeID")]
         public string NodeID{ get; set; }
 
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// pod ip
         /// </summary>
-        [JsonProperty("PodIP")]
+        [Newtonsoft.Json.JsonProperty("PodIP")]
         public string PodIP{ get; set; }
 
         /// <summary>
         /// pod(实例)的名字
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// 节点所属集群ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// 节点类型：NORMAL普通节点、SUPER超级节点
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 节点外网IP
         /// </summary>
-        [JsonProperty("PublicIP")]
+        [Newtonsoft.Json.JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
         /// 节点内网IP
         /// </summary>
-        [JsonProperty("InnerIP")]
+        [Newtonsoft.Json.JsonProperty("InnerIP")]
         public string InnerIP{ get; set; }
 
         /// <summary>
         /// 节点唯一ID
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
         /// <summary>
         /// 普通节点ID
         /// </summary>
-        [JsonProperty("HostID")]
+        [Newtonsoft.Json.JsonProperty("HostID")]
         public string HostID{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 节点内网IP，同innerIP
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
 

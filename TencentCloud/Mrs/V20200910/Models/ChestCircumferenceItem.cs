@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChestCircumferenceItem : AbstractModel
+    public class ChestCircumferenceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 项目原文
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public PhysicalBaseItem Item{ get; set; }
 
         /// <summary>
         /// 数值
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public PhysicalBaseItem Result{ get; set; }
 
         /// <summary>
         /// 单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public PhysicalBaseItem Unit{ get; set; }
 
         /// <summary>
         /// 呼吸状态
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public PhysicalBaseItem State{ get; set; }
 
 

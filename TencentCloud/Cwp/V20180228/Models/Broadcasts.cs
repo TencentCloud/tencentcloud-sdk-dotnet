@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Broadcasts : AbstractModel
+    public class Broadcasts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文章名字
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 类型：0=紧急通知，1=功能更新，2=行业荣誉，3=版本发布
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 副标题
         /// </summary>
-        [JsonProperty("Subtitle")]
+        [Newtonsoft.Json.JsonProperty("Subtitle")]
         public string Subtitle{ get; set; }
 
         /// <summary>
         /// 发布时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 文章唯一id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 危险程度  0：无， 1：严重， 2: 高危， 3:中危， 4: 低危
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
 

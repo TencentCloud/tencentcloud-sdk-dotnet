@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModerationSupplierParam : AbstractModel
+    public class ModerationSupplierParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 供应审核商账号id，数美天御不为空，易盾为空
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public string AppID{ get; set; }
 
         /// <summary>
         /// 供应审核商秘钥id
         /// </summary>
-        [JsonProperty("SecretId")]
+        [Newtonsoft.Json.JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
         /// 供应审核商秘钥key
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// 音频场景，策略id或者businessId
         /// </summary>
-        [JsonProperty("AudioBizType")]
+        [Newtonsoft.Json.JsonProperty("AudioBizType")]
         public string AudioBizType{ get; set; }
 
         /// <summary>
         /// 图片场景，策略id或者businessId
         /// </summary>
-        [JsonProperty("ImageBizType")]
+        [Newtonsoft.Json.JsonProperty("ImageBizType")]
         public string ImageBizType{ get; set; }
 
 

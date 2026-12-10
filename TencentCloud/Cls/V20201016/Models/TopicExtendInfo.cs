@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicExtendInfo : AbstractModel
+    public class TopicExtendInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志主题免鉴权配置信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnonymousAccess")]
+        [Newtonsoft.Json.JsonProperty("AnonymousAccess")]
         public AnonymousInfo AnonymousAccess{ get; set; }
 
 

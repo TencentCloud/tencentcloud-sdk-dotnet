@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageEncodeConfig : AbstractModel
+    public class ImageEncodeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片格式，取值范围：JPEG、PNG、BMP、WebP，缺省为原图格式。不支持动画。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// 图片的相对质量，取值范围：1 - 100，数值以原图质量为标准，缺省为原图质量。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Quality")]
+        [Newtonsoft.Json.JsonProperty("Quality")]
         public long? Quality{ get; set; }
 
 

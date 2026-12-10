@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApiSecEventDetailRequest : AbstractModel
+    public class DescribeApiSecEventDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>API安全事件ID</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
 

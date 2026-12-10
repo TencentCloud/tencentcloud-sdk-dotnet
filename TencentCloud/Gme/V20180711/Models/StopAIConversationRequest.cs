@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopAIConversationRequest : AbstractModel
+    public class StopAIConversationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一标识任务。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

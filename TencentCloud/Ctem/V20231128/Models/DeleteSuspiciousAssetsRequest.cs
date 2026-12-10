@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSuspiciousAssetsRequest : AbstractModel
+    public class DeleteSuspiciousAssetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID列表
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public long?[] Ids{ get; set; }
 
         /// <summary>
         /// 企业ID列表，可多选
         /// </summary>
-        [JsonProperty("CustomerIdList")]
+        [Newtonsoft.Json.JsonProperty("CustomerIdList")]
         public long?[] CustomerIdList{ get; set; }
 
         /// <summary>
         /// 是否聚合数据
         /// </summary>
-        [JsonProperty("IsAggregation")]
+        [Newtonsoft.Json.JsonProperty("IsAggregation")]
         public bool? IsAggregation{ get; set; }
 
 

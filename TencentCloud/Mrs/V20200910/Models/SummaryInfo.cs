@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SummaryInfo : AbstractModel
+    public class SummaryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 诊断结论文本
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public BaseInfo Text{ get; set; }
 
         /// <summary>
         /// 诊断结论详情
         /// </summary>
-        [JsonProperty("Infos")]
+        [Newtonsoft.Json.JsonProperty("Infos")]
         public DetailInformation[] Infos{ get; set; }
 
 

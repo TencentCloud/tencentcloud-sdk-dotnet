@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Controlcenter.V20230110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAccountFactoryBaselineResponse : AbstractModel
+    public class GetAccountFactoryBaselineResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源所属主账号uin。
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public long? OwnerUin{ get; set; }
 
         /// <summary>
         /// 基线项名称，基线项名字唯一，仅支持英文字母、数宇、汉字、符号@、＆_[]-的组合，1-25个中文或英文字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 基线项配置列表。
         /// </summary>
-        [JsonProperty("BaselineConfigItems")]
+        [Newtonsoft.Json.JsonProperty("BaselineConfigItems")]
         public BaselineInfoItem[] BaselineConfigItems{ get; set; }
 
         /// <summary>
         /// 创建时间，按照ISO8601标准表示，格式为yyyy-MM-dd hh:mm:ss。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间，按照ISO8601标准表示，格式为yyyy-MM-dd hh:mm:ss。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

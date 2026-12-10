@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GrantedAccountGroupItem : AbstractModel
+    public class GrantedAccountGroupItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账户组Id</p>
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public ulong? AccountGroupId{ get; set; }
 
         /// <summary>
         /// <p>分组名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>所属分组Id</p>
         /// </summary>
-        [JsonProperty("IdPathArray")]
+        [Newtonsoft.Json.JsonProperty("IdPathArray")]
         public ulong?[] IdPathArray{ get; set; }
 
         /// <summary>
         /// <p>所属分组NamePathArray</p>
         /// </summary>
-        [JsonProperty("NamePathArray")]
+        [Newtonsoft.Json.JsonProperty("NamePathArray")]
         public string[] NamePathArray{ get; set; }
 
         /// <summary>
         /// <p>目录id</p>
         /// </summary>
-        [JsonProperty("AccountCount")]
+        [Newtonsoft.Json.JsonProperty("AccountCount")]
         public ulong? AccountCount{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>关联id</p>
         /// </summary>
-        [JsonProperty("RelationId")]
+        [Newtonsoft.Json.JsonProperty("RelationId")]
         public ulong? RelationId{ get; set; }
 
 

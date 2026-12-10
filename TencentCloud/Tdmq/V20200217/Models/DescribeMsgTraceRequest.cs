@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMsgTraceRequest : AbstractModel
+    public class DescribeMsgTraceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境（命名空间）。
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 消息ID。
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// 消息生产时间。
         /// </summary>
-        [JsonProperty("ProduceTime")]
+        [Newtonsoft.Json.JsonProperty("ProduceTime")]
         public string ProduceTime{ get; set; }
 
         /// <summary>
         /// 起始下标，不填默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，不填则默认为10，最大值为20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 消费组名称模糊匹配。
         /// </summary>
-        [JsonProperty("SubscriptionName")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionName")]
         public string SubscriptionName{ get; set; }
 
         /// <summary>
         /// Pulsar 集群的ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// topic 名字
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
 

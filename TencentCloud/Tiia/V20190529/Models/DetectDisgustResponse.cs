@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectDisgustResponse : AbstractModel
+    public class DetectDisgustResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对于图片中包含恶心内容的置信度，取值[0,1]，一般超过0.5则表明可能是恶心图片。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// 与图像内容最相似的恶心内容的类别，包含腐烂、密集、畸形、血腥、蛇、虫子、牙齿等。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

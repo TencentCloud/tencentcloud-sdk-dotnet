@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentRequest : AbstractModel
+    public class ModifyAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent 业务 ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>Agent 名称（可选，仅传递需要更新的字段）</p>
         /// </summary>
-        [JsonProperty("AgentName")]
+        [Newtonsoft.Json.JsonProperty("AgentName")]
         public string AgentName{ get; set; }
 
         /// <summary>
         /// <p>Agent 描述（可选）</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>头像 URL（可选）</p>
         /// </summary>
-        [JsonProperty("AvatarUrl")]
+        [Newtonsoft.Json.JsonProperty("AvatarUrl")]
         public string AvatarUrl{ get; set; }
 
         /// <summary>
         /// <p>agent记忆功能开关</p>
         /// </summary>
-        [JsonProperty("MemoryEnabled")]
+        [Newtonsoft.Json.JsonProperty("MemoryEnabled")]
         public bool? MemoryEnabled{ get; set; }
 
         /// <summary>
         /// <p>agent记忆进化开关</p>
         /// </summary>
-        [JsonProperty("MemoryEvolutionEnabled")]
+        [Newtonsoft.Json.JsonProperty("MemoryEvolutionEnabled")]
         public bool? MemoryEvolutionEnabled{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyK8sApiAbnormalRuleStatusRequest : AbstractModel
+    public class ModifyK8sApiAbnormalRuleStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// 状态(true:开 false:关)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

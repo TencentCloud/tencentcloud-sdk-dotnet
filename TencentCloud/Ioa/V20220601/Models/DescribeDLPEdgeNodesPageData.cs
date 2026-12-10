@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDLPEdgeNodesPageData : AbstractModel
+    public class DescribeDLPEdgeNodesPageData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页信息
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public Paging Page{ get; set; }
 
         /// <summary>
         /// 节点列表
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public DescribeDLPEdgeNodesRspItem[] Items{ get; set; }
 
 

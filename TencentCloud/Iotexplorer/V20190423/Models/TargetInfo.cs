@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetInfo : AbstractModel
+    public class TargetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>视频唯一ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>产品ID</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>设备名称</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>视频起始时间（毫秒级Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("StartTimeMs")]
+        [Newtonsoft.Json.JsonProperty("StartTimeMs")]
         public long? StartTimeMs{ get; set; }
 
         /// <summary>
         /// <p>视频结束时间（毫秒级Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("EndTimeMs")]
+        [Newtonsoft.Json.JsonProperty("EndTimeMs")]
         public long? EndTimeMs{ get; set; }
 
         /// <summary>
         /// <p>用户自定义事件ID，后续扩展使用</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// <p>视频内容摘要</p>
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// <p>通道ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
         /// <summary>
         /// <p>缩略图路径</p>
         /// </summary>
-        [JsonProperty("Thumbnail")]
+        [Newtonsoft.Json.JsonProperty("Thumbnail")]
         public string Thumbnail{ get; set; }
 
         /// <summary>
         /// <p>搜索结果置信度</p><p>枚举值：</p><ul><li>high： 高（精准匹配，或包括性的匹配）</li><li>medium： 中（近义匹配）</li><li>low： 低（模糊匹配，部分要素与用户 Query 可能不符合）</li></ul>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public string Confidence{ get; set; }
 
         /// <summary>
         /// <p>任务信息</p><p>当入参 WithTaskInfo = true 时，出参中会返回任务信息</p>
         /// </summary>
-        [JsonProperty("TaskInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskInfo")]
         public SeeTaskInfo TaskInfo{ get; set; }
 
 

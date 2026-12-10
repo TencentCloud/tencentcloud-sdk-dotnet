@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeAdvancedConfig : AbstractModel
+    public class KnowledgeAdvancedConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 重排序模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RerankModel")]
+        [Newtonsoft.Json.JsonProperty("RerankModel")]
         public string RerankModel{ get; set; }
 
         /// <summary>
         /// 召回数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RerankRecallNum")]
+        [Newtonsoft.Json.JsonProperty("RerankRecallNum")]
         public long? RerankRecallNum{ get; set; }
 
 

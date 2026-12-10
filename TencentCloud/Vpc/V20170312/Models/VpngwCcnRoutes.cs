@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpngwCcnRoutes : AbstractModel
+    public class VpngwCcnRoutes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由信息ID。
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public string RouteId{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// ENABLE：启用该路由
         /// DISABLE：不启用该路由
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 路由CIDR。
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
 

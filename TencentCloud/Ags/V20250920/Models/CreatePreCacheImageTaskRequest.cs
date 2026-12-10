@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePreCacheImageTaskRequest : AbstractModel
+    public class CreatePreCacheImageTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像地址。仅支持 repository:tag、repository@sha256:&lt;64 位摘要&gt; 或 repository:tag@sha256:&lt;64 位摘要&gt;。</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库类型：<code>enterprise</code>、<code>personal</code>、<code>custom</code></p><p>枚举值：</p><ul><li>enterprise： tcr 企业容器镜像服务</li><li>personal： ccr 个人容器镜像服务</li></ul>
         /// </summary>
-        [JsonProperty("ImageRegistryType")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryType")]
         public string ImageRegistryType{ get; set; }
 
         /// <summary>
         /// <p>镜像预热类型</p><p>枚举值：</p><ul><li>image： 镜像预热</li><li>image_volume： 镜像卷预热</li></ul><p>默认值：image</p>
         /// </summary>
-        [JsonProperty("PreCacheType")]
+        [Newtonsoft.Json.JsonProperty("PreCacheType")]
         public string PreCacheType{ get; set; }
 
         /// <summary>
         /// <p>闲置清理时间</p><p>枚举值：</p><ul><li>inherit： 继承账号配置的自动清理策略</li><li>0： 永不自动清理</li><li>正整数加 m/h/d： 空闲相应时间后自动清理</li></ul><p>默认值：inherit</p>
         /// </summary>
-        [JsonProperty("IdleTTL")]
+        [Newtonsoft.Json.JsonProperty("IdleTTL")]
         public string IdleTTL{ get; set; }
 
 

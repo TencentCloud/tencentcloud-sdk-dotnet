@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReferShareKnowledgeRequest : AbstractModel
+    public class ReferShareKnowledgeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用业务id
         /// </summary>
-        [JsonProperty("AppBizId")]
+        [Newtonsoft.Json.JsonProperty("AppBizId")]
         public string AppBizId{ get; set; }
 
         /// <summary>
         /// 共享知识库业务id列表
         /// </summary>
-        [JsonProperty("KnowledgeBizId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBizId")]
         public string[] KnowledgeBizId{ get; set; }
 
         /// <summary>
         /// 登录用户主账号(集成商模式必填)
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// 登录用户子账号(集成商模式必填)
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
 

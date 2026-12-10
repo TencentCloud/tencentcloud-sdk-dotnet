@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolarisCLSTopicInfo : AbstractModel
+    public class PolarisCLSTopicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志集ID
         /// </summary>
-        [JsonProperty("LogSetId")]
+        [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
         /// 日志集名称
         /// </summary>
-        [JsonProperty("LogSetName")]
+        [Newtonsoft.Json.JsonProperty("LogSetName")]
         public string LogSetName{ get; set; }
 
         /// <summary>
         /// 日志主题ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 日志主题名称
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackUpTablesRequest : AbstractModel
+    public class DescribeBackUpTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 0为默认。1时是对远端的doris进行备份，不周期，一次性。2时为cos恢复，一次性
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public long? BackupType{ get; set; }
 
         /// <summary>
         /// 远端doris集群的连接信息
         /// </summary>
-        [JsonProperty("DorisSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("DorisSourceInfo")]
         public DorisSourceInfo DorisSourceInfo{ get; set; }
 
         /// <summary>
         /// cos信息
         /// </summary>
-        [JsonProperty("CosSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("CosSourceInfo")]
         public CosSourceInfo CosSourceInfo{ get; set; }
 
 

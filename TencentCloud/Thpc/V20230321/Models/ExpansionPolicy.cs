@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExpansionPolicy : AbstractModel
+    public class ExpansionPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>扩容方式。可选值：LAUNCH_TEMPLATE（启动模板）、MULTI_CARD（多卡型混扩）。</p>
         /// </summary>
-        [JsonProperty("ExpansionMode")]
+        [Newtonsoft.Json.JsonProperty("ExpansionMode")]
         public string ExpansionMode{ get; set; }
 
         /// <summary>
         /// <p>启动模板 ID 列表，最多 10 个。ExpansionMode=LAUNCH_TEMPLATE 时使用。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LaunchTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateIds")]
         public string[] LaunchTemplateIds{ get; set; }
 
         /// <summary>
         /// <p>参考实例 ID，根据已有实例配置生成启动模板。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReferenceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ReferenceInstanceId")]
         public string ReferenceInstanceId{ get; set; }
 
         /// <summary>
         /// <p>启动模板扩容覆盖配置。ExpansionMode=MULTI_CARD 时使用。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TemplateOverrides")]
+        [Newtonsoft.Json.JsonProperty("TemplateOverrides")]
         public TemplateOverrides TemplateOverrides{ get; set; }
 
         /// <summary>
         /// <p>候选规格排序策略。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpansionPriority")]
+        [Newtonsoft.Json.JsonProperty("ExpansionPriority")]
         public ExpansionPriority ExpansionPriority{ get; set; }
 
 

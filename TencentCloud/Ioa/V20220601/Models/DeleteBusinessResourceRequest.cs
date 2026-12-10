@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBusinessResourceRequest : AbstractModel
+    public class DeleteBusinessResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>删除的业务资源id数组(只支持32位)</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public long?[] ServiceId{ get; set; }
 
 

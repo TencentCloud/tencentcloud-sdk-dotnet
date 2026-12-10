@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreviewRegistryRecordRequest : AbstractModel
+    public class PreviewRegistryRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>父 Registry ID。</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// <p>Record ID。</p>
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// <p>可选。指定要预览的目标 Version；与 Label 互斥；均省略时使用 Stable。</p>
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// <p>可选。指定要预览的目标 Label；与 VersionId 互斥；均省略时使用 Stable。</p>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
 

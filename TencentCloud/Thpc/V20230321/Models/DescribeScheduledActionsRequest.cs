@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScheduledActionsRequest : AbstractModel
+    public class DescribeScheduledActionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群 ID。</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>队列名称。</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>定时伸缩任务 ID 列表。</p>
         /// </summary>
-        [JsonProperty("ScheduledActionIds")]
+        [Newtonsoft.Json.JsonProperty("ScheduledActionIds")]
         public string[] ScheduledActionIds{ get; set; }
 
         /// <summary>
         /// <p>任务状态过滤条件。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

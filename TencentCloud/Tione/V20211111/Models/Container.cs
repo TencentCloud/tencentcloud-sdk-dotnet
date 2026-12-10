@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Container : AbstractModel
+    public class Container : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// 镜像地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// 容器状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ContainerStatus Status{ get; set; }
 
 

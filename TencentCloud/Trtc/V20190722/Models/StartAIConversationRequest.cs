@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartAIConversationRequest : AbstractModel
+    public class StartAIConversationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TRTC的[SdkAppId](https://cloud.tencent.com/document/product/647/46351#sdkappid)，和开启转录任务的房间使用的SdkAppId相同。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// TRTC的[RoomId](https://cloud.tencent.com/document/product/647/46351#roomid)，表示开启对话任务的房间号。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 机器人参数
         /// </summary>
-        [JsonProperty("AgentConfig")]
+        [Newtonsoft.Json.JsonProperty("AgentConfig")]
         public AgentConfig AgentConfig{ get; set; }
 
         /// <summary>
         /// 调用方传入的唯一Id，可用于客户侧防止重复发起任务以及可以通过该字段查询任务状态。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// TRTC房间号的类型，0代表数字房间号，1代表字符串房间号。不填默认是数字房间号。
         /// </summary>
-        [JsonProperty("RoomIdType")]
+        [Newtonsoft.Json.JsonProperty("RoomIdType")]
         public ulong? RoomIdType{ get; set; }
 
         /// <summary>
         /// 语音识别配置。
         /// </summary>
-        [JsonProperty("STTConfig")]
+        [Newtonsoft.Json.JsonProperty("STTConfig")]
         public STTConfig STTConfig{ get; set; }
 
         /// <summary>
         /// 必填参数，LLM配置。需符合openai规范，为JSON字符串，示例如下：<pre> { <br> &emsp;  "LLMType": "大模型类型",  // String 必填，如："openai" <br> &emsp;  "Model": "您的模型名称", // String 必填，指定使用的模型<br>    "APIKey": "您的LLM API密钥", // String 必填 <br> &emsp;  "APIUrl": "https://api.xxx.com/chat/completions", // String 必填，LLM API访问的URL<br> &emsp;  "History": 10, // Integer 选填，设置 LLM 的上下文轮次，默认值为0，最大值50<br> &emsp;  "HistoryMode": 1, // Integer 选填，1表示LLM上下文中的内容会和播放音频做同步，没有播放的音频对应的文本不会出现在上下文中。0表示不会做同步，默认值为0<br> &emsp;  "Streaming": true // Boolean 非必填，指定是否使用流式传输<br> &emsp;} </pre>
         /// </summary>
-        [JsonProperty("LLMConfig")]
+        [Newtonsoft.Json.JsonProperty("LLMConfig")]
         public string LLMConfig{ get; set; }
 
         /// <summary>
@@ -81,19 +79,19 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// }
         /// ```
         /// </summary>
-        [JsonProperty("TTSConfig")]
+        [Newtonsoft.Json.JsonProperty("TTSConfig")]
         public string TTSConfig{ get; set; }
 
         /// <summary>
         /// 数字人配置，为JSON字符串。**数字人配置需要提工单加白后才能使用**
         /// </summary>
-        [JsonProperty("AvatarConfig")]
+        [Newtonsoft.Json.JsonProperty("AvatarConfig")]
         public string AvatarConfig{ get; set; }
 
         /// <summary>
         /// 实验性参数,联系后台使用
         /// </summary>
-        [JsonProperty("ExperimentalParams")]
+        [Newtonsoft.Json.JsonProperty("ExperimentalParams")]
         public string ExperimentalParams{ get; set; }
 
 

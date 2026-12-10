@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusInstanceResponse : AbstractModel
+    public class DescribePrometheusInstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 私有网络id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// cos桶名称
         /// </summary>
-        [JsonProperty("COSBucket")]
+        [Newtonsoft.Json.JsonProperty("COSBucket")]
         public string COSBucket{ get; set; }
 
         /// <summary>
         /// 数据查询地址
         /// </summary>
-        [JsonProperty("QueryAddress")]
+        [Newtonsoft.Json.JsonProperty("QueryAddress")]
         public string QueryAddress{ get; set; }
 
         /// <summary>
         /// 实例中grafana相关的信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Grafana")]
+        [Newtonsoft.Json.JsonProperty("Grafana")]
         public PrometheusGrafanaInfo Grafana{ get; set; }
 
         /// <summary>
         /// 用户自定义alertmanager
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlertManagerUrl")]
+        [Newtonsoft.Json.JsonProperty("AlertManagerUrl")]
         public string AlertManagerUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceNumber : AbstractModel
+    public class ResourceNumber : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - ADD -- 增加
         /// - DELETE -- 减少
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 增加/减少资源包的数量
         /// </summary>
-        [JsonProperty("Quantity")]
+        [Newtonsoft.Json.JsonProperty("Quantity")]
         public long? Quantity{ get; set; }
 
 

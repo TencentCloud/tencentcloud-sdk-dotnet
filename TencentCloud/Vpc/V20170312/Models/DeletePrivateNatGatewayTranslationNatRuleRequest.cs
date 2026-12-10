@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePrivateNatGatewayTranslationNatRuleRequest : AbstractModel
+    public class DeletePrivateNatGatewayTranslationNatRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私网网关唯一`ID`，形如：`intranat-xxxxxxxx`。
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// 转换规则对象数组。
         /// </summary>
-        [JsonProperty("TranslationNatRules")]
+        [Newtonsoft.Json.JsonProperty("TranslationNatRules")]
         public TranslationNatRule[] TranslationNatRules{ get; set; }
 
         /// <summary>
         /// 跨域参数，当VPC为跨域时填写为True。
         /// </summary>
-        [JsonProperty("CrossDomain")]
+        [Newtonsoft.Json.JsonProperty("CrossDomain")]
         public bool? CrossDomain{ get; set; }
 
 

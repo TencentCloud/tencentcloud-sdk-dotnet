@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetTagsResult : AbstractModel
+    public class AssetTagsResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产类型；对应 SearchAsset 返回的 Items[].AssetType
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 资产全局ID；对应 SearchAsset 返回的 Items[].AssetGuid
         /// </summary>
-        [JsonProperty("AssetGuid")]
+        [Newtonsoft.Json.JsonProperty("AssetGuid")]
         public string AssetGuid{ get; set; }
 
         /// <summary>
         /// 该资产上挂载的资产级标签列表
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public AssetTagInfo[] Tags{ get; set; }
 
 

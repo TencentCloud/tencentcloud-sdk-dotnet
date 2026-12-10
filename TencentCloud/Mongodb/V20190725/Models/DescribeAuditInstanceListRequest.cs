@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuditInstanceListRequest : AbstractModel
+    public class DescribeAuditInstanceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指明待查询的实例为已开通审计或未开通审计。<ul><li>1：已开通审计功能。</li><li>0：未开通审计功能。</li></ul>
         /// </summary>
-        [JsonProperty("AuditSwitch")]
+        [Newtonsoft.Json.JsonProperty("AuditSwitch")]
         public ulong? AuditSwitch{ get; set; }
 
         /// <summary>
         /// 筛选条件。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// 审计类型，不传 默认全部，0 全审计，1 规则审计
         /// </summary>
-        [JsonProperty("AuditMode")]
+        [Newtonsoft.Json.JsonProperty("AuditMode")]
         public ulong? AuditMode{ get; set; }
 
         /// <summary>
         /// 每页显示数量。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

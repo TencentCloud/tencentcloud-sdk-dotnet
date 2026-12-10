@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWOAuthAuthPluginConfig : AbstractModel
+    public class AIGWOAuthAuthPluginConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>取token的头部名称</p>
         /// </summary>
-        [JsonProperty("HeaderNames")]
+        [Newtonsoft.Json.JsonProperty("HeaderNames")]
         public string[] HeaderNames{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p>
         /// </summary>
-        [JsonProperty("TokenExpiration")]
+        [Newtonsoft.Json.JsonProperty("TokenExpiration")]
         public long? TokenExpiration{ get; set; }
 
         /// <summary>
         /// <p>授权范围</p>
         /// </summary>
-        [JsonProperty("Scopes")]
+        [Newtonsoft.Json.JsonProperty("Scopes")]
         public string[] Scopes{ get; set; }
 
         /// <summary>
         /// <p>是否强制判断授权范围</p>
         /// </summary>
-        [JsonProperty("MandatoryScope")]
+        [Newtonsoft.Json.JsonProperty("MandatoryScope")]
         public bool? MandatoryScope{ get; set; }
 
 

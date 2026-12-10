@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RaspRuleVul : AbstractModel
+    public class RaspRuleVul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞id
         /// </summary>
-        [JsonProperty("VulVulsID")]
+        [Newtonsoft.Json.JsonProperty("VulVulsID")]
         public ulong? VulVulsID{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulVulsName")]
+        [Newtonsoft.Json.JsonProperty("VulVulsName")]
         public string VulVulsName{ get; set; }
 
         /// <summary>
         /// cve_id
         /// </summary>
-        [JsonProperty("CveID")]
+        [Newtonsoft.Json.JsonProperty("CveID")]
         public string CveID{ get; set; }
 
         /// <summary>
         /// 漏洞防御类型，从漏洞表富化， 1:支持组件漏洞防御，组件漏洞没有正则加白。2:支持正则防御
         /// </summary>
-        [JsonProperty("SupportDefense")]
+        [Newtonsoft.Json.JsonProperty("SupportDefense")]
         public ulong? SupportDefense{ get; set; }
 
 

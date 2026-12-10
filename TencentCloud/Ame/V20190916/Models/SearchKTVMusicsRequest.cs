@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchKTVMusicsRequest : AbstractModel
+    public class SearchKTVMusicsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 搜索关键词
         /// </summary>
-        [JsonProperty("KeyWord")]
+        [Newtonsoft.Json.JsonProperty("KeyWord")]
         public string KeyWord{ get; set; }
 
         /// <summary>
         /// 分页返回的起始偏移量，默认值：0。将返回第 Offset 到第 Offset+Limit-1 条。
         /// 取值范围：Offset + Limit 不超过5000。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页返回的起始偏移量，默认值：50。将返回第 Offset 到第 Offset+Limit-1 条。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -49,14 +47,14 @@ namespace TencentCloud.Ame.V20190916.Models
         /// <li> Sort.Order 可选 Desc </li>
         /// <li> 当 KeyWord 不为空时，Sort.Field 字段无效， 搜索结果将以匹配度排序。</li>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public SortBy Sort{ get; set; }
 
         /// <summary>
         /// 标签 ID 集合，匹配集合指定所有 ID 。
         /// <li>数组长度限制：10。</li>
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public string[] TagIds{ get; set; }
 
 

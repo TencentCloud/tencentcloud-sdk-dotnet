@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudNativeAPIGatewayLLMModelAPIRequest : AbstractModel
+    public class DeleteCloudNativeAPIGatewayLLMModelAPIRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关 id。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 模型 API ID，全局唯一标识。
         /// </summary>
-        [JsonProperty("ModelAPIId")]
+        [Newtonsoft.Json.JsonProperty("ModelAPIId")]
         public string ModelAPIId{ get; set; }
 
 

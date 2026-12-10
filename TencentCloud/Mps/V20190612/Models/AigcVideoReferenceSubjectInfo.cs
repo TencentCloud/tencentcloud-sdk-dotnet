@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcVideoReferenceSubjectInfo : AbstractModel
+    public class AigcVideoReferenceSubjectInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>参考主体的 ID。</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>主体名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>主体音色ID。</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>主体图片列表。</p>
         /// </summary>
-        [JsonProperty("ImageUrls")]
+        [Newtonsoft.Json.JsonProperty("ImageUrls")]
         public string[] ImageUrls{ get; set; }
 
         /// <summary>
         /// <p>主体视频列表。</p>
         /// </summary>
-        [JsonProperty("VideoUrls")]
+        [Newtonsoft.Json.JsonProperty("VideoUrls")]
         public string[] VideoUrls{ get; set; }
 
 

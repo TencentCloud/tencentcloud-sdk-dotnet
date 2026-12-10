@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadDrugsRequest : AbstractModel
+    public class UploadDrugsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求头数据
         /// </summary>
-        [JsonProperty("Header")]
+        [Newtonsoft.Json.JsonProperty("Header")]
         public CommonHeader Header{ get; set; }
 
         /// <summary>
         /// 药品上传数据
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public UploadDrugData Data{ get; set; }
 
 

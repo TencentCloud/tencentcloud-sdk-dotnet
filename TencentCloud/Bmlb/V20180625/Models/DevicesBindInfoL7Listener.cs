@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DevicesBindInfoL7Listener : AbstractModel
+    public class DevicesBindInfoL7Listener : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 七层监听器实例ID。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 七层监听器协议类型，可选值：http,https。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 七层监听器的监听端口。
         /// </summary>
-        [JsonProperty("LoadBalancerPort")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerPort")]
         public long? LoadBalancerPort{ get; set; }
 
         /// <summary>
         /// 返回的转发规则列表。
         /// </summary>
-        [JsonProperty("RuleSet")]
+        [Newtonsoft.Json.JsonProperty("RuleSet")]
         public DevicesBindInfoRule[] RuleSet{ get; set; }
 
 

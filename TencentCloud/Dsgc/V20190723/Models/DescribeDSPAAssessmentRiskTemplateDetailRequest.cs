@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPAAssessmentRiskTemplateDetailRequest : AbstractModel
+    public class DescribeDSPAAssessmentRiskTemplateDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// dspa实例id
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 模板id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// 限制条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

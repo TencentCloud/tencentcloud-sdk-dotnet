@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdaptiveDynamicStreamingTemplate : AbstractModel
+    public class AdaptiveDynamicStreamingTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>转自适应码流模板唯一标识。</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// <p>模板类型，取值范围：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>转自适应码流模板名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>转自适应码流模板描述信息。</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>转自适应码流格式，取值范围：</p><li>HLS，</li><li>MPEG-DASH。</li>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// <p>转自适应码流输入流参数信息，最多输入10路流。</p>
         /// </summary>
-        [JsonProperty("StreamInfos")]
+        [Newtonsoft.Json.JsonProperty("StreamInfos")]
         public AdaptiveStreamTemplate[] StreamInfos{ get; set; }
 
         /// <summary>
         /// <p>是否禁止视频低码率转高码率，取值范围：</p><li>0：否，</li><li>1：是。</li>
         /// </summary>
-        [JsonProperty("DisableHigherVideoBitrate")]
+        [Newtonsoft.Json.JsonProperty("DisableHigherVideoBitrate")]
         public ulong? DisableHigherVideoBitrate{ get; set; }
 
         /// <summary>
         /// <p>是否禁止视频分辨率转高分辨率，取值范围：</p><li>0：否，</li><li>1：是。</li>
         /// </summary>
-        [JsonProperty("DisableHigherVideoResolution")]
+        [Newtonsoft.Json.JsonProperty("DisableHigherVideoResolution")]
         public ulong? DisableHigherVideoResolution{ get; set; }
 
         /// <summary>
         /// <p>模板创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>模板最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>是否为纯音频，0表示视频，1表示纯音频</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PureAudio")]
+        [Newtonsoft.Json.JsonProperty("PureAudio")]
         public ulong? PureAudio{ get; set; }
 
         /// <summary>
         /// <p>分片类型，可选值：</p><li>ts-segment：HLS+TS 切片</li><li>ts-byterange：HLS+TS byte range</li><li>mp4-segment：HLS+MP4 切片</li><li>mp4-byterange：HLS/DASH+MP4 byte range</li><li>ts-packed-audio：TS+Packed Audio</li><li>mp4-packed-audio：MP4+Packed Audio</li>DASH格式下SegmentType只能为mp4-byterange<p>默认值：ts-segment<br>注：自适应码流的hls分片格式以此字段为准</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SegmentType")]
+        [Newtonsoft.Json.JsonProperty("SegmentType")]
         public string SegmentType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEventDataDetailRequest : AbstractModel
+    public class DescribeEventDataDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES集群Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 事件类型,1：硬件异常；2：用户变更；3：智能运维
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
         /// 异常事件任务id
         /// </summary>
-        [JsonProperty("EventTaskId")]
+        [Newtonsoft.Json.JsonProperty("EventTaskId")]
         public long? EventTaskId{ get; set; }
 
 

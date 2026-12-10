@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ca.V20230228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVerifyReportRequest : AbstractModel
+    public class DescribeVerifyReportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 签名id
         /// </summary>
-        [JsonProperty("SignatureId")]
+        [Newtonsoft.Json.JsonProperty("SignatureId")]
         public string SignatureId{ get; set; }
 
 

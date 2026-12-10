@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceChargePrepaid : AbstractModel
+    public class InstanceChargePrepaid : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 后付费计费周期，单位（月）：
         /// 1，2，3，4，5，6，7， 8，9，10，11，12，24，36，48，60
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Tke.V20220501.Models
         /// - NOTIFY_AND_MANUAL_RENEW：通知用户过期，但不自动续费(默认)
         /// - DISABLE_NOTIFY_AND_MANUAL_RENEW：不通知用户过期，也不自动续费
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
 

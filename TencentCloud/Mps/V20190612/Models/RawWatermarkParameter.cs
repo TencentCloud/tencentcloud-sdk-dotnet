@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RawWatermarkParameter : AbstractModel
+    public class RawWatermarkParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印类型，可选值：
         /// <li>image：图片水印。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>BottomRight：表示坐标原点位于视频图像的右下角，水印原点为图片或文字的右下角。</li>
         /// 默认值：TopLeft。
         /// </summary>
-        [JsonProperty("CoordinateOrigin")]
+        [Newtonsoft.Json.JsonProperty("CoordinateOrigin")]
         public string CoordinateOrigin{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>当字符串以 px 结尾，表示水印 XPos 为指定像素，如 100px 表示 XPos 为 100 像素。</li>
         /// 默认值：0px。
         /// </summary>
-        [JsonProperty("XPos")]
+        [Newtonsoft.Json.JsonProperty("XPos")]
         public string XPos{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>当字符串以 px 结尾，表示水印 YPos 为指定像素，如 100px 表示 YPos 为 100 像素。</li>
         /// 默认值：0px。
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public string YPos{ get; set; }
 
         /// <summary>
         /// 图片水印模板，当 Type 为 image，该字段必填。当 Type 为 text，该字段无效。
         /// </summary>
-        [JsonProperty("ImageTemplate")]
+        [Newtonsoft.Json.JsonProperty("ImageTemplate")]
         public RawImageWatermarkInput ImageTemplate{ get; set; }
 
 

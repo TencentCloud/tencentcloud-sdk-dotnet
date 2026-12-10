@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjectTask : AbstractModel
+    public class ObjectTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务自增ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 任务类型
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 任务状态
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// 任务ID（集群ID|实例组ID|实例ID）
         /// </summary>
-        [JsonProperty("ObjectId")]
+        [Newtonsoft.Json.JsonProperty("ObjectId")]
         public string ObjectId{ get; set; }
 
         /// <summary>
         /// 任务类型
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public string ObjectType{ get; set; }
 
 

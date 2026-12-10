@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallBackInfo : AbstractModel
+    public class CallBackInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// }
         /// ```
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// "Content-Type: application/json"
         /// ```
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public string[] Headers{ get; set; }
 
 

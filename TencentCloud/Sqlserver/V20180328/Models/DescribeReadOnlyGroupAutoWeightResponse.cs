@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReadOnlyGroupAutoWeightResponse : AbstractModel
+    public class DescribeReadOnlyGroupAutoWeightResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 只读组ID，格式如：mssqlro-3l3fgqn7
         /// </summary>
-        [JsonProperty("ReadOnlyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupId")]
         public string ReadOnlyGroupId{ get; set; }
 
         /// <summary>
         /// 只读组名称
         /// </summary>
-        [JsonProperty("ReadOnlyGroupName")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupName")]
         public string ReadOnlyGroupName{ get; set; }
 
         /// <summary>
         /// 只读组的地域ID，与主实例相同
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 只读组的可用区，与主实例相同
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 是否启动超时剔除功能，1-开启，0-不开启
         /// </summary>
-        [JsonProperty("IsOfflineDelay")]
+        [Newtonsoft.Json.JsonProperty("IsOfflineDelay")]
         public long? IsOfflineDelay{ get; set; }
 
         /// <summary>
         /// 启动超时剔除功能后，使用的超时阈值(秒)
         /// </summary>
-        [JsonProperty("ReadOnlyMaxDelayTime")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyMaxDelayTime")]
         public long? ReadOnlyMaxDelayTime{ get; set; }
 
         /// <summary>
         /// 启动超时剔除功能后，至少只读组保留的只读副本数
         /// </summary>
-        [JsonProperty("MinReadOnlyInGroup")]
+        [Newtonsoft.Json.JsonProperty("MinReadOnlyInGroup")]
         public long? MinReadOnlyInGroup{ get; set; }
 
         /// <summary>
         /// 只读组vip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 只读组vport
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// 只读组在私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 只读组在私有网络子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 只读实例副本集合
         /// </summary>
-        [JsonProperty("ReadOnlyInstanceSet")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyInstanceSet")]
         public ReadOnlyInstance[] ReadOnlyInstanceSet{ get; set; }
 
         /// <summary>
         /// 只读组状态: 1-申请成功运行中，5-申请中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 主实例ID，形如mssql-sgeshe3th
         /// </summary>
-        [JsonProperty("MasterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("MasterInstanceId")]
         public string MasterInstanceId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

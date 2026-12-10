@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDevicePSKRequest : AbstractModel
+    public class UpdateDevicePSKRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品名
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 设备的psk
         /// </summary>
-        [JsonProperty("Psk")]
+        [Newtonsoft.Json.JsonProperty("Psk")]
         public string Psk{ get; set; }
 
 

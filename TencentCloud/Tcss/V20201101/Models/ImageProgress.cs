@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageProgress : AbstractModel
+    public class ImageProgress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像id
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 仓库类型
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// 镜像仓库地址
         /// </summary>
-        [JsonProperty("ImageRepoAddress")]
+        [Newtonsoft.Json.JsonProperty("ImageRepoAddress")]
         public string ImageRepoAddress{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 仓库名称
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 镜像tag
         /// </summary>
-        [JsonProperty("ImageTag")]
+        [Newtonsoft.Json.JsonProperty("ImageTag")]
         public string ImageTag{ get; set; }
 
         /// <summary>
         /// 镜像扫描状态
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public string ScanStatus{ get; set; }
 
         /// <summary>
         /// 镜像cve扫描进度
         /// </summary>
-        [JsonProperty("CveProgress")]
+        [Newtonsoft.Json.JsonProperty("CveProgress")]
         public ulong? CveProgress{ get; set; }
 
         /// <summary>
         /// 镜像敏感扫描进度
         /// </summary>
-        [JsonProperty("RiskProgress")]
+        [Newtonsoft.Json.JsonProperty("RiskProgress")]
         public ulong? RiskProgress{ get; set; }
 
         /// <summary>
         /// 镜像木马扫描进度
         /// </summary>
-        [JsonProperty("VirusProgress")]
+        [Newtonsoft.Json.JsonProperty("VirusProgress")]
         public ulong? VirusProgress{ get; set; }
 
 

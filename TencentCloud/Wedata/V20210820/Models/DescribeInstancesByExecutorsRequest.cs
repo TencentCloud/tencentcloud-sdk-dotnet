@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancesByExecutorsRequest : AbstractModel
+    public class DescribeInstancesByExecutorsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>执行资源组ID</p>
         /// </summary>
-        [JsonProperty("ExecutorGroupIdList")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupIdList")]
         public string[] ExecutorGroupIdList{ get; set; }
 
 

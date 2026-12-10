@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Tag : AbstractModel
+    public class Tag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 标签ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 更改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

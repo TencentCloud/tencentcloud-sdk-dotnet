@@ -17,203 +17,201 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollbackToNewClusterRequest : AbstractModel
+    public class RollbackToNewClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>回档时，传入源集群ID，用于查找源poolId</p>
         /// </summary>
-        [JsonProperty("OriginalClusterId")]
+        [Newtonsoft.Json.JsonProperty("OriginalClusterId")]
         public string OriginalClusterId{ get; set; }
 
         /// <summary>
         /// <p>所属VPC网络ID</p>
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// <p>所属子网ID</p>
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// <p>集群名称，长度小于64个字符，每个字符取值范围：大/小写字母，数字，特殊符号（&#39;-&#39;,&#39;_&#39;,&#39;.&#39;）</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>快照回档，表示snapshotId；时间点回档，表示queryId，为0，表示需要判断时间点是否有效</p>
         /// </summary>
-        [JsonProperty("RollbackId")]
+        [Newtonsoft.Json.JsonProperty("RollbackId")]
         public ulong? RollbackId{ get; set; }
 
         /// <summary>
         /// <p>时间点回档，指定时间；快照回档，快照时间</p>
         /// </summary>
-        [JsonProperty("ExpectTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectTime")]
         public string ExpectTime{ get; set; }
 
         /// <summary>
         /// <p>是否自动选择代金券 1是 0否 默认为0</p>
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public long? AutoVoucher{ get; set; }
 
         /// <summary>
         /// <p>集群创建需要绑定的tag数组信息</p>
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public Tag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// <p>Db类型<br>当DbType为MYSQL时可选(默认NORMAL)：</p><li>NORMAL</li><li>SERVERLESS</li>
         /// </summary>
-        [JsonProperty("DbMode")]
+        [Newtonsoft.Json.JsonProperty("DbMode")]
         public string DbMode{ get; set; }
 
         /// <summary>
         /// <p>当DbMode为SEVERLESS时必填<br>cpu最小值，可选范围参考DescribeServerlessInstanceSpecs接口返回</p>
         /// </summary>
-        [JsonProperty("MinCpu")]
+        [Newtonsoft.Json.JsonProperty("MinCpu")]
         public float? MinCpu{ get; set; }
 
         /// <summary>
         /// <p>当DbMode为SEVERLESS时必填：<br>cpu最大值，可选范围参考DescribeServerlessInstanceSpecs接口返回</p>
         /// </summary>
-        [JsonProperty("MaxCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxCpu")]
         public float? MaxCpu{ get; set; }
 
         /// <summary>
         /// <p>当DbMode为SEVERLESS时，指定集群是否自动暂停，可选范围</p><li>yes</li><li>no</li>默认值:yes
         /// </summary>
-        [JsonProperty("AutoPause")]
+        [Newtonsoft.Json.JsonProperty("AutoPause")]
         public string AutoPause{ get; set; }
 
         /// <summary>
         /// <p>当DbMode为SEVERLESS时，指定集群自动暂停的延迟，单位秒，可选范围[600,691200]<br>默认值:600</p>
         /// </summary>
-        [JsonProperty("AutoPauseDelay")]
+        [Newtonsoft.Json.JsonProperty("AutoPauseDelay")]
         public long? AutoPauseDelay{ get; set; }
 
         /// <summary>
         /// <p>安全组id数组</p>
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// <p>告警策略Id数组</p>
         /// </summary>
-        [JsonProperty("AlarmPolicyIds")]
+        [Newtonsoft.Json.JsonProperty("AlarmPolicyIds")]
         public string[] AlarmPolicyIds{ get; set; }
 
         /// <summary>
         /// <p>参数数组，暂时支持character_set_server （utf8｜latin1｜gbk｜utf8mb4） ，lower_case_table_names，1-大小写不敏感，0-大小写敏感</p>
         /// </summary>
-        [JsonProperty("ClusterParams")]
+        [Newtonsoft.Json.JsonProperty("ClusterParams")]
         public ParamItem[] ClusterParams{ get; set; }
 
         /// <summary>
         /// <p>参数模板ID，可以通过查询参数模板信息DescribeParamTemplates获得参数模板ID</p>
         /// </summary>
-        [JsonProperty("ParamTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ParamTemplateId")]
         public long? ParamTemplateId{ get; set; }
 
         /// <summary>
         /// <p>实例初始化配置信息，主要用于购买集群时选不同规格实例</p>
         /// </summary>
-        [JsonProperty("InstanceInitInfos")]
+        [Newtonsoft.Json.JsonProperty("InstanceInitInfos")]
         public InstanceInitInfo[] InstanceInitInfos{ get; set; }
 
         /// <summary>
         /// <p>0-下单并支付 1-下单</p>
         /// </summary>
-        [JsonProperty("DealMode")]
+        [Newtonsoft.Json.JsonProperty("DealMode")]
         public long? DealMode{ get; set; }
 
         /// <summary>
         /// <p>计算节点付费模式：0-按量计费，1-预付费</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// <p>时间</p>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// <p>单位</p>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// <p>回档库信息</p>
         /// </summary>
-        [JsonProperty("RollbackDatabases")]
+        [Newtonsoft.Json.JsonProperty("RollbackDatabases")]
         public RollbackDatabase[] RollbackDatabases{ get; set; }
 
         /// <summary>
         /// <p>回档表信息</p>
         /// </summary>
-        [JsonProperty("RollbackTables")]
+        [Newtonsoft.Json.JsonProperty("RollbackTables")]
         public RollbackTable[] RollbackTables{ get; set; }
 
         /// <summary>
         /// <p>原ro实例信息</p>
         /// </summary>
-        [JsonProperty("OriginalROInstanceList")]
+        [Newtonsoft.Json.JsonProperty("OriginalROInstanceList")]
         public string[] OriginalROInstanceList{ get; set; }
 
         /// <summary>
         /// <p>项目id</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>是否开启归档，可选范围<li>yes</li><li>no</li>默认值:yes</p>
         /// </summary>
-        [JsonProperty("AutoArchive")]
+        [Newtonsoft.Json.JsonProperty("AutoArchive")]
         public string AutoArchive{ get; set; }
 
         /// <summary>
         /// <p>是否从保存备份中恢复</p>
         /// </summary>
-        [JsonProperty("FromSaveBackup")]
+        [Newtonsoft.Json.JsonProperty("FromSaveBackup")]
         public bool? FromSaveBackup{ get; set; }
 
         /// <summary>
         /// <p>同步方式。可选值：async、semisync、sync，默认异步。</p>
         /// </summary>
-        [JsonProperty("SyncWay")]
+        [Newtonsoft.Json.JsonProperty("SyncWay")]
         public string SyncWay{ get; set; }
 
         /// <summary>
         /// <p>半同步超时时间，单位ms。为保证业务稳定性，半同步复制存在退化逻辑，当主可用区集群在等待备可用区集群确认事务时若超过该超时时间，复制方式将降为异步复制。</p><p>取值范围：[1000, 4294967295]</p><p>单位：毫秒</p><p>默认值：10000</p>
         /// </summary>
-        [JsonProperty("SemiSyncTimeout")]
+        [Newtonsoft.Json.JsonProperty("SemiSyncTimeout")]
         public long? SemiSyncTimeout{ get; set; }
 
         /// <summary>
         /// <p>备可用区</p>
         /// </summary>
-        [JsonProperty("SlaveZone")]
+        [Newtonsoft.Json.JsonProperty("SlaveZone")]
         public string SlaveZone{ get; set; }
 
 

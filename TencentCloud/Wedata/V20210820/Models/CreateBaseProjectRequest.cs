@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBaseProjectRequest : AbstractModel
+    public class CreateBaseProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目信息
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public BaseProject Project{ get; set; }
 
 

@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SuperNodePodListItem : AbstractModel
+    public class SuperNodePodListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// pod名称
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// podIP
         /// </summary>
-        [JsonProperty("PodIP")]
+        [Newtonsoft.Json.JsonProperty("PodIP")]
         public string PodIP{ get; set; }
 
         /// <summary>
         /// 节点唯一id
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
         /// <summary>
         /// 运行状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// cpu需求核数
         /// </summary>
-        [JsonProperty("CpuRequest")]
+        [Newtonsoft.Json.JsonProperty("CpuRequest")]
         public long? CpuRequest{ get; set; }
 
         /// <summary>
         /// cpu限制核数
         /// </summary>
-        [JsonProperty("CpuLimit")]
+        [Newtonsoft.Json.JsonProperty("CpuLimit")]
         public long? CpuLimit{ get; set; }
 
         /// <summary>
         /// 内存需求大小
         /// </summary>
-        [JsonProperty("MemRequest")]
+        [Newtonsoft.Json.JsonProperty("MemRequest")]
         public long? MemRequest{ get; set; }
 
         /// <summary>
         /// 内存限制大小
         /// </summary>
-        [JsonProperty("MemLimit")]
+        [Newtonsoft.Json.JsonProperty("MemLimit")]
         public long? MemLimit{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 工作负载名称
         /// </summary>
-        [JsonProperty("DeploymentName")]
+        [Newtonsoft.Json.JsonProperty("DeploymentName")]
         public string DeploymentName{ get; set; }
 
         /// <summary>
         /// 工作负载id
         /// </summary>
-        [JsonProperty("DeploymentID")]
+        [Newtonsoft.Json.JsonProperty("DeploymentID")]
         public string DeploymentID{ get; set; }
 
         /// <summary>
         /// 启动时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 关联容器个数
         /// </summary>
-        [JsonProperty("RelateContainerCount")]
+        [Newtonsoft.Json.JsonProperty("RelateContainerCount")]
         public ulong? RelateContainerCount{ get; set; }
 
         /// <summary>
         /// 运行时间
         /// </summary>
-        [JsonProperty("RunningTime")]
+        [Newtonsoft.Json.JsonProperty("RunningTime")]
         public string RunningTime{ get; set; }
 
         /// <summary>
         /// PodUid
         /// </summary>
-        [JsonProperty("PodUid")]
+        [Newtonsoft.Json.JsonProperty("PodUid")]
         public string PodUid{ get; set; }
 
         /// <summary>
         /// 计费核数
         /// </summary>
-        [JsonProperty("ChargeCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("ChargeCoresCnt")]
         public ulong? ChargeCoresCnt{ get; set; }
 
         /// <summary>
         /// 防护状态
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public string DefendStatus{ get; set; }
 
 

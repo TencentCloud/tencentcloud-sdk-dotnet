@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewItem : AbstractModel
+    public class OverviewItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>图表类型（与请求中的 ChartTypes 对应）</p>
         /// </summary>
-        [JsonProperty("ChartType")]
+        [Newtonsoft.Json.JsonProperty("ChartType")]
         public string ChartType{ get; set; }
 
         /// <summary>
         /// <p>当前瞬时值（如 QPS=15.2、延迟=120.5ms、利用率=85.0%）。查询失败或无数据时为 null</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
 

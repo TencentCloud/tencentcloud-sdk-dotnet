@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageIllegalDetect : AbstractModel
+    public class ImageIllegalDetect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,31 +27,31 @@ namespace TencentCloud.Cms.V20190321.Models
         /// 100：正常 
         /// 20006：涉毒违法
         /// </summary>
-        [JsonProperty("EvilType")]
+        [Newtonsoft.Json.JsonProperty("EvilType")]
         public long? EvilType{ get; set; }
 
         /// <summary>
         /// 处置判定 0：正常 1：可疑
         /// </summary>
-        [JsonProperty("HitFlag")]
+        [Newtonsoft.Json.JsonProperty("HitFlag")]
         public long? HitFlag{ get; set; }
 
         /// <summary>
         /// 关键词明细
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
         /// <summary>
         /// 违法标签：返回违法特征中文描述，如赌桌，枪支
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string[] Labels{ get; set; }
 
         /// <summary>
         /// 违法分：分值范围 0-100，分数越高违法倾向越明显
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
 

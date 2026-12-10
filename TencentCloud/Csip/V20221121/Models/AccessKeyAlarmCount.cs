@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyAlarmCount : AbstractModel
+    public class AccessKeyAlarmCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问密钥的ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 访问密钥
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// 告警数量
         /// </summary>
-        [JsonProperty("AlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmCount")]
         public long? AlarmCount{ get; set; }
 
         /// <summary>
         /// 访问密钥状态 0 禁用 1 已启用 2 已删除
         /// </summary>
-        [JsonProperty("AccessKeyStatus")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyStatus")]
         public long? AccessKeyStatus{ get; set; }
 
         /// <summary>
         /// AK创建时间
         /// </summary>
-        [JsonProperty("AccessKeyCreateTime")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyCreateTime")]
         public string AccessKeyCreateTime{ get; set; }
 
         /// <summary>
         /// AK最后使用时间，从未使用过则返回“-”
         /// </summary>
-        [JsonProperty("LastAccessTime")]
+        [Newtonsoft.Json.JsonProperty("LastAccessTime")]
         public string LastAccessTime{ get; set; }
 
 

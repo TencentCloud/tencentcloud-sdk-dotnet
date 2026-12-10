@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryString : AbstractModel
+    public class QueryString : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：是；</li>
         /// <li>off：否。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>includeCustom：使用部分url参数；</li>
         /// <li>excludeCustom：排除部分url参数。</li>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 使用/排除的url参数数组。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }
 
 

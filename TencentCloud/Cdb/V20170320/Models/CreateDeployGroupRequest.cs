@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeployGroupRequest : AbstractModel
+    public class CreateDeployGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 置放群组名称，最长不能超过60个字符。
         /// </summary>
-        [JsonProperty("DeployGroupName")]
+        [Newtonsoft.Json.JsonProperty("DeployGroupName")]
         public string DeployGroupName{ get; set; }
 
         /// <summary>
         /// 置放群组描述，最长不能超过200个字符。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 置放群组的亲和性策略，目前仅支持取值为1，策略1表示同台物理机上限制实例的个数。
         /// </summary>
-        [JsonProperty("Affinity")]
+        [Newtonsoft.Json.JsonProperty("Affinity")]
         public long?[] Affinity{ get; set; }
 
         /// <summary>
         /// 置放群组亲和性策略1中同台物理机上实例的限制个数。
         /// </summary>
-        [JsonProperty("LimitNum")]
+        [Newtonsoft.Json.JsonProperty("LimitNum")]
         public long? LimitNum{ get; set; }
 
         /// <summary>
         /// 置放群组机型属性，可选参数：SH12+SH02、TS85。
         /// </summary>
-        [JsonProperty("DevClass")]
+        [Newtonsoft.Json.JsonProperty("DevClass")]
         public string[] DevClass{ get; set; }
 
 

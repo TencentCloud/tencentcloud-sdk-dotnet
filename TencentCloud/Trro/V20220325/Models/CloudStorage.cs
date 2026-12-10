@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudStorage : AbstractModel
+    public class CloudStorage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Trro.V20220325.Models
         /// 【注意】目前第三方云存储仅支持AWS，更多第三方云存储陆续支持中
         /// 示例值：0
         /// </summary>
-        [JsonProperty("Vendor")]
+        [Newtonsoft.Json.JsonProperty("Vendor")]
         public long? Vendor{ get; set; }
 
         /// <summary>
@@ -41,33 +39,33 @@ namespace TencentCloud.Trro.V20220325.Models
         /// AWS S3[地域信息]（https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html#concepts-regions）
         /// 示例值：ap-shanghai(cos, 具体参考云存储厂商支持的地域)
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 云存储桶名称。
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// 云存储的access_key账号信息。
         /// 若存储至腾讯云对象存储COS，请前往https://console.cloud.tencent.com/cam/capi 查看或创建，对应链接中密钥字段的SecretId值。
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// 云存储的secret_key账号信息。
         /// 若存储至腾讯云对象存储COS，请前往https://console.cloud.tencent.com/cam/capi 查看或创建，对应链接中密钥字段的SecretKey值。
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// 云存储bucket 的指定位置，由字符串数组组成。合法的字符串范围az,AZ,0~9,'_'和'-'，举个例子，录制文件xxx.m3u8在 ["prefix1", "prefix2"]作用下，会变成prefix1/prefix2/TaskId/xxx.m3u8。
         /// </summary>
-        [JsonProperty("FileNamePrefix")]
+        [Newtonsoft.Json.JsonProperty("FileNamePrefix")]
         public string[] FileNamePrefix{ get; set; }
 
 

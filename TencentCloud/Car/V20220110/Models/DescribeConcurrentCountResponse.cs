@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConcurrentCountResponse : AbstractModel
+    public class DescribeConcurrentCountResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 并发总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 并发运行数，包括预启动中的、已连接的、等待重连、清理恢复等所有非空闲的并发数，所以刷新项目或断开并发包的用户连接，都会影响到该值
         /// </summary>
-        [JsonProperty("Running")]
+        [Newtonsoft.Json.JsonProperty("Running")]
         public ulong? Running{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

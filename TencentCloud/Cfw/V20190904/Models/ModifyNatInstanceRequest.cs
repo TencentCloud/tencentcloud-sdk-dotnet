@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNatInstanceRequest : AbstractModel
+    public class ModifyNatInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>NAT防火墙实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>NAT防火墙实例ID</p>
         /// </summary>
-        [JsonProperty("NatInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NatInstanceId")]
         public string NatInstanceId{ get; set; }
 
 

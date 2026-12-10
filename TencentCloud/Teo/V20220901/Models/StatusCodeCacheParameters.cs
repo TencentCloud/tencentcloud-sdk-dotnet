@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatusCodeCacheParameters : AbstractModel
+    public class StatusCodeCacheParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态码缓存 TTL 。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusCodeCacheParams")]
+        [Newtonsoft.Json.JsonProperty("StatusCodeCacheParams")]
         public StatusCodeCacheParam[] StatusCodeCacheParams{ get; set; }
 
 

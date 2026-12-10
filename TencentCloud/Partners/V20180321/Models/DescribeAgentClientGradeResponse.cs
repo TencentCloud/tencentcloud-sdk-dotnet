@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentClientGradeResponse : AbstractModel
+    public class DescribeAgentClientGradeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审核状态：0待审核，1，已审核
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public ulong? AuditStatus{ get; set; }
 
         /// <summary>
         /// 实名认证状态：0，未实名认证，1实名认证
         /// </summary>
-        [JsonProperty("AuthState")]
+        [Newtonsoft.Json.JsonProperty("AuthState")]
         public ulong? AuthState{ get; set; }
 
         /// <summary>
         /// 客户级别
         /// </summary>
-        [JsonProperty("ClientGrade")]
+        [Newtonsoft.Json.JsonProperty("ClientGrade")]
         public string ClientGrade{ get; set; }
 
         /// <summary>
         /// 客户类型：1，个人；2，企业；3，其他
         /// </summary>
-        [JsonProperty("ClientType")]
+        [Newtonsoft.Json.JsonProperty("ClientType")]
         public ulong? ClientType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

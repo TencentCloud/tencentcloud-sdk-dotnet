@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDSPAAssessmentRiskLatestRequest : AbstractModel
+    public class ModifyDSPAAssessmentRiskLatestRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// dspa实例id
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 风险状态（waiting:待处理，processing:处理中，finished:已处理，ignored:已忽略）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 最新风险项Id
         /// </summary>
-        [JsonProperty("RiskLatestTableId")]
+        [Newtonsoft.Json.JsonProperty("RiskLatestTableId")]
         [System.Obsolete]
         public ulong? RiskLatestTableId{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// 处置人
         /// </summary>
-        [JsonProperty("ProcessPeople")]
+        [Newtonsoft.Json.JsonProperty("ProcessPeople")]
         public string ProcessPeople{ get; set; }
 
         /// <summary>
         /// 批量处理的列表
         /// </summary>
-        [JsonProperty("BathRiskIdList")]
+        [Newtonsoft.Json.JsonProperty("BathRiskIdList")]
         public long?[] BathRiskIdList{ get; set; }
 
 

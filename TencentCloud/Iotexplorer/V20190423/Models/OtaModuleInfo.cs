@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtaModuleInfo : AbstractModel
+    public class OtaModuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 模块名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductID")]
+        [Newtonsoft.Json.JsonProperty("ProductID")]
         public string ProductID{ get; set; }
 
         /// <summary>
         /// 模块类型
         /// </summary>
-        [JsonProperty("FwType")]
+        [Newtonsoft.Json.JsonProperty("FwType")]
         public string FwType{ get; set; }
 
         /// <summary>
         /// 是否系统内置升级包类型
         /// </summary>
-        [JsonProperty("IsBuildIn")]
+        [Newtonsoft.Json.JsonProperty("IsBuildIn")]
         public bool? IsBuildIn{ get; set; }
 
         /// <summary>
         /// 模块描述
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

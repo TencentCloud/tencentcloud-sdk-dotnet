@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoCloudRecordRes : AbstractModel
+    public class VideoCloudRecordRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录像信息总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 录像信息列表
         /// </summary>
-        [JsonProperty("RecordSet")]
+        [Newtonsoft.Json.JsonProperty("RecordSet")]
         public RecordInfo[] RecordSet{ get; set; }
 
 

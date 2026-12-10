@@ -17,275 +17,273 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SREInstance : AbstractModel
+    public class SREInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>版本号</p>
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// <p>状态, 枚举值:creating/create_fail/running/updating/update_fail/restarting/restart_fail/destroying/destroy_fail</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>规格ID</p>
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public string SpecId{ get; set; }
 
         /// <summary>
         /// <p>副本数</p>
         /// </summary>
-        [JsonProperty("Replica")]
+        [Newtonsoft.Json.JsonProperty("Replica")]
         public long? Replica{ get; set; }
 
         /// <summary>
         /// <p>类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Vpc iD</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网ID</p>
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// <p>是否开启持久化存储</p>
         /// </summary>
-        [JsonProperty("EnableStorage")]
+        [Newtonsoft.Json.JsonProperty("EnableStorage")]
         public bool? EnableStorage{ get; set; }
 
         /// <summary>
         /// <p>数据存储方式</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>云硬盘容量</p>
         /// </summary>
-        [JsonProperty("StorageCapacity")]
+        [Newtonsoft.Json.JsonProperty("StorageCapacity")]
         public long? StorageCapacity{ get; set; }
 
         /// <summary>
         /// <p>计费方式</p>
         /// </summary>
-        [JsonProperty("Paymode")]
+        [Newtonsoft.Json.JsonProperty("Paymode")]
         public string Paymode{ get; set; }
 
         /// <summary>
         /// <p>EKS集群的ID</p>
         /// </summary>
-        [JsonProperty("EKSClusterID")]
+        [Newtonsoft.Json.JsonProperty("EKSClusterID")]
         public string EKSClusterID{ get; set; }
 
         /// <summary>
         /// <p>集群创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>环境配置信息列表</p>
         /// </summary>
-        [JsonProperty("EnvInfos")]
+        [Newtonsoft.Json.JsonProperty("EnvInfos")]
         public EnvInfo[] EnvInfos{ get; set; }
 
         /// <summary>
         /// <p>引擎所在的区域</p>
         /// </summary>
-        [JsonProperty("EngineRegion")]
+        [Newtonsoft.Json.JsonProperty("EngineRegion")]
         public string EngineRegion{ get; set; }
 
         /// <summary>
         /// <p>注册引擎是否开启公网</p>
         /// </summary>
-        [JsonProperty("EnableInternet")]
+        [Newtonsoft.Json.JsonProperty("EnableInternet")]
         public bool? EnableInternet{ get; set; }
 
         /// <summary>
         /// <p>私有网络列表信息</p>
         /// </summary>
-        [JsonProperty("VpcInfos")]
+        [Newtonsoft.Json.JsonProperty("VpcInfos")]
         public VpcInfo[] VpcInfos{ get; set; }
 
         /// <summary>
         /// <p>服务治理相关信息列表</p>
         /// </summary>
-        [JsonProperty("ServiceGovernanceInfos")]
+        [Newtonsoft.Json.JsonProperty("ServiceGovernanceInfos")]
         public ServiceGovernanceInfo[] ServiceGovernanceInfos{ get; set; }
 
         /// <summary>
         /// <p>实例的标签信息</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public KVPair[] Tags{ get; set; }
 
         /// <summary>
         /// <p>引擎实例是否开启控制台公网访问地址</p>
         /// </summary>
-        [JsonProperty("EnableConsoleInternet")]
+        [Newtonsoft.Json.JsonProperty("EnableConsoleInternet")]
         public bool? EnableConsoleInternet{ get; set; }
 
         /// <summary>
         /// <p>引擎实例是否开启控制台内网访问地址</p>
         /// </summary>
-        [JsonProperty("EnableConsoleIntranet")]
+        [Newtonsoft.Json.JsonProperty("EnableConsoleIntranet")]
         public bool? EnableConsoleIntranet{ get; set; }
 
         /// <summary>
         /// <p>引擎实例是否展示参数配置页面</p>
         /// </summary>
-        [JsonProperty("ConfigInfoVisible")]
+        [Newtonsoft.Json.JsonProperty("ConfigInfoVisible")]
         public bool? ConfigInfoVisible{ get; set; }
 
         /// <summary>
         /// <p>引擎实例控制台默认密码</p>
         /// </summary>
-        [JsonProperty("ConsoleDefaultPwd")]
+        [Newtonsoft.Json.JsonProperty("ConsoleDefaultPwd")]
         public string ConsoleDefaultPwd{ get; set; }
 
         /// <summary>
         /// <p>交易付费类型，0后付费/1预付费</p>
         /// </summary>
-        [JsonProperty("TradeType")]
+        [Newtonsoft.Json.JsonProperty("TradeType")]
         public long? TradeType{ get; set; }
 
         /// <summary>
         /// <p>自动续费标记：0表示默认状态(用户未设置，即初始状态)， 1表示自动续费，2表示明确不自动续费</p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>预付费到期时间</p>
         /// </summary>
-        [JsonProperty("CurDeadline")]
+        [Newtonsoft.Json.JsonProperty("CurDeadline")]
         public string CurDeadline{ get; set; }
 
         /// <summary>
         /// <p>隔离开始时间</p>
         /// </summary>
-        [JsonProperty("IsolateTime")]
+        [Newtonsoft.Json.JsonProperty("IsolateTime")]
         public string IsolateTime{ get; set; }
 
         /// <summary>
         /// <p>实例地域相关的描述信息</p>
         /// </summary>
-        [JsonProperty("RegionInfos")]
+        [Newtonsoft.Json.JsonProperty("RegionInfos")]
         public DescribeInstanceRegionInfo[] RegionInfos{ get; set; }
 
         /// <summary>
         /// <p>所在EKS环境，分为common和yunti</p>
         /// </summary>
-        [JsonProperty("EKSType")]
+        [Newtonsoft.Json.JsonProperty("EKSType")]
         public string EKSType{ get; set; }
 
         /// <summary>
         /// <p>引擎的产品版本</p>
         /// </summary>
-        [JsonProperty("FeatureVersion")]
+        [Newtonsoft.Json.JsonProperty("FeatureVersion")]
         public string FeatureVersion{ get; set; }
 
         /// <summary>
         /// <p>引擎实例是否开启客户端内网访问地址</p>
         /// </summary>
-        [JsonProperty("EnableClientIntranet")]
+        [Newtonsoft.Json.JsonProperty("EnableClientIntranet")]
         public bool? EnableClientIntranet{ get; set; }
 
         /// <summary>
         /// <p>存储额外配置选项</p>
         /// </summary>
-        [JsonProperty("StorageOption")]
+        [Newtonsoft.Json.JsonProperty("StorageOption")]
         public StorageOption[] StorageOption{ get; set; }
 
         /// <summary>
         /// <p>Zookeeper的额外环境数据信息</p>
         /// </summary>
-        [JsonProperty("ZookeeperRegionInfo")]
+        [Newtonsoft.Json.JsonProperty("ZookeeperRegionInfo")]
         public ZookeeperRegionInfo ZookeeperRegionInfo{ get; set; }
 
         /// <summary>
         /// <p>部署架构</p>
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
         /// <summary>
         /// <p>全局属性</p>
         /// </summary>
-        [JsonProperty("GlobalType")]
+        [Newtonsoft.Json.JsonProperty("GlobalType")]
         public string GlobalType{ get; set; }
 
         /// <summary>
         /// <p>所属组类型</p>
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// <p>组id</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string[] GroupId{ get; set; }
 
         /// <summary>
         /// <p>是否为主地域</p>
         /// </summary>
-        [JsonProperty("IsMainRegion")]
+        [Newtonsoft.Json.JsonProperty("IsMainRegion")]
         public bool? IsMainRegion{ get; set; }
 
         /// <summary>
         /// <p>是否禁止变更</p>
         /// </summary>
-        [JsonProperty("MutationEnabled")]
+        [Newtonsoft.Json.JsonProperty("MutationEnabled")]
         public bool? MutationEnabled{ get; set; }
 
         /// <summary>
         /// <p>禁止限流</p>
         /// </summary>
-        [JsonProperty("MaxCapacityLimitEnabled")]
+        [Newtonsoft.Json.JsonProperty("MaxCapacityLimitEnabled")]
         public bool? MaxCapacityLimitEnabled{ get; set; }
 
         /// <summary>
         /// <p>维护窗口</p>
         /// </summary>
-        [JsonProperty("MaintenanceWindow")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceWindow")]
         public MaintenanceWindow[] MaintenanceWindow{ get; set; }
 
         /// <summary>
         /// <p>标签信息</p>
         /// </summary>
-        [JsonProperty("TagInfos")]
+        [Newtonsoft.Json.JsonProperty("TagInfos")]
         public InstanceTagInfo[] TagInfos{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordStreamData : AbstractModel
+    public class DescribeRecordStreamData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rtsp地址
         /// </summary>
-        [JsonProperty("RtspAddr")]
+        [Newtonsoft.Json.JsonProperty("RtspAddr")]
         public string RtspAddr{ get; set; }
 
         /// <summary>
         /// Rtmp地址
         /// </summary>
-        [JsonProperty("RtmpAddr")]
+        [Newtonsoft.Json.JsonProperty("RtmpAddr")]
         public string RtmpAddr{ get; set; }
 
         /// <summary>
         /// Hls地址
         /// </summary>
-        [JsonProperty("HlsAddr")]
+        [Newtonsoft.Json.JsonProperty("HlsAddr")]
         public string HlsAddr{ get; set; }
 
         /// <summary>
         /// Flv地址
         /// </summary>
-        [JsonProperty("FlvAddr")]
+        [Newtonsoft.Json.JsonProperty("FlvAddr")]
         public string FlvAddr{ get; set; }
 
         /// <summary>
         /// 流Id
         /// </summary>
-        [JsonProperty("StreamId")]
+        [Newtonsoft.Json.JsonProperty("StreamId")]
         public string StreamId{ get; set; }
 
 

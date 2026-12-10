@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindL4BackendsRequest : AbstractModel
+    public class BindL4BackendsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID，可通过接口DescribeLoadBalancers查询。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 四层监听器实例ID，可通过接口DescribeL4Listeners查询。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 待绑定的主机信息。可以绑定多个主机端口。目前一个四层监听器下面最多允许绑定255个主机端口。
         /// </summary>
-        [JsonProperty("BackendSet")]
+        [Newtonsoft.Json.JsonProperty("BackendSet")]
         public BindL4Backend[] BackendSet{ get; set; }
 
         /// <summary>
         /// 绑定类型。0：物理机 1：虚拟机 2：半托管机器
         /// </summary>
-        [JsonProperty("BindType")]
+        [Newtonsoft.Json.JsonProperty("BindType")]
         public long? BindType{ get; set; }
 
 

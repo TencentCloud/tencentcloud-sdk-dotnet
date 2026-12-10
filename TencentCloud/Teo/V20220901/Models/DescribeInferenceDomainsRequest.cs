@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInferenceDomainsRequest : AbstractModel
+    public class DescribeInferenceDomainsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>站点 ID。</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>推理服务 ID。</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>排序字段。</p><p>枚举值：</p><ul><li>CreateTime： 域名创建时间；</li><li>UpdateTime： 域名修改时间。</li></ul><p>默认值：CreateTime。</p>
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public string SortBy{ get; set; }
 
         /// <summary>
         /// <p>排序方式。</p><p>枚举值：</p><ul><li>Asc： 升序方式；</li><li>Desc： 降序方式。</li></ul><p>默认值：Desc。</p>
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
         /// <summary>
         /// <p>分页查询偏移量。</p><p>默认值：0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>分页查询限制数目。</p><p>默认值：20。</p><p>最大值：200。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

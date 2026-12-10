@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceConfigRule : AbstractModel
+    public class ComplianceConfigRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public ulong? RiskLevel{ get; set; }
 
         /// <summary>
         /// 规则状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigRuleId")]
+        [Newtonsoft.Json.JsonProperty("ConfigRuleId")]
         public string ConfigRuleId{ get; set; }
 
         /// <summary>
@@ -58,56 +56,56 @@ namespace TencentCloud.Config.V20220802.Models
         /// 不合规： 'NON_COMPLIANT'
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComplianceResult")]
+        [Newtonsoft.Json.JsonProperty("ComplianceResult")]
         public string ComplianceResult{ get; set; }
 
         /// <summary>
         /// 关键字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string[] Labels{ get; set; }
 
         /// <summary>
         /// 入参
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputParameter")]
+        [Newtonsoft.Json.JsonProperty("InputParameter")]
         public InputParameter[] InputParameter{ get; set; }
 
         /// <summary>
         /// 参数格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceCondition")]
+        [Newtonsoft.Json.JsonProperty("SourceCondition")]
         public SourceConditionForManage[] SourceCondition{ get; set; }
 
         /// <summary>
         /// 规则标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
         /// 创建方式 user、compliancePack、system
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateByType")]
+        [Newtonsoft.Json.JsonProperty("CreateByType")]
         public string CreateByType{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 参数描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ManageInputParameter")]
+        [Newtonsoft.Json.JsonProperty("ManageInputParameter")]
         public InputParameterForManage[] ManageInputParameter{ get; set; }
 
 

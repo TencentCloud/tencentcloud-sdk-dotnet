@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBlockRuleRequest : AbstractModel
+    public class ModifyBlockRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 待修改的封禁规则名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 包含表达式支持*（多个字符）和？（一个字符）
         /// </summary>
-        [JsonProperty("Include")]
+        [Newtonsoft.Json.JsonProperty("Include")]
         public string Include{ get; set; }
 
         /// <summary>
         /// 排除表达式支持*（多个字符）和？（一个字符），最多三条。
         /// </summary>
-        [JsonProperty("Excludes")]
+        [Newtonsoft.Json.JsonProperty("Excludes")]
         public string[] Excludes{ get; set; }
 
         /// <summary>
         /// 过期时间，毫秒级时间戳
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 备注，最长 128 字符
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

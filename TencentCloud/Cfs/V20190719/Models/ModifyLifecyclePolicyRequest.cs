@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLifecyclePolicyRequest : AbstractModel
+    public class ModifyLifecyclePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生命周期管理策略名称，中文/英文/数字/下划线/中划线的组合，不超过64个字符
         /// </summary>
-        [JsonProperty("LifecyclePolicyName")]
+        [Newtonsoft.Json.JsonProperty("LifecyclePolicyName")]
         public string LifecyclePolicyName{ get; set; }
 
         /// <summary>
         /// 生命周期管理策略关联的管理规则列表
         /// </summary>
-        [JsonProperty("LifecycleRules")]
+        [Newtonsoft.Json.JsonProperty("LifecycleRules")]
         public LifecycleRule[] LifecycleRules{ get; set; }
 
         /// <summary>
         /// 生命周期管理策略ID
         /// </summary>
-        [JsonProperty("LifecyclePolicyID")]
+        [Newtonsoft.Json.JsonProperty("LifecyclePolicyID")]
         public string LifecyclePolicyID{ get; set; }
 
 

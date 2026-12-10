@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelChatContentPart : AbstractModel
+    public class ModelChatContentPart : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内容类型</p><p>枚举值：</p><ul><li>text： 文本内容</li><li>input_image： 图片输入</li><li>input_video： 视频输入</li><li>input_audio： 音频输入</li><li>input_file： 文件输入</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>文本消息</p><p>Type=text 时必填</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>图片输入</p><p>Type=input_image 时必填</p>
         /// </summary>
-        [JsonProperty("InputImage")]
+        [Newtonsoft.Json.JsonProperty("InputImage")]
         public ModelChatInputImage InputImage{ get; set; }
 
         /// <summary>
         /// <p>视频输入</p><p>Type=input_video 时必填</p>
         /// </summary>
-        [JsonProperty("InputVideo")]
+        [Newtonsoft.Json.JsonProperty("InputVideo")]
         public ModelChatInputVideo InputVideo{ get; set; }
 
         /// <summary>
         /// <p>音频输入</p><p>Type=input_audio 时必填</p>
         /// </summary>
-        [JsonProperty("InputAudio")]
+        [Newtonsoft.Json.JsonProperty("InputAudio")]
         public ModelChatInputAudio InputAudio{ get; set; }
 
         /// <summary>
         /// <p>文件输入</p><p>Type=input_file 时必填</p>
         /// </summary>
-        [JsonProperty("InputFile")]
+        [Newtonsoft.Json.JsonProperty("InputFile")]
         public ModelChatInputFile InputFile{ get; set; }
 
 

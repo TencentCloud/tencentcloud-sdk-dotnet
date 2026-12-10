@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeInstanceRequest : AbstractModel
+    public class UpgradeInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 数据库CPU
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// 数据库内存，单位GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 升级类型：upgradeImmediate，upgradeInMaintain
         /// </summary>
-        [JsonProperty("UpgradeType")]
+        [Newtonsoft.Json.JsonProperty("UpgradeType")]
         public string UpgradeType{ get; set; }
 
         /// <summary>
@@ -53,43 +51,43 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// 1. common，通用型。
         /// 2. exclusive，独享型。
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 该参数已废弃
         /// </summary>
-        [JsonProperty("StorageLimit")]
+        [Newtonsoft.Json.JsonProperty("StorageLimit")]
         public ulong? StorageLimit{ get; set; }
 
         /// <summary>
         /// 是否自动选择代金券 1是 0否 默认为0
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public long? AutoVoucher{ get; set; }
 
         /// <summary>
         /// 该参数已废弃
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// 交易模式 0-下单并支付 1-下单
         /// </summary>
-        [JsonProperty("DealMode")]
+        [Newtonsoft.Json.JsonProperty("DealMode")]
         public long? DealMode{ get; set; }
 
         /// <summary>
         /// NormalUpgrade：普通变配，FastUpgrade：极速变配，若变配过程判断会造成闪断，变配流程会终止。
         /// </summary>
-        [JsonProperty("UpgradeMode")]
+        [Newtonsoft.Json.JsonProperty("UpgradeMode")]
         public string UpgradeMode{ get; set; }
 
         /// <summary>
         /// proxy同步升级
         /// </summary>
-        [JsonProperty("UpgradeProxy")]
+        [Newtonsoft.Json.JsonProperty("UpgradeProxy")]
         public UpgradeProxy UpgradeProxy{ get; set; }
 
 

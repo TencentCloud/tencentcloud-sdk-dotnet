@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncPrometheusTempRequest : AbstractModel
+    public class SyncPrometheusTempRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 同步目标
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public PrometheusTemplateSyncTarget[] Targets{ get; set; }
 
 

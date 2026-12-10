@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotToken : AbstractModel
+    public class BotToken : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 会话描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 会话id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 策略的开关状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// 会话位置
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// 会话key
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 会话匹配方式，前缀匹配、后缀匹配等
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 会话更新的时间戳
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// 场景列表，内容为空表示全部场景应用
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string[] Scene{ get; set; }
 
         /// <summary>
         /// 优先级
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// token有效性配置信息
         /// </summary>
-        [JsonProperty("TokenValidation")]
+        [Newtonsoft.Json.JsonProperty("TokenValidation")]
         public TokenValidation TokenValidation{ get; set; }
 
         /// <summary>
         /// 1表示开启了禁用嵌套功能
         /// </summary>
-        [JsonProperty("DisableMultiJson")]
+        [Newtonsoft.Json.JsonProperty("DisableMultiJson")]
         public ulong? DisableMultiJson{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RobotNoticeTitleColor : AbstractModel
+    public class RobotNoticeTitleColor : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>通知内容模版自定义标题颜色默认颜色</p>
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
         /// <summary>
         /// <p>通知内容模版自定义标题颜色规则，label 匹配设置颜色</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public RobotNoticeTitleColorRules[] Rules{ get; set; }
 
 

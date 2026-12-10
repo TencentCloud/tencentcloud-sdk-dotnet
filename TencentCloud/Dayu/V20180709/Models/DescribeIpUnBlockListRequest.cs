@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIpUnBlockListRequest : AbstractModel
+    public class DescribeIpUnBlockListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// IP（不为空时，进行IP过滤）
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 分页参数（不为空时，进行分页查询），此字段后面会弃用，请用Limit和Offset字段代替；
         /// </summary>
-        [JsonProperty("Paging")]
+        [Newtonsoft.Json.JsonProperty("Paging")]
         public Paging Paging{ get; set; }
 
         /// <summary>
         /// 一页条数，填0表示不分页
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 页起始偏移，取值为(页码-1)*一页条数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

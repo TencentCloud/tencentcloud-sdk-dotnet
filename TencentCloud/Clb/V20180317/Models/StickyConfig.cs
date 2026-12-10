@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StickyConfig : AbstractModel
+    public class StickyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启粘连路由</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>会话粘性的超时时间（秒），取值范围 180–21600。创建时默认为 1800；修改时若不设置该字段，则保留原有值。</p><p>取值范围：[180, 21600]</p><p>单位：秒</p><p>默认值：1800</p>
         /// </summary>
-        [JsonProperty("TimeoutSeconds")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSeconds")]
         public ulong? TimeoutSeconds{ get; set; }
 
 

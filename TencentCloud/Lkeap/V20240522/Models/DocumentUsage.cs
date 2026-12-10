@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocumentUsage : AbstractModel
+    public class DocumentUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文档拆分任务的页数
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 文档拆分任务消耗的总token数
         /// </summary>
-        [JsonProperty("TotalToken")]
+        [Newtonsoft.Json.JsonProperty("TotalToken")]
         [System.Obsolete]
         public long? TotalToken{ get; set; }
 
         /// <summary>
         /// 文档拆分任务消耗的总token数
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public long? TotalTokens{ get; set; }
 
         /// <summary>
         /// 拆分消耗的token数
         /// </summary>
-        [JsonProperty("SplitTokens")]
+        [Newtonsoft.Json.JsonProperty("SplitTokens")]
         public long? SplitTokens{ get; set; }
 
         /// <summary>
         /// mllm消耗的token数
         /// </summary>
-        [JsonProperty("MllmTokens")]
+        [Newtonsoft.Json.JsonProperty("MllmTokens")]
         public long? MllmTokens{ get; set; }
 
         /// <summary>
         /// 解析成功页数
         /// </summary>
-        [JsonProperty("SuccessPageNum")]
+        [Newtonsoft.Json.JsonProperty("SuccessPageNum")]
         public long? SuccessPageNum{ get; set; }
 
         /// <summary>
         /// 解析失败页数
         /// </summary>
-        [JsonProperty("FailPageNum")]
+        [Newtonsoft.Json.JsonProperty("FailPageNum")]
         public long? FailPageNum{ get; set; }
 
         /// <summary>
         /// 文件大小，单位：字节
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
 

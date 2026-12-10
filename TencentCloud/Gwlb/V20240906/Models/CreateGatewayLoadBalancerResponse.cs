@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGatewayLoadBalancerResponse : AbstractModel
+    public class CreateGatewayLoadBalancerResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>由网关负载均衡实例唯一 ID 组成的数组。<br>存在某些场景，如创建出现延迟时，此字段可能返回为空；此时可以根据接口返回的RequestId或DealName参数，通过<a href="https://cloud.tencent.com/document/api/1782/111700">DescribeTaskStatus</a>接口查询创建的资源ID。</p>
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
         /// <summary>
         /// <p>订单号。</p>
         /// </summary>
-        [JsonProperty("DealName")]
+        [Newtonsoft.Json.JsonProperty("DealName")]
         public string DealName{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

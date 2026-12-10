@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FieldMask : AbstractModel
+    public class FieldMask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>参数名称</p><p>参数格式：需要获取的指定字段路径</p>
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public string[] Paths{ get; set; }
 
 

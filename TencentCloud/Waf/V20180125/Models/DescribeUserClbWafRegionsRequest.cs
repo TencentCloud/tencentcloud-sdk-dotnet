@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserClbWafRegionsRequest : AbstractModel
+    public class DescribeUserClbWafRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量来源，不填默认clb。clb：负载均衡器，tsegw：云原生API网关，scf：云函数，apisix：腾讯云上其他网关
         /// </summary>
-        [JsonProperty("AlbType")]
+        [Newtonsoft.Json.JsonProperty("AlbType")]
         public string AlbType{ get; set; }
 
 

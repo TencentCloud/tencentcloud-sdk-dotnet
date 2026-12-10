@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EBPFCollectFilters : AbstractModel
+    public class EBPFCollectFilters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 进程名过滤
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public EBPFProcessNameFilter ProcessName{ get; set; }
 
         /// <summary>
         /// 目的端点过滤
         /// </summary>
-        [JsonProperty("DestEndpoint")]
+        [Newtonsoft.Json.JsonProperty("DestEndpoint")]
         public EBPFDestEndpointFilter DestEndpoint{ get; set; }
 
         /// <summary>
         /// DNS 过滤
         /// </summary>
-        [JsonProperty("DNS")]
+        [Newtonsoft.Json.JsonProperty("DNS")]
         public EBPFDNSFilter DNS{ get; set; }
 
 

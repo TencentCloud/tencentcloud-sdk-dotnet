@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOrderAttributeRequest : AbstractModel
+    public class ModifyOrderAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 授权类型 0 专业版-按量计费, 1专业版-包年包月 , 2 旗舰版-包年包月
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public ulong? LicenseType{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// alias 资源别名
         /// projectId 项目ID
         /// </summary>
-        [JsonProperty("AttrName")]
+        [Newtonsoft.Json.JsonProperty("AttrName")]
         public string AttrName{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// AttrName=alias时,任意字符串,最大字符15长度
         /// AttrName=projectId时,项目ID必须是真实存在的
         /// </summary>
-        [JsonProperty("AttrValue")]
+        [Newtonsoft.Json.JsonProperty("AttrValue")]
         public string AttrValue{ get; set; }
 
 

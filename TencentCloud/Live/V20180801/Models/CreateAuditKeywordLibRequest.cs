@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAuditKeywordLibRequest : AbstractModel
+    public class CreateAuditKeywordLibRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义词库名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>自定义词库名称描述。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>处理建议。<br>可取值：Review 疑似，Block 违规。</p>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// <p>匹配模式。<br>可取值：ExactMatch 精确匹配， FuzzyMatch 模糊匹配。</p>
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
 

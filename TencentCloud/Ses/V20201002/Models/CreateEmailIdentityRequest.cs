@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEmailIdentityRequest : AbstractModel
+    public class CreateEmailIdentityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>您的发信域名，建议使用三级以上域名。例如：mail.qcloud.com。</p>
         /// </summary>
-        [JsonProperty("EmailIdentity")]
+        [Newtonsoft.Json.JsonProperty("EmailIdentity")]
         public string EmailIdentity{ get; set; }
 
         /// <summary>
         /// <p>生成的dkim密钥长度。0:1024，1:2048</p>
         /// </summary>
-        [JsonProperty("DKIMOption")]
+        [Newtonsoft.Json.JsonProperty("DKIMOption")]
         public ulong? DKIMOption{ get; set; }
 
         /// <summary>
         /// <p>tag 标签</p>
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public TagList[] TagList{ get; set; }
 
 

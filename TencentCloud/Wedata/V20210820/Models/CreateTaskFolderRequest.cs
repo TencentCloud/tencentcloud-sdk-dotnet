@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTaskFolderRequest : AbstractModel
+    public class CreateTaskFolderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 文件夹名称
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
         /// <summary>
         /// 工作流ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 父文件夹ID
         /// </summary>
-        [JsonProperty("ParentFolderId")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderId")]
         public string ParentFolderId{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// TI_ONE：TI-ONE机器学习
         /// ACROSS_WORKFLOWS：跨工作流
         /// </summary>
-        [JsonProperty("TaskNodeType")]
+        [Newtonsoft.Json.JsonProperty("TaskNodeType")]
         public string TaskNodeType{ get; set; }
 
 

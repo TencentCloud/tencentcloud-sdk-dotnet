@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAssetImageRegistryScanTaskRequest : AbstractModel
+    public class CreateAssetImageRegistryScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否扫描全部镜像</p>
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         public bool? All{ get; set; }
 
         /// <summary>
         /// <p>扫描的镜像列表</p>
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public ImageInfo[] Images{ get; set; }
 
         /// <summary>
         /// <p>扫描类型数组</p>
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string[] ScanType{ get; set; }
 
         /// <summary>
         /// <p>扫描的镜像列表</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong?[] Id{ get; set; }
 
         /// <summary>
         /// <p>过滤条件</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AssetFilters[] Filters{ get; set; }
 
         /// <summary>
         /// <p>不需要扫描的镜像列表, 与Filters配合使用</p>
         /// </summary>
-        [JsonProperty("ExcludeImageList")]
+        [Newtonsoft.Json.JsonProperty("ExcludeImageList")]
         public ulong?[] ExcludeImageList{ get; set; }
 
         /// <summary>
         /// <p>是否仅扫描各repository最新版的镜像, 与Filters配合使用</p>
         /// </summary>
-        [JsonProperty("OnlyScanLatest")]
+        [Newtonsoft.Json.JsonProperty("OnlyScanLatest")]
         public bool? OnlyScanLatest{ get; set; }
 
         /// <summary>
         /// <p>任务超时时长</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
 

@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceConfigLicense : AbstractModel
+    public class DescribeResourceConfigLicense : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 功能
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Function")]
+        [Newtonsoft.Json.JsonProperty("Function")]
         public DescribeResourceConfigLicenseFunction[] Function{ get; set; }
 
         /// <summary>
         /// 资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public DescribeResourceConfigLicenseResource[] Resource{ get; set; }
 
         /// <summary>
         /// utc时间 单位秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// utc时间 单位秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Countdown")]
+        [Newtonsoft.Json.JsonProperty("Countdown")]
         public ulong? Countdown{ get; set; }
 
         /// <summary>
         /// 规格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
 

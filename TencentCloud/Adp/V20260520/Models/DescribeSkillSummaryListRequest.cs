@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSkillSummaryListRequest : AbstractModel
+    public class DescribeSkillSummaryListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间ID，必填
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// 仅查询当前用户收藏的 Skill
         /// </summary>
-        [JsonProperty("FavoriteOnly")]
+        [Newtonsoft.Json.JsonProperty("FavoriteOnly")]
         public bool? FavoriteOnly{ get; set; }
 
         /// <summary>
@@ -56,25 +54,25 @@ namespace TencentCloud.Adp.V20260520.Models
         ///    当前仅支持占位符 "$self",表示仅返回当前调用者创建的 Skill
         ///    后续如需扩展为指定身份,再在此处追加约定
         /// </summary>
-        [JsonProperty("FilterList")]
+        [Newtonsoft.Json.JsonProperty("FilterList")]
         public Filter[] FilterList{ get; set; }
 
         /// <summary>
         /// 页码，从 0 开始
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页数量，最大值 100
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 名称/展示名称模糊搜索
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageStrategySingle : AbstractModel
+    public class StorageStrategySingle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,21 +28,21 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// - tiered：分级存储
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetentionType")]
+        [Newtonsoft.Json.JsonProperty("RetentionType")]
         public string RetentionType{ get; set; }
 
         /// <summary>
         /// 备份保留天数，取值范围为 7 - 3650。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("RetentionPeriod")]
         public long? RetentionPeriod{ get; set; }
 
         /// <summary>
         /// 分级存储策略。RetentionType 为 tiered 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TieredStrategy")]
+        [Newtonsoft.Json.JsonProperty("TieredStrategy")]
         public StorageTieredStrategy TieredStrategy{ get; set; }
 
 

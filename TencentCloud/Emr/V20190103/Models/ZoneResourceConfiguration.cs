@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneResourceConfiguration : AbstractModel
+    public class ZoneResourceConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络相关信息配置。通过该参数可以指定私有网络的ID，子网ID等信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VirtualPrivateCloud")]
+        [Newtonsoft.Json.JsonProperty("VirtualPrivateCloud")]
         public VirtualPrivateCloud VirtualPrivateCloud{ get; set; }
 
         /// <summary>
         /// 实例所在的位置。通过该参数可以指定实例所属可用区，所属项目等属性。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// 所有节点资源的规格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AllNodeResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("AllNodeResourceSpec")]
         public AllNodeResourceSpec AllNodeResourceSpec{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Emr.V20190103.Models
         ///   <li>standby</li>
         ///   <li>third-party</li>
         /// </summary>
-        [JsonProperty("ZoneTag")]
+        [Newtonsoft.Json.JsonProperty("ZoneTag")]
         public string ZoneTag{ get; set; }
 
 

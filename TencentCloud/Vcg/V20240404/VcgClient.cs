@@ -18,25 +18,22 @@
 namespace TencentCloud.Vcg.V20240404
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Vcg.V20240404.Models;
 
-   public class VcgClient : AbstractClient{
+   public class VcgClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "vcg.tencentcloudapi.com";
        private const string version = "2024-04-04";
-       private const string sdkVersion = "SDK_NET_3.0.1273";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public VcgClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public VcgClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Vcg.V20240404
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public VcgClient(Credential credential, string region, ClientProfile profile)
+        public VcgClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;

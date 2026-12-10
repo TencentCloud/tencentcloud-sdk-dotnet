@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUnitNamespacesRequest : AbstractModel
+    public class CreateUnitNamespacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关实体ID
         /// </summary>
-        [JsonProperty("GatewayInstanceId")]
+        [Newtonsoft.Json.JsonProperty("GatewayInstanceId")]
         public string GatewayInstanceId{ get; set; }
 
         /// <summary>
         /// 单元化命名空间对象列表
         /// </summary>
-        [JsonProperty("UnitNamespaceList")]
+        [Newtonsoft.Json.JsonProperty("UnitNamespaceList")]
         public UnitNamespace[] UnitNamespaceList{ get; set; }
 
 

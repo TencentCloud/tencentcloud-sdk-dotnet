@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperationInfo : AbstractModel
+    public class OperationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 初始化按钮的控制信息
         /// </summary>
-        [JsonProperty("Init")]
+        [Newtonsoft.Json.JsonProperty("Init")]
         public OperationInfoDetail Init{ get; set; }
 
         /// <summary>
         /// 添加实例按钮的控制信息
         /// </summary>
-        [JsonProperty("AddInstance")]
+        [Newtonsoft.Json.JsonProperty("AddInstance")]
         public OperationInfoDetail AddInstance{ get; set; }
 
         /// <summary>
         /// 销毁机器的控制信息
         /// </summary>
-        [JsonProperty("Destroy")]
+        [Newtonsoft.Json.JsonProperty("Destroy")]
         public OperationInfoDetail Destroy{ get; set; }
 
 

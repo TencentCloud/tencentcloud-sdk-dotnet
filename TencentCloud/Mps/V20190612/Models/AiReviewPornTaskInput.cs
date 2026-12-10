@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiReviewPornTaskInput : AbstractModel
+    public class AiReviewPornTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 鉴黄模板 ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
 

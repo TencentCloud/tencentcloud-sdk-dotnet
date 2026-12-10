@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowVideo : AbstractModel
+    public class FlowVideo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 帧率。
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
         /// 码率，单位是bps。
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public long? Rate{ get; set; }
 
         /// <summary>
         /// 音频Pid。
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTableStatusRequest : AbstractModel
+    public class DescribeTableStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EdgeId值两个vpc间的边id vpc填Edgeid，不要填Area；
         /// </summary>
-        [JsonProperty("EdgeId")]
+        [Newtonsoft.Json.JsonProperty("EdgeId")]
         public string EdgeId{ get; set; }
 
         /// <summary>
         /// 状态值，0：检查表的状态 确实只有一个默认值
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Nat所在地域 NAT填Area，不要填Edgeid；
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 方向，0：出站，1：入站 默认值为 0
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
 

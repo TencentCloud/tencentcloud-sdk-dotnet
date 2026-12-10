@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModifyTypeRequest : AbstractModel
+    public class DescribeModifyTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ckafka集群实例Id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>升配后的带宽，单位mb</p>
         /// </summary>
-        [JsonProperty("BandWidth")]
+        [Newtonsoft.Json.JsonProperty("BandWidth")]
         public long? BandWidth{ get; set; }
 
         /// <summary>
         /// <p>升配后的磁盘，单位G</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// <p>磁盘类型，例如 CLOUD_PREMIUM</p>
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// <p>分区数量</p>
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public long? Partition{ get; set; }
 
         /// <summary>
         /// <p>topic数量</p>
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public long? Topic{ get; set; }
 
         /// <summary>
         /// <p>实例类型例如 sp_ckafka_profession</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>变配入口</p>
         /// </summary>
-        [JsonProperty("ModifyEntry")]
+        [Newtonsoft.Json.JsonProperty("ModifyEntry")]
         public string ModifyEntry{ get; set; }
 
         /// <summary>
         /// <p>是否可用区变更  false: 非可用区变更  true: 可用区变更  默认false</p>
         /// </summary>
-        [JsonProperty("ModifyZone")]
+        [Newtonsoft.Json.JsonProperty("ModifyZone")]
         public bool? ModifyZone{ get; set; }
 
 

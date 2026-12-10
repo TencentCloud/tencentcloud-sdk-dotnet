@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetSyncStatus : AbstractModel
+    public class AssetSyncStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 上一次同步完成的时间
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
         /// <summary>
         /// 上一次同步的结果。 0 - 从未进行, 1 - 成功， 2 - 失败
         /// </summary>
-        [JsonProperty("LastStatus")]
+        [Newtonsoft.Json.JsonProperty("LastStatus")]
         public ulong? LastStatus{ get; set; }
 
         /// <summary>
         /// 同步任务是否正在进行中
         /// </summary>
-        [JsonProperty("InProcess")]
+        [Newtonsoft.Json.JsonProperty("InProcess")]
         public bool? InProcess{ get; set; }
 
 

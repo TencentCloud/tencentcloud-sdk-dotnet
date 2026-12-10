@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupDownloadRestrictionResponse : AbstractModel
+    public class DescribeBackupDownloadRestrictionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// -  LimitOnlyIntranet：仅腾讯云自动分配的内网地址可下载备份文件。
         /// - Customize：指用户自定义的私有网络可下载备份文件。
         /// </summary>
-        [JsonProperty("LimitType")]
+        [Newtonsoft.Json.JsonProperty("LimitType")]
         public string LimitType{ get; set; }
 
         /// <summary>
         /// 该参数仅支持输入 In，表示自定义的**LimitVpc**可以下载备份文件。
         /// </summary>
-        [JsonProperty("VpcComparisonSymbol")]
+        [Newtonsoft.Json.JsonProperty("VpcComparisonSymbol")]
         public string VpcComparisonSymbol{ get; set; }
 
         /// <summary>
@@ -46,25 +44,25 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - In: 自定义的 IP 地址可以下载。
         /// - NotIn: 自定义的 IP 不可以下载。
         /// </summary>
-        [JsonProperty("IpComparisonSymbol")]
+        [Newtonsoft.Json.JsonProperty("IpComparisonSymbol")]
         public string IpComparisonSymbol{ get; set; }
 
         /// <summary>
         /// 自定义的可下载备份文件的 VPC ID。当参数**LimitType**为**Customize **时，显示该参数。
         /// </summary>
-        [JsonProperty("LimitVpc")]
+        [Newtonsoft.Json.JsonProperty("LimitVpc")]
         public BackupLimitVpcItem[] LimitVpc{ get; set; }
 
         /// <summary>
         /// 自定义的可下载备份文件的 VPC IP 地址。当参数**LimitType**为**Customize **时，显示该参数。
         /// </summary>
-        [JsonProperty("LimitIp")]
+        [Newtonsoft.Json.JsonProperty("LimitIp")]
         public string[] LimitIp{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

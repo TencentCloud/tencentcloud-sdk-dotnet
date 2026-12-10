@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClbListenerListInfo : AbstractModel
+    public class ClbListenerListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器id
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 监听器名称
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// 负载均衡Id
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 负载均衡名称
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 负载均衡ip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("VPort")]
+        [Newtonsoft.Json.JsonProperty("VPort")]
         public long? VPort{ get; set; }
 
         /// <summary>
         /// 区域
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 私有网络id
         /// </summary>
-        [JsonProperty("NumericalVpcId")]
+        [Newtonsoft.Json.JsonProperty("NumericalVpcId")]
         public long? NumericalVpcId{ get; set; }
 
         /// <summary>
         /// 负载均衡类型
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
         /// <summary>
         /// 监听器域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 负载均衡域名
         /// </summary>
-        [JsonProperty("LoadBalancerDomain")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerDomain")]
         public string LoadBalancerDomain{ get; set; }
 
 

@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VehicleInvoiceInfo : AbstractModel
+    public class VehicleInvoiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>车辆类型</p>
         /// </summary>
-        [JsonProperty("CarType")]
+        [Newtonsoft.Json.JsonProperty("CarType")]
         public string CarType{ get; set; }
 
         /// <summary>
         /// <p>厂牌型号</p>
         /// </summary>
-        [JsonProperty("PlateModel")]
+        [Newtonsoft.Json.JsonProperty("PlateModel")]
         public string PlateModel{ get; set; }
 
         /// <summary>
         /// <p>产地</p>
         /// </summary>
-        [JsonProperty("ProduceAddress")]
+        [Newtonsoft.Json.JsonProperty("ProduceAddress")]
         public string ProduceAddress{ get; set; }
 
         /// <summary>
         /// <p>合格证号</p>
         /// </summary>
-        [JsonProperty("CertificateNo")]
+        [Newtonsoft.Json.JsonProperty("CertificateNo")]
         public string CertificateNo{ get; set; }
 
         /// <summary>
         /// <p>进口证明书号</p>
         /// </summary>
-        [JsonProperty("ImportNo")]
+        [Newtonsoft.Json.JsonProperty("ImportNo")]
         public string ImportNo{ get; set; }
 
         /// <summary>
         /// <p>LSVCA2NP9HN0xxxxx</p>
         /// </summary>
-        [JsonProperty("VinNo")]
+        [Newtonsoft.Json.JsonProperty("VinNo")]
         public string VinNo{ get; set; }
 
         /// <summary>
         /// <p>完税证书号</p>
         /// </summary>
-        [JsonProperty("PayTaxesNo")]
+        [Newtonsoft.Json.JsonProperty("PayTaxesNo")]
         public string PayTaxesNo{ get; set; }
 
         /// <summary>
         /// <p>吨位</p>
         /// </summary>
-        [JsonProperty("Tonnage")]
+        [Newtonsoft.Json.JsonProperty("Tonnage")]
         public string Tonnage{ get; set; }
 
         /// <summary>
         /// <p>限乘人数</p>
         /// </summary>
-        [JsonProperty("LimitCount")]
+        [Newtonsoft.Json.JsonProperty("LimitCount")]
         public string LimitCount{ get; set; }
 
         /// <summary>
         /// <p>发动机号码</p>
         /// </summary>
-        [JsonProperty("EngineNo")]
+        [Newtonsoft.Json.JsonProperty("EngineNo")]
         public string EngineNo{ get; set; }
 
         /// <summary>
         /// <p>商检单号</p>
         /// </summary>
-        [JsonProperty("BizCheckFormNo")]
+        [Newtonsoft.Json.JsonProperty("BizCheckFormNo")]
         public string BizCheckFormNo{ get; set; }
 
         /// <summary>
         /// <p>主管税务机关代码</p>
         /// </summary>
-        [JsonProperty("TaxtationOrgCode")]
+        [Newtonsoft.Json.JsonProperty("TaxtationOrgCode")]
         public string TaxtationOrgCode{ get; set; }
 
         /// <summary>
         /// <p>主管税务机关名称</p>
         /// </summary>
-        [JsonProperty("TaxtationOrgName")]
+        [Newtonsoft.Json.JsonProperty("TaxtationOrgName")]
         public string TaxtationOrgName{ get; set; }
 
         /// <summary>
         /// <p>税率</p>
         /// </summary>
-        [JsonProperty("MotorTaxRate")]
+        [Newtonsoft.Json.JsonProperty("MotorTaxRate")]
         public string MotorTaxRate{ get; set; }
 
         /// <summary>
         /// <p>银行账号</p>
         /// </summary>
-        [JsonProperty("MotorBankName")]
+        [Newtonsoft.Json.JsonProperty("MotorBankName")]
         public string MotorBankName{ get; set; }
 
         /// <summary>
         /// <p>开户行</p>
         /// </summary>
-        [JsonProperty("MotorBankAccount")]
+        [Newtonsoft.Json.JsonProperty("MotorBankAccount")]
         public string MotorBankAccount{ get; set; }
 
         /// <summary>
         /// <p>销售地址</p>
         /// </summary>
-        [JsonProperty("SellerAddress")]
+        [Newtonsoft.Json.JsonProperty("SellerAddress")]
         public string SellerAddress{ get; set; }
 
         /// <summary>
         /// <p>销售电话</p>
         /// </summary>
-        [JsonProperty("SellerTel")]
+        [Newtonsoft.Json.JsonProperty("SellerTel")]
         public string SellerTel{ get; set; }
 
         /// <summary>
         /// <p>购方身份证</p>
         /// </summary>
-        [JsonProperty("BuyerNo")]
+        [Newtonsoft.Json.JsonProperty("BuyerNo")]
         public string BuyerNo{ get; set; }
 
 

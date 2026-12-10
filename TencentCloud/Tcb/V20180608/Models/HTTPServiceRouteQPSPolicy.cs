@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPServiceRouteQPSPolicy : AbstractModel
+    public class HTTPServiceRouteQPSPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// QPS值，每秒请求次数
+        /// <p>总QPS限制，0 或者-1 表示不限制</p><p>取值范围：[100, 100000]</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("QPSTotal")]
+        [Newtonsoft.Json.JsonProperty("QPSTotal")]
         public long? QPSTotal{ get; set; }
 
         /// <summary>
-        /// 客户端限频配置
+        /// <p>客户端限频配置</p>
         /// </summary>
-        [JsonProperty("QPSPerClient")]
+        [Newtonsoft.Json.JsonProperty("QPSPerClient")]
         public HTTPServiceQPSPerClient QPSPerClient{ get; set; }
 
 

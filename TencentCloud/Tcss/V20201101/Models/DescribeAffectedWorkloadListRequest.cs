@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAffectedWorkloadListRequest : AbstractModel
+    public class DescribeAffectedWorkloadListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一的检测项的ID
         /// </summary>
-        [JsonProperty("CheckItemId")]
+        [Newtonsoft.Json.JsonProperty("CheckItemId")]
         public long? CheckItemId{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每次查询的最大记录数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Name - String
         /// Name 可取值：WorkloadType,ClusterId
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ComplianceFilters[] Filters{ get; set; }
 
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// 排序方式 asc,desc
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
 

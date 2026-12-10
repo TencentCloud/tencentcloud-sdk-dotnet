@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIdentifyCategoryItem : AbstractModel
+    public class DspmIdentifyCategoryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分类ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>分类名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>类型</p><p>枚举值：</p><ul><li>0： 内置</li><li>1： 自定义</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>关联的识别模板信息</p>
         /// </summary>
-        [JsonProperty("ComplianceRelations")]
+        [Newtonsoft.Json.JsonProperty("ComplianceRelations")]
         public DspmIdentifyRefComplianceInfo[] ComplianceRelations{ get; set; }
 
 

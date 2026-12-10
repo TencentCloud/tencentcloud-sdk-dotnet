@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AggregatedMetric : AbstractModel
+    public class AggregatedMetric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 聚合指标名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 聚合方式
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 聚合指标所包含的评测指标
         /// </summary>
-        [JsonProperty("DetailedMetrics")]
+        [Newtonsoft.Json.JsonProperty("DetailedMetrics")]
         public DetailedMetric[] DetailedMetrics{ get; set; }
 
 

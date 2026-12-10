@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteClusterEndpointRequest : AbstractModel
+    public class DeleteClusterEndpointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 是否为外网访问（TRUE 外网访问 FALSE 内网访问，默认值： FALSE）
         /// </summary>
-        [JsonProperty("IsExtranet")]
+        [Newtonsoft.Json.JsonProperty("IsExtranet")]
         public bool? IsExtranet{ get; set; }
 
 

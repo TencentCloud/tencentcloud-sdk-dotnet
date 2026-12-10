@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNatGatewayAdvancedAttributeRequest : AbstractModel
+    public class ModifyNatGatewayAdvancedAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT网关的ID，形如：`nat-df45454`。
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// UDP映射空闲时间，单位：秒。含义为UDP流空闲多少秒以后从NAT映射中释放。取值范围为：3-7200，默认为180。
         /// </summary>
-        [JsonProperty("UDPMappingTimeout")]
+        [Newtonsoft.Json.JsonProperty("UDPMappingTimeout")]
         public ulong? UDPMappingTimeout{ get; set; }
 
         /// <summary>
         /// TCP已建立的连接空闲超时时间，单位：秒。含义为TCP已建立的连接空闲多少秒以后从NAT映射中释放。取值范围为：40-10800，默认为10800。
         /// </summary>
-        [JsonProperty("TCPEstablishedConnectionTimeout")]
+        [Newtonsoft.Json.JsonProperty("TCPEstablishedConnectionTimeout")]
         public ulong? TCPEstablishedConnectionTimeout{ get; set; }
 
         /// <summary>
         /// TCP TIME_WAIT超时时间，单位：秒。含义为完全关闭的TCP连接在到期后保留在NAT映射中的秒数。取值范围为：10-600，默认为120。
         /// </summary>
-        [JsonProperty("TCPTimeWaitTimeout")]
+        [Newtonsoft.Json.JsonProperty("TCPTimeWaitTimeout")]
         public ulong? TCPTimeWaitTimeout{ get; set; }
 
 

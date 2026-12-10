@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BrandData : AbstractModel
+    public class BrandData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 商标名称
         /// </summary>
-        [JsonProperty("BrandName")]
+        [Newtonsoft.Json.JsonProperty("BrandName")]
         public string BrandName{ get; set; }
 
         /// <summary>
         /// 商标证明
         /// </summary>
-        [JsonProperty("BrandCertificateName")]
+        [Newtonsoft.Json.JsonProperty("BrandCertificateName")]
         public string BrandCertificateName{ get; set; }
 
         /// <summary>
         /// 商标审核状态 1-审核中 2-审核未通过 3-审核通过
         /// </summary>
-        [JsonProperty("BrandStatus")]
+        [Newtonsoft.Json.JsonProperty("BrandStatus")]
         public long? BrandStatus{ get; set; }
 
         /// <summary>
         /// 审核说明
         /// </summary>
-        [JsonProperty("BrandNote")]
+        [Newtonsoft.Json.JsonProperty("BrandNote")]
         public string BrandNote{ get; set; }
 
         /// <summary>
         /// 商标转让证明
         /// </summary>
-        [JsonProperty("TransferName")]
+        [Newtonsoft.Json.JsonProperty("TransferName")]
         public string TransferName{ get; set; }
 
         /// <summary>
         /// 商标转让证明审核状态
         /// </summary>
-        [JsonProperty("TransferStatus")]
+        [Newtonsoft.Json.JsonProperty("TransferStatus")]
         public long? TransferStatus{ get; set; }
 
         /// <summary>
         /// 审核说明 1-审核中 2-审核未通过 3-审核通过
         /// </summary>
-        [JsonProperty("TransferNote")]
+        [Newtonsoft.Json.JsonProperty("TransferNote")]
         public string TransferNote{ get; set; }
 
 

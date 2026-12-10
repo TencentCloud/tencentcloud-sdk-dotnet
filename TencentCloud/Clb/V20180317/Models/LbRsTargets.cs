@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LbRsTargets : AbstractModel
+    public class LbRsTargets : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内网ip类型。“cvm”或“eni”
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 后端实例的内网ip。
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 绑定后端实例的端口。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// rs的vpcId
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public long? VpcId{ get; set; }
 
         /// <summary>
         /// rs的权重
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
 

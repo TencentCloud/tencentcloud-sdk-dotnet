@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindApiGroupResponse : AbstractModel
+    public class UnbindApiGroupResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回结果，成功失败
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

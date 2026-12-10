@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserInfo : AbstractModel
+    public class UserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// base64加密后的密码
         /// </summary>
-        [JsonProperty("PassWord")]
+        [Newtonsoft.Json.JsonProperty("PassWord")]
         public string PassWord{ get; set; }
 
         /// <summary>
         /// 用户链接来自的 IP地址
         /// </summary>
-        [JsonProperty("WhiteHost")]
+        [Newtonsoft.Json.JsonProperty("WhiteHost")]
         public string WhiteHost{ get; set; }
 
         /// <summary>
         /// 修改前用户链接来自的 IP
         /// </summary>
-        [JsonProperty("OldWhiteHost")]
+        [Newtonsoft.Json.JsonProperty("OldWhiteHost")]
         public string OldWhiteHost{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// 旧密码
         /// </summary>
-        [JsonProperty("OldPwd")]
+        [Newtonsoft.Json.JsonProperty("OldPwd")]
         public string OldPwd{ get; set; }
 
         /// <summary>
         /// 绑定的子用户uin
         /// </summary>
-        [JsonProperty("CamUin")]
+        [Newtonsoft.Json.JsonProperty("CamUin")]
         public string CamUin{ get; set; }
 
         /// <summary>
         /// ranger group id列表
         /// </summary>
-        [JsonProperty("CamRangerGroupIds")]
+        [Newtonsoft.Json.JsonProperty("CamRangerGroupIds")]
         public long?[] CamRangerGroupIds{ get; set; }
 
         /// <summary>
         /// 0: 灵活场景 1: 固定场景
         /// </summary>
-        [JsonProperty("ComputeGroupType")]
+        [Newtonsoft.Json.JsonProperty("ComputeGroupType")]
         public long? ComputeGroupType{ get; set; }
 
 

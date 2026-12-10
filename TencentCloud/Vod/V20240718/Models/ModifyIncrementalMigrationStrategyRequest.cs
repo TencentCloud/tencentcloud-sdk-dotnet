@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIncrementalMigrationStrategyRequest : AbstractModel
+    public class ModifyIncrementalMigrationStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>点播[专业版](/document/product/266/115396)[应用](/document/product/266/14574) ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// 策略生效的存储桶 ID。
         /// </summary>
-        [JsonProperty("BucketId")]
+        [Newtonsoft.Json.JsonProperty("BucketId")]
         public string BucketId{ get; set; }
 
         /// <summary>
         /// 增量迁移策略 ID。
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }
 
         /// <summary>
         /// 策略名称。若不填充或填充空字符串，则不修改。
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// 源站类型。取值有：<li>HTTP：HTTP 源。</li>若不填或填充空字符串，则不修改。
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
         /// HTTP 回源源站配置，若不填则默认不修改。
         /// </summary>
-        [JsonProperty("HttpOriginConfig")]
+        [Newtonsoft.Json.JsonProperty("HttpOriginConfig")]
         public IncrementalMigrationHttpOriginConfig HttpOriginConfig{ get; set; }
 
 

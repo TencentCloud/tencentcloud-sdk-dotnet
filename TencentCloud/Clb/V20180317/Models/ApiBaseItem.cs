@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiBaseItem : AbstractModel
+    public class ApiBaseItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>后端转发协议</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>Api Base URL</p>
         /// </summary>
-        [JsonProperty("ApiBase")]
+        [Newtonsoft.Json.JsonProperty("ApiBase")]
         public string ApiBase{ get; set; }
 
 

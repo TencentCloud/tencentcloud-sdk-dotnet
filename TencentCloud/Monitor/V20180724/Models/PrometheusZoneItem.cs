@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusZoneItem : AbstractModel
+    public class PrometheusZoneItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>可用区 ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>可用区状态( 0: 不可用；1: 可用)</p>
         /// </summary>
-        [JsonProperty("ZoneState")]
+        [Newtonsoft.Json.JsonProperty("ZoneState")]
         public long? ZoneState{ get; set; }
 
         /// <summary>
         /// <p>地域 ID</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// <p>可用区名（目前为中文）</p>
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// <p>可用区资源状态(0:资源不足，不可使用；1:资源足够)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneResourceState")]
+        [Newtonsoft.Json.JsonProperty("ZoneResourceState")]
         public long? ZoneResourceState{ get; set; }
 
 

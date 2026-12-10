@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSourceFileUpload : AbstractModel
+    public class DataSourceFileUpload : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Truststore认证文件，默认文件名truststore.jks
         /// </summary>
-        [JsonProperty("TrustStore")]
+        [Newtonsoft.Json.JsonProperty("TrustStore")]
         public string TrustStore{ get; set; }
 
         /// <summary>
         /// Keystore认证文件，默认文件名keystore.jks
         /// </summary>
-        [JsonProperty("KeyStore")]
+        [Newtonsoft.Json.JsonProperty("KeyStore")]
         public string KeyStore{ get; set; }
 
         /// <summary>
         /// core-site.xml文件
         /// </summary>
-        [JsonProperty("CoreSite")]
+        [Newtonsoft.Json.JsonProperty("CoreSite")]
         public string CoreSite{ get; set; }
 
         /// <summary>
         /// hdfs-site.xml文件
         /// </summary>
-        [JsonProperty("HdfsSite")]
+        [Newtonsoft.Json.JsonProperty("HdfsSite")]
         public string HdfsSite{ get; set; }
 
         /// <summary>
         /// hive-site.xml文件
         /// </summary>
-        [JsonProperty("HiveSite")]
+        [Newtonsoft.Json.JsonProperty("HiveSite")]
         public string HiveSite{ get; set; }
 
         /// <summary>
         /// hbase-site文件
         /// </summary>
-        [JsonProperty("HBASESite")]
+        [Newtonsoft.Json.JsonProperty("HBASESite")]
         public string HBASESite{ get; set; }
 
         /// <summary>
         /// keytab文件，默认文件名[数据源名].keytab
         /// </summary>
-        [JsonProperty("KeyTab")]
+        [Newtonsoft.Json.JsonProperty("KeyTab")]
         public string KeyTab{ get; set; }
 
         /// <summary>
         /// krb5.conf文件
         /// </summary>
-        [JsonProperty("KRB5Conf")]
+        [Newtonsoft.Json.JsonProperty("KRB5Conf")]
         public string KRB5Conf{ get; set; }
 
         /// <summary>
         /// 私钥,默认文件名private_key.pem
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// 公钥,默认文件名public_key.pem
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
 

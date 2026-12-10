@@ -18,25 +18,22 @@
 namespace TencentCloud.Asr.V20190614
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Asr.V20190614.Models;
 
-   public class AsrClient : AbstractClient{
+   public class AsrClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "asr.tencentcloudapi.com";
        private const string version = "2019-06-14";
-       private const string sdkVersion = "SDK_NET_3.0.1547";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public AsrClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public AsrClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Asr.V20190614
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public AsrClient(Credential credential, string region, ClientProfile profile)
+        public AsrClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;

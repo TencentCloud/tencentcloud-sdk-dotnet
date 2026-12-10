@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleGroupConfig : AbstractModel
+    public class RuleGroupConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// SNAPSHOT-快照表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnalysisType")]
+        [Newtonsoft.Json.JsonProperty("AnalysisType")]
         public string AnalysisType{ get; set; }
 
         /// <summary>
@@ -40,140 +38,140 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// REGRESSION-回归
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelMonitorType")]
+        [Newtonsoft.Json.JsonProperty("ModelMonitorType")]
         public string ModelMonitorType{ get; set; }
 
         /// <summary>
         /// 预测列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PredictColumn")]
+        [Newtonsoft.Json.JsonProperty("PredictColumn")]
         public string PredictColumn{ get; set; }
 
         /// <summary>
         /// 预测列类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PredictColumnType")]
+        [Newtonsoft.Json.JsonProperty("PredictColumnType")]
         public string PredictColumnType{ get; set; }
 
         /// <summary>
         /// 标签列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelColumn")]
+        [Newtonsoft.Json.JsonProperty("LabelColumn")]
         public string LabelColumn{ get; set; }
 
         /// <summary>
         /// 标签列类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelColumnType")]
+        [Newtonsoft.Json.JsonProperty("LabelColumnType")]
         public string LabelColumnType{ get; set; }
 
         /// <summary>
         /// 模型id列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelIdColumn")]
+        [Newtonsoft.Json.JsonProperty("ModelIdColumn")]
         public string ModelIdColumn{ get; set; }
 
         /// <summary>
         /// 模型id列类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelIdColumnType")]
+        [Newtonsoft.Json.JsonProperty("ModelIdColumnType")]
         public string ModelIdColumnType{ get; set; }
 
         /// <summary>
         /// 时间戳列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimestampColumn")]
+        [Newtonsoft.Json.JsonProperty("TimestampColumn")]
         public string TimestampColumn{ get; set; }
 
         /// <summary>
         /// 时间戳列类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimestampColumnType")]
+        [Newtonsoft.Json.JsonProperty("TimestampColumnType")]
         public string TimestampColumnType{ get; set; }
 
         /// <summary>
         /// 指标粒度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public long? Granularity{ get; set; }
 
         /// <summary>
         /// 指标粒度单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GranularityType")]
+        [Newtonsoft.Json.JsonProperty("GranularityType")]
         public string GranularityType{ get; set; }
 
         /// <summary>
         /// 基准表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BaseTable")]
+        [Newtonsoft.Json.JsonProperty("BaseTable")]
         public string BaseTable{ get; set; }
 
         /// <summary>
         /// 基准库
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BaseDb")]
+        [Newtonsoft.Json.JsonProperty("BaseDb")]
         public string BaseDb{ get; set; }
 
         /// <summary>
         /// 对比列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComparisonColumn")]
+        [Newtonsoft.Json.JsonProperty("ComparisonColumn")]
         public string ComparisonColumn{ get; set; }
 
         /// <summary>
         /// 对比列类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComparisonColumnType")]
+        [Newtonsoft.Json.JsonProperty("ComparisonColumnType")]
         public string ComparisonColumnType{ get; set; }
 
         /// <summary>
         /// 保护组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProtectionValue")]
+        [Newtonsoft.Json.JsonProperty("ProtectionValue")]
         public string ProtectionValue{ get; set; }
 
         /// <summary>
         /// 正类值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PositiveValue")]
+        [Newtonsoft.Json.JsonProperty("PositiveValue")]
         public string PositiveValue{ get; set; }
 
         /// <summary>
         /// 数值型特征列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FeatureColumn")]
+        [Newtonsoft.Json.JsonProperty("FeatureColumn")]
         public string FeatureColumn{ get; set; }
 
         /// <summary>
         /// 分类型特征列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CategoricalFeatureColumn")]
+        [Newtonsoft.Json.JsonProperty("CategoricalFeatureColumn")]
         public string CategoricalFeatureColumn{ get; set; }
 
         /// <summary>
         /// 目录
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BaseCatalog")]
+        [Newtonsoft.Json.JsonProperty("BaseCatalog")]
         public string BaseCatalog{ get; set; }
 
 

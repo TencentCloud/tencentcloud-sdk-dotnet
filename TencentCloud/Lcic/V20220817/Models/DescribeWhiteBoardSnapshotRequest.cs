@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWhiteBoardSnapshotRequest : AbstractModel
+    public class DescribeWhiteBoardSnapshotRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 房间ID
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
 

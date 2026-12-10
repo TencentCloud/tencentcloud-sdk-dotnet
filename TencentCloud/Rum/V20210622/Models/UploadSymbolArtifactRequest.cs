@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadSymbolArtifactRequest : AbstractModel
+    public class UploadSymbolArtifactRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>制品类型。取值：js_sourcemap、ios_dsym、macos_dsym、windows_pdb、android_mapping、android_native、system_symbol。</p>
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// <p>对象大小（字节）。</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// <p>对象内容的 SHA256 十六进制摘要，长度固定为 64 个字符。</p>
         /// </summary>
-        [JsonProperty("Sha256")]
+        [Newtonsoft.Json.JsonProperty("Sha256")]
         public string Sha256{ get; set; }
 
         /// <summary>
         /// <p>已上传对象的腾讯云 COS URL。与 FileUrl 二选一至少传一个；优先使用 COSUrl。必须属于当前配置的 Bucket 和 Region。</p>
         /// </summary>
-        [JsonProperty("COSUrl")]
+        [Newtonsoft.Json.JsonProperty("COSUrl")]
         public string COSUrl{ get; set; }
 
         /// <summary>
         /// <p>应用 ID。应用级制品必填；system_symbol 不传。</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>兼容别名，未传 AppId 时使用。</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>JS 应用版本。未传 AppVersion 时使用。</p>
         /// </summary>
-        [JsonProperty("Release")]
+        [Newtonsoft.Json.JsonProperty("Release")]
         public string Release{ get; set; }
 
         /// <summary>
         /// <p>兼容字段，不参与制品匹配。</p>
         /// </summary>
-        [JsonProperty("Dist")]
+        [Newtonsoft.Json.JsonProperty("Dist")]
         public string Dist{ get; set; }
 
         /// <summary>
         /// <p>压缩文件 URL。Kind=js_sourcemap 且 FileType 非 source_bundle 时必填。</p>
         /// </summary>
-        [JsonProperty("MinifiedUrl")]
+        [Newtonsoft.Json.JsonProperty("MinifiedUrl")]
         public string MinifiedUrl{ get; set; }
 
         /// <summary>
         /// <p>JS 制品文件类型。可选值说明：sourcemap、minified、source_bundle；为空时默认 sourcemap。</p>
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// <p>调试 ID。除 js_sourcemap 外均必填。</p>
         /// </summary>
-        [JsonProperty("DebugId")]
+        [Newtonsoft.Json.JsonProperty("DebugId")]
         public string DebugId{ get; set; }
 
         /// <summary>
         /// <p>构建 ID。ios_dsym、android_mapping、android_native 必填。</p>
         /// </summary>
-        [JsonProperty("BuildId")]
+        [Newtonsoft.Json.JsonProperty("BuildId")]
         public string BuildId{ get; set; }
 
         /// <summary>
         /// <p>应用版本。js_sourcemap 必填，未传时使用 Release。</p>
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// <p>兼容字段，请勿传入。</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>系统名称。system_symbol 可填写。</p>
         /// </summary>
-        [JsonProperty("OS")]
+        [Newtonsoft.Json.JsonProperty("OS")]
         public string OS{ get; set; }
 
         /// <summary>
         /// <p>系统版本。system_symbol 可填写。</p>
         /// </summary>
-        [JsonProperty("OSVersion")]
+        [Newtonsoft.Json.JsonProperty("OSVersion")]
         public string OSVersion{ get; set; }
 
         /// <summary>
         /// <p>兼容字段，请勿传入。</p>
         /// </summary>
-        [JsonProperty("StorePath")]
+        [Newtonsoft.Json.JsonProperty("StorePath")]
         public string StorePath{ get; set; }
 
         /// <summary>
         /// <p>文件名。原生和系统符号必填；ios_dsym 使用模块名，android_native 使用 abi/文件名。</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>文件内容类型，如 application/json。</p>
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// <p>COSUrl 的兼容别名；当未传 COSUrl 时使用。与 COSUrl 二选一至少传一个。</p>
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
 

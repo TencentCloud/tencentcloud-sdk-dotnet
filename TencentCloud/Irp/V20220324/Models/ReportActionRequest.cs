@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Irp.V20220324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportActionRequest : AbstractModel
+    public class ReportActionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务id
         /// </summary>
-        [JsonProperty("Bid")]
+        [Newtonsoft.Json.JsonProperty("Bid")]
         public string Bid{ get; set; }
 
         /// <summary>
         /// 上报的行为对象数组，数量不超过50
         /// </summary>
-        [JsonProperty("DocBehaviorList")]
+        [Newtonsoft.Json.JsonProperty("DocBehaviorList")]
         public DocBehavior[] DocBehaviorList{ get; set; }
 
 

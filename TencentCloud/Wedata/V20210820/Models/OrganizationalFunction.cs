@@ -17,217 +17,215 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrganizationalFunction : AbstractModel
+    public class OrganizationalFunction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 展示名称
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 层级路径
         /// </summary>
-        [JsonProperty("LayerPath")]
+        [Newtonsoft.Json.JsonProperty("LayerPath")]
         public string LayerPath{ get; set; }
 
         /// <summary>
         /// 上级层级路径
         /// </summary>
-        [JsonProperty("ParentLayerPath")]
+        [Newtonsoft.Json.JsonProperty("ParentLayerPath")]
         public string ParentLayerPath{ get; set; }
 
         /// <summary>
         /// 函数类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 函数分类：窗口函数、聚合函数、日期函数......
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// 函数种类：系统函数、自定义函数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 函数状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 函数说明
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 函数用法
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public string Usage{ get; set; }
 
         /// <summary>
         /// 函数参数说明
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamDesc")]
+        [Newtonsoft.Json.JsonProperty("ParamDesc")]
         public string ParamDesc{ get; set; }
 
         /// <summary>
         /// 函数返回值说明
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReturnDesc")]
+        [Newtonsoft.Json.JsonProperty("ReturnDesc")]
         public string ReturnDesc{ get; set; }
 
         /// <summary>
         /// 函数示例
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Example")]
+        [Newtonsoft.Json.JsonProperty("Example")]
         public string Example{ get; set; }
 
         /// <summary>
         /// 集群实例引擎 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterIdentifier")]
+        [Newtonsoft.Json.JsonProperty("ClusterIdentifier")]
         public string ClusterIdentifier{ get; set; }
 
         /// <summary>
         /// 函数 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FuncId")]
+        [Newtonsoft.Json.JsonProperty("FuncId")]
         public string FuncId{ get; set; }
 
         /// <summary>
         /// 函数类名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
         /// <summary>
         /// 函数资源列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceList")]
+        [Newtonsoft.Json.JsonProperty("ResourceList")]
         public FunctionVersion[] ResourceList{ get; set; }
 
         /// <summary>
         /// 操作人 ID 列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperatorUserIds")]
+        [Newtonsoft.Json.JsonProperty("OperatorUserIds")]
         public long?[] OperatorUserIds{ get; set; }
 
         /// <summary>
         /// 公有云 Owner ID 列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerUserIds")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserIds")]
         public long?[] OwnerUserIds{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 提交失败错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubmitErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("SubmitErrorMsg")]
         public string SubmitErrorMsg{ get; set; }
 
         /// <summary>
         /// 模式名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// 函数命令格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CommandFormat")]
+        [Newtonsoft.Json.JsonProperty("CommandFormat")]
         public string CommandFormat{ get; set; }
 
         /// <summary>
         /// 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
         /// <summary>
         /// 时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubmitTimestamp")]
+        [Newtonsoft.Json.JsonProperty("SubmitTimestamp")]
         public string SubmitTimestamp{ get; set; }
 
         /// <summary>
         /// 函数tag
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// 操作人 ID 列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperatorUserIdsStr")]
+        [Newtonsoft.Json.JsonProperty("OperatorUserIdsStr")]
         public string[] OperatorUserIdsStr{ get; set; }
 
         /// <summary>
         /// 公有云 Owner ID 列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerUserIdsStr")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserIdsStr")]
         public string[] OwnerUserIdsStr{ get; set; }
 
         /// <summary>
         /// 数据库环境
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// 函数资源文件类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FunctionResourceFileType")]
+        [Newtonsoft.Json.JsonProperty("FunctionResourceFileType")]
         public string FunctionResourceFileType{ get; set; }
 
 

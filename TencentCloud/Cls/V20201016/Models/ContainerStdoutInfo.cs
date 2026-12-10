@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerStdoutInfo : AbstractModel
+    public class ContainerStdoutInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否所有容器
         /// </summary>
-        [JsonProperty("AllContainers")]
+        [Newtonsoft.Json.JsonProperty("AllContainers")]
         public bool? AllContainers{ get; set; }
 
         /// <summary>
         /// container为空表所有的，不为空采集指定的容器
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
         /// namespace可以多个，用分隔号分割,例如A,B；为空或者没有这个字段，表示所有namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// pod标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IncludeLabels")]
+        [Newtonsoft.Json.JsonProperty("IncludeLabels")]
         public string[] IncludeLabels{ get; set; }
 
         /// <summary>
         /// 工作负载信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkLoads")]
+        [Newtonsoft.Json.JsonProperty("WorkLoads")]
         public ContainerWorkLoadInfo[] WorkLoads{ get; set; }
 
         /// <summary>
         /// 需要排除的namespace可以多个，用分隔号分割,例如A,B
         /// </summary>
-        [JsonProperty("ExcludeNamespace")]
+        [Newtonsoft.Json.JsonProperty("ExcludeNamespace")]
         public string ExcludeNamespace{ get; set; }
 
         /// <summary>
         /// 需要排除的pod标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExcludeLabels")]
+        [Newtonsoft.Json.JsonProperty("ExcludeLabels")]
         public string[] ExcludeLabels{ get; set; }
 
         /// <summary>
         /// metadata信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomLabels")]
+        [Newtonsoft.Json.JsonProperty("CustomLabels")]
         public string[] CustomLabels{ get; set; }
 
 

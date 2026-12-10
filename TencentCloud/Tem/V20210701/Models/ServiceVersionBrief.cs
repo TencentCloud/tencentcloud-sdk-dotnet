@@ -17,142 +17,140 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceVersionBrief : AbstractModel
+    public class ServiceVersionBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本名称
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 是否启动弹性 -- 已废弃
         /// </summary>
-        [JsonProperty("EnableEs")]
+        [Newtonsoft.Json.JsonProperty("EnableEs")]
         public long? EnableEs{ get; set; }
 
         /// <summary>
         /// 当前实例
         /// </summary>
-        [JsonProperty("CurrentInstances")]
+        [Newtonsoft.Json.JsonProperty("CurrentInstances")]
         public long? CurrentInstances{ get; set; }
 
         /// <summary>
         /// version的id
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// 日志输出配置 -- 已废弃
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogOutputConf")]
+        [Newtonsoft.Json.JsonProperty("LogOutputConf")]
         public LogOutputConf LogOutputConf{ get; set; }
 
         /// <summary>
         /// 期望实例
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpectedInstances")]
+        [Newtonsoft.Json.JsonProperty("ExpectedInstances")]
         public long? ExpectedInstances{ get; set; }
 
         /// <summary>
         /// 部署方式
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
         /// <summary>
         /// 建构任务ID
         /// </summary>
-        [JsonProperty("BuildTaskId")]
+        [Newtonsoft.Json.JsonProperty("BuildTaskId")]
         public string BuildTaskId{ get; set; }
 
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 环境name
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// 服务ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 服务name
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 是否正在发布中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnderDeploying")]
+        [Newtonsoft.Json.JsonProperty("UnderDeploying")]
         public bool? UnderDeploying{ get; set; }
 
         /// <summary>
         /// 分批次部署状态
         /// </summary>
-        [JsonProperty("BatchDeployStatus")]
+        [Newtonsoft.Json.JsonProperty("BatchDeployStatus")]
         public string BatchDeployStatus{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// 节点信息
         /// </summary>
-        [JsonProperty("NodeInfos")]
+        [Newtonsoft.Json.JsonProperty("NodeInfos")]
         public NodeInfo[] NodeInfos{ get; set; }
 
         /// <summary>
         /// 实例信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodList")]
+        [Newtonsoft.Json.JsonProperty("PodList")]
         public DescribeRunPodPage PodList{ get; set; }
 
         /// <summary>
         /// 工作负载信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkloadInfo")]
+        [Newtonsoft.Json.JsonProperty("WorkloadInfo")]
         public WorkloadInfo WorkloadInfo{ get; set; }
 
         /// <summary>
         /// 创建日期
         /// </summary>
-        [JsonProperty("CreateDate")]
+        [Newtonsoft.Json.JsonProperty("CreateDate")]
         public string CreateDate{ get; set; }
 
         /// <summary>
         /// 地域id
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
 

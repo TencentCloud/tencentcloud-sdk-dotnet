@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetRoomEventRequest : AbstractModel
+    public class GetRoomEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 课堂Id。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// 应用Id。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 起始页，1开始。keyword为空时有效。
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public ulong? Page{ get; set; }
 
         /// <summary>
         /// 每页个数。keyword为空时有效。一次性最多100条。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Lcic.V20220817.Models
         /// VisibleOn: 页面可见
         /// VisibleOff: 页面不可见
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

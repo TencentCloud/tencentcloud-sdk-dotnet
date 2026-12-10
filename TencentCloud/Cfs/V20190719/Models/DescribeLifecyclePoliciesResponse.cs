@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLifecyclePoliciesResponse : AbstractModel
+    public class DescribeLifecyclePoliciesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列表的分页页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 每个分页包含的生命周期管理策略个数
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 生命周期管理策略总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 生命周期管理策略列表
         /// </summary>
-        [JsonProperty("LifecyclePolicies")]
+        [Newtonsoft.Json.JsonProperty("LifecyclePolicies")]
         public LifecyclePolicy[] LifecyclePolicies{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

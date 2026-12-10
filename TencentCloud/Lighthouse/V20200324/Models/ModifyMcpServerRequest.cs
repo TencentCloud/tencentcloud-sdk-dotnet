@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMcpServerRequest : AbstractModel
+    public class ModifyMcpServerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。可以通过[DescribeInstances](https://cloud.tencent.com/document/api/1207/47573)接口返回值中的InstanceId获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// MCP Server ID。可以通[DescribeMcpServers](https://cloud.tencent.com/document/product/1207/122837)接口返回值中的McpServerId获取。
         /// </summary>
-        [JsonProperty("McpServerId")]
+        [Newtonsoft.Json.JsonProperty("McpServerId")]
         public string McpServerId{ get; set; }
 
         /// <summary>
         /// MCP Server名称。最大长度：64
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Base64编码后的MCP Server启动命令。最大长度：2048
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// MCP Server备注。最大长度：2048
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// MCP Server环境变量。最大长度：10。用于完整替换MCP Server的环境变量。当该字段为空时，系统将清除当前所有环境变量。若无需修改环境变量，请勿传递该字段。
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public McpServerEnv[] Envs{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>STREAMABLE_HTTP：HTTP协议的流式传输方式</li>
         /// <li>SSE：Server-Sent Events，服务器发送事件</li>
         /// </summary>
-        [JsonProperty("TransportType")]
+        [Newtonsoft.Json.JsonProperty("TransportType")]
         public string TransportType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateConfigFileGroupRequest : AbstractModel
+    public class CreateConfigFileGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// tse 实例 id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 配置文件组实体
         /// </summary>
-        [JsonProperty("ConfigFileGroup")]
+        [Newtonsoft.Json.JsonProperty("ConfigFileGroup")]
         public ConfigFileGroup ConfigFileGroup{ get; set; }
 
 

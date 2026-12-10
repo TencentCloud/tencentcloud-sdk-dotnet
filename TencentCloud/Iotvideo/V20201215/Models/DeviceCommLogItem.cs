@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotvideo.V20201215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceCommLogItem : AbstractModel
+    public class DeviceCommLogItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 日志类型，device 设备上行，shadow 服务端下行。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 通讯数据。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityGroupRuleRequest : AbstractModel
+    public class DescribeSecurityGroupRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则组Id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 规则Id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
 

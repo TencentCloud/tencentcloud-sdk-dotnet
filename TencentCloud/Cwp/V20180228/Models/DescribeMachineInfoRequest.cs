@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMachineInfoRequest : AbstractModel
+    public class DescribeMachineInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机安全客户端唯一Uuid。
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Quuid , Uuid 必填一项
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
 

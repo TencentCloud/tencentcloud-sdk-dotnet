@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTargetGroupTargetsRequest : AbstractModel
+    public class DescribeTargetGroupTargetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标组 ID，格式为 lbtg- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
@@ -36,20 +34,20 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - Name的值为**TargetIp**。通过资源IP来筛选后端服务，当目标组后端类型为**Ip**时生效。**Values**的值为后端服务的IP。
         /// - 通过标签方式筛选。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 返回列表的数量，默认为**20**，最大值为**100**。
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
         /// <summary>
         /// 下一次查询的Token值。第一次查询和没有下一次查询时，无需填写。
         /// 如果有下一次查询，取值为上一次 API 调用返回的 NextToken 值。
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
 

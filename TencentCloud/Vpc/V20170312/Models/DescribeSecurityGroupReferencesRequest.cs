@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityGroupReferencesRequest : AbstractModel
+    public class DescribeSecurityGroupReferencesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全组实例ID数组。格式如：['sg-12345678']。
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationsRequest : AbstractModel
+    public class DescribeApplicationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 搜索字段
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Tsf.V20180326.Models
         /// `0`：降序
         /// `1`：升序
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public long? OrderType{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。关于Offset详见[API简介](https://cloud.tencent.com/document/api/213/568#.E8.BE.93.E5.85.A5.E5.8F.82.E6.95.B0.E4.B8.8E.E8.BF.94.E5.9B.9E.E5.8F.82.E6.95.B0.E9.87.8A.E4.B9.89)
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 数量限制，默认为20，最大值为100。关于Limit详见[API简介](https://cloud.tencent.com/document/api/213/568#.E8.BE.93.E5.85.A5.E5.8F.82.E6.95.B0.E4.B8.8E.E8.BF.94.E5.9B.9E.E5.8F.82.E6.95.B0.E9.87.8A.E4.B9.89)
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -62,31 +60,31 @@ namespace TencentCloud.Tsf.V20180326.Models
         /// - `C`：容器应用
         /// - `S`：serverless 应用
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
         /// <summary>
         /// 应用的微服务类型
         /// </summary>
-        [JsonProperty("MicroserviceType")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceType")]
         public string MicroserviceType{ get; set; }
 
         /// <summary>
         /// 应用资源类型列表；DEF 表示默认资源类型；GW 表示网关资源类型
         /// </summary>
-        [JsonProperty("ApplicationResourceTypeList")]
+        [Newtonsoft.Json.JsonProperty("ApplicationResourceTypeList")]
         public string[] ApplicationResourceTypeList{ get; set; }
 
         /// <summary>
         /// IdList
         /// </summary>
-        [JsonProperty("ApplicationIdList")]
+        [Newtonsoft.Json.JsonProperty("ApplicationIdList")]
         public string[] ApplicationIdList{ get; set; }
 
         /// <summary>
         /// 查询多种微服务类型的应用
         /// </summary>
-        [JsonProperty("MicroserviceTypeList")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceTypeList")]
         public string[] MicroserviceTypeList{ get; set; }
 
 

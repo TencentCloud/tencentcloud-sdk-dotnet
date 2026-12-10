@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotResult : AbstractModel
+    public class SnapshotResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务执行错误码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// 任务执行错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 快照生成图片总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 快照图片链接列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Snapshots")]
+        [Newtonsoft.Json.JsonProperty("Snapshots")]
         public string[] Snapshots{ get; set; }
 
 

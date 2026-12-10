@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SectionTime : AbstractModel
+    public class SectionTime : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间点，单位ms
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 时间区间时长，单位ms
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
 

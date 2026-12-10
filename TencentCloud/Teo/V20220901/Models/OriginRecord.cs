@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginRecord : AbstractModel
+    public class OriginRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源站记录值，不包含端口信息，可以为：IPv4，IPv6，域名格式。
         /// </summary>
-        [JsonProperty("Record")]
+        [Newtonsoft.Json.JsonProperty("Record")]
         public string Record{ get; set; }
 
         /// <summary>
@@ -36,20 +34,20 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>COS：COS源。</li>
         /// <li>AWS_S3：AWS S3对象存储源站。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 源站记录ID。
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// 【源站权重】：用于控制流量分配优先级的参数，取值范围：0-100（整数）：<li>空值：不设置权重，系统按默认策略调度；</li><li>0 值：明确设置权重为0，流量将不会分配到该源站，注意事项：必须确保至少有一个源站的权重值大于0；</li><li>正常值：数值越大分配流量越多 ；</li>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>true：使用私有鉴权；</li>
         /// <li>false：不使用私有鉴权。</li>不填写，默认值为：false。
         /// </summary>
-        [JsonProperty("Private")]
+        [Newtonsoft.Json.JsonProperty("Private")]
         public bool? Private{ get; set; }
 
         /// <summary>
         /// 私有鉴权参数，当源站类型Private=true时有效。
         /// </summary>
-        [JsonProperty("PrivateParameters")]
+        [Newtonsoft.Json.JsonProperty("PrivateParameters")]
         public PrivateParameter[] PrivateParameters{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppSetInfo : AbstractModel
+    public class AppSetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务唯一标识
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// app的名称
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// app的包名
         /// </summary>
-        [JsonProperty("AppPkgName")]
+        [Newtonsoft.Json.JsonProperty("AppPkgName")]
         public string AppPkgName{ get; set; }
 
         /// <summary>
         /// app的版本号
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// app的md5
         /// </summary>
-        [JsonProperty("AppMd5")]
+        [Newtonsoft.Json.JsonProperty("AppMd5")]
         public string AppMd5{ get; set; }
 
         /// <summary>
         /// app的大小
         /// </summary>
-        [JsonProperty("AppSize")]
+        [Newtonsoft.Json.JsonProperty("AppSize")]
         public ulong? AppSize{ get; set; }
 
         /// <summary>
         /// 加固服务版本
         /// </summary>
-        [JsonProperty("ServiceEdition")]
+        [Newtonsoft.Json.JsonProperty("ServiceEdition")]
         public string ServiceEdition{ get; set; }
 
         /// <summary>
         /// 加固结果返回码
         /// </summary>
-        [JsonProperty("ShieldCode")]
+        [Newtonsoft.Json.JsonProperty("ShieldCode")]
         public ulong? ShieldCode{ get; set; }
 
         /// <summary>
         /// 加固后的APP下载地址
         /// </summary>
-        [JsonProperty("AppUrl")]
+        [Newtonsoft.Json.JsonProperty("AppUrl")]
         public string AppUrl{ get; set; }
 
         /// <summary>
         /// 任务状态: 1-已完成,2-处理中,3-处理出错,4-处理超时
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public ulong? TaskStatus{ get; set; }
 
         /// <summary>
         /// 请求的客户端ip
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// 提交加固时间
         /// </summary>
-        [JsonProperty("TaskTime")]
+        [Newtonsoft.Json.JsonProperty("TaskTime")]
         public ulong? TaskTime{ get; set; }
 
         /// <summary>
         /// app的图标url
         /// </summary>
-        [JsonProperty("AppIconUrl")]
+        [Newtonsoft.Json.JsonProperty("AppIconUrl")]
         public string AppIconUrl{ get; set; }
 
         /// <summary>
         /// 加固后app的md5
         /// </summary>
-        [JsonProperty("ShieldMd5")]
+        [Newtonsoft.Json.JsonProperty("ShieldMd5")]
         public string ShieldMd5{ get; set; }
 
         /// <summary>
         /// 加固后app的大小
         /// </summary>
-        [JsonProperty("ShieldSize")]
+        [Newtonsoft.Json.JsonProperty("ShieldSize")]
         public ulong? ShieldSize{ get; set; }
 
 

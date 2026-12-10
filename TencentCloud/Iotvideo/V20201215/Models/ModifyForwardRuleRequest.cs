@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iotvideo.V20201215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyForwardRuleRequest : AbstractModel
+    public class ModifyForwardRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductID")]
+        [Newtonsoft.Json.JsonProperty("ProductID")]
         public string ProductID{ get; set; }
 
         /// <summary>
         /// 消息类型
         /// </summary>
-        [JsonProperty("MsgType")]
+        [Newtonsoft.Json.JsonProperty("MsgType")]
         public ulong? MsgType{ get; set; }
 
         /// <summary>
         /// 控制台Skey
         /// </summary>
-        [JsonProperty("Skey")]
+        [Newtonsoft.Json.JsonProperty("Skey")]
         public string Skey{ get; set; }
 
         /// <summary>
         /// 队列区域
         /// </summary>
-        [JsonProperty("QueueRegion")]
+        [Newtonsoft.Json.JsonProperty("QueueRegion")]
         public string QueueRegion{ get; set; }
 
         /// <summary>
         /// 队列类型 0.CMQ 1.CKafka
         /// </summary>
-        [JsonProperty("QueueType")]
+        [Newtonsoft.Json.JsonProperty("QueueType")]
         public ulong? QueueType{ get; set; }
 
         /// <summary>
         /// 临时密钥
         /// </summary>
-        [JsonProperty("Consecretid")]
+        [Newtonsoft.Json.JsonProperty("Consecretid")]
         public string Consecretid{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 队列或主题ID
         /// </summary>
-        [JsonProperty("QueueID")]
+        [Newtonsoft.Json.JsonProperty("QueueID")]
         public string QueueID{ get; set; }
 
         /// <summary>
         /// 队列或主题名称
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
 

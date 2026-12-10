@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckCertificateChainResponse : AbstractModel
+    public class CheckCertificateChainResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// true为通过检查，false为未通过检查。
         /// </summary>
-        [JsonProperty("IsValid")]
+        [Newtonsoft.Json.JsonProperty("IsValid")]
         public bool? IsValid{ get; set; }
 
         /// <summary>
         /// true为可信CA，false为不可信CA。
         /// </summary>
-        [JsonProperty("IsTrustedCA")]
+        [Newtonsoft.Json.JsonProperty("IsTrustedCA")]
         public bool? IsTrustedCA{ get; set; }
 
         /// <summary>
         /// 包含证书链中每一段证书的通用名称。
         /// </summary>
-        [JsonProperty("Chains")]
+        [Newtonsoft.Json.JsonProperty("Chains")]
         public string[] Chains{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

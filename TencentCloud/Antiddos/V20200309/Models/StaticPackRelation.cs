@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaticPackRelation : AbstractModel
+    public class StaticPackRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 保底带宽
         /// </summary>
-        [JsonProperty("ProtectBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ProtectBandwidth")]
         public ulong? ProtectBandwidth{ get; set; }
 
         /// <summary>
         /// 业务带宽
         /// </summary>
-        [JsonProperty("NormalBandwidth")]
+        [Newtonsoft.Json.JsonProperty("NormalBandwidth")]
         public ulong? NormalBandwidth{ get; set; }
 
         /// <summary>
         /// 转发规则
         /// </summary>
-        [JsonProperty("ForwardRulesLimit")]
+        [Newtonsoft.Json.JsonProperty("ForwardRulesLimit")]
         public ulong? ForwardRulesLimit{ get; set; }
 
         /// <summary>
         /// 自动续费标记
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// </summary>
-        [JsonProperty("CurDeadline")]
+        [Newtonsoft.Json.JsonProperty("CurDeadline")]
         public string CurDeadline{ get; set; }
 
 

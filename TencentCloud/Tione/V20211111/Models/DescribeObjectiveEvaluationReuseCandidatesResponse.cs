@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeObjectiveEvaluationReuseCandidatesResponse : AbstractModel
+    public class DescribeObjectiveEvaluationReuseCandidatesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命中的逻辑任务总数（MainTaskId 去重后）
         /// </summary>
-        [JsonProperty("TotalTaskCount")]
+        [Newtonsoft.Json.JsonProperty("TotalTaskCount")]
         public long? TotalTaskCount{ get; set; }
 
         /// <summary>
         /// 按数据集聚合的逻辑任务数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CountsByDataset")]
+        [Newtonsoft.Json.JsonProperty("CountsByDataset")]
         public EvaluationCountByDataset[] CountsByDataset{ get; set; }
 
         /// <summary>
         /// 当前页的 execution 候选，供用户选择具体 execution 复用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Candidates")]
+        [Newtonsoft.Json.JsonProperty("Candidates")]
         public ObjectiveEvaluationReuseCandidate[] Candidates{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

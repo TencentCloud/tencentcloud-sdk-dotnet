@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfirmMultiPathGatewayOriginACLRequest : AbstractModel
+    public class ConfirmMultiPathGatewayOriginACLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 网关 ID。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 回源 IP 版本号。
         /// </summary>
-        [JsonProperty("OriginACLVersion")]
+        [Newtonsoft.Json.JsonProperty("OriginACLVersion")]
         public long? OriginACLVersion{ get; set; }
 
 

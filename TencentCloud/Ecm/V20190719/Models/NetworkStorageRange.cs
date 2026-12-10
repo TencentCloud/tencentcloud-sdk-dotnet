@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkStorageRange : AbstractModel
+    public class NetworkStorageRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络带宽上限
         /// </summary>
-        [JsonProperty("MaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidth")]
         public long? MaxBandwidth{ get; set; }
 
         /// <summary>
         /// 数据盘上限
         /// </summary>
-        [JsonProperty("MaxSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSystemDiskSize")]
         public long? MaxSystemDiskSize{ get; set; }
 
         /// <summary>
         /// 网络带宽下限
         /// </summary>
-        [JsonProperty("MinBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MinBandwidth")]
         public long? MinBandwidth{ get; set; }
 
         /// <summary>
         /// 数据盘下限
         /// </summary>
-        [JsonProperty("MinSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MinSystemDiskSize")]
         public long? MinSystemDiskSize{ get; set; }
 
         /// <summary>
         /// 最大数据盘大小
         /// </summary>
-        [JsonProperty("MaxDataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MaxDataDiskSize")]
         public long? MaxDataDiskSize{ get; set; }
 
         /// <summary>
         /// 最小数据盘大小
         /// </summary>
-        [JsonProperty("MinDataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MinDataDiskSize")]
         public long? MinDataDiskSize{ get; set; }
 
         /// <summary>
         /// 建议带宽
         /// </summary>
-        [JsonProperty("SuggestBandwidth")]
+        [Newtonsoft.Json.JsonProperty("SuggestBandwidth")]
         public long? SuggestBandwidth{ get; set; }
 
         /// <summary>
         /// 建议硬盘大小
         /// </summary>
-        [JsonProperty("SuggestDataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("SuggestDataDiskSize")]
         public long? SuggestDataDiskSize{ get; set; }
 
         /// <summary>
         /// 建议系统盘大小
         /// </summary>
-        [JsonProperty("SuggestSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("SuggestSystemDiskSize")]
         public long? SuggestSystemDiskSize{ get; set; }
 
         /// <summary>
         /// Cpu核数峰值
         /// </summary>
-        [JsonProperty("MaxVcpu")]
+        [Newtonsoft.Json.JsonProperty("MaxVcpu")]
         public long? MaxVcpu{ get; set; }
 
         /// <summary>
         /// Cpu核最小值
         /// </summary>
-        [JsonProperty("MinVcpu")]
+        [Newtonsoft.Json.JsonProperty("MinVcpu")]
         public long? MinVcpu{ get; set; }
 
         /// <summary>
         /// 单次请求最大cpu核数
         /// </summary>
-        [JsonProperty("MaxVcpuPerReq")]
+        [Newtonsoft.Json.JsonProperty("MaxVcpuPerReq")]
         public long? MaxVcpuPerReq{ get; set; }
 
         /// <summary>
         /// 带宽步长
         /// </summary>
-        [JsonProperty("PerBandwidth")]
+        [Newtonsoft.Json.JsonProperty("PerBandwidth")]
         public long? PerBandwidth{ get; set; }
 
         /// <summary>
         /// 数据盘步长
         /// </summary>
-        [JsonProperty("PerDataDisk")]
+        [Newtonsoft.Json.JsonProperty("PerDataDisk")]
         public long? PerDataDisk{ get; set; }
 
         /// <summary>
         /// 总模块数量
         /// </summary>
-        [JsonProperty("MaxModuleNum")]
+        [Newtonsoft.Json.JsonProperty("MaxModuleNum")]
         public long? MaxModuleNum{ get; set; }
 
         /// <summary>
         /// 是否支持cbs
         /// </summary>
-        [JsonProperty("CBSSupported")]
+        [Newtonsoft.Json.JsonProperty("CBSSupported")]
         public bool? CBSSupported{ get; set; }
 
         /// <summary>
         /// 磁盘数量限制
         /// </summary>
-        [JsonProperty("DiskNumLimit")]
+        [Newtonsoft.Json.JsonProperty("DiskNumLimit")]
         public long? DiskNumLimit{ get; set; }
 
 

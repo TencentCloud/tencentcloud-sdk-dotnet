@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLLMQuotaLimit : AbstractModel
+    public class AIGWLLMQuotaLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>该模型服务每分钟请求数上限，0 表示该维度不限</p>
         /// </summary>
-        [JsonProperty("RPMLimit")]
+        [Newtonsoft.Json.JsonProperty("RPMLimit")]
         public long? RPMLimit{ get; set; }
 
         /// <summary>
         /// <p>该模型服务每分钟 Token 数上限，0 表示该维度不限</p>
         /// </summary>
-        [JsonProperty("TPMLimit")]
+        [Newtonsoft.Json.JsonProperty("TPMLimit")]
         public long? TPMLimit{ get; set; }
 
         /// <summary>
         /// <p>并发数限流</p>
         /// </summary>
-        [JsonProperty("ConcurrentCountLimit")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentCountLimit")]
         public long? ConcurrentCountLimit{ get; set; }
 
 

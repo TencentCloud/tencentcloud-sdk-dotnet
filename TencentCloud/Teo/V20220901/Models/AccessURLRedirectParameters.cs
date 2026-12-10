@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessURLRedirectParameters : AbstractModel
+    public class AccessURLRedirectParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>状态码，取值为 301、302、303、307、308 之一。</p>
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// <p>目标请求协议。</p><p>枚举值：</p><ul><li>http： 目标请求协议为 HTTP。</li><li>https： 目标请求协议为 HTTPS。</li><li>follow： 跟随请求。</li></ul>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>目标 HostName。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public HostName HostName{ get; set; }
 
         /// <summary>
         /// <p>目标路径。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("URLPath")]
+        [Newtonsoft.Json.JsonProperty("URLPath")]
         public URLPath URLPath{ get; set; }
 
         /// <summary>
         /// <p>携带查询参数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryString")]
+        [Newtonsoft.Json.JsonProperty("QueryString")]
         public AccessURLRedirectQueryString QueryString{ get; set; }
 
         /// <summary>
         /// <p>目标端口配置。</p><p>不填写此参数时，按 FollowProtocol 模式处理，即重定向地址中不显式指定端口，由目标协议使用默认端口，HTTP 使用 80，HTTPS 使用 443。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public AccessURLRedirectPort Port{ get; set; }
 
 

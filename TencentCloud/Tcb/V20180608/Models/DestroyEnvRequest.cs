@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DestroyEnvRequest : AbstractModel
+    public class DestroyEnvRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境Id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 针对预付费 删除隔离中的环境时要传true 正常环境直接跳过隔离期删除
         /// </summary>
-        [JsonProperty("IsForce")]
+        [Newtonsoft.Json.JsonProperty("IsForce")]
         public bool? IsForce{ get; set; }
 
         /// <summary>
         /// 是否绕过资源检查，资源包等额外资源，默认为false，如果为true，则不检查资源是否有数据，直接删除。
         /// </summary>
-        [JsonProperty("BypassCheck")]
+        [Newtonsoft.Json.JsonProperty("BypassCheck")]
         public bool? BypassCheck{ get; set; }
 
 

@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudAppVersionItem : AbstractModel
+    public class CloudAppVersionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>版本名</p>
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// <p>构建方式</p>
         /// </summary>
-        [JsonProperty("BuildType")]
+        [Newtonsoft.Json.JsonProperty("BuildType")]
         public string BuildType{ get; set; }
 
         /// <summary>
         /// <p>构建Id</p>
         /// </summary>
-        [JsonProperty("BuildId")]
+        [Newtonsoft.Json.JsonProperty("BuildId")]
         public string BuildId{ get; set; }
 
         /// <summary>
         /// <p>构建状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>框架名</p>
         /// </summary>
-        [JsonProperty("Framework")]
+        [Newtonsoft.Json.JsonProperty("Framework")]
         public string Framework{ get; set; }
 
         /// <summary>
         /// <p>构建配置</p>
         /// </summary>
-        [JsonProperty("StaticConfig")]
+        [Newtonsoft.Json.JsonProperty("StaticConfig")]
         public StaticConfig StaticConfig{ get; set; }
 
         /// <summary>
         /// <p>构建时间</p>
         /// </summary>
-        [JsonProperty("BuildTime")]
+        [Newtonsoft.Json.JsonProperty("BuildTime")]
         public string BuildTime{ get; set; }
 
         /// <summary>
         /// <p>构建步骤</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Steps")]
+        [Newtonsoft.Json.JsonProperty("Steps")]
         public BuildStepStatus[] Steps{ get; set; }
 
         /// <summary>
         /// <p>服务版本部署快照</p>
         /// </summary>
-        [JsonProperty("Snapshot")]
+        [Newtonsoft.Json.JsonProperty("Snapshot")]
         public string Snapshot{ get; set; }
 
         /// <summary>
         /// <p>服务版本域名</p>
         /// </summary>
-        [JsonProperty("VersionDomain")]
+        [Newtonsoft.Json.JsonProperty("VersionDomain")]
         public string VersionDomain{ get; set; }
 
         /// <summary>
         /// <p>服务版本流量</p>
         /// </summary>
-        [JsonProperty("TrafficPercent")]
+        [Newtonsoft.Json.JsonProperty("TrafficPercent")]
         public ulong? TrafficPercent{ get; set; }
 
         /// <summary>
         /// <p>服务资源</p>
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public CloudAppResourceItem[] Resources{ get; set; }
 
         /// <summary>
         /// <p>服务产物列表</p>
         /// </summary>
-        [JsonProperty("Artifacts")]
+        [Newtonsoft.Json.JsonProperty("Artifacts")]
         public BuildArtifactInfo[] Artifacts{ get; set; }
 
 

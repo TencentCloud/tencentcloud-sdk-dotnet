@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputModifyNameFront : AbstractModel
+    public class InputModifyNameFront : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名单ID
         /// </summary>
-        [JsonProperty("NameListId")]
+        [Newtonsoft.Json.JsonProperty("NameListId")]
         public long? NameListId{ get; set; }
 
         /// <summary>
         /// 名单名称
         /// </summary>
-        [JsonProperty("ListName")]
+        [Newtonsoft.Json.JsonProperty("ListName")]
         public string ListName{ get; set; }
 
         /// <summary>
         /// 名单状态 [1 启用 2 停用]
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

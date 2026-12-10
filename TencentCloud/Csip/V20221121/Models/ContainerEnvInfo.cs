@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerEnvInfo : AbstractModel
+    public class ContainerEnvInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>节点类型</p>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>docker版本</p>
         /// </summary>
-        [JsonProperty("DockerVersion")]
+        [Newtonsoft.Json.JsonProperty("DockerVersion")]
         public string DockerVersion{ get; set; }
 
         /// <summary>
         /// <p>containerd版本</p>
         /// </summary>
-        [JsonProperty("ContainerdVersion")]
+        [Newtonsoft.Json.JsonProperty("ContainerdVersion")]
         public string ContainerdVersion{ get; set; }
 
         /// <summary>
         /// <p>文件系统类型</p>
         /// </summary>
-        [JsonProperty("FileSystemType")]
+        [Newtonsoft.Json.JsonProperty("FileSystemType")]
         public string FileSystemType{ get; set; }
 
 

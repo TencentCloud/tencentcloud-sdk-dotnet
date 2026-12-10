@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupItem : AbstractModel
+    public class BackupItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要备份的库名
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// 需要备份的表名。 如果传该参数，表示备份该库中的指定表。如果不传该参数则备份该db库
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
 

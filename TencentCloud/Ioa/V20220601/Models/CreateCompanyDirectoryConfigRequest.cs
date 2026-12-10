@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCompanyDirectoryConfigRequest : AbstractModel
+    public class CreateCompanyDirectoryConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业目录类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>企业目录名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>配置是通过 SM2 加密再 Hex 之后的数据</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// <p>是否开启定时同步</p>
         /// </summary>
-        [JsonProperty("SyncEnable")]
+        [Newtonsoft.Json.JsonProperty("SyncEnable")]
         public bool? SyncEnable{ get; set; }
 
         /// <summary>
         /// <p>定时同步的策略，枚举值：支持每4小时（4hours）/每日定时（daily）/每周定时（weekly）</p>
         /// </summary>
-        [JsonProperty("SyncPolicy")]
+        [Newtonsoft.Json.JsonProperty("SyncPolicy")]
         public string SyncPolicy{ get; set; }
 
         /// <summary>
         /// <p>JSON 字符串，针对不同类型的同步策略，提取对应不同的值</p>
         /// </summary>
-        [JsonProperty("SyncPolicyParams")]
+        [Newtonsoft.Json.JsonProperty("SyncPolicyParams")]
         public string SyncPolicyParams{ get; set; }
 
         /// <summary>
         /// <p>是否同步创建认证源</p>
         /// </summary>
-        [JsonProperty("CreateAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("CreateAuthConfig")]
         public bool? CreateAuthConfig{ get; set; }
 
         /// <summary>
         /// <p>是否在登录页展示</p>
         /// </summary>
-        [JsonProperty("DisplayOnLoginPage")]
+        [Newtonsoft.Json.JsonProperty("DisplayOnLoginPage")]
         public bool? DisplayOnLoginPage{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>使用场景：API 创建，快速上手，普通配置等</p>
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// <p>名称多语言</p>
         /// </summary>
-        [JsonProperty("NameI18n")]
+        [Newtonsoft.Json.JsonProperty("NameI18n")]
         public I18nString[] NameI18n{ get; set; }
 
 

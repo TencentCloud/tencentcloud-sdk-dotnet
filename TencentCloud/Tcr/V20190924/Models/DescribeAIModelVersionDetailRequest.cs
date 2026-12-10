@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIModelVersionDetailRequest : AbstractModel
+    public class DescribeAIModelVersionDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TCR实例ID</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// <p>命名空间</p>
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// <p>仓库名</p>
         /// </summary>
-        [JsonProperty("RepositoryName")]
+        [Newtonsoft.Json.JsonProperty("RepositoryName")]
         public string RepositoryName{ get; set; }
 
         /// <summary>
         /// <p>版本</p>
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
 

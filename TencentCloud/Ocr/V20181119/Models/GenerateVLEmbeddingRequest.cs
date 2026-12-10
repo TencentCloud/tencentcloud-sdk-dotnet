@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateVLEmbeddingRequest : AbstractModel
+    public class GenerateVLEmbeddingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>选择生成向量的模型。取值：</p><ul><li>0：vl-embedding-4b</li><li>1：vl-embedding-8b</li><li>2：vl-embedding-2b</li></ul>
+        /// <p>选择生成向量的模型。取值：</p><ul><li>0：vl-embedding-4b</li><li>1：vl-embedding-8b</li><li>2：vl-embedding-flash</li></ul>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>内容类型标识。取值：</p><ul><li>1：文本</li><li>2：图像 URL</li><li>3：视频 URL</li><li>4：图文混合</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>文本内容。仅当 Type 为 1 或 4 时必填，单条文本不超过 2000 字符。</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>图像地址，支持公网 http/https 链接或 base64 内容。仅当 Type 为 2 或 4 时必填。</p>
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// <p>视频地址，支持公网 http/https 链接或 base64 内容。仅当 Type 为 3 时必填。</p>
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
         /// <p>检索场景，未传入该参数时将自动匹配。取值：</p><ul><li>0：自动匹配</li><li>1：图搜图（找同款、相似图），仅 Type 为 2 或 4 时可用</li><li>2：图文搜图（图 + 问题），仅 Type 为 4 时可用</li><li>3：文搜图（纯文本搜图），仅 Type 为 1 或 4 时可用</li><li>4：文搜视频（纯文本搜视频），仅 Type 为 1 或 4 时可用</li><li>5：图搜视频、图文搜视频，仅 Type 为 2 或 4 时可用</li></ul>
         /// </summary>
-        [JsonProperty("SearchMode")]
+        [Newtonsoft.Json.JsonProperty("SearchMode")]
         public string SearchMode{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePkgsRequest : AbstractModel
+    public class DescribePkgsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID，通过调用DescribeApplications接口[获取应用列表](https://cloud.tencent.com/document/api/649/36090)从而获取应用ID，或登录[控制台](https://console.cloud.tencent.com/tsf/app?rid=1)进行查看，调用CreateApplication接口[创建应用](https://cloud.tencent.com/document/product/649/36094)时的返回值
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 查询关键字（支持根据包ID，包名，包版本号搜索）
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// 排序关键字（默认值"UploadTime"），允许值："UploadTime"上传时间, "name"程序包名, "size"应用大小, "id"程序包ID
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 升序：0/降序：1（默认降序）
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public ulong? OrderType{ get; set; }
 
         /// <summary>
         /// 查询起始偏移，大于等于0，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 程序包仓库类型，允许值："public-demo"TSF公共demo仓库, "private"自定义仓库, "default"TSF公共仓库
         /// </summary>
-        [JsonProperty("RepositoryType")]
+        [Newtonsoft.Json.JsonProperty("RepositoryType")]
         public string RepositoryType{ get; set; }
 
         /// <summary>
         /// 仓库ID，可通过调用[仓库信息查询类](https://cloud.tencent.com/document/api/649/45925)接口时出参中的RepositoryId，或登录[控制台](https://console.cloud.tencent.com/tsf/product?rid=1)进行查看
         /// </summary>
-        [JsonProperty("RepositoryId")]
+        [Newtonsoft.Json.JsonProperty("RepositoryId")]
         public string RepositoryId{ get; set; }
 
         /// <summary>
         /// 程序包类型数组支持（fatjar jar war tar.gz zip）
         /// </summary>
-        [JsonProperty("PackageTypeList")]
+        [Newtonsoft.Json.JsonProperty("PackageTypeList")]
         public string[] PackageTypeList{ get; set; }
 
 

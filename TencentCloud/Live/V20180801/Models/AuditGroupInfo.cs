@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditGroupInfo : AbstractModel
+    public class AuditGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标签类型。<br>可取值：TagImage，TagText，TagAudio。</p>
         /// </summary>
-        [JsonProperty("TagType")]
+        [Newtonsoft.Json.JsonProperty("TagType")]
         public string TagType{ get; set; }
 
         /// <summary>
         /// <p>标签组分类列表。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupClassList")]
+        [Newtonsoft.Json.JsonProperty("GroupClassList")]
         public AuditGroupClassInfo[] GroupClassList{ get; set; }
 
 

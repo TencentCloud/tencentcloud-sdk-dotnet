@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VersionWeight : AbstractModel
+    public class VersionWeight : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 函数版本名称
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 该版本的权重
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public float? Weight{ get; set; }
 
 

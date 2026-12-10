@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorInfo : AbstractModel
+    public class MonitorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前分区的编号，从0开始
         /// </summary>
-        [JsonProperty("PartitionNo")]
+        [Newtonsoft.Json.JsonProperty("PartitionNo")]
         public long? PartitionNo{ get; set; }
 
         /// <summary>
         /// 当前分区的偏移量
         /// </summary>
-        [JsonProperty("ConsumerGroupOffset")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupOffset")]
         public long? ConsumerGroupOffset{ get; set; }
 
         /// <summary>
         /// 当前分区未消费的数据量
         /// </summary>
-        [JsonProperty("ConsumerGroupLag")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupLag")]
         public long? ConsumerGroupLag{ get; set; }
 
         /// <summary>
         /// 当前分区的消费延迟(单位为秒)
         /// </summary>
-        [JsonProperty("Latency")]
+        [Newtonsoft.Json.JsonProperty("Latency")]
         public long? Latency{ get; set; }
 
 

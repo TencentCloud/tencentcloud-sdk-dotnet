@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentInstance : AbstractModel
+    public class AgentInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>智能体实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>智能体实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>智能体ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>智能体名称</p>
         /// </summary>
-        [JsonProperty("AgentName")]
+        [Newtonsoft.Json.JsonProperty("AgentName")]
         public string AgentName{ get; set; }
 
         /// <summary>
         /// <p>智能体类型</p>
         /// </summary>
-        [JsonProperty("AgentInternalName")]
+        [Newtonsoft.Json.JsonProperty("AgentInternalName")]
         public string AgentInternalName{ get; set; }
 
         /// <summary>
         /// <p>智能体服务模式</p>
         /// </summary>
-        [JsonProperty("AgentType")]
+        [Newtonsoft.Json.JsonProperty("AgentType")]
         public string AgentType{ get; set; }
 
         /// <summary>
         /// <p>智能体版本</p>
         /// </summary>
-        [JsonProperty("AgentVersion")]
+        [Newtonsoft.Json.JsonProperty("AgentVersion")]
         public string AgentVersion{ get; set; }
 
         /// <summary>
         /// <p>智能体实例状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>智能体实例参数列表</p>
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public Parameter[] Parameters{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>资源绑定Tag列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
 
         /// <summary>
         /// <p>部署位置,intranet-共享版，userVpc-专享版</p>
         /// </summary>
-        [JsonProperty("DeployPlace")]
+        [Newtonsoft.Json.JsonProperty("DeployPlace")]
         public string DeployPlace{ get; set; }
 
         /// <summary>
         /// <p>关联的告警策略ID。</p>
         /// </summary>
-        [JsonProperty("PolicyIds")]
+        [Newtonsoft.Json.JsonProperty("PolicyIds")]
         public string[] PolicyIds{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("ClawConfig")]
+        [Newtonsoft.Json.JsonProperty("ClawConfig")]
         public ClawConfigInfo ClawConfig{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("AllowedActions")]
+        [Newtonsoft.Json.JsonProperty("AllowedActions")]
         public string[] AllowedActions{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("LastActiveTime")]
+        [Newtonsoft.Json.JsonProperty("LastActiveTime")]
         public string LastActiveTime{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>发货进度详情</p>
         /// </summary>
-        [JsonProperty("CreatingProgress")]
+        [Newtonsoft.Json.JsonProperty("CreatingProgress")]
         public CreatingProgress CreatingProgress{ get; set; }
 
         /// <summary>
         /// <p>实例关联的角色名称</p>
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// <p>实例下线时间</p><p>参数格式：2026-08-12 17:02:43</p>
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// <p>商业化资源归属</p>
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// <p>具备能力</p>
         /// </summary>
-        [JsonProperty("Capabilities")]
+        [Newtonsoft.Json.JsonProperty("Capabilities")]
         public string[] Capabilities{ get; set; }
 
         /// <summary>
         /// <p>是否是免部署实例</p>
         /// </summary>
-        [JsonProperty("DeploymentFree")]
+        [Newtonsoft.Json.JsonProperty("DeploymentFree")]
         public bool? DeploymentFree{ get; set; }
 
         /// <summary>
         /// <p>agent memory 服务详情</p>
         /// </summary>
-        [JsonProperty("AgentMem")]
+        [Newtonsoft.Json.JsonProperty("AgentMem")]
         public AgentMemInfo AgentMem{ get; set; }
 
         /// <summary>
         /// <p>关联的 memory（AGM）实例ID（仅免部署实例有值）</p>
         /// </summary>
-        [JsonProperty("MemInstanceId")]
+        [Newtonsoft.Json.JsonProperty("MemInstanceId")]
         public string MemInstanceId{ get; set; }
 
 

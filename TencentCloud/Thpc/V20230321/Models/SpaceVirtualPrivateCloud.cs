@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpaceVirtualPrivateCloud : AbstractModel
+    public class SpaceVirtualPrivateCloud : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 是否用作公网网关
         /// </summary>
-        [JsonProperty("AsVpcGateway")]
+        [Newtonsoft.Json.JsonProperty("AsVpcGateway")]
         public bool? AsVpcGateway{ get; set; }
 
         /// <summary>
         /// 私有网络子网 IP 数组
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
         /// <summary>
         /// 为弹性网卡指定随机生成
         /// </summary>
-        [JsonProperty("Ipv6AddressCount")]
+        [Newtonsoft.Json.JsonProperty("Ipv6AddressCount")]
         public ulong? Ipv6AddressCount{ get; set; }
 
 

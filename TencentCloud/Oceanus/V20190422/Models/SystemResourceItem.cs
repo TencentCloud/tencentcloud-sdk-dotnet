@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SystemResourceItem : AbstractModel
+    public class SystemResourceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 资源类型。1 表示 JAR 包，目前只支持该值。
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public long? ResourceType{ get; set; }
 
         /// <summary>
         /// 资源备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 资源所属地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 资源的最新版本
         /// </summary>
-        [JsonProperty("LatestResourceConfigVersion")]
+        [Newtonsoft.Json.JsonProperty("LatestResourceConfigVersion")]
         public long? LatestResourceConfigVersion{ get; set; }
 
         /// <summary>
         /// 1 是系统提供资源 2 用户提供CONNECTOR
         /// </summary>
-        [JsonProperty("SystemProvide")]
+        [Newtonsoft.Json.JsonProperty("SystemProvide")]
         public long? SystemProvide{ get; set; }
 
 

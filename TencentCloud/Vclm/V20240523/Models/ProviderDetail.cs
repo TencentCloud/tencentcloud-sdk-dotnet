@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProviderDetail : AbstractModel
+    public class ProviderDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>供应商详情</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>错误信息</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

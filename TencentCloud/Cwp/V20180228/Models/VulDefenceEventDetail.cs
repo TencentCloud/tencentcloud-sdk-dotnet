@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulDefenceEventDetail : AbstractModel
+    public class VulDefenceEventDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// cve编号
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// 漏洞事件id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 主机quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 主机名
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 内网ip
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 公网ip
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 0: 尝试攻击(WeDetect) 1:尝试攻击成功(WeDetect) 2:rasp防御事件
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public ulong? EventType{ get; set; }
 
         /// <summary>
         /// 攻击源ip
         /// </summary>
-        [JsonProperty("SourceIp")]
+        [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
         /// 攻击源ip地址所在城市
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 攻击源端口
         /// </summary>
-        [JsonProperty("SourcePort")]
+        [Newtonsoft.Json.JsonProperty("SourcePort")]
         public ulong?[] SourcePort{ get; set; }
 
         /// <summary>
         /// 创建事件时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新事件时间
         /// </summary>
-        [JsonProperty("MergeTime")]
+        [Newtonsoft.Json.JsonProperty("MergeTime")]
         public string MergeTime{ get; set; }
 
         /// <summary>
         /// 事件发生次数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 状态 0: 待处理 1:已防御 2:已处理 3: 已忽略 4: 已删除
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// ONLINE OFFLINE
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
         /// 漏洞描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 修复建议
         /// </summary>
-        [JsonProperty("Fix")]
+        [Newtonsoft.Json.JsonProperty("Fix")]
         public string Fix{ get; set; }
 
         /// <summary>
         /// 攻击payload
         /// </summary>
-        [JsonProperty("NetworkPayload")]
+        [Newtonsoft.Json.JsonProperty("NetworkPayload")]
         public string NetworkPayload{ get; set; }
 
         /// <summary>
         /// 关联进程pid
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// 关联进程主类名
         /// </summary>
-        [JsonProperty("MainClass")]
+        [Newtonsoft.Json.JsonProperty("MainClass")]
         public string MainClass{ get; set; }
 
         /// <summary>
         /// 堆栈信息(rasp特有)
         /// </summary>
-        [JsonProperty("StackTrace")]
+        [Newtonsoft.Json.JsonProperty("StackTrace")]
         public string StackTrace{ get; set; }
 
         /// <summary>
         /// 漏洞ID相关的事件详情(json array格式 rasp特有)
         /// </summary>
-        [JsonProperty("EventDetail")]
+        [Newtonsoft.Json.JsonProperty("EventDetail")]
         public string EventDetail{ get; set; }
 
         /// <summary>
         /// 主机失陷事件进程树(json格式 WeDetect特有)
         /// </summary>
-        [JsonProperty("ExceptionPstree")]
+        [Newtonsoft.Json.JsonProperty("ExceptionPstree")]
         public string ExceptionPstree{ get; set; }
 
         /// <summary>
         /// 主机额外信息
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
 

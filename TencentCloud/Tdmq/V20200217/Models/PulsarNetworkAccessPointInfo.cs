@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PulsarNetworkAccessPointInfo : AbstractModel
+    public class PulsarNetworkAccessPointInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc的id，支撑网和公网接入点，该字段为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网id，支撑网和公网接入点，该字段为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 接入地址
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 1：VPC接入点 
         /// 2：公网接入点
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public ulong? RouteType{ get; set; }
 
         /// <summary>
@@ -67,60 +65,60 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 4:跨地域访问，目标集群已经完成异地切回，等待删除状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public ulong? OperationType{ get; set; }
 
         /// <summary>
         /// 接入点类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccessPointsType")]
+        [Newtonsoft.Json.JsonProperty("AccessPointsType")]
         public string AccessPointsType{ get; set; }
 
         /// <summary>
         /// 带宽，目前只有公网会有这个值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// 类
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityPolicy")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicy")]
         public SecurityPolicy[] SecurityPolicy{ get; set; }
 
         /// <summary>
         /// 是否是标准的接入点 true是标准的 false不是标准的
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StandardAccessPoint")]
+        [Newtonsoft.Json.JsonProperty("StandardAccessPoint")]
         public bool? StandardAccessPoint{ get; set; }
 
         /// <summary>
         /// 可用区信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 是否开启TLS加密
         /// </summary>
-        [JsonProperty("Tls")]
+        [Newtonsoft.Json.JsonProperty("Tls")]
         public bool? Tls{ get; set; }
 
         /// <summary>
         /// 接入点自定义域名
         /// </summary>
-        [JsonProperty("CustomUrl")]
+        [Newtonsoft.Json.JsonProperty("CustomUrl")]
         public string CustomUrl{ get; set; }
 
         /// <summary>
         /// 接入点绑定的安全组id列表，仅限vpc接入点有效
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
 

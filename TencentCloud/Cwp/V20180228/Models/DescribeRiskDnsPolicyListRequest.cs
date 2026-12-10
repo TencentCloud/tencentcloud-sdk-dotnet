@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRiskDnsPolicyListRequest : AbstractModel
+    public class DescribeRiskDnsPolicyListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>PolicyAction- int - 是否必填：否 - 策略动作</li>
         /// <li>IsEnabled - int - 是否必填：否 - 是否生效</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 限制条数,默认10,最大100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量,默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 排序方式: [ASC:升序|DESC:降序]
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 可选排序列: [HostScope|UpdateTime]
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

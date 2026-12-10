@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TTSMode : AbstractModel
+    public class TTSMode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Ivld.V20210903.Models
         /// 2代表1.5倍
         /// 如果需要更细化的语速，可以保留小数点后 2 位，例如0.5/1.25/2.81等。
         /// </summary>
-        [JsonProperty("Speed")]
+        [Newtonsoft.Json.JsonProperty("Speed")]
         public float? Speed{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Ivld.V20210903.Models
         /// 
         /// 
         /// </summary>
-        [JsonProperty("VoiceType")]
+        [Newtonsoft.Json.JsonProperty("VoiceType")]
         public long? VoiceType{ get; set; }
 
 

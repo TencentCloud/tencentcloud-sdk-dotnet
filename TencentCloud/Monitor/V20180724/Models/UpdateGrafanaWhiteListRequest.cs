@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateGrafanaWhiteListRequest : AbstractModel
+    public class UpdateGrafanaWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Grafana 实例 ID，例如：grafana-abcdefgh
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 白名单数组，输入白名单 IP 或 CIDR，如：127.0.0.1或127.0.0.1/24
         /// 如有多个 IP 可换行输入
         /// </summary>
-        [JsonProperty("Whitelist")]
+        [Newtonsoft.Json.JsonProperty("Whitelist")]
         public string[] Whitelist{ get; set; }
 
 

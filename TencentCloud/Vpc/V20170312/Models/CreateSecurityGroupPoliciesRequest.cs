@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSecurityGroupPoliciesRequest : AbstractModel
+    public class CreateSecurityGroupPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全组实例ID，例如sg-33ocnj9n，可通过<a href="https://cloud.tencent.com/document/product/215/15808">DescribeSecurityGroups</a>获取。
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// 安全组规则集合。
         /// </summary>
-        [JsonProperty("SecurityGroupPolicySet")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupPolicySet")]
         public SecurityGroupPolicySet SecurityGroupPolicySet{ get; set; }
 
 

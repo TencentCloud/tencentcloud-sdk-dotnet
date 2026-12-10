@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CellContent : AbstractModel
+    public class CellContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 段落编号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParagNo")]
+        [Newtonsoft.Json.JsonProperty("ParagNo")]
         public long? ParagNo{ get; set; }
 
         /// <summary>
         /// 字体大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WordSize")]
+        [Newtonsoft.Json.JsonProperty("WordSize")]
         public long? WordSize{ get; set; }
 
 

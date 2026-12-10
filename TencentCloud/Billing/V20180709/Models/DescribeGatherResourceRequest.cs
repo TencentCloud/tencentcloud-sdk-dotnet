@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGatherResourceRequest : AbstractModel
+    public class DescribeGatherResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数量，最大值为1000</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>账单月份，格式为2024-02，不传默认当前月</p>
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// <p>分账单元唯一标识，用作筛选</p>
         /// </summary>
-        [JsonProperty("TreeNodeUniqKey")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKey")]
         public string TreeNodeUniqKey{ get; set; }
 
         /// <summary>
         /// <p>资源目录类别，枚举值如下：<br>all - 全部<br>none - 未归集</p><p>枚举值：</p><ul><li>all： 全部</li><li>none： 未归集</li><li>allocation： 已公摊资源</li><li>gather： 已归集资源</li></ul>
         /// </summary>
-        [JsonProperty("GatherType")]
+        [Newtonsoft.Json.JsonProperty("GatherType")]
         public string GatherType{ get; set; }
 
         /// <summary>
         /// <p>排序字段，枚举值如下：<br>realCost  - 折后总价<br>cashPayAmount - 现金金额<br>voucherPayAmount - 代金券金额<br>incentivePayAmount  - 赠送金金额<br>transferPayAmount -分成金金额</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// <p>排序类型，枚举值如下：<br>asc - 升序<br>desc - 降序</p>
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
         /// <p>产品编码，用作筛选</p>
         /// </summary>
-        [JsonProperty("BusinessCodes")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodes")]
         public string[] BusinessCodes{ get; set; }
 
         /// <summary>
         /// <p>子产品编码，用作筛选</p>
         /// </summary>
-        [JsonProperty("ProductCodes")]
+        [Newtonsoft.Json.JsonProperty("ProductCodes")]
         public string[] ProductCodes{ get; set; }
 
         /// <summary>
         /// <p>组件名称编码，用作筛选</p>
         /// </summary>
-        [JsonProperty("ItemCodes")]
+        [Newtonsoft.Json.JsonProperty("ItemCodes")]
         public string[] ItemCodes{ get; set; }
 
         /// <summary>
         /// <p>地域ID，用作筛选</p>
         /// </summary>
-        [JsonProperty("RegionIds")]
+        [Newtonsoft.Json.JsonProperty("RegionIds")]
         public ulong?[] RegionIds{ get; set; }
 
         /// <summary>
         /// <p>实例类型编码，用作筛选</p>
         /// </summary>
-        [JsonProperty("InstanceTypes")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypes")]
         public string[] InstanceTypes{ get; set; }
 
         /// <summary>
         /// <p>计费模式编码，用作筛选</p>
         /// </summary>
-        [JsonProperty("PayModes")]
+        [Newtonsoft.Json.JsonProperty("PayModes")]
         public string[] PayModes{ get; set; }
 
         /// <summary>
         /// <p>操作者UIN，用作筛选</p>
         /// </summary>
-        [JsonProperty("OperateUins")]
+        [Newtonsoft.Json.JsonProperty("OperateUins")]
         public string[] OperateUins{ get; set; }
 
         /// <summary>
         /// <p>使用者UIN，用作筛选</p>
         /// </summary>
-        [JsonProperty("OwnerUins")]
+        [Newtonsoft.Json.JsonProperty("OwnerUins")]
         public string[] OwnerUins{ get; set; }
 
         /// <summary>
         /// <p>模糊搜索：支持标签、资源id、资源别名</p>
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// <p>标签，用作筛选</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string[] Tag{ get; set; }
 
         /// <summary>
         /// <p>项目ID，用作筛选</p>
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
         /// <p>交易类型编码，用作筛选</p>
         /// </summary>
-        [JsonProperty("ActionTypes")]
+        [Newtonsoft.Json.JsonProperty("ActionTypes")]
         public string[] ActionTypes{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ape.V20200513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageItem : AbstractModel
+    public class ImageItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片ID
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public ulong? ImageId{ get; set; }
 
         /// <summary>
         /// 图片标题
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 图片描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 图片预览链接
         /// </summary>
-        [JsonProperty("PreviewUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewUrl")]
         public string PreviewUrl{ get; set; }
 
         /// <summary>
         /// 图片缩略图
         /// </summary>
-        [JsonProperty("ThumbUrl")]
+        [Newtonsoft.Json.JsonProperty("ThumbUrl")]
         public string ThumbUrl{ get; set; }
 
         /// <summary>
         /// 图片供应商
         /// </summary>
-        [JsonProperty("Vendor")]
+        [Newtonsoft.Json.JsonProperty("Vendor")]
         public string Vendor{ get; set; }
 
         /// <summary>
         /// 图片关键词
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string Keywords{ get; set; }
 
         /// <summary>
         /// 宽
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 高
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

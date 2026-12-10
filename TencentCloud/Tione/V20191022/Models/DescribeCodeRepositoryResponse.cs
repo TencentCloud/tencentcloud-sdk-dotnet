@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCodeRepositoryResponse : AbstractModel
+    public class DescribeCodeRepositoryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("LastModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedTime")]
         public string LastModifiedTime{ get; set; }
 
         /// <summary>
         /// 存储库名称
         /// </summary>
-        [JsonProperty("CodeRepositoryName")]
+        [Newtonsoft.Json.JsonProperty("CodeRepositoryName")]
         public string CodeRepositoryName{ get; set; }
 
         /// <summary>
         /// Git存储配置
         /// </summary>
-        [JsonProperty("GitConfig")]
+        [Newtonsoft.Json.JsonProperty("GitConfig")]
         public GitConfig GitConfig{ get; set; }
 
         /// <summary>
         /// 是否有Git凭证
         /// </summary>
-        [JsonProperty("NoSecret")]
+        [Newtonsoft.Json.JsonProperty("NoSecret")]
         public bool? NoSecret{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

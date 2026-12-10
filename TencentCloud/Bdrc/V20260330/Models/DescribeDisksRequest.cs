@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDisksRequest : AbstractModel
+    public class DescribeDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要查询信息的云盘ID列表
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
         /// 云盘所在地域
         /// </summary>
-        [JsonProperty("DiskRegion")]
+        [Newtonsoft.Json.JsonProperty("DiskRegion")]
         public string DiskRegion{ get; set; }
 
 

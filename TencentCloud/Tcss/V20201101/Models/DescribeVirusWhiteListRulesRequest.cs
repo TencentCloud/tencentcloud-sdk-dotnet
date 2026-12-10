@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVirusWhiteListRulesRequest : AbstractModel
+    public class DescribeVirusWhiteListRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分页大小，默认为10</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页偏移量，默认为0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>排序方向，ASC/DESC，默认DESC</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>排序字段，支持 InsertTime/UpdateTime</p>
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// <p>过滤</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public RunTimeFilters[] Filters{ get; set; }
 
 

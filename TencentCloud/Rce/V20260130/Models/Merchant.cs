@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Merchant : AbstractModel
+    public class Merchant : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>商家ID</p>
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// <p>商家名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>商家的注册时间</p><p>参数格式：符合ISO 8601标准的带UTC时区的毫秒级时间</p>
+        /// <p>商家的注册时间</p><p>参数格式：符合ISO 8601标准的带相对UTC时区偏移的毫秒级时间</p>
         /// </summary>
-        [JsonProperty("RegisterTime")]
+        [Newtonsoft.Json.JsonProperty("RegisterTime")]
         public string RegisterTime{ get; set; }
 
         /// <summary>
         /// <p>商家类别代码</p><p>参数格式：符合ISO 18245标准的4位编号</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>商家电话</p><p>参数格式：符合E.164标准的带“+”、地区编码和号码的格式</p>
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// <p>商家邮件</p>
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// <p>商家店铺网址</p>
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// <p>商家地址</p>
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public Address Address{ get; set; }
 
         /// <summary>
         /// <p>商家等级</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>经营类型</p><p>枚举值：</p><ul><li>person： 个人</li><li>company： 企业</li></ul>
         /// </summary>
-        [JsonProperty("BusinessType")]
+        [Newtonsoft.Json.JsonProperty("BusinessType")]
         public string BusinessType{ get; set; }
 
         /// <summary>
         /// <p>商家在售商品数量</p>
         /// </summary>
-        [JsonProperty("GoodsQuantity")]
+        [Newtonsoft.Json.JsonProperty("GoodsQuantity")]
         public long? GoodsQuantity{ get; set; }
 
         /// <summary>
         /// <p>商家历史销售数量</p>
         /// </summary>
-        [JsonProperty("HistoricSalesQuantity")]
+        [Newtonsoft.Json.JsonProperty("HistoricSalesQuantity")]
         public long? HistoricSalesQuantity{ get; set; }
 
         /// <summary>
         /// <p>商家历史销售总额</p>
         /// </summary>
-        [JsonProperty("HistoricSalesAmount")]
+        [Newtonsoft.Json.JsonProperty("HistoricSalesAmount")]
         public Amount HistoricSalesAmount{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDispenseRegionRequest : AbstractModel
+    public class DescribeDispenseRegionRequest : TencentCloud.Common.AbstractModel
     {
         
 

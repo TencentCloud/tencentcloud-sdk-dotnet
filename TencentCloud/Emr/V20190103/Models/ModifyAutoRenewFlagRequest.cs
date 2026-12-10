@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAutoRenewFlagRequest : AbstractModel
+    public class ModifyAutoRenewFlagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
         /// <summary>
         /// NOTIFY_AND_MANUAL_RENEW：表示通知即将过期，但不自动续费  NOTIFY_AND_AUTO_RENEW：表示通知即将过期，而且自动续费  DISABLE_NOTIFY_AND_MANUAL_RENEW：表示不通知即将过期，也不自动续费。
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// 计算资源id
         /// </summary>
-        [JsonProperty("ComputeResourceId")]
+        [Newtonsoft.Json.JsonProperty("ComputeResourceId")]
         public string ComputeResourceId{ get; set; }
 
 

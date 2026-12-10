@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchedulerPolicyConfig : AbstractModel
+    public class SchedulerPolicyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调度器名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchedulerName")]
+        [Newtonsoft.Json.JsonProperty("SchedulerName")]
         public string SchedulerName{ get; set; }
 
         /// <summary>
         /// 调度器plugin配置参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PluginConfigs")]
+        [Newtonsoft.Json.JsonProperty("PluginConfigs")]
         public SchedulerPluginConfigs[] PluginConfigs{ get; set; }
 
         /// <summary>
         /// 插件配置
         /// </summary>
-        [JsonProperty("PluginSet")]
+        [Newtonsoft.Json.JsonProperty("PluginSet")]
         public PluginSet PluginSet{ get; set; }
 
 

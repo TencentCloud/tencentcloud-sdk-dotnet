@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageSeries : AbstractModel
+    public class UsageSeries : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>[tokens / apikey_usage 族]总 token 数用量时间周期内的 JSON 字符串形式，如 <code>&quot;[12,null,15]&quot;</code>。</p>
         /// </summary>
-        [JsonProperty("TotalToken")]
+        [Newtonsoft.Json.JsonProperty("TotalToken")]
         public string TotalToken{ get; set; }
 
         /// <summary>
         /// <p>[tokens / apikey_usage 族]输入 token 数用量时间周期内的 JSON 字符串形式，如 <code>&quot;[7,null,9]&quot;</code>。</p>
         /// </summary>
-        [JsonProperty("InputTotalToken")]
+        [Newtonsoft.Json.JsonProperty("InputTotalToken")]
         public string InputTotalToken{ get; set; }
 
         /// <summary>
         /// <p>[tokens / apikey_usage 族]输出 token 数用量时间周期内的 JSON 字符串形式，如 <code>&quot;[5,null,6]&quot;</code>。</p>
         /// </summary>
-        [JsonProperty("OutputTotalToken")]
+        [Newtonsoft.Json.JsonProperty("OutputTotalToken")]
         public string OutputTotalToken{ get; set; }
 
         /// <summary>
         /// <p>[tokens / apikey_usage 族]读缓存 token 数用量时间周期内的 JSON 字符串形式，如<code>&quot;[5,null,6]&quot;</code>。</p>
         /// </summary>
-        [JsonProperty("CacheTotalToken")]
+        [Newtonsoft.Json.JsonProperty("CacheTotalToken")]
         public string CacheTotalToken{ get; set; }
 
         /// <summary>
         /// <p>[search 族] 搜索请求数用量时间周期内的 JSON 字符串形式，如<code>&quot;[5,null,6]&quot;</code>。</p>
         /// </summary>
-        [JsonProperty("SearchRequestCount")]
+        [Newtonsoft.Json.JsonProperty("SearchRequestCount")]
         public string SearchRequestCount{ get; set; }
 
         /// <summary>
         /// <p>[search 族] 搜索引擎调用次数用量时间周期内的 JSON 字符串形式，如<code>&quot;[5,null,6]&quot;</code>。</p>
         /// </summary>
-        [JsonProperty("SearchCount")]
+        [Newtonsoft.Json.JsonProperty("SearchCount")]
         public string SearchCount{ get; set; }
 
         /// <summary>
         /// <p>[apikey_usage 族] 请求次数在时间周期内的 JSON 字符串形式，如 <code>&quot;[12,null,15]&quot;</code>。</p>
         /// </summary>
-        [JsonProperty("RequestCount")]
+        [Newtonsoft.Json.JsonProperty("RequestCount")]
         public string RequestCount{ get; set; }
 
         /// <summary>
         /// <p>[apikey_usage 族] 请求失败次数在时间周期内的 JSON 字符串形式，如 &quot;[12,null,15]&quot;。</p>
         /// </summary>
-        [JsonProperty("RequestFailCount")]
+        [Newtonsoft.Json.JsonProperty("RequestFailCount")]
         public string RequestFailCount{ get; set; }
 
 

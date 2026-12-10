@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePlaybackItemRequest : AbstractModel
+    public class DeletePlaybackItemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>低代码互动课堂的SdkAppId。</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>课堂ID。</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
 

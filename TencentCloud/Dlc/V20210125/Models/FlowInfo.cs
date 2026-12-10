@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowInfo : AbstractModel
+    public class FlowInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>流程ID</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
         /// <summary>
         /// <p>流程编码</p>
         /// </summary>
-        [JsonProperty("WorkFlowCode")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowCode")]
         public string WorkFlowCode{ get; set; }
 
         /// <summary>
         /// <p>流程状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

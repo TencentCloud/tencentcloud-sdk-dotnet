@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWorkflowPermission : AbstractModel
+    public class DeleteWorkflowPermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的授权目标类型（用户：user，角色：role，组：group）
         /// </summary>
-        [JsonProperty("PermissionTargetType")]
+        [Newtonsoft.Json.JsonProperty("PermissionTargetType")]
         public string PermissionTargetType{ get; set; }
 
         /// <summary>
         /// 要删除的授权目标id(userId/roleId)
         /// </summary>
-        [JsonProperty("PermissionTargetId")]
+        [Newtonsoft.Json.JsonProperty("PermissionTargetId")]
         public string PermissionTargetId{ get; set; }
 
         /// <summary>
         /// 要删除的授权权限类型数组(CAN_VIEW/CAN_RUN/CAN_EDIT/CAN_MANAGE，当前仅支持CAN_MANAGE)
         /// </summary>
-        [JsonProperty("PermissionTypeList")]
+        [Newtonsoft.Json.JsonProperty("PermissionTypeList")]
         public string[] PermissionTypeList{ get; set; }
 
 

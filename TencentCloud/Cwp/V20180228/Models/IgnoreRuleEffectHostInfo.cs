@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IgnoreRuleEffectHostInfo : AbstractModel
+    public class IgnoreRuleEffectHostInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机名称
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 危害等级：1-低位，2-中危，3-高危，4-严重
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 主机标签数组
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public string[] TagList{ get; set; }
 
         /// <summary>
         /// 状态：0-未通过，1-忽略，3-已通过，5-检测中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 最后检测时间
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// 事件id
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
         /// <summary>
         /// 主机quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
 

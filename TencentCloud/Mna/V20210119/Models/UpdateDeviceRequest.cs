@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDeviceRequest : AbstractModel
+    public class UpdateDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备id
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 设备备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 更新设备网络信息
         /// </summary>
-        [JsonProperty("UpdateNetInfo")]
+        [Newtonsoft.Json.JsonProperty("UpdateNetInfo")]
         public UpdateNetInfo[] UpdateNetInfo{ get; set; }
 
         /// <summary>
         /// 设备无流量包处理方式，0: 按量付费，1: 截断加速
         /// </summary>
-        [JsonProperty("FlowTrunc")]
+        [Newtonsoft.Json.JsonProperty("FlowTrunc")]
         public long? FlowTrunc{ get; set; }
 
 

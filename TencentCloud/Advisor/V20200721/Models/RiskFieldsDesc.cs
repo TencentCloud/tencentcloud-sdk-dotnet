@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Advisor.V20200721.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskFieldsDesc : AbstractModel
+    public class RiskFieldsDesc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段ID
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// 字段名称
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
@@ -43,14 +41,14 @@ namespace TencentCloud.Advisor.V20200721.Models
         /// stringSlice : 字符串数组类型，例如["a", "b"]
         /// tags: 标签类型, 例如: [{"Key":"kkk","Value":"vvv"},{"Key":"kkk2","Value":"vvv2"}]
         /// </summary>
-        [JsonProperty("FieldType")]
+        [Newtonsoft.Json.JsonProperty("FieldType")]
         public string FieldType{ get; set; }
 
         /// <summary>
         /// 字段值对应字典
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FieldDict")]
+        [Newtonsoft.Json.JsonProperty("FieldDict")]
         public KeyValue[] FieldDict{ get; set; }
 
 

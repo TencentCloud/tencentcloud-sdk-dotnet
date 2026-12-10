@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreInstanceRequest : AbstractModel
+    public class RestoreInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待操作的实例ID，可通过 [DescribeInstances](https://cloud.tencent.com/document/product/239/20018) 接口返回值中的 InstanceId 获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 备份ID，可通过 [DescribeInstanceBackups](https://cloud.tencent.com/document/product/239/20011) 接口返回的参数 RedisBackupSet 获取。
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public string BackupId{ get; set; }
 
         /// <summary>
         /// 实例密码，恢复实例时，需要校验实例密码（免密实例不需要传密码）
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

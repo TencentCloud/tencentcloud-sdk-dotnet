@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PathRule : AbstractModel
+    public class PathRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,28 +28,28 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// true：开启
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Regex")]
+        [Newtonsoft.Json.JsonProperty("Regex")]
         public bool? Regex{ get; set; }
 
         /// <summary>
         /// 匹配的URL路径，仅支持Url路径，不支持参数。默认完全匹配，开启通配符“*”匹配后，最多支持5个通配符，最大长度为1024个字符。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 路径匹配时的回源源站。暂不支持开了私有读写的COS源。不填写时沿用默认源站。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public string Origin{ get; set; }
 
         /// <summary>
         /// 路径匹配时回源的Host头部。不填写时沿用默认ServerName。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
@@ -61,21 +59,21 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 默认为CN。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginArea")]
+        [Newtonsoft.Json.JsonProperty("OriginArea")]
         public string OriginArea{ get; set; }
 
         /// <summary>
         /// 路径匹配时回源的URI路径，必须以“/”开头，不包含参数部分。最大长度为1024个字符。可使用$1, $2, $3, $4, $5分别捕获匹配路径中的通配符号“*”，最多支持10个捕获值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ForwardUri")]
+        [Newtonsoft.Json.JsonProperty("ForwardUri")]
         public string ForwardUri{ get; set; }
 
         /// <summary>
         /// 路径匹配时回源的头部设置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestHeaders")]
+        [Newtonsoft.Json.JsonProperty("RequestHeaders")]
         public HttpHeaderRule[] RequestHeaders{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// true：开启
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FullMatch")]
+        [Newtonsoft.Json.JsonProperty("FullMatch")]
         public bool? FullMatch{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FilterItem : AbstractModel
+    public class FilterItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 筛选内容。
         /// 例如筛选审核状态可以使用"AuditStatus"
         /// </summary>
-        [JsonProperty("FilterKey")]
+        [Newtonsoft.Json.JsonProperty("FilterKey")]
         public string FilterKey{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// "PictureFailed":"图片审核失败",
         /// "ContentAndPictureFailed":"图片和内容审核失败",
         /// </summary>
-        [JsonProperty("FilterValue")]
+        [Newtonsoft.Json.JsonProperty("FilterValue")]
         public string[] FilterValue{ get; set; }
 
 

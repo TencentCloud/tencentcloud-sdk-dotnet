@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCosTokenRequest : AbstractModel
+    public class CreateCosTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 服务版本ID
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// 包名
         /// </summary>
-        [JsonProperty("PkgName")]
+        [Newtonsoft.Json.JsonProperty("PkgName")]
         public string PkgName{ get; set; }
 
         /// <summary>
         /// optType 1上传  2查询
         /// </summary>
-        [JsonProperty("OptType")]
+        [Newtonsoft.Json.JsonProperty("OptType")]
         public long? OptType{ get; set; }
 
         /// <summary>
         /// 来源 channel
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
 

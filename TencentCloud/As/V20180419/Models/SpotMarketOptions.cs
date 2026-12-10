@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpotMarketOptions : AbstractModel
+    public class SpotMarketOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 竞价出价，例如“1.05”
         /// </summary>
-        [JsonProperty("MaxPrice")]
+        [Newtonsoft.Json.JsonProperty("MaxPrice")]
         public string MaxPrice{ get; set; }
 
         /// <summary>
         /// 竞价请求类型，当前仅支持类型：one-time，默认值为one-time
         /// </summary>
-        [JsonProperty("SpotInstanceType")]
+        [Newtonsoft.Json.JsonProperty("SpotInstanceType")]
         public string SpotInstanceType{ get; set; }
 
 

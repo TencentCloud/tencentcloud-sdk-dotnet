@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputSRTSourceAddressResp : AbstractModel
+    public class OutputSRTSourceAddressResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听IP。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 监听端口。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClsTopicExtendInfo : AbstractModel
+    public class ClsTopicExtendInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志主题免鉴权配置信息
         /// </summary>
-        [JsonProperty("AnonymousAccess")]
+        [Newtonsoft.Json.JsonProperty("AnonymousAccess")]
         public ClsAnonymousInfo AnonymousAccess{ get; set; }
 
 

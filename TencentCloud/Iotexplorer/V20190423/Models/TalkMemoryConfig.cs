@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TalkMemoryConfig : AbstractModel
+    public class TalkMemoryConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用长期记忆；启用时需满足产品和运行时能力要求
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

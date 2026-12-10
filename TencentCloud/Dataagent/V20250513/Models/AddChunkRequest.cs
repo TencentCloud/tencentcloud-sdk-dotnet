@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddChunkRequest : AbstractModel
+    public class AddChunkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 文件ID
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 新增chunk的后面一个ChunkID。如果是空就是插到队尾。插入位置的下一个 chunkId。如果插到最前面，传入原切片的第一个。
         /// </summary>
-        [JsonProperty("BeforeChunkId")]
+        [Newtonsoft.Json.JsonProperty("BeforeChunkId")]
         public string BeforeChunkId{ get; set; }
 
         /// <summary>
         /// 显式指定的位置,实际的位置。从 0 开始计算。0 代表插到最前面，chunk total 代表插到最后面。
         /// </summary>
-        [JsonProperty("InsertPos")]
+        [Newtonsoft.Json.JsonProperty("InsertPos")]
         public long? InsertPos{ get; set; }
 
         /// <summary>
         /// chunk内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 新 Chunk 插入到目标 Chunk ​之后的位置。插入位置的上一个 chunkId
         /// </summary>
-        [JsonProperty("AfterChunkId")]
+        [Newtonsoft.Json.JsonProperty("AfterChunkId")]
         public string AfterChunkId{ get; set; }
 
         /// <summary>
         /// 知识库id
         /// </summary>
-        [JsonProperty("KnowledgeBaseId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseId")]
         public string KnowledgeBaseId{ get; set; }
 
 

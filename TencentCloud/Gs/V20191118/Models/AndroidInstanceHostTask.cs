@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AndroidInstanceHostTask : AbstractModel
+    public class AndroidInstanceHostTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 宿主机序列号
         /// </summary>
-        [JsonProperty("HostSerialNumber")]
+        [Newtonsoft.Json.JsonProperty("HostSerialNumber")]
         public string HostSerialNumber{ get; set; }
 
 

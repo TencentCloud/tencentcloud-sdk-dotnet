@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSmsTemplateListRequest : AbstractModel
+    public class DescribeSmsTemplateListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,28 +27,28 @@ namespace TencentCloud.Sms.V20210111.Models
         /// 0：表示国内短信。
         /// 1：表示国际/港澳台短信。
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
         /// <summary>
         /// 模板 ID 数组。数组为空时默认查询模板列表信息，请使用 Limit 和 Offset 字段设置查询范围。
         /// <dx-alert infotype="notice" title="注意">默认数组长度最大100</dx-alert>
         /// </summary>
-        [JsonProperty("TemplateIdSet")]
+        [Newtonsoft.Json.JsonProperty("TemplateIdSet")]
         public ulong?[] TemplateIdSet{ get; set; }
 
         /// <summary>
         /// 最大上限，最多100。
         /// 注：默认为0，TemplateIdSet 为空时启用。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量。
         /// 注：默认为0，TemplateIdSet 为空时启用。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

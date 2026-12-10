@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserInfoRequest : AbstractModel
+    public class DescribeUserInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用名称。</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>用户标识。</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetachNetworkInterfaceRequest : AbstractModel
+    public class DetachNetworkInterfaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 弹性网卡实例ID，例如：eni-m6dyj72l。可通过[DescribeNetworkInterfaces](https://cloud.tencent.com/document/product/215/15817)接口获取。
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// CVM实例ID。形如：ins-r8hr2upy。可通过[DescribeInstances](https://cloud.tencent.com/document/product/213/15728)接口获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 用于保证请求幂等性的字符串。该字符串由客户生成，需保证不同请求之间唯一，最大值不超过64个ASCII字符。若不指定该参数，则无法保证请求的幂等性。	
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
 

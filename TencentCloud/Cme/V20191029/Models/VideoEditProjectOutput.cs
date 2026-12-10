@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoEditProjectOutput : AbstractModel
+    public class VideoEditProjectOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导出的多媒体创作引擎媒体 Id，仅当导出目标为多媒体创作引擎媒体时有效。
         /// </summary>
-        [JsonProperty("MaterialId")]
+        [Newtonsoft.Json.JsonProperty("MaterialId")]
         public string MaterialId{ get; set; }
 
         /// <summary>
         /// 云点播媒资 FileId。
         /// </summary>
-        [JsonProperty("VodFileId")]
+        [Newtonsoft.Json.JsonProperty("VodFileId")]
         public string VodFileId{ get; set; }
 
         /// <summary>
         /// 导出的媒资 URL。
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// 元信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public MediaMetaData MetaData{ get; set; }
 
         /// <summary>
         /// 导出视频的封面图片 URL。
         /// </summary>
-        [JsonProperty("CoverURL")]
+        [Newtonsoft.Json.JsonProperty("CoverURL")]
         public string CoverURL{ get; set; }
 
 

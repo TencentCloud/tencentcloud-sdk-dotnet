@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNativeGatewayServerGroupRequest : AbstractModel
+    public class CreateNativeGatewayServerGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关实例id。
         /// 只支持后付费实例
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 网关分组名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 节点配置
         /// </summary>
-        [JsonProperty("NodeConfig")]
+        [Newtonsoft.Json.JsonProperty("NodeConfig")]
         public CloudNativeAPIGatewayNodeConfig NodeConfig{ get; set; }
 
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 公网带宽信息
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 公网配置。
         /// </summary>
-        [JsonProperty("InternetConfig")]
+        [Newtonsoft.Json.JsonProperty("InternetConfig")]
         public InternetConfig InternetConfig{ get; set; }
 
 

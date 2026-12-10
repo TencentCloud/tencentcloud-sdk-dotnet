@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableGroupInfo : AbstractModel
+    public class TableGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表格组ID
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// 表格组名称
         /// </summary>
-        [JsonProperty("TableGroupName")]
+        [Newtonsoft.Json.JsonProperty("TableGroupName")]
         public string TableGroupName{ get; set; }
 
         /// <summary>
         /// 表格组创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 表格组包含的表格数量
         /// </summary>
-        [JsonProperty("TableCount")]
+        [Newtonsoft.Json.JsonProperty("TableCount")]
         public ulong? TableCount{ get; set; }
 
         /// <summary>
         /// 表格组包含的表格存储总量（MB）
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public ulong? TotalSize{ get; set; }
 
         /// <summary>
         /// 表格Txh备份文件多少天后过期删除
         /// </summary>
-        [JsonProperty("TxhBackupExpireDay")]
+        [Newtonsoft.Json.JsonProperty("TxhBackupExpireDay")]
         public ulong? TxhBackupExpireDay{ get; set; }
 
         /// <summary>
         /// 是否开启mysql负载均衡,0未开启 1开启中 2已开启
         /// </summary>
-        [JsonProperty("EnableMysql")]
+        [Newtonsoft.Json.JsonProperty("EnableMysql")]
         public ulong? EnableMysql{ get; set; }
 
         /// <summary>
         /// mysql负载均衡vip
         /// </summary>
-        [JsonProperty("MysqlConnIp")]
+        [Newtonsoft.Json.JsonProperty("MysqlConnIp")]
         public string MysqlConnIp{ get; set; }
 
         /// <summary>
         /// mysql负载均衡vport
         /// </summary>
-        [JsonProperty("MysqlConnPort")]
+        [Newtonsoft.Json.JsonProperty("MysqlConnPort")]
         public ulong? MysqlConnPort{ get; set; }
 
 

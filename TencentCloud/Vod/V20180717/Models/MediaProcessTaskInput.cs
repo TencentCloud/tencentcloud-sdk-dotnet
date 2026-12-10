@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaProcessTaskInput : AbstractModel
+    public class MediaProcessTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频转码任务列表。
         /// </summary>
-        [JsonProperty("TranscodeTaskSet")]
+        [Newtonsoft.Json.JsonProperty("TranscodeTaskSet")]
         public TranscodeTaskInput[] TranscodeTaskSet{ get; set; }
 
         /// <summary>
         /// 视频转动图任务列表。
         /// </summary>
-        [JsonProperty("AnimatedGraphicTaskSet")]
+        [Newtonsoft.Json.JsonProperty("AnimatedGraphicTaskSet")]
         public AnimatedGraphicTaskInput[] AnimatedGraphicTaskSet{ get; set; }
 
         /// <summary>
         /// 对视频按时间点截图任务列表。
         /// </summary>
-        [JsonProperty("SnapshotByTimeOffsetTaskSet")]
+        [Newtonsoft.Json.JsonProperty("SnapshotByTimeOffsetTaskSet")]
         public SnapshotByTimeOffsetTaskInput[] SnapshotByTimeOffsetTaskSet{ get; set; }
 
         /// <summary>
         /// 对视频采样截图任务列表。
         /// </summary>
-        [JsonProperty("SampleSnapshotTaskSet")]
+        [Newtonsoft.Json.JsonProperty("SampleSnapshotTaskSet")]
         public SampleSnapshotTaskInput[] SampleSnapshotTaskSet{ get; set; }
 
         /// <summary>
         /// 对视频截雪碧图任务列表。
         /// </summary>
-        [JsonProperty("ImageSpriteTaskSet")]
+        [Newtonsoft.Json.JsonProperty("ImageSpriteTaskSet")]
         public ImageSpriteTaskInput[] ImageSpriteTaskSet{ get; set; }
 
         /// <summary>
         /// 对视频截图做封面任务列表。
         /// </summary>
-        [JsonProperty("CoverBySnapshotTaskSet")]
+        [Newtonsoft.Json.JsonProperty("CoverBySnapshotTaskSet")]
         public CoverBySnapshotTaskInput[] CoverBySnapshotTaskSet{ get; set; }
 
         /// <summary>
         /// 对视频转自适应码流任务列表。
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingTaskSet")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingTaskSet")]
         public AdaptiveDynamicStreamingTaskInput[] AdaptiveDynamicStreamingTaskSet{ get; set; }
 
 

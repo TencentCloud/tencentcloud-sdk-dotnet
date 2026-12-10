@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountVirtualGroupsData : AbstractModel
+    public class DescribeAccountVirtualGroupsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>id(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>分组id(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public ulong? AccountGroupId{ get; set; }
 
         /// <summary>
         /// <p>账户虚拟组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>源类型，手动、自动(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }
 
         /// <summary>
         /// <p>扩展信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public string ExtraInfo{ get; set; }
 
         /// <summary>
         /// <p>用户总数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserTotal")]
+        [Newtonsoft.Json.JsonProperty("UserTotal")]
         public long? UserTotal{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Itime")]
+        [Newtonsoft.Json.JsonProperty("Itime")]
         public string Itime{ get; set; }
 
         /// <summary>
         /// <p>最后更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Utime")]
+        [Newtonsoft.Json.JsonProperty("Utime")]
         public string Utime{ get; set; }
 
 

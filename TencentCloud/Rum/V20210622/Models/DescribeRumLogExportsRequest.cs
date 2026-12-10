@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRumLogExportsRequest : AbstractModel
+    public class DescribeRumLogExportsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页面大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 页数，第几页
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
         /// <summary>
         /// 项目ID（必填）
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
 

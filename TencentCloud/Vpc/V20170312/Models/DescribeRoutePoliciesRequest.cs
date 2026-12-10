@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRoutePoliciesRequest : AbstractModel
+    public class DescribeRoutePoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由策略实例唯一ID。形如：rrp-q7ywkx31。每次请求的实例的上限为100。参数不支持同时指定RoutePolicyIds和Filters。
         /// </summary>
-        [JsonProperty("RoutePolicyIds")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyIds")]
         public string[] RoutePolicyIds{ get; set; }
 
         /// <summary>
@@ -39,25 +37,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 
         ///   **说明：**若同一个过滤条件（Filter）存在多个Values，则同一Filter下Values间的关系为逻辑或（OR）关系；若存在多个过滤条件（Filter），Filter之间的关系为逻辑与（AND）关系。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public string Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public string Limit{ get; set; }
 
         /// <summary>
         /// 是否返回路由策略条目。默认为False。当该参数为False时，仍然会返回空的返回空的RoutePolicyEntrySet。
         /// </summary>
-        [JsonProperty("NeedRoutePolicyEntry")]
+        [Newtonsoft.Json.JsonProperty("NeedRoutePolicyEntry")]
         public bool? NeedRoutePolicyEntry{ get; set; }
 
 

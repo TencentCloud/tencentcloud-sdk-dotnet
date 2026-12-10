@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Drm.V20181115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyInfo : AbstractModel
+    public class KeyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加密track类型。Widevine支持SD、HD、UHD1、UHD2、AUDIO。Fairplay只支持HD。
         /// </summary>
-        [JsonProperty("Track")]
+        [Newtonsoft.Json.JsonProperty("Track")]
         public string Track{ get; set; }
 
         /// <summary>
         /// 密钥ID。
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 原始Key使用AES-128 ECB模式和SessionKey加密的后的二进制数据，Base64编码的字符串。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 原始IV使用AES-128 ECB模式和SessionKey加密的后的二进制数据，Base64编码的字符串。
         /// </summary>
-        [JsonProperty("Iv")]
+        [Newtonsoft.Json.JsonProperty("Iv")]
         public string Iv{ get; set; }
 
         /// <summary>
         /// 该key生成时的时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InsertTimestamp")]
+        [Newtonsoft.Json.JsonProperty("InsertTimestamp")]
         public ulong? InsertTimestamp{ get; set; }
 
 

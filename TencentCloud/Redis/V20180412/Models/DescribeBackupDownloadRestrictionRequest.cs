@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupDownloadRestrictionRequest : AbstractModel
+    public class DescribeBackupDownloadRestrictionRequest : TencentCloud.Common.AbstractModel
     {
         
 

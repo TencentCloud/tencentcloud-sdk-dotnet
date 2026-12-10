@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateDatasourceHouseRequest : AbstractModel
+    public class AssociateDatasourceHouseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络配置名称
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// 数据源类型
         /// </summary>
-        [JsonProperty("DatasourceConnectionType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionType")]
         public string DatasourceConnectionType{ get; set; }
 
         /// <summary>
         /// 数据源网络配置
         /// </summary>
-        [JsonProperty("DatasourceConnectionConfig")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionConfig")]
         public DatasourceConnectionConfig DatasourceConnectionConfig{ get; set; }
 
         /// <summary>
         /// 引擎名称，只允许绑定一个引擎
         /// </summary>
-        [JsonProperty("DataEngineNames")]
+        [Newtonsoft.Json.JsonProperty("DataEngineNames")]
         public string[] DataEngineNames{ get; set; }
 
         /// <summary>
         /// 网络类型，2-跨源型，4-增强型
         /// </summary>
-        [JsonProperty("NetworkConnectionType")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionType")]
         public long? NetworkConnectionType{ get; set; }
 
         /// <summary>
         /// 网络配置描述
         /// </summary>
-        [JsonProperty("NetworkConnectionDesc")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionDesc")]
         public string NetworkConnectionDesc{ get; set; }
 
 

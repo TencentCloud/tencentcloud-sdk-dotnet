@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlertRecord : AbstractModel
+    public class AlertRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警历史记录项 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlertRecordId")]
+        [Newtonsoft.Json.JsonProperty("AlertRecordId")]
         public string AlertRecordId{ get; set; }
 
         /// <summary>
         /// 项目 ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 场景 ID
         /// </summary>
-        [JsonProperty("ScenarioId")]
+        [Newtonsoft.Json.JsonProperty("ScenarioId")]
         public string ScenarioId{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public AlertRecordStatus Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 任务 ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// App ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 主账号
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 子账号
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// 场景名称
         /// </summary>
-        [JsonProperty("ScenarioName")]
+        [Newtonsoft.Json.JsonProperty("ScenarioName")]
         public string ScenarioName{ get; set; }
 
         /// <summary>
         /// 告警对象
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// 告警规则 ID
         /// </summary>
-        [JsonProperty("JobSLAId")]
+        [Newtonsoft.Json.JsonProperty("JobSLAId")]
         public string JobSLAId{ get; set; }
 
         /// <summary>
         /// 告警规则描述
         /// </summary>
-        [JsonProperty("JobSLADescription")]
+        [Newtonsoft.Json.JsonProperty("JobSLADescription")]
         public string JobSLADescription{ get; set; }
 
 

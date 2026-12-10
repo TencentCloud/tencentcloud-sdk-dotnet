@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupDownloadTask : AbstractModel
+    public class BackupDownloadTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 备份文件名。
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
         /// <summary>
         /// 分片名称。
         /// </summary>
-        [JsonProperty("ReplicaSetId")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSetId")]
         public string ReplicaSetId{ get; set; }
 
         /// <summary>
         /// 备份数据大小，单位：字节。
         /// </summary>
-        [JsonProperty("BackupSize")]
+        [Newtonsoft.Json.JsonProperty("BackupSize")]
         public long? BackupSize{ get; set; }
 
         /// <summary>
@@ -56,25 +54,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 3：下载失败。
         /// - 4：等待重试。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 任务进度百分比。
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public long? Percent{ get; set; }
 
         /// <summary>
         /// 耗时，单位为秒。
         /// </summary>
-        [JsonProperty("TimeSpend")]
+        [Newtonsoft.Json.JsonProperty("TimeSpend")]
         public long? TimeSpend{ get; set; }
 
         /// <summary>
         /// 备份数据下载链接。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -86,25 +84,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// 1. 通用版实例支持逻辑备份与物理备份。云盘版实例支持物理备份与快照备份，暂不支持逻辑备份。
         /// 2. 实例开通存储加密，则备份方式不能为物理备份。
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public long? BackupMethod{ get; set; }
 
         /// <summary>
         /// 发起备份时指定的备注信息。
         /// </summary>
-        [JsonProperty("BackupDesc")]
+        [Newtonsoft.Json.JsonProperty("BackupDesc")]
         public string BackupDesc{ get; set; }
 
         /// <summary>
         /// 地区信息。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Bucket信息。
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
 

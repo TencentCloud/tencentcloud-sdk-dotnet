@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralExaminationVitalSign : AbstractModel
+    public class GeneralExaminationVitalSign : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生命体征总体描述
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public ValueUnitItem Text{ get; set; }
 
         /// <summary>
         /// 体温
         /// </summary>
-        [JsonProperty("BodyTemperature")]
+        [Newtonsoft.Json.JsonProperty("BodyTemperature")]
         public ValueUnitItem BodyTemperature{ get; set; }
 
         /// <summary>
         /// 脉率
         /// </summary>
-        [JsonProperty("Pulse")]
+        [Newtonsoft.Json.JsonProperty("Pulse")]
         public ValueUnitItem Pulse{ get; set; }
 
         /// <summary>
         /// 心率
         /// </summary>
-        [JsonProperty("HeartRate")]
+        [Newtonsoft.Json.JsonProperty("HeartRate")]
         public ValueUnitItem HeartRate{ get; set; }
 
         /// <summary>
         /// 呼吸频率
         /// </summary>
-        [JsonProperty("BreathingRate")]
+        [Newtonsoft.Json.JsonProperty("BreathingRate")]
         public ValueUnitItem BreathingRate{ get; set; }
 
         /// <summary>
         /// 身高
         /// </summary>
-        [JsonProperty("BodyHeight")]
+        [Newtonsoft.Json.JsonProperty("BodyHeight")]
         public ValueUnitItem BodyHeight{ get; set; }
 
         /// <summary>
         /// 体重
         /// </summary>
-        [JsonProperty("BodyWeight")]
+        [Newtonsoft.Json.JsonProperty("BodyWeight")]
         public ValueUnitItem BodyWeight{ get; set; }
 
         /// <summary>
         /// 体质指数
         /// </summary>
-        [JsonProperty("BodyMassIndex")]
+        [Newtonsoft.Json.JsonProperty("BodyMassIndex")]
         public ValueUnitItem BodyMassIndex{ get; set; }
 
         /// <summary>
         /// 腰围
         /// </summary>
-        [JsonProperty("Waistline")]
+        [Newtonsoft.Json.JsonProperty("Waistline")]
         public ValueUnitItem Waistline{ get; set; }
 
         /// <summary>
         /// 血压
         /// </summary>
-        [JsonProperty("BloodPressure")]
+        [Newtonsoft.Json.JsonProperty("BloodPressure")]
         public GeneralExaminationVitalSignBloodPressure BloodPressure{ get; set; }
 
 

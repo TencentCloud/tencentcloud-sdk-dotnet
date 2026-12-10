@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResizeDataDisksRequest : AbstractModel
+    public class ResizeDataDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EMR集群实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 需要扩充的容量值，容量值需要大于原容量，并且为10的整数倍
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 需要扩容的节点ID列表
         /// </summary>
-        [JsonProperty("CvmInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceIds")]
         public string[] CvmInstanceIds{ get; set; }
 
         /// <summary>
         /// 需要扩容的云盘ID
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
         /// 是否扩容全部云硬盘
         /// </summary>
-        [JsonProperty("ResizeAll")]
+        [Newtonsoft.Json.JsonProperty("ResizeAll")]
         public bool? ResizeAll{ get; set; }
 
 

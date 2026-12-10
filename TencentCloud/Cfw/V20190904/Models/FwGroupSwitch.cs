@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FwGroupSwitch : AbstractModel
+    public class FwGroupSwitch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 防火墙实例的开关模式 1: 单点互通 2: 多点互通 3: 全互通 4: 自定义路由
         /// </summary>
-        [JsonProperty("SwitchMode")]
+        [Newtonsoft.Json.JsonProperty("SwitchMode")]
         public long? SwitchMode{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 2. 点开关(多点互通)
         /// 3. 全开关(全互通)
         /// </summary>
-        [JsonProperty("SwitchId")]
+        [Newtonsoft.Json.JsonProperty("SwitchId")]
         public string SwitchId{ get; set; }
 
 

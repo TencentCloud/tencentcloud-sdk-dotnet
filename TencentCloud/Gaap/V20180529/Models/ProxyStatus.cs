@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyStatus : AbstractModel
+    public class ProxyStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// ISOLATED表示已隔离；
         /// MOVING表示迁移中。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

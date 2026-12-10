@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulRiskItem : AbstractModel
+    public class VulRiskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云账号ID
         /// </summary>
-        [JsonProperty("CloudAccountID")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountID")]
         public string CloudAccountID{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("AssetID")]
+        [Newtonsoft.Json.JsonProperty("AssetID")]
         public string AssetID{ get; set; }
 
         /// <summary>
         /// 实例状态
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// 漏洞类型
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public string VulCategory{ get; set; }
 
         /// <summary>
         /// 漏洞等级
         /// </summary>
-        [JsonProperty("VulLevel")]
+        [Newtonsoft.Json.JsonProperty("VulLevel")]
         public string VulLevel{ get; set; }
 
         /// <summary>
         /// CVE编号
         /// </summary>
-        [JsonProperty("CveID")]
+        [Newtonsoft.Json.JsonProperty("CveID")]
         public string CveID{ get; set; }
 
         /// <summary>
         /// 漏洞描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 容器ID
         /// </summary>
-        [JsonProperty("ContainerID")]
+        [Newtonsoft.Json.JsonProperty("ContainerID")]
         public string ContainerID{ get; set; }
 
         /// <summary>
         /// 漏洞风险修复建议
         /// </summary>
-        [JsonProperty("Fix")]
+        [Newtonsoft.Json.JsonProperty("Fix")]
         public string Fix{ get; set; }
 
         /// <summary>
         /// Linux漏洞
         /// </summary>
-        [JsonProperty("VulCategoryName")]
+        [Newtonsoft.Json.JsonProperty("VulCategoryName")]
         public string VulCategoryName{ get; set; }
 
         /// <summary>
         /// 漏洞等级名称
         /// </summary>
-        [JsonProperty("VulLevelName")]
+        [Newtonsoft.Json.JsonProperty("VulLevelName")]
         public string VulLevelName{ get; set; }
 
         /// <summary>
         /// 实例状态中文信息
         /// </summary>
-        [JsonProperty("InstanceStatusName")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatusName")]
         public string InstanceStatusName{ get; set; }
 
         /// <summary>
         /// 租户ID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
 

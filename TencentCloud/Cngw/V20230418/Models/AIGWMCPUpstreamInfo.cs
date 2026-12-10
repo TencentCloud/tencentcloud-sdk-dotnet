@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWMCPUpstreamInfo : AbstractModel
+    public class AIGWMCPUpstreamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>注册中心来源ID</p>
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// <p>命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>MCP服务 id</p>
         /// </summary>
-        [JsonProperty("MCPServerId")]
+        [Newtonsoft.Json.JsonProperty("MCPServerId")]
         public string MCPServerId{ get; set; }
 
         /// <summary>
         /// <p>协议，UpstreamType是Registry 时必传</p><ul><li>http</li><li>https</li></ul>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>域名或ip</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>端口</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// <p>服务 id</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>服务分组</p>
         /// </summary>
-        [JsonProperty("ServiceGroup")]
+        [Newtonsoft.Json.JsonProperty("ServiceGroup")]
         public string ServiceGroup{ get; set; }
 
         /// <summary>
         /// <p>mcp endpoint</p>
         /// </summary>
-        [JsonProperty("MCPEndpoint")]
+        [Newtonsoft.Json.JsonProperty("MCPEndpoint")]
         public string MCPEndpoint{ get; set; }
 
         /// <summary>
         /// <p>message端点路径，SSE协议时配置</p>
         /// </summary>
-        [JsonProperty("MessageEndpoint")]
+        [Newtonsoft.Json.JsonProperty("MessageEndpoint")]
         public string MessageEndpoint{ get; set; }
 
         /// <summary>
         /// <p>TLS认证配置</p>
         /// </summary>
-        [JsonProperty("TLSConfig")]
+        [Newtonsoft.Json.JsonProperty("TLSConfig")]
         public AIGWUpstreamTLSConfig TLSConfig{ get; set; }
 
 

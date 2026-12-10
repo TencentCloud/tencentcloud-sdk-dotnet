@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScenarioWithJobsRequest : AbstractModel
+    public class DescribeScenarioWithJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移量，默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 项目ID数组
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
         /// 场景ID数组
         /// </summary>
-        [JsonProperty("ScenarioIds")]
+        [Newtonsoft.Json.JsonProperty("ScenarioIds")]
         public string[] ScenarioIds{ get; set; }
 
         /// <summary>
         /// 场景名
         /// </summary>
-        [JsonProperty("ScenarioName")]
+        [Newtonsoft.Json.JsonProperty("ScenarioName")]
         public string ScenarioName{ get; set; }
 
         /// <summary>
         /// 场景状态数组
         /// </summary>
-        [JsonProperty("ScenarioStatus")]
+        [Newtonsoft.Json.JsonProperty("ScenarioStatus")]
         public long? ScenarioStatus{ get; set; }
 
         /// <summary>
         /// 排序的列
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 是否正序
         /// </summary>
-        [JsonProperty("Ascend")]
+        [Newtonsoft.Json.JsonProperty("Ascend")]
         public bool? Ascend{ get; set; }
 
         /// <summary>
         /// job相关参数
         /// </summary>
-        [JsonProperty("ScenarioRelatedJobsParams")]
+        [Newtonsoft.Json.JsonProperty("ScenarioRelatedJobsParams")]
         public ScenarioRelatedJobsParams ScenarioRelatedJobsParams{ get; set; }
 
         /// <summary>
         /// 是否需要返回场景的脚本内容
         /// </summary>
-        [JsonProperty("IgnoreScript")]
+        [Newtonsoft.Json.JsonProperty("IgnoreScript")]
         public bool? IgnoreScript{ get; set; }
 
         /// <summary>
         /// 是否需要返回测试数据文件信息
         /// </summary>
-        [JsonProperty("IgnoreDataset")]
+        [Newtonsoft.Json.JsonProperty("IgnoreDataset")]
         public bool? IgnoreDataset{ get; set; }
 
         /// <summary>
         /// 场景类型，如pts-http, pts-js, pts-trpc, pts-jmeter	
         /// </summary>
-        [JsonProperty("ScenarioType")]
+        [Newtonsoft.Json.JsonProperty("ScenarioType")]
         public string ScenarioType{ get; set; }
 
         /// <summary>
         /// 创建人员
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
 

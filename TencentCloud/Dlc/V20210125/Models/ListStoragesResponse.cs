@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListStoragesResponse : AbstractModel
+    public class ListStoragesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CFS列表</p>
         /// </summary>
-        [JsonProperty("CFSFileSystems")]
+        [Newtonsoft.Json.JsonProperty("CFSFileSystems")]
         public CFSFileSystemInfo[] CFSFileSystems{ get; set; }
 
         /// <summary>
         /// <p>COS列表</p>
         /// </summary>
-        [JsonProperty("COSBuckets")]
+        [Newtonsoft.Json.JsonProperty("COSBuckets")]
         public COSBucketInfo[] COSBuckets{ get; set; }
 
         /// <summary>
         /// <p>CFS Turbo 文件系统列表</p>
         /// </summary>
-        [JsonProperty("CFSTurboFileSystems")]
+        [Newtonsoft.Json.JsonProperty("CFSTurboFileSystems")]
         public CFSTurboFileSystemInfo[] CFSTurboFileSystems{ get; set; }
 
         /// <summary>
         /// <p>GooseFS 集群列表（状态为 ACTIVE 的可用集群）</p>
         /// </summary>
-        [JsonProperty("GooseFSClusters")]
+        [Newtonsoft.Json.JsonProperty("GooseFSClusters")]
         public GooseFSClustersInfo[] GooseFSClusters{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

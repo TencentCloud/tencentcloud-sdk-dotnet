@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlertChannelRecord : AbstractModel
+    public class AlertChannelRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Notice ID
         /// </summary>
-        [JsonProperty("NoticeId")]
+        [Newtonsoft.Json.JsonProperty("NoticeId")]
         public string NoticeId{ get; set; }
 
         /// <summary>
         /// Consumer ID
         /// </summary>
-        [JsonProperty("AMPConsumerId")]
+        [Newtonsoft.Json.JsonProperty("AMPConsumerId")]
         public string AMPConsumerId{ get; set; }
 
         /// <summary>
         /// 项目 ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// App ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 主账号
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 子账号
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
 

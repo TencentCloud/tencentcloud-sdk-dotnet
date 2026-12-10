@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoDubbingAsyncInput : AbstractModel
+    public class VideoDubbingAsyncInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入视频Url</p>
         /// </summary>
-        [JsonProperty("InputUrl")]
+        [Newtonsoft.Json.JsonProperty("InputUrl")]
         public string InputUrl{ get; set; }
 
         /// <summary>
         /// <p>输入视频FileId</p>
         /// </summary>
-        [JsonProperty("InputFileId")]
+        [Newtonsoft.Json.JsonProperty("InputFileId")]
         public string InputFileId{ get; set; }
 
         /// <summary>
         /// <p>视频源语言，默认zh</p>
         /// </summary>
-        [JsonProperty("SrcLanguage")]
+        [Newtonsoft.Json.JsonProperty("SrcLanguage")]
         public string SrcLanguage{ get; set; }
 
         /// <summary>
         /// <p>视频目标语言，默认en</p>
         /// </summary>
-        [JsonProperty("DstLanguage")]
+        [Newtonsoft.Json.JsonProperty("DstLanguage")]
         public string DstLanguage{ get; set; }
 
         /// <summary>
         /// <p>配音模型</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
 

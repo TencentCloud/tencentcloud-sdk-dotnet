@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLogKafkaStateRequest : AbstractModel
+    public class ModifyLogKafkaStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例名称 如 主机安全测试环境
         /// </summary>
-        [JsonProperty("KafkaEnvName")]
+        [Newtonsoft.Json.JsonProperty("KafkaEnvName")]
         public string KafkaEnvName{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("KafkaId")]
+        [Newtonsoft.Json.JsonProperty("KafkaId")]
         public string KafkaId{ get; set; }
 
         /// <summary>
         /// 接入方式，1公网域名接入，2支撑环境接入
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public ulong? AccessType{ get; set; }
 
         /// <summary>
         /// 接入地址
         /// </summary>
-        [JsonProperty("AccessAddr")]
+        [Newtonsoft.Json.JsonProperty("AccessAddr")]
         public string AccessAddr{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// 区域
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Az")]
+        [Newtonsoft.Json.JsonProperty("Az")]
         public string Az{ get; set; }
 
         /// <summary>
         /// 所属网络
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 所在子网
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 投递状态，1：健康，2：告警，3：异常
         /// </summary>
-        [JsonProperty("DeliverStatus")]
+        [Newtonsoft.Json.JsonProperty("DeliverStatus")]
         public ulong? DeliverStatus{ get; set; }
 
         /// <summary>
         /// kafka版本
         /// </summary>
-        [JsonProperty("InsVersion")]
+        [Newtonsoft.Json.JsonProperty("InsVersion")]
         public string InsVersion{ get; set; }
 
         /// <summary>
         /// 峰值带宽
         /// </summary>
-        [JsonProperty("BandWidth")]
+        [Newtonsoft.Json.JsonProperty("BandWidth")]
         public long? BandWidth{ get; set; }
 
         /// <summary>
         /// 磁盘容量
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
 

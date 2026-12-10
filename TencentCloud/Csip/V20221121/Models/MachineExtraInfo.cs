@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineExtraInfo : AbstractModel
+    public class MachineExtraInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公网IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WanIP")]
+        [Newtonsoft.Json.JsonProperty("WanIP")]
         public string WanIP{ get; set; }
 
         /// <summary>
         /// 内网IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateIP")]
+        [Newtonsoft.Json.JsonProperty("PrivateIP")]
         public string PrivateIP{ get; set; }
 
         /// <summary>
         /// 网络类型：1-vpc网络 2-基础网络 3-非腾讯云网络
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public long? NetworkType{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetworkName")]
+        [Newtonsoft.Json.JsonProperty("NetworkName")]
         public string NetworkName{ get; set; }
 
         /// <summary>
         /// CVM实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 主机名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamMonitorOutputInfo : AbstractModel
+    public class LiveStreamMonitorOutputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监播任务输出流宽度像素。范围[1,1920]。建议至少大于100像素。
         /// </summary>
-        [JsonProperty("OutputStreamWidth")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamWidth")]
         public ulong? OutputStreamWidth{ get; set; }
 
         /// <summary>
         /// 监播任务输出流长度像素。范围[1,1080]，建议至少大于100像素。
         /// </summary>
-        [JsonProperty("OutputStreamHeight")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamHeight")]
         public ulong? OutputStreamHeight{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// 不填时，系统会自动生成。
         /// 256字节以内，只允许包含字母、数字、‘-’，‘_’，'.'字符。
         /// </summary>
-        [JsonProperty("OutputStreamName")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamName")]
         public string OutputStreamName{ get; set; }
 
         /// <summary>
         /// 监播任务播放域名。128字节以内，只允许填处于启用状态的播放域名。
         /// </summary>
-        [JsonProperty("OutputDomain")]
+        [Newtonsoft.Json.JsonProperty("OutputDomain")]
         public string OutputDomain{ get; set; }
 
         /// <summary>
         /// 监播任务播放路径。32字节以内，只允许包含字母、数字、‘-’，‘_’，'.'字符。
         /// </summary>
-        [JsonProperty("OutputApp")]
+        [Newtonsoft.Json.JsonProperty("OutputApp")]
         public string OutputApp{ get; set; }
 
 

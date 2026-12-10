@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetatsDisk : AbstractModel
+    public class SetatsDisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>磁盘类型<br>CLOUD_BSSD<br>CLOUD_SSD<br>CLOUD_HSSD<br>CLOUD_PREMIUM</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// <p>磁盘大小</p><p>单位：GB</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
 

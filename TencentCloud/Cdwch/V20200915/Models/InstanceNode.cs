@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceNode : AbstractModel
+    public class InstanceNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP地址
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 机型，如 S1
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// cpu核数
         /// </summary>
-        [JsonProperty("Core")]
+        [Newtonsoft.Json.JsonProperty("Core")]
         public long? Core{ get; set; }
 
         /// <summary>
         /// 内存大小
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 磁盘类型
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 磁盘大小
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 所属clickhouse cluster名称
         /// </summary>
-        [JsonProperty("Cluster")]
+        [Newtonsoft.Json.JsonProperty("Cluster")]
         public string Cluster{ get; set; }
 
         /// <summary>
         /// 节点所属的分组信息
         /// </summary>
-        [JsonProperty("NodeGroups")]
+        [Newtonsoft.Json.JsonProperty("NodeGroups")]
         public GroupInfo[] NodeGroups{ get; set; }
 
         /// <summary>
         /// VPC IP
         /// </summary>
-        [JsonProperty("Rip")]
+        [Newtonsoft.Json.JsonProperty("Rip")]
         public string Rip{ get; set; }
 
         /// <summary>
         /// ture的时候表示该节点上部署了chPROXY进程
         /// </summary>
-        [JsonProperty("IsCHProxy")]
+        [Newtonsoft.Json.JsonProperty("IsCHProxy")]
         public bool? IsCHProxy{ get; set; }
 
         /// <summary>
         /// 节点状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 节点uuid
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
         /// 区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 去描述
         /// </summary>
-        [JsonProperty("ZoneDesc")]
+        [Newtonsoft.Json.JsonProperty("ZoneDesc")]
         public string ZoneDesc{ get; set; }
 
         /// <summary>
         /// 真实资源id
         /// </summary>
-        [JsonProperty("RealResourceId")]
+        [Newtonsoft.Json.JsonProperty("RealResourceId")]
         public string RealResourceId{ get; set; }
 
         /// <summary>
         /// 子网信息
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
 

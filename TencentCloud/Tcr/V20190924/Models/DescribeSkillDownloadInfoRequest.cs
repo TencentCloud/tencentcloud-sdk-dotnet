@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSkillDownloadInfoRequest : AbstractModel
+    public class DescribeSkillDownloadInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TCR实例ID</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// <p>技能名称</p>
         /// </summary>
-        [JsonProperty("SkillName")]
+        [Newtonsoft.Json.JsonProperty("SkillName")]
         public string SkillName{ get; set; }
 
         /// <summary>
         /// <p>技能版本</p>
         /// </summary>
-        [JsonProperty("SkillVersion")]
+        [Newtonsoft.Json.JsonProperty("SkillVersion")]
         public string SkillVersion{ get; set; }
 
 

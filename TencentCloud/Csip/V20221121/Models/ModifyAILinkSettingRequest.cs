@@ -17,103 +17,101 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAILinkSettingRequest : AbstractModel
+    public class ModifyAILinkSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>0 关闭AI-Link智链引擎，1 开启AI-Link智链引擎</p>
         /// </summary>
-        [JsonProperty("AILinkEnable")]
+        [Newtonsoft.Json.JsonProperty("AILinkEnable")]
         public ulong? AILinkEnable{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>深度模式 0-关闭 1-开启</p>
         /// </summary>
-        [JsonProperty("RuleScopeDeep")]
+        [Newtonsoft.Json.JsonProperty("RuleScopeDeep")]
         public ulong? RuleScopeDeep{ get; set; }
 
         /// <summary>
         /// <p>均衡模式 0-关闭 1-开启</p>
         /// </summary>
-        [JsonProperty("RuleScopeBalanced")]
+        [Newtonsoft.Json.JsonProperty("RuleScopeBalanced")]
         public ulong? RuleScopeBalanced{ get; set; }
 
         /// <summary>
         /// <p>精准模式 0-关闭 1-开启</p>
         /// </summary>
-        [JsonProperty("RuleScopePrecise")]
+        [Newtonsoft.Json.JsonProperty("RuleScopePrecise")]
         public ulong? RuleScopePrecise{ get; set; }
 
         /// <summary>
         /// <p>1 全部专业/旗舰版主机，0 自选主机列表</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// <p>自选主机Quuid列表（Scope=0时必填）</p>
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         [System.Obsolete]
         public string[] Quuids{ get; set; }
 
         /// <summary>
         /// <p>排除主机Quuid列表（Scope=1时生效）</p>
         /// </summary>
-        [JsonProperty("ExcludeQuuids")]
+        [Newtonsoft.Json.JsonProperty("ExcludeQuuids")]
         [System.Obsolete]
         public string[] ExcludeQuuids{ get; set; }
 
         /// <summary>
         /// <p>新增资产自动包含 0 不包含 1包含</p>
         /// </summary>
-        [JsonProperty("AutoInclude")]
+        [Newtonsoft.Json.JsonProperty("AutoInclude")]
         public ulong? AutoInclude{ get; set; }
 
         /// <summary>
         /// <p>标签ID</p>
         /// </summary>
-        [JsonProperty("TagIDs")]
+        [Newtonsoft.Json.JsonProperty("TagIDs")]
         public string[] TagIDs{ get; set; }
 
         /// <summary>
         /// <p>0,1</p><p>枚举值：</p><ul><li>0： 部分</li><li>1： 全部</li></ul>
         /// </summary>
-        [JsonProperty("TCSSScope")]
+        [Newtonsoft.Json.JsonProperty("TCSSScope")]
         public ulong? TCSSScope{ get; set; }
 
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("ClusterIDs")]
         public string[] ClusterIDs{ get; set; }
 
         /// <summary>
         /// <p>排除集群ID</p>
         /// </summary>
-        [JsonProperty("ExcludeClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeClusterIDs")]
         public string[] ExcludeClusterIDs{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>排除实例ID</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIds")]
         public string[] ExcludeInstanceIds{ get; set; }
 
 

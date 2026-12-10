@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePackageAndPayRequest : AbstractModel
+    public class CreatePackageAndPayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 下单类型：CREATE 新购；RENEW 续费；MODIFY 变配
         /// </summary>
-        [JsonProperty("DealType")]
+        [Newtonsoft.Json.JsonProperty("DealType")]
         public string DealType{ get; set; }
 
         /// <summary>
         /// 套餐类型：STANDARD 标准版；ULTIMATE 旗舰版；TASK 任务探测
         /// </summary>
-        [JsonProperty("GoodsType")]
+        [Newtonsoft.Json.JsonProperty("GoodsType")]
         public string GoodsType{ get; set; }
 
         /// <summary>
         /// 商品数量：STANDARD和ULTIMATE固定为1，TASK为任务探测数量。取值范围：1～10000
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public ulong? GoodsNum{ get; set; }
 
         /// <summary>
         /// 自动续费：1 开启自动续费；2 关闭自动续费
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public ulong? AutoRenew{ get; set; }
 
         /// <summary>
         /// 资源ID，续费和变配的时候需要传
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 套餐时长，以月为单位，创建和续费的时候需要传。取值范围：1～120
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         /// 升级的套餐类型，暂时只支持传ULTIMATE，不支持降配
         /// </summary>
-        [JsonProperty("NewPackageType")]
+        [Newtonsoft.Json.JsonProperty("NewPackageType")]
         public string NewPackageType{ get; set; }
 
         /// <summary>
         /// 是否自动选择代金券，1 是；0否，默认为0
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public ulong? AutoVoucher{ get; set; }
 
 

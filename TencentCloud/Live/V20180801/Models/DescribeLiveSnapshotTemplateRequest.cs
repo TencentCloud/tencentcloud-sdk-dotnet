@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveSnapshotTemplateRequest : AbstractModel
+    public class DescribeLiveSnapshotTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板 ID。
         /// 调用 [CreateLiveSnapshotTemplate](/document/product/267/32624) 时返回的模板 ID。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConnectionConfigResponse : AbstractModel
+    public class DescribeConnectionConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 单分片入流量带宽限制，单位：MB。
         /// </summary>
-        [JsonProperty("InNetLimit")]
+        [Newtonsoft.Json.JsonProperty("InNetLimit")]
         public long? InNetLimit{ get; set; }
 
         /// <summary>
         /// 单分片出流量带宽限制，单位：MB。
         /// </summary>
-        [JsonProperty("OutNetLimit")]
+        [Newtonsoft.Json.JsonProperty("OutNetLimit")]
         public long? OutNetLimit{ get; set; }
 
         /// <summary>
         /// 实例当前单分片连接数限制。
         /// </summary>
-        [JsonProperty("ClientLimit")]
+        [Newtonsoft.Json.JsonProperty("ClientLimit")]
         public long? ClientLimit{ get; set; }
 
         /// <summary>
         /// 单分片连接数限制最小值。
         /// </summary>
-        [JsonProperty("ClientLimitMin")]
+        [Newtonsoft.Json.JsonProperty("ClientLimitMin")]
         public long? ClientLimitMin{ get; set; }
 
         /// <summary>
         /// 单分片连接数限制最大值。
         /// </summary>
-        [JsonProperty("ClientLimitMax")]
+        [Newtonsoft.Json.JsonProperty("ClientLimitMax")]
         public long? ClientLimitMax{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

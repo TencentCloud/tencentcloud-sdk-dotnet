@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrepayPrice : AbstractModel
+    public class PrepayPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预付费云盘或快照预支费用的折扣价，单位：元。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
         /// <summary>
         /// 后付费云盘的计价单元，取值范围：<br><li>HOUR：表示后付费云盘的计价单元是按小时计算。</li>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChargeUnit")]
+        [Newtonsoft.Json.JsonProperty("ChargeUnit")]
         public string ChargeUnit{ get; set; }
 
         /// <summary>
         /// 高精度后付费云盘原单价, 单位：元
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnitPriceHigh")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceHigh")]
         public string UnitPriceHigh{ get; set; }
 
         /// <summary>
         /// 高精度预付费云盘或快照预支费用的原价，单位：元
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginalPriceHigh")]
+        [Newtonsoft.Json.JsonProperty("OriginalPriceHigh")]
         public string OriginalPriceHigh{ get; set; }
 
         /// <summary>
         /// 预付费云盘或快照预支费用的原价，单位：元。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// 后付费云盘折扣单价，单位：元。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnitPriceDiscount")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscount")]
         public float? UnitPriceDiscount{ get; set; }
 
         /// <summary>
         /// 高精度后付费云盘折扣单价, 单位：元
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnitPriceDiscountHigh")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscountHigh")]
         public string UnitPriceDiscountHigh{ get; set; }
 
         /// <summary>
         /// 高精度预付费云盘或快照预支费用的折扣价，单位：元
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiscountPriceHigh")]
+        [Newtonsoft.Json.JsonProperty("DiscountPriceHigh")]
         public string DiscountPriceHigh{ get; set; }
 
         /// <summary>
         /// 后付费云盘原单价，单位：元。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public float? UnitPrice{ get; set; }
 
         /// <summary>
         /// 计费项目明细列表。
         /// </summary>
-        [JsonProperty("DetailPrices")]
+        [Newtonsoft.Json.JsonProperty("DetailPrices")]
         public DetailPrice[] DetailPrices{ get; set; }
 
 

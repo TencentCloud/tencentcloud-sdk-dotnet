@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyResponse : AbstractModel
+    public class DescribePolicyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限模式
         /// </summary>
-        [JsonProperty("PolicyMode")]
+        [Newtonsoft.Json.JsonProperty("PolicyMode")]
         public string PolicyMode{ get; set; }
 
         /// <summary>
         /// 返回的权限模式是否为当前生效的权限模式
         /// </summary>
-        [JsonProperty("PolicyEnabled")]
+        [Newtonsoft.Json.JsonProperty("PolicyEnabled")]
         public bool? PolicyEnabled{ get; set; }
 
         /// <summary>
         /// 权限信息列表
         /// </summary>
-        [JsonProperty("PolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("PolicyInfo")]
         public PolicyInfo[] PolicyInfo{ get; set; }
 
         /// <summary>
         /// 本次返回的权限信息数量
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public long? Num{ get; set; }
 
         /// <summary>
         /// 权限信息总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

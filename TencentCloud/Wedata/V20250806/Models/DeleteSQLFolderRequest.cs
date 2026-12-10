@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSQLFolderRequest : AbstractModel
+    public class DeleteSQLFolderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件夹Id
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

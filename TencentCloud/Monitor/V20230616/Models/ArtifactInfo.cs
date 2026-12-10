@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ArtifactInfo : AbstractModel
+    public class ArtifactInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产物 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ArtifactId")]
+        [Newtonsoft.Json.JsonProperty("ArtifactId")]
         public string ArtifactId{ get; set; }
 
         /// <summary>
         /// <p>产物名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>物理类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MimeType")]
+        [Newtonsoft.Json.JsonProperty("MimeType")]
         public string MimeType{ get; set; }
 
         /// <summary>
         /// <p>文件大小(字节)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SizeBytes")]
+        [Newtonsoft.Json.JsonProperty("SizeBytes")]
         public long? SizeBytes{ get; set; }
 
         /// <summary>
         /// <p>是否公共</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public bool? IsGlobal{ get; set; }
 
         /// <summary>
         /// <p>创建时间 Unix 秒时间戳</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public long? CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public long? UpdatedAt{ get; set; }
 
         /// <summary>
         /// <p>产生该制品的 Agent ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>产生该制品的 Skill ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SkillId")]
+        [Newtonsoft.Json.JsonProperty("SkillId")]
         public string SkillId{ get; set; }
 
         /// <summary>
         /// <p>用于解析调用下载接口</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StoragePath")]
+        [Newtonsoft.Json.JsonProperty("StoragePath")]
         public string StoragePath{ get; set; }
 
         /// <summary>
         /// <p>来源类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// <p>来源名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// <p>预览摘要</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionSummary")]
+        [Newtonsoft.Json.JsonProperty("ExecutionSummary")]
         public string ExecutionSummary{ get; set; }
 
 

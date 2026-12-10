@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SurgeryBaseItem : AbstractModel
+    public class SurgeryBaseItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 体检报告-外科-头颈部
         /// </summary>
-        [JsonProperty("HeadNeck")]
+        [Newtonsoft.Json.JsonProperty("HeadNeck")]
         public SurgeryHeadNeck HeadNeck{ get; set; }
 
         /// <summary>
         /// 体检报告-外科-甲状腺
         /// </summary>
-        [JsonProperty("Thyroid")]
+        [Newtonsoft.Json.JsonProperty("Thyroid")]
         public SurgeryThyroid Thyroid{ get; set; }
 
         /// <summary>
         /// 体检报告-外科-乳房
         /// </summary>
-        [JsonProperty("Breast")]
+        [Newtonsoft.Json.JsonProperty("Breast")]
         public SurgeryBreast Breast{ get; set; }
 
         /// <summary>
         /// 体检报告-外科-浅表淋巴结
         /// </summary>
-        [JsonProperty("LymphNode")]
+        [Newtonsoft.Json.JsonProperty("LymphNode")]
         public SurgeryLymphNode LymphNode{ get; set; }
 
         /// <summary>
         /// 体检报告-外科-脊柱
         /// </summary>
-        [JsonProperty("SpinalExtremities")]
+        [Newtonsoft.Json.JsonProperty("SpinalExtremities")]
         public SurgerySpinalExtremities SpinalExtremities{ get; set; }
 
         /// <summary>
         /// 体检报告-外科-皮肤
         /// </summary>
-        [JsonProperty("Skin")]
+        [Newtonsoft.Json.JsonProperty("Skin")]
         public SurgerySkin Skin{ get; set; }
 
         /// <summary>
         /// 体检报告-外科-肛门直肠
         /// </summary>
-        [JsonProperty("Anorectal")]
+        [Newtonsoft.Json.JsonProperty("Anorectal")]
         public SurgeryAnorectal Anorectal{ get; set; }
 
         /// <summary>
         /// 体检报告-外科-泌尿生殖系统
         /// </summary>
-        [JsonProperty("UrogenitalSystem")]
+        [Newtonsoft.Json.JsonProperty("UrogenitalSystem")]
         public SurgeryUrogenitalSystem UrogenitalSystem{ get; set; }
 
         /// <summary>
         /// 体检报告-外科-外科其他
         /// </summary>
-        [JsonProperty("Others")]
+        [Newtonsoft.Json.JsonProperty("Others")]
         public KeyValueItem[] Others{ get; set; }
 
         /// <summary>
         /// 体检报告-外科-小结
         /// </summary>
-        [JsonProperty("BriefSummary")]
+        [Newtonsoft.Json.JsonProperty("BriefSummary")]
         public SurgeryBriefSummary BriefSummary{ get; set; }
 
 

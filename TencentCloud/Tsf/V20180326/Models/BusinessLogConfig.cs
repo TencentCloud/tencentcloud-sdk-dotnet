@@ -17,121 +17,119 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BusinessLogConfig : AbstractModel
+    public class BusinessLogConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置项ID
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// 配置项名称
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// 配置项日志路径
         /// </summary>
-        [JsonProperty("ConfigPath")]
+        [Newtonsoft.Json.JsonProperty("ConfigPath")]
         public string ConfigPath{ get; set; }
 
         /// <summary>
         /// 配置项描述
         /// </summary>
-        [JsonProperty("ConfigDesc")]
+        [Newtonsoft.Json.JsonProperty("ConfigDesc")]
         public string ConfigDesc{ get; set; }
 
         /// <summary>
         /// 配置项标签
         /// </summary>
-        [JsonProperty("ConfigTags")]
+        [Newtonsoft.Json.JsonProperty("ConfigTags")]
         public string ConfigTags{ get; set; }
 
         /// <summary>
         /// 配置项对应的ES管道
         /// </summary>
-        [JsonProperty("ConfigPipeline")]
+        [Newtonsoft.Json.JsonProperty("ConfigPipeline")]
         public string ConfigPipeline{ get; set; }
 
         /// <summary>
         /// 配置项创建时间，格式为yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("ConfigCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ConfigCreateTime")]
         public string ConfigCreateTime{ get; set; }
 
         /// <summary>
         /// 配置项更新时间，格式为yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("ConfigUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("ConfigUpdateTime")]
         public string ConfigUpdateTime{ get; set; }
 
         /// <summary>
         /// 配置项解析规则
         /// </summary>
-        [JsonProperty("ConfigSchema")]
+        [Newtonsoft.Json.JsonProperty("ConfigSchema")]
         public BusinessLogConfigSchema ConfigSchema{ get; set; }
 
         /// <summary>
         /// 配置项关联部署组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigAssociatedGroups")]
+        [Newtonsoft.Json.JsonProperty("ConfigAssociatedGroups")]
         [System.Obsolete]
         public BusinesLogConfigAssociatedGroup[] ConfigAssociatedGroups{ get; set; }
 
         /// <summary>
         /// 配置项关联部署组
         /// </summary>
-        [JsonProperty("ConfigAssociatedGroupList")]
+        [Newtonsoft.Json.JsonProperty("ConfigAssociatedGroupList")]
         public BusinessLogConfigAssociatedGroup[] ConfigAssociatedGroupList{ get; set; }
 
         /// <summary>
         /// 是否开启filebeat高级配置开关
         /// </summary>
-        [JsonProperty("FilebeatConfigEnable")]
+        [Newtonsoft.Json.JsonProperty("FilebeatConfigEnable")]
         public bool? FilebeatConfigEnable{ get; set; }
 
         /// <summary>
         /// close_timeout参数
         /// </summary>
-        [JsonProperty("FilebeatCloseTimeout")]
+        [Newtonsoft.Json.JsonProperty("FilebeatCloseTimeout")]
         public long? FilebeatCloseTimeout{ get; set; }
 
         /// <summary>
         /// filebeat ignore_older参数
         /// </summary>
-        [JsonProperty("FilebeatIgnoreOlder")]
+        [Newtonsoft.Json.JsonProperty("FilebeatIgnoreOlder")]
         public long? FilebeatIgnoreOlder{ get; set; }
 
         /// <summary>
         /// filebeat harvester_limit参数
         /// </summary>
-        [JsonProperty("FilebeatHarvesterLimit")]
+        [Newtonsoft.Json.JsonProperty("FilebeatHarvesterLimit")]
         public long? FilebeatHarvesterLimit{ get; set; }
 
         /// <summary>
         /// filebeat close_inactive参数
         /// </summary>
-        [JsonProperty("FilebeatCloseInactive")]
+        [Newtonsoft.Json.JsonProperty("FilebeatCloseInactive")]
         public long? FilebeatCloseInactive{ get; set; }
 
         /// <summary>
         /// filebeat clean_inactive参数
         /// </summary>
-        [JsonProperty("FilebeatCleanInactive")]
+        [Newtonsoft.Json.JsonProperty("FilebeatCleanInactive")]
         public long? FilebeatCleanInactive{ get; set; }
 
         /// <summary>
         /// 是否开启自定义pattern
         /// </summary>
-        [JsonProperty("CustomMultilinePattern")]
+        [Newtonsoft.Json.JsonProperty("CustomMultilinePattern")]
         public bool? CustomMultilinePattern{ get; set; }
 
 

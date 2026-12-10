@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterParamLogsRequest : AbstractModel
+    public class DescribeClusterParamLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 实例ID列表，用来记录具体操作哪些实例
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 排序字段，定义在回返结果的基于哪个字段进行排序
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 定义具体的排序规则，限定为desc,asc,DESC,ASC其中之一
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为 20，取值范围为(0,100]
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 记录偏移量，默认值为0，取值范围为[0,INF)
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

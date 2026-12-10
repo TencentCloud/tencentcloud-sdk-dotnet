@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SrcImage : AbstractModel
+    public class SrcImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像id
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 镜像名称
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 系统名称
         /// </summary>
-        [JsonProperty("ImageOsName")]
+        [Newtonsoft.Json.JsonProperty("ImageOsName")]
         public string ImageOsName{ get; set; }
 
         /// <summary>
         /// 镜像描述
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// 区域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 区域ID
         /// </summary>
-        [JsonProperty("RegionID")]
+        [Newtonsoft.Json.JsonProperty("RegionID")]
         public long? RegionID{ get; set; }
 
         /// <summary>
         /// 区域名称
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 来源实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 来源实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 来源镜像类型
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
 

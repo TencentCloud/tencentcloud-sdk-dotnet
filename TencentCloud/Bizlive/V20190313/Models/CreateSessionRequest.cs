@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bizlive.V20190313.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSessionRequest : AbstractModel
+    public class CreateSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户端session信息，从JSSDK请求中获得
         /// </summary>
-        [JsonProperty("ClientSession")]
+        [Newtonsoft.Json.JsonProperty("ClientSession")]
         public string ClientSession{ get; set; }
 
         /// <summary>
         /// 游戏ID
         /// </summary>
-        [JsonProperty("GameId")]
+        [Newtonsoft.Json.JsonProperty("GameId")]
         public string GameId{ get; set; }
 
         /// <summary>
         /// 游戏用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 游戏参数
         /// </summary>
-        [JsonProperty("GameParas")]
+        [Newtonsoft.Json.JsonProperty("GameParas")]
         public string GameParas{ get; set; }
 
         /// <summary>
         /// 游戏区域
         /// </summary>
-        [JsonProperty("GameRegion")]
+        [Newtonsoft.Json.JsonProperty("GameRegion")]
         public string GameRegion{ get; set; }
 
         /// <summary>
         /// 背景图url
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 分辨率
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserTaskInfo : AbstractModel
+    public class UserTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 用户账户ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 任务状态，0-任务初始化中；1-任务运行中；2-任务成功；3-任务失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 任务类型，0-实例回档；1-实例创建；2-实例扩容；3-实例迁移；4-实例删除；5-实例重启
         /// </summary>
-        [JsonProperty("UserTaskType")]
+        [Newtonsoft.Json.JsonProperty("UserTaskType")]
         public long? UserTaskType{ get; set; }
 
         /// <summary>
         /// 任务创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 任务错误信息
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// 客户端参数
         /// </summary>
-        [JsonProperty("InputData")]
+        [Newtonsoft.Json.JsonProperty("InputData")]
         public string InputData{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 地域ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
 

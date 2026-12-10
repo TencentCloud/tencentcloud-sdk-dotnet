@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchModifySnapshotPolicy : AbstractModel
+    public class BatchModifySnapshotPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 快照策略Id。
         /// </summary>
-        [JsonProperty("SnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotPolicyId")]
         public string SnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// 快照策略名称。
         /// </summary>
-        [JsonProperty("SnapshotPolicyName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotPolicyName")]
         public string SnapshotPolicyName{ get; set; }
 
         /// <summary>
         /// 备份策略。
         /// </summary>
-        [JsonProperty("BackupPolicies")]
+        [Newtonsoft.Json.JsonProperty("BackupPolicies")]
         public BackupPolicy[] BackupPolicies{ get; set; }
 
         /// <summary>
         /// 快照保留时间，支持1～365天。
         /// </summary>
-        [JsonProperty("KeepTime")]
+        [Newtonsoft.Json.JsonProperty("KeepTime")]
         public ulong? KeepTime{ get; set; }
 
 

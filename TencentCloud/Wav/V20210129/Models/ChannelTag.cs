@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelTag : AbstractModel
+    public class ChannelTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该客户档案当前已成功关联的渠道标签名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 该客户档案当前已成功关联的渠道标签的id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public string TagId{ get; set; }
 
 

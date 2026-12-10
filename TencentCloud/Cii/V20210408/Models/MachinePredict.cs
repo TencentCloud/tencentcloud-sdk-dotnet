@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachinePredict : AbstractModel
+    public class MachinePredict : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 核保引擎名称
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 核保结论：加费、承保、拒保、延期、除外、加费+除外
         /// </summary>
-        [JsonProperty("Conclusion")]
+        [Newtonsoft.Json.JsonProperty("Conclusion")]
         public string Conclusion{ get; set; }
 
         /// <summary>
         /// AI决策树解释
         /// </summary>
-        [JsonProperty("Explanation")]
+        [Newtonsoft.Json.JsonProperty("Explanation")]
         public UnderwriteItem[] Explanation{ get; set; }
 
         /// <summary>
         /// 疾病指标
         /// </summary>
-        [JsonProperty("Disease")]
+        [Newtonsoft.Json.JsonProperty("Disease")]
         public UnderwriteItem[] Disease{ get; set; }
 
         /// <summary>
         /// 检查异常
         /// </summary>
-        [JsonProperty("Laboratory")]
+        [Newtonsoft.Json.JsonProperty("Laboratory")]
         public UnderwriteItem[] Laboratory{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateImageProcessingTemplateRequest : AbstractModel
+    public class CreateImageProcessingTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片处理操作数组，操作将以其在数组中的顺序执行。
         /// <li>长度限制：10。</li>
         /// </summary>
-        [JsonProperty("Operations")]
+        [Newtonsoft.Json.JsonProperty("Operations")]
         public ImageOperation[] Operations{ get; set; }
 
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// 图片处理模板名称，长度限制：64 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模板描述信息，长度限制：256 个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
 

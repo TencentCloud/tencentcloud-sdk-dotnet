@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAddressesRequest : AbstractModel
+    public class DescribeAddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECM 地域
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// 标识 EIP 的唯一 ID 列表。EIP 唯一 ID 形如：eip-11112222。参数不支持同时指定AddressIds和Filters。
         /// </summary>
-        [JsonProperty("AddressIds")]
+        [Newtonsoft.Json.JsonProperty("AddressIds")]
         public string[] AddressIds{ get; set; }
 
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// is-arrears - String - 是否必填：否 - （过滤条件）按照 EIP 是否欠费进行过滤。（TRUE：EIP 处于欠费状态|FALSE：EIP 费用状态正常）
         /// address-type - String - 是否必填：否 - （过滤条件）按照 IP类型 进行过滤。可选值：'WanIP'：普通公网 IP, 'EIP'：弹性公网 IP。默认值是'EIP'。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

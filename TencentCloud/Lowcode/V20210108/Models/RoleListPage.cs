@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoleListPage : AbstractModel
+    public class RoleListPage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色列表
         /// </summary>
-        [JsonProperty("RoleList")]
+        [Newtonsoft.Json.JsonProperty("RoleList")]
         public WedaRole[] RoleList{ get; set; }
 
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
 

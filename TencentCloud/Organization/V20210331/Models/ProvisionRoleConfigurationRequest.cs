@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProvisionRoleConfigurationRequest : AbstractModel
+    public class ProvisionRoleConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 权限配置ID。
         /// </summary>
-        [JsonProperty("RoleConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationId")]
         public string RoleConfigurationId{ get; set; }
 
         /// <summary>
         /// 同步的集团账号目标账号的类型，ManagerUin管理账号;MemberUin成员账号。
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// 集团账号目标账号的UIN。
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public long? TargetUin{ get; set; }
 
 

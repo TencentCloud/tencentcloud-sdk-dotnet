@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEDRRulesActionRequest : AbstractModel
+    public class ModifyEDRRulesActionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略ID数组</p>
         /// </summary>
-        [JsonProperty("RuleIDs")]
+        [Newtonsoft.Json.JsonProperty("RuleIDs")]
         public string[] RuleIDs{ get; set; }
 
         /// <summary>
         /// <p>目标 Action：0-告警 1-放行 2-告警并拦截</p>
         /// </summary>
-        [JsonProperty("AlertAction")]
+        [Newtonsoft.Json.JsonProperty("AlertAction")]
         public long? AlertAction{ get; set; }
 
         /// <summary>
         /// <p>目标账号 AppId 列表</p>
         /// </summary>
-        [JsonProperty("TargetAppIDs")]
+        [Newtonsoft.Json.JsonProperty("TargetAppIDs")]
         public ulong?[] TargetAppIDs{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudBaseRunBuildLog : AbstractModel
+    public class CloudBaseRunBuildLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 触达ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Delivered")]
+        [Newtonsoft.Json.JsonProperty("Delivered")]
         public long? Delivered{ get; set; }
 
         /// <summary>
         /// 文档
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 是否更多
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("More")]
+        [Newtonsoft.Json.JsonProperty("More")]
         public bool? More{ get; set; }
 
 

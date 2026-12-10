@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRocketMQClusterRequest : AbstractModel
+    public class ModifyRocketMQClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RocketMQ集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 3-64个字符，只能包含字母、数字、“-”及“_”
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 说明信息，不超过128个字符
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否开启HTTP公网访问
         /// </summary>
-        [JsonProperty("PublicAccessEnabled")]
+        [Newtonsoft.Json.JsonProperty("PublicAccessEnabled")]
         public bool? PublicAccessEnabled{ get; set; }
 
 

@@ -17,198 +17,196 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskTableMetricInfo : AbstractModel
+    public class TaskTableMetricInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 表名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 总记录数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalRecordNum")]
+        [Newtonsoft.Json.JsonProperty("TotalRecordNum")]
         public long? TotalRecordNum{ get; set; }
 
         /// <summary>
         /// 总字节数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalRecordByteNum")]
+        [Newtonsoft.Json.JsonProperty("TotalRecordByteNum")]
         public long? TotalRecordByteNum{ get; set; }
 
         /// <summary>
         /// 总脏记录数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalDirtyRecordNum")]
+        [Newtonsoft.Json.JsonProperty("TotalDirtyRecordNum")]
         public long? TotalDirtyRecordNum{ get; set; }
 
         /// <summary>
         /// Schema名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// topic名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// Collection名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Collection")]
+        [Newtonsoft.Json.JsonProperty("Collection")]
         public string Collection{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// </summary>
-        [JsonProperty("DataSourceName")]
+        [Newtonsoft.Json.JsonProperty("DataSourceName")]
         public string DataSourceName{ get; set; }
 
         /// <summary>
         /// 节点id
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// 逻辑库名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogicDatabase")]
+        [Newtonsoft.Json.JsonProperty("LogicDatabase")]
         public string LogicDatabase{ get; set; }
 
         /// <summary>
         /// 逻辑表名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogicTable")]
+        [Newtonsoft.Json.JsonProperty("LogicTable")]
         public string LogicTable{ get; set; }
 
         /// <summary>
         /// 逻辑schema名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogicSchema")]
+        [Newtonsoft.Json.JsonProperty("LogicSchema")]
         public string LogicSchema{ get; set; }
 
         /// <summary>
         /// 物理表信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskTableMetricInfos")]
+        [Newtonsoft.Json.JsonProperty("TaskTableMetricInfos")]
         public TaskTableMetricInfo[] TaskTableMetricInfos{ get; set; }
 
         /// <summary>
         /// 同步状态，0-未知，1-正常， 2-异常
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SyncStatus")]
+        [Newtonsoft.Json.JsonProperty("SyncStatus")]
         public long? SyncStatus{ get; set; }
 
         /// <summary>
         /// Target数据库名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetDatabaseName")]
+        [Newtonsoft.Json.JsonProperty("TargetDatabaseName")]
         public string TargetDatabaseName{ get; set; }
 
         /// <summary>
         /// Target表名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetTableName")]
+        [Newtonsoft.Json.JsonProperty("TargetTableName")]
         public string TargetTableName{ get; set; }
 
         /// <summary>
         /// Write总记录数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WriteTotalRecordNum")]
+        [Newtonsoft.Json.JsonProperty("WriteTotalRecordNum")]
         public long? WriteTotalRecordNum{ get; set; }
 
         /// <summary>
         /// Write总字节数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WriteTotalRecordByteNum")]
+        [Newtonsoft.Json.JsonProperty("WriteTotalRecordByteNum")]
         public string WriteTotalRecordByteNum{ get; set; }
 
         /// <summary>
         /// TargetSchema名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetSchemaName")]
+        [Newtonsoft.Json.JsonProperty("TargetSchemaName")]
         public string TargetSchemaName{ get; set; }
 
         /// <summary>
         /// Targettopic名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetTopic")]
+        [Newtonsoft.Json.JsonProperty("TargetTopic")]
         public string TargetTopic{ get; set; }
 
         /// <summary>
         /// TargetCollection名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetCollection")]
+        [Newtonsoft.Json.JsonProperty("TargetCollection")]
         public string TargetCollection{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetDataSourceName")]
+        [Newtonsoft.Json.JsonProperty("TargetDataSourceName")]
         public string TargetDataSourceName{ get; set; }
 
         /// <summary>
         /// 节点id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetNodeId")]
+        [Newtonsoft.Json.JsonProperty("TargetNodeId")]
         public string TargetNodeId{ get; set; }
 
         /// <summary>
         /// 读取条数的速度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalRecordSpeed")]
+        [Newtonsoft.Json.JsonProperty("TotalRecordSpeed")]
         public float? TotalRecordSpeed{ get; set; }
 
         /// <summary>
         /// 写入条数的速度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WriteTotalRecordSpeed")]
+        [Newtonsoft.Json.JsonProperty("WriteTotalRecordSpeed")]
         public float? WriteTotalRecordSpeed{ get; set; }
 
         /// <summary>
         /// 异常原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExceptionReason")]
+        [Newtonsoft.Json.JsonProperty("ExceptionReason")]
         public string ExceptionReason{ get; set; }
 
 

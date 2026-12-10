@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowTriggerConfiguration : AbstractModel
+    public class WorkflowTriggerConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>调度配置ID，创建时无需传入，由服务端生成</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerId")]
+        [Newtonsoft.Json.JsonProperty("TriggerId")]
         public string TriggerId{ get; set; }
 
         /// <summary>
         /// <p>调度状态 启动：START，暂停：PAUSE</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchedulerStatus")]
+        [Newtonsoft.Json.JsonProperty("SchedulerStatus")]
         public string SchedulerStatus{ get; set; }
 
         /// <summary>
         /// <p>触发方式，</p><ul><li>定时触发：TIME_TRIGGER</li><li>持续运行：CONTINUE_RUN</li></ul><p>注意：</p><ul><li>TIME_TRIGGER 模式下，SchedulerStatus、SchedulerTimeZone、StartTime、EndTime、ConfigMode、CycleType、CrontabExpression 必填；</li><li>CONTINUE_RUN 模式下，AdvancedConfig必填；</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerMode")]
+        [Newtonsoft.Json.JsonProperty("TriggerMode")]
         public string TriggerMode{ get; set; }
 
         /// <summary>
         /// <p>调度时区</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchedulerTimeZone")]
+        [Newtonsoft.Json.JsonProperty("SchedulerTimeZone")]
         public string SchedulerTimeZone{ get; set; }
 
         /// <summary>
         /// <p>调度生效时间，单位：毫秒时间戳。必须小于 EndTime</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>调度结束时间，单位：毫秒时间戳。必须大于 StartTime</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>配置方式，常规：COMMON，CRON表达式：CRON_EXPRESSION</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigMode")]
+        [Newtonsoft.Json.JsonProperty("ConfigMode")]
         public string ConfigMode{ get; set; }
 
         /// <summary>
         /// <p>周期类型：支持的类型为 ONEOFF_CYCLE: 一次性 YEAR_CYCLE: 年 MONTH_CYCLE: 月 WEEK_CYCLE: 周 DAY_CYCLE: 天<br>HOUR_CYCLE: 小时 MINUTE_CYCLE: 分钟 CRONTAB_CYCLE: crontab表达式类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// <p>cron表达式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CrontabExpression")]
+        [Newtonsoft.Json.JsonProperty("CrontabExpression")]
         public string CrontabExpression{ get; set; }
 
         /// <summary>
         /// <p>Json格式，对账使用</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public string ExtraInfo{ get; set; }
 
         /// <summary>
         /// <p>高级配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdvancedConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvancedConfig")]
         public WorkflowTriggerAdvancedConfiguration AdvancedConfig{ get; set; }
 
         /// <summary>
         /// <p>工作流调度文件到达方式配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileArrivalConfig")]
+        [Newtonsoft.Json.JsonProperty("FileArrivalConfig")]
         public FileArrivalConfig FileArrivalConfig{ get; set; }
 
 

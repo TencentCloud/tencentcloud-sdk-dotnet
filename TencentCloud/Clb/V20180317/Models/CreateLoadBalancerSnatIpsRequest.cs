@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLoadBalancerSnatIpsRequest : AbstractModel
+    public class CreateLoadBalancerSnatIpsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡唯一性ID，可以通过 [DescribeLoadBalancers](https://cloud.tencent.com/document/product/214/30685) 接口查询。例如：lb-12345678。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 添加的SnatIp信息，可指定IP申请，或者指定子网自动申请。可以通过 [DescribeSubnets](https://cloud.tencent.com/document/api/215/15784) 查询获取，单个CLB实例可申请的默认上限为10个。
         /// </summary>
-        [JsonProperty("SnatIps")]
+        [Newtonsoft.Json.JsonProperty("SnatIps")]
         public SnatIp[] SnatIps{ get; set; }
 
         /// <summary>
         /// 添加的SnatIp的个数，可与SnatIps一起使用，但若指定IP时，则不能指定创建的SnatIp个数。默认值为1，数量上限与用户配置有关，默认上限为10。
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public ulong? Number{ get; set; }
 
 

@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationModelSupplierBrief : AbstractModel
+    public class EvaluationModelSupplierBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 供应商 ID
         /// </summary>
-        [JsonProperty("SupplierId")]
+        [Newtonsoft.Json.JsonProperty("SupplierId")]
         public string SupplierId{ get; set; }
 
         /// <summary>
         /// 供应商名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 供应商服务地址
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// 调用对话补全的 Path
         /// </summary>
-        [JsonProperty("PathSuffix")]
+        [Newtonsoft.Json.JsonProperty("PathSuffix")]
         public string PathSuffix{ get; set; }
 
         /// <summary>
         /// 供应商负责人列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdministratorList")]
+        [Newtonsoft.Json.JsonProperty("AdministratorList")]
         public UserBriefInfo[] AdministratorList{ get; set; }
 
 

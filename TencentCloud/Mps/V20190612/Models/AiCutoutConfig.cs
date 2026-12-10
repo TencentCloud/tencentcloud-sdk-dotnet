@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiCutoutConfig : AbstractModel
+    public class AiCutoutConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>能力配置开关，可选值：  ON：开启； OFF：关闭。 默认值：ON。</p>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>抠图目标类型指定：&quot;foreground&quot;（默认）/ &quot;pattern&quot;</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>图案抠图配置。仅在Type为pattern时生效。</p>
         /// </summary>
-        [JsonProperty("PatternConfig")]
+        [Newtonsoft.Json.JsonProperty("PatternConfig")]
         public PatternConfig PatternConfig{ get; set; }
 
         /// <summary>
         /// <p>抠图模型选择。</p><p>枚举值：</p><ul><li>cutout-1.0-lite： 基础版，速度最快</li><li>cutout-1.0-flash： 标准版，质量-速度平衡</li></ul>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
 

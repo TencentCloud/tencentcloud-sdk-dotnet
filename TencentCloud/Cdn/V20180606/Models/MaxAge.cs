@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaxAge : AbstractModel
+    public class MaxAge : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,21 +28,21 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// off：关闭
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// MaxAge 规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxAgeRules")]
+        [Newtonsoft.Json.JsonProperty("MaxAgeRules")]
         public MaxAgeRule[] MaxAgeRules{ get; set; }
 
         /// <summary>
         /// MaxAge 状态码相关规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxAgeCodeRule")]
+        [Newtonsoft.Json.JsonProperty("MaxAgeCodeRule")]
         public MaxAgeCodeRule MaxAgeCodeRule{ get; set; }
 
 

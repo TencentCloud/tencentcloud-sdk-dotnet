@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeInstanceRequest : AbstractModel
+    public class UpgradeInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例规格码</p>
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
         /// <p>存储节点磁盘容量，单位GB</p>
         /// </summary>
-        [JsonProperty("Disk")]
+        [Newtonsoft.Json.JsonProperty("Disk")]
         public long? Disk{ get; set; }
 
         /// <summary>
         /// <p>存储节点CPU核数</p>
         /// </summary>
-        [JsonProperty("StorageNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeCpu")]
         public long? StorageNodeCpu{ get; set; }
 
         /// <summary>
         /// <p>存储节点内存大小</p>
         /// </summary>
-        [JsonProperty("StorageNodeMem")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMem")]
         public long? StorageNodeMem{ get; set; }
 
         /// <summary>
         /// <p>磁盘类型，需要修改磁盘类型时传</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>切换时间：0 立即执行（默认）；1 维护时间内执行闪断动作</p><p>取值范围：[0, 1]</p><p>单位：无</p>
         /// </summary>
-        [JsonProperty("WaitSwitch")]
+        [Newtonsoft.Json.JsonProperty("WaitSwitch")]
         public long? WaitSwitch{ get; set; }
 
 

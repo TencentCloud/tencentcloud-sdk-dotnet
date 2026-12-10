@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAIModelChannelRequest : AbstractModel
+    public class UpdateAIModelChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型ID
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 推送类型。ckafka：消息队列；forward：http/https推送
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 第三方推送地址
         /// </summary>
-        [JsonProperty("ForwardAddress")]
+        [Newtonsoft.Json.JsonProperty("ForwardAddress")]
         public string ForwardAddress{ get; set; }
 
         /// <summary>
         /// 第三方推送密钥，不填写则腾讯云自动生成。
         /// </summary>
-        [JsonProperty("ForwardKey")]
+        [Newtonsoft.Json.JsonProperty("ForwardKey")]
         public string ForwardKey{ get; set; }
 
         /// <summary>
         /// ckafka地域
         /// </summary>
-        [JsonProperty("CKafkaRegion")]
+        [Newtonsoft.Json.JsonProperty("CKafkaRegion")]
         public string CKafkaRegion{ get; set; }
 
         /// <summary>
         /// ckafka实例
         /// </summary>
-        [JsonProperty("CKafkaInstance")]
+        [Newtonsoft.Json.JsonProperty("CKafkaInstance")]
         public string CKafkaInstance{ get; set; }
 
         /// <summary>
         /// ckafka订阅主题
         /// </summary>
-        [JsonProperty("CKafkaTopic")]
+        [Newtonsoft.Json.JsonProperty("CKafkaTopic")]
         public string CKafkaTopic{ get; set; }
 
 

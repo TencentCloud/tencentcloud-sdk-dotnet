@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEditingTaskResultRequest : AbstractModel
+    public class DescribeEditingTaskResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 编辑任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

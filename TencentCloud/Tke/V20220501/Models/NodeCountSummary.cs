@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeCountSummary : AbstractModel
+    public class NodeCountSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 手动管理的节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ManuallyAdded")]
+        [Newtonsoft.Json.JsonProperty("ManuallyAdded")]
         public ManuallyAdded ManuallyAdded{ get; set; }
 
         /// <summary>
         /// 自动管理的节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoscalingAdded")]
+        [Newtonsoft.Json.JsonProperty("AutoscalingAdded")]
         public AutoscalingAdded AutoscalingAdded{ get; set; }
 
 

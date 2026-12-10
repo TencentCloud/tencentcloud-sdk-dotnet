@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TTSParam : AbstractModel
+    public class TTSParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>tts模型参数，当前支持填写&quot;flow_02_turbo&quot;。</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>tts语言，必须在TranslationParam 的TargetLang列表中。</p>
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// <p>需要TTS播报的主播用户，该主播用户必须在订阅白名单里并且不在订阅黑名单里。</p>
         /// </summary>
-        [JsonProperty("TargetUser")]
+        [Newtonsoft.Json.JsonProperty("TargetUser")]
         public TranscriptionUserInfoParams TargetUser{ get; set; }
 
         /// <summary>
         /// <p>TTS 音频回推到房间的机器人用户。</p>
         /// </summary>
-        [JsonProperty("TTSRobotUser")]
+        [Newtonsoft.Json.JsonProperty("TTSRobotUser")]
         public TranscriptionUserInfoParams TTSRobotUser{ get; set; }
 
         /// <summary>
         /// <p>TTS的声音配置参数。</p>
         /// </summary>
-        [JsonProperty("Voice")]
+        [Newtonsoft.Json.JsonProperty("Voice")]
         public TTSVoice Voice{ get; set; }
 
         /// <summary>
         /// <p>TTS高级扩展参数，使用需要联系我们支持</p><p>参数格式：{"Type":"xxx", "Data":{}}</p>
         /// </summary>
-        [JsonProperty("ExtraParams")]
+        [Newtonsoft.Json.JsonProperty("ExtraParams")]
         public string ExtraParams{ get; set; }
 
 

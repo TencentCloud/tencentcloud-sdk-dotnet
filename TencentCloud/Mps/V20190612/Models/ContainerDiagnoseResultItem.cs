@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerDiagnoseResultItem : AbstractModel
+    public class ContainerDiagnoseResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// HLSRequirements：HLS 格式异常
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// TimecodeTrackExist：MP4存在tmcd轨道
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -102,21 +100,21 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Info：一般性的流信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SeverityLevel")]
+        [Newtonsoft.Json.JsonProperty("SeverityLevel")]
         public string SeverityLevel{ get; set; }
 
         /// <summary>
         /// 警告出现的时间点，形式如 “2022-12-25T13:14:16Z”
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DateTimeSet")]
+        [Newtonsoft.Json.JsonProperty("DateTimeSet")]
         public string[] DateTimeSet{ get; set; }
 
         /// <summary>
         /// 时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimestampSet")]
+        [Newtonsoft.Json.JsonProperty("TimestampSet")]
         public float?[] TimestampSet{ get; set; }
 
 

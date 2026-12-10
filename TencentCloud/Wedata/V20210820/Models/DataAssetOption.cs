@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataAssetOption : AbstractModel
+    public class DataAssetOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否拥有权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasPermission")]
+        [Newtonsoft.Json.JsonProperty("HasPermission")]
         public bool? HasPermission{ get; set; }
 
         /// <summary>
         /// 是否已收藏
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasFavorite")]
+        [Newtonsoft.Json.JsonProperty("HasFavorite")]
         public bool? HasFavorite{ get; set; }
 
         /// <summary>
@@ -46,35 +44,35 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// ProjectDisabled - 当前项目已被禁用；
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OtherOperate")]
+        [Newtonsoft.Json.JsonProperty("OtherOperate")]
         public string OtherOperate{ get; set; }
 
         /// <summary>
         /// 被收藏数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FavoriteCount")]
+        [Newtonsoft.Json.JsonProperty("FavoriteCount")]
         public long? FavoriteCount{ get; set; }
 
         /// <summary>
         /// 是否有修改业务权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasBizPermission")]
+        [Newtonsoft.Json.JsonProperty("HasBizPermission")]
         public bool? HasBizPermission{ get; set; }
 
         /// <summary>
         /// 是否有修改归属项目权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasProjectPermission")]
+        [Newtonsoft.Json.JsonProperty("HasProjectPermission")]
         public bool? HasProjectPermission{ get; set; }
 
         /// <summary>
         /// 用户无映射账户，请先完成账户映射后再来申请。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorTips")]
+        [Newtonsoft.Json.JsonProperty("ErrorTips")]
         public string ErrorTips{ get; set; }
 
 

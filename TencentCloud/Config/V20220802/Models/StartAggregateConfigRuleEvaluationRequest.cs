@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartAggregateConfigRuleEvaluationRequest : AbstractModel
+    public class StartAggregateConfigRuleEvaluationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 手动触发：MANUAL  周期触发：SCHEDULE
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// 账号组ID
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 合规包ID
         /// </summary>
-        [JsonProperty("CompliancePackId")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackId")]
         public string CompliancePackId{ get; set; }
 
 

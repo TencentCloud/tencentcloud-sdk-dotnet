@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocReference : AbstractModel
+    public class DocReference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文档业务ID
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public ulong? DocBizId{ get; set; }
 
         /// <summary>
         /// 文档片段参考ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReferBizId")]
+        [Newtonsoft.Json.JsonProperty("ReferBizId")]
         public ulong? ReferBizId{ get; set; }
 
         /// <summary>
         /// 文档名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DocName")]
+        [Newtonsoft.Json.JsonProperty("DocName")]
         public string DocName{ get; set; }
 
         /// <summary>
         /// 文档所在知识库业务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgeBizId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBizId")]
         public ulong? KnowledgeBizId{ get; set; }
 
         /// <summary>
         /// 文档所在知识库名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgeName")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeName")]
         public string KnowledgeName{ get; set; }
 
         /// <summary>
         /// 文档访问地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

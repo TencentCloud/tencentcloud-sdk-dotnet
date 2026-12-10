@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchCustomRuleListData : AbstractModel
+    public class BatchCustomRuleListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则列表
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public BatchCustomRuleListItem[] List{ get; set; }
 
         /// <summary>
         /// 列表总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordLineCategoryListRequest : AbstractModel
+    public class DescribeRecordLineCategoryListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要查询线路列表的域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 要查询线路列表的域名 ID。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain。
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public ulong? DomainId{ get; set; }
 
 

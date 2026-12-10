@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Event : AbstractModel
+    public class Event : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志ID
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// 事件时间
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public string EventTime{ get; set; }
 
         /// <summary>
         /// 日志详情
         /// </summary>
-        [JsonProperty("CloudAuditEvent")]
+        [Newtonsoft.Json.JsonProperty("CloudAuditEvent")]
         public string CloudAuditEvent{ get; set; }
 
         /// <summary>
         /// 资源类型中文描述（此字段请按需使用，如果您是其他语言使用者，可以忽略该字段描述）
         /// </summary>
-        [JsonProperty("ResourceTypeCn")]
+        [Newtonsoft.Json.JsonProperty("ResourceTypeCn")]
         public string ResourceTypeCn{ get; set; }
 
         /// <summary>
         /// 鉴权错误码
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public long? ErrorCode{ get; set; }
 
         /// <summary>
         /// 事件名称
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// 证书ID
         /// </summary>
-        [JsonProperty("SecretId")]
+        [Newtonsoft.Json.JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
         /// 请求来源
         /// </summary>
-        [JsonProperty("EventSource")]
+        [Newtonsoft.Json.JsonProperty("EventSource")]
         public string EventSource{ get; set; }
 
         /// <summary>
         /// 请求ID
         /// </summary>
-        [JsonProperty("RequestID")]
+        [Newtonsoft.Json.JsonProperty("RequestID")]
         public string RequestID{ get; set; }
 
         /// <summary>
         /// 资源地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// 主账号ID
         /// </summary>
-        [JsonProperty("AccountID")]
+        [Newtonsoft.Json.JsonProperty("AccountID")]
         public long? AccountID{ get; set; }
 
         /// <summary>
         /// 源IP
         /// </summary>
-        [JsonProperty("SourceIPAddress")]
+        [Newtonsoft.Json.JsonProperty("SourceIPAddress")]
         public string SourceIPAddress{ get; set; }
 
         /// <summary>
         /// 事件名称中文描述（此字段请按需使用，如果您是其他语言使用者，可以忽略该字段描述）
         /// </summary>
-        [JsonProperty("EventNameCn")]
+        [Newtonsoft.Json.JsonProperty("EventNameCn")]
         public string EventNameCn{ get; set; }
 
         /// <summary>
         /// 资源对
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public Resource Resources{ get; set; }
 
         /// <summary>
         /// 事件地域
         /// </summary>
-        [JsonProperty("EventRegion")]
+        [Newtonsoft.Json.JsonProperty("EventRegion")]
         public string EventRegion{ get; set; }
 
         /// <summary>
         /// IP 归属地
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
 

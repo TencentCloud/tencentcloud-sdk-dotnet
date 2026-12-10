@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceResourceConfig : AbstractModel
+    public class InstanceResourceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 容器实例相关的参数配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public ContainerInstanceResourceConfig Container{ get; set; }
 
         /// <summary>
         /// 虚拟机实例相关的参数配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Vm")]
+        [Newtonsoft.Json.JsonProperty("Vm")]
         public VmInstanceResourceConfig Vm{ get; set; }
 
 

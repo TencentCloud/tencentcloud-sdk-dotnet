@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class URLNotice : AbstractModel
+    public class URLNotice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回调 url（限长256字符）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// 是否通过验证 0=否 1=是
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsValid")]
+        [Newtonsoft.Json.JsonProperty("IsValid")]
         public long? IsValid{ get; set; }
 
         /// <summary>
         /// 验证码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValidationCode")]
+        [Newtonsoft.Json.JsonProperty("ValidationCode")]
         public string ValidationCode{ get; set; }
 
         /// <summary>
         /// 通知开始时间 一天开始的秒数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 通知结束时间 一天开始的秒数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 通知周期 1-7表示周一到周日
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Weekday")]
+        [Newtonsoft.Json.JsonProperty("Weekday")]
         public long?[] Weekday{ get; set; }
 
         /// <summary>
         /// 组名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupMembers")]
+        [Newtonsoft.Json.JsonProperty("GroupMembers")]
         public string GroupMembers{ get; set; }
 
 

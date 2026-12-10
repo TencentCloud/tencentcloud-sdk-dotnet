@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchCreateAclRequest : AbstractModel
+    public class BatchCreateAclRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ckafka集群实例Id，可通过[DescribeInstances](https://cloud.tencent.com/document/product/597/40835)接口获取
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Acl资源类型，(2:TOPIC）
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public long? ResourceType{ get; set; }
 
         /// <summary>
         /// 资源列表数组，可通过[DescribeTopic](https://cloud.tencent.com/document/product/597/40847)接口获取。
         /// </summary>
-        [JsonProperty("ResourceNames")]
+        [Newtonsoft.Json.JsonProperty("ResourceNames")]
         public string[] ResourceNames{ get; set; }
 
         /// <summary>
         /// 设置的ACL规则列表，可通过[DescribeAclRule](https://cloud.tencent.com/document/product/597/89217)接口获取。
         /// </summary>
-        [JsonProperty("RuleList")]
+        [Newtonsoft.Json.JsonProperty("RuleList")]
         public AclRuleInfo[] RuleList{ get; set; }
 
 

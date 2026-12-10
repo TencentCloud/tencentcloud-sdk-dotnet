@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelVerifyPdfResponse : AbstractModel
+    public class ChannelVerifyPdfResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,31 +31,31 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li>**4**：异常：文件内没有签名域。(如果合同还没有签署也会返回此代码)</li>
         /// <li>**5**：异常：文件签名格式错误。</li></ul>
         /// </summary>
-        [JsonProperty("VerifyResult")]
+        [Newtonsoft.Json.JsonProperty("VerifyResult")]
         public long? VerifyResult{ get; set; }
 
         /// <summary>
         /// 验签结果详情，所有签署区(包括签名区, 印章区, 日期签署区,骑缝章等)的签署验签结果
         /// </summary>
-        [JsonProperty("PdfVerifyResults")]
+        [Newtonsoft.Json.JsonProperty("PdfVerifyResults")]
         public PdfVerifyResult[] PdfVerifyResults{ get; set; }
 
         /// <summary>
         /// 验签序列号, 为11为数组组成的字符串
         /// </summary>
-        [JsonProperty("VerifySerialNo")]
+        [Newtonsoft.Json.JsonProperty("VerifySerialNo")]
         public string VerifySerialNo{ get; set; }
 
         /// <summary>
         /// 合同文件MD5哈希值
         /// </summary>
-        [JsonProperty("PdfResourceMd5")]
+        [Newtonsoft.Json.JsonProperty("PdfResourceMd5")]
         public string PdfResourceMd5{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

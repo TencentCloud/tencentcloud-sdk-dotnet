@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCrossAccountLogsetsRequest : AbstractModel
+    public class DescribeCrossAccountLogsetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 跨账号 CLS 拉取公共配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public UserLogConfig Config{ get; set; }
 
         /// <summary>
         /// 过滤条件，支持 logsetName/logsetId/tagKey 等
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ClsFilter[] Filters{ get; set; }
 
         /// <summary>
         /// 分页的偏移量，默认值为 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页单页的限制数目，默认值为 20，最大值 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

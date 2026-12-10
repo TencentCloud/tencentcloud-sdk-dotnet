@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChangePwdTaskInfo : AbstractModel
+    public class ChangePwdTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("OperationId")]
+        [Newtonsoft.Json.JsonProperty("OperationId")]
         public string OperationId{ get; set; }
 
         /// <summary>
         /// 任务名
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 所属部门信息
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public Department Department{ get; set; }
 
         /// <summary>
         /// 改密方式。1：使用执行账号。2：修改自身密码
         /// </summary>
-        [JsonProperty("ChangeMethod")]
+        [Newtonsoft.Json.JsonProperty("ChangeMethod")]
         public ulong? ChangeMethod{ get; set; }
 
         /// <summary>
         /// 执行账号
         /// </summary>
-        [JsonProperty("RunAccount")]
+        [Newtonsoft.Json.JsonProperty("RunAccount")]
         public string RunAccount{ get; set; }
 
         /// <summary>
         /// 密码生成策略
         /// </summary>
-        [JsonProperty("AuthGenerationStrategy")]
+        [Newtonsoft.Json.JsonProperty("AuthGenerationStrategy")]
         public ulong? AuthGenerationStrategy{ get; set; }
 
         /// <summary>
         /// 密码长度
         /// </summary>
-        [JsonProperty("PasswordLength")]
+        [Newtonsoft.Json.JsonProperty("PasswordLength")]
         public ulong? PasswordLength{ get; set; }
 
         /// <summary>
         /// 包含小写字母
         /// </summary>
-        [JsonProperty("SmallLetter")]
+        [Newtonsoft.Json.JsonProperty("SmallLetter")]
         public ulong? SmallLetter{ get; set; }
 
         /// <summary>
         /// 包含大写字母
         /// </summary>
-        [JsonProperty("BigLetter")]
+        [Newtonsoft.Json.JsonProperty("BigLetter")]
         public ulong? BigLetter{ get; set; }
 
         /// <summary>
         /// 包含数字
         /// </summary>
-        [JsonProperty("Digit")]
+        [Newtonsoft.Json.JsonProperty("Digit")]
         public ulong? Digit{ get; set; }
 
         /// <summary>
         /// 包含的特殊字符，base64
         /// </summary>
-        [JsonProperty("Symbol")]
+        [Newtonsoft.Json.JsonProperty("Symbol")]
         public string Symbol{ get; set; }
 
         /// <summary>
         /// 改密完成通知。0-通知，1-不通知
         /// </summary>
-        [JsonProperty("CompleteNotify")]
+        [Newtonsoft.Json.JsonProperty("CompleteNotify")]
         public ulong? CompleteNotify{ get; set; }
 
         /// <summary>
         /// 通知人邮箱
         /// </summary>
-        [JsonProperty("NotifyEmails")]
+        [Newtonsoft.Json.JsonProperty("NotifyEmails")]
         public string[] NotifyEmails{ get; set; }
 
         /// <summary>
         /// 加密附件密码
         /// </summary>
-        [JsonProperty("FilePassword")]
+        [Newtonsoft.Json.JsonProperty("FilePassword")]
         public string FilePassword{ get; set; }
 
         /// <summary>
         /// 需要改密的账户
         /// </summary>
-        [JsonProperty("AccountSet")]
+        [Newtonsoft.Json.JsonProperty("AccountSet")]
         public string[] AccountSet{ get; set; }
 
         /// <summary>
         /// 需要改密的主机
         /// </summary>
-        [JsonProperty("DeviceSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceSet")]
         public Device[] DeviceSet{ get; set; }
 
         /// <summary>
         /// 任务类型：4手动，5自动
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 周期
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// 首次执行时间
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// 下次执行时间
         /// </summary>
-        [JsonProperty("NextTime")]
+        [Newtonsoft.Json.JsonProperty("NextTime")]
         public string NextTime{ get; set; }
 
 

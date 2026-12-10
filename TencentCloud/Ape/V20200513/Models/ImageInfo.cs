@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ape.V20200513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageInfo : AbstractModel
+    public class ImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片Id
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public long? ImageId{ get; set; }
 
         /// <summary>
         /// 授权场景Id
         /// </summary>
-        [JsonProperty("LicenseScopeId")]
+        [Newtonsoft.Json.JsonProperty("LicenseScopeId")]
         public long? LicenseScopeId{ get; set; }
 
         /// <summary>
         /// 尺寸名称Id
         /// </summary>
-        [JsonProperty("DimensionsNameId")]
+        [Newtonsoft.Json.JsonProperty("DimensionsNameId")]
         public long? DimensionsNameId{ get; set; }
 
         /// <summary>
         /// 平台用户标识
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 平台用户下载图片购买的价格(单位:分)
         /// </summary>
-        [JsonProperty("DownloadPrice")]
+        [Newtonsoft.Json.JsonProperty("DownloadPrice")]
         public ulong? DownloadPrice{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Ape.V20200513.Models
         /// <li>AdvancedEnterpriseMember: 企业高级会员下载</li>
         /// <li>DistinguishedEnterpriseMember: 企业尊享会员下载</li>
         /// </summary>
-        [JsonProperty("DownloadType")]
+        [Newtonsoft.Json.JsonProperty("DownloadType")]
         public string DownloadType{ get; set; }
 
 

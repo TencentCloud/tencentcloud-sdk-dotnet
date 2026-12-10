@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterNatCcnFwSwitchListRequest : AbstractModel
+    public class DescribeClusterNatCcnFwSwitchListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>NAT防火墙类型筛选，取值：nat-VPC内防护类型，nat_ccn-CCN集群模式类型，不传则同时查询两种类型</p>
         /// </summary>
-        [JsonProperty("NatType")]
+        [Newtonsoft.Json.JsonProperty("NatType")]
         public string NatType{ get; set; }
 
         /// <summary>
         /// <p>每页条数，默认100</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>过滤条件列表，支持按Common（通用搜索）、InsObj（实例ID）、ObjName（实例名称）等字段过滤</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public CommonFilter[] Filters{ get; set; }
 
 

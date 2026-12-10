@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IaCFile : AbstractModel
+    public class IaCFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>文件ID</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>文件名称</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>CI/CD名称</p>
         /// </summary>
-        [JsonProperty("CICDName")]
+        [Newtonsoft.Json.JsonProperty("CICDName")]
         public string CICDName{ get; set; }
 
         /// <summary>
         /// <p>文件路径</p>
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// <p>文件类型(1:Dockerfile,2:Terraform,3:KubernetesYaml)</p>
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public long? FileType{ get; set; }
 
         /// <summary>
         /// <p>风险总计数量</p>
         /// </summary>
-        [JsonProperty("RiskTotalCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskTotalCnt")]
         public ulong? RiskTotalCnt{ get; set; }
 
         /// <summary>
         /// <p>风险等级数量(0:低危,1:中危,2:高危,3:严重)</p>
         /// </summary>
-        [JsonProperty("RiskLevelCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelCnt")]
         public KeyValueInt[] RiskLevelCnt{ get; set; }
 
         /// <summary>
         /// <p>扫描时间</p>
         /// </summary>
-        [JsonProperty("ScanTime")]
+        [Newtonsoft.Json.JsonProperty("ScanTime")]
         public string ScanTime{ get; set; }
 
         /// <summary>
         /// <p>检测状态(0:待扫描,1:检测中,2:已完成,3:检测异常)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>扫描失败类型(0:无失败, 1:检测超时, 2:文件格式解析失败, 3:检测失败)</p>
         /// </summary>
-        [JsonProperty("FailType")]
+        [Newtonsoft.Json.JsonProperty("FailType")]
         public long? FailType{ get; set; }
 
         /// <summary>
         /// <p>扫描失败原因</p>
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
         /// <p>扫描失败解决方案</p>
         /// </summary>
-        [JsonProperty("FailSolution")]
+        [Newtonsoft.Json.JsonProperty("FailSolution")]
         public string FailSolution{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Npp.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCallBackCdrRequest : AbstractModel
+    public class DescribeCallBackCdrRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务appid
         /// </summary>
-        [JsonProperty("BizAppId")]
+        [Newtonsoft.Json.JsonProperty("BizAppId")]
         public string BizAppId{ get; set; }
 
         /// <summary>
         /// 回拨请求响应中返回的 callId，按 callId 查询该话单详细信息
         /// </summary>
-        [JsonProperty("CallId")]
+        [Newtonsoft.Json.JsonProperty("CallId")]
         public string CallId{ get; set; }
 
         /// <summary>
         /// 查询主叫用户产生的呼叫话单，如填空表示拉取这个时间段所有话单
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public string Src{ get; set; }
 
         /// <summary>
         /// 话单开始时间戳
         /// </summary>
-        [JsonProperty("StartTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimeStamp")]
         public string StartTimeStamp{ get; set; }
 
         /// <summary>
         /// 话单结束时间戳
         /// </summary>
-        [JsonProperty("EndTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimeStamp")]
         public string EndTimeStamp{ get; set; }
 
 

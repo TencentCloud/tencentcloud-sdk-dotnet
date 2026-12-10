@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QCloudYeheWeChatNoticeTmplItem : AbstractModel
+    public class QCloudYeheWeChatNoticeTmplItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警内容模板
         /// </summary>
-        [JsonProperty("AlarmContentTmpl")]
+        [Newtonsoft.Json.JsonProperty("AlarmContentTmpl")]
         public string AlarmContentTmpl{ get; set; }
 
         /// <summary>
         /// 告警对象模板
         /// </summary>
-        [JsonProperty("AlarmObjectTmpl")]
+        [Newtonsoft.Json.JsonProperty("AlarmObjectTmpl")]
         public string AlarmObjectTmpl{ get; set; }
 
         /// <summary>
         /// 告警地域模板
         /// </summary>
-        [JsonProperty("AlarmRegionTmpl")]
+        [Newtonsoft.Json.JsonProperty("AlarmRegionTmpl")]
         public string AlarmRegionTmpl{ get; set; }
 
         /// <summary>
         /// 告警时间模板
         /// </summary>
-        [JsonProperty("AlarmTimeTmpl")]
+        [Newtonsoft.Json.JsonProperty("AlarmTimeTmpl")]
         public string AlarmTimeTmpl{ get; set; }
 
 

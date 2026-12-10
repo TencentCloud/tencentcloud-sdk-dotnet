@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditFirmwareRequest : AbstractModel
+    public class EditFirmwareRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID。
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 固件版本号。
         /// </summary>
-        [JsonProperty("FirmwareVersion")]
+        [Newtonsoft.Json.JsonProperty("FirmwareVersion")]
         public string FirmwareVersion{ get; set; }
 
         /// <summary>
         /// 固件名称。
         /// </summary>
-        [JsonProperty("FirmwareName")]
+        [Newtonsoft.Json.JsonProperty("FirmwareName")]
         public string FirmwareName{ get; set; }
 
         /// <summary>
         /// 固件描述
         /// </summary>
-        [JsonProperty("FirmwareDescription")]
+        [Newtonsoft.Json.JsonProperty("FirmwareDescription")]
         public string FirmwareDescription{ get; set; }
 
         /// <summary>
         /// 固件用户自定义配置信息
         /// </summary>
-        [JsonProperty("FirmwareUserDefined")]
+        [Newtonsoft.Json.JsonProperty("FirmwareUserDefined")]
         public string FirmwareUserDefined{ get; set; }
 
 

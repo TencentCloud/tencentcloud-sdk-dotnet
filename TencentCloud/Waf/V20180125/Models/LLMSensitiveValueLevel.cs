@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMSensitiveValueLevel : AbstractModel
+    public class LLMSensitiveValueLevel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 敏感数据标签，如政治、色情
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 敏感数据等级，250,300，400分别代表超严格、严格、标准等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
 

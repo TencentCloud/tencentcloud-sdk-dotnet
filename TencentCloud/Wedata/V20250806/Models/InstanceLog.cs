@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceLog : AbstractModel
+    public class InstanceLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例唯一标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// **运行代码内容**
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeContent")]
+        [Newtonsoft.Json.JsonProperty("CodeContent")]
         public string CodeContent{ get; set; }
 
         /// <summary>
         /// **日志内容**
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogInfo")]
+        [Newtonsoft.Json.JsonProperty("LogInfo")]
         public string LogInfo{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 第二次及以后查询时使用上一次查询返回信息中的NextCursor字段值即可
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NextCursor")]
+        [Newtonsoft.Json.JsonProperty("NextCursor")]
         public string NextCursor{ get; set; }
 
 

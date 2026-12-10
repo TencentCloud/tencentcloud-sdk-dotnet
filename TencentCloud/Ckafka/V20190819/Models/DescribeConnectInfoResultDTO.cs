@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConnectInfoResultDTO : AbstractModel
+    public class DescribeConnectInfoResultDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ip地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpAddr")]
+        [Newtonsoft.Json.JsonProperty("IpAddr")]
         public string IpAddr{ get; set; }
 
         /// <summary>
         /// 连结时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 是否支持的版本
         /// </summary>
-        [JsonProperty("IsUnSupportVersion")]
+        [Newtonsoft.Json.JsonProperty("IsUnSupportVersion")]
         public bool? IsUnSupportVersion{ get; set; }
 
 

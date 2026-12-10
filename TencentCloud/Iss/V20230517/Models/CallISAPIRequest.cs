@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallISAPIRequest : AbstractModel
+    public class CallISAPIRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// url 资源
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 输入参数
         /// </summary>
-        [JsonProperty("InputData")]
+        [Newtonsoft.Json.JsonProperty("InputData")]
         public string InputData{ get; set; }
 
 

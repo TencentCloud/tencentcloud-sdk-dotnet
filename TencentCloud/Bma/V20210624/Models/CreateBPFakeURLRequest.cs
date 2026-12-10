@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBPFakeURLRequest : AbstractModel
+    public class CreateBPFakeURLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 保护网址ID
         /// </summary>
-        [JsonProperty("ProtectURLId")]
+        [Newtonsoft.Json.JsonProperty("ProtectURLId")]
         public long? ProtectURLId{ get; set; }
 
         /// <summary>
         /// 仿冒网址
         /// </summary>
-        [JsonProperty("FakeURL")]
+        [Newtonsoft.Json.JsonProperty("FakeURL")]
         public string FakeURL{ get; set; }
 
         /// <summary>
         /// 截图
         /// </summary>
-        [JsonProperty("SnapshotNames")]
+        [Newtonsoft.Json.JsonProperty("SnapshotNames")]
         public string[] SnapshotNames{ get; set; }
 
         /// <summary>
         /// 举报说明
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
 

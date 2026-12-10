@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDspmRiskStrategyRequest : AbstractModel
+    public class DeleteDspmRiskStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略id，仅支持删除自定义策略（rule_source=custom）；内置策略请通过 ModifyDspmRiskStrategy 的 IsEnabled 禁用</p>
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong?[] StrategyId{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

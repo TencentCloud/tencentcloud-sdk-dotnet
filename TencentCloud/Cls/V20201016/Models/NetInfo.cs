@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetInfo : AbstractModel
+    public class NetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络地址
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 认证token
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// 网络类型;1：内网；2:外网
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public ulong? NetType{ get; set; }
 
         /// <summary>
         /// 所属网络；如果网络类型为内网，该字段必填
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
@@ -61,13 +59,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 11:云联网
         /// - 1025:云上clb
         /// </summary>
-        [JsonProperty("VirtualGatewayType")]
+        [Newtonsoft.Json.JsonProperty("VirtualGatewayType")]
         public ulong? VirtualGatewayType{ get; set; }
 
         /// <summary>
         /// 认证机制，是否使用SSL，默认不使用
         /// </summary>
-        [JsonProperty("IsSSL")]
+        [Newtonsoft.Json.JsonProperty("IsSSL")]
         public bool? IsSSL{ get; set; }
 
 

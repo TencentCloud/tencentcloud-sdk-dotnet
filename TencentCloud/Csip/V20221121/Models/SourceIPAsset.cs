@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceIPAsset : AbstractModel
+    public class SourceIPAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源IP id
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// 源IP
         /// </summary>
-        [JsonProperty("SourceIP")]
+        [Newtonsoft.Json.JsonProperty("SourceIP")]
         public string SourceIP{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 账号所属APPID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// IP地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0:控制台调用
         /// 1:API
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
@@ -70,80 +68,80 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 2:账号内   (已备注)
         /// 3:账号外   (已备注)
         /// </summary>
-        [JsonProperty("IPType")]
+        [Newtonsoft.Json.JsonProperty("IPType")]
         public long? IPType{ get; set; }
 
         /// <summary>
         /// 告警信息列表
         /// </summary>
-        [JsonProperty("AccessKeyAlarmList")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyAlarmList")]
         public AccessKeyAlarmInfo[] AccessKeyAlarmList{ get; set; }
 
         /// <summary>
         /// ak信息列表
         /// </summary>
-        [JsonProperty("AKInfo")]
+        [Newtonsoft.Json.JsonProperty("AKInfo")]
         public AKInfo[] AKInfo{ get; set; }
 
         /// <summary>
         /// 调用接口数量
         /// </summary>
-        [JsonProperty("ActionCount")]
+        [Newtonsoft.Json.JsonProperty("ActionCount")]
         public long? ActionCount{ get; set; }
 
         /// <summary>
         /// 最近访问时间
         /// </summary>
-        [JsonProperty("LastAccessTime")]
+        [Newtonsoft.Json.JsonProperty("LastAccessTime")]
         public string LastAccessTime{ get; set; }
 
         /// <summary>
         /// IP关联实例ID，如果为空字符串，代表非账号内资产
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// IP关联实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 账号所属Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 昵称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 展示状态
         /// </summary>
-        [JsonProperty("ShowStatus")]
+        [Newtonsoft.Json.JsonProperty("ShowStatus")]
         public bool? ShowStatus{ get; set; }
 
         /// <summary>
         /// 运营商字段
         /// </summary>
-        [JsonProperty("ISP")]
+        [Newtonsoft.Json.JsonProperty("ISP")]
         public string ISP{ get; set; }
 
         /// <summary>
         /// 账号外vpc信息
         /// </summary>
-        [JsonProperty("VpcInfo")]
+        [Newtonsoft.Json.JsonProperty("VpcInfo")]
         public SourceIPVpcInfo[] VpcInfo{ get; set; }
 
         /// <summary>
         /// 云类型
         /// 0为腾讯云
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
 

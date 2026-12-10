@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBatchIpAccessControlRequest : AbstractModel
+    public class CreateBatchIpAccessControlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP参数列表
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
         /// <summary>
         /// 规则执行的方式，TimedJob为定时执行，CronJob为周期执行
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public string JobType{ get; set; }
 
         /// <summary>
         /// 定时任务配置
         /// </summary>
-        [JsonProperty("JobDateTime")]
+        [Newtonsoft.Json.JsonProperty("JobDateTime")]
         public JobDateTime JobDateTime{ get; set; }
 
         /// <summary>
         /// IP黑白名单类型，40表示白名单，42表示黑名单
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public long? ActionType{ get; set; }
 
         /// <summary>
         /// 防护对象组ID列表，如果绑定的是防护对象组，和Domains参数二选一
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public ulong?[] GroupIds{ get; set; }
 
         /// <summary>
         /// 域名列表，如果绑定的是批量域名，和GroupIds参数二选一
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
 

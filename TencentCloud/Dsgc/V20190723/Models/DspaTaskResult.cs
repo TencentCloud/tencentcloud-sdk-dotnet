@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaTaskResult : AbstractModel
+    public class DspaTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务结果。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 结果描述。
         /// </summary>
-        [JsonProperty("ResultDescription")]
+        [Newtonsoft.Json.JsonProperty("ResultDescription")]
         public string ResultDescription{ get; set; }
 
         /// <summary>
         /// 资源ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源类型。
         /// </summary>
-        [JsonProperty("MetaType")]
+        [Newtonsoft.Json.JsonProperty("MetaType")]
         public string MetaType{ get; set; }
 
 

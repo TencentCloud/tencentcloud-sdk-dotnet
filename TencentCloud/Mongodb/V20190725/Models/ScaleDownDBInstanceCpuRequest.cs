@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleDownDBInstanceCpuRequest : AbstractModel
+    public class ScaleDownDBInstanceCpuRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

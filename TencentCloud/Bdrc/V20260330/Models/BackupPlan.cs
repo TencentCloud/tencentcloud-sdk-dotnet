@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupPlan : AbstractModel
+    public class BackupPlan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>备份策略ID</p>
         /// </summary>
-        [JsonProperty("AutoBackupPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupPolicyId")]
         public string AutoBackupPolicyId{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>APP ID。<b>仅运营端查询（AppId=1）时返回</b>；普通租户查询的响应中不包含该字段。</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>备份数量</p>
         /// </summary>
-        [JsonProperty("BackupCount")]
+        [Newtonsoft.Json.JsonProperty("BackupCount")]
         public ulong? BackupCount{ get; set; }
 
         /// <summary>
         /// <p>上次执行时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastTriggerTime")]
+        [Newtonsoft.Json.JsonProperty("LastTriggerTime")]
         public string LastTriggerTime{ get; set; }
 
         /// <summary>
         /// <p>上次执行错误信息，如果为空表示上次执行成功。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastTriggerError")]
+        [Newtonsoft.Json.JsonProperty("LastTriggerError")]
         public string LastTriggerError{ get; set; }
 
         /// <summary>
         /// <p>备份计划最近一次备份的执行状态。该字段反映最近一次备份动作的结果，而非当前备份组的状态；备份点被删除不会改变该结果。若该备份计划从未触发过备份，则返回 null。</p><p>枚举值：</p><ul><li>SUCCESS： 最近一次备份成功</li><li>CREATING： 最近一次备份进行中</li><li>FAILED： 最近一次备份失败</li></ul><p>默认值：null</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatestBackupState")]
+        [Newtonsoft.Json.JsonProperty("LatestBackupState")]
         public string LatestBackupState{ get; set; }
 
 

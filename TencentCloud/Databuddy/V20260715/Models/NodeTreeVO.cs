@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeTreeVO : AbstractModel
+    public class NodeTreeVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeList")]
+        [Newtonsoft.Json.JsonProperty("NodeList")]
         public NodeVO[] NodeList{ get; set; }
 
         /// <summary>
         /// 连接列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EdgeList")]
+        [Newtonsoft.Json.JsonProperty("EdgeList")]
         public EdgeVO[] EdgeList{ get; set; }
 
 

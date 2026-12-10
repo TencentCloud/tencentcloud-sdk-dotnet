@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductPrivilegeUnit : AbstractModel
+    public class ProductPrivilegeUnit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Ssm.V20190923.Models
         /// 
         /// 当权限为ColumnPrivileges时，必须通过参数Database、TableName和CoulmnName指定数据库、数据库中的表名以及表中的列名。
         /// </summary>
-        [JsonProperty("PrivilegeName")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeName")]
         public string PrivilegeName{ get; set; }
 
         /// <summary>
@@ -56,19 +54,19 @@ namespace TencentCloud.Ssm.V20190923.Models
         /// 4. ColumnPrivileges 权限的可选值为："SELECT","INSERT","UPDATE","REFERENCES"。
         /// 注意，不传该参数表示清除该权限。
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public string[] Privileges{ get; set; }
 
         /// <summary>
         /// 仅当PrivilegeName为DatabasePrivileges时这个值才有效。
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// 仅当PrivilegeName为TablePrivileges时这个值才有效，并且此时需要填充Database显式指明所在的数据库实例。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
@@ -76,56 +74,56 @@ namespace TencentCloud.Ssm.V20190923.Models
         /// Database - 显式指明所在的数据库实例。
         /// TableName - 显式指明所在表
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
         /// <summary>
         /// 仅当PrivilegeName为SchemaPrivileges时这个值才生效，并且此时必须填充：
         /// 目前仅postgresSQL需要
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// 仅当PrivilegeName为SequencePrivileges时这个值才生效，并且此时必须填充：
         /// 目前仅postgresSQL需要
         /// </summary>
-        [JsonProperty("SequenceName")]
+        [Newtonsoft.Json.JsonProperty("SequenceName")]
         public string SequenceName{ get; set; }
 
         /// <summary>
         /// 仅当PrivilegeName为ProcedurePrivileges时这个值才生效，并且此时必须填充：
         /// 目前仅postgresSQL需要
         /// </summary>
-        [JsonProperty("ProcedureName")]
+        [Newtonsoft.Json.JsonProperty("ProcedureName")]
         public string ProcedureName{ get; set; }
 
         /// <summary>
         /// 仅当PrivilegeName为TypePrivileges时这个值才生效，并且此时必须填充：
         /// 目前仅postgresSQL需要
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// 仅当PrivilegeName为FunctionPrivileges时这个值才生效，并且此时必须填充：
         /// 目前仅postgresSQL需要
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 仅当PrivilegeName为ViewPrivileges时这个值才生效，并且此时必须填充：
         /// 目前仅postgresSQL需要
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// 仅当PrivilegeName为MatviewPrivileges时这个值才生效，并且此时必须填充：
         /// 目前仅postgresSQL需要
         /// </summary>
-        [JsonProperty("MatviewName")]
+        [Newtonsoft.Json.JsonProperty("MatviewName")]
         public string MatviewName{ get; set; }
 
 

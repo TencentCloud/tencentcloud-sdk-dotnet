@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportSoftwareInformationListRequest : AbstractModel
+    public class ExportSoftwareInformationListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 终端唯一标识Mid
         /// </summary>
-        [JsonProperty("Mid")]
+        [Newtonsoft.Json.JsonProperty("Mid")]
         public string Mid{ get; set; }
 
         /// <summary>
         /// 过滤条件、分页参数
         /// <li>Name - String - 过滤支持：是 - 操作符:eq,like - 排序支持：是 。</li>
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public Condition Condition{ get; set; }
 
         /// <summary>
         /// 系统类型0:win 2:mac
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public long? OsType{ get; set; }
 
 

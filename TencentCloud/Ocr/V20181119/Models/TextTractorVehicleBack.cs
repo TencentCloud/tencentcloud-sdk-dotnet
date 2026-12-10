@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextTractorVehicleBack : AbstractModel
+    public class TextTractorVehicleBack : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 号牌号码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PlateNo")]
+        [Newtonsoft.Json.JsonProperty("PlateNo")]
         public string PlateNo{ get; set; }
 
         /// <summary>
         /// 准乘人数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AllowNum")]
+        [Newtonsoft.Json.JsonProperty("AllowNum")]
         public string AllowNum{ get; set; }
 
         /// <summary>
         /// 联合收割机质量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CombineHarvesterQuality")]
+        [Newtonsoft.Json.JsonProperty("CombineHarvesterQuality")]
         public string CombineHarvesterQuality{ get; set; }
 
         /// <summary>
         /// 拖拉机最小使用质量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TractorMinUsageWeight")]
+        [Newtonsoft.Json.JsonProperty("TractorMinUsageWeight")]
         public string TractorMinUsageWeight{ get; set; }
 
         /// <summary>
         /// 拖拉机最大允许载质量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TractorMaxAllowLoadCapacity")]
+        [Newtonsoft.Json.JsonProperty("TractorMaxAllowLoadCapacity")]
         public string TractorMaxAllowLoadCapacity{ get; set; }
 
         /// <summary>
         /// 外廓尺寸
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExternalSize")]
+        [Newtonsoft.Json.JsonProperty("ExternalSize")]
         public string ExternalSize{ get; set; }
 
         /// <summary>
         /// 检验记录
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Record")]
+        [Newtonsoft.Json.JsonProperty("Record")]
         public string Record{ get; set; }
 
         /// <summary>
         /// 类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VehicleType")]
+        [Newtonsoft.Json.JsonProperty("VehicleType")]
         public string VehicleType{ get; set; }
 
         /// <summary>
         /// 住址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
 

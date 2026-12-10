@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetTopicConfig : AbstractModel
+    public class TargetTopicConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目标账号类型。</p><p>枚举值：</p><ul><li>1： 当前主账号</li><li>2： 其他主账号</li></ul>
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public ulong? AccountType{ get; set; }
 
         /// <summary>
         /// <p>目标地域</p><p>参数格式：ap-guangzhou</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>目标日志集id</p>
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// <p>目标日志主题id</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>角色ARN</p><p>AccountType=2时必填</p>
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
         /// <p>外部ID</p><p>AccountType=2时必填</p>
         /// </summary>
-        [JsonProperty("ExternalId")]
+        [Newtonsoft.Json.JsonProperty("ExternalId")]
         public string ExternalId{ get; set; }
 
 

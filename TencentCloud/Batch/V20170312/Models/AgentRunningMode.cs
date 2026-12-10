@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentRunningMode : AbstractModel
+    public class AgentRunningMode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景类型，支持WINDOWS
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// 运行Agent的User
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 运行Agent的Session
         /// </summary>
-        [JsonProperty("Session")]
+        [Newtonsoft.Json.JsonProperty("Session")]
         public string Session{ get; set; }
 
 

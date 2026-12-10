@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListVideoSnapshotTemplateData : AbstractModel
+    public class ListVideoSnapshotTemplateData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>排序参数</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// <p>排序顺序</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>页码</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页数目</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>截图模板列表</p>
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public VideoSnapshotTemplateInfo[] List{ get; set; }
 
 

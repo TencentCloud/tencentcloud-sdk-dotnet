@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChatCompletionsResponse : AbstractSSEModel
+    public class ChatCompletionsResponse : TencentCloud.Common.AbstractSSEModel
     {
         
         /// <summary>
         /// <p>此次请求的id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>回复内容</p>
         /// </summary>
-        [JsonProperty("Choices")]
+        [Newtonsoft.Json.JsonProperty("Choices")]
         public Choice[] Choices{ get; set; }
 
         /// <summary>
         /// <p>token使用量</p>
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public TokenUsage Usage{ get; set; }
 
         /// <summary>
         /// <p>联网搜索结果。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OnlineSearchContent")]
+        [Newtonsoft.Json.JsonProperty("OnlineSearchContent")]
         public WebContent[] OnlineSearchContent{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。本接口为流式响应接口，当请求成功时，RequestId 会被放在 HTTP 响应的 Header "X-TC-RequestId" 中。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

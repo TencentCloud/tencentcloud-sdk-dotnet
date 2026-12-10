@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExploreAuthorizeSubject : AbstractModel
+    public class ExploreAuthorizeSubject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主体类型（用户：user，角色：role，组：group）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubjectType")]
+        [Newtonsoft.Json.JsonProperty("SubjectType")]
         public string SubjectType{ get; set; }
 
         /// <summary>
         /// 主体值列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubjectValues")]
+        [Newtonsoft.Json.JsonProperty("SubjectValues")]
         public string[] SubjectValues{ get; set; }
 
         /// <summary>
         /// 权限列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public string[] Privileges{ get; set; }
 
 

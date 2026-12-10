@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeDbInstanceVersionRequest : AbstractModel
+    public class UpgradeDbInstanceVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID列表，格式如：cmgo-p8vnipr5。与云数据库控制台页面中显示的实例ID相同。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MONGO_70_WT：7.0 版本。
         /// - MONGO_80_WT：8.0 版本。
         /// </summary>
-        [JsonProperty("MongoVersion")]
+        [Newtonsoft.Json.JsonProperty("MongoVersion")]
         public string MongoVersion{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 0：立即升级。
         /// - 1：维护时间窗升级。
         /// </summary>
-        [JsonProperty("InMaintenance")]
+        [Newtonsoft.Json.JsonProperty("InMaintenance")]
         public long? InMaintenance{ get; set; }
 
 

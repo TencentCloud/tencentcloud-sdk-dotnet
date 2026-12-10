@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchUserInfo : AbstractModel
+    public class BatchUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 低代码互动课堂的SdkAppId。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 用户ID。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户在客户系统的Id。 若用户注册时该字段为空，则默认为 UserId 值一致。
         /// </summary>
-        [JsonProperty("OriginId")]
+        [Newtonsoft.Json.JsonProperty("OriginId")]
         public string OriginId{ get; set; }
 
 

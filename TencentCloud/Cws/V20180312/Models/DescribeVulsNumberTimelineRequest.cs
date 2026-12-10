@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulsNumberTimelineRequest : AbstractModel
+    public class DescribeVulsNumberTimelineRequest : TencentCloud.Common.AbstractModel
     {
         
 

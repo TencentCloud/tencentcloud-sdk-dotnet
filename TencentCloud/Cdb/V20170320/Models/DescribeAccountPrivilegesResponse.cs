@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountPrivilegesResponse : AbstractModel
+    public class DescribeAccountPrivilegesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全局权限数组。</p>
         /// </summary>
-        [JsonProperty("GlobalPrivileges")]
+        [Newtonsoft.Json.JsonProperty("GlobalPrivileges")]
         public string[] GlobalPrivileges{ get; set; }
 
         /// <summary>
         /// <p>数据库权限数组。</p>
         /// </summary>
-        [JsonProperty("DatabasePrivileges")]
+        [Newtonsoft.Json.JsonProperty("DatabasePrivileges")]
         public DatabasePrivilege[] DatabasePrivileges{ get; set; }
 
         /// <summary>
         /// <p>数据库中的表权限数组。</p>
         /// </summary>
-        [JsonProperty("TablePrivileges")]
+        [Newtonsoft.Json.JsonProperty("TablePrivileges")]
         public TablePrivilege[] TablePrivileges{ get; set; }
 
         /// <summary>
         /// <p>数据库表中的列权限数组。</p>
         /// </summary>
-        [JsonProperty("ColumnPrivileges")]
+        [Newtonsoft.Json.JsonProperty("ColumnPrivileges")]
         public ColumnPrivilege[] ColumnPrivileges{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vm.V20200709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageSegments : AbstractModel
+    public class ImageSegments : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vm.V20200709.Models
         /// 点播文件：该值为相对于视频偏移时间，单位为秒，例如：0，5，10
         /// 直播流：该值为时间戳，例如：1594650717
         /// </summary>
-        [JsonProperty("OffsetTime")]
+        [Newtonsoft.Json.JsonProperty("OffsetTime")]
         public string OffsetTime{ get; set; }
 
         /// <summary>
         /// 画面截帧结果详情
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public ImageResult Result{ get; set; }
 
 

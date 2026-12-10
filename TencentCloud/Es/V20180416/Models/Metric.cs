@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Metric : AbstractModel
+    public class Metric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标维度族
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public Dimension[] Dimensions{ get; set; }
 
         /// <summary>
         /// 指标值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
 

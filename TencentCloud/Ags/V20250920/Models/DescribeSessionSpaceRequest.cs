@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSessionSpaceRequest : AbstractModel
+    public class DescribeSessionSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要查询的会话空间唯一标识。</p><p>入参限制：必填，不能为空。</p><p>可通过 CreateSessionSpace 或 DescribeSessionSpaces 获取，不应自行构造。</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
 

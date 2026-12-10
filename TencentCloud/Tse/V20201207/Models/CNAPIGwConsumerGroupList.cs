@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CNAPIGwConsumerGroupList : AbstractModel
+    public class CNAPIGwConsumerGroupList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 消费者分组信息
         /// </summary>
-        [JsonProperty("ConsumerGroups")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroups")]
         public CNAPIGwConsumerGroup[] ConsumerGroups{ get; set; }
 
 

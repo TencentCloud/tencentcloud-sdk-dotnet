@@ -17,41 +17,39 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForwardLoadBalancer : AbstractModel
+    public class ForwardLoadBalancer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡器ID。作为入参时，该参数必填。可以通过 [DescribeLoadBalancers](https://cloud.tencent.com/document/product/214/30685) 接口获取。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 负载均衡监听器 ID。作为入参时，该参数必填。可以通过 [DescribeLoadBalancers](https://cloud.tencent.com/document/product/214/30685) 接口获取。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 目标规则属性列表。作为入参时，该参数必填。
         /// </summary>
-        [JsonProperty("TargetAttributes")]
+        [Newtonsoft.Json.JsonProperty("TargetAttributes")]
         public TargetAttribute[] TargetAttributes{ get; set; }
 
         /// <summary>
         /// 转发规则ID，注意：针对七层监听器此参数必填。可以通过 [DescribeLoadBalancers](https://cloud.tencent.com/document/product/214/30685) 接口获取。
         /// </summary>
-        [JsonProperty("LocationId")]
+        [Newtonsoft.Json.JsonProperty("LocationId")]
         public string LocationId{ get; set; }
 
         /// <summary>
         /// 负载均衡实例所属地域，默认取AS服务所在地域。格式与公共参数Region相同，如："ap-guangzhou"。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

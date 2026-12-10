@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchFileTypeFilter : AbstractModel
+    public class SearchFileTypeFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要查询的文件传输类型，如SFTP/CLIP/RDP/RZSZ
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 在当前指定的protocol下进一步过滤具体操作类型,如剪贴板文件上传，剪贴板文件下载等
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public long?[] Method{ get; set; }
 
 

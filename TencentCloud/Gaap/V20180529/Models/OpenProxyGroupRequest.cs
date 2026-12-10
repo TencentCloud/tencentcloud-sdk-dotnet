@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenProxyGroupRequest : AbstractModel
+    public class OpenProxyGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道组实例 ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Npp.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCallerDisplayListRequest : AbstractModel
+    public class DescribeCallerDisplayListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务appid
         /// </summary>
-        [JsonProperty("BizAppId")]
+        [Newtonsoft.Json.JsonProperty("BizAppId")]
         public string BizAppId{ get; set; }
 
 

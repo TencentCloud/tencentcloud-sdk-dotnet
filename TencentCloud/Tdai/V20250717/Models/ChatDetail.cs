@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChatDetail : AbstractModel
+    public class ChatDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 用户消息
         /// </summary>
-        [JsonProperty("UserMessage")]
+        [Newtonsoft.Json.JsonProperty("UserMessage")]
         public string UserMessage{ get; set; }
 
         /// <summary>
         /// 助手消息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssistantMessage")]
+        [Newtonsoft.Json.JsonProperty("AssistantMessage")]
         public CreateChatCompletionRes[] AssistantMessage{ get; set; }
 
 

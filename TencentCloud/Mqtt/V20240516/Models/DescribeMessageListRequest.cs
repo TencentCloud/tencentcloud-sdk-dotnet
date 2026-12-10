@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMessageListRequest : AbstractModel
+    public class DescribeMessageListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 要查询的一级Topic，可从 [查询MQTT主题列表](https://cloud.tencent.com/document/product/1778/111082) 获取。
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// 开始时间，毫秒级时间戳 。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间，毫秒级时间戳 。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 请求任务id，用于相同查询参数下查询加速，第一次查询时无需传递，第一次查询会根据本次查询参数生成查询任务ID，保留查询条件，查询下一页消息时可传递第一次查询返回的任务ID。
         /// </summary>
-        [JsonProperty("TaskRequestId")]
+        [Newtonsoft.Json.JsonProperty("TaskRequestId")]
         public string TaskRequestId{ get; set; }
 
         /// <summary>
         /// 查询起始位置，默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 查询结果限制数量，默认20，最大50
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

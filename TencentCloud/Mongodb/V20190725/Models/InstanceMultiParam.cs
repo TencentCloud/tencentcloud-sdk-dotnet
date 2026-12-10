@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceMultiParam : AbstractModel
+    public class InstanceMultiParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数当前值。
         /// </summary>
-        [JsonProperty("CurrentValue")]
+        [Newtonsoft.Json.JsonProperty("CurrentValue")]
         public string CurrentValue{ get; set; }
 
         /// <summary>
         /// 参数默认值。
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// 参考值范围。
         /// </summary>
-        [JsonProperty("EnumValue")]
+        [Newtonsoft.Json.JsonProperty("EnumValue")]
         public string[] EnumValue{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 1：需要重启后生效。
         /// - 0：无需重启，设置成功即可生效。
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public string NeedRestart{ get; set; }
 
         /// <summary>
         /// 参数名称。
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
@@ -61,19 +59,19 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 1：运行中参数值。
         /// - 0：非运行中参数值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 参数说明。
         /// </summary>
-        [JsonProperty("Tips")]
+        [Newtonsoft.Json.JsonProperty("Tips")]
         public string[] Tips{ get; set; }
 
         /// <summary>
         /// 当前值的类型描述，默认为multi。
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public string ValueType{ get; set; }
 
 

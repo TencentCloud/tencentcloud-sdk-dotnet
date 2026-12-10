@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQMessageTrack : AbstractModel
+    public class RocketMQMessageTrack : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消费者组
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
@@ -39,20 +37,20 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// ENTER_DLQ: 进入死信队列
         /// UNKNOWN: 查询不到消费状态
         /// </summary>
-        [JsonProperty("ConsumeStatus")]
+        [Newtonsoft.Json.JsonProperty("ConsumeStatus")]
         public string ConsumeStatus{ get; set; }
 
         /// <summary>
         /// 消息track类型
         /// </summary>
-        [JsonProperty("TrackType")]
+        [Newtonsoft.Json.JsonProperty("TrackType")]
         public string TrackType{ get; set; }
 
         /// <summary>
         /// 异常信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExceptionDesc")]
+        [Newtonsoft.Json.JsonProperty("ExceptionDesc")]
         public string ExceptionDesc{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// - DIFF_OFFSET：通过服务端offset计算
         /// - TRACE_REPORT：通过上报的轨迹判断
         /// </summary>
-        [JsonProperty("ConsumeStatusSource")]
+        [Newtonsoft.Json.JsonProperty("ConsumeStatusSource")]
         public string ConsumeStatusSource{ get; set; }
 
 

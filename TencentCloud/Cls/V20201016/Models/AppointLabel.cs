@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppointLabel : AbstractModel
+    public class AppointLabel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 1：指定Pod label，Keys字段不能为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - key不能重复
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public string[] Keys{ get; set; }
 
 

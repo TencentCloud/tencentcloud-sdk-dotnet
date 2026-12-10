@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateJobRecordRequest : AbstractModel
+    public class CreateJobRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业ID</p>
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public long? CustomerId{ get; set; }
 
         /// <summary>
         /// <p>任务类型：即时任务</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>资产收集、漏洞信息、弱口令、目录爆破、暗网泄露、Github泄露、文库网盘泄露、敏感信息泄露，其中资产收集必包含，多个用英文逗号隔离，例如：资产收集,漏洞信息</p>
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string ScanType{ get; set; }
 
         /// <summary>
         /// <p>qps设置</p>
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public long? Qps{ get; set; }
 
         /// <summary>
         /// <p>是否包含完整扫描</p>
         /// </summary>
-        [JsonProperty("IsIncludeFullScan")]
+        [Newtonsoft.Json.JsonProperty("IsIncludeFullScan")]
         public bool? IsIncludeFullScan{ get; set; }
 
         /// <summary>
         /// <p>端口扫描 QPS，默认 100，下限 10，保守值 200，上限 5000</p><p>默认值：100</p>
         /// </summary>
-        [JsonProperty("PortScanQps")]
+        [Newtonsoft.Json.JsonProperty("PortScanQps")]
         public long? PortScanQps{ get; set; }
 
         /// <summary>
         /// <p>单 IP 任务并发数，默认 1，下限 1，保守值 3，上限 10</p><p>默认值：1</p>
         /// </summary>
-        [JsonProperty("SingleIPTaskLimit")]
+        [Newtonsoft.Json.JsonProperty("SingleIPTaskLimit")]
         public long? SingleIPTaskLimit{ get; set; }
 
         /// <summary>
         /// <p>任一速率超过保守值时必须为 true，否则参数错误</p>
         /// </summary>
-        [JsonProperty("HighRiskAck")]
+        [Newtonsoft.Json.JsonProperty("HighRiskAck")]
         public bool? HighRiskAck{ get; set; }
 
         /// <summary>
         /// <p>知情同意勾选清单，用于审计回放</p>
         /// </summary>
-        [JsonProperty("ScanRateAckChecklist")]
+        [Newtonsoft.Json.JsonProperty("ScanRateAckChecklist")]
         public string[] ScanRateAckChecklist{ get; set; }
 
         /// <summary>
         /// <p>扫描优先级配置</p>
         /// </summary>
-        [JsonProperty("ScanPriority")]
+        [Newtonsoft.Json.JsonProperty("ScanPriority")]
         public ScanPriorityReq ScanPriority{ get; set; }
 
 

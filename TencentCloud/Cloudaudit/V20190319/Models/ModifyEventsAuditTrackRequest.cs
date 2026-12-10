@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEventsAuditTrackRequest : AbstractModel
+    public class ModifyEventsAuditTrackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 跟踪集 ID
         /// </summary>
-        [JsonProperty("TrackId")]
+        [Newtonsoft.Json.JsonProperty("TrackId")]
         public ulong? TrackId{ get; set; }
 
         /// <summary>
         /// 跟踪集名称，仅支持大小写字母、数字、-以及_的组合，3-48个字符
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 跟踪集状态（未开启：0；开启：1）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 数据投递存储（目前支持 cos、cls）
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public Storage Storage{ get; set; }
 
         /// <summary>
         /// 是否开启将集团成员操作日志投递到集团管理账号或者可信服务管理账号(0：未开启，1：开启，只能集团管理账号或者可信服务管理账号开启此项功能)
         /// </summary>
-        [JsonProperty("TrackForAllMembers")]
+        [Newtonsoft.Json.JsonProperty("TrackForAllMembers")]
         public ulong? TrackForAllMembers{ get; set; }
 
         /// <summary>
         /// 多产品筛选过滤条件
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter Filters{ get; set; }
 
 

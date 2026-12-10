@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateWorkflowRequest : AbstractModel
+    public class UpdateWorkflowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID，可通过 ListWorkspaces 获取。必填</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>待更新的工作流ID，可通过 ListWorkflows 获取。必填</p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// <p>需要清空的字段名列表，用于将指定字段重置为空。每项为斜杠分隔的字段路径（如 /BaseInfo/Description、/ParamList:[参数ID]），路径段与 NewSetting 字段名一致；列表字段用 字段名:[主键值] 定位单个元素、不带 [] 表示清空整个列表；workflowId、workspaceId、baseInfo 等标识类受保护字段不可删除，路径无效或未命中将返回 InvalidParameterValue 报错。</p>
         /// </summary>
-        [JsonProperty("FieldToRemoveList")]
+        [Newtonsoft.Json.JsonProperty("FieldToRemoveList")]
         public string[] FieldToRemoveList{ get; set; }
 
         /// <summary>
         /// <p>更新后的工作流配置，仅传入需要变更的部分即可</p>
         /// </summary>
-        [JsonProperty("NewSetting")]
+        [Newtonsoft.Json.JsonProperty("NewSetting")]
         public Workflow NewSetting{ get; set; }
 
 

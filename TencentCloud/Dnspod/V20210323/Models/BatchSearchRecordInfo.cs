@@ -17,79 +17,77 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchSearchRecordInfo : AbstractModel
+    public class BatchSearchRecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解析记录 ID
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public ulong? RecordId{ get; set; }
 
         /// <summary>
         /// 解析线路
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 记录备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// TTL(秒)
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public ulong? TTL{ get; set; }
 
         /// <summary>
         /// 记录类型
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
         /// <summary>
         /// 记录是否启用
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public ulong? Enabled{ get; set; }
 
         /// <summary>
         /// 权重
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// 记录分组 ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// 子域名
         /// </summary>
-        [JsonProperty("SubDomain")]
+        [Newtonsoft.Json.JsonProperty("SubDomain")]
         public string SubDomain{ get; set; }
 
         /// <summary>
         /// 解析值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// MX优先级
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MX")]
+        [Newtonsoft.Json.JsonProperty("MX")]
         public ulong? MX{ get; set; }
 
 

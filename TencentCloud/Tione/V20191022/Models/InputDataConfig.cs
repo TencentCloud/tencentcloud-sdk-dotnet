@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputDataConfig : AbstractModel
+    public class InputDataConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// 数据源配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataSource")]
+        [Newtonsoft.Json.JsonProperty("DataSource")]
         public DataSource DataSource{ get; set; }
 
         /// <summary>
         /// 输入类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputMode")]
+        [Newtonsoft.Json.JsonProperty("InputMode")]
         public string InputMode{ get; set; }
 
         /// <summary>
         /// 文件类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
 

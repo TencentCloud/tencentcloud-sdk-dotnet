@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MlFlowConfig : AbstractModel
+    public class MlFlowConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>MlFlow 追踪模式：local=MlFlow Sidecar / remote=已有 MlFlow Server / none=不启用</p>
         /// </summary>
-        [JsonProperty("MlFlowMode")]
+        [Newtonsoft.Json.JsonProperty("MlFlowMode")]
         public string MlFlowMode{ get; set; }
 
         /// <summary>
         /// <p>已有MlFlow Server 的 ID（仅 mlFlowMode=remote 时填写，前端下拉选择后传入）</p>
         /// </summary>
-        [JsonProperty("MlFlowServerId")]
+        [Newtonsoft.Json.JsonProperty("MlFlowServerId")]
         public string MlFlowServerId{ get; set; }
 
         /// <summary>
         /// <p>MlFlow Sidecar 持久化存储的 COS 路径（仅 mlFlowMode=local 时填写）</p>
         /// </summary>
-        [JsonProperty("MlFlowCosPath")]
+        [Newtonsoft.Json.JsonProperty("MlFlowCosPath")]
         public string MlFlowCosPath{ get; set; }
 
 

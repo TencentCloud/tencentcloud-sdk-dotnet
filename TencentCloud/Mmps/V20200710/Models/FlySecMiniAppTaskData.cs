@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mmps.V20200710.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlySecMiniAppTaskData : AbstractModel
+    public class FlySecMiniAppTaskData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskID")]
+        [Newtonsoft.Json.JsonProperty("TaskID")]
         public string TaskID{ get; set; }
 
         /// <summary>
         /// 小程序appid
         /// </summary>
-        [JsonProperty("MiniAppID")]
+        [Newtonsoft.Json.JsonProperty("MiniAppID")]
         public string MiniAppID{ get; set; }
 
         /// <summary>
         /// 小程序名称
         /// </summary>
-        [JsonProperty("MiniAppName")]
+        [Newtonsoft.Json.JsonProperty("MiniAppName")]
         public string MiniAppName{ get; set; }
 
         /// <summary>
         /// 小程序版本
         /// </summary>
-        [JsonProperty("MiniAppVersion")]
+        [Newtonsoft.Json.JsonProperty("MiniAppVersion")]
         public string MiniAppVersion{ get; set; }
 
         /// <summary>
         /// 诊断模式 1:基础诊断，2:深度诊断
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// 诊断时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 诊断状态, 0:排队中, 1:成功, 2:失败, 3:进行中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 诊断失败错误码
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public long? Error{ get; set; }
 
 

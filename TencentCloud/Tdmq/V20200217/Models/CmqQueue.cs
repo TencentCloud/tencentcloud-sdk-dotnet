@@ -17,207 +17,205 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CmqQueue : AbstractModel
+    public class CmqQueue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息队列ID。
         /// </summary>
-        [JsonProperty("QueueId")]
+        [Newtonsoft.Json.JsonProperty("QueueId")]
         public string QueueId{ get; set; }
 
         /// <summary>
         /// 消息队列名字。
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// 每秒钟生产消息条数的限制，消费消息的大小是该值的1.1倍。
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public ulong? Qps{ get; set; }
 
         /// <summary>
         /// 带宽限制。
         /// </summary>
-        [JsonProperty("Bps")]
+        [Newtonsoft.Json.JsonProperty("Bps")]
         public ulong? Bps{ get; set; }
 
         /// <summary>
         /// 飞行消息最大保留时间，需要小于消息保留周期。
         /// </summary>
-        [JsonProperty("MaxDelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("MaxDelaySeconds")]
         public ulong? MaxDelaySeconds{ get; set; }
 
         /// <summary>
         /// 最大堆积消息数。取值范围在公测期间为 1,000,000 - 10,000,000，正式上线后范围可达到 1000,000-1000,000,000。默认取值在公测期间为 10,000,000，正式上线后为 100,000,000。
         /// </summary>
-        [JsonProperty("MaxMsgHeapNum")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgHeapNum")]
         public ulong? MaxMsgHeapNum{ get; set; }
 
         /// <summary>
         /// 消息接收长轮询等待时间。取值范围0 - 30秒，默认值0。
         /// </summary>
-        [JsonProperty("PollingWaitSeconds")]
+        [Newtonsoft.Json.JsonProperty("PollingWaitSeconds")]
         public ulong? PollingWaitSeconds{ get; set; }
 
         /// <summary>
         /// 消息保留周期。取值范围60-1296000秒（1min-15天），默认值345600秒（4 天）。
         /// </summary>
-        [JsonProperty("MsgRetentionSeconds")]
+        [Newtonsoft.Json.JsonProperty("MsgRetentionSeconds")]
         public ulong? MsgRetentionSeconds{ get; set; }
 
         /// <summary>
         /// 消息可见性超时。取值范围1 - 43200秒（即12小时内），默认值30。
         /// </summary>
-        [JsonProperty("VisibilityTimeout")]
+        [Newtonsoft.Json.JsonProperty("VisibilityTimeout")]
         public ulong? VisibilityTimeout{ get; set; }
 
         /// <summary>
         /// 消息最大长度。取值范围1024 - 1048576 Byte（即1K - 1024K），默认值65536。
         /// </summary>
-        [JsonProperty("MaxMsgSize")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgSize")]
         public ulong? MaxMsgSize{ get; set; }
 
         /// <summary>
         /// 回溯队列的消息回溯时间最大值，取值范围0 - 43200秒，0表示不开启消息回溯。
         /// </summary>
-        [JsonProperty("RewindSeconds")]
+        [Newtonsoft.Json.JsonProperty("RewindSeconds")]
         public ulong? RewindSeconds{ get; set; }
 
         /// <summary>
         /// 队列的创建时间。返回 Unix 时间戳，精确到毫秒。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 最后一次修改队列属性的时间。返回 Unix 时间戳，精确到毫秒。
         /// </summary>
-        [JsonProperty("LastModifyTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTime")]
         public ulong? LastModifyTime{ get; set; }
 
         /// <summary>
         /// 在队列中处于 Active 状态（不处于被消费状态）的消息总数，为近似值。
         /// </summary>
-        [JsonProperty("ActiveMsgNum")]
+        [Newtonsoft.Json.JsonProperty("ActiveMsgNum")]
         public ulong? ActiveMsgNum{ get; set; }
 
         /// <summary>
         /// 在队列中处于 Inactive 状态（正处于被消费状态）的消息总数，为近似值。
         /// </summary>
-        [JsonProperty("InactiveMsgNum")]
+        [Newtonsoft.Json.JsonProperty("InactiveMsgNum")]
         public ulong? InactiveMsgNum{ get; set; }
 
         /// <summary>
         /// 延迟消息数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DelayMsgNum")]
+        [Newtonsoft.Json.JsonProperty("DelayMsgNum")]
         public ulong? DelayMsgNum{ get; set; }
 
         /// <summary>
         /// 已调用 DelMsg 接口删除，但还在回溯保留时间内的消息数量。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RewindMsgNum")]
+        [Newtonsoft.Json.JsonProperty("RewindMsgNum")]
         public ulong? RewindMsgNum{ get; set; }
 
         /// <summary>
         /// 消息最小未消费时间，单位为秒。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinMsgTime")]
+        [Newtonsoft.Json.JsonProperty("MinMsgTime")]
         public ulong? MinMsgTime{ get; set; }
 
         /// <summary>
         /// 事务消息队列。true表示是事务消息，false表示不是事务消息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Transaction")]
+        [Newtonsoft.Json.JsonProperty("Transaction")]
         public bool? Transaction{ get; set; }
 
         /// <summary>
         /// 死信队列。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeadLetterSource")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterSource")]
         public CmqDeadLetterSource[] DeadLetterSource{ get; set; }
 
         /// <summary>
         /// 死信队列策略。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeadLetterPolicy")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterPolicy")]
         public CmqDeadLetterPolicy DeadLetterPolicy{ get; set; }
 
         /// <summary>
         /// 事务消息策略。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TransactionPolicy")]
+        [Newtonsoft.Json.JsonProperty("TransactionPolicy")]
         public CmqTransactionPolicy TransactionPolicy{ get; set; }
 
         /// <summary>
         /// 创建者Uin。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public ulong? CreateUin{ get; set; }
 
         /// <summary>
         /// 关联的标签。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 消息轨迹。true表示开启，false表示不开启。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Trace")]
+        [Newtonsoft.Json.JsonProperty("Trace")]
         public bool? Trace{ get; set; }
 
         /// <summary>
         /// 租户id
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// 集群状态，0:创建中，1:正常，2:销毁中，3:已删除，4: 隔离中，5:创建失败，6: 删除失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 最大未确认消息数量
         /// </summary>
-        [JsonProperty("MaxUnackedMsgNum")]
+        [Newtonsoft.Json.JsonProperty("MaxUnackedMsgNum")]
         public long? MaxUnackedMsgNum{ get; set; }
 
         /// <summary>
         /// 最大消息堆积大小（字节）
         /// </summary>
-        [JsonProperty("MaxMsgBacklogSize")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgBacklogSize")]
         public long? MaxMsgBacklogSize{ get; set; }
 
         /// <summary>
         /// 队列可回溯存储空间，取值范围1024MB - 10240MB，0表示不开启
         /// </summary>
-        [JsonProperty("RetentionSizeInMB")]
+        [Newtonsoft.Json.JsonProperty("RetentionSizeInMB")]
         public ulong? RetentionSizeInMB{ get; set; }
 
 

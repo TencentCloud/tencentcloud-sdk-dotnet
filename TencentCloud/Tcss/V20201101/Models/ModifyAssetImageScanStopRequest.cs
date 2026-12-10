@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAssetImageScanStopRequest : AbstractModel
+    public class ModifyAssetImageScanStopRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id；任务id，镜像id和根据过滤条件筛选三选一。
         /// </summary>
-        [JsonProperty("TaskID")]
+        [Newtonsoft.Json.JsonProperty("TaskID")]
         public string TaskID{ get; set; }
 
         /// <summary>
         /// 镜像id；任务id，镜像id和根据过滤条件筛选三选一。
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public string[] Images{ get; set; }
 
         /// <summary>
         /// 根据过滤条件筛选出镜像；任务id，镜像id和根据过滤条件筛选三选一。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AssetFilters[] Filters{ get; set; }
 
         /// <summary>
         /// 根据过滤条件筛选出镜像，再排除个别镜像
         /// </summary>
-        [JsonProperty("ExcludeImageIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeImageIds")]
         public string ExcludeImageIds{ get; set; }
 
 

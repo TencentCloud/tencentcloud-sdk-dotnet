@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Asw.V20200722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFlowServiceRequest : AbstractModel
+    public class CreateFlowServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定义文本（JSON格式）
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public string Definition{ get; set; }
 
         /// <summary>
         /// 状态机所属服务名
         /// </summary>
-        [JsonProperty("FlowServiceName")]
+        [Newtonsoft.Json.JsonProperty("FlowServiceName")]
         public string FlowServiceName{ get; set; }
 
         /// <summary>
         /// 是不是新的角色
         /// </summary>
-        [JsonProperty("IsNewRole")]
+        [Newtonsoft.Json.JsonProperty("IsNewRole")]
         public bool? IsNewRole{ get; set; }
 
         /// <summary>
         /// 状态机类型（EXPRESS，STANDARD）
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 状态机所属服务中文名
         /// </summary>
-        [JsonProperty("FlowServiceChineseName")]
+        [Newtonsoft.Json.JsonProperty("FlowServiceChineseName")]
         public string FlowServiceChineseName{ get; set; }
 
         /// <summary>
         /// 角色资源名, 比如: qcs::cam::uin/20103392:roleName/SomeRoleForYourStateMachine
         /// </summary>
-        [JsonProperty("RoleResource")]
+        [Newtonsoft.Json.JsonProperty("RoleResource")]
         public string RoleResource{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 是否开启CLS日志投递功能
         /// </summary>
-        [JsonProperty("EnableCLS")]
+        [Newtonsoft.Json.JsonProperty("EnableCLS")]
         public bool? EnableCLS{ get; set; }
 
         /// <summary>
         /// 该状态机的默认输入
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
 

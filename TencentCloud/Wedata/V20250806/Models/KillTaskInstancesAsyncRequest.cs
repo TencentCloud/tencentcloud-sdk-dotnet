@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KillTaskInstancesAsyncRequest : AbstractModel
+    public class KillTaskInstancesAsyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 实例id列表,可以从ListInstances中获取
         /// </summary>
-        [JsonProperty("InstanceKeyList")]
+        [Newtonsoft.Json.JsonProperty("InstanceKeyList")]
         public string[] InstanceKeyList{ get; set; }
 
 

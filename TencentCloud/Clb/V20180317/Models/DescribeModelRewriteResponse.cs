@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelRewriteResponse : AbstractModel
+    public class DescribeModelRewriteResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>重写规则列表，按 SourceModel 字典序排序。无规则或过滤未命中时为空数组。</p>
         /// </summary>
-        [JsonProperty("Rewrites")]
+        [Newtonsoft.Json.JsonProperty("Rewrites")]
         public RewriteItem[] Rewrites{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

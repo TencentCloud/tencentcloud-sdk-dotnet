@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HiveConnection : AbstractModel
+    public class HiveConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>元数据url</p>
         /// </summary>
-        [JsonProperty("MetaStoreUrl")]
+        [Newtonsoft.Json.JsonProperty("MetaStoreUrl")]
         public string MetaStoreUrl{ get; set; }
 
         /// <summary>
         /// <p>网络信息</p>
         /// </summary>
-        [JsonProperty("NetWork")]
+        [Newtonsoft.Json.JsonProperty("NetWork")]
         public NetWork NetWork{ get; set; }
 
         /// <summary>
         /// <p>hive版本</p>
         /// </summary>
-        [JsonProperty("HiveVersion")]
+        [Newtonsoft.Json.JsonProperty("HiveVersion")]
         public string HiveVersion{ get; set; }
 
 

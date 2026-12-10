@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRepoRegistryInfo : AbstractModel
+    public class ImageRepoRegistryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库id
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public ulong? RegistryId{ get; set; }
 
         /// <summary>
         /// 仓库名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 仓库类型，列表：harbor、tcr
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// 仓库url
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 网络类型，列表：public
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// 区域，列表：default
         /// </summary>
-        [JsonProperty("RegistryRegion")]
+        [Newtonsoft.Json.JsonProperty("RegistryRegion")]
         public string RegistryRegion{ get; set; }
 
         /// <summary>
         /// 仓库版本
         /// </summary>
-        [JsonProperty("RegistryVersion")]
+        [Newtonsoft.Json.JsonProperty("RegistryVersion")]
         public string RegistryVersion{ get; set; }
 
         /// <summary>
         /// 仓库连接错误信息，待废弃，请使用ConnDetectException
         /// </summary>
-        [JsonProperty("ConnectMsg")]
+        [Newtonsoft.Json.JsonProperty("ConnectMsg")]
         public string ConnectMsg{ get; set; }
 
         /// <summary>
         /// 联通性检测方式
         /// </summary>
-        [JsonProperty("ConnDetectType")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectType")]
         public string ConnDetectType{ get; set; }
 
         /// <summary>
         /// 联通性检测主机数
         /// </summary>
-        [JsonProperty("ConnDetectHostCount")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectHostCount")]
         public ulong? ConnDetectHostCount{ get; set; }
 
         /// <summary>
         /// 联通性检测详情
         /// </summary>
-        [JsonProperty("ConnDetectDetail")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectDetail")]
         public RegistryConnDetectResult[] ConnDetectDetail{ get; set; }
 
         /// <summary>
         /// tcr情况下的instance_id
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 最近同步成功时间
         /// </summary>
-        [JsonProperty("LatestSyncTime")]
+        [Newtonsoft.Json.JsonProperty("LatestSyncTime")]
         public string LatestSyncTime{ get; set; }
 
         /// <summary>
         /// 同步状态
         /// </summary>
-        [JsonProperty("SyncStatus")]
+        [Newtonsoft.Json.JsonProperty("SyncStatus")]
         public string SyncStatus{ get; set; }
 
         /// <summary>
         /// 同步失败原因
         /// </summary>
-        [JsonProperty("SyncFailReason")]
+        [Newtonsoft.Json.JsonProperty("SyncFailReason")]
         public string SyncFailReason{ get; set; }
 
         /// <summary>
         /// 同步失败解决方案
         /// </summary>
-        [JsonProperty("SyncSolution")]
+        [Newtonsoft.Json.JsonProperty("SyncSolution")]
         public string SyncSolution{ get; set; }
 
         /// <summary>
         /// 同步失败信息
         /// </summary>
-        [JsonProperty("SyncMessage")]
+        [Newtonsoft.Json.JsonProperty("SyncMessage")]
         public string SyncMessage{ get; set; }
 
         /// <summary>
         /// 同步方式，0全量同步，1增量同步	
         /// </summary>
-        [JsonProperty("SyncMode")]
+        [Newtonsoft.Json.JsonProperty("SyncMode")]
         public ulong? SyncMode{ get; set; }
 
 

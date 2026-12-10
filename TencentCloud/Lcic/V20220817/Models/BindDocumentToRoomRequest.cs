@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindDocumentToRoomRequest : AbstractModel
+    public class BindDocumentToRoomRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 房间ID。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// 文档ID。
         /// </summary>
-        [JsonProperty("DocumentId")]
+        [Newtonsoft.Json.JsonProperty("DocumentId")]
         public string DocumentId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Lcic.V20220817.Models
         /// 示例值：0，仅绑定课件到房间
         /// 示例值：1，绑定课件到房间后，默认展示课件
         /// </summary>
-        [JsonProperty("BindType")]
+        [Newtonsoft.Json.JsonProperty("BindType")]
         public ulong? BindType{ get; set; }
 
 

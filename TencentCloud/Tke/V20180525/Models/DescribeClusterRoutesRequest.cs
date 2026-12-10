@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterRoutesRequest : AbstractModel
+    public class DescribeClusterRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由表名称。与集群 ID 一致，可以到[集群控制台](https://console.cloud.tencent.com/tke2)进行复制。
         /// </summary>
-        [JsonProperty("RouteTableName")]
+        [Newtonsoft.Json.JsonProperty("RouteTableName")]
         public string RouteTableName{ get; set; }
 
         /// <summary>
         /// 过滤条件,当前只支持按照单个条件GatewayIP进行过滤（可选）
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

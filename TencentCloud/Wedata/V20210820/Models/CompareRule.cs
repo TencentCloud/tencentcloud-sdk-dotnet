@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareRule : AbstractModel
+    public class CompareRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 比较条件列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public CompareRuleItem[] Items{ get; set; }
 
         /// <summary>
         /// 周期性模板默认周期，单位秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CycleStep")]
+        [Newtonsoft.Json.JsonProperty("CycleStep")]
         public ulong? CycleStep{ get; set; }
 
         /// <summary>
         /// o 表示 或，a 表示 且，数字表示items下标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComputeExpression")]
+        [Newtonsoft.Json.JsonProperty("ComputeExpression")]
         public string ComputeExpression{ get; set; }
 
 

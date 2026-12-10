@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDrillPairsRequest : AbstractModel
+    public class DescribeDrillPairsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要查询演练对的类型。枚举值：DISK / INSTANCE / CFS。
         /// </summary>
-        [JsonProperty("DrillPairType")]
+        [Newtonsoft.Json.JsonProperty("DrillPairType")]
         public string DrillPairType{ get; set; }
 
         /// <summary>
         /// 要查询演练对ID列表。
         /// </summary>
-        [JsonProperty("DrillPairIds")]
+        [Newtonsoft.Json.JsonProperty("DrillPairIds")]
         public string[] DrillPairIds{ get; set; }
 
         /// <summary>
         /// 过滤条件。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public FilterModel[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。关于Offset的更进一步介绍请参考 API 简介中的相关小节。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。关于Limit的更进一步介绍请参考 API 简介中的相关小节。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 输出结果按升序还是降序。枚举值：ASC / DESC。
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 输出结果的排序字段。枚举值：CREATE_TIME / END_TIME。
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
 

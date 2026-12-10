@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionInfo : AbstractModel
+    public class SessionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>会话 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Agent ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>会话标题</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>状态: active / archived / deleted</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>如果该会话由任务触发，则携带触发其会话的任务ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>会话已记录的推理等级</p>
         /// </summary>
-        [JsonProperty("ThinkingLevel")]
+        [Newtonsoft.Json.JsonProperty("ThinkingLevel")]
         public string ThinkingLevel{ get; set; }
 
 

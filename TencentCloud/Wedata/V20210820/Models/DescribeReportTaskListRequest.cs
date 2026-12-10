@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReportTaskListRequest : AbstractModel
+    public class DescribeReportTaskListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// 每页条数
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 作业id
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 引擎任务id
         /// </summary>
-        [JsonProperty("EngineTaskId")]
+        [Newtonsoft.Json.JsonProperty("EngineTaskId")]
         public string EngineTaskId{ get; set; }
 
         /// <summary>
         /// 数据来源,DATA_INTEGRATION、DATA_EXPLORATION、DATA_QUALITY、OM_CENTER等
         /// </summary>
-        [JsonProperty("ProductSource")]
+        [Newtonsoft.Json.JsonProperty("ProductSource")]
         public string ProductSource{ get; set; }
 
         /// <summary>
         /// 主账号
         /// </summary>
-        [JsonProperty("OnwerUid")]
+        [Newtonsoft.Json.JsonProperty("OnwerUid")]
         public string OnwerUid{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

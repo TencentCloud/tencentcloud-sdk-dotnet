@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindItem : AbstractModel
+    public class BindItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置绑定的CLB ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 配置绑定的监听器ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 配置绑定的域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 配置绑定的规则
         /// </summary>
-        [JsonProperty("LocationId")]
+        [Newtonsoft.Json.JsonProperty("LocationId")]
         public string LocationId{ get; set; }
 
 

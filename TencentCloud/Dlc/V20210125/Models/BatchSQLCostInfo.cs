@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchSQLCostInfo : AbstractModel
+    public class BatchSQLCostInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 引擎名称
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// 引擎id
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// 本次消耗，单位cu
         /// </summary>
-        [JsonProperty("Cost")]
+        [Newtonsoft.Json.JsonProperty("Cost")]
         public float? Cost{ get; set; }
 
         /// <summary>
         /// 时间开销，秒
         /// </summary>
-        [JsonProperty("TimeCost")]
+        [Newtonsoft.Json.JsonProperty("TimeCost")]
         public long? TimeCost{ get; set; }
 
         /// <summary>
         /// 操作者
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PeakPointsItem : AbstractModel
+    public class PeakPointsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 秒级别时间戳
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public ulong? Time{ get; set; }
 
         /// <summary>
         /// QPS
         /// </summary>
-        [JsonProperty("Access")]
+        [Newtonsoft.Json.JsonProperty("Access")]
         public ulong? Access{ get; set; }
 
         /// <summary>
         /// 上行带宽峰值，单位B
         /// </summary>
-        [JsonProperty("Up")]
+        [Newtonsoft.Json.JsonProperty("Up")]
         public ulong? Up{ get; set; }
 
         /// <summary>
         /// 下行带宽峰值，单位B
         /// </summary>
-        [JsonProperty("Down")]
+        [Newtonsoft.Json.JsonProperty("Down")]
         public ulong? Down{ get; set; }
 
         /// <summary>
         /// Web攻击次数
         /// </summary>
-        [JsonProperty("Attack")]
+        [Newtonsoft.Json.JsonProperty("Attack")]
         public ulong? Attack{ get; set; }
 
         /// <summary>
         /// CC攻击次数
         /// </summary>
-        [JsonProperty("Cc")]
+        [Newtonsoft.Json.JsonProperty("Cc")]
         public ulong? Cc{ get; set; }
 
         /// <summary>
         /// Bot qps
         /// </summary>
-        [JsonProperty("BotAccess")]
+        [Newtonsoft.Json.JsonProperty("BotAccess")]
         public ulong? BotAccess{ get; set; }
 
         /// <summary>
         /// WAF返回给客户端状态码5xx次数
         /// </summary>
-        [JsonProperty("StatusServerError")]
+        [Newtonsoft.Json.JsonProperty("StatusServerError")]
         public ulong? StatusServerError{ get; set; }
 
         /// <summary>
         /// WAF返回给客户端状态码4xx次数
         /// </summary>
-        [JsonProperty("StatusClientError")]
+        [Newtonsoft.Json.JsonProperty("StatusClientError")]
         public ulong? StatusClientError{ get; set; }
 
         /// <summary>
         /// WAF返回给客户端状态码302次数
         /// </summary>
-        [JsonProperty("StatusRedirect")]
+        [Newtonsoft.Json.JsonProperty("StatusRedirect")]
         public ulong? StatusRedirect{ get; set; }
 
         /// <summary>
         /// WAF返回给客户端状态码202次数
         /// </summary>
-        [JsonProperty("StatusOk")]
+        [Newtonsoft.Json.JsonProperty("StatusOk")]
         public ulong? StatusOk{ get; set; }
 
         /// <summary>
         /// 源站返回给WAF状态码5xx次数
         /// </summary>
-        [JsonProperty("UpstreamServerError")]
+        [Newtonsoft.Json.JsonProperty("UpstreamServerError")]
         public ulong? UpstreamServerError{ get; set; }
 
         /// <summary>
         /// 源站返回给WAF状态码4xx次数
         /// </summary>
-        [JsonProperty("UpstreamClientError")]
+        [Newtonsoft.Json.JsonProperty("UpstreamClientError")]
         public ulong? UpstreamClientError{ get; set; }
 
         /// <summary>
         /// 源站返回给WAF状态码302次数
         /// </summary>
-        [JsonProperty("UpstreamRedirect")]
+        [Newtonsoft.Json.JsonProperty("UpstreamRedirect")]
         public ulong? UpstreamRedirect{ get; set; }
 
         /// <summary>
         /// 黑名单次数
         /// </summary>
-        [JsonProperty("BlackIP")]
+        [Newtonsoft.Json.JsonProperty("BlackIP")]
         public ulong? BlackIP{ get; set; }
 
         /// <summary>
         /// 防篡改次数
         /// </summary>
-        [JsonProperty("Tamper")]
+        [Newtonsoft.Json.JsonProperty("Tamper")]
         public ulong? Tamper{ get; set; }
 
         /// <summary>
         /// 信息防泄露次数
         /// </summary>
-        [JsonProperty("Leak")]
+        [Newtonsoft.Json.JsonProperty("Leak")]
         public ulong? Leak{ get; set; }
 
         /// <summary>
         /// 访问控制 
         /// </summary>
-        [JsonProperty("ACL")]
+        [Newtonsoft.Json.JsonProperty("ACL")]
         public ulong? ACL{ get; set; }
 
         /// <summary>
         /// 小程序 qps
         /// </summary>
-        [JsonProperty("WxAccess")]
+        [Newtonsoft.Json.JsonProperty("WxAccess")]
         public ulong? WxAccess{ get; set; }
 
         /// <summary>
         /// 小程序请求数
         /// </summary>
-        [JsonProperty("WxCount")]
+        [Newtonsoft.Json.JsonProperty("WxCount")]
         public ulong? WxCount{ get; set; }
 
         /// <summary>
         /// 小程序上行带宽峰值，单位B
         /// </summary>
-        [JsonProperty("WxUp")]
+        [Newtonsoft.Json.JsonProperty("WxUp")]
         public ulong? WxUp{ get; set; }
 
         /// <summary>
         /// 小程序下行带宽峰值，单位B
         /// </summary>
-        [JsonProperty("WxDown")]
+        [Newtonsoft.Json.JsonProperty("WxDown")]
         public ulong? WxDown{ get; set; }
 
 

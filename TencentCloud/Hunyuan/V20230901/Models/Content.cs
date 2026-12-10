@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Content : AbstractModel
+    public class Content : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,14 +29,14 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 参数值可选范围：["text", "image_url","video_url","video_frames"]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 当 Type 为 text 时使用，表示具体的文本内容。当 Type 为 其他类型 时，当前字段内容需保持为空，传递内容不生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
@@ -46,21 +44,21 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 如"https://example.com/1.png" 或 图片的base64（注意 "data:image/jpeg;base64," 为必要部分）："data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAA......"。当 Type 为 其他类型 时，当前字段内容需保持为空，传递内容不生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public ImageUrl ImageUrl{ get; set; }
 
         /// <summary>
         /// 当 Type 为 video_url 时使用，标识具体的视频链接内容，如"https://your-video-path.mp4"。当 Type 为 其他类型 时，当前字段内容需保持为空，传递内容不生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public VideoUrl VideoUrl{ get; set; }
 
         /// <summary>
         /// 当 Type 为 video_frames 时使用，标识具体的视频内图像帧内容，当 Type 为 其他类型 时，当前字段内容需保持为空，传递内容不生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoFrames")]
+        [Newtonsoft.Json.JsonProperty("VideoFrames")]
         public VideoFrames VideoFrames{ get; set; }
 
 

@@ -17,76 +17,74 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogConfigInfo : AbstractModel
+    public class LogConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志主题ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 日志集ID
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// 采集日志路径列表
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 日志类型
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// 提取规则
         /// </summary>
-        [JsonProperty("ExtractRule")]
+        [Newtonsoft.Json.JsonProperty("ExtractRule")]
         public ExtractRuleInfo ExtractRule{ get; set; }
 
         /// <summary>
         /// 日志格式化格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogFormat")]
+        [Newtonsoft.Json.JsonProperty("LogFormat")]
         public string LogFormat{ get; set; }
 
         /// <summary>
         /// 黑名单path列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExcludePaths")]
+        [Newtonsoft.Json.JsonProperty("ExcludePaths")]
         public ExcludePathInfo[] ExcludePaths{ get; set; }
 
         /// <summary>
         /// 用户自定义解析字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserDefineRule")]
+        [Newtonsoft.Json.JsonProperty("UserDefineRule")]
         public string UserDefineRule{ get; set; }
 
         /// <summary>
         /// 采集配置ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// 使用了元数据的机器组ID列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
 

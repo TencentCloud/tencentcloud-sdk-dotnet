@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancerBillingConfig : AbstractModel
+    public class LoadBalancerBillingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 取值**POSTPAID_BY_HOUR**：表示按量计费。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 共享带宽包 ID。
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
 

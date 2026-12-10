@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConfigFileReleaseRequest : AbstractModel
+    public class DescribeConfigFileReleaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TSE实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 配置分组名称
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// 配置文件名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 配置文件发布名称
         /// </summary>
-        [JsonProperty("ReleaseName")]
+        [Newtonsoft.Json.JsonProperty("ReleaseName")]
         public string ReleaseName{ get; set; }
 
         /// <summary>
         /// 配置文件发布Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

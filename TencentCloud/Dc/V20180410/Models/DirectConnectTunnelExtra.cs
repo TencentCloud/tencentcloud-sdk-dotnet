@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DirectConnectTunnelExtra : AbstractModel
+    public class DirectConnectTunnelExtra : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专用通道ID
         /// </summary>
-        [JsonProperty("DirectConnectTunnelId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectTunnelId")]
         public string DirectConnectTunnelId{ get; set; }
 
         /// <summary>
         /// 物理专线ID
         /// </summary>
-        [JsonProperty("DirectConnectId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectId")]
         public string DirectConnectId{ get; set; }
 
         /// <summary>
@@ -48,230 +46,230 @@ namespace TencentCloud.Dc.V20180410.Models
         /// COMFIRMING:待接受
         /// REJECTED:拒绝
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 物理专线的拥有者，开发商账号 ID
         /// </summary>
-        [JsonProperty("DirectConnectOwnerAccount")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectOwnerAccount")]
         public string DirectConnectOwnerAccount{ get; set; }
 
         /// <summary>
         /// 专用通道的拥有者，开发商账号 ID
         /// </summary>
-        [JsonProperty("OwnerAccount")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccount")]
         public string OwnerAccount{ get; set; }
 
         /// <summary>
         /// 网络类型，分别为VPC、BMVPC、CCN
         ///  VPC：私有网络 ，BMVPC：黑石网络，CCN：云联网
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// VPC地域对应的网络名，如ap-guangzhou
         /// </summary>
-        [JsonProperty("NetworkRegion")]
+        [Newtonsoft.Json.JsonProperty("NetworkRegion")]
         public string NetworkRegion{ get; set; }
 
         /// <summary>
         /// 私有网络统一 ID 或者黑石网络统一 ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 专线网关 ID
         /// </summary>
-        [JsonProperty("DirectConnectGatewayId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayId")]
         public string DirectConnectGatewayId{ get; set; }
 
         /// <summary>
         /// BGP ：BGP路由 STATIC：静态 默认为 BGP 路由
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public string RouteType{ get; set; }
 
         /// <summary>
         /// 用户侧BGP，Asn，AuthKey
         /// </summary>
-        [JsonProperty("BgpPeer")]
+        [Newtonsoft.Json.JsonProperty("BgpPeer")]
         public BgpPeer BgpPeer{ get; set; }
 
         /// <summary>
         /// 用户侧网段地址
         /// </summary>
-        [JsonProperty("RouteFilterPrefixes")]
+        [Newtonsoft.Json.JsonProperty("RouteFilterPrefixes")]
         public RouteFilterPrefix[] RouteFilterPrefixes{ get; set; }
 
         /// <summary>
         /// 互联网通道公网网段地址
         /// </summary>
-        [JsonProperty("PublicAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicAddresses")]
         public RouteFilterPrefix[] PublicAddresses{ get; set; }
 
         /// <summary>
         /// 专用通道的Vlan
         /// </summary>
-        [JsonProperty("Vlan")]
+        [Newtonsoft.Json.JsonProperty("Vlan")]
         public long? Vlan{ get; set; }
 
         /// <summary>
         /// 腾讯侧互联 IP
         /// </summary>
-        [JsonProperty("TencentAddress")]
+        [Newtonsoft.Json.JsonProperty("TencentAddress")]
         public string TencentAddress{ get; set; }
 
         /// <summary>
         /// 腾讯侧备用互联IP
         /// </summary>
-        [JsonProperty("TencentBackupAddress")]
+        [Newtonsoft.Json.JsonProperty("TencentBackupAddress")]
         public string TencentBackupAddress{ get; set; }
 
         /// <summary>
         /// 用户侧互联 IP
         /// </summary>
-        [JsonProperty("CustomerAddress")]
+        [Newtonsoft.Json.JsonProperty("CustomerAddress")]
         public string CustomerAddress{ get; set; }
 
         /// <summary>
         /// 专用通道名称
         /// </summary>
-        [JsonProperty("DirectConnectTunnelName")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectTunnelName")]
         public string DirectConnectTunnelName{ get; set; }
 
         /// <summary>
         /// 专用通道创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 专用通道带宽值
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// 关联的网络自定义探测ID
         /// </summary>
-        [JsonProperty("NetDetectId")]
+        [Newtonsoft.Json.JsonProperty("NetDetectId")]
         public string NetDetectId{ get; set; }
 
         /// <summary>
         /// BGP community开关
         /// </summary>
-        [JsonProperty("EnableBGPCommunity")]
+        [Newtonsoft.Json.JsonProperty("EnableBGPCommunity")]
         public bool? EnableBGPCommunity{ get; set; }
 
         /// <summary>
         /// 是否为Nat通道
         /// </summary>
-        [JsonProperty("NatType")]
+        [Newtonsoft.Json.JsonProperty("NatType")]
         public long? NatType{ get; set; }
 
         /// <summary>
         /// VPC地域简码，如gz、cd
         /// </summary>
-        [JsonProperty("VpcRegion")]
+        [Newtonsoft.Json.JsonProperty("VpcRegion")]
         public string VpcRegion{ get; set; }
 
         /// <summary>
         /// 是否开启BFD
         /// </summary>
-        [JsonProperty("BfdEnable")]
+        [Newtonsoft.Json.JsonProperty("BfdEnable")]
         public long? BfdEnable{ get; set; }
 
         /// <summary>
         /// 是否开启NQA
         /// </summary>
-        [JsonProperty("NqaEnable")]
+        [Newtonsoft.Json.JsonProperty("NqaEnable")]
         public long? NqaEnable{ get; set; }
 
         /// <summary>
         /// 专用通道接入点类型
         /// </summary>
-        [JsonProperty("AccessPointType")]
+        [Newtonsoft.Json.JsonProperty("AccessPointType")]
         public string AccessPointType{ get; set; }
 
         /// <summary>
         /// 专线网关名称
         /// </summary>
-        [JsonProperty("DirectConnectGatewayName")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayName")]
         public string DirectConnectGatewayName{ get; set; }
 
         /// <summary>
         /// VPC名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 专用通道关联的物理专线是否签署了用户协议
         /// </summary>
-        [JsonProperty("SignLaw")]
+        [Newtonsoft.Json.JsonProperty("SignLaw")]
         public bool? SignLaw{ get; set; }
 
         /// <summary>
         /// BFD配置信息
         /// </summary>
-        [JsonProperty("BfdInfo")]
+        [Newtonsoft.Json.JsonProperty("BfdInfo")]
         public BFDInfo BfdInfo{ get; set; }
 
         /// <summary>
         /// NQA配置信息
         /// </summary>
-        [JsonProperty("NqaInfo")]
+        [Newtonsoft.Json.JsonProperty("NqaInfo")]
         public NQAInfo NqaInfo{ get; set; }
 
         /// <summary>
         /// BGP状态
         /// </summary>
-        [JsonProperty("BgpStatus")]
+        [Newtonsoft.Json.JsonProperty("BgpStatus")]
         public BGPStatus BgpStatus{ get; set; }
 
         /// <summary>
         /// 是否开启IPv6
         /// </summary>
-        [JsonProperty("IPv6Enable")]
+        [Newtonsoft.Json.JsonProperty("IPv6Enable")]
         public long? IPv6Enable{ get; set; }
 
         /// <summary>
         /// 腾讯侧互联IPv6地址
         /// </summary>
-        [JsonProperty("TencentIPv6Address")]
+        [Newtonsoft.Json.JsonProperty("TencentIPv6Address")]
         public string TencentIPv6Address{ get; set; }
 
         /// <summary>
         /// 腾讯侧备用互联IPv6地址
         /// </summary>
-        [JsonProperty("TencentBackupIPv6Address")]
+        [Newtonsoft.Json.JsonProperty("TencentBackupIPv6Address")]
         public string TencentBackupIPv6Address{ get; set; }
 
         /// <summary>
         /// BGPv6状态
         /// </summary>
-        [JsonProperty("BgpIPv6Status")]
+        [Newtonsoft.Json.JsonProperty("BgpIPv6Status")]
         public BGPStatus BgpIPv6Status{ get; set; }
 
         /// <summary>
         /// 用户侧互联IPv6地址
         /// </summary>
-        [JsonProperty("CustomerIPv6Address")]
+        [Newtonsoft.Json.JsonProperty("CustomerIPv6Address")]
         public string CustomerIPv6Address{ get; set; }
 
         /// <summary>
         /// 专用通道是否支持巨帧。1 支持，0 不支持
         /// </summary>
-        [JsonProperty("JumboEnable")]
+        [Newtonsoft.Json.JsonProperty("JumboEnable")]
         public long? JumboEnable{ get; set; }
 
         /// <summary>
         /// 专用通道是否支持高精度BFD。1支持，0不支持
         /// </summary>
-        [JsonProperty("HighPrecisionBFDEnable")]
+        [Newtonsoft.Json.JsonProperty("HighPrecisionBFDEnable")]
         public long? HighPrecisionBFDEnable{ get; set; }
 
 

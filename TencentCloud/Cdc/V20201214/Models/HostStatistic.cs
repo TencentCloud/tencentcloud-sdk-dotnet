@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostStatistic : AbstractModel
+    public class HostStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 宿主机规格
         /// </summary>
-        [JsonProperty("HostType")]
+        [Newtonsoft.Json.JsonProperty("HostType")]
         public string HostType{ get; set; }
 
         /// <summary>
         /// 宿主机机型系列
         /// </summary>
-        [JsonProperty("HostFamily")]
+        [Newtonsoft.Json.JsonProperty("HostFamily")]
         public string HostFamily{ get; set; }
 
         /// <summary>
         /// 宿主机的CPU核数，单位：核
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// 宿主机内存大小，单位：GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// 该规格宿主机的数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 平均cpu负载百分比
         /// </summary>
-        [JsonProperty("CpuAverage")]
+        [Newtonsoft.Json.JsonProperty("CpuAverage")]
         public float? CpuAverage{ get; set; }
 
         /// <summary>
         /// 平均内存使用率百分比
         /// </summary>
-        [JsonProperty("MemAverage")]
+        [Newtonsoft.Json.JsonProperty("MemAverage")]
         public float? MemAverage{ get; set; }
 
         /// <summary>
         /// 平均网络流量
         /// </summary>
-        [JsonProperty("NetAverage")]
+        [Newtonsoft.Json.JsonProperty("NetAverage")]
         public float? NetAverage{ get; set; }
 
         /// <summary>
         /// cpu详细监控数据
         /// </summary>
-        [JsonProperty("CpuDetailData")]
+        [Newtonsoft.Json.JsonProperty("CpuDetailData")]
         public DetailData CpuDetailData{ get; set; }
 
         /// <summary>
         /// 内存详细数据
         /// </summary>
-        [JsonProperty("MemDetailData")]
+        [Newtonsoft.Json.JsonProperty("MemDetailData")]
         public DetailData MemDetailData{ get; set; }
 
         /// <summary>
         /// 网络速率详细数据
         /// </summary>
-        [JsonProperty("NetRateDetailData")]
+        [Newtonsoft.Json.JsonProperty("NetRateDetailData")]
         public DetailData NetRateDetailData{ get; set; }
 
         /// <summary>
         /// 网速包详细数据
         /// </summary>
-        [JsonProperty("NetPacketDetailData")]
+        [Newtonsoft.Json.JsonProperty("NetPacketDetailData")]
         public DetailData NetPacketDetailData{ get; set; }
 
 

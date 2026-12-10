@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EscapeEventTendencyInfo : AbstractModel
+    public class EscapeEventTendencyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待处理风险容器事件总数
         /// </summary>
-        [JsonProperty("RiskContainerEventCount")]
+        [Newtonsoft.Json.JsonProperty("RiskContainerEventCount")]
         public long? RiskContainerEventCount{ get; set; }
 
         /// <summary>
         /// 待处理程序特权事件总数
         /// </summary>
-        [JsonProperty("ProcessPrivilegeEventCount")]
+        [Newtonsoft.Json.JsonProperty("ProcessPrivilegeEventCount")]
         public long? ProcessPrivilegeEventCount{ get; set; }
 
         /// <summary>
         /// 待处理容器逃逸事件总数
         /// </summary>
-        [JsonProperty("ContainerEscapeEventCount")]
+        [Newtonsoft.Json.JsonProperty("ContainerEscapeEventCount")]
         public long? ContainerEscapeEventCount{ get; set; }
 
         /// <summary>
         /// 日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
 

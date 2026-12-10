@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentDutyTasksRequest : AbstractModel
+    public class DescribeAgentDutyTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// agent实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 会话ID
         /// </summary>
-        [JsonProperty("ChatId")]
+        [Newtonsoft.Json.JsonProperty("ChatId")]
         public string ChatId{ get; set; }
 
         /// <summary>
         /// 查询开始位置
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 列表查询数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 任务启动时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 任务结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 任务类型
         /// </summary>
-        [JsonProperty("AgentTaskType")]
+        [Newtonsoft.Json.JsonProperty("AgentTaskType")]
         public string AgentTaskType{ get; set; }
 
         /// <summary>
         /// 业务参数
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public Parameter[] Parameters{ get; set; }
 
 

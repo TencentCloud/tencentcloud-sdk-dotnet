@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStableIPTaskRequest : AbstractModel
+    public class DescribeStableIPTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境 ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 任务 ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
 

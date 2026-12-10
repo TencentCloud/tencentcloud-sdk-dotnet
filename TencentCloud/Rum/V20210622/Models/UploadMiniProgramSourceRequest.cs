@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadMiniProgramSourceRequest : AbstractModel
+    public class UploadMiniProgramSourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>源码zip的Base64，请求包上限10240KB</p>
         /// </summary>
-        [JsonProperty("FileBase64")]
+        [Newtonsoft.Json.JsonProperty("FileBase64")]
         public string FileBase64{ get; set; }
 
         /// <summary>
         /// <p>应用版本（可选）</p>
         /// </summary>
-        [JsonProperty("Release")]
+        [Newtonsoft.Json.JsonProperty("Release")]
         public string Release{ get; set; }
 
         /// <summary>
         /// <p>原始文件名（可选）</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
 

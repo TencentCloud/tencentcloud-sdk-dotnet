@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBinlogTimeRequest : AbstractModel
+    public class DescribeBinlogTimeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，形如：tdsql-ow728lmc。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

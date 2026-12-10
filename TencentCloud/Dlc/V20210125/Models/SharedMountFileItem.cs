@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SharedMountFileItem : AbstractModel
+    public class SharedMountFileItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件或目录名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>类型：file / directory</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>文件大小（字节，仅 Type=file 时有值）</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// <p>最后修改时间（毫秒时间戳，仅 Type=file 时有值）</p>
         /// </summary>
-        [JsonProperty("LastModified")]
+        [Newtonsoft.Json.JsonProperty("LastModified")]
         public long? LastModified{ get; set; }
 
         /// <summary>
         /// <p>相对 MountPath 的完整路径</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>Checkpoint 训练指标（仅 checkpoint 目录且 snapshot 存在时有值）</p>
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public CheckpointMetrics Metrics{ get; set; }
 
 

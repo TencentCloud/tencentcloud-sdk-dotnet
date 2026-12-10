@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateInstanceUserRequest : AbstractModel
+    public class UpdateInstanceUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>认证数据库</p>
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// <p>新密码（可选，为空则不修改密码）</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>加密后的密码（可选，与Password二选一）</p>
         /// </summary>
-        [JsonProperty("EncryptedPassword")]
+        [Newtonsoft.Json.JsonProperty("EncryptedPassword")]
         public string EncryptedPassword{ get; set; }
 
         /// <summary>
         /// <p>新的角色列表（可选，为空则不修改角色）</p>
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public Role[] Roles{ get; set; }
 
         /// <summary>
         /// <p>新的权限列表（可选，为空则不修改权限）</p>
         /// </summary>
-        [JsonProperty("AuthRole")]
+        [Newtonsoft.Json.JsonProperty("AuthRole")]
         public Auth[] AuthRole{ get; set; }
 
         /// <summary>
         /// <p>用户描述（可选，为空则不修改描述）</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

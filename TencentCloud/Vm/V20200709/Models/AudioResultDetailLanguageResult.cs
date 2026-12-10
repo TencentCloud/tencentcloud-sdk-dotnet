@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Vm.V20200709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioResultDetailLanguageResult : AbstractModel
+    public class AudioResultDetailLanguageResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 语种
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 得分
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public float? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public float? EndTime{ get; set; }
 
         /// <summary>
         /// 子标签码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubLabelCode")]
+        [Newtonsoft.Json.JsonProperty("SubLabelCode")]
         public string SubLabelCode{ get; set; }
 
 

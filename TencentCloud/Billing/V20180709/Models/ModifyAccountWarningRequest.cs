@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccountWarningRequest : AbstractModel
+    public class ModifyAccountWarningRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 余额阈值（单位：国内分、国际美分）
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public ulong? Threshold{ get; set; }
 
         /// <summary>
         /// 是否开启余额告警 1 开启 0 关闭
         /// </summary>
-        [JsonProperty("Open")]
+        [Newtonsoft.Json.JsonProperty("Open")]
         public ulong? Open{ get; set; }
 
 

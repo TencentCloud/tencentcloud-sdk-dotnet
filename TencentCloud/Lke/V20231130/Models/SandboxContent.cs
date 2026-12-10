@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SandboxContent : AbstractModel
+    public class SandboxContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 沙盒的URL地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 沙盒通过浏览器打开的URL地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisplayUrl")]
+        [Newtonsoft.Json.JsonProperty("DisplayUrl")]
         public string DisplayUrl{ get; set; }
 
         /// <summary>
         /// 沙盒输出内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ic.V20190307.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppInfo : AbstractModel
+    public class AppInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("Sdkappid")]
+        [Newtonsoft.Json.JsonProperty("Sdkappid")]
         public string Sdkappid{ get; set; }
 
         /// <summary>
         /// 应用key
         /// </summary>
-        [JsonProperty("Appkey")]
+        [Newtonsoft.Json.JsonProperty("Appkey")]
         public string Appkey{ get; set; }
 
         /// <summary>
         /// 用户appid
         /// </summary>
-        [JsonProperty("CloudAppid")]
+        [Newtonsoft.Json.JsonProperty("CloudAppid")]
         public string CloudAppid{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 应用描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 应用类型
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public long? BizType{ get; set; }
 
         /// <summary>
         /// 用户Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMigrationCheckJobResponse : AbstractModel
+    public class DescribeMigrationCheckJobResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 校验任务执行状态，如：notStarted(未开始)、running(校验中)、failed(校验任务失败)、success(任务成功)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 校验任务结果输出简要信息
         /// </summary>
-        [JsonProperty("BriefMsg")]
+        [Newtonsoft.Json.JsonProperty("BriefMsg")]
         public string BriefMsg{ get; set; }
 
         /// <summary>
         /// 检查步骤
         /// </summary>
-        [JsonProperty("StepInfo")]
+        [Newtonsoft.Json.JsonProperty("StepInfo")]
         public CheckStep[] StepInfo{ get; set; }
 
         /// <summary>
         /// 校验结果，如：checkPass(校验通过)、checkNotPass(校验未通过)
         /// </summary>
-        [JsonProperty("CheckFlag")]
+        [Newtonsoft.Json.JsonProperty("CheckFlag")]
         public string CheckFlag{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

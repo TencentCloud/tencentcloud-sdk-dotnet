@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupByFlowIdRequest : AbstractModel
+    public class DescribeBackupByFlowIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，格式如：mssql-3l3fgqn7
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 创建备份流程ID，可通过 [CreateBackup](https://cloud.tencent.com/document/product/238/19946) 接口获取
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
 

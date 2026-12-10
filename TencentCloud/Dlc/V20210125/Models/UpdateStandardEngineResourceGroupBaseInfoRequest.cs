@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateStandardEngineResourceGroupBaseInfoRequest : AbstractModel
+    public class UpdateStandardEngineResourceGroupBaseInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎资源组名称
         /// </summary>
-        [JsonProperty("EngineResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("EngineResourceGroupName")]
         public string EngineResourceGroupName{ get; set; }
 
         /// <summary>
         /// 自动启动，（任务提交自动拉起资源组）0-自动启动，1-不自动启动
         /// </summary>
-        [JsonProperty("AutoLaunch")]
+        [Newtonsoft.Json.JsonProperty("AutoLaunch")]
         public long? AutoLaunch{ get; set; }
 
         /// <summary>
         /// 自动挂起资源组。0-自动挂起，1-不自动挂起
         /// </summary>
-        [JsonProperty("AutoPause")]
+        [Newtonsoft.Json.JsonProperty("AutoPause")]
         public long? AutoPause{ get; set; }
 
         /// <summary>
         /// 自动挂起时间，单位分钟，取值范围在1-999（在无任务AutoPauseTime后，资源组自动挂起）
         /// </summary>
-        [JsonProperty("AutoPauseTime")]
+        [Newtonsoft.Json.JsonProperty("AutoPauseTime")]
         public long? AutoPauseTime{ get; set; }
 
         /// <summary>
         /// 任务并发数
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public long? MaxConcurrency{ get; set; }
 
 

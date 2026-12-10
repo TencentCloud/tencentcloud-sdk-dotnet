@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDBAccount : AbstractModel
+    public class DeleteDBAccount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// <p>主机名</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>凭据名称</p>
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// <p>保留时间，0表示立即删除(最大30天)</p>
         /// </summary>
-        [JsonProperty("RecoveryWindowInDays")]
+        [Newtonsoft.Json.JsonProperty("RecoveryWindowInDays")]
         public long? RecoveryWindowInDays{ get; set; }
 
         /// <summary>
         /// <p>删除模式</p><p>枚举值：</p><ul><li>0： 仅删除凭据</li><li>1： 删除凭据+账号</li></ul>
         /// </summary>
-        [JsonProperty("DeleteMode")]
+        [Newtonsoft.Json.JsonProperty("DeleteMode")]
         public long? DeleteMode{ get; set; }
 
 

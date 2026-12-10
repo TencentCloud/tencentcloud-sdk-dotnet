@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTWeSeeConfigRequest : AbstractModel
+    public class ModifyTWeSeeConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 通道ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
         /// <summary>
         /// 是否开启视频摘要，不传则不修改
         /// </summary>
-        [JsonProperty("EnableSummary")]
+        [Newtonsoft.Json.JsonProperty("EnableSummary")]
         public bool? EnableSummary{ get; set; }
 
         /// <summary>
         /// 是否开启视频搜索，不传则不修改
         /// </summary>
-        [JsonProperty("EnableSearch")]
+        [Newtonsoft.Json.JsonProperty("EnableSearch")]
         public bool? EnableSearch{ get; set; }
 
         /// <summary>
         /// 配置参数，不传则不修改
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// 视频摘要配置参数，不传则不修改
         /// </summary>
-        [JsonProperty("SummaryConfig")]
+        [Newtonsoft.Json.JsonProperty("SummaryConfig")]
         public VisionSummaryConfig SummaryConfig{ get; set; }
 
         /// <summary>
         /// 云存事件 ID 过滤规则配置，不传则不修改
         /// </summary>
-        [JsonProperty("EventIdFilterConfig")]
+        [Newtonsoft.Json.JsonProperty("EventIdFilterConfig")]
         public SeeEventIdFilterConfig EventIdFilterConfig{ get; set; }
 
 

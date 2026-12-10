@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeBrokerVersionRequest : AbstractModel
+    public class UpgradeBrokerVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ckafka集群实例Id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>版本升级类型</p><p>枚举值：</p><ul><li>1： 小版本迁移升级(推荐)</li><li>5： 小版原地升级</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>版本号</p>
         /// </summary>
-        [JsonProperty("SourceVersion")]
+        [Newtonsoft.Json.JsonProperty("SourceVersion")]
         public string SourceVersion{ get; set; }
 
         /// <summary>
         /// <p>版本号</p>
         /// </summary>
-        [JsonProperty("TargetVersion")]
+        [Newtonsoft.Json.JsonProperty("TargetVersion")]
         public string TargetVersion{ get; set; }
 
         /// <summary>
         /// <p>延迟时间</p>
         /// </summary>
-        [JsonProperty("DelayTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("DelayTimeStamp")]
         public string DelayTimeStamp{ get; set; }
 
 

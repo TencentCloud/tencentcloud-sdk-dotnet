@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDataMaskStrategyRequest : AbstractModel
+    public class CreateDataMaskStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据脱敏策略详情
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public DataMaskStrategyInfo Strategy{ get; set; }
 
 

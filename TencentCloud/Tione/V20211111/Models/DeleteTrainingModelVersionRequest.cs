@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTrainingModelVersionRequest : AbstractModel
+    public class DeleteTrainingModelVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型版本ID
         /// </summary>
-        [JsonProperty("TrainingModelVersionId")]
+        [Newtonsoft.Json.JsonProperty("TrainingModelVersionId")]
         public string TrainingModelVersionId{ get; set; }
 
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// 是否同步清理cos
         /// </summary>
-        [JsonProperty("EnableDeleteCos")]
+        [Newtonsoft.Json.JsonProperty("EnableDeleteCos")]
         public bool? EnableDeleteCos{ get; set; }
 
 

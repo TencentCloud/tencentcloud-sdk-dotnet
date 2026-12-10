@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupUnitApiDailyUseStatistics : AbstractModel
+    public class GroupUnitApiDailyUseStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间ID
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// 该API在该命名空间下的总调用次数
         /// </summary>
-        [JsonProperty("SumReqAmount")]
+        [Newtonsoft.Json.JsonProperty("SumReqAmount")]
         public string SumReqAmount{ get; set; }
 
         /// <summary>
         /// 该API在该命名空间下的平均错误率
         /// </summary>
-        [JsonProperty("AvgFailureRate")]
+        [Newtonsoft.Json.JsonProperty("AvgFailureRate")]
         public string AvgFailureRate{ get; set; }
 
         /// <summary>
         /// 该API在该命名空间下的平均响应时间
         /// </summary>
-        [JsonProperty("AvgTimeCost")]
+        [Newtonsoft.Json.JsonProperty("AvgTimeCost")]
         public string AvgTimeCost{ get; set; }
 
         /// <summary>
         /// 监控数据曲线点位图Map集合
         /// </summary>
-        [JsonProperty("MetricDataPointMap")]
+        [Newtonsoft.Json.JsonProperty("MetricDataPointMap")]
         public MetricDataPointMap MetricDataPointMap{ get; set; }
 
         /// <summary>
         /// 状态码分布详情
         /// </summary>
-        [JsonProperty("TopStatusCode")]
+        [Newtonsoft.Json.JsonProperty("TopStatusCode")]
         public ApiUseStatisticsEntity[] TopStatusCode{ get; set; }
 
         /// <summary>
         /// 耗时分布详情
         /// </summary>
-        [JsonProperty("TopTimeCost")]
+        [Newtonsoft.Json.JsonProperty("TopTimeCost")]
         public ApiUseStatisticsEntity[] TopTimeCost{ get; set; }
 
         /// <summary>
         /// 分位值对象
         /// </summary>
-        [JsonProperty("Quantile")]
+        [Newtonsoft.Json.JsonProperty("Quantile")]
         public QuantileEntity Quantile{ get; set; }
 
 

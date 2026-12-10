@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHPCClustersRequest : AbstractModel
+    public class DescribeHPCClustersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回数量，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - Status：状态
         /// - ConfirmDeadlineLt: 交付确认截止日期小于给定值的集群，如2026-01-13T16:00:00+08:00
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

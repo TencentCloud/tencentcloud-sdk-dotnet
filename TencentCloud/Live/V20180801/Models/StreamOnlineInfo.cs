@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamOnlineInfo : AbstractModel
+    public class StreamOnlineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// 推流时间列表
         /// </summary>
-        [JsonProperty("PublishTimeList")]
+        [Newtonsoft.Json.JsonProperty("PublishTimeList")]
         public PublishTimeInfo[] PublishTimeList{ get; set; }
 
         /// <summary>
         /// 应用名称。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 推流域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0 - 无延播，
         /// 1 - 有延播。
         /// </summary>
-        [JsonProperty("PushToDelay")]
+        [Newtonsoft.Json.JsonProperty("PushToDelay")]
         public long? PushToDelay{ get; set; }
 
 

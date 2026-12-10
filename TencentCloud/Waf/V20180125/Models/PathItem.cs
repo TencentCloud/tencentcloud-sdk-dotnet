@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PathItem : AbstractModel
+    public class PathItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 请求方法
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
 

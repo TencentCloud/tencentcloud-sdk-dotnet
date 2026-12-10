@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeleteIntegrationTasksRequest : AbstractModel
+    public class BatchDeleteIntegrationTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// 任务类型，201为实时任务，202为离线任务
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 是否删除开发态任务。默认不删除开发态，为 0 不删除 , 为 1 删除
         /// </summary>
-        [JsonProperty("DeleteKFFlag")]
+        [Newtonsoft.Json.JsonProperty("DeleteKFFlag")]
         public long? DeleteKFFlag{ get; set; }
 
         /// <summary>
         /// 操作名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 本次批量操作涉及任务，用于审计
         /// </summary>
-        [JsonProperty("TaskNames")]
+        [Newtonsoft.Json.JsonProperty("TaskNames")]
         public string[] TaskNames{ get; set; }
 
 

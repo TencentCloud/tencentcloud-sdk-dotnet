@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bda.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSegmentationTaskRequest : AbstractModel
+    public class CreateSegmentationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要分割的视频URL，可外网访问。
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Bda.V20200324.Models
         /// 可以将视频背景替换为输入的图片。 
         /// 如果不输入背景图片，则输出人像区域mask。
         /// </summary>
-        [JsonProperty("BackgroundImageUrl")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImageUrl")]
         public string BackgroundImageUrl{ get; set; }
 
         /// <summary>
         /// 预留字段，后期用于展示更多识别信息。
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
 

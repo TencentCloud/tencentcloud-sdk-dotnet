@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OwaspRuleType : AbstractModel
+    public class OwaspRuleType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型ID
         /// </summary>
-        [JsonProperty("TypeId")]
+        [Newtonsoft.Json.JsonProperty("TypeId")]
         public ulong? TypeId{ get; set; }
 
         /// <summary>
         /// 类型名称
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// 类型描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 类型分类
         /// </summary>
-        [JsonProperty("Classification")]
+        [Newtonsoft.Json.JsonProperty("Classification")]
         public string Classification{ get; set; }
 
         /// <summary>
         /// 规则类型的防护模式，0：观察、1：拦截
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public long? Action{ get; set; }
 
         /// <summary>
         /// 规则类型的防护等级，100：宽松、200：正常、300：严格、400：超严格
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 规则类型的开关状态，0：关闭、1：开启
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 规则类型下的所有规则总是
         /// </summary>
-        [JsonProperty("TotalRule")]
+        [Newtonsoft.Json.JsonProperty("TotalRule")]
         public ulong? TotalRule{ get; set; }
 
         /// <summary>
         /// 规则类型下的启用的规则总数
         /// </summary>
-        [JsonProperty("ActiveRule")]
+        [Newtonsoft.Json.JsonProperty("ActiveRule")]
         public ulong? ActiveRule{ get; set; }
 
 

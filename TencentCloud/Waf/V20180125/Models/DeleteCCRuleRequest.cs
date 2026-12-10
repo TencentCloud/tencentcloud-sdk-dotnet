@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCCRuleRequest : AbstractModel
+    public class DeleteCCRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// clb-waf或者sparta-waf
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// 规则Id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
 

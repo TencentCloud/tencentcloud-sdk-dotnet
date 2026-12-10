@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagedAIModelGroup : AbstractModel
+    public class ManagedAIModelGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型分组</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>模型列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Models")]
+        [Newtonsoft.Json.JsonProperty("Models")]
         public ManagedAIModel[] Models{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

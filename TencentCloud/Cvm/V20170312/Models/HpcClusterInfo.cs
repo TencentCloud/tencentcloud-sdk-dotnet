@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HpcClusterInfo : AbstractModel
+    public class HpcClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高性能计算集群ID
         /// </summary>
-        [JsonProperty("HpcClusterId")]
+        [Newtonsoft.Json.JsonProperty("HpcClusterId")]
         public string HpcClusterId{ get; set; }
 
         /// <summary>
         /// 高性能计算集群名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 高性能计算集群备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 集群下设备容量
         /// </summary>
-        [JsonProperty("CvmQuotaTotal")]
+        [Newtonsoft.Json.JsonProperty("CvmQuotaTotal")]
         public ulong? CvmQuotaTotal{ get; set; }
 
         /// <summary>
         /// 集群所在可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 集群当前已有设备量
         /// </summary>
-        [JsonProperty("CurrentNum")]
+        [Newtonsoft.Json.JsonProperty("CurrentNum")]
         public ulong? CurrentNum{ get; set; }
 
         /// <summary>
         /// 集群创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 集群内实例ID列表
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 高性能计算集群类型。
         /// </summary>
-        [JsonProperty("HpcClusterType")]
+        [Newtonsoft.Json.JsonProperty("HpcClusterType")]
         public string HpcClusterType{ get; set; }
 
         /// <summary>
         /// 高性能计算集群对应的业务场景标识，当前只支持CDC。	
         /// </summary>
-        [JsonProperty("HpcClusterBusinessId")]
+        [Newtonsoft.Json.JsonProperty("HpcClusterBusinessId")]
         public string HpcClusterBusinessId{ get; set; }
 
         /// <summary>
         /// 高性能计算集群网络模式
         /// </summary>
-        [JsonProperty("HpcClusterNetMode")]
+        [Newtonsoft.Json.JsonProperty("HpcClusterNetMode")]
         public ulong? HpcClusterNetMode{ get; set; }
 
         /// <summary>
         /// 高性能计算集群关联的标签列表
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

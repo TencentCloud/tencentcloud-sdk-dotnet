@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CLSConfig : AbstractModel
+    public class CLSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 沙箱工具日志推送所使用的CLS日志主题ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
 

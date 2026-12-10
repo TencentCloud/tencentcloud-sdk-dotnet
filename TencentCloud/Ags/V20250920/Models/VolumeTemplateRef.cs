@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolumeTemplateRef : AbstractModel
+    public class VolumeTemplateRef : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>VolumeTemplate 名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeTemplateName")]
+        [Newtonsoft.Json.JsonProperty("VolumeTemplateName")]
         public string VolumeTemplateName{ get; set; }
 
         /// <summary>
         /// <p>复用键，可为字面量或 ${metadata.xxx}</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReuseKey")]
+        [Newtonsoft.Json.JsonProperty("ReuseKey")]
         public string ReuseKey{ get; set; }
 
 

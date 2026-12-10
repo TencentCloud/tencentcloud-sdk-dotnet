@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAutoScaleDiskInfoRequest : AbstractModel
+    public class ModifyAutoScaleDiskInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 自动扩盘参数列表
         /// </summary>
-        [JsonProperty("AutoScaleDiskInfoList")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleDiskInfoList")]
         public AutoScaleDiskInfo[] AutoScaleDiskInfoList{ get; set; }
 
         /// <summary>
         /// 需要删除的自动扩盘节点类型
         /// </summary>
-        [JsonProperty("DeleteNodeTypeList")]
+        [Newtonsoft.Json.JsonProperty("DeleteNodeTypeList")]
         public string[] DeleteNodeTypeList{ get; set; }
 
 

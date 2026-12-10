@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateRandomResponse : AbstractModel
+    public class GenerateRandomResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生成的随机数的明文，该明文使用base64编码，用户需要使用base64解码得到明文。
         /// </summary>
-        [JsonProperty("Plaintext")]
+        [Newtonsoft.Json.JsonProperty("Plaintext")]
         public string Plaintext{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

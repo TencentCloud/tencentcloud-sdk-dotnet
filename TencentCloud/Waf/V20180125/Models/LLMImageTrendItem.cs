@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMImageTrendItem : AbstractModel
+    public class LLMImageTrendItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>YYYYMMDD 格式日期</p>
         /// </summary>
-        [JsonProperty("DayTime")]
+        [Newtonsoft.Json.JsonProperty("DayTime")]
         public string DayTime{ get; set; }
 
         /// <summary>
         /// <p>当日图片送检量（单位：张）</p>
         /// </summary>
-        [JsonProperty("ImageUsage")]
+        [Newtonsoft.Json.JsonProperty("ImageUsage")]
         public long? ImageUsage{ get; set; }
 
 

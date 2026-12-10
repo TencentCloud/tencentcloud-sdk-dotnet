@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnterpriseSecurityGroupRuleRuleInfo : AbstractModel
+    public class EnterpriseSecurityGroupRuleRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 排序
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public long? OrderIndex{ get; set; }
 
         /// <summary>
         /// 主键id
         /// </summary>
-        [JsonProperty("RuleUuid")]
+        [Newtonsoft.Json.JsonProperty("RuleUuid")]
         public ulong? RuleUuid{ get; set; }
 
         /// <summary>
         /// 规则uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 源规则内容
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 9表示地域(region)
         /// 100表示资产分组(resourcegroup)
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }
 
         /// <summary>
         /// 目的规则内容
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 9表示地域(region)
         /// 100表示资产分组(resourcegroup)
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public long? TargetType{ get; set; }
 
         /// <summary>
@@ -95,13 +93,13 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 取值范围:TCP/ANY/ICMP/UDP
         /// ANY:表示所有
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
@@ -110,7 +108,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 1:阻断
         /// 2:放行
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public long? Strategy{ get; set; }
 
         /// <summary>
@@ -119,19 +117,19 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 0:未开启
         /// 1:开启
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("AclTags")]
+        [Newtonsoft.Json.JsonProperty("AclTags")]
         public string AclTags{ get; set; }
 
         /// <summary>
@@ -140,13 +138,13 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 0:否
         /// 1:是
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public long? IsNew{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
@@ -154,121 +152,121 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 取值范围：0/1
         /// 0:立即下发 1:延迟下发
         /// </summary>
-        [JsonProperty("IsDelay")]
+        [Newtonsoft.Json.JsonProperty("IsDelay")]
         public long? IsDelay{ get; set; }
 
         /// <summary>
         /// 服务模板id
         /// </summary>
-        [JsonProperty("ServiceTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateId")]
         public string ServiceTemplateId{ get; set; }
 
         /// <summary>
         /// 源资产名称
         /// </summary>
-        [JsonProperty("SouInstanceName")]
+        [Newtonsoft.Json.JsonProperty("SouInstanceName")]
         public string SouInstanceName{ get; set; }
 
         /// <summary>
         /// 源资产公网ip
         /// </summary>
-        [JsonProperty("SouPublicIp")]
+        [Newtonsoft.Json.JsonProperty("SouPublicIp")]
         public string SouPublicIp{ get; set; }
 
         /// <summary>
         /// 源资产内网ip
         /// </summary>
-        [JsonProperty("SouPrivateIp")]
+        [Newtonsoft.Json.JsonProperty("SouPrivateIp")]
         public string SouPrivateIp{ get; set; }
 
         /// <summary>
         /// 源资产网段信息
         /// </summary>
-        [JsonProperty("SouCidr")]
+        [Newtonsoft.Json.JsonProperty("SouCidr")]
         public string SouCidr{ get; set; }
 
         /// <summary>
         /// 源模板名称
         /// </summary>
-        [JsonProperty("SouParameterName")]
+        [Newtonsoft.Json.JsonProperty("SouParameterName")]
         public string SouParameterName{ get; set; }
 
         /// <summary>
         /// 目的资产名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 目的资产公网ip
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 目的资产内网ip
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 目的资产网段信息
         /// </summary>
-        [JsonProperty("Cidr")]
+        [Newtonsoft.Json.JsonProperty("Cidr")]
         public string Cidr{ get; set; }
 
         /// <summary>
         /// 目的模板名称
         /// </summary>
-        [JsonProperty("ParameterName")]
+        [Newtonsoft.Json.JsonProperty("ParameterName")]
         public string ParameterName{ get; set; }
 
         /// <summary>
         /// 端口模板名称
         /// </summary>
-        [JsonProperty("ProtocolPortName")]
+        [Newtonsoft.Json.JsonProperty("ProtocolPortName")]
         public string ProtocolPortName{ get; set; }
 
         /// <summary>
         /// 自动化任务信息
         /// </summary>
-        [JsonProperty("BetaList")]
+        [Newtonsoft.Json.JsonProperty("BetaList")]
         public EnterpriseSecurityGroupRuleBetaInfo[] BetaList{ get; set; }
 
         /// <summary>
         /// 规则id  等同RuleUuid
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 域名解析的IP统计
         /// </summary>
-        [JsonProperty("DnsParseCount")]
+        [Newtonsoft.Json.JsonProperty("DnsParseCount")]
         public SgDnsParseCount DnsParseCount{ get; set; }
 
         /// <summary>
         /// 规则创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 规则最近更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 规则分区，1最前分区，2中间分区，3最后分区
         /// </summary>
-        [JsonProperty("RulePartition")]
+        [Newtonsoft.Json.JsonProperty("RulePartition")]
         public long? RulePartition{ get; set; }
 
         /// <summary>
         /// 规则生效范围，SG安全组，LH轻量服务器
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
 

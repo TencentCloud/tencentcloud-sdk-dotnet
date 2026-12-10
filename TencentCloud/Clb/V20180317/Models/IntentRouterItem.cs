@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntentRouterItem : AbstractModel
+    public class IntentRouterItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>创建时间（ISO 8601格式）。</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>意图路由ID（ir-xxx格式）。</p>
         /// </summary>
-        [JsonProperty("IntentRouterId")]
+        [Newtonsoft.Json.JsonProperty("IntentRouterId")]
         public string IntentRouterId{ get; set; }
 
         /// <summary>
         /// <p>路由名称（例如 IntentRouter/customer-support）。</p>
         /// </summary>
-        [JsonProperty("RouteName")]
+        [Newtonsoft.Json.JsonProperty("RouteName")]
         public string RouteName{ get; set; }
 
         /// <summary>
         /// <p>意图路由描述。</p>
         /// </summary>
-        [JsonProperty("RouterDescribe")]
+        [Newtonsoft.Json.JsonProperty("RouterDescribe")]
         public string RouterDescribe{ get; set; }
 
         /// <summary>
         /// <p>状态。</p><p>枚举值：</p><ul><li>Provisioning：创建中</li><li>Active：正常</li><li>Configuring：配置中</li><li>ConfigureFailed：配置失败</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>分层配置列表。</p>
         /// </summary>
-        [JsonProperty("Tiers")]
+        [Newtonsoft.Json.JsonProperty("Tiers")]
         public IntentRouterTierItem[] Tiers{ get; set; }
 
         /// <summary>
         /// <p>意图路由使用决策模型配置</p>
         /// </summary>
-        [JsonProperty("DecisionModelConfig")]
+        [Newtonsoft.Json.JsonProperty("DecisionModelConfig")]
         public IntentRouterDecisionModelConfig DecisionModelConfig{ get; set; }
 
         /// <summary>
         /// <p>更新时间（ISO 8601格式）。</p>
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
 

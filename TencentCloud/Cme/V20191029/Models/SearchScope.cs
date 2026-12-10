@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchScope : AbstractModel
+    public class SearchScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分类路径归属。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public Entity Owner{ get; set; }
 
         /// <summary>
         /// 按分类路径检索。 不填则默认按根分类路径检索。
         /// </summary>
-        [JsonProperty("ClassPath")]
+        [Newtonsoft.Json.JsonProperty("ClassPath")]
         public string ClassPath{ get; set; }
 
 

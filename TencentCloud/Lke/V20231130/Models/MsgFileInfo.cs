@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MsgFileInfo : AbstractModel
+    public class MsgFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文档名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文档大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public string FileSize{ get; set; }
 
         /// <summary>
         /// 文档URL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// 文档类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 文档ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DocId")]
+        [Newtonsoft.Json.JsonProperty("DocId")]
         public string DocId{ get; set; }
 
 

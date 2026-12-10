@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewBasicResourceUsage : AbstractModel
+    public class OverviewBasicResourceUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用总数
         /// </summary>
-        [JsonProperty("ApplicationCount")]
+        [Newtonsoft.Json.JsonProperty("ApplicationCount")]
         public long? ApplicationCount{ get; set; }
 
         /// <summary>
         /// 命名空间总数
         /// </summary>
-        [JsonProperty("NamespaceCount")]
+        [Newtonsoft.Json.JsonProperty("NamespaceCount")]
         public long? NamespaceCount{ get; set; }
 
         /// <summary>
         /// 部署组个数
         /// </summary>
-        [JsonProperty("GroupCount")]
+        [Newtonsoft.Json.JsonProperty("GroupCount")]
         public long? GroupCount{ get; set; }
 
         /// <summary>
         /// 程序包存储空间用量，单位字节
         /// </summary>
-        [JsonProperty("PackageSpaceUsed")]
+        [Newtonsoft.Json.JsonProperty("PackageSpaceUsed")]
         public long? PackageSpaceUsed{ get; set; }
 
         /// <summary>
         /// 已注册实例数
         /// </summary>
-        [JsonProperty("ConsulInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("ConsulInstanceCount")]
         public long? ConsulInstanceCount{ get; set; }
 
 

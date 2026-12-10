@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetFaceidRiskInfoTokenRequest : AbstractModel
+    public class GetFaceidRiskInfoTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SDK中生成的Meta字符串。
         /// </summary>
-        [JsonProperty("Meta")]
+        [Newtonsoft.Json.JsonProperty("Meta")]
         public string Meta{ get; set; }
 
         /// <summary>
         /// 透传参数 1000长度字符串。
         /// </summary>
-        [JsonProperty("Extra")]
+        [Newtonsoft.Json.JsonProperty("Extra")]
         public string Extra{ get; set; }
 
 

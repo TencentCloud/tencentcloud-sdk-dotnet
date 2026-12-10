@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEipQuotaResponse : AbstractModel
+    public class DescribeEipQuotaResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 能拥有的EIP个数的总配额，默认是100个
         /// </summary>
-        [JsonProperty("EipNumQuota")]
+        [Newtonsoft.Json.JsonProperty("EipNumQuota")]
         public long? EipNumQuota{ get; set; }
 
         /// <summary>
         /// 当前已使用的EIP个数，包括创建中、绑定中、已绑定、解绑中、未绑定几种状态的EIP个数总和
         /// </summary>
-        [JsonProperty("CurrentEipNum")]
+        [Newtonsoft.Json.JsonProperty("CurrentEipNum")]
         public long? CurrentEipNum{ get; set; }
 
         /// <summary>
         /// 当天申请EIP次数
         /// </summary>
-        [JsonProperty("DailyApplyCount")]
+        [Newtonsoft.Json.JsonProperty("DailyApplyCount")]
         public long? DailyApplyCount{ get; set; }
 
         /// <summary>
         /// 每日申请EIP的次数限制
         /// </summary>
-        [JsonProperty("DailyApplyQuota")]
+        [Newtonsoft.Json.JsonProperty("DailyApplyQuota")]
         public long? DailyApplyQuota{ get; set; }
 
         /// <summary>
         /// BatchApplyMax
         /// </summary>
-        [JsonProperty("BatchApplyMax")]
+        [Newtonsoft.Json.JsonProperty("BatchApplyMax")]
         public long? BatchApplyMax{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

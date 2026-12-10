@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReservedPreDomainsRequest : AbstractModel
+    public class ReservedPreDomainsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预约预释放域名列表
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
         /// <summary>
         /// 模板ID 
         /// 可通过[DescribeTemplateList](https://cloud.tencent.com/document/api/242/48940)接口获取
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 结束后是否自动支付尾款，默认1 开启 传入0关闭
         /// </summary>
-        [JsonProperty("IsAutoPay")]
+        [Newtonsoft.Json.JsonProperty("IsAutoPay")]
         public long? IsAutoPay{ get; set; }
 
         /// <summary>
         /// 结束后是否自动进行梯度保证金扣除，默认1开启 传入0关闭
         /// </summary>
-        [JsonProperty("IsBidAutoPay")]
+        [Newtonsoft.Json.JsonProperty("IsBidAutoPay")]
         public long? IsBidAutoPay{ get; set; }
 
 

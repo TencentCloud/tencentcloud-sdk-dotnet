@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTenantDepartmentListRequest : AbstractModel
+    public class DescribeTenantDepartmentListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 翻页页码
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 翻页大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
         /// <summary>
         /// 租户ID
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// 更新时间戳，单位秒
         /// </summary>
-        [JsonProperty("UpdateAt")]
+        [Newtonsoft.Json.JsonProperty("UpdateAt")]
         public long? UpdateAt{ get; set; }
 
         /// <summary>
         /// 部门ID
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// 用户id
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public string Cursor{ get; set; }
 
 

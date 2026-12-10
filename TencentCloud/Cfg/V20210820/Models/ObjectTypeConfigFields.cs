@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjectTypeConfigFields : AbstractModel
+    public class ObjectTypeConfigFields : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// instanceId
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("Header")]
+        [Newtonsoft.Json.JsonProperty("Header")]
         public string Header{ get; set; }
 
         /// <summary>
         /// 字段值是否需要转译，当不需要转译时，此字段返回null
         /// </summary>
-        [JsonProperty("Transfer")]
+        [Newtonsoft.Json.JsonProperty("Transfer")]
         public string Transfer{ get; set; }
 
         /// <summary>
         /// tke的pod字段信息解析
         /// </summary>
-        [JsonProperty("JsonParse")]
+        [Newtonsoft.Json.JsonProperty("JsonParse")]
         public string JsonParse{ get; set; }
 
         /// <summary>
         /// 字段类型 0:str 1:list
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
 

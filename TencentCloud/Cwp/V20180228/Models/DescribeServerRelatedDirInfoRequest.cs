@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServerRelatedDirInfoRequest : AbstractModel
+    public class DescribeServerRelatedDirInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

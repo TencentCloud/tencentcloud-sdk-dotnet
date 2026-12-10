@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClsLogsetInfo : AbstractModel
+    public class ClsLogsetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志集ID
         /// </summary>
-        [JsonProperty("LogsetID")]
+        [Newtonsoft.Json.JsonProperty("LogsetID")]
         public string LogsetID{ get; set; }
 
         /// <summary>
         /// 日志集名称
         /// </summary>
-        [JsonProperty("LogsetName")]
+        [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
         /// <summary>
         /// cls主题列表
         /// </summary>
-        [JsonProperty("TopicList")]
+        [Newtonsoft.Json.JsonProperty("TopicList")]
         public ClsTopicInfo[] TopicList{ get; set; }
 
 

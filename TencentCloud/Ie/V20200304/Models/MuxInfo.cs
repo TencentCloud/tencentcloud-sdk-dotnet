@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MuxInfo : AbstractModel
+    public class MuxInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除流，可选项：video,audio。
         /// </summary>
-        [JsonProperty("DeleteStream")]
+        [Newtonsoft.Json.JsonProperty("DeleteStream")]
         public string DeleteStream{ get; set; }
 
         /// <summary>
         /// Flv 参数，目前支持add_keyframe_index
         /// </summary>
-        [JsonProperty("FlvFlags")]
+        [Newtonsoft.Json.JsonProperty("FlvFlags")]
         public string FlvFlags{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelCreateMultiFlowSignQRCodeResponse : AbstractModel
+    public class ChannelCreateMultiFlowSignQRCodeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>一码多签签署码的基本信息，用户可扫描该二维码进行签署操作。</p>
         /// </summary>
-        [JsonProperty("QrCode")]
+        [Newtonsoft.Json.JsonProperty("QrCode")]
         public SignQrCode QrCode{ get; set; }
 
         /// <summary>
         /// <p>一码多签签署码链接信息，适用于客户系统整合二维码功能。通过链接，用户可直接访问电子签名小程序并签署合同。</p>
         /// </summary>
-        [JsonProperty("SignUrls")]
+        [Newtonsoft.Json.JsonProperty("SignUrls")]
         public SignUrl SignUrls{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

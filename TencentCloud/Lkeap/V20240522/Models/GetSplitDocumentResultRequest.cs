@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetSplitDocumentResultRequest : AbstractModel
+    public class GetSplitDocumentResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 拆分任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

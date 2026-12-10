@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInstanceLog : AbstractModel
+    public class TaskInstanceLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务实例
         /// </summary>
-        [JsonProperty("TaskInstanceIndex")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceIndex")]
         public ulong? TaskInstanceIndex{ get; set; }
 
         /// <summary>
         /// 标准输出日志（Base64编码，解码后最大日志长度2048字节）
         /// </summary>
-        [JsonProperty("StdoutLog")]
+        [Newtonsoft.Json.JsonProperty("StdoutLog")]
         public string StdoutLog{ get; set; }
 
         /// <summary>
         /// 标准错误日志（Base64编码，解码后最大日志长度2048字节）
         /// </summary>
-        [JsonProperty("StderrLog")]
+        [Newtonsoft.Json.JsonProperty("StderrLog")]
         public string StderrLog{ get; set; }
 
         /// <summary>
         /// 标准输出重定向路径
         /// </summary>
-        [JsonProperty("StdoutRedirectPath")]
+        [Newtonsoft.Json.JsonProperty("StdoutRedirectPath")]
         public string StdoutRedirectPath{ get; set; }
 
         /// <summary>
         /// 标准错误重定向路径
         /// </summary>
-        [JsonProperty("StderrRedirectPath")]
+        [Newtonsoft.Json.JsonProperty("StderrRedirectPath")]
         public string StderrRedirectPath{ get; set; }
 
         /// <summary>
         /// 标准输出重定向文件名
         /// </summary>
-        [JsonProperty("StdoutRedirectFileName")]
+        [Newtonsoft.Json.JsonProperty("StdoutRedirectFileName")]
         public string StdoutRedirectFileName{ get; set; }
 
         /// <summary>
         /// 标准错误重定向文件名
         /// </summary>
-        [JsonProperty("StderrRedirectFileName")]
+        [Newtonsoft.Json.JsonProperty("StderrRedirectFileName")]
         public string StderrRedirectFileName{ get; set; }
 
 

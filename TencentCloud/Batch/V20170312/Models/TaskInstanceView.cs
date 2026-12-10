@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInstanceView : AbstractModel
+    public class TaskInstanceView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务实例索引
         /// </summary>
-        [JsonProperty("TaskInstanceIndex")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceIndex")]
         public long? TaskInstanceIndex{ get; set; }
 
         /// <summary>
@@ -40,61 +38,61 @@ namespace TencentCloud.Batch.V20170312.Models
         /// - FAILED：失败；
         /// - FAILED_INTERRUPTED：失败后保留实例。
         /// </summary>
-        [JsonProperty("TaskInstanceState")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceState")]
         public string TaskInstanceState{ get; set; }
 
         /// <summary>
         /// 应用程序执行结束的exit code
         /// </summary>
-        [JsonProperty("ExitCode")]
+        [Newtonsoft.Json.JsonProperty("ExitCode")]
         public long? ExitCode{ get; set; }
 
         /// <summary>
         /// 任务实例状态原因，任务实例失败时，会记录失败原因
         /// </summary>
-        [JsonProperty("StateReason")]
+        [Newtonsoft.Json.JsonProperty("StateReason")]
         public string StateReason{ get; set; }
 
         /// <summary>
         /// 任务实例运行时所在计算节点（例如CVM）的InstanceId。任务实例未运行或者完结时，本字段为空。任务实例重试时，本字段会随之变化
         /// </summary>
-        [JsonProperty("ComputeNodeInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeInstanceId")]
         public string ComputeNodeInstanceId{ get; set; }
 
         /// <summary>
         /// 创建时间。按照ISO8601标准表示，并且使用UTC时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 启动时间。按照ISO8601标准表示，并且使用UTC时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("LaunchTime")]
+        [Newtonsoft.Json.JsonProperty("LaunchTime")]
         public string LaunchTime{ get; set; }
 
         /// <summary>
         /// 开始运行时间。按照ISO8601标准表示，并且使用UTC时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("RunningTime")]
+        [Newtonsoft.Json.JsonProperty("RunningTime")]
         public string RunningTime{ get; set; }
 
         /// <summary>
         /// 结束时间。按照ISO8601标准表示，并且使用UTC时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 重定向信息
         /// </summary>
-        [JsonProperty("RedirectInfo")]
+        [Newtonsoft.Json.JsonProperty("RedirectInfo")]
         public RedirectInfo RedirectInfo{ get; set; }
 
         /// <summary>
         /// 任务实例状态原因详情，任务实例失败时，会记录失败原因
         /// </summary>
-        [JsonProperty("StateDetailedReason")]
+        [Newtonsoft.Json.JsonProperty("StateDetailedReason")]
         public string StateDetailedReason{ get; set; }
 
 

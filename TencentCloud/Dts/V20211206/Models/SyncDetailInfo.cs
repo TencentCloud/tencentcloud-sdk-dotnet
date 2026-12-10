@@ -17,73 +17,77 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncDetailInfo : AbstractModel
+    public class SyncDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总步骤数</p>
         /// </summary>
-        [JsonProperty("StepAll")]
+        [Newtonsoft.Json.JsonProperty("StepAll")]
         public ulong? StepAll{ get; set; }
 
         /// <summary>
         /// <p>当前步骤</p>
         /// </summary>
-        [JsonProperty("StepNow")]
+        [Newtonsoft.Json.JsonProperty("StepNow")]
         public ulong? StepNow{ get; set; }
 
         /// <summary>
         /// <p>总体进度</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// <p>当前步骤进度，范围为[0-100]，若为-1表示当前步骤不支持查看进度</p>
         /// </summary>
-        [JsonProperty("CurrentStepProgress")]
+        [Newtonsoft.Json.JsonProperty("CurrentStepProgress")]
         public long? CurrentStepProgress{ get; set; }
 
         /// <summary>
         /// <p>同步两端数据量差距</p>
         /// </summary>
-        [JsonProperty("MasterSlaveDistance")]
+        [Newtonsoft.Json.JsonProperty("MasterSlaveDistance")]
         public long? MasterSlaveDistance{ get; set; }
 
         /// <summary>
         /// <p>同步两端时间差距</p>
         /// </summary>
-        [JsonProperty("SecondsBehindMaster")]
+        [Newtonsoft.Json.JsonProperty("SecondsBehindMaster")]
         public long? SecondsBehindMaster{ get; set; }
 
         /// <summary>
         /// <p>总体描述信息</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>详细步骤信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StepInfos")]
+        [Newtonsoft.Json.JsonProperty("StepInfos")]
         public StepInfo[] StepInfos{ get; set; }
 
         /// <summary>
         /// <p>不能发起内置校验的原因</p>
         /// </summary>
-        [JsonProperty("CauseOfCompareDisable")]
+        [Newtonsoft.Json.JsonProperty("CauseOfCompareDisable")]
         public string CauseOfCompareDisable{ get; set; }
 
         /// <summary>
         /// <p>任务的错误和解决方案信息</p>
         /// </summary>
-        [JsonProperty("ErrInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrInfo")]
         public ErrInfo ErrInfo{ get; set; }
+
+        /// <summary>
+        /// <p>不能发起调反操作的原因，仅双向同步任务的组记录在不可调反时返回</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CauseOfSwapDisable")]
+        public string CauseOfSwapDisable{ get; set; }
 
 
         /// <summary>
@@ -101,6 +105,7 @@ namespace TencentCloud.Dts.V20211206.Models
             this.SetParamArrayObj(map, prefix + "StepInfos.", this.StepInfos);
             this.SetParamSimple(map, prefix + "CauseOfCompareDisable", this.CauseOfCompareDisable);
             this.SetParamObj(map, prefix + "ErrInfo.", this.ErrInfo);
+            this.SetParamSimple(map, prefix + "CauseOfSwapDisable", this.CauseOfSwapDisable);
         }
     }
 }

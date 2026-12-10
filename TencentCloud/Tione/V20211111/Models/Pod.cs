@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Pod : AbstractModel
+    public class Pod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>pod名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>pod的唯一id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public string Uid{ get; set; }
 
         /// <summary>
         /// <p>服务付费模式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// <p>pod的状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Phase")]
+        [Newtonsoft.Json.JsonProperty("Phase")]
         public string Phase{ get; set; }
 
         /// <summary>
         /// <p>pod的IP</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// <p>pod的创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>容器列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Containers")]
+        [Newtonsoft.Json.JsonProperty("Containers")]
         [System.Obsolete]
         public Container Containers{ get; set; }
 
@@ -78,62 +76,62 @@ namespace TencentCloud.Tione.V20211111.Models
         /// <p>容器列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContainerInfos")]
+        [Newtonsoft.Json.JsonProperty("ContainerInfos")]
         public Container[] ContainerInfos{ get; set; }
 
         /// <summary>
         /// <p>容器调用信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CrossTenantENIInfo")]
+        [Newtonsoft.Json.JsonProperty("CrossTenantENIInfo")]
         public CrossTenantENIInfo CrossTenantENIInfo{ get; set; }
 
         /// <summary>
         /// <p>实例的状态信息</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>实例的开始调度时间</p>
         /// </summary>
-        [JsonProperty("StartScheduleTime")]
+        [Newtonsoft.Json.JsonProperty("StartScheduleTime")]
         public string StartScheduleTime{ get; set; }
 
         /// <summary>
         /// <p>实例状态的补充信息</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>当前实例所在的节点 IP</p>
         /// </summary>
-        [JsonProperty("NodeIP")]
+        [Newtonsoft.Json.JsonProperty("NodeIP")]
         public string NodeIP{ get; set; }
 
         /// <summary>
         /// <p>当前实例所在节点id</p>
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// <p>当时实例所属资源组 id</p>
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// <p>资源组名称</p>
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// <p>实例的资源占用信息</p>
         /// </summary>
-        [JsonProperty("ResourceInfo")]
+        [Newtonsoft.Json.JsonProperty("ResourceInfo")]
         public ResourceInfo ResourceInfo{ get; set; }
 
 

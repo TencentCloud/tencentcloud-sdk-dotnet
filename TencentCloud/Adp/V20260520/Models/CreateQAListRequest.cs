@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateQAListRequest : AbstractModel
+    public class CreateQAListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>所属知识库 ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>批量创建（数量：1~20）</p>
         /// </summary>
-        [JsonProperty("QaList")]
+        [Newtonsoft.Json.JsonProperty("QaList")]
         public QACreateSpec[] QaList{ get; set; }
 
 

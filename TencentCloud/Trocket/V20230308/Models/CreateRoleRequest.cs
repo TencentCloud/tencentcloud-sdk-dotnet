@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRoleRequest : AbstractModel
+    public class CreateRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云 RocketMQ 实例 ID，从 [DescribeFusionInstanceList](https://cloud.tencent.com/document/api/1493/106745) 接口或控制台获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 角色名称，不能为空，只支持数字 大小写字母 分隔符("_","-")，不能超过 32 个字符
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 是否开启生产权限
         /// </summary>
-        [JsonProperty("PermWrite")]
+        [Newtonsoft.Json.JsonProperty("PermWrite")]
         public bool? PermWrite{ get; set; }
 
         /// <summary>
         /// 是否开启消费权限
         /// </summary>
-        [JsonProperty("PermRead")]
+        [Newtonsoft.Json.JsonProperty("PermRead")]
         public bool? PermRead{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&消费组级别）
         /// </summary>
-        [JsonProperty("PermType")]
+        [Newtonsoft.Json.JsonProperty("PermType")]
         public string PermType{ get; set; }
 
         /// <summary>
         /// Topic&Group维度权限配置，权限类型为 TopicAndGroup 时必填
         /// </summary>
-        [JsonProperty("DetailedPerms")]
+        [Newtonsoft.Json.JsonProperty("DetailedPerms")]
         public DetailedRolePerm[] DetailedPerms{ get; set; }
 
         /// <summary>
         /// AK、SK的生成方式，AUTO：后端自动生成，MANUAL：用户手动输入
         /// </summary>
-        [JsonProperty("RoleGenerateMode")]
+        [Newtonsoft.Json.JsonProperty("RoleGenerateMode")]
         public string RoleGenerateMode{ get; set; }
 
         /// <summary>
         /// 选择MANUAL模式下，需要手动输入AK值
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// 选择MANUAL模式下，需要手动输入SK值
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
 

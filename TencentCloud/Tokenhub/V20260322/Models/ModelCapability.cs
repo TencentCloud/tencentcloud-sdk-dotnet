@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelCapability : AbstractModel
+    public class ModelCapability : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>能力标识。</p><p>枚举值：</p><ul><li>DeepThink： 深度思考</li><li>StructOutput： 结构化输出</li><li>WebSearch： 联网搜索</li><li>FunctionCall： Function Calling</li><li>InputText： 文本输入</li><li>InputImage： 图片输入</li><li>InputVideo： 视频输入</li><li>InputAudio： 音频输入</li><li>Input3DModelFile： 3D模型文件输入</li><li>InputFile： 文件输入</li><li>OutputText： 文本输出</li><li>OutputImage： 图片输出</li><li>OutputVideo： 视频输出</li><li>OutputAudio： 音频输出</li><li>Output3DModelFile： 3D模型文件输出</li><li>CompletionsAPI： Completions API</li><li>AnthropicAPI： Anthropic API</li><li>ResponsesAPI： Response API</li></ul>
         /// </summary>
-        [JsonProperty("CapabilityName")]
+        [Newtonsoft.Json.JsonProperty("CapabilityName")]
         public string CapabilityName{ get; set; }
 
         /// <summary>
         /// <p>能力值。</p><p>枚举值：</p><ul><li>true： 支持</li></ul>
         /// </summary>
-        [JsonProperty("CapabilityValue")]
+        [Newtonsoft.Json.JsonProperty("CapabilityValue")]
         public string CapabilityValue{ get; set; }
 
         /// <summary>
         /// <p>能力显示名称。</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>能力描述。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

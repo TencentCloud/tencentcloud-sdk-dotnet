@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttrLabelDetail : AbstractModel
+    public class AttrLabelDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttrBizId")]
+        [Newtonsoft.Json.JsonProperty("AttrBizId")]
         public string AttrBizId{ get; set; }
 
         /// <summary>
         /// 标签标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttrKey")]
+        [Newtonsoft.Json.JsonProperty("AttrKey")]
         [System.Obsolete]
         public string AttrKey{ get; set; }
 
@@ -43,41 +41,41 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 标签名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttrName")]
+        [Newtonsoft.Json.JsonProperty("AttrName")]
         public string AttrName{ get; set; }
 
         /// <summary>
         /// 标签值名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelNames")]
+        [Newtonsoft.Json.JsonProperty("LabelNames")]
         public string[] LabelNames{ get; set; }
 
         /// <summary>
         /// 标签是否在更新中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsUpdating")]
+        [Newtonsoft.Json.JsonProperty("IsUpdating")]
         public bool? IsUpdating{ get; set; }
 
         /// <summary>
         /// 发布状态(1 待发布 2 发布中 3 已发布 4 发布失败)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 状态描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 标签值总数
         /// </summary>
-        [JsonProperty("LabelTotalCount")]
+        [Newtonsoft.Json.JsonProperty("LabelTotalCount")]
         public string LabelTotalCount{ get; set; }
 
 

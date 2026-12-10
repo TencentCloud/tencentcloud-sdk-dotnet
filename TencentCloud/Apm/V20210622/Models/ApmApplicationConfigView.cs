@@ -17,331 +17,329 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmApplicationConfigView : AbstractModel
+    public class ApmApplicationConfigView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>业务系统 ID</p>
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
         /// <p>应用名</p>
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>接口过滤</p>
         /// </summary>
-        [JsonProperty("OperationNameFilter")]
+        [Newtonsoft.Json.JsonProperty("OperationNameFilter")]
         public string OperationNameFilter{ get; set; }
 
         /// <summary>
         /// <p>错误类型过滤</p>
         /// </summary>
-        [JsonProperty("ExceptionFilter")]
+        [Newtonsoft.Json.JsonProperty("ExceptionFilter")]
         public string ExceptionFilter{ get; set; }
 
         /// <summary>
         /// <p>HTTP 状态码过滤</p>
         /// </summary>
-        [JsonProperty("ErrorCodeFilter")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeFilter")]
         public string ErrorCodeFilter{ get; set; }
 
         /// <summary>
         /// <p>应用诊断开关</p>
         /// </summary>
-        [JsonProperty("EventEnable")]
+        [Newtonsoft.Json.JsonProperty("EventEnable")]
         public bool? EventEnable{ get; set; }
 
         /// <summary>
         /// <p>URL 收敛开关 0 关 1 开</p>
         /// </summary>
-        [JsonProperty("UrlConvergenceSwitch")]
+        [Newtonsoft.Json.JsonProperty("UrlConvergenceSwitch")]
         public long? UrlConvergenceSwitch{ get; set; }
 
         /// <summary>
         /// <p>URL 收敛阈值</p>
         /// </summary>
-        [JsonProperty("UrlConvergenceThreshold")]
+        [Newtonsoft.Json.JsonProperty("UrlConvergenceThreshold")]
         public long? UrlConvergenceThreshold{ get; set; }
 
         /// <summary>
         /// <p>URL 收敛规则正则</p>
         /// </summary>
-        [JsonProperty("UrlConvergence")]
+        [Newtonsoft.Json.JsonProperty("UrlConvergence")]
         public string UrlConvergence{ get; set; }
 
         /// <summary>
         /// <p>URL 排除规则正则</p>
         /// </summary>
-        [JsonProperty("UrlExclude")]
+        [Newtonsoft.Json.JsonProperty("UrlExclude")]
         public string UrlExclude{ get; set; }
 
         /// <summary>
         /// <p>是否开启日志 0 关 1 开</p>
         /// </summary>
-        [JsonProperty("IsRelatedLog")]
+        [Newtonsoft.Json.JsonProperty("IsRelatedLog")]
         public long? IsRelatedLog{ get; set; }
 
         /// <summary>
         /// <p>日志源</p>
         /// </summary>
-        [JsonProperty("LogSource")]
+        [Newtonsoft.Json.JsonProperty("LogSource")]
         public string LogSource{ get; set; }
 
         /// <summary>
         /// <p>日志集</p>
         /// </summary>
-        [JsonProperty("LogSet")]
+        [Newtonsoft.Json.JsonProperty("LogSet")]
         public string LogSet{ get; set; }
 
         /// <summary>
         /// <p>日志主题</p>
         /// </summary>
-        [JsonProperty("LogTopicID")]
+        [Newtonsoft.Json.JsonProperty("LogTopicID")]
         public string LogTopicID{ get; set; }
 
         /// <summary>
         /// <p>方法栈快照开关 true 开启 false 关闭</p>
         /// </summary>
-        [JsonProperty("SnapshotEnable")]
+        [Newtonsoft.Json.JsonProperty("SnapshotEnable")]
         public bool? SnapshotEnable{ get; set; }
 
         /// <summary>
         /// <p>慢调用监听触发阈值</p>
         /// </summary>
-        [JsonProperty("SnapshotTimeout")]
+        [Newtonsoft.Json.JsonProperty("SnapshotTimeout")]
         public long? SnapshotTimeout{ get; set; }
 
         /// <summary>
         /// <p>探针总开关</p>
         /// </summary>
-        [JsonProperty("AgentEnable")]
+        [Newtonsoft.Json.JsonProperty("AgentEnable")]
         public bool? AgentEnable{ get; set; }
 
         /// <summary>
         /// <p>组件列表开关</p>
         /// </summary>
-        [JsonProperty("InstrumentList")]
+        [Newtonsoft.Json.JsonProperty("InstrumentList")]
         public Instrument[] InstrumentList{ get; set; }
 
         /// <summary>
         /// <p>链路压缩开关</p>
         /// </summary>
-        [JsonProperty("TraceSquash")]
+        [Newtonsoft.Json.JsonProperty("TraceSquash")]
         public bool? TraceSquash{ get; set; }
 
         /// <summary>
         /// <p>链路过滤配置</p>
         /// </summary>
-        [JsonProperty("AgentIgnoreOperation")]
+        [Newtonsoft.Json.JsonProperty("AgentIgnoreOperation")]
         public string AgentIgnoreOperation{ get; set; }
 
         /// <summary>
         /// <p>开启应用安全开关</p>
         /// </summary>
-        [JsonProperty("EnableSecurityConfig")]
+        [Newtonsoft.Json.JsonProperty("EnableSecurityConfig")]
         public bool? EnableSecurityConfig{ get; set; }
 
         /// <summary>
         /// <p>是否开启SQL注入检测</p>
         /// </summary>
-        [JsonProperty("IsSqlInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsSqlInjectionAnalysis")]
         public long? IsSqlInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启组件漏洞检测</p>
         /// </summary>
-        [JsonProperty("IsInstrumentationVulnerabilityScan")]
+        [Newtonsoft.Json.JsonProperty("IsInstrumentationVulnerabilityScan")]
         public long? IsInstrumentationVulnerabilityScan{ get; set; }
 
         /// <summary>
         /// <p>是否开启远程命令执行检测</p>
         /// </summary>
-        [JsonProperty("IsRemoteCommandExecutionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsRemoteCommandExecutionAnalysis")]
         public long? IsRemoteCommandExecutionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启内存泄漏检测</p>
         /// </summary>
-        [JsonProperty("IsMemoryHijackingAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsMemoryHijackingAnalysis")]
         public long? IsMemoryHijackingAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启删除任意文件检测</p>
         /// </summary>
-        [JsonProperty("IsDeleteAnyFileAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsDeleteAnyFileAnalysis")]
         public long? IsDeleteAnyFileAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启读取任意文件检测</p>
         /// </summary>
-        [JsonProperty("IsReadAnyFileAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsReadAnyFileAnalysis")]
         public long? IsReadAnyFileAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启上传任意文件检测</p>
         /// </summary>
-        [JsonProperty("IsUploadAnyFileAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsUploadAnyFileAnalysis")]
         public long? IsUploadAnyFileAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启包含任意文件检测</p>
         /// </summary>
-        [JsonProperty("IsIncludeAnyFileAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsIncludeAnyFileAnalysis")]
         public long? IsIncludeAnyFileAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启目录遍历检测</p>
         /// </summary>
-        [JsonProperty("IsDirectoryTraversalAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsDirectoryTraversalAnalysis")]
         public long? IsDirectoryTraversalAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启模板引擎注入检测</p>
         /// </summary>
-        [JsonProperty("IsTemplateEngineInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsTemplateEngineInjectionAnalysis")]
         public long? IsTemplateEngineInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启脚本引擎注入检测</p>
         /// </summary>
-        [JsonProperty("IsScriptEngineInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsScriptEngineInjectionAnalysis")]
         public long? IsScriptEngineInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启表达式注入检测</p>
         /// </summary>
-        [JsonProperty("IsExpressionInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsExpressionInjectionAnalysis")]
         public long? IsExpressionInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启JNDI注入检测</p>
         /// </summary>
-        [JsonProperty("IsJndiInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsJndiInjectionAnalysis")]
         [System.Obsolete]
         public long? IsJndiInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启JNI注入检测</p>
         /// </summary>
-        [JsonProperty("IsJniInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsJniInjectionAnalysis")]
         [System.Obsolete]
         public long? IsJniInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启Webshell后门检测</p>
         /// </summary>
-        [JsonProperty("IsWebshellBackdoorAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsWebshellBackdoorAnalysis")]
         public long? IsWebshellBackdoorAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启反序列化检测</p>
         /// </summary>
-        [JsonProperty("IsDeserializationAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsDeserializationAnalysis")]
         public long? IsDeserializationAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启控制台开关</p>
         /// </summary>
-        [JsonProperty("EnableDashboardConfig")]
+        [Newtonsoft.Json.JsonProperty("EnableDashboardConfig")]
         public bool? EnableDashboardConfig{ get; set; }
 
         /// <summary>
         /// <p>是否关联Dashboard</p>
         /// </summary>
-        [JsonProperty("IsRelatedDashboard")]
+        [Newtonsoft.Json.JsonProperty("IsRelatedDashboard")]
         public long? IsRelatedDashboard{ get; set; }
 
         /// <summary>
         /// <p>Dashboard topic</p>
         /// </summary>
-        [JsonProperty("DashboardTopicID")]
+        [Newtonsoft.Json.JsonProperty("DashboardTopicID")]
         public string DashboardTopicID{ get; set; }
 
         /// <summary>
         /// <p>探针熔断内存阈值</p>
         /// </summary>
-        [JsonProperty("DisableMemoryUsed")]
+        [Newtonsoft.Json.JsonProperty("DisableMemoryUsed")]
         public long? DisableMemoryUsed{ get; set; }
 
         /// <summary>
         /// <p>探针熔断CPU阈值</p>
         /// </summary>
-        [JsonProperty("DisableCpuUsed")]
+        [Newtonsoft.Json.JsonProperty("DisableCpuUsed")]
         public long? DisableCpuUsed{ get; set; }
 
         /// <summary>
         /// <p>是否开启SQL参数获取</p>
         /// </summary>
-        [JsonProperty("DbStatementParametersEnabled")]
+        [Newtonsoft.Json.JsonProperty("DbStatementParametersEnabled")]
         public bool? DbStatementParametersEnabled{ get; set; }
 
         /// <summary>
         /// <p>慢SQL阈值</p>
         /// </summary>
-        [JsonProperty("SlowSQLThresholds")]
+        [Newtonsoft.Json.JsonProperty("SlowSQLThresholds")]
         public ApmTag[] SlowSQLThresholds{ get; set; }
 
         /// <summary>
         /// <p>是否开启脱敏规则</p>
         /// </summary>
-        [JsonProperty("EnableDesensitizationRule")]
+        [Newtonsoft.Json.JsonProperty("EnableDesensitizationRule")]
         public long? EnableDesensitizationRule{ get; set; }
 
         /// <summary>
         /// <p>脱敏规则</p>
         /// </summary>
-        [JsonProperty("DesensitizationRule")]
+        [Newtonsoft.Json.JsonProperty("DesensitizationRule")]
         public string DesensitizationRule{ get; set; }
 
         /// <summary>
         /// <p>自动性能剖析任务配置</p>
         /// </summary>
-        [JsonProperty("AutoProfilingConfig")]
+        [Newtonsoft.Json.JsonProperty("AutoProfilingConfig")]
         public AutoProfilingConfig AutoProfilingConfig{ get; set; }
 
         /// <summary>
         /// <p>阈值配置开关</p>
         /// </summary>
-        [JsonProperty("EnableThresholdConfig")]
+        [Newtonsoft.Json.JsonProperty("EnableThresholdConfig")]
         public bool? EnableThresholdConfig{ get; set; }
 
         /// <summary>
         /// <p>错误率阈值</p><p>单位：%</p>
         /// </summary>
-        [JsonProperty("ErrRateThreshold")]
+        [Newtonsoft.Json.JsonProperty("ErrRateThreshold")]
         public long? ErrRateThreshold{ get; set; }
 
         /// <summary>
         /// <p>响应时间预警阈值</p><p>单位：ms</p>
         /// </summary>
-        [JsonProperty("ResponseDurationWarningThreshold")]
+        [Newtonsoft.Json.JsonProperty("ResponseDurationWarningThreshold")]
         public long? ResponseDurationWarningThreshold{ get; set; }
 
         /// <summary>
         /// <p>是否使用探针默认熔断阈值</p>
         /// </summary>
-        [JsonProperty("UseDefaultFuseConfig")]
+        [Newtonsoft.Json.JsonProperty("UseDefaultFuseConfig")]
         public bool? UseDefaultFuseConfig{ get; set; }
 
         /// <summary>
         /// <p>是否开启JNDI注入检测</p>
         /// </summary>
-        [JsonProperty("IsJNDIInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsJNDIInjectionAnalysis")]
         public string IsJNDIInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>是否开启JNI注入检测</p>
         /// </summary>
-        [JsonProperty("IsJNIInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsJNIInjectionAnalysis")]
         public string IsJNIInjectionAnalysis{ get; set; }
 
 

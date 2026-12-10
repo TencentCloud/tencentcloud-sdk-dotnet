@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WhereFilter : AbstractModel
+    public class WhereFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤的项
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 过滤的值
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 1等于 2大于 3小于 4大于等于 5小于等于 6不等于 9模糊匹配 13非模糊匹配 14按位与
         /// 精确匹配填 7 模糊匹配填9 
         /// </summary>
-        [JsonProperty("OperatorType")]
+        [Newtonsoft.Json.JsonProperty("OperatorType")]
         public long? OperatorType{ get; set; }
 
 

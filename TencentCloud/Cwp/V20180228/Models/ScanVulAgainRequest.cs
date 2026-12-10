@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanVulAgainRequest : AbstractModel
+    public class ScanVulAgainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞事件id串，多个用英文逗号分隔
         /// </summary>
-        [JsonProperty("EventIds")]
+        [Newtonsoft.Json.JsonProperty("EventIds")]
         public string EventIds{ get; set; }
 
         /// <summary>
         /// 重新检查的机器uuid,多个逗号分隔
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string Uuids{ get; set; }
 
         /// <summary>
         /// 0漏洞,1windows 补丁
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public ulong? EventType{ get; set; }
 
 

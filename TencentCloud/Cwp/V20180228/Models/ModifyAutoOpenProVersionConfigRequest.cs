@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAutoOpenProVersionConfigRequest : AbstractModel
+    public class ModifyAutoOpenProVersionConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>CLOSE：关闭</li>
         /// <li>OPEN：打开</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -38,43 +36,43 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// PROVERSION_PREPAY 专业版-包年包月
         /// FLAGSHIP_PREPAY 旗舰版-包年包月
         /// </summary>
-        [JsonProperty("ProtectType")]
+        [Newtonsoft.Json.JsonProperty("ProtectType")]
         public string ProtectType{ get; set; }
 
         /// <summary>
         /// 自动加购/扩容授权开关,默认 1, 0关闭, 1开启
         /// </summary>
-        [JsonProperty("AutoRepurchaseSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoRepurchaseSwitch")]
         public ulong? AutoRepurchaseSwitch{ get; set; }
 
         /// <summary>
         /// 自动加购的订单是否自动续费,默认0 ,0关闭, 1开启
         /// </summary>
-        [JsonProperty("AutoRepurchaseRenewSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoRepurchaseRenewSwitch")]
         public ulong? AutoRepurchaseRenewSwitch{ get; set; }
 
         /// <summary>
         /// 手动购买的订单是否自动续费,默认0, 0关闭 ,1 开启
         /// </summary>
-        [JsonProperty("RepurchaseRenewSwitch")]
+        [Newtonsoft.Json.JsonProperty("RepurchaseRenewSwitch")]
         public ulong? RepurchaseRenewSwitch{ get; set; }
 
         /// <summary>
         /// 新增机器自动绑定rasp,0 关闭 1开启
         /// </summary>
-        [JsonProperty("AutoBindRaspSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoBindRaspSwitch")]
         public ulong? AutoBindRaspSwitch{ get; set; }
 
         /// <summary>
         /// 新增机器自动开启rasp防护,默认关闭,0 关闭 1开启
         /// </summary>
-        [JsonProperty("AutoOpenRaspSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoOpenRaspSwitch")]
         public ulong? AutoOpenRaspSwitch{ get; set; }
 
         /// <summary>
         /// 自动缩容开关,0 关闭 1开启
         /// </summary>
-        [JsonProperty("AutoDowngradeSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoDowngradeSwitch")]
         public ulong? AutoDowngradeSwitch{ get; set; }
 
 

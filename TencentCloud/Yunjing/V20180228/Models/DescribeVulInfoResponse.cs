@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulInfoResponse : AbstractModel
+    public class DescribeVulInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞种类ID。
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// 漏洞名称。
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// 漏洞等级。
         /// </summary>
-        [JsonProperty("VulLevel")]
+        [Newtonsoft.Json.JsonProperty("VulLevel")]
         public string VulLevel{ get; set; }
 
         /// <summary>
         /// 漏洞类型。
         /// </summary>
-        [JsonProperty("VulType")]
+        [Newtonsoft.Json.JsonProperty("VulType")]
         public string VulType{ get; set; }
 
         /// <summary>
         /// 漏洞描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 修复方案。
         /// </summary>
-        [JsonProperty("RepairPlan")]
+        [Newtonsoft.Json.JsonProperty("RepairPlan")]
         public string RepairPlan{ get; set; }
 
         /// <summary>
         /// 漏洞CVE。
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// 参考链接。
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

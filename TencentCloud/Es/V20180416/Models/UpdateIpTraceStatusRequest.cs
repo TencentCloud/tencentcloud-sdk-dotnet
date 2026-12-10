@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateIpTraceStatusRequest : AbstractModel
+    public class UpdateIpTraceStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID。该字段为必填字段。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>IP溯源配置开关。该字段为必填字段。</p>
         /// </summary>
-        [JsonProperty("OpenIpTrace")]
+        [Newtonsoft.Json.JsonProperty("OpenIpTrace")]
         public bool? OpenIpTrace{ get; set; }
 
         /// <summary>
         /// <p>IP溯源开启持续时间，单位：秒。该字段为必填字段。</p>
         /// </summary>
-        [JsonProperty("DurationTime")]
+        [Newtonsoft.Json.JsonProperty("DurationTime")]
         public long? DurationTime{ get; set; }
 
         /// <summary>
         /// <p>IP溯源配置。该字段为必填字段。</p>
         /// </summary>
-        [JsonProperty("IpTraceConfig")]
+        [Newtonsoft.Json.JsonProperty("IpTraceConfig")]
         public IpTraceConfig IpTraceConfig{ get; set; }
 
         /// <summary>
         /// <p>是否过滤kibana节点IP。</p>
         /// </summary>
-        [JsonProperty("FilterKibanaIp")]
+        [Newtonsoft.Json.JsonProperty("FilterKibanaIp")]
         public bool? FilterKibanaIp{ get; set; }
 
 

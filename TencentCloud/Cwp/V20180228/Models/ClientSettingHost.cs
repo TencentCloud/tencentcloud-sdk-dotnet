@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClientSettingHost : AbstractModel
+    public class ClientSettingHost : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// host对应的数据库记录ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 主机名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 公网IP
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 内网IP
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 主机Quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
@@ -67,25 +65,25 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>SHUTDOWN: 已关机</li>
         /// <li>UNINSTALLED: 未防护</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// ins-sad143
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 地域信息
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
         /// <summary>
         /// 附加信息
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
@@ -95,7 +93,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>3:  关闭中</li>
         /// <li>9: 未设置</li>
         /// </summary>
-        [JsonProperty("FunctionStatus")]
+        [Newtonsoft.Json.JsonProperty("FunctionStatus")]
         public ulong? FunctionStatus{ get; set; }
 
         /// <summary>
@@ -105,13 +103,13 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 3. NOT_RUNNING -- 已关机
         /// 4. NO_PASSWORD -- 未开启密码登录，无法开启扫码
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 失败原因
         /// </summary>
-        [JsonProperty("MessageDesc")]
+        [Newtonsoft.Json.JsonProperty("MessageDesc")]
         public string MessageDesc{ get; set; }
 
         /// <summary>
@@ -120,7 +118,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>STOPED: 已关机</li>
         /// <li>EXPIRED: 待回收</li>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
 

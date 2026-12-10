@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCOSURLRequest : AbstractModel
+    public class GetCOSURLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductID")]
+        [Newtonsoft.Json.JsonProperty("ProductID")]
         public string ProductID{ get; set; }
 
         /// <summary>
         /// 固件版本
         /// </summary>
-        [JsonProperty("FirmwareVersion")]
+        [Newtonsoft.Json.JsonProperty("FirmwareVersion")]
         public string FirmwareVersion{ get; set; }
 
         /// <summary>
         /// 文件大小
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// 模块类型or固件类型
         /// </summary>
-        [JsonProperty("FwType")]
+        [Newtonsoft.Json.JsonProperty("FwType")]
         public string FwType{ get; set; }
 
 

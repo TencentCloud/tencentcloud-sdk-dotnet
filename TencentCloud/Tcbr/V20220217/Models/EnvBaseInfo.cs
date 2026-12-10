@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvBaseInfo : AbstractModel
+    public class EnvBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境Id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 套餐类型：Trial ｜ Standard ｜ Professional ｜ Enterprise
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// VPC Id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 环境创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 环境别名
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 环境状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 环境地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 环境类型 tcbr ｜ run
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string SubnetIds{ get; set; }
 
         /// <summary>
         /// 回收标志，为空则表示正常，recycle表示已回收
         /// </summary>
-        [JsonProperty("Recycle")]
+        [Newtonsoft.Json.JsonProperty("Recycle")]
         public string Recycle{ get; set; }
 
 

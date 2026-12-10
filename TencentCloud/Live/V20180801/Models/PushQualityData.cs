@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PushQualityData : AbstractModel
+    public class PushQualityData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,145 +27,145 @@ namespace TencentCloud.Live.V20180801.Models
         /// 例如：2019-01-08T10:00:00Z。
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 推流域名。
         /// </summary>
-        [JsonProperty("PushDomain")]
+        [Newtonsoft.Json.JsonProperty("PushDomain")]
         public string PushDomain{ get; set; }
 
         /// <summary>
         /// 推流路径。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 推流客户端 IP。
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// 开始推流时间，格式: %Y-%m-%d %H:%M:%S.%ms，精确到毫秒级。
         /// </summary>
-        [JsonProperty("BeginPushTime")]
+        [Newtonsoft.Json.JsonProperty("BeginPushTime")]
         public string BeginPushTime{ get; set; }
 
         /// <summary>
         /// 分辨率信息。
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// 视频编码格式。
         /// </summary>
-        [JsonProperty("VCodec")]
+        [Newtonsoft.Json.JsonProperty("VCodec")]
         public string VCodec{ get; set; }
 
         /// <summary>
         /// 音频编码格式。
         /// </summary>
-        [JsonProperty("ACodec")]
+        [Newtonsoft.Json.JsonProperty("ACodec")]
         public string ACodec{ get; set; }
 
         /// <summary>
         /// 推流序列号，用来唯一的标志一次推流。
         /// </summary>
-        [JsonProperty("Sequence")]
+        [Newtonsoft.Json.JsonProperty("Sequence")]
         public string Sequence{ get; set; }
 
         /// <summary>
         /// 视频帧率。
         /// </summary>
-        [JsonProperty("VideoFps")]
+        [Newtonsoft.Json.JsonProperty("VideoFps")]
         public ulong? VideoFps{ get; set; }
 
         /// <summary>
         /// 视频码率，单位: bps。
         /// </summary>
-        [JsonProperty("VideoRate")]
+        [Newtonsoft.Json.JsonProperty("VideoRate")]
         public ulong? VideoRate{ get; set; }
 
         /// <summary>
         /// 音频帧率。
         /// </summary>
-        [JsonProperty("AudioFps")]
+        [Newtonsoft.Json.JsonProperty("AudioFps")]
         public ulong? AudioFps{ get; set; }
 
         /// <summary>
         /// 音频码率，单位: bps。
         /// </summary>
-        [JsonProperty("AudioRate")]
+        [Newtonsoft.Json.JsonProperty("AudioRate")]
         public ulong? AudioRate{ get; set; }
 
         /// <summary>
         /// 本地流逝时间，单位: ms，音视频流逝时间与本地流逝时间的差距越大表示推流质量越差，上行卡顿越严重。
         /// </summary>
-        [JsonProperty("LocalTs")]
+        [Newtonsoft.Json.JsonProperty("LocalTs")]
         public ulong? LocalTs{ get; set; }
 
         /// <summary>
         /// 视频流逝时间，单位: ms。
         /// </summary>
-        [JsonProperty("VideoTs")]
+        [Newtonsoft.Json.JsonProperty("VideoTs")]
         public ulong? VideoTs{ get; set; }
 
         /// <summary>
         /// 音频流逝时间，单位: ms。
         /// </summary>
-        [JsonProperty("AudioTs")]
+        [Newtonsoft.Json.JsonProperty("AudioTs")]
         public ulong? AudioTs{ get; set; }
 
         /// <summary>
         /// metadata 中的视频码率，单位: kbps。
         /// </summary>
-        [JsonProperty("MetaVideoRate")]
+        [Newtonsoft.Json.JsonProperty("MetaVideoRate")]
         public ulong? MetaVideoRate{ get; set; }
 
         /// <summary>
         /// metadata 中的音频码率，单位: kbps。
         /// </summary>
-        [JsonProperty("MetaAudioRate")]
+        [Newtonsoft.Json.JsonProperty("MetaAudioRate")]
         public ulong? MetaAudioRate{ get; set; }
 
         /// <summary>
         /// metadata 中的帧率。
         /// </summary>
-        [JsonProperty("MateFps")]
+        [Newtonsoft.Json.JsonProperty("MateFps")]
         public ulong? MateFps{ get; set; }
 
         /// <summary>
         /// 推流参数
         /// </summary>
-        [JsonProperty("StreamParam")]
+        [Newtonsoft.Json.JsonProperty("StreamParam")]
         public string StreamParam{ get; set; }
 
         /// <summary>
         /// 带宽，单位Mbps。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public float? Bandwidth{ get; set; }
 
         /// <summary>
         /// 流量，单位MB。
         /// </summary>
-        [JsonProperty("Flux")]
+        [Newtonsoft.Json.JsonProperty("Flux")]
         public float? Flux{ get; set; }
 
         /// <summary>
         /// 推流服务端 IP。
         /// </summary>
-        [JsonProperty("ServerIp")]
+        [Newtonsoft.Json.JsonProperty("ServerIp")]
         public string ServerIp{ get; set; }
 
         /// <summary>
         /// 关键帧间隔 GOP ，单位：ms。
         /// </summary>
-        [JsonProperty("GopSize")]
+        [Newtonsoft.Json.JsonProperty("GopSize")]
         public long? GopSize{ get; set; }
 
 

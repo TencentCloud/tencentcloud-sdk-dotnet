@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAnalysisSpaceRequest : AbstractModel
+    public class GetAnalysisSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分析空间唯一标识。可通过 CreateAnalysisSpace 的返回值、ListAnalysisSpaces 列表项或 GetAnalysisSpace 返回值获取。</p>
         /// </summary>
-        [JsonProperty("AnalysisSpaceId")]
+        [Newtonsoft.Json.JsonProperty("AnalysisSpaceId")]
         public string AnalysisSpaceId{ get; set; }
 
         /// <summary>
         /// <p>工作空间 ID。可从当前 DataBuddy 工作空间上下文获取。</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
 

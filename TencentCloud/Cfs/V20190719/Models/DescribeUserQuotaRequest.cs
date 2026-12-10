@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserQuotaRequest : AbstractModel
+    public class DescribeUserQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统 ID,通过[查询文件系统列表](https://cloud.tencent.com/document/api/582/38170)获取
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Cfs.V20190719.Models
         /// UserType - Array of String - 是否必填：否 -（过滤条件）按配额类型过滤。(Uid|Gid|Dir，分别对应用户，用户组，目录 )
         /// UserId- Array of String - 是否必填：否 -（过滤条件）按用户id过滤。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset 分页码，默认值0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Limit 页面大小，可填范围为大于0的整数，默认值是10
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

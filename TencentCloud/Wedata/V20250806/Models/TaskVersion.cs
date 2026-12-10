@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskVersion : AbstractModel
+    public class TaskVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>保存时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>版本号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionNum")]
+        [Newtonsoft.Json.JsonProperty("VersionNum")]
         public string VersionNum{ get; set; }
 
         /// <summary>
         /// <p>创建人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// <p>保存版本id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// <p>版本描述信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionRemark")]
+        [Newtonsoft.Json.JsonProperty("VersionRemark")]
         public string VersionRemark{ get; set; }
 
         /// <summary>
         /// <p>审批状态（只有提交版本有）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveStatus")]
+        [Newtonsoft.Json.JsonProperty("ApproveStatus")]
         public string ApproveStatus{ get; set; }
 
         /// <summary>
         /// <p>生产状态（只有提交版本有）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>审批人（只有提交版本有）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveUserUin")]
+        [Newtonsoft.Json.JsonProperty("ApproveUserUin")]
         public string ApproveUserUin{ get; set; }
 
         /// <summary>
         /// <p>是否为使用版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsedVersion")]
+        [Newtonsoft.Json.JsonProperty("UsedVersion")]
         public bool? UsedVersion{ get; set; }
 
 

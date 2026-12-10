@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMigrateCheckJobRequest : AbstractModel
+    public class CreateMigrateCheckJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据迁移任务ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

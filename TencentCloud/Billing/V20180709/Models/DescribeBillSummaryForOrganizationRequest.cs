@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBillSummaryForOrganizationRequest : AbstractModel
+    public class DescribeBillSummaryForOrganizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账单月份，格式为2023-04</p>
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// <p>账单维度类型，枚举值如下：business、project、region、payMode、tag</p>
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// <p>标签键，GroupType=tag获取标签维度账单时传</p>
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string[] TagKey{ get; set; }
 
 

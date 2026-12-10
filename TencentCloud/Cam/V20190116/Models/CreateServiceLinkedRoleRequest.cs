@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateServiceLinkedRoleRequest : AbstractModel
+    public class CreateServiceLinkedRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 填写此角色的腾讯云服务载体，具体可查询文档（角色载体）字段
         /// https://cloud.tencent.com/document/product/598/85165
         /// </summary>
-        [JsonProperty("QCSServiceName")]
+        [Newtonsoft.Json.JsonProperty("QCSServiceName")]
         public string[] QCSServiceName{ get; set; }
 
         /// <summary>
         /// 自定义后缀，根据您提供的字符串，与服务提供的前缀组合在一起以形成完整的角色名称。
         /// </summary>
-        [JsonProperty("CustomSuffix")]
+        [Newtonsoft.Json.JsonProperty("CustomSuffix")]
         public string CustomSuffix{ get; set; }
 
         /// <summary>
         /// 角色说明。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 角色绑定标签。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public RoleTags[] Tags{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineEffectHost : AbstractModel
+    public class BaselineEffectHost : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通过项
         /// </summary>
-        [JsonProperty("PassCount")]
+        [Newtonsoft.Json.JsonProperty("PassCount")]
         public ulong? PassCount{ get; set; }
 
         /// <summary>
         /// 风险项
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public ulong? FailCount{ get; set; }
 
         /// <summary>
         /// 首次检测事件
         /// </summary>
-        [JsonProperty("FirstScanTime")]
+        [Newtonsoft.Json.JsonProperty("FirstScanTime")]
         public string FirstScanTime{ get; set; }
 
         /// <summary>
         /// 最后检测时间
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// 风险项处理状态状态：0-未通过，1-通过
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 主机Quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 主机IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 主机别名
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// 主机Uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 检测中状态
         /// </summary>
-        [JsonProperty("MaxStatus")]
+        [Newtonsoft.Json.JsonProperty("MaxStatus")]
         public ulong? MaxStatus{ get; set; }
 
 

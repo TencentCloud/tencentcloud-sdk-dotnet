@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBgpInstanceRequest : AbstractModel
+    public class CreateBgpInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 付费类型：付费模式：PREPAID 预付费 POSTPAID_BY_MONTH 后付费
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// 高防包类型：高防包类型，Enterprise(企业版) Standard(标准版) StandardPlus(标准版2.0)
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// 购买高防包的数量，一次购买数量不超过10
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
         /// { "Period": 3, "RenewFlag": "NOTIFY_AND_AUTO_RENEW" }
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
         /// { "Region": "ap-guangzhou", "ProtectIpCount": 1, "BasicProtectBandwidth": 300, "Bandwidth": 100, "ElasticProtectLimit": 0, "ElasticBandwidthFlag": true }
         /// </summary>
-        [JsonProperty("EnterprisePackageConfig")]
+        [Newtonsoft.Json.JsonProperty("EnterprisePackageConfig")]
         public EnterprisePackageConfig EnterprisePackageConfig{ get; set; }
 
         /// <summary>
         /// { "Region": "ap-guangzhou", "ProtectIpCount": 1, "BasicProtectBandwidth": 300, "Bandwidth": 100, "ElasticProtectLimit": 0, "ElasticBandwidthFlag": true }
         /// </summary>
-        [JsonProperty("StandardPackageConfig")]
+        [Newtonsoft.Json.JsonProperty("StandardPackageConfig")]
         public StandardPackageConfig StandardPackageConfig{ get; set; }
 
         /// <summary>
         /// { "Region": "ap-guangzhou", "ProtectCount": "TWO_TIMES", "ProtectIpCount": 1, "Bandwidth": 100, "ElasticBandwidthFlag": true }
         /// </summary>
-        [JsonProperty("StandardPlusPackageConfig")]
+        [Newtonsoft.Json.JsonProperty("StandardPlusPackageConfig")]
         public StandardPlusPackageConfig StandardPlusPackageConfig{ get; set; }
 
         /// <summary>
         /// [ { "TagKey": "beal-test",                 "TagValue": "beal-test"               }             ]
         /// </summary>
-        [JsonProperty("TagInfoList")]
+        [Newtonsoft.Json.JsonProperty("TagInfoList")]
         public TagInfo[] TagInfoList{ get; set; }
 
         /// <summary>
         /// 默认为false,true表示只进行参数校验，不进行实际购买
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

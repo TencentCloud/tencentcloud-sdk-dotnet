@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupScheduleInfo : AbstractModel
+    public class BackupScheduleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>迁移类型：<br>1-远端集群迁移；2-COS迁移</p>
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public long? BackupType{ get; set; }
 
         /// <summary>
         /// <p>当前任务现存实例数</p>
         /// </summary>
-        [JsonProperty("ExistCount")]
+        [Newtonsoft.Json.JsonProperty("ExistCount")]
         public long? ExistCount{ get; set; }
 
         /// <summary>
         /// <p>cos信息</p>
         /// </summary>
-        [JsonProperty("CosSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("CosSourceInfo")]
         public string CosSourceInfo{ get; set; }
 
         /// <summary>
         /// <p>doris信息</p>
         /// </summary>
-        [JsonProperty("DorisSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("DorisSourceInfo")]
         public string DorisSourceInfo{ get; set; }
 
         /// <summary>
         /// <p>恢复类型</p>
         /// </summary>
-        [JsonProperty("RestoreType")]
+        [Newtonsoft.Json.JsonProperty("RestoreType")]
         public long? RestoreType{ get; set; }
 
         /// <summary>
         /// <p>快照保留策略</p>
         /// </summary>
-        [JsonProperty("SnapshotRemainPolicy")]
+        [Newtonsoft.Json.JsonProperty("SnapshotRemainPolicy")]
         public SnapshotRemainPolicy SnapshotRemainPolicy{ get; set; }
 
         /// <summary>
         /// <p>远程备份地域</p>
         /// </summary>
-        [JsonProperty("DataRemoteRegion")]
+        [Newtonsoft.Json.JsonProperty("DataRemoteRegion")]
         public string DataRemoteRegion{ get; set; }
 
         /// <summary>
         /// <p>是否在宽限期内</p>
         /// </summary>
-        [JsonProperty("IsWithinGracePeriod")]
+        [Newtonsoft.Json.JsonProperty("IsWithinGracePeriod")]
         public bool? IsWithinGracePeriod{ get; set; }
 
         /// <summary>
         /// <p>宽限期（天数）</p>
         /// </summary>
-        [JsonProperty("GracePeriod")]
+        [Newtonsoft.Json.JsonProperty("GracePeriod")]
         public long? GracePeriod{ get; set; }
 
         /// <summary>
         /// <p>宽限开始时间</p>
         /// </summary>
-        [JsonProperty("GraceStartTime")]
+        [Newtonsoft.Json.JsonProperty("GraceStartTime")]
         public string GraceStartTime{ get; set; }
 
         /// <summary>
         /// <p>托管桶类型：standard-标准，多可用区-MAZ</p>
         /// </summary>
-        [JsonProperty("BucketType")]
+        [Newtonsoft.Json.JsonProperty("BucketType")]
         public string BucketType{ get; set; }
 
         /// <summary>
         /// <p>是否开启安全锁：0-未开启，1-已开启</p>
         /// </summary>
-        [JsonProperty("EnableSecurityLock")]
+        [Newtonsoft.Json.JsonProperty("EnableSecurityLock")]
         public ulong? EnableSecurityLock{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>实例状态</p>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>实例状态描述</p>
         /// </summary>
-        [JsonProperty("InstanceStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatusDesc")]
         public string InstanceStatusDesc{ get; set; }
 
         /// <summary>
         /// <p>桶加密状态信息</p>
         /// </summary>
-        [JsonProperty("BucketEncryption")]
+        [Newtonsoft.Json.JsonProperty("BucketEncryption")]
         public BucketEncryptionInfo BucketEncryption{ get; set; }
 
 

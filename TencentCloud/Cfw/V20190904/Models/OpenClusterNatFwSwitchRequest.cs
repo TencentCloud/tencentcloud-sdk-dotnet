@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenClusterNatFwSwitchRequest : AbstractModel
+    public class OpenClusterNatFwSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>NAT CCN防火墙开关配置</p>
         /// </summary>
-        [JsonProperty("NatCcnSwitch")]
+        [Newtonsoft.Json.JsonProperty("NatCcnSwitch")]
         public NatCcnSwitchConfig NatCcnSwitch{ get; set; }
 
 

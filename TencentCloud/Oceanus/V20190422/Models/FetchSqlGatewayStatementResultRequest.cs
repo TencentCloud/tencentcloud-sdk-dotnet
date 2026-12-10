@@ -17,36 +17,40 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FetchSqlGatewayStatementResultRequest : AbstractModel
+    public class FetchSqlGatewayStatementResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 集群ID
+        /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
-        /// Sql Gateway会话ID
+        /// <p>Sql Gateway会话ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
-        /// sql的查询id
+        /// <p>sql的查询id</p>
         /// </summary>
-        [JsonProperty("OperationHandleId")]
+        [Newtonsoft.Json.JsonProperty("OperationHandleId")]
         public string OperationHandleId{ get; set; }
 
         /// <summary>
-        /// 下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递
+        /// <p>下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递</p>
         /// </summary>
-        [JsonProperty("ResultUri")]
+        [Newtonsoft.Json.JsonProperty("ResultUri")]
         public string ResultUri{ get; set; }
+
+        /// <summary>
+        /// <p>flink version</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FlinkVersion")]
+        public string FlinkVersion{ get; set; }
 
 
         /// <summary>
@@ -58,6 +62,7 @@ namespace TencentCloud.Oceanus.V20190422.Models
             this.SetParamSimple(map, prefix + "SessionId", this.SessionId);
             this.SetParamSimple(map, prefix + "OperationHandleId", this.OperationHandleId);
             this.SetParamSimple(map, prefix + "ResultUri", this.ResultUri);
+            this.SetParamSimple(map, prefix + "FlinkVersion", this.FlinkVersion);
         }
     }
 }

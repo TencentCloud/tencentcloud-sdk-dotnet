@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListRabbitMQServerlessInstancesRequest : AbstractModel
+    public class ListRabbitMQServerlessInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤条件
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 翻页大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 翻页的起始索引值
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

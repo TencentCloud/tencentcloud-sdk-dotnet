@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LivePackageInfo : AbstractModel
+    public class LivePackageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 包 ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 注意：当为流量包时单位为字节。
         /// 当为转码包时单位为分钟。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 当为转码包时单位为分钟。
         /// 当为连麦包时单位为小时。
         /// </summary>
-        [JsonProperty("Used")]
+        [Newtonsoft.Json.JsonProperty("Used")]
         public long? Used{ get; set; }
 
         /// <summary>
@@ -53,21 +51,21 @@ namespace TencentCloud.Live.V20180801.Models
         /// 当为转码包时单位为分钟。
         /// 当为连麦包时单位为小时。
         /// </summary>
-        [JsonProperty("Left")]
+        [Newtonsoft.Json.JsonProperty("Left")]
         public long? Left{ get; set; }
 
         /// <summary>
         /// 购买时间。
         /// 注：此字段为北京时间（UTC+8时区）。
         /// </summary>
-        [JsonProperty("BuyTime")]
+        [Newtonsoft.Json.JsonProperty("BuyTime")]
         public string BuyTime{ get; set; }
 
         /// <summary>
         /// 过期时间。
         /// 注：此字段为北京时间（UTC+8时区）。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2: 极速高清包。
         /// 3: 连麦包。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
@@ -89,14 +87,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// 4: 已耗尽。
         /// 5: 已退款
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 是否自动续购。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WillRenew")]
+        [Newtonsoft.Json.JsonProperty("WillRenew")]
         public long? WillRenew{ get; set; }
 
         /// <summary>
@@ -106,7 +104,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// <0  : 续购失败。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RenewalResult")]
+        [Newtonsoft.Json.JsonProperty("RenewalResult")]
         public long? RenewalResult{ get; set; }
 
 

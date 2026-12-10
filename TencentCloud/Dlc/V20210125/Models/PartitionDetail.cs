@@ -17,120 +17,118 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PartitionDetail : AbstractModel
+    public class PartitionDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分区编码</p>
         /// </summary>
-        [JsonProperty("PartitionCode")]
+        [Newtonsoft.Json.JsonProperty("PartitionCode")]
         public string PartitionCode{ get; set; }
 
         /// <summary>
         /// <p>分区名称</p>
         /// </summary>
-        [JsonProperty("PartitionName")]
+        [Newtonsoft.Json.JsonProperty("PartitionName")]
         public string PartitionName{ get; set; }
 
         /// <summary>
         /// <p>分区描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public long? Region{ get; set; }
 
         /// <summary>
         /// <p>产品信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductInfo")]
+        [Newtonsoft.Json.JsonProperty("ProductInfo")]
         public string ProductInfo{ get; set; }
 
         /// <summary>
         /// <p>资源池编码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourcePoolCode")]
+        [Newtonsoft.Json.JsonProperty("ResourcePoolCode")]
         public string ResourcePoolCode{ get; set; }
 
         /// <summary>
         /// <p>资源配额列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceQuota")]
+        [Newtonsoft.Json.JsonProperty("ResourceQuota")]
         public ResourceQuota[] ResourceQuota{ get; set; }
 
         /// <summary>
         /// <p>各计费项的单 worker/executor 最大可调度资源量列表，用于约束提交作业时可申请的规格上限；仅包含分区已有的非 GPU 计费项，无可返回项时为空数组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchedulableLimitList")]
+        [Newtonsoft.Json.JsonProperty("SchedulableLimitList")]
         public SchedulableLimit[] SchedulableLimitList{ get; set; }
 
         /// <summary>
         /// <p>付费模式</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// <p>续费标志</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>调度器类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p><p>参数格式：yyyy-MM-dd hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p><p>参数格式：yyyy-MM-dd hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("IsolatedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTimestamp")]
         public string IsolatedTimestamp{ get; set; }
 
         /// <summary>
         /// <p>资源已绑定的标签列表，由标签平台 GetResources 接口实时查询得到</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public CloudTag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>资源池形态：SYSTEM（系统）/ USER（用户）/ EXTERNAL_TKE（纳管外部 TKE 集群）</p>
         /// </summary>
-        [JsonProperty("ResourcePoolKind")]
+        [Newtonsoft.Json.JsonProperty("ResourcePoolKind")]
         public string ResourcePoolKind{ get; set; }
 
         /// <summary>
         /// <p>纳管外部集群的原始 ID（例如 EMR 实例 ID emr-xxx），仅 EXTERNAL_TKE 等纳管场景有值</p>
         /// </summary>
-        [JsonProperty("ExternalClusterId")]
+        [Newtonsoft.Json.JsonProperty("ExternalClusterId")]
         public string ExternalClusterId{ get; set; }
 
 

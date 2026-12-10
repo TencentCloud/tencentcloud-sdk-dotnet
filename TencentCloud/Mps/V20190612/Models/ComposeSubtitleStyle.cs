@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeSubtitleStyle : AbstractModel
+    public class ComposeSubtitleStyle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>当字符串以 px 结尾，表示单位为像素，如 100px 表示为100像素。</li>
         /// 默认为 FontSize 大小。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>当字符串以 px 结尾，表示单位为像素，如 100px 表示为100像素。</li>
         /// 默认：0px
         /// </summary>
-        [JsonProperty("MarginBottom")]
+        [Newtonsoft.Json.JsonProperty("MarginBottom")]
         public string MarginBottom{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>SimHei：黑体（默认）。</li>
         /// <li>SimSun：宋体。</li>
         /// </summary>
-        [JsonProperty("FontType")]
+        [Newtonsoft.Json.JsonProperty("FontType")]
         public string FontType{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>当字符串以 px 结尾，表示单位为像素，如 100px 表示为100像素。</li>
         /// 默认：2%
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public string FontSize{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0：否（默认）。</li>
         /// <li>1：是。</li>
         /// </summary>
-        [JsonProperty("FontBold")]
+        [Newtonsoft.Json.JsonProperty("FontBold")]
         public long? FontBold{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0：否（默认）。</li>
         /// <li>1：是。</li>
         /// </summary>
-        [JsonProperty("FontItalic")]
+        [Newtonsoft.Json.JsonProperty("FontItalic")]
         public long? FontItalic{ get; set; }
 
         /// <summary>
@@ -80,7 +78,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认值：0x000000FF（黑色）。  
         /// 注意：其中 AA 部分指的是透明度，为可选。
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
@@ -89,7 +87,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Left：左对齐。</li>
         /// <li>Right：右对齐。</li>
         /// </summary>
-        [JsonProperty("FontAlign")]
+        [Newtonsoft.Json.JsonProperty("FontAlign")]
         public string FontAlign{ get; set; }
 
         /// <summary>
@@ -100,7 +98,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>当字符串以 % 结尾，表示为画布宽度的百分比大小，如 10% 表示为画布宽度的 10%。</li>
         /// <li>当字符串以 px 结尾，表示单位为像素，如 100px 表示为100像素。</li>
         /// </summary>
-        [JsonProperty("FontAlignMargin")]
+        [Newtonsoft.Json.JsonProperty("FontAlignMargin")]
         public string FontAlignMargin{ get; set; }
 
         /// <summary>
@@ -109,20 +107,20 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>当字符串以 px 结尾，表示单位为像素，如 100px 表示为100像素。</li>
         /// 默认： 0，表示不需要边框。
         /// </summary>
-        [JsonProperty("BorderWidth")]
+        [Newtonsoft.Json.JsonProperty("BorderWidth")]
         public string BorderWidth{ get; set; }
 
         /// <summary>
         /// 边框颜色，当 BorderWidth 不为 0 时生效，其值格式和 FontColor 一致。
         /// </summary>
-        [JsonProperty("BorderColor")]
+        [Newtonsoft.Json.JsonProperty("BorderColor")]
         public string BorderColor{ get; set; }
 
         /// <summary>
         /// 文字底色，其值格式和 FontColor 一致。  
         /// 默认为空， 表示不使用底色。
         /// </summary>
-        [JsonProperty("BottomColor")]
+        [Newtonsoft.Json.JsonProperty("BottomColor")]
         public string BottomColor{ get; set; }
 
 

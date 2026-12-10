@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Promotion : AbstractModel
+    public class Promotion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>营销活动ID</p>
         /// </summary>
-        [JsonProperty("PromotionId")]
+        [Newtonsoft.Json.JsonProperty("PromotionId")]
         public string PromotionId{ get; set; }
 
         /// <summary>
         /// <p>营销活动名称</p>
         /// </summary>
-        [JsonProperty("PromotionName")]
+        [Newtonsoft.Json.JsonProperty("PromotionName")]
         public string PromotionName{ get; set; }
 
         /// <summary>
         /// <p>营销活动描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// <p>邀请人ID</p>
+        /// <p>邀请人ID。客户系统中的用户ID。</p>
         /// </summary>
-        [JsonProperty("InviterUserId")]
+        [Newtonsoft.Json.JsonProperty("InviterUserId")]
         public string InviterUserId{ get; set; }
 
         /// <summary>
         /// <p>优惠券</p>
         /// </summary>
-        [JsonProperty("Coupon")]
+        [Newtonsoft.Json.JsonProperty("Coupon")]
         public Coupon Coupon{ get; set; }
 
         /// <summary>
         /// <p>积分</p>
         /// </summary>
-        [JsonProperty("CreditPoint")]
+        [Newtonsoft.Json.JsonProperty("CreditPoint")]
         public CreditPoint CreditPoint{ get; set; }
 
 

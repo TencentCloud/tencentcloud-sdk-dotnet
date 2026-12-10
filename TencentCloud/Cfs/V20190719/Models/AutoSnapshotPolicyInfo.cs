@@ -17,115 +17,113 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoSnapshotPolicyInfo : AbstractModel
+    public class AutoSnapshotPolicyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 快照策略ID
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyId")]
         public string AutoSnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// 快照策略名称
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 快照策略创建时间
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 关联的文件系统个数
         /// </summary>
-        [JsonProperty("FileSystemNums")]
+        [Newtonsoft.Json.JsonProperty("FileSystemNums")]
         public ulong? FileSystemNums{ get; set; }
 
         /// <summary>
         /// 快照定期备份在一星期哪一天，该参数与DayOfMonth,IntervalDays互斥
         /// </summary>
-        [JsonProperty("DayOfWeek")]
+        [Newtonsoft.Json.JsonProperty("DayOfWeek")]
         public string DayOfWeek{ get; set; }
 
         /// <summary>
         /// 快照定期备份在一天的哪一小时
         /// </summary>
-        [JsonProperty("Hour")]
+        [Newtonsoft.Json.JsonProperty("Hour")]
         public string Hour{ get; set; }
 
         /// <summary>
         /// 是否激活定期快照功能,1代表已激活，0代表未激活
         /// </summary>
-        [JsonProperty("IsActivated")]
+        [Newtonsoft.Json.JsonProperty("IsActivated")]
         public ulong? IsActivated{ get; set; }
 
         /// <summary>
         /// 下一次触发快照时间
         /// </summary>
-        [JsonProperty("NextActiveTime")]
+        [Newtonsoft.Json.JsonProperty("NextActiveTime")]
         public string NextActiveTime{ get; set; }
 
         /// <summary>
         /// 快照策略状态，available代表快照策略状态正常。这里只有一种状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 账号ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 保留时间
         /// </summary>
-        [JsonProperty("AliveDays")]
+        [Newtonsoft.Json.JsonProperty("AliveDays")]
         public ulong? AliveDays{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 文件系统信息
         /// </summary>
-        [JsonProperty("FileSystems")]
+        [Newtonsoft.Json.JsonProperty("FileSystems")]
         public FileSystemByPolicy[] FileSystems{ get; set; }
 
         /// <summary>
         /// 快照定期备份在一个月的某个时间；该参数与DayOfWeek,IntervalDays互斥
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DayOfMonth")]
+        [Newtonsoft.Json.JsonProperty("DayOfMonth")]
         public string DayOfMonth{ get; set; }
 
         /// <summary>
         /// 快照定期间隔天数，1-365 天；该参数与DayOfMonth,DayOfWeek互斥
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntervalDays")]
+        [Newtonsoft.Json.JsonProperty("IntervalDays")]
         public ulong? IntervalDays{ get; set; }
 
         /// <summary>
         /// 跨地域复制的快照保留时间，单位天
         /// </summary>
-        [JsonProperty("CrossRegionsAliveDays")]
+        [Newtonsoft.Json.JsonProperty("CrossRegionsAliveDays")]
         public ulong? CrossRegionsAliveDays{ get; set; }
 
         /// <summary>
         /// 快照策略标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
 

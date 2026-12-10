@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBlockIgnoreListResponse : AbstractModel
+    public class DescribeBlockIgnoreListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列表数据
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public BlockIgnoreRule[] Data{ get; set; }
 
         /// <summary>
         /// 查询结果总数，用于分页
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 状态值，0：查询成功，非0：查询失败
         /// </summary>
-        [JsonProperty("ReturnCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public long? ReturnCode{ get; set; }
 
         /// <summary>
         /// 状态信息，success：查询成功，fail：查询失败
         /// </summary>
-        [JsonProperty("ReturnMsg")]
+        [Newtonsoft.Json.JsonProperty("ReturnMsg")]
         public string ReturnMsg{ get; set; }
 
         /// <summary>
         /// 安全事件来源下拉框
         /// </summary>
-        [JsonProperty("SourceList")]
+        [Newtonsoft.Json.JsonProperty("SourceList")]
         public string[] SourceList{ get; set; }
 
         /// <summary>
         /// 对应规则类型的数量，示例：[0,122,30,55,12,232,0]，封禁0个，IP地址122个，域名30个，威胁情报55个，资产实例12个，自定义策略232个，入侵防御规则0个
         /// </summary>
-        [JsonProperty("RuleTypeDataList")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeDataList")]
         public long?[] RuleTypeDataList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineHostAsset : AbstractModel
+    public class BaselineHostAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云主机实例 ID，格式形如 ins-instanceid。</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>主机唯一标识 QUUID。</p>
         /// </summary>
-        [JsonProperty("QUUID")]
+        [Newtonsoft.Json.JsonProperty("QUUID")]
         public string QUUID{ get; set; }
 
         /// <summary>
         /// <p>主机 Agent 上报的 UUID。</p>
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
         /// <p>主机公网 IP。</p>
         /// </summary>
-        [JsonProperty("PublicIP")]
+        [Newtonsoft.Json.JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
         /// <p>主机内网 IP。</p>
         /// </summary>
-        [JsonProperty("PrivateIP")]
+        [Newtonsoft.Json.JsonProperty("PrivateIP")]
         public string PrivateIP{ get; set; }
 
         /// <summary>
         /// <p>CWP Agent 状态。取值：</p><ul><li>ONLINE：在线</li><li>OFFLINE：离线</li><li>UNINSTALLED：未安装</li></ul>
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// <p>云主机实例运行状态。取值：</p><ul><li>RUNNING：运行中</li><li>STOPPED：已停止</li><li>UNKNOWN：未知</li></ul>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>主机名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>主机所属租户 Appid。</p>
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// <p>CSIP 内部资产标签列表。</p>
         /// </summary>
-        [JsonProperty("TagItem")]
+        [Newtonsoft.Json.JsonProperty("TagItem")]
         public MiniTagItem[] TagItem{ get; set; }
 
         /// <summary>
         /// <p>云上原生资产标签（Tag）列表。</p>
         /// </summary>
-        [JsonProperty("CloudTag")]
+        [Newtonsoft.Json.JsonProperty("CloudTag")]
         public Tag[] CloudTag{ get; set; }
 
         /// <summary>
         /// <p>主机所在地域信息。</p>
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
         /// <summary>
         /// <p>主机操作系统信息（含发行版与版本号）。</p>
         /// </summary>
-        [JsonProperty("OsInfo")]
+        [Newtonsoft.Json.JsonProperty("OsInfo")]
         public string OsInfo{ get; set; }
 
         /// <summary>
         /// <p>主机防护版本。取值：NONE（未防护）、BASIC（基础版）、PRO（专业版）、ULTIMATE（旗舰版）、PRO_LH（轻量版）。</p>
         /// </summary>
-        [JsonProperty("ProtectVersion")]
+        [Newtonsoft.Json.JsonProperty("ProtectVersion")]
         public string ProtectVersion{ get; set; }
 
 

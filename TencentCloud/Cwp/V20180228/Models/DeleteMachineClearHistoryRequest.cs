@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMachineClearHistoryRequest : AbstractModel
+    public class DeleteMachineClearHistoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要删除的记录id值,最大长度100个</p>
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
 

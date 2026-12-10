@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileNode : AbstractModel
+    public class FileNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前节点</p>
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public FileMeta Node{ get; set; }
 
         /// <summary>
         /// <p>父节点</p>
         /// </summary>
-        [JsonProperty("Parent")]
+        [Newtonsoft.Json.JsonProperty("Parent")]
         public FileMeta Parent{ get; set; }
 
         /// <summary>
         /// <p>创建人</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public UserInfo Creator{ get; set; }
 
         /// <summary>
         /// <p>拥有者</p>
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public UserInfo Owner{ get; set; }
 
         /// <summary>
         /// <p>节点类型</p>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>原始路径</p>
         /// </summary>
-        [JsonProperty("OriginPath")]
+        [Newtonsoft.Json.JsonProperty("OriginPath")]
         public string OriginPath{ get; set; }
 
         /// <summary>
         /// <p>回收时间</p>
         /// </summary>
-        [JsonProperty("DeleteTime")]
+        [Newtonsoft.Json.JsonProperty("DeleteTime")]
         public string DeleteTime{ get; set; }
 
         /// <summary>
         /// <p>文件git配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GitConfig")]
+        [Newtonsoft.Json.JsonProperty("GitConfig")]
         public GitRepoConfig GitConfig{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClassifiedReports : AbstractModel
+    public class ClassifiedReports : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 报告类型
         /// </summary>
-        [JsonProperty("ReportType")]
+        [Newtonsoft.Json.JsonProperty("ReportType")]
         public string ReportType{ get; set; }
 
         /// <summary>
         /// 文件列表
         /// </summary>
-        [JsonProperty("FileList")]
+        [Newtonsoft.Json.JsonProperty("FileList")]
         public string[] FileList{ get; set; }
 
 

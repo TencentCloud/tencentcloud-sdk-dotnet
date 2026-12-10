@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ISPTypeItem : AbstractModel
+    public class ISPTypeItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IPv6 Cidr所属运营商类型，支持的类型有 'CMCC'-中国移动, 'CTCC'-中国电信, 'CUCC'-中国联调。作为入参数时为必选。
         /// </summary>
-        [JsonProperty("ISPType")]
+        [Newtonsoft.Json.JsonProperty("ISPType")]
         public string ISPType{ get; set; }
 
         /// <summary>
         /// 申请IPv6 Cidr Block的个数。作为入参数时为必选。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
 

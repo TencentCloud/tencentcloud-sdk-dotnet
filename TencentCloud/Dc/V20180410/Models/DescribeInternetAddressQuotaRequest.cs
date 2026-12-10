@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInternetAddressQuotaRequest : AbstractModel
+    public class DescribeInternetAddressQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
 

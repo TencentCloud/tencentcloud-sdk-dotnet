@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterTargetsWithClassicalLBRequest : AbstractModel
+    public class RegisterTargetsWithClassicalLBRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 后端服务信息。
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public ClassicalTargetInfo[] Targets{ get; set; }
 
 

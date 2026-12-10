@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PortOverride : AbstractModel
+    public class PortOverride : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听端口。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ListenerPort")]
+        [Newtonsoft.Json.JsonProperty("ListenerPort")]
         public ulong? ListenerPort{ get; set; }
 
         /// <summary>
         /// 映射端口。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndpointPort")]
+        [Newtonsoft.Json.JsonProperty("EndpointPort")]
         public ulong? EndpointPort{ get; set; }
 
 

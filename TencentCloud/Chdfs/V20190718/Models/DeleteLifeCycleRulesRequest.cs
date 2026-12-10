@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Chdfs.V20190718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLifeCycleRulesRequest : AbstractModel
+    public class DeleteLifeCycleRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 多个生命周期规则ID，上限为10
         /// </summary>
-        [JsonProperty("LifeCycleRuleIds")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleRuleIds")]
         public ulong?[] LifeCycleRuleIds{ get; set; }
 
 

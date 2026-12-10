@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAclRequest : AbstractModel
+    public class CreateAclRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ckafka集群实例Id，可通过[DescribeInstances](https://cloud.tencent.com/document/product/597/40835)接口获取
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Acl资源类型，(2:TOPIC，3:GROUP，4:CLUSTER)
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public long? ResourceType{ get; set; }
 
         /// <summary>
         /// Acl操作方式，(2:ALL，3:READ，4:WRITE，5:CREATE，6:DELETE，7:ALTER，8:DESCRIBE，9:CLUSTER_ACTION，10:DESCRIBE_CONFIGS，11:ALTER_CONFIGS，12:IDEMPOTENT_WRITE)
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public long? Operation{ get; set; }
 
         /// <summary>
         /// 权限类型，(2:DENY，3:ALLOW)，当前ckafka支持ALLOW(相当于白名单)，其它用于后续兼容开源kafka的acl时使用
         /// </summary>
-        [JsonProperty("PermissionType")]
+        [Newtonsoft.Json.JsonProperty("PermissionType")]
         public long? PermissionType{ get; set; }
 
         /// <summary>
         /// 资源名称，和resourceType相关，如当resourceType为TOPIC时，则该字段表示topic名称，当resourceType为GROUP时，该字段表示group名称，当resourceType为CLUSTER时，该字段可为空。
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 默认为*，表示任何host都可以访问。支持填写IP或网段，支持“;”分隔。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 用户列表，默认为User:*，表示任何user都可以访问，当前用户只能是用户列表中包含的用户。传入时需要加 User: 前缀,如用户A则传入User:A。
         /// </summary>
-        [JsonProperty("Principal")]
+        [Newtonsoft.Json.JsonProperty("Principal")]
         public string Principal{ get; set; }
 
         /// <summary>
         /// 资源名称列表,Json字符串格式。ResourceName和resourceNameList只能指定其中一个。
         /// </summary>
-        [JsonProperty("ResourceNameList")]
+        [Newtonsoft.Json.JsonProperty("ResourceNameList")]
         public string ResourceNameList{ get; set; }
 
 

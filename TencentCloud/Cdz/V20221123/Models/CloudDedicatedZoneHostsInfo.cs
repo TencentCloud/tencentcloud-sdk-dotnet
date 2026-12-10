@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdz.V20221123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudDedicatedZoneHostsInfo : AbstractModel
+    public class CloudDedicatedZoneHostsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host的唯一标识uuid
         /// </summary>
-        [JsonProperty("HostUuid")]
+        [Newtonsoft.Json.JsonProperty("HostUuid")]
         public string HostUuid{ get; set; }
 
         /// <summary>
         /// 实例名称数组
         /// </summary>
-        [JsonProperty("InstancesInfo")]
+        [Newtonsoft.Json.JsonProperty("InstancesInfo")]
         public string[] InstancesInfo{ get; set; }
 
 

@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageDetailRow : AbstractModel
+    public class UsageDetailRow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>业务系统 ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>业务系统名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>业务系统状态</p>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public long? InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>应用名称</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>端类型</p>
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// <p>应用状态</p>
         /// </summary>
-        [JsonProperty("AppStatus")]
+        [Newtonsoft.Json.JsonProperty("AppStatus")]
         public long? AppStatus{ get; set; }
 
         /// <summary>
         /// <p>上报量</p>
         /// </summary>
-        [JsonProperty("ReportVolume")]
+        [Newtonsoft.Json.JsonProperty("ReportVolume")]
         public long? ReportVolume{ get; set; }
 
         /// <summary>
         /// <p>占当前结果集比例</p>
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public float? Percent{ get; set; }
 
         /// <summary>
         /// <p>行趋势</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ByDate")]
+        [Newtonsoft.Json.JsonProperty("ByDate")]
         public UsageTimePoint[] ByDate{ get; set; }
 
 

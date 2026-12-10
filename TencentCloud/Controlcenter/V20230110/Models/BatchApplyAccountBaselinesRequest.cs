@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Controlcenter.V20230110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchApplyAccountBaselinesRequest : AbstractModel
+    public class BatchApplyAccountBaselinesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成员账号uin，也是被应用基线的账号uin。
         /// </summary>
-        [JsonProperty("MemberUinList")]
+        [Newtonsoft.Json.JsonProperty("MemberUinList")]
         public long?[] MemberUinList{ get; set; }
 
         /// <summary>
         /// 基线项配置信息列表。
         /// </summary>
-        [JsonProperty("BaselineConfigItems")]
+        [Newtonsoft.Json.JsonProperty("BaselineConfigItems")]
         public BaselineConfigItem[] BaselineConfigItems{ get; set; }
 
 

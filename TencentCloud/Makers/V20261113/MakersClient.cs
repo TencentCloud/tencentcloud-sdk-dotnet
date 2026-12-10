@@ -18,25 +18,22 @@
 namespace TencentCloud.Makers.V20261113
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Makers.V20261113.Models;
 
-   public class MakersClient : AbstractClient{
+   public class MakersClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "makers.tencentcloudapi.com";
        private const string version = "2026-11-13";
-       private const string sdkVersion = "SDK_NET_3.0.1547";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public MakersClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public MakersClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,10 +44,31 @@ namespace TencentCloud.Makers.V20261113
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public MakersClient(Credential credential, string region, ClientProfile profile)
+        public MakersClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
+        }
+
+        /// <summary>
+        /// 把 READY 的库绑到同站点项目。下次部署按别名注入 {Alias}_URL、{Alias}_PUBLISHABLE_KEY、{Alias}_SECRET_KEY。别名缺省 MY_PG。
+        /// </summary>
+        /// <param name="req"><see cref="BindDatabaseRequest"/></param>
+        /// <returns><see cref="BindDatabaseResponse"/></returns>
+        public Task<BindDatabaseResponse> BindDatabase(BindDatabaseRequest req)
+        {
+            return InternalRequestAsync<BindDatabaseResponse>(req, "BindDatabase");
+        }
+
+        /// <summary>
+        /// 把 READY 的库绑到同站点项目。下次部署按别名注入 {Alias}_URL、{Alias}_PUBLISHABLE_KEY、{Alias}_SECRET_KEY。别名缺省 MY_PG。
+        /// </summary>
+        /// <param name="req"><see cref="BindDatabaseRequest"/></param>
+        /// <returns><see cref="BindDatabaseResponse"/></returns>
+        public BindDatabaseResponse BindDatabaseSync(BindDatabaseRequest req)
+        {
+            return InternalRequestAsync<BindDatabaseResponse>(req, "BindDatabase")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
         /// <summary>
@@ -92,6 +110,27 @@ namespace TencentCloud.Makers.V20261113
         public CancelDeploymentResponse CancelDeploymentSync(CancelDeploymentRequest req)
         {
             return InternalRequestAsync<CancelDeploymentResponse>(req, "CancelDeployment")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建平台托管 PostgreSQL。同步完成，成功时 Status 为 READY。库地域用 DatabaseRegion，不能用公共参数 Region。可选在就绪后绑定到项目。
+        /// </summary>
+        /// <param name="req"><see cref="CreateDatabaseRequest"/></param>
+        /// <returns><see cref="CreateDatabaseResponse"/></returns>
+        public Task<CreateDatabaseResponse> CreateDatabase(CreateDatabaseRequest req)
+        {
+            return InternalRequestAsync<CreateDatabaseResponse>(req, "CreateDatabase");
+        }
+
+        /// <summary>
+        /// 创建平台托管 PostgreSQL。同步完成，成功时 Status 为 READY。库地域用 DatabaseRegion，不能用公共参数 Region。可选在就绪后绑定到项目。
+        /// </summary>
+        /// <param name="req"><see cref="CreateDatabaseRequest"/></param>
+        /// <returns><see cref="CreateDatabaseResponse"/></returns>
+        public CreateDatabaseResponse CreateDatabaseSync(CreateDatabaseRequest req)
+        {
+            return InternalRequestAsync<CreateDatabaseResponse>(req, "CreateDatabase")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -180,6 +219,27 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// 删除平台托管 PostgreSQL。已经是 DELETED 时直接成功。MIGRATING 时拒绝。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteDatabaseRequest"/></param>
+        /// <returns><see cref="DeleteDatabaseResponse"/></returns>
+        public Task<DeleteDatabaseResponse> DeleteDatabase(DeleteDatabaseRequest req)
+        {
+            return InternalRequestAsync<DeleteDatabaseResponse>(req, "DeleteDatabase");
+        }
+
+        /// <summary>
+        /// 删除平台托管 PostgreSQL。已经是 DELETED 时直接成功。MIGRATING 时拒绝。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteDatabaseRequest"/></param>
+        /// <returns><see cref="DeleteDatabaseResponse"/></returns>
+        public DeleteDatabaseResponse DeleteDatabaseSync(DeleteDatabaseRequest req)
+        {
+            return InternalRequestAsync<DeleteDatabaseResponse>(req, "DeleteDatabase")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 删除项目。进行中的构建会阻止删除。
         /// </summary>
         /// <param name="req"><see cref="DeleteProjectRequest"/></param>
@@ -264,6 +324,90 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// 查询站点维度 Agent 调用、模型调用、错误率、平均耗时、Token 消耗 KPI 概览、时序图表及按项目分页明细。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentMetricsByZoneRequest"/></param>
+        /// <returns><see cref="DescribeAgentMetricsByZoneResponse"/></returns>
+        public Task<DescribeAgentMetricsByZoneResponse> DescribeAgentMetricsByZone(DescribeAgentMetricsByZoneRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentMetricsByZoneResponse>(req, "DescribeAgentMetricsByZone");
+        }
+
+        /// <summary>
+        /// 查询站点维度 Agent 调用、模型调用、错误率、平均耗时、Token 消耗 KPI 概览、时序图表及按项目分页明细。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentMetricsByZoneRequest"/></param>
+        /// <returns><see cref="DescribeAgentMetricsByZoneResponse"/></returns>
+        public DescribeAgentMetricsByZoneResponse DescribeAgentMetricsByZoneSync(DescribeAgentMetricsByZoneRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentMetricsByZoneResponse>(req, "DescribeAgentMetricsByZone")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询站点或指定项目下 Blob 的读写请求次数、上下行流量时序以及存储容量快照曲线。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBlobStatsRequest"/></param>
+        /// <returns><see cref="DescribeBlobStatsResponse"/></returns>
+        public Task<DescribeBlobStatsResponse> DescribeBlobStats(DescribeBlobStatsRequest req)
+        {
+            return InternalRequestAsync<DescribeBlobStatsResponse>(req, "DescribeBlobStats");
+        }
+
+        /// <summary>
+        /// 查询站点或指定项目下 Blob 的读写请求次数、上下行流量时序以及存储容量快照曲线。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBlobStatsRequest"/></param>
+        /// <returns><see cref="DescribeBlobStatsResponse"/></returns>
+        public DescribeBlobStatsResponse DescribeBlobStatsSync(DescribeBlobStatsRequest req)
+        {
+            return InternalRequestAsync<DescribeBlobStatsResponse>(req, "DescribeBlobStats")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询云函数或 Agent 的调用次数、执行时长、内存占用、资源使用量、状态码分布、错误率与路径 Top 时序数据。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudFunctionMetricsRequest"/></param>
+        /// <returns><see cref="DescribeCloudFunctionMetricsResponse"/></returns>
+        public Task<DescribeCloudFunctionMetricsResponse> DescribeCloudFunctionMetrics(DescribeCloudFunctionMetricsRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudFunctionMetricsResponse>(req, "DescribeCloudFunctionMetrics");
+        }
+
+        /// <summary>
+        /// 查询云函数或 Agent 的调用次数、执行时长、内存占用、资源使用量、状态码分布、错误率与路径 Top 时序数据。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudFunctionMetricsRequest"/></param>
+        /// <returns><see cref="DescribeCloudFunctionMetricsResponse"/></returns>
+        public DescribeCloudFunctionMetricsResponse DescribeCloudFunctionMetricsSync(DescribeCloudFunctionMetricsRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudFunctionMetricsResponse>(req, "DescribeCloudFunctionMetrics")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询指定时间范围内站点下各项目的云函数或 Agent 请求总数，按请求数倒序返回最多 1000 个项目。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudFunctionProjectRequestCountRequest"/></param>
+        /// <returns><see cref="DescribeCloudFunctionProjectRequestCountResponse"/></returns>
+        public Task<DescribeCloudFunctionProjectRequestCountResponse> DescribeCloudFunctionProjectRequestCount(DescribeCloudFunctionProjectRequestCountRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudFunctionProjectRequestCountResponse>(req, "DescribeCloudFunctionProjectRequestCount");
+        }
+
+        /// <summary>
+        /// 查询指定时间范围内站点下各项目的云函数或 Agent 请求总数，按请求数倒序返回最多 1000 个项目。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudFunctionProjectRequestCountRequest"/></param>
+        /// <returns><see cref="DescribeCloudFunctionProjectRequestCountResponse"/></returns>
+        public DescribeCloudFunctionProjectRequestCountResponse DescribeCloudFunctionProjectRequestCountSync(DescribeCloudFunctionProjectRequestCountRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudFunctionProjectRequestCountResponse>(req, "DescribeCloudFunctionProjectRequestCount")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 获取上传制品用的 COS 桶、地域、目标路径和临时密钥。
         /// </summary>
         /// <param name="req"><see cref="DescribeCosTempTokenRequest"/></param>
@@ -281,6 +425,111 @@ namespace TencentCloud.Makers.V20261113
         public DescribeCosTempTokenResponse DescribeCosTempTokenSync(DescribeCosTempTokenRequest req)
         {
             return InternalRequestAsync<DescribeCosTempTokenResponse>(req, "DescribeCosTempToken")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 列出某库已绑定的项目，按绑定时间降序。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseBindingsRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseBindingsResponse"/></returns>
+        public Task<DescribeDatabaseBindingsResponse> DescribeDatabaseBindings(DescribeDatabaseBindingsRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseBindingsResponse>(req, "DescribeDatabaseBindings");
+        }
+
+        /// <summary>
+        /// 列出某库已绑定的项目，按绑定时间降序。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseBindingsRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseBindingsResponse"/></returns>
+        public DescribeDatabaseBindingsResponse DescribeDatabaseBindingsSync(DescribeDatabaseBindingsRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseBindingsResponse>(req, "DescribeDatabaseBindings")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询单个平台托管 PostgreSQL。不存在或不属于当前账号时返回 InvalidParameter。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseDetailRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseDetailResponse"/></returns>
+        public Task<DescribeDatabaseDetailResponse> DescribeDatabaseDetail(DescribeDatabaseDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseDetailResponse>(req, "DescribeDatabaseDetail");
+        }
+
+        /// <summary>
+        /// 查询单个平台托管 PostgreSQL。不存在或不属于当前账号时返回 InvalidParameter。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseDetailRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseDetailResponse"/></returns>
+        public DescribeDatabaseDetailResponse DescribeDatabaseDetailSync(DescribeDatabaseDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseDetailResponse>(req, "DescribeDatabaseDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 列出 public 下的表和视图。库必须 READY。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseObjectsRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseObjectsResponse"/></returns>
+        public Task<DescribeDatabaseObjectsResponse> DescribeDatabaseObjects(DescribeDatabaseObjectsRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseObjectsResponse>(req, "DescribeDatabaseObjects");
+        }
+
+        /// <summary>
+        /// 列出 public 下的表和视图。库必须 READY。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseObjectsRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseObjectsResponse"/></returns>
+        public DescribeDatabaseObjectsResponse DescribeDatabaseObjectsSync(DescribeDatabaseObjectsRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseObjectsResponse>(req, "DescribeDatabaseObjects")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询账号库数配额。Used 按 AppId 统计未删除的库。Limit 由入参 Plan 决定，缺省 plan-free。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseQuotaRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseQuotaResponse"/></returns>
+        public Task<DescribeDatabaseQuotaResponse> DescribeDatabaseQuota(DescribeDatabaseQuotaRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseQuotaResponse>(req, "DescribeDatabaseQuota");
+        }
+
+        /// <summary>
+        /// 查询账号库数配额。Used 按 AppId 统计未删除的库。Limit 由入参 Plan 决定，缺省 plan-free。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseQuotaRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseQuotaResponse"/></returns>
+        public DescribeDatabaseQuotaResponse DescribeDatabaseQuotaSync(DescribeDatabaseQuotaRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseQuotaResponse>(req, "DescribeDatabaseQuota")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 列出该 AppId 下未删除的库，按创建时间降序。不传 PageSize 时返回全部。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabasesRequest"/></param>
+        /// <returns><see cref="DescribeDatabasesResponse"/></returns>
+        public Task<DescribeDatabasesResponse> DescribeDatabases(DescribeDatabasesRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabasesResponse>(req, "DescribeDatabases");
+        }
+
+        /// <summary>
+        /// 列出该 AppId 下未删除的库，按创建时间降序。不传 PageSize 时返回全部。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabasesRequest"/></param>
+        /// <returns><see cref="DescribeDatabasesResponse"/></returns>
+        public DescribeDatabasesResponse DescribeDatabasesSync(DescribeDatabasesRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabasesResponse>(req, "DescribeDatabases")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -348,6 +597,27 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// 列出某项目已绑定的库，按绑定时间降序。已删除的库不出现。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeProjectDatabasesRequest"/></param>
+        /// <returns><see cref="DescribeProjectDatabasesResponse"/></returns>
+        public Task<DescribeProjectDatabasesResponse> DescribeProjectDatabases(DescribeProjectDatabasesRequest req)
+        {
+            return InternalRequestAsync<DescribeProjectDatabasesResponse>(req, "DescribeProjectDatabases");
+        }
+
+        /// <summary>
+        /// 列出某项目已绑定的库，按绑定时间降序。已删除的库不出现。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeProjectDatabasesRequest"/></param>
+        /// <returns><see cref="DescribeProjectDatabasesResponse"/></returns>
+        public DescribeProjectDatabasesResponse DescribeProjectDatabasesSync(DescribeProjectDatabasesRequest req)
+        {
+            return InternalRequestAsync<DescribeProjectDatabasesResponse>(req, "DescribeProjectDatabases")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询项目环境变量。不传 Env 时返回全部作用域。
         /// </summary>
         /// <param name="req"><see cref="DescribeProjectEnvsRequest"/></param>
@@ -390,6 +660,69 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// 查询站点或项目下边缘函数的执行次数、CPU 耗时、挂钟耗时及分位时序数据。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTimingFunctionAnalysisDataRequest"/></param>
+        /// <returns><see cref="DescribeTimingFunctionAnalysisDataResponse"/></returns>
+        public Task<DescribeTimingFunctionAnalysisDataResponse> DescribeTimingFunctionAnalysisData(DescribeTimingFunctionAnalysisDataRequest req)
+        {
+            return InternalRequestAsync<DescribeTimingFunctionAnalysisDataResponse>(req, "DescribeTimingFunctionAnalysisData");
+        }
+
+        /// <summary>
+        /// 查询站点或项目下边缘函数的执行次数、CPU 耗时、挂钟耗时及分位时序数据。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTimingFunctionAnalysisDataRequest"/></param>
+        /// <returns><see cref="DescribeTimingFunctionAnalysisDataResponse"/></returns>
+        public DescribeTimingFunctionAnalysisDataResponse DescribeTimingFunctionAnalysisDataSync(DescribeTimingFunctionAnalysisDataRequest req)
+        {
+            return InternalRequestAsync<DescribeTimingFunctionAnalysisDataResponse>(req, "DescribeTimingFunctionAnalysisData")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询站点或项目下边缘函数总请求数、执行成功数与执行异常数三条时序曲线。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTimingFunctionRequestCountDataRequest"/></param>
+        /// <returns><see cref="DescribeTimingFunctionRequestCountDataResponse"/></returns>
+        public Task<DescribeTimingFunctionRequestCountDataResponse> DescribeTimingFunctionRequestCountData(DescribeTimingFunctionRequestCountDataRequest req)
+        {
+            return InternalRequestAsync<DescribeTimingFunctionRequestCountDataResponse>(req, "DescribeTimingFunctionRequestCountData");
+        }
+
+        /// <summary>
+        /// 查询站点或项目下边缘函数总请求数、执行成功数与执行异常数三条时序曲线。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTimingFunctionRequestCountDataRequest"/></param>
+        /// <returns><see cref="DescribeTimingFunctionRequestCountDataResponse"/></returns>
+        public DescribeTimingFunctionRequestCountDataResponse DescribeTimingFunctionRequestCountDataSync(DescribeTimingFunctionRequestCountDataRequest req)
+        {
+            return InternalRequestAsync<DescribeTimingFunctionRequestCountDataResponse>(req, "DescribeTimingFunctionRequestCountData")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询站点或指定项目下 1XX、2XX、3XX、4XX、5XX 五类 L7 状态码请求数时序曲线。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTimingL7StatusCategoryDataRequest"/></param>
+        /// <returns><see cref="DescribeTimingL7StatusCategoryDataResponse"/></returns>
+        public Task<DescribeTimingL7StatusCategoryDataResponse> DescribeTimingL7StatusCategoryData(DescribeTimingL7StatusCategoryDataRequest req)
+        {
+            return InternalRequestAsync<DescribeTimingL7StatusCategoryDataResponse>(req, "DescribeTimingL7StatusCategoryData");
+        }
+
+        /// <summary>
+        /// 查询站点或指定项目下 1XX、2XX、3XX、4XX、5XX 五类 L7 状态码请求数时序曲线。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTimingL7StatusCategoryDataRequest"/></param>
+        /// <returns><see cref="DescribeTimingL7StatusCategoryDataResponse"/></returns>
+        public DescribeTimingL7StatusCategoryDataResponse DescribeTimingL7StatusCategoryDataSync(DescribeTimingL7StatusCategoryDataRequest req)
+        {
+            return InternalRequestAsync<DescribeTimingL7StatusCategoryDataResponse>(req, "DescribeTimingL7StatusCategoryData")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询项目在站点下的自定义域名和预设域名。
         /// </summary>
         /// <param name="req"><see cref="DescribeZoneCustomDomainsRequest"/></param>
@@ -407,6 +740,69 @@ namespace TencentCloud.Makers.V20261113
         public DescribeZoneCustomDomainsResponse DescribeZoneCustomDomainsSync(DescribeZoneCustomDomainsRequest req)
         {
             return InternalRequestAsync<DescribeZoneCustomDomainsResponse>(req, "DescribeZoneCustomDomains")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询 Makers 站点级 L7 访问时序数据（流量、请求数、带宽），后台自动合并泛域名与非泛域名用量。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeZoneL7AnalysisDataRequest"/></param>
+        /// <returns><see cref="DescribeZoneL7AnalysisDataResponse"/></returns>
+        public Task<DescribeZoneL7AnalysisDataResponse> DescribeZoneL7AnalysisData(DescribeZoneL7AnalysisDataRequest req)
+        {
+            return InternalRequestAsync<DescribeZoneL7AnalysisDataResponse>(req, "DescribeZoneL7AnalysisData");
+        }
+
+        /// <summary>
+        /// 查询 Makers 站点级 L7 访问时序数据（流量、请求数、带宽），后台自动合并泛域名与非泛域名用量。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeZoneL7AnalysisDataRequest"/></param>
+        /// <returns><see cref="DescribeZoneL7AnalysisDataResponse"/></returns>
+        public DescribeZoneL7AnalysisDataResponse DescribeZoneL7AnalysisDataSync(DescribeZoneL7AnalysisDataRequest req)
+        {
+            return InternalRequestAsync<DescribeZoneL7AnalysisDataResponse>(req, "DescribeZoneL7AnalysisData")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 通过客户本身的 admin 账号来执行 PostgreSQL 数据库的管理操作。
+        /// </summary>
+        /// <param name="req"><see cref="ExecuteDatabaseStatementRequest"/></param>
+        /// <returns><see cref="ExecuteDatabaseStatementResponse"/></returns>
+        public Task<ExecuteDatabaseStatementResponse> ExecuteDatabaseStatement(ExecuteDatabaseStatementRequest req)
+        {
+            return InternalRequestAsync<ExecuteDatabaseStatementResponse>(req, "ExecuteDatabaseStatement");
+        }
+
+        /// <summary>
+        /// 通过客户本身的 admin 账号来执行 PostgreSQL 数据库的管理操作。
+        /// </summary>
+        /// <param name="req"><see cref="ExecuteDatabaseStatementRequest"/></param>
+        /// <returns><see cref="ExecuteDatabaseStatementResponse"/></returns>
+        public ExecuteDatabaseStatementResponse ExecuteDatabaseStatementSync(ExecuteDatabaseStatementRequest req)
+        {
+            return InternalRequestAsync<ExecuteDatabaseStatementResponse>(req, "ExecuteDatabaseStatement")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改已有绑定的别名。别名不变时直接成功。没有这条绑定返回 ResourceNotFound。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDatabaseBindingRequest"/></param>
+        /// <returns><see cref="ModifyDatabaseBindingResponse"/></returns>
+        public Task<ModifyDatabaseBindingResponse> ModifyDatabaseBinding(ModifyDatabaseBindingRequest req)
+        {
+            return InternalRequestAsync<ModifyDatabaseBindingResponse>(req, "ModifyDatabaseBinding");
+        }
+
+        /// <summary>
+        /// 修改已有绑定的别名。别名不变时直接成功。没有这条绑定返回 ResourceNotFound。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDatabaseBindingRequest"/></param>
+        /// <returns><see cref="ModifyDatabaseBindingResponse"/></returns>
+        public ModifyDatabaseBindingResponse ModifyDatabaseBindingSync(ModifyDatabaseBindingRequest req)
+        {
+            return InternalRequestAsync<ModifyDatabaseBindingResponse>(req, "ModifyDatabaseBinding")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -474,6 +870,27 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// 下发 Data API 的 pk_、sk_ 和地址。库必须 READY。Scope 只接受 authenticator。不返回数据库密码。
+        /// </summary>
+        /// <param name="req"><see cref="RevealDatabaseCredentialRequest"/></param>
+        /// <returns><see cref="RevealDatabaseCredentialResponse"/></returns>
+        public Task<RevealDatabaseCredentialResponse> RevealDatabaseCredential(RevealDatabaseCredentialRequest req)
+        {
+            return InternalRequestAsync<RevealDatabaseCredentialResponse>(req, "RevealDatabaseCredential");
+        }
+
+        /// <summary>
+        /// 下发 Data API 的 pk_、sk_ 和地址。库必须 READY。Scope 只接受 authenticator。不返回数据库密码。
+        /// </summary>
+        /// <param name="req"><see cref="RevealDatabaseCredentialRequest"/></param>
+        /// <returns><see cref="RevealDatabaseCredentialResponse"/></returns>
+        public RevealDatabaseCredentialResponse RevealDatabaseCredentialSync(RevealDatabaseCredentialRequest req)
+        {
+            return InternalRequestAsync<RevealDatabaseCredentialResponse>(req, "RevealDatabaseCredential")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 把生产环境切到指定的历史部署：预设域名和 Production 自定义域名指向它，并设为当前生产版本。只能切到 Env 为 Production 且 Status 为 Success 的部署，否则返回 ResourceNotFound。
         /// </summary>
         /// <param name="req"><see cref="RevertDeploymentRequest"/></param>
@@ -491,6 +908,48 @@ namespace TencentCloud.Makers.V20261113
         public RevertDeploymentResponse RevertDeploymentSync(RevertDeploymentRequest req)
         {
             return InternalRequestAsync<RevertDeploymentResponse>(req, "RevertDeployment")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更新密钥信息 PUBLISHABLE_KEY ，SECRET_KEY，更新后旧密钥立即失效。项目需要重新部署才能更新到新的密钥，过程中访问会中断。
+        /// </summary>
+        /// <param name="req"><see cref="RotateDatabaseCredentialRequest"/></param>
+        /// <returns><see cref="RotateDatabaseCredentialResponse"/></returns>
+        public Task<RotateDatabaseCredentialResponse> RotateDatabaseCredential(RotateDatabaseCredentialRequest req)
+        {
+            return InternalRequestAsync<RotateDatabaseCredentialResponse>(req, "RotateDatabaseCredential");
+        }
+
+        /// <summary>
+        /// 更新密钥信息 PUBLISHABLE_KEY ，SECRET_KEY，更新后旧密钥立即失效。项目需要重新部署才能更新到新的密钥，过程中访问会中断。
+        /// </summary>
+        /// <param name="req"><see cref="RotateDatabaseCredentialRequest"/></param>
+        /// <returns><see cref="RotateDatabaseCredentialResponse"/></returns>
+        public RotateDatabaseCredentialResponse RotateDatabaseCredentialSync(RotateDatabaseCredentialRequest req)
+        {
+            return InternalRequestAsync<RotateDatabaseCredentialResponse>(req, "RotateDatabaseCredential")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除一条数据库和项目的绑定。不删库、不删项目。没有这条绑定返回 ResourceNotFound。
+        /// </summary>
+        /// <param name="req"><see cref="UnbindDatabaseRequest"/></param>
+        /// <returns><see cref="UnbindDatabaseResponse"/></returns>
+        public Task<UnbindDatabaseResponse> UnbindDatabase(UnbindDatabaseRequest req)
+        {
+            return InternalRequestAsync<UnbindDatabaseResponse>(req, "UnbindDatabase");
+        }
+
+        /// <summary>
+        /// 删除一条数据库和项目的绑定。不删库、不删项目。没有这条绑定返回 ResourceNotFound。
+        /// </summary>
+        /// <param name="req"><see cref="UnbindDatabaseRequest"/></param>
+        /// <returns><see cref="UnbindDatabaseResponse"/></returns>
+        public UnbindDatabaseResponse UnbindDatabaseSync(UnbindDatabaseRequest req)
+        {
+            return InternalRequestAsync<UnbindDatabaseResponse>(req, "UnbindDatabase")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

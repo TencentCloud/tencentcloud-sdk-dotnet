@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBotSceneUCBRuleRequest : AbstractModel
+    public class ModifyBotSceneUCBRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 1.BOT全局白名单处调用时，传"global";2.BOT场景配置时，传具体的场景ID
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
         /// <summary>
         /// 规则内容, 增加编码SceneId信息,1.BOT全局白名单处调用时，SceneId为"global", RuleType传10, Action为"permit";2.BOT场景配置时，SceneId为场景ID
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public InOutputBotUCBRule Rule{ get; set; }
 
         /// <summary>
         /// 530改批量操作
         /// </summary>
-        [JsonProperty("BatchRules")]
+        [Newtonsoft.Json.JsonProperty("BatchRules")]
         public InOutputBotUCBRule[] BatchRules{ get; set; }
 
 

@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeTaskConfig : AbstractModel
+    public class KnowledgeTaskConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>切片类型  0:自定义切片，1：智能切片</p>
         /// </summary>
-        [JsonProperty("ChunkType")]
+        [Newtonsoft.Json.JsonProperty("ChunkType")]
         public long? ChunkType{ get; set; }
 
         /// <summary>
         /// <p>/智能切片：最小值 1000，默认 4800 自定义切片：正整数即可,默认值 1000</p>
         /// </summary>
-        [JsonProperty("MaxChunkSize")]
+        [Newtonsoft.Json.JsonProperty("MaxChunkSize")]
         public long? MaxChunkSize{ get; set; }
 
         /// <summary>
         /// <p>切片分隔符,自定义切片使用：默认值为：[&quot;\n\n&quot;, &quot;\n&quot;, &quot;。&quot;, &quot;！&quot;, &quot;？&quot;, &quot;，&quot;, &quot;&quot;]</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Delimiters")]
+        [Newtonsoft.Json.JsonProperty("Delimiters")]
         public string[] Delimiters{ get; set; }
 
         /// <summary>
         /// <p>自定义切片使用:默认0 可重叠字符长度</p>
         /// </summary>
-        [JsonProperty("ChunkOverlap")]
+        [Newtonsoft.Json.JsonProperty("ChunkOverlap")]
         public long? ChunkOverlap{ get; set; }
 
         /// <summary>
         /// <p>表格类文档解析</p>
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public ColumnInfo[] Columns{ get; set; }
 
         /// <summary>
         /// <p>带检索的索引列表</p>
         /// </summary>
-        [JsonProperty("Indexes")]
+        [Newtonsoft.Json.JsonProperty("Indexes")]
         public long?[] Indexes{ get; set; }
 
         /// <summary>
         /// <p>0：不生成文档摘要，1：生成文档概要。默认0，当取1时，GenParaSummary必须也为1</p>
         /// </summary>
-        [JsonProperty("GenDocSummary")]
+        [Newtonsoft.Json.JsonProperty("GenDocSummary")]
         public long? GenDocSummary{ get; set; }
 
         /// <summary>
         /// <p>0：不生成段落摘要，1：生成段落概要。默认0</p>
         /// </summary>
-        [JsonProperty("GenParaSummary")]
+        [Newtonsoft.Json.JsonProperty("GenParaSummary")]
         public long? GenParaSummary{ get; set; }
 
         /// <summary>
         /// <p>0：不开启图片理解，1：开启图片理解。默认1</p><p>取值范围：[1, 10000]</p><p>默认值：1</p>
         /// </summary>
-        [JsonProperty("EnableImageUnderstanding")]
+        [Newtonsoft.Json.JsonProperty("EnableImageUnderstanding")]
         public long? EnableImageUnderstanding{ get; set; }
 
         /// <summary>
         /// <p>是否开启表格结构化提取</p><p>枚举值：</p><ul><li>0： 不开启表格提取</li><li>1： 开启表格提取</li></ul><p>默认值：1</p>
         /// </summary>
-        [JsonProperty("EnableExtractDb")]
+        [Newtonsoft.Json.JsonProperty("EnableExtractDb")]
         public long? EnableExtractDb{ get; set; }
 
         /// <summary>
         /// <p>0:关闭 1:开启图谱构建（入库时），默认0</p>
         /// </summary>
-        [JsonProperty("EnableGraphBuild")]
+        [Newtonsoft.Json.JsonProperty("EnableGraphBuild")]
         public long? EnableGraphBuild{ get; set; }
 
         /// <summary>
         /// <p>0:关闭 1:开启树构建（入库时），默认0</p>
         /// </summary>
-        [JsonProperty("EnableTreeBuild")]
+        [Newtonsoft.Json.JsonProperty("EnableTreeBuild")]
         public long? EnableTreeBuild{ get; set; }
 
 

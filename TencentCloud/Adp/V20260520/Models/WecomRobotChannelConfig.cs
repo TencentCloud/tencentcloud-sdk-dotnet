@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WecomRobotChannelConfig : AbstractModel
+    public class WecomRobotChannelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>回调接入配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public WecomRobotCallbackAccess Callback{ get; set; }
 
         /// <summary>
         /// <p>WebSocket长连接配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Websocket")]
+        [Newtonsoft.Json.JsonProperty("Websocket")]
         public WecomRobotWebsocketAccess Websocket{ get; set; }
 
 

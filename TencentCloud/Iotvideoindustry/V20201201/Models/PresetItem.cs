@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PresetItem : AbstractModel
+    public class PresetItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预置位ID
         /// </summary>
-        [JsonProperty("PresetId")]
+        [Newtonsoft.Json.JsonProperty("PresetId")]
         public long? PresetId{ get; set; }
 
         /// <summary>
         /// 预置位名称
         /// </summary>
-        [JsonProperty("PresetName")]
+        [Newtonsoft.Json.JsonProperty("PresetName")]
         public string PresetName{ get; set; }
 
         /// <summary>
         /// 预置位状态 0:未设置预置位 1:已设置预置位 2:已设置预置位&看守位
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 预置位启用时的自动归位时间
         /// </summary>
-        [JsonProperty("ResetTime")]
+        [Newtonsoft.Json.JsonProperty("ResetTime")]
         public long? ResetTime{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStreamPackageLinearAssemblyChannelRequest : AbstractModel
+    public class CreateStreamPackageLinearAssemblyChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 定义channel的特性，Standard支持直播和点播源，Basic只支持点播源编排，可选值：Standard、Basic。
         /// </summary>
-        [JsonProperty("Tier")]
+        [Newtonsoft.Json.JsonProperty("Tier")]
         public string Tier{ get; set; }
 
         /// <summary>
         /// 频道中的source切换的模式，分Linear线性和Loop循环，Basic只支持Linear，Standard两种都支持。
         /// </summary>
-        [JsonProperty("PlaybackMode")]
+        [Newtonsoft.Json.JsonProperty("PlaybackMode")]
         public string PlaybackMode{ get; set; }
 
         /// <summary>
         /// 时移开启开关，只有Tier为Standard时有效。
         /// </summary>
-        [JsonProperty("TimeShiftEnable")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftEnable")]
         public bool? TimeShiftEnable{ get; set; }
 
         /// <summary>
         /// 时移配置，时移开关开启时有效。
         /// </summary>
-        [JsonProperty("TimeShiftConf")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftConf")]
         public TimeShiftInfo TimeShiftConf{ get; set; }
 
         /// <summary>
         /// 垫片配置，只有PlaybackMode为Linear时有效。
         /// </summary>
-        [JsonProperty("SlateConf")]
+        [Newtonsoft.Json.JsonProperty("SlateConf")]
         public SlateInfo SlateConf{ get; set; }
 
         /// <summary>
         /// 输出配置。
         /// </summary>
-        [JsonProperty("Outputs")]
+        [Newtonsoft.Json.JsonProperty("Outputs")]
         public OutputReq[] Outputs{ get; set; }
 
 

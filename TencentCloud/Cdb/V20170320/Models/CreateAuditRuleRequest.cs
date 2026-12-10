@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAuditRuleRequest : AbstractModel
+    public class CreateAuditRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审计规则名称。
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 审计规则描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 审计规则过滤条件。若设置了过滤条件，则不会开启全审计。
         /// </summary>
-        [JsonProperty("RuleFilters")]
+        [Newtonsoft.Json.JsonProperty("RuleFilters")]
         public AuditFilter[] RuleFilters{ get; set; }
 
         /// <summary>
         /// 是否开启全审计。支持值包括：false – 不开启全审计，true – 开启全审计。用户未设置审计规则过滤条件时，默认开启全审计。
         /// </summary>
-        [JsonProperty("AuditAll")]
+        [Newtonsoft.Json.JsonProperty("AuditAll")]
         public bool? AuditAll{ get; set; }
 
 

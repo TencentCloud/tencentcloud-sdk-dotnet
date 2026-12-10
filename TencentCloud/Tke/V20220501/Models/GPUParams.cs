@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GPUParams : AbstractModel
+    public class GPUParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// GPU驱动版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Driver")]
+        [Newtonsoft.Json.JsonProperty("Driver")]
         public string Driver{ get; set; }
 
         /// <summary>
         /// CUDA版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CUDA")]
+        [Newtonsoft.Json.JsonProperty("CUDA")]
         public string CUDA{ get; set; }
 
         /// <summary>
         /// CUDNN版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CUDNN")]
+        [Newtonsoft.Json.JsonProperty("CUDNN")]
         public string CUDNN{ get; set; }
 
         /// <summary>
         /// 是否启用MIG特性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MIGEnable")]
+        [Newtonsoft.Json.JsonProperty("MIGEnable")]
         public bool? MIGEnable{ get; set; }
 
         /// <summary>
         /// 是否启用Fabric特性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Fabric")]
+        [Newtonsoft.Json.JsonProperty("Fabric")]
         public bool? Fabric{ get; set; }
 
         /// <summary>
         /// 自定义驱动下载地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomGPUDriver")]
+        [Newtonsoft.Json.JsonProperty("CustomGPUDriver")]
         public string CustomGPUDriver{ get; set; }
 
 

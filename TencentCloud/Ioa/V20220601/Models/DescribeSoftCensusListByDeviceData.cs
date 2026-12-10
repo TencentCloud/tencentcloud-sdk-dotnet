@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSoftCensusListByDeviceData : AbstractModel
+    public class DescribeSoftCensusListByDeviceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>终端用户名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>mac地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MacAddr")]
+        [Newtonsoft.Json.JsonProperty("MacAddr")]
         public string MacAddr{ get; set; }
 
         /// <summary>
         /// <p>终端计算机名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>终端组路径名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupNamePath")]
+        [Newtonsoft.Json.JsonProperty("GroupNamePath")]
         public string GroupNamePath{ get; set; }
 
         /// <summary>
         /// <p>IP地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>唯一标识Mid</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mid")]
+        [Newtonsoft.Json.JsonProperty("Mid")]
         public string Mid{ get; set; }
 
         /// <summary>
         /// <p>企业账户名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IoaUserName")]
+        [Newtonsoft.Json.JsonProperty("IoaUserName")]
         public string IoaUserName{ get; set; }
 
         /// <summary>
         /// <p>终端分组Id(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// <p>终端组名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>终端列表Id(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>软件数量(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SoftNum")]
+        [Newtonsoft.Json.JsonProperty("SoftNum")]
         public long? SoftNum{ get; set; }
 
         /// <summary>
         /// <p>盗版风险（1=风险;2=未知）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PiracyRisk")]
+        [Newtonsoft.Json.JsonProperty("PiracyRisk")]
         public long? PiracyRisk{ get; set; }
 
         /// <summary>
         /// <p>终端备注名</p>
         /// </summary>
-        [JsonProperty("RemarkName")]
+        [Newtonsoft.Json.JsonProperty("RemarkName")]
         public string RemarkName{ get; set; }
 
 

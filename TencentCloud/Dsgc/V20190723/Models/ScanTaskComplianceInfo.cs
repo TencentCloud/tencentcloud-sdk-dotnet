@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanTaskComplianceInfo : AbstractModel
+    public class ScanTaskComplianceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合规组ID
         /// </summary>
-        [JsonProperty("ComplianceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceGroupId")]
         public long? ComplianceGroupId{ get; set; }
 
         /// <summary>
         /// 合规组名称
         /// </summary>
-        [JsonProperty("ComplianceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ComplianceGroupName")]
         public string ComplianceGroupName{ get; set; }
 
 

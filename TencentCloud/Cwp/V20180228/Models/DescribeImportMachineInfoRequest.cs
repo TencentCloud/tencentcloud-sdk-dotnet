@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImportMachineInfoRequest : AbstractModel
+    public class DescribeImportMachineInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务器内网IP（默认）/ 服务器名称 / 服务器ID 数组 (最大 1000条)
         /// </summary>
-        [JsonProperty("MachineList")]
+        [Newtonsoft.Json.JsonProperty("MachineList")]
         public string[] MachineList{ get; set; }
 
         /// <summary>
         /// 批量导入的数据类型：Ip、Name、Id 三选一
         /// </summary>
-        [JsonProperty("ImportType")]
+        [Newtonsoft.Json.JsonProperty("ImportType")]
         public string ImportType{ get; set; }
 
         /// <summary>
         /// 该参数已作废.
         /// </summary>
-        [JsonProperty("IsQueryProMachine")]
+        [Newtonsoft.Json.JsonProperty("IsQueryProMachine")]
         public bool? IsQueryProMachine{ get; set; }
 
         /// <summary>
         /// 过滤条件：<li>Version - String  是否必填：否 - 当前防护版本（ PRO_VERSION：专业版 | BASIC_VERSION：基础版 | Flagship：旗舰版 | ProtectedMachines：专业版+旗舰版） | BASIC_PROPOST_GENERAL_DISCOUNT：轻量版+专业版按量计费+基础版主机 | UnFlagship：专业版预付费+专业版后付费+基础版+轻量版</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

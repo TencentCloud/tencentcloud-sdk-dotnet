@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Department : AbstractModel
+    public class Department : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 科室ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 科室名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 科室类型 0:门诊  1:住院  2:门诊+住院
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// 门诊区开关 true:此科室对应的门诊区开启智能审方功能, false:此科室对应的门诊区关闭智能审方功能; 仅对scope为0/2的科室生效
         /// </summary>
-        [JsonProperty("OutpatientOn")]
+        [Newtonsoft.Json.JsonProperty("OutpatientOn")]
         public bool? OutpatientOn{ get; set; }
 
         /// <summary>
         /// 住院区开关 true:此科室对应的住院区开启智能审方功能, false:此科室对应的住院区关闭智能审方功能; 仅对scope为1/2的科室生效
         /// </summary>
-        [JsonProperty("InHospitalOn")]
+        [Newtonsoft.Json.JsonProperty("InHospitalOn")]
         public bool? InHospitalOn{ get; set; }
 
 

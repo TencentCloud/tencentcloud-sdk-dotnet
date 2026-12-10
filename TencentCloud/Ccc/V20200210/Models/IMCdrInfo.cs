@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IMCdrInfo : AbstractModel
+    public class IMCdrInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务记录ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 服务时长秒数
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
@@ -48,62 +46,62 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// 108 用户超时自动结束
         /// 109 用户主动结束
         /// </summary>
-        [JsonProperty("EndStatus")]
+        [Newtonsoft.Json.JsonProperty("EndStatus")]
         public long? EndStatus{ get; set; }
 
         /// <summary>
         /// 用户昵称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 服务类型 1为全媒体，2为文本客服
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 客服ID
         /// </summary>
-        [JsonProperty("StaffId")]
+        [Newtonsoft.Json.JsonProperty("StaffId")]
         public string StaffId{ get; set; }
 
         /// <summary>
         /// 服务时间戳
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// 会话ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 技能组ID
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public string SkillGroupId{ get; set; }
 
         /// <summary>
         /// 技能组名称
         /// </summary>
-        [JsonProperty("SkillGroupName")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupName")]
         public string SkillGroupName{ get; set; }
 
         /// <summary>
         /// 满意度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Satisfaction")]
+        [Newtonsoft.Json.JsonProperty("Satisfaction")]
         public IMSatisfaction Satisfaction{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("ClientUserId")]
+        [Newtonsoft.Json.JsonProperty("ClientUserId")]
         public string ClientUserId{ get; set; }
 
 

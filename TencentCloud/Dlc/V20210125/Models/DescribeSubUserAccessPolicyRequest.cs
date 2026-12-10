@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSubUserAccessPolicyRequest : AbstractModel
+    public class DescribeSubUserAccessPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
 

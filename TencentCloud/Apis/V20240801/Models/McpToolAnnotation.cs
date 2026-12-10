@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McpToolAnnotation : AbstractModel
+    public class McpToolAnnotation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// title for the tool
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// If true, the tool does not modify its environment
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReadOnlyHint")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyHint")]
         public bool? ReadOnlyHint{ get; set; }
 
         /// <summary>
         /// If true, the tool may perform destructive updates
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DestructiveHint")]
+        [Newtonsoft.Json.JsonProperty("DestructiveHint")]
         public bool? DestructiveHint{ get; set; }
 
         /// <summary>
         /// If true, repeated calls with same args have no additional effect
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdempotentHint")]
+        [Newtonsoft.Json.JsonProperty("IdempotentHint")]
         public bool? IdempotentHint{ get; set; }
 
         /// <summary>
         /// If true, tool interacts with external entities
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OpenWorldHint")]
+        [Newtonsoft.Json.JsonProperty("OpenWorldHint")]
         public bool? OpenWorldHint{ get; set; }
 
 

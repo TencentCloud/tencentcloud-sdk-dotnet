@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSecurityGroupRuleRequest : AbstractModel
+    public class DeleteSecurityGroupRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 所需要删除规则的ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 腾讯云地域的英文简写
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 方向，0：出站，1：入站
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
         /// <summary>
         /// 是否删除反向规则，0：否，1：是
         /// </summary>
-        [JsonProperty("IsDelReverse")]
+        [Newtonsoft.Json.JsonProperty("IsDelReverse")]
         public ulong? IsDelReverse{ get; set; }
 
 

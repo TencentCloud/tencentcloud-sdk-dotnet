@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SingleSignOnEmployees : AbstractModel
+    public class SingleSignOnEmployees : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户在idp分配的唯一值，需要保持跟在电子签应用集成->单点登录配置->端点配置中配置的。
         /// 如下图配置![image](https://qcloudimg.tencent-cloud.cn/raw/6ff22248c930b2a7684322cac9401a9c.png)。
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         public string OpenId{ get; set; }
 
         /// <summary>
         /// 企业员工姓名。 员工的姓名将用于身份认证和电子签名，请确保填写的姓名为签署方的真实姓名，而非昵称等代名。	
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 用户手机号码， 支持中国大陆手机号11位数字(无需加+86前缀或其他字符)。
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 员工在腾讯电子签平台的唯一身份标识，为32位字符串。
         /// 注：`创建和更新场景无需填写。`
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户邮箱。
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 员工角色信息。
         /// 此处roleId为电子签配置的 RoleId，可通过接口[查询企业角色列表](https://qian.tencent.com/developers/companyApis/roles/DescribeIntegrationRoles) 获取
         /// </summary>
-        [JsonProperty("RoleIds")]
+        [Newtonsoft.Json.JsonProperty("RoleIds")]
         public string[] RoleIds{ get; set; }
 
         /// <summary>
         /// 员工是否实名。
         /// </summary>
-        [JsonProperty("IsVerified")]
+        [Newtonsoft.Json.JsonProperty("IsVerified")]
         public bool? IsVerified{ get; set; }
 
         /// <summary>
         /// 员工创建时间戳，单位秒。
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public long? CreatedOn{ get; set; }
 
 

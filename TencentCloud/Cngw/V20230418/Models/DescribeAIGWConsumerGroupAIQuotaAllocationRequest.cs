@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIGWConsumerGroupAIQuotaAllocationRequest : AbstractModel
+    public class DescribeAIGWConsumerGroupAIQuotaAllocationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例Id</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>当前消费者组的组织 UUID，与 ResourceType=ConsumerGroup 配额的 ResourceId 相同。</p>
         /// </summary>
-        [JsonProperty("ConsumerGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupId")]
         public string ConsumerGroupId{ get; set; }
 
         /// <summary>
         /// <p>配额类型：RequestCount、TotalToken、Cost。</p>
         /// </summary>
-        [JsonProperty("QuotaType")]
+        [Newtonsoft.Json.JsonProperty("QuotaType")]
         public string QuotaType{ get; set; }
 
         /// <summary>
         /// <p>配额周期：Day（日）、Week（周）、Month（月）、Year（年）、Unlimit（不按周期重置，不表示额度无限）。</p>
         /// </summary>
-        [JsonProperty("PeriodUnit")]
+        [Newtonsoft.Json.JsonProperty("PeriodUnit")]
         public string PeriodUnit{ get; set; }
 
 

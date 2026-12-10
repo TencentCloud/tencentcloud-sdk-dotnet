@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPathProtectionRuleRequest : AbstractModel
+    public class ModifyPathProtectionRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路径保护规则ID
         /// </summary>
-        [JsonProperty("PathProtectionRuleId")]
+        [Newtonsoft.Json.JsonProperty("PathProtectionRuleId")]
         public ulong? PathProtectionRuleId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 指定保护路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 规则状态（1：打开；2：关闭）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

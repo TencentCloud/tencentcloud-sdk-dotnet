@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeliverConfig : AbstractModel
+    public class DeliverConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,13 +32,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 详细信息请查看官网[地域和访问域名](https://cloud.tencent.com/document/product/614/18940)
         /// 
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 日志主题ID。-通过[获取日志主题列表](https://cloud.tencent.com/document/product/614/56454)获取日志主题ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 1:仅告警触发及恢复日志
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
 

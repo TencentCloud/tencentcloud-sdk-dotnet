@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomDnsHostSetRequest : AbstractModel
+    public class DescribeCustomDnsHostSetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名实例ID
         /// 可通过[DescribeDomainNameList](https://cloud.tencent.com/document/api/242/48941)接口获取
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，取值范围[1,100]
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

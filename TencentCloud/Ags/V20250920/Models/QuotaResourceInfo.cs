@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuotaResourceInfo : AbstractModel
+    public class QuotaResourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>沙箱工具配额或当前用量</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("SandboxTools")]
+        [Newtonsoft.Json.JsonProperty("SandboxTools")]
         public long? SandboxTools{ get; set; }
 
         /// <summary>
         /// <p>沙箱实例配额或当前用量</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("SandboxInstances")]
+        [Newtonsoft.Json.JsonProperty("SandboxInstances")]
         public long? SandboxInstances{ get; set; }
 
         /// <summary>
         /// <p>暂停实例配额或当前用量</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("PausedInstances")]
+        [Newtonsoft.Json.JsonProperty("PausedInstances")]
         public long? PausedInstances{ get; set; }
 
         /// <summary>
         /// <p>暂停实例配额或当前用量。目前只在主账号中返回</p><p>单位：核</p>
         /// </summary>
-        [JsonProperty("CPUCores")]
+        [Newtonsoft.Json.JsonProperty("CPUCores")]
         public float? CPUCores{ get; set; }
 
         /// <summary>
         /// <p>内存配额或当前用量</p><p>单位：GiB</p>
         /// </summary>
-        [JsonProperty("MemoryGiB")]
+        [Newtonsoft.Json.JsonProperty("MemoryGiB")]
         public float? MemoryGiB{ get; set; }
 
         /// <summary>
         /// <p>最大镜像预热并发处理数量</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("PreCacheImageConcurrency")]
+        [Newtonsoft.Json.JsonProperty("PreCacheImageConcurrency")]
         public long? PreCacheImageConcurrency{ get; set; }
 
 

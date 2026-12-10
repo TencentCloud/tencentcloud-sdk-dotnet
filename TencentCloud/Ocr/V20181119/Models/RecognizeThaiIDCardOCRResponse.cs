@@ -17,138 +17,136 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizeThaiIDCardOCRResponse : AbstractModel
+    public class RecognizeThaiIDCardOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>身份证号码</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>泰文姓名</p>
         /// </summary>
-        [JsonProperty("ThaiName")]
+        [Newtonsoft.Json.JsonProperty("ThaiName")]
         public string ThaiName{ get; set; }
 
         /// <summary>
         /// <p>英文姓名</p>
         /// </summary>
-        [JsonProperty("EnFirstName")]
+        [Newtonsoft.Json.JsonProperty("EnFirstName")]
         public string EnFirstName{ get; set; }
 
         /// <summary>
         /// <p>英文姓名</p>
         /// </summary>
-        [JsonProperty("EnLastName")]
+        [Newtonsoft.Json.JsonProperty("EnLastName")]
         public string EnLastName{ get; set; }
 
         /// <summary>
         /// <p>泰文签发日期</p>
         /// </summary>
-        [JsonProperty("IssueDate")]
+        [Newtonsoft.Json.JsonProperty("IssueDate")]
         public string IssueDate{ get; set; }
 
         /// <summary>
         /// <p>泰文到期日期</p>
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
         /// <p>英文签发日期</p>
         /// </summary>
-        [JsonProperty("EnIssueDate")]
+        [Newtonsoft.Json.JsonProperty("EnIssueDate")]
         public string EnIssueDate{ get; set; }
 
         /// <summary>
         /// <p>英文到期日期</p>
         /// </summary>
-        [JsonProperty("EnExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("EnExpirationDate")]
         public string EnExpirationDate{ get; set; }
 
         /// <summary>
         /// <p>泰文出生日期</p>
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// <p>英文出生日期</p>
         /// </summary>
-        [JsonProperty("EnBirthday")]
+        [Newtonsoft.Json.JsonProperty("EnBirthday")]
         public string EnBirthday{ get; set; }
 
         /// <summary>
         /// <p>宗教信仰</p>
         /// </summary>
-        [JsonProperty("Religion")]
+        [Newtonsoft.Json.JsonProperty("Religion")]
         public string Religion{ get; set; }
 
         /// <summary>
         /// <p>序列号</p>
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// <p>地址</p>
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// <p>背面号码</p>
         /// </summary>
-        [JsonProperty("LaserID")]
+        [Newtonsoft.Json.JsonProperty("LaserID")]
         public string LaserID{ get; set; }
 
         /// <summary>
         /// <p>证件人像照片抠取</p>
         /// </summary>
-        [JsonProperty("PortraitImage")]
+        [Newtonsoft.Json.JsonProperty("PortraitImage")]
         public string PortraitImage{ get; set; }
 
         /// <summary>
         /// <p>告警码<br>-9101 证件边框不完整告警<br>-9102 证件复印件告警<br>-9103 证件翻拍告警<br>-9104 证件PS告警<br>-9107 证件反光告警<br>-9108 证件模糊告警<br>-9109 告警能力未开通</p>
         /// </summary>
-        [JsonProperty("WarnCardInfos")]
+        [Newtonsoft.Json.JsonProperty("WarnCardInfos")]
         public long?[] WarnCardInfos{ get; set; }
 
         /// <summary>
         /// <p>该字段已废弃， 将固定返回&quot;1&quot;，不建议使用。</p>
         /// </summary>
-        [JsonProperty("AdvancedInfo")]
+        [Newtonsoft.Json.JsonProperty("AdvancedInfo")]
         [System.Obsolete]
         public string AdvancedInfo{ get; set; }
 
         /// <summary>
         /// <p>卡证正面图片中，证件主体的数量（仅请求曼谷地域[ap-bangkok]返回）</p>
         /// </summary>
-        [JsonProperty("CardCount")]
+        [Newtonsoft.Json.JsonProperty("CardCount")]
         public long? CardCount{ get; set; }
 
         /// <summary>
         /// <p>泰文姓名</p>
         /// </summary>
-        [JsonProperty("ThaiFirstName")]
+        [Newtonsoft.Json.JsonProperty("ThaiFirstName")]
         public string ThaiFirstName{ get; set; }
 
         /// <summary>
         /// <p>泰文姓名</p>
         /// </summary>
-        [JsonProperty("ThaiLastName")]
+        [Newtonsoft.Json.JsonProperty("ThaiLastName")]
         public string ThaiLastName{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

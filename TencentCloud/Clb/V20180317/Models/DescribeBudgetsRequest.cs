@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBudgetsRequest : AbstractModel
+    public class DescribeBudgetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Budget ID列表。</p>
         /// </summary>
-        [JsonProperty("BudgetIds")]
+        [Newtonsoft.Json.JsonProperty("BudgetIds")]
         public string[] BudgetIds{ get; set; }
 
         /// <summary>
         /// <p>过滤列表。</p><p>支持：BudgetId、BudgetName、Status。</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>本次查询限制的数量。</p><p>取值范围：[1, 100]</p><p>默认值：20。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>本次查询偏移量。</p><p>默认值：0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindStatusInfo : AbstractModel
+    public class BindStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>桌面实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例的绑定状态。取值：<br>UNBOUND - 未绑定<br>BINDING - 绑定中<br>BOUND - 绑定<br>UNBINDING-解绑中</p>
         /// </summary>
-        [JsonProperty("BindStatus")]
+        [Newtonsoft.Json.JsonProperty("BindStatus")]
         public string BindStatus{ get; set; }
 
         /// <summary>
         /// <p>绑定的用户id【BOUND状态不允许为空】</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>绑定用户名称【BOUND状态不允许为空】</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>绑定用户显示名称【BOUND状态不允许为空】</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
 

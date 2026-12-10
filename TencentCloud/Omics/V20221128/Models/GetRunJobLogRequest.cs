@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetRunJobLogRequest : AbstractModel
+    public class GetRunJobLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务Uuid。</p>
         /// </summary>
-        [JsonProperty("RunUuid")]
+        [Newtonsoft.Json.JsonProperty("RunUuid")]
         public string RunUuid{ get; set; }
 
         /// <summary>
         /// <p>子任务id</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>日志类型</p><p>枚举值：</p><ul><li>stdout： 标准输出</li><li>stderr： 标准错误</li></ul>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// <p>项目ID。<br>（不填使用指定地域下的默认项目）</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>子任务路径，无子任务可填空</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
 

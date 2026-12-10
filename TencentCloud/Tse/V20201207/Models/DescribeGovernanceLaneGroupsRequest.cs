@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGovernanceLaneGroupsRequest : AbstractModel
+    public class DescribeGovernanceLaneGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 分页查询偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 泳道名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 泳道ID
         /// </summary>
-        [JsonProperty("GroupID")]
+        [Newtonsoft.Json.JsonProperty("GroupID")]
         public string GroupID{ get; set; }
 
         /// <summary>
         /// 是否展示泳道规则列表
         /// </summary>
-        [JsonProperty("Brief")]
+        [Newtonsoft.Json.JsonProperty("Brief")]
         public bool? Brief{ get; set; }
 
 

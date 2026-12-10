@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEtcdConfigurationRequest : AbstractModel
+    public class ModifyEtcdConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 自动压缩设置
         /// </summary>
-        [JsonProperty("AutoCompactionSettings")]
+        [Newtonsoft.Json.JsonProperty("AutoCompactionSettings")]
         public EtcdAutoCompactionSettings AutoCompactionSettings{ get; set; }
 
         /// <summary>
         /// 监控设置
         /// </summary>
-        [JsonProperty("MonitorSettings")]
+        [Newtonsoft.Json.JsonProperty("MonitorSettings")]
         public EtcdMonitorSettings MonitorSettings{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Cetcd.V20220325.Models
         /// PREPAID：预付费
         /// POSTPAID_BY_HOUR：后付费
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 实例配置信息
         /// </summary>
-        [JsonProperty("InstanceConfig")]
+        [Newtonsoft.Json.JsonProperty("InstanceConfig")]
         public InstanceConfig InstanceConfig{ get; set; }
 
         /// <summary>
         /// 预付费配置信息
         /// </summary>
-        [JsonProperty("PrepaidConfig")]
+        [Newtonsoft.Json.JsonProperty("PrepaidConfig")]
         public ChargePrepaidConfig PrepaidConfig{ get; set; }
 
 

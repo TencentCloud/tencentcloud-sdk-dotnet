@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHardwareSpecificationResponse : AbstractModel
+    public class DescribeHardwareSpecificationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CPU型号列表
         /// </summary>
-        [JsonProperty("CpuInfoSet")]
+        [Newtonsoft.Json.JsonProperty("CpuInfoSet")]
         public CpuInfo[] CpuInfoSet{ get; set; }
 
         /// <summary>
         /// 内存的取值，单位为G
         /// </summary>
-        [JsonProperty("MemSet")]
+        [Newtonsoft.Json.JsonProperty("MemSet")]
         public ulong?[] MemSet{ get; set; }
 
         /// <summary>
         /// 硬盘型号列表
         /// </summary>
-        [JsonProperty("DiskInfoSet")]
+        [Newtonsoft.Json.JsonProperty("DiskInfoSet")]
         public DiskInfo[] DiskInfoSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

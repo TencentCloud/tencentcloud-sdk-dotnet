@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceUrlsByFlowsRequest : AbstractModel
+    public class DescribeResourceUrlsByFlowsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// </ul>
         /// 第三方平台子客企业和员工必须已经经过实名认证
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 需要下载的合同流程的ID,  至少需要1个,  做多50个
         /// </summary>
-        [JsonProperty("FlowIds")]
+        [Newtonsoft.Json.JsonProperty("FlowIds")]
         public string[] FlowIds{ get; set; }
 
         /// <summary>
         /// 操作者的信息，不用传
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         [System.Obsolete]
         public UserInfo Operator{ get; set; }
 

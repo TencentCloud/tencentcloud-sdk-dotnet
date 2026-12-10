@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OccupiedSeal : AbstractModel
+    public class OccupiedSeal : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>电子印章编号</p>
         /// </summary>
-        [JsonProperty("SealId")]
+        [Newtonsoft.Json.JsonProperty("SealId")]
         public string SealId{ get; set; }
 
         /// <summary>
         /// <p>电子印章名称</p>
         /// </summary>
-        [JsonProperty("SealName")]
+        [Newtonsoft.Json.JsonProperty("SealName")]
         public string SealName{ get; set; }
 
         /// <summary>
         /// <p>电子印章授权时间戳，单位秒</p>
         /// </summary>
-        [JsonProperty("CreateOn")]
+        [Newtonsoft.Json.JsonProperty("CreateOn")]
         public long? CreateOn{ get; set; }
 
         /// <summary>
         /// <p>电子印章授权人的UserId</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>电子印章策略Id</p>
         /// </summary>
-        [JsonProperty("SealPolicyId")]
+        [Newtonsoft.Json.JsonProperty("SealPolicyId")]
         public string SealPolicyId{ get; set; }
 
         /// <summary>
         /// <p>印章状态</p><p>枚举值：</p><ul><li>CHECKING： 待审核</li><li>SUCCESS： 启用状态</li><li>FAIL： 审核拒绝</li><li>DISABLE： 已停用</li><li>STOPPED： 已终止</li><li>VOID： 已作废</li><li>INVALID： 已失效</li><li>CHECKING-SADM： 待超管审核</li></ul>
         /// </summary>
-        [JsonProperty("SealStatus")]
+        [Newtonsoft.Json.JsonProperty("SealStatus")]
         public string SealStatus{ get; set; }
 
         /// <summary>
         /// <p>审核失败原因</p>
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
         /// <p>印章图片url，5分钟内有效</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>印章类型,OFFICIAL-企业公章, CONTRACT-合同专用章,ORGANIZATIONSEAL-企业印章(本地上传印章类型),LEGAL_PERSON_SEAL-法人印章</p>
         /// </summary>
-        [JsonProperty("SealType")]
+        [Newtonsoft.Json.JsonProperty("SealType")]
         public string SealType{ get; set; }
 
         /// <summary>
         /// <p>用印申请是否为永久授权，true-是，false-否</p>
         /// </summary>
-        [JsonProperty("IsAllTime")]
+        [Newtonsoft.Json.JsonProperty("IsAllTime")]
         public bool? IsAllTime{ get; set; }
 
         /// <summary>
         /// <p>授权人列表</p>
         /// </summary>
-        [JsonProperty("AuthorizedUsers")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedUsers")]
         public AuthorizedUser[] AuthorizedUsers{ get; set; }
 
         /// <summary>
         /// <p>印章扩展数据信息</p>
         /// </summary>
-        [JsonProperty("ExtendScene")]
+        [Newtonsoft.Json.JsonProperty("ExtendScene")]
         public ExtendScene ExtendScene{ get; set; }
 
         /// <summary>
         /// <p>印章的真实宽度，单位毫米</p>
         /// </summary>
-        [JsonProperty("RealWidth")]
+        [Newtonsoft.Json.JsonProperty("RealWidth")]
         public long? RealWidth{ get; set; }
 
         /// <summary>
         /// <p>印章的真实高度，单位毫米</p>
         /// </summary>
-        [JsonProperty("RealHeight")]
+        [Newtonsoft.Json.JsonProperty("RealHeight")]
         public long? RealHeight{ get; set; }
 
         /// <summary>
         /// <p>自定义子类型印章</p>
         /// </summary>
-        [JsonProperty("SubSealType")]
+        [Newtonsoft.Json.JsonProperty("SubSealType")]
         public string SubSealType{ get; set; }
 
         /// <summary>
         /// <p>自定义子类型印章名称</p>
         /// </summary>
-        [JsonProperty("SubSealName")]
+        [Newtonsoft.Json.JsonProperty("SubSealName")]
         public string SubSealName{ get; set; }
 
         /// <summary>
         /// <p>印章描述</p>
         /// </summary>
-        [JsonProperty("SealDescription")]
+        [Newtonsoft.Json.JsonProperty("SealDescription")]
         public string SealDescription{ get; set; }
 
 

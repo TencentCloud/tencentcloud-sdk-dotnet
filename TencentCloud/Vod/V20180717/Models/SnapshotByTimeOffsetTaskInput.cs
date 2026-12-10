@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotByTimeOffsetTaskInput : AbstractModel
+    public class SnapshotByTimeOffsetTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定时间点截图模板 ID。</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// <p>截图时间点列表，时间点支持 s、% 两种格式：</p><li>当字符串以 s 结尾，表示时间点单位为秒，如 3.5s 表示时间点为第3.5秒；</li><li>当字符串以 % 结尾，表示时间点为视频时长的百分比大小，如10%表示时间点为视频前第10%的时间。</li>
         /// </summary>
-        [JsonProperty("ExtTimeOffsetSet")]
+        [Newtonsoft.Json.JsonProperty("ExtTimeOffsetSet")]
         public string[] ExtTimeOffsetSet{ get; set; }
 
         /// <summary>
         /// <p>截图时间点列表，单位为<font color="red">毫秒</font>。此参数已不再建议使用，建议您使用 ExtTimeOffsetSet 参数。</p>
         /// </summary>
-        [JsonProperty("TimeOffsetSet")]
+        [Newtonsoft.Json.JsonProperty("TimeOffsetSet")]
         public float?[] TimeOffsetSet{ get; set; }
 
         /// <summary>
         /// <p>水印列表，支持多张图片或文字水印，最大可支持 10 张。</p>
         /// </summary>
-        [JsonProperty("WatermarkSet")]
+        [Newtonsoft.Json.JsonProperty("WatermarkSet")]
         public WatermarkInput[] WatermarkSet{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonIndexInfo : AbstractModel
+    public class CommonIndexInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 普通索引名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// 分片状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsShardComplete")]
+        [Newtonsoft.Json.JsonProperty("IsShardComplete")]
         public long? IsShardComplete{ get; set; }
 
 

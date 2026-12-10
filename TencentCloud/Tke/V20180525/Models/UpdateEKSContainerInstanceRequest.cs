@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateEKSContainerInstanceRequest : AbstractModel
+    public class UpdateEKSContainerInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 容器实例 ID
         /// </summary>
-        [JsonProperty("EksCiId")]
+        [Newtonsoft.Json.JsonProperty("EksCiId")]
         public string EksCiId{ get; set; }
 
         /// <summary>
         /// 实例重启策略： Always(总是重启)、Never(从不重启)、OnFailure(失败时重启)
         /// </summary>
-        [JsonProperty("RestartPolicy")]
+        [Newtonsoft.Json.JsonProperty("RestartPolicy")]
         public string RestartPolicy{ get; set; }
 
         /// <summary>
         /// 数据卷，包含NfsVolume数组和CbsVolume数组
         /// </summary>
-        [JsonProperty("EksCiVolume")]
+        [Newtonsoft.Json.JsonProperty("EksCiVolume")]
         public EksCiVolume EksCiVolume{ get; set; }
 
         /// <summary>
         /// 容器组
         /// </summary>
-        [JsonProperty("Containers")]
+        [Newtonsoft.Json.JsonProperty("Containers")]
         public Container[] Containers{ get; set; }
 
         /// <summary>
         /// Init 容器组
         /// </summary>
-        [JsonProperty("InitContainers")]
+        [Newtonsoft.Json.JsonProperty("InitContainers")]
         public Container[] InitContainers{ get; set; }
 
         /// <summary>
         /// 容器实例名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 镜像仓库凭证数组
         /// </summary>
-        [JsonProperty("ImageRegistryCredentials")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryCredentials")]
         public ImageRegistryCredential[] ImageRegistryCredentials{ get; set; }
 
 

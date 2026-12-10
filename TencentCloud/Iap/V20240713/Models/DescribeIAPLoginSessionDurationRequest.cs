@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iap.V20240713.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIAPLoginSessionDurationRequest : AbstractModel
+    public class DescribeIAPLoginSessionDurationRequest : TencentCloud.Common.AbstractModel
     {
         
 

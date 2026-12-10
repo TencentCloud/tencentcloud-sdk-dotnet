@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgeClusterPublicLB : AbstractModel
+    public class EdgeClusterPublicLB : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启公网访问LB
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 允许访问的公网cidr
         /// </summary>
-        [JsonProperty("AllowFromCidrs")]
+        [Newtonsoft.Json.JsonProperty("AllowFromCidrs")]
         public string[] AllowFromCidrs{ get; set; }
 
 

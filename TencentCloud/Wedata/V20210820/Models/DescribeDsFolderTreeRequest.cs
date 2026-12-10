@@ -17,93 +17,91 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDsFolderTreeRequest : AbstractModel
+    public class DescribeDsFolderTreeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 是否一级拉取 true 是 
         /// false 否
         /// </summary>
-        [JsonProperty("FirstLevelPull")]
+        [Newtonsoft.Json.JsonProperty("FirstLevelPull")]
         public bool? FirstLevelPull{ get; set; }
 
         /// <summary>
         /// 文件夹ID
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// 工作流ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 关键字搜索
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 是否包含工作流 true 是 
         /// false 否
         /// </summary>
-        [JsonProperty("IncludeWorkflow")]
+        [Newtonsoft.Json.JsonProperty("IncludeWorkflow")]
         public bool? IncludeWorkflow{ get; set; }
 
         /// <summary>
         /// 是否包含任务 true 是 
         /// false 否
         /// </summary>
-        [JsonProperty("IncludeTask")]
+        [Newtonsoft.Json.JsonProperty("IncludeTask")]
         public bool? IncludeTask{ get; set; }
 
         /// <summary>
         /// 是否包含虚拟任务，当 IncludeTask 为 true 的时候，该参数才生效，默认为 true
         /// </summary>
-        [JsonProperty("IncludeVirtualTask")]
+        [Newtonsoft.Json.JsonProperty("IncludeVirtualTask")]
         public bool? IncludeVirtualTask{ get; set; }
 
         /// <summary>
         /// 任务目录id
         /// </summary>
-        [JsonProperty("TaskFolderId")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderId")]
         public string TaskFolderId{ get; set; }
 
         /// <summary>
         /// classification.分类展示  catalog.目录展示
         /// </summary>
-        [JsonProperty("DisplayType")]
+        [Newtonsoft.Json.JsonProperty("DisplayType")]
         public string DisplayType{ get; set; }
 
         /// <summary>
         /// 是否包含任务目录 true 是 
         /// false 否
         /// </summary>
-        [JsonProperty("IncludeTaskFolder")]
+        [Newtonsoft.Json.JsonProperty("IncludeTaskFolder")]
         public bool? IncludeTaskFolder{ get; set; }
 
         /// <summary>
         /// 是否使用最新模式展示目录树
         /// </summary>
-        [JsonProperty("NewFolderTreeMode")]
+        [Newtonsoft.Json.JsonProperty("NewFolderTreeMode")]
         public bool? NewFolderTreeMode{ get; set; }
 
         /// <summary>
         /// 节点分类ID
         /// </summary>
-        [JsonProperty("TaskNodeId")]
+        [Newtonsoft.Json.JsonProperty("TaskNodeId")]
         public string TaskNodeId{ get; set; }
 
         /// <summary>
@@ -112,37 +110,37 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - cycle    周期工作流
         /// - manual    手动工作流
         /// </summary>
-        [JsonProperty("WorkflowType")]
+        [Newtonsoft.Json.JsonProperty("WorkflowType")]
         public string WorkflowType{ get; set; }
 
         /// <summary>
         /// 任务类型id列表
         /// </summary>
-        [JsonProperty("TaskTypeIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeIdList")]
         public long?[] TaskTypeIdList{ get; set; }
 
         /// <summary>
         /// 责任人id列表
         /// </summary>
-        [JsonProperty("InChargeIdList")]
+        [Newtonsoft.Json.JsonProperty("InChargeIdList")]
         public string[] InChargeIdList{ get; set; }
 
         /// <summary>
         /// 自身责任人
         /// </summary>
-        [JsonProperty("OnlyMe")]
+        [Newtonsoft.Json.JsonProperty("OnlyMe")]
         public bool? OnlyMe{ get; set; }
 
         /// <summary>
         /// 是否包含代码模版
         /// </summary>
-        [JsonProperty("IncludeCodeTemplate")]
+        [Newtonsoft.Json.JsonProperty("IncludeCodeTemplate")]
         public bool? IncludeCodeTemplate{ get; set; }
 
         /// <summary>
         /// 编排空间 或代码模版 orchestrationSpace 编排空间 template模版管理
         /// </summary>
-        [JsonProperty("FolderForm")]
+        [Newtonsoft.Json.JsonProperty("FolderForm")]
         public string FolderForm{ get; set; }
 
 

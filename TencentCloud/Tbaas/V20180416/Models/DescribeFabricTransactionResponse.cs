@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFabricTransactionResponse : AbstractModel
+    public class DescribeFabricTransactionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 交易ID
         /// </summary>
-        [JsonProperty("TxId")]
+        [Newtonsoft.Json.JsonProperty("TxId")]
         public string TxId{ get; set; }
 
         /// <summary>
         /// 交易Hash
         /// </summary>
-        [JsonProperty("TxHash")]
+        [Newtonsoft.Json.JsonProperty("TxHash")]
         public string TxHash{ get; set; }
 
         /// <summary>
         /// 交易状态
         /// </summary>
-        [JsonProperty("TxStatus")]
+        [Newtonsoft.Json.JsonProperty("TxStatus")]
         public string TxStatus{ get; set; }
 
         /// <summary>
         /// 参与的组织列表
         /// </summary>
-        [JsonProperty("JoinOrgList")]
+        [Newtonsoft.Json.JsonProperty("JoinOrgList")]
         public string[] JoinOrgList{ get; set; }
 
         /// <summary>
         /// 交易发送者
         /// </summary>
-        [JsonProperty("Sender")]
+        [Newtonsoft.Json.JsonProperty("Sender")]
         public string Sender{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 区块高度
         /// </summary>
-        [JsonProperty("BlockHeight")]
+        [Newtonsoft.Json.JsonProperty("BlockHeight")]
         public long? BlockHeight{ get; set; }
 
         /// <summary>
         /// 交易所属合约
         /// </summary>
-        [JsonProperty("ChaincodeName")]
+        [Newtonsoft.Json.JsonProperty("ChaincodeName")]
         public string ChaincodeName{ get; set; }
 
         /// <summary>
         /// 交易数据，base64编码，解码后为json化的字符串
         /// </summary>
-        [JsonProperty("TransactionData")]
+        [Newtonsoft.Json.JsonProperty("TransactionData")]
         public string TransactionData{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

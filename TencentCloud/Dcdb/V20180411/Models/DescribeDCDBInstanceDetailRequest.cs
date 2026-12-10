@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDCDBInstanceDetailRequest : AbstractModel
+    public class DescribeDCDBInstanceDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，形如dcdbt-7oaxtcb7
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

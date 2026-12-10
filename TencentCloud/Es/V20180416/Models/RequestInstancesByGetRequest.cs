@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestInstancesByGetRequest : AbstractModel
+    public class RequestInstancesByGetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>请求路径</p>
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
         /// <summary>
         /// <p>调用方</p>
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public string Caller{ get; set; }
 
 

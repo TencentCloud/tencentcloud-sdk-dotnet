@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartNodesRequest : AbstractModel
+    public class RestartNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 节点名称列表
         /// </summary>
-        [JsonProperty("NodeNames")]
+        [Newtonsoft.Json.JsonProperty("NodeNames")]
         public string[] NodeNames{ get; set; }
 
         /// <summary>
         /// 是否强制重启
         /// </summary>
-        [JsonProperty("ForceRestart")]
+        [Newtonsoft.Json.JsonProperty("ForceRestart")]
         public bool? ForceRestart{ get; set; }
 
         /// <summary>
         /// 可选重启模式"in-place","blue-green"，分别表示重启，蓝绿重启；默认值为"in-place"
         /// </summary>
-        [JsonProperty("RestartMode")]
+        [Newtonsoft.Json.JsonProperty("RestartMode")]
         public string RestartMode{ get; set; }
 
         /// <summary>
         /// 节点状态，在蓝绿模式中使用；离线节点蓝绿有风险
         /// </summary>
-        [JsonProperty("IsOffline")]
+        [Newtonsoft.Json.JsonProperty("IsOffline")]
         public bool? IsOffline{ get; set; }
 
         /// <summary>
         /// cvm延迟上架时间
         /// </summary>
-        [JsonProperty("CvmDelayOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("CvmDelayOnlineTime")]
         public ulong? CvmDelayOnlineTime{ get; set; }
 
         /// <summary>
         /// 分片迁移并发数
         /// </summary>
-        [JsonProperty("ShardAllocationConcurrents")]
+        [Newtonsoft.Json.JsonProperty("ShardAllocationConcurrents")]
         public ulong? ShardAllocationConcurrents{ get; set; }
 
         /// <summary>
         /// 分片迁移并发速度
         /// </summary>
-        [JsonProperty("ShardAllocationBytes")]
+        [Newtonsoft.Json.JsonProperty("ShardAllocationBytes")]
         public ulong? ShardAllocationBytes{ get; set; }
 
         /// <summary>
         /// 是否开启置放群组异步任务
         /// </summary>
-        [JsonProperty("EnableScheduleRecoverGroup")]
+        [Newtonsoft.Json.JsonProperty("EnableScheduleRecoverGroup")]
         public bool? EnableScheduleRecoverGroup{ get; set; }
 
         /// <summary>
         /// 置放群组异步任务时间段
         /// </summary>
-        [JsonProperty("EnableScheduleOperationDuration")]
+        [Newtonsoft.Json.JsonProperty("EnableScheduleOperationDuration")]
         public EnableScheduleOperationDuration EnableScheduleOperationDuration{ get; set; }
 
         /// <summary>
         /// 事件id列表
         /// </summary>
-        [JsonProperty("EventTypeIds")]
+        [Newtonsoft.Json.JsonProperty("EventTypeIds")]
         public string[] EventTypeIds{ get; set; }
 
 

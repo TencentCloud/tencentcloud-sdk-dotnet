@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportIgnoreBaselineRuleRequest : AbstractModel
+    public class ExportIgnoreBaselineRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测项名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
 

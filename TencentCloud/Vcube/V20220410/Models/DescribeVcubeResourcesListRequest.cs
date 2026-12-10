@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVcubeResourcesListRequest : AbstractModel
+    public class DescribeVcubeResourcesListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询资源页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页的数据量
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 应用名称，模块查询
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 资源Id，资源包id或者license资源id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源Id、应用名称、包名
         /// </summary>
-        [JsonProperty("Word")]
+        [Newtonsoft.Json.JsonProperty("Word")]
         public string Word{ get; set; }
 
         /// <summary>
         /// 查询资源所属平台，web、mobile
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
 

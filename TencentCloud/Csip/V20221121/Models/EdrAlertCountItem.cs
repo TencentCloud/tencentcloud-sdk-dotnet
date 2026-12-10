@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdrAlertCountItem : AbstractModel
+    public class EdrAlertCountItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>查询实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>总告警条数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>病毒木马（VIRUS_TROJAN）数量</p>
         /// </summary>
-        [JsonProperty("VirusTrojanCount")]
+        [Newtonsoft.Json.JsonProperty("VirusTrojanCount")]
         public long? VirusTrojanCount{ get; set; }
 
         /// <summary>
         /// <p>异常登录（ABNORMAL_LOGIN）数量</p>
         /// </summary>
-        [JsonProperty("AbnormalLoginCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalLoginCount")]
         public long? AbnormalLoginCount{ get; set; }
 
         /// <summary>
         /// <p>主机行为（HOST_BEHAVIOR）数量</p>
         /// </summary>
-        [JsonProperty("HostBehaviorCount")]
+        [Newtonsoft.Json.JsonProperty("HostBehaviorCount")]
         public long? HostBehaviorCount{ get; set; }
 
         /// <summary>
         /// <p>网络行为（NETWORK_BEHAVIOR）数量</p>
         /// </summary>
-        [JsonProperty("NetworkBehaviorCount")]
+        [Newtonsoft.Json.JsonProperty("NetworkBehaviorCount")]
         public long? NetworkBehaviorCount{ get; set; }
 
         /// <summary>
         /// <p>存在告警的主机数量（仅 GlobalCount 模式有值）</p>
         /// </summary>
-        [JsonProperty("InstancesCount")]
+        [Newtonsoft.Json.JsonProperty("InstancesCount")]
         public ulong? InstancesCount{ get; set; }
 
 

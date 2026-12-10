@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetAuthenticationRequest : AbstractModel
+    public class SetAuthenticationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器ID。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 需要进行高级配置的域名，该域名为监听器下的转发规则的域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1，开启基础认证。
         /// 默认为0。
         /// </summary>
-        [JsonProperty("BasicAuth")]
+        [Newtonsoft.Json.JsonProperty("BasicAuth")]
         public long? BasicAuth{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1，开启通道认证。
         /// 默认为0。
         /// </summary>
-        [JsonProperty("GaapAuth")]
+        [Newtonsoft.Json.JsonProperty("GaapAuth")]
         public long? GaapAuth{ get; set; }
 
         /// <summary>
@@ -60,51 +58,51 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1，开启源站认证。
         /// 默认为0。
         /// </summary>
-        [JsonProperty("RealServerAuth")]
+        [Newtonsoft.Json.JsonProperty("RealServerAuth")]
         public long? RealServerAuth{ get; set; }
 
         /// <summary>
         /// 基础认证配置ID，从证书管理页获取。
         /// </summary>
-        [JsonProperty("BasicAuthConfId")]
+        [Newtonsoft.Json.JsonProperty("BasicAuthConfId")]
         public string BasicAuthConfId{ get; set; }
 
         /// <summary>
         /// 通道SSL证书ID，从证书管理页获取。
         /// </summary>
-        [JsonProperty("GaapCertificateId")]
+        [Newtonsoft.Json.JsonProperty("GaapCertificateId")]
         public string GaapCertificateId{ get; set; }
 
         /// <summary>
         /// 源站CA证书ID，从证书管理页获取。源站认证时，填写该参数或RealServerCertificateId参数
         /// </summary>
-        [JsonProperty("RealServerCertificateId")]
+        [Newtonsoft.Json.JsonProperty("RealServerCertificateId")]
         public string RealServerCertificateId{ get; set; }
 
         /// <summary>
         /// 该字段已废弃，请使用创建规则和修改规则中的SNI功能。
         /// </summary>
-        [JsonProperty("RealServerCertificateDomain")]
+        [Newtonsoft.Json.JsonProperty("RealServerCertificateDomain")]
         public string RealServerCertificateDomain{ get; set; }
 
         /// <summary>
         /// 多源站CA证书ID，从证书管理页获取。源站认证时，填写该参数或RealServerCertificateId参数
         /// </summary>
-        [JsonProperty("PolyRealServerCertificateIds")]
+        [Newtonsoft.Json.JsonProperty("PolyRealServerCertificateIds")]
         public string[] PolyRealServerCertificateIds{ get; set; }
 
         /// <summary>
         /// TLS支持的版本
         /// 支持TLSv1，TLSv1.1,TLSv1.2,TLSv1.3
         /// </summary>
-        [JsonProperty("TLSSupportVersion")]
+        [Newtonsoft.Json.JsonProperty("TLSSupportVersion")]
         public string[] TLSSupportVersion{ get; set; }
 
         /// <summary>
         /// 支持的TLS密码套件，可选值为：
         /// [GAAP_TLS_CIPHERS_WIDE,GAAPTLS_CIPHERS_GENERAL,GAAPTLS_CIPHERS_STRICT]
         /// </summary>
-        [JsonProperty("TLSCiphers")]
+        [Newtonsoft.Json.JsonProperty("TLSCiphers")]
         public string TLSCiphers{ get; set; }
 
 

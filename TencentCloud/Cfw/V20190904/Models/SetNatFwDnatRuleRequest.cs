@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetNatFwDnatRuleRequest : AbstractModel
+    public class SetNatFwDnatRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0：cfw新增模式，1：cfw接入模式。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
         /// 操作类型，可选值：add，del，modify。
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// 防火墙实例id，该字段必须传递。
         /// </summary>
-        [JsonProperty("CfwInstance")]
+        [Newtonsoft.Json.JsonProperty("CfwInstance")]
         public string CfwInstance{ get; set; }
 
         /// <summary>
         /// 添加或删除操作的Dnat规则列表。
         /// </summary>
-        [JsonProperty("AddOrDelDnatRules")]
+        [Newtonsoft.Json.JsonProperty("AddOrDelDnatRules")]
         public CfwNatDnatRule[] AddOrDelDnatRules{ get; set; }
 
         /// <summary>
         /// 修改操作的原始Dnat规则
         /// </summary>
-        [JsonProperty("OriginDnat")]
+        [Newtonsoft.Json.JsonProperty("OriginDnat")]
         public CfwNatDnatRule OriginDnat{ get; set; }
 
         /// <summary>
         /// 修改操作的新的Dnat规则
         /// </summary>
-        [JsonProperty("NewDnat")]
+        [Newtonsoft.Json.JsonProperty("NewDnat")]
         public CfwNatDnatRule NewDnat{ get; set; }
 
 

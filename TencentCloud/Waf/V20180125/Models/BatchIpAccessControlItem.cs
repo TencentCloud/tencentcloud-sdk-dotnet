@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchIpAccessControlItem : AbstractModel
+    public class BatchIpAccessControlItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// mongo表自增Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         [System.Obsolete]
         public string Id{ get; set; }
 
         /// <summary>
         /// 黑名单42或白名单40
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public long? ActionType{ get; set; }
 
         /// <summary>
         /// 黑白名单的IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         [System.Obsolete]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// batch为批量域名，batch-group为防护对象组
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("TsVersion")]
+        [Newtonsoft.Json.JsonProperty("TsVersion")]
         public ulong? TsVersion{ get; set; }
 
         /// <summary>
         /// 超时时间
         /// </summary>
-        [JsonProperty("ValidTs")]
+        [Newtonsoft.Json.JsonProperty("ValidTs")]
         public long? ValidTs{ get; set; }
 
         /// <summary>
         /// 域名列表
         /// </summary>
-        [JsonProperty("Hosts")]
+        [Newtonsoft.Json.JsonProperty("Hosts")]
         public string[] Hosts{ get; set; }
 
         /// <summary>
-        /// 55101145
+        /// 黑白名单规则 ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// IP列表
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 定时任务类型
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public string JobType{ get; set; }
 
         /// <summary>
         /// 周期任务类型
         /// </summary>
-        [JsonProperty("CronType")]
+        [Newtonsoft.Json.JsonProperty("CronType")]
         public string CronType{ get; set; }
 
         /// <summary>
         /// 定时任务配置详情
         /// </summary>
-        [JsonProperty("JobDateTime")]
+        [Newtonsoft.Json.JsonProperty("JobDateTime")]
         public JobDateTime JobDateTime{ get; set; }
 
         /// <summary>
         /// 生效状态
         /// </summary>
-        [JsonProperty("ValidStatus")]
+        [Newtonsoft.Json.JsonProperty("ValidStatus")]
         public long? ValidStatus{ get; set; }
 
         /// <summary>
         /// 防护对象组ID列表，如果绑定的是防护对象组
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public ulong?[] GroupIds{ get; set; }
 
 

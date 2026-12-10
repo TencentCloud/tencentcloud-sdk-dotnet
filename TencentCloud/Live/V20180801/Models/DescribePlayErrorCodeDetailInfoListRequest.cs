@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePlayErrorCodeDetailInfoListRequest : AbstractModel
+    public class DescribePlayErrorCodeDetailInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 例如：2019-01-08T10:00:00Z。
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/267/38543#:~:text=I-,ISO,-%E6%97%A5%E6%9C%9F%E6%A0%BC%E5%BC%8F)。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -40,32 +38,32 @@ namespace TencentCloud.Live.V20180801.Models
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/267/38543#:~:text=I-,ISO,-%E6%97%A5%E6%9C%9F%E6%A0%BC%E5%BC%8F)。
         /// 注：EndTime 和 StartTime 只支持最近1天的数据查询。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 查询粒度：
         /// 1-1分钟粒度。
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public ulong? Granularity{ get; set; }
 
         /// <summary>
         /// 是，可选值包括”4xx”,”5xx”，支持”4xx,5xx”等这种混合模式。
         /// </summary>
-        [JsonProperty("StatType")]
+        [Newtonsoft.Json.JsonProperty("StatType")]
         public string StatType{ get; set; }
 
         /// <summary>
         /// 播放域名列表。
         /// </summary>
-        [JsonProperty("PlayDomains")]
+        [Newtonsoft.Json.JsonProperty("PlayDomains")]
         public string[] PlayDomains{ get; set; }
 
         /// <summary>
         /// 地域，可选值：Mainland，Oversea，China，Foreign，Global（默认值）；如果为空，查询总的数据；如果为“Mainland”，查询中国大陆的数据；如果为“Oversea”，则查询中国大陆以外的数据；如果为China，查询中国的数据（包括港澳台）；如果为Foreign，查询国外的数据（不包括港澳台）。
         /// </summary>
-        [JsonProperty("MainlandOrOversea")]
+        [Newtonsoft.Json.JsonProperty("MainlandOrOversea")]
         public string MainlandOrOversea{ get; set; }
 
 

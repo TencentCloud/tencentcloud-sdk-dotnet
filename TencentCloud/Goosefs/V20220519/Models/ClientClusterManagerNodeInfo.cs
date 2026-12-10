@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClientClusterManagerNodeInfo : AbstractModel
+    public class ClientClusterManagerNodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户端节点IP
         /// </summary>
-        [JsonProperty("NodeIp")]
+        [Newtonsoft.Json.JsonProperty("NodeIp")]
         public string NodeIp{ get; set; }
 
         /// <summary>
         /// 节点Instance Id
         /// </summary>
-        [JsonProperty("NodeInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NodeInstanceId")]
         public string NodeInstanceId{ get; set; }
 
         /// <summary>
         /// 初始密码
         /// </summary>
-        [JsonProperty("InitialPassword")]
+        [Newtonsoft.Json.JsonProperty("InitialPassword")]
         public string InitialPassword{ get; set; }
 
         /// <summary>
         /// 所属集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

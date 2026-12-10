@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceClassRequest : AbstractModel
+    public class DescribeDeviceClassRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否仅查询在售标准机型配置信息。取值0：查询所有机型；1：查询在售机型。默认为1
         /// </summary>
-        [JsonProperty("OnSale")]
+        [Newtonsoft.Json.JsonProperty("OnSale")]
         public ulong? OnSale{ get; set; }
 
         /// <summary>
         /// 是否返回价格信息。取值0：不返回价格信息，接口返回速度更快；1：返回价格信息。默认为1
         /// </summary>
-        [JsonProperty("NeedPriceInfo")]
+        [Newtonsoft.Json.JsonProperty("NeedPriceInfo")]
         public ulong? NeedPriceInfo{ get; set; }
 
 

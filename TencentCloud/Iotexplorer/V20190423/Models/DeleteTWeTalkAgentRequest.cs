@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTWeTalkAgentRequest : AbstractModel
+    public class DeleteTWeTalkAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>智能体ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
 

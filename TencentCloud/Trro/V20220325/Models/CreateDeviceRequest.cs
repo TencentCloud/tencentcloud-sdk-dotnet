@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeviceRequest : AbstractModel
+    public class CreateDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>创建设备所归属的项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>创建设备ID，项目内需要唯一，由小写英文字母、数字和下划线构成，长度不超过32</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>创建设备名称，长度小于24, 可包含中文、数字、英文字母和下划线</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>设备类型</p><p>枚举值：</p><ul><li>field： 现场设备（受控设备）</li><li>remote： 远端设备（操控设备）</li></ul>
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// <p>设备认证口令，由大小写英文字母和数字构成，须为16位</p>
         /// </summary>
-        [JsonProperty("DeviceToken")]
+        [Newtonsoft.Json.JsonProperty("DeviceToken")]
         public string DeviceToken{ get; set; }
 
 

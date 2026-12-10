@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetLabEventRequest : AbstractModel
+    public class GetLabEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据实验室ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>每页数量</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>开始时间（毫秒时间戳）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间（毫秒时间戳）</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>排序字段列表</p>
         /// </summary>
-        [JsonProperty("SortFields")]
+        [Newtonsoft.Json.JsonProperty("SortFields")]
         public SortField[] SortFields{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranslationConfig : AbstractModel
+    public class TranslationConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 翻译的目标语言，目标语种列表（ISO 639-1）
         /// </summary>
-        [JsonProperty("TargetLanguages")]
+        [Newtonsoft.Json.JsonProperty("TargetLanguages")]
         public string[] TargetLanguages{ get; set; }
 
         /// <summary>
         ///  1： 仅文字翻译，  2： 语音同传
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
         /// 语音同传配置，开启同传时，需要传递
         /// </summary>
-        [JsonProperty("TTSConfig")]
+        [Newtonsoft.Json.JsonProperty("TTSConfig")]
         public TTSConfig TTSConfig{ get; set; }
 
         /// <summary>
         /// 翻译术语集合
         /// </summary>
-        [JsonProperty("Terminology")]
+        [Newtonsoft.Json.JsonProperty("Terminology")]
         public Terminology[] Terminology{ get; set; }
 
 

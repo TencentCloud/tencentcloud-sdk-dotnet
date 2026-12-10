@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAclRuleRequest : AbstractModel
+    public class DescribeAclRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ckafka集群实例Id，可通过[DescribeInstances](https://cloud.tencent.com/document/product/597/40835)接口获取
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// ACL规则名
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// ACL规则匹配类型 （PREFIXED：前缀匹配，PRESET：预设策略）
         /// </summary>
-        [JsonProperty("PatternType")]
+        [Newtonsoft.Json.JsonProperty("PatternType")]
         public string PatternType{ get; set; }
 
         /// <summary>
         /// 是否读取简略的ACL规则，默认值为false，表示不读取简略的ACL规则。
         /// </summary>
-        [JsonProperty("IsSimplified")]
+        [Newtonsoft.Json.JsonProperty("IsSimplified")]
         public bool? IsSimplified{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetVodCloudStorageVideoListRequest : AbstractModel
+    public class GetVodCloudStorageVideoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品id</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>设备名称</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>日期</p><p>参数格式：格式 yyyy-MM-dd</p>
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// <p>通道id</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
         /// <summary>
         /// <p>开始时间；与 EndTime 必须同时填或同时省略</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// <p>用户id</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>时区</p>
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// <p>非加密文件的防盗链 URL 有效期</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("ExpireSec")]
+        [Newtonsoft.Json.JsonProperty("ExpireSec")]
         public ulong? ExpireSec{ get; set; }
 
         /// <summary>
         /// <p>0 Android，1 小程序，2 iOS，3 鸿蒙</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public ulong? Platform{ get; set; }
 
         /// <summary>
         /// <p>分页游标；首页传空，之后原样回填上一页响应的 Context</p>
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// <p>每页视频条数；&lt;=0 或不填默认 10，&gt;100 按 100 计</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
 

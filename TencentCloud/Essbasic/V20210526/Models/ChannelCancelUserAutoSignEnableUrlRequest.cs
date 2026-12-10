@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelCancelUserAutoSignEnableUrlRequest : AbstractModel
+    public class ChannelCancelUserAutoSignEnableUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>渠道应用相关信息</p>
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// <p>操作人信息</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// <p>授权签使用的场景值, 可以选择的场景值如下:</p><p>枚举值：</p><ul><li>E_PRESCRIPTION_AUTO_SIGN： 电子处方场景</li><li>OTHER： 通用场景</li></ul>
         /// </summary>
-        [JsonProperty("SceneKey")]
+        [Newtonsoft.Json.JsonProperty("SceneKey")]
         public string SceneKey{ get; set; }
 
         /// <summary>
         /// <p>指定撤销链接的用户信息，包含姓名、证件类型、证件号码。</p>
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public UserThreeFactor UserInfo{ get; set; }
 
 

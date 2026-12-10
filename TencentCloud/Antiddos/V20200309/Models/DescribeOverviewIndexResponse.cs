@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOverviewIndexResponse : AbstractModel
+    public class DescribeOverviewIndexResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP总数
         /// </summary>
-        [JsonProperty("AllIpCount")]
+        [Newtonsoft.Json.JsonProperty("AllIpCount")]
         public ulong? AllIpCount{ get; set; }
 
         /// <summary>
         /// 高防IP总数（包含高防包+高防IP）
         /// </summary>
-        [JsonProperty("AntiddosIpCount")]
+        [Newtonsoft.Json.JsonProperty("AntiddosIpCount")]
         public ulong? AntiddosIpCount{ get; set; }
 
         /// <summary>
         /// 攻击IP总数
         /// </summary>
-        [JsonProperty("AttackIpCount")]
+        [Newtonsoft.Json.JsonProperty("AttackIpCount")]
         public ulong? AttackIpCount{ get; set; }
 
         /// <summary>
         /// 封堵IP总数
         /// </summary>
-        [JsonProperty("BlockIpCount")]
+        [Newtonsoft.Json.JsonProperty("BlockIpCount")]
         public ulong? BlockIpCount{ get; set; }
 
         /// <summary>
         /// 高防域名总数
         /// </summary>
-        [JsonProperty("AntiddosDomainCount")]
+        [Newtonsoft.Json.JsonProperty("AntiddosDomainCount")]
         public ulong? AntiddosDomainCount{ get; set; }
 
         /// <summary>
         /// 攻击域名总数
         /// </summary>
-        [JsonProperty("AttackDomainCount")]
+        [Newtonsoft.Json.JsonProperty("AttackDomainCount")]
         public ulong? AttackDomainCount{ get; set; }
 
         /// <summary>
         /// 攻击流量峰值
         /// </summary>
-        [JsonProperty("MaxAttackFlow")]
+        [Newtonsoft.Json.JsonProperty("MaxAttackFlow")]
         public ulong? MaxAttackFlow{ get; set; }
 
         /// <summary>
         /// 当前最近一条攻击中的起始时间
         /// </summary>
-        [JsonProperty("NewAttackTime")]
+        [Newtonsoft.Json.JsonProperty("NewAttackTime")]
         public string NewAttackTime{ get; set; }
 
         /// <summary>
         /// 当前最近一条攻击中的IP
         /// </summary>
-        [JsonProperty("NewAttackIp")]
+        [Newtonsoft.Json.JsonProperty("NewAttackIp")]
         public string NewAttackIp{ get; set; }
 
         /// <summary>
         /// 当前最近一条攻击中的攻击类型
         /// </summary>
-        [JsonProperty("NewAttackType")]
+        [Newtonsoft.Json.JsonProperty("NewAttackType")]
         public string NewAttackType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

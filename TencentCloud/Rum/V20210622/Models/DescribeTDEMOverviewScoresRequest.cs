@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTDEMOverviewScoresRequest : AbstractModel
+    public class DescribeTDEMOverviewScoresRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID 列表，1-200（必填）</p>
         /// </summary>
-        [JsonProperty("AppIds")]
+        [Newtonsoft.Json.JsonProperty("AppIds")]
         public string[] AppIds{ get; set; }
 
         /// <summary>
         /// <p>开始时间 Unix 毫秒（必填）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间 Unix 毫秒（必填）</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>筛选条件 JSON 字符串，格式为 [{Key,Op,Values}]。可选。总览总分按环境筛选时传入。</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public string Filters{ get; set; }
 
 

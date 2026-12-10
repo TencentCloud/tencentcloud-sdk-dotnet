@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentAppModelServicesRequest : AbstractModel
+    public class ModifyAgentAppModelServicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 关联的model service
         /// </summary>
-        [JsonProperty("ModelServices")]
+        [Newtonsoft.Json.JsonProperty("ModelServices")]
         public AgentAppModelServiceDTO[] ModelServices{ get; set; }
 
 

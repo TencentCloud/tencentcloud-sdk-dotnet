@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDeploymentRequest : AbstractModel
+    public class ModifyDeploymentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待修改的 Deployment ID。</p>
         /// </summary>
-        [JsonProperty("DeploymentId")]
+        [Newtonsoft.Json.JsonProperty("DeploymentId")]
         public string DeploymentId{ get; set; }
 
         /// <summary>
         /// <p>完整替换伸缩配置；提供时必须包含全部三个成员。</p>
         /// </summary>
-        [JsonProperty("ScalingConfiguration")]
+        [Newtonsoft.Json.JsonProperty("ScalingConfiguration")]
         public ScalingConfiguration ScalingConfiguration{ get; set; }
 
         /// <summary>
         /// <p>完整替换生命周期配置；提供时必须包含全部两个成员。</p>
         /// </summary>
-        [JsonProperty("LifecycleConfiguration")]
+        [Newtonsoft.Json.JsonProperty("LifecycleConfiguration")]
         public LifecycleConfiguration LifecycleConfiguration{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

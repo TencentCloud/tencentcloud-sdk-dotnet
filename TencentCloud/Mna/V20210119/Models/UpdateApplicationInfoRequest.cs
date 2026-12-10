@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateApplicationInfoRequest : AbstractModel
+    public class UpdateApplicationInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("MpApplicationId")]
+        [Newtonsoft.Json.JsonProperty("MpApplicationId")]
         public string MpApplicationId{ get; set; }
 
         /// <summary>
         /// 新建应用的应用名
         /// </summary>
-        [JsonProperty("MpApplicationName")]
+        [Newtonsoft.Json.JsonProperty("MpApplicationName")]
         public string MpApplicationName{ get; set; }
 
         /// <summary>
         /// 新建设备的备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。 具体含义： 公有云网关：即该设备只能接入公有云网关（就近接入） 自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入） 公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）
         /// </summary>
-        [JsonProperty("AccessScope")]
+        [Newtonsoft.Json.JsonProperty("AccessScope")]
         public long? AccessScope{ get; set; }
 
 

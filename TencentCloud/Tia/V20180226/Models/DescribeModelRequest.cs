@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tia.V20180226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelRequest : AbstractModel
+    public class DescribeModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模型所在集群名称，`集群模式` 必填
         /// </summary>
-        [JsonProperty("Cluster")]
+        [Newtonsoft.Json.JsonProperty("Cluster")]
         public string Cluster{ get; set; }
 
         /// <summary>
         /// 模型类型，取值 `serverless` 即为 `无服务器模式`，否则为 `集群模式`
         /// </summary>
-        [JsonProperty("ServType")]
+        [Newtonsoft.Json.JsonProperty("ServType")]
         public string ServType{ get; set; }
 
 

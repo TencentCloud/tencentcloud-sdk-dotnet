@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusAgentInstancesRequest : AbstractModel
+    public class DescribePrometheusAgentInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// 可以是tke, eks, edge的集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

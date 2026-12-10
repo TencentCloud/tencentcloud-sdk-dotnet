@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupVolumeInfo : AbstractModel
+    public class BackupVolumeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份使用量
         /// </summary>
-        [JsonProperty("BackupVolume")]
+        [Newtonsoft.Json.JsonProperty("BackupVolume")]
         public float? BackupVolume{ get; set; }
 
         /// <summary>
         /// 备份类型
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// 备份方式
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
 

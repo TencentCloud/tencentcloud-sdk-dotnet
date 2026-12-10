@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRepositoryAccessPersonalRequest : AbstractModel
+    public class ModifyRepositoryAccessPersonalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库名称
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// 默认值为0, 1公共，0私有
         /// </summary>
-        [JsonProperty("Public")]
+        [Newtonsoft.Json.JsonProperty("Public")]
         public long? Public{ get; set; }
 
 

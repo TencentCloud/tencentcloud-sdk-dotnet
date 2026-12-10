@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PoliticalConfigureInfoForUpdate : AbstractModel
+    public class PoliticalConfigureInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 画面涉敏控制参数。
         /// </summary>
-        [JsonProperty("ImgReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("ImgReviewInfo")]
         public PoliticalImgReviewTemplateInfoForUpdate ImgReviewInfo{ get; set; }
 
         /// <summary>
         /// 语音涉敏控制参数。
         /// </summary>
-        [JsonProperty("AsrReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("AsrReviewInfo")]
         public PoliticalAsrReviewTemplateInfoForUpdate AsrReviewInfo{ get; set; }
 
         /// <summary>
         /// 文本涉敏控制参数。
         /// </summary>
-        [JsonProperty("OcrReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("OcrReviewInfo")]
         public PoliticalOcrReviewTemplateInfoForUpdate OcrReviewInfo{ get; set; }
 
 

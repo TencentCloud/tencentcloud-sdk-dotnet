@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppTriggerWebhookParamSchemaConfig : AbstractModel
+    public class AppTriggerWebhookParamSchemaConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>触发器API参数列表</p>
         /// </summary>
-        [JsonProperty("SchemaList")]
+        [Newtonsoft.Json.JsonProperty("SchemaList")]
         public AppTriggerParamSchema[] SchemaList{ get; set; }
 
 

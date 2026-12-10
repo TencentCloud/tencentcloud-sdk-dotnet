@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendMessageRequest : AbstractModel
+    public class SendMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云 RocketMQ 实例 ID，从 [DescribeFusionInstanceList](https://cloud.tencent.com/document/api/1493/106745) 接口或控制台获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 主题名称，从 [DescribeTopicList](https://cloud.tencent.com/document/api/1493/96030) 接口返回的 [TopicItem](https://cloud.tencent.com/document/api/1493/96031#TopicItem) 或控制台获得。
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// <p>消息内容</p>
         /// </summary>
-        [JsonProperty("MsgBody")]
+        [Newtonsoft.Json.JsonProperty("MsgBody")]
         public string MsgBody{ get; set; }
 
         /// <summary>
         /// <p>消息Key</p>
         /// </summary>
-        [JsonProperty("MsgKey")]
+        [Newtonsoft.Json.JsonProperty("MsgKey")]
         public string MsgKey{ get; set; }
 
         /// <summary>
         /// <p>消息Tag</p>
         /// </summary>
-        [JsonProperty("MsgTag")]
+        [Newtonsoft.Json.JsonProperty("MsgTag")]
         public string MsgTag{ get; set; }
 
         /// <summary>
         /// <p>轻量主题</p>
         /// </summary>
-        [JsonProperty("LiteTopic")]
+        [Newtonsoft.Json.JsonProperty("LiteTopic")]
         public string LiteTopic{ get; set; }
 
         /// <summary>
         /// <p>指定队列优先级</p>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
 

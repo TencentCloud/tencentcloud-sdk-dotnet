@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterCheckTaskItem : AbstractModel
+    public class ClusterCheckTaskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定要扫描的集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群所属地域
         /// </summary>
-        [JsonProperty("ClusterRegion")]
+        [Newtonsoft.Json.JsonProperty("ClusterRegion")]
         public string ClusterRegion{ get; set; }
 
         /// <summary>
         /// 指定要扫描的节点IP
         /// </summary>
-        [JsonProperty("NodeIp")]
+        [Newtonsoft.Json.JsonProperty("NodeIp")]
         public string NodeIp{ get; set; }
 
         /// <summary>
         /// 按照要扫描的workload名字
         /// </summary>
-        [JsonProperty("WorkloadName")]
+        [Newtonsoft.Json.JsonProperty("WorkloadName")]
         public string WorkloadName{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyResourceUserGroupResourceRequest : AbstractModel
+    public class ModifyResourceUserGroupResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 用户id
         /// </summary>
-        [JsonProperty("UserGroupId")]
+        [Newtonsoft.Json.JsonProperty("UserGroupId")]
         public long? UserGroupId{ get; set; }
 
         /// <summary>
         /// 资源
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public UserResourceDTO Resource{ get; set; }
 
         /// <summary>
         /// 实体类
         /// </summary>
-        [JsonProperty("EntityIds")]
+        [Newtonsoft.Json.JsonProperty("EntityIds")]
         public long?[] EntityIds{ get; set; }
 
         /// <summary>
         /// 资源类型
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrderBy : AbstractModel
+    public class OrderBy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要排序的字段，现支持 startTIme, endTime, duration
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// asc 顺序排序 / desc 倒序排序
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

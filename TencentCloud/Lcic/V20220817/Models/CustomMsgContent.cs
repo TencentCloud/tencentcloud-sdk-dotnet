@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomMsgContent : AbstractModel
+    public class CustomMsgContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义消息数据。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// 自定义消息描述信息。
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 扩展字段。
         /// </summary>
-        [JsonProperty("Ext")]
+        [Newtonsoft.Json.JsonProperty("Ext")]
         public string Ext{ get; set; }
 
 

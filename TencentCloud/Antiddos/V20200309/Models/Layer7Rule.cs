@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Layer7Rule : AbstractModel
+    public class Layer7Rule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 转发类型列表
         /// </summary>
-        [JsonProperty("ProxyTypeList")]
+        [Newtonsoft.Json.JsonProperty("ProxyTypeList")]
         public ProxyTypeInfo[] ProxyTypeList{ get; set; }
 
         /// <summary>
         /// 源站列表
         /// </summary>
-        [JsonProperty("RealServers")]
+        [Newtonsoft.Json.JsonProperty("RealServers")]
         public SourceServer[] RealServers{ get; set; }
 
         /// <summary>
         /// 资源实例
         /// </summary>
-        [JsonProperty("InstanceDetails")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetails")]
         public InstanceRelation[] InstanceDetails{ get; set; }
 
         /// <summary>
         /// 规则所属的资源实例
         /// </summary>
-        [JsonProperty("InstanceDetailRule")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetailRule")]
         public RuleInstanceRelation[] InstanceDetailRule{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 端口号
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
 

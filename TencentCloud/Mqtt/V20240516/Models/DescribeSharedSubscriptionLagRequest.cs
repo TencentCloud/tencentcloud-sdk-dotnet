@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSharedSubscriptionLagRequest : AbstractModel
+    public class DescribeSharedSubscriptionLagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id	
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 共享订阅表达式
         /// </summary>
-        [JsonProperty("SharedSubscription")]
+        [Newtonsoft.Json.JsonProperty("SharedSubscription")]
         public string SharedSubscription{ get; set; }
 
 

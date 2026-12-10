@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceListRequest : AbstractModel
+    public class DescribeResourceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大禹子产品代号（bgp表示独享包；bgp-multip表示共享包；bgpip表示高防IP；net表示高防IP专业版）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 地域码搜索，可选，当不指定地域时空数组，当指定地域时，填地域码。例如：["gz", "sh"]
         /// </summary>
-        [JsonProperty("RegionList")]
+        [Newtonsoft.Json.JsonProperty("RegionList")]
         public string[] RegionList{ get; set; }
 
         /// <summary>
         /// 线路搜索，可选，只有当获取高防IP资源列表是可以选填，取值为[1（BGP线路），2（南京电信），3（南京联通），99（第三方合作线路）]，当获取其他产品时请填空数组；
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public ulong?[] Line{ get; set; }
 
         /// <summary>
         /// 资源ID搜索，可选，当不为空数组时表示获取指定资源的资源列表；
         /// </summary>
-        [JsonProperty("IdList")]
+        [Newtonsoft.Json.JsonProperty("IdList")]
         public string[] IdList{ get; set; }
 
         /// <summary>
         /// 资源名称搜索，可选，当不为空字符串时表示按名称搜索资源；
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// IP搜索列表，可选，当不为空时表示按照IP搜索资源；
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
         /// <summary>
         /// 资源状态搜索列表，可选，取值为[0（运行中）, 1（清洗中）, 2（封堵中）]，当填空数组时不进行状态搜索；
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong?[] Status{ get; set; }
 
         /// <summary>
         /// 即将到期搜索；可选，取值为[0（不搜索），1（搜索即将到期的资源）]
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public ulong? Expire{ get; set; }
 
         /// <summary>
         /// 排序字段，可选
         /// </summary>
-        [JsonProperty("OderBy")]
+        [Newtonsoft.Json.JsonProperty("OderBy")]
         public OrderBy[] OderBy{ get; set; }
 
         /// <summary>
         /// 一页条数，填0表示不分页
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 页起始偏移，取值为(页码-1)*一页条数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 高防IP专业版资源的CNAME，可选，只对高防IP专业版资源列表有效；
         /// </summary>
-        [JsonProperty("CName")]
+        [Newtonsoft.Json.JsonProperty("CName")]
         public string CName{ get; set; }
 
         /// <summary>
         /// 高防IP专业版资源的域名，可选，只对高防IP专业版资源列表有效；
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

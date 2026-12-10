@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrorPageReference : AbstractModel
+    public class ErrorPageReference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引用的业务 ID，如自定义拦截规则 ID。
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
 

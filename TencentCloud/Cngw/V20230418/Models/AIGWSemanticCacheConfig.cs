@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWSemanticCacheConfig : AbstractModel
+    public class AIGWSemanticCacheConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>开启语义缓存</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>语义相似度</p>
         /// </summary>
-        [JsonProperty("SimilarityThreshold")]
+        [Newtonsoft.Json.JsonProperty("SimilarityThreshold")]
         public float? SimilarityThreshold{ get; set; }
 
         /// <summary>
         /// <p>最大token距离</p>
         /// </summary>
-        [JsonProperty("MaxTokenDistance")]
+        [Newtonsoft.Json.JsonProperty("MaxTokenDistance")]
         public long? MaxTokenDistance{ get; set; }
 
         /// <summary>
         /// <p>缓存超时时间</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public long? TTL{ get; set; }
 
         /// <summary>
         /// <p>vdb 配置</p>
         /// </summary>
-        [JsonProperty("VDBConfig")]
+        [Newtonsoft.Json.JsonProperty("VDBConfig")]
         public AIGWVDBConfig VDBConfig{ get; set; }
 
         /// <summary>
         /// <p>语义缓存配置类型</p><p>枚举值：</p><ul><li>ES： ES</li><li>VDB： VDB</li></ul>
         /// </summary>
-        [JsonProperty("VectorStoreType")]
+        [Newtonsoft.Json.JsonProperty("VectorStoreType")]
         public string VectorStoreType{ get; set; }
 
         /// <summary>
         /// <p>ES 配置信息</p>
         /// </summary>
-        [JsonProperty("ESConfig")]
+        [Newtonsoft.Json.JsonProperty("ESConfig")]
         public AIGWESConfig ESConfig{ get; set; }
 
 

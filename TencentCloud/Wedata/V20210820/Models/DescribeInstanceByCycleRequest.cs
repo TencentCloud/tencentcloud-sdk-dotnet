@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceByCycleRequest : AbstractModel
+    public class DescribeInstanceByCycleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
 

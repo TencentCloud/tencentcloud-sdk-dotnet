@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyQualityRuleGroupRequest : AbstractModel
+    public class ModifyQualityRuleGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务参数
         /// </summary>
-        [JsonProperty("RuleGroupExecStrategyBOList")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupExecStrategyBOList")]
         public QualityRuleGroupExecStrategy[] RuleGroupExecStrategyBOList{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

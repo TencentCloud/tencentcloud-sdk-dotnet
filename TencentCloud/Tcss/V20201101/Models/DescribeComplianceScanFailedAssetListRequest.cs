@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComplianceScanFailedAssetListRequest : AbstractModel
+    public class DescribeComplianceScanFailedAssetListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,25 +29,25 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// ASSET_HOST, 主机
         /// ASSET_K8S, K8S资产
         /// </summary>
-        [JsonProperty("AssetTypeSet")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeSet")]
         public string[] AssetTypeSet{ get; set; }
 
         /// <summary>
         /// 起始偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回的数据量，默认为10，最大为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 查询过滤器
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ComplianceFilters[] Filters{ get; set; }
 
 

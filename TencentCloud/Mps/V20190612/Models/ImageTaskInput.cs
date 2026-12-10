@@ -17,111 +17,109 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageTaskInput : AbstractModel
+    public class ImageTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>图片编码配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EncodeConfig")]
+        [Newtonsoft.Json.JsonProperty("EncodeConfig")]
         public ImageEncodeConfig EncodeConfig{ get; set; }
 
         /// <summary>
         /// <p>图片增强配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnhanceConfig")]
+        [Newtonsoft.Json.JsonProperty("EnhanceConfig")]
         public ImageEnhanceConfig EnhanceConfig{ get; set; }
 
         /// <summary>
         /// <p>图片擦除配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EraseConfig")]
+        [Newtonsoft.Json.JsonProperty("EraseConfig")]
         public ImageEraseConfig EraseConfig{ get; set; }
 
         /// <summary>
         /// <p>盲水印配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BlindWatermarkConfig")]
+        [Newtonsoft.Json.JsonProperty("BlindWatermarkConfig")]
         public BlindWatermarkConfig BlindWatermarkConfig{ get; set; }
 
         /// <summary>
         /// <p>美颜配置。</p>
         /// </summary>
-        [JsonProperty("BeautyConfig")]
+        [Newtonsoft.Json.JsonProperty("BeautyConfig")]
         public BeautyConfig BeautyConfig{ get; set; }
 
         /// <summary>
         /// <p>图片基础转换能力。</p>
         /// </summary>
-        [JsonProperty("TransformConfig")]
+        [Newtonsoft.Json.JsonProperty("TransformConfig")]
         public ImageTransformConfig TransformConfig{ get; set; }
 
         /// <summary>
         /// <p>Ai 换装配置。</p>
         /// </summary>
-        [JsonProperty("AiTryOnConfig")]
+        [Newtonsoft.Json.JsonProperty("AiTryOnConfig")]
         public AiTryOnConfig AiTryOnConfig{ get; set; }
 
         /// <summary>
         /// <p>Ai套图配置。</p>
         /// </summary>
-        [JsonProperty("AiPosterSuiteConfig")]
+        [Newtonsoft.Json.JsonProperty("AiPosterSuiteConfig")]
         public AiPosterSuiteConfig AiPosterSuiteConfig{ get; set; }
 
         /// <summary>
         /// <p>生图任务配置</p>
         /// </summary>
-        [JsonProperty("CreateImageConfig")]
+        [Newtonsoft.Json.JsonProperty("CreateImageConfig")]
         public CreateImageConfig CreateImageConfig{ get; set; }
 
         /// <summary>
         /// <p>Ai抠图配置</p>
         /// </summary>
-        [JsonProperty("AiCutoutConfig")]
+        [Newtonsoft.Json.JsonProperty("AiCutoutConfig")]
         public AiCutoutConfig AiCutoutConfig{ get; set; }
 
         /// <summary>
         /// <p>Ai扩图配置</p>
         /// </summary>
-        [JsonProperty("AiExpansionConfig")]
+        [Newtonsoft.Json.JsonProperty("AiExpansionConfig")]
         public AiExpansionConfig AiExpansionConfig{ get; set; }
 
         /// <summary>
         /// <p>Ai分镜拆解配置</p>
         /// </summary>
-        [JsonProperty("AiStoryboardConfig")]
+        [Newtonsoft.Json.JsonProperty("AiStoryboardConfig")]
         public AiStoryboardConfig AiStoryboardConfig{ get; set; }
 
         /// <summary>
         /// <p>图片理解配置</p>
         /// </summary>
-        [JsonProperty("UnderstandImageConfig")]
+        [Newtonsoft.Json.JsonProperty("UnderstandImageConfig")]
         public UnderstandImageConfig UnderstandImageConfig{ get; set; }
 
         /// <summary>
         /// <p>图片质量评估配置</p>
         /// </summary>
-        [JsonProperty("ImageQualityConfig")]
+        [Newtonsoft.Json.JsonProperty("ImageQualityConfig")]
         public ImageQualityConfig ImageQualityConfig{ get; set; }
 
         /// <summary>
         /// <p>图层融合配置。</p>
         /// </summary>
-        [JsonProperty("AiComposeConfig")]
+        [Newtonsoft.Json.JsonProperty("AiComposeConfig")]
         public AiComposeConfig AiComposeConfig{ get; set; }
 
         /// <summary>
         /// <p>图层分离配置。</p>
         /// </summary>
-        [JsonProperty("AiDecomposeConfig")]
+        [Newtonsoft.Json.JsonProperty("AiDecomposeConfig")]
         public AiDecomposeConfig AiDecomposeConfig{ get; set; }
 
 

@@ -17,24 +17,34 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContactCollectInfo : AbstractModel
+    public class ContactCollectInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务联系人姓名
         /// </summary>
-        [JsonProperty("ContactName")]
+        [Newtonsoft.Json.JsonProperty("ContactName")]
         public string ContactName{ get; set; }
 
         /// <summary>
         /// 联系人电话
         /// </summary>
-        [JsonProperty("ContactPhone")]
+        [Newtonsoft.Json.JsonProperty("ContactPhone")]
         public string ContactPhone{ get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Id")]
+        public ulong? Id{ get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
+        public string CreateTime{ get; set; }
 
 
         /// <summary>
@@ -44,6 +54,8 @@ namespace TencentCloud.Chc.V20230418.Models
         {
             this.SetParamSimple(map, prefix + "ContactName", this.ContactName);
             this.SetParamSimple(map, prefix + "ContactPhone", this.ContactPhone);
+            this.SetParamSimple(map, prefix + "Id", this.Id);
+            this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
         }
     }
 }

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobView : AbstractModel
+    public class JobView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业ID</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>作业名称</p>
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// <p>作业描述</p>
         /// </summary>
-        [JsonProperty("JobDescription")]
+        [Newtonsoft.Json.JsonProperty("JobDescription")]
         public string JobDescription{ get; set; }
 
         /// <summary>
         /// <p>作业创建者</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>作业优先级</p>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
         /// <p>作业状态，包括CREATED, QUEING, STARTNG, RUNING, TERMINATING, TERMINATED, SUCCESS,<br>FAILED</p>
         /// </summary>
-        [JsonProperty("JobState")]
+        [Newtonsoft.Json.JsonProperty("JobState")]
         public string JobState{ get; set; }
 
         /// <summary>
         /// <p>作业所属集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>作业所属队列名称</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>完成作业任务所需资源</p>
         /// </summary>
-        [JsonProperty("OccupyResources")]
+        [Newtonsoft.Json.JsonProperty("OccupyResources")]
         public string OccupyResources{ get; set; }
 
         /// <summary>
         /// <p>作业任务创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>作业任务结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

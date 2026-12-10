@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShareDeviceToUserRequest : AbstractModel
+    public class ShareDeviceToUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 AppKey，用于解析 IotAppID 并完成签名校验</p>
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// <p>产品 ID</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>设备名</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>设备所有者 OpenID（必须已存在）</p>
         /// </summary>
-        [JsonProperty("OwnerOpenID")]
+        [Newtonsoft.Json.JsonProperty("OwnerOpenID")]
         public string OwnerOpenID{ get; set; }
 
         /// <summary>
         /// <p>被分享用户 OpenID（不存在则自动创建）</p>
         /// </summary>
-        [JsonProperty("ToOpenID")]
+        [Newtonsoft.Json.JsonProperty("ToOpenID")]
         public string ToOpenID{ get; set; }
 
         /// <summary>
         /// <p>被分享用户昵称（仅自动创建时使用）</p>
         /// </summary>
-        [JsonProperty("ToNickName")]
+        [Newtonsoft.Json.JsonProperty("ToNickName")]
         public string ToNickName{ get; set; }
 
 

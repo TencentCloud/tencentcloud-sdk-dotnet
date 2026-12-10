@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Endoscopy : AbstractModel
+    public class Endoscopy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 活检部位
         /// </summary>
-        [JsonProperty("BiopsyPart")]
+        [Newtonsoft.Json.JsonProperty("BiopsyPart")]
         public BiopsyPart BiopsyPart{ get; set; }
 
         /// <summary>
         /// 可见描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public EndoscopyDesc Desc{ get; set; }
 
         /// <summary>
         /// 结论
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public Summary Summary{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

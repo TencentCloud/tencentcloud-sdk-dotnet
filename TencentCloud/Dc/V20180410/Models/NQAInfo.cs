@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NQAInfo : AbstractModel
+    public class NQAInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 健康检查次数
         /// </summary>
-        [JsonProperty("ProbeFailedTimes")]
+        [Newtonsoft.Json.JsonProperty("ProbeFailedTimes")]
         public long? ProbeFailedTimes{ get; set; }
 
         /// <summary>
         /// 健康检查间隔
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
         /// 健康检查地址
         /// </summary>
-        [JsonProperty("DestinationIp")]
+        [Newtonsoft.Json.JsonProperty("DestinationIp")]
         public string DestinationIp{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdcpg.V20211118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterEndpointWanStatusRequest : AbstractModel
+    public class ModifyClusterEndpointWanStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 接入点ID
         /// </summary>
-        [JsonProperty("EndpointId")]
+        [Newtonsoft.Json.JsonProperty("EndpointId")]
         public string EndpointId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Tdcpg.V20211118.Models
         ///  - OPEN：开启外网 
         ///  - CLOSE：关闭外网
         /// </summary>
-        [JsonProperty("WanStatus")]
+        [Newtonsoft.Json.JsonProperty("WanStatus")]
         public string WanStatus{ get; set; }
 
 

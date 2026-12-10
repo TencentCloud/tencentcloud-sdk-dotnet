@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEnvPlansRequest : AbstractModel
+    public class DescribeEnvPlansRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>套餐英文标识，不指定则返回所有可售卖套餐</p><p>枚举值：</p><ul><li>baas_integration： 集成版</li><li>baas_personal： 个人版</li><li>baas_pf_standard： 标准版</li><li>baas_pf_enterprise： 企业版</li><li>baas_pf_enterprise_senior： 企业高级版</li></ul>
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
 

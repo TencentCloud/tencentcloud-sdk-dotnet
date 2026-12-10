@@ -17,191 +17,189 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatInstanceInfo : AbstractModel
+    public class NatInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>nat实例id</p>
         /// </summary>
-        [JsonProperty("NatinsId")]
+        [Newtonsoft.Json.JsonProperty("NatinsId")]
         public string NatinsId{ get; set; }
 
         /// <summary>
         /// <p>nat实例名称</p>
         /// </summary>
-        [JsonProperty("NatinsName")]
+        [Newtonsoft.Json.JsonProperty("NatinsName")]
         public string NatinsName{ get; set; }
 
         /// <summary>
         /// <p>实例所在地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>0: 新增模式，1:接入模式</p>
         /// </summary>
-        [JsonProperty("FwMode")]
+        [Newtonsoft.Json.JsonProperty("FwMode")]
         public long? FwMode{ get; set; }
 
         /// <summary>
         /// <p>实例带宽大小 Mbps</p>
         /// </summary>
-        [JsonProperty("BandWidth")]
+        [Newtonsoft.Json.JsonProperty("BandWidth")]
         public long? BandWidth{ get; set; }
 
         /// <summary>
         /// <p>入向带宽峰值 bps</p>
         /// </summary>
-        [JsonProperty("InFlowMax")]
+        [Newtonsoft.Json.JsonProperty("InFlowMax")]
         public long? InFlowMax{ get; set; }
 
         /// <summary>
         /// <p>出向带宽峰值 bps</p>
         /// </summary>
-        [JsonProperty("OutFlowMax")]
+        [Newtonsoft.Json.JsonProperty("OutFlowMax")]
         public ulong? OutFlowMax{ get; set; }
 
         /// <summary>
         /// <p>地域中文信息</p>
         /// </summary>
-        [JsonProperty("RegionZh")]
+        [Newtonsoft.Json.JsonProperty("RegionZh")]
         public string RegionZh{ get; set; }
 
         /// <summary>
         /// <p>公网ip数组</p>
         /// </summary>
-        [JsonProperty("EipAddress")]
+        [Newtonsoft.Json.JsonProperty("EipAddress")]
         public string[] EipAddress{ get; set; }
 
         /// <summary>
         /// <p>内外使用ip数组</p>
         /// </summary>
-        [JsonProperty("VpcIp")]
+        [Newtonsoft.Json.JsonProperty("VpcIp")]
         public string[] VpcIp{ get; set; }
 
         /// <summary>
         /// <p>实例关联子网数组</p>
         /// </summary>
-        [JsonProperty("Subnets")]
+        [Newtonsoft.Json.JsonProperty("Subnets")]
         public string[] Subnets{ get; set; }
 
         /// <summary>
         /// <p>0 :正常 1：正在初始化</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>地域区域信息</p>
         /// </summary>
-        [JsonProperty("RegionDetail")]
+        [Newtonsoft.Json.JsonProperty("RegionDetail")]
         public string RegionDetail{ get; set; }
 
         /// <summary>
         /// <p>实例所在可用区</p>
         /// </summary>
-        [JsonProperty("ZoneZh")]
+        [Newtonsoft.Json.JsonProperty("ZoneZh")]
         public string ZoneZh{ get; set; }
 
         /// <summary>
         /// <p>实例所在可用区</p>
         /// </summary>
-        [JsonProperty("ZoneZhBak")]
+        [Newtonsoft.Json.JsonProperty("ZoneZhBak")]
         public string ZoneZhBak{ get; set; }
 
         /// <summary>
         /// <p>已使用规则数</p>
         /// </summary>
-        [JsonProperty("RuleUsed")]
+        [Newtonsoft.Json.JsonProperty("RuleUsed")]
         public ulong? RuleUsed{ get; set; }
 
         /// <summary>
         /// <p>实例的规则限制最大规格数</p>
         /// </summary>
-        [JsonProperty("RuleMax")]
+        [Newtonsoft.Json.JsonProperty("RuleMax")]
         public ulong? RuleMax{ get; set; }
 
         /// <summary>
         /// <p>实例引擎版本</p>
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
         /// <p>引擎是否可升级：0，不可升级；1，可升级</p>
         /// </summary>
-        [JsonProperty("UpdateEnable")]
+        [Newtonsoft.Json.JsonProperty("UpdateEnable")]
         public long? UpdateEnable{ get; set; }
 
         /// <summary>
         /// <p>是的需要升级引擎 支持 nat拨测 1需要 0不需要</p>
         /// </summary>
-        [JsonProperty("NeedProbeEngineUpdate")]
+        [Newtonsoft.Json.JsonProperty("NeedProbeEngineUpdate")]
         public long? NeedProbeEngineUpdate{ get; set; }
 
         /// <summary>
         /// <p>引擎运行模式，Normal:正常, OnlyRoute:透明模式</p>
         /// </summary>
-        [JsonProperty("TrafficMode")]
+        [Newtonsoft.Json.JsonProperty("TrafficMode")]
         public string TrafficMode{ get; set; }
 
         /// <summary>
         /// <p>实例主所在可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>实例备所在可用区</p>
         /// </summary>
-        [JsonProperty("ZoneBak")]
+        [Newtonsoft.Json.JsonProperty("ZoneBak")]
         public string ZoneBak{ get; set; }
 
         /// <summary>
         /// <p>引擎预约升级时间</p>
         /// </summary>
-        [JsonProperty("ReserveTime")]
+        [Newtonsoft.Json.JsonProperty("ReserveTime")]
         public string ReserveTime{ get; set; }
 
         /// <summary>
         /// <p>引擎预约升级版本</p>
         /// </summary>
-        [JsonProperty("ReserveVersion")]
+        [Newtonsoft.Json.JsonProperty("ReserveVersion")]
         public string ReserveVersion{ get; set; }
 
         /// <summary>
         /// <p>引擎预约升级版本状态 stable:稳定版；previewed:预览版</p>
         /// </summary>
-        [JsonProperty("ReserveVersionState")]
+        [Newtonsoft.Json.JsonProperty("ReserveVersionState")]
         public string ReserveVersionState{ get; set; }
 
         /// <summary>
         /// <p>弹性开关<br>1 打开<br>0 关闭</p>
         /// </summary>
-        [JsonProperty("ElasticSwitch")]
+        [Newtonsoft.Json.JsonProperty("ElasticSwitch")]
         public long? ElasticSwitch{ get; set; }
 
         /// <summary>
         /// <p>弹性带宽，单位Mbps</p>
         /// </summary>
-        [JsonProperty("ElasticBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidth")]
         public long? ElasticBandwidth{ get; set; }
 
         /// <summary>
         /// <p>是否首次开通按量付费<br>1 是<br>0 不是</p>
         /// </summary>
-        [JsonProperty("IsFirstAfterPay")]
+        [Newtonsoft.Json.JsonProperty("IsFirstAfterPay")]
         public long? IsFirstAfterPay{ get; set; }
 
         /// <summary>
         /// <p>按流量弹性开关</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("ElasticTrafficSwitch")]
+        [Newtonsoft.Json.JsonProperty("ElasticTrafficSwitch")]
         public long? ElasticTrafficSwitch{ get; set; }
 
 

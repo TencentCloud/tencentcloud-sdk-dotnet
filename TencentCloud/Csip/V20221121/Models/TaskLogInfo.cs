@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskLogInfo : AbstractModel
+    public class TaskLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 报告名称
         /// </summary>
-        [JsonProperty("TaskLogName")]
+        [Newtonsoft.Json.JsonProperty("TaskLogName")]
         public string TaskLogName{ get; set; }
 
         /// <summary>
         /// 报告ID
         /// </summary>
-        [JsonProperty("TaskLogId")]
+        [Newtonsoft.Json.JsonProperty("TaskLogId")]
         public string TaskLogId{ get; set; }
 
         /// <summary>
         /// 关联资产个数
         /// </summary>
-        [JsonProperty("AssetsNumber")]
+        [Newtonsoft.Json.JsonProperty("AssetsNumber")]
         public long? AssetsNumber{ get; set; }
 
         /// <summary>
         /// 安全风险数量
         /// </summary>
-        [JsonProperty("RiskNumber")]
+        [Newtonsoft.Json.JsonProperty("RiskNumber")]
         public long? RiskNumber{ get; set; }
 
         /// <summary>
         /// 报告生成时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 任务状态码：0 初始值  1正在扫描  2扫描完成  3扫描出错，4停止，5暂停，6该任务已被重启过
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 关联任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 扫描开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 任务中心扫描任务ID
         /// </summary>
-        [JsonProperty("TaskCenterTaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskCenterTaskId")]
         public string TaskCenterTaskId{ get; set; }
 
         /// <summary>
         /// 租户ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 主账户ID
         /// </summary>
-        [JsonProperty("UIN")]
+        [Newtonsoft.Json.JsonProperty("UIN")]
         public string UIN{ get; set; }
 
         /// <summary>
         /// 用户名称
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 报告类型： 1安全体检 2日报 3周报 4月报
         /// </summary>
-        [JsonProperty("ReportType")]
+        [Newtonsoft.Json.JsonProperty("ReportType")]
         public long? ReportType{ get; set; }
 
         /// <summary>
         /// 报告模板id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceSpec : AbstractModel
+    public class ResourceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规格名称，例如“SCH1"
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// cpu核数
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// 内存大小，单位G
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
         /// <summary>
         /// 分类标记，STANDARD/BIGDATA/HIGHIO分别表示标准型/大数据型/高IO
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 系统盘描述信息
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public DiskSpec SystemDisk{ get; set; }
 
         /// <summary>
         /// 数据盘描述信息
         /// </summary>
-        [JsonProperty("DataDisk")]
+        [Newtonsoft.Json.JsonProperty("DataDisk")]
         public DiskSpec DataDisk{ get; set; }
 
         /// <summary>
         /// 最大节点数目限制
         /// </summary>
-        [JsonProperty("MaxNodeSize")]
+        [Newtonsoft.Json.JsonProperty("MaxNodeSize")]
         public long? MaxNodeSize{ get; set; }
 
         /// <summary>
         /// 是否可用，false代表售罄
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public bool? Available{ get; set; }
 
         /// <summary>
         /// 规格描述信息
         /// </summary>
-        [JsonProperty("ComputeSpecDesc")]
+        [Newtonsoft.Json.JsonProperty("ComputeSpecDesc")]
         public string ComputeSpecDesc{ get; set; }
 
         /// <summary>
         /// 规格名
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 库存数
         /// </summary>
-        [JsonProperty("InstanceQuota")]
+        [Newtonsoft.Json.JsonProperty("InstanceQuota")]
         public long? InstanceQuota{ get; set; }
 
 

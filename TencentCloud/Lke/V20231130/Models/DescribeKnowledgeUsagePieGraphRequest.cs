@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKnowledgeUsagePieGraphRequest : AbstractModel
+    public class DescribeKnowledgeUsagePieGraphRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID数组
         /// </summary>
-        [JsonProperty("AppBizIds")]
+        [Newtonsoft.Json.JsonProperty("AppBizIds")]
         public string[] AppBizIds{ get; set; }
 
         /// <summary>
         /// 空间ID，用于限定查询范围。不填时查询所有空间的数据
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
 

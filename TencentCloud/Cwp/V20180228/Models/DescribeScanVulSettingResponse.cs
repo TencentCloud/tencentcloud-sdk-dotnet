@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScanVulSettingResponse : AbstractModel
+    public class DescribeScanVulSettingResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞类型：1: web-cms漏洞 2:应用漏洞  4: Linux软件漏洞 5: Windows系统漏洞
         /// </summary>
-        [JsonProperty("VulCategories")]
+        [Newtonsoft.Json.JsonProperty("VulCategories")]
         public string VulCategories{ get; set; }
 
         /// <summary>
         /// 危害等级：1-低危；2-中危；3-高危；4-严重 (多选英文逗号分隔)
         /// </summary>
-        [JsonProperty("VulLevels")]
+        [Newtonsoft.Json.JsonProperty("VulLevels")]
         public string VulLevels{ get; set; }
 
         /// <summary>
         /// 定期检测间隔时间（天）
         /// </summary>
-        [JsonProperty("TimerInterval")]
+        [Newtonsoft.Json.JsonProperty("TimerInterval")]
         public ulong? TimerInterval{ get; set; }
 
         /// <summary>
         /// 定期检测时间，如：00:00
         /// </summary>
-        [JsonProperty("TimerTime")]
+        [Newtonsoft.Json.JsonProperty("TimerTime")]
         public string TimerTime{ get; set; }
 
         /// <summary>
         /// 是否紧急漏洞：0-否 1-是
         /// </summary>
-        [JsonProperty("VulEmergency")]
+        [Newtonsoft.Json.JsonProperty("VulEmergency")]
         public ulong? VulEmergency{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 是否开启
         /// </summary>
-        [JsonProperty("EnableScan")]
+        [Newtonsoft.Json.JsonProperty("EnableScan")]
         public ulong? EnableScan{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 一键扫描超时时长，如：1800秒（s）
         /// </summary>
-        [JsonProperty("ClickTimeout")]
+        [Newtonsoft.Json.JsonProperty("ClickTimeout")]
         public ulong? ClickTimeout{ get; set; }
 
         /// <summary>
         /// 为空默认扫描全部专业版、旗舰版、轻量版主机，不为空只扫描选中主机
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
         /// 0版本比对,2版本比对+poc
         /// </summary>
-        [JsonProperty("ScanMethod")]
+        [Newtonsoft.Json.JsonProperty("ScanMethod")]
         public ulong? ScanMethod{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

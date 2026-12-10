@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrtcRecordInfo : AbstractModel
+    public class TrtcRecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TRTC 应用 ID。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// TRTC 房间 ID。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 录制任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 参与录制的用户 ID 列表。
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
 

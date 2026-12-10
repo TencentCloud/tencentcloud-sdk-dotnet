@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogStorageRecord : AbstractModel
+    public class LogStorageRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 年月份
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// 存储量，字节
         /// </summary>
-        [JsonProperty("UsedSize")]
+        [Newtonsoft.Json.JsonProperty("UsedSize")]
         public ulong? UsedSize{ get; set; }
 
         /// <summary>
         /// 总量，字节
         /// </summary>
-        [JsonProperty("InquireSize")]
+        [Newtonsoft.Json.JsonProperty("InquireSize")]
         public ulong? InquireSize{ get; set; }
 
 

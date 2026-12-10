@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosCredentials : AbstractModel
+    public class CosCredentials : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话Token
         /// </summary>
-        [JsonProperty("SessionToken")]
+        [Newtonsoft.Json.JsonProperty("SessionToken")]
         public string SessionToken{ get; set; }
 
         /// <summary>
         /// 临时应用ID
         /// </summary>
-        [JsonProperty("TmpAppId")]
+        [Newtonsoft.Json.JsonProperty("TmpAppId")]
         public string TmpAppId{ get; set; }
 
         /// <summary>
         /// 临时调用者身份ID
         /// </summary>
-        [JsonProperty("TmpSecretId")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretId")]
         public string TmpSecretId{ get; set; }
 
         /// <summary>
         /// 临时密钥
         /// </summary>
-        [JsonProperty("TmpSecretKey")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretKey")]
         public string TmpSecretKey{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public long? ExpiredTime{ get; set; }
 
         /// <summary>
         /// 所在域
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

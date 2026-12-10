@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiOpsEventListenerDTO : AbstractModel
+    public class AiOpsEventListenerDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 项目展示名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectDisplayName")]
+        [Newtonsoft.Json.JsonProperty("ProjectDisplayName")]
         public string ProjectDisplayName{ get; set; }
 
         /// <summary>
         /// 事件周期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventSubType")]
+        [Newtonsoft.Json.JsonProperty("EventSubType")]
         public string EventSubType{ get; set; }
 
         /// <summary>
         /// 事件项目ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 扩展名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PropertiesList")]
+        [Newtonsoft.Json.JsonProperty("PropertiesList")]
         public ParamInfoDs[] PropertiesList{ get; set; }
 
         /// <summary>
         /// 事件广播类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventBroadcastType")]
+        [Newtonsoft.Json.JsonProperty("EventBroadcastType")]
         public string EventBroadcastType{ get; set; }
 
         /// <summary>
         /// 事件生产者任务Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProducerTaskId")]
+        [Newtonsoft.Json.JsonProperty("ProducerTaskId")]
         public string ProducerTaskId{ get; set; }
 
         /// <summary>
         /// 事件维度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public string Dimension{ get; set; }
 
         /// <summary>
         /// 事件状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 事件触发时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventTriggerTs")]
+        [Newtonsoft.Json.JsonProperty("EventTriggerTs")]
         public string EventTriggerTs{ get; set; }
 
         /// <summary>
         /// 事件ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CaseId")]
+        [Newtonsoft.Json.JsonProperty("CaseId")]
         public string CaseId{ get; set; }
 
 

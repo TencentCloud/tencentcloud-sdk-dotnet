@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BasicBotSettings : AbstractModel
+    public class BasicBotSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户端 IP 的来源 IDC 配置，用于处置来自 IDC（数据中心） 的客户端 IP 的访问请求。此类来源请求不是由移动端或浏览器端直接访问。
         /// </summary>
-        [JsonProperty("SourceIDC")]
+        [Newtonsoft.Json.JsonProperty("SourceIDC")]
         public SourceIDC SourceIDC{ get; set; }
 
         /// <summary>
         /// 搜索引擎爬虫配置，用于处置来自搜索引擎爬虫的请求。此类请求的 IP、User-Agent 或 rDNS 结果匹配已知搜索引擎爬虫。
         /// </summary>
-        [JsonProperty("SearchEngineBots")]
+        [Newtonsoft.Json.JsonProperty("SearchEngineBots")]
         public SearchEngineBots SearchEngineBots{ get; set; }
 
         /// <summary>
         /// 商业或开源工具 UA 特征配置（原 UA 特征规则），用于处置来自已知商业工具或开源工具的访问请求。此类请求的 User-Agent 头部符合已知商业或开源工具特征。
         /// </summary>
-        [JsonProperty("KnownBotCategories")]
+        [Newtonsoft.Json.JsonProperty("KnownBotCategories")]
         public KnownBotCategories KnownBotCategories{ get; set; }
 
         /// <summary>
         /// IP 威胁情报库（原客户端画像分析）配置，用于处置近期访问行为具有特定风险特征的客户端 IP。
         /// </summary>
-        [JsonProperty("IPReputation")]
+        [Newtonsoft.Json.JsonProperty("IPReputation")]
         public IPReputation IPReputation{ get; set; }
 
         /// <summary>
         /// Bot 智能分析的具体配置。
         /// </summary>
-        [JsonProperty("BotIntelligence")]
+        [Newtonsoft.Json.JsonProperty("BotIntelligence")]
         public BotIntelligence BotIntelligence{ get; set; }
 
 

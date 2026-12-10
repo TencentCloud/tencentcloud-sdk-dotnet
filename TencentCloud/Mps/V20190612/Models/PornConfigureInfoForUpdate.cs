@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PornConfigureInfoForUpdate : AbstractModel
+    public class PornConfigureInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 画面鉴黄控制参数。
         /// </summary>
-        [JsonProperty("ImgReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("ImgReviewInfo")]
         public PornImgReviewTemplateInfoForUpdate ImgReviewInfo{ get; set; }
 
         /// <summary>
         /// 语音鉴黄控制参数。
         /// </summary>
-        [JsonProperty("AsrReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("AsrReviewInfo")]
         public PornAsrReviewTemplateInfoForUpdate AsrReviewInfo{ get; set; }
 
         /// <summary>
         /// 文本鉴黄控制参数。
         /// </summary>
-        [JsonProperty("OcrReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("OcrReviewInfo")]
         public PornOcrReviewTemplateInfoForUpdate OcrReviewInfo{ get; set; }
 
 

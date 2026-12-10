@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOverviewResourceQuotaRequest : AbstractModel
+    public class DescribeOverviewResourceQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>返回视图范围</p><p>默认值：不传该参数时，默认返回完整的资源与配额详情数据</p>
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
 

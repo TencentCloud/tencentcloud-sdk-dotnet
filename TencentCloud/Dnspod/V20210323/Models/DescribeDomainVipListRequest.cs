@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDomainVipListRequest : AbstractModel
+    public class DescribeDomainVipListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移量，默认值为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 限制数量，默认值为20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 通过关键字搜索域名关联的套餐，默认值为空，为空时不作为筛选条件。
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 使用资源ID列表查询
         /// </summary>
-        [JsonProperty("ResourceIdList")]
+        [Newtonsoft.Json.JsonProperty("ResourceIdList")]
         public string[] ResourceIdList{ get; set; }
 
         /// <summary>
         /// 需要筛选的套餐版本
         /// </summary>
-        [JsonProperty("GradeList")]
+        [Newtonsoft.Json.JsonProperty("GradeList")]
         public string[] GradeList{ get; set; }
 
         /// <summary>
         /// 是否只获取未绑定域名套餐
         /// </summary>
-        [JsonProperty("GetUnbindResource")]
+        [Newtonsoft.Json.JsonProperty("GetUnbindResource")]
         public bool? GetUnbindResource{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckDataEngineConfigPairsValidityResponse : AbstractModel
+    public class CheckDataEngineConfigPairsValidityResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数有效性：ture:有效，false:至少存在一个无效参数；
         /// </summary>
-        [JsonProperty("IsAvailable")]
+        [Newtonsoft.Json.JsonProperty("IsAvailable")]
         public bool? IsAvailable{ get; set; }
 
         /// <summary>
         /// 无效参数集合
         /// </summary>
-        [JsonProperty("UnavailableConfig")]
+        [Newtonsoft.Json.JsonProperty("UnavailableConfig")]
         public string[] UnavailableConfig{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

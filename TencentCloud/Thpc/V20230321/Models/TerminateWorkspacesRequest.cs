@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateWorkspacesRequest : AbstractModel
+    public class TerminateWorkspacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间ID
         /// </summary>
-        [JsonProperty("SpaceIds")]
+        [Newtonsoft.Json.JsonProperty("SpaceIds")]
         public string[] SpaceIds{ get; set; }
 
         /// <summary>
         /// 释放空间挂载的包年包月数据盘。true表示销毁空间同时释放包年包月数据盘，false表示只销毁空间。
         /// </summary>
-        [JsonProperty("ReleasePrepaidDataDisks")]
+        [Newtonsoft.Json.JsonProperty("ReleasePrepaidDataDisks")]
         public bool? ReleasePrepaidDataDisks{ get; set; }
 
 

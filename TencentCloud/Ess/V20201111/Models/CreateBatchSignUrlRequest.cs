@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBatchSignUrlRequest : AbstractModel
+    public class CreateBatchSignUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息。
         /// 注: `在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
@@ -41,20 +39,20 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li>在动态签署人补充链接场景中，可以通过传入这个值，对补充的个人参与方信息进行限制。仅匹配传入姓名的参与方才能补充合同。此参数预设信息功能暂时仅支持个人动态参与方。</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 手机号码， 支持中国大陆手机号11位数字(无需加+86前缀或其他字符)。请确认手机号所有方为此业务通知方。注：<ul><li>请确保和合同中填入的一致,  若无法保持一致，请确保在发起和生成批量签署链接时传入相同的参与方证件信息。</li><li>在生成动态签署人补充链接场景中，可以通过传入此值，对补充的个人参与方信息进行限制。仅匹配传入手机号的参与方才能补充合同。此参数预设信息功能暂时仅支持个人动态参与方。 </li></ul>
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 代理企业和员工的信息。
         /// 在集团企业代理子企业操作的场景中，需设置此参数。在此情境下，ProxyOrganizationId（子企业的组织ID）为必填项。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
@@ -67,13 +65,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 1. `请确保和合同中填入的一致`。
         /// 2. `在生成动态签署人补充链接场景中，可以通过传入此值，对补充的个人参与方信息进行限制。仅匹配传入证件类型的参与方才能补充合同。此参数预设信息功能暂时仅支持个人动态参与方，且需要和证件号参数一同传递，不能单独进行限制。`
         /// </summary>
-        [JsonProperty("IdCardType")]
+        [Newtonsoft.Json.JsonProperty("IdCardType")]
         public string IdCardType{ get; set; }
 
         /// <summary>
         /// 指定批量签署合同的签名类型，可传递以下值：<ul><li>**0**：手写签名</li><li>**1**：OCR楷体</li><li>**2**：姓名印章</li><li>**3**：图片印章</li><li>**4**：系统签名</li><li>**5**：长效手写签名（包含手写签名）</li></ul>注：<ul><li>不传值的情况则计算所有合同中个人签署区的签名类型，规则如下：<ul><li>1.如果所有合同中所有的个人签署区方式包含多种则是手写</li><li>2.如果所有合同中所有个人签名区签名类型仅为一种则就是那一种签名方式（例如合同1有多个签署区都是指定OCR楷体，合同2中也是多个签署区都是指定OCR楷体...则使用OCR楷体）</li></ul></li><li>该参数会覆盖您合同中的签名类型，若您在发起合同时限定了签名类型(赋值签名类型给ComponentTypeLimit)，请将这些签名类型赋予此参数</li></ul>
         /// </summary>
-        [JsonProperty("SignatureTypes")]
+        [Newtonsoft.Json.JsonProperty("SignatureTypes")]
         public long?[] SignatureTypes{ get; set; }
 
         /// <summary>
@@ -86,7 +84,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 1. `请确保和合同中填入的一致`。
         /// 2. `在生成动态签署人补充链接场景中，可以通过传入此值，对补充的个人参与方信息进行限制。仅匹配传入证件号的参与方才能补充合同。此参数预设信息功能暂时仅支持个人动态参与方。`
         /// </summary>
-        [JsonProperty("IdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("IdCardNumber")]
         public string IdCardNumber{ get; set; }
 
         /// <summary>
@@ -96,14 +94,14 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li>**SMS** : 短信通知（发送短信通知到Mobile参数所传的手机号）</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("NotifyType")]
+        [Newtonsoft.Json.JsonProperty("NotifyType")]
         public string NotifyType{ get; set; }
 
         /// <summary>
         /// 批量签署的合同流程ID数组，<font color="red">此参数必传。</font>
         /// 注: `在调用此接口时，请确保合同流程均为本企业发起，且合同数量不超过100个。`
         /// </summary>
-        [JsonProperty("FlowIds")]
+        [Newtonsoft.Json.JsonProperty("FlowIds")]
         public string[] FlowIds{ get; set; }
 
         /// <summary>
@@ -115,7 +113,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li>如果名称中包含英文括号()，请使用中文括号（）代替。</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
@@ -125,13 +123,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li>**true**: 跳过合同流程列表, 直接进入合同内容页面进行签署</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("JumpToDetail")]
+        [Newtonsoft.Json.JsonProperty("JumpToDetail")]
         public bool? JumpToDetail{ get; set; }
 
         /// <summary>
         /// 批量签署合同相关信息，指定合同和签署方的信息，用于补充动态签署人。	
         /// </summary>
-        [JsonProperty("FlowBatchUrlInfo")]
+        [Newtonsoft.Json.JsonProperty("FlowBatchUrlInfo")]
         public FlowBatchUrlInfo FlowBatchUrlInfo{ get; set; }
 
         /// <summary>
@@ -143,7 +141,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 2. <font color="red">手机应用APP 或 微信小程序需要监控界面的返回走后序逻辑</font>, 微信小程序的文档可以参考[这个](https://developers.weixin.qq.com/miniprogram/dev/reference/api/App.html#onShow-Object-object)
         /// 3. <font color="red">电子签小程序跳转贵方APP，不支持自动跳转，必须用户手动点击完成按钮（微信的限制）</font> 
         /// </summary>
-        [JsonProperty("AutoJumpBack")]
+        [Newtonsoft.Json.JsonProperty("AutoJumpBack")]
         public bool? AutoJumpBack{ get; set; }
 
         /// <summary>
@@ -151,21 +149,21 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 参考 [公众号 H5 跳转电子签小程序](https://qian.tencent.com/developers/company/openwxminiprogram/#23-%E5%85%AC%E4%BC%97%E5%8F%B7-h5-%E4%B8%AD%E8%B7%B3%E8%BD%AC)。
         /// </summary>
-        [JsonProperty("UrlUseEnv")]
+        [Newtonsoft.Json.JsonProperty("UrlUseEnv")]
         public string UrlUseEnv{ get; set; }
 
         /// <summary>
         /// 是否允许此链接中签署方批量拒签。 <ul><li>false (默认): 不允许批量拒签</li> <li>true : 允许批量拒签。</li></ul>
         /// 注：`1. 当前合同组不支持批量拒签功能。请对合同组中的每个子合同逐一执行拒签操作，以达到拒签整个合同组的效果。2. 如果是链接直接跳转至详情页（JumpToDetail参数为true），也不支持批量拒签功能`
         /// </summary>
-        [JsonProperty("CanBatchReject")]
+        [Newtonsoft.Json.JsonProperty("CanBatchReject")]
         public bool? CanBatchReject{ get; set; }
 
         /// <summary>
         /// 是否允许此链接中签署方批量确认已读文件。 <ul><li>false (默认): 不允许批量确认已读文件。</li> <li>true : 允许批量确认已读文件。</li></ul>
         /// 注：`1. 此功能为白名单功能，使用前请联系对应客户经理进行开通。2. 使用此功能时，FlowIds参数必传。3. 对于企业签署方，如果对印章/签名控件有限制要求，需要保证所有印章/签名签署控件限制要求(印章id或印章/签名类型限制)一致，否则无法使用此功能。`
         /// </summary>
-        [JsonProperty("CanSkipReadFlow")]
+        [Newtonsoft.Json.JsonProperty("CanSkipReadFlow")]
         public bool? CanSkipReadFlow{ get; set; }
 
 

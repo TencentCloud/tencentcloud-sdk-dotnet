@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperateResponseData : AbstractModel
+    public class OperateResponseData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流程Id
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
         /// <summary>
         /// RouteIdDto
         /// </summary>
-        [JsonProperty("RouteDTO")]
+        [Newtonsoft.Json.JsonProperty("RouteDTO")]
         public RouteDTO RouteDTO{ get; set; }
 
 

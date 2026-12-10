@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDspmAuditFilterStrategyRequest : AbstractModel
+    public class ModifyDspmAuditFilterStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略ID</p>
         /// </summary>
-        [JsonProperty("AuditFilterStrategyId")]
+        [Newtonsoft.Json.JsonProperty("AuditFilterStrategyId")]
         public ulong? AuditFilterStrategyId{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>策略名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>策略描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>策略规则内容</p>
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
         /// <p>是否启用</p><p>枚举值：</p><ul><li>0： 不启用</li><li>1： 启用</li></ul>
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public long? IsEnabled{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

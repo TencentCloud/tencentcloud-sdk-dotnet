@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNormalLogsRequest : AbstractModel
+    public class DescribeNormalLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 压测项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 测试场景ID
         /// </summary>
-        [JsonProperty("ScenarioId")]
+        [Newtonsoft.Json.JsonProperty("ScenarioId")]
         public string ScenarioId{ get; set; }
 
         /// <summary>
         /// 压测任务ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 日志上下文，加载更多日志时使用，透传上次返回的Context值，获取后续的日志内容。过期时间1小时
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// 日志开始时间
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// 日志结束时间
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public string To{ get; set; }
 
         /// <summary>
         /// 日志级别，可取debug/info/error
         /// </summary>
-        [JsonProperty("SeverityText")]
+        [Newtonsoft.Json.JsonProperty("SeverityText")]
         public string SeverityText{ get; set; }
 
         /// <summary>
         /// 施压节点IP
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public string Instance{ get; set; }
 
         /// <summary>
         /// 施压节点所在地域
         /// </summary>
-        [JsonProperty("InstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
         public string InstanceRegion{ get; set; }
 
         /// <summary>
         /// 日志类型， console代表用户输出，engine代表引擎输出
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// 返回日志条数限制，最大100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

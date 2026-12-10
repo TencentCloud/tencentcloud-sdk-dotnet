@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddressInfo : AbstractModel
+    public class AddressInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地址的资源id标识。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 地址所在的vpc。
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 地址所在的子网。
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// 地址的vip。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 地址的端口。
         /// </summary>
-        [JsonProperty("VPort")]
+        [Newtonsoft.Json.JsonProperty("VPort")]
         public long? VPort{ get; set; }
 
         /// <summary>
         /// 外网地址域名。
         /// </summary>
-        [JsonProperty("WanDomain")]
+        [Newtonsoft.Json.JsonProperty("WanDomain")]
         public string WanDomain{ get; set; }
 
         /// <summary>
         /// 外网地址端口。
         /// </summary>
-        [JsonProperty("WanPort")]
+        [Newtonsoft.Json.JsonProperty("WanPort")]
         public long? WanPort{ get; set; }
 
 

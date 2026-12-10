@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReadOnlyGroupByReadOnlyInstanceRequest : AbstractModel
+    public class DescribeReadOnlyGroupByReadOnlyInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，格式如：mssqlro-3l3fgqn7
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

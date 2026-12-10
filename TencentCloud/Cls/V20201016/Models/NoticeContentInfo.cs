@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NoticeContentInfo : AbstractModel
+    public class NoticeContentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通知内容模板标题信息。
         /// 部分通知渠道类型不支持“标题”，请参照[腾讯云控制台页面](https://console.cloud.tencent.com/cls/alarm/notice-template)。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 通知内容模板正文信息。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 请求头（Request Headers）：在HTTP请求中，请求头包含了客户端向服务器发送的附加信息，如用户代理、授权凭证、期望的响应格式等。
         /// 仅“自定义回调”支持该配置。
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public string[] Headers{ get; set; }
 
 

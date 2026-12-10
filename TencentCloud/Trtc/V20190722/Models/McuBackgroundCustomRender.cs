@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuBackgroundCustomRender : AbstractModel
+    public class McuBackgroundCustomRender : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义渲染画面的宽度，单位为像素值，需大于0，且不能超过子布局的宽。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// 自定义渲染画面的高度，单位为像素值，需大于0，且不能超过子布局的高。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// 自定义渲染画面的圆角半径，单位为像素值，不能超过渲染画面Width和Height最小值的一半，不指定默认为0，表示直角。
         /// </summary>
-        [JsonProperty("Radius")]
+        [Newtonsoft.Json.JsonProperty("Radius")]
         public ulong? Radius{ get; set; }
 
 

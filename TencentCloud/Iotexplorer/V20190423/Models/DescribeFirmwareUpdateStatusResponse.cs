@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFirmwareUpdateStatusResponse : AbstractModel
+    public class DescribeFirmwareUpdateStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 升级任务源版本。
         /// </summary>
-        [JsonProperty("OriVersion")]
+        [Newtonsoft.Json.JsonProperty("OriVersion")]
         public string OriVersion{ get; set; }
 
         /// <summary>
         /// 升级任务目标版本。
         /// </summary>
-        [JsonProperty("DstVersion")]
+        [Newtonsoft.Json.JsonProperty("DstVersion")]
         public string DstVersion{ get; set; }
 
         /// <summary>
         /// 升级状态：- 0：设备离线。- 1：待处理。- 2：消息下发成功。- 3：下载中。- 4：烧录中。- 5：失败。- 6：升级完成。- 7：正在处理中。- 8：等待用户确认。- 10：升级超时。- 20：下载完成。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 进度
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public long? Percent{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

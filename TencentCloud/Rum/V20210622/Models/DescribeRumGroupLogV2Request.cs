@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRumGroupLogV2Request : AbstractModel
+    public class DescribeRumGroupLogV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>排序方式 desc asc（必填）</p>
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// <p>查询日志开始时间（必填）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>单次查询返回的原始日志条数，最大值为100（必填）</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>过滤条件，其中key与运算符(Operator)对应可选字段枚举值与示例查看文档：<a href="https://cloud.tencent.com/document/product/248/87223">日志查询相关</a></p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
         /// <summary>
         /// <p>查询日志结束时间（必填）</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>项目ID（必填）</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>聚合字段</p>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// <p>页数，第几页（注意：该字段已废弃！）</p>
         /// </summary>
-        [JsonProperty("Last")]
+        [Newtonsoft.Json.JsonProperty("Last")]
         public long? Last{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBatchIpAccessControlRequest : AbstractModel
+    public class DescribeBatchIpAccessControlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 筛选条件，支持 ActionType（可选的值为40：白名单，42：黑名单），ValidStatus（可选的值0：全部，1：生效，2：过期），Ip，Domains（域名列表），GroupId（防护对象组ID），GroupName（防护对象组名），RuleId（规则ID），TimerType（生效方式，1：永久生效，2：定时生效，3：按周周期生效，4：按月周期生效）
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public FiltersItemNew[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移
         /// </summary>
-        [JsonProperty("OffSet")]
+        [Newtonsoft.Json.JsonProperty("OffSet")]
         public ulong? OffSet{ get; set; }
 
         /// <summary>
         /// 限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 排序参数
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
 

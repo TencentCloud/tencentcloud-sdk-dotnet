@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateKeyDescriptionRequest : AbstractModel
+    public class UpdateKeyDescriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新的描述信息，最大支持1024字节
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 需要修改描述信息的CMK ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
         /// </summary>
-        [JsonProperty("MemberAccount")]
+        [Newtonsoft.Json.JsonProperty("MemberAccount")]
         public MemberAccount MemberAccount{ get; set; }
 
 

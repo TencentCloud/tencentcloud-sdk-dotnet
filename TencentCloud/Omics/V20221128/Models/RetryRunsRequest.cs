@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetryRunsRequest : AbstractModel
+    public class RetryRunsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID。（不填使用指定地域下的默认项目）
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 需要重试的任务批次ID。
         /// </summary>
-        [JsonProperty("RunGroupId")]
+        [Newtonsoft.Json.JsonProperty("RunGroupId")]
         public string RunGroupId{ get; set; }
 
         /// <summary>
         /// 需要重试的任务UUID。
         /// </summary>
-        [JsonProperty("RunUuids")]
+        [Newtonsoft.Json.JsonProperty("RunUuids")]
         public string[] RunUuids{ get; set; }
 
         /// <summary>
         /// WDL运行选项，不填使用被重试的任务批次运行选项。
         /// </summary>
-        [JsonProperty("WDLOption")]
+        [Newtonsoft.Json.JsonProperty("WDLOption")]
         public RunOption WDLOption{ get; set; }
 
         /// <summary>
         /// Nextflow运行选项，不填使用被重试的任务批次运行选项。
         /// </summary>
-        [JsonProperty("NFOption")]
+        [Newtonsoft.Json.JsonProperty("NFOption")]
         public NFOption NFOption{ get; set; }
 
 

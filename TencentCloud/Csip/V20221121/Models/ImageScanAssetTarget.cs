@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageScanAssetTarget : AbstractModel
+    public class ImageScanAssetTarget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目标镜像匹配模式</p><p>枚举值：</p><ul><li>ALL： 全部镜像</li><li>MANUAL： 手动选择</li><li>AUTO_MATCH： 自动匹配</li></ul>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>全部镜像模式下扫描排除的镜像id</p>
         /// </summary>
-        [JsonProperty("ExcludeImages")]
+        [Newtonsoft.Json.JsonProperty("ExcludeImages")]
         public string[] ExcludeImages{ get; set; }
 
         /// <summary>
         /// <p>手动选择模式下需要扫描的镜像id</p>
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public string[] Images{ get; set; }
 
         /// <summary>
         /// <p>自动匹配模式下匹配配置</p>
         /// </summary>
-        [JsonProperty("AutoMatch")]
+        [Newtonsoft.Json.JsonProperty("AutoMatch")]
         public ImageScanAutoMatchConfig AutoMatch{ get; set; }
 
 

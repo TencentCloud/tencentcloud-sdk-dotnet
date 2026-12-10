@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPADiscoveryTaskResultRequest : AbstractModel
+    public class DescribeDSPADiscoveryTaskResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
@@ -40,67 +38,67 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// cynosdbmysql 表示TDSQL-C MySQL版,
         /// selfbuilt-db 表示自建数据库
         /// </summary>
-        [JsonProperty("DataSourceType")]
+        [Newtonsoft.Json.JsonProperty("DataSourceType")]
         public string DataSourceType{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 数据源ID
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 偏移量，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认值为20，最大值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 资源所在地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 是否查询历史结果
         /// </summary>
-        [JsonProperty("FetchHistory")]
+        [Newtonsoft.Json.JsonProperty("FetchHistory")]
         public bool? FetchHistory{ get; set; }
 
 

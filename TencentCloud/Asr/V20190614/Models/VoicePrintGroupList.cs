@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoicePrintGroupList : AbstractModel
+    public class VoicePrintGroupList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总数量</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// <p>分组名称列表</p>
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
 

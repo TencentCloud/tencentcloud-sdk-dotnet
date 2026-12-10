@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RouteTable : AbstractModel
+    public class RouteTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC实例ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC的名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// VPC的CIDR
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 路由表实例ID，例如：rtb-azd4dt1c。
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// 路由表名称。
         /// </summary>
-        [JsonProperty("RouteTableName")]
+        [Newtonsoft.Json.JsonProperty("RouteTableName")]
         public string RouteTableName{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

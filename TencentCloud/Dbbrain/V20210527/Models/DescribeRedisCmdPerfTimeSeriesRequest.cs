@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRedisCmdPerfTimeSeriesRequest : AbstractModel
+    public class DescribeRedisCmdPerfTimeSeriesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。可通过 [DescribeDiagDBInstances](https://cloud.tencent.com/document/api/1130/57798) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 服务产品类型，仅仅支持值 "redis" - 云数据库 Redis。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 开始时间，如“2025-03-17T00:00:00+00:00”。0天 < 当前服务器时间 - 开始时间 <= 10天。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间，如“2025-03-17T01:00:00+00:00”，0天 < 结束时间 - 开始时间 <= 10天。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 需要分析的redis命令
         /// </summary>
-        [JsonProperty("CommandList")]
+        [Newtonsoft.Json.JsonProperty("CommandList")]
         public string[] CommandList{ get; set; }
 
         /// <summary>
@@ -62,13 +60,13 @@ namespace TencentCloud.Dbbrain.V20210527.Models
         /// latency_avg  - 平均延迟  
         /// latency_max  - 最大延迟  
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// Period，监控指标时间粒度，单位秒，若不提供则根据开始时间和结束时间取默认值
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvailableProtoStatus : AbstractModel
+    public class AvailableProtoStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 售卖状态。可选值有 sale_out 售罄、saling可售、no_saling不可销售
         /// </summary>
-        [JsonProperty("SaleStatus")]
+        [Newtonsoft.Json.JsonProperty("SaleStatus")]
         public string SaleStatus{ get; set; }
 
         /// <summary>
         /// 协议类型。可选值有 NFS、CIFS、TURBO
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
 

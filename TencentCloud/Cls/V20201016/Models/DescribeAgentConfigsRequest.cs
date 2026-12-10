@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentConfigsRequest : AbstractModel
+    public class DescribeAgentConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>agent的版本号</p>
         /// </summary>
-        [JsonProperty("AgentVersion")]
+        [Newtonsoft.Json.JsonProperty("AgentVersion")]
         public string AgentVersion{ get; set; }
 
         /// <summary>
         /// <p>agent的IP地址</p>
         /// </summary>
-        [JsonProperty("AgentIp")]
+        [Newtonsoft.Json.JsonProperty("AgentIp")]
         public string AgentIp{ get; set; }
 
         /// <summary>
         /// <p>机器组标签列表</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string[] Labels{ get; set; }
 
         /// <summary>
         /// <p>agent的instance id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

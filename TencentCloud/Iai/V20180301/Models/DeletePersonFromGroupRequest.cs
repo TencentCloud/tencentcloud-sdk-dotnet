@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePersonFromGroupRequest : AbstractModel
+    public class DeletePersonFromGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人员ID
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// 人员库ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

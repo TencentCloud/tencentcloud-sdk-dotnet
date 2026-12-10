@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceSpec : AbstractModel
+    public class InstanceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例CPU，单位：核
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// 实例内存，单位：GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// 实例最大可用存储，单位：GB
         /// </summary>
-        [JsonProperty("MaxStorageSize")]
+        [Newtonsoft.Json.JsonProperty("MaxStorageSize")]
         public ulong? MaxStorageSize{ get; set; }
 
         /// <summary>
         /// 实例最小可用存储，单位：GB
         /// </summary>
-        [JsonProperty("MinStorageSize")]
+        [Newtonsoft.Json.JsonProperty("MinStorageSize")]
         public ulong? MinStorageSize{ get; set; }
 
         /// <summary>
         /// 是否有库存
         /// </summary>
-        [JsonProperty("HasStock")]
+        [Newtonsoft.Json.JsonProperty("HasStock")]
         public bool? HasStock{ get; set; }
 
         /// <summary>
         /// 机器类型
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// 最大IOPS
         /// </summary>
-        [JsonProperty("MaxIops")]
+        [Newtonsoft.Json.JsonProperty("MaxIops")]
         public long? MaxIops{ get; set; }
 
         /// <summary>
         /// 最大IO带宽
         /// </summary>
-        [JsonProperty("MaxIoBandWidth")]
+        [Newtonsoft.Json.JsonProperty("MaxIoBandWidth")]
         public long? MaxIoBandWidth{ get; set; }
 
         /// <summary>
         /// 地域库存信息
         /// </summary>
-        [JsonProperty("ZoneStockInfos")]
+        [Newtonsoft.Json.JsonProperty("ZoneStockInfos")]
         public ZoneStockInfo[] ZoneStockInfos{ get; set; }
 
         /// <summary>
         /// 库存数量
         /// </summary>
-        [JsonProperty("StockCount")]
+        [Newtonsoft.Json.JsonProperty("StockCount")]
         public long? StockCount{ get; set; }
 
         /// <summary>
         /// 最大cpu
         /// </summary>
-        [JsonProperty("MaxCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxCpu")]
         public float? MaxCpu{ get; set; }
 
         /// <summary>
         /// 最小cpu
         /// </summary>
-        [JsonProperty("MinCpu")]
+        [Newtonsoft.Json.JsonProperty("MinCpu")]
         public float? MinCpu{ get; set; }
 
 

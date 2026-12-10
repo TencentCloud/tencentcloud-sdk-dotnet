@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WarmupDataset : AbstractModel
+    public class WarmupDataset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预热数据来源，`INPUT` 使用 Dataset 字段，`EVALUATION_SET` 使用 EvaluationSet 字段，`RANDOM` 使用随机数据
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 预热数据集输入，Source 为 `INPUT` 时填写
         /// </summary>
-        [JsonProperty("Dataset")]
+        [Newtonsoft.Json.JsonProperty("Dataset")]
         public SimpleCFSConfig Dataset{ get; set; }
 
         /// <summary>
         /// 预热使用的评测项，Source 为 `EVALUATION_SET` 时填写
         /// </summary>
-        [JsonProperty("EvaluationSet")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSet")]
         public EvaluationSet EvaluationSet{ get; set; }
 
 

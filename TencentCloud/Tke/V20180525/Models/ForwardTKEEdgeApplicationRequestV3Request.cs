@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForwardTKEEdgeApplicationRequestV3Request : AbstractModel
+    public class ForwardTKEEdgeApplicationRequestV3Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求集群addon的访问
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 请求集群addon的路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 请求集群addon后允许接收的数据格式
         /// </summary>
-        [JsonProperty("Accept")]
+        [Newtonsoft.Json.JsonProperty("Accept")]
         public string Accept{ get; set; }
 
         /// <summary>
         /// 请求集群addon的数据格式
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// 请求集群addon的数据
         /// </summary>
-        [JsonProperty("RequestBody")]
+        [Newtonsoft.Json.JsonProperty("RequestBody")]
         public string RequestBody{ get; set; }
 
         /// <summary>
         /// 集群名称，例如cls-1234abcd
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 是否编码请求内容
         /// </summary>
-        [JsonProperty("EncodedBody")]
+        [Newtonsoft.Json.JsonProperty("EncodedBody")]
         public string EncodedBody{ get; set; }
 
 

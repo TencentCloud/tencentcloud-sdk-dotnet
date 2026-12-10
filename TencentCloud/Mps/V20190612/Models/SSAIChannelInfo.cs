@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SSAIChannelInfo : AbstractModel
+    public class SSAIChannelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>频道ID，全局唯一标识。</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>频道名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>广告源信息。</p>
         /// </summary>
-        [JsonProperty("ContentSource")]
+        [Newtonsoft.Json.JsonProperty("ContentSource")]
         public string ContentSource{ get; set; }
 
         /// <summary>
         /// <p>播放地址。兼容旧版本参数，推荐使用HlsPlaybackPrefix或DashPlaybackPrefix</p>
         /// </summary>
-        [JsonProperty("PlaybackPrefix")]
+        [Newtonsoft.Json.JsonProperty("PlaybackPrefix")]
         public string PlaybackPrefix{ get; set; }
 
         /// <summary>
         /// <p>hls播放地址</p>
         /// </summary>
-        [JsonProperty("HlsPlaybackPrefix")]
+        [Newtonsoft.Json.JsonProperty("HlsPlaybackPrefix")]
         public string HlsPlaybackPrefix{ get; set; }
 
         /// <summary>
         /// <p>dash播放地址</p>
         /// </summary>
-        [JsonProperty("DashPlaybackPrefix")]
+        [Newtonsoft.Json.JsonProperty("DashPlaybackPrefix")]
         public string DashPlaybackPrefix{ get; set; }
 
         /// <summary>
         /// <p>广告插入SSAI配置信息。</p>
         /// </summary>
-        [JsonProperty("SSAIInfo")]
+        [Newtonsoft.Json.JsonProperty("SSAIInfo")]
         public SSAIConf SSAIInfo{ get; set; }
 
         /// <summary>
         /// <p>地域信息。</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>用于clickthrough地址</p>
         /// </summary>
-        [JsonProperty("SessionInitPrefix")]
+        [Newtonsoft.Json.JsonProperty("SessionInitPrefix")]
         public string SessionInitPrefix{ get; set; }
 
 

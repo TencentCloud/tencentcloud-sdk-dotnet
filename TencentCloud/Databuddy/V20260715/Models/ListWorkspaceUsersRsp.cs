@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListWorkspaceUsersRsp : AbstractModel
+    public class ListWorkspaceUsersRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户列表
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public WorkspaceUserInfo[] Items{ get; set; }
 
         /// <summary>
         /// 当前页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 总记录数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 总页数
         /// </summary>
-        [JsonProperty("TotalPageNumber")]
+        [Newtonsoft.Json.JsonProperty("TotalPageNumber")]
         public long? TotalPageNumber{ get; set; }
 
         /// <summary>
         /// 扩展信息（连续翻页场景由服务端返回，下次翻页请求原样带上）
         /// </summary>
-        [JsonProperty("ExtendInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtendInfo")]
         public string ExtendInfo{ get; set; }
 
 

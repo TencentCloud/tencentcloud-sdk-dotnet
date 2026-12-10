@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeploymentResourceInfo : AbstractModel
+    public class DeploymentResourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>部署业务唯一标识（deploymentUid）</p>
         /// </summary>
-        [JsonProperty("DeploymentId")]
+        [Newtonsoft.Json.JsonProperty("DeploymentId")]
         public string DeploymentId{ get; set; }
 
         /// <summary>
         /// <p>部署名称</p>
         /// </summary>
-        [JsonProperty("DeploymentName")]
+        [Newtonsoft.Json.JsonProperty("DeploymentName")]
         public string DeploymentName{ get; set; }
 
         /// <summary>
         /// <p>部署状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Worker 节点 BillingItem</p>
         /// </summary>
-        [JsonProperty("WorkerBillingItem")]
+        [Newtonsoft.Json.JsonProperty("WorkerBillingItem")]
         public string WorkerBillingItem{ get; set; }
 
         /// <summary>
         /// <p>Worker 节点规格倍数</p>
         /// </summary>
-        [JsonProperty("WorkerSpec")]
+        [Newtonsoft.Json.JsonProperty("WorkerSpec")]
         public long? WorkerSpec{ get; set; }
 
         /// <summary>
         /// <p>Worker 节点资源类型，枚举： • GU — GPU 计费单位 • CU — CPU 计费单位</p>
         /// </summary>
-        [JsonProperty("WorkerResourceType")]
+        [Newtonsoft.Json.JsonProperty("WorkerResourceType")]
         public string WorkerResourceType{ get; set; }
 
         /// <summary>
         /// <p>Head 节点 BillingItem</p>
         /// </summary>
-        [JsonProperty("HeadBillingItem")]
+        [Newtonsoft.Json.JsonProperty("HeadBillingItem")]
         public string HeadBillingItem{ get; set; }
 
         /// <summary>
         /// <p>Head 节点规格倍数</p>
         /// </summary>
-        [JsonProperty("HeadSpec")]
+        [Newtonsoft.Json.JsonProperty("HeadSpec")]
         public long? HeadSpec{ get; set; }
 
         /// <summary>
         /// <p>Head 节点资源类型。当前实现恒为 CU</p>
         /// </summary>
-        [JsonProperty("HeadResourceType")]
+        [Newtonsoft.Json.JsonProperty("HeadResourceType")]
         public string HeadResourceType{ get; set; }
 
         /// <summary>
         /// <p>GPU 型号。CPU 部署或型号未知时为空串 &quot;&quot;</p>
         /// </summary>
-        [JsonProperty("GpuType")]
+        [Newtonsoft.Json.JsonProperty("GpuType")]
         public string GpuType{ get; set; }
 
         /// <summary>
         /// <p>期望副本数</p>
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
 

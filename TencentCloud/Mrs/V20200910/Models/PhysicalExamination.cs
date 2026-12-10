@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhysicalExamination : AbstractModel
+    public class PhysicalExamination : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一般检查
         /// </summary>
-        [JsonProperty("GeneralExamination")]
+        [Newtonsoft.Json.JsonProperty("GeneralExamination")]
         public GeneralExaminationBaseItem GeneralExamination{ get; set; }
 
         /// <summary>
         /// 内科
         /// </summary>
-        [JsonProperty("InternalMedicine")]
+        [Newtonsoft.Json.JsonProperty("InternalMedicine")]
         public InternalMedicineBaseItem InternalMedicine{ get; set; }
 
         /// <summary>
         /// 外科
         /// </summary>
-        [JsonProperty("Surgery")]
+        [Newtonsoft.Json.JsonProperty("Surgery")]
         public SurgeryBaseItem Surgery{ get; set; }
 
         /// <summary>
         /// 口腔科
         /// </summary>
-        [JsonProperty("Stomatology")]
+        [Newtonsoft.Json.JsonProperty("Stomatology")]
         public StomatologyBaseItem Stomatology{ get; set; }
 
         /// <summary>
         /// 眼科
         /// </summary>
-        [JsonProperty("Ophthalmology")]
+        [Newtonsoft.Json.JsonProperty("Ophthalmology")]
         public OphthalmologyBaseItem Ophthalmology{ get; set; }
 
         /// <summary>
         /// 耳鼻喉科
         /// </summary>
-        [JsonProperty("Otolaryngology")]
+        [Newtonsoft.Json.JsonProperty("Otolaryngology")]
         public OtolaryngologyBaseItem Otolaryngology{ get; set; }
 
         /// <summary>
         /// 妇科
         /// </summary>
-        [JsonProperty("Gynaecology")]
+        [Newtonsoft.Json.JsonProperty("Gynaecology")]
         public GynaecologyBaseItem Gynaecology{ get; set; }
 
         /// <summary>
         /// 未标准化
         /// </summary>
-        [JsonProperty("Unclassified")]
+        [Newtonsoft.Json.JsonProperty("Unclassified")]
         public KeyValueItem[] Unclassified{ get; set; }
 
 

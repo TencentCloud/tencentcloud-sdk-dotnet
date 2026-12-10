@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIPStrategysStatusRequest : AbstractModel
+    public class DescribeIPStrategysStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务唯一ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 过滤条件。支持StrategyName。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

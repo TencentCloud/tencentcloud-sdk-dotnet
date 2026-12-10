@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseIpv6AddressesRequest : AbstractModel
+    public class ReleaseIpv6AddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECM 地域
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// 弹性网卡实例ID，形如：eni-m6dyj72l。
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 指定的IPv6地址列表，单次最多指定10个。
         /// </summary>
-        [JsonProperty("Ipv6Addresses")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Addresses")]
         public Ipv6Address[] Ipv6Addresses{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Lyric : AbstractModel
+    public class Lyric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌词cdn地址
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 歌词后缀名
         /// </summary>
-        [JsonProperty("FileNameExt")]
+        [Newtonsoft.Json.JsonProperty("FileNameExt")]
         public string FileNameExt{ get; set; }
 
         /// <summary>
         /// 歌词类型
         /// </summary>
-        [JsonProperty("SubItemType")]
+        [Newtonsoft.Json.JsonProperty("SubItemType")]
         public string SubItemType{ get; set; }
 
 

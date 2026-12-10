@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongServiceWithRoutes : AbstractModel
+    public class KongServiceWithRoutes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务及路由列表</p>
         /// </summary>
-        [JsonProperty("ServiceList")]
+        [Newtonsoft.Json.JsonProperty("ServiceList")]
         public KongServiceRoute[] ServiceList{ get; set; }
 
         /// <summary>
         /// <p>总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

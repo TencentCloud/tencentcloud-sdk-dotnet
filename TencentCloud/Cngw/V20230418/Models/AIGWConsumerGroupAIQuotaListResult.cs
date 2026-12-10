@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWConsumerGroupAIQuotaListResult : AbstractModel
+    public class AIGWConsumerGroupAIQuotaListResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>筛选后、分页前的规则总数。</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>分页配额明细，空结果为 []。</p>
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public AIGWQuotaRelationListItem[] DataList{ get; set; }
 
         /// <summary>
         /// <p>关系范围及 QuotaType / PeriodUnit 筛选后的告警统计，不受 AlarmLevels 或分页影响。</p>
         /// </summary>
-        [JsonProperty("AlarmStatistics")]
+        [Newtonsoft.Json.JsonProperty("AlarmStatistics")]
         public AIGWQuotaAlarmStatistics AlarmStatistics{ get; set; }
 
         /// <summary>
         /// <p>当前组织目录版本的不透明摘要，仅用于诊断，不是保存参数或并发锁。</p>
         /// </summary>
-        [JsonProperty("OrganizationRevision")]
+        [Newtonsoft.Json.JsonProperty("OrganizationRevision")]
         public string OrganizationRevision{ get; set; }
 
 

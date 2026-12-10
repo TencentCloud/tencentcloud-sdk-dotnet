@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageTransform : AbstractModel
+    public class ImageTransform : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li> Rotate：图像旋转。</li>
         /// <li> Flip：图像翻转。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 图像以中心点为原点进行旋转的角度，取值范围0~360。当 Type = Rotate 时有效。
         /// </summary>
-        [JsonProperty("RotateAngle")]
+        [Newtonsoft.Json.JsonProperty("RotateAngle")]
         public float? RotateAngle{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Vertical：垂直翻转，即上下镜像。</li>
         /// 当 Type = Flip 时有效。
         /// </summary>
-        [JsonProperty("Flip")]
+        [Newtonsoft.Json.JsonProperty("Flip")]
         public string Flip{ get; set; }
 
 

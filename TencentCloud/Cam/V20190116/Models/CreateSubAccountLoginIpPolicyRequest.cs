@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSubAccountLoginIpPolicyRequest : AbstractModel
+    public class CreateSubAccountLoginIpPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP策略集合
         /// </summary>
-        [JsonProperty("IpPolicies")]
+        [Newtonsoft.Json.JsonProperty("IpPolicies")]
         public IpPolicy[] IpPolicies{ get; set; }
 
         /// <summary>
         /// 审批人类型，目前支持的类型有：SubAccountLoginLimitApproval（子账号登录限制审批）
         /// </summary>
-        [JsonProperty("ApproverType")]
+        [Newtonsoft.Json.JsonProperty("ApproverType")]
         public string ApproverType{ get; set; }
 
         /// <summary>
         /// 被添加为协助审批人的账号ID数组
         /// </summary>
-        [JsonProperty("ApproverUin")]
+        [Newtonsoft.Json.JsonProperty("ApproverUin")]
         public ulong?[] ApproverUin{ get; set; }
 
         /// <summary>
         /// 是否禁用策略：0：不禁用，1：禁用
         /// </summary>
-        [JsonProperty("DisablePolicy")]
+        [Newtonsoft.Json.JsonProperty("DisablePolicy")]
         public ulong? DisablePolicy{ get; set; }
 
         /// <summary>
         /// 策略类型：1：更新IP策略，2：设置异地登录校验校验规则
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public ulong? PolicyType{ get; set; }
 
 

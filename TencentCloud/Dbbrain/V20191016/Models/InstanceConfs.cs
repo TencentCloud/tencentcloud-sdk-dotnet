@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceConfs : AbstractModel
+    public class InstanceConfs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库巡检开关, Yes/No。
         /// </summary>
-        [JsonProperty("DailyInspection")]
+        [Newtonsoft.Json.JsonProperty("DailyInspection")]
         public string DailyInspection{ get; set; }
 
         /// <summary>
         /// 实例概览开关，Yes/No。
         /// </summary>
-        [JsonProperty("OverviewDisplay")]
+        [Newtonsoft.Json.JsonProperty("OverviewDisplay")]
         public string OverviewDisplay{ get; set; }
 
         /// <summary>
         /// redis大key分析的自定义分割符，仅redis使用
         /// </summary>
-        [JsonProperty("KeyDelimiters")]
+        [Newtonsoft.Json.JsonProperty("KeyDelimiters")]
         public string[] KeyDelimiters{ get; set; }
 
 

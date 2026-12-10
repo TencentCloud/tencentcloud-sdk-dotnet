@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TestConnectionRequestInfo : AbstractModel
+    public class TestConnectionRequestInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>请求URL</p>
         /// </summary>
-        [JsonProperty("RequestUrl")]
+        [Newtonsoft.Json.JsonProperty("RequestUrl")]
         public string RequestUrl{ get; set; }
 
         /// <summary>
         /// <p>请求体</p>
         /// </summary>
-        [JsonProperty("RequestBody")]
+        [Newtonsoft.Json.JsonProperty("RequestBody")]
         public string RequestBody{ get; set; }
 
         /// <summary>
         /// <p>请求头</p>
         /// </summary>
-        [JsonProperty("RequestHeaders")]
+        [Newtonsoft.Json.JsonProperty("RequestHeaders")]
         public string RequestHeaders{ get; set; }
 
 

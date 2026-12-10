@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CharsetCollationItem : AbstractModel
+    public class CharsetCollationItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>字符集</p>
         /// </summary>
-        [JsonProperty("CharsetName")]
+        [Newtonsoft.Json.JsonProperty("CharsetName")]
         public string CharsetName{ get; set; }
 
         /// <summary>
         /// <p>排序规则</p>
         /// </summary>
-        [JsonProperty("Collations")]
+        [Newtonsoft.Json.JsonProperty("Collations")]
         public string[] Collations{ get; set; }
 
         /// <summary>
         /// <p>默认的排序规则</p>
         /// </summary>
-        [JsonProperty("DefaultCollation")]
+        [Newtonsoft.Json.JsonProperty("DefaultCollation")]
         public string DefaultCollation{ get; set; }
 
 

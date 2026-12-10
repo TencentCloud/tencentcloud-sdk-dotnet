@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportAssetDatabaseListRequest : AbstractModel
+    public class ExportAssetDatabaseListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -44,25 +42,25 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>Proto - String - 是否必填：否 - 协议：1:TCP, 2:UDP, 3:未知</li>
         /// <li>OsType - String - 是否必填：否 - 操作系统: linux/windows</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AssetFilters[] Filters{ get; set; }
 
         /// <summary>
         /// 查询指定Quuid主机的信息
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 排序方式，asc升序 或 desc降序
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 排序方式：[FirstTime]
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

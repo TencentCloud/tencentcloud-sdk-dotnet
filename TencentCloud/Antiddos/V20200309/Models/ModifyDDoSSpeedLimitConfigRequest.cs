@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDDoSSpeedLimitConfigRequest : AbstractModel
+    public class ModifyDDoSSpeedLimitConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 访问限速配置，填写参数时配置ID不能为空
         /// </summary>
-        [JsonProperty("DDoSSpeedLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("DDoSSpeedLimitConfig")]
         public DDoSSpeedLimitConfig DDoSSpeedLimitConfig{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudStorageEventsRequest : AbstractModel
+    public class DescribeCloudStorageEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 起始时间（Unix 时间戳，秒级）, 为0 表示 当前时间 - 24h
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间（Unix 时间戳，秒级）, 为0 表示当前时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// 请求上下文, 用作查询游标
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// 查询数据项目的最大数量, 默认为10。假设传Size=10，返回的实际事件数量为N，则 5 <= N <= 10。
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// 事件标识符，可以用来指定查询特定的事件，如果不指定，则查询所有事件。
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 通道ID 非NVR设备则不填 NVR设备则必填 默认为无
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
 

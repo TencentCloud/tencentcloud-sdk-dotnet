@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotActionScopeRuleEntry : AbstractModel
+    public class BotActionScopeRuleEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 匹配符
         /// </summary>
-        [JsonProperty("Op")]
+        [Newtonsoft.Json.JsonProperty("Op")]
         public string Op{ get; set; }
 
         /// <summary>
         /// 参数值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 对于头部字段匹配value的时候指定的头部名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 470后使用此字段存储多值
         /// </summary>
-        [JsonProperty("ValueArray")]
+        [Newtonsoft.Json.JsonProperty("ValueArray")]
         public string[] ValueArray{ get; set; }
 
 

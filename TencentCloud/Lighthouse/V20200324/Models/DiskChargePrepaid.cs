@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskChargePrepaid : AbstractModel
+    public class DiskChargePrepaid : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新购周期。
         /// 可选值：1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 24, 36, 48, 60。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 
         /// 默认取值：NOTIFY_AND_MANUAL_RENEW。若该参数指定为NOTIFY_AND_AUTO_RENEW，在账户余额充足的情况下，云硬盘到期后将按月自动续费。
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 可选值：m - 月。
         /// 默认值：m - 月。
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
 

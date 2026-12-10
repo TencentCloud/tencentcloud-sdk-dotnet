@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserPrivilegesRequest : AbstractModel
+    public class DescribeUserPrivilegesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，形如：tdsql3-5baee8df。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 用户允许的访问 host，用户名+host唯一确定一个账号。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 登录用户名。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 数据库名。如果为 \*，表示查询全局权限（即 \*.\*），此时忽略 Type 和 Object 参数
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 具体的 Type 的名称，例如 Type 为 table 时就是具体的表名。DbName 和 Type 都为具体名称，则 Object 表示具体对象名，不能为 \* 或者为空
         /// </summary>
-        [JsonProperty("Object")]
+        [Newtonsoft.Json.JsonProperty("Object")]
         public string Object{ get; set; }
 
         /// <summary>
         /// 类型,可以填入 table 、 view 、 proc 、 func 和 \*。当 DbName 为具体数据库名，Type为 \* 时，表示查询该数据库权限（即db.\*），此时忽略 Object 参数
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public string ObjectType{ get; set; }
 
         /// <summary>
         /// 当 Type=table 时，ColName 为 \* 表示查询表的权限，如果为具体字段名，表示查询对应字段的权限
         /// </summary>
-        [JsonProperty("ColName")]
+        [Newtonsoft.Json.JsonProperty("ColName")]
         public string ColName{ get; set; }
 
 

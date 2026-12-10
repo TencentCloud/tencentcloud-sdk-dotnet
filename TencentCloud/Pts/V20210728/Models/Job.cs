@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Job : AbstractModel
+    public class Job : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务的JobID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 任务的场景ID
         /// </summary>
-        [JsonProperty("ScenarioId")]
+        [Newtonsoft.Json.JsonProperty("ScenarioId")]
         public string ScenarioId{ get; set; }
 
         /// <summary>
         /// 任务的施压配置
         /// </summary>
-        [JsonProperty("Load")]
+        [Newtonsoft.Json.JsonProperty("Load")]
         public Load Load{ get; set; }
 
         /// <summary>
         /// 此字段不再使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Configs")]
+        [Newtonsoft.Json.JsonProperty("Configs")]
         public string[] Configs{ get; set; }
 
         /// <summary>
         /// 任务的数据集文件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Datasets")]
+        [Newtonsoft.Json.JsonProperty("Datasets")]
         public TestData[] Datasets{ get; set; }
 
         /// <summary>
         /// 此字段不再使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Extensions")]
+        [Newtonsoft.Json.JsonProperty("Extensions")]
         public string[] Extensions{ get; set; }
 
         /// <summary>
@@ -69,246 +67,246 @@ namespace TencentCloud.Pts.V20210728.Models
         /// JobRunning:11,JobFinished:12,JobPrepareException:13,JobFinishException:14,JobAborting:15,JobAborted:16,JobAbortException:17,JobDeleted:18,
         /// JobSelectClusterException:19,JobCreateTaskException:20,JobSyncTaskException:21
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 任务的开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 任务的结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 任务的最大VU数
         /// </summary>
-        [JsonProperty("MaxVirtualUserCount")]
+        [Newtonsoft.Json.JsonProperty("MaxVirtualUserCount")]
         public long? MaxVirtualUserCount{ get; set; }
 
         /// <summary>
         /// 任务的备注信息
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// 错误率百分比
         /// </summary>
-        [JsonProperty("ErrorRate")]
+        [Newtonsoft.Json.JsonProperty("ErrorRate")]
         public float? ErrorRate{ get; set; }
 
         /// <summary>
         /// 任务发起人
         /// </summary>
-        [JsonProperty("JobOwner")]
+        [Newtonsoft.Json.JsonProperty("JobOwner")]
         public string JobOwner{ get; set; }
 
         /// <summary>
         /// 此字段不再使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadSources")]
+        [Newtonsoft.Json.JsonProperty("LoadSources")]
         public LoadSource LoadSources{ get; set; }
 
         /// <summary>
         /// 任务时长
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// 最大每秒请求数
         /// </summary>
-        [JsonProperty("MaxRequestsPerSecond")]
+        [Newtonsoft.Json.JsonProperty("MaxRequestsPerSecond")]
         public long? MaxRequestsPerSecond{ get; set; }
 
         /// <summary>
         /// 总请求数
         /// </summary>
-        [JsonProperty("RequestTotal")]
+        [Newtonsoft.Json.JsonProperty("RequestTotal")]
         public float? RequestTotal{ get; set; }
 
         /// <summary>
         /// 平均每秒请求数
         /// </summary>
-        [JsonProperty("RequestsPerSecond")]
+        [Newtonsoft.Json.JsonProperty("RequestsPerSecond")]
         public float? RequestsPerSecond{ get; set; }
 
         /// <summary>
         /// 平均响应时间
         /// </summary>
-        [JsonProperty("ResponseTimeAverage")]
+        [Newtonsoft.Json.JsonProperty("ResponseTimeAverage")]
         public float? ResponseTimeAverage{ get; set; }
 
         /// <summary>
         /// 响应时间第99百分位
         /// </summary>
-        [JsonProperty("ResponseTimeP99")]
+        [Newtonsoft.Json.JsonProperty("ResponseTimeP99")]
         public float? ResponseTimeP99{ get; set; }
 
         /// <summary>
         /// 响应时间第95百分位
         /// </summary>
-        [JsonProperty("ResponseTimeP95")]
+        [Newtonsoft.Json.JsonProperty("ResponseTimeP95")]
         public float? ResponseTimeP95{ get; set; }
 
         /// <summary>
         /// 响应时间第90百分位
         /// </summary>
-        [JsonProperty("ResponseTimeP90")]
+        [Newtonsoft.Json.JsonProperty("ResponseTimeP90")]
         public float? ResponseTimeP90{ get; set; }
 
         /// <summary>
         /// 此字段不再使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Scripts")]
+        [Newtonsoft.Json.JsonProperty("Scripts")]
         public string[] Scripts{ get; set; }
 
         /// <summary>
         /// 最大响应时间
         /// </summary>
-        [JsonProperty("ResponseTimeMax")]
+        [Newtonsoft.Json.JsonProperty("ResponseTimeMax")]
         public float? ResponseTimeMax{ get; set; }
 
         /// <summary>
         /// 最小响应时间
         /// </summary>
-        [JsonProperty("ResponseTimeMin")]
+        [Newtonsoft.Json.JsonProperty("ResponseTimeMin")]
         public float? ResponseTimeMin{ get; set; }
 
         /// <summary>
         /// 发压host信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadSourceInfos")]
+        [Newtonsoft.Json.JsonProperty("LoadSourceInfos")]
         public LoadSource[] LoadSourceInfos{ get; set; }
 
         /// <summary>
         /// 测试脚本信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TestScripts")]
+        [Newtonsoft.Json.JsonProperty("TestScripts")]
         public ScriptInfo[] TestScripts{ get; set; }
 
         /// <summary>
         /// 协议脚本信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Protocols")]
+        [Newtonsoft.Json.JsonProperty("Protocols")]
         public ProtocolInfo[] Protocols{ get; set; }
 
         /// <summary>
         /// 请求文件信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestFiles")]
+        [Newtonsoft.Json.JsonProperty("RequestFiles")]
         public FileInfo[] RequestFiles{ get; set; }
 
         /// <summary>
         /// 拓展包文件信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Plugins")]
+        [Newtonsoft.Json.JsonProperty("Plugins")]
         public FileInfo[] Plugins{ get; set; }
 
         /// <summary>
         /// 定时任务ID
         /// </summary>
-        [JsonProperty("CronId")]
+        [Newtonsoft.Json.JsonProperty("CronId")]
         public string CronId{ get; set; }
 
         /// <summary>
         /// 场景类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 域名绑定配置
         /// </summary>
-        [JsonProperty("DomainNameConfig")]
+        [Newtonsoft.Json.JsonProperty("DomainNameConfig")]
         public DomainNameConfig DomainNameConfig{ get; set; }
 
         /// <summary>
         /// false
         /// </summary>
-        [JsonProperty("Debug")]
+        [Newtonsoft.Json.JsonProperty("Debug")]
         public bool? Debug{ get; set; }
 
         /// <summary>
         /// 中断原因
         /// </summary>
-        [JsonProperty("AbortReason")]
+        [Newtonsoft.Json.JsonProperty("AbortReason")]
         public long? AbortReason{ get; set; }
 
         /// <summary>
         /// 任务的创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 通知事件回调
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotificationHooks")]
+        [Newtonsoft.Json.JsonProperty("NotificationHooks")]
         public NotificationHook[] NotificationHooks{ get; set; }
 
         /// <summary>
         /// 每秒接收字节数
         /// </summary>
-        [JsonProperty("NetworkReceiveRate")]
+        [Newtonsoft.Json.JsonProperty("NetworkReceiveRate")]
         public float? NetworkReceiveRate{ get; set; }
 
         /// <summary>
         /// 每秒发送字节数
         /// </summary>
-        [JsonProperty("NetworkSendRate")]
+        [Newtonsoft.Json.JsonProperty("NetworkSendRate")]
         public float? NetworkSendRate{ get; set; }
 
         /// <summary>
         /// 任务状态描述
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// test-project
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// test-scenario
         /// </summary>
-        [JsonProperty("ScenarioName")]
+        [Newtonsoft.Json.JsonProperty("ScenarioName")]
         public string ScenarioName{ get; set; }
 
         /// <summary>
         /// 付费类型
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// job VUM用量
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public long? Usage{ get; set; }
 
 

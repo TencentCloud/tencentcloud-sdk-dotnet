@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocImportSpec : AbstractModel
+    public class DocImportSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件 ID（通过文件管理服务获取的文件标识，不可为空）</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>归属分类 ID</p>
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// <p>重复文件处理规则列表</p>
         /// </summary>
-        [JsonProperty("DeDuplicateStrategyList")]
+        [Newtonsoft.Json.JsonProperty("DeDuplicateStrategyList")]
         public DeDuplicateStrategy[] DeDuplicateStrategyList{ get; set; }
 
         /// <summary>
         /// <p>知识生效作用域<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_UNKNOWN</td><td>0</td><td></td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_NONE</td><td>1</td><td>停用</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_DEV</td><td>2</td><td>仅开发域</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_RELEASE</td><td>3</td><td>仅发布域</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_ALL</td><td>4</td><td>全域</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("EffectiveDomain")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDomain")]
         public long? EffectiveDomain{ get; set; }
 
         /// <summary>
         /// <p>过期策略（有效时间与超过有效时间后的行为）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpirationPolicy")]
+        [Newtonsoft.Json.JsonProperty("ExpirationPolicy")]
         public ExpirationPolicy ExpirationPolicy{ get; set; }
 
         /// <summary>
         /// <p>外部链接</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExternalLink")]
+        [Newtonsoft.Json.JsonProperty("ExternalLink")]
         public DocExternalLink ExternalLink{ get; set; }
 
         /// <summary>
         /// <p>适用范围（标签条件）</p>
         /// </summary>
-        [JsonProperty("LabelRefList")]
+        [Newtonsoft.Json.JsonProperty("LabelRefList")]
         public LabelRefIdentity[] LabelRefList{ get; set; }
 
         /// <summary>
         /// <p>解析配置（分割规则、内容过滤等）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParseConfig")]
+        [Newtonsoft.Json.JsonProperty("ParseConfig")]
         public DocParseConfig ParseConfig{ get; set; }
 
         /// <summary>
         /// <p>开关配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public DocSwitch Switch{ get; set; }
 
         /// <summary>
         /// <p>更新周期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatePeriod")]
+        [Newtonsoft.Json.JsonProperty("UpdatePeriod")]
         public DocUpdatePeriod UpdatePeriod{ get; set; }
 
         /// <summary>
         /// <p>用户访问配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserAccessConfig")]
+        [Newtonsoft.Json.JsonProperty("UserAccessConfig")]
         public UserAccessConfig UserAccessConfig{ get; set; }
 
 

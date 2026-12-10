@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodDeductionRate : AbstractModel
+    public class PodDeductionRate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pod的 CPU
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public float? Cpu{ get; set; }
 
         /// <summary>
         /// Pod 的内存，单位：GiB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public float? Memory{ get; set; }
 
         /// <summary>
         ///  Pod 的类型， intel，amd，windows-common，windows-amd，sa4，sa5，s7，s8，t4，v100，l20，l40，a10\*gnv4，a10\*gnv4v，a10\*pnv4
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         ///  Pod 的 GPU 卡数，Pod 类型为 GPU 时有效。
         /// </summary>
-        [JsonProperty("GpuNum")]
+        [Newtonsoft.Json.JsonProperty("GpuNum")]
         public string GpuNum{ get; set; }
 
         /// <summary>
         /// 这种规格的 Pod总数
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// 这种规格的 Pod被预留券抵扣的数量
         /// </summary>
-        [JsonProperty("DeductionNum")]
+        [Newtonsoft.Json.JsonProperty("DeductionNum")]
         public ulong? DeductionNum{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListDeviceInfo : AbstractModel
+    public class ListDeviceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备 ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 设备编码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 设备状态。0:未注册，1:在线，2:离线，3:禁用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 设备流传输协议。1:UDP,2:TCP
         /// </summary>
-        [JsonProperty("TransportProtocol")]
+        [Newtonsoft.Json.JsonProperty("TransportProtocol")]
         public ulong? TransportProtocol{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 设备类型。1:IPC,2:NVR
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 设备密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 设备接入服务节点 ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 服务节点名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 接入协议。1:RTMP,2:GB,3:GW
         /// </summary>
-        [JsonProperty("AccessProtocol")]
+        [Newtonsoft.Json.JsonProperty("AccessProtocol")]
         public ulong? AccessProtocol{ get; set; }
 
         /// <summary>
         /// 设备所属组织 ID
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
         /// <summary>
         /// 通道数量
         /// </summary>
-        [JsonProperty("ChannelNum")]
+        [Newtonsoft.Json.JsonProperty("ChannelNum")]
         public ulong? ChannelNum{ get; set; }
 
 

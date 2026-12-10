@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusAlertCustomReceiver : AbstractModel
+    public class PrometheusAlertCustomReceiver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,35 +28,35 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// webhook -- vpc内webhook地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// alertmanager/webhook地址。（prometheus实例同vpc内ip）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 允许发送告警的时间范围
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AllowedTimeRanges")]
+        [Newtonsoft.Json.JsonProperty("AllowedTimeRanges")]
         public PrometheusAlertAllowTimeRange[] AllowedTimeRanges{ get; set; }
 
         /// <summary>
         /// alertmanager所在的内网集群ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// alertmanager所在的内网集群类型(tke/eks/tdcc)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
 

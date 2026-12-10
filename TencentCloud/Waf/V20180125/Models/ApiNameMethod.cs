@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiNameMethod : AbstractModel
+    public class ApiNameMethod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// api名称
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// api请求方式
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// api近30天请求数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// api标签
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string[] Label{ get; set; }
 
 

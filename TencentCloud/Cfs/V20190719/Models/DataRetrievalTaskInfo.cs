@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataRetrievalTaskInfo : AbstractModel
+    public class DataRetrievalTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据检索任务ID<br>示例值：dataretrievaltask-123456</p>
         /// </summary>
-        [JsonProperty("DataRetrievalTaskID")]
+        [Newtonsoft.Json.JsonProperty("DataRetrievalTaskID")]
         public string DataRetrievalTaskID{ get; set; }
 
         /// <summary>
         /// <p>迁移任务id<br>示例值：migrate-001</p>
         /// </summary>
-        [JsonProperty("DataRetrievalId")]
+        [Newtonsoft.Json.JsonProperty("DataRetrievalId")]
         public string DataRetrievalId{ get; set; }
 
         /// <summary>
         /// <p>文件系统实例 ID，通过查询文件系统 DescribeCfsFileSystems 获取示例值：cfs-xxxxxx</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>聚合检索条件<br>示例值：from entries|where size &gt;4096</p>
         /// </summary>
-        [JsonProperty("CompoundCondition")]
+        [Newtonsoft.Json.JsonProperty("CompoundCondition")]
         public string CompoundCondition{ get; set; }
 
         /// <summary>
         /// <p>列表检索条件</p>
         /// </summary>
-        [JsonProperty("QueryCondition")]
+        [Newtonsoft.Json.JsonProperty("QueryCondition")]
         public string QueryCondition{ get; set; }
 
         /// <summary>
         /// <p>创建时间<br>示例值：2023-01-09 15:03:57</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>任务状态<br>已完成：completed<br>排队中：waiting<br>进行中：running<br>失败：failed</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>文件数量<br>示例：1000</p>
         /// </summary>
-        [JsonProperty("FileNum")]
+        [Newtonsoft.Json.JsonProperty("FileNum")]
         public ulong? FileNum{ get; set; }
 
         /// <summary>
         /// <p>目录数量<br>示例：1000</p>
         /// </summary>
-        [JsonProperty("DirNum")]
+        [Newtonsoft.Json.JsonProperty("DirNum")]
         public ulong? DirNum{ get; set; }
 
         /// <summary>
         /// <p>总文件大小，单位KiB<br>示例：1024</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// <p>文件清单下载地址<br>示例值：https://xx-12345.cos.ap-shanghai.myqcloud.com/list.csv</p>
         /// </summary>
-        [JsonProperty("FileList")]
+        [Newtonsoft.Json.JsonProperty("FileList")]
         public string FileList{ get; set; }
 
         /// <summary>
         /// <p>检索错误提示。默认：Null，当Status为failed时，将提示信息展示给用户。</p>
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
 

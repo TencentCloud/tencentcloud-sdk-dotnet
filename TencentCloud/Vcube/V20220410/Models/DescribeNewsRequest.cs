@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNewsRequest : AbstractModel
+    public class DescribeNewsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页码，从0开始
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页数据量
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

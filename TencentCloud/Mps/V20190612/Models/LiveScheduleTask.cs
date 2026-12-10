@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveScheduleTask : AbstractModel
+    public class LiveScheduleTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 直播编排任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -35,32 +33,32 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>PROCESSING：处理中；</li>
         /// <li>FINISH：已完成。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// 源异常时返回对应异常Message，否则请使用各个具体任务的 Message。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 直播流 URL。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 直播编排任务输出。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LiveActivityResultSet")]
+        [Newtonsoft.Json.JsonProperty("LiveActivityResultSet")]
         public LiveActivityResult[] LiveActivityResultSet{ get; set; }
 
 

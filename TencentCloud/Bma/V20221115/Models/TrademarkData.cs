@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bma.V20221115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrademarkData : AbstractModel
+    public class TrademarkData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 商标证明
         /// </summary>
-        [JsonProperty("Trademark")]
+        [Newtonsoft.Json.JsonProperty("Trademark")]
         public string Trademark{ get; set; }
 
         /// <summary>
         /// 商标审核状态
         /// </summary>
-        [JsonProperty("TrademarkStatus")]
+        [Newtonsoft.Json.JsonProperty("TrademarkStatus")]
         public long? TrademarkStatus{ get; set; }
 
         /// <summary>
         /// 商标审核状态说明
         /// </summary>
-        [JsonProperty("TrademarkNote")]
+        [Newtonsoft.Json.JsonProperty("TrademarkNote")]
         public string TrademarkNote{ get; set; }
 
         /// <summary>
         /// 商标id
         /// </summary>
-        [JsonProperty("TrademarkId")]
+        [Newtonsoft.Json.JsonProperty("TrademarkId")]
         public long? TrademarkId{ get; set; }
 
         /// <summary>
         /// 商标转让书
         /// </summary>
-        [JsonProperty("Transfer")]
+        [Newtonsoft.Json.JsonProperty("Transfer")]
         public string Transfer{ get; set; }
 
         /// <summary>
         /// 商标转让书审核状态
         /// </summary>
-        [JsonProperty("TransferStatus")]
+        [Newtonsoft.Json.JsonProperty("TransferStatus")]
         public long? TransferStatus{ get; set; }
 
         /// <summary>
         /// 商标转让书审核状态说明
         /// </summary>
-        [JsonProperty("TransferNote")]
+        [Newtonsoft.Json.JsonProperty("TransferNote")]
         public string TransferNote{ get; set; }
 
         /// <summary>
         /// 商标名称
         /// </summary>
-        [JsonProperty("TrademarkName")]
+        [Newtonsoft.Json.JsonProperty("TrademarkName")]
         public string TrademarkName{ get; set; }
 
 

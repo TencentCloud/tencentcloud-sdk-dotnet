@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterRoutesResponse : AbstractModel
+    public class DescribeClusterRoutesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合条件的实例数量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 集群路由对象。
         /// </summary>
-        [JsonProperty("RouteSet")]
+        [Newtonsoft.Json.JsonProperty("RouteSet")]
         public RouteInfo[] RouteSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

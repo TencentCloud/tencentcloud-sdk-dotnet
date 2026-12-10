@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDspmAssetAccountRequest : AbstractModel
+    public class ModifyDspmAssetAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 账号名
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// 主机地址
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 账号类型
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public long? AccountType{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 风险id
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
 

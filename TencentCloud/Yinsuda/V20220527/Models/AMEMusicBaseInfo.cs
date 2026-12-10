@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AMEMusicBaseInfo : AbstractModel
+    public class AMEMusicBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌曲 Id。
         /// </summary>
-        [JsonProperty("MusicId")]
+        [Newtonsoft.Json.JsonProperty("MusicId")]
         public string MusicId{ get; set; }
 
         /// <summary>
         /// 歌曲名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 歌手列表。
         /// </summary>
-        [JsonProperty("SingerSet")]
+        [Newtonsoft.Json.JsonProperty("SingerSet")]
         public string[] SingerSet{ get; set; }
 
 

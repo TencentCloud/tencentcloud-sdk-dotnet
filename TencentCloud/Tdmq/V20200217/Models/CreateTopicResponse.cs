@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTopicResponse : AbstractModel
+    public class CreateTopicResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境（命名空间）名称。
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 主题名。
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 0或1：非分区topic，无分区；大于1：具体分区topic的分区数。（存量非分区主题返回0，增量非分区主题返回1）
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public ulong? Partitions{ get; set; }
 
         /// <summary>
         /// 备注，128字符以内。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 3 ：重试队列；
         /// 4 ：死信队列；
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public ulong? TopicType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

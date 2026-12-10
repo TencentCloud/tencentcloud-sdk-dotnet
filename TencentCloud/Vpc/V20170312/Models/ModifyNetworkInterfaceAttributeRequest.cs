@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetworkInterfaceAttributeRequest : AbstractModel
+    public class ModifyNetworkInterfaceAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 弹性网卡实例ID，例如：eni-pxir56ns。可通过[DescribeNetworkInterfaces](https://cloud.tencent.com/document/product/215/15817)接口获取。
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 弹性网卡名称，最大长度不能超过60个字节。
         /// </summary>
-        [JsonProperty("NetworkInterfaceName")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceName")]
         public string NetworkInterfaceName{ get; set; }
 
         /// <summary>
         /// 弹性网卡描述，可任意命名，但不得超过60个字符。
         /// </summary>
-        [JsonProperty("NetworkInterfaceDescription")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceDescription")]
         public string NetworkInterfaceDescription{ get; set; }
 
         /// <summary>
         /// 指定绑定的安全组，例如:['sg-1dd51d']。可通过[DescribeSecurityGroups](https://cloud.tencent.com/document/product/215/15808)接口获取。
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 网卡trunking模式设置，Enable-开启，Disable--关闭，默认关闭。
         /// </summary>
-        [JsonProperty("TrunkingFlag")]
+        [Newtonsoft.Json.JsonProperty("TrunkingFlag")]
         public string TrunkingFlag{ get; set; }
 
 

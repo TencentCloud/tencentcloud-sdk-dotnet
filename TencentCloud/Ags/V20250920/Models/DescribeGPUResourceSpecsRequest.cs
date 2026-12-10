@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGPUResourceSpecsRequest : AbstractModel
+    public class DescribeGPUResourceSpecsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>GPU 类型标识，例如 5090d；指定时必须同时提供 CPU、Memory、GPUNum。</p>
         /// </summary>
-        [JsonProperty("GPUType")]
+        [Newtonsoft.Json.JsonProperty("GPUType")]
         public string GPUType{ get; set; }
 
         /// <summary>
         /// <p>CPU 核数，必须为正数；与 GPUType、Memory、GPUNum 同时提供。</p>
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public ulong? CPU{ get; set; }
 
         /// <summary>
         /// <p>主机内存 GiB，必须为正数；与 GPUType、CPU、GPUNum 同时提供。</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// <p>单台 GPU 卡数，必须为正整数；与 GPUType、CPU、Memory 同时提供。</p>
         /// </summary>
-        [JsonProperty("GPUNum")]
+        [Newtonsoft.Json.JsonProperty("GPUNum")]
         public ulong? GPUNum{ get; set; }
 
         /// <summary>
         /// <p>分页偏移量，默认为 0，必须大于等于 0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>每页条数，省略或传 0 时取 100；非零取值范围 1–500。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

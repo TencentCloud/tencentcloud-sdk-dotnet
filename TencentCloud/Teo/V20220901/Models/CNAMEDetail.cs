@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CNAMEDetail : AbstractModel
+    public class CNAMEDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> 0：非伪站点；</li>
         /// <li> 1：伪站点。</li>
         /// </summary>
-        [JsonProperty("IsFake")]
+        [Newtonsoft.Json.JsonProperty("IsFake")]
         public long? IsFake{ get; set; }
 
         /// <summary>
         /// 归属权验证信息。详情请参考 [站点/域名归属权验证](https://cloud.tencent.com/document/product/1552/70789) 。
         /// </summary>
-        [JsonProperty("OwnershipVerification")]
+        [Newtonsoft.Json.JsonProperty("OwnershipVerification")]
         public OwnershipVerification OwnershipVerification{ get; set; }
 
 

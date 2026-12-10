@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAgentRecordTaskRequest : AbstractModel
+    public class CreateAgentRecordTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>直播间URL</p>
         /// </summary>
-        [JsonProperty("LiveRoomUrl")]
+        [Newtonsoft.Json.JsonProperty("LiveRoomUrl")]
         public string LiveRoomUrl{ get; set; }
 
         /// <summary>
         /// <p>最长录制时长</p><p>单位：分</p><p>最长支持720分</p>
         /// </summary>
-        [JsonProperty("MaxDurationMinutes")]
+        [Newtonsoft.Json.JsonProperty("MaxDurationMinutes")]
         public long? MaxDurationMinutes{ get; set; }
 
         /// <summary>
         /// <p>文件结果指定存储Cos桶信息。 注意：需开通Cos，创建并授权MPS_QcsRole角色。</p>
         /// </summary>
-        [JsonProperty("StoreCosParam")]
+        [Newtonsoft.Json.JsonProperty("StoreCosParam")]
         public AgentStoreCosParam StoreCosParam{ get; set; }
 
         /// <summary>
         /// <p>定时录制开始时刻</p><p>参数格式：2026-07-03T12:10:28.065902+08:00</p><p>空表示提交后立即开始录制；非空表示从该时刻开始录制</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>中断策略</p><p>枚举值：</p><ul><li>STOP_ON_INTERRUPT： 直播流中断后立即结束录制</li><li>CONTINUE_UNTIL_END： 直播流中断时忽略中断，继续录制直到任务结束时间</li></ul><p>默认值：STOP_ON_INTERRUPT</p>
         /// </summary>
-        [JsonProperty("InterruptPolicy")]
+        [Newtonsoft.Json.JsonProperty("InterruptPolicy")]
         public string InterruptPolicy{ get; set; }
 
 

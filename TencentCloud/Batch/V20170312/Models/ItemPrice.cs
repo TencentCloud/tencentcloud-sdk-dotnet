@@ -17,134 +17,132 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ItemPrice : AbstractModel
+    public class ItemPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 后续合计费用的原价，后付费模式使用，单位：元。<br><li>如返回了其他时间区间项，如UnitPriceSecondStep，则本项代表时间区间在(0, 96)小时；若未返回其他时间区间项，则本项代表全时段，即(0, ∞)小时</li>
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public float? UnitPrice{ get; set; }
 
         /// <summary>
         /// 后续计价单元，后付费模式使用，可取值范围： <br><li>HOUR：表示计价单元是按每小时来计算。当前涉及该计价单元的场景有：实例按小时后付费（POSTPAID_BY_HOUR）、带宽按小时后付费（BANDWIDTH_POSTPAID_BY_HOUR）：</li><li>GB：表示计价单元是按每GB来计算。当前涉及该计价单元的场景有：流量按小时后付费（TRAFFIC_POSTPAID_BY_HOUR）。</li>
         /// </summary>
-        [JsonProperty("ChargeUnit")]
+        [Newtonsoft.Json.JsonProperty("ChargeUnit")]
         public string ChargeUnit{ get; set; }
 
         /// <summary>
         /// 预支合计费用的原价，预付费模式使用，单位：元。
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// 预支合计费用的折扣价，预付费模式使用，单位：元。
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
         /// <summary>
         /// 折扣，如20.0代表2折。
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public float? Discount{ get; set; }
 
         /// <summary>
         /// 后续合计费用的折扣价，后付费模式使用，单位：元<br><li>如返回了其他时间区间项，如UnitPriceDiscountSecondStep，则本项代表时间区间在(0, 96)小时；若未返回其他时间区间项，则本项代表全时段，即(0, ∞)小时</li>
         /// </summary>
-        [JsonProperty("UnitPriceDiscount")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscount")]
         public float? UnitPriceDiscount{ get; set; }
 
         /// <summary>
         /// 使用时间区间在(96, 360)小时的后续合计费用的原价，后付费模式使用，单位：元。
         /// </summary>
-        [JsonProperty("UnitPriceSecondStep")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceSecondStep")]
         public float? UnitPriceSecondStep{ get; set; }
 
         /// <summary>
         /// 使用时间区间在(96, 360)小时的后续合计费用的折扣价，后付费模式使用，单位：元
         /// </summary>
-        [JsonProperty("UnitPriceDiscountSecondStep")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscountSecondStep")]
         public float? UnitPriceDiscountSecondStep{ get; set; }
 
         /// <summary>
         /// 使用时间区间在(360, ∞)小时的后续合计费用的原价，后付费模式使用，单位：元。
         /// </summary>
-        [JsonProperty("UnitPriceThirdStep")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceThirdStep")]
         public float? UnitPriceThirdStep{ get; set; }
 
         /// <summary>
         /// 使用时间区间在(360, ∞)小时的后续合计费用的折扣价，后付费模式使用，单位：元
         /// </summary>
-        [JsonProperty("UnitPriceDiscountThirdStep")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscountThirdStep")]
         public float? UnitPriceDiscountThirdStep{ get; set; }
 
         /// <summary>
         /// 预支三年合计费用的原价，预付费模式使用，单位：元。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginalPriceThreeYear")]
+        [Newtonsoft.Json.JsonProperty("OriginalPriceThreeYear")]
         public float? OriginalPriceThreeYear{ get; set; }
 
         /// <summary>
         /// 预支三年合计费用的折扣价，预付费模式使用，单位：元。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiscountPriceThreeYear")]
+        [Newtonsoft.Json.JsonProperty("DiscountPriceThreeYear")]
         public float? DiscountPriceThreeYear{ get; set; }
 
         /// <summary>
         /// 预支三年应用的折扣，如20.0代表2折。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiscountThreeYear")]
+        [Newtonsoft.Json.JsonProperty("DiscountThreeYear")]
         public float? DiscountThreeYear{ get; set; }
 
         /// <summary>
         /// 预支五年合计费用的原价，预付费模式使用，单位：元。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginalPriceFiveYear")]
+        [Newtonsoft.Json.JsonProperty("OriginalPriceFiveYear")]
         public float? OriginalPriceFiveYear{ get; set; }
 
         /// <summary>
         /// 预支五年合计费用的折扣价，预付费模式使用，单位：元。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiscountPriceFiveYear")]
+        [Newtonsoft.Json.JsonProperty("DiscountPriceFiveYear")]
         public float? DiscountPriceFiveYear{ get; set; }
 
         /// <summary>
         /// 预支五年应用的折扣，如20.0代表2折。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiscountFiveYear")]
+        [Newtonsoft.Json.JsonProperty("DiscountFiveYear")]
         public float? DiscountFiveYear{ get; set; }
 
         /// <summary>
         /// 预支一年合计费用的原价，预付费模式使用，单位：元。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginalPriceOneYear")]
+        [Newtonsoft.Json.JsonProperty("OriginalPriceOneYear")]
         public float? OriginalPriceOneYear{ get; set; }
 
         /// <summary>
         /// 预支一年合计费用的折扣价，预付费模式使用，单位：元。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiscountPriceOneYear")]
+        [Newtonsoft.Json.JsonProperty("DiscountPriceOneYear")]
         public float? DiscountPriceOneYear{ get; set; }
 
         /// <summary>
         /// 预支一年应用的折扣，如20.0代表2折。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiscountOneYear")]
+        [Newtonsoft.Json.JsonProperty("DiscountOneYear")]
         public float? DiscountOneYear{ get; set; }
 
 

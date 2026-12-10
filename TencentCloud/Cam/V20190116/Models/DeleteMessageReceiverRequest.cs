@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMessageReceiverRequest : AbstractModel
+    public class DeleteMessageReceiverRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息接受者的名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

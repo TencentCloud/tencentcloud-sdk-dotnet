@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteClusterRequest : AbstractModel
+    public class DeleteClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，按照【集群ID】进行过滤，可通过调用[DescribeClusters](https://cloud.tencent.com/document/product/649/85857)查询已创建的集群列表或登录控制台进行查看；也可以调用[CreateCluster](https://cloud.tencent.com/document/product/649/36049)创建新的集群。仅在集群下无部署组、命名空间、云主机时可以删除。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 是否只解绑，不删除容器集群，默认不传则删除容器集群。
         /// </summary>
-        [JsonProperty("Unbind")]
+        [Newtonsoft.Json.JsonProperty("Unbind")]
         public bool? Unbind{ get; set; }
 
 

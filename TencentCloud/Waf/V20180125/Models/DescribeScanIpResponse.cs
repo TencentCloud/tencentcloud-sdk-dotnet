@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScanIpResponse : AbstractModel
+    public class DescribeScanIpResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ip列表,当入参Ip为all时，返回所有已知ip列表
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public ScanIpInfo[] IpList{ get; set; }
 
         /// <summary>
         /// 所属业务
         /// </summary>
-        [JsonProperty("Bussiness")]
+        [Newtonsoft.Json.JsonProperty("Bussiness")]
         public string Bussiness{ get; set; }
 
         /// <summary>
         /// 业务特征
         /// </summary>
-        [JsonProperty("Characteristic")]
+        [Newtonsoft.Json.JsonProperty("Characteristic")]
         public string Characteristic{ get; set; }
 
         /// <summary>
         /// 扫描说明
         /// </summary>
-        [JsonProperty("Descibe")]
+        [Newtonsoft.Json.JsonProperty("Descibe")]
         public string Descibe{ get; set; }
 
         /// <summary>
         /// 官方公告
         /// </summary>
-        [JsonProperty("Referer")]
+        [Newtonsoft.Json.JsonProperty("Referer")]
         public string Referer{ get; set; }
 
         /// <summary>
         /// 扫描示例
         /// </summary>
-        [JsonProperty("Demo")]
+        [Newtonsoft.Json.JsonProperty("Demo")]
         public string Demo{ get; set; }
 
         /// <summary>
         /// 扫描对象
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// 扫描目的
         /// </summary>
-        [JsonProperty("Purpose")]
+        [Newtonsoft.Json.JsonProperty("Purpose")]
         public string Purpose{ get; set; }
 
         /// <summary>
         /// 产品文案
         /// </summary>
-        [JsonProperty("Announcement")]
+        [Newtonsoft.Json.JsonProperty("Announcement")]
         public string Announcement{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// ipowner
         /// </summary>
-        [JsonProperty("IpOwner")]
+        [Newtonsoft.Json.JsonProperty("IpOwner")]
         public string IpOwner{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

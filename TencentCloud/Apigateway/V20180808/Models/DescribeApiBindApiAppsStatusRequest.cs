@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApiBindApiAppsStatusRequest : AbstractModel
+    public class DescribeApiBindApiAppsStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Api的ID的数组
         /// </summary>
-        [JsonProperty("ApiIds")]
+        [Newtonsoft.Json.JsonProperty("ApiIds")]
         public string[] ApiIds{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为 20，最大值为 100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为 0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 过滤条件。支持ApiAppId、Environment、KeyWord（ 可以匹配name或者ID）。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

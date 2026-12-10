@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanVulResponse : AbstractModel
+    public class ScanVulResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// 自选主机里面包含基础版个数
         /// </summary>
-        [JsonProperty("BasicVersionCount")]
+        [Newtonsoft.Json.JsonProperty("BasicVersionCount")]
         public ulong? BasicVersionCount{ get; set; }
 
         /// <summary>
         /// 创建扫描任务机器个数
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public ulong? SuccessCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

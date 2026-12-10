@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunMonitorServiceEnabled : AbstractModel
+    public class RunMonitorServiceEnabled : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启。
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

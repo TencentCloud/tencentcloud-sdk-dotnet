@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Filter : AbstractModel
+    public class Filter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要匹配的参数名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 要匹配的参数值
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
 

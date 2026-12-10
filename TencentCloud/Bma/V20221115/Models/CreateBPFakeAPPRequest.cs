@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bma.V20221115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBPFakeAPPRequest : AbstractModel
+    public class CreateBPFakeAPPRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业id
         /// </summary>
-        [JsonProperty("CompanyId")]
+        [Newtonsoft.Json.JsonProperty("CompanyId")]
         public long? CompanyId{ get; set; }
 
         /// <summary>
         /// 仿冒应用名称
         /// </summary>
-        [JsonProperty("FakeAPPName")]
+        [Newtonsoft.Json.JsonProperty("FakeAPPName")]
         public string FakeAPPName{ get; set; }
 
         /// <summary>
         /// 仿冒来源
         /// </summary>
-        [JsonProperty("APPChan")]
+        [Newtonsoft.Json.JsonProperty("APPChan")]
         public string APPChan{ get; set; }
 
         /// <summary>
         /// 仿冒应用包名
         /// </summary>
-        [JsonProperty("FakeAPPPackageName")]
+        [Newtonsoft.Json.JsonProperty("FakeAPPPackageName")]
         public string FakeAPPPackageName{ get; set; }
 
         /// <summary>
         /// 仿冒应用证书
         /// </summary>
-        [JsonProperty("FakeAPPCert")]
+        [Newtonsoft.Json.JsonProperty("FakeAPPCert")]
         public string FakeAPPCert{ get; set; }
 
         /// <summary>
         /// 仿冒应用大小
         /// </summary>
-        [JsonProperty("FakeAPPSize")]
+        [Newtonsoft.Json.JsonProperty("FakeAPPSize")]
         public string FakeAPPSize{ get; set; }
 
         /// <summary>
         /// 仿冒截图
         /// </summary>
-        [JsonProperty("FakeAPPSnapshots")]
+        [Newtonsoft.Json.JsonProperty("FakeAPPSnapshots")]
         public string[] FakeAPPSnapshots{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
 

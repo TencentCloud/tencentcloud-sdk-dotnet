@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CategoryRuleStatistic : AbstractModel
+    public class CategoryRuleStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分类id
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public ulong? CategoryId{ get; set; }
 
         /// <summary>
         /// 规则数量
         /// </summary>
-        [JsonProperty("RuleCount")]
+        [Newtonsoft.Json.JsonProperty("RuleCount")]
         public ulong? RuleCount{ get; set; }
 
         /// <summary>
         /// 分类名称
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
 

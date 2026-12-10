@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalDevice : AbstractModel
+    public class ExternalDevice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作系统名称，只能是Linux、Windows或MySQL
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// IP地址
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 管理端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 主机名，可为空
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 资产所属的部门ID
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// 资产多节点：字段ip和端口
         /// </summary>
-        [JsonProperty("IpPortSet")]
+        [Newtonsoft.Json.JsonProperty("IpPortSet")]
         public string[] IpPortSet{ get; set; }
 
         /// <summary>
         /// 是否启用SSL,1:启用 0：禁用，仅支持Redis资产
         /// </summary>
-        [JsonProperty("EnableSSL")]
+        [Newtonsoft.Json.JsonProperty("EnableSSL")]
         public long? EnableSSL{ get; set; }
 
         /// <summary>
         /// SSL证书，EnableSSL时必填
         /// </summary>
-        [JsonProperty("SSLCert")]
+        [Newtonsoft.Json.JsonProperty("SSLCert")]
         public string SSLCert{ get; set; }
 
         /// <summary>
         /// SSL证书名称，EnableSSL时必填
         /// </summary>
-        [JsonProperty("SSLCertName")]
+        [Newtonsoft.Json.JsonProperty("SSLCertName")]
         public string SSLCertName{ get; set; }
 
 

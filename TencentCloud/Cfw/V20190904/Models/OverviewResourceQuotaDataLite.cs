@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewResourceQuotaDataLite : AbstractModel
+    public class OverviewResourceQuotaDataLite : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源与配额详情核心数据，包含南北向带宽、东西向带宽、NDR 带宽、资源配额和日志存储信息。</p>
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public OverviewResourceQuotaDetail Detail{ get; set; }
 
         /// <summary>
         /// <p>纯按量计费使用情况</p>
         /// </summary>
-        [JsonProperty("VolumeUsageDetail")]
+        [Newtonsoft.Json.JsonProperty("VolumeUsageDetail")]
         public VolumeUsageDetail VolumeUsageDetail{ get; set; }
 
 

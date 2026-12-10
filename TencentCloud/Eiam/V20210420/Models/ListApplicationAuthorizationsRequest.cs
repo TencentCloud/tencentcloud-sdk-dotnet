@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListApplicationAuthorizationsRequest : AbstractModel
+    public class ListApplicationAuthorizationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询类型，包含用户（User）、用户组（UserGroup）、组织机构（OrgNode）。
         /// </summary>
-        [JsonProperty("EntityType")]
+        [Newtonsoft.Json.JsonProperty("EntityType")]
         public string EntityType{ get; set; }
 
         /// <summary>
         /// 查询条件，支持多搜索条件组合、多数据范围匹配的搜索。同时支持查询信息内容全匹配、部分匹配、范围匹配等多种查询方式，具体查询方式为：双引号（""）表示全匹配、以星号（* ) 结尾表示字段部分匹配。如果该字段为空，则默认查全量表。
         /// </summary>
-        [JsonProperty("SearchCondition")]
+        [Newtonsoft.Json.JsonProperty("SearchCondition")]
         public AuthorizationInfoSearchCriteria SearchCondition{ get; set; }
 
         /// <summary>
         /// 排序条件集合。可排序的属性支持：上次修改时间（lastModifiedDate）。如果该字段为空，则默认按照应用名称正向排序。
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public SortCondition Sort{ get; set; }
 
         /// <summary>
         /// 分页偏移量。Offset 和 Limit 两个字段需配合使用，即其中一个指定了，另一个必须指定。 如果不指定以上参数，则表示不进行分页查询。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页读取数量。Offset 和 Limit 两个字段需配合使用，即其中一个指定了，另一个必须指定。 如果不指定以上参数，则表示不进行分页查询。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

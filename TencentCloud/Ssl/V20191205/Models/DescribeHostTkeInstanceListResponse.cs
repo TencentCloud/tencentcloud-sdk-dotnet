@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHostTkeInstanceListResponse : AbstractModel
+    public class DescribeHostTkeInstanceListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数，取不到值返回0
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// tke实例列表，取不到值返回空数组
         /// </summary>
-        [JsonProperty("InstanceList")]
+        [Newtonsoft.Json.JsonProperty("InstanceList")]
         public TkeInstanceDetail[] InstanceList{ get; set; }
 
         /// <summary>
         /// 异步刷新总数，取不到值返回0
         /// </summary>
-        [JsonProperty("AsyncTotalNum")]
+        [Newtonsoft.Json.JsonProperty("AsyncTotalNum")]
         public long? AsyncTotalNum{ get; set; }
 
         /// <summary>
         /// 异步刷新当前执行数，取不到值返回0
         /// </summary>
-        [JsonProperty("AsyncOffset")]
+        [Newtonsoft.Json.JsonProperty("AsyncOffset")]
         public long? AsyncOffset{ get; set; }
 
         /// <summary>
         /// 当前缓存读取时间	
         /// </summary>
-        [JsonProperty("AsyncCacheTime")]
+        [Newtonsoft.Json.JsonProperty("AsyncCacheTime")]
         public string AsyncCacheTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

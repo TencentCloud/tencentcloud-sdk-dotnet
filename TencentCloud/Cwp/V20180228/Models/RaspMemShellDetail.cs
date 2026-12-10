@@ -17,262 +17,260 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RaspMemShellDetail : AbstractModel
+    public class RaspMemShellDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 服务器quuid
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 服务器名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 内网ip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 公网ip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 主机tag
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostTags")]
+        [Newtonsoft.Json.JsonProperty("HostTags")]
         public string[] HostTags{ get; set; }
 
         /// <summary>
         /// 内存马类型  0:Filter型 1:Listener型 2:Servlet型 3:Interceptors型 4:Agent型 5:其他
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 处理状态  0 -- 待处理 1 -- 已加白 2 -- 已删除 3 - 已忽略  4 - 已手动处理
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 所属的类加载器
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClassLoaderName")]
+        [Newtonsoft.Json.JsonProperty("ClassLoaderName")]
         public string ClassLoaderName{ get; set; }
 
         /// <summary>
         /// 父类名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuperClassName")]
+        [Newtonsoft.Json.JsonProperty("SuperClassName")]
         public string SuperClassName{ get; set; }
 
         /// <summary>
         /// 继承的接口
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Interfaces")]
+        [Newtonsoft.Json.JsonProperty("Interfaces")]
         public string Interfaces{ get; set; }
 
         /// <summary>
         /// 注释
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Annotations")]
+        [Newtonsoft.Json.JsonProperty("Annotations")]
         public string Annotations{ get; set; }
 
         /// <summary>
         /// 类名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
         /// <summary>
         /// 类文件md5
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
         /// <summary>
         /// 进程pid
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// java进程路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Exe")]
+        [Newtonsoft.Json.JsonProperty("Exe")]
         public string Exe{ get; set; }
 
         /// <summary>
         /// java进程命令行参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string Args{ get; set; }
 
         /// <summary>
         /// java内存马二进制代码(base64)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClassContent")]
+        [Newtonsoft.Json.JsonProperty("ClassContent")]
         public string ClassContent{ get; set; }
 
         /// <summary>
         /// java内存马反编译代码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClassContentPretty")]
+        [Newtonsoft.Json.JsonProperty("ClassContentPretty")]
         public string ClassContentPretty{ get; set; }
 
         /// <summary>
         /// 事件描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventDescription")]
+        [Newtonsoft.Json.JsonProperty("EventDescription")]
         public string EventDescription{ get; set; }
 
         /// <summary>
         /// 安全建议
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityAdvice")]
+        [Newtonsoft.Json.JsonProperty("SecurityAdvice")]
         public string SecurityAdvice{ get; set; }
 
         /// <summary>
         /// 首次发现时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 最近检测时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecentFoundTime")]
+        [Newtonsoft.Json.JsonProperty("RecentFoundTime")]
         public string RecentFoundTime{ get; set; }
 
         /// <summary>
         /// 节点名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// 节点id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// 容器名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// 容器id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// 容器运行状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContainerStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerStatus")]
         public string ContainerStatus{ get; set; }
 
         /// <summary>
         /// 容器隔离状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContainerNetStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerNetStatus")]
         public string ContainerNetStatus{ get; set; }
 
         /// <summary>
         /// 镜像ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 镜像名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// pod名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// podip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodIp")]
+        [Newtonsoft.Json.JsonProperty("PodIp")]
         public string PodIp{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

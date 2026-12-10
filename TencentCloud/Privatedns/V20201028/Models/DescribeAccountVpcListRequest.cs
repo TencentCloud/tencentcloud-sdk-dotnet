@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountVpcListRequest : AbstractModel
+    public class DescribeAccountVpcListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关联账号的uin
         /// </summary>
-        [JsonProperty("AccountUin")]
+        [Newtonsoft.Json.JsonProperty("AccountUin")]
         public string AccountUin{ get; set; }
 
         /// <summary>
         /// 分页偏移量，从0开始
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页限制数目， 最大100，默认20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 过滤参数
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

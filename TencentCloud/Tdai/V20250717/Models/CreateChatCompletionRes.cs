@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateChatCompletionRes : AbstractModel
+    public class CreateChatCompletionRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 枚举值，返回的数据类型
         /// </summary>
-        [JsonProperty("Object")]
+        [Newtonsoft.Json.JsonProperty("Object")]
         public string Object{ get; set; }
 
         /// <summary>
         /// 消息时间戳
         /// </summary>
-        [JsonProperty("Created")]
+        [Newtonsoft.Json.JsonProperty("Created")]
         public long? Created{ get; set; }
 
         /// <summary>
         /// 输出模型
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// 用户标识
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 主账户标识
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// 当前账户标识
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Request ID
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// 当前会话ID
         /// </summary>
-        [JsonProperty("ChatId")]
+        [Newtonsoft.Json.JsonProperty("ChatId")]
         public string ChatId{ get; set; }
 
         /// <summary>
         /// 当前流ID
         /// </summary>
-        [JsonProperty("StreamingId")]
+        [Newtonsoft.Json.JsonProperty("StreamingId")]
         public string StreamingId{ get; set; }
 
         /// <summary>
         /// 当前任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 消息的数据详情
         /// </summary>
-        [JsonProperty("Choices")]
+        [Newtonsoft.Json.JsonProperty("Choices")]
         public UploadChoice[] Choices{ get; set; }
 
 

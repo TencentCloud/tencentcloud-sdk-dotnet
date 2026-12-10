@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleInput : AbstractModel
+    public class RuleInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>转发规则的路径。长度限制为：1~200。</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>转发规则的域名。长度限制为：1~80。Domain和Domains只需要传一个，单域名规则传Domain，多域名规则传Domains。</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>会话保持时间。设置为0表示关闭会话保持，开启会话保持可取值30~86400，单位：秒。</p>
         /// </summary>
-        [JsonProperty("SessionExpireTime")]
+        [Newtonsoft.Json.JsonProperty("SessionExpireTime")]
         public long? SessionExpireTime{ get; set; }
 
         /// <summary>
         /// <p>健康检查信息。详情请参见：<a href="https://cloud.tencent.com/document/product/214/6097">健康检查</a></p>
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public HealthCheck HealthCheck{ get; set; }
 
         /// <summary>
         /// <p>证书信息；此参数和MultiCertInfo不能同时传入。</p>
         /// </summary>
-        [JsonProperty("Certificate")]
+        [Newtonsoft.Json.JsonProperty("Certificate")]
         public CertificateInput Certificate{ get; set; }
 
         /// <summary>
         /// <p>规则的请求转发方式，可选值：WRR、LEAST_CONN、IP_HASH<br>分别表示按权重轮询、最小连接数、按IP哈希， 默认为 WRR。</p>
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// <p>负载均衡与后端服务之间的转发协议，目前支持 HTTP/HTTPS/GRPC/GRPCS/TRPC，TRPC暂未对外开放，默认HTTP。</p>
         /// </summary>
-        [JsonProperty("ForwardType")]
+        [Newtonsoft.Json.JsonProperty("ForwardType")]
         public string ForwardType{ get; set; }
 
         /// <summary>
         /// <p>是否将该域名设为默认域名，注意，一个监听器下只能设置一个默认域名。</p>
         /// </summary>
-        [JsonProperty("DefaultServer")]
+        [Newtonsoft.Json.JsonProperty("DefaultServer")]
         public bool? DefaultServer{ get; set; }
 
         /// <summary>
         /// <p>是否开启Http2，注意，只有HTTPS域名才能开启Http2。</p>
         /// </summary>
-        [JsonProperty("Http2")]
+        [Newtonsoft.Json.JsonProperty("Http2")]
         public bool? Http2{ get; set; }
 
         /// <summary>
         /// <p>后端目标类型，NODE表示绑定普通节点，TARGETGROUP表示绑定目标组</p><p>枚举值：</p><ul><li>NODE： 绑定普通节点</li><li>TARGETGROUP： 绑定目标组 v1</li><li>TARGETGROUP-V2： 绑定目标组 v2</li></ul>
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// <p>TRPC被调服务器路由，ForwardType为TRPC时必填。目前暂未对外开放。</p>
         /// </summary>
-        [JsonProperty("TrpcCallee")]
+        [Newtonsoft.Json.JsonProperty("TrpcCallee")]
         public string TrpcCallee{ get; set; }
 
         /// <summary>
         /// <p>TRPC调用服务接口，ForwardType为TRPC时必填。目前暂未对外开放</p>
         /// </summary>
-        [JsonProperty("TrpcFunc")]
+        [Newtonsoft.Json.JsonProperty("TrpcFunc")]
         public string TrpcFunc{ get; set; }
 
         /// <summary>
         /// <p>是否开启QUIC，注意，只有HTTPS域名才能开启QUIC</p>
         /// </summary>
-        [JsonProperty("Quic")]
+        [Newtonsoft.Json.JsonProperty("Quic")]
         public bool? Quic{ get; set; }
 
         /// <summary>
         /// <p>转发规则的域名列表。每个域名的长度限制为：1~80。Domain和Domains只需要传一个，单域名规则传Domain，多域名规则传Domains。</p>
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// <p>证书信息，支持同时传入不同算法类型的多本服务端证书；此参数和Certificate不能同时传入。</p>
         /// </summary>
-        [JsonProperty("MultiCertInfo")]
+        [Newtonsoft.Json.JsonProperty("MultiCertInfo")]
         public MultiCertInfo MultiCertInfo{ get; set; }
 
         /// <summary>
         /// <p>自定义cookie名</p>
         /// </summary>
-        [JsonProperty("CookieName")]
+        [Newtonsoft.Json.JsonProperty("CookieName")]
         public string CookieName{ get; set; }
 
 

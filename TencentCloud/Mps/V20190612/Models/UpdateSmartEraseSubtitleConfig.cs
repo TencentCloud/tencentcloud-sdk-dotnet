@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateSmartEraseSubtitleConfig : AbstractModel
+    public class UpdateSmartEraseSubtitleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - auto 自动擦除
         /// - custom 指定区域擦除
         /// </summary>
-        [JsonProperty("SubtitleEraseMethod")]
+        [Newtonsoft.Json.JsonProperty("SubtitleEraseMethod")]
         public string SubtitleEraseMethod{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - standard 标准模型
         /// - area 区域模型
         /// </summary>
-        [JsonProperty("SubtitleModel")]
+        [Newtonsoft.Json.JsonProperty("SubtitleModel")]
         public string SubtitleModel{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - ON 开启
         /// - OFF 关闭
         /// </summary>
-        [JsonProperty("OcrSwitch")]
+        [Newtonsoft.Json.JsonProperty("OcrSwitch")]
         public string OcrSwitch{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 中文、英文、日文、韩语、西班牙语、法语、德语、葡萄牙语、越南语、马来语、俄语、意大利语、荷兰语、瑞典语、芬兰语、丹麦语、挪威语、匈牙利语、泰语、印地语、阿拉伯语、印度-孟加拉语、印度-古吉拉特语、印度-卡纳达语 、印度-马拉亚拉姆语 、印度-泰米尔语、印度-泰卢固语、斯洛文尼亚语、波兰语、加泰罗尼亚语、波斯尼亚语、捷克语、爱沙尼亚语、克罗地亚语、旁遮普语、马拉地语、阿塞拜疆语、印尼语、卢森堡语 、立陶宛语、拉脱维亚语、马耳他语、斯洛伐克语、土耳其语、哈萨克语、希腊语、爱尔兰语、白俄罗斯语、高棉语、他加禄语、普什图语、波斯语、塔吉克斯坦语
         /// 
         /// </summary>
-        [JsonProperty("SubtitleLang")]
+        [Newtonsoft.Json.JsonProperty("SubtitleLang")]
         public string SubtitleLang{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - srt srt格式
         /// - vtt WebVTT格式
         /// </summary>
-        [JsonProperty("SubtitleFormat")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormat")]
         public string SubtitleFormat{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - ON 开启
         /// - OFF 关闭
         /// </summary>
-        [JsonProperty("TransSwitch")]
+        [Newtonsoft.Json.JsonProperty("TransSwitch")]
         public string TransSwitch{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// ar：阿拉伯语
         /// hi：印地语
         /// </summary>
-        [JsonProperty("TransDstLang")]
+        [Newtonsoft.Json.JsonProperty("TransDstLang")]
         public string TransDstLang{ get; set; }
 
         /// <summary>
@@ -111,7 +109,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 对选定区域，利用AI模型自动检测其中存在的擦除目标并擦除。
         /// 注意：当擦除方式选择custom时，此参数将不会生效；修改模板时，清除区域请传入[]，不传时将保持模板区域信息不变。
         /// </summary>
-        [JsonProperty("AutoAreas")]
+        [Newtonsoft.Json.JsonProperty("AutoAreas")]
         public EraseArea[] AutoAreas{ get; set; }
 
         /// <summary>
@@ -119,7 +117,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 对选定区域，在选定时间段内不进行检测识别直接进行擦除。
         /// 注意：修改模板时，清除区域请传入[]，不传时将保持模板区域信息不变。
         /// </summary>
-        [JsonProperty("CustomAreas")]
+        [Newtonsoft.Json.JsonProperty("CustomAreas")]
         public EraseTimeArea[] CustomAreas{ get; set; }
 
 

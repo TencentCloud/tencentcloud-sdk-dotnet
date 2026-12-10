@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEnvironmentResponse : AbstractModel
+    public class CreateEnvironmentResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境（命名空间）名称。
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 未消费消息过期时间，单位：秒。
         /// </summary>
-        [JsonProperty("MsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MsgTTL")]
         public ulong? MsgTTL{ get; set; }
 
         /// <summary>
         /// 说明，128个字符以内。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 命名空间ID
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 离线订阅过期自动清理时间
         /// </summary>
-        [JsonProperty("SubscriptionExpirationTime")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionExpirationTime")]
         public ulong? SubscriptionExpirationTime{ get; set; }
 
         /// <summary>
         /// 离线订阅过期自动清理时间
         /// </summary>
-        [JsonProperty("SubscriptionExpirationTimeEnable")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionExpirationTimeEnable")]
         public bool? SubscriptionExpirationTimeEnable{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

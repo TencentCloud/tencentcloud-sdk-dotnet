@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PipelineItem : AbstractModel
+    public class PipelineItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// PREPROCESS 前处理     JUDGE_MODEL 裁判员模型
         /// POSTPROCESS 后处理
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// （前处理/后处理的）脚本内容
         /// </summary>
-        [JsonProperty("FileContent")]
+        [Newtonsoft.Json.JsonProperty("FileContent")]
         public string FileContent{ get; set; }
 
         /// <summary>
         /// 裁判模型配置
         /// </summary>
-        [JsonProperty("JudgeModel")]
+        [Newtonsoft.Json.JsonProperty("JudgeModel")]
         public JudgeModel JudgeModel{ get; set; }
 
         /// <summary>
         /// 处理脚本模板ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

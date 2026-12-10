@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRulesRequest : AbstractModel
+    public class DescribeRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器 ID，格式为 lst- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 支持的过滤条件如下：
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 返回列表的数量，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public long? MaxResults{ get; set; }
 
         /// <summary>
         /// 下一次查询的Token值。第一次查询和没有下一次查询时，无需填写。如果有下一次查询，取值为上一次 API 调用返回的 NextToken 值。
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// 转发规则 ID 列表，ID 格式为 rule- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("RuleIds")]
+        [Newtonsoft.Json.JsonProperty("RuleIds")]
         public string[] RuleIds{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaveWorkflowDebugContextRequest : AbstractModel
+    public class SaveWorkflowDebugContextRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>应用变量列表</p>
         /// </summary>
-        [JsonProperty("AppVariableValueList")]
+        [Newtonsoft.Json.JsonProperty("AppVariableValueList")]
         public AppVariableValue[] AppVariableValueList{ get; set; }
 
         /// <summary>
         /// <p>会话ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>自定义用户ID</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

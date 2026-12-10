@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomBlacklistResponse : AbstractModel
+    public class CreateCustomBlacklistResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 收件人总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 实际上传数量
         /// </summary>
-        [JsonProperty("ValidCount")]
+        [Newtonsoft.Json.JsonProperty("ValidCount")]
         public ulong? ValidCount{ get; set; }
 
         /// <summary>
         /// 数据过长数量
         /// </summary>
-        [JsonProperty("TooLongCount")]
+        [Newtonsoft.Json.JsonProperty("TooLongCount")]
         public ulong? TooLongCount{ get; set; }
 
         /// <summary>
         /// 重复数量
         /// </summary>
-        [JsonProperty("RepeatCount")]
+        [Newtonsoft.Json.JsonProperty("RepeatCount")]
         public ulong? RepeatCount{ get; set; }
 
         /// <summary>
         /// 格式不正确数量
         /// </summary>
-        [JsonProperty("InvalidCount")]
+        [Newtonsoft.Json.JsonProperty("InvalidCount")]
         public ulong? InvalidCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceRequest : AbstractModel
+    public class ModifyDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>是否仅做预检查，不实际执行变配。true: 仅返回变配计划和预检查结果；false: 实际执行变配（默认）</p>
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// <p>对等节点CPU核数，不传则保持当前值不变</p>
         /// </summary>
-        [JsonProperty("HybridNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("HybridNodeCpu")]
         public long? HybridNodeCpu{ get; set; }
 
         /// <summary>
         /// <p>对等节点内存大小，单位GB，不传则保持当前值不变</p>
         /// </summary>
-        [JsonProperty("HybridNodeMem")]
+        [Newtonsoft.Json.JsonProperty("HybridNodeMem")]
         public long? HybridNodeMem{ get; set; }
 
         /// <summary>
         /// <p>对等节点数量，不传则保持当前值不变</p>
         /// </summary>
-        [JsonProperty("HybridNodeNum")]
+        [Newtonsoft.Json.JsonProperty("HybridNodeNum")]
         public long? HybridNodeNum{ get; set; }
 
         /// <summary>
         /// <p>对等节点磁盘容量，单位GB，不传则保持当前值不变</p>
         /// </summary>
-        [JsonProperty("Disk")]
+        [Newtonsoft.Json.JsonProperty("Disk")]
         public long? Disk{ get; set; }
 
         /// <summary>
         /// <p>存储类型，可选值：CLOUD_HSSD（增强型SSD云硬盘）、CLOUD_TCS（本地盘）、CLOUD_BSSD（通用型SSD云硬盘），不传则保持当前值不变</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>规格编码，如 4c8g、16c32g 等</p>
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
         /// <p>目标可用区列表，不传则保持当前值不变</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// <p>可用区模式，1: 单可用区，3: 多可用区主AZ模式</p>
         /// </summary>
-        [JsonProperty("AZMode")]
+        [Newtonsoft.Json.JsonProperty("AZMode")]
         public long? AZMode{ get; set; }
 
         /// <summary>
         /// <p>主可用区，AZMode传3时生效</p>
         /// </summary>
-        [JsonProperty("PrimaryAZ")]
+        [Newtonsoft.Json.JsonProperty("PrimaryAZ")]
         public string PrimaryAZ{ get; set; }
 
         /// <summary>
         /// <p>全功能型副本数，取值范围1-3</p>
         /// </summary>
-        [JsonProperty("FullReplications")]
+        [Newtonsoft.Json.JsonProperty("FullReplications")]
         public long? FullReplications{ get; set; }
 
         /// <summary>
         /// <p>切换时间：0 立即执行（默认）；1 维护时间内执行（闪断动作仅在实例维护窗口内发起）</p>
         /// </summary>
-        [JsonProperty("WaitSwitch")]
+        [Newtonsoft.Json.JsonProperty("WaitSwitch")]
         public long? WaitSwitch{ get; set; }
 
 

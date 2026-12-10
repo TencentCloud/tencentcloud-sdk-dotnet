@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JsonPathReplaceParam : AbstractModel
+    public class JsonPathReplaceParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 被替换值，Jsonpath表达式
         /// </summary>
-        [JsonProperty("OldValue")]
+        [Newtonsoft.Json.JsonProperty("OldValue")]
         public string OldValue{ get; set; }
 
         /// <summary>
         /// 替换值，Jsonpath表达式或字符串
         /// </summary>
-        [JsonProperty("NewValue")]
+        [Newtonsoft.Json.JsonProperty("NewValue")]
         public string NewValue{ get; set; }
 
 

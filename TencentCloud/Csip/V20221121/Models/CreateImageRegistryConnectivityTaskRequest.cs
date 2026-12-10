@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateImageRegistryConnectivityTaskRequest : AbstractModel
+    public class CreateImageRegistryConnectivityTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库名</p>
         /// </summary>
-        [JsonProperty("RegistryName")]
+        [Newtonsoft.Json.JsonProperty("RegistryName")]
         public string RegistryName{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库所在region</p>
         /// </summary>
-        [JsonProperty("RegistryRegion")]
+        [Newtonsoft.Json.JsonProperty("RegistryRegion")]
         public string RegistryRegion{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库类型</p>
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库API版本</p>
         /// </summary>
-        [JsonProperty("ApiVersion")]
+        [Newtonsoft.Json.JsonProperty("ApiVersion")]
         public string ApiVersion{ get; set; }
 
         /// <summary>
         /// <p>账号</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>密码</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库url</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>链接检查参数</p>
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public ImageRegistryDetectionHostParam[] Params{ get; set; }
 
         /// <summary>
         /// <p>仓库id</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public ulong? RegistryId{ get; set; }
 
         /// <summary>
         /// <p>仓库实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

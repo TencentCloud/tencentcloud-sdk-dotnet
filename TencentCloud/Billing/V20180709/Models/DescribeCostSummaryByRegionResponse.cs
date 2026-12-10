@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCostSummaryByRegionResponse : AbstractModel
+    public class DescribeCostSummaryByRegionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据是否准备好，0未准备好，1准备好
         /// </summary>
-        [JsonProperty("Ready")]
+        [Newtonsoft.Json.JsonProperty("Ready")]
         public ulong? Ready{ get; set; }
 
         /// <summary>
         /// 消耗详情
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ConsumptionSummaryTotal Total{ get; set; }
 
         /// <summary>
         /// 消耗按地域汇总详情
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public ConsumptionRegionSummaryDataItem[] Data{ get; set; }
 
         /// <summary>
         /// 记录数量，NeedRecordNum为0时返回null
         /// </summary>
-        [JsonProperty("RecordNum")]
+        [Newtonsoft.Json.JsonProperty("RecordNum")]
         public ulong? RecordNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

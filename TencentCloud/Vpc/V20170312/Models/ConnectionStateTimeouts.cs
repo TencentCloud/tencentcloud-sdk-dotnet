@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConnectionStateTimeouts : AbstractModel
+    public class ConnectionStateTimeouts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// UDP映射空闲时间，指多少秒以后UDP流停止向端点发送。取值范围为：3-7200秒，默认为10秒。
         /// </summary>
-        [JsonProperty("UDPMappingTimeout")]
+        [Newtonsoft.Json.JsonProperty("UDPMappingTimeout")]
         public ulong? UDPMappingTimeout{ get; set; }
 
         /// <summary>
         /// TCP已建立的连接空闲超时，指多少秒以后连接变为空闲状态。取值范围为：40-10800秒，默认为10800秒。
         /// </summary>
-        [JsonProperty("TCPEstablishedConnectionTimeout")]
+        [Newtonsoft.Json.JsonProperty("TCPEstablishedConnectionTimeout")]
         public ulong? TCPEstablishedConnectionTimeout{ get; set; }
 
         /// <summary>
         /// TCP TIME_WAIT超时，指完全关闭的TCP连接在到期后保留在NAT映射中的秒数。取值范围为：10-600秒，默认为120秒。
         /// </summary>
-        [JsonProperty("TCPTimeWaitTimeout")]
+        [Newtonsoft.Json.JsonProperty("TCPTimeWaitTimeout")]
         public ulong? TCPTimeWaitTimeout{ get; set; }
 
 

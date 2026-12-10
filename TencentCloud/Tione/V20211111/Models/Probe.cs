@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Probe : AbstractModel
+    public class Probe : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 探针行为
         /// </summary>
-        [JsonProperty("ProbeAction")]
+        [Newtonsoft.Json.JsonProperty("ProbeAction")]
         public ProbeAction ProbeAction{ get; set; }
 
         /// <summary>
         /// 等待服务启动的延迟
         /// </summary>
-        [JsonProperty("InitialDelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("InitialDelaySeconds")]
         public long? InitialDelaySeconds{ get; set; }
 
         /// <summary>
         /// 轮询检查时间间隔
         /// </summary>
-        [JsonProperty("PeriodSeconds")]
+        [Newtonsoft.Json.JsonProperty("PeriodSeconds")]
         public long? PeriodSeconds{ get; set; }
 
         /// <summary>
         /// 检查超时时长
         /// </summary>
-        [JsonProperty("TimeoutSeconds")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSeconds")]
         public long? TimeoutSeconds{ get; set; }
 
         /// <summary>
         /// 检测失败认定次数
         /// </summary>
-        [JsonProperty("FailureThreshold")]
+        [Newtonsoft.Json.JsonProperty("FailureThreshold")]
         public long? FailureThreshold{ get; set; }
 
         /// <summary>
         /// 检测成功认定次数，就绪默认 3，存活/启动默认 1
         /// </summary>
-        [JsonProperty("SuccessThreshold")]
+        [Newtonsoft.Json.JsonProperty("SuccessThreshold")]
         public long? SuccessThreshold{ get; set; }
 
 

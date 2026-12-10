@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTableLineageInfoRequest : AbstractModel
+    public class DescribeTableLineageInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询方向，INPUT,OUTPUT,BOTH枚举值
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// 表信息
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public TableLineageInfo Data{ get; set; }
 
         /// <summary>
         /// 单次查询入度,默认 1
         /// </summary>
-        [JsonProperty("InputDepth")]
+        [Newtonsoft.Json.JsonProperty("InputDepth")]
         public long? InputDepth{ get; set; }
 
         /// <summary>
         /// 单次查询出度,默认 1
         /// </summary>
-        [JsonProperty("OutputDepth")]
+        [Newtonsoft.Json.JsonProperty("OutputDepth")]
         public long? OutputDepth{ get; set; }
 
         /// <summary>
         /// 额外参数（传递调用方信息）
         /// </summary>
-        [JsonProperty("ExtParams")]
+        [Newtonsoft.Json.JsonProperty("ExtParams")]
         public LineageParamRecord[] ExtParams{ get; set; }
 
         /// <summary>
         /// 是否过滤临时表,默认true
         /// </summary>
-        [JsonProperty("IgnoreTemp")]
+        [Newtonsoft.Json.JsonProperty("IgnoreTemp")]
         public bool? IgnoreTemp{ get; set; }
 
         /// <summary>
         /// 是否递归查询二级节点数目，默认为true
         /// </summary>
-        [JsonProperty("RecursiveSecond")]
+        [Newtonsoft.Json.JsonProperty("RecursiveSecond")]
         public bool? RecursiveSecond{ get; set; }
 
 

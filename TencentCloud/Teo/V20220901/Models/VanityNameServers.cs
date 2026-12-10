@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VanityNameServers : AbstractModel
+    public class VanityNameServers : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> on：开启；</li>
         /// <li> off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 自定义 ns 列表。
         /// </summary>
-        [JsonProperty("Servers")]
+        [Newtonsoft.Json.JsonProperty("Servers")]
         public string[] Servers{ get; set; }
 
 

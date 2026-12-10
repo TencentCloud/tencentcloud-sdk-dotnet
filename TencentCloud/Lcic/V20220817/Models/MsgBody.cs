@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MsgBody : AbstractModel
+    public class MsgBody : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Lcic.V20220817.Models
         /// TIMImageElem（图像消息）
         /// TIMCustomElem（自定义消息）
         /// </summary>
-        [JsonProperty("MsgType")]
+        [Newtonsoft.Json.JsonProperty("MsgType")]
         public string MsgType{ get; set; }
 
         /// <summary>
         /// 文本消息，当MsgType 为TIMTextElem（文本消息）必选。
         /// </summary>
-        [JsonProperty("TextMsgContent")]
+        [Newtonsoft.Json.JsonProperty("TextMsgContent")]
         public TextMsgContent TextMsgContent{ get; set; }
 
         /// <summary>
         /// 表情消息，当MsgType 为TIMFaceElem（表情消息）必选。
         /// </summary>
-        [JsonProperty("FaceMsgContent")]
+        [Newtonsoft.Json.JsonProperty("FaceMsgContent")]
         public FaceMsgContent FaceMsgContent{ get; set; }
 
         /// <summary>
         /// 图像消息，当MsgType为TIMImageElem（图像消息）必选。
         /// </summary>
-        [JsonProperty("ImageMsgContent")]
+        [Newtonsoft.Json.JsonProperty("ImageMsgContent")]
         public ImageMsgContent ImageMsgContent{ get; set; }
 
         /// <summary>
         /// 自定义消息，TIMCustomElem（自定义消息）必选。
         /// </summary>
-        [JsonProperty("CustomMsgContent")]
+        [Newtonsoft.Json.JsonProperty("CustomMsgContent")]
         public CustomMsgContent CustomMsgContent{ get; set; }
 
 

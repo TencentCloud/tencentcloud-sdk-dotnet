@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterGroupClustersRequest : AbstractModel
+    public class DescribeClusterGroupClustersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>计算组 ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>返回样例 ClusterId 的最大数量（默认 5）</p>
         /// </summary>
-        [JsonProperty("SampleLimit")]
+        [Newtonsoft.Json.JsonProperty("SampleLimit")]
         public long? SampleLimit{ get; set; }
 
         /// <summary>
         /// <p>Cluster 状态列表</p><p>枚举值：</p><ul><li>running： 运行中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
 

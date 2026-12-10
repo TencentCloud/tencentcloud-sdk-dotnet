@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KTVPlaylistBaseInfo : AbstractModel
+    public class KTVPlaylistBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌单Id
         /// </summary>
-        [JsonProperty("PlaylistId")]
+        [Newtonsoft.Json.JsonProperty("PlaylistId")]
         public string PlaylistId{ get; set; }
 
         /// <summary>
         /// 歌单标题
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 歌单介绍
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 歌曲数量
         /// </summary>
-        [JsonProperty("MusicNum")]
+        [Newtonsoft.Json.JsonProperty("MusicNum")]
         public long? MusicNum{ get; set; }
 
 

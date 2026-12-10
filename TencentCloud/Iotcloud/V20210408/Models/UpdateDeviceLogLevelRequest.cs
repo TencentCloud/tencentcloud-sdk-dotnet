@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDeviceLogLevelRequest : AbstractModel
+    public class UpdateDeviceLogLevelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 日志级别，0：关闭，1：错误，2：告警，3：信息，4：调试
         /// </summary>
-        [JsonProperty("LogLevel")]
+        [Newtonsoft.Json.JsonProperty("LogLevel")]
         public ulong? LogLevel{ get; set; }
 
 

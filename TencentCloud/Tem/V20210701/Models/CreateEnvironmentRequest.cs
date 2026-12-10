@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEnvironmentRequest : AbstractModel
+    public class CreateEnvironmentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境名称
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// 环境描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 私有网络名称
         /// </summary>
-        [JsonProperty("Vpc")]
+        [Newtonsoft.Json.JsonProperty("Vpc")]
         public string Vpc{ get; set; }
 
         /// <summary>
         /// 子网列表
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// K8s version
         /// </summary>
-        [JsonProperty("K8sVersion")]
+        [Newtonsoft.Json.JsonProperty("K8sVersion")]
         public string K8sVersion{ get; set; }
 
         /// <summary>
         /// 来源渠道
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// 是否开启tsw服务。默认值：false
         /// </summary>
-        [JsonProperty("EnableTswTraceService")]
+        [Newtonsoft.Json.JsonProperty("EnableTswTraceService")]
         public bool? EnableTswTraceService{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 环境类型：test、pre、prod。默认值：prod
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// 创建环境的region
         /// </summary>
-        [JsonProperty("CreateRegion")]
+        [Newtonsoft.Json.JsonProperty("CreateRegion")]
         public string CreateRegion{ get; set; }
 
         /// <summary>
         /// 是否创建私有网络.默认值:true
         /// </summary>
-        [JsonProperty("SetupVpc")]
+        [Newtonsoft.Json.JsonProperty("SetupVpc")]
         public bool? SetupVpc{ get; set; }
 
         /// <summary>
         /// 是否创建 Prometheus 实例。默认值：false
         /// </summary>
-        [JsonProperty("SetupPrometheus")]
+        [Newtonsoft.Json.JsonProperty("SetupPrometheus")]
         public bool? SetupPrometheus{ get; set; }
 
         /// <summary>
         /// prometheus 实例 id
         /// </summary>
-        [JsonProperty("PrometheusId")]
+        [Newtonsoft.Json.JsonProperty("PrometheusId")]
         public string PrometheusId{ get; set; }
 
         /// <summary>
         /// apm id
         /// </summary>
-        [JsonProperty("ApmId")]
+        [Newtonsoft.Json.JsonProperty("ApmId")]
         public string ApmId{ get; set; }
 
 

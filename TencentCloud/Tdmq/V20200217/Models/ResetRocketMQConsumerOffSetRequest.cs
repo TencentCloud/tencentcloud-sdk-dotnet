@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetRocketMQConsumerOffSetRequest : AbstractModel
+    public class ResetRocketMQConsumerOffSetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 命名空间，4.x 通用集群命名空间固定为: tdmq_default
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 消费组名称
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 重置方式，0表示从最新位点开始，1表示从指定时间点开始
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 主题名称
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// 重置指定的时间戳，仅在 Type 为1时生效，以毫秒为单位
         /// </summary>
-        [JsonProperty("ResetTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ResetTimestamp")]
         public ulong? ResetTimestamp{ get; set; }
 
         /// <summary>
         /// 重置的是否是retry topic
         /// </summary>
-        [JsonProperty("RetryFlag")]
+        [Newtonsoft.Json.JsonProperty("RetryFlag")]
         public bool? RetryFlag{ get; set; }
 
 

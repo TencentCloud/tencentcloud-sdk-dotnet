@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AISearchInfo : AbstractModel
+    public class AISearchInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基于搜索结果的总结
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// 视频结果集
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public TargetInfo[] Targets{ get; set; }
 
         /// <summary>
         /// 视频回放URL
         /// </summary>
-        [JsonProperty("VideoURL")]
+        [Newtonsoft.Json.JsonProperty("VideoURL")]
         public string VideoURL{ get; set; }
 
 

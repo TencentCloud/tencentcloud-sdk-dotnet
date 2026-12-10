@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentBuiltinTool : AbstractModel
+    public class AgentBuiltinTool : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内置工具基础配置</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public AgentBuiltinToolConfig Config{ get; set; }
 
         /// <summary>
         /// <p>工具展示名称</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>工具描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>计费标识</p><p>枚举值：</p><ul><li>0： 免费</li><li>1： 限时免费</li><li>2： 官方收费</li></ul>
         /// </summary>
-        [JsonProperty("BillingType")]
+        [Newtonsoft.Json.JsonProperty("BillingType")]
         public long? BillingType{ get; set; }
 
 

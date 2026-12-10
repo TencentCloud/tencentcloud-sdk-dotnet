@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyUserCertRequest : AbstractModel
+    public class ApplyUserCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名，固定字段：cert_mng
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 操作名，固定字段：cert_apply_for_user
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 区块链网络ID，可在区块链网络详情或列表中获取
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 申请证书的组织名称，可以在组织管理列表中获取当前组织的名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 用户证书标识，用于标识用户证书，要求由纯小写字母组成，长度小于10
         /// </summary>
-        [JsonProperty("UserIdentity")]
+        [Newtonsoft.Json.JsonProperty("UserIdentity")]
         public string UserIdentity{ get; set; }
 
         /// <summary>
         /// 证书申请实体，使用腾讯云账号实名认证的名称
         /// </summary>
-        [JsonProperty("Applicant")]
+        [Newtonsoft.Json.JsonProperty("Applicant")]
         public string Applicant{ get; set; }
 
         /// <summary>
         /// 证件号码。如果腾讯云账号对应的实名认证类型为企业认证，填入“0”；如果腾讯云账号对应的实名认证类型为个人认证，填入个人身份证号码
         /// </summary>
-        [JsonProperty("IdentityNum")]
+        [Newtonsoft.Json.JsonProperty("IdentityNum")]
         public string IdentityNum{ get; set; }
 
         /// <summary>
         /// csr p10证书文件。需要用户根据文档生成证书的CSR文件
         /// </summary>
-        [JsonProperty("CsrData")]
+        [Newtonsoft.Json.JsonProperty("CsrData")]
         public string CsrData{ get; set; }
 
         /// <summary>
         /// 证书备注信息
         /// </summary>
-        [JsonProperty("Notes")]
+        [Newtonsoft.Json.JsonProperty("Notes")]
         public string Notes{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleOutInstanceRequest : AbstractModel
+    public class ScaleOutInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群名
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 节点类型
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 扩容节点数量
         /// </summary>
-        [JsonProperty("ScaleOutCount")]
+        [Newtonsoft.Json.JsonProperty("ScaleOutCount")]
         public long? ScaleOutCount{ get; set; }
 
 

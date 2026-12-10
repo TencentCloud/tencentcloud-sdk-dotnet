@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomGuardrailSyncFailure : AbstractModel
+    public class CustomGuardrailSyncFailure : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源类型；策略级错误时为 policy</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>资源 ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>底层 Kong Route ID</p>
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public string RouteId{ get; set; }
 
         /// <summary>
         /// <p>错误摘要</p>
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitcherPgmOutputConfig : AbstractModel
+    public class SwitcherPgmOutputConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,31 +28,31 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>10002：分辨率为720 P；</li>
         /// <li>10003：分辨率为480 P。</li>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// 导播台输出宽，单位：像素。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// 导播台输出高，单位：像素。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// 导播台输出帧率，单位：帧/秒
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public ulong? Fps{ get; set; }
 
         /// <summary>
         /// 导播台输出码率， 单位：bit/s。
         /// </summary>
-        [JsonProperty("BitRate")]
+        [Newtonsoft.Json.JsonProperty("BitRate")]
         public ulong? BitRate{ get; set; }
 
 

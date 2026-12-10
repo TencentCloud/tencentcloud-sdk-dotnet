@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TcpSocket : AbstractModel
+    public class TcpSocket : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TcpSocket检测的端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
 

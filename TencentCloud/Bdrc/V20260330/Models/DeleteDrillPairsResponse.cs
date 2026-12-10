@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDrillPairsResponse : AbstractModel
+    public class DeleteDrillPairsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除演练对的逐条结果列表。
         /// </summary>
-        [JsonProperty("DeleteDrillPairResultSet")]
+        [Newtonsoft.Json.JsonProperty("DeleteDrillPairResultSet")]
         public DeleteDrillPairResult[] DeleteDrillPairResultSet{ get; set; }
 
         /// <summary>
         /// 成功标记为删除的演练组ID列表。
         /// </summary>
-        [JsonProperty("DeleteDrillPairGroupSet")]
+        [Newtonsoft.Json.JsonProperty("DeleteDrillPairGroupSet")]
         public string[] DeleteDrillPairGroupSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

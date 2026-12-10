@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodesSummary : AbstractModel
+    public class NodesSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机型，如 S1
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// 节点数目
         /// </summary>
-        [JsonProperty("NodeSize")]
+        [Newtonsoft.Json.JsonProperty("NodeSize")]
         public long? NodeSize{ get; set; }
 
         /// <summary>
         /// cpu核数，单位个
         /// </summary>
-        [JsonProperty("Core")]
+        [Newtonsoft.Json.JsonProperty("Core")]
         public long? Core{ get; set; }
 
         /// <summary>
         /// 内存大小，单位G
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 磁盘大小，单位G
         /// </summary>
-        [JsonProperty("Disk")]
+        [Newtonsoft.Json.JsonProperty("Disk")]
         public long? Disk{ get; set; }
 
         /// <summary>
         /// 磁盘类型
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 磁盘描述
         /// </summary>
-        [JsonProperty("DiskDesc")]
+        [Newtonsoft.Json.JsonProperty("DiskDesc")]
         public string DiskDesc{ get; set; }
 
         /// <summary>
         /// 挂载云盘信息
         /// </summary>
-        [JsonProperty("AttachCBSSpec")]
+        [Newtonsoft.Json.JsonProperty("AttachCBSSpec")]
         public AttachCBSSpec AttachCBSSpec{ get; set; }
 
         /// <summary>
         /// 子产品名称
         /// </summary>
-        [JsonProperty("SubProductType")]
+        [Newtonsoft.Json.JsonProperty("SubProductType")]
         public string SubProductType{ get; set; }
 
         /// <summary>
         /// 规格核数
         /// </summary>
-        [JsonProperty("SpecCore")]
+        [Newtonsoft.Json.JsonProperty("SpecCore")]
         public long? SpecCore{ get; set; }
 
         /// <summary>
         /// 规格内存
         /// </summary>
-        [JsonProperty("SpecMemory")]
+        [Newtonsoft.Json.JsonProperty("SpecMemory")]
         public long? SpecMemory{ get; set; }
 
         /// <summary>
         /// 磁盘大小
         /// </summary>
-        [JsonProperty("DiskCount")]
+        [Newtonsoft.Json.JsonProperty("DiskCount")]
         public long? DiskCount{ get; set; }
 
         /// <summary>
         /// 是否加密
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public long? Encrypt{ get; set; }
 
         /// <summary>
         /// 最大磁盘
         /// </summary>
-        [JsonProperty("MaxDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MaxDiskSize")]
         public long? MaxDiskSize{ get; set; }
 
 

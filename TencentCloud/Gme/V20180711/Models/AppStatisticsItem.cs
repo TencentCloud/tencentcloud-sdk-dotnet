@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppStatisticsItem : AbstractModel
+    public class AppStatisticsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实时语音统计数据
         /// </summary>
-        [JsonProperty("RealtimeSpeechStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("RealtimeSpeechStatisticsItem")]
         public RealTimeSpeechStatisticsItem RealtimeSpeechStatisticsItem{ get; set; }
 
         /// <summary>
         /// 语音消息统计数据
         /// </summary>
-        [JsonProperty("VoiceMessageStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("VoiceMessageStatisticsItem")]
         public VoiceMessageStatisticsItem VoiceMessageStatisticsItem{ get; set; }
 
         /// <summary>
         /// 语音过滤统计数据
         /// </summary>
-        [JsonProperty("VoiceFilterStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("VoiceFilterStatisticsItem")]
         public VoiceFilterStatisticsItem VoiceFilterStatisticsItem{ get; set; }
 
         /// <summary>
         /// 统计时间
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 录音转文本用量统计数据
         /// </summary>
-        [JsonProperty("AudioTextStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("AudioTextStatisticsItem")]
         public AudioTextStatisticsItem AudioTextStatisticsItem{ get; set; }
 
         /// <summary>
         /// 流式转文本用量数据
         /// </summary>
-        [JsonProperty("StreamTextStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("StreamTextStatisticsItem")]
         public StreamTextStatisticsItem StreamTextStatisticsItem{ get; set; }
 
         /// <summary>
         /// 海外转文本用量数据
         /// </summary>
-        [JsonProperty("OverseaTextStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("OverseaTextStatisticsItem")]
         public OverseaTextStatisticsItem OverseaTextStatisticsItem{ get; set; }
 
         /// <summary>
         /// 实时语音转文本用量数据
         /// </summary>
-        [JsonProperty("RealtimeTextStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("RealtimeTextStatisticsItem")]
         public RealtimeTextStatisticsItem RealtimeTextStatisticsItem{ get; set; }
 
 

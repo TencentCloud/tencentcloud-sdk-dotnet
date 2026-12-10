@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMComprehendSummary : AbstractModel
+    public class LLMComprehendSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// - ON：开启分段摘要任务；
         /// - OFF：关闭分段摘要任
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 扩展参数，其值为序列化的 json字符串。可参考[扩展参数说明](/document/product/862/104493#note)
         /// </summary>
-        [JsonProperty("ExtendedParameter")]
+        [Newtonsoft.Json.JsonProperty("ExtendedParameter")]
         public string ExtendedParameter{ get; set; }
 
 

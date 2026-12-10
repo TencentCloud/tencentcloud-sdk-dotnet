@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationWidget : AbstractModel
+    public class ConversationWidget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Base64 编码的原始 widget 数据</p>
         /// </summary>
-        [JsonProperty("EncodedWidget")]
+        [Newtonsoft.Json.JsonProperty("EncodedWidget")]
         public string EncodedWidget{ get; set; }
 
         /// <summary>
         /// <p>用户上次提交的 payload</p>
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// <p>widget 在正文中的位置</p>
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public long? Position{ get; set; }
 
         /// <summary>
         /// <p>widget 状态 JSON 数据</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>widget 视图数据</p>
         /// </summary>
-        [JsonProperty("View")]
+        [Newtonsoft.Json.JsonProperty("View")]
         public string View{ get; set; }
 
         /// <summary>
         /// <p>组件 ID</p>
         /// </summary>
-        [JsonProperty("WidgetId")]
+        [Newtonsoft.Json.JsonProperty("WidgetId")]
         public string WidgetId{ get; set; }
 
         /// <summary>
         /// <p>组件运行 ID</p>
         /// </summary>
-        [JsonProperty("WidgetRunId")]
+        [Newtonsoft.Json.JsonProperty("WidgetRunId")]
         public string WidgetRunId{ get; set; }
 
 

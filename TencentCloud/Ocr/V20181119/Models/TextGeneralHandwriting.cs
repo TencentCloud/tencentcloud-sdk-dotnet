@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextGeneralHandwriting : AbstractModel
+    public class TextGeneralHandwriting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别出的文本行内容
         /// </summary>
-        [JsonProperty("DetectedText")]
+        [Newtonsoft.Json.JsonProperty("DetectedText")]
         public string DetectedText{ get; set; }
 
         /// <summary>
         /// 置信度 0 - 100
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// 文本行坐标，以四个顶点坐标表示
         /// </summary>
-        [JsonProperty("Polygon")]
+        [Newtonsoft.Json.JsonProperty("Polygon")]
         public Coord[] Polygon{ get; set; }
 
         /// <summary>
@@ -47,14 +45,14 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 能返回文本行的段落信息，例如：{\"Parag\":{\"ParagNo\":2}}，
         /// 其中ParagNo为段落行，从1开始。
         /// </summary>
-        [JsonProperty("AdvancedInfo")]
+        [Newtonsoft.Json.JsonProperty("AdvancedInfo")]
         public string AdvancedInfo{ get; set; }
 
         /// <summary>
         /// 字的坐标数组，以四个顶点坐标表示
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WordPolygon")]
+        [Newtonsoft.Json.JsonProperty("WordPolygon")]
         public Polygon[] WordPolygon{ get; set; }
 
 

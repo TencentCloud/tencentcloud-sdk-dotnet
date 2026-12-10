@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TalkWebhookEndpoint : AbstractModel
+    public class TalkWebhookEndpoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Webhook地址</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>超时时间，0~30 秒</p><p>取值范围：[0, 30]</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
 

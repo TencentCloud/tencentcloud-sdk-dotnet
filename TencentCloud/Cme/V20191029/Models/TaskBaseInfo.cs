@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskBaseInfo : AbstractModel
+    public class TaskBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 Id。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务类型，取值有：
         /// <li>VIDEO_EDIT_PROJECT_EXPORT：项目导出。</li>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>SUCCESS：成功；</li>
         /// <li>FAIL：失败。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 任务进度，取值为：0~100。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
@@ -57,19 +55,19 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>0：成功；</li>
         /// <li>其他值：失败。</li>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// 错误信息。
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// 创建时间，格式按照 ISO 8601 标准表示。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

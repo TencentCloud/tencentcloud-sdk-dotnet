@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRuleRequest : AbstractModel
+    public class CreateRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 规则名称，名称字符串长度 1～255。
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> enable: 启用； </li>
         /// <li> disable: 未启用。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 规则内容。
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public Rule[] Rules{ get; set; }
 
         /// <summary>
         /// 规则标签。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
 

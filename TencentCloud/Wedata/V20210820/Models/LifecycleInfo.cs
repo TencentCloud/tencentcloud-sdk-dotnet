@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifecycleInfo : AbstractModel
+    public class LifecycleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生命周期值，如果PartitionLifeCycle=custom时，表示自定义生命周期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Lifecycle")]
+        [Newtonsoft.Json.JsonProperty("Lifecycle")]
         public long? Lifecycle{ get; set; }
 
         /// <summary>
         /// 列名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public string[] Columns{ get; set; }
 
         /// <summary>
         /// 日期格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DateFormat")]
+        [Newtonsoft.Json.JsonProperty("DateFormat")]
         public string[] DateFormat{ get; set; }
 
 

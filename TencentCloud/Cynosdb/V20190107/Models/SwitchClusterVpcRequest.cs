@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchClusterVpcRequest : AbstractModel
+    public class SwitchClusterVpcRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 字符串vpc id
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 字符串子网id
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// 旧地址回收时间
         /// </summary>
-        [JsonProperty("OldIpReserveHours")]
+        [Newtonsoft.Json.JsonProperty("OldIpReserveHours")]
         public long? OldIpReserveHours{ get; set; }
 
 

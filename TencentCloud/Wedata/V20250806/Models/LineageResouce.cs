@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineageResouce : AbstractModel
+    public class LineageResouce : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 备注：当血缘为表的列时候 唯一ID传表ResourceUniqueId::字段名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceUniqueId")]
+        [Newtonsoft.Json.JsonProperty("ResourceUniqueId")]
         public string ResourceUniqueId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// TABLE|METRIC|MODEL|SERVICE|COLUMN
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
@@ -45,48 +43,48 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 默认wedata
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 业务名称：库名.表名｜指标名称｜模型名称|字段名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 描述：表类型｜指标描述｜模型描述|字段描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// resource 额外扩展参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceProperties")]
+        [Newtonsoft.Json.JsonProperty("ResourceProperties")]
         public LineageProperty[] ResourceProperties{ get; set; }
 
         /// <summary>
         /// 血缘节点唯一标识符号
         /// </summary>
-        [JsonProperty("LineageNodeId")]
+        [Newtonsoft.Json.JsonProperty("LineageNodeId")]
         public string LineageNodeId{ get; set; }
 
 

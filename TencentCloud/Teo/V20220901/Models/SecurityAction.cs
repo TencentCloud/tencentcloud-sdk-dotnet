@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityAction : AbstractModel
+    public class SecurityAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>安全执行的具体动作。取值有：</p><ul><li>Deny：拦截，阻止请求访问站点资源；</li><li>Monitor：观察，仅记录日志；</li><li>Redirect：重定向至 URL；</li><li>Disabled：未启用，不启用指定规则；</li><li>Allow：放行， 跳过当前安全模块剩余规则。当配置 AllowActionParameters 参数时延迟响应；</li><li>Challenge：挑战，响应挑战内容；</li><li>BlockIP：待废弃，IP 封禁；</li><li>ReturnCustomPage：待废弃，使用指定页面拦截；</li><li>JSChallenge：待废弃，JavaScript 挑战；</li><li>ManagedChallenge：待废弃，托管挑战。</li></ul>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>当 Name 为 Deny 时的附加参数。</p>
         /// </summary>
-        [JsonProperty("DenyActionParameters")]
+        [Newtonsoft.Json.JsonProperty("DenyActionParameters")]
         public DenyActionParameters DenyActionParameters{ get; set; }
 
         /// <summary>
         /// <p>当 Name 为 Redirect 时的附加参数。</p>
         /// </summary>
-        [JsonProperty("RedirectActionParameters")]
+        [Newtonsoft.Json.JsonProperty("RedirectActionParameters")]
         public RedirectActionParameters RedirectActionParameters{ get; set; }
 
         /// <summary>
         /// <p>当 Name 为 Allow 时的附加参数。</p>
         /// </summary>
-        [JsonProperty("AllowActionParameters")]
+        [Newtonsoft.Json.JsonProperty("AllowActionParameters")]
         public AllowActionParameters AllowActionParameters{ get; set; }
 
         /// <summary>
         /// <p>当 Name 为 Challenge 时的附加参数。</p>
         /// </summary>
-        [JsonProperty("ChallengeActionParameters")]
+        [Newtonsoft.Json.JsonProperty("ChallengeActionParameters")]
         public ChallengeActionParameters ChallengeActionParameters{ get; set; }
 
         /// <summary>
         /// <p>待废弃，当 Name 为 BlockIP 时的附加参数。</p>
         /// </summary>
-        [JsonProperty("BlockIPActionParameters")]
+        [Newtonsoft.Json.JsonProperty("BlockIPActionParameters")]
         public BlockIPActionParameters BlockIPActionParameters{ get; set; }
 
         /// <summary>
         /// <p>待废弃，当 Name 为 ReturnCustomPage 时的附加参数。</p>
         /// </summary>
-        [JsonProperty("ReturnCustomPageActionParameters")]
+        [Newtonsoft.Json.JsonProperty("ReturnCustomPageActionParameters")]
         public ReturnCustomPageActionParameters ReturnCustomPageActionParameters{ get; set; }
 
 

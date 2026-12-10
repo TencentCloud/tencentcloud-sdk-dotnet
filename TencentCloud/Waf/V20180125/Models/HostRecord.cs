@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostRecord : AbstractModel
+    public class HostRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 域名唯一ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// 主域名，入参时为空
         /// </summary>
-        [JsonProperty("MainDomain")]
+        [Newtonsoft.Json.JsonProperty("MainDomain")]
         public string MainDomain{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0：观察模式
         /// 1：拦截模式
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0：未绑定
         /// 1：已绑定
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 8：绑定LB失败 
         /// 10：内部错误
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public ulong? State{ get; set; }
 
         /// <summary>
@@ -80,32 +78,32 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 21：规则引擎拦截&&AI引擎观察模式 
         /// 22：规则引擎拦截&&AI引擎拦截模式
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public ulong? Engine{ get; set; }
 
         /// <summary>
         /// waf前是否部署有七层代理服务。 0：没有部署代理服务 1：有部署代理服务，waf将使用XFF获取客户端IP 2：有部署代理服务，waf将使用remote_addr获取客户端IP 3：有部署代理服务，waf将使用ip_headers中的自定义header获取客户端IP
         /// </summary>
-        [JsonProperty("IsCdn")]
+        [Newtonsoft.Json.JsonProperty("IsCdn")]
         public ulong? IsCdn{ get; set; }
 
         /// <summary>
         /// 绑定的负载均衡器信息列表
         /// </summary>
-        [JsonProperty("LoadBalancerSet")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerSet")]
         public LoadBalancer[] LoadBalancerSet{ get; set; }
 
         /// <summary>
         /// 域名绑定的LB的地域，以逗号分割多个地域
         /// 与 ApRegion 表达同一含义、格式不同。本字段为地域缩写，多个地域以英文逗号拼接；入参与 ApRegion 同时传入时以 ApRegion 为准
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 域名所属实例类型。负载均衡型WAF为"clb-waf"
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
@@ -113,7 +111,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 1：清洗模式
         /// 0：镜像模式
         /// </summary>
-        [JsonProperty("FlowMode")]
+        [Newtonsoft.Json.JsonProperty("FlowMode")]
         public ulong? FlowMode{ get; set; }
 
         /// <summary>
@@ -121,7 +119,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 1：开启
         /// 0：关闭
         /// </summary>
-        [JsonProperty("ClsStatus")]
+        [Newtonsoft.Json.JsonProperty("ClsStatus")]
         public ulong? ClsStatus{ get; set; }
 
         /// <summary>
@@ -176,19 +174,19 @@ namespace TencentCloud.Waf.V20180125.Models
         /// sa-saopaulo：圣保罗
         /// me-saudi-arabia：沙特阿拉伯
         /// </summary>
-        [JsonProperty("ApRegion")]
+        [Newtonsoft.Json.JsonProperty("ApRegion")]
         public string[] ApRegion{ get; set; }
 
         /// <summary>
         /// 防护等级，可选值100,200,300
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 域名需要下发到的cdc集群列表。仅CDC场景下填充
         /// </summary>
-        [JsonProperty("CdcClusters")]
+        [Newtonsoft.Json.JsonProperty("CdcClusters")]
         public string[] CdcClusters{ get; set; }
 
         /// <summary>
@@ -198,13 +196,13 @@ namespace TencentCloud.Waf.V20180125.Models
         /// tsegw：云原生API网关
         /// scf：云函数
         /// </summary>
-        [JsonProperty("AlbType")]
+        [Newtonsoft.Json.JsonProperty("AlbType")]
         public string AlbType{ get; set; }
 
         /// <summary>
         /// IsCdn=3时，需要填此参数，表示自定义header
         /// </summary>
-        [JsonProperty("IpHeaders")]
+        [Newtonsoft.Json.JsonProperty("IpHeaders")]
         public string[] IpHeaders{ get; set; }
 
         /// <summary>
@@ -212,7 +210,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 1: menshen
         /// 2: tiga
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public long? EngineType{ get; set; }
 
         /// <summary>
@@ -221,13 +219,13 @@ namespace TencentCloud.Waf.V20180125.Models
         /// private:私有云
         /// hybrid:混合云
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public string CloudType{ get; set; }
 
         /// <summary>
         /// 域名备注信息
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
 

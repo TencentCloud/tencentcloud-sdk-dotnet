@@ -17,17 +17,15 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceNameSettings : AbstractModel
+    public class InstanceNameSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云服务器的实例名。字符长度为[2, 108]。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
@@ -37,14 +35,14 @@ namespace TencentCloud.As.V20180419.Models
         /// 
         /// UNIQUE，入参所填的 InstanceName 相当于实例名前缀，AS 和 CVM 会对其进行拓展，伸缩组中实例的 InstanceName 可以保证唯一。
         /// </summary>
-        [JsonProperty("InstanceNameStyle")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameStyle")]
         public string InstanceNameStyle{ get; set; }
 
         /// <summary>
         /// 云服务器实例名后缀。字符长度为[1,105]，且与 InstanceName 的长度和不能超过107。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceNameSuffix")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameSuffix")]
         public string InstanceNameSuffix{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.As.V20180419.Models
         /// - 分隔符为短横线（-），最终拼接为 testGpu4090-007-server
         /// - 分隔符为空字符串，最终拼接为 testGpu4090007server
         /// </summary>
-        [JsonProperty("InstanceNameDelimiter")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameDelimiter")]
         public string InstanceNameDelimiter{ get; set; }
 
 

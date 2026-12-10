@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePositionSpaceRequest : AbstractModel
+    public class DeletePositionSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 位置空间Id
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
 

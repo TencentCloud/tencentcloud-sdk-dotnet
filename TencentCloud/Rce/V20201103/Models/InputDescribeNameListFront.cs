@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputDescribeNameListFront : AbstractModel
+    public class InputDescribeNameListFront : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前页数
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页显示条数
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 名单类型 [1 黑名单 2 白名单]
         /// </summary>
-        [JsonProperty("ListType")]
+        [Newtonsoft.Json.JsonProperty("ListType")]
         public long? ListType{ get; set; }
 
         /// <summary>
         /// 数据类型[1 手机号 2 qqOpenId 3 wechatOpenId 4 ip 6 idfa 7 imei]
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public long? DataType{ get; set; }
 
         /// <summary>
         /// 关键字，按照名单名称搜索
         /// </summary>
-        [JsonProperty("KeyWord")]
+        [Newtonsoft.Json.JsonProperty("KeyWord")]
         public string KeyWord{ get; set; }
 
         /// <summary>
         /// 记录状态[1 启用 2 停用]
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

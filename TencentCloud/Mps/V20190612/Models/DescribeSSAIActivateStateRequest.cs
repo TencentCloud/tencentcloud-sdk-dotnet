@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSSAIActivateStateRequest : AbstractModel
+    public class DescribeSSAIActivateStateRequest : TencentCloud.Common.AbstractModel
     {
         
 

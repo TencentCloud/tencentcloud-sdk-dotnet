@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyStatistics : AbstractModel
+    public class PolicyStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 入站IPv4总数
         /// </summary>
-        [JsonProperty("IngressIPv4TotalCount")]
+        [Newtonsoft.Json.JsonProperty("IngressIPv4TotalCount")]
         public ulong? IngressIPv4TotalCount{ get; set; }
 
         /// <summary>
         /// 入站IPv6总数
         /// </summary>
-        [JsonProperty("IngressIPv6TotalCount")]
+        [Newtonsoft.Json.JsonProperty("IngressIPv6TotalCount")]
         public ulong? IngressIPv6TotalCount{ get; set; }
 
         /// <summary>
         /// 出站IPv4总数
         /// </summary>
-        [JsonProperty("EgressIPv4TotalCount")]
+        [Newtonsoft.Json.JsonProperty("EgressIPv4TotalCount")]
         public ulong? EgressIPv4TotalCount{ get; set; }
 
         /// <summary>
         /// 出站IPv6总数
         /// </summary>
-        [JsonProperty("EgressIPv6TotalCount")]
+        [Newtonsoft.Json.JsonProperty("EgressIPv6TotalCount")]
         public ulong? EgressIPv6TotalCount{ get; set; }
 
 

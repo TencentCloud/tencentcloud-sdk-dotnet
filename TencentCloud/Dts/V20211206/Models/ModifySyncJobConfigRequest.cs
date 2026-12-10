@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySyncJobConfigRequest : AbstractModel
+    public class ModifySyncJobConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 同步任务ID，可通过[DescribeSyncJobs](https://cloud.tencent.com/document/product/571/82103)接口获取。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 修改后的同步对象
         /// </summary>
-        [JsonProperty("DynamicObjects")]
+        [Newtonsoft.Json.JsonProperty("DynamicObjects")]
         public Objects DynamicObjects{ get; set; }
 
         /// <summary>
         /// 修改后的同步任务选项
         /// </summary>
-        [JsonProperty("DynamicOptions")]
+        [Newtonsoft.Json.JsonProperty("DynamicOptions")]
         public DynamicOptions DynamicOptions{ get; set; }
 
 

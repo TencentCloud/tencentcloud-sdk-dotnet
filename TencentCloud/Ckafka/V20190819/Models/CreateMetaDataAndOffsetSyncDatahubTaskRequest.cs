@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMetaDataAndOffsetSyncDatahubTaskRequest : AbstractModel
+    public class CreateMetaDataAndOffsetSyncDatahubTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务名称</p><p>参数格式：task-test</p><p>64字符内</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>同步源连接</p><p>参数格式：resource-test</p>
         /// </summary>
-        [JsonProperty("SourceResourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceResourceId")]
         public string SourceResourceId{ get; set; }
 
         /// <summary>
         /// <p>同步目标链接</p><p>参数格式：resource-test</p>
         /// </summary>
-        [JsonProperty("TargetResourceId")]
+        [Newtonsoft.Json.JsonProperty("TargetResourceId")]
         public string TargetResourceId{ get; set; }
 
         /// <summary>
         /// <p>连接器任务描述</p><p>128字符内</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Offset类型，最开始位置earliest，最新位置latest</p><p>枚举值：</p><ul><li>earliest： 最开始位置</li><li>latest： 最新位置</li></ul>
         /// </summary>
-        [JsonProperty("OffsetType")]
+        [Newtonsoft.Json.JsonProperty("OffsetType")]
         public string OffsetType{ get; set; }
 
         /// <summary>
         /// <p>正则匹配Topic列表</p><p>与TopicList参数二选一</p>
         /// </summary>
-        [JsonProperty("TopicRegularExpression")]
+        [Newtonsoft.Json.JsonProperty("TopicRegularExpression")]
         public string TopicRegularExpression{ get; set; }
 
         /// <summary>
         /// <p>多选topic列表</p><p>与TopicRegularExpression参数二选一</p>
         /// </summary>
-        [JsonProperty("TopicList")]
+        [Newtonsoft.Json.JsonProperty("TopicList")]
         public string[] TopicList{ get; set; }
 
         /// <summary>
         /// <p>Topic 前缀</p>
         /// </summary>
-        [JsonProperty("Prefix")]
+        [Newtonsoft.Json.JsonProperty("Prefix")]
         public string Prefix{ get; set; }
 
         /// <summary>
         /// <p>Topic前缀分隔符</p><p>仅支持 &quot;.&quot; / &quot;-&quot; / &quot;_&quot;</p>
         /// </summary>
-        [JsonProperty("Separator")]
+        [Newtonsoft.Json.JsonProperty("Separator")]
         public string Separator{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

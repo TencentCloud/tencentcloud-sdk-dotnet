@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskEvent : AbstractModel
+    public class TaskEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>营销活动ID</p>
         /// </summary>
-        [JsonProperty("PromotionId")]
+        [Newtonsoft.Json.JsonProperty("PromotionId")]
         public string PromotionId{ get; set; }
 
         /// <summary>
         /// <p>营销活动名称</p>
         /// </summary>
-        [JsonProperty("PromotionName")]
+        [Newtonsoft.Json.JsonProperty("PromotionName")]
         public string PromotionName{ get; set; }
 
         /// <summary>
         /// <p>营销活动描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>邀请人ID</p>
         /// </summary>
-        [JsonProperty("InviterUserId")]
+        [Newtonsoft.Json.JsonProperty("InviterUserId")]
         public string InviterUserId{ get; set; }
 
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>任务类型，如签到打卡、观看广告、累计步数等</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>任务完成耗时</p><p>单位：毫秒</p>
         /// </summary>
-        [JsonProperty("TaskCostTime")]
+        [Newtonsoft.Json.JsonProperty("TaskCostTime")]
         public long? TaskCostTime{ get; set; }
 
         /// <summary>
         /// <p>与RCE约定的定制化信息，为K:V 格式的对象数组，示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

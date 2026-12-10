@@ -18,25 +18,22 @@
 namespace TencentCloud.Goosefs.V20220519
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Goosefs.V20220519.Models;
 
-   public class GoosefsClient : AbstractClient{
+   public class GoosefsClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "goosefs.tencentcloudapi.com";
        private const string version = "2022-05-19";
-       private const string sdkVersion = "SDK_NET_3.0.1529";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public GoosefsClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public GoosefsClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Goosefs.V20220519
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public GoosefsClient(Credential credential, string region, ClientProfile profile)
+        public GoosefsClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -848,6 +845,27 @@ namespace TencentCloud.Goosefs.V20220519
         public ExpandCapacityResponse ExpandCapacitySync(ExpandCapacityRequest req)
         {
             return InternalRequestAsync<ExpandCapacityResponse>(req, "ExpandCapacity")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 列出所有 GooseFS 集群
+        /// </summary>
+        /// <param name="req"><see cref="ListClustersRequest"/></param>
+        /// <returns><see cref="ListClustersResponse"/></returns>
+        public Task<ListClustersResponse> ListClusters(ListClustersRequest req)
+        {
+            return InternalRequestAsync<ListClustersResponse>(req, "ListClusters");
+        }
+
+        /// <summary>
+        /// 列出所有 GooseFS 集群
+        /// </summary>
+        /// <param name="req"><see cref="ListClustersRequest"/></param>
+        /// <returns><see cref="ListClustersResponse"/></returns>
+        public ListClustersResponse ListClustersSync(ListClustersRequest req)
+        {
+            return InternalRequestAsync<ListClustersResponse>(req, "ListClusters")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

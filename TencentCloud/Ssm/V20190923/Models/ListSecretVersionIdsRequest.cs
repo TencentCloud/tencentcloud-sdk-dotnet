@@ -17,18 +17,22 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListSecretVersionIdsRequest : AbstractModel
+    public class ListSecretVersionIdsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 凭据名称
+        /// <p>凭据名称</p>
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
+
+        /// <summary>
+        /// <p>凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，查询当前账号的凭据；查询其他账号的凭据时，需满足相应的账号关系、角色和权限要求。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
+        public string OwnerUin{ get; set; }
 
 
         /// <summary>
@@ -37,6 +41,7 @@ namespace TencentCloud.Ssm.V20190923.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "SecretName", this.SecretName);
+            this.SetParamSimple(map, prefix + "OwnerUin", this.OwnerUin);
         }
     }
 }

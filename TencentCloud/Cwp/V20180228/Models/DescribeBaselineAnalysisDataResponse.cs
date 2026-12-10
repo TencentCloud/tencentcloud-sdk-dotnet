@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineAnalysisDataResponse : AbstractModel
+    public class DescribeBaselineAnalysisDataResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最后检测时间
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
         /// 是否全部服务器：1-是 0-否
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// 服务器总数
         /// </summary>
-        [JsonProperty("ScanHostCount")]
+        [Newtonsoft.Json.JsonProperty("ScanHostCount")]
         public ulong? ScanHostCount{ get; set; }
 
         /// <summary>
         /// 检测项总数
         /// </summary>
-        [JsonProperty("ScanRuleCount")]
+        [Newtonsoft.Json.JsonProperty("ScanRuleCount")]
         public ulong? ScanRuleCount{ get; set; }
 
         /// <summary>
         /// 是否是第一次检测  1是 0不是
         /// </summary>
-        [JsonProperty("IfFirstScan")]
+        [Newtonsoft.Json.JsonProperty("IfFirstScan")]
         public ulong? IfFirstScan{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

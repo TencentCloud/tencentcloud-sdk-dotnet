@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCompareTaskRequest : AbstractModel
+    public class ModifyCompareTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 Id，可通过[DescribeMigrationJobs](https://cloud.tencent.com/document/product/571/82084)接口获取。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 对比任务 ID，形如：dts-8yv4w2i1-cmp-37skmii9，可通过[DescribeMigrationJobs](https://cloud.tencent.com/document/product/571/82084)接口获取。
         /// </summary>
-        [JsonProperty("CompareTaskId")]
+        [Newtonsoft.Json.JsonProperty("CompareTaskId")]
         public string CompareTaskId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 数据对比对象模式，sameAsMigrate(全部迁移对象， 默认为此项配置)、custom(自定义)，注意自定义对比对象必须是迁移对象的子集
         /// </summary>
-        [JsonProperty("ObjectMode")]
+        [Newtonsoft.Json.JsonProperty("ObjectMode")]
         public string ObjectMode{ get; set; }
 
         /// <summary>
         /// 对比对象，若CompareObjectMode取值为custom，则此项必填
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public CompareObject Objects{ get; set; }
 
         /// <summary>
         /// 一致性校验选项
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public CompareOptions Options{ get; set; }
 
 

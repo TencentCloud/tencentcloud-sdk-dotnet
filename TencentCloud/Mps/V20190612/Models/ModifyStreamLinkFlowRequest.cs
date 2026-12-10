@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStreamLinkFlowRequest : AbstractModel
+    public class ModifyStreamLinkFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流Id。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 需要修改的流名称。
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
 

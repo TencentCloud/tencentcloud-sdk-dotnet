@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyReadOnlyGroupConfigRequest : AbstractModel
+    public class ModifyReadOnlyGroupConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 只读组ID。
         /// </summary>
-        [JsonProperty("ReadOnlyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupId")]
         public string ReadOnlyGroupId{ get; set; }
 
         /// <summary>
         /// 只读组名称。仅支持长度小于60的中文/英文/数字/"_"/"-"
         /// </summary>
-        [JsonProperty("ReadOnlyGroupName")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupName")]
         public string ReadOnlyGroupName{ get; set; }
 
         /// <summary>
         /// 延迟时间配置开关：0关、1开
         /// </summary>
-        [JsonProperty("ReplayLagEliminate")]
+        [Newtonsoft.Json.JsonProperty("ReplayLagEliminate")]
         public ulong? ReplayLagEliminate{ get; set; }
 
         /// <summary>
         /// 延迟日志大小配置开关：0关、1开
         /// </summary>
-        [JsonProperty("ReplayLatencyEliminate")]
+        [Newtonsoft.Json.JsonProperty("ReplayLatencyEliminate")]
         public ulong? ReplayLatencyEliminate{ get; set; }
 
         /// <summary>
         /// 延迟日志大小阈值，单位MB。当开启延迟日志大小配置，应输入正整数
         /// </summary>
-        [JsonProperty("MaxReplayLatency")]
+        [Newtonsoft.Json.JsonProperty("MaxReplayLatency")]
         public ulong? MaxReplayLatency{ get; set; }
 
         /// <summary>
         /// 延迟时间大小阈值，单位s。当开启延迟时间配置时，应输入正整数。
         /// </summary>
-        [JsonProperty("MaxReplayLag")]
+        [Newtonsoft.Json.JsonProperty("MaxReplayLag")]
         public ulong? MaxReplayLag{ get; set; }
 
         /// <summary>
         /// 自动负载均衡开关：0关、1开
         /// </summary>
-        [JsonProperty("Rebalance")]
+        [Newtonsoft.Json.JsonProperty("Rebalance")]
         public ulong? Rebalance{ get; set; }
 
         /// <summary>
         /// 延迟剔除最小保留实例数。取值范围[0,100]
         /// </summary>
-        [JsonProperty("MinDelayEliminateReserve")]
+        [Newtonsoft.Json.JsonProperty("MinDelayEliminateReserve")]
         public ulong? MinDelayEliminateReserve{ get; set; }
 
 

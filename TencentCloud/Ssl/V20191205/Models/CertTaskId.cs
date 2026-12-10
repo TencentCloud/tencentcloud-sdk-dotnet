@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertTaskId : AbstractModel
+    public class CertTaskId : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书ID
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// 异步任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

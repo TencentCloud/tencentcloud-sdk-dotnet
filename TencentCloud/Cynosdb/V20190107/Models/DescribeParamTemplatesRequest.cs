@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeParamTemplatesRequest : AbstractModel
+    public class DescribeParamTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库引擎版本号
         /// </summary>
-        [JsonProperty("EngineVersions")]
+        [Newtonsoft.Json.JsonProperty("EngineVersions")]
         public string[] EngineVersions{ get; set; }
 
         /// <summary>
         /// 模板名称
         /// </summary>
-        [JsonProperty("TemplateNames")]
+        [Newtonsoft.Json.JsonProperty("TemplateNames")]
         public string[] TemplateNames{ get; set; }
 
         /// <summary>
         /// 模板ID
         /// </summary>
-        [JsonProperty("TemplateIds")]
+        [Newtonsoft.Json.JsonProperty("TemplateIds")]
         public long?[] TemplateIds{ get; set; }
 
         /// <summary>
         /// 数据库类型，可选值：NORMAL，SERVERLESS
         /// </summary>
-        [JsonProperty("DbModes")]
+        [Newtonsoft.Json.JsonProperty("DbModes")]
         public string[] DbModes{ get; set; }
 
         /// <summary>
         /// 查询偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 查询限制条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 查询的模板对应的产品类型
         /// </summary>
-        [JsonProperty("Products")]
+        [Newtonsoft.Json.JsonProperty("Products")]
         public string[] Products{ get; set; }
 
         /// <summary>
         /// 模板类型
         /// </summary>
-        [JsonProperty("TemplateTypes")]
+        [Newtonsoft.Json.JsonProperty("TemplateTypes")]
         public string[] TemplateTypes{ get; set; }
 
         /// <summary>
         /// 版本类型
         /// </summary>
-        [JsonProperty("EngineTypes")]
+        [Newtonsoft.Json.JsonProperty("EngineTypes")]
         public string[] EngineTypes{ get; set; }
 
         /// <summary>
         /// 返回结果的排序字段
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 排序方式（asc、desc）
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
 

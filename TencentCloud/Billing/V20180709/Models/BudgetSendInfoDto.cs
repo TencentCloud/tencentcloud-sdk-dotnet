@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BudgetSendInfoDto : AbstractModel
+    public class BudgetSendInfoDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// 周天:7
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WeekDays")]
+        [Newtonsoft.Json.JsonProperty("WeekDays")]
         public ulong?[] WeekDays{ get; set; }
 
         /// <summary>
@@ -43,21 +41,21 @@ namespace TencentCloud.Billing.V20180709.Models
         /// GROUP 用户组。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
         /// 发送接收窗口HH:mm:ss
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 预算配置id（预算名称）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BudgetId")]
+        [Newtonsoft.Json.JsonProperty("BudgetId")]
         public long? BudgetId{ get; set; }
 
         /// <summary>
@@ -72,28 +70,28 @@ namespace TencentCloud.Billing.V20180709.Models
         /// QYWX 企业微信;
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NoticeWays")]
+        [Newtonsoft.Json.JsonProperty("NoticeWays")]
         public string[] NoticeWays{ get; set; }
 
         /// <summary>
         /// 发送开始窗口HH:mm:ss
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 用户id,用户组id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiverIds")]
+        [Newtonsoft.Json.JsonProperty("ReceiverIds")]
         public ulong?[] ReceiverIds{ get; set; }
 
 

@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionInstanceSpecInfo : AbstractModel
+    public class RegionInstanceSpecInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cpu核数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// 内存大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 最小存储大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinStorageSize")]
+        [Newtonsoft.Json.JsonProperty("MinStorageSize")]
         public long? MinStorageSize{ get; set; }
 
         /// <summary>
         /// 最大存储大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxStorageSize")]
+        [Newtonsoft.Json.JsonProperty("MaxStorageSize")]
         public long? MaxStorageSize{ get; set; }
 
         /// <summary>
         /// 是否有库存
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasStock")]
+        [Newtonsoft.Json.JsonProperty("HasStock")]
         public bool? HasStock{ get; set; }
 
         /// <summary>
         /// 实例类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 存储类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// 最小副本数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("MinReplicaNum")]
         public ulong? MinReplicaNum{ get; set; }
 
         /// <summary>
         /// 最大副本数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicaNum")]
         public ulong? MaxReplicaNum{ get; set; }
 
         /// <summary>
         /// 可用区库存信息列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneStockInfos")]
+        [Newtonsoft.Json.JsonProperty("ZoneStockInfos")]
         public ZoneStockInfo4Libra[] ZoneStockInfos{ get; set; }
 
 

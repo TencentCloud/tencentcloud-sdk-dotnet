@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvocationDetail : AbstractModel
+    public class InvocationDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例所在区域，目前支持的区域有：ap-beijing、ap-shanghai、ap-guangzhou、ap-shanghai-adc
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
@@ -51,42 +49,42 @@ namespace TencentCloud.Cvd.V20201104.Models
         /// Stopped-终止
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 实例上任务唯一 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InvokeId")]
+        [Newtonsoft.Json.JsonProperty("InvokeId")]
         public string InvokeId{ get; set; }
 
         /// <summary>
         /// 脚本任务输出
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// 任务退出码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExitCode")]
+        [Newtonsoft.Json.JsonProperty("ExitCode")]
         public long? ExitCode{ get; set; }
 
         /// <summary>
         /// 任务错误码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// 执行任务错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
 

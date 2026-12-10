@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FilledComponent : AbstractModel
+    public class FilledComponent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 填写控件ID
         /// </summary>
-        [JsonProperty("ComponentId")]
+        [Newtonsoft.Json.JsonProperty("ComponentId")]
         public string ComponentId{ get; set; }
 
         /// <summary>
         /// 控件名称
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         ///  **0** : 此填写控件**未填写**
         /// **1** : 此填写控件**已填写**
         /// </summary>
-        [JsonProperty("ComponentFillStatus")]
+        [Newtonsoft.Json.JsonProperty("ComponentFillStatus")]
         public string ComponentFillStatus{ get; set; }
 
         /// <summary>
         /// 控件填写内容
         /// </summary>
-        [JsonProperty("ComponentValue")]
+        [Newtonsoft.Json.JsonProperty("ComponentValue")]
         public string ComponentValue{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 
         /// 注: `链接不是永久链接,  默认有效期5分钟后, 到期后链接失效`
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
 

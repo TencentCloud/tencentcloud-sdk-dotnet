@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceWorkOrderDetailRequest : AbstractModel
+    public class DescribeDeviceWorkOrderDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工单ID</p>
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
 

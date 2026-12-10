@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginOperation : AbstractModel
+    public class PluginOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否允许外部调用
         /// </summary>
-        [JsonProperty("AllowExternalAccess")]
+        [Newtonsoft.Json.JsonProperty("AllowExternalAccess")]
         public bool? AllowExternalAccess{ get; set; }
 
         /// <summary>
         /// <p>计费类型。</p><p>枚举值：</p><ul><li>0：免费</li><li>1：公测</li><li>2：官方收费</li></ul>
         /// </summary>
-        [JsonProperty("BillingType")]
+        [Newtonsoft.Json.JsonProperty("BillingType")]
         public long? BillingType{ get; set; }
 
         /// <summary>
         /// 插件分类标识
         /// </summary>
-        [JsonProperty("CategoryKey")]
+        [Newtonsoft.Json.JsonProperty("CategoryKey")]
         public string CategoryKey{ get; set; }
 
         /// <summary>
         /// 插件概述
         /// </summary>
-        [JsonProperty("Introduction")]
+        [Newtonsoft.Json.JsonProperty("Introduction")]
         public string Introduction{ get; set; }
 
         /// <summary>
         /// 是否精选
         /// </summary>
-        [JsonProperty("IsRecommended")]
+        [Newtonsoft.Json.JsonProperty("IsRecommended")]
         public bool? IsRecommended{ get; set; }
 
 

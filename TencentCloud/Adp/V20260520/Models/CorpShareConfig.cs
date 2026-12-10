@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CorpShareConfig : AbstractModel
+    public class CorpShareConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业共享开关</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>共享范围类型，1：企业全员，2：指定账户，3：指定空间</p>
         /// </summary>
-        [JsonProperty("ShareScope")]
+        [Newtonsoft.Json.JsonProperty("ShareScope")]
         public long? ShareScope{ get; set; }
 
         /// <summary>
         /// <p>企业共享应用标签</p>
         /// </summary>
-        [JsonProperty("TagIdList")]
+        [Newtonsoft.Json.JsonProperty("TagIdList")]
         public string[] TagIdList{ get; set; }
 
         /// <summary>
         /// <p>共享范围信息(用户时StrId为uin,Name为用户名称;空间时StrId为空间ID,Name为空间名称)</p>
         /// </summary>
-        [JsonProperty("ShareScopeList")]
+        [Newtonsoft.Json.JsonProperty("ShareScopeList")]
         public Identity[] ShareScopeList{ get; set; }
 
 

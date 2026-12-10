@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmHierarchicalValue : AbstractModel
+    public class AlarmHierarchicalValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>提醒等级阈值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remind")]
+        [Newtonsoft.Json.JsonProperty("Remind")]
         public string Remind{ get; set; }
 
         /// <summary>
         /// <p>警告等级阈值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Warn")]
+        [Newtonsoft.Json.JsonProperty("Warn")]
         public string Warn{ get; set; }
 
         /// <summary>
         /// <p>严重等级阈值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Serious")]
+        [Newtonsoft.Json.JsonProperty("Serious")]
         public string Serious{ get; set; }
 
 

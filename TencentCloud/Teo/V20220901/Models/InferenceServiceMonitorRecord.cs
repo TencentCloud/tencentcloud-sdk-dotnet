@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceServiceMonitorRecord : AbstractModel
+    public class InferenceServiceMonitorRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推理服务 ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 指标名称。
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 详细推理服务监控数据。
         /// </summary>
-        [JsonProperty("InferenceServiceMonitorItems")]
+        [Newtonsoft.Json.JsonProperty("InferenceServiceMonitorItems")]
         public InferenceServiceMonitorItem[] InferenceServiceMonitorItems{ get; set; }
 
 

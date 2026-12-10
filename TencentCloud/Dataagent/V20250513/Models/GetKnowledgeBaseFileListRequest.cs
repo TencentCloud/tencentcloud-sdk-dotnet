@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetKnowledgeBaseFileListRequest : AbstractModel
+    public class GetKnowledgeBaseFileListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 默认 1 表示第一页，可以不填
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// 默认 10 一页展示 10 条，可以不填
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 知识库id
         /// </summary>
-        [JsonProperty("KnowledgeBaseId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseId")]
         public string KnowledgeBaseId{ get; set; }
 
 

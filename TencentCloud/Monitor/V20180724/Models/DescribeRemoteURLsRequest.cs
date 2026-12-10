@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRemoteURLsRequest : AbstractModel
+    public class DescribeRemoteURLsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// url数组
         /// </summary>
-        [JsonProperty("RemoteURLs")]
+        [Newtonsoft.Json.JsonProperty("RemoteURLs")]
         public string[] RemoteURLs{ get; set; }
 
 

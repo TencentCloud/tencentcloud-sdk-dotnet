@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Bpaas.V20181217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatusNode : AbstractModel
+    public class StatusNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点id
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// 节点类型 1:审批节点 2:执行节点 3:条件节点
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public ulong? NodeType{ get; set; }
 
         /// <summary>
         /// 下一个节点
         /// </summary>
-        [JsonProperty("NextNode")]
+        [Newtonsoft.Json.JsonProperty("NextNode")]
         public string NextNode{ get; set; }
 
         /// <summary>
         /// 审批意见模型
         /// </summary>
-        [JsonProperty("Opinion")]
+        [Newtonsoft.Json.JsonProperty("Opinion")]
         public ApproveOpinion Opinion{ get; set; }
 
         /// <summary>
         /// scf函数名称
         /// </summary>
-        [JsonProperty("ScfName")]
+        [Newtonsoft.Json.JsonProperty("ScfName")]
         public string ScfName{ get; set; }
 
         /// <summary>
         /// 状态（0：待审批，1：审批通过，2：拒绝，3：scf执行失败，4：scf执行成功）18: 外部审批中
         /// </summary>
-        [JsonProperty("SubStatus")]
+        [Newtonsoft.Json.JsonProperty("SubStatus")]
         public ulong? SubStatus{ get; set; }
 
         /// <summary>
         /// 审批节点审批人
         /// </summary>
-        [JsonProperty("ApprovedUin")]
+        [Newtonsoft.Json.JsonProperty("ApprovedUin")]
         public ulong?[] ApprovedUin{ get; set; }
 
         /// <summary>
         /// 审批时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 审批意见信息 审批节点:审批人意见  执行节点:scf函数执行日志
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
         /// <summary>
         /// 有权限审批该节点的uin
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public ApproveUser Users{ get; set; }
 
         /// <summary>
         /// 是否有权限审批该节点
         /// </summary>
-        [JsonProperty("IsApprove")]
+        [Newtonsoft.Json.JsonProperty("IsApprove")]
         public bool? IsApprove{ get; set; }
 
         /// <summary>
         /// 审批id
         /// </summary>
-        [JsonProperty("ApproveId")]
+        [Newtonsoft.Json.JsonProperty("ApproveId")]
         public string ApproveId{ get; set; }
 
         /// <summary>
         /// 审批方式 0或签 1会签
         /// </summary>
-        [JsonProperty("ApproveMethod")]
+        [Newtonsoft.Json.JsonProperty("ApproveMethod")]
         public ulong? ApproveMethod{ get; set; }
 
         /// <summary>
         /// 审批节点审批类型，1人工审批 2自动通过 3自动决绝 4外部审批scf
         /// </summary>
-        [JsonProperty("ApproveType")]
+        [Newtonsoft.Json.JsonProperty("ApproveType")]
         public ulong? ApproveType{ get; set; }
 
         /// <summary>
         /// 外部审批类型 scf:0或null ; CKafka:1
         /// </summary>
-        [JsonProperty("CallMethod")]
+        [Newtonsoft.Json.JsonProperty("CallMethod")]
         public ulong? CallMethod{ get; set; }
 
         /// <summary>
         /// CKafka - 接入资源ID
         /// </summary>
-        [JsonProperty("DataHubId")]
+        [Newtonsoft.Json.JsonProperty("DataHubId")]
         public string DataHubId{ get; set; }
 
         /// <summary>
         /// CKafka - 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// CKafka - 地域
         /// </summary>
-        [JsonProperty("CKafkaRegion")]
+        [Newtonsoft.Json.JsonProperty("CKafkaRegion")]
         public string CKafkaRegion{ get; set; }
 
         /// <summary>
         /// 外部审批Url
         /// </summary>
-        [JsonProperty("ExternalUrl")]
+        [Newtonsoft.Json.JsonProperty("ExternalUrl")]
         public string ExternalUrl{ get; set; }
 
         /// <summary>
         /// 并行节点 3-4
         /// </summary>
-        [JsonProperty("ParallelNodes")]
+        [Newtonsoft.Json.JsonProperty("ParallelNodes")]
         public string ParallelNodes{ get; set; }
 
         /// <summary>
         /// scf拒绝时返回信息
         /// </summary>
-        [JsonProperty("RejectedCloudFunctionMsg")]
+        [Newtonsoft.Json.JsonProperty("RejectedCloudFunctionMsg")]
         public string RejectedCloudFunctionMsg{ get; set; }
 
         /// <summary>
         /// 上一个节点
         /// </summary>
-        [JsonProperty("PrevNode")]
+        [Newtonsoft.Json.JsonProperty("PrevNode")]
         public string PrevNode{ get; set; }
 
 

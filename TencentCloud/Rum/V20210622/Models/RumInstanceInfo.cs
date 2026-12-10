@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RumInstanceInfo : AbstractModel
+    public class RumInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例状态(1=创建中，2=运行中，3=异常，4=重启中，5=停止中，6=已停止，7=已删除)
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public long? InstanceStatus{ get; set; }
 
         /// <summary>
         /// 片区Id
         /// </summary>
-        [JsonProperty("AreaId")]
+        [Newtonsoft.Json.JsonProperty("AreaId")]
         public long? AreaId{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 集群Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public long? ClusterId{ get; set; }
 
         /// <summary>
         /// 实例描述
         /// </summary>
-        [JsonProperty("InstanceDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceDesc")]
         public string InstanceDesc{ get; set; }
 
         /// <summary>
         /// 计费状态(1=使用中，2=已过期，3=已销毁，4=分配中，5=分配失败)
         /// </summary>
-        [JsonProperty("ChargeStatus")]
+        [Newtonsoft.Json.JsonProperty("ChargeStatus")]
         public long? ChargeStatus{ get; set; }
 
         /// <summary>
         /// 计费类型(1=免费版，2=预付费，3=后付费)
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public long? ChargeType{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 数据保留时间(天)
         /// </summary>
-        [JsonProperty("DataRetentionDays")]
+        [Newtonsoft.Json.JsonProperty("DataRetentionDays")]
         public long? DataRetentionDays{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 实例类型 1:原web相关类型 2:app端类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
 

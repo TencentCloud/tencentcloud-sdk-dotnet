@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosFileInfo : AbstractModel
+    public class CosFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件名称，包含后缀
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件类型，"PDF", "DOC", "DOCX", "XLS", "XLSX", "PPT", "PPTX", "MD", "TXT", "PNG", "JPG", "JPEG", "CSV"
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 用户文件的cosurl
         /// </summary>
-        [JsonProperty("UserCosUrl")]
+        [Newtonsoft.Json.JsonProperty("UserCosUrl")]
         public string UserCosUrl{ get; set; }
 
 

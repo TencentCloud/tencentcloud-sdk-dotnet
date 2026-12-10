@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySkillScanAlertStatusRequest : AbstractModel
+    public class ModifySkillScanAlertStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 入参限制：单次最多 100 个
         /// 取值参考：通过 DescribeSkillScanAlertList 接口获取
         /// </summary>
-        [JsonProperty("IDs")]
+        [Newtonsoft.Json.JsonProperty("IDs")]
         public long?[] IDs{ get; set; }
 
         /// <summary>
@@ -40,13 +38,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 3：已信任
         /// 4：已删除（软删除）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 集团账号的成员 id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

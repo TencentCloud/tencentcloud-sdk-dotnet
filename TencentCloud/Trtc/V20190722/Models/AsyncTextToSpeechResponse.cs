@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsyncTextToSpeechResponse : AbstractModel
+    public class AsyncTextToSpeechResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>当前正在处理的任务数</p>
         /// </summary>
-        [JsonProperty("CurrentTaskCount")]
+        [Newtonsoft.Json.JsonProperty("CurrentTaskCount")]
         public ulong? CurrentTaskCount{ get; set; }
 
         /// <summary>
         /// <p>最大允许提交的任务数，默认1000，有提额需求请提交工单</p>
         /// </summary>
-        [JsonProperty("MaxTaskCount")]
+        [Newtonsoft.Json.JsonProperty("MaxTaskCount")]
         public ulong? MaxTaskCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

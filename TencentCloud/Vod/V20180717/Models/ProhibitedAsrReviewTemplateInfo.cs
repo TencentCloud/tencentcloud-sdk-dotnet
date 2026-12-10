@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProhibitedAsrReviewTemplateInfo : AbstractModel
+    public class ProhibitedAsrReviewTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON：开启语音违禁任务；</li>
         /// <li>OFF：关闭语音违禁任务。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 判定涉嫌违规的分数阈值，当审核达到该分数以上，认为涉嫌违规，不填默认为 100 分。取值范围：0~100。
         /// </summary>
-        [JsonProperty("BlockConfidence")]
+        [Newtonsoft.Json.JsonProperty("BlockConfidence")]
         public long? BlockConfidence{ get; set; }
 
         /// <summary>
         /// 判定需人工复核是否违规的分数阈值，当审核达到该分数以上，认为需人工复核，不填默认为 75 分。取值范围：0~100。
         /// </summary>
-        [JsonProperty("ReviewConfidence")]
+        [Newtonsoft.Json.JsonProperty("ReviewConfidence")]
         public long? ReviewConfidence{ get; set; }
 
 

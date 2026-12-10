@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOIDCConfigRequest : AbstractModel
+    public class CreateOIDCConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>身份提供商URL</p>
         /// </summary>
-        [JsonProperty("IdentityUrl")]
+        [Newtonsoft.Json.JsonProperty("IdentityUrl")]
         public string IdentityUrl{ get; set; }
 
         /// <summary>
         /// <p>客户端ID</p>
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string[] ClientId{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>签名公钥，需要base64</p>
         /// </summary>
-        [JsonProperty("IdentityKey")]
+        [Newtonsoft.Json.JsonProperty("IdentityKey")]
         public string IdentityKey{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>OIDC公钥自动轮转开关</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("AutoRotateKey")]
+        [Newtonsoft.Json.JsonProperty("AutoRotateKey")]
         public ulong? AutoRotateKey{ get; set; }
 
 

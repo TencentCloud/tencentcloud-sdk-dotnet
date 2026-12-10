@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudNativeAPIGatewayLLMModelAPIRequest : AbstractModel
+    public class DescribeCloudNativeAPIGatewayLLMModelAPIRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关 id。</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>模型 API ID，全局唯一标识。</p>
         /// </summary>
-        [JsonProperty("ModelAPIId")]
+        [Newtonsoft.Json.JsonProperty("ModelAPIId")]
         public string ModelAPIId{ get; set; }
 
 

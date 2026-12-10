@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SampleStream : AbstractModel
+    public class SampleStream : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// labels描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// 指标采样数组
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public SamplePair[] Values{ get; set; }
 
         /// <summary>
         /// 指标序列名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCcnAttachedInstancesRequest : AbstractModel
+    public class DescribeCcnAttachedInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -43,25 +41,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>instance-region - String -（过滤条件）关联实例所属地域。</li>
         /// <li>instance-id - String -（过滤条件）关联实例ID。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 云联网实例ID
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 排序字段。支持：`CcnId` `InstanceType` `InstanceId` `InstanceName` `InstanceRegion` `AttachedTime` `State`。默认值：`AttachedTime`
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序方法。升序：`ASC`，倒序：`DESC`。默认值：`ASC`
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
 

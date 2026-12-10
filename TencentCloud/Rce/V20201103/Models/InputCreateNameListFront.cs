@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputCreateNameListFront : AbstractModel
+    public class InputCreateNameListFront : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 名单名称
+        /// <p>名单名称</p>
         /// </summary>
-        [JsonProperty("ListName")]
+        [Newtonsoft.Json.JsonProperty("ListName")]
         public string ListName{ get; set; }
 
         /// <summary>
-        /// 名单类型 [1 黑名单 2白名单]
+        /// <p>名单类型 [1 黑名单 2白名单]</p>
         /// </summary>
-        [JsonProperty("ListType")]
+        [Newtonsoft.Json.JsonProperty("ListType")]
         public long? ListType{ get; set; }
 
         /// <summary>
-        /// 数据类型[1 手机号 2 qqOpenId 3 2echatOpenId 4 ip 6 idfa 7 imei]
+        /// <p>数据类型</p><p>枚举值：</p><ul><li>1： 手机号</li><li>2： qqOpenId</li><li>3： wechatOpenId</li><li>4： ip</li><li>6： idfa</li><li>7： imei</li></ul>
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public long? DataType{ get; set; }
 
         /// <summary>
-        /// 描述
+        /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// 加密类型[0 无需加密 1 MD5加密 2 SHA256加密]
+        /// <p>加密类型[0 无需加密 1 MD5加密 2 SHA256加密]</p>
         /// </summary>
-        [JsonProperty("EncryptionType")]
+        [Newtonsoft.Json.JsonProperty("EncryptionType")]
         public long? EncryptionType{ get; set; }
 
         /// <summary>
-        /// 场景Code，all_scene代表全部场景
+        /// <p>场景Code，all_scene代表全部场景</p>
         /// </summary>
-        [JsonProperty("SceneCode")]
+        [Newtonsoft.Json.JsonProperty("SceneCode")]
         public string SceneCode{ get; set; }
 
 

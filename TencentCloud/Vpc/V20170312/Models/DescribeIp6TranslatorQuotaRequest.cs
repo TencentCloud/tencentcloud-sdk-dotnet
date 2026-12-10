@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIp6TranslatorQuotaRequest : AbstractModel
+    public class DescribeIp6TranslatorQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待查询IPV6转换实例的唯一ID列表，形如ip6-xxxxxxxx
         /// </summary>
-        [JsonProperty("Ip6TranslatorIds")]
+        [Newtonsoft.Json.JsonProperty("Ip6TranslatorIds")]
         public string[] Ip6TranslatorIds{ get; set; }
 
 

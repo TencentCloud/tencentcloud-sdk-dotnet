@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudAttachServiceRequest : AbstractModel
+    public class CreateCloudAttachServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>创建敏捷上云入参</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public CreateCasInput Data{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

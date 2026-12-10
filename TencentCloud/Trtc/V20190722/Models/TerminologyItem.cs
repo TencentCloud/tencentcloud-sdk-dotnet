@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminologyItem : AbstractModel
+    public class TerminologyItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>翻译目标语言。</p>
         /// </summary>
-        [JsonProperty("TargetLang")]
+        [Newtonsoft.Json.JsonProperty("TargetLang")]
         public string TargetLang{ get; set; }
 
         /// <summary>
         /// <p>翻译目标语言对应的翻译术语配置。</p>
         /// </summary>
-        [JsonProperty("Terminology")]
+        [Newtonsoft.Json.JsonProperty("Terminology")]
         public TermPair[] Terminology{ get; set; }
 
 

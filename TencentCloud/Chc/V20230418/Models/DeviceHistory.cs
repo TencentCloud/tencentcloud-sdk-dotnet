@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceHistory : AbstractModel
+    public class DeviceHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备sn
         /// </summary>
-        [JsonProperty("Sn")]
+        [Newtonsoft.Json.JsonProperty("Sn")]
         public string Sn{ get; set; }
 
         /// <summary>
         /// 设备类型
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 机架名
         /// </summary>
-        [JsonProperty("RackName")]
+        [Newtonsoft.Json.JsonProperty("RackName")]
         public string RackName{ get; set; }
 
         /// <summary>
         /// 机位号
         /// </summary>
-        [JsonProperty("PositionCode")]
+        [Newtonsoft.Json.JsonProperty("PositionCode")]
         public ulong? PositionCode{ get; set; }
 
         /// <summary>
         /// 机房id
         /// </summary>
-        [JsonProperty("IdcId")]
+        [Newtonsoft.Json.JsonProperty("IdcId")]
         public ulong? IdcId{ get; set; }
 
         /// <summary>
         /// 机房名称
         /// </summary>
-        [JsonProperty("IdcName")]
+        [Newtonsoft.Json.JsonProperty("IdcName")]
         public string IdcName{ get; set; }
 
         /// <summary>
         /// 机房管理单元id
         /// </summary>
-        [JsonProperty("IdcUnitId")]
+        [Newtonsoft.Json.JsonProperty("IdcUnitId")]
         public ulong? IdcUnitId{ get; set; }
 
         /// <summary>
         /// 机房管理单元名称
         /// </summary>
-        [JsonProperty("IdcUnitName")]
+        [Newtonsoft.Json.JsonProperty("IdcUnitName")]
         public string IdcUnitName{ get; set; }
 
         /// <summary>
         /// 固资号
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 设备型号-版本，只有收货单详情返回
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// 设备高度，只有收货单详情返回
         /// </summary>
-        [JsonProperty("DeviceHeight")]
+        [Newtonsoft.Json.JsonProperty("DeviceHeight")]
         public string DeviceHeight{ get; set; }
 
         /// <summary>
         /// 需要万兆机位，只有收货单详情返回
         /// </summary>
-        [JsonProperty("Need10GbSlot")]
+        [Newtonsoft.Json.JsonProperty("Need10GbSlot")]
         public string Need10GbSlot{ get; set; }
 
         /// <summary>
         /// 需要直流电，只有收货单详情返回
         /// </summary>
-        [JsonProperty("NeedDCPower")]
+        [Newtonsoft.Json.JsonProperty("NeedDCPower")]
         public string NeedDCPower{ get; set; }
 
         /// <summary>
         /// 需要外网，只有收货单详情返回
         /// </summary>
-        [JsonProperty("NeedExtranet")]
+        [Newtonsoft.Json.JsonProperty("NeedExtranet")]
         public string NeedExtranet{ get; set; }
 
         /// <summary>
         /// 需要虚拟化，只有收货单详情返回
         /// </summary>
-        [JsonProperty("NeedVirtualization")]
+        [Newtonsoft.Json.JsonProperty("NeedVirtualization")]
         public string NeedVirtualization{ get; set; }
 
         /// <summary>
         /// 厂商,只有收货单详情返回
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// 硬件备注
         /// </summary>
-        [JsonProperty("HardwareMemo")]
+        [Newtonsoft.Json.JsonProperty("HardwareMemo")]
         public string HardwareMemo{ get; set; }
 
         /// <summary>
         /// 目标机架
         /// </summary>
-        [JsonProperty("DstRackName")]
+        [Newtonsoft.Json.JsonProperty("DstRackName")]
         public string DstRackName{ get; set; }
 
         /// <summary>
         /// 目标机位
         /// </summary>
-        [JsonProperty("DstPositionCode")]
+        [Newtonsoft.Json.JsonProperty("DstPositionCode")]
         public string DstPositionCode{ get; set; }
 
         /// <summary>
         /// 目标ip
         /// </summary>
-        [JsonProperty("DstIp")]
+        [Newtonsoft.Json.JsonProperty("DstIp")]
         public string DstIp{ get; set; }
 
         /// <summary>
         /// 设备子类型, 其他设备/线材用
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// 线材-数量，只有收货单详情返回
         /// </summary>
-        [JsonProperty("Quantity")]
+        [Newtonsoft.Json.JsonProperty("Quantity")]
         public ulong? Quantity{ get; set; }
 
         /// <summary>
         /// 计量单位，，只有收货单详情返回，'箱', '卷', '套'
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 线材-收货凭证号，只有收货单详情返回
         /// </summary>
-        [JsonProperty("ReceiptNumber")]
+        [Newtonsoft.Json.JsonProperty("ReceiptNumber")]
         public string ReceiptNumber{ get; set; }
 
 

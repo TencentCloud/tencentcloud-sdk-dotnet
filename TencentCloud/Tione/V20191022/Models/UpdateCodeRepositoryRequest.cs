@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCodeRepositoryRequest : AbstractModel
+    public class UpdateCodeRepositoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询存储库名称
         /// </summary>
-        [JsonProperty("CodeRepositoryName")]
+        [Newtonsoft.Json.JsonProperty("CodeRepositoryName")]
         public string CodeRepositoryName{ get; set; }
 
         /// <summary>
         /// Git凭证
         /// </summary>
-        [JsonProperty("GitSecret")]
+        [Newtonsoft.Json.JsonProperty("GitSecret")]
         public GitSecret GitSecret{ get; set; }
 
 

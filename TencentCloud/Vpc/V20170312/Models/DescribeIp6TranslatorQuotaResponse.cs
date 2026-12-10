@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIp6TranslatorQuotaResponse : AbstractModel
+    public class DescribeIp6TranslatorQuotaResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账户在指定地域的IPV6转换实例及规则配额信息
         /// QUOTAID属性是TOTAL_TRANSLATOR_QUOTA，表示账户在指定地域的IPV6转换实例配额信息；QUOTAID属性是IPV6转换实例唯一ID（形如ip6-xxxxxxxx），表示账户在该转换实例允许创建的转换规则配额
         /// </summary>
-        [JsonProperty("QuotaSet")]
+        [Newtonsoft.Json.JsonProperty("QuotaSet")]
         public Quota[] QuotaSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

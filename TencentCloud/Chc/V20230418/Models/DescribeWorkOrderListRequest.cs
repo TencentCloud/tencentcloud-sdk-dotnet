@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkOrderListRequest : AbstractModel
+    public class DescribeWorkOrderListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤条件。支持：service-type、order-type、order-status、order-id
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 通过sn过滤工单，上限10个
         /// </summary>
-        [JsonProperty("SnList")]
+        [Newtonsoft.Json.JsonProperty("SnList")]
         public string[] SnList{ get; set; }
 
         /// <summary>
         /// 起始
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 长度
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

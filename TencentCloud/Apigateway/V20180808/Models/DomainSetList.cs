@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainSetList : AbstractModel
+    public class DomainSetList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名名称。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 域名解析状态。1 表示正常解析，0 表示解析失败。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 证书ID。
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// 是否使用默认路径映射。
         /// </summary>
-        [JsonProperty("IsDefaultMapping")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultMapping")]
         public bool? IsDefaultMapping{ get; set; }
 
         /// <summary>
         /// 自定义域名协议类型。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 网络类型（'INNER' 或 'OUTER'）。
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// 是否将HTTP请求强制跳转 HTTPS，默认为false。参数为 true时，API网关会将所有使用该自定义域名的 HTTP 协议的请求重定向至 HTTPS 协议进行转发。
         /// </summary>
-        [JsonProperty("IsForcedHttps")]
+        [Newtonsoft.Json.JsonProperty("IsForcedHttps")]
         public bool? IsForcedHttps{ get; set; }
 
         /// <summary>
         /// 域名备案注册状态
         /// </summary>
-        [JsonProperty("RegistrationStatus")]
+        [Newtonsoft.Json.JsonProperty("RegistrationStatus")]
         public bool? RegistrationStatus{ get; set; }
 
 

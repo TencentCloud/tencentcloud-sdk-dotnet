@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQUser : AbstractModel
+    public class RabbitMQUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 用户名，登录时使用
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 密码，登录时使用
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 用户描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 用户标签，用于决定改用户访问RabbitMQ Management的权限范围
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// 用户创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 用户最后修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 用户类型，System：系统创建，User：用户创建
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 该用户所能允许的最大连接数
         /// </summary>
-        [JsonProperty("MaxConnections")]
+        [Newtonsoft.Json.JsonProperty("MaxConnections")]
         public long? MaxConnections{ get; set; }
 
         /// <summary>
         /// 该用户所能允许的最大通道数
         /// </summary>
-        [JsonProperty("MaxChannels")]
+        [Newtonsoft.Json.JsonProperty("MaxChannels")]
         public long? MaxChannels{ get; set; }
 
 

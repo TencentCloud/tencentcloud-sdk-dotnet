@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskStatus : AbstractModel
+    public class TaskStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务状态。取值：  InProgress：任务执行中。 Success：任务执行成功。 Failed：任务执行失败。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Organization.V20210331.Models
         /// CreateRoleAssignment：在成员 账号上授权。
         /// DeleteRoleAssignment：移除 成员 账号上的授权。
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Organization.V20210331.Models
         /// 说明
         /// 只有Status为Failed，才会显示该参数。
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
 

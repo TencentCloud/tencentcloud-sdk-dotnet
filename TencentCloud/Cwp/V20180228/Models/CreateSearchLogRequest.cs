@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSearchLogRequest : AbstractModel
+    public class CreateSearchLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 搜索内容
         /// </summary>
-        [JsonProperty("SearchContent")]
+        [Newtonsoft.Json.JsonProperty("SearchContent")]
         public string SearchContent{ get; set; }
 
 

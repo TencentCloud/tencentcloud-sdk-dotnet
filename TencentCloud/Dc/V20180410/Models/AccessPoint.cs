@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessPoint : AbstractModel
+    public class AccessPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接入点的名称。
         /// </summary>
-        [JsonProperty("AccessPointName")]
+        [Newtonsoft.Json.JsonProperty("AccessPointName")]
         public string AccessPointName{ get; set; }
 
         /// <summary>
         /// 接入点唯一ID。
         /// </summary>
-        [JsonProperty("AccessPointId")]
+        [Newtonsoft.Json.JsonProperty("AccessPointId")]
         public string AccessPointId{ get; set; }
 
         /// <summary>
         /// 接入点的状态。可用，不可用。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 接入点的位置。
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// 接入点支持的运营商列表。
         /// </summary>
-        [JsonProperty("LineOperator")]
+        [Newtonsoft.Json.JsonProperty("LineOperator")]
         public string[] LineOperator{ get; set; }
 
         /// <summary>
         /// 接入点管理的大区ID。
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 接入点可用的端口类型列表。1000BASE-T代表千兆电口，1000BASE-LX代表千兆单模光口10km，1000BASE-ZX代表千兆单模光口80km,10GBASE-LR代表万兆单模光口10km,10GBASE-ZR代表万兆单模光口80km,10GBASE-LH代表万兆单模光口40km,100GBASE-LR4代表100G单模光口10km。
         /// </summary>
-        [JsonProperty("AvailablePortType")]
+        [Newtonsoft.Json.JsonProperty("AvailablePortType")]
         public string[] AvailablePortType{ get; set; }
 
         /// <summary>
         /// 接入点经纬度。
         /// </summary>
-        [JsonProperty("Coordinate")]
+        [Newtonsoft.Json.JsonProperty("Coordinate")]
         public Coordinate Coordinate{ get; set; }
 
         /// <summary>
         /// 接入点所在城市。
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 接入点地域名称。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 接入点类型。VXLAN/QCPL/QCAR
         /// </summary>
-        [JsonProperty("AccessPointType")]
+        [Newtonsoft.Json.JsonProperty("AccessPointType")]
         public string AccessPointType{ get; set; }
 
         /// <summary>
         /// 端口规格信息。
         /// </summary>
-        [JsonProperty("AvailablePortInfo")]
+        [Newtonsoft.Json.JsonProperty("AvailablePortInfo")]
         public PortSpecification[] AvailablePortInfo{ get; set; }
 
         /// <summary>
         /// 接入点地址。
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 是否MACsec
         /// </summary>
-        [JsonProperty("IsMacSec")]
+        [Newtonsoft.Json.JsonProperty("IsMacSec")]
         public bool? IsMacSec{ get; set; }
 
         /// <summary>
         /// 版本号
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 接入点业务类型，枚举值：NORMAL-标准接入点，CDZ：EZ/CDZ接入点，COOPERATIVE-合作POP
         /// </summary>
-        [JsonProperty("AccessPointServiceType")]
+        [Newtonsoft.Json.JsonProperty("AccessPointServiceType")]
         public string AccessPointServiceType{ get; set; }
 
 

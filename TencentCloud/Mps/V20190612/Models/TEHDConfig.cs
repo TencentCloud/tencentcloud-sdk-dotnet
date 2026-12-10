@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TEHDConfig : AbstractModel
+    public class TEHDConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>TEHD-200：极速高清-200（音频极速高清）。</li>
         /// 不填代表不启用极速高清。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 视频码率上限，当 Type 指定了极速高清类型时有效。
         /// 不填或填0表示不设视频码率上限。
         /// </summary>
-        [JsonProperty("MaxVideoBitrate")]
+        [Newtonsoft.Json.JsonProperty("MaxVideoBitrate")]
         public long? MaxVideoBitrate{ get; set; }
 
 

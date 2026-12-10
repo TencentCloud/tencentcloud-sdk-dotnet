@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransitionTypeInfo : AbstractModel
+    public class TransitionTypeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转场名称
         /// </summary>
-        [JsonProperty("TransitionType")]
+        [Newtonsoft.Json.JsonProperty("TransitionType")]
         public string TransitionType{ get; set; }
 
         /// <summary>
         /// 素材url
         /// </summary>
-        [JsonProperty("SourceUrl")]
+        [Newtonsoft.Json.JsonProperty("SourceUrl")]
         public string SourceUrl{ get; set; }
 
         /// <summary>
         /// 转场的下标，可用来排序，从1开始递增
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public ulong? Index{ get; set; }
 
 

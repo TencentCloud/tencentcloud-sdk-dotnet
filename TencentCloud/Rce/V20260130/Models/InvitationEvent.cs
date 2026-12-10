@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvitationEvent : AbstractModel
+    public class InvitationEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>受邀请人ID</p>
         /// </summary>
-        [JsonProperty("InviteeUserId")]
+        [Newtonsoft.Json.JsonProperty("InviteeUserId")]
         public string InviteeUserId{ get; set; }
 
         /// <summary>
         /// <p>营销活动ID</p>
         /// </summary>
-        [JsonProperty("PromotionId")]
+        [Newtonsoft.Json.JsonProperty("PromotionId")]
         public string PromotionId{ get; set; }
 
         /// <summary>
         /// <p>营销活动名称</p>
         /// </summary>
-        [JsonProperty("PromotionName")]
+        [Newtonsoft.Json.JsonProperty("PromotionName")]
         public string PromotionName{ get; set; }
 
         /// <summary>
         /// <p>营销活动描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>受邀请人电话号码</p><p>参数格式：符合E.164标准的带“+”、地区编码和号码的格式</p>
         /// </summary>
-        [JsonProperty("InviteePhone")]
+        [Newtonsoft.Json.JsonProperty("InviteePhone")]
         public string InviteePhone{ get; set; }
 
         /// <summary>
         /// <p>邀请码</p>
         /// </summary>
-        [JsonProperty("InvitationCode")]
+        [Newtonsoft.Json.JsonProperty("InvitationCode")]
         public string InvitationCode{ get; set; }
 
         /// <summary>
         /// <p>邀请链接</p>
         /// </summary>
-        [JsonProperty("InvitationUrl")]
+        [Newtonsoft.Json.JsonProperty("InvitationUrl")]
         public string InvitationUrl{ get; set; }
 
         /// <summary>
         /// <p>邀请渠道，如微信、抖音、小红书等</p>
         /// </summary>
-        [JsonProperty("InvitationChannel")]
+        [Newtonsoft.Json.JsonProperty("InvitationChannel")]
         public string InvitationChannel{ get; set; }
 
         /// <summary>
         /// <p>与RCE约定的定制化信息，为K:V 格式的对象数组，示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

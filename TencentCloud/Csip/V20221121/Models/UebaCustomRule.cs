@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UebaCustomRule : AbstractModel
+    public class UebaCustomRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 1: 云账号
         /// 2: 自定义用户
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public long? UserType{ get; set; }
 
         /// <summary>
@@ -45,19 +43,19 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 4：一周
         /// 5：一个月
         /// </summary>
-        [JsonProperty("TimeInterval")]
+        [Newtonsoft.Json.JsonProperty("TimeInterval")]
         public long? TimeInterval{ get; set; }
 
         /// <summary>
         /// 发生事件
         /// </summary>
-        [JsonProperty("EventContent")]
+        [Newtonsoft.Json.JsonProperty("EventContent")]
         public UebaEventContent EventContent{ get; set; }
 
         /// <summary>
         /// 告警名称
         /// </summary>
-        [JsonProperty("AlertName")]
+        [Newtonsoft.Json.JsonProperty("AlertName")]
         public string AlertName{ get; set; }
 
         /// <summary>
@@ -68,37 +66,37 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 3:  高危
         /// 4:  严重
         /// </summary>
-        [JsonProperty("AlterLevel")]
+        [Newtonsoft.Json.JsonProperty("AlterLevel")]
         public long? AlterLevel{ get; set; }
 
         /// <summary>
         /// 操作者
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string[] Operator{ get; set; }
 
         /// <summary>
         /// 操作对象
         /// </summary>
-        [JsonProperty("OperateObject")]
+        [Newtonsoft.Json.JsonProperty("OperateObject")]
         public string[] OperateObject{ get; set; }
 
         /// <summary>
         /// 操作方式
         /// </summary>
-        [JsonProperty("OperateMethod")]
+        [Newtonsoft.Json.JsonProperty("OperateMethod")]
         public string[] OperateMethod{ get; set; }
 
         /// <summary>
         /// 日志类型
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// 日志中文名
         /// </summary>
-        [JsonProperty("LogTypeStr")]
+        [Newtonsoft.Json.JsonProperty("LogTypeStr")]
         public string LogTypeStr{ get; set; }
 
 

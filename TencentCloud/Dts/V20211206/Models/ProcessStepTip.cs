@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessStepTip : AbstractModel
+    public class ProcessStepTip : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>提示信息</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>解决方案</p>
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// <p>文档提示</p>
         /// </summary>
-        [JsonProperty("HelpDoc")]
+        [Newtonsoft.Json.JsonProperty("HelpDoc")]
         public string HelpDoc{ get; set; }
 
 

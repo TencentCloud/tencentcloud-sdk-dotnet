@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextFile : AbstractModel
+    public class TextFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本类型，本参数取值为TextFile。
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// 处理文本用的正则表达式。
         /// </summary>
-        [JsonProperty("Regex")]
+        [Newtonsoft.Json.JsonProperty("Regex")]
         public string Regex{ get; set; }
 
 

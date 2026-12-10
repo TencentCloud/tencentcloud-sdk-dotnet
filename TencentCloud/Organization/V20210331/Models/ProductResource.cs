@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductResource : AbstractModel
+    public class ProductResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品资源ID。
         /// </summary>
-        [JsonProperty("ProductResourceId")]
+        [Newtonsoft.Json.JsonProperty("ProductResourceId")]
         public string ProductResourceId{ get; set; }
 
         /// <summary>
         /// 资源六段式最后一节
         /// </summary>
-        [JsonProperty("ResourceGrantLast")]
+        [Newtonsoft.Json.JsonProperty("ResourceGrantLast")]
         [System.Obsolete]
         public string ResourceGrantLast{ get; set; }
 

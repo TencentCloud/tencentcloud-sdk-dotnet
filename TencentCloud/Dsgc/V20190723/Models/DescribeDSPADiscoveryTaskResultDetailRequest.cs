@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPADiscoveryTaskResultDetailRequest : AbstractModel
+    public class DescribeDSPADiscoveryTaskResultDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 扫描数据库结果ID
         /// </summary>
-        [JsonProperty("DbResultId")]
+        [Newtonsoft.Json.JsonProperty("DbResultId")]
         public long? DbResultId{ get; set; }
 
         /// <summary>
         /// 合规组ID
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public long? ComplianceId{ get; set; }
 
         /// <summary>
         /// 数据库名
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 所属数据表名
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 敏感数据分类ID
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public long? CategoryId{ get; set; }
 
         /// <summary>
         /// 敏感数据分级ID
         /// </summary>
-        [JsonProperty("LevelId")]
+        [Newtonsoft.Json.JsonProperty("LevelId")]
         public long? LevelId{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认值为20，最大值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 多级分类的分类ID集合
         /// </summary>
-        [JsonProperty("CategoryIdList")]
+        [Newtonsoft.Json.JsonProperty("CategoryIdList")]
         public long?[] CategoryIdList{ get; set; }
 
         /// <summary>
         /// 任务扫描id
         /// </summary>
-        [JsonProperty("ScanResultId")]
+        [Newtonsoft.Json.JsonProperty("ScanResultId")]
         public long? ScanResultId{ get; set; }
 
 

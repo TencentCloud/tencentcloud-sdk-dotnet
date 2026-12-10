@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySSLEncryptionModeRequest : AbstractModel
+    public class ModifySSLEncryptionModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定实例 ID。例如：crs-xjhsdj****。请登录<a href="https://console.cloud.tencent.com/redis">Redis控制台</a>在实例列表复制实例 ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>目标加密模式</p><p>枚举值：</p><ul><li>required： 强制加密</li><li>flexible： 兼容模式</li></ul>
         /// </summary>
-        [JsonProperty("EncryptionMode")]
+        [Newtonsoft.Json.JsonProperty("EncryptionMode")]
         public string EncryptionMode{ get; set; }
 
 

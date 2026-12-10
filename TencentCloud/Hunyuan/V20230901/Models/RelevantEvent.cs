@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RelevantEvent : AbstractModel
+    public class RelevantEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 相关事件标题
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 相关事件内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 相关事件时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Datetime")]
+        [Newtonsoft.Json.JsonProperty("Datetime")]
         public string Datetime{ get; set; }
 
         /// <summary>
         /// 相关事件引用文章标号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public long?[] Reference{ get; set; }
 
 

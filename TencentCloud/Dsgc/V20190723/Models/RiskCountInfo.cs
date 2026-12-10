@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskCountInfo : AbstractModel
+    public class RiskCountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// 该等级风险项数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 风险等级名称
         /// </summary>
-        [JsonProperty("RiskLevelName")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelName")]
         public string RiskLevelName{ get; set; }
 
 

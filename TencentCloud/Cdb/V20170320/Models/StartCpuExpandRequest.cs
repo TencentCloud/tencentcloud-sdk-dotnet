@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartCpuExpandRequest : AbstractModel
+    public class StartCpuExpandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。可通过 [DescribeDBInstances](https://cloud.tencent.com/document/product/236/15872) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 扩容类型，支持自动扩容和自定义扩容。
         /// 说明：1. auto 表示自动扩容。2. manual 表示自定义扩容，扩容时间为立即生效。3. timeInterval 表示自定义扩容，扩容时间为按时间段。4. period 表示自定义扩容，扩容时间为按周期。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 自定义扩容时，扩容的 CPU 核心数。
         /// 说明：1. Type 为 manual、timeInterval、period 时必传。2. 扩容的 CPU 核心数上限为当前实例 CPU 核心数，比如8核16G最大可手动扩容的 CPU 核心数为8，即范围为1 - 8。
         /// </summary>
-        [JsonProperty("ExpandCpu")]
+        [Newtonsoft.Json.JsonProperty("ExpandCpu")]
         public long? ExpandCpu{ get; set; }
 
         /// <summary>
         /// 自动扩容策略。Type 为 auto 时必传。
         /// </summary>
-        [JsonProperty("AutoStrategy")]
+        [Newtonsoft.Json.JsonProperty("AutoStrategy")]
         public AutoStrategy AutoStrategy{ get; set; }
 
         /// <summary>
         /// 按时间段扩容策略。
         /// 说明：当 Type 为 timeInterval 时，TimeIntervalStrategy 必填。
         /// </summary>
-        [JsonProperty("TimeIntervalStrategy")]
+        [Newtonsoft.Json.JsonProperty("TimeIntervalStrategy")]
         public TimeIntervalStrategy TimeIntervalStrategy{ get; set; }
 
         /// <summary>
         /// 按周期扩容策略。
         /// 说明：当 Type 为 period 时，PeriodStrategy 必填。
         /// </summary>
-        [JsonProperty("PeriodStrategy")]
+        [Newtonsoft.Json.JsonProperty("PeriodStrategy")]
         public PeriodStrategy PeriodStrategy{ get; set; }
 
 

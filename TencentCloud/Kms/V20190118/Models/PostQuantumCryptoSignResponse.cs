@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PostQuantumCryptoSignResponse : AbstractModel
+    public class PostQuantumCryptoSignResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 签名值，Base64编码。可使用 PostQuantumCryptoVerify接口对签名值进行验证。
         /// </summary>
-        [JsonProperty("Signature")]
+        [Newtonsoft.Json.JsonProperty("Signature")]
         public string Signature{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

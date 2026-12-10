@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HPCInternetInfo : AbstractModel
+    public class HPCInternetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网络出口带宽，单位Mbps</p>
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// <p>网络收费类型</p><p>枚举值：</p><ul><li>BANDWIDTH_PREPAID： 预付费按带宽结算</li><li>TRAFFIC_POSTPAID_BY_HOUR： 流量按小时后付费</li><li>BANDWIDTH_POSTPAID_BY_HOUR： 带宽按小时后付费</li></ul>
         /// </summary>
-        [JsonProperty("InternetChargeType")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeType")]
         public string InternetChargeType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Api.V20201106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProductsResponse : AbstractModel
+    public class DescribeProductsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品详细信息列表。
         /// </summary>
-        [JsonProperty("Products")]
+        [Newtonsoft.Json.JsonProperty("Products")]
         public RegionProduct[] Products{ get; set; }
 
         /// <summary>
         /// 产品总数量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

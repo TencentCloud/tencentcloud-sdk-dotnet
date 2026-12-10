@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabaseInfo : AbstractModel
+    public class DatabaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名称，长度0~128，支持数字、字母下划线，不允许数字大头，统一转换为小写。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 数据库描述信息，长度 0~500。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 数据库属性列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
         /// 数据库cos路径
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
 

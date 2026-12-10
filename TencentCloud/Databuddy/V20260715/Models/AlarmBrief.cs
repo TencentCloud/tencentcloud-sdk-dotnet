@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmBrief : AbstractModel
+    public class AlarmBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警 ID，创建时无需传入，由服务端生成
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public string AlarmId{ get; set; }
 
         /// <summary>
         /// 告警的监控对象类型，如工作流、任务等，当前支持 1. WORKFLOW 2. TASK
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmMonitorType")]
+        [Newtonsoft.Json.JsonProperty("AlarmMonitorType")]
         public string AlarmMonitorType{ get; set; }
 
         /// <summary>
         /// 告警组，最多 50 个
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmGroups")]
+        [Newtonsoft.Json.JsonProperty("AlarmGroups")]
         public AlarmGroup[] AlarmGroups{ get; set; }
 
         /// <summary>
         /// 被跳过时免打扰，默认值 false
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DoNotDisturbWhenSkipped")]
+        [Newtonsoft.Json.JsonProperty("DoNotDisturbWhenSkipped")]
         public bool? DoNotDisturbWhenSkipped{ get; set; }
 
         /// <summary>
         /// 被手动终止时免打扰，默认值 false
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DoNotDisturbWhenManuallyTerminated")]
+        [Newtonsoft.Json.JsonProperty("DoNotDisturbWhenManuallyTerminated")]
         public bool? DoNotDisturbWhenManuallyTerminated{ get; set; }
 
         /// <summary>
         /// 最后一次重试前免打扰，默认值 false
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DoNotDisturbUntilTheLastRetry")]
+        [Newtonsoft.Json.JsonProperty("DoNotDisturbUntilTheLastRetry")]
         public bool? DoNotDisturbUntilTheLastRetry{ get; set; }
 
 

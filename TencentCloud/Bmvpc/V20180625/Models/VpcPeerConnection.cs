@@ -17,116 +17,114 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcPeerConnection : AbstractModel
+    public class VpcPeerConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本端VPC唯一ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 对端VPC唯一ID
         /// </summary>
-        [JsonProperty("PeerVpcId")]
+        [Newtonsoft.Json.JsonProperty("PeerVpcId")]
         public string PeerVpcId{ get; set; }
 
         /// <summary>
         /// 本端APPID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 对端APPID
         /// </summary>
-        [JsonProperty("PeerAppId")]
+        [Newtonsoft.Json.JsonProperty("PeerAppId")]
         public string PeerAppId{ get; set; }
 
         /// <summary>
         /// 对等连接唯一ID
         /// </summary>
-        [JsonProperty("VpcPeerConnectionId")]
+        [Newtonsoft.Json.JsonProperty("VpcPeerConnectionId")]
         public string VpcPeerConnectionId{ get; set; }
 
         /// <summary>
         /// 对等连接名称
         /// </summary>
-        [JsonProperty("VpcPeerConnectionName")]
+        [Newtonsoft.Json.JsonProperty("VpcPeerConnectionName")]
         public string VpcPeerConnectionName{ get; set; }
 
         /// <summary>
         /// 对等连接状态。pending:申请中,available:运行中,expired:已过期,rejected:已拒绝,deleted:已删除
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 本端VPC所属可用区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcZone")]
+        [Newtonsoft.Json.JsonProperty("VpcZone")]
         public string VpcZone{ get; set; }
 
         /// <summary>
         /// 对端VPC所属可用区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PeerVpcZone")]
+        [Newtonsoft.Json.JsonProperty("PeerVpcZone")]
         public string PeerVpcZone{ get; set; }
 
         /// <summary>
         /// 本端Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// 对端Uin
         /// </summary>
-        [JsonProperty("PeerUin")]
+        [Newtonsoft.Json.JsonProperty("PeerUin")]
         public ulong? PeerUin{ get; set; }
 
         /// <summary>
         /// 对等连接类型
         /// </summary>
-        [JsonProperty("PeerType")]
+        [Newtonsoft.Json.JsonProperty("PeerType")]
         public ulong? PeerType{ get; set; }
 
         /// <summary>
         /// 对等连接带宽
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// 本端VPC地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 对端VPC地域
         /// </summary>
-        [JsonProperty("PeerRegion")]
+        [Newtonsoft.Json.JsonProperty("PeerRegion")]
         public string PeerRegion{ get; set; }
 
         /// <summary>
         /// 是否允许删除
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeleteFlag")]
+        [Newtonsoft.Json.JsonProperty("DeleteFlag")]
         public ulong? DeleteFlag{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

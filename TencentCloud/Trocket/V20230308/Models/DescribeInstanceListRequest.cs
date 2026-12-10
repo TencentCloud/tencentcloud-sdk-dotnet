@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceListRequest : AbstractModel
+    public class DescribeInstanceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤查询条件列表，请在引用此参数的API说明中了解使用方法。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 标签过滤器
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
         /// <summary>
         /// 查询起始位置，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 查询结果限制数量，默认20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

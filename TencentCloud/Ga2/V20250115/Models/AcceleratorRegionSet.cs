@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AcceleratorRegionSet : AbstractModel
+    public class AcceleratorRegionSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>地域名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>是否可用；0：不可用，1:可用。</p>
         /// </summary>
-        [JsonProperty("IsAvailable")]
+        [Newtonsoft.Json.JsonProperty("IsAvailable")]
         public long? IsAvailable{ get; set; }
 
         /// <summary>
         /// <p>地域。</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>地区名称。</p>
         /// </summary>
-        [JsonProperty("AreaName")]
+        [Newtonsoft.Json.JsonProperty("AreaName")]
         public string AreaName{ get; set; }
 
         /// <summary>
         /// <p>是否中国地域。1 代表是中国地域，0代表不是中国地域。</p>
         /// </summary>
-        [JsonProperty("IsChinaMainland")]
+        [Newtonsoft.Json.JsonProperty("IsChinaMainland")]
         public ulong? IsChinaMainland{ get; set; }
 
         /// <summary>
         /// <p>支持IspType类型。</p>
         /// </summary>
-        [JsonProperty("SupportIspType")]
+        [Newtonsoft.Json.JsonProperty("SupportIspType")]
         public string[] SupportIspType{ get; set; }
 
         /// <summary>
         /// <p>是否腾讯云地域。1代表是腾讯云地域，0代表不是。</p>
         /// </summary>
-        [JsonProperty("IsTencentRegion")]
+        [Newtonsoft.Json.JsonProperty("IsTencentRegion")]
         public ulong? IsTencentRegion{ get; set; }
 
 

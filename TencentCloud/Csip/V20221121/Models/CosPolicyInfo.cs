@@ -17,139 +17,137 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosPolicyInfo : AbstractModel
+    public class CosPolicyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 策略类型
         /// PolicyType：1 告警策略 2 风险策略  3  白名单策略  4 ip隐藏策略
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public long? PolicyType{ get; set; }
 
         /// <summary>
         /// system:系统内置 user:用户自定义
         /// </summary>
-        [JsonProperty("PolicySource")]
+        [Newtonsoft.Json.JsonProperty("PolicySource")]
         public long? PolicySource{ get; set; }
 
         /// <summary>
         /// 策略内容
         /// </summary>
-        [JsonProperty("PolicyContent")]
+        [Newtonsoft.Json.JsonProperty("PolicyContent")]
         public string PolicyContent{ get; set; }
 
         /// <summary>
         /// 0 关闭
         /// 1 开启
         /// </summary>
-        [JsonProperty("PolicyStatus")]
+        [Newtonsoft.Json.JsonProperty("PolicyStatus")]
         public long? PolicyStatus{ get; set; }
 
         /// <summary>
         /// 策略分类
         /// </summary>
-        [JsonProperty("PolicyAbnormalType")]
+        [Newtonsoft.Json.JsonProperty("PolicyAbnormalType")]
         public long? PolicyAbnormalType{ get; set; }
 
         /// <summary>
         /// 风险级别
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("PolicyCreateTime")]
+        [Newtonsoft.Json.JsonProperty("PolicyCreateTime")]
         public long? PolicyCreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("PolicyUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("PolicyUpdateTime")]
         public long? PolicyUpdateTime{ get; set; }
 
         /// <summary>
         /// 策略近七天命中次数
         /// </summary>
-        [JsonProperty("PolicyHitCount")]
+        [Newtonsoft.Json.JsonProperty("PolicyHitCount")]
         public long? PolicyHitCount{ get; set; }
 
         /// <summary>
         /// 告警内容hash
         /// </summary>
-        [JsonProperty("PolicyContentHash")]
+        [Newtonsoft.Json.JsonProperty("PolicyContentHash")]
         public string PolicyContentHash{ get; set; }
 
         /// <summary>
         /// 关联账户数
         /// </summary>
-        [JsonProperty("RelAccountCount")]
+        [Newtonsoft.Json.JsonProperty("RelAccountCount")]
         public long? RelAccountCount{ get; set; }
 
         /// <summary>
         /// 关联账号uin
         /// </summary>
-        [JsonProperty("RelAccountUin")]
+        [Newtonsoft.Json.JsonProperty("RelAccountUin")]
         public string RelAccountUin{ get; set; }
 
         /// <summary>
         /// 关联账号名
         /// </summary>
-        [JsonProperty("RelAccountName")]
+        [Newtonsoft.Json.JsonProperty("RelAccountName")]
         public string RelAccountName{ get; set; }
 
         /// <summary>
         /// 描述信息
         /// </summary>
-        [JsonProperty("PolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("PolicyDescription")]
         public string PolicyDescription{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("PolicyMarker")]
+        [Newtonsoft.Json.JsonProperty("PolicyMarker")]
         public string PolicyMarker{ get; set; }
 
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 多账号场景下的id集合
         /// </summary>
-        [JsonProperty("PolicyIdSet")]
+        [Newtonsoft.Json.JsonProperty("PolicyIdSet")]
         public long?[] PolicyIdSet{ get; set; }
 
         /// <summary>
         /// 是否处置历史数据状态  0 无须处置 1 需要处置 2 已处置
         /// </summary>
-        [JsonProperty("PolicyHistoryHandleStatus")]
+        [Newtonsoft.Json.JsonProperty("PolicyHistoryHandleStatus")]
         public ulong? PolicyHistoryHandleStatus{ get; set; }
 
         /// <summary>
         /// 系统策略编辑状态
         /// </summary>
-        [JsonProperty("SystemPolicyEditStatus")]
+        [Newtonsoft.Json.JsonProperty("SystemPolicyEditStatus")]
         public long? SystemPolicyEditStatus{ get; set; }
 
 

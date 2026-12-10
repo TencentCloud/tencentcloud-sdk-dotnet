@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EcgDescription : AbstractModel
+    public class EcgDescription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 心率
         /// </summary>
-        [JsonProperty("HeartRate")]
+        [Newtonsoft.Json.JsonProperty("HeartRate")]
         public EcgItem HeartRate{ get; set; }
 
         /// <summary>
         /// 心房率
         /// </summary>
-        [JsonProperty("AuricularRate")]
+        [Newtonsoft.Json.JsonProperty("AuricularRate")]
         public EcgItem AuricularRate{ get; set; }
 
         /// <summary>
         /// 心室率
         /// </summary>
-        [JsonProperty("VentricularRate")]
+        [Newtonsoft.Json.JsonProperty("VentricularRate")]
         public EcgItem VentricularRate{ get; set; }
 
         /// <summary>
         /// 节律
         /// </summary>
-        [JsonProperty("Rhythm")]
+        [Newtonsoft.Json.JsonProperty("Rhythm")]
         public EcgItem Rhythm{ get; set; }
 
         /// <summary>
         /// P波时间
         /// </summary>
-        [JsonProperty("PDuration")]
+        [Newtonsoft.Json.JsonProperty("PDuration")]
         public EcgItem PDuration{ get; set; }
 
         /// <summary>
         /// QRS时间
         /// </summary>
-        [JsonProperty("QrsDuration")]
+        [Newtonsoft.Json.JsonProperty("QrsDuration")]
         public EcgItem QrsDuration{ get; set; }
 
         /// <summary>
         /// QRS电轴
         /// </summary>
-        [JsonProperty("QrsAxis")]
+        [Newtonsoft.Json.JsonProperty("QrsAxis")]
         public EcgItem QrsAxis{ get; set; }
 
         /// <summary>
         /// P-R间期
         /// </summary>
-        [JsonProperty("PRInterval")]
+        [Newtonsoft.Json.JsonProperty("PRInterval")]
         public EcgItem PRInterval{ get; set; }
 
         /// <summary>
         /// P-P间期
         /// </summary>
-        [JsonProperty("PPInterval")]
+        [Newtonsoft.Json.JsonProperty("PPInterval")]
         public EcgItem PPInterval{ get; set; }
 
         /// <summary>
         /// R-R间期
         /// </summary>
-        [JsonProperty("RRInterval")]
+        [Newtonsoft.Json.JsonProperty("RRInterval")]
         public EcgItem RRInterval{ get; set; }
 
         /// <summary>
         /// P-J间期
         /// </summary>
-        [JsonProperty("PJInterval")]
+        [Newtonsoft.Json.JsonProperty("PJInterval")]
         public EcgItem PJInterval{ get; set; }
 
         /// <summary>
         /// Q-T间期
         /// </summary>
-        [JsonProperty("QTInterval")]
+        [Newtonsoft.Json.JsonProperty("QTInterval")]
         public EcgItem QTInterval{ get; set; }
 
         /// <summary>
         /// qt/qtc间期
         /// </summary>
-        [JsonProperty("QTCInterval")]
+        [Newtonsoft.Json.JsonProperty("QTCInterval")]
         public EcgItem QTCInterval{ get; set; }
 
         /// <summary>
         /// RV5/SV1振幅
         /// </summary>
-        [JsonProperty("Rv5SV1Amplitude")]
+        [Newtonsoft.Json.JsonProperty("Rv5SV1Amplitude")]
         public EcgItem Rv5SV1Amplitude{ get; set; }
 
         /// <summary>
         /// RV5+SV1振幅
         /// </summary>
-        [JsonProperty("Rv5AddSV1Amplitude")]
+        [Newtonsoft.Json.JsonProperty("Rv5AddSV1Amplitude")]
         public EcgItem Rv5AddSV1Amplitude{ get; set; }
 
         /// <summary>
         /// PRT电轴
         /// </summary>
-        [JsonProperty("PRTAxis")]
+        [Newtonsoft.Json.JsonProperty("PRTAxis")]
         public EcgItem PRTAxis{ get; set; }
 
         /// <summary>
         /// RV5振幅
         /// </summary>
-        [JsonProperty("Rv5Amplitude")]
+        [Newtonsoft.Json.JsonProperty("Rv5Amplitude")]
         public EcgItem Rv5Amplitude{ get; set; }
 
         /// <summary>
         /// SV1振幅
         /// </summary>
-        [JsonProperty("SV1Amplitude")]
+        [Newtonsoft.Json.JsonProperty("SV1Amplitude")]
         public EcgItem SV1Amplitude{ get; set; }
 
         /// <summary>
         /// RV6/SV2
         /// </summary>
-        [JsonProperty("RV6SV2")]
+        [Newtonsoft.Json.JsonProperty("RV6SV2")]
         public EcgItem RV6SV2{ get; set; }
 
         /// <summary>
         /// P/QRS/T电轴
         /// </summary>
-        [JsonProperty("PQRSTAxis")]
+        [Newtonsoft.Json.JsonProperty("PQRSTAxis")]
         public EcgItem PQRSTAxis{ get; set; }
 
 

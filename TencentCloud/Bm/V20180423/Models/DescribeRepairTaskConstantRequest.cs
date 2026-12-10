@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRepairTaskConstantRequest : AbstractModel
+    public class DescribeRepairTaskConstantRequest : TencentCloud.Common.AbstractModel
     {
         
 

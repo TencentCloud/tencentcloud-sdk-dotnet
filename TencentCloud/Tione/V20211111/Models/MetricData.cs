@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricData : AbstractModel
+    public class MetricData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 训练任务id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 时间戳.unix timestamp,单位为秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// 用户uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 本次上报数据所处的训练周期数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Epoch")]
+        [Newtonsoft.Json.JsonProperty("Epoch")]
         public long? Epoch{ get; set; }
 
         /// <summary>
         /// 本次上报数据所处的训练迭代次数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Step")]
+        [Newtonsoft.Json.JsonProperty("Step")]
         public long? Step{ get; set; }
 
         /// <summary>
         /// 训练停止所需的迭代总数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalSteps")]
+        [Newtonsoft.Json.JsonProperty("TotalSteps")]
         public long? TotalSteps{ get; set; }
 
         /// <summary>
         /// 数据点。数组元素为不同指标的数据。数组长度不超过10。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Points")]
+        [Newtonsoft.Json.JsonProperty("Points")]
         public DataPoint[] Points{ get; set; }
 
 

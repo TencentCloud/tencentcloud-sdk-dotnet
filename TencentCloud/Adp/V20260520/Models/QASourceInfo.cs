@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QASourceInfo : AbstractModel
+    public class QASourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>关联文档的生效作用域<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_UNKNOWN</td><td>0</td><td></td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_NONE</td><td>1</td><td>停用</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_DEV</td><td>2</td><td>仅开发域</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_RELEASE</td><td>3</td><td>仅发布域</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_ALL</td><td>4</td><td>全域</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("DocEffectiveDomain")]
+        [Newtonsoft.Json.JsonProperty("DocEffectiveDomain")]
         public long? DocEffectiveDomain{ get; set; }
 
         /// <summary>
         /// <p>关联文档 ID</p>
         /// </summary>
-        [JsonProperty("DocId")]
+        [Newtonsoft.Json.JsonProperty("DocId")]
         public string DocId{ get; set; }
 
         /// <summary>
         /// <p>关联文档名称</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>关联文档类型</p>
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// <p>来源描述</p>
         /// </summary>
-        [JsonProperty("SourceDesc")]
+        [Newtonsoft.Json.JsonProperty("SourceDesc")]
         public string SourceDesc{ get; set; }
 
         /// <summary>
         /// <p>来源类型：1=文档生成，2=批量导入，3=手动录入<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>QA_SOURCE_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>QA_SOURCE_TYPE_DOC</td><td>1</td><td>文档生成</td></tr><tr><td>QA_SOURCE_TYPE_BATCH_IMPORT</td><td>2</td><td>批量导入</td></tr><tr><td>QA_SOURCE_TYPE_MANUAL</td><td>3</td><td>手动录入</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }
 
 

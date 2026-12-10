@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SCFInstanceList : AbstractModel
+    public class SCFInstanceList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>SCF实例详情</p>
         /// </summary>
-        [JsonProperty("InstanceList")]
+        [Newtonsoft.Json.JsonProperty("InstanceList")]
         public SCFInstanceDetail[] InstanceList{ get; set; }
 
         /// <summary>
         /// <p>错误信息</p>
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
         /// <summary>
         /// <p>地域下总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDedicatedClusterHostsRequest : AbstractModel
+    public class DescribeDedicatedClusterHostsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

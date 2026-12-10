@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvailableZoneAffinityInfo : AbstractModel
+    public class AvailableZoneAffinityInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启可用区转发亲和。true：开启可用区转发亲和；false：开启可用区转发亲和。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// 可用区转发亲和失效阈值，当可用区内后端服务健康比例小于该阈值时，负载均衡会退出可用区转发亲和，转为全可用区转发。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExitRatio")]
+        [Newtonsoft.Json.JsonProperty("ExitRatio")]
         public ulong? ExitRatio{ get; set; }
 
         /// <summary>
         /// 可用区转发亲和的重新生效阈值，当处于全可用区转发，且负载均衡可用区内的后端服务健康比例大于等于该阈值时，负载均衡会重新进入可用区转发亲和。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReentryRatio")]
+        [Newtonsoft.Json.JsonProperty("ReentryRatio")]
         public ulong? ReentryRatio{ get; set; }
 
 

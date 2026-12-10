@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulsTimeline : AbstractModel
+    public class VulsTimeline : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 云用户appid。
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// 日期。
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 扫描页面总数量。
         /// </summary>
-        [JsonProperty("PageCount")]
+        [Newtonsoft.Json.JsonProperty("PageCount")]
         public ulong? PageCount{ get; set; }
 
         /// <summary>
         /// 已验证网站总数量。
         /// </summary>
-        [JsonProperty("SiteNum")]
+        [Newtonsoft.Json.JsonProperty("SiteNum")]
         public ulong? SiteNum{ get; set; }
 
         /// <summary>
         /// 受影响的网站总数量。
         /// </summary>
-        [JsonProperty("ImpactSiteNum")]
+        [Newtonsoft.Json.JsonProperty("ImpactSiteNum")]
         public ulong? ImpactSiteNum{ get; set; }
 
         /// <summary>
         /// 高危漏洞总数量。
         /// </summary>
-        [JsonProperty("VulsHighNum")]
+        [Newtonsoft.Json.JsonProperty("VulsHighNum")]
         public ulong? VulsHighNum{ get; set; }
 
         /// <summary>
         /// 中危漏洞总数量。
         /// </summary>
-        [JsonProperty("VulsMiddleNum")]
+        [Newtonsoft.Json.JsonProperty("VulsMiddleNum")]
         public ulong? VulsMiddleNum{ get; set; }
 
         /// <summary>
         /// 低危漏洞总数量。
         /// </summary>
-        [JsonProperty("VulsLowNum")]
+        [Newtonsoft.Json.JsonProperty("VulsLowNum")]
         public ulong? VulsLowNum{ get; set; }
 
         /// <summary>
         /// 风险提示总数量
         /// </summary>
-        [JsonProperty("VulsNoticeNum")]
+        [Newtonsoft.Json.JsonProperty("VulsNoticeNum")]
         public ulong? VulsNoticeNum{ get; set; }
 
         /// <summary>
         /// 记录添加时间。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 记录最近修改时间。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

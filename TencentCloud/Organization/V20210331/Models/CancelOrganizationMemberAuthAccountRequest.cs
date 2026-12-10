@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CancelOrganizationMemberAuthAccountRequest : AbstractModel
+    public class CancelOrganizationMemberAuthAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成员Uin。
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public long? MemberUin{ get; set; }
 
         /// <summary>
         /// 策略ID。可以通过[DescribeOrganizationMemberPolicies](https://cloud.tencent.com/document/product/850/82935)获取
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// 组织子账号Uin。
         /// </summary>
-        [JsonProperty("OrgSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("OrgSubAccountUin")]
         public long? OrgSubAccountUin{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommandDocument : AbstractModel
+    public class CommandDocument : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base64 编码后的执行命令。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 命令类型。取值为 SHELL、POWERSHELL、BAT 之一。
         /// </summary>
-        [JsonProperty("CommandType")]
+        [Newtonsoft.Json.JsonProperty("CommandType")]
         public string CommandType{ get; set; }
 
         /// <summary>
         /// 超时时间。单位：秒。
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// 执行路径。
         /// </summary>
-        [JsonProperty("WorkingDirectory")]
+        [Newtonsoft.Json.JsonProperty("WorkingDirectory")]
         public string WorkingDirectory{ get; set; }
 
         /// <summary>
         /// 执行用户。
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// 保存输出的 COS Bucket 链接。
         /// </summary>
-        [JsonProperty("OutputCOSBucketUrl")]
+        [Newtonsoft.Json.JsonProperty("OutputCOSBucketUrl")]
         public string OutputCOSBucketUrl{ get; set; }
 
         /// <summary>
         /// 保存输出的文件名称前缀。
         /// </summary>
-        [JsonProperty("OutputCOSKeyPrefix")]
+        [Newtonsoft.Json.JsonProperty("OutputCOSKeyPrefix")]
         public string OutputCOSKeyPrefix{ get; set; }
 
 

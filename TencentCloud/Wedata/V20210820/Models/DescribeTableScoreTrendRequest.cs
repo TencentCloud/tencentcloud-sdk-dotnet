@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTableScoreTrendRequest : AbstractModel
+    public class DescribeTableScoreTrendRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 开始时间 秒级时间戳
         /// </summary>
-        [JsonProperty("StatisticsStartDate")]
+        [Newtonsoft.Json.JsonProperty("StatisticsStartDate")]
         public long? StatisticsStartDate{ get; set; }
 
         /// <summary>
         /// 结束时间 秒级时间戳
         /// </summary>
-        [JsonProperty("StatisticsEndDate")]
+        [Newtonsoft.Json.JsonProperty("StatisticsEndDate")]
         public long? StatisticsEndDate{ get; set; }
 
         /// <summary>
         /// 表id
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 1:按全维度权重计算,2:按已配置维度权重计算,3:不按维度权重计算,默认1
         /// </summary>
-        [JsonProperty("ScoreType")]
+        [Newtonsoft.Json.JsonProperty("ScoreType")]
         public string ScoreType{ get; set; }
 
 

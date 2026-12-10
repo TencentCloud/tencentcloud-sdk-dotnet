@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrationInput : AbstractModel
+    public class MigrationInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>migration 版本号</p><p>参数格式：纯数字，14位时间格式</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>migration 版本名</p><p>入参限制：仅允许小写字母和下划线</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>migration 应用 sql 语句</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>migration 回滚 sql 语句</p>
         /// </summary>
-        [JsonProperty("Rollback")]
+        [Newtonsoft.Json.JsonProperty("Rollback")]
         public string Rollback{ get; set; }
 
 

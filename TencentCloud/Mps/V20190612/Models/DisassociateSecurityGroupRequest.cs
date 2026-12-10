@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateSecurityGroupRequest : AbstractModel
+    public class DisassociateSecurityGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体传输安全组ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 要解绑的输入输出信息列表。
         /// </summary>
-        [JsonProperty("UnattachInOutInfos")]
+        [Newtonsoft.Json.JsonProperty("UnattachInOutInfos")]
         public UnattachSecurityGroupInOutInfo[] UnattachInOutInfos{ get; set; }
 
 

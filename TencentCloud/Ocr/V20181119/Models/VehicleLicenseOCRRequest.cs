@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VehicleLicenseOCRRequest : AbstractModel
+    public class VehicleLicenseOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片的 Base64 值。要求图片经Base64编码后不超过 7M，分辨率建议500*800以上，支持PNG、JPG、JPEG、BMP格式。建议卡片部分占据图片2/3以上。
         /// 图片的 ImageUrl、ImageBase64 必须提供一个，如果都提供，只使用 ImageUrl。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// 图片的 Url 地址。要求图片经Base64编码后不超过 7M，分辨率建议500*800以上，支持PNG、JPG、JPEG、BMP格式。建议卡片部分占据图片2/3以上。图片下载时间不超过 3 秒。
         /// 建议图片存储于腾讯云，可保障更高的下载速度和稳定性。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -44,13 +42,13 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// DOUBLE 为行驶证主页正面和副页正面。
         /// 默认值为：FRONT。
         /// </summary>
-        [JsonProperty("CardSide")]
+        [Newtonsoft.Json.JsonProperty("CardSide")]
         public string CardSide{ get; set; }
 
         /// <summary>
         /// FRONT为行驶证主页正面（有红色印章的一面），BACK 为拖拉机行驶证副页正面识别
         /// </summary>
-        [JsonProperty("TractorCardSide")]
+        [Newtonsoft.Json.JsonProperty("TractorCardSide")]
         public string TractorCardSide{ get; set; }
 
 

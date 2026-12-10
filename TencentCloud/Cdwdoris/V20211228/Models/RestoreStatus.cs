@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreStatus : AbstractModel
+    public class RestoreStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 恢复任务id
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// 恢复任务标签
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 恢复任务时间戳
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// 恢复任务所在库
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 恢复任务状态
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 恢复时是否允许导入
         /// </summary>
-        [JsonProperty("AllowLoad")]
+        [Newtonsoft.Json.JsonProperty("AllowLoad")]
         public bool? AllowLoad{ get; set; }
 
         /// <summary>
         /// 副本数
         /// </summary>
-        [JsonProperty("ReplicationNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicationNum")]
         public string ReplicationNum{ get; set; }
 
         /// <summary>
         /// 副本数
         /// </summary>
-        [JsonProperty("ReplicaAllocation")]
+        [Newtonsoft.Json.JsonProperty("ReplicaAllocation")]
         public string ReplicaAllocation{ get; set; }
 
         /// <summary>
         /// 恢复对象
         /// </summary>
-        [JsonProperty("RestoreObjects")]
+        [Newtonsoft.Json.JsonProperty("RestoreObjects")]
         public string RestoreObjects{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 元数据准备时间
         /// </summary>
-        [JsonProperty("MetaPreparedTime")]
+        [Newtonsoft.Json.JsonProperty("MetaPreparedTime")]
         public string MetaPreparedTime{ get; set; }
 
         /// <summary>
         /// 快照结束时间
         /// </summary>
-        [JsonProperty("SnapshotFinishedTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotFinishedTime")]
         public string SnapshotFinishedTime{ get; set; }
 
         /// <summary>
         /// 下载结束时间
         /// </summary>
-        [JsonProperty("DownloadFinishedTime")]
+        [Newtonsoft.Json.JsonProperty("DownloadFinishedTime")]
         public string DownloadFinishedTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("FinishedTime")]
+        [Newtonsoft.Json.JsonProperty("FinishedTime")]
         public string FinishedTime{ get; set; }
 
         /// <summary>
         /// 未完成任务
         /// </summary>
-        [JsonProperty("UnfinishedTasks")]
+        [Newtonsoft.Json.JsonProperty("UnfinishedTasks")]
         public string UnfinishedTasks{ get; set; }
 
         /// <summary>
         /// 进度
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public string Progress{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("TaskErrMsg")]
+        [Newtonsoft.Json.JsonProperty("TaskErrMsg")]
         public string TaskErrMsg{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 作业超时时间
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// 是否保持源表中的副本数
         /// </summary>
-        [JsonProperty("ReserveReplica")]
+        [Newtonsoft.Json.JsonProperty("ReserveReplica")]
         public bool? ReserveReplica{ get; set; }
 
         /// <summary>
         /// 是否保持源表中的动态分区
         /// </summary>
-        [JsonProperty("ReserveDynamicPartitionEnable")]
+        [Newtonsoft.Json.JsonProperty("ReserveDynamicPartitionEnable")]
         public bool? ReserveDynamicPartitionEnable{ get; set; }
 
         /// <summary>
         /// 备份实例id
         /// </summary>
-        [JsonProperty("BackupJobId")]
+        [Newtonsoft.Json.JsonProperty("BackupJobId")]
         public long? BackupJobId{ get; set; }
 
         /// <summary>
         /// 实例对应snapshot的id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 恢复任务id
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
 

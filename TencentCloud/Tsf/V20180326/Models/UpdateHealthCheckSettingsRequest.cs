@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateHealthCheckSettingsRequest : AbstractModel
+    public class UpdateHealthCheckSettingsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>部署组ID，可通过调用<a href="https://cloud.tencent.com/document/api/649/36068">DescribeContainerGroups</a>查询已创建的部署组列表或登录控制台进行查看；也可以调用<a href="https://cloud.tencent.com/document/api/649/36075">CreateContainGroup</a>创建新的部署组。</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>是否开启健康检查</p>
         /// </summary>
-        [JsonProperty("EnableHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableHealthCheck")]
         public bool? EnableHealthCheck{ get; set; }
 
         /// <summary>
         /// <p>健康检查配置</p>
         /// </summary>
-        [JsonProperty("HealthCheckSettings")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckSettings")]
         public HealthCheckSettings HealthCheckSettings{ get; set; }
 
         /// <summary>
         /// <p>是否自动重启</p>
         /// </summary>
-        [JsonProperty("LivenessAutoRestart")]
+        [Newtonsoft.Json.JsonProperty("LivenessAutoRestart")]
         public bool? LivenessAutoRestart{ get; set; }
 
 

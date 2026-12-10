@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvailableApiInfo : AbstractModel
+    public class AvailableApiInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API ID。
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// API名称。
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// API类型。
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public string ApiType{ get; set; }
 
         /// <summary>
         /// API路径。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// API方法。
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// API是否绑定其他插件。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttachedOtherPlugin")]
+        [Newtonsoft.Json.JsonProperty("AttachedOtherPlugin")]
         public bool? AttachedOtherPlugin{ get; set; }
 
         /// <summary>
         /// API是否绑定当前插件。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsAttached")]
+        [Newtonsoft.Json.JsonProperty("IsAttached")]
         public bool? IsAttached{ get; set; }
 
 

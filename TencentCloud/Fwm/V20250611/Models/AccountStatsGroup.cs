@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountStatsGroup : AbstractModel
+    public class AccountStatsGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成员账号信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Member")]
+        [Newtonsoft.Json.JsonProperty("Member")]
         public MemberInfo Member{ get; set; }
 
         /// <summary>
         /// 该账号下所有产品待整改风险数汇总
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UntreatedRiskCount")]
+        [Newtonsoft.Json.JsonProperty("UntreatedRiskCount")]
         public long? UntreatedRiskCount{ get; set; }
 
         /// <summary>
         /// 该账号下各产品维度的风险统计列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductStats")]
+        [Newtonsoft.Json.JsonProperty("ProductStats")]
         public AccountProductDetailStats[] ProductStats{ get; set; }
 
         /// <summary>
         /// 整改率
         /// </summary>
-        [JsonProperty("RectifyRate")]
+        [Newtonsoft.Json.JsonProperty("RectifyRate")]
         public string RectifyRate{ get; set; }
 
 

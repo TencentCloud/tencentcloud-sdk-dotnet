@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChatCompletionsRequest : AbstractModel
+    public class ChatCompletionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 示例值：hunyuan-turbos-latest
         /// 各模型介绍请阅读 [产品概述](https://cloud.tencent.com/document/product/1729/104753) 中的说明。注意：不同的模型计费不同，请根据 [购买指南](https://cloud.tencent.com/document/product/1729/97731) 按需调用。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 其中，system 角色可选，如存在则必须位于列表的最开始。user（tool） 和 assistant 需交替出现（一问一答），以 user 提问开始，user（tool）提问结束，其中tool可以连续出现多次，且 Content 不能为空。Role 的顺序示例：[system（可选） user assistant user（tool tool ...） assistant user（tool tool ...） ...]。
         /// 3. Messages 中 Content 总长度不能超过模型输入长度上限（可参考 [产品概述](https://cloud.tencent.com/document/product/1729/104753) 文档），超过则会截断最前面的内容，只保留尾部内容。
         /// </summary>
-        [JsonProperty("Messages")]
+        [Newtonsoft.Json.JsonProperty("Messages")]
         public Message[] Messages{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 注意：
         /// 通过 SDK 调用时，流式和非流式调用需用**不同的方式**获取返回值，具体参考 SDK 中的注释或示例（在各语言 SDK 代码仓库的 examples/hunyuan/v20230901/ 目录中）。
         /// </summary>
-        [JsonProperty("Stream")]
+        [Newtonsoft.Json.JsonProperty("Stream")]
         public bool? Stream{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 注意：
         /// 当选择流式输出审核时，可能会出现部分内容已输出，但中间某一段响应中的 FinishReason 值为 sensitive，此时说明安全审核未通过。如果业务场景有实时文字上屏的需求，需要自行撤回已上屏的内容，并建议自定义替换为一条提示语，如 “这个问题我不方便回答，不如我们换个话题试试”，以保障终端体验。
         /// </summary>
-        [JsonProperty("StreamModeration")]
+        [Newtonsoft.Json.JsonProperty("StreamModeration")]
         public bool? StreamModeration{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 1. 影响输出文本的多样性。模型已有默认参数，不传值时使用各模型推荐值，不推荐用户修改。
         /// 2. 取值区间为 [0.0, 1.0]。取值越大，生成文本的多样性越强。
         /// </summary>
-        [JsonProperty("TopP")]
+        [Newtonsoft.Json.JsonProperty("TopP")]
         public float? TopP{ get; set; }
 
         /// <summary>
@@ -86,7 +84,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 1. 影响模型输出多样性，模型已有默认参数，不传值时使用各模型推荐值，不推荐用户修改。
         /// 2. 取值区间为 [0.0, 2.0]。较高的数值会使输出更加多样化和不可预测，而较低的数值会使其更加集中和确定。
         /// </summary>
-        [JsonProperty("Temperature")]
+        [Newtonsoft.Json.JsonProperty("Temperature")]
         public float? Temperature{ get; set; }
 
         /// <summary>
@@ -98,31 +96,31 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 4. 安全审核能力不属于功能增强范围，不受此字段影响。
         /// 5. 2025-04-20 00:00:00起，由默认开启状态转为默认关闭状态。
         /// </summary>
-        [JsonProperty("EnableEnhancement")]
+        [Newtonsoft.Json.JsonProperty("EnableEnhancement")]
         public bool? EnableEnhancement{ get; set; }
 
         /// <summary>
         /// 可调用的工具列表，仅对 hunyuan-turbos、hunyuan-t1、hunyuan-functioncall 模型生效。
         /// </summary>
-        [JsonProperty("Tools")]
+        [Newtonsoft.Json.JsonProperty("Tools")]
         public Tool[] Tools{ get; set; }
 
         /// <summary>
         /// 工具使用选项，可选值包括 none、auto、custom。说明：1. 仅对 hunyuan-turbo、hunyuan-functioncall 模型生效。2. none：不调用工具；auto：模型自行选择生成回复或调用工具；custom：强制模型调用指定的工具。3. 未设置时，默认值为auto
         /// </summary>
-        [JsonProperty("ToolChoice")]
+        [Newtonsoft.Json.JsonProperty("ToolChoice")]
         public string ToolChoice{ get; set; }
 
         /// <summary>
         /// 强制模型调用指定的工具，当参数ToolChoice为custom时，此参数为必填
         /// </summary>
-        [JsonProperty("CustomTool")]
+        [Newtonsoft.Json.JsonProperty("CustomTool")]
         public Tool CustomTool{ get; set; }
 
         /// <summary>
         /// 默认是false，在值为true且命中搜索时，接口会返回SearchInfo
         /// </summary>
-        [JsonProperty("SearchInfo")]
+        [Newtonsoft.Json.JsonProperty("SearchInfo")]
         public bool? SearchInfo{ get; set; }
 
         /// <summary>
@@ -132,13 +130,13 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 2. false：开关关闭，true：开关打开。
         /// 3. 未传值时默认开关关闭（false）。
         /// </summary>
-        [JsonProperty("Citation")]
+        [Newtonsoft.Json.JsonProperty("Citation")]
         public bool? Citation{ get; set; }
 
         /// <summary>
         /// 是否开启极速版搜索，默认false，不开启；在开启且命中搜索时，会启用极速版搜索，流式输出首字返回更快。
         /// </summary>
-        [JsonProperty("EnableSpeedSearch")]
+        [Newtonsoft.Json.JsonProperty("EnableSpeedSearch")]
         public bool? EnableSpeedSearch{ get; set; }
 
         /// <summary>
@@ -151,20 +149,20 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 4. 未传值时默认关闭。
         /// 5. 开启并搜索到对应的多媒体信息时，会输出对应的多媒体地址，可以定制个性化的图文消息。
         /// </summary>
-        [JsonProperty("EnableMultimedia")]
+        [Newtonsoft.Json.JsonProperty("EnableMultimedia")]
         public bool? EnableMultimedia{ get; set; }
 
         /// <summary>
         /// 是否开启深度研究该问题，默认是false，在值为true且命中深度研究该问题时，会返回深度研究该问题信息。
         /// </summary>
-        [JsonProperty("EnableDeepSearch")]
+        [Newtonsoft.Json.JsonProperty("EnableDeepSearch")]
         [System.Obsolete]
         public bool? EnableDeepSearch{ get; set; }
 
         /// <summary>
         /// 说明： 1. 确保模型的输出是可复现的。 2. 取值区间为非0正整数，最大值10000。 3. 非必要不建议使用，不合理的取值会影响效果。
         /// </summary>
-        [JsonProperty("Seed")]
+        [Newtonsoft.Json.JsonProperty("Seed")]
         public long? Seed{ get; set; }
 
         /// <summary>
@@ -173,7 +171,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 1. 未传值时默认关闭。
         /// 2. 开启后，将强制走AI搜索，当AI搜索结果为空时，由大模型回复兜底话术。
         /// </summary>
-        [JsonProperty("ForceSearchEnhancement")]
+        [Newtonsoft.Json.JsonProperty("ForceSearchEnhancement")]
         public bool? ForceSearchEnhancement{ get; set; }
 
         /// <summary>
@@ -186,7 +184,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 未来我们可能会修改此行为以便和 OpenAI 保持一致。
         /// 但是目前有使用该参数的情况下，开发者需要注意该参数是否会对应用造成影响，以及未来该行为调整时带来的影响。
         /// </summary>
-        [JsonProperty("Stop")]
+        [Newtonsoft.Json.JsonProperty("Stop")]
         public string[] Stop{ get; set; }
 
         /// <summary>
@@ -195,32 +193,32 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 1. 未传值时默认关闭。
         /// 2. 开启后，在返回值的最后一个包中会增加 RecommendedQuestions 字段表示推荐问答， 最多返回3条。
         /// </summary>
-        [JsonProperty("EnableRecommendedQuestions")]
+        [Newtonsoft.Json.JsonProperty("EnableRecommendedQuestions")]
         public bool? EnableRecommendedQuestions{ get; set; }
 
         /// <summary>
         /// 是否开启深度阅读，默认是false，在值为true时，会返回深度阅读的结果信息。说明:1.深度阅读需要开启插件增强,即设置EnableEnhancement为true,当设置EnableDeepRead为true时EnableEnhancement默认为true；2.目前暂时只支持单文档单轮的深度阅读；3.深度阅读功能的文件上传可以使用FilesUploads接口，具体参数详见FilesUploads接口文档
         /// </summary>
-        [JsonProperty("EnableDeepRead")]
+        [Newtonsoft.Json.JsonProperty("EnableDeepRead")]
         [System.Obsolete]
         public bool? EnableDeepRead{ get; set; }
 
         /// <summary>
         /// 知识注入相关的参数信息
         /// </summary>
-        [JsonProperty("WebSearchOptions")]
+        [Newtonsoft.Json.JsonProperty("WebSearchOptions")]
         public WebSearchOptions WebSearchOptions{ get; set; }
 
         /// <summary>
         /// 用户传入Topic
         /// </summary>
-        [JsonProperty("TopicChoice")]
+        [Newtonsoft.Json.JsonProperty("TopicChoice")]
         public string TopicChoice{ get; set; }
 
         /// <summary>
         /// 模型思维链开关 说明： 1. 未传值时默认开启，打开模型思维链推理能力。 2. 关闭后，关闭模型思维链推理能力。  开关当前仅对hunyuan-a13b模型生效 示例值：ture
         /// </summary>
-        [JsonProperty("EnableThinking")]
+        [Newtonsoft.Json.JsonProperty("EnableThinking")]
         public bool? EnableThinking{ get; set; }
 
 

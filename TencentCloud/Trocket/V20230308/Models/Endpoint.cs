@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Endpoint : AbstractModel
+    public class Endpoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 
         /// - INTERNAL：支撑网
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// CLOSE 关闭，
         /// PROCESSING 操作中，
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -51,49 +49,49 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// POSTPAID 按量付费
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 接入点地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndpointUrl")]
+        [Newtonsoft.Json.JsonProperty("EndpointUrl")]
         public string EndpointUrl{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 公网带宽，Mbps为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// 公网放通规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpRules")]
+        [Newtonsoft.Json.JsonProperty("IpRules")]
         public IpRule[] IpRules{ get; set; }
 
         /// <summary>
         /// 公网是否按流量计费
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BillingFlow")]
+        [Newtonsoft.Json.JsonProperty("BillingFlow")]
         public bool? BillingFlow{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAccessKeyRemarkRequest : AbstractModel
+    public class UpdateAccessKeyRemarkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// 源IP 名称
         /// </summary>
-        [JsonProperty("SourceIPList")]
+        [Newtonsoft.Json.JsonProperty("SourceIPList")]
         public string[] SourceIPList{ get; set; }
 
         /// <summary>
         /// ak名称
         /// </summary>
-        [JsonProperty("AccessKeyList")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyList")]
         public string[] AccessKeyList{ get; set; }
 
         /// <summary>
         /// 源IP的ID
         /// </summary>
-        [JsonProperty("SourceIPIDList")]
+        [Newtonsoft.Json.JsonProperty("SourceIPIDList")]
         public ulong?[] SourceIPIDList{ get; set; }
 
         /// <summary>
         /// AK的ID
         /// </summary>
-        [JsonProperty("AccessKeyIDList")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyIDList")]
         public ulong?[] AccessKeyIDList{ get; set; }
 
 

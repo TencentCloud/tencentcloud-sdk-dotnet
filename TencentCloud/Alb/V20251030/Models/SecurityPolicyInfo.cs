@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityPolicyInfo : AbstractModel
+    public class SecurityPolicyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,43 +31,43 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// 请调用 DescribeSecurityPolicyCapabilities 接口获取支持的加密套件列表。
         /// </summary>
-        [JsonProperty("Ciphers")]
+        [Newtonsoft.Json.JsonProperty("Ciphers")]
         public string[] Ciphers{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 安全策略 ID，格式为 tls- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("SecurityPolicyId")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyId")]
         public string SecurityPolicyId{ get; set; }
 
         /// <summary>
         /// 安全策略名称。长度为2~128个英文或中文字符，必须以字母或中文开头，可包含数字、半角句号（.）、下划线（_）和短划线（-）。
         /// </summary>
-        [JsonProperty("SecurityPolicyName")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyName")]
         public string SecurityPolicyName{ get; set; }
 
         /// <summary>
         /// 安全策略状态。当前接口最常返回 Active，表示安全策略处于可用状态。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 支持的 TLS 协议版本列表。可选值包括：TLSv1.0、TLSv1.1、TLSv1.2、TLSv1.3。
         /// </summary>
-        [JsonProperty("TLSVersions")]
+        [Newtonsoft.Json.JsonProperty("TLSVersions")]
         public string[] TLSVersions{ get; set; }
 
         /// <summary>
         /// 标签信息。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
 

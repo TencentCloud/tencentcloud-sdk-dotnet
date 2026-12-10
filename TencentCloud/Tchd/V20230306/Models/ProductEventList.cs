@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tchd.V20230306.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductEventList : AbstractModel
+    public class ProductEventList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件详情列表
         /// </summary>
-        [JsonProperty("EventList")]
+        [Newtonsoft.Json.JsonProperty("EventList")]
         public EventDetail[] EventList{ get; set; }
 
 

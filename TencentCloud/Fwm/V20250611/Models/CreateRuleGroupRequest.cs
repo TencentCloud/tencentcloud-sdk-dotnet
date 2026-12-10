@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRuleGroupRequest : AbstractModel
+    public class CreateRuleGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则组名称，不可为空，最长50字符（按字符数计，中文按1个字符计）</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>规则组归属产品。enterprise_sg-企业安全组，cfw_vpc_acl-VPC边界防火墙，cfw_nat_acl-NAT边界防火墙，cfw_edge_acl-互联网边界防火墙。必填，不接受 all</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

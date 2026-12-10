@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceRackOn : AbstractModel
+    public class DeviceRackOn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备sn
         /// </summary>
-        [JsonProperty("DeviceSn")]
+        [Newtonsoft.Json.JsonProperty("DeviceSn")]
         public string DeviceSn{ get; set; }
 
         /// <summary>
         /// 目标机架
         /// </summary>
-        [JsonProperty("DstRackName")]
+        [Newtonsoft.Json.JsonProperty("DstRackName")]
         public string DstRackName{ get; set; }
 
         /// <summary>
         /// 目标机位,服务器必传,网络设备不用传
         /// </summary>
-        [JsonProperty("DstPositionCode")]
+        [Newtonsoft.Json.JsonProperty("DstPositionCode")]
         public string DstPositionCode{ get; set; }
 
         /// <summary>
         /// 设备ip
         /// </summary>
-        [JsonProperty("DstIp")]
+        [Newtonsoft.Json.JsonProperty("DstIp")]
         public string DstIp{ get; set; }
 
 

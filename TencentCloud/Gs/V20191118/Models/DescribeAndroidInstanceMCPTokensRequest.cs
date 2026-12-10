@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAndroidInstanceMCPTokensRequest : AbstractModel
+    public class DescribeAndroidInstanceMCPTokensRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>偏移量，默认为 0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>本次请求单次返回数据条数，用于分页控制</p><p>取值范围：[0, 100]</p><p>默认值：10</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

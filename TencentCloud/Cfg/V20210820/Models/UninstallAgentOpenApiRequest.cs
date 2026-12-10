@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UninstallAgentOpenApiRequest : AbstractModel
+    public class UninstallAgentOpenApiRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>1: CVM<br>2: TKE</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
         /// <p>需要卸载的instance_id</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

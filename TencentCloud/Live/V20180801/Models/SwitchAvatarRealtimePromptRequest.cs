@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchAvatarRealtimePromptRequest : AbstractModel
+    public class SwitchAvatarRealtimePromptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>通道ID，通常是待编辑的直播流的源ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// <p>动作类型</p><p>枚举值：</p><ul><li>switch： 切换</li><li>remove： 删除</li></ul>
         /// </summary>
-        [JsonProperty("OpType")]
+        [Newtonsoft.Json.JsonProperty("OpType")]
         public string OpType{ get; set; }
 
         /// <summary>
         /// <p>切换动作的具体参数</p>
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public LiveAvatarMaterials[] Images{ get; set; }
 
 

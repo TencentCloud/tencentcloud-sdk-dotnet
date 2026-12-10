@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceDownloadLogInfo : AbstractModel
+    public class InstanceDownloadLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件URL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
 

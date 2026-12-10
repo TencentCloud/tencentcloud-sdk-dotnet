@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomWhiteRule : AbstractModel
+    public class CustomWhiteRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义规则的目的地址。SrcIP、DstIP 至少一项必须是具体 IP；本字段仅在 SrcIP 为具体 IP 时可省略或使用与 SrcIP 同版本的通配网段。两项均为具体 IP 时，源 IPv6、目的 IPv4 会被拒绝，源 IPv4、目的 IPv6 当前不受该版本检查限制。私网 IPv4 和任意 IPv6 直接通过资产判定，公网 IPv4 必须存在于当前账号 cfw_public_ip；是否要求通过资产判定由两侧地址与实际 FwType 联动决定。
         /// </summary>
-        [JsonProperty("DstIP")]
+        [Newtonsoft.Json.JsonProperty("DstIP")]
         public string DstIP{ get; set; }
 
         /// <summary>
         /// 自定义规则关联的入侵防御规则 ID。调用 DescribeIpsRuleListNew，传目标规则的查询条件，仅使用 Data[].RuleID；该值必须可转换为整数且对应现有入侵防御规则。
         /// </summary>
-        [JsonProperty("IdsRuleId")]
+        [Newtonsoft.Json.JsonProperty("IdsRuleId")]
         public string IdsRuleId{ get; set; }
 
         /// <summary>
         /// 自定义规则名称；处理器不对内容做额外校验。
         /// </summary>
-        [JsonProperty("IdsRuleName")]
+        [Newtonsoft.Json.JsonProperty("IdsRuleName")]
         public string IdsRuleName{ get; set; }
 
         /// <summary>
         /// 自定义规则的源地址。SrcIP、DstIP 至少一项必须是具体 IP；本字段仅在 DstIP 为具体 IP 时可省略或使用与 DstIP 同版本的通配网段。两项均为具体 IP 时，源 IPv6、目的 IPv4 会被拒绝，源 IPv4、目的 IPv6 当前不受该版本检查限制。私网 IPv4 和任意 IPv6 直接通过资产判定，公网 IPv4 必须存在于当前账号 cfw_public_ip；是否要求通过资产判定由两侧地址与实际 FwType 联动决定。
         /// </summary>
-        [JsonProperty("SrcIP")]
+        [Newtonsoft.Json.JsonProperty("SrcIP")]
         public string SrcIP{ get; set; }
 
 

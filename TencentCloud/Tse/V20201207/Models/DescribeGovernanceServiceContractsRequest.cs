@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGovernanceServiceContractsRequest : AbstractModel
+    public class DescribeGovernanceServiceContractsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 北极星引擎实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 分页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 服务名
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// 契约名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 契约版本
         /// </summary>
-        [JsonProperty("ContractVersion")]
+        [Newtonsoft.Json.JsonProperty("ContractVersion")]
         public string ContractVersion{ get; set; }
 
         /// <summary>
         /// 契约协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 是否只展示基本信息
         /// </summary>
-        [JsonProperty("Brief")]
+        [Newtonsoft.Json.JsonProperty("Brief")]
         public bool? Brief{ get; set; }
 
 

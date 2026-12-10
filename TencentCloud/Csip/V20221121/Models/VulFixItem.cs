@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixItem : AbstractModel
+    public class VulFixItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要修复的主机实例ID列表<br>入参限制：单项最多1000个实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>漏洞ID，VulId和KBId二选一</p>
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public long? VulId{ get; set; }
 
         /// <summary>
         /// <p>KB补丁ID，VulId和KBId二选一</p>
         /// </summary>
-        [JsonProperty("KBId")]
+        [Newtonsoft.Json.JsonProperty("KBId")]
         public long? KBId{ get; set; }
 
 

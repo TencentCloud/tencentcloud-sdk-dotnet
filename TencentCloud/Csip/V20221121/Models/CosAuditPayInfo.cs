@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAuditPayInfo : AbstractModel
+    public class CosAuditPayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>APPID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>订单状态 0未购买 1正常，2隔离，3销毁，6试用中，7到期</p>
         /// </summary>
-        [JsonProperty("OrderStatus")]
+        [Newtonsoft.Json.JsonProperty("OrderStatus")]
         public ulong? OrderStatus{ get; set; }
 
         /// <summary>
         /// <p>已购对象存储数量</p>
         /// </summary>
-        [JsonProperty("BucketNum")]
+        [Newtonsoft.Json.JsonProperty("BucketNum")]
         public ulong? BucketNum{ get; set; }
 
         /// <summary>
         /// <p>支付模式，0-后付费 1-预付费</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// <p>是否单独购买，1-单独购买，2-被其它账号共享</p>
         /// </summary>
-        [JsonProperty("IsSelfBuy")]
+        [Newtonsoft.Json.JsonProperty("IsSelfBuy")]
         public ulong? IsSelfBuy{ get; set; }
 
         /// <summary>
         /// <p>订单开始时间</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// <p>订单到期时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>0-用户未设置,1-用户设置自动续费,2-用户设置不自动续费</p>
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public ulong? AutoRenew{ get; set; }
 
         /// <summary>
         /// <p>订单时长</p>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         /// <p>时长单位</p>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// <p>资源id</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>公测结束时间</p>
         /// </summary>
-        [JsonProperty("BetaEndTime")]
+        [Newtonsoft.Json.JsonProperty("BetaEndTime")]
         public string BetaEndTime{ get; set; }
 
         /// <summary>
         /// <p>系统当前时间</p>
         /// </summary>
-        [JsonProperty("TimeNow")]
+        [Newtonsoft.Json.JsonProperty("TimeNow")]
         public string TimeNow{ get; set; }
 
         /// <summary>
         /// <p>是否分享给其它账号，1-是，2-否</p>
         /// </summary>
-        [JsonProperty("IsShareToOther")]
+        [Newtonsoft.Json.JsonProperty("IsShareToOther")]
         public ulong? IsShareToOther{ get; set; }
 
         /// <summary>
         /// <p>uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>昵称</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>共享的bucketIdSet</p>
         /// </summary>
-        [JsonProperty("BindBucket")]
+        [Newtonsoft.Json.JsonProperty("BindBucket")]
         public CosBucketId[] BindBucket{ get; set; }
 
         /// <summary>
         /// <p>共享的appid</p>
         /// </summary>
-        [JsonProperty("SharedAppIdSet")]
+        [Newtonsoft.Json.JsonProperty("SharedAppIdSet")]
         public ulong?[] SharedAppIdSet{ get; set; }
 
         /// <summary>
         /// <p>是否已经开启后付费</p>
         /// </summary>
-        [JsonProperty("PostPayStatus")]
+        [Newtonsoft.Json.JsonProperty("PostPayStatus")]
         public ulong? PostPayStatus{ get; set; }
 
         /// <summary>
         /// <p>0：未做过试用期试用   1 ：做过试用期试用</p>
         /// </summary>
-        [JsonProperty("IsTestUser")]
+        [Newtonsoft.Json.JsonProperty("IsTestUser")]
         public ulong? IsTestUser{ get; set; }
 
         /// <summary>
         /// <p>剩余可用数</p>
         /// </summary>
-        [JsonProperty("AvailableBucketNum")]
+        [Newtonsoft.Json.JsonProperty("AvailableBucketNum")]
         public ulong? AvailableBucketNum{ get; set; }
 
         /// <summary>
         /// <p>已开启的监测存储桶数</p>
         /// </summary>
-        [JsonProperty("MonitorBucketNum")]
+        [Newtonsoft.Json.JsonProperty("MonitorBucketNum")]
         public ulong? MonitorBucketNum{ get; set; }
 
         /// <summary>
         /// <p>总的存储桶数</p>
         /// </summary>
-        [JsonProperty("TotalBucketNum")]
+        [Newtonsoft.Json.JsonProperty("TotalBucketNum")]
         public ulong? TotalBucketNum{ get; set; }
 
         /// <summary>
         /// <p>后付费产品开关状态</p>
         /// </summary>
-        [JsonProperty("PostProductStatusList")]
+        [Newtonsoft.Json.JsonProperty("PostProductStatusList")]
         public ulong?[] PostProductStatusList{ get; set; }
 
         /// <summary>
         /// <p>后付费产品购买状态</p>
         /// </summary>
-        [JsonProperty("PostProductBuyStatusList")]
+        [Newtonsoft.Json.JsonProperty("PostProductBuyStatusList")]
         public ulong?[] PostProductBuyStatusList{ get; set; }
 
         /// <summary>
         /// <p>新后付费资源id</p>
         /// </summary>
-        [JsonProperty("NewPostPayResourceId")]
+        [Newtonsoft.Json.JsonProperty("NewPostPayResourceId")]
         public string NewPostPayResourceId{ get; set; }
 
 

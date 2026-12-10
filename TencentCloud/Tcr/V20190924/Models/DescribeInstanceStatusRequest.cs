@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceStatusRequest : AbstractModel
+    public class DescribeInstanceStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID的数组
         /// </summary>
-        [JsonProperty("RegistryIds")]
+        [Newtonsoft.Json.JsonProperty("RegistryIds")]
         public string[] RegistryIds{ get; set; }
 
 

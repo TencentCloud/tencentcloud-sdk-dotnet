@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IsolateDBInstancesRequest : AbstractModel
+    public class IsolateDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID集合。可通过<a href="https://cloud.tencent.com/document/api/409/16773">DescribeDBInstances</a>接口获取。注意：不推荐同时隔离多个实例。建议每次操作仅传入单个实例ID。</p>
         /// </summary>
-        [JsonProperty("DBInstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceIdSet")]
         public string[] DBInstanceIdSet{ get; set; }
 
 

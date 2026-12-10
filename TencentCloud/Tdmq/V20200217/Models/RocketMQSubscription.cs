@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQSubscription : AbstractModel
+    public class RocketMQSubscription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主题名称
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
@@ -41,28 +39,28 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// DeadLetter 死信
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 分区数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PartitionNum")]
+        [Newtonsoft.Json.JsonProperty("PartitionNum")]
         public long? PartitionNum{ get; set; }
 
         /// <summary>
         /// 过滤模式，TAG，SQL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpressionType")]
+        [Newtonsoft.Json.JsonProperty("ExpressionType")]
         public string ExpressionType{ get; set; }
 
         /// <summary>
         /// 过滤表达式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubString")]
+        [Newtonsoft.Json.JsonProperty("SubString")]
         public string SubString{ get; set; }
 
         /// <summary>
@@ -72,35 +70,35 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 2，未知
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 消费堆积数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumerLag")]
+        [Newtonsoft.Json.JsonProperty("ConsumerLag")]
         public long? ConsumerLag{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 消费组名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// 是否在线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsOnline")]
+        [Newtonsoft.Json.JsonProperty("IsOnline")]
         public bool? IsOnline{ get; set; }
 
         /// <summary>
@@ -109,42 +107,42 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 1: 集群消费
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumeType")]
+        [Newtonsoft.Json.JsonProperty("ConsumeType")]
         public long? ConsumeType{ get; set; }
 
         /// <summary>
         /// 订阅一致性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Consistency")]
+        [Newtonsoft.Json.JsonProperty("Consistency")]
         public long? Consistency{ get; set; }
 
         /// <summary>
         /// 最后消费进度更新时间，秒为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public long? LastUpdateTime{ get; set; }
 
         /// <summary>
         /// 最大重试次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxRetryTimes")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryTimes")]
         public long? MaxRetryTimes{ get; set; }
 
         /// <summary>
         /// 协议类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientProtocol")]
+        [Newtonsoft.Json.JsonProperty("ClientProtocol")]
         public string ClientProtocol{ get; set; }
 
         /// <summary>
         /// 客户端订阅详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientSubscriptionInfos")]
+        [Newtonsoft.Json.JsonProperty("ClientSubscriptionInfos")]
         public ClientSubscriptionInfo[] ClientSubscriptionInfos{ get; set; }
 
 

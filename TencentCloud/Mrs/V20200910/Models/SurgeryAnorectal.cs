@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SurgeryAnorectal : AbstractModel
+    public class SurgeryAnorectal : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 肛门直肠总体描述
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public KeyValueItem Text{ get; set; }
 
         /// <summary>
         /// 直肠指检
         /// </summary>
-        [JsonProperty("DigitalRectalExamination")]
+        [Newtonsoft.Json.JsonProperty("DigitalRectalExamination")]
         public KeyValueItem DigitalRectalExamination{ get; set; }
 
         /// <summary>
         /// 痔疮
         /// </summary>
-        [JsonProperty("Hemorrhoid")]
+        [Newtonsoft.Json.JsonProperty("Hemorrhoid")]
         public KeyValueItem Hemorrhoid{ get; set; }
 
 

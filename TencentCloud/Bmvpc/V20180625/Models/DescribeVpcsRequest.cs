@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcsRequest : AbstractModel
+    public class DescribeVpcsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC实例ID。形如：vpc-f49l6u0z。每次请求的实例的上限为100。参数不支持同时指定VpcIds和Filters。
         /// </summary>
-        [JsonProperty("VpcIds")]
+        [Newtonsoft.Json.JsonProperty("VpcIds")]
         public string[] VpcIds{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Bmvpc.V20180625.Models
         /// state - String - （过滤条件）VPC状态。(pending | available).
         /// zone -  String - （过滤条件）VPC的可用区。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 初始行的偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页行数，默认为20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

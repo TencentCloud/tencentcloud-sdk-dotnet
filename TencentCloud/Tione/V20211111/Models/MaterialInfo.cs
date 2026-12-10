@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaterialInfo : AbstractModel
+    public class MaterialInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// Cos存储信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosPathInfo")]
+        [Newtonsoft.Json.JsonProperty("CosPathInfo")]
         public CosPathInfo CosPathInfo{ get; set; }
 
         /// <summary>
         /// 物料名，支持Code、Model
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaterialName")]
+        [Newtonsoft.Json.JsonProperty("MaterialName")]
         public string MaterialName{ get; set; }
 
         /// <summary>
         /// 物料类型，支持PreSet(预置)、 Custom(自定义)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaterialType")]
+        [Newtonsoft.Json.JsonProperty("MaterialType")]
         public string MaterialType{ get; set; }
 
         /// <summary>
         /// 训练任务挂载路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MountPath")]
+        [Newtonsoft.Json.JsonProperty("MountPath")]
         public string MountPath{ get; set; }
 
 

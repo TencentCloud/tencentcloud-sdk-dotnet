@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopCasterPgmRequest : AbstractModel
+    public class StopCasterPgmRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导播台ID。
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public ulong? CasterId{ get; set; }
 
 

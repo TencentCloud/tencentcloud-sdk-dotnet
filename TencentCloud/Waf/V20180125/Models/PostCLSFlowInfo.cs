@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PostCLSFlowInfo : AbstractModel
+    public class PostCLSFlowInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>投递流唯一ID</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
         /// <summary>
         /// <p>1-访问日志 2-攻击日志</p>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public long? LogType{ get; set; }
 
         /// <summary>
         /// <p>状态 0-为关闭 1-为启用</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>CLS所在区域</p>
         /// </summary>
-        [JsonProperty("CLSRegion")]
+        [Newtonsoft.Json.JsonProperty("CLSRegion")]
         public string CLSRegion{ get; set; }
 
         /// <summary>
         /// <p>CLS日志集合名称</p>
         /// </summary>
-        [JsonProperty("LogsetName")]
+        [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
         /// <summary>
         /// <p>CLS日志集合ID</p>
         /// </summary>
-        [JsonProperty("LogsetID")]
+        [Newtonsoft.Json.JsonProperty("LogsetID")]
         public string LogsetID{ get; set; }
 
         /// <summary>
         /// <p>CLS日志主题名称</p>
         /// </summary>
-        [JsonProperty("LogTopicName")]
+        [Newtonsoft.Json.JsonProperty("LogTopicName")]
         public string LogTopicName{ get; set; }
 
         /// <summary>
         /// <p>CLS日志集合ID</p>
         /// </summary>
-        [JsonProperty("LogTopicID")]
+        [Newtonsoft.Json.JsonProperty("LogTopicID")]
         public string LogTopicID{ get; set; }
 
         /// <summary>
         /// <p>写配置</p>
         /// </summary>
-        [JsonProperty("WriteConfig")]
+        [Newtonsoft.Json.JsonProperty("WriteConfig")]
         public FieldWriteConfig WriteConfig{ get; set; }
 
 

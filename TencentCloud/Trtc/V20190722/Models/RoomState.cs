@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoomState : AbstractModel
+    public class RoomState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通话ID（唯一标识一次通话）
         /// </summary>
-        [JsonProperty("CommId")]
+        [Newtonsoft.Json.JsonProperty("CommId")]
         public string CommId{ get; set; }
 
         /// <summary>
         /// 房间号
         /// </summary>
-        [JsonProperty("RoomString")]
+        [Newtonsoft.Json.JsonProperty("RoomString")]
         public string RoomString{ get; set; }
 
         /// <summary>
         /// 房间创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 房间销毁时间
         /// </summary>
-        [JsonProperty("DestroyTime")]
+        [Newtonsoft.Json.JsonProperty("DestroyTime")]
         public ulong? DestroyTime{ get; set; }
 
         /// <summary>
         /// 房间是否已经结束
         /// </summary>
-        [JsonProperty("IsFinished")]
+        [Newtonsoft.Json.JsonProperty("IsFinished")]
         public bool? IsFinished{ get; set; }
 
         /// <summary>
         /// 房间创建者Id
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

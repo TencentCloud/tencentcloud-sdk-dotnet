@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadConfirmLetterRequest : AbstractModel
+    public class UploadConfirmLetterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书ID
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// base64编码后的证书确认函文件，格式应为jpg、jpeg、png、pdf，大小应在1kb与1.4M之间。
         /// </summary>
-        [JsonProperty("ConfirmLetter")]
+        [Newtonsoft.Json.JsonProperty("ConfirmLetter")]
         public string ConfirmLetter{ get; set; }
 
 

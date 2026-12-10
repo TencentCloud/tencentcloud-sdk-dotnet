@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PullSmsReplyStatusRequest : AbstractModel
+    public class PullSmsReplyStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 拉取最大条数，最多100条。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 短信 SdkAppId 在 [短信控制台](https://console.cloud.tencent.com/smsv2/app-manage) 添加应用后生成的实际 SdkAppId，例如1400006666。
         /// </summary>
-        [JsonProperty("SmsSdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SmsSdkAppId")]
         public string SmsSdkAppId{ get; set; }
 
 

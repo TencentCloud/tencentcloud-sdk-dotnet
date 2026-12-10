@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NumOrPercent : AbstractModel
+    public class NumOrPercent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Num,Percent ,分别表示数量和百分比，默认为 Num
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 数值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
 

@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayCanaryRule : AbstractModel
+    public class CloudNativeAPIGatewayCanaryRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 优先级，值范围为 0 到 100；值越大，优先级越高；不同规则间优先级不可重复
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 是否启用规则
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 参数匹配条件
         /// </summary>
-        [JsonProperty("ConditionList")]
+        [Newtonsoft.Json.JsonProperty("ConditionList")]
         public CloudNativeAPIGatewayCanaryRuleCondition[] ConditionList{ get; set; }
 
         /// <summary>
         /// 服务的流量百分比配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BalancedServiceList")]
+        [Newtonsoft.Json.JsonProperty("BalancedServiceList")]
         public CloudNativeAPIGatewayBalancedService[] BalancedServiceList{ get; set; }
 
         /// <summary>
         /// 归属服务 ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 归属服务名称
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 灰度规则类别
         /// Standard｜Lane
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// 全链路灰度策略多个条件之间的匹配方式，与AND，或OR
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
         /// <summary>
         /// 泳道组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 泳道组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 泳道ID
         /// </summary>
-        [JsonProperty("LaneId")]
+        [Newtonsoft.Json.JsonProperty("LaneId")]
         public string LaneId{ get; set; }
 
         /// <summary>
         /// 泳道名称
         /// </summary>
-        [JsonProperty("LaneName")]
+        [Newtonsoft.Json.JsonProperty("LaneName")]
         public string LaneName{ get; set; }
 
         /// <summary>
         /// 泳道匹配规则：严格STRICT｜宽松PERMISSIVE
         /// </summary>
-        [JsonProperty("MatchMode")]
+        [Newtonsoft.Json.JsonProperty("MatchMode")]
         public string MatchMode{ get; set; }
 
         /// <summary>
         /// 泳道标签
         /// </summary>
-        [JsonProperty("LaneTag")]
+        [Newtonsoft.Json.JsonProperty("LaneTag")]
         public string LaneTag{ get; set; }
 
 

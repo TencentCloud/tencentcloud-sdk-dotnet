@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordStatistic : AbstractModel
+    public class RecordStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间戳
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public long? Time{ get; set; }
 
         /// <summary>
         /// 统计结果
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public RecordStatisticValue Value{ get; set; }
 
 

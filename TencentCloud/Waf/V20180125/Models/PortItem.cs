@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PortItem : AbstractModel
+    public class PortItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听端口配置
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 与Port一一对应，表示端口对应的协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 与Port一一对应,  表示回源端口
         /// </summary>
-        [JsonProperty("UpstreamPort")]
+        [Newtonsoft.Json.JsonProperty("UpstreamPort")]
         public string UpstreamPort{ get; set; }
 
         /// <summary>
         /// 与Port一一对应,  表示回源协议
         /// </summary>
-        [JsonProperty("UpstreamProtocol")]
+        [Newtonsoft.Json.JsonProperty("UpstreamProtocol")]
         public string UpstreamProtocol{ get; set; }
 
         /// <summary>
         /// Nginx的服务器ID,新增域名时填"0"
         /// </summary>
-        [JsonProperty("NginxServerId")]
+        [Newtonsoft.Json.JsonProperty("NginxServerId")]
         public string NginxServerId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClawAgentLongMemoryConfig : AbstractModel
+    public class ClawAgentLongMemoryConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启长期记忆</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

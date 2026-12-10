@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Drm.V20181115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLicenseResponse : AbstractModel
+    public class CreateLicenseResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base64 编码的许可证二进制数据。
         /// </summary>
-        [JsonProperty("License")]
+        [Newtonsoft.Json.JsonProperty("License")]
         public string License{ get; set; }
 
         /// <summary>
         /// 加密内容的内容ID
         /// </summary>
-        [JsonProperty("ContentId")]
+        [Newtonsoft.Json.JsonProperty("ContentId")]
         public string ContentId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

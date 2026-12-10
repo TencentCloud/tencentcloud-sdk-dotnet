@@ -17,66 +17,70 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareDetailInfo : AbstractModel
+    public class CompareDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据不一致的表详情</p>
         /// </summary>
-        [JsonProperty("Difference")]
+        [Newtonsoft.Json.JsonProperty("Difference")]
         public DifferenceDetail Difference{ get; set; }
 
         /// <summary>
         /// <p>跳过校验的表详情</p>
         /// </summary>
-        [JsonProperty("Skipped")]
+        [Newtonsoft.Json.JsonProperty("Skipped")]
         public SkippedDetail Skipped{ get; set; }
 
         /// <summary>
         /// <p>数据库不一致的详情，mongodb业务用到</p>
         /// </summary>
-        [JsonProperty("DifferenceAdvancedObjects")]
+        [Newtonsoft.Json.JsonProperty("DifferenceAdvancedObjects")]
         public DifferenceAdvancedObjectsDetail DifferenceAdvancedObjects{ get; set; }
 
         /// <summary>
         /// <p>数据不一致的详情，mongodb业务用到</p>
         /// </summary>
-        [JsonProperty("DifferenceData")]
+        [Newtonsoft.Json.JsonProperty("DifferenceData")]
         public DifferenceDataDetail DifferenceData{ get; set; }
 
         /// <summary>
         /// <p>数据行不一致的详情，mongodb业务用到</p>
         /// </summary>
-        [JsonProperty("DifferenceRow")]
+        [Newtonsoft.Json.JsonProperty("DifferenceRow")]
         public DifferenceRowDetail DifferenceRow{ get; set; }
 
         /// <summary>
         /// <p>表结构不一致详情，pg用</p>
         /// </summary>
-        [JsonProperty("DifferenceSchema")]
+        [Newtonsoft.Json.JsonProperty("DifferenceSchema")]
         public DifferenceSchemaDetail DifferenceSchema{ get; set; }
 
         /// <summary>
         /// <p>对象owner不一致详情，pg用</p>
         /// </summary>
-        [JsonProperty("DifferenceOwner")]
+        [Newtonsoft.Json.JsonProperty("DifferenceOwner")]
         public DifferenceOwnerDetail DifferenceOwner{ get; set; }
 
         /// <summary>
         /// <p>全量阶段表的校验进度。该字段后续逐步取代Difference</p>
         /// </summary>
-        [JsonProperty("FullProgress")]
+        [Newtonsoft.Json.JsonProperty("FullProgress")]
         public CompareTableInfo FullProgress{ get; set; }
 
         /// <summary>
         /// <p>增量阶段表的校验进度</p>
         /// </summary>
-        [JsonProperty("IncDifference")]
+        [Newtonsoft.Json.JsonProperty("IncDifference")]
         public CompareTableInfo IncDifference{ get; set; }
+
+        /// <summary>
+        /// <p>增量阶段同步中表的信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InFlight")]
+        public CompareTableInfo InFlight{ get; set; }
 
 
         /// <summary>
@@ -93,6 +97,7 @@ namespace TencentCloud.Dts.V20211206.Models
             this.SetParamObj(map, prefix + "DifferenceOwner.", this.DifferenceOwner);
             this.SetParamObj(map, prefix + "FullProgress.", this.FullProgress);
             this.SetParamObj(map, prefix + "IncDifference.", this.IncDifference);
+            this.SetParamObj(map, prefix + "InFlight.", this.InFlight);
         }
     }
 }

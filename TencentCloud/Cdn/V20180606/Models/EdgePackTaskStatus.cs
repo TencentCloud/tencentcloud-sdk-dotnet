@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgePackTaskStatus : AbstractModel
+    public class EdgePackTaskStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// APK 名称
         /// </summary>
-        [JsonProperty("Apk")]
+        [Newtonsoft.Json.JsonProperty("Apk")]
         public string Apk{ get; set; }
 
         /// <summary>
         /// 输出目录
         /// </summary>
-        [JsonProperty("DstDir")]
+        [Newtonsoft.Json.JsonProperty("DstDir")]
         public string DstDir{ get; set; }
 
         /// <summary>
         /// 上传时间
         /// </summary>
-        [JsonProperty("UploadTime")]
+        [Newtonsoft.Json.JsonProperty("UploadTime")]
         public string UploadTime{ get; set; }
 
         /// <summary>
@@ -49,19 +47,19 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// done: 处理完成
         /// failed: 处理失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 上传目录
         /// </summary>
-        [JsonProperty("SrcDir")]
+        [Newtonsoft.Json.JsonProperty("SrcDir")]
         public string[] SrcDir{ get; set; }
 
         /// <summary>
         /// 失败任务状态详情
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
 

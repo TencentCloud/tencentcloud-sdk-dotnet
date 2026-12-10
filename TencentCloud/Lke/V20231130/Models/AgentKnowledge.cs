@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentKnowledge : AbstractModel
+    public class AgentKnowledge : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 知识库id
         /// </summary>
-        [JsonProperty("KnowledgeBizId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBizId")]
         public string KnowledgeBizId{ get; set; }
 
         /// <summary>
         /// 0-应用内知识库
         /// 1-共享知识库
         /// </summary>
-        [JsonProperty("KnowledgeType")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeType")]
         public long? KnowledgeType{ get; set; }
 
         /// <summary>
@@ -42,26 +40,26 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 1-按文档和问答
         /// 2-按标签
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public long? Filter{ get; set; }
 
         /// <summary>
         /// 文档id
         /// </summary>
-        [JsonProperty("DocBizIds")]
+        [Newtonsoft.Json.JsonProperty("DocBizIds")]
         public string[] DocBizIds{ get; set; }
 
         /// <summary>
         /// true:包含所有问答
         /// false:不包含问答
         /// </summary>
-        [JsonProperty("AllQa")]
+        [Newtonsoft.Json.JsonProperty("AllQa")]
         public bool? AllQa{ get; set; }
 
         /// <summary>
         /// 文档标签过滤器
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public AgentKnowledgeFilterTag Tag{ get; set; }
 
 

@@ -17,151 +17,149 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SLInstanceInfo : AbstractModel
+    public class SLInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例字符串ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群实例数字ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 状态描述
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 健康状态
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public string HealthStatus{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 地域ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// 主可用区ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// 主可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 用户APPID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 主可用区私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public ulong? VpcId{ get; set; }
 
         /// <summary>
         /// 主可用区私有网络名
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 主可用区子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public ulong? SubnetId{ get; set; }
 
         /// <summary>
         /// 主可用区子网名
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// 状态码
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// 集群计费类型。0表示按量计费，1表示包年包月
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 多可用区信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneSettings")]
+        [Newtonsoft.Json.JsonProperty("ZoneSettings")]
         public ZoneSetting[] ZoneSettings{ get; set; }
 
         /// <summary>
         /// 实例标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 自动续费标记， 0：表示通知即将过期，但不自动续费 1：表示通知即将过期，而且自动续费 2：表示不通知即将过期，也不自动续费，若业务无续费概念，设置为0
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 隔离时间，未隔离返回0000-00-00 00:00:00。
         /// </summary>
-        [JsonProperty("IsolateTime")]
+        [Newtonsoft.Json.JsonProperty("IsolateTime")]
         public string IsolateTime{ get; set; }
 
         /// <summary>
         /// 过期时间，后付费返回0000-00-00 00:00:00
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 主备部署角色
         /// </summary>
-        [JsonProperty("DeployRole")]
+        [Newtonsoft.Json.JsonProperty("DeployRole")]
         public string DeployRole{ get; set; }
 
         /// <summary>
         /// webui地址
         /// </summary>
-        [JsonProperty("WebUIUrl")]
+        [Newtonsoft.Json.JsonProperty("WebUIUrl")]
         public string WebUIUrl{ get; set; }
 
 

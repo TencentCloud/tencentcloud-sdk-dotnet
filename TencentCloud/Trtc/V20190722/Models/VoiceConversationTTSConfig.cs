@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceConversationTTSConfig : AbstractModel
+    public class VoiceConversationTTSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TTS 提供厂商，例如trtc。</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>厂商专属参数，JSON 序列化后的字符串。</p>
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
 

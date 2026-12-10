@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Thpc.V20220401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueueConfigOverview : AbstractModel
+    public class QueueConfigOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 队列名称。
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// 队列中弹性节点数量最小值。取值范围0～200。
         /// </summary>
-        [JsonProperty("MinSize")]
+        [Newtonsoft.Json.JsonProperty("MinSize")]
         public long? MinSize{ get; set; }
 
         /// <summary>
         /// 队列中弹性节点数量最大值。取值范围0～200。
         /// </summary>
-        [JsonProperty("MaxSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSize")]
         public long? MaxSize{ get; set; }
 
         /// <summary>
         /// 是否开启自动扩容。
         /// </summary>
-        [JsonProperty("EnableAutoExpansion")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoExpansion")]
         public bool? EnableAutoExpansion{ get; set; }
 
         /// <summary>
         /// 是否开启自动缩容。
         /// </summary>
-        [JsonProperty("EnableAutoShrink")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoShrink")]
         public bool? EnableAutoShrink{ get; set; }
 
         /// <summary>
         /// 扩容节点配置信息。
         /// </summary>
-        [JsonProperty("ExpansionNodeConfigs")]
+        [Newtonsoft.Json.JsonProperty("ExpansionNodeConfigs")]
         public ExpansionNodeConfigOverview[] ExpansionNodeConfigs{ get; set; }
 
 

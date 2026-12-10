@@ -17,156 +17,160 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInferenceServiceRequest : AbstractModel
+    public class CreateInferenceServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>推理服务名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>模型 UID（业务级唯一标识）</p>
         /// </summary>
-        [JsonProperty("ModelUid")]
+        [Newtonsoft.Json.JsonProperty("ModelUid")]
         public string ModelUid{ get; set; }
 
         /// <summary>
         /// <p>推理引擎（vllm / xgboost）</p>
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// <p>副本数</p>
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
         /// <summary>
         /// <p>资源分区 ID（目标 K8s 集群分区）</p>
         /// </summary>
-        [JsonProperty("ResourcePartitionId")]
+        [Newtonsoft.Json.JsonProperty("ResourcePartitionId")]
         public string ResourcePartitionId{ get; set; }
 
         /// <summary>
         /// <p>Ray Serve 部署镜像</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>模型标识符（OpenAI 兼容 API 中的 model 字段）</p>
         /// </summary>
-        [JsonProperty("ModelIdentifier")]
+        [Newtonsoft.Json.JsonProperty("ModelIdentifier")]
         public string ModelIdentifier{ get; set; }
 
         /// <summary>
         /// <p>队列名（K8s namespace）</p>
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// <p>部署名称（可选，未提供时自动生成）</p>
         /// </summary>
-        [JsonProperty("DeploymentName")]
+        [Newtonsoft.Json.JsonProperty("DeploymentName")]
         public string DeploymentName{ get; set; }
 
         /// <summary>
         /// <p>模型版本（如 v1, v2），未提供时使用最新版本</p>
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// <p>ray head 是否开始高可用（是否申请 redis 实例用于 head 连接）</p>
         /// </summary>
-        [JsonProperty("HeadHighAvailabilityEnabled")]
+        [Newtonsoft.Json.JsonProperty("HeadHighAvailabilityEnabled")]
         public bool? HeadHighAvailabilityEnabled{ get; set; }
 
         /// <summary>
         /// <p>高级参数（JSON 字符串，可选）</p>
         /// </summary>
-        [JsonProperty("AdvancedParams")]
+        [Newtonsoft.Json.JsonProperty("AdvancedParams")]
         public string AdvancedParams{ get; set; }
 
         /// <summary>
         /// <p>镜像拉取策略（默认 IfNotPresent）</p>
         /// </summary>
-        [JsonProperty("ImagePullPolicy")]
+        [Newtonsoft.Json.JsonProperty("ImagePullPolicy")]
         public string ImagePullPolicy{ get; set; }
 
         /// <summary>
         /// <p>是否启用弹性伸缩</p>
         /// </summary>
-        [JsonProperty("AutoscalingEnabled")]
+        [Newtonsoft.Json.JsonProperty("AutoscalingEnabled")]
         public bool? AutoscalingEnabled{ get; set; }
 
         /// <summary>
         /// <p>最小副本数（启用弹性伸缩时生效，0 表示缩容到 0）</p>
         /// </summary>
-        [JsonProperty("MinReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinReplicas")]
         public long? MinReplicas{ get; set; }
 
         /// <summary>
         /// <p>最大副本数（启用弹性伸缩时生效）</p>
         /// </summary>
-        [JsonProperty("MaxReplicas")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicas")]
         public long? MaxReplicas{ get; set; }
 
         /// <summary>
         /// <p>Autoscaler 配置（JSON 字符串）</p>
         /// </summary>
-        [JsonProperty("AutoscalerOptions")]
+        [Newtonsoft.Json.JsonProperty("AutoscalerOptions")]
         public string AutoscalerOptions{ get; set; }
 
         /// <summary>
         /// <p>ApiKeyIds</p>
         /// </summary>
-        [JsonProperty("ApiKeyIds")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyIds")]
         public string[] ApiKeyIds{ get; set; }
 
         /// <summary>
         /// <p>AdvancedOptions 高级参数 JSON 字符串（可选），扁平 KV 结构，作用于 K8s RayService CR YAML 字段级</p>
         /// </summary>
-        [JsonProperty("AdvancedOptions")]
+        [Newtonsoft.Json.JsonProperty("AdvancedOptions")]
         public string AdvancedOptions{ get; set; }
 
         /// <summary>
         /// <p>系统标签列表（TagKey-TagValue）</p>
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public Tag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// <p>自定义RayServe提交</p>
         /// </summary>
-        [JsonProperty("IsCustom")]
+        [Newtonsoft.Json.JsonProperty("IsCustom")]
         public bool? IsCustom{ get; set; }
 
         /// <summary>
         /// <p>python runtime env</p>
         /// </summary>
-        [JsonProperty("RuntimeEnv")]
+        [Newtonsoft.Json.JsonProperty("RuntimeEnv")]
         public string RuntimeEnv{ get; set; }
 
         /// <summary>
         /// <p>用户网络配置 JSON 字符串（跨租户 ENI 注入）</p>
         /// </summary>
-        [JsonProperty("NetworkConfig")]
+        [Newtonsoft.Json.JsonProperty("NetworkConfig")]
         public string NetworkConfig{ get; set; }
 
         /// <summary>
         /// <p>可选：创建时一并挂载的 LoRA 模型版本（首次启动即生效）</p>
         /// </summary>
-        [JsonProperty("LoraBindings")]
+        [Newtonsoft.Json.JsonProperty("LoraBindings")]
         public LoraAdapterBinding[] LoraBindings{ get; set; }
+
+        /// <summary>
+        /// <p>未指定 ApiKeyIds 时，是否自动创建默认 API Key，默认 true。传 false 时，服务创建后不绑定任何 Key，需要再调用 CreateApiKey / BindApiKey 绑定后才能鉴权调用。指定了非空 ApiKeyIds 时，这个参数不生效。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AutoCreateApiKey")]
+        public bool? AutoCreateApiKey{ get; set; }
 
 
         /// <summary>
@@ -198,6 +202,7 @@ namespace TencentCloud.Dlc.V20210125.Models
             this.SetParamSimple(map, prefix + "RuntimeEnv", this.RuntimeEnv);
             this.SetParamSimple(map, prefix + "NetworkConfig", this.NetworkConfig);
             this.SetParamArrayObj(map, prefix + "LoraBindings.", this.LoraBindings);
+            this.SetParamSimple(map, prefix + "AutoCreateApiKey", this.AutoCreateApiKey);
         }
     }
 }

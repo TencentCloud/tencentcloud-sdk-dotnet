@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTWeSeePersonRequest : AbstractModel
+    public class ModifyTWeSeePersonRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品 ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 人员 ID
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// 通道 ID，默认值为 0
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
         /// <summary>
         /// 是否标记为持久记忆。
         /// </summary>
-        [JsonProperty("IsRemembered")]
+        [Newtonsoft.Json.JsonProperty("IsRemembered")]
         public bool? IsRemembered{ get; set; }
 
         /// <summary>
         /// 人员名称，最多 64 个字符
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetMultiModalEmbeddingRequest : AbstractModel
+    public class GetMultiModalEmbeddingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型名称，支持WeCLIPv2-Base和WeCLIPv2-Large
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 需进行向量化的文本集，一次输入限10条，单条文本长度限72
         /// </summary>
-        [JsonProperty("Texts")]
+        [Newtonsoft.Json.JsonProperty("Texts")]
         public string[] Texts{ get; set; }
 
         /// <summary>
         /// 输入图片，base64编码格式，一次输入限制8个，单张图片限制1M
         /// </summary>
-        [JsonProperty("ImageData")]
+        [Newtonsoft.Json.JsonProperty("ImageData")]
         public string[] ImageData{ get; set; }
 
         /// <summary>
         /// 输入图片url，一次输入限8个，推荐cos地址，速度更快
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string[] ImageUrl{ get; set; }
 
 

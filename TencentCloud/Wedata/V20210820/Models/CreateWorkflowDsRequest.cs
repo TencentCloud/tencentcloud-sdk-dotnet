@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWorkflowDsRequest : AbstractModel
+    public class CreateWorkflowDsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 工作流名称
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// 文件夹ID
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// 工作流描述
         /// </summary>
-        [JsonProperty("WorkflowDesc")]
+        [Newtonsoft.Json.JsonProperty("WorkflowDesc")]
         public string WorkflowDesc{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - cycle 周期工作流
         /// - manual 手动工作流
         /// </summary>
-        [JsonProperty("WorkflowType")]
+        [Newtonsoft.Json.JsonProperty("WorkflowType")]
         public string WorkflowType{ get; set; }
 
 

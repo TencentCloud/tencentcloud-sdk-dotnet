@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccelerationDomainRequest : AbstractModel
+    public class CreateAccelerationDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加速域名所属站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 加速域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 源站信息。
         /// </summary>
-        [JsonProperty("OriginInfo")]
+        [Newtonsoft.Json.JsonProperty("OriginInfo")]
         public OriginInfo OriginInfo{ get; set; }
 
         /// <summary>
@@ -48,21 +46,21 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>HTTP：HTTP 协议回源；</li>
         /// <li>HTTPS：HTTPS 协议回源。</li>不填默认为：FOLLOW。
         /// </summary>
-        [JsonProperty("OriginProtocol")]
+        [Newtonsoft.Json.JsonProperty("OriginProtocol")]
         public string OriginProtocol{ get; set; }
 
         /// <summary>
         /// HTTP 回源端口，默认值80，取值：1～65535。
         /// 当 OriginProtocol = FOLLOW 或 HTTP 时生效。
         /// </summary>
-        [JsonProperty("HttpOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HttpOriginPort")]
         public ulong? HttpOriginPort{ get; set; }
 
         /// <summary>
         /// HTTPS 回源端口，默认值443，取值：1～65535。
         /// 当 OriginProtocol = FOLLOW 或 HTTPS 时生效。
         /// </summary>
-        [JsonProperty("HttpsOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HttpsOriginPort")]
         public ulong? HttpsOriginPort{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启状态；</li>
         /// <li>off：关闭状态。</li>不填默认为：follow。
         /// </summary>
-        [JsonProperty("IPv6Status")]
+        [Newtonsoft.Json.JsonProperty("IPv6Status")]
         public string IPv6Status{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 
         /// 注：共享 CNAME 当前仍在内测中，如需使用，请联系我们开通。
         /// </summary>
-        [JsonProperty("SharedCNAME")]
+        [Newtonsoft.Json.JsonProperty("SharedCNAME")]
         public string SharedCNAME{ get; set; }
 
 

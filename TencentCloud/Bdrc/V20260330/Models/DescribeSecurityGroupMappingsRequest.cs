@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityGroupMappingsRequest : AbstractModel
+    public class DescribeSecurityGroupMappingsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全组映射所属的站点对ID。
         /// </summary>
-        [JsonProperty("SitePairId")]
+        [Newtonsoft.Json.JsonProperty("SitePairId")]
         public string SitePairId{ get; set; }
 
         /// <summary>
         /// 过滤条件。支持的Name：src-security-group-id、target-security-group-id
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public FilterModel[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。关于Offset的更进一步介绍请参考 API 简介中的相关小节
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为500。关于Limit的更进一步介绍请参考 API 简介中的相关小节
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 输出结果按升序还是降序，可选值：ASC、DESC
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 输出结果的排序字段，可选值：CREATE_TIME
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
 

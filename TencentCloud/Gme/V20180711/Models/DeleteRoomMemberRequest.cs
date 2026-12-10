@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRoomMemberRequest : AbstractModel
+    public class DeleteRoomMemberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>要操作的房间id</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// <p>剔除类型 1-删除房间 2-剔除用户</p>
         /// </summary>
-        [JsonProperty("DeleteType")]
+        [Newtonsoft.Json.JsonProperty("DeleteType")]
         public ulong? DeleteType{ get; set; }
 
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public ulong? BizId{ get; set; }
 
         /// <summary>
         /// <p>要剔除的用户列表（整型）</p>
         /// </summary>
-        [JsonProperty("Uids")]
+        [Newtonsoft.Json.JsonProperty("Uids")]
         public string[] Uids{ get; set; }
 
         /// <summary>
         /// <p>要剔除的用户列表（字符串类型）</p>
         /// </summary>
-        [JsonProperty("StrUids")]
+        [Newtonsoft.Json.JsonProperty("StrUids")]
         public string[] StrUids{ get; set; }
 
 

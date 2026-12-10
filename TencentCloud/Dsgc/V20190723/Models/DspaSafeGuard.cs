@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaSafeGuard : AbstractModel
+    public class DspaSafeGuard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// DISABLE 规则设置未启用
         /// ENABLE 规则设置并启用
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public string Encrypt{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// DISABLE 规则设置未启用
         /// ENABLE 规则设置并启用
         /// </summary>
-        [JsonProperty("Desensitization")]
+        [Newtonsoft.Json.JsonProperty("Desensitization")]
         public string Desensitization{ get; set; }
 
 

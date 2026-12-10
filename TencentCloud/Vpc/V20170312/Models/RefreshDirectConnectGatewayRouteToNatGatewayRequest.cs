@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefreshDirectConnectGatewayRouteToNatGatewayRequest : AbstractModel
+    public class RefreshDirectConnectGatewayRouteToNatGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc的ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// NAT网关ID
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// 是否是预刷新；true:是， false:否
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

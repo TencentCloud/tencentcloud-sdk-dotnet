@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBatchOrganizationRegistrationTasksRequest : AbstractModel
+    public class DescribeBatchOrganizationRegistrationTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,13 +30,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li>渠道应用标识:  Agent.AppId</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 企业批量认证链接的子任务 SubTaskId，该 SubTaskId 是通过接口[查询企业批量认证链接](https://qian.tencent.com/developers/companyApis/organizations/DescribeBatchOrganizationRegistrationUrls)可以得到。
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
 

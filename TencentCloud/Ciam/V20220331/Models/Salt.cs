@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Salt : AbstractModel
+    public class Salt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 盐值
         /// </summary>
-        [JsonProperty("SaltValue")]
+        [Newtonsoft.Json.JsonProperty("SaltValue")]
         public string SaltValue{ get; set; }
 
         /// <summary>
         /// 盐值位置
         /// </summary>
-        [JsonProperty("SaltLocation")]
+        [Newtonsoft.Json.JsonProperty("SaltLocation")]
         public SaltLocation SaltLocation{ get; set; }
 
 

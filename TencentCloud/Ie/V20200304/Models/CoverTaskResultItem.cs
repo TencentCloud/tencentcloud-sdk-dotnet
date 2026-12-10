@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoverTaskResultItem : AbstractModel
+    public class CoverTaskResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 智能封面地址。
         /// </summary>
-        [JsonProperty("CoverUrl")]
+        [Newtonsoft.Json.JsonProperty("CoverUrl")]
         public string CoverUrl{ get; set; }
 
         /// <summary>
         /// 置信度，取值范围是 0 到 100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
 

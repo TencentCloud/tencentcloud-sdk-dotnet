@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCdcNetPlanesRequest : AbstractModel
+    public class DeleteCdcNetPlanesRequest : TencentCloud.Common.AbstractModel
     {
         
 

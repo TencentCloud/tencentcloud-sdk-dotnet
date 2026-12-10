@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDDoSWaterKeyResponse : AbstractModel
+    public class ModifyDDoSWaterKeyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印密钥列表
         /// </summary>
-        [JsonProperty("KeyList")]
+        [Newtonsoft.Json.JsonProperty("KeyList")]
         public WaterPrintKey[] KeyList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

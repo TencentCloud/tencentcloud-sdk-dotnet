@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyHostMetricConfigRequest : AbstractModel
+    public class ModifyHostMetricConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 通过 [获取日志主题列表](https://cloud.tencent.com/document/product/614/56454) 获取日志主题Id。注意BizType 0:日志主题（默认值）， 1:指标主题
         /// - 通过 [创建日志主题](https://cloud.tencent.com/document/product/614/56456) 获取日志主题Id。注意BizType 0:日志主题（默认值）， 1:指标主题
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 采集配置id
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// - 长度不超过 64字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 机器组id列表。最多支持100个机器组。
         /// </summary>
-        [JsonProperty("MachineGroupIds")]
+        [Newtonsoft.Json.JsonProperty("MachineGroupIds")]
         public string[] MachineGroupIds{ get; set; }
 
         /// <summary>
         /// 采集频率。单位:ms。 最小支持5000ms
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - disk：磁盘
         /// - system：系统
         /// </summary>
-        [JsonProperty("HostMetricItems")]
+        [Newtonsoft.Json.JsonProperty("HostMetricItems")]
         public HostMetricItem[] HostMetricItems{ get; set; }
 
 

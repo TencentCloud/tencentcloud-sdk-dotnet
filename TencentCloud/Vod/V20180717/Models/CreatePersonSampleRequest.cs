@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePersonSampleRequest : AbstractModel
+    public class CreatePersonSampleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 素材名称，长度限制：20 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -36,26 +34,26 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 2. Review：用于内容不适宜，等价于 Review.Face。
         /// 3. All：包含以上全部，等价于 1+2。
         /// </summary>
-        [JsonProperty("Usages")]
+        [Newtonsoft.Json.JsonProperty("Usages")]
         public string[] Usages{ get; set; }
 
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// 素材描述，长度限制：1024 个字符。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 素材图片 [Base64](https://tools.ietf.org/html/rfc4648) 编码后的字符串，仅支持 jpeg、png 图片格式。数组长度限制：5 张图片。
         /// 注意：图片必须是单人像五官较清晰的照片，像素不低于 200*200。
         /// </summary>
-        [JsonProperty("FaceContents")]
+        [Newtonsoft.Json.JsonProperty("FaceContents")]
         public string[] FaceContents{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>数组长度限制：20 个标签；</li>
         /// <li>单个标签长度限制：128 个字符。</li>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTopicRequest : AbstractModel
+    public class CreateTopicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境（命名空间）名称。
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 主题名，不支持中字以及除了短线和下划线外的特殊字符且不超过64个字符。
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 入参为1，即是创建非分区topic，无分区；入参大于1，表示分区topic的分区数，最大不允许超过32。
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public ulong? Partitions{ get; set; }
 
         /// <summary>
         /// Pulsar 集群的ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 备注，128字符以内。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 3 ：重试队列；
         /// 4 ：死信队列。
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public ulong? TopicType{ get; set; }
 
         /// <summary>
@@ -72,49 +70,49 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 2: 持久非分区
         /// 3: 持久分区
         /// </summary>
-        [JsonProperty("PulsarTopicType")]
+        [Newtonsoft.Json.JsonProperty("PulsarTopicType")]
         public long? PulsarTopicType{ get; set; }
 
         /// <summary>
         /// 未消费消息过期时间，单位：秒，取值范围：60秒~15天。
         /// </summary>
-        [JsonProperty("MsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MsgTTL")]
         public ulong? MsgTTL{ get; set; }
 
         /// <summary>
         /// 不传默认是原生策略，DefaultPolicy表示当订阅下达到最大未确认消息数 5000 时，服务端将不再向当前订阅下的所有消费者推送消息，DynamicPolicy表示动态调整订阅下的最大未确认消息数，具体配额是在 5000 和消费者数量*20之间取最大值。每个消费者默认最大 unack 消息数为 20，超过该限制时仅影响该消费者，不影响其他消费者。
         /// </summary>
-        [JsonProperty("UnackPolicy")]
+        [Newtonsoft.Json.JsonProperty("UnackPolicy")]
         public string UnackPolicy{ get; set; }
 
         /// <summary>
         /// 是否开启异常消费者隔离
         /// </summary>
-        [JsonProperty("IsolateConsumerEnable")]
+        [Newtonsoft.Json.JsonProperty("IsolateConsumerEnable")]
         public bool? IsolateConsumerEnable{ get; set; }
 
         /// <summary>
         /// 消费者 Ack 超时时间，单位：秒，范围60-（3600*24）
         /// </summary>
-        [JsonProperty("AckTimeOut")]
+        [Newtonsoft.Json.JsonProperty("AckTimeOut")]
         public long? AckTimeOut{ get; set; }
 
         /// <summary>
         /// Pulsar主题消息类型0: 混合消息1:普通消息2:延迟消息
         /// </summary>
-        [JsonProperty("PulsarTopicMessageType")]
+        [Newtonsoft.Json.JsonProperty("PulsarTopicMessageType")]
         public long? PulsarTopicMessageType{ get; set; }
 
         /// <summary>
         /// 主题标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// defaultPolicy/timingwheelPolicy不传默认是社区版本延迟消息策略
         /// </summary>
-        [JsonProperty("DelayMessagePolicy")]
+        [Newtonsoft.Json.JsonProperty("DelayMessagePolicy")]
         public string DelayMessagePolicy{ get; set; }
 
 

@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScalingConfig : AbstractModel
+    public class AutoScalingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>最小值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RangeMin")]
+        [Newtonsoft.Json.JsonProperty("RangeMin")]
         public float? RangeMin{ get; set; }
 
         /// <summary>
         /// <p>最大值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RangeMax")]
+        [Newtonsoft.Json.JsonProperty("RangeMax")]
         public float? RangeMax{ get; set; }
 
         /// <summary>
         /// <p>返回的 range 参数对应的资源类型</p><p>枚举值：</p><ul><li>cpu： 返回的是 cpu 调整返回限制，当不存在mem限制时代表 ccu</li><li>nodecount： 返回的是水平扩缩容的节点数限制范围</li><li>datadisk： 返回的是磁盘扩容的容量限制范围</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>是否允许升配</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScaleUpEnabled")]
+        [Newtonsoft.Json.JsonProperty("ScaleUpEnabled")]
         public bool? ScaleUpEnabled{ get; set; }
 
         /// <summary>
         /// <p>是否允许降配</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScaleDownEnabled")]
+        [Newtonsoft.Json.JsonProperty("ScaleDownEnabled")]
         public bool? ScaleDownEnabled{ get; set; }
 
         /// <summary>
         /// <p>触发阈值（%）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThresholdPercent")]
+        [Newtonsoft.Json.JsonProperty("ThresholdPercent")]
         public long? ThresholdPercent{ get; set; }
 
         /// <summary>
         /// <p>变配步长</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Step")]
+        [Newtonsoft.Json.JsonProperty("Step")]
         public float? Step{ get; set; }
 
 

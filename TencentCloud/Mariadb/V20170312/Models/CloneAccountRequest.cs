@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneAccountRequest : AbstractModel
+    public class CloneAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 源用户账户名
         /// </summary>
-        [JsonProperty("SrcUser")]
+        [Newtonsoft.Json.JsonProperty("SrcUser")]
         public string SrcUser{ get; set; }
 
         /// <summary>
         /// 源用户HOST
         /// </summary>
-        [JsonProperty("SrcHost")]
+        [Newtonsoft.Json.JsonProperty("SrcHost")]
         public string SrcHost{ get; set; }
 
         /// <summary>
         /// 目的用户账户名
         /// </summary>
-        [JsonProperty("DstUser")]
+        [Newtonsoft.Json.JsonProperty("DstUser")]
         public string DstUser{ get; set; }
 
         /// <summary>
         /// 目的用户HOST
         /// </summary>
-        [JsonProperty("DstHost")]
+        [Newtonsoft.Json.JsonProperty("DstHost")]
         public string DstHost{ get; set; }
 
         /// <summary>
         /// 目的用户账户描述
         /// </summary>
-        [JsonProperty("DstDesc")]
+        [Newtonsoft.Json.JsonProperty("DstDesc")]
         public string DstDesc{ get; set; }
 
 

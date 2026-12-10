@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMDetectResult : AbstractModel
+    public class LLMDetectResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>仅输出侧：涉敏信息</p>
         /// </summary>
-        [JsonProperty("SensitiveResult")]
+        [Newtonsoft.Json.JsonProperty("SensitiveResult")]
         public LLMSensitiveValueLevel[] SensitiveResult{ get; set; }
 
         /// <summary>
         /// <p>输入输出均检测：关键词库命中信息</p>
         /// </summary>
-        [JsonProperty("KeyWordsResult")]
+        [Newtonsoft.Json.JsonProperty("KeyWordsResult")]
         public KeyWordInfo[] KeyWordsResult{ get; set; }
 
         /// <summary>
         /// <p>输入输出均检测：数据分类分级结果</p>
         /// </summary>
-        [JsonProperty("DataCategoryResult")]
+        [Newtonsoft.Json.JsonProperty("DataCategoryResult")]
         public string[] DataCategoryResult{ get; set; }
 
         /// <summary>
         /// <p>仅输入侧检出：prompt检测的结果</p>
         /// </summary>
-        [JsonProperty("PromptInjectionResult")]
+        [Newtonsoft.Json.JsonProperty("PromptInjectionResult")]
         public PromptDetectResult PromptInjectionResult{ get; set; }
 
         /// <summary>
         /// <p>命中的规则ID</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>命中的规则名称</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>规则动作</p>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>攻击payload</p>
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// <p>脱敏后的内容。Action为mask时返回；如果未生成脱敏证据，则返回原文。</p>
         /// </summary>
-        [JsonProperty("Desensitization")]
+        [Newtonsoft.Json.JsonProperty("Desensitization")]
         public string Desensitization{ get; set; }
 
         /// <summary>
         /// <p>图片检测结果</p>
         /// </summary>
-        [JsonProperty("ImageResult")]
+        [Newtonsoft.Json.JsonProperty("ImageResult")]
         public ImageResult[] ImageResult{ get; set; }
 
         /// <summary>
         /// <p>要代答的消息id，此消息id用于作为GenerateLLMSecAnswer接口的入参</p>
         /// </summary>
-        [JsonProperty("MsgID")]
+        [Newtonsoft.Json.JsonProperty("MsgID")]
         public string MsgID{ get; set; }
 
         /// <summary>
         /// <p>toolcall的检测结果</p>
         /// </summary>
-        [JsonProperty("ToolCallResult")]
+        [Newtonsoft.Json.JsonProperty("ToolCallResult")]
         public ToolCallResult ToolCallResult{ get; set; }
 
         /// <summary>
         /// <p>意图检测结果</p>
         /// </summary>
-        [JsonProperty("IntentDetectResult")]
+        [Newtonsoft.Json.JsonProperty("IntentDetectResult")]
         public IntentDetectResult IntentDetectResult{ get; set; }
 
         /// <summary>
         /// <p>恶意URL检测结果</p>
         /// </summary>
-        [JsonProperty("UrlDetectResult")]
+        [Newtonsoft.Json.JsonProperty("UrlDetectResult")]
         public UrlDetectResult UrlDetectResult{ get; set; }
 
 

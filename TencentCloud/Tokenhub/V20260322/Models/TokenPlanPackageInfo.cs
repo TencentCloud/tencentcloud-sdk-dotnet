@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenPlanPackageInfo : AbstractModel
+    public class TokenPlanPackageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总额度。根据套餐类型区分单位：credits（企业版专业套餐），tokens（企业版auto套餐）
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public string TotalQuota{ get; set; }
 
         /// <summary>
         /// 总已使用额度。根据套餐类型区分单位：credits（企业版专业套餐），tokens（企业版auto套餐）
         /// </summary>
-        [JsonProperty("TotalUsed")]
+        [Newtonsoft.Json.JsonProperty("TotalUsed")]
         public string TotalUsed{ get; set; }
 
         /// <summary>
         /// 总周期数。
         /// </summary>
-        [JsonProperty("TotalCycles")]
+        [Newtonsoft.Json.JsonProperty("TotalCycles")]
         public long? TotalCycles{ get; set; }
 
         /// <summary>
         /// 周期单位。取值：month（月）
         /// </summary>
-        [JsonProperty("CycleUnit")]
+        [Newtonsoft.Json.JsonProperty("CycleUnit")]
         public string CycleUnit{ get; set; }
 
         /// <summary>
         /// 套餐包生效时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 套餐包到期时间。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 独占池已分配额度。根据套餐类型区分单位：credits（企业版专业套餐），tokens（企业版auto套餐）
         /// </summary>
-        [JsonProperty("ExclusiveAllocated")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveAllocated")]
         public string ExclusiveAllocated{ get; set; }
 
         /// <summary>
         /// 独占池已用额度。根据套餐类型区分单位：credits（企业版专业套餐），tokens（企业版auto套餐）
         /// </summary>
-        [JsonProperty("ExclusiveUsed")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveUsed")]
         public string ExclusiveUsed{ get; set; }
 
         /// <summary>
         /// 共享池总额度。根据套餐类型区分单位：credits（企业版专业套餐），tokens（企业版auto套餐）
         /// </summary>
-        [JsonProperty("SharedPool")]
+        [Newtonsoft.Json.JsonProperty("SharedPool")]
         public string SharedPool{ get; set; }
 
         /// <summary>
         /// 共享已用额度。根据套餐类型区分单位：credits（企业版专业套餐），tokens（企业版auto套餐）
         /// </summary>
-        [JsonProperty("SharedUsed")]
+        [Newtonsoft.Json.JsonProperty("SharedUsed")]
         public string SharedUsed{ get; set; }
 
         /// <summary>
         /// 当期额度。根据套餐类型区分单位：credits（企业版专业套餐），tokens（企业版auto套餐）
         /// </summary>
-        [JsonProperty("CycleQuota")]
+        [Newtonsoft.Json.JsonProperty("CycleQuota")]
         public string CycleQuota{ get; set; }
 
         /// <summary>
         /// 当前周期。
         /// </summary>
-        [JsonProperty("CurrentCycle")]
+        [Newtonsoft.Json.JsonProperty("CurrentCycle")]
         public long? CurrentCycle{ get; set; }
 
         /// <summary>
         /// 剩余周期。
         /// </summary>
-        [JsonProperty("RemainCycles")]
+        [Newtonsoft.Json.JsonProperty("RemainCycles")]
         public long? RemainCycles{ get; set; }
 
 

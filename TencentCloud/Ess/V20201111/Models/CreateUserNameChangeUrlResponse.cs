@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserNameChangeUrlResponse : AbstractModel
+    public class CreateUserNameChangeUrlResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,25 +38,25 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// `注：` <font color="red">生成的链路后面不能再增加参数，防止出错重复参数覆盖原有的参数</font>
         /// </summary>
-        [JsonProperty("UserVerifyUrl")]
+        [Newtonsoft.Json.JsonProperty("UserVerifyUrl")]
         public string UserVerifyUrl{ get; set; }
 
         /// <summary>
         /// 链接过期时间，为Unix时间戳（单位为秒）。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 小程序appid，用于半屏拉起电子签小程序， 仅在 Endpoint 设置为 APP 的时候返回
         /// </summary>
-        [JsonProperty("MiniAppId")]
+        [Newtonsoft.Json.JsonProperty("MiniAppId")]
         public string MiniAppId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGrafanaInstancesRequest : AbstractModel
+    public class DescribeGrafanaInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>查询偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>查询数量</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>Grafana 实例 ID 数组</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>Grafana 实例名，支持前缀模糊搜索</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>查询状态</p>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public long?[] InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>标签过滤数组</p>
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public PrometheusTag[] TagFilters{ get; set; }
 
 

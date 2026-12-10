@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostVolumeContext : AbstractModel
+    public class HostVolumeContext : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pod挂载宿主机的目录。资源对宿主机的挂载点，指定的挂载点对应了宿主机的路径，该挂载点在Pod中作为数据存储目录使用
         /// </summary>
-        [JsonProperty("VolumePath")]
+        [Newtonsoft.Json.JsonProperty("VolumePath")]
         public string VolumePath{ get; set; }
 
 

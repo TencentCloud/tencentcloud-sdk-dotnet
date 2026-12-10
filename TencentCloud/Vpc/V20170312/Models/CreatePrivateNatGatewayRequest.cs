@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePrivateNatGatewayRequest : AbstractModel
+    public class CreatePrivateNatGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私网网关名称，限制60个字符
         /// </summary>
-        [JsonProperty("NatGatewayName")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayName")]
         public string NatGatewayName{ get; set; }
 
         /// <summary>
         /// 私有网络实例ID。当创建VPC类型私网NAT网关或者专线网关类型私网NAT网关时，此参数必填。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 跨域参数。仅当取值为True时，才会支持跨域绑定VPC。
         /// </summary>
-        [JsonProperty("CrossDomain")]
+        [Newtonsoft.Json.JsonProperty("CrossDomain")]
         public bool? CrossDomain{ get; set; }
 
         /// <summary>
         /// 实例标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// VPC类型私网NAT网关。仅当取值为True时，才会创建VPC类型私网NAT网关。
         /// </summary>
-        [JsonProperty("VpcType")]
+        [Newtonsoft.Json.JsonProperty("VpcType")]
         public bool? VpcType{ get; set; }
 
         /// <summary>
         /// 云联网类型私网NAT网关需要绑定的云联网实例ID。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 私网NAT实例是否开启删除保护
         /// </summary>
-        [JsonProperty("DeletionProtectionEnabled")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtectionEnabled")]
         public bool? DeletionProtectionEnabled{ get; set; }
 
 

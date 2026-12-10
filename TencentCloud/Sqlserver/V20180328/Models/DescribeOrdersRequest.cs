@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrdersRequest : AbstractModel
+    public class DescribeOrdersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单数组。发货时会返回订单名字，利用该订单名字调用DescribeOrders接口查询发货情况
         /// </summary>
-        [JsonProperty("DealNames")]
+        [Newtonsoft.Json.JsonProperty("DealNames")]
         public string[] DealNames{ get; set; }
 
 

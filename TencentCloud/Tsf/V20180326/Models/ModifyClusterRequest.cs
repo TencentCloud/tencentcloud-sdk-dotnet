@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterRequest : AbstractModel
+    public class ModifyClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，按照【集群ID】进行过滤，可通过调用[DescribeClusters](https://cloud.tencent.com/document/product/649/85857)查询已创建的集群列表或登录控制台进行查看；也可以调用[CreateCluster](https://cloud.tencent.com/document/product/649/36049)创建新的集群。仅在集群下无部署组、命名空间、云主机时可以删除。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群描述信息
         /// </summary>
-        [JsonProperty("ClusterDesc")]
+        [Newtonsoft.Json.JsonProperty("ClusterDesc")]
         public string ClusterDesc{ get; set; }
 
         /// <summary>
         /// 备注名
         /// </summary>
-        [JsonProperty("ClusterRemarkName")]
+        [Newtonsoft.Json.JsonProperty("ClusterRemarkName")]
         public string ClusterRemarkName{ get; set; }
 
         /// <summary>
         /// 是否开启cls日志功能，true表示开启，false表示关闭
         /// </summary>
-        [JsonProperty("EnableLogCollection")]
+        [Newtonsoft.Json.JsonProperty("EnableLogCollection")]
         public bool? EnableLogCollection{ get; set; }
 
         /// <summary>
         /// 是否修复cls日志功能，true表示修复，false表示不修复
         /// </summary>
-        [JsonProperty("RepairLog")]
+        [Newtonsoft.Json.JsonProperty("RepairLog")]
         public bool? RepairLog{ get; set; }
 
 

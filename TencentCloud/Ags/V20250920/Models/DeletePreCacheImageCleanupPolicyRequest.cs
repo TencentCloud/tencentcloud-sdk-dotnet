@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePreCacheImageCleanupPolicyRequest : AbstractModel
+    public class DeletePreCacheImageCleanupPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>清理策略ID</p>
         /// </summary>
-        [JsonProperty("CleanupPolicyId")]
+        [Newtonsoft.Json.JsonProperty("CleanupPolicyId")]
         public string CleanupPolicyId{ get; set; }
 
 

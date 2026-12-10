@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddDeviceInfo : AbstractModel
+    public class AddDeviceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品id
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public long? ProductId{ get; set; }
 
         /// <summary>
         /// 设备sn序列号
         /// </summary>
-        [JsonProperty("SN")]
+        [Newtonsoft.Json.JsonProperty("SN")]
         public string SN{ get; set; }
 
         /// <summary>
         /// 父设备wid，不为空表示导入子设备
         /// </summary>
-        [JsonProperty("ParentWID")]
+        [Newtonsoft.Json.JsonProperty("ParentWID")]
         public string ParentWID{ get; set; }
 
         /// <summary>
         /// 密钥来源：0-使用产品密钥 1-使用设备特有的密钥
         /// </summary>
-        [JsonProperty("KeySource")]
+        [Newtonsoft.Json.JsonProperty("KeySource")]
         public long? KeySource{ get; set; }
 
 

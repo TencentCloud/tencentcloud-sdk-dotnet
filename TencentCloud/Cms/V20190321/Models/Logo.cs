@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Logo : AbstractModel
+    public class Logo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// logo图标置信度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// logo图标坐标信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RrectF")]
+        [Newtonsoft.Json.JsonProperty("RrectF")]
         public RrectF RrectF{ get; set; }
 
         /// <summary>
         /// logo图标名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

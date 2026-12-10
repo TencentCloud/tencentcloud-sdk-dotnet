@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Usage : AbstractModel
+    public class Usage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 桌面实例 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 桌面名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 桌面当前状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 桌面绑定的用户名，若未绑定，为空
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 桌面计费类型
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 桌面类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 桌面操作系统
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// 桌面使用时长，h:m:s
         /// </summary>
-        [JsonProperty("ActiveTime")]
+        [Newtonsoft.Json.JsonProperty("ActiveTime")]
         public string ActiveTime{ get; set; }
 
         /// <summary>
         /// 桌面空闲时长，h:m:s
         /// </summary>
-        [JsonProperty("IdleTime")]
+        [Newtonsoft.Json.JsonProperty("IdleTime")]
         public string IdleTime{ get; set; }
 
         /// <summary>
         /// 是否匿名访问
         /// </summary>
-        [JsonProperty("AnonymousAccess")]
+        [Newtonsoft.Json.JsonProperty("AnonymousAccess")]
         public bool? AnonymousAccess{ get; set; }
 
 

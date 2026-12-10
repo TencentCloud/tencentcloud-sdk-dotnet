@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertInfo : AbstractModel
+    public class CertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>证书名称</p>
         /// </summary>
-        [JsonProperty("CertName")]
+        [Newtonsoft.Json.JsonProperty("CertName")]
         public string CertName{ get; set; }
 
         /// <summary>
         /// <p>证书序列号</p>
         /// </summary>
-        [JsonProperty("CertSN")]
+        [Newtonsoft.Json.JsonProperty("CertSN")]
         public string CertSN{ get; set; }
 
         /// <summary>
         /// <p>证书颁发者名称（颁发机构的 CN）</p>
         /// </summary>
-        [JsonProperty("IssuerName")]
+        [Newtonsoft.Json.JsonProperty("IssuerName")]
         public string IssuerName{ get; set; }
 
         /// <summary>
         /// <p>证书主题，即证书持有者信息</p>
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
         /// <summary>
         /// <p>证书创建时间，Unix 时间戳，</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>证书生效时间，Unix 时间戳，</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("EffectiveTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveTime")]
         public ulong? EffectiveTime{ get; set; }
 
         /// <summary>
         /// <p>证书过期时间，Unix 时间戳，</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>证书内容，PEM 格式文本</p>
         /// </summary>
-        [JsonProperty("CertText")]
+        [Newtonsoft.Json.JsonProperty("CertText")]
         public string CertText{ get; set; }
 
 

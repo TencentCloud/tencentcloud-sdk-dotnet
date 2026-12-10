@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreTask : AbstractModel
+    public class RestoreTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标实例ID
         /// </summary>
-        [JsonProperty("TargetInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceId")]
         public string TargetInstanceId{ get; set; }
 
         /// <summary>
         /// 目标实例名称
         /// </summary>
-        [JsonProperty("TargetInstanceName")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceName")]
         public string TargetInstanceName{ get; set; }
 
         /// <summary>
@@ -51,61 +49,61 @@ namespace TencentCloud.Sqlserver.V20180328.Models
         /// 11：只读
         /// 12：重启中
         /// </summary>
-        [JsonProperty("TargetInstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceStatus")]
         public long? TargetInstanceStatus{ get; set; }
 
         /// <summary>
         /// 目标实例所在地域
         /// </summary>
-        [JsonProperty("TargetRegion")]
+        [Newtonsoft.Json.JsonProperty("TargetRegion")]
         public string TargetRegion{ get; set; }
 
         /// <summary>
         /// 回档记录ID
         /// </summary>
-        [JsonProperty("RestoreId")]
+        [Newtonsoft.Json.JsonProperty("RestoreId")]
         public long? RestoreId{ get; set; }
 
         /// <summary>
         /// 回档到目标实例的类型，0-当前实例，1-已有实例，2-全新实例
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public long? TargetType{ get; set; }
 
         /// <summary>
         /// 回档方式，0-按照时间点回档，1-按照备份集回档
         /// </summary>
-        [JsonProperty("RestoreType")]
+        [Newtonsoft.Json.JsonProperty("RestoreType")]
         public long? RestoreType{ get; set; }
 
         /// <summary>
         /// 回档目标时间
         /// </summary>
-        [JsonProperty("RestoreTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreTime")]
         public string RestoreTime{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 回档状态，0-初始化，1-运行中，2-成功，3-失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 回档异步任务ID
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
 

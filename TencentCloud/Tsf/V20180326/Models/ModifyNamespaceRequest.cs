@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNamespaceRequest : AbstractModel
+    public class ModifyNamespaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间ID，按照【命名空间ID】进行过滤，可通过调用[DescribeNamespaces](https://cloud.tencent.com/document/product/649/36096)查询已创建的命名空间列表或登录控制台进行查看；也可以调用[CreateNamespace](https://cloud.tencent.com/document/product/649/36098)创建新命名空间。
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// 命名空间备注
         /// </summary>
-        [JsonProperty("NamespaceDesc")]
+        [Newtonsoft.Json.JsonProperty("NamespaceDesc")]
         public string NamespaceDesc{ get; set; }
 
         /// <summary>
         /// 是否开启高可用，0表示不开启，1表示开启
         /// </summary>
-        [JsonProperty("IsHaEnable")]
+        [Newtonsoft.Json.JsonProperty("IsHaEnable")]
         public string IsHaEnable{ get; set; }
 
 

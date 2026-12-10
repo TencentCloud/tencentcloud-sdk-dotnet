@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiagnoseResult : AbstractModel
+    public class DiagnoseResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// HLSRequirements：HLS 格式异常
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
@@ -90,28 +88,28 @@ namespace TencentCloud.Mps.V20190612.Models
         /// TimecodeTrackExist：MP4存在tmcd轨道
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 诊断出异常开始的PTS时间戳。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public float? Timestamp{ get; set; }
 
         /// <summary>
         /// 诊断出的异常描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 诊断到异常的北京时间，采用 ISO 日期格式。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DateTime")]
+        [Newtonsoft.Json.JsonProperty("DateTime")]
         public string DateTime{ get; set; }
 
         /// <summary>
@@ -123,7 +121,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Info：一般性的流信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SeverityLevel")]
+        [Newtonsoft.Json.JsonProperty("SeverityLevel")]
         public string SeverityLevel{ get; set; }
 
 

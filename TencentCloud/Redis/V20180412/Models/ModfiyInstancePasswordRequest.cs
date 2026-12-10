@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModfiyInstancePasswordRequest : AbstractModel
+    public class ModfiyInstancePasswordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定实例 ID。例如：crs-xjhsdj****。请登录[Redis控制台](https://console.cloud.tencent.com/redis)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例旧密码。
         /// </summary>
-        [JsonProperty("OldPassword")]
+        [Newtonsoft.Json.JsonProperty("OldPassword")]
         public string OldPassword{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 不能以"/"开头。
         /// - 至少包含小写字母a - z、大写字母A - Z、数字0 - 9、特殊字符 ()~!@#$%^&*-+=_|{}[]:;<>,.?/中的两项。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 是否加密密码
         /// </summary>
-        [JsonProperty("EncryptPassword")]
+        [Newtonsoft.Json.JsonProperty("EncryptPassword")]
         public bool? EncryptPassword{ get; set; }
 
 

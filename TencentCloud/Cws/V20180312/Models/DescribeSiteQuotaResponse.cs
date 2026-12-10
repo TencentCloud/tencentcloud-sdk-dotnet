@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSiteQuotaResponse : AbstractModel
+    public class DescribeSiteQuotaResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 已购买的扫描次数。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 已使用的扫描次数。
         /// </summary>
-        [JsonProperty("Used")]
+        [Newtonsoft.Json.JsonProperty("Used")]
         public ulong? Used{ get; set; }
 
         /// <summary>
         /// 剩余可用的扫描次数。
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public ulong? Available{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

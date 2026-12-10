@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetFlowPackagesRequest : AbstractModel
+    public class GetFlowPackagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>页码，从1开始</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页个数</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// <p>流量包的唯一资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>流量包绑定的设备ID</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>流量包状态，0：未生效，1：有效期内，2：已过期</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>生效时间在此时间之后</p>
         /// </summary>
-        [JsonProperty("ActiveTimeStart")]
+        [Newtonsoft.Json.JsonProperty("ActiveTimeStart")]
         public string ActiveTimeStart{ get; set; }
 
         /// <summary>
         /// <p>生效时间在此时间之前</p>
         /// </summary>
-        [JsonProperty("ActiveTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("ActiveTimeEnd")]
         public string ActiveTimeEnd{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteProtectGroupDomainRequest : AbstractModel
+    public class DeleteProtectGroupDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 防护对象组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// 解除绑定的域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecretIdLastUsed : AbstractModel
+    public class SecretIdLastUsed : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 密钥ID
         /// </summary>
-        [JsonProperty("SecretId")]
+        [Newtonsoft.Json.JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
         /// 最后访问日期(有1天延迟)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastUsedDate")]
+        [Newtonsoft.Json.JsonProperty("LastUsedDate")]
         public string LastUsedDate{ get; set; }
 
         /// <summary>
         /// 最后密钥访问日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastSecretUsedDate")]
+        [Newtonsoft.Json.JsonProperty("LastSecretUsedDate")]
         public ulong? LastSecretUsedDate{ get; set; }
 
 

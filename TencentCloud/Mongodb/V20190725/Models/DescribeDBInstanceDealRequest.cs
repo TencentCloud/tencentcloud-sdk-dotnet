@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstanceDealRequest : AbstractModel
+    public class DescribeDBInstanceDealRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 按量计费实例，请通过 [CreateDBInstanceHour](https://cloud.tencent.com/document/product/240/38570) 接口输出的参数**DealId**获取。。
         /// - 包年包月计费实例，请通过 [CreateDBInstance](https://cloud.tencent.com/document/product/240/38571) 接口输出的参数**DealId**获取。
         /// </summary>
-        [JsonProperty("DealId")]
+        [Newtonsoft.Json.JsonProperty("DealId")]
         public string DealId{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateLimit : AbstractModel
+    public class RateLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全量导出线程数，如果不设置或设置为0则表示保持当前值，最大值为16</p>
         /// </summary>
-        [JsonProperty("DumpThread")]
+        [Newtonsoft.Json.JsonProperty("DumpThread")]
         public long? DumpThread{ get; set; }
 
         /// <summary>
         /// <p>全量导出Rps，如果不设置或设置为0则表示保持当前值，最大值为50000000。支持mysql系相关链路、mongodb链路。</p>
         /// </summary>
-        [JsonProperty("DumpRps")]
+        [Newtonsoft.Json.JsonProperty("DumpRps")]
         public long? DumpRps{ get; set; }
 
         /// <summary>
         /// <p>全量导入线程数，如果不设置或设置为0则表示保持当前值，最大值为16</p>
         /// </summary>
-        [JsonProperty("LoadThread")]
+        [Newtonsoft.Json.JsonProperty("LoadThread")]
         public long? LoadThread{ get; set; }
 
         /// <summary>
         /// <p>全量导入Rps，如果不设置或设置为0则表示保持当前值，最大值为50000000</p>
         /// </summary>
-        [JsonProperty("LoadRps")]
+        [Newtonsoft.Json.JsonProperty("LoadRps")]
         public long? LoadRps{ get; set; }
 
         /// <summary>
         /// <p>增量导入线程数，如果不设置或设置为0则表示保持当前值，最大值为128</p>
         /// </summary>
-        [JsonProperty("SinkerThread")]
+        [Newtonsoft.Json.JsonProperty("SinkerThread")]
         public long? SinkerThread{ get; set; }
 
         /// <summary>
         /// <p>全量导入Bps（暂时只有redis产品生效），单位MB/s</p>
         /// </summary>
-        [JsonProperty("LoadBps")]
+        [Newtonsoft.Json.JsonProperty("LoadBps")]
         public long? LoadBps{ get; set; }
 
         /// <summary>
         /// <p>目标库分片数，目前暂时只有redis用</p>
         /// </summary>
-        [JsonProperty("DstShardCount")]
+        [Newtonsoft.Json.JsonProperty("DstShardCount")]
         public long? DstShardCount{ get; set; }
 
         /// <summary>
         /// <p>全量导出Bps（pg链路及MongoDB链路使用。MongoDB上限80），单位MB/s</p>
         /// </summary>
-        [JsonProperty("DumpBps")]
+        [Newtonsoft.Json.JsonProperty("DumpBps")]
         public long? DumpBps{ get; set; }
 
         /// <summary>
         /// <p>增量导入RPS限制，MongoDB专用。上限30000</p>
         /// </summary>
-        [JsonProperty("SinkerRps")]
+        [Newtonsoft.Json.JsonProperty("SinkerRps")]
         public long? SinkerRps{ get; set; }
 
         /// <summary>
         /// <p>增量导入BPS限制，单位MB/s，MongoDB专用。上限120</p>
         /// </summary>
-        [JsonProperty("SinkerBps")]
+        [Newtonsoft.Json.JsonProperty("SinkerBps")]
         public long? SinkerBps{ get; set; }
 
 

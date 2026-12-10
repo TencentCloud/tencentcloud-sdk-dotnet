@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectSecurityGroupsRequest : AbstractModel
+    public class DescribeProjectSecurityGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库引擎名称。该产品固定为 keewidb。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 项目 ID。
         /// 登录 [账号中心](https://console.cloud.tencent.com/developer)，在<b>项目管理</b>中可获取项目 ID。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 分页偏移量，取Limit整数倍。计算公式：offset=limit*(页码-1)。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页安全组的数量限制。默认为 20，最多输出100条。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 搜索关键词，支持根据安全组 ID 或者安全组名称搜索。
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
 

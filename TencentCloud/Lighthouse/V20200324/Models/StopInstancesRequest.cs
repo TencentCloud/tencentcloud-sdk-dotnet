@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopInstancesRequest : AbstractModel
+    public class StopInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID 列表。每次请求批量实例的上限为 100。可通过[DescribeInstances](https://cloud.tencent.com/document/api/1207/47573)接口返回值中的InstanceId获取。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 
         /// 默认取值：SOFT_FIRST
         /// </summary>
-        [JsonProperty("StopType")]
+        [Newtonsoft.Json.JsonProperty("StopType")]
         public string StopType{ get; set; }
 
 

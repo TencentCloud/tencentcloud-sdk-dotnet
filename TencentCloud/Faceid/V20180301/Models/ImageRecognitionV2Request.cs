@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRecognitionV2Request : AbstractModel
+    public class ImageRecognitionV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>身份证号。</p>
         /// </summary>
-        [JsonProperty("IdCard")]
+        [Newtonsoft.Json.JsonProperty("IdCard")]
         public string IdCard{ get; set; }
 
         /// <summary>
         /// <p>姓名。</p><ul><li>中文请使用UTF-8编码。</li></ul>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>用于人脸比对的照片，图片的Base64值；<br>Base64编码后的图片数据大小不超过3M，仅支持jpg、png格式。<br>请使用标准的Base64编码方式(带=补位)，编码规范参考RFC4648。</p>
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// <p>本接口不需要传递此参数。</p>
         /// </summary>
-        [JsonProperty("Optional")]
+        [Newtonsoft.Json.JsonProperty("Optional")]
         public string Optional{ get; set; }
 
         /// <summary>
         /// <p>敏感数据加密信息。</p><ul><li>对传入信息（姓名、身份证号）有加密需求的用户可使用此参数，详情请点击左侧链接。</li></ul>
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public Encryption Encryption{ get; set; }
 
         /// <summary>
         /// <p>自定义描述字段。</p><ul><li><p>用于描述调用业务信息，出参中将返回此描述字段。</p></li><li><p>每个自定义描述字段最长支持10 个字符（即 [0,10] 个字符）；不传该参数时，出参中此字段返回空字符串。</p></li></ul>
         /// </summary>
-        [JsonProperty("Extra")]
+        [Newtonsoft.Json.JsonProperty("Extra")]
         public string Extra{ get; set; }
 
 

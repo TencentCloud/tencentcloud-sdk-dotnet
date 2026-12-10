@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOriginACLResponse : AbstractModel
+    public class DescribeOriginACLResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 七层加速域名/四层代理实例与回源 IP 网段的绑定关系详情。
         /// </summary>
-        [JsonProperty("OriginACLInfo")]
+        [Newtonsoft.Json.JsonProperty("OriginACLInfo")]
         public OriginACLInfo OriginACLInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

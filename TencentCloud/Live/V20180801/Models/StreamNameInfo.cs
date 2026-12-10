@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamNameInfo : AbstractModel
+    public class StreamNameInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// 应用名称。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 推流域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 推流开始时间。
         /// UTC格式时间，例如：2019-01-07T12:00:00Z。
         /// </summary>
-        [JsonProperty("StreamStartTime")]
+        [Newtonsoft.Json.JsonProperty("StreamStartTime")]
         public string StreamStartTime{ get; set; }
 
         /// <summary>
         /// 推流结束时间。
         /// UTC格式时间，例如：2019-01-07T15:00:00Z。
         /// </summary>
-        [JsonProperty("StreamEndTime")]
+        [Newtonsoft.Json.JsonProperty("StreamEndTime")]
         public string StreamEndTime{ get; set; }
 
         /// <summary>
         /// 停止原因。
         /// </summary>
-        [JsonProperty("StopReason")]
+        [Newtonsoft.Json.JsonProperty("StopReason")]
         public string StopReason{ get; set; }
 
         /// <summary>
         /// 推流持续时长，单位：秒。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 主播 IP。
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// 分辨率。
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
 

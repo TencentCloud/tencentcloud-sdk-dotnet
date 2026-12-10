@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvokeLimitConfigDTO : AbstractModel
+    public class InvokeLimitConfigDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -36,63 +34,63 @@ namespace TencentCloud.Apis.V20240801.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TokenBucketMaxNum")]
+        [Newtonsoft.Json.JsonProperty("TokenBucketMaxNum")]
         public long? TokenBucketMaxNum{ get; set; }
 
         /// <summary>
         /// 令牌生成速率
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TokenBucketRate")]
+        [Newtonsoft.Json.JsonProperty("TokenBucketRate")]
         public long? TokenBucketRate{ get; set; }
 
         /// <summary>
         /// 漏斗容量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FunnelMaxNum")]
+        [Newtonsoft.Json.JsonProperty("FunnelMaxNum")]
         public long? FunnelMaxNum{ get; set; }
 
         /// <summary>
         /// 漏嘴流速
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FunnelRate")]
+        [Newtonsoft.Json.JsonProperty("FunnelRate")]
         public long? FunnelRate{ get; set; }
 
         /// <summary>
         /// 滑动窗口最大请求数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SlidingWindowMaxNum")]
+        [Newtonsoft.Json.JsonProperty("SlidingWindowMaxNum")]
         public long? SlidingWindowMaxNum{ get; set; }
 
         /// <summary>
-        /// 滑动窗口长度
+        /// <p>滑动窗口长度</p><p>单位：秒</p><p>滑动窗口长度，单位：秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SlidingWindowSize")]
+        [Newtonsoft.Json.JsonProperty("SlidingWindowSize")]
         public long? SlidingWindowSize{ get; set; }
 
         /// <summary>
         /// 时间窗口最大请求数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeWindow")]
+        [Newtonsoft.Json.JsonProperty("TimeWindow")]
         public long? TimeWindow{ get; set; }
 
         /// <summary>
-        /// 时间窗口长度
+        /// <p>时间窗口长度</p><p>单位：秒</p><p>时间窗口长度，单位：秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeWindowInterval")]
+        [Newtonsoft.Json.JsonProperty("TimeWindowInterval")]
         public long? TimeWindowInterval{ get; set; }
 
         /// <summary>
-        /// 请求的超时时间
+        /// <p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
 

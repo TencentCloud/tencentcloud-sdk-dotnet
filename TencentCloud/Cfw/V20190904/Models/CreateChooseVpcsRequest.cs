@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateChooseVpcsRequest : AbstractModel
+    public class CreateChooseVpcsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc列表
         /// </summary>
-        [JsonProperty("VpcList")]
+        [Newtonsoft.Json.JsonProperty("VpcList")]
         public string[] VpcList{ get; set; }
 
         /// <summary>
         /// zone列表
         /// </summary>
-        [JsonProperty("AllZoneList")]
+        [Newtonsoft.Json.JsonProperty("AllZoneList")]
         public VpcZoneData[] AllZoneList{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalNodePoolInfo : AbstractModel
+    public class ExternalNodePoolInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 第三方节点Runtime配置
         /// </summary>
-        [JsonProperty("RuntimeConfig")]
+        [Newtonsoft.Json.JsonProperty("RuntimeConfig")]
         public RuntimeConfig RuntimeConfig{ get; set; }
 
         /// <summary>
         /// 节点数
         /// </summary>
-        [JsonProperty("NodesNum")]
+        [Newtonsoft.Json.JsonProperty("NodesNum")]
         public ulong? NodesNum{ get; set; }
 
 

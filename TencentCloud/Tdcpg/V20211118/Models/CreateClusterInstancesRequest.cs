@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdcpg.V20211118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterInstancesRequest : AbstractModel
+    public class CreateClusterInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// CPU核数。取值参考文档【购买指南】
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public ulong? CPU{ get; set; }
 
         /// <summary>
         /// 内存大小，单位GiB。取值参考文档【购买指南】
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// 实例名，1-60个字符，可以包含中文、英文、数字和符号"-"、"_"、"."。不输入此参数时默认与InstanceId一致。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 新建实例的数量，默认为1。单集群下实例数量目前不能超过4个。
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
 

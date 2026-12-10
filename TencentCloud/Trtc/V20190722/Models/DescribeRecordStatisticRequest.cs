@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordStatisticRequest : AbstractModel
+    public class DescribeRecordStatisticRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询开始日期，格式为YYYY-MM-DD。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 查询结束日期，格式为YYYY-MM-DD。
         /// 单次查询统计区间最多不能超过31天。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 应用ID，可不传。传应用ID时返回的是该应用的用量，不传时返回多个应用的合计值。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
 

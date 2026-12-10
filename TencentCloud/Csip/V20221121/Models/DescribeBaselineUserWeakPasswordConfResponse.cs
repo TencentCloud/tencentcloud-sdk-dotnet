@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineUserWeakPasswordConfResponse : AbstractModel
+    public class DescribeBaselineUserWeakPasswordConfResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前账号配置的弱口令字典明文。</p>
         /// </summary>
-        [JsonProperty("UserConf")]
+        [Newtonsoft.Json.JsonProperty("UserConf")]
         public string UserConf{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DifferenceData : AbstractModel
+    public class DifferenceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// 集合
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// 源端ID
         /// </summary>
-        [JsonProperty("SrcChunk")]
+        [Newtonsoft.Json.JsonProperty("SrcChunk")]
         public string SrcChunk{ get; set; }
 
         /// <summary>
         /// 目标端ID
         /// </summary>
-        [JsonProperty("DstChunk")]
+        [Newtonsoft.Json.JsonProperty("DstChunk")]
         public string DstChunk{ get; set; }
 
         /// <summary>
         /// 源端值
         /// </summary>
-        [JsonProperty("SrcItem")]
+        [Newtonsoft.Json.JsonProperty("SrcItem")]
         public string SrcItem{ get; set; }
 
         /// <summary>
         /// 目标端值
         /// </summary>
-        [JsonProperty("DstItem")]
+        [Newtonsoft.Json.JsonProperty("DstItem")]
         public string DstItem{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Facefusion.V20181201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceFusionResponse : AbstractModel
+    public class FaceFusionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RspImgType 为 url 时，返回结果的 url， RspImgType 为 base64 时返回 base64 数据。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// 不适宜内容识别结果
         /// </summary>
-        [JsonProperty("ReviewResultSet")]
+        [Newtonsoft.Json.JsonProperty("ReviewResultSet")]
         public FuseFaceReviewResult[] ReviewResultSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

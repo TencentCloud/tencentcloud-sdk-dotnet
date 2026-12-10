@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeContractReviewWebUrlResponse : AbstractModel
+    public class DescribeContractReviewWebUrlResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同审查嵌入式web页面链接。
         /// 注意：`链接有效期为5分钟，且链接仅能使用一次。如果上传的合同文件为word时不能进行iframe方式嵌入到贵方系统的网页中，需要单独页面打开此链接显示`
         /// </summary>
-        [JsonProperty("WebUrl")]
+        [Newtonsoft.Json.JsonProperty("WebUrl")]
         public string WebUrl{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Ess.V20201111.Models
         ///     <li>**5** - 合同审查任务执行失败</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

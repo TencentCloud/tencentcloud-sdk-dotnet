@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetTagVote : AbstractModel
+    public class AssetTagVote : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主键ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 资产类型，取值参考AssetType定义，如CATALOG、SCHEMA、TABLE、VIEW、MODEL、VOLUME、FUNCTION等
         /// </summary>
-        [JsonProperty("PropertyType")]
+        [Newtonsoft.Json.JsonProperty("PropertyType")]
         public string PropertyType{ get; set; }
 
         /// <summary>
         /// 资产ID
         /// </summary>
-        [JsonProperty("PropertyId")]
+        [Newtonsoft.Json.JsonProperty("PropertyId")]
         public string PropertyId{ get; set; }
 
         /// <summary>
         /// 标签ID
         /// </summary>
-        [JsonProperty("LabelId")]
+        [Newtonsoft.Json.JsonProperty("LabelId")]
         public string LabelId{ get; set; }
 
         /// <summary>
         /// 标签名称
         /// </summary>
-        [JsonProperty("LabelName")]
+        [Newtonsoft.Json.JsonProperty("LabelName")]
         public string LabelName{ get; set; }
 
         /// <summary>
         /// 标签值ID
         /// </summary>
-        [JsonProperty("LabelValueId")]
+        [Newtonsoft.Json.JsonProperty("LabelValueId")]
         public string LabelValueId{ get; set; }
 
         /// <summary>
         /// 标签值
         /// </summary>
-        [JsonProperty("LabelValue")]
+        [Newtonsoft.Json.JsonProperty("LabelValue")]
         public string LabelValue{ get; set; }
 
         /// <summary>
         /// 创建人
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 修改者
         /// </summary>
-        [JsonProperty("Modifier")]
+        [Newtonsoft.Json.JsonProperty("Modifier")]
         public string Modifier{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// 所有者账号
         /// </summary>
-        [JsonProperty("OwnerAccount")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccount")]
         public string OwnerAccount{ get; set; }
 
         /// <summary>
         /// 标签类型，取值：0=未知，1=治理标签，2=自定义标签，3=属性标签，4=脱敏标签
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 是否删除
         /// </summary>
-        [JsonProperty("Deleted")]
+        [Newtonsoft.Json.JsonProperty("Deleted")]
         public bool? Deleted{ get; set; }
 
 

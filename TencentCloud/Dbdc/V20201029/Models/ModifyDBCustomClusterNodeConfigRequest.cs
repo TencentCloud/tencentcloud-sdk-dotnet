@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBCustomClusterNodeConfigRequest : AbstractModel
+    public class ModifyDBCustomClusterNodeConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目标集群 ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>要修改的节点 ID 列表</p><p>入参限制：数量范围 1~50 个</p>
         /// </summary>
-        [JsonProperty("NodeIds")]
+        [Newtonsoft.Json.JsonProperty("NodeIds")]
         public string[] NodeIds{ get; set; }
 
         /// <summary>
         /// <p>新增或覆盖的集群 Label</p><p>入参限制：- 单次 ≤ 20 对；合并后节点总量不超过 20</p><ul><li>Key 格式对齐 K8s 原生（两段式，prefix DNS 子域 ≤ 253 字符，name ≤ 63 字符）</li><li>Value ≤ 63 字符，可为空</li><li>不可操作系统保留前缀</li></ul>
         /// </summary>
-        [JsonProperty("UpsertLabels")]
+        [Newtonsoft.Json.JsonProperty("UpsertLabels")]
         public Label[] UpsertLabels{ get; set; }
 
         /// <summary>
         /// <p>要删除的 Label key 列表，按 key 精确匹配，key 不存在时幂等放行。</p><p>入参限制：- Key 格式对齐 K8s 原生（两段式，prefix DNS 子域 ≤ 253 字符，name ≤ 63 字符）</p><ul><li>Value ≤ 63 字符，可为空</li><li>不可操作系统保留前缀</li></ul>
         /// </summary>
-        [JsonProperty("DeleteLabelKeys")]
+        [Newtonsoft.Json.JsonProperty("DeleteLabelKeys")]
         public string[] DeleteLabelKeys{ get; set; }
 
         /// <summary>
         /// <p>新增或覆盖的 Taint。</p><p>入参限制：- 单次 ≤ 5 对；合并后节点总量不超过 5。</p><ul><li>唯一性键为 (Key, Effect)，匹配到已有 (Key, Effect) 时覆盖 Value，否则新增</li><li>Effect 合法值：NoSchedule / PreferNoSchedule / NoExecute</li><li>同一 Key 允许多个不同 Effect 的 Taint 并存</li></ul>
         /// </summary>
-        [JsonProperty("UpsertTaints")]
+        [Newtonsoft.Json.JsonProperty("UpsertTaints")]
         public Taint[] UpsertTaints{ get; set; }
 
         /// <summary>
         /// <p>要删除的 Taint 过滤器列表</p><p>入参限制：- 唯一性键为 (Key, Effect)，匹配到已有 (Key, Effect) 时覆盖 Value，否则新增</p><ul><li>Effect 合法值：NoSchedule / PreferNoSchedule / NoExecute</li><li>同一 Key 允许多个不同 Effect 的 Taint 并存</li></ul>
         /// </summary>
-        [JsonProperty("DeleteTaints")]
+        [Newtonsoft.Json.JsonProperty("DeleteTaints")]
         public Taint[] DeleteTaints{ get; set; }
 
 

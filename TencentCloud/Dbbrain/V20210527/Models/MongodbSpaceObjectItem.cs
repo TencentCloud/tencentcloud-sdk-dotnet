@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MongodbSpaceObjectItem : AbstractModel
+    public class MongodbSpaceObjectItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集合级空间明细数组。每项含顶层标识字段（AppId/InstanceId/Db/Timestamp/SizeOnDisk）与嵌套 Collection 明细。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpaceSchemas")]
+        [Newtonsoft.Json.JsonProperty("SpaceSchemas")]
         public MongoDBTableSpaceItem[] SpaceSchemas{ get; set; }
 
         /// <summary>
         /// <p>数据采集时间戳（秒）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
 

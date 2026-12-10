@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindApiKeyRequest : AbstractModel
+    public class BindApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>apiKey的Id</p>
         /// </summary>
-        [JsonProperty("ApiKeyIds")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyIds")]
         public string[] ApiKeyIds{ get; set; }
 
         /// <summary>
         /// <p>服务Id</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
 

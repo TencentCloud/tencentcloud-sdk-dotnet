@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationQuoteInfo : AbstractModel
+    public class ConversationQuoteInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>参考来源的索引值</p>
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// <p>参考来源位置</p>
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public long? Position{ get; set; }
 
 

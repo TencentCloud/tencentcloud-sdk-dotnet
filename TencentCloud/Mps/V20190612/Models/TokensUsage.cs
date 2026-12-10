@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokensUsage : AbstractModel
+    public class TokensUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入token量</p>
         /// </summary>
-        [JsonProperty("InputTokens")]
+        [Newtonsoft.Json.JsonProperty("InputTokens")]
         public ulong? InputTokens{ get; set; }
 
         /// <summary>
         /// <p>输出token量</p>
         /// </summary>
-        [JsonProperty("OutputTokens")]
+        [Newtonsoft.Json.JsonProperty("OutputTokens")]
         public ulong? OutputTokens{ get; set; }
 
         /// <summary>
         /// <p>总token量，一般是输入+输出</p>
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public ulong? TotalTokens{ get; set; }
 
 

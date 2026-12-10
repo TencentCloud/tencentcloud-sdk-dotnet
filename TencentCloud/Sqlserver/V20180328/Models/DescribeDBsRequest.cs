@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBsRequest : AbstractModel
+    public class DescribeDBsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// 分页返回，每页返回的数目，取值为1-100，默认值为20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页返回，页编号，默认值为第0页
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 排序规则（desc-降序，asc-升序），默认desc
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
         /// <summary>
         /// 是否已开启TDE加密，enable-已加密，disable-未加密
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public string Encryption{ get; set; }
 
         /// <summary>
         /// 排序字段（Name-按名称排序，CreateTime-按创建时间排序），默认CreateTime
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
 

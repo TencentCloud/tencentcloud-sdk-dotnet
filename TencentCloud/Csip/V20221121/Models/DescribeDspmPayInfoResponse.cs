@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmPayInfoResponse : AbstractModel
+    public class DescribeDspmPayInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// APPID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// 订单状态 0未购买 1正常，2隔离，3销毁，6试用中，7到期
         /// </summary>
-        [JsonProperty("OrderStatus")]
+        [Newtonsoft.Json.JsonProperty("OrderStatus")]
         public long? OrderStatus{ get; set; }
 
         /// <summary>
         /// 已购数据库实例数量
         /// </summary>
-        [JsonProperty("AssetNum")]
+        [Newtonsoft.Json.JsonProperty("AssetNum")]
         public long? AssetNum{ get; set; }
 
         /// <summary>
         /// 已购审计日志量（TB）
         /// </summary>
-        [JsonProperty("LogStorage")]
+        [Newtonsoft.Json.JsonProperty("LogStorage")]
         public float? LogStorage{ get; set; }
 
         /// <summary>
         /// 已使用数据库实例数量
         /// </summary>
-        [JsonProperty("UsedAssetNum")]
+        [Newtonsoft.Json.JsonProperty("UsedAssetNum")]
         public long? UsedAssetNum{ get; set; }
 
         /// <summary>
         /// 已使用审计日志量（TB）
         /// </summary>
-        [JsonProperty("UsedLogStorage")]
+        [Newtonsoft.Json.JsonProperty("UsedLogStorage")]
         public float? UsedLogStorage{ get; set; }
 
         /// <summary>
         /// 已购sql存储总量（单位百万）
         /// </summary>
-        [JsonProperty("SqlTotal")]
+        [Newtonsoft.Json.JsonProperty("SqlTotal")]
         public ulong? SqlTotal{ get; set; }
 
         /// <summary>
         /// 已购sql qps
         /// </summary>
-        [JsonProperty("SqlQps")]
+        [Newtonsoft.Json.JsonProperty("SqlQps")]
         public ulong? SqlQps{ get; set; }
 
         /// <summary>
         /// 支付模式，0-后付费 1-预付费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 是否单独购买，1-单独购买，2-被其它账号共享
         /// </summary>
-        [JsonProperty("IsSelfBuy")]
+        [Newtonsoft.Json.JsonProperty("IsSelfBuy")]
         public long? IsSelfBuy{ get; set; }
 
         /// <summary>
         /// 订单开始时间
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// 订单到期时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 0-用户未设置,1-用户设置自动续费,2-用户设置不自动续费
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public long? AutoRenew{ get; set; }
 
         /// <summary>
         /// 订单时长
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// 时长单位
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 公测结束时间
         /// </summary>
-        [JsonProperty("BetaEndTime")]
+        [Newtonsoft.Json.JsonProperty("BetaEndTime")]
         public string BetaEndTime{ get; set; }
 
         /// <summary>
         /// 系统当前时间
         /// </summary>
-        [JsonProperty("TimeNow")]
+        [Newtonsoft.Json.JsonProperty("TimeNow")]
         public string TimeNow{ get; set; }
 
         /// <summary>
         /// 是否分享给其它账号，1-是，2-否
         /// </summary>
-        [JsonProperty("IsShareToOther")]
+        [Newtonsoft.Json.JsonProperty("IsShareToOther")]
         public long? IsShareToOther{ get; set; }
 
         /// <summary>
         /// uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 昵称
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// 购买信息
         /// </summary>
-        [JsonProperty("InquireData")]
+        [Newtonsoft.Json.JsonProperty("InquireData")]
         public InquireInfo[] InquireData{ get; set; }
 
         /// <summary>
         /// 版本(专业版：professional 试用版：trial)
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTreeResourcesRsp : AbstractModel
+    public class DescribeTreeResourcesRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 父节点ID
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public string ParentId{ get; set; }
 
         /// <summary>
         /// 文件夹ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 文件夹名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 文件夹下资源数字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public TreeResourceItem[] Items{ get; set; }
 
         /// <summary>
         /// 子节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public DescribeTreeResourcesRsp[] Children{ get; set; }
 
         /// <summary>
         /// 资源总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

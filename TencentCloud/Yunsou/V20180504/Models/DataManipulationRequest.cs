@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Yunsou.V20180504.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataManipulationRequest : AbstractModel
+    public class DataManipulationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作类型，add或del
         /// </summary>
-        [JsonProperty("OpType")]
+        [Newtonsoft.Json.JsonProperty("OpType")]
         public string OpType{ get; set; }
 
         /// <summary>
         /// 数据编码类型
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public string Encoding{ get; set; }
 
         /// <summary>
         /// 数据
         /// </summary>
-        [JsonProperty("Contents")]
+        [Newtonsoft.Json.JsonProperty("Contents")]
         public string Contents{ get; set; }
 
         /// <summary>
         /// 应用Id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public ulong? ResourceId{ get; set; }
 
 

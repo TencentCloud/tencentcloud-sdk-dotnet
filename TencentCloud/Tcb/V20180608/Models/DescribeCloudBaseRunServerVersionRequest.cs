@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudBaseRunServerVersionRequest : AbstractModel
+    public class DescribeCloudBaseRunServerVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 服务名称
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
         /// 版本名称
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HaVip : AbstractModel
+    public class HaVip : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HAVIP的ID，是HAVIP的唯一标识。
         /// </summary>
-        [JsonProperty("HaVipId")]
+        [Newtonsoft.Json.JsonProperty("HaVipId")]
         public string HaVipId{ get; set; }
 
         /// <summary>
         /// HAVIP名称。
         /// </summary>
-        [JsonProperty("HaVipName")]
+        [Newtonsoft.Json.JsonProperty("HaVipName")]
         public string HaVipName{ get; set; }
 
         /// <summary>
         /// 虚拟IP地址。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// HAVIP所在私有网络ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// HAVIP所在子网ID。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// HAVIP关联弹性网卡ID。
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 被绑定的实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 绑定EIP。
         /// </summary>
-        [JsonProperty("AddressIp")]
+        [Newtonsoft.Json.JsonProperty("AddressIp")]
         public string AddressIp{ get; set; }
 
         /// <summary>
@@ -77,19 +75,19 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// AVAILABLE：运行中。
         /// UNBIND：未绑定。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 使用havip的业务标识。
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
 

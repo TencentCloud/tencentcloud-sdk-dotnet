@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProjectRequest : AbstractModel
+    public class CreateProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目基本信息
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public ProjectRequest Project{ get; set; }
 
         /// <summary>
         /// DLC绑定集群信息
         /// </summary>
-        [JsonProperty("DLCInfo")]
+        [Newtonsoft.Json.JsonProperty("DLCInfo")]
         public DLCClusterInfo DLCInfo{ get; set; }
 
         /// <summary>
         /// 绑定资源组的id列表
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
 

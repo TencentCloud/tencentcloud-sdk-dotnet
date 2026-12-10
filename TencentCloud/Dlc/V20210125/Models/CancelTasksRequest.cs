@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CancelTasksRequest : AbstractModel
+    public class CancelTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务Id数组，全局唯一
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string[] TaskId{ get; set; }
 
         /// <summary>
         /// 配置信息，key-value数组，对外不可见。key1：AuthorityRole（鉴权角色，默认传SubUin，base64加密，仅在jdbc提交任务时使用）
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public KVPair[] Config{ get; set; }
 
 

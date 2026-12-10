@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Equity : AbstractModel
+    public class Equity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业ID</p>
         /// </summary>
-        [JsonProperty("EnterpriseUid")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseUid")]
         public string EnterpriseUid{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>持股比例</p>
         /// </summary>
-        [JsonProperty("ShareholdingRatio")]
+        [Newtonsoft.Json.JsonProperty("ShareholdingRatio")]
         public string ShareholdingRatio{ get; set; }
 
 

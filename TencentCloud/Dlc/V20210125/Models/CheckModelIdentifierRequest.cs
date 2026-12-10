@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckModelIdentifierRequest : AbstractModel
+    public class CheckModelIdentifierRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型标识符</p>
         /// </summary>
-        [JsonProperty("ModelIdentifier")]
+        [Newtonsoft.Json.JsonProperty("ModelIdentifier")]
         public string ModelIdentifier{ get; set; }
 
 

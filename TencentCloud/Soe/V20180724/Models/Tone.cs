@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Soe.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Tone : AbstractModel
+    public class Tone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测结果是否有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Valid")]
+        [Newtonsoft.Json.JsonProperty("Valid")]
         public bool? Valid{ get; set; }
 
         /// <summary>
         /// 文本标准声调，数值范围[-1,1,2,3,4]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RefTone")]
+        [Newtonsoft.Json.JsonProperty("RefTone")]
         public long? RefTone{ get; set; }
 
         /// <summary>
         /// 实际发音声调，数值范围[-1,1,2,3,4]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HypothesisTone")]
+        [Newtonsoft.Json.JsonProperty("HypothesisTone")]
         public long? HypothesisTone{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIOptimizerTaskData : AbstractModel
+    public class AIOptimizerTaskData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模板ID</p>
         /// </summary>
-        [JsonProperty("TemplateID")]
+        [Newtonsoft.Json.JsonProperty("TemplateID")]
         public string TemplateID{ get; set; }
 
 

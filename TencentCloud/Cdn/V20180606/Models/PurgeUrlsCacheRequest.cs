@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PurgeUrlsCacheRequest : AbstractModel
+    public class PurgeUrlsCacheRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// URL 列表，需要包含协议头部 http:// 或 https://
         /// </summary>
-        [JsonProperty("Urls")]
+        [Newtonsoft.Json.JsonProperty("Urls")]
         public string[] Urls{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 填充 overseas 时，仅刷新中国境外加速节点上缓存内容
         /// 指定刷新区域时，需要与域名加速区域匹配
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 是否对中文字符进行编码后刷新
         /// </summary>
-        [JsonProperty("UrlEncode")]
+        [Newtonsoft.Json.JsonProperty("UrlEncode")]
         public bool? UrlEncode{ get; set; }
 
 

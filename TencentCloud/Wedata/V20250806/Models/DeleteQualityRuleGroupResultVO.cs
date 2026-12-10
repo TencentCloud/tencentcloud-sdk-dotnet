@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteQualityRuleGroupResultVO : AbstractModel
+    public class DeleteQualityRuleGroupResultVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SumCount")]
+        [Newtonsoft.Json.JsonProperty("SumCount")]
         public ulong? SumCount{ get; set; }
 
         /// <summary>
         /// 成功条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public ulong? SuccessCount{ get; set; }
 
         /// <summary>
         /// 失败条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCount")]
         public ulong? FailedCount{ get; set; }
 
         /// <summary>
         /// 操作详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public CommonQualityOperateResult[] Results{ get; set; }
 
 

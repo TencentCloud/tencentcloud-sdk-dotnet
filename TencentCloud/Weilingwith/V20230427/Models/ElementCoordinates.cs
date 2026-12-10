@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElementCoordinates : AbstractModel
+    public class ElementCoordinates : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 经度
         /// </summary>
-        [JsonProperty("Longitude")]
+        [Newtonsoft.Json.JsonProperty("Longitude")]
         public float? Longitude{ get; set; }
 
         /// <summary>
         /// 纬度
         /// </summary>
-        [JsonProperty("Latitude")]
+        [Newtonsoft.Json.JsonProperty("Latitude")]
         public float? Latitude{ get; set; }
 
         /// <summary>
         /// 高程
         /// </summary>
-        [JsonProperty("Altitude")]
+        [Newtonsoft.Json.JsonProperty("Altitude")]
         public float? Altitude{ get; set; }
 
 

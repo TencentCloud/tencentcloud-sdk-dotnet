@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EgressGatewayStatus : AbstractModel
+    public class EgressGatewayStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// egress gateway的当前版本
         /// </summary>
-        [JsonProperty("CurrentVersion")]
+        [Newtonsoft.Json.JsonProperty("CurrentVersion")]
         public string CurrentVersion{ get; set; }
 
         /// <summary>
         /// egress gateway的目标版本
         /// </summary>
-        [JsonProperty("DesiredVersion")]
+        [Newtonsoft.Json.JsonProperty("DesiredVersion")]
         public string DesiredVersion{ get; set; }
 
         /// <summary>
         /// egress gateway的状态，取值：running，upgrading，rollbacking
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
 

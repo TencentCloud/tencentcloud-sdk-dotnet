@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceStatus : AbstractModel
+    public class InstanceStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Cvd.V20201104.Models
         /// RESETTING：表示机器正在重置中
         /// USING：表示机器正在使用中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Cvd.V20201104.Models
         /// 9:Pending
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionState")]
+        [Newtonsoft.Json.JsonProperty("SessionState")]
         public long? SessionState{ get; set; }
 
         /// <summary>
@@ -73,26 +71,26 @@ namespace TencentCloud.Cvd.V20201104.Models
         /// 字段意义：表示桌面当前session空闲时间（客户没有鼠标，键盘等操作），单位秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdleSeconds")]
+        [Newtonsoft.Json.JsonProperty("IdleSeconds")]
         public float? IdleSeconds{ get; set; }
 
         /// <summary>
         /// 当前状态改变的时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusChangeTime")]
+        [Newtonsoft.Json.JsonProperty("StatusChangeTime")]
         public long? StatusChangeTime{ get; set; }
 
         /// <summary>
         /// 实例最近一次操作类型
         /// </summary>
-        [JsonProperty("LatestOperation")]
+        [Newtonsoft.Json.JsonProperty("LatestOperation")]
         public string LatestOperation{ get; set; }
 
         /// <summary>
         /// 实例最近一次操作状态
         /// </summary>
-        [JsonProperty("LatestOperationState")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationState")]
         public string LatestOperationState{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSubOrganizationAndSealResponse : AbstractModel
+    public class CreateSubOrganizationAndSealResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子机构在电子文件签署平台唯一标识
         /// </summary>
-        [JsonProperty("SubOrganizationId")]
+        [Newtonsoft.Json.JsonProperty("SubOrganizationId")]
         public string SubOrganizationId{ get; set; }
 
         /// <summary>
         /// 电子印章ID
         /// </summary>
-        [JsonProperty("SealId")]
+        [Newtonsoft.Json.JsonProperty("SealId")]
         public string SealId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

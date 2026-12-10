@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerJobSavepointRequest : AbstractModel
+    public class TriggerJobSavepointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 作业 SerialId
+        /// <p>作业 SerialId</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
-        /// 描述
+        /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 工作空间 SerialId
+        /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
 

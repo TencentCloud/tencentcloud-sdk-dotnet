@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventConfig : AbstractModel
+    public class EventConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件类型，slow-设置慢SQL阈值，blocked-设置阻塞、死锁阈值
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// 阈值，单位毫秒。0表示关闭，大于0表示开启
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public long? Threshold{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSnapshotsRequest : AbstractModel
+    public class DescribeSnapshotsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>快照所在的地域</p>
         /// </summary>
-        [JsonProperty("SnapshotRegion")]
+        [Newtonsoft.Json.JsonProperty("SnapshotRegion")]
         public string SnapshotRegion{ get; set; }
 
         /// <summary>
         /// <p>页号</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页大小，最大100，默认20</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>检索条件，Filter的name取值：<br>InstanceId：实例ID，返回当前实例挂载的云硬盘关联的快照信息<br>DiskId：云硬盘ID，返回当前云硬盘关联的快照信息</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

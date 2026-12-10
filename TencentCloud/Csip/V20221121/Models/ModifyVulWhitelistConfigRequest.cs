@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVulWhitelistConfigRequest : AbstractModel
+    public class ModifyVulWhitelistConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>id列表</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>资产范围</p><p>枚举值：</p><ul><li>0： 全部资产</li><li>1： 自选资产</li><li>2： 全选剔除资产</li></ul>
         /// </summary>
-        [JsonProperty("AssetRange")]
+        [Newtonsoft.Json.JsonProperty("AssetRange")]
         public ulong? AssetRange{ get; set; }
 
         /// <summary>
         /// <p>资产列表（Quuid列表）</p>
         /// </summary>
-        [JsonProperty("AssetList")]
+        [Newtonsoft.Json.JsonProperty("AssetList")]
         public string[] AssetList{ get; set; }
 
 

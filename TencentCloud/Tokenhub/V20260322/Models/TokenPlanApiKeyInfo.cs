@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenPlanApiKeyInfo : AbstractModel
+    public class TokenPlanApiKeyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API Key ID。
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
         /// API Key 密钥值（脱敏）。
         /// </summary>
-        [JsonProperty("ApiKey")]
+        [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
 
         /// <summary>
         /// API Key 名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 所属套餐 ID。
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// 账号APP ID。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 主账号 UIN。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// API Key 可用模型列表（JSON 数组字符串）。
         /// </summary>
-        [JsonProperty("AllowedModels")]
+        [Newtonsoft.Json.JsonProperty("AllowedModels")]
         public string AllowedModels{ get; set; }
 
         /// <summary>
         /// API Key 是否可用。取值：enable（启用）、disable（停用）。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// API Key 停用原因。取值：NORMAL（正常，默认值），QUOTA_EXHAUSTED（API Key额度包耗尽），ABNORMAL（异常，需人工介入）
         /// </summary>
-        [JsonProperty("StopReason")]
+        [Newtonsoft.Json.JsonProperty("StopReason")]
         public string StopReason{ get; set; }
 
         /// <summary>
         /// 用户侧开关。取值：enable（启用）、disable（停用）。
         /// </summary>
-        [JsonProperty("UseStatus")]
+        [Newtonsoft.Json.JsonProperty("UseStatus")]
         public string UseStatus{ get; set; }
 
         /// <summary>
         /// 密钥版本号。
         /// </summary>
-        [JsonProperty("KeyVersion")]
+        [Newtonsoft.Json.JsonProperty("KeyVersion")]
         public long? KeyVersion{ get; set; }
 
         /// <summary>
         /// 最近一次重置时间。（ISO 8601）
         /// </summary>
-        [JsonProperty("LastRotatedAt")]
+        [Newtonsoft.Json.JsonProperty("LastRotatedAt")]
         public string LastRotatedAt{ get; set; }
 
         /// <summary>
         /// 创建人，如果是子账号创建，则该值为子账号UIN。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 更新时间。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// TPM 限制（Tokens Per Minute）。
         /// </summary>
-        [JsonProperty("TPM")]
+        [Newtonsoft.Json.JsonProperty("TPM")]
         public long? TPM{ get; set; }
 
         /// <summary>
         /// 套餐类型。取值：enterprise（企业版专业套餐）、enterprise-auto（企业版轻享套餐）
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
 

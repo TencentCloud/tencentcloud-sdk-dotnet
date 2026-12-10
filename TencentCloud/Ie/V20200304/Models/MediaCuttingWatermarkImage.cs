@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCuttingWatermarkImage : AbstractModel
+    public class MediaCuttingWatermarkImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 注意1：对应的 MediaSourceInfo.Type需要为Image。
         /// 注意2：对于动图，只取第一帧图像作为水印源。
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// 水印水平坐标，单位像素，默认：0。
         /// </summary>
-        [JsonProperty("PosX")]
+        [Newtonsoft.Json.JsonProperty("PosX")]
         public ulong? PosX{ get; set; }
 
         /// <summary>
         /// 水印垂直坐标，单位像素，默认：0。
         /// </summary>
-        [JsonProperty("PosY")]
+        [Newtonsoft.Json.JsonProperty("PosY")]
         public ulong? PosY{ get; set; }
 
         /// <summary>
         /// 水印宽度，单位像素，默认：0。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 3、Width>0 且 Height=0，以Width为基准等比缩放；
         /// 4、Width=0 且 Height=0，采用源的宽高。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// <li>Center：PosXY 表示水印中心点到图片中心点的相对位置</li>
         /// 默认：LeftTop。
         /// </summary>
-        [JsonProperty("PosOriginType")]
+        [Newtonsoft.Json.JsonProperty("PosOriginType")]
         public string PosOriginType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerRiskSuggestion : AbstractModel
+    public class ServerRiskSuggestion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标题
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 详情
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
 

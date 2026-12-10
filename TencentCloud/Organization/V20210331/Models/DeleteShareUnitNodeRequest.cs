@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteShareUnitNodeRequest : AbstractModel
+    public class DeleteShareUnitNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>共享单元ID。</p>
         /// </summary>
-        [JsonProperty("UnitId")]
+        [Newtonsoft.Json.JsonProperty("UnitId")]
         public string UnitId{ get; set; }
 
         /// <summary>
         /// <p>部门ID。</p>
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public long? NodeId{ get; set; }
 
 

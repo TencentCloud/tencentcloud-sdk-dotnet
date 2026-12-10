@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUnHandleEventTabListRequest : AbstractModel
+    public class DescribeUnHandleEventTabListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 查询示例ID
         /// </summary>
-        [JsonProperty("AssetID")]
+        [Newtonsoft.Json.JsonProperty("AssetID")]
         public string AssetID{ get; set; }
 
 

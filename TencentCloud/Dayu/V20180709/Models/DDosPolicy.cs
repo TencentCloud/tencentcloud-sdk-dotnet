@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDosPolicy : AbstractModel
+    public class DDosPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略绑定的资源
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public ResourceIp[] Resources{ get; set; }
 
         /// <summary>
         /// 禁用协议
         /// </summary>
-        [JsonProperty("DropOptions")]
+        [Newtonsoft.Json.JsonProperty("DropOptions")]
         public DDoSPolicyDropOption DropOptions{ get; set; }
 
         /// <summary>
         /// 禁用端口
         /// </summary>
-        [JsonProperty("PortLimits")]
+        [Newtonsoft.Json.JsonProperty("PortLimits")]
         public DDoSPolicyPortLimit[] PortLimits{ get; set; }
 
         /// <summary>
         /// 报文过滤
         /// </summary>
-        [JsonProperty("PacketFilters")]
+        [Newtonsoft.Json.JsonProperty("PacketFilters")]
         public DDoSPolicyPacketFilter[] PacketFilters{ get; set; }
 
         /// <summary>
         /// 黑白IP名单
         /// </summary>
-        [JsonProperty("IpBlackWhiteLists")]
+        [Newtonsoft.Json.JsonProperty("IpBlackWhiteLists")]
         public IpBlackWhite[] IpBlackWhiteLists{ get; set; }
 
         /// <summary>
         /// 策略ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 策略创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 水印策略参数，最多只有一个，当没有水印策略时数组为空
         /// </summary>
-        [JsonProperty("WaterPrint")]
+        [Newtonsoft.Json.JsonProperty("WaterPrint")]
         public WaterPrintPolicy[] WaterPrint{ get; set; }
 
         /// <summary>
         /// 水印密钥，最多只有2个，当没有水印策略时数组为空
         /// </summary>
-        [JsonProperty("WaterKey")]
+        [Newtonsoft.Json.JsonProperty("WaterKey")]
         public WaterPrintKey[] WaterKey{ get; set; }
 
         /// <summary>
         /// 策略绑定的资源实例
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BoundResources")]
+        [Newtonsoft.Json.JsonProperty("BoundResources")]
         public string[] BoundResources{ get; set; }
 
         /// <summary>
         /// 策略所属的策略场景
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
 

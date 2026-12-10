@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditMediaTask : AbstractModel
+    public class EditMediaTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>PROCESSING：处理中；</li>
         /// <li>FINISH：已完成。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -43,26 +41,26 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0：成功；</li>
         /// <li>其他值：失败。</li>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// 错误信息。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 视频编辑任务的输入。
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public EditMediaTaskInput Input{ get; set; }
 
         /// <summary>
         /// 视频编辑任务的输出。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public EditMediaTaskOutput Output{ get; set; }
 
 

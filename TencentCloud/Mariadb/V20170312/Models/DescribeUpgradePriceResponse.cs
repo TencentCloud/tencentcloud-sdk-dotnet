@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUpgradePriceResponse : AbstractModel
+    public class DescribeUpgradePriceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Mariadb.V20170312.Models
         /// * 单位：默认为分，若请求参数带有AmountUnit，参考AmountUnit描述
         /// * 币种：国内站为人民币，国际站为美元
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public long? OriginalPrice{ get; set; }
 
         /// <summary>
@@ -37,19 +35,19 @@ namespace TencentCloud.Mariadb.V20170312.Models
         /// * 单位：默认为分，若请求参数带有AmountUnit，参考AmountUnit描述
         /// * 币种：国内站人民币，国际站美元
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public long? Price{ get; set; }
 
         /// <summary>
         /// 变配明细计算公式
         /// </summary>
-        [JsonProperty("Formula")]
+        [Newtonsoft.Json.JsonProperty("Formula")]
         public string Formula{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

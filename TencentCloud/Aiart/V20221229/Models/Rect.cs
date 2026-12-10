@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Aiart.V20221229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Rect : AbstractModel
+    public class Rect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>人脸框左上角横坐标。</p>
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public long? X{ get; set; }
 
         /// <summary>
         /// <p>人脸框左上角纵坐标。</p>
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public long? Y{ get; set; }
 
         /// <summary>
         /// <p>人脸框宽度。<br>单位：px</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>人脸框高度。<br>单位：px</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

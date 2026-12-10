@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DependencyTopology : AbstractModel
+    public class DependencyTopology : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点列表
         /// </summary>
-        [JsonProperty("Nodes")]
+        [Newtonsoft.Json.JsonProperty("Nodes")]
         public TopologyNode[] Nodes{ get; set; }
 
         /// <summary>
         /// 边列表
         /// </summary>
-        [JsonProperty("Edges")]
+        [Newtonsoft.Json.JsonProperty("Edges")]
         public TopologyEdge[] Edges{ get; set; }
 
 

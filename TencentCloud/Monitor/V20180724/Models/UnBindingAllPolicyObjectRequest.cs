@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnBindingAllPolicyObjectRequest : AbstractModel
+    public class UnBindingAllPolicyObjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>固定值，为&quot;monitor&quot;</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>策略组id，如传入 PolicyId 则该字段被忽略可传入任意值如 0</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// <p>告警策略ID，使用此字段时 GroupId 会被忽略</p>
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// <p>事件配置的告警</p>
         /// </summary>
-        [JsonProperty("EbSubject")]
+        [Newtonsoft.Json.JsonProperty("EbSubject")]
         public string EbSubject{ get; set; }
 
         /// <summary>
         /// <p>是否配置了事件告警</p>
         /// </summary>
-        [JsonProperty("EbEventFlag")]
+        [Newtonsoft.Json.JsonProperty("EbEventFlag")]
         public long? EbEventFlag{ get; set; }
 
 

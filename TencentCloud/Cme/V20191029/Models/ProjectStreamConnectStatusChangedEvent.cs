@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProjectStreamConnectStatusChangedEvent : AbstractModel
+    public class ProjectStreamConnectStatusChangedEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目 Id。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -37,21 +35,21 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>InputInterrupted：云转推输入断流；</li>
         /// <li>OutputInterrupted：云转推输出断流。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 云转推输入断流信息，仅当 Status 取值 InputInterrupted 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputInterruptInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInterruptInfo")]
         public StreamConnectInputInterruptInfo InputInterruptInfo{ get; set; }
 
         /// <summary>
         /// 云转推输出断流信息，仅当 Status 取值 OutputInterrupted 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputInterruptInfo")]
+        [Newtonsoft.Json.JsonProperty("OutputInterruptInfo")]
         public StreamConnectOutputInterruptInfo OutputInterruptInfo{ get; set; }
 
 

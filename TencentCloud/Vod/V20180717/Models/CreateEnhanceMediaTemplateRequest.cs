@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEnhanceMediaTemplateRequest : AbstractModel
+    public class CreateEnhanceMediaTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输出文件封装格式，可选值：mp4、flv、hls。
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// 音画质重生模板名称，长度限制：64 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模板描述信息，长度限制：256 个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 音画质重生视频控制控制信息。
         /// </summary>
-        [JsonProperty("RebuildVideoInfo")]
+        [Newtonsoft.Json.JsonProperty("RebuildVideoInfo")]
         public RebuildVideoInfo RebuildVideoInfo{ get; set; }
 
         /// <summary>
         /// 音画质重生音频控制控制信息。
         /// </summary>
-        [JsonProperty("RebuildAudioInfo")]
+        [Newtonsoft.Json.JsonProperty("RebuildAudioInfo")]
         public RebuildAudioInfo RebuildAudioInfo{ get; set; }
 
         /// <summary>
         /// 输出目标视频控制信息。
         /// </summary>
-        [JsonProperty("TargetVideoInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetVideoInfo")]
         public RebuildMediaTargetVideoStream TargetVideoInfo{ get; set; }
 
         /// <summary>
         /// 输出目标音频控制信息。
         /// </summary>
-        [JsonProperty("TargetAudioInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetAudioInfo")]
         public RebuildMediaTargetAudioStream TargetAudioInfo{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>1：去除</li>
         /// 默认值 0。
         /// </summary>
-        [JsonProperty("RemoveVideo")]
+        [Newtonsoft.Json.JsonProperty("RemoveVideo")]
         public long? RemoveVideo{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>1：去除</li>
         /// 默认值 0。
         /// </summary>
-        [JsonProperty("RemoveAudio")]
+        [Newtonsoft.Json.JsonProperty("RemoveAudio")]
         public long? RemoveAudio{ get; set; }
 
 

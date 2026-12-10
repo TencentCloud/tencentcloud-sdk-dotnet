@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveStreamPublishedListResponse : AbstractModel
+    public class DescribeLiveStreamPublishedListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推流记录信息。
         /// </summary>
-        [JsonProperty("PublishInfo")]
+        [Newtonsoft.Json.JsonProperty("PublishInfo")]
         public StreamNameInfo[] PublishInfo{ get; set; }
 
         /// <summary>
         /// 分页的页码。
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// 每页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 符合条件的总个数。
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// 总页数。
         /// </summary>
-        [JsonProperty("TotalPage")]
+        [Newtonsoft.Json.JsonProperty("TotalPage")]
         public ulong? TotalPage{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceItem : AbstractModel
+    public class ResourceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 资源类型
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public ulong? ResourceType{ get; set; }
 
         /// <summary>
         /// 资源位置
         /// </summary>
-        [JsonProperty("ResourceLoc")]
+        [Newtonsoft.Json.JsonProperty("ResourceLoc")]
         public ResourceLoc ResourceLoc{ get; set; }
 
         /// <summary>
         /// 资源地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 主账号Uin
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// 子账号Uin
         /// </summary>
-        [JsonProperty("CreatorUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUin")]
         public string CreatorUin{ get; set; }
 
         /// <summary>
         /// 资源创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 资源最后更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 资源的资源版本ID
         /// </summary>
-        [JsonProperty("LatestResourceConfigVersion")]
+        [Newtonsoft.Json.JsonProperty("LatestResourceConfigVersion")]
         public long? LatestResourceConfigVersion{ get; set; }
 
         /// <summary>
         /// 资源备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 版本个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionCount")]
+        [Newtonsoft.Json.JsonProperty("VersionCount")]
         public long? VersionCount{ get; set; }
 
         /// <summary>
         /// 关联作业数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RefJobCount")]
+        [Newtonsoft.Json.JsonProperty("RefJobCount")]
         public long? RefJobCount{ get; set; }
 
         /// <summary>
         /// 作业运行状态
         /// </summary>
-        [JsonProperty("IsJobRun")]
+        [Newtonsoft.Json.JsonProperty("IsJobRun")]
         public long? IsJobRun{ get; set; }
 
         /// <summary>
         /// 文件名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 工作空间ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public long? WorkSpaceId{ get; set; }
 
         /// <summary>
         /// 分状态统计关联作业数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RefJobStatusCountSet")]
+        [Newtonsoft.Json.JsonProperty("RefJobStatusCountSet")]
         public RefJobStatusCountItem[] RefJobStatusCountSet{ get; set; }
 
         /// <summary>
         /// 连接器名称
         /// </summary>
-        [JsonProperty("Connector")]
+        [Newtonsoft.Json.JsonProperty("Connector")]
         public string Connector{ get; set; }
 
         /// <summary>
         /// 连接器版本
         /// </summary>
-        [JsonProperty("ConnectorVersion")]
+        [Newtonsoft.Json.JsonProperty("ConnectorVersion")]
         public string ConnectorVersion{ get; set; }
 
         /// <summary>
         /// 连接方式
         /// </summary>
-        [JsonProperty("ConnectionMethod")]
+        [Newtonsoft.Json.JsonProperty("ConnectionMethod")]
         public string ConnectionMethod{ get; set; }
 
         /// <summary>
         /// connector关联的资源id
         /// </summary>
-        [JsonProperty("RelatedResourceId")]
+        [Newtonsoft.Json.JsonProperty("RelatedResourceId")]
         public string RelatedResourceId{ get; set; }
 
         /// <summary>
         /// 图标
         /// </summary>
-        [JsonProperty("Icon")]
+        [Newtonsoft.Json.JsonProperty("Icon")]
         public string Icon{ get; set; }
 
         /// <summary>
         /// 连接器中文名
         /// </summary>
-        [JsonProperty("ConnectorName")]
+        [Newtonsoft.Json.JsonProperty("ConnectorName")]
         public string ConnectorName{ get; set; }
 
         /// <summary>
         /// 连接器官网链接
         /// </summary>
-        [JsonProperty("ConnectorUrl")]
+        [Newtonsoft.Json.JsonProperty("ConnectorUrl")]
         public string ConnectorUrl{ get; set; }
 
 

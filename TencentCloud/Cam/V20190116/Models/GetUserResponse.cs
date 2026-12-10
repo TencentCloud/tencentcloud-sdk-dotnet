@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetUserResponse : AbstractModel
+    public class GetUserResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子用户用户 UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// 子用户用户名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 子用户 UID
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public ulong? Uid{ get; set; }
 
         /// <summary>
         /// 子用户备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 子用户能否登录控制台 0-无法登录控制台，1-可以登录控制台
         /// </summary>
-        [JsonProperty("ConsoleLogin")]
+        [Newtonsoft.Json.JsonProperty("ConsoleLogin")]
         public ulong? ConsoleLogin{ get; set; }
 
         /// <summary>
         /// 手机号
         /// </summary>
-        [JsonProperty("PhoneNum")]
+        [Newtonsoft.Json.JsonProperty("PhoneNum")]
         public string PhoneNum{ get; set; }
 
         /// <summary>
         /// 区号
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public string CountryCode{ get; set; }
 
         /// <summary>
         /// 邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 最近一次登录ip
         /// </summary>
-        [JsonProperty("RecentlyLoginIP")]
+        [Newtonsoft.Json.JsonProperty("RecentlyLoginIP")]
         public string RecentlyLoginIP{ get; set; }
 
         /// <summary>
         /// 最近一次登录时间
         /// </summary>
-        [JsonProperty("RecentlyLoginTime")]
+        [Newtonsoft.Json.JsonProperty("RecentlyLoginTime")]
         public string RecentlyLoginTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

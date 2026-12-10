@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenPostgRESTServiceRequest : AbstractModel
+    public class OpenPostgRESTServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// <p>是否开启外网</p>
         /// </summary>
-        [JsonProperty("EnableWanNet")]
+        [Newtonsoft.Json.JsonProperty("EnableWanNet")]
         public bool? EnableWanNet{ get; set; }
 
         /// <summary>
         /// <p>PostgREST服务参数</p>
         /// </summary>
-        [JsonProperty("RestConfig")]
+        [Newtonsoft.Json.JsonProperty("RestConfig")]
         public ParamEntry[] RestConfig{ get; set; }
 
         /// <summary>
         /// <p>VPC</p><p>参数格式：私有网络ID，形如vpc-e6w23k31。非必选，不传默认使用实例的vpc</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>私有网络子网ID，形如subnet-51lcif9y。非必选，不传则使用实例的子网</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComponentSeal : AbstractModel
+    public class ComponentSeal : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 签署区ID
         /// </summary>
-        [JsonProperty("ComponentId")]
+        [Newtonsoft.Json.JsonProperty("ComponentId")]
         public string ComponentId{ get; set; }
 
         /// <summary>
         /// 印章ID
         /// </summary>
-        [JsonProperty("SealId")]
+        [Newtonsoft.Json.JsonProperty("SealId")]
         public string SealId{ get; set; }
 
 

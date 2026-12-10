@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodParameter : AbstractModel
+    public class PodParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TKE或EKS集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Emr.V20190103.Models
         ///   ]
         /// }
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
@@ -147,7 +145,7 @@ namespace TencentCloud.Emr.V20190103.Models
         ///     }
         ///   }
         /// </summary>
-        [JsonProperty("Parameter")]
+        [Newtonsoft.Json.JsonProperty("Parameter")]
         public string Parameter{ get; set; }
 
 

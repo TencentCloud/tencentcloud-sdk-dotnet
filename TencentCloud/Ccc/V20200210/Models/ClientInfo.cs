@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClientInfo : AbstractModel
+    public class ClientInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 登录的端类型，"Web"表示web工作台，"WeChatMiniProgram"表示微信小程序
         /// </summary>
-        [JsonProperty("ClientType")]
+        [Newtonsoft.Json.JsonProperty("ClientType")]
         public string ClientType{ get; set; }
 
         /// <summary>
         /// 当前登录的端是否在前台。若登录的端是Web，则该值为true；若登录的端是WeChatMiniProgram，true表示打开着微信小程序，false表示微信小程序退到后台
         /// </summary>
-        [JsonProperty("IsConnected")]
+        [Newtonsoft.Json.JsonProperty("IsConnected")]
         public bool? IsConnected{ get; set; }
 
 

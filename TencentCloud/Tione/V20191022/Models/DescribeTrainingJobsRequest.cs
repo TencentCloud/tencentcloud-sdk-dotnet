@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrainingJobsRequest : AbstractModel
+    public class DescribeTrainingJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 限制数目
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 创建时间晚于
         /// </summary>
-        [JsonProperty("CreationTimeAfter")]
+        [Newtonsoft.Json.JsonProperty("CreationTimeAfter")]
         public string CreationTimeAfter{ get; set; }
 
         /// <summary>
         /// 创建时间早于
         /// </summary>
-        [JsonProperty("CreationTimeBefore")]
+        [Newtonsoft.Json.JsonProperty("CreationTimeBefore")]
         public string CreationTimeBefore{ get; set; }
 
         /// <summary>
         /// 根据名称过滤
         /// </summary>
-        [JsonProperty("NameContains")]
+        [Newtonsoft.Json.JsonProperty("NameContains")]
         public string NameContains{ get; set; }
 
         /// <summary>
         /// 根据状态过滤
         /// </summary>
-        [JsonProperty("StatusEquals")]
+        [Newtonsoft.Json.JsonProperty("StatusEquals")]
         public string StatusEquals{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Tione.V20191022.Models
         /// instance-name - String - 是否必填：否 -（过滤条件）按照名称过滤。
         /// search-by-name - String - 是否必填：否 -（过滤条件）按照名称检索，模糊匹配。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

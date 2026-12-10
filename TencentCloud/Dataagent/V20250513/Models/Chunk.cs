@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Chunk : AbstractModel
+    public class Chunk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>切片ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>切片内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>切片的字数</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// <p>切片概要</p>
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// <p>分段类型</p><p>枚举值：</p><ul><li>0： 自动分段</li><li>1： 新建分段</li></ul>
         /// </summary>
-        [JsonProperty("ChunkSource")]
+        [Newtonsoft.Json.JsonProperty("ChunkSource")]
         public long? ChunkSource{ get; set; }
 
 

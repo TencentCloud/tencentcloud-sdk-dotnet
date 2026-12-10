@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cat.V20180409.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Tag : AbstractModel
+    public class Tag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// key
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// value
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
 

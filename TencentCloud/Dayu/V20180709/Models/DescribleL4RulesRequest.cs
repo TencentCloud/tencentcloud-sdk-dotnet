@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribleL4RulesRequest : AbstractModel
+    public class DescribleL4RulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大禹子产品代号（bgpip表示高防IP；net表示高防IP专业版）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 规则ID，可选参数，填写后获取指定的规则
         /// </summary>
-        [JsonProperty("RuleIdList")]
+        [Newtonsoft.Json.JsonProperty("RuleIdList")]
         public string[] RuleIdList{ get; set; }
 
         /// <summary>
         /// 一页条数，填0表示不分页
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 页起始偏移，取值为(页码-1)*一页条数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

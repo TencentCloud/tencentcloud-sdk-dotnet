@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceInfo : AbstractModel
+    public class VoiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>音色ID</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>音色名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>音色描述信息</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>音色类别</p><p>枚举值：</p><ul><li>system： 系统音色</li></ul>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>female： 女</li></ul>
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// <p>年龄</p><p>枚举值：</p><ul><li>child： 儿童</li><li>teenager： 少年</li><li>youth： 青年</li><li>middle_aged： 中年</li><li>senior： 老年</li><li>unknown： 未知</li></ul>
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public string Age{ get; set; }
 
         /// <summary>
         /// <p>支持语种列表</p><p>如：en</p>
         /// </summary>
-        [JsonProperty("Languages")]
+        [Newtonsoft.Json.JsonProperty("Languages")]
         public string[] Languages{ get; set; }
 
         /// <summary>
         /// <p>试听音频URL</p>
         /// </summary>
-        [JsonProperty("AudioUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioUrl")]
         public string AudioUrl{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p><p>如：温柔</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string[] Labels{ get; set; }
 
         /// <summary>
         /// <p>推荐场景</p><p>如：教育</p>
         /// </summary>
-        [JsonProperty("Scenes")]
+        [Newtonsoft.Json.JsonProperty("Scenes")]
         public string[] Scenes{ get; set; }
 
         /// <summary>
         /// <p>音色所属引擎</p>
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// <p>音色创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>音色信息更新时间</p>
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

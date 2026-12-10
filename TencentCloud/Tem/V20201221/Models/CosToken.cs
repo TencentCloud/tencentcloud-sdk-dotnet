@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosToken : AbstractModel
+    public class CosToken : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一请求 ID
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// 存储桶桶名
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// 存储桶所在区域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 临时密钥的SecretId
         /// </summary>
-        [JsonProperty("TmpSecretId")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretId")]
         public string TmpSecretId{ get; set; }
 
         /// <summary>
         /// 临时密钥的SecretKey
         /// </summary>
-        [JsonProperty("TmpSecretKey")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretKey")]
         public string TmpSecretKey{ get; set; }
 
         /// <summary>
         /// 临时密钥的 sessionToken
         /// </summary>
-        [JsonProperty("SessionToken")]
+        [Newtonsoft.Json.JsonProperty("SessionToken")]
         public string SessionToken{ get; set; }
 
         /// <summary>
         /// 临时密钥获取的开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 临时密钥的 expiredTime
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// 包完整路径
         /// </summary>
-        [JsonProperty("FullPath")]
+        [Newtonsoft.Json.JsonProperty("FullPath")]
         public string FullPath{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPLineInfo : AbstractModel
+    public class IPLineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,31 +31,31 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// "abroad"：境外线路IP
         /// ]
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 线路IP
         /// </summary>
-        [JsonProperty("Eip")]
+        [Newtonsoft.Json.JsonProperty("Eip")]
         public string Eip{ get; set; }
 
         /// <summary>
         /// 实例对应的cname
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// 资源flag，0：高防包资源，1：高防IP资源，2：非高防资源IP
         /// </summary>
-        [JsonProperty("ResourceFlag")]
+        [Newtonsoft.Json.JsonProperty("ResourceFlag")]
         public long? ResourceFlag{ get; set; }
 
         /// <summary>
         /// 域名化资产对应的域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

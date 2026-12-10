@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VertexDetail : AbstractModel
+    public class VertexDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该节点类型，进程:1；网络:2；文件:3；ssh:4
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 各节点类型用到的时间，2022-11-29 00:00:00 格式
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 告警信息
         /// </summary>
-        [JsonProperty("AlarmInfo")]
+        [Newtonsoft.Json.JsonProperty("AlarmInfo")]
         public AlarmInfo[] AlarmInfo{ get; set; }
 
         /// <summary>
         /// 进程名，当该节点为进程时生效
         /// </summary>
-        [JsonProperty("ProcName")]
+        [Newtonsoft.Json.JsonProperty("ProcName")]
         public string ProcName{ get; set; }
 
         /// <summary>
         /// 命令行，当该节点为进程时生效
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
         /// <summary>
         /// 进程id，当该节点为进程时生效
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public string Pid{ get; set; }
 
         /// <summary>
         /// 文件md5，当该节点为文件时生效
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// 文件写入内容，当该节点为文件时生效
         /// </summary>
-        [JsonProperty("FileContent")]
+        [Newtonsoft.Json.JsonProperty("FileContent")]
         public string FileContent{ get; set; }
 
         /// <summary>
         /// 文件路径，当该节点为文件时生效
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// 文件创建时间，当该节点为文件时生效
         /// </summary>
-        [JsonProperty("FileCreateTime")]
+        [Newtonsoft.Json.JsonProperty("FileCreateTime")]
         public string FileCreateTime{ get; set; }
 
         /// <summary>
         /// 请求目的地址，当该节点为网络时生效
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 目标端口，当该节点为网络时生效
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public ulong? DstPort{ get; set; }
 
         /// <summary>
         /// 登录源ip，当该节点为ssh时生效
         /// </summary>
-        [JsonProperty("SrcIP")]
+        [Newtonsoft.Json.JsonProperty("SrcIP")]
         public string SrcIP{ get; set; }
 
         /// <summary>
         /// 登录用户名用户组，当该节点为ssh时生效
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 漏洞名称，当该节点为漏洞时生效
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// 漏洞利用时间，当该节点为漏洞时生效
         /// </summary>
-        [JsonProperty("VulTime")]
+        [Newtonsoft.Json.JsonProperty("VulTime")]
         public string VulTime{ get; set; }
 
         /// <summary>
         /// http请求内容，当该节点为漏洞时生效
         /// </summary>
-        [JsonProperty("HttpContent")]
+        [Newtonsoft.Json.JsonProperty("HttpContent")]
         public string HttpContent{ get; set; }
 
         /// <summary>
         /// 漏洞利用者来源ip，当该节点为漏洞时生效
         /// </summary>
-        [JsonProperty("VulSrcIP")]
+        [Newtonsoft.Json.JsonProperty("VulSrcIP")]
         public string VulSrcIP{ get; set; }
 
         /// <summary>
         /// 点id
         /// </summary>
-        [JsonProperty("VertexId")]
+        [Newtonsoft.Json.JsonProperty("VertexId")]
         public string VertexId{ get; set; }
 
 

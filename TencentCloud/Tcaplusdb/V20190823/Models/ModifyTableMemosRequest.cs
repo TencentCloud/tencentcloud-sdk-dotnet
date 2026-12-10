@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTableMemosRequest : AbstractModel
+    public class ModifyTableMemosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表所属集群实例ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 选定表详情列表
         /// </summary>
-        [JsonProperty("TableMemos")]
+        [Newtonsoft.Json.JsonProperty("TableMemos")]
         public SelectedTableInfoNew[] TableMemos{ get; set; }
 
 

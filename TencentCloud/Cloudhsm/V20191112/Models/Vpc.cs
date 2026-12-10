@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Vpc : AbstractModel
+    public class Vpc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vpc名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// VpcId
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 是否为默认VPC
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
 

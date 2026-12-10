@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaTransitionItem : AbstractModel
+    public class MediaTransitionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转场 Id 。暂只支持一个转场。
         /// </summary>
-        [JsonProperty("TransitionId")]
+        [Newtonsoft.Json.JsonProperty("TransitionId")]
         public string TransitionId{ get; set; }
 
         /// <summary>
         /// 转场持续时间，单位为秒，默认为2秒。进行转场处理的两个媒体片段，第二个片段在轨道上的起始时间会自动进行调整，设置为前面一个片段的结束时间减去转场的持续时间。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourcePlan : AbstractModel
+    public class ResourcePlan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云服务器实例 ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>备份路径，[0,20]</p>
         /// </summary>
-        [JsonProperty("BackupPaths")]
+        [Newtonsoft.Json.JsonProperty("BackupPaths")]
         public string[] BackupPaths{ get; set; }
 
         /// <summary>
         /// <p>包含文件类型，[0,20]</p>
         /// </summary>
-        [JsonProperty("IncludeFileTypes")]
+        [Newtonsoft.Json.JsonProperty("IncludeFileTypes")]
         public string[] IncludeFileTypes{ get; set; }
 
         /// <summary>
         /// <p>排除路径，[0,20]</p>
         /// </summary>
-        [JsonProperty("ExcludePatterns")]
+        [Newtonsoft.Json.JsonProperty("ExcludePatterns")]
         public string[] ExcludePatterns{ get; set; }
 
         /// <summary>
         /// <p>是否排除系统目录</p>
         /// </summary>
-        [JsonProperty("ExcludeSystemDirectories")]
+        [Newtonsoft.Json.JsonProperty("ExcludeSystemDirectories")]
         public bool? ExcludeSystemDirectories{ get; set; }
 
         /// <summary>
         /// <p>是否立即触发全量备份</p>
         /// </summary>
-        [JsonProperty("ExecuteImmediately")]
+        [Newtonsoft.Json.JsonProperty("ExecuteImmediately")]
         public bool? ExecuteImmediately{ get; set; }
 
         /// <summary>
         /// <p>cos备份是否备份ACL</p>
         /// </summary>
-        [JsonProperty("EnableObjectAcl")]
+        [Newtonsoft.Json.JsonProperty("EnableObjectAcl")]
         public bool? EnableObjectAcl{ get; set; }
 
         /// <summary>
         /// <p>cos备份是否备份tag</p>
         /// </summary>
-        [JsonProperty("EnableObjectTags")]
+        [Newtonsoft.Json.JsonProperty("EnableObjectTags")]
         public bool? EnableObjectTags{ get; set; }
 
 

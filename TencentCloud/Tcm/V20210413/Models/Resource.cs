@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Resource : AbstractModel
+    public class Resource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源类型 cpu/memory
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 资源数量
         /// </summary>
-        [JsonProperty("Quantity")]
+        [Newtonsoft.Json.JsonProperty("Quantity")]
         public string Quantity{ get; set; }
 
 

@@ -18,25 +18,22 @@
 namespace TencentCloud.Organization.V20181225
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Organization.V20181225.Models;
 
-   public class OrganizationClient : AbstractClient{
+   public class OrganizationClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "organization.tencentcloudapi.com";
        private const string version = "2018-12-25";
-       private const string sdkVersion = "SDK_NET_3.0.1545";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public OrganizationClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public OrganizationClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Organization.V20181225
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public OrganizationClient(Credential credential, string region, ClientProfile profile)
+        public OrganizationClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;

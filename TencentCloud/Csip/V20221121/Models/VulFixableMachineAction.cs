@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixableMachineAction : AbstractModel
+    public class VulFixableMachineAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// UPGRADE_PROTECTION：升级防护
         /// REINSTALL_CLIENT：重新安装客户端
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// 动作按钮文案
         /// </summary>
-        [JsonProperty("ActionText")]
+        [Newtonsoft.Json.JsonProperty("ActionText")]
         public string ActionText{ get; set; }
 
 

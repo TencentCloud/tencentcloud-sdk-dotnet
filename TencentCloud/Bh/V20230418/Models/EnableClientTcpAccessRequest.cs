@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableClientTcpAccessRequest : AbstractModel
+    public class EnableClientTcpAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 堡垒机id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

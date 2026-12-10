@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditPermissionApplyOrderRequest : AbstractModel
+    public class AuditPermissionApplyOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>空间 ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>申请单 ID</p>
         /// </summary>
-        [JsonProperty("ApplyId")]
+        [Newtonsoft.Json.JsonProperty("ApplyId")]
         public string ApplyId{ get; set; }
 
         /// <summary>
         /// <p>审批结果</p><p>枚举值：</p><ul><li>Approve： 通过</li><li>Reject： 拒绝</li></ul>
         /// </summary>
-        [JsonProperty("AuditResult")]
+        [Newtonsoft.Json.JsonProperty("AuditResult")]
         public string AuditResult{ get; set; }
 
         /// <summary>
         /// <p>审批意见</p>
         /// </summary>
-        [JsonProperty("AuditOpinion")]
+        [Newtonsoft.Json.JsonProperty("AuditOpinion")]
         public string AuditOpinion{ get; set; }
 
 

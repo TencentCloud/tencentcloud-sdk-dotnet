@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupDetailResponse : AbstractModel
+    public class DescribeBackupDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份 ID。</p>
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public string BackupId{ get; set; }
 
         /// <summary>
         /// <p>备份开始时间。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>备份结束时间。</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>备份方式。 </p><ul><li>1：手动备份。</li><li>0：自动备份。</li></ul>
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// <p>备份状态。 </p><ul><li>1：备份被其它流程锁定。</li><li>2：备份正常，没有被任何流程锁定。</li><li>-1：备份已过期。</li><li>3：备份正在被导出。</li><li>4：备份导出成功。</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>备份的备注信息。</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>备份是否被锁定。</p><ul><li>0：未被锁定。</li><li>1：已被锁定。</li></ul>
         /// </summary>
-        [JsonProperty("Locked")]
+        [Newtonsoft.Json.JsonProperty("Locked")]
         public long? Locked{ get; set; }
 
         /// <summary>
         /// <p>备份文件大小。单位：Byte。</p>
         /// </summary>
-        [JsonProperty("BackupSize")]
+        [Newtonsoft.Json.JsonProperty("BackupSize")]
         public long? BackupSize{ get; set; }
 
         /// <summary>
         /// <p>实例类型。</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
         /// <summary>
         /// <p>单分片内存规格大小，单位：MB。</p>
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public long? MemSize{ get; set; }
 
         /// <summary>
         /// <p>分片数量。</p>
         /// </summary>
-        [JsonProperty("ShardNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNum")]
         public long? ShardNum{ get; set; }
 
         /// <summary>
         /// <p>副本数量。</p>
         /// </summary>
-        [JsonProperty("ReplicasNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicasNum")]
         public long? ReplicasNum{ get; set; }
 
         /// <summary>
         /// <p>是否已加密。</p><p>枚举值：</p><ul><li>true： 已加密</li><li>false： 未加密</li></ul>
         /// </summary>
-        [JsonProperty("Encrypted")]
+        [Newtonsoft.Json.JsonProperty("Encrypted")]
         public bool? Encrypted{ get; set; }
 
         /// <summary>
         /// <p>解密密钥。</p>
         /// </summary>
-        [JsonProperty("DecryptKey")]
+        [Newtonsoft.Json.JsonProperty("DecryptKey")]
         public string DecryptKey{ get; set; }
 
         /// <summary>
         /// <p>KMS的密钥ID。</p>
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
         /// <p>加密该备份文件的加密算法。</p><p>枚举值：</p><ul><li>AES-256-CBC： 当前仅支持AES-256-CBC</li></ul>
         /// </summary>
-        [JsonProperty("KeyAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("KeyAlgorithm")]
         public string KeyAlgorithm{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

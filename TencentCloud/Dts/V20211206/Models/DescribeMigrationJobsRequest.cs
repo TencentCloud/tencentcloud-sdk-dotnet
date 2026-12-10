@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMigrationJobsRequest : AbstractModel
+    public class DescribeMigrationJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据迁移任务ID，如：dts-amm1jw5q</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>数据迁移任务名称</p>
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// <p>数据迁移任务状态，可取值包括：created(创建完成)、checking(校验中)、checkPass(校验通过)、checkNotPass(校验不通过)、readyRun(准备运行)、running(任务运行中)、readyComplete(准备完成)、success(任务成功)、failed(任务失败)、stopping(中止中)、completing(完成中)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
         /// <p>源实例ID，格式如：cdb-c1nl9rpv</p>
         /// </summary>
-        [JsonProperty("SrcInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceId")]
         public string SrcInstanceId{ get; set; }
 
         /// <summary>
         /// <p>源实例地域，如：ap-guangzhou</p>
         /// </summary>
-        [JsonProperty("SrcRegion")]
+        [Newtonsoft.Json.JsonProperty("SrcRegion")]
         public string SrcRegion{ get; set; }
 
         /// <summary>
         /// <p>源实例数据库类型，如：sqlserver,mysql,mongodb,redis,tendis,keewidb,clickhouse,cynosdbmysql,percona,tdsqlpercona,mariadb,tdsqlmysql,postgresql</p>
         /// </summary>
-        [JsonProperty("SrcDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("SrcDatabaseType")]
         public string[] SrcDatabaseType{ get; set; }
 
         /// <summary>
         /// <p>源实例接入类型，值包括：extranet(外网)、vpncloud(云vpn接入的实例)、dcg(专线接入的实例)、ccn(云联网接入的实例)、cdb(云上cdb实例)、cvm(cvm自建实例)</p>
         /// </summary>
-        [JsonProperty("SrcAccessType")]
+        [Newtonsoft.Json.JsonProperty("SrcAccessType")]
         public string[] SrcAccessType{ get; set; }
 
         /// <summary>
         /// <p>目标实例ID，格式如：cdb-c1nl9rpv</p>
         /// </summary>
-        [JsonProperty("DstInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DstInstanceId")]
         public string DstInstanceId{ get; set; }
 
         /// <summary>
         /// <p>目标实例地域，如：ap-guangzhou</p>
         /// </summary>
-        [JsonProperty("DstRegion")]
+        [Newtonsoft.Json.JsonProperty("DstRegion")]
         public string DstRegion{ get; set; }
 
         /// <summary>
         /// <p>目标源实例数据库类型，如：sqlserver,mysql,mongodb,redis,tendis,keewidb,clickhouse,cynosdbmysql,percona,tdsqlpercona,mariadb,tdsqlmysql,postgresql</p>
         /// </summary>
-        [JsonProperty("DstDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DstDatabaseType")]
         public string[] DstDatabaseType{ get; set; }
 
         /// <summary>
         /// <p>目标实例接入类型，值包括：extranet(外网)、vpncloud(云vpn接入的实例)、dcg(专线接入的实例)、ccn(云联网接入的实例)、cdb(云上cdb实例)、cvm(cvm自建实例)</p>
         /// </summary>
-        [JsonProperty("DstAccessType")]
+        [Newtonsoft.Json.JsonProperty("DstAccessType")]
         public string[] DstAccessType{ get; set; }
 
         /// <summary>
         /// <p>任务运行模式，值包括：immediate(立即运行)，timed(定时运行)</p>
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public string RunMode{ get; set; }
 
         /// <summary>
         /// <p>排序方式，可能取值为asc、desc，默认按照创建时间倒序</p>
         /// </summary>
-        [JsonProperty("OrderSeq")]
+        [Newtonsoft.Json.JsonProperty("OrderSeq")]
         public string OrderSeq{ get; set; }
 
         /// <summary>
         /// <p>返回实例数量，默认20，有效区间[1,100]</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认为0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>标签过滤</p>
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProClusterRequest : AbstractModel
+    public class CreateProClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>多可用区部署选择三个可用区，示例[200002,200003,200004]<br>单可用区部署选择一个可用区，示例[200002]</p><p>专业版：当选择PULSAR.P2.MINI1时只支持两个可用区，其他规格支持三个可用区<br>标准版（PULSAR.S2系列）：只支持两个可用区</p>
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public long?[] ZoneIds{ get; set; }
 
         /// <summary>
         /// <p>集群规格代号<br>参考 <a href="https://cloud.tencent.com/document/product/1179/83705">专业集群规格</a></p>
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// <p>1: true，开启自动按月续费</p><p>0: false，关闭自动按月续费</p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>购买时长，取值范围：1～50</p>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// <p>集群名称不能为空，支持数字、字母、中文以及符号 “-_=:.”，长度不超过64个字符</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>是否自动选择代金券 1是 0否 默认为0</p>
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public long? AutoVoucher{ get; set; }
 
         /// <summary>
         /// <p>存储规格<br>参考 <a href="https://cloud.tencent.com/document/product/1179/83705">专业集群规格</a></p>
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public long? StorageSize{ get; set; }
 
         /// <summary>
         /// <p>vpc网络标签</p>
         /// </summary>
-        [JsonProperty("Vpc")]
+        [Newtonsoft.Json.JsonProperty("Vpc")]
         public VpcInfo Vpc{ get; set; }
 
         /// <summary>
         /// <p>集群的标签列表(已废弃)</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>集群版本信息</p>
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public string InstanceVersion{ get; set; }
 
         /// <summary>
         /// <p>用户自定义租户名，可选。<br>不能为空，支持数字、字母以及符号 “-_=:.”，长度不超过 64 个字符。<br>未传时使用默认规则（实例 ID 作为租户名）。</p>
         /// </summary>
-        [JsonProperty("UserTenant")]
+        [Newtonsoft.Json.JsonProperty("UserTenant")]
         public string UserTenant{ get; set; }
 
         /// <summary>
         /// <p>是否开启弹性TPS（1：开启，0：关闭），仅专业版P1固定存储集群支持</p>
         /// </summary>
-        [JsonProperty("ElasticTpsEnabled")]
+        [Newtonsoft.Json.JsonProperty("ElasticTpsEnabled")]
         public long? ElasticTpsEnabled{ get; set; }
 
 

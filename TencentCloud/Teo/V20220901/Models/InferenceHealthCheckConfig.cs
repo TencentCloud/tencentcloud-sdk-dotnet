@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceHealthCheckConfig : AbstractModel
+    public class InferenceHealthCheckConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>启动探针。</p><p>若不填充，则不配置启动探针检查。</p>
         /// </summary>
-        [JsonProperty("StartupProbe")]
+        [Newtonsoft.Json.JsonProperty("StartupProbe")]
         public InferenceProbe StartupProbe{ get; set; }
 
         /// <summary>
         /// <p>存活探针。</p><p>若不填充，则不配置存活探针检查。</p>
         /// </summary>
-        [JsonProperty("LivenessProbe")]
+        [Newtonsoft.Json.JsonProperty("LivenessProbe")]
         public InferenceProbe LivenessProbe{ get; set; }
 
         /// <summary>
         /// <p>就绪探针。</p><p>若不填充，则不配置就绪探针检查。</p>
         /// </summary>
-        [JsonProperty("ReadinessProbe")]
+        [Newtonsoft.Json.JsonProperty("ReadinessProbe")]
         public InferenceProbe ReadinessProbe{ get; set; }
 
 

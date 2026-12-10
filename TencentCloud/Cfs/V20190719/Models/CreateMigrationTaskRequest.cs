@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMigrationTaskRequest : AbstractModel
+    public class CreateMigrationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>迁移任务名称</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>迁移方式标志位，默认为0。0：桶迁移；1：清单迁移</p>
         /// </summary>
-        [JsonProperty("MigrationType")]
+        [Newtonsoft.Json.JsonProperty("MigrationType")]
         public ulong? MigrationType{ get; set; }
 
         /// <summary>
         /// <p>迁移模式，默认为0。0: 全量迁移</p>
         /// </summary>
-        [JsonProperty("MigrationMode")]
+        [Newtonsoft.Json.JsonProperty("MigrationMode")]
         public ulong? MigrationMode{ get; set; }
 
         /// <summary>
         /// <p>数据源账号的 SecretId</p>
         /// </summary>
-        [JsonProperty("SrcSecretId")]
+        [Newtonsoft.Json.JsonProperty("SrcSecretId")]
         public string SrcSecretId{ get; set; }
 
         /// <summary>
         /// <p>数据源账号的 SecretKey</p>
         /// </summary>
-        [JsonProperty("SrcSecretKey")]
+        [Newtonsoft.Json.JsonProperty("SrcSecretKey")]
         public string SrcSecretKey{ get; set; }
 
         /// <summary>
         /// <p>文件系统实例 ID，通过查询文件系统 <a href="https://cloud.tencent.com/document/product/582/38170">DescribeCfsFileSystems</a> 获取</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>文件系统内目录路径，不涉及实际挂载子目录/根目录，无需以/cfs/作为前缀</p>
         /// </summary>
-        [JsonProperty("FsPath")]
+        [Newtonsoft.Json.JsonProperty("FsPath")]
         public string FsPath{ get; set; }
 
         /// <summary>
         /// <p>同名文件迁移时覆盖策略，默认为0。0: 最后修改时间优先；1: 全覆盖；2: 不覆盖</p>
         /// </summary>
-        [JsonProperty("CoverType")]
+        [Newtonsoft.Json.JsonProperty("CoverType")]
         public ulong? CoverType{ get; set; }
 
         /// <summary>
         /// <p>数据源服务商</p><p>枚举值：</p><ul><li>COS： 腾讯云COS</li><li>OSS： 阿里云OSS</li><li>OBS： 华为云OBS</li><li>BOS： 百度云BOS</li><li>TOS： 火山引擎TOS</li></ul>
         /// </summary>
-        [JsonProperty("SrcService")]
+        [Newtonsoft.Json.JsonProperty("SrcService")]
         public string SrcService{ get; set; }
 
         /// <summary>
         /// <p>数据源桶名称；桶迁移时，BucketName 和 BucketAddress 必填其一，清单迁移时无需填写此参数</p>
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// <p>数据源桶地域</p>
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// <p>数据源桶地址；桶迁移时，BucketName 和 BucketAddress 必填其一，清单迁移时无需填写此参数</p>
         /// </summary>
-        [JsonProperty("BucketAddress")]
+        [Newtonsoft.Json.JsonProperty("BucketAddress")]
         public string BucketAddress{ get; set; }
 
         /// <summary>
         /// <p>清单地址，迁移方式为清单迁移时必填</p>
         /// </summary>
-        [JsonProperty("ListAddress")]
+        [Newtonsoft.Json.JsonProperty("ListAddress")]
         public string ListAddress{ get; set; }
 
         /// <summary>
         /// <p>目标文件系统名称</p>
         /// </summary>
-        [JsonProperty("FsName")]
+        [Newtonsoft.Json.JsonProperty("FsName")]
         public string FsName{ get; set; }
 
         /// <summary>
         /// <p>源桶路径，默认为 /</p>
         /// </summary>
-        [JsonProperty("BucketPath")]
+        [Newtonsoft.Json.JsonProperty("BucketPath")]
         public string BucketPath{ get; set; }
 
         /// <summary>
         /// <p>迁移方向；0：对象存储迁移至文件系统，1：文件系统迁移至对象存储。默认为0</p>
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
 

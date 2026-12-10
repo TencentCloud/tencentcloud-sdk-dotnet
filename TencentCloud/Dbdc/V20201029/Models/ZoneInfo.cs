@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneInfo : AbstractModel
+    public class ZoneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>支持的可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>可用区状态</p><p>枚举值：</p><ul><li>SELL： 正常售卖</li><li>SOLD_OUT： 售罄</li></ul>
         /// </summary>
-        [JsonProperty("ZoneState")]
+        [Newtonsoft.Json.JsonProperty("ZoneState")]
         public string ZoneState{ get; set; }
 
 

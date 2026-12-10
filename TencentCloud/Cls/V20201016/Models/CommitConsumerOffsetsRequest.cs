@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommitConsumerOffsetsRequest : AbstractModel
+    public class CommitConsumerOffsetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消费组标识
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// 消费机器名称
         /// </summary>
-        [JsonProperty("Consumer")]
+        [Newtonsoft.Json.JsonProperty("Consumer")]
         public string Consumer{ get; set; }
 
         /// <summary>
         /// 日志集id
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// topic分区点位信息
         /// </summary>
-        [JsonProperty("TopicPartitionOffsetsInfo")]
+        [Newtonsoft.Json.JsonProperty("TopicPartitionOffsetsInfo")]
         public TopicPartitionOffsetInfo[] TopicPartitionOffsetsInfo{ get; set; }
 
 

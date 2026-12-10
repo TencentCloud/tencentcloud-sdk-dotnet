@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthModeSetting : AbstractModel
+    public class AuthModeSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 双因子认证，0-不开启，1-OTP，2-短信
         /// </summary>
-        [JsonProperty("AuthMode")]
+        [Newtonsoft.Json.JsonProperty("AuthMode")]
         public ulong? AuthMode{ get; set; }
 
 

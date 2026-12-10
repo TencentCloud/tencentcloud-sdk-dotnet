@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WarmupSetting : AbstractModel
+    public class WarmupSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启预热
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 预热时间，单位秒
         /// </summary>
-        [JsonProperty("WarmupTime")]
+        [Newtonsoft.Json.JsonProperty("WarmupTime")]
         public ulong? WarmupTime{ get; set; }
 
         /// <summary>
         /// 预热曲率，取值 1~5
         /// </summary>
-        [JsonProperty("Curvature")]
+        [Newtonsoft.Json.JsonProperty("Curvature")]
         public ulong? Curvature{ get; set; }
 
         /// <summary>
         /// 是否开启预热保护，在开启保护的情况下，超过 50% 的节点处于预热中，则会中止预热
         /// </summary>
-        [JsonProperty("EnabledProtection")]
+        [Newtonsoft.Json.JsonProperty("EnabledProtection")]
         public bool? EnabledProtection{ get; set; }
 
 

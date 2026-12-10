@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvokeAISearchServiceRequest : AbstractModel
+    public class InvokeAISearchServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品ID</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>设备名称</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>自然语言查询</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>搜索结果总结的语言类型，支持的类型有：en-US、zh-CN、id-ID、th-TH</p>
         /// </summary>
-        [JsonProperty("SummaryLang")]
+        [Newtonsoft.Json.JsonProperty("SummaryLang")]
         public string SummaryLang{ get; set; }
 
         /// <summary>
         /// <p>通道ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
         /// <summary>
         /// <p>是否需要返回总结，默认为True；  开启后会加大接口响应时长</p>
         /// </summary>
-        [JsonProperty("EnableSummary")]
+        [Newtonsoft.Json.JsonProperty("EnableSummary")]
         public bool? EnableSummary{ get; set; }
 
         /// <summary>
         /// <p>开始时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
         /// </summary>
-        [JsonProperty("StartTimeMs")]
+        [Newtonsoft.Json.JsonProperty("StartTimeMs")]
         public long? StartTimeMs{ get; set; }
 
         /// <summary>
         /// <p>结束时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
         /// </summary>
-        [JsonProperty("EndTimeMs")]
+        [Newtonsoft.Json.JsonProperty("EndTimeMs")]
         public long? EndTimeMs{ get; set; }
 
         /// <summary>
         /// <p>时区。默认值：Asia/Shanghai</p><p>注：<br>符合iana标准 https://www.iana.org/time-zones，例如Asia/Shanghai、Asia/Bangkok</p>
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// <p>取值为1表示高级搜索，取值为2表示简单搜索，默认为1</p>
         /// </summary>
-        [JsonProperty("SearchMode")]
+        [Newtonsoft.Json.JsonProperty("SearchMode")]
         public long? SearchMode{ get; set; }
 
         /// <summary>
         /// <p>最终输出的条数；仅当SearchMode为2时支持自定义设置，默认为50</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>向量搜索的相似度搜索半径，取值范围[-1, 1]；仅当SearchMode为2时支持自定义设置，默认为0.5</p>
         /// </summary>
-        [JsonProperty("VectorSearchRadius")]
+        [Newtonsoft.Json.JsonProperty("VectorSearchRadius")]
         public float? VectorSearchRadius{ get; set; }
 
         /// <summary>
         /// <p>指定向量搜索最相似的 Top K；仅当SearchMode为2时支持自定义设置，默认为100</p>
         /// </summary>
-        [JsonProperty("VectorSearchTopK")]
+        [Newtonsoft.Json.JsonProperty("VectorSearchTopK")]
         public long? VectorSearchTopK{ get; set; }
 
         /// <summary>
         /// <p>搜索结果的排序方式，可选值：</p><ul><li><code>CORRELATION</code>：按相关性（默认）</li><li><code>TIME_ASC</code>：按时间升序</li><li><code>TIME_DESC</code>：按时间降序</li></ul>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>是否输出原始任务信息</p>
         /// </summary>
-        [JsonProperty("WithTaskInfo")]
+        [Newtonsoft.Json.JsonProperty("WithTaskInfo")]
         public bool? WithTaskInfo{ get; set; }
 
 

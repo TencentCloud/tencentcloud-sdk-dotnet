@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateFunctionCodeRequest : AbstractModel
+    public class UpdateFunctionCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要修改的函数名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 函数处理方法名称。名称格式支持“文件名称.函数名称”形式（java 名称格式 包名.类名::方法名），文件名称和函数名称之间以"."隔开，文件名称和函数名称要求以字母开始和结尾，中间允许插入字母、数字、下划线和连接符，文件名称和函数名字的长度要求 2-60 个字符
         /// </summary>
-        [JsonProperty("Handler")]
+        [Newtonsoft.Json.JsonProperty("Handler")]
         public string Handler{ get; set; }
 
         /// <summary>
         /// 对象存储桶名称
         /// </summary>
-        [JsonProperty("CosBucketName")]
+        [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
         /// 对象存储对象路径
         /// </summary>
-        [JsonProperty("CosObjectName")]
+        [Newtonsoft.Json.JsonProperty("CosObjectName")]
         public string CosObjectName{ get; set; }
 
         /// <summary>
         /// 包含函数代码文件及其依赖项的 zip 格式文件，使用该接口时要求将 zip 文件的内容转成 base64 编码，最大支持20M
         /// </summary>
-        [JsonProperty("ZipFile")]
+        [Newtonsoft.Json.JsonProperty("ZipFile")]
         public string ZipFile{ get; set; }
 
         /// <summary>
         /// 函数所属命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 对象存储的地域，注：北京分为ap-beijing和ap-beijing-1
         /// </summary>
-        [JsonProperty("CosBucketRegion")]
+        [Newtonsoft.Json.JsonProperty("CosBucketRegion")]
         public string CosBucketRegion{ get; set; }
 
         /// <summary>
         /// 是否自动安装依赖
         /// </summary>
-        [JsonProperty("InstallDependency")]
+        [Newtonsoft.Json.JsonProperty("InstallDependency")]
         public string InstallDependency{ get; set; }
 
         /// <summary>
         /// 函数所属环境
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 在更新时是否同步发布新版本，默认为：FALSE，不发布
         /// </summary>
-        [JsonProperty("Publish")]
+        [Newtonsoft.Json.JsonProperty("Publish")]
         public string Publish{ get; set; }
 
         /// <summary>
         /// 函数代码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public Code Code{ get; set; }
 
         /// <summary>
         /// 代码来源方式，支持 ZipFile, Cos, Inline 之一
         /// </summary>
-        [JsonProperty("CodeSource")]
+        [Newtonsoft.Json.JsonProperty("CodeSource")]
         public string CodeSource{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KTVMusicTagInfo : AbstractModel
+    public class KTVMusicTagInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签Id
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public string TagId{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
 

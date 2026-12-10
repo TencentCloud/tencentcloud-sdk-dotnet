@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseServiceNumInfo : AbstractModel
+    public class LicenseServiceNumInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务类型
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
         /// <summary>
         /// 授权总数
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public long? TotalNum{ get; set; }
 
         /// <summary>
         /// 已使用授权数
         /// </summary>
-        [JsonProperty("UsedNum")]
+        [Newtonsoft.Json.JsonProperty("UsedNum")]
         public long? UsedNum{ get; set; }
 
         /// <summary>
         /// TWeCall激活码
         /// </summary>
-        [JsonProperty("TWeCallLicense")]
+        [Newtonsoft.Json.JsonProperty("TWeCallLicense")]
         public TWeCallLicenseInfo[] TWeCallLicense{ get; set; }
 
 

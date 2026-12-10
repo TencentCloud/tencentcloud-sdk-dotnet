@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CurrentOriginACL : AbstractModel
+    public class CurrentOriginACL : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回源 IP 网段详情。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EntireAddresses")]
+        [Newtonsoft.Json.JsonProperty("EntireAddresses")]
         public Addresses EntireAddresses{ get; set; }
 
         /// <summary>
         /// 版本号。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 版本生效时间，时间是北京时间 UTC+8， 遵循 ISO 8601 标准的日期和时间格式。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActiveTime")]
+        [Newtonsoft.Json.JsonProperty("ActiveTime")]
         public string ActiveTime{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>false：版本生效时，仍未完成已更新至最新回源 IP 的确认，回源 IP 网段由后台强制更新至最新版本。</li>注意：本参数返回 false 时，请及时确认您的源站防火墙配置是否已更新至最新的回源 IP 网段，以避免出现回源失败。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsPlaned")]
+        [Newtonsoft.Json.JsonProperty("IsPlaned")]
         public string IsPlaned{ get; set; }
 
 

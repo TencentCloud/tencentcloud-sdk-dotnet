@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApiDetailResponse : AbstractModel
+    public class DescribeApiDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求样例，json字符串格式
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public string Log{ get; set; }
 
         /// <summary>
         /// 完整请求样例
         /// </summary>
-        [JsonProperty("FullReqLog")]
+        [Newtonsoft.Json.JsonProperty("FullReqLog")]
         public string FullReqLog{ get; set; }
 
         /// <summary>
         /// 请求参数样例列表
         /// </summary>
-        [JsonProperty("ParameterList")]
+        [Newtonsoft.Json.JsonProperty("ParameterList")]
         public ApiParameterType[] ParameterList{ get; set; }
 
         /// <summary>
         /// 当前场景标签
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// 敏感字段
         /// </summary>
-        [JsonProperty("SensitiveFields")]
+        [Newtonsoft.Json.JsonProperty("SensitiveFields")]
         public string[] SensitiveFields{ get; set; }
 
         /// <summary>
         /// 7天内是否活跃
         /// </summary>
-        [JsonProperty("IsActive")]
+        [Newtonsoft.Json.JsonProperty("IsActive")]
         public bool? IsActive{ get; set; }
 
         /// <summary>
         /// 访问ip数
         /// </summary>
-        [JsonProperty("IpCount")]
+        [Newtonsoft.Json.JsonProperty("IpCount")]
         public long? IpCount{ get; set; }
 
         /// <summary>
         /// 访问地域数量
         /// </summary>
-        [JsonProperty("RegionCount")]
+        [Newtonsoft.Json.JsonProperty("RegionCount")]
         public long? RegionCount{ get; set; }
 
         /// <summary>
         /// 关联事件数
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public long? EventCount{ get; set; }
 
         /// <summary>
         /// 涉敏数据条数
         /// </summary>
-        [JsonProperty("SensitiveCount")]
+        [Newtonsoft.Json.JsonProperty("SensitiveCount")]
         public ulong? SensitiveCount{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 响应体
         /// </summary>
-        [JsonProperty("RspLog")]
+        [Newtonsoft.Json.JsonProperty("RspLog")]
         public string RspLog{ get; set; }
 
         /// <summary>
         /// 昨日访问峰值QPS
         /// </summary>
-        [JsonProperty("MaxQPS")]
+        [Newtonsoft.Json.JsonProperty("MaxQPS")]
         public ulong? MaxQPS{ get; set; }
 
         /// <summary>
         /// 历史样例
         /// </summary>
-        [JsonProperty("ApiDetailSampleHistory")]
+        [Newtonsoft.Json.JsonProperty("ApiDetailSampleHistory")]
         public ApiDetailSampleHistory[] ApiDetailSampleHistory{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

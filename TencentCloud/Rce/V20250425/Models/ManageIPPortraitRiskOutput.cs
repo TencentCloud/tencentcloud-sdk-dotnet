@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rce.V20250425.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManageIPPortraitRiskOutput : AbstractModel
+    public class ManageIPPortraitRiskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>错误码，0 表示成功，非0表示失败错误码。<br>0：成功<br>1002：参数错误<br>6000：系统内部错误</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// <p>返回消息</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>结果</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public ManageIPPortraitRiskValueOutput Value{ get; set; }
 
 

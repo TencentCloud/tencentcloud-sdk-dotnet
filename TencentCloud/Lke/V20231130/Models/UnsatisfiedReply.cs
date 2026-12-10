@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnsatisfiedReply : AbstractModel
+    public class UnsatisfiedReply : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>不满意回复ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReplyBizId")]
+        [Newtonsoft.Json.JsonProperty("ReplyBizId")]
         public string ReplyBizId{ get; set; }
 
         /// <summary>
         /// <p>消息记录ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecordBizId")]
+        [Newtonsoft.Json.JsonProperty("RecordBizId")]
         public string RecordBizId{ get; set; }
 
         /// <summary>
         /// <p>用户问题</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// <p>问题回复</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
         /// <summary>
         /// <p>错误类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Reasons")]
+        [Newtonsoft.Json.JsonProperty("Reasons")]
         public string[] Reasons{ get; set; }
 
         /// <summary>
         /// <p>处理状态，0：待处理，1：已拒答，2：已忽略，3：已纠错</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>创建时间，秒级时间戳</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间,秒级时间戳</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>操作人</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// <p>自定义反馈</p>
         /// </summary>
-        [JsonProperty("FeedbackContent")]
+        [Newtonsoft.Json.JsonProperty("FeedbackContent")]
         public string FeedbackContent{ get; set; }
 
         /// <summary>
         /// <p>用户</p>
         /// </summary>
-        [JsonProperty("Visitor")]
+        [Newtonsoft.Json.JsonProperty("Visitor")]
         public string Visitor{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReadProductJsonRequest : AbstractModel
+    public class ReadProductJsonRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>沙盒runtimeId</p>
         /// </summary>
-        [JsonProperty("RuntimeId")]
+        [Newtonsoft.Json.JsonProperty("RuntimeId")]
         public string RuntimeId{ get; set; }
 
         /// <summary>
         /// <p>沙盒sessionId</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
 

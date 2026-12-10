@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjectTypeJsonParse : AbstractModel
+    public class ObjectTypeJsonParse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("NameSpace")]
+        [Newtonsoft.Json.JsonProperty("NameSpace")]
         public string NameSpace{ get; set; }
 
         /// <summary>
         /// 工作负载名称
         /// </summary>
-        [JsonProperty("WorkloadName")]
+        [Newtonsoft.Json.JsonProperty("WorkloadName")]
         public string WorkloadName{ get; set; }
 
         /// <summary>
         /// 节点IP
         /// </summary>
-        [JsonProperty("LanIP")]
+        [Newtonsoft.Json.JsonProperty("LanIP")]
         public string LanIP{ get; set; }
 
         /// <summary>
         /// 节点ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

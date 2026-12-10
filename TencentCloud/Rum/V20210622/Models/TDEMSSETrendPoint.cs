@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TDEMSSETrendPoint : AbstractModel
+    public class TDEMSSETrendPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>时间桶起点，Unix 毫秒。</p>
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public long? Time{ get; set; }
 
         /// <summary>
         /// <p>该桶内的对话次数。</p>
         /// </summary>
-        [JsonProperty("ConversationCount")]
+        [Newtonsoft.Json.JsonProperty("ConversationCount")]
         public long? ConversationCount{ get; set; }
 
         /// <summary>
         /// <p>该桶内当前指标的值。桶内没有可计算样本时为 null。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
 

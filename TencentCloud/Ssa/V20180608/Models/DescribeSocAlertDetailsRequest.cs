@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSocAlertDetailsRequest : AbstractModel
+    public class DescribeSocAlertDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警id
         /// </summary>
-        [JsonProperty("AlertId")]
+        [Newtonsoft.Json.JsonProperty("AlertId")]
         public string AlertId{ get; set; }
 
         /// <summary>
         /// 告警时间，取Timestamp字段
         /// </summary>
-        [JsonProperty("AlertTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AlertTimestamp")]
         public string AlertTimestamp{ get; set; }
 
 

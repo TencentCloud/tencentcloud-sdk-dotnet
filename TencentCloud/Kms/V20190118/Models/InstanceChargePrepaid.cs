@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceChargePrepaid : AbstractModel
+    public class InstanceChargePrepaid : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>按月购买时长（1～100）月</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// <p>续费标记（0:用户未设置，1:自动续费 2:不自动续费）</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public ulong? RenewFlag{ get; set; }
 
 

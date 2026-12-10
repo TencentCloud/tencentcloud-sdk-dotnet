@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResumeBackupPlanRequest : AbstractModel
+    public class ResumeBackupPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份计划 ID。可通过 DescribeBackupPlans 接口获取。
         /// </summary>
-        [JsonProperty("BackupPlanId")]
+        [Newtonsoft.Json.JsonProperty("BackupPlanId")]
         public string BackupPlanId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// - 0：不立即备份，默认值
         /// - 1：立即备份
         /// </summary>
-        [JsonProperty("BackupNow")]
+        [Newtonsoft.Json.JsonProperty("BackupNow")]
         public long? BackupNow{ get; set; }
 
 

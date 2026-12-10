@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModuleSecurityGroupsRequest : AbstractModel
+    public class ModifyModuleSecurityGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全组列表。不超过5个。
         /// </summary>
-        [JsonProperty("SecurityGroupIdSet")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIdSet")]
         public string[] SecurityGroupIdSet{ get; set; }
 
         /// <summary>
         /// 模块id。
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
 

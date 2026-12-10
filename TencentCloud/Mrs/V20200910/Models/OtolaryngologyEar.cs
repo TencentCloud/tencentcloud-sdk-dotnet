@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtolaryngologyEar : AbstractModel
+    public class OtolaryngologyEar : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 耳总体描述
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public KeyValueItem Text{ get; set; }
 
         /// <summary>
         /// 听力
         /// </summary>
-        [JsonProperty("Hearing")]
+        [Newtonsoft.Json.JsonProperty("Hearing")]
         public HearingItem Hearing{ get; set; }
 
 

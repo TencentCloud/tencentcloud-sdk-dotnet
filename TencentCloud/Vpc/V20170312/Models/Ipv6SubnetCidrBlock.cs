@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Ipv6SubnetCidrBlock : AbstractModel
+    public class Ipv6SubnetCidrBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子网实例`ID`。形如：`subnet-pxir56ns`。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// `IPv6`子网段。形如：`3402:4e00:20:1001::/64`。作为AssignIpv6SubnetCidrBlock接口入参时，该参数必填。
         /// </summary>
-        [JsonProperty("Ipv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrBlock")]
         public string Ipv6CidrBlock{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManifestInfo : AbstractModel
+    public class ManifestInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>单位秒。</p>
         /// </summary>
-        [JsonProperty("Windows")]
+        [Newtonsoft.Json.JsonProperty("Windows")]
         public ulong? Windows{ get; set; }
 
         /// <summary>
         /// <p>打到output广告标签的格式，可选Date Range、Enhanced SCTE-35和Standard SCTE-35。</p>
         /// </summary>
-        [JsonProperty("AdMarkupType")]
+        [Newtonsoft.Json.JsonProperty("AdMarkupType")]
         public string AdMarkupType{ get; set; }
 
 

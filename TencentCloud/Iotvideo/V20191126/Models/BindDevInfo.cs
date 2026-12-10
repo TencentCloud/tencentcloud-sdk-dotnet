@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindDevInfo : AbstractModel
+    public class BindDevInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备TID
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 设备型号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeviceModel")]
+        [Newtonsoft.Json.JsonProperty("DeviceModel")]
         public string DeviceModel{ get; set; }
 
         /// <summary>
         /// 用户角色，owner：主人，guest：访客
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
 

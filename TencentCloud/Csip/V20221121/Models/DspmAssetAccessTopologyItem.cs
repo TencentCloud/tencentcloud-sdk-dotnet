@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAssetAccessTopologyItem : AbstractModel
+    public class DspmAssetAccessTopologyItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 资产类型
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 资产名
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// 资产账号
         /// </summary>
-        [JsonProperty("AssetAccount")]
+        [Newtonsoft.Json.JsonProperty("AssetAccount")]
         public string AssetAccount{ get; set; }
 
         /// <summary>
         /// 主机地址
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 账号类型
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public long? AccountType{ get; set; }
 
         /// <summary>
         /// 资产地址
         /// </summary>
-        [JsonProperty("AssetIp")]
+        [Newtonsoft.Json.JsonProperty("AssetIp")]
         public string AssetIp{ get; set; }
 
         /// <summary>
         /// 访问来源ip地址
         /// </summary>
-        [JsonProperty("SourceIp")]
+        [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
         /// 访问来源ip类型
         /// </summary>
-        [JsonProperty("SourceIpType")]
+        [Newtonsoft.Json.JsonProperty("SourceIpType")]
         public string SourceIpType{ get; set; }
 
         /// <summary>
         /// 访问频率。次/天
         /// </summary>
-        [JsonProperty("AccessFrequency")]
+        [Newtonsoft.Json.JsonProperty("AccessFrequency")]
         public DspmFrequency AccessFrequency{ get; set; }
 
         /// <summary>
         /// 执行SQL频率。条/小时。
         /// </summary>
-        [JsonProperty("ExecSQLFrequency")]
+        [Newtonsoft.Json.JsonProperty("ExecSQLFrequency")]
         public DspmFrequency ExecSQLFrequency{ get; set; }
 
         /// <summary>
         /// 访问起始时间
         /// </summary>
-        [JsonProperty("AccessBeginTime")]
+        [Newtonsoft.Json.JsonProperty("AccessBeginTime")]
         public string AccessBeginTime{ get; set; }
 
         /// <summary>
         /// 访问结束时间
         /// </summary>
-        [JsonProperty("AccessEndTime")]
+        [Newtonsoft.Json.JsonProperty("AccessEndTime")]
         public string AccessEndTime{ get; set; }
 
         /// <summary>
         /// 账号风险数
         /// </summary>
-        [JsonProperty("AccountRisk")]
+        [Newtonsoft.Json.JsonProperty("AccountRisk")]
         public long? AccountRisk{ get; set; }
 
         /// <summary>
         /// 资产风险数
         /// </summary>
-        [JsonProperty("AssetRisk")]
+        [Newtonsoft.Json.JsonProperty("AssetRisk")]
         public long? AssetRisk{ get; set; }
 
         /// <summary>
         /// 所属地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 身份类型。非身份账号为null。0-未定义 2-长期身份 3-临时身份
         /// </summary>
-        [JsonProperty("IdentifyType")]
+        [Newtonsoft.Json.JsonProperty("IdentifyType")]
         public long? IdentifyType{ get; set; }
 
         /// <summary>
         /// 所属云账号uin用户。
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public DspmUinUser OwnerUin{ get; set; }
 
         /// <summary>
         /// 所属个人用户信息。
         /// </summary>
-        [JsonProperty("Person")]
+        [Newtonsoft.Json.JsonProperty("Person")]
         public DspmPersonUser Person{ get; set; }
 
         /// <summary>
         /// 账号告警数
         /// </summary>
-        [JsonProperty("AccountAlarm")]
+        [Newtonsoft.Json.JsonProperty("AccountAlarm")]
         public long? AccountAlarm{ get; set; }
 
         /// <summary>
         /// 资产告警数
         /// </summary>
-        [JsonProperty("AssetAlarm")]
+        [Newtonsoft.Json.JsonProperty("AssetAlarm")]
         public long? AssetAlarm{ get; set; }
 
 

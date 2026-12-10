@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudNativeAPIGatewayMCPServerListRequest : AbstractModel
+    public class DescribeCloudNativeAPIGatewayMCPServerListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例 ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>分页大小</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页偏移</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>密钥凭证ID</p>
         /// </summary>
-        [JsonProperty("SecretKeyId")]
+        [Newtonsoft.Json.JsonProperty("SecretKeyId")]
         public string SecretKeyId{ get; set; }
 
 

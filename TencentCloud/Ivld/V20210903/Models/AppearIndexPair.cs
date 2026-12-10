@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppearIndexPair : AbstractModel
+    public class AppearIndexPair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 出现信息，取值范围为[1，3]
         /// </summary>
-        [JsonProperty("AppearIndex")]
+        [Newtonsoft.Json.JsonProperty("AppearIndex")]
         public long? AppearIndex{ get; set; }
 
         /// <summary>
         /// AppearInfo中AppearIndex对应元素的第Index元素，从0开始计数
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
 

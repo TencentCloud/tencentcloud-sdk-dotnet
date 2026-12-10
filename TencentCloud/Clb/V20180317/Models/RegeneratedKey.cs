@@ -17,24 +17,28 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegeneratedKey : AbstractModel
+    public class RegeneratedKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>重新生成的明文Key</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>Key的ID</p>
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
+
+        /// <summary>
+        /// <p>旧Key过期时间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("OldKeyExpireTime")]
+        public string OldKeyExpireTime{ get; set; }
 
 
         /// <summary>
@@ -44,6 +48,7 @@ namespace TencentCloud.Clb.V20180317.Models
         {
             this.SetParamSimple(map, prefix + "Key", this.Key);
             this.SetParamSimple(map, prefix + "KeyId", this.KeyId);
+            this.SetParamSimple(map, prefix + "OldKeyExpireTime", this.OldKeyExpireTime);
         }
     }
 }

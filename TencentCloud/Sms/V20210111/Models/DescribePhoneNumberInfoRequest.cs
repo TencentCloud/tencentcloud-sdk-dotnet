@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePhoneNumberInfoRequest : AbstractModel
+    public class DescribePhoneNumberInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询手机号码，采用 E.164 标准，格式为+[国家或地区码][手机号]，单次请求最多支持200个手机号。
         /// 例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。
         /// </summary>
-        [JsonProperty("PhoneNumberSet")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumberSet")]
         public string[] PhoneNumberSet{ get; set; }
 
 

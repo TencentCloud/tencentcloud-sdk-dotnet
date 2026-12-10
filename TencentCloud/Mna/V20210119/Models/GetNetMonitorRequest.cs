@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetNetMonitorRequest : AbstractModel
+    public class GetNetMonitorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备id</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>统计指标（上行速率：&quot;TxRate&quot;:bit/s，下行速率：&quot;RxRate&quot;:bit/s，丢包：&quot;Loss&quot;:%，时延：&quot;RTT&quot;:ms）</p>
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public string Metrics{ get; set; }
 
         /// <summary>
         /// <p>网关类型。0：公有云网关；1：自有网关。不传默认为0。</p>
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public long? GatewayType{ get; set; }
 
 

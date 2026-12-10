@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SortBy : AbstractModel
+    public class SortBy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 排序指标
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// 排序方式
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
 

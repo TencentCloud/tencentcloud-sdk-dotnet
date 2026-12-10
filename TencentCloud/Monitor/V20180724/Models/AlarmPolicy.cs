@@ -17,311 +17,309 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmPolicy : AbstractModel
+    public class AlarmPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警策略 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// <p>告警策略名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// <p>备注信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>监控类型 MT_QCE=云产品监控</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MonitorType")]
+        [Newtonsoft.Json.JsonProperty("MonitorType")]
         public string MonitorType{ get; set; }
 
         /// <summary>
         /// <p>启停状态 0=停用 1=启用</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>策略组绑定的实例数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UseSum")]
+        [Newtonsoft.Json.JsonProperty("UseSum")]
         public long? UseSum{ get; set; }
 
         /// <summary>
         /// <p>项目 Id -1=无项目 0=默认项目</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>项目名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// <p>告警策略类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>触发条件模板 Id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConditionTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ConditionTemplateId")]
         public string ConditionTemplateId{ get; set; }
 
         /// <summary>
         /// <p>指标触发条件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public AlarmPolicyCondition Condition{ get; set; }
 
         /// <summary>
         /// <p>事件触发条件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventCondition")]
+        [Newtonsoft.Json.JsonProperty("EventCondition")]
         public AlarmPolicyEventCondition EventCondition{ get; set; }
 
         /// <summary>
         /// <p>通知规则 id 列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NoticeIds")]
+        [Newtonsoft.Json.JsonProperty("NoticeIds")]
         public string[] NoticeIds{ get; set; }
 
         /// <summary>
         /// <p>通知规则 列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Notices")]
+        [Newtonsoft.Json.JsonProperty("Notices")]
         public AlarmNotice[] Notices{ get; set; }
 
         /// <summary>
         /// <p>触发任务列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerTasks")]
+        [Newtonsoft.Json.JsonProperty("TriggerTasks")]
         public AlarmPolicyTriggerTask[] TriggerTasks{ get; set; }
 
         /// <summary>
         /// <p>模板策略组<br>注意：此字段可能返回 null，表示取不到有效值。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConditionsTemp")]
+        [Newtonsoft.Json.JsonProperty("ConditionsTemp")]
         public ConditionsTemp ConditionsTemp{ get; set; }
 
         /// <summary>
         /// <p>最后编辑的用户uin</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastEditUin")]
+        [Newtonsoft.Json.JsonProperty("LastEditUin")]
         public string LastEditUin{ get; set; }
 
         /// <summary>
         /// <p>更新时间<br>注意：此字段可能返回 null，表示取不到有效值。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间<br>注意：此字段可能返回 null，表示取不到有效值。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public long? InsertTime{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string[] Region{ get; set; }
 
         /// <summary>
         /// <p>namespace显示名字</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceShowName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceShowName")]
         public string NamespaceShowName{ get; set; }
 
         /// <summary>
         /// <p>是否默认策略，1是，0否</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
         /// <summary>
         /// <p>能否设置默认策略，1是，0否</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CanSetDefault")]
+        [Newtonsoft.Json.JsonProperty("CanSetDefault")]
         public long? CanSetDefault{ get; set; }
 
         /// <summary>
         /// <p>实例分组ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceGroupId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupId")]
         public long? InstanceGroupId{ get; set; }
 
         /// <summary>
         /// <p>实例分组总实例数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceSum")]
+        [Newtonsoft.Json.JsonProperty("InstanceSum")]
         public long? InstanceSum{ get; set; }
 
         /// <summary>
         /// <p>实例分组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceGroupName")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupName")]
         public string InstanceGroupName{ get; set; }
 
         /// <summary>
         /// <p>触发条件类型 STATIC=静态阈值 DYNAMIC=动态类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// <p>用于实例、实例组绑定和解绑接口（BindingPolicyObject、UnBindingAllPolicyObject、UnBindingPolicyObject）的策略 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginId")]
+        [Newtonsoft.Json.JsonProperty("OriginId")]
         public string OriginId{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagInstances")]
+        [Newtonsoft.Json.JsonProperty("TagInstances")]
         public TagInstance[] TagInstances{ get; set; }
 
         /// <summary>
         /// <p>过滤条件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public AlarmConditionFilter Filter{ get; set; }
 
         /// <summary>
         /// <p>聚合条件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupBy")]
+        [Newtonsoft.Json.JsonProperty("GroupBy")]
         public AlarmGroupByItem[] GroupBy{ get; set; }
 
         /// <summary>
         /// <p>策略关联的过滤维度信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FilterDimensionsParam")]
+        [Newtonsoft.Json.JsonProperty("FilterDimensionsParam")]
         public string FilterDimensionsParam{ get; set; }
 
         /// <summary>
         /// <p>是否为一键告警策略</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsOneClick")]
+        [Newtonsoft.Json.JsonProperty("IsOneClick")]
         public long? IsOneClick{ get; set; }
 
         /// <summary>
         /// <p>一键告警策略是否开启</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OneClickStatus")]
+        [Newtonsoft.Json.JsonProperty("OneClickStatus")]
         public long? OneClickStatus{ get; set; }
 
         /// <summary>
         /// <p>高级指标数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdvancedMetricNumber")]
+        [Newtonsoft.Json.JsonProperty("AdvancedMetricNumber")]
         public long? AdvancedMetricNumber{ get; set; }
 
         /// <summary>
         /// <p>策略是否是全部对象策略</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsBindAll")]
+        [Newtonsoft.Json.JsonProperty("IsBindAll")]
         public long? IsBindAll{ get; set; }
 
         /// <summary>
         /// <p>策略标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>是否支持告警标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsSupportAlarmTag")]
+        [Newtonsoft.Json.JsonProperty("IsSupportAlarmTag")]
         public long? IsSupportAlarmTag{ get; set; }
 
         /// <summary>
         /// <p>多标签交/并集关系</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagOperation")]
+        [Newtonsoft.Json.JsonProperty("TagOperation")]
         public string TagOperation{ get; set; }
 
         /// <summary>
         /// <p>通知模板绑定内容模板信息</p>
         /// </summary>
-        [JsonProperty("NoticeTmplBindInfos")]
+        [Newtonsoft.Json.JsonProperty("NoticeTmplBindInfos")]
         public NoticeContentTmplBindInfo[] NoticeTmplBindInfos{ get; set; }
 
         /// <summary>
         /// <p>模板通知的等级</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HierarchicalNotices")]
+        [Newtonsoft.Json.JsonProperty("HierarchicalNotices")]
         public AlarmHierarchicalNotice[] HierarchicalNotices{ get; set; }
 
         /// <summary>
         /// <p>通知模板绑定内容模板信息，同NoticeTmplBindInfos</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NoticeContentTmplBindInfos")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentTmplBindInfos")]
         public NoticeContentTmplBindInfo[] NoticeContentTmplBindInfos{ get; set; }
 
         /// <summary>
         /// <p>预设配置id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PredefinedConfigID")]
+        [Newtonsoft.Json.JsonProperty("PredefinedConfigID")]
         public string PredefinedConfigID{ get; set; }
 
 

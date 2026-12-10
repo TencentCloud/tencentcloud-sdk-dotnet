@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalContactTag : AbstractModel
+    public class ExternalContactTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该成员添加此外部联系人所打标签的分组名称（标签功能需要企业微信升级到2.7.5及以上版本）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 该成员添加此外部联系人所打标签名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 该成员添加此外部联系人所打标签类型, 1-企业设置, 2-用户自定义
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 该成员添加此外部联系人所打企业标签的id，仅企业设置（type为1）的标签返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public string TagId{ get; set; }
 
 

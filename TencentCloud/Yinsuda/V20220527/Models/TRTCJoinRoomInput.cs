@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TRTCJoinRoomInput : AbstractModel
+    public class TRTCJoinRoomInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 签名。
         /// </summary>
-        [JsonProperty("Sign")]
+        [Newtonsoft.Json.JsonProperty("Sign")]
         public string Sign{ get; set; }
 
         /// <summary>
         /// 房间号。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 推流应用ID。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public string SdkAppId{ get; set; }
 
         /// <summary>
         /// 用户唯一标识。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Yinsuda.V20220527.Models
         /// 默认为：Integer 。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoomIdType")]
+        [Newtonsoft.Json.JsonProperty("RoomIdType")]
         public string RoomIdType{ get; set; }
 
 

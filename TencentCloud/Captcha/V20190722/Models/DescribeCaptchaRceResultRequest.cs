@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCaptchaRceResultRequest : AbstractModel
+    public class DescribeCaptchaRceResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 固定填值：9。
         /// </summary>
-        [JsonProperty("CaptchaType")]
+        [Newtonsoft.Json.JsonProperty("CaptchaType")]
         public ulong? CaptchaType{ get; set; }
 
         /// <summary>
         /// 前端回调函数返回的用户验证票据
         /// </summary>
-        [JsonProperty("Ticket")]
+        [Newtonsoft.Json.JsonProperty("Ticket")]
         public string Ticket{ get; set; }
 
         /// <summary>
         /// 业务侧获取到的验证码使用者的外网IP
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
         /// 前端回调函数返回的随机字符串
         /// </summary>
-        [JsonProperty("Randstr")]
+        [Newtonsoft.Json.JsonProperty("Randstr")]
         public string Randstr{ get; set; }
 
         /// <summary>
         /// 验证码应用ID。登录 [验证码控制台](https://console.cloud.tencent.com/captcha/graphical)，在验证列表的【密钥】列，即可查看到CaptchaAppId。
         /// </summary>
-        [JsonProperty("CaptchaAppId")]
+        [Newtonsoft.Json.JsonProperty("CaptchaAppId")]
         public ulong? CaptchaAppId{ get; set; }
 
         /// <summary>
         /// 验证码应用密钥。登录 [验证码控制台](https://console.cloud.tencent.com/captcha/graphical)，在验证列表的【密钥】列，即可查看到AppSecretKey。AppSecretKey属于服务器端校验验证码票据的密钥，请妥善保密，请勿泄露给第三方。
         /// </summary>
-        [JsonProperty("AppSecretKey")]
+        [Newtonsoft.Json.JsonProperty("AppSecretKey")]
         public string AppSecretKey{ get; set; }
 
         /// <summary>
         /// 预留字段
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public ulong? BusinessId{ get; set; }
 
         /// <summary>
         /// 预留字段
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public ulong? SceneId{ get; set; }
 
         /// <summary>
         /// mac 地址或设备唯一标识
         /// </summary>
-        [JsonProperty("MacAddress")]
+        [Newtonsoft.Json.JsonProperty("MacAddress")]
         public string MacAddress{ get; set; }
 
         /// <summary>
         /// 手机设备号
         /// </summary>
-        [JsonProperty("Imei")]
+        [Newtonsoft.Json.JsonProperty("Imei")]
         public string Imei{ get; set; }
 
         /// <summary>
         /// 是否返回前端获取验证码时间，取值1：需要返回
         /// </summary>
-        [JsonProperty("NeedGetCaptchaTime")]
+        [Newtonsoft.Json.JsonProperty("NeedGetCaptchaTime")]
         public long? NeedGetCaptchaTime{ get; set; }
 
 

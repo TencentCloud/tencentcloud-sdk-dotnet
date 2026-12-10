@@ -17,87 +17,85 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNotebookInstanceResponse : AbstractModel
+    public class DescribeNotebookInstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Notebook实例名称
         /// </summary>
-        [JsonProperty("NotebookInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NotebookInstanceName")]
         public string NotebookInstanceName{ get; set; }
 
         /// <summary>
         /// Notebook算力资源类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 角色的资源描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
         /// 外网访问权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DirectInternetAccess")]
+        [Newtonsoft.Json.JsonProperty("DirectInternetAccess")]
         public string DirectInternetAccess{ get; set; }
 
         /// <summary>
         /// Root用户权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RootAccess")]
+        [Newtonsoft.Json.JsonProperty("RootAccess")]
         public string RootAccess{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 数据卷大小(GB)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeSizeInGB")]
+        [Newtonsoft.Json.JsonProperty("VolumeSizeInGB")]
         public ulong? VolumeSizeInGB{ get; set; }
 
         /// <summary>
         /// 创建失败原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
         /// <summary>
         /// Notebook实例创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// Notebook实例最近修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedTime")]
         public string LastModifiedTime{ get; set; }
 
         /// <summary>
         /// Notebook实例日志链接
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogUrl")]
+        [Newtonsoft.Json.JsonProperty("LogUrl")]
         public string LogUrl{ get; set; }
 
         /// <summary>
@@ -110,21 +108,21 @@ namespace TencentCloud.Tione.V20191022.Models
         /// Failed: 失败
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotebookInstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("NotebookInstanceStatus")]
         public string NotebookInstanceStatus{ get; set; }
 
         /// <summary>
         /// Notebook实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// notebook生命周期脚本名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LifecycleScriptsName")]
+        [Newtonsoft.Json.JsonProperty("LifecycleScriptsName")]
         public string LifecycleScriptsName{ get; set; }
 
         /// <summary>
@@ -132,7 +130,7 @@ namespace TencentCloud.Tione.V20191022.Models
         /// 可以是已创建的存储库名称或者已https://开头的公共git库
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultCodeRepository")]
+        [Newtonsoft.Json.JsonProperty("DefaultCodeRepository")]
         public string DefaultCodeRepository{ get; set; }
 
         /// <summary>
@@ -140,48 +138,48 @@ namespace TencentCloud.Tione.V20191022.Models
         /// 每个元素可以是已创建的存储库名称或者已https://开头的公共git库
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdditionalCodeRepositories")]
+        [Newtonsoft.Json.JsonProperty("AdditionalCodeRepositories")]
         public string[] AdditionalCodeRepositories{ get; set; }
 
         /// <summary>
         /// 是否开启CLS日志服务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClsAccess")]
+        [Newtonsoft.Json.JsonProperty("ClsAccess")]
         public string ClsAccess{ get; set; }
 
         /// <summary>
         /// 是否预付费实例
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Prepay")]
+        [Newtonsoft.Json.JsonProperty("Prepay")]
         public bool? Prepay{ get; set; }
 
         /// <summary>
         /// 实例运行截止时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
         /// <summary>
         /// 自动停止配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StoppingCondition")]
+        [Newtonsoft.Json.JsonProperty("StoppingCondition")]
         public StoppingCondition StoppingCondition{ get; set; }
 
         /// <summary>
         /// Cls配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClsConfig")]
+        [Newtonsoft.Json.JsonProperty("ClsConfig")]
         public ClsConfig ClsConfig{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

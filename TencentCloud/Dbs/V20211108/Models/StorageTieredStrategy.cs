@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageTieredStrategy : AbstractModel
+    public class StorageTieredStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 低频存储
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DayToLowFrequency")]
+        [Newtonsoft.Json.JsonProperty("DayToLowFrequency")]
         public long? DayToLowFrequency{ get; set; }
 
         /// <summary>
         /// 归档存储
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DayToArchive")]
+        [Newtonsoft.Json.JsonProperty("DayToArchive")]
         public long? DayToArchive{ get; set; }
 
         /// <summary>
         /// 深度归档存储
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DayToDeepArchive")]
+        [Newtonsoft.Json.JsonProperty("DayToDeepArchive")]
         public long? DayToDeepArchive{ get; set; }
 
 

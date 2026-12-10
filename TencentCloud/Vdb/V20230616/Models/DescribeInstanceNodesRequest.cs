@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vdb.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceNodesRequest : AbstractModel
+    public class DescribeInstanceNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// component
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
 

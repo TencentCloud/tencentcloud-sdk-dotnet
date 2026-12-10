@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAndPublishNetworkFirewallPolicyDetailRequest : AbstractModel
+    public class UpdateAndPublishNetworkFirewallPolicyDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 策略Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 
         /// 自定义：3
         /// </summary>
-        [JsonProperty("FromPolicyRule")]
+        [Newtonsoft.Json.JsonProperty("FromPolicyRule")]
         public long? FromPolicyRule{ get; set; }
 
         /// <summary>
@@ -57,31 +55,31 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 
         /// 自定义：3
         /// </summary>
-        [JsonProperty("ToPolicyRule")]
+        [Newtonsoft.Json.JsonProperty("ToPolicyRule")]
         public long? ToPolicyRule{ get; set; }
 
         /// <summary>
         /// pod选择器
         /// </summary>
-        [JsonProperty("PodSelector")]
+        [Newtonsoft.Json.JsonProperty("PodSelector")]
         public string PodSelector{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 策略描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 自定义规则
         /// </summary>
-        [JsonProperty("CustomPolicy")]
+        [Newtonsoft.Json.JsonProperty("CustomPolicy")]
         public NetworkCustomPolicy[] CustomPolicy{ get; set; }
 
 

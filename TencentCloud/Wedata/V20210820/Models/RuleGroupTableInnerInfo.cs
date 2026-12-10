@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleGroupTableInnerInfo : AbstractModel
+    public class RuleGroupTableInnerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 表名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 数据源ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceName")]
         public string DatasourceName{ get; set; }
 
         /// <summary>
         /// 数据源类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceType")]
         public long? DatasourceType{ get; set; }
 
         /// <summary>
         /// 数据库ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 责任人ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public long? UserId{ get; set; }
 
 

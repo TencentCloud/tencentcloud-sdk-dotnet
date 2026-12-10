@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBgpBizTrendRequest : AbstractModel
+    public class DescribeBgpBizTrendRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DDoS防护子产品代号（bgp-multip表示高防包）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 统计开始时间。 例：“2020-09-22 00:00:00”，注意该时间必须为5分钟的倍数
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 统计结束时间。 例：“2020-09-22 00:00:00”，注意该时间必须为5分钟的倍数
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 统计维度，可取值intraffic, outtraffic, inpkg, outpkg； intraffic：入流量 outtraffic：出流量 inpkg：入包速率 outpkg：出包速率
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 资源实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 0表示固定时间，1表示自定义时间
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public ulong? Flag{ get; set; }
 
 

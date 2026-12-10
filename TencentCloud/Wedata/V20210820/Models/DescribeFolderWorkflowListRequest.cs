@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFolderWorkflowListRequest : AbstractModel
+    public class DescribeFolderWorkflowListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 父文件夹ID
         /// </summary>
-        [JsonProperty("ParentsFolderId")]
+        [Newtonsoft.Json.JsonProperty("ParentsFolderId")]
         public string ParentsFolderId{ get; set; }
 
         /// <summary>
         /// 关键字
         /// </summary>
-        [JsonProperty("KeyWords")]
+        [Newtonsoft.Json.JsonProperty("KeyWords")]
         public string KeyWords{ get; set; }
 
         /// <summary>
         /// 页码，默认1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 页大小，默认10
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

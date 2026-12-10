@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsoleSharingConfig : AbstractModel
+    public class ConsoleSharingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分享链接名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 仪表盘: 1; 检索页:2
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 分享链接有效期，单位：毫秒，最长支持30天
         /// </summary>
-        [JsonProperty("DurationMilliseconds")]
+        [Newtonsoft.Json.JsonProperty("DurationMilliseconds")]
         public ulong? DurationMilliseconds{ get; set; }
 
         /// <summary>
         /// 允许访问的资源列表，目前仅支持一个Resource
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public string[] Resources{ get; set; }
 
         /// <summary>
@@ -54,59 +52,59 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - datasight内网匿名分享(若开启)：datasight内网域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 分享链接加密访问验证码。支持0-9和a-z(不区分大小写)在内的6个字符，可为空，代表免验证码访问
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VerifyCode")]
+        [Newtonsoft.Json.JsonProperty("VerifyCode")]
         public string VerifyCode{ get; set; }
 
         /// <summary>
         /// 默认查询范围的开始时间点，支持绝对时间(13位Unix时间戳)或相对时间表达式
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 默认查询范围的结束时间点，支持绝对时间(13位Unix时间戳)或相对时间表达式。注意，结束时间点要大于开始时间点
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 仅当StartTime/EndTime为相对时间时使用，基于NowTime计算绝对时间，默认为创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NowTime")]
+        [Newtonsoft.Json.JsonProperty("NowTime")]
         public ulong? NowTime{ get; set; }
 
         /// <summary>
         /// 默认的检索分析语句，仅当Type为2时使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public ConsoleSharingParam[] Params{ get; set; }
 
         /// <summary>
         /// 是否允许访问者自行修改检索分析时间范围。默认不锁定（false）
         /// </summary>
-        [JsonProperty("IsLockTimeRange")]
+        [Newtonsoft.Json.JsonProperty("IsLockTimeRange")]
         public bool? IsLockTimeRange{ get; set; }
 
         /// <summary>
         /// 是否允许访问者自行修改日志检索语句。在检索页分享中表示检索语句锁定状态；在仪表盘中表示过滤变量锁定状态。默认不锁定（false）
         /// </summary>
-        [JsonProperty("IsLockQuery")]
+        [Newtonsoft.Json.JsonProperty("IsLockQuery")]
         public bool? IsLockQuery{ get; set; }
 
         /// <summary>
         /// 检索页分享是否允许访问者下载日志，默认不允许（false）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsSupportLogExport")]
+        [Newtonsoft.Json.JsonProperty("IsSupportLogExport")]
         public bool? IsSupportLogExport{ get; set; }
 
 

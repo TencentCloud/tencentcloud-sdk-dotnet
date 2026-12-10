@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNativeGatewayServiceSourcesRequest : AbstractModel
+    public class DescribeNativeGatewayServiceSourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关实例ID
         /// </summary>
-        [JsonProperty("GatewayID")]
+        [Newtonsoft.Json.JsonProperty("GatewayID")]
         public string GatewayID{ get; set; }
 
         /// <summary>
         /// 单页条数，最大100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 服务来源ID
         /// </summary>
-        [JsonProperty("SourceID")]
+        [Newtonsoft.Json.JsonProperty("SourceID")]
         public string SourceID{ get; set; }
 
         /// <summary>
         /// 服务来源实例名称，模糊搜索
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// 微服务引擎类型：TSE-Nacos｜TSE-Consul｜TSE-PolarisMesh｜Customer-Nacos｜Customer-Consul｜Customer-PolarisMesh
         /// </summary>
-        [JsonProperty("SourceTypes")]
+        [Newtonsoft.Json.JsonProperty("SourceTypes")]
         public string[] SourceTypes{ get; set; }
 
         /// <summary>
         /// 排序字段类型，当前仅支持SourceName
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序类型，AES/DESC
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
 

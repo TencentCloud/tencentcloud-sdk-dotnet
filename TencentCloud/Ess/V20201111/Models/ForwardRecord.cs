@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForwardRecord : AbstractModel
+    public class ForwardRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>转交人打码后的姓名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>转交人打码后的手机号</p>
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// <p>进行转交的原因</p><p>枚举值：</p><ul><li>QUIT_FORWARD： 离职转交</li><li>FORWARD： 员工操作转交</li></ul>
         /// </summary>
-        [JsonProperty("ForwardType")]
+        [Newtonsoft.Json.JsonProperty("ForwardType")]
         public string ForwardType{ get; set; }
 
         /// <summary>
         /// <p>转交的详情信息</p>
         /// </summary>
-        [JsonProperty("ForwardMessage")]
+        [Newtonsoft.Json.JsonProperty("ForwardMessage")]
         public string ForwardMessage{ get; set; }
 
         /// <summary>
         /// <p>转交时间</p><p>单位：时间戳（秒级）</p>
         /// </summary>
-        [JsonProperty("ForwardTime")]
+        [Newtonsoft.Json.JsonProperty("ForwardTime")]
         public long? ForwardTime{ get; set; }
 
 

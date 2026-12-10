@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Canvas : AbstractModel
+    public class Canvas : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,21 +28,21 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>White：白色背景</li>
         /// 默认值：Black。
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// 画布宽度，即输出视频的宽度，取值范围：0~ 3840，单位：px。
         /// 默认值：0，表示和第一个视频轨的第一个视频片段的视频宽度一致。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 画布高度，即输出视频的高度（或长边），取值范围：0~ 3840，单位：px。
         /// 默认值：0，表示和第一个视频轨的第一个视频片段的视频高度一致。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

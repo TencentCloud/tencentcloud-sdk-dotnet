@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetDimSimpleVO : AbstractModel
+    public class AssetDimSimpleVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DimName")]
+        [Newtonsoft.Json.JsonProperty("DimName")]
         public string DimName{ get; set; }
 
         /// <summary>
         /// 编码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DimCode")]
+        [Newtonsoft.Json.JsonProperty("DimCode")]
         public string DimCode{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotResult : AbstractModel
+    public class SnapshotResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表格所属表格组ID
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// 表格名称
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 任务ID，对于创建单任务的接口有效
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public ErrorInfo Error{ get; set; }
 
         /// <summary>
         /// 快照名称
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
         /// 快照的时间点
         /// </summary>
-        [JsonProperty("SnapshotTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotTime")]
         public string SnapshotTime{ get; set; }
 
         /// <summary>
         /// 快照的过期时间点
         /// </summary>
-        [JsonProperty("SnapshotDeadTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotDeadTime")]
         public string SnapshotDeadTime{ get; set; }
 
         /// <summary>
         /// 快照创建时间点
         /// </summary>
-        [JsonProperty("SnapshotCreateTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotCreateTime")]
         public string SnapshotCreateTime{ get; set; }
 
         /// <summary>
         /// 快照大小
         /// </summary>
-        [JsonProperty("SnapshotSize")]
+        [Newtonsoft.Json.JsonProperty("SnapshotSize")]
         public ulong? SnapshotSize{ get; set; }
 
         /// <summary>
         /// 快照状态，0 生成中 1 正常 2 删除中 3 已失效 4 回档使用中
         /// </summary>
-        [JsonProperty("SnapshotStatus")]
+        [Newtonsoft.Json.JsonProperty("SnapshotStatus")]
         public ulong? SnapshotStatus{ get; set; }
 
         /// <summary>
         /// 申请单ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
 

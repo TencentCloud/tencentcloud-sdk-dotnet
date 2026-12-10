@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserMobileChangeUrlRequest : AbstractModel
+    public class CreateUserMobileChangeUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息。使用此接口时，必须填写userId。 支持填入集团子公司经办人 userId 代发合同。  注: 在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 代理企业和员工的信息。 在集团企业代理子企业操作的场景中，需设置此参数。在此情境下，ProxyOrganizationId（子企业的组织ID）为必填项。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// [点击查看用户ID的获取方式](https://res.ess.tencent.cn/cdn/tsign-developer-center/assets/images/%E7%BB%84%E7%BB%87%E6%9E%B6%E6%9E%84-47eb7105dd300e6dc0c502fba22688ae.png)
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 如果是员工类型，<b>只能修改本方员工，而不能修改其他企业的员工</b>。
         /// 如果是个人类型，可<b>不指定用户身份，生成的是固定的链接，当前登录电子签小程序的用户可进行换绑。</b>
         /// </summary>
-        [JsonProperty("UserAccountType")]
+        [Newtonsoft.Json.JsonProperty("UserAccountType")]
         public ulong? UserAccountType{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 如果没有传递 userId且 userAccountType 是 0 或者没有传递， 此参数为<b>必填项。</b>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li><b>HONGKONG_AND_MACAO</b> : 港澳居民来往内地通行证</li>
         /// <li><b>HONGKONG_MACAO_AND_TAIWAN </b>: 港澳台居民居住证(格式同中国大陆居民身份证)</li></ul>
         /// </summary>
-        [JsonProperty("IdCardType")]
+        [Newtonsoft.Json.JsonProperty("IdCardType")]
         public string IdCardType{ get; set; }
 
         /// <summary>
@@ -80,7 +78,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li>中国港澳台居民居住证号码编码规则与中国大陆身份证相同，应为18位字符串。</li></ul>
         /// 如果没有传递 userId且 userAccountType 是 0 或者没有传递， 此参数为<b>必填项。</b>
         /// </summary>
-        [JsonProperty("IdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("IdCardNumber")]
         public string IdCardNumber{ get; set; }
 
         /// <summary>
@@ -93,7 +91,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// </ul>
         /// 
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
@@ -102,7 +100,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 请注意：
         /// 此参数仅支持通过[获取c端用户实名链接](https://qian.tencent.com/developers/companyApis/users/CreateUserVerifyUrl)接口实名的用户生效。
         /// </summary>
-        [JsonProperty("UserData")]
+        [Newtonsoft.Json.JsonProperty("UserData")]
         public string UserData{ get; set; }
 
 

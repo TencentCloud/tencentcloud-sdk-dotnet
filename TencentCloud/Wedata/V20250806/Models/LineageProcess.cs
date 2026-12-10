@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineageProcess : AbstractModel
+    public class LineageProcess : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 原始唯一ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public string ProcessId{ get; set; }
 
         /// <summary>
@@ -49,14 +47,14 @@ namespace TencentCloud.Wedata.V20250806.Models
         ///     DATA_SERVICE
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public string ProcessType{ get; set; }
 
         /// <summary>
         /// WEDATA, THIRD;
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
@@ -68,20 +66,20 @@ namespace TencentCloud.Wedata.V20250806.Models
         ///     INTEGRATED_OFFLINE;
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessSubType")]
+        [Newtonsoft.Json.JsonProperty("ProcessSubType")]
         public string ProcessSubType{ get; set; }
 
         /// <summary>
         /// 额外扩展参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessProperties")]
+        [Newtonsoft.Json.JsonProperty("ProcessProperties")]
         public LineageProperty[] ProcessProperties{ get; set; }
 
         /// <summary>
         /// 血缘任务唯一节点ID
         /// </summary>
-        [JsonProperty("LineageNodeId")]
+        [Newtonsoft.Json.JsonProperty("LineageNodeId")]
         public string LineageNodeId{ get; set; }
 
 

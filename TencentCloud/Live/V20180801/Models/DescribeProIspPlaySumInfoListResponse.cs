@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProIspPlaySumInfoListResponse : AbstractModel
+    public class DescribeProIspPlaySumInfoListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总流量。
         /// </summary>
-        [JsonProperty("TotalFlux")]
+        [Newtonsoft.Json.JsonProperty("TotalFlux")]
         public float? TotalFlux{ get; set; }
 
         /// <summary>
         /// 总请求数。
         /// </summary>
-        [JsonProperty("TotalRequest")]
+        [Newtonsoft.Json.JsonProperty("TotalRequest")]
         public ulong? TotalRequest{ get; set; }
 
         /// <summary>
         /// 统计的类型。
         /// </summary>
-        [JsonProperty("StatType")]
+        [Newtonsoft.Json.JsonProperty("StatType")]
         public string StatType{ get; set; }
 
         /// <summary>
         /// 每页的记录数。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 页号。
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// 总记录数。
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// 总页数。
         /// </summary>
-        [JsonProperty("TotalPage")]
+        [Newtonsoft.Json.JsonProperty("TotalPage")]
         public ulong? TotalPage{ get; set; }
 
         /// <summary>
         /// 省份，运营商，国家或地区汇总数据列表。
         /// </summary>
-        [JsonProperty("DataInfoList")]
+        [Newtonsoft.Json.JsonProperty("DataInfoList")]
         public ProIspPlaySumInfo[] DataInfoList{ get; set; }
 
         /// <summary>
         /// 下载速度，单位：MB/s，计算方式：总流量/总时长。
         /// </summary>
-        [JsonProperty("AvgFluxPerSecond")]
+        [Newtonsoft.Json.JsonProperty("AvgFluxPerSecond")]
         public float? AvgFluxPerSecond{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

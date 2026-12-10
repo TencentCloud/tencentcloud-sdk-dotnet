@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAutoSnapshotPolicyRequest : AbstractModel
+    public class UpdateAutoSnapshotPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解绑的快照策略ID，可以通过[DescribeAutoSnapshotPolicies](https://cloud.tencent.com/document/api/582/80208) 查询获取
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyId")]
         public string AutoSnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// 快照策略名称，不超过64个字符
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 快照定期备份，按照星期一到星期日。 1代表星期一，7代表星期日，与DayOfMonth，IntervalDays 三者选一个
         /// </summary>
-        [JsonProperty("DayOfWeek")]
+        [Newtonsoft.Json.JsonProperty("DayOfWeek")]
         public string DayOfWeek{ get; set; }
 
         /// <summary>
         /// 快照定期备份在一天的哪一小时
         /// </summary>
-        [JsonProperty("Hour")]
+        [Newtonsoft.Json.JsonProperty("Hour")]
         public string Hour{ get; set; }
 
         /// <summary>
         /// 快照保留天数
         /// </summary>
-        [JsonProperty("AliveDays")]
+        [Newtonsoft.Json.JsonProperty("AliveDays")]
         public ulong? AliveDays{ get; set; }
 
         /// <summary>
         /// 是否激活定期快照功能；1代表激活，0代表未激活
         /// </summary>
-        [JsonProperty("IsActivated")]
+        [Newtonsoft.Json.JsonProperty("IsActivated")]
         public ulong? IsActivated{ get; set; }
 
         /// <summary>
         /// 定期快照在每月的第几天创建快照，该参数与DayOfWeek,IntervalDays 三者选一
         /// </summary>
-        [JsonProperty("DayOfMonth")]
+        [Newtonsoft.Json.JsonProperty("DayOfMonth")]
         public string DayOfMonth{ get; set; }
 
         /// <summary>
         /// 间隔天数定期执行快照，该参数与DayOfWeek,DayOfMonth 三者选一
         /// </summary>
-        [JsonProperty("IntervalDays")]
+        [Newtonsoft.Json.JsonProperty("IntervalDays")]
         public ulong? IntervalDays{ get; set; }
 
 

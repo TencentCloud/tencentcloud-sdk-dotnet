@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceProbeGRPCConfig : AbstractModel
+    public class InferenceProbeGRPCConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>探测端口</p><p>默认值：0</p><p>若不填充或填充 <code>0</code> 时，则跟随服务 <code>ListenPort</code>；若填充，端口有效取值范围：<code>[1024, 9999]</code>。</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>探测服务名称。</p><p>入参限制：最大长度为 256 个字符。</p><p>如果未填充，则使用 gRPC 定义的默认行为。</p>
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
 

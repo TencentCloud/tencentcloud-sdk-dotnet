@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunConstraints : AbstractModel
+    public class RunConstraints : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>运行时可选的Nextflow版本</p>
         /// </summary>
-        [JsonProperty("NextflowVersion")]
+        [Newtonsoft.Json.JsonProperty("NextflowVersion")]
         public string[] NextflowVersion{ get; set; }
 
 

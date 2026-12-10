@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWSimpleSecretKey : AbstractModel
+    public class AIGWSimpleSecretKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>密钥ID</p>
         /// </summary>
-        [JsonProperty("SecretKeyId")]
+        [Newtonsoft.Json.JsonProperty("SecretKeyId")]
         public string SecretKeyId{ get; set; }
 
         /// <summary>
         /// <p>密钥名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>启用状态</p><p>枚举值：</p><ul><li>Enable： 启动</li><li>Disable： 禁用</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>密钥类型</p><p>枚举值：</p><ul><li>ApiKey： ApiKey类型</li></ul>
         /// </summary>
-        [JsonProperty("SecretType")]
+        [Newtonsoft.Json.JsonProperty("SecretType")]
         public string SecretType{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p><p>参数格式：2026-09-03 14:11:05</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

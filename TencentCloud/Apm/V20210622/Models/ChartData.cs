@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChartData : AbstractModel
+    public class ChartData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>接口参数id列表</p>
         /// </summary>
-        [JsonProperty("Series")]
+        [Newtonsoft.Json.JsonProperty("Series")]
         public Series[] Series{ get; set; }
 
         /// <summary>
         /// <p>接口参数列表</p>
         /// </summary>
-        [JsonProperty("YAxis")]
+        [Newtonsoft.Json.JsonProperty("YAxis")]
         [System.Obsolete]
         public YAxis[] YAxis{ get; set; }
 

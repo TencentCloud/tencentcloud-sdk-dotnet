@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Agent : AbstractModel
+    public class Agent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 智能体Id
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// 智能体名称
         /// </summary>
-        [JsonProperty("AgentName")]
+        [Newtonsoft.Json.JsonProperty("AgentName")]
         public string AgentName{ get; set; }
 
         /// <summary>
         /// 智能体类型
         /// </summary>
-        [JsonProperty("AgentInternalName")]
+        [Newtonsoft.Json.JsonProperty("AgentInternalName")]
         public string AgentInternalName{ get; set; }
 
         /// <summary>
         /// 架构：共享版-intranet，企业版-userVpc
         /// </summary>
-        [JsonProperty("DeployPlace")]
+        [Newtonsoft.Json.JsonProperty("DeployPlace")]
         public string DeployPlace{ get; set; }
 
         /// <summary>
         /// 智能体状态
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// 默认版本
         /// </summary>
-        [JsonProperty("DefaultVersion")]
+        [Newtonsoft.Json.JsonProperty("DefaultVersion")]
         public string DefaultVersion{ get; set; }
 
         /// <summary>
         /// 智能体模式
         /// </summary>
-        [JsonProperty("AgentType")]
+        [Newtonsoft.Json.JsonProperty("AgentType")]
         public string AgentType{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建者
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新者
         /// </summary>
-        [JsonProperty("Updater")]
+        [Newtonsoft.Json.JsonProperty("Updater")]
         public string Updater{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

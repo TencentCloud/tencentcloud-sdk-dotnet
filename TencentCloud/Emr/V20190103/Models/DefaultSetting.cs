@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DefaultSetting : AbstractModel
+    public class DefaultSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称，作为入参的key
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 提示
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// key，用于展示，该配置对应与配置文件中的配置项
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Name对应的值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

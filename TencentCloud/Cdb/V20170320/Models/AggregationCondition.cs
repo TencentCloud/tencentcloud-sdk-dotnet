@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AggregationCondition : AbstractModel
+    public class AggregationCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 聚合字段。目前仅支持host-源IP、user-用户名、dbName-数据库名、sqlType-sql类型。
         /// </summary>
-        [JsonProperty("AggregationField")]
+        [Newtonsoft.Json.JsonProperty("AggregationField")]
         public string AggregationField{ get; set; }
 
         /// <summary>
         /// 偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 该聚合字段下要返回聚合桶的数量，最大100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

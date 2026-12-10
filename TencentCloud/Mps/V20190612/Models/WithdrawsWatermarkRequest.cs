@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WithdrawsWatermarkRequest : AbstractModel
+    public class WithdrawsWatermarkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入媒体文件存储信息。
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public MediaInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// 任务的事件通知信息，不填代表不获取事件通知。
         /// </summary>
-        [JsonProperty("TaskNotifyConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskNotifyConfig")]
         public TaskNotifyConfig TaskNotifyConfig{ get; set; }
 
         /// <summary>
         /// 来源上下文，用于透传用户请求信息，任务流状态变更回调将返回该字段值，最长 1000 个字符。
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
 

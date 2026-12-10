@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRabbitMQServerlessQueueRequest : AbstractModel
+    public class ModifyRabbitMQServerlessQueueRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例Id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Vhost参数</p>
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// <p>队列名称</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>新修改的备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>MessageTTL参数单位ms,classic类型专用</p>
         /// </summary>
-        [JsonProperty("MessageTTL")]
+        [Newtonsoft.Json.JsonProperty("MessageTTL")]
         public long? MessageTTL{ get; set; }
 
         /// <summary>
         /// <p>DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。</p>
         /// </summary>
-        [JsonProperty("DeadLetterExchange")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterExchange")]
         public string DeadLetterExchange{ get; set; }
 
         /// <summary>
         /// <p>DeadLetterRoutingKey参数。只能包含字母、数字、&quot;.&quot;、&quot;-&quot;，&quot;@&quot;，&quot;_&quot;</p>
         /// </summary>
-        [JsonProperty("DeadLetterRoutingKey")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterRoutingKey")]
         public string DeadLetterRoutingKey{ get; set; }
 
         /// <summary>
         /// <p>投递次数</p><p>取值范围：[1, 16]</p><p>默认值：16</p>
         /// </summary>
-        [JsonProperty("DeliveryLimit")]
+        [Newtonsoft.Json.JsonProperty("DeliveryLimit")]
         public ulong? DeliveryLimit{ get; set; }
 
         /// <summary>
         /// <p>消费超时时间</p><p>取值范围：[30, 720]</p><p>单位：分</p>
         /// </summary>
-        [JsonProperty("ConsumerTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConsumerTimeout")]
         public ulong? ConsumerTimeout{ get; set; }
 
 

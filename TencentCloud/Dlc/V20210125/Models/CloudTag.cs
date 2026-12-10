@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudTag : AbstractModel
+    public class CloudTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标签键</p>
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// <p>标签值</p>
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// <p>标签类型：Custom（自定义）/ System（系统）/ All（全部），仅查询接口返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
 

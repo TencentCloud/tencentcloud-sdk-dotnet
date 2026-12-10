@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RawScanLog : AbstractModel
+    public class RawScanLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志ID
         /// </summary>
-        [JsonProperty("LogId")]
+        [Newtonsoft.Json.JsonProperty("LogId")]
         public long? LogId{ get; set; }
 
         /// <summary>
         /// 微信小程序openid
         /// </summary>
-        [JsonProperty("Openid")]
+        [Newtonsoft.Json.JsonProperty("Openid")]
         public string Openid{ get; set; }
 
         /// <summary>
         /// 扫码时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 溯源码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 商户ID
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// 商品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 批次ID
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 省份
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// 地市
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 区/县
         /// </summary>
-        [JsonProperty("District")]
+        [Newtonsoft.Json.JsonProperty("District")]
         public string District{ get; set; }
 
 

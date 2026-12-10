@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DedicatedCluster : AbstractModel
+    public class DedicatedCluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专属集群ID
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
         /// <summary>
         /// 专属集群名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 专属集群所在可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 灾备集群
         /// </summary>
-        [JsonProperty("StandbyDedicatedClusterSet")]
+        [Newtonsoft.Json.JsonProperty("StandbyDedicatedClusterSet")]
         public string[] StandbyDedicatedClusterSet{ get; set; }
 
         /// <summary>
         /// 实例数量
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// Cpu总数量
         /// </summary>
-        [JsonProperty("CpuTotal")]
+        [Newtonsoft.Json.JsonProperty("CpuTotal")]
         public long? CpuTotal{ get; set; }
 
         /// <summary>
         /// Cpu可用数量
         /// </summary>
-        [JsonProperty("CpuAvailable")]
+        [Newtonsoft.Json.JsonProperty("CpuAvailable")]
         public long? CpuAvailable{ get; set; }
 
         /// <summary>
         /// 内存总量，单位GB
         /// </summary>
-        [JsonProperty("MemTotal")]
+        [Newtonsoft.Json.JsonProperty("MemTotal")]
         public long? MemTotal{ get; set; }
 
         /// <summary>
         /// 内存可用量，单位GB
         /// </summary>
-        [JsonProperty("MemAvailable")]
+        [Newtonsoft.Json.JsonProperty("MemAvailable")]
         public long? MemAvailable{ get; set; }
 
         /// <summary>
         /// 磁盘总量，单位GB
         /// </summary>
-        [JsonProperty("DiskTotal")]
+        [Newtonsoft.Json.JsonProperty("DiskTotal")]
         public long? DiskTotal{ get; set; }
 
         /// <summary>
         /// 磁盘可用量，单位GB
         /// </summary>
-        [JsonProperty("DiskAvailable")]
+        [Newtonsoft.Json.JsonProperty("DiskAvailable")]
         public long? DiskAvailable{ get; set; }
 
 

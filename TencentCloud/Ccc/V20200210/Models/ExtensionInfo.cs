@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtensionInfo : AbstractModel
+    public class ExtensionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 分机全名
         /// </summary>
-        [JsonProperty("FullExtensionId")]
+        [Newtonsoft.Json.JsonProperty("FullExtensionId")]
         public string FullExtensionId{ get; set; }
 
         /// <summary>
         /// 分机号
         /// </summary>
-        [JsonProperty("ExtensionId")]
+        [Newtonsoft.Json.JsonProperty("ExtensionId")]
         public string ExtensionId{ get; set; }
 
         /// <summary>
         /// 所属技能组列表
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public string SkillGroupId{ get; set; }
 
         /// <summary>
         /// 分机名称
         /// </summary>
-        [JsonProperty("ExtensionName")]
+        [Newtonsoft.Json.JsonProperty("ExtensionName")]
         public string ExtensionName{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 最后修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public long? ModifyTime{ get; set; }
 
         /// <summary>
         /// 话机状态(0 离线、100 空闲、200忙碌）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 是否注册
         /// </summary>
-        [JsonProperty("Register")]
+        [Newtonsoft.Json.JsonProperty("Register")]
         public bool? Register{ get; set; }
 
         /// <summary>
         /// 绑定座席邮箱
         /// </summary>
-        [JsonProperty("Relation")]
+        [Newtonsoft.Json.JsonProperty("Relation")]
         public string Relation{ get; set; }
 
         /// <summary>
         /// 绑定座席名称
         /// </summary>
-        [JsonProperty("RelationName")]
+        [Newtonsoft.Json.JsonProperty("RelationName")]
         public string RelationName{ get; set; }
 
 

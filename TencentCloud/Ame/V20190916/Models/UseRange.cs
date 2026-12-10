@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UseRange : AbstractModel
+    public class UseRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用途id
         /// </summary>
-        [JsonProperty("UseRangeId")]
+        [Newtonsoft.Json.JsonProperty("UseRangeId")]
         public long? UseRangeId{ get; set; }
 
         /// <summary>
         /// 用途范围名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

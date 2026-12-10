@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagValueInfo : AbstractModel
+    public class TagValueInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标签值ID。ID 模式写接口（UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags）中必填，可通过 ListTags 接口出参 Items[].TagValues[].TagValueId 获取，也可通过 CreateTagValues 创建后获取；按名称模式接口（AttachWorkspaceUserTags / DetachWorkspaceUserTags）中无需传入；查询接口出参中回填。ID 不存在或已删除时接口报错 TagValueNotExist</p>
         /// </summary>
-        [JsonProperty("TagValueId")]
+        [Newtonsoft.Json.JsonProperty("TagValueId")]
         public string TagValueId{ get; set; }
 
         /// <summary>
         /// <p>标签值内容。按名称模式接口（AttachWorkspaceUserTags / DetachWorkspaceUserTags）中必填；ID 模式写接口（UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags）中无需传入，服务端忽略；查询接口出参中回填</p>
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// <p>标签来源，枚举值：0=未指定 1=用户直绑 2=用户组继承 3=两者都有。仅查询接口出参中返回；所有写接口均无需传入，服务端忽略</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
         /// <summary>
         /// <p>继承来源的用户组名称列表（标签来源 Source=1 用户直绑时为空）。仅查询接口出参中返回；所有写接口均无需传入，服务端忽略</p>
         /// </summary>
-        [JsonProperty("GroupNames")]
+        [Newtonsoft.Json.JsonProperty("GroupNames")]
         public string[] GroupNames{ get; set; }
 
 

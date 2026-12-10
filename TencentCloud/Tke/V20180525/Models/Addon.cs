@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Addon : AbstractModel
+    public class Addon : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// addon名称
         /// </summary>
-        [JsonProperty("AddonName")]
+        [Newtonsoft.Json.JsonProperty("AddonName")]
         public string AddonName{ get; set; }
 
         /// <summary>
         /// addon的版本
         /// </summary>
-        [JsonProperty("AddonVersion")]
+        [Newtonsoft.Json.JsonProperty("AddonVersion")]
         public string AddonVersion{ get; set; }
 
         /// <summary>
         /// addon的参数，是一个json格式的base64转码后的字符串
         /// </summary>
-        [JsonProperty("RawValues")]
+        [Newtonsoft.Json.JsonProperty("RawValues")]
         public string RawValues{ get; set; }
 
         /// <summary>
@@ -51,19 +49,19 @@ namespace TencentCloud.Tke.V20180525.Models
         /// - InstallFailed：安装失败
         /// - UpgradFailed：升级失败
         /// </summary>
-        [JsonProperty("Phase")]
+        [Newtonsoft.Json.JsonProperty("Phase")]
         public string Phase{ get; set; }
 
         /// <summary>
         /// addon失败的原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// addon的创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEditingTaskRequest : AbstractModel
+    public class CreateEditingTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 智能编辑任务参数。
         /// </summary>
-        [JsonProperty("EditingInfo")]
+        [Newtonsoft.Json.JsonProperty("EditingInfo")]
         public EditingInfo EditingInfo{ get; set; }
 
         /// <summary>
         /// 视频源信息。
         /// </summary>
-        [JsonProperty("DownInfo")]
+        [Newtonsoft.Json.JsonProperty("DownInfo")]
         public DownInfo DownInfo{ get; set; }
 
         /// <summary>
         /// 结果存储信息。对于包含智能拆条、智能集锦或者智能封面的任务必选。
         /// </summary>
-        [JsonProperty("SaveInfo")]
+        [Newtonsoft.Json.JsonProperty("SaveInfo")]
         public SaveInfo SaveInfo{ get; set; }
 
         /// <summary>
         /// 任务结果回调地址信息。
         /// </summary>
-        [JsonProperty("CallbackInfo")]
+        [Newtonsoft.Json.JsonProperty("CallbackInfo")]
         public CallbackInfo CallbackInfo{ get; set; }
 
 

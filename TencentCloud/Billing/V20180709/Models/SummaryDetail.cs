@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SummaryDetail : AbstractModel
+    public class SummaryDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账单维度编码
         /// </summary>
-        [JsonProperty("GroupKey")]
+        [Newtonsoft.Json.JsonProperty("GroupKey")]
         public string GroupKey{ get; set; }
 
         /// <summary>
         /// 账单维度值
         /// </summary>
-        [JsonProperty("GroupValue")]
+        [Newtonsoft.Json.JsonProperty("GroupValue")]
         public string GroupValue{ get; set; }
 
         /// <summary>
         /// 原价，单位为元。TotalCost字段自账单3.0（即2021-05）之后开始生效，账单3.0之前返回"-"。合同价的情况下，TotalCost字段与官网价格存在差异，也返回“-”。
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public string TotalCost{ get; set; }
 
         /// <summary>
         /// 优惠后总价
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
 
         /// <summary>
         /// 现金账户支出：通过现金账户支付的金额
         /// </summary>
-        [JsonProperty("CashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
         /// 赠送账户支出：使用赠送金支付的金额
         /// </summary>
-        [JsonProperty("IncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
         /// 优惠券支出：使用各类优惠券（如代金券、现金券等）支付的金额
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// 分成金账户支出：通过分成金账户支付的金额
         /// </summary>
-        [JsonProperty("TransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TransferPayAmount")]
         public string TransferPayAmount{ get; set; }
 
         /// <summary>
         /// 产品汇总信息
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public BusinessSummaryInfo[] Business{ get; set; }
 
 

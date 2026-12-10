@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ape.V20200513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrderAndDownloadsRequest : AbstractModel
+    public class CreateOrderAndDownloadsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ImageId必填，单张购买，所有必填，会员身份可以省略部分参数
         /// </summary>
-        [JsonProperty("ImageInfos")]
+        [Newtonsoft.Json.JsonProperty("ImageInfos")]
         public ImageInfo[] ImageInfos{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTrafficMirrorAttributeRequest : AbstractModel
+    public class ModifyTrafficMirrorAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量镜像实例ID
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// 流量镜像实例名称
         /// </summary>
-        [JsonProperty("TrafficMirrorName")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorName")]
         public string TrafficMirrorName{ get; set; }
 
         /// <summary>
         /// 流量镜像实例描述信息
         /// </summary>
-        [JsonProperty("TrafficMirrorDescription")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorDescription")]
         public string TrafficMirrorDescription{ get; set; }
 
 

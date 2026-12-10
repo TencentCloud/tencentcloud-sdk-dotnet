@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeliveryServerRequest : AbstractModel
+    public class DescribeDeliveryServerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务器id</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
 

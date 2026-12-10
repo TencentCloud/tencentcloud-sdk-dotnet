@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAggregateDiscoveredResourceRequest : AbstractModel
+    public class DescribeAggregateDiscoveredResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源类型
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 资源地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// 账号组ID
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// 资源所属用户ID
         /// </summary>
-        [JsonProperty("ResourceOwnerId")]
+        [Newtonsoft.Json.JsonProperty("ResourceOwnerId")]
         public ulong? ResourceOwnerId{ get; set; }
 
 

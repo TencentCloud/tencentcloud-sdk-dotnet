@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Irp.V20220324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecommendContentResponse : AbstractModel
+    public class RecommendContentResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推荐追踪id，用于行为上报。每次接口调用返回的traceId不同
         /// </summary>
-        [JsonProperty("RecTraceId")]
+        [Newtonsoft.Json.JsonProperty("RecTraceId")]
         public string RecTraceId{ get; set; }
 
         /// <summary>
         /// 标识具体的物料信息
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public RecItemData[] DataList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

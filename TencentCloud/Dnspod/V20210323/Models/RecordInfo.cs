@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordInfo : AbstractModel
+    public class RecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 记录 ID 。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 子域名(主机记录)。
         /// </summary>
-        [JsonProperty("SubDomain")]
+        [Newtonsoft.Json.JsonProperty("SubDomain")]
         public string SubDomain{ get; set; }
 
         /// <summary>
         /// 记录类型, 详见 DescribeRecordType 接口。
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
         /// <summary>
         /// 解析记录的线路，详见 DescribeRecordLineList 接口。
         /// </summary>
-        [JsonProperty("RecordLine")]
+        [Newtonsoft.Json.JsonProperty("RecordLine")]
         public string RecordLine{ get; set; }
 
         /// <summary>
         /// 解析记录的线路 ID ，详见 DescribeRecordLineList 接口。
         /// </summary>
-        [JsonProperty("RecordLineId")]
+        [Newtonsoft.Json.JsonProperty("RecordLineId")]
         public string RecordLineId{ get; set; }
 
         /// <summary>
         /// 记录值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 记录权重值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// 记录的 MX 记录值，非 MX 记录类型，默认为 0。
         /// </summary>
-        [JsonProperty("MX")]
+        [Newtonsoft.Json.JsonProperty("MX")]
         public ulong? MX{ get; set; }
 
         /// <summary>
         /// 记录的 TTL 值。
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public ulong? TTL{ get; set; }
 
         /// <summary>
         /// 记录状态。0表示禁用，1表示启用。
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public ulong? Enabled{ get; set; }
 
         /// <summary>
@@ -92,25 +90,25 @@ namespace TencentCloud.Dnspod.V20210323.Models
         /// "Down" : 服务器宕机。
         /// "" : 该记录未开启 D 监控。
         /// </summary>
-        [JsonProperty("MonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("MonitorStatus")]
         public string MonitorStatus{ get; set; }
 
         /// <summary>
         /// 记录的备注。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 记录最后更新时间。
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public string UpdatedOn{ get; set; }
 
         /// <summary>
         /// 域名 ID 。
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public ulong? DomainId{ get; set; }
 
 

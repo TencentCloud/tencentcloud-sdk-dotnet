@@ -17,150 +17,148 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatSwitchListData : AbstractModel
+    public class NatSwitchListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列表ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 子网名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// IPv4 CIDR
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetCidr")]
+        [Newtonsoft.Json.JsonProperty("SubnetCidr")]
         public string SubnetCidr{ get; set; }
 
         /// <summary>
         /// 关联路由ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public string RouteId{ get; set; }
 
         /// <summary>
         /// 关联路由名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RouteName")]
+        [Newtonsoft.Json.JsonProperty("RouteName")]
         public string RouteName{ get; set; }
 
         /// <summary>
         /// 云服务器个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CvmNum")]
+        [Newtonsoft.Json.JsonProperty("CvmNum")]
         public ulong? CvmNum{ get; set; }
 
         /// <summary>
         /// 所属VPC ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 所属VPC名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 是否生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// 开关状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// NAT网关ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NatId")]
+        [Newtonsoft.Json.JsonProperty("NatId")]
         public string NatId{ get; set; }
 
         /// <summary>
         /// NAT网关名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NatName")]
+        [Newtonsoft.Json.JsonProperty("NatName")]
         public string NatName{ get; set; }
 
         /// <summary>
         /// NAT防火墙实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NatInsId")]
+        [Newtonsoft.Json.JsonProperty("NatInsId")]
         public string NatInsId{ get; set; }
 
         /// <summary>
         /// NAT防火墙实例名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NatInsName")]
+        [Newtonsoft.Json.JsonProperty("NatInsName")]
         public string NatInsName{ get; set; }
 
         /// <summary>
         /// 地域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 开关是否异常,0:正常,1:异常
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Abnormal")]
+        [Newtonsoft.Json.JsonProperty("Abnormal")]
         public long? Abnormal{ get; set; }
 
         /// <summary>
         /// nat防火墙出口路由表id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ORTableId")]
+        [Newtonsoft.Json.JsonProperty("ORTableId")]
         public string ORTableId{ get; set; }
 
         /// <summary>
         /// nat防火墙出口路由表名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ORTableName")]
+        [Newtonsoft.Json.JsonProperty("ORTableName")]
         public string ORTableName{ get; set; }
 
         /// <summary>
         /// 出口Snat Ip列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ohavips")]
+        [Newtonsoft.Json.JsonProperty("Ohavips")]
         public string[] Ohavips{ get; set; }
 
 

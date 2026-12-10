@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWebPageProtectSwitchRequest : AbstractModel
+    public class ModifyWebPageProtectSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开关类型 1 防护开关  2 自动恢复开关 3 移除防护目录
         /// </summary>
-        [JsonProperty("SwitchType")]
+        [Newtonsoft.Json.JsonProperty("SwitchType")]
         public ulong? SwitchType{ get; set; }
 
         /// <summary>
         /// 需要操作开关的网站 最大100条
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string[] Ids{ get; set; }
 
         /// <summary>
         /// 1 开启 0 关闭 SwitchType 为 1 | 2 必填;
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

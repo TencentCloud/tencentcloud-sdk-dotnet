@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScheduledTaskLogListRequest : AbstractModel
+    public class DescribeScheduledTaskLogListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务 ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>偏移量，从 0 开始</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>返回数量，缺省为 20，最大 100</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>是否返回聚合统计（Stats）</p>
         /// </summary>
-        [JsonProperty("WithStats")]
+        [Newtonsoft.Json.JsonProperty("WithStats")]
         public bool? WithStats{ get; set; }
 
         /// <summary>
         /// <p>过滤条件数组，多个 Filter 之间为 AND 关系，同一 Filter 内多个 Values 为 OR 关系</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

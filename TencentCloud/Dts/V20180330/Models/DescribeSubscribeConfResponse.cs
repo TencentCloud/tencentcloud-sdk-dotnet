@@ -17,186 +17,184 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSubscribeConfResponse : AbstractModel
+    public class DescribeSubscribeConfResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订阅实例ID
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
         /// <summary>
         /// 订阅实例名称
         /// </summary>
-        [JsonProperty("SubscribeName")]
+        [Newtonsoft.Json.JsonProperty("SubscribeName")]
         public string SubscribeName{ get; set; }
 
         /// <summary>
         /// 订阅通道
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// 订阅数据库类型
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 被订阅的实例
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 被订阅的实例的状态，可能的值有running,offline,isolate
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// 订阅实例状态，可能的值有unconfigure-未配置，configuring-配置中，configured-已配置
         /// </summary>
-        [JsonProperty("SubsStatus")]
+        [Newtonsoft.Json.JsonProperty("SubsStatus")]
         public string SubsStatus{ get; set; }
 
         /// <summary>
         /// 订阅实例生命周期状态，可能的值有：normal-正常，isolating-隔离中，isolated-已隔离，offlining-下线中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 订阅实例创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 订阅实例被隔离时间
         /// </summary>
-        [JsonProperty("IsolateTime")]
+        [Newtonsoft.Json.JsonProperty("IsolateTime")]
         public string IsolateTime{ get; set; }
 
         /// <summary>
         /// 订阅实例到期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 订阅实例下线时间
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// 订阅实例消费时间起点。
         /// </summary>
-        [JsonProperty("ConsumeStartTime")]
+        [Newtonsoft.Json.JsonProperty("ConsumeStartTime")]
         public string ConsumeStartTime{ get; set; }
 
         /// <summary>
         /// 订阅实例计费类型，1-小时计费，0-包年包月
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public long? PayType{ get; set; }
 
         /// <summary>
         /// 订阅通道Vip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 订阅通道Port
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// 订阅通道所在VpcId
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 订阅通道所在SubnetId
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// 当前SDK消费时间位点
         /// </summary>
-        [JsonProperty("SdkConsumedTime")]
+        [Newtonsoft.Json.JsonProperty("SdkConsumedTime")]
         public string SdkConsumedTime{ get; set; }
 
         /// <summary>
         /// 订阅SDK IP地址
         /// </summary>
-        [JsonProperty("SdkHost")]
+        [Newtonsoft.Json.JsonProperty("SdkHost")]
         public string SdkHost{ get; set; }
 
         /// <summary>
         /// 订阅对象类型0-全实例订阅，1-DDL数据订阅，2-DML结构订阅，3-DDL数据订阅+DML结构订阅
         /// </summary>
-        [JsonProperty("SubscribeObjectType")]
+        [Newtonsoft.Json.JsonProperty("SubscribeObjectType")]
         public long? SubscribeObjectType{ get; set; }
 
         /// <summary>
         /// 订阅对象，当SubscribeObjectType 为0时，此字段为空数组
         /// </summary>
-        [JsonProperty("SubscribeObjects")]
+        [Newtonsoft.Json.JsonProperty("SubscribeObjects")]
         public SubscribeObject[] SubscribeObjects{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 订阅实例的标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
 
         /// <summary>
         /// 自动续费标识,0-不自动续费，1-自动续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 数据订阅版本。老版订阅填txdts，kafka版填kafka
         /// </summary>
-        [JsonProperty("SubscribeVersion")]
+        [Newtonsoft.Json.JsonProperty("SubscribeVersion")]
         public string SubscribeVersion{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Errors")]
+        [Newtonsoft.Json.JsonProperty("Errors")]
         public SubsErr[] Errors{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetAutoRenewRequest : AbstractModel
+    public class SetAutoRenewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID列表，格式如：cmgo-p8vnipr5。与云数据库控制台页面中显示的实例ID相同
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Mongodb.V20180408.Models
         /// - 1：自动续费。
         /// - 2：确认不续费。
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
 

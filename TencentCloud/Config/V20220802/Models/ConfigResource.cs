@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigResource : AbstractModel
+    public class ConfigResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>产品名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// <p>资源类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>资源类型名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceTypeName")]
+        [Newtonsoft.Json.JsonProperty("ResourceTypeName")]
         public string ResourceTypeName{ get; set; }
 
         /// <summary>
         /// <p>跳转链接</p>
         /// </summary>
-        [JsonProperty("LinkUrl")]
+        [Newtonsoft.Json.JsonProperty("LinkUrl")]
         public string LinkUrl{ get; set; }
 
         /// <summary>
         /// <p>资源类型英文字段</p>
         /// </summary>
-        [JsonProperty("ResourceTypeNameEn")]
+        [Newtonsoft.Json.JsonProperty("ResourceTypeNameEn")]
         public string ResourceTypeNameEn{ get; set; }
 
         /// <summary>
         /// <p>产品名称英文字段</p>
         /// </summary>
-        [JsonProperty("ProductNameEn")]
+        [Newtonsoft.Json.JsonProperty("ProductNameEn")]
         public string ProductNameEn{ get; set; }
 
 

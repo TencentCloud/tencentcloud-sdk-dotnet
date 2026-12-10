@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RDMAConfig : AbstractModel
+    public class RDMAConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启RDMA
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
 

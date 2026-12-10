@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IngressRuleValue : AbstractModel
+    public class IngressRuleValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// rule 整体配置
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public IngressRulePath[] Paths{ get; set; }
 
 

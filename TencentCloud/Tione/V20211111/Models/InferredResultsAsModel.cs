@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferredResultsAsModel : AbstractModel
+    public class InferredResultsAsModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 包含推理结果的评测集名称
         /// </summary>
-        [JsonProperty("RelatedDatasetNames")]
+        [Newtonsoft.Json.JsonProperty("RelatedDatasetNames")]
         public string[] RelatedDatasetNames{ get; set; }
 
 

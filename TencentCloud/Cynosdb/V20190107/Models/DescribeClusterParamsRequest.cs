@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterParamsRequest : AbstractModel
+    public class DescribeClusterParamsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 参数名字
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// 是否为全局参数
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public string IsGlobal{ get; set; }
 
 

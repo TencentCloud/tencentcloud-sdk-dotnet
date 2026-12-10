@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ic.V20190307.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PayForExtendDataResponse : AbstractModel
+    public class PayForExtendDataResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单号
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public ResOrderIds Data{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

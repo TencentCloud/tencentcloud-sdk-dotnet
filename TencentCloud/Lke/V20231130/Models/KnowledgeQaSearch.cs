@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeQaSearch : AbstractModel
+    public class KnowledgeQaSearch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 知识来源 doc：文档，qa：问答  taskflow：业务流程，search：搜索增强，database:数据库
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 问答-回复灵活度 1：已采纳答案直接回复 2：已采纳润色后回复
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReplyFlexibility")]
+        [Newtonsoft.Json.JsonProperty("ReplyFlexibility")]
         public ulong? ReplyFlexibility{ get; set; }
 
         /// <summary>
         /// 搜索增强-搜索引擎状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UseSearchEngine")]
+        [Newtonsoft.Json.JsonProperty("UseSearchEngine")]
         public bool? UseSearchEngine{ get; set; }
 
         /// <summary>
         /// 是否显示搜索引擎检索状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShowSearchEngine")]
+        [Newtonsoft.Json.JsonProperty("ShowSearchEngine")]
         public bool? ShowSearchEngine{ get; set; }
 
         /// <summary>
         /// 知识来源，是否选择
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public bool? IsEnabled{ get; set; }
 
         /// <summary>
         /// 问答最大召回数量, 默认2，限制5
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QaTopN")]
+        [Newtonsoft.Json.JsonProperty("QaTopN")]
         public ulong? QaTopN{ get; set; }
 
         /// <summary>
         /// 文档最大召回数量, 默认3，限制5
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DocTopN")]
+        [Newtonsoft.Json.JsonProperty("DocTopN")]
         public ulong? DocTopN{ get; set; }
 
         /// <summary>
         /// 检索置信度，针对文档和问答有效，最小0.01，最大0.99
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// 资源状态 1：资源可用；2：资源已用尽
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public ulong? ResourceStatus{ get; set; }
 
 

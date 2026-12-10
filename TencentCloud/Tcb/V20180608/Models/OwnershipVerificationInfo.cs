@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OwnershipVerificationInfo : AbstractModel
+    public class OwnershipVerificationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>归属权校验的域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>归属权校验dns校验信息</p>
         /// </summary>
-        [JsonProperty("DnsVerification")]
+        [Newtonsoft.Json.JsonProperty("DnsVerification")]
         public OwnershipVerificationDnsInfo[] DnsVerification{ get; set; }
 
         /// <summary>
         /// <p>归属权校验文件校验信息</p>
         /// </summary>
-        [JsonProperty("FileVerification")]
+        [Newtonsoft.Json.JsonProperty("FileVerification")]
         public OwnershipVerificationFileInfo[] FileVerification{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateQualityRuleGroupResultVO : AbstractModel
+    public class CreateQualityRuleGroupResultVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务创建结构
         /// </summary>
-        [JsonProperty("RuleGroupResultList")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupResultList")]
         public QualityRuleGroupResult[] RuleGroupResultList{ get; set; }
 
 

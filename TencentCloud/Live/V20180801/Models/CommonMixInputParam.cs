@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonMixInputParam : AbstractModel
+    public class CommonMixInputParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Live.V20180801.Models
         /// 当LayoutParams.InputType=0(音视频)/4(纯音频)/5(纯视频)时，该值为需要混流的流名称。
         /// 当LayoutParams.InputType=2(图片)/3(画布)时，该值仅用作标识输入，可用类似Canvas1、Pictrue1的名称。
         /// </summary>
-        [JsonProperty("InputStreamName")]
+        [Newtonsoft.Json.JsonProperty("InputStreamName")]
         public string InputStreamName{ get; set; }
 
         /// <summary>
         /// 输入流布局参数。
         /// </summary>
-        [JsonProperty("LayoutParams")]
+        [Newtonsoft.Json.JsonProperty("LayoutParams")]
         public CommonMixLayoutParams LayoutParams{ get; set; }
 
         /// <summary>
         /// 输入流裁剪参数。
         /// </summary>
-        [JsonProperty("CropParams")]
+        [Newtonsoft.Json.JsonProperty("CropParams")]
         public CommonMixCropParams CropParams{ get; set; }
 
         /// <summary>
         /// 抠图参数。
         /// </summary>
-        [JsonProperty("PortraitSegmentParams")]
+        [Newtonsoft.Json.JsonProperty("PortraitSegmentParams")]
         public MixPortraitSegmentParams PortraitSegmentParams{ get; set; }
 
 

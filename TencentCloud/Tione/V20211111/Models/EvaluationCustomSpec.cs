@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationCustomSpec : AbstractModel
+    public class EvaluationCustomSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public string SpecId{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 创建者主账号
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 创建者子账号
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// 创建者名称
         /// </summary>
-        [JsonProperty("SubUinName")]
+        [Newtonsoft.Json.JsonProperty("SubUinName")]
         public string SubUinName{ get; set; }
 
         /// <summary>
         /// 创建时间（RFC3339）
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间（RFC3339）
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 镜像
         /// </summary>
-        [JsonProperty("ImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageInfo")]
         public ImageInfo ImageInfo{ get; set; }
 
         /// <summary>
         /// 启动命令
         /// </summary>
-        [JsonProperty("StartCommand")]
+        [Newtonsoft.Json.JsonProperty("StartCommand")]
         public string StartCommand{ get; set; }
 
         /// <summary>
         /// 环境变量
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public EvaluationFrameworkEnv[] Envs{ get; set; }
 
         /// <summary>
         /// 挂载配置
         /// </summary>
-        [JsonProperty("MountSpecs")]
+        [Newtonsoft.Json.JsonProperty("MountSpecs")]
         public EvaluationMountSpec[] MountSpecs{ get; set; }
 
         /// <summary>
         /// 用户备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 资源所属工作空间 ID，默认空间为 "0"；仅列表查询返回，创建与编辑时忽略本字段
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
 

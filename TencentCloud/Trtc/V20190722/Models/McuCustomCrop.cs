@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuCustomCrop : AbstractModel
+    public class McuCustomCrop : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义裁剪起始位置的X偏移，单位为像素值，大于等于0。
         /// </summary>
-        [JsonProperty("LocationX")]
+        [Newtonsoft.Json.JsonProperty("LocationX")]
         public ulong? LocationX{ get; set; }
 
         /// <summary>
         /// 自定义裁剪起始位置的Y偏移，单位为像素值，大于等于0。
         /// </summary>
-        [JsonProperty("LocationY")]
+        [Newtonsoft.Json.JsonProperty("LocationY")]
         public ulong? LocationY{ get; set; }
 
         /// <summary>
         /// 自定义裁剪画面的宽度，单位为像素值，大于0，且LocationX+Width不超过10000
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// 自定义裁剪画面的高度，单位为像素值，大于0，且LocationY+Height不超过10000
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
 

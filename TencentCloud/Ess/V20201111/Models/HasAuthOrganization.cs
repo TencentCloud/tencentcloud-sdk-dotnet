@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HasAuthOrganization : AbstractModel
+    public class HasAuthOrganization : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>授权企业id</p>
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
         /// <summary>
         /// <p>授权企业名称</p>
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// <p>被授权企业id</p>
         /// </summary>
-        [JsonProperty("AuthorizedOrganizationId")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedOrganizationId")]
         public string AuthorizedOrganizationId{ get; set; }
 
         /// <summary>
         /// <p>被授权企业名称</p>
         /// </summary>
-        [JsonProperty("AuthorizedOrganizationName")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedOrganizationName")]
         public string AuthorizedOrganizationName{ get; set; }
 
         /// <summary>
         /// <p>授权模板id（仅当授权方式为模板授权时有值）</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>授权模板名称（仅当授权方式为模板授权时有值）</p>
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// <p>授权时间，格式为时间戳，单位s</p>
         /// </summary>
-        [JsonProperty("AuthorizeTime")]
+        [Newtonsoft.Json.JsonProperty("AuthorizeTime")]
         public long? AuthorizeTime{ get; set; }
 
 

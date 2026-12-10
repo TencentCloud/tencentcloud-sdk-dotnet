@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PageScreenListVO : AbstractModel
+    public class PageScreenListVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片导出类型。base64；url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PicType")]
+        [Newtonsoft.Json.JsonProperty("PicType")]
         public string PicType{ get; set; }
 
         /// <summary>
         /// 图片列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public PageScreenVO[] List{ get; set; }
 
         /// <summary>
         /// 异步事务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TranId")]
+        [Newtonsoft.Json.JsonProperty("TranId")]
         public string TranId{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Bi.V20220105.Models
         /// 1: 处理中; 2: 处理成功; 3 处理失败(错误内容见外层Msg)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TranStatus")]
+        [Newtonsoft.Json.JsonProperty("TranStatus")]
         public long? TranStatus{ get; set; }
 
 

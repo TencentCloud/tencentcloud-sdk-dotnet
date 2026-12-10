@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenLimitConfigDTO : AbstractModel
+    public class TokenLimitConfigDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>限流类型</p><p>枚举值：</p><ul><li>minute： 时间窗口</li><li>day： 自然日</li><li>month： 自然月</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         [System.Obsolete]
         public string Type{ get; set; }
 
@@ -36,14 +34,14 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>单次请求上限，k</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LimitRequestBody")]
+        [Newtonsoft.Json.JsonProperty("LimitRequestBody")]
         public ulong? LimitRequestBody{ get; set; }
 
         /// <summary>
         /// <p>累次token总量消耗上限</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LimitWindows")]
+        [Newtonsoft.Json.JsonProperty("LimitWindows")]
         public LimitWindowsDTO[] LimitWindows{ get; set; }
 
 

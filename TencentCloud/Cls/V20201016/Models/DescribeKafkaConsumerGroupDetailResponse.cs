@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKafkaConsumerGroupDetailResponse : AbstractModel
+    public class DescribeKafkaConsumerGroupDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志集id
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// 消费组名称
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// 消费组信息列表
         /// </summary>
-        [JsonProperty("PartitionInfos")]
+        [Newtonsoft.Json.JsonProperty("PartitionInfos")]
         public GroupPartitionInfo[] PartitionInfos{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// PreparingRebalance：组正在准备重新平衡。有新成员加入或现有成员离开
         /// CompletingRebalance：组正在准备重新平衡。有新成员加入或现有成员离开
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

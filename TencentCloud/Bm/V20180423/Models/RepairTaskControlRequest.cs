@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RepairTaskControlRequest : AbstractModel
+    public class RepairTaskControlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 维修任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 操作
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public string Operate{ get; set; }
 
         /// <summary>
         /// 需要重新维修操作的备注信息，可提供返场维修原因，以便驻场快速针对问题定位解决。
         /// </summary>
-        [JsonProperty("OperateRemark")]
+        [Newtonsoft.Json.JsonProperty("OperateRemark")]
         public string OperateRemark{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAndroidInstanceSSHResponse : AbstractModel
+    public class CreateAndroidInstanceSSHResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接私钥，需要保存为文件形式，例如 private_key.pem
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// 用户名称
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 连接地址
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 连接端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 连接参考命令
         /// </summary>
-        [JsonProperty("ConnectCommand")]
+        [Newtonsoft.Json.JsonProperty("ConnectCommand")]
         public string ConnectCommand{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

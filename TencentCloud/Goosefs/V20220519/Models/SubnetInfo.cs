@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubnetInfo : AbstractModel
+    public class SubnetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 应用的集群；可以是集群id,也可以是All
         /// </summary>
-        [JsonProperty("UsedCluster")]
+        [Newtonsoft.Json.JsonProperty("UsedCluster")]
         public string UsedCluster{ get; set; }
 
         /// <summary>
         /// cidr，只有当IsDirectConnect为true时才生效
         /// </summary>
-        [JsonProperty("CIDR")]
+        [Newtonsoft.Json.JsonProperty("CIDR")]
         public string CIDR{ get; set; }
 
         /// <summary>
         /// 是否为专线接入场景
         /// </summary>
-        [JsonProperty("IsDirectConnect")]
+        [Newtonsoft.Json.JsonProperty("IsDirectConnect")]
         public bool? IsDirectConnect{ get; set; }
 
 

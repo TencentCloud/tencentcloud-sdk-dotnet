@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrganizationBatchSignUrlResponse : AbstractModel
+    public class CreateOrganizationBatchSignUrlResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>批量签署入口链接，用户可使用这个链接跳转到控制台页面对合同进行签署操作。</p>
         /// </summary>
-        [JsonProperty("SignUrl")]
+        [Newtonsoft.Json.JsonProperty("SignUrl")]
         public string SignUrl{ get; set; }
 
         /// <summary>
         /// <p>链接过期截止时间，格式为Unix标准时间戳（秒），默认为7天后截止。</p>
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public long? ExpiredTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

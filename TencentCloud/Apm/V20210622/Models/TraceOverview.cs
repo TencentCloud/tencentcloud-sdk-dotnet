@@ -17,69 +17,67 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TraceOverview : AbstractModel
+    public class TraceOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>traceID调用状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>TraceId查询</p>
         /// </summary>
-        [JsonProperty("TraceID")]
+        [Newtonsoft.Json.JsonProperty("TraceID")]
         public string TraceID{ get; set; }
 
         /// <summary>
         /// <p>错误信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// <p>服务名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>耗时</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// <p>接口名</p>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// <p>开始时间（微秒）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// <p>应用数</p>
         /// </summary>
-        [JsonProperty("ApplicationCount")]
+        [Newtonsoft.Json.JsonProperty("ApplicationCount")]
         public long? ApplicationCount{ get; set; }
 
         /// <summary>
         /// <p>异常Span列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorSpans")]
+        [Newtonsoft.Json.JsonProperty("ErrorSpans")]
         public ErrorSpan[] ErrorSpans{ get; set; }
 
 

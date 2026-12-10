@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowRunBase : AbstractModel
+    public class WorkflowRunBase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 运行环境。0: 测试环境； 1: 正式环境
         /// </summary>
-        [JsonProperty("RunEnv")]
+        [Newtonsoft.Json.JsonProperty("RunEnv")]
         public ulong? RunEnv{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("AppBizId")]
+        [Newtonsoft.Json.JsonProperty("AppBizId")]
         public string AppBizId{ get; set; }
 
         /// <summary>
         /// 工作流运行实例的ID
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
         /// <summary>
         /// 所属工作流ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 运行状态。0: 排队中；1: 运行中；2: 运行成功；3: 运行失败； 4: 已取消
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public ulong? State{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("FailMessage")]
+        [Newtonsoft.Json.JsonProperty("FailMessage")]
         public string FailMessage{ get; set; }
 
         /// <summary>
         /// 消耗的token总数
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public ulong? TotalTokens{ get; set; }
 
         /// <summary>
         /// 创建时间（毫秒时间戳）
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 开始时间（毫秒时间戳）
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间（毫秒时间戳）
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

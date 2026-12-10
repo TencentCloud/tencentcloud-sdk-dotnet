@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociationItem : AbstractModel
+    public class AssociationItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关联到的网关负载均衡实例ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 网关负载均衡实例名称
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
 

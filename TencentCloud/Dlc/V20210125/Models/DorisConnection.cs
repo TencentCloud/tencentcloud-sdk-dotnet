@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DorisConnection : AbstractModel
+    public class DorisConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>JDBC连接地址</p>
         /// </summary>
-        [JsonProperty("JDBCUrl")]
+        [Newtonsoft.Json.JsonProperty("JDBCUrl")]
         public string JDBCUrl{ get; set; }
 
         /// <summary>
         /// <p>账号</p>
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// <p>密码</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>网络信息</p>
         /// </summary>
-        [JsonProperty("NetWork")]
+        [Newtonsoft.Json.JsonProperty("NetWork")]
         public NetWork NetWork{ get; set; }
 
 

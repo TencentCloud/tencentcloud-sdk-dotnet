@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdz.V20221123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserAvailableCloudDedicatedZonesResponse : AbstractModel
+    public class DescribeUserAvailableCloudDedicatedZonesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回当前用户可使用的专属可用区 ID 
         /// </summary>
-        [JsonProperty("ZoneIdSet")]
+        [Newtonsoft.Json.JsonProperty("ZoneIdSet")]
         public string[] ZoneIdSet{ get; set; }
 
         /// <summary>
         /// 专属可用区列表信息。
         /// </summary>
-        [JsonProperty("ZoneSet")]
+        [Newtonsoft.Json.JsonProperty("ZoneSet")]
         public CloudDedicatedZone[] ZoneSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

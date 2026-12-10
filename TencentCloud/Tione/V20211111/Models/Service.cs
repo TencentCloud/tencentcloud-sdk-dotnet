@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Service : AbstractModel
+    public class Service : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务组id</p>
         /// </summary>
-        [JsonProperty("ServiceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ServiceGroupId")]
         public string ServiceGroupId{ get; set; }
 
         /// <summary>
         /// <p>服务id</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>服务组名</p>
         /// </summary>
-        [JsonProperty("ServiceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ServiceGroupName")]
         public string ServiceGroupName{ get; set; }
 
         /// <summary>
         /// <p>服务描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceDescription")]
+        [Newtonsoft.Json.JsonProperty("ServiceDescription")]
         public string ServiceDescription{ get; set; }
 
         /// <summary>
         /// <p>服务的详细信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceInfo")]
+        [Newtonsoft.Json.JsonProperty("ServiceInfo")]
         public ServiceInfo ServiceInfo{ get; set; }
 
         /// <summary>
         /// <p>集群id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>命名空间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>付费类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// <p>包年包月服务的资源组id，按量计费的服务为空</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// <p>包年包月服务对应的资源组名字</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// <p>服务的标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>服务所在的 ingress 的 name</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IngressName")]
+        [Newtonsoft.Json.JsonProperty("IngressName")]
         public string IngressName{ get; set; }
 
         /// <summary>
         /// <p>创建者</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedBy")]
+        [Newtonsoft.Json.JsonProperty("CreatedBy")]
         public string CreatedBy{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>主账号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>子账号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// <p>app_id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>服务的业务状态<br>CREATING 创建中<br>CREATE_FAILED 创建失败<br>CREATE_SUCCEED 创建成功<br>ARREARS_STOP 因欠费停止<br>WHITELIST_STOP 白名单额度不足<br>RELEASE_FAILED 资源释放失败<br>WHITELIST_RELEASE_FAILED 白名单资源释放失败<br>TIMEOUT_EXCEPTION 创建超时异常<br>BILLING 计费中<br>WHITELIST_USING 白名单试用中</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BusinessStatus")]
+        [Newtonsoft.Json.JsonProperty("BusinessStatus")]
         public string BusinessStatus{ get; set; }
 
         /// <summary>
         /// <p>已废弃,以ServiceInfo中的对应为准</p>
         /// </summary>
-        [JsonProperty("ServiceLimit")]
+        [Newtonsoft.Json.JsonProperty("ServiceLimit")]
         [System.Obsolete]
         public ServiceLimit ServiceLimit{ get; set; }
 
         /// <summary>
         /// <p>已废弃,以ServiceInfo中的对应为准</p>
         /// </summary>
-        [JsonProperty("ScheduledAction")]
+        [Newtonsoft.Json.JsonProperty("ScheduledAction")]
         [System.Obsolete]
         public ScheduledAction ScheduledAction{ get; set; }
 
@@ -179,126 +177,126 @@ namespace TencentCloud.Tione.V20211111.Models
         /// <p>服务创建失败的原因，创建成功后该字段为默认值 CREATE_SUCCEED</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateFailedReason")]
+        [Newtonsoft.Json.JsonProperty("CreateFailedReason")]
         public string CreateFailedReason{ get; set; }
 
         /// <summary>
         /// <p>服务状态<br>CREATING 创建中<br>CREATE_FAILED 创建失败<br>TIMEOUT_EXCEPTION 创建超时异常<br>Normal 正常运行中<br>Stopped 已停止<br>Stopping 停止中<br>Abnormal 异常<br>Pending 启动中<br>Waiting 就绪中</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>费用信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BillingInfo")]
+        [Newtonsoft.Json.JsonProperty("BillingInfo")]
         public string BillingInfo{ get; set; }
 
         /// <summary>
         /// <p>模型权重</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// <p>服务的创建来源<br>AUTO_ML: 来自自动学习的一键发布<br>DEFAULT: 其他来源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateSource")]
+        [Newtonsoft.Json.JsonProperty("CreateSource")]
         public string CreateSource{ get; set; }
 
         /// <summary>
         /// <p>版本号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>服务组下服务的最高版本号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatestVersion")]
+        [Newtonsoft.Json.JsonProperty("LatestVersion")]
         public string LatestVersion{ get; set; }
 
         /// <summary>
         /// <p>资源组类别 托管 NORMAL，纳管 SW</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupSWType")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupSWType")]
         public string ResourceGroupSWType{ get; set; }
 
         /// <summary>
         /// <p>服务的归档状态  Waiting 等待归档中，Archived 已归档</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ArchiveStatus")]
+        [Newtonsoft.Json.JsonProperty("ArchiveStatus")]
         public string ArchiveStatus{ get; set; }
 
         /// <summary>
         /// <p>服务的部署类型 [STANDARD 标准部署，DIST 分布式多机部署] 默认STANDARD</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeployType")]
+        [Newtonsoft.Json.JsonProperty("DeployType")]
         public string DeployType{ get; set; }
 
         /// <summary>
         /// <p>单副本下的实例数，仅在部署类型为DIST时生效，默认1</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstancePerReplicas")]
+        [Newtonsoft.Json.JsonProperty("InstancePerReplicas")]
         public string InstancePerReplicas{ get; set; }
 
         /// <summary>
         /// <p>用于监控查询的Source<br>枚举值，部分情况下与CreateSource不同，通过该字段兼容</p>
         /// </summary>
-        [JsonProperty("MonitorSource")]
+        [Newtonsoft.Json.JsonProperty("MonitorSource")]
         public string MonitorSource{ get; set; }
 
         /// <summary>
         /// <p>服务创建者的子账号名称</p>
         /// </summary>
-        [JsonProperty("SubUinName")]
+        [Newtonsoft.Json.JsonProperty("SubUinName")]
         public string SubUinName{ get; set; }
 
         /// <summary>
         /// <p>服务的调度策略</p>
         /// </summary>
-        [JsonProperty("SchedulingPolicy")]
+        [Newtonsoft.Json.JsonProperty("SchedulingPolicy")]
         public SchedulingPolicy SchedulingPolicy{ get; set; }
 
         /// <summary>
         /// <p>外部的资源组信息，表示借调了哪些资源组的资源</p>
         /// </summary>
-        [JsonProperty("ExternalResourceGroups")]
+        [Newtonsoft.Json.JsonProperty("ExternalResourceGroups")]
         public ResourceGroupInfo[] ExternalResourceGroups{ get; set; }
 
         /// <summary>
         /// <p>服务所属的项目 id,0表示默认空间</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>变更服务的子账户</p>
         /// </summary>
-        [JsonProperty("Changer")]
+        [Newtonsoft.Json.JsonProperty("Changer")]
         public string Changer{ get; set; }
 
         /// <summary>
         /// <p>变更服务的子账户名称</p>
         /// </summary>
-        [JsonProperty("ChangerName")]
+        [Newtonsoft.Json.JsonProperty("ChangerName")]
         public string ChangerName{ get; set; }
 
         /// <summary>
         /// <p>资源供应属性(潮汐/竞价等供应模式);空表示常规按量后付费</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceSupplyAttribute")]
+        [Newtonsoft.Json.JsonProperty("ResourceSupplyAttribute")]
         public ResourceSupplyAttribute ResourceSupplyAttribute{ get; set; }
 
 

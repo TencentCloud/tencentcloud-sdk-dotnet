@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableBaseInfo : AbstractModel
+    public class TableBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该数据表所属数据库名字
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 数据表名字
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 该数据表所属数据源名字
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// 该数据表备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableComment")]
+        [Newtonsoft.Json.JsonProperty("TableComment")]
         public string TableComment{ get; set; }
 
         /// <summary>
         /// 具体类型，表or视图
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 数据格式类型，hive，iceberg等
         /// </summary>
-        [JsonProperty("TableFormat")]
+        [Newtonsoft.Json.JsonProperty("TableFormat")]
         public string TableFormat{ get; set; }
 
         /// <summary>
         /// 建表用户昵称
         /// </summary>
-        [JsonProperty("UserAlias")]
+        [Newtonsoft.Json.JsonProperty("UserAlias")]
         public string UserAlias{ get; set; }
 
         /// <summary>
         /// 建表用户ID
         /// </summary>
-        [JsonProperty("UserSubUin")]
+        [Newtonsoft.Json.JsonProperty("UserSubUin")]
         public string UserSubUin{ get; set; }
 
         /// <summary>
         /// 数据治理配置项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GovernPolicy")]
+        [Newtonsoft.Json.JsonProperty("GovernPolicy")]
         [System.Obsolete]
         public DataGovernPolicy GovernPolicy{ get; set; }
 
@@ -85,7 +83,7 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// 库数据治理是否关闭，关闭：true，开启：false
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbGovernPolicyIsDisable")]
+        [Newtonsoft.Json.JsonProperty("DbGovernPolicyIsDisable")]
         [System.Obsolete]
         public string DbGovernPolicyIsDisable{ get; set; }
 
@@ -93,7 +91,7 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// 智能数据治理配置项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SmartPolicy")]
+        [Newtonsoft.Json.JsonProperty("SmartPolicy")]
         [System.Obsolete]
         public SmartPolicy SmartPolicy{ get; set; }
 
@@ -101,7 +99,7 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// T-ICEBERG表的主键
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrimaryKeys")]
+        [Newtonsoft.Json.JsonProperty("PrimaryKeys")]
         public string[] PrimaryKeys{ get; set; }
 
 

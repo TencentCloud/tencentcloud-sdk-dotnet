@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTriggerTaskVersionsRequest : AbstractModel
+    public class ListTriggerTaskVersionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 提交版本：SUBMIT
         /// 默认为SAVE
         /// </summary>
-        [JsonProperty("TaskVersionType")]
+        [Newtonsoft.Json.JsonProperty("TaskVersionType")]
         public string TaskVersionType{ get; set; }
 
         /// <summary>
         /// 请求的数据页数。默认值为1，取值大于等于1。
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页显示的数据条数。默认值为10 ，最小值为10，最大值为200。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

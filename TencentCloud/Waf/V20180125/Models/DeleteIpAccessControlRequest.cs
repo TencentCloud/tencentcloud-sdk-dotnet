@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteIpAccessControlRequest : AbstractModel
+    public class DeleteIpAccessControlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名，当操作对象为全局规则时，Domain参数应填写为"global"
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 删除的ip数组
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public string[] Items{ get; set; }
 
         /// <summary>
         /// 若IsId字段为True，则Items列表元素需为Id，否则为IP
         /// </summary>
-        [JsonProperty("IsId")]
+        [Newtonsoft.Json.JsonProperty("IsId")]
         public bool? IsId{ get; set; }
 
         /// <summary>
         /// 是否删除对应的域名下的所有黑/白IP名单，true表示全部删除，false表示只删除指定ip名单
         /// </summary>
-        [JsonProperty("DeleteAll")]
+        [Newtonsoft.Json.JsonProperty("DeleteAll")]
         public bool? DeleteAll{ get; set; }
 
         /// <summary>
         /// 数据来源，'batch'表示批量黑白名单规则，空/不传表示单域名黑白名单规则
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// IP黑白名单类型，40为IP白名单，42为IP黑名单
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public ulong? ActionType{ get; set; }
 
 

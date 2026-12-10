@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnassociateSubDeviceFromGatewayProductRequest : AbstractModel
+    public class UnassociateSubDeviceFromGatewayProductRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子设备产品Id
         /// </summary>
-        [JsonProperty("SubDeviceProductId")]
+        [Newtonsoft.Json.JsonProperty("SubDeviceProductId")]
         public string SubDeviceProductId{ get; set; }
 
         /// <summary>
         /// 网关设备产品Id
         /// </summary>
-        [JsonProperty("GatewayProductId")]
+        [Newtonsoft.Json.JsonProperty("GatewayProductId")]
         public string GatewayProductId{ get; set; }
 
 

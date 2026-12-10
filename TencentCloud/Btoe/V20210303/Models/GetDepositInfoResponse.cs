@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Btoe.V20210303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDepositInfoResponse : AbstractModel
+    public class GetDepositInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存证编号
         /// </summary>
-        [JsonProperty("EvidenceId")]
+        [Newtonsoft.Json.JsonProperty("EvidenceId")]
         public string EvidenceId{ get; set; }
 
         /// <summary>
         /// 上链时间
         /// </summary>
-        [JsonProperty("EvidenceTime")]
+        [Newtonsoft.Json.JsonProperty("EvidenceTime")]
         public string EvidenceTime{ get; set; }
 
         /// <summary>
         /// 区块链交易哈希
         /// </summary>
-        [JsonProperty("EvidenceTxHash")]
+        [Newtonsoft.Json.JsonProperty("EvidenceTxHash")]
         public string EvidenceTxHash{ get; set; }
 
         /// <summary>
         /// 区块高度
         /// </summary>
-        [JsonProperty("BlockchainHeight")]
+        [Newtonsoft.Json.JsonProperty("BlockchainHeight")]
         public long? BlockchainHeight{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

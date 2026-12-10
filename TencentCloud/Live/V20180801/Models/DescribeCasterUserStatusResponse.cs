@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCasterUserStatusResponse : AbstractModel
+    public class DescribeCasterUserStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2:开通了导播台，但处于欠费状态
         /// 3:开通了导播台，但处于封禁状态
         /// </summary>
-        [JsonProperty("UserStatus")]
+        [Newtonsoft.Json.JsonProperty("UserStatus")]
         public long? UserStatus{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

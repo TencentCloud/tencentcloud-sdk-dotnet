@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxACLRuleContentItem : AbstractModel
+    public class TrafficSandboxACLRuleContentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标（IP/端口）匹配规则
         /// </summary>
-        [JsonProperty("DstRule")]
+        [Newtonsoft.Json.JsonProperty("DstRule")]
         public TrafficSandboxACLDstRule DstRule{ get; set; }
 
         /// <summary>
         /// URL/协议/方法匹配规则
         /// </summary>
-        [JsonProperty("URLRule")]
+        [Newtonsoft.Json.JsonProperty("URLRule")]
         public TrafficSandboxACLURLRule URLRule{ get; set; }
 
 

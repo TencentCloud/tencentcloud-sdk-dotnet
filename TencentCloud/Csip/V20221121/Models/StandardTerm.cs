@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StandardTerm : AbstractModel
+    public class StandardTerm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// 条款
         /// </summary>
-        [JsonProperty("Terms")]
+        [Newtonsoft.Json.JsonProperty("Terms")]
         public string[] Terms{ get; set; }
 
 

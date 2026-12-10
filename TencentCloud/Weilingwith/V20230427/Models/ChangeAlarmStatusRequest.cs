@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChangeAlarmStatusRequest : AbstractModel
+    public class ChangeAlarmStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警的id，返回的列表中的id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 告警状态 processed unprocessed processing misreport shield
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 告警处理时间
         /// </summary>
-        [JsonProperty("ProcessTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessTime")]
         public long? ProcessTime{ get; set; }
 
         /// <summary>
         /// 处理类型
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public string ProcessType{ get; set; }
 
         /// <summary>
         /// 工作空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 当前操作用户id
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 当前操作用户名称
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 应用token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
         /// <summary>
         /// 平台告警处理人
         /// </summary>
-        [JsonProperty("Processor")]
+        [Newtonsoft.Json.JsonProperty("Processor")]
         public string Processor{ get; set; }
 
         /// <summary>
         /// 告警处理的描述信息
         /// </summary>
-        [JsonProperty("ProcessDescription")]
+        [Newtonsoft.Json.JsonProperty("ProcessDescription")]
         public string ProcessDescription{ get; set; }
 
         /// <summary>
         /// 告警处理的扩展信息，可以为JSON字符串
         /// </summary>
-        [JsonProperty("ProcessExtend")]
+        [Newtonsoft.Json.JsonProperty("ProcessExtend")]
         public string ProcessExtend{ get; set; }
 
         /// <summary>
         /// 扩展字段1，目前存的应用告警处理人
         /// </summary>
-        [JsonProperty("ExtendOne")]
+        [Newtonsoft.Json.JsonProperty("ExtendOne")]
         public string ExtendOne{ get; set; }
 
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public long? ApplicationId{ get; set; }
 
 

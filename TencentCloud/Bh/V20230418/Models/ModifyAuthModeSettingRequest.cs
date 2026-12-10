@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAuthModeSettingRequest : AbstractModel
+    public class ModifyAuthModeSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 双因子认证，0-不开启（暂停使用），1-OTP，2-短信，3-USB Key（只有ResourceType=1且AuthModeGM不传时有效，其他情况不能为3）    
         /// 备注：AuthMode和AuthModeGM至少有一个有效传参
         /// </summary>
-        [JsonProperty("AuthMode")]
+        [Newtonsoft.Json.JsonProperty("AuthMode")]
         public ulong? AuthMode{ get; set; }
 
         /// <summary>
         /// 国密双因子认证，0-不开启（暂停使用），1-OTP，2-短信，3-USB Key
         /// 备注：AuthMode和AuthModeGM至少有一个有效传参，AuthModeGM优先级高于ResourceType
         /// </summary>
-        [JsonProperty("AuthModeGM")]
+        [Newtonsoft.Json.JsonProperty("AuthModeGM")]
         public ulong? AuthModeGM{ get; set; }
 
         /// <summary>
         /// 资源类型，0：普通（暂停使用，由AuthMode和AuthModeGM传参决定） 1：国密
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public long? ResourceType{ get; set; }
 
 

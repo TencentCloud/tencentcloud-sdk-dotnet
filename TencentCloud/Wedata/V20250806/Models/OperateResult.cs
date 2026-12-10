@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperateResult : AbstractModel
+    public class OperateResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作结果1 成功 其他失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

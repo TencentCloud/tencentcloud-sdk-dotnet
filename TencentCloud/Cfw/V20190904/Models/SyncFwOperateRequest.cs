@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncFwOperateRequest : AbstractModel
+    public class SyncFwOperateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>同步操作类型：Route，同步防火墙路由</p>
         /// </summary>
-        [JsonProperty("SyncType")]
+        [Newtonsoft.Json.JsonProperty("SyncType")]
         public string SyncType{ get; set; }
 
         /// <summary>
         /// <p>防火墙类型；nat,nat防火墙;ew,vpc间防火墙</p>
         /// </summary>
-        [JsonProperty("FwType")]
+        [Newtonsoft.Json.JsonProperty("FwType")]
         public string FwType{ get; set; }
 
 

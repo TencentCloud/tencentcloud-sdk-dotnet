@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateInstancesRequest : AbstractModel
+    public class TerminateInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>一个或多个待操作的实例ID。每次请求批量实例的上限为10。</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>是否立即销毁实例。默认false。 立即销毁的实例不会进入隔离期。</p>
         /// </summary>
-        [JsonProperty("DestroyImmediately")]
+        [Newtonsoft.Json.JsonProperty("DestroyImmediately")]
         public bool? DestroyImmediately{ get; set; }
 
 

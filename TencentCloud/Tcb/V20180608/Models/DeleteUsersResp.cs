@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUsersResp : AbstractModel
+    public class DeleteUsersResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成功个数
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// 失败个数
         /// </summary>
-        [JsonProperty("FailedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCount")]
         public long? FailedCount{ get; set; }
 
 

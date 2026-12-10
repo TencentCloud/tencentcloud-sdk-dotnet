@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetEmailTemplateRequest : AbstractModel
+    public class GetEmailTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板ID
         /// </summary>
-        [JsonProperty("TemplateID")]
+        [Newtonsoft.Json.JsonProperty("TemplateID")]
         public ulong? TemplateID{ get; set; }
 
 

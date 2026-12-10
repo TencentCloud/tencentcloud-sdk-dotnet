@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManageTaskRequest : AbstractModel
+    public class ManageTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,13 +30,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>否则，对于其他 [任务类型](/document/product/862/37614#3.-.E8.BE.93.E5.87.BA.E5.8F.82.E6.95.B0)，只支持终止 [任务状态](/document/product/862/37614#3.-.E8.BE.93.E5.87.BA.E5.8F.82.E6.95.B0) 为等待中（WAITING）的任务。</li></ul>
         /// </li></ul>
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// 视频处理的任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

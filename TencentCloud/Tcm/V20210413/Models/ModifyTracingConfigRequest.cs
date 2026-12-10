@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTracingConfigRequest : AbstractModel
+    public class ModifyTracingConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// mesh名字
         /// </summary>
-        [JsonProperty("MeshId")]
+        [Newtonsoft.Json.JsonProperty("MeshId")]
         public string MeshId{ get; set; }
 
         /// <summary>
         /// 是否启用调用跟踪
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// 腾讯云 APM 服务相关参数
         /// </summary>
-        [JsonProperty("APM")]
+        [Newtonsoft.Json.JsonProperty("APM")]
         public APM APM{ get; set; }
 
         /// <summary>
         /// 调用跟踪采样值
         /// </summary>
-        [JsonProperty("Sampling")]
+        [Newtonsoft.Json.JsonProperty("Sampling")]
         public float? Sampling{ get; set; }
 
         /// <summary>
         /// 调用追踪Zipkin相关配置
         /// </summary>
-        [JsonProperty("Zipkin")]
+        [Newtonsoft.Json.JsonProperty("Zipkin")]
         public TracingZipkin Zipkin{ get; set; }
 
 

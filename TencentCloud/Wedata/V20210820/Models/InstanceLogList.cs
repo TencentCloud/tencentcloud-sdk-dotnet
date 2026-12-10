@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceLogList : AbstractModel
+    public class InstanceLogList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 数据时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// 重试次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tries")]
+        [Newtonsoft.Json.JsonProperty("Tries")]
         public string Tries{ get; set; }
 
         /// <summary>
         /// 最后更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastUpdate")]
+        [Newtonsoft.Json.JsonProperty("LastUpdate")]
         public string LastUpdate{ get; set; }
 
         /// <summary>
         /// 节点ip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
         /// 文件大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public string FileSize{ get; set; }
 
         /// <summary>
         /// 原始文件名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginFileName")]
+        [Newtonsoft.Json.JsonProperty("OriginFileName")]
         public string OriginFileName{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 实例日志类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceLogType")]
+        [Newtonsoft.Json.JsonProperty("InstanceLogType")]
         public string InstanceLogType{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 耗费时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public string CostTime{ get; set; }
 
 

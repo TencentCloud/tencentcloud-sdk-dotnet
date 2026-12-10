@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageEnhanceConfig : AbstractModel
+    public class ImageEnhanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 超分配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuperResolution")]
+        [Newtonsoft.Json.JsonProperty("SuperResolution")]
         public SuperResolutionConfig SuperResolution{ get; set; }
 
         /// <summary>
         /// 高级超分配置。
         /// </summary>
-        [JsonProperty("AdvancedSuperResolutionConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvancedSuperResolutionConfig")]
         public AdvancedSuperResolutionConfig AdvancedSuperResolutionConfig{ get; set; }
 
         /// <summary>
         /// 降噪配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Denoise")]
+        [Newtonsoft.Json.JsonProperty("Denoise")]
         public ImageDenoiseConfig Denoise{ get; set; }
 
         /// <summary>
         /// 综合增强配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageQualityEnhance")]
+        [Newtonsoft.Json.JsonProperty("ImageQualityEnhance")]
         public ImageQualityEnhanceConfig ImageQualityEnhance{ get; set; }
 
         /// <summary>
         /// 色彩增强配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColorEnhance")]
+        [Newtonsoft.Json.JsonProperty("ColorEnhance")]
         public ColorEnhanceConfig ColorEnhance{ get; set; }
 
         /// <summary>
         /// 细节增强配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SharpEnhance")]
+        [Newtonsoft.Json.JsonProperty("SharpEnhance")]
         public SharpEnhanceConfig SharpEnhance{ get; set; }
 
         /// <summary>
         /// 人脸增强配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FaceEnhance")]
+        [Newtonsoft.Json.JsonProperty("FaceEnhance")]
         public FaceEnhanceConfig FaceEnhance{ get; set; }
 
         /// <summary>
         /// 低光照增强配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LowLightEnhance")]
+        [Newtonsoft.Json.JsonProperty("LowLightEnhance")]
         public LowLightEnhanceConfig LowLightEnhance{ get; set; }
 
 

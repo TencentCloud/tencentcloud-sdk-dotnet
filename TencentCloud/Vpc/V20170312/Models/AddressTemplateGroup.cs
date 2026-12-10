@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddressTemplateGroup : AbstractModel
+    public class AddressTemplateGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP地址模板集合名称。
         /// </summary>
-        [JsonProperty("AddressTemplateGroupName")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateGroupName")]
         public string AddressTemplateGroupName{ get; set; }
 
         /// <summary>
         /// IP地址模板集合实例ID，例如：ipmg-dih8xdbq。
         /// </summary>
-        [JsonProperty("AddressTemplateGroupId")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateGroupId")]
         public string AddressTemplateGroupId{ get; set; }
 
         /// <summary>
         /// IP地址模板ID。
         /// </summary>
-        [JsonProperty("AddressTemplateIdSet")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateIdSet")]
         public string[] AddressTemplateIdSet{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 最后更新时间。
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// IP地址模板实例。
         /// </summary>
-        [JsonProperty("AddressTemplateSet")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateSet")]
         public AddressTemplateItem[] AddressTemplateSet{ get; set; }
 
         /// <summary>
         /// 标签键值对。	
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

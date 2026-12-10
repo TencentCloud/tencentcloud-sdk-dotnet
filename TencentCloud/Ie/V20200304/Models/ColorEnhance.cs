@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ColorEnhance : AbstractModel
+    public class ColorEnhance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 4.  strong;
         /// 注意：tra不支持自适应调整，处理速度更快；weak,normal,strong支持基于画面颜色自适应，处理速度更慢。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

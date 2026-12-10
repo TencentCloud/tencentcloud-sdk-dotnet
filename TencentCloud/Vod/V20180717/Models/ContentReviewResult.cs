@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContentReviewResult : AbstractModel
+    public class ContentReviewResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,49 +31,49 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Terrorism.Ocr：图片 OCR 文字中的鉴别令人不安全的信息结果；</li>
         /// <li>Political.Ocr：图片 OCR 文字中的鉴别令人不适宜信息结果。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 图片画面中的鉴别令人反感的信息结果，当 Type 为 Porn.Image 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PornImageResult")]
+        [Newtonsoft.Json.JsonProperty("PornImageResult")]
         public PornImageResult PornImageResult{ get; set; }
 
         /// <summary>
         /// 图片画面中的鉴别令人不安全的信息结果，当 Type 为 Terrorism.Image 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TerrorismImageResult")]
+        [Newtonsoft.Json.JsonProperty("TerrorismImageResult")]
         public TerrorismImageResult TerrorismImageResult{ get; set; }
 
         /// <summary>
         /// 图片画面中的鉴别令人不适宜信息结果，当 Type 为 Political.Image 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PoliticalImageResult")]
+        [Newtonsoft.Json.JsonProperty("PoliticalImageResult")]
         public PoliticalImageResult PoliticalImageResult{ get; set; }
 
         /// <summary>
         /// 图片 OCR 文字中的鉴别令人反感的信息结果，当 Type 为 Porn.Ocr 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PornOcrResult")]
+        [Newtonsoft.Json.JsonProperty("PornOcrResult")]
         public ContentReviewOcrResult PornOcrResult{ get; set; }
 
         /// <summary>
         /// 图片 OCR 中的鉴别令人不安全的信息结果，当 Type 为 Terrorism.Ocr 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TerrorismOcrResult")]
+        [Newtonsoft.Json.JsonProperty("TerrorismOcrResult")]
         public ContentReviewOcrResult TerrorismOcrResult{ get; set; }
 
         /// <summary>
         /// 图片 OCR 文字中的鉴别令人不适宜信息结果，当 Type 为 Political.Ocr 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PoliticalOcrResult")]
+        [Newtonsoft.Json.JsonProperty("PoliticalOcrResult")]
         public ContentReviewOcrResult PoliticalOcrResult{ get; set; }
 
 

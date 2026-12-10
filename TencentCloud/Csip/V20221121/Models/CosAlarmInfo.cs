@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAlarmInfo : AbstractModel
+    public class CosAlarmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 策略类型 0-未知规则分类(Unknown), 1-异常行为(AbnormalBehavior), 2-权限过大(ExcessivePermission), 3-资源枚举(ResourceEnumerated), 4-匿名访问(AnonymousAccess)
         /// </summary>
-        [JsonProperty("PolicyAbnormalType")]
+        [Newtonsoft.Json.JsonProperty("PolicyAbnormalType")]
         public long? PolicyAbnormalType{ get; set; }
 
         /// <summary>
         /// 风险等级：0:Normal, 1:Tip, 2:Low, 3:Middle, 4:High, 5:Critical
         /// </summary>
-        [JsonProperty("PolicyRiskLevel")]
+        [Newtonsoft.Json.JsonProperty("PolicyRiskLevel")]
         public long? PolicyRiskLevel{ get; set; }
 
         /// <summary>
         /// 策略信息描述
         /// </summary>
-        [JsonProperty("PolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("PolicyDescription")]
         public string PolicyDescription{ get; set; }
 
         /// <summary>
         /// 桶名
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// 桶地域
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// 桶备注
         /// </summary>
-        [JsonProperty("BucketMarker")]
+        [Newtonsoft.Json.JsonProperty("BucketMarker")]
         public string BucketMarker{ get; set; }
 
         /// <summary>
         /// 桶tag信息
         /// </summary>
-        [JsonProperty("BucketTagInfo")]
+        [Newtonsoft.Json.JsonProperty("BucketTagInfo")]
         public string BucketTagInfo{ get; set; }
 
         /// <summary>
         /// 桶可访问属性
         /// </summary>
-        [JsonProperty("BucketAccessWay")]
+        [Newtonsoft.Json.JsonProperty("BucketAccessWay")]
         public string BucketAccessWay{ get; set; }
 
         /// <summary>
         /// 所属账号uin
         /// </summary>
-        [JsonProperty("AccountUin")]
+        [Newtonsoft.Json.JsonProperty("AccountUin")]
         public string AccountUin{ get; set; }
 
         /// <summary>
         /// 所属账号昵称
         /// </summary>
-        [JsonProperty("AccountNickName")]
+        [Newtonsoft.Json.JsonProperty("AccountNickName")]
         public string AccountNickName{ get; set; }
 
         /// <summary>
         /// 所属账号社身份 1 主 2子
         /// </summary>
-        [JsonProperty("AccountIdentify")]
+        [Newtonsoft.Json.JsonProperty("AccountIdentify")]
         public long? AccountIdentify{ get; set; }
 
         /// <summary>
         /// 子账号所属主账号昵称
         /// </summary>
-        [JsonProperty("AccountMainNickName")]
+        [Newtonsoft.Json.JsonProperty("AccountMainNickName")]
         public string AccountMainNickName{ get; set; }
 
         /// <summary>
         /// 告警时间戳Unix时间单位毫秒
         /// </summary>
-        [JsonProperty("AlarmTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AlarmTimestamp")]
         public long? AlarmTimestamp{ get; set; }
 
         /// <summary>
         /// 处置状态 0 未处理 1 标记处置 2标记忽略
         /// </summary>
-        [JsonProperty("HandleStatus")]
+        [Newtonsoft.Json.JsonProperty("HandleStatus")]
         public long? HandleStatus{ get; set; }
 
         /// <summary>
         /// 告警对象id
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public long? AlarmId{ get; set; }
 
         /// <summary>
         /// 桶地域码值
         /// </summary>
-        [JsonProperty("BucketRegionCode")]
+        [Newtonsoft.Json.JsonProperty("BucketRegionCode")]
         public string BucketRegionCode{ get; set; }
 
         /// <summary>
         /// 数据识别分类详情
         /// </summary>
-        [JsonProperty("CategoryDetails")]
+        [Newtonsoft.Json.JsonProperty("CategoryDetails")]
         public CosIdentifyCategoryDetail[] CategoryDetails{ get; set; }
 
 

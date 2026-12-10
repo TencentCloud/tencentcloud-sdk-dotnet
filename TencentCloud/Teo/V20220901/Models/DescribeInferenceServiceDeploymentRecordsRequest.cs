@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInferenceServiceDeploymentRecordsRequest : AbstractModel
+    public class DescribeInferenceServiceDeploymentRecordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>站点 ID。</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>推理服务 ID。</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>排序字段，取值有：<li>create-time：部署创建时间。</li>默认值为：create-time。</p>
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public string SortBy{ get; set; }
 
         /// <summary>
         /// <p>排序方式，取值有：<li>asc：升序方式；</li><li>desc：降序方式。</li>默认值为：desc。</p>
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
         /// <summary>
         /// <p>分页偏移量，默认值：0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>返回记录条数，默认值：20，最大值：100。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

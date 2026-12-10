@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyConsumerGroupRequest : AbstractModel
+    public class ModifyConsumerGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 更新的目标消费者组标识
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// 消费者心跳超时时间（秒）
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// 更新的消费者组包含的日志主题列表
         /// </summary>
-        [JsonProperty("Topics")]
+        [Newtonsoft.Json.JsonProperty("Topics")]
         public string[] Topics{ get; set; }
 
         /// <summary>
         /// 日志集Id（日志主题所属的日志集）
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
 

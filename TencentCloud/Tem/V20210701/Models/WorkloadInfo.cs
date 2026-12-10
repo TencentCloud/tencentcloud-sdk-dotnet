@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkloadInfo : AbstractModel
+    public class WorkloadInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源 ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 应用名
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 版本名称
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// Ready实例数
         /// </summary>
-        [JsonProperty("ReadyReplicas")]
+        [Newtonsoft.Json.JsonProperty("ReadyReplicas")]
         public long? ReadyReplicas{ get; set; }
 
         /// <summary>
         /// 实例数
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
         /// <summary>
         /// Updated实例数
         /// </summary>
-        [JsonProperty("UpdatedReplicas")]
+        [Newtonsoft.Json.JsonProperty("UpdatedReplicas")]
         public long? UpdatedReplicas{ get; set; }
 
         /// <summary>
         /// UpdatedReady实例数
         /// </summary>
-        [JsonProperty("UpdatedReadyReplicas")]
+        [Newtonsoft.Json.JsonProperty("UpdatedReadyReplicas")]
         public long? UpdatedReadyReplicas{ get; set; }
 
         /// <summary>
         /// 更新版本
         /// </summary>
-        [JsonProperty("UpdateRevision")]
+        [Newtonsoft.Json.JsonProperty("UpdateRevision")]
         public string UpdateRevision{ get; set; }
 
         /// <summary>
         /// 当前版本
         /// </summary>
-        [JsonProperty("CurrentRevision")]
+        [Newtonsoft.Json.JsonProperty("CurrentRevision")]
         public string CurrentRevision{ get; set; }
 
 

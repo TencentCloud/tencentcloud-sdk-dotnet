@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryDetailPrice : AbstractModel
+    public class InquiryDetailPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 额外内网带宽价格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BandwidthPrice")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPrice")]
         public InquiryBasePrice BandwidthPrice{ get; set; }
 
         /// <summary>
         /// 硬盘价格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskPrice")]
+        [Newtonsoft.Json.JsonProperty("DiskPrice")]
         public InquiryBasePrice DiskPrice{ get; set; }
 
         /// <summary>
         /// 额外分区价格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PartitionPrice")]
+        [Newtonsoft.Json.JsonProperty("PartitionPrice")]
         public InquiryBasePrice PartitionPrice{ get; set; }
 
         /// <summary>
         /// 额外Topic价格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicPrice")]
+        [Newtonsoft.Json.JsonProperty("TopicPrice")]
         public InquiryBasePrice TopicPrice{ get; set; }
 
         /// <summary>
         /// 实例套餐价格
         /// </summary>
-        [JsonProperty("InstanceTypePrice")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypePrice")]
         public InquiryBasePrice InstanceTypePrice{ get; set; }
 
 

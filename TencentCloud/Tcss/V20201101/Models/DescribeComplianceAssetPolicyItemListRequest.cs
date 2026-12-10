@@ -17,42 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComplianceAssetPolicyItemListRequest : AbstractModel
+    public class DescribeComplianceAssetPolicyItemListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 客户资产的ID。
+        /// <p>客户资产的ID。</p>
         /// </summary>
-        [JsonProperty("CustomerAssetId")]
+        [Newtonsoft.Json.JsonProperty("CustomerAssetId")]
         public ulong? CustomerAssetId{ get; set; }
 
         /// <summary>
-        /// 起始偏移量，默认为0。
+        /// <p>起始偏移量，默认为0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// 要获取的数据量，默认为10，最大为100。
+        /// <p>要获取的数据量，默认为10，最大为100。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// 过滤器列表。Name字段支持
-        /// RiskLevel， AppId
+        /// <p>过滤器列表。Name字段支持<br>RiskLevel， AppId</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ComplianceFilters[] Filters{ get; set; }
 
         /// <summary>
-        /// 资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li>
+        /// <p>资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li></p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
 

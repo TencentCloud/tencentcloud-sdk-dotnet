@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoutePolicyEntry : AbstractModel
+    public class RoutePolicyEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由策略条目IPv4唯一ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoutePolicyEntryId")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyEntryId")]
         public string RoutePolicyEntryId{ get; set; }
 
         /// <summary>
         /// 目标网段。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 路由策略规则描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// CCN：云联网路由。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public string RouteType{ get; set; }
 
         /// <summary>
@@ -68,21 +66,21 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// PVGW：PVGW网关。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// 网关唯一ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 优先级。数值越小，优先级越高。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
@@ -92,21 +90,21 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// ACCEPT：接收且启用。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 地域。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

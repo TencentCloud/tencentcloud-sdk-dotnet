@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBlockIPListRequest : AbstractModel
+    public class ModifyBlockIPListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
         /// <summary>
@@ -39,31 +37,31 @@ namespace TencentCloud.Clb.V20180317.Models
         /// <li> del_blocked（删除黑名单）</li>
         /// <li> flush_blocked（清空黑名单）</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 客户端真实IP存放的header字段名
         /// </summary>
-        [JsonProperty("ClientIPField")]
+        [Newtonsoft.Json.JsonProperty("ClientIPField")]
         public string ClientIPField{ get; set; }
 
         /// <summary>
         /// 封禁IP列表，单次操作数组最大长度支持200000
         /// </summary>
-        [JsonProperty("BlockIPList")]
+        [Newtonsoft.Json.JsonProperty("BlockIPList")]
         public string[] BlockIPList{ get; set; }
 
         /// <summary>
         /// 过期时间，单位秒，默认值3600
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// 添加IP的策略，可取：fifo（如果黑名单容量已满，新加入黑名单的IP采用先进先出策略）
         /// </summary>
-        [JsonProperty("AddStrategy")]
+        [Newtonsoft.Json.JsonProperty("AddStrategy")]
         public string AddStrategy{ get; set; }
 
 

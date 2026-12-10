@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RejectDirectConnectTunnelRequest : AbstractModel
+    public class RejectDirectConnectTunnelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专用通道ID。
         /// </summary>
-        [JsonProperty("DirectConnectTunnelId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectTunnelId")]
         public string DirectConnectTunnelId{ get; set; }
 
 

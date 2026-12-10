@@ -17,69 +17,67 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Producer : AbstractModel
+    public class Producer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发协议类型，0-stormRetPb, 1-tcbDispensePb, 2-stormRetJson, 3-ADPPb(废弃)，4-中台pb
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProtocolType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolType")]
         public long? ProtocolType{ get; set; }
 
         /// <summary>
         /// 目标类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 转发kafka地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Brokers")]
+        [Newtonsoft.Json.JsonProperty("Brokers")]
         public string Brokers{ get; set; }
 
         /// <summary>
         /// 转发kafka topic
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// 是否合并指标,默认是1，合并
         /// </summary>
-        [JsonProperty("Merge")]
+        [Newtonsoft.Json.JsonProperty("Merge")]
         public long? Merge{ get; set; }
 
         /// <summary>
         /// 全局维度组
         /// </summary>
-        [JsonProperty("GlobalTags")]
+        [Newtonsoft.Json.JsonProperty("GlobalTags")]
         public DispenseGlobalTag[] GlobalTags{ get; set; }
 
         /// <summary>
         /// 默认维度组，只提供维度即可
         /// </summary>
-        [JsonProperty("DefaultTags")]
+        [Newtonsoft.Json.JsonProperty("DefaultTags")]
         public string[] DefaultTags{ get; set; }
 
         /// <summary>
         /// Kafka用户名
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// Kafka密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

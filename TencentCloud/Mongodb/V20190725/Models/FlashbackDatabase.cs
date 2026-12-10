@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlashbackDatabase : AbstractModel
+    public class FlashbackDatabase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 按 Key 闪回目标数据所在库。
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string DBName{ get; set; }
 
         /// <summary>
         /// 按 Key 闪回的数据库集合。
         /// </summary>
-        [JsonProperty("Collections")]
+        [Newtonsoft.Json.JsonProperty("Collections")]
         public FlashbackCollection[] Collections{ get; set; }
 
 

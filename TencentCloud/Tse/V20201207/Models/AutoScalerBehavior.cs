@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScalerBehavior : AbstractModel
+    public class AutoScalerBehavior : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 扩容行为配置
         /// </summary>
-        [JsonProperty("ScaleUp")]
+        [Newtonsoft.Json.JsonProperty("ScaleUp")]
         public AutoScalerRules ScaleUp{ get; set; }
 
         /// <summary>
         /// 缩容行为配置
         /// </summary>
-        [JsonProperty("ScaleDown")]
+        [Newtonsoft.Json.JsonProperty("ScaleDown")]
         public AutoScalerRules ScaleDown{ get; set; }
 
 

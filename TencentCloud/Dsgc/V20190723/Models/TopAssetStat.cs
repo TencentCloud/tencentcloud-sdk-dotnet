@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopAssetStat : AbstractModel
+    public class TopAssetStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源id
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// db_name
         /// </summary>
-        [JsonProperty("SubData")]
+        [Newtonsoft.Json.JsonProperty("SubData")]
         public string SubData{ get; set; }
 
         /// <summary>
         /// 敏感个数
         /// </summary>
-        [JsonProperty("SensitiveCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveCnt")]
         public long? SensitiveCnt{ get; set; }
 
 

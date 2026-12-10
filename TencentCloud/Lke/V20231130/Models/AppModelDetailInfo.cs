@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppModelDetailInfo : AbstractModel
+    public class AppModelDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型别名</p>
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// <p>限制</p>
         /// </summary>
-        [JsonProperty("HistoryLimit")]
+        [Newtonsoft.Json.JsonProperty("HistoryLimit")]
         public ulong? HistoryLimit{ get; set; }
 
         /// <summary>
         /// <p>模型名称</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>模型参数</p>
         /// </summary>
-        [JsonProperty("ModelParams")]
+        [Newtonsoft.Json.JsonProperty("ModelParams")]
         public ModelParams ModelParams{ get; set; }
 
 

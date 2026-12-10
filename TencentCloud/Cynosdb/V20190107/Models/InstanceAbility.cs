@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceAbility : AbstractModel
+    public class InstanceAbility : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例是否支持强制重启，可选值：yes：支持，no：不支持
         /// </summary>
-        [JsonProperty("IsSupportForceRestart")]
+        [Newtonsoft.Json.JsonProperty("IsSupportForceRestart")]
         public string IsSupportForceRestart{ get; set; }
 
         /// <summary>
         /// 不支持强制重启的原因
         /// </summary>
-        [JsonProperty("NonsupportForceRestartReason")]
+        [Newtonsoft.Json.JsonProperty("NonsupportForceRestartReason")]
         public string NonsupportForceRestartReason{ get; set; }
 
 

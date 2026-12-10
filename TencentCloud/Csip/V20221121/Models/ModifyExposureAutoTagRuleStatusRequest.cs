@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyExposureAutoTagRuleStatusRequest : AbstractModel
+    public class ModifyExposureAutoTagRuleStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则ID</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public ulong? RuleID{ get; set; }
 
         /// <summary>
         /// <p>开启状态</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

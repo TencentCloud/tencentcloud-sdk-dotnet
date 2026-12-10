@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogHost : AbstractModel
+    public class SlowLogHost : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 来源地址。
         /// </summary>
-        [JsonProperty("UserHost")]
+        [Newtonsoft.Json.JsonProperty("UserHost")]
         public string UserHost{ get; set; }
 
         /// <summary>
         /// 该来源地址的慢日志数目占总数目的比例，单位%。
         /// </summary>
-        [JsonProperty("Ratio")]
+        [Newtonsoft.Json.JsonProperty("Ratio")]
         public float? Ratio{ get; set; }
 
         /// <summary>
         /// 该来源地址的慢日志数目。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

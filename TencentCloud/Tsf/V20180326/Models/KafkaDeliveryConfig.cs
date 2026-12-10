@@ -17,100 +17,98 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KafkaDeliveryConfig : AbstractModel
+    public class KafkaDeliveryConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置项id
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// 配置名称
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// 采集路径
         /// </summary>
-        [JsonProperty("CollectPath")]
+        [Newtonsoft.Json.JsonProperty("CollectPath")]
         public string[] CollectPath{ get; set; }
 
         /// <summary>
         /// kafka vip
         /// </summary>
-        [JsonProperty("KafkaVIp")]
+        [Newtonsoft.Json.JsonProperty("KafkaVIp")]
         public string KafkaVIp{ get; set; }
 
         /// <summary>
         /// kafka vport
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KafkaVPort")]
+        [Newtonsoft.Json.JsonProperty("KafkaVPort")]
         public string KafkaVPort{ get; set; }
 
         /// <summary>
         /// kafka topic
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// 换行规则
         /// </summary>
-        [JsonProperty("LineRule")]
+        [Newtonsoft.Json.JsonProperty("LineRule")]
         public string LineRule{ get; set; }
 
         /// <summary>
         /// 是否需要认证
         /// </summary>
-        [JsonProperty("EnableAuth")]
+        [Newtonsoft.Json.JsonProperty("EnableAuth")]
         public bool? EnableAuth{ get; set; }
 
         /// <summary>
         /// 用户名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// 密码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 投递的topic和path
         /// </summary>
-        [JsonProperty("KafkaInfos")]
+        [Newtonsoft.Json.JsonProperty("KafkaInfos")]
         public DeliveryKafkaInfo[] KafkaInfos{ get; set; }
 
         /// <summary>
         /// 是否应用单行规则
         /// </summary>
-        [JsonProperty("EnableGlobalLineRule")]
+        [Newtonsoft.Json.JsonProperty("EnableGlobalLineRule")]
         public bool? EnableGlobalLineRule{ get; set; }
 
         /// <summary>
         /// 自定义分行规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomRule")]
+        [Newtonsoft.Json.JsonProperty("CustomRule")]
         public string CustomRule{ get; set; }
 
         /// <summary>
         /// KafkaAddress
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KafkaAddress")]
+        [Newtonsoft.Json.JsonProperty("KafkaAddress")]
         public string KafkaAddress{ get; set; }
 
 

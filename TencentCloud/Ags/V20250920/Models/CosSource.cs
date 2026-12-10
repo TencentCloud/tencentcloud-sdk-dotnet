@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosSource : AbstractModel
+    public class CosSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// COS 访问 Endpoint
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
         /// COS Bucket 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// 已固化的 COS Bucket 路径，不包含模板变量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BucketPath")]
+        [Newtonsoft.Json.JsonProperty("BucketPath")]
         public string BucketPath{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskCoverOutput : AbstractModel
+    public class AiAnalysisTaskCoverOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 智能封面列表。
         /// <font color=red>注意</font> ：该列表最多仅展示前 100 个元素。如希望获得完整结果，请从 CoverSetFileUrl 对应的文件中获取。
         /// </summary>
-        [JsonProperty("CoverSet")]
+        [Newtonsoft.Json.JsonProperty("CoverSet")]
         public MediaAiAnalysisCoverItem[] CoverSet{ get; set; }
 
         /// <summary>
         /// 智能封面列表文件 URL。文件的内容为 JSON，数据结构与 CoverSet 字段一致。 （文件不会永久存储，到达 CoverSetFileUrlExpireTime 时间点后文件将被删除）。
         /// </summary>
-        [JsonProperty("CoverSetFileUrl")]
+        [Newtonsoft.Json.JsonProperty("CoverSetFileUrl")]
         public string CoverSetFileUrl{ get; set; }
 
         /// <summary>
         /// 智能封面列表文件 URL 失效时间，使用  [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("CoverSetFileUrlExpireTime")]
+        [Newtonsoft.Json.JsonProperty("CoverSetFileUrlExpireTime")]
         public string CoverSetFileUrlExpireTime{ get; set; }
 
 

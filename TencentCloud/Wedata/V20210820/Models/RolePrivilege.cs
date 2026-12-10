@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RolePrivilege : AbstractModel
+    public class RolePrivilege : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivilegeId")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeId")]
         public string PrivilegeId{ get; set; }
 
         /// <summary>
         /// 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivilegeName")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeName")]
         public string PrivilegeName{ get; set; }
 
         /// <summary>
         /// 路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RestPath")]
+        [Newtonsoft.Json.JsonProperty("RestPath")]
         public string RestPath{ get; set; }
 
         /// <summary>
         /// 方法
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RestMethod")]
+        [Newtonsoft.Json.JsonProperty("RestMethod")]
         public string RestMethod{ get; set; }
 
         /// <summary>
         /// 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 模块id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// 权限类型 N、R、RW、RWD
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

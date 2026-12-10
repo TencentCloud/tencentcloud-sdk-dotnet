@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpeedLimitRule : AbstractModel
+    public class SpeedLimitRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>IP 协议号。取值参考 <a href="https://en.wikipedia.org/wiki/List_of_IP_protocol_numbers">IP 协议号列表</a> 。</p><p>参数格式：0-255 范围的数字。支持单个 IP 协议号和 IP 协议号范围。</p><p><code>0-255</code> 表示全部协议。</p>
         /// </summary>
-        [JsonProperty("IPProtocolNumbers")]
+        [Newtonsoft.Json.JsonProperty("IPProtocolNumbers")]
         public string[] IPProtocolNumbers{ get; set; }
 
         /// <summary>
         /// <p>目的端口范围列表。</p>
         /// </summary>
-        [JsonProperty("DestinationPortRanges")]
+        [Newtonsoft.Json.JsonProperty("DestinationPortRanges")]
         public PortRange[] DestinationPortRanges{ get; set; }
 
         /// <summary>
         /// <p>限速统计维度。</p><p>枚举值：</p><ul><li>destination_ip： 按目的 IP 维度统计。</li><li>source_destination_ip： 按源 IP + 目的 IP 维度统计。</li></ul>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>流量带宽限制。</p><p>取值范围：[0, 4294967295]</p><p>单位：bps</p><p>为 0 时表示不限制。BandwidthLimit 和 PacketRateLimit 至少需要设置一个大于 0 的值。</p>
         /// </summary>
-        [JsonProperty("BandwidthLimit")]
+        [Newtonsoft.Json.JsonProperty("BandwidthLimit")]
         public ulong? BandwidthLimit{ get; set; }
 
         /// <summary>
         /// <p>包速率限制。</p><p>取值范围：[0, 4294967295]</p><p>单位：pps</p><p>为 0 时表示不限制。BandwidthLimit 和 PacketRateLimit 至少需要设置一个大于 0 的值。</p>
         /// </summary>
-        [JsonProperty("PacketRateLimit")]
+        [Newtonsoft.Json.JsonProperty("PacketRateLimit")]
         public ulong? PacketRateLimit{ get; set; }
 
 

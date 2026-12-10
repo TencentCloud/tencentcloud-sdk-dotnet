@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventRankPoint : AbstractModel
+    public class EventRankPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>时间戳 Unix 毫秒</p>
         /// </summary>
-        [JsonProperty("Ts")]
+        [Newtonsoft.Json.JsonProperty("Ts")]
         public long? Ts{ get; set; }
 
         /// <summary>
         /// <p>次数</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// <p>失败次数</p>
         /// </summary>
-        [JsonProperty("Fail")]
+        [Newtonsoft.Json.JsonProperty("Fail")]
         public long? Fail{ get; set; }
 
         /// <summary>
         /// <p>耗时</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
 

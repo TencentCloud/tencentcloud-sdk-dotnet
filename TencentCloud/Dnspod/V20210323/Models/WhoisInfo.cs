@@ -17,94 +17,92 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WhoisInfo : AbstractModel
+    public class WhoisInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 联系信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Contacts")]
+        [Newtonsoft.Json.JsonProperty("Contacts")]
         public WhoisContact Contacts{ get; set; }
 
         /// <summary>
         /// 域名注册时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreationDate")]
+        [Newtonsoft.Json.JsonProperty("CreationDate")]
         public string CreationDate{ get; set; }
 
         /// <summary>
         /// 域名到期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
         /// 是否是在腾讯云注册的域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsQcloud")]
+        [Newtonsoft.Json.JsonProperty("IsQcloud")]
         public bool? IsQcloud{ get; set; }
 
         /// <summary>
         /// 是否当前操作账号注册的域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsQcloudOwner")]
+        [Newtonsoft.Json.JsonProperty("IsQcloudOwner")]
         public bool? IsQcloudOwner{ get; set; }
 
         /// <summary>
         /// 域名配置的NS
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NameServers")]
+        [Newtonsoft.Json.JsonProperty("NameServers")]
         public string[] NameServers{ get; set; }
 
         /// <summary>
         /// Whois原始信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Raw")]
+        [Newtonsoft.Json.JsonProperty("Raw")]
         public string[] Raw{ get; set; }
 
         /// <summary>
         /// 域名注册商
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Registrar")]
+        [Newtonsoft.Json.JsonProperty("Registrar")]
         public string[] Registrar{ get; set; }
 
         /// <summary>
         /// 状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
         /// 更新日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedDate")]
+        [Newtonsoft.Json.JsonProperty("UpdatedDate")]
         public string UpdatedDate{ get; set; }
 
         /// <summary>
         /// dnssec
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Dnssec")]
+        [Newtonsoft.Json.JsonProperty("Dnssec")]
         public string Dnssec{ get; set; }
 
         /// <summary>
         /// 腾讯注册商资质
         /// </summary>
-        [JsonProperty("RegistrarType")]
+        [Newtonsoft.Json.JsonProperty("RegistrarType")]
         public string RegistrarType{ get; set; }
 
 

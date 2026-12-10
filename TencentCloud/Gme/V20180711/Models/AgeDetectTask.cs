@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgeDetectTask : AbstractModel
+    public class AgeDetectTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据唯一ID
         /// </summary>
-        [JsonProperty("DataId")]
+        [Newtonsoft.Json.JsonProperty("DataId")]
         public string DataId{ get; set; }
 
         /// <summary>
         /// 数据文件的url，为 urlencode 编码,音频文件格式支持的类型：.wav、.m4a、.amr、.mp3、.aac、.wma、.ogg
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Irp.V20220805.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecGoodsData : AbstractModel
+    public class RecGoodsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推荐返回的商品ID
         /// </summary>
-        [JsonProperty("GoodsId")]
+        [Newtonsoft.Json.JsonProperty("GoodsId")]
         public string GoodsId{ get; set; }
 
         /// <summary>
         /// 推荐结果分，取值范围[0,1000000]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// 推荐追踪id，本次推荐内容产生的后续行为上报均要用该GoodsTraceId上报。每次接口调用返回的GoodsTraceId不同
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GoodsTraceId")]
+        [Newtonsoft.Json.JsonProperty("GoodsTraceId")]
         public string GoodsTraceId{ get; set; }
 
         /// <summary>
         /// 商品所在位置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public long? Position{ get; set; }
 
 

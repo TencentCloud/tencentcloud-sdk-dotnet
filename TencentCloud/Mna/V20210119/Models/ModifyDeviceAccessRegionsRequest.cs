@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDeviceAccessRegionsRequest : AbstractModel
+    public class ModifyDeviceAccessRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备ID</p>
         /// </summary>
-        [JsonProperty("DeviceIds")]
+        [Newtonsoft.Json.JsonProperty("DeviceIds")]
         public string[] DeviceIds{ get; set; }
 
         /// <summary>
         /// <p>接入地域</p>
         /// </summary>
-        [JsonProperty("AllowedRegions")]
+        [Newtonsoft.Json.JsonProperty("AllowedRegions")]
         public string[] AllowedRegions{ get; set; }
 
 

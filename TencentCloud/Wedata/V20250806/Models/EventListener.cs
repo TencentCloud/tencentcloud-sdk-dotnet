@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventListener : AbstractModel
+    public class EventListener : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// 事件周期：SECOND, MIN, HOUR, DAY
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventSubType")]
+        [Newtonsoft.Json.JsonProperty("EventSubType")]
         public string EventSubType{ get; set; }
 
         /// <summary>
         /// 事件广播类型：SINGLE, BROADCAST
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventBroadcastType")]
+        [Newtonsoft.Json.JsonProperty("EventBroadcastType")]
         public string EventBroadcastType{ get; set; }
 
         /// <summary>
         /// 扩展信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PropertiesList")]
+        [Newtonsoft.Json.JsonProperty("PropertiesList")]
         public ParamInfo[] PropertiesList{ get; set; }
 
 

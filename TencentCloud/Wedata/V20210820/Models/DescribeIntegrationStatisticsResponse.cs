@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntegrationStatisticsResponse : AbstractModel
+    public class DescribeIntegrationStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总任务数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalTask")]
+        [Newtonsoft.Json.JsonProperty("TotalTask")]
         public long? TotalTask{ get; set; }
 
         /// <summary>
         /// 生产态任务数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProdTask")]
+        [Newtonsoft.Json.JsonProperty("ProdTask")]
         public long? ProdTask{ get; set; }
 
         /// <summary>
         /// 开发态任务数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DevTask")]
+        [Newtonsoft.Json.JsonProperty("DevTask")]
         public long? DevTask{ get; set; }
 
         /// <summary>
         /// 总读取条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalReadRecords")]
+        [Newtonsoft.Json.JsonProperty("TotalReadRecords")]
         public long? TotalReadRecords{ get; set; }
 
         /// <summary>
         /// 总写入条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalWriteRecords")]
+        [Newtonsoft.Json.JsonProperty("TotalWriteRecords")]
         public long? TotalWriteRecords{ get; set; }
 
         /// <summary>
         /// 总脏数据条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalErrorRecords")]
+        [Newtonsoft.Json.JsonProperty("TotalErrorRecords")]
         public long? TotalErrorRecords{ get; set; }
 
         /// <summary>
         /// 总告警事件数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalAlarmEvent")]
+        [Newtonsoft.Json.JsonProperty("TotalAlarmEvent")]
         public long? TotalAlarmEvent{ get; set; }
 
         /// <summary>
         /// 当天读取增长条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IncreaseReadRecords")]
+        [Newtonsoft.Json.JsonProperty("IncreaseReadRecords")]
         public long? IncreaseReadRecords{ get; set; }
 
         /// <summary>
         /// 当天写入增长条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IncreaseWriteRecords")]
+        [Newtonsoft.Json.JsonProperty("IncreaseWriteRecords")]
         public long? IncreaseWriteRecords{ get; set; }
 
         /// <summary>
         /// 当天脏数据增长条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IncreaseErrorRecords")]
+        [Newtonsoft.Json.JsonProperty("IncreaseErrorRecords")]
         public long? IncreaseErrorRecords{ get; set; }
 
         /// <summary>
         /// 当天告警事件增长数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IncreaseAlarmEvent")]
+        [Newtonsoft.Json.JsonProperty("IncreaseAlarmEvent")]
         public long? IncreaseAlarmEvent{ get; set; }
 
         /// <summary>
         /// 告警事件统计
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmEvent")]
+        [Newtonsoft.Json.JsonProperty("AlarmEvent")]
         public string AlarmEvent{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

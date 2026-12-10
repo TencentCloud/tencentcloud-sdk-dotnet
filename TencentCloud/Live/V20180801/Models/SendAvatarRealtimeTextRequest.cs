@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendAvatarRealtimeTextRequest : AbstractModel
+    public class SendAvatarRealtimeTextRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>通道ID，通常是实时会话直播流ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// <p>如果EnableLLm为false，则数字人会口播该文本；如果EnableLLm为true，则数字人会根据文本内容进行回复</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>语音链接，会直接驱动数字人说话；与Text只用有一个有值，如果二者都有值，AudioUrl优先</p>
         /// </summary>
-        [JsonProperty("AudioUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioUrl")]
         public string AudioUrl{ get; set; }
 
         /// <summary>
         /// <p>控制数字人的动作</p>
         /// </summary>
-        [JsonProperty("ActionText")]
+        [Newtonsoft.Json.JsonProperty("ActionText")]
         public string ActionText{ get; set; }
 
         /// <summary>
         /// <p>是否打断前面的对话</p><p>枚举值：</p><ul><li>ture： 打断</li><li>false： 不打断</li></ul><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("Interrupt")]
+        [Newtonsoft.Json.JsonProperty("Interrupt")]
         public bool? Interrupt{ get; set; }
 
         /// <summary>
         /// <p>TTS 音色，必须传入 MiniMax 支持的VoiceId</p>
         /// </summary>
-        [JsonProperty("Voice")]
+        [Newtonsoft.Json.JsonProperty("Voice")]
         public string Voice{ get; set; }
 
         /// <summary>
         /// <p>语速</p>
         /// </summary>
-        [JsonProperty("Speed")]
+        [Newtonsoft.Json.JsonProperty("Speed")]
         public string Speed{ get; set; }
 
         /// <summary>
         /// <p>是否使用大模型，如果不使用，则数字人会口播该文本；如果使用，则数字人会根据文本内容进行回复</p>
         /// </summary>
-        [JsonProperty("EnableLLM")]
+        [Newtonsoft.Json.JsonProperty("EnableLLM")]
         public bool? EnableLLM{ get; set; }
 
 

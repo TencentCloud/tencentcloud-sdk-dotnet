@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSessionSpaceRequest : AbstractModel
+    public class DeleteSessionSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要删除的会话空间唯一标识。</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
 

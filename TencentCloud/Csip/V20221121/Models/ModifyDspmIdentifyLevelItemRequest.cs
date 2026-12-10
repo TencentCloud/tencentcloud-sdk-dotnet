@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDspmIdentifyLevelItemRequest : AbstractModel
+    public class ModifyDspmIdentifyLevelItemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>级别组id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>级别组名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>敏感程度分</p><p>取值范围：[1, 10]</p><p>单位：敏感程度</p>
         /// </summary>
-        [JsonProperty("LevelScore")]
+        [Newtonsoft.Json.JsonProperty("LevelScore")]
         public ulong? LevelScore{ get; set; }
 
         /// <summary>
         /// <p>操作来源：空/dspm=数据库风险监测入口，cos=对象存储风险监测入口</p>
         /// </summary>
-        [JsonProperty("OperationSource")]
+        [Newtonsoft.Json.JsonProperty("OperationSource")]
         public string OperationSource{ get; set; }
 
 

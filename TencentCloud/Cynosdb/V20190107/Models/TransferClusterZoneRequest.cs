@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransferClusterZoneRequest : AbstractModel
+    public class TransferClusterZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>源集群Id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>目标可用区</p>
         /// </summary>
-        [JsonProperty("DstZone")]
+        [Newtonsoft.Json.JsonProperty("DstZone")]
         public string DstZone{ get; set; }
 
         /// <summary>
         /// <p>跨可用区迁移主从数据延迟校验阈值，单位毫秒(ms)</p>
         /// </summary>
-        [JsonProperty("MaxLag")]
+        [Newtonsoft.Json.JsonProperty("MaxLag")]
         public long? MaxLag{ get; set; }
 
         /// <summary>
         /// <p>Immediate:立即执行，InMaintain:时间窗口执行</p>
         /// </summary>
-        [JsonProperty("TransferType")]
+        [Newtonsoft.Json.JsonProperty("TransferType")]
         public string TransferType{ get; set; }
 
         /// <summary>
         /// <p>多可用区备区</p>
         /// </summary>
-        [JsonProperty("DstSlaveZone")]
+        [Newtonsoft.Json.JsonProperty("DstSlaveZone")]
         public string DstSlaveZone{ get; set; }
 
         /// <summary>
         /// <p>proxy迁移的目标可用区信息</p>
         /// </summary>
-        [JsonProperty("ProxyZones")]
+        [Newtonsoft.Json.JsonProperty("ProxyZones")]
         public ProxyZone[] ProxyZones{ get; set; }
 
 

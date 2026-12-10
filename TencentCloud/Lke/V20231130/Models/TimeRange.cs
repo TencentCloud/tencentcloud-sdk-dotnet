@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeRange : AbstractModel
+    public class TimeRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>开始时间</p><p>参数格式：YYYY-MM-DDThh:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public string Start{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p><p>参数格式：YYYY-MM-DDThh:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public string End{ get; set; }
 
 

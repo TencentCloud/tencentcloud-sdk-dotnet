@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EtcdTaskInfo : AbstractModel
+    public class EtcdTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskID")]
+        [Newtonsoft.Json.JsonProperty("TaskID")]
         public string TaskID{ get; set; }
 
         /// <summary>
         /// 任务类型
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceID")]
+        [Newtonsoft.Json.JsonProperty("ResourceID")]
         public string ResourceID{ get; set; }
 
         /// <summary>
         /// 任务状态
         /// </summary>
-        [JsonProperty("LifeState")]
+        [Newtonsoft.Json.JsonProperty("LifeState")]
         public string LifeState{ get; set; }
 
         /// <summary>
         /// 任务创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 任务更新时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

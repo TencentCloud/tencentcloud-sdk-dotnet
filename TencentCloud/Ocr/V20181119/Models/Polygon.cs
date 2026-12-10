@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Polygon : AbstractModel
+    public class Polygon : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>左上顶点坐标</p>
         /// </summary>
-        [JsonProperty("LeftTop")]
+        [Newtonsoft.Json.JsonProperty("LeftTop")]
         public Coord LeftTop{ get; set; }
 
         /// <summary>
         /// <p>右上顶点坐标</p>
         /// </summary>
-        [JsonProperty("RightTop")]
+        [Newtonsoft.Json.JsonProperty("RightTop")]
         public Coord RightTop{ get; set; }
 
         /// <summary>
         /// <p>右下顶点坐标</p>
         /// </summary>
-        [JsonProperty("RightBottom")]
+        [Newtonsoft.Json.JsonProperty("RightBottom")]
         public Coord RightBottom{ get; set; }
 
         /// <summary>
         /// <p>左下顶点坐标</p>
         /// </summary>
-        [JsonProperty("LeftBottom")]
+        [Newtonsoft.Json.JsonProperty("LeftBottom")]
         public Coord LeftBottom{ get; set; }
 
 

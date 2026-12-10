@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteL4ProxyRequest : AbstractModel
+    public class DeleteL4ProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 四层代理实例 ID。
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PagerDutyRobotNoticeTmpl : AbstractModel
+    public class PagerDutyRobotNoticeTmpl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求体模板 仅支持json
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
         /// <summary>
         /// 请求头 暂时未支持
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public PagerDutyRobotNoticeTmplHeader[] Headers{ get; set; }
 
         /// <summary>
         /// 标题模板
         /// </summary>
-        [JsonProperty("TitleTmpl")]
+        [Newtonsoft.Json.JsonProperty("TitleTmpl")]
         public string TitleTmpl{ get; set; }
 
 

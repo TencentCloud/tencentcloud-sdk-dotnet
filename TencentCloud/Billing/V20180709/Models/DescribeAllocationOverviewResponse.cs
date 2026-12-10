@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllocationOverviewResponse : AbstractModel
+    public class DescribeAllocationOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总条数</p>
         /// </summary>
-        [JsonProperty("RecordNum")]
+        [Newtonsoft.Json.JsonProperty("RecordNum")]
         public ulong? RecordNum{ get; set; }
 
         /// <summary>
         /// <p>分账账单概览金额汇总</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public AllocationOverviewTotal Total{ get; set; }
 
         /// <summary>
         /// <p>分账概览明细</p>
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public AllocationOverviewDetail[] Detail{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

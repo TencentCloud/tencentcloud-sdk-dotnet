@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaseConfig : AbstractModel
+    public class BaseConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 1. 传入的url图片限制为jpeg和png，大小限制为500KB，url链接需允许head请求。
         /// 2. 如果用户没有对象存储，可使用“获取文件上传临时密钥”(DescribeStorageCredential)接口，获取cos临时密钥和上传路径，自行上传头像至cos中并获取访问链接。
         /// </summary>
-        [JsonProperty("Avatar")]
+        [Newtonsoft.Json.JsonProperty("Avatar")]
         public string Avatar{ get; set; }
 
         /// <summary>
         /// 应用描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
 

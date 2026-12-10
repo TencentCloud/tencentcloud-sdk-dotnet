@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebhookTrigger : AbstractModel
+    public class WebhookTrigger : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>触发器名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>触发器目标</p>
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public WebhookTarget[] Targets{ get; set; }
 
         /// <summary>
         /// <p>触发动作</p>
         /// </summary>
-        [JsonProperty("EventTypes")]
+        [Newtonsoft.Json.JsonProperty("EventTypes")]
         public string[] EventTypes{ get; set; }
 
         /// <summary>
         /// <p>触发规则</p>
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public string Condition{ get; set; }
 
         /// <summary>
         /// <p>启用触发器</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>触发器Id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>触发器描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>触发器所属命名空间 Id</p>
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public long? NamespaceId{ get; set; }
 
         /// <summary>
         /// <p>触发器所属命名空间名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// <p>触发器所属产品类型：ags 为镜像预热，apparate 为镜像加速，普通 webhook 为空</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>预热目标地域，AGS 镜像预热的目标地域，非 AGS 触发器为空</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PreheatRegion")]
+        [Newtonsoft.Json.JsonProperty("PreheatRegion")]
         public string PreheatRegion{ get; set; }
 
 

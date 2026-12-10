@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Affinity : AbstractModel
+    public class Affinity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 亲和性范围
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// 亲和规则的权重
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public string Weight{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public CommonOption[] Paths{ get; set; }
 
 

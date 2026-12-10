@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageAuthorizedInfoResponse : AbstractModel
+    public class DescribeImageAuthorizedInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总共有效的镜像授权数
         /// </summary>
-        [JsonProperty("TotalAuthorizedCnt")]
+        [Newtonsoft.Json.JsonProperty("TotalAuthorizedCnt")]
         public ulong? TotalAuthorizedCnt{ get; set; }
 
         /// <summary>
         /// 已使用镜像授权数
         /// </summary>
-        [JsonProperty("UsedAuthorizedCnt")]
+        [Newtonsoft.Json.JsonProperty("UsedAuthorizedCnt")]
         public ulong? UsedAuthorizedCnt{ get; set; }
 
         /// <summary>
         /// 已开启扫描镜像数
         /// </summary>
-        [JsonProperty("ScannedImageCnt")]
+        [Newtonsoft.Json.JsonProperty("ScannedImageCnt")]
         public ulong? ScannedImageCnt{ get; set; }
 
         /// <summary>
         /// 未开启扫描镜像数
         /// </summary>
-        [JsonProperty("NotScannedImageCnt")]
+        [Newtonsoft.Json.JsonProperty("NotScannedImageCnt")]
         public ulong? NotScannedImageCnt{ get; set; }
 
         /// <summary>
         /// 本地未开启扫描镜像数
         /// </summary>
-        [JsonProperty("NotScannedLocalImageCnt")]
+        [Newtonsoft.Json.JsonProperty("NotScannedLocalImageCnt")]
         public ulong? NotScannedLocalImageCnt{ get; set; }
 
         /// <summary>
         /// 试用镜像授权数
         /// </summary>
-        [JsonProperty("TrialAuthorizedCnt")]
+        [Newtonsoft.Json.JsonProperty("TrialAuthorizedCnt")]
         public ulong? TrialAuthorizedCnt{ get; set; }
 
         /// <summary>
         /// 已使用试用镜像授权数
         /// </summary>
-        [JsonProperty("UsedTrialAuthorizedCnt")]
+        [Newtonsoft.Json.JsonProperty("UsedTrialAuthorizedCnt")]
         public ulong? UsedTrialAuthorizedCnt{ get; set; }
 
         /// <summary>
         /// 已购镜像授权数
         /// </summary>
-        [JsonProperty("PurchasedAuthorizedCnt")]
+        [Newtonsoft.Json.JsonProperty("PurchasedAuthorizedCnt")]
         public ulong? PurchasedAuthorizedCnt{ get; set; }
 
         /// <summary>
         /// 已使用已购镜像授权数
         /// </summary>
-        [JsonProperty("UsedPurchasedAuthorizedCnt")]
+        [Newtonsoft.Json.JsonProperty("UsedPurchasedAuthorizedCnt")]
         public ulong? UsedPurchasedAuthorizedCnt{ get; set; }
 
         /// <summary>
         /// 是否可免费领取镜像授权数
         /// </summary>
-        [JsonProperty("CanApplyFreeImageAuthorize")]
+        [Newtonsoft.Json.JsonProperty("CanApplyFreeImageAuthorize")]
         public bool? CanApplyFreeImageAuthorize{ get; set; }
 
         /// <summary>
         /// 镜像扫描计费信息
         /// </summary>
-        [JsonProperty("ImageScanInquireInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageScanInquireInfo")]
         public ImageScanInquireInfo ImageScanInquireInfo{ get; set; }
 
         /// <summary>
         /// 重复镜像数(本地镜像和仓库镜像)
         /// </summary>
-        [JsonProperty("RepeatImageIdCnt")]
+        [Newtonsoft.Json.JsonProperty("RepeatImageIdCnt")]
         public ulong? RepeatImageIdCnt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIp6TranslatorsRequest : AbstractModel
+    public class CreateIp6TranslatorsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转换实例名称
         /// </summary>
-        [JsonProperty("Ip6TranslatorName")]
+        [Newtonsoft.Json.JsonProperty("Ip6TranslatorName")]
         public string Ip6TranslatorName{ get; set; }
 
         /// <summary>
         /// 创建转换实例数量，默认是1个
         /// </summary>
-        [JsonProperty("Ip6TranslatorCount")]
+        [Newtonsoft.Json.JsonProperty("Ip6TranslatorCount")]
         public long? Ip6TranslatorCount{ get; set; }
 
         /// <summary>
         /// 转换实例运营商属性，可取"CMCC","CTCC","CUCC","BGP"
         /// </summary>
-        [JsonProperty("Ip6InternetServiceProvider")]
+        [Newtonsoft.Json.JsonProperty("Ip6InternetServiceProvider")]
         public string Ip6InternetServiceProvider{ get; set; }
 
 

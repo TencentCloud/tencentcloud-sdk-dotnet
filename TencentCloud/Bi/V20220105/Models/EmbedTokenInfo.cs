@@ -17,123 +17,121 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmbedTokenInfo : AbstractModel
+    public class EmbedTokenInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 信息标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 令牌
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BIToken")]
+        [Newtonsoft.Json.JsonProperty("BIToken")]
         public string BIToken{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 创建人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedUser")]
+        [Newtonsoft.Json.JsonProperty("CreatedUser")]
         public string CreatedUser{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 更新人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedUser")]
+        [Newtonsoft.Json.JsonProperty("UpdatedUser")]
         public string UpdatedUser{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 页面Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public string PageId{ get; set; }
 
         /// <summary>
         /// 备用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraParam")]
+        [Newtonsoft.Json.JsonProperty("ExtraParam")]
         public string ExtraParam{ get; set; }
 
         /// <summary>
         /// 嵌出类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// 过期时间，分钟为单位，最大240
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// 使用者企业Id(仅用于多用户)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserCorpId")]
+        [Newtonsoft.Json.JsonProperty("UserCorpId")]
         public string UserCorpId{ get; set; }
 
         /// <summary>
         /// 使用者Id(仅用于多用户)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 访问次数限制，限制范围1-99999，为空则不设置访问次数限制
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TicketNum")]
+        [Newtonsoft.Json.JsonProperty("TicketNum")]
         public long? TicketNum{ get; set; }
 
         /// <summary>
         /// 全局参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GlobalParam")]
+        [Newtonsoft.Json.JsonProperty("GlobalParam")]
         public string GlobalParam{ get; set; }
 
         /// <summary>
         /// embed表示页面看板嵌出，chatBIEmbed表示ChatBI嵌出
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Intention")]
+        [Newtonsoft.Json.JsonProperty("Intention")]
         public string Intention{ get; set; }
 
         /// <summary>
@@ -142,28 +140,28 @@ namespace TencentCloud.Bi.V20220105.Models
         /// 300 单用户 多token
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TokenType")]
+        [Newtonsoft.Json.JsonProperty("TokenType")]
         public long? TokenType{ get; set; }
 
         /// <summary>
         /// token 数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TokenNum")]
+        [Newtonsoft.Json.JsonProperty("TokenNum")]
         public long? TokenNum{ get; set; }
 
         /// <summary>
         /// 是否单用户多token
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SingleUserMultiToken")]
+        [Newtonsoft.Json.JsonProperty("SingleUserMultiToken")]
         public bool? SingleUserMultiToken{ get; set; }
 
         /// <summary>
         /// 嵌出显示配置，目前为ChatBI嵌出场景用，TableFilter表示数据表列表过滤，SqlView表示sql查看功能
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigParam")]
+        [Newtonsoft.Json.JsonProperty("ConfigParam")]
         public string ConfigParam{ get; set; }
 
 

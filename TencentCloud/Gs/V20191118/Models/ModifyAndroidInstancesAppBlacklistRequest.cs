@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAndroidInstancesAppBlacklistRequest : AbstractModel
+    public class ModifyAndroidInstancesAppBlacklistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID列表，数量上限100
         /// </summary>
-        [JsonProperty("AndroidInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceIds")]
         public string[] AndroidInstanceIds{ get; set; }
 
         /// <summary>
         /// 应用列表
         /// </summary>
-        [JsonProperty("AppList")]
+        [Newtonsoft.Json.JsonProperty("AppList")]
         public string[] AppList{ get; set; }
 
         /// <summary>
         /// ADD、REMOVE、CLEAR
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
 

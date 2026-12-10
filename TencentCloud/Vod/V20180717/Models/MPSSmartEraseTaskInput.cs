@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSSmartEraseTaskInput : AbstractModel
+    public class MPSSmartEraseTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>智能擦除模板id。</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>智能擦除自定义参数，当 Definition 填 0 时有效。 该参数用于高度定制场景，建议您优先使用 Definition 指定智能擦除参数。</p>
         /// </summary>
-        [JsonProperty("RawParameter")]
+        [Newtonsoft.Json.JsonProperty("RawParameter")]
         public MPSRawSmartEraseParameter RawParameter{ get; set; }
 
         /// <summary>
         /// <p>智能擦除自定义参数，当 Definition 不填 0 时有效。 当填写了该结构中的部分擦除参数时，将使用填写的参数覆盖智能擦除模板中的参数。 该参数用于高度定制场景，建议您仅使用 Definition 指定智能擦除参数。</p>
         /// </summary>
-        [JsonProperty("OverrideParameter")]
+        [Newtonsoft.Json.JsonProperty("OverrideParameter")]
         public MPSOverrideEraseParameter OverrideParameter{ get; set; }
 
 

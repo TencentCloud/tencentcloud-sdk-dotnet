@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterLevelChangeRecordsRequest : AbstractModel
+    public class DescribeClusterLevelChangeRecordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartAt")]
+        [Newtonsoft.Json.JsonProperty("StartAt")]
         public string StartAt{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndAt")]
+        [Newtonsoft.Json.JsonProperty("EndAt")]
         public string EndAt{ get; set; }
 
         /// <summary>
         /// 偏移量,默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 最大输出条数，默认20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

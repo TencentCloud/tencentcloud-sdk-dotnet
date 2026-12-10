@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryParamFilter : AbstractModel
+    public class QueryParamFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 搜索字段，目前支持：ProxyGroupId
         /// </summary>
-        [JsonProperty("Names")]
+        [Newtonsoft.Json.JsonProperty("Names")]
         public string[] Names{ get; set; }
 
         /// <summary>
         /// 搜索字符串
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
         /// 是否精确匹配
         /// </summary>
-        [JsonProperty("ExactMatch")]
+        [Newtonsoft.Json.JsonProperty("ExactMatch")]
         public bool? ExactMatch{ get; set; }
 
 

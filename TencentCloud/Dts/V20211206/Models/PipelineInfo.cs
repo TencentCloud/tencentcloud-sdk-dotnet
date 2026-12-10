@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PipelineInfo : AbstractModel
+    public class PipelineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 聚合运算符：$addFields、$match、$project、$replaceRoot、$redact、$replaceWith、$set、$unset。其中 $replaceWith、$set、$unset 只有当订阅实例是4.2及以上版本可选。
         /// </summary>
-        [JsonProperty("AggOp")]
+        [Newtonsoft.Json.JsonProperty("AggOp")]
         public string AggOp{ get; set; }
 
         /// <summary>
         /// 聚合表达式。必须是json格式
         /// </summary>
-        [JsonProperty("AggCmd")]
+        [Newtonsoft.Json.JsonProperty("AggCmd")]
         public string AggCmd{ get; set; }
 
 

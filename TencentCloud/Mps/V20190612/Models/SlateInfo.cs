@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlateInfo : AbstractModel
+    public class SlateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// source location的ID。
         /// </summary>
-        [JsonProperty("SourceLocationId")]
+        [Newtonsoft.Json.JsonProperty("SourceLocationId")]
         public string SourceLocationId{ get; set; }
 
         /// <summary>
         /// 对应的vod垫片内容源名称。
         /// </summary>
-        [JsonProperty("VodSourceName")]
+        [Newtonsoft.Json.JsonProperty("VodSourceName")]
         public string VodSourceName{ get; set; }
 
 

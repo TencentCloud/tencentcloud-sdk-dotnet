@@ -17,144 +17,142 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayHttp : AbstractModel
+    public class DisplayHttp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主键ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>公共字段</p>
         /// </summary>
-        [JsonProperty("DisplayToolCommon")]
+        [Newtonsoft.Json.JsonProperty("DisplayToolCommon")]
         public DisplayToolCommon DisplayToolCommon{ get; set; }
 
         /// <summary>
         /// <p>Url</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>标题</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>报文长度</p>
         /// </summary>
-        [JsonProperty("ContentLength")]
+        [Newtonsoft.Json.JsonProperty("ContentLength")]
         public long? ContentLength{ get; set; }
 
         /// <summary>
         /// <p>报文内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>截图缩略图URL</p>
         /// </summary>
-        [JsonProperty("ScreenshotThumbUrl")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotThumbUrl")]
         public string ScreenshotThumbUrl{ get; set; }
 
         /// <summary>
         /// <p>截图URL</p>
         /// </summary>
-        [JsonProperty("ScreenshotUrl")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotUrl")]
         public string ScreenshotUrl{ get; set; }
 
         /// <summary>
         /// <p>状态码</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// <p>Api地址</p>
         /// </summary>
-        [JsonProperty("Api")]
+        [Newtonsoft.Json.JsonProperty("Api")]
         public string Api{ get; set; }
 
         /// <summary>
         /// <p>解析的IP</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>证书信息</p>
         /// </summary>
-        [JsonProperty("Ssl")]
+        [Newtonsoft.Json.JsonProperty("Ssl")]
         public string Ssl{ get; set; }
 
         /// <summary>
         /// <p>ssl证书过期时间</p>
         /// </summary>
-        [JsonProperty("SslExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("SslExpiredTime")]
         public string SslExpiredTime{ get; set; }
 
         /// <summary>
         /// <p>资产是否发生变动</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsChange")]
+        [Newtonsoft.Json.JsonProperty("IsChange")]
         public bool? IsChange{ get; set; }
 
         /// <summary>
         /// <p>是否为云资产：0-非云资产 1-是云资产</p>
         /// </summary>
-        [JsonProperty("IsCloudAsset")]
+        [Newtonsoft.Json.JsonProperty("IsCloudAsset")]
         public long? IsCloudAsset{ get; set; }
 
         /// <summary>
         /// <p>云资产是否下线：-1-已下线 0-正常</p>
         /// </summary>
-        [JsonProperty("CloudAssetStatus")]
+        [Newtonsoft.Json.JsonProperty("CloudAssetStatus")]
         public long? CloudAssetStatus{ get; set; }
 
         /// <summary>
         /// <p>可用率（百分比）</p>
         /// </summary>
-        [JsonProperty("AvailabilityRate")]
+        [Newtonsoft.Json.JsonProperty("AvailabilityRate")]
         public long? AvailabilityRate{ get; set; }
 
         /// <summary>
         /// <p>可用状态 1:异常 0:正常</p>
         /// </summary>
-        [JsonProperty("AvailabilityState")]
+        [Newtonsoft.Json.JsonProperty("AvailabilityState")]
         public long? AvailabilityState{ get; set; }
 
         /// <summary>
         /// <p>平均响应时间：单位ms</p>
         /// </summary>
-        [JsonProperty("ResponseTime")]
+        [Newtonsoft.Json.JsonProperty("ResponseTime")]
         public long? ResponseTime{ get; set; }
 
         /// <summary>
         /// <p>域名解析状态 1:异常 0:正常</p>
         /// </summary>
-        [JsonProperty("AnalysisState")]
+        [Newtonsoft.Json.JsonProperty("AnalysisState")]
         public long? AnalysisState{ get; set; }
 
         /// <summary>
         /// <p>聚合视角下该组真实子项总数；非聚合视角为 0</p>
         /// </summary>
-        [JsonProperty("AggregationCount")]
+        [Newtonsoft.Json.JsonProperty("AggregationCount")]
         public long? AggregationCount{ get; set; }
 
         /// <summary>
         /// <p>可用性标签：解析已失效/端口连接超时/网站请求超时/服务错误（5xx）/高延迟（非宕机）</p>
         /// </summary>
-        [JsonProperty("AvailabilityTag")]
+        [Newtonsoft.Json.JsonProperty("AvailabilityTag")]
         public string AvailabilityTag{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInfo : AbstractModel
+    public class TaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合成任务Id，可以通过 ChannelGetTaskResultApi 接口获取任务信息
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务状态：READY - 任务已完成；NOTREADY - 任务未完成；
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
 

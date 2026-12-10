@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlindWatermarkInput : AbstractModel
+    public class BlindWatermarkInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数字水印模板ID
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
 

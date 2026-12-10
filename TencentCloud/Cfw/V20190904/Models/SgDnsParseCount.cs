@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SgDnsParseCount : AbstractModel
+    public class SgDnsParseCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 有效下发的IP个数，离散数据
         /// </summary>
-        [JsonProperty("ValidCount")]
+        [Newtonsoft.Json.JsonProperty("ValidCount")]
         public long? ValidCount{ get; set; }
 
         /// <summary>
         /// 未下发的IP个数，离散数据
         /// </summary>
-        [JsonProperty("InvalidCount")]
+        [Newtonsoft.Json.JsonProperty("InvalidCount")]
         public long? InvalidCount{ get; set; }
 
 

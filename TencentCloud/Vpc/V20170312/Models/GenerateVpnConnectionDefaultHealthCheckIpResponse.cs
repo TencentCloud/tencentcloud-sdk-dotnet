@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateVpnConnectionDefaultHealthCheckIpResponse : AbstractModel
+    public class GenerateVpnConnectionDefaultHealthCheckIpResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPN通道健康检查本端ip
         /// </summary>
-        [JsonProperty("HealthCheckLocalIp")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckLocalIp")]
         public string HealthCheckLocalIp{ get; set; }
 
         /// <summary>
         /// VPN通道健康检查对端ip
         /// </summary>
-        [JsonProperty("HealthCheckRemoteIp")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckRemoteIp")]
         public string HealthCheckRemoteIp{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

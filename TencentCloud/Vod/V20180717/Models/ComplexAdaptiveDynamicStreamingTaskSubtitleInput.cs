@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplexAdaptiveDynamicStreamingTaskSubtitleInput : AbstractModel
+    public class ComplexAdaptiveDynamicStreamingTaskSubtitleInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字幕 ID。该字幕必须归属于自适应码流任务的输入主媒体。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>YES：设置为默认字幕；</li>
         /// <li>NO：不设置为默认字幕（默认值）。</li>
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
 

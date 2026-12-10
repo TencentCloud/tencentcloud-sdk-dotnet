@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecondLevelBackupMissingTimestamps : AbstractModel
+    public class SecondLevelBackupMissingTimestamps : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间戳
         /// </summary>
-        [JsonProperty("StartTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimeStamp")]
         public long? StartTimeStamp{ get; set; }
 
         /// <summary>
         /// 结束时间戳
         /// </summary>
-        [JsonProperty("EndTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimeStamp")]
         public long? EndTimeStamp{ get; set; }
 
 

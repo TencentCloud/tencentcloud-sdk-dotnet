@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TalkSTTTRTC : AbstractModel
+    public class TalkSTTTRTC : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>识别语言，只支持 <code>zh</code>、<code>16k_zh_large</code></p>
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// <p>VAD 静默检测时间，单位 ms，范围 240–2000</p>
         /// </summary>
-        [JsonProperty("VADSilenceTime")]
+        [Newtonsoft.Json.JsonProperty("VADSilenceTime")]
         public long? VADSilenceTime{ get; set; }
 
         /// <summary>
         /// <p>远场人声抑制等级，范围 0–5</p>
         /// </summary>
-        [JsonProperty("VADLevel")]
+        [Newtonsoft.Json.JsonProperty("VADLevel")]
         public long? VADLevel{ get; set; }
 
 

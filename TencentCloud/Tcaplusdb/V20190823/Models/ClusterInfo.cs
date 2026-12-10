@@ -17,203 +17,201 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterInfo : AbstractModel
+    public class ClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群所在地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 集群数据描述语言类型，如：`PROTO`,`TDR`
         /// </summary>
-        [JsonProperty("IdlType")]
+        [Newtonsoft.Json.JsonProperty("IdlType")]
         public string IdlType{ get; set; }
 
         /// <summary>
         /// 网络类型
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// 集群关联的用户私有网络实例ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 集群关联的用户子网实例ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 集群密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 密码状态
         /// </summary>
-        [JsonProperty("PasswordStatus")]
+        [Newtonsoft.Json.JsonProperty("PasswordStatus")]
         public string PasswordStatus{ get; set; }
 
         /// <summary>
         /// TcaplusDB SDK连接参数，接入ID
         /// </summary>
-        [JsonProperty("ApiAccessId")]
+        [Newtonsoft.Json.JsonProperty("ApiAccessId")]
         public string ApiAccessId{ get; set; }
 
         /// <summary>
         /// TcaplusDB SDK连接参数，接入地址
         /// </summary>
-        [JsonProperty("ApiAccessIp")]
+        [Newtonsoft.Json.JsonProperty("ApiAccessIp")]
         public string ApiAccessIp{ get; set; }
 
         /// <summary>
         /// TcaplusDB SDK连接参数，接入端口
         /// </summary>
-        [JsonProperty("ApiAccessPort")]
+        [Newtonsoft.Json.JsonProperty("ApiAccessPort")]
         public long? ApiAccessPort{ get; set; }
 
         /// <summary>
         /// 如果PasswordStatus是unmodifiable说明有旧密码还未过期，此字段将显示旧密码过期的时间，否则为空
         /// </summary>
-        [JsonProperty("OldPasswordExpireTime")]
+        [Newtonsoft.Json.JsonProperty("OldPasswordExpireTime")]
         public string OldPasswordExpireTime{ get; set; }
 
         /// <summary>
         /// TcaplusDB SDK连接参数，接入ipv6地址
         /// </summary>
-        [JsonProperty("ApiAccessIpv6")]
+        [Newtonsoft.Json.JsonProperty("ApiAccessIpv6")]
         public string ApiAccessIpv6{ get; set; }
 
         /// <summary>
         /// 集群类型，0,1:共享集群; 2:独立集群
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public long? ClusterType{ get; set; }
 
         /// <summary>
         /// 集群状态, 0：表示正常运行中，1：表示冻结隔离一般欠费进入此状态，2：表示待回收，一般用户主动触发删除进入这个状态，3：待释放，进入这个状态，表示可以释放此表占用的资源了，4：变更中
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public long? ClusterStatus{ get; set; }
 
         /// <summary>
         /// 读CU
         /// </summary>
-        [JsonProperty("ReadCapacityUnit")]
+        [Newtonsoft.Json.JsonProperty("ReadCapacityUnit")]
         public long? ReadCapacityUnit{ get; set; }
 
         /// <summary>
         /// 写CU
         /// </summary>
-        [JsonProperty("WriteCapacityUnit")]
+        [Newtonsoft.Json.JsonProperty("WriteCapacityUnit")]
         public long? WriteCapacityUnit{ get; set; }
 
         /// <summary>
         /// 磁盘容量
         /// </summary>
-        [JsonProperty("DiskVolume")]
+        [Newtonsoft.Json.JsonProperty("DiskVolume")]
         public long? DiskVolume{ get; set; }
 
         /// <summary>
         /// 独占server机器信息
         /// </summary>
-        [JsonProperty("ServerList")]
+        [Newtonsoft.Json.JsonProperty("ServerList")]
         public ServerDetailInfo[] ServerList{ get; set; }
 
         /// <summary>
         /// 独占proxy机器信息
         /// </summary>
-        [JsonProperty("ProxyList")]
+        [Newtonsoft.Json.JsonProperty("ProxyList")]
         public ProxyDetailInfo[] ProxyList{ get; set; }
 
         /// <summary>
         /// 是否开启审核 0-不开启 1-开启
         /// </summary>
-        [JsonProperty("Censorship")]
+        [Newtonsoft.Json.JsonProperty("Censorship")]
         public long? Censorship{ get; set; }
 
         /// <summary>
         /// 审批人uin列表
         /// </summary>
-        [JsonProperty("DbaUins")]
+        [Newtonsoft.Json.JsonProperty("DbaUins")]
         public string[] DbaUins{ get; set; }
 
         /// <summary>
         /// 是否开启了数据订阅
         /// </summary>
-        [JsonProperty("DataFlowStatus")]
+        [Newtonsoft.Json.JsonProperty("DataFlowStatus")]
         public long? DataFlowStatus{ get; set; }
 
         /// <summary>
         /// 数据订阅的kafka信息
         /// </summary>
-        [JsonProperty("KafkaInfo")]
+        [Newtonsoft.Json.JsonProperty("KafkaInfo")]
         public KafkaInfo KafkaInfo{ get; set; }
 
         /// <summary>
         /// 集群Txh备份文件多少天后过期删除
         /// </summary>
-        [JsonProperty("TxhBackupExpireDay")]
+        [Newtonsoft.Json.JsonProperty("TxhBackupExpireDay")]
         public ulong? TxhBackupExpireDay{ get; set; }
 
         /// <summary>
         /// 集群Ulog备份文件多少天后过期删除
         /// </summary>
-        [JsonProperty("UlogBackupExpireDay")]
+        [Newtonsoft.Json.JsonProperty("UlogBackupExpireDay")]
         public ulong? UlogBackupExpireDay{ get; set; }
 
         /// <summary>
         /// 集群Ulog备份文件过期策略是否为只读， 0： UlogBackupExpire是只读，不可修改， 1： UlogBackupExpire可以修改（当前业务存在Svrid第二段等于clusterid的机器）
         /// </summary>
-        [JsonProperty("IsReadOnlyUlogBackupExpireDay")]
+        [Newtonsoft.Json.JsonProperty("IsReadOnlyUlogBackupExpireDay")]
         public ulong? IsReadOnlyUlogBackupExpireDay{ get; set; }
 
         /// <summary>
         /// restproxy状态
         /// </summary>
-        [JsonProperty("RestProxyStatus")]
+        [Newtonsoft.Json.JsonProperty("RestProxyStatus")]
         public long? RestProxyStatus{ get; set; }
 
         /// <summary>
         /// 该集群shard总数
         /// </summary>
-        [JsonProperty("ShardTotalNum")]
+        [Newtonsoft.Json.JsonProperty("ShardTotalNum")]
         public long? ShardTotalNum{ get; set; }
 
         /// <summary>
         /// 已使用的shard总数
         /// </summary>
-        [JsonProperty("ShardUsedNum")]
+        [Newtonsoft.Json.JsonProperty("ShardUsedNum")]
         public long? ShardUsedNum{ get; set; }
 
 

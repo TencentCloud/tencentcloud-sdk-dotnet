@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetInvokeTxRequest : AbstractModel
+    public class GetInvokeTxRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名，固定字段：transaction
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 操作名，固定字段：query_txid
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 区块链网络ID，可在区块链网络详情或列表中获取
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 业务所属通道名称，可在通道详情或列表中获取
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// 执行该查询交易的节点名称，可以在通道详情中获取该通道上的节点名称及其所属组织名称
         /// </summary>
-        [JsonProperty("PeerName")]
+        [Newtonsoft.Json.JsonProperty("PeerName")]
         public string PeerName{ get; set; }
 
         /// <summary>
         /// 执行该查询交易的节点所属组织名称，可以在通道详情中获取该通道上的节点名称及其所属组织名称
         /// </summary>
-        [JsonProperty("PeerGroup")]
+        [Newtonsoft.Json.JsonProperty("PeerGroup")]
         public string PeerGroup{ get; set; }
 
         /// <summary>
         /// 交易ID
         /// </summary>
-        [JsonProperty("TxId")]
+        [Newtonsoft.Json.JsonProperty("TxId")]
         public string TxId{ get; set; }
 
         /// <summary>
         /// 调用合约的组织名称，可以在组织管理列表中获取当前组织的名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
 

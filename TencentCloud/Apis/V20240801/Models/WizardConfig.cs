@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WizardConfig : AbstractModel
+    public class WizardConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>表名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbTable")]
+        [Newtonsoft.Json.JsonProperty("DbTable")]
         public string DbTable{ get; set; }
 
         /// <summary>
         /// <p>是否分页</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbEnablePaging")]
+        [Newtonsoft.Json.JsonProperty("DbEnablePaging")]
         public bool? DbEnablePaging{ get; set; }
 
         /// <summary>
         /// <p>请求参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbReqParams")]
+        [Newtonsoft.Json.JsonProperty("DbReqParams")]
         public ServiceDatabaseReqParam[] DbReqParams{ get; set; }
 
         /// <summary>
         /// <p>响应参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbRespParams")]
+        [Newtonsoft.Json.JsonProperty("DbRespParams")]
         public ServiceDatabaseRespParam[] DbRespParams{ get; set; }
 
         /// <summary>
         /// <p>排序参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbOrdParams")]
+        [Newtonsoft.Json.JsonProperty("DbOrdParams")]
         public ServiceDatabaseOrderParam[] DbOrdParams{ get; set; }
 
         /// <summary>
         /// <p>是否开启出参映射</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbEnableMappingResp")]
+        [Newtonsoft.Json.JsonProperty("DbEnableMappingResp")]
         public bool? DbEnableMappingResp{ get; set; }
 
 

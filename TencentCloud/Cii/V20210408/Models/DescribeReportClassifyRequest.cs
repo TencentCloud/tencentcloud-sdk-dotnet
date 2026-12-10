@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReportClassifyRequest : AbstractModel
+    public class DescribeReportClassifyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Cii.V20210408.Models
         /// Structured 仅结构化
         /// Underwrite 结构化+核保
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 文件地址数组
         /// </summary>
-        [JsonProperty("FileList")]
+        [Newtonsoft.Json.JsonProperty("FileList")]
         public string[] FileList{ get; set; }
 
 

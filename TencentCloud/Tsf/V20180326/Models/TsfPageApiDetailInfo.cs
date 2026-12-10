@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TsfPageApiDetailInfo : AbstractModel
+    public class TsfPageApiDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总记录数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// API 信息列表
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public ApiDetailInfo[] Content{ get; set; }
 
 

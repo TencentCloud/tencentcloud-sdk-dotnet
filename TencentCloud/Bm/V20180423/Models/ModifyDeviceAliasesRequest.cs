@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDeviceAliasesRequest : AbstractModel
+    public class ModifyDeviceAliasesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要改名的设备与别名列表
         /// </summary>
-        [JsonProperty("DeviceAliases")]
+        [Newtonsoft.Json.JsonProperty("DeviceAliases")]
         public DeviceAlias[] DeviceAliases{ get; set; }
 
 

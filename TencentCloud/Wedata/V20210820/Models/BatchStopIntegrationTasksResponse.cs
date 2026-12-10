@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchStopIntegrationTasksResponse : AbstractModel
+    public class BatchStopIntegrationTasksResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作成功的任务数
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// 操作失败的任务数
         /// </summary>
-        [JsonProperty("FailedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCount")]
         public long? FailedCount{ get; set; }
 
         /// <summary>
         /// 任务总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 本次批量操作涉及成功任务，用于审计
         /// </summary>
-        [JsonProperty("TaskNames")]
+        [Newtonsoft.Json.JsonProperty("TaskNames")]
         public string[] TaskNames{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

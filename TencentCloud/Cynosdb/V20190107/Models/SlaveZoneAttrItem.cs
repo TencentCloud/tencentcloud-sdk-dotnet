@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlaveZoneAttrItem : AbstractModel
+    public class SlaveZoneAttrItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// binlog同步方式
         /// </summary>
-        [JsonProperty("BinlogSyncWay")]
+        [Newtonsoft.Json.JsonProperty("BinlogSyncWay")]
         public string BinlogSyncWay{ get; set; }
 
         /// <summary>
         /// 半同步超时时间，单位ms
         /// </summary>
-        [JsonProperty("SemiSyncTimeout")]
+        [Newtonsoft.Json.JsonProperty("SemiSyncTimeout")]
         public long? SemiSyncTimeout{ get; set; }
 
 

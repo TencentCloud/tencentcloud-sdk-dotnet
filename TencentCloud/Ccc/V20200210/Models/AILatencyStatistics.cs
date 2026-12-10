@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AILatencyStatistics : AbstractModel
+    public class AILatencyStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// asr时延统计
         /// </summary>
-        [JsonProperty("ASRLatency")]
+        [Newtonsoft.Json.JsonProperty("ASRLatency")]
         public AILatencyStatisticsInfo ASRLatency{ get; set; }
 
         /// <summary>
         /// tts时延统计
         /// </summary>
-        [JsonProperty("TTSLatency")]
+        [Newtonsoft.Json.JsonProperty("TTSLatency")]
         public AILatencyStatisticsInfo TTSLatency{ get; set; }
 
         /// <summary>
         /// llm时延统计
         /// </summary>
-        [JsonProperty("LLMLatency")]
+        [Newtonsoft.Json.JsonProperty("LLMLatency")]
         public AILatencyStatisticsInfo LLMLatency{ get; set; }
 
         /// <summary>
         /// 端到端时延统计
         /// </summary>
-        [JsonProperty("ETELatency")]
+        [Newtonsoft.Json.JsonProperty("ETELatency")]
         public AILatencyStatisticsInfo ETELatency{ get; set; }
 
 

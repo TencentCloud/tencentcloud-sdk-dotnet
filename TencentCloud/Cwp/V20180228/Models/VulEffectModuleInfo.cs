@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulEffectModuleInfo : AbstractModel
+    public class VulEffectModuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组件名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 影响的主机uuid
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
         /// 组件影响版本
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
         /// 组件路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 组件版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 修复命令
         /// </summary>
-        [JsonProperty("FixCmd")]
+        [Newtonsoft.Json.JsonProperty("FixCmd")]
         public string FixCmd{ get; set; }
 
         /// <summary>
         /// 影响的主机quuid
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
 

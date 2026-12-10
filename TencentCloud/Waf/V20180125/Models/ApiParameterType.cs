@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiParameterType : AbstractModel
+    public class ApiParameterType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名称
         /// </summary>
-        [JsonProperty("ParameterName")]
+        [Newtonsoft.Json.JsonProperty("ParameterName")]
         public string ParameterName{ get; set; }
 
         /// <summary>
         /// 参数类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 参数位置
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// 数据标签(敏感字段)
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string[] Label{ get; set; }
 
         /// <summary>
         /// 时间戳
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong? Timestamp{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 来源是请求或者响应
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 是否需要泛化 ，0表示不需要，1表示需要
         /// </summary>
-        [JsonProperty("IsPan")]
+        [Newtonsoft.Json.JsonProperty("IsPan")]
         public long? IsPan{ get; set; }
 
         /// <summary>
         /// 是否鉴权，1表示是，0表示否
         /// </summary>
-        [JsonProperty("IsAuth")]
+        [Newtonsoft.Json.JsonProperty("IsAuth")]
         public long? IsAuth{ get; set; }
 
 

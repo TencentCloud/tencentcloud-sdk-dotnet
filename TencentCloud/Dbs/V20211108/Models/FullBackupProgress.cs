@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FullBackupProgress : AbstractModel
+    public class FullBackupProgress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结构备份进度，取值范围为 0 - 100，单位：百分比。
         /// </summary>
-        [JsonProperty("SchemaProgress")]
+        [Newtonsoft.Json.JsonProperty("SchemaProgress")]
         public long? SchemaProgress{ get; set; }
 
         /// <summary>
         /// 数据备份进度，取值范围为 0 - 100，单位：百分比。
         /// </summary>
-        [JsonProperty("DataProgress")]
+        [Newtonsoft.Json.JsonProperty("DataProgress")]
         public long? DataProgress{ get; set; }
 
 

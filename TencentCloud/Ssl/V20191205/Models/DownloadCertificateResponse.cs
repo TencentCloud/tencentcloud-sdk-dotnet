@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadCertificateResponse : AbstractModel
+    public class DownloadCertificateResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ZIP base64 编码内容，base64 解码后可保存为 ZIP 文件。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// MIME 类型：application/zip = ZIP 压缩文件。
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

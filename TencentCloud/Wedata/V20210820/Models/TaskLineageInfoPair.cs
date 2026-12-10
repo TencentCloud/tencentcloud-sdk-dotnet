@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskLineageInfoPair : AbstractModel
+    public class TaskLineageInfoPair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表血缘-源表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceTable")]
+        [Newtonsoft.Json.JsonProperty("SourceTable")]
         public TaskLineageInfo SourceTable{ get; set; }
 
         /// <summary>
         /// 表血缘-目标表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetTable")]
+        [Newtonsoft.Json.JsonProperty("TargetTable")]
         public TaskLineageInfo TargetTable{ get; set; }
 
 

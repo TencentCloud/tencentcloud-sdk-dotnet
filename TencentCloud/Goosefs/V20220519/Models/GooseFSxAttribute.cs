@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GooseFSxAttribute : AbstractModel
+    public class GooseFSxAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// GooseFSx的型号
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// 容量单位是GB, 例如4608(4.5TB)
         /// </summary>
-        [JsonProperty("Capacity")]
+        [Newtonsoft.Json.JsonProperty("Capacity")]
         public ulong? Capacity{ get; set; }
 
         /// <summary>
         /// 要关联映射的bucket列表
         /// </summary>
-        [JsonProperty("MappedBucketList")]
+        [Newtonsoft.Json.JsonProperty("MappedBucketList")]
         public MappedBucket[] MappedBucketList{ get; set; }
 
         /// <summary>
         /// 客户侧管理节点信息
         /// </summary>
-        [JsonProperty("ClientManagerNodeList")]
+        [Newtonsoft.Json.JsonProperty("ClientManagerNodeList")]
         public ClientClusterManagerNodeInfo[] ClientManagerNodeList{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AggregatePublicAlgoVersion : AbstractModel
+    public class AggregatePublicAlgoVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用于聚合的系列名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 算法公共版本列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicAlgoVersions")]
+        [Newtonsoft.Json.JsonProperty("PublicAlgoVersions")]
         public PublicAlgoVersion[] PublicAlgoVersions{ get; set; }
 
 

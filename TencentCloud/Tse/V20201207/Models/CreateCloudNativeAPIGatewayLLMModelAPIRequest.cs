@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudNativeAPIGatewayLLMModelAPIRequest : AbstractModel
+    public class CreateCloudNativeAPIGatewayLLMModelAPIRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关 id。</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>模型 API 名称，最长 60 字符。同一网关下唯一。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>业务场景。</p><p>枚举值：</p><ul><li>Chat：聊天</li><li>Image：图像（需要网关版本 ≥ 3.9.3）</li></ul>
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
         /// <p>请求协议（小写）。当前仅支持：</p><ul><li>openai</li></ul>
         /// </summary>
-        [JsonProperty("RequestProtocol")]
+        [Newtonsoft.Json.JsonProperty("RequestProtocol")]
         public string RequestProtocol{ get; set; }
 
         /// <summary>
         /// <p>关联的模型服务 ID 列表，长度 1-10。</p><p>注：字段名建议改为 ModelServiceIds，当前保留用于兼容。</p>
         /// </summary>
-        [JsonProperty("ListModelServiceId")]
+        [Newtonsoft.Json.JsonProperty("ListModelServiceId")]
         public string[] ListModelServiceId{ get; set; }
 
         /// <summary>
         /// <p>路由列表，至少 1 条。每条包含 Methods/Paths/Hosts 等 Kong 路由属性。</p>
         /// </summary>
-        [JsonProperty("RouteList")]
+        [Newtonsoft.Json.JsonProperty("RouteList")]
         public DefaultKongRoute[] RouteList{ get; set; }
 
         /// <summary>
         /// <p>统一前缀路径（可选）。例如 /v1/openai。</p>
         /// </summary>
-        [JsonProperty("BasePath")]
+        [Newtonsoft.Json.JsonProperty("BasePath")]
         public string BasePath{ get; set; }
 
         /// <summary>
         /// <p>模型 API 描述。最长 200 字符。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// <p>多模型服务路由策略。ListModelServiceId 多于 1 项时必填。</p>
+        /// 多模型服务路由策略。AUTO 智能压缩通过 AutoRouteConfig.CompressionEnabled 控制；修改路由为整体替换，不传此开关视为关闭智能压缩。
         /// </summary>
-        [JsonProperty("ModelServiceRoute")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceRoute")]
         public CloudNativeAPIGatewayLLMModelServiceRoute ModelServiceRoute{ get; set; }
 
         /// <summary>
         /// <p>Header 路由匹配规则。当前仅支持 Operator=exact。</p>
         /// </summary>
-        [JsonProperty("MatchHeaders")]
+        [Newtonsoft.Json.JsonProperty("MatchHeaders")]
         public AIGWKVMatch[] MatchHeaders{ get; set; }
 
         /// <summary>
         /// <p>是否启用跨服务 Fallback。开启后需提供 CrossServiceFallbackConfig。</p>
         /// </summary>
-        [JsonProperty("EnableCrossServiceFallback")]
+        [Newtonsoft.Json.JsonProperty("EnableCrossServiceFallback")]
         public bool? EnableCrossServiceFallback{ get; set; }
 
         /// <summary>
         /// <p>跨服务 Fallback 配置。EnableCrossServiceFallback=true 时必填。</p>
         /// </summary>
-        [JsonProperty("CrossServiceFallbackConfig")]
+        [Newtonsoft.Json.JsonProperty("CrossServiceFallbackConfig")]
         public AIGWCrossServiceFallbackConfig CrossServiceFallbackConfig{ get; set; }
 
         /// <summary>
         /// <p>标签过滤策略。需要网关版本 ≥ 3.9.4。</p>
         /// </summary>
-        [JsonProperty("TagFilter")]
+        [Newtonsoft.Json.JsonProperty("TagFilter")]
         public AIGWTagFilter TagFilter{ get; set; }
 
         /// <summary>
         /// <p>日志输出配置（请求/响应 payload 落 LLM Log）。需要网关版本 ≥ 3.9.4。</p>
         /// </summary>
-        [JsonProperty("LogConfig")]
+        [Newtonsoft.Json.JsonProperty("LogConfig")]
         public AIGWLogConfig LogConfig{ get; set; }
 
         /// <summary>
         /// <p>Rerank场景最大文档数高级配置</p>
         /// </summary>
-        [JsonProperty("MaxDocumentsConfig")]
+        [Newtonsoft.Json.JsonProperty("MaxDocumentsConfig")]
         public AIGWRerankMaxDocumentsConfig MaxDocumentsConfig{ get; set; }
 
         /// <summary>
-        /// <p>敏感词路由配置</p>
+        /// 敏感信息路由配置。PolicyIds 可选择已启用且生效范围覆盖本模型 API 的内容安全策略，最多 10 个，不得重复。
         /// </summary>
-        [JsonProperty("SensitiveWordRoute")]
+        [Newtonsoft.Json.JsonProperty("SensitiveWordRoute")]
         public AIGWSensitiveWordRoute SensitiveWordRoute{ get; set; }
 
         /// <summary>
         /// <p>请求优先级调度配置</p>
         /// </summary>
-        [JsonProperty("PriorityScheduleConfig")]
+        [Newtonsoft.Json.JsonProperty("PriorityScheduleConfig")]
         public AIGWPriorityScheduleConfig PriorityScheduleConfig{ get; set; }
 
         /// <summary>
         /// <p>按请求体顶层 model 字段选择模型 API 的入口路由配置。传入对象即启用，ModelNames 须为非空列表；不传表示不启用。仅用于 Chat 场景下受支持的 POST 路由：openai 协议的 /v1/chat/completions、/v1/responses，或 anthropic 协议的 /v1/messages。公有云要求网关版本不低于 3.9.8，TCS 要求不低于 3.9.6。</p>
         /// </summary>
-        [JsonProperty("ModelNameRoute")]
+        [Newtonsoft.Json.JsonProperty("ModelNameRoute")]
         public AIGWModelNameRoute ModelNameRoute{ get; set; }
 
         /// <summary>
         /// <p>单模型 API 的顶层标准模型名称。仅当 ListModelServiceId 包含一个模型服务且未配置 ModelServiceRoute 时可设置；多模型场景应在对应路由或降级条目中配置。仅对应 TIONE 模型服务时可配置。非空值最长 256 字节，支持中文、英文、数字、下划线和短横线，须以中文、英文或数字开头。同一网关内不同模型 API 不得使用相同的标准模型名称；同一模型 API 内同一模型服务在多处配置时须保持一致。</p>
         /// </summary>
-        [JsonProperty("StandardModelName")]
+        [Newtonsoft.Json.JsonProperty("StandardModelName")]
         public string StandardModelName{ get; set; }
 
 

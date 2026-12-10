@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResponseHeader : AbstractModel
+    public class ResponseHeader : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// on：开启
         /// off：关闭
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 自定义响应头规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeaderRules")]
+        [Newtonsoft.Json.JsonProperty("HeaderRules")]
         public HttpHeaderPathRule[] HeaderRules{ get; set; }
 
 

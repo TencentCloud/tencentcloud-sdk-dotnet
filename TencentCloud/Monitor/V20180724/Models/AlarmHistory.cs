@@ -17,227 +17,225 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmHistory : AbstractModel
+    public class AlarmHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警历史Id
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public string AlarmId{ get; set; }
 
         /// <summary>
         /// 监控类型
         /// </summary>
-        [JsonProperty("MonitorType")]
+        [Newtonsoft.Json.JsonProperty("MonitorType")]
         public string MonitorType{ get; set; }
 
         /// <summary>
         /// 策略类型
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 告警对象
         /// </summary>
-        [JsonProperty("AlarmObject")]
+        [Newtonsoft.Json.JsonProperty("AlarmObject")]
         public string AlarmObject{ get; set; }
 
         /// <summary>
         /// 告警内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 时间戳，首次出现时间
         /// </summary>
-        [JsonProperty("FirstOccurTime")]
+        [Newtonsoft.Json.JsonProperty("FirstOccurTime")]
         public long? FirstOccurTime{ get; set; }
 
         /// <summary>
         /// 时间戳，最后出现时间
         /// </summary>
-        [JsonProperty("LastOccurTime")]
+        [Newtonsoft.Json.JsonProperty("LastOccurTime")]
         public long? LastOccurTime{ get; set; }
 
         /// <summary>
         /// 告警状态，ALARM=未恢复 OK=已恢复 NO_CONF=已失效 NO_DATA=数据不足
         /// </summary>
-        [JsonProperty("AlarmStatus")]
+        [Newtonsoft.Json.JsonProperty("AlarmStatus")]
         public string AlarmStatus{ get; set; }
 
         /// <summary>
         /// 告警策略 Id
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 基础产品告警的告警对象所属网络
         /// </summary>
-        [JsonProperty("VPC")]
+        [Newtonsoft.Json.JsonProperty("VPC")]
         public string VPC{ get; set; }
 
         /// <summary>
         /// 项目 Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 项目名字
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 告警对象所属实例组
         /// </summary>
-        [JsonProperty("InstanceGroup")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroup")]
         public InstanceGroups[] InstanceGroup{ get; set; }
 
         /// <summary>
         /// 接收人列表
         /// </summary>
-        [JsonProperty("ReceiverUids")]
+        [Newtonsoft.Json.JsonProperty("ReceiverUids")]
         public long?[] ReceiverUids{ get; set; }
 
         /// <summary>
         /// 接收组列表
         /// </summary>
-        [JsonProperty("ReceiverGroups")]
+        [Newtonsoft.Json.JsonProperty("ReceiverGroups")]
         public long?[] ReceiverGroups{ get; set; }
 
         /// <summary>
         /// 告警渠道列表 SMS=短信 EMAIL=邮件 CALL=电话 WECHAT=微信
         /// </summary>
-        [JsonProperty("NoticeWays")]
+        [Newtonsoft.Json.JsonProperty("NoticeWays")]
         public string[] NoticeWays{ get; set; }
 
         /// <summary>
         /// 可用于实例、实例组的绑定和解绑接口（[BindingPolicyObject](https://cloud.tencent.com/document/product/248/40421)、[UnBindingAllPolicyObject](https://cloud.tencent.com/document/product/248/40568)、[UnBindingPolicyObject](https://cloud.tencent.com/document/product/248/40567)）的策略 ID
         /// </summary>
-        [JsonProperty("OriginId")]
+        [Newtonsoft.Json.JsonProperty("OriginId")]
         public string OriginId{ get; set; }
 
         /// <summary>
         /// 告警类型
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public string AlarmType{ get; set; }
 
         /// <summary>
         /// 事件Id
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 策略是否存在 0=不存在 1=存在
         /// </summary>
-        [JsonProperty("PolicyExists")]
+        [Newtonsoft.Json.JsonProperty("PolicyExists")]
         public long? PolicyExists{ get; set; }
 
         /// <summary>
         /// 指标信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricsInfo")]
+        [Newtonsoft.Json.JsonProperty("MetricsInfo")]
         public AlarmHistoryMetric[] MetricsInfo{ get; set; }
 
         /// <summary>
         /// 告警实例的维度信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string Dimensions{ get; set; }
 
         /// <summary>
         /// 告警等级
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public string AlarmLevel{ get; set; }
 
         /// <summary>
         /// 是否有配置告警屏蔽规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShieldFlag")]
+        [Newtonsoft.Json.JsonProperty("ShieldFlag")]
         public long? ShieldFlag{ get; set; }
 
         /// <summary>
         /// 屏蔽类型（英文）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmShieldingType")]
+        [Newtonsoft.Json.JsonProperty("AlarmShieldingType")]
         public string AlarmShieldingType{ get; set; }
 
         /// <summary>
         /// 屏蔽时间（英文）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmShieldingTime")]
+        [Newtonsoft.Json.JsonProperty("AlarmShieldingTime")]
         public string AlarmShieldingTime{ get; set; }
 
         /// <summary>
         /// 屏蔽类型（中文）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmShieldingShowType")]
+        [Newtonsoft.Json.JsonProperty("AlarmShieldingShowType")]
         public string AlarmShieldingShowType{ get; set; }
 
         /// <summary>
         /// 屏蔽时间（中文）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmShieldingShowTime")]
+        [Newtonsoft.Json.JsonProperty("AlarmShieldingShowTime")]
         public string AlarmShieldingShowTime{ get; set; }
 
         /// <summary>
         /// 屏蔽原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmShieldReason")]
+        [Newtonsoft.Json.JsonProperty("AlarmShieldReason")]
         public string AlarmShieldReason{ get; set; }
 
         /// <summary>
         /// 告警实例的维度信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InternalDimensions")]
+        [Newtonsoft.Json.JsonProperty("InternalDimensions")]
         public string InternalDimensions{ get; set; }
 
         /// <summary>
         /// 指标名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 策略是否有权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicyPermissions")]
+        [Newtonsoft.Json.JsonProperty("PolicyPermissions")]
         public ulong? PolicyPermissions{ get; set; }
 
 

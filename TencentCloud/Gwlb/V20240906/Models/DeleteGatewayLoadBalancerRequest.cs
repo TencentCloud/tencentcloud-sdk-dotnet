@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGatewayLoadBalancerRequest : AbstractModel
+    public class DeleteGatewayLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的网关负载均衡实例 ID数组，数组大小最大支持20。可通过[DescribeGatewayLoadBalancers](https://cloud.tencent.com/document/api/1782/111683)  接口获取。
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
 

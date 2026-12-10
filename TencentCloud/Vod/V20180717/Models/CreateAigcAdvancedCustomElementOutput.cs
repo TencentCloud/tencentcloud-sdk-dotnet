@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAigcAdvancedCustomElementOutput : AbstractModel
+    public class CreateAigcAdvancedCustomElementOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义主体列表。</p>
         /// </summary>
-        [JsonProperty("InfoList")]
+        [Newtonsoft.Json.JsonProperty("InfoList")]
         public AdvancedElementInfo[] InfoList{ get; set; }
 
 

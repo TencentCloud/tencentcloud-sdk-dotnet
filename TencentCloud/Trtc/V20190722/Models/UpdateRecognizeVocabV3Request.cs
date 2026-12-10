@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRecognizeVocabV3Request : AbstractModel
+    public class UpdateRecognizeVocabV3Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>词表 id</p>
         /// </summary>
-        [JsonProperty("VocabId")]
+        [Newtonsoft.Json.JsonProperty("VocabId")]
         public string VocabId{ get; set; }
 
         /// <summary>
         /// <p>客户维度唯一标识</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>词表名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>词表描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>热词数组</p>
         /// </summary>
-        [JsonProperty("WordWeights")]
+        [Newtonsoft.Json.JsonProperty("WordWeights")]
         public HotWord[] WordWeights{ get; set; }
 
         /// <summary>
         /// <p>base64 编码的词表文本</p>
         /// </summary>
-        [JsonProperty("WordWeightStr")]
+        [Newtonsoft.Json.JsonProperty("WordWeightStr")]
         public string WordWeightStr{ get; set; }
 
 

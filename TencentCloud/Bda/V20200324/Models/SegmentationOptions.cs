@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Bda.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SegmentationOptions : AbstractModel
+    public class SegmentationOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分割选项-背景
         /// </summary>
-        [JsonProperty("Background")]
+        [Newtonsoft.Json.JsonProperty("Background")]
         public bool? Background{ get; set; }
 
         /// <summary>
         /// 分割选项-头发
         /// </summary>
-        [JsonProperty("Hair")]
+        [Newtonsoft.Json.JsonProperty("Hair")]
         public bool? Hair{ get; set; }
 
         /// <summary>
         /// 分割选项-左眉
         /// </summary>
-        [JsonProperty("LeftEyebrow")]
+        [Newtonsoft.Json.JsonProperty("LeftEyebrow")]
         public bool? LeftEyebrow{ get; set; }
 
         /// <summary>
         /// 分割选项-右眉
         /// </summary>
-        [JsonProperty("RightEyebrow")]
+        [Newtonsoft.Json.JsonProperty("RightEyebrow")]
         public bool? RightEyebrow{ get; set; }
 
         /// <summary>
         /// 分割选项-左眼
         /// </summary>
-        [JsonProperty("LeftEye")]
+        [Newtonsoft.Json.JsonProperty("LeftEye")]
         public bool? LeftEye{ get; set; }
 
         /// <summary>
         /// 分割选项-右眼
         /// </summary>
-        [JsonProperty("RightEye")]
+        [Newtonsoft.Json.JsonProperty("RightEye")]
         public bool? RightEye{ get; set; }
 
         /// <summary>
         /// 分割选项-鼻子
         /// </summary>
-        [JsonProperty("Nose")]
+        [Newtonsoft.Json.JsonProperty("Nose")]
         public bool? Nose{ get; set; }
 
         /// <summary>
         /// 分割选项-上唇
         /// </summary>
-        [JsonProperty("UpperLip")]
+        [Newtonsoft.Json.JsonProperty("UpperLip")]
         public bool? UpperLip{ get; set; }
 
         /// <summary>
         /// 分割选项-下唇
         /// </summary>
-        [JsonProperty("LowerLip")]
+        [Newtonsoft.Json.JsonProperty("LowerLip")]
         public bool? LowerLip{ get; set; }
 
         /// <summary>
         /// 分割选项-牙齿
         /// </summary>
-        [JsonProperty("Tooth")]
+        [Newtonsoft.Json.JsonProperty("Tooth")]
         public bool? Tooth{ get; set; }
 
         /// <summary>
         /// 分割选项-口腔（不包含牙齿）
         /// </summary>
-        [JsonProperty("Mouth")]
+        [Newtonsoft.Json.JsonProperty("Mouth")]
         public bool? Mouth{ get; set; }
 
         /// <summary>
         /// 分割选项-左耳
         /// </summary>
-        [JsonProperty("LeftEar")]
+        [Newtonsoft.Json.JsonProperty("LeftEar")]
         public bool? LeftEar{ get; set; }
 
         /// <summary>
         /// 分割选项-右耳
         /// </summary>
-        [JsonProperty("RightEar")]
+        [Newtonsoft.Json.JsonProperty("RightEar")]
         public bool? RightEar{ get; set; }
 
         /// <summary>
         /// 分割选项-面部(不包含眼、耳、口、鼻等五官及头发。)
         /// </summary>
-        [JsonProperty("Face")]
+        [Newtonsoft.Json.JsonProperty("Face")]
         public bool? Face{ get; set; }
 
         /// <summary>
         /// 复合分割选项-头部(包含所有的头部元素，相关装饰除外)
         /// </summary>
-        [JsonProperty("Head")]
+        [Newtonsoft.Json.JsonProperty("Head")]
         public bool? Head{ get; set; }
 
         /// <summary>
         /// 分割选项-身体（包含脖子）
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public bool? Body{ get; set; }
 
         /// <summary>
         /// 分割选项-帽子
         /// </summary>
-        [JsonProperty("Hat")]
+        [Newtonsoft.Json.JsonProperty("Hat")]
         public bool? Hat{ get; set; }
 
         /// <summary>
         /// 分割选项-头饰
         /// </summary>
-        [JsonProperty("Headdress")]
+        [Newtonsoft.Json.JsonProperty("Headdress")]
         public bool? Headdress{ get; set; }
 
         /// <summary>
         /// 分割选项-耳环
         /// </summary>
-        [JsonProperty("Earrings")]
+        [Newtonsoft.Json.JsonProperty("Earrings")]
         public bool? Earrings{ get; set; }
 
         /// <summary>
         /// 分割选项-项链
         /// </summary>
-        [JsonProperty("Necklace")]
+        [Newtonsoft.Json.JsonProperty("Necklace")]
         public bool? Necklace{ get; set; }
 
         /// <summary>
         /// 分割选项-随身物品（ 例如伞、包、手机等。 ）
         /// </summary>
-        [JsonProperty("Belongings")]
+        [Newtonsoft.Json.JsonProperty("Belongings")]
         public bool? Belongings{ get; set; }
 
 

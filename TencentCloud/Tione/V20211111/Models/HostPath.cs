@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostPath : AbstractModel
+    public class HostPath : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要挂载的主机路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
 

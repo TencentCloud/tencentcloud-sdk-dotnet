@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MiniAppCreateFlowPageOption : AbstractModel
+    public class MiniAppCreateFlowPageOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发起后隐藏签署码
         /// </summary>
-        [JsonProperty("HideSignCodeAfterStart")]
+        [Newtonsoft.Json.JsonProperty("HideSignCodeAfterStart")]
         public bool? HideSignCodeAfterStart{ get; set; }
 
 

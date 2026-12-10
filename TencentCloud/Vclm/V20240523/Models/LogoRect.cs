@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogoRect : AbstractModel
+    public class LogoRect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>水印图框X坐标值。当值大于0时，坐标轴原点位于原图左侧，方向指右；当值小于0时，坐标轴原点位于原图右侧，方向指左。</p>
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public long? X{ get; set; }
 
         /// <summary>
         /// <p>水印图框Y坐标值。当值大于0时，坐标轴原点位于原图上侧，方向指下；当值小于0时，坐标轴原点位于原图下侧，方向指上。</p>
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public long? Y{ get; set; }
 
         /// <summary>
         /// <p>水印图框宽度。<br>单位：px</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>水印图框高度。<br>单位：px</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

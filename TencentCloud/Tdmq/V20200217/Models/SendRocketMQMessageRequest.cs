@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendRocketMQMessageRequest : AbstractModel
+    public class SendRocketMQMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// topic名称
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 信息内容
         /// </summary>
-        [JsonProperty("MsgBody")]
+        [Newtonsoft.Json.JsonProperty("MsgBody")]
         public string MsgBody{ get; set; }
 
         /// <summary>
         /// 消息key信息
         /// </summary>
-        [JsonProperty("MsgKey")]
+        [Newtonsoft.Json.JsonProperty("MsgKey")]
         public string MsgKey{ get; set; }
 
         /// <summary>
         /// 消息tag信息
         /// </summary>
-        [JsonProperty("MsgTag")]
+        [Newtonsoft.Json.JsonProperty("MsgTag")]
         public string MsgTag{ get; set; }
 
 

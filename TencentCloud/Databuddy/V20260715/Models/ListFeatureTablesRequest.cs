@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListFeatureTablesRequest : AbstractModel
+    public class ListFeatureTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>关键字</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>Catalog目录列表</p>
         /// </summary>
-        [JsonProperty("CatalogNames")]
+        [Newtonsoft.Json.JsonProperty("CatalogNames")]
         public string[] CatalogNames{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>我负责的</p>
         /// </summary>
-        [JsonProperty("OwnerMe")]
+        [Newtonsoft.Json.JsonProperty("OwnerMe")]
         public bool? OwnerMe{ get; set; }
 
         /// <summary>
         /// <p>最大结果条数，可选，取值1～50</p>
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public long? MaxResults{ get; set; }
 
         /// <summary>
         /// <p>分页token信息(base64编码)，可选</p>
         /// </summary>
-        [JsonProperty("PageToken")]
+        [Newtonsoft.Json.JsonProperty("PageToken")]
         public string PageToken{ get; set; }
 
         /// <summary>
         /// <p>排序，Name(CreateTime/ModifiedTime), Direction(Desc/Asc)</p>
         /// </summary>
-        [JsonProperty("OrderBys")]
+        [Newtonsoft.Json.JsonProperty("OrderBys")]
         public OrderBy[] OrderBys{ get; set; }
 
 

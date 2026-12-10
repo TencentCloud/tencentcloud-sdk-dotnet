@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyL4ProxyRequest : AbstractModel
+    public class ModifyL4ProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 应用 ID。
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li> 
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public string Ipv6{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li> 
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("AccelerateMainland")]
+        [Newtonsoft.Json.JsonProperty("AccelerateMainland")]
         public string AccelerateMainland{ get; set; }
 
 

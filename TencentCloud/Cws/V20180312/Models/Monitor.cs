@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Monitor : AbstractModel
+    public class Monitor : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监控任务ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 监控名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 监测状态：1-监测中；2-暂停监测。
         /// </summary>
-        [JsonProperty("MonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("MonitorStatus")]
         public ulong? MonitorStatus{ get; set; }
 
         /// <summary>
         /// 监测模式，normal-正常扫描；deep-深度扫描。
         /// </summary>
-        [JsonProperty("ScannerType")]
+        [Newtonsoft.Json.JsonProperty("ScannerType")]
         public string ScannerType{ get; set; }
 
         /// <summary>
         /// 扫描周期，单位小时，每X小时执行一次。
         /// </summary>
-        [JsonProperty("Crontab")]
+        [Newtonsoft.Json.JsonProperty("Crontab")]
         public ulong? Crontab{ get; set; }
 
         /// <summary>
         /// 指定扫描类型，3位数每位依次表示：扫描Web漏洞、扫描系统漏洞、扫描系统端口。
         /// </summary>
-        [JsonProperty("IncludedVulsTypes")]
+        [Newtonsoft.Json.JsonProperty("IncludedVulsTypes")]
         public string IncludedVulsTypes{ get; set; }
 
         /// <summary>
         /// 速率限制，每秒发送X个HTTP请求。
         /// </summary>
-        [JsonProperty("RateLimit")]
+        [Newtonsoft.Json.JsonProperty("RateLimit")]
         public ulong? RateLimit{ get; set; }
 
         /// <summary>
         /// 首次扫描开始时间。
         /// </summary>
-        [JsonProperty("FirstScanStartTime")]
+        [Newtonsoft.Json.JsonProperty("FirstScanStartTime")]
         public string FirstScanStartTime{ get; set; }
 
         /// <summary>
         /// 扫描状态：0-待扫描（无任何扫描结果）；1-扫描中（正在进行扫描）；2-已扫描（有扫描结果且不正在扫描）；3-扫描完成待同步结果。
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public ulong? ScanStatus{ get; set; }
 
         /// <summary>
         /// 上一次扫描完成时间。
         /// </summary>
-        [JsonProperty("LastScanFinishTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanFinishTime")]
         public string LastScanFinishTime{ get; set; }
 
         /// <summary>
         /// 当前扫描开始时间，如扫描完成则为上一次扫描的开始时间。
         /// </summary>
-        [JsonProperty("CurrentScanStartTime")]
+        [Newtonsoft.Json.JsonProperty("CurrentScanStartTime")]
         public string CurrentScanStartTime{ get; set; }
 
         /// <summary>
         /// CreatedAt。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// UpdatedAt。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 云用户appid。
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// 扫描状态：0-待检测；1-检测完成
         /// </summary>
-        [JsonProperty("ContentScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ContentScanStatus")]
         public ulong? ContentScanStatus{ get; set; }
 
 

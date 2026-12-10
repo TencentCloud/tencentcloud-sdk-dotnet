@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SgRuleResp : AbstractModel
+    public class SgRuleResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则Id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 优先级
         /// </summary>
-        [JsonProperty("Sequence")]
+        [Newtonsoft.Json.JsonProperty("Sequence")]
         public long? Sequence{ get; set; }
 
         /// <summary>
         /// 区域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// ip类型
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
         /// <summary>
         /// 源内容
         /// </summary>
-        [JsonProperty("SrcContent")]
+        [Newtonsoft.Json.JsonProperty("SrcContent")]
         public string SrcContent{ get; set; }
 
         /// <summary>
         /// 源类型
         /// </summary>
-        [JsonProperty("SrcType")]
+        [Newtonsoft.Json.JsonProperty("SrcType")]
         public string SrcType{ get; set; }
 
         /// <summary>
         /// 目的内容
         /// </summary>
-        [JsonProperty("DstContent")]
+        [Newtonsoft.Json.JsonProperty("DstContent")]
         public string DstContent{ get; set; }
 
         /// <summary>
         /// 目的类型
         /// </summary>
-        [JsonProperty("DstType")]
+        [Newtonsoft.Json.JsonProperty("DstType")]
         public string DstType{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 协议端口参数模板
         /// </summary>
-        [JsonProperty("ProtocolPortType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolPortType")]
         public long? ProtocolPortType{ get; set; }
 
         /// <summary>
         /// 协议端口参数模板id
         /// </summary>
-        [JsonProperty("ServiceTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateId")]
         public string ServiceTemplateId{ get; set; }
 
         /// <summary>
         /// 端口段,支持单端口,多端口和端口段
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public string DstPort{ get; set; }
 
         /// <summary>
         /// 策略，1阻断，2放行
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// 规则来源，0为用户控制台添加
         /// </summary>
-        [JsonProperty("RuleSource")]
+        [Newtonsoft.Json.JsonProperty("RuleSource")]
         public string RuleSource{ get; set; }
 
         /// <summary>
         /// 生效范围,字节位,1:SG 企业安全组,2:LH 轻量服务器
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
 

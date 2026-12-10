@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaDiscoveryCOSTaskResultDetail : AbstractModel
+    public class DspaDiscoveryCOSTaskResultDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 扫描File结果详情ID
         /// </summary>
-        [JsonProperty("FileResultId")]
+        [Newtonsoft.Json.JsonProperty("FileResultId")]
         public long? FileResultId{ get; set; }
 
         /// <summary>
         /// 所属桶名
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// 所属文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 敏感数据分类ID
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public long? CategoryId{ get; set; }
 
         /// <summary>
         /// 敏感数据分类名称
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// 敏感数据分级ID
         /// </summary>
-        [JsonProperty("LevelId")]
+        [Newtonsoft.Json.JsonProperty("LevelId")]
         public long? LevelId{ get; set; }
 
         /// <summary>
         /// 敏感数据分级名称
         /// </summary>
-        [JsonProperty("LevelName")]
+        [Newtonsoft.Json.JsonProperty("LevelName")]
         public string LevelName{ get; set; }
 
         /// <summary>
         /// KMS加密，true or false
         /// </summary>
-        [JsonProperty("KMSEncrypted")]
+        [Newtonsoft.Json.JsonProperty("KMSEncrypted")]
         public bool? KMSEncrypted{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// 敏感数据分级分数
         /// </summary>
-        [JsonProperty("LevelRiskScore")]
+        [Newtonsoft.Json.JsonProperty("LevelRiskScore")]
         public long? LevelRiskScore{ get; set; }
 
         /// <summary>
         /// 文件大小，单位为KB
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// 文件类型，如csv，txt
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 敏感数据出现次数
         /// </summary>
-        [JsonProperty("SensitiveDataCount")]
+        [Newtonsoft.Json.JsonProperty("SensitiveDataCount")]
         public long? SensitiveDataCount{ get; set; }
 
         /// <summary>
         /// 分类树路径
         /// </summary>
-        [JsonProperty("CategoryFullPath")]
+        [Newtonsoft.Json.JsonProperty("CategoryFullPath")]
         public string[] CategoryFullPath{ get; set; }
 
         /// <summary>
         /// 分类树路径
         /// </summary>
-        [JsonProperty("CategoryArr")]
+        [Newtonsoft.Json.JsonProperty("CategoryArr")]
         public string[] CategoryArr{ get; set; }
 
         /// <summary>
         /// 合规组ID
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public long? ComplianceId{ get; set; }
 
         /// <summary>
         /// 结果id
         /// </summary>
-        [JsonProperty("ResultId")]
+        [Newtonsoft.Json.JsonProperty("ResultId")]
         public long? ResultId{ get; set; }
 
 

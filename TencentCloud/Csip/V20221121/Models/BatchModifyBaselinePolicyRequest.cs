@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchModifyBaselinePolicyRequest : AbstractModel
+    public class BatchModifyBaselinePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待修改的基线策略 ID 列表，不可为空且元素不可为 0。</p>
         /// </summary>
-        [JsonProperty("PolicyIDList")]
+        [Newtonsoft.Json.JsonProperty("PolicyIDList")]
         public ulong?[] PolicyIDList{ get; set; }
 
         /// <summary>
         /// <p>周期扫描配置；不修改时可省略。Enable=1 时必须同时传 IntervalType 与 IntervalValueList。</p>
         /// </summary>
-        [JsonProperty("CycleScanConf")]
+        [Newtonsoft.Json.JsonProperty("CycleScanConf")]
         public CycleScanConf CycleScanConf{ get; set; }
 
         /// <summary>
         /// <p>新增内置检测项自动同步开关。true 自动加入，false 不加入。</p>
         /// </summary>
-        [JsonProperty("AutoSyncItem")]
+        [Newtonsoft.Json.JsonProperty("AutoSyncItem")]
         public bool? AutoSyncItem{ get; set; }
 
         /// <summary>
         /// <p>分类 / 子分类 / 检测项命中配置；不修改时可省略。</p>
         /// </summary>
-        [JsonProperty("CategoryConf")]
+        [Newtonsoft.Json.JsonProperty("CategoryConf")]
         public BaselinePolicySystemCategoryConf[] CategoryConf{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>自定义检测项取值配置列表；不修改时可省略。每个元素 RuleID 与 CustomItemID 不能同时为 0。</p>
         /// </summary>
-        [JsonProperty("CustomItemConf")]
+        [Newtonsoft.Json.JsonProperty("CustomItemConf")]
         public BaselineCustomItemConf[] CustomItemConf{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NoticeReceiver : AbstractModel
+    public class NoticeReceiver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - Group - 用户组ID
         /// 暂不支持其余接收者类型。
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 当ReceiverType为Uin时，ReceiverIds的值为用户uid。[子用户信息查询](https://cloud.tencent.com/document/api/598/53486)
         /// 当ReceiverType为Group时，ReceiverIds的值为用户组id。[CAM用户组](https://cloud.tencent.com/document/product/598/34589)
         /// </summary>
-        [JsonProperty("ReceiverIds")]
+        [Newtonsoft.Json.JsonProperty("ReceiverIds")]
         public long?[] ReceiverIds{ get; set; }
 
         /// <summary>
@@ -48,25 +46,25 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - WeChat - 微信
         /// - Phone - 电话
         /// </summary>
-        [JsonProperty("ReceiverChannels")]
+        [Newtonsoft.Json.JsonProperty("ReceiverChannels")]
         public string[] ReceiverChannels{ get; set; }
 
         /// <summary>
         /// 通知内容模板ID，使用Default-zh引用默认模板（中文），使用Default-en引用DefaultTemplate(English)。-通过[获取通知内容模板](https://cloud.tencent.com/document/product/614/111714)获取通知内容模板ID
         /// </summary>
-        [JsonProperty("NoticeContentId")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentId")]
         public string NoticeContentId{ get; set; }
 
         /// <summary>
         /// 允许接收信息的开始时间。格式：`15:04:05`。必填
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 允许接收信息的结束时间。格式：`15:04:05`。必填
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 入参时无效。
         /// - 出参时有效。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
 

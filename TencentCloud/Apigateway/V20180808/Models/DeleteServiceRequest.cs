@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteServiceRequest : AbstractModel
+    public class DeleteServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待删除服务的唯一 ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 跳过删除前置条件校验（仅支持独享实例上的服务）
         /// </summary>
-        [JsonProperty("SkipVerification")]
+        [Newtonsoft.Json.JsonProperty("SkipVerification")]
         public long? SkipVerification{ get; set; }
 
 

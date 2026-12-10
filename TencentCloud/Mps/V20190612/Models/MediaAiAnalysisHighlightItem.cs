@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAiAnalysisHighlightItem : AbstractModel
+    public class MediaAiAnalysisHighlightItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 智能精彩集锦地址。
         /// </summary>
-        [JsonProperty("HighlightPath")]
+        [Newtonsoft.Json.JsonProperty("HighlightPath")]
         public string HighlightPath{ get; set; }
 
         /// <summary>
         /// 智能精彩集锦封面地址。
         /// </summary>
-        [JsonProperty("CovImgPath")]
+        [Newtonsoft.Json.JsonProperty("CovImgPath")]
         public string CovImgPath{ get; set; }
 
         /// <summary>
         /// 智能精彩集锦的可信度，取值范围是 0 到 100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// 智能精彩集锦持续时间。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// 智能精彩集锦子片段列表。
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public HighlightSegmentItem[] SegmentSet{ get; set; }
 
         /// <summary>
         /// 智能精彩集锦地址。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HighlightUrl")]
+        [Newtonsoft.Json.JsonProperty("HighlightUrl")]
         public string HighlightUrl{ get; set; }
 
         /// <summary>
         /// 智能精彩集锦封面地址。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CovImgUrl")]
+        [Newtonsoft.Json.JsonProperty("CovImgUrl")]
         public string CovImgUrl{ get; set; }
 
 

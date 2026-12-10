@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryMigrationCheckProcessRequest : AbstractModel
+    public class QueryMigrationCheckProcessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 迁移任务ID
         /// </summary>
-        [JsonProperty("MigrateId")]
+        [Newtonsoft.Json.JsonProperty("MigrateId")]
         public long? MigrateId{ get; set; }
 
 

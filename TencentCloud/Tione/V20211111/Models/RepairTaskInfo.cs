@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RepairTaskInfo : AbstractModel
+    public class RepairTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>维修任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务类型ID<br>// - <code>101</code>：实例运行隐患<br>    // - <code>102</code>：实例运行异常<br>    // - <code>103</code>：实例硬盘异常<br>    // - <code>104</code>：实例网络连接异常<br>    // - <code>105</code>：实例运行预警<br>    // - <code>106</code>：实例硬盘预警<br>    // - <code>107</code>：实例维护升级</p>
         /// </summary>
-        [JsonProperty("TaskTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeId")]
         public ulong? TaskTypeId{ get; set; }
 
         /// <summary>
         /// <p>任务类型中文名</p>
         /// </summary>
-        [JsonProperty("TaskTypeName")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeName")]
         public string TaskTypeName{ get; set; }
 
         /// <summary>
         /// <p>任务创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>任务详情</p>
         /// </summary>
-        [JsonProperty("TaskDetail")]
+        [Newtonsoft.Json.JsonProperty("TaskDetail")]
         public string TaskDetail{ get; set; }
 
         /// <summary>
         /// <p>产品类型，支持取值：<br>    //<br>    // - <code>CVM</code>：云服务器<br>    // - <code>CDH</code>：专用宿主机<br>    // - <code>CPM2.0</code>：裸金属云服务器</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowGroupUrlInfo : AbstractModel
+    public class FlowGroupUrlInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同组子合同和签署方的信息，用于补充动态签署人。
         /// </summary>
-        [JsonProperty("FlowGroupApproverInfos")]
+        [Newtonsoft.Json.JsonProperty("FlowGroupApproverInfos")]
         public FlowGroupApproverInfo[] FlowGroupApproverInfos{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIdentifyComplianceRuleRelation : AbstractModel
+    public class DspmIdentifyComplianceRuleRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据项ID</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// <p>数据项名称</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>级别ID</p>
         /// </summary>
-        [JsonProperty("LevelId")]
+        [Newtonsoft.Json.JsonProperty("LevelId")]
         public ulong? LevelId{ get; set; }
 
         /// <summary>
         /// <p>级别名称</p>
         /// </summary>
-        [JsonProperty("LevelName")]
+        [Newtonsoft.Json.JsonProperty("LevelName")]
         public string LevelName{ get; set; }
 
         /// <summary>
         /// <p>级别程度</p><p>单位：分数</p>
         /// </summary>
-        [JsonProperty("LevelScore")]
+        [Newtonsoft.Json.JsonProperty("LevelScore")]
         public ulong? LevelScore{ get; set; }
 
         /// <summary>
         /// <p>结构化规则状态</p><p>枚举值：</p><ul><li>0： 未配置</li><li>1： 已配置</li></ul>
         /// </summary>
-        [JsonProperty("StructuredStatus")]
+        [Newtonsoft.Json.JsonProperty("StructuredStatus")]
         public ulong? StructuredStatus{ get; set; }
 
         /// <summary>
         /// <p>非结构化规则状态</p><p>枚举值：</p><ul><li>0： 未配置</li><li>1： 已配置</li></ul>
         /// </summary>
-        [JsonProperty("UnStructuredStatus")]
+        [Newtonsoft.Json.JsonProperty("UnStructuredStatus")]
         public ulong? UnStructuredStatus{ get; set; }
 
         /// <summary>
         /// <p>数据项开启状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 已开启</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

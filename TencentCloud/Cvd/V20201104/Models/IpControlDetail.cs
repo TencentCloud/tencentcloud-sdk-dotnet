@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpControlDetail : AbstractModel
+    public class IpControlDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配置的IP。支持单IP和CIDR，暂不支持IP范围</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>IP的描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

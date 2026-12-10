@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySLInstanceRequest : AbstractModel
+    public class ModifySLInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例唯一标识符（字符串表示）。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>需要变更的区域名称。</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>该区域变配后的目标节点数量，所有区域节点总数应大于等于3，小于等于50。</p>
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public long? NodeNum{ get; set; }
 
         /// <summary>
         /// <p>唯一随机标识，时效性为5分钟，需要调用者指定 防止客户端重复创建资源，例如 a9a90aa6-<strong><strong>-</strong></strong>-****-fae360632808</p>
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// <p>存储空间大小，需要是100的倍数，且不允许比当前存储空间小（只允许扩容）</p><p>单位：GB</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
 

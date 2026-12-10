@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteJobConfigsRequest : AbstractModel
+    public class DeleteJobConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业ID</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>作业配置版本数组</p>
         /// </summary>
-        [JsonProperty("JobConfigVersions")]
+        [Newtonsoft.Json.JsonProperty("JobConfigVersions")]
         public long?[] JobConfigVersions{ get; set; }
 
         /// <summary>
         /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// <p>配置更新范围 0=全量(默认) 1=仅开发 2=仅运维</p><p>取值范围：[0, 2]</p>
         /// </summary>
-        [JsonProperty("ConfigScope")]
+        [Newtonsoft.Json.JsonProperty("ConfigScope")]
         public long? ConfigScope{ get; set; }
 
 

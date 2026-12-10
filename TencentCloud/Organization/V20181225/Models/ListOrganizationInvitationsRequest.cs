@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Organization.V20181225.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListOrganizationInvitationsRequest : AbstractModel
+    public class ListOrganizationInvitationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否被邀请。1：被邀请，0：发出的邀请
         /// </summary>
-        [JsonProperty("Invited")]
+        [Newtonsoft.Json.JsonProperty("Invited")]
         public ulong? Invited{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 限制数目
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

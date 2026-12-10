@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePendingRiskInfoRequest : AbstractModel
+    public class DescribePendingRiskInfoRequest : TencentCloud.Common.AbstractModel
     {
         
 

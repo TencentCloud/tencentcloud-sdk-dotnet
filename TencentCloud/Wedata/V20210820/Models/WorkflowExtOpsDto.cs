@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowExtOpsDto : AbstractModel
+    public class WorkflowExtOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务数量count</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskCount")]
+        [Newtonsoft.Json.JsonProperty("TaskCount")]
         public ulong? TaskCount{ get; set; }
 
         /// <summary>
         /// <p>文件名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
         /// <summary>
         /// <p>工作流id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkFlowId")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowId")]
         public string WorkFlowId{ get; set; }
 
         /// <summary>
         /// <p>责任人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// <p>责任人userId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerId")]
+        [Newtonsoft.Json.JsonProperty("OwnerId")]
         public string OwnerId{ get; set; }
 
         /// <summary>
         /// <p>项目id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>项目标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("ProjectIdent")]
         public string ProjectIdent{ get; set; }
 
         /// <summary>
         /// <p>项目名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// <p>工作流描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkFlowDesc")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowDesc")]
         public string WorkFlowDesc{ get; set; }
 
         /// <summary>
         /// <p>工作流名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkFlowName")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowName")]
         public string WorkFlowName{ get; set; }
 
         /// <summary>
         /// <p>工作流文件id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// <p>工作流状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>工作流创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>最近更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>最近更新人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyUser")]
+        [Newtonsoft.Json.JsonProperty("ModifyUser")]
         public string ModifyUser{ get; set; }
 
         /// <summary>
         /// <p>工作流类型，周期cycle，手动manual</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowType")]
+        [Newtonsoft.Json.JsonProperty("WorkflowType")]
         public string WorkflowType{ get; set; }
 
         /// <summary>
         /// <p>bundle客户端绑定唯一id</p>
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// <p>bundle客户端扩展信息，json格式</p>
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
         /// <summary>
         /// <p>引用该手动工作流的嵌套工作流任务ID列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NestedBySpTaskIds")]
+        [Newtonsoft.Json.JsonProperty("NestedBySpTaskIds")]
         public string[] NestedBySpTaskIds{ get; set; }
 
         /// <summary>
         /// <p>权限</p><p>枚举值：</p><ul><li>CAN_MANAGE： 可管理</li><li>CAN_VIEW： 可见</li><li>NO_PERMISSION： 无权限</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public string Privilege{ get; set; }
 
 

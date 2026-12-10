@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageOutputStatisticsRequest : AbstractModel
+    public class DescribeStreamPackageOutputStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>查询起始时间，RFC3339 格式，如 2026-08-24T00:00:00+08:00</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>查询结束时间，RFC3339 格式，如 2026-08-24T00:00:00+08:00；必须晚于 StartTime</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>频道ID列表，不传则查全部频道</p>
         /// </summary>
-        [JsonProperty("ChannelIds")]
+        [Newtonsoft.Json.JsonProperty("ChannelIds")]
         public string[] ChannelIds{ get; set; }
 
         /// <summary>
         /// <p>频道类型过滤，枚举值：LiveChannel</p>
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public string[] Types{ get; set; }
 
         /// <summary>
         /// <p>维度，false(默认): summary 汇总模式；true: detail 明细模式（按时间拆分），当为false时粒度不生效</p>
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public bool? Dimension{ get; set; }
 
         /// <summary>
         /// <p>时间粒度（分钟），支持5（默认）/ 60 / 1440</p>
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public long? Granularity{ get; set; }
 
 

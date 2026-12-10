@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElementImageList : AbstractModel
+    public class ElementImageList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主体参考图</p>
         /// </summary>
-        [JsonProperty("ReferImages")]
+        [Newtonsoft.Json.JsonProperty("ReferImages")]
         public ReferImageItem[] ReferImages{ get; set; }
 
         /// <summary>
         /// <p>主体主图</p>
         /// </summary>
-        [JsonProperty("FrontalImage")]
+        [Newtonsoft.Json.JsonProperty("FrontalImage")]
         public string FrontalImage{ get; set; }
 
 

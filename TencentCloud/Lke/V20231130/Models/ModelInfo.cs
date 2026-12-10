@@ -17,179 +17,177 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelInfo : AbstractModel
+    public class ModelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>模型描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelDesc")]
+        [Newtonsoft.Json.JsonProperty("ModelDesc")]
         public string ModelDesc{ get; set; }
 
         /// <summary>
         /// <p>模型名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// <p>资源状态 1：资源可用；2：资源已用尽</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public ulong? ResourceStatus{ get; set; }
 
         /// <summary>
         /// <p>提示词内容字符限制</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PromptWordsLimit")]
+        [Newtonsoft.Json.JsonProperty("PromptWordsLimit")]
         public string PromptWordsLimit{ get; set; }
 
         /// <summary>
         /// <p>通过核心采样控制内容生成的多样性，较高的Top P值会导致生成更多样的内容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopP")]
+        [Newtonsoft.Json.JsonProperty("TopP")]
         public ModelParameter TopP{ get; set; }
 
         /// <summary>
         /// <p>温度控制随机性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Temperature")]
+        [Newtonsoft.Json.JsonProperty("Temperature")]
         public ModelParameter Temperature{ get; set; }
 
         /// <summary>
         /// <p>最多能生成的token数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxTokens")]
+        [Newtonsoft.Json.JsonProperty("MaxTokens")]
         public ModelParameter MaxTokens{ get; set; }
 
         /// <summary>
         /// <p>模型来源 Hunyuan：腾讯混元大模型,Industry：腾讯云行业大模型,Experience：新模型体验,Custom自定义模型</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>模型图标</p>
         /// </summary>
-        [JsonProperty("Icon")]
+        [Newtonsoft.Json.JsonProperty("Icon")]
         public string Icon{ get; set; }
 
         /// <summary>
         /// <p>是否免费</p>
         /// </summary>
-        [JsonProperty("IsFree")]
+        [Newtonsoft.Json.JsonProperty("IsFree")]
         public bool? IsFree{ get; set; }
 
         /// <summary>
         /// <p>模型对话框可输入的上限</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputLenLimit")]
+        [Newtonsoft.Json.JsonProperty("InputLenLimit")]
         public ulong? InputLenLimit{ get; set; }
 
         /// <summary>
         /// <p>支持工作流的类型 0:模型不支持; 1: 模型支持工作流； 2： 模型支持效果不佳；</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportWorkflowStatus")]
+        [Newtonsoft.Json.JsonProperty("SupportWorkflowStatus")]
         public ulong? SupportWorkflowStatus{ get; set; }
 
         /// <summary>
         /// <p>模型类别 generate：生成模型，thought：思考模型</p>
         /// </summary>
-        [JsonProperty("ModelCategory")]
+        [Newtonsoft.Json.JsonProperty("ModelCategory")]
         public string ModelCategory{ get; set; }
 
         /// <summary>
         /// <p>是否默认模型</p>
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// <p>角色提示词输入长度限制</p>
         /// </summary>
-        [JsonProperty("RoleLenLimit")]
+        [Newtonsoft.Json.JsonProperty("RoleLenLimit")]
         public ulong? RoleLenLimit{ get; set; }
 
         /// <summary>
         /// <p>是否专属并发模型</p>
         /// </summary>
-        [JsonProperty("IsExclusive")]
+        [Newtonsoft.Json.JsonProperty("IsExclusive")]
         public bool? IsExclusive{ get; set; }
 
         /// <summary>
         /// <p>模型支持智能通话效果</p><p>枚举值：</p><ul><li>0： 模型不支持</li><li>1： 模型支持ai通话</li><li>2： 模型ai通话支持效果不佳</li></ul>
         /// </summary>
-        [JsonProperty("SupportAiCallStatus")]
+        [Newtonsoft.Json.JsonProperty("SupportAiCallStatus")]
         public ulong? SupportAiCallStatus{ get; set; }
 
         /// <summary>
         /// <p>专属并发数</p>
         /// </summary>
-        [JsonProperty("Concurrency")]
+        [Newtonsoft.Json.JsonProperty("Concurrency")]
         public ulong? Concurrency{ get; set; }
 
         /// <summary>
         /// <p>模型标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelTags")]
+        [Newtonsoft.Json.JsonProperty("ModelTags")]
         public string[] ModelTags{ get; set; }
 
         /// <summary>
         /// <p>模型超参定义</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelParams")]
+        [Newtonsoft.Json.JsonProperty("ModelParams")]
         public ModelParameter[] ModelParams{ get; set; }
 
         /// <summary>
         /// <p>提供商名称</p>
         /// </summary>
-        [JsonProperty("ProviderName")]
+        [Newtonsoft.Json.JsonProperty("ProviderName")]
         public string ProviderName{ get; set; }
 
         /// <summary>
         /// <p>提供商别名</p>
         /// </summary>
-        [JsonProperty("ProviderAliasName")]
+        [Newtonsoft.Json.JsonProperty("ProviderAliasName")]
         public string ProviderAliasName{ get; set; }
 
         /// <summary>
         /// <p>提供商类型 Self:提供商，Custom：自定义模型提供商，Third：第三方模型提供商</p>
         /// </summary>
-        [JsonProperty("ProviderType")]
+        [Newtonsoft.Json.JsonProperty("ProviderType")]
         public string ProviderType{ get; set; }
 
         /// <summary>
         /// <p>是否关闭模型超参</p>
         /// </summary>
-        [JsonProperty("IsCloseModelParams")]
+        [Newtonsoft.Json.JsonProperty("IsCloseModelParams")]
         public bool? IsCloseModelParams{ get; set; }
 
         /// <summary>
         /// <p>是否支持深度思考</p>
         /// </summary>
-        [JsonProperty("IsDeepThinking")]
+        [Newtonsoft.Json.JsonProperty("IsDeepThinking")]
         public bool? IsDeepThinking{ get; set; }
 
 

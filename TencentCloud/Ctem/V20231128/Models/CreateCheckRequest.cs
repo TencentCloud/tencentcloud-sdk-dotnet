@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCheckRequest : AbstractModel
+    public class CreateCheckRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>漏洞情报ID</p>
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public string VulId{ get; set; }
 
         /// <summary>
         /// <p>企业ID</p>
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public long? CustomerId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NonTaxItem : AbstractModel
+    public class NonTaxItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目编码
         /// </summary>
-        [JsonProperty("ItemID")]
+        [Newtonsoft.Json.JsonProperty("ItemID")]
         public string ItemID{ get; set; }
 
         /// <summary>
         /// 项目名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 数量
         /// </summary>
-        [JsonProperty("Quantity")]
+        [Newtonsoft.Json.JsonProperty("Quantity")]
         public string Quantity{ get; set; }
 
         /// <summary>
         /// 标准
         /// </summary>
-        [JsonProperty("Standard")]
+        [Newtonsoft.Json.JsonProperty("Standard")]
         public string Standard{ get; set; }
 
         /// <summary>
         /// 金额
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
 

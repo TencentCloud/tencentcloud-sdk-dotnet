@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentToolOutputParameter : AbstractModel
+    public class AgentToolOutputParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>参数名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>变量描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>参数类型</p><p>枚举值：</p><ul><li>0： STRING</li><li>1： INT</li><li>2： FLOAT</li><li>3： BOOL</li><li>4： OBJECT</li><li>5： ARRAY_STRING</li><li>6： ARRAY_INT</li><li>7： ARRAY_FLOAT</li><li>8： ARRAY_BOOL</li><li>9： ARRAY_OBJECT</li><li>20： ARRAY_ARRAY</li><li>99： NULL</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>子参数，仅 OBJECT 或 ARRAY_OBJECT 类型时使用</p>
         /// </summary>
-        [JsonProperty("SubParameterList")]
+        [Newtonsoft.Json.JsonProperty("SubParameterList")]
         public AgentToolOutputParameter[] SubParameterList{ get; set; }
 
         /// <summary>
         /// <p>解析方式</p>
         /// </summary>
-        [JsonProperty("RenderMode")]
+        [Newtonsoft.Json.JsonProperty("RenderMode")]
         public long? RenderMode{ get; set; }
 
 

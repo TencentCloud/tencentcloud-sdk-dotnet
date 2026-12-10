@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileBackupOverview : AbstractModel
+    public class FileBackupOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份点总数</p>
         /// </summary>
-        [JsonProperty("BackupCount")]
+        [Newtonsoft.Json.JsonProperty("BackupCount")]
         public long? BackupCount{ get; set; }
 
         /// <summary>
         /// <p>创建中数量</p>
         /// </summary>
-        [JsonProperty("CreatingBackupCount")]
+        [Newtonsoft.Json.JsonProperty("CreatingBackupCount")]
         public long? CreatingBackupCount{ get; set; }
 
         /// <summary>
         /// <p>失败数量</p>
         /// </summary>
-        [JsonProperty("FailedBackupCount")]
+        [Newtonsoft.Json.JsonProperty("FailedBackupCount")]
         public long? FailedBackupCount{ get; set; }
 
         /// <summary>
         /// <p>已完成数量</p>
         /// </summary>
-        [JsonProperty("SuccessBackupCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessBackupCount")]
         public long? SuccessBackupCount{ get; set; }
 
         /// <summary>
         /// <p>恢复中的总数量</p>
         /// </summary>
-        [JsonProperty("RestoringBackupCount")]
+        [Newtonsoft.Json.JsonProperty("RestoringBackupCount")]
         public long? RestoringBackupCount{ get; set; }
 
         /// <summary>
         /// <p>备份总容量</p>
         /// </summary>
-        [JsonProperty("BackupSizeMb")]
+        [Newtonsoft.Json.JsonProperty("BackupSizeMb")]
         public long? BackupSizeMb{ get; set; }
 
         /// <summary>
         /// <p>受保护资源数</p>
         /// </summary>
-        [JsonProperty("BackupResourceCount")]
+        [Newtonsoft.Json.JsonProperty("BackupResourceCount")]
         public long? BackupResourceCount{ get; set; }
 
 

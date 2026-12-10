@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionInfo : AbstractModel
+    public class RegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域标志，如 ap-guangzhou、ap-shanghai、ap-beijing。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 地域中文名，如华南地区（广州）、华东地区（上海）、华北地区（北京）。
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 地域数字 ID。
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// 地域简码，如 gz、sh、bj。
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// 地域英文名。
         /// </summary>
-        [JsonProperty("RegionNameEn")]
+        [Newtonsoft.Json.JsonProperty("RegionNameEn")]
         public string RegionNameEn{ get; set; }
 
 

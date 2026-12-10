@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowRef : AbstractModel
+    public class WorkflowRef : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务流ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 任务流名称
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// 任务流描述
         /// </summary>
-        [JsonProperty("WorkflowDesc")]
+        [Newtonsoft.Json.JsonProperty("WorkflowDesc")]
         public string WorkflowDesc{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("AppBizId")]
+        [Newtonsoft.Json.JsonProperty("AppBizId")]
         public string AppBizId{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
 

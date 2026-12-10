@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTriggerTaskRunBrief : AbstractModel
+    public class ListTriggerTaskRunBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务运行ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionId")]
         public string ExecutionId{ get; set; }
 
         /// <summary>
         /// 工作流ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 工作流运行ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowExecutionId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowExecutionId")]
         public string WorkflowExecutionId{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 触发类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// 等待时长，单位秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WaitTime")]
+        [Newtonsoft.Json.JsonProperty("WaitTime")]
         public string WaitTime{ get; set; }
 
         /// <summary>
         /// 运行账号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecuteUserUin")]
+        [Newtonsoft.Json.JsonProperty("ExecuteUserUin")]
         public string ExecuteUserUin{ get; set; }
 
         /// <summary>
         /// 计划调度时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScheduleTime")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTime")]
         public string ScheduleTime{ get; set; }
 
         /// <summary>
         /// 运行开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStartTime")]
         public string ExecutionStartTime{ get; set; }
 
         /// <summary>
         /// 运行结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionEndTime")]
         public string ExecutionEndTime{ get; set; }
 
         /// <summary>
         /// 运行时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionTime")]
         public string ExecutionTime{ get; set; }
 
         /// <summary>
         /// 系统自动重试次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetryTimes")]
+        [Newtonsoft.Json.JsonProperty("RetryTimes")]
         public long? RetryTimes{ get; set; }
 
         /// <summary>
         /// 错误码描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorCodeStr")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeStr")]
         public string ErrorCodeStr{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 工作流名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// 用户手动重跑次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RerunTimes")]
+        [Newtonsoft.Json.JsonProperty("RerunTimes")]
         public long? RerunTimes{ get; set; }
 
         /// <summary>
         /// 任务运行状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskExecutionState")]
+        [Newtonsoft.Json.JsonProperty("TaskExecutionState")]
         public string TaskExecutionState{ get; set; }
 
         /// <summary>
         /// 是否是最新一次运行
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsLatestExecution")]
+        [Newtonsoft.Json.JsonProperty("IsLatestExecution")]
         public bool? IsLatestExecution{ get; set; }
 
 

@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceNetworkInfo : AbstractModel
+    public class InstanceNetworkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例内外网ip相关信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AddressInfoSet")]
+        [Newtonsoft.Json.JsonProperty("AddressInfoSet")]
         public AddressInfo[] AddressInfoSet{ get; set; }
 
         /// <summary>
         /// 网卡ID。
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 网卡名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetworkInterfaceName")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceName")]
         public string NetworkInterfaceName{ get; set; }
 
         /// <summary>
         /// 主网卡属性。true为主网卡，false为辅助网卡。
         /// </summary>
-        [JsonProperty("Primary")]
+        [Newtonsoft.Json.JsonProperty("Primary")]
         public bool? Primary{ get; set; }
 
 

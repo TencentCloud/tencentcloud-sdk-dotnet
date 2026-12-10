@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopSandboxInstanceRequest : AbstractModel
+    public class StopSandboxInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 沙箱实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

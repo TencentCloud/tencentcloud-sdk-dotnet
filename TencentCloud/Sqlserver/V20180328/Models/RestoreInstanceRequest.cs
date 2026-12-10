@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreInstanceRequest : AbstractModel
+    public class RestoreInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，形如mssql-j8kv137v
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 备份文件ID，该ID可以通过DescribeBackups接口返回数据中的Id字段获得
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public long? BackupId{ get; set; }
 
         /// <summary>
         /// 备份恢复到的同一个APPID下的实例ID，不填则恢复到原实例ID
         /// </summary>
-        [JsonProperty("TargetInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceId")]
         public string TargetInstanceId{ get; set; }
 
         /// <summary>
         /// 按照ReNameRestoreDatabase中的库进行恢复，并重命名，不填则按照默认方式命名恢复的库，且恢复所有的库。
         /// </summary>
-        [JsonProperty("RenameRestore")]
+        [Newtonsoft.Json.JsonProperty("RenameRestore")]
         public RenameRestoreDatabase[] RenameRestore{ get; set; }
 
         /// <summary>
         /// 回档类型，0-覆盖方式；1-重命名方式，默认1
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 需要覆盖回档的数据库，只有覆盖回档时必填
         /// </summary>
-        [JsonProperty("DBList")]
+        [Newtonsoft.Json.JsonProperty("DBList")]
         public string[] DBList{ get; set; }
 
         /// <summary>
         /// 备份任务组ID，在单库备份文件模式下
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

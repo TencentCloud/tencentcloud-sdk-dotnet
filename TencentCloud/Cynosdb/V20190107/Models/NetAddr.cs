@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetAddr : AbstractModel
+    public class NetAddr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内网ip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 内网端口号
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// 外网域名
         /// </summary>
-        [JsonProperty("WanDomain")]
+        [Newtonsoft.Json.JsonProperty("WanDomain")]
         public string WanDomain{ get; set; }
 
         /// <summary>
         /// 外网端口号
         /// </summary>
-        [JsonProperty("WanPort")]
+        [Newtonsoft.Json.JsonProperty("WanPort")]
         public long? WanPort{ get; set; }
 
         /// <summary>
         /// 网络类型（ro-只读,rw/ha-读写）
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 外网IP
         /// </summary>
-        [JsonProperty("WanIP")]
+        [Newtonsoft.Json.JsonProperty("WanIP")]
         public string WanIP{ get; set; }
 
         /// <summary>
         /// 外网状态
         /// </summary>
-        [JsonProperty("WanStatus")]
+        [Newtonsoft.Json.JsonProperty("WanStatus")]
         public string WanStatus{ get; set; }
 
         /// <summary>
         /// 实例组ID
         /// </summary>
-        [JsonProperty("InstanceGroupId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupId")]
         public string InstanceGroupId{ get; set; }
 
 

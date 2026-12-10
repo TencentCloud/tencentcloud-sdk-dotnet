@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PartDetailPriceItem : AbstractModel
+    public class PartDetailPriceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型包括：节点->node、系统盘->rootDisk、云数据盘->dataDisk、metaDB
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 单价（原价）
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public float? Price{ get; set; }
 
         /// <summary>
         /// 单价（折扣价）
         /// </summary>
-        [JsonProperty("RealCost")]
+        [Newtonsoft.Json.JsonProperty("RealCost")]
         public float? RealCost{ get; set; }
 
         /// <summary>
         /// 总价（折扣价）
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public float? RealTotalCost{ get; set; }
 
         /// <summary>
         /// 折扣
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public float? Policy{ get; set; }
 
         /// <summary>
         /// 数量
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public long? GoodsNum{ get; set; }
 
 

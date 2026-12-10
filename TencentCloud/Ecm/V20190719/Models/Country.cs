@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Country : AbstractModel
+    public class Country : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 国家ID
         /// </summary>
-        [JsonProperty("CountryId")]
+        [Newtonsoft.Json.JsonProperty("CountryId")]
         public string CountryId{ get; set; }
 
         /// <summary>
         /// 国家名称
         /// </summary>
-        [JsonProperty("CountryName")]
+        [Newtonsoft.Json.JsonProperty("CountryName")]
         public string CountryName{ get; set; }
 
 

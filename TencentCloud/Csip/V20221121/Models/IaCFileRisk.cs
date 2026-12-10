@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IaCFileRisk : AbstractModel
+    public class IaCFileRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>风险等级(0:低危,1:中危,2:高危,3:严重)</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// <p>风险所在行数</p>
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public ulong? Line{ get; set; }
 
         /// <summary>
         /// <p>规则名称</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>问题描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>修复建议</p>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
 

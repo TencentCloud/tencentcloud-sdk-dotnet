@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Probe : AbstractModel
+    public class Probe : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Minimum consecutive failures for the probe to be considered failed after having succeeded.Defaults to 3. Minimum value is 1.
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailureThreshold")]
+        [Newtonsoft.Json.JsonProperty("FailureThreshold")]
         public long? FailureThreshold{ get; set; }
 
         /// <summary>
         /// Number of seconds after the container has started before liveness probes are initiated.
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InitialDelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("InitialDelaySeconds")]
         public long? InitialDelaySeconds{ get; set; }
 
         /// <summary>
         /// How often (in seconds) to perform the probe. Default to 10 seconds. Minimum value is 1.
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PeriodSeconds")]
+        [Newtonsoft.Json.JsonProperty("PeriodSeconds")]
         public long? PeriodSeconds{ get; set; }
 
         /// <summary>
         /// Minimum consecutive successes for the probe to be considered successful after having failed.Defaults to 1. Must be 1 for liveness. Minimum value is 1.
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessThreshold")]
+        [Newtonsoft.Json.JsonProperty("SuccessThreshold")]
         public long? SuccessThreshold{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// Defaults to 1 second. Minimum value is 1.
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeoutSeconds")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSeconds")]
         public long? TimeoutSeconds{ get; set; }
 
 

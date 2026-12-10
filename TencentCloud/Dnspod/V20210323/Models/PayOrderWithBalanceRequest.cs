@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PayOrderWithBalanceRequest : AbstractModel
+    public class PayOrderWithBalanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要支付的大订单号数组
         /// </summary>
-        [JsonProperty("BigDealIdList")]
+        [Newtonsoft.Json.JsonProperty("BigDealIdList")]
         public string[] BigDealIdList{ get; set; }
 
         /// <summary>
         /// 代金券ID数组。可以从控制台查到拥有的代金券
         /// </summary>
-        [JsonProperty("VoucherIdList")]
+        [Newtonsoft.Json.JsonProperty("VoucherIdList")]
         public string[] VoucherIdList{ get; set; }
 
 

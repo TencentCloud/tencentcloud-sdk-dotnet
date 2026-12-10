@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerMachineInfo : AbstractModel
+    public class ServerMachineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器唯一id
         /// </summary>
-        [JsonProperty("ServerUid")]
+        [Newtonsoft.Json.JsonProperty("ServerUid")]
         public string ServerUid{ get; set; }
 
         /// <summary>
         /// 机器类型
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
 

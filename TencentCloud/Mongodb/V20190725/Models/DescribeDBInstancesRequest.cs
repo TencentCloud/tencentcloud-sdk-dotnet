@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstancesRequest : AbstractModel
+    public class DescribeDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID 列表。请登录 [MongoDB 控制台](https://console.cloud.tencent.com/mongodb)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 3：只读实例。
         /// - -1：查询同时包括正式实例、只读实例与灾备实例。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 1：分片实例。
         /// - -1：副本集与分片实例。
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public long? ClusterType{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - -2：已隔离（包年包月）。
         /// - -3：已隔离（按量计费）。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long?[] Status{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 基础网络则无需配置该参数。
         /// - 请登录 [MongoDB 控制台](https://console.cloud.tencent.com/mongodb)在实例列表中，单击私有网络名称，在**私有网络**页面获取其 ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 基础网络则无需配置该参数。
         /// - 请登录 [MongoDB 控制台](https://console.cloud.tencent.com/mongodb)在实例列表中，单击私有网络名称，在**私有网络**页面获取其子网 ID。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
@@ -83,25 +81,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 1：查询包年包月实例。
         /// - -1：查询按量计费与包年包月实例。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 单次请求返回的数量。默认值为20，取值范围为(1,100]。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认值为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 配置返回结果排序依据的字段。目前支持依据"ProjectId"、"InstanceName"、"CreateTime"排序。
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
@@ -109,25 +107,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - ASC：升序。
         /// - DESC：降序。
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
         /// <summary>
         /// 项目 ID。请登录 [MongoDB 控制台](https://console.cloud.tencent.com/mongodb)，在右上角的账户信息下拉菜单中，选择项目管理查询项目。
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public ulong?[] ProjectIds{ get; set; }
 
         /// <summary>
         /// 指定查询搜索的关键词。支持设置为具体的实例ID、实例名称或者内网 IP 地址。
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// 标签信息，包含标签键与标签值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
 

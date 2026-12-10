@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySafeRuleRequest : AbstractModel
+    public class ModifySafeRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 集合名称
         /// </summary>
-        [JsonProperty("CollectionName")]
+        [Newtonsoft.Json.JsonProperty("CollectionName")]
         public string CollectionName{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// <li> ADMINONLY：仅管理员可读写</li>
         /// <li> CUSTOM：自定义安全规则</li>
         /// </summary>
-        [JsonProperty("AclTag")]
+        [Newtonsoft.Json.JsonProperty("AclTag")]
         public string AclTag{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// 当 AclTag=CUSTOM 时，此参数必填。
         /// 详情参考：[文档型数据库安全规则](https://docs.cloudbase.net/database/security-rules)
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
 

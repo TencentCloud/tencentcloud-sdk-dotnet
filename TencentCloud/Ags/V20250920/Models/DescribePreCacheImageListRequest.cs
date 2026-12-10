@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePreCacheImageListRequest : AbstractModel
+    public class DescribePreCacheImageListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>查询过滤条件。支持 Image, ImageDigest, ImageRegistryType, Status, SourceType；不同 Filter 之间为 AND，同一 Filter 的 Values 之间为 OR。</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>返回数据列数</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public long? MaxResults{ get; set; }
 
         /// <summary>
         /// <p>NextToken是每个页面唯一的分页令牌。使用返回的令牌再次调用以检索下一页。需要保持所有其他参数不变。</p>
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// <p>默认 false；仅控制是否返回精确总数</p>
         /// </summary>
-        [JsonProperty("NeedTotalCount")]
+        [Newtonsoft.Json.JsonProperty("NeedTotalCount")]
         public bool? NeedTotalCount{ get; set; }
 
 

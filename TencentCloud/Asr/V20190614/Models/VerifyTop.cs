@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyTop : AbstractModel
+    public class VerifyTop : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 相似度打分
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public string Score{ get; set; }
 
         /// <summary>
         /// 说话人id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VoicePrintId")]
+        [Newtonsoft.Json.JsonProperty("VoicePrintId")]
         public string VoicePrintId{ get; set; }
 
         /// <summary>
         /// 说话人昵称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpeakerId")]
+        [Newtonsoft.Json.JsonProperty("SpeakerId")]
         public string SpeakerId{ get; set; }
 
 

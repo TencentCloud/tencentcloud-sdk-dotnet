@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LocalDiskType : AbstractModel
+    public class LocalDiskType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本地磁盘类型。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 本地磁盘属性。
         /// </summary>
-        [JsonProperty("PartitionType")]
+        [Newtonsoft.Json.JsonProperty("PartitionType")]
         public string PartitionType{ get; set; }
 
         /// <summary>
         /// 本地磁盘最小值。
         /// </summary>
-        [JsonProperty("MinSize")]
+        [Newtonsoft.Json.JsonProperty("MinSize")]
         public long? MinSize{ get; set; }
 
         /// <summary>
         /// 本地磁盘最大值。
         /// </summary>
-        [JsonProperty("MaxSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSize")]
         public long? MaxSize{ get; set; }
 
         /// <summary>
         /// 购买时本地盘是否为必选。取值范围：<br><li>REQUIRED：表示必选</li><li>OPTIONAL：表示可选。</li>
         /// </summary>
-        [JsonProperty("Required")]
+        [Newtonsoft.Json.JsonProperty("Required")]
         public string Required{ get; set; }
 
 

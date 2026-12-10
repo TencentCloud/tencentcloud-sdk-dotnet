@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAKAnalysisDetailResponse : AbstractModel
+    public class DescribeAKAnalysisDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警AI分析状态 -1 分析失败 0 未分析 1 分析中 2 分析成功，真实告警 3 分析成功，可疑告警
         /// </summary>
-        [JsonProperty("AIStatus")]
+        [Newtonsoft.Json.JsonProperty("AIStatus")]
         public long? AIStatus{ get; set; }
 
         /// <summary>
         /// AI分析任务ID
         /// </summary>
-        [JsonProperty("AITaskID")]
+        [Newtonsoft.Json.JsonProperty("AITaskID")]
         public string AITaskID{ get; set; }
 
         /// <summary>
         /// 告警AI分析结果，base64格式，避免数据被拦截
         /// </summary>
-        [JsonProperty("AIResult")]
+        [Newtonsoft.Json.JsonProperty("AIResult")]
         public string AIResult{ get; set; }
 
         /// <summary>
         /// 反馈建议
         /// </summary>
-        [JsonProperty("Feedback")]
+        [Newtonsoft.Json.JsonProperty("Feedback")]
         public string Feedback{ get; set; }
 
         /// <summary>
         /// 反馈状态  0表示没有反馈，1表示认可，2表示不认可
         /// </summary>
-        [JsonProperty("FeedbackResult")]
+        [Newtonsoft.Json.JsonProperty("FeedbackResult")]
         public long? FeedbackResult{ get; set; }
 
         /// <summary>
         /// 失败原因
         /// </summary>
-        [JsonProperty("FailedReason")]
+        [Newtonsoft.Json.JsonProperty("FailedReason")]
         public string FailedReason{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

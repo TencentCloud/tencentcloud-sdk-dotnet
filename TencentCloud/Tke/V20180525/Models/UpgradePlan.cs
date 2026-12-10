@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradePlan : AbstractModel
+    public class UpgradePlan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 升级计划ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 预计开始时间
         /// </summary>
-        [JsonProperty("PlanedStartAt")]
+        [Newtonsoft.Json.JsonProperty("PlanedStartAt")]
         public string PlanedStartAt{ get; set; }
 
         /// <summary>
         /// 升级开始时间
         /// </summary>
-        [JsonProperty("UpgradeStartAt")]
+        [Newtonsoft.Json.JsonProperty("UpgradeStartAt")]
         public string UpgradeStartAt{ get; set; }
 
         /// <summary>
         /// 升级结束时间
         /// </summary>
-        [JsonProperty("UpgradeEndAt")]
+        [Newtonsoft.Json.JsonProperty("UpgradeEndAt")]
         public string UpgradeEndAt{ get; set; }
 
         /// <summary>
@@ -75,13 +73,13 @@ namespace TencentCloud.Tke.V20180525.Models
         /// - Failed：升级失败
         /// - Cancelled：已取消
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

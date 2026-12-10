@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceSlotInfo : AbstractModel
+    public class VoiceSlotInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>音色限制数量</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>音色限制剩余数</p>
         /// </summary>
-        [JsonProperty("Remaining")]
+        [Newtonsoft.Json.JsonProperty("Remaining")]
         public long? Remaining{ get; set; }
 
         /// <summary>
         /// <p>音色限制已用数</p>
         /// </summary>
-        [JsonProperty("Used")]
+        [Newtonsoft.Json.JsonProperty("Used")]
         public long? Used{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RangerConnection : AbstractModel
+    public class RangerConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务名称</p>
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>服务url</p>
         /// </summary>
-        [JsonProperty("ServiceUrl")]
+        [Newtonsoft.Json.JsonProperty("ServiceUrl")]
         public string ServiceUrl{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>密码</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

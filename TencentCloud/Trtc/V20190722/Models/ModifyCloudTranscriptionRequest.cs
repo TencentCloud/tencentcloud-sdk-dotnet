@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudTranscriptionRequest : AbstractModel
+    public class ModifyCloudTranscriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TRTC的SdkAppId，和转录的房间所对应的SdkAppId相同。</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>转录任务的唯一Id，在启动转录成功后会返回。</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>客户保证同一个任务，每次更新请求中的SequenceNumber递增，防止请求乱序。</p>
         /// </summary>
-        [JsonProperty("SequenceNumber")]
+        [Newtonsoft.Json.JsonProperty("SequenceNumber")]
         public ulong? SequenceNumber{ get; set; }
 
         /// <summary>
         /// <p>转录订阅用户信息，包括白名单和黑名单。</p>
         /// </summary>
-        [JsonProperty("SubscribeUserInfo")]
+        [Newtonsoft.Json.JsonProperty("SubscribeUserInfo")]
         public TranscriptionSubscribeParam SubscribeUserInfo{ get; set; }
 
         /// <summary>
         /// <p>转录服务翻译使用的参数。</p>
         /// </summary>
-        [JsonProperty("TranslationParam")]
+        [Newtonsoft.Json.JsonProperty("TranslationParam")]
         public TranslationParam TranslationParam{ get; set; }
 
         /// <summary>
         /// <p>转录服务TTS使用的参数。</p>
         /// </summary>
-        [JsonProperty("TTSParam")]
+        [Newtonsoft.Json.JsonProperty("TTSParam")]
         public TTSParam[] TTSParam{ get; set; }
 
 

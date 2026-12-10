@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CaptchaStatisticObj : AbstractModel
+    public class CaptchaStatisticObj : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>请求总量</p>
         /// </summary>
-        [JsonProperty("ActionTotal")]
+        [Newtonsoft.Json.JsonProperty("ActionTotal")]
         public long? ActionTotal{ get; set; }
 
         /// <summary>
         /// <p>验证总量</p>
         /// </summary>
-        [JsonProperty("VerifyTotal")]
+        [Newtonsoft.Json.JsonProperty("VerifyTotal")]
         public long? VerifyTotal{ get; set; }
 
         /// <summary>
         /// <p>验证通过总量</p>
         /// </summary>
-        [JsonProperty("VerifyThroughTotal")]
+        [Newtonsoft.Json.JsonProperty("VerifyThroughTotal")]
         public long? VerifyThroughTotal{ get; set; }
 
         /// <summary>
         /// <p>验证拦截总量</p>
         /// </summary>
-        [JsonProperty("VerifyInterceptTotal")]
+        [Newtonsoft.Json.JsonProperty("VerifyInterceptTotal")]
         public long? VerifyInterceptTotal{ get; set; }
 
         /// <summary>
         /// <p>票据校验总量</p>
         /// </summary>
-        [JsonProperty("TicketTotal")]
+        [Newtonsoft.Json.JsonProperty("TicketTotal")]
         public long? TicketTotal{ get; set; }
 
         /// <summary>
         /// <p>票据通过总量</p>
         /// </summary>
-        [JsonProperty("TicketThroughTotal")]
+        [Newtonsoft.Json.JsonProperty("TicketThroughTotal")]
         public long? TicketThroughTotal{ get; set; }
 
         /// <summary>
         /// <p>票据拦截总量</p>
         /// </summary>
-        [JsonProperty("TicketInterceptTotal")]
+        [Newtonsoft.Json.JsonProperty("TicketInterceptTotal")]
         public long? TicketInterceptTotal{ get; set; }
 
         /// <summary>
         /// <p>请求趋势图</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestTrend")]
+        [Newtonsoft.Json.JsonProperty("RequestTrend")]
         public RequestTrendObj[] RequestTrend{ get; set; }
 
         /// <summary>
         /// <p>拦截率趋势图</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InterceptPerTrend")]
+        [Newtonsoft.Json.JsonProperty("InterceptPerTrend")]
         public InterceptPerTrendObj[] InterceptPerTrend{ get; set; }
 
         /// <summary>
         /// <p>票据校验趋势图</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TicketCheckTrend")]
+        [Newtonsoft.Json.JsonProperty("TicketCheckTrend")]
         public TicketCheckTrendObj[] TicketCheckTrend{ get; set; }
 
 

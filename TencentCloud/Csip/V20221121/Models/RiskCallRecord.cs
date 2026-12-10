@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskCallRecord : AbstractModel
+    public class RiskCallRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接口名称
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// 接口中文描述
         /// </summary>
-        [JsonProperty("EventDescCN")]
+        [Newtonsoft.Json.JsonProperty("EventDescCN")]
         public string EventDescCN{ get; set; }
 
         /// <summary>
         /// 接口英文描述
         /// </summary>
-        [JsonProperty("EventDescEN")]
+        [Newtonsoft.Json.JsonProperty("EventDescEN")]
         public string EventDescEN{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 产品中文名称
         /// </summary>
-        [JsonProperty("ProductNameCN")]
+        [Newtonsoft.Json.JsonProperty("ProductNameCN")]
         public string ProductNameCN{ get; set; }
 
         /// <summary>
         /// 调用次数
         /// </summary>
-        [JsonProperty("CallCount")]
+        [Newtonsoft.Json.JsonProperty("CallCount")]
         public long? CallCount{ get; set; }
 
 

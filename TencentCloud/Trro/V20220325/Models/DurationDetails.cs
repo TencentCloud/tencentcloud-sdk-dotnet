@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DurationDetails : AbstractModel
+    public class DurationDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话时间
         /// </summary>
-        [JsonProperty("SessionTime")]
+        [Newtonsoft.Json.JsonProperty("SessionTime")]
         public string SessionTime{ get; set; }
 
         /// <summary>
         /// 语音:min
         /// </summary>
-        [JsonProperty("Voice")]
+        [Newtonsoft.Json.JsonProperty("Voice")]
         public long? Voice{ get; set; }
 
         /// <summary>
         /// 标清:min
         /// </summary>
-        [JsonProperty("SD")]
+        [Newtonsoft.Json.JsonProperty("SD")]
         public long? SD{ get; set; }
 
         /// <summary>
         /// 高清:min
         /// </summary>
-        [JsonProperty("HD")]
+        [Newtonsoft.Json.JsonProperty("HD")]
         public long? HD{ get; set; }
 
         /// <summary>
         /// 超高清:min
         /// </summary>
-        [JsonProperty("FHD")]
+        [Newtonsoft.Json.JsonProperty("FHD")]
         public long? FHD{ get; set; }
 
         /// <summary>
         /// 2k:min
         /// </summary>
-        [JsonProperty("TwoK")]
+        [Newtonsoft.Json.JsonProperty("TwoK")]
         public long? TwoK{ get; set; }
 
         /// <summary>
         /// 4k:min
         /// </summary>
-        [JsonProperty("FourK")]
+        [Newtonsoft.Json.JsonProperty("FourK")]
         public long? FourK{ get; set; }
 
         /// <summary>
         /// 在线时长:min
         /// </summary>
-        [JsonProperty("Online")]
+        [Newtonsoft.Json.JsonProperty("Online")]
         public long? Online{ get; set; }
 
         /// <summary>
         /// 多网标清:min
         /// </summary>
-        [JsonProperty("MultiSD")]
+        [Newtonsoft.Json.JsonProperty("MultiSD")]
         public long? MultiSD{ get; set; }
 
         /// <summary>
         /// 多网高清:min
         /// </summary>
-        [JsonProperty("MultiHD")]
+        [Newtonsoft.Json.JsonProperty("MultiHD")]
         public long? MultiHD{ get; set; }
 
         /// <summary>
         /// 多网超高清:min
         /// </summary>
-        [JsonProperty("MultiFHD")]
+        [Newtonsoft.Json.JsonProperty("MultiFHD")]
         public long? MultiFHD{ get; set; }
 
         /// <summary>
         /// 多网2k:min
         /// </summary>
-        [JsonProperty("MultiTwoK")]
+        [Newtonsoft.Json.JsonProperty("MultiTwoK")]
         public long? MultiTwoK{ get; set; }
 
         /// <summary>
         /// 多网4k:min
         /// </summary>
-        [JsonProperty("MultiFourK")]
+        [Newtonsoft.Json.JsonProperty("MultiFourK")]
         public long? MultiFourK{ get; set; }
 
         /// <summary>
         /// 多网在线时长:min
         /// </summary>
-        [JsonProperty("MultiOnline")]
+        [Newtonsoft.Json.JsonProperty("MultiOnline")]
         public long? MultiOnline{ get; set; }
 
         /// <summary>
         /// 抵扣时长:min
         /// </summary>
-        [JsonProperty("DeductDuration")]
+        [Newtonsoft.Json.JsonProperty("DeductDuration")]
         public long? DeductDuration{ get; set; }
 
 

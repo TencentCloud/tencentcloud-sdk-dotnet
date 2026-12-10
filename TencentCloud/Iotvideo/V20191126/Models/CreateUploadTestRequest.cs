@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUploadTestRequest : AbstractModel
+    public class CreateUploadTestRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// package ID
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// 设备TID
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
 

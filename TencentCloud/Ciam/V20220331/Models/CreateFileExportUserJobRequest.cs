@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFileExportUserJobRequest : AbstractModel
+    public class CreateFileExportUserJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户目录ID
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// <li> **NDJSON** </li>  New-line Delimited JSON
         /// <li> **CSV** </li>  Comma-Separated Values
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// <li> **condition** </li>	Values = 查询条件，用户ID，用户名称，手机或邮箱
         /// <li> **userGroupId** </li>	Values = 用户组ID
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 导出用户包含的属性和映射名称，为空时包含所有的属性
         /// </summary>
-        [JsonProperty("ExportPropertyMaps")]
+        [Newtonsoft.Json.JsonProperty("ExportPropertyMaps")]
         public ExportPropertyMap[] ExportPropertyMaps{ get; set; }
 
 

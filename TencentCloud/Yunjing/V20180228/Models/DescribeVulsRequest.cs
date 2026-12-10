@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulsRequest : AbstractModel
+    public class DescribeVulsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>SYSTEM：系统组件漏洞</li>
         /// <li>BASELINE：安全基线</li>
         /// </summary>
-        [JsonProperty("VulType")]
+        [Newtonsoft.Json.JsonProperty("VulType")]
         public string VulType{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为10，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// 
         /// Status过滤条件值只能取其一，不能是“或”逻辑。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

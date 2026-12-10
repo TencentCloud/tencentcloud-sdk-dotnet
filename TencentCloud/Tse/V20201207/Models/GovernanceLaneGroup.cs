@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GovernanceLaneGroup : AbstractModel
+    public class GovernanceLaneGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 泳道名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 泳道组ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 泳道入口服务列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrafficEntries")]
+        [Newtonsoft.Json.JsonProperty("TrafficEntries")]
         public LaneTrafficEntry[] TrafficEntries{ get; set; }
 
         /// <summary>
         /// 泳道服务列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Destinations")]
+        [Newtonsoft.Json.JsonProperty("Destinations")]
         public GovernanceServiceDestination[] Destinations{ get; set; }
 
         /// <summary>
         /// 泳道组描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 该泳道组下的所有泳道规则列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public GovernanceLaneRule[] Rules{ get; set; }
 
         /// <summary>
         /// 规则内容摘要
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Revision")]
+        [Newtonsoft.Json.JsonProperty("Revision")]
         public string Revision{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 规则一致性状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Consistency")]
+        [Newtonsoft.Json.JsonProperty("Consistency")]
         public string Consistency{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PayModeSummaryOverviewItem : AbstractModel
+    public class PayModeSummaryOverviewItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计费模式编码
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 计费模式：区分为包年包月和按量计费
         /// </summary>
-        [JsonProperty("PayModeName")]
+        [Newtonsoft.Json.JsonProperty("PayModeName")]
         public string PayModeName{ get; set; }
 
         /// <summary>
         /// 费用所占百分比，两位小数
         /// </summary>
-        [JsonProperty("RealTotalCostRatio")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCostRatio")]
         public string RealTotalCostRatio{ get; set; }
 
         /// <summary>
         /// 优惠后总价
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
 
         /// <summary>
         /// 现金账户支出：通过现金账户支付的金额
         /// </summary>
-        [JsonProperty("CashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
         /// 赠送账户支出：使用赠送金支付的金额
         /// </summary>
-        [JsonProperty("IncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
         /// 优惠券支出：使用各类优惠券（如代金券、现金券等）支付的金额
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// 分成金账户支出：通过分成金账户支付的金额
         /// </summary>
-        [JsonProperty("TransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TransferPayAmount")]
         public string TransferPayAmount{ get; set; }
 
         /// <summary>
         /// 原价，单位为元。TotalCost字段自账单3.0（即2021-05）之后开始生效，账单3.0之前返回"-"。合同价的情况下，TotalCost字段与官网价格存在差异，也返回“-”。
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public string TotalCost{ get; set; }
 
         /// <summary>
         /// 按交易类型汇总消费详情
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public ActionSummaryOverviewItem[] Detail{ get; set; }
 
 

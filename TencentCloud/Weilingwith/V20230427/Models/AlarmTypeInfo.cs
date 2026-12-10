@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmTypeInfo : AbstractModel
+    public class AlarmTypeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警父类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 告警子类型(如果传告警子类型，则必传父类型)
         /// </summary>
-        [JsonProperty("SubType")]
+        [Newtonsoft.Json.JsonProperty("SubType")]
         public string SubType{ get; set; }
 
 

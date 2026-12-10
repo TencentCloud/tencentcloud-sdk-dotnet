@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Agent : AbstractModel
+    public class Agent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CA-API应用编号，用于同平台企业下标识不同的CA-API应用</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>被代理机构的应用号，一般不用传</p>
         /// </summary>
-        [JsonProperty("ProxyAppId")]
+        [Newtonsoft.Json.JsonProperty("ProxyAppId")]
         [System.Obsolete]
         public string ProxyAppId{ get; set; }
 
         /// <summary>
         /// <p>被代理机构在电子签平台的机构编号，集团代理下场景必传</p>
         /// </summary>
-        [JsonProperty("ProxyOrganizationId")]
+        [Newtonsoft.Json.JsonProperty("ProxyOrganizationId")]
         public string ProxyOrganizationId{ get; set; }
 
         /// <summary>
         /// <p>被代理机构的经办人，一般不用传</p>
         /// </summary>
-        [JsonProperty("ProxyOperator")]
+        [Newtonsoft.Json.JsonProperty("ProxyOperator")]
         [System.Obsolete]
         public string ProxyOperator{ get; set; }
 

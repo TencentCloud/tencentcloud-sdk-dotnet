@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficPackage : AbstractModel
+    public class TrafficPackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量包 Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 流量包类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 流量包大小（单位为 Byte）
         /// </summary>
-        [JsonProperty("Bytes")]
+        [Newtonsoft.Json.JsonProperty("Bytes")]
         public long? Bytes{ get; set; }
 
         /// <summary>
         /// 已消耗流量（单位为 Byte）
         /// </summary>
-        [JsonProperty("BytesUsed")]
+        [Newtonsoft.Json.JsonProperty("BytesUsed")]
         public long? BytesUsed{ get; set; }
 
         /// <summary>
@@ -54,67 +52,67 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// expired：已过期
         /// disabled：未启用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 流量包发放时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 流量包生效时间
         /// </summary>
-        [JsonProperty("EnableTime")]
+        [Newtonsoft.Json.JsonProperty("EnableTime")]
         public string EnableTime{ get; set; }
 
         /// <summary>
         /// 流量包过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 流量包是否续订
         /// </summary>
-        [JsonProperty("ContractExtension")]
+        [Newtonsoft.Json.JsonProperty("ContractExtension")]
         public bool? ContractExtension{ get; set; }
 
         /// <summary>
         /// 流量包是否自动续订
         /// </summary>
-        [JsonProperty("AutoExtension")]
+        [Newtonsoft.Json.JsonProperty("AutoExtension")]
         public bool? AutoExtension{ get; set; }
 
         /// <summary>
         /// 流量包来源
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// 流量包生效区域，mainland或overseas
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 流量包生命周期月数
         /// </summary>
-        [JsonProperty("LifeTimeMonth")]
+        [Newtonsoft.Json.JsonProperty("LifeTimeMonth")]
         public long? LifeTimeMonth{ get; set; }
 
         /// <summary>
         /// 流量包是否支持续订
         /// </summary>
-        [JsonProperty("ExtensionAvailable")]
+        [Newtonsoft.Json.JsonProperty("ExtensionAvailable")]
         public bool? ExtensionAvailable{ get; set; }
 
         /// <summary>
         /// 流量包是否支持退费
         /// </summary>
-        [JsonProperty("RefundAvailable")]
+        [Newtonsoft.Json.JsonProperty("RefundAvailable")]
         public bool? RefundAvailable{ get; set; }
 
         /// <summary>
@@ -130,35 +128,35 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 8：非洲
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public long? Region{ get; set; }
 
         /// <summary>
         /// 流量包类型id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public long? ConfigId{ get; set; }
 
         /// <summary>
         /// 流量包当前续订模式，0 未续订、1到期续订、2用完续订、3到期或用完续订
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtensionMode")]
+        [Newtonsoft.Json.JsonProperty("ExtensionMode")]
         public ulong? ExtensionMode{ get; set; }
 
         /// <summary>
         /// 流量包实际生效时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrueEnableTime")]
+        [Newtonsoft.Json.JsonProperty("TrueEnableTime")]
         public string TrueEnableTime{ get; set; }
 
         /// <summary>
         /// 流量包实际过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrueExpireTime")]
+        [Newtonsoft.Json.JsonProperty("TrueExpireTime")]
         public string TrueExpireTime{ get; set; }
 
 

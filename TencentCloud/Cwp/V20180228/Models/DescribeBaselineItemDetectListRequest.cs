@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineItemDetectListRequest : AbstractModel
+    public class DescribeBaselineItemDetectListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <li>HostId - string - 是否必填：否 - 主机Id</li><li>RuleId - int64 - 是否必填：否 - 规则Id</li><li>PolicyId - int64 - 是否必填：否 - 规则Id</li><li>ItemName - string - 是否必填：否 - 项名称</li><li>DetectStatus - int - 是否必填：否 - 检测状态</li><li>Level - int - 是否必填：否 - 风险等级</li><li>StartTime - string - 是否必填：否 - 开始时间</li><li>EndTime - string - 是否必填：否 - 结束时间</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>限制条数,默认10,最大100</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移量,默认0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>排序方式: [ASC:升序|DESC:降序]</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>可选排序列: [HostCount|FirstTime|LastTime]</p>
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

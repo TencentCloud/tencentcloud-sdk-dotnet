@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamInfo : AbstractModel
+    public class ParamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 参数名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -42,112 +40,112 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// 当参数类型为bool（布尔型）时，参数设置值取值范围是true | false； 
         /// 当参数类型为enum（枚举类型）、mutil_enum（多枚举类型）时，参数的取值范围由返回值中的EnumValue确定。
         /// </summary>
-        [JsonProperty("ParamValueType")]
+        [Newtonsoft.Json.JsonProperty("ParamValueType")]
         public string ParamValueType{ get; set; }
 
         /// <summary>
         /// 参数值 单位。参数没有单位时，该字段返回空
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 参数默认值。以字符串形式返回
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// 参数当前运行值。以字符串形式返回
         /// </summary>
-        [JsonProperty("CurrentValue")]
+        [Newtonsoft.Json.JsonProperty("CurrentValue")]
         public string CurrentValue{ get; set; }
 
         /// <summary>
         /// 数值类型（integer、real）参数，取值下界
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public float? Max{ get; set; }
 
         /// <summary>
         /// 枚举类型参数，取值范围
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnumValue")]
+        [Newtonsoft.Json.JsonProperty("EnumValue")]
         public string[] EnumValue{ get; set; }
 
         /// <summary>
         /// 数值类型（integer、real）参数，取值上界
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public float? Min{ get; set; }
 
         /// <summary>
         /// 参数中文描述
         /// </summary>
-        [JsonProperty("ParamDescriptionCH")]
+        [Newtonsoft.Json.JsonProperty("ParamDescriptionCH")]
         public string ParamDescriptionCH{ get; set; }
 
         /// <summary>
         /// 参数英文描述
         /// </summary>
-        [JsonProperty("ParamDescriptionEN")]
+        [Newtonsoft.Json.JsonProperty("ParamDescriptionEN")]
         public string ParamDescriptionEN{ get; set; }
 
         /// <summary>
         /// 参数修改，是否重启生效。（true为需要，false为不需要）
         /// </summary>
-        [JsonProperty("NeedReboot")]
+        [Newtonsoft.Json.JsonProperty("NeedReboot")]
         public bool? NeedReboot{ get; set; }
 
         /// <summary>
         /// 参数中文分类
         /// </summary>
-        [JsonProperty("ClassificationCN")]
+        [Newtonsoft.Json.JsonProperty("ClassificationCN")]
         public string ClassificationCN{ get; set; }
 
         /// <summary>
         /// 参数英文分类
         /// </summary>
-        [JsonProperty("ClassificationEN")]
+        [Newtonsoft.Json.JsonProperty("ClassificationEN")]
         public string ClassificationEN{ get; set; }
 
         /// <summary>
         /// 是否和规格相关。（true为相关，false为不想关）
         /// </summary>
-        [JsonProperty("SpecRelated")]
+        [Newtonsoft.Json.JsonProperty("SpecRelated")]
         public bool? SpecRelated{ get; set; }
 
         /// <summary>
         /// 是否为重点参数。（true为重点参数，修改是需要重点关注，可能会影响实例性能）
         /// </summary>
-        [JsonProperty("Advanced")]
+        [Newtonsoft.Json.JsonProperty("Advanced")]
         public bool? Advanced{ get; set; }
 
         /// <summary>
         /// 参数最后一次修改时间
         /// </summary>
-        [JsonProperty("LastModifyTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTime")]
         public string LastModifyTime{ get; set; }
 
         /// <summary>
         /// 参数主备制约，0：无主备制约关系，1:备机参数值需比主机大，2:主机参数值需比备机大
         /// </summary>
-        [JsonProperty("StandbyRelated")]
+        [Newtonsoft.Json.JsonProperty("StandbyRelated")]
         public long? StandbyRelated{ get; set; }
 
         /// <summary>
         /// 参数版本关联信息，内容为相应内核版本下的参数详细信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionRelationSet")]
+        [Newtonsoft.Json.JsonProperty("VersionRelationSet")]
         public ParamVersionRelation[] VersionRelationSet{ get; set; }
 
         /// <summary>
         /// 参数规格关联信息，内容为相应规格下的参数详细信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpecRelationSet")]
+        [Newtonsoft.Json.JsonProperty("SpecRelationSet")]
         public ParamSpecRelation[] SpecRelationSet{ get; set; }
 
 

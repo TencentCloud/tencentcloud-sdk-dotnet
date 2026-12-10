@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterPrintKey : AbstractModel
+    public class WaterPrintKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 密钥版本号
         /// </summary>
-        [JsonProperty("KeyVersion")]
+        [Newtonsoft.Json.JsonProperty("KeyVersion")]
         public string KeyVersion{ get; set; }
 
         /// <summary>
         /// 密钥内容
         /// </summary>
-        [JsonProperty("KeyContent")]
+        [Newtonsoft.Json.JsonProperty("KeyContent")]
         public string KeyContent{ get; set; }
 
         /// <summary>
         /// 密钥ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 密钥启用状态，只有一个取值1(启用)
         /// </summary>
-        [JsonProperty("KeyOpenStatus")]
+        [Newtonsoft.Json.JsonProperty("KeyOpenStatus")]
         public long? KeyOpenStatus{ get; set; }
 
         /// <summary>
         /// 密钥生成时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CostComponentSet : AbstractModel
+    public class CostComponentSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>组件类型名称</p>
         /// </summary>
-        [JsonProperty("ComponentCodeName")]
+        [Newtonsoft.Json.JsonProperty("ComponentCodeName")]
         public string ComponentCodeName{ get; set; }
 
         /// <summary>
         /// <p>组件名称</p>
         /// </summary>
-        [JsonProperty("ItemCodeName")]
+        [Newtonsoft.Json.JsonProperty("ItemCodeName")]
         public string ItemCodeName{ get; set; }
 
         /// <summary>
         /// <p>刊例价</p>
         /// </summary>
-        [JsonProperty("SinglePrice")]
+        [Newtonsoft.Json.JsonProperty("SinglePrice")]
         public string SinglePrice{ get; set; }
 
         /// <summary>
         /// <p>刊例价单位</p>
         /// </summary>
-        [JsonProperty("PriceUnit")]
+        [Newtonsoft.Json.JsonProperty("PriceUnit")]
         public string PriceUnit{ get; set; }
 
         /// <summary>
         /// <p>用量</p>
         /// </summary>
-        [JsonProperty("UsedAmount")]
+        [Newtonsoft.Json.JsonProperty("UsedAmount")]
         public string UsedAmount{ get; set; }
 
         /// <summary>
         /// <p>用量单位</p>
         /// </summary>
-        [JsonProperty("UsedAmountUnit")]
+        [Newtonsoft.Json.JsonProperty("UsedAmountUnit")]
         public string UsedAmountUnit{ get; set; }
 
         /// <summary>
         /// <p>原价</p>
         /// </summary>
-        [JsonProperty("Cost")]
+        [Newtonsoft.Json.JsonProperty("Cost")]
         public string Cost{ get; set; }
 
         /// <summary>
         /// <p>折扣</p>
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public string Discount{ get; set; }
 
         /// <summary>
         /// <p>折后价</p>
         /// </summary>
-        [JsonProperty("RealCost")]
+        [Newtonsoft.Json.JsonProperty("RealCost")]
         public string RealCost{ get; set; }
 
         /// <summary>
         /// <p>代金券支付金额</p>
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// <p>现金支付金额</p>
         /// </summary>
-        [JsonProperty("CashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
         /// <p>赠送金支付金额</p>
         /// </summary>
-        [JsonProperty("IncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
         /// <p>组件类型code</p>
         /// </summary>
-        [JsonProperty("ComponentCode")]
+        [Newtonsoft.Json.JsonProperty("ComponentCode")]
         public string ComponentCode{ get; set; }
 
         /// <summary>
         /// <p>组件名称code</p>
         /// </summary>
-        [JsonProperty("ItemCode")]
+        [Newtonsoft.Json.JsonProperty("ItemCode")]
         public string ItemCode{ get; set; }
 
 

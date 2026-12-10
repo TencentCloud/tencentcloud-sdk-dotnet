@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteReservedConcurrencyConfigRequest : AbstractModel
+    public class DeleteReservedConcurrencyConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要删除最大独占配额的函数的名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 函数所属命名空间，默认为default
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
 

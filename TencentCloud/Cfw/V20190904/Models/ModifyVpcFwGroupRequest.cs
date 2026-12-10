@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpcFwGroupRequest : AbstractModel
+    public class ModifyVpcFwGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>编辑的防火墙(组)ID</p>
         /// </summary>
-        [JsonProperty("FwGroupId")]
+        [Newtonsoft.Json.JsonProperty("FwGroupId")]
         public string FwGroupId{ get; set; }
 
         /// <summary>
         /// <p>修改防火墙(组)名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>编辑的防火墙实例列表</p>
         /// </summary>
-        [JsonProperty("VpcFwInstances")]
+        [Newtonsoft.Json.JsonProperty("VpcFwInstances")]
         public VpcFwInstance[] VpcFwInstances{ get; set; }
 
         /// <summary>
         /// <p>指定防火墙使用网段信息</p>
         /// </summary>
-        [JsonProperty("FwCidrInfo")]
+        [Newtonsoft.Json.JsonProperty("FwCidrInfo")]
         public FwCidrInfo FwCidrInfo{ get; set; }
 
 

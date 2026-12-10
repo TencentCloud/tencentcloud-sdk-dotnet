@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PathMapping : AbstractModel
+    public class PathMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路径。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 发布环境，可选值为“test”、 ”prepub“、”release“。
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
 

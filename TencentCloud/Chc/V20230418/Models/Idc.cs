@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Idc : AbstractModel
+    public class Idc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机房名称
         /// </summary>
-        [JsonProperty("IdcName")]
+        [Newtonsoft.Json.JsonProperty("IdcName")]
         public string IdcName{ get; set; }
 
         /// <summary>
         /// 机房ID
         /// </summary>
-        [JsonProperty("IdcId")]
+        [Newtonsoft.Json.JsonProperty("IdcId")]
         public ulong? IdcId{ get; set; }
 
         /// <summary>
         /// 机房管理单元详情列表
         /// </summary>
-        [JsonProperty("IdcUnitSet")]
+        [Newtonsoft.Json.JsonProperty("IdcUnitSet")]
         public IdcUnit[] IdcUnitSet{ get; set; }
 
 

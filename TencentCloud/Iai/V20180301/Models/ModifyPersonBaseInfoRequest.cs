@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPersonBaseInfoRequest : AbstractModel
+    public class ModifyPersonBaseInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人员ID
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// 需要修改的人员名称
         /// </summary>
-        [JsonProperty("PersonName")]
+        [Newtonsoft.Json.JsonProperty("PersonName")]
         public string PersonName{ get; set; }
 
         /// <summary>
         /// 需要修改的人员性别
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public long? Gender{ get; set; }
 
 

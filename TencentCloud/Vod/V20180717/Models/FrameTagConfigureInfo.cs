@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FrameTagConfigureInfo : AbstractModel
+    public class FrameTagConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON：开启智能按帧标签任务；</li>
         /// <li>OFF：关闭智能按帧标签任务。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 截帧间隔，单位为秒，当不填时，默认截帧间隔为 1 秒，最小值为 0.5 秒。
         /// </summary>
-        [JsonProperty("ScreenshotInterval")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotInterval")]
         public float? ScreenshotInterval{ get; set; }
 
 

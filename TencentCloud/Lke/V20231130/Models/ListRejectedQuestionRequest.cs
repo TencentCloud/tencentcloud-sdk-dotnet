@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListRejectedQuestionRequest : AbstractModel
+    public class ListRejectedQuestionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用ID, 获取方法参看如何获取   <a href="https://cloud.tencent.com/document/product/1759/109469#4eecb8c1-6ce4-45f5-8fa2-b269449d8efa">BotBizId</a>。</p>
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// <p>页码（必须大于0）</p><p>默认值：1</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页数量（取值范围1-200）</p><p>默认值：15</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// <p>查询内容</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>过滤条件：<br>生效： EnableScope: 1,2,3,4</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public FilterItem[] Filters{ get; set; }
 
 

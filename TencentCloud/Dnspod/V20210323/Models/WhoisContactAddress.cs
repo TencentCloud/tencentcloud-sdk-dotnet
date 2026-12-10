@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WhoisContactAddress : AbstractModel
+    public class WhoisContactAddress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 城市
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 国家
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// 电子邮箱
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 传真
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Fax")]
+        [Newtonsoft.Json.JsonProperty("Fax")]
         public string Fax{ get; set; }
 
         /// <summary>
         /// 传真分机号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FaxExt")]
+        [Newtonsoft.Json.JsonProperty("FaxExt")]
         public string FaxExt{ get; set; }
 
         /// <summary>
         /// 无
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Handle")]
+        [Newtonsoft.Json.JsonProperty("Handle")]
         public string Handle{ get; set; }
 
         /// <summary>
         /// 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 组织机构
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Organization")]
+        [Newtonsoft.Json.JsonProperty("Organization")]
         public string Organization{ get; set; }
 
         /// <summary>
         /// 电话
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 邮编
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PostalCode")]
+        [Newtonsoft.Json.JsonProperty("PostalCode")]
         public string PostalCode{ get; set; }
 
         /// <summary>
         /// 省份/州
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 街道地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Street")]
+        [Newtonsoft.Json.JsonProperty("Street")]
         public string Street{ get; set; }
 
 

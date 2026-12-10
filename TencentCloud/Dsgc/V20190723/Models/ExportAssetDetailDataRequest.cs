@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportAssetDetailDataRequest : AbstractModel
+    public class ExportAssetDetailDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例Id，格式“dspa-xxxxxxxx”
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 合规组id
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public ulong? ComplianceId{ get; set; }
 
         /// <summary>
         /// 资产类型（rdb,cvm_db,cos）
         /// </summary>
-        [JsonProperty("MetaDataType")]
+        [Newtonsoft.Json.JsonProperty("MetaDataType")]
         public string MetaDataType{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// DataSourceType 数据源类型，不填默认过滤非自建的所有关系型数据源类型，填selfbuilt-db只过滤自建类型
         /// 注意：每个name默认支持最多5个values。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// casbId
         /// </summary>
-        [JsonProperty("CasbId")]
+        [Newtonsoft.Json.JsonProperty("CasbId")]
         public string CasbId{ get; set; }
 
 

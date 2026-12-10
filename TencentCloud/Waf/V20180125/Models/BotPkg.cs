@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotPkg : AbstractModel
+    public class BotPkg : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string ResourceIds{ get; set; }
 
         /// <summary>
         /// 状态，0表示关闭，1表示开启
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public long? Region{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 申请数量
         /// </summary>
-        [JsonProperty("InquireNum")]
+        [Newtonsoft.Json.JsonProperty("InquireNum")]
         public long? InquireNum{ get; set; }
 
         /// <summary>
         /// 使用数量
         /// </summary>
-        [JsonProperty("UsedNum")]
+        [Newtonsoft.Json.JsonProperty("UsedNum")]
         public long? UsedNum{ get; set; }
 
         /// <summary>
         /// 子产品code
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 续费标识，0表示手动续费，1表示自动续费，2表示到期不续
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public ulong? RenewFlag{ get; set; }
 
         /// <summary>
         /// 购买页bot6折
         /// </summary>
-        [JsonProperty("BotCPWaf")]
+        [Newtonsoft.Json.JsonProperty("BotCPWaf")]
         public long? BotCPWaf{ get; set; }
 
         /// <summary>
         /// 控制台买bot5折
         /// </summary>
-        [JsonProperty("BotNPWaf")]
+        [Newtonsoft.Json.JsonProperty("BotNPWaf")]
         public long? BotNPWaf{ get; set; }
 
         /// <summary>
         /// 7天bot试用标识 1 试用 0 没有试用
         /// </summary>
-        [JsonProperty("IsBotTrial")]
+        [Newtonsoft.Json.JsonProperty("IsBotTrial")]
         public long? IsBotTrial{ get; set; }
 
 

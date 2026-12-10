@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntegrationMetricGroup : AbstractModel
+    public class IntegrationMetricGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组标识
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// 指标详情
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public IntegrationMetric[] Metrics{ get; set; }
 
         /// <summary>
         /// 分组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
 

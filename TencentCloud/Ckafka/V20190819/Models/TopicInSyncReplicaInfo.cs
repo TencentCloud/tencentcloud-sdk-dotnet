@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicInSyncReplicaInfo : AbstractModel
+    public class TopicInSyncReplicaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分区名称
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public string Partition{ get; set; }
 
         /// <summary>
         /// Leader Id
         /// </summary>
-        [JsonProperty("Leader")]
+        [Newtonsoft.Json.JsonProperty("Leader")]
         public ulong? Leader{ get; set; }
 
         /// <summary>
         /// 副本集
         /// </summary>
-        [JsonProperty("Replica")]
+        [Newtonsoft.Json.JsonProperty("Replica")]
         public string Replica{ get; set; }
 
         /// <summary>
         /// ISR
         /// </summary>
-        [JsonProperty("InSyncReplica")]
+        [Newtonsoft.Json.JsonProperty("InSyncReplica")]
         public string InSyncReplica{ get; set; }
 
         /// <summary>
         /// 起始Offset
         /// </summary>
-        [JsonProperty("BeginOffset")]
+        [Newtonsoft.Json.JsonProperty("BeginOffset")]
         public ulong? BeginOffset{ get; set; }
 
         /// <summary>
         /// 末端Offset
         /// </summary>
-        [JsonProperty("EndOffset")]
+        [Newtonsoft.Json.JsonProperty("EndOffset")]
         public ulong? EndOffset{ get; set; }
 
         /// <summary>
         /// 消息数
         /// </summary>
-        [JsonProperty("MessageCount")]
+        [Newtonsoft.Json.JsonProperty("MessageCount")]
         public ulong? MessageCount{ get; set; }
 
         /// <summary>
         /// 未同步副本集
         /// </summary>
-        [JsonProperty("OutOfSyncReplica")]
+        [Newtonsoft.Json.JsonProperty("OutOfSyncReplica")]
         public string OutOfSyncReplica{ get; set; }
 
 

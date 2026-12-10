@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eis.V20210601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListRuntimesMCRequest : AbstractModel
+    public class ListRuntimesMCRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境运行类型：0:运行时类型、1:api类型
         /// </summary>
-        [JsonProperty("RuntimeClass")]
+        [Newtonsoft.Json.JsonProperty("RuntimeClass")]
         public long? RuntimeClass{ get; set; }
 
         /// <summary>
         /// 计划类型：0-pro 1-lite
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public long? PlanType{ get; set; }
 
 

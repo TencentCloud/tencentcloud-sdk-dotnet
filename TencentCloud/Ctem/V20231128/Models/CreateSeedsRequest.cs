@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSeedsRequest : AbstractModel
+    public class CreateSeedsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业ID</p>
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public long? CustomerId{ get; set; }
 
         /// <summary>
         /// <p>ip种子数组</p>
         /// </summary>
-        [JsonProperty("Ips")]
+        [Newtonsoft.Json.JsonProperty("Ips")]
         public string[] Ips{ get; set; }
 
         /// <summary>
         /// <p>icon种子数组</p>
         /// </summary>
-        [JsonProperty("Icons")]
+        [Newtonsoft.Json.JsonProperty("Icons")]
         public string[] Icons{ get; set; }
 
         /// <summary>
         /// <p>主域名种子数组</p>
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// <p>title种子数组</p>
         /// </summary>
-        [JsonProperty("Titles")]
+        [Newtonsoft.Json.JsonProperty("Titles")]
         public string[] Titles{ get; set; }
 
         /// <summary>
         /// <p>子域名种子数组</p>
         /// </summary>
-        [JsonProperty("SubDomains")]
+        [Newtonsoft.Json.JsonProperty("SubDomains")]
         public string[] SubDomains{ get; set; }
 
         /// <summary>
         /// <p>关键词种子数组</p>
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
         /// <summary>
         /// <p>母公司种子数组</p>
         /// </summary>
-        [JsonProperty("ParentCompanies")]
+        [Newtonsoft.Json.JsonProperty("ParentCompanies")]
         public string[] ParentCompanies{ get; set; }
 
         /// <summary>
         /// <p>关键词用途：leakage_code代码泄露/leakage_data其他泄露/wechat_applet微信小程序/wechat_official_account微信公众号，不填=全部用途</p>
         /// </summary>
-        [JsonProperty("KeywordPurposes")]
+        [Newtonsoft.Json.JsonProperty("KeywordPurposes")]
         public string[] KeywordPurposes{ get; set; }
 
 

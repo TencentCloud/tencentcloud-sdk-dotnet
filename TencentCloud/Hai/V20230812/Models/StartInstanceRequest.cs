@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartInstanceRequest : AbstractModel
+    public class StartInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。可通过[DescribeInstances](https://cloud.tencent.com/document/api/1721/101612) API获取实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 默认为False，True代表只验证接口连通性
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ape.V20200513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImagesRequest : AbstractModel
+    public class DescribeImagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 页大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 搜索关键字
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 构图方式，可选以下值：horizontal、vertical、square，分别代表以下含义：横图、竖图、方图
         /// </summary>
-        [JsonProperty("Orientation")]
+        [Newtonsoft.Json.JsonProperty("Orientation")]
         public string Orientation{ get; set; }
 
         /// <summary>
         /// 图片类型，可选以下值：照片、插画
         /// </summary>
-        [JsonProperty("ImageSenseType")]
+        [Newtonsoft.Json.JsonProperty("ImageSenseType")]
         public string ImageSenseType{ get; set; }
 
         /// <summary>
         /// 分层图库id数组，可选以下数值：1(基础)，2(精选)，3(高级)
         /// </summary>
-        [JsonProperty("LayeredGalleryIds")]
+        [Newtonsoft.Json.JsonProperty("LayeredGalleryIds")]
         public long?[] LayeredGalleryIds{ get; set; }
 
 

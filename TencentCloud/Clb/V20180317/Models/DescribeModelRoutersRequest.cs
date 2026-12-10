@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelRoutersRequest : AbstractModel
+    public class DescribeModelRoutersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>过滤条件</p><p>支持：ModelRouterName、ModelRouterType、Status、BudgetId、tag-key、tag:&lt;tag-key&gt;。</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>每页数量，1-100，默认 20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>模型路由实例ID列表</p>
         /// </summary>
-        [JsonProperty("ModelRouterIds")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterIds")]
         public string[] ModelRouterIds{ get; set; }
 
         /// <summary>
         /// <p>分页偏移量，默认 0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

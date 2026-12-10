@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetStaffStatusItem : AbstractModel
+    public class SetStaffStatusItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 座席账号
         /// </summary>
-        [JsonProperty("StaffUserId")]
+        [Newtonsoft.Json.JsonProperty("StaffUserId")]
         public string StaffUserId{ get; set; }
 
         /// <summary>
         /// 状态，free 示闲 notReady 示忙 rest 小休	
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 如果设置小休状态，这里是原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

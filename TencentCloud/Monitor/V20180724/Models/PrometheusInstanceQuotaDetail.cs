@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusInstanceQuotaDetail : AbstractModel
+    public class PrometheusInstanceQuotaDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>prometheus实例创建总限制数量</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>当前账号下创建prometheus实例数量</p>
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public long? Usage{ get; set; }
 
         /// <summary>
         /// <p>剩余可用prometheus实例创建数量</p>
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public long? Available{ get; set; }
 
 

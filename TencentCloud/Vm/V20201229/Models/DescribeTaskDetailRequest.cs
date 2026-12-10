@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Vm.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskDetailRequest : AbstractModel
+    public class DescribeTaskDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该字段表示创建视频审核任务后返回的任务ID（在Results参数中），用于标识需要查询任务详情的审核任务。
         /// <br>备注：查询接口单次最大查询量为**20条每次**。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 该布尔字段表示是否展示全部的视频片段，取值：True(展示全部的视频分片)、False(只展示命中审核规则的视频分片)；默认值为False。
         /// </summary>
-        [JsonProperty("ShowAllSegments")]
+        [Newtonsoft.Json.JsonProperty("ShowAllSegments")]
         public bool? ShowAllSegments{ get; set; }
 
 

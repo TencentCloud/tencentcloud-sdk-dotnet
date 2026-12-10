@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubjectiveMetric : AbstractModel
+    public class SubjectiveMetric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
 

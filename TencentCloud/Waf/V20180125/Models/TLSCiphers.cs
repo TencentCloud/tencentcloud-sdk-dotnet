@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TLSCiphers : AbstractModel
+    public class TLSCiphers : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TLS版本ID
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public long? VersionId{ get; set; }
 
         /// <summary>
         /// 加密套件ID
         /// </summary>
-        [JsonProperty("CipherId")]
+        [Newtonsoft.Json.JsonProperty("CipherId")]
         public long? CipherId{ get; set; }
 
         /// <summary>
         /// 加密套件
         /// </summary>
-        [JsonProperty("CipherName")]
+        [Newtonsoft.Json.JsonProperty("CipherName")]
         public string CipherName{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssignClientsToSalesRequest : AbstractModel
+    public class AssignClientsToSalesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代客/申请中代客uin列表，最大50条
         /// </summary>
-        [JsonProperty("ClientUins")]
+        [Newtonsoft.Json.JsonProperty("ClientUins")]
         public string[] ClientUins{ get; set; }
 
         /// <summary>
         /// 业务员uin
         /// </summary>
-        [JsonProperty("SalesUin")]
+        [Newtonsoft.Json.JsonProperty("SalesUin")]
         public string SalesUin{ get; set; }
 
         /// <summary>
         /// 代客类型:normal-代客 apply-申请中代客
         /// </summary>
-        [JsonProperty("AssignClientStatus")]
+        [Newtonsoft.Json.JsonProperty("AssignClientStatus")]
         public string AssignClientStatus{ get; set; }
 
         /// <summary>
         /// 操作类型:assign-执行分派 cancel-取消分派
         /// </summary>
-        [JsonProperty("AssignActionType")]
+        [Newtonsoft.Json.JsonProperty("AssignActionType")]
         public string AssignActionType{ get; set; }
 
 

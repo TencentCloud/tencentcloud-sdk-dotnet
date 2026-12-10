@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IOSInfo : AbstractModel
+    public class IOSInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// info.plist的url，必须保证不用权限校验就可以下载
         /// </summary>
-        [JsonProperty("InfoPListUrl")]
+        [Newtonsoft.Json.JsonProperty("InfoPListUrl")]
         public string InfoPListUrl{ get; set; }
 
         /// <summary>
         /// info.plist文件的大小
         /// </summary>
-        [JsonProperty("InfoPListSize")]
+        [Newtonsoft.Json.JsonProperty("InfoPListSize")]
         public long? InfoPListSize{ get; set; }
 
         /// <summary>
         /// info.plist文件的md5
         /// </summary>
-        [JsonProperty("InfoPListMd5")]
+        [Newtonsoft.Json.JsonProperty("InfoPListMd5")]
         public string InfoPListMd5{ get; set; }
 
         /// <summary>
         /// release: 需要INFO-PLIST文件，会生成工具部署安装包，并带有license文件，绑定机器；nobind不需要INFO-PLIST文件，不绑定机器
         /// </summary>
-        [JsonProperty("BuildType")]
+        [Newtonsoft.Json.JsonProperty("BuildType")]
         public string BuildType{ get; set; }
 
 

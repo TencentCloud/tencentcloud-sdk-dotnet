@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterDefendStatusRequest : AbstractModel
+    public class ModifyClusterDefendStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>防护开关</p>
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public bool? DefendStatus{ get; set; }
 
         /// <summary>
@@ -38,32 +36,32 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 默认值：false
         /// 补充说明：仅 DefendStatus=false（关闭防护）时生效
         /// </summary>
-        [JsonProperty("UnbindHostLicense")]
+        [Newtonsoft.Json.JsonProperty("UnbindHostLicense")]
         public bool? UnbindHostLicense{ get; set; }
 
         /// <summary>
         /// <p>集群id数组</p>
         /// </summary>
-        [JsonProperty("ClusterAssetIds")]
+        [Newtonsoft.Json.JsonProperty("ClusterAssetIds")]
         [System.Obsolete]
         public string[] ClusterAssetIds{ get; set; }
 
         /// <summary>
         /// 被调用的集团账号的成员id
         /// </summary>
-        [JsonProperty("OperatedMemberId")]
+        [Newtonsoft.Json.JsonProperty("OperatedMemberId")]
         public string[] OperatedMemberId{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>集群ca证书md5值，集群的唯一标识</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5List")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5List")]
         public string[] ClusterCaMD5List{ get; set; }
 
 

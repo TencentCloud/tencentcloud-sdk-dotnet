@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaintenanceWindowAndExclusion : AbstractModel
+    public class MaintenanceWindowAndExclusion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 维护开始时间
         /// </summary>
-        [JsonProperty("MaintenanceTime")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceTime")]
         public string MaintenanceTime{ get; set; }
 
         /// <summary>
         /// 维护时长（小时）
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// 维护周期（一周中的哪几天）
         /// </summary>
-        [JsonProperty("DayOfWeek")]
+        [Newtonsoft.Json.JsonProperty("DayOfWeek")]
         public string[] DayOfWeek{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群版本
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// 排除项
         /// </summary>
-        [JsonProperty("Exclusions")]
+        [Newtonsoft.Json.JsonProperty("Exclusions")]
         public MaintenanceExclusion[] Exclusions{ get; set; }
 
 

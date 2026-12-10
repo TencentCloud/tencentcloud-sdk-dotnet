@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Alias : AbstractModel
+    public class Alias : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 别名指向的主版本
         /// </summary>
-        [JsonProperty("FunctionVersion")]
+        [Newtonsoft.Json.JsonProperty("FunctionVersion")]
         public string FunctionVersion{ get; set; }
 
         /// <summary>
         /// 别名的名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 别名的路由信息
         /// </summary>
-        [JsonProperty("RoutingConfig")]
+        [Newtonsoft.Json.JsonProperty("RoutingConfig")]
         public RoutingConfig RoutingConfig{ get; set; }
 
         /// <summary>
         /// 描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("ModTime")]
+        [Newtonsoft.Json.JsonProperty("ModTime")]
         public string ModTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Identification : AbstractModel
+    public class Identification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点名称。
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 验证子域名。验证站点时，该值为空。验证子域名是为具体子域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
@@ -41,25 +39,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> pending：验证中；</li>
         /// <li> finished：验证完成。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 站点归属权校验：Dns校验信息。
         /// </summary>
-        [JsonProperty("Ascription")]
+        [Newtonsoft.Json.JsonProperty("Ascription")]
         public AscriptionInfo Ascription{ get; set; }
 
         /// <summary>
         /// 域名当前的 NS 记录。
         /// </summary>
-        [JsonProperty("OriginalNameServers")]
+        [Newtonsoft.Json.JsonProperty("OriginalNameServers")]
         public string[] OriginalNameServers{ get; set; }
 
         /// <summary>
         /// 站点归属权校验：文件校验信息。
         /// </summary>
-        [JsonProperty("FileAscription")]
+        [Newtonsoft.Json.JsonProperty("FileAscription")]
         public FileAscriptionInfo FileAscription{ get; set; }
 
 

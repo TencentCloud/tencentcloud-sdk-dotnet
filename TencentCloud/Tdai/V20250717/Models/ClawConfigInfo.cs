@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClawConfigInfo : AbstractModel
+    public class ClawConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("DbTypes")]
+        [Newtonsoft.Json.JsonProperty("DbTypes")]
         public string[] DbTypes{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("Deploy")]
+        [Newtonsoft.Json.JsonProperty("Deploy")]
         public ClawDeployInfo Deploy{ get; set; }
 
 

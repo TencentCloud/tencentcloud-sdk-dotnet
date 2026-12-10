@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKongIpRestrictionResult : AbstractModel
+    public class DescribeKongIpRestrictionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问控制插件绑定的资源类型：route | service
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// 路由或服务的id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// 是否启用插件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 访问控制类型：whiteList｜blackList
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RestrictionType")]
+        [Newtonsoft.Json.JsonProperty("RestrictionType")]
         public string RestrictionType{ get; set; }
 
         /// <summary>
         /// cidr｜ip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AddressList")]
+        [Newtonsoft.Json.JsonProperty("AddressList")]
         public string[] AddressList{ get; set; }
 
 

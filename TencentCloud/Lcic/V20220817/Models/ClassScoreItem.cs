@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClassScoreItem : AbstractModel
+    public class ClassScoreItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 课堂iD
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 评分时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 课堂评分
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
         /// <summary>
         /// 课堂评价
         /// </summary>
-        [JsonProperty("ScoreMsg")]
+        [Newtonsoft.Json.JsonProperty("ScoreMsg")]
         public string ScoreMsg{ get; set; }
 
 

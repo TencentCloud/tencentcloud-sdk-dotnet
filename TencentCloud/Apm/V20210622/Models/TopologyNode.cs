@@ -17,163 +17,161 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopologyNode : AbstractModel
+    public class TopologyNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>错误率</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrRate")]
+        [Newtonsoft.Json.JsonProperty("ErrRate")]
         public float? ErrRate{ get; set; }
 
         /// <summary>
         /// <p>节点类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// <p>节点名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>节点权重</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public float? Weight{ get; set; }
 
         /// <summary>
         /// <p>节点颜色</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// <p>响应时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// <p>吞吐量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public float? Qps{ get; set; }
 
         /// <summary>
         /// <p>节点类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>节点ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>节点大小</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public string Size{ get; set; }
 
         /// <summary>
         /// <p>节点是否为组件类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsModule")]
+        [Newtonsoft.Json.JsonProperty("IsModule")]
         public bool? IsModule{ get; set; }
 
         /// <summary>
         /// <p>节点位置信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public Position Position{ get; set; }
 
         /// <summary>
         /// <p>节点标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>节点是否可以下钻</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CanDrillDown")]
+        [Newtonsoft.Json.JsonProperty("CanDrillDown")]
         public bool? CanDrillDown{ get; set; }
 
         /// <summary>
         /// <p>资源层信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public Resource Resource{ get; set; }
 
         /// <summary>
         /// <p>拓扑节点视图名字</p>
         /// </summary>
-        [JsonProperty("NodeView")]
+        [Newtonsoft.Json.JsonProperty("NodeView")]
         public string NodeView{ get; set; }
 
         /// <summary>
         /// <p>MQ 消费者视角的响应时间 ms</p>
         /// </summary>
-        [JsonProperty("ConsumerDuration")]
+        [Newtonsoft.Json.JsonProperty("ConsumerDuration")]
         public float? ConsumerDuration{ get; set; }
 
         /// <summary>
         /// <p>MQ 消费者视角的错误率 %</p>
         /// </summary>
-        [JsonProperty("ConsumerErrRate")]
+        [Newtonsoft.Json.JsonProperty("ConsumerErrRate")]
         public float? ConsumerErrRate{ get; set; }
 
         /// <summary>
         /// <p>MQ 消费者视角的吞吐量</p>
         /// </summary>
-        [JsonProperty("ConsumerQps")]
+        [Newtonsoft.Json.JsonProperty("ConsumerQps")]
         public float? ConsumerQps{ get; set; }
 
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         [System.Obsolete]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>调用次数</p>
         /// </summary>
-        [JsonProperty("ReqCnt")]
+        [Newtonsoft.Json.JsonProperty("ReqCnt")]
         public long? ReqCnt{ get; set; }
 
         /// <summary>
         /// <p>消息队列消费者视角的调用次数</p>
         /// </summary>
-        [JsonProperty("ConsumerReqCnt")]
+        [Newtonsoft.Json.JsonProperty("ConsumerReqCnt")]
         public long? ConsumerReqCnt{ get; set; }
 
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("ServiceID")]
+        [Newtonsoft.Json.JsonProperty("ServiceID")]
         public string ServiceID{ get; set; }
 
 

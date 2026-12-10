@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecutorResourcePackageExtInfo : AbstractModel
+    public class ExecutorResourcePackageExtInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集成资源组：InLong集群id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InlongGroupId")]
+        [Newtonsoft.Json.JsonProperty("InlongGroupId")]
         public string InlongGroupId{ get; set; }
 
         /// <summary>
         /// 集成资源组：oceanus集群id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OceanusClusterId")]
+        [Newtonsoft.Json.JsonProperty("OceanusClusterId")]
         public string OceanusClusterId{ get; set; }
 
         /// <summary>
         /// 计费相关：产品资源id列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductResourceIdList")]
+        [Newtonsoft.Json.JsonProperty("ProductResourceIdList")]
         public string[] ProductResourceIdList{ get; set; }
 
         /// <summary>
         /// 当前资源包对应订单是否发货成功
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BillingSuccess")]
+        [Newtonsoft.Json.JsonProperty("BillingSuccess")]
         public bool? BillingSuccess{ get; set; }
 
         /// <summary>
         /// apigw服务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApigwServiceId")]
+        [Newtonsoft.Json.JsonProperty("ApigwServiceId")]
         public string ApigwServiceId{ get; set; }
 
         /// <summary>
         /// apigw服务名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApigwServiceName")]
+        [Newtonsoft.Json.JsonProperty("ApigwServiceName")]
         public string ApigwServiceName{ get; set; }
 
         /// <summary>
         /// 数据集成相关：dataProxy配置规格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataProxySpec")]
+        [Newtonsoft.Json.JsonProperty("DataProxySpec")]
         public long? DataProxySpec{ get; set; }
 
         /// <summary>
         /// dataProxy数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataProxyNum")]
+        [Newtonsoft.Json.JsonProperty("DataProxyNum")]
         public long? DataProxyNum{ get; set; }
 
         /// <summary>
         /// dataProxy状态，同ExecutorGroupStatus
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataProxyStatus")]
+        [Newtonsoft.Json.JsonProperty("DataProxyStatus")]
         public long? DataProxyStatus{ get; set; }
 
         /// <summary>
         /// inlongManager地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InLongManagerUrl")]
+        [Newtonsoft.Json.JsonProperty("InLongManagerUrl")]
         public string InLongManagerUrl{ get; set; }
 
         /// <summary>
         /// inlong版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InLongVersion")]
+        [Newtonsoft.Json.JsonProperty("InLongVersion")]
         public string InLongVersion{ get; set; }
 
         /// <summary>
         /// 私有化资源组相关: 执行及机器ip列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutorMachineIpList")]
+        [Newtonsoft.Json.JsonProperty("ExecutorMachineIpList")]
         public string ExecutorMachineIpList{ get; set; }
 
 

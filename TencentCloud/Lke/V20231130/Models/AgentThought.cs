@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentThought : AbstractModel
+    public class AgentThought : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 请求 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// 对应哪条会话, 会话 ID, 用于回答的消息存储使用, 可提前生成, 保存消息时使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// 当前请求执行时间, 单位 ms
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Elapsed")]
+        [Newtonsoft.Json.JsonProperty("Elapsed")]
         public ulong? Elapsed{ get; set; }
 
         /// <summary>
         /// 当前是否为工作流
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsWorkflow")]
+        [Newtonsoft.Json.JsonProperty("IsWorkflow")]
         public bool? IsWorkflow{ get; set; }
 
         /// <summary>
         /// 如果当前是工作流，工作流名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// 具体思考过程详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Procedures")]
+        [Newtonsoft.Json.JsonProperty("Procedures")]
         public AgentProcedure[] Procedures{ get; set; }
 
         /// <summary>
         /// TraceId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TraceId")]
+        [Newtonsoft.Json.JsonProperty("TraceId")]
         public string TraceId{ get; set; }
 
         /// <summary>
         /// 文件信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Files")]
+        [Newtonsoft.Json.JsonProperty("Files")]
         public FileInfo[] Files{ get; set; }
 
 

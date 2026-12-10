@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPServiceDomainParam : AbstractModel
+    public class HTTPServiceDomainParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>域名。全局唯一。如果域名在其他环境下占用或者腾讯云CDN占用，可能会导致创建失败</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>绑定类型</p><p>枚举值：</p><ul><li>DIRECT： 直连到HTTP访问服务</li><li>CDN： 接入云开发CDN（即将下线）</li><li>EO： 接入云开发EdgeOne</li><li>NONE： 不接入，当使用泛域名接入时，可通过NONE来接入子域名，子域名证书及协议继承泛域名</li></ul><p>默认值：DIRECT</p>
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// <p>证书ID。当前账户下SSL平台的证书ID，无证书无法使用https访问</p>
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// <p>协议类型</p><p>枚举值：</p><ul><li>HTTP： 仅开启http</li><li>HTTPS： 仅开启https</li><li>HTTP_AND_HTTPS： 同时开启http和https，默认</li><li>HTTP_TO_HTTPS： http重定向成https，需配置证书</li><li>HTTPS_TO_HTTP： https重定向成http，需配置证书</li></ul><p>默认值：HTTP_AND_HTTPS</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>自定义CNAME。对应AccessType: Custom</p>
         /// </summary>
-        [JsonProperty("CustomCname")]
+        [Newtonsoft.Json.JsonProperty("CustomCname")]
         public string CustomCname{ get; set; }
 
         /// <summary>
         /// <p>域名开启状态，不传默认开启</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>创建/修改的HTTP访问服务路由列表。如果不传，仅创建或修改域名信息。列表最大支持传入20个</p>
         /// </summary>
-        [JsonProperty("Routes")]
+        [Newtonsoft.Json.JsonProperty("Routes")]
         public HTTPServiceRouteParam[] Routes{ get; set; }
 
         /// <summary>
         /// <p>扩展字段，内部包含headers处理等</p>
         /// </summary>
-        [JsonProperty("Extension")]
+        [Newtonsoft.Json.JsonProperty("Extension")]
         public HTTPServiceExtension Extension{ get; set; }
 
 

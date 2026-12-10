@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTemplateListRequest : AbstractModel
+    public class DescribeTemplateListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页Limit, 最大值100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 演练名称
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 标签键
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string[] Tag{ get; set; }
 
         /// <summary>
         /// 状态，1---使用中， 2---停用
         /// </summary>
-        [JsonProperty("IsUsed")]
+        [Newtonsoft.Json.JsonProperty("IsUsed")]
         public long? IsUsed{ get; set; }
 
         /// <summary>
         /// 标签对
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagWithDescribe[] Tags{ get; set; }
 
         /// <summary>
         /// 经验来源 0-自建 1-专家推荐
         /// </summary>
-        [JsonProperty("TemplateSource")]
+        [Newtonsoft.Json.JsonProperty("TemplateSource")]
         public long? TemplateSource{ get; set; }
 
         /// <summary>
         /// 经验ID
         /// </summary>
-        [JsonProperty("TemplateIdList")]
+        [Newtonsoft.Json.JsonProperty("TemplateIdList")]
         public long?[] TemplateIdList{ get; set; }
 
         /// <summary>
         /// 过滤参数
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ActionFilter[] Filters{ get; set; }
 
 

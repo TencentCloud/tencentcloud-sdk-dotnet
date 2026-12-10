@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UrlInfo : AbstractModel
+    public class UrlInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频 URL。
         /// 注意：编辑理解仅支持mp4、flv等格式的点播文件，不支持hls；
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 1：直播流。 
         /// 默认为0。其他非0非1值默认为0。画质重生任务只支持0。
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public long? Format{ get; set; }
 
         /// <summary>
         /// 【不再支持】指定请求资源时，HTTP头部host的值。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
 

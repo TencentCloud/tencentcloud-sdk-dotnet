@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNamespaceRequest : AbstractModel
+    public class ModifyNamespaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境id
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// 命名空间描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 私有网络名称
         /// </summary>
-        [JsonProperty("Vpc")]
+        [Newtonsoft.Json.JsonProperty("Vpc")]
         public string Vpc{ get; set; }
 
         /// <summary>
         /// 子网网络
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// 来源渠道
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
 

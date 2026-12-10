@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tms.V20200713.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTextLibResponse : AbstractModel
+    public class DescribeTextLibResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本库id和name列表
         /// </summary>
-        [JsonProperty("TextLib")]
+        [Newtonsoft.Json.JsonProperty("TextLib")]
         public TextLib[] TextLib{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateConsumerGroupRequest : AbstractModel
+    public class CreateConsumerGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订阅实例id，可通过[DescribeSubscribeJobs](https://cloud.tencent.com/document/product/571/102943)接口获取。
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
         /// <summary>
         /// 消费组名称，以数字、字母(大小写)或者_ - .开头，以数字、字母(大小写)结尾。实际生成的消费组全称形如：consumer-grp-#{SubscribeId}-#{ConsumerGroupName}
         /// </summary>
-        [JsonProperty("ConsumerGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupName")]
         public string ConsumerGroupName{ get; set; }
 
         /// <summary>
         /// 账号名称。以数字、字母(大小写)或者_ - .开头，以数字、字母(大小写)结尾。实际生成的账户全称形如：account-#{SubscribeId}-#{AccountName}
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// 消费组密码，长度必须大于3
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 消费组备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

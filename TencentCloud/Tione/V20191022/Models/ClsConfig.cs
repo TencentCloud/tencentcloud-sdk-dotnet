@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClsConfig : AbstractModel
+    public class ClsConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接入类型，可选项为free、customer
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 自定义CLS的日志集ID，只有当Type为customer时生效
         /// </summary>
-        [JsonProperty("LogSetId")]
+        [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
         /// 自定义CLS的日志主题ID，只有当Type为customer时生效
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateWorkflowRequest : AbstractModel
+    public class UpdateWorkflowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 工作流ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 工作流名称
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// 责任人ID
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("WorkflowDesc")]
+        [Newtonsoft.Json.JsonProperty("WorkflowDesc")]
         public string WorkflowDesc{ get; set; }
 
         /// <summary>
         /// 工作流参数列表
         /// </summary>
-        [JsonProperty("WorkflowParams")]
+        [Newtonsoft.Json.JsonProperty("WorkflowParams")]
         public ParamInfo[] WorkflowParams{ get; set; }
 
         /// <summary>
         /// 统一调度参数
         /// </summary>
-        [JsonProperty("WorkflowSchedulerConfiguration")]
+        [Newtonsoft.Json.JsonProperty("WorkflowSchedulerConfiguration")]
         public WorkflowSchedulerConfigurationInfo WorkflowSchedulerConfiguration{ get; set; }
 
         /// <summary>
         /// BundleId项
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// Bundle信息
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
 

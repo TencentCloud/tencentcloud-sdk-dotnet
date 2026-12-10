@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Aiart.V20221229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryMemeJobRequest : AbstractModel
+    public class QueryMemeJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询表情动图生成任务 ID。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

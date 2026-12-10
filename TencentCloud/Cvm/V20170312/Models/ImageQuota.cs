@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageQuota : AbstractModel
+    public class ImageQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 已使用配额
         /// </summary>
-        [JsonProperty("UsedQuota")]
+        [Newtonsoft.Json.JsonProperty("UsedQuota")]
         public ulong? UsedQuota{ get; set; }
 
         /// <summary>
         /// 总配额
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public ulong? TotalQuota{ get; set; }
 
 

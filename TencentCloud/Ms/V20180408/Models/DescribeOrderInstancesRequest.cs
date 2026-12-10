@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrderInstancesRequest : AbstractModel
+    public class DescribeOrderInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页展示数量
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 按某个字段排序，目前仅支持CreateTime排序。
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 升序（asc）还是降序（desc），默认：desc。
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// （条件过滤字段）平台类型  1.android加固   2.ios源码混淆  3.sdk加固  4.applet小程序加固
         /// </summary>
-        [JsonProperty("PlatformType")]
+        [Newtonsoft.Json.JsonProperty("PlatformType")]
         public long? PlatformType{ get; set; }
 
         /// <summary>
         /// （条件过滤字段）订单采购类型 1-免费试用 2-按年收费 3-按次收费
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public long? OrderType{ get; set; }
 
         /// <summary>
         /// （条件过滤字段）订单审批状态：
         /// </summary>
-        [JsonProperty("ApprovalStatus")]
+        [Newtonsoft.Json.JsonProperty("ApprovalStatus")]
         public long? ApprovalStatus{ get; set; }
 
         /// <summary>
         /// （条件过滤字段）资源状态：
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public long? ResourceStatus{ get; set; }
 
         /// <summary>
         /// （条件过滤字段）订单ID
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// （条件过滤字段）资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// （条件过滤字段）包名，查询android加固订单时使用
         /// </summary>
-        [JsonProperty("AppPkgName")]
+        [Newtonsoft.Json.JsonProperty("AppPkgName")]
         public string AppPkgName{ get; set; }
 
 

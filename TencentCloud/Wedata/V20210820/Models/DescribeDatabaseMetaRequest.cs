@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDatabaseMetaRequest : AbstractModel
+    public class DescribeDatabaseMetaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源唯一Id
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
 

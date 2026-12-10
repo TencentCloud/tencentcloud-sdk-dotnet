@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetTaskAlarmNewRequest : AbstractModel
+    public class SetTaskAlarmNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设置任务超时告警和失败告警信息
         /// </summary>
-        [JsonProperty("AlarmInfoList")]
+        [Newtonsoft.Json.JsonProperty("AlarmInfoList")]
         public AlarmInfo[] AlarmInfoList{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

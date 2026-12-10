@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchCommandResult : AbstractModel
+    public class SearchCommandResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>命令输入的时间</p>
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>姓名</p>
         /// </summary>
-        [JsonProperty("RealName")]
+        [Newtonsoft.Json.JsonProperty("RealName")]
         public string RealName{ get; set; }
 
         /// <summary>
         /// <p>资产ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>资产名称</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>资产公网IP</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>资产内网IP</p>
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// <p>命令</p>
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public string Cmd{ get; set; }
 
         /// <summary>
         /// <p>命令执行情况，1--已放行，2--已阻断</p>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public ulong? Action{ get; set; }
 
         /// <summary>
         /// <p>命令所属的会话ID</p>
         /// </summary>
-        [JsonProperty("Sid")]
+        [Newtonsoft.Json.JsonProperty("Sid")]
         public string Sid{ get; set; }
 
         /// <summary>
         /// <p>命令执行时间相对于所属会话开始时间的偏移量，单位ms</p>
         /// </summary>
-        [JsonProperty("TimeOffset")]
+        [Newtonsoft.Json.JsonProperty("TimeOffset")]
         public ulong? TimeOffset{ get; set; }
 
         /// <summary>
         /// <p>账号</p>
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// <p>source ip</p>
         /// </summary>
-        [JsonProperty("FromIp")]
+        [Newtonsoft.Json.JsonProperty("FromIp")]
         public string FromIp{ get; set; }
 
         /// <summary>
         /// <p>该命令所属会话的会话开始时间</p>
         /// </summary>
-        [JsonProperty("SessionTime")]
+        [Newtonsoft.Json.JsonProperty("SessionTime")]
         public string SessionTime{ get; set; }
 
         /// <summary>
         /// <p>该命令所属会话的会话开始时间（使用SessionTime）</p>
         /// </summary>
-        [JsonProperty("SessTime")]
+        [Newtonsoft.Json.JsonProperty("SessTime")]
         public string SessTime{ get; set; }
 
         /// <summary>
         /// <p>复核时间</p>
         /// </summary>
-        [JsonProperty("ConfirmTime")]
+        [Newtonsoft.Json.JsonProperty("ConfirmTime")]
         public string ConfirmTime{ get; set; }
 
         /// <summary>
         /// <p>部门id</p>
         /// </summary>
-        [JsonProperty("UserDepartmentId")]
+        [Newtonsoft.Json.JsonProperty("UserDepartmentId")]
         public string UserDepartmentId{ get; set; }
 
         /// <summary>
         /// <p>用户部门名称</p>
         /// </summary>
-        [JsonProperty("UserDepartmentName")]
+        [Newtonsoft.Json.JsonProperty("UserDepartmentName")]
         public string UserDepartmentName{ get; set; }
 
         /// <summary>
         /// <p>设备部门id</p>
         /// </summary>
-        [JsonProperty("DeviceDepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DeviceDepartmentId")]
         public string DeviceDepartmentId{ get; set; }
 
         /// <summary>
         /// <p>设备部门名称</p>
         /// </summary>
-        [JsonProperty("DeviceDepartmentName")]
+        [Newtonsoft.Json.JsonProperty("DeviceDepartmentName")]
         public string DeviceDepartmentName{ get; set; }
 
         /// <summary>
         /// <p>会话大小</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// <p>签名值</p>
         /// </summary>
-        [JsonProperty("SignValue")]
+        [Newtonsoft.Json.JsonProperty("SignValue")]
         public string SignValue{ get; set; }
 
         /// <summary>
         /// <p>资产类型</p>
         /// </summary>
-        [JsonProperty("DeviceKind")]
+        [Newtonsoft.Json.JsonProperty("DeviceKind")]
         public string DeviceKind{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchGameArchiveRequest : AbstractModel
+    public class SwitchGameArchiveRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 游戏用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 游戏ID
         /// </summary>
-        [JsonProperty("GameId")]
+        [Newtonsoft.Json.JsonProperty("GameId")]
         public string GameId{ get; set; }
 
         /// <summary>
         /// 游戏存档Url
         /// </summary>
-        [JsonProperty("GameArchiveUrl")]
+        [Newtonsoft.Json.JsonProperty("GameArchiveUrl")]
         public string GameArchiveUrl{ get; set; }
 
         /// <summary>
         /// 游戏相关参数
         /// </summary>
-        [JsonProperty("GameContext")]
+        [Newtonsoft.Json.JsonProperty("GameContext")]
         public string GameContext{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCkafkaZoneRequest : AbstractModel
+    public class DescribeCkafkaZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cdc集群Id
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
 

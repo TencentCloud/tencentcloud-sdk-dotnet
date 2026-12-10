@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetUsageByDateRequest : AbstractModel
+    public class GetUsageByDateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// - asr_rt 实时识别
         /// - asr_rec 录音文件识别
         /// </summary>
-        [JsonProperty("BizNameList")]
+        [Newtonsoft.Json.JsonProperty("BizNameList")]
         public string[] BizNameList{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 开始时间包含当天，支持 YYYY-MM-DD 日期以国内时区为准
         /// 开始时间到结束时间需要在3个月以内
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 结束时间包含当天，，支持 YYYY-MM-DD 日期以国内时区为准
         /// 开始时间到结束时间需要在3个月以内
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
 

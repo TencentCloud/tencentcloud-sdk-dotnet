@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServicePortMappingItem : AbstractModel
+    public class ServicePortMappingItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用访问端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 应用监听端口
         /// </summary>
-        [JsonProperty("TargetPort")]
+        [Newtonsoft.Json.JsonProperty("TargetPort")]
         public long? TargetPort{ get; set; }
 
         /// <summary>
         /// 协议类型
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
 

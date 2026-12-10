@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vrs.V20200824.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetVRSVoiceTypesRequest : AbstractModel
+    public class GetVRSVoiceTypesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vrs.V20200824.Models
         /// 0 - 除快速声音复刻外其他复刻类型（默认）；
         /// 5 - 一句话声音复刻。
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDatabaseCDCRequest : AbstractModel
+    public class ModifyDatabaseCDCRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名数组
         /// </summary>
-        [JsonProperty("DBNames")]
+        [Newtonsoft.Json.JsonProperty("DBNames")]
         public string[] DBNames{ get; set; }
 
         /// <summary>
         /// 开启、关闭数据库CDC功能 enable；开启，disable：关闭
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public string ModifyType{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

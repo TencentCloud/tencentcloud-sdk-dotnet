@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestIdInfo : AbstractModel
+    public class RequestIdInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求 api 的 requestid
         /// </summary>
-        [JsonProperty("ApiRequestId")]
+        [Newtonsoft.Json.JsonProperty("ApiRequestId")]
         public string ApiRequestId{ get; set; }
 
         /// <summary>
         /// 请求 api 的错误码
         /// </summary>
-        [JsonProperty("ApiErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ApiErrorCode")]
         public string ApiErrorCode{ get; set; }
 
         /// <summary>
         /// 告警码
         /// </summary>
-        [JsonProperty("WarnCodes")]
+        [Newtonsoft.Json.JsonProperty("WarnCodes")]
         public long?[] WarnCodes{ get; set; }
 
 

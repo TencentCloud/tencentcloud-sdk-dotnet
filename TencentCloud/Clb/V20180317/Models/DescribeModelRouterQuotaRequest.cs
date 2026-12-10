@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelRouterQuotaRequest : AbstractModel
+    public class DescribeModelRouterQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配额类型</p>
         /// </summary>
-        [JsonProperty("QuotaTypes")]
+        [Newtonsoft.Json.JsonProperty("QuotaTypes")]
         public string[] QuotaTypes{ get; set; }
 
         /// <summary>
         /// <p>要查询的资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
         /// <summary>
         /// <p>需要展示的字段</p><p>枚举值：</p><ul><li>Used： 已使用的配额数量</li><li>Available： 剩余的配额数量</li></ul>
         /// </summary>
-        [JsonProperty("DisplayFields")]
+        [Newtonsoft.Json.JsonProperty("DisplayFields")]
         public string[] DisplayFields{ get; set; }
 
 

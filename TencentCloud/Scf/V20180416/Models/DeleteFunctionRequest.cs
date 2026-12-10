@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteFunctionRequest : AbstractModel
+    public class DeleteFunctionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的函数名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 函数所属命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 填写需要删除的版本号，不填默认删除函数下全部版本。
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ds.V20180523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateContractByUploadRequest : AbstractModel
+    public class CreateContractByUploadRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名ContractMng
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 操作名CreateContractByUpload
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 签署人信息
         /// </summary>
-        [JsonProperty("SignInfos")]
+        [Newtonsoft.Json.JsonProperty("SignInfos")]
         public SignInfo[] SignInfos{ get; set; }
 
         /// <summary>
         /// 合同上传链接地址
         /// </summary>
-        [JsonProperty("ContractFile")]
+        [Newtonsoft.Json.JsonProperty("ContractFile")]
         public string ContractFile{ get; set; }
 
         /// <summary>
         /// 合同名称
         /// </summary>
-        [JsonProperty("ContractName")]
+        [Newtonsoft.Json.JsonProperty("ContractName")]
         public string ContractName{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remarks")]
+        [Newtonsoft.Json.JsonProperty("Remarks")]
         public string Remarks{ get; set; }
 
         /// <summary>
         /// 合同发起方腾讯云帐号ID（由平台自动填写）
         /// </summary>
-        [JsonProperty("Initiator")]
+        [Newtonsoft.Json.JsonProperty("Initiator")]
         public string Initiator{ get; set; }
 
         /// <summary>
         /// 合同长时间未签署的过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
 

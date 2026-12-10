@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourcePrivilegeDetail : AbstractModel
+    public class ResourcePrivilegeDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public PrivilegeResource Resource{ get; set; }
 
         /// <summary>
         /// 主体
         /// </summary>
-        [JsonProperty("SubjectDetails")]
+        [Newtonsoft.Json.JsonProperty("SubjectDetails")]
         public SubjectInfo[] SubjectDetails{ get; set; }
 
         /// <summary>
         /// 权限详情
         /// </summary>
-        [JsonProperty("PermissionDetails")]
+        [Newtonsoft.Json.JsonProperty("PermissionDetails")]
         public PrivilegeInfo[] PermissionDetails{ get; set; }
 
 

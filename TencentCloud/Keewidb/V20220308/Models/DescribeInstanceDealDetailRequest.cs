@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceDealDetailRequest : AbstractModel
+    public class DescribeInstanceDealDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单交易ID数组，即 [CreateInstances](https://cloud.tencent.com/document/api/1520/86207) 的输出参数DealId。
         /// </summary>
-        [JsonProperty("DealIds")]
+        [Newtonsoft.Json.JsonProperty("DealIds")]
         [System.Obsolete]
         public string[] DealIds{ get; set; }
 
         /// <summary>
         /// 订单号，订单交易ID数组，即 [CreateInstances](https://cloud.tencent.com/document/api/1520/86207) 的输出参数DealName。
         /// </summary>
-        [JsonProperty("DealName")]
+        [Newtonsoft.Json.JsonProperty("DealName")]
         public string DealName{ get; set; }
 
 

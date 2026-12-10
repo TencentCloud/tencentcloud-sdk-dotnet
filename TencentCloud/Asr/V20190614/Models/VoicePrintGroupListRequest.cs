@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoicePrintGroupListRequest : AbstractModel
+    public class VoicePrintGroupListRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RechargeLiveVipRequest : AbstractModel
+    public class RechargeLiveVipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 用户标识。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 交易流水号，用于标记此次充值记录，多次充值记录传入相同的 TradeSerialNo 会判断为失败，可用于防止重提提交造成重复计费。
         /// </summary>
-        [JsonProperty("TradeSerialNo")]
+        [Newtonsoft.Json.JsonProperty("TradeSerialNo")]
         public string TradeSerialNo{ get; set; }
 
         /// <summary>
         /// 房间标识。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
@@ -56,20 +54,20 @@ namespace TencentCloud.Yinsuda.V20220527.Models
         /// <li>186</li>
         /// <li>372</li>
         /// </summary>
-        [JsonProperty("VipDays")]
+        [Newtonsoft.Json.JsonProperty("VipDays")]
         public long? VipDays{ get; set; }
 
         /// <summary>
         /// 充值分类。取值有：room_card-包月房卡; 其他-保留。
         /// </summary>
-        [JsonProperty("GiveType")]
+        [Newtonsoft.Json.JsonProperty("GiveType")]
         public string GiveType{ get; set; }
 
         /// <summary>
         /// 播放场景。默认为Live
         /// <li>Live：直播</li><li>Chat：语聊</li>
         /// </summary>
-        [JsonProperty("PlayScene")]
+        [Newtonsoft.Json.JsonProperty("PlayScene")]
         public string PlayScene{ get; set; }
 
 

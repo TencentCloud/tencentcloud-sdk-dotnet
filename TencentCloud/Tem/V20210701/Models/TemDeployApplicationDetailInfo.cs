@@ -17,100 +17,98 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemDeployApplicationDetailInfo : AbstractModel
+    public class TemDeployApplicationDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分批发布策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeployStrategyConf")]
+        [Newtonsoft.Json.JsonProperty("DeployStrategyConf")]
         public DeployStrategyConf DeployStrategyConf{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 当前状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// beta分批详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BetaBatchDetail")]
+        [Newtonsoft.Json.JsonProperty("BetaBatchDetail")]
         public DeployServiceBatchDetail BetaBatchDetail{ get; set; }
 
         /// <summary>
         /// 其他分批详情
         /// </summary>
-        [JsonProperty("OtherBatchDetail")]
+        [Newtonsoft.Json.JsonProperty("OtherBatchDetail")]
         public DeployServiceBatchDetail[] OtherBatchDetail{ get; set; }
 
         /// <summary>
         /// 老版本pod列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OldVersionPodList")]
+        [Newtonsoft.Json.JsonProperty("OldVersionPodList")]
         public DescribeRunPodPage OldVersionPodList{ get; set; }
 
         /// <summary>
         /// 当前批次id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurrentBatchIndex")]
+        [Newtonsoft.Json.JsonProperty("CurrentBatchIndex")]
         public long? CurrentBatchIndex{ get; set; }
 
         /// <summary>
         /// 错误原因
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 当前批次状态
         /// </summary>
-        [JsonProperty("CurrentBatchStatus")]
+        [Newtonsoft.Json.JsonProperty("CurrentBatchStatus")]
         public string CurrentBatchStatus{ get; set; }
 
         /// <summary>
         /// 新版本version
         /// </summary>
-        [JsonProperty("NewDeployVersion")]
+        [Newtonsoft.Json.JsonProperty("NewDeployVersion")]
         public string NewDeployVersion{ get; set; }
 
         /// <summary>
         /// 旧版本version
         /// </summary>
-        [JsonProperty("OldDeployVersion")]
+        [Newtonsoft.Json.JsonProperty("OldDeployVersion")]
         public string OldDeployVersion{ get; set; }
 
         /// <summary>
         /// 包名称
         /// </summary>
-        [JsonProperty("NewVersionPackageInfo")]
+        [Newtonsoft.Json.JsonProperty("NewVersionPackageInfo")]
         public string NewVersionPackageInfo{ get; set; }
 
         /// <summary>
         /// 下一批次开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NextBatchStartTime")]
+        [Newtonsoft.Json.JsonProperty("NextBatchStartTime")]
         public long? NextBatchStartTime{ get; set; }
 
 

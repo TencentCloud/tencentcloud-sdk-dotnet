@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuVideoParams : AbstractModel
+    public class McuVideoParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输出流视频编码参数。
         /// </summary>
-        [JsonProperty("VideoEncode")]
+        [Newtonsoft.Json.JsonProperty("VideoEncode")]
         public VideoEncode VideoEncode{ get; set; }
 
         /// <summary>
         /// 混流布局参数。
         /// </summary>
-        [JsonProperty("LayoutParams")]
+        [Newtonsoft.Json.JsonProperty("LayoutParams")]
         public McuLayoutParams LayoutParams{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 白色：0xFFFFFF。
         /// 灰色：0x999999。
         /// </summary>
-        [JsonProperty("BackGroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackGroundColor")]
         public string BackGroundColor{ get; set; }
 
         /// <summary>
@@ -55,19 +53,19 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 1，您需要确保图片链接的可访问性，后台单次下载超时时间为10秒，最多重试3次，若最终图片下载失败，背景图片将不会生效。
         /// 2，url可支持字符集：【'0-9','a-z','A-Z','-', '.', '_', '~', ':', '/', '?', '#', '[', ']','@', '!', '&', '(', ')', '*', '+', ',', '%', '=', ';', '|'】，您需要确保url字符在可支持字符集内，若存在可支持字符集外的字符，背景图片将不会生效。
         /// </summary>
-        [JsonProperty("BackgroundImageUrl")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImageUrl")]
         public string BackgroundImageUrl{ get; set; }
 
         /// <summary>
         /// 混流布局的水印参数。
         /// </summary>
-        [JsonProperty("WaterMarkList")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkList")]
         public McuWaterMarkParams[] WaterMarkList{ get; set; }
 
         /// <summary>
         /// 背景图在输出时的显示模式：0为裁剪，1为缩放并显示黑底，2为变比例伸缩。后台默认为变比例伸缩。
         /// </summary>
-        [JsonProperty("BackgroundRenderMode")]
+        [Newtonsoft.Json.JsonProperty("BackgroundRenderMode")]
         public ulong? BackgroundRenderMode{ get; set; }
 
 

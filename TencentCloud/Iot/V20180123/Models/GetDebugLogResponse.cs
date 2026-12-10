@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDebugLogResponse : AbstractModel
+    public class GetDebugLogResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调试日志
         /// </summary>
-        [JsonProperty("DebugLog")]
+        [Newtonsoft.Json.JsonProperty("DebugLog")]
         public DebugLogEntry[] DebugLog{ get; set; }
 
         /// <summary>
         /// 查询游标
         /// </summary>
-        [JsonProperty("ScrollId")]
+        [Newtonsoft.Json.JsonProperty("ScrollId")]
         public string ScrollId{ get; set; }
 
         /// <summary>
         /// 游标超时
         /// </summary>
-        [JsonProperty("ScrollTimeout")]
+        [Newtonsoft.Json.JsonProperty("ScrollTimeout")]
         public ulong? ScrollTimeout{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

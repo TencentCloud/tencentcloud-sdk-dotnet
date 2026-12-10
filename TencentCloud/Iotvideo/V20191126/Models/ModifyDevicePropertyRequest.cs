@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDevicePropertyRequest : AbstractModel
+    public class ModifyDevicePropertyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备TID
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
         /// <summary>
         /// 如果设备处于休眠状态，是否唤醒设备
         /// </summary>
-        [JsonProperty("Wakeup")]
+        [Newtonsoft.Json.JsonProperty("Wakeup")]
         public bool? Wakeup{ get; set; }
 
         /// <summary>
         /// 物模型的分支路径
         /// </summary>
-        [JsonProperty("Branch")]
+        [Newtonsoft.Json.JsonProperty("Branch")]
         public string Branch{ get; set; }
 
         /// <summary>
         /// 写入的物模型数据，如果是json需要转义成字符串
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Value字段是否为数值（float、int）
         /// </summary>
-        [JsonProperty("IsNum")]
+        [Newtonsoft.Json.JsonProperty("IsNum")]
         public bool? IsNum{ get; set; }
 
 

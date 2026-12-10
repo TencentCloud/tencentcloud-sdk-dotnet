@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartClusterForNodeRequest : AbstractModel
+    public class RestartClusterForNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，例如cdwch-xxxx
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 配置文件名称
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// 每次重启的批次
         /// </summary>
-        [JsonProperty("BatchSize")]
+        [Newtonsoft.Json.JsonProperty("BatchSize")]
         public long? BatchSize{ get; set; }
 
         /// <summary>
         /// 重启节点
         /// </summary>
-        [JsonProperty("NodeList")]
+        [Newtonsoft.Json.JsonProperty("NodeList")]
         public string[] NodeList{ get; set; }
 
         /// <summary>
         /// false表示非滚动重启，true表示滚动重启
         /// </summary>
-        [JsonProperty("RollingRestart")]
+        [Newtonsoft.Json.JsonProperty("RollingRestart")]
         public bool? RollingRestart{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWAKSKCredentialConfig : AbstractModel
+    public class AIGWAKSKCredentialConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AccessKeyId</p>
         /// </summary>
-        [JsonProperty("AccessKeyId")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyId")]
         public string AccessKeyId{ get; set; }
 
         /// <summary>
         /// <p>SecretAccessKey</p>
         /// </summary>
-        [JsonProperty("SecretAccessKey")]
+        [Newtonsoft.Json.JsonProperty("SecretAccessKey")]
         public string SecretAccessKey{ get; set; }
 
 

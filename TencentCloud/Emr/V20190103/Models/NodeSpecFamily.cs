@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeSpecFamily : AbstractModel
+    public class NodeSpecFamily : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机型
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// 机型名称
         /// </summary>
-        [JsonProperty("FamilyName")]
+        [Newtonsoft.Json.JsonProperty("FamilyName")]
         public string FamilyName{ get; set; }
 
         /// <summary>
         /// 排序
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// InstanceType的列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceTypes")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypes")]
         public NodeSpecInstanceType[] InstanceTypes{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTagTableVO : AbstractModel
+    public class CreateTagTableVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签表id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

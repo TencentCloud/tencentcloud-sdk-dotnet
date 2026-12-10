@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSAIRelation : AbstractModel
+    public class DDoSAIRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// off(关闭)
         /// ]
         /// </summary>
-        [JsonProperty("DDoSAI")]
+        [Newtonsoft.Json.JsonProperty("DDoSAI")]
         public string DDoSAI{ get; set; }
 
         /// <summary>
         /// AI防护开关所属的资源实例
         /// </summary>
-        [JsonProperty("InstanceDetailList")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetailList")]
         public InstanceRelation[] InstanceDetailList{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalMediaInfo : AbstractModel
+    public class ExternalMediaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目前仅支持绑定 COS 桶的媒体，请填写存储对象 Key 值，例如：`example-folder/example.mp4`。
         /// </summary>
-        [JsonProperty("MediaKey")]
+        [Newtonsoft.Json.JsonProperty("MediaKey")]
         public string MediaKey{ get; set; }
 
         /// <summary>
         /// 该字段废弃，请勿使用。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         [System.Obsolete]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// 媒资挂载的存储 Id。
         /// </summary>
-        [JsonProperty("StorageId")]
+        [Newtonsoft.Json.JsonProperty("StorageId")]
         public string StorageId{ get; set; }
 
 

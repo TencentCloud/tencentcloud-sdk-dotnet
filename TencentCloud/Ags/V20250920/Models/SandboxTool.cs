@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SandboxTool : AbstractModel
+    public class SandboxTool : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>沙箱工具唯一标识符</p>
         /// </summary>
-        [JsonProperty("ToolId")]
+        [Newtonsoft.Json.JsonProperty("ToolId")]
         public string ToolId{ get; set; }
 
         /// <summary>
         /// <p>沙箱工具名称，长度 1-50 字符，支持中英文、数字、下划线。同一 AppId 下沙箱工具名称必须唯一</p>
         /// </summary>
-        [JsonProperty("ToolName")]
+        [Newtonsoft.Json.JsonProperty("ToolName")]
         public string ToolName{ get; set; }
 
         /// <summary>
         /// <p>沙箱工具类型，取值：browser（浏览器工具）、code-interpreter（代码解释器工具）、computer（计算机控制工具）、mobile（移动设备工具）</p>
         /// </summary>
-        [JsonProperty("ToolType")]
+        [Newtonsoft.Json.JsonProperty("ToolType")]
         public string ToolType{ get; set; }
 
         /// <summary>
         /// <p>沙箱工具状态，取值：CREATING（创建中）、ACTIVE（可用）、DELETING（删除中）、FAILED（失败）</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>沙箱工具描述信息，最大长度 200 字符</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>是否常驻沙箱</p>
         /// </summary>
-        [JsonProperty("Persistent")]
+        [Newtonsoft.Json.JsonProperty("Persistent")]
         public bool? Persistent{ get; set; }
 
         /// <summary>
         /// <p>默认超时时间，支持格式：5m、300s、1h 等，不指定则使用系统默认值（5 分钟）。最大 24 小时</p>
         /// </summary>
-        [JsonProperty("DefaultTimeoutSeconds")]
+        [Newtonsoft.Json.JsonProperty("DefaultTimeoutSeconds")]
         public ulong? DefaultTimeoutSeconds{ get; set; }
 
         /// <summary>
         /// <p>网络配置</p>
         /// </summary>
-        [JsonProperty("NetworkConfiguration")]
+        [Newtonsoft.Json.JsonProperty("NetworkConfiguration")]
         public NetworkConfiguration NetworkConfiguration{ get; set; }
 
         /// <summary>
         /// <p>标签规格，包含资源标签绑定关系。用于为沙箱工具绑定标签，支持多种资源类型的标签绑定</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>沙箱工具创建时间，格式：ISO8601</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>沙箱工具更新时间，格式：ISO8601</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>沙箱工具绑定角色ARN</p>
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
         /// <p>沙箱工具中实例存储挂载配置</p>
         /// </summary>
-        [JsonProperty("StorageMounts")]
+        [Newtonsoft.Json.JsonProperty("StorageMounts")]
         public StorageMount[] StorageMounts{ get; set; }
 
         /// <summary>
         /// <p>沙箱工具自定义配置</p>
         /// </summary>
-        [JsonProperty("CustomConfiguration")]
+        [Newtonsoft.Json.JsonProperty("CustomConfiguration")]
         public CustomConfigurationDetail CustomConfiguration{ get; set; }
 
         /// <summary>
         /// <p>沙箱工具日志推送相关配置</p>
         /// </summary>
-        [JsonProperty("LogConfiguration")]
+        [Newtonsoft.Json.JsonProperty("LogConfiguration")]
         public LogConfiguration LogConfiguration{ get; set; }
 
         /// <summary>
         /// <p>桌面电脑环境类沙箱配置</p>
         /// </summary>
-        [JsonProperty("ComputerConfiguration")]
+        [Newtonsoft.Json.JsonProperty("ComputerConfiguration")]
         public ComputerConfiguration ComputerConfiguration{ get; set; }
 
         /// <summary>
         /// <p>用于说明沙箱工具处于该状态的原因</p>
         /// </summary>
-        [JsonProperty("StatusReason")]
+        [Newtonsoft.Json.JsonProperty("StatusReason")]
         public string StatusReason{ get; set; }
 
 

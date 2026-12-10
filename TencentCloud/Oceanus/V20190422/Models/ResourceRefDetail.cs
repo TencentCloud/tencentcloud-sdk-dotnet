@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceRefDetail : AbstractModel
+    public class ResourceRefDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源版本，-1表示使用最新版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public long? Version{ get; set; }
 
         /// <summary>
         /// 资源名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 1: 主资源
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 1: 系统内置资源
         /// </summary>
-        [JsonProperty("SystemProvide")]
+        [Newtonsoft.Json.JsonProperty("SystemProvide")]
         public long? SystemProvide{ get; set; }
 
         /// <summary>
         /// Connector
         /// </summary>
-        [JsonProperty("Connector")]
+        [Newtonsoft.Json.JsonProperty("Connector")]
         public string Connector{ get; set; }
 
         /// <summary>
         /// Connector版本
         /// </summary>
-        [JsonProperty("ConnectorVersion")]
+        [Newtonsoft.Json.JsonProperty("ConnectorVersion")]
         public string ConnectorVersion{ get; set; }
 
 

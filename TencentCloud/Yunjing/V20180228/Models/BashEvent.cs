@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BashEvent : AbstractModel
+    public class BashEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 云镜ID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 主机ID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 主机内网IP
         /// </summary>
-        [JsonProperty("Hostip")]
+        [Newtonsoft.Json.JsonProperty("Hostip")]
         public string Hostip{ get; set; }
 
         /// <summary>
         /// 执行用户名
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 平台类型
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public ulong? Platform{ get; set; }
 
         /// <summary>
         /// 执行命令
         /// </summary>
-        [JsonProperty("BashCmd")]
+        [Newtonsoft.Json.JsonProperty("BashCmd")]
         public string BashCmd{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 规则等级
         /// </summary>
-        [JsonProperty("RuleLevel")]
+        [Newtonsoft.Json.JsonProperty("RuleLevel")]
         public ulong? RuleLevel{ get; set; }
 
         /// <summary>
         /// 处理状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 发生时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 主机名
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
 

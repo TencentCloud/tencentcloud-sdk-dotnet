@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperationCountLimit : AbstractModel
+    public class OperationCountLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例操作。取值范围：<br><li>`INSTANCE_DEGRADE`：降配操作</li><li>`INTERNET_CHARGE_TYPE_CHANGE`：修改网络带宽计费模式</li>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 当前已使用次数，如果返回值为-1表示该操作无次数限制。
         /// </summary>
-        [JsonProperty("CurrentCount")]
+        [Newtonsoft.Json.JsonProperty("CurrentCount")]
         public long? CurrentCount{ get; set; }
 
         /// <summary>
         /// 操作次数最高额度，如果返回值为-1表示该操作无次数限制，如果返回值为0表示不支持调整配置。
         /// </summary>
-        [JsonProperty("LimitCount")]
+        [Newtonsoft.Json.JsonProperty("LimitCount")]
         public long? LimitCount{ get; set; }
 
 

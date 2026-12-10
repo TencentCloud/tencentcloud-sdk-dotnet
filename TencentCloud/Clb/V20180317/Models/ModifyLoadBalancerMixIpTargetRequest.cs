@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoadBalancerMixIpTargetRequest : AbstractModel
+    public class ModifyLoadBalancerMixIpTargetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID数组，默认支持20个负载均衡实例ID。
         /// 可以通过 [DescribeLoadBalancers](https://cloud.tencent.com/document/product/1108/48459) 接口查询。
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
         /// <summary>
         /// 开启/关闭IPv6FullChain负载均衡7层监听器支持混绑IPv4/IPv6目标特性。
         /// </summary>
-        [JsonProperty("MixIpTarget")]
+        [Newtonsoft.Json.JsonProperty("MixIpTarget")]
         public bool? MixIpTarget{ get; set; }
 
 

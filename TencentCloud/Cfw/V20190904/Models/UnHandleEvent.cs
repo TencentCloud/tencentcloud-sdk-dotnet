@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnHandleEvent : AbstractModel
+    public class UnHandleEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 伪攻击链类型
         /// </summary>
-        [JsonProperty("EventTableListStruct")]
+        [Newtonsoft.Json.JsonProperty("EventTableListStruct")]
         public UnHandleEventDetail[] EventTableListStruct{ get; set; }
 
         /// <summary>
         /// 1 是  0否
         /// </summary>
-        [JsonProperty("BaseLineUser")]
+        [Newtonsoft.Json.JsonProperty("BaseLineUser")]
         public ulong? BaseLineUser{ get; set; }
 
         /// <summary>
         /// 1 打开 0 关闭
         /// </summary>
-        [JsonProperty("BaseLineInSwitch")]
+        [Newtonsoft.Json.JsonProperty("BaseLineInSwitch")]
         public ulong? BaseLineInSwitch{ get; set; }
 
         /// <summary>
         /// 1 打开 0 关闭
         /// </summary>
-        [JsonProperty("BaseLineOutSwitch")]
+        [Newtonsoft.Json.JsonProperty("BaseLineOutSwitch")]
         public ulong? BaseLineOutSwitch{ get; set; }
 
         /// <summary>
         /// vpc间防火墙实例数量
         /// </summary>
-        [JsonProperty("VpcFwCount")]
+        [Newtonsoft.Json.JsonProperty("VpcFwCount")]
         public ulong? VpcFwCount{ get; set; }
 
 

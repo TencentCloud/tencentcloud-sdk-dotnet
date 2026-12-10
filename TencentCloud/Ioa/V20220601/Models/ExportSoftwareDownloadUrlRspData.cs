@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportSoftwareDownloadUrlRspData : AbstractModel
+    public class ExportSoftwareDownloadUrlRspData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 下载的url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DownloadURL")]
+        [Newtonsoft.Json.JsonProperty("DownloadURL")]
         public string DownloadURL{ get; set; }
 
         /// <summary>
         /// 超过一定时间走异步任务
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusNotification : AbstractModel
+    public class PrometheusNotification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 收敛时间
         /// </summary>
-        [JsonProperty("RepeatInterval")]
+        [Newtonsoft.Json.JsonProperty("RepeatInterval")]
         public string RepeatInterval{ get; set; }
 
         /// <summary>
         /// 生效起始时间
         /// </summary>
-        [JsonProperty("TimeRangeStart")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeStart")]
         public string TimeRangeStart{ get; set; }
 
         /// <summary>
         /// 生效结束时间
         /// </summary>
-        [JsonProperty("TimeRangeEnd")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeEnd")]
         public string TimeRangeEnd{ get; set; }
 
         /// <summary>
@@ -53,14 +51,14 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 分别代表：短信、邮件、电话、微信
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotifyWay")]
+        [Newtonsoft.Json.JsonProperty("NotifyWay")]
         public string[] NotifyWay{ get; set; }
 
         /// <summary>
         /// 告警接收组（用户组）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiverGroups")]
+        [Newtonsoft.Json.JsonProperty("ReceiverGroups")]
         public ulong?[] ReceiverGroups{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 注：NotifyWay选择CALL，采用该参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneNotifyOrder")]
+        [Newtonsoft.Json.JsonProperty("PhoneNotifyOrder")]
         public ulong?[] PhoneNotifyOrder{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 注：NotifyWay选择CALL，采用该参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneCircleTimes")]
+        [Newtonsoft.Json.JsonProperty("PhoneCircleTimes")]
         public long? PhoneCircleTimes{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 注：NotifyWay选择CALL，采用该参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneInnerInterval")]
+        [Newtonsoft.Json.JsonProperty("PhoneInnerInterval")]
         public long? PhoneInnerInterval{ get; set; }
 
         /// <summary>
@@ -92,7 +90,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 注：NotifyWay选择CALL，采用该参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneCircleInterval")]
+        [Newtonsoft.Json.JsonProperty("PhoneCircleInterval")]
         public long? PhoneCircleInterval{ get; set; }
 
         /// <summary>
@@ -100,7 +98,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 注：NotifyWay选择CALL，采用该参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneArriveNotice")]
+        [Newtonsoft.Json.JsonProperty("PhoneArriveNotice")]
         public bool? PhoneArriveNotice{ get; set; }
 
         /// <summary>
@@ -109,14 +107,14 @@ namespace TencentCloud.Tke.V20180525.Models
         /// webhook
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 如果Type为webhook, 则该字段为必填项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebHook")]
+        [Newtonsoft.Json.JsonProperty("WebHook")]
         public string WebHook{ get; set; }
 
 

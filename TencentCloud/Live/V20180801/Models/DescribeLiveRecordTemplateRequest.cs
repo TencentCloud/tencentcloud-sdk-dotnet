@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveRecordTemplateRequest : AbstractModel
+    public class DescribeLiveRecordTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// [DescribeLiveRecordTemplates](/document/product/267/32609)接口获取到的模板 ID。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
 

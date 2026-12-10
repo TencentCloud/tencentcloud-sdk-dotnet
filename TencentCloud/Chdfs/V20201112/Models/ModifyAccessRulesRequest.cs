@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccessRulesRequest : AbstractModel
+    public class ModifyAccessRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 多个权限规则，上限为10
         /// </summary>
-        [JsonProperty("AccessRules")]
+        [Newtonsoft.Json.JsonProperty("AccessRules")]
         public AccessRule[] AccessRules{ get; set; }
 
 

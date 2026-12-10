@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloseAsyncRecognitionTaskRequest : AbstractModel
+    public class CloseAsyncRecognitionTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 语音流异步识别任务的唯一标识，在创建任务时会返回
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteEdgeCVMInstancesRequest : AbstractModel
+    public class DeleteEdgeCVMInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// cvm id集合
         /// </summary>
-        [JsonProperty("CvmIdSet")]
+        [Newtonsoft.Json.JsonProperty("CvmIdSet")]
         public string[] CvmIdSet{ get; set; }
 
 

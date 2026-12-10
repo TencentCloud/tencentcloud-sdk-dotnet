@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IsolateLibraDBInstanceRequest : AbstractModel
+    public class IsolateLibraDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 只读分析引擎实例 ID 列表
         /// </summary>
-        [JsonProperty("InstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdList")]
         public string[] InstanceIdList{ get; set; }
 
         /// <summary>
         /// 是否是强制隔离
         /// </summary>
-        [JsonProperty("ForceIsolate")]
+        [Newtonsoft.Json.JsonProperty("ForceIsolate")]
         public bool? ForceIsolate{ get; set; }
 
         /// <summary>
         /// 隔离原因类型
         /// </summary>
-        [JsonProperty("IsolateReasonTypes")]
+        [Newtonsoft.Json.JsonProperty("IsolateReasonTypes")]
         public long?[] IsolateReasonTypes{ get; set; }
 
         /// <summary>
         /// 隔离原因
         /// </summary>
-        [JsonProperty("IsolateReason")]
+        [Newtonsoft.Json.JsonProperty("IsolateReason")]
         public string IsolateReason{ get; set; }
 
 

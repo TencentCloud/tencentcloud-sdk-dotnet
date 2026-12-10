@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeliverStorageServiceResponse : AbstractModel
+    public class DeliverStorageServiceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 被转出的云存服务ID
         /// </summary>
-        [JsonProperty("SrcServiceId")]
+        [Newtonsoft.Json.JsonProperty("SrcServiceId")]
         public string SrcServiceId{ get; set; }
 
         /// <summary>
         /// 被转入的云存服务ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 云存服务所在的区域
         /// </summary>
-        [JsonProperty("StorageRegion")]
+        [Newtonsoft.Json.JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
         /// 设备TID
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
         /// <summary>
         /// 视频流通道号。(对于存在多路视频流的设备，如NVR设备，与设备实际视频流通道号对应)
         /// </summary>
-        [JsonProperty("ChnNum")]
+        [Newtonsoft.Json.JsonProperty("ChnNum")]
         public long? ChnNum{ get; set; }
 
         /// <summary>
         /// 终端用户在IoT Video平台的注册ID
         /// </summary>
-        [JsonProperty("AccessId")]
+        [Newtonsoft.Json.JsonProperty("AccessId")]
         public string AccessId{ get; set; }
 
         /// <summary>
         /// 服务开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 服务失效时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
@@ -79,19 +77,19 @@ namespace TencentCloud.Iotvideo.V20191126.Models
         /// 3：已过期。查询不到设备保存在云端的数据。
         /// 4：等待服务生效。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 新增的云存订单列表
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public StorageOrder[] Data{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

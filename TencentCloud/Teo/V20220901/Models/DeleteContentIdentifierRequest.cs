@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteContentIdentifierRequest : AbstractModel
+    public class DeleteContentIdentifierRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内容标识符 ID。
         /// </summary>
-        [JsonProperty("ContentId")]
+        [Newtonsoft.Json.JsonProperty("ContentId")]
         public string ContentId{ get; set; }
 
 

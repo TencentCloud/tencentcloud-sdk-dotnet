@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopParams : AbstractModel
+    public class StopParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全模式：safe
         /// 默认模式：default
         /// </summary>
-        [JsonProperty("StopPolicy")]
+        [Newtonsoft.Json.JsonProperty("StopPolicy")]
         public string StopPolicy{ get; set; }
 
         /// <summary>
         /// 线程数
         /// </summary>
-        [JsonProperty("ThreadCount")]
+        [Newtonsoft.Json.JsonProperty("ThreadCount")]
         public long? ThreadCount{ get; set; }
 
         /// <summary>
         /// 安全停止超时时间，单位秒
         /// </summary>
-        [JsonProperty("GraceDownTime")]
+        [Newtonsoft.Json.JsonProperty("GraceDownTime")]
         public long? GraceDownTime{ get; set; }
 
 

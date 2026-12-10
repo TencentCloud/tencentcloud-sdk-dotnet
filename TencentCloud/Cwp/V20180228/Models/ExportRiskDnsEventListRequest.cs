@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportRiskDnsEventListRequest : AbstractModel
+    public class ExportRiskDnsEventListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -42,19 +40,19 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>BeginTime - String - 是否必填：否 - 最近访问开始时间</li>
         /// <li>EndTime - String - 是否必填：否 - 最近访问结束时间</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 排序方式：[ASC:升序|DESC:降序]
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 排序字段：[AccessCount:请求次数|LastTime:最近请求时间]
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

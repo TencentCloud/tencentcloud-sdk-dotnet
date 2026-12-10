@@ -17,136 +17,134 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcInfo : AbstractModel
+    public class VpcInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC名称。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// VPC实例ID，例如：vpc-azd4dt1c。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC的IPv4 CIDR。
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 是否默认VPC。
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// 是否开启组播。
         /// </summary>
-        [JsonProperty("EnableMulticast")]
+        [Newtonsoft.Json.JsonProperty("EnableMulticast")]
         public bool? EnableMulticast{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// DNS列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DnsServerSet")]
+        [Newtonsoft.Json.JsonProperty("DnsServerSet")]
         public string[] DnsServerSet{ get; set; }
 
         /// <summary>
         /// DHCP域名选项值。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// DHCP选项集ID。
         /// </summary>
-        [JsonProperty("DhcpOptionsId")]
+        [Newtonsoft.Json.JsonProperty("DhcpOptionsId")]
         public string DhcpOptionsId{ get; set; }
 
         /// <summary>
         /// 是否开启DHCP。
         /// </summary>
-        [JsonProperty("EnableDhcp")]
+        [Newtonsoft.Json.JsonProperty("EnableDhcp")]
         public bool? EnableDhcp{ get; set; }
 
         /// <summary>
         /// VPC的IPv6 CIDR。
         /// </summary>
-        [JsonProperty("Ipv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrBlock")]
         public string Ipv6CidrBlock{ get; set; }
 
         /// <summary>
         /// 标签键值对
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// 辅助CIDR
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssistantCidrSet")]
+        [Newtonsoft.Json.JsonProperty("AssistantCidrSet")]
         public AssistantCidr[] AssistantCidrSet{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 地域中文名
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 包含子网数量
         /// </summary>
-        [JsonProperty("SubnetCount")]
+        [Newtonsoft.Json.JsonProperty("SubnetCount")]
         public ulong? SubnetCount{ get; set; }
 
         /// <summary>
         /// 包含实例数量
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
         /// ipv6运营商
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ipv6ISP")]
+        [Newtonsoft.Json.JsonProperty("Ipv6ISP")]
         public string Ipv6ISP{ get; set; }
 
         /// <summary>
         /// 多运营商IPv6 Cidr Block。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ipv6CidrBlockSet")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrBlockSet")]
         public ISPIPv6CidrBlock[] Ipv6CidrBlockSet{ get; set; }
 
 

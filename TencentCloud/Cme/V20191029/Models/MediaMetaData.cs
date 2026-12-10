@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaMetaData : AbstractModel
+    public class MediaMetaData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>大小。</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// <p>容器类型。</p>
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
         /// <p>视频流码率平均值与音频流码率平均值之和，单位：bps。</p>
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public ulong? Bitrate{ get; set; }
 
         /// <summary>
         /// <p>视频流高度的最大值，单位：px。</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// <p>视频流宽度的最大值，单位：px。</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// <p>时长，单位：秒。</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// <p>视频拍摄时的选择角度，单位：度</p>
         /// </summary>
-        [JsonProperty("Rotate")]
+        [Newtonsoft.Json.JsonProperty("Rotate")]
         public long? Rotate{ get; set; }
 
         /// <summary>
         /// <p>视频流信息。</p>
         /// </summary>
-        [JsonProperty("VideoStreamInfoSet")]
+        [Newtonsoft.Json.JsonProperty("VideoStreamInfoSet")]
         public VideoStreamInfo[] VideoStreamInfoSet{ get; set; }
 
         /// <summary>
         /// <p>音频流信息。</p>
         /// </summary>
-        [JsonProperty("AudioStreamInfoSet")]
+        [Newtonsoft.Json.JsonProperty("AudioStreamInfoSet")]
         public AudioStreamInfo[] AudioStreamInfoSet{ get; set; }
 
 

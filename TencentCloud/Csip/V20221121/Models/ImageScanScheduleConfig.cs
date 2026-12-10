@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageScanScheduleConfig : AbstractModel
+    public class ImageScanScheduleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>周期类型</p><p>枚举值：</p><ul><li>DAILY： 每天</li><li>WEEKLY： 每周</li><li>MONTHLY： 每月</li></ul>
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// <p>具体日期。周类型时: 1-7 (周一到周日); 月类型时: 1-31; 日类型时不生效。</p>
         /// </summary>
-        [JsonProperty("CycleDays")]
+        [Newtonsoft.Json.JsonProperty("CycleDays")]
         public ulong?[] CycleDays{ get; set; }
 
         /// <summary>
         /// <p>扫描开始时间</p><p>参数格式：hh:mm</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>时区</p>
         /// </summary>
-        [JsonProperty("Timezone")]
+        [Newtonsoft.Json.JsonProperty("Timezone")]
         public string Timezone{ get; set; }
 
 

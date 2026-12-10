@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GrafanaChannel : AbstractModel
+    public class GrafanaChannel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>渠道 ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// <p>渠道名</p>
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// <p>告警通道模板 ID 数组</p>
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public string[] Receivers{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// <p>告警渠道的所有生效组织</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrganizationIds")]
+        [Newtonsoft.Json.JsonProperty("OrganizationIds")]
         public string[] OrganizationIds{ get; set; }
 
 

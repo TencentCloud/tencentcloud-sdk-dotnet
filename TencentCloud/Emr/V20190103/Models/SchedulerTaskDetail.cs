@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchedulerTaskDetail : AbstractModel
+    public class SchedulerTaskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 步骤
         /// </summary>
-        [JsonProperty("Step")]
+        [Newtonsoft.Json.JsonProperty("Step")]
         public string Step{ get; set; }
 
         /// <summary>
         /// 进度
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public string Progress{ get; set; }
 
         /// <summary>
         /// 失败信息
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
         /// 用来获取详情的id
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public ulong? JobId{ get; set; }
 
 

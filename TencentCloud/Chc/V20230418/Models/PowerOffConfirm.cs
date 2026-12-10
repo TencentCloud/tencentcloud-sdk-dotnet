@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PowerOffConfirm : AbstractModel
+    public class PowerOffConfirm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 联系人
         /// </summary>
-        [JsonProperty("ConfirmContact")]
+        [Newtonsoft.Json.JsonProperty("ConfirmContact")]
         public string ConfirmContact{ get; set; }
 
         /// <summary>
         /// 联系人电话
         /// </summary>
-        [JsonProperty("ConfirmContactNumber")]
+        [Newtonsoft.Json.JsonProperty("ConfirmContactNumber")]
         public string ConfirmContactNumber{ get; set; }
 
 

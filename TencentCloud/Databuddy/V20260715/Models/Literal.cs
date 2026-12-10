@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Literal : AbstractModel
+    public class Literal : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public string DataType{ get; set; }
 
 

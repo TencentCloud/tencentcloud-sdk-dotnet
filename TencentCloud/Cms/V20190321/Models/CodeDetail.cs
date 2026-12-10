@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CodeDetail : AbstractModel
+    public class CodeDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 二维码文本的编码格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StrCharset")]
+        [Newtonsoft.Json.JsonProperty("StrCharset")]
         public string StrCharset{ get; set; }
 
         /// <summary>
         /// 二维码在图片中的位置，由边界点的坐标表示
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QrCodePosition")]
+        [Newtonsoft.Json.JsonProperty("QrCodePosition")]
         public CodePosition[] QrCodePosition{ get; set; }
 
         /// <summary>
         /// 二维码的文本内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StrQrCodeText")]
+        [Newtonsoft.Json.JsonProperty("StrQrCodeText")]
         public string StrQrCodeText{ get; set; }
 
         /// <summary>
         /// 二维码的类型：1:ONED_BARCODE，2:QRCOD，3:WXCODE，4:PDF417，5:DATAMATRIX
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uint32QrCodeType")]
+        [Newtonsoft.Json.JsonProperty("Uint32QrCodeType")]
         public long? Uint32QrCodeType{ get; set; }
 
         /// <summary>
         /// 二维码文本的编码格式（已废弃）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeCharset")]
+        [Newtonsoft.Json.JsonProperty("CodeCharset")]
         public string CodeCharset{ get; set; }
 
         /// <summary>
         /// 二维码在图片中的位置，由边界点的坐标表示（已废弃）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodePosition")]
+        [Newtonsoft.Json.JsonProperty("CodePosition")]
         public CodePosition[] CodePosition{ get; set; }
 
         /// <summary>
         /// 二维码的文本内容（已废弃）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeText")]
+        [Newtonsoft.Json.JsonProperty("CodeText")]
         public string CodeText{ get; set; }
 
         /// <summary>
         /// 二维码的类型：1:ONED_BARCODE，2:QRCOD，3:WXCODE，4:PDF417，5:DATAMATRIX（已废弃）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeType")]
+        [Newtonsoft.Json.JsonProperty("CodeType")]
         public long? CodeType{ get; set; }
 
 

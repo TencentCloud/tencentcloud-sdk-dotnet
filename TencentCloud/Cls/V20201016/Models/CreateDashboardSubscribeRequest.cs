@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDashboardSubscribeRequest : AbstractModel
+    public class CreateDashboardSubscribeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,14 +29,14 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 长度不能超过128字节
         /// - 不能包含字符'|'
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 仪表盘Id。
         /// - 通过[获取仪表盘](https://cloud.tencent.com/document/product/614/95636)获取仪表盘Id。
         /// </summary>
-        [JsonProperty("DashboardId")]
+        [Newtonsoft.Json.JsonProperty("DashboardId")]
         public string DashboardId{ get; set; }
 
         /// <summary>
@@ -50,13 +48,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - {月份} 取值范围： 1 ~ 12 
         /// - {星期} 取值范围： 0 ~ 6 【0:星期日， 6星期六】
         /// </summary>
-        [JsonProperty("Cron")]
+        [Newtonsoft.Json.JsonProperty("Cron")]
         public string Cron{ get; set; }
 
         /// <summary>
         /// 仪表盘订阅数据。
         /// </summary>
-        [JsonProperty("SubscribeData")]
+        [Newtonsoft.Json.JsonProperty("SubscribeData")]
         public DashboardSubscribeData SubscribeData{ get; set; }
 
 

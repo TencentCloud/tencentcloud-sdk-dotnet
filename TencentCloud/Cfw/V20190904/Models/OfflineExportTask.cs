@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OfflineExportTask : AbstractModel
+    public class OfflineExportTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 日志总数
         /// </summary>
-        [JsonProperty("DataLength")]
+        [Newtonsoft.Json.JsonProperty("DataLength")]
         public ulong? DataLength{ get; set; }
 
         /// <summary>
         /// 任务状态，0等待下载，1下载中，2下载完成，3下载失败，4文件过期
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 文件过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 下载进度
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// 导出失败信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
         /// <summary>
         /// 是否使用Cos
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UseUserCos")]
+        [Newtonsoft.Json.JsonProperty("UseUserCos")]
         public long? UseUserCos{ get; set; }
 
 

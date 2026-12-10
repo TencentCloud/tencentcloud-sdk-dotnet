@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddAttackWhiteRuleRequest : AbstractModel
+    public class AddAttackWhiteRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 规则状态，0表示关闭，1表示开启
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 匹配规则项列表
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public UserWhiteRuleItem[] Rules{ get; set; }
 
         /// <summary>
         /// 规则序号
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 规则Id
         /// </summary>
-        [JsonProperty("SignatureId")]
+        [Newtonsoft.Json.JsonProperty("SignatureId")]
         public string SignatureId{ get; set; }
 
         /// <summary>
         /// 加白的规则ID列表
         /// </summary>
-        [JsonProperty("SignatureIds")]
+        [Newtonsoft.Json.JsonProperty("SignatureIds")]
         public string[] SignatureIds{ get; set; }
 
         /// <summary>
         /// 加白的大类规则ID
         /// </summary>
-        [JsonProperty("TypeIds")]
+        [Newtonsoft.Json.JsonProperty("TypeIds")]
         public string[] TypeIds{ get; set; }
 
         /// <summary>
         /// 0:按照特定规则ID加白, 1:按照规则类型加白
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// 规则名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

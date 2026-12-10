@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JavaMemShellInfo : AbstractModel
+    public class JavaMemShellInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 服务器名称
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 服务器IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 内存马类型  0:Filter型 1:Listener型 2:Servlet型 3:Interceptors型 4:Agent型 5:其他
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 说明
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 首次发现时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 最近检测时间
         /// </summary>
-        [JsonProperty("RecentFoundTime")]
+        [Newtonsoft.Json.JsonProperty("RecentFoundTime")]
         public string RecentFoundTime{ get; set; }
 
         /// <summary>
         /// 处理状态  0 -- 待处理 1 -- 已加白 2 -- 已删除 3 - 已忽略  4 - 已手动处理
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 服务器quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 主机额外信息
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// 服务器uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 类名
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
         /// <summary>
         /// 父类名
         /// </summary>
-        [JsonProperty("SuperClassName")]
+        [Newtonsoft.Json.JsonProperty("SuperClassName")]
         public string SuperClassName{ get; set; }
 
         /// <summary>
         /// 继承的接口
         /// </summary>
-        [JsonProperty("Interfaces")]
+        [Newtonsoft.Json.JsonProperty("Interfaces")]
         public string Interfaces{ get; set; }
 
         /// <summary>
         /// 注释
         /// </summary>
-        [JsonProperty("Annotations")]
+        [Newtonsoft.Json.JsonProperty("Annotations")]
         public string Annotations{ get; set; }
 
         /// <summary>
         /// 所属的类加载器
         /// </summary>
-        [JsonProperty("LoaderClassName")]
+        [Newtonsoft.Json.JsonProperty("LoaderClassName")]
         public string LoaderClassName{ get; set; }
 
 

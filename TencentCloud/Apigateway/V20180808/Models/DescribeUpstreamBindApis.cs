@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUpstreamBindApis : AbstractModel
+    public class DescribeUpstreamBindApis : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 绑定的API信息
         /// </summary>
-        [JsonProperty("BindApiSet")]
+        [Newtonsoft.Json.JsonProperty("BindApiSet")]
         public BindApiInfo[] BindApiSet{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocParseConfig : AbstractModel
+    public class DocParseConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内容过滤配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContentFilter")]
+        [Newtonsoft.Json.JsonProperty("ContentFilter")]
         public ContentFilter ContentFilter{ get; set; }
 
         /// <summary>
         /// <p>文档解析策略：1=OCR解析 2=智能解析 3=MLLM解析；不传默认智能解析<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>DOC_PARSE_STRATEGY_UNKNOWN</td><td>0</td><td>未指定，走服务端默认（智能解析）</td></tr><tr><td>DOC_PARSE_STRATEGY_OCR</td><td>1</td><td>OCR 解析</td></tr><tr><td>DOC_PARSE_STRATEGY_SMART</td><td>2</td><td>智能解析（按图片类型自动选择：数据图/思维导图/架构图/流程图用 MLLM，其他图片用 OCR）</td></tr><tr><td>DOC_PARSE_STRATEGY_MLLM</td><td>3</td><td>MLLM 解析</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("ParseStrategy")]
+        [Newtonsoft.Json.JsonProperty("ParseStrategy")]
         public long? ParseStrategy{ get; set; }
 
         /// <summary>
         /// <p>分割规则</p>
         /// </summary>
-        [JsonProperty("SplitRule")]
+        [Newtonsoft.Json.JsonProperty("SplitRule")]
         public string SplitRule{ get; set; }
 
 

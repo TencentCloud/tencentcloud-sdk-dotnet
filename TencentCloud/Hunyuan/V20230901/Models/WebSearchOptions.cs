@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebSearchOptions : AbstractModel
+    public class WebSearchOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表示用户注入的知识信息
         /// </summary>
-        [JsonProperty("Knowledge")]
+        [Newtonsoft.Json.JsonProperty("Knowledge")]
         public Knowledge[] Knowledge{ get; set; }
 
         /// <summary>
         /// 用户位置详细信息
         /// </summary>
-        [JsonProperty("UserLocation")]
+        [Newtonsoft.Json.JsonProperty("UserLocation")]
         public UserLocation UserLocation{ get; set; }
 
         /// <summary>
         /// 打开开关，会返回搜索状态
         /// </summary>
-        [JsonProperty("Processes")]
+        [Newtonsoft.Json.JsonProperty("Processes")]
         public bool? Processes{ get; set; }
 
         /// <summary>
         /// 是否开启图文混排
         /// </summary>
-        [JsonProperty("EnableImage")]
+        [Newtonsoft.Json.JsonProperty("EnableImage")]
         public bool? EnableImage{ get; set; }
 
         /// <summary>
         /// 是否开启音乐
         /// </summary>
-        [JsonProperty("EnableMusic")]
+        [Newtonsoft.Json.JsonProperty("EnableMusic")]
         public bool? EnableMusic{ get; set; }
 
 

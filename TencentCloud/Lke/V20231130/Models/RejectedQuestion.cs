@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RejectedQuestion : AbstractModel
+    public class RejectedQuestion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RejectedBizId")]
+        [Newtonsoft.Json.JsonProperty("RejectedBizId")]
         public string RejectedBizId{ get; set; }
 
         /// <summary>
@@ -38,21 +36,21 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// 发布状态(1 待发布 2 发布中 3 已发布 4 发布失败)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 状态描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsAllowEdit")]
+        [Newtonsoft.Json.JsonProperty("IsAllowEdit")]
         public bool? IsAllowEdit{ get; set; }
 
         /// <summary>
@@ -76,21 +74,21 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsAllowDelete")]
+        [Newtonsoft.Json.JsonProperty("IsAllowDelete")]
         public bool? IsAllowDelete{ get; set; }
 
         /// <summary>
         /// 操作人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 拒答生效域: 1-不生效；2-仅开发域生效；3-仅发布域生效；4-开发域和发布域均生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableScope")]
+        [Newtonsoft.Json.JsonProperty("EnableScope")]
         public long? EnableScope{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Ape.V20200513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageResponse : AbstractModel
+    public class DescribeImageResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片ID
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public ulong? ImageId{ get; set; }
 
         /// <summary>
         /// 图片标题
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 图片描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 图片预览链接
         /// </summary>
-        [JsonProperty("PreviewUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewUrl")]
         public string PreviewUrl{ get; set; }
 
         /// <summary>
         /// 图片缩略图
         /// </summary>
-        [JsonProperty("ThumbUrl")]
+        [Newtonsoft.Json.JsonProperty("ThumbUrl")]
         public string ThumbUrl{ get; set; }
 
         /// <summary>
         /// 图片供应商
         /// </summary>
-        [JsonProperty("Vendor")]
+        [Newtonsoft.Json.JsonProperty("Vendor")]
         public string Vendor{ get; set; }
 
         /// <summary>
         /// 图片售卖组合信息
         /// </summary>
-        [JsonProperty("Marshals")]
+        [Newtonsoft.Json.JsonProperty("Marshals")]
         public ImageMarshal[] Marshals{ get; set; }
 
         /// <summary>
         /// 宽
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 高
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// 图片格式 jpg/eps/psd/...
         /// </summary>
-        [JsonProperty("ImageFormat")]
+        [Newtonsoft.Json.JsonProperty("ImageFormat")]
         public string ImageFormat{ get; set; }
 
         /// <summary>
         /// 图片类型 摄影图片、插画、漫画、图表、矢量、psd、全景、gif、模板
         /// </summary>
-        [JsonProperty("ImageSenseType")]
+        [Newtonsoft.Json.JsonProperty("ImageSenseType")]
         public string ImageSenseType{ get; set; }
 
         /// <summary>
         /// 关键词，多关键词用空格分隔
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string Keywords{ get; set; }
 
         /// <summary>
         /// 分层图库id
         /// </summary>
-        [JsonProperty("LayeredGalleryId")]
+        [Newtonsoft.Json.JsonProperty("LayeredGalleryId")]
         public long? LayeredGalleryId{ get; set; }
 
         /// <summary>
         /// 构图方式：horizontal:横图、vertical:竖图、square:方图
         /// </summary>
-        [JsonProperty("Orientation")]
+        [Newtonsoft.Json.JsonProperty("Orientation")]
         public string Orientation{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

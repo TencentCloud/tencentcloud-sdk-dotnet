@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewOceanusClusterRequest : AbstractModel
+    public class RenewOceanusClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p><p>参数格式：cluster-xxx</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>续费的时长，单位为月，只支持包年包月集群</p><p>取值范围：[1, 36]</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioInfo : AbstractModel
+    public class AudioInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频码率，取值范围：0 和 [26, 256]，单位：kbps。
         /// 注意：当取值为 0，表示音频码率和原始音频保持一致。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// 音频编码器，可选项：aac,mp3,ac3,flac,mp2。
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 2：双声道，
         /// 6：立体声。
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public long? Channel{ get; set; }
 
         /// <summary>
         /// 采样率，单位：Hz。可选项：32000，44100,48000
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
         /// 音频降噪信息
         /// </summary>
-        [JsonProperty("Denoise")]
+        [Newtonsoft.Json.JsonProperty("Denoise")]
         public Denoise Denoise{ get; set; }
 
         /// <summary>
@@ -64,25 +62,25 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 1：开启，
         /// 默认不开启
         /// </summary>
-        [JsonProperty("EnableMuteAudio")]
+        [Newtonsoft.Json.JsonProperty("EnableMuteAudio")]
         public long? EnableMuteAudio{ get; set; }
 
         /// <summary>
         /// 音频响度信息
         /// </summary>
-        [JsonProperty("LoudnessInfo")]
+        [Newtonsoft.Json.JsonProperty("LoudnessInfo")]
         public LoudnessInfo LoudnessInfo{ get; set; }
 
         /// <summary>
         /// 音频音效增强
         /// </summary>
-        [JsonProperty("AudioEnhance")]
+        [Newtonsoft.Json.JsonProperty("AudioEnhance")]
         public AudioEnhance AudioEnhance{ get; set; }
 
         /// <summary>
         /// 去除混音
         /// </summary>
-        [JsonProperty("RemoveReverb")]
+        [Newtonsoft.Json.JsonProperty("RemoveReverb")]
         public RemoveReverb RemoveReverb{ get; set; }
 
 

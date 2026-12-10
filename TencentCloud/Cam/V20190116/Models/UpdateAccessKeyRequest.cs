@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAccessKeyRequest : AbstractModel
+    public class UpdateAccessKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定需要更新的AccessKeyId
         /// </summary>
-        [JsonProperty("AccessKeyId")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyId")]
         public string AccessKeyId{ get; set; }
 
         /// <summary>
         /// 密钥状态，激活（Active）或未激活（Inactive）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 指定用户Uin，不填默认为当前用户更新访问密钥
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public ulong? TargetUin{ get; set; }
 
 

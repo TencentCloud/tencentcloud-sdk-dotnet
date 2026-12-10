@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudAppRoute : AbstractModel
+    public class CloudAppRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务跟路由</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>服务类型</p><p>枚举值：</p><ul><li>http-function： HTTP 云函数</li><li>function： 普通云函数</li><li>static-hosting： 静态托管</li></ul>
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// <p>服务名称</p>
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>目标路径，暂不支持</p>
         /// </summary>
-        [JsonProperty("TargetPath")]
+        [Newtonsoft.Json.JsonProperty("TargetPath")]
         public string TargetPath{ get; set; }
 
 

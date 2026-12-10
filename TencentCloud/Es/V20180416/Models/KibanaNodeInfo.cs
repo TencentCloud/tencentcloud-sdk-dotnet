@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KibanaNodeInfo : AbstractModel
+    public class KibanaNodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Kibana节点规格
         /// </summary>
-        [JsonProperty("KibanaNodeType")]
+        [Newtonsoft.Json.JsonProperty("KibanaNodeType")]
         public string KibanaNodeType{ get; set; }
 
         /// <summary>
         /// Kibana节点个数
         /// </summary>
-        [JsonProperty("KibanaNodeNum")]
+        [Newtonsoft.Json.JsonProperty("KibanaNodeNum")]
         public ulong? KibanaNodeNum{ get; set; }
 
         /// <summary>
         /// Kibana节点CPU数
         /// </summary>
-        [JsonProperty("KibanaNodeCpuNum")]
+        [Newtonsoft.Json.JsonProperty("KibanaNodeCpuNum")]
         public ulong? KibanaNodeCpuNum{ get; set; }
 
         /// <summary>
         /// Kibana节点内存GB
         /// </summary>
-        [JsonProperty("KibanaNodeMemSize")]
+        [Newtonsoft.Json.JsonProperty("KibanaNodeMemSize")]
         public ulong? KibanaNodeMemSize{ get; set; }
 
         /// <summary>
         /// Kibana节点磁盘类型
         /// </summary>
-        [JsonProperty("KibanaNodeDiskType")]
+        [Newtonsoft.Json.JsonProperty("KibanaNodeDiskType")]
         public string KibanaNodeDiskType{ get; set; }
 
         /// <summary>
         /// Kibana节点磁盘大小
         /// </summary>
-        [JsonProperty("KibanaNodeDiskSize")]
+        [Newtonsoft.Json.JsonProperty("KibanaNodeDiskSize")]
         public ulong? KibanaNodeDiskSize{ get; set; }
 
 

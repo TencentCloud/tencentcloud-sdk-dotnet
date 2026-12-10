@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListVideoDownloadTaskRequest : AbstractModel
+    public class ListVideoDownloadTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备名称，用于模糊搜索
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 通道名称，用于模糊搜索
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// 任务状态（0：准备中，1：执行中，2：已完成，3：失败）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 排序规则（仅支持 StartTime，倒序为-StartTime）
         /// </summary>
-        [JsonProperty("SortRule")]
+        [Newtonsoft.Json.JsonProperty("SortRule")]
         public string SortRule{ get; set; }
 
         /// <summary>
         /// 响应是否携带预览地址(0:不携带；1:携带)
         /// </summary>
-        [JsonProperty("WithPreviewUrl")]
+        [Newtonsoft.Json.JsonProperty("WithPreviewUrl")]
         public long? WithPreviewUrl{ get; set; }
 
         /// <summary>
         /// 分页页数
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 下载任务 ID
         /// </summary>
-        [JsonProperty("DownloadTaskId")]
+        [Newtonsoft.Json.JsonProperty("DownloadTaskId")]
         public string DownloadTaskId{ get; set; }
 
         /// <summary>
         /// 下载地址过期时间，单位秒，最大为 1 天， 86400秒
         /// </summary>
-        [JsonProperty("UrlExpires")]
+        [Newtonsoft.Json.JsonProperty("UrlExpires")]
         public long? UrlExpires{ get; set; }
 
         /// <summary>
         /// 任务日期，默认当天
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
 

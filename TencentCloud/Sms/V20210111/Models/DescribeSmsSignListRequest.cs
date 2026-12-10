@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSmsSignListRequest : AbstractModel
+    public class DescribeSmsSignListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否国际/港澳台短信：<br>0：表示国内短信。<br>1：表示国际/港澳台短信。</p>
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
         /// <summary>
         /// <p>签名 ID 数组。<br>注：默认数组最大长度100。</p>
         /// </summary>
-        [JsonProperty("SignIdSet")]
+        [Newtonsoft.Json.JsonProperty("SignIdSet")]
         public ulong?[] SignIdSet{ get; set; }
 
         /// <summary>
         /// <p>最大上限，最多100。注：默认为10，SignIdSet 为空时启用。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移量。注：默认为0，SignIdSet 为空时启用。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

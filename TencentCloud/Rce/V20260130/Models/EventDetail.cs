@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventDetail : AbstractModel
+    public class EventDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>登录</p>
         /// </summary>
-        [JsonProperty("Login")]
+        [Newtonsoft.Json.JsonProperty("Login")]
         public LoginEvent Login{ get; set; }
 
         /// <summary>
         /// <p>注册（变更用户信息）</p>
         /// </summary>
-        [JsonProperty("Register")]
+        [Newtonsoft.Json.JsonProperty("Register")]
         public RegisterEvent Register{ get; set; }
 
         /// <summary>
         /// <p>创建订单</p>
         /// </summary>
-        [JsonProperty("CreateOrder")]
+        [Newtonsoft.Json.JsonProperty("CreateOrder")]
         public CreateOrderEvent CreateOrder{ get; set; }
 
         /// <summary>
         /// <p>交易支付</p>
         /// </summary>
-        [JsonProperty("Transaction")]
+        [Newtonsoft.Json.JsonProperty("Transaction")]
         public TransactionEvent Transaction{ get; set; }
 
         /// <summary>
         /// <p>短信</p>
         /// </summary>
-        [JsonProperty("Sms")]
+        [Newtonsoft.Json.JsonProperty("Sms")]
         public SMSEvent Sms{ get; set; }
 
         /// <summary>
         /// <p>拒付</p>
         /// </summary>
-        [JsonProperty("ChargeBack")]
+        [Newtonsoft.Json.JsonProperty("ChargeBack")]
         public ChargeBackEvent ChargeBack{ get; set; }
 
         /// <summary>
         /// <p>登出</p>
         /// </summary>
-        [JsonProperty("Logout")]
+        [Newtonsoft.Json.JsonProperty("Logout")]
         public LogoutEvent Logout{ get; set; }
 
         /// <summary>
         /// <p>修改账号</p>
         /// </summary>
-        [JsonProperty("ModifyAccount")]
+        [Newtonsoft.Json.JsonProperty("ModifyAccount")]
         public ModifyAccountEvent ModifyAccount{ get; set; }
 
         /// <summary>
         /// <p>修改密码</p>
         /// </summary>
-        [JsonProperty("ModifyPassword")]
+        [Newtonsoft.Json.JsonProperty("ModifyPassword")]
         public ModifyPasswordEvent ModifyPassword{ get; set; }
 
         /// <summary>
         /// <p>安全验证</p>
         /// </summary>
-        [JsonProperty("SecurityVerification")]
+        [Newtonsoft.Json.JsonProperty("SecurityVerification")]
         public SecurityVerificationEvent SecurityVerification{ get; set; }
 
         /// <summary>
         /// <p>参加营销活动</p>
         /// </summary>
-        [JsonProperty("AddPromotion")]
+        [Newtonsoft.Json.JsonProperty("AddPromotion")]
         public AddPromotionEvent AddPromotion{ get; set; }
 
         /// <summary>
         /// <p>兑奖</p>
         /// </summary>
-        [JsonProperty("Redeem")]
+        [Newtonsoft.Json.JsonProperty("Redeem")]
         public RedeemEvent Redeem{ get; set; }
 
         /// <summary>
         /// <p>提现</p>
         /// </summary>
-        [JsonProperty("Withdraw")]
+        [Newtonsoft.Json.JsonProperty("Withdraw")]
         public WithdrawEvent Withdraw{ get; set; }
 
         /// <summary>
         /// <p>自定义事件</p>
         /// </summary>
-        [JsonProperty("CustEvent")]
+        [Newtonsoft.Json.JsonProperty("CustEvent")]
         public CustEvent CustEvent{ get; set; }
 
         /// <summary>
         /// <p>扫码</p>
         /// </summary>
-        [JsonProperty("ScanCode")]
+        [Newtonsoft.Json.JsonProperty("ScanCode")]
         public ScanCodeEvent ScanCode{ get; set; }
 
         /// <summary>
         /// <p>抽奖</p>
         /// </summary>
-        [JsonProperty("LuckyDraw")]
+        [Newtonsoft.Json.JsonProperty("LuckyDraw")]
         public LuckyDrawEvent LuckyDraw{ get; set; }
 
         /// <summary>
         /// <p>做任务</p>
         /// </summary>
-        [JsonProperty("Task")]
+        [Newtonsoft.Json.JsonProperty("Task")]
         public TaskEvent Task{ get; set; }
 
         /// <summary>
         /// <p>邀请</p>
         /// </summary>
-        [JsonProperty("Invitation")]
+        [Newtonsoft.Json.JsonProperty("Invitation")]
         public InvitationEvent Invitation{ get; set; }
 
         /// <summary>
         /// <p>领红包</p>
         /// </summary>
-        [JsonProperty("ClaimRedPacket")]
+        [Newtonsoft.Json.JsonProperty("ClaimRedPacket")]
         public ClaimRedPacketEvent ClaimRedPacket{ get; set; }
 
         /// <summary>
         /// <p>浏览</p>
         /// </summary>
-        [JsonProperty("Browse")]
+        [Newtonsoft.Json.JsonProperty("Browse")]
         public BrowseEvent Browse{ get; set; }
 
         /// <summary>
         /// <p>聊天消息</p>
         /// </summary>
-        [JsonProperty("Chat")]
+        [Newtonsoft.Json.JsonProperty("Chat")]
         public ChatEvent Chat{ get; set; }
 
         /// <summary>
         /// <p>编辑角色资料</p>
         /// </summary>
-        [JsonProperty("ModifyRole")]
+        [Newtonsoft.Json.JsonProperty("ModifyRole")]
         public ModifyRoleEvent ModifyRole{ get; set; }
 
         /// <summary>
         /// <p>添加好友</p>
         /// </summary>
-        [JsonProperty("AddFriend")]
+        [Newtonsoft.Json.JsonProperty("AddFriend")]
         public AddFriendEvent AddFriend{ get; set; }
 
         /// <summary>
         /// <p>编辑公会资料</p>
         /// </summary>
-        [JsonProperty("ModifyGuild")]
+        [Newtonsoft.Json.JsonProperty("ModifyGuild")]
         public ModifyGuildEvent ModifyGuild{ get; set; }
 
         /// <summary>
         /// <p>搜索</p>
         /// </summary>
-        [JsonProperty("Search")]
+        [Newtonsoft.Json.JsonProperty("Search")]
         public SearchEvent Search{ get; set; }
 
         /// <summary>
         /// <p>预约</p>
         /// </summary>
-        [JsonProperty("Booking")]
+        [Newtonsoft.Json.JsonProperty("Booking")]
         public BookingEvent Booking{ get; set; }
 
         /// <summary>
         /// <p>账号安全</p>
         /// </summary>
-        [JsonProperty("AccountSecurity")]
+        [Newtonsoft.Json.JsonProperty("AccountSecurity")]
         public AccountSecurityEvent AccountSecurity{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatisticsRecord : AbstractModel
+    public class StatisticsRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>列表单行记录。</p>
         /// </summary>
-        [JsonProperty("Record")]
+        [Newtonsoft.Json.JsonProperty("Record")]
         public string[] Record{ get; set; }
 
 

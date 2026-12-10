@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cat.V20180409.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailedSingleDataDefine : AbstractModel
+    public class DetailedSingleDataDefine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 拨测时间戳
         /// </summary>
-        [JsonProperty("ProbeTime")]
+        [Newtonsoft.Json.JsonProperty("ProbeTime")]
         public ulong? ProbeTime{ get; set; }
 
         /// <summary>
         /// 储存所有string类型字段
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// 储存所有float类型字段
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public Field[] Fields{ get; set; }
 
 

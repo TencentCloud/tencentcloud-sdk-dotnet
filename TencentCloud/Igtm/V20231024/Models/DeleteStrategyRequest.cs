@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteStrategyRequest : AbstractModel
+    public class DeleteStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterMark : AbstractModel
+    public class WaterMark : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印类型，0为图片（默认），1为文字，2为时间戳。
         /// </summary>
-        [JsonProperty("WaterMarkType")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkType")]
         public ulong? WaterMarkType{ get; set; }
 
         /// <summary>
         /// 水印为图片时的参数列表，水印为图片时校验必填。
         /// </summary>
-        [JsonProperty("WaterMarkImage")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkImage")]
         public WaterMarkImage WaterMarkImage{ get; set; }
 
         /// <summary>
         /// 水印为文字时的参数列表，水印为文字时校验必填。
         /// </summary>
-        [JsonProperty("WaterMarkChar")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkChar")]
         public WaterMarkChar WaterMarkChar{ get; set; }
 
         /// <summary>
         /// 水印为时间戳时的参数列表，水印为时间戳时校验必填。
         /// </summary>
-        [JsonProperty("WaterMarkTimestamp")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkTimestamp")]
         public WaterMarkTimestamp WaterMarkTimestamp{ get; set; }
 
 

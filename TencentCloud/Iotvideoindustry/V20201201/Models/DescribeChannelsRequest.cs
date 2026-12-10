@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeChannelsRequest : AbstractModel
+    public class DescribeChannelsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备Id
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 限制，默认0
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 通道类型  0: 未知类型 1: 视频通道 2:  音频通道 3: 告警通道
         /// </summary>
-        [JsonProperty("ChannelTypes")]
+        [Newtonsoft.Json.JsonProperty("ChannelTypes")]
         public ulong?[] ChannelTypes{ get; set; }
 
         /// <summary>
         /// 录制计划ID， 当为"null"值时未绑定录制计划
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// 告警联动场景ID， 当为 -1 值时未绑定场景
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public long? SceneId{ get; set; }
 
 

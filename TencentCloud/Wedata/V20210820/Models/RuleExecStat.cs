@@ -17,115 +17,113 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleExecStat : AbstractModel
+    public class RuleExecStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则运行总数
         /// </summary>
-        [JsonProperty("TotalCnt")]
+        [Newtonsoft.Json.JsonProperty("TotalCnt")]
         public ulong? TotalCnt{ get; set; }
 
         /// <summary>
         /// 环比规则运行总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastTotalCnt")]
+        [Newtonsoft.Json.JsonProperty("LastTotalCnt")]
         public ulong? LastTotalCnt{ get; set; }
 
         /// <summary>
         /// 规则运行总数占比
         /// </summary>
-        [JsonProperty("TotalCntRatio")]
+        [Newtonsoft.Json.JsonProperty("TotalCntRatio")]
         public float? TotalCntRatio{ get; set; }
 
         /// <summary>
         /// 规则运行总数环比变化
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastTotalCntRatio")]
+        [Newtonsoft.Json.JsonProperty("LastTotalCntRatio")]
         public float? LastTotalCntRatio{ get; set; }
 
         /// <summary>
         /// 规则触发数
         /// </summary>
-        [JsonProperty("TriggerCnt")]
+        [Newtonsoft.Json.JsonProperty("TriggerCnt")]
         public ulong? TriggerCnt{ get; set; }
 
         /// <summary>
         /// 环比规则触发数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastTriggerCnt")]
+        [Newtonsoft.Json.JsonProperty("LastTriggerCnt")]
         public ulong? LastTriggerCnt{ get; set; }
 
         /// <summary>
         /// 触发占总数占比
         /// </summary>
-        [JsonProperty("TriggerCntRatio")]
+        [Newtonsoft.Json.JsonProperty("TriggerCntRatio")]
         public float? TriggerCntRatio{ get; set; }
 
         /// <summary>
         /// 环比规则触发数变化
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastTriggerCntRatio")]
+        [Newtonsoft.Json.JsonProperty("LastTriggerCntRatio")]
         public float? LastTriggerCntRatio{ get; set; }
 
         /// <summary>
         /// 规则报警数
         /// </summary>
-        [JsonProperty("AlarmCnt")]
+        [Newtonsoft.Json.JsonProperty("AlarmCnt")]
         public ulong? AlarmCnt{ get; set; }
 
         /// <summary>
         /// 环比规则报警数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastAlarmCnt")]
+        [Newtonsoft.Json.JsonProperty("LastAlarmCnt")]
         public ulong? LastAlarmCnt{ get; set; }
 
         /// <summary>
         /// 报警占总数占比
         /// </summary>
-        [JsonProperty("AlarmCntRatio")]
+        [Newtonsoft.Json.JsonProperty("AlarmCntRatio")]
         public float? AlarmCntRatio{ get; set; }
 
         /// <summary>
         /// 环比报警数变化
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastAlarmCntRatio")]
+        [Newtonsoft.Json.JsonProperty("LastAlarmCntRatio")]
         public float? LastAlarmCntRatio{ get; set; }
 
         /// <summary>
         /// 阻塞发生数
         /// </summary>
-        [JsonProperty("PipelineCnt")]
+        [Newtonsoft.Json.JsonProperty("PipelineCnt")]
         public ulong? PipelineCnt{ get; set; }
 
         /// <summary>
         /// 环比阻塞发生数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastPipelineCnt")]
+        [Newtonsoft.Json.JsonProperty("LastPipelineCnt")]
         public ulong? LastPipelineCnt{ get; set; }
 
         /// <summary>
         /// 阻塞占总数占比
         /// </summary>
-        [JsonProperty("PipelineCntRatio")]
+        [Newtonsoft.Json.JsonProperty("PipelineCntRatio")]
         public float? PipelineCntRatio{ get; set; }
 
         /// <summary>
         /// 环比阻塞发生数变化
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastPipelineCntRatio")]
+        [Newtonsoft.Json.JsonProperty("LastPipelineCntRatio")]
         public float? LastPipelineCntRatio{ get; set; }
 
 

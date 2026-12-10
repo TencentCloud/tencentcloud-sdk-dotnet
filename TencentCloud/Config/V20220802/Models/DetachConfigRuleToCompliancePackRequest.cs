@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetachConfigRuleToCompliancePackRequest : AbstractModel
+    public class DetachConfigRuleToCompliancePackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>合规包ID</p>
         /// </summary>
-        [JsonProperty("CompliancePackId")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackId")]
         public string CompliancePackId{ get; set; }
 
         /// <summary>
         /// <p>规则ID</p>
         /// </summary>
-        [JsonProperty("ConfigRuleId")]
+        [Newtonsoft.Json.JsonProperty("ConfigRuleId")]
         public string ConfigRuleId{ get; set; }
 
 

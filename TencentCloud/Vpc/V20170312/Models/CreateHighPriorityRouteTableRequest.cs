@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHighPriorityRouteTableRequest : AbstractModel
+    public class CreateHighPriorityRouteTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待操作的VPC实例ID。可通过DescribeVpcs接口返回值中的VpcId获取。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 高优路由表名称，最大长度不能超过60个字节。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Bpaas.V20181217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetBpaasApproveDetailResponse : AbstractModel
+    public class GetBpaasApproveDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 申请人uin
         /// </summary>
-        [JsonProperty("ApplyUin")]
+        [Newtonsoft.Json.JsonProperty("ApplyUin")]
         public ulong? ApplyUin{ get; set; }
 
         /// <summary>
         /// 申请人主账号
         /// </summary>
-        [JsonProperty("ApplyOwnUin")]
+        [Newtonsoft.Json.JsonProperty("ApplyOwnUin")]
         public ulong? ApplyOwnUin{ get; set; }
 
         /// <summary>
         /// 申请人昵称
         /// </summary>
-        [JsonProperty("ApplyUinNick")]
+        [Newtonsoft.Json.JsonProperty("ApplyUinNick")]
         public string ApplyUinNick{ get; set; }
 
         /// <summary>
         /// 审批流id
         /// </summary>
-        [JsonProperty("BpaasId")]
+        [Newtonsoft.Json.JsonProperty("BpaasId")]
         public ulong? BpaasId{ get; set; }
 
         /// <summary>
         /// 审批流名称
         /// </summary>
-        [JsonProperty("BpaasName")]
+        [Newtonsoft.Json.JsonProperty("BpaasName")]
         public string BpaasName{ get; set; }
 
         /// <summary>
         /// 申请参数
         /// </summary>
-        [JsonProperty("ApplicationParams")]
+        [Newtonsoft.Json.JsonProperty("ApplicationParams")]
         public ApplyParam[] ApplicationParams{ get; set; }
 
         /// <summary>
         /// 申请原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 申请时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 申请单状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 节点信息
         /// </summary>
-        [JsonProperty("Nodes")]
+        [Newtonsoft.Json.JsonProperty("Nodes")]
         public StatusNode[] Nodes{ get; set; }
 
         /// <summary>
         /// 正在审批的节点id
         /// </summary>
-        [JsonProperty("ApprovingNodeId")]
+        [Newtonsoft.Json.JsonProperty("ApprovingNodeId")]
         public string ApprovingNodeId{ get; set; }
 
         /// <summary>
         /// 更新时间，时间格式：2021-12-12 10:12:10	
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

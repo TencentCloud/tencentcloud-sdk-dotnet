@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupInfo : AbstractModel
+    public class TargetGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目标组ID</p>
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// <p>目标组的vpcid</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>目标组的名字</p>
         /// </summary>
-        [JsonProperty("TargetGroupName")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupName")]
         public string TargetGroupName{ get; set; }
 
         /// <summary>
         /// <p>目标组的默认端口，全监听目标组此字段返回0，表示无效端口。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// <p>目标组的创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>目标组的修改时间</p>
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// <p>关联到的规则数组。在DescribeTargetGroupList接口调用时无法获取到该参数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssociatedRule")]
+        [Newtonsoft.Json.JsonProperty("AssociatedRule")]
         public AssociationItem[] AssociatedRule{ get; set; }
 
         /// <summary>
         /// <p>目标组后端转发协议, 仅v2新版目标组返回有效值。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>调度算法，仅后端转发协议为(HTTP、HTTPS、GRPC)的目标组返回有效值， 可选值：<br><ur></p><li>WRR:按权重轮询。</li><li>LEAST_CONN:最小连接数。</li><li>IP_HASH:按IP哈希。</li></ur>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScheduleAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("ScheduleAlgorithm")]
         public string ScheduleAlgorithm{ get; set; }
 
         /// <summary>
         /// <p>健康检查详情。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public TargetGroupHealthCheck HealthCheck{ get; set; }
 
         /// <summary>
         /// <p>目标组类型，当前支持v1(旧版目标组), v2(新版目标组)。默认为v1旧版目标组。</p>
         /// </summary>
-        [JsonProperty("TargetGroupType")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupType")]
         public string TargetGroupType{ get; set; }
 
         /// <summary>
         /// <p>目标组已关联的规则数。</p>
         /// </summary>
-        [JsonProperty("AssociatedRuleCount")]
+        [Newtonsoft.Json.JsonProperty("AssociatedRuleCount")]
         public long? AssociatedRuleCount{ get; set; }
 
         /// <summary>
         /// <p>目标组内的实例数量。</p>
         /// </summary>
-        [JsonProperty("RegisteredInstancesCount")]
+        [Newtonsoft.Json.JsonProperty("RegisteredInstancesCount")]
         public long? RegisteredInstancesCount{ get; set; }
 
         /// <summary>
         /// <p>标签。</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public TagInfo[] Tag{ get; set; }
 
         /// <summary>
         /// <p>默认权重。只有v2类型目标组返回该字段。当返回为NULL时， 表示未设置默认权重。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// <p>是否全监听目标组。</p>
         /// </summary>
-        [JsonProperty("FullListenSwitch")]
+        [Newtonsoft.Json.JsonProperty("FullListenSwitch")]
         public bool? FullListenSwitch{ get; set; }
 
         /// <summary>
         /// <p>是否开启长连接,  仅后端转发协议为HTTP/HTTPS/GRPC目标组返回有效值。</p>
         /// </summary>
-        [JsonProperty("KeepaliveEnable")]
+        [Newtonsoft.Json.JsonProperty("KeepaliveEnable")]
         public bool? KeepaliveEnable{ get; set; }
 
         /// <summary>
         /// <p>会话保持时间，仅后端转发协议为HTTP/HTTPS/GRPC目标组返回有效值。</p>
         /// </summary>
-        [JsonProperty("SessionExpireTime")]
+        [Newtonsoft.Json.JsonProperty("SessionExpireTime")]
         public long? SessionExpireTime{ get; set; }
 
         /// <summary>
         /// <p>IP版本。</p>
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
         /// <summary>
         /// <p>是否开启SNAT</p>
         /// </summary>
-        [JsonProperty("SnatEnable")]
+        [Newtonsoft.Json.JsonProperty("SnatEnable")]
         public bool? SnatEnable{ get; set; }
 
 

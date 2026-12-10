@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentAdvancedConfig : AbstractModel
+    public class AgentAdvancedConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>最大推理轮数</p>
         /// </summary>
-        [JsonProperty("MaxReasoningRound")]
+        [Newtonsoft.Json.JsonProperty("MaxReasoningRound")]
         public ulong? MaxReasoningRound{ get; set; }
 
 

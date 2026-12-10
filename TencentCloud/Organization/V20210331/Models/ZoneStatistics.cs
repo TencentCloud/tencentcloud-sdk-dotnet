@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneStatistics : AbstractModel
+    public class ZoneStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户配额。
         /// </summary>
-        [JsonProperty("UserQuota")]
+        [Newtonsoft.Json.JsonProperty("UserQuota")]
         public long? UserQuota{ get; set; }
 
         /// <summary>
         /// 用户组配额。
         /// </summary>
-        [JsonProperty("GroupQuota")]
+        [Newtonsoft.Json.JsonProperty("GroupQuota")]
         public long? GroupQuota{ get; set; }
 
         /// <summary>
         /// 权限配置配额。
         /// </summary>
-        [JsonProperty("RoleConfigurationQuota")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationQuota")]
         public long? RoleConfigurationQuota{ get; set; }
 
         /// <summary>
         /// 权限配置绑定的系统策略配额。
         /// </summary>
-        [JsonProperty("SystemPolicyPerRoleConfigurationQuota")]
+        [Newtonsoft.Json.JsonProperty("SystemPolicyPerRoleConfigurationQuota")]
         public long? SystemPolicyPerRoleConfigurationQuota{ get; set; }
 
         /// <summary>
         /// 用户数。
         /// </summary>
-        [JsonProperty("UserCount")]
+        [Newtonsoft.Json.JsonProperty("UserCount")]
         public long? UserCount{ get; set; }
 
         /// <summary>
         /// 用户组数。
         /// </summary>
-        [JsonProperty("GroupCount")]
+        [Newtonsoft.Json.JsonProperty("GroupCount")]
         public long? GroupCount{ get; set; }
 
         /// <summary>
         /// 权限配置数
         /// </summary>
-        [JsonProperty("RoleConfigurationCount")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationCount")]
         public long? RoleConfigurationCount{ get; set; }
 
         /// <summary>
         /// 同步用户数。
         /// </summary>
-        [JsonProperty("UserProvisioningCount")]
+        [Newtonsoft.Json.JsonProperty("UserProvisioningCount")]
         public long? UserProvisioningCount{ get; set; }
 
         /// <summary>
         /// 同步角色数。
         /// </summary>
-        [JsonProperty("RoleConfigurationSyncCount")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationSyncCount")]
         public long? RoleConfigurationSyncCount{ get; set; }
 
 

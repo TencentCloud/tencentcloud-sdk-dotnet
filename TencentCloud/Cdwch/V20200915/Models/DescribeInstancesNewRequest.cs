@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancesNewRequest : AbstractModel
+    public class DescribeInstancesNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 搜索的集群id名称
         /// </summary>
-        [JsonProperty("SearchInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SearchInstanceId")]
         public string SearchInstanceId{ get; set; }
 
         /// <summary>
         /// 搜索的集群name
         /// </summary>
-        [JsonProperty("SearchInstanceName")]
+        [Newtonsoft.Json.JsonProperty("SearchInstanceName")]
         public string SearchInstanceName{ get; set; }
 
         /// <summary>
         /// 分页参数，第一页为0，第二页为10
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页参数，分页步长，默认为10
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 搜索标签列表
         /// </summary>
-        [JsonProperty("SearchTags")]
+        [Newtonsoft.Json.JsonProperty("SearchTags")]
         public SearchTags[] SearchTags{ get; set; }
 
         /// <summary>
         /// 信息详细与否
         /// </summary>
-        [JsonProperty("IsSimple")]
+        [Newtonsoft.Json.JsonProperty("IsSimple")]
         public bool? IsSimple{ get; set; }
 
         /// <summary>
         /// vip列表
         /// </summary>
-        [JsonProperty("Vips")]
+        [Newtonsoft.Json.JsonProperty("Vips")]
         public string[] Vips{ get; set; }
 
 

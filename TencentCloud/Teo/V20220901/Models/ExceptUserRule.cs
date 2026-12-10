@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExceptUserRule : AbstractModel
+    public class ExceptUserRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则名称，不可使用中文。
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 规则的处置方式，当前仅支持skip：跳过全部托管规则。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
@@ -41,37 +39,37 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：生效；</li>
         /// <li>off：失效。</li>
         /// </summary>
-        [JsonProperty("RuleStatus")]
+        [Newtonsoft.Json.JsonProperty("RuleStatus")]
         public string RuleStatus{ get; set; }
 
         /// <summary>
         /// 规则ID。仅出参使用。默认由底层生成。
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// 更新时间，如果为null，默认由底层按当前时间生成。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 匹配条件。
         /// </summary>
-        [JsonProperty("ExceptUserRuleConditions")]
+        [Newtonsoft.Json.JsonProperty("ExceptUserRuleConditions")]
         public ExceptUserRuleCondition[] ExceptUserRuleConditions{ get; set; }
 
         /// <summary>
         /// 规则生效的范围。
         /// </summary>
-        [JsonProperty("ExceptUserRuleScope")]
+        [Newtonsoft.Json.JsonProperty("ExceptUserRuleScope")]
         public ExceptUserRuleScope ExceptUserRuleScope{ get; set; }
 
         /// <summary>
         /// 优先级，取值范围0-100。如果为null，默认由底层设置为0。
         /// </summary>
-        [JsonProperty("RulePriority")]
+        [Newtonsoft.Json.JsonProperty("RulePriority")]
         public long? RulePriority{ get; set; }
 
 

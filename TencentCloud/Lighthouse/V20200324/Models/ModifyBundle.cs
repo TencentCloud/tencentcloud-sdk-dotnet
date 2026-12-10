@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBundle : AbstractModel
+    public class ModifyBundle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 更改实例套餐后需要补的差价。
         /// </summary>
-        [JsonProperty("ModifyPrice")]
+        [Newtonsoft.Json.JsonProperty("ModifyPrice")]
         public Price ModifyPrice{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>AVAILABLE：支持套餐变更</li>
         /// <li>UNAVAILABLE：暂不支持套餐变更</li>
         /// </summary>
-        [JsonProperty("ModifyBundleState")]
+        [Newtonsoft.Json.JsonProperty("ModifyBundleState")]
         public string ModifyBundleState{ get; set; }
 
         /// <summary>
         /// 套餐信息。
         /// </summary>
-        [JsonProperty("Bundle")]
+        [Newtonsoft.Json.JsonProperty("Bundle")]
         public Bundle Bundle{ get; set; }
 
         /// <summary>
         /// 不支持套餐变更原因信息。变更套餐状态为"AVAILABLE"时, 该信息为空
         /// </summary>
-        [JsonProperty("NotSupportModifyMessage")]
+        [Newtonsoft.Json.JsonProperty("NotSupportModifyMessage")]
         public string NotSupportModifyMessage{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Contents : AbstractModel
+    public class Contents : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 英文，长度不超过300个字符
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("En")]
+        [Newtonsoft.Json.JsonProperty("En")]
         public string En{ get; set; }
 
         /// <summary>
         /// 中文简体，长度不超过300个字符
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cn")]
+        [Newtonsoft.Json.JsonProperty("Cn")]
         public string Cn{ get; set; }
 
         /// <summary>
         /// 中文繁体(Traditional Chinese)，长度不超过300个字符
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tc")]
+        [Newtonsoft.Json.JsonProperty("Tc")]
         public string Tc{ get; set; }
 
         /// <summary>
         /// 默认语言，最多不超过300个字符
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
 

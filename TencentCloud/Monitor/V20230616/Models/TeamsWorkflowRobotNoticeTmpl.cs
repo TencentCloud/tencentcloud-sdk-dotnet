@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TeamsWorkflowRobotNoticeTmpl : AbstractModel
+    public class TeamsWorkflowRobotNoticeTmpl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内容模板</p>
         /// </summary>
-        [JsonProperty("ContentTmpl")]
+        [Newtonsoft.Json.JsonProperty("ContentTmpl")]
         public string ContentTmpl{ get; set; }
 
         /// <summary>
         /// <p>区分 TeamsWorkflow 是自定义内容还是自定义 POST BODY</p><p>枚举值：</p><ul><li>WorkflowText： 自定义内容</li><li>WorkflowJson： 自定义 POST BODY</li></ul>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>标题模版</p>
         /// </summary>
-        [JsonProperty("TitleTmpl")]
+        [Newtonsoft.Json.JsonProperty("TitleTmpl")]
         public string TitleTmpl{ get; set; }
 
 

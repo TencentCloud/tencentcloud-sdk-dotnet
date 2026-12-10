@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReduceMediaBitrateMediaProcessTaskResult : AbstractModel
+    public class ReduceMediaBitrateMediaProcessTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Transcode：转码</li>
         /// <li>AdaptiveDynamicStreaming：自适应码流</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 降码率任务中视频转码任务的查询结果，当任务类型为 Transcode 时有效。
         /// </summary>
-        [JsonProperty("TranscodeTask")]
+        [Newtonsoft.Json.JsonProperty("TranscodeTask")]
         public ReduceMediaBitrateTranscodeResult TranscodeTask{ get; set; }
 
         /// <summary>
         /// 降码率任务中对视频转自适应码流任务的查询结果，当任务类型为 AdaptiveDynamicStreaming 时有效。
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingTask")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingTask")]
         public ReduceMediaBitrateAdaptiveDynamicStreamingResult AdaptiveDynamicStreamingTask{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainErrorPageInfo : AbstractModel
+    public class DomainErrorPageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 错误定制响应的配置ID
         /// </summary>
-        [JsonProperty("ErrorPageId")]
+        [Newtonsoft.Json.JsonProperty("ErrorPageId")]
         public string ErrorPageId{ get; set; }
 
         /// <summary>
         /// 监听器ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 原始错误码
         /// </summary>
-        [JsonProperty("ErrorNos")]
+        [Newtonsoft.Json.JsonProperty("ErrorNos")]
         public long?[] ErrorNos{ get; set; }
 
         /// <summary>
         /// 新的错误码
         /// </summary>
-        [JsonProperty("NewErrorNo")]
+        [Newtonsoft.Json.JsonProperty("NewErrorNo")]
         public long? NewErrorNo{ get; set; }
 
         /// <summary>
         /// 需要清理的响应头
         /// </summary>
-        [JsonProperty("ClearHeaders")]
+        [Newtonsoft.Json.JsonProperty("ClearHeaders")]
         public string[] ClearHeaders{ get; set; }
 
         /// <summary>
         /// 需要设置的响应头
         /// </summary>
-        [JsonProperty("SetHeaders")]
+        [Newtonsoft.Json.JsonProperty("SetHeaders")]
         public HttpHeaderParam[] SetHeaders{ get; set; }
 
         /// <summary>
         /// 设置的响应体(不包括 HTTP头)
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
         /// <summary>
         /// 规则状态,0为成功
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

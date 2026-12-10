@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBillingInfoRequest : AbstractModel
+    public class DescribeBillingInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>环境ID</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>环境列表，当环境列表不为空时，查询的环境以该参数为准</p>
         /// </summary>
-        [JsonProperty("EnvIds")]
+        [Newtonsoft.Json.JsonProperty("EnvIds")]
         public string[] EnvIds{ get; set; }
 
         /// <summary>
         /// <p>每页条数（用于拉取列表时分页）</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

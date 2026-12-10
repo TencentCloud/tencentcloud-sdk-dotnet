@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBlockIgnoreRuleRequest : AbstractModel
+    public class ModifyBlockIgnoreRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则列表
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public IntrusionDefenseRule Rule{ get; set; }
 
         /// <summary>
         /// 规则类型，1封禁，2放通
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
 

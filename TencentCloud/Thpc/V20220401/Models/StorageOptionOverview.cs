@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Thpc.V20220401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageOptionOverview : AbstractModel
+    public class StorageOptionOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CFS存储选项概览信息列表。
         /// </summary>
-        [JsonProperty("CFSOptions")]
+        [Newtonsoft.Json.JsonProperty("CFSOptions")]
         public CFSOptionOverview[] CFSOptions{ get; set; }
 
         /// <summary>
         /// GooseFS存储选项概览信息列表。
         /// </summary>
-        [JsonProperty("GooseFSOptions")]
+        [Newtonsoft.Json.JsonProperty("GooseFSOptions")]
         public GooseFSOptionOverview[] GooseFSOptions{ get; set; }
 
 

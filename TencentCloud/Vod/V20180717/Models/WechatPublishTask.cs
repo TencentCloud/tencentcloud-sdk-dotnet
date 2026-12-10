@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WechatPublishTask : AbstractModel
+    public class WechatPublishTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// PROCESSING：处理中；
         /// FINISH：已完成。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -44,31 +42,31 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>0：成功；</li>
         /// <li>其他值：失败。</li>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// 错误信息。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 发布视频文件 ID。
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 微信发布模板 ID。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// 发布视频所对应的转码模板 ID，为 0 代表原始视频。
         /// </summary>
-        [JsonProperty("SourceDefinition")]
+        [Newtonsoft.Json.JsonProperty("SourceDefinition")]
         public ulong? SourceDefinition{ get; set; }
 
         /// <summary>
@@ -78,19 +76,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>AUDITNOTPASS：审核未通过；</li>
         /// <li>NOTTRIGGERED：尚未发起微信发布。</li>
         /// </summary>
-        [JsonProperty("WechatStatus")]
+        [Newtonsoft.Json.JsonProperty("WechatStatus")]
         public string WechatStatus{ get; set; }
 
         /// <summary>
         /// 微信 Vid。
         /// </summary>
-        [JsonProperty("WechatVid")]
+        [Newtonsoft.Json.JsonProperty("WechatVid")]
         public string WechatVid{ get; set; }
 
         /// <summary>
         /// 微信地址。
         /// </summary>
-        [JsonProperty("WechatUrl")]
+        [Newtonsoft.Json.JsonProperty("WechatUrl")]
         public string WechatUrl{ get; set; }
 
 

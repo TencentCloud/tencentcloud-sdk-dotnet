@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenCoolDownPolicyRequest : AbstractModel
+    public class OpenCoolDownPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// db名称
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// table名称
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 操作类型
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// 逗号分隔 需要带上db的名字 db1.tb1,db1.tb2,db2.tb1
         /// </summary>
-        [JsonProperty("BatchOpenCoolDownTables")]
+        [Newtonsoft.Json.JsonProperty("BatchOpenCoolDownTables")]
         public string BatchOpenCoolDownTables{ get; set; }
 
         /// <summary>
         /// 绑定的时候用 策略名称
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 逗号分隔 p1,p2,p3
         /// </summary>
-        [JsonProperty("BatchOpenCoolDownPartitions")]
+        [Newtonsoft.Json.JsonProperty("BatchOpenCoolDownPartitions")]
         public string BatchOpenCoolDownPartitions{ get; set; }
 
 

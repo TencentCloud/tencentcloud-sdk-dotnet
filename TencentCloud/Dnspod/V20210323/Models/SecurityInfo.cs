@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityInfo : AbstractModel
+    public class SecurityInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否是免费赠送：yes-是；no-不是
         /// </summary>
-        [JsonProperty("IsDefendFree")]
+        [Newtonsoft.Json.JsonProperty("IsDefendFree")]
         public string IsDefendFree{ get; set; }
 
         /// <summary>
         /// 防护类型
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 资源 ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

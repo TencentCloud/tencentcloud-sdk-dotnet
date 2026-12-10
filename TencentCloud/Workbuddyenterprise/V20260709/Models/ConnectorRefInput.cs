@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConnectorRefInput : AbstractModel
+    public class ConnectorRefInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// connector 主表 ID（雪花 ID 数字串）
         /// </summary>
-        [JsonProperty("ConnectorId")]
+        [Newtonsoft.Json.JsonProperty("ConnectorId")]
         public string ConnectorId{ get; set; }
 
 

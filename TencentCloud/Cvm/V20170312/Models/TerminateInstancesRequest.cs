@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateInstancesRequest : AbstractModel
+    public class TerminateInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>一个或多个待操作的实例ID。可通过 <a href="https://cloud.tencent.com/document/api/213/15728">DescribeInstances</a> 接口返回值中的<code>InstanceId</code>获取。每次请求批量实例的上限为100。</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>释放弹性IP。EIP2.0下，仅提供主网卡下首个EIP，EIP类型限定在HighQualityEIP、AntiDDoSEIP、EIPv6、HighQualityEIPv6这几种类型。默认行为不释放。</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("ReleaseAddress")]
+        [Newtonsoft.Json.JsonProperty("ReleaseAddress")]
         public bool? ReleaseAddress{ get; set; }
 
         /// <summary>
         /// <p>释放实例挂载的包年包月数据盘。true表示销毁实例同时释放包年包月数据盘，false表示只销毁实例。<br>默认值：false</p>
         /// </summary>
-        [JsonProperty("ReleasePrepaidDataDisks")]
+        [Newtonsoft.Json.JsonProperty("ReleasePrepaidDataDisks")]
         public bool? ReleasePrepaidDataDisks{ get; set; }
 
 

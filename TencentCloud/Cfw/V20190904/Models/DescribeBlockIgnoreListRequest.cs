@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBlockIgnoreListRequest : AbstractModel
+    public class DescribeBlockIgnoreListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 单页数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 方向：1互联网入站，0互联网出站，3内网，空 全部方向
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// 排序类型：desc降序，asc正序
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 排序列：EndTime结束时间，StartTime开始时间，MatchTimes命中次数
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// blocklist 封禁列表
         /// whitelist 白名单列表
         /// </summary>
-        [JsonProperty("ShowType")]
+        [Newtonsoft.Json.JsonProperty("ShowType")]
         public string ShowType{ get; set; }
 
         /// <summary>
         /// 搜索参数，json格式字符串，空则传"{}"，域名：domain，危险等级：level，放通原因：ignore_reason，安全事件来源：rule_source，地理位置：address，模糊搜索：common
         /// </summary>
-        [JsonProperty("SearchValue")]
+        [Newtonsoft.Json.JsonProperty("SearchValue")]
         public string SearchValue{ get; set; }
 
         /// <summary>
         /// 规则类型：1封禁，2放通
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public ulong? RuleType{ get; set; }
 
 

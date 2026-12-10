@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadCertificateRequest : AbstractModel
+    public class DownloadCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书 ID。
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
 

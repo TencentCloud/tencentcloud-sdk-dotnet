@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditResultDetailExternal : AbstractModel
+    public class AuditResultDetailExternal : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 房间 ID
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// UserID
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         public string OpenId{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 恶意分数
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public float? Rate{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 音频 Url
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 文件Id
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// ASR结果
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public string Info{ get; set; }
 
 

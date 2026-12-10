@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRocketMQTopicMsgsRequest : AbstractModel
+    public class DescribeRocketMQTopicMsgsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群 ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 命名空间，4.x 通用集群命名空间固定为: tdmq_default
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 主题名称，查询死信时为groupId
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 消息 ID
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// 消息 key
         /// </summary>
-        [JsonProperty("MsgKey")]
+        [Newtonsoft.Json.JsonProperty("MsgKey")]
         public string MsgKey{ get; set; }
 
         /// <summary>
         /// 查询偏移
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 查询限额
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 标志一次分页事务
         /// </summary>
-        [JsonProperty("TaskRequestId")]
+        [Newtonsoft.Json.JsonProperty("TaskRequestId")]
         public string TaskRequestId{ get; set; }
 
         /// <summary>
         /// 死信查询时该值为true，只对Rocketmq有效
         /// </summary>
-        [JsonProperty("QueryDlqMsg")]
+        [Newtonsoft.Json.JsonProperty("QueryDlqMsg")]
         [System.Obsolete]
         public bool? QueryDlqMsg{ get; set; }
 
         /// <summary>
         /// 查询最近N条消息 最大不超过1024，默认-1为其他查询条件
         /// </summary>
-        [JsonProperty("NumOfLatestMsg")]
+        [Newtonsoft.Json.JsonProperty("NumOfLatestMsg")]
         public long? NumOfLatestMsg{ get; set; }
 
         /// <summary>
         /// TAG表达式
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// 死信查询时该值为true，只对Rocketmq有效
         /// </summary>
-        [JsonProperty("QueryDeadLetterMessage")]
+        [Newtonsoft.Json.JsonProperty("QueryDeadLetterMessage")]
         public bool? QueryDeadLetterMessage{ get; set; }
 
 

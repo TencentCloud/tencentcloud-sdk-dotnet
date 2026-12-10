@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserSqlAdviceResponse : AbstractModel
+    public class DescribeUserSqlAdviceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SQL优化建议，可解析为JSON数组。
         /// </summary>
-        [JsonProperty("Advices")]
+        [Newtonsoft.Json.JsonProperty("Advices")]
         public string Advices{ get; set; }
 
         /// <summary>
         /// SQL优化建议备注，可解析为String数组。
         /// </summary>
-        [JsonProperty("Comments")]
+        [Newtonsoft.Json.JsonProperty("Comments")]
         public string Comments{ get; set; }
 
         /// <summary>
         /// SQL语句。
         /// </summary>
-        [JsonProperty("SqlText")]
+        [Newtonsoft.Json.JsonProperty("SqlText")]
         public string SqlText{ get; set; }
 
         /// <summary>
         /// 库名。
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// 相关表的DDL信息，可解析为JSON数组。
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public string Tables{ get; set; }
 
         /// <summary>
         /// SQL执行计划，可解析为JSON。
         /// </summary>
-        [JsonProperty("SqlPlan")]
+        [Newtonsoft.Json.JsonProperty("SqlPlan")]
         public string SqlPlan{ get; set; }
 
         /// <summary>
         /// SQL优化后的成本节约详情，可解析为JSON。
         /// </summary>
-        [JsonProperty("Cost")]
+        [Newtonsoft.Json.JsonProperty("Cost")]
         public string Cost{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

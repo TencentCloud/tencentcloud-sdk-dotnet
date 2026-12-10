@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyAccessInfo : AbstractModel
+    public class ProxyAccessInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 地域名称
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 通道ID
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// 通道接入ip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 三网通道VIP列表
         /// </summary>
-        [JsonProperty("VipList")]
+        [Newtonsoft.Json.JsonProperty("VipList")]
         public IPDetail[] VipList{ get; set; }
 
         /// <summary>
         /// 接入点IDC类型。ec或dc
         /// </summary>
-        [JsonProperty("SourceRegionIdcType")]
+        [Newtonsoft.Json.JsonProperty("SourceRegionIdcType")]
         public string SourceRegionIdcType{ get; set; }
 
 

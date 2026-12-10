@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployCertificateInstanceResponse : AbstractModel
+    public class DeployCertificateInstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云资源部署任务ID
         /// </summary>
-        [JsonProperty("DeployRecordId")]
+        [Newtonsoft.Json.JsonProperty("DeployRecordId")]
         public ulong? DeployRecordId{ get; set; }
 
         /// <summary>
         /// 部署任务创建状态；1表示创建成功； 0表示当前存在部署中的任务，未创建新的部署任务；返回值DeployRecordId为部署中的任务ID
         /// </summary>
-        [JsonProperty("DeployStatus")]
+        [Newtonsoft.Json.JsonProperty("DeployStatus")]
         public long? DeployStatus{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

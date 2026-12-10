@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSampleBatchQueryRequest : AbstractModel
+    public class DescribeSampleBatchQueryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 压测任务的 ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 场景的 ID
         /// </summary>
-        [JsonProperty("ScenarioId")]
+        [Newtonsoft.Json.JsonProperty("ScenarioId")]
         public string ScenarioId{ get; set; }
 
         /// <summary>
         /// 查询指标数组
         /// </summary>
-        [JsonProperty("Queries")]
+        [Newtonsoft.Json.JsonProperty("Queries")]
         public InternalMetricQuery[] Queries{ get; set; }
 
         /// <summary>
         /// 项目的 ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

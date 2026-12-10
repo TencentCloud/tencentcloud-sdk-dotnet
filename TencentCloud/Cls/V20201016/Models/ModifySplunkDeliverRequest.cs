@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySplunkDeliverRequest : AbstractModel
+    public class ModifySplunkDeliverRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>日志主题id</p><ul><li>通过<a href="https://cloud.tencent.com/document/product/614/56454">获取日志主题列表</a>获取日志主题Id。</li></ul>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>投递任务名称name有以下限制：- 不能为空- 长度不大于256- 只能包含aA-zZ、下划线、-、0-9</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>投递任务启用状态；0:禁用；1:启用</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>splunk投递任务-目标配置</p>
         /// </summary>
-        [JsonProperty("NetInfo")]
+        [Newtonsoft.Json.JsonProperty("NetInfo")]
         public NetInfo NetInfo{ get; set; }
 
         /// <summary>
         /// <p>splunk投递任务元信息</p>
         /// </summary>
-        [JsonProperty("MetadataInfo")]
+        [Newtonsoft.Json.JsonProperty("MetadataInfo")]
         public MetadataInfo MetadataInfo{ get; set; }
 
         /// <summary>
         /// <p>是否启用服务日志；1:关闭；2:开启</p>
         /// </summary>
-        [JsonProperty("HasServiceLog")]
+        [Newtonsoft.Json.JsonProperty("HasServiceLog")]
         public long? HasServiceLog{ get; set; }
 
         /// <summary>
         /// <p>高级配置-是否启用索引器;<br>1-不开启；2-开启；默认为：1</p>
         /// </summary>
-        [JsonProperty("IndexAck")]
+        [Newtonsoft.Json.JsonProperty("IndexAck")]
         public long? IndexAck{ get; set; }
 
         /// <summary>
         /// <p>高级配置-数据来源；不超过64个字符</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>高级配置-数据来源类型；不超过64个字符</p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// <p>高级配置-Splunk写入的索引；不超过64个字符</p>
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// <p>高级配置-通道。<br>需满足限制：如果启用索引器，该值不能为空</p>
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// <p>预过滤处理-对写入 Splunk 原始数据进行预过滤处理</p>
         /// </summary>
-        [JsonProperty("DSLFilter")]
+        [Newtonsoft.Json.JsonProperty("DSLFilter")]
         public string DSLFilter{ get; set; }
 
         /// <summary>
         /// <p>高级配置-跨账户投递用户角色授权信息</p><p>取值参考：<a href="https://console.cloud.tencent.com/cam/role/create?payloadType=account">新建自定义角色</a></p>
         /// </summary>
-        [JsonProperty("ExternalRole")]
+        [Newtonsoft.Json.JsonProperty("ExternalRole")]
         public ExternalRole ExternalRole{ get; set; }
 
 

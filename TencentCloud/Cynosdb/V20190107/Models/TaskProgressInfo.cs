@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskProgressInfo : AbstractModel
+    public class TaskProgressInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前步骤
         /// </summary>
-        [JsonProperty("CurrentStep")]
+        [Newtonsoft.Json.JsonProperty("CurrentStep")]
         public string CurrentStep{ get; set; }
 
         /// <summary>
         /// 当前进度
         /// </summary>
-        [JsonProperty("CurrentStepProgress")]
+        [Newtonsoft.Json.JsonProperty("CurrentStepProgress")]
         public long? CurrentStepProgress{ get; set; }
 
         /// <summary>
         /// 预估时间
         /// </summary>
-        [JsonProperty("CurrentStepRemainingTime")]
+        [Newtonsoft.Json.JsonProperty("CurrentStepRemainingTime")]
         public string CurrentStepRemainingTime{ get; set; }
 
 

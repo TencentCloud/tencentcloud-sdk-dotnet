@@ -17,116 +17,114 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceLogInfo : AbstractModel
+    public class InstanceLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 数据时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// 尝试运行次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tries")]
+        [Newtonsoft.Json.JsonProperty("Tries")]
         public string Tries{ get; set; }
 
         /// <summary>
         /// 日志更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastUpdate")]
+        [Newtonsoft.Json.JsonProperty("LastUpdate")]
         public string LastUpdate{ get; set; }
 
         /// <summary>
         /// 日志所在节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
         /// 文件大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public string FileSize{ get; set; }
 
         /// <summary>
         /// 文件名 含全路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginFileName")]
+        [Newtonsoft.Json.JsonProperty("OriginFileName")]
         public string OriginFileName{ get; set; }
 
         /// <summary>
         /// 日志创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 实例日志类型, run: 运行; kill: 终止
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceLogType")]
+        [Newtonsoft.Json.JsonProperty("InstanceLogType")]
         public string InstanceLogType{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 运行耗时
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public string CostTime{ get; set; }
 
         /// <summary>
         /// 实例状态 COMPLETED 完成 FAILED失败重试 EXPIRED失败 RUNNING运行中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// 实例代码文件，为空表示对应代码文件不存在，可能是因为执行机未升级/对应类型任务无代码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeFileName")]
+        [Newtonsoft.Json.JsonProperty("CodeFileName")]
         public string CodeFileName{ get; set; }
 
         /// <summary>
         /// 扩展属性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtensionInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtensionInfo")]
         public AttributeItemDTO[] ExtensionInfo{ get; set; }
 
         /// <summary>
         /// 统一执行平台，下发执行Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionJobId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionJobId")]
         public string ExecutionJobId{ get; set; }
 
 

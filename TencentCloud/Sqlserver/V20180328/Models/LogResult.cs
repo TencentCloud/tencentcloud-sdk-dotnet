@@ -17,256 +17,254 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogResult : AbstractModel
+    public class LogResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>时间戳</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// <p>错误类别</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>客户端应用程序名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientAppName")]
+        [Newtonsoft.Json.JsonProperty("ClientAppName")]
         public string ClientAppName{ get; set; }
 
         /// <summary>
         /// <p>客户端主机名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientHostName")]
+        [Newtonsoft.Json.JsonProperty("ClientHostName")]
         public string ClientHostName{ get; set; }
 
         /// <summary>
         /// <p>CPU 时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuTime")]
+        [Newtonsoft.Json.JsonProperty("CpuTime")]
         public long? CpuTime{ get; set; }
 
         /// <summary>
         /// <p>数据库 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public long? DatabaseId{ get; set; }
 
         /// <summary>
         /// <p>数据库名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// <p>执行时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// <p>错误编号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorNumber")]
+        [Newtonsoft.Json.JsonProperty("ErrorNumber")]
         public long? ErrorNumber{ get; set; }
 
         /// <summary>
         /// <p>是否被拦截</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsIntercepted")]
+        [Newtonsoft.Json.JsonProperty("IsIntercepted")]
         public string IsIntercepted{ get; set; }
 
         /// <summary>
         /// <p>最后行计数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastRowCount")]
+        [Newtonsoft.Json.JsonProperty("LastRowCount")]
         public long? LastRowCount{ get; set; }
 
         /// <summary>
         /// <p>逻辑读取</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogicalReads")]
+        [Newtonsoft.Json.JsonProperty("LogicalReads")]
         public long? LogicalReads{ get; set; }
 
         /// <summary>
         /// <p>消息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>对象 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ObjectId")]
+        [Newtonsoft.Json.JsonProperty("ObjectId")]
         public long? ObjectId{ get; set; }
 
         /// <summary>
         /// <p>对象名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ObjectName")]
+        [Newtonsoft.Json.JsonProperty("ObjectName")]
         public string ObjectName{ get; set; }
 
         /// <summary>
         /// <p>对象类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public string ObjectType{ get; set; }
 
         /// <summary>
         /// <p>输出参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputParameters")]
+        [Newtonsoft.Json.JsonProperty("OutputParameters")]
         public string OutputParameters{ get; set; }
 
         /// <summary>
         /// <p>参数化计划句柄</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParameterizedPlanHandle")]
+        [Newtonsoft.Json.JsonProperty("ParameterizedPlanHandle")]
         public string ParameterizedPlanHandle{ get; set; }
 
         /// <summary>
         /// <p>物理读取</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhysicalReads")]
+        [Newtonsoft.Json.JsonProperty("PhysicalReads")]
         public long? PhysicalReads{ get; set; }
 
         /// <summary>
         /// <p>结果</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// <p>行计数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RowCount")]
+        [Newtonsoft.Json.JsonProperty("RowCount")]
         public long? RowCount{ get; set; }
 
         /// <summary>
         /// <p>服务器主体名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServerPrincipalName")]
+        [Newtonsoft.Json.JsonProperty("ServerPrincipalName")]
         public string ServerPrincipalName{ get; set; }
 
         /// <summary>
         /// <p>会话服务器主体名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionServerPrincipalName")]
+        [Newtonsoft.Json.JsonProperty("SessionServerPrincipalName")]
         public string SessionServerPrincipalName{ get; set; }
 
         /// <summary>
         /// <p>严重性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public long? Severity{ get; set; }
 
         /// <summary>
         /// <p>源数据库 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceDatabaseId")]
+        [Newtonsoft.Json.JsonProperty("SourceDatabaseId")]
         public long? SourceDatabaseId{ get; set; }
 
         /// <summary>
         /// <p>SQL 文本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlText")]
+        [Newtonsoft.Json.JsonProperty("SqlText")]
         public string SqlText{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// <p>语句</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Statement")]
+        [Newtonsoft.Json.JsonProperty("Statement")]
         public string Statement{ get; set; }
 
         /// <summary>
         /// <p>系统线程 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SystemThreadId")]
+        [Newtonsoft.Json.JsonProperty("SystemThreadId")]
         public long? SystemThreadId{ get; set; }
 
         /// <summary>
         /// <p>事务 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TransactionId")]
+        [Newtonsoft.Json.JsonProperty("TransactionId")]
         public long? TransactionId{ get; set; }
 
         /// <summary>
         /// <p>用户定义</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserDefined")]
+        [Newtonsoft.Json.JsonProperty("UserDefined")]
         public string UserDefined{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>写入</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Writes")]
+        [Newtonsoft.Json.JsonProperty("Writes")]
         public long? Writes{ get; set; }
 
         /// <summary>
         /// <p>目标</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Destination")]
+        [Newtonsoft.Json.JsonProperty("Destination")]
         public string Destination{ get; set; }
 
         /// <summary>
         /// <p>事件名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
 

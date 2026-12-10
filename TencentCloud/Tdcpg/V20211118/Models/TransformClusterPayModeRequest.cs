@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdcpg.V20211118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransformClusterPayModeRequest : AbstractModel
+    public class TransformClusterPayModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 当前付费模式，目前只支持：POSTPAID_BY_HOUR(按小时后付费)
         /// </summary>
-        [JsonProperty("CurrentPayMode")]
+        [Newtonsoft.Json.JsonProperty("CurrentPayMode")]
         public string CurrentPayMode{ get; set; }
 
         /// <summary>
         /// 目标付费模式，目前只支持：PREPAID(预付费)
         /// </summary>
-        [JsonProperty("TargetPayMode")]
+        [Newtonsoft.Json.JsonProperty("TargetPayMode")]
         public string TargetPayMode{ get; set; }
 
         /// <summary>
         /// 购买时长，单位：月。取值范围为[1,60]，默认值为1。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
 

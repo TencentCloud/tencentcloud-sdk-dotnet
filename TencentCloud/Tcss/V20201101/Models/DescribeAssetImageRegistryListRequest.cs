@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetImageRegistryListRequest : AbstractModel
+    public class DescribeAssetImageRegistryListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要返回的数量，默认为10，最大值为100</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认为0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>过滤字段<br>IsAuthorized是否授权，取值全部all，未授权0，已授权1</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AssetFilters[] Filters{ get; set; }
 
         /// <summary>
         /// <p>排序字段</p>
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// <p>排序方式，asc，desc</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>是否仅展示各repository最新的镜像, 默认为false</p>
         /// </summary>
-        [JsonProperty("OnlyShowLatest")]
+        [Newtonsoft.Json.JsonProperty("OnlyShowLatest")]
         public bool? OnlyShowLatest{ get; set; }
 
         /// <summary>
         /// <p>是否仅展示运行中容器镜像</p>
         /// </summary>
-        [JsonProperty("IsRunning")]
+        [Newtonsoft.Json.JsonProperty("IsRunning")]
         public bool? IsRunning{ get; set; }
 
 

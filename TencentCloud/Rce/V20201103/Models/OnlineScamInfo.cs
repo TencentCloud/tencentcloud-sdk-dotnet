@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OnlineScamInfo : AbstractModel
+    public class OnlineScamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内容标签。
         /// </summary>
-        [JsonProperty("ContentLabel")]
+        [Newtonsoft.Json.JsonProperty("ContentLabel")]
         public string ContentLabel{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Rce.V20201103.Models
         /// 0：正常。
         /// 1：可疑。
         /// </summary>
-        [JsonProperty("ContentRiskLevel")]
+        [Newtonsoft.Json.JsonProperty("ContentRiskLevel")]
         public long? ContentRiskLevel{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Rce.V20201103.Models
         /// 0：对话。
         /// 1：广播。
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public long? ContentType{ get; set; }
 
         /// <summary>
@@ -51,13 +49,13 @@ namespace TencentCloud.Rce.V20201103.Models
         /// 1：手机号
         /// 2：uin账号
         /// </summary>
-        [JsonProperty("FraudType")]
+        [Newtonsoft.Json.JsonProperty("FraudType")]
         public long? FraudType{ get; set; }
 
         /// <summary>
         /// 账号
         /// </summary>
-        [JsonProperty("FraudAccount")]
+        [Newtonsoft.Json.JsonProperty("FraudAccount")]
         public string FraudAccount{ get; set; }
 
 

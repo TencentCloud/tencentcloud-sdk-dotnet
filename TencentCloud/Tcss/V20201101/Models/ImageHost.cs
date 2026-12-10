@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageHost : AbstractModel
+    public class ImageHost : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像id
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// 主机id
         /// </summary>
-        [JsonProperty("HostID")]
+        [Newtonsoft.Json.JsonProperty("HostID")]
         public string HostID{ get; set; }
 
 

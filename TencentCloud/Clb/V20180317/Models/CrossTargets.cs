@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CrossTargets : AbstractModel
+    public class CrossTargets : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本地私有网络ID，即负载均衡的VpcId。
         /// </summary>
-        [JsonProperty("LocalVpcId")]
+        [Newtonsoft.Json.JsonProperty("LocalVpcId")]
         public string LocalVpcId{ get; set; }
 
         /// <summary>
         /// 子机或网卡所属的私有网络ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子机或网卡的IP地址
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// 子机或网卡所属的私有网络名称。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 子机的网卡ID。
         /// </summary>
-        [JsonProperty("EniId")]
+        [Newtonsoft.Json.JsonProperty("EniId")]
         public string EniId{ get; set; }
 
         /// <summary>
         /// 子机实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 子机实例名称。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 子机或者网卡所属的地域。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

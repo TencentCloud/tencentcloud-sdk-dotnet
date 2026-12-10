@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateResourceGroupRequest : AbstractModel
+    public class CreateResourceGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源组名称。创建通用资源组的名称，必须以字母开头，可包含字母、数字、下划线（_），最多 64 个字符。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>开通的资源组信息</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ResourceType Type{ get; set; }
 
         /// <summary>
         /// <p>是否自动续费</p>
         /// </summary>
-        [JsonProperty("AutoRenewEnabled")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewEnabled")]
         public bool? AutoRenewEnabled{ get; set; }
 
         /// <summary>
         /// <p>购买时长，单位月</p>
         /// </summary>
-        [JsonProperty("PurchasePeriod")]
+        [Newtonsoft.Json.JsonProperty("PurchasePeriod")]
         public long? PurchasePeriod{ get; set; }
 
         /// <summary>
         /// <p>vpcId</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网</p>
         /// </summary>
-        [JsonProperty("SubNet")]
+        [Newtonsoft.Json.JsonProperty("SubNet")]
         public string SubNet{ get; set; }
 
         /// <summary>
         /// <p>资源购买地域</p>
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// <p>关联项目空间项目id</p>
         /// </summary>
-        [JsonProperty("AssociatedProjectId")]
+        [Newtonsoft.Json.JsonProperty("AssociatedProjectId")]
         public string AssociatedProjectId{ get; set; }
 
         /// <summary>
         /// <p>资源组描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>标签值</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ResourceTag[] Tags{ get; set; }
 
 

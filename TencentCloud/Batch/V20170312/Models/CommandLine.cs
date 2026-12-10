@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommandLine : AbstractModel
+    public class CommandLine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务执行命令。
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
 

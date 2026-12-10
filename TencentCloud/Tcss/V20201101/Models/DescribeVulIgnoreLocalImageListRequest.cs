@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulIgnoreLocalImageListRequest : AbstractModel
+    public class DescribeVulIgnoreLocalImageListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞PocID
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
         /// <summary>
         /// 需要返回的数量，默认为10，最大值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 排序方式:DESC,ACS
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 排序字段 ImageSize
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

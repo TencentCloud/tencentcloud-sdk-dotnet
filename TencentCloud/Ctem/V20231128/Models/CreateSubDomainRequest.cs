@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSubDomainRequest : AbstractModel
+    public class CreateSubDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业Id</p>
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public long? CustomerId{ get; set; }
 
         /// <summary>
         /// <p>子域名</p>
         /// </summary>
-        [JsonProperty("SubDomain")]
+        [Newtonsoft.Json.JsonProperty("SubDomain")]
         public string SubDomain{ get; set; }
 
         /// <summary>
         /// <p>Ip</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>国家</p>
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// <p>省</p>
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// <p>城市</p>
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// <p>Isp</p>
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public string Isp{ get; set; }
 
         /// <summary>
         /// <p>子公司</p>
         /// </summary>
-        [JsonProperty("EnterpriseUid")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseUid")]
         public string EnterpriseUid{ get; set; }
 
         /// <summary>
         /// <p>DNS解析类型。A、AAAA、CNAME等</p>
         /// </summary>
-        [JsonProperty("DnsType")]
+        [Newtonsoft.Json.JsonProperty("DnsType")]
         public string DnsType{ get; set; }
 
         /// <summary>
         /// <p>DNS解析值。域名或者ip</p>
         /// </summary>
-        [JsonProperty("DnsValue")]
+        [Newtonsoft.Json.JsonProperty("DnsValue")]
         public string DnsValue{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIdentityCenterResponse : AbstractModel
+    public class DescribeIdentityCenterResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间ID。z-前缀开头，后面是12位随机数字/小写字母
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 空间名，必须全局唯一。包含小写字母、数字和短划线（-）。不能以短划线（-）开头或结尾，且不能有两个连续的短划线（-）。长度：2~64 个字符。
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 服务开启状态，Disabled代表未开通，Enabled代表已开通
         /// </summary>
-        [JsonProperty("ServiceStatus")]
+        [Newtonsoft.Json.JsonProperty("ServiceStatus")]
         public string ServiceStatus{ get; set; }
 
         /// <summary>
         /// SCIM 同步状态。Enabled：启用。 Disabled：禁用。
         /// </summary>
-        [JsonProperty("ScimSyncStatus")]
+        [Newtonsoft.Json.JsonProperty("ScimSyncStatus")]
         public string ScimSyncStatus{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

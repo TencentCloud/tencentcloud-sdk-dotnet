@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LayerVersionInfo : AbstractModel
+    public class LayerVersionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本适用的运行时
         /// </summary>
-        [JsonProperty("CompatibleRuntimes")]
+        [Newtonsoft.Json.JsonProperty("CompatibleRuntimes")]
         public string[] CompatibleRuntimes{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// 版本描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 许可证信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LicenseInfo")]
+        [Newtonsoft.Json.JsonProperty("LicenseInfo")]
         public string LicenseInfo{ get; set; }
 
         /// <summary>
         /// 版本号
         /// </summary>
-        [JsonProperty("LayerVersion")]
+        [Newtonsoft.Json.JsonProperty("LayerVersion")]
         public long? LayerVersion{ get; set; }
 
         /// <summary>
         /// 层名称
         /// </summary>
-        [JsonProperty("LayerName")]
+        [Newtonsoft.Json.JsonProperty("LayerName")]
         public string LayerName{ get; set; }
 
         /// <summary>
         /// 层的具体版本当前状态，状态值[参考此处](https://cloud.tencent.com/document/product/583/115197#.E5.B1.82.EF.BC.88Layer.EF.BC.89.E7.8A.B6.E6.80.81)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Stamp
         /// </summary>
-        [JsonProperty("Stamp")]
+        [Newtonsoft.Json.JsonProperty("Stamp")]
         public string Stamp{ get; set; }
 
         /// <summary>
         /// 返回层绑定的标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GrafanaInfo : AbstractModel
+    public class GrafanaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 内网地址
         /// </summary>
-        [JsonProperty("InternalURL")]
+        [Newtonsoft.Json.JsonProperty("InternalURL")]
         public string InternalURL{ get; set; }
 
         /// <summary>
         /// 公网地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicURL")]
+        [Newtonsoft.Json.JsonProperty("PublicURL")]
         public string PublicURL{ get; set; }
 
         /// <summary>
         /// 公网失败原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicFailedReason")]
+        [Newtonsoft.Json.JsonProperty("PublicFailedReason")]
         public string PublicFailedReason{ get; set; }
 
         /// <summary>
         /// 公网失败详细信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicFailedMessage")]
+        [Newtonsoft.Json.JsonProperty("PublicFailedMessage")]
         public string PublicFailedMessage{ get; set; }
 
 

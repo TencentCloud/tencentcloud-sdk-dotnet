@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDhcpIpsRequest : AbstractModel
+    public class DescribeDhcpIpsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DhcpIp实例ID。形如：dhcpip-pxir56ns。每次请求的实例的上限为100。参数不支持同时指定DhcpIpIds和Filters。
         /// </summary>
-        [JsonProperty("DhcpIpIds")]
+        [Newtonsoft.Json.JsonProperty("DhcpIpIds")]
         public string[] DhcpIpIds{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>dhcpip-name - String - （过滤条件）DhcpIp实例名称。</li>
         /// <li>address-ip - String - （过滤条件）DhcpIp实例的IP，根据IP精确查找。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectionConfigItem : AbstractModel
+    public class ProtectionConfigItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置项ID
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// 配置项名称
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// 配置项描述
         /// </summary>
-        [JsonProperty("ConfigDescription")]
+        [Newtonsoft.Json.JsonProperty("ConfigDescription")]
         public string ConfigDescription{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// auto_defense：自动防御
         /// client_hardening：客户端强化
         /// </summary>
-        [JsonProperty("ConfigGroup")]
+        [Newtonsoft.Json.JsonProperty("ConfigGroup")]
         public string ConfigGroup{ get; set; }
 
         /// <summary>
         /// 是否已开启
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

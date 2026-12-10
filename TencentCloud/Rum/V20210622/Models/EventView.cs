@@ -17,256 +17,254 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventView : AbstractModel
+    public class EventView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>事件 ID</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// <p>视图 ID</p>
         /// </summary>
-        [JsonProperty("ViewId")]
+        [Newtonsoft.Json.JsonProperty("ViewId")]
         public string ViewId{ get; set; }
 
         /// <summary>
         /// <p>事件类型</p>
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// <p>事件分类</p>
         /// </summary>
-        [JsonProperty("EventCategory")]
+        [Newtonsoft.Json.JsonProperty("EventCategory")]
         public string EventCategory{ get; set; }
 
         /// <summary>
         /// <p>事件名</p>
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// <p>时间 RFC3339</p>
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// <p>分区日期 YYYY-MM-DD</p>
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// <p>平台</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>应用版本</p>
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// <p>SDK 版本</p>
         /// </summary>
-        [JsonProperty("SdkVersion")]
+        [Newtonsoft.Json.JsonProperty("SdkVersion")]
         public string SdkVersion{ get; set; }
 
         /// <summary>
         /// <p>问题单 ID</p>
         /// </summary>
-        [JsonProperty("IssueId")]
+        [Newtonsoft.Json.JsonProperty("IssueId")]
         public string IssueId{ get; set; }
 
         /// <summary>
         /// <p>错误指纹</p>
         /// </summary>
-        [JsonProperty("Fingerprint")]
+        [Newtonsoft.Json.JsonProperty("Fingerprint")]
         public string Fingerprint{ get; set; }
 
         /// <summary>
         /// <p>是否已符号化 0/1</p>
         /// </summary>
-        [JsonProperty("IsSourceMapped")]
+        [Newtonsoft.Json.JsonProperty("IsSourceMapped")]
         public long? IsSourceMapped{ get; set; }
 
         /// <summary>
         /// <p>异常栈</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExceptionStacks")]
+        [Newtonsoft.Json.JsonProperty("ExceptionStacks")]
         public EventStack[] ExceptionStacks{ get; set; }
 
         /// <summary>
         /// <p>原始堆栈帧</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExceptionFrames")]
+        [Newtonsoft.Json.JsonProperty("ExceptionFrames")]
         public EventFrame[] ExceptionFrames{ get; set; }
 
         /// <summary>
         /// <p>事件属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventProperties")]
+        [Newtonsoft.Json.JsonProperty("EventProperties")]
         public StringKeyValue[] EventProperties{ get; set; }
 
         /// <summary>
         /// <p>会话 ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>业务用户 ID</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>设备 ID</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>页面 URL</p>
         /// </summary>
-        [JsonProperty("PageUrl")]
+        [Newtonsoft.Json.JsonProperty("PageUrl")]
         public string PageUrl{ get; set; }
 
         /// <summary>
         /// <p>归一化页面 URL</p>
         /// </summary>
-        [JsonProperty("NormalizedPageUrl")]
+        [Newtonsoft.Json.JsonProperty("NormalizedPageUrl")]
         public string NormalizedPageUrl{ get; set; }
 
         /// <summary>
         /// <p>页面标题</p>
         /// </summary>
-        [JsonProperty("PageTitle")]
+        [Newtonsoft.Json.JsonProperty("PageTitle")]
         public string PageTitle{ get; set; }
 
         /// <summary>
         /// <p>资源 URL</p>
         /// </summary>
-        [JsonProperty("ResourceUrl")]
+        [Newtonsoft.Json.JsonProperty("ResourceUrl")]
         public string ResourceUrl{ get; set; }
 
         /// <summary>
         /// <p>资源类型</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>目标元素</p>
         /// </summary>
-        [JsonProperty("TargetElement")]
+        [Newtonsoft.Json.JsonProperty("TargetElement")]
         public string TargetElement{ get; set; }
 
         /// <summary>
         /// <p>目标文本</p>
         /// </summary>
-        [JsonProperty("TargetText")]
+        [Newtonsoft.Json.JsonProperty("TargetText")]
         public string TargetText{ get; set; }
 
         /// <summary>
         /// <p>日志级别</p>
         /// </summary>
-        [JsonProperty("LogLevel")]
+        [Newtonsoft.Json.JsonProperty("LogLevel")]
         public string LogLevel{ get; set; }
 
         /// <summary>
         /// <p>IP</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>国家</p>
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// <p>省份</p>
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// <p>城市</p>
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// <p>运营商</p>
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public string Isp{ get; set; }
 
         /// <summary>
         /// <p>网络类型</p>
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// <p>设备类型</p>
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// <p>操作系统</p>
         /// </summary>
-        [JsonProperty("Os")]
+        [Newtonsoft.Json.JsonProperty("Os")]
         public string Os{ get; set; }
 
         /// <summary>
         /// <p>浏览器</p>
         /// </summary>
-        [JsonProperty("Browser")]
+        [Newtonsoft.Json.JsonProperty("Browser")]
         public string Browser{ get; set; }
 
         /// <summary>
         /// <p>环境</p>
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
         /// <p>测量值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Measurements")]
+        [Newtonsoft.Json.JsonProperty("Measurements")]
         public FloatKeyValue[] Measurements{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public StringKeyValue[] Tags{ get; set; }
 
 

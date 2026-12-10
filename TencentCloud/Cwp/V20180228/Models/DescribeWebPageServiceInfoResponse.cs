@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWebPageServiceInfoResponse : AbstractModel
+    public class DescribeWebPageServiceInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否已购服务：true-是，false-否
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// 已使用授权数
         /// </summary>
-        [JsonProperty("UsedNum")]
+        [Newtonsoft.Json.JsonProperty("UsedNum")]
         public ulong? UsedNum{ get; set; }
 
         /// <summary>
         /// 剩余授权数
         /// </summary>
-        [JsonProperty("ResidueNum")]
+        [Newtonsoft.Json.JsonProperty("ResidueNum")]
         public ulong? ResidueNum{ get; set; }
 
         /// <summary>
         /// 已购授权数
         /// </summary>
-        [JsonProperty("BuyNum")]
+        [Newtonsoft.Json.JsonProperty("BuyNum")]
         public ulong? BuyNum{ get; set; }
 
         /// <summary>
         /// 临近到期数量
         /// </summary>
-        [JsonProperty("ExpireNum")]
+        [Newtonsoft.Json.JsonProperty("ExpireNum")]
         public ulong? ExpireNum{ get; set; }
 
         /// <summary>
         /// 所有授权机器信息
         /// </summary>
-        [JsonProperty("AllAuthorizedMachines")]
+        [Newtonsoft.Json.JsonProperty("AllAuthorizedMachines")]
         public ProtectMachineInfo[] AllAuthorizedMachines{ get; set; }
 
         /// <summary>
         /// 临近到期授权机器信息
         /// </summary>
-        [JsonProperty("ExpireAuthorizedMachines")]
+        [Newtonsoft.Json.JsonProperty("ExpireAuthorizedMachines")]
         public ProtectMachine[] ExpireAuthorizedMachines{ get; set; }
 
         /// <summary>
         /// 已过期授权数
         /// </summary>
-        [JsonProperty("ExpiredNum")]
+        [Newtonsoft.Json.JsonProperty("ExpiredNum")]
         public ulong? ExpiredNum{ get; set; }
 
         /// <summary>
         /// 防护目录数
         /// </summary>
-        [JsonProperty("ProtectDirNum")]
+        [Newtonsoft.Json.JsonProperty("ProtectDirNum")]
         public ulong? ProtectDirNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

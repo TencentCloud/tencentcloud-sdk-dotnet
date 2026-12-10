@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaMiniProgramReviewInfoItem : AbstractModel
+    public class MediaMiniProgramReviewInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板id。小程序视频发布的视频所对应的转码模板ID，为0代表原始视频。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// 视频元信息。
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public MediaMetaData MetaData{ get; set; }
 
         /// <summary>
         /// 小程序音视频审核视频播放地址。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Pass：成功。</li>
         /// <li>Rejected：未通过。</li>
         /// </summary>
-        [JsonProperty("ReviewResult")]
+        [Newtonsoft.Json.JsonProperty("ReviewResult")]
         public string ReviewResult{ get; set; }
 
         /// <summary>
         /// 小程序音视频审核元素。
         /// </summary>
-        [JsonProperty("ReviewSummary")]
+        [Newtonsoft.Json.JsonProperty("ReviewSummary")]
         public MediaMiniProgramReviewElem[] ReviewSummary{ get; set; }
 
 

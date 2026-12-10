@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroup : AbstractModel
+    public class SecurityGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>安全组实例ID，例如：sg-ohuuioma。</p>
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// <p>安全组名称，可任意命名，但不得超过60个字符。</p>
         /// </summary>
-        [JsonProperty("SecurityGroupName")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupName")]
         public string SecurityGroupName{ get; set; }
 
         /// <summary>
         /// <p>安全组备注，最多100个字符。</p>
         /// </summary>
-        [JsonProperty("SecurityGroupDesc")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupDesc")]
         public string SecurityGroupDesc{ get; set; }
 
         /// <summary>
         /// <p>项目id，默认0。可在qcloud控制台项目管理页面查询到。</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>是否是默认安全组，默认安全组不支持删除。</p>
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// <p>安全组创建时间。</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>标签键值对。</p>
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// <p>安全组更新时间。</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>是否为托管安全组</p>
         /// </summary>
-        [JsonProperty("ServiceManaged")]
+        [Newtonsoft.Json.JsonProperty("ServiceManaged")]
         public bool? ServiceManaged{ get; set; }
 
 

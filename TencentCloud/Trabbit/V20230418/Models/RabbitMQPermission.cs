@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQPermission : AbstractModel
+    public class RabbitMQPermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 用户名，权限关联的用户
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// vhost名
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// 权限类型，declare相关操作，该用户可操作该vhost下的资源名称正则表达式
         /// </summary>
-        [JsonProperty("ConfigRegexp")]
+        [Newtonsoft.Json.JsonProperty("ConfigRegexp")]
         public string ConfigRegexp{ get; set; }
 
         /// <summary>
         /// 权限类型，消息写入相关操作，该用户可操作该vhost下的资源名称正则表达式
         /// </summary>
-        [JsonProperty("WriteRegexp")]
+        [Newtonsoft.Json.JsonProperty("WriteRegexp")]
         public string WriteRegexp{ get; set; }
 
         /// <summary>
         /// 权限类型，消息读取相关操作，该用户可操作该vhost下的资源名称正则表达式
         /// </summary>
-        [JsonProperty("ReadRegexp")]
+        [Newtonsoft.Json.JsonProperty("ReadRegexp")]
         public string ReadRegexp{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

@@ -17,229 +17,300 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncJobInfo : AbstractModel
+    public class SyncJobInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>同步任务id，如：sync-btso140</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>同步任务名</p>
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// <p>付款方式，PostPay(按量付费)、PrePay(包年包月)</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>运行模式，Immediate(表示立即运行，默认为此项值)、Timed(表示定时运行)</p>
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public string RunMode{ get; set; }
 
         /// <summary>
         /// <p>期待运行时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
         /// </summary>
-        [JsonProperty("ExpectRunTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectRunTime")]
         public string ExpectRunTime{ get; set; }
 
         /// <summary>
-        /// <p>支持的所有操作</p>
+        /// <p>支持的所有操作，待支付任务可返回PayEvent（去支付）</p>
         /// </summary>
-        [JsonProperty("AllActions")]
+        [Newtonsoft.Json.JsonProperty("AllActions")]
         public string[] AllActions{ get; set; }
 
         /// <summary>
-        /// <p>当前状态能进行的操作</p>
+        /// <p>当前状态能进行的操作，待支付任务可返回PayEvent（去支付）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Actions")]
+        [Newtonsoft.Json.JsonProperty("Actions")]
         public string[] Actions{ get; set; }
 
         /// <summary>
         /// <p>同步选项</p>
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public Options Options{ get; set; }
 
         /// <summary>
         /// <p>同步库表对象</p>
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public Objects Objects{ get; set; }
 
         /// <summary>
         /// <p>任务规格</p>
         /// </summary>
-        [JsonProperty("Specification")]
+        [Newtonsoft.Json.JsonProperty("Specification")]
         public string Specification{ get; set; }
 
         /// <summary>
         /// <p>过期时间，格式为 yyyy-mm-dd hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>源端地域，如：ap-guangzhou等</p>
         /// </summary>
-        [JsonProperty("SrcRegion")]
+        [Newtonsoft.Json.JsonProperty("SrcRegion")]
         public string SrcRegion{ get; set; }
 
         /// <summary>
         /// <p>源端数据库类型，mysql,tdsqlmysql,mariadb,cynosdbmysql(表示tdsql-c实例),tdstore,percona,postgresql,mongodb等。</p>
         /// </summary>
-        [JsonProperty("SrcDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("SrcDatabaseType")]
         public string SrcDatabaseType{ get; set; }
 
         /// <summary>
         /// <p>源端接入类型，cdb(云数据库)、cvm(云服务器自建)、vpc(私有网络)、extranet(外网)、vpncloud(vpn接入)、dcg(专线接入)、ccn(云联网)、intranet(自研上云)</p>
         /// </summary>
-        [JsonProperty("SrcAccessType")]
+        [Newtonsoft.Json.JsonProperty("SrcAccessType")]
         public string SrcAccessType{ get; set; }
 
         /// <summary>
         /// <p>源端信息，单节点数据库使用</p>
         /// </summary>
-        [JsonProperty("SrcInfo")]
+        [Newtonsoft.Json.JsonProperty("SrcInfo")]
         public Endpoint SrcInfo{ get; set; }
 
         /// <summary>
         /// <p>枚举值：cluster、single。源库为单节点数据库使用single，多节点使用cluster</p>
         /// </summary>
-        [JsonProperty("SrcNodeType")]
+        [Newtonsoft.Json.JsonProperty("SrcNodeType")]
         public string SrcNodeType{ get; set; }
 
         /// <summary>
         /// <p>源端信息，若SrcNodeType=cluster，则源端信息在这个字段里，mongodb链路使用此参数透传。</p>
         /// </summary>
-        [JsonProperty("SrcInfos")]
+        [Newtonsoft.Json.JsonProperty("SrcInfos")]
         public SyncDBEndpointInfos SrcInfos{ get; set; }
 
         /// <summary>
         /// <p>目标端地域，如：ap-guangzhou等</p>
         /// </summary>
-        [JsonProperty("DstRegion")]
+        [Newtonsoft.Json.JsonProperty("DstRegion")]
         public string DstRegion{ get; set; }
 
         /// <summary>
         /// <p>目标端数据库类型，mysql,tdsqlmysql,mariadb,cynosdbmysql(表示tdsql-c实例),tdstore,percona,postgresql,mongodb等。</p>
         /// </summary>
-        [JsonProperty("DstDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DstDatabaseType")]
         public string DstDatabaseType{ get; set; }
 
         /// <summary>
         /// <p>目标端接入类型，cdb(云数据库)、cvm(云主机自建)、vpc(私有网络)、extranet(外网)、vpncloud(vpn接入)、dcg(专线接入)、ccn(云联网)、intranet(自研上云)</p>
         /// </summary>
-        [JsonProperty("DstAccessType")]
+        [Newtonsoft.Json.JsonProperty("DstAccessType")]
         public string DstAccessType{ get; set; }
 
         /// <summary>
         /// <p>目标端信息，单节点数据库使用</p>
         /// </summary>
-        [JsonProperty("DstInfo")]
+        [Newtonsoft.Json.JsonProperty("DstInfo")]
         public Endpoint DstInfo{ get; set; }
 
         /// <summary>
         /// <p>枚举值：cluster、single。目标库为单节点数据库使用single，多节点使用cluster</p>
         /// </summary>
-        [JsonProperty("DstNodeType")]
+        [Newtonsoft.Json.JsonProperty("DstNodeType")]
         public string DstNodeType{ get; set; }
 
         /// <summary>
         /// <p>目标端信息，若SrcNodeType=cluster，则源端信息在这个字段里，mongodb链路使用此参数透传。</p>
         /// </summary>
-        [JsonProperty("DstInfos")]
+        [Newtonsoft.Json.JsonProperty("DstInfos")]
         public SyncDBEndpointInfos DstInfos{ get; set; }
 
         /// <summary>
         /// <p>创建时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>开始时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// <p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、Unknown(未知)</p>
+        /// <p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、SwappingDirection(调反中)、Unknown(未知)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>结束时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>标签相关信息</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
 
         /// <summary>
         /// <p>同步任务运行步骤信息</p>
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public SyncDetailInfo Detail{ get; set; }
 
         /// <summary>
-        /// <p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)</p>
+        /// <p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)、PendingPayment(待支付)</p>
         /// </summary>
-        [JsonProperty("TradeStatus")]
+        [Newtonsoft.Json.JsonProperty("TradeStatus")]
         public string TradeStatus{ get; set; }
 
         /// <summary>
         /// <p>同步链路规格，如micro,small,medium,large</p>
         /// </summary>
-        [JsonProperty("InstanceClass")]
+        [Newtonsoft.Json.JsonProperty("InstanceClass")]
         public string InstanceClass{ get; set; }
 
         /// <summary>
         /// <p>自动续费标识，当PayMode值为PrePay则此项配置有意义，取值为：1（表示自动续费）、0（不自动续费）</p>
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public ulong? AutoRenew{ get; set; }
 
         /// <summary>
         /// <p>下线时间，格式为 yyyy-mm-dd hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// <p>动态修改对象，修改任务的状态等</p>
         /// </summary>
-        [JsonProperty("OptObjStatus")]
+        [Newtonsoft.Json.JsonProperty("OptObjStatus")]
         public string OptObjStatus{ get; set; }
 
         /// <summary>
         /// <p>自动重试时间段设置</p>
         /// </summary>
-        [JsonProperty("AutoRetryTimeRangeMinutes")]
+        [Newtonsoft.Json.JsonProperty("AutoRetryTimeRangeMinutes")]
         public long? AutoRetryTimeRangeMinutes{ get; set; }
 
         /// <summary>
         /// <p>全量导出可重入标识：enum::&quot;yes&quot;/&quot;no&quot;。yes表示当前任务可重入、no表示当前任务处于全量导出且不可重入阶段；如果在该值为no时重启任务导出流程不支持断点续传</p>
         /// </summary>
-        [JsonProperty("DumperResumeCtrl")]
+        [Newtonsoft.Json.JsonProperty("DumperResumeCtrl")]
         public string DumperResumeCtrl{ get; set; }
+
+        /// <summary>
+        /// <p>同步拓扑。单向同步任务不返回该字段。</p><p>枚举值：</p><ul><li>oneWay： 单向同步</li><li>twoWay： 双向同步</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SyncTopology")]
+        public string SyncTopology{ get; set; }
+
+        /// <summary>
+        /// <p>任务组id，组内正向、反向链路共用同一个值。单向同步任务不返回该字段</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GroupId")]
+        public string GroupId{ get; set; }
+
+        /// <summary>
+        /// <p>任务组内各链路的信息，仅双向同步任务的组记录返回该字段</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GroupMembers")]
+        public SyncJobInfo[] GroupMembers{ get; set; }
+
+        /// <summary>
+        /// <p>链路在任务组内的角色，仅GroupMembers内的成员记录返回该字段。</p><p>枚举值：</p><ul><li>forward： 正向链路</li><li>reverse： 反向链路</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GroupMemberType")]
+        public string GroupMemberType{ get; set; }
+
+        /// <summary>
+        /// <p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SrcShardCount")]
+        public ulong? SrcShardCount{ get; set; }
+
+        /// <summary>
+        /// <p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BilledShardCount")]
+        public ulong? BilledShardCount{ get; set; }
+
+        /// <summary>
+        /// <p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("NextBilledShardCount")]
+        public ulong? NextBilledShardCount{ get; set; }
+
+        /// <summary>
+        /// <p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("NextBilledShardTime")]
+        public string NextBilledShardTime{ get; set; }
+
+        /// <summary>
+        /// <p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PurchaseMode")]
+        public string PurchaseMode{ get; set; }
+
+        /// <summary>
+        /// <p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PendingPaymentExpireTime")]
+        public string PendingPaymentExpireTime{ get; set; }
+
+        /// <summary>
+        /// <p>是否存在有效期内的未支付订单</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HasUnpaidOrder")]
+        public bool? HasUnpaidOrder{ get; set; }
 
 
         /// <summary>
@@ -283,6 +354,17 @@ namespace TencentCloud.Dts.V20211206.Models
             this.SetParamSimple(map, prefix + "OptObjStatus", this.OptObjStatus);
             this.SetParamSimple(map, prefix + "AutoRetryTimeRangeMinutes", this.AutoRetryTimeRangeMinutes);
             this.SetParamSimple(map, prefix + "DumperResumeCtrl", this.DumperResumeCtrl);
+            this.SetParamSimple(map, prefix + "SyncTopology", this.SyncTopology);
+            this.SetParamSimple(map, prefix + "GroupId", this.GroupId);
+            this.SetParamArrayObj(map, prefix + "GroupMembers.", this.GroupMembers);
+            this.SetParamSimple(map, prefix + "GroupMemberType", this.GroupMemberType);
+            this.SetParamSimple(map, prefix + "SrcShardCount", this.SrcShardCount);
+            this.SetParamSimple(map, prefix + "BilledShardCount", this.BilledShardCount);
+            this.SetParamSimple(map, prefix + "NextBilledShardCount", this.NextBilledShardCount);
+            this.SetParamSimple(map, prefix + "NextBilledShardTime", this.NextBilledShardTime);
+            this.SetParamSimple(map, prefix + "PurchaseMode", this.PurchaseMode);
+            this.SetParamSimple(map, prefix + "PendingPaymentExpireTime", this.PendingPaymentExpireTime);
+            this.SetParamSimple(map, prefix + "HasUnpaidOrder", this.HasUnpaidOrder);
         }
     }
 }

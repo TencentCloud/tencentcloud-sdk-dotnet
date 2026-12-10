@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCosBackupStrategyViewsRequest : AbstractModel
+    public class DescribeCosBackupStrategyViewsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string[] InstanceId{ get; set; }
 
 

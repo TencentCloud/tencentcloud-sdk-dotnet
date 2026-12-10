@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JustInTimeTranscodeTemplate : AbstractModel
+    public class JustInTimeTranscodeTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板类型。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 模板名。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模板描述。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 视频参数配置。
         /// </summary>
-        [JsonProperty("VideoConfigure")]
+        [Newtonsoft.Json.JsonProperty("VideoConfigure")]
         public VideoConfigureInfo VideoConfigure{ get; set; }
 
         /// <summary>
         /// 水印参数配置。
         /// </summary>
-        [JsonProperty("WatermarkConfigure")]
+        [Newtonsoft.Json.JsonProperty("WatermarkConfigure")]
         public WatermarkConfigureData WatermarkConfigure{ get; set; }
 
 

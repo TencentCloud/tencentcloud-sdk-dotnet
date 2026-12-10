@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupInfo : AbstractModel
+    public class TargetGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标组ID
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// 目标组的vpcid
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 目标组的名字
         /// </summary>
-        [JsonProperty("TargetGroupName")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupName")]
         public string TargetGroupName{ get; set; }
 
         /// <summary>
         /// 目标组的默认端口
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 目标组的创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 目标组的修改时间
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// 关联到的规则数组。在DescribeTargetGroupList接口调用时无法获取到该参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssociatedRule")]
+        [Newtonsoft.Json.JsonProperty("AssociatedRule")]
         public AssociationItem[] AssociatedRule{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Gwlb.V20240906.Models
         /// - aws_geneve：GENEVE 兼容协议
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -82,41 +80,41 @@ namespace TencentCloud.Gwlb.V20240906.Models
         /// - ip_hash_3_elastic：弹性哈希
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScheduleAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("ScheduleAlgorithm")]
         public string ScheduleAlgorithm{ get; set; }
 
         /// <summary>
         /// 健康检查详情。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public TargetGroupHealthCheck HealthCheck{ get; set; }
 
         /// <summary>
         /// 是否支持全死全活。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AllDeadToAlive")]
+        [Newtonsoft.Json.JsonProperty("AllDeadToAlive")]
         public bool? AllDeadToAlive{ get; set; }
 
         /// <summary>
         /// 目标组已关联的规则数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssociatedRuleCount")]
+        [Newtonsoft.Json.JsonProperty("AssociatedRuleCount")]
         public long? AssociatedRuleCount{ get; set; }
 
         /// <summary>
         /// 目标组内的实例数量。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegisteredInstancesCount")]
+        [Newtonsoft.Json.JsonProperty("RegisteredInstancesCount")]
         public long? RegisteredInstancesCount{ get; set; }
 
         /// <summary>
         /// 目标组的标签。
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public TagInfo[] Tag{ get; set; }
 
         /// <summary>
@@ -125,43 +123,43 @@ namespace TencentCloud.Gwlb.V20240906.Models
         /// - STATELESS：无状态
         /// - STATEFUL： 有状态
         /// </summary>
-        [JsonProperty("ForwardingMode")]
+        [Newtonsoft.Json.JsonProperty("ForwardingMode")]
         public string ForwardingMode{ get; set; }
 
         /// <summary>
         /// TCP协议连接空闲超时时间，可配置60s-6000s，默认350s。
         /// </summary>
-        [JsonProperty("TcpIdleConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("TcpIdleConnectTimeout")]
         public long? TcpIdleConnectTimeout{ get; set; }
 
         /// <summary>
         /// 其他协议连接空闲超时时间，可配置5s-180s，默认120s
         /// </summary>
-        [JsonProperty("OthersIdleConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("OthersIdleConnectTimeout")]
         public long? OthersIdleConnectTimeout{ get; set; }
 
         /// <summary>
         /// 重新调度功能内的解绑后端服务开关，开关打开后解绑后端服务会触发重新调度。
         /// </summary>
-        [JsonProperty("RescheduleUnbindRs")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnbindRs")]
         public bool? RescheduleUnbindRs{ get; set; }
 
         /// <summary>
         /// 解绑RS后开启重调度的时间，可配置0s-3600s，默认0s
         /// </summary>
-        [JsonProperty("RescheduleUnbindRsStartTime")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnbindRsStartTime")]
         public long? RescheduleUnbindRsStartTime{ get; set; }
 
         /// <summary>
         /// 重新调度功能内的后端服务健康探测异常开关，开关打开后后端服务健康检查异常会触发重新调度。
         /// </summary>
-        [JsonProperty("RescheduleUnhealthy")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnhealthy")]
         public bool? RescheduleUnhealthy{ get; set; }
 
         /// <summary>
         /// 后端服务健康探测异常后开启重调度的时间，可配置0s-3600s，默认0s
         /// </summary>
-        [JsonProperty("RescheduleUnhealthyStartTime")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnhealthyStartTime")]
         public long? RescheduleUnhealthyStartTime{ get; set; }
 
 

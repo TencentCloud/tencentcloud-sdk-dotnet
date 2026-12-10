@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DealInstanceDTO : AbstractModel
+    public class DealInstanceDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单流水
         /// </summary>
-        [JsonProperty("DealName")]
+        [Newtonsoft.Json.JsonProperty("DealName")]
         public string DealName{ get; set; }
 
         /// <summary>
         /// 订单流水对应购买的 CKafka 实例 id 列表
         /// </summary>
-        [JsonProperty("InstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdList")]
         public string[] InstanceIdList{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveModelKeyRequest : AbstractModel
+    public class RemoveModelKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务提供商ID</p>
         /// </summary>
-        [JsonProperty("ServiceProviderId")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviderId")]
         public string ServiceProviderId{ get; set; }
 
         /// <summary>
         /// <p>Key 业务 ID 列表，至少 1 个，最多 10 个</p>
         /// </summary>
-        [JsonProperty("KeyIds")]
+        [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }
 
 

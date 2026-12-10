@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudStorageAIServiceCallbackRequest : AbstractModel
+    public class ModifyCloudStorageAIServiceCallbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品 ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 推送类型。可选值：
         /// - `http`：HTTP 回调
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// HTTP 回调 URL
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// HTTP 回调鉴权 Token
         /// </summary>
-        [JsonProperty("CallbackToken")]
+        [Newtonsoft.Json.JsonProperty("CallbackToken")]
         public string CallbackToken{ get; set; }
 
 

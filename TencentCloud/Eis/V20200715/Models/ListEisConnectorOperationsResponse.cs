@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eis.V20200715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListEisConnectorOperationsResponse : AbstractModel
+    public class ListEisConnectorOperationsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接器列表
         /// </summary>
-        [JsonProperty("Operations")]
+        [Newtonsoft.Json.JsonProperty("Operations")]
         public EisConnectionOperation[] Operations{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

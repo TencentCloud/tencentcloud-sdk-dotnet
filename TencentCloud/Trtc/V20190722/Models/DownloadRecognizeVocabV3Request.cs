@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadRecognizeVocabV3Request : AbstractModel
+    public class DownloadRecognizeVocabV3Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>词表 id</p>
         /// </summary>
-        [JsonProperty("VocabId")]
+        [Newtonsoft.Json.JsonProperty("VocabId")]
         public string VocabId{ get; set; }
 
         /// <summary>
         /// <p>客户维度唯一标识</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
 

@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Metric : AbstractModel
+    public class Metric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警策略类型</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>指标名</p>
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// <p>指标展示名</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>最小值</p>
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public float? Min{ get; set; }
 
         /// <summary>
         /// <p>最大值</p>
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public float? Max{ get; set; }
 
         /// <summary>
         /// <p>维度列表</p>
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string[] Dimensions{ get; set; }
 
         /// <summary>
         /// <p>单位</p>
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// <p>指标配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricConfig")]
+        [Newtonsoft.Json.JsonProperty("MetricConfig")]
         public MetricConfig MetricConfig{ get; set; }
 
         /// <summary>
         /// <p>是否为高级指标。1是 0否</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsAdvanced")]
+        [Newtonsoft.Json.JsonProperty("IsAdvanced")]
         public long? IsAdvanced{ get; set; }
 
         /// <summary>
         /// <p>高级指标是否开通。1是 0否</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsOpen")]
+        [Newtonsoft.Json.JsonProperty("IsOpen")]
         public long? IsOpen{ get; set; }
 
         /// <summary>
         /// <p>集成中心产品ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public long? ProductId{ get; set; }
 
         /// <summary>
         /// <p>匹配运算符</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operators")]
+        [Newtonsoft.Json.JsonProperty("Operators")]
         public Operator[] Operators{ get; set; }
 
         /// <summary>
         /// <p>指标触发</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Periods")]
+        [Newtonsoft.Json.JsonProperty("Periods")]
         public long?[] Periods{ get; set; }
 
         /// <summary>
         /// <p>是否延迟指标</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsLatenessMetric")]
+        [Newtonsoft.Json.JsonProperty("IsLatenessMetric")]
         public long? IsLatenessMetric{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiReviewTerrorismTaskOutput : AbstractModel
+    public class AiReviewTerrorismTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频涉敏评分，分值为0到100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>review。</li>
         /// <li>block。</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
@@ -51,13 +49,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>terrorists：涉敏人物。</li>
         /// <li>scenario：涉敏画面。</li>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 有涉敏嫌疑的视频片段列表。
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public MediaContentReviewSegmentItem[] SegmentSet{ get; set; }
 
 

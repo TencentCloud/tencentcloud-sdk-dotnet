@@ -17,116 +17,114 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupPolicyModelOutPut : AbstractModel
+    public class BackupPolicyModelOutPut : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份结束时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupEndTime")]
+        [Newtonsoft.Json.JsonProperty("BackupEndTime")]
         public string BackupEndTime{ get; set; }
 
         /// <summary>
         /// <p>备份方式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// <p>备份开始时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("BackupStartTime")]
         public string BackupStartTime{ get; set; }
 
         /// <summary>
         /// <p>引擎类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DBType")]
+        [Newtonsoft.Json.JsonProperty("DBType")]
         public string DBType{ get; set; }
 
         /// <summary>
         /// <p>引擎版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DBVersion")]
+        [Newtonsoft.Json.JsonProperty("DBVersion")]
         public string DBVersion{ get; set; }
 
         /// <summary>
         /// <p>是否开启全量备份</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableFull")]
+        [Newtonsoft.Json.JsonProperty("EnableFull")]
         public long? EnableFull{ get; set; }
 
         /// <summary>
         /// <p>是否开启日志备份</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableLog")]
+        [Newtonsoft.Json.JsonProperty("EnableLog")]
         public long? EnableLog{ get; set; }
 
         /// <summary>
         /// <p>预计下次备份时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpectedNextBackupPeriod")]
+        [Newtonsoft.Json.JsonProperty("ExpectedNextBackupPeriod")]
         public string ExpectedNextBackupPeriod{ get; set; }
 
         /// <summary>
         /// <p>全备保留时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FullRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("FullRetentionPeriod")]
         public long? FullRetentionPeriod{ get; set; }
 
         /// <summary>
         /// <p>策略ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>日志保留天数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("LogRetentionPeriod")]
         public long? LogRetentionPeriod{ get; set; }
 
         /// <summary>
         /// <p>一周的哪几天进行备份</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PeriodTime")]
+        [Newtonsoft.Json.JsonProperty("PeriodTime")]
         public string PeriodTime{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>备份周期类型  0:Weekly</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PeriodType")]
+        [Newtonsoft.Json.JsonProperty("PeriodType")]
         public long? PeriodType{ get; set; }
 
 

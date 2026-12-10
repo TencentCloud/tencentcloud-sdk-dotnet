@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateExclusiveInstancesRequest : AbstractModel
+    public class CreateExclusiveInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Apigateway.V20180808.Models
         /// platium：         铂金版
         /// diamond：       钻石版
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 网络配置
         /// </summary>
-        [JsonProperty("NetworkConfig")]
+        [Newtonsoft.Json.JsonProperty("NetworkConfig")]
         public InstanceNetworkConfig NetworkConfig{ get; set; }
 
         /// <summary>
         /// VPC配置
         /// </summary>
-        [JsonProperty("VpcConfig")]
+        [Newtonsoft.Json.JsonProperty("VpcConfig")]
         public VpcConfig VpcConfig{ get; set; }
 
         /// <summary>
@@ -58,31 +56,31 @@ namespace TencentCloud.Apigateway.V20180808.Models
         /// POSTPAID：后付费
         /// PREPAID： 预付费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 实例名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例描述
         /// </summary>
-        [JsonProperty("InstanceDescription")]
+        [Newtonsoft.Json.JsonProperty("InstanceDescription")]
         public string InstanceDescription{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 预付费付费时长：单位是月
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
@@ -91,7 +89,7 @@ namespace TencentCloud.Apigateway.V20180808.Models
         /// NOTIFY_AND_AUTO_RENEW 自动续费
         /// DISABLE_NOTIFY_AND_MANUAL_RENEW 不续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public string AutoRenewFlag{ get; set; }
 
 

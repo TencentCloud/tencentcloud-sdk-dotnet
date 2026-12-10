@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkspaceResponse : AbstractModel
+    public class DescribeWorkspaceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>运行中的任务信息</p>
         /// </summary>
-        [JsonProperty("RunningTasks")]
+        [Newtonsoft.Json.JsonProperty("RunningTasks")]
         public WorkspaceTaskInfo[] RunningTasks{ get; set; }
 
         /// <summary>
         /// <p>空间创建人信息</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public UserBriefInfo Creator{ get; set; }
 
         /// <summary>
         /// <p>当前空间拥有的角色信息</p>
         /// </summary>
-        [JsonProperty("OwnedRoles")]
+        [Newtonsoft.Json.JsonProperty("OwnedRoles")]
         public RoleBriefInfo[] OwnedRoles{ get; set; }
 
         /// <summary>
         /// <p>空间成员信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemberInfo")]
+        [Newtonsoft.Json.JsonProperty("MemberInfo")]
         public MemberInfo MemberInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

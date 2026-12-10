@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachedUserPolicy : AbstractModel
+    public class AttachedUserPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// 策略名
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 策略描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// 策略类型(1表示自定义策略，2表示预设策略)
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public string StrategyType{ get; set; }
 
         /// <summary>
         /// 创建模式(1表示按产品或项目权限创建的策略，其他表示策略语法创建的策略)
         /// </summary>
-        [JsonProperty("CreateMode")]
+        [Newtonsoft.Json.JsonProperty("CreateMode")]
         public string CreateMode{ get; set; }
 
         /// <summary>
         /// 随组关联信息
         /// </summary>
-        [JsonProperty("Groups")]
+        [Newtonsoft.Json.JsonProperty("Groups")]
         public AttachedUserPolicyGroupInfo[] Groups{ get; set; }
 
         /// <summary>
         /// 是否已下线(0:否 1:是)
         /// </summary>
-        [JsonProperty("Deactived")]
+        [Newtonsoft.Json.JsonProperty("Deactived")]
         public ulong? Deactived{ get; set; }
 
         /// <summary>
         /// 已下线的产品列表
         /// </summary>
-        [JsonProperty("DeactivedDetail")]
+        [Newtonsoft.Json.JsonProperty("DeactivedDetail")]
         public string[] DeactivedDetail{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePrometheusConfigRequest : AbstractModel
+    public class CreatePrometheusConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 集群类型
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// ServiceMonitors配置
         /// </summary>
-        [JsonProperty("ServiceMonitors")]
+        [Newtonsoft.Json.JsonProperty("ServiceMonitors")]
         public PrometheusConfigItem[] ServiceMonitors{ get; set; }
 
         /// <summary>
         /// PodMonitors配置
         /// </summary>
-        [JsonProperty("PodMonitors")]
+        [Newtonsoft.Json.JsonProperty("PodMonitors")]
         public PrometheusConfigItem[] PodMonitors{ get; set; }
 
         /// <summary>
         /// prometheus原生Job配置
         /// </summary>
-        [JsonProperty("RawJobs")]
+        [Newtonsoft.Json.JsonProperty("RawJobs")]
         public PrometheusConfigItem[] RawJobs{ get; set; }
 
         /// <summary>
         /// Probe 配置
         /// </summary>
-        [JsonProperty("Probes")]
+        [Newtonsoft.Json.JsonProperty("Probes")]
         public PrometheusConfigItem[] Probes{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlatformProduct : AbstractModel
+    public class PlatformProduct : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>平台产品名称</p>
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// <p>平台产品类型</p>
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
 

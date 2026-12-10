@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiPathGateway : AbstractModel
+    public class MultiPathGateway : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关 ID。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 网关名。
         /// </summary>
-        [JsonProperty("GatewayName")]
+        [Newtonsoft.Json.JsonProperty("GatewayName")]
         public string GatewayName{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> cloud：云上网关，腾讯云创建和管理的网关。</li>
         /// <li> private：自有网关，用户部署的私有网关。</li>
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// 网关端口，范围 1～65535（除去 8888 ）。
         /// </summary>
-        [JsonProperty("GatewayPort")]
+        [Newtonsoft.Json.JsonProperty("GatewayPort")]
         public long? GatewayPort{ get; set; }
 
         /// <summary>
@@ -57,31 +55,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> offline : 离线；</li>
         /// <li> disable : 已停用。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 网关 IP， 格式为 IPv4。
         /// </summary>
-        [JsonProperty("GatewayIP")]
+        [Newtonsoft.Json.JsonProperty("GatewayIP")]
         public string GatewayIP{ get; set; }
 
         /// <summary>
         /// 网关地域 Id，可以从接口 DescribeMultiPathGatewayRegions 获取 RegionId 列表。
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 线路信息，当查询网关信息详情 DescribeMultiPathGateway 的时候会返回，当查询网关列表 DescribeMultiPathGateways 的时候不会返回。
         /// </summary>
-        [JsonProperty("Lines")]
+        [Newtonsoft.Json.JsonProperty("Lines")]
         public MultiPathGatewayLine[] Lines{ get; set; }
 
         /// <summary>
         /// 网关回源 IP 列表发生了变化是否需要重新确认，取值有：<li>true：回源 IP 列表发生了变化，需要确认；</li><li>false：回源 IP 列表未发生变化，无需确认。</li>
         /// </summary>
-        [JsonProperty("NeedConfirm")]
+        [Newtonsoft.Json.JsonProperty("NeedConfirm")]
         public string NeedConfirm{ get; set; }
 
 

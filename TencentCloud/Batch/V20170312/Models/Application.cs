@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Application : AbstractModel
+    public class Application : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用程序的交付方式，包括PACKAGE、LOCAL 两种取值，分别指远程存储的软件包、计算环境本地。
         /// </summary>
-        [JsonProperty("DeliveryForm")]
+        [Newtonsoft.Json.JsonProperty("DeliveryForm")]
         public string DeliveryForm{ get; set; }
 
         /// <summary>
         /// 松耦合任务执行命令。与Commands不能同时指定，一般使用Command字段提交任务。
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 应用程序软件包的远程存储路径
         /// </summary>
-        [JsonProperty("PackagePath")]
+        [Newtonsoft.Json.JsonProperty("PackagePath")]
         public string PackagePath{ get; set; }
 
         /// <summary>
         /// 应用使用Docker的相关配置。在使用Docker配置的情况下，DeliveryForm 为 LOCAL 表示直接使用Docker镜像内部的应用软件，通过Docker方式运行；DeliveryForm 为 PACKAGE，表示将远程应用包注入到Docker镜像后，通过Docker方式运行。为避免Docker不同版本的兼容性问题，Docker安装包及相关依赖由Batch统一负责，对于已安装Docker的自定义镜像，请卸载后再使用Docker特性。
         /// </summary>
-        [JsonProperty("Docker")]
+        [Newtonsoft.Json.JsonProperty("Docker")]
         public Docker Docker{ get; set; }
 
         /// <summary>
         /// 紧耦合任务执行命令信息。与Command不能同时指定。Command和Commands必须指定一个。
         /// </summary>
-        [JsonProperty("Commands")]
+        [Newtonsoft.Json.JsonProperty("Commands")]
         public CommandLine[] Commands{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageComponent : AbstractModel
+    public class ImageComponent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>组件名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>组件版本</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>组件所在路径</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>组件类型</p><p>枚举值：</p><ul><li>SYSTEM_COMPONENT： 系统组件</li><li>APP_COMPONENT： 应用组件</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>镜像id</p>
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// <p>漏洞数</p>
         /// </summary>
-        [JsonProperty("VulCount")]
+        [Newtonsoft.Json.JsonProperty("VulCount")]
         public ulong? VulCount{ get; set; }
 
         /// <summary>
         /// <p>镜像组件Id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>组件Id</p>
         /// </summary>
-        [JsonProperty("ComponentId")]
+        [Newtonsoft.Json.JsonProperty("ComponentId")]
         public ulong? ComponentId{ get; set; }
 
 

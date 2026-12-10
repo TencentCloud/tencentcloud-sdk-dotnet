@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongUserTagKV : AbstractModel
+    public class KongUserTagKV : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标签 ID</p>
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public ulong? TagId{ get; set; }
 
         /// <summary>
         /// <p>标签 Key</p>
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// <p>标签 Value</p>
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
 

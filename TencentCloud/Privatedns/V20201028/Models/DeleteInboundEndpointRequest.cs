@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteInboundEndpointRequest : AbstractModel
+    public class DeleteInboundEndpointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 终端节点ID
         /// </summary>
-        [JsonProperty("EndpointId")]
+        [Newtonsoft.Json.JsonProperty("EndpointId")]
         public string EndpointId{ get; set; }
 
 

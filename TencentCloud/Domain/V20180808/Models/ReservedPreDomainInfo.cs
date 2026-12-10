@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReservedPreDomainInfo : AbstractModel
+    public class ReservedPreDomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 1. 预定成功 2. 预定失败（预定失败Reason字段将会被赋值）3. 域名交割中 4. 域名交割完成
         /// </summary>
-        [JsonProperty("ReservedStatus")]
+        [Newtonsoft.Json.JsonProperty("ReservedStatus")]
         public long? ReservedStatus{ get; set; }
 
         /// <summary>
         /// 域名预定失败原因
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
         /// 预计变更所有权时间（仅用于参考，实际时间会存在误差）
         /// </summary>
-        [JsonProperty("ChangeOwnerTime")]
+        [Newtonsoft.Json.JsonProperty("ChangeOwnerTime")]
         public string ChangeOwnerTime{ get; set; }
 
         /// <summary>
         /// 注册时间
         /// </summary>
-        [JsonProperty("RegTime")]
+        [Newtonsoft.Json.JsonProperty("RegTime")]
         public string RegTime{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 资源ID，用于删除资源信息
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 业务ID
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
 

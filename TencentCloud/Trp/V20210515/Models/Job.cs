@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Job : AbstractModel
+    public class Job : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调度ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// 执行状态 init:初始化, pending: 执行中, done: 执行成功, error: 执行失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 任务错误信息
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

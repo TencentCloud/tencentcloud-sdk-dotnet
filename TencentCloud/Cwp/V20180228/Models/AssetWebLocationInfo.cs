@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetWebLocationInfo : AbstractModel
+    public class AssetWebLocationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 站点端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 站点协议
         /// </summary>
-        [JsonProperty("Proto")]
+        [Newtonsoft.Json.JsonProperty("Proto")]
         public string Proto{ get; set; }
 
         /// <summary>
         /// 服务类型
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 安全模块状态：0未启用，1启用，999空，仅nginx
         /// </summary>
-        [JsonProperty("SafeStatus")]
+        [Newtonsoft.Json.JsonProperty("SafeStatus")]
         public ulong? SafeStatus{ get; set; }
 
         /// <summary>
         /// 运行用户
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 主目录
         /// </summary>
-        [JsonProperty("MainPath")]
+        [Newtonsoft.Json.JsonProperty("MainPath")]
         public string MainPath{ get; set; }
 
         /// <summary>
         /// 启动命令
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 绑定IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 数据更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

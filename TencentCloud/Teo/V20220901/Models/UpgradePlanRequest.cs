@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradePlanRequest : AbstractModel
+    public class UpgradePlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 套餐 ID，形如 edgeone-2unuvzjmmn2q。
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// 需要升级到的目标套餐版本，取值有：<li> basic：基础版套餐；</li><li> standard：标准版套餐。</li>
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
         /// <summary>
         /// 是否自动使用代金券，取值有：<li> true：是；</li><li> false：否。</li>不填写使用默认值 false。
         /// </summary>
-        [JsonProperty("AutoUseVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoUseVoucher")]
         public string AutoUseVoucher{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocumentQuery : AbstractModel
+    public class DocumentQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件ids
         /// </summary>
-        [JsonProperty("DocumentSetId")]
+        [Newtonsoft.Json.JsonProperty("DocumentSetId")]
         public string[] DocumentSetId{ get; set; }
 
         /// <summary>
         /// 文件名集合
         /// </summary>
-        [JsonProperty("DocumentSetName")]
+        [Newtonsoft.Json.JsonProperty("DocumentSetName")]
         public string[] DocumentSetName{ get; set; }
 
         /// <summary>
         /// 使用创建 CollectionView 指定的 Filter 索引的字段设置查询过滤表达式
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
 

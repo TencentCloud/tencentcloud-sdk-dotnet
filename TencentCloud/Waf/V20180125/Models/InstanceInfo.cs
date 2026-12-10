@@ -17,371 +17,369 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceInfo : AbstractModel
+    public class InstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例唯一ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>实例对应资源ID，计费使用</p>
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string ResourceIds{ get; set; }
 
         /// <summary>
         /// <p>实例所属地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 付费模式，0表示后付费（按量计费），1表示预付费（包年包月）
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// <p>自动续费标识。<br>0：关闭<br>1：开启</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public ulong? RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>弹性计费开关。<br>0：关闭<br>1：开启</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
         /// <p>实例套餐版本。<br>101：小微版<br>102：超轻版<br>2：高级版<br>3：企业版<br>4：旗舰版<br>6：独享版</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// <p>实例过期时间</p>
         /// </summary>
-        [JsonProperty("ValidTime")]
+        [Newtonsoft.Json.JsonProperty("ValidTime")]
         public string ValidTime{ get; set; }
 
         /// <summary>
         /// <p>实例开始时间</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// <p>已配置域名个数</p>
         /// </summary>
-        [JsonProperty("DomainCount")]
+        [Newtonsoft.Json.JsonProperty("DomainCount")]
         public ulong? DomainCount{ get; set; }
 
         /// <summary>
         /// <p>域名数量上限</p>
         /// </summary>
-        [JsonProperty("SubDomainLimit")]
+        [Newtonsoft.Json.JsonProperty("SubDomainLimit")]
         public ulong? SubDomainLimit{ get; set; }
 
         /// <summary>
         /// <p>已配置主域名个数</p>
         /// </summary>
-        [JsonProperty("MainDomainCount")]
+        [Newtonsoft.Json.JsonProperty("MainDomainCount")]
         public ulong? MainDomainCount{ get; set; }
 
         /// <summary>
         /// <p>主域名数量上限</p>
         /// </summary>
-        [JsonProperty("MainDomainLimit")]
+        [Newtonsoft.Json.JsonProperty("MainDomainLimit")]
         public ulong? MainDomainLimit{ get; set; }
 
         /// <summary>
         /// <p>实例30天内QPS峰值</p>
         /// </summary>
-        [JsonProperty("MaxQPS")]
+        [Newtonsoft.Json.JsonProperty("MaxQPS")]
         public ulong? MaxQPS{ get; set; }
 
         /// <summary>
         /// <p>qps扩展包信息</p>
         /// </summary>
-        [JsonProperty("QPS")]
+        [Newtonsoft.Json.JsonProperty("QPS")]
         public QPSPackageNew QPS{ get; set; }
 
         /// <summary>
         /// <p>域名扩展包信息</p>
         /// </summary>
-        [JsonProperty("DomainPkg")]
+        [Newtonsoft.Json.JsonProperty("DomainPkg")]
         public DomainPackageNew DomainPkg{ get; set; }
 
         /// <summary>
         /// <p>用户appid</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>实例接入类型</p><p>枚举值：<br>sparta-waf：SaaS型WAF实例<br>clb-waf：负载均衡型WAF实例<br>cdn-waf：CDN上的Web防护实例<br>cdc-clb-waf：CDC环境下负载均衡型WAF实例<br>llm-sdk-waf：大模型SDK WAF实例</p>
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// <p>业务安全包</p>
         /// </summary>
-        [JsonProperty("FraudPkg")]
+        [Newtonsoft.Json.JsonProperty("FraudPkg")]
         public FraudPkg FraudPkg{ get; set; }
 
         /// <summary>
         /// <p>Bot资源包</p>
         /// </summary>
-        [JsonProperty("BotPkg")]
+        [Newtonsoft.Json.JsonProperty("BotPkg")]
         public BotPkg BotPkg{ get; set; }
 
         /// <summary>
         /// <p>bot的qps详情</p>
         /// </summary>
-        [JsonProperty("BotQPS")]
+        [Newtonsoft.Json.JsonProperty("BotQPS")]
         public BotQPS BotQPS{ get; set; }
 
         /// <summary>
         /// <p>qps弹性计费上限</p>
         /// </summary>
-        [JsonProperty("ElasticBilling")]
+        [Newtonsoft.Json.JsonProperty("ElasticBilling")]
         public ulong? ElasticBilling{ get; set; }
 
         /// <summary>
         /// <p>攻击日志投递开关</p>
         /// </summary>
-        [JsonProperty("AttackLogPost")]
+        [Newtonsoft.Json.JsonProperty("AttackLogPost")]
         public long? AttackLogPost{ get; set; }
 
         /// <summary>
         /// <p>带宽峰值，单位为B/s(字节每秒)</p>
         /// </summary>
-        [JsonProperty("MaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidth")]
         public ulong? MaxBandwidth{ get; set; }
 
         /// <summary>
         /// <p>api安全是否购买</p>
         /// </summary>
-        [JsonProperty("APISecurity")]
+        [Newtonsoft.Json.JsonProperty("APISecurity")]
         public ulong? APISecurity{ get; set; }
 
         /// <summary>
         /// <p>购买的qps规格</p>
         /// </summary>
-        [JsonProperty("QpsStandard")]
+        [Newtonsoft.Json.JsonProperty("QpsStandard")]
         public ulong? QpsStandard{ get; set; }
 
         /// <summary>
         /// 购买的带宽规格上限，单位：Mbps
         /// </summary>
-        [JsonProperty("BandwidthStandard")]
+        [Newtonsoft.Json.JsonProperty("BandwidthStandard")]
         public ulong? BandwidthStandard{ get; set; }
 
         /// <summary>
         /// 实例状态，0表示正常，1表示正常使用，2表示隔离期，3表示已销毁
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>实例沙箱qps值</p>
         /// </summary>
-        [JsonProperty("SandboxQps")]
+        [Newtonsoft.Json.JsonProperty("SandboxQps")]
         public ulong? SandboxQps{ get; set; }
 
         /// <summary>
         /// <p>是否api 安全试用</p>
         /// </summary>
-        [JsonProperty("IsAPISecurityTrial")]
+        [Newtonsoft.Json.JsonProperty("IsAPISecurityTrial")]
         public ulong? IsAPISecurityTrial{ get; set; }
 
         /// <summary>
         /// <p>重保包</p>
         /// </summary>
-        [JsonProperty("MajorEventsPkg")]
+        [Newtonsoft.Json.JsonProperty("MajorEventsPkg")]
         public MajorEventsPkg MajorEventsPkg{ get; set; }
 
         /// <summary>
         /// <p>混合云子节点包</p>
         /// </summary>
-        [JsonProperty("HybridPkg")]
+        [Newtonsoft.Json.JsonProperty("HybridPkg")]
         public HybridPkg HybridPkg{ get; set; }
 
         /// <summary>
         /// <p>API安全资源包</p>
         /// </summary>
-        [JsonProperty("ApiPkg")]
+        [Newtonsoft.Json.JsonProperty("ApiPkg")]
         public ApiPkg ApiPkg{ get; set; }
 
         /// <summary>
         /// <p>小程序安全防护包</p>
         /// </summary>
-        [JsonProperty("MiniPkg")]
+        [Newtonsoft.Json.JsonProperty("MiniPkg")]
         public MiniPkg MiniPkg{ get; set; }
 
         /// <summary>
         /// <p>小程序qps规格</p>
         /// </summary>
-        [JsonProperty("MiniQpsStandard")]
+        [Newtonsoft.Json.JsonProperty("MiniQpsStandard")]
         public ulong? MiniQpsStandard{ get; set; }
 
         /// <summary>
         /// <p>小程序qps峰值</p>
         /// </summary>
-        [JsonProperty("MiniMaxQPS")]
+        [Newtonsoft.Json.JsonProperty("MiniMaxQPS")]
         public ulong? MiniMaxQPS{ get; set; }
 
         /// <summary>
         /// <p>最近一次超量时间</p>
         /// </summary>
-        [JsonProperty("LastQpsExceedTime")]
+        [Newtonsoft.Json.JsonProperty("LastQpsExceedTime")]
         public string LastQpsExceedTime{ get; set; }
 
         /// <summary>
         /// <p>小程序安全接入ID数量扩张包</p>
         /// </summary>
-        [JsonProperty("MiniExtendPkg")]
+        [Newtonsoft.Json.JsonProperty("MiniExtendPkg")]
         public MiniExtendPkg MiniExtendPkg{ get; set; }
 
         /// <summary>
         /// <p>计费项</p>
         /// </summary>
-        [JsonProperty("BillingItem")]
+        [Newtonsoft.Json.JsonProperty("BillingItem")]
         public string BillingItem{ get; set; }
 
         /// <summary>
         /// 实例延期释放标识，0表示不延期，1表示延期释放
         /// </summary>
-        [JsonProperty("FreeDelayFlag")]
+        [Newtonsoft.Json.JsonProperty("FreeDelayFlag")]
         public ulong? FreeDelayFlag{ get; set; }
 
         /// <summary>
         /// <p>最近3天最大qps</p>
         /// </summary>
-        [JsonProperty("Last3MaxQPS")]
+        [Newtonsoft.Json.JsonProperty("Last3MaxQPS")]
         public ulong? Last3MaxQPS{ get; set; }
 
         /// <summary>
         /// <p>最近3天最大带宽</p>
         /// </summary>
-        [JsonProperty("Last3MaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("Last3MaxBandwidth")]
         public ulong? Last3MaxBandwidth{ get; set; }
 
         /// <summary>
         /// <p>过去7天小程序流量最大带宽，单位Byte/s，仅开启小程序安全时有值。转换为Mbps请使用 *8/1000/1000（十进制），不要使用MaxBandwidth所用的*8/1024/1024（二进制），否则会有约4.63%的偏差</p>
         /// </summary>
-        [JsonProperty("Last7MaxMiniBandwidth")]
+        [Newtonsoft.Json.JsonProperty("Last7MaxMiniBandwidth")]
         public ulong? Last7MaxMiniBandwidth{ get; set; }
 
         /// <summary>
         /// <p>小程序带宽上限，单位Mbps，仅开启小程序安全时有值</p>
         /// </summary>
-        [JsonProperty("MiniBandwidthStandard")]
+        [Newtonsoft.Json.JsonProperty("MiniBandwidthStandard")]
         public ulong? MiniBandwidthStandard{ get; set; }
 
         /// <summary>
         /// <p>重保增强包</p>
         /// </summary>
-        [JsonProperty("MajorEventsProPkg")]
+        [Newtonsoft.Json.JsonProperty("MajorEventsProPkg")]
         public MajorEventsProPkg MajorEventsProPkg{ get; set; }
 
         /// <summary>
         /// <p>1是基础2025版本；0不是</p>
         /// </summary>
-        [JsonProperty("BasicFlag")]
+        [Newtonsoft.Json.JsonProperty("BasicFlag")]
         public ulong? BasicFlag{ get; set; }
 
         /// <summary>
         /// <p>实例的网络配置</p>
         /// </summary>
-        [JsonProperty("NetworkConfig")]
+        [Newtonsoft.Json.JsonProperty("NetworkConfig")]
         public NetworkConfig NetworkConfig{ get; set; }
 
         /// <summary>
         /// <p>RCE设备安全信息包</p>
         /// </summary>
-        [JsonProperty("RCEPkg")]
+        [Newtonsoft.Json.JsonProperty("RCEPkg")]
         public RCEPkg RCEPkg{ get; set; }
 
         /// <summary>
         /// <p>RCE QPS扩展包</p>
         /// </summary>
-        [JsonProperty("RCEExtendPkg")]
+        [Newtonsoft.Json.JsonProperty("RCEExtendPkg")]
         public RCEExtendPkg RCEExtendPkg{ get; set; }
 
         /// <summary>
         /// <p>超量策略。0：超量沙箱<br>1：超量限流</p>
         /// </summary>
-        [JsonProperty("ExceedPolicy")]
+        [Newtonsoft.Json.JsonProperty("ExceedPolicy")]
         public long? ExceedPolicy{ get; set; }
 
         /// <summary>
         /// <p>大模型安全信息包</p>
         /// </summary>
-        [JsonProperty("LLMPkg")]
+        [Newtonsoft.Json.JsonProperty("LLMPkg")]
         public LLMPkg LLMPkg{ get; set; }
 
         /// <summary>
         /// <p>弹性资源Id</p>
         /// </summary>
-        [JsonProperty("ElasticResourceId")]
+        [Newtonsoft.Json.JsonProperty("ElasticResourceId")]
         public string ElasticResourceId{ get; set; }
 
         /// <summary>
         /// <p>预付费大模型安全信息包</p>
         /// </summary>
-        [JsonProperty("LLMMonPkg")]
+        [Newtonsoft.Json.JsonProperty("LLMMonPkg")]
         public LLMMonPkg LLMMonPkg{ get; set; }
 
         /// <summary>
         /// <p>地域id</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// <p>BOT安全护航信息</p>
         /// </summary>
-        [JsonProperty("BotSecurityPkg")]
+        [Newtonsoft.Json.JsonProperty("BotSecurityPkg")]
         public BotSecurityPkg BotSecurityPkg{ get; set; }
 
         /// <summary>
         /// <p>BOT安全监测资源信息</p>
         /// </summary>
-        [JsonProperty("BotMonitorPkg")]
+        [Newtonsoft.Json.JsonProperty("BotMonitorPkg")]
         public BotMonitorPkg BotMonitorPkg{ get; set; }
 
         /// <summary>
         /// <p>独享ip资源信息</p>
         /// </summary>
-        [JsonProperty("DedicatedIPPkg")]
+        [Newtonsoft.Json.JsonProperty("DedicatedIPPkg")]
         public DedicatedIPPkg DedicatedIPPkg{ get; set; }
 
         /// <summary>
         /// <p>已经配置独享ip的数量</p>
         /// </summary>
-        [JsonProperty("DedicatedIPCount")]
+        [Newtonsoft.Json.JsonProperty("DedicatedIPCount")]
         public long? DedicatedIPCount{ get; set; }
 
         /// <summary>
         /// <p>标签结构体</p>
         /// </summary>
-        [JsonProperty("TagInfos")]
+        [Newtonsoft.Json.JsonProperty("TagInfos")]
         public TagInfo[] TagInfos{ get; set; }
 
 

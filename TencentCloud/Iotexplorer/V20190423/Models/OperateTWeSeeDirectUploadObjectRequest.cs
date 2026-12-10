@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperateTWeSeeDirectUploadObjectRequest : AbstractModel
+    public class OperateTWeSeeDirectUploadObjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TWeSee 直传对象或目录的 COS URI
         /// </summary>
-        [JsonProperty("COSURI")]
+        [Newtonsoft.Json.JsonProperty("COSURI")]
         public string COSURI{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `DeleteObject`：删除对象
         /// - `ListBucket`：列举对象
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 列举对象时使用的分页和目录选项
         /// </summary>
-        [JsonProperty("ListOptions")]
+        [Newtonsoft.Json.JsonProperty("ListOptions")]
         public SeeObjectListOptions ListOptions{ get; set; }
 
 

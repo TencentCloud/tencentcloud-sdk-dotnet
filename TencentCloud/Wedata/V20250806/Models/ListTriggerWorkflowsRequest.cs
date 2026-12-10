@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTriggerWorkflowsRequest : AbstractModel
+    public class ListTriggerWorkflowsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>请求的数据页数。默认值为1，取值大于等于1</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页显示的数据条数。默认值为10 ，最小值为10，最大值为200</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>搜索关键词</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>工作流所属文件夹</p>
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
         /// <summary>
         /// <p>bundleId项</p>
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// <p>负责人ID</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>创建人ID</p>
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// <p>运行账号ID</p>
         /// </summary>
-        [JsonProperty("ExecuteUserUin")]
+        [Newtonsoft.Json.JsonProperty("ExecuteUserUin")]
         public string ExecuteUserUin{ get; set; }
 
         /// <summary>
         /// <p>修改时间区间 yyyy-MM-dd HH:mm:ss，需要在数组填入两个时间</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string[] ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间区间 yyyy-MM-dd HH:mm:ss，需要在数组填入两个时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string[] CreateTime{ get; set; }
 
 

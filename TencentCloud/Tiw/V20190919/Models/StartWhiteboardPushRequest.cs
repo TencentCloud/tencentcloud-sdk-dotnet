@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartWhiteboardPushRequest : AbstractModel
+    public class StartWhiteboardPushRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户的SdkAppId
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
@@ -36,26 +34,26 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 1. 在没有指定`GroupId`的情况下，白板推流默认以`RoomId`的字符串表达形式作为IM群组ID（比如RoomId为1234，则IM群组ID为"1234"），并加群进行信令同步，请在开始推流前确保相应IM群组已创建完成，否则会导致推流失败。
         /// 2. 在没有指定`TRTCRoomId`和`TRTCRoomIdStr`的情况下，默认会以`RoomId`作为白板流进行推流的TRTC房间号。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public long? RoomId{ get; set; }
 
         /// <summary>
         /// 用于白板推流服务进入白板房间的用户ID。在没有额外指定`IMAuthParam`和`TRTCAuthParam`的情况下，这个用户ID同时会用于IM登录、IM加群、TRTC进房推流等操作。
         /// 用户ID最大长度不能大于60个字节，该用户ID必须是一个单独的未同时在其他地方使用的用户ID，白板推流服务使用这个用户ID进入房间进行白板音视频推流，若该用户ID和其他地方同时在使用的用户ID重复，会导致白板推流服务与其他使用场景账号互踢，影响正常推流。
         /// </summary>
-        [JsonProperty("PushUserId")]
+        [Newtonsoft.Json.JsonProperty("PushUserId")]
         public string PushUserId{ get; set; }
 
         /// <summary>
         /// 与`PushUserId`对应的IM签名(usersig)。
         /// </summary>
-        [JsonProperty("PushUserSig")]
+        [Newtonsoft.Json.JsonProperty("PushUserSig")]
         public string PushUserSig{ get; set; }
 
         /// <summary>
         /// 白板参数，例如白板宽高、背景颜色等
         /// </summary>
-        [JsonProperty("Whiteboard")]
+        [Newtonsoft.Json.JsonProperty("Whiteboard")]
         public Whiteboard Whiteboard{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 当白板超过设定时间没有操作的时候，白板推流服务会自动停止白板推流。
         /// </summary>
-        [JsonProperty("AutoStopTimeout")]
+        [Newtonsoft.Json.JsonProperty("AutoStopTimeout")]
         public long? AutoStopTimeout{ get; set; }
 
         /// <summary>
         /// 对主白板推流任务进行操作时，是否同时同步操作备份任务
         /// </summary>
-        [JsonProperty("AutoManageBackup")]
+        [Newtonsoft.Json.JsonProperty("AutoManageBackup")]
         public bool? AutoManageBackup{ get; set; }
 
         /// <summary>
@@ -77,19 +75,19 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 指定了备份参数的情况下，白板推流服务会在房间内新增一路白板画面视频流，即同一个房间内会有两路白板画面推流。
         /// </summary>
-        [JsonProperty("Backup")]
+        [Newtonsoft.Json.JsonProperty("Backup")]
         public WhiteboardPushBackupParam Backup{ get; set; }
 
         /// <summary>
         /// TRTC高级权限控制参数，如果在实时音视频开启了高级权限控制功能，必须提供PrivateMapKey才能保证正常推流。
         /// </summary>
-        [JsonProperty("PrivateMapKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateMapKey")]
         public string PrivateMapKey{ get; set; }
 
         /// <summary>
         /// 白板推流视频帧率，取值范围[0, 30]，默认20fps
         /// </summary>
-        [JsonProperty("VideoFPS")]
+        [Newtonsoft.Json.JsonProperty("VideoFPS")]
         public long? VideoFPS{ get; set; }
 
         /// <summary>
@@ -97,7 +95,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 这里的码率设置是一个参考值，实际推流的时候使用的是动态码率，所以真实码率不会固定为指定值，会在指定值附近波动。
         /// </summary>
-        [JsonProperty("VideoBitrate")]
+        [Newtonsoft.Json.JsonProperty("VideoBitrate")]
         public long? VideoBitrate{ get; set; }
 
         /// <summary>
@@ -107,7 +105,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 如果实时音视频的云端录制模式选择为 `全局自动录制` 模式，可忽略此参数。
         /// </summary>
-        [JsonProperty("AutoRecord")]
+        [Newtonsoft.Json.JsonProperty("AutoRecord")]
         public bool? AutoRecord{ get; set; }
 
         /// <summary>
@@ -124,7 +122,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// SdkAppID = 12345678，RoomID = 12345，PushUserID = push_user_1
         /// 那么：RecordId = 12345678_12345_push_user_1
         /// </summary>
-        [JsonProperty("UserDefinedRecordId")]
+        [Newtonsoft.Json.JsonProperty("UserDefinedRecordId")]
         public string UserDefinedRecordId{ get; set; }
 
         /// <summary>
@@ -134,7 +132,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 如果实时音视频的旁路推流模式选择为 `全局自动旁路` 模式，可忽略此参数。
         /// </summary>
-        [JsonProperty("AutoPublish")]
+        [Newtonsoft.Json.JsonProperty("AutoPublish")]
         public bool? AutoPublish{ get; set; }
 
         /// <summary>
@@ -151,13 +149,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// SdkAppID = 12345678，RoomID = 12345，PushUserID = push_user_1
         /// 那么：StreamID = 12345678_12345_push_user_1_main
         /// </summary>
-        [JsonProperty("UserDefinedStreamId")]
+        [Newtonsoft.Json.JsonProperty("UserDefinedStreamId")]
         public string UserDefinedStreamId{ get; set; }
 
         /// <summary>
         /// 内部参数，不需要关注此参数
         /// </summary>
-        [JsonProperty("ExtraData")]
+        [Newtonsoft.Json.JsonProperty("ExtraData")]
         public string ExtraData{ get; set; }
 
         /// <summary>
@@ -167,7 +165,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 当指定了`TRTCRoomIdStr`的情况下，此字段将被忽略。
         /// </summary>
-        [JsonProperty("TRTCRoomId")]
+        [Newtonsoft.Json.JsonProperty("TRTCRoomId")]
         public long? TRTCRoomId{ get; set; }
 
         /// <summary>
@@ -175,7 +173,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 在指定了`TRTCRoomIdStr`的情况下，会优先使用`TRTCRoomIdStr`作为白板流进行推流的TRTC房间号。
         /// </summary>
-        [JsonProperty("TRTCRoomIdStr")]
+        [Newtonsoft.Json.JsonProperty("TRTCRoomIdStr")]
         public string TRTCRoomIdStr{ get; set; }
 
         /// <summary>
@@ -184,7 +182,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 如果提供了此参数，白板推流服务会优先使用此参数指定的SdkAppId作为白板信令的传输通道，否则使用公共参数中的SdkAppId作为白板信令的传输通道。
         /// </summary>
-        [JsonProperty("IMAuthParam")]
+        [Newtonsoft.Json.JsonProperty("IMAuthParam")]
         public AuthParam IMAuthParam{ get; set; }
 
         /// <summary>
@@ -193,7 +191,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 如果提供了此参数，白板推流服务会优先使用此参数指定的SdkAppId作为白板推流的目标TRTC应用，否则使用公共参数中的SdkAppId作为白板推流的目标TRTC应用。
         /// </summary>
-        [JsonProperty("TRTCAuthParam")]
+        [Newtonsoft.Json.JsonProperty("TRTCAuthParam")]
         public AuthParam TRTCAuthParam{ get; set; }
 
         /// <summary>
@@ -202,7 +200,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// TRTCAppSceneVideoCall - 视频通话场景，即绝大多数时间都是两人或两人以上视频通话的场景，内部编码器和网络协议优化侧重流畅性，降低通话延迟和卡顿率。
         /// TRTCAppSceneLIVE - 直播场景，即绝大多数时间都是一人直播，偶尔有多人视频互动的场景，内部编码器和网络协议优化侧重性能和兼容性，性能和清晰度表现更佳。
         /// </summary>
-        [JsonProperty("TRTCEnterRoomMode")]
+        [Newtonsoft.Json.JsonProperty("TRTCEnterRoomMode")]
         public string TRTCEnterRoomMode{ get; set; }
 
         /// <summary>
@@ -210,7 +208,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 在没有指定`GroupId`的情况下，白板推流服务将使用 `RoomId` 的字符串形式作为同步白板信令的IM群组ID。
         /// 在指定了`GroupId`的情况下，白板推流将优先`GroupId`作为同步白板信令的群组ID。请在开始推流前确保指定的IM群组已创建完成，否则会导致推流失败。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

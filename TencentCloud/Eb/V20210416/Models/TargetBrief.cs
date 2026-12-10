@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetBrief : AbstractModel
+    public class TargetBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标ID
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
         /// 目标类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

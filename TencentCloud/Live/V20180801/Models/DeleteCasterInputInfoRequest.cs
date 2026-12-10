@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCasterInputInfoRequest : AbstractModel
+    public class DeleteCasterInputInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导播台ID
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public ulong? CasterId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 范围[0,20]
         /// 注：该Index对应的输入源需存在。
         /// </summary>
-        [JsonProperty("InputIndex")]
+        [Newtonsoft.Json.JsonProperty("InputIndex")]
         public ulong? InputIndex{ get; set; }
 
 

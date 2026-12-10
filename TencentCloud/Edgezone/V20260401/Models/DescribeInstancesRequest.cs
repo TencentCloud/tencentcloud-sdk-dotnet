@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancesRequest : AbstractModel
+    public class DescribeInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID列表，用于按实例ID筛选</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>实例名称，支持模糊匹配</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>可用区代码，用于筛选指定可用区的实例</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>实例状态列表，用于按状态筛选实例。可选值：allocating、running、isolating、isolated、terminating、error</p>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string[] InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>公网网络ID</p>
         /// </summary>
-        [JsonProperty("PublicNetworkId")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkId")]
         public string PublicNetworkId{ get; set; }
 
         /// <summary>
         /// <p>私有网络ID</p>
         /// </summary>
-        [JsonProperty("PrivateNetworkId")]
+        [Newtonsoft.Json.JsonProperty("PrivateNetworkId")]
         public string PrivateNetworkId{ get; set; }
 
         /// <summary>
         /// <p>公网IPv4地址列表，用于按公网IP筛选实例</p>
         /// </summary>
-        [JsonProperty("PublicIps")]
+        [Newtonsoft.Json.JsonProperty("PublicIps")]
         public string[] PublicIps{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>返回数量，默认20，最大100</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

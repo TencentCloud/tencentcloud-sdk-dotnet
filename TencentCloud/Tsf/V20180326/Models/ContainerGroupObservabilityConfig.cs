@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerGroupObservabilityConfig : AbstractModel
+    public class ContainerGroupObservabilityConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志配置项ID列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BusinessLogConfigIdList")]
+        [Newtonsoft.Json.JsonProperty("BusinessLogConfigIdList")]
         public string[] BusinessLogConfigIdList{ get; set; }
 
         /// <summary>
         /// 投递配置项ID列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BusinessLogDeliveryConfigIdList")]
+        [Newtonsoft.Json.JsonProperty("BusinessLogDeliveryConfigIdList")]
         public string[] BusinessLogDeliveryConfigIdList{ get; set; }
 
 

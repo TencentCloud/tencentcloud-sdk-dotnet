@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RackUsage : AbstractModel
+    public class RackUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机架ID
         /// </summary>
-        [JsonProperty("RackId")]
+        [Newtonsoft.Json.JsonProperty("RackId")]
         public ulong? RackId{ get; set; }
 
         /// <summary>
         /// 已使用的机位数量
         /// </summary>
-        [JsonProperty("UsedNum")]
+        [Newtonsoft.Json.JsonProperty("UsedNum")]
         public ulong? UsedNum{ get; set; }
 
         /// <summary>
         /// 空闲机位数量
         /// </summary>
-        [JsonProperty("UnusedNum")]
+        [Newtonsoft.Json.JsonProperty("UnusedNum")]
         public ulong? UnusedNum{ get; set; }
 
         /// <summary>
         /// 机架简称
         /// </summary>
-        [JsonProperty("RackShortName")]
+        [Newtonsoft.Json.JsonProperty("RackShortName")]
         public string RackShortName{ get; set; }
 
         /// <summary>
         /// 机位总数
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// 机位使用率
         /// </summary>
-        [JsonProperty("UsedRate")]
+        [Newtonsoft.Json.JsonProperty("UsedRate")]
         public float? UsedRate{ get; set; }
 
 

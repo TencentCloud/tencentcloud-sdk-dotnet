@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiagnoseJobResult : AbstractModel
+    public class DiagnoseJobResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 诊断项名
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// 诊断项状态：-2失败，-1待重试，0运行中，1成功
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 诊断项得分
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 诊断摘要
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// 诊断建议
         /// </summary>
-        [JsonProperty("Advise")]
+        [Newtonsoft.Json.JsonProperty("Advise")]
         public string Advise{ get; set; }
 
         /// <summary>
         /// 诊断详情
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// 诊断指标详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricDetails")]
+        [Newtonsoft.Json.JsonProperty("MetricDetails")]
         public MetricDetail[] MetricDetails{ get; set; }
 
         /// <summary>
         /// 诊断日志详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogDetails")]
+        [Newtonsoft.Json.JsonProperty("LogDetails")]
         public LogDetail[] LogDetails{ get; set; }
 
         /// <summary>
         /// 诊断配置详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SettingDetails")]
+        [Newtonsoft.Json.JsonProperty("SettingDetails")]
         public SettingDetail[] SettingDetails{ get; set; }
 
 

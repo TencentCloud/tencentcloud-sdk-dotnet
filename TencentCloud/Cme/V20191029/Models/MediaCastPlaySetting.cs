@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCastPlaySetting : AbstractModel
+    public class MediaCastPlaySetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 循环播放次数。LoopCount 和 EndTime 同时只能有一个生效。默认循环播放次数为一次。如果同时设置了 LoopCount 和 EndTime 参数，优先使用 LoopCount 参数。
         /// </summary>
-        [JsonProperty("LoopCount")]
+        [Newtonsoft.Json.JsonProperty("LoopCount")]
         public long? LoopCount{ get; set; }
 
         /// <summary>
         /// 结束时间，采用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 自动启动时间，采用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("AutoStartTime")]
+        [Newtonsoft.Json.JsonProperty("AutoStartTime")]
         public string AutoStartTime{ get; set; }
 
 

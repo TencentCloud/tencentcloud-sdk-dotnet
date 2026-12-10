@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabaseTable : AbstractModel
+    public class DatabaseTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表名
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
 

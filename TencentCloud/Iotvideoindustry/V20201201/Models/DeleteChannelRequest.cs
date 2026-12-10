@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteChannelRequest : AbstractModel
+    public class DeleteChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 通道ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
 

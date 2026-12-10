@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxySpec : AbstractModel
+    public class ProxySpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库代理cpu核数
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// 数据库代理内存
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
 

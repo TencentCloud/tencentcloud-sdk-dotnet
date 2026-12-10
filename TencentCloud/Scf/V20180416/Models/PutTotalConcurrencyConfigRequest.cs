@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PutTotalConcurrencyConfigRequest : AbstractModel
+    public class PutTotalConcurrencyConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号并发内存配额，注：账号并发内存配额下限：用户已用并发内存总额 + 12800
         /// </summary>
-        [JsonProperty("TotalConcurrencyMem")]
+        [Newtonsoft.Json.JsonProperty("TotalConcurrencyMem")]
         public ulong? TotalConcurrencyMem{ get; set; }
 
         /// <summary>
         /// 命名空间，默认为default
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
 

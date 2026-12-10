@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Icr.V20211014.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetIndustryV1HomeMembersRespProduct : AbstractModel
+    public class GetIndustryV1HomeMembersRespProduct : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 编辑时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EditTime")]
+        [Newtonsoft.Json.JsonProperty("EditTime")]
         public string EditTime{ get; set; }
 
         /// <summary>
         /// 机器人ID（AppKey信息）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// 机器人图标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// 行业信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Industry")]
+        [Newtonsoft.Json.JsonProperty("Industry")]
         public GetIndustryV1HomeMembersRespIndustry[] Industry{ get; set; }
 
         /// <summary>
         /// 操作员列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperatorList")]
+        [Newtonsoft.Json.JsonProperty("OperatorList")]
         public string OperatorList{ get; set; }
 
         /// <summary>
         /// 机器人名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 模板列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TemplateList")]
+        [Newtonsoft.Json.JsonProperty("TemplateList")]
         public string TemplateList{ get; set; }
 
 

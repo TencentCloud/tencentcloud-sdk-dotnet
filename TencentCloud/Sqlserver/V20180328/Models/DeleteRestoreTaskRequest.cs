@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRestoreTaskRequest : AbstractModel
+    public class DeleteRestoreTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 回档任务记录ID集合，一次最多删除10条
         /// </summary>
-        [JsonProperty("RestoreIds")]
+        [Newtonsoft.Json.JsonProperty("RestoreIds")]
         public long?[] RestoreIds{ get; set; }
 
 

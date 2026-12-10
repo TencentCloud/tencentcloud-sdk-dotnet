@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIDubbingTaskOutput : AbstractModel
+    public class AIDubbingTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>基于画面提取的字幕文件路径。</p>
         /// </summary>
-        [JsonProperty("OriginSubtitlePath")]
+        [Newtonsoft.Json.JsonProperty("OriginSubtitlePath")]
         public string OriginSubtitlePath{ get; set; }
 
         /// <summary>
         /// <p>基于画面提取的字幕翻译文件路径。</p>
         /// </summary>
-        [JsonProperty("TranslateSubtitlePath")]
+        [Newtonsoft.Json.JsonProperty("TranslateSubtitlePath")]
         public string TranslateSubtitlePath{ get; set; }
 
         /// <summary>
         /// <p>音色克隆后的视频文件地址</p>
         /// </summary>
-        [JsonProperty("VoiceClonedVideo")]
+        [Newtonsoft.Json.JsonProperty("VoiceClonedVideo")]
         public string VoiceClonedVideo{ get; set; }
 
         /// <summary>
         /// <p>音色克隆的标注文件地址</p>
         /// </summary>
-        [JsonProperty("VoiceClonedMarkFile")]
+        [Newtonsoft.Json.JsonProperty("VoiceClonedMarkFile")]
         public string VoiceClonedMarkFile{ get; set; }
 
         /// <summary>
         /// <p>视频输出路径。</p>
         /// </summary>
-        [JsonProperty("VideoPath")]
+        [Newtonsoft.Json.JsonProperty("VideoPath")]
         public string VideoPath{ get; set; }
 
         /// <summary>
         /// <p>基于画面提取的字幕文件FileId。</p>
         /// </summary>
-        [JsonProperty("OriginSubtitleFileId")]
+        [Newtonsoft.Json.JsonProperty("OriginSubtitleFileId")]
         public string OriginSubtitleFileId{ get; set; }
 
         /// <summary>
         /// <p>基于画面提取的字幕翻译文件FileId    。</p>
         /// </summary>
-        [JsonProperty("TranslateSubtitleFileId")]
+        [Newtonsoft.Json.JsonProperty("TranslateSubtitleFileId")]
         public string TranslateSubtitleFileId{ get; set; }
 
         /// <summary>
         /// <p>标记文件路径。</p>
         /// </summary>
-        [JsonProperty("SpeakerPath")]
+        [Newtonsoft.Json.JsonProperty("SpeakerPath")]
         public string SpeakerPath{ get; set; }
 
         /// <summary>
         /// <p>标记文件Fileid。</p>
         /// </summary>
-        [JsonProperty("SpeakerFileId")]
+        [Newtonsoft.Json.JsonProperty("SpeakerFileId")]
         public string SpeakerFileId{ get; set; }
 
         /// <summary>
         /// <p>擦除视频输出FileId。</p>
         /// </summary>
-        [JsonProperty("EraseVideoFileId")]
+        [Newtonsoft.Json.JsonProperty("EraseVideoFileId")]
         public string EraseVideoFileId{ get; set; }
 
         /// <summary>
         /// <p>擦除视频输出路径。</p>
         /// </summary>
-        [JsonProperty("EraseVideoPath")]
+        [Newtonsoft.Json.JsonProperty("EraseVideoPath")]
         public string EraseVideoPath{ get; set; }
 
         /// <summary>
         /// <p>译文配音音频文件路径。</p>
         /// </summary>
-        [JsonProperty("DstAudioPath")]
+        [Newtonsoft.Json.JsonProperty("DstAudioPath")]
         public string DstAudioPath{ get; set; }
 
         /// <summary>
         /// <p>译文配音音频文件FileId。</p>
         /// </summary>
-        [JsonProperty("DstAudioFileId")]
+        [Newtonsoft.Json.JsonProperty("DstAudioFileId")]
         public string DstAudioFileId{ get; set; }
 
         /// <summary>
         /// <p>音色克隆编辑信息</p><p>用于音色克隆二次修改的编辑信息</p>
         /// </summary>
-        [JsonProperty("DubbingEditInfoUrl")]
+        [Newtonsoft.Json.JsonProperty("DubbingEditInfoUrl")]
         public string DubbingEditInfoUrl{ get; set; }
 
         /// <summary>
         /// <p>擦除的字幕位置。<strong>注意</strong>：仅对字幕提取且开启返回字幕位置时有效。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubtitlePos")]
+        [Newtonsoft.Json.JsonProperty("SubtitlePos")]
         public SubtitlePosition SubtitlePos{ get; set; }
 
         /// <summary>
         /// <p>AI配音任务输出文件的存储位置。</p>
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
 

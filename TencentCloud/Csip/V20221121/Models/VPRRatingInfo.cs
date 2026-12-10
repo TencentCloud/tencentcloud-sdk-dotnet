@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VPRRatingInfo : AbstractModel
+    public class VPRRatingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,19 +29,19 @@ namespace TencentCloud.Csip.V20221121.Models
         /// SUGGESTED：建议修复
         /// DEFERRABLE：可延迟修复
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 评级说明
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 分阶段评级详情列表
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public VPRRatingStage[] Stage{ get; set; }
 
 

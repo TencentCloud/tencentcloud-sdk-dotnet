@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Api.V20201106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeZonesRequest : AbstractModel
+    public class DescribeZonesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待查询产品的名称，例如cvm，具体取值请查询DescribeProducts接口
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

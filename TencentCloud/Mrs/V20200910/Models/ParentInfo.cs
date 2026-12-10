@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParentInfo : AbstractModel
+    public class ParentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 年龄
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public string Age{ get; set; }
 
         /// <summary>
         /// 证件号
         /// </summary>
-        [JsonProperty("IdCard")]
+        [Newtonsoft.Json.JsonProperty("IdCard")]
         public string IdCard{ get; set; }
 
         /// <summary>
         /// 民族
         /// </summary>
-        [JsonProperty("Ethnicity")]
+        [Newtonsoft.Json.JsonProperty("Ethnicity")]
         public string Ethnicity{ get; set; }
 
         /// <summary>
         /// 国籍
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// 地址
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
 

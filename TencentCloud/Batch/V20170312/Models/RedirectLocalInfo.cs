@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedirectLocalInfo : AbstractModel
+    public class RedirectLocalInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标准输出重定向本地路径
         /// </summary>
-        [JsonProperty("StdoutLocalPath")]
+        [Newtonsoft.Json.JsonProperty("StdoutLocalPath")]
         public string StdoutLocalPath{ get; set; }
 
         /// <summary>
         /// 标准错误重定向本地路径
         /// </summary>
-        [JsonProperty("StderrLocalPath")]
+        [Newtonsoft.Json.JsonProperty("StderrLocalPath")]
         public string StderrLocalPath{ get; set; }
 
         /// <summary>
         /// 标准输出重定向本地文件名，支持三个占位符${BATCH_JOB_ID}、${BATCH_TASK_NAME}、${BATCH_TASK_INSTANCE_INDEX}
         /// </summary>
-        [JsonProperty("StdoutLocalFileName")]
+        [Newtonsoft.Json.JsonProperty("StdoutLocalFileName")]
         public string StdoutLocalFileName{ get; set; }
 
         /// <summary>
         /// 标准错误重定向本地文件名，支持三个占位符${BATCH_JOB_ID}、${BATCH_TASK_NAME}、${BATCH_TASK_INSTANCE_INDEX}
         /// </summary>
-        [JsonProperty("StderrLocalFileName")]
+        [Newtonsoft.Json.JsonProperty("StderrLocalFileName")]
         public string StderrLocalFileName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagItemFilter : AbstractModel
+    public class TagItemFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签键
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// 标签键
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string[] TagValue{ get; set; }
 
 

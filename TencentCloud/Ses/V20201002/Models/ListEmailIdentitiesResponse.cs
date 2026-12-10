@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListEmailIdentitiesResponse : AbstractModel
+    public class ListEmailIdentitiesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发信域名列表
         /// </summary>
-        [JsonProperty("EmailIdentities")]
+        [Newtonsoft.Json.JsonProperty("EmailIdentities")]
         public EmailIdentity[] EmailIdentities{ get; set; }
 
         /// <summary>
         /// 最大信誉等级
         /// </summary>
-        [JsonProperty("MaxReputationLevel")]
+        [Newtonsoft.Json.JsonProperty("MaxReputationLevel")]
         public ulong? MaxReputationLevel{ get; set; }
 
         /// <summary>
         /// 单域名最高日发送量
         /// </summary>
-        [JsonProperty("MaxDailyQuota")]
+        [Newtonsoft.Json.JsonProperty("MaxDailyQuota")]
         public ulong? MaxDailyQuota{ get; set; }
 
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

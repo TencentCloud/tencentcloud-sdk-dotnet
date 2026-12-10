@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceCheckItemsOverview : AbstractModel
+    public class ComplianceCheckItemsOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>检查项数量</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>检查项通过率</p>
         /// </summary>
-        [JsonProperty("PassRate")]
+        [Newtonsoft.Json.JsonProperty("PassRate")]
         public ulong? PassRate{ get; set; }
 
         /// <summary>
         /// <p>检查类型和检查项分布</p>
         /// </summary>
-        [JsonProperty("CheckTypes")]
+        [Newtonsoft.Json.JsonProperty("CheckTypes")]
         public ComplianceCheckTypeItem[] CheckTypes{ get; set; }
 
 

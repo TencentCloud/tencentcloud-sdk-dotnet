@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWorkspaceRsp : AbstractModel
+    public class GetWorkspaceRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间详情
         /// </summary>
-        [JsonProperty("WorkspaceInfo")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceInfo")]
         public WorkspaceInfo WorkspaceInfo{ get; set; }
 
 

@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationAuthorizationInfo : AbstractModel
+    public class ApplicationAuthorizationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户在被授权应用下对应的账号列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationAccounts")]
+        [Newtonsoft.Json.JsonProperty("ApplicationAccounts")]
         public string[] ApplicationAccounts{ get; set; }
 
         /// <summary>
         /// 应用ID，是应用的全局唯一标识。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 展示用户所在的用户组、机构节点拥有该应用的访问权限的ID信息列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InheritedForm")]
+        [Newtonsoft.Json.JsonProperty("InheritedForm")]
         public InheritedForm InheritedForm{ get; set; }
 
         /// <summary>
         /// 应用名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 应用创建时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedDate")]
+        [Newtonsoft.Json.JsonProperty("CreatedDate")]
         public string CreatedDate{ get; set; }
 
 

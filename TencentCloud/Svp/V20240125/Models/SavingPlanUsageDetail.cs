@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Svp.V20240125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SavingPlanUsageDetail : AbstractModel
+    public class SavingPlanUsageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>节省计划资源id</p>
         /// </summary>
-        [JsonProperty("SpId")]
+        [Newtonsoft.Json.JsonProperty("SpId")]
         public string SpId{ get; set; }
 
         /// <summary>
         /// <p>节省计划类型</p>
         /// </summary>
-        [JsonProperty("SpType")]
+        [Newtonsoft.Json.JsonProperty("SpType")]
         public string SpType{ get; set; }
 
         /// <summary>
         /// <p>节省计划状态</p>枚举值：<ul><li> 1：  生效</li><li> 2： 失效 </li><li> 3： 作废</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>累计抵扣的金额（单位：元）</p>
         /// </summary>
-        [JsonProperty("DeductAmount")]
+        [Newtonsoft.Json.JsonProperty("DeductAmount")]
         public string DeductAmount{ get; set; }
 
         /// <summary>
         /// <p>累计承诺消费金额（单位：元）</p>
         /// </summary>
-        [JsonProperty("PromiseAmount")]
+        [Newtonsoft.Json.JsonProperty("PromiseAmount")]
         public string PromiseAmount{ get; set; }
 
         /// <summary>
         /// <p>累计净节省金额（单位：元）</p>
         /// </summary>
-        [JsonProperty("NetSavings")]
+        [Newtonsoft.Json.JsonProperty("NetSavings")]
         public string NetSavings{ get; set; }
 
         /// <summary>
         /// <p>使用率</p>
         /// </summary>
-        [JsonProperty("UtilizationRate")]
+        [Newtonsoft.Json.JsonProperty("UtilizationRate")]
         public float? UtilizationRate{ get; set; }
 
         /// <summary>
         /// <p>累计流失金额（单位：元）</p>
         /// </summary>
-        [JsonProperty("LossAmount")]
+        [Newtonsoft.Json.JsonProperty("LossAmount")]
         public string LossAmount{ get; set; }
 
         /// <summary>
         /// <p>累计按量计费预期金额（单位：元）</p>
         /// </summary>
-        [JsonProperty("DosageAmount")]
+        [Newtonsoft.Json.JsonProperty("DosageAmount")]
         public string DosageAmount{ get; set; }
 
         /// <summary>
         /// <p>累计成本金额（单位：元）</p>
         /// </summary>
-        [JsonProperty("CostAmount")]
+        [Newtonsoft.Json.JsonProperty("CostAmount")]
         public string CostAmount{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string[] Region{ get; set; }
 
 

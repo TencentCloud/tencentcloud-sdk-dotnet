@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vtc.V20240223.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioTranslateResult : AbstractModel
+    public class AudioTranslateResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 原文本
         /// </summary>
-        [JsonProperty("SourceText")]
+        [Newtonsoft.Json.JsonProperty("SourceText")]
         public string SourceText{ get; set; }
 
         /// <summary>
         /// 目标文本
         /// </summary>
-        [JsonProperty("TargetText")]
+        [Newtonsoft.Json.JsonProperty("TargetText")]
         public string TargetText{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GPUResourceGroup : AbstractModel
+    public class GPUResourceGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// GPU 资源组 ID。
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// 资源组名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 资源组固定规格；已下架规格的已购组仍可查询。
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public GPUResourceGroupSpec Spec{ get; set; }
 
         /// <summary>
         /// 当前资源统计。
         /// </summary>
-        [JsonProperty("Statistics")]
+        [Newtonsoft.Json.JsonProperty("Statistics")]
         public GPUResourceGroupStatistics Statistics{ get; set; }
 
 

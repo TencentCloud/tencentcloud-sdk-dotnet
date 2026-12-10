@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSchemaNamesPageRequest : AbstractModel
+    public class DescribeSchemaNamesPageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据目录名称</p>
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// <p>分页大小</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页偏移</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>是否快照分页</p>
         /// </summary>
-        [JsonProperty("SnapshotBased")]
+        [Newtonsoft.Json.JsonProperty("SnapshotBased")]
         public bool? SnapshotBased{ get; set; }
 
         /// <summary>
         /// <p>快照 ID</p>
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// <p>SQL查询格式匹配</p>
         /// </summary>
-        [JsonProperty("SchemaNamePattern")]
+        [Newtonsoft.Json.JsonProperty("SchemaNamePattern")]
         public string SchemaNamePattern{ get; set; }
 
 

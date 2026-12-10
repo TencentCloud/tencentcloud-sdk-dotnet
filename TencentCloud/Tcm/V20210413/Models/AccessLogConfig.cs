@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessLogConfig : AbstractModel
+    public class AccessLogConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// 采用的模板，可选值：istio（默认）、trace
         /// </summary>
-        [JsonProperty("Template")]
+        [Newtonsoft.Json.JsonProperty("Template")]
         public string Template{ get; set; }
 
         /// <summary>
         /// 选中的范围
         /// </summary>
-        [JsonProperty("SelectedRange")]
+        [Newtonsoft.Json.JsonProperty("SelectedRange")]
         public SelectedRange SelectedRange{ get; set; }
 
         /// <summary>
         /// 腾讯云日志服务相关参数
         /// </summary>
-        [JsonProperty("CLS")]
+        [Newtonsoft.Json.JsonProperty("CLS")]
         public CLS CLS{ get; set; }
 
         /// <summary>
         /// 编码格式，可选值：TEXT、JSON
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public string Encoding{ get; set; }
 
         /// <summary>
         /// 日志格式
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// GRPC第三方服务器地址
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 是否启用GRPC第三方服务器
         /// </summary>
-        [JsonProperty("EnableServer")]
+        [Newtonsoft.Json.JsonProperty("EnableServer")]
         public bool? EnableServer{ get; set; }
 
         /// <summary>
         /// 是否启用标准输出
         /// </summary>
-        [JsonProperty("EnableStdout")]
+        [Newtonsoft.Json.JsonProperty("EnableStdout")]
         public bool? EnableStdout{ get; set; }
 
 

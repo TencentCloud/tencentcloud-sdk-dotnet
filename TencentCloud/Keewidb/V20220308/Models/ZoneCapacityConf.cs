@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneCapacityConf : AbstractModel
+    public class ZoneCapacityConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 可用区名称
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 可用区是否售罄
         /// </summary>
-        [JsonProperty("IsSaleout")]
+        [Newtonsoft.Json.JsonProperty("IsSaleout")]
         public bool? IsSaleout{ get; set; }
 
         /// <summary>
         /// 是否为默认可用区
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// 网络类型：basenet -- 基础网络；vpcnet -- VPC网络
         /// </summary>
-        [JsonProperty("NetWorkType")]
+        [Newtonsoft.Json.JsonProperty("NetWorkType")]
         public string[] NetWorkType{ get; set; }
 
         /// <summary>
         /// 产品规格等信息
         /// </summary>
-        [JsonProperty("ProductSet")]
+        [Newtonsoft.Json.JsonProperty("ProductSet")]
         public ProductConf[] ProductSet{ get; set; }
 
         /// <summary>
         /// Int类型可用区ID
         /// </summary>
-        [JsonProperty("OldZoneId")]
+        [Newtonsoft.Json.JsonProperty("OldZoneId")]
         public long? OldZoneId{ get; set; }
 
 

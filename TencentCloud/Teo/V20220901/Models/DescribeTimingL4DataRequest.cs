@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimingL4DataRequest : AbstractModel
+    public class DescribeTimingL4DataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间。查询时间范围（`EndTime` - `StartTime`）需小于等于 31 天。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -47,20 +45,20 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>**l4Flow_newConnectionsRate**: 新建连接数速率，单位：个/秒，指标值类型： Float，保留两位小数。</li></ul>**注意**：<ul><li><code> Integer</code> 值类型的指标将从  <code>Data.N.TypeValue</code> 返回对应时序数据；</li>
         /// <li><code>Float</code> 值类型的指标将从 <code>Data.N.FloatTypeValue</code> 返回对应时序数据。</li></ul>
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
         /// <summary>
         /// 站点ID，此参数将于2024年05月30日后由可选改为必填，详见公告：[【腾讯云 EdgeOne】云 API 变更通知](https://cloud.tencent.com/document/product/1552/104902)。
         /// 最多传入 100 个站点 ID。若需查询腾讯云主账号下所有站点数据，请用 `*` 代替，查询账号级别数据需具备本接口全部站点资源权限。
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
         /// <summary>
         /// 四层实例列表, 不填表示选择全部实例。
         /// </summary>
-        [JsonProperty("ProxyIds")]
+        [Newtonsoft.Json.JsonProperty("ProxyIds")]
         public string[] ProxyIds{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>**hour**: 1小时 ；</li>
         /// <li>**day**: 1天 。</li></ul>不填将根据开始时间跟结束时间的间距自动推算粒度，具体为：1小时范围内以 <code>min</code> 粒度查询，2天范围内以 <code>5min</code> 粒度查询，7天范围内以 <code>hour</code> 粒度查询，超过7天以 <code>day</code> 粒度查询。
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
         /// <summary>
@@ -78,13 +76,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <ul><li>**ruleId**：按照转发规则 ID 进行过滤。</li>
         /// <li>**proxyId**：按照四层代理实例 ID 进行过滤。</li></ul>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public QueryCondition[] Filters{ get; set; }
 
         /// <summary>
         /// 数据归属地区。该参数已废弃。请在 Filters.country 中按客户端地域过滤数据。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         [System.Obsolete]
         public string Area{ get; set; }
 

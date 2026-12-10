@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordTaskItem : AbstractModel
+    public class RecordTaskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>录像任务ID</p>
         /// </summary>
-        [JsonProperty("RecordTaskId")]
+        [Newtonsoft.Json.JsonProperty("RecordTaskId")]
         public string RecordTaskId{ get; set; }
 
         /// <summary>
         /// <p>录制计划ID</p>
         /// </summary>
-        [JsonProperty("RecordPlanId")]
+        [Newtonsoft.Json.JsonProperty("RecordPlanId")]
         public string RecordPlanId{ get; set; }
 
         /// <summary>
         /// <p>本录制片段开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>本录制片段结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>录制模式</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// <p>本录制片段对应的录制文件URL</p>
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
         /// <p>本录制片段当前的录制状态</p>
         /// </summary>
-        [JsonProperty("RecordStatus")]
+        [Newtonsoft.Json.JsonProperty("RecordStatus")]
         public long? RecordStatus{ get; set; }
 
         /// <summary>
         /// <p>场景ID</p>
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public long? SceneId{ get; set; }
 
         /// <summary>
         /// <p>告警ID</p>
         /// </summary>
-        [JsonProperty("WarnId")]
+        [Newtonsoft.Json.JsonProperty("WarnId")]
         public long? WarnId{ get; set; }
 
         /// <summary>
         /// <p>录制id，NVR下属设备有效</p>
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// <p>视频自增ID</p>
         /// </summary>
-        [JsonProperty("InitID")]
+        [Newtonsoft.Json.JsonProperty("InitID")]
         public long? InitID{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p>
         /// </summary>
-        [JsonProperty("ExpectDeleteTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectDeleteTime")]
         public long? ExpectDeleteTime{ get; set; }
 
         /// <summary>
         /// <p>录制时长</p>
         /// </summary>
-        [JsonProperty("RecordTimeLen")]
+        [Newtonsoft.Json.JsonProperty("RecordTimeLen")]
         public long? RecordTimeLen{ get; set; }
 
         /// <summary>
         /// <p>文件大小</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
 

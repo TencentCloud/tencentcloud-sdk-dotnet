@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUsersForUserManagerRequest : AbstractModel
+    public class DescribeUsersForUserManagerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// 分页的大小。
         /// 默认查询全部；PageNo和PageSize不合理的设置，都是查询全部
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 查询用户列表过滤器
         /// </summary>
-        [JsonProperty("UserManagerFilter")]
+        [Newtonsoft.Json.JsonProperty("UserManagerFilter")]
         public UserManagerFilter UserManagerFilter{ get; set; }
 
         /// <summary>
         /// 是否需要keytab文件的信息，仅对开启kerberos的集群有效，默认为false
         /// </summary>
-        [JsonProperty("NeedKeytabInfo")]
+        [Newtonsoft.Json.JsonProperty("NeedKeytabInfo")]
         public bool? NeedKeytabInfo{ get; set; }
 
 

@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RrectF : AbstractModel
+    public class RrectF : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// logo图标宽度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public float? Width{ get; set; }
 
         /// <summary>
         /// logo纵坐标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cy")]
+        [Newtonsoft.Json.JsonProperty("Cy")]
         public float? Cy{ get; set; }
 
         /// <summary>
         /// logo横坐标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cx")]
+        [Newtonsoft.Json.JsonProperty("Cx")]
         public float? Cx{ get; set; }
 
         /// <summary>
         /// logo图标中心旋转度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Rotate")]
+        [Newtonsoft.Json.JsonProperty("Rotate")]
         public float? Rotate{ get; set; }
 
         /// <summary>
         /// logo图标高度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public float? Height{ get; set; }
 
 

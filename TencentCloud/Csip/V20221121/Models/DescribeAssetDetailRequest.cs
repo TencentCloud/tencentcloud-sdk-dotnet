@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetDetailRequest : AbstractModel
+    public class DescribeAssetDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产ID</p>
         /// </summary>
-        [JsonProperty("AssetID")]
+        [Newtonsoft.Json.JsonProperty("AssetID")]
         public string AssetID{ get; set; }
 
         /// <summary>
         /// <p>云厂商</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>资产类型</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

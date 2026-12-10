@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLLMCacheConfigStatistics : AbstractModel
+    public class AIGWLLMCacheConfigStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>启用的总数</p>
         /// </summary>
-        [JsonProperty("EnabledCount")]
+        [Newtonsoft.Json.JsonProperty("EnabledCount")]
         public long? EnabledCount{ get; set; }
 
         /// <summary>
         /// <p>精确缓存数量</p>
         /// </summary>
-        [JsonProperty("ExactCacheCount")]
+        [Newtonsoft.Json.JsonProperty("ExactCacheCount")]
         public long? ExactCacheCount{ get; set; }
 
         /// <summary>
         /// <p>语义缓存数量</p>
         /// </summary>
-        [JsonProperty("SemanticCacheCount")]
+        [Newtonsoft.Json.JsonProperty("SemanticCacheCount")]
         public long? SemanticCacheCount{ get; set; }
 
         /// <summary>
         /// <p>缓存配置总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

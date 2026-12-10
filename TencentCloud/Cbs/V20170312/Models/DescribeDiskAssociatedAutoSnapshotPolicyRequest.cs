@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDiskAssociatedAutoSnapshotPolicyRequest : AbstractModel
+    public class DescribeDiskAssociatedAutoSnapshotPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要查询的云硬盘ID，通过[DescribeDisks](https://cloud.tencent.com/document/api/362/16315)接口查询。
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
 

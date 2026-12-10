@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayApp : AbstractModel
+    public class DisplayApp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主键ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 公共字段
         /// </summary>
-        [JsonProperty("DisplayToolCommon")]
+        [Newtonsoft.Json.JsonProperty("DisplayToolCommon")]
         public DisplayToolCommon DisplayToolCommon{ get; set; }
 
         /// <summary>
         /// APP名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 开发者
         /// </summary>
-        [JsonProperty("Developer")]
+        [Newtonsoft.Json.JsonProperty("Developer")]
         public string Developer{ get; set; }
 
         /// <summary>
         /// 下载地址
         /// </summary>
-        [JsonProperty("DownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("DownloadUrl")]
         public string DownloadUrl{ get; set; }
 
         /// <summary>
         /// 图片
         /// </summary>
-        [JsonProperty("Logo")]
+        [Newtonsoft.Json.JsonProperty("Logo")]
         public string Logo{ get; set; }
 
         /// <summary>
         /// 包名
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 平台
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 服务端地址
         /// </summary>
-        [JsonProperty("ServerUrl")]
+        [Newtonsoft.Json.JsonProperty("ServerUrl")]
         public string ServerUrl{ get; set; }
 
         /// <summary>
         /// app版本
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
 

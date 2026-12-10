@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartOptimizerIndexPolicy : AbstractModel
+    public class SmartOptimizerIndexPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开启索引
         /// </summary>
-        [JsonProperty("IndexEnable")]
+        [Newtonsoft.Json.JsonProperty("IndexEnable")]
         public string IndexEnable{ get; set; }
 
 

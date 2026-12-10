@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMigrateJobsRequest : AbstractModel
+    public class DescribeMigrateJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据迁移任务ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 数据迁移任务名称
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// 排序字段，可以取值为JobId、Status、JobName、MigrateType、RunMode、CreateTime
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 排序方式，升序为ASC，降序为DESC
         /// </summary>
-        [JsonProperty("OrderSeq")]
+        [Newtonsoft.Json.JsonProperty("OrderSeq")]
         public string OrderSeq{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回实例数量，默认20，有效区间[1,100]
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 标签过滤条件
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportBaselineFixListRequest : AbstractModel
+    public class ExportBaselineFixListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <li>ItemName - String - 是否必填：否 - 项名称</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 0:过滤的结果导出；1:全部导出
         /// </summary>
-        [JsonProperty("ExportAll")]
+        [Newtonsoft.Json.JsonProperty("ExportAll")]
         public long? ExportAll{ get; set; }
 
 

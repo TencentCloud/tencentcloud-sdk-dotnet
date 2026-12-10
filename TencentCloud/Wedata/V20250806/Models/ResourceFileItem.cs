@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceFileItem : AbstractModel
+    public class ResourceFileItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源文件ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源文件名称
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 资源文件类型
         /// </summary>
-        [JsonProperty("FileExtensionType")]
+        [Newtonsoft.Json.JsonProperty("FileExtensionType")]
         public string FileExtensionType{ get; set; }
 
         /// <summary>
         /// 资源路径
         /// </summary>
-        [JsonProperty("LocalPath")]
+        [Newtonsoft.Json.JsonProperty("LocalPath")]
         public string LocalPath{ get; set; }
 
 

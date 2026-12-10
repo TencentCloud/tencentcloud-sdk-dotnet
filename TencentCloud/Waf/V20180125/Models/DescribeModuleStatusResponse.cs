@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModuleStatusResponse : AbstractModel
+    public class DescribeModuleStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>WEB安全规则是否开启</p>
         /// </summary>
-        [JsonProperty("WebSecurity")]
+        [Newtonsoft.Json.JsonProperty("WebSecurity")]
         public ulong? WebSecurity{ get; set; }
 
         /// <summary>
         /// <p>访问控制规则是否开启</p>
         /// </summary>
-        [JsonProperty("AccessControl")]
+        [Newtonsoft.Json.JsonProperty("AccessControl")]
         public long? AccessControl{ get; set; }
 
         /// <summary>
         /// <p>CC防护是否开启</p>
         /// </summary>
-        [JsonProperty("CcProtection")]
+        [Newtonsoft.Json.JsonProperty("CcProtection")]
         public ulong? CcProtection{ get; set; }
 
         /// <summary>
         /// <p>网页防篡改是否开启</p>
         /// </summary>
-        [JsonProperty("AntiTamper")]
+        [Newtonsoft.Json.JsonProperty("AntiTamper")]
         public ulong? AntiTamper{ get; set; }
 
         /// <summary>
         /// <p>信息防泄漏是否开启</p>
         /// </summary>
-        [JsonProperty("AntiLeakage")]
+        [Newtonsoft.Json.JsonProperty("AntiLeakage")]
         public ulong? AntiLeakage{ get; set; }
 
         /// <summary>
         /// <p>API安全是否开启</p>
         /// </summary>
-        [JsonProperty("ApiProtection")]
+        [Newtonsoft.Json.JsonProperty("ApiProtection")]
         public ulong? ApiProtection{ get; set; }
 
         /// <summary>
         /// <p>API安全检测开关是否开启</p>
         /// </summary>
-        [JsonProperty("ApiDetect")]
+        [Newtonsoft.Json.JsonProperty("ApiDetect")]
         public ulong? ApiDetect{ get; set; }
 
         /// <summary>
         /// <p>限流模块开关，0表示关闭，1表示开启</p>
         /// </summary>
-        [JsonProperty("RateLimit")]
+        [Newtonsoft.Json.JsonProperty("RateLimit")]
         public ulong? RateLimit{ get; set; }
 
         /// <summary>
         /// <p>gzip 开关</p>
         /// </summary>
-        [JsonProperty("GzipAnalysis")]
+        [Newtonsoft.Json.JsonProperty("GzipAnalysis")]
         public ulong? GzipAnalysis{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

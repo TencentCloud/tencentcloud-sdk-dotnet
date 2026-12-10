@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShellPolicyList : AbstractModel
+    public class ShellPolicyList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 0 系统策略, 1 用户自定义策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public ulong? PolicyType{ get; set; }
 
         /// <summary>
         /// 策略描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicyDesc")]
+        [Newtonsoft.Json.JsonProperty("PolicyDesc")]
         public string PolicyDesc{ get; set; }
 
         /// <summary>
         /// 策略动作[0:告警,1:放行,2:拦截+告警]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicyAction")]
+        [Newtonsoft.Json.JsonProperty("PolicyAction")]
         public ulong? PolicyAction{ get; set; }
 
         /// <summary>
         /// 0 开启, 1关闭
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public ulong? IsEnabled{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 主机范围:[0: 一组quuid 1: 所有专业版 2: 旗舰版 3: 所有主机]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostScope")]
+        [Newtonsoft.Json.JsonProperty("HostScope")]
         public ulong? HostScope{ get; set; }
 
 

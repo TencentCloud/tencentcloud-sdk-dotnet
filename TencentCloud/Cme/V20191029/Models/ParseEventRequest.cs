@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParseEventRequest : AbstractModel
+    public class ParseEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台名称，指定访问的平台。关于平台概念，请参见文档 [平台](https://cloud.tencent.com/document/product/1156/43767)。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 回调事件内容。
         /// </summary>
-        [JsonProperty("EventContent")]
+        [Newtonsoft.Json.JsonProperty("EventContent")]
         public string EventContent{ get; set; }
 
 

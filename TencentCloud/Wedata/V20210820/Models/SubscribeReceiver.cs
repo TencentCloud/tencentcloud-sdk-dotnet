@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribeReceiver : AbstractModel
+    public class SubscribeReceiver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接收人Uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiverUserId")]
+        [Newtonsoft.Json.JsonProperty("ReceiverUserId")]
         public ulong? ReceiverUserId{ get; set; }
 
         /// <summary>
         /// 接收人名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiverName")]
+        [Newtonsoft.Json.JsonProperty("ReceiverName")]
         public string ReceiverName{ get; set; }
 
         /// <summary>
         /// 接收人Uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiverUserIdStr")]
+        [Newtonsoft.Json.JsonProperty("ReceiverUserIdStr")]
         public string ReceiverUserIdStr{ get; set; }
 
 

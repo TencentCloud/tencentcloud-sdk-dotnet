@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceNode : AbstractModel
+    public class InstanceNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 节点详细信息。
         /// </summary>
-        [JsonProperty("InstanceClusterNode")]
+        [Newtonsoft.Json.JsonProperty("InstanceClusterNode")]
         public InstanceClusterNode[] InstanceClusterNode{ get; set; }
 
 

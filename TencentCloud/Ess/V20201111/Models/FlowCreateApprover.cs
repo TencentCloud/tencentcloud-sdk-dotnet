@@ -17,216 +17,214 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowCreateApprover : AbstractModel
+    public class FlowCreateApprover : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>在指定签署方时，可选择企业B端或个人C端等不同的参与者类型，可选类型如下: </p><p><strong>0</strong>：企业</p><p> <strong>1</strong>：个人</p><p> <strong>3</strong>：企业“授权签”注：<code>类型为3（企业“授权签”）时，此接口会默认完成该签署方的签署。“授权签”仅进行盖章操作，不能“授权签”名。</code></p><p> <strong>7</strong>: 个人“授权签”，适用于个人“授权签”场景。注: <code>个人“授权签”场景为白名单功能，使用前请联系对接的客户经理沟通。</code> </p><p><strong>8</strong>：本方企业 PIN 码授权，注：<code>使用前需先完成员工PIN码授权</code> </p><p><strong>9</strong>：他方企业 PIN 码授权，注：<code>使用前需先完成合作方企业PIN码授权</code></p><p> <strong>10</strong>: 个人 PIN 码授权，适用于个人“授权签”场景。注: <code>个人“授权签”场景为白名单功能，使用前请联系对接的客户经理沟通。</code></p>
         /// </summary>
-        [JsonProperty("ApproverType")]
+        [Newtonsoft.Json.JsonProperty("ApproverType")]
         public long? ApproverType{ get; set; }
 
         /// <summary>
         /// <p>组织机构名称。请确认该名称与企业营业执照中注册的名称一致。如果名称中包含英文括号()，请使用中文括号（）代替。注: <code>当approverType=0(企业签署方) 或 approverType=3(企业“授权签”)时，必须指定</code></p>
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// <p>签署方经办人的姓名。<br>经办人的姓名将用于身份认证和电子签名，请确保填写的姓名为签署方的真实姓名，而非昵称等代名。</p><p>在未指定签署人电子签UserId情况下，为必填参数</p>
         /// </summary>
-        [JsonProperty("ApproverName")]
+        [Newtonsoft.Json.JsonProperty("ApproverName")]
         public string ApproverName{ get; set; }
 
         /// <summary>
         /// <p>签署方经办人手机号码， 支持中国大陆手机号11位数字(无需加+86前缀或其他字符)。 此手机号用于通知和用户的实名认证等环境，请确认手机号所有方为此合同签署方。</p><p>注：<code>在未指定签署人电子签UserId情况下，为必填参数</code></p>
         /// </summary>
-        [JsonProperty("ApproverMobile")]
+        [Newtonsoft.Json.JsonProperty("ApproverMobile")]
         public string ApproverMobile{ get; set; }
 
         /// <summary>
         /// <p>证件类型，支持以下类型</p><ul><li><b>ID_CARD</b>: 居民身份证 (默认值)</li><li><b>HONGKONG_AND_MACAO</b> : 港澳居民来往内地通行证</li><li><b>HONGKONG_MACAO_AND_TAIWAN</b> : 港澳台居民居住证(格式同居民身份证)</li></ul>
         /// </summary>
-        [JsonProperty("ApproverIdCardType")]
+        [Newtonsoft.Json.JsonProperty("ApproverIdCardType")]
         public string ApproverIdCardType{ get; set; }
 
         /// <summary>
         /// <p>证件号码，应符合以下规则</p><ul><li>中国大陆居民身份证号码应为18位字符串，由数字和大写字母X组成（如存在X，请大写）。</li><li>中国港澳居民来往内地通行证号码共11位。第1位为字母，“H”字头签发给中国香港居民，“M”字头签发给中国澳门居民；第2位至第11位为数字。</li><li>中国港澳台居民居住证号码编码规则与中国大陆身份证相同，应为18位字符串。</li></ul>
         /// </summary>
-        [JsonProperty("ApproverIdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("ApproverIdCardNumber")]
         public string ApproverIdCardNumber{ get; set; }
 
         /// <summary>
         /// <p>签署方经办人在模板中配置的参与方ID，与控件绑定，是控件的归属方，ID为32位字符串。</p><p><b>模板发起合同时，该参数为必填项，可以通过<a href="https://qian.tencent.com/developers/companyApis/templatesAndFiles/DescribeFlowTemplates">查询模板信息接口</a>获得。</b><br><b>文件发起合同时，该参数无需传值。</b></p><p>如果开发者后续用合同模板发起合同，建议保存此值，在用合同模板发起合同中需此值绑定对应的签署经办人 。</p>
         /// </summary>
-        [JsonProperty("RecipientId")]
+        [Newtonsoft.Json.JsonProperty("RecipientId")]
         public string RecipientId{ get; set; }
 
         /// <summary>
         /// <p>签署意愿确认渠道，默认为WEIXINAPP:人脸识别</p><p>注: &lt;font color=&quot;red&quot;&gt;不再使用, <code>用ApproverSignTypes签署人签署合同时的认证方式代替, 新客户可请用ApproverSignTypes来设置</code></p>
         /// </summary>
-        [JsonProperty("VerifyChannel")]
+        [Newtonsoft.Json.JsonProperty("VerifyChannel")]
         public string[] VerifyChannel{ get; set; }
 
         /// <summary>
         /// <p>通知签署方经办人的方式,  有以下途径:</p><ul><li>  **SMS**  :  (默认)短信</li><li>  **EMAIL**  :  邮件</li><li>  **ALL**  :  邮件+短信</li><li>   **NONE**   : 不通知</li></ul><p>注: <code>既是发起方又是签署方时，不给此签署方发送短信</code></p><p>枚举值：</p><ul><li>SMS： 短信通知</li><li>EMAIL： 邮件通知</li><li>ALL： 邮件通知+短信通知</li><li>NONE： 不做任何形式的通知</li></ul>
         /// </summary>
-        [JsonProperty("NotifyType")]
+        [Newtonsoft.Json.JsonProperty("NotifyType")]
         public string NotifyType{ get; set; }
 
         /// <summary>
         /// <p>合同强制需要阅读全文，无需传此参数</p>
         /// </summary>
-        [JsonProperty("IsFullText")]
+        [Newtonsoft.Json.JsonProperty("IsFullText")]
         public bool? IsFullText{ get; set; }
 
         /// <summary>
         /// <p>签署方在签署合同之前，需要强制阅读合同的时长，可指定为3秒至300秒之间的任意值。</p><p>若未指定阅读时间，则会按照合同页数大小计算阅读时间，计算规则如下：</p><ul><li>合同页数少于等于2页，阅读时间为3秒；</li><li>合同页数为3到5页，阅读时间为5秒；</li><li>合同页数大于等于6页，阅读时间为10秒。</li></ul>
         /// </summary>
-        [JsonProperty("PreReadTime")]
+        [Newtonsoft.Json.JsonProperty("PreReadTime")]
         public ulong? PreReadTime{ get; set; }
 
         /// <summary>
         /// <p>签署人userId，仅支持本企业的员工userid， 可在控制台组织管理处获得</p><p>注：<br>如果传进来的<font color="red">UserId已经实名， 则忽略ApproverName，ApproverIdCardType，ApproverIdCardNumber，ApproverMobile这四个入参</font>（会用此UserId实名的身份证和登录的手机号覆盖）</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p><font color="red">字段不再使用</font>，当前只支持true，默认为true</p>
         /// </summary>
-        [JsonProperty("Required")]
+        [Newtonsoft.Json.JsonProperty("Required")]
         public bool? Required{ get; set; }
 
         /// <summary>
         /// <p>在企微场景下使用，需设置参数为<strong>WEWORKAPP</strong>，以表明合同来源于企微。</p>
         /// </summary>
-        [JsonProperty("ApproverSource")]
+        [Newtonsoft.Json.JsonProperty("ApproverSource")]
         public string ApproverSource{ get; set; }
 
         /// <summary>
         /// <p>在企业微信场景下，表明该合同流程为或签，其最大长度为64位字符串。<br>所有参与或签的人员均需具备该标识。<br>注意，在合同中，不同的或签参与人必须保证其CustomApproverTag唯一。<br>如果或签签署人为本方企业微信参与人，则需要指定ApproverSource参数为WEWORKAPP。</p>
         /// </summary>
-        [JsonProperty("CustomApproverTag")]
+        [Newtonsoft.Json.JsonProperty("CustomApproverTag")]
         public string CustomApproverTag{ get; set; }
 
         /// <summary>
         /// <p>快速注册相关信息</p>
         /// </summary>
-        [JsonProperty("RegisterInfo")]
+        [Newtonsoft.Json.JsonProperty("RegisterInfo")]
         public RegisterInfo RegisterInfo{ get; set; }
 
         /// <summary>
         /// <p>签署人个性化能力值，如是否可以转发他人处理、是否可以拒签、是否为动态补充签署人等功能开关。</p>
         /// </summary>
-        [JsonProperty("ApproverOption")]
+        [Newtonsoft.Json.JsonProperty("ApproverOption")]
         public ApproverOption ApproverOption{ get; set; }
 
         /// <summary>
         /// <p>签署完前端跳转的url，暂未使用</p>
         /// </summary>
-        [JsonProperty("JumpUrl")]
+        [Newtonsoft.Json.JsonProperty("JumpUrl")]
         [System.Obsolete]
         public string JumpUrl{ get; set; }
 
         /// <summary>
         /// <p>签署人的签署ID</p><ul><li>在CreateFlow、CreatePrepareFlow等发起流程时不需要传入此参数，电子签后台系统会自动生成。</li><li>在CreateFlowSignUrl、CreateBatchQuickSignUrl等生成签署链接时，可以通过查询详情接口获取签署人的SignId，然后可以将此值传入，为该签署人创建签署链接。这样可以避免重复传输姓名、手机号、证件号等其他信息。</li></ul>
         /// </summary>
-        [JsonProperty("SignId")]
+        [Newtonsoft.Json.JsonProperty("SignId")]
         public string SignId{ get; set; }
 
         /// <summary>
         /// <p>此签署人(员工或者个人)签署时，是否需要发起方企业审批，取值如下：<ul><li><strong>false</strong>：（默认）不需要审批，直接签署。</li><li><strong>true</strong>：需要走审批流程。当到对应参与人签署时，会阻塞其签署操作，等待企业内部审批完成。</li></ul>企业可以通过CreateFlowSignReview审批接口通知腾讯电子签平台企业内部审批结果<ul><li>如果企业通知腾讯电子签平台审核通过，签署方可继续签署动作。</li><li>如果企业通知腾讯电子签平台审核未通过，平台将继续阻塞签署方的签署动作，直到企业通知平台审核通过。</li></ul>注：<code>此功能可用于与发起方企业内部的审批流程进行关联，支持手动、“授权签”合同</code><img src="https://qcloudimg.tencent-cloud.cn/raw/b14d5188ed0229d1401e74a9a49cab6d.png" alt="image"></p>
         /// </summary>
-        [JsonProperty("ApproverNeedSignReview")]
+        [Newtonsoft.Json.JsonProperty("ApproverNeedSignReview")]
         public bool? ApproverNeedSignReview{ get; set; }
 
         /// <summary>
         /// <p>签署人签署控件， 此参数仅针对文件发起（CreateFlowByFiles）生效</p><p>合同中的签署控件列表，列表中可支持下列多种签署控件,控件的详细定义参考开发者中心的Component结构体</p><ul><li> 个人签名/印章</li><li> 企业印章</li><li> 骑缝章等签署控件</li></ul><p><code>此参数仅针对文件发起设置生效,模板发起合同签署流程, 请以模板配置为主</code></p>
         /// </summary>
-        [JsonProperty("SignComponents")]
+        [Newtonsoft.Json.JsonProperty("SignComponents")]
         public Component[] SignComponents{ get; set; }
 
         /// <summary>
         /// <p>签署人填写控件 此参数仅针对文件发起（CreateFlowByFiles）生效</p><p>合同中的填写控件列表，列表中可支持下列多种填写控件，控件的详细定义参考开发者中心的Component结构体</p><ul><li>单行文本控件</li><li>多行文本控件</li><li>勾选框控件</li><li>数字控件</li><li>图片控件</li><li>动态表格等填写控件</li></ul><p><code>此参数仅针对文件发起设置生效,模板发起合同签署流程, 请以模板配置为主</code></p>
         /// </summary>
-        [JsonProperty("Components")]
+        [Newtonsoft.Json.JsonProperty("Components")]
         public Component[] Components{ get; set; }
 
         /// <summary>
         /// <p>当签署方控件类型为 <b>SIGN_SIGNATURE</b> 时，可以指定签署方签名方式。如果不指定，签署人可以使用所有的签名类型，可指定的签名类型包括：</p><ul><li> <b>HANDWRITE</b> :需要实时手写的手写签名。</li><li> <b>HANDWRITTEN_ESIGN</b> :长效手写签名， 是使用保存到个人中心的印章列表的手写签名。(并且包含HANDWRITE)</li><li> <b>OCR_ESIGN</b> :AI智能识别手写签名。</li><li> <b>ESIGN</b> :个人印章类型。</li><li> <b>IMG_ESIGN</b>  : 图片印章。该类型支持用户在签署将上传的PNG格式的图片作为签名。</li><li> <b>SYSTEM_ESIGN</b> :系统签名。该类型可以在用户签署时根据用户姓名一键生成一个签名来进行签署。</li></ul><p>各种签名的样式可以参考下图：<br><img src="https://qcloudimg.tencent-cloud.cn/raw/ee0498856c060c065628a0c5ba780d6b.jpg" alt="image"></p>
         /// </summary>
-        [JsonProperty("ComponentLimitType")]
+        [Newtonsoft.Json.JsonProperty("ComponentLimitType")]
         public string[] ComponentLimitType{ get; set; }
 
         /// <summary>
         /// <p>指定个人签署方查看合同的校验方式,可以传值如下:</p><ul><li>  **1**   : （默认）人脸识别,人脸识别后才能合同内容</li><li>  **2**  : 手机号验证, 用户手机号和参与方手机号(ApproverMobile)相同即可查看合同内容（当手写签名方式为OCR_ESIGN时，该校验方式无效，因为这种签名方式依赖实名认证）</li></ul>注: <ul><li>如果合同流程设置ApproverVerifyType查看合同的校验方式,    则忽略此签署人的查看合同的校验方式</li><li>此字段可传多个校验方式</li></ul><p><code>此参数仅针对文件发起设置生效,模板发起合同签署流程, 请以模板配置为主</code></p><p>.</p>
         /// </summary>
-        [JsonProperty("ApproverVerifyTypes")]
+        [Newtonsoft.Json.JsonProperty("ApproverVerifyTypes")]
         public long?[] ApproverVerifyTypes{ get; set; }
 
         /// <summary>
         /// <p>您可以指定签署方签署合同的认证校验方式，可传递以下值：</p><ul><li>**1**：人脸认证，需进行人脸识别成功后才能签署合同；</li><li>**2**：签署密码，需输入与用户在腾讯电子签设置的密码一致才能校验成功进行合同签署；</li><li>**3**：运营商三要素，需到运营商处比对手机号实名信息（名字、手机号、证件号）校验一致才能成功进行合同签署。（如果是港澳台客户，建议不要选择这个）</li><li>**5**：设备指纹识别，需要对比手机机主预留的指纹信息，校验一致才能成功进行合同签署。（iOS系统暂不支持该校验方式）</li><li>**6**：设备面容识别，需要对比手机机主预留的人脸信息，校验一致才能成功进行合同签署。（Android系统暂不支持该校验方式）</li></ul><p>注：</p><ul><li>默认情况下，认证校验方式为人脸认证和签署密码两种形式；</li><li>您可以传递多种值，表示可用多种认证校验方式。</li><li>校验方式不允许只包含设备指纹识别和设备面容识别，至少需要再增加一种其他校验方式。</li><li>设备指纹识别和设备面容识别只支持小程序使用，其他端暂不支持。</li></ul><p>注:<br><code>此参数仅针对文件发起设置生效,模板发起合同签署流程, 请以模板配置为主</code></p>
         /// </summary>
-        [JsonProperty("ApproverSignTypes")]
+        [Newtonsoft.Json.JsonProperty("ApproverSignTypes")]
         public ulong?[] ApproverSignTypes{ get; set; }
 
         /// <summary>
         /// <p>生成H5签署链接时，您可以指定签署方签署合同的认证校验方式的选择模式，可传递一下值：</p><ul><li>**0**：签署方自行选择，签署方可以从预先指定的认证方式中自由选择；</li><li>**1**：自动按顺序首位推荐，签署方无需选择，系统会优先推荐使用第一种认证方式。</li></ul>注：<code>不指定该值时，默认为签署方自行选择。</code>
         /// </summary>
-        [JsonProperty("SignTypeSelector")]
+        [Newtonsoft.Json.JsonProperty("SignTypeSelector")]
         public ulong? SignTypeSelector{ get; set; }
 
         /// <summary>
         /// <p>签署人的签署截止时间，格式为Unix标准时间戳（秒）, 超过此时间未签署的合同变成已过期状态，不能在继续签署</p><p>注: <code>若不设置此参数，则默认使用合同的截止时间，此参数暂不支持合同组子合同</code></p>
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public long? Deadline{ get; set; }
 
         /// <summary>
         /// <p><b>只有在生成H5签署链接的情形下</b>（ 如调用<a href="https://qian.tencent.com/developers/companyApis/startFlows/CreateFlowSignUrl" target="_blank">获取H5签署链接</a>、<a href="https://qian.tencent.com/developers/companyApis/startFlows/CreateBatchQuickSignUrl" target="_blank">获取H5批量签署链接</a>等接口），该配置才会生效。</p><p>您可以指定H5签署视频核身的意图配置，选择问答模式或点头模式的语音文本。</p><p>注意：</p><ol><li>视频认证为<b>白名单功能，使用前请联系对接的客户经理沟通</b>。</li><li>使用视频认证时，<b>生成H5签署链接必须将签署认证方式指定为人脸</b>（即ApproverSignTypes设置成人脸签署）。</li><li>签署完成后，可以通过<a href="https://qian.tencent.com/developers/companyApis/queryFlows/DescribeSignFaceVideo" target="_blank">查询签署认证人脸视频</a>获取到当时的视频。</li></ol>
         /// </summary>
-        [JsonProperty("Intention")]
+        [Newtonsoft.Json.JsonProperty("Intention")]
         public Intention Intention{ get; set; }
 
         /// <summary>
         /// <p>进入签署流程的限制，目前支持以下选项：</p><ul><li> <b>空值（默认）</b> :无限制，可在任何场景进入签署流程。</li><li> <b>link</b> :选择此选项后，将无法通过控制台或电子签小程序列表进入填写或签署操作，仅可预览合同。填写或签署流程只能通过短信或发起方提供的专用链接进行。</li></ul>
         /// </summary>
-        [JsonProperty("SignEndpoints")]
+        [Newtonsoft.Json.JsonProperty("SignEndpoints")]
         public string[] SignEndpoints{ get; set; }
 
         /// <summary>
         /// <p>是否不保存联系人<br>默认 false 保存联系人  true 不保存联系人</p><p>设置这个参数为保存联系人的时候,他方企业签署人会被保存进发起人的联系人中。<br>联系人查看可登录<a href="https://test.qian.tencent.cn/console/">电子签控制台</a> 进行查看。<br>如下图位置：<br><img src="https://qcloudimg.tencent-cloud.cn/raw/fb8a22cd615d24c21acfa0e37e2cd873.png" alt=""></p>
         /// </summary>
-        [JsonProperty("NotSaveContact")]
+        [Newtonsoft.Json.JsonProperty("NotSaveContact")]
         public bool? NotSaveContact{ get; set; }
 
         /// <summary>
         /// <p>客户指定的邮箱信息</p>
         /// </summary>
-        [JsonProperty("ApproverEmail")]
+        [Newtonsoft.Json.JsonProperty("ApproverEmail")]
         public string ApproverEmail{ get; set; }
 
         /// <summary>
         /// <h2>PinCode计算规则</h2>  <p>当使用 PIN 码授权签进行身份验证时，需要按以下规则生成 <code>PinCode</code>。</p>  <h3 id="计算公式">计算公式</h3>  <pre><code class="language-text">PinCode = HMAC_SHA256(SHA256(PIN 码)，合同名称) </code></pre>  <p>示例： PinCode = HMAC_SHA256(SHA256("v0ZIwH8lRDLsWRHJWJT7PR05FoXdl4S2")，"给张三的入职合同")</p>  <table> <thead> <tr> <th>参数</th> <th>说明</th> </tr> </thead>  <tbody> <tr> <td><strong>PIN 码</strong></td> <td>企业员工、他方(合作方)企业、个人授权的 PIN 码</td> </tr>  <tr> <td><strong>合同名称</strong></td> <td>签署流程名称，即FlowName，<font color="#FF0000">需去除合同名称前后空格后再进行计算</font></td> </tr>   </tbody> </table>
         /// </summary>
-        [JsonProperty("PinCode")]
+        [Newtonsoft.Json.JsonProperty("PinCode")]
         public string PinCode{ get; set; }
 
         /// <summary>
         /// <p>签署须知：签署前会弹窗让用户阅读，最长字数：500个中文字符</p>    <p>入参限制：仅在文件发起模式下生效，模板发起请在模板的签署人高级属性中配置。</p>
         /// </summary>
-        [JsonProperty("SignInstructionContent")]
+        [Newtonsoft.Json.JsonProperty("SignInstructionContent")]
         public string SignInstructionContent{ get; set; }
 
         /// <summary>
         /// <p>用于指定签署方签署合同的证书等级，<font color="red">仅个人签署方有效</font>。可传递以下值：  <ul><li><strong>BASIC</strong>：基础级（默认）；</li>  <li><strong>ADVANCED</strong>：高等级证书。</li></ul>注：  1. 企业签署方(0)、个人授权签(7)、个人PIN码签(10) 指定 ADVANCED 将被拒绝，返回「企业签署方，暂不支持高等级证书」。  2. <font color="red">合同组发起场景下，同一签署方在不同子合同中的证书等级必须一致</font>；不一致时整个合同组发起请求失败，返回「合同组中，同一个签署方，其签署证书等级要一致」。注意：不传（空字符串）与 BASIC 语义相同但会被判定为不一致，建议同一签署方在各子合同中保持写法统一。</p><p>枚举值：</p><ul><li>BASIC： 基础级证书</li><li>ADVANCED： 高等级证书</li></ul><p>默认值：BASIC</p>
         /// </summary>
-        [JsonProperty("CertificateLevel")]
+        [Newtonsoft.Json.JsonProperty("CertificateLevel")]
         public string CertificateLevel{ get; set; }
 
 

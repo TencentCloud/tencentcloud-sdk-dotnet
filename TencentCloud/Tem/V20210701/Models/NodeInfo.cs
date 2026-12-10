@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeInfo : AbstractModel
+    public class NodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// node名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// node可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// node子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 可用IP数
         /// </summary>
-        [JsonProperty("AvailableIpCount")]
+        [Newtonsoft.Json.JsonProperty("AvailableIpCount")]
         public string AvailableIpCount{ get; set; }
 
         /// <summary>
         /// cidr块
         /// </summary>
-        [JsonProperty("Cidr")]
+        [Newtonsoft.Json.JsonProperty("Cidr")]
         public string Cidr{ get; set; }
 
 

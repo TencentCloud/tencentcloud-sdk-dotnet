@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreferredSchedulingTerm : AbstractModel
+    public class PreferredSchedulingTerm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权重，范围1-100
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// 节点选择表达式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Preference")]
+        [Newtonsoft.Json.JsonProperty("Preference")]
         public NodeSelectorTerm Preference{ get; set; }
 
 

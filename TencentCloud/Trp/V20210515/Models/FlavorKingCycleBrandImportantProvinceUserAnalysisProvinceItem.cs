@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlavorKingCycleBrandImportantProvinceUserAnalysisProvinceItem : AbstractModel
+    public class FlavorKingCycleBrandImportantProvinceUserAnalysisProvinceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>口味王市场份额</p>
         /// </summary>
-        [JsonProperty("MarketShare")]
+        [Newtonsoft.Json.JsonProperty("MarketShare")]
         public float? MarketShare{ get; set; }
 
         /// <summary>
         /// <p>其他品牌市场份额</p>
         /// </summary>
-        [JsonProperty("OtherMarketShare")]
+        [Newtonsoft.Json.JsonProperty("OtherMarketShare")]
         public float? OtherMarketShare{ get; set; }
 
         /// <summary>
         /// <p>口味王增长率</p>
         /// </summary>
-        [JsonProperty("GrowRatio")]
+        [Newtonsoft.Json.JsonProperty("GrowRatio")]
         public float? GrowRatio{ get; set; }
 
         /// <summary>
         /// <p>其他品牌增长率</p>
         /// </summary>
-        [JsonProperty("OtherGrowRatio")]
+        [Newtonsoft.Json.JsonProperty("OtherGrowRatio")]
         public float? OtherGrowRatio{ get; set; }
 
         /// <summary>
         /// <p>下属城市明细</p>
         /// </summary>
-        [JsonProperty("Cities")]
+        [Newtonsoft.Json.JsonProperty("Cities")]
         public FlavorKingCycleBrandImportantProvinceUserAnalysisCityItem[] Cities{ get; set; }
 
         /// <summary>
         /// <p>省份</p>
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlRecordTimelineRequest : AbstractModel
+    public class ControlRecordTimelineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道 ID（从通道查询接口DescribeDeviceChannel中获取）
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// 起始时间
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public long? Start{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public long? End{ get; set; }
 
 

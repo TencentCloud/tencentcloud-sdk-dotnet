@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CredentialEffectScope : AbstractModel
+    public class CredentialEffectScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0：包含模式（仅Instances中的机器生效），此时Instances必填
         /// 1：排除模式（Instances中的机器不生效，其余机器生效），此时Instances可选（空列表表示全部机器生效）
         /// </summary>
-        [JsonProperty("Exclude")]
+        [Newtonsoft.Json.JsonProperty("Exclude")]
         public long? Exclude{ get; set; }
 
         /// <summary>
         /// 机器实例ID列表。Exclude为0时必填，表示仅这些机器可访问凭证；Exclude为1时可选，表示这些机器不可访问凭证（空列表表示全部机器生效）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public string[] Instances{ get; set; }
 
 

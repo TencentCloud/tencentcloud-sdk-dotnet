@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoEditTemplateMaterial : AbstractModel
+    public class VideoEditTemplateMaterial : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频编辑模板宽高比。
         /// </summary>
-        [JsonProperty("AspectRatio")]
+        [Newtonsoft.Json.JsonProperty("AspectRatio")]
         public string AspectRatio{ get; set; }
 
         /// <summary>
         /// 卡槽信息。
         /// </summary>
-        [JsonProperty("SlotSet")]
+        [Newtonsoft.Json.JsonProperty("SlotSet")]
         public SlotInfo[] SlotSet{ get; set; }
 
         /// <summary>
         /// 模板预览视频 URL 地址 。
         /// </summary>
-        [JsonProperty("PreviewVideoUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewVideoUrl")]
         public string PreviewVideoUrl{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRouteTriggerTimeRequest : AbstractModel
+    public class DeleteRouteTriggerTimeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ckafka集群实例Id,可通过[DescribeInstances](https://cloud.tencent.com/document/product/597/40835)接口获取
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 修改删除路由的定时时间
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public string DelayTime{ get; set; }
 
 

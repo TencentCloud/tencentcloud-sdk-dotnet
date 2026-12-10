@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeL7HealthConfigResponse : AbstractModel
+    public class DescribeL7HealthConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 七层健康检查配置数组
         /// </summary>
-        [JsonProperty("HealthConfig")]
+        [Newtonsoft.Json.JsonProperty("HealthConfig")]
         public L7HealthConfig[] HealthConfig{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

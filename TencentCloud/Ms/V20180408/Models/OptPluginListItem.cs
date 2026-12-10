@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OptPluginListItem : AbstractModel
+    public class OptPluginListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 非广告类型
         /// </summary>
-        [JsonProperty("PluginType")]
+        [Newtonsoft.Json.JsonProperty("PluginType")]
         public string PluginType{ get; set; }
 
         /// <summary>
         /// 非广告插件名称
         /// </summary>
-        [JsonProperty("PluginName")]
+        [Newtonsoft.Json.JsonProperty("PluginName")]
         public string PluginName{ get; set; }
 
         /// <summary>
         /// 非广告插件描述
         /// </summary>
-        [JsonProperty("PluginDesc")]
+        [Newtonsoft.Json.JsonProperty("PluginDesc")]
         public string PluginDesc{ get; set; }
 
 

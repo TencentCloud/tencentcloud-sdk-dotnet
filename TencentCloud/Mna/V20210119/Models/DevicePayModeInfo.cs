@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DevicePayModeInfo : AbstractModel
+    public class DevicePayModeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 1：预付费流量包
         /// 0：按流量后付费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 付费模式描述
         /// </summary>
-        [JsonProperty("PayModeDesc")]
+        [Newtonsoft.Json.JsonProperty("PayModeDesc")]
         public string PayModeDesc{ get; set; }
 
         /// <summary>
         /// 流量包ID，仅当付费模式为流量包类型时才有。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

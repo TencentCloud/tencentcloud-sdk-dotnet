@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSqlTemplateResponse : AbstractModel
+    public class DescribeSqlTemplateResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名。
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// SQL语句。
         /// </summary>
-        [JsonProperty("SqlText")]
+        [Newtonsoft.Json.JsonProperty("SqlText")]
         public string SqlText{ get; set; }
 
         /// <summary>
         /// SQL类型。
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// SQL模板内容。
         /// </summary>
-        [JsonProperty("SqlTemplate")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplate")]
         public string SqlTemplate{ get; set; }
 
         /// <summary>
         /// SQL模板ID。
         /// </summary>
-        [JsonProperty("SqlId")]
+        [Newtonsoft.Json.JsonProperty("SqlId")]
         public long? SqlId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

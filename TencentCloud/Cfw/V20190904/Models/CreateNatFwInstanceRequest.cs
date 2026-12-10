@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNatFwInstanceRequest : AbstractModel
+    public class CreateNatFwInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>防火墙实例名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>带宽</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>模式 1：接入模式；0：新增模式</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// <p>新增模式传递参数，其中NewModeItems和NatgwList至少传递一种。</p>
         /// </summary>
-        [JsonProperty("NewModeItems")]
+        [Newtonsoft.Json.JsonProperty("NewModeItems")]
         public NewModeItems NewModeItems{ get; set; }
 
         /// <summary>
         /// <p>接入模式接入的nat网关列表，其中NewModeItems和NatgwList至少传递一种。</p>
         /// </summary>
-        [JsonProperty("NatGwList")]
+        [Newtonsoft.Json.JsonProperty("NatGwList")]
         public string[] NatGwList{ get; set; }
 
         /// <summary>
         /// <p>主可用区，为空则选择默认可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>备可用区，为空则选择默认可用区</p>
         /// </summary>
-        [JsonProperty("ZoneBak")]
+        [Newtonsoft.Json.JsonProperty("ZoneBak")]
         public string ZoneBak{ get; set; }
 
         /// <summary>
         /// <p>异地灾备 1：使用异地灾备；0：不使用异地灾备；为空则默认不使用异地灾备</p>
         /// </summary>
-        [JsonProperty("CrossAZone")]
+        [Newtonsoft.Json.JsonProperty("CrossAZone")]
         public long? CrossAZone{ get; set; }
 
         /// <summary>
         /// <p>指定防火墙使用网段信息</p>
         /// </summary>
-        [JsonProperty("FwCidrInfo")]
+        [Newtonsoft.Json.JsonProperty("FwCidrInfo")]
         public FwCidrInfo FwCidrInfo{ get; set; }
 
 

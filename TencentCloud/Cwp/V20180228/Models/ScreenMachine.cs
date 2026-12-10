@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScreenMachine : AbstractModel
+    public class ScreenMachine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机名称。
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 主机系统。
         /// </summary>
-        [JsonProperty("MachineOs")]
+        [Newtonsoft.Json.JsonProperty("MachineOs")]
         public string MachineOs{ get; set; }
 
         /// <summary>
         /// 主机安全Uuid，若客户端长时间不在线将返回空字符。
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
@@ -48,43 +46,43 @@ namespace TencentCloud.Cwp.V20180228.Models
         ///  7：安装设备-风险（网络攻击事件>0 且是专业版或旗舰版，8：安装设备-严重（入侵检测事件>0），
         /// 9：安装设备-严重（入侵检测事件>0）且是专业版或旗舰版
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public ulong? MachineStatus{ get; set; }
 
         /// <summary>
         /// CVM或BM机器唯一Uuid。
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 漏洞数。
         /// </summary>
-        [JsonProperty("VulNum")]
+        [Newtonsoft.Json.JsonProperty("VulNum")]
         public long? VulNum{ get; set; }
 
         /// <summary>
         /// 主机IP。
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// 主机外网IP。
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// 基线风险数。
         /// </summary>
-        [JsonProperty("BaselineNum")]
+        [Newtonsoft.Json.JsonProperty("BaselineNum")]
         public long? BaselineNum{ get; set; }
 
         /// <summary>
         /// 网络风险数。
         /// </summary>
-        [JsonProperty("CyberAttackNum")]
+        [Newtonsoft.Json.JsonProperty("CyberAttackNum")]
         public long? CyberAttackNum{ get; set; }
 
         /// <summary>
@@ -93,67 +91,67 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>RISK：风险</li>
         /// <li>UNKNOWN：未知</li>
         /// </summary>
-        [JsonProperty("SecurityStatus")]
+        [Newtonsoft.Json.JsonProperty("SecurityStatus")]
         public string SecurityStatus{ get; set; }
 
         /// <summary>
         /// 入侵事件数
         /// </summary>
-        [JsonProperty("InvasionNum")]
+        [Newtonsoft.Json.JsonProperty("InvasionNum")]
         public long? InvasionNum{ get; set; }
 
         /// <summary>
         /// 机器所属专区类型 CVM 云服务器, BM 黑石, ECM 边缘计算, LH 轻量应用服务器 ,Other 混合云专区
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// cpu 负载状态
         /// </summary>
-        [JsonProperty("CpuLoad")]
+        [Newtonsoft.Json.JsonProperty("CpuLoad")]
         public string CpuLoad{ get; set; }
 
         /// <summary>
         /// cpu 核数
         /// </summary>
-        [JsonProperty("CpuSize")]
+        [Newtonsoft.Json.JsonProperty("CpuSize")]
         public float? CpuSize{ get; set; }
 
         /// <summary>
         /// 硬盘使用率 %
         /// </summary>
-        [JsonProperty("DiskLoad")]
+        [Newtonsoft.Json.JsonProperty("DiskLoad")]
         public string DiskLoad{ get; set; }
 
         /// <summary>
         /// 硬盘容量GB
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public float? DiskSize{ get; set; }
 
         /// <summary>
         /// 内存负载率%
         /// </summary>
-        [JsonProperty("MemLoad")]
+        [Newtonsoft.Json.JsonProperty("MemLoad")]
         public string MemLoad{ get; set; }
 
         /// <summary>
         /// 内存容量 GB
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public float? MemSize{ get; set; }
 
         /// <summary>
         /// 内核版本
         /// </summary>
-        [JsonProperty("CoreVersion")]
+        [Newtonsoft.Json.JsonProperty("CoreVersion")]
         public string CoreVersion{ get; set; }
 
         /// <summary>
         /// 附加信息
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
 

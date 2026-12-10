@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetInfoDetail : AbstractModel
+    public class AssetInfoDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户appid
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public string AppID{ get; set; }
 
         /// <summary>
         /// CVE编号
         /// </summary>
-        [JsonProperty("CVEId")]
+        [Newtonsoft.Json.JsonProperty("CVEId")]
         public string CVEId{ get; set; }
 
         /// <summary>
         /// 是扫描，0默认未扫描，1正在扫描，2扫描完成，3扫描出错
         /// </summary>
-        [JsonProperty("IsScan")]
+        [Newtonsoft.Json.JsonProperty("IsScan")]
         public long? IsScan{ get; set; }
 
         /// <summary>
         /// 影响资产数目
         /// </summary>
-        [JsonProperty("InfluenceAsset")]
+        [Newtonsoft.Json.JsonProperty("InfluenceAsset")]
         public long? InfluenceAsset{ get; set; }
 
         /// <summary>
         /// 未修复资产数目
         /// </summary>
-        [JsonProperty("NotRepairAsset")]
+        [Newtonsoft.Json.JsonProperty("NotRepairAsset")]
         public long? NotRepairAsset{ get; set; }
 
         /// <summary>
         /// 未防护资产数目
         /// </summary>
-        [JsonProperty("NotProtectAsset")]
+        [Newtonsoft.Json.JsonProperty("NotProtectAsset")]
         public long? NotProtectAsset{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务百分比
         /// </summary>
-        [JsonProperty("TaskPercent")]
+        [Newtonsoft.Json.JsonProperty("TaskPercent")]
         public long? TaskPercent{ get; set; }
 
         /// <summary>
         /// 任务时间
         /// </summary>
-        [JsonProperty("TaskTime")]
+        [Newtonsoft.Json.JsonProperty("TaskTime")]
         public long? TaskTime{ get; set; }
 
         /// <summary>
         /// 扫描时间
         /// </summary>
-        [JsonProperty("ScanTime")]
+        [Newtonsoft.Json.JsonProperty("ScanTime")]
         public string ScanTime{ get; set; }
 
 

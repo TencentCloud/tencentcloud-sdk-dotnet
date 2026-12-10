@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetAndroidInstancesBGAppKeepAliveRequest : AbstractModel
+    public class SetAndroidInstancesBGAppKeepAliveRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓实例 ID 列表（最大100条数据）
         /// </summary>
-        [JsonProperty("AndroidInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceIds")]
         public string[] AndroidInstanceIds{ get; set; }
 
         /// <summary>
         /// 操作类型，取值：ADD 添加应用到后台保活列表、REMOVE 从后台保活列表中移除应用、SET 全量设置后台保活列表，替换当前列表。
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 应用包名列表
         /// </summary>
-        [JsonProperty("PackageNames")]
+        [Newtonsoft.Json.JsonProperty("PackageNames")]
         public string[] PackageNames{ get; set; }
 
 

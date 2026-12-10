@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTWeSeeTasksRequest : AbstractModel
+    public class ListTWeSeeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品 ID</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>设备名称</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>算法类目。可选值：</p><ul><li><code>COMPREHENSION</code>：视觉理解</li><li><code>HIGHLIGHT</code>：视频浓缩</li><li><code>SUMMARIZATION</code>：每日/每周总结</li></ul>
         /// </summary>
-        [JsonProperty("ServiceCategory")]
+        [Newtonsoft.Json.JsonProperty("ServiceCategory")]
         public string ServiceCategory{ get; set; }
 
         /// <summary>
         /// <p>分页拉取数量</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>通道 ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
         /// <summary>
         /// <p>查询任务时间范围的结束时间（毫秒级 UNIX 时间戳）。不传则不生效时间范围条件。</p>
         /// </summary>
-        [JsonProperty("EndTimeMs")]
+        [Newtonsoft.Json.JsonProperty("EndTimeMs")]
         public long? EndTimeMs{ get; set; }
 
         /// <summary>
         /// <p>下载 URL 的过期时间（秒级 UNIX 时间戳）。若传入该参数，则响应中将包含所有文件的下载 URL</p>
         /// </summary>
-        [JsonProperty("FileURLExpireTime")]
+        [Newtonsoft.Json.JsonProperty("FileURLExpireTime")]
         public long? FileURLExpireTime{ get; set; }
 
         /// <summary>
         /// <p>任务结果过滤条件</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public VisionRecognitionTaskFilter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>分页拉取偏移</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>算法类型。</p><p>当 ServiceCategory 为 <code>COMPREHENSION</code> 时，可选值包括：</p><ul><li><code>VID_COMP</code>：视频理解</li><li><code>IMG_COMP</code>：图片理解</li><li><code>CONT_PERSON_MOTIONLESS</code>：静姿检测</li></ul><p>当 ServiceCategory 为 <code>HIGHLIGHT</code> 时，可选值包括：</p><ul><li><code>COMP_HIGHLIGHT</code>：视频浓缩</li></ul><p>当 ServiceCategory 为 <code>SUMMARIZATION</code> 时，可选值包括：</p><ul><li><code>DAILY_SUM</code>：每日总结</li><li><code>WEEKLY_SUM</code>：每周总结</li></ul>
         /// </summary>
-        [JsonProperty("ServiceTypes")]
+        [Newtonsoft.Json.JsonProperty("ServiceTypes")]
         public string[] ServiceTypes{ get; set; }
 
         /// <summary>
         /// <p>查询任务时间范围的起始时间（毫秒级 UNIX 时间戳）。不传则不生效时间范围条件。</p>
         /// </summary>
-        [JsonProperty("StartTimeMs")]
+        [Newtonsoft.Json.JsonProperty("StartTimeMs")]
         public long? StartTimeMs{ get; set; }
 
         /// <summary>
         /// <p>要查询的任务的状态条件。不传则不按照状态过滤，可选值：</p><ul><li><code>1</code>：失败</li><li><code>2</code>：空结果</li><li><code>3</code>：有效结果</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkInterface : AbstractModel
+    public class NetworkInterface : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 弹性网卡实例ID，例如：eni-f1xjkw1b。
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 弹性网卡名称。
         /// </summary>
-        [JsonProperty("NetworkInterfaceName")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceName")]
         public string NetworkInterfaceName{ get; set; }
 
         /// <summary>
         /// 弹性网卡描述。
         /// </summary>
-        [JsonProperty("NetworkInterfaceDescription")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceDescription")]
         public string NetworkInterfaceDescription{ get; set; }
 
         /// <summary>
         /// 子网实例ID。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// VPC实例ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 绑定的安全组。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupSet")]
+        [Newtonsoft.Json.JsonProperty("GroupSet")]
         public string[] GroupSet{ get; set; }
 
         /// <summary>
         /// 是否是主网卡。
         /// </summary>
-        [JsonProperty("Primary")]
+        [Newtonsoft.Json.JsonProperty("Primary")]
         public bool? Primary{ get; set; }
 
         /// <summary>
         /// MAC地址。
         /// </summary>
-        [JsonProperty("MacAddress")]
+        [Newtonsoft.Json.JsonProperty("MacAddress")]
         public string MacAddress{ get; set; }
 
         /// <summary>
@@ -81,14 +79,14 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// DETACHING：解绑中
         /// DELETING：删除中
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 内网IP信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateIpAddressSet")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddressSet")]
         public PrivateIpAddressSpecification[] PrivateIpAddressSet{ get; set; }
 
         /// <summary>
@@ -96,52 +94,52 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Attachment")]
+        [Newtonsoft.Json.JsonProperty("Attachment")]
         public NetworkInterfaceAttachment Attachment{ get; set; }
 
         /// <summary>
         /// 可用区。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// IPv6地址列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ipv6AddressSet")]
+        [Newtonsoft.Json.JsonProperty("Ipv6AddressSet")]
         public Ipv6Address[] Ipv6AddressSet{ get; set; }
 
         /// <summary>
         /// 标签键值对。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// 网卡类型。0 - 弹性网卡；1 - evm弹性网卡。
         /// </summary>
-        [JsonProperty("EniType")]
+        [Newtonsoft.Json.JsonProperty("EniType")]
         public ulong? EniType{ get; set; }
 
         /// <summary>
         /// EcmRegion ecm区域
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// 网卡绑定的子机类型：cvm，eks。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
 

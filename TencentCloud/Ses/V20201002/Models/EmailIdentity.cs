@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmailIdentity : AbstractModel
+    public class EmailIdentity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>发信域名</p>
         /// </summary>
-        [JsonProperty("IdentityName")]
+        [Newtonsoft.Json.JsonProperty("IdentityName")]
         public string IdentityName{ get; set; }
 
         /// <summary>
         /// <p>验证类型，固定为DOMAIN</p>
         /// </summary>
-        [JsonProperty("IdentityType")]
+        [Newtonsoft.Json.JsonProperty("IdentityType")]
         public string IdentityType{ get; set; }
 
         /// <summary>
         /// <p>是否已通过验证</p>
         /// </summary>
-        [JsonProperty("SendingEnabled")]
+        [Newtonsoft.Json.JsonProperty("SendingEnabled")]
         public bool? SendingEnabled{ get; set; }
 
         /// <summary>
         /// <p>当前信誉等级</p>
         /// </summary>
-        [JsonProperty("CurrentReputationLevel")]
+        [Newtonsoft.Json.JsonProperty("CurrentReputationLevel")]
         public ulong? CurrentReputationLevel{ get; set; }
 
         /// <summary>
         /// <p>当日最高发信量</p>
         /// </summary>
-        [JsonProperty("DailyQuota")]
+        [Newtonsoft.Json.JsonProperty("DailyQuota")]
         public ulong? DailyQuota{ get; set; }
 
         /// <summary>
         /// <p>域名配置的独立ip</p>
         /// </summary>
-        [JsonProperty("SendIp")]
+        [Newtonsoft.Json.JsonProperty("SendIp")]
         public string[] SendIp{ get; set; }
 
         /// <summary>
         /// <p>tag 标签</p>
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public TagList[] TagList{ get; set; }
 
         /// <summary>
         /// <p>dkim位数</p><p>枚举值：</p><ul><li>0： 1024</li><li>1： 2048</li><li>2： 双签</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("DKIMOption")]
+        [Newtonsoft.Json.JsonProperty("DKIMOption")]
         public ulong? DKIMOption{ get; set; }
 
 

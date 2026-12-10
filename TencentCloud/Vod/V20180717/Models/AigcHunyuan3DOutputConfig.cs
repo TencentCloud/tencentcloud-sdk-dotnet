@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcHunyuan3DOutputConfig : AbstractModel
+    public class AigcHunyuan3DOutputConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>存储模式。取值有： <li>Temporary：临时存储；</li>默认值：Temporary</p>
         /// </summary>
-        [JsonProperty("StorageMode")]
+        [Newtonsoft.Json.JsonProperty("StorageMode")]
         public string StorageMode{ get; set; }
 
 

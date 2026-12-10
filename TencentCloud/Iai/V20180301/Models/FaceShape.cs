@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceShape : AbstractModel
+    public class FaceShape : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 描述脸型轮廓的 21 点。
         /// </summary>
-        [JsonProperty("FaceProfile")]
+        [Newtonsoft.Json.JsonProperty("FaceProfile")]
         public Point[] FaceProfile{ get; set; }
 
         /// <summary>
         /// 描述左侧眼睛轮廓的 8 点。
         /// </summary>
-        [JsonProperty("LeftEye")]
+        [Newtonsoft.Json.JsonProperty("LeftEye")]
         public Point[] LeftEye{ get; set; }
 
         /// <summary>
         /// 描述右侧眼睛轮廓的 8 点。
         /// </summary>
-        [JsonProperty("RightEye")]
+        [Newtonsoft.Json.JsonProperty("RightEye")]
         public Point[] RightEye{ get; set; }
 
         /// <summary>
         /// 描述左侧眉毛轮廓的 8 点。
         /// </summary>
-        [JsonProperty("LeftEyeBrow")]
+        [Newtonsoft.Json.JsonProperty("LeftEyeBrow")]
         public Point[] LeftEyeBrow{ get; set; }
 
         /// <summary>
         /// 描述右侧眉毛轮廓的 8 点。
         /// </summary>
-        [JsonProperty("RightEyeBrow")]
+        [Newtonsoft.Json.JsonProperty("RightEyeBrow")]
         public Point[] RightEyeBrow{ get; set; }
 
         /// <summary>
         /// 描述嘴巴轮廓的 22 点。
         /// </summary>
-        [JsonProperty("Mouth")]
+        [Newtonsoft.Json.JsonProperty("Mouth")]
         public Point[] Mouth{ get; set; }
 
         /// <summary>
         /// 描述鼻子轮廓的 13 点。
         /// </summary>
-        [JsonProperty("Nose")]
+        [Newtonsoft.Json.JsonProperty("Nose")]
         public Point[] Nose{ get; set; }
 
         /// <summary>
         /// 左瞳孔轮廓的 1 个点。
         /// </summary>
-        [JsonProperty("LeftPupil")]
+        [Newtonsoft.Json.JsonProperty("LeftPupil")]
         public Point[] LeftPupil{ get; set; }
 
         /// <summary>
         /// 右瞳孔轮廓的 1 个点。
         /// </summary>
-        [JsonProperty("RightPupil")]
+        [Newtonsoft.Json.JsonProperty("RightPupil")]
         public Point[] RightPupil{ get; set; }
 
 

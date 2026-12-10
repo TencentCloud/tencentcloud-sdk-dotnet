@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendStatusStatistics : AbstractModel
+    public class SendStatusStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 短信计费条数统计，例如提交成功量为100条，其中有20条是长短信（长度为80字）被拆分成2条，则计费条数为： ```80 * 1 + 20 * 2 = 120``` 条。
         /// </summary>
-        [JsonProperty("FeeCount")]
+        [Newtonsoft.Json.JsonProperty("FeeCount")]
         public ulong? FeeCount{ get; set; }
 
         /// <summary>
         /// 短信提交量统计。
         /// </summary>
-        [JsonProperty("RequestCount")]
+        [Newtonsoft.Json.JsonProperty("RequestCount")]
         public ulong? RequestCount{ get; set; }
 
         /// <summary>
         /// 短信提交成功量统计。
         /// </summary>
-        [JsonProperty("RequestSuccessCount")]
+        [Newtonsoft.Json.JsonProperty("RequestSuccessCount")]
         public ulong? RequestSuccessCount{ get; set; }
 
 

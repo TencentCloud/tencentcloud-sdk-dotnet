@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceItemExtraInfo : AbstractModel
+    public class InstanceItemExtraInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否vip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsVip")]
+        [Newtonsoft.Json.JsonProperty("IsVip")]
         public bool? IsVip{ get; set; }
 
         /// <summary>
         /// 4.x专享集群状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VipInstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("VipInstanceStatus")]
         public long? VipInstanceStatus{ get; set; }
 
         /// <summary>
         /// 专享集群峰值带宽
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxBandWidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandWidth")]
         public long? MaxBandWidth{ get; set; }
 
         /// <summary>
         /// 专享集群规格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// 专享集群节点数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// 专享集群最大存储
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public long? MaxStorage{ get; set; }
 
         /// <summary>
         /// 专享集群最大保留时间，单位：小时
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxRetention")]
+        [Newtonsoft.Json.JsonProperty("MaxRetention")]
         public long? MaxRetention{ get; set; }
 
         /// <summary>
         /// 专项集群最大保留时间，单位：小时
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinRetention")]
+        [Newtonsoft.Json.JsonProperty("MinRetention")]
         public long? MinRetention{ get; set; }
 
         /// <summary>
         /// 4.0共享集群状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public long? InstanceStatus{ get; set; }
 
         /// <summary>
         /// 是否已冻结
         /// </summary>
-        [JsonProperty("IsFrozen")]
+        [Newtonsoft.Json.JsonProperty("IsFrozen")]
         public bool? IsFrozen{ get; set; }
 
 

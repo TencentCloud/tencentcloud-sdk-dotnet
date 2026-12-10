@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CodePermissionsResultItem : AbstractModel
+    public class CodePermissionsResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public string Item{ get; set; }
 
         /// <summary>
         /// 该资源权限操作是否成功
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
         /// <summary>
         /// 若是创建失败, 提供失败原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

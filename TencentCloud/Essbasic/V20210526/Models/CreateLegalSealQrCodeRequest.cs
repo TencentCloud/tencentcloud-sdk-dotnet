@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLegalSealQrCodeRequest : AbstractModel
+    public class CreateLegalSealQrCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -36,20 +34,20 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// `2. 员工认证时， 此时的Agent.ProxyOperator.OpenId将会是员工认证加入企业后的唯一标识，建议开发者保存此员工的OpenId，后续各项接口调用皆需要此参数。 `
         /// `3. 同渠道应用(Agent.AppId)下，企业唯一标识ProxyOrganizationOpenId需要保持唯一，员工唯一标识OpenId也要保持唯一 (而不是企业下唯一)。 `
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 操作人信息
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         [System.Obsolete]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 企业信息
         /// </summary>
-        [JsonProperty("Organization")]
+        [Newtonsoft.Json.JsonProperty("Organization")]
         [System.Obsolete]
         public OrganizationInfo Organization{ get; set; }
 

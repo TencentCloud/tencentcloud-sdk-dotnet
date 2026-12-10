@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateZoneRequest : AbstractModel
+    public class UpdateZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间ID。z-前缀开头，后面是12位随机数字/小写字母
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 空间名，必须全局唯一。包含小写字母、数字和短划线（-）。不能以短划线（-）开头或结尾，且不能有两个连续的短划线（-）。长度：2~64 个字符。
         /// </summary>
-        [JsonProperty("NewZoneName")]
+        [Newtonsoft.Json.JsonProperty("NewZoneName")]
         public string NewZoneName{ get; set; }
 
 

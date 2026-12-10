@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstancesRequest : AbstractModel
+    public class DescribeDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
@@ -45,97 +43,97 @@ namespace TencentCloud.Sqlserver.V20180328.Models
         /// <li>11：只读</li>
         /// <li>12：重启中</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 分页返回，页编号，默认值为第0页
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页返回，每页返回的数目，取值为1-100，默认值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 一个或者多个实例ID。实例ID，格式如：mssql-si2823jyl
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// 付费类型检索 1-包年包月，0-按量计费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 实例所属VPC的唯一字符串ID，格式如：vpc-xxx，传空字符串(“”)则按照基础网络筛选。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 实例所属子网的唯一字符串ID，格式如： subnet-xxx，传空字符串(“”)则按照基础网络筛选。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 实例内网地址列表，格式如：172.1.0.12
         /// </summary>
-        [JsonProperty("VipSet")]
+        [Newtonsoft.Json.JsonProperty("VipSet")]
         public string[] VipSet{ get; set; }
 
         /// <summary>
         /// 实例名称列表，模糊查询
         /// </summary>
-        [JsonProperty("InstanceNameSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameSet")]
         public string[] InstanceNameSet{ get; set; }
 
         /// <summary>
         /// 实例版本代号列表，格式如：2008R2，2012SP3等
         /// </summary>
-        [JsonProperty("VersionSet")]
+        [Newtonsoft.Json.JsonProperty("VersionSet")]
         public string[] VersionSet{ get; set; }
 
         /// <summary>
         /// 实例可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 实例标签列表
         /// </summary>
-        [JsonProperty("TagKeys")]
+        [Newtonsoft.Json.JsonProperty("TagKeys")]
         public string[] TagKeys{ get; set; }
 
         /// <summary>
         /// 模糊查询关键字，支持实例id、实例名、内网ip
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// 实例唯一Uid列表
         /// </summary>
-        [JsonProperty("UidSet")]
+        [Newtonsoft.Json.JsonProperty("UidSet")]
         public string[] UidSet{ get; set; }
 
         /// <summary>
         /// 实例类型 HA-高可用 RO-只读实例 SI-基础版 BI-商业智能服务,cvmHA-云盘双机高可用，cvmRO-云盘只读副本,MultiHA-多节点,cvmMultiHA-云盘多节点
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 分页查询方式 offset-按照偏移量分页查询，pageNumber-按照页数分页查询，默认取值pageNumber
         /// </summary>
-        [JsonProperty("PaginationType")]
+        [Newtonsoft.Json.JsonProperty("PaginationType")]
         public string PaginationType{ get; set; }
 
 

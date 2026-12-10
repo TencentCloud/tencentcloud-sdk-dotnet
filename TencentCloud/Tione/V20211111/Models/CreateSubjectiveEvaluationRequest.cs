@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSubjectiveEvaluationRequest : AbstractModel
+    public class CreateSubjectiveEvaluationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>模型配置</p>
         /// </summary>
-        [JsonProperty("Models")]
+        [Newtonsoft.Json.JsonProperty("Models")]
         public EvalModel[] Models{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>计费</p>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// <p>资源</p>
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// <p>预付费资源</p>
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public ResourceInfo Resources{ get; set; }
 
         /// <summary>
         /// <p>资源类型</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>资源组名称</p>
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// <p>部署类型</p>
         /// </summary>
-        [JsonProperty("DeployType")]
+        [Newtonsoft.Json.JsonProperty("DeployType")]
         public string DeployType{ get; set; }
 
         /// <summary>
         /// <p>单副本下的实例数，仅在部署类型为DIST时生效，默认1</p>
         /// </summary>
-        [JsonProperty("InstancePerReplicas")]
+        [Newtonsoft.Json.JsonProperty("InstancePerReplicas")]
         public long? InstancePerReplicas{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>评测集</p>
         /// </summary>
-        [JsonProperty("InputDatasets")]
+        [Newtonsoft.Json.JsonProperty("InputDatasets")]
         public SimpleCFSConfig[] InputDatasets{ get; set; }
 
         /// <summary>
         /// <p>后付费资源信息</p>
         /// </summary>
-        [JsonProperty("InstanceTypeAlias")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeAlias")]
         public string InstanceTypeAlias{ get; set; }
 
         /// <summary>
         /// <p>评测输出配置</p>
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public EvaluationOutput Output{ get; set; }
 
         /// <summary>
         /// <p>资源组纳管/托管类型</p>
         /// </summary>
-        [JsonProperty("ResourceGroupSWType")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupSWType")]
         public string ResourceGroupSWType{ get; set; }
 
         /// <summary>
         /// <p>资源供应属性；SupplyType: TIDE 潮汐 / SPOT 竞价 / 空</p>
         /// </summary>
-        [JsonProperty("ResourceSupplyAttribute")]
+        [Newtonsoft.Json.JsonProperty("ResourceSupplyAttribute")]
         public ResourceSupplyAttribute ResourceSupplyAttribute{ get; set; }
 
 

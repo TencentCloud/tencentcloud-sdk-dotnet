@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProductSKUsRequest : AbstractModel
+    public class DescribeProductSKUsRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDCDBShardsRequest : AbstractModel
+    public class DescribeDCDBShardsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，形如：dcdbt-ow728lmc。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 分片ID列表。
         /// </summary>
-        [JsonProperty("ShardInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ShardInstanceIds")]
         public string[] ShardInstanceIds{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为 20，最大值为 100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 排序字段， 目前仅支持 createtime
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 排序类型， desc 或者 asc
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

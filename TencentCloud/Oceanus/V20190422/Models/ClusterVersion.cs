@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterVersion : AbstractModel
+    public class ClusterVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群的Flink版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Flink")]
+        [Newtonsoft.Json.JsonProperty("Flink")]
         public string Flink{ get; set; }
 
         /// <summary>
         /// 集群支持的Flink版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportedFlink")]
+        [Newtonsoft.Json.JsonProperty("SupportedFlink")]
         public string[] SupportedFlink{ get; set; }
 
         /// <summary>
         /// jdk支持版本
         /// </summary>
-        [JsonProperty("JdkSupportVersion")]
+        [Newtonsoft.Json.JsonProperty("JdkSupportVersion")]
         public FlinkJdkVersion[] JdkSupportVersion{ get; set; }
 
 

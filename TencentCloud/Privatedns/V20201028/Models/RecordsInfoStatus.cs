@@ -17,64 +17,62 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordsInfoStatus : AbstractModel
+    public class RecordsInfoStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 记录类型，可选的记录类型为："A", "AAAA", "CNAME", "MX", "TXT", "PTR"
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
         /// <summary>
         /// 子域名，例如 "www", "m", "@"
         /// </summary>
-        [JsonProperty("SubDomain")]
+        [Newtonsoft.Json.JsonProperty("SubDomain")]
         public string SubDomain{ get; set; }
 
         /// <summary>
         /// 记录值，例如 IP：192.168.10.2，CNAME：cname.qcloud.com.，MX：mail.qcloud.com.
         /// </summary>
-        [JsonProperty("RecordValue")]
+        [Newtonsoft.Json.JsonProperty("RecordValue")]
         public string RecordValue{ get; set; }
 
         /// <summary>
         /// 记录权重，值为1-100
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// 记录缓存时间，数值越小生效越快，取值1-86400s, 默认 600
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public long? TTL{ get; set; }
 
         /// <summary>
         /// MX优先级：记录类型为MX时必填。取值范围：5,10,15,20,30,40,50
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MX")]
+        [Newtonsoft.Json.JsonProperty("MX")]
         public long? MX{ get; set; }
 
         /// <summary>
         /// 是否添加成功：0是失败，1是成功
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 若status为0，则此处为失败原因描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

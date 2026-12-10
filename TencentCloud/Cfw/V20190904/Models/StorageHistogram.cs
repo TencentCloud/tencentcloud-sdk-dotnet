@@ -17,58 +17,56 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageHistogram : AbstractModel
+    public class StorageHistogram : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问控制日志存储量，单位B
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AclSize")]
+        [Newtonsoft.Json.JsonProperty("AclSize")]
         public long? AclSize{ get; set; }
 
         /// <summary>
         /// 入侵防御日志存储量，单位B
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdsSize")]
+        [Newtonsoft.Json.JsonProperty("IdsSize")]
         public long? IdsSize{ get; set; }
 
         /// <summary>
         /// 流量日志存储量，单位B
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetFlowSize")]
+        [Newtonsoft.Json.JsonProperty("NetFlowSize")]
         public long? NetFlowSize{ get; set; }
 
         /// <summary>
         /// 操作日志存储量，单位B
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperateSize")]
+        [Newtonsoft.Json.JsonProperty("OperateSize")]
         public long? OperateSize{ get; set; }
 
         /// <summary>
         /// 统计时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// NDR流量日志存储量，单位B
         /// </summary>
-        [JsonProperty("NDRNetflowSize")]
+        [Newtonsoft.Json.JsonProperty("NDRNetflowSize")]
         public long? NDRNetflowSize{ get; set; }
 
         /// <summary>
         /// NDR风险日志存储量，单位B
         /// </summary>
-        [JsonProperty("NDRRiskSize")]
+        [Newtonsoft.Json.JsonProperty("NDRRiskSize")]
         public long? NDRRiskSize{ get; set; }
 
 

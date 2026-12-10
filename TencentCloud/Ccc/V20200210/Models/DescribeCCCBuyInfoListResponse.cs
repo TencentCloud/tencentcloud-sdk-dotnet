@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCCCBuyInfoListResponse : AbstractModel
+    public class DescribeCCCBuyInfoListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 应用购买信息列表
         /// </summary>
-        [JsonProperty("SdkAppIdBuyList")]
+        [Newtonsoft.Json.JsonProperty("SdkAppIdBuyList")]
         public SdkAppIdBuyInfo[] SdkAppIdBuyList{ get; set; }
 
         /// <summary>
         /// 套餐包购买信息列表
         /// </summary>
-        [JsonProperty("PackageBuyList")]
+        [Newtonsoft.Json.JsonProperty("PackageBuyList")]
         public PackageBuyInfo[] PackageBuyList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

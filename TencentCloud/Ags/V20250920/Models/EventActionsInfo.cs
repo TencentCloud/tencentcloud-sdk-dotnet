@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventActionsInfo : AbstractModel
+    public class EventActionsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态增量，JSON 字符串，最大长度 8192 字符。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StateDelta")]
+        [Newtonsoft.Json.JsonProperty("StateDelta")]
         public string StateDelta{ get; set; }
 
 

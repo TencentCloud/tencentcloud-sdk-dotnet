@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetSyncFlags : AbstractModel
+    public class AssetSyncFlags : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否已完成角色授权
         /// </summary>
-        [JsonProperty("RoleGranted")]
+        [Newtonsoft.Json.JsonProperty("RoleGranted")]
         public bool? RoleGranted{ get; set; }
 
         /// <summary>
         /// 是否已开启自动资产同步
         /// </summary>
-        [JsonProperty("AutoSync")]
+        [Newtonsoft.Json.JsonProperty("AutoSync")]
         public bool? AutoSync{ get; set; }
 
 

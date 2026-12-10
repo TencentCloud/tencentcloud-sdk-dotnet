@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceUsageListRequest : AbstractModel
+    public class DescribeResourceUsageListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>空间 ID；当前版本忽略该参数，一律按企业维度聚合返回</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
 

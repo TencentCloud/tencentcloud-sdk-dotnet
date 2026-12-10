@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityPolicyRuleOut : AbstractModel
+    public class SecurityPolicyRuleOut : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略：允许（ACCEPT）或拒绝（DROP）
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 请求来源Ip或Ip段
         /// </summary>
-        [JsonProperty("SourceCidr")]
+        [Newtonsoft.Json.JsonProperty("SourceCidr")]
         public string SourceCidr{ get; set; }
 
         /// <summary>
         /// 规则别名
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// 目标端口范围
         /// </summary>
-        [JsonProperty("DestPortRange")]
+        [Newtonsoft.Json.JsonProperty("DestPortRange")]
         public string DestPortRange{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 要匹配的协议类型（TCP/UDP）
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 安全策略ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
 

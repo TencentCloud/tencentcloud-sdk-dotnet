@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpcEndPointServiceAttributeRequest : AbstractModel
+    public class ModifyVpcEndPointServiceAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 终端节点服务ID。可通过[DescribeVpcEndPointService](https://cloud.tencent.com/document/product/215/54678)接口获取。
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
         /// <summary>
         /// VPC唯一ID。可通过[DescribeVpcs](https://cloud.tencent.com/document/product/1108/43663)接口获取。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 终端节点服务名称。长度不超过60个字符。
         /// </summary>
-        [JsonProperty("EndPointServiceName")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceName")]
         public string EndPointServiceName{ get; set; }
 
         /// <summary>
         /// 是否自动接受终端节点的连接请求。<ul><li>true：自动接受</li><li>false：不自动接受</li></ul>
         /// </summary>
-        [JsonProperty("AutoAcceptFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoAcceptFlag")]
         public bool? AutoAcceptFlag{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// CRS可通过[DescribeInstances](https://cloud.tencent.com/document/product/239/20018)接口获取；
         /// GWLB可通过[DescribeGatewayLoadBalancers](https://cloud.tencent.com/document/product/1782/111683)接口获取
         /// </summary>
-        [JsonProperty("ServiceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceInstanceId")]
         public string ServiceInstanceId{ get; set; }
 
         /// <summary>
         /// 协议类型，支持 Ipv4，Ipv6，默认 Ipv4。
         /// </summary>
-        [JsonProperty("IpAddressType")]
+        [Newtonsoft.Json.JsonProperty("IpAddressType")]
         public string IpAddressType{ get; set; }
 
 

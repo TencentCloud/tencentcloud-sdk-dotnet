@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WireReceivingInfo : AbstractModel
+    public class WireReceivingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// '光纤', '网线', '电源线'
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// 数量
         /// </summary>
-        [JsonProperty("Quantity")]
+        [Newtonsoft.Json.JsonProperty("Quantity")]
         public ulong? Quantity{ get; set; }
 
         /// <summary>
         /// '箱', '卷', '套'
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 收货凭证号
         /// </summary>
-        [JsonProperty("ReceiptNumber")]
+        [Newtonsoft.Json.JsonProperty("ReceiptNumber")]
         public string ReceiptNumber{ get; set; }
 
         /// <summary>
         /// 硬件备注
         /// </summary>
-        [JsonProperty("HardwareMemo")]
+        [Newtonsoft.Json.JsonProperty("HardwareMemo")]
         public string HardwareMemo{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListGroupsRequest : AbstractModel
+    public class ListGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页码。默认为1。
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public ulong? Page{ get; set; }
 
         /// <summary>
         /// 每页数量。默认为20。
         /// </summary>
-        [JsonProperty("Rp")]
+        [Newtonsoft.Json.JsonProperty("Rp")]
         public ulong? Rp{ get; set; }
 
         /// <summary>
         /// 按用户组名称匹配。
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

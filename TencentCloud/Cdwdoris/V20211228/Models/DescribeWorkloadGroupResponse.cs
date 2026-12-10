@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkloadGroupResponse : AbstractModel
+    public class DescribeWorkloadGroupResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源组信息</p>
         /// </summary>
-        [JsonProperty("WorkloadGroups")]
+        [Newtonsoft.Json.JsonProperty("WorkloadGroups")]
         public WorkloadGroupConfig[] WorkloadGroups{ get; set; }
 
         /// <summary>
         /// <p>是否开启资源组：开启-open、关闭-close</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>是否需要重建</p>
         /// </summary>
-        [JsonProperty("NeedPodRebuild")]
+        [Newtonsoft.Json.JsonProperty("NeedPodRebuild")]
         public bool? NeedPodRebuild{ get; set; }
 
         /// <summary>
         /// <p>错误信息</p>
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// <p>是否开启监控，0：未开启，1：开启</p>
         /// </summary>
-        [JsonProperty("MonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("MonitorStatus")]
         public long? MonitorStatus{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

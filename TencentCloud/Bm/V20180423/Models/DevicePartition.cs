@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DevicePartition : AbstractModel
+    public class DevicePartition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 系统盘大小
         /// </summary>
-        [JsonProperty("SystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskSize")]
         public ulong? SystemDiskSize{ get; set; }
 
         /// <summary>
         /// 数据盘大小
         /// </summary>
-        [JsonProperty("DataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DataDiskSize")]
         public ulong? DataDiskSize{ get; set; }
 
         /// <summary>
         /// 是否兼容Uefi
         /// </summary>
-        [JsonProperty("SysIsUefiType")]
+        [Newtonsoft.Json.JsonProperty("SysIsUefiType")]
         public bool? SysIsUefiType{ get; set; }
 
         /// <summary>
         /// root分区大小
         /// </summary>
-        [JsonProperty("SysRootSpace")]
+        [Newtonsoft.Json.JsonProperty("SysRootSpace")]
         public ulong? SysRootSpace{ get; set; }
 
         /// <summary>
         /// Swaporuefi分区大小
         /// </summary>
-        [JsonProperty("SysSwaporuefiSpace")]
+        [Newtonsoft.Json.JsonProperty("SysSwaporuefiSpace")]
         public ulong? SysSwaporuefiSpace{ get; set; }
 
         /// <summary>
         /// Usrlocal分区大小
         /// </summary>
-        [JsonProperty("SysUsrlocalSpace")]
+        [Newtonsoft.Json.JsonProperty("SysUsrlocalSpace")]
         public ulong? SysUsrlocalSpace{ get; set; }
 
         /// <summary>
         /// data分区大小
         /// </summary>
-        [JsonProperty("SysDataSpace")]
+        [Newtonsoft.Json.JsonProperty("SysDataSpace")]
         public ulong? SysDataSpace{ get; set; }
 
         /// <summary>
         /// 硬盘大小详情
         /// </summary>
-        [JsonProperty("DeviceDiskSizeInfoSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceDiskSizeInfoSet")]
         public DeviceDiskSizeInfo[] DeviceDiskSizeInfoSet{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CronJob : AbstractModel
+    public class CronJob : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每个月的几号执行
         /// </summary>
-        [JsonProperty("Days")]
+        [Newtonsoft.Json.JsonProperty("Days")]
         public ulong?[] Days{ get; set; }
 
         /// <summary>
         /// 每个星期的星期几执行
         /// </summary>
-        [JsonProperty("WDays")]
+        [Newtonsoft.Json.JsonProperty("WDays")]
         public ulong?[] WDays{ get; set; }
 
         /// <summary>
         /// 开始时间戳
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间戳
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

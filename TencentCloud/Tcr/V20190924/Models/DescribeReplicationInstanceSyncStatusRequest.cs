@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReplicationInstanceSyncStatusRequest : AbstractModel
+    public class DescribeReplicationInstanceSyncStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主实例Id
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// 复制实例Id
         /// </summary>
-        [JsonProperty("ReplicationRegistryId")]
+        [Newtonsoft.Json.JsonProperty("ReplicationRegistryId")]
         public string ReplicationRegistryId{ get; set; }
 
         /// <summary>
         /// 复制实例的地域Id
         /// </summary>
-        [JsonProperty("ReplicationRegionId")]
+        [Newtonsoft.Json.JsonProperty("ReplicationRegionId")]
         public ulong? ReplicationRegionId{ get; set; }
 
         /// <summary>
         /// 是否显示同步日志
         /// </summary>
-        [JsonProperty("ShowReplicationLog")]
+        [Newtonsoft.Json.JsonProperty("ShowReplicationLog")]
         public bool? ShowReplicationLog{ get; set; }
 
         /// <summary>
         /// 日志页号, 默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 最大输出条数，默认5，最大为20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TdwParam : AbstractModel
+    public class TdwParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tdw的bid</p>
         /// </summary>
-        [JsonProperty("Bid")]
+        [Newtonsoft.Json.JsonProperty("Bid")]
         public string Bid{ get; set; }
 
         /// <summary>
         /// <p>Tdw的tid</p>
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
         /// <summary>
         /// <p>默认true</p>
         /// </summary>
-        [JsonProperty("IsDomestic")]
+        [Newtonsoft.Json.JsonProperty("IsDomestic")]
         public bool? IsDomestic{ get; set; }
 
         /// <summary>
         /// <p>TDW地址，默认tl-tdbank-tdmanager.tencent-distribute.com</p>
         /// </summary>
-        [JsonProperty("TdwHost")]
+        [Newtonsoft.Json.JsonProperty("TdwHost")]
         public string TdwHost{ get; set; }
 
         /// <summary>
         /// <p>TDW端口，默认8099</p>
         /// </summary>
-        [JsonProperty("TdwPort")]
+        [Newtonsoft.Json.JsonProperty("TdwPort")]
         public long? TdwPort{ get; set; }
 
 

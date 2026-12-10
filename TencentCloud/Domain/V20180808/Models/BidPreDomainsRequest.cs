@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BidPreDomainsRequest : AbstractModel
+    public class BidPreDomainsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务ID
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
         /// <summary>
         /// 价格
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public long? Price{ get; set; }
 
 

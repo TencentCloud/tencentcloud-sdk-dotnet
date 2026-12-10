@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomVariable : AbstractModel
+    public class CustomVariable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>变量名称。需填写完整前缀：user.zone.* 表示站点级自定义变量，user.rule.* 表示规则级自定义变量。前缀后的自定义部分仅支持大小写字母、数字和下划线。变量名称区分大小写，长度不能超过 50 个字符。变量创建成功后，名称不可修改。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>变量初始值。支持使用常量字符串、变量以及公式。长度不能超过 255 个字符。</p>
         /// </summary>
-        [JsonProperty("InitialValue")]
+        [Newtonsoft.Json.JsonProperty("InitialValue")]
         public string InitialValue{ get; set; }
 
         /// <summary>
         /// <p>变量描述。长度限制不超过 60 个字符。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

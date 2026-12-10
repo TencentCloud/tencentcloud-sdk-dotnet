@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPartnerAutoSignAuthUrlResponse : AbstractModel
+    public class ModifyPartnerAutoSignAuthUrlResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>授权链接，以短链形式返回，短链的有效期参考回参中的 ExpiredTime。</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>从客户小程序或者客户APP跳转至腾讯电子签小程序进行批量签署的跳转路径</p>
         /// </summary>
-        [JsonProperty("MiniAppPath")]
+        [Newtonsoft.Json.JsonProperty("MiniAppPath")]
         public string MiniAppPath{ get; set; }
 
         /// <summary>
         /// <p>链接过期时间以 Unix 时间戳格式表示，从生成链接时间起，往后7天有效期。过期后短链将失效，无法打开。</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

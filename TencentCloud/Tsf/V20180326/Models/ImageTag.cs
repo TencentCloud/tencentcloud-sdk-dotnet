@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageTag : AbstractModel
+    public class ImageTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库名
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// 版本名称
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 版本ID
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public string TagId{ get; set; }
 
         /// <summary>
         /// 镜像ID
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 大小
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public string Size{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 镜像制作者
         /// </summary>
-        [JsonProperty("Author")]
+        [Newtonsoft.Json.JsonProperty("Author")]
         public string Author{ get; set; }
 
         /// <summary>
         /// CPU架构
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string Architecture{ get; set; }
 
         /// <summary>
         /// Docker客户端版本
         /// </summary>
-        [JsonProperty("DockerVersion")]
+        [Newtonsoft.Json.JsonProperty("DockerVersion")]
         public string DockerVersion{ get; set; }
 
         /// <summary>
         /// 操作系统
         /// </summary>
-        [JsonProperty("Os")]
+        [Newtonsoft.Json.JsonProperty("Os")]
         public string Os{ get; set; }
 
         /// <summary>
         /// push时间
         /// </summary>
-        [JsonProperty("PushTime")]
+        [Newtonsoft.Json.JsonProperty("PushTime")]
         public string PushTime{ get; set; }
 
         /// <summary>
         /// 单位为字节
         /// </summary>
-        [JsonProperty("SizeByte")]
+        [Newtonsoft.Json.JsonProperty("SizeByte")]
         public long? SizeByte{ get; set; }
 
         /// <summary>
         /// TcrRepoInfo值
         /// </summary>
-        [JsonProperty("TcrRepoInfo")]
+        [Newtonsoft.Json.JsonProperty("TcrRepoInfo")]
         public TcrRepoInfo TcrRepoInfo{ get; set; }
 
 

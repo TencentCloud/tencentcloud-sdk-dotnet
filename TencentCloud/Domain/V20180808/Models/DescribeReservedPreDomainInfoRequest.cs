@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReservedPreDomainInfoRequest : AbstractModel
+    public class DescribeReservedPreDomainInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名,每次最多支持500条域名查询
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
         /// <summary>
         /// 状态，用于筛选，可不填写(1. 成功 2. 失败（失败Reason字段将会被赋值）3. 域名交割中 4. 域名交割完成 5. 预约 6. 竞价)
         /// </summary>
-        [JsonProperty("ReservedStatus")]
+        [Newtonsoft.Json.JsonProperty("ReservedStatus")]
         public long? ReservedStatus{ get; set; }
 
         /// <summary>
         /// 根据预约时间排序，仅支持："desc","asc"。
         /// </summary>
-        [JsonProperty("ReservedTimeSort")]
+        [Newtonsoft.Json.JsonProperty("ReservedTimeSort")]
         public string ReservedTimeSort{ get; set; }
 
         /// <summary>
         /// 条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

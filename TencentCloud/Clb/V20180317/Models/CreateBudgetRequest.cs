@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBudgetRequest : AbstractModel
+    public class CreateBudgetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>预算配置数组。</p><p>数组长度最大为3，最多可同时配置1d、7d、30d三个刷新周期，且每种刷新周期只能出现一次。BudgetResetAt不支持作为入参设置，系统会按配置的刷新周期自动维护刷新时间。</p>
         /// </summary>
-        [JsonProperty("BudgetConfigs")]
+        [Newtonsoft.Json.JsonProperty("BudgetConfigs")]
         public BudgetConfigInput[] BudgetConfigs{ get; set; }
 
         /// <summary>
         /// <p>Budget名称。</p><p>不传默认为 '-'。</p>
         /// </summary>
-        [JsonProperty("BudgetName")]
+        [Newtonsoft.Json.JsonProperty("BudgetName")]
         public string BudgetName{ get; set; }
 
         /// <summary>
         /// <p>Budget限速配置。</p>
         /// </summary>
-        [JsonProperty("RateLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("RateLimitConfig")]
         public RateLimitConfigForBudget RateLimitConfig{ get; set; }
 
         /// <summary>
         /// <p>创建Budget时同时关联的资源列表。</p><p>仅支持企业型模型路由实例和企业型实例下的Key。如果资源不存在或不可关联，创建请求失败；资源已关联其他Budget时将替换为新创建的Budget。</p>
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public BudgetResource[] Resources{ get; set; }
 
 

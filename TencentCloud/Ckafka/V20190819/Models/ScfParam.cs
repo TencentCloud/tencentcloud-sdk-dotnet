@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScfParam : AbstractModel
+    public class ScfParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SCF云函数函数名
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// SCF云函数命名空间, 默认为default
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// SCF云函数版本及别名, 默认为$DEFAULT
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// 每批最大发送消息数, 默认为1000
         /// </summary>
-        [JsonProperty("BatchSize")]
+        [Newtonsoft.Json.JsonProperty("BatchSize")]
         public long? BatchSize{ get; set; }
 
         /// <summary>
         /// SCF调用失败后重试次数, 默认为5
         /// </summary>
-        [JsonProperty("MaxRetries")]
+        [Newtonsoft.Json.JsonProperty("MaxRetries")]
         public long? MaxRetries{ get; set; }
 
 

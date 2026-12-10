@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckQueueNameRequest : AbstractModel
+    public class CheckQueueNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 队列名称
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// 分区编码，用于校验同分区下队列名称是否重复
         /// </summary>
-        [JsonProperty("PartitionCode")]
+        [Newtonsoft.Json.JsonProperty("PartitionCode")]
         public string PartitionCode{ get; set; }
 
 

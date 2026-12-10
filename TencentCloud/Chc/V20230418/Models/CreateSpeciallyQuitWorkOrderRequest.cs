@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSpeciallyQuitWorkOrderRequest : AbstractModel
+    public class CreateSpeciallyQuitWorkOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机房id
         /// </summary>
-        [JsonProperty("IdcId")]
+        [Newtonsoft.Json.JsonProperty("IdcId")]
         public ulong? IdcId{ get; set; }
 
         /// <summary>
         /// 设备类型：otherDevice。此接口只支持其他设备
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 交接方式 1.物流上门收货 2.客户上门自提
         /// </summary>
-        [JsonProperty("HandoverMethod")]
+        [Newtonsoft.Json.JsonProperty("HandoverMethod")]
         public string HandoverMethod{ get; set; }
 
         /// <summary>
         /// 物流上门收货必传
         /// </summary>
-        [JsonProperty("LogisticsReceipt")]
+        [Newtonsoft.Json.JsonProperty("LogisticsReceipt")]
         public LogisticsReceipt LogisticsReceipt{ get; set; }
 
         /// <summary>
         /// 客户上门自提必传
         /// </summary>
-        [JsonProperty("CustomerReceipt")]
+        [Newtonsoft.Json.JsonProperty("CustomerReceipt")]
         public CustomerReceipt CustomerReceipt{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 当设备类型为otherDevice，此参数必传
         /// </summary>
-        [JsonProperty("OtherDeviceList")]
+        [Newtonsoft.Json.JsonProperty("OtherDeviceList")]
         public OtherDevReceivingInfo[] OtherDeviceList{ get; set; }
 
 

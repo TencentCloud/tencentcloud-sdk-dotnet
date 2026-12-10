@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tds.V20220801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrustedIDResponse : AbstractModel
+    public class DescribeTrustedIDResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备匿名标识
         /// </summary>
-        [JsonProperty("Openid")]
+        [Newtonsoft.Json.JsonProperty("Openid")]
         public string Openid{ get; set; }
 
         /// <summary>
         /// App版本信息
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// 品牌
         /// </summary>
-        [JsonProperty("Brand")]
+        [Newtonsoft.Json.JsonProperty("Brand")]
         public string Brand{ get; set; }
 
         /// <summary>
         /// 客户端IP
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// 机型
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// 网络类型
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// 应用包名
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 平台（2-Android，3-iOS，4-H5，5-微信小程序）
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 系统版本
         /// </summary>
-        [JsonProperty("SystemVersion")]
+        [Newtonsoft.Json.JsonProperty("SystemVersion")]
         public string SystemVersion{ get; set; }
 
         /// <summary>
         /// SDK版本号
         /// </summary>
-        [JsonProperty("SdkBuildNo")]
+        [Newtonsoft.Json.JsonProperty("SdkBuildNo")]
         public string SdkBuildNo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

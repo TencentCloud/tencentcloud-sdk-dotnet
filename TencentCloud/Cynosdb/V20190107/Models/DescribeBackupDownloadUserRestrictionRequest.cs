@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupDownloadUserRestrictionRequest : AbstractModel
+    public class DescribeBackupDownloadUserRestrictionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 是否只查询用户级别下载限制，true-是，false-否
         /// </summary>
-        [JsonProperty("OnlyUserRestriction")]
+        [Newtonsoft.Json.JsonProperty("OnlyUserRestriction")]
         public bool? OnlyUserRestriction{ get; set; }
 
 

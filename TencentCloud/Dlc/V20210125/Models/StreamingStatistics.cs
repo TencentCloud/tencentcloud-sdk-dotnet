@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamingStatistics : AbstractModel
+    public class StreamingStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 数据接收器数
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public long? Receivers{ get; set; }
 
         /// <summary>
         /// 运行中的接收器数
         /// </summary>
-        [JsonProperty("NumActiveReceivers")]
+        [Newtonsoft.Json.JsonProperty("NumActiveReceivers")]
         public long? NumActiveReceivers{ get; set; }
 
         /// <summary>
         /// 不活跃的接收器数
         /// </summary>
-        [JsonProperty("NumInactiveReceivers")]
+        [Newtonsoft.Json.JsonProperty("NumInactiveReceivers")]
         public long? NumInactiveReceivers{ get; set; }
 
         /// <summary>
         /// 运行中的批数
         /// </summary>
-        [JsonProperty("NumActiveBatches")]
+        [Newtonsoft.Json.JsonProperty("NumActiveBatches")]
         public long? NumActiveBatches{ get; set; }
 
         /// <summary>
         /// 待处理的批数
         /// </summary>
-        [JsonProperty("NumRetainedCompletedBatches")]
+        [Newtonsoft.Json.JsonProperty("NumRetainedCompletedBatches")]
         public long? NumRetainedCompletedBatches{ get; set; }
 
         /// <summary>
         /// 已完成的批数
         /// </summary>
-        [JsonProperty("NumTotalCompletedBatches")]
+        [Newtonsoft.Json.JsonProperty("NumTotalCompletedBatches")]
         public long? NumTotalCompletedBatches{ get; set; }
 
         /// <summary>
         /// 平均输入速率
         /// </summary>
-        [JsonProperty("AverageInputRate")]
+        [Newtonsoft.Json.JsonProperty("AverageInputRate")]
         public float? AverageInputRate{ get; set; }
 
         /// <summary>
         /// 平均等待时长
         /// </summary>
-        [JsonProperty("AverageSchedulingDelay")]
+        [Newtonsoft.Json.JsonProperty("AverageSchedulingDelay")]
         public float? AverageSchedulingDelay{ get; set; }
 
         /// <summary>
         /// 平均处理时长
         /// </summary>
-        [JsonProperty("AverageProcessingTime")]
+        [Newtonsoft.Json.JsonProperty("AverageProcessingTime")]
         public float? AverageProcessingTime{ get; set; }
 
         /// <summary>
         /// 平均延时
         /// </summary>
-        [JsonProperty("AverageTotalDelay")]
+        [Newtonsoft.Json.JsonProperty("AverageTotalDelay")]
         public float? AverageTotalDelay{ get; set; }
 
 

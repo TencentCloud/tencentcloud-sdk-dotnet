@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendSignInnerVerifyCodeRequest : AbstractModel
+    public class SendSignInnerVerifyCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 手机号
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 验证码类型，取值(SIGN)
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
         /// <summary>
         /// 用户 id
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 模板 id
         /// </summary>
-        [JsonProperty("VerifyTemplateId")]
+        [Newtonsoft.Json.JsonProperty("VerifyTemplateId")]
         public string VerifyTemplateId{ get; set; }
 
         /// <summary>
         /// 签名
         /// </summary>
-        [JsonProperty("VerifySign")]
+        [Newtonsoft.Json.JsonProperty("VerifySign")]
         public string VerifySign{ get; set; }
 
         /// <summary>
         /// 流程(目录) id
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 三要素检测结果
         /// </summary>
-        [JsonProperty("CheckThreeElementResult")]
+        [Newtonsoft.Json.JsonProperty("CheckThreeElementResult")]
         public long? CheckThreeElementResult{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTrialLicenseRequest : AbstractModel
+    public class ModifyTrialLicenseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 授权ID
         /// </summary>
-        [JsonProperty("LicenseId")]
+        [Newtonsoft.Json.JsonProperty("LicenseId")]
         public string LicenseId{ get; set; }
 
 

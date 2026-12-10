@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VasInfoResourceDetail : AbstractModel
+    public class VasInfoResourceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 0 付费订单 1试用 2赠送
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// 购买量
         /// </summary>
-        [JsonProperty("InquireNum")]
+        [Newtonsoft.Json.JsonProperty("InquireNum")]
         public ulong? InquireNum{ get; set; }
 
 

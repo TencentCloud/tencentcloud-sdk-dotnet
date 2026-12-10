@@ -17,130 +17,128 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskLinkDsDTO : AbstractModel
+    public class TaskLinkDsDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TaskTo信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskTo")]
+        [Newtonsoft.Json.JsonProperty("TaskTo")]
         public string TaskTo{ get; set; }
 
         /// <summary>
         /// TaskFrom信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskFrom")]
+        [Newtonsoft.Json.JsonProperty("TaskFrom")]
         public string TaskFrom{ get; set; }
 
         /// <summary>
         /// LinkType信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LinkType")]
+        [Newtonsoft.Json.JsonProperty("LinkType")]
         public string LinkType{ get; set; }
 
         /// <summary>
         /// key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LinkKey")]
+        [Newtonsoft.Json.JsonProperty("LinkKey")]
         public string LinkKey{ get; set; }
 
         /// <summary>
         /// LinkId信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 责任人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InCharge")]
+        [Newtonsoft.Json.JsonProperty("InCharge")]
         public string InCharge{ get; set; }
 
         /// <summary>
         /// 父子任务之间的依赖关系
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LinkDependencyType")]
+        [Newtonsoft.Json.JsonProperty("LinkDependencyType")]
         public string LinkDependencyType{ get; set; }
 
         /// <summary>
         /// 父子任务之间依赖偏移量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 工作流id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 实体任务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RealFromTaskId")]
+        [Newtonsoft.Json.JsonProperty("RealFromTaskId")]
         public string RealFromTaskId{ get; set; }
 
         /// <summary>
         /// 实体任务名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RealFromTaskName")]
+        [Newtonsoft.Json.JsonProperty("RealFromTaskName")]
         public string RealFromTaskName{ get; set; }
 
         /// <summary>
         /// 实体任务所属工作流
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RealFromWorkflowId")]
+        [Newtonsoft.Json.JsonProperty("RealFromWorkflowId")]
         public string RealFromWorkflowId{ get; set; }
 
         /// <summary>
         /// 实体任务所属工作流名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RealFromWorkflowName")]
+        [Newtonsoft.Json.JsonProperty("RealFromWorkflowName")]
         public string RealFromWorkflowName{ get; set; }
 
         /// <summary>
         /// 实体任务所属项目id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RealProjectId")]
+        [Newtonsoft.Json.JsonProperty("RealProjectId")]
         public string RealProjectId{ get; set; }
 
         /// <summary>
         /// 实体任务所属项目标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RealProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("RealProjectIdent")]
         public string RealProjectIdent{ get; set; }
 
         /// <summary>
         /// 实体任务所属项目名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RealProjectName")]
+        [Newtonsoft.Json.JsonProperty("RealProjectName")]
         public string RealProjectName{ get; set; }
 
         /// <summary>
         /// 曲线类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurveType")]
+        [Newtonsoft.Json.JsonProperty("CurveType")]
         public string CurveType{ get; set; }
 
 

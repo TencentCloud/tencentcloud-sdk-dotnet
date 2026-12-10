@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SceneVideoReferenceImageInfo : AbstractModel
+    public class SceneVideoReferenceImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入的参考图Url，需外网可访问。</p>
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// <p>针对该参考图的Prompt描述，仅部分模型是支持。</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>参考类型。</p>
         /// </summary>
-        [JsonProperty("ReferenceType")]
+        [Newtonsoft.Json.JsonProperty("ReferenceType")]
         public string ReferenceType{ get; set; }
 
 

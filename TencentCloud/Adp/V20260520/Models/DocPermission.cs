@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocPermission : AbstractModel
+    public class DocPermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否可删除</p>
         /// </summary>
-        [JsonProperty("CanDelete")]
+        [Newtonsoft.Json.JsonProperty("CanDelete")]
         public bool? CanDelete{ get; set; }
 
         /// <summary>
         /// <p>是否可编辑</p>
         /// </summary>
-        [JsonProperty("CanEdit")]
+        [Newtonsoft.Json.JsonProperty("CanEdit")]
         public bool? CanEdit{ get; set; }
 
         /// <summary>
         /// <p>是否可重新生成</p>
         /// </summary>
-        [JsonProperty("CanRestart")]
+        [Newtonsoft.Json.JsonProperty("CanRestart")]
         public bool? CanRestart{ get; set; }
 
         /// <summary>
         /// <p>是否可重试</p>
         /// </summary>
-        [JsonProperty("CanRetry")]
+        [Newtonsoft.Json.JsonProperty("CanRetry")]
         public bool? CanRetry{ get; set; }
 
 

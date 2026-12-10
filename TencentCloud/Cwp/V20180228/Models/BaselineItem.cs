@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineItem : AbstractModel
+    public class BaselineItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项Id
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public long? ItemId{ get; set; }
 
         /// <summary>
         /// 项名称
         /// </summary>
-        [JsonProperty("ItemName")]
+        [Newtonsoft.Json.JsonProperty("ItemName")]
         public string ItemName{ get; set; }
 
         /// <summary>
         /// 检测项分类
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public long? CategoryId{ get; set; }
 
         /// <summary>
         /// 项描述
         /// </summary>
-        [JsonProperty("ItemDesc")]
+        [Newtonsoft.Json.JsonProperty("ItemDesc")]
         public string ItemDesc{ get; set; }
 
         /// <summary>
         /// 修复方法
         /// </summary>
-        [JsonProperty("FixMethod")]
+        [Newtonsoft.Json.JsonProperty("FixMethod")]
         public string FixMethod{ get; set; }
 
         /// <summary>
         /// 所属规则
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 检测结果描述
         /// </summary>
-        [JsonProperty("DetectResultDesc")]
+        [Newtonsoft.Json.JsonProperty("DetectResultDesc")]
         public string DetectResultDesc{ get; set; }
 
         /// <summary>
         /// 危险等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 检测状态：0 未通过，1：忽略，3：通过，5：检测中
         /// </summary>
-        [JsonProperty("DetectStatus")]
+        [Newtonsoft.Json.JsonProperty("DetectStatus")]
         public long? DetectStatus{ get; set; }
 
         /// <summary>
         /// 主机ID
         /// </summary>
-        [JsonProperty("HostId")]
+        [Newtonsoft.Json.JsonProperty("HostId")]
         public string HostId{ get; set; }
 
         /// <summary>
         /// 主机名
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 主机IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 外网IP
         /// </summary>
-        [JsonProperty("WanIp")]
+        [Newtonsoft.Json.JsonProperty("WanIp")]
         public string WanIp{ get; set; }
 
         /// <summary>
         /// 第一次出现时间
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// 最近出现时间
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
         /// <summary>
         /// 是否可以修复
         /// </summary>
-        [JsonProperty("CanBeFixed")]
+        [Newtonsoft.Json.JsonProperty("CanBeFixed")]
         public long? CanBeFixed{ get; set; }
 
         /// <summary>
         /// 主机安全uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 主机额外信息
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
 

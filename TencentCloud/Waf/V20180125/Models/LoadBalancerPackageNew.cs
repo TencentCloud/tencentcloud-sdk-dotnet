@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancerPackageNew : AbstractModel
+    public class LoadBalancerPackageNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听id
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 监听名
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// 负载均衡id
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 负载均衡名
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -87,37 +85,37 @@ namespace TencentCloud.Waf.V20180125.Models
         ///     "雅加达": "jkt"
         /// 与 ApRegion 表达同一含义、格式不同：本字段为地域缩写，ApRegion 为腾讯云标准 ap-xxx 格式
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 接入IP
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 接入端口
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public ulong? Vport{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// VPCID
         /// </summary>
-        [JsonProperty("NumericalVpcId")]
+        [Newtonsoft.Json.JsonProperty("NumericalVpcId")]
         public long? NumericalVpcId{ get; set; }
 
         /// <summary>
         /// CLB类型
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
         /// <summary>
@@ -171,37 +169,37 @@ namespace TencentCloud.Waf.V20180125.Models
         /// sa-saopaulo：圣保罗
         /// me-saudi-arabia：沙特阿拉伯
         /// </summary>
-        [JsonProperty("ApRegion")]
+        [Newtonsoft.Json.JsonProperty("ApRegion")]
         public string[] ApRegion{ get; set; }
 
         /// <summary>
         /// 负载均衡器的域名
         /// </summary>
-        [JsonProperty("LoadBalancerDomain")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerDomain")]
         public string LoadBalancerDomain{ get; set; }
 
         /// <summary>
         /// 监听器所属appid
         /// </summary>
-        [JsonProperty("MemberAppId")]
+        [Newtonsoft.Json.JsonProperty("MemberAppId")]
         public ulong? MemberAppId{ get; set; }
 
         /// <summary>
         /// 监听器自身所属uin
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public string MemberUin{ get; set; }
 
         /// <summary>
         /// 监听器被接入的waf账号
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// 集团账号昵称
         /// </summary>
-        [JsonProperty("MemberNickName")]
+        [Newtonsoft.Json.JsonProperty("MemberNickName")]
         public string MemberNickName{ get; set; }
 
 

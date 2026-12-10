@@ -17,75 +17,73 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeShiftStreamInfo : AbstractModel
+    public class TimeShiftStreamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推流域名所属组。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DomainGroup")]
+        [Newtonsoft.Json.JsonProperty("DomainGroup")]
         public string DomainGroup{ get; set; }
 
         /// <summary>
         /// 推流域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 推流路径。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// 流起始时间，Unix 时间戳。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 截止查询时流结束时间，Unix 时间戳。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 转码模板ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TransCodeId")]
+        [Newtonsoft.Json.JsonProperty("TransCodeId")]
         public ulong? TransCodeId{ get; set; }
 
         /// <summary>
         /// 流类型，取值0为原始流，1为水印流，2为转码流。
         /// </summary>
-        [JsonProperty("StreamType")]
+        [Newtonsoft.Json.JsonProperty("StreamType")]
         public long? StreamType{ get; set; }
 
         /// <summary>
         /// 时移数据存储时长，单位秒。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 时移自适应码率子流列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeShiftSubStreams")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftSubStreams")]
         public TimeShiftSubStream[] TimeShiftSubStreams{ get; set; }
 
 

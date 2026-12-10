@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tccatalog.V20241024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetWork : AbstractModel
+    public class NetWork : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc实例id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// vpc网段
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// 子网实例id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 子网网段
         /// </summary>
-        [JsonProperty("SubnetCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("SubnetCidrBlock")]
         public string SubnetCidrBlock{ get; set; }
 
         /// <summary>
         /// 服务clbip
         /// </summary>
-        [JsonProperty("ClbIp")]
+        [Newtonsoft.Json.JsonProperty("ClbIp")]
         public string ClbIp{ get; set; }
 
         /// <summary>
         /// 服务clbPort
         /// </summary>
-        [JsonProperty("ClbPort")]
+        [Newtonsoft.Json.JsonProperty("ClbPort")]
         public string ClbPort{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstancePasswordPolicyRequest : AbstractModel
+    public class ModifyInstancePasswordPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例 ID。请登录 <a href="https://console.cloud.tencent.com/redis">Redis 控制台</a>在实例列表复制实例 ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例的密码复杂度策略控制对象，包含密码长度及各类字符（字母/数字/特殊符号）最小数量的校验指标。</p>
         /// </summary>
-        [JsonProperty("PasswordPolicy")]
+        [Newtonsoft.Json.JsonProperty("PasswordPolicy")]
         public PasswordPolicy PasswordPolicy{ get; set; }
 
 

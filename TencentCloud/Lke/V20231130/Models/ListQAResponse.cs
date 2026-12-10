@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListQAResponse : AbstractModel
+    public class ListQAResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>问答数量</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// <p>待校验问答数量</p>
         /// </summary>
-        [JsonProperty("WaitVerifyTotal")]
+        [Newtonsoft.Json.JsonProperty("WaitVerifyTotal")]
         public string WaitVerifyTotal{ get; set; }
 
         /// <summary>
         /// <p>未采纳问答数量</p>
         /// </summary>
-        [JsonProperty("NotAcceptedTotal")]
+        [Newtonsoft.Json.JsonProperty("NotAcceptedTotal")]
         public string NotAcceptedTotal{ get; set; }
 
         /// <summary>
         /// <p>已采纳问答数量</p>
         /// </summary>
-        [JsonProperty("AcceptedTotal")]
+        [Newtonsoft.Json.JsonProperty("AcceptedTotal")]
         public string AcceptedTotal{ get; set; }
 
         /// <summary>
         /// <p>页码</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>问答详情</p>
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public ListQaItem[] List{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

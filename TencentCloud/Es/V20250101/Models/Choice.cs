@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Choice : AbstractModel
+    public class Choice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回的回复。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public OutputMessage Message{ get; set; }
 
 

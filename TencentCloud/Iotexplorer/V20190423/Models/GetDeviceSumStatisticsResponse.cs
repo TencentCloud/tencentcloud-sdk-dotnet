@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDeviceSumStatisticsResponse : AbstractModel
+    public class GetDeviceSumStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 激活设备总数
         /// </summary>
-        [JsonProperty("ActivationCount")]
+        [Newtonsoft.Json.JsonProperty("ActivationCount")]
         public long? ActivationCount{ get; set; }
 
         /// <summary>
         /// 在线设备总数
         /// </summary>
-        [JsonProperty("OnlineCount")]
+        [Newtonsoft.Json.JsonProperty("OnlineCount")]
         public long? OnlineCount{ get; set; }
 
         /// <summary>
         /// 前一天激活设备数
         /// </summary>
-        [JsonProperty("ActivationBeforeDay")]
+        [Newtonsoft.Json.JsonProperty("ActivationBeforeDay")]
         public long? ActivationBeforeDay{ get; set; }
 
         /// <summary>
         /// 前一天活跃设备数
         /// </summary>
-        [JsonProperty("ActiveBeforeDay")]
+        [Newtonsoft.Json.JsonProperty("ActiveBeforeDay")]
         public long? ActiveBeforeDay{ get; set; }
 
         /// <summary>
         /// 前一周激活设备数
         /// </summary>
-        [JsonProperty("ActivationWeekDayCount")]
+        [Newtonsoft.Json.JsonProperty("ActivationWeekDayCount")]
         public long? ActivationWeekDayCount{ get; set; }
 
         /// <summary>
         /// 前一周活跃设备数
         /// </summary>
-        [JsonProperty("ActiveWeekDayCount")]
+        [Newtonsoft.Json.JsonProperty("ActiveWeekDayCount")]
         public long? ActiveWeekDayCount{ get; set; }
 
         /// <summary>
         /// 上一周激活设备数
         /// </summary>
-        [JsonProperty("ActivationBeforeWeekDayCount")]
+        [Newtonsoft.Json.JsonProperty("ActivationBeforeWeekDayCount")]
         public long? ActivationBeforeWeekDayCount{ get; set; }
 
         /// <summary>
         /// 上一周活跃设备数
         /// </summary>
-        [JsonProperty("ActiveBeforeWeekDayCount")]
+        [Newtonsoft.Json.JsonProperty("ActiveBeforeWeekDayCount")]
         public long? ActiveBeforeWeekDayCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

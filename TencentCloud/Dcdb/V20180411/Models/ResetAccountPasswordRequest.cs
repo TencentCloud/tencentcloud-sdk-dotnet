@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetAccountPasswordRequest : AbstractModel
+    public class ResetAccountPasswordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，形如：dcdbt-ow728lmc。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 登录用户名。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 用户允许的访问 host，用户名+host唯一确定一个账号。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 新密码，由字母、数字或常见符号组成，不能包含分号、单引号和双引号，长度为6~32位。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 使用GetPublicKey返回的RSA2048公钥加密后的密码，加密算法是PKCS1v15
         /// </summary>
-        [JsonProperty("EncryptedPassword")]
+        [Newtonsoft.Json.JsonProperty("EncryptedPassword")]
         public string EncryptedPassword{ get; set; }
 
 

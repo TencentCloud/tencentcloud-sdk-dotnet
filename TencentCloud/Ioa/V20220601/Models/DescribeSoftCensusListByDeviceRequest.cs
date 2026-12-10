@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSoftCensusListByDeviceRequest : AbstractModel
+    public class DescribeSoftCensusListByDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 必填，终端分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// 管理域实例ID，用于CAM管理域权限分配。若企业未进行管理域的划分，可直接传入根域"1"，此时表示针对当前企业的全部设备和账号进行接口CRUD，具体CRUD的影响范围限制于相应接口的入参。
         /// </summary>
-        [JsonProperty("DomainInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DomainInstanceId")]
         public string DomainInstanceId{ get; set; }
 
         /// <summary>
         /// 系统类型（0: win，1：linux，2: mac，4：android，5：ios  ）；默认值0
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public long? OsType{ get; set; }
 
         /// <summary>
         /// 过滤条件、分页参数   <li>Name - String - 是否必填：否 - 操作符: eq,like,ilike  - 排序支持：否 - 备注：字段含义，终端名。</li> 	<li>UserName - String - 是否必填：否 - 操作符: eq,like,ilike  - 排序支持：否 - 备注：字段含义，终端用户名。</li> 	<li>IoaUserName - String - 是否必填：否 - 操作符: eq,like,ilike  - 排序支持：否 - 备注：字段含义，最近登录账号。</li> 	<li>Ip - String - 是否必填：否 - 操作符: eq,like,ilike  - 排序支持：否 - 备注：字段含义，IP地址。</li> 	<li>MacAddr - String - 是否必填：否 - 操作符: eq,like,ilike  - 排序支持：否 - 备注：字段含义，MAC地址。</li>
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public Condition Condition{ get; set; }
 
 

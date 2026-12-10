@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVcubeResourcesRequest : AbstractModel
+    public class DescribeVcubeResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查找那个平台的资源
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
 

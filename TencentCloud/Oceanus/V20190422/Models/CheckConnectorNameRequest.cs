@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckConnectorNameRequest : AbstractModel
+    public class CheckConnectorNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

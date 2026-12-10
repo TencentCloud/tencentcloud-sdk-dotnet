@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Index : AbstractModel
+    public class Index : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段键值类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 字段名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FieldNames")]
+        [Newtonsoft.Json.JsonProperty("FieldNames")]
         public string[] FieldNames{ get; set; }
 
         /// <summary>
         /// 字段键值类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexType")]
+        [Newtonsoft.Json.JsonProperty("IndexType")]
         public string IndexType{ get; set; }
 
 

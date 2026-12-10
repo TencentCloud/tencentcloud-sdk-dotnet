@@ -17,127 +17,125 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlanInfo : AbstractModel
+    public class PlanInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dex分离，0关闭，1开启
         /// </summary>
-        [JsonProperty("SetFile")]
+        [Newtonsoft.Json.JsonProperty("SetFile")]
         public string SetFile{ get; set; }
 
         /// <summary>
         /// apk大小优化，0关闭，1开启
         /// </summary>
-        [JsonProperty("ApkSizeOpt")]
+        [Newtonsoft.Json.JsonProperty("ApkSizeOpt")]
         public ulong? ApkSizeOpt{ get; set; }
 
         /// <summary>
         /// Dex加固，0关闭，1开启
         /// </summary>
-        [JsonProperty("Dex")]
+        [Newtonsoft.Json.JsonProperty("Dex")]
         public ulong? Dex{ get; set; }
 
         /// <summary>
         /// So加固，0关闭，1开启
         /// </summary>
-        [JsonProperty("So")]
+        [Newtonsoft.Json.JsonProperty("So")]
         public ulong? So{ get; set; }
 
         /// <summary>
         /// 数据收集，0关闭，1开启
         /// </summary>
-        [JsonProperty("Bugly")]
+        [Newtonsoft.Json.JsonProperty("Bugly")]
         public ulong? Bugly{ get; set; }
 
         /// <summary>
         /// 防止重打包，0关闭，1开启
         /// </summary>
-        [JsonProperty("AntiRepack")]
+        [Newtonsoft.Json.JsonProperty("AntiRepack")]
         public ulong? AntiRepack{ get; set; }
 
         /// <summary>
         /// 内存保护，0关闭，1开启
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public ulong? Db{ get; set; }
 
         /// <summary>
         /// So文件信息
         /// </summary>
-        [JsonProperty("SoInfo")]
+        [Newtonsoft.Json.JsonProperty("SoInfo")]
         public SoInfo SoInfo{ get; set; }
 
         /// <summary>
         /// vmp，0关闭，1开启
         /// </summary>
-        [JsonProperty("AntiVMP")]
+        [Newtonsoft.Json.JsonProperty("AntiVMP")]
         public ulong? AntiVMP{ get; set; }
 
         /// <summary>
         /// 保护so的强度，
         /// </summary>
-        [JsonProperty("SoType")]
+        [Newtonsoft.Json.JsonProperty("SoType")]
         public string[] SoType{ get; set; }
 
         /// <summary>
         /// 防日志泄漏，0关闭，1开启
         /// </summary>
-        [JsonProperty("AntiLogLeak")]
+        [Newtonsoft.Json.JsonProperty("AntiLogLeak")]
         public ulong? AntiLogLeak{ get; set; }
 
         /// <summary>
         /// 资源防篡改，0关闭，1开启
         /// </summary>
-        [JsonProperty("AntiAssets")]
+        [Newtonsoft.Json.JsonProperty("AntiAssets")]
         public ulong? AntiAssets{ get; set; }
 
         /// <summary>
         /// 防止截屏，0关闭，1开启
         /// </summary>
-        [JsonProperty("AntiScreenshot")]
+        [Newtonsoft.Json.JsonProperty("AntiScreenshot")]
         public ulong? AntiScreenshot{ get; set; }
 
         /// <summary>
         /// SSL证书防窃取，0关闭，1开启
         /// </summary>
-        [JsonProperty("AntiSSL")]
+        [Newtonsoft.Json.JsonProperty("AntiSSL")]
         public ulong? AntiSSL{ get; set; }
 
         /// <summary>
         /// Dex签名校验，0关闭，1开启
         /// </summary>
-        [JsonProperty("FileSign")]
+        [Newtonsoft.Json.JsonProperty("FileSign")]
         public string FileSign{ get; set; }
 
         /// <summary>
         /// root检测，0关闭，1开启
         /// </summary>
-        [JsonProperty("AntiRoot")]
+        [Newtonsoft.Json.JsonProperty("AntiRoot")]
         public string AntiRoot{ get; set; }
 
         /// <summary>
         /// Dex分离，0关闭，1开启
         /// </summary>
-        [JsonProperty("SeperateDex")]
+        [Newtonsoft.Json.JsonProperty("SeperateDex")]
         [System.Obsolete]
         public ulong? SeperateDex{ get; set; }
 
         /// <summary>
         /// Dex签名校验，0关闭，1开启
         /// </summary>
-        [JsonProperty("DexSig")]
+        [Newtonsoft.Json.JsonProperty("DexSig")]
         [System.Obsolete]
         public ulong? DexSig{ get; set; }
 
         /// <summary>
         /// root检测，0关闭，1开启
         /// </summary>
-        [JsonProperty("AntiQemuRoot")]
+        [Newtonsoft.Json.JsonProperty("AntiQemuRoot")]
         [System.Obsolete]
         public ulong? AntiQemuRoot{ get; set; }
 

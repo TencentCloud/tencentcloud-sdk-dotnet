@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBlindWatermarkTemplateRequest : AbstractModel
+    public class ModifyBlindWatermarkTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数字水印模板唯一标识。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// 数字水印模板名称，支持 中文、英文、数字、_、-和. 六种格式，长度限制：64 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 数字水印模板描述信息，长度限制：256 个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 数字水印文字内容，长度不超过64个字符，NAGRA水印类型的模板不支持修改文字内容。
         /// </summary>
-        [JsonProperty("TextContent")]
+        [Newtonsoft.Json.JsonProperty("TextContent")]
         public string TextContent{ get; set; }
 
         /// <summary>
         /// 数字水印强度。 default: 默认，高清画质和抗性平衡 stronger:画质清晰，抗性较强 strongest:画质一般，抗性最强
         /// </summary>
-        [JsonProperty("Strength")]
+        [Newtonsoft.Json.JsonProperty("Strength")]
         public string Strength{ get; set; }
 
 

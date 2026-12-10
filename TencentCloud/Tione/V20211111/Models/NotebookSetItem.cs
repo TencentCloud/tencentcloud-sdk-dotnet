@@ -17,237 +17,235 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotebookSetItem : AbstractModel
+    public class NotebookSetItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>notebook ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>notebook 名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>计费模式</p>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// <p>资源配置</p>
         /// </summary>
-        [JsonProperty("ResourceConf")]
+        [Newtonsoft.Json.JsonProperty("ResourceConf")]
         public ResourceConf ResourceConf{ get; set; }
 
         /// <summary>
         /// <p>预付费资源组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// <p>存储卷大小</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeSizeInGB")]
+        [Newtonsoft.Json.JsonProperty("VolumeSizeInGB")]
         public ulong? VolumeSizeInGB{ get; set; }
 
         /// <summary>
         /// <p>计费金额信息，eg：2.00元/小时 (for后付费)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BillingInfos")]
+        [Newtonsoft.Json.JsonProperty("BillingInfos")]
         public string[] BillingInfos{ get; set; }
 
         /// <summary>
         /// <p>标签配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>启动时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>运行时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuntimeInSeconds")]
+        [Newtonsoft.Json.JsonProperty("RuntimeInSeconds")]
         public ulong? RuntimeInSeconds{ get; set; }
 
         /// <summary>
         /// <p>计费状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChargeStatus")]
+        [Newtonsoft.Json.JsonProperty("ChargeStatus")]
         public string ChargeStatus{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>错误原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Pod名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// <p>后付费资源规格名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceTypeAlias")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeAlias")]
         public string InstanceTypeAlias{ get; set; }
 
         /// <summary>
         /// <p>预付费资源组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// <p>是否自动终止</p>
         /// </summary>
-        [JsonProperty("AutoStopping")]
+        [Newtonsoft.Json.JsonProperty("AutoStopping")]
         public bool? AutoStopping{ get; set; }
 
         /// <summary>
         /// <p>自动停止时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutomaticStopTime")]
+        [Newtonsoft.Json.JsonProperty("AutomaticStopTime")]
         public ulong? AutomaticStopTime{ get; set; }
 
         /// <summary>
         /// <p>存储的类型。取值包含：<br>    FREE:        预付费的免费存储<br>    CLOUD_PREMIUM： 高性能云硬盘<br>    CLOUD_SSD： SSD云硬盘<br>    CFS:     CFS存储，包含NFS和turbo</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeSourceType")]
+        [Newtonsoft.Json.JsonProperty("VolumeSourceType")]
         public string VolumeSourceType{ get; set; }
 
         /// <summary>
         /// <p>CFS存储的配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeSourceCFS")]
+        [Newtonsoft.Json.JsonProperty("VolumeSourceCFS")]
         public CFSConfig VolumeSourceCFS{ get; set; }
 
         /// <summary>
         /// <p>notebook 信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>notebook用户类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserTypes")]
+        [Newtonsoft.Json.JsonProperty("UserTypes")]
         public string[] UserTypes{ get; set; }
 
         /// <summary>
         /// <p>SSH配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SSHConfig")]
+        [Newtonsoft.Json.JsonProperty("SSHConfig")]
         public SSHConfig SSHConfig{ get; set; }
 
         /// <summary>
         /// <p>GooseFS存储配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeSourceGooseFS")]
+        [Newtonsoft.Json.JsonProperty("VolumeSourceGooseFS")]
         public GooseFS VolumeSourceGooseFS{ get; set; }
 
         /// <summary>
         /// <p>子用户ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// <p>子用户名称</p>
         /// </summary>
-        [JsonProperty("SubUinName")]
+        [Newtonsoft.Json.JsonProperty("SubUinName")]
         public string SubUinName{ get; set; }
 
         /// <summary>
         /// <p>AppId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>容器服务暴露端口配置</p>
         /// </summary>
-        [JsonProperty("ExposePortConfig")]
+        [Newtonsoft.Json.JsonProperty("ExposePortConfig")]
         public ExposePortConfig ExposePortConfig{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>操作者信息</p>
         /// </summary>
-        [JsonProperty("LatestOperatorInfo")]
+        [Newtonsoft.Json.JsonProperty("LatestOperatorInfo")]
         public OperatorInfo LatestOperatorInfo{ get; set; }
 
         /// <summary>
         /// <p>预付费专用资源组</p>
         /// </summary>
-        [JsonProperty("ResourceGroupInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupInstanceId")]
         public string ResourceGroupInstanceId{ get; set; }
 
 

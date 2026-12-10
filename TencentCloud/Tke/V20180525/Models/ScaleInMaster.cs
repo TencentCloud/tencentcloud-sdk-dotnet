@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleInMaster : AbstractModel
+    public class ScaleInMaster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 缩容的实例角色：MASTER,ETCD,MASTER_ETCD
         /// </summary>
-        [JsonProperty("NodeRole")]
+        [Newtonsoft.Json.JsonProperty("NodeRole")]
         public string NodeRole{ get; set; }
 
         /// <summary>
         /// 实例删除时的策略：terminate（销毁实例，仅支持按量计费云主机实例） retain （仅移除，保留实例）
         /// </summary>
-        [JsonProperty("InstanceDeleteMode")]
+        [Newtonsoft.Json.JsonProperty("InstanceDeleteMode")]
         public string InstanceDeleteMode{ get; set; }
 
 

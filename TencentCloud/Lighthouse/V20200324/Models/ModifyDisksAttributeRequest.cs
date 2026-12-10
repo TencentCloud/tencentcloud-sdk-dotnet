@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDisksAttributeRequest : AbstractModel
+    public class ModifyDisksAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘ID列表。每次批量请求云硬盘的上限为 100。可通过[DescribeDisks](https://cloud.tencent.com/document/product/1207/66093)接口返回值中的DiskId获取。
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
         /// 云硬盘名称。
         /// </summary>
-        [JsonProperty("DiskName")]
+        [Newtonsoft.Json.JsonProperty("DiskName")]
         public string DiskName{ get; set; }
 
 

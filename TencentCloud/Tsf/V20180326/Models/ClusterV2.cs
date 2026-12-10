@@ -17,274 +17,272 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterV2 : AbstractModel
+    public class ClusterV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterDesc")]
+        [Newtonsoft.Json.JsonProperty("ClusterDesc")]
         public string ClusterDesc{ get; set; }
 
         /// <summary>
         /// 集群类型，C表示容器集群，V表示虚拟机集群
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 集群所属私有网络ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 集群状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// 集群CIDR
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterCIDR")]
+        [Newtonsoft.Json.JsonProperty("ClusterCIDR")]
         public string ClusterCIDR{ get; set; }
 
         /// <summary>
         /// 集群总CPU，单位: 核
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterTotalCpu")]
+        [Newtonsoft.Json.JsonProperty("ClusterTotalCpu")]
         public float? ClusterTotalCpu{ get; set; }
 
         /// <summary>
         /// 集群总内存，单位: G
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterTotalMem")]
+        [Newtonsoft.Json.JsonProperty("ClusterTotalMem")]
         public float? ClusterTotalMem{ get; set; }
 
         /// <summary>
         /// 集群已使用CPU，单位: 核
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterUsedCpu")]
+        [Newtonsoft.Json.JsonProperty("ClusterUsedCpu")]
         public float? ClusterUsedCpu{ get; set; }
 
         /// <summary>
         /// 集群已使用内存，单位: G
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterUsedMem")]
+        [Newtonsoft.Json.JsonProperty("ClusterUsedMem")]
         public float? ClusterUsedMem{ get; set; }
 
         /// <summary>
         /// 集群机器实例数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// 集群运行中的机器实例数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("RunInstanceCount")]
         public long? RunInstanceCount{ get; set; }
 
         /// <summary>
         /// 集群正常状态的机器实例数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NormalInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("NormalInstanceCount")]
         public long? NormalInstanceCount{ get; set; }
 
         /// <summary>
         /// 删除标记：true：可以删除；false：不可删除
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeleteFlag")]
+        [Newtonsoft.Json.JsonProperty("DeleteFlag")]
         public bool? DeleteFlag{ get; set; }
 
         /// <summary>
         /// 创建时间，格式为​​YYYY-MM-DD HH:MM:SS
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间，格式为​​YYYY-MM-DD HH:MM:SS
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 集群所属TSF地域ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TsfRegionId")]
+        [Newtonsoft.Json.JsonProperty("TsfRegionId")]
         public string TsfRegionId{ get; set; }
 
         /// <summary>
         /// 集群所属TSF地域名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TsfRegionName")]
+        [Newtonsoft.Json.JsonProperty("TsfRegionName")]
         public string TsfRegionName{ get; set; }
 
         /// <summary>
         /// 集群所属TSF可用区ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TsfZoneId")]
+        [Newtonsoft.Json.JsonProperty("TsfZoneId")]
         public string TsfZoneId{ get; set; }
 
         /// <summary>
         /// 集群所属TSF可用区名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TsfZoneName")]
+        [Newtonsoft.Json.JsonProperty("TsfZoneName")]
         public string TsfZoneName{ get; set; }
 
         /// <summary>
         /// 集群不可删除的原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeleteFlagReason")]
+        [Newtonsoft.Json.JsonProperty("DeleteFlagReason")]
         public string DeleteFlagReason{ get; set; }
 
         /// <summary>
         /// 集群所属私有网络子网ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 集群剩余 cpu limit
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterLimitCpu")]
+        [Newtonsoft.Json.JsonProperty("ClusterLimitCpu")]
         public string ClusterLimitCpu{ get; set; }
 
         /// <summary>
         /// 集群剩余 memory limit
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterLimitMem")]
+        [Newtonsoft.Json.JsonProperty("ClusterLimitMem")]
         public string ClusterLimitMem{ get; set; }
 
         /// <summary>
         /// 运行服务实例数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunServiceInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("RunServiceInstanceCount")]
         public long? RunServiceInstanceCount{ get; set; }
 
         /// <summary>
         /// 给前端的按钮控制信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperationInfo")]
+        [Newtonsoft.Json.JsonProperty("OperationInfo")]
         public OperationInfo OperationInfo{ get; set; }
 
         /// <summary>
         /// 容器集群版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// 部署组总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupCount")]
+        [Newtonsoft.Json.JsonProperty("GroupCount")]
         public ulong? GroupCount{ get; set; }
 
         /// <summary>
         /// 运行中部署组数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunGroupCount")]
+        [Newtonsoft.Json.JsonProperty("RunGroupCount")]
         public ulong? RunGroupCount{ get; set; }
 
         /// <summary>
         /// 停止中部署组数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StopGroupCount")]
+        [Newtonsoft.Json.JsonProperty("StopGroupCount")]
         public ulong? StopGroupCount{ get; set; }
 
         /// <summary>
         /// 异常部署组数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AbnormalGroupCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalGroupCount")]
         public ulong? AbnormalGroupCount{ get; set; }
 
         /// <summary>
         /// 集群备注名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterRemarkName")]
+        [Newtonsoft.Json.JsonProperty("ClusterRemarkName")]
         public string ClusterRemarkName{ get; set; }
 
         /// <summary>
         /// api地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KuberneteApiServer")]
+        [Newtonsoft.Json.JsonProperty("KuberneteApiServer")]
         public string KuberneteApiServer{ get; set; }
 
         /// <summary>
         /// K 表示通过kubeconfig 导入, S 表示通过service account导入
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KuberneteNativeType")]
+        [Newtonsoft.Json.JsonProperty("KuberneteNativeType")]
         public string KuberneteNativeType{ get; set; }
 
         /// <summary>
         /// Kubernetes 密钥
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KuberneteNativeSecret")]
+        [Newtonsoft.Json.JsonProperty("KuberneteNativeSecret")]
         public string KuberneteNativeSecret{ get; set; }
 
         /// <summary>
         /// 是否开启cls日志功能
         /// </summary>
-        [JsonProperty("EnableLogCollection")]
+        [Newtonsoft.Json.JsonProperty("EnableLogCollection")]
         public bool? EnableLogCollection{ get; set; }
 
         /// <summary>
         /// 集群状态的原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

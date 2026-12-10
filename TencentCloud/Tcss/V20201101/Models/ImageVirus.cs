@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageVirus : AbstractModel
+    public class ImageVirus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// 分类
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 病毒名称
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string VirusName{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 解决方案
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// 文件类型
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 文件路径
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件md5
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// 大小
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// 首次发现时间
         /// </summary>
-        [JsonProperty("FirstScanTime")]
+        [Newtonsoft.Json.JsonProperty("FirstScanTime")]
         public string FirstScanTime{ get; set; }
 
         /// <summary>
         /// 最近扫描时间
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
 

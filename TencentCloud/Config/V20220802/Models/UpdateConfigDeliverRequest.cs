@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateConfigDeliverRequest : AbstractModel
+    public class UpdateConfigDeliverRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0 关闭  1 开启
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 投递服务名称
         /// </summary>
-        [JsonProperty("DeliverName")]
+        [Newtonsoft.Json.JsonProperty("DeliverName")]
         public string DeliverName{ get; set; }
 
         /// <summary>
@@ -42,25 +40,25 @@ namespace TencentCloud.Config.V20220802.Models
         /// CLS:
         /// qcs::cls:$region:$account:cls/topicId
         /// </summary>
-        [JsonProperty("TargetArn")]
+        [Newtonsoft.Json.JsonProperty("TargetArn")]
         public string TargetArn{ get; set; }
 
         /// <summary>
         /// clonfig_fix
         /// </summary>
-        [JsonProperty("DeliverPrefix")]
+        [Newtonsoft.Json.JsonProperty("DeliverPrefix")]
         public string DeliverPrefix{ get; set; }
 
         /// <summary>
         /// 投递类型
         /// </summary>
-        [JsonProperty("DeliverType")]
+        [Newtonsoft.Json.JsonProperty("DeliverType")]
         public string DeliverType{ get; set; }
 
         /// <summary>
         /// 1：配置变更 2： 资源列表 3：全选
         /// </summary>
-        [JsonProperty("DeliverContentType")]
+        [Newtonsoft.Json.JsonProperty("DeliverContentType")]
         public ulong? DeliverContentType{ get; set; }
 
 

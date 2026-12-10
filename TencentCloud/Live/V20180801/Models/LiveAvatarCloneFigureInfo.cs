@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveAvatarCloneFigureInfo : AbstractModel
+    public class LiveAvatarCloneFigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>克隆形象任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>场景模式</p><p>枚举值：</p><ul><li>PHOTO： 图生形象</li><li>GREEN_SCREEN： 绿幕形象</li><li>REAL_SHOT： 实景形象</li></ul>
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
         /// <p>形象名称</p>
         /// </summary>
-        [JsonProperty("FigureName")]
+        [Newtonsoft.Json.JsonProperty("FigureName")]
         public string FigureName{ get; set; }
 
         /// <summary>
         /// <p>性别：男或者女或者UNKNOWN</p>
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// <p>状态</p><p>枚举值：</p><ul><li>SUCCESS： 成功</li><li>FAILED： 失败</li><li>PROCESSING： 生成中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>进度条</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// <p>克隆好的形象在系统的key</p>
         /// </summary>
-        [JsonProperty("AvatarKey")]
+        [Newtonsoft.Json.JsonProperty("AvatarKey")]
         public string AvatarKey{ get; set; }
 
         /// <summary>
         /// <p>形象的图像</p>
         /// </summary>
-        [JsonProperty("FigureImg")]
+        [Newtonsoft.Json.JsonProperty("FigureImg")]
         public string FigureImg{ get; set; }
 
         /// <summary>
         /// <p>失败原因，成功时，该字段没值</p>
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
         /// <p>训练视频</p>
         /// </summary>
-        [JsonProperty("MaterialUrl")]
+        [Newtonsoft.Json.JsonProperty("MaterialUrl")]
         public string MaterialUrl{ get; set; }
 
         /// <summary>
         /// <p>该克隆音色创建的时间</p><p>参数格式：YYYY-MM-DD</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p><p>参数格式：YYYY-MM</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>是否有续期</p>
         /// </summary>
-        [JsonProperty("RenewStatus")]
+        [Newtonsoft.Json.JsonProperty("RenewStatus")]
         public string RenewStatus{ get; set; }
 
         /// <summary>
         /// <p>是否过期</p>
         /// </summary>
-        [JsonProperty("IsExpired")]
+        [Newtonsoft.Json.JsonProperty("IsExpired")]
         public bool? IsExpired{ get; set; }
 
         /// <summary>
         /// <p>有效期时间</p><p>参数格式：YYYY-MM</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>是否循环播放(实景克隆形象能使用)</p>
         /// </summary>
-        [JsonProperty("NeedPlayback")]
+        [Newtonsoft.Json.JsonProperty("NeedPlayback")]
         public ulong? NeedPlayback{ get; set; }
 
         /// <summary>
         /// <p>训练幅度，0：表示只有有头部动；1表示头部和手势都有训练</p><p>单位：1</p>
         /// </summary>
-        [JsonProperty("PhotoVersion")]
+        [Newtonsoft.Json.JsonProperty("PhotoVersion")]
         public ulong? PhotoVersion{ get; set; }
 
         /// <summary>
         /// <p>待确认视频</p>
         /// </summary>
-        [JsonProperty("ConfirmDemoUrls")]
+        [Newtonsoft.Json.JsonProperty("ConfirmDemoUrls")]
         public string ConfirmDemoUrls{ get; set; }
 
         /// <summary>
         /// <p>形象克隆完成时间</p><p>参数格式：YYYY-MM</p>
         /// </summary>
-        [JsonProperty("EstimatedCompleteTime")]
+        [Newtonsoft.Json.JsonProperty("EstimatedCompleteTime")]
         public string EstimatedCompleteTime{ get; set; }
 
 

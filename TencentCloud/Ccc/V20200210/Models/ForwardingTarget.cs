@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForwardingTarget : AbstractModel
+    public class ForwardingTarget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 呼转目标类型 1 座席 2 技能组 3 分机
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 呼转目标为座席的账号 Type 为 1 时填写
         /// </summary>
-        [JsonProperty("StaffUserId")]
+        [Newtonsoft.Json.JsonProperty("StaffUserId")]
         public string StaffUserId{ get; set; }
 
         /// <summary>
         /// 呼转目标为技能组的 ID，Type 为 2 时填写
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
         /// <summary>
         /// 呼转目标为分机的账号，Type 为 3 时填写
         /// </summary>
-        [JsonProperty("Extension")]
+        [Newtonsoft.Json.JsonProperty("Extension")]
         public string Extension{ get; set; }
 
 

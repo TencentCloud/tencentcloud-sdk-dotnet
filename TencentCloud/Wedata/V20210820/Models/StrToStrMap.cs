@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StrToStrMap : AbstractModel
+    public class StrToStrMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// k
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("K")]
+        [Newtonsoft.Json.JsonProperty("K")]
         public string K{ get; set; }
 
         /// <summary>
         /// v
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("V")]
+        [Newtonsoft.Json.JsonProperty("V")]
         public string V{ get; set; }
 
 

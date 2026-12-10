@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNoticeContentTmplRequest : AbstractModel
+    public class DescribeNoticeContentTmplRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页数
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 指定模板ID查询，查询参数都为空则默认查询账号下所有模板
         /// </summary>
-        [JsonProperty("TmplIDs")]
+        [Newtonsoft.Json.JsonProperty("TmplIDs")]
         public string[] TmplIDs{ get; set; }
 
         /// <summary>
         /// 指定模板名称查询，查询参数都为空则默认查询账号下所有模板
         /// </summary>
-        [JsonProperty("TmplName")]
+        [Newtonsoft.Json.JsonProperty("TmplName")]
         public string TmplName{ get; set; }
 
         /// <summary>
         /// 指定通知模板ID查询，查询参数都为空则默认查询账号下所有模板
         /// </summary>
-        [JsonProperty("NoticeID")]
+        [Newtonsoft.Json.JsonProperty("NoticeID")]
         public string NoticeID{ get; set; }
 
         /// <summary>
         /// 模板语言 en/zh 缺省不过滤
         /// </summary>
-        [JsonProperty("TmplLanguage")]
+        [Newtonsoft.Json.JsonProperty("TmplLanguage")]
         public string TmplLanguage{ get; set; }
 
         /// <summary>
         /// 监控类型
         /// </summary>
-        [JsonProperty("MonitorType")]
+        [Newtonsoft.Json.JsonProperty("MonitorType")]
         public string MonitorType{ get; set; }
 
 

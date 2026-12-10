@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimeWindowResponse : AbstractModel
+    public class DescribeTimeWindowResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 星期一的可维护时间列表。
         /// </summary>
-        [JsonProperty("Monday")]
+        [Newtonsoft.Json.JsonProperty("Monday")]
         public string[] Monday{ get; set; }
 
         /// <summary>
         /// 星期二的可维护时间列表。
         /// </summary>
-        [JsonProperty("Tuesday")]
+        [Newtonsoft.Json.JsonProperty("Tuesday")]
         public string[] Tuesday{ get; set; }
 
         /// <summary>
         /// 星期三的可维护时间列表。
         /// </summary>
-        [JsonProperty("Wednesday")]
+        [Newtonsoft.Json.JsonProperty("Wednesday")]
         public string[] Wednesday{ get; set; }
 
         /// <summary>
         /// 星期四的可维护时间列表。
         /// </summary>
-        [JsonProperty("Thursday")]
+        [Newtonsoft.Json.JsonProperty("Thursday")]
         public string[] Thursday{ get; set; }
 
         /// <summary>
         /// 星期五的可维护时间列表。
         /// </summary>
-        [JsonProperty("Friday")]
+        [Newtonsoft.Json.JsonProperty("Friday")]
         public string[] Friday{ get; set; }
 
         /// <summary>
         /// 星期六的可维护时间列表。
         /// </summary>
-        [JsonProperty("Saturday")]
+        [Newtonsoft.Json.JsonProperty("Saturday")]
         public string[] Saturday{ get; set; }
 
         /// <summary>
         /// 星期日的可维护时间列表。
         /// </summary>
-        [JsonProperty("Sunday")]
+        [Newtonsoft.Json.JsonProperty("Sunday")]
         public string[] Sunday{ get; set; }
 
         /// <summary>
         /// 最大数据延迟阈值
         /// </summary>
-        [JsonProperty("MaxDelayTime")]
+        [Newtonsoft.Json.JsonProperty("MaxDelayTime")]
         public ulong? MaxDelayTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

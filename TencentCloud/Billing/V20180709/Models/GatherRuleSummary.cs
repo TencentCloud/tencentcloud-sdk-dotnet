@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GatherRuleSummary : AbstractModel
+    public class GatherRuleSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分账规则表达式
         /// </summary>
-        [JsonProperty("RuleDetail")]
+        [Newtonsoft.Json.JsonProperty("RuleDetail")]
         public AllocationRuleExpression RuleDetail{ get; set; }
 
 

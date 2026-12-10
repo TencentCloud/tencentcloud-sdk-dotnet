@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Afc.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransportGeneralInterfaceRequest : AbstractModel
+    public class TransportGeneralInterfaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务入参
         /// </summary>
-        [JsonProperty("BusinessSecurityData")]
+        [Newtonsoft.Json.JsonProperty("BusinessSecurityData")]
         public TransportGeneralInterfaceInput BusinessSecurityData{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableOptimalSwitchingRequest : AbstractModel
+    public class EnableOptimalSwitchingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 针对该流 ID 启用择优调度。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0 - 禁用。
         /// 1 - 启用。
         /// </summary>
-        [JsonProperty("EnableSwitch")]
+        [Newtonsoft.Json.JsonProperty("EnableSwitch")]
         public long? EnableSwitch{ get; set; }
 
         /// <summary>
         /// 要启用自动择优的流所属的域名分组名称。
         /// </summary>
-        [JsonProperty("HostGroupName")]
+        [Newtonsoft.Json.JsonProperty("HostGroupName")]
         public string HostGroupName{ get; set; }
 
 

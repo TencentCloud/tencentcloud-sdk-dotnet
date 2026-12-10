@@ -17,208 +17,206 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDocResponse : AbstractModel
+    public class DescribeDocResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文档ID
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
         /// <summary>
         /// 文件名称
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件类型
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// cos路径
         /// </summary>
-        [JsonProperty("CosUrl")]
+        [Newtonsoft.Json.JsonProperty("CosUrl")]
         public string CosUrl{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 文档状态： 1-未生成 2-生成中 3-生成成功 4-生成失败 5-删除中 6-删除成功 7-审核中 8-审核失败 9-审核成功 10,12-导入完成  13-学习中 14-学习失败 15-更新中 16-更新失败 17-解析中 18-解析失败 19-导入失败 20-已过期 21-超量失效 22-超量失效恢复
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 文档状态描述
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 生成失败原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 答案中是否引用
         /// </summary>
-        [JsonProperty("IsRefer")]
+        [Newtonsoft.Json.JsonProperty("IsRefer")]
         public bool? IsRefer{ get; set; }
 
         /// <summary>
         /// 问答对数量
         /// </summary>
-        [JsonProperty("QaNum")]
+        [Newtonsoft.Json.JsonProperty("QaNum")]
         public long? QaNum{ get; set; }
 
         /// <summary>
         /// 是否删除
         /// </summary>
-        [JsonProperty("IsDeleted")]
+        [Newtonsoft.Json.JsonProperty("IsDeleted")]
         public bool? IsDeleted{ get; set; }
 
         /// <summary>
         /// 文档来源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
         /// <summary>
         /// 文档来源描述
         /// </summary>
-        [JsonProperty("SourceDesc")]
+        [Newtonsoft.Json.JsonProperty("SourceDesc")]
         public string SourceDesc{ get; set; }
 
         /// <summary>
         /// 是否允许重新生成
         /// </summary>
-        [JsonProperty("IsAllowRestart")]
+        [Newtonsoft.Json.JsonProperty("IsAllowRestart")]
         public bool? IsAllowRestart{ get; set; }
 
         /// <summary>
         /// qa是否已删除
         /// </summary>
-        [JsonProperty("IsDeletedQa")]
+        [Newtonsoft.Json.JsonProperty("IsDeletedQa")]
         public bool? IsDeletedQa{ get; set; }
 
         /// <summary>
         /// 问答是否生成中
         /// </summary>
-        [JsonProperty("IsCreatingQa")]
+        [Newtonsoft.Json.JsonProperty("IsCreatingQa")]
         public bool? IsCreatingQa{ get; set; }
 
         /// <summary>
         /// 是否允许删除
         /// </summary>
-        [JsonProperty("IsAllowDelete")]
+        [Newtonsoft.Json.JsonProperty("IsAllowDelete")]
         public bool? IsAllowDelete{ get; set; }
 
         /// <summary>
         /// 是否允许操作引用开关
         /// </summary>
-        [JsonProperty("IsAllowRefer")]
+        [Newtonsoft.Json.JsonProperty("IsAllowRefer")]
         public bool? IsAllowRefer{ get; set; }
 
         /// <summary>
         /// 是否生成过问答
         /// </summary>
-        [JsonProperty("IsCreatedQa")]
+        [Newtonsoft.Json.JsonProperty("IsCreatedQa")]
         public bool? IsCreatedQa{ get; set; }
 
         /// <summary>
         /// 文档字符量
         /// </summary>
-        [JsonProperty("DocCharSize")]
+        [Newtonsoft.Json.JsonProperty("DocCharSize")]
         public string DocCharSize{ get; set; }
 
         /// <summary>
         /// 是否允许编辑
         /// </summary>
-        [JsonProperty("IsAllowEdit")]
+        [Newtonsoft.Json.JsonProperty("IsAllowEdit")]
         public bool? IsAllowEdit{ get; set; }
 
         /// <summary>
         /// 标签适用范围 1：全部，2：按条件范围
         /// </summary>
-        [JsonProperty("AttrRange")]
+        [Newtonsoft.Json.JsonProperty("AttrRange")]
         public long? AttrRange{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("AttrLabels")]
+        [Newtonsoft.Json.JsonProperty("AttrLabels")]
         public AttrLabel[] AttrLabels{ get; set; }
 
         /// <summary>
         /// 分类ID
         /// </summary>
-        [JsonProperty("CateBizId")]
+        [Newtonsoft.Json.JsonProperty("CateBizId")]
         public string CateBizId{ get; set; }
 
         /// <summary>
         /// 文档是否停用，false:未停用，true:已停用
         /// </summary>
-        [JsonProperty("IsDisabled")]
+        [Newtonsoft.Json.JsonProperty("IsDisabled")]
         public bool? IsDisabled{ get; set; }
 
         /// <summary>
         /// 是否支持下载
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsDownload")]
+        [Newtonsoft.Json.JsonProperty("IsDownload")]
         public bool? IsDownload{ get; set; }
 
         /// <summary>
         /// 自定义切分规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SplitRule")]
+        [Newtonsoft.Json.JsonProperty("SplitRule")]
         public string SplitRule{ get; set; }
 
         /// <summary>
         /// 文档更新频率
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatePeriodInfo")]
+        [Newtonsoft.Json.JsonProperty("UpdatePeriodInfo")]
         public UpdatePeriodInfo UpdatePeriodInfo{ get; set; }
 
         /// <summary>
         /// 从根节点开始的路径分类ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CateBizIdPath")]
+        [Newtonsoft.Json.JsonProperty("CateBizIdPath")]
         public string[] CateBizIdPath{ get; set; }
 
         /// <summary>
         /// 从根节点开始的路径分类名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CateNamePath")]
+        [Newtonsoft.Json.JsonProperty("CateNamePath")]
         public string[] CateNamePath{ get; set; }
 
         /// <summary>
         /// 文档生效域: 1-不生效；2-仅开发域生效；3-仅发布域生效；4-开发域和发布域均生效
         /// </summary>
-        [JsonProperty("EnableScope")]
+        [Newtonsoft.Json.JsonProperty("EnableScope")]
         public long? EnableScope{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

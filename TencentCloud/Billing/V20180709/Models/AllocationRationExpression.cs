@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationRationExpression : AbstractModel
+    public class AllocationRationExpression : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公摊规则所属分账单元ID
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public ulong? NodeId{ get; set; }
 
         /// <summary>
         /// 分账单元所占公摊比例，按占比分摊传0
         /// </summary>
-        [JsonProperty("Ratio")]
+        [Newtonsoft.Json.JsonProperty("Ratio")]
         public float? Ratio{ get; set; }
 
 

@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixRecommendItem : AbstractModel
+    public class VulFixRecommendItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public long? VulId{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// CVE编号
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// 是否为当前待修复的漏洞。
         /// true 时前端展示「当前漏洞」标签，且该行不可取消勾选
         /// </summary>
-        [JsonProperty("IsCurrent")]
+        [Newtonsoft.Json.JsonProperty("IsCurrent")]
         public bool? IsCurrent{ get; set; }
 
         /// <summary>
         /// 影响主机数，已与请求参数 InstanceIds 取交集
         /// </summary>
-        [JsonProperty("AffectedHostCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedHostCount")]
         public long? AffectedHostCount{ get; set; }
 
         /// <summary>
         /// 影响组件数，已限制在当前漏洞的组件范围内
         /// </summary>
-        [JsonProperty("AffectedComponentCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedComponentCount")]
         public long? AffectedComponentCount{ get; set; }
 
         /// <summary>
         /// 影响主机实例ID列表，已与请求参数 InstanceIds 取交集，调用 CreateVulFixTask 时可直接作为该漏洞的修复资产范围
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 影响组件名称列表，已限制在当前漏洞的组件范围内
         /// </summary>
-        [JsonProperty("Components")]
+        [Newtonsoft.Json.JsonProperty("Components")]
         public string[] Components{ get; set; }
 
         /// <summary>
         /// 修复后是否需要重启系统
         /// </summary>
-        [JsonProperty("NeedReboot")]
+        [Newtonsoft.Json.JsonProperty("NeedReboot")]
         public bool? NeedReboot{ get; set; }
 
 

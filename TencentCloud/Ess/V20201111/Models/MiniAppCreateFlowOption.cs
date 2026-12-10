@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MiniAppCreateFlowOption : AbstractModel
+    public class MiniAppCreateFlowOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 到期提醒日（linux时间戳） 精确到天
         /// </summary>
-        [JsonProperty("RemindedOn")]
+        [Newtonsoft.Json.JsonProperty("RemindedOn")]
         public long? RemindedOn{ get; set; }
 
         /// <summary>
         /// 是否需要发起前进行审批
         /// </summary>
-        [JsonProperty("NeedCreateReview")]
+        [Newtonsoft.Json.JsonProperty("NeedCreateReview")]
         public bool? NeedCreateReview{ get; set; }
 
         /// <summary>
         /// 在短信通知、填写、签署流程中，若标题、按钮、合同详情等地方存在“合同”字样时，可根据此配置指定文案，可选文案如下：  <ul><li> <b>0</b> :合同（默认值）</li> <li> <b>1</b> :文件</li> <li> <b>2</b> :协议</li><li> <b>3</b> :文书</li></ul>效果如下:![FlowDisplayType](https://qcloudimg.tencent-cloud.cn/raw/e4a2c4d638717cc901d3dbd5137c9bbc.png)
         /// </summary>
-        [JsonProperty("FlowDisplayType")]
+        [Newtonsoft.Json.JsonProperty("FlowDisplayType")]
         public long? FlowDisplayType{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 效果如下:![ForbidEditFlow](https://qcloudimg.tencent-cloud.cn/raw/2440eca624f2f6730fecbf69daad0533.jpg)
         /// </summary>
-        [JsonProperty("ForbidEditFlow")]
+        [Newtonsoft.Json.JsonProperty("ForbidEditFlow")]
         public bool? ForbidEditFlow{ get; set; }
 
 

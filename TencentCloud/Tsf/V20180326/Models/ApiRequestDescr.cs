@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiRequestDescr : AbstractModel
+    public class ApiRequestDescr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 参数类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 参数位置
         /// </summary>
-        [JsonProperty("In")]
+        [Newtonsoft.Json.JsonProperty("In")]
         public string In{ get; set; }
 
         /// <summary>
         /// 参数描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 参数是否必须
         /// </summary>
-        [JsonProperty("Required")]
+        [Newtonsoft.Json.JsonProperty("Required")]
         public bool? Required{ get; set; }
 
         /// <summary>
         /// 参数的默认值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
 

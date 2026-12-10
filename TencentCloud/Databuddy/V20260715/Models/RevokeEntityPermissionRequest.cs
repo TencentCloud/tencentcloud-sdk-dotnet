@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RevokeEntityPermissionRequest : AbstractModel
+    public class RevokeEntityPermissionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>回收列表，最多100条</p>
         /// </summary>
-        [JsonProperty("Grants")]
+        [Newtonsoft.Json.JsonProperty("Grants")]
         public PermissionGrantItem[] Grants{ get; set; }
 
 

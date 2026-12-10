@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyK8sApiAbnormalRuleInfoRequest : AbstractModel
+    public class ModifyK8sApiAbnormalRuleInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则详情
         /// </summary>
-        [JsonProperty("RuleInfo")]
+        [Newtonsoft.Json.JsonProperty("RuleInfo")]
         public K8sApiAbnormalRuleInfo RuleInfo{ get; set; }
 
 

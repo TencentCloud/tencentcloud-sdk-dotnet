@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPAComplianceGroupsRequest : AbstractModel
+    public class DescribeDSPAComplianceGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 合规组ID
         /// </summary>
-        [JsonProperty("ComplianceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceGroupId")]
         public long? ComplianceGroupId{ get; set; }
 
         /// <summary>
         /// 合规组名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 偏移量，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回结果集数量，默认值是10000，最大值为10000，根据该资源的个数限制条件，该资源的个数不会超过10000，所以如果不输入该字段，默认获取全量数据
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 合规组类型可选值：0 默认合规组, 1 系统合规组, 2 自定义合规组
         /// </summary>
-        [JsonProperty("ComplianceGroupTypeList")]
+        [Newtonsoft.Json.JsonProperty("ComplianceGroupTypeList")]
         public long?[] ComplianceGroupTypeList{ get; set; }
 
         /// <summary>
         /// 是否仅显示已开启模板
         /// </summary>
-        [JsonProperty("IsFilterCloseComplianceGroup")]
+        [Newtonsoft.Json.JsonProperty("IsFilterCloseComplianceGroup")]
         public bool? IsFilterCloseComplianceGroup{ get; set; }
 
 

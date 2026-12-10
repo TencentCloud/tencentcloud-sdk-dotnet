@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBlueprintRequest : AbstractModel
+    public class CreateBlueprintRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像名称。最大长度60。
         /// </summary>
-        [JsonProperty("BlueprintName")]
+        [Newtonsoft.Json.JsonProperty("BlueprintName")]
         public string BlueprintName{ get; set; }
 
         /// <summary>
         /// 镜像描述。最大长度60。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 需要制作镜像的实例ID。可通过 [DescribeInstances](https://cloud.tencent.com/document/api/1207/47573) 接口返回值中的 InstanceId 获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -50,13 +48,13 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 默认取值：True
         /// 开机状态制作镜像，可能导致部分数据未备份，影响数据安全。
         /// </summary>
-        [JsonProperty("ForcePowerOff")]
+        [Newtonsoft.Json.JsonProperty("ForcePowerOff")]
         public bool? ForcePowerOff{ get; set; }
 
         /// <summary>
         /// 标签键和标签值。 如果指定多个标签，则会为指定资源同时创建并绑定该多个标签。 同一个资源上的同一个标签键只能对应一个标签值。如果您尝试添加已有标签键，则对应的标签值会更新为新值。 如果标签不存在会为您自动创建标签。 数组最多支持10个元素。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataMaskLabelInfo : AbstractModel
+    public class DataMaskLabelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 敏感标签 ID，对应 catalog-manager meta_biz_label.id
         /// </summary>
-        [JsonProperty("LabelId")]
+        [Newtonsoft.Json.JsonProperty("LabelId")]
         public string LabelId{ get; set; }
 
         /// <summary>
         /// 敏感标签名称，对应 catalog-manager meta_biz_label.name
         /// </summary>
-        [JsonProperty("LabelName")]
+        [Newtonsoft.Json.JsonProperty("LabelName")]
         public string LabelName{ get; set; }
 
         /// <summary>
         /// 标签类型，固定值 4（DESENSITIZATION_LABEL 脱敏标签）。参考 enum LabelType：1=业务标签、2=技术标签、3=分类标签、4=脱敏标签
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
 

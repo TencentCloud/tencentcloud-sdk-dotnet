@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetGroupDetailResponse : AbstractModel
+    public class GetGroupDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分组基本信息</p>
         /// </summary>
-        [JsonProperty("GroupInfo")]
+        [Newtonsoft.Json.JsonProperty("GroupInfo")]
         public GroupInfo GroupInfo{ get; set; }
 
         /// <summary>
         /// <p>分组中设备列表</p>
         /// </summary>
-        [JsonProperty("DeviceInfos")]
+        [Newtonsoft.Json.JsonProperty("DeviceInfos")]
         public DeviceBaseInfo[] DeviceInfos{ get; set; }
 
         /// <summary>
         /// <p>设备总记录条数</p>
         /// </summary>
-        [JsonProperty("Length")]
+        [Newtonsoft.Json.JsonProperty("Length")]
         public long? Length{ get; set; }
 
         /// <summary>
         /// <p>总页数</p>
         /// </summary>
-        [JsonProperty("TotalPage")]
+        [Newtonsoft.Json.JsonProperty("TotalPage")]
         public long? TotalPage{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

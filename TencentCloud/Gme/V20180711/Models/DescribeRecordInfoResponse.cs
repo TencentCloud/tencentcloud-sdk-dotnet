@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordInfoResponse : AbstractModel
+    public class DescribeRecordInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录制信息。
         /// </summary>
-        [JsonProperty("RecordInfo")]
+        [Newtonsoft.Json.JsonProperty("RecordInfo")]
         public RecordInfo[] RecordInfo{ get; set; }
 
         /// <summary>
         /// 录制类型：1代表单流 2代表混流 3代表单流和混流。
         /// </summary>
-        [JsonProperty("RecordMode")]
+        [Newtonsoft.Json.JsonProperty("RecordMode")]
         public ulong? RecordMode{ get; set; }
 
         /// <summary>
         /// 房间ID。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

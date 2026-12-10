@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedisGlobalKeyInfo : AbstractModel
+    public class RedisGlobalKeyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 占用内存大小，单位Byte。
         /// </summary>
-        [JsonProperty("Capacity")]
+        [Newtonsoft.Json.JsonProperty("Capacity")]
         public long? Capacity{ get; set; }
 
         /// <summary>
         /// Key个数。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 剩余过期时间范围的结束时间，当小于0时，代表已过期时间，单位：小时。当RangeMin与RangeMax同时为空时，代表未设置过期时间。当RangeMax为空时，代表剩余过期时间大于等于RangeMin小时。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RangeMax")]
+        [Newtonsoft.Json.JsonProperty("RangeMax")]
         public long? RangeMax{ get; set; }
 
         /// <summary>
         /// 剩余过期时间范围的起始时间，当小于0时，代表已过期时间，单位：小时。当RangeMin与RangeMax同时为空时，代表未设置过期时间。当RangeMin为空时，代表已过期。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RangeMin")]
+        [Newtonsoft.Json.JsonProperty("RangeMin")]
         public long? RangeMin{ get; set; }
 
 

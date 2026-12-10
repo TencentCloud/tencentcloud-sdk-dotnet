@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulBriefInfo : AbstractModel
+    public class VulBriefInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞 ID（vul_vuls.id）
         /// </summary>
-        [JsonProperty("VulID")]
+        [Newtonsoft.Json.JsonProperty("VulID")]
         public ulong? VulID{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// CVE 编号
         /// 参数格式：形如 CVE-2018-5377
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
         /// VPR 风险标签列表
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public VPRLabel[] Label{ get; set; }
 
         /// <summary>
         /// CVSS 评分
         /// 取值范围：[0.0, 10.0]
         /// </summary>
-        [JsonProperty("CvssScore")]
+        [Newtonsoft.Json.JsonProperty("CvssScore")]
         public float? CvssScore{ get; set; }
 
         /// <summary>
@@ -66,14 +64,14 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HIGH：高危
         /// CRITICAL：严重
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 漏洞披露时间
         /// 参数格式：YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
 

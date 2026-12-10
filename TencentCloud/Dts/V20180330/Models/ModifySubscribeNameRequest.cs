@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySubscribeNameRequest : AbstractModel
+    public class ModifySubscribeNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据订阅实例的ID
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
         /// <summary>
         /// 数据订阅实例的名称，长度限制为[1,60]
         /// </summary>
-        [JsonProperty("SubscribeName")]
+        [Newtonsoft.Json.JsonProperty("SubscribeName")]
         public string SubscribeName{ get; set; }
 
 

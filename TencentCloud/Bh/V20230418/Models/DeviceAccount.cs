@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceAccount : AbstractModel
+    public class DeviceAccount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 主机ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public ulong? DeviceId{ get; set; }
 
         /// <summary>
         /// 账号名
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// true-已托管密码，false-未托管密码
         /// </summary>
-        [JsonProperty("BoundPassword")]
+        [Newtonsoft.Json.JsonProperty("BoundPassword")]
         public bool? BoundPassword{ get; set; }
 
         /// <summary>
         /// true-已托管私钥，false-未托管私钥
         /// </summary>
-        [JsonProperty("BoundPrivateKey")]
+        [Newtonsoft.Json.JsonProperty("BoundPrivateKey")]
         public bool? BoundPrivateKey{ get; set; }
 
         /// <summary>
         /// 是否托管凭证, true-托管，false-未托管
         /// </summary>
-        [JsonProperty("BoundKubeconfig")]
+        [Newtonsoft.Json.JsonProperty("BoundKubeconfig")]
         public bool? BoundKubeconfig{ get; set; }
 
         /// <summary>
         /// 是否为k8s资产管理账号	
         /// </summary>
-        [JsonProperty("IsK8SManageAccount")]
+        [Newtonsoft.Json.JsonProperty("IsK8SManageAccount")]
         public bool? IsK8SManageAccount{ get; set; }
 
 

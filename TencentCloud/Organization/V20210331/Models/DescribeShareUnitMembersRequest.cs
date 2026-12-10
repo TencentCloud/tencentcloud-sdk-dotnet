@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeShareUnitMembersRequest : AbstractModel
+    public class DescribeShareUnitMembersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享单元ID。
         /// </summary>
-        [JsonProperty("UnitId")]
+        [Newtonsoft.Json.JsonProperty("UnitId")]
         public string UnitId{ get; set; }
 
         /// <summary>
         /// 共享单元地域。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 偏移量。取值是limit的整数倍，默认值 : 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 限制数目。取值范围：1~50。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 搜索关键字。支持成员Uin搜索。
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
 

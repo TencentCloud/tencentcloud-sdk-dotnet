@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrgNodeRequest : AbstractModel
+    public class CreateOrgNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机构节点名称，长度限制：64个字符。
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 父机构节点ID，如果为空则默认创建在机构根节点下。
         /// </summary>
-        [JsonProperty("ParentOrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("ParentOrgNodeId")]
         public string ParentOrgNodeId{ get; set; }
 
         /// <summary>
         /// 机构节点描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 机构代码。如果为空，则默认生成机构代码。如果为非空，则校验机构代码的唯一性。
         /// </summary>
-        [JsonProperty("CustomizedOrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("CustomizedOrgNodeId")]
         public string CustomizedOrgNodeId{ get; set; }
 
 

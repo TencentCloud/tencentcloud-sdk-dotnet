@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentTransferMoneyRequest : AbstractModel
+    public class AgentTransferMoneyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户账号ID
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public string ClientUin{ get; set; }
 
         /// <summary>
         /// 转账金额，单位分
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public ulong? Amount{ get; set; }
 
 

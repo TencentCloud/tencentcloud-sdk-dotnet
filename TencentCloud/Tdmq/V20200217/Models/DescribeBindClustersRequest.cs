@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBindClustersRequest : AbstractModel
+    public class DescribeBindClustersRequest : TencentCloud.Common.AbstractModel
     {
         
 

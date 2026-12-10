@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTriggerTaskBaseAttribute : AbstractModel
+    public class CreateTriggerTaskBaseAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
@@ -47,25 +45,25 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// * 139:DLC Spark Streaming
         /// * 140:Run Workflow
         /// </summary>
-        [JsonProperty("TaskTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeId")]
         public string TaskTypeId{ get; set; }
 
         /// <summary>
         /// 工作流ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 任务负责人ID，默认为当前用户
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// 任务描述
         /// </summary>
-        [JsonProperty("TaskDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskDescription")]
         public string TaskDescription{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - 路径上不要填写任务节点类型；例如，在 一个名为 wf01 的工作流，“通用” 分类下，现在想要在这个分类下的 tf_01 文件夹下，新建一个 shell 任务；则 填写 /tf_01 即可；
         /// - 如果 tf_01 文件夹不存在，则需要先创建这个文件夹（使用 CreateTaskFolder 接口）才能操作成功；
         /// </summary>
-        [JsonProperty("TaskFolderPath")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderPath")]
         public string TaskFolderPath{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApiListVersionTwoRequest : AbstractModel
+    public class DescribeApiListVersionTwoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 页面索引，第几页
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
         /// <summary>
         /// 页面大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 过滤条件
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ApiDataFilter[] Filters{ get; set; }
 
         /// <summary>
         /// 排序方法，1 升序，-1 降序
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string[] Sort{ get; set; }
 
         /// <summary>
         /// 是否进行总数查询
         /// </summary>
-        [JsonProperty("NeedTotalCount")]
+        [Newtonsoft.Json.JsonProperty("NeedTotalCount")]
         public bool? NeedTotalCount{ get; set; }
 
         /// <summary>
         /// 查询开始时间
         /// </summary>
-        [JsonProperty("StartTs")]
+        [Newtonsoft.Json.JsonProperty("StartTs")]
         public long? StartTs{ get; set; }
 
         /// <summary>
         /// 查询结束时间
         /// </summary>
-        [JsonProperty("EndTs")]
+        [Newtonsoft.Json.JsonProperty("EndTs")]
         public long? EndTs{ get; set; }
 
 

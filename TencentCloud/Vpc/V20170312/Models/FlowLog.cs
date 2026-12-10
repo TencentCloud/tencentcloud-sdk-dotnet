@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowLog : AbstractModel
+    public class FlowLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络唯一ID。可通过[DescribeVpcs](https://cloud.tencent.com/document/product/215/15778)接口获取。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 流日志唯一ID。
         /// </summary>
-        [JsonProperty("FlowLogId")]
+        [Newtonsoft.Json.JsonProperty("FlowLogId")]
         public string FlowLogId{ get; set; }
 
         /// <summary>
         /// 流日志实例名字。
         /// </summary>
-        [JsonProperty("FlowLogName")]
+        [Newtonsoft.Json.JsonProperty("FlowLogName")]
         public string FlowLogName{ get; set; }
 
         /// <summary>
         /// 流日志所属资源类型：VPC(私有网络)，SUBNET（子网），NETWORKINTERFACE（网卡），CCN（云联网），NAT（网络地址转换），DCG（专线网关）。
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 资源唯一ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 流日志采集类型，ACCEPT（允许），REJECT（拒绝），ALL（全部）。
         /// </summary>
-        [JsonProperty("TrafficType")]
+        [Newtonsoft.Json.JsonProperty("TrafficType")]
         public string TrafficType{ get; set; }
 
         /// <summary>
         /// 流日志存储ID。
         /// </summary>
-        [JsonProperty("CloudLogId")]
+        [Newtonsoft.Json.JsonProperty("CloudLogId")]
         public string CloudLogId{ get; set; }
 
         /// <summary>
         /// 流日志存储ID状态。SUCCESS（成功），DELETED（删除）。
         /// </summary>
-        [JsonProperty("CloudLogState")]
+        [Newtonsoft.Json.JsonProperty("CloudLogState")]
         public string CloudLogState{ get; set; }
 
         /// <summary>
         /// 流日志描述信息。
         /// </summary>
-        [JsonProperty("FlowLogDescription")]
+        [Newtonsoft.Json.JsonProperty("FlowLogDescription")]
         public string FlowLogDescription{ get; set; }
 
         /// <summary>
         /// 流日志创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 标签列表，例如：[{"Key": "city", "Value": "shanghai"}]。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// 是否启用，true-启用，false-停用。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// 消费端类型：cls、ckafka。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// 消费端信息，当消费端类型为ckafka时返回。
         /// </summary>
-        [JsonProperty("FlowLogStorage")]
+        [Newtonsoft.Json.JsonProperty("FlowLogStorage")]
         public FlowLogStorage FlowLogStorage{ get; set; }
 
         /// <summary>
         /// 流日志存储ID对应的地域信息。
         /// </summary>
-        [JsonProperty("CloudLogRegion")]
+        [Newtonsoft.Json.JsonProperty("CloudLogRegion")]
         public string CloudLogRegion{ get; set; }
 
         /// <summary>
         /// 流日志采集周期，只支持CCN类型流日志。取值范围（单位s）：60， 300， 600。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
 

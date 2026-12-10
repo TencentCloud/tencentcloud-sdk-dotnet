@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyHpcClusterAttributeRequest : AbstractModel
+    public class ModifyHpcClusterAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高性能计算集群ID。集群ID可通过 [查询高性能集群信息](https://cloud.tencent.com/document/api/213/83220) 接口获取。
         /// </summary>
-        [JsonProperty("HpcClusterId")]
+        [Newtonsoft.Json.JsonProperty("HpcClusterId")]
         public string HpcClusterId{ get; set; }
 
         /// <summary>
         /// 高性能计算集群新名称，长度限制[1-60]。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 高性能计算集群新备注，长度[1-256]。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

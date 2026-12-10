@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudStorageAIServiceTaskFileInfo : AbstractModel
+    public class CloudStorageAIServiceTaskFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件名称（含扩展名）
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件大小（单位：bytes）
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// 文件下载 URL
         /// </summary>
-        [JsonProperty("DownloadURL")]
+        [Newtonsoft.Json.JsonProperty("DownloadURL")]
         public string DownloadURL{ get; set; }
 
         /// <summary>
         /// 文件的 MIME Type
         /// </summary>
-        [JsonProperty("MimeType")]
+        [Newtonsoft.Json.JsonProperty("MimeType")]
         public string MimeType{ get; set; }
 
         /// <summary>
         /// 视频文件元数据（仅当文件为视频类型时包含该字段）
         /// </summary>
-        [JsonProperty("VideoMetaInfo")]
+        [Newtonsoft.Json.JsonProperty("VideoMetaInfo")]
         public CloudStorageAIServiceTaskVideoMetaInfo VideoMetaInfo{ get; set; }
 
         /// <summary>
         /// 文件标签
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public CloudStorageAIServiceTaskFileLabel[] Labels{ get; set; }
 
 

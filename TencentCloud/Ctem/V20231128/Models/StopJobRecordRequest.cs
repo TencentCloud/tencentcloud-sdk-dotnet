@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopJobRecordRequest : AbstractModel
+    public class StopJobRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public long? CustomerId{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("JobRecordId")]
+        [Newtonsoft.Json.JsonProperty("JobRecordId")]
         public long? JobRecordId{ get; set; }
 
 

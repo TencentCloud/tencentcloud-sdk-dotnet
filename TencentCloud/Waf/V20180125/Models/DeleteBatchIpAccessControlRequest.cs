@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBatchIpAccessControlRequest : AbstractModel
+    public class DeleteBatchIpAccessControlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID列表，支持批量删除
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
 

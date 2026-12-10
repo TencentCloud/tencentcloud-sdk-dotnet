@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListUserByPropertyRequest : AbstractModel
+    public class ListUserByPropertyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户目录ID
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// <li> **phoneNumber** </li>	  手机号码
         /// <li> **email** </li>  邮箱
         /// </summary>
-        [JsonProperty("PropertyCode")]
+        [Newtonsoft.Json.JsonProperty("PropertyCode")]
         public string PropertyCode{ get; set; }
 
         /// <summary>
         /// 属性值
         /// </summary>
-        [JsonProperty("PropertyValue")]
+        [Newtonsoft.Json.JsonProperty("PropertyValue")]
         public string PropertyValue{ get; set; }
 
         /// <summary>
         /// 返回信息是否为原文
         /// </summary>
-        [JsonProperty("Original")]
+        [Newtonsoft.Json.JsonProperty("Original")]
         public bool? Original{ get; set; }
 
 

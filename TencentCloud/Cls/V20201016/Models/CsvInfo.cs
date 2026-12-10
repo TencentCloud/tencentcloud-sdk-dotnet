@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CsvInfo : AbstractModel
+    public class CsvInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// csv首行是否打印key
         /// </summary>
-        [JsonProperty("PrintKey")]
+        [Newtonsoft.Json.JsonProperty("PrintKey")]
         public bool? PrintKey{ get; set; }
 
         /// <summary>
         /// 每列key的名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public string[] Keys{ get; set; }
 
         /// <summary>
         /// 各字段间的分隔符
         /// </summary>
-        [JsonProperty("Delimiter")]
+        [Newtonsoft.Json.JsonProperty("Delimiter")]
         public string Delimiter{ get; set; }
 
         /// <summary>
         /// 若字段内容中包含分隔符，则使用该转义符包裹改字段，只能填写单引号、双引号、空字符串
         /// </summary>
-        [JsonProperty("EscapeChar")]
+        [Newtonsoft.Json.JsonProperty("EscapeChar")]
         public string EscapeChar{ get; set; }
 
         /// <summary>
         /// 对于上面指定的不存在字段使用该内容填充
         /// </summary>
-        [JsonProperty("NonExistingField")]
+        [Newtonsoft.Json.JsonProperty("NonExistingField")]
         public string NonExistingField{ get; set; }
 
 

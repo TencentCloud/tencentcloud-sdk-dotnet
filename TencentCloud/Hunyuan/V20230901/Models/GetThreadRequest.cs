@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetThreadRequest : AbstractModel
+    public class GetThreadRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话 ID
         /// </summary>
-        [JsonProperty("ThreadID")]
+        [Newtonsoft.Json.JsonProperty("ThreadID")]
         public string ThreadID{ get; set; }
 
 

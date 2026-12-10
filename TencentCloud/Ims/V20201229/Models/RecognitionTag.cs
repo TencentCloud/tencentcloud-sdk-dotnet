@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ims.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognitionTag : AbstractModel
+    public class RecognitionTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 置信分：0～100，数值越大表示置信度越高
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 标签位置信息，若模型无位置信息，则可能为零值
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public Location Location{ get; set; }
 
 

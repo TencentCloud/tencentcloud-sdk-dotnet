@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Af.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FinanceOtherModelScores : AbstractModel
+    public class FinanceOtherModelScores : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型ID序号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 模型ID序号对应的评分结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelScore")]
+        [Newtonsoft.Json.JsonProperty("ModelScore")]
         public string ModelScore{ get; set; }
 
 

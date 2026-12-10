@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStorageCredentialResponse : AbstractModel
+    public class DescribeStorageCredentialResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>密钥信息</p>
         /// </summary>
-        [JsonProperty("Credentials")]
+        [Newtonsoft.Json.JsonProperty("Credentials")]
         public Credentials Credentials{ get; set; }
 
         /// <summary>
         /// <p>失效时间，为 Unix 时间戳</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public long? ExpiredTime{ get; set; }
 
         /// <summary>
         /// <p>开始时间，为 Unix 时间戳</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>对象存储桶</p>
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// <p>对象存储可用区</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>文件存储目录</p>
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// <p>存储类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>企业主账号</p>
         /// </summary>
-        [JsonProperty("CorpUin")]
+        [Newtonsoft.Json.JsonProperty("CorpUin")]
         public string CorpUin{ get; set; }
 
         /// <summary>
         /// <p>图片存储目录</p>
         /// </summary>
-        [JsonProperty("ImagePath")]
+        [Newtonsoft.Json.JsonProperty("ImagePath")]
         public string ImagePath{ get; set; }
 
         /// <summary>
         /// <p>上传存储路径，到具体文件</p>
         /// </summary>
-        [JsonProperty("UploadPath")]
+        [Newtonsoft.Json.JsonProperty("UploadPath")]
         public string UploadPath{ get; set; }
 
         /// <summary>
         /// <p>文件上传地址，使用put请求上传文件到该地址</p>
         /// </summary>
-        [JsonProperty("UploadUrl")]
+        [Newtonsoft.Json.JsonProperty("UploadUrl")]
         public string UploadUrl{ get; set; }
 
         /// <summary>
         /// <p>文件的预签名地址，支持下载</p>
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

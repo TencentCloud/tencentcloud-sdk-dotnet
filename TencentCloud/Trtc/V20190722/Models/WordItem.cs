@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WordItem : AbstractModel
+    public class WordItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>词对应的文本</p>
         /// </summary>
-        [JsonProperty("Word")]
+        [Newtonsoft.Json.JsonProperty("Word")]
         public string Word{ get; set; }
 
         /// <summary>
         /// <p>词对应的时间起点</p>
         /// </summary>
-        [JsonProperty("TimeBeginMs")]
+        [Newtonsoft.Json.JsonProperty("TimeBeginMs")]
         public ulong? TimeBeginMs{ get; set; }
 
         /// <summary>
         /// <p>词对应的时间尾点</p>
         /// </summary>
-        [JsonProperty("TimeEndMs")]
+        [Newtonsoft.Json.JsonProperty("TimeEndMs")]
         public ulong? TimeEndMs{ get; set; }
 
         /// <summary>
         /// <p>词的索引起点</p>
         /// </summary>
-        [JsonProperty("WordBegin")]
+        [Newtonsoft.Json.JsonProperty("WordBegin")]
         public ulong? WordBegin{ get; set; }
 
         /// <summary>
         /// <p>词的索引尾点</p>
         /// </summary>
-        [JsonProperty("WordEnd")]
+        [Newtonsoft.Json.JsonProperty("WordEnd")]
         public ulong? WordEnd{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGovernanceInstancesRequest : AbstractModel
+    public class DescribeGovernanceInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例所在的服务名。</p>
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// <p>实例所在命名空间名。</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>tse实例id。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>根据实例ip过滤，多个ip使用英文逗号分隔。</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>根据实例版本过滤。</p>
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public string InstanceVersion{ get; set; }
 
         /// <summary>
         /// <p>根据实例协议过滤。</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>根据实例健康状态过滤。false：表示不健康，true：表示健康。</p>
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public bool? HealthStatus{ get; set; }
 
         /// <summary>
         /// <p>根据实例隔离状态过滤。false：表示非隔离，true：表示隔离中。</p>
         /// </summary>
-        [JsonProperty("Isolate")]
+        [Newtonsoft.Json.JsonProperty("Isolate")]
         public bool? Isolate{ get; set; }
 
         /// <summary>
         /// <p>根据元数据信息过滤。目前只支持一组元数据键值，若传了多个键值对，只会以第一个过滤。</p>
         /// </summary>
-        [JsonProperty("Metadatas")]
+        [Newtonsoft.Json.JsonProperty("Metadatas")]
         public Metadata[] Metadatas{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认为0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>返回数量，默认为20，最大值为100。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public Location Location{ get; set; }
 
 

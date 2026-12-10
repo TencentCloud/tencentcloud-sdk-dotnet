@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bda.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSegmentationTaskRequest : AbstractModel
+    public class DescribeSegmentationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 在提交分割任务成功时返回的任务标识ID。
         /// </summary>
-        [JsonProperty("TaskID")]
+        [Newtonsoft.Json.JsonProperty("TaskID")]
         public string TaskID{ get; set; }
 
 

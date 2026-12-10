@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cds.V20180420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DsgcBindingInfo : AbstractModel
+    public class DsgcBindingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// dspa实例id
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// dspa绑定模板/合规组 id ComplianceGroupId
         /// </summary>
-        [JsonProperty("DspaCgId")]
+        [Newtonsoft.Json.JsonProperty("DspaCgId")]
         public ulong? DspaCgId{ get; set; }
 
         /// <summary>
         /// dspa绑定模板/合规组名称
         /// </summary>
-        [JsonProperty("DspaCgName")]
+        [Newtonsoft.Json.JsonProperty("DspaCgName")]
         public string DspaCgName{ get; set; }
 
         /// <summary>
         /// dspa实例状态 0 正常 1 隔离 2 销毁
         /// </summary>
-        [JsonProperty("DspaStatus")]
+        [Newtonsoft.Json.JsonProperty("DspaStatus")]
         public ulong? DspaStatus{ get; set; }
 
         /// <summary>
         /// 模板状态 0: 正常   1: 已删除
         /// </summary>
-        [JsonProperty("DspaCgStatus")]
+        [Newtonsoft.Json.JsonProperty("DspaCgStatus")]
         public ulong? DspaCgStatus{ get; set; }
 
 

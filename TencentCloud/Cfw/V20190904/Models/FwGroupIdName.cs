@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FwGroupIdName : AbstractModel
+    public class FwGroupIdName : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 防火墙(组)ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FwGroupId")]
+        [Newtonsoft.Json.JsonProperty("FwGroupId")]
         public string FwGroupId{ get; set; }
 
         /// <summary>
         /// 防火墙(组)名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FwGroupName")]
+        [Newtonsoft.Json.JsonProperty("FwGroupName")]
         public string FwGroupName{ get; set; }
 
 

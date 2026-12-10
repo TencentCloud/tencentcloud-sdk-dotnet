@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteShareUnitMembersRequest : AbstractModel
+    public class DeleteShareUnitMembersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享单元ID。
         /// </summary>
-        [JsonProperty("UnitId")]
+        [Newtonsoft.Json.JsonProperty("UnitId")]
         public string UnitId{ get; set; }
 
         /// <summary>
         /// 共享单元地域。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 成员列表。
         /// </summary>
-        [JsonProperty("Members")]
+        [Newtonsoft.Json.JsonProperty("Members")]
         public ShareMember[] Members{ get; set; }
 
 

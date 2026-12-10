@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModifyCheckSyncJobResultResponse : AbstractModel
+    public class DescribeModifyCheckSyncJobResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 校验任务执行状态，如：notStarted(未开始)、running(校验中)、failed(校验任务失败)、success(任务成功)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 校验的步骤总数
         /// </summary>
-        [JsonProperty("StepCount")]
+        [Newtonsoft.Json.JsonProperty("StepCount")]
         public ulong? StepCount{ get; set; }
 
         /// <summary>
         /// 当前所在步骤
         /// </summary>
-        [JsonProperty("StepCur")]
+        [Newtonsoft.Json.JsonProperty("StepCur")]
         public ulong? StepCur{ get; set; }
 
         /// <summary>
         /// 总体进度，范围为[0,100]	
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// 步骤详细信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StepInfos")]
+        [Newtonsoft.Json.JsonProperty("StepInfos")]
         public StepInfo[] StepInfos{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

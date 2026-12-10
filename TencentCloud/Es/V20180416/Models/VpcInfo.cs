@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcInfo : AbstractModel
+    public class VpcInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpcId信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// SubnetId信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// VpcUid信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcUid")]
+        [Newtonsoft.Json.JsonProperty("VpcUid")]
         public ulong? VpcUid{ get; set; }
 
         /// <summary>
         /// SubnetUid 信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetUid")]
+        [Newtonsoft.Json.JsonProperty("SubnetUid")]
         public ulong? SubnetUid{ get; set; }
 
         /// <summary>
         /// 可用ip数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AvailableIpAddressCount")]
+        [Newtonsoft.Json.JsonProperty("AvailableIpAddressCount")]
         public long? AvailableIpAddressCount{ get; set; }
 
 

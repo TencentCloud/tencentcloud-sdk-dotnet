@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayConfig : AbstractModel
+    public class DisplayConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主键Id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>地址</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>站点标题</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>状态码</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// <p>响应长度</p>
         /// </summary>
-        [JsonProperty("ContentLength")]
+        [Newtonsoft.Json.JsonProperty("ContentLength")]
         public long? ContentLength{ get; set; }
 
         /// <summary>
         /// <p>公共字段</p>
         /// </summary>
-        [JsonProperty("DisplayToolCommon")]
+        [Newtonsoft.Json.JsonProperty("DisplayToolCommon")]
         public DisplayToolCommon DisplayToolCommon{ get; set; }
 
         /// <summary>
         /// <p>Ip数据</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>AI评分</p>
         /// </summary>
-        [JsonProperty("AIRating")]
+        [Newtonsoft.Json.JsonProperty("AIRating")]
         public long? AIRating{ get; set; }
 
         /// <summary>
         /// <p>AI分析</p>
         /// </summary>
-        [JsonProperty("AIAnalysis")]
+        [Newtonsoft.Json.JsonProperty("AIAnalysis")]
         public string AIAnalysis{ get; set; }
 
         /// <summary>
         /// <p>风险等级: 1-低危, 2-中危, 3-高危, 4-危级, 5-误报</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>建议</p>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// <p>是否为云资产</p>
         /// </summary>
-        [JsonProperty("IsCloudAsset")]
+        [Newtonsoft.Json.JsonProperty("IsCloudAsset")]
         public long? IsCloudAsset{ get; set; }
 
         /// <summary>
         /// <p>云资产状态，-1为下线</p>
         /// </summary>
-        [JsonProperty("CloudAssetStatus")]
+        [Newtonsoft.Json.JsonProperty("CloudAssetStatus")]
         public long? CloudAssetStatus{ get; set; }
 
         /// <summary>
         /// <p>聚合视角下该组真实子项总数；非聚合视角为 0</p>
         /// </summary>
-        [JsonProperty("AggregationCount")]
+        [Newtonsoft.Json.JsonProperty("AggregationCount")]
         public long? AggregationCount{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>最近检测时间</p>
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Database : AbstractModel
+    public class Database : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
 

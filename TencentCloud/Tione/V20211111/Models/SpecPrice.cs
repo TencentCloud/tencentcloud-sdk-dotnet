@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecPrice : AbstractModel
+    public class SpecPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计费项名称
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// 原价，单位：分。最大值42亿，超过则返回0
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public ulong? TotalCost{ get; set; }
 
         /// <summary>
         /// 优惠后的价格，单位：分
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public ulong? RealTotalCost{ get; set; }
 
         /// <summary>
         /// 计费项数量
         /// </summary>
-        [JsonProperty("SpecCount")]
+        [Newtonsoft.Json.JsonProperty("SpecCount")]
         public ulong? SpecCount{ get; set; }
 
 

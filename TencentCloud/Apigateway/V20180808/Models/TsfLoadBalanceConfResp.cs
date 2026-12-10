@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TsfLoadBalanceConfResp : AbstractModel
+    public class TsfLoadBalanceConfResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启负载均衡。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsLoadBalance")]
+        [Newtonsoft.Json.JsonProperty("IsLoadBalance")]
         public bool? IsLoadBalance{ get; set; }
 
         /// <summary>
         /// 负载均衡方式。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 是否开启会话保持。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionStickRequired")]
+        [Newtonsoft.Json.JsonProperty("SessionStickRequired")]
         public bool? SessionStickRequired{ get; set; }
 
         /// <summary>
         /// 会话保持超时时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionStickTimeout")]
+        [Newtonsoft.Json.JsonProperty("SessionStickTimeout")]
         public long? SessionStickTimeout{ get; set; }
 
 

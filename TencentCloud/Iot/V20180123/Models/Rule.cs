@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Rule : AbstractModel
+    public class Rule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则Id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// AppId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 查询
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public RuleQuery Query{ get; set; }
 
         /// <summary>
         /// 转发
         /// </summary>
-        [JsonProperty("Actions")]
+        [Newtonsoft.Json.JsonProperty("Actions")]
         public Action[] Actions{ get; set; }
 
         /// <summary>
         /// 已启动
         /// </summary>
-        [JsonProperty("Active")]
+        [Newtonsoft.Json.JsonProperty("Active")]
         public ulong? Active{ get; set; }
 
         /// <summary>
         /// 已删除
         /// </summary>
-        [JsonProperty("Deleted")]
+        [Newtonsoft.Json.JsonProperty("Deleted")]
         public ulong? Deleted{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 消息顺序
         /// </summary>
-        [JsonProperty("MsgOrder")]
+        [Newtonsoft.Json.JsonProperty("MsgOrder")]
         public ulong? MsgOrder{ get; set; }
 
         /// <summary>
         /// 数据类型（0：文本，1：二进制）
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public ulong? DataType{ get; set; }
 
 

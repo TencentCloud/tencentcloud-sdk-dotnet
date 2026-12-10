@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MountPointEntry : AbstractModel
+    public class MountPointEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("StorageFileSystemId")]
+        [Newtonsoft.Json.JsonProperty("StorageFileSystemId")]
         public string StorageFileSystemId{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MountDir")]
+        [Newtonsoft.Json.JsonProperty("MountDir")]
         public string MountDir{ get; set; }
 
 

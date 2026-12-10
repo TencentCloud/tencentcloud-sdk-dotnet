@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetUpgradeGroupFaceModelVersionResultRequest : AbstractModel
+    public class GetUpgradeGroupFaceModelVersionResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 升级任务ID，用于查询、获取人员库升级的进度和结果。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

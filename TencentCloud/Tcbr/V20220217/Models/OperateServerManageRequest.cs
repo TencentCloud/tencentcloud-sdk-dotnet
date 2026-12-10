@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperateServerManageRequest : AbstractModel
+    public class OperateServerManageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境Id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 服务名
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
         /// 任报Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 操作类型:cancel | go_back | done
         /// </summary>
-        [JsonProperty("OperateType")]
+        [Newtonsoft.Json.JsonProperty("OperateType")]
         public string OperateType{ get; set; }
 
         /// <summary>
         /// 操作标识
         /// </summary>
-        [JsonProperty("OperatorRemark")]
+        [Newtonsoft.Json.JsonProperty("OperatorRemark")]
         public string OperatorRemark{ get; set; }
 
 

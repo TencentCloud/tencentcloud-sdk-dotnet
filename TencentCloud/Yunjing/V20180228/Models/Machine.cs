@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Machine : AbstractModel
+    public class Machine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机名称。
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 主机系统。
         /// </summary>
-        [JsonProperty("MachineOs")]
+        [Newtonsoft.Json.JsonProperty("MachineOs")]
         public string MachineOs{ get; set; }
 
         /// <summary>
@@ -42,31 +40,31 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>ONLINE: 在线</li>
         /// <li>MACHINE_STOPPED: 已关机</li>
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
         /// 云镜客户端唯一Uuid，若客户端长时间不在线将返回空字符。
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// CVM或BM机器唯一Uuid。
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 漏洞数。
         /// </summary>
-        [JsonProperty("VulNum")]
+        [Newtonsoft.Json.JsonProperty("VulNum")]
         public long? VulNum{ get; set; }
 
         /// <summary>
         /// 主机IP。
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
@@ -74,13 +72,13 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>true： 是</li>
         /// <li>false：否</li>
         /// </summary>
-        [JsonProperty("IsProVersion")]
+        [Newtonsoft.Json.JsonProperty("IsProVersion")]
         public bool? IsProVersion{ get; set; }
 
         /// <summary>
         /// 主机外网IP。
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
@@ -88,31 +86,31 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>POSTPAY: 表示后付费，即按量计费  </li>
         /// <li>PREPAY: 表示预付费，即包年包月</li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 木马数。
         /// </summary>
-        [JsonProperty("MalwareNum")]
+        [Newtonsoft.Json.JsonProperty("MalwareNum")]
         public long? MalwareNum{ get; set; }
 
         /// <summary>
         /// 标签信息
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public MachineTag[] Tag{ get; set; }
 
         /// <summary>
         /// 基线风险数。
         /// </summary>
-        [JsonProperty("BaselineNum")]
+        [Newtonsoft.Json.JsonProperty("BaselineNum")]
         public long? BaselineNum{ get; set; }
 
         /// <summary>
         /// 网络风险数。
         /// </summary>
-        [JsonProperty("CyberAttackNum")]
+        [Newtonsoft.Json.JsonProperty("CyberAttackNum")]
         public long? CyberAttackNum{ get; set; }
 
         /// <summary>
@@ -121,19 +119,19 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>RISK：风险</li>
         /// <li>UNKNOWN：未知</li>
         /// </summary>
-        [JsonProperty("SecurityStatus")]
+        [Newtonsoft.Json.JsonProperty("SecurityStatus")]
         public string SecurityStatus{ get; set; }
 
         /// <summary>
         /// 入侵事件数
         /// </summary>
-        [JsonProperty("InvasionNum")]
+        [Newtonsoft.Json.JsonProperty("InvasionNum")]
         public long? InvasionNum{ get; set; }
 
         /// <summary>
         /// 地域信息
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
 

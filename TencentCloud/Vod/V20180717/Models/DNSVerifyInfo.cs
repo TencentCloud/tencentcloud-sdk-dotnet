@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DNSVerifyInfo : AbstractModel
+    public class DNSVerifyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子解析。
         /// </summary>
-        [JsonProperty("SubDomain")]
+        [Newtonsoft.Json.JsonProperty("SubDomain")]
         public string SubDomain{ get; set; }
 
         /// <summary>
         /// 解析值。
         /// </summary>
-        [JsonProperty("Record")]
+        [Newtonsoft.Json.JsonProperty("Record")]
         public string Record{ get; set; }
 
         /// <summary>
         /// 解析类型。
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
 

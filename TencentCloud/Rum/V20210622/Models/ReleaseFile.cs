@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseFile : AbstractModel
+    public class ReleaseFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件版本</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>文件唯一 key</p>
         /// </summary>
-        [JsonProperty("FileKey")]
+        [Newtonsoft.Json.JsonProperty("FileKey")]
         public string FileKey{ get; set; }
 
         /// <summary>
         /// <p>文件名</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>文件哈希值</p>
         /// </summary>
-        [JsonProperty("FileHash")]
+        [Newtonsoft.Json.JsonProperty("FileHash")]
         public string FileHash{ get; set; }
 
         /// <summary>
         /// <p>文件 id</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
 

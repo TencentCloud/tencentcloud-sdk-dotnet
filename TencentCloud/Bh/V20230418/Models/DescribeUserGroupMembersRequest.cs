@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserGroupMembersRequest : AbstractModel
+    public class DescribeUserGroupMembersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户组ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// true - 查询已添加到该用户组的用户，false - 查询未添加到该用户组的用户
         /// </summary>
-        [JsonProperty("Bound")]
+        [Newtonsoft.Json.JsonProperty("Bound")]
         public bool? Bound{ get; set; }
 
         /// <summary>
         /// 用户名或用户姓名，最长64个字符，模糊查询
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 分页偏移位置，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页条目数量，默认20, 最大500
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 所属部门ID
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
 

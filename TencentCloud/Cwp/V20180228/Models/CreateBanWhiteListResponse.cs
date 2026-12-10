@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBanWhiteListResponse : AbstractModel
+    public class CreateBanWhiteListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否全局规则
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public bool? IsGlobal{ get; set; }
 
         /// <summary>
         /// 添加规则是否重复
         /// </summary>
-        [JsonProperty("IsDuplicate")]
+        [Newtonsoft.Json.JsonProperty("IsDuplicate")]
         public bool? IsDuplicate{ get; set; }
 
         /// <summary>
         /// 重复机器的信息
         /// </summary>
-        [JsonProperty("DuplicateHosts")]
+        [Newtonsoft.Json.JsonProperty("DuplicateHosts")]
         public DuplicateHosts[] DuplicateHosts{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

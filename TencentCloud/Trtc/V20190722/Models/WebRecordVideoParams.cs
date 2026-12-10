@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebRecordVideoParams : AbstractModel
+    public class WebRecordVideoParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录制画面宽度，默认为1280，取值范围[0, 1920]
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// 录制画面高度，默认为720，取值范围[0, 1080]
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// 指定输出格式，可选hls,mp4。存储到云点播VOD时此参数无效，存储到VOD时请通过TencentVod（https://cloud.tencent.com/document/api/647/44055#TencentVod）内的MediaType设置。
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// Hls 格式录制此参数不生效。
         /// 示例值：1440
         /// </summary>
-        [JsonProperty("MaxMediaFileDuration")]
+        [Newtonsoft.Json.JsonProperty("MaxMediaFileDuration")]
         public long? MaxMediaFileDuration{ get; set; }
 
 

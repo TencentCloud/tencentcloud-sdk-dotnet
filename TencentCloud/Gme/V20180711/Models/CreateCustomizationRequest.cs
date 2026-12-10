@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomizationRequest : AbstractModel
+    public class CreateCustomizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID，登录控制台创建应用得到的AppID
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public long? BizId{ get; set; }
 
         /// <summary>
         /// 文本文件的下载地址，服务会从该地址下载文件，目前仅支持腾讯云cos
         /// </summary>
-        [JsonProperty("TextUrl")]
+        [Newtonsoft.Json.JsonProperty("TextUrl")]
         public string TextUrl{ get; set; }
 
         /// <summary>
         /// 模型名称，名称长度不超过36，默认为BizId。
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
 

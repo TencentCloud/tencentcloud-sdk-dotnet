@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckInstanceNameRequest : AbstractModel
+    public class CheckInstanceNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待创建的实例名称
         /// </summary>
-        [JsonProperty("RegistryName")]
+        [Newtonsoft.Json.JsonProperty("RegistryName")]
         public string RegistryName{ get; set; }
 
 

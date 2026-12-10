@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveVideoListRequest : AbstractModel
+    public class DescribeLiveVideoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页的每页数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 直播频道ID
         /// </summary>
-        [JsonProperty("LiveChannelId")]
+        [Newtonsoft.Json.JsonProperty("LiveChannelId")]
         public string LiveChannelId{ get; set; }
 
         /// <summary>
         /// 开始录制开始时间
         /// </summary>
-        [JsonProperty("StartRecordTime")]
+        [Newtonsoft.Json.JsonProperty("StartRecordTime")]
         public long? StartRecordTime{ get; set; }
 
         /// <summary>
         /// 开始录制结束时间
         /// </summary>
-        [JsonProperty("EndRecordTime")]
+        [Newtonsoft.Json.JsonProperty("EndRecordTime")]
         public long? EndRecordTime{ get; set; }
 
         /// <summary>
         /// 过期开始时间
         /// </summary>
-        [JsonProperty("StartExpireTime")]
+        [Newtonsoft.Json.JsonProperty("StartExpireTime")]
         public long? StartExpireTime{ get; set; }
 
         /// <summary>
         /// 过期结束时间
         /// </summary>
-        [JsonProperty("EndExpireTime")]
+        [Newtonsoft.Json.JsonProperty("EndExpireTime")]
         public long? EndExpireTime{ get; set; }
 
         /// <summary>
         /// 文件大小范围 Byte
         /// </summary>
-        [JsonProperty("StartFileSize")]
+        [Newtonsoft.Json.JsonProperty("StartFileSize")]
         public long? StartFileSize{ get; set; }
 
         /// <summary>
         /// 文件大小范围 Byte
         /// </summary>
-        [JsonProperty("EndFileSize")]
+        [Newtonsoft.Json.JsonProperty("EndFileSize")]
         public long? EndFileSize{ get; set; }
 
         /// <summary>
         /// 录制状态，5: 录制回写完
         /// </summary>
-        [JsonProperty("IsRecording")]
+        [Newtonsoft.Json.JsonProperty("IsRecording")]
         public long? IsRecording{ get; set; }
 
 

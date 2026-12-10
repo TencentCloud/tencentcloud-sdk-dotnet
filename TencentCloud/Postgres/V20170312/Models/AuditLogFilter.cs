@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLogFilter : AbstractModel
+    public class AuditLogFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>影响函数</p>
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public ulong? AffectRows{ get; set; }
 
         /// <summary>
         /// <p>数据库名字</p>
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string[] DBName{ get; set; }
 
         /// <summary>
         /// <p>执行时间</p>
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public ulong? ExecTime{ get; set; }
 
         /// <summary>
         /// <p>主机Host</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string[] Host{ get; set; }
 
         /// <summary>
         /// <p>sql语句</p>
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// <p>登录名</p>
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string[] User{ get; set; }
 
         /// <summary>
         /// <p>审计类型</p>
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string[] SqlType{ get; set; }
 
 

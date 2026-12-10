@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBillListResponse : AbstractModel
+    public class DescribeBillListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 收支明细列表
         /// </summary>
-        [JsonProperty("TransactionList")]
+        [Newtonsoft.Json.JsonProperty("TransactionList")]
         public BillTransactionInfo[] TransactionList{ get; set; }
 
         /// <summary>
         /// 总条数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 退费总额，单位（分）
         /// </summary>
-        [JsonProperty("ReturnAmount")]
+        [Newtonsoft.Json.JsonProperty("ReturnAmount")]
         public float? ReturnAmount{ get; set; }
 
         /// <summary>
         /// 充值总额，单位（分）
         /// </summary>
-        [JsonProperty("RechargeAmount")]
+        [Newtonsoft.Json.JsonProperty("RechargeAmount")]
         public float? RechargeAmount{ get; set; }
 
         /// <summary>
         /// 冻结总额，单位（分）
         /// </summary>
-        [JsonProperty("BlockAmount")]
+        [Newtonsoft.Json.JsonProperty("BlockAmount")]
         public float? BlockAmount{ get; set; }
 
         /// <summary>
         /// 解冻总额，单位（分）
         /// </summary>
-        [JsonProperty("UnblockAmount")]
+        [Newtonsoft.Json.JsonProperty("UnblockAmount")]
         public float? UnblockAmount{ get; set; }
 
         /// <summary>
         /// 扣费总额，单位（分）
         /// </summary>
-        [JsonProperty("DeductAmount")]
+        [Newtonsoft.Json.JsonProperty("DeductAmount")]
         public float? DeductAmount{ get; set; }
 
         /// <summary>
         /// 资金转入总额，单位（分）
         /// </summary>
-        [JsonProperty("AgentInAmount")]
+        [Newtonsoft.Json.JsonProperty("AgentInAmount")]
         public float? AgentInAmount{ get; set; }
 
         /// <summary>
         /// 垫付充值总额，单位（分）
         /// </summary>
-        [JsonProperty("AdvanceRechargeAmount")]
+        [Newtonsoft.Json.JsonProperty("AdvanceRechargeAmount")]
         public float? AdvanceRechargeAmount{ get; set; }
 
         /// <summary>
         /// 提现扣减总额，单位（分）
         /// </summary>
-        [JsonProperty("WithdrawAmount")]
+        [Newtonsoft.Json.JsonProperty("WithdrawAmount")]
         public float? WithdrawAmount{ get; set; }
 
         /// <summary>
         /// 资金转出总额，单位（分）
         /// </summary>
-        [JsonProperty("AgentOutAmount")]
+        [Newtonsoft.Json.JsonProperty("AgentOutAmount")]
         public float? AgentOutAmount{ get; set; }
 
         /// <summary>
         /// 还垫付总额，单位（分）
         /// </summary>
-        [JsonProperty("AdvancePayAmount")]
+        [Newtonsoft.Json.JsonProperty("AdvancePayAmount")]
         public float? AdvancePayAmount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

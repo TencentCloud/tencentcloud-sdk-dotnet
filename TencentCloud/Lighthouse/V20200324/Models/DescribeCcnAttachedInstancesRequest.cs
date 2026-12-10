@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCcnAttachedInstancesRequest : AbstractModel
+    public class DescribeCcnAttachedInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
 

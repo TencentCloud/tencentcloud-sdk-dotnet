@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Npp.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyList : AbstractModel
+    public class KeyList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户按键（0-9、*、#、A-D)
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 1: 呼通被叫 2：interruptPrompt 重播提示 3：拆线
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public string Operate{ get; set; }
 
 

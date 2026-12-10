@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LayerVersionSimple : AbstractModel
+    public class LayerVersionSimple : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 绑定的层名称。解绑层需传递空字符串。
         /// </summary>
-        [JsonProperty("LayerName")]
+        [Newtonsoft.Json.JsonProperty("LayerName")]
         public string LayerName{ get; set; }
 
         /// <summary>
         /// 绑定或解绑层的版本号。解绑函数版本关联的最后一个层版本时，LayerVersion 填 0。
         /// </summary>
-        [JsonProperty("LayerVersion")]
+        [Newtonsoft.Json.JsonProperty("LayerVersion")]
         public long? LayerVersion{ get; set; }
 
 

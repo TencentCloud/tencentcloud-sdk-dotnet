@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartStopServiceOrMonitorRequest : AbstractModel
+    public class StartStopServiceOrMonitorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -38,31 +36,31 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>StopMonitor：进入维护</li>
         /// <li>RestartService：重启服务 如果操作类型选择重启服务 StrategyConfig操作策略则是必填项</li>
         /// </summary>
-        [JsonProperty("OpType")]
+        [Newtonsoft.Json.JsonProperty("OpType")]
         public string OpType{ get; set; }
 
         /// <summary>
         /// 操作范围
         /// </summary>
-        [JsonProperty("OpScope")]
+        [Newtonsoft.Json.JsonProperty("OpScope")]
         public OpScope OpScope{ get; set; }
 
         /// <summary>
         /// 操作策略
         /// </summary>
-        [JsonProperty("StrategyConfig")]
+        [Newtonsoft.Json.JsonProperty("StrategyConfig")]
         public StrategyConfig StrategyConfig{ get; set; }
 
         /// <summary>
         /// 暂停服务时用的参数
         /// </summary>
-        [JsonProperty("StopParams")]
+        [Newtonsoft.Json.JsonProperty("StopParams")]
         public StopParams StopParams{ get; set; }
 
         /// <summary>
         /// 当OpType为<li>StopMonitor</li>才有用，true表示进入维护模式但是仍然监控进程但是不拉起进程
         /// </summary>
-        [JsonProperty("KeepMonitorButNotRecoverProcess")]
+        [Newtonsoft.Json.JsonProperty("KeepMonitorButNotRecoverProcess")]
         public bool? KeepMonitorButNotRecoverProcess{ get; set; }
 
 

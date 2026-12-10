@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserRequest : AbstractModel
+    public class DescribeUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户id。支持通过 user_id 或 OriginId 查询用户信息，优先使用 user_id 进行查询。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户在客户系统的Id。支持通过 user_id 或 OriginId 查询用户信息，优先使用 user_id 进行查询（UserId不为空时，OriginId不生效）。
         /// </summary>
-        [JsonProperty("OriginId")]
+        [Newtonsoft.Json.JsonProperty("OriginId")]
         public string OriginId{ get; set; }
 
 

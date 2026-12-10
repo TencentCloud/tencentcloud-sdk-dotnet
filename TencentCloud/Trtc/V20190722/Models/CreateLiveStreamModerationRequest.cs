@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveStreamModerationRequest : AbstractModel
+    public class CreateLiveStreamModerationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TRTC的<a href="https://cloud.tencent.com/document/product/647/46351#sdkappid">SdkAppId</a>。</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>直播流输入源</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public Input Input{ get; set; }
 
         /// <summary>
         /// <p>直播流ai理解审核参数</p>
         /// </summary>
-        [JsonProperty("LiveModerationParams")]
+        [Newtonsoft.Json.JsonProperty("LiveModerationParams")]
         public LiveModerationParams LiveModerationParams{ get; set; }
 
         /// <summary>
         /// <p>业务自定义唯一标识，原样透传到回调</p><p>入参限制：长度限制60字符</p>
         /// </summary>
-        [JsonProperty("DataId")]
+        [Newtonsoft.Json.JsonProperty("DataId")]
         public string DataId{ get; set; }
 
         /// <summary>
         /// <p>额外信息透传结构体（房间/主播/业务自定义），原样回带到回调</p>
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public SourceInfo SourceInfo{ get; set; }
 
         /// <summary>
         /// <p>直播流ai理解转存文件存储参数</p>
         /// </summary>
-        [JsonProperty("LiveModerationStorageParams")]
+        [Newtonsoft.Json.JsonProperty("LiveModerationStorageParams")]
         public LiveModerationStorageParams LiveModerationStorageParams{ get; set; }
 
         /// <summary>
         /// <p>单路任务最大的生命周期</p><p>取值范围：[1, 72]</p><p>单位：小时</p><p>默认值：48</p>
         /// </summary>
-        [JsonProperty("ResourceExpiredHour")]
+        [Newtonsoft.Json.JsonProperty("ResourceExpiredHour")]
         public ulong? ResourceExpiredHour{ get; set; }
 
 

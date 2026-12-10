@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusTemplate : AbstractModel
+    public class PrometheusTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -35,14 +33,14 @@ namespace TencentCloud.Tke.V20180525.Models
         /// instance 实例级别
         /// cluster 集群级别
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 模板描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 模板中的告警配置列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlertRules")]
+        [Newtonsoft.Json.JsonProperty("AlertRules")]
         public PrometheusAlertRule[] AlertRules{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 模板中的聚合规则列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecordRules")]
+        [Newtonsoft.Json.JsonProperty("RecordRules")]
         public PrometheusConfigItem[] RecordRules{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 模板中的ServiceMonitor规则列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceMonitors")]
+        [Newtonsoft.Json.JsonProperty("ServiceMonitors")]
         public PrometheusConfigItem[] ServiceMonitors{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 模板中的PodMonitors规则列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodMonitors")]
+        [Newtonsoft.Json.JsonProperty("PodMonitors")]
         public PrometheusConfigItem[] PodMonitors{ get; set; }
 
         /// <summary>
@@ -82,35 +80,35 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 模板中的RawJobs规则列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RawJobs")]
+        [Newtonsoft.Json.JsonProperty("RawJobs")]
         public PrometheusConfigItem[] RawJobs{ get; set; }
 
         /// <summary>
         /// 模板的ID, 用于出参
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 最近更新时间，用于出参
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 当前版本，用于出参
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 是否系统提供的默认模板，用于出参
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
@@ -118,7 +116,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 模板中的告警配置列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlertDetailRules")]
+        [Newtonsoft.Json.JsonProperty("AlertDetailRules")]
         public PrometheusAlertRuleDetail[] AlertDetailRules{ get; set; }
 
 

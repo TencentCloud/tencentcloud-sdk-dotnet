@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Bizlive.V20190313.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForbidLiveStreamRequest : AbstractModel
+    public class ForbidLiveStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 您的推流域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// 恢复流的时间。UTC 格式，例如：2018-11-29T19:00:00Z。
         /// 注意：默认禁播90天，且最长支持禁播90天。
         /// </summary>
-        [JsonProperty("ResumeTime")]
+        [Newtonsoft.Json.JsonProperty("ResumeTime")]
         public string ResumeTime{ get; set; }
 
 

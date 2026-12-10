@@ -18,25 +18,22 @@
 namespace TencentCloud.Cdwpg.V20201230
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Cdwpg.V20201230.Models;
 
-   public class CdwpgClient : AbstractClient{
+   public class CdwpgClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "cdwpg.tencentcloudapi.com";
        private const string version = "2020-12-30";
-       private const string sdkVersion = "SDK_NET_3.0.1543";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public CdwpgClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public CdwpgClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Cdwpg.V20201230
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public CdwpgClient(Credential credential, string region, ClientProfile profile)
+        public CdwpgClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;

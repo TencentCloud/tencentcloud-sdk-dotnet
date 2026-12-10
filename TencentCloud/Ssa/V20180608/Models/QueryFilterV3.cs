@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryFilterV3 : AbstractModel
+    public class QueryFilterV3 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤条件
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public QueryFilter Filter{ get; set; }
 
         /// <summary>
         /// 有无子条件
         /// </summary>
-        [JsonProperty("HasSub")]
+        [Newtonsoft.Json.JsonProperty("HasSub")]
         public bool? HasSub{ get; set; }
 
         /// <summary>
         /// 查询条件
         /// </summary>
-        [JsonProperty("SubFilters")]
+        [Newtonsoft.Json.JsonProperty("SubFilters")]
         public QueryFilter[] SubFilters{ get; set; }
 
         /// <summary>
         /// 逻辑操作(只支持32位)
         /// </summary>
-        [JsonProperty("Logic")]
+        [Newtonsoft.Json.JsonProperty("Logic")]
         public ulong? Logic{ get; set; }
 
 

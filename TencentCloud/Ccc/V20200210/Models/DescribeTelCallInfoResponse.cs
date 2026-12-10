@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTelCallInfoResponse : AbstractModel
+    public class DescribeTelCallInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>呼出套餐包消耗分钟数</p>
         /// </summary>
-        [JsonProperty("TelCallOutCount")]
+        [Newtonsoft.Json.JsonProperty("TelCallOutCount")]
         public long? TelCallOutCount{ get; set; }
 
         /// <summary>
         /// <p>呼入套餐包消耗分钟数</p>
         /// </summary>
-        [JsonProperty("TelCallInCount")]
+        [Newtonsoft.Json.JsonProperty("TelCallInCount")]
         public long? TelCallInCount{ get; set; }
 
         /// <summary>
         /// <p>坐席使用统计个数</p>
         /// </summary>
-        [JsonProperty("SeatUsedCount")]
+        [Newtonsoft.Json.JsonProperty("SeatUsedCount")]
         public long? SeatUsedCount{ get; set; }
 
         /// <summary>
         /// <p>音频套餐包消耗分钟数</p>
         /// </summary>
-        [JsonProperty("VoipCallInCount")]
+        [Newtonsoft.Json.JsonProperty("VoipCallInCount")]
         [System.Obsolete]
         public long? VoipCallInCount{ get; set; }
 
         /// <summary>
         /// <p>音频套餐包消耗分钟数</p>
         /// </summary>
-        [JsonProperty("VOIPCallInCount")]
+        [Newtonsoft.Json.JsonProperty("VOIPCallInCount")]
         public long? VOIPCallInCount{ get; set; }
 
         /// <summary>
         /// <p>离线语音转文字套餐包消耗分钟数</p>
         /// </summary>
-        [JsonProperty("AsrOfflineCount")]
+        [Newtonsoft.Json.JsonProperty("AsrOfflineCount")]
         public long? AsrOfflineCount{ get; set; }
 
         /// <summary>
         /// <p>实时语音转文字套餐包消耗分钟数</p>
         /// </summary>
-        [JsonProperty("AsrRealtimeCount")]
+        [Newtonsoft.Json.JsonProperty("AsrRealtimeCount")]
         public long? AsrRealtimeCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

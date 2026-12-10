@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSyncUserTaskRequest : AbstractModel
+    public class CreateSyncUserTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 同步用户类型, 1-同步ioa用户
         /// </summary>
-        [JsonProperty("UserKind")]
+        [Newtonsoft.Json.JsonProperty("UserKind")]
         public ulong? UserKind{ get; set; }
 
 

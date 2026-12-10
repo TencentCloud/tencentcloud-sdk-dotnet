@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportScreenPageRequest : AbstractModel
+    public class ExportScreenPageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 页面id
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public string PageId{ get; set; }
 
         /// <summary>
         /// 画布类型。栅格画布：GRID；自由画布：FREE
         /// </summary>
-        [JsonProperty("CanvasType")]
+        [Newtonsoft.Json.JsonProperty("CanvasType")]
         public string CanvasType{ get; set; }
 
         /// <summary>
         /// 图片导出类型。base64；url（有效期：1天）
         /// </summary>
-        [JsonProperty("PicType")]
+        [Newtonsoft.Json.JsonProperty("PicType")]
         public string PicType{ get; set; }
 
         /// <summary>
         /// 组件Ids。为空时，导出整个页面
         /// </summary>
-        [JsonProperty("WidgetIds")]
+        [Newtonsoft.Json.JsonProperty("WidgetIds")]
         public string[] WidgetIds{ get; set; }
 
         /// <summary>
         /// 是否是异步请求
         /// </summary>
-        [JsonProperty("AsyncRequest")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequest")]
         public bool? AsyncRequest{ get; set; }
 
         /// <summary>
         /// 事务id
         /// </summary>
-        [JsonProperty("TranId")]
+        [Newtonsoft.Json.JsonProperty("TranId")]
         public string TranId{ get; set; }
 
 

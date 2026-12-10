@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWebHookRuleStatusRequest : AbstractModel
+    public class ModifyWebHookRuleStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 开启状态[0:开启|1:关闭]
         /// </summary>
-        [JsonProperty("IsDisabled")]
+        [Newtonsoft.Json.JsonProperty("IsDisabled")]
         public long? IsDisabled{ get; set; }
 
 

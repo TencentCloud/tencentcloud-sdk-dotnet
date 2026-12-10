@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTkeClusterImportInfoRequest : AbstractModel
+    public class DescribeTkeClusterImportInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>EMR 集群 ID（注意：不是 TKE 集群 ID）。</p>
         /// </summary>
-        [JsonProperty("EmrClusterId")]
+        [Newtonsoft.Json.JsonProperty("EmrClusterId")]
         public string EmrClusterId{ get; set; }
 
 

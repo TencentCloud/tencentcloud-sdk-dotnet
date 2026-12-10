@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CrossAccountConfig : AbstractModel
+    public class CrossAccountConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 跨账号拉取时，被拉取日志所属账号的主账号 Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 跨账号拉取时使用的角色名称
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// 角色 ARN
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
         /// 外部 ID
         /// </summary>
-        [JsonProperty("ExternalId")]
+        [Newtonsoft.Json.JsonProperty("ExternalId")]
         public string ExternalId{ get; set; }
 
 

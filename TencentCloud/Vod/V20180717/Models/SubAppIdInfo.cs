@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubAppIdInfo : AbstractModel
+    public class SubAppIdInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子应用 ID。
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// 子应用名称。
         /// </summary>
-        [JsonProperty("SubAppIdName")]
+        [Newtonsoft.Json.JsonProperty("SubAppIdName")]
         public string SubAppIdName{ get; set; }
 
         /// <summary>
         /// 子应用简介。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 子应用创建时间，采用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Destroying：销毁中。</li>
         /// <li>Destroyed：销毁完成。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 子应用名称（该字段已不推荐使用，建议使用新的子应用名称字段 SubAppIdName）。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -70,19 +68,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// - - fileid+path：FileID & Path模式
         /// 留空时默认选择仅FileID模式
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 子应用已启用的存储地域。
         /// </summary>
-        [JsonProperty("StorageRegions")]
+        [Newtonsoft.Json.JsonProperty("StorageRegions")]
         public string[] StorageRegions{ get; set; }
 
         /// <summary>
         /// 子应用绑定的tag。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ResourceTag[] Tags{ get; set; }
 
 

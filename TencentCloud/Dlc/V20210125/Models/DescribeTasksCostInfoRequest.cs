@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTasksCostInfoRequest : AbstractModel
+    public class DescribeTasksCostInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,37 +29,37 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// task-sql-keyword - String - （SQL语句关键字模糊过滤）取值形如：DROP TABLE。
         /// task-operator- string （子uin过滤）
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 起始时间点，格式为yyyy-mm-dd HH:MM:SS。默认为45天前的当前时刻
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间点，格式为yyyy-mm-dd HH:MM:SS时间跨度在(0,30天]，支持最近45天数据查询。默认为当前时刻
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 数据引擎名称，用于筛选
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// 下一页的标识
         /// </summary>
-        [JsonProperty("SearchAfter")]
+        [Newtonsoft.Json.JsonProperty("SearchAfter")]
         public string SearchAfter{ get; set; }
 
         /// <summary>
         /// 每页的大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

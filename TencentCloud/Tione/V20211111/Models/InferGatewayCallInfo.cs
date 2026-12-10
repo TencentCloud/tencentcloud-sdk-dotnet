@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferGatewayCallInfo : AbstractModel
+    public class InferGatewayCallInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内网http调用地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcHttpAddr")]
+        [Newtonsoft.Json.JsonProperty("VpcHttpAddr")]
         public string VpcHttpAddr{ get; set; }
 
         /// <summary>
         /// 内网https调用地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcHttpsAddr")]
+        [Newtonsoft.Json.JsonProperty("VpcHttpsAddr")]
         public string VpcHttpsAddr{ get; set; }
 
         /// <summary>
         /// 内网grpc调用地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcGrpcTlsAddr")]
+        [Newtonsoft.Json.JsonProperty("VpcGrpcTlsAddr")]
         public string VpcGrpcTlsAddr{ get; set; }
 
         /// <summary>
         /// 可访问的vpcid
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 后端ip对应的子网
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
 

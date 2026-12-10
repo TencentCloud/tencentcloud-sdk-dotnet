@@ -17,96 +17,108 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicItem : AbstractModel
+    public class TopicItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>主题名称</p>
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// <p>主题类型<br>NORMAL:普通消息,<br>FIFO:顺序消息,<br>DELAY:延时消息,<br>TRANSACTION:事务消息</p>
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public string TopicType{ get; set; }
 
         /// <summary>
         /// <p>队列数量</p>
         /// </summary>
-        [JsonProperty("QueueNum")]
+        [Newtonsoft.Json.JsonProperty("QueueNum")]
         public long? QueueNum{ get; set; }
 
         /// <summary>
         /// <p>备注信息</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>4.x的集群id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterIdV4")]
+        [Newtonsoft.Json.JsonProperty("ClusterIdV4")]
         public string ClusterIdV4{ get; set; }
 
         /// <summary>
         /// <p>4.x的命名空间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceV4")]
+        [Newtonsoft.Json.JsonProperty("NamespaceV4")]
         public string NamespaceV4{ get; set; }
 
         /// <summary>
         /// <p>4.x的主题名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicV4")]
+        [Newtonsoft.Json.JsonProperty("TopicV4")]
         public string TopicV4{ get; set; }
 
         /// <summary>
         /// <p>4.x的完整命名空间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FullNamespaceV4")]
+        [Newtonsoft.Json.JsonProperty("FullNamespaceV4")]
         public string FullNamespaceV4{ get; set; }
 
         /// <summary>
         /// <p>消息保留时长</p>
         /// </summary>
-        [JsonProperty("MsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MsgTTL")]
         public long? MsgTTL{ get; set; }
 
         /// <summary>
         /// <p>绑定的标签列表</p>
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
         /// <summary>
         /// <p>LITE 类型 Topic 专用：是否开启自动过期删除</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoExpireDelete")]
+        [Newtonsoft.Json.JsonProperty("AutoExpireDelete")]
         public bool? AutoExpireDelete{ get; set; }
 
         /// <summary>
         /// <p>LITE 类型 Topic 专用：自动过期时间</p><p>单位：分钟</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoExpireTime")]
+        [Newtonsoft.Json.JsonProperty("AutoExpireTime")]
         public ulong? AutoExpireTime{ get; set; }
+
+        /// <summary>
+        /// <p>主题创建时间</p><p>单位：毫秒</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
+        public long? CreateTime{ get; set; }
+
+        /// <summary>
+        /// <p>主题更新时间</p><p>单位：毫秒</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
+        public long? UpdateTime{ get; set; }
 
 
         /// <summary>
@@ -127,6 +139,8 @@ namespace TencentCloud.Trocket.V20230308.Models
             this.SetParamArrayObj(map, prefix + "TagList.", this.TagList);
             this.SetParamSimple(map, prefix + "AutoExpireDelete", this.AutoExpireDelete);
             this.SetParamSimple(map, prefix + "AutoExpireTime", this.AutoExpireTime);
+            this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
+            this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
         }
     }
 }

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SummaryConfig : AbstractModel
+    public class SummaryConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public AppModel Model{ get; set; }
 
         /// <summary>
         /// 知识摘要输出配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public SummaryOutput Output{ get; set; }
 
         /// <summary>
         /// 欢迎语，200字符以内
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Greeting")]
+        [Newtonsoft.Json.JsonProperty("Greeting")]
         public string Greeting{ get; set; }
 
 

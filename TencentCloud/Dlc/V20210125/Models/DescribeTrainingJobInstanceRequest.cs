@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrainingJobInstanceRequest : AbstractModel
+    public class DescribeTrainingJobInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>训练实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

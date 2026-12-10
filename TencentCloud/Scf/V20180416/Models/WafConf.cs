@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WafConf : AbstractModel
+    public class WafConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// web应用防火墙是否打开， 取值范围:OPEN, CLOSE
         /// </summary>
-        [JsonProperty("WafOpen")]
+        [Newtonsoft.Json.JsonProperty("WafOpen")]
         public string WafOpen{ get; set; }
 
         /// <summary>
         /// web应用防火墙实例ID
         /// </summary>
-        [JsonProperty("WafInstanceId")]
+        [Newtonsoft.Json.JsonProperty("WafInstanceId")]
         public string WafInstanceId{ get; set; }
 
 

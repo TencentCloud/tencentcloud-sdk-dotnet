@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusCreationParam : AbstractModel
+    public class PrometheusCreationParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 保存时长，只支持天单位
         /// 12d = 12天
         /// </summary>
-        [JsonProperty("DataRetention")]
+        [Newtonsoft.Json.JsonProperty("DataRetention")]
         public long? DataRetention{ get; set; }
 
         /// <summary>
         /// grafana用户名
         /// </summary>
-        [JsonProperty("GrafanaUserName")]
+        [Newtonsoft.Json.JsonProperty("GrafanaUserName")]
         public string GrafanaUserName{ get; set; }
 
         /// <summary>
         /// grafana密码
         /// </summary>
-        [JsonProperty("GrafanaPassword")]
+        [Newtonsoft.Json.JsonProperty("GrafanaPassword")]
         public string GrafanaPassword{ get; set; }
 
 

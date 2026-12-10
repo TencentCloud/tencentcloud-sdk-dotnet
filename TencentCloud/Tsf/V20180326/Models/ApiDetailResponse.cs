@@ -17,56 +17,54 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiDetailResponse : AbstractModel
+    public class ApiDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API 请求参数
         /// </summary>
-        [JsonProperty("Request")]
+        [Newtonsoft.Json.JsonProperty("Request")]
         public ApiRequestDescr[] Request{ get; set; }
 
         /// <summary>
         /// API 响应参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Response")]
+        [Newtonsoft.Json.JsonProperty("Response")]
         public ApiResponseDescr[] Response{ get; set; }
 
         /// <summary>
         /// API 复杂结构定义
         /// </summary>
-        [JsonProperty("Definitions")]
+        [Newtonsoft.Json.JsonProperty("Definitions")]
         public ApiDefinitionDescr[] Definitions{ get; set; }
 
         /// <summary>
         /// API 的 content type
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestContentType")]
+        [Newtonsoft.Json.JsonProperty("RequestContentType")]
         public string RequestContentType{ get; set; }
 
         /// <summary>
         /// API  能否调试
         /// </summary>
-        [JsonProperty("CanRun")]
+        [Newtonsoft.Json.JsonProperty("CanRun")]
         public bool? CanRun{ get; set; }
 
         /// <summary>
         /// API 状态 0:离线 1:在线，默认0
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// API 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

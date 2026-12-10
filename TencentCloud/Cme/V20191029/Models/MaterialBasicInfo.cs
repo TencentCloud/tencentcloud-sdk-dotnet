@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaterialBasicInfo : AbstractModel
+    public class MaterialBasicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体 Id。
         /// </summary>
-        [JsonProperty("MaterialId")]
+        [Newtonsoft.Json.JsonProperty("MaterialId")]
         public string MaterialId{ get; set; }
 
         /// <summary>
@@ -38,55 +36,55 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li> LINK  :链接.</li>
         /// <li> OTHER : 其他.</li>
         /// </summary>
-        [JsonProperty("MaterialType")]
+        [Newtonsoft.Json.JsonProperty("MaterialType")]
         public string MaterialType{ get; set; }
 
         /// <summary>
         /// 媒体归属实体。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public Entity Owner{ get; set; }
 
         /// <summary>
         /// 媒体名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 媒体文件的创建时间，使用 ISO 日期格式。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 媒体文件的最近更新时间（如修改视频属性、发起视频处理等会触发更新媒体文件信息的操作），使用 ISO 日期格式。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 媒体的分类路径。
         /// </summary>
-        [JsonProperty("ClassPath")]
+        [Newtonsoft.Json.JsonProperty("ClassPath")]
         public string ClassPath{ get; set; }
 
         /// <summary>
         /// 预置标签列表。
         /// </summary>
-        [JsonProperty("PresetTagSet")]
+        [Newtonsoft.Json.JsonProperty("PresetTagSet")]
         public PresetTagInfo[] PresetTagSet{ get; set; }
 
         /// <summary>
         /// 人工标签列表。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public string[] TagSet{ get; set; }
 
         /// <summary>
         /// 媒体文件的预览图。
         /// </summary>
-        [JsonProperty("PreviewUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewUrl")]
         public string PreviewUrl{ get; set; }
 
         /// <summary>
@@ -94,7 +92,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 该字段已废弃。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagInfoSet")]
+        [Newtonsoft.Json.JsonProperty("TagInfoSet")]
         [System.Obsolete]
         public MaterialTagInfo[] TagInfoSet{ get; set; }
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModuleConfigRequest : AbstractModel
+    public class ModifyModuleConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块ID。
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// 机型ID。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 默认数据盘大小，单位：G。范围不得超过数据盘范围大小，详看DescribeConfig。
         /// </summary>
-        [JsonProperty("DefaultDataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DefaultDataDiskSize")]
         public long? DefaultDataDiskSize{ get; set; }
 
         /// <summary>
         /// 默认系统盘大小，单位：G。范围不得超过数据盘范围大小，详看DescribeConfig。
         /// </summary>
-        [JsonProperty("DefaultSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DefaultSystemDiskSize")]
         public long? DefaultSystemDiskSize{ get; set; }
 
         /// <summary>
         /// 系统盘
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public SystemDisk SystemDisk{ get; set; }
 
         /// <summary>
         /// 数据盘
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DataDisk[] DataDisks{ get; set; }
 
 

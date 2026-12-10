@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClipRangeInfo : AbstractModel
+    public class ClipRangeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vod类型有效，内容有效起始时间，可选Entire和SpecifyTimeRange。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 偏移量,Type为SpecifyTimeRange时有效。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 开始偏移量,Type为SpecifyTimeRange时有效。
         /// </summary>
-        [JsonProperty("StartOffset")]
+        [Newtonsoft.Json.JsonProperty("StartOffset")]
         public ulong? StartOffset{ get; set; }
 
         /// <summary>
         /// 结束偏移量,Type为SpecifyTimeRange时有效。
         /// </summary>
-        [JsonProperty("EndOffset")]
+        [Newtonsoft.Json.JsonProperty("EndOffset")]
         public ulong? EndOffset{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DedicatedIPPkg : AbstractModel
+    public class DedicatedIPPkg : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string ResourceIds{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public long? Region{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 申请数量
         /// </summary>
-        [JsonProperty("InquireNum")]
+        [Newtonsoft.Json.JsonProperty("InquireNum")]
         public long? InquireNum{ get; set; }
 
         /// <summary>
         /// 使用数量
         /// </summary>
-        [JsonProperty("UsedNum")]
+        [Newtonsoft.Json.JsonProperty("UsedNum")]
         public long? UsedNum{ get; set; }
 
         /// <summary>
         /// 续费标志
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public ulong? RenewFlag{ get; set; }
 
         /// <summary>
         /// 计费项
         /// </summary>
-        [JsonProperty("BillingItem")]
+        [Newtonsoft.Json.JsonProperty("BillingItem")]
         public string BillingItem{ get; set; }
 
 

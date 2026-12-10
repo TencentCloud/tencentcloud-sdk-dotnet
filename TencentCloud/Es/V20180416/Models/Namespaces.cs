@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Namespaces : AbstractModel
+    public class Namespaces : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 包含的命名空间的列表，单个命名空间支持小写字母、数字、连接符-、下划线_，最多支持63个字符
         /// </summary>
-        [JsonProperty("Include")]
+        [Newtonsoft.Json.JsonProperty("Include")]
         public string[] Include{ get; set; }
 
         /// <summary>
         /// 不包含的命名空间列表，单个命名空间支持小写字母、数字、连接符-、下划线_，最多支持63个字符
         /// </summary>
-        [JsonProperty("Exclude")]
+        [Newtonsoft.Json.JsonProperty("Exclude")]
         public string[] Exclude{ get; set; }
 
 

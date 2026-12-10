@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWJWTAuthPluginConfig : AbstractModel
+    public class AIGWJWTAuthPluginConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>签名的header名称列表</p>
         /// </summary>
-        [JsonProperty("HeaderNames")]
+        [Newtonsoft.Json.JsonProperty("HeaderNames")]
         public string[] HeaderNames{ get; set; }
 
         /// <summary>
         /// <p>签名的cookie名称列表</p>
         /// </summary>
-        [JsonProperty("CookieNames")]
+        [Newtonsoft.Json.JsonProperty("CookieNames")]
         public string[] CookieNames{ get; set; }
 
         /// <summary>
         /// <p>签名的URL参数名称列表</p>
         /// </summary>
-        [JsonProperty("URIParamNames")]
+        [Newtonsoft.Json.JsonProperty("URIParamNames")]
         public string[] URIParamNames{ get; set; }
 
         /// <summary>
         /// <p>消费者标识</p>
         /// </summary>
-        [JsonProperty("KeyClaimName")]
+        [Newtonsoft.Json.JsonProperty("KeyClaimName")]
         public string KeyClaimName{ get; set; }
 
         /// <summary>
         /// <p>标准消费者校验</p><p>枚举值：</p><ul><li>exp： exp</li><li>nbf： nbf</li></ul>
         /// </summary>
-        [JsonProperty("ClaimsToVerify")]
+        [Newtonsoft.Json.JsonProperty("ClaimsToVerify")]
         public string[] ClaimsToVerify{ get; set; }
 
         /// <summary>
         /// <p>最大有效期</p>
         /// </summary>
-        [JsonProperty("MaximumExpiration")]
+        [Newtonsoft.Json.JsonProperty("MaximumExpiration")]
         public long? MaximumExpiration{ get; set; }
 
         /// <summary>
         /// <p>是否Base64编码</p>
         /// </summary>
-        [JsonProperty("SecretIsBase64")]
+        [Newtonsoft.Json.JsonProperty("SecretIsBase64")]
         public bool? SecretIsBase64{ get; set; }
 
         /// <summary>
         /// <p>CORS预检验证</p>
         /// </summary>
-        [JsonProperty("RunOnPreFlight")]
+        [Newtonsoft.Json.JsonProperty("RunOnPreFlight")]
         public bool? RunOnPreFlight{ get; set; }
 
 

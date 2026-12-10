@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIssueTrendRequest : AbstractModel
+    public class DescribeIssueTrendRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Issue ID</p>
         /// </summary>
-        [JsonProperty("IssueId")]
+        [Newtonsoft.Json.JsonProperty("IssueId")]
         public string IssueId{ get; set; }
 
         /// <summary>
         /// <p>开始时间，Unix 毫秒时间戳</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间，Unix 毫秒时间戳</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>趋势分桶，可选值：auto、1m、10m、1h、1d</p>
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// <p>环境。可选。为空表示全部环境。</p>
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
         /// <p>关键字。可选。不传表示不过滤。</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>筛选条件 JSON 字符串，格式为 [{Key,Op,Values}]。可选。不传表示不附加这组筛选。</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public string Filters{ get; set; }
 
 

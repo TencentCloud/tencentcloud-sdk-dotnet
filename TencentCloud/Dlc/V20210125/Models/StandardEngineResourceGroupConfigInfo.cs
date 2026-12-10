@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StandardEngineResourceGroupConfigInfo : AbstractModel
+    public class StandardEngineResourceGroupConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎资源组 ID
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// 引擎ID
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// 资源组静态参数，需要重启资源组生效
         /// </summary>
-        [JsonProperty("StaticConfigPairs")]
+        [Newtonsoft.Json.JsonProperty("StaticConfigPairs")]
         public EngineResourceGroupConfigPair[] StaticConfigPairs{ get; set; }
 
         /// <summary>
         /// 资源组动态参数，下一个任务生效。
         /// </summary>
-        [JsonProperty("DynamicConfigPairs")]
+        [Newtonsoft.Json.JsonProperty("DynamicConfigPairs")]
         public EngineResourceGroupConfigPair[] DynamicConfigPairs{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

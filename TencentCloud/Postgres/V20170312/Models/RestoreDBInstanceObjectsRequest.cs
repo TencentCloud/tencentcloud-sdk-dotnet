@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreDBInstanceObjectsRequest : AbstractModel
+    public class RestoreDBInstanceObjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。可通过[DescribeDBInstances](https://cloud.tencent.com/document/api/409/16773)接口获取
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// 需要恢复的对象列表。假设需要恢复的对象名为user，则恢复后的名称为user_bak_${LinuxTime}。${LinuxTime}无法指定，由系统根据任务发起的linux时间设定。
         /// </summary>
-        [JsonProperty("RestoreObjects")]
+        [Newtonsoft.Json.JsonProperty("RestoreObjects")]
         public string[] RestoreObjects{ get; set; }
 
         /// <summary>
         /// 恢复所用备份集。BackupSetId与RestoreTargetTime有且只能传一个。可通过[DescribeBaseBackups](https://cloud.tencent.com/document/api/409/89022)接口获取
         /// </summary>
-        [JsonProperty("BackupSetId")]
+        [Newtonsoft.Json.JsonProperty("BackupSetId")]
         public string BackupSetId{ get; set; }
 
         /// <summary>
         /// 恢复目标时间，北京时间。BackupSetId与RestoreTargetTime有且只能传一个。
         /// </summary>
-        [JsonProperty("RestoreTargetTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreTargetTime")]
         public string RestoreTargetTime{ get; set; }
 
 

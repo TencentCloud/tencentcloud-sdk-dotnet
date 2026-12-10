@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRemoteWriteTaskRequest : AbstractModel
+    public class CreateRemoteWriteTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志主题 ID</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>目标服务名称</p>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// <p>目标地址</p>
         /// </summary>
-        [JsonProperty("RemoteWriteURL")]
+        [Newtonsoft.Json.JsonProperty("RemoteWriteURL")]
         public string RemoteWriteURL{ get; set; }
 
         /// <summary>
         /// <p>鉴权类型<br>0: 无鉴权<br>1: basic_auth<br>2: token</p>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public ulong? AuthType{ get; set; }
 
         /// <summary>
         /// <p>网络类型： 1 内网 2外网</p>
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public ulong? NetType{ get; set; }
 
         /// <summary>
         /// <p>私有网络id</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>鉴权信息</p>
         /// </summary>
-        [JsonProperty("AuthInfo")]
+        [Newtonsoft.Json.JsonProperty("AuthInfo")]
         public RemoteWriteAuthInfo AuthInfo{ get; set; }
 
         /// <summary>
         /// <p>后端服务类型<br>0 CVM<br>1025 CLB</p>
         /// </summary>
-        [JsonProperty("VirtualGatewayType")]
+        [Newtonsoft.Json.JsonProperty("VirtualGatewayType")]
         public long? VirtualGatewayType{ get; set; }
 
         /// <summary>
         /// <p>云时序数据库实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>是否开启投递服务日志。1：关闭，2：开启。 默认值：2</p>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
 

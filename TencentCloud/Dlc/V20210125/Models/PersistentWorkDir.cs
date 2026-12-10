@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersistentWorkDir : AbstractModel
+    public class PersistentWorkDir : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否启用持久化工作目录；为空或 false 时沿用 emptyDir 行为</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>持久化存储类型：COS / CFS</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>COS Bucket 名称（Type=COS 时必填）</p>
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// <p>CFS 文件系统 ID（Type=CFS 时必填）</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>Bucket / 文件系统下的子路径，必须以 &#39;/&#39; 开头且不含 &#39;..&#39;</p>
         /// </summary>
-        [JsonProperty("VolumeSubPath")]
+        [Newtonsoft.Json.JsonProperty("VolumeSubPath")]
         public string VolumeSubPath{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeExtendedOutputPrompt : AbstractModel
+    public class SeeExtendedOutputPrompt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>提示词标识符</p><p>枚举值：</p><ul><li>custom： 自定义</li></ul>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>提示词内容</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
 

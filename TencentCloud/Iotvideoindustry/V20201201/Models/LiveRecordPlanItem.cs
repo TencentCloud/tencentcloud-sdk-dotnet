@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveRecordPlanItem : AbstractModel
+    public class LiveRecordPlanItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计划ID
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// 计划名称
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
 

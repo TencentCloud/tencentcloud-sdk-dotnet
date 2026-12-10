@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNetworkFirewallPolicyDiscoverRequest : AbstractModel
+    public class CreateNetworkFirewallPolicyDiscoverRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

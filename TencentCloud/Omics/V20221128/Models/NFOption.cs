@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NFOption : AbstractModel
+    public class NFOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Config。
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// Profile。
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public string Profile{ get; set; }
 
         /// <summary>
         /// Report。
         /// </summary>
-        [JsonProperty("Report")]
+        [Newtonsoft.Json.JsonProperty("Report")]
         public bool? Report{ get; set; }
 
         /// <summary>
         /// Resume。
         /// </summary>
-        [JsonProperty("Resume")]
+        [Newtonsoft.Json.JsonProperty("Resume")]
         public bool? Resume{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - 22.10.7
         /// - 23.10.1
         /// </summary>
-        [JsonProperty("NFVersion")]
+        [Newtonsoft.Json.JsonProperty("NFVersion")]
         public string NFVersion{ get; set; }
 
         /// <summary>
         /// 启动路径。可填写指定缓存卷内的绝对路径，nextflow run 命令将在此路径执行。当WorkDir为COS路径时必填；当WorkDir为缓存卷路径时选填，不填默认使用WorkDir作为LaunchDir。
         /// </summary>
-        [JsonProperty("LaunchDir")]
+        [Newtonsoft.Json.JsonProperty("LaunchDir")]
         public string LaunchDir{ get; set; }
 
 

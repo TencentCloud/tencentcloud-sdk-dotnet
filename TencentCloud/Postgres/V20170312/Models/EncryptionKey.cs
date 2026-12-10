@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EncryptionKey : AbstractModel
+    public class EncryptionKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// KMS实例加密的KeyId。
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// KMS实例加密Key的别名。
         /// </summary>
-        [JsonProperty("KeyAlias")]
+        [Newtonsoft.Json.JsonProperty("KeyAlias")]
         public string KeyAlias{ get; set; }
 
         /// <summary>
         /// 实例加密密钥DEK的密文。
         /// </summary>
-        [JsonProperty("DEKCipherTextBlob")]
+        [Newtonsoft.Json.JsonProperty("DEKCipherTextBlob")]
         public string DEKCipherTextBlob{ get; set; }
 
         /// <summary>
         /// 密钥是否启用，1-启用， 0-未启用。
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public long? IsEnabled{ get; set; }
 
         /// <summary>
         /// KMS密钥所在地域。
         /// </summary>
-        [JsonProperty("KeyRegion")]
+        [Newtonsoft.Json.JsonProperty("KeyRegion")]
         public string KeyRegion{ get; set; }
 
         /// <summary>
         /// DEK密钥创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 密钥所在的KMS服务集群Id，为空表示密钥在默认的KMS集群中，不为空表示在指定的KMS服务集群中
         /// </summary>
-        [JsonProperty("KMSClusterId")]
+        [Newtonsoft.Json.JsonProperty("KMSClusterId")]
         public string KMSClusterId{ get; set; }
 
 

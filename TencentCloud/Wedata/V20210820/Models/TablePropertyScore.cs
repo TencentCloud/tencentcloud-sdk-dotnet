@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TablePropertyScore : AbstractModel
+    public class TablePropertyScore : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>表ID</p>
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// <p>统计日期</p>
         /// </summary>
-        [JsonProperty("DayTime")]
+        [Newtonsoft.Json.JsonProperty("DayTime")]
         public string DayTime{ get; set; }
 
         /// <summary>
         /// <p>表完整性评分</p>
         /// </summary>
-        [JsonProperty("Integrity")]
+        [Newtonsoft.Json.JsonProperty("Integrity")]
         public float? Integrity{ get; set; }
 
         /// <summary>
         /// <p>表保障性评分</p>
         /// </summary>
-        [JsonProperty("Safety")]
+        [Newtonsoft.Json.JsonProperty("Safety")]
         public float? Safety{ get; set; }
 
         /// <summary>
         /// <p>表及时性评分</p>
         /// </summary>
-        [JsonProperty("Timeliness")]
+        [Newtonsoft.Json.JsonProperty("Timeliness")]
         public float? Timeliness{ get; set; }
 
         /// <summary>
         /// <p>表稳定性评分</p>
         /// </summary>
-        [JsonProperty("Stability")]
+        [Newtonsoft.Json.JsonProperty("Stability")]
         public float? Stability{ get; set; }
 
         /// <summary>
         /// <p>表规范性评分</p>
         /// </summary>
-        [JsonProperty("Normative")]
+        [Newtonsoft.Json.JsonProperty("Normative")]
         public float? Normative{ get; set; }
 
         /// <summary>
         /// <p>资产评分平均分</p>
         /// </summary>
-        [JsonProperty("Average")]
+        [Newtonsoft.Json.JsonProperty("Average")]
         public float? Average{ get; set; }
 
 

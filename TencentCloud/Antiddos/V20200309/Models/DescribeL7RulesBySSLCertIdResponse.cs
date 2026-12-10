@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeL7RulesBySSLCertIdResponse : AbstractModel
+    public class DescribeL7RulesBySSLCertIdResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书规则集合
         /// </summary>
-        [JsonProperty("CertSet")]
+        [Newtonsoft.Json.JsonProperty("CertSet")]
         public CertIdInsL7Rules[] CertSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

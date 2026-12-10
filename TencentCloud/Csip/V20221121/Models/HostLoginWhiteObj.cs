@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostLoginWhiteObj : AbstractModel
+    public class HostLoginWhiteObj : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>加白地域</p>
         /// </summary>
-        [JsonProperty("Places")]
+        [Newtonsoft.Json.JsonProperty("Places")]
         public Place[] Places{ get; set; }
 
         /// <summary>
         /// <p>加白源IP，支持网段，多个IP以逗号隔开</p>
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string SrcIp{ get; set; }
 
         /// <summary>
         /// <p>加白用户名，多个用户名以逗号隔开</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>是否对全局生效, 1：全局有效 0: 仅针对单台主机&#39;</p>
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// <p>白名单生效的机器信息列表</p>
         /// </summary>
-        [JsonProperty("HostInfos")]
+        [Newtonsoft.Json.JsonProperty("HostInfos")]
         public HostInfo[] HostInfos{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

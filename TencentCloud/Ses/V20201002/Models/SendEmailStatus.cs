@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendEmailStatus : AbstractModel
+    public class SendEmailStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SendEmail返回的MessageId
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public string MessageId{ get; set; }
 
         /// <summary>
         /// 收件人邮箱
         /// </summary>
-        [JsonProperty("ToEmailAddress")]
+        [Newtonsoft.Json.JsonProperty("ToEmailAddress")]
         public string ToEmailAddress{ get; set; }
 
         /// <summary>
         /// 发件人邮箱
         /// </summary>
-        [JsonProperty("FromEmailAddress")]
+        [Newtonsoft.Json.JsonProperty("FromEmailAddress")]
         public string FromEmailAddress{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Ses.V20201002.Models
         /// 3030: 退信率过高，临时限制发送
         /// 3033: 余额不足，账号欠费等
         /// </summary>
-        [JsonProperty("SendStatus")]
+        [Newtonsoft.Json.JsonProperty("SendStatus")]
         public long? SendStatus{ get; set; }
 
         /// <summary>
@@ -80,56 +78,56 @@ namespace TencentCloud.Ses.V20201002.Models
         /// 3: 收件方ESP拒信，一般原因为邮箱地址不存在，或其它原因
         /// 8: 邮件被ESP因某些原因延迟递送，DeliverMessage表示延迟原因
         /// </summary>
-        [JsonProperty("DeliverStatus")]
+        [Newtonsoft.Json.JsonProperty("DeliverStatus")]
         public long? DeliverStatus{ get; set; }
 
         /// <summary>
         /// 收件方处理状态描述
         /// </summary>
-        [JsonProperty("DeliverMessage")]
+        [Newtonsoft.Json.JsonProperty("DeliverMessage")]
         public string DeliverMessage{ get; set; }
 
         /// <summary>
         /// 请求到达腾讯云时间戳
         /// </summary>
-        [JsonProperty("RequestTime")]
+        [Newtonsoft.Json.JsonProperty("RequestTime")]
         public long? RequestTime{ get; set; }
 
         /// <summary>
         /// 腾讯云执行递送时间戳
         /// </summary>
-        [JsonProperty("DeliverTime")]
+        [Newtonsoft.Json.JsonProperty("DeliverTime")]
         public long? DeliverTime{ get; set; }
 
         /// <summary>
         /// 用户是否打开该邮件
         /// </summary>
-        [JsonProperty("UserOpened")]
+        [Newtonsoft.Json.JsonProperty("UserOpened")]
         public bool? UserOpened{ get; set; }
 
         /// <summary>
         /// 用户是否点击该邮件中的链接
         /// </summary>
-        [JsonProperty("UserClicked")]
+        [Newtonsoft.Json.JsonProperty("UserClicked")]
         public bool? UserClicked{ get; set; }
 
         /// <summary>
         /// 用户是否取消该发送者的订阅
         /// </summary>
-        [JsonProperty("UserUnsubscribed")]
+        [Newtonsoft.Json.JsonProperty("UserUnsubscribed")]
         public bool? UserUnsubscribed{ get; set; }
 
         /// <summary>
         /// 用户是否举报该发送者
         /// </summary>
-        [JsonProperty("UserComplainted")]
+        [Newtonsoft.Json.JsonProperty("UserComplainted")]
         [System.Obsolete]
         public bool? UserComplainted{ get; set; }
 
         /// <summary>
         /// 用户是否举报该发送者
         /// </summary>
-        [JsonProperty("UserComplained")]
+        [Newtonsoft.Json.JsonProperty("UserComplained")]
         public bool? UserComplained{ get; set; }
 
 

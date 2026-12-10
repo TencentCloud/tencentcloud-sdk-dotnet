@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DependencyStrategyDs : AbstractModel
+    public class DependencyStrategyDs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PollingNullStrategy")]
+        [Newtonsoft.Json.JsonProperty("PollingNullStrategy")]
         public string PollingNullStrategy{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskDependencyExecutingStrategies")]
+        [Newtonsoft.Json.JsonProperty("TaskDependencyExecutingStrategies")]
         public string[] TaskDependencyExecutingStrategies{ get; set; }
 
         /// <summary>
@@ -45,14 +43,14 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskDependencyExecutingTimeoutValue")]
+        [Newtonsoft.Json.JsonProperty("TaskDependencyExecutingTimeoutValue")]
         public long? TaskDependencyExecutingTimeoutValue{ get; set; }
 
         /// <summary>
         /// 超时依赖策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DependencyConfigTimeoutTypeList")]
+        [Newtonsoft.Json.JsonProperty("DependencyConfigTimeoutTypeList")]
         public DependencyConfigTimeoutDTO[] DependencyConfigTimeoutTypeList{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccessPolicyRequest : AbstractModel
+    public class ModifyAccessPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>路由ID</p>
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public long? RouteId{ get; set; }
 
         /// <summary>
         /// <p>公网IP白名单配置</p><p>不传默认删除全部配置</p>
         /// </summary>
-        [JsonProperty("IpWhitelist")]
+        [Newtonsoft.Json.JsonProperty("IpWhitelist")]
         public IpWhitelistDTO[] IpWhitelist{ get; set; }
 
 

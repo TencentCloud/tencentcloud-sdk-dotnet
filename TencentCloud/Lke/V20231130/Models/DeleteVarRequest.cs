@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVarRequest : AbstractModel
+    public class DeleteVarRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用ID，获取方法参看如何获取   <a href="https://cloud.tencent.com/document/product/1759/109469#4eecb8c1-6ce4-45f5-8fa2-b269449d8efa">BotBizId</a>。</p>
         /// </summary>
-        [JsonProperty("AppBizId")]
+        [Newtonsoft.Json.JsonProperty("AppBizId")]
         public string AppBizId{ get; set; }
 
         /// <summary>
         /// <p>变量 ID，可通过 CreateVar；DescribeVar；DescribeVarList 接口返回结果中获取。DeleteVar</p>
         /// </summary>
-        [JsonProperty("VarId")]
+        [Newtonsoft.Json.JsonProperty("VarId")]
         public string VarId{ get; set; }
 
         /// <summary>
         /// <p>变量模块类型</p><p>枚举值：</p><ul><li>0： API参数</li><li>1： 环境参数</li><li>2： 应用参数</li><li>3： 系统参数</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("VarModuleType")]
+        [Newtonsoft.Json.JsonProperty("VarModuleType")]
         public ulong? VarModuleType{ get; set; }
 
 

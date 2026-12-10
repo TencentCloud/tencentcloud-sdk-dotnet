@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveDomainCertBindings : AbstractModel
+    public class LiveDomainCertBindings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 证书备注。与CertName同义。
         /// </summary>
-        [JsonProperty("CertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("CertificateAlias")]
         public string CertificateAlias{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0：自有证书
         /// 1：腾讯云ssl托管证书
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public long? CertType{ get; set; }
 
         /// <summary>
@@ -49,26 +47,26 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1：已开启。
         /// 0：已关闭。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 证书过期时间。
         /// 注：此字段为北京时间（UTC+8时区）。
         /// </summary>
-        [JsonProperty("CertExpireTime")]
+        [Newtonsoft.Json.JsonProperty("CertExpireTime")]
         public string CertExpireTime{ get; set; }
 
         /// <summary>
         /// 证书Id。
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public long? CertId{ get; set; }
 
         /// <summary>
         /// 腾讯云ssl的证书Id。
         /// </summary>
-        [JsonProperty("CloudCertId")]
+        [Newtonsoft.Json.JsonProperty("CloudCertId")]
         public string CloudCertId{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 注：此字段为北京时间（UTC+8时区）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicInfo : AbstractModel
+    public class TopicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志集ID
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// 主题ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 主题名称
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 主题分区个数
         /// </summary>
-        [JsonProperty("PartitionCount")]
+        [Newtonsoft.Json.JsonProperty("PartitionCount")]
         public long? PartitionCount{ get; set; }
 
         /// <summary>
         /// 主题是否开启索引（主题类型需为日志主题）
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public bool? Index{ get; set; }
 
         /// <summary>
         /// 云产品标识，主题由其它云产品创建时，该字段会显示云产品名称，例如CDN、TKE
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssumerName")]
+        [Newtonsoft.Json.JsonProperty("AssumerName")]
         public string AssumerName{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -72,56 +70,56 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 创建日志主题时默认开启，可通过SDK调用ModifyTopic修改此字段。
         /// 控制台目前不支持修改此参数。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// 主题绑定的标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 该主题是否开启自动分裂
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoSplit")]
+        [Newtonsoft.Json.JsonProperty("AutoSplit")]
         public bool? AutoSplit{ get; set; }
 
         /// <summary>
         /// 若开启自动分裂的话，该主题能够允许的最大分区数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxSplitPartitions")]
+        [Newtonsoft.Json.JsonProperty("MaxSplitPartitions")]
         public long? MaxSplitPartitions{ get; set; }
 
         /// <summary>
         /// 主题的存储类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// 生命周期，单位天，可取值范围1~3600。取值为3640时代表永久保存
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 云产品二级标识，日志主题由其它云产品创建时，该字段会显示云产品名称及其日志类型的二级分类，例如TKE-Audit、TKE-Event。部分云产品仅有云产品标识(AssumerName)，无该字段。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubAssumerName")]
+        [Newtonsoft.Json.JsonProperty("SubAssumerName")]
         public string SubAssumerName{ get; set; }
 
         /// <summary>
         /// 主题描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Describes")]
+        [Newtonsoft.Json.JsonProperty("Describes")]
         public string Describes{ get; set; }
 
         /// <summary>
@@ -130,7 +128,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// HotPeriod=0为没有开启日志沉降。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HotPeriod")]
+        [Newtonsoft.Json.JsonProperty("HotPeriod")]
         public ulong? HotPeriod{ get; set; }
 
         /// <summary>
@@ -139,7 +137,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// - 1: 指标主题
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public ulong? BizType{ get; set; }
 
         /// <summary>
@@ -147,35 +145,35 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 开启后将支持指定操作匿名访问该日志主题。详情请参见[日志主题](https://cloud.tencent.com/document/product/614/41035)。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsWebTracking")]
+        [Newtonsoft.Json.JsonProperty("IsWebTracking")]
         public bool? IsWebTracking{ get; set; }
 
         /// <summary>
         /// 日志主题扩展信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Extends")]
+        [Newtonsoft.Json.JsonProperty("Extends")]
         public TopicExtendInfo Extends{ get; set; }
 
         /// <summary>
         /// 异步迁移任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicAsyncTaskID")]
+        [Newtonsoft.Json.JsonProperty("TopicAsyncTaskID")]
         public string TopicAsyncTaskID{ get; set; }
 
         /// <summary>
         /// 异步迁移状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MigrationStatus")]
+        [Newtonsoft.Json.JsonProperty("MigrationStatus")]
         public ulong? MigrationStatus{ get; set; }
 
         /// <summary>
         /// 异步迁移完成后，预计生效日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EffectiveDate")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDate")]
         public string EffectiveDate{ get; set; }
 
 

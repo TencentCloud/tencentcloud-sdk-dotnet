@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCommandTasksRequest : AbstractModel
+    public class DeleteCommandTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>删除命令任务条件<br>Filter.name 目前支持 CommandId</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

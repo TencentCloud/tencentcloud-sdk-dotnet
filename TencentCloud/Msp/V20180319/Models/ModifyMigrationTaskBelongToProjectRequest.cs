@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Msp.V20180319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMigrationTaskBelongToProjectRequest : AbstractModel
+    public class ModifyMigrationTaskBelongToProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID，例如msp-jitoh33n
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 项目ID，例如10005
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
 

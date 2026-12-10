@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentInputUserInputValue : AbstractModel
+    public class AgentInputUserInputValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户输入的值
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
 

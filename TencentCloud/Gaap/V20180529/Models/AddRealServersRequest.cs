@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddRealServersRequest : AbstractModel
+    public class AddRealServersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>源站对应的项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>源站对应的IP或域名</p>
         /// </summary>
-        [JsonProperty("RealServerIP")]
+        [Newtonsoft.Json.JsonProperty("RealServerIP")]
         public string[] RealServerIP{ get; set; }
 
         /// <summary>
         /// <p>源站名称</p>
         /// </summary>
-        [JsonProperty("RealServerName")]
+        [Newtonsoft.Json.JsonProperty("RealServerName")]
         public string RealServerName{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public TagPair[] TagSet{ get; set; }
 
 

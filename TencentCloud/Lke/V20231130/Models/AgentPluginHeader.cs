@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentPluginHeader : AbstractModel
+    public class AgentPluginHeader : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名称
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// 参数值
         /// </summary>
-        [JsonProperty("ParamValue")]
+        [Newtonsoft.Json.JsonProperty("ParamValue")]
         public string ParamValue{ get; set; }
 
         /// <summary>
         /// header参数配置是否隐藏不可见
         /// </summary>
-        [JsonProperty("GlobalHidden")]
+        [Newtonsoft.Json.JsonProperty("GlobalHidden")]
         public bool? GlobalHidden{ get; set; }
 
         /// <summary>
         /// 输入的值
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public AgentInput Input{ get; set; }
 
         /// <summary>
         /// 参数是否可以为空
         /// </summary>
-        [JsonProperty("IsRequired")]
+        [Newtonsoft.Json.JsonProperty("IsRequired")]
         public bool? IsRequired{ get; set; }
 
 

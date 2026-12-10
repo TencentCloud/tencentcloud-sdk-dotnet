@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataGovernPolicy : AbstractModel
+    public class DataGovernPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>治理规则类型，Customize: 自定义；Intelligence: 智能治理</p>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// <p>治理引擎</p>
         /// </summary>
-        [JsonProperty("GovernEngine")]
+        [Newtonsoft.Json.JsonProperty("GovernEngine")]
         public string GovernEngine{ get; set; }
 
 

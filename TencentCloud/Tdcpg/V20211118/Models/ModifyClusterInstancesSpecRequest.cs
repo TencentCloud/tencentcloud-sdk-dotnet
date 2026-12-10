@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdcpg.V20211118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterInstancesSpecRequest : AbstractModel
+    public class ModifyClusterInstancesSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 实例ID列表，目前只支持单个实例修改
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// 修改后的CPU核数。取值参考文档【购买指南】
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public ulong? CPU{ get; set; }
 
         /// <summary>
         /// 修改后的内存大小，单位GiB。取值参考文档【购买指南】
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Tdcpg.V20211118.Models
         ///  - IMMEDIATE：立即执行 
         ///  - MAINTAIN_PERIOD：维护窗口期执行
         /// </summary>
-        [JsonProperty("OperationTiming")]
+        [Newtonsoft.Json.JsonProperty("OperationTiming")]
         public string OperationTiming{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFieldTransformRuleRequest : AbstractModel
+    public class CreateFieldTransformRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目id</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>目标字段</p>
         /// </summary>
-        [JsonProperty("TargetField")]
+        [Newtonsoft.Json.JsonProperty("TargetField")]
         public string TargetField{ get; set; }
 
         /// <summary>
         /// <p>匹配方式</p>
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
         /// <summary>
         /// <p>匹配规则</p>
         /// </summary>
-        [JsonProperty("MatchPattern")]
+        [Newtonsoft.Json.JsonProperty("MatchPattern")]
         public string MatchPattern{ get; set; }
 
         /// <summary>
         /// <p>转换类型</p>
         /// </summary>
-        [JsonProperty("TransformAction")]
+        [Newtonsoft.Json.JsonProperty("TransformAction")]
         public string TransformAction{ get; set; }
 
         /// <summary>
         /// <p>规则名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>替换值</p>
         /// </summary>
-        [JsonProperty("ReplaceValue")]
+        [Newtonsoft.Json.JsonProperty("ReplaceValue")]
         public string ReplaceValue{ get; set; }
 
         /// <summary>
         /// <p>优先级</p>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// <p>是否开启</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

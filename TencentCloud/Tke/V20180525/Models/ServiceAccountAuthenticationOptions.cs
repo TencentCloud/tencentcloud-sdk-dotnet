@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceAccountAuthenticationOptions : AbstractModel
+    public class ServiceAccountAuthenticationOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 使用TKE默认issuer和jwksuri
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UseTKEDefault")]
+        [Newtonsoft.Json.JsonProperty("UseTKEDefault")]
         public bool? UseTKEDefault{ get; set; }
 
         /// <summary>
         /// service-account-issuer
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// service-account-jwks-uri
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JWKSURI")]
+        [Newtonsoft.Json.JsonProperty("JWKSURI")]
         public string JWKSURI{ get; set; }
 
         /// <summary>
         /// 如果为true，则会自动创建允许匿名用户访问'/.well-known/openid-configuration'和/openid/v1/jwks的rbac规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoCreateDiscoveryAnonymousAuth")]
+        [Newtonsoft.Json.JsonProperty("AutoCreateDiscoveryAnonymousAuth")]
         public bool? AutoCreateDiscoveryAnonymousAuth{ get; set; }
 
 

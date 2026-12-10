@@ -17,278 +17,276 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskResponseInfo : AbstractModel
+    public class TaskResponseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务所属Database的名称。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 任务数据量。
         /// </summary>
-        [JsonProperty("DataAmount")]
+        [Newtonsoft.Json.JsonProperty("DataAmount")]
         public long? DataAmount{ get; set; }
 
         /// <summary>
         /// 任务Id。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 计算耗时，单位： ms
         /// </summary>
-        [JsonProperty("UsedTime")]
+        [Newtonsoft.Json.JsonProperty("UsedTime")]
         public long? UsedTime{ get; set; }
 
         /// <summary>
         /// 任务输出路径。
         /// </summary>
-        [JsonProperty("OutputPath")]
+        [Newtonsoft.Json.JsonProperty("OutputPath")]
         public string OutputPath{ get; set; }
 
         /// <summary>
         /// 任务创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务状态：0 初始化， 1 执行中， 2 执行成功，3 数据写入中，4 排队中。-1 执行失败，-3 已取消。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// 任务SQL类型，DDL|DML等
         /// </summary>
-        [JsonProperty("SQLType")]
+        [Newtonsoft.Json.JsonProperty("SQLType")]
         public string SQLType{ get; set; }
 
         /// <summary>
         /// 任务SQL语句
         /// </summary>
-        [JsonProperty("SQL")]
+        [Newtonsoft.Json.JsonProperty("SQL")]
         public string SQL{ get; set; }
 
         /// <summary>
         /// 结果是否过期。
         /// </summary>
-        [JsonProperty("ResultExpired")]
+        [Newtonsoft.Json.JsonProperty("ResultExpired")]
         public bool? ResultExpired{ get; set; }
 
         /// <summary>
         /// 数据影响统计信息。
         /// </summary>
-        [JsonProperty("RowAffectInfo")]
+        [Newtonsoft.Json.JsonProperty("RowAffectInfo")]
         public string RowAffectInfo{ get; set; }
 
         /// <summary>
         /// 任务结果数据表。
         /// </summary>
-        [JsonProperty("DataSet")]
+        [Newtonsoft.Json.JsonProperty("DataSet")]
         public string DataSet{ get; set; }
 
         /// <summary>
         /// 失败信息, 例如：errorMessage。该字段已废弃。
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
         /// <summary>
         /// 任务执行进度num/100(%)
         /// </summary>
-        [JsonProperty("Percentage")]
+        [Newtonsoft.Json.JsonProperty("Percentage")]
         public long? Percentage{ get; set; }
 
         /// <summary>
         /// 任务执行输出信息。
         /// </summary>
-        [JsonProperty("OutputMessage")]
+        [Newtonsoft.Json.JsonProperty("OutputMessage")]
         public string OutputMessage{ get; set; }
 
         /// <summary>
         /// 执行SQL的引擎类型
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 任务进度明细
         /// </summary>
-        [JsonProperty("ProgressDetail")]
+        [Newtonsoft.Json.JsonProperty("ProgressDetail")]
         public string ProgressDetail{ get; set; }
 
         /// <summary>
         /// 任务结束时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 计算资源id
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// 执行sql的子uin
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string OperateUin{ get; set; }
 
         /// <summary>
         /// 计算资源名字
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// 导入类型是本地导入还是cos
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
         /// <summary>
         /// 导入配置
         /// </summary>
-        [JsonProperty("InputConf")]
+        [Newtonsoft.Json.JsonProperty("InputConf")]
         public string InputConf{ get; set; }
 
         /// <summary>
         /// 数据条数
         /// </summary>
-        [JsonProperty("DataNumber")]
+        [Newtonsoft.Json.JsonProperty("DataNumber")]
         public long? DataNumber{ get; set; }
 
         /// <summary>
         /// 查询数据能不能下载
         /// </summary>
-        [JsonProperty("CanDownload")]
+        [Newtonsoft.Json.JsonProperty("CanDownload")]
         public bool? CanDownload{ get; set; }
 
         /// <summary>
         /// 用户别名
         /// </summary>
-        [JsonProperty("UserAlias")]
+        [Newtonsoft.Json.JsonProperty("UserAlias")]
         public string UserAlias{ get; set; }
 
         /// <summary>
         /// spark应用作业名
         /// </summary>
-        [JsonProperty("SparkJobName")]
+        [Newtonsoft.Json.JsonProperty("SparkJobName")]
         public string SparkJobName{ get; set; }
 
         /// <summary>
         /// spark应用作业Id
         /// </summary>
-        [JsonProperty("SparkJobId")]
+        [Newtonsoft.Json.JsonProperty("SparkJobId")]
         public string SparkJobId{ get; set; }
 
         /// <summary>
         /// spark应用入口jar文件
         /// </summary>
-        [JsonProperty("SparkJobFile")]
+        [Newtonsoft.Json.JsonProperty("SparkJobFile")]
         public string SparkJobFile{ get; set; }
 
         /// <summary>
         /// spark ui url
         /// </summary>
-        [JsonProperty("UiUrl")]
+        [Newtonsoft.Json.JsonProperty("UiUrl")]
         public string UiUrl{ get; set; }
 
         /// <summary>
         /// 任务耗时，单位： ms
         /// </summary>
-        [JsonProperty("TotalTime")]
+        [Newtonsoft.Json.JsonProperty("TotalTime")]
         public long? TotalTime{ get; set; }
 
         /// <summary>
         /// spark app job执行task的程序入口参数
         /// </summary>
-        [JsonProperty("CmdArgs")]
+        [Newtonsoft.Json.JsonProperty("CmdArgs")]
         public string CmdArgs{ get; set; }
 
         /// <summary>
         /// 集群镜像大版本名称
         /// </summary>
-        [JsonProperty("ImageVersion")]
+        [Newtonsoft.Json.JsonProperty("ImageVersion")]
         public string ImageVersion{ get; set; }
 
         /// <summary>
         /// driver规格：small,medium,large,xlarge；内存型(引擎类型)：m.small,m.medium,m.large,m.xlarge
         /// </summary>
-        [JsonProperty("DriverSize")]
+        [Newtonsoft.Json.JsonProperty("DriverSize")]
         public string DriverSize{ get; set; }
 
         /// <summary>
         /// executor规格：small,medium,large,xlarge；内存型(引擎类型)：m.small,m.medium,m.large,m.xlarge
         /// </summary>
-        [JsonProperty("ExecutorSize")]
+        [Newtonsoft.Json.JsonProperty("ExecutorSize")]
         public string ExecutorSize{ get; set; }
 
         /// <summary>
         /// 指定executor数量，最小值为1，最大值小于集群规格
         /// </summary>
-        [JsonProperty("ExecutorNums")]
+        [Newtonsoft.Json.JsonProperty("ExecutorNums")]
         public ulong? ExecutorNums{ get; set; }
 
         /// <summary>
         /// 指定executor max数量（动态配置场景下），最小值为1，最大值小于集群规格（当ExecutorMaxNumbers小于ExecutorNums时，改值设定为ExecutorNums）
         /// </summary>
-        [JsonProperty("ExecutorMaxNumbers")]
+        [Newtonsoft.Json.JsonProperty("ExecutorMaxNumbers")]
         public ulong? ExecutorMaxNumbers{ get; set; }
 
         /// <summary>
         /// 任务公共指标数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CommonMetrics")]
+        [Newtonsoft.Json.JsonProperty("CommonMetrics")]
         public CommonMetrics CommonMetrics{ get; set; }
 
         /// <summary>
         /// spark任务指标数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SparkMonitorMetrics")]
+        [Newtonsoft.Json.JsonProperty("SparkMonitorMetrics")]
         public SparkMonitorMetrics SparkMonitorMetrics{ get; set; }
 
         /// <summary>
         /// presto任务指标数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrestoMonitorMetrics")]
+        [Newtonsoft.Json.JsonProperty("PrestoMonitorMetrics")]
         public PrestoMonitorMetrics PrestoMonitorMetrics{ get; set; }
 
         /// <summary>
         /// 结果文件格式：默认为csv
         /// </summary>
-        [JsonProperty("ResultFormat")]
+        [Newtonsoft.Json.JsonProperty("ResultFormat")]
         public string ResultFormat{ get; set; }
 
         /// <summary>
         /// 引擎类型，SparkSQL：SparkSQL 引擎；SparkBatch：Spark作业引擎；PrestoSQL：Presto引擎
         /// </summary>
-        [JsonProperty("EngineTypeDetail")]
+        [Newtonsoft.Json.JsonProperty("EngineTypeDetail")]
         public string EngineTypeDetail{ get; set; }
 
         /// <summary>
         /// spark引擎资源组名称
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// 任务执行耗时
         /// </summary>
-        [JsonProperty("JobTimeSum")]
+        [Newtonsoft.Json.JsonProperty("JobTimeSum")]
         public long? JobTimeSum{ get; set; }
 
 

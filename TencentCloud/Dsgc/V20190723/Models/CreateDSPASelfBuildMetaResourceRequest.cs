@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDSPASelfBuildMetaResourceRequest : AbstractModel
+    public class CreateDSPASelfBuildMetaResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dspa实例ID。
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
@@ -36,31 +34,31 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// postgre_like_proto -- Postgre协议类关系型数据库。
         /// 其他闭源协议的数据库如SqlServer、Oracle等暂不支持。
         /// </summary>
-        [JsonProperty("MetaType")]
+        [Newtonsoft.Json.JsonProperty("MetaType")]
         public string MetaType{ get; set; }
 
         /// <summary>
         /// 资源所处地域。
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// 自建云资源ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 自建云资源的VPC ID。
         /// </summary>
-        [JsonProperty("ResourceUniqueVpcId")]
+        [Newtonsoft.Json.JsonProperty("ResourceUniqueVpcId")]
         public string ResourceUniqueVpcId{ get; set; }
 
         /// <summary>
         /// 自建云资源的Subnet ID。
         /// </summary>
-        [JsonProperty("ResourceUniqueSubnetId")]
+        [Newtonsoft.Json.JsonProperty("ResourceUniqueSubnetId")]
         public string ResourceUniqueSubnetId{ get; set; }
 
         /// <summary>
@@ -68,39 +66,39 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// cvm - 通过云服务器直接访问。
         /// clb - 通过LB的方式进行访问。
         /// </summary>
-        [JsonProperty("ResourceAccessType")]
+        [Newtonsoft.Json.JsonProperty("ResourceAccessType")]
         public string ResourceAccessType{ get; set; }
 
         /// <summary>
         /// 可用于访问自建云资源的IP。
         /// emr的连接不需要使用该字段
         /// </summary>
-        [JsonProperty("ResourceVip")]
+        [Newtonsoft.Json.JsonProperty("ResourceVip")]
         public string ResourceVip{ get; set; }
 
         /// <summary>
         /// 可用于访问自建云资源的端口。
         /// emr的连接不需要使用该字段
         /// </summary>
-        [JsonProperty("ResourceVPort")]
+        [Newtonsoft.Json.JsonProperty("ResourceVPort")]
         public ulong? ResourceVPort{ get; set; }
 
         /// <summary>
         /// 账户名。如果emr_hive的连接方式为“LDAP”，则复用该字段
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 账户密码。如果emr_hive的连接方式为“LDAP”，则复用该字段
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 资源名称，1-60个字符。
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
@@ -109,19 +107,19 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// sid
         /// serviceName
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 实例值
         /// </summary>
-        [JsonProperty("InstanceValue")]
+        [Newtonsoft.Json.JsonProperty("InstanceValue")]
         public string InstanceValue{ get; set; }
 
         /// <summary>
         /// 授权范围（all:授权整个数据源 manual:手动指定数据库）
         /// </summary>
-        [JsonProperty("AuthRange")]
+        [Newtonsoft.Json.JsonProperty("AuthRange")]
         public string AuthRange{ get; set; }
 
 

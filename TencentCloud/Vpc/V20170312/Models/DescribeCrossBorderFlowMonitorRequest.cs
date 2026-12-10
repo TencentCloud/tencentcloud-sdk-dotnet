@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCrossBorderFlowMonitorRequest : AbstractModel
+    public class DescribeCrossBorderFlowMonitorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源地域。
         /// </summary>
-        [JsonProperty("SourceRegion")]
+        [Newtonsoft.Json.JsonProperty("SourceRegion")]
         public string SourceRegion{ get; set; }
 
         /// <summary>
         /// 目的地域。
         /// </summary>
-        [JsonProperty("DestinationRegion")]
+        [Newtonsoft.Json.JsonProperty("DestinationRegion")]
         public string DestinationRegion{ get; set; }
 
         /// <summary>
         /// 云联网ID。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 云联网所属账号。
         /// </summary>
-        [JsonProperty("CcnUin")]
+        [Newtonsoft.Json.JsonProperty("CcnUin")]
         public string CcnUin{ get; set; }
 
         /// <summary>
         /// 时间粒度。单位为:秒，如60为60s的时间粒度
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 开始时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

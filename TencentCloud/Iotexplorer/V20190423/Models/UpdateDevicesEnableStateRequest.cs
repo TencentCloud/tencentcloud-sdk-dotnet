@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDevicesEnableStateRequest : AbstractModel
+    public class UpdateDevicesEnableStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 多个设备标识
         /// </summary>
-        [JsonProperty("DevicesItems")]
+        [Newtonsoft.Json.JsonProperty("DevicesItems")]
         public DevicesItem[] DevicesItems{ get; set; }
 
         /// <summary>
         /// 1：启用；0：禁用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

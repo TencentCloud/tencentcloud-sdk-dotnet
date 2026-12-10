@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetStatisticDataByNameRequest : AbstractModel
+    public class GetStatisticDataByNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备名。若不指定设备，可传&quot;-1&quot;</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>统计开始时间，单位：s</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
         /// <p>统计结束时间，单位：s</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>时间粒度</p><p>枚举值：</p><ul><li>1： 按小时统计</li><li>2： 按天统计</li><li>3： 按分钟统计</li><li>4： 按5分钟统计</li></ul>
         /// </summary>
-        [JsonProperty("TimeGranularity")]
+        [Newtonsoft.Json.JsonProperty("TimeGranularity")]
         public long? TimeGranularity{ get; set; }
 
         /// <summary>
         /// <p>接入区域。取值范围：[&#39;MC&#39;,&#39;AP&#39;,&#39;EU&#39;,&#39;AM&#39;] MC=中国大陆 AP=亚太 EU=欧洲 AM=美洲。不填代表全量区域。</p>
         /// </summary>
-        [JsonProperty("AccessRegion")]
+        [Newtonsoft.Json.JsonProperty("AccessRegion")]
         public string AccessRegion{ get; set; }
 
         /// <summary>
         /// <p>网关类型。0：公有云网关；1：自有网关。不传默认为0。</p>
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public long? GatewayType{ get; set; }
 
         /// <summary>
         /// <p>设备名列表，最多10个设备，下载多个设备流量时使用，此时DeviceName可传&quot;-1&quot;</p>
         /// </summary>
-        [JsonProperty("DeviceList")]
+        [Newtonsoft.Json.JsonProperty("DeviceList")]
         public string[] DeviceList{ get; set; }
 
         /// <summary>
         /// <p>设备分组ID，若不指定分组则不传，按分组下载数据时使用</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>应用ID，若不指定应用不填，按应用下载数据时使用</p>
         /// </summary>
-        [JsonProperty("MpApplicationId")]
+        [Newtonsoft.Json.JsonProperty("MpApplicationId")]
         public string MpApplicationId{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEmrApplicationStaticsRequest : AbstractModel
+    public class DescribeEmrApplicationStaticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 起始时间，时间戳（秒）
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间，时间戳（秒）
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 过滤的队列名
         /// </summary>
-        [JsonProperty("Queues")]
+        [Newtonsoft.Json.JsonProperty("Queues")]
         public string[] Queues{ get; set; }
 
         /// <summary>
         /// 过滤的用户名
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public string[] Users{ get; set; }
 
         /// <summary>
         /// 过滤的作业类型
         /// </summary>
-        [JsonProperty("ApplicationTypes")]
+        [Newtonsoft.Json.JsonProperty("ApplicationTypes")]
         public string[] ApplicationTypes{ get; set; }
 
         /// <summary>
         /// 分组字段，可选：queue, user, applicationType
         /// </summary>
-        [JsonProperty("GroupBy")]
+        [Newtonsoft.Json.JsonProperty("GroupBy")]
         public string[] GroupBy{ get; set; }
 
         /// <summary>
         /// 排序字段，可选：sumMemorySeconds, sumVCoreSeconds, sumHDFSBytesWritten, sumHDFSBytesRead
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 是否顺序排序，0-逆序，1-正序
         /// </summary>
-        [JsonProperty("IsAsc")]
+        [Newtonsoft.Json.JsonProperty("IsAsc")]
         public long? IsAsc{ get; set; }
 
         /// <summary>
         /// 页号
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 页容量，范围为[10,100]
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

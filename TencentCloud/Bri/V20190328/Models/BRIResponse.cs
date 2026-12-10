@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bri.V20190328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BRIResponse : AbstractModel
+    public class BRIResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险分值，取值[0,100], 分值越高风险越高
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Bri.V20190328.Models
         /// 3) 风险   说明: APK为外挂或色情等风险应用
         /// 4) 病毒   说明: APK为包含恶意代码的恶意软件,可能破坏系统或者其他app正常使用
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
 

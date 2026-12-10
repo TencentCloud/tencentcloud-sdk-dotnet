@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComponentInfoResponse : AbstractModel
+    public class DescribeComponentInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组件ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 组件名称。
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
@@ -41,25 +39,25 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>WEB：web组件</li>
         /// <li>SYSTEM：系统组件</li>
         /// </summary>
-        [JsonProperty("ComponentType")]
+        [Newtonsoft.Json.JsonProperty("ComponentType")]
         public string ComponentType{ get; set; }
 
         /// <summary>
         /// 组件官网。
         /// </summary>
-        [JsonProperty("Homepage")]
+        [Newtonsoft.Json.JsonProperty("Homepage")]
         public string Homepage{ get; set; }
 
         /// <summary>
         /// 组件描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

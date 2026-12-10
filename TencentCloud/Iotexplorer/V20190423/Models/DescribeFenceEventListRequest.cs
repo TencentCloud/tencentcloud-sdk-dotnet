@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFenceEventListRequest : AbstractModel
+    public class DescribeFenceEventListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 围栏告警信息的查询起始时间，Unix时间，单位为毫秒
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 围栏告警信息的查询结束时间，Unix时间，单位为毫秒
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 围栏Id
         /// </summary>
-        [JsonProperty("FenceId")]
+        [Newtonsoft.Json.JsonProperty("FenceId")]
         public long? FenceId{ get; set; }
 
         /// <summary>
         /// 翻页偏移量，0起始
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 最大返回结果数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 告警对应的产品Id
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 告警对应的设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
 

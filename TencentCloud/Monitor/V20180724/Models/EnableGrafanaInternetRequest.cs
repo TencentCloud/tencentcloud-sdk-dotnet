@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableGrafanaInternetRequest : AbstractModel
+    public class EnableGrafanaInternetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Grafana 实例 ID，例如：grafana-kleu3gt0
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 开启或关闭公网访问，true为开启，false 为不开启
         /// </summary>
-        [JsonProperty("EnableInternet")]
+        [Newtonsoft.Json.JsonProperty("EnableInternet")]
         public bool? EnableInternet{ get; set; }
 
 

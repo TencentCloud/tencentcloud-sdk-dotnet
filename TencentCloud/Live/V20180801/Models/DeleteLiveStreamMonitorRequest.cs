@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLiveStreamMonitorRequest : AbstractModel
+    public class DeleteLiveStreamMonitorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监播任务ID
         /// </summary>
-        [JsonProperty("MonitorId")]
+        [Newtonsoft.Json.JsonProperty("MonitorId")]
         public string MonitorId{ get; set; }
 
 

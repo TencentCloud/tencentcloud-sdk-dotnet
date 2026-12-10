@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageFIlter : AbstractModel
+    public class ImageFIlter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤字段名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 过滤值
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
         /// 是否反选
         /// </summary>
-        [JsonProperty("Negative")]
+        [Newtonsoft.Json.JsonProperty("Negative")]
         public bool? Negative{ get; set; }
 
 

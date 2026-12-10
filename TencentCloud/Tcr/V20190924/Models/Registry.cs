@@ -17,126 +17,124 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Registry : AbstractModel
+    public class Registry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("RegistryName")]
+        [Newtonsoft.Json.JsonProperty("RegistryName")]
         public string RegistryName{ get; set; }
 
         /// <summary>
         /// <p>实例规格</p>
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// <p>实例状态。有以下状态：<br>Pending, 初始化中<br>Deploying, 创建中<br>Running, 运行中<br>Unhealthy, 状态异常<br>FailedCreated, 创建失败<br>FailedUpdated, 更新失败<br>Bucket-Error, 存储桶异常<br>Isolate, 待回收<br>Deleting, 删除中<br>DeleteBucketFailed, 实例删除存储桶失败<br>DeleteFailed, 实例删除失败</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>实例的公共访问地址</p>
         /// </summary>
-        [JsonProperty("PublicDomain")]
+        [Newtonsoft.Json.JsonProperty("PublicDomain")]
         public string PublicDomain{ get; set; }
 
         /// <summary>
         /// <p>实例创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>地域名称</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>地域Id</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// <p>是否支持匿名</p>
         /// </summary>
-        [JsonProperty("EnableAnonymous")]
+        [Newtonsoft.Json.JsonProperty("EnableAnonymous")]
         public bool? EnableAnonymous{ get; set; }
 
         /// <summary>
         /// <p>Token有效时间，单位：小时</p>
         /// </summary>
-        [JsonProperty("TokenValidTime")]
+        [Newtonsoft.Json.JsonProperty("TokenValidTime")]
         public ulong? TokenValidTime{ get; set; }
 
         /// <summary>
         /// <p>实例内部访问地址</p>
         /// </summary>
-        [JsonProperty("InternalEndpoint")]
+        [Newtonsoft.Json.JsonProperty("InternalEndpoint")]
         public string InternalEndpoint{ get; set; }
 
         /// <summary>
         /// <p>实例云标签</p>
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification TagSpecification{ get; set; }
 
         /// <summary>
         /// <p>实例过期时间（预付费）</p>
         /// </summary>
-        [JsonProperty("ExpiredAt")]
+        [Newtonsoft.Json.JsonProperty("ExpiredAt")]
         public string ExpiredAt{ get; set; }
 
         /// <summary>
         /// <p>实例付费类型，0表示后付费，1表示预付费</p>
         /// </summary>
-        [JsonProperty("PayMod")]
+        [Newtonsoft.Json.JsonProperty("PayMod")]
         public long? PayMod{ get; set; }
 
         /// <summary>
         /// <p>预付费续费标识，0表示手动续费，1表示自动续费，2不续费并且不通知</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>是否开启实例删除保护，false表示不开启</p>
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
         /// <summary>
         /// <p>是否支持AI特性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AIFeature")]
+        [Newtonsoft.Json.JsonProperty("AIFeature")]
         public bool? AIFeature{ get; set; }
 
         /// <summary>
         /// <p>cos桶是否开启多AZ特性</p>
         /// </summary>
-        [JsonProperty("EnableCosMAZ")]
+        [Newtonsoft.Json.JsonProperty("EnableCosMAZ")]
         public bool? EnableCosMAZ{ get; set; }
 
         /// <summary>
         /// <p>cos桶是否开启版本控制</p>
         /// </summary>
-        [JsonProperty("EnableCosVersioning")]
+        [Newtonsoft.Json.JsonProperty("EnableCosVersioning")]
         public bool? EnableCosVersioning{ get; set; }
 
 

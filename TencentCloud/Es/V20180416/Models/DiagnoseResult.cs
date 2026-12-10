@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiagnoseResult : AbstractModel
+    public class DiagnoseResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 诊断报告ID
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// 诊断触发时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 诊断是否完成
         /// </summary>
-        [JsonProperty("Completed")]
+        [Newtonsoft.Json.JsonProperty("Completed")]
         public bool? Completed{ get; set; }
 
         /// <summary>
         /// 诊断总得分
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 诊断类型，2 定时诊断，3 客户手动触发诊断
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public long? JobType{ get; set; }
 
         /// <summary>
         /// 诊断参数，如诊断时间，诊断索引等
         /// </summary>
-        [JsonProperty("JobParam")]
+        [Newtonsoft.Json.JsonProperty("JobParam")]
         public JobParam JobParam{ get; set; }
 
         /// <summary>
         /// 诊断项结果列表
         /// </summary>
-        [JsonProperty("JobResults")]
+        [Newtonsoft.Json.JsonProperty("JobResults")]
         public DiagnoseJobResult[] JobResults{ get; set; }
 
 

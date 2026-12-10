@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Fmu.V20191213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RGBAInfo : AbstractModel
+    public class RGBAInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// R通道数值。[0,255]。
         /// </summary>
-        [JsonProperty("R")]
+        [Newtonsoft.Json.JsonProperty("R")]
         public long? R{ get; set; }
 
         /// <summary>
         /// G通道数值。[0,255]。
         /// </summary>
-        [JsonProperty("G")]
+        [Newtonsoft.Json.JsonProperty("G")]
         public long? G{ get; set; }
 
         /// <summary>
         /// B通道数值。[0,255]。
         /// </summary>
-        [JsonProperty("B")]
+        [Newtonsoft.Json.JsonProperty("B")]
         public long? B{ get; set; }
 
         /// <summary>
         /// A通道数值。[0,100]。建议取值50。
         /// </summary>
-        [JsonProperty("A")]
+        [Newtonsoft.Json.JsonProperty("A")]
         public long? A{ get; set; }
 
 

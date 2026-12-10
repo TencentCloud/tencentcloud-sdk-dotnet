@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryMetricItem : AbstractModel
+    public class QueryMetricItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指标名</p>
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// <p>同比，现支持 CompareByYesterday (与昨天相比)和CompareByLastWeek (与上周相比)</p>
         /// </summary>
-        [JsonProperty("Compares")]
+        [Newtonsoft.Json.JsonProperty("Compares")]
         public string[] Compares{ get; set; }
 
         /// <summary>
         /// <p>同比，已弃用，不建议使用</p>
         /// </summary>
-        [JsonProperty("Compare")]
+        [Newtonsoft.Json.JsonProperty("Compare")]
         public string Compare{ get; set; }
 
 

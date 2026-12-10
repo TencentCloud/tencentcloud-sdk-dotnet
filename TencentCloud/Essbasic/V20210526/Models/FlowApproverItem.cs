@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowApproverItem : AbstractModel
+    public class FlowApproverItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同编号
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 签署方信息，如角色ID、角色名称等
         /// </summary>
-        [JsonProperty("Approvers")]
+        [Newtonsoft.Json.JsonProperty("Approvers")]
         public ApproverItem[] Approvers{ get; set; }
 
 

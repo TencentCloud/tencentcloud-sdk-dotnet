@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteIdlFilesRequest : AbstractModel
+    public class DeleteIdlFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IDL所属集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 待删除的IDL文件信息列表
         /// </summary>
-        [JsonProperty("IdlFiles")]
+        [Newtonsoft.Json.JsonProperty("IdlFiles")]
         public IdlFileInfo[] IdlFiles{ get; set; }
 
 

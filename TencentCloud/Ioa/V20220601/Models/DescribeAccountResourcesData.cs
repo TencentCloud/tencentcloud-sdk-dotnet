@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountResourcesData : AbstractModel
+    public class DescribeAccountResourcesData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源对象
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public DescribeAccountResourcesItems[] Items{ get; set; }
 
 

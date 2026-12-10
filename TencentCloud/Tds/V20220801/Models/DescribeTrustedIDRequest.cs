@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tds.V20220801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrustedIDRequest : AbstractModel
+    public class DescribeTrustedIDRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户端通过SDK获取的设备Token
         /// </summary>
-        [JsonProperty("DeviceToken")]
+        [Newtonsoft.Json.JsonProperty("DeviceToken")]
         public string DeviceToken{ get; set; }
 
 

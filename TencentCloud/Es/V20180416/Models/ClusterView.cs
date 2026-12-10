@@ -17,145 +17,143 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterView : AbstractModel
+    public class ClusterView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群健康状态
         /// </summary>
-        [JsonProperty("Health")]
+        [Newtonsoft.Json.JsonProperty("Health")]
         public float? Health{ get; set; }
 
         /// <summary>
         /// 集群是否可见
         /// </summary>
-        [JsonProperty("Visible")]
+        [Newtonsoft.Json.JsonProperty("Visible")]
         public float? Visible{ get; set; }
 
         /// <summary>
         /// 集群是否熔断
         /// </summary>
-        [JsonProperty("Break")]
+        [Newtonsoft.Json.JsonProperty("Break")]
         public float? Break{ get; set; }
 
         /// <summary>
         /// 平均磁盘使用率
         /// </summary>
-        [JsonProperty("AvgDiskUsage")]
+        [Newtonsoft.Json.JsonProperty("AvgDiskUsage")]
         public float? AvgDiskUsage{ get; set; }
 
         /// <summary>
         /// 平均内存使用率
         /// </summary>
-        [JsonProperty("AvgMemUsage")]
+        [Newtonsoft.Json.JsonProperty("AvgMemUsage")]
         public float? AvgMemUsage{ get; set; }
 
         /// <summary>
         /// 平均cpu使用率
         /// </summary>
-        [JsonProperty("AvgCpuUsage")]
+        [Newtonsoft.Json.JsonProperty("AvgCpuUsage")]
         public float? AvgCpuUsage{ get; set; }
 
         /// <summary>
         /// 集群总存储大小
         /// </summary>
-        [JsonProperty("TotalDiskSize")]
+        [Newtonsoft.Json.JsonProperty("TotalDiskSize")]
         public ulong? TotalDiskSize{ get; set; }
 
         /// <summary>
         /// 客户端请求节点
         /// </summary>
-        [JsonProperty("TargetNodeTypes")]
+        [Newtonsoft.Json.JsonProperty("TargetNodeTypes")]
         public string[] TargetNodeTypes{ get; set; }
 
         /// <summary>
         /// 在线节点数
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public long? NodeNum{ get; set; }
 
         /// <summary>
         /// 总节点数
         /// </summary>
-        [JsonProperty("TotalNodeNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNodeNum")]
         public long? TotalNodeNum{ get; set; }
 
         /// <summary>
         /// 数据节点数
         /// </summary>
-        [JsonProperty("DataNodeNum")]
+        [Newtonsoft.Json.JsonProperty("DataNodeNum")]
         public long? DataNodeNum{ get; set; }
 
         /// <summary>
         /// 索引数
         /// </summary>
-        [JsonProperty("IndexNum")]
+        [Newtonsoft.Json.JsonProperty("IndexNum")]
         public long? IndexNum{ get; set; }
 
         /// <summary>
         /// 文档数
         /// </summary>
-        [JsonProperty("DocNum")]
+        [Newtonsoft.Json.JsonProperty("DocNum")]
         public long? DocNum{ get; set; }
 
         /// <summary>
         /// 磁盘已使用字节数
         /// </summary>
-        [JsonProperty("DiskUsedInBytes")]
+        [Newtonsoft.Json.JsonProperty("DiskUsedInBytes")]
         public long? DiskUsedInBytes{ get; set; }
 
         /// <summary>
         /// 分片个数
         /// </summary>
-        [JsonProperty("ShardNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNum")]
         public long? ShardNum{ get; set; }
 
         /// <summary>
         /// 主分片个数
         /// </summary>
-        [JsonProperty("PrimaryShardNum")]
+        [Newtonsoft.Json.JsonProperty("PrimaryShardNum")]
         public long? PrimaryShardNum{ get; set; }
 
         /// <summary>
         /// 迁移中的分片个数
         /// </summary>
-        [JsonProperty("RelocatingShardNum")]
+        [Newtonsoft.Json.JsonProperty("RelocatingShardNum")]
         public long? RelocatingShardNum{ get; set; }
 
         /// <summary>
         /// 初始化中的分片个数
         /// </summary>
-        [JsonProperty("InitializingShardNum")]
+        [Newtonsoft.Json.JsonProperty("InitializingShardNum")]
         public long? InitializingShardNum{ get; set; }
 
         /// <summary>
         /// 未分配的分片个数
         /// </summary>
-        [JsonProperty("UnassignedShardNum")]
+        [Newtonsoft.Json.JsonProperty("UnassignedShardNum")]
         public long? UnassignedShardNum{ get; set; }
 
         /// <summary>
         /// 企业版COS存储容量大小，单位GB
         /// </summary>
-        [JsonProperty("TotalCosStorage")]
+        [Newtonsoft.Json.JsonProperty("TotalCosStorage")]
         public long? TotalCosStorage{ get; set; }
 
         /// <summary>
         /// 企业版集群可搜索快照cos存放的bucket名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SearchableSnapshotCosBucket")]
+        [Newtonsoft.Json.JsonProperty("SearchableSnapshotCosBucket")]
         public string SearchableSnapshotCosBucket{ get; set; }
 
         /// <summary>
         /// 企业版集群可搜索快照cos所属appid
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SearchableSnapshotCosAppId")]
+        [Newtonsoft.Json.JsonProperty("SearchableSnapshotCosAppId")]
         public string SearchableSnapshotCosAppId{ get; set; }
 
 

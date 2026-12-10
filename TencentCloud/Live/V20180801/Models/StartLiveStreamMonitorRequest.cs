@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartLiveStreamMonitorRequest : AbstractModel
+    public class StartLiveStreamMonitorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监播ID。
         /// </summary>
-        [JsonProperty("MonitorId")]
+        [Newtonsoft.Json.JsonProperty("MonitorId")]
         public string MonitorId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 取值范围 InputIndex必须已经存在。
         /// 不填默认无声音输出。
         /// </summary>
-        [JsonProperty("AudibleInputIndexList")]
+        [Newtonsoft.Json.JsonProperty("AudibleInputIndexList")]
         public ulong?[] AudibleInputIndexList{ get; set; }
 
 

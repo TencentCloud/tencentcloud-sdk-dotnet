@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MessageEnrichmentRulePriority : AbstractModel
+    public class MessageEnrichmentRulePriority : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息属性增强规则id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 优先级
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
 

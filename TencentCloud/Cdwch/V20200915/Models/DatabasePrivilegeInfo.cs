@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabasePrivilegeInfo : AbstractModel
+    public class DatabasePrivilegeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 库表权限，SELECT、INSERT_ALL、ALTER、TRUNCATE、DROP_TABLE、CREATE_TABLE、DROP_DATABASE
         /// </summary>
-        [JsonProperty("DatabasePrivileges")]
+        [Newtonsoft.Json.JsonProperty("DatabasePrivileges")]
         public string[] DatabasePrivileges{ get; set; }
 
         /// <summary>
         /// 库下面的表权限
         /// </summary>
-        [JsonProperty("TablePrivilegeList")]
+        [Newtonsoft.Json.JsonProperty("TablePrivilegeList")]
         public TablePrivilegeInfo[] TablePrivilegeList{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneViralAIGC : AbstractModel
+    public class CloneViralAIGC : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>视频时长</p><p>取值范围：[4, 30]</p><p>指定时取值范围随档位不同：flash 为 2-15, pro 为 4-30。</p>
+        /// <p>视频时长</p><p>取值范围：[4, 30]</p><p>指定时取值范围随档位不同：flash 为 4-15, pro 为 4-30。</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// <p>宽高比。可选 9:16、16:9、3:4、4:3、1:1、21:9、adaptive（自适应参考视频，flash 档不支持）。</p>
         /// </summary>
-        [JsonProperty("AspectRatio")]
+        [Newtonsoft.Json.JsonProperty("AspectRatio")]
         public string AspectRatio{ get; set; }
 
         /// <summary>
         /// <p>分辨率。支持720p（默认）/1080p</p>
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// <p>模式。可选 pro（专业版）、 flash（高级版，默认）</p>
         /// </summary>
-        [JsonProperty("ModelTier")]
+        [Newtonsoft.Json.JsonProperty("ModelTier")]
         public string ModelTier{ get; set; }
 
         /// <summary>
         /// <p>深度估计结果是否含音频， 默认不含</p>
         /// </summary>
-        [JsonProperty("DepthWithAudio")]
+        [Newtonsoft.Json.JsonProperty("DepthWithAudio")]
         public bool? DepthWithAudio{ get; set; }
 
 

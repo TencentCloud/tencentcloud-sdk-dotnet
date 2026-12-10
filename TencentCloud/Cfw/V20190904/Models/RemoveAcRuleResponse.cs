@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveAcRuleResponse : AbstractModel
+    public class RemoveAcRuleResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除成功后返回被删除策略的uuid
         /// </summary>
-        [JsonProperty("RuleUuid")]
+        [Newtonsoft.Json.JsonProperty("RuleUuid")]
         public long? RuleUuid{ get; set; }
 
         /// <summary>
         /// 0代表成功，-1代表失败
         /// </summary>
-        [JsonProperty("ReturnCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public long? ReturnCode{ get; set; }
 
         /// <summary>
         /// success代表成功，failed代表失败
         /// </summary>
-        [JsonProperty("ReturnMsg")]
+        [Newtonsoft.Json.JsonProperty("ReturnMsg")]
         public string ReturnMsg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

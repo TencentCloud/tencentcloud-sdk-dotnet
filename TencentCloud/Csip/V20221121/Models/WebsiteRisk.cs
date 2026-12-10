@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebsiteRisk : AbstractModel
+    public class WebsiteRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 影响资产
         /// </summary>
-        [JsonProperty("AffectAsset")]
+        [Newtonsoft.Json.JsonProperty("AffectAsset")]
         public string AffectAsset{ get; set; }
 
         /// <summary>
         /// 风险等级，low-低危，high-高危，middle-中危，info-提示，extreme-严重。
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 最近识别时间
         /// </summary>
-        [JsonProperty("RecentTime")]
+        [Newtonsoft.Json.JsonProperty("RecentTime")]
         public string RecentTime{ get; set; }
 
         /// <summary>
         /// 首次识别时间
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// 状态，0未处理、1已处置、2已忽略
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// ID,处理风险使用
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 前端索引
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 用户appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 用户昵称
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// 用户uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 风险链接
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// 风险文件地址
         /// </summary>
-        [JsonProperty("URLPath")]
+        [Newtonsoft.Json.JsonProperty("URLPath")]
         public string URLPath{ get; set; }
 
         /// <summary>
         /// 实例类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("DetectEngine")]
+        [Newtonsoft.Json.JsonProperty("DetectEngine")]
         public string DetectEngine{ get; set; }
 
         /// <summary>
         /// 结果描述
         /// </summary>
-        [JsonProperty("ResultDescribe")]
+        [Newtonsoft.Json.JsonProperty("ResultDescribe")]
         public string ResultDescribe{ get; set; }
 
         /// <summary>
         /// 源地址url
         /// </summary>
-        [JsonProperty("SourceURL")]
+        [Newtonsoft.Json.JsonProperty("SourceURL")]
         public string SourceURL{ get; set; }
 
         /// <summary>
         /// 源文件地址
         /// </summary>
-        [JsonProperty("SourceURLPath")]
+        [Newtonsoft.Json.JsonProperty("SourceURLPath")]
         public string SourceURLPath{ get; set; }
 
 

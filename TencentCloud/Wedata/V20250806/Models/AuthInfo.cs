@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthInfo : AbstractModel
+    public class AuthInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 授权给的目标项目id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthProjectIds")]
+        [Newtonsoft.Json.JsonProperty("AuthProjectIds")]
         public string[] AuthProjectIds{ get; set; }
 
         /// <summary>
         /// 授权给的项目下用户列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthUsers")]
+        [Newtonsoft.Json.JsonProperty("AuthUsers")]
         public string[] AuthUsers{ get; set; }
 
 

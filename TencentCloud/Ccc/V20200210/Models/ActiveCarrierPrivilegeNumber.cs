@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActiveCarrierPrivilegeNumber : AbstractModel
+    public class ActiveCarrierPrivilegeNumber : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 主叫号码
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public string Caller{ get; set; }
 
         /// <summary>
         /// 被叫号码
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// 生效unix时间戳(秒)
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
 

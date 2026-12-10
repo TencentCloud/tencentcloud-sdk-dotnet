@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOnlineRecordResponse : AbstractModel
+    public class DescribeOnlineRecordResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - EXCEPTION: 录制异常结束
         /// - FORCE_STOP: 强制停止录制，一般是因为暂停超过90分钟或者录制总时长超过24小时。
         /// </summary>
-        [JsonProperty("FinishReason")]
+        [Newtonsoft.Json.JsonProperty("FinishReason")]
         public string FinishReason{ get; set; }
 
         /// <summary>
         /// 需要查询结果的录制任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -48,81 +46,81 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - STOPPED: 表示录制已停止，正在处理并上传视频
         /// - FINISHED: 表示视频处理并上传完成，成功生成录制结果
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 房间号
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public long? RoomId{ get; set; }
 
         /// <summary>
         /// 白板的群组 Id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 录制用户Id
         /// </summary>
-        [JsonProperty("RecordUserId")]
+        [Newtonsoft.Json.JsonProperty("RecordUserId")]
         public string RecordUserId{ get; set; }
 
         /// <summary>
         /// 实际开始录制时间，Unix 时间戳，单位秒
         /// </summary>
-        [JsonProperty("RecordStartTime")]
+        [Newtonsoft.Json.JsonProperty("RecordStartTime")]
         public long? RecordStartTime{ get; set; }
 
         /// <summary>
         /// 实际停止录制时间，Unix 时间戳，单位秒
         /// </summary>
-        [JsonProperty("RecordStopTime")]
+        [Newtonsoft.Json.JsonProperty("RecordStopTime")]
         public long? RecordStopTime{ get; set; }
 
         /// <summary>
         /// 回放视频总时长（单位：毫秒）
         /// </summary>
-        [JsonProperty("TotalTime")]
+        [Newtonsoft.Json.JsonProperty("TotalTime")]
         public long? TotalTime{ get; set; }
 
         /// <summary>
         /// 录制过程中出现异常的次数
         /// </summary>
-        [JsonProperty("ExceptionCnt")]
+        [Newtonsoft.Json.JsonProperty("ExceptionCnt")]
         public long? ExceptionCnt{ get; set; }
 
         /// <summary>
         /// 拼接视频中被忽略的时间段，只有开启视频拼接功能的时候，这个参数才是有效的
         /// </summary>
-        [JsonProperty("OmittedDurations")]
+        [Newtonsoft.Json.JsonProperty("OmittedDurations")]
         public OmittedDuration[] OmittedDurations{ get; set; }
 
         /// <summary>
         /// 录制视频列表
         /// </summary>
-        [JsonProperty("VideoInfos")]
+        [Newtonsoft.Json.JsonProperty("VideoInfos")]
         public VideoInfo[] VideoInfos{ get; set; }
 
         /// <summary>
         /// 回放URL，需配合信令播放器使用。此字段仅适用于`视频生成模式`
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReplayUrl")]
+        [Newtonsoft.Json.JsonProperty("ReplayUrl")]
         public string ReplayUrl{ get; set; }
 
         /// <summary>
         /// 视频流在录制过程中断流次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Interrupts")]
+        [Newtonsoft.Json.JsonProperty("Interrupts")]
         public Interrupt[] Interrupts{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

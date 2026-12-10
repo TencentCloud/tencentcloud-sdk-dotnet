@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Irp.V20220324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocBehavior : AbstractModel
+    public class DocBehavior : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内容唯一ID，如 2824324234
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// 行为类型
         /// </summary>
-        [JsonProperty("BehaviorType")]
+        [Newtonsoft.Json.JsonProperty("BehaviorType")]
         public long? BehaviorType{ get; set; }
 
         /// <summary>
         /// 行为值
         /// </summary>
-        [JsonProperty("BehaviorValue")]
+        [Newtonsoft.Json.JsonProperty("BehaviorValue")]
         public string BehaviorValue{ get; set; }
 
         /// <summary>
         /// 行为时间戳： 秒级时间戳（默认为当前时间）,不能延迟太久，尽量实时上报，否则会影响推荐结果的准确性。
         /// </summary>
-        [JsonProperty("BehaviorTimestamp")]
+        [Newtonsoft.Json.JsonProperty("BehaviorTimestamp")]
         public long? BehaviorTimestamp{ get; set; }
 
         /// <summary>
         /// 场景id，在控制台创建场景后获取。
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
         /// <summary>
         /// 用户id列表
         /// </summary>
-        [JsonProperty("UserIdList")]
+        [Newtonsoft.Json.JsonProperty("UserIdList")]
         public UserIdInfo[] UserIdList{ get; set; }
 
         /// <summary>
         /// 会话id，使用获取推荐结果中返回的RecTraceId填入。<br>注意：如果和在线推荐请求中的traceId不同，会影响行为特征归因，影响推荐算法效果
         /// </summary>
-        [JsonProperty("RecTraceId")]
+        [Newtonsoft.Json.JsonProperty("RecTraceId")]
         public string RecTraceId{ get; set; }
 
         /// <summary>
         /// 算法来源：用来区分行为来源于哪个算法。值为**business，tencent，other** 三者之一<br>● business 表示业务自己的算法对照组<br>● tencent 为腾讯算法<br>● other 为其他算法
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 物料类型
         /// </summary>
-        [JsonProperty("ItemType")]
+        [Newtonsoft.Json.JsonProperty("ItemType")]
         public long? ItemType{ get; set; }
 
         /// <summary>
         /// 微信开放平台上查看appId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 回传video_over事件的时候，回传的用户播放视频的总时长（真正播放的，拖动不算，单位为秒）
         /// </summary>
-        [JsonProperty("VideoPlayDuration")]
+        [Newtonsoft.Json.JsonProperty("VideoPlayDuration")]
         public long? VideoPlayDuration{ get; set; }
 
         /// <summary>
         /// 来源物料内容：用来标识在指定内容页面产生的行为，如需要统计用户在A内容详情页里，对推荐内容B点击等行为，则ReferrerItemId代表内容A，ItemId代表内容B
         /// </summary>
-        [JsonProperty("ReferrerItemId")]
+        [Newtonsoft.Json.JsonProperty("ReferrerItemId")]
         public string ReferrerItemId{ get; set; }
 
         /// <summary>
         /// 国家，统一用简写，比如中国则填写CN
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// 省
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// 城市
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 区县
         /// </summary>
-        [JsonProperty("District")]
+        [Newtonsoft.Json.JsonProperty("District")]
         public string District{ get; set; }
 
         /// <summary>
         /// 客户端ip
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// 客户端网络类型
         /// </summary>
-        [JsonProperty("Network")]
+        [Newtonsoft.Json.JsonProperty("Network")]
         public string Network{ get; set; }
 
         /// <summary>
         /// 客户端平台，ios/android/h5
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 客户端app版本
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// 操作系统版本
         /// </summary>
-        [JsonProperty("OsVersion")]
+        [Newtonsoft.Json.JsonProperty("OsVersion")]
         public string OsVersion{ get; set; }
 
         /// <summary>
         /// 机型
         /// </summary>
-        [JsonProperty("DeviceModel")]
+        [Newtonsoft.Json.JsonProperty("DeviceModel")]
         public string DeviceModel{ get; set; }
 
         /// <summary>
         /// json字符串，用于行为数据的扩展
         /// </summary>
-        [JsonProperty("Extension")]
+        [Newtonsoft.Json.JsonProperty("Extension")]
         public string Extension{ get; set; }
 
 

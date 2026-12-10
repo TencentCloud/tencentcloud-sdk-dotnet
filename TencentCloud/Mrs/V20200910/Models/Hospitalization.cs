@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Hospitalization : AbstractModel
+    public class Hospitalization : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 入院时间
         /// </summary>
-        [JsonProperty("AdmissionTime")]
+        [Newtonsoft.Json.JsonProperty("AdmissionTime")]
         public string AdmissionTime{ get; set; }
 
         /// <summary>
         /// 出院时间
         /// </summary>
-        [JsonProperty("DischargeTime")]
+        [Newtonsoft.Json.JsonProperty("DischargeTime")]
         public string DischargeTime{ get; set; }
 
         /// <summary>
         /// 住院天数
         /// </summary>
-        [JsonProperty("AdmissionDays")]
+        [Newtonsoft.Json.JsonProperty("AdmissionDays")]
         public string AdmissionDays{ get; set; }
 
         /// <summary>
         /// 入院诊断
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdmissionDignosis")]
+        [Newtonsoft.Json.JsonProperty("AdmissionDignosis")]
         [System.Obsolete]
         public string AdmissionDignosis{ get; set; }
 
         /// <summary>
         /// 入院情况
         /// </summary>
-        [JsonProperty("AdmissionCondition")]
+        [Newtonsoft.Json.JsonProperty("AdmissionCondition")]
         public string AdmissionCondition{ get; set; }
 
         /// <summary>
         /// 诊疗经过
         /// </summary>
-        [JsonProperty("DiagnosisTreatment")]
+        [Newtonsoft.Json.JsonProperty("DiagnosisTreatment")]
         public string DiagnosisTreatment{ get; set; }
 
         /// <summary>
         /// 出院诊断
         /// </summary>
-        [JsonProperty("DischargeDiagnosis")]
+        [Newtonsoft.Json.JsonProperty("DischargeDiagnosis")]
         public string DischargeDiagnosis{ get; set; }
 
         /// <summary>
         /// 出院医嘱
         /// </summary>
-        [JsonProperty("DischargeInstruction")]
+        [Newtonsoft.Json.JsonProperty("DischargeInstruction")]
         public string DischargeInstruction{ get; set; }
 
         /// <summary>
         /// 入院诊断
         /// </summary>
-        [JsonProperty("AdmissionDiagnosis")]
+        [Newtonsoft.Json.JsonProperty("AdmissionDiagnosis")]
         public string AdmissionDiagnosis{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

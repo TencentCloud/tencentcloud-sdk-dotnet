@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaFieldResultDataSample : AbstractModel
+    public class DspaFieldResultDataSample : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据样本
         /// </summary>
-        [JsonProperty("DataSample")]
+        [Newtonsoft.Json.JsonProperty("DataSample")]
         public string DataSample{ get; set; }
 
 

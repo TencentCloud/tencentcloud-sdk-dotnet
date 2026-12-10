@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobResponse : AbstractModel
+    public class DescribeJobResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作业ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 作业名称
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// 可用区信息
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 作业优先级
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 作业状态
         /// </summary>
-        [JsonProperty("JobState")]
+        [Newtonsoft.Json.JsonProperty("JobState")]
         public string JobState{ get; set; }
 
         /// <summary>
         /// 创建时间。按照ISO8601标准表示，并且使用UTC时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 结束时间。按照ISO8601标准表示，并且使用UTC时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 任务视图信息
         /// </summary>
-        [JsonProperty("TaskSet")]
+        [Newtonsoft.Json.JsonProperty("TaskSet")]
         public TaskView[] TaskSet{ get; set; }
 
         /// <summary>
         /// 任务间依赖信息
         /// </summary>
-        [JsonProperty("DependenceSet")]
+        [Newtonsoft.Json.JsonProperty("DependenceSet")]
         public Dependence[] DependenceSet{ get; set; }
 
         /// <summary>
         /// 任务统计指标
         /// </summary>
-        [JsonProperty("TaskMetrics")]
+        [Newtonsoft.Json.JsonProperty("TaskMetrics")]
         public TaskMetrics TaskMetrics{ get; set; }
 
         /// <summary>
         /// 任务实例统计指标
         /// </summary>
-        [JsonProperty("TaskInstanceMetrics")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceMetrics")]
         public TaskInstanceMetrics TaskInstanceMetrics{ get; set; }
 
         /// <summary>
         /// 作业失败原因
         /// </summary>
-        [JsonProperty("StateReason")]
+        [Newtonsoft.Json.JsonProperty("StateReason")]
         public string StateReason{ get; set; }
 
         /// <summary>
         /// 作业绑定的标签列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 下一步动作
         /// </summary>
-        [JsonProperty("NextAction")]
+        [Newtonsoft.Json.JsonProperty("NextAction")]
         public string NextAction{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

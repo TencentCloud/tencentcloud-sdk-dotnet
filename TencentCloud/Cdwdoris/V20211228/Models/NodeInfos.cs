@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeInfos : AbstractModel
+    public class NodeInfos : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// 节点状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 节点ip
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 节点角色
         /// </summary>
-        [JsonProperty("NodeRole")]
+        [Newtonsoft.Json.JsonProperty("NodeRole")]
         public string NodeRole{ get; set; }
 
         /// <summary>
         /// 组件名
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
         /// 上一次重启时间
         /// </summary>
-        [JsonProperty("LastRestartTime")]
+        [Newtonsoft.Json.JsonProperty("LastRestartTime")]
         public string LastRestartTime{ get; set; }
 
         /// <summary>
         /// id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 计算组id
         /// </summary>
-        [JsonProperty("ComputeGroupId")]
+        [Newtonsoft.Json.JsonProperty("ComputeGroupId")]
         public string ComputeGroupId{ get; set; }
 
         /// <summary>
         /// rip
         /// </summary>
-        [JsonProperty("RIp")]
+        [Newtonsoft.Json.JsonProperty("RIp")]
         public string RIp{ get; set; }
 
         /// <summary>
         /// 虚拟可用区
         /// </summary>
-        [JsonProperty("VirtualZone")]
+        [Newtonsoft.Json.JsonProperty("VirtualZone")]
         public string VirtualZone{ get; set; }
 
         /// <summary>
         /// 是否有fdb
         /// </summary>
-        [JsonProperty("HasFDB")]
+        [Newtonsoft.Json.JsonProperty("HasFDB")]
         public bool? HasFDB{ get; set; }
 
 

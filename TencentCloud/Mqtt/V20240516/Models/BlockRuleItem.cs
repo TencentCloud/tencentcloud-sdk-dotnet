@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlockRuleItem : AbstractModel
+    public class BlockRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>封禁策略名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>封禁策略类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>备注信息</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>包含规则</p>
         /// </summary>
-        [JsonProperty("Include")]
+        [Newtonsoft.Json.JsonProperty("Include")]
         public string Include{ get; set; }
 
         /// <summary>
         /// <p>排除规则</p>
         /// </summary>
-        [JsonProperty("Excludes")]
+        [Newtonsoft.Json.JsonProperty("Excludes")]
         public string[] Excludes{ get; set; }
 
         /// <summary>
         /// <p>过期时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
 

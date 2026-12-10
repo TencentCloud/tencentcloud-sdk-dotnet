@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiLevelTag : AbstractModel
+    public class MultiLevelTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 树状标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public L1Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// 标签在识别结果中的定位信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppearInfo")]
+        [Newtonsoft.Json.JsonProperty("AppearInfo")]
         public AppearInfo AppearInfo{ get; set; }
 
 

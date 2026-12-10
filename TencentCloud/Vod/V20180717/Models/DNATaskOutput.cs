@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DNATaskOutput : AbstractModel
+    public class DNATaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>命中的参考媒资 FileId。</p>
         /// </summary>
-        [JsonProperty("RefFileId")]
+        [Newtonsoft.Json.JsonProperty("RefFileId")]
         public string RefFileId{ get; set; }
 
         /// <summary>
         /// <p>查询媒资命中片段起始时间。</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("QueryStartSec")]
+        [Newtonsoft.Json.JsonProperty("QueryStartSec")]
         public float? QueryStartSec{ get; set; }
 
         /// <summary>
         /// <p>查询媒资命中片段结束时间。</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("QueryEndSec")]
+        [Newtonsoft.Json.JsonProperty("QueryEndSec")]
         public float? QueryEndSec{ get; set; }
 
         /// <summary>
         /// <p>参考媒资对应片段起始时间。</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("RefStartSec")]
+        [Newtonsoft.Json.JsonProperty("RefStartSec")]
         public float? RefStartSec{ get; set; }
 
         /// <summary>
         /// <p>参考媒资对应片段结束时间。</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("RefEndSec")]
+        [Newtonsoft.Json.JsonProperty("RefEndSec")]
         public float? RefEndSec{ get; set; }
 
         /// <summary>
         /// <p>匹配置信度。</p><p>取值范围：[0, 1]</p>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// <p>变速比（1.0 表示原速，非 1 表示加速或者减速）。</p>
         /// </summary>
-        [JsonProperty("SpeedRatio")]
+        [Newtonsoft.Json.JsonProperty("SpeedRatio")]
         public float? SpeedRatio{ get; set; }
 
 

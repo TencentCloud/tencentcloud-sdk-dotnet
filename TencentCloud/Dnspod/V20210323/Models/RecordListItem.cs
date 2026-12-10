@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordListItem : AbstractModel
+    public class RecordListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 记录Id
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public ulong? RecordId{ get; set; }
 
         /// <summary>
         /// 记录值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 记录状态，启用：ENABLE，暂停：DISABLE
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public string UpdatedOn{ get; set; }
 
         /// <summary>
         /// 主机名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 记录线路
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public string Line{ get; set; }
 
         /// <summary>
         /// 线路Id
         /// </summary>
-        [JsonProperty("LineId")]
+        [Newtonsoft.Json.JsonProperty("LineId")]
         public string LineId{ get; set; }
 
         /// <summary>
         /// 记录类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 记录权重，用于负载均衡记录
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// 记录监控状态，正常：OK，告警：WARN，宕机：DOWN，未设置监控或监控暂停则为空
         /// </summary>
-        [JsonProperty("MonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("MonitorStatus")]
         public string MonitorStatus{ get; set; }
 
         /// <summary>
         /// 记录备注说明
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 记录缓存时间，单位：秒
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public ulong? TTL{ get; set; }
 
         /// <summary>
         /// MX值
         /// </summary>
-        [JsonProperty("MX")]
+        [Newtonsoft.Json.JsonProperty("MX")]
         public ulong? MX{ get; set; }
 
         /// <summary>
         /// 是否是默认的ns记录
         /// </summary>
-        [JsonProperty("DefaultNS")]
+        [Newtonsoft.Json.JsonProperty("DefaultNS")]
         public bool? DefaultNS{ get; set; }
 
 

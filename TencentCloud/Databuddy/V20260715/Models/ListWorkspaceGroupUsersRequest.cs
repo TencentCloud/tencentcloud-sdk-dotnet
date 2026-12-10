@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListWorkspaceGroupUsersRequest : AbstractModel
+    public class ListWorkspaceGroupUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间id</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>用户组ID，可通过 ListWorkspaceGroups 接口获取</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>关键字，支持按用户名模糊搜索</p>
         /// </summary>
-        [JsonProperty("NameKeywords")]
+        [Newtonsoft.Json.JsonProperty("NameKeywords")]
         public string NameKeywords{ get; set; }
 
         /// <summary>
         /// <p>用户UIN列表，按UIN精确筛选</p>
         /// </summary>
-        [JsonProperty("UserUins")]
+        [Newtonsoft.Json.JsonProperty("UserUins")]
         public string[] UserUins{ get; set; }
 
         /// <summary>
         /// <p>&quot;OrderBys&quot;: [{&quot;Name&quot;: &quot;CreateTime&quot;, &quot;Direction&quot;: &quot;DESC&quot; }]</p>
         /// </summary>
-        [JsonProperty("OrderBys")]
+        [Newtonsoft.Json.JsonProperty("OrderBys")]
         public OrderBy[] OrderBys{ get; set; }
 
         /// <summary>
         /// <p>页码，从1开始，默认1</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页大小</p><p>取值范围：[1, 100]</p><p>默认值：10</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

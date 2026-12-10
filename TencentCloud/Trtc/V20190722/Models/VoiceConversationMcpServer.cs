@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceConversationMcpServer : AbstractModel
+    public class VoiceConversationMcpServer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>mcp唯一标识符。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>接入地址。</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>请求超时，单位ms，默认 5000。待确认范围。</p><p>单位：毫秒。</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// <p>自定义请求header，用于填写鉴权等信息。</p>
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public KeyValueItem[] Headers{ get; set; }
 
         /// <summary>
         /// <p>工具使用白名单。</p>
         /// </summary>
-        [JsonProperty("ToolList")]
+        [Newtonsoft.Json.JsonProperty("ToolList")]
         public string[] ToolList{ get; set; }
 
 

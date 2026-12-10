@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccountDescriptionRequest : AbstractModel
+    public class ModifyAccountDescriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，格式如：cdb-c1nl9rpv，与云数据库控制台页面中显示的实例 ID 相同。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 云数据库账号。可通过 [DescribeAccounts](https://cloud.tencent.com/document/api/236/17499) 接口获取。
         /// </summary>
-        [JsonProperty("Accounts")]
+        [Newtonsoft.Json.JsonProperty("Accounts")]
         public Account[] Accounts{ get; set; }
 
         /// <summary>
         /// 数据库账号的备注信息。最多支持输入255个字符。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

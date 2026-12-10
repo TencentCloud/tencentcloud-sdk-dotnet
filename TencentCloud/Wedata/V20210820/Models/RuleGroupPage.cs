@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleGroupPage : AbstractModel
+    public class RuleGroupPage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询结果总数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 规则组列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public RuleGroup[] Items{ get; set; }
 
         /// <summary>
         /// 已开启监控任务数量（在查询结果总量中）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MonitorEnabledCount")]
+        [Newtonsoft.Json.JsonProperty("MonitorEnabledCount")]
         public ulong? MonitorEnabledCount{ get; set; }
 
 

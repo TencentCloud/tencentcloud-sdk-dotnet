@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HPCInstance : AbstractModel
+    public class HPCInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// CPU数量
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public long? CPU{ get; set; }
 
         /// <summary>
         /// 内存
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 计费类型
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 系统名称
         /// </summary>
-        [JsonProperty("OSName")]
+        [Newtonsoft.Json.JsonProperty("OSName")]
         public string OSName{ get; set; }
 
         /// <summary>
         /// 系统盘
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public HPCDisk SystemDisk{ get; set; }
 
         /// <summary>
         /// GPU
         /// </summary>
-        [JsonProperty("GPUInfo")]
+        [Newtonsoft.Json.JsonProperty("GPUInfo")]
         public HPCGPUInfo GPUInfo{ get; set; }
 
         /// <summary>
         /// 内网IP地址
         /// </summary>
-        [JsonProperty("PrivateIPAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIPAddresses")]
         public string[] PrivateIPAddresses{ get; set; }
 
         /// <summary>
         /// 公网IP地址
         /// </summary>
-        [JsonProperty("PublicIPAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicIPAddresses")]
         public string[] PublicIPAddresses{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 节点网络信息
         /// </summary>
-        [JsonProperty("InternetInfo")]
+        [Newtonsoft.Json.JsonProperty("InternetInfo")]
         public HPCInternetInfo InternetInfo{ get; set; }
 
 

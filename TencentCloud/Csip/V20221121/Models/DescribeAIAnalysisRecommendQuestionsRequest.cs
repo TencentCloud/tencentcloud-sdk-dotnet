@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIAnalysisRecommendQuestionsRequest : AbstractModel
+    public class DescribeAIAnalysisRecommendQuestionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>问答的SessionID</p>
         /// </summary>
-        [JsonProperty("SessionID")]
+        [Newtonsoft.Json.JsonProperty("SessionID")]
         public string SessionID{ get; set; }
 
 

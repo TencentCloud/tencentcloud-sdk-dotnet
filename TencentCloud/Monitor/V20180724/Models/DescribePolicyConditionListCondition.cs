@@ -17,69 +17,67 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListCondition : AbstractModel
+    public class DescribePolicyConditionListCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略视图名称</p>
         /// </summary>
-        [JsonProperty("PolicyViewName")]
+        [Newtonsoft.Json.JsonProperty("PolicyViewName")]
         public string PolicyViewName{ get; set; }
 
         /// <summary>
         /// <p>事件告警条件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventMetrics")]
+        [Newtonsoft.Json.JsonProperty("EventMetrics")]
         public DescribePolicyConditionListEventMetric[] EventMetrics{ get; set; }
 
         /// <summary>
         /// <p>是否支持多地域</p>
         /// </summary>
-        [JsonProperty("IsSupportMultiRegion")]
+        [Newtonsoft.Json.JsonProperty("IsSupportMultiRegion")]
         public bool? IsSupportMultiRegion{ get; set; }
 
         /// <summary>
         /// <p>指标告警条件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public DescribePolicyConditionListMetric[] Metrics{ get; set; }
 
         /// <summary>
         /// <p>策略类型名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>排序id</p>
         /// </summary>
-        [JsonProperty("SortId")]
+        [Newtonsoft.Json.JsonProperty("SortId")]
         public long? SortId{ get; set; }
 
         /// <summary>
         /// <p>是否支持默认策略</p>
         /// </summary>
-        [JsonProperty("SupportDefault")]
+        [Newtonsoft.Json.JsonProperty("SupportDefault")]
         public bool? SupportDefault{ get; set; }
 
         /// <summary>
         /// <p>支持该策略类型的地域列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportRegions")]
+        [Newtonsoft.Json.JsonProperty("SupportRegions")]
         public string[] SupportRegions{ get; set; }
 
         /// <summary>
         /// <p>弃用信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeprecatingInfo")]
+        [Newtonsoft.Json.JsonProperty("DeprecatingInfo")]
         public DescribePolicyConditionListResponseDeprecatingInfo DeprecatingInfo{ get; set; }
 
 

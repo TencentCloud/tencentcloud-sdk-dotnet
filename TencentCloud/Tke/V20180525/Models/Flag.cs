@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Flag : AbstractModel
+    public class Flag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 参数类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 参数描述
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public string Usage{ get; set; }
 
         /// <summary>
         /// 参数默认值
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
         /// <summary>
         /// 参数可选范围（目前包含range和in两种，"[]"代表range，如"[1, 5]"表示参数必须>=1且 <=5, "()"代表in， 如"('aa', 'bb')"表示参数只能为字符串'aa'或者'bb'，该参数为空表示不校验）
         /// </summary>
-        [JsonProperty("Constraint")]
+        [Newtonsoft.Json.JsonProperty("Constraint")]
         public string Constraint{ get; set; }
 
 

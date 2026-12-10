@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaPreknownInfo : AbstractModel
+    public class MediaPreknownInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒资文件类型，参见MediaPreknownInfo结构体定义
         /// </summary>
-        [JsonProperty("MediaType")]
+        [Newtonsoft.Json.JsonProperty("MediaType")]
         public long? MediaType{ get; set; }
 
         /// <summary>
         /// 媒资素材一级类型，参见MediaPreknownInfo结构体定义
         /// </summary>
-        [JsonProperty("MediaLabel")]
+        [Newtonsoft.Json.JsonProperty("MediaLabel")]
         public long? MediaLabel{ get; set; }
 
         /// <summary>
         /// 媒资素材二级类型，参见MediaPreknownInfo结构体定义
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MediaSecondLabel")]
+        [Newtonsoft.Json.JsonProperty("MediaSecondLabel")]
         public long? MediaSecondLabel{ get; set; }
 
         /// <summary>
         /// 媒资音频类型，参见MediaPreknownInfo结构体定义
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MediaLang")]
+        [Newtonsoft.Json.JsonProperty("MediaLang")]
         public long? MediaLang{ get; set; }
 
 

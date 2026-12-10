@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayVul : AbstractModel
+    public class DisplayVul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主键ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 公共字段
         /// </summary>
-        [JsonProperty("DisplayToolCommon")]
+        [Newtonsoft.Json.JsonProperty("DisplayToolCommon")]
         public DisplayToolCommon DisplayToolCommon{ get; set; }
 
         /// <summary>
         /// 解析的IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Url地址
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 风险等级：1：提示, 2:低危, 3:中危, 4:高危, 5: 严重
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 是否修复，0:未修复，1:已修复
         /// </summary>
-        [JsonProperty("RepairStatus")]
+        [Newtonsoft.Json.JsonProperty("RepairStatus")]
         public long? RepairStatus{ get; set; }
 
         /// <summary>
         /// 建议
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 发现时间
         /// </summary>
-        [JsonProperty("DiscoverTime")]
+        [Newtonsoft.Json.JsonProperty("DiscoverTime")]
         public string DiscoverTime{ get; set; }
 
         /// <summary>
         /// AI研判
         /// </summary>
-        [JsonProperty("AiJudge")]
+        [Newtonsoft.Json.JsonProperty("AiJudge")]
         public string AiJudge{ get; set; }
 
         /// <summary>
         /// 状态：unrepaired:未修复，repaired:已修复, offline:资产已下线, ignore:已忽略
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 上次复测时间
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
         /// <summary>
         /// 是否为云资产：0-非云资产 1-是云资产
         /// </summary>
-        [JsonProperty("IsCloudAsset")]
+        [Newtonsoft.Json.JsonProperty("IsCloudAsset")]
         public long? IsCloudAsset{ get; set; }
 
         /// <summary>
         /// 云资产是否下线：-1-已下线 0-正常
         /// </summary>
-        [JsonProperty("CloudAssetStatus")]
+        [Newtonsoft.Json.JsonProperty("CloudAssetStatus")]
         public long? CloudAssetStatus{ get; set; }
 
         /// <summary>
         /// 域名解析状态 1:异常 0:正常
         /// </summary>
-        [JsonProperty("AnalysisState")]
+        [Newtonsoft.Json.JsonProperty("AnalysisState")]
         public long? AnalysisState{ get; set; }
 
 

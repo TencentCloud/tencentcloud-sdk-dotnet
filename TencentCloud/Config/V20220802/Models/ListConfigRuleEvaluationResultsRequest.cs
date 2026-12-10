@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListConfigRuleEvaluationResultsRequest : AbstractModel
+    public class ListConfigRuleEvaluationResultsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("ConfigRuleId")]
+        [Newtonsoft.Json.JsonProperty("ConfigRuleId")]
         public string ConfigRuleId{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 当前页
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string[] ResourceType{ get; set; }
 
         /// <summary>
         /// 评估结果 COMPLIANT：合规   NON_COMPLIANT：不合规
         /// </summary>
-        [JsonProperty("ComplianceType")]
+        [Newtonsoft.Json.JsonProperty("ComplianceType")]
         public string[] ComplianceType{ get; set; }
 
 

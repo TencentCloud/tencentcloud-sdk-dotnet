@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePatchInfoResponse : AbstractModel
+    public class DescribePatchInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// kb编号
         /// </summary>
-        [JsonProperty("KbNo")]
+        [Newtonsoft.Json.JsonProperty("KbNo")]
         public string KbNo{ get; set; }
 
         /// <summary>
         /// kb名称
         /// </summary>
-        [JsonProperty("PatchName")]
+        [Newtonsoft.Json.JsonProperty("PatchName")]
         public string PatchName{ get; set; }
 
         /// <summary>
         /// kb 发布日期
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// 参考链接
         /// </summary>
-        [JsonProperty("ReferUrl")]
+        [Newtonsoft.Json.JsonProperty("ReferUrl")]
         public string ReferUrl{ get; set; }
 
         /// <summary>
         /// 包含漏洞数
         /// </summary>
-        [JsonProperty("VulCount")]
+        [Newtonsoft.Json.JsonProperty("VulCount")]
         public ulong? VulCount{ get; set; }
 
         /// <summary>
         /// 补丁关联的漏洞详情列表
         /// </summary>
-        [JsonProperty("RelateVulInfoList")]
+        [Newtonsoft.Json.JsonProperty("RelateVulInfoList")]
         public RelateVulInfo[] RelateVulInfoList{ get; set; }
 
         /// <summary>
         /// 补丁id
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public ulong? KbId{ get; set; }
 
         /// <summary>
         /// 关联的漏洞CveId，多个id由","分隔
         /// </summary>
-        [JsonProperty("RelateVulCveId")]
+        [Newtonsoft.Json.JsonProperty("RelateVulCveId")]
         public string RelateVulCveId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

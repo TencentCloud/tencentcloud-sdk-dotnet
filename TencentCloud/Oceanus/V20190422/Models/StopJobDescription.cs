@@ -17,24 +17,28 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopJobDescription : AbstractModel
+    public class StopJobDescription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 作业Id
+        /// <p>作业Id</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
-        /// 停止类型，1 停止 2 暂停
+        /// <p>停止类型，1 停止 2 暂停</p>
         /// </summary>
-        [JsonProperty("StopType")]
+        [Newtonsoft.Json.JsonProperty("StopType")]
         public long? StopType{ get; set; }
+
+        /// <summary>
+        /// <p>实例id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("JobInstanceSerialId")]
+        public string JobInstanceSerialId{ get; set; }
 
 
         /// <summary>
@@ -44,6 +48,7 @@ namespace TencentCloud.Oceanus.V20190422.Models
         {
             this.SetParamSimple(map, prefix + "JobId", this.JobId);
             this.SetParamSimple(map, prefix + "StopType", this.StopType);
+            this.SetParamSimple(map, prefix + "JobInstanceSerialId", this.JobInstanceSerialId);
         }
     }
 }

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConnectAndroidInstanceRequest : AbstractModel
+    public class ConnectAndroidInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户Session信息
         /// </summary>
-        [JsonProperty("ClientSession")]
+        [Newtonsoft.Json.JsonProperty("ClientSession")]
         public string ClientSession{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("AndroidInstanceId")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceId")]
         public string AndroidInstanceId{ get; set; }
 
         /// <summary>
         /// 用户IP，用户客户端的公网IP，用于选择最佳网络链路
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
 

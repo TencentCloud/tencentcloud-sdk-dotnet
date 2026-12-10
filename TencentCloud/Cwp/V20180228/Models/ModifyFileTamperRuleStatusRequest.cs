@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFileTamperRuleStatusRequest : AbstractModel
+    public class ModifyFileTamperRuleStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0: 启用1: 关闭2：删除
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 对应事件id
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// 是否是系统规则 0=系统规则 1=用户自定义规则，系统规则Status 不支持删除
         /// </summary>
-        [JsonProperty("RuleCategory")]
+        [Newtonsoft.Json.JsonProperty("RuleCategory")]
         public ulong? RuleCategory{ get; set; }
 
 

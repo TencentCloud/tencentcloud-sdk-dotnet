@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClawAgentAgentTeamConfig : AbstractModel
+    public class ClawAgentAgentTeamConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启Agent团队协作</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>prompt内容</p>
         /// </summary>
-        [JsonProperty("PromptContent")]
+        [Newtonsoft.Json.JsonProperty("PromptContent")]
         public string PromptContent{ get; set; }
 
 

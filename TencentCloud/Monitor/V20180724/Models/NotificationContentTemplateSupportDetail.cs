@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotificationContentTemplateSupportDetail : AbstractModel
+    public class NotificationContentTemplateSupportDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 变量/函数名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 示例
         /// </summary>
-        [JsonProperty("Example")]
+        [Newtonsoft.Json.JsonProperty("Example")]
         public string Example{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StandardPackageConfig : AbstractModel
+    public class StandardPackageConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高防包购买地域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 防护IP数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProtectIpCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectIpCount")]
         public ulong? ProtectIpCount{ get; set; }
 
         /// <summary>
         /// 防护业务带宽 50Mbps
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 默认为false 不开启
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ElasticBandwidthFlag")]
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidthFlag")]
         public bool? ElasticBandwidthFlag{ get; set; }
 
 

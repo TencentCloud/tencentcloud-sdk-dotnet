@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperationOpsDto : AbstractModel
+    public class OperationOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作是否成功
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
         /// <summary>
         /// 操作结果详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultMsg")]
+        [Newtonsoft.Json.JsonProperty("ResultMsg")]
         public string ResultMsg{ get; set; }
 
         /// <summary>
         /// 操作失败类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorId")]
+        [Newtonsoft.Json.JsonProperty("ErrorId")]
         public string ErrorId{ get; set; }
 
         /// <summary>
         /// 操作失败描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorDesc")]
+        [Newtonsoft.Json.JsonProperty("ErrorDesc")]
         public string ErrorDesc{ get; set; }
 
         /// <summary>
         /// 异步操作记录id
         /// </summary>
-        [JsonProperty("AsyncActionId")]
+        [Newtonsoft.Json.JsonProperty("AsyncActionId")]
         public string AsyncActionId{ get; set; }
 
 

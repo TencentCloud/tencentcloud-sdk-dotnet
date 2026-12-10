@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedisMetricTopProxiesData : AbstractModel
+    public class RedisMetricTopProxiesData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// host
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Proxy Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceProxyId")]
+        [Newtonsoft.Json.JsonProperty("InstanceProxyId")]
         public string InstanceProxyId{ get; set; }
 
         /// <summary>
         /// 端口
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 最新的值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
         /// <summary>
         /// 时间（秒）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong?[] Timestamp{ get; set; }
 
         /// <summary>
         /// 序列数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Series")]
+        [Newtonsoft.Json.JsonProperty("Series")]
         public MonitorFloatMetric[] Series{ get; set; }
 
 

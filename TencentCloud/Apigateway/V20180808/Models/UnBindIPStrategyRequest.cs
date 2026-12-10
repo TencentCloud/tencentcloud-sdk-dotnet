@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnBindIPStrategyRequest : AbstractModel
+    public class UnBindIPStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待解绑的服务唯一ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 待解绑的IP策略唯一ID。
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }
 
         /// <summary>
         /// 待解绑的环境。
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// 待解绑的 API 列表。
         /// </summary>
-        [JsonProperty("UnBindApiIds")]
+        [Newtonsoft.Json.JsonProperty("UnBindApiIds")]
         public string[] UnBindApiIds{ get; set; }
 
 

@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneDomain : AbstractModel
+    public class ZoneDomain : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Custom 或 Preset</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>域名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>域名状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>绑定的环境 slug，默认 Production</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
         /// <p>站点 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>加速区域</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// <p>CNAME</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// <p>主域名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MainDomain")]
+        [Newtonsoft.Json.JsonProperty("MainDomain")]
         public string MainDomain{ get; set; }
 
         /// <summary>
         /// <p>IPv6</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public SwitchConfig Ipv6{ get; set; }
 
         /// <summary>
         /// <p>HTTP/2</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Http2")]
+        [Newtonsoft.Json.JsonProperty("Http2")]
         public SwitchConfig Http2{ get; set; }
 
         /// <summary>
         /// <p>OCSP</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OcspStapling")]
+        [Newtonsoft.Json.JsonProperty("OcspStapling")]
         public SwitchConfig OcspStapling{ get; set; }
 
         /// <summary>
         /// <p>强制 HTTPS</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ForceRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForceRedirect")]
         public ForceRedirectConfig ForceRedirect{ get; set; }
 
         /// <summary>
         /// <p>HSTS</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Hsts")]
+        [Newtonsoft.Json.JsonProperty("Hsts")]
         public HstsConfig Hsts{ get; set; }
 
         /// <summary>
         /// <p>归属校验</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnershipVerification")]
+        [Newtonsoft.Json.JsonProperty("OwnershipVerification")]
         public OwnershipVerification OwnershipVerification{ get; set; }
 
 

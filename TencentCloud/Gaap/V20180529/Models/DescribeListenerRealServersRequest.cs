@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListenerRealServersRequest : AbstractModel
+    public class DescribeListenerRealServersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
 

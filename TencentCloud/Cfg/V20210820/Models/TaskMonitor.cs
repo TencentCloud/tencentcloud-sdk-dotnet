@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskMonitor : AbstractModel
+    public class TaskMonitor : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 演练监控指标ID
         /// </summary>
-        [JsonProperty("TaskMonitorId")]
+        [Newtonsoft.Json.JsonProperty("TaskMonitorId")]
         public long? TaskMonitorId{ get; set; }
 
         /// <summary>
         /// 监控指标ID
         /// </summary>
-        [JsonProperty("MetricId")]
+        [Newtonsoft.Json.JsonProperty("MetricId")]
         public ulong? MetricId{ get; set; }
 
         /// <summary>
         /// 监控指标对象类型ID
         /// </summary>
-        [JsonProperty("TaskMonitorObjectTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskMonitorObjectTypeId")]
         public long? TaskMonitorObjectTypeId{ get; set; }
 
         /// <summary>
         /// 指标名称
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 实例ID列表
         /// </summary>
-        [JsonProperty("InstancesIds")]
+        [Newtonsoft.Json.JsonProperty("InstancesIds")]
         public string[] InstancesIds{ get; set; }
 
         /// <summary>
         /// 中文指标
         /// </summary>
-        [JsonProperty("MetricChineseName")]
+        [Newtonsoft.Json.JsonProperty("MetricChineseName")]
         public string MetricChineseName{ get; set; }
 
         /// <summary>
         /// 单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
 

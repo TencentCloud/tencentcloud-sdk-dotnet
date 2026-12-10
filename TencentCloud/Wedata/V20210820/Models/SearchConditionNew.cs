@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchConditionNew : AbstractModel
+    public class SearchConditionNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询框架，必选
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public SearchConditionInstanceNew Instance{ get; set; }
 
         /// <summary>
         /// 查询关键字（任务Id精确匹配，任务名称模糊匹配），可选
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 排序顺序（asc，desc）
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// 排序列（costTime 运行耗时，startTime 开始时间，state 实例状态，curRunDate 数据时间）
         /// </summary>
-        [JsonProperty("SortCol")]
+        [Newtonsoft.Json.JsonProperty("SortCol")]
         public string SortCol{ get; set; }
 
 

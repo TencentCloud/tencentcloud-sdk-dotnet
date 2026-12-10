@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SequenceData : AbstractModel
+    public class SequenceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则Id值
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 修改前执行顺序
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public ulong? OrderIndex{ get; set; }
 
         /// <summary>
         /// 修改后执行顺序
         /// </summary>
-        [JsonProperty("NewOrderIndex")]
+        [Newtonsoft.Json.JsonProperty("NewOrderIndex")]
         public ulong? NewOrderIndex{ get; set; }
 
 

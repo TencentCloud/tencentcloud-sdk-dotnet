@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntegrationTaskRequest : AbstractModel
+    public class DescribeIntegrationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>项目id</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>任务类型，201: 实时集成任务,   202：离线集成任务，不传默认值为201 实时任务类型</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public ulong? TaskType{ get; set; }
 
         /// <summary>
         /// <p>提交版本号</p>
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public long? InstanceVersion{ get; set; }
 
         /// <summary>
         /// <p>额外参数</p>
         /// </summary>
-        [JsonProperty("ExtConfig")]
+        [Newtonsoft.Json.JsonProperty("ExtConfig")]
         public RecordField[] ExtConfig{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerlessQuotaConfig : AbstractModel
+    public class ServerlessQuotaConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例类型</p><p>枚举值：</p><ul><li>rw： 读写</li><li>ro： 只读</li></ul>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>最大CCU</p>
         /// </summary>
-        [JsonProperty("MaxCcu")]
+        [Newtonsoft.Json.JsonProperty("MaxCcu")]
         public float? MaxCcu{ get; set; }
 
         /// <summary>
         /// <p>开关</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

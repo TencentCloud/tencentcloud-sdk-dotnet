@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tms.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HitPosition : AbstractModel
+    public class HitPosition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>起始下标，含（按 rune/字符计算）,一段文本的起始下标是0</p>
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public long? Start{ get; set; }
 
         /// <summary>
         /// <p>结束下标，不含（按 rune/字符），比如Start：1，End:3,表示第1，第2个字符，不包含第3个字符</p>
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public long? End{ get; set; }
 
 

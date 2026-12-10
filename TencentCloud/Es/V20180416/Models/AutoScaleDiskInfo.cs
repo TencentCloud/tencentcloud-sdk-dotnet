@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScaleDiskInfo : AbstractModel
+    public class AutoScaleDiskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点类型 hotData,warmData
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 0:百分比扩容;1:绝对值扩容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScaleType")]
+        [Newtonsoft.Json.JsonProperty("ScaleType")]
         public ulong? ScaleType{ get; set; }
 
         /// <summary>
         /// 触发阈值,单位%,例如80%
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public ulong? Threshold{ get; set; }
 
         /// <summary>
         /// 触发持续时间,单位分钟,例如60
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 每次扩容比例,单位%,例如20%
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PercentSize")]
+        [Newtonsoft.Json.JsonProperty("PercentSize")]
         public ulong? PercentSize{ get; set; }
 
         /// <summary>
         /// 绝对值扩容,单位GB,例如100GB
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FixSize")]
+        [Newtonsoft.Json.JsonProperty("FixSize")]
         public ulong? FixSize{ get; set; }
 
         /// <summary>
         /// 扩容上限,单位GB,例如500GB
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSize")]
         public ulong? MaxSize{ get; set; }
 
 

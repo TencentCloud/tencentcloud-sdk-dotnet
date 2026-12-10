@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileSystem : AbstractModel
+    public class FileSystem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源所属用户AppId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 文件系统名称
         /// </summary>
-        [JsonProperty("FileSystemName")]
+        [Newtonsoft.Json.JsonProperty("FileSystemName")]
         public string FileSystemName{ get; set; }
 
         /// <summary>
         /// 文件系统描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 文件系统ID
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 文件系统块大小（byte）
         /// </summary>
-        [JsonProperty("BlockSize")]
+        [Newtonsoft.Json.JsonProperty("BlockSize")]
         public ulong? BlockSize{ get; set; }
 
         /// <summary>
         /// 文件系统容量（byte）
         /// </summary>
-        [JsonProperty("CapacityQuota")]
+        [Newtonsoft.Json.JsonProperty("CapacityQuota")]
         public ulong? CapacityQuota{ get; set; }
 
         /// <summary>
         /// 文件系统状态（1：创建中；2：创建成功；3：创建失败）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 超级用户名列表
         /// </summary>
-        [JsonProperty("SuperUsers")]
+        [Newtonsoft.Json.JsonProperty("SuperUsers")]
         public string[] SuperUsers{ get; set; }
 
         /// <summary>
         /// POSIX权限控制
         /// </summary>
-        [JsonProperty("PosixAcl")]
+        [Newtonsoft.Json.JsonProperty("PosixAcl")]
         public bool? PosixAcl{ get; set; }
 
         /// <summary>
         /// 是否打开Ranger地址校验
         /// </summary>
-        [JsonProperty("EnableRanger")]
+        [Newtonsoft.Json.JsonProperty("EnableRanger")]
         public bool? EnableRanger{ get; set; }
 
         /// <summary>
         /// Ranger地址列表
         /// </summary>
-        [JsonProperty("RangerServiceAddresses")]
+        [Newtonsoft.Json.JsonProperty("RangerServiceAddresses")]
         public string[] RangerServiceAddresses{ get; set; }
 
 

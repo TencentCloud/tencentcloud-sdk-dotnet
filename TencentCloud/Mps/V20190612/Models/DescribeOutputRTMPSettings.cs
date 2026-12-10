@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOutputRTMPSettings : AbstractModel
+    public class DescribeOutputRTMPSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空闲超时时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeout")]
         public long? IdleTimeout{ get; set; }
 
         /// <summary>
         /// Chunk大小。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChunkSize")]
+        [Newtonsoft.Json.JsonProperty("ChunkSize")]
         public long? ChunkSize{ get; set; }
 
         /// <summary>
         /// 转推RTMP的目标地址信息列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Destinations")]
+        [Newtonsoft.Json.JsonProperty("Destinations")]
         public RTMPAddressDestination[] Destinations{ get; set; }
 
 

@@ -17,221 +17,219 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceData : AbstractModel
+    public class DescribeDeviceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备ID</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>设备编码（国标设备即我们为设备生成的20位国标编码，rtmp 设备为10 位设备编码）</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// <p>设备名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>设备接入协议，1:RTMP,2:GB</p><p>枚举值：</p><ul><li>1： RTMP</li><li>2： GB</li></ul>
         /// </summary>
-        [JsonProperty("AccessProtocol")]
+        [Newtonsoft.Json.JsonProperty("AccessProtocol")]
         public long? AccessProtocol{ get; set; }
 
         /// <summary>
         /// <p>设备类型，1:IPC,2:NVR</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>设备接入服务节点id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>设备接入服务节点名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>设备流传输协议，1:UDP,2:TCP</p>
         /// </summary>
-        [JsonProperty("TransportProtocol")]
+        [Newtonsoft.Json.JsonProperty("TransportProtocol")]
         public long? TransportProtocol{ get; set; }
 
         /// <summary>
         /// <p>设备密码</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>设备描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>sip服务ID</p>
         /// </summary>
-        [JsonProperty("SipId")]
+        [Newtonsoft.Json.JsonProperty("SipId")]
         public string SipId{ get; set; }
 
         /// <summary>
         /// <p>sip服务域</p>
         /// </summary>
-        [JsonProperty("SipDomain")]
+        [Newtonsoft.Json.JsonProperty("SipDomain")]
         public string SipDomain{ get; set; }
 
         /// <summary>
         /// <p>sip服务IP地址</p>
         /// </summary>
-        [JsonProperty("SipIp")]
+        [Newtonsoft.Json.JsonProperty("SipIp")]
         public string SipIp{ get; set; }
 
         /// <summary>
         /// <p>sip服务端口</p>
         /// </summary>
-        [JsonProperty("SipPort")]
+        [Newtonsoft.Json.JsonProperty("SipPort")]
         public long? SipPort{ get; set; }
 
         /// <summary>
         /// <p>Rtmp设备推流地址(仅rtmp设备有效)</p>
         /// </summary>
-        [JsonProperty("PushStreamUrl")]
+        [Newtonsoft.Json.JsonProperty("PushStreamUrl")]
         public string PushStreamUrl{ get; set; }
 
         /// <summary>
         /// <p>设备状态，0:未注册,1:在线,2:离线,3:禁用</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>设备所属组织ID</p>
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
         /// <summary>
         /// <p>设备接入网关ID（已不再使用，保留用于兼容，可忽略）</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>设备所属网关名称（已不再使用，保留用于兼容，可忽略）</p>
         /// </summary>
-        [JsonProperty("GatewayName")]
+        [Newtonsoft.Json.JsonProperty("GatewayName")]
         public string GatewayName{ get; set; }
 
         /// <summary>
         /// <p>设备网关协议名称（已不再使用，保留用于兼容，可忽略）</p>
         /// </summary>
-        [JsonProperty("ProtocolTypeName")]
+        [Newtonsoft.Json.JsonProperty("ProtocolTypeName")]
         public string ProtocolTypeName{ get; set; }
 
         /// <summary>
         /// <p>网关接入协议类型（已不再使用，保留用于兼容，可忽略）</p>
         /// </summary>
-        [JsonProperty("ProtocolType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolType")]
         public long? ProtocolType{ get; set; }
 
         /// <summary>
         /// <p>设备接入IP（已不再使用，保留用于兼容，可忽略）</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>设备Port（已不再使用，保留用于兼容，可忽略）</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>设备用户名（已不再使用，保留用于兼容，可忽略）</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>设备地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>设备厂商</p>
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// <p>音频关开（0：关闭；1：开启）关闭时丢弃音频</p>
         /// </summary>
-        [JsonProperty("AudioSwitch")]
+        [Newtonsoft.Json.JsonProperty("AudioSwitch")]
         public long? AudioSwitch{ get; set; }
 
         /// <summary>
         /// <p>订阅开关（0：关闭；1：开启）默认开启，开启状态下会订阅设备通道变化，仅国标NVR设备有效</p>
         /// </summary>
-        [JsonProperty("SubscribeSwitch")]
+        [Newtonsoft.Json.JsonProperty("SubscribeSwitch")]
         public long? SubscribeSwitch{ get; set; }
 
         /// <summary>
         /// <p>RTMP推流地址自定义appName</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>RTMP推流地址自定义streamName</p>
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// <p>是否开启静音帧（0：关闭；1 开启）</p>
         /// </summary>
-        [JsonProperty("SilentFrameSwitch")]
+        [Newtonsoft.Json.JsonProperty("SilentFrameSwitch")]
         public long? SilentFrameSwitch{ get; set; }
 
         /// <summary>
         /// <p>Rtmp设备安全认证推流地址(仅rtmp设备有效)</p>
         /// </summary>
-        [JsonProperty("PushStreamSecureUrl")]
+        [Newtonsoft.Json.JsonProperty("PushStreamSecureUrl")]
         public string PushStreamSecureUrl{ get; set; }
 
         /// <summary>
         /// <p>国标SIP域名</p>
         /// </summary>
-        [JsonProperty("SipFQDN")]
+        [Newtonsoft.Json.JsonProperty("SipFQDN")]
         public string SipFQDN{ get; set; }
 
         /// <summary>
         /// <p>国标SIP三网IP地址</p>
         /// </summary>
-        [JsonProperty("SipCarrierEndpoints")]
+        [Newtonsoft.Json.JsonProperty("SipCarrierEndpoints")]
         public SipCarrierEndpoints SipCarrierEndpoints{ get; set; }
 
         /// <summary>
         /// <p>国标校时开关</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul><p>默认值： 1</p>
         /// </summary>
-        [JsonProperty("TimeSyncSwitch")]
+        [Newtonsoft.Json.JsonProperty("TimeSyncSwitch")]
         public long? TimeSyncSwitch{ get; set; }
 
 

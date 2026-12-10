@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectorGroup : AbstractModel
+    public class DetectorGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 线路组id GroupLineId
         /// </summary>
-        [JsonProperty("Gid")]
+        [Newtonsoft.Json.JsonProperty("Gid")]
         public ulong? Gid{ get; set; }
 
         /// <summary>
         /// bgp, international, isp
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// 组名
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// ipv4, ipv6
         /// </summary>
-        [JsonProperty("InternetFamily")]
+        [Newtonsoft.Json.JsonProperty("InternetFamily")]
         public string InternetFamily{ get; set; }
 
         /// <summary>
         /// 支持的套餐类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageSet")]
+        [Newtonsoft.Json.JsonProperty("PackageSet")]
         public string[] PackageSet{ get; set; }
 
 

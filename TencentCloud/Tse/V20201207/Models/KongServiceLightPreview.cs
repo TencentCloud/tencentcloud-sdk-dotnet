@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongServiceLightPreview : AbstractModel
+    public class KongServiceLightPreview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 服务名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 后端配置
         /// </summary>
-        [JsonProperty("UpstreamInfo")]
+        [Newtonsoft.Json.JsonProperty("UpstreamInfo")]
         public KongUpstreamInfo UpstreamInfo{ get; set; }
 
         /// <summary>
         /// 后端类型
         /// </summary>
-        [JsonProperty("UpstreamType")]
+        [Newtonsoft.Json.JsonProperty("UpstreamType")]
         public string UpstreamType{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 请求路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 后端协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 重试次数
         /// </summary>
-        [JsonProperty("Retries")]
+        [Newtonsoft.Json.JsonProperty("Retries")]
         public ulong? Retries{ get; set; }
 
         /// <summary>
         /// 后端延时，单位ms
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
 

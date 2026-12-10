@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceParamItem : AbstractModel
+    public class InstanceParamItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例参数列表
         /// </summary>
-        [JsonProperty("ParamsItems")]
+        [Newtonsoft.Json.JsonProperty("ParamsItems")]
         public ParamItemDetail[] ParamsItems{ get; set; }
 
 

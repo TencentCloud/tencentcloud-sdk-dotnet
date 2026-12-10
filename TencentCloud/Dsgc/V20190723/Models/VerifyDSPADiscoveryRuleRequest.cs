@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyDSPADiscoveryRuleRequest : AbstractModel
+    public class VerifyDSPADiscoveryRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 只能取and 、or两个值其中之一，and：字段和内容同时满足，or：字段和内容满足其一
         /// </summary>
-        [JsonProperty("MatchOperator")]
+        [Newtonsoft.Json.JsonProperty("MatchOperator")]
         public string MatchOperator{ get; set; }
 
         /// <summary>
         /// 字段名包含规则，最大支持选择9项
         /// </summary>
-        [JsonProperty("MetaRule")]
+        [Newtonsoft.Json.JsonProperty("MetaRule")]
         public DataRules MetaRule{ get; set; }
 
         /// <summary>
         /// 内容包含规则，最大支持选择9项
         /// </summary>
-        [JsonProperty("ContentRule")]
+        [Newtonsoft.Json.JsonProperty("ContentRule")]
         public DataRules ContentRule{ get; set; }
 
         /// <summary>
         /// 验证规则字段名，最大长度为1024个字符
         /// </summary>
-        [JsonProperty("VerifyMeta")]
+        [Newtonsoft.Json.JsonProperty("VerifyMeta")]
         public string VerifyMeta{ get; set; }
 
         /// <summary>
         /// 验证规则数据内容，最大长度为1024个字符
         /// </summary>
-        [JsonProperty("VerifyContent")]
+        [Newtonsoft.Json.JsonProperty("VerifyContent")]
         public string VerifyContent{ get; set; }
 
 

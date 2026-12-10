@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloseDBExtranetAccessRequest : AbstractModel
+    public class CloseDBExtranetAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待关闭外网访问的实例ID。形如：dcdbt-ow728lmc，可以通过 DescribeDCDBInstances 查询实例详情获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 是否IPv6，默认0
         /// </summary>
-        [JsonProperty("Ipv6Flag")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Flag")]
         public long? Ipv6Flag{ get; set; }
 
 

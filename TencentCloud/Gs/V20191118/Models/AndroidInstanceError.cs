@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AndroidInstanceError : AbstractModel
+    public class AndroidInstanceError : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓实例 ID
         /// </summary>
-        [JsonProperty("AndroidInstanceId")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceId")]
         public string AndroidInstanceId{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public Error Error{ get; set; }
 
 

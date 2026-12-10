@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceBenchmarkStandardEnable : AbstractModel
+    public class ComplianceBenchmarkStandardEnable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合规标准的ID。
         /// </summary>
-        [JsonProperty("StandardId")]
+        [Newtonsoft.Json.JsonProperty("StandardId")]
         public ulong? StandardId{ get; set; }
 
         /// <summary>
         /// 是否启用合规标准
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
 

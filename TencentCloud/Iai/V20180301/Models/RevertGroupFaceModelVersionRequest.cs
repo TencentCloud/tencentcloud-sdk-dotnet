@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RevertGroupFaceModelVersionRequest : AbstractModel
+    public class RevertGroupFaceModelVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要回滚的升级任务ID。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

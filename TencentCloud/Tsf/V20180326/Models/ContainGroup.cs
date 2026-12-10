@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainGroup : AbstractModel
+    public class ContainGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部署组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 分组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 镜像server
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string Server{ get; set; }
 
         /// <summary>
         /// 镜像名，如/tsf/nginx
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// 镜像版本名称
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 命名空间ID
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// 初始分配的 CPU 核数，对应 K8S request
         /// </summary>
-        [JsonProperty("CpuRequest")]
+        [Newtonsoft.Json.JsonProperty("CpuRequest")]
         public string CpuRequest{ get; set; }
 
         /// <summary>
         /// 最大分配的 CPU 核数，对应 K8S limit
         /// </summary>
-        [JsonProperty("CpuLimit")]
+        [Newtonsoft.Json.JsonProperty("CpuLimit")]
         public string CpuLimit{ get; set; }
 
         /// <summary>
         /// 初始分配的内存 MiB 数，对应 K8S request
         /// </summary>
-        [JsonProperty("MemRequest")]
+        [Newtonsoft.Json.JsonProperty("MemRequest")]
         public string MemRequest{ get; set; }
 
         /// <summary>
         /// 最大分配的内存 MiB 数，对应 K8S limit
         /// </summary>
-        [JsonProperty("MemLimit")]
+        [Newtonsoft.Json.JsonProperty("MemLimit")]
         public string MemLimit{ get; set; }
 
         /// <summary>
         /// 部署组备注
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// KubeInjectEnable值
         /// </summary>
-        [JsonProperty("KubeInjectEnable")]
+        [Newtonsoft.Json.JsonProperty("KubeInjectEnable")]
         public bool? KubeInjectEnable{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
 

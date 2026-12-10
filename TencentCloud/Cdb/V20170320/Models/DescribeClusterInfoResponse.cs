@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterInfoResponse : AbstractModel
+    public class DescribeClusterInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例名称。</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>云盘版实例的读写地址信息。</p>
         /// </summary>
-        [JsonProperty("ReadWriteAddress")]
+        [Newtonsoft.Json.JsonProperty("ReadWriteAddress")]
         public AddressInfo ReadWriteAddress{ get; set; }
 
         /// <summary>
         /// <p>云盘版实例的只读地址信息。</p>
         /// </summary>
-        [JsonProperty("ReadOnlyAddress")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyAddress")]
         public AddressInfo[] ReadOnlyAddress{ get; set; }
 
         /// <summary>
         /// <p>云盘版实例的节点列表信息。</p>
         /// </summary>
-        [JsonProperty("NodeList")]
+        [Newtonsoft.Json.JsonProperty("NodeList")]
         public ClusterNodeInfo[] NodeList{ get; set; }
 
         /// <summary>
         /// <p>只读空间保护阈值,单位GB</p>
         /// </summary>
-        [JsonProperty("ReadonlyLimit")]
+        [Newtonsoft.Json.JsonProperty("ReadonlyLimit")]
         public long? ReadonlyLimit{ get; set; }
 
         /// <summary>
         /// <p>实例节点数。</p>
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

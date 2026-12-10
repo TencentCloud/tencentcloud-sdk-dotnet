@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAutoScalingGroupLastActivitiesRequest : AbstractModel
+    public class DescribeAutoScalingGroupLastActivitiesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 伸缩组ID列表。可通过登录 [控制台](https://console.cloud.tencent.com/autoscaling/group) 或调用接口 [DescribeAutoScalingGroups](https://cloud.tencent.com/document/api/377/20438) ，取返回信息中的 AutoScalingGroupId 获取伸缩组ID。
         /// </summary>
-        [JsonProperty("AutoScalingGroupIds")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupIds")]
         public string[] AutoScalingGroupIds{ get; set; }
 
         /// <summary>
         /// 查询时排除取消类型活动。默认值为 false，表示不排除取消类型活动。
         /// </summary>
-        [JsonProperty("ExcludeCancelledActivity")]
+        [Newtonsoft.Json.JsonProperty("ExcludeCancelledActivity")]
         public bool? ExcludeCancelledActivity{ get; set; }
 
 

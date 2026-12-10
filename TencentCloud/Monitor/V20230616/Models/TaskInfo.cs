@@ -17,116 +17,114 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInfo : AbstractModel
+    public class TaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>任务描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>关联 Agent ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>提示词模板</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PromptTemplate")]
+        [Newtonsoft.Json.JsonProperty("PromptTemplate")]
         public string PromptTemplate{ get; set; }
 
         /// <summary>
         /// <p>输出格式: markdown / json</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputFormat")]
+        [Newtonsoft.Json.JsonProperty("OutputFormat")]
         public string OutputFormat{ get; set; }
 
         /// <summary>
         /// <p>触发类型: manual / cron / webhook</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// <p>Cron 表达式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CronExpr")]
+        [Newtonsoft.Json.JsonProperty("CronExpr")]
         public string CronExpr{ get; set; }
 
         /// <summary>
         /// <p>Cron 时区</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CronTimezone")]
+        [Newtonsoft.Json.JsonProperty("CronTimezone")]
         public string CronTimezone{ get; set; }
 
         /// <summary>
         /// <p>关联技能 ID 列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SkillIds")]
+        [Newtonsoft.Json.JsonProperty("SkillIds")]
         public string[] SkillIds{ get; set; }
 
         /// <summary>
         /// <p>关联 MCP 端点 ID 列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("McpEndpointIds")]
+        [Newtonsoft.Json.JsonProperty("McpEndpointIds")]
         public string[] McpEndpointIds{ get; set; }
 
         /// <summary>
         /// <p>超时时间(秒)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeoutSec")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSec")]
         public long? TimeoutSec{ get; set; }
 
         /// <summary>
         /// <p>重试次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetryCount")]
+        [Newtonsoft.Json.JsonProperty("RetryCount")]
         public long? RetryCount{ get; set; }
 
         /// <summary>
         /// <p>通知id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotifyIds")]
+        [Newtonsoft.Json.JsonProperty("NotifyIds")]
         public string[] NotifyIds{ get; set; }
 
         /// <summary>
         /// <p>是否启用</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

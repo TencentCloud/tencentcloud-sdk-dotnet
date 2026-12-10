@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiSecSensitiveWhiteField : AbstractModel
+    public class ApiSecSensitiveWhiteField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>字段名称</p>
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// <p>字段位置</p>
         /// </summary>
-        [JsonProperty("FieldType")]
+        [Newtonsoft.Json.JsonProperty("FieldType")]
         public string FieldType{ get; set; }
 
         /// <summary>
         /// <p>敏感数据类型列表</p>
         /// </summary>
-        [JsonProperty("SensitiveTypes")]
+        [Newtonsoft.Json.JsonProperty("SensitiveTypes")]
         public string[] SensitiveTypes{ get; set; }
 
 

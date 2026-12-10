@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInsurePacksRequest : AbstractModel
+    public class DescribeInsurePacksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可选字段，保险包套餐ID，当要获取指定ID（例如insure-000000xe）的保险包套餐时请填写此字段；
         /// </summary>
-        [JsonProperty("IdList")]
+        [Newtonsoft.Json.JsonProperty("IdList")]
         public string[] IdList{ get; set; }
 
 

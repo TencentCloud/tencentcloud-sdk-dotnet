@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConditionMatch : AbstractModel
+    public class ConditionMatch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像ID匹配串（三选一，有且仅有一个非空）</p>
         /// </summary>
-        [JsonProperty("ImageIDMatchString")]
+        [Newtonsoft.Json.JsonProperty("ImageIDMatchString")]
         public string ImageIDMatchString{ get; set; }
 
         /// <summary>
         /// <p>镜像名匹配串（三选一，有且仅有一个非空）</p>
         /// </summary>
-        [JsonProperty("ImageNameMatchString")]
+        [Newtonsoft.Json.JsonProperty("ImageNameMatchString")]
         public string ImageNameMatchString{ get; set; }
 
         /// <summary>
         /// <p>镜像地址匹配串（三选一，有且仅有一个非空）</p>
         /// </summary>
-        [JsonProperty("ImageAddressMatchString")]
+        [Newtonsoft.Json.JsonProperty("ImageAddressMatchString")]
         public string ImageAddressMatchString{ get; set; }
 
         /// <summary>
         /// <p>匹配条件，取值：EQUALS-等于/NOT_EQUALS-不等于/STARTS_WITH-以…开头/NOT_STARTS_WITH-不以…开头/ENDS_WITH-以…结尾/NOT_ENDS_WITH-不以…结尾/CONTAINS-包含/NOT_CONTAINS-不包含</p>
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
         /// <summary>
         /// <p>节点ID匹配字符串</p>
         /// </summary>
-        [JsonProperty("NodeIDMatchString")]
+        [Newtonsoft.Json.JsonProperty("NodeIDMatchString")]
         public string NodeIDMatchString{ get; set; }
 
         /// <summary>
         /// <p>节点名称匹配字符串</p>
         /// </summary>
-        [JsonProperty("NodeNameMatchString")]
+        [Newtonsoft.Json.JsonProperty("NodeNameMatchString")]
         public string NodeNameMatchString{ get; set; }
 
 

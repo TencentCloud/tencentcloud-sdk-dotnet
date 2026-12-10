@@ -17,11 +17,9 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountLimitsRequest : AbstractModel
+    public class DescribeAccountLimitsRequest : TencentCloud.Common.AbstractModel
     {
         
 

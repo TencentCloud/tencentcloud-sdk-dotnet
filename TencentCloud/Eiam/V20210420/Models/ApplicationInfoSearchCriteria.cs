@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationInfoSearchCriteria : AbstractModel
+    public class ApplicationInfoSearchCriteria : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用匹配搜索关键字，匹配范围包括：应用名称、应用ID。
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 应用类型。ApplicationType的取值范围有：OAUTH2、JWT、CAS、SAML2、FORM、OIDC、APIGW。
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
 

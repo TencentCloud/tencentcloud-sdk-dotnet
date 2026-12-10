@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBPOfflineAttachmentRequest : AbstractModel
+    public class CreateBPOfflineAttachmentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 品牌名字
         /// </summary>
-        [JsonProperty("BrandName")]
+        [Newtonsoft.Json.JsonProperty("BrandName")]
         public string BrandName{ get; set; }
 
         /// <summary>
         /// 商标证明
         /// </summary>
-        [JsonProperty("BrandCertificateName")]
+        [Newtonsoft.Json.JsonProperty("BrandCertificateName")]
         public string BrandCertificateName{ get; set; }
 
         /// <summary>
         /// 商标转让证明
         /// </summary>
-        [JsonProperty("TransferName")]
+        [Newtonsoft.Json.JsonProperty("TransferName")]
         public string TransferName{ get; set; }
 
         /// <summary>
         /// 授权书
         /// </summary>
-        [JsonProperty("AuthorizationName")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationName")]
         public string AuthorizationName{ get; set; }
 
 

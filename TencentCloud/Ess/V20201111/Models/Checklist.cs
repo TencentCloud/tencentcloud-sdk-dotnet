@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Checklist : AbstractModel
+    public class Checklist : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审查清单id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 审查清单名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 审查点数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 启用状态
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 修改人
         /// </summary>
-        [JsonProperty("Updater")]
+        [Newtonsoft.Json.JsonProperty("Updater")]
         public string Updater{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifiedOn")]
+        [Newtonsoft.Json.JsonProperty("ModifiedOn")]
         public long? ModifiedOn{ get; set; }
 
         /// <summary>
         /// 是否官方清单
         /// </summary>
-        [JsonProperty("Official")]
+        [Newtonsoft.Json.JsonProperty("Official")]
         public bool? Official{ get; set; }
 
         /// <summary>
         /// 配置状态，[0(未配置), 1(已配置)]
         /// </summary>
-        [JsonProperty("ConfigStatus")]
+        [Newtonsoft.Json.JsonProperty("ConfigStatus")]
         public long? ConfigStatus{ get; set; }
 
 

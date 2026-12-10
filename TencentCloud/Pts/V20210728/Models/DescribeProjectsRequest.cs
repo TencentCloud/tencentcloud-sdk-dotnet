@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectsRequest : AbstractModel
+    public class DescribeProjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 每页limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 项目ID数组
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
         /// 项目名
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 按字段排序
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 升序/降序
         /// </summary>
-        [JsonProperty("Ascend")]
+        [Newtonsoft.Json.JsonProperty("Ascend")]
         public bool? Ascend{ get; set; }
 
         /// <summary>
         /// 标签数组
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagSpec[] TagFilters{ get; set; }
 
 

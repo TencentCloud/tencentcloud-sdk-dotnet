@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotIntelligence : AbstractModel
+    public class BotIntelligence : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// on：开启；
         /// off：关闭。
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
         /// <summary>
         /// Bot 智能分析的规则 ID，仅作为出参返回。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 基于客户端和请求特征，将请求来源分为人类来源请求、合法 Bot 请求、疑似 Bot 请求和高风险 Bot 请求，并提供请求处置选项。
         /// </summary>
-        [JsonProperty("BotRatings")]
+        [Newtonsoft.Json.JsonProperty("BotRatings")]
         public BotRatings BotRatings{ get; set; }
 
 

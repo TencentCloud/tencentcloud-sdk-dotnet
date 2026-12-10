@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StoppingCondition : AbstractModel
+    public class StoppingCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最长运行运行时间（秒）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxRuntimeInSeconds")]
+        [Newtonsoft.Json.JsonProperty("MaxRuntimeInSeconds")]
         public ulong? MaxRuntimeInSeconds{ get; set; }
 
         /// <summary>
         /// 最长等待运行时间（秒）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxWaitTimeInSeconds")]
+        [Newtonsoft.Json.JsonProperty("MaxWaitTimeInSeconds")]
         public ulong? MaxWaitTimeInSeconds{ get; set; }
 
 

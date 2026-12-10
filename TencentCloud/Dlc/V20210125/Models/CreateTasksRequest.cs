@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTasksRequest : AbstractModel
+    public class CreateTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名称。如果SQL语句中有数据库名称，优先使用SQL语句中的数据库，否则使用该参数指定的数据库（注：当提交建库sql时，该字段传空字符串）。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// SQL任务信息
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public TasksInfo Tasks{ get; set; }
 
         /// <summary>
         /// 数据源名称，默认为DataLakeCatalog
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// 计算引擎名称，不填任务提交到默认集群
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// spark集群资源组名称
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// 是否使用multi- statement方式运行一批次任务，true: 是，false: 否
         /// </summary>
-        [JsonProperty("IsMultiStatement")]
+        [Newtonsoft.Json.JsonProperty("IsMultiStatement")]
         public bool? IsMultiStatement{ get; set; }
 
         /// <summary>
         /// 任务来源信息
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public KVPair[] SourceInfo{ get; set; }
 
 

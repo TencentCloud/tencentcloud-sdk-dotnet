@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpcAcRuleResponse : AbstractModel
+    public class ModifyVpcAcRuleResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 修改后的规则 ID 列表，成功时包含请求规则的 Uuid。
         /// </summary>
-        [JsonProperty("RuleUuids")]
+        [Newtonsoft.Json.JsonProperty("RuleUuids")]
         public long?[] RuleUuids{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDBAccount : AbstractModel
+    public class CreateDBAccount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账号名称</p>
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// <p>主机名</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>开始SSM托管的相关信息</p>
         /// </summary>
-        [JsonProperty("SSMInfos")]
+        [Newtonsoft.Json.JsonProperty("SSMInfos")]
         public SSMCreateAccountInfos SSMInfos{ get; set; }
 
 

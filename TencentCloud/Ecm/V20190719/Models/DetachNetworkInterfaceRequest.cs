@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetachNetworkInterfaceRequest : AbstractModel
+    public class DetachNetworkInterfaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 弹性网卡实例ID，例如：eni-m6dyj72l。
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 实例ID。形如：ein-hcs7jkg4
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// ECM 地域，形如ap-xian-ecm。
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
 

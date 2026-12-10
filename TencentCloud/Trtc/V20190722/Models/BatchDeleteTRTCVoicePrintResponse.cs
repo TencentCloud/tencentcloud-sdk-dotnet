@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeleteTRTCVoicePrintResponse : AbstractModel
+    public class BatchDeleteTRTCVoicePrintResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成功删除的声纹数量（按数据库实际删除行数统计）
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public ulong? SuccessCount{ get; set; }
 
         /// <summary>
         /// 失败的声纹数量（通常是因为声纹不存在）
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public ulong? FailCount{ get; set; }
 
         /// <summary>
         /// 每个 VoicePrintId 的处理结果列表，元素为 VoicePrintBatchDeleteResult结构：{ VoiceprintId:string, ErrorCode:string, ErrorMessage:string }，成功项仅返回 VoiceprintId，失败项带 ErrorCode/ErrorMessage。
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public VoicePrintBatchDeleteResult[] Results{ get; set; }
 
         /// <summary>
         /// 结果描述，成功时为 batch delete completed: X succeeded, Y failed
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

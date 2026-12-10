@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleUpFileSystemRequest : AbstractModel
+    public class ScaleUpFileSystemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统ID，通过查询文件系统列表获取；[DescribeCfsFileSystems](https://cloud.tencent.com/document/product/582/38170)
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 扩容的目标容量（单位GiB）
         /// </summary>
-        [JsonProperty("TargetCapacity")]
+        [Newtonsoft.Json.JsonProperty("TargetCapacity")]
         public ulong? TargetCapacity{ get; set; }
 
 

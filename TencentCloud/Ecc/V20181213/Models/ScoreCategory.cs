@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ecc.V20181213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScoreCategory : AbstractModel
+    public class ScoreCategory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 词汇维度
         /// </summary>
-        [JsonProperty("Words")]
+        [Newtonsoft.Json.JsonProperty("Words")]
         public Aspect Words{ get; set; }
 
         /// <summary>
         /// 句子维度
         /// </summary>
-        [JsonProperty("Sentences")]
+        [Newtonsoft.Json.JsonProperty("Sentences")]
         public Aspect Sentences{ get; set; }
 
         /// <summary>
         /// 篇章结构维度
         /// </summary>
-        [JsonProperty("Structure")]
+        [Newtonsoft.Json.JsonProperty("Structure")]
         public Aspect Structure{ get; set; }
 
         /// <summary>
         /// 内容维度
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public Aspect Content{ get; set; }
 
         /// <summary>
         /// 维度得分
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// 维度分数占比
         /// </summary>
-        [JsonProperty("Percentage")]
+        [Newtonsoft.Json.JsonProperty("Percentage")]
         public float? Percentage{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectRequest : AbstractModel
+    public class DescribeProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id。一般使用项目Id来查询，与projectName必须存在一个。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 是否展示关联集群信息
         /// </summary>
-        [JsonProperty("DescribeClusters")]
+        [Newtonsoft.Json.JsonProperty("DescribeClusters")]
         public bool? DescribeClusters{ get; set; }
 
         /// <summary>
         /// 是否展示关联执行组的信息，仅部分信息。
         /// </summary>
-        [JsonProperty("DescribeExecutors")]
+        [Newtonsoft.Json.JsonProperty("DescribeExecutors")]
         public bool? DescribeExecutors{ get; set; }
 
         /// <summary>
         /// 默认不展示项目管理员信息
         /// </summary>
-        [JsonProperty("DescribeAdminUsers")]
+        [Newtonsoft.Json.JsonProperty("DescribeAdminUsers")]
         public bool? DescribeAdminUsers{ get; set; }
 
         /// <summary>
         /// 默认不统计项目人员数量
         /// </summary>
-        [JsonProperty("DescribeMemberCount")]
+        [Newtonsoft.Json.JsonProperty("DescribeMemberCount")]
         public bool? DescribeMemberCount{ get; set; }
 
         /// <summary>
         /// 默认不查询创建者的信息
         /// </summary>
-        [JsonProperty("DescribeCreator")]
+        [Newtonsoft.Json.JsonProperty("DescribeCreator")]
         public bool? DescribeCreator{ get; set; }
 
         /// <summary>
         /// 项目名只在租户内唯一，一般用来转化为项目ID。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
 

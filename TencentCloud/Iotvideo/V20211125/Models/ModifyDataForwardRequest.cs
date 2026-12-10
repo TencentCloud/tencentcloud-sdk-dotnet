@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDataForwardRequest : AbstractModel
+    public class ModifyDataForwardRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID。
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 转发地址。如果有鉴权Token，则需要自行传入，例如 [{\"forward\":{\"api\":\"http://123.207.117.108:1080/sub.php\",\"token\":\"testtoken\"}}]
         /// </summary>
-        [JsonProperty("ForwardAddr")]
+        [Newtonsoft.Json.JsonProperty("ForwardAddr")]
         public string ForwardAddr{ get; set; }
 
         /// <summary>
         /// 1-数据信息转发 2-设备上下线状态转发 3-数据信息转发&设备上下线状态转发
         /// </summary>
-        [JsonProperty("DataChose")]
+        [Newtonsoft.Json.JsonProperty("DataChose")]
         public long? DataChose{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBusinessIntelligenceFileRequest : AbstractModel
+    public class DeleteBusinessIntelligenceFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 文件名称集合
         /// </summary>
-        [JsonProperty("FileNameSet")]
+        [Newtonsoft.Json.JsonProperty("FileNameSet")]
         public string[] FileNameSet{ get; set; }
 
 

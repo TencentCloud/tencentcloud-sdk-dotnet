@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonthRepeatStrategy : AbstractModel
+    public class MonthRepeatStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 重复任务执行的具体时刻，例如"01:02:00"
         /// </summary>
-        [JsonProperty("ExecuteAtTimeOfDay")]
+        [Newtonsoft.Json.JsonProperty("ExecuteAtTimeOfDay")]
         public string ExecuteAtTimeOfDay{ get; set; }
 
         /// <summary>
         /// 每月中的天数时间段描述，长度只能为2，例如[2,10]表示每月2-10号。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DaysOfMonthRange")]
+        [Newtonsoft.Json.JsonProperty("DaysOfMonthRange")]
         public ulong?[] DaysOfMonthRange{ get; set; }
 
 

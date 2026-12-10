@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Tool : AbstractModel
+    public class Tool : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工具类型，当前只支持function
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 具体要调用的function
         /// </summary>
-        [JsonProperty("Function")]
+        [Newtonsoft.Json.JsonProperty("Function")]
         public ToolFunction Function{ get; set; }
 
 

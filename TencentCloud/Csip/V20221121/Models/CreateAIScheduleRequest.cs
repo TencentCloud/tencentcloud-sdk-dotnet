@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAIScheduleRequest : AbstractModel
+    public class CreateAIScheduleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务名称。最大 128 字符。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>执行提示词。最大 2048 字符。</p>
         /// </summary>
-        [JsonProperty("Prompts")]
+        [Newtonsoft.Json.JsonProperty("Prompts")]
         public string Prompts{ get; set; }
 
         /// <summary>
         /// <p>触发器列表，多个触发器之间为「或」关系，满足任一即触发。</p>
         /// </summary>
-        [JsonProperty("Triggers")]
+        [Newtonsoft.Json.JsonProperty("Triggers")]
         public AiScheduleTriggerInfo[] Triggers{ get; set; }
 
         /// <summary>
         /// <p>最大触发次数，0 表示无限制。</p>
         /// </summary>
-        [JsonProperty("MaxFireCount")]
+        [Newtonsoft.Json.JsonProperty("MaxFireCount")]
         public long? MaxFireCount{ get; set; }
 
         /// <summary>
         /// <p>生效开始时间，Unix 毫秒时间戳，0 表示立即生效。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>生效结束时间，Unix 毫秒时间戳，0 表示永不过期。</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

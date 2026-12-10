@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulLevelSummaryRequest : AbstractModel
+    public class DescribeVulLevelSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞分类: SYSTEM:系统漏洞 WEB:web应用漏洞 EMERGENCY:应急漏洞
         /// </summary>
-        [JsonProperty("CategoryType")]
+        [Newtonsoft.Json.JsonProperty("CategoryType")]
         public string CategoryType{ get; set; }
 
 

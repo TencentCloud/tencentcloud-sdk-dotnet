@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParseNfcDataResponse : AbstractModel
+    public class ParseNfcDataResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,70 +27,70 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 取值范围：0为首次查询成功，-1为查询失败。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultCode")]
+        [Newtonsoft.Json.JsonProperty("ResultCode")]
         public string ResultCode{ get; set; }
 
         /// <summary>
         /// 身份证号。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdNum")]
+        [Newtonsoft.Json.JsonProperty("IdNum")]
         public string IdNum{ get; set; }
 
         /// <summary>
         /// 姓名。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 照片。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Picture")]
+        [Newtonsoft.Json.JsonProperty("Picture")]
         public string Picture{ get; set; }
 
         /// <summary>
         /// 出生日期。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BirthDate")]
+        [Newtonsoft.Json.JsonProperty("BirthDate")]
         public string BirthDate{ get; set; }
 
         /// <summary>
         /// 有效期起始时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// 有效期结束时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 住址。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 民族。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Nation")]
+        [Newtonsoft.Json.JsonProperty("Nation")]
         public string Nation{ get; set; }
 
         /// <summary>
         /// 性别。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
@@ -116,42 +114,42 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 99：其他证件。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdType")]
+        [Newtonsoft.Json.JsonProperty("IdType")]
         public string IdType{ get; set; }
 
         /// <summary>
         /// 英文姓名。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnName")]
+        [Newtonsoft.Json.JsonProperty("EnName")]
         public string EnName{ get; set; }
 
         /// <summary>
         /// 签发机关
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SigningOrganization")]
+        [Newtonsoft.Json.JsonProperty("SigningOrganization")]
         public string SigningOrganization{ get; set; }
 
         /// <summary>
         /// 港澳台居民居住证，通行证号码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OtherIdNum")]
+        [Newtonsoft.Json.JsonProperty("OtherIdNum")]
         public string OtherIdNum{ get; set; }
 
         /// <summary>
         /// 旅行证件国籍。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// 旅行证件机读区第二行 29~42 位。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PersonalNumber")]
+        [Newtonsoft.Json.JsonProperty("PersonalNumber")]
         public string PersonalNumber{ get; set; }
 
         /// <summary>
@@ -161,34 +159,34 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 取值范围： 0:验证通过，1: 验证不通过，2: 未验证，3:部分通过，当4项核验结果都为0时，表示证件为真。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckMRTD")]
+        [Newtonsoft.Json.JsonProperty("CheckMRTD")]
         public string CheckMRTD{ get; set; }
 
         /// <summary>
         /// 身份证照片面合成图片。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageA")]
+        [Newtonsoft.Json.JsonProperty("ImageA")]
         public string ImageA{ get; set; }
 
         /// <summary>
         /// 身份证国徽面合成图片。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageB")]
+        [Newtonsoft.Json.JsonProperty("ImageB")]
         public string ImageB{ get; set; }
 
         /// <summary>
         /// 对result code的结果描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultDescription")]
+        [Newtonsoft.Json.JsonProperty("ResultDescription")]
         public string ResultDescription{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

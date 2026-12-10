@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagedRuleGroupMeta : AbstractModel
+    public class ManagedRuleGroupMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 托管规则组描述，仅出参。
         /// </summary>
-        [JsonProperty("GroupDetail")]
+        [Newtonsoft.Json.JsonProperty("GroupDetail")]
         public string GroupDetail{ get; set; }
 
         /// <summary>
         /// 托管规则组名称，仅出参。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 当前托管规则组下的所有子规则信息，仅出参。
         /// </summary>
-        [JsonProperty("RuleDetails")]
+        [Newtonsoft.Json.JsonProperty("RuleDetails")]
         public ManagedRuleDetail[] RuleDetails{ get; set; }
 
 

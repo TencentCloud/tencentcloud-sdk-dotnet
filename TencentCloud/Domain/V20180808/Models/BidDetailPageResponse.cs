@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BidDetailPageResponse : AbstractModel
+    public class BidDetailPageResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 当前域名价格 单位元
         /// </summary>
-        [JsonProperty("CurrentPrice")]
+        [Newtonsoft.Json.JsonProperty("CurrentPrice")]
         public float? CurrentPrice{ get; set; }
 
         /// <summary>
         /// 用户上次出价 单位元
         /// </summary>
-        [JsonProperty("BidPrice")]
+        [Newtonsoft.Json.JsonProperty("BidPrice")]
         public float? BidPrice{ get; set; }
 
         /// <summary>
         /// 当前加价幅度 单位元
         /// </summary>
-        [JsonProperty("CurrentPriceScope")]
+        [Newtonsoft.Json.JsonProperty("CurrentPriceScope")]
         public float? CurrentPriceScope{ get; set; }
 
         /// <summary>
         /// 加价幅度区间配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PriceScope")]
+        [Newtonsoft.Json.JsonProperty("PriceScope")]
         public PriceScopeConf[] PriceScope{ get; set; }
 
         /// <summary>
         /// 用户当前已经支付了的保证金 单位元
         /// </summary>
-        [JsonProperty("DepositPrice")]
+        [Newtonsoft.Json.JsonProperty("DepositPrice")]
         public float? DepositPrice{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

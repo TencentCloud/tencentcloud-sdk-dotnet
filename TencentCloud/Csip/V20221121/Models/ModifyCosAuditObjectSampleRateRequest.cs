@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCosAuditObjectSampleRateRequest : AbstractModel
+    public class ModifyCosAuditObjectSampleRateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>存储桶资产id集合</p>
         /// </summary>
-        [JsonProperty("BucketIdSet")]
+        [Newtonsoft.Json.JsonProperty("BucketIdSet")]
         public ulong?[] BucketIdSet{ get; set; }
 
         /// <summary>
         /// <p>采样率集合</p>
         /// </summary>
-        [JsonProperty("SampleRateSet")]
+        [Newtonsoft.Json.JsonProperty("SampleRateSet")]
         public float?[] SampleRateSet{ get; set; }
 
         /// <summary>
         /// <p>appid；传 DefaultSampleRate 时必填；只修改已有桶时可选</p>
         /// </summary>
-        [JsonProperty("TargetAppId")]
+        [Newtonsoft.Json.JsonProperty("TargetAppId")]
         public ulong? TargetAppId{ get; set; }
 
         /// <summary>
         /// <p>传入时修改 TargetAppId 的新增桶默认值； 不传时不修改默认值</p><p>取值范围：[0.001, 1]</p>
         /// </summary>
-        [JsonProperty("DefaultSampleRate")]
+        [Newtonsoft.Json.JsonProperty("DefaultSampleRate")]
         public float? DefaultSampleRate{ get; set; }
 
 

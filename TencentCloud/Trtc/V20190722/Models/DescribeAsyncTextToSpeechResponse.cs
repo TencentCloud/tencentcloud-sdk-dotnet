@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAsyncTextToSpeechResponse : AbstractModel
+    public class DescribeAsyncTextToSpeechResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务状态</p><ul><li>Processing，处理中</li><li>Success，任务成功</li><li>Failed，任务失败</li><li>Expired，任务过期</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>音频下载url</p>
         /// </summary>
-        [JsonProperty("AudioDownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioDownloadUrl")]
         public string AudioDownloadUrl{ get; set; }
 
         /// <summary>
         /// <p>字幕下载url</p>
         /// </summary>
-        [JsonProperty("SubtitleDownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("SubtitleDownloadUrl")]
         public string SubtitleDownloadUrl{ get; set; }
 
         /// <summary>
         /// <p>音频时长</p>
         /// </summary>
-        [JsonProperty("TotalDurationMs")]
+        [Newtonsoft.Json.JsonProperty("TotalDurationMs")]
         public ulong? TotalDurationMs{ get; set; }
 
         /// <summary>
         /// <p>分段文本对应的结果</p>
         /// </summary>
-        [JsonProperty("SegmentResults")]
+        [Newtonsoft.Json.JsonProperty("SegmentResults")]
         public AsyncTTSSegmentResult[] SegmentResults{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

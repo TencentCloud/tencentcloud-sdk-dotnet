@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDisasterRecoverGroupsRequest : AbstractModel
+    public class DeleteDisasterRecoverGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分散置放群组ID列表，可通过[DescribeDisasterRecoverGroups](https://cloud.tencent.com/document/api/213/17810)接口获取。每次请求允许操作的分散置放群组数量上限是10。
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupIds")]
         public string[] DisasterRecoverGroupIds{ get; set; }
 
 

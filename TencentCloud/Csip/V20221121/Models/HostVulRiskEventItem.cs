@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostVulRiskEventItem : AbstractModel
+    public class HostVulRiskEventItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞风险记录唯一标识
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
         /// 风险记录 ID
         /// </summary>
-        [JsonProperty("RiskID")]
+        [Newtonsoft.Json.JsonProperty("RiskID")]
         public ulong? RiskID{ get; set; }
 
         /// <summary>
         /// 漏洞 ID
         /// </summary>
-        [JsonProperty("VulID")]
+        [Newtonsoft.Json.JsonProperty("VulID")]
         public ulong? VulID{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// CVE 编号
         /// 参数格式：形如 CVE-2024-12345
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// APPLICATION：应用漏洞
         /// EMERGENCY：应急漏洞
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HIGH：高危
         /// CRITICAL：严重
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// SOON：尽快修复
         /// URGENT：紧急修复
         /// </summary>
-        [JsonProperty("VPRLevel")]
+        [Newtonsoft.Json.JsonProperty("VPRLevel")]
         public string VPRLevel{ get; set; }
 
         /// <summary>
@@ -97,7 +95,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// POC：POC 检测
         /// VersionComparePOC：版本比对 + POC
         /// </summary>
-        [JsonProperty("CheckMethod")]
+        [Newtonsoft.Json.JsonProperty("CheckMethod")]
         public string CheckMethod{ get; set; }
 
         /// <summary>
@@ -114,33 +112,33 @@ namespace TencentCloud.Csip.V20221121.Models
         /// NEED_REBOOT：已修复待重启
         /// FIX_FAILED：修复失败
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public string RiskStatus{ get; set; }
 
         /// <summary>
         /// 是否支持一键修复
         /// </summary>
-        [JsonProperty("SupportFix")]
+        [Newtonsoft.Json.JsonProperty("SupportFix")]
         public bool? SupportFix{ get; set; }
 
         /// <summary>
         /// 最近扫描时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
         /// 云主机实例 ID
         /// 参数格式：形如 ins-xxxxxxxx
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 所属账号 AppID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
 

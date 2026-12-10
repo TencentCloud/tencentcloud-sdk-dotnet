@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeCreateSubscriptionEntry : AbstractModel
+    public class SeeCreateSubscriptionEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品 ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `VID_COMP`：视频理解
         /// - `IMG_COMP`：图片理解
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
@@ -51,19 +49,19 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `BASIC`：基础版
         /// - `ADVANCED`：高级版
         /// </summary>
-        [JsonProperty("ServiceTier")]
+        [Newtonsoft.Json.JsonProperty("ServiceTier")]
         public string ServiceTier{ get; set; }
 
         /// <summary>
         /// 订阅购买时长，单位：月
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 自定义订单 ID
         /// </summary>
-        [JsonProperty("CustomOrderId")]
+        [Newtonsoft.Json.JsonProperty("CustomOrderId")]
         public string CustomOrderId{ get; set; }
 
         /// <summary>
@@ -73,13 +71,13 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `NOTIFY_AND_AUTO_RENEW`：到期前通知并自动续费
         /// - `DISABLE_NOTIFY_AND_MANUAL_RENEW`：不通知且手动续费
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// 通道 ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
 

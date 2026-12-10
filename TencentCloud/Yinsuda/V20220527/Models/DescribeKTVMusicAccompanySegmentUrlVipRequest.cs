@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKTVMusicAccompanySegmentUrlVipRequest : AbstractModel
+    public class DescribeKTVMusicAccompanySegmentUrlVipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 用户标识
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 歌曲 Id 
         /// </summary>
-        [JsonProperty("MusicId")]
+        [Newtonsoft.Json.JsonProperty("MusicId")]
         public string MusicId{ get; set; }
 
         /// <summary>
         /// 房间Id
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
 

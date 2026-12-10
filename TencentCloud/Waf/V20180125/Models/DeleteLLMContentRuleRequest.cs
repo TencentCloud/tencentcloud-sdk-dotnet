@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLLMContentRuleRequest : AbstractModel
+    public class DeleteLLMContentRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Id列表</p>
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string[] Ids{ get; set; }
 
         /// <summary>
         /// <p>域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

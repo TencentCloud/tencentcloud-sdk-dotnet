@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLogCapacityResponse : AbstractModel
+    public class DescribeLogCapacityResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 使用日志容量大小
         /// </summary>
-        [JsonProperty("UsedSpace")]
+        [Newtonsoft.Json.JsonProperty("UsedSpace")]
         public float? UsedSpace{ get; set; }
 
         /// <summary>
         /// 日志总容量大小
         /// </summary>
-        [JsonProperty("Capacity")]
+        [Newtonsoft.Json.JsonProperty("Capacity")]
         public float? Capacity{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

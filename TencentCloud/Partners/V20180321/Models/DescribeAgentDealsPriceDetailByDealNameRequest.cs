@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentDealsPriceDetailByDealNameRequest : AbstractModel
+    public class DescribeAgentDealsPriceDetailByDealNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 下单年份（订单创建时间归属年份）
         /// </summary>
-        [JsonProperty("DealCreatYear")]
+        [Newtonsoft.Json.JsonProperty("DealCreatYear")]
         public ulong? DealCreatYear{ get; set; }
 
         /// <summary>
         /// 子订单号，每个请求最多查询100条
         /// </summary>
-        [JsonProperty("DealNames")]
+        [Newtonsoft.Json.JsonProperty("DealNames")]
         public string[] DealNames{ get; set; }
 
         /// <summary>
         /// 订单归属代客uin
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
 

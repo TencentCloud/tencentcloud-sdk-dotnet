@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetAigcWhitelistRequest : AbstractModel
+    public class SetAigcWhitelistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><b>点播<a href="/document/product/266/14574">应用</a> ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>AIGC任务类型</p><p>枚举值：</p><ul><li>Image： AIGC 生图任务</li><li>Video： AIGC 生视频任务</li></ul>
         /// </summary>
-        [JsonProperty("AigcType")]
+        [Newtonsoft.Json.JsonProperty("AigcType")]
         public string AigcType{ get; set; }
 
         /// <summary>
         /// <p>模型白名单开关</p><p>枚举值：</p><ul><li>ON： 打开，只有允许调用ModelWhitelist中列出的模型</li><li>OFF： 关闭，允许调用所有模型</li></ul>
         /// </summary>
-        [JsonProperty("ModelWhitelistSwitch")]
+        [Newtonsoft.Json.JsonProperty("ModelWhitelistSwitch")]
         public string ModelWhitelistSwitch{ get; set; }
 
         /// <summary>
         /// <p>IP白名单开关</p><p>枚举值：</p><ul><li>ON： 打开，只允许IpWhitelist中列出的IP段进行调用</li><li>OFF： 关闭，允许所有IP进行调用</li></ul>
         /// </summary>
-        [JsonProperty("IpWhitelistSwitch")]
+        [Newtonsoft.Json.JsonProperty("IpWhitelistSwitch")]
         public string IpWhitelistSwitch{ get; set; }
 
         /// <summary>
         /// <p>模型白名单列表</p>
         /// </summary>
-        [JsonProperty("ModelWhitelist")]
+        [Newtonsoft.Json.JsonProperty("ModelWhitelist")]
         public AigcWhitelistModel[] ModelWhitelist{ get; set; }
 
         /// <summary>
         /// <p>IP白名单的CIDR列表</p>
         /// </summary>
-        [JsonProperty("IpWhitelist")]
+        [Newtonsoft.Json.JsonProperty("IpWhitelist")]
         public string[] IpWhitelist{ get; set; }
 
 

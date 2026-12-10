@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogData : AbstractModel
+    public class SlowLogData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 语句校验和，用于查询详情
         /// </summary>
-        [JsonProperty("CheckSum")]
+        [Newtonsoft.Json.JsonProperty("CheckSum")]
         public string CheckSum{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// 抽象的SQL语句
         /// </summary>
-        [JsonProperty("FingerPrint")]
+        [Newtonsoft.Json.JsonProperty("FingerPrint")]
         public string FingerPrint{ get; set; }
 
         /// <summary>
         /// 平均的锁时间
         /// </summary>
-        [JsonProperty("LockTimeAvg")]
+        [Newtonsoft.Json.JsonProperty("LockTimeAvg")]
         public string LockTimeAvg{ get; set; }
 
         /// <summary>
         /// 最大锁时间
         /// </summary>
-        [JsonProperty("LockTimeMax")]
+        [Newtonsoft.Json.JsonProperty("LockTimeMax")]
         public string LockTimeMax{ get; set; }
 
         /// <summary>
         /// 最小锁时间
         /// </summary>
-        [JsonProperty("LockTimeMin")]
+        [Newtonsoft.Json.JsonProperty("LockTimeMin")]
         public string LockTimeMin{ get; set; }
 
         /// <summary>
         /// 锁时间总和
         /// </summary>
-        [JsonProperty("LockTimeSum")]
+        [Newtonsoft.Json.JsonProperty("LockTimeSum")]
         public string LockTimeSum{ get; set; }
 
         /// <summary>
         /// 查询次数
         /// </summary>
-        [JsonProperty("QueryCount")]
+        [Newtonsoft.Json.JsonProperty("QueryCount")]
         public string QueryCount{ get; set; }
 
         /// <summary>
         /// 平均查询时间
         /// </summary>
-        [JsonProperty("QueryTimeAvg")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeAvg")]
         public string QueryTimeAvg{ get; set; }
 
         /// <summary>
         /// 最大查询时间
         /// </summary>
-        [JsonProperty("QueryTimeMax")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeMax")]
         public string QueryTimeMax{ get; set; }
 
         /// <summary>
         /// 最小查询时间
         /// </summary>
-        [JsonProperty("QueryTimeMin")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeMin")]
         public string QueryTimeMin{ get; set; }
 
         /// <summary>
         /// 查询时间总和
         /// </summary>
-        [JsonProperty("QueryTimeSum")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeSum")]
         public string QueryTimeSum{ get; set; }
 
         /// <summary>
         /// 扫描行数
         /// </summary>
-        [JsonProperty("RowsExaminedSum")]
+        [Newtonsoft.Json.JsonProperty("RowsExaminedSum")]
         public string RowsExaminedSum{ get; set; }
 
         /// <summary>
         /// 发送行数
         /// </summary>
-        [JsonProperty("RowsSentSum")]
+        [Newtonsoft.Json.JsonProperty("RowsSentSum")]
         public string RowsSentSum{ get; set; }
 
         /// <summary>
         /// 最后执行时间
         /// </summary>
-        [JsonProperty("TsMax")]
+        [Newtonsoft.Json.JsonProperty("TsMax")]
         public string TsMax{ get; set; }
 
         /// <summary>
         /// 首次执行时间
         /// </summary>
-        [JsonProperty("TsMin")]
+        [Newtonsoft.Json.JsonProperty("TsMin")]
         public string TsMin{ get; set; }
 
         /// <summary>
         /// 账号
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 样例Sql
         /// </summary>
-        [JsonProperty("ExampleSql")]
+        [Newtonsoft.Json.JsonProperty("ExampleSql")]
         public string ExampleSql{ get; set; }
 
         /// <summary>
         /// 账户的域名
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
 

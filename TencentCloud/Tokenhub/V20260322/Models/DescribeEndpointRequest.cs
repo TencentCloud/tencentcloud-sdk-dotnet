@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEndpointRequest : AbstractModel
+    public class DescribeEndpointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>推理服务 ID。可通过 DescribeEndpointList 接口获取。</p>
         /// </summary>
-        [JsonProperty("EndpointId")]
+        [Newtonsoft.Json.JsonProperty("EndpointId")]
         public string EndpointId{ get; set; }
 
 

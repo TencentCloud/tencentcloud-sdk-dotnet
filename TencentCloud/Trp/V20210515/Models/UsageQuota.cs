@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageQuota : AbstractModel
+    public class UsageQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 商户配额
         /// </summary>
-        [JsonProperty("FactoryCnt")]
+        [Newtonsoft.Json.JsonProperty("FactoryCnt")]
         public long? FactoryCnt{ get; set; }
 
         /// <summary>
         /// 商品数量
         /// </summary>
-        [JsonProperty("ItemCnt")]
+        [Newtonsoft.Json.JsonProperty("ItemCnt")]
         public long? ItemCnt{ get; set; }
 
         /// <summary>
         /// 溯源码量
         /// </summary>
-        [JsonProperty("TrackCnt")]
+        [Newtonsoft.Json.JsonProperty("TrackCnt")]
         public long? TrackCnt{ get; set; }
 
         /// <summary>
         /// 营销码额度
         /// </summary>
-        [JsonProperty("SaleCnt")]
+        [Newtonsoft.Json.JsonProperty("SaleCnt")]
         public long? SaleCnt{ get; set; }
 
         /// <summary>
         /// 区块链上链次数
         /// </summary>
-        [JsonProperty("ChainCnt")]
+        [Newtonsoft.Json.JsonProperty("ChainCnt")]
         public long? ChainCnt{ get; set; }
 
         /// <summary>
         /// 风险检测次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskCnt")]
         [System.Obsolete]
         public long? RiskCnt{ get; set; }
 
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

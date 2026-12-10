@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAccessRulesRequest : AbstractModel
+    public class DeleteAccessRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 多个权限规则ID，上限为10
         /// </summary>
-        [JsonProperty("AccessRuleIds")]
+        [Newtonsoft.Json.JsonProperty("AccessRuleIds")]
         public ulong?[] AccessRuleIds{ get; set; }
 
 

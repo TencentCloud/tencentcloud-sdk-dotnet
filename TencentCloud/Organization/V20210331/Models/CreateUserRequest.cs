@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserRequest : AbstractModel
+    public class CreateUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 用户名称。空间内必须唯一。不支持修改。  格式：包含数字、英文字母和特殊符号+ = , . @ - _ 。  长度：最大 64 个字符
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 用户的姓。  长度：最大 64 个字符。
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public string FirstName{ get; set; }
 
         /// <summary>
         /// 用户的名。  长度：最大 64 个字符。
         /// </summary>
-        [JsonProperty("LastName")]
+        [Newtonsoft.Json.JsonProperty("LastName")]
         public string LastName{ get; set; }
 
         /// <summary>
         /// 用户的显示名称。  长度：最大 256 个字符。
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 用户的描述。  长度：最大 1024 个字符。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 用户的电子邮箱。目录内必须唯一。  长度：最大 128 个字符。
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 用户的状态。取值：  Enabled（默认值）：启用。 Disabled：禁用。
         /// </summary>
-        [JsonProperty("UserStatus")]
+        [Newtonsoft.Json.JsonProperty("UserStatus")]
         public string UserStatus{ get; set; }
 
         /// <summary>
         /// 用户类型  Manual：手动创建，Synchronized：外部导入
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
         /// <summary>
         /// 是否需要重置密码： true: 需要重置  false: 不需要重置密码。 默认false
         /// </summary>
-        [JsonProperty("NeedResetPassword")]
+        [Newtonsoft.Json.JsonProperty("NeedResetPassword")]
         public bool? NeedResetPassword{ get; set; }
 
 

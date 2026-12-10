@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Results : AbstractModel
+    public class Results : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 测绘类型统计
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Statistics")]
+        [Newtonsoft.Json.JsonProperty("Statistics")]
         public AssetTypeStatistic[] Statistics{ get; set; }
 
         /// <summary>
         /// 测绘结果列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public MappingResult[] Result{ get; set; }
 
         /// <summary>
         /// 测绘任务数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskCount")]
+        [Newtonsoft.Json.JsonProperty("TaskCount")]
         public ulong? TaskCount{ get; set; }
 
         /// <summary>
         /// 最大测绘任务数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskMaxCount")]
+        [Newtonsoft.Json.JsonProperty("TaskMaxCount")]
         public ulong? TaskMaxCount{ get; set; }
 
 

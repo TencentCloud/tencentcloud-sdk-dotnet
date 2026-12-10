@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifecycleDataTaskInfo : AbstractModel
+    public class LifecycleDataTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务状态</p><p>枚举值：</p><ul><li>init： 排队中</li><li>running： 执行中</li><li>finished： 已完成</li><li>failed： 失败</li><li>stopping： 停止中</li><li>stopped： 已停止</li></ul>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>任务创建时间</p>
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// <p>任务结束时间</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>文件总数</p>
         /// </summary>
-        [JsonProperty("FileTotalCount")]
+        [Newtonsoft.Json.JsonProperty("FileTotalCount")]
         public ulong? FileTotalCount{ get; set; }
 
         /// <summary>
         /// <p>处理成功文件数量</p>
         /// </summary>
-        [JsonProperty("FileSuccessedCount")]
+        [Newtonsoft.Json.JsonProperty("FileSuccessedCount")]
         public ulong? FileSuccessedCount{ get; set; }
 
         /// <summary>
         /// <p>当前已经失败的文件数</p>
         /// </summary>
-        [JsonProperty("FileFailedCount")]
+        [Newtonsoft.Json.JsonProperty("FileFailedCount")]
         public ulong? FileFailedCount{ get; set; }
 
         /// <summary>
         /// <p>文件容量，单位Byte</p>
         /// </summary>
-        [JsonProperty("FileTotalSize")]
+        [Newtonsoft.Json.JsonProperty("FileTotalSize")]
         public ulong? FileTotalSize{ get; set; }
 
         /// <summary>
         /// <p>已处理完成的文件容量，单位Byte</p>
         /// </summary>
-        [JsonProperty("FileSuccessedSize")]
+        [Newtonsoft.Json.JsonProperty("FileSuccessedSize")]
         public ulong? FileSuccessedSize{ get; set; }
 
         /// <summary>
         /// <p>已处理失败文件容量，单位Byte</p>
         /// </summary>
-        [JsonProperty("FileFailedSize")]
+        [Newtonsoft.Json.JsonProperty("FileFailedSize")]
         public ulong? FileFailedSize{ get; set; }
 
         /// <summary>
         /// <p>总文件列表</p>
         /// </summary>
-        [JsonProperty("FileTotalList")]
+        [Newtonsoft.Json.JsonProperty("FileTotalList")]
         public string FileTotalList{ get; set; }
 
         /// <summary>
         /// <p>成功的文件列表</p>
         /// </summary>
-        [JsonProperty("FileSuccessedList")]
+        [Newtonsoft.Json.JsonProperty("FileSuccessedList")]
         public string FileSuccessedList{ get; set; }
 
         /// <summary>
         /// <p>失败文件的列表</p>
         /// </summary>
-        [JsonProperty("FileFailedList")]
+        [Newtonsoft.Json.JsonProperty("FileFailedList")]
         public string FileFailedList{ get; set; }
 
         /// <summary>
         /// <p>FileSystemId</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>任务路径</p>
         /// </summary>
-        [JsonProperty("TaskPath")]
+        [Newtonsoft.Json.JsonProperty("TaskPath")]
         public string TaskPath{ get; set; }
 
         /// <summary>
         /// <p>任务类型,archive:表示沉降任务，restore：表示拉取任务</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>数据流动Id</p>
         /// </summary>
-        [JsonProperty("DataFlowId")]
+        [Newtonsoft.Json.JsonProperty("DataFlowId")]
         public string DataFlowId{ get; set; }
 
         /// <summary>
         /// <p>当CFSTurbo内的文件和外置存储存在同名情况时，是否覆盖。</p><p>ture：覆盖</p><p>false：不覆盖（同时也不会释放热存数据）<br>为空时，默认为false</p>
         /// </summary>
-        [JsonProperty("IsOverwrite")]
+        [Newtonsoft.Json.JsonProperty("IsOverwrite")]
         public bool? IsOverwrite{ get; set; }
 
         /// <summary>
         /// <p>数据清单文件路径，清单文件内每行为待处理文件的完整路径。所有路径（包括清单文件路径、清单文件内每行表示的待处理文件的路径）必须以 /cfs 开头，指向CFS文件系统内已存在的文件，与 TaskPath 参数二选一填写。<br>示例：</p><ul><li>若挂载的是CFS根目录 /，清单文件位于挂载路径下的 lists/archive_list.txt，则入参值为 /cfs/lists/archive_list.txt</li><li>若挂载的是CFS子目录 /subdir，清单文件位于挂载路径下的 lists/archive_list.txt，则入参值为 /cfs/subdir/lists/archive_list.txt</li></ul>
         /// </summary>
-        [JsonProperty("ListPath")]
+        [Newtonsoft.Json.JsonProperty("ListPath")]
         public string ListPath{ get; set; }
 
 

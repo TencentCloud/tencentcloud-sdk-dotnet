@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdz.V20221123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserAvailableCloudDedicatedZonesRequest : AbstractModel
+    public class DescribeUserAvailableCloudDedicatedZonesRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobLogRequest : AbstractModel
+    public class DescribeJobLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业 ID（必填）。</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>日志类型（必填）。可选值：SPARK_SQL_OPERATION / SPARK_BATCH_OPERATION / SPARK_LAUNCH / SPARK_DRIVER_STDOUT / SPARK_DRIVER_LOG4J / SPARK_EXECUTOR_STDOUT / SPARK_EXECUTOR_LOG4J。</p>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// <p>Statement 序号（1-based，仅 LogType=SPARK_SQL_OPERATION 时可传），定位多语句作业中的具体语句。</p>
         /// </summary>
-        [JsonProperty("StatementIndex")]
+        [Newtonsoft.Json.JsonProperty("StatementIndex")]
         public long? StatementIndex{ get; set; }
 
         /// <summary>
         /// <p>分页游标（首页不传，后续页原样透传上一响应的 Cursor；不透明，无需解析）。无法续读时以 HasMore=false 终止分页。</p>
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public string Cursor{ get; set; }
 
         /// <summary>
         /// <p>返回上限（行数），范围 [1, 1000]。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>关键词过滤。</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>Pod 名称过滤。</p>
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// <p>日志级别过滤。取值：ERROR / WARN / INFO / DEBUG / TRACE，非法值拒绝。</p>
         /// </summary>
-        [JsonProperty("LogLevel")]
+        [Newtonsoft.Json.JsonProperty("LogLevel")]
         public string LogLevel{ get; set; }
 
         /// <summary>
         /// <p>起始时间，Unix 毫秒。</p>
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public long? From{ get; set; }
 
         /// <summary>
         /// <p>结束时间，Unix 毫秒。</p>
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public long? To{ get; set; }
 
 

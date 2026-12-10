@@ -17,103 +17,101 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopologyEdgeNew : AbstractModel
+    public class TopologyEdgeNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源节点
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 边ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 边权重
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public float? Weight{ get; set; }
 
         /// <summary>
         /// 目标节点
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// 响应时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// 错误率
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrRate")]
+        [Newtonsoft.Json.JsonProperty("ErrRate")]
         public float? ErrRate{ get; set; }
 
         /// <summary>
         /// 吞吐量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public float? Qps{ get; set; }
 
         /// <summary>
         /// 边类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 边颜色
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// Sql调用数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlRequestCount")]
+        [Newtonsoft.Json.JsonProperty("SqlRequestCount")]
         public float? SqlRequestCount{ get; set; }
 
         /// <summary>
         /// Sql调用错误数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlErrorRequestCount")]
+        [Newtonsoft.Json.JsonProperty("SqlErrorRequestCount")]
         public float? SqlErrorRequestCount{ get; set; }
 
         /// <summary>
         /// 边上源节点类型 应用/MQ/DB
         /// </summary>
-        [JsonProperty("SourceComp")]
+        [Newtonsoft.Json.JsonProperty("SourceComp")]
         public string SourceComp{ get; set; }
 
         /// <summary>
         /// 边上目标节点类型 应用/MQ/DB
         /// </summary>
-        [JsonProperty("TargetComp")]
+        [Newtonsoft.Json.JsonProperty("TargetComp")]
         public string TargetComp{ get; set; }
 
         /// <summary>
         /// 组件间调用次数
         /// </summary>
-        [JsonProperty("ReqCnt")]
+        [Newtonsoft.Json.JsonProperty("ReqCnt")]
         public long? ReqCnt{ get; set; }
 
 

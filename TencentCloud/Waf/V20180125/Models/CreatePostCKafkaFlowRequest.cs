@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePostCKafkaFlowRequest : AbstractModel
+    public class CreatePostCKafkaFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 投递的CKafka所在区域
         /// </summary>
-        [JsonProperty("CKafkaRegion")]
+        [Newtonsoft.Json.JsonProperty("CKafkaRegion")]
         public string CKafkaRegion{ get; set; }
 
         /// <summary>
         /// 客户的CKafka 实例ID
         /// </summary>
-        [JsonProperty("CKafkaID")]
+        [Newtonsoft.Json.JsonProperty("CKafkaID")]
         public string CKafkaID{ get; set; }
 
         /// <summary>
         /// 支撑环境是IP:PORT，外网环境是domain:PORT
         /// </summary>
-        [JsonProperty("Brokers")]
+        [Newtonsoft.Json.JsonProperty("Brokers")]
         public string Brokers{ get; set; }
 
         /// <summary>
         /// 默认为none，支持snappy、gzip和lz4压缩，推荐snappy
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public string Compression{ get; set; }
 
         /// <summary>
         /// 1-外网TGW，2-支撑环境，默认为支撑环境
         /// </summary>
-        [JsonProperty("VipType")]
+        [Newtonsoft.Json.JsonProperty("VipType")]
         public long? VipType{ get; set; }
 
         /// <summary>
         /// 1-访问日志，2-攻击日志，默认为访问日志
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public long? LogType{ get; set; }
 
         /// <summary>
         /// 主题名称，默认不传或者传空字符串，默认值为waf_post_access_log
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// kafka集群的版本号
         /// </summary>
-        [JsonProperty("KafkaVersion")]
+        [Newtonsoft.Json.JsonProperty("KafkaVersion")]
         public string KafkaVersion{ get; set; }
 
         /// <summary>
         /// 是否开启SASL校验，默认不开启，0-关闭，1-开启
         /// </summary>
-        [JsonProperty("SASLEnable")]
+        [Newtonsoft.Json.JsonProperty("SASLEnable")]
         public long? SASLEnable{ get; set; }
 
         /// <summary>
         /// SASL用户名
         /// </summary>
-        [JsonProperty("SASLUser")]
+        [Newtonsoft.Json.JsonProperty("SASLUser")]
         public string SASLUser{ get; set; }
 
         /// <summary>
         /// SASL密码
         /// </summary>
-        [JsonProperty("SASLPassword")]
+        [Newtonsoft.Json.JsonProperty("SASLPassword")]
         public string SASLPassword{ get; set; }
 
         /// <summary>
         /// 开启访问日志某些字段是否投递
         /// </summary>
-        [JsonProperty("WriteConfig")]
+        [Newtonsoft.Json.JsonProperty("WriteConfig")]
         public FieldWriteConfig WriteConfig{ get; set; }
 
 

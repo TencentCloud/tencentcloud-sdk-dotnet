@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDataFlowRequest : AbstractModel
+    public class ModifyDataFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据流动管理 ID ，通过查询数据流动接口获取
         /// </summary>
-        [JsonProperty("DataFlowId")]
+        [Newtonsoft.Json.JsonProperty("DataFlowId")]
         public string DataFlowId{ get; set; }
 
         /// <summary>
         /// 文件系统 ID ，通过查询文件系统 [DescribeCfsFileSystems](https://cloud.tencent.com/document/product/582/38170) 获取
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 数据流动名称；支持不超过64字符长度，支持中文、数字、_、-
         /// </summary>
-        [JsonProperty("DataFlowName")]
+        [Newtonsoft.Json.JsonProperty("DataFlowName")]
         public string DataFlowName{ get; set; }
 
         /// <summary>
         /// 密钥 ID
         /// </summary>
-        [JsonProperty("SecretId")]
+        [Newtonsoft.Json.JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
         /// 密钥 key
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// KafkaConsumer 消费时使用的Topic参数
         /// </summary>
-        [JsonProperty("UserKafkaTopic")]
+        [Newtonsoft.Json.JsonProperty("UserKafkaTopic")]
         public string UserKafkaTopic{ get; set; }
 
         /// <summary>
         /// 服务地址
         /// </summary>
-        [JsonProperty("ServerAddr")]
+        [Newtonsoft.Json.JsonProperty("ServerAddr")]
         public string ServerAddr{ get; set; }
 
         /// <summary>
         /// name
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Kafka消费用户密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 元数据增量更新开关；1开启，0关闭
         /// </summary>
-        [JsonProperty("AutoRefresh")]
+        [Newtonsoft.Json.JsonProperty("AutoRefresh")]
         public ulong? AutoRefresh{ get; set; }
 
 

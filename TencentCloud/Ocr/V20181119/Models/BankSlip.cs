@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BankSlip : AbstractModel
+    public class BankSlip : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 银行回单信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BankSlipInfos")]
+        [Newtonsoft.Json.JsonProperty("BankSlipInfos")]
         public BankSlipInfo[] BankSlipInfos{ get; set; }
 
         /// <summary>
         /// 银行回单信息常用字段
         /// </summary>
-        [JsonProperty("CommonBankSlipInfos")]
+        [Newtonsoft.Json.JsonProperty("CommonBankSlipInfos")]
         public BankSlipInfo[] CommonBankSlipInfos{ get; set; }
 
 

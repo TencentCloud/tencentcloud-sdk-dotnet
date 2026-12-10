@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePublicNetworkResult : AbstractModel
+    public class CreatePublicNetworkResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关实例ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 客户端公网网络ID
         /// </summary>
-        [JsonProperty("NetworkId")]
+        [Newtonsoft.Json.JsonProperty("NetworkId")]
         public string NetworkId{ get; set; }
 
 

@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusInstancesOverview : AbstractModel
+    public class PrometheusInstancesOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 运行状态（1:正在创建；2:运行中；3:异常；4:重启中；5:销毁中； 6:已停机； 7: 已删除）
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public long? InstanceStatus{ get; set; }
 
         /// <summary>
         /// 计费状态（1:正常；2:过期; 3:销毁; 4:分配中; 5:分配失败）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChargeStatus")]
+        [Newtonsoft.Json.JsonProperty("ChargeStatus")]
         public long? ChargeStatus{ get; set; }
 
         /// <summary>
         /// 是否开启 Grafana（0:不开启，1:开启）
         /// </summary>
-        [JsonProperty("EnableGrafana")]
+        [Newtonsoft.Json.JsonProperty("EnableGrafana")]
         public long? EnableGrafana{ get; set; }
 
         /// <summary>
         /// Grafana 面板 URL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GrafanaURL")]
+        [Newtonsoft.Json.JsonProperty("GrafanaURL")]
         public string GrafanaURL{ get; set; }
 
         /// <summary>
         /// 实例付费类型（1:试用版；2:预付费）
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public long? InstanceChargeType{ get; set; }
 
         /// <summary>
         /// 规格名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// 存储周期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataRetentionTime")]
+        [Newtonsoft.Json.JsonProperty("DataRetentionTime")]
         public long? DataRetentionTime{ get; set; }
 
         /// <summary>
         /// 购买的实例过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 自动续费标记(0:不自动续费；1:开启自动续费；2:禁止自动续费；-1:无效)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 绑定集群总数
         /// </summary>
-        [JsonProperty("BoundTotal")]
+        [Newtonsoft.Json.JsonProperty("BoundTotal")]
         public long? BoundTotal{ get; set; }
 
         /// <summary>
         /// 绑定集群正常状态总数
         /// </summary>
-        [JsonProperty("BoundNormal")]
+        [Newtonsoft.Json.JsonProperty("BoundNormal")]
         public long? BoundNormal{ get; set; }
 
 

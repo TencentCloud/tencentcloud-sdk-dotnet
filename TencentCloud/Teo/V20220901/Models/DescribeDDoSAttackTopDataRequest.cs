@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDDoSAttackTopDataRequest : AbstractModel
+    public class DescribeDDoSAttackTopDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间。查询时间范围（`EndTime` - `StartTime`）需小于等于 31 天。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -45,19 +43,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>ddos_attackFlux_sip：按攻击源IP的攻击数量排行；</li>
         /// <li>ddos_attackFlux_sregion：按攻击源地区的攻击数量排行。</li>
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 站点 ID 集合，此参数将于2024年05月30日后由可选改为必填，详见公告：[【腾讯云 EdgeOne】云 API 变更通知](https://cloud.tencent.com/document/product/1552/104902)。最多传入 100 个站点 ID。若需查询腾讯云主账号下所有站点数据，请用 `*` 代替，查询账号级别数据需具备本接口全部站点资源权限。
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
         /// <summary>
         /// DDoS策略组ID集合，不填默认选择全部策略ID。
         /// </summary>
-        [JsonProperty("PolicyIds")]
+        [Newtonsoft.Json.JsonProperty("PolicyIds")]
         public long?[] PolicyIds{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>icmpFlood：icmp洪泛攻击；</li>
         /// <li>all：所有的攻击类型。</li>不填默认为all，表示查询全部攻击类型。
         /// </summary>
-        [JsonProperty("AttackType")]
+        [Newtonsoft.Json.JsonProperty("AttackType")]
         public string AttackType{ get; set; }
 
         /// <summary>
@@ -75,19 +73,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>udp：udp协议；</li>
         /// <li>all：所有的协议类型。</li>不填默认为all，表示查询所有协议。
         /// </summary>
-        [JsonProperty("ProtocolType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolType")]
         public string ProtocolType{ get; set; }
 
         /// <summary>
         /// 端口号。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 查询前多少个数据，不填默认默认为10， 表示查询前top 10的数据。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -95,7 +93,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>overseas：全球（除中国大陆地区）数据；</li>
         /// <li>mainland：中国大陆地区数据。</li>不填将根据用户所在地智能选择地区。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

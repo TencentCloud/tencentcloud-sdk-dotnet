@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleDetailRes : AbstractModel
+    public class RuleDetailRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 联动id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// 联动名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 联动说明
         /// </summary>
-        [JsonProperty("RuleDesc")]
+        [Newtonsoft.Json.JsonProperty("RuleDesc")]
         public string RuleDesc{ get; set; }
 
         /// <summary>
         /// 1 全天有效，0：固定时间段有效
         /// </summary>
-        [JsonProperty("ValidType")]
+        [Newtonsoft.Json.JsonProperty("ValidType")]
         public long? ValidType{ get; set; }
 
         /// <summary>
         /// 有效期，json字符串（全天有效时为空）
         /// </summary>
-        [JsonProperty("ValidPeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidPeriod")]
         public string ValidPeriod{ get; set; }
 
         /// <summary>
         /// 起始时间
         /// </summary>
-        [JsonProperty("BeginDate")]
+        [Newtonsoft.Json.JsonProperty("BeginDate")]
         public string BeginDate{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// 启用状态。1-启用，0-停用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 触发规则，事件的组合
         /// </summary>
-        [JsonProperty("EventRule")]
+        [Newtonsoft.Json.JsonProperty("EventRule")]
         public string EventRule{ get; set; }
 
         /// <summary>
         /// 事件对象集合
         /// </summary>
-        [JsonProperty("EventInfoSet")]
+        [Newtonsoft.Json.JsonProperty("EventInfoSet")]
         public EventObj[] EventInfoSet{ get; set; }
 
         /// <summary>
         /// 动作对象集合
         /// </summary>
-        [JsonProperty("ActionInfoSet")]
+        [Newtonsoft.Json.JsonProperty("ActionInfoSet")]
         public ActionObj[] ActionInfoSet{ get; set; }
 
 

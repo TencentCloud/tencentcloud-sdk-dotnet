@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationInfoRequest : AbstractModel
+    public class ModifyApplicationInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 来源渠道
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// 是否开启调用链,（此参数已弃用）
         /// </summary>
-        [JsonProperty("EnableTracing")]
+        [Newtonsoft.Json.JsonProperty("EnableTracing")]
         public ulong? EnableTracing{ get; set; }
 
 

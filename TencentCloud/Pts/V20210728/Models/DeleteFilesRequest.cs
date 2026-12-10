@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteFilesRequest : AbstractModel
+    public class DeleteFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目 ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 待删除的文件的 ID（所有文件 ID 可从接口 DescribeFiles 获取）
         /// </summary>
-        [JsonProperty("FileIds")]
+        [Newtonsoft.Json.JsonProperty("FileIds")]
         public string[] FileIds{ get; set; }
 
 

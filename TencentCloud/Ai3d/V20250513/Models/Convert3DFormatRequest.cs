@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ai3d.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Convert3DFormatRequest : AbstractModel
+    public class Convert3DFormatRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 3D文件url地址，模型文件大小≤60m，支持fbx，obj，glb格式3D文件输入。
         /// </summary>
-        [JsonProperty("File3D")]
+        [Newtonsoft.Json.JsonProperty("File3D")]
         public string File3D{ get; set; }
 
         /// <summary>
         /// 返回的3D文件格式，参考值：STL, USDZ, FBX, MP4, GIF。
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
 

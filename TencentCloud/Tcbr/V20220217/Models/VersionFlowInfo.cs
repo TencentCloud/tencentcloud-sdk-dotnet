@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VersionFlowInfo : AbstractModel
+    public class VersionFlowInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本名
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// 是否默认版本
         /// </summary>
-        [JsonProperty("IsDefaultPriority")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultPriority")]
         public bool? IsDefaultPriority{ get; set; }
 
         /// <summary>
         /// 流量比例
         /// </summary>
-        [JsonProperty("FlowRatio")]
+        [Newtonsoft.Json.JsonProperty("FlowRatio")]
         public long? FlowRatio{ get; set; }
 
         /// <summary>
         /// 测试KV值
         /// </summary>
-        [JsonProperty("UrlParam")]
+        [Newtonsoft.Json.JsonProperty("UrlParam")]
         public ObjectKV UrlParam{ get; set; }
 
         /// <summary>
         /// 权重
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
 

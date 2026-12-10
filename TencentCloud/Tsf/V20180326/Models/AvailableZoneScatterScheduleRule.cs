@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvailableZoneScatterScheduleRule : AbstractModel
+    public class AvailableZoneScatterScheduleRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("ScatterDimension")]
+        [Newtonsoft.Json.JsonProperty("ScatterDimension")]
         public string ScatterDimension{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("MaxUnbalanceQuantity")]
+        [Newtonsoft.Json.JsonProperty("MaxUnbalanceQuantity")]
         public long? MaxUnbalanceQuantity{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("IsForceSchedule")]
+        [Newtonsoft.Json.JsonProperty("IsForceSchedule")]
         public bool? IsForceSchedule{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public CommonOption[] Paths{ get; set; }
 
 

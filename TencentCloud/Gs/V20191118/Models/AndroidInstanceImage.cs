@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AndroidInstanceImage : AbstractModel
+    public class AndroidInstanceImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像 ID
         /// </summary>
-        [JsonProperty("AndroidInstanceImageId")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceImageId")]
         public string AndroidInstanceImageId{ get; set; }
 
         /// <summary>
         /// 镜像名称，由业务方自定义，仅用于展示
         /// </summary>
-        [JsonProperty("AndroidInstanceImageName")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceImageName")]
         public string AndroidInstanceImageName{ get; set; }
 
         /// <summary>
         /// 镜像状态
         /// </summary>
-        [JsonProperty("AndroidInstanceImageState")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceImageState")]
         public string AndroidInstanceImageState{ get; set; }
 
         /// <summary>
         /// 镜像可用区
         /// </summary>
-        [JsonProperty("AndroidInstanceImageZone")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceImageZone")]
         public string AndroidInstanceImageZone{ get; set; }
 
         /// <summary>
         /// 镜像描述
         /// </summary>
-        [JsonProperty("AndroidInstanceImageDescription")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceImageDescription")]
         public string AndroidInstanceImageDescription{ get; set; }
 
         /// <summary>
         /// 安卓10
         /// </summary>
-        [JsonProperty("AndroidVersion")]
+        [Newtonsoft.Json.JsonProperty("AndroidVersion")]
         public string AndroidVersion{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Gs.V20191118.Models
         /// YS1：基础型云手机
         /// GC0、GC1、GC2：三种性能型云手机
         /// </summary>
-        [JsonProperty("AndroidInstanceImageModel")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceImageModel")]
         public string AndroidInstanceImageModel{ get; set; }
 
 

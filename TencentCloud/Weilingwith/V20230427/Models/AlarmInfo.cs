@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmInfo : AbstractModel
+    public class AlarmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 告警ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 告警状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 告警时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public long? Time{ get; set; }
 
         /// <summary>
         /// 告警业务类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 告警业务类型名称
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// 子告警类型
         /// </summary>
-        [JsonProperty("SubType")]
+        [Newtonsoft.Json.JsonProperty("SubType")]
         public string SubType{ get; set; }
 
         /// <summary>
         /// 子告警类型名称
         /// </summary>
-        [JsonProperty("SubTypeName")]
+        [Newtonsoft.Json.JsonProperty("SubTypeName")]
         public string SubTypeName{ get; set; }
 
         /// <summary>
         /// 告警级别id
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 告警级别名称
         /// </summary>
-        [JsonProperty("LevelName")]
+        [Newtonsoft.Json.JsonProperty("LevelName")]
         public string LevelName{ get; set; }
 
         /// <summary>
         /// 上报应用appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 设备wid
         /// </summary>
-        [JsonProperty("WID")]
+        [Newtonsoft.Json.JsonProperty("WID")]
         public string WID{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 空间位置
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public string Position{ get; set; }
 
         /// <summary>
         /// 上报图片
         /// </summary>
-        [JsonProperty("ReportImg")]
+        [Newtonsoft.Json.JsonProperty("ReportImg")]
         public ReportImg ReportImg{ get; set; }
 
         /// <summary>
         /// 告警描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 处理人
         /// </summary>
-        [JsonProperty("HandlePersonSet")]
+        [Newtonsoft.Json.JsonProperty("HandlePersonSet")]
         public HandlerPersonInfo[] HandlePersonSet{ get; set; }
 
         /// <summary>
         /// 处理记录
         /// </summary>
-        [JsonProperty("HandleRecordSet")]
+        [Newtonsoft.Json.JsonProperty("HandleRecordSet")]
         public HandleRecordInfo[] HandleRecordSet{ get; set; }
 
         /// <summary>
         /// 扩展信息
         /// </summary>
-        [JsonProperty("Extend")]
+        [Newtonsoft.Json.JsonProperty("Extend")]
         public string Extend{ get; set; }
 
         /// <summary>
         /// 应用扩展字段1
         /// </summary>
-        [JsonProperty("ExtendOne")]
+        [Newtonsoft.Json.JsonProperty("ExtendOne")]
         public string ExtendOne{ get; set; }
 
         /// <summary>
         /// 应用扩展字段2
         /// </summary>
-        [JsonProperty("ExtendTwo")]
+        [Newtonsoft.Json.JsonProperty("ExtendTwo")]
         public string ExtendTwo{ get; set; }
 
         /// <summary>
         /// 应用透传字段,有效字段为x-json后的字段
         /// </summary>
-        [JsonProperty("Echo")]
+        [Newtonsoft.Json.JsonProperty("Echo")]
         public string Echo{ get; set; }
 
 

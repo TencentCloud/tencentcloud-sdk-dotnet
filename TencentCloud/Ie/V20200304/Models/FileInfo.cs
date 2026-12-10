@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileInfo : AbstractModel
+    public class FileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务结束后生成的文件大小。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// 任务结束后生成的文件格式，例如：mp4,flv等等。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 任务结束后生成的文件整体码率，单位：bps。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// 任务结束后生成的文件时长，单位：ms。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// 任务结束后生成的文件视频信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoInfoResult")]
+        [Newtonsoft.Json.JsonProperty("VideoInfoResult")]
         public VideoInfoResultItem[] VideoInfoResult{ get; set; }
 
         /// <summary>
         /// 任务结束后生成的文件音频信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioInfoResult")]
+        [Newtonsoft.Json.JsonProperty("AudioInfoResult")]
         public AudioInfoResultItem[] AudioInfoResult{ get; set; }
 
 

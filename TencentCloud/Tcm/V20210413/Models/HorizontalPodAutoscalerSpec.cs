@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HorizontalPodAutoscalerSpec : AbstractModel
+    public class HorizontalPodAutoscalerSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最小副本数
         /// </summary>
-        [JsonProperty("MinReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinReplicas")]
         public long? MinReplicas{ get; set; }
 
         /// <summary>
         /// 最大副本数
         /// </summary>
-        [JsonProperty("MaxReplicas")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicas")]
         public long? MaxReplicas{ get; set; }
 
         /// <summary>
         /// 用于计算副本数的指标
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public MetricSpec[] Metrics{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SealInfo : AbstractModel
+    public class SealInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 印章主体内容
         /// </summary>
-        [JsonProperty("SealBody")]
+        [Newtonsoft.Json.JsonProperty("SealBody")]
         public string SealBody{ get; set; }
 
         /// <summary>
         /// 印章坐标
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public Rect Location{ get; set; }
 
         /// <summary>
         /// 印章其它文本内容
         /// </summary>
-        [JsonProperty("OtherTexts")]
+        [Newtonsoft.Json.JsonProperty("OtherTexts")]
         public string[] OtherTexts{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 菱形印章：3
         /// 三角形印章：4
         /// </summary>
-        [JsonProperty("SealShape")]
+        [Newtonsoft.Json.JsonProperty("SealShape")]
         public string SealShape{ get; set; }
 
 

@@ -17,157 +17,155 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NativeNodePoolInfo : AbstractModel
+    public class NativeNodePoolInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>伸缩配置</p>
         /// </summary>
-        [JsonProperty("Scaling")]
+        [Newtonsoft.Json.JsonProperty("Scaling")]
         public MachineSetScaling Scaling{ get; set; }
 
         /// <summary>
         /// <p>子网列表</p>
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// <p>安全组列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// <p>自动升级配置</p>
         /// </summary>
-        [JsonProperty("UpgradeSettings")]
+        [Newtonsoft.Json.JsonProperty("UpgradeSettings")]
         public MachineUpgradeSettings UpgradeSettings{ get; set; }
 
         /// <summary>
         /// <p>是否开启自愈能力</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoRepair")]
+        [Newtonsoft.Json.JsonProperty("AutoRepair")]
         public bool? AutoRepair{ get; set; }
 
         /// <summary>
         /// <p>节点计费类型</p>
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// <p>包年包月机型计费配置</p>
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
         /// <p>系统盘配置</p>
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public Disk SystemDisk{ get; set; }
 
         /// <summary>
         /// <p>密钥 ID 列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KeyIds")]
+        [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }
 
         /// <summary>
         /// <p>Machine 系统配置</p>
         /// </summary>
-        [JsonProperty("Management")]
+        [Newtonsoft.Json.JsonProperty("Management")]
         public ManagementConfig Management{ get; set; }
 
         /// <summary>
         /// <p>故障自愈规则名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheckPolicyName")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPolicyName")]
         public string HealthCheckPolicyName{ get; set; }
 
         /// <summary>
         /// <p>原生节点池hostName模式串</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostNamePattern")]
+        [Newtonsoft.Json.JsonProperty("HostNamePattern")]
         public string HostNamePattern{ get; set; }
 
         /// <summary>
         /// <p>kubelet 自定义参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KubeletArgs")]
+        [Newtonsoft.Json.JsonProperty("KubeletArgs")]
         public string[] KubeletArgs{ get; set; }
 
         /// <summary>
         /// <p>预定义脚本</p>
         /// </summary>
-        [JsonProperty("Lifecycle")]
+        [Newtonsoft.Json.JsonProperty("Lifecycle")]
         public LifecycleConfig Lifecycle{ get; set; }
 
         /// <summary>
         /// <p>运行时根目录</p>
         /// </summary>
-        [JsonProperty("RuntimeRootDir")]
+        [Newtonsoft.Json.JsonProperty("RuntimeRootDir")]
         public string RuntimeRootDir{ get; set; }
 
         /// <summary>
         /// <p>是否开启弹性伸缩</p>
         /// </summary>
-        [JsonProperty("EnableAutoscaling")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoscaling")]
         public bool? EnableAutoscaling{ get; set; }
 
         /// <summary>
         /// <p>机型列表</p>
         /// </summary>
-        [JsonProperty("InstanceTypes")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypes")]
         public string[] InstanceTypes{ get; set; }
 
         /// <summary>
         /// <p>期望节点数</p>
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
         /// <summary>
         /// <p>就绪 Machine 个数</p>
         /// </summary>
-        [JsonProperty("ReadyReplicas")]
+        [Newtonsoft.Json.JsonProperty("ReadyReplicas")]
         public long? ReadyReplicas{ get; set; }
 
         /// <summary>
         /// <p>公网带宽设置</p>
         /// </summary>
-        [JsonProperty("InternetAccessible")]
+        [Newtonsoft.Json.JsonProperty("InternetAccessible")]
         public InternetAccessible InternetAccessible{ get; set; }
 
         /// <summary>
         /// <p>原生节点池数据盘</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DataDisk[] DataDisks{ get; set; }
 
         /// <summary>
         /// <p>原生节点机型 Native, NativeCVM</p>
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// <p>自定义镜像 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomImage")]
+        [Newtonsoft.Json.JsonProperty("CustomImage")]
         public string CustomImage{ get; set; }
 
 

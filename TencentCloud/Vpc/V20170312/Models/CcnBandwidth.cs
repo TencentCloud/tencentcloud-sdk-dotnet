@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnBandwidth : AbstractModel
+    public class CcnBandwidth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 带宽所属的云联网ID。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 实例的创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 实例的过期时间
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// 带宽实例的唯一ID。
         /// </summary>
-        [JsonProperty("RegionFlowControlId")]
+        [Newtonsoft.Json.JsonProperty("RegionFlowControlId")]
         public string RegionFlowControlId{ get; set; }
 
         /// <summary>
         /// 带宽是否自动续费的标记。
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// 描述带宽的地域和限速上限信息。在地域间限速的情况下才会返回参数，出口限速模式不返回。
         /// </summary>
-        [JsonProperty("CcnRegionBandwidthLimit")]
+        [Newtonsoft.Json.JsonProperty("CcnRegionBandwidthLimit")]
         public CcnRegionBandwidthLimitInfo CcnRegionBandwidthLimit{ get; set; }
 
         /// <summary>
         /// 云市场实例ID。
         /// </summary>
-        [JsonProperty("MarketId")]
+        [Newtonsoft.Json.JsonProperty("MarketId")]
         public string MarketId{ get; set; }
 
         /// <summary>
         /// 实例所属用户主账号ID。
         /// </summary>
-        [JsonProperty("UserAccountID")]
+        [Newtonsoft.Json.JsonProperty("UserAccountID")]
         public string UserAccountID{ get; set; }
 
         /// <summary>
         /// 是否跨境，`true`表示跨境，反之不跨境。
         /// </summary>
-        [JsonProperty("IsCrossBorder")]
+        [Newtonsoft.Json.JsonProperty("IsCrossBorder")]
         public bool? IsCrossBorder{ get; set; }
 
         /// <summary>
         /// `true`表示封禁，地域间流量不通，`false`解禁，地域间流量正常
         /// </summary>
-        [JsonProperty("IsSecurityLock")]
+        [Newtonsoft.Json.JsonProperty("IsSecurityLock")]
         public bool? IsSecurityLock{ get; set; }
 
         /// <summary>
         /// `POSTPAID`表示后付费，`PREPAID`表示预付费。
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// 实例更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

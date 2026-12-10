@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateUserRequest : AbstractModel
+    public class UpdateUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子用户用户名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 子用户备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 子用户是否可以登录控制台。传0子用户无法登录控制台，传1子用户可以登录控制台。
         /// </summary>
-        [JsonProperty("ConsoleLogin")]
+        [Newtonsoft.Json.JsonProperty("ConsoleLogin")]
         public ulong? ConsoleLogin{ get; set; }
 
         /// <summary>
         /// 子用户控制台登录密码，若未进行密码规则设置则默认密码规则为8位以上同时包含大小写字母、数字和特殊字符。只有可以登录控制台时才有效，如果传空并且上面指定允许登录控制台，则自动生成随机密码，随机密码规则为32位包含大小写字母、数字和特殊字符。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 子用户是否要在下次登录时重置密码。传0子用户下次登录控制台不需重置密码，传1子用户下次登录控制台需要重置密码。
         /// </summary>
-        [JsonProperty("NeedResetPassword")]
+        [Newtonsoft.Json.JsonProperty("NeedResetPassword")]
         public ulong? NeedResetPassword{ get; set; }
 
         /// <summary>
         /// 手机号
         /// </summary>
-        [JsonProperty("PhoneNum")]
+        [Newtonsoft.Json.JsonProperty("PhoneNum")]
         public string PhoneNum{ get; set; }
 
         /// <summary>
         /// 区号
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public string CountryCode{ get; set; }
 
         /// <summary>
         /// 邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
 

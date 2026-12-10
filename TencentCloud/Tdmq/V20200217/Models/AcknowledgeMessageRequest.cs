@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AcknowledgeMessageRequest : AbstractModel
+    public class AcknowledgeMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用作标识消息的唯一的ID（可从 receiveMessage 的返回值中获得）
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public string MessageId{ get; set; }
 
         /// <summary>
         /// Topic 名字（可从 receiveMessage 的返回值中获得）这里尽量需要使用topic的全路径，即：tenant/namespace/topic。如果不指定，默认使用的是：public/default
         /// </summary>
-        [JsonProperty("AckTopic")]
+        [Newtonsoft.Json.JsonProperty("AckTopic")]
         public string AckTopic{ get; set; }
 
         /// <summary>
         /// 订阅者的名字，可以从receiveMessage的返回值中获取到。这里尽量与receiveMessage中的订阅者保持一致，否则没办法正确ack 接收回来的消息。
         /// </summary>
-        [JsonProperty("SubName")]
+        [Newtonsoft.Json.JsonProperty("SubName")]
         public string SubName{ get; set; }
 
 

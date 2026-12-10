@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApiAggregateTopNRequest : AbstractModel
+    public class DescribeApiAggregateTopNRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 需要的Top数，默认5， 最大值100
         /// </summary>
-        [JsonProperty("TopN")]
+        [Newtonsoft.Json.JsonProperty("TopN")]
         public ulong? TopN{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTs")]
+        [Newtonsoft.Json.JsonProperty("StartTs")]
         public ulong? StartTs{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTs")]
+        [Newtonsoft.Json.JsonProperty("EndTs")]
         public ulong? EndTs{ get; set; }
 
         /// <summary>
         /// 需要查询TOP的维度名
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public string Dimension{ get; set; }
 
         /// <summary>
         /// 过滤条件
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public BotDataFilter[] Filters{ get; set; }
 
         /// <summary>
         /// 是否查询全域名的三个特殊图标
         /// </summary>
-        [JsonProperty("GlobalFlag")]
+        [Newtonsoft.Json.JsonProperty("GlobalFlag")]
         public bool? GlobalFlag{ get; set; }
 
 

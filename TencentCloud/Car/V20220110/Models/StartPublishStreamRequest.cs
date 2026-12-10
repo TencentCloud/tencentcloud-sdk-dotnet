@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartPublishStreamRequest : AbstractModel
+    public class StartPublishStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一用户身份标识，由业务方自定义，平台不予理解。（UserId将作为StreamId进行推流，比如绑定推流域名为abc.livepush.myqcloud.com，那么推流地址为rtmp://abc.livepush.myqcloud.com/live/UserId?txSecret=xxx&txTime=xxx）
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 推流参数，推流时携带自定义参数。
         /// </summary>
-        [JsonProperty("PublishStreamArgs")]
+        [Newtonsoft.Json.JsonProperty("PublishStreamArgs")]
         public string PublishStreamArgs{ get; set; }
 
 

@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Svp.V20240125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SavingPlanDeductDetail : AbstractModel
+    public class SavingPlanDeductDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号id
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// 账号名称
         /// </summary>
-        [JsonProperty("OwnerUinName")]
+        [Newtonsoft.Json.JsonProperty("OwnerUinName")]
         public string OwnerUinName{ get; set; }
 
         /// <summary>
         /// 抵扣账号id
         /// </summary>
-        [JsonProperty("PayerUin")]
+        [Newtonsoft.Json.JsonProperty("PayerUin")]
         public string PayerUin{ get; set; }
 
         /// <summary>
         /// 抵扣账号名称
         /// </summary>
-        [JsonProperty("PayerUinName")]
+        [Newtonsoft.Json.JsonProperty("PayerUinName")]
         public string PayerUinName{ get; set; }
 
         /// <summary>
         /// 节省计划资源id
         /// </summary>
-        [JsonProperty("SpId")]
+        [Newtonsoft.Json.JsonProperty("SpId")]
         public string SpId{ get; set; }
 
         /// <summary>
         /// 产品编码
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 子产品编码
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// 子产品名称
         /// </summary>
-        [JsonProperty("SubProductName")]
+        [Newtonsoft.Json.JsonProperty("SubProductName")]
         public string SubProductName{ get; set; }
 
         /// <summary>
         /// 交易ID
         /// </summary>
-        [JsonProperty("OutTradeNo")]
+        [Newtonsoft.Json.JsonProperty("OutTradeNo")]
         public string OutTradeNo{ get; set; }
 
         /// <summary>
         /// 地域id
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// 地域名称
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 地区id
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// 地区名称
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 开始使用时间
         /// </summary>
-        [JsonProperty("SpStartTime")]
+        [Newtonsoft.Json.JsonProperty("SpStartTime")]
         public string SpStartTime{ get; set; }
 
         /// <summary>
         /// 结束使用时间
         /// </summary>
-        [JsonProperty("SpEndTime")]
+        [Newtonsoft.Json.JsonProperty("SpEndTime")]
         public string SpEndTime{ get; set; }
 
         /// <summary>
         /// 折扣时间
         /// </summary>
-        [JsonProperty("DeductTime")]
+        [Newtonsoft.Json.JsonProperty("DeductTime")]
         public string DeductTime{ get; set; }
 
         /// <summary>
         /// 抵扣金额，单位分
         /// </summary>
-        [JsonProperty("DeductAmount")]
+        [Newtonsoft.Json.JsonProperty("DeductAmount")]
         public string DeductAmount{ get; set; }
 
         /// <summary>
         /// 抵扣折扣率
         /// </summary>
-        [JsonProperty("DeductDiscount")]
+        [Newtonsoft.Json.JsonProperty("DeductDiscount")]
         public string DeductDiscount{ get; set; }
 
         /// <summary>
         /// 抵扣比率
         /// </summary>
-        [JsonProperty("DeductRate")]
+        [Newtonsoft.Json.JsonProperty("DeductRate")]
         public string DeductRate{ get; set; }
 
 

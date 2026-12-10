@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoteWrite : AbstractModel
+    public class RemoteWrite : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>多写url</p>
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// <p>RelabelConfig</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("URLRelabelConfig")]
+        [Newtonsoft.Json.JsonProperty("URLRelabelConfig")]
         public string URLRelabelConfig{ get; set; }
 
         /// <summary>
         /// <p>鉴权</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BasicAuth")]
+        [Newtonsoft.Json.JsonProperty("BasicAuth")]
         public BasicAuth BasicAuth{ get; set; }
 
         /// <summary>
         /// <p>最大block</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxBlockSize")]
+        [Newtonsoft.Json.JsonProperty("MaxBlockSize")]
         [System.Obsolete]
         public string MaxBlockSize{ get; set; }
 
@@ -56,7 +54,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <p>Label</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         [System.Obsolete]
         public string Label{ get; set; }
 
@@ -64,14 +62,14 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <p>HTTP 额外添加的头</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public RemoteWriteHeader[] Headers{ get; set; }
 
         /// <summary>
         /// <p>数据多写类型:<br>1- 只多写采集指标<br>2- 只多写预聚合指标<br>3- 同时多写采集和预聚合指标</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RemoteWriteType")]
+        [Newtonsoft.Json.JsonProperty("RemoteWriteType")]
         public long? RemoteWriteType{ get; set; }
 
 

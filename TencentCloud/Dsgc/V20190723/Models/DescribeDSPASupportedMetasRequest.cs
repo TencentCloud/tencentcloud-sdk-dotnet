@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPASupportedMetasRequest : AbstractModel
+    public class DescribeDSPASupportedMetasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 元数据类型
         /// </summary>
-        [JsonProperty("MetaTypes")]
+        [Newtonsoft.Json.JsonProperty("MetaTypes")]
         public string[] MetaTypes{ get; set; }
 
 

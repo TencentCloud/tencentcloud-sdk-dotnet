@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EngineNetworkInfo : AbstractModel
+    public class EngineNetworkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎网络名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineNetworkName")]
+        [Newtonsoft.Json.JsonProperty("EngineNetworkName")]
         public string EngineNetworkName{ get; set; }
 
         /// <summary>
         /// 引擎网络状态，0--初始化，2--可用，-1--已删除
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineNetworkState")]
+        [Newtonsoft.Json.JsonProperty("EngineNetworkState")]
         public long? EngineNetworkState{ get; set; }
 
         /// <summary>
         /// 引擎网络cidr
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineNetworkCidr")]
+        [Newtonsoft.Json.JsonProperty("EngineNetworkCidr")]
         public string EngineNetworkCidr{ get; set; }
 
         /// <summary>
         /// 引擎网络ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineNetworkId")]
+        [Newtonsoft.Json.JsonProperty("EngineNetworkId")]
         public string EngineNetworkId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// 私有连接个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateLinkNumber")]
+        [Newtonsoft.Json.JsonProperty("PrivateLinkNumber")]
         public long? PrivateLinkNumber{ get; set; }
 
         /// <summary>
         /// 计算引擎个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineNumber")]
+        [Newtonsoft.Json.JsonProperty("EngineNumber")]
         public long? EngineNumber{ get; set; }
 
         /// <summary>
         /// 网关信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GateWayInfo")]
+        [Newtonsoft.Json.JsonProperty("GateWayInfo")]
         public GatewayInfo[] GateWayInfo{ get; set; }
 
 

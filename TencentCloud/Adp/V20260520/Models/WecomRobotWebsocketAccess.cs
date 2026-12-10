@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WecomRobotWebsocketAccess : AbstractModel
+    public class WecomRobotWebsocketAccess : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>绑定类型：1-扫码绑定，2-填写表单绑定</p>
         /// </summary>
-        [JsonProperty("BindType")]
+        [Newtonsoft.Json.JsonProperty("BindType")]
         public long? BindType{ get; set; }
 
         /// <summary>
         /// <p>企微机器人BotId</p>
         /// </summary>
-        [JsonProperty("BotId")]
+        [Newtonsoft.Json.JsonProperty("BotId")]
         public string BotId{ get; set; }
 
         /// <summary>
         /// <p>企微机器人BotSecret</p>
         /// </summary>
-        [JsonProperty("BotSecret")]
+        [Newtonsoft.Json.JsonProperty("BotSecret")]
         public string BotSecret{ get; set; }
 
 

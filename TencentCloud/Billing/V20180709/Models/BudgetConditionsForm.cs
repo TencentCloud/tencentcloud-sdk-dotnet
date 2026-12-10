@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BudgetConditionsForm : AbstractModel
+    public class BudgetConditionsForm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string[] Business{ get; set; }
 
         /// <summary>
         /// <p>计费模式</p><p>枚举值：</p><ul><li>prePay： 包年包月</li><li>postPay： 按量计费</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string[] PayMode{ get; set; }
 
         /// <summary>
         /// <p>子产品</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductCodes")]
+        [Newtonsoft.Json.JsonProperty("ProductCodes")]
         public string[] ProductCodes{ get; set; }
 
         /// <summary>
         /// <p>组件编码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComponentCodes")]
+        [Newtonsoft.Json.JsonProperty("ComponentCodes")]
         public string[] ComponentCodes{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
         /// <summary>
         /// <p>可用区</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegionIds")]
+        [Newtonsoft.Json.JsonProperty("RegionIds")]
         public string[] RegionIds{ get; set; }
 
         /// <summary>
         /// <p>项目</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
         /// <p>交易类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActionTypes")]
+        [Newtonsoft.Json.JsonProperty("ActionTypes")]
         public string[] ActionTypes{ get; set; }
 
         /// <summary>
         /// <p>消耗类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumptionTypes")]
+        [Newtonsoft.Json.JsonProperty("ConsumptionTypes")]
         public string[] ConsumptionTypes{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagsForm[] Tags{ get; set; }
 
         /// <summary>
         /// <p>末级分账单元</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PayerUins")]
+        [Newtonsoft.Json.JsonProperty("PayerUins")]
         public string[] PayerUins{ get; set; }
 
         /// <summary>
         /// <p>主用户Uin</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerUins")]
+        [Newtonsoft.Json.JsonProperty("OwnerUins")]
         public string[] OwnerUins{ get; set; }
 
         /// <summary>
         /// <p>末级分账单元唯一键</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TreeNodeUniqKeys")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKeys")]
         public string[] TreeNodeUniqKeys{ get; set; }
 
 

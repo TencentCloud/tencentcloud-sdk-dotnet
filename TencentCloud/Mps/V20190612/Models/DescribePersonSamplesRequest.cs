@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePersonSamplesRequest : AbstractModel
+    public class DescribePersonSamplesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,37 +30,37 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认值：UserDefine，拉取用户自定义素材库素材。
         /// 说明：如果是拉取系统默认素材库，只能使用素材名字或者素材 ID + 素材名字的方式进行拉取，且人脸图片只返回一张。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 素材 ID，数组长度限制：100。
         /// </summary>
-        [JsonProperty("PersonIds")]
+        [Newtonsoft.Json.JsonProperty("PersonIds")]
         public string[] PersonIds{ get; set; }
 
         /// <summary>
         /// 素材名称，数组长度限制：20。
         /// </summary>
-        [JsonProperty("Names")]
+        [Newtonsoft.Json.JsonProperty("Names")]
         public string[] Names{ get; set; }
 
         /// <summary>
         /// 素材标签，数组长度限制：20。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// 分页偏移量，默认值：0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回记录条数，默认值：100，最大值：100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

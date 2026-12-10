@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmrPrice : AbstractModel
+    public class EmrPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 刊例价格
         /// </summary>
-        [JsonProperty("OriginalCost")]
+        [Newtonsoft.Json.JsonProperty("OriginalCost")]
         public string OriginalCost{ get; set; }
 
         /// <summary>
         /// 折扣价格
         /// </summary>
-        [JsonProperty("DiscountCost")]
+        [Newtonsoft.Json.JsonProperty("DiscountCost")]
         public string DiscountCost{ get; set; }
 
         /// <summary>
         /// 单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 询价配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PriceSpec")]
+        [Newtonsoft.Json.JsonProperty("PriceSpec")]
         public PriceResource PriceSpec{ get; set; }
 
         /// <summary>
         /// 是否支持竞价实例
         /// </summary>
-        [JsonProperty("SupportSpotPaid")]
+        [Newtonsoft.Json.JsonProperty("SupportSpotPaid")]
         public bool? SupportSpotPaid{ get; set; }
 
 

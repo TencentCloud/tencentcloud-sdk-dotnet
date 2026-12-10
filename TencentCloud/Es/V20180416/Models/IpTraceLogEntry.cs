@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpTraceLogEntry : AbstractModel
+    public class IpTraceLogEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// 访问IP
         /// </summary>
-        [JsonProperty("RemoteIp")]
+        [Newtonsoft.Json.JsonProperty("RemoteIp")]
         public string RemoteIp{ get; set; }
 
         /// <summary>
         /// 溯源类型rsp/req
         /// </summary>
-        [JsonProperty("TraceType")]
+        [Newtonsoft.Json.JsonProperty("TraceType")]
         public string TraceType{ get; set; }
 
         /// <summary>
         /// 访问网络类型，公网/私网
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// 原始消息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 访问uri
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
         /// <summary>
         /// 公网IP
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 请求类型或返回状态
         /// </summary>
-        [JsonProperty("ReqTypeOrRspStatus")]
+        [Newtonsoft.Json.JsonProperty("ReqTypeOrRspStatus")]
         public string ReqTypeOrRspStatus{ get; set; }
 
         /// <summary>
         /// 集群节点IP
         /// </summary>
-        [JsonProperty("NodeIp")]
+        [Newtonsoft.Json.JsonProperty("NodeIp")]
         public string NodeIp{ get; set; }
 
 

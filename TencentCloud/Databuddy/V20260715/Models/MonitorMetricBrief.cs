@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorMetricBrief : AbstractModel
+    public class MonitorMetricBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监控指标 ID，创建时无需传入，由服务端生成
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MonitorMetricId")]
+        [Newtonsoft.Json.JsonProperty("MonitorMetricId")]
         public string MonitorMetricId{ get; set; }
 
         /// <summary>
         /// 告警的监控对象类型，如工作流、任务等，当前支持 1. WORKFLOW 2. TASK
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmMonitorType")]
+        [Newtonsoft.Json.JsonProperty("AlarmMonitorType")]
         public string AlarmMonitorType{ get; set; }
 
         /// <summary>
         /// 监控指标列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public MonitorMetricItem[] Metrics{ get; set; }
 
 

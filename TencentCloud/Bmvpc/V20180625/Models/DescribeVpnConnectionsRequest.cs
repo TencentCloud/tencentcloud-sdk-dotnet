@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpnConnectionsRequest : AbstractModel
+    public class DescribeVpnConnectionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPN通道实例ID。形如：bmvpnx-f49l6u0z。每次请求的实例的上限为100。参数不支持同时指定VpnConnectionIds和Filters。
         /// </summary>
-        [JsonProperty("VpnConnectionIds")]
+        [Newtonsoft.Json.JsonProperty("VpnConnectionIds")]
         public string[] VpnConnectionIds{ get; set; }
 
         /// <summary>
@@ -36,43 +34,43 @@ namespace TencentCloud.Bmvpc.V20180625.Models
         /// <li>state - String - （过滤条件 VPN状态：creating，available，createfailed，changing，changefailed，deleting，deletefailed。</li>
         /// <li>zone - String - （过滤条件）VPN所在可用区，形如：ap-guangzhou-2。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。关于Offset的更进一步介绍请参考 API 简介中的相关小节。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// VPN网关实例ID
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
         /// <summary>
         /// VPN通道名称
         /// </summary>
-        [JsonProperty("VpnConnectionName")]
+        [Newtonsoft.Json.JsonProperty("VpnConnectionName")]
         public string VpnConnectionName{ get; set; }
 
         /// <summary>
         /// 排序字段, 支持"CreateTime"排序
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序方向, “asc”、“desc”
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSkillListResponse : AbstractModel
+    public class DescribeSkillListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合条件的技能总数（按 ID 批量时为实际命中数）
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 技能列表（仅列表展示所需字段，完整信息走 DescribeSkill）
         /// </summary>
-        [JsonProperty("SkillSet")]
+        [Newtonsoft.Json.JsonProperty("SkillSet")]
         public SkillItem[] SkillSet{ get; set; }
 
         /// <summary>
         /// 全局计数（不受 keyword 影响）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Counts")]
+        [Newtonsoft.Json.JsonProperty("Counts")]
         public SkillCounts Counts{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,116 +17,114 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelAccelerateVersion : AbstractModel
+    public class ModelAccelerateVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 优化模型版本id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelVersionId")]
+        [Newtonsoft.Json.JsonProperty("ModelVersionId")]
         public string ModelVersionId{ get; set; }
 
         /// <summary>
         /// 优化任务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelJobId")]
+        [Newtonsoft.Json.JsonProperty("ModelJobId")]
         public string ModelJobId{ get; set; }
 
         /// <summary>
         /// 优化任务名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelJobName")]
+        [Newtonsoft.Json.JsonProperty("ModelJobName")]
         public string ModelJobName{ get; set; }
 
         /// <summary>
         /// 优化后模型版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// 加速比
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpeedUp")]
+        [Newtonsoft.Json.JsonProperty("SpeedUp")]
         public string SpeedUp{ get; set; }
 
         /// <summary>
         /// 模型来源/任务名称/任务版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelSource")]
+        [Newtonsoft.Json.JsonProperty("ModelSource")]
         public ModelSource ModelSource{ get; set; }
 
         /// <summary>
         /// 模型cos路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosPathInfo")]
+        [Newtonsoft.Json.JsonProperty("CosPathInfo")]
         public CosPathInfo CosPathInfo{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 模型规范
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelFormat")]
+        [Newtonsoft.Json.JsonProperty("ModelFormat")]
         public string ModelFormat{ get; set; }
 
         /// <summary>
         /// 状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 进度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// GPU类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GPUType")]
+        [Newtonsoft.Json.JsonProperty("GPUType")]
         public string GPUType{ get; set; }
 
         /// <summary>
         /// 模型cos路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelCosPath")]
+        [Newtonsoft.Json.JsonProperty("ModelCosPath")]
         public CosPathInfo ModelCosPath{ get; set; }
 
 

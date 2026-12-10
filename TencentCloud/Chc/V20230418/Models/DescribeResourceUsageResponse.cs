@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceUsageResponse : AbstractModel
+    public class DescribeResourceUsageResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 托管服务器数量
         /// </summary>
-        [JsonProperty("HostingServerCount")]
+        [Newtonsoft.Json.JsonProperty("HostingServerCount")]
         public ulong? HostingServerCount{ get; set; }
 
         /// <summary>
         /// 租用服务器数量
         /// </summary>
-        [JsonProperty("RentServerCount")]
+        [Newtonsoft.Json.JsonProperty("RentServerCount")]
         public ulong? RentServerCount{ get; set; }
 
         /// <summary>
         /// 网络设备数量
         /// </summary>
-        [JsonProperty("NetDeviceCount")]
+        [Newtonsoft.Json.JsonProperty("NetDeviceCount")]
         public ulong? NetDeviceCount{ get; set; }
 
         /// <summary>
         /// 机架总数
         /// </summary>
-        [JsonProperty("RackTotalCount")]
+        [Newtonsoft.Json.JsonProperty("RackTotalCount")]
         public ulong? RackTotalCount{ get; set; }
 
         /// <summary>
         /// 开电机架总数
         /// </summary>
-        [JsonProperty("RackPowerOnCount")]
+        [Newtonsoft.Json.JsonProperty("RackPowerOnCount")]
         public ulong? RackPowerOnCount{ get; set; }
 
         /// <summary>
         /// 机位使用数量
         /// </summary>
-        [JsonProperty("PositionUsedCount")]
+        [Newtonsoft.Json.JsonProperty("PositionUsedCount")]
         public ulong? PositionUsedCount{ get; set; }
 
         /// <summary>
         /// 机位总数
         /// </summary>
-        [JsonProperty("PositionTotalCount")]
+        [Newtonsoft.Json.JsonProperty("PositionTotalCount")]
         public ulong? PositionTotalCount{ get; set; }
 
         /// <summary>
         /// 机架开电率，保留一位小数
         /// </summary>
-        [JsonProperty("RackPowerOnRate")]
+        [Newtonsoft.Json.JsonProperty("RackPowerOnRate")]
         public string RackPowerOnRate{ get; set; }
 
         /// <summary>
         /// 机位使用率，
         /// </summary>
-        [JsonProperty("PositionUsedRate")]
+        [Newtonsoft.Json.JsonProperty("PositionUsedRate")]
         public string PositionUsedRate{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

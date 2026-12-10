@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommandSandboxFileRuleBase : AbstractModel
+    public class CommandSandboxFileRuleBase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则名称</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>规则资产范围类型</p><p>枚举值：</p><ul><li>HOST： 主机</li><li>CONTAINER： 容器</li></ul>
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// <p>规则生效范围</p>
         /// </summary>
-        [JsonProperty("EffectScope")]
+        [Newtonsoft.Json.JsonProperty("EffectScope")]
         public TrafficSandboxEffectScope EffectScope{ get; set; }
 
         /// <summary>
         /// <p>规则行为类型</p><p>枚举值：</p><ul><li>RO： 只读</li><li>RW： 可读写</li></ul>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>白名单路径</p>
         /// </summary>
-        [JsonProperty("PathWhitelist")]
+        [Newtonsoft.Json.JsonProperty("PathWhitelist")]
         public string[] PathWhitelist{ get; set; }
 
         /// <summary>
         /// <p>规则状态</p><p>枚举值：</p><ul><li>ON ： 启用</li><li>OFF ： 禁用</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

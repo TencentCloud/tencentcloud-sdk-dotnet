@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkOrderTinyInfo : AbstractModel
+    public class WorkOrderTinyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工单id
         /// </summary>
-        [JsonProperty("WorkOrderId")]
+        [Newtonsoft.Json.JsonProperty("WorkOrderId")]
         public string WorkOrderId{ get; set; }
 
         /// <summary>
         /// 服务类型，一个服务可能会产生多个工单
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 工单类型
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
 

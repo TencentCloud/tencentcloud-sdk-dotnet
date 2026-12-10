@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CNAPIGwMCPToolImportTaskResult : AbstractModel
+    public class CNAPIGwMCPToolImportTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>导入失败的数量</p>
         /// </summary>
-        [JsonProperty("FailedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCount")]
         public ulong? FailedCount{ get; set; }
 
         /// <summary>
         /// <p>已处理导入Tool的总数</p>
         /// </summary>
-        [JsonProperty("ProcessedCount")]
+        [Newtonsoft.Json.JsonProperty("ProcessedCount")]
         public ulong? ProcessedCount{ get; set; }
 
         /// <summary>
         /// <p>成功导入的Tool数量</p>
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public ulong? SuccessCount{ get; set; }
 
         /// <summary>
         /// <p>任务结束时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskEndTime")]
+        [Newtonsoft.Json.JsonProperty("TaskEndTime")]
         public string TaskEndTime{ get; set; }
 
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务开始时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskStartTime")]
+        [Newtonsoft.Json.JsonProperty("TaskStartTime")]
         public string TaskStartTime{ get; set; }
 
         /// <summary>
         /// <p>任务状态</p><p>枚举值：</p><ul><li>Running： 运行中</li><li>End： 结束</li></ul>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>导入结果详情</p>
         /// </summary>
-        [JsonProperty("ToolsImportResult")]
+        [Newtonsoft.Json.JsonProperty("ToolsImportResult")]
         public CNAPIGwMCPToolImportResult[] ToolsImportResult{ get; set; }
 
         /// <summary>
         /// <p>待导入Tools的总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

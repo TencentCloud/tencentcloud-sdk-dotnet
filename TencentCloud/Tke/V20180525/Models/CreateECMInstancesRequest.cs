@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateECMInstancesRequest : AbstractModel
+    public class CreateECMInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id，边缘集群需要先开启公网访问才能添加ecm节点
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// 边缘模块id
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// 需要创建实例的可用区及创建数目及运营商的列表
         /// </summary>
-        [JsonProperty("ZoneInstanceCountISPSet")]
+        [Newtonsoft.Json.JsonProperty("ZoneInstanceCountISPSet")]
         public ECMZoneInstanceCountISP[] ZoneInstanceCountISPSet{ get; set; }
 
         /// <summary>
         /// 密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 公网带宽，单位为Mbps
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 镜像id
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 主机名称
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 增强服务，包括云镜和云监控
         /// </summary>
-        [JsonProperty("EnhancedService")]
+        [Newtonsoft.Json.JsonProperty("EnhancedService")]
         public ECMEnhancedService EnhancedService{ get; set; }
 
         /// <summary>
         /// 用户自定义脚本
         /// </summary>
-        [JsonProperty("UserData")]
+        [Newtonsoft.Json.JsonProperty("UserData")]
         public string UserData{ get; set; }
 
         /// <summary>
         /// 实例扩展信息
         /// </summary>
-        [JsonProperty("External")]
+        [Newtonsoft.Json.JsonProperty("External")]
         public string External{ get; set; }
 
         /// <summary>
         /// 实例所属安全组
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
 

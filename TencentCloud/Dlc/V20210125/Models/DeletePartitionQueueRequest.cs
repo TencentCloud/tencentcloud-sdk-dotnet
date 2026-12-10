@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePartitionQueueRequest : AbstractModel
+    public class DeletePartitionQueueRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分区编码
         /// </summary>
-        [JsonProperty("PartitionCode")]
+        [Newtonsoft.Json.JsonProperty("PartitionCode")]
         public string PartitionCode{ get; set; }
 
         /// <summary>
         /// 队列名称
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// 队列ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

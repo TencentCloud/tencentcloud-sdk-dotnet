@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNodeAttributeRequest : AbstractModel
+    public class ModifyNodeAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>节点ID，节点ID通过调用接口 <a href="https://cloud.tencent.com/document/api/1527/89569">DescribeNodes</a>获取。</p>
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// <p>节点别名</p>
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// <p>资源的分配状态:  - IDLE: 资源空闲 - ISOLATE: 资源隔离</p>
         /// </summary>
-        [JsonProperty("NodeAllocateState")]
+        [Newtonsoft.Json.JsonProperty("NodeAllocateState")]
         public string NodeAllocateState{ get; set; }
 
         /// <summary>
         /// <p>目标队列名</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
 

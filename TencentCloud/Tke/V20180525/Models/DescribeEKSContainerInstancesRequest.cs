@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEKSContainerInstancesRequest : AbstractModel
+    public class DescribeEKSContainerInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 限定此次返回资源的数量。如果不设定，默认返回20，最大不能超过100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量,默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
@@ -59,13 +57,13 @@ namespace TencentCloud.Tke.V20180525.Models
         /// KeyName: vpc-id
         /// 类型：String
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 容器实例 ID 数组
         /// </summary>
-        [JsonProperty("EksCiIds")]
+        [Newtonsoft.Json.JsonProperty("EksCiIds")]
         public string[] EksCiIds{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RelieveInfo : AbstractModel
+    public class RelieveInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解除理由，长度不能超过200，只能由中文、字母、数字、中文标点和英文标点组成(不支持表情)。
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 解除后仍然有效的条款，保留条款，长度不能超过200，只能由中文、字母、数字、中文标点和英文标点组成(不支持表情)。
         /// </summary>
-        [JsonProperty("RemainInForceItem")]
+        [Newtonsoft.Json.JsonProperty("RemainInForceItem")]
         public string RemainInForceItem{ get; set; }
 
         /// <summary>
         /// 原合同事项处理-费用结算，长度不能超过200，只能由中文、字母、数字、中文标点和英文标点组成(不支持表情)。
         /// </summary>
-        [JsonProperty("OriginalExpenseSettlement")]
+        [Newtonsoft.Json.JsonProperty("OriginalExpenseSettlement")]
         public string OriginalExpenseSettlement{ get; set; }
 
         /// <summary>
         /// 原合同事项处理-其他事项，长度不能超过200，只能由中文、字母、数字、中文标点和英文标点组成(不支持表情)。
         /// </summary>
-        [JsonProperty("OriginalOtherSettlement")]
+        [Newtonsoft.Json.JsonProperty("OriginalOtherSettlement")]
         public string OriginalOtherSettlement{ get; set; }
 
         /// <summary>
         /// 其他约定（如约定的与解除协议存在冲突的，以【其他约定】为准），最大支持200个字，只能由中文、字母、数字、中文标点和英文标点组成(不支持表情)。
         /// </summary>
-        [JsonProperty("OtherDeals")]
+        [Newtonsoft.Json.JsonProperty("OtherDeals")]
         public string OtherDeals{ get; set; }
 
 

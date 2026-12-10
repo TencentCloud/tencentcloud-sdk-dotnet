@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleLayoutConfig : AbstractModel
+    public class SubtitleLayoutConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字幕排列配置开关，0关闭，1开启，默认0
         /// </summary>
-        [JsonProperty("SubtitleLayoutConfigSwitch")]
+        [Newtonsoft.Json.JsonProperty("SubtitleLayoutConfigSwitch")]
         public long? SubtitleLayoutConfigSwitch{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - 代表像素值时， [0, 1000]。
         /// - 代表百分数时，[0, 100]。不填默认0。
         /// </summary>
-        [JsonProperty("LineSpacing")]
+        [Newtonsoft.Json.JsonProperty("LineSpacing")]
         public long? LineSpacing{ get; set; }
 
         /// <summary>
         /// LineSpacing单位，0 像素，1百分比，默认为0，像素
         /// </summary>
-        [JsonProperty("LineSpacingUnit")]
+        [Newtonsoft.Json.JsonProperty("LineSpacingUnit")]
         public long? LineSpacingUnit{ get; set; }
 
         /// <summary>
         /// 对齐方式，取值：top: 顶部对齐，字幕顶部按位置固定，底部随行数变化。bottom: 底部对齐，字幕底部按位置固定，顶部随行数变化。不填默认底部对齐。
         /// </summary>
-        [JsonProperty("Alignment")]
+        [Newtonsoft.Json.JsonProperty("Alignment")]
         public string Alignment{ get; set; }
 
 

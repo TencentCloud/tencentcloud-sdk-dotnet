@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextAppearInfo : AbstractModel
+    public class TextAppearInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本结果数组中的下标
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// 关键词在文本中出现的起始偏移量(包含)
         /// </summary>
-        [JsonProperty("StartPosition")]
+        [Newtonsoft.Json.JsonProperty("StartPosition")]
         public long? StartPosition{ get; set; }
 
         /// <summary>
         /// 关键词在文本中出现的结束偏移量(不包含)
         /// </summary>
-        [JsonProperty("EndPosition")]
+        [Newtonsoft.Json.JsonProperty("EndPosition")]
         public long? EndPosition{ get; set; }
 
 

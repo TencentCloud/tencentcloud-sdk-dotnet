@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteListenersRequest : AbstractModel
+    public class DeleteListenersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID，可通过接口DescribeLoadBalancers查询。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 待删除的负载均衡四层和七层监听器ID列表，可通过接口DescribeL4Listeners和DescribeL7Listeners查询。目前同时只能删除一种类型的监听器，并且删除七层监听器的数量上限为一个。
         /// </summary>
-        [JsonProperty("ListenerIds")]
+        [Newtonsoft.Json.JsonProperty("ListenerIds")]
         public string[] ListenerIds{ get; set; }
 
 

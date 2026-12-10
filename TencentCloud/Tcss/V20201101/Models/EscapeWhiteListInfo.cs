@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EscapeWhiteListInfo : AbstractModel
+    public class EscapeWhiteListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像ID
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// 镜像名称
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 白名单记录ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 关联主机数量（包含普通节点和超级节点数量）
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// 关联超级节点数量
         /// </summary>
-        [JsonProperty("SuperNodeCount")]
+        [Newtonsoft.Json.JsonProperty("SuperNodeCount")]
         public long? SuperNodeCount{ get; set; }
 
         /// <summary>
         /// 关联容器数量
         /// </summary>
-        [JsonProperty("ContainerCount")]
+        [Newtonsoft.Json.JsonProperty("ContainerCount")]
         public long? ContainerCount{ get; set; }
 
         /// <summary>
         /// 加白事件类型
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string[] EventType{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 镜像大小
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public long? ImageSize{ get; set; }
 
 

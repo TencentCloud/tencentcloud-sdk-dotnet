@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DynamicFlowApproverResult : AbstractModel
+    public class DynamicFlowApproverResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 在进行新增签署方操作时，建议记录下该签署方的角色编号。后续可以拉取流程信息，用来判断该签署方的当前状态。
         /// </summary>
-        [JsonProperty("RecipientId")]
+        [Newtonsoft.Json.JsonProperty("RecipientId")]
         public string RecipientId{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 可以使用签署方的唯一编号来生成签署链接（也可以通过RecipientId来生成签署链接）。
         /// </summary>
-        [JsonProperty("SignId")]
+        [Newtonsoft.Json.JsonProperty("SignId")]
         public string SignId{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 15：已解除
         /// 19：转他人处理
         /// </summary>
-        [JsonProperty("ApproverStatus")]
+        [Newtonsoft.Json.JsonProperty("ApproverStatus")]
         public long? ApproverStatus{ get; set; }
 
 

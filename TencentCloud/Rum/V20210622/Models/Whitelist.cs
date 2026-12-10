@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Whitelist : AbstractModel
+    public class Whitelist : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>截止时间</p>
         /// </summary>
-        [JsonProperty("Ttl")]
+        [Newtonsoft.Json.JsonProperty("Ttl")]
         public string Ttl{ get; set; }
 
         /// <summary>
         /// <p>白名单自增ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>业务唯一标识</p>
         /// </summary>
-        [JsonProperty("WhitelistUin")]
+        [Newtonsoft.Json.JsonProperty("WhitelistUin")]
         public string WhitelistUin{ get; set; }
 
         /// <summary>
         /// <p>创建者ID</p>
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// <p>aid标识</p>
         /// </summary>
-        [JsonProperty("Aid")]
+        [Newtonsoft.Json.JsonProperty("Aid")]
         public string Aid{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>白名单创建时刻。由原始time.Time同源生成带偏移RFC3339，旧CreateTime原值及十二小时显示格式保持；缺失原始时刻时省略本成员。</p>
         /// </summary>
-        [JsonProperty("CreateDatetime")]
+        [Newtonsoft.Json.JsonProperty("CreateDatetime")]
         public string CreateDatetime{ get; set; }
 
 

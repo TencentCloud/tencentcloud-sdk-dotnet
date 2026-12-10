@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeProxyVersionRequest : AbstractModel
+    public class UpgradeProxyVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，请登录[Redis控制台](https://console.cloud.tencent.com/redis/instance/list)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 当前 Proxy 版本。请通过 [DescribeInstances](https://cloud.tencent.com/document/product/239/20018) 接口获取实例当前 Proxy 版本。
         /// </summary>
-        [JsonProperty("CurrentProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("CurrentProxyVersion")]
         public string CurrentProxyVersion{ get; set; }
 
         /// <summary>
         /// 可升级的 Redis 版本。请通过 [DescribeInstances](https://cloud.tencent.com/document/product/239/20018) 接口获取实例可升级的 Redis 版本。
         /// </summary>
-        [JsonProperty("UpgradeProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("UpgradeProxyVersion")]
         public string UpgradeProxyVersion{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 1：立即升级。
         /// - 0：维护时间窗口升级。
         /// </summary>
-        [JsonProperty("InstanceTypeUpgradeNow")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeUpgradeNow")]
         public long? InstanceTypeUpgradeNow{ get; set; }
 
 

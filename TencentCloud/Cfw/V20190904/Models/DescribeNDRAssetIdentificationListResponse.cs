@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNDRAssetIdentificationListResponse : AbstractModel
+    public class DescribeNDRAssetIdentificationListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合查询条件的总条数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 查询结果列表
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public NDRAssetServiceInfo[] Data{ get; set; }
 
         /// <summary>
         /// 服务类型统计结果
         /// </summary>
-        [JsonProperty("AssetCategoryStats")]
+        [Newtonsoft.Json.JsonProperty("AssetCategoryStats")]
         public NDRAssetCategoryStats[] AssetCategoryStats{ get; set; }
 
         /// <summary>
         /// 地域可选项
         /// </summary>
-        [JsonProperty("RegionOptions")]
+        [Newtonsoft.Json.JsonProperty("RegionOptions")]
         public FieldOption[] RegionOptions{ get; set; }
 
         /// <summary>
         /// IP版本可选项
         /// </summary>
-        [JsonProperty("IpVersionOptions")]
+        [Newtonsoft.Json.JsonProperty("IpVersionOptions")]
         public FieldOption[] IpVersionOptions{ get; set; }
 
         /// <summary>
         /// IP类型可选项
         /// </summary>
-        [JsonProperty("IpTypeOptions")]
+        [Newtonsoft.Json.JsonProperty("IpTypeOptions")]
         public FieldOption[] IpTypeOptions{ get; set; }
 
         /// <summary>
         /// 服务类型可选项
         /// </summary>
-        [JsonProperty("AssetCategoryOptions")]
+        [Newtonsoft.Json.JsonProperty("AssetCategoryOptions")]
         public FieldOption[] AssetCategoryOptions{ get; set; }
 
         /// <summary>
         /// 识别来源可选项
         /// </summary>
-        [JsonProperty("IdentificationSourceOptions")]
+        [Newtonsoft.Json.JsonProperty("IdentificationSourceOptions")]
         public FieldOption[] IdentificationSourceOptions{ get; set; }
 
         /// <summary>
         /// 协议可选项
         /// </summary>
-        [JsonProperty("ProtocolOptions")]
+        [Newtonsoft.Json.JsonProperty("ProtocolOptions")]
         public FieldOption[] ProtocolOptions{ get; set; }
 
         /// <summary>
         /// 实例类型可选项
         /// </summary>
-        [JsonProperty("InstanceTypeOptions")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeOptions")]
         public FieldOption[] InstanceTypeOptions{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchCommandBySidRequest : AbstractModel
+    public class SearchCommandBySidRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话Id
         /// </summary>
-        [JsonProperty("Sid")]
+        [Newtonsoft.Json.JsonProperty("Sid")]
         public string Sid{ get; set; }
 
         /// <summary>
         /// 命令，可模糊搜索
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public string Cmd{ get; set; }
 
         /// <summary>
         /// Cmd字段是前端传值是否进行base64.
         /// 0:否，1：是
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public ulong? Encoding{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页容量，默认20，最大200
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 根据拦截状态进行过滤
         /// </summary>
-        [JsonProperty("AuditAction")]
+        [Newtonsoft.Json.JsonProperty("AuditAction")]
         public ulong?[] AuditAction{ get; set; }
 
 

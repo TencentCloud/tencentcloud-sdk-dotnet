@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskDealedTrendItem : AbstractModel
+    public class RiskDealedTrendItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 未解决数量
         /// </summary>
-        [JsonProperty("Unhandled")]
+        [Newtonsoft.Json.JsonProperty("Unhandled")]
         public ulong? Unhandled{ get; set; }
 
         /// <summary>
         /// 已解决数量
         /// </summary>
-        [JsonProperty("Handled")]
+        [Newtonsoft.Json.JsonProperty("Handled")]
         public ulong? Handled{ get; set; }
 
         /// <summary>
         /// 新发现
         /// </summary>
-        [JsonProperty("NewDiscoveryHandled")]
+        [Newtonsoft.Json.JsonProperty("NewDiscoveryHandled")]
         public ulong? NewDiscoveryHandled{ get; set; }
 
 

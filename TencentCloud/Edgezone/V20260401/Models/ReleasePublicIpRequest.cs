@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleasePublicIpRequest : AbstractModel
+    public class ReleasePublicIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公网实例 ID（路由发布模式为 STATIC ）
         /// </summary>
-        [JsonProperty("NetworkInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceId")]
         public string NetworkInstanceId{ get; set; }
 
         /// <summary>
         /// 待释放的Ip类型，枚举值：ipv4、ipv6
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 待释放的 Ip 地址列表
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
 

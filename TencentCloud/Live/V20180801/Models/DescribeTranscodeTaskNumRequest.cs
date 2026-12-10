@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTranscodeTaskNumRequest : AbstractModel
+    public class DescribeTranscodeTaskNumRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 起始时间，格式：yyyy-mm-dd HH:MM:SS。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间，格式：yyyy-mm-dd HH:MM:SS。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 推流域名列表，不填表示总体数据。
         /// </summary>
-        [JsonProperty("PushDomains")]
+        [Newtonsoft.Json.JsonProperty("PushDomains")]
         public string[] PushDomains{ get; set; }
 
 

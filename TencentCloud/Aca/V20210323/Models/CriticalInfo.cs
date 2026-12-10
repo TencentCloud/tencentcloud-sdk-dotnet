@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CriticalInfo : AbstractModel
+    public class CriticalInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 危急重症类型 0:文字描述类 1:数值检查类
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 提示
         /// </summary>
-        [JsonProperty("Tips")]
+        [Newtonsoft.Json.JsonProperty("Tips")]
         public string Tips{ get; set; }
 
 

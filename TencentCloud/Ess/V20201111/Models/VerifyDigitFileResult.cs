@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyDigitFileResult : AbstractModel
+    public class VerifyDigitFileResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书起始时间的Unix时间戳，单位毫秒
         /// </summary>
-        [JsonProperty("CertNotBefore")]
+        [Newtonsoft.Json.JsonProperty("CertNotBefore")]
         public long? CertNotBefore{ get; set; }
 
         /// <summary>
         /// 证书过期时间的时间戳，单位毫秒
         /// </summary>
-        [JsonProperty("CertNotAfter")]
+        [Newtonsoft.Json.JsonProperty("CertNotAfter")]
         public long? CertNotAfter{ get; set; }
 
         /// <summary>
         /// 证书序列号，在数字证书申请过程中，系统会自动生成一个独一无二的序号。	
         /// </summary>
-        [JsonProperty("CertSn")]
+        [Newtonsoft.Json.JsonProperty("CertSn")]
         public string CertSn{ get; set; }
 
         /// <summary>
         /// 证书签名算法, 如SHA1withRSA等算法
         /// </summary>
-        [JsonProperty("SignAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("SignAlgorithm")]
         public string SignAlgorithm{ get; set; }
 
         /// <summary>
         /// 签署时间的Unix时间戳，单位毫秒
         /// </summary>
-        [JsonProperty("SignTime")]
+        [Newtonsoft.Json.JsonProperty("SignTime")]
         public long? SignTime{ get; set; }
 
         /// <summary>
         /// 签名类型。0表示带签章的数字签名，1表示仅数字签名
         /// </summary>
-        [JsonProperty("SignType")]
+        [Newtonsoft.Json.JsonProperty("SignType")]
         public long? SignType{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 如果在其他平台签署的, 主体的名字参考其他平台的说明
         /// </summary>
-        [JsonProperty("SignerName")]
+        [Newtonsoft.Json.JsonProperty("SignerName")]
         public string SignerName{ get; set; }
 
 

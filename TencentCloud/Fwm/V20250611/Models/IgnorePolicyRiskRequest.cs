@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IgnorePolicyRiskRequest : AbstractModel
+    public class IgnorePolicyRiskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略问题ID
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
         /// <summary>
         /// 成员Id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class COSVolume : AbstractModel
+    public class COSVolume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储卷名称
         /// </summary>
-        [JsonProperty("VolumeName")]
+        [Newtonsoft.Json.JsonProperty("VolumeName")]
         public string VolumeName{ get; set; }
 
         /// <summary>
         /// 密钥名称
         /// </summary>
-        [JsonProperty("Secret")]
+        [Newtonsoft.Json.JsonProperty("Secret")]
         public string Secret{ get; set; }
 
         /// <summary>
         /// cos桶所在地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 存储桶名称
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// cos 子目录
         /// </summary>
-        [JsonProperty("SubPath")]
+        [Newtonsoft.Json.JsonProperty("SubPath")]
         public string SubPath{ get; set; }
 
 

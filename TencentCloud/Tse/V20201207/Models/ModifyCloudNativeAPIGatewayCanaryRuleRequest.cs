@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudNativeAPIGatewayCanaryRuleRequest : AbstractModel
+    public class ModifyCloudNativeAPIGatewayCanaryRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关 ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 服务 ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 优先级，同一个服务的灰度规则优先级是唯一的
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 灰度规则配置
         /// </summary>
-        [JsonProperty("CanaryRule")]
+        [Newtonsoft.Json.JsonProperty("CanaryRule")]
         public CloudNativeAPIGatewayCanaryRule CanaryRule{ get; set; }
 
         /// <summary>
         /// 灰度规则配置列表，如果配置了此参数，将以此参数为准，忽略Priority和CanaryRule参数
         /// </summary>
-        [JsonProperty("CanaryRuleList")]
+        [Newtonsoft.Json.JsonProperty("CanaryRuleList")]
         public CanaryPriorityRule[] CanaryRuleList{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instance : AbstractModel
+    public class Instance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
@@ -46,79 +44,79 @@ namespace TencentCloud.Hai.V20230812.Models
         /// TERMINATING：表示销毁中
         /// TERMINATED：表示已销毁
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 算力套餐名称
         /// </summary>
-        [JsonProperty("BundleName")]
+        [Newtonsoft.Json.JsonProperty("BundleName")]
         public string BundleName{ get; set; }
 
         /// <summary>
         /// 实例所包含的GPU卡数
         /// </summary>
-        [JsonProperty("GPUCount")]
+        [Newtonsoft.Json.JsonProperty("GPUCount")]
         public ulong? GPUCount{ get; set; }
 
         /// <summary>
         /// 算力
         /// </summary>
-        [JsonProperty("GPUPerformance")]
+        [Newtonsoft.Json.JsonProperty("GPUPerformance")]
         public string GPUPerformance{ get; set; }
 
         /// <summary>
         /// 显存，单位：GB
         /// </summary>
-        [JsonProperty("GPUMemory")]
+        [Newtonsoft.Json.JsonProperty("GPUMemory")]
         public string GPUMemory{ get; set; }
 
         /// <summary>
         /// CPU核数，单位：核
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public string CPU{ get; set; }
 
         /// <summary>
         /// 内存，单位：GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public string Memory{ get; set; }
 
         /// <summary>
         /// 系统盘数据
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public SystemDisk SystemDisk{ get; set; }
 
         /// <summary>
         /// 内网ip地址
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
         /// <summary>
         /// 公网ip地址
         /// </summary>
-        [JsonProperty("PublicIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddresses")]
         public string[] PublicIpAddresses{ get; set; }
 
         /// <summary>
         /// 安全组ID
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 实例最新操作
         /// </summary>
-        [JsonProperty("LatestOperation")]
+        [Newtonsoft.Json.JsonProperty("LatestOperation")]
         public string LatestOperation{ get; set; }
 
         /// <summary>
@@ -127,43 +125,43 @@ namespace TencentCloud.Hai.V20230812.Models
         /// OPERATING：表示操作执行中
         /// FAILED：表示操作失败
         /// </summary>
-        [JsonProperty("LatestOperationState")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationState")]
         public string LatestOperationState{ get; set; }
 
         /// <summary>
         /// 实例创建时间，时间格式："YYYY-MM-DD HH:MM:SS"
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 公网出带宽上限，默认10Mbps，单位：Mbps
         /// </summary>
-        [JsonProperty("MaxOutBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxOutBandwidth")]
         public string MaxOutBandwidth{ get; set; }
 
         /// <summary>
         /// 每月免费流量，默认500G，单位：GB
         /// </summary>
-        [JsonProperty("MaxFreeTraffic")]
+        [Newtonsoft.Json.JsonProperty("MaxFreeTraffic")]
         public string MaxFreeTraffic{ get; set; }
 
         /// <summary>
         /// 应用配置环境
         /// </summary>
-        [JsonProperty("ConfigurationEnvironment")]
+        [Newtonsoft.Json.JsonProperty("ConfigurationEnvironment")]
         public string ConfigurationEnvironment{ get; set; }
 
         /// <summary>
         /// 实例包含的登录服务详情
         /// </summary>
-        [JsonProperty("LoginServices")]
+        [Newtonsoft.Json.JsonProperty("LoginServices")]
         public LoginService[] LoginServices{ get; set; }
 
         /// <summary>
         /// 应用服务的操作系统类型；参数：linux、windows
         /// </summary>
-        [JsonProperty("OSType")]
+        [Newtonsoft.Json.JsonProperty("OSType")]
         public string OSType{ get; set; }
 
 

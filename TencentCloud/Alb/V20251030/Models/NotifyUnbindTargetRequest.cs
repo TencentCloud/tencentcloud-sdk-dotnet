@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotifyUnbindTargetRequest : AbstractModel
+    public class NotifyUnbindTargetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 后端服务的IP列表。
         /// > **VpcId**（**NumericVpcId**）、**Ips**必须同时设置。
         /// </summary>
-        [JsonProperty("Ips")]
+        [Newtonsoft.Json.JsonProperty("Ips")]
         public string[] Ips{ get; set; }
 
         /// <summary>
         /// 后端服务所属VPC的数字ID。
         /// > **VpcId**（**NumericVpcId**）、**Ips**必须同时设置。
         /// </summary>
-        [JsonProperty("NumericVpcId")]
+        [Newtonsoft.Json.JsonProperty("NumericVpcId")]
         public ulong? NumericVpcId{ get; set; }
 
 

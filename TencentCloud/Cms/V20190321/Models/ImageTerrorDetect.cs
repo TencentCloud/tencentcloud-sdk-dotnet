@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageTerrorDetect : AbstractModel
+    public class ImageTerrorDetect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关键词明细
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
         /// <summary>
@@ -37,28 +35,28 @@ namespace TencentCloud.Cms.V20190321.Models
         /// 24001：暴恐
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EvilType")]
+        [Newtonsoft.Json.JsonProperty("EvilType")]
         public long? EvilType{ get; set; }
 
         /// <summary>
         /// 暴恐标签：返回暴恐特征中文描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string[] Labels{ get; set; }
 
         /// <summary>
         /// 暴恐分：分值范围0--100，分数越高暴恐倾向越明显
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 处置判定 0：正常 1：可疑
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HitFlag")]
+        [Newtonsoft.Json.JsonProperty("HitFlag")]
         public long? HitFlag{ get; set; }
 
 

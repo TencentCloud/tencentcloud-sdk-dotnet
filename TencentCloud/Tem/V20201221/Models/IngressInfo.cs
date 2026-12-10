@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IngressInfo : AbstractModel
+    public class IngressInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// tem namespaceId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// eks namespace
         /// </summary>
-        [JsonProperty("EksNamespace")]
+        [Newtonsoft.Json.JsonProperty("EksNamespace")]
         public string EksNamespace{ get; set; }
 
         /// <summary>
         /// ip version
         /// </summary>
-        [JsonProperty("AddressIPVersion")]
+        [Newtonsoft.Json.JsonProperty("AddressIPVersion")]
         public string AddressIPVersion{ get; set; }
 
         /// <summary>
         /// ingress name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// rules 配置
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public IngressRule[] Rules{ get; set; }
 
         /// <summary>
         /// clb ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClbId")]
+        [Newtonsoft.Json.JsonProperty("ClbId")]
         public string ClbId{ get; set; }
 
         /// <summary>
         /// tls 配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tls")]
+        [Newtonsoft.Json.JsonProperty("Tls")]
         public IngressTls[] Tls{ get; set; }
 
         /// <summary>
         /// eks clusterId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// clb ip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 是否混合 https，默认 false，可选值 true 代表有 https 协议监听
         /// </summary>
-        [JsonProperty("Mixed")]
+        [Newtonsoft.Json.JsonProperty("Mixed")]
         public bool? Mixed{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpeningEndingTaskResultItem : AbstractModel
+    public class OpeningEndingTaskResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频片头的结束时间点，单位：秒。
         /// </summary>
-        [JsonProperty("OpeningTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("OpeningTimeOffset")]
         public float? OpeningTimeOffset{ get; set; }
 
         /// <summary>
         /// 片头识别置信度，取值范围是 0 到 100。
         /// </summary>
-        [JsonProperty("OpeningConfidence")]
+        [Newtonsoft.Json.JsonProperty("OpeningConfidence")]
         public float? OpeningConfidence{ get; set; }
 
         /// <summary>
         /// 视频片尾的开始时间点，单位：秒。
         /// </summary>
-        [JsonProperty("EndingTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndingTimeOffset")]
         public float? EndingTimeOffset{ get; set; }
 
         /// <summary>
         /// 片尾识别置信度，取值范围是 0 到 100。
         /// </summary>
-        [JsonProperty("EndingConfidence")]
+        [Newtonsoft.Json.JsonProperty("EndingConfidence")]
         public float? EndingConfidence{ get; set; }
 
 

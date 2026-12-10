@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCLSDeliverTaskRequest : AbstractModel
+    public class CreateCLSDeliverTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务名称</p><p>参数格式：<code>^[a-zA-Z0-9_-]{1,64}$</code></p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>源主题信息</p>
         /// </summary>
-        [JsonProperty("SourceTopicConfig")]
+        [Newtonsoft.Json.JsonProperty("SourceTopicConfig")]
         public SourceTopicConfig SourceTopicConfig{ get; set; }
 
         /// <summary>
         /// <p>目标主题信息</p>
         /// </summary>
-        [JsonProperty("TargetTopicConfig")]
+        [Newtonsoft.Json.JsonProperty("TargetTopicConfig")]
         public TargetTopicConfig TargetTopicConfig{ get; set; }
 
         /// <summary>
         /// <p>投递规则</p>
         /// </summary>
-        [JsonProperty("DeliverRule")]
+        [Newtonsoft.Json.JsonProperty("DeliverRule")]
         public DeliverRule DeliverRule{ get; set; }
 
         /// <summary>
         /// <p>合规承诺。</p><p>枚举值：</p><ul><li>1： 同意数据跨域传输条款</li></ul>
         /// </summary>
-        [JsonProperty("Compliance")]
+        [Newtonsoft.Json.JsonProperty("Compliance")]
         public ulong? Compliance{ get; set; }
 
         /// <summary>
         /// <p>是否开启投递服务日志。</p><p>枚举值：</p><ul><li>1： 关闭</li><li>2： 开启</li></ul><p>默认值：2</p>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
 

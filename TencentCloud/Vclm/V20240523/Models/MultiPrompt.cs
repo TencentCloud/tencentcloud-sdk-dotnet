@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiPrompt : AbstractModel
+    public class MultiPrompt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分镜序号</p>
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// <p>分镜提示词</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// <p>时长</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
 

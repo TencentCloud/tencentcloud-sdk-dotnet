@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceConcurrencyConfig : AbstractModel
+    public class InstanceConcurrencyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启智能动态并发。'FALSE'时是静态并发。''时取消多并发配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DynamicEnabled")]
+        [Newtonsoft.Json.JsonProperty("DynamicEnabled")]
         public string DynamicEnabled{ get; set; }
 
         /// <summary>
         /// 单实例并发数最大值。取值范围 [1,100]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public ulong? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// 安全隔离开关
         /// </summary>
-        [JsonProperty("InstanceIsolationEnabled")]
+        [Newtonsoft.Json.JsonProperty("InstanceIsolationEnabled")]
         public string InstanceIsolationEnabled{ get; set; }
 
         /// <summary>
         /// 基于会话：Session-Based ， 或者基于请求：Request-Based，二选一
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 动态并发参数
         /// </summary>
-        [JsonProperty("MixNodeConfig")]
+        [Newtonsoft.Json.JsonProperty("MixNodeConfig")]
         public MixNodeConfig[] MixNodeConfig{ get; set; }
 
         /// <summary>
         /// 会话配置参数
         /// </summary>
-        [JsonProperty("SessionConfig")]
+        [Newtonsoft.Json.JsonProperty("SessionConfig")]
         public SessionConfig SessionConfig{ get; set; }
 
 

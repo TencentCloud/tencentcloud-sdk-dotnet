@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranslationNatRule : AbstractModel
+    public class TranslationNatRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转换规则目标，可选值"LOCAL","PEER"。
         /// </summary>
-        [JsonProperty("TranslationDirection")]
+        [Newtonsoft.Json.JsonProperty("TranslationDirection")]
         public string TranslationDirection{ get; set; }
 
         /// <summary>
         /// 转换规则类型，可选值"NETWORK_LAYER","TRANSPORT_LAYER"。分别对应三层和四层。
         /// </summary>
-        [JsonProperty("TranslationType")]
+        [Newtonsoft.Json.JsonProperty("TranslationType")]
         public string TranslationType{ get; set; }
 
         /// <summary>
         /// 映射后IP,当转换规则类型为四层时为`IP`池。
         /// </summary>
-        [JsonProperty("TranslationIp")]
+        [Newtonsoft.Json.JsonProperty("TranslationIp")]
         public string TranslationIp{ get; set; }
 
         /// <summary>
         /// 转换规则描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 映射前IP,当转换规则类型为三层时有效。
         /// </summary>
-        [JsonProperty("OriginalIp")]
+        [Newtonsoft.Json.JsonProperty("OriginalIp")]
         public string OriginalIp{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

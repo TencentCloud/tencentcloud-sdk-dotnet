@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlowInfoResponse : AbstractModel
+    public class DescribeFlowInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>合同流程的详细信息。<br>如果查询的是合同组信息，则返回的是组内所有子合同流程的详细信息。</p>
         /// </summary>
-        [JsonProperty("FlowDetailInfos")]
+        [Newtonsoft.Json.JsonProperty("FlowDetailInfos")]
         public FlowDetailInfo[] FlowDetailInfos{ get; set; }
 
         /// <summary>
         /// <p>合同组ID，只有在查询合同组信息时才会返回。</p>
         /// </summary>
-        [JsonProperty("FlowGroupId")]
+        [Newtonsoft.Json.JsonProperty("FlowGroupId")]
         public string FlowGroupId{ get; set; }
 
         /// <summary>
         /// <p>合同组名称，只有在查询合同组信息时才会返回。</p>
         /// </summary>
-        [JsonProperty("FlowGroupName")]
+        [Newtonsoft.Json.JsonProperty("FlowGroupName")]
         public string FlowGroupName{ get; set; }
 
         /// <summary>
         /// <p>合同组合同备注列表</p>
         /// </summary>
-        [JsonProperty("FlowGroupRemarks")]
+        [Newtonsoft.Json.JsonProperty("FlowGroupRemarks")]
         public string[] FlowGroupRemarks{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

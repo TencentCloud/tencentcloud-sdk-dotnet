@@ -17,82 +17,80 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpsAsyncJobDetail : AbstractModel
+    public class OpsAsyncJobDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 操作id
         /// </summary>
-        [JsonProperty("AsyncId")]
+        [Newtonsoft.Json.JsonProperty("AsyncId")]
         public string AsyncId{ get; set; }
 
         /// <summary>
         /// 异步操作类型
         /// </summary>
-        [JsonProperty("AsyncType")]
+        [Newtonsoft.Json.JsonProperty("AsyncType")]
         public string AsyncType{ get; set; }
 
         /// <summary>
         /// 异步操作状态：初始状态: INIT; 运行中: RUNNING; 成功: SUCCESS; 失败: FAIL; 部分成功: PART_SUCCESS
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorDesc")]
+        [Newtonsoft.Json.JsonProperty("ErrorDesc")]
         public string ErrorDesc{ get; set; }
 
         /// <summary>
         /// 子操作总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalSubProcessCount")]
+        [Newtonsoft.Json.JsonProperty("TotalSubProcessCount")]
         public ulong? TotalSubProcessCount{ get; set; }
 
         /// <summary>
         /// 已完成的子操作个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FinishedSubProcessCount")]
+        [Newtonsoft.Json.JsonProperty("FinishedSubProcessCount")]
         public ulong? FinishedSubProcessCount{ get; set; }
 
         /// <summary>
         /// 已成功的子操作个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessSubProcessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessSubProcessCount")]
         public ulong? SuccessSubProcessCount{ get; set; }
 
         /// <summary>
         /// 操作人id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// 操作创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

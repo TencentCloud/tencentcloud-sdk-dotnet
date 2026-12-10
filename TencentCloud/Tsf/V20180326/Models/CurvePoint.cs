@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CurvePoint : AbstractModel
+    public class CurvePoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前坐标 X轴的值 当前是日期格式:"yyyy-MM-dd HH:mm:ss"
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 当前坐标 Y轴的值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 该坐标点时间戳，单位毫秒
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationRequest : AbstractModel
+    public class CreateApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要制作自定义应用的HAI实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 自定义应用的应用名称
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 自定义应用的描述
         /// </summary>
-        [JsonProperty("ApplicationDescription")]
+        [Newtonsoft.Json.JsonProperty("ApplicationDescription")]
         public string ApplicationDescription{ get; set; }
 
 

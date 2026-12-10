@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBProxySSLConfigResponse : AbstractModel
+    public class DescribeDBProxySSLConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SSL 是否开启。true 表示已开启，false 表示未开启。</p>
         /// </summary>
-        [JsonProperty("SSLEnabled")]
+        [Newtonsoft.Json.JsonProperty("SSLEnabled")]
         public bool? SSLEnabled{ get; set; }
 
         /// <summary>
         /// <p>SSL 连接的地址（VIP 或域名）。</p>
         /// </summary>
-        [JsonProperty("ConnectAddress")]
+        [Newtonsoft.Json.JsonProperty("ConnectAddress")]
         public string ConnectAddress{ get; set; }
 
         /// <summary>
         /// <p>CA 证书下载地址。仅在 SSL 开启时有值。</p>
         /// </summary>
-        [JsonProperty("CAUrl")]
+        [Newtonsoft.Json.JsonProperty("CAUrl")]
         public string CAUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCosAuditDictionaryListRequest : AbstractModel
+    public class DescribeCosAuditDictionaryListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>字典类型（RootCategory：一级分类，IdentifyRule:敏感识别数据项）</p>
         /// </summary>
-        [JsonProperty("DictType")]
+        [Newtonsoft.Json.JsonProperty("DictType")]
         public string DictType{ get; set; }
 
         /// <summary>
         /// <p>筛选条件</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public WhereFilter[] Filters{ get; set; }
 
 

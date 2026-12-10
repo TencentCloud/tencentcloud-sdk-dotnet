@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceInfo : AbstractModel
+    public class ResourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 归属类型
         /// </summary>
-        [JsonProperty("AttributionType")]
+        [Newtonsoft.Json.JsonProperty("AttributionType")]
         public string AttributionType{ get; set; }
 
         /// <summary>
         /// 资源类型
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 引擎名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 如资源类型为spark-sql 取值为Name, 如为spark-batch 取值为session app_name
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public string Instance{ get; set; }
 
         /// <summary>
         /// 亲和性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Favor")]
+        [Newtonsoft.Json.JsonProperty("Favor")]
         public FavorInfo[] Favor{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 标准引擎资源组信息
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// 资源配置信息
         /// </summary>
-        [JsonProperty("ResourceConf")]
+        [Newtonsoft.Json.JsonProperty("ResourceConf")]
         public ResourceConf ResourceConf{ get; set; }
 
 

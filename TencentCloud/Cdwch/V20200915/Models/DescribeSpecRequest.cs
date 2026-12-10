@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpecRequest : AbstractModel
+    public class DescribeSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域信息，例如"ap-guangzhou-1"
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 计费类型，PREPAID 包年包月，POSTPAID_BY_HOUR 按量计费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 是否弹性ck
         /// </summary>
-        [JsonProperty("IsElastic")]
+        [Newtonsoft.Json.JsonProperty("IsElastic")]
         public bool? IsElastic{ get; set; }
 
         /// <summary>
         /// 是否是购买页面需要的spec
         /// </summary>
-        [JsonProperty("CaseType")]
+        [Newtonsoft.Json.JsonProperty("CaseType")]
         public long? CaseType{ get; set; }
 
 

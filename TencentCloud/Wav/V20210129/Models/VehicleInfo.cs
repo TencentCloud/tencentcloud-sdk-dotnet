@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VehicleInfo : AbstractModel
+    public class VehicleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 品牌id
         /// </summary>
-        [JsonProperty("BrandId")]
+        [Newtonsoft.Json.JsonProperty("BrandId")]
         public ulong? BrandId{ get; set; }
 
         /// <summary>
         /// 品牌名称
         /// </summary>
-        [JsonProperty("BrandName")]
+        [Newtonsoft.Json.JsonProperty("BrandName")]
         public string BrandName{ get; set; }
 
         /// <summary>
         /// 车系id
         /// </summary>
-        [JsonProperty("SeriesId")]
+        [Newtonsoft.Json.JsonProperty("SeriesId")]
         public ulong? SeriesId{ get; set; }
 
         /// <summary>
         /// 车系名称
         /// </summary>
-        [JsonProperty("SeriesName")]
+        [Newtonsoft.Json.JsonProperty("SeriesName")]
         public string SeriesName{ get; set; }
 
         /// <summary>
         /// 车型id
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public ulong? ModelId{ get; set; }
 
         /// <summary>
         /// 车型名称
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
 

@@ -17,264 +17,274 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateJobConfigRequest : AbstractModel
+    public class CreateJobConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业Id</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>主类</p>
         /// </summary>
-        [JsonProperty("EntrypointClass")]
+        [Newtonsoft.Json.JsonProperty("EntrypointClass")]
         public string EntrypointClass{ get; set; }
 
         /// <summary>
         /// <p>主类入参，需要区分下Sql作业配置，Jar作业配置，Python作业配置，具体参考下面的示例值</p>
         /// </summary>
-        [JsonProperty("ProgramArgs")]
+        [Newtonsoft.Json.JsonProperty("ProgramArgs")]
         public string ProgramArgs{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>资源引用数组</p>
         /// </summary>
-        [JsonProperty("ResourceRefs")]
+        [Newtonsoft.Json.JsonProperty("ResourceRefs")]
         public ResourceRef[] ResourceRefs{ get; set; }
 
         /// <summary>
         /// <p>作业默认并行度</p>
         /// </summary>
-        [JsonProperty("DefaultParallelism")]
+        [Newtonsoft.Json.JsonProperty("DefaultParallelism")]
         public ulong? DefaultParallelism{ get; set; }
 
         /// <summary>
         /// <p>系统参数</p>
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
         /// <p>1: 作业配置达到上限之后，自动删除可删除的最早版本</p>
         /// </summary>
-        [JsonProperty("AutoDelete")]
+        [Newtonsoft.Json.JsonProperty("AutoDelete")]
         public long? AutoDelete{ get; set; }
 
         /// <summary>
         /// <p>作业使用的 COS 存储桶名</p>
         /// </summary>
-        [JsonProperty("COSBucket")]
+        [Newtonsoft.Json.JsonProperty("COSBucket")]
         public string COSBucket{ get; set; }
 
         /// <summary>
         /// <p>是否采集作业日志</p>
         /// </summary>
-        [JsonProperty("LogCollect")]
+        [Newtonsoft.Json.JsonProperty("LogCollect")]
         public bool? LogCollect{ get; set; }
 
         /// <summary>
         /// <p>JobManager规格</p>
         /// </summary>
-        [JsonProperty("JobManagerSpec")]
+        [Newtonsoft.Json.JsonProperty("JobManagerSpec")]
         public float? JobManagerSpec{ get; set; }
 
         /// <summary>
         /// <p>TaskManager规格</p>
         /// </summary>
-        [JsonProperty("TaskManagerSpec")]
+        [Newtonsoft.Json.JsonProperty("TaskManagerSpec")]
         public float? TaskManagerSpec{ get; set; }
 
         /// <summary>
         /// <p>CLS日志集ID</p>
         /// </summary>
-        [JsonProperty("ClsLogsetId")]
+        [Newtonsoft.Json.JsonProperty("ClsLogsetId")]
         public string ClsLogsetId{ get; set; }
 
         /// <summary>
         /// <p>CLS日志主题ID</p>
         /// </summary>
-        [JsonProperty("ClsTopicId")]
+        [Newtonsoft.Json.JsonProperty("ClsTopicId")]
         public string ClsTopicId{ get; set; }
 
         /// <summary>
         /// <p>日志采集类型 2：CLS；3：COS</p>
         /// </summary>
-        [JsonProperty("LogCollectType")]
+        [Newtonsoft.Json.JsonProperty("LogCollectType")]
         public long? LogCollectType{ get; set; }
 
         /// <summary>
         /// <p>pyflink作业运行时使用的python版本</p>
         /// </summary>
-        [JsonProperty("PythonVersion")]
+        [Newtonsoft.Json.JsonProperty("PythonVersion")]
         public string PythonVersion{ get; set; }
 
         /// <summary>
         /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// <p>日志级别</p>
         /// </summary>
-        [JsonProperty("LogLevel")]
+        [Newtonsoft.Json.JsonProperty("LogLevel")]
         public string LogLevel{ get; set; }
 
         /// <summary>
         /// <p>Oceanus 平台恢复作业开关 1:开启 -1: 关闭</p>
         /// </summary>
-        [JsonProperty("AutoRecover")]
+        [Newtonsoft.Json.JsonProperty("AutoRecover")]
         public long? AutoRecover{ get; set; }
 
         /// <summary>
         /// <p>类日志级别</p>
         /// </summary>
-        [JsonProperty("ClazzLevels")]
+        [Newtonsoft.Json.JsonProperty("ClazzLevels")]
         public ClazzLevel[] ClazzLevels{ get; set; }
 
         /// <summary>
         /// <p>是否打开专家模式</p>
         /// </summary>
-        [JsonProperty("ExpertModeOn")]
+        [Newtonsoft.Json.JsonProperty("ExpertModeOn")]
         public bool? ExpertModeOn{ get; set; }
 
         /// <summary>
         /// <p>专家模式的配置</p>
         /// </summary>
-        [JsonProperty("ExpertModeConfiguration")]
+        [Newtonsoft.Json.JsonProperty("ExpertModeConfiguration")]
         public ExpertModeConfiguration ExpertModeConfiguration{ get; set; }
 
         /// <summary>
         /// <p>trace链路</p>
         /// </summary>
-        [JsonProperty("TraceModeOn")]
+        [Newtonsoft.Json.JsonProperty("TraceModeOn")]
         public bool? TraceModeOn{ get; set; }
 
         /// <summary>
         /// <p>trace链路配置</p>
         /// </summary>
-        [JsonProperty("TraceModeConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TraceModeConfiguration")]
         public TraceModeConfiguration TraceModeConfiguration{ get; set; }
 
         /// <summary>
         /// <p>checkpoint保留个数</p>
         /// </summary>
-        [JsonProperty("CheckpointRetainedNum")]
+        [Newtonsoft.Json.JsonProperty("CheckpointRetainedNum")]
         public long? CheckpointRetainedNum{ get; set; }
 
         /// <summary>
         /// <p>算子拓扑图</p>
         /// </summary>
-        [JsonProperty("JobGraph")]
+        [Newtonsoft.Json.JsonProperty("JobGraph")]
         public JobGraph JobGraph{ get; set; }
 
         /// <summary>
         /// <p>es索引名称</p>
         /// </summary>
-        [JsonProperty("EsServerlessIndex")]
+        [Newtonsoft.Json.JsonProperty("EsServerlessIndex")]
         public string EsServerlessIndex{ get; set; }
 
         /// <summary>
         /// <p>es索引空间</p>
         /// </summary>
-        [JsonProperty("EsServerlessSpace")]
+        [Newtonsoft.Json.JsonProperty("EsServerlessSpace")]
         public string EsServerlessSpace{ get; set; }
 
         /// <summary>
         /// <p>flink版本</p>
         /// </summary>
-        [JsonProperty("FlinkVersion")]
+        [Newtonsoft.Json.JsonProperty("FlinkVersion")]
         public string FlinkVersion{ get; set; }
 
         /// <summary>
         /// <p>JobManager cpu</p>
         /// </summary>
-        [JsonProperty("JobManagerCpu")]
+        [Newtonsoft.Json.JsonProperty("JobManagerCpu")]
         public float? JobManagerCpu{ get; set; }
 
         /// <summary>
         /// <p>JobManager 内存</p>
         /// </summary>
-        [JsonProperty("JobManagerMem")]
+        [Newtonsoft.Json.JsonProperty("JobManagerMem")]
         public float? JobManagerMem{ get; set; }
 
         /// <summary>
         /// <p>jdk版本</p>
         /// </summary>
-        [JsonProperty("JdkVersion")]
+        [Newtonsoft.Json.JsonProperty("JdkVersion")]
         public string JdkVersion{ get; set; }
 
         /// <summary>
         /// <p>TaskManager cpu</p>
         /// </summary>
-        [JsonProperty("TaskManagerCpu")]
+        [Newtonsoft.Json.JsonProperty("TaskManagerCpu")]
         public float? TaskManagerCpu{ get; set; }
 
         /// <summary>
         /// <p>TaskManager 内存</p>
         /// </summary>
-        [JsonProperty("TaskManagerMem")]
+        [Newtonsoft.Json.JsonProperty("TaskManagerMem")]
         public float? TaskManagerMem{ get; set; }
 
         /// <summary>
         /// <p>0=默认使用老的 1=使用新的</p>
         /// </summary>
-        [JsonProperty("UseOldSystemConnector")]
+        [Newtonsoft.Json.JsonProperty("UseOldSystemConnector")]
         public long? UseOldSystemConnector{ get; set; }
 
         /// <summary>
         /// <p>压缩参数</p>
         /// </summary>
-        [JsonProperty("ProgramArgsAfterGzip")]
+        [Newtonsoft.Json.JsonProperty("ProgramArgsAfterGzip")]
         public string ProgramArgsAfterGzip{ get; set; }
 
         /// <summary>
         /// <p>checkpoint 超时时间</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("CheckpointTimeoutSecond")]
+        [Newtonsoft.Json.JsonProperty("CheckpointTimeoutSecond")]
         public long? CheckpointTimeoutSecond{ get; set; }
 
         /// <summary>
         /// <p>checkpoint 间隔时间</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("CheckpointIntervalSecond")]
+        [Newtonsoft.Json.JsonProperty("CheckpointIntervalSecond")]
         public long? CheckpointIntervalSecond{ get; set; }
 
         /// <summary>
         /// <p>变量替换模式</p><p>枚举值：</p><ul><li>0： 表变量替换</li><li>1： SQL全局变量替换</li></ul><p>默认值：1</p>
         /// </summary>
-        [JsonProperty("VariableReplaceMode")]
+        [Newtonsoft.Json.JsonProperty("VariableReplaceMode")]
         public long? VariableReplaceMode{ get; set; }
 
         /// <summary>
         /// <p>user</p>
         /// </summary>
-        [JsonProperty("OperatorName")]
+        [Newtonsoft.Json.JsonProperty("OperatorName")]
         public string OperatorName{ get; set; }
 
         /// <summary>
         /// <p>配置更新范围 0=全量(默认) 1=仅开发 2=仅运维</p>
         /// </summary>
-        [JsonProperty("ConfigScope")]
+        [Newtonsoft.Json.JsonProperty("ConfigScope")]
         public long? ConfigScope{ get; set; }
 
         /// <summary>
         /// <p>状态桶名字</p>
         /// </summary>
-        [JsonProperty("StateCOSBucket")]
+        [Newtonsoft.Json.JsonProperty("StateCOSBucket")]
         public string StateCOSBucket{ get; set; }
+
+        /// <summary>
+        /// <p>Session集群SerialId</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SessionClusterSerialId")]
+        public string SessionClusterSerialId{ get; set; }
+
+        /// <summary>
+        /// <p>增量作业调度间隔(秒)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleInterval")]
+        public long? ScheduleInterval{ get; set; }
 
 
         /// <summary>
@@ -324,6 +334,8 @@ namespace TencentCloud.Oceanus.V20190422.Models
             this.SetParamSimple(map, prefix + "OperatorName", this.OperatorName);
             this.SetParamSimple(map, prefix + "ConfigScope", this.ConfigScope);
             this.SetParamSimple(map, prefix + "StateCOSBucket", this.StateCOSBucket);
+            this.SetParamSimple(map, prefix + "SessionClusterSerialId", this.SessionClusterSerialId);
+            this.SetParamSimple(map, prefix + "ScheduleInterval", this.ScheduleInterval);
         }
     }
 }

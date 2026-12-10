@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogDeliveryCkafkaConfig : AbstractModel
+    public class LogDeliveryCkafkaConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>接入类型</p>
         /// </summary>
-        [JsonProperty("VipType")]
+        [Newtonsoft.Json.JsonProperty("VipType")]
         public long? VipType{ get; set; }
 
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>虚拟ip  VipType 为7 有效</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>虚拟端口 VipType 为7有效</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public string Vport{ get; set; }
 
         /// <summary>
         /// <p>域名  VipType 为1有效</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>域名端口 VipType 为1有效</p>
         /// </summary>
-        [JsonProperty("DomainPort")]
+        [Newtonsoft.Json.JsonProperty("DomainPort")]
         public string DomainPort{ get; set; }
 
         /// <summary>
         /// <p>实例地域</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// <p>实例vpc</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>实例子网</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>实例健康状态， 1：健康，2：告警，3：异常&#39;, 4: 实例不存在</p>
         /// </summary>
-        [JsonProperty("Healthy")]
+        [Newtonsoft.Json.JsonProperty("Healthy")]
         public long? Healthy{ get; set; }
 
         /// <summary>
         /// <p>日志类型</p>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public long? LogType{ get; set; }
 
         /// <summary>
         /// <p>投递的topicid</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>投递的topicname</p>
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// <p>投递状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>状态信息</p>
         /// </summary>
-        [JsonProperty("StatusMessages")]
+        [Newtonsoft.Json.JsonProperty("StatusMessages")]
         public string StatusMessages{ get; set; }
 
         /// <summary>
         /// <p>开启or关闭，投递状态1为开启，0 关闭，默认开启，但是如果没有topic 则关闭</p>
         /// </summary>
-        [JsonProperty("IsOpen")]
+        [Newtonsoft.Json.JsonProperty("IsOpen")]
         public long? IsOpen{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationProxyRuleRequest : AbstractModel
+    public class ModifyApplicationProxyRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 代理ID。
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// 规则ID。
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>custom：手动添加；</li>
         /// <li>origins：源站组。</li>
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>80：80端口；</li>
         /// <li>81-90：81至90端口。</li>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string[] Port{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>TCP：TCP协议；</li>
         /// <li>UDP：UDP协议。</li>不填保持原有值。
         /// </summary>
-        [JsonProperty("Proto")]
+        [Newtonsoft.Json.JsonProperty("Proto")]
         public string Proto{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 
         /// 不填保持原有值。
         /// </summary>
-        [JsonProperty("OriginValue")]
+        [Newtonsoft.Json.JsonProperty("OriginValue")]
         public string[] OriginValue{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>PPV2：Proxy Protocol传递，协议版本V2；</li>
         /// <li>OFF：不传递。</li>不填保持原有值。
         /// </summary>
-        [JsonProperty("ForwardClientIp")]
+        [Newtonsoft.Json.JsonProperty("ForwardClientIp")]
         public string ForwardClientIp{ get; set; }
 
         /// <summary>
@@ -91,13 +89,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>true：开启；</li>
         /// <li>false：关闭。</li>不填为false。
         /// </summary>
-        [JsonProperty("SessionPersist")]
+        [Newtonsoft.Json.JsonProperty("SessionPersist")]
         public bool? SessionPersist{ get; set; }
 
         /// <summary>
         /// 会话保持的时间，单位为秒，只有当SessionPersist为true时，该值才会生效。
         /// </summary>
-        [JsonProperty("SessionPersistTime")]
+        [Newtonsoft.Json.JsonProperty("SessionPersistTime")]
         public ulong? SessionPersistTime{ get; set; }
 
         /// <summary>
@@ -105,13 +103,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>单端口：80；</li>
         /// <li>端口段：81-90，81至90端口。</li>
         /// </summary>
-        [JsonProperty("OriginPort")]
+        [Newtonsoft.Json.JsonProperty("OriginPort")]
         public string OriginPort{ get; set; }
 
         /// <summary>
         /// 规则标签。不填保持原有值。
         /// </summary>
-        [JsonProperty("RuleTag")]
+        [Newtonsoft.Json.JsonProperty("RuleTag")]
         public string RuleTag{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMachinesRequest : AbstractModel
+    public class DescribeMachinesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>CVM：表示虚拟主机</li>
         /// <li>BM:  表示黑石物理机</li>
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// 机器所属地域。如：ap-guangzhou，ap-shanghai
         /// </summary>
-        [JsonProperty("MachineRegion")]
+        [Newtonsoft.Json.JsonProperty("MachineRegion")]
         public string MachineRegion{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为10，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>Version - String  是否必填：否 - 当前防护版本（ PRO_VERSION：专业版 | BASIC_VERSION：基础版）</li>
         /// 每个过滤条件只支持一个值，暂不支持多个值“或”关系查询
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

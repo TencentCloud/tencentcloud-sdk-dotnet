@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClbInstanceDetail : AbstractModel
+    public class ClbInstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB实例ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// CLB实例名称
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// CLB监听器列表
         /// </summary>
-        [JsonProperty("Listeners")]
+        [Newtonsoft.Json.JsonProperty("Listeners")]
         public ClbListener[] Listeners{ get; set; }
 
         /// <summary>
         /// 负载均衡类型，0 传统型负载均衡； 1 应用型负载均衡
         /// </summary>
-        [JsonProperty("Forward")]
+        [Newtonsoft.Json.JsonProperty("Forward")]
         public long? Forward{ get; set; }
 
 

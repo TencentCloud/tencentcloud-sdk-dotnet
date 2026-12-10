@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDNSConfigRequest : AbstractModel
+    public class UpdateDNSConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Grafana 实例 ID，例如：grafana-12345678
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// DNS 数组
         /// </summary>
-        [JsonProperty("NameServers")]
+        [Newtonsoft.Json.JsonProperty("NameServers")]
         public string[] NameServers{ get; set; }
 
 

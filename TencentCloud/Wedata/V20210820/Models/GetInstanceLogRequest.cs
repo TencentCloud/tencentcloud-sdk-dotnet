@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetInstanceLogRequest : AbstractModel
+    public class GetInstanceLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// **项目ID**
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// **实例唯一标识**
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
@@ -41,20 +39,20 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// 例如：周期实例第一次运行的编号为0，用户后期又重跑了该实例，第二次执行的编号为1
         /// </summary>
-        [JsonProperty("LifeRoundNum")]
+        [Newtonsoft.Json.JsonProperty("LifeRoundNum")]
         public ulong? LifeRoundNum{ get; set; }
 
         /// <summary>
         /// **时区**
         /// timeZone, 默认UTC+8
         /// </summary>
-        [JsonProperty("ScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeZone")]
         public string ScheduleTimeZone{ get; set; }
 
         /// <summary>
         /// **日志所在执行机Ip**
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 实例详情中 executionJobId 为空时，但 originFileName 不为空时，入参中必须包含 originFileName 与 brokerIp
         /// 如果 executionJobId 与 originFileName 都为空，则说明实例未下发执行或没有产生日志。例如分支节点 或 归并节点
         /// </summary>
-        [JsonProperty("OriginFileName")]
+        [Newtonsoft.Json.JsonProperty("OriginFileName")]
         public string OriginFileName{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// 实例详情中 executionJobId 不为空时，入参中需包含executionJobId 。originFileName 与 brokerIp为非必要参数
         /// </summary>
-        [JsonProperty("ExecutionJobId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionJobId")]
         public string ExecutionJobId{ get; set; }
 
         /// <summary>
@@ -83,21 +81,21 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - Error
         /// - All
         /// </summary>
-        [JsonProperty("LogLevel")]
+        [Newtonsoft.Json.JsonProperty("LogLevel")]
         public string LogLevel{ get; set; }
 
         /// <summary>
         /// **获取日志的开始行 行号**
         /// 默认 1
         /// </summary>
-        [JsonProperty("StartLineNum")]
+        [Newtonsoft.Json.JsonProperty("StartLineNum")]
         public ulong? StartLineNum{ get; set; }
 
         /// <summary>
         /// **获取日志的结束行 行号**
         /// 默认 10000
         /// </summary>
-        [JsonProperty("EndLineCount")]
+        [Newtonsoft.Json.JsonProperty("EndLineCount")]
         public ulong? EndLineCount{ get; set; }
 
         /// <summary>
@@ -106,7 +104,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 第一次查询时值为null 
         /// 第二次及以后查询时使用上一次查询返回信息中的ExtInfo字段值即可
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
 

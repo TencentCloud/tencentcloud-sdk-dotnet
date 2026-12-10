@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceGraphEntityRelatedTopic : AbstractModel
+    public class ResourceGraphEntityRelatedTopic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志主题id</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>日志主题所在地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>日志类型</p><p>枚举值：</p><ul><li>bussinesslog： 业务日志</li></ul>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// <p>日志类型</p><p>枚举值：</p><ul><li>0： 日志主题</li><li>1： 指标主题</li></ul>
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public long? BizType{ get; set; }
 
 

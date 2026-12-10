@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTaskLinksDsRequest : AbstractModel
+    public class ModifyTaskLinksDsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 父任务ID
         /// </summary>
-        [JsonProperty("TaskFrom")]
+        [Newtonsoft.Json.JsonProperty("TaskFrom")]
         public string TaskFrom{ get; set; }
 
         /// <summary>
         /// 子任务ID
         /// </summary>
-        [JsonProperty("TaskTo")]
+        [Newtonsoft.Json.JsonProperty("TaskTo")]
         public string TaskTo{ get; set; }
 
         /// <summary>
         /// 子任务工作流
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 父任务工作流
         /// </summary>
-        [JsonProperty("RealFromWorkflowId")]
+        [Newtonsoft.Json.JsonProperty("RealFromWorkflowId")]
         public string RealFromWorkflowId{ get; set; }
 
         /// <summary>
         /// 请求来源，WEB 前端；CLIENT 客户端
         /// </summary>
-        [JsonProperty("RequestFromSource")]
+        [Newtonsoft.Json.JsonProperty("RequestFromSource")]
         public string RequestFromSource{ get; set; }
 
         /// <summary>
@@ -84,13 +82,13 @@ namespace TencentCloud.Wedata.V20210820.Models
         ///     non_normal_any_one_backward(24), 非正常的依赖父任务 任意一个
         ///     non_normal_specific_one_backward(25) 非正常的依赖父任务 指定一个
         /// </summary>
-        [JsonProperty("LinkDependencyType")]
+        [Newtonsoft.Json.JsonProperty("LinkDependencyType")]
         public string LinkDependencyType{ get; set; }
 
         /// <summary>
         /// 额外的属性信息 如分支节点、归并节点信息
         /// </summary>
-        [JsonProperty("LinkExt")]
+        [Newtonsoft.Json.JsonProperty("LinkExt")]
         public string LinkExt{ get; set; }
 
 

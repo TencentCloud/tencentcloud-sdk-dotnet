@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeviceIdentityRequest : AbstractModel
+    public class CreateDeviceIdentityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 设备id
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 1:ENABLED-可用（默认）
         /// 2:DISABLE-不可用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 主要签名key，不传则由系统自动生成，需要base64编码。
         /// </summary>
-        [JsonProperty("PrimaryKey")]
+        [Newtonsoft.Json.JsonProperty("PrimaryKey")]
         public string PrimaryKey{ get; set; }
 
         /// <summary>
         /// 次要签名key，不传则由系统自动生成，需要base64编码。
         /// </summary>
-        [JsonProperty("SecondaryKey")]
+        [Newtonsoft.Json.JsonProperty("SecondaryKey")]
         public string SecondaryKey{ get; set; }
 
         /// <summary>
         /// 该设备id的传播属性设置
         /// </summary>
-        [JsonProperty("PropagatingProperties")]
+        [Newtonsoft.Json.JsonProperty("PropagatingProperties")]
         public PropagatingProperty[] PropagatingProperties{ get; set; }
 
 

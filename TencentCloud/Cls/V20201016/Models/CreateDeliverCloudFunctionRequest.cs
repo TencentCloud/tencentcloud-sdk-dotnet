@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeliverCloudFunctionRequest : AbstractModel
+    public class CreateDeliverCloudFunctionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,40 +27,40 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 通过 [获取日志主题列表](https://cloud.tencent.com/document/product/614/56454) 获取日志主题Id。
         /// - 通过 [创建日志主题](https://cloud.tencent.com/document/product/614/56456) 获取日志主题Id。
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 投递的云函数名字。仅支持[事件函数](https://cloud.tencent.com/document/product/583/9694#scf-.E4.BA.8B.E4.BB.B6.E5.87.BD.E6.95.B0) （[函数类型选型](https://cloud.tencent.com/document/product/583/73483)）
         /// 通过 [获取函数列表](https://cloud.tencent.com/document/product/583/18582) 获取函数信息。
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 命名空间。参考 [命名空间管理](https://cloud.tencent.com/document/product/583/35913)
         /// - 通过 [列出命名空间列表](https://cloud.tencent.com/document/product/583/37158) 获取Name。
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 函数版本。
         /// - 通过 [查询函数版本 ](https://cloud.tencent.com/document/product/583/37162) 获取函数版本。
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// 投递最长等待时间，单位：秒。 默认：60
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// 投递最大消息数。默认为100。支持范围[1,10000]
         /// </summary>
-        [JsonProperty("MaxMsgNum")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgNum")]
         public ulong? MaxMsgNum{ get; set; }
 
 

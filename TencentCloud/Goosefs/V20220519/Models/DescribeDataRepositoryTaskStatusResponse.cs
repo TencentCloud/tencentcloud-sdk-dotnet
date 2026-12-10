@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataRepositoryTaskStatusResponse : AbstractModel
+    public class DescribeDataRepositoryTaskStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务状态 0(初始化中), 1(运行中), 2(已完成), 3(任务失败)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 已完成的文件数量
         /// </summary>
-        [JsonProperty("FinishedFileNumber")]
+        [Newtonsoft.Json.JsonProperty("FinishedFileNumber")]
         public ulong? FinishedFileNumber{ get; set; }
 
         /// <summary>
         /// 已完成的数据量
         /// </summary>
-        [JsonProperty("FinishedCapacity")]
+        [Newtonsoft.Json.JsonProperty("FinishedCapacity")]
         public ulong? FinishedCapacity{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

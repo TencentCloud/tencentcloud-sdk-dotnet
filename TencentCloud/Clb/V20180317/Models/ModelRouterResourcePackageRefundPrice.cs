@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelRouterResourcePackageRefundPrice : AbstractModel
+    public class ModelRouterResourcePackageRefundPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由资源包Id</p>
         /// </summary>
-        [JsonProperty("ModelRouterPackageId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterPackageId")]
         public string ModelRouterPackageId{ get; set; }
 
         /// <summary>
         /// <p>可退还金额</p>
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public float? Price{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WithdrawEvent : AbstractModel
+    public class WithdrawEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>提现金额</p>
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public Amount Amount{ get; set; }
 
         /// <summary>
         /// <p>提现方式</p><p>枚举值：</p><ul><li>card： 银行卡</li><li>wallet： 电子钱包</li></ul>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// <p>提现银行卡，当提现方式是card时必填</p>
         /// </summary>
-        [JsonProperty("Card")]
+        [Newtonsoft.Json.JsonProperty("Card")]
         public Card Card{ get; set; }
 
         /// <summary>
         /// <p>提现数字钱包，当提现方式是wallet时必填</p>
         /// </summary>
-        [JsonProperty("Wallet")]
+        [Newtonsoft.Json.JsonProperty("Wallet")]
         public Wallet Wallet{ get; set; }
 
         /// <summary>
         /// <p>提现结果</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public Result Result{ get; set; }
 
         /// <summary>
         /// <p>与RCE约定的定制化信息，为K:V 格式的对象数组，示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

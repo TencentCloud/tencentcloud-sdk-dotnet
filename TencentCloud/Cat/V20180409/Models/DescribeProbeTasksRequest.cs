@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cat.V20180409.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProbeTasksRequest : AbstractModel
+    public class DescribeProbeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务 ID  列表</p>
         /// </summary>
-        [JsonProperty("TaskIDs")]
+        [Newtonsoft.Json.JsonProperty("TaskIDs")]
         public string[] TaskIDs{ get; set; }
 
         /// <summary>
         /// <p>任务名</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>拨测目标</p>
         /// </summary>
-        [JsonProperty("TargetAddress")]
+        [Newtonsoft.Json.JsonProperty("TargetAddress")]
         public string TargetAddress{ get; set; }
 
         /// <summary>
         /// <p>任务状态列表</p><li>1 = 创建中</li><li> 2 = 运行中 </li><li> 3 = 运行异常 </li><li> 4 = 暂停中 </li><li> 5 = 暂停异常 </li><li> 6 = 任务暂停 </li><li> 7 = 任务删除中 </li><li> 8 = 任务删除异常 </li><li> 9 = 任务删除</li><li> 10 = 定时任务暂停中 </li>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long?[] TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认为0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>返回数量，默认为20，最大值为100</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>付费模式</p><li>1 = 试用版本</li><li> 2 = 付费版本 </li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// <p>订单状态</p><li>1 = 正常</li><li> 2 = 欠费 </li>
         /// </summary>
-        [JsonProperty("OrderState")]
+        [Newtonsoft.Json.JsonProperty("OrderState")]
         public long? OrderState{ get; set; }
 
         /// <summary>
         /// <p>拨测类型</p><li>1 = 页面浏览</li><li> 2 =文件上传 </li><li> 3 = 文件下载</li><li> 4 = 端口性能 </li><li> 5 = 网络质量 </li><li> 6 =流媒体 </li><p>即使拨测只支持页面浏览，网络质量，文件下载</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long?[] TaskType{ get; set; }
 
         /// <summary>
         /// <p>节点类型</p>
         /// </summary>
-        [JsonProperty("TaskCategory")]
+        [Newtonsoft.Json.JsonProperty("TaskCategory")]
         public long?[] TaskCategory{ get; set; }
 
         /// <summary>
         /// <p>排序的列</p>
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// <p>是否正序</p>
         /// </summary>
-        [JsonProperty("Ascend")]
+        [Newtonsoft.Json.JsonProperty("Ascend")]
         public bool? Ascend{ get; set; }
 
         /// <summary>
         /// <p>资源标签值</p>
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public KeyValuePair[] TagFilters{ get; set; }
 
 

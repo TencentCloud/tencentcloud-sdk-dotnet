@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindMcpSecurityRuleVO : AbstractModel
+    public class BindMcpSecurityRuleVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 规则类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// 版本号
         /// </summary>
-        [JsonProperty("VersionNumber")]
+        [Newtonsoft.Json.JsonProperty("VersionNumber")]
         public string VersionNumber{ get; set; }
 
         /// <summary>
         /// 当前选择的处置动作
         /// </summary>
-        [JsonProperty("Act")]
+        [Newtonsoft.Json.JsonProperty("Act")]
         public string Act{ get; set; }
 
         /// <summary>
         /// 支持的处置动作
         /// </summary>
-        [JsonProperty("SupportActs")]
+        [Newtonsoft.Json.JsonProperty("SupportActs")]
         public string[] SupportActs{ get; set; }
 
         /// <summary>
         /// 内容类型
         /// </summary>
-        [JsonProperty("BodyType")]
+        [Newtonsoft.Json.JsonProperty("BodyType")]
         public string BodyType{ get; set; }
 
         /// <summary>
         /// icon类型
         /// </summary>
-        [JsonProperty("IconType")]
+        [Newtonsoft.Json.JsonProperty("IconType")]
         public string IconType{ get; set; }
 
 

@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeleteOpsTasksRequest : AbstractModel
+    public class BatchDeleteOpsTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量删除的任务TaskId
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string[] TaskIdList{ get; set; }
 
         /// <summary>
         /// true : 删除后下游任务可正常运行
         /// false：删除后下游任务不可运行
         /// </summary>
-        [JsonProperty("DeleteMode")]
+        [Newtonsoft.Json.JsonProperty("DeleteMode")]
         public bool? DeleteMode{ get; set; }
 
         /// <summary>
         /// true：通知下游任务责任人
         /// false:  不通知下游任务责任人
         /// </summary>
-        [JsonProperty("EnableNotify")]
+        [Newtonsoft.Json.JsonProperty("EnableNotify")]
         public bool? EnableNotify{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 删除任务时是否删除脚本文件
         /// </summary>
-        [JsonProperty("DeleteScript")]
+        [Newtonsoft.Json.JsonProperty("DeleteScript")]
         public bool? DeleteScript{ get; set; }
 
 

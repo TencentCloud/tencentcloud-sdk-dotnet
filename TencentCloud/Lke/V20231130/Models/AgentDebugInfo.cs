@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentDebugInfo : AbstractModel
+    public class AgentDebugInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工具、大模型的输入信息，json
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// 工具、大模型的输出信息，json
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// 模型名
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
 

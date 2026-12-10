@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndexDDLInfo : AbstractModel
+    public class IndexDDLInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>索引名称。</p>
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// <p>创建索引语句。</p>
         /// </summary>
-        [JsonProperty("DDL")]
+        [Newtonsoft.Json.JsonProperty("DDL")]
         public string DDL{ get; set; }
 
 

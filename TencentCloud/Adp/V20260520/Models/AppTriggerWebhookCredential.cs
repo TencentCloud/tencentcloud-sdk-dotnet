@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppTriggerWebhookCredential : AbstractModel
+    public class AppTriggerWebhookCredential : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>凭证ID</p>
         /// </summary>
-        [JsonProperty("CredentialId")]
+        [Newtonsoft.Json.JsonProperty("CredentialId")]
         public string CredentialId{ get; set; }
 
         /// <summary>
         /// <p>凭证名称；凭证不存在时为空</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>授权状态；0：未指定，凭证不存在或状态未知；1：未授权；2：已授权；3：已失效</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportTableRequest : AbstractModel
+    public class ReportTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源id
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public long? DatasourceId{ get; set; }
 
         /// <summary>
         /// database名称,字符长度128内
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// table名称,字符长度128内
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 表类型,VIEW/TABLE
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// schema名称,字符长度128内
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// 描述,字符长度1000内
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建时间戳,毫秒,为空默认当前时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间戳,毫秒,为空默认当前时间
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public long? ModifiedTime{ get; set; }
 
         /// <summary>
         /// 字段信息
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public ReportColumnInfo[] Columns{ get; set; }
 
 

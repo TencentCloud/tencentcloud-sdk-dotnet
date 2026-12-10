@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableInfo : AbstractModel
+    public class TableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 表名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 表类型，view/table
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// 表databaseName
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginDatabaseName")]
+        [Newtonsoft.Json.JsonProperty("OriginDatabaseName")]
         public string OriginDatabaseName{ get; set; }
 
         /// <summary>
         /// 表schemaName
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginSchemaName")]
+        [Newtonsoft.Json.JsonProperty("OriginSchemaName")]
         public string OriginSchemaName{ get; set; }
 
 

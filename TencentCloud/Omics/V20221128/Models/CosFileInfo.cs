@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosFileInfo : AbstractModel
+    public class CosFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储桶。
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// COS文件地址。
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
         /// <summary>
         /// 地域。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

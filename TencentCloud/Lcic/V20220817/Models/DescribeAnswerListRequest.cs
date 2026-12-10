@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAnswerListRequest : AbstractModel
+    public class DescribeAnswerListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 问题ID
         /// </summary>
-        [JsonProperty("QuestionId")]
+        [Newtonsoft.Json.JsonProperty("QuestionId")]
         public string QuestionId{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

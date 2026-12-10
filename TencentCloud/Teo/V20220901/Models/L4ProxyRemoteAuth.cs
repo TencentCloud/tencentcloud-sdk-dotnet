@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L4ProxyRemoteAuth : AbstractModel
+    public class L4ProxyRemoteAuth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：表示开启;</li>
         /// <li>off：表示关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 远程鉴权服务地址，格式为: domain/ip:port。例：example.auth.com:8888
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>reject：表示进行拦截，拒绝访问;</li>
         /// <li>allow：表示允许通过。</li>
         /// </summary>
-        [JsonProperty("ServerFaultyBehavior")]
+        [Newtonsoft.Json.JsonProperty("ServerFaultyBehavior")]
         public string ServerFaultyBehavior{ get; set; }
 
 

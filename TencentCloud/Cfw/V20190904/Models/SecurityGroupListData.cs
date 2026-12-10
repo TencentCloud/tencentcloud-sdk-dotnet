@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupListData : AbstractModel
+    public class SecurityGroupListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行顺序
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public ulong? OrderIndex{ get; set; }
 
         /// <summary>
         /// 访问源
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// 访问源类型，默认为0，1: VPC, 2: SUBNET, 3: CVM, 4: CLB, 5: ENI, 6: CDB, 7: 参数模板, 100: 资源组
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// 访问目的
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
         /// 访问目的类型，默认为0，1: VPC, 2: SUBNET, 3: CVM, 4: CLB, 5: ENI, 6: CDB, 7: 参数模板, 100:资源组
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public ulong? TargetType{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 目的端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 策略, 1：阻断，2：放行
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public ulong? Strategy{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// 单/双向下发，0:单向下发，1：双向下发
         /// </summary>
-        [JsonProperty("BothWay")]
+        [Newtonsoft.Json.JsonProperty("BothWay")]
         public ulong? BothWay{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 是否开关开启，0：未开启，1：开启
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 是否是正常规则，0：正常，1：异常
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public ulong? IsNew{ get; set; }
 
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 公网IP，多个以英文逗号分隔
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 内网IP，多个以英文逗号分隔
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 掩码地址，多个以英文逗号分隔
         /// </summary>
-        [JsonProperty("Cidr")]
+        [Newtonsoft.Json.JsonProperty("Cidr")]
         public string Cidr{ get; set; }
 
         /// <summary>
         /// 端口协议类型参数模板id
         /// </summary>
-        [JsonProperty("ServiceTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateId")]
         public string ServiceTemplateId{ get; set; }
 
         /// <summary>
         /// 生成双向下发规则
         /// </summary>
-        [JsonProperty("BothWayInfo")]
+        [Newtonsoft.Json.JsonProperty("BothWayInfo")]
         public SecurityGroupBothWayInfo[] BothWayInfo{ get; set; }
 
         /// <summary>
         /// 方向，0：出站，1：入站，默认1
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
         /// <summary>
         /// 是否使用端口协议模板，0：否，1：是
         /// </summary>
-        [JsonProperty("ProtocolPortType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolPortType")]
         public ulong? ProtocolPortType{ get; set; }
 
         /// <summary>
         /// Uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 资产分组名称
         /// </summary>
-        [JsonProperty("AssetGroupNameIn")]
+        [Newtonsoft.Json.JsonProperty("AssetGroupNameIn")]
         public string AssetGroupNameIn{ get; set; }
 
         /// <summary>
         /// 资产分组名称
         /// </summary>
-        [JsonProperty("AssetGroupNameOut")]
+        [Newtonsoft.Json.JsonProperty("AssetGroupNameOut")]
         public string AssetGroupNameOut{ get; set; }
 
         /// <summary>
         /// 模板名称
         /// </summary>
-        [JsonProperty("ParameterName")]
+        [Newtonsoft.Json.JsonProperty("ParameterName")]
         public string ParameterName{ get; set; }
 
         /// <summary>
         /// 端口协议类型参数模板名称
         /// </summary>
-        [JsonProperty("ProtocolPortName")]
+        [Newtonsoft.Json.JsonProperty("ProtocolPortName")]
         public string ProtocolPortName{ get; set; }
 
 

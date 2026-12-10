@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSGeoIPBlockConfig : AbstractModel
+    public class DDoSGeoIPBlockConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// customized(自定义地区)
         /// ]
         /// </summary>
-        [JsonProperty("RegionType")]
+        [Newtonsoft.Json.JsonProperty("RegionType")]
         public string RegionType{ get; set; }
 
         /// <summary>
@@ -40,19 +38,19 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// trans(放行)
         /// ]
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 配置ID，配置添加成功后生成；添加新配置时不用填写此字段，修改或删除配置时需要填写配置ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 当RegionType为customized时，必须填写AreaList，且最多填写128个；
         /// </summary>
-        [JsonProperty("AreaList")]
+        [Newtonsoft.Json.JsonProperty("AreaList")]
         public long?[] AreaList{ get; set; }
 
 

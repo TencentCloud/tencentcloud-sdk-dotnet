@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCustomPersonRequest : AbstractModel
+    public class DeleteCustomPersonRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待删除的自定义人物ID
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
 

@@ -17,130 +17,128 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceDetailListData : AbstractModel
+    public class DescribeDeviceDetailListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账号名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>计算机名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComputerName")]
+        [Newtonsoft.Json.JsonProperty("ComputerName")]
         public string ComputerName{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>用户组IdPath</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountGroupIdPath")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupIdPath")]
         public string AccountGroupIdPath{ get; set; }
 
         /// <summary>
         /// <p>用户组id(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public long? AccountGroupId{ get; set; }
 
         /// <summary>
         /// <p>终端组名path</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupNamePath")]
+        [Newtonsoft.Json.JsonProperty("GroupNamePath")]
         public string GroupNamePath{ get; set; }
 
         /// <summary>
         /// <p>Ip地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>用户组名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountGroupName")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupName")]
         public string AccountGroupName{ get; set; }
 
         /// <summary>
         /// <p>终端组IdPath</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupIdPath")]
+        [Newtonsoft.Json.JsonProperty("GroupIdPath")]
         public string GroupIdPath{ get; set; }
 
         /// <summary>
         /// <p>唯一标识Mid</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mid")]
+        [Newtonsoft.Json.JsonProperty("Mid")]
         public string Mid{ get; set; }
 
         /// <summary>
         /// <p>IOA账号名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IoaUserName")]
+        [Newtonsoft.Json.JsonProperty("IoaUserName")]
         public string IoaUserName{ get; set; }
 
         /// <summary>
         /// <p>所在分组Id(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// <p>所在分组Name</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>Mac地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mac")]
+        [Newtonsoft.Json.JsonProperty("Mac")]
         public string Mac{ get; set; }
 
         /// <summary>
         /// <p>软件版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>用户组名Path</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountGroupNamePath")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupNamePath")]
         public string AccountGroupNamePath{ get; set; }
 
         /// <summary>
         /// <p>列表Id(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

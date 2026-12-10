@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFileSystemAutoScaleUpRuleRequest : AbstractModel
+    public class ModifyFileSystemAutoScaleUpRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统 ID，通过查询文件系统列表获取；[DescribeCfsFileSystems](https://cloud.tencent.com/document/product/582/38170)
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 扩容阈值，范围[10-90]
         /// </summary>
-        [JsonProperty("ScaleUpThreshold")]
+        [Newtonsoft.Json.JsonProperty("ScaleUpThreshold")]
         public ulong? ScaleUpThreshold{ get; set; }
 
         /// <summary>
         /// 扩容后目标阈值，范围[10-90]，该值要小于 ScaleUpThreshold
         /// </summary>
-        [JsonProperty("TargetThreshold")]
+        [Newtonsoft.Json.JsonProperty("TargetThreshold")]
         public ulong? TargetThreshold{ get; set; }
 
         /// <summary>
         /// 规则状态 0：关闭，1：开启；不传保留原状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

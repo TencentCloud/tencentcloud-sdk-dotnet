@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPsaRegulationRequest : AbstractModel
+    public class ModifyPsaRegulationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预授权规则ID
         /// </summary>
-        [JsonProperty("PsaId")]
+        [Newtonsoft.Json.JsonProperty("PsaId")]
         public string PsaId{ get; set; }
 
         /// <summary>
         /// 预授权规则别名
         /// </summary>
-        [JsonProperty("PsaName")]
+        [Newtonsoft.Json.JsonProperty("PsaName")]
         public string PsaName{ get; set; }
 
         /// <summary>
         /// 维修中的实例上限
         /// </summary>
-        [JsonProperty("RepairLimit")]
+        [Newtonsoft.Json.JsonProperty("RepairLimit")]
         public ulong? RepairLimit{ get; set; }
 
         /// <summary>
         /// 预授权规则备注
         /// </summary>
-        [JsonProperty("PsaDescription")]
+        [Newtonsoft.Json.JsonProperty("PsaDescription")]
         public string PsaDescription{ get; set; }
 
         /// <summary>
         /// 预授权规则关联故障类型ID列表
         /// </summary>
-        [JsonProperty("TaskTypeIds")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeIds")]
         public ulong?[] TaskTypeIds{ get; set; }
 
 

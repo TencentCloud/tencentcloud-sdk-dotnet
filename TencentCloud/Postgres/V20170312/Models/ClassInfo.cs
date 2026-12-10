@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClassInfo : AbstractModel
+    public class ClassInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规格ID</p>
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
         /// <p>CPU核数</p>
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public ulong? CPU{ get; set; }
 
         /// <summary>
         /// <p>内存大小，单位：MB</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// <p>该规格所支持最大存储容量，单位：GB</p>
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public ulong? MaxStorage{ get; set; }
 
         /// <summary>
         /// <p>该规格所支持最小存储容量，单位：GB</p>
         /// </summary>
-        [JsonProperty("MinStorage")]
+        [Newtonsoft.Json.JsonProperty("MinStorage")]
         public ulong? MinStorage{ get; set; }
 
         /// <summary>
         /// <p>该规格的预估QPS</p>
         /// </summary>
-        [JsonProperty("QPS")]
+        [Newtonsoft.Json.JsonProperty("QPS")]
         public ulong? QPS{ get; set; }
 
 

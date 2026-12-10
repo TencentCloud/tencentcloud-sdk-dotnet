@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppIssueDeviceControlRequest : AbstractModel
+    public class AppIssueDeviceControlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问Token
         /// </summary>
-        [JsonProperty("AccessToken")]
+        [Newtonsoft.Json.JsonProperty("AccessToken")]
         public string AccessToken{ get; set; }
 
         /// <summary>
         /// 产品Id
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 控制数据（json）
         /// </summary>
-        [JsonProperty("ControlData")]
+        [Newtonsoft.Json.JsonProperty("ControlData")]
         public string ControlData{ get; set; }
 
         /// <summary>
         /// 是否发送metadata字段
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public bool? Metadata{ get; set; }
 
 

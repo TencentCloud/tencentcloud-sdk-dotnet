@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClassicalHealth : AbstractModel
+    public class ClassicalHealth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 后端服务的内网 IP
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// 后端服务的端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 负载均衡的监听端口
         /// </summary>
-        [JsonProperty("ListenerPort")]
+        [Newtonsoft.Json.JsonProperty("ListenerPort")]
         public long? ListenerPort{ get; set; }
 
         /// <summary>
         /// 转发协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 健康检查结果，1 表示健康，0 表示不健康
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public long? HealthStatus{ get; set; }
 
 

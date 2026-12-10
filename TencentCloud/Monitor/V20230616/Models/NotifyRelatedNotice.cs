@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotifyRelatedNotice : AbstractModel
+    public class NotifyRelatedNotice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通知模板ID
         /// </summary>
-        [JsonProperty("NoticeId")]
+        [Newtonsoft.Json.JsonProperty("NoticeId")]
         public string NoticeId{ get; set; }
 
         /// <summary>
         /// 通知模板的名称
         /// </summary>
-        [JsonProperty("NoticeName")]
+        [Newtonsoft.Json.JsonProperty("NoticeName")]
         public string NoticeName{ get; set; }
 
 

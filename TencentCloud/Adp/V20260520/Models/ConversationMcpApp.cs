@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationMcpApp : AbstractModel
+    public class ConversationMcpApp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>能力边界：一次请求只能读该 plugin 的资源</p>
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// <p>ui:// 资源，前端据此调 ReadMCPResource 拉 HTML</p>
         /// </summary>
-        [JsonProperty("ResourceUri")]
+        [Newtonsoft.Json.JsonProperty("ResourceUri")]
         public string ResourceUri{ get; set; }
 
         /// <summary>
         /// <p>agent-exec 侧 thread</p>
         /// </summary>
-        [JsonProperty("ThreadId")]
+        [Newtonsoft.Json.JsonProperty("ThreadId")]
         public string ThreadId{ get; set; }
 
         /// <summary>
         /// <p>JSON：完整 CallToolResult 原文，供历史会话重建时重放</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ToolResult")]
+        [Newtonsoft.Json.JsonProperty("ToolResult")]
         public string ToolResult{ get; set; }
 
 

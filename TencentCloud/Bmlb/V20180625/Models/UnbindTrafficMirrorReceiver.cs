@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindTrafficMirrorReceiver : AbstractModel
+    public class UnbindTrafficMirrorReceiver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待解绑的主机端口，可选值1~65535。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 待解绑的主机实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

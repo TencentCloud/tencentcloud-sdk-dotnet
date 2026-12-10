@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoicePrintInfo : AbstractModel
+    public class VoicePrintInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 声纹ID
         /// </summary>
-        [JsonProperty("VoicePrintId")]
+        [Newtonsoft.Json.JsonProperty("VoicePrintId")]
         public string VoicePrintId{ get; set; }
 
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 和声纹绑定的MetaInfo
         /// </summary>
-        [JsonProperty("VoicePrintMetaInfo")]
+        [Newtonsoft.Json.JsonProperty("VoicePrintMetaInfo")]
         public string VoicePrintMetaInfo{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 音频格式,当前只有0(代表wav)
         /// </summary>
-        [JsonProperty("AudioFormat")]
+        [Newtonsoft.Json.JsonProperty("AudioFormat")]
         public ulong? AudioFormat{ get; set; }
 
         /// <summary>
         /// 音频名称
         /// </summary>
-        [JsonProperty("AudioName")]
+        [Newtonsoft.Json.JsonProperty("AudioName")]
         public string AudioName{ get; set; }
 
         /// <summary>
         /// 请求毫秒时间戳
         /// </summary>
-        [JsonProperty("ReqTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ReqTimestamp")]
         public ulong? ReqTimestamp{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDrillPairAttributeRequest : AbstractModel
+    public class ModifyDrillPairAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要修改属性的容灾演练对id
         /// </summary>
-        [JsonProperty("DrillPairId")]
+        [Newtonsoft.Json.JsonProperty("DrillPairId")]
         public string DrillPairId{ get; set; }
 
         /// <summary>
         /// 修改容灾演练对名称（长度最大支持 64 个字符）
         /// </summary>
-        [JsonProperty("DrillPairName")]
+        [Newtonsoft.Json.JsonProperty("DrillPairName")]
         public string DrillPairName{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectionInfo : AbstractModel
+    public class ProtectionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>防护实例 ID。</p>
         /// </summary>
-        [JsonProperty("ProtectionId")]
+        [Newtonsoft.Json.JsonProperty("ProtectionId")]
         public string ProtectionId{ get; set; }
 
         /// <summary>
         /// <p>防护实例名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>防护实例的防护级别。</p><p>枚举值：</p><ul><li>advanced： 增强防护；</li><li>ultimate： 卓越防护。</li></ul>
         /// </summary>
-        [JsonProperty("ProtectionLevel")]
+        [Newtonsoft.Json.JsonProperty("ProtectionLevel")]
         public string ProtectionLevel{ get; set; }
 
         /// <summary>
         /// <p>防护实例状态。</p><p>枚举值：</p><ul><li>protecting： 防护中；</li><li>processing： 变更中；</li><li>disabling： 停用中；</li><li>disabled： 已停用。</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>资源标签列表。</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>防护实例中的防护资源数量。</p>
         /// </summary>
-        [JsonProperty("ResourceCount")]
+        [Newtonsoft.Json.JsonProperty("ResourceCount")]
         public long? ResourceCount{ get; set; }
 
 

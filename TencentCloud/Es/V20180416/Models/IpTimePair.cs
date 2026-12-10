@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpTimePair : AbstractModel
+    public class IpTimePair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP地址
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 时间戳，毫秒
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// 集群节点IP
         /// </summary>
-        [JsonProperty("NodeIp")]
+        [Newtonsoft.Json.JsonProperty("NodeIp")]
         public string NodeIp{ get; set; }
 
 

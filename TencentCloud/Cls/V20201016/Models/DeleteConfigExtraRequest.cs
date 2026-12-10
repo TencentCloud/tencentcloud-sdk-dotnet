@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteConfigExtraRequest : AbstractModel
+    public class DeleteConfigExtraRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 特殊采集规则扩展配置ID
         /// - 通过[获取特殊采集配置](https://cloud.tencent.com/document/api/614/71164)特殊采集规则扩展配置ID。
         /// </summary>
-        [JsonProperty("ConfigExtraId")]
+        [Newtonsoft.Json.JsonProperty("ConfigExtraId")]
         public string ConfigExtraId{ get; set; }
 
 

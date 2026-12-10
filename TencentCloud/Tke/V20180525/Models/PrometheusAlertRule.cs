@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusAlertRule : AbstractModel
+    public class PrometheusAlertRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// prometheus语句
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
         /// 额外标签
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// 告警发送模板
         /// </summary>
-        [JsonProperty("Template")]
+        [Newtonsoft.Json.JsonProperty("Template")]
         public string Template{ get; set; }
 
         /// <summary>
         /// 持续时间
         /// </summary>
-        [JsonProperty("For")]
+        [Newtonsoft.Json.JsonProperty("For")]
         public string For{ get; set; }
 
         /// <summary>
         /// 该条规则的描述信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// 参考prometheus rule中的annotations
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Annotations")]
+        [Newtonsoft.Json.JsonProperty("Annotations")]
         public Label[] Annotations{ get; set; }
 
         /// <summary>
         /// 告警规则状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleState")]
+        [Newtonsoft.Json.JsonProperty("RuleState")]
         public long? RuleState{ get; set; }
 
 

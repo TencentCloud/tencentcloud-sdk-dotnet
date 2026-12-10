@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserSignatureClassRequest : AbstractModel
+    public class ModifyUserSignatureClassRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 规则类型ID
         /// </summary>
-        [JsonProperty("TypeID")]
+        [Newtonsoft.Json.JsonProperty("TypeID")]
         public string TypeID{ get; set; }
 
         /// <summary>
         /// 规则类型状态，0:关闭，1:开启
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

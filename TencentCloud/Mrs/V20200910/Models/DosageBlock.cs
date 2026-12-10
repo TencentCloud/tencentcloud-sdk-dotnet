@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DosageBlock : AbstractModel
+    public class DosageBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 单次计量
         /// </summary>
-        [JsonProperty("SingleMeasurement")]
+        [Newtonsoft.Json.JsonProperty("SingleMeasurement")]
         public string SingleMeasurement{ get; set; }
 
         /// <summary>
         /// 频次
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public string Frequency{ get; set; }
 
         /// <summary>
         /// 给药途径
         /// </summary>
-        [JsonProperty("DrugDeliveryRoute")]
+        [Newtonsoft.Json.JsonProperty("DrugDeliveryRoute")]
         public string DrugDeliveryRoute{ get; set; }
 
 

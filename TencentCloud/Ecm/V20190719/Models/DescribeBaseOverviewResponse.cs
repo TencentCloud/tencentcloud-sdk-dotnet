@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaseOverviewResponse : AbstractModel
+    public class DescribeBaseOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块数量，单位：个
         /// </summary>
-        [JsonProperty("ModuleNum")]
+        [Newtonsoft.Json.JsonProperty("ModuleNum")]
         public long? ModuleNum{ get; set; }
 
         /// <summary>
         /// 节点数量，单位：个
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public long? NodeNum{ get; set; }
 
         /// <summary>
         /// cpu核数，单位：个
         /// </summary>
-        [JsonProperty("VcpuNum")]
+        [Newtonsoft.Json.JsonProperty("VcpuNum")]
         public long? VcpuNum{ get; set; }
 
         /// <summary>
         /// 内存大小，单位：G
         /// </summary>
-        [JsonProperty("MemoryNum")]
+        [Newtonsoft.Json.JsonProperty("MemoryNum")]
         public long? MemoryNum{ get; set; }
 
         /// <summary>
         /// 硬盘大小，单位：G
         /// </summary>
-        [JsonProperty("StorageNum")]
+        [Newtonsoft.Json.JsonProperty("StorageNum")]
         public long? StorageNum{ get; set; }
 
         /// <summary>
         /// 昨日网络峰值,单位：M
         /// </summary>
-        [JsonProperty("NetworkNum")]
+        [Newtonsoft.Json.JsonProperty("NetworkNum")]
         public long? NetworkNum{ get; set; }
 
         /// <summary>
         /// 实例数量，单位：台
         /// </summary>
-        [JsonProperty("InstanceNum")]
+        [Newtonsoft.Json.JsonProperty("InstanceNum")]
         public long? InstanceNum{ get; set; }
 
         /// <summary>
         /// 运行中数量，单位：台
         /// </summary>
-        [JsonProperty("RunningNum")]
+        [Newtonsoft.Json.JsonProperty("RunningNum")]
         public long? RunningNum{ get; set; }
 
         /// <summary>
         /// 安全隔离数量，单位：台
         /// </summary>
-        [JsonProperty("IsolationNum")]
+        [Newtonsoft.Json.JsonProperty("IsolationNum")]
         public long? IsolationNum{ get; set; }
 
         /// <summary>
         /// 过期实例数量，单位：台
         /// </summary>
-        [JsonProperty("ExpiredNum")]
+        [Newtonsoft.Json.JsonProperty("ExpiredNum")]
         public long? ExpiredNum{ get; set; }
 
         /// <summary>
         /// 即将过期实例数量，单位：台
         /// </summary>
-        [JsonProperty("WillExpireNum")]
+        [Newtonsoft.Json.JsonProperty("WillExpireNum")]
         public long? WillExpireNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

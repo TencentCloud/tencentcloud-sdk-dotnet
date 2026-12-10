@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalService : AbstractModel
+    public class ExternalService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共用组件类型，EMR/CUSTOM
         /// </summary>
-        [JsonProperty("ShareType")]
+        [Newtonsoft.Json.JsonProperty("ShareType")]
         public string ShareType{ get; set; }
 
         /// <summary>
         /// 共用组件名
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// 共用组件集群
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 自定义参数集合
         /// </summary>
-        [JsonProperty("CustomServiceDefineList")]
+        [Newtonsoft.Json.JsonProperty("CustomServiceDefineList")]
         public CustomServiceDefine[] CustomServiceDefineList{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cloudapp.V20220530.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyLicenseResponse : AbstractModel
+    public class VerifyLicenseResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 软件的详细授权信息。
         /// </summary>
-        [JsonProperty("License")]
+        [Newtonsoft.Json.JsonProperty("License")]
         public License License{ get; set; }
 
         /// <summary>
         /// 当前请求服务端的时间戳，格式为RFC3339
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// 对License字段对应的json数据的签名
         /// </summary>
-        [JsonProperty("Signature")]
+        [Newtonsoft.Json.JsonProperty("Signature")]
         public string Signature{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VODInputInfo : AbstractModel
+    public class VODInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>媒体处理对象文件所在的 <em>Bucket ID</em></p>
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// <p>媒体处理对象文件所在的 Bucket 所属园区</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>媒体处理对象文件的输入路径</p>
         /// </summary>
-        [JsonProperty("Object")]
+        [Newtonsoft.Json.JsonProperty("Object")]
         public string Object{ get; set; }
 
         /// <summary>
         /// <p>点播应用Id。</p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>是否使用VOD标准版。<br>注意：不填表示使用VOD专业版。</p><p>枚举值：</p><ul><li>0： 使用VOD专业版</li><li>1： 使用VOD标准版，可使用FileId发起任务</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("VodBasic")]
+        [Newtonsoft.Json.JsonProperty("VodBasic")]
         public long? VodBasic{ get; set; }
 
         /// <summary>
         /// <p>VOD标准版FileId</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
 

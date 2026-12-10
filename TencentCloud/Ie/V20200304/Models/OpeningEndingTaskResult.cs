@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpeningEndingTaskResult : AbstractModel
+    public class OpeningEndingTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 编辑任务状态。 
         /// 1：执行中；2：成功；3：失败。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 编辑任务失败错误码。 
         /// 0：成功；其他值：失败。
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// 编辑任务失败错误描述。
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// 片头片尾识别结果项。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public OpeningEndingTaskResultItem Item{ get; set; }
 
 

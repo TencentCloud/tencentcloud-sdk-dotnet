@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Seal : AbstractModel
+    public class Seal : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 电子印章ID
         /// </summary>
-        [JsonProperty("SealId")]
+        [Newtonsoft.Json.JsonProperty("SealId")]
         public string SealId{ get; set; }
 
         /// <summary>
         /// 电子印章名称
         /// </summary>
-        [JsonProperty("SealName")]
+        [Newtonsoft.Json.JsonProperty("SealName")]
         public string SealName{ get; set; }
 
         /// <summary>
         /// 电子印章类型
         /// </summary>
-        [JsonProperty("SealType")]
+        [Newtonsoft.Json.JsonProperty("SealType")]
         public string SealType{ get; set; }
 
         /// <summary>
@@ -47,37 +45,37 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// CREATE - 通过图片上传
         /// GENERATE - 通过文字生成
         /// </summary>
-        [JsonProperty("SealSource")]
+        [Newtonsoft.Json.JsonProperty("SealSource")]
         public string SealSource{ get; set; }
 
         /// <summary>
         /// 电子印章创建者
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public Caller Creator{ get; set; }
 
         /// <summary>
         /// 电子印章创建时间戳
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public long? CreatedOn{ get; set; }
 
         /// <summary>
         /// 电子印章所有人
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 电子印章URL
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public FileUrl FileUrl{ get; set; }
 
         /// <summary>
         /// 是否为默认印章，false-非默认，true-默认
         /// </summary>
-        [JsonProperty("DefaultSeal")]
+        [Newtonsoft.Json.JsonProperty("DefaultSeal")]
         public bool? DefaultSeal{ get; set; }
 
 

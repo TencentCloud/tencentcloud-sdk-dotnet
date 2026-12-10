@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmBackupSettingResponse : AbstractModel
+    public class DescribeDspmBackupSettingResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份日志保留时长</p>
         /// </summary>
-        [JsonProperty("BackupLogSaveTime")]
+        [Newtonsoft.Json.JsonProperty("BackupLogSaveTime")]
         public long? BackupLogSaveTime{ get; set; }
 
         /// <summary>
         /// <p>恢复日志保留时长</p>
         /// </summary>
-        [JsonProperty("RestoreLogSaveTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreLogSaveTime")]
         public long? RestoreLogSaveTime{ get; set; }
 
         /// <summary>
         /// <p>日志最大生命周期限制</p>
         /// </summary>
-        [JsonProperty("LogMaxSaveTime")]
+        [Newtonsoft.Json.JsonProperty("LogMaxSaveTime")]
         public long? LogMaxSaveTime{ get; set; }
 
         /// <summary>
         /// <p>在线日志最大天数限制</p>
         /// </summary>
-        [JsonProperty("OnlineLogMaxSaveTime")]
+        [Newtonsoft.Json.JsonProperty("OnlineLogMaxSaveTime")]
         public long? OnlineLogMaxSaveTime{ get; set; }
 
         /// <summary>
         /// <p>最大在线日志条数，单位是：个</p>
         /// </summary>
-        [JsonProperty("MaxOnlineLogCount")]
+        [Newtonsoft.Json.JsonProperty("MaxOnlineLogCount")]
         public long? MaxOnlineLogCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

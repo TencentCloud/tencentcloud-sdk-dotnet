@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorFloatMetricSeriesData : AbstractModel
+    public class MonitorFloatMetricSeriesData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监控指标。
         /// </summary>
-        [JsonProperty("Series")]
+        [Newtonsoft.Json.JsonProperty("Series")]
         public MonitorFloatMetric[] Series{ get; set; }
 
         /// <summary>
         /// 监控指标对应的时间戳。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long?[] Timestamp{ get; set; }
 
 

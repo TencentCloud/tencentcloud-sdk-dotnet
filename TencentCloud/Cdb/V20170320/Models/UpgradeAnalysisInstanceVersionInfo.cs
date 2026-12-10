@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeAnalysisInstanceVersionInfo : AbstractModel
+    public class UpgradeAnalysisInstanceVersionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>版本升级灰度ip</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>版本升级灰度port</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// <p>升级之后版本</p>
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
         /// <p>实例升级灰度事件</p><p>单位：天</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
 

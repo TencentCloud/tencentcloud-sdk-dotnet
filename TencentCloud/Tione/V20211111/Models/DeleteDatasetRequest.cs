@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDatasetRequest : AbstractModel
+    public class DeleteDatasetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据集id</p>
         /// </summary>
-        [JsonProperty("DatasetId")]
+        [Newtonsoft.Json.JsonProperty("DatasetId")]
         public string DatasetId{ get; set; }
 
         /// <summary>
         /// <p>是否删除cos标签文件</p>
         /// </summary>
-        [JsonProperty("DeleteLabelEnable")]
+        [Newtonsoft.Json.JsonProperty("DeleteLabelEnable")]
         public bool? DeleteLabelEnable{ get; set; }
 
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
 

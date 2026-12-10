@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartInstanceRequest : AbstractModel
+    public class RestartInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例名称，例如“cdwpg-xxxx"
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 需要重启的节点类型么，gtm/cn/dn/fn
         /// </summary>
-        [JsonProperty("NodeTypes")]
+        [Newtonsoft.Json.JsonProperty("NodeTypes")]
         public string[] NodeTypes{ get; set; }
 
         /// <summary>
         /// 需要重启的节点编号，指定重启节点
         /// </summary>
-        [JsonProperty("NodeIds")]
+        [Newtonsoft.Json.JsonProperty("NodeIds")]
         public string[] NodeIds{ get; set; }
 
 

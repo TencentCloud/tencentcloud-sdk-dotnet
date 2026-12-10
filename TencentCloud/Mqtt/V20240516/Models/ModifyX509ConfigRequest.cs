@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyX509ConfigRequest : AbstractModel
+    public class ModifyX509ConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>证书验证模式</p><p>枚举值：</p><ul><li>TLS： 单向认证</li><li>mTLS： 双向认证</li><li>BYOC： 一机一证</li></ul>
         /// </summary>
-        [JsonProperty("X509Mode")]
+        [Newtonsoft.Json.JsonProperty("X509Mode")]
         public string X509Mode{ get; set; }
 
         /// <summary>
         /// <p>证书注册方式</p><p>枚举值：</p><ul><li>JITP： 自动注册</li><li>API： 手工注册</li></ul>
         /// </summary>
-        [JsonProperty("DeviceCertificateProvisionType")]
+        [Newtonsoft.Json.JsonProperty("DeviceCertificateProvisionType")]
         public string DeviceCertificateProvisionType{ get; set; }
 
         /// <summary>
         /// <p>证书自动后激活状态</p><p>枚举值：</p><ul><li>true： 自动激活</li><li>false： 不激活</li></ul>
         /// </summary>
-        [JsonProperty("AutomaticActivation")]
+        [Newtonsoft.Json.JsonProperty("AutomaticActivation")]
         public bool? AutomaticActivation{ get; set; }
 
 

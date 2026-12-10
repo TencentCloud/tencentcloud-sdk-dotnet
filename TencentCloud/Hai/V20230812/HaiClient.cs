@@ -18,25 +18,22 @@
 namespace TencentCloud.Hai.V20230812
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Hai.V20230812.Models;
 
-   public class HaiClient : AbstractClient{
+   public class HaiClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "hai.tencentcloudapi.com";
        private const string version = "2023-08-12";
-       private const string sdkVersion = "SDK_NET_3.0.1536";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public HaiClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public HaiClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Hai.V20230812
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public HaiClient(Credential credential, string region, ClientProfile profile)
+        public HaiClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -411,6 +408,27 @@ namespace TencentCloud.Hai.V20230812
         }
 
         /// <summary>
+        /// 销毁包年包月推理服务-退款询价。POSTPAID服务不支持询价，返回UnsupportedOperation.NotSupportInquirePrice；PREPAID已隔离/欠费服务退款为0。
+        /// </summary>
+        /// <param name="req"><see cref="InquirePriceDeleteServiceRequest"/></param>
+        /// <returns><see cref="InquirePriceDeleteServiceResponse"/></returns>
+        public Task<InquirePriceDeleteServiceResponse> InquirePriceDeleteService(InquirePriceDeleteServiceRequest req)
+        {
+            return InternalRequestAsync<InquirePriceDeleteServiceResponse>(req, "InquirePriceDeleteService");
+        }
+
+        /// <summary>
+        /// 销毁包年包月推理服务-退款询价。POSTPAID服务不支持询价，返回UnsupportedOperation.NotSupportInquirePrice；PREPAID已隔离/欠费服务退款为0。
+        /// </summary>
+        /// <param name="req"><see cref="InquirePriceDeleteServiceRequest"/></param>
+        /// <returns><see cref="InquirePriceDeleteServiceResponse"/></returns>
+        public InquirePriceDeleteServiceResponse InquirePriceDeleteServiceSync(InquirePriceDeleteServiceRequest req)
+        {
+            return InternalRequestAsync<InquirePriceDeleteServiceResponse>(req, "InquirePriceDeleteService")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 本接口 (InquirePriceRunInstances) 用于实例询价。
         /// </summary>
         /// <param name="req"><see cref="InquirePriceRunInstancesRequest"/></param>
@@ -449,6 +467,27 @@ namespace TencentCloud.Hai.V20230812
         public InquirePriceUpdateServiceConfigsResponse InquirePriceUpdateServiceConfigsSync(InquirePriceUpdateServiceConfigsRequest req)
         {
             return InternalRequestAsync<InquirePriceUpdateServiceConfigsResponse>(req, "InquirePriceUpdateServiceConfigs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 续费包年包月推理服务(PREPAID 专用)。POSTPAID 服务调用返回 PostpaidByHourNotSupportRenew。
+        /// </summary>
+        /// <param name="req"><see cref="RenewInferServiceRequest"/></param>
+        /// <returns><see cref="RenewInferServiceResponse"/></returns>
+        public Task<RenewInferServiceResponse> RenewInferService(RenewInferServiceRequest req)
+        {
+            return InternalRequestAsync<RenewInferServiceResponse>(req, "RenewInferService");
+        }
+
+        /// <summary>
+        /// 续费包年包月推理服务(PREPAID 专用)。POSTPAID 服务调用返回 PostpaidByHourNotSupportRenew。
+        /// </summary>
+        /// <param name="req"><see cref="RenewInferServiceRequest"/></param>
+        /// <returns><see cref="RenewInferServiceResponse"/></returns>
+        public RenewInferServiceResponse RenewInferServiceSync(RenewInferServiceRequest req)
+        {
+            return InternalRequestAsync<RenewInferServiceResponse>(req, "RenewInferService")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

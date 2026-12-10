@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleOutClusterMasterRequest : AbstractModel
+    public class ScaleOutClusterMasterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 新建节点参数
         /// </summary>
-        [JsonProperty("RunInstancesForNode")]
+        [Newtonsoft.Json.JsonProperty("RunInstancesForNode")]
         public RunInstancesForNode[] RunInstancesForNode{ get; set; }
 
         /// <summary>
         /// 添加已有节点相关参数
         /// </summary>
-        [JsonProperty("ExistedInstancesForNode")]
+        [Newtonsoft.Json.JsonProperty("ExistedInstancesForNode")]
         public ExistedInstancesForNode[] ExistedInstancesForNode{ get; set; }
 
         /// <summary>
         /// 实例高级设置
         /// </summary>
-        [JsonProperty("InstanceAdvancedSettings")]
+        [Newtonsoft.Json.JsonProperty("InstanceAdvancedSettings")]
         public InstanceAdvancedSettings InstanceAdvancedSettings{ get; set; }
 
         /// <summary>
         /// 集群master组件自定义参数
         /// </summary>
-        [JsonProperty("ExtraArgs")]
+        [Newtonsoft.Json.JsonProperty("ExtraArgs")]
         public ClusterExtraArgs ExtraArgs{ get; set; }
 
 

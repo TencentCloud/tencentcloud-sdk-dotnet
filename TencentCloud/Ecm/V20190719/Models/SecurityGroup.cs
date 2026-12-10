@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroup : AbstractModel
+    public class SecurityGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全组实例ID，例如：esg-ohuuioma。
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// 安全组名称，可任意命名，但不得超过60个字符。
         /// </summary>
-        [JsonProperty("SecurityGroupName")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupName")]
         public string SecurityGroupName{ get; set; }
 
         /// <summary>
         /// 安全组备注，最多100个字符。
         /// </summary>
-        [JsonProperty("SecurityGroupDesc")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupDesc")]
         public string SecurityGroupDesc{ get; set; }
 
         /// <summary>
         /// 是否是默认安全组，默认安全组不支持删除。
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// 安全组创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 标签键值对。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

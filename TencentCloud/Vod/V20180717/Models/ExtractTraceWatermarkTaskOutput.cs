@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractTraceWatermarkTaskOutput : AbstractModel
+    public class ExtractTraceWatermarkTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 播放者的 ID，以十六进制表示，共6位。
         /// </summary>
-        [JsonProperty("Uv")]
+        [Newtonsoft.Json.JsonProperty("Uv")]
         public string Uv{ get; set; }
 
         /// <summary>
         /// 该字段已废弃。
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         [System.Obsolete]
         public string Uid{ get; set; }
 

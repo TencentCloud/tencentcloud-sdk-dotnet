@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EtcdSecuritySettings : AbstractModel
+    public class EtcdSecuritySettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用https
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Https")]
+        [Newtonsoft.Json.JsonProperty("Https")]
         public bool? Https{ get; set; }
 
         /// <summary>
         /// 启用客户端证书认证
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientCertAuth")]
+        [Newtonsoft.Json.JsonProperty("ClientCertAuth")]
         public bool? ClientCertAuth{ get; set; }
 
 

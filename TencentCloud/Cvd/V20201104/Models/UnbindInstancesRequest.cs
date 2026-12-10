@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindInstancesRequest : AbstractModel
+    public class UnbindInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例所在地域
         /// </summary>
-        [JsonProperty("InstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
         public string InstanceRegion{ get; set; }
 
         /// <summary>
         /// 解除绑定关系列表
         /// </summary>
-        [JsonProperty("BindInfos")]
+        [Newtonsoft.Json.JsonProperty("BindInfos")]
         public BindInfo[] BindInfos{ get; set; }
 
 

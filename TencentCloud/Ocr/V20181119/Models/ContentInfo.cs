@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContentInfo : AbstractModel
+    public class ContentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 结果置信度
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 0 字段正常
         /// 1 字段不完整
         /// </summary>
-        [JsonProperty("IsInComplete")]
+        [Newtonsoft.Json.JsonProperty("IsInComplete")]
         public long? IsInComplete{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 0 字段正常
         /// 1 字段有反光
         /// </summary>
-        [JsonProperty("IsReflect")]
+        [Newtonsoft.Json.JsonProperty("IsReflect")]
         public long? IsReflect{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 0 字段正常
         /// 1 字段不完整
         /// </summary>
-        [JsonProperty("IsKeyInComplete")]
+        [Newtonsoft.Json.JsonProperty("IsKeyInComplete")]
         public long? IsKeyInComplete{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 0 字段正常
         /// 1 字段有反光
         /// </summary>
-        [JsonProperty("IsKeyReflect")]
+        [Newtonsoft.Json.JsonProperty("IsKeyReflect")]
         public long? IsKeyReflect{ get; set; }
 
 

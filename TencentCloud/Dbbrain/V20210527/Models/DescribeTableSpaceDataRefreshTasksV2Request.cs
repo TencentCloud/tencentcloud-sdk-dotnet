@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTableSpaceDataRefreshTasksV2Request : AbstractModel
+    public class DescribeTableSpaceDataRefreshTasksV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务产品类型，mysql, cynosdb, dcdb, mariadb, postgres, mongodb, tdstore, sqlserver</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>集群 ID（dcdb 产品场景使用，与 InstanceId 二选一）。</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>实例 ID，可选；为空时按用户维度查询。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>AsyncRequestIds（字段详细说明待补充）</p>
         /// </summary>
-        [JsonProperty("AsyncRequestIds")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestIds")]
         public long?[] AsyncRequestIds{ get; set; }
 
         /// <summary>
         /// <p>TaskStatuses（字段详细说明待补充）</p>
         /// </summary>
-        [JsonProperty("TaskStatuses")]
+        [Newtonsoft.Json.JsonProperty("TaskStatuses")]
         public string[] TaskStatuses{ get; set; }
 
         /// <summary>
         /// <p>任务创建时间起始（含），格式 yyyy-MM-dd HH:mm:ss。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>任务创建时间结束（含），格式 yyyy-MM-dd HH:mm:ss。</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>默认 CreateTime。</p>
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// <p>默认 DESC。</p>
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// <p>查询开始位置（偏移量），默认 0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>列表查询数量，默认 10。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

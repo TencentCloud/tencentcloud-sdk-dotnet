@@ -17,48 +17,52 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDocSummaryListRequest : AbstractModel
+    public class DescribeDocSummaryListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>所属知识库 ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
-        /// <p>过滤条件（多个 Filter 之间为 AND 关系，同一 Filter 的多个 Values 为 OR 关系）：Status-文档状态,枚举值,精确匹配; CategoryId-分类ID,精确匹配; SourceType-文档来源类型,枚举值,精确匹配; EffectiveDomain-生效作用域,精确匹配; CreateTime-创建时间,Unix秒,BETWEEN 传 [起始秒,结束秒]; UpdateTime-更新时间,Unix秒,BETWEEN 传 [起始秒,结束秒]</p>
+        /// <p>过滤条件（多个 Filter 之间为 AND 关系，同一 Filter 的多个 Values 为 OR 关系）：Status-文档状态,枚举值,精确匹配; CategoryId-分类ID,精确匹配; SourceType-文档来源类型,枚举值,精确匹配; EffectiveDomain-生效作用域,精确匹配; IsCreatedQa-是否创建过问答,布尔值,true或false; CreateTime-创建时间,Unix秒,BETWEEN 传 [起始秒,结束秒]; UpdateTime-更新时间,Unix秒,BETWEEN 传 [起始秒,结束秒]</p>
         /// </summary>
-        [JsonProperty("FilterList")]
+        [Newtonsoft.Json.JsonProperty("FilterList")]
         public Filter[] FilterList{ get; set; }
 
         /// <summary>
         /// <p>分页页码，从 0 开始</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页数量，默认 10，最大 100</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// <p>查询条件（关键词 + 查询范围）</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public DocQuery Query{ get; set; }
 
         /// <summary>
         /// <p>开关配置</p>
         /// </summary>
-        [JsonProperty("SummaryListSwitch")]
+        [Newtonsoft.Json.JsonProperty("SummaryListSwitch")]
         public SummaryListSwitch SummaryListSwitch{ get; set; }
+
+        /// <summary>
+        /// <p>空间ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
+        public string SpaceId{ get; set; }
 
 
         /// <summary>
@@ -72,6 +76,7 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamSimple(map, prefix + "PageSize", this.PageSize);
             this.SetParamObj(map, prefix + "Query.", this.Query);
             this.SetParamObj(map, prefix + "SummaryListSwitch.", this.SummaryListSwitch);
+            this.SetParamSimple(map, prefix + "SpaceId", this.SpaceId);
         }
     }
 }

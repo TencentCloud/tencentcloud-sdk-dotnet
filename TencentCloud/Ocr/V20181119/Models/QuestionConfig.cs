@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuestionConfig : AbstractModel
+    public class QuestionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否输出每道题的知识点。默认为 false。
         /// </summary>
-        [JsonProperty("KnowledgePoints")]
+        [Newtonsoft.Json.JsonProperty("KnowledgePoints")]
         public bool? KnowledgePoints{ get; set; }
 
         /// <summary>
         /// 是否输出每道题的正确答案。默认为 false。
         /// </summary>
-        [JsonProperty("TrueAnswer")]
+        [Newtonsoft.Json.JsonProperty("TrueAnswer")]
         public bool? TrueAnswer{ get; set; }
 
         /// <summary>
         /// 是否启用步骤级批改。默认为 false。
         /// </summary>
-        [JsonProperty("StepCorrection")]
+        [Newtonsoft.Json.JsonProperty("StepCorrection")]
         public bool? StepCorrection{ get; set; }
 
         /// <summary>
         /// 是否输出子题题干与子题插图坐标。默认为 false。
         /// </summary>
-        [JsonProperty("OutputSubQuestionsAndCoords")]
+        [Newtonsoft.Json.JsonProperty("OutputSubQuestionsAndCoords")]
         public bool? OutputSubQuestionsAndCoords{ get; set; }
 
         /// <summary>
         /// 是否关闭答案解析输出。默认为 false。
         /// </summary>
-        [JsonProperty("DisableAnswerAnalysis")]
+        [Newtonsoft.Json.JsonProperty("DisableAnswerAnalysis")]
         public bool? DisableAnswerAnalysis{ get; set; }
 
         /// <summary>
         /// 是否启用坐标精调。默认为 false。
         /// </summary>
-        [JsonProperty("UseCoordAssist")]
+        [Newtonsoft.Json.JsonProperty("UseCoordAssist")]
         public bool? UseCoordAssist{ get; set; }
 
 

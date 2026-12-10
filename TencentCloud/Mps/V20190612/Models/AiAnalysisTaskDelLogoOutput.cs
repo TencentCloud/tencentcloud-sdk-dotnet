@@ -17,86 +17,84 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskDelLogoOutput : AbstractModel
+    public class AiAnalysisTaskDelLogoOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>擦除后文件的路径。</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>擦除后文件的存储位置。</p>
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
         /// <p>基于画面提取的字幕文件路径。</p>
         /// </summary>
-        [JsonProperty("OriginSubtitlePath")]
+        [Newtonsoft.Json.JsonProperty("OriginSubtitlePath")]
         public string OriginSubtitlePath{ get; set; }
 
         /// <summary>
         /// <p>基于画面提取的字幕翻译文件路径。</p>
         /// </summary>
-        [JsonProperty("TranslateSubtitlePath")]
+        [Newtonsoft.Json.JsonProperty("TranslateSubtitlePath")]
         public string TranslateSubtitlePath{ get; set; }
 
         /// <summary>
         /// <p>擦除的字幕位置。<strong>注意</strong>：仅对字幕提取且开启返回字幕位置时有效。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubtitlePos")]
+        [Newtonsoft.Json.JsonProperty("SubtitlePos")]
         public SubtitlePosition SubtitlePos{ get; set; }
 
         /// <summary>
         /// <p>音色克隆后的视频文件地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VoiceClonedVideo")]
+        [Newtonsoft.Json.JsonProperty("VoiceClonedVideo")]
         public string VoiceClonedVideo{ get; set; }
 
         /// <summary>
         /// <p>音色克隆的标注文件地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VoiceClonedMarkFile")]
+        [Newtonsoft.Json.JsonProperty("VoiceClonedMarkFile")]
         public string VoiceClonedMarkFile{ get; set; }
 
         /// <summary>
         /// <p>仅做擦除的视频结果路径</p>
         /// </summary>
-        [JsonProperty("ErasedVideoPath")]
+        [Newtonsoft.Json.JsonProperty("ErasedVideoPath")]
         public string ErasedVideoPath{ get; set; }
 
         /// <summary>
         /// <p>音色克隆编辑信息</p><p>用于音色克隆二次修改的编辑信息</p>
         /// </summary>
-        [JsonProperty("DubbingEditInfoUrl")]
+        [Newtonsoft.Json.JsonProperty("DubbingEditInfoUrl")]
         public string DubbingEditInfoUrl{ get; set; }
 
         /// <summary>
         /// <p>擦除后文件的FileId。</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>基于画面提取的字幕文件FileId。</p>
         /// </summary>
-        [JsonProperty("OriginSubtitleFileId")]
+        [Newtonsoft.Json.JsonProperty("OriginSubtitleFileId")]
         public string OriginSubtitleFileId{ get; set; }
 
         /// <summary>
         /// <p>基于画面提取的字幕翻译文件FileId    。</p>
         /// </summary>
-        [JsonProperty("TranslateSubtitleFileId")]
+        [Newtonsoft.Json.JsonProperty("TranslateSubtitleFileId")]
         public string TranslateSubtitleFileId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SegmentDeliverInfo : AbstractModel
+    public class SegmentDeliverInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 默认内容源地址。
         /// </summary>
-        [JsonProperty("DefaultSegmentUrl")]
+        [Newtonsoft.Json.JsonProperty("DefaultSegmentUrl")]
         public string DefaultSegmentUrl{ get; set; }
 
         /// <summary>
         /// 自定义服务器地址。
         /// </summary>
-        [JsonProperty("NameServers")]
+        [Newtonsoft.Json.JsonProperty("NameServers")]
         public NameServer[] NameServers{ get; set; }
 
 

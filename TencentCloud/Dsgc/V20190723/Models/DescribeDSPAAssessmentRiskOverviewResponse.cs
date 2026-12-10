@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPAAssessmentRiskOverviewResponse : AbstractModel
+    public class DescribeDSPAAssessmentRiskOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 高危风险数
         /// </summary>
-        [JsonProperty("HighRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HighRiskCount")]
         public ulong? HighRiskCount{ get; set; }
 
         /// <summary>
         /// 周同比
         /// </summary>
-        [JsonProperty("HighRiskWeekRatio")]
+        [Newtonsoft.Json.JsonProperty("HighRiskWeekRatio")]
         public float? HighRiskWeekRatio{ get; set; }
 
         /// <summary>
         /// 高危风险数日环比
         /// </summary>
-        [JsonProperty("HighRiskDayRatio")]
+        [Newtonsoft.Json.JsonProperty("HighRiskDayRatio")]
         public float? HighRiskDayRatio{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

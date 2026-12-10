@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerTaskVersionDetail : AbstractModel
+    public class TriggerTaskVersionDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 版本号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionNum")]
+        [Newtonsoft.Json.JsonProperty("VersionNum")]
         public string VersionNum{ get; set; }
 
         /// <summary>
         /// 版本创建人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// 保存版本Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// 版本描述信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionRemark")]
+        [Newtonsoft.Json.JsonProperty("VersionRemark")]
         public string VersionRemark{ get; set; }
 
         /// <summary>
         /// 审批状态（只有提交版本有）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveStatus")]
+        [Newtonsoft.Json.JsonProperty("ApproveStatus")]
         public string ApproveStatus{ get; set; }
 
         /// <summary>
         /// 生产状态（只有提交版本有）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveTime")]
+        [Newtonsoft.Json.JsonProperty("ApproveTime")]
         public string ApproveTime{ get; set; }
 
         /// <summary>
         /// 审批人Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveUserUin")]
+        [Newtonsoft.Json.JsonProperty("ApproveUserUin")]
         public string ApproveUserUin{ get; set; }
 
         /// <summary>
         /// 版本的任务详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Task")]
+        [Newtonsoft.Json.JsonProperty("Task")]
         public TriggerTask Task{ get; set; }
 
 

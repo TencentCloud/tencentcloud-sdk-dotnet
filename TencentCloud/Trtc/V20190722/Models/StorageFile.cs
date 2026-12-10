@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageFile : AbstractModel
+    public class StorageFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录制文件对应的UserId，如果是混流的话的这里返回的是空串。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 录制索引文件名。
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
@@ -44,13 +42,13 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// audio_video：音视频录制文件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrackType")]
+        [Newtonsoft.Json.JsonProperty("TrackType")]
         public string TrackType{ get; set; }
 
         /// <summary>
         /// 录制文件开始Unix时间戳。
         /// </summary>
-        [JsonProperty("BeginTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("BeginTimeStamp")]
         public ulong? BeginTimeStamp{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSessionImageVersionRequest : AbstractModel
+    public class DescribeSessionImageVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎Id
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// 框架类型：machine-learning、python、spark-ml
         /// </summary>
-        [JsonProperty("FrameworkType")]
+        [Newtonsoft.Json.JsonProperty("FrameworkType")]
         public string FrameworkType{ get; set; }
 
 

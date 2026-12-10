@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextReplacementInfo : AbstractModel
+    public class TextReplacementInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 替换的文本信息。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

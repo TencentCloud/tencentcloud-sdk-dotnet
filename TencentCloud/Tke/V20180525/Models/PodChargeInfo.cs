@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodChargeInfo : AbstractModel
+    public class PodChargeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pod计费开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Pod的Uid
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public string Uid{ get; set; }
 
         /// <summary>
         /// Pod的CPU
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public float? Cpu{ get; set; }
 
         /// <summary>
         /// Pod的内存
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public float? Memory{ get; set; }
 
         /// <summary>
         /// Pod类型：intel、amd、v100、t4、a10\*gnv4、a10\*gnv4v等。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Pod是GPU时，表示GPU卡数
         /// </summary>
-        [JsonProperty("Gpu")]
+        [Newtonsoft.Json.JsonProperty("Gpu")]
         public string Gpu{ get; set; }
 
         /// <summary>
@@ -68,19 +66,19 @@ namespace TencentCloud.Tke.V20180525.Models
         /// SPOT：竞价实例
         /// TPOD：特惠实例
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Pod名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

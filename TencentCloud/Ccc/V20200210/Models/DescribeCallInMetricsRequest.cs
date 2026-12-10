@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCallInMetricsRequest : AbstractModel
+    public class DescribeCallInMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 是否返回技能组维度信息，默认“是”
         /// </summary>
-        [JsonProperty("EnabledSkillGroup")]
+        [Newtonsoft.Json.JsonProperty("EnabledSkillGroup")]
         public bool? EnabledSkillGroup{ get; set; }
 
         /// <summary>
         /// 是否返回线路维度信息，默认“否”
         /// </summary>
-        [JsonProperty("EnabledNumber")]
+        [Newtonsoft.Json.JsonProperty("EnabledNumber")]
         public bool? EnabledNumber{ get; set; }
 
         /// <summary>
         /// 筛选技能组列表
         /// </summary>
-        [JsonProperty("GroupIdList")]
+        [Newtonsoft.Json.JsonProperty("GroupIdList")]
         public long?[] GroupIdList{ get; set; }
 
 

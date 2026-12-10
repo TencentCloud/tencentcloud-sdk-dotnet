@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Department : AbstractModel
+    public class Department : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部门ID。
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// 部门名称。
         /// </summary>
-        [JsonProperty("DepartmentName")]
+        [Newtonsoft.Json.JsonProperty("DepartmentName")]
         public string DepartmentName{ get; set; }
 
 

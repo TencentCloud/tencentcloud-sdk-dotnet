@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupOffsetPartition : AbstractModel
+    public class GroupOffsetPartition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// topic 的 partitionId
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public long? Partition{ get; set; }
 
         /// <summary>
         /// consumer 提交的 offset 位置
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 支持消费者提交消息时，传入 metadata 作为它用，当前一般为空字符串
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public string Metadata{ get; set; }
 
         /// <summary>
         /// 错误码
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public long? ErrorCode{ get; set; }
 
         /// <summary>
         /// 当前 partition 最新的 offset
         /// </summary>
-        [JsonProperty("LogEndOffset")]
+        [Newtonsoft.Json.JsonProperty("LogEndOffset")]
         public long? LogEndOffset{ get; set; }
 
         /// <summary>
         /// 未消费的消息个数
         /// </summary>
-        [JsonProperty("Lag")]
+        [Newtonsoft.Json.JsonProperty("Lag")]
         public long? Lag{ get; set; }
 
 

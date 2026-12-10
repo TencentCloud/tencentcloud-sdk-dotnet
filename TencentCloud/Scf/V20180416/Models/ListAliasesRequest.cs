@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAliasesRequest : AbstractModel
+    public class ListAliasesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 函数名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 函数所在的命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 如果提供此参数，则只返回与该函数版本有关联的别名
         /// </summary>
-        [JsonProperty("FunctionVersion")]
+        [Newtonsoft.Json.JsonProperty("FunctionVersion")]
         public string FunctionVersion{ get; set; }
 
         /// <summary>
         /// 数据偏移量，默认值为 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public string Offset{ get; set; }
 
         /// <summary>
         /// 返回数据长度，默认值为 20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public string Limit{ get; set; }
 
 

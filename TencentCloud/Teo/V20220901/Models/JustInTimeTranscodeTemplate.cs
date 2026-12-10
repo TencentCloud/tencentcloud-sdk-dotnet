@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JustInTimeTranscodeTemplate : AbstractModel
+    public class JustInTimeTranscodeTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 即时转码模板唯一标识。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 转码模板名称。
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 模板描述信息。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 模板类型，取值：<li>preset：系统预置模板；</li><li>custom：用户自定义模板。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 启用视频流开关，取值：<li>on：开启；</li><li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("VideoStreamSwitch")]
+        [Newtonsoft.Json.JsonProperty("VideoStreamSwitch")]
         public string VideoStreamSwitch{ get; set; }
 
         /// <summary>
         /// 启用音频流开关，取值：<li>on：开启；</li><li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("AudioStreamSwitch")]
+        [Newtonsoft.Json.JsonProperty("AudioStreamSwitch")]
         public string AudioStreamSwitch{ get; set; }
 
         /// <summary>
         /// 视频流配置参数，仅当 VideoStreamSwitch 为 on，该字段有效。
         /// </summary>
-        [JsonProperty("VideoTemplate")]
+        [Newtonsoft.Json.JsonProperty("VideoTemplate")]
         public VideoTemplateInfo VideoTemplate{ get; set; }
 
         /// <summary>
         /// 音频流配置参数，仅当 AudioStreamSwitch 为 on，该字段有效。
         /// </summary>
-        [JsonProperty("AudioTemplate")]
+        [Newtonsoft.Json.JsonProperty("AudioTemplate")]
         public AudioTemplateInfo AudioTemplate{ get; set; }
 
         /// <summary>
         /// 模板创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 模板最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

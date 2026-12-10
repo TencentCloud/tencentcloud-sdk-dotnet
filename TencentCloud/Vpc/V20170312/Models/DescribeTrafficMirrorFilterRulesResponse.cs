@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrafficMirrorFilterRulesResponse : AbstractModel
+    public class DescribeTrafficMirrorFilterRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量镜像实例唯一ID。
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// 流量镜像入站过滤规则。
         /// </summary>
-        [JsonProperty("IngressFilterRules")]
+        [Newtonsoft.Json.JsonProperty("IngressFilterRules")]
         public TrafficMirrorFilter[] IngressFilterRules{ get; set; }
 
         /// <summary>
         /// 流量镜像出站过滤规则。
         /// </summary>
-        [JsonProperty("EgressFilterRules")]
+        [Newtonsoft.Json.JsonProperty("EgressFilterRules")]
         public TrafficMirrorFilter[] EgressFilterRules{ get; set; }
 
         /// <summary>
         /// 符合条件的实例数量。分页查询的时候，如果IngressFilterRules的长度加上IngressFilterRules的长度，小于limit的时候表示已经查询完毕。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

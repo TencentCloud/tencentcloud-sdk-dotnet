@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcPartitionExtra : AbstractModel
+    public class DlcPartitionExtra : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间格式	eg: %Y-%m-%d %H:%M:%S.%f
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
         /// <summary>
         /// 时间时区
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

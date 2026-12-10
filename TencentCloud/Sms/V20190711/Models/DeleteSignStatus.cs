@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSignStatus : AbstractModel
+    public class DeleteSignStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>删除状态信息。</p>
         /// </summary>
-        [JsonProperty("DeleteStatus")]
+        [Newtonsoft.Json.JsonProperty("DeleteStatus")]
         public string DeleteStatus{ get; set; }
 
         /// <summary>
         /// <p>删除时间，UNIX 时间戳（单位：秒）。</p>
         /// </summary>
-        [JsonProperty("DeleteTime")]
+        [Newtonsoft.Json.JsonProperty("DeleteTime")]
         public ulong? DeleteTime{ get; set; }
 
 

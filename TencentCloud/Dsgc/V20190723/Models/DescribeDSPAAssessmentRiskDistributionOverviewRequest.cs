@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPAAssessmentRiskDistributionOverviewRequest : AbstractModel
+    public class DescribeDSPAAssessmentRiskDistributionOverviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// dspa实例Id
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 评估模板id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// 风险资产分布的过滤条件
         /// （rdb，cos，不传就筛选全部）
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
 

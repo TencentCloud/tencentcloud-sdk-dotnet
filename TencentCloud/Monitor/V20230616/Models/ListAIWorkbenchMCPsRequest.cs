@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAIWorkbenchMCPsRequest : AbstractModel
+    public class ListAIWorkbenchMCPsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>每页数量</p>
         /// </summary>
-        [JsonProperty("PerPage")]
+        [Newtonsoft.Json.JsonProperty("PerPage")]
         public long? PerPage{ get; set; }
 
         /// <summary>
         /// <p>页码</p>
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// <p>按传输协议筛选</p>
         /// </summary>
-        [JsonProperty("Transport")]
+        [Newtonsoft.Json.JsonProperty("Transport")]
         public string Transport{ get; set; }
 
         /// <summary>
         /// <p>搜索关键词</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>是否启用筛选</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>关联的mcp</p>
         /// </summary>
-        [JsonProperty("MCPIds")]
+        [Newtonsoft.Json.JsonProperty("MCPIds")]
         public string[] MCPIds{ get; set; }
 
         /// <summary>
         /// <p>MCP类型（内置/私有）</p><p>枚举值：</p><ul><li>builtin： 平台内置</li><li>private： 用户自定义</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

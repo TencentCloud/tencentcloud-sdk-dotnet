@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Memcached.V20190318.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceListInfo : AbstractModel
+    public class InstanceListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例修改时间
         /// </summary>
-        [JsonProperty("ModTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("ModTimeStamp")]
         public string ModTimeStamp{ get; set; }
 
         /// <summary>
         /// 实例隔离时间
         /// </summary>
-        [JsonProperty("IsolateTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("IsolateTimeStamp")]
         public string IsolateTimeStamp{ get; set; }
 
         /// <summary>
         /// 实例是否设置自动续费标识，1：设置自动续费；0：未设置自动续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 仓库ID
         /// </summary>
-        [JsonProperty("SetId")]
+        [Newtonsoft.Json.JsonProperty("SetId")]
         public long? SetId{ get; set; }
 
         /// <summary>
         /// 实例当前状态，0：发货中；1：运行中；2：创建失败；4：销毁中；5：隔离中；6：下线中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 实例内置ID
         /// </summary>
-        [JsonProperty("CmemId")]
+        [Newtonsoft.Json.JsonProperty("CmemId")]
         public long? CmemId{ get; set; }
 
         /// <summary>
         /// 实例关联的标签信息
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 地域id。1--广州 4--上海 5-- 香港 6--多伦多 7--上海金融 8--北京 9-- 新加坡 11--深圳金融 15--美西（硅谷）16--成都 17--德国 18--韩国 19--重庆 22--美东（弗吉尼亚）23--泰国   25--日本
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// 实例描述信息
         /// </summary>
-        [JsonProperty("InstanceDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceDesc")]
         public string InstanceDesc{ get; set; }
 
         /// <summary>
         /// 过期策略
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public long? Expire{ get; set; }
 
         /// <summary>
         /// vpc网络下子网id 如：46315
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public long? SubnetId{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 实例创建时间
         /// </summary>
-        [JsonProperty("AddTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("AddTimeStamp")]
         public string AddTimeStamp{ get; set; }
 
         /// <summary>
         /// 区域ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// 计费模式：0-按量计费，1-包年包月
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// vpc网络id 如：75101
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public long? VpcId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例截止时间
         /// </summary>
-        [JsonProperty("DeadlineTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("DeadlineTimeStamp")]
         public string DeadlineTimeStamp{ get; set; }
 
         /// <summary>
         /// vpc网络id 如：vpc-fk33jsf43kgv
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 实例vip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// vpc网络下子网id 如：subnet-fd3j6l35mm0
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// 用户AppID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 实例端口号
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
 

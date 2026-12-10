@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulsResponse : AbstractModel
+    public class DescribeVulsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞数量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 漏洞列表数组。
         /// </summary>
-        [JsonProperty("Vuls")]
+        [Newtonsoft.Json.JsonProperty("Vuls")]
         public Vul[] Vuls{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

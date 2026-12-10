@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogConfiguration : AbstractModel
+    public class LogConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志推送CLS的配置。</p>
         /// </summary>
-        [JsonProperty("CLSConfig")]
+        [Newtonsoft.Json.JsonProperty("CLSConfig")]
         public CLSConfig CLSConfig{ get; set; }
 
         /// <summary>
         /// <p>日志源配置</p>
         /// </summary>
-        [JsonProperty("LogSources")]
+        [Newtonsoft.Json.JsonProperty("LogSources")]
         public LogSources LogSources{ get; set; }
 
 

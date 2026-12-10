@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosUploadInfo : AbstractModel
+    public class CosUploadInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 程序包ID
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// 桶
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// 目标地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 存储路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 鉴权信息
         /// </summary>
-        [JsonProperty("Credentials")]
+        [Newtonsoft.Json.JsonProperty("Credentials")]
         public CosCredentials Credentials{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartDeploymentRequest : AbstractModel
+    public class RestartDeploymentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DeploymentId</p>
         /// </summary>
-        [JsonProperty("DeploymentId")]
+        [Newtonsoft.Json.JsonProperty("DeploymentId")]
         public string DeploymentId{ get; set; }
 
 

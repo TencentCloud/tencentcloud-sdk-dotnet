@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOutputRtmpSettingsDestinations : AbstractModel
+    public class CreateOutputRtmpSettingsDestinations : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转推的URL，格式如：rtmp://domain/live。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 转推的StreamKey，格式如：stream?key=value。
         /// </summary>
-        [JsonProperty("StreamKey")]
+        [Newtonsoft.Json.JsonProperty("StreamKey")]
         public string StreamKey{ get; set; }
 
 

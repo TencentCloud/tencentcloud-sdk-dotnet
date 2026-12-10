@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VODExportInfo : AbstractModel
+    public class VODExportInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导出的媒资名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 导出的媒资分类 Id。
         /// </summary>
-        [JsonProperty("ClassId")]
+        [Newtonsoft.Json.JsonProperty("ClassId")]
         public ulong? ClassId{ get; set; }
 
         /// <summary>
         /// 第三方平台发布信息列表。暂未正式对外，请勿使用。
         /// </summary>
-        [JsonProperty("ThirdPartyPublishInfos")]
+        [Newtonsoft.Json.JsonProperty("ThirdPartyPublishInfos")]
         public ThirdPartyPublishInfo[] ThirdPartyPublishInfos{ get; set; }
 
 

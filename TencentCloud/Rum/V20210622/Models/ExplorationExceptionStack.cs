@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExplorationExceptionStack : AbstractModel
+    public class ExplorationExceptionStack : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>异常类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>异常信息</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>mechanism 类型</p>
         /// </summary>
-        [JsonProperty("MechanismType")]
+        [Newtonsoft.Json.JsonProperty("MechanismType")]
         public string MechanismType{ get; set; }
 
         /// <summary>
         /// <p>是否已处理 0/1</p>
         /// </summary>
-        [JsonProperty("MechanismHandled")]
+        [Newtonsoft.Json.JsonProperty("MechanismHandled")]
         public long? MechanismHandled{ get; set; }
 
 

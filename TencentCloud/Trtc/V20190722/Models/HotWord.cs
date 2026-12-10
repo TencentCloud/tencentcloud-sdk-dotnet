@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HotWord : AbstractModel
+    public class HotWord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>热词</p>
         /// </summary>
-        [JsonProperty("Word")]
+        [Newtonsoft.Json.JsonProperty("Word")]
         public string Word{ get; set; }
 
         /// <summary>
         /// <p>权重</p>
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
 

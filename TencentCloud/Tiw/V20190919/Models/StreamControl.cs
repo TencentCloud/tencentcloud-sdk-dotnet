@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamControl : AbstractModel
+    public class StreamControl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 在实际录制过程中，视频流ID的匹配规则为前缀匹配，只要真实流ID的前缀与指定的流ID一致就认为匹配成功。
         /// </summary>
-        [JsonProperty("StreamId")]
+        [Newtonsoft.Json.JsonProperty("StreamId")]
         public string StreamId{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 默认为 false。
         /// </summary>
-        [JsonProperty("DisableRecord")]
+        [Newtonsoft.Json.JsonProperty("DisableRecord")]
         public bool? DisableRecord{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 默认为 false。
         /// </summary>
-        [JsonProperty("DisableAudio")]
+        [Newtonsoft.Json.JsonProperty("DisableAudio")]
         public bool? DisableAudio{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 默认为 false。
         /// </summary>
-        [JsonProperty("PullSmallVideo")]
+        [Newtonsoft.Json.JsonProperty("PullSmallVideo")]
         public bool? PullSmallVideo{ get; set; }
 
 

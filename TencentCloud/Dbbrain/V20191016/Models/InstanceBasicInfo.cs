@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceBasicInfo : AbstractModel
+    public class InstanceBasicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例内网IP。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 实例内网Port。
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// 实例产品。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 实例引擎版本。
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
         /// CPU数量，对于Redis为0。
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// 实例部署模式，取值包括"CUSTOM", "EXCLUSIVE", "CUSTOMER_AGENT", "CUSTOMER_DIRECT",
         /// "CLOUD_NATIVE_CLUSTER_EXCLUSIVE", "CLOUD_NATIVE_CLUSTER"。
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
         /// <summary>
         /// 实例内存配置。
         /// </summary>
-        [JsonProperty("InstanceConf")]
+        [Newtonsoft.Json.JsonProperty("InstanceConf")]
         public RedisInstanceConf InstanceConf{ get; set; }
 
         /// <summary>
         /// DBbrain是否支持该实例。
         /// </summary>
-        [JsonProperty("IsSupported")]
+        [Newtonsoft.Json.JsonProperty("IsSupported")]
         public bool? IsSupported{ get; set; }
 
         /// <summary>
         /// 实例内存，单位MB。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 实例地域。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 实例子网统一ID，对于redis为空字符串。	
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// 实例私有网络统一ID，对于redis为空字符串。
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 实例磁盘容量，对于Redis为0。
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public long? Volume{ get; set; }
 
 

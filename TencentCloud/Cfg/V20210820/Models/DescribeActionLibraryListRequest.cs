@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeActionLibraryListRequest : AbstractModel
+    public class DescribeActionLibraryListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0-100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 默认值0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 对象类型ID
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public ulong? ObjectType{ get; set; }
 
         /// <summary>
         /// Keyword取值{"动作名称": "a_title", "描述": "a_desc", "动作类型": "a_type", "创建时间": "a_create_time", "二级分类": "a_resource_type"}
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ActionFilter[] Filters{ get; set; }
 
         /// <summary>
         /// 动作分类，1表示故障动作，2表示恢复动作
         /// </summary>
-        [JsonProperty("Attribute")]
+        [Newtonsoft.Json.JsonProperty("Attribute")]
         public long?[] Attribute{ get; set; }
 
         /// <summary>
         /// 筛选项 -动作ID
         /// </summary>
-        [JsonProperty("ActionIds")]
+        [Newtonsoft.Json.JsonProperty("ActionIds")]
         public ulong?[] ActionIds{ get; set; }
 
 

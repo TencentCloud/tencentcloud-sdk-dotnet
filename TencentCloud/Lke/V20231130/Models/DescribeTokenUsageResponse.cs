@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTokenUsageResponse : AbstractModel
+    public class DescribeTokenUsageResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总token消耗量
         /// </summary>
-        [JsonProperty("TotalTokenUsage")]
+        [Newtonsoft.Json.JsonProperty("TotalTokenUsage")]
         public float? TotalTokenUsage{ get; set; }
 
         /// <summary>
         /// 输入token消耗
         /// </summary>
-        [JsonProperty("InputTokenUsage")]
+        [Newtonsoft.Json.JsonProperty("InputTokenUsage")]
         public float? InputTokenUsage{ get; set; }
 
         /// <summary>
         /// 输出token消耗
         /// </summary>
-        [JsonProperty("OutputTokenUsage")]
+        [Newtonsoft.Json.JsonProperty("OutputTokenUsage")]
         public float? OutputTokenUsage{ get; set; }
 
         /// <summary>
         /// 接口调用次数
         /// </summary>
-        [JsonProperty("ApiCallStats")]
+        [Newtonsoft.Json.JsonProperty("ApiCallStats")]
         public ulong? ApiCallStats{ get; set; }
 
         /// <summary>
         /// 搜索服务调用次数
         /// </summary>
-        [JsonProperty("SearchUsage")]
+        [Newtonsoft.Json.JsonProperty("SearchUsage")]
         public float? SearchUsage{ get; set; }
 
         /// <summary>
         /// 文档解析消耗页数
         /// </summary>
-        [JsonProperty("PageUsage")]
+        [Newtonsoft.Json.JsonProperty("PageUsage")]
         public ulong? PageUsage{ get; set; }
 
         /// <summary>
         /// 拆分token消耗量
         /// </summary>
-        [JsonProperty("SplitTokenUsage")]
+        [Newtonsoft.Json.JsonProperty("SplitTokenUsage")]
         public float? SplitTokenUsage{ get; set; }
 
         /// <summary>
         /// Rag检索次数
         /// </summary>
-        [JsonProperty("RagSearchUsage")]
+        [Newtonsoft.Json.JsonProperty("RagSearchUsage")]
         public float? RagSearchUsage{ get; set; }
 
         /// <summary>
         /// 联网搜索次数
         /// </summary>
-        [JsonProperty("InternetSearchUsage")]
+        [Newtonsoft.Json.JsonProperty("InternetSearchUsage")]
         public float? InternetSearchUsage{ get; set; }
 
         /// <summary>
         /// dosage配额限制
         /// </summary>
-        [JsonProperty("DosageTypeLimit")]
+        [Newtonsoft.Json.JsonProperty("DosageTypeLimit")]
         public float? DosageTypeLimit{ get; set; }
 
         /// <summary>
         /// dosage当前用量	
         /// </summary>
-        [JsonProperty("DosageTypeCurr")]
+        [Newtonsoft.Json.JsonProperty("DosageTypeCurr")]
         public float? DosageTypeCurr{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

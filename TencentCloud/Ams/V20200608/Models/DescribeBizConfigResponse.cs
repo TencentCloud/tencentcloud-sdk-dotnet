@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Ams.V20200608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBizConfigResponse : AbstractModel
+    public class DescribeBizConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务类型
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public string BizType{ get; set; }
 
         /// <summary>
         /// 业务名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizName")]
+        [Newtonsoft.Json.JsonProperty("BizName")]
         public string BizName{ get; set; }
 
         /// <summary>
         /// 审核范围
         /// </summary>
-        [JsonProperty("ModerationCategories")]
+        [Newtonsoft.Json.JsonProperty("ModerationCategories")]
         public string[] ModerationCategories{ get; set; }
 
         /// <summary>
         /// 多媒体审核配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MediaModeration")]
+        [Newtonsoft.Json.JsonProperty("MediaModeration")]
         public MediaModerationConfig MediaModeration{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

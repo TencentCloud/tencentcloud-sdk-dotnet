@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClsLogItems : AbstractModel
+    public class ClsLogItems : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分析结果返回的 KV 数据对
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public ClsLogItem[] Data{ get; set; }
 
 

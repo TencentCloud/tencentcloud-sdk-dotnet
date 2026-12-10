@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MQTTInstanceItem : AbstractModel
+    public class MQTTInstanceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// PRO，专业版
         /// PLATINUM，铂金版
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
@@ -63,55 +61,55 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// MODIFY_FAILURE，变配失败
         /// DELETING，删除中
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// 实例主题数上限
         /// </summary>
-        [JsonProperty("TopicNumLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumLimit")]
         public long? TopicNumLimit{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 主题数量
         /// </summary>
-        [JsonProperty("TopicNum")]
+        [Newtonsoft.Json.JsonProperty("TopicNum")]
         public long? TopicNum{ get; set; }
 
         /// <summary>
         /// 商品规格
         /// </summary>
-        [JsonProperty("SkuCode")]
+        [Newtonsoft.Json.JsonProperty("SkuCode")]
         public string SkuCode{ get; set; }
 
         /// <summary>
         /// 弹性TPS限流值
         /// </summary>
-        [JsonProperty("TpsLimit")]
+        [Newtonsoft.Json.JsonProperty("TpsLimit")]
         public long? TpsLimit{ get; set; }
 
         /// <summary>
         /// 创建时间，毫秒级时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 单客户端最大订阅数量
         /// </summary>
-        [JsonProperty("MaxSubscriptionPerClient")]
+        [Newtonsoft.Json.JsonProperty("MaxSubscriptionPerClient")]
         public long? MaxSubscriptionPerClient{ get; set; }
 
         /// <summary>
         /// 客户端连接数上线
         /// </summary>
-        [JsonProperty("ClientNumLimit")]
+        [Newtonsoft.Json.JsonProperty("ClientNumLimit")]
         public long? ClientNumLimit{ get; set; }
 
         /// <summary>
@@ -119,74 +117,74 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// 1:自动续费
         /// 0:非自动续费
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// 计费模式， POSTPAID，按量计费 PREPAID，包年包月
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 到期时间，毫秒级时间戳
         /// </summary>
-        [JsonProperty("ExpiryTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiryTime")]
         public long? ExpiryTime{ get; set; }
 
         /// <summary>
         /// 预销毁时间，毫秒级时间戳
         /// </summary>
-        [JsonProperty("DestroyTime")]
+        [Newtonsoft.Json.JsonProperty("DestroyTime")]
         public long? DestroyTime{ get; set; }
 
         /// <summary>
         /// 授权规则条数限制
         /// </summary>
-        [JsonProperty("AuthorizationPolicyLimit")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationPolicyLimit")]
         public long? AuthorizationPolicyLimit{ get; set; }
 
         /// <summary>
         /// 最大ca配额
         /// </summary>
-        [JsonProperty("MaxCaNum")]
+        [Newtonsoft.Json.JsonProperty("MaxCaNum")]
         public long? MaxCaNum{ get; set; }
 
         /// <summary>
         /// 最大订阅数
         /// </summary>
-        [JsonProperty("MaxSubscription")]
+        [Newtonsoft.Json.JsonProperty("MaxSubscription")]
         public long? MaxSubscription{ get; set; }
 
         /// <summary>
         /// 共享订阅组数最大限制
         /// </summary>
-        [JsonProperty("SharedSubscriptionGroupLimit")]
+        [Newtonsoft.Json.JsonProperty("SharedSubscriptionGroupLimit")]
         public long? SharedSubscriptionGroupLimit{ get; set; }
 
         /// <summary>
         /// 单个共享订阅组TopicFilter数限制
         /// </summary>
-        [JsonProperty("MaxTopicFilterPerSharedSubscriptionGroup")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicFilterPerSharedSubscriptionGroup")]
         [System.Obsolete]
         public long? MaxTopicFilterPerSharedSubscriptionGroup{ get; set; }
 
         /// <summary>
         /// 自动订阅规则条数限制
         /// </summary>
-        [JsonProperty("AutoSubscriptionPolicyLimit")]
+        [Newtonsoft.Json.JsonProperty("AutoSubscriptionPolicyLimit")]
         public long? AutoSubscriptionPolicyLimit{ get; set; }
 
         /// <summary>
         /// 单条自动订阅规则TopicFilter数限制
         /// </summary>
-        [JsonProperty("MaxTopicFilterPerAutoSubscriptionPolicy")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicFilterPerAutoSubscriptionPolicy")]
         public long? MaxTopicFilterPerAutoSubscriptionPolicy{ get; set; }
 
         /// <summary>
         /// 集群删除保护开关
         /// </summary>
-        [JsonProperty("DeleteProtect")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtect")]
         public bool? DeleteProtect{ get; set; }
 
 

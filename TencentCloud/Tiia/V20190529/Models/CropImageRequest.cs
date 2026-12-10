@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CropImageRequest : AbstractModel
+    public class CropImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要裁剪区域的宽度，与Height共同组成所需裁剪的图片宽高比例。
         /// 输入数字请大于0、小于图片宽度的像素值。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 宽高比例（Width : Height）会简化为最简分数，即如果Width输入10、Height输入20，会简化为1：2。
         /// Width : Height建议取值在[1, 2.5]之间，超过这个范围可能会影响效果。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
@@ -50,14 +48,14 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// • 长宽比：长边：短边<5。 
         /// 接口响应时间会受到图片下载时间的影响，建议使用更可靠的存储服务，推荐将图片存储在腾讯云COS。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 图片经过Base64编码的内容。最大不超过4M。与ImageUrl同时存在时优先使用ImageUrl字段。
         /// 注意：图片需要Base64编码，并且要去掉编码头部。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
 

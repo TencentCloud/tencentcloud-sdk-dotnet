@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoRedrawInput : AbstractModel
+    public class VideoRedrawInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入待转绘的视频URL</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

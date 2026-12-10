@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ims.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelDetailItem : AbstractModel
+    public class LabelDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该字段用于返回识别对象的ID以方便识别和区分。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 该字段用于返回时命中的子标签名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 该字段用于返回对应子标签命中的分值，取值为**0-100**，如：*Porn-SexBehavior 99* 则代表相应识别内容命中色情-性行为标签的分值为99。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
 

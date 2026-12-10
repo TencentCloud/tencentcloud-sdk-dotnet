@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCastDestinationInfo : AbstractModel
+    public class MediaCastDestinationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输出源 Id。由系统进行分配。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 输出直播流地址。支持的直播流类型为 RTMP 和 SRT。
         /// </summary>
-        [JsonProperty("PushUrl")]
+        [Newtonsoft.Json.JsonProperty("PushUrl")]
         public string PushUrl{ get; set; }
 
         /// <summary>
         /// 输出源的名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

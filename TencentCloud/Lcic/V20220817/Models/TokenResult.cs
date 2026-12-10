@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenResult : AbstractModel
+    public class TokenResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>房间id</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// <p>该房间信令回放的token</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
 

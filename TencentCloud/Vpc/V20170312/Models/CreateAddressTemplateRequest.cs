@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAddressTemplateRequest : AbstractModel
+    public class CreateAddressTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP地址模板名称。
         /// </summary>
-        [JsonProperty("AddressTemplateName")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateName")]
         public string AddressTemplateName{ get; set; }
 
         /// <summary>
         /// 地址信息，支持 IP、CIDR、IP 范围。Addresses与AddressesExtra必填其一。
         /// </summary>
-        [JsonProperty("Addresses")]
+        [Newtonsoft.Json.JsonProperty("Addresses")]
         public string[] Addresses{ get; set; }
 
         /// <summary>
         /// 地址信息，支持携带备注，支持 IP、CIDR、IP 范围。Addresses与AddressesExtra必填其一。
         /// </summary>
-        [JsonProperty("AddressesExtra")]
+        [Newtonsoft.Json.JsonProperty("AddressesExtra")]
         public AddressInfo[] AddressesExtra{ get; set; }
 
         /// <summary>
         /// 指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

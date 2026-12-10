@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillScanRuleHit : AbstractModel
+    public class SkillScanRuleHit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 融合规则编号
         /// 参数格式：形如 9xxxx
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// 风险发现描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreditPoint : AbstractModel
+    public class CreditPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>积分分值</p>
         /// </summary>
-        [JsonProperty("Point")]
+        [Newtonsoft.Json.JsonProperty("Point")]
         public float? Point{ get; set; }
 
         /// <summary>
         /// <p>积分类型</p>
         /// </summary>
-        [JsonProperty("PointType")]
+        [Newtonsoft.Json.JsonProperty("PointType")]
         public string PointType{ get; set; }
 
 

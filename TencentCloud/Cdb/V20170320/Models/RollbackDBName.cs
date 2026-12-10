@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollbackDBName : AbstractModel
+    public class RollbackDBName : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回档前的原数据库名
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 回档后的新数据库名
         /// </summary>
-        [JsonProperty("NewDatabaseName")]
+        [Newtonsoft.Json.JsonProperty("NewDatabaseName")]
         public string NewDatabaseName{ get; set; }
 
 

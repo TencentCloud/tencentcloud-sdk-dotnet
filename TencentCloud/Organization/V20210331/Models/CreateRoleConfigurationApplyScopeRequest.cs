@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRoleConfigurationApplyScopeRequest : AbstractModel
+    public class CreateRoleConfigurationApplyScopeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户目录</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>申请范围条目</p>
         /// </summary>
-        [JsonProperty("ApplyScopeInfo")]
+        [Newtonsoft.Json.JsonProperty("ApplyScopeInfo")]
         public RoleAssignmentInfo[] ApplyScopeInfo{ get; set; }
 
 

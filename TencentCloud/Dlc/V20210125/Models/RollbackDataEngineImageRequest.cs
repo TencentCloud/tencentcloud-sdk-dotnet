@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollbackDataEngineImageRequest : AbstractModel
+    public class RollbackDataEngineImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎ID
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// 检查是否能回滚的接口返回的FromRecordId参数
         /// </summary>
-        [JsonProperty("FromRecordId")]
+        [Newtonsoft.Json.JsonProperty("FromRecordId")]
         public string FromRecordId{ get; set; }
 
         /// <summary>
         /// 检查是否能回滚的接口返回的ToRecordId参数
         /// </summary>
-        [JsonProperty("ToRecordId")]
+        [Newtonsoft.Json.JsonProperty("ToRecordId")]
         public string ToRecordId{ get; set; }
 
 

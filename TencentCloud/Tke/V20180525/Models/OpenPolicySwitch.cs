@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenPolicySwitch : AbstractModel
+    public class OpenPolicySwitch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略运行模式：dryrun空跑不生效，deny拦截生效
         /// </summary>
-        [JsonProperty("EnforcementAction")]
+        [Newtonsoft.Json.JsonProperty("EnforcementAction")]
         public string EnforcementAction{ get; set; }
 
         /// <summary>
         /// 策略英文名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -95,19 +93,19 @@ namespace TencentCloud.Tke.V20180525.Models
         /// k8spspallowedusers：约束PodSecurityPolicy中的runAsUser、runAsGroup、supplementalGroups和fsGroup字段
         /// k8spspvolumetypes：约束PodSecurityPolicy中的volumes字段类型
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// 策略开关状态：open打开，close关闭
         /// </summary>
-        [JsonProperty("EnabledStatus")]
+        [Newtonsoft.Json.JsonProperty("EnabledStatus")]
         public string EnabledStatus{ get; set; }
 
         /// <summary>
         /// 策略关联的实例列表
         /// </summary>
-        [JsonProperty("OpenConstraintInfoList")]
+        [Newtonsoft.Json.JsonProperty("OpenConstraintInfoList")]
         public OpenConstraintInfo[] OpenConstraintInfoList{ get; set; }
 
 

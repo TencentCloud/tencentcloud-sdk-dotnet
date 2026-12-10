@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResizeInstanceDiskRequest : AbstractModel
+    public class ResizeInstanceDiskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要扩容云盘的HAI实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 扩容云硬盘大小，单位为GB，必须大于当前云硬盘大小。
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
 

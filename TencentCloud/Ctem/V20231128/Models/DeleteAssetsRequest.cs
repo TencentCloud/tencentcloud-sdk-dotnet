@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAssetsRequest : AbstractModel
+    public class DeleteAssetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID列表
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public long?[] Ids{ get; set; }
 
 

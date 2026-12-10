@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SingleInvoiceInfo : AbstractModel
+    public class SingleInvoiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别出的字段名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 识别出的字段名称对应的值，也就是字段name对应的字符串结果。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 字段属于第几行，用于相同字段的排版，如发票明细表格项目，普通字段使用默认值为-1，表示无列排版。
         /// </summary>
-        [JsonProperty("Row")]
+        [Newtonsoft.Json.JsonProperty("Row")]
         public long? Row{ get; set; }
 
 

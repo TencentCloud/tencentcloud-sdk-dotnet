@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagComplianceDetails : AbstractModel
+    public class TagComplianceDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合规状态。true-合规，false-不合规
         /// </summary>
-        [JsonProperty("ComplianceStatus")]
+        [Newtonsoft.Json.JsonProperty("ComplianceStatus")]
         public bool? ComplianceStatus{ get; set; }
 
         /// <summary>
         /// 值不合规的标签键列表。
         /// </summary>
-        [JsonProperty("KeysWithNonCompliantValues")]
+        [Newtonsoft.Json.JsonProperty("KeysWithNonCompliantValues")]
         public string[] KeysWithNonCompliantValues{ get; set; }
 
         /// <summary>
         /// 键不合规的标签键列表。
         /// </summary>
-        [JsonProperty("NonCompliantKeys")]
+        [Newtonsoft.Json.JsonProperty("NonCompliantKeys")]
         public string[] NonCompliantKeys{ get; set; }
 
 

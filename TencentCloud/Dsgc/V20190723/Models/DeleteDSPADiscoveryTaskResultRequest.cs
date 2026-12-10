@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDSPADiscoveryTaskResultRequest : AbstractModel
+    public class DeleteDSPADiscoveryTaskResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 扫描数据库结果ID
         /// </summary>
-        [JsonProperty("DbResultId")]
+        [Newtonsoft.Json.JsonProperty("DbResultId")]
         public long? DbResultId{ get; set; }
 
 

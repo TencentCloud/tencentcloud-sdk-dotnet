@@ -17,96 +17,106 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateJobRequest : AbstractModel
+    public class CreateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名
+        /// <p>作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 作业的类型，1 表示 SQL 作业，2 表示 JAR 作业
+        /// <p>作业的类型，1 表示 SQL 作业，2 表示 JAR 作业</p>
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public long? JobType{ get; set; }
 
         /// <summary>
-        /// 集群的类型，1 表示共享集群，2 表示独享集群
+        /// <p>集群的类型，1 表示共享集群，2 表示独享集群</p>
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public long? ClusterType{ get; set; }
 
         /// <summary>
-        /// 当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID
+        /// <p>当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
-        /// 设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存
+        /// <p>设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存</p>
         /// </summary>
-        [JsonProperty("CuMem")]
+        [Newtonsoft.Json.JsonProperty("CuMem")]
         public ulong? CuMem{ get; set; }
 
         /// <summary>
-        /// 作业的备注信息，可以随意设置
+        /// <p>作业的备注信息，可以随意设置</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// 作业名所属文件夹ID，根目录为"root"
+        /// <p>作业名所属文件夹ID，根目录为&quot;root&quot;</p>
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
-        /// 作业运行的Flink版本
+        /// <p>作业运行的Flink版本</p>
         /// </summary>
-        [JsonProperty("FlinkVersion")]
+        [Newtonsoft.Json.JsonProperty("FlinkVersion")]
         public string FlinkVersion{ get; set; }
 
         /// <summary>
-        /// 工作空间 SerialId
+        /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
-        /// 作业标签
+        /// <p>作业标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
-        /// 作业描述
+        /// <p>作业描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 开启默认告警
+        /// <p>开启默认告警</p>
         /// </summary>
-        [JsonProperty("OpenJobDefaultAlarm")]
+        [Newtonsoft.Json.JsonProperty("OpenJobDefaultAlarm")]
         public long? OpenJobDefaultAlarm{ get; set; }
 
         /// <summary>
-        /// 用户Uid
+        /// <p>用户Uid</p>
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public long? Uid{ get; set; }
 
         /// <summary>
-        /// jdk版本
+        /// <p>jdk版本</p>
         /// </summary>
-        [JsonProperty("JdkVersion")]
+        [Newtonsoft.Json.JsonProperty("JdkVersion")]
         public string JdkVersion{ get; set; }
+
+        /// <summary>
+        /// <p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RunningMode")]
+        public long? RunningMode{ get; set; }
+
+        /// <summary>
+        /// <p>增量作业开启调度</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleEnabled")]
+        public long? ScheduleEnabled{ get; set; }
 
 
         /// <summary>
@@ -128,6 +138,8 @@ namespace TencentCloud.Oceanus.V20190422.Models
             this.SetParamSimple(map, prefix + "OpenJobDefaultAlarm", this.OpenJobDefaultAlarm);
             this.SetParamSimple(map, prefix + "Uid", this.Uid);
             this.SetParamSimple(map, prefix + "JdkVersion", this.JdkVersion);
+            this.SetParamSimple(map, prefix + "RunningMode", this.RunningMode);
+            this.SetParamSimple(map, prefix + "ScheduleEnabled", this.ScheduleEnabled);
         }
     }
 }

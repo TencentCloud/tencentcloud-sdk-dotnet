@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWGatewayVerifyConfig : AbstractModel
+    public class AIGWGatewayVerifyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启网关验签</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>网关验签类型</p><p>枚举值：</p><ul><li>OAuth： OAuth2</li></ul>
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
         /// <summary>
         /// <p>OAuth2验签配置</p>
         /// </summary>
-        [JsonProperty("OAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("OAuthConfig")]
         public AIGWGatewayVerifyOAuthConfig OAuthConfig{ get; set; }
 
 

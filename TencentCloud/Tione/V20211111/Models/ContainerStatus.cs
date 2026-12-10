@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerStatus : AbstractModel
+    public class ContainerStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 重启次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RestartCount")]
+        [Newtonsoft.Json.JsonProperty("RestartCount")]
         public long? RestartCount{ get; set; }
 
         /// <summary>
         /// 状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 是否就绪
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ready")]
+        [Newtonsoft.Json.JsonProperty("Ready")]
         public bool? Ready{ get; set; }
 
         /// <summary>
         /// 状态原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 容器的错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchFilterConfig : AbstractModel
+    public class SearchFilterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识
         /// </summary>
-        [JsonProperty("OnlyRetrievalSelectedLabel")]
+        [Newtonsoft.Json.JsonProperty("OnlyRetrievalSelectedLabel")]
         public bool? OnlyRetrievalSelectedLabel{ get; set; }
 
         /// <summary>
         /// 检索过滤
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SearchFilter")]
+        [Newtonsoft.Json.JsonProperty("SearchFilter")]
         public SearchFilter SearchFilter{ get; set; }
 
 

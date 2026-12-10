@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProjectInfo : AbstractModel
+    public class ProjectInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目 Id。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 项目名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 画布宽高比。
         /// </summary>
-        [JsonProperty("AspectRatio")]
+        [Newtonsoft.Json.JsonProperty("AspectRatio")]
         public string AspectRatio{ get; set; }
 
         /// <summary>
@@ -50,45 +48,45 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>STREAM_CONNECT：云转推。</li>
         /// <li>RECORD_REPLAY：录制回放。</li>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 归属者。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public Entity Owner{ get; set; }
 
         /// <summary>
         /// 项目封面图片地址。
         /// </summary>
-        [JsonProperty("CoverUrl")]
+        [Newtonsoft.Json.JsonProperty("CoverUrl")]
         public string CoverUrl{ get; set; }
 
         /// <summary>
         /// 云转推项目信息，仅当项目类别取值 STREAM_CONNECT 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StreamConnectProjectInfo")]
+        [Newtonsoft.Json.JsonProperty("StreamConnectProjectInfo")]
         public StreamConnectProjectInfo StreamConnectProjectInfo{ get; set; }
 
         /// <summary>
         /// 点播转直播项目信息，仅当项目类别取值为 MEDIA_CAST 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MediaCastProjectInfo")]
+        [Newtonsoft.Json.JsonProperty("MediaCastProjectInfo")]
         public MediaCastProjectInfo MediaCastProjectInfo{ get; set; }
 
         /// <summary>
         /// 项目更新时间，格式按照 ISO 8601 标准表示。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 项目创建时间，格式按照 ISO 8601 标准表示。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCspmShardConfigRequest : AbstractModel
+    public class ModifyCspmShardConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>开关状态</p>
         /// </summary>
-        [JsonProperty("AutoShardStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoShardStatus")]
         public ulong? AutoShardStatus{ get; set; }
 
 

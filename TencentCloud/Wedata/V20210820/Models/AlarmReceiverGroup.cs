@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmReceiverGroup : AbstractModel
+    public class AlarmReceiverGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警接收人类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmRecipientType")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientType")]
         public ulong? AlarmRecipientType{ get; set; }
 
         /// <summary>
         /// 告警接收人ID，多个用逗号隔开
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmRecipientId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientId")]
         public string AlarmRecipientId{ get; set; }
 
         /// <summary>
         /// 告警接收人名称，多个用逗号隔开
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmRecipientName")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientName")]
         public string AlarmRecipientName{ get; set; }
 
         /// <summary>
         /// 告警方式，多个用逗号隔开
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmWay")]
+        [Newtonsoft.Json.JsonProperty("AlarmWay")]
         public string AlarmWay{ get; set; }
 
         /// <summary>
         /// 免打扰时间段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QuietPeriods")]
+        [Newtonsoft.Json.JsonProperty("QuietPeriods")]
         public QuietPeriod[] QuietPeriods{ get; set; }
 
         /// <summary>
         /// 告警渠道规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmMessageRule")]
+        [Newtonsoft.Json.JsonProperty("AlarmMessageRule")]
         public string AlarmMessageRule{ get; set; }
 
 

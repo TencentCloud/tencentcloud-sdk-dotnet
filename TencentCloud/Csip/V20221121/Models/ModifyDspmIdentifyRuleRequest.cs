@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDspmIdentifyRuleRequest : AbstractModel
+    public class ModifyDspmIdentifyRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据项id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>数据项名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>数据项描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>数据项启用状态</p><p>枚举值：</p><ul><li>0： 未启用</li><li>1： 启用</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>结构化规则</p>
         /// </summary>
-        [JsonProperty("StructuredRule")]
+        [Newtonsoft.Json.JsonProperty("StructuredRule")]
         public string StructuredRule{ get; set; }
 
         /// <summary>
         /// <p>非结构化规则</p>
         /// </summary>
-        [JsonProperty("UnStructuredRule")]
+        [Newtonsoft.Json.JsonProperty("UnStructuredRule")]
         public string UnStructuredRule{ get; set; }
 
         /// <summary>
         /// <p>操作来源：空/dspm=数据库风险监测入口，cos=对象存储风险监测入口</p>
         /// </summary>
-        [JsonProperty("OperationSource")]
+        [Newtonsoft.Json.JsonProperty("OperationSource")]
         public string OperationSource{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BizParams : AbstractModel
+    public class BizParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段中文名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NameCn")]
+        [Newtonsoft.Json.JsonProperty("NameCn")]
         public string NameCn{ get; set; }
 
         /// <summary>
         /// 字段英文名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NameEn")]
+        [Newtonsoft.Json.JsonProperty("NameEn")]
         public string NameEn{ get; set; }
 
         /// <summary>
         /// iceberg表是否启用高级配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasAdvancedConfig")]
+        [Newtonsoft.Json.JsonProperty("HasAdvancedConfig")]
         public string HasAdvancedConfig{ get; set; }
 
         /// <summary>
         /// 标注编码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizStandCode")]
+        [Newtonsoft.Json.JsonProperty("BizStandCode")]
         public string BizStandCode{ get; set; }
 
 

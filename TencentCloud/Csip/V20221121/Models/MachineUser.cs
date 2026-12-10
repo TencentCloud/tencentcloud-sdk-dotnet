@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineUser : AbstractModel
+    public class MachineUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>首次采集时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public long? FirstTime{ get; set; }
 
         /// <summary>
         /// <p>GID</p>
         /// </summary>
-        [JsonProperty("Gid")]
+        [Newtonsoft.Json.JsonProperty("Gid")]
         public string Gid{ get; set; }
 
         /// <summary>
         /// <p>Home目录</p>
         /// </summary>
-        [JsonProperty("HomePath")]
+        [Newtonsoft.Json.JsonProperty("HomePath")]
         public string HomePath{ get; set; }
 
         /// <summary>
         /// <p>是否域账号</p>
         /// </summary>
-        [JsonProperty("IsDomain")]
+        [Newtonsoft.Json.JsonProperty("IsDomain")]
         public long? IsDomain{ get; set; }
 
         /// <summary>
         /// <p>是否新增</p>
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public long? IsNew{ get; set; }
 
         /// <summary>
         /// <p>是否root</p>
         /// </summary>
-        [JsonProperty("IsRoot")]
+        [Newtonsoft.Json.JsonProperty("IsRoot")]
         public long? IsRoot{ get; set; }
 
         /// <summary>
         /// <p>是否允许SSH远程登录</p>
         /// </summary>
-        [JsonProperty("IsSshLogin")]
+        [Newtonsoft.Json.JsonProperty("IsSshLogin")]
         public long? IsSshLogin{ get; set; }
 
         /// <summary>
         /// <p>是否有sudo权限</p>
         /// </summary>
-        [JsonProperty("IsSudo")]
+        [Newtonsoft.Json.JsonProperty("IsSudo")]
         public long? IsSudo{ get; set; }
 
         /// <summary>
         /// <p>最近登录时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("LastLoginTime")]
+        [Newtonsoft.Json.JsonProperty("LastLoginTime")]
         public long? LastLoginTime{ get; set; }
 
         /// <summary>
         /// <p>登录方式</p>
         /// </summary>
-        [JsonProperty("LoginType")]
+        [Newtonsoft.Json.JsonProperty("LoginType")]
         public string LoginType{ get; set; }
 
         /// <summary>
         /// <p>主机基本信息</p>
         /// </summary>
-        [JsonProperty("MachineInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineInfo")]
         public MachineBaseInfo MachineInfo{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>密码修改时间</p>
         /// </summary>
-        [JsonProperty("PasswordChangeTime")]
+        [Newtonsoft.Json.JsonProperty("PasswordChangeTime")]
         public string PasswordChangeTime{ get; set; }
 
         /// <summary>
         /// <p>密码到期时间</p>
         /// </summary>
-        [JsonProperty("PasswordDueTime")]
+        [Newtonsoft.Json.JsonProperty("PasswordDueTime")]
         public string PasswordDueTime{ get; set; }
 
         /// <summary>
         /// <p>密码锁定时间（天）</p>
         /// </summary>
-        [JsonProperty("PasswordLockDays")]
+        [Newtonsoft.Json.JsonProperty("PasswordLockDays")]
         public long? PasswordLockDays{ get; set; }
 
         /// <summary>
         /// <p>密码状态</p>
         /// </summary>
-        [JsonProperty("PasswordStatus")]
+        [Newtonsoft.Json.JsonProperty("PasswordStatus")]
         public long? PasswordStatus{ get; set; }
 
         /// <summary>
         /// <p>默认shell路径</p>
         /// </summary>
-        [JsonProperty("Shell")]
+        [Newtonsoft.Json.JsonProperty("Shell")]
         public string Shell{ get; set; }
 
         /// <summary>
         /// <p>shell登录性</p>
         /// </summary>
-        [JsonProperty("ShellLoginStatus")]
+        [Newtonsoft.Json.JsonProperty("ShellLoginStatus")]
         public long? ShellLoginStatus{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>UID</p>
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public string Uid{ get; set; }
 
         /// <summary>
         /// <p>数据更新时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>账号类型，取值：0-访客，1-标准，2-管理员</p>
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public long? UserType{ get; set; }
 
 

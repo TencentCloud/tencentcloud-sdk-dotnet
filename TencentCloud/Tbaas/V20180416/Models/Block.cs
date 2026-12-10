@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Block : AbstractModel
+    public class Block : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 区块编号
         /// </summary>
-        [JsonProperty("BlockNum")]
+        [Newtonsoft.Json.JsonProperty("BlockNum")]
         public ulong? BlockNum{ get; set; }
 
         /// <summary>
         /// 区块数据Hash数值
         /// </summary>
-        [JsonProperty("DataHash")]
+        [Newtonsoft.Json.JsonProperty("DataHash")]
         public string DataHash{ get; set; }
 
         /// <summary>
         /// 区块ID，与区块编号一致
         /// </summary>
-        [JsonProperty("BlockId")]
+        [Newtonsoft.Json.JsonProperty("BlockId")]
         public ulong? BlockId{ get; set; }
 
         /// <summary>
         /// 前一个区块Hash
         /// </summary>
-        [JsonProperty("PreHash")]
+        [Newtonsoft.Json.JsonProperty("PreHash")]
         public string PreHash{ get; set; }
 
         /// <summary>
         /// 区块内的交易数量
         /// </summary>
-        [JsonProperty("TxCount")]
+        [Newtonsoft.Json.JsonProperty("TxCount")]
         public ulong? TxCount{ get; set; }
 
 

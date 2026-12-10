@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchModifyTopicInfo : AbstractModel
+    public class BatchModifyTopicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主题名
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 分区数
         /// </summary>
-        [JsonProperty("PartitionNum")]
+        [Newtonsoft.Json.JsonProperty("PartitionNum")]
         public long? PartitionNum{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// 副本数
         /// </summary>
-        [JsonProperty("ReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNum")]
         public long? ReplicaNum{ get; set; }
 
         /// <summary>
         /// 消息删除策略，可以选择delete 或者compact
         /// </summary>
-        [JsonProperty("CleanUpPolicy")]
+        [Newtonsoft.Json.JsonProperty("CleanUpPolicy")]
         public string CleanUpPolicy{ get; set; }
 
         /// <summary>
         /// 当producer设置request.required.acks为-1时，min.insync.replicas指定replicas的最小数目
         /// </summary>
-        [JsonProperty("MinInsyncReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinInsyncReplicas")]
         public long? MinInsyncReplicas{ get; set; }
 
         /// <summary>
         /// 是否允许非ISR的副本成为Leader
         /// </summary>
-        [JsonProperty("UncleanLeaderElectionEnable")]
+        [Newtonsoft.Json.JsonProperty("UncleanLeaderElectionEnable")]
         public bool? UncleanLeaderElectionEnable{ get; set; }
 
         /// <summary>
         /// topic维度的消息保留时间（毫秒）范围1 分钟到90 天
         /// </summary>
-        [JsonProperty("RetentionMs")]
+        [Newtonsoft.Json.JsonProperty("RetentionMs")]
         public long? RetentionMs{ get; set; }
 
         /// <summary>
         /// topic维度的消息保留大小，单位为Byte，范围1 GB到1024 GB。
         /// </summary>
-        [JsonProperty("RetentionBytes")]
+        [Newtonsoft.Json.JsonProperty("RetentionBytes")]
         public long? RetentionBytes{ get; set; }
 
         /// <summary>
         /// Segment分片滚动的时长（毫秒），范围1 天到90 天
         /// </summary>
-        [JsonProperty("SegmentMs")]
+        [Newtonsoft.Json.JsonProperty("SegmentMs")]
         public long? SegmentMs{ get; set; }
 
         /// <summary>
         /// 批次的消息大小，范围1 KB到12 MB
         /// </summary>
-        [JsonProperty("MaxMessageBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxMessageBytes")]
         public long? MaxMessageBytes{ get; set; }
 
         /// <summary>
         /// 消息保存的时间类型：CreateTime/LogAppendTime
         /// </summary>
-        [JsonProperty("LogMsgTimestampType")]
+        [Newtonsoft.Json.JsonProperty("LogMsgTimestampType")]
         public string LogMsgTimestampType{ get; set; }
 
 

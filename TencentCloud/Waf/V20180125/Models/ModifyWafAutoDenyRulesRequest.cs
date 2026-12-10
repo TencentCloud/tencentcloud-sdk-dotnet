@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWafAutoDenyRulesRequest : AbstractModel
+    public class ModifyWafAutoDenyRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 触发IP封禁的攻击次数阈值，范围为2~100次
         /// </summary>
-        [JsonProperty("AttackThreshold")]
+        [Newtonsoft.Json.JsonProperty("AttackThreshold")]
         public long? AttackThreshold{ get; set; }
 
         /// <summary>
         /// IP封禁统计时间，范围为1-60分钟
         /// </summary>
-        [JsonProperty("TimeThreshold")]
+        [Newtonsoft.Json.JsonProperty("TimeThreshold")]
         public long? TimeThreshold{ get; set; }
 
         /// <summary>
         /// 触发IP封禁后的封禁时间，范围为5~360分钟
         /// </summary>
-        [JsonProperty("DenyTimeThreshold")]
+        [Newtonsoft.Json.JsonProperty("DenyTimeThreshold")]
         public long? DenyTimeThreshold{ get; set; }
 
         /// <summary>
         /// 自动封禁状态，0表示关闭，1表示打开
         /// </summary>
-        [JsonProperty("DefenseStatus")]
+        [Newtonsoft.Json.JsonProperty("DefenseStatus")]
         public long? DefenseStatus{ get; set; }
 
 

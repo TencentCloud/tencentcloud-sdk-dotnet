@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebHookReceiver : AbstractModel
+    public class WebHookReceiver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 接收人名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// webhook地址
         /// </summary>
-        [JsonProperty("Addr")]
+        [Newtonsoft.Json.JsonProperty("Addr")]
         public string Addr{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 目标地域
         /// </summary>
-        [JsonProperty("SCFRegion")]
+        [Newtonsoft.Json.JsonProperty("SCFRegion")]
         public string SCFRegion{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 函数名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("FunctionVersion")]
+        [Newtonsoft.Json.JsonProperty("FunctionVersion")]
         public string FunctionVersion{ get; set; }
 
         /// <summary>
         /// 别名
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
 

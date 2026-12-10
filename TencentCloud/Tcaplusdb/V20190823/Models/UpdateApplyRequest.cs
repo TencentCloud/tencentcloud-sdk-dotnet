@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateApplyRequest : AbstractModel
+    public class UpdateApplyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 申请单状态
         /// </summary>
-        [JsonProperty("ApplyStatus")]
+        [Newtonsoft.Json.JsonProperty("ApplyStatus")]
         public ApplyStatus[] ApplyStatus{ get; set; }
 
 

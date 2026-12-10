@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParallelKeyMapping : AbstractModel
+    public class ParallelKeyMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>并行类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>该并行类型对应的参数 key 列表</p>
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public string[] Keys{ get; set; }
 
 

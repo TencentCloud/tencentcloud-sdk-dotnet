@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyWordLibListData : AbstractModel
+    public class KeyWordLibListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关键词表列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KeyWordLibList")]
+        [Newtonsoft.Json.JsonProperty("KeyWordLibList")]
         public KeyWordLib[] KeyWordLibList{ get; set; }
 
         /// <summary>
         /// 关键词列表总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

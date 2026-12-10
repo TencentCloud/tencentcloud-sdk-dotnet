@@ -17,145 +17,143 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PatientInfo : AbstractModel
+    public class PatientInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 患者姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 患者性别
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// 患者年龄
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public string Age{ get; set; }
 
         /// <summary>
         /// 患者手机号码
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 患者地址
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 患者身份证
         /// </summary>
-        [JsonProperty("IdCard")]
+        [Newtonsoft.Json.JsonProperty("IdCard")]
         public string IdCard{ get; set; }
 
         /// <summary>
         /// 健康卡号
         /// </summary>
-        [JsonProperty("HealthCardNo")]
+        [Newtonsoft.Json.JsonProperty("HealthCardNo")]
         public string HealthCardNo{ get; set; }
 
         /// <summary>
         /// 社保卡号
         /// </summary>
-        [JsonProperty("SocialSecurityCardNo")]
+        [Newtonsoft.Json.JsonProperty("SocialSecurityCardNo")]
         public string SocialSecurityCardNo{ get; set; }
 
         /// <summary>
         /// 出生日期
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// 民族
         /// </summary>
-        [JsonProperty("Ethnicity")]
+        [Newtonsoft.Json.JsonProperty("Ethnicity")]
         public string Ethnicity{ get; set; }
 
         /// <summary>
         /// 婚姻状况
         /// </summary>
-        [JsonProperty("Married")]
+        [Newtonsoft.Json.JsonProperty("Married")]
         public string Married{ get; set; }
 
         /// <summary>
         /// 职业
         /// </summary>
-        [JsonProperty("Profession")]
+        [Newtonsoft.Json.JsonProperty("Profession")]
         public string Profession{ get; set; }
 
         /// <summary>
         /// 教育程度
         /// </summary>
-        [JsonProperty("EducationBackground")]
+        [Newtonsoft.Json.JsonProperty("EducationBackground")]
         public string EducationBackground{ get; set; }
 
         /// <summary>
         /// 国籍
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// 籍贯
         /// </summary>
-        [JsonProperty("BirthPlace")]
+        [Newtonsoft.Json.JsonProperty("BirthPlace")]
         public string BirthPlace{ get; set; }
 
         /// <summary>
         /// 医保类型
         /// </summary>
-        [JsonProperty("MedicalInsuranceType")]
+        [Newtonsoft.Json.JsonProperty("MedicalInsuranceType")]
         public string MedicalInsuranceType{ get; set; }
 
         /// <summary>
         /// 标准化年龄
         /// </summary>
-        [JsonProperty("AgeNorm")]
+        [Newtonsoft.Json.JsonProperty("AgeNorm")]
         public string AgeNorm{ get; set; }
 
         /// <summary>
         /// 民族。该字段已不再使用，请从Ethnicity取值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Nation")]
+        [Newtonsoft.Json.JsonProperty("Nation")]
         [System.Obsolete]
         public string Nation{ get; set; }
 
         /// <summary>
         /// 婚姻代码
         /// </summary>
-        [JsonProperty("MarriedCode")]
+        [Newtonsoft.Json.JsonProperty("MarriedCode")]
         public string MarriedCode{ get; set; }
 
         /// <summary>
         /// 职业代码
         /// </summary>
-        [JsonProperty("ProfessionCode")]
+        [Newtonsoft.Json.JsonProperty("ProfessionCode")]
         public string ProfessionCode{ get; set; }
 
         /// <summary>
         /// 居民医保代码
         /// </summary>
-        [JsonProperty("MedicalInsuranceTypeCode")]
+        [Newtonsoft.Json.JsonProperty("MedicalInsuranceTypeCode")]
         public string MedicalInsuranceTypeCode{ get; set; }
 
         /// <summary>
         /// 床号
         /// </summary>
-        [JsonProperty("BedNo")]
+        [Newtonsoft.Json.JsonProperty("BedNo")]
         public string BedNo{ get; set; }
 
 

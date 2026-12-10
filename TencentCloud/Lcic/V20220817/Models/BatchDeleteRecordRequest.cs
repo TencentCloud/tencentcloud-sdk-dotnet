@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeleteRecordRequest : AbstractModel
+    public class BatchDeleteRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 房间ID列表
         /// </summary>
-        [JsonProperty("RoomIds")]
+        [Newtonsoft.Json.JsonProperty("RoomIds")]
         public long?[] RoomIds{ get; set; }
 
         /// <summary>
         /// 低代码互动课堂的SdkAppId。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
 

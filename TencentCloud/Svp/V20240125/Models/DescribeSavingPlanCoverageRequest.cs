@@ -17,42 +17,64 @@
 
 namespace TencentCloud.Svp.V20240125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSavingPlanCoverageRequest : AbstractModel
+    public class DescribeSavingPlanCoverageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 费用起始日期，格式yyyy-MM-dd
+        /// <p>费用起始日期，格式yyyy-MM-dd</p>
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
-        /// 费用结束日期，格式yyyy-MM-dd
+        /// <p>费用结束日期，格式yyyy-MM-dd</p>
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
-        /// 分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推
+        /// <p>分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// 数量，最大值为200
+        /// <p>数量，最大值为200</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// 取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet
+        /// <p>取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet</p>
         /// </summary>
-        [JsonProperty("PeriodType")]
+        [Newtonsoft.Json.JsonProperty("PeriodType")]
         public ulong? PeriodType{ get; set; }
+
+        /// <summary>
+        /// <p>产品编码</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
+        public string ProductCode{ get; set; }
+
+        /// <summary>
+        /// <p>子产品编码</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
+        public string SubProductCode{ get; set; }
+
+        /// <summary>
+        /// <p>地域id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RegionId")]
+        public ulong? RegionId{ get; set; }
+
+        /// <summary>
+        /// <p>交易类型编码</p><p>枚举值：</p><ul><li>postpay_deduct_h： 小时结</li><li>postpay_deduct_d： 日结</li><li>postpay_deduct_m： 月结</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ActionType")]
+        public string ActionType{ get; set; }
 
 
         /// <summary>
@@ -65,6 +87,10 @@ namespace TencentCloud.Svp.V20240125.Models
             this.SetParamSimple(map, prefix + "Offset", this.Offset);
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
             this.SetParamSimple(map, prefix + "PeriodType", this.PeriodType);
+            this.SetParamSimple(map, prefix + "ProductCode", this.ProductCode);
+            this.SetParamSimple(map, prefix + "SubProductCode", this.SubProductCode);
+            this.SetParamSimple(map, prefix + "RegionId", this.RegionId);
+            this.SetParamSimple(map, prefix + "ActionType", this.ActionType);
         }
     }
 }

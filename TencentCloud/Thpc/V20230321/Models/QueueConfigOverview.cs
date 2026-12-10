@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueueConfigOverview : AbstractModel
+    public class QueueConfigOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 队列名称。
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// 队列中弹性节点数量最小值。取值范围0～200。
         /// </summary>
-        [JsonProperty("MinSize")]
+        [Newtonsoft.Json.JsonProperty("MinSize")]
         public long? MinSize{ get; set; }
 
         /// <summary>
         /// 队列中弹性节点数量最大值。取值范围0～200。
         /// </summary>
-        [JsonProperty("MaxSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSize")]
         public long? MaxSize{ get; set; }
 
         /// <summary>
         /// 是否开启自动扩容。
         /// </summary>
-        [JsonProperty("EnableAutoExpansion")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoExpansion")]
         public bool? EnableAutoExpansion{ get; set; }
 
         /// <summary>
         /// 是否开启自动缩容。
         /// </summary>
-        [JsonProperty("EnableAutoShrink")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoShrink")]
         public bool? EnableAutoShrink{ get; set; }
 
         /// <summary>
         /// 扩容节点配置信息。
         /// </summary>
-        [JsonProperty("ExpansionNodeConfigs")]
+        [Newtonsoft.Json.JsonProperty("ExpansionNodeConfigs")]
         public ExpansionNodeConfigOverview[] ExpansionNodeConfigs{ get; set; }
 
         /// <summary>
         /// 队列中期望的空闲节点数量（包含弹性节点和静态节点）。默认值：0。队列中，处于空闲状态的节点小于此值，集群会扩容弹性节点；处于空闲状态的节点大于此值，集群会缩容弹性节点。
         /// </summary>
-        [JsonProperty("DesiredIdleNodeCapacity")]
+        [Newtonsoft.Json.JsonProperty("DesiredIdleNodeCapacity")]
         public long? DesiredIdleNodeCapacity{ get; set; }
 
         /// <summary>
         /// 队列中期望的总节点数。
         /// </summary>
-        [JsonProperty("DesiredNodeCount")]
+        [Newtonsoft.Json.JsonProperty("DesiredNodeCount")]
         public long? DesiredNodeCount{ get; set; }
 
         /// <summary>
         /// 扩容比例。默认值：100。取值范围：1～100。
         /// 如果扩容比例为50，那么每轮只会扩容当前作业负载所需的50%数量的节点。
         /// </summary>
-        [JsonProperty("ScaleOutRatio")]
+        [Newtonsoft.Json.JsonProperty("ScaleOutRatio")]
         public long? ScaleOutRatio{ get; set; }
 
         /// <summary>
@@ -84,13 +82,13 @@ namespace TencentCloud.Thpc.V20230321.Models
         /// 当作业负载需要扩容节点数量大于此值，当前扩容轮次按照ScaleOutRatio配置的的比例进行扩容。当作业负载需要扩容节点数量小于此值，当前扩容轮次扩容当前作业负载所需数量的节点。
         /// 此参数配合ScaleOutRatio参数进行使用，用于比例扩容场景下，在作业负载所需节点数量较小时，加快收敛速度。
         /// </summary>
-        [JsonProperty("ScaleOutNodeThreshold")]
+        [Newtonsoft.Json.JsonProperty("ScaleOutNodeThreshold")]
         public long? ScaleOutNodeThreshold{ get; set; }
 
         /// <summary>
         /// 每轮扩容最大节点个数。
         /// </summary>
-        [JsonProperty("MaxNodesPerCycle")]
+        [Newtonsoft.Json.JsonProperty("MaxNodesPerCycle")]
         public long? MaxNodesPerCycle{ get; set; }
 
         /// <summary>
@@ -100,7 +98,7 @@ namespace TencentCloud.Thpc.V20230321.Models
         /// - 当ScaleUpMemRatio=0时，会匹配到16GB内存规格的实例,但是由于操作系统内的可用内存为14.9GB小于作业所需的15GB，扩容出来的实例作业无法运行起来。
         /// - 当ScaleUpMemRatio=10时，匹配实例规格会按照15*(1+10%)=16.5GB来进行实例规格匹配，则不会匹配到16GB的实例，而是更大内存规格的实例来保证作业能够被运行起来。
         /// </summary>
-        [JsonProperty("ScaleUpMemRatio")]
+        [Newtonsoft.Json.JsonProperty("ScaleUpMemRatio")]
         public long? ScaleUpMemRatio{ get; set; }
 
 

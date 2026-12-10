@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetVocabStateV3Request : AbstractModel
+    public class SetVocabStateV3Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>词表 id</p>
         /// </summary>
-        [JsonProperty("VocabId")]
+        [Newtonsoft.Json.JsonProperty("VocabId")]
         public string VocabId{ get; set; }
 
         /// <summary>
         /// <p>是否设置为默认词表</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// <p>客户维度唯一标识</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
 

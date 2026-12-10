@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatGatewayInfo : AbstractModel
+    public class NatGatewayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT网关ID
         /// </summary>
-        [JsonProperty("NatId")]
+        [Newtonsoft.Json.JsonProperty("NatId")]
         public string NatId{ get; set; }
 
         /// <summary>
         /// 网关名称
         /// </summary>
-        [JsonProperty("NatName")]
+        [Newtonsoft.Json.JsonProperty("NatName")]
         public string NatName{ get; set; }
 
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 网关创建状态，其中0表示创建中，1表示运行中，2表示创建失败
         /// </summary>
-        [JsonProperty("ProductionStatus")]
+        [Newtonsoft.Json.JsonProperty("ProductionStatus")]
         public ulong? ProductionStatus{ get; set; }
 
         /// <summary>
         /// EIP列表
         /// </summary>
-        [JsonProperty("Eips")]
+        [Newtonsoft.Json.JsonProperty("Eips")]
         public string[] Eips{ get; set; }
 
         /// <summary>
         /// 并发连接数规格，取值为1000000, 3000000, 10000000
         /// </summary>
-        [JsonProperty("MaxConcurrent")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrent")]
         public ulong? MaxConcurrent{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 独占标识，其中0表示共享，1表示独占，默认值为0
         /// </summary>
-        [JsonProperty("Exclusive")]
+        [Newtonsoft.Json.JsonProperty("Exclusive")]
         public ulong? Exclusive{ get; set; }
 
         /// <summary>
         /// 转发模式，其中0表示IP方式，1表示网段方式
         /// </summary>
-        [JsonProperty("ForwardMode")]
+        [Newtonsoft.Json.JsonProperty("ForwardMode")]
         public ulong? ForwardMode{ get; set; }
 
         /// <summary>
         /// 私有网络网段
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// 网关类型，取值为 small，middle，big，分别对应小型、中型、大型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 网关启用状态，1为禁用，0为启用。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public ulong? State{ get; set; }
 
         /// <summary>
         /// 私有网络整型ID
         /// </summary>
-        [JsonProperty("IntVpcId")]
+        [Newtonsoft.Json.JsonProperty("IntVpcId")]
         public ulong? IntVpcId{ get; set; }
 
         /// <summary>
         /// NAT资源ID
         /// </summary>
-        [JsonProperty("NatResourceId")]
+        [Newtonsoft.Json.JsonProperty("NatResourceId")]
         public ulong? NatResourceId{ get; set; }
 
 

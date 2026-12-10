@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEipRequest : AbstractModel
+    public class CreateEipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 申请数量，默认为1, 最大 20
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public ulong? GoodsNum{ get; set; }
 
         /// <summary>
         /// EIP计费方式，flow-流量计费；bandwidth-带宽计费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 带宽设定值（只在带宽计费时生效）
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// EIP模式，目前支持tunnel和fullnat
         /// </summary>
-        [JsonProperty("SetType")]
+        [Newtonsoft.Json.JsonProperty("SetType")]
         public string SetType{ get; set; }
 
         /// <summary>
         /// 是否使用独占集群，0：不使用，1：使用。默认为0
         /// </summary>
-        [JsonProperty("Exclusive")]
+        [Newtonsoft.Json.JsonProperty("Exclusive")]
         public ulong? Exclusive{ get; set; }
 
         /// <summary>
         /// EIP归属私有网络ID，例如vpc-k7j1t2x1
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 指定申请的IP列表
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
 

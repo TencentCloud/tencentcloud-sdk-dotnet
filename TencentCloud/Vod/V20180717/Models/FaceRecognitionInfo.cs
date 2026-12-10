@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceRecognitionInfo : AbstractModel
+    public class FaceRecognitionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>人脸识别任务列表</p>
         /// </summary>
-        [JsonProperty("FaceRecognitionTasks")]
+        [Newtonsoft.Json.JsonProperty("FaceRecognitionTasks")]
         public FaceRecognitionTask[] FaceRecognitionTasks{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjevalCompResult : AbstractModel
+    public class ObjevalCompResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前是哪个指标对应的数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 客观评测对比表格数据点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ObjevalCompMetrics")]
+        [Newtonsoft.Json.JsonProperty("ObjevalCompMetrics")]
         public ObjevalCompMetric[] ObjevalCompMetrics{ get; set; }
 
 

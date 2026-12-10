@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReverseShellEventDescription : AbstractModel
+    public class ReverseShellEventDescription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 解决方案
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// 事件备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 目标地址
         /// </summary>
-        [JsonProperty("DstAddress")]
+        [Newtonsoft.Json.JsonProperty("DstAddress")]
         public string DstAddress{ get; set; }
 
         /// <summary>
         /// 事件最后一次处理的时间
         /// </summary>
-        [JsonProperty("OperationTime")]
+        [Newtonsoft.Json.JsonProperty("OperationTime")]
         public string OperationTime{ get; set; }
 
 

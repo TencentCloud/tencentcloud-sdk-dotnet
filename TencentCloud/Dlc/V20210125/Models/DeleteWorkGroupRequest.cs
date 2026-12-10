@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWorkGroupRequest : AbstractModel
+    public class DeleteWorkGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的工作组Id集合
         /// </summary>
-        [JsonProperty("WorkGroupIds")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupIds")]
         public long?[] WorkGroupIds{ get; set; }
 
 

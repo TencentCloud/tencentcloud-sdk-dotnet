@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportWindowsPatchListRequest : AbstractModel
+    public class ExportWindowsPatchListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>KbNo : string类型 非必填 补丁编号 </li>
         /// <li>Uuid : string类型 非必填 主机uuid</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

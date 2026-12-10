@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMonitorResourceInfoRequest : AbstractModel
+    public class DescribeMonitorResourceInfoRequest : TencentCloud.Common.AbstractModel
     {
         
 

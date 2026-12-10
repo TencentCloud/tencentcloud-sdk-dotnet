@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JSInjectionRule : AbstractModel
+    public class JSInjectionRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则 ID。
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 规则名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 规则优先级，数值越小越优先执行，范围是 0 ~ 100，默认为 0。
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 匹配条件内容。需符合表达式语法，详细规范参见产品文档。
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public string Condition{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> no-injection: 不注入 JavaScript;</li>
         /// <li> inject-sdk-only: 注入当前支持的所有认证方式的 SDK，当前支持：TC-RCE 和 TC-CAPTCHA。注意：若需执行认证检测，请配置挑战规则。</li>
         /// </summary>
-        [JsonProperty("InjectJS")]
+        [Newtonsoft.Json.JsonProperty("InjectJS")]
         public string InjectJS{ get; set; }
 
 

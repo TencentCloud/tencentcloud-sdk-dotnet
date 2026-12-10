@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePendingSubmitTaskListRequest : AbstractModel
+    public class DescribePendingSubmitTaskListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目编号
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 工作流编号
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 任务编号列表
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string[] TaskIdList{ get; set; }
 
 

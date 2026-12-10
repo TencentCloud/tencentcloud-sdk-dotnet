@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GpuInfo : AbstractModel
+    public class GpuInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gpu块数
         /// </summary>
-        [JsonProperty("GpuCount")]
+        [Newtonsoft.Json.JsonProperty("GpuCount")]
         public long? GpuCount{ get; set; }
 
         /// <summary>
         /// Gpu类型
         /// </summary>
-        [JsonProperty("GpuType")]
+        [Newtonsoft.Json.JsonProperty("GpuType")]
         public string GpuType{ get; set; }
 
 

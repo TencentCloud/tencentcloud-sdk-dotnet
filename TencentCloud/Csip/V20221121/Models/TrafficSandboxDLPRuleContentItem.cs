@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxDLPRuleContentItem : AbstractModel
+    public class TrafficSandboxDLPRuleContentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子规则名称
         /// 入参限制：长度 1-128
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 规则内容
         /// 入参限制：正则表达式，最大长度 2048
         /// </summary>
-        [JsonProperty("RuleContent")]
+        [Newtonsoft.Json.JsonProperty("RuleContent")]
         public string RuleContent{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LocationUpdate : AbstractModel
+    public class LocationUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 更新类型，取值：modify_location_name、modify_location_comment、modify_location_properties、modify_file_event_subscription（操作COS文件事件订阅，WeData侧联动不透传TCLake；配合请求顶层FileEventSubscription字段：有值=开启/编辑订阅，未设置=关闭订阅）
         /// </summary>
-        [JsonProperty("UpdateType")]
+        [Newtonsoft.Json.JsonProperty("UpdateType")]
         public string UpdateType{ get; set; }
 
         /// <summary>
         /// 新的备注，可选，UpdateType 为 modify_location_comment 时使用
         /// </summary>
-        [JsonProperty("NewComment")]
+        [Newtonsoft.Json.JsonProperty("NewComment")]
         public string NewComment{ get; set; }
 
         /// <summary>
         /// 新增/修改的属性键值对列表，可选，UpdateType 为 modify_location_properties 时使用
         /// </summary>
-        [JsonProperty("SetProperties")]
+        [Newtonsoft.Json.JsonProperty("SetProperties")]
         public KVPair[] SetProperties{ get; set; }
 
         /// <summary>
         /// 要移除的属性key列表，可选，UpdateType 为 modify_location_properties 时使用
         /// </summary>
-        [JsonProperty("RemoveProperties")]
+        [Newtonsoft.Json.JsonProperty("RemoveProperties")]
         public string[] RemoveProperties{ get; set; }
 
         /// <summary>
         /// 新的名称，可选，UpdateType 为 modify_location_name 时使用
         /// </summary>
-        [JsonProperty("NewName")]
+        [Newtonsoft.Json.JsonProperty("NewName")]
         public string NewName{ get; set; }
 
 

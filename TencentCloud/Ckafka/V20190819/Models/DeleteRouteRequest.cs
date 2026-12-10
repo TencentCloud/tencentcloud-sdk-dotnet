@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRouteRequest : AbstractModel
+    public class DeleteRouteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ckafka集群实例Id,可通过[DescribeInstances](https://cloud.tencent.com/document/product/597/40835)接口获取
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 路由id,可通过[DescribeRoute](https://cloud.tencent.com/document/product/597/45484)接口获取
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public long? RouteId{ get; set; }
 
         /// <summary>
         /// 调用方appId
         /// </summary>
-        [JsonProperty("CallerAppid")]
+        [Newtonsoft.Json.JsonProperty("CallerAppid")]
         public long? CallerAppid{ get; set; }
 
         /// <summary>
         /// 设置定时删除路由时间,仅类型为公网路由支持定时删除,可选择未来的24小时的任意时间
         /// </summary>
-        [JsonProperty("DeleteRouteTime")]
+        [Newtonsoft.Json.JsonProperty("DeleteRouteTime")]
         public string DeleteRouteTime{ get; set; }
 
 

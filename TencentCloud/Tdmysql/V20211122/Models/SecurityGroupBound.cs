@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupBound : AbstractModel
+    public class SecurityGroupBound : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 来源 IP 或 IP 段，例如192.168.0.0/16
         /// </summary>
-        [JsonProperty("CidrIp")]
+        [Newtonsoft.Json.JsonProperty("CidrIp")]
         public string CidrIp{ get; set; }
 
         /// <summary>
         /// 策略，ACCEPT 或者 DROP
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("PortRange")]
+        [Newtonsoft.Json.JsonProperty("PortRange")]
         public string PortRange{ get; set; }
 
         /// <summary>
         /// 网络协议，支持 UDP、TCP 等
         /// </summary>
-        [JsonProperty("IpProtocol")]
+        [Newtonsoft.Json.JsonProperty("IpProtocol")]
         public string IpProtocol{ get; set; }
 
 

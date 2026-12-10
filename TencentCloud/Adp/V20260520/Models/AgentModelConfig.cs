@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentModelConfig : AbstractModel
+    public class AgentModelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型唯一id</p>
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// <p>模型别名</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>模型上下文长度字符限制</p>
         /// </summary>
-        [JsonProperty("ContextWordsLimit")]
+        [Newtonsoft.Json.JsonProperty("ContextWordsLimit")]
         public ulong? ContextWordsLimit{ get; set; }
 
         /// <summary>
         /// <p>指令长度字符限制</p>
         /// </summary>
-        [JsonProperty("InstructionsWordsLimit")]
+        [Newtonsoft.Json.JsonProperty("InstructionsWordsLimit")]
         public ulong? InstructionsWordsLimit{ get; set; }
 
         /// <summary>
         /// <p>模型参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelParameters")]
+        [Newtonsoft.Json.JsonProperty("ModelParameters")]
         public ModelParams ModelParameters{ get; set; }
 
 

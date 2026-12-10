@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExampleDifficulties : AbstractModel
+    public class ExampleDifficulties : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>案例难度</p>
         /// </summary>
-        [JsonProperty("Difficulty")]
+        [Newtonsoft.Json.JsonProperty("Difficulty")]
         public string Difficulty{ get; set; }
 
 

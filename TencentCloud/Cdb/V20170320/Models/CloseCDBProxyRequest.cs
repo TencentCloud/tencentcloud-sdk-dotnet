@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloseCDBProxyRequest : AbstractModel
+    public class CloseCDBProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。可通过 [DescribeDBInstances](https://cloud.tencent.com/document/product/236/15872) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 代理组 ID。可通过 [DescribeCdbProxyInfo](https://cloud.tencent.com/document/api/236/90585) 接口获取。
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// 是否只关闭读写分离，取值："true" | "false"，默认为"false"
         /// </summary>
-        [JsonProperty("OnlyCloseRW")]
+        [Newtonsoft.Json.JsonProperty("OnlyCloseRW")]
         public bool? OnlyCloseRW{ get; set; }
 
 

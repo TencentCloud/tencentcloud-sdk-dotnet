@@ -17,227 +17,225 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachinePrintedInvoice : AbstractModel
+    public class MachinePrintedInvoice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发票名称
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 是否存在二维码（1：有，0：无）
         /// </summary>
-        [JsonProperty("QRCodeMark")]
+        [Newtonsoft.Json.JsonProperty("QRCodeMark")]
         public long? QRCodeMark{ get; set; }
 
         /// <summary>
         /// 发票代码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 发票号码
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// 开票日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 校验码
         /// </summary>
-        [JsonProperty("CheckCode")]
+        [Newtonsoft.Json.JsonProperty("CheckCode")]
         public string CheckCode{ get; set; }
 
         /// <summary>
         /// 密码区
         /// </summary>
-        [JsonProperty("Ciphertext")]
+        [Newtonsoft.Json.JsonProperty("Ciphertext")]
         public string Ciphertext{ get; set; }
 
         /// <summary>
         /// 种类
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 税前金额
         /// </summary>
-        [JsonProperty("PretaxAmount")]
+        [Newtonsoft.Json.JsonProperty("PretaxAmount")]
         public string PretaxAmount{ get; set; }
 
         /// <summary>
         /// 价税合计（小写）
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// 价税合计（大写）
         /// </summary>
-        [JsonProperty("TotalCn")]
+        [Newtonsoft.Json.JsonProperty("TotalCn")]
         public string TotalCn{ get; set; }
 
         /// <summary>
         /// 合计税额
         /// </summary>
-        [JsonProperty("Tax")]
+        [Newtonsoft.Json.JsonProperty("Tax")]
         public string Tax{ get; set; }
 
         /// <summary>
         /// 行业分类
         /// </summary>
-        [JsonProperty("IndustryClass")]
+        [Newtonsoft.Json.JsonProperty("IndustryClass")]
         public string IndustryClass{ get; set; }
 
         /// <summary>
         /// 销售方名称
         /// </summary>
-        [JsonProperty("Seller")]
+        [Newtonsoft.Json.JsonProperty("Seller")]
         public string Seller{ get; set; }
 
         /// <summary>
         /// 销售方纳税人识别号
         /// </summary>
-        [JsonProperty("SellerTaxID")]
+        [Newtonsoft.Json.JsonProperty("SellerTaxID")]
         public string SellerTaxID{ get; set; }
 
         /// <summary>
         /// 销售方地址电话
         /// </summary>
-        [JsonProperty("SellerAddrTel")]
+        [Newtonsoft.Json.JsonProperty("SellerAddrTel")]
         public string SellerAddrTel{ get; set; }
 
         /// <summary>
         /// 销售方银行账号
         /// </summary>
-        [JsonProperty("SellerBankAccount")]
+        [Newtonsoft.Json.JsonProperty("SellerBankAccount")]
         public string SellerBankAccount{ get; set; }
 
         /// <summary>
         /// 购买方名称
         /// </summary>
-        [JsonProperty("Buyer")]
+        [Newtonsoft.Json.JsonProperty("Buyer")]
         public string Buyer{ get; set; }
 
         /// <summary>
         /// 购买方纳税人识别号
         /// </summary>
-        [JsonProperty("BuyerTaxID")]
+        [Newtonsoft.Json.JsonProperty("BuyerTaxID")]
         public string BuyerTaxID{ get; set; }
 
         /// <summary>
         /// 购买方地址电话
         /// </summary>
-        [JsonProperty("BuyerAddrTel")]
+        [Newtonsoft.Json.JsonProperty("BuyerAddrTel")]
         public string BuyerAddrTel{ get; set; }
 
         /// <summary>
         /// 购买方银行账号
         /// </summary>
-        [JsonProperty("BuyerBankAccount")]
+        [Newtonsoft.Json.JsonProperty("BuyerBankAccount")]
         public string BuyerBankAccount{ get; set; }
 
         /// <summary>
         /// 发票消费类型
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// 省
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// 市
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 是否有公司印章（0：没有，1：有）
         /// </summary>
-        [JsonProperty("CompanySealMark")]
+        [Newtonsoft.Json.JsonProperty("CompanySealMark")]
         public long? CompanySealMark{ get; set; }
 
         /// <summary>
         /// 是否为浙江/广东通用机打发票（0：没有，1：有）
         /// </summary>
-        [JsonProperty("ElectronicMark")]
+        [Newtonsoft.Json.JsonProperty("ElectronicMark")]
         public long? ElectronicMark{ get; set; }
 
         /// <summary>
         /// 开票人
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// 收款人
         /// </summary>
-        [JsonProperty("Receiptor")]
+        [Newtonsoft.Json.JsonProperty("Receiptor")]
         public string Receiptor{ get; set; }
 
         /// <summary>
         /// 复核人
         /// </summary>
-        [JsonProperty("Reviewer")]
+        [Newtonsoft.Json.JsonProperty("Reviewer")]
         public string Reviewer{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 经办人支付信息
         /// </summary>
-        [JsonProperty("PaymentInfo")]
+        [Newtonsoft.Json.JsonProperty("PaymentInfo")]
         public string PaymentInfo{ get; set; }
 
         /// <summary>
         /// 经办人取票用户
         /// </summary>
-        [JsonProperty("TicketPickupUser")]
+        [Newtonsoft.Json.JsonProperty("TicketPickupUser")]
         public string TicketPickupUser{ get; set; }
 
         /// <summary>
         /// 经办人商户号
         /// </summary>
-        [JsonProperty("MerchantNumber")]
+        [Newtonsoft.Json.JsonProperty("MerchantNumber")]
         public string MerchantNumber{ get; set; }
 
         /// <summary>
         /// 经办人订单号
         /// </summary>
-        [JsonProperty("OrderNumber")]
+        [Newtonsoft.Json.JsonProperty("OrderNumber")]
         public string OrderNumber{ get; set; }
 
         /// <summary>
         /// 条目
         /// </summary>
-        [JsonProperty("GeneralMachineItems")]
+        [Newtonsoft.Json.JsonProperty("GeneralMachineItems")]
         public GeneralMachineItem[] GeneralMachineItems{ get; set; }
 
 

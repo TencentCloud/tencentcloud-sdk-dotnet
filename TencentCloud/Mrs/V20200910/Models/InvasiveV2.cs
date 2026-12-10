@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvasiveV2 : AbstractModel
+    public class InvasiveV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 索引
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long?[] Index{ get; set; }
 
         /// <summary>
         /// 部位
         /// </summary>
-        [JsonProperty("Part")]
+        [Newtonsoft.Json.JsonProperty("Part")]
         public Part Part{ get; set; }
 
         /// <summary>
         /// 阴性或阳性
         /// </summary>
-        [JsonProperty("Positive")]
+        [Newtonsoft.Json.JsonProperty("Positive")]
         public string Positive{ get; set; }
 
         /// <summary>
         /// 原文
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public string Src{ get; set; }
 
         /// <summary>
         /// 原文对应坐标
         /// </summary>
-        [JsonProperty("Coords")]
+        [Newtonsoft.Json.JsonProperty("Coords")]
         public Coord[] Coords{ get; set; }
 
 

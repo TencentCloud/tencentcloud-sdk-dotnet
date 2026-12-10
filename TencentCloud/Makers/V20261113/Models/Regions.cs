@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Regions : AbstractModel
+    public class Regions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>中国大陆地域</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mainland")]
+        [Newtonsoft.Json.JsonProperty("Mainland")]
         public string[] Mainland{ get; set; }
 
         /// <summary>
         /// <p>海外地域</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Overseas")]
+        [Newtonsoft.Json.JsonProperty("Overseas")]
         public string[] Overseas{ get; set; }
 
 

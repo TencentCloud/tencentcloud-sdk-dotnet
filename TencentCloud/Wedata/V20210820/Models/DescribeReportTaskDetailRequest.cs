@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReportTaskDetailRequest : AbstractModel
+    public class DescribeReportTaskDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎任务id
         /// </summary>
-        [JsonProperty("EngineTaskId")]
+        [Newtonsoft.Json.JsonProperty("EngineTaskId")]
         public string EngineTaskId{ get; set; }
 
 

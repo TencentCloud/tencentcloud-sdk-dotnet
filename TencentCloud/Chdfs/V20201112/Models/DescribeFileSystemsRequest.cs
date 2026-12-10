@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFileSystemsRequest : AbstractModel
+    public class DescribeFileSystemsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 起始文件系统ID标记
         /// </summary>
-        [JsonProperty("FileSystemIdMarker")]
+        [Newtonsoft.Json.JsonProperty("FileSystemIdMarker")]
         public string FileSystemIdMarker{ get; set; }
 
 

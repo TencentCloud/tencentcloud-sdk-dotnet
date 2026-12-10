@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FullTextInfo : AbstractModel
+    public class FullTextInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否大小写敏感
         /// </summary>
-        [JsonProperty("CaseSensitive")]
+        [Newtonsoft.Json.JsonProperty("CaseSensitive")]
         public bool? CaseSensitive{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 仅支持英文符号、\n\t\r及转义符\；
         /// 注意：\n\t\r本身已被转义，直接使用双引号包裹即可作为入参，无需再次转义。使用API Explorer进行调试时请使用JSON参数输入方式，以避免\n\t\r被重复转义
         /// </summary>
-        [JsonProperty("Tokenizer")]
+        [Newtonsoft.Json.JsonProperty("Tokenizer")]
         public string Tokenizer{ get; set; }
 
         /// <summary>
         /// 是否包含中文
         /// </summary>
-        [JsonProperty("ContainZH")]
+        [Newtonsoft.Json.JsonProperty("ContainZH")]
         public bool? ContainZH{ get; set; }
 
 

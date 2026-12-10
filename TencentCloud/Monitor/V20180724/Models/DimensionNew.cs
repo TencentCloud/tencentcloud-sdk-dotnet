@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DimensionNew : AbstractModel
+    public class DimensionNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>维度 key 标示，后台英文名</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>维度 key 名称，中英文前台展示名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>是否必选</p>
         /// </summary>
-        [JsonProperty("IsRequired")]
+        [Newtonsoft.Json.JsonProperty("IsRequired")]
         public bool? IsRequired{ get; set; }
 
         /// <summary>
         /// <p>支持的操作符列表</p>
         /// </summary>
-        [JsonProperty("Operators")]
+        [Newtonsoft.Json.JsonProperty("Operators")]
         public Operator[] Operators{ get; set; }
 
         /// <summary>
         /// <p>是否支持多选</p>
         /// </summary>
-        [JsonProperty("IsMultiple")]
+        [Newtonsoft.Json.JsonProperty("IsMultiple")]
         public bool? IsMultiple{ get; set; }
 
         /// <summary>
         /// <p>创建后是否可以修改</p>
         /// </summary>
-        [JsonProperty("IsMutable")]
+        [Newtonsoft.Json.JsonProperty("IsMutable")]
         public bool? IsMutable{ get; set; }
 
         /// <summary>
         /// <p>是否展示给用户</p>
         /// </summary>
-        [JsonProperty("IsVisible")]
+        [Newtonsoft.Json.JsonProperty("IsVisible")]
         public bool? IsVisible{ get; set; }
 
         /// <summary>
         /// <p>能否用来过滤策略列表</p>
         /// </summary>
-        [JsonProperty("CanFilterPolicy")]
+        [Newtonsoft.Json.JsonProperty("CanFilterPolicy")]
         public bool? CanFilterPolicy{ get; set; }
 
         /// <summary>
         /// <p>能否用来过滤告警历史</p>
         /// </summary>
-        [JsonProperty("CanFilterHistory")]
+        [Newtonsoft.Json.JsonProperty("CanFilterHistory")]
         public bool? CanFilterHistory{ get; set; }
 
         /// <summary>
         /// <p>能否作为聚合维度</p>
         /// </summary>
-        [JsonProperty("CanGroupBy")]
+        [Newtonsoft.Json.JsonProperty("CanGroupBy")]
         public bool? CanGroupBy{ get; set; }
 
         /// <summary>
         /// <p>是否必须作为聚合维度</p>
         /// </summary>
-        [JsonProperty("MustGroupBy")]
+        [Newtonsoft.Json.JsonProperty("MustGroupBy")]
         public bool? MustGroupBy{ get; set; }
 
         /// <summary>
         /// <p>前端翻译要替换的 key</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShowValueReplace")]
+        [Newtonsoft.Json.JsonProperty("ShowValueReplace")]
         public string ShowValueReplace{ get; set; }
 
 

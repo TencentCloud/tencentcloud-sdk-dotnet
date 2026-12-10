@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBackupVaultAttributeRequest : AbstractModel
+    public class ModifyBackupVaultAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份库ID
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
         /// <summary>
         /// 备份库名称
         /// </summary>
-        [JsonProperty("VaultName")]
+        [Newtonsoft.Json.JsonProperty("VaultName")]
         public string VaultName{ get; set; }
 
         /// <summary>
         /// 备份库描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

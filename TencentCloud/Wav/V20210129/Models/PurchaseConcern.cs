@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PurchaseConcern : AbstractModel
+    public class PurchaseConcern : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 购车关注点code
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 购车关注点描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

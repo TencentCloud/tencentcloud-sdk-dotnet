@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterVirtualNodePoolRequest : AbstractModel
+    public class ModifyClusterVirtualNodePoolRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID，通过DescribeClusters接口获取</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>节点池ID，通过DescribeNodePools接口获取</p>
         /// </summary>
-        [JsonProperty("NodePoolId")]
+        [Newtonsoft.Json.JsonProperty("NodePoolId")]
         public string NodePoolId{ get; set; }
 
         /// <summary>
         /// <p>节点池名称，必须修改至少一个参数</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>安全组ID列表，必须修改至少一个参数</p>
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// <p>虚拟节点label，必须修改至少一个参数</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// <p>虚拟节点taint，必须修改至少一个参数</p>
         /// </summary>
-        [JsonProperty("Taints")]
+        [Newtonsoft.Json.JsonProperty("Taints")]
         public Taint[] Taints{ get; set; }
 
         /// <summary>
         /// <p>删除保护开关，必须修改至少一个参数</p>
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
         /// <summary>
         /// <p>子网分配策略</p>
         /// </summary>
-        [JsonProperty("SubnetAllocationPolicy")]
+        [Newtonsoft.Json.JsonProperty("SubnetAllocationPolicy")]
         public SubnetAllocationPolicy SubnetAllocationPolicy{ get; set; }
 
 

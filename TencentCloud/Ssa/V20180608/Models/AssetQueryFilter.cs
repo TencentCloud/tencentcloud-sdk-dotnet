@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetQueryFilter : AbstractModel
+    public class AssetQueryFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询参数
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public QueryFilter[] Filter{ get; set; }
 
         /// <summary>
         /// 查询连接符，1 and  ，2 or
         /// </summary>
-        [JsonProperty("Logic")]
+        [Newtonsoft.Json.JsonProperty("Logic")]
         public ulong? Logic{ get; set; }
 
 

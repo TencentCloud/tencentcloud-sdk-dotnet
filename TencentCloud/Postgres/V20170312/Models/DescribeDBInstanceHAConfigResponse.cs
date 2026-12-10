@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstanceHAConfigResponse : AbstractModel
+    public class DescribeDBInstanceHAConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主从同步方式：</p><li>Semi-sync：半同步</li><li>Async：异步</li>
         /// </summary>
-        [JsonProperty("SyncMode")]
+        [Newtonsoft.Json.JsonProperty("SyncMode")]
         public string SyncMode{ get; set; }
 
         /// <summary>
         /// <p>高可用备机最大延迟数据量。备节点延迟数据量小于等于该值，且备节点延迟时间小于等于MaxStandbyLag时，可以切换为主节点。</p><li>单位：byte</li><li>参数范围：[1073741824, 322122547200]</li>
         /// </summary>
-        [JsonProperty("MaxStandbyLatency")]
+        [Newtonsoft.Json.JsonProperty("MaxStandbyLatency")]
         public ulong? MaxStandbyLatency{ get; set; }
 
         /// <summary>
         /// <p>高可用备机最大延迟时间。备节点延迟时间小于等于该值，且备节点延迟数据量小于等于MaxStandbyLatency时，可以切换为主节点。</p><li>单位：s</li><li>参数范围：[5, 10]</li>
         /// </summary>
-        [JsonProperty("MaxStandbyLag")]
+        [Newtonsoft.Json.JsonProperty("MaxStandbyLag")]
         public ulong? MaxStandbyLag{ get; set; }
 
         /// <summary>
         /// <p>同步备机最大延迟数据量。备机延迟数据量小于等于该值，且该备机延迟时间小于等于MaxSyncStandbyLag时，则该备机采用同步复制；否则，采用异步复制。<br>该参数值针对SyncMode设置为Semi-sync的实例有效。<br>异步实例该字段返回null。<br>半同步实例禁止退化为异步复制时，该字段返回null。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxSyncStandbyLatency")]
+        [Newtonsoft.Json.JsonProperty("MaxSyncStandbyLatency")]
         public ulong? MaxSyncStandbyLatency{ get; set; }
 
         /// <summary>
         /// <p>同步备机最大延迟时间。备机延迟时间小于等于该值，且该备机延迟数据量小于等于MaxSyncStandbyLatency时，则该备机采用同步复制；否则，采用异步复制。<br>该参数值针对SyncMode设置为Semi-sync的实例有效。<br>异步实例不返回该字段。<br>半同步实例禁止退化为异步复制时，不返回该字段。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxSyncStandbyLag")]
+        [Newtonsoft.Json.JsonProperty("MaxSyncStandbyLag")]
         public ulong? MaxSyncStandbyLag{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

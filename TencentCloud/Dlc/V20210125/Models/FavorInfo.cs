@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FavorInfo : AbstractModel
+    public class FavorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 优先事项
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// Catalog名称
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// DataBase名称
         /// </summary>
-        [JsonProperty("DataBase")]
+        [Newtonsoft.Json.JsonProperty("DataBase")]
         public string DataBase{ get; set; }
 
         /// <summary>
         /// Table名称
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
 

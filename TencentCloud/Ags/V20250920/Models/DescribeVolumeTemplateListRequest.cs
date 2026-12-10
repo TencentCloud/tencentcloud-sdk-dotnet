@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVolumeTemplateListRequest : AbstractModel
+    public class DescribeVolumeTemplateListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>VolumeTemplate ID 精确过滤列表，单次最多 100 个，格式为 volt-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("VolumeTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("VolumeTemplateIds")]
         public string[] VolumeTemplateIds{ get; set; }
 
         /// <summary>
         /// <p>VolumeTemplate 名称精确过滤列表</p>
         /// </summary>
-        [JsonProperty("VolumeTemplateNames")]
+        [Newtonsoft.Json.JsonProperty("VolumeTemplateNames")]
         public string[] VolumeTemplateNames{ get; set; }
 
         /// <summary>
         /// <p>通用过滤条件；不同 Filter 之间为 AND，同一 Filter 的 Values 之间为 OR</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>分页偏移量，从 0 开始，默认值为 0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>单次返回数量，默认值为 20，最大值为 100</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

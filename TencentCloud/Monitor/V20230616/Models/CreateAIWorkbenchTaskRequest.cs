@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAIWorkbenchTaskRequest : AbstractModel
+    public class CreateAIWorkbenchTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>任务描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>关联 Agent ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>提示词模板</p>
         /// </summary>
-        [JsonProperty("PromptTemplate")]
+        [Newtonsoft.Json.JsonProperty("PromptTemplate")]
         public string PromptTemplate{ get; set; }
 
         /// <summary>
         /// <p>输出格式: markdown / json</p>
         /// </summary>
-        [JsonProperty("OutputFormat")]
+        [Newtonsoft.Json.JsonProperty("OutputFormat")]
         public string OutputFormat{ get; set; }
 
         /// <summary>
         /// <p>触发类型: manual / cron / webhook</p>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// <p>Cron 表达式</p>
         /// </summary>
-        [JsonProperty("CronExpr")]
+        [Newtonsoft.Json.JsonProperty("CronExpr")]
         public string CronExpr{ get; set; }
 
         /// <summary>
         /// <p>Cron 时区</p>
         /// </summary>
-        [JsonProperty("CronTimezone")]
+        [Newtonsoft.Json.JsonProperty("CronTimezone")]
         public string CronTimezone{ get; set; }
 
         /// <summary>
         /// <p>关联资源地图 ID</p>
         /// </summary>
-        [JsonProperty("ResourceMapId")]
+        [Newtonsoft.Json.JsonProperty("ResourceMapId")]
         public string ResourceMapId{ get; set; }
 
         /// <summary>
         /// <p>技能 ID 列表</p>
         /// </summary>
-        [JsonProperty("SkillIds")]
+        [Newtonsoft.Json.JsonProperty("SkillIds")]
         public string[] SkillIds{ get; set; }
 
         /// <summary>
         /// <p>MCP 端点 ID 列表</p>
         /// </summary>
-        [JsonProperty("McpEndpointIds")]
+        [Newtonsoft.Json.JsonProperty("McpEndpointIds")]
         public string[] McpEndpointIds{ get; set; }
 
         /// <summary>
         /// <p>超时时间(秒)</p>
         /// </summary>
-        [JsonProperty("TimeoutSec")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSec")]
         public long? TimeoutSec{ get; set; }
 
         /// <summary>
         /// <p>重试次数</p>
         /// </summary>
-        [JsonProperty("RetryCount")]
+        [Newtonsoft.Json.JsonProperty("RetryCount")]
         public long? RetryCount{ get; set; }
 
         /// <summary>
         /// <p>是否启用</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

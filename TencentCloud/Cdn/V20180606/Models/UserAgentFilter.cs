@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserAgentFilter : AbstractModel
+    public class UserAgentFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// off：关闭
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// UA黑白名单生效规则列表，不能超过10条规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FilterRules")]
+        [Newtonsoft.Json.JsonProperty("FilterRules")]
         public UserAgentFilterRule[] FilterRules{ get; set; }
 
 

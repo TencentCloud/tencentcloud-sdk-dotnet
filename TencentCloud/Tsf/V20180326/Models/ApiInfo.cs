@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiInfo : AbstractModel
+    public class ApiInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间Id，若为外部API,为固定值："namespace-external"
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 服务Id，若为外部API,为固定值："ms-external"
         /// </summary>
-        [JsonProperty("MicroserviceId")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceId")]
         public string MicroserviceId{ get; set; }
 
         /// <summary>
         /// API path
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Api 请求
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 请求映射
         /// </summary>
-        [JsonProperty("PathMapping")]
+        [Newtonsoft.Json.JsonProperty("PathMapping")]
         public string PathMapping{ get; set; }
 
         /// <summary>
         /// api所在服务host,限定外部Api填写。格式: `http://127.0.0.1:8080`
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// api描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

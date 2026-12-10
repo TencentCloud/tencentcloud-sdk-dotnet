@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Script : AbstractModel
+    public class Script : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 脚本Id，长度36字节。
         /// </summary>
-        [JsonProperty("ScriptId")]
+        [Newtonsoft.Json.JsonProperty("ScriptId")]
         public string ScriptId{ get; set; }
 
         /// <summary>
         /// 脚本名称，长度0-25。
         /// </summary>
-        [JsonProperty("ScriptName")]
+        [Newtonsoft.Json.JsonProperty("ScriptName")]
         public string ScriptName{ get; set; }
 
         /// <summary>
         /// 脚本描述，长度0-50。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScriptDesc")]
+        [Newtonsoft.Json.JsonProperty("ScriptDesc")]
         public string ScriptDesc{ get; set; }
 
         /// <summary>
         /// 默认关联数据库。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// SQL描述，长度0-10000。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SQLStatement")]
+        [Newtonsoft.Json.JsonProperty("SQLStatement")]
         public string SQLStatement{ get; set; }
 
         /// <summary>
         /// 更新时间戳， 单位：ms。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

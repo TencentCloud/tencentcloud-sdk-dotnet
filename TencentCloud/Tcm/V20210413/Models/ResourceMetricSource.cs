@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceMetricSource : AbstractModel
+    public class ResourceMetricSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源名称 cpu/memory
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 目标平均利用率
         /// </summary>
-        [JsonProperty("TargetAverageUtilization")]
+        [Newtonsoft.Json.JsonProperty("TargetAverageUtilization")]
         public long? TargetAverageUtilization{ get; set; }
 
         /// <summary>
         /// 目标平均值
         /// </summary>
-        [JsonProperty("TargetAverageValue")]
+        [Newtonsoft.Json.JsonProperty("TargetAverageValue")]
         public string TargetAverageValue{ get; set; }
 
 

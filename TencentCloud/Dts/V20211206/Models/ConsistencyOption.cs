@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsistencyOption : AbstractModel
+    public class ConsistencyOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一致性检测类型: full(全量检测迁移对象)、noCheck(不检测)、notConfigured(未配置)
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 校验对象选择。枚举值：sameAsMigrate-与迁移同步任务相同、custom-用户自定义，搭配Objects操作
         /// </summary>
-        [JsonProperty("ObjectMode")]
+        [Newtonsoft.Json.JsonProperty("ObjectMode")]
         public string ObjectMode{ get; set; }
 
         /// <summary>
         /// 校验对象
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public DatabaseTableObject Objects{ get; set; }
 
         /// <summary>
         /// 校验配置
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public CompareOptions Options{ get; set; }
 
 

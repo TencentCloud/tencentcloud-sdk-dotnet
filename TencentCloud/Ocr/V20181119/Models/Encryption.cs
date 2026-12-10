@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Encryption : AbstractModel
+    public class Encryption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 有加密需求的用户，接入传入kms的CiphertextBlob（Base64编码），关于数据加密可查阅[敏感数据加密指引](https://cloud.tencent.com/document/product/866/106048)文档。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CiphertextBlob")]
+        [Newtonsoft.Json.JsonProperty("CiphertextBlob")]
         public string CiphertextBlob{ get; set; }
 
         /// <summary>
         /// 有加密需求的用户，传入CBC加密的初始向量（客户自定义字符串，长度16字符，Base64编码）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Iv")]
+        [Newtonsoft.Json.JsonProperty("Iv")]
         public string Iv{ get; set; }
 
         /// <summary>
         /// 加密使用的算法（支持'AES-256-CBC'、'SM4-GCM'），不传默认为'AES-256-CBC'
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Algorithm")]
+        [Newtonsoft.Json.JsonProperty("Algorithm")]
         public string Algorithm{ get; set; }
 
         /// <summary>
         /// SM4-GCM算法生成的消息摘要（校验消息完整性时使用）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public string[] TagList{ get; set; }
 
         /// <summary>
         /// 在使用加密服务时，指定要被加密的字段。本接口默认为EncryptedBody
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EncryptList")]
+        [Newtonsoft.Json.JsonProperty("EncryptList")]
         public string[] EncryptList{ get; set; }
 
 

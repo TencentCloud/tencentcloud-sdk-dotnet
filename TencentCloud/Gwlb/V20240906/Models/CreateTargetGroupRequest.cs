@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTargetGroupRequest : AbstractModel
+    public class CreateTargetGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目标组名称。命名规则：1-80 个英文字母、汉字等国际通用语言字符，数字，连接线“-”、下划线“_”等常见字符（禁止Unicode补充字符，如emoji表情、生僻汉字等）。</p>
         /// </summary>
-        [JsonProperty("TargetGroupName")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupName")]
         public string TargetGroupName{ get; set; }
 
         /// <summary>
         /// <p>网关负载均衡后端目标组所属的网络 ID，如vpc-12345678，可以通过 <a href="https://cloud.tencent.com/document/product/215/15778">DescribeVpcs</a>  接口获取。 不填此参数则默认为DefaultVPC。</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>目标组的默认端口， 后续添加服务器时可使用该默认端口。Port和TargetGroupInstances.N中的port二者必填其一。仅支持6081。</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// <p>目标组绑定的后端服务器</p>
         /// </summary>
-        [JsonProperty("TargetGroupInstances")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupInstances")]
         public TargetGroupInstance[] TargetGroupInstances{ get; set; }
 
         /// <summary>
         /// <p>网关负载均衡目标组协议。</p><ul><li>TENCENT_GENEVE ：GENEVE 标准协议</li><li>AWS_GENEVE：GENEVE 兼容协议</li></ul>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>健康检查设置。</p>
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public TargetGroupHealthCheck HealthCheck{ get; set; }
 
         /// <summary>
         /// <p>均衡算法。</p><ul><li>IP_HASH_2_CONSISTENT：二元组一致性哈希</li><li>IP_HASH_3_CONSISTENT：三元组一致性哈希</li><li>IP_HASH_5_CONSISTENT：五元组一致性哈希</li></ul>
         /// </summary>
-        [JsonProperty("ScheduleAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("ScheduleAlgorithm")]
         public string ScheduleAlgorithm{ get; set; }
 
         /// <summary>
         /// <p>是否支持全死全活。默认支持。</p>
         /// </summary>
-        [JsonProperty("AllDeadToAlive")]
+        [Newtonsoft.Json.JsonProperty("AllDeadToAlive")]
         public bool? AllDeadToAlive{ get; set; }
 
         /// <summary>
         /// <p>标签。</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>流量分发方式</p><ul><li>STATELESS：无状态</li><li>STATEFUL： 有状态</li></ul>
         /// </summary>
-        [JsonProperty("ForwardingMode")]
+        [Newtonsoft.Json.JsonProperty("ForwardingMode")]
         public string ForwardingMode{ get; set; }
 
         /// <summary>
         /// <p>重新调度功能内的解绑后端服务开关，开关打开后解绑后端服务会触发重新调度。</p>
         /// </summary>
-        [JsonProperty("RescheduleUnbindRs")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnbindRs")]
         public bool? RescheduleUnbindRs{ get; set; }
 
         /// <summary>
         /// <p>解绑RS后开启重调度的时间，可配置0s-3600s，默认0s</p>
         /// </summary>
-        [JsonProperty("RescheduleUnbindRsStartTime")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnbindRsStartTime")]
         public long? RescheduleUnbindRsStartTime{ get; set; }
 
         /// <summary>
         /// <p>重新调度功能内的后端服务健康探测异常开关，开关打开后后端服务健康检查异常会触发重新调度。</p>
         /// </summary>
-        [JsonProperty("RescheduleUnhealthy")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnhealthy")]
         public bool? RescheduleUnhealthy{ get; set; }
 
         /// <summary>
         /// <p>后端服务健康探测异常后开启重调度的时间，可配置0s-3600s，默认0s</p>
         /// </summary>
-        [JsonProperty("RescheduleUnhealthyStartTime")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnhealthyStartTime")]
         public long? RescheduleUnhealthyStartTime{ get; set; }
 
 

@@ -17,114 +17,124 @@
 
 namespace TencentCloud.Svp.V20240125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SavingPlanCoverageDetail : AbstractModel
+    public class SavingPlanCoverageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源 ID：账单中出账对象 ID，不同产品因资源形态不同，资源内容不完全相同，如云服务器 CVM 为对应的实例 ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>地域ID</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// <p>产品编码</p>
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// <p>子产品编码</p>
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// <p>费用起始日期，格式yyyy-MM-dd</p>
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// <p>费用结束日期，格式yyyy-MM-dd，目前与StartDate相等</p>
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// <p>节省计划覆盖金额（即节省计划支付金额）</p>
         /// </summary>
-        [JsonProperty("SpCoveredAmount")]
+        [Newtonsoft.Json.JsonProperty("SpCoveredAmount")]
         public float? SpCoveredAmount{ get; set; }
 
         /// <summary>
         /// <p>节省计划未覆盖金额（即优惠后总价）</p>
         /// </summary>
-        [JsonProperty("SpUncoveredAmount")]
+        [Newtonsoft.Json.JsonProperty("SpUncoveredAmount")]
         public float? SpUncoveredAmount{ get; set; }
 
         /// <summary>
         /// <p>总支出（即节省计划未覆盖金额 + 节省计划覆盖金额）</p>
         /// </summary>
-        [JsonProperty("TotalRealAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalRealAmount")]
         public float? TotalRealAmount{ get; set; }
 
         /// <summary>
         /// <p>按量计费预期金额（即折前价 * 折扣）</p>
         /// </summary>
-        [JsonProperty("ExpectedAmount")]
+        [Newtonsoft.Json.JsonProperty("ExpectedAmount")]
         public float? ExpectedAmount{ get; set; }
 
         /// <summary>
         /// <p>覆盖率结果，取值为百分比值，取值范围[0,100]</p>
         /// </summary>
-        [JsonProperty("SpCoverage")]
+        [Newtonsoft.Json.JsonProperty("SpCoverage")]
         public float? SpCoverage{ get; set; }
 
         /// <summary>
         /// <p>支付者昵称</p>
         /// </summary>
-        [JsonProperty("PayerUinName")]
+        [Newtonsoft.Json.JsonProperty("PayerUinName")]
         public string PayerUinName{ get; set; }
 
         /// <summary>
         /// <p>使用者昵称</p>
         /// </summary>
-        [JsonProperty("OwnerUinName")]
+        [Newtonsoft.Json.JsonProperty("OwnerUinName")]
         public string OwnerUinName{ get; set; }
 
         /// <summary>
         /// <p>支付者uin</p>
         /// </summary>
-        [JsonProperty("PayerUin")]
+        [Newtonsoft.Json.JsonProperty("PayerUin")]
         public string PayerUin{ get; set; }
 
         /// <summary>
         /// <p>计费项名称</p>
         /// </summary>
-        [JsonProperty("SubBillingItemName")]
+        [Newtonsoft.Json.JsonProperty("SubBillingItemName")]
         public string SubBillingItemName{ get; set; }
 
         /// <summary>
         /// <p>计费细项名称</p>
         /// </summary>
-        [JsonProperty("BillingItemName")]
+        [Newtonsoft.Json.JsonProperty("BillingItemName")]
         public string BillingItemName{ get; set; }
 
         /// <summary>
         /// <p>子产品名称</p>
         /// </summary>
-        [JsonProperty("SubProductName")]
+        [Newtonsoft.Json.JsonProperty("SubProductName")]
         public string SubProductName{ get; set; }
+
+        /// <summary>
+        /// <p>交易类型编码</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ActionType")]
+        public string ActionType{ get; set; }
+
+        /// <summary>
+        /// <p>交易类型名称</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ActionName")]
+        public string ActionName{ get; set; }
 
 
         /// <summary>
@@ -149,6 +159,8 @@ namespace TencentCloud.Svp.V20240125.Models
             this.SetParamSimple(map, prefix + "SubBillingItemName", this.SubBillingItemName);
             this.SetParamSimple(map, prefix + "BillingItemName", this.BillingItemName);
             this.SetParamSimple(map, prefix + "SubProductName", this.SubProductName);
+            this.SetParamSimple(map, prefix + "ActionType", this.ActionType);
+            this.SetParamSimple(map, prefix + "ActionName", this.ActionName);
         }
     }
 }

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterRuntimeConfigRequest : AbstractModel
+    public class ModifyClusterRuntimeConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，必填
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 运行时版本需依据指定的Kubernetes版本进行设置。典型情况为，在升级过程中因版本冲突而需要调整运行时版本时。
         /// </summary>
-        [JsonProperty("DstK8SVersion")]
+        [Newtonsoft.Json.JsonProperty("DstK8SVersion")]
         public string DstK8SVersion{ get; set; }
 
         /// <summary>
         /// 需要修改集群运行时填写
         /// </summary>
-        [JsonProperty("ClusterRuntimeConfig")]
+        [Newtonsoft.Json.JsonProperty("ClusterRuntimeConfig")]
         public RuntimeConfig ClusterRuntimeConfig{ get; set; }
 
         /// <summary>
         /// 需要修改节点池运行时，填需要修改的部分
         /// </summary>
-        [JsonProperty("NodePoolRuntimeConfig")]
+        [Newtonsoft.Json.JsonProperty("NodePoolRuntimeConfig")]
         public NodePoolRuntime[] NodePoolRuntimeConfig{ get; set; }
 
 

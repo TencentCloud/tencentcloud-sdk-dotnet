@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Multiple : AbstractModel
+    public class Multiple : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 原文位置
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long?[] Index{ get; set; }
 
         /// <summary>
         /// 原文
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public string Src{ get; set; }
 
         /// <summary>
         /// 值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

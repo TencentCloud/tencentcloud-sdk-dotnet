@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusInstanceInitStatusResponse : AbstractModel
+    public class DescribePrometheusInstanceInitStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,34 +29,34 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// running 初始化完成，运行中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 初始化任务步骤
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Steps")]
+        [Newtonsoft.Json.JsonProperty("Steps")]
         public TaskStepInfo[] Steps{ get; set; }
 
         /// <summary>
         /// 实例eks集群ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EksClusterId")]
+        [Newtonsoft.Json.JsonProperty("EksClusterId")]
         public string EksClusterId{ get; set; }
 
         /// <summary>
         /// eks集群内pod的安全组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

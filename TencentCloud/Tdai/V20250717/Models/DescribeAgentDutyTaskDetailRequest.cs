@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentDutyTaskDetailRequest : AbstractModel
+    public class DescribeAgentDutyTaskDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务参数列表
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public Parameter[] Parameters{ get; set; }
 
 

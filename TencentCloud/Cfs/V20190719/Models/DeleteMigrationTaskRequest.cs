@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMigrationTaskRequest : AbstractModel
+    public class DeleteMigrationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 迁移任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

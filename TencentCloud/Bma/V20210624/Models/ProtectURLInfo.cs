@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectURLInfo : AbstractModel
+    public class ProtectURLInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 保护网站ID
         /// </summary>
-        [JsonProperty("ProtectURLId")]
+        [Newtonsoft.Json.JsonProperty("ProtectURLId")]
         public long? ProtectURLId{ get; set; }
 
         /// <summary>
         /// 保护网站
         /// </summary>
-        [JsonProperty("ProtectURL")]
+        [Newtonsoft.Json.JsonProperty("ProtectURL")]
         public string ProtectURL{ get; set; }
 
         /// <summary>
         /// 保护网站名称
         /// </summary>
-        [JsonProperty("ProtectWeb")]
+        [Newtonsoft.Json.JsonProperty("ProtectWeb")]
         public string ProtectWeb{ get; set; }
 
         /// <summary>
         /// 保护网站审核状态 1-审核中 2-审核不通过 3-审核通过
         /// </summary>
-        [JsonProperty("ProtectURLStatus")]
+        [Newtonsoft.Json.JsonProperty("ProtectURLStatus")]
         public long? ProtectURLStatus{ get; set; }
 
         /// <summary>
         /// 网站审核不通过原因
         /// </summary>
-        [JsonProperty("ProtectURLNote")]
+        [Newtonsoft.Json.JsonProperty("ProtectURLNote")]
         public string ProtectURLNote{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

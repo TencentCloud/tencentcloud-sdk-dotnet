@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchCommandRequest : AbstractModel
+    public class SearchCommandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 搜索区间的开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 搜索区间的结束时间，不填默认为开始时间到现在为止
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 姓名
         /// </summary>
-        [JsonProperty("RealName")]
+        [Newtonsoft.Json.JsonProperty("RealName")]
         public string RealName{ get; set; }
 
         /// <summary>
         /// 资产实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 资产名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 资产的公网IP
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 资产的内网IP
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 执行的命令
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public string Cmd{ get; set; }
 
         /// <summary>
         /// Cmd字段是前端传值是否进行base64.
         /// 0:否，1：是
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public ulong? Encoding{ get; set; }
 
         /// <summary>
         /// 根据拦截状态进行过滤：1 - 已执行，2 - 被阻断
         /// </summary>
-        [JsonProperty("AuditAction")]
+        [Newtonsoft.Json.JsonProperty("AuditAction")]
         public ulong?[] AuditAction{ get; set; }
 
         /// <summary>
         /// 每页容量，默认20，最大200
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移位置，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

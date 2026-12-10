@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomRule : AbstractModel
+    public class CustomRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 码规则ID
         /// </summary>
-        [JsonProperty("CustomId")]
+        [Newtonsoft.Json.JsonProperty("CustomId")]
         public string CustomId{ get; set; }
 
         /// <summary>
         /// 码规则名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 商户ID
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// 码ID长度
         /// </summary>
-        [JsonProperty("CodeLength")]
+        [Newtonsoft.Json.JsonProperty("CodeLength")]
         public ulong? CodeLength{ get; set; }
 
         /// <summary>
         /// 规则状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 码段配置
         /// </summary>
-        [JsonProperty("CodeParts")]
+        [Newtonsoft.Json.JsonProperty("CodeParts")]
         public CodePart[] CodeParts{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

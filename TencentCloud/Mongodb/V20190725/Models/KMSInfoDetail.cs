@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KMSInfoDetail : AbstractModel
+    public class KMSInfoDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主密钥 ID。
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 主密钥名称。
         /// </summary>
-        [JsonProperty("KeyName")]
+        [Newtonsoft.Json.JsonProperty("KeyName")]
         public string KeyName{ get; set; }
 
         /// <summary>
         /// 实例与密钥绑定时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -47,25 +45,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - Enabled：开启。
         /// - Disabled：不开启。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 密钥用途。
         /// </summary>
-        [JsonProperty("KeyUsage")]
+        [Newtonsoft.Json.JsonProperty("KeyUsage")]
         public string KeyUsage{ get; set; }
 
         /// <summary>
         /// 密钥来源。
         /// </summary>
-        [JsonProperty("KeyOrigin")]
+        [Newtonsoft.Json.JsonProperty("KeyOrigin")]
         public string KeyOrigin{ get; set; }
 
         /// <summary>
         /// kms所在地域。
         /// </summary>
-        [JsonProperty("KmsRegion")]
+        [Newtonsoft.Json.JsonProperty("KmsRegion")]
         public string KmsRegion{ get; set; }
 
 

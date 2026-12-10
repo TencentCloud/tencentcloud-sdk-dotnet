@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Ticket : AbstractModel
+    public class Ticket : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据库主键</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>工单ID,id-s3ed4r5e</p>
         /// </summary>
-        [JsonProperty("TicketId")]
+        [Newtonsoft.Json.JsonProperty("TicketId")]
         public string TicketId{ get; set; }
 
         /// <summary>
         /// <p>工单类型，0-运维访问工单，1-权限工单, 2-数据库变更工单,3-自动执行命令/脚本工单</p>
         /// </summary>
-        [JsonProperty("TicketType")]
+        [Newtonsoft.Json.JsonProperty("TicketType")]
         public ulong? TicketType{ get; set; }
 
         /// <summary>
         /// <p>acl权限</p>
         /// </summary>
-        [JsonProperty("Acl")]
+        [Newtonsoft.Json.JsonProperty("Acl")]
         public Acl Acl{ get; set; }
 
         /// <summary>
         /// <p>运维开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>运维结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>工单状态，0待提交(草稿)，1待审批，2批准，3已执行，4驳回,5删除，6过期</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>申请时间</p>
         /// </summary>
-        [JsonProperty("ApplyTime")]
+        [Newtonsoft.Json.JsonProperty("ApplyTime")]
         public string ApplyTime{ get; set; }
 
         /// <summary>
         /// <p>申请人用户Id</p>
         /// </summary>
-        [JsonProperty("ApplyUser")]
+        [Newtonsoft.Json.JsonProperty("ApplyUser")]
         public ulong? ApplyUser{ get; set; }
 
         /// <summary>
         /// <p>审批人uin</p>
         /// </summary>
-        [JsonProperty("ApproveUser")]
+        [Newtonsoft.Json.JsonProperty("ApproveUser")]
         public string ApproveUser{ get; set; }
 
         /// <summary>
         /// <p>工单审批备注</p>
         /// </summary>
-        [JsonProperty("ApproveDesc")]
+        [Newtonsoft.Json.JsonProperty("ApproveDesc")]
         public string ApproveDesc{ get; set; }
 
         /// <summary>
         /// <p>acl权限Id</p>
         /// </summary>
-        [JsonProperty("AclId")]
+        [Newtonsoft.Json.JsonProperty("AclId")]
         public ulong? AclId{ get; set; }
 
         /// <summary>
         /// <p>待审批状态下，可以审批的人</p>
         /// </summary>
-        [JsonProperty("ApproveUserSet")]
+        [Newtonsoft.Json.JsonProperty("ApproveUserSet")]
         public string[] ApproveUserSet{ get; set; }
 
         /// <summary>
         /// <p>审批人信息</p>
         /// </summary>
-        [JsonProperty("ApproveUserInfoSet")]
+        [Newtonsoft.Json.JsonProperty("ApproveUserInfoSet")]
         public DepartmentManagerUser[] ApproveUserInfoSet{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>申请权限</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>审批时间</p>
         /// </summary>
-        [JsonProperty("ApproveTime")]
+        [Newtonsoft.Json.JsonProperty("ApproveTime")]
         public string ApproveTime{ get; set; }
 
         /// <summary>
         /// <p>部门ID</p>
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// <p>部门名称</p>
         /// </summary>
-        [JsonProperty("DepartmentName")]
+        [Newtonsoft.Json.JsonProperty("DepartmentName")]
         public string DepartmentName{ get; set; }
 
         /// <summary>
         /// <p>部门Sequence</p>
         /// </summary>
-        [JsonProperty("DepartmentSequence")]
+        [Newtonsoft.Json.JsonProperty("DepartmentSequence")]
         public ulong? DepartmentSequence{ get; set; }
 
         /// <summary>
         /// <p>申请人用户名</p>
         /// </summary>
-        [JsonProperty("ApplyUserName")]
+        [Newtonsoft.Json.JsonProperty("ApplyUserName")]
         public string ApplyUserName{ get; set; }
 
         /// <summary>
         /// <p>申请人真实姓名</p>
         /// </summary>
-        [JsonProperty("ApplyRealName")]
+        [Newtonsoft.Json.JsonProperty("ApplyRealName")]
         public string ApplyRealName{ get; set; }
 
         /// <summary>
         /// <p>申请时间戳，微妙</p>
         /// </summary>
-        [JsonProperty("ApplyTimeVersion")]
+        [Newtonsoft.Json.JsonProperty("ApplyTimeVersion")]
         public long? ApplyTimeVersion{ get; set; }
 
 

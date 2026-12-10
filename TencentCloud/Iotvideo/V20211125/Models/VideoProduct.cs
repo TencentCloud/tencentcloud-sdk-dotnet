@@ -17,98 +17,96 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoProduct : AbstractModel
+    public class VideoProduct : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 产品设备类型（普通设备)	1.普通设备
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public ulong? DeviceType{ get; set; }
 
         /// <summary>
         /// 认证方式：2：PSK
         /// </summary>
-        [JsonProperty("EncryptionType")]
+        [Newtonsoft.Json.JsonProperty("EncryptionType")]
         public ulong? EncryptionType{ get; set; }
 
         /// <summary>
         /// 设备功能码
         /// </summary>
-        [JsonProperty("Features")]
+        [Newtonsoft.Json.JsonProperty("Features")]
         public string[] Features{ get; set; }
 
         /// <summary>
         /// 操作系统
         /// </summary>
-        [JsonProperty("ChipOs")]
+        [Newtonsoft.Json.JsonProperty("ChipOs")]
         public string ChipOs{ get; set; }
 
         /// <summary>
         /// 芯片厂商id
         /// </summary>
-        [JsonProperty("ChipManufactureId")]
+        [Newtonsoft.Json.JsonProperty("ChipManufactureId")]
         public string ChipManufactureId{ get; set; }
 
         /// <summary>
         /// 芯片id
         /// </summary>
-        [JsonProperty("ChipId")]
+        [Newtonsoft.Json.JsonProperty("ChipId")]
         public string ChipId{ get; set; }
 
         /// <summary>
         /// 产品描述信息
         /// </summary>
-        [JsonProperty("ProductDescription")]
+        [Newtonsoft.Json.JsonProperty("ProductDescription")]
         public string ProductDescription{ get; set; }
 
         /// <summary>
         /// 创建时间unix时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间unix时间戳
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// 连接类型，wifi表示WIFI连接，cellular表示4G连接
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// 产品品类,113:摄像头,567:儿童手表,595:可视对讲门锁
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public ulong? CategoryId{ get; set; }
 
         /// <summary>
         /// 产品有效年限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductVaildYears")]
+        [Newtonsoft.Json.JsonProperty("ProductVaildYears")]
         public ulong? ProductVaildYears{ get; set; }
 
 

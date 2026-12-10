@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancer : AbstractModel
+    public class LoadBalancer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,88 +27,88 @@ namespace TencentCloud.Tcm.V20210413.Models
         /// OPEN：公网属性， INTERNAL：内网属性。
         /// 只读。
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
         /// <summary>
         /// 负载均衡实例所在的子网（仅对内网VPC型LB有意义），只读。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// TRAFFIC_POSTPAID_BY_HOUR 按流量按小时后计费 ; BANDWIDTH_POSTPAID_BY_HOUR 按带宽按小时后计费;只读。
         /// </summary>
-        [JsonProperty("InternetChargeType")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeType")]
         public string InternetChargeType{ get; set; }
 
         /// <summary>
         /// 最大出带宽，单位Mbps，仅对公网属性的LB生效，默认值 10
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 可用区 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneID")]
+        [Newtonsoft.Json.JsonProperty("ZoneID")]
         public string ZoneID{ get; set; }
 
         /// <summary>
         /// 运营商类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VipIsp")]
+        [Newtonsoft.Json.JsonProperty("VipIsp")]
         public string VipIsp{ get; set; }
 
         /// <summary>
         /// TGW Group 名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TgwGroupName")]
+        [Newtonsoft.Json.JsonProperty("TgwGroupName")]
         public string TgwGroupName{ get; set; }
 
         /// <summary>
         /// IP 类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AddressIPVersion")]
+        [Newtonsoft.Json.JsonProperty("AddressIPVersion")]
         public string AddressIPVersion{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 内网独占集群配置列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtensiveClusters")]
+        [Newtonsoft.Json.JsonProperty("ExtensiveClusters")]
         public ExtensiveClusters ExtensiveClusters{ get; set; }
 
         /// <summary>
         /// 负载均衡跨地域配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CrossRegionConfig")]
+        [Newtonsoft.Json.JsonProperty("CrossRegionConfig")]
         public CrossRegionConfig CrossRegionConfig{ get; set; }
 
         /// <summary>
         /// 设置跨可用区容灾时的主可用区ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MasterZoneID")]
+        [Newtonsoft.Json.JsonProperty("MasterZoneID")]
         public string MasterZoneID{ get; set; }
 
         /// <summary>
         /// 设置跨可用区容灾时的备可用区ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SlaveZoneID")]
+        [Newtonsoft.Json.JsonProperty("SlaveZoneID")]
         public string SlaveZoneID{ get; set; }
 
 

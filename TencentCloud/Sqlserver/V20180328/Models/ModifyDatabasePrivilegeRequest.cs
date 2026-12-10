@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDatabasePrivilegeRequest : AbstractModel
+    public class ModifyDatabasePrivilegeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库实例ID，形如mssql-njj2mtpl
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 数据库权限变更信息
         /// </summary>
-        [JsonProperty("DataBaseSet")]
+        [Newtonsoft.Json.JsonProperty("DataBaseSet")]
         public DataBasePrivilegeModifyInfo[] DataBaseSet{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaleInfo : AbstractModel
+    public class SaleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>手动设置的flag标志，true表示售罄，false表示可售。</p>
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public bool? Flag{ get; set; }
 
         /// <summary>
         /// <p>ckafka版本号(1.1.1/2.4.2/0.10.2/3.9.2)</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>专业版、标准版标志</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>售罄标志：true售罄</p>
         /// </summary>
-        [JsonProperty("SoldOut")]
+        [Newtonsoft.Json.JsonProperty("SoldOut")]
         public bool? SoldOut{ get; set; }
 
 

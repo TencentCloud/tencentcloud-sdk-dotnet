@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDiagnoseSettingsRequest : AbstractModel
+    public class GetDiagnoseSettingsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

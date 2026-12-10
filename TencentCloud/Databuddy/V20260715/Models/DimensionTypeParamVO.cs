@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DimensionTypeParamVO : AbstractModel
+    public class DimensionTypeParamVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间单位: 1-NANOSECOND 2-MICROSECOND 3-MILLISECOND 4-SECOND 5-MINUTE 6-HOUR 7-DAY 8-WEEK 9-MONTH 10-QUARTER 11-YEAR -999-UNKNOW
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WindowUnit")]
+        [Newtonsoft.Json.JsonProperty("WindowUnit")]
         public long? WindowUnit{ get; set; }
 
         /// <summary>
         /// 时间格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
         /// <summary>
         /// 时间精度: 1-YEAR 2-MONTH 3-DAY 4-HOUR 5-MINUTE 6-SECOND 7-MILLISECOND 8-WEEK 9-QUARTER -999-UNKNOW
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimePrecision")]
+        [Newtonsoft.Json.JsonProperty("TimePrecision")]
         public long? TimePrecision{ get; set; }
 
         /// <summary>
         /// 字典表ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DictCodeId")]
+        [Newtonsoft.Json.JsonProperty("DictCodeId")]
         public string DictCodeId{ get; set; }
 
         /// <summary>
         /// 是否开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsStart")]
+        [Newtonsoft.Json.JsonProperty("IsStart")]
         public bool? IsStart{ get; set; }
 
         /// <summary>
         /// 是否结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsEnd")]
+        [Newtonsoft.Json.JsonProperty("IsEnd")]
         public bool? IsEnd{ get; set; }
 
         /// <summary>
         /// 字典项列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DictItems")]
+        [Newtonsoft.Json.JsonProperty("DictItems")]
         public DictItemVO[] DictItems{ get; set; }
 
 

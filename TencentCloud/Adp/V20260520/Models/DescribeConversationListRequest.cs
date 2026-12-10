@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConversationListRequest : AbstractModel
+    public class DescribeConversationListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>会话类型，传 CONVERSATION_TYPE_UNSPECIFIED 表示全部 枚举值: 0-CONVERSATION_TYPE_UNSPECIFIED(未指定；列表查询时表示全部), 1-CONVERSATION_TYPE_VISITOR(访客端体验), 2-CONVERSATION_TYPE_EVALUATION(评测), 5-CONVERSATION_TYPE_API(API 接入), 10-CONVERSATION_TYPE_WORKFLOW(工作流调试), 20-CONVERSATION_TYPE_SHARE(分享链接)</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Type=CONVERSATION_TYPE_API 时必填，应用密钥</p>
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// <p>关键词</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>限制数目（整型），配合Offset使用</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>子账户Uin</p>
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
         /// <summary>
         /// <p>主账户Uin</p>
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// <p>偏移量（整型），配合Limit使用，从0开始</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>Type=CONVERSATION_TYPE_SHARE 时必填，分享码</p>
         /// </summary>
-        [JsonProperty("ShareCode")]
+        [Newtonsoft.Json.JsonProperty("ShareCode")]
         public string ShareCode{ get; set; }
 
         /// <summary>
         /// <p>Type=CONVERSATION_TYPE_API 时必填，访客ID</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>用户端 AgentId，当需要查询基于用户端 AgentId 创建的会话时使用</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
 

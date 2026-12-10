@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CanFixVulInfo : AbstractModel
+    public class CanFixVulInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞id
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// 该漏洞可修复的主机信息
         /// </summary>
-        [JsonProperty("HostList")]
+        [Newtonsoft.Json.JsonProperty("HostList")]
         public VulInfoHostInfo[] HostList{ get; set; }
 
         /// <summary>
         /// 修复提示tag
         /// </summary>
-        [JsonProperty("FixTag")]
+        [Newtonsoft.Json.JsonProperty("FixTag")]
         public string[] FixTag{ get; set; }
 
         /// <summary>
         /// 漏洞分类1 web cms漏洞,2应用漏洞,4linux软件漏洞,5windows系统漏洞
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public ulong? VulCategory{ get; set; }
 
 

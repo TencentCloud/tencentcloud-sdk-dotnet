@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDocumentRequest : AbstractModel
+    public class CreateDocumentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 低代码互动课堂的SdkAppId。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 文档地址。
         /// </summary>
-        [JsonProperty("DocumentUrl")]
+        [Newtonsoft.Json.JsonProperty("DocumentUrl")]
         public string DocumentUrl{ get; set; }
 
         /// <summary>
         /// 文档名称。
         /// </summary>
-        [JsonProperty("DocumentName")]
+        [Newtonsoft.Json.JsonProperty("DocumentName")]
         public string DocumentName{ get; set; }
 
         /// <summary>
         /// 文档所有者的Id
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Lcic.V20220817.Models
         ///  - ppt课件内嵌视频或纯视频课件，在上传课件时，云api会进行转码，以确保视频分辨率不超过页面录制最大分辨率。
         ///  - h5课件中内嵌音视频内容时，由于平台无法获取视频内容，因此在制作环节需确保视频分辨率不超过页面录制最大分辨率。
         /// </summary>
-        [JsonProperty("TranscodeType")]
+        [Newtonsoft.Json.JsonProperty("TranscodeType")]
         public ulong? TranscodeType{ get; set; }
 
         /// <summary>
@@ -67,19 +65,19 @@ namespace TencentCloud.Lcic.V20220817.Models
         /// 0 私有文档（默认）
         /// 1 公共文档
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public ulong? Permission{ get; set; }
 
         /// <summary>
         /// 文档后缀名。
         /// </summary>
-        [JsonProperty("DocumentType")]
+        [Newtonsoft.Json.JsonProperty("DocumentType")]
         public string DocumentType{ get; set; }
 
         /// <summary>
         /// 文档大小，单位 字节
         /// </summary>
-        [JsonProperty("DocumentSize")]
+        [Newtonsoft.Json.JsonProperty("DocumentSize")]
         public ulong? DocumentSize{ get; set; }
 
         /// <summary>
@@ -89,14 +87,14 @@ namespace TencentCloud.Lcic.V20220817.Models
         /// 2. 自动翻页：移除PPT上所有自动翻页设置，并设置为单击鼠标翻页
         /// 3. 已损坏音视频：移除PPT上对损坏音视频的引用
         /// </summary>
-        [JsonProperty("AutoHandleUnsupportedElement")]
+        [Newtonsoft.Json.JsonProperty("AutoHandleUnsupportedElement")]
         public bool? AutoHandleUnsupportedElement{ get; set; }
 
         /// <summary>
         /// 转码后文档的最小分辨率，不传、传空字符串或分辨率格式错误则使用文档原分辨率。该参数仅对TranscodeType=1的课件生效。示例：1280x720，注意分辨率宽高中间为英文字母"xyz"的"x"
         /// 示例值：1280x720
         /// </summary>
-        [JsonProperty("MinScaleResolution")]
+        [Newtonsoft.Json.JsonProperty("MinScaleResolution")]
         public string MinScaleResolution{ get; set; }
 
 

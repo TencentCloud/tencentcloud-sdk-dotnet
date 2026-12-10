@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GatewayInstanceSchemeAndPorts : AbstractModel
+    public class GatewayInstanceSchemeAndPorts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 端口协议，可选HTTP、HTTPS、TCP和UDP
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
         /// <summary>
         /// 端口列表
         /// </summary>
-        [JsonProperty("PortList")]
+        [Newtonsoft.Json.JsonProperty("PortList")]
         public ulong?[] PortList{ get; set; }
 
 

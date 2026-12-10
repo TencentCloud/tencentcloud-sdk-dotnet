@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConfigRequest : AbstractModel
+    public class DescribePolicyConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业组织Id。可以调用[DescribeOrganization](https://cloud.tencent.com/document/product/850/67059)获取
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public ulong? OrganizationId{ get; set; }
 
         /// <summary>
         /// 策略类型。默认值0，取值范围：0-服务控制策略、1-标签策略
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

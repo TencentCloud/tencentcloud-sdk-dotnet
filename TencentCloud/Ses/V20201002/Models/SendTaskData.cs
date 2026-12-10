@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendTaskData : AbstractModel
+    public class SendTaskData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// 发信地址
         /// </summary>
-        [JsonProperty("FromEmailAddress")]
+        [Newtonsoft.Json.JsonProperty("FromEmailAddress")]
         public string FromEmailAddress{ get; set; }
 
         /// <summary>
         /// 收件人列表Id
         /// </summary>
-        [JsonProperty("ReceiverId")]
+        [Newtonsoft.Json.JsonProperty("ReceiverId")]
         public ulong? ReceiverId{ get; set; }
 
         /// <summary>
         /// 任务状态 1 待开始 5 发送中 6 今日暂停发送  7 发信异常 10 发送完成
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public ulong? TaskStatus{ get; set; }
 
         /// <summary>
         /// 任务类型 1 即时 2 定时 3 周期
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public ulong? TaskType{ get; set; }
 
         /// <summary>
         /// 任务请求发信数量
         /// </summary>
-        [JsonProperty("RequestCount")]
+        [Newtonsoft.Json.JsonProperty("RequestCount")]
         public ulong? RequestCount{ get; set; }
 
         /// <summary>
         /// 已经发送数量
         /// </summary>
-        [JsonProperty("SendCount")]
+        [Newtonsoft.Json.JsonProperty("SendCount")]
         public ulong? SendCount{ get; set; }
 
         /// <summary>
         /// 缓存数量
         /// </summary>
-        [JsonProperty("CacheCount")]
+        [Newtonsoft.Json.JsonProperty("CacheCount")]
         public ulong? CacheCount{ get; set; }
 
         /// <summary>
         /// 任务创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 邮件主题
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
         /// <summary>
         /// 模板和模板数据
         /// </summary>
-        [JsonProperty("Template")]
+        [Newtonsoft.Json.JsonProperty("Template")]
         public Template Template{ get; set; }
 
         /// <summary>
         /// 周期任务参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CycleParam")]
+        [Newtonsoft.Json.JsonProperty("CycleParam")]
         public CycleEmailParam CycleParam{ get; set; }
 
         /// <summary>
         /// 定时任务参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimedParam")]
+        [Newtonsoft.Json.JsonProperty("TimedParam")]
         public TimedEmailParam TimedParam{ get; set; }
 
         /// <summary>
         /// 任务异常信息
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// 收件人列表名称
         /// </summary>
-        [JsonProperty("ReceiversName")]
+        [Newtonsoft.Json.JsonProperty("ReceiversName")]
         public string ReceiversName{ get; set; }
 
 

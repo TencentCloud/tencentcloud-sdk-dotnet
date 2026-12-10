@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReplayDataRequest : AbstractModel
+    public class DescribeReplayDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>回放id</p>
         /// </summary>
-        [JsonProperty("ReplayId")]
+        [Newtonsoft.Json.JsonProperty("ReplayId")]
         public string ReplayId{ get; set; }
 
         /// <summary>
         /// <p>session id</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>segment id</p>
         /// </summary>
-        [JsonProperty("SegmentId")]
+        [Newtonsoft.Json.JsonProperty("SegmentId")]
         public long? SegmentId{ get; set; }
 
         /// <summary>
         /// <p>单个录制分片解压后的最大允许字节数</p><p>取值范围：[1, 8388608]</p><p>单位：字节（Byte）</p>
         /// </summary>
-        [JsonProperty("MaxDecodedBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxDecodedBytes")]
         public long? MaxDecodedBytes{ get; set; }
 
 

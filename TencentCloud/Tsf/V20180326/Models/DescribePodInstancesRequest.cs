@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePodInstancesRequest : AbstractModel
+    public class DescribePodInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部署组ID，可通过调用[DescribeContainerGroups](https://cloud.tencent.com/document/api/649/36068)查询已创建的部署组列表或登录控制台进行查看；也可以调用[CreateContainGroup](https://cloud.tencent.com/document/api/649/36075)创建新的部署组。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 偏移量，取值从0开始
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页个数，默认为20， 取值应为1~50
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 用于通过PodName字段过滤返回结果。
         /// </summary>
-        [JsonProperty("PodNameList")]
+        [Newtonsoft.Json.JsonProperty("PodNameList")]
         public string[] PodNameList{ get; set; }
 
         /// <summary>
         /// 新老版本pod批次标识，old表示老版本，new表示新版本。
         /// </summary>
-        [JsonProperty("DeployVersion")]
+        [Newtonsoft.Json.JsonProperty("DeployVersion")]
         public string DeployVersion{ get; set; }
 
         /// <summary>
         /// 实例所属任务ID，登录控制台进行查看。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

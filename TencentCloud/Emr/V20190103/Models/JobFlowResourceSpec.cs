@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobFlowResourceSpec : AbstractModel
+    public class JobFlowResourceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主节点数量。
         /// </summary>
-        [JsonProperty("MasterCount")]
+        [Newtonsoft.Json.JsonProperty("MasterCount")]
         public long? MasterCount{ get; set; }
 
         /// <summary>
         /// 主节点配置。
         /// </summary>
-        [JsonProperty("MasterResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("MasterResourceSpec")]
         public JobFlowResource MasterResourceSpec{ get; set; }
 
         /// <summary>
         /// Core节点数量
         /// </summary>
-        [JsonProperty("CoreCount")]
+        [Newtonsoft.Json.JsonProperty("CoreCount")]
         public long? CoreCount{ get; set; }
 
         /// <summary>
         /// Core节点配置。
         /// </summary>
-        [JsonProperty("CoreResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("CoreResourceSpec")]
         public JobFlowResource CoreResourceSpec{ get; set; }
 
         /// <summary>
         /// Task节点数量。
         /// </summary>
-        [JsonProperty("TaskCount")]
+        [Newtonsoft.Json.JsonProperty("TaskCount")]
         public long? TaskCount{ get; set; }
 
         /// <summary>
         /// Common节点数量。
         /// </summary>
-        [JsonProperty("CommonCount")]
+        [Newtonsoft.Json.JsonProperty("CommonCount")]
         public long? CommonCount{ get; set; }
 
         /// <summary>
         /// Task节点配置。
         /// </summary>
-        [JsonProperty("TaskResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("TaskResourceSpec")]
         public JobFlowResource TaskResourceSpec{ get; set; }
 
         /// <summary>
         /// Common节点配置。
         /// </summary>
-        [JsonProperty("CommonResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("CommonResourceSpec")]
         public JobFlowResource CommonResourceSpec{ get; set; }
 
 

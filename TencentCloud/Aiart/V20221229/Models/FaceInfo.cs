@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Aiart.V20221229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceInfo : AbstractModel
+    public class FaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户图 URL 列表
         /// </summary>
-        [JsonProperty("ImageUrls")]
+        [Newtonsoft.Json.JsonProperty("ImageUrls")]
         public string[] ImageUrls{ get; set; }
 
         /// <summary>
         /// 模板图人脸坐标。
         /// </summary>
-        [JsonProperty("TemplateFaceRect")]
+        [Newtonsoft.Json.JsonProperty("TemplateFaceRect")]
         public Rect TemplateFaceRect{ get; set; }
 
 

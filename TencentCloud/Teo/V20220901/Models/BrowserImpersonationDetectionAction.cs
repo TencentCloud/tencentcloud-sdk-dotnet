@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BrowserImpersonationDetectionAction : AbstractModel
+    public class BrowserImpersonationDetectionAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cookie 校验和会话跟踪配置。
         /// </summary>
-        [JsonProperty("BotSessionValidation")]
+        [Newtonsoft.Json.JsonProperty("BotSessionValidation")]
         public BotSessionValidation BotSessionValidation{ get; set; }
 
         /// <summary>
         /// 客户端行为校验配置。
         /// </summary>
-        [JsonProperty("ClientBehaviorDetection")]
+        [Newtonsoft.Json.JsonProperty("ClientBehaviorDetection")]
         public ClientBehaviorDetection ClientBehaviorDetection{ get; set; }
 
 

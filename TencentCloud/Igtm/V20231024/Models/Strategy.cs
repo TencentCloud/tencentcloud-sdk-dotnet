@@ -17,104 +17,102 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Strategy : AbstractModel
+    public class Strategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 策略名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 地址来源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public Source[] Source{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
         /// 健康状态：ok健康、warn风险、down故障
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 生效的主力池id，null则为未知
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActivateMainPoolId")]
+        [Newtonsoft.Json.JsonProperty("ActivateMainPoolId")]
         public long? ActivateMainPoolId{ get; set; }
 
         /// <summary>
         /// 当前生效地址池所在级数，为0则代表兜底生效，null则为未知
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActivateLevel")]
+        [Newtonsoft.Json.JsonProperty("ActivateLevel")]
         public long? ActivateLevel{ get; set; }
 
         /// <summary>
         /// 当前生效地址池集合类型：main主力；fallback兜底
         /// </summary>
-        [JsonProperty("ActivePoolType")]
+        [Newtonsoft.Json.JsonProperty("ActivePoolType")]
         public string ActivePoolType{ get; set; }
 
         /// <summary>
         /// 当前生效地址池流量策略：all解析所有；weight负载均衡
         /// </summary>
-        [JsonProperty("ActiveTrafficStrategy")]
+        [Newtonsoft.Json.JsonProperty("ActiveTrafficStrategy")]
         public string ActiveTrafficStrategy{ get; set; }
 
         /// <summary>
         /// 监控器数量
         /// </summary>
-        [JsonProperty("MonitorNum")]
+        [Newtonsoft.Json.JsonProperty("MonitorNum")]
         public ulong? MonitorNum{ get; set; }
 
         /// <summary>
         /// 是否开启：ENABLED开启；DISABLED关闭
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public string IsEnabled{ get; set; }
 
         /// <summary>
         /// 是否保留线路：enabled保留，disabled不保留，只保留默认线路
         /// </summary>
-        [JsonProperty("KeepDomainRecords")]
+        [Newtonsoft.Json.JsonProperty("KeepDomainRecords")]
         public string KeepDomainRecords{ get; set; }
 
         /// <summary>
         /// 调度模式：AUTO默认；PAUSE仅暂停不切换
         /// </summary>
-        [JsonProperty("SwitchPoolType")]
+        [Newtonsoft.Json.JsonProperty("SwitchPoolType")]
         public string SwitchPoolType{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public string UpdatedOn{ get; set; }
 
 

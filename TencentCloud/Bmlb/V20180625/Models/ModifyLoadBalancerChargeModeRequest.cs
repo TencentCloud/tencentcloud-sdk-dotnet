@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoadBalancerChargeModeRequest : AbstractModel
+    public class ModifyLoadBalancerChargeModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 计费方式。flow或bandwidth。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 监听器信息，当计费方式选为 bandwidth 且此负载均衡实例下存在监听器时需填入此字段，可以自定义每个监听器带宽上限。
         /// </summary>
-        [JsonProperty("ListenerSet")]
+        [Newtonsoft.Json.JsonProperty("ListenerSet")]
         public ModifyLoadBalancerChargeModeListener[] ListenerSet{ get; set; }
 
 

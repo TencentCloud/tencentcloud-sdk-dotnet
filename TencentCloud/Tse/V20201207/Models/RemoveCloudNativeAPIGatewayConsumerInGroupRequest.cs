@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveCloudNativeAPIGatewayConsumerInGroupRequest : AbstractModel
+    public class RemoveCloudNativeAPIGatewayConsumerInGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关实例id
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>消费者组 ID（以 cg- 开头）。</p>
         /// </summary>
-        [JsonProperty("ConsumerGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupId")]
         public string ConsumerGroupId{ get; set; }
 
         /// <summary>
         /// <p>消费者 ID 列表，长度 1-10。</p>
         /// </summary>
-        [JsonProperty("ConsumerIds")]
+        [Newtonsoft.Json.JsonProperty("ConsumerIds")]
         public string[] ConsumerIds{ get; set; }
 
 

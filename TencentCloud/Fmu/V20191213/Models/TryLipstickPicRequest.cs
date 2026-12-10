@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Fmu.V20191213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TryLipstickPicRequest : AbstractModel
+    public class TryLipstickPicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唇色信息。 
         /// 您可以输入最多3个 LipColorInfo 来实现给一张图中的最多3张人脸试唇色。
         /// </summary>
-        [JsonProperty("LipColorInfos")]
+        [Newtonsoft.Json.JsonProperty("LipColorInfos")]
         public LipColorInfo[] LipColorInfos{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Fmu.V20191213.Models
         /// 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// 暂不支持带有alpha透明通道的图片。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Fmu.V20191213.Models
         /// 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// 暂不支持带有alpha透明通道的图片。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 返回图像方式（base64 或 url ) ，二选一。url有效期为1天。
         /// </summary>
-        [JsonProperty("RspImgType")]
+        [Newtonsoft.Json.JsonProperty("RspImgType")]
         public string RspImgType{ get; set; }
 
 

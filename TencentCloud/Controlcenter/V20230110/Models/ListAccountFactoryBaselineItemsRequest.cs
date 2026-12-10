@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Controlcenter.V20230110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAccountFactoryBaselineItemsRequest : AbstractModel
+    public class ListAccountFactoryBaselineItemsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回记录最大数目,取值范围0~200。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，取值范围大于等于0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

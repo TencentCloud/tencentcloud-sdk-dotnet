@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillNotice : AbstractModel
+    public class SkillNotice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 2 | 警告，字符串面："warning" |
         /// | 3 | 错误，字符串面："error" |
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 文案（i18n 后字符串）
         /// </summary>
-        [JsonProperty("NoticeContent")]
+        [Newtonsoft.Json.JsonProperty("NoticeContent")]
         public string NoticeContent{ get; set; }
 
         /// <summary>
         /// 触发本通知的 Skill 版本ID
         /// </summary>
-        [JsonProperty("TriggerVersionId")]
+        [Newtonsoft.Json.JsonProperty("TriggerVersionId")]
         public string TriggerVersionId{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 1 | 发布失败 |
         /// | 2 | 共享审批被拒 |
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
 

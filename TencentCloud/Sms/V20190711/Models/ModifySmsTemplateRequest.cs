@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySmsTemplateRequest : AbstractModel
+    public class ModifySmsTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待修改的模板的模板 ID。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public ulong? TemplateId{ get; set; }
 
         /// <summary>
         /// 新的模板名称。
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 新的模板内容。
         /// </summary>
-        [JsonProperty("TemplateContent")]
+        [Newtonsoft.Json.JsonProperty("TemplateContent")]
         public string TemplateContent{ get; set; }
 
         /// <summary>
         /// 短信类型，1表示营销短信，2表示通知短信，3表示验证码短信。
         /// 注：为进一步提升短信发送质量、提高短信模板审核通过率，从2024年5月16日起，腾讯云短信模板类型优化为“验证码短信”、“通知短信”、“营销短信”，可参考[关于腾讯云短信模板类型优化公告](https://cloud.tencent.com/document/product/382/106171)。新开通短信服务的客户需严格参考新的短信类型申请短信模板。
         /// </summary>
-        [JsonProperty("SmsType")]
+        [Newtonsoft.Json.JsonProperty("SmsType")]
         public ulong? SmsType{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Sms.V20190711.Models
         /// 0：表示国内短信。
         /// 1：表示国际/港澳台短信。
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
         /// <summary>
         /// 模板备注，例如申请原因，使用场景等。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

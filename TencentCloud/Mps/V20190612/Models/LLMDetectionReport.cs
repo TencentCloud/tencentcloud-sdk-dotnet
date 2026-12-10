@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMDetectionReport : AbstractModel
+    public class LLMDetectionReport : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>检测结果数量。</p>
         /// </summary>
-        [JsonProperty("ResultCount")]
+        [Newtonsoft.Json.JsonProperty("ResultCount")]
         public long? ResultCount{ get; set; }
 
         /// <summary>
         /// <p>各检测项结果列表。</p>
         /// </summary>
-        [JsonProperty("ResultSet")]
+        [Newtonsoft.Json.JsonProperty("ResultSet")]
         public LLMDetectionResultItem[] ResultSet{ get; set; }
 
 

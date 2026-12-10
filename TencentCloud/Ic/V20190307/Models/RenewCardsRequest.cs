@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ic.V20190307.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewCardsRequest : AbstractModel
+    public class RenewCardsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("Sdkappid")]
+        [Newtonsoft.Json.JsonProperty("Sdkappid")]
         public ulong? Sdkappid{ get; set; }
 
         /// <summary>
         /// 续费的iccid
         /// </summary>
-        [JsonProperty("Iccids")]
+        [Newtonsoft.Json.JsonProperty("Iccids")]
         public string[] Iccids{ get; set; }
 
         /// <summary>
         /// 续费的周期（单位：月）
         /// </summary>
-        [JsonProperty("RenewNum")]
+        [Newtonsoft.Json.JsonProperty("RenewNum")]
         public ulong? RenewNum{ get; set; }
 
 

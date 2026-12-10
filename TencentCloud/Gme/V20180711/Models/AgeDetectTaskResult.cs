@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgeDetectTaskResult : AbstractModel
+    public class AgeDetectTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据唯一ID
         /// </summary>
-        [JsonProperty("DataId")]
+        [Newtonsoft.Json.JsonProperty("DataId")]
         public string DataId{ get; set; }
 
         /// <summary>
         /// 数据文件的url
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 任务状态，0: 已创建，1:运行中，2:正常结束，3:异常结束，4:运行超时
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 任务结果：0: 成年，1:未成年，100:未知
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public ulong? Age{ get; set; }
 
 

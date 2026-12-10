@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricConfig : AbstractModel
+    public class MetricConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>允许使用的运算符</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string[] Operator{ get; set; }
 
         /// <summary>
         /// <p>允许配置的数据周期，以秒为单位</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long?[] Period{ get; set; }
 
         /// <summary>
         /// <p>允许配置的持续周期个数</p>
         /// </summary>
-        [JsonProperty("ContinuePeriod")]
+        [Newtonsoft.Json.JsonProperty("ContinuePeriod")]
         public long?[] ContinuePeriod{ get; set; }
 
 

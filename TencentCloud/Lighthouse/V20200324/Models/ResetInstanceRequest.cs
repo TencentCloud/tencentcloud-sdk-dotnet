@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetInstanceRequest : AbstractModel
+    public class ResetInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。可通过[DescribeInstances](https://cloud.tencent.com/document/api/1207/47573)接口返回值中的InstanceId获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 镜像 ID。可通过[DescribeBlueprints](https://cloud.tencent.com/document/product/1207/47689)接口返回值中的BlueprintId获取。
         /// </summary>
-        [JsonProperty("BlueprintId")]
+        [Newtonsoft.Json.JsonProperty("BlueprintId")]
         public string BlueprintId{ get; set; }
 
         /// <summary>
         /// 要创建的容器配置列表。
         /// 注意：仅重装的镜像类型为Docker时支持传入该参数。
         /// </summary>
-        [JsonProperty("Containers")]
+        [Newtonsoft.Json.JsonProperty("Containers")]
         public DockerContainerConfiguration[] Containers{ get; set; }
 
         /// <summary>
         /// 实例登录信息配置。默认缺失情况下代表用户选择实例创建后设置登录密码或绑定密钥。
         /// </summary>
-        [JsonProperty("LoginConfiguration")]
+        [Newtonsoft.Json.JsonProperty("LoginConfiguration")]
         public LoginConfiguration LoginConfiguration{ get; set; }
 
 

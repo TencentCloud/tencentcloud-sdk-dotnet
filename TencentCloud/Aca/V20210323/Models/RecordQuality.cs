@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordQuality : AbstractModel
+    public class RecordQuality : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 病历是否有问题
         /// </summary>
-        [JsonProperty("Hit")]
+        [Newtonsoft.Json.JsonProperty("Hit")]
         public bool? Hit{ get; set; }
 
         /// <summary>
         /// 完整性问题
         /// </summary>
-        [JsonProperty("Completeness")]
+        [Newtonsoft.Json.JsonProperty("Completeness")]
         public string Completeness{ get; set; }
 
         /// <summary>
         /// 及时性问题
         /// </summary>
-        [JsonProperty("Timeliness")]
+        [Newtonsoft.Json.JsonProperty("Timeliness")]
         public string Timeliness{ get; set; }
 
         /// <summary>
         /// 逻辑性问题
         /// </summary>
-        [JsonProperty("Logical")]
+        [Newtonsoft.Json.JsonProperty("Logical")]
         public string Logical{ get; set; }
 
 

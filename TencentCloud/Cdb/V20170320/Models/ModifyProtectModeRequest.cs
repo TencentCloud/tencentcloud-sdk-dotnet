@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProtectModeRequest : AbstractModel
+    public class ModifyProtectModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据复制方式，默认为 0，支持值包括：0 - 表示异步复制，1 - 表示半同步复制，2 - 表示强同步复制。
         /// </summary>
-        [JsonProperty("ProtectMode")]
+        [Newtonsoft.Json.JsonProperty("ProtectMode")]
         public long? ProtectMode{ get; set; }
 
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

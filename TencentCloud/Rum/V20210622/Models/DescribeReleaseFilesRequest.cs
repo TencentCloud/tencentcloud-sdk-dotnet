@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReleaseFilesRequest : AbstractModel
+    public class DescribeReleaseFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目 id</p>
         /// </summary>
-        [JsonProperty("ProjectID")]
+        [Newtonsoft.Json.JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
         /// <p>文件版本</p>
         /// </summary>
-        [JsonProperty("FileVersion")]
+        [Newtonsoft.Json.JsonProperty("FileVersion")]
         public string FileVersion{ get; set; }
 
         /// <summary>
         /// <p>查询过滤条件（根据sourcemap的文件名模糊匹配）</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>false/不传=保留「最近 3 个月」约束（旧行为）；true=绕过时间窗口</p>
         /// </summary>
-        [JsonProperty("IgnoreDefaultTimeRange")]
+        [Newtonsoft.Json.JsonProperty("IgnoreDefaultTimeRange")]
         public bool? IgnoreDefaultTimeRange{ get; set; }
 
 

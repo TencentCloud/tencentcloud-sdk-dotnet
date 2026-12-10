@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataPoint : AbstractModel
+    public class DataPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例对象维度组合</p>
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public Dimension[] Dimensions{ get; set; }
 
         /// <summary>
         /// <p>时间戳数组</p>
         /// </summary>
-        [JsonProperty("Timestamps")]
+        [Newtonsoft.Json.JsonProperty("Timestamps")]
         public float?[] Timestamps{ get; set; }
 
         /// <summary>
         /// <p>监控值数组，与Timestamps一一对应</p>
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public float?[] Values{ get; set; }
 
         /// <summary>
         /// <p>MaxValues 最大值数组，与Timestamps一一对应</p>
         /// </summary>
-        [JsonProperty("MaxValues")]
+        [Newtonsoft.Json.JsonProperty("MaxValues")]
         public float?[] MaxValues{ get; set; }
 
         /// <summary>
         /// <p>MinValues 最小值数组，与Timestamps一一对应</p>
         /// </summary>
-        [JsonProperty("MinValues")]
+        [Newtonsoft.Json.JsonProperty("MinValues")]
         public float?[] MinValues{ get; set; }
 
         /// <summary>
         /// <p>AvgValues 平均值数组，与Timestamps一一对应</p>
         /// </summary>
-        [JsonProperty("AvgValues")]
+        [Newtonsoft.Json.JsonProperty("AvgValues")]
         public float?[] AvgValues{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityPolicyTemplateInfo : AbstractModel
+    public class SecurityPolicyTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略模板所属的站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 策略模板 ID。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 策略模板名称。
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 策略模板绑定的域名信息。
         /// </summary>
-        [JsonProperty("BindDomains")]
+        [Newtonsoft.Json.JsonProperty("BindDomains")]
         public BindDomainInfo[] BindDomains{ get; set; }
 
 

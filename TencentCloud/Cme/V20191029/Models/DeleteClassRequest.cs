@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteClassRequest : AbstractModel
+    public class DeleteClassRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台名称，指定访问的平台。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 归属者。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public Entity Owner{ get; set; }
 
         /// <summary>
         /// 分类路径。
         /// </summary>
-        [JsonProperty("ClassPath")]
+        [Newtonsoft.Json.JsonProperty("ClassPath")]
         public string ClassPath{ get; set; }
 
         /// <summary>
         /// 操作者。填写用户的 Id，用于标识调用者及校验操作权限。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

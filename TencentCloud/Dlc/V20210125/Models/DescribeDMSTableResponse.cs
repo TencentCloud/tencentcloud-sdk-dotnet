@@ -17,128 +17,126 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDMSTableResponse : AbstractModel
+    public class DescribeDMSTableResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基础对象
         /// </summary>
-        [JsonProperty("Asset")]
+        [Newtonsoft.Json.JsonProperty("Asset")]
         public Asset Asset{ get; set; }
 
         /// <summary>
         /// 视图文本
         /// </summary>
-        [JsonProperty("ViewOriginalText")]
+        [Newtonsoft.Json.JsonProperty("ViewOriginalText")]
         public string ViewOriginalText{ get; set; }
 
         /// <summary>
         /// 视图文本
         /// </summary>
-        [JsonProperty("ViewExpandedText")]
+        [Newtonsoft.Json.JsonProperty("ViewExpandedText")]
         public string ViewExpandedText{ get; set; }
 
         /// <summary>
         /// hive维护版本
         /// </summary>
-        [JsonProperty("Retention")]
+        [Newtonsoft.Json.JsonProperty("Retention")]
         public long? Retention{ get; set; }
 
         /// <summary>
         /// 存储对象
         /// </summary>
-        [JsonProperty("Sds")]
+        [Newtonsoft.Json.JsonProperty("Sds")]
         public DMSSds Sds{ get; set; }
 
         /// <summary>
         /// 分区列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PartitionKeys")]
+        [Newtonsoft.Json.JsonProperty("PartitionKeys")]
         public DMSColumn[] PartitionKeys{ get; set; }
 
         /// <summary>
         /// 分区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public DMSPartition[] Partitions{ get; set; }
 
         /// <summary>
         /// 表类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Schame名称
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// 存储大小
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public long? StorageSize{ get; set; }
 
         /// <summary>
         /// 记录数量
         /// </summary>
-        [JsonProperty("RecordCount")]
+        [Newtonsoft.Json.JsonProperty("RecordCount")]
         public long? RecordCount{ get; set; }
 
         /// <summary>
         /// 生命周期
         /// </summary>
-        [JsonProperty("LifeTime")]
+        [Newtonsoft.Json.JsonProperty("LifeTime")]
         public long? LifeTime{ get; set; }
 
         /// <summary>
         /// 最后访问时间
         /// </summary>
-        [JsonProperty("LastAccessTime")]
+        [Newtonsoft.Json.JsonProperty("LastAccessTime")]
         public string LastAccessTime{ get; set; }
 
         /// <summary>
         /// 数据更新时间
         /// </summary>
-        [JsonProperty("DataUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("DataUpdateTime")]
         public string DataUpdateTime{ get; set; }
 
         /// <summary>
         /// 结构更新时间
         /// </summary>
-        [JsonProperty("StructUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("StructUpdateTime")]
         public string StructUpdateTime{ get; set; }
 
         /// <summary>
         /// 列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public DMSColumn[] Columns{ get; set; }
 
         /// <summary>
         /// 表名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

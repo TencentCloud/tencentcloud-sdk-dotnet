@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeDeviceRequest : AbstractModel
+    public class UpgradeDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备TID
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
         /// <summary>
         /// 固件版本号
         /// </summary>
-        [JsonProperty("OtaVersion")]
+        [Newtonsoft.Json.JsonProperty("OtaVersion")]
         public string OtaVersion{ get; set; }
 
         /// <summary>
         /// 是否立即升级
         /// </summary>
-        [JsonProperty("UpgradeNow")]
+        [Newtonsoft.Json.JsonProperty("UpgradeNow")]
         public bool? UpgradeNow{ get; set; }
 
 

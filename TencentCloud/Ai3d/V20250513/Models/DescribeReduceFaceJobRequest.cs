@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ai3d.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReduceFaceJobRequest : AbstractModel
+    public class DescribeReduceFaceJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

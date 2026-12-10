@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModelRequest : AbstractModel
+    public class ModifyModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>模型ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>模型名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>协议类型：http/https</p>
         /// </summary>
-        [JsonProperty("HttpProtocolType")]
+        [Newtonsoft.Json.JsonProperty("HttpProtocolType")]
         public string HttpProtocolType{ get; set; }
 
         /// <summary>
         /// <p>目标路径</p>
         /// </summary>
-        [JsonProperty("TargetPath")]
+        [Newtonsoft.Json.JsonProperty("TargetPath")]
         public string TargetPath{ get; set; }
 
         /// <summary>
         /// <p>目标服务器</p>
         /// </summary>
-        [JsonProperty("TargetHosts")]
+        [Newtonsoft.Json.JsonProperty("TargetHosts")]
         public TargetHostDTO[] TargetHosts{ get; set; }
 
         /// <summary>
         /// <p>凭据ID</p>
         /// </summary>
-        [JsonProperty("CredentialID")]
+        [Newtonsoft.Json.JsonProperty("CredentialID")]
         public string CredentialID{ get; set; }
 
         /// <summary>
         /// <p>https时，是否检查证书合法</p>
         /// </summary>
-        [JsonProperty("CheckTargetCertsError")]
+        [Newtonsoft.Json.JsonProperty("CheckTargetCertsError")]
         public bool? CheckTargetCertsError{ get; set; }
 
         /// <summary>
         /// <p>http协议版本：1.1/2.0</p>
         /// </summary>
-        [JsonProperty("HttpProtocolVersion")]
+        [Newtonsoft.Json.JsonProperty("HttpProtocolVersion")]
         public string HttpProtocolVersion{ get; set; }
 
         /// <summary>
-        /// <p>model ID</p>
+        /// <p>模型提供方给出的模型标识</p>
         /// </summary>
-        [JsonProperty("ModelID")]
+        [Newtonsoft.Json.JsonProperty("ModelID")]
         public string ModelID{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

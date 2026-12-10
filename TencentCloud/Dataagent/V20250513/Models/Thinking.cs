@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Thinking : AbstractModel
+    public class Thinking : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模式</p><p>枚举值：</p><ul><li>toggle： 可开关</li><li>always_on： 固定开启</li><li>always_off： 固定关闭</li><li>unconfigured： 未配置</li></ul>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>默认是否开启思考</p>
         /// </summary>
-        [JsonProperty("DefaultEnabled")]
+        [Newtonsoft.Json.JsonProperty("DefaultEnabled")]
         public bool? DefaultEnabled{ get; set; }
 
         /// <summary>
         /// <p>思考强度可选项，如 [&quot;high&quot;,&quot;max&quot;]</p>
         /// </summary>
-        [JsonProperty("EffortOptions")]
+        [Newtonsoft.Json.JsonProperty("EffortOptions")]
         public string[] EffortOptions{ get; set; }
 
         /// <summary>
         /// <p>默认思考强度</p>
         /// </summary>
-        [JsonProperty("DefaultEffort")]
+        [Newtonsoft.Json.JsonProperty("DefaultEffort")]
         public string DefaultEffort{ get; set; }
 
 

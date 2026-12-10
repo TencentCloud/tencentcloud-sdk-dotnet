@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceStateItem : AbstractModel
+    public class InstanceStateItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群备份任务开启状态2</p>
         /// </summary>
-        [JsonProperty("BackupOpenStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupOpenStatus")]
         public long? BackupOpenStatus{ get; set; }
 
         /// <summary>
         /// <p>集群备份任务开启状态</p>
         /// </summary>
-        [JsonProperty("BackupStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupStatus")]
         public long? BackupStatus{ get; set; }
 
         /// <summary>
         /// <p>集群操作创建时间</p>
         /// </summary>
-        [JsonProperty("FlowCreateTime")]
+        [Newtonsoft.Json.JsonProperty("FlowCreateTime")]
         public string FlowCreateTime{ get; set; }
 
         /// <summary>
         /// <p>集群流程错误信息</p>
         /// </summary>
-        [JsonProperty("FlowMsg")]
+        [Newtonsoft.Json.JsonProperty("FlowMsg")]
         public string FlowMsg{ get; set; }
 
         /// <summary>
         /// <p>集群操作名称</p>
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// <p>集群操作进度</p>
         /// </summary>
-        [JsonProperty("FlowProgress")]
+        [Newtonsoft.Json.JsonProperty("FlowProgress")]
         public float? FlowProgress{ get; set; }
 
         /// <summary>
         /// <p>集群实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>集群状态，例如：Serving</p>
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// <p>集群状态描述，例如：运行中</p>
         /// </summary>
-        [JsonProperty("InstanceStateDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceStateDesc")]
         public string InstanceStateDesc{ get; set; }
 
         /// <summary>
         /// <p>当前步骤的名称</p>
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// <p>恢复状态，仅用于前端交互判断（不用于展示）。TableRecovering=表级恢复进行中；ClusterRecovering=集群恢复进行中（CBS 快照恢复/旧回档，不区分）；空字符串=无恢复进行中</p>
         /// </summary>
-        [JsonProperty("RecoveryState")]
+        [Newtonsoft.Json.JsonProperty("RecoveryState")]
         public string RecoveryState{ get; set; }
 
 

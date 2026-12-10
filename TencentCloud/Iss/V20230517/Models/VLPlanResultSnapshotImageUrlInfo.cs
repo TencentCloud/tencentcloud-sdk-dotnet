@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VLPlanResultSnapshotImageUrlInfo : AbstractModel
+    public class VLPlanResultSnapshotImageUrlInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分析结果 ID</p>
         /// </summary>
-        [JsonProperty("VLPlanResultId")]
+        [Newtonsoft.Json.JsonProperty("VLPlanResultId")]
         public string VLPlanResultId{ get; set; }
 
         /// <summary>
         /// <p>源素材下载 URL（失败时为空）</p>
         /// </summary>
-        [JsonProperty("SourceFileURL")]
+        [Newtonsoft.Json.JsonProperty("SourceFileURL")]
         public string SourceFileURL{ get; set; }
 
         /// <summary>
         /// <p>URL 有效期（秒，失败时为 0）</p>
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public long? Expire{ get; set; }
 
         /// <summary>
         /// <p>错误信息（失败时有值）</p>
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
 

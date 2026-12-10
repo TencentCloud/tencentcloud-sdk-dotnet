@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpnGatewayRouteModify : AbstractModel
+    public class VpnGatewayRouteModify : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPN网关路由ID。
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public string RouteId{ get; set; }
 
         /// <summary>
         /// VPN网关状态, ENABLE 启用, DISABLE禁用。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// VPN路由备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWhitelistRequest : AbstractModel
+    public class CreateWhitelistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID：taw-123</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>备注（暂未作字节数限制）</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>uin：业务方标识</p>
         /// </summary>
-        [JsonProperty("WhitelistUin")]
+        [Newtonsoft.Json.JsonProperty("WhitelistUin")]
         public string WhitelistUin{ get; set; }
 
         /// <summary>
         /// <p>业务方标识</p>
         /// </summary>
-        [JsonProperty("Aid")]
+        [Newtonsoft.Json.JsonProperty("Aid")]
         public string Aid{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L4ProxyRule : AbstractModel
+    public class L4ProxyRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发规则 ID。
         /// 注意：L4ProxyRule 在 CreateL4ProxyRules 作为入参使用时，该参数请勿填写；在 ModifyL4ProxyRules 作为入参使用时，该参数必填。
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>UDP：UDP 协议。</li>
         /// 注意：L4ProxyRule 在 CreateL4ProxyRules 作为入参使用时，该参数必填；在 ModifyL4ProxyRules 作为入参使用时，该参数选填，不填写时表示不修改。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>端口段，如：81-85。表示 81、82、83、84、85 五个端口。</li>
         /// 注意：L4ProxyRule 在 CreateL4ProxyRules 作为入参使用时，该参数必填；在 ModifyL4ProxyRules 作为入参使用时，该参数选填，不填写时表示不修改。
         /// </summary>
-        [JsonProperty("PortRange")]
+        [Newtonsoft.Json.JsonProperty("PortRange")]
         public string[] PortRange{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>LB：负载均衡，当前仅白名单开放。</li>
         /// 注意：L4ProxyRule 在 CreateL4ProxyRules 作为入参使用时，该参数必填；在 ModifyL4ProxyRules 作为入参使用时，该参数选填，不填写时表示不修改。
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>当 OriginType 为 LB 时，填写负载均衡实例 ID，如 lb-2qwk30xf7s9g；如果引用了其它站点的负载均衡，格式为{负载均衡 ID}@{ZoneID}。例如：lb-2rxpamcyqfzg@zone-38moq1z10wwwy。</li>
         /// 注意：L4ProxyRule 在 CreateL4ProxyRules 作为入参使用时，该参数必填；在 ModifyL4ProxyRules 作为入参使用时，该参数选填，不填写时表示不修改。
         /// </summary>
-        [JsonProperty("OriginValue")]
+        [Newtonsoft.Json.JsonProperty("OriginValue")]
         public string[] OriginValue{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>端口段，如：81-85，表示 81、82、83、84、85 五个端口。填写端口段时，则需要与转发端口段长度保持一致，例如转发端口：80-90，则转发端口：90-100。</li>
         /// 注意：L4ProxyRule 在 CreateL4ProxyRules 作为入参使用时，该参数必填；在 ModifyL4ProxyRules 作为入参使用时，该参数选填，不填写时表示不修改。
         /// </summary>
-        [JsonProperty("OriginPortRange")]
+        [Newtonsoft.Json.JsonProperty("OriginPortRange")]
         public string OriginPortRange{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>OFF：不传递。</li>
         /// 注意：L4ProxyRule 在 CreateL4ProxyRules 作为入参使用时，该参数选填，不填写时默认为 OFF；在 ModifyL4ProxyRules 作为入参使用时，该参数选填，不填写表示不修改。
         /// </summary>
-        [JsonProperty("ClientIPPassThroughMode")]
+        [Newtonsoft.Json.JsonProperty("ClientIPPassThroughMode")]
         public string ClientIPPassThroughMode{ get; set; }
 
         /// <summary>
@@ -96,21 +94,21 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>off：关闭。</li>
         /// 注意：L4ProxyRule 在 CreateL4ProxyRules 作为入参使用时，该参数选填，不填写时默认为 off；在 ModifyL4ProxyRules 作为入参使用时，该参数选填，不填写表示不修改。
         /// </summary>
-        [JsonProperty("SessionPersist")]
+        [Newtonsoft.Json.JsonProperty("SessionPersist")]
         public string SessionPersist{ get; set; }
 
         /// <summary>
         /// 会话保持时间，取值范围为 30-3600，单位为秒。
         /// 注意：L4ProxyRule 在 CreateL4ProxyRules 作为入参使用时，该参数选填，仅当 SessionPersist = on 时，该值才会生效，且当 SessionPersist = on ，该值不填写默认为 3600；在 ModifyL4ProxyRules 作为入参使用时，该参数选填，不填写表示不修改。
         /// </summary>
-        [JsonProperty("SessionPersistTime")]
+        [Newtonsoft.Json.JsonProperty("SessionPersistTime")]
         public ulong? SessionPersistTime{ get; set; }
 
         /// <summary>
         /// 规则标签。可输入1-50 个任意字符。
         /// 注意：L4ProxyRule 在 CreateL4ProxyRules 作为入参使用时，该参数选填；在 ModifyL4ProxyRules 作为入参使用时，该参数选填，不填写表示不修改。
         /// </summary>
-        [JsonProperty("RuleTag")]
+        [Newtonsoft.Json.JsonProperty("RuleTag")]
         public string RuleTag{ get; set; }
 
         /// <summary>
@@ -122,13 +120,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>fail：部署失败/停用失败。</li>
         /// 注意：L4ProxyRule 在 CreateL4ProxyRules、ModifyL4ProxyRules 作为入参使用时，该参数请勿填写。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// BuID。
         /// </summary>
-        [JsonProperty("BuId")]
+        [Newtonsoft.Json.JsonProperty("BuId")]
         public string BuId{ get; set; }
 
         /// <summary>
@@ -136,7 +134,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 注意：RemoteAuth 在 CreateL4ProxyRules 或 ModifyL4ProxyRules 不可作为入参使用，如有传此参数，会忽略。在 DescribeL4ProxyRules 返回为空时，表示没有开启远程鉴权。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RemoteAuth")]
+        [Newtonsoft.Json.JsonProperty("RemoteAuth")]
         public L4ProxyRemoteAuth RemoteAuth{ get; set; }
 
 

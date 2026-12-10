@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AirflowGitCredentialInput : AbstractModel
+    public class AirflowGitCredentialInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>用户凭证</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
 

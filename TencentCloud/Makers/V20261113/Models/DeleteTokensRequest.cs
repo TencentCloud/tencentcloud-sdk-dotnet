@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTokensRequest : AbstractModel
+    public class DeleteTokensRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Makers 站点 ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>要删除的 Token ID 列表</p>
         /// </summary>
-        [JsonProperty("TokenIds")]
+        [Newtonsoft.Json.JsonProperty("TokenIds")]
         public string[] TokenIds{ get; set; }
 
         /// <summary>
         /// <p>租户 ID。传了就作废该租户下的全部子 Token</p>
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
 

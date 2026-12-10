@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInputRTMPPullSettings : AbstractModel
+    public class CreateInputRTMPPullSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RTMP源站的源站地址，有且只能有一个。
         /// </summary>
-        [JsonProperty("SourceAddresses")]
+        [Newtonsoft.Json.JsonProperty("SourceAddresses")]
         public RTMPPullSourceAddress[] SourceAddresses{ get; set; }
 
 

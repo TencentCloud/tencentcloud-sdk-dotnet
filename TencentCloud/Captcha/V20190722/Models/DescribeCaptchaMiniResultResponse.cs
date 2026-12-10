@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCaptchaMiniResultResponse : AbstractModel
+    public class DescribeCaptchaMiniResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -37,19 +35,19 @@ namespace TencentCloud.Captcha.V20190722.Models
         /// 31    UnauthorizedOperation.Unauthorized   无有效套餐包/账户已欠费
         /// 100   param err     参数校验错误
         /// </summary>
-        [JsonProperty("CaptchaCode")]
+        [Newtonsoft.Json.JsonProperty("CaptchaCode")]
         public long? CaptchaCode{ get; set; }
 
         /// <summary>
         /// 状态描述及验证错误信息
         /// </summary>
-        [JsonProperty("CaptchaMsg")]
+        [Newtonsoft.Json.JsonProperty("CaptchaMsg")]
         public string CaptchaMsg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

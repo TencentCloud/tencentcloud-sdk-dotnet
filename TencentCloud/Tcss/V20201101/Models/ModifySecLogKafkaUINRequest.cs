@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecLogKafkaUINRequest : AbstractModel
+    public class ModifySecLogKafkaUINRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标UIN
         /// </summary>
-        [JsonProperty("DstUIN")]
+        [Newtonsoft.Json.JsonProperty("DstUIN")]
         public string DstUIN{ get; set; }
 
 

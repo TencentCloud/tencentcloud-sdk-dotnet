@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Thpc.V20220401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CFSOptionOverview : AbstractModel
+    public class CFSOptionOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统本地挂载路径。
         /// </summary>
-        [JsonProperty("LocalPath")]
+        [Newtonsoft.Json.JsonProperty("LocalPath")]
         public string LocalPath{ get; set; }
 
         /// <summary>
         /// 文件系统远程挂载ip及路径。
         /// </summary>
-        [JsonProperty("RemotePath")]
+        [Newtonsoft.Json.JsonProperty("RemotePath")]
         public string RemotePath{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Thpc.V20220401.Models
         /// <li>NFS 4.0。
         /// <li>TURBO。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 文件系统存储类型，默认值SD；其中 SD 为通用标准型标准型存储， HP为通用性能型存储， TB为turbo标准型， TP 为turbo性能型。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
 

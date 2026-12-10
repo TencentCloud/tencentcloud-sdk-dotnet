@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Cds.V20180420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportMission : AbstractModel
+    public class ReportMission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 报表任务id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TplName")]
+        [Newtonsoft.Json.JsonProperty("TplName")]
         public string TplName{ get; set; }
 
         /// <summary>
         /// 报表类型 1:单次报表 2:周期报表
         /// </summary>
-        [JsonProperty("ReportType")]
+        [Newtonsoft.Json.JsonProperty("ReportType")]
         public long? ReportType{ get; set; }
 
         /// <summary>
         /// 报告说明
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 报表模板 1:综合分析报告 2:等保合规报告
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// 包含资产
         /// </summary>
-        [JsonProperty("AssetsList")]
+        [Newtonsoft.Json.JsonProperty("AssetsList")]
         public AssetsInfo[] AssetsList{ get; set; }
 
         /// <summary>
         /// 下次启动时间
         /// </summary>
-        [JsonProperty("NextStartTime")]
+        [Newtonsoft.Json.JsonProperty("NextStartTime")]
         public long? NextStartTime{ get; set; }
 
         /// <summary>
         /// 任务状态 1:生成中 2:待生成3:已生成4:生成失败5:已暂停
         /// </summary>
-        [JsonProperty("MissionStatus")]
+        [Newtonsoft.Json.JsonProperty("MissionStatus")]
         public long? MissionStatus{ get; set; }
 
         /// <summary>
         /// 任务状态说明 仅生成中和生成失败有效
         /// </summary>
-        [JsonProperty("MissionStatusMessage")]
+        [Newtonsoft.Json.JsonProperty("MissionStatusMessage")]
         public string MissionStatusMessage{ get; set; }
 
         /// <summary>
         /// 已生成报表数
         /// </summary>
-        [JsonProperty("ReportCount")]
+        [Newtonsoft.Json.JsonProperty("ReportCount")]
         public long? ReportCount{ get; set; }
 
         /// <summary>
         /// 任务起停 1:关闭 2:开启 仅周期报表有效
         /// </summary>
-        [JsonProperty("MissionStart")]
+        [Newtonsoft.Json.JsonProperty("MissionStart")]
         public long? MissionStart{ get; set; }
 
         /// <summary>
         /// 统计周期 1:24小时 7:近一周 30:近30天 90:近90天 180:
         /// </summary>
-        [JsonProperty("CntDay")]
+        [Newtonsoft.Json.JsonProperty("CntDay")]
         public long? CntDay{ get; set; }
 
         /// <summary>
         /// 重复周期 1:每天 2:每周 3:每月
         /// </summary>
-        [JsonProperty("CntCycle")]
+        [Newtonsoft.Json.JsonProperty("CntCycle")]
         public ulong? CntCycle{ get; set; }
 
         /// <summary>
         /// 执行日期 重复周期为天：无意义 周：星期几 1-7  月每月
         /// </summary>
-        [JsonProperty("CntTime")]
+        [Newtonsoft.Json.JsonProperty("CntTime")]
         public ulong? CntTime{ get; set; }
 
         /// <summary>
         /// 执行时间 格式15:04 到分钟
         /// </summary>
-        [JsonProperty("CntDate")]
+        [Newtonsoft.Json.JsonProperty("CntDate")]
         public string CntDate{ get; set; }
 
         /// <summary>
         /// 创建者 0:内置 其余存放用户(uin)
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public string Receivers{ get; set; }
 
         /// <summary>
         /// Notification  int  1关闭 2开启 不变更为0
         /// </summary>
-        [JsonProperty("Notification")]
+        [Newtonsoft.Json.JsonProperty("Notification")]
         public long? Notification{ get; set; }
 
 

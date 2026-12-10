@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFolderRequest : AbstractModel
+    public class DescribeFolderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// folder id
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// workspace id
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// 1:资源文件夹
         /// 其他:作业文件夹
         /// </summary>
-        [JsonProperty("FolderType")]
+        [Newtonsoft.Json.JsonProperty("FolderType")]
         public long? FolderType{ get; set; }
 
 

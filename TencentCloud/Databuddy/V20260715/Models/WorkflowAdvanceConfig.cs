@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowAdvanceConfig : AbstractModel
+    public class WorkflowAdvanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 排队模式，ON（默认）, OFF
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueuingMode")]
+        [Newtonsoft.Json.JsonProperty("QueuingMode")]
         public string QueuingMode{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         /// QueuingMode为ON时，MaxConcurrentNum 设置才生效；只能输入大于0的整数，输入非法值自动转换为1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxConcurrentNum")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrentNum")]
         public long? MaxConcurrentNum{ get; set; }
 
 

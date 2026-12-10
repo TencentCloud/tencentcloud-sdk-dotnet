@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserRolesRequest : AbstractModel
+    public class DescribeUserRolesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列举的数量限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 列举的偏移位置
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 按照arn模糊列举
         /// </summary>
-        [JsonProperty("Fuzzy")]
+        [Newtonsoft.Json.JsonProperty("Fuzzy")]
         public string Fuzzy{ get; set; }
 
         /// <summary>
         /// 返回结果按照该字段排序
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public string SortBy{ get; set; }
 
         /// <summary>
         /// 正序或者倒序，例如：desc
         /// </summary>
-        [JsonProperty("Sorting")]
+        [Newtonsoft.Json.JsonProperty("Sorting")]
         public string Sorting{ get; set; }
 
         /// <summary>
         /// 是否设置为常驻：1非常驻（默认）、2常驻（仅能设置一个常驻）
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
 

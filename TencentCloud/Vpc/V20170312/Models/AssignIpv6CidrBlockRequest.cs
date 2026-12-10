@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssignIpv6CidrBlockRequest : AbstractModel
+    public class AssignIpv6CidrBlockRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><code>VPC</code>实例<code>ID</code>，形如：<code>vpc-f49l6u0z</code>。</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>申请IPv6 Cidr 的类型，<code>GUA</code>(全球单播地址), <code>ULA</code>(唯一本地地址)。</p>
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
 

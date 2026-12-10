@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceConfig : AbstractModel
+    public class InstanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 业务域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// CUSTOM: 自定义接入域名，SYSTEM: 系统接入域名
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 全局记录过期时间	
         /// </summary>
-        [JsonProperty("GlobalTtl")]
+        [Newtonsoft.Json.JsonProperty("GlobalTtl")]
         public long? GlobalTtl{ get; set; }
 
         /// <summary>
         /// 接入主域名
         /// </summary>
-        [JsonProperty("AccessDomain")]
+        [Newtonsoft.Json.JsonProperty("AccessDomain")]
         public string AccessDomain{ get; set; }
 
         /// <summary>
         /// 接入子域名
         /// </summary>
-        [JsonProperty("AccessSubDomain")]
+        [Newtonsoft.Json.JsonProperty("AccessSubDomain")]
         public string AccessSubDomain{ get; set; }
 
 

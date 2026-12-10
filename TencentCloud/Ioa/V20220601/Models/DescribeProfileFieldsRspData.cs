@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProfileFieldsRspData : AbstractModel
+    public class DescribeProfileFieldsRspData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>详情item</p>
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public ProfileFieldItem[] Item{ get; set; }
 
         /// <summary>
         /// <p>profile开关配置</p>
         /// </summary>
-        [JsonProperty("ProfileTips")]
+        [Newtonsoft.Json.JsonProperty("ProfileTips")]
         public ProfileTips ProfileTips{ get; set; }
 
 

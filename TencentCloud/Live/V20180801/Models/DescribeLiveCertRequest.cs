@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveCertRequest : AbstractModel
+    public class DescribeLiveCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DescribeLiveCerts接口获取到的证书Id。
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public long? CertId{ get; set; }
 
 

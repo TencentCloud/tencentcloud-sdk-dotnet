@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlinkJdkVersion : AbstractModel
+    public class FlinkJdkVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// flink版本
         /// </summary>
-        [JsonProperty("FlinkVersion")]
+        [Newtonsoft.Json.JsonProperty("FlinkVersion")]
         public string FlinkVersion{ get; set; }
 
         /// <summary>
         /// jdk版本
         /// </summary>
-        [JsonProperty("JdkVersions")]
+        [Newtonsoft.Json.JsonProperty("JdkVersions")]
         public string[] JdkVersions{ get; set; }
 
 

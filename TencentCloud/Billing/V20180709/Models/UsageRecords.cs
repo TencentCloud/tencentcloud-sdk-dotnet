@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageRecords : AbstractModel
+    public class UsageRecords : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 使用金额（微分）
         /// </summary>
-        [JsonProperty("UsedAmount")]
+        [Newtonsoft.Json.JsonProperty("UsedAmount")]
         public long? UsedAmount{ get; set; }
 
         /// <summary>
         /// 使用时间
         /// </summary>
-        [JsonProperty("UsedTime")]
+        [Newtonsoft.Json.JsonProperty("UsedTime")]
         public string UsedTime{ get; set; }
 
         /// <summary>
         /// 使用记录细节
         /// </summary>
-        [JsonProperty("UsageDetails")]
+        [Newtonsoft.Json.JsonProperty("UsageDetails")]
         public UsageDetails[] UsageDetails{ get; set; }
 
         /// <summary>
         /// 付费模式
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 查询的券id
         /// </summary>
-        [JsonProperty("VoucherId")]
+        [Newtonsoft.Json.JsonProperty("VoucherId")]
         public string VoucherId{ get; set; }
 
         /// <summary>
         /// 交易场景：（adjust：调账、common：正常交易场景）
         /// </summary>
-        [JsonProperty("PayScene")]
+        [Newtonsoft.Json.JsonProperty("PayScene")]
         public string PayScene{ get; set; }
 
         /// <summary>
         /// 唯一id,对应交易:预付费的dealName,调账/后付费的outTradeNo
         /// </summary>
-        [JsonProperty("SeqId")]
+        [Newtonsoft.Json.JsonProperty("SeqId")]
         public string SeqId{ get; set; }
 
 

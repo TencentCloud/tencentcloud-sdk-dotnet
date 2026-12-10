@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveAssetImageRegistryRegistryDetailRequest : AbstractModel
+    public class RemoveAssetImageRegistryRegistryDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>仓库唯一id</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public long? RegistryId{ get; set; }
 
 

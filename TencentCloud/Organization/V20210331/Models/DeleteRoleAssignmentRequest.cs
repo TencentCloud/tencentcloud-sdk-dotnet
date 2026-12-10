@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRoleAssignmentRequest : AbstractModel
+    public class DeleteRoleAssignmentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 权限配置ID。
         /// </summary>
-        [JsonProperty("RoleConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationId")]
         public string RoleConfigurationId{ get; set; }
 
         /// <summary>
         /// 同步的集团账号目标账号的类型，ManagerUin管理账号;MemberUin成员账号
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// 集团账号目标账号的UIN
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public long? TargetUin{ get; set; }
 
         /// <summary>
         /// CAM 用户同步的身份类型。取值： User：表示同步的身份是用户。 Group：表示同步的身份是用户组。
         /// </summary>
-        [JsonProperty("PrincipalType")]
+        [Newtonsoft.Json.JsonProperty("PrincipalType")]
         public string PrincipalType{ get; set; }
 
         /// <summary>
         /// 用户同步 ID。取值： 当PrincipalType取值为Group时，该值为用户组 ID（g-********）， 当PrincipalType取值为User时，该值为用户 ID（u-********）。 	
         /// </summary>
-        [JsonProperty("PrincipalId")]
+        [Newtonsoft.Json.JsonProperty("PrincipalId")]
         public string PrincipalId{ get; set; }
 
         /// <summary>
         /// 当您移除一个集团账号目标账号上使用某权限配置的最后一个授权时，是否同时解除权限配置部署。取值： DeprovisionForLastRoleAssignmentOnAccount：解除权限配置部署。 None（默认值）：不解除权限配置部署。
         /// </summary>
-        [JsonProperty("DeprovisionStrategy")]
+        [Newtonsoft.Json.JsonProperty("DeprovisionStrategy")]
         public string DeprovisionStrategy{ get; set; }
 
 

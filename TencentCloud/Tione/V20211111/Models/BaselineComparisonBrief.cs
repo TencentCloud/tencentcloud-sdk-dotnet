@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineComparisonBrief : AbstractModel
+    public class BaselineComparisonBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基线ID
         /// </summary>
-        [JsonProperty("BaselineId")]
+        [Newtonsoft.Json.JsonProperty("BaselineId")]
         public string BaselineId{ get; set; }
 
         /// <summary>
         /// 基线名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 基线类别，只会是 QUALITY 或 EFFICIENCY；CAPABILITY 基线不参与对比
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 基线更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

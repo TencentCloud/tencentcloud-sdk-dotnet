@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWhitelistsRequest : AbstractModel
+    public class DescribeWhitelistsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例instance-ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
 

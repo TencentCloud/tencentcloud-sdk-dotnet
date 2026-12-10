@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstEventInfo : AbstractModel
+    public class InstEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件名称。
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// 事件状态。
         /// </summary>
-        [JsonProperty("EventStatus")]
+        [Newtonsoft.Json.JsonProperty("EventStatus")]
         public string EventStatus{ get; set; }
 
         /// <summary>
         /// 事件发生时间。
         /// </summary>
-        [JsonProperty("OccurTime")]
+        [Newtonsoft.Json.JsonProperty("OccurTime")]
         public string OccurTime{ get; set; }
 
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 节点ID
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
 

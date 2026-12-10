@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitHumanActorJobRequest : AbstractModel
+    public class SubmitHumanActorJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// - 局部控制：可用双井号进行特定时间的提示词约束，例如： "画面中的人物正在对着镜头讲话，偶尔做些手势匹配说话的内容。镜头保持固定。#3#画面中的人物正在对着镜头讲话，同时做出单手做向左方引导的手势。镜头保持固定。"（意思是第三秒的时候让人物做出左方引导手势）
         ///  -- 局部控制时间建议整数，最大可读小数点后两位。
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// - 音频格式：mp3、wav
         /// - 音频大小：10M以内
         /// </summary>
-        [JsonProperty("AudioUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioUrl")]
         public string AudioUrl{ get; set; }
 
         /// <summary>
@@ -52,14 +50,14 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// - 图片宽高比：图片【宽：高】在1:4到4:1范围内
         /// - 图片内容：避免上传无人脸、无宠物脸或脸部过小、不完整、不清晰、偏转角度过大、嘴部被遮挡的图片。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 传入图片Base64编码，编码后请求体大小不超过10M。
         /// 图片Base64编码与URL地址必传其一，如果都传以ImageUrl为准。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 枚举值：720p，1080p
         /// 默认1080p
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
@@ -75,19 +73,19 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 枚举值：25，50
         /// 默认50帧
         /// </summary>
-        [JsonProperty("FrameRate")]
+        [Newtonsoft.Json.JsonProperty("FrameRate")]
         public long? FrameRate{ get; set; }
 
         /// <summary>
         /// 为生成视频添加标识的开关，默认为1。 1：添加标识。 0：不添加标识。 其他数值：默认按1处理。 建议您使用显著标识来提示，该视频是 AI 生成的视频。
         /// </summary>
-        [JsonProperty("LogoAdd")]
+        [Newtonsoft.Json.JsonProperty("LogoAdd")]
         public long? LogoAdd{ get; set; }
 
         /// <summary>
         /// 标识内容设置。 默认在生成视频的右下角添加“视频由 AI 生成”字样，您可根据自身需要替换为其他的标识图片。
         /// </summary>
-        [JsonProperty("LogoParam")]
+        [Newtonsoft.Json.JsonProperty("LogoParam")]
         public LogoParam LogoParam{ get; set; }
 
 

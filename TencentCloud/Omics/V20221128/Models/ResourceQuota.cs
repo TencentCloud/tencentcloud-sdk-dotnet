@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceQuota : AbstractModel
+    public class ResourceQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CPU Limit设置。
         /// </summary>
-        [JsonProperty("CPULimit")]
+        [Newtonsoft.Json.JsonProperty("CPULimit")]
         public string CPULimit{ get; set; }
 
         /// <summary>
         /// 内存Limit设置（单位：Mi，Gi，Ti，M，G，T）
         /// </summary>
-        [JsonProperty("MemoryLimit")]
+        [Newtonsoft.Json.JsonProperty("MemoryLimit")]
         public string MemoryLimit{ get; set; }
 
         /// <summary>
         /// Pods数量设置
         /// </summary>
-        [JsonProperty("Pods")]
+        [Newtonsoft.Json.JsonProperty("Pods")]
         public string Pods{ get; set; }
 
 

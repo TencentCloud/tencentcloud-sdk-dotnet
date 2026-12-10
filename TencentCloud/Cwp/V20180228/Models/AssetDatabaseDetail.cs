@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetDatabaseDetail : AbstractModel
+    public class AssetDatabaseDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机内网IP
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// 主机外网IP
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// 主机Quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 主机Uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 操作系统信息
         /// </summary>
-        [JsonProperty("OsInfo")]
+        [Newtonsoft.Json.JsonProperty("OsInfo")]
         public string OsInfo{ get; set; }
 
         /// <summary>
         /// 数据库名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 监听端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Proto")]
+        [Newtonsoft.Json.JsonProperty("Proto")]
         public string Proto{ get; set; }
 
         /// <summary>
         /// 运行用户
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 绑定IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 配置文件路径
         /// </summary>
-        [JsonProperty("ConfigPath")]
+        [Newtonsoft.Json.JsonProperty("ConfigPath")]
         public string ConfigPath{ get; set; }
 
         /// <summary>
         /// 日志文件路径
         /// </summary>
-        [JsonProperty("LogPath")]
+        [Newtonsoft.Json.JsonProperty("LogPath")]
         public string LogPath{ get; set; }
 
         /// <summary>
         /// 数据路径
         /// </summary>
-        [JsonProperty("DataPath")]
+        [Newtonsoft.Json.JsonProperty("DataPath")]
         public string DataPath{ get; set; }
 
         /// <summary>
         /// 运行权限
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public string Permission{ get; set; }
 
         /// <summary>
         /// 错误日志路径
         /// </summary>
-        [JsonProperty("ErrorLogPath")]
+        [Newtonsoft.Json.JsonProperty("ErrorLogPath")]
         public string ErrorLogPath{ get; set; }
 
         /// <summary>
         /// 插件路径
         /// </summary>
-        [JsonProperty("PlugInPath")]
+        [Newtonsoft.Json.JsonProperty("PlugInPath")]
         public string PlugInPath{ get; set; }
 
         /// <summary>
         /// 二进制路径
         /// </summary>
-        [JsonProperty("BinPath")]
+        [Newtonsoft.Json.JsonProperty("BinPath")]
         public string BinPath{ get; set; }
 
         /// <summary>
         /// 启动参数
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public string Param{ get; set; }
 
         /// <summary>
         /// 数据更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

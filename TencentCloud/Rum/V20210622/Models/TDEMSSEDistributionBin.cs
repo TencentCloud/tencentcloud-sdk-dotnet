@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TDEMSSEDistributionBin : AbstractModel
+    public class TDEMSSEDistributionBin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>档位左端，左闭。</p>
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public float? Start{ get; set; }
 
         /// <summary>
         /// <p>档位右端。溢出档省略。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public float? End{ get; set; }
 
         /// <summary>
         /// <p>是否为溢出档。溢出档为 true，且不返回 End。</p>
         /// </summary>
-        [JsonProperty("Overflow")]
+        [Newtonsoft.Json.JsonProperty("Overflow")]
         public bool? Overflow{ get; set; }
 
         /// <summary>
         /// <p>落入该档的对话次数。</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// <p>该档占有效样本的百分比，已乘 100。</p>
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public float? Rate{ get; set; }
 
 

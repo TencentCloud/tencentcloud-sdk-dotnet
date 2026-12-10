@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLog : AbstractModel
+    public class AuditLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>员工信息</p>
         /// </summary>
-        [JsonProperty("AccountInfo")]
+        [Newtonsoft.Json.JsonProperty("AccountInfo")]
         public AccountInfo AccountInfo{ get; set; }
 
         /// <summary>
         /// <p>应用业务id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>应用名称</p><p>操作日志触发时的名称</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>操作时间</p><p>参数格式：秒时间戳</p>
         /// </summary>
-        [JsonProperty("OperateTime")]
+        [Newtonsoft.Json.JsonProperty("OperateTime")]
         public string OperateTime{ get; set; }
 
         /// <summary>
         /// <p>操作类型</p>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>操作对象</p>
         /// </summary>
-        [JsonProperty("Biz")]
+        [Newtonsoft.Json.JsonProperty("Biz")]
         public string Biz{ get; set; }
 
         /// <summary>
         /// <p>操作内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>操作唯一ID</p>
         /// </summary>
-        [JsonProperty("UniqueId")]
+        [Newtonsoft.Json.JsonProperty("UniqueId")]
         public string UniqueId{ get; set; }
 
 

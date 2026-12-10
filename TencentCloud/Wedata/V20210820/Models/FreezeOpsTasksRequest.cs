@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FreezeOpsTasksRequest : AbstractModel
+    public class FreezeOpsTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务列表
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public SimpleTaskInfo[] Tasks{ get; set; }
 
         /// <summary>
         /// 任务操作是否消息通知下游任务责任人
         /// </summary>
-        [JsonProperty("OperateIsInform")]
+        [Newtonsoft.Json.JsonProperty("OperateIsInform")]
         public bool? OperateIsInform{ get; set; }
 
         /// <summary>
         /// 是否终止已生成的实例
         /// </summary>
-        [JsonProperty("KillInstance")]
+        [Newtonsoft.Json.JsonProperty("KillInstance")]
         public bool? KillInstance{ get; set; }
 
 

@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FinancialBillItemDetails : AbstractModel
+    public class FinancialBillItemDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目编号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ItemID")]
+        [Newtonsoft.Json.JsonProperty("ItemID")]
         public string ItemID{ get; set; }
 
         /// <summary>
         /// 项目名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Quantity")]
+        [Newtonsoft.Json.JsonProperty("Quantity")]
         public string Quantity{ get; set; }
 
         /// <summary>
         /// 规格标准
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Standard")]
+        [Newtonsoft.Json.JsonProperty("Standard")]
         public string Standard{ get; set; }
 
         /// <summary>
         /// 金额
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// 项目序号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// 备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

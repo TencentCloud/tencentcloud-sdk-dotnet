@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JudgeModel : AbstractModel
+    public class JudgeModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 裁判模型名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -35,43 +33,43 @@ namespace TencentCloud.Tione.V20211111.Models
         /// MS：在线服务
         /// URL：第三方URL
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 在线服务调用信息
         /// </summary>
-        [JsonProperty("ModelServiceAPIInfo")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceAPIInfo")]
         public ModelServiceAPIInfo ModelServiceAPIInfo{ get; set; }
 
         /// <summary>
         /// 第三方URL调用信息
         /// </summary>
-        [JsonProperty("ThirdPartyAPIInfo")]
+        [Newtonsoft.Json.JsonProperty("ThirdPartyAPIInfo")]
         public ThirdPartyAPIInfo ThirdPartyAPIInfo{ get; set; }
 
         /// <summary>
         /// 裁判模型的调用参数，JSON
         /// </summary>
-        [JsonProperty("GenerationParams")]
+        [Newtonsoft.Json.JsonProperty("GenerationParams")]
         public string GenerationParams{ get; set; }
 
         /// <summary>
         /// 裁判模型打分模板内容
         /// </summary>
-        [JsonProperty("JudgeTemplateContent")]
+        [Newtonsoft.Json.JsonProperty("JudgeTemplateContent")]
         public string JudgeTemplateContent{ get; set; }
 
         /// <summary>
         /// 调用裁判员模型的SystemPrompt
         /// </summary>
-        [JsonProperty("SystemPrompt")]
+        [Newtonsoft.Json.JsonProperty("SystemPrompt")]
         public string SystemPrompt{ get; set; }
 
         /// <summary>
         /// 如果用户从页面创建，本字段记录了打分模板是从哪个内置/自定义打分模板创建的
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

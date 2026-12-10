@@ -17,17 +17,15 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScalingAdvice : AbstractModel
+    public class AutoScalingAdvice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 伸缩组ID。
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>WARNING：警告级别</li>
         /// <li>CRITICAL：严重级别</li>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 伸缩组配置建议集合。
         /// </summary>
-        [JsonProperty("Advices")]
+        [Newtonsoft.Json.JsonProperty("Advices")]
         public Advice[] Advices{ get; set; }
 
 

@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceActiveResult : AbstractModel
+    public class DeviceActiveResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模板ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         [System.Obsolete]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// <p>SN信息</p>
         /// </summary>
-        [JsonProperty("Sn")]
+        [Newtonsoft.Json.JsonProperty("Sn")]
         public string Sn{ get; set; }
 
         /// <summary>
         /// <p>设备激活结果（错误码）</p><p>枚举值：</p><ul><li>0： 激活成功</li><li>50011： 系统错误</li><li>50012： 产品不存在</li><li>50013： 设备不存在</li><li>50014： 产品无权限</li><li>50015： 不是音视频产品</li><li>50016： SN格式错误</li><li>50017： 激活码类型错误</li><li>50018： 激活次数限频</li><li>50019： 激活码不足</li><li>50020： SN已暂停</li></ul>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public ulong? ErrCode{ get; set; }
 
         /// <summary>
         /// <p>错误信息</p>
         /// </summary>
-        [JsonProperty("ErrMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrMessage")]
         public string ErrMessage{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
 

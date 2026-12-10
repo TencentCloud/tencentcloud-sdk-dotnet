@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CasterOutputInfo : AbstractModel
+    public class CasterOutputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,20 +27,20 @@ namespace TencentCloud.Live.V20180801.Models
         /// 当OutputType为1（表示推流到腾讯云直播）时，该值固定为0。
         /// 范围[0,10]。
         /// </summary>
-        [JsonProperty("OutputIndex")]
+        [Newtonsoft.Json.JsonProperty("OutputIndex")]
         public ulong? OutputIndex{ get; set; }
 
         /// <summary>
         /// rtmp协议推流地址。
         /// 最大允许长度512字符。
         /// </summary>
-        [JsonProperty("OutputUrl")]
+        [Newtonsoft.Json.JsonProperty("OutputUrl")]
         public string OutputUrl{ get; set; }
 
         /// <summary>
         /// 描述信息。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 仅当OutputType为1时生效。
         /// 最大允许128字符。
         /// </summary>
-        [JsonProperty("OutputStreamId")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamId")]
         public string OutputStreamId{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1. 推送到腾讯云直播源站。
         /// 2. 推送到第三方源站。
         /// </summary>
-        [JsonProperty("OutputType")]
+        [Newtonsoft.Json.JsonProperty("OutputType")]
         public ulong? OutputType{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 最大允许128字符，且域名需属于当前账号绑定的云直播推流域名。
         /// 仅在OutputType为1时生效。
         /// </summary>
-        [JsonProperty("OutputDomainName")]
+        [Newtonsoft.Json.JsonProperty("OutputDomainName")]
         public string OutputDomainName{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 最大允许64字符。
         /// 仅在OutputType为1时生效。
         /// </summary>
-        [JsonProperty("OutputAppName")]
+        [Newtonsoft.Json.JsonProperty("OutputAppName")]
         public string OutputAppName{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 最大允许长度256字符。
         /// 仅在OutputType为1时生效。
         /// </summary>
-        [JsonProperty("OutputParam")]
+        [Newtonsoft.Json.JsonProperty("OutputParam")]
         public string OutputParam{ get; set; }
 
 

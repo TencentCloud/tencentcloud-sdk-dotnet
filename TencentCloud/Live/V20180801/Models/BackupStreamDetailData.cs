@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupStreamDetailData : AbstractModel
+    public class BackupStreamDetailData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推流域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 推流路径。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         ///  UTC 格式，例如：2018-06-29T19:00:00Z。
         /// 注意：和北京时间相差8小时。
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// 推流唯一标识。
         /// </summary>
-        [JsonProperty("UpstreamSequence")]
+        [Newtonsoft.Json.JsonProperty("UpstreamSequence")]
         public string UpstreamSequence{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 注意：拉流转推来源括号中为拉流转推的任务 
         ///  ID。
         /// </summary>
-        [JsonProperty("SourceFrom")]
+        [Newtonsoft.Json.JsonProperty("SourceFrom")]
         public string SourceFrom{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 当前流为主流：1，
         /// 当前流为备流: 0。
         /// </summary>
-        [JsonProperty("MasterFlag")]
+        [Newtonsoft.Json.JsonProperty("MasterFlag")]
         public long? MasterFlag{ get; set; }
 
 

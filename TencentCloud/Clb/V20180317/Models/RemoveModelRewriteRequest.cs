@@ -17,24 +17,28 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveModelRewriteRequest : AbstractModel
+    public class RemoveModelRewriteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由实例 ID。</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>要删除的源模型名（重写规则的 key）。</p><p>长度 1-255 字符；支持特殊值 <code>default</code> 表示删除兜底规则。</p><p>当指定的 SourceModel 当前不存在重写规则时，请求幂等成功。</p>
         /// </summary>
-        [JsonProperty("SourceModel")]
+        [Newtonsoft.Json.JsonProperty("SourceModel")]
         public string SourceModel{ get; set; }
+
+        /// <summary>
+        /// <p>模型输出模态。不填写时默认为 chat。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Capability")]
+        public string Capability{ get; set; }
 
 
         /// <summary>
@@ -44,6 +48,7 @@ namespace TencentCloud.Clb.V20180317.Models
         {
             this.SetParamSimple(map, prefix + "ModelRouterId", this.ModelRouterId);
             this.SetParamSimple(map, prefix + "SourceModel", this.SourceModel);
+            this.SetParamSimple(map, prefix + "Capability", this.Capability);
         }
     }
 }

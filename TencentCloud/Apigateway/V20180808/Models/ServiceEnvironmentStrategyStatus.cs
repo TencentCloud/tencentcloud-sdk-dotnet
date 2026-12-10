@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceEnvironmentStrategyStatus : AbstractModel
+    public class ServiceEnvironmentStrategyStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 限流策略数量。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 限流策略列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnvironmentList")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentList")]
         public ServiceEnvironmentStrategy[] EnvironmentList{ get; set; }
 
 

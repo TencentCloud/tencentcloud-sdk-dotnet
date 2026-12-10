@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNatGatewaysResponse : AbstractModel
+    public class DescribeNatGatewaysResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT网关对象数组。
         /// </summary>
-        [JsonProperty("NatGatewaySet")]
+        [Newtonsoft.Json.JsonProperty("NatGatewaySet")]
         public NatGateway[] NatGatewaySet{ get; set; }
 
         /// <summary>
         /// 符合条件的NAT网关对象个数。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 输出信息详细程度，DETAIL代表输出实例所有信息；COMPACT代表不输出NAT规则和自定义路由，输出实例基本信息、特性开关和EIP信息；SIMPLE代表仅输出实例基本信息和特性开关
         /// </summary>
-        [JsonProperty("VerboseLevel")]
+        [Newtonsoft.Json.JsonProperty("VerboseLevel")]
         public string VerboseLevel{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

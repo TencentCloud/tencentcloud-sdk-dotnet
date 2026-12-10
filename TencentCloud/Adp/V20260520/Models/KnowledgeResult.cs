@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeResult : AbstractModel
+    public class KnowledgeResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>置信度</p>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// <p>命中知识类型：1=问答，2=文档片段，3=数据库，4=图谱<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>KNOWLEDGE_SOURCE_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>KNOWLEDGE_SOURCE_TYPE_QA</td><td>1</td><td>问答</td></tr><tr><td>KNOWLEDGE_SOURCE_TYPE_DOC</td><td>2</td><td>文档片段</td></tr><tr><td>KNOWLEDGE_SOURCE_TYPE_DB</td><td>3</td><td>数据库</td></tr><tr><td>KNOWLEDGE_SOURCE_TYPE_GRAPH</td><td>4</td><td>图谱</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("KnowledgeType")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeType")]
         public long? KnowledgeType{ get; set; }
 
         /// <summary>
         /// <p>召回类型列表</p>
         /// </summary>
-        [JsonProperty("RecallTypeList")]
+        [Newtonsoft.Json.JsonProperty("RecallTypeList")]
         public long?[] RecallTypeList{ get; set; }
 
         /// <summary>
         /// <p>结果负载</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultPayload")]
+        [Newtonsoft.Json.JsonProperty("ResultPayload")]
         public SearchResultPayload ResultPayload{ get; set; }
 
         /// <summary>
         /// <p>检索结果类型<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_RESULT_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_RESULT_TYPE_RETRIEVAL</td><td>1</td><td>普通检索结果</td></tr><tr><td>SEARCH_RESULT_TYPE_TEXT_TO_SQL</td><td>2</td><td>text2sql 结果</td></tr><tr><td>SEARCH_RESULT_TYPE_IMAGE_SEARCH_IMAGE</td><td>3</td><td></td></tr><tr><td>SEARCH_RESULT_TYPE_TEXT_SEARCH_IMAGE</td><td>4</td><td></td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("ResultType")]
+        [Newtonsoft.Json.JsonProperty("ResultType")]
         public long? ResultType{ get; set; }
 
         /// <summary>
         /// <p>相似问额外信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SimilarQuestionExtra")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestionExtra")]
         public SimilarQuestionExtra SimilarQuestionExtra{ get; set; }
 
         /// <summary>
         /// <p>知识片段基础信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SnippetProfile")]
+        [Newtonsoft.Json.JsonProperty("SnippetProfile")]
         public KnowledgeSnippetProfile SnippetProfile{ get; set; }
 
         /// <summary>
         /// <p>知识来源信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public KnowledgeSource SourceInfo{ get; set; }
 
 

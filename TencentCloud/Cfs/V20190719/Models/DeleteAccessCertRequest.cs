@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAccessCertRequest : AbstractModel
+    public class DeleteAccessCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问凭证ID
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
 

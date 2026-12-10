@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportScanDetailResult : AbstractModel
+    public class ReportScanDetailResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>成功数量</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

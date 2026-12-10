@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTriggerWorkflowRunRequest : AbstractModel
+    public class GetTriggerWorkflowRunRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 工作流执行ID
         /// </summary>
-        [JsonProperty("WorkflowExecutionId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowExecutionId")]
         public string WorkflowExecutionId{ get; set; }
 
         /// <summary>
         /// 过滤条件
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 排序条件
         /// </summary>
-        [JsonProperty("OrderFields")]
+        [Newtonsoft.Json.JsonProperty("OrderFields")]
         public OrderField[] OrderFields{ get; set; }
 
 

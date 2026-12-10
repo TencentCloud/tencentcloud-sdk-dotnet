@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGroupLiveCodesRequest : AbstractModel
+    public class CreateGroupLiveCodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>低代码互动课堂的SdkAppId。</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>房间ID。</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// <p>分组数量。注：最大数量限制为30</p>
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public ulong? Number{ get; set; }
 
 

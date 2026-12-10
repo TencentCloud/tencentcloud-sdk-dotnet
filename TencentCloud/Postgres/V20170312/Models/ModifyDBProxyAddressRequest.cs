@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBProxyAddressRequest : AbstractModel
+    public class ModifyDBProxyAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// <p>Proxy地址ID</p>
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
         /// <p>Proxy代理组 ID（不传则默认操作该实例下唯一的代理）</p>
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// <p>地址描述/备注（最多 256 字符）</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>连接池开关</p><p>枚举值：</p><ul><li>true： 开启</li><li>false： 关闭</li></ul>
         /// </summary>
-        [JsonProperty("ConnectionPool")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPool")]
         public bool? ConnectionPool{ get; set; }
 
         /// <summary>
         /// <p>权重模式</p><p>枚举值：</p><ul><li>system： 系统自动分配权重</li><li>custom： 自定义权重，此模式下ProxyAllocation参数必传</li></ul><p>默认值：system</p>
         /// </summary>
-        [JsonProperty("WeightMode")]
+        [Newtonsoft.Json.JsonProperty("WeightMode")]
         public string WeightMode{ get; set; }
 
         /// <summary>
         /// <p>system</p><p>入参限制：路由权重列表。若 WeightMode 传的是system或不传 ，则传入的权重不生效，由系统分配默认权重。</p>
         /// </summary>
-        [JsonProperty("ProxyAllocation")]
+        [Newtonsoft.Json.JsonProperty("ProxyAllocation")]
         public ProxyRoute[] ProxyAllocation{ get; set; }
 
         /// <summary>
         /// <p>新增只读实例是否自动加入当前连接地址，仅后续新建实例生效</p>
         /// </summary>
-        [JsonProperty("RoAutoAdd")]
+        [Newtonsoft.Json.JsonProperty("RoAutoAdd")]
         public bool? RoAutoAdd{ get; set; }
 
         /// <summary>
         /// <p>延迟剔除开关</p>
         /// </summary>
-        [JsonProperty("LatencyRemove")]
+        [Newtonsoft.Json.JsonProperty("LatencyRemove")]
         public bool? LatencyRemove{ get; set; }
 
         /// <summary>
         /// <p>延迟剔除阈值，仅在延迟剔除开关打开时有效</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("LatencyRemoveTime")]
+        [Newtonsoft.Json.JsonProperty("LatencyRemoveTime")]
         public ulong? LatencyRemoveTime{ get; set; }
 
         /// <summary>
         /// <p>最小保留路由数。在延迟/故障剔除时，至少保留的路由数量，防止所有节点被剔除导致服务不可用。</p>
         /// </summary>
-        [JsonProperty("MinRouteNum")]
+        [Newtonsoft.Json.JsonProperty("MinRouteNum")]
         public ulong? MinRouteNum{ get; set; }
 
         /// <summary>
         /// <p>负载均衡策略</p><p>枚举值：</p><ul><li>0： 按活跃连接数(默认)</li><li>1： 按请求数</li></ul>
         /// </summary>
-        [JsonProperty("LoadBalancePolicy")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancePolicy")]
         public long? LoadBalancePolicy{ get; set; }
 
 

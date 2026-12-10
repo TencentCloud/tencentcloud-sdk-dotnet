@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferTemplate : AbstractModel
+    public class InferTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板ID
         /// </summary>
-        [JsonProperty("InferTemplateId")]
+        [Newtonsoft.Json.JsonProperty("InferTemplateId")]
         public string InferTemplateId{ get; set; }
 
         /// <summary>
         /// 模板镜像
         /// </summary>
-        [JsonProperty("InferTemplateImage")]
+        [Newtonsoft.Json.JsonProperty("InferTemplateImage")]
         public string InferTemplateImage{ get; set; }
 
 

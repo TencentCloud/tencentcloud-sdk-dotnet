@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentSkill : AbstractModel
+    public class AgentSkill : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>skillId</p>
         /// </summary>
-        [JsonProperty("SkillId")]
+        [Newtonsoft.Json.JsonProperty("SkillId")]
         public string SkillId{ get; set; }
 
         /// <summary>
         /// <p>skill名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>技能描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>skill展示名称</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>技能展示描述</p>
         /// </summary>
-        [JsonProperty("DisplayDescription")]
+        [Newtonsoft.Json.JsonProperty("DisplayDescription")]
         public string DisplayDescription{ get; set; }
 
         /// <summary>
         /// <p>skill图标url</p>
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// <p>Skill来源</p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }
 
         /// <summary>
         /// <p>Skill版本</p>
         /// </summary>
-        [JsonProperty("CurrentVersion")]
+        [Newtonsoft.Json.JsonProperty("CurrentVersion")]
         public string CurrentVersion{ get; set; }
 
 

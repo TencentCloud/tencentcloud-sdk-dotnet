@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNoticeContentRequest : AbstractModel
+    public class DeleteNoticeContentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通知内容模板ID。-通过[获取通知内容模板](https://cloud.tencent.com/document/api/614/111714)获取通知内容模版ID
         /// </summary>
-        [JsonProperty("NoticeContentId")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentId")]
         public string NoticeContentId{ get; set; }
 
 

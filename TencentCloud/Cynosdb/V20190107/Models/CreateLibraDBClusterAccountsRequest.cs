@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLibraDBClusterAccountsRequest : AbstractModel
+    public class CreateLibraDBClusterAccountsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分析集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 账户信息
         /// </summary>
-        [JsonProperty("Accounts")]
+        [Newtonsoft.Json.JsonProperty("Accounts")]
         public NewAccount[] Accounts{ get; set; }
 
         /// <summary>
         /// 加密方式
         /// </summary>
-        [JsonProperty("EncryptMethod")]
+        [Newtonsoft.Json.JsonProperty("EncryptMethod")]
         public string EncryptMethod{ get; set; }
 
 

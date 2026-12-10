@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeColumnLineageRequest : AbstractModel
+    public class DescribeColumnLineageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,37 +29,37 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - OUTPUT
         /// - BOTH
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// 字段信息
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public ColumnLineageInfo Data{ get; set; }
 
         /// <summary>
         /// 单次查询入度
         /// </summary>
-        [JsonProperty("InputDepth")]
+        [Newtonsoft.Json.JsonProperty("InputDepth")]
         public long? InputDepth{ get; set; }
 
         /// <summary>
         /// 单次查询出度
         /// </summary>
-        [JsonProperty("OutputDepth")]
+        [Newtonsoft.Json.JsonProperty("OutputDepth")]
         public long? OutputDepth{ get; set; }
 
         /// <summary>
         /// 额外参数（传递调用方信息）
         /// </summary>
-        [JsonProperty("ExtParams")]
+        [Newtonsoft.Json.JsonProperty("ExtParams")]
         public RecordField[] ExtParams{ get; set; }
 
         /// <summary>
         /// 是否过滤临时表 默认值为true
         /// </summary>
-        [JsonProperty("IgnoreTemp")]
+        [Newtonsoft.Json.JsonProperty("IgnoreTemp")]
         public bool? IgnoreTemp{ get; set; }
 
 

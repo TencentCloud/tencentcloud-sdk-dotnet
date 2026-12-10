@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFaceIdSignRequest : AbstractModel
+    public class CreateFaceIdSignRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息; 必选
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 除api_ticket之外的其它要参与签名的参数值,包括UserId
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
 

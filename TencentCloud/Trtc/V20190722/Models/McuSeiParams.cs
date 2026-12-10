@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuSeiParams : AbstractModel
+    public class McuSeiParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音量布局SEI
         /// </summary>
-        [JsonProperty("LayoutVolume")]
+        [Newtonsoft.Json.JsonProperty("LayoutVolume")]
         public McuLayoutVolume LayoutVolume{ get; set; }
 
         /// <summary>
         /// 透传SEI
         /// </summary>
-        [JsonProperty("PassThrough")]
+        [Newtonsoft.Json.JsonProperty("PassThrough")]
         public McuPassThrough PassThrough{ get; set; }
 
 

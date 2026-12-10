@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodLabel : AbstractModel
+    public class PodLabel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签键，支持大小写字母、数字、以及-_./，最多支持63个字符
         /// </summary>
-        [JsonProperty("LabelKey")]
+        [Newtonsoft.Json.JsonProperty("LabelKey")]
         public string LabelKey{ get; set; }
 
         /// <summary>
         /// 标签值，支持大小写字母、数字、以及-_./，最多支持63个字符
         /// </summary>
-        [JsonProperty("LabelValue")]
+        [Newtonsoft.Json.JsonProperty("LabelValue")]
         public string LabelValue{ get; set; }
 
 

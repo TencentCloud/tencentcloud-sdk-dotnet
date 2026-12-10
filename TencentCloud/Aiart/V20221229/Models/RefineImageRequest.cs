@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Aiart.V20221229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefineImageRequest : AbstractModel
+    public class RefineImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// Base64 和 Url 必须提供一个，如果都提供以 Url 为准。
         /// 图片限制：转成 Base64 字符串后小于 6MB，格式支持 jpg、jpeg、png、bmp、tiff、webp。
         /// </summary>
-        [JsonProperty("InputUrl")]
+        [Newtonsoft.Json.JsonProperty("InputUrl")]
         public string InputUrl{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// Base64 和 Url 必须提供一个，如果都提供以 Url 为准。
         /// 图片限制：转成 Base64 字符串后小于 6MB，格式支持 jpg、jpeg、png、bmp、tiff、webp。
         /// </summary>
-        [JsonProperty("InputImage")]
+        [Newtonsoft.Json.JsonProperty("InputImage")]
         public string InputImage{ get; set; }
 
         /// <summary>
         /// 返回图像方式（base64 或 url），二选一，默认为 base64。url 有效期为1小时。 示例值：url
         /// </summary>
-        [JsonProperty("RspImgType")]
+        [Newtonsoft.Json.JsonProperty("RspImgType")]
         public string RspImgType{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeadLetterConfig : AbstractModel
+    public class DeadLetterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支持dlq、丢弃、忽略错误继续传递三种模式, 分别对应: DLQ,DROP,IGNORE_ERROR
         /// </summary>
-        [JsonProperty("DisposeMethod")]
+        [Newtonsoft.Json.JsonProperty("DisposeMethod")]
         public string DisposeMethod{ get; set; }
 
         /// <summary>
         /// 设置了DLQ方式后,此选项必填. 错误消息会被投递到对应的kafka topic中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CkafkaDeliveryParams")]
+        [Newtonsoft.Json.JsonProperty("CkafkaDeliveryParams")]
         public CkafkaDeliveryParams CkafkaDeliveryParams{ get; set; }
 
 

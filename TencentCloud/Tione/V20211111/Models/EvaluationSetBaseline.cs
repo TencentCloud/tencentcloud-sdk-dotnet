@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationSetBaseline : AbstractModel
+    public class EvaluationSetBaseline : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评测项ID
         /// </summary>
-        [JsonProperty("EvaluationSetId")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSetId")]
         public string EvaluationSetId{ get; set; }
 
         /// <summary>
         /// 评测项名称，不超过60个字符，仅支持中英文、数字、下划线、短横、英文句号和空格，只能以中英文、数字开头
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 基线指标列表，至少1个元素；每个元素的名称不重复，且名称集合等于对应评测项的Dataset.MetricNames
         /// </summary>
-        [JsonProperty("BaselineMetricList")]
+        [Newtonsoft.Json.JsonProperty("BaselineMetricList")]
         public BaselineMetric[] BaselineMetricList{ get; set; }
 
         /// <summary>
         /// 压测配置名称，取 PerformanceEvaluationConfig.Name 性能基线用于区分同一评测项下的多组压测配置，例如“并发10-短文本”和“并发50-长文本” 【后端校验】1. Category 为 EFFICIENCY 以外的基线必须为空; 2. 历史性能基线为空时按空配置参与对比
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWhiteRuleRequest : AbstractModel
+    public class DeleteWhiteRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// JSON string 数组，至少一项；元素取自 DescribeWhiteRule.Data[].WhiteId，可批量。
         /// </summary>
-        [JsonProperty("WhiteIdList")]
+        [Newtonsoft.Json.JsonProperty("WhiteIdList")]
         public string[] WhiteIdList{ get; set; }
 
 

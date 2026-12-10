@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEnterpriseRequest : AbstractModel
+    public class CreateEnterpriseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public long? CustomerId{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 上一级企业
         /// </summary>
-        [JsonProperty("ParentEnterpriseUid")]
+        [Newtonsoft.Json.JsonProperty("ParentEnterpriseUid")]
         public string ParentEnterpriseUid{ get; set; }
 
         /// <summary>
         /// 统一社会信用代码
         /// </summary>
-        [JsonProperty("CreditCode")]
+        [Newtonsoft.Json.JsonProperty("CreditCode")]
         public string CreditCode{ get; set; }
 
         /// <summary>
         /// 企业状态:存续、已注销
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 注册资本（单位:元）
         /// </summary>
-        [JsonProperty("RegisteredCapital")]
+        [Newtonsoft.Json.JsonProperty("RegisteredCapital")]
         public string RegisteredCapital{ get; set; }
 
         /// <summary>
         /// 持股比例
         /// </summary>
-        [JsonProperty("ShareholdingRatio")]
+        [Newtonsoft.Json.JsonProperty("ShareholdingRatio")]
         public string ShareholdingRatio{ get; set; }
 
         /// <summary>
         /// 法人代表
         /// </summary>
-        [JsonProperty("LegalPerson")]
+        [Newtonsoft.Json.JsonProperty("LegalPerson")]
         public string LegalPerson{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 行业类型
         /// </summary>
-        [JsonProperty("Industry")]
+        [Newtonsoft.Json.JsonProperty("Industry")]
         public string Industry{ get; set; }
 
         /// <summary>
         /// 子公司ID
         /// </summary>
-        [JsonProperty("EnterpriseUid")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseUid")]
         public string EnterpriseUid{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAigcWhitelistResponse : AbstractModel
+    public class DescribeAigcWhitelistResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AIGC任务类型</p><p>枚举值：</p><ul><li>Image： AIGC 生图任务</li><li>Video： AIGC 生视频任务</li></ul>
         /// </summary>
-        [JsonProperty("AigcType")]
+        [Newtonsoft.Json.JsonProperty("AigcType")]
         public string AigcType{ get; set; }
 
         /// <summary>
         /// <p>模型白名单开关</p><p>枚举值：</p><ul><li>ON： 打开，只有允许调用ModelWhitelist中列出的模型</li><li>OFF： 关闭，允许调用所有模型</li></ul>
         /// </summary>
-        [JsonProperty("ModelWhitelistSwitch")]
+        [Newtonsoft.Json.JsonProperty("ModelWhitelistSwitch")]
         public string ModelWhitelistSwitch{ get; set; }
 
         /// <summary>
         /// <p>模型白名单列表</p>
         /// </summary>
-        [JsonProperty("ModelWhitelist")]
+        [Newtonsoft.Json.JsonProperty("ModelWhitelist")]
         public AigcWhitelistModel[] ModelWhitelist{ get; set; }
 
         /// <summary>
         /// <p>IP白名单开关</p><p>枚举值：</p><ul><li>ON： 打开，只允许IpWhitelist中列出的IP段进行调用</li><li>OFF： 关闭，允许所有IP进行调用</li></ul>
         /// </summary>
-        [JsonProperty("IpWhitelistSwitch")]
+        [Newtonsoft.Json.JsonProperty("IpWhitelistSwitch")]
         public string IpWhitelistSwitch{ get; set; }
 
         /// <summary>
         /// <p>IP白名单的CIDR列表</p>
         /// </summary>
-        [JsonProperty("IpWhitelist")]
+        [Newtonsoft.Json.JsonProperty("IpWhitelist")]
         public string[] IpWhitelist{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

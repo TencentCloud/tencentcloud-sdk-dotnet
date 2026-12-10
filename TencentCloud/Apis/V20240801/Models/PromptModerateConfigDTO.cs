@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PromptModerateConfigDTO : AbstractModel
+    public class PromptModerateConfigDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>执行动作</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>响应拦截内容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InterceptMessage")]
+        [Newtonsoft.Json.JsonProperty("InterceptMessage")]
         public string InterceptMessage{ get; set; }
 
         /// <summary>
         /// <p>检测上下文</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContextScope")]
+        [Newtonsoft.Json.JsonProperty("ContextScope")]
         public string ContextScope{ get; set; }
 
         /// <summary>
         /// <p>检测内容类型</p>
         /// </summary>
-        [JsonProperty("CheckTargets")]
+        [Newtonsoft.Json.JsonProperty("CheckTargets")]
         public string[] CheckTargets{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalProcessSystemChildRuleInfo : AbstractModel
+    public class AbnormalProcessSystemChildRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子策略状态，true为开启，false为关闭
         /// </summary>
-        [JsonProperty("IsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsEnable")]
         public bool? IsEnable{ get; set; }
 
         /// <summary>
         /// 子策略Id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         ///    RULE_MODE_ALERT: 告警
         ///    RULE_MODE_HOLDUP:拦截
         /// </summary>
-        [JsonProperty("RuleMode")]
+        [Newtonsoft.Json.JsonProperty("RuleMode")]
         public string RuleMode{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// RISK_CMD：高危命令
         /// ABNORMAL_CHILD_PROC: 敏感服务异常子进程启动
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// 威胁等级，HIGH:高，MIDDLE:中，LOW:低
         /// </summary>
-        [JsonProperty("RuleLevel")]
+        [Newtonsoft.Json.JsonProperty("RuleLevel")]
         public string RuleLevel{ get; set; }
 
 

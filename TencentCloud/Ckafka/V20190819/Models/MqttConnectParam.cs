@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MqttConnectParam : AbstractModel
+    public class MqttConnectParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MQTT的连接port
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// MQTT连接源的用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// MQTT连接源的密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// MQTT连接源的实例资源
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// MQTT的连接ip
         /// </summary>
-        [JsonProperty("ServiceVip")]
+        [Newtonsoft.Json.JsonProperty("ServiceVip")]
         public string ServiceVip{ get; set; }
 
         /// <summary>
         /// MQTT Instance vpc-id
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 是否为自建集群
         /// </summary>
-        [JsonProperty("SelfBuilt")]
+        [Newtonsoft.Json.JsonProperty("SelfBuilt")]
         public bool? SelfBuilt{ get; set; }
 
         /// <summary>
         /// 是否更新到关联的Dip任务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsUpdate")]
+        [Newtonsoft.Json.JsonProperty("IsUpdate")]
         public bool? IsUpdate{ get; set; }
 
         /// <summary>
         /// MQTT连接源的实例资源地域, 跨地域时必填
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
 

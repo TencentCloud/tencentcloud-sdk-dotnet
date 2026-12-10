@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Af.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FinanceAntiFraudRecord : AbstractModel
+    public class FinanceAntiFraudRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表示该条记录能否查到：1为能查到，-1为查不到
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Found")]
+        [Newtonsoft.Json.JsonProperty("Found")]
         public string Found{ get; set; }
 
         /// <summary>
         /// 表示该条Id能否查到：1为能查到，-1为查不到
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdFound")]
+        [Newtonsoft.Json.JsonProperty("IdFound")]
         public string IdFound{ get; set; }
 
         /// <summary>
         /// 评分0~100;值越高 欺诈可能性越大
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskScore")]
+        [Newtonsoft.Json.JsonProperty("RiskScore")]
         public string RiskScore{ get; set; }
 
         /// <summary>
         /// 扩展字段，对风险类型的说明
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskInfo")]
+        [Newtonsoft.Json.JsonProperty("RiskInfo")]
         public RiskDetailInfo[] RiskInfo{ get; set; }
 
         /// <summary>
         /// 多模型返回结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OtherModelScores")]
+        [Newtonsoft.Json.JsonProperty("OtherModelScores")]
         public FinanceOtherModelScores[] OtherModelScores{ get; set; }
 
         /// <summary>
         /// 业务侧错误码。成功时返回0，错误时返回非0值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Af.V20200226.Models
         /// 注意：此字段可能返回 null，表示取不到有效值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

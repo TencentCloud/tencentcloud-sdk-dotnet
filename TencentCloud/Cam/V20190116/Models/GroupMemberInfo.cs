@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupMemberInfo : AbstractModel
+    public class GroupMemberInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子用户 Uid。
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public ulong? Uid{ get; set; }
 
         /// <summary>
         /// 子用户 Uin。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// 子用户名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 手机号。
         /// </summary>
-        [JsonProperty("PhoneNum")]
+        [Newtonsoft.Json.JsonProperty("PhoneNum")]
         public string PhoneNum{ get; set; }
 
         /// <summary>
         /// 手机区域代码。
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public string CountryCode{ get; set; }
 
         /// <summary>
         /// 是否已验证手机。0-未验证  1-验证
         /// </summary>
-        [JsonProperty("PhoneFlag")]
+        [Newtonsoft.Json.JsonProperty("PhoneFlag")]
         public ulong? PhoneFlag{ get; set; }
 
         /// <summary>
         /// 邮箱地址。
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 是否已验证邮箱。0-未验证  1-验证
         /// </summary>
-        [JsonProperty("EmailFlag")]
+        [Newtonsoft.Json.JsonProperty("EmailFlag")]
         public ulong? EmailFlag{ get; set; }
 
         /// <summary>
         /// 用户类型。1-全局协作者 2-项目协作者 3-消息接收者
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public ulong? UserType{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 是否为主消息接收人。0-否 1-是
         /// </summary>
-        [JsonProperty("IsReceiverOwner")]
+        [Newtonsoft.Json.JsonProperty("IsReceiverOwner")]
         public ulong? IsReceiverOwner{ get; set; }
 
         /// <summary>
         /// 昵称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

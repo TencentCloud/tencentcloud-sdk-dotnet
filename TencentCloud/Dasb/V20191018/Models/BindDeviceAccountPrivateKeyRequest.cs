@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindDeviceAccountPrivateKeyRequest : AbstractModel
+    public class BindDeviceAccountPrivateKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机账号ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 主机账号私钥，最新长度128字节，最大长度8192字节
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// 主机账号私钥口令，最大长度256字节
         /// </summary>
-        [JsonProperty("PrivateKeyPassword")]
+        [Newtonsoft.Json.JsonProperty("PrivateKeyPassword")]
         public string PrivateKeyPassword{ get; set; }
 
 

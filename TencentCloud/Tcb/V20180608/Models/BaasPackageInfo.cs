@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaasPackageInfo : AbstractModel
+    public class BaasPackageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DAU产品套餐ID
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// DAU套餐中文名称
         /// </summary>
-        [JsonProperty("PackageTitle")]
+        [Newtonsoft.Json.JsonProperty("PackageTitle")]
         public string PackageTitle{ get; set; }
 
         /// <summary>
         /// 套餐分组
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 套餐分组中文名
         /// </summary>
-        [JsonProperty("GroupTitle")]
+        [Newtonsoft.Json.JsonProperty("GroupTitle")]
         public string GroupTitle{ get; set; }
 
         /// <summary>
         /// json格式化计费标签，例如：
         /// {"pid":2, "cids":{"create": 2, "renew": 2, "modify": 2}, "productCode":"p_tcb_mp", "subProductCode":"sp_tcb_mp_cloudbase_dau"}
         /// </summary>
-        [JsonProperty("BillTags")]
+        [Newtonsoft.Json.JsonProperty("BillTags")]
         public string BillTags{ get; set; }
 
         /// <summary>
         /// json格式化用户资源限制，例如：
         /// {"Qps":1000,"InvokeNum":{"TimeUnit":"m", "Unit":"万次", "MaxSize": 100},"Capacity":{"TimeUnit":"m", "Unit":"GB", "MaxSize": 100}, "Cdn":{"Flux":{"TimeUnit":"m", "Unit":"GB", "MaxSize": 100}, "BackFlux":{"TimeUnit":"m", "Unit":"GB", "MaxSize": 100}},"Scf":{"Concurrency":1000,"OutFlux":{"TimeUnit":"m", "Unit":"GB", "MaxSize": 100},"MemoryUse":{"TimeUnit":"m", "Unit":"WGBS", "MaxSize": 100000}}}
         /// </summary>
-        [JsonProperty("ResourceLimit")]
+        [Newtonsoft.Json.JsonProperty("ResourceLimit")]
         public string ResourceLimit{ get; set; }
 
         /// <summary>
         /// json格式化高级限制，例如：
         /// {"CMSEnable":false,"ProvisionedConcurrencyMem":512000, "PictureProcessing":false, "SecurityAudit":false, "RealTimePush":false, "TemplateMessageBatchPush":false, "Payment":false}
         /// </summary>
-        [JsonProperty("AdvanceLimit")]
+        [Newtonsoft.Json.JsonProperty("AdvanceLimit")]
         public string AdvanceLimit{ get; set; }
 
         /// <summary>
         /// 套餐描述
         /// </summary>
-        [JsonProperty("PackageDescription")]
+        [Newtonsoft.Json.JsonProperty("PackageDescription")]
         public string PackageDescription{ get; set; }
 
         /// <summary>
         /// 是否对外展示
         /// </summary>
-        [JsonProperty("IsExternal")]
+        [Newtonsoft.Json.JsonProperty("IsExternal")]
         public bool? IsExternal{ get; set; }
 
 

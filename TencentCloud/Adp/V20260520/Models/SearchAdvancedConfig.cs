@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchAdvancedConfig : AbstractModel
+    public class SearchAdvancedConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>最终 rerank 配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FinalRerankConfig")]
+        [Newtonsoft.Json.JsonProperty("FinalRerankConfig")]
         public FinalRerankConfig FinalRerankConfig{ get; set; }
 
         /// <summary>
         /// <p>各知识库的检索配置</p>
         /// </summary>
-        [JsonProperty("KbRetrievalList")]
+        [Newtonsoft.Json.JsonProperty("KbRetrievalList")]
         public KBRetrievalConfig[] KbRetrievalList{ get; set; }
 
         /// <summary>
         /// <p>检索知识类型：1=文档和问答，2=拒答<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_KNOWLEDGE_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_KNOWLEDGE_TYPE_DOC_QA</td><td>1</td><td>文档和问答</td></tr><tr><td>SEARCH_KNOWLEDGE_TYPE_REJECTED_QUESTION</td><td>2</td><td>拒答</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("KnowledgeType")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeType")]
         public long? KnowledgeType{ get; set; }
 
         /// <summary>
         /// <p>最终返回结果数</p>
         /// </summary>
-        [JsonProperty("RecallCount")]
+        [Newtonsoft.Json.JsonProperty("RecallCount")]
         public ulong? RecallCount{ get; set; }
 
         /// <summary>
         /// <p>图谱问题分解模型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GraphDecomposeModel")]
+        [Newtonsoft.Json.JsonProperty("GraphDecomposeModel")]
         public ModelDetailInfo GraphDecomposeModel{ get; set; }
 
 

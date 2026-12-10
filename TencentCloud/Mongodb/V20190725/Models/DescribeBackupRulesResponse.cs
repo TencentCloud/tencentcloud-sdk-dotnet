@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupRulesResponse : AbstractModel
+    public class DescribeBackupRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份数据保留期限。单位为：天。
         /// </summary>
-        [JsonProperty("BackupSaveTime")]
+        [Newtonsoft.Json.JsonProperty("BackupSaveTime")]
         public ulong? BackupSaveTime{ get; set; }
 
         /// <summary>
         /// 备份频率。备份时间间隔，单位小时。取值12，24
         /// </summary>
-        [JsonProperty("BackupFrequency")]
+        [Newtonsoft.Json.JsonProperty("BackupFrequency")]
         public long? BackupFrequency{ get; set; }
 
         /// <summary>
         /// 自动备份开始时间。
         /// </summary>
-        [JsonProperty("BackupTime")]
+        [Newtonsoft.Json.JsonProperty("BackupTime")]
         public ulong? BackupTime{ get; set; }
 
         /// <summary>
@@ -51,61 +49,61 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// 1. 通用版实例支持逻辑备份与物理备份。云盘版实例支持物理备份与快照备份，暂不支持逻辑备份。
         /// 2. 实例开通存储加密，则备份方式不能为物理备份。
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public ulong? BackupMethod{ get; set; }
 
         /// <summary>
         /// 周几备份，0-6，逗号分割
         /// </summary>
-        [JsonProperty("ActiveWeekdays")]
+        [Newtonsoft.Json.JsonProperty("ActiveWeekdays")]
         public string ActiveWeekdays{ get; set; }
 
         /// <summary>
         /// 长期备份周期。weekly-按周，monthly-按月，空不开启。
         /// </summary>
-        [JsonProperty("LongTermInterval")]
+        [Newtonsoft.Json.JsonProperty("LongTermInterval")]
         public string LongTermInterval{ get; set; }
 
         /// <summary>
         /// 长期备份的日期，周0-6，月1-31
         /// </summary>
-        [JsonProperty("LongTermActiveDays")]
+        [Newtonsoft.Json.JsonProperty("LongTermActiveDays")]
         public string LongTermActiveDays{ get; set; }
 
         /// <summary>
         /// 长期备份保留时间
         /// </summary>
-        [JsonProperty("LongTermExpiredDays")]
+        [Newtonsoft.Json.JsonProperty("LongTermExpiredDays")]
         public long? LongTermExpiredDays{ get; set; }
 
         /// <summary>
         /// 增量备份保留时间
         /// </summary>
-        [JsonProperty("OplogExpiredDays")]
+        [Newtonsoft.Json.JsonProperty("OplogExpiredDays")]
         public long? OplogExpiredDays{ get; set; }
 
         /// <summary>
         /// 备份版本号。0-旧备份方式，1-高级备份
         /// </summary>
-        [JsonProperty("BackupVersion")]
+        [Newtonsoft.Json.JsonProperty("BackupVersion")]
         public long? BackupVersion{ get; set; }
 
         /// <summary>
         /// 备份大小
         /// </summary>
-        [JsonProperty("BackupTotalSize")]
+        [Newtonsoft.Json.JsonProperty("BackupTotalSize")]
         public BackupTotalSize BackupTotalSize{ get; set; }
 
         /// <summary>
         /// 告警额度
         /// </summary>
-        [JsonProperty("AlertThreshold")]
+        [Newtonsoft.Json.JsonProperty("AlertThreshold")]
         public long? AlertThreshold{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

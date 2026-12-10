@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelUsageSummary : AbstractModel
+    public class ModelUsageSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>调用次数（业务调用维度的顶层计数）</p>
         /// </summary>
-        [JsonProperty("CallCount")]
+        [Newtonsoft.Json.JsonProperty("CallCount")]
         public float? CallCount{ get; set; }
 
         /// <summary>
         /// <p>模型消耗 PU 总量（聚合维度内的 PU 消耗之和）</p>
         /// </summary>
-        [JsonProperty("ConsumptionPU")]
+        [Newtonsoft.Json.JsonProperty("ConsumptionPU")]
         public float? ConsumptionPU{ get; set; }
 
         /// <summary>
         /// <p>是否默认知识库</p>
         /// </summary>
-        [JsonProperty("IsDefaultKB")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultKB")]
         public bool? IsDefaultKB{ get; set; }
 
         /// <summary>
         /// <p>模型名称，标识使用的 AI 模型</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
-        /// <p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别（input/output/avg_*/cache_*），label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
+        /// <p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别(input、output、avg、cache)，label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
         /// </summary>
-        [JsonProperty("ResourceConsumptionList")]
+        [Newtonsoft.Json.JsonProperty("ResourceConsumptionList")]
         public ResourceConsumption[] ResourceConsumptionList{ get; set; }
 
 

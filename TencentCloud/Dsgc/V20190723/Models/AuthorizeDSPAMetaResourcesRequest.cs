@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthorizeDSPAMetaResourcesRequest : AbstractModel
+    public class AuthorizeDSPAMetaResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID。
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 授权方式，可选：automatic(一键自动授权) 、 account(指定用户名授权)。
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// 资源类型。
         /// </summary>
-        [JsonProperty("MetaType")]
+        [Newtonsoft.Json.JsonProperty("MetaType")]
         public string MetaType{ get; set; }
 
         /// <summary>
         /// 资源所处地域。
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// 用户授权的账户信息，如果是一键自动授权模式，则不需要填写账户名与密码。
         /// </summary>
-        [JsonProperty("ResourcesAccount")]
+        [Newtonsoft.Json.JsonProperty("ResourcesAccount")]
         public DspaResourceAccount[] ResourcesAccount{ get; set; }
 
         /// <summary>
         /// 创建默认主模板扫描任务
         /// </summary>
-        [JsonProperty("CreateDefaultTask")]
+        [Newtonsoft.Json.JsonProperty("CreateDefaultTask")]
         public bool? CreateDefaultTask{ get; set; }
 
         /// <summary>
         /// 授权范围（all:授权整个数据源 manual:手动指定数据库）
         /// </summary>
-        [JsonProperty("AuthRange")]
+        [Newtonsoft.Json.JsonProperty("AuthRange")]
         public string AuthRange{ get; set; }
 
 

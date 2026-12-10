@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenProVersionPrepaidResponse : AbstractModel
+    public class OpenProVersionPrepaidResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单ID列表。
         /// </summary>
-        [JsonProperty("DealIds")]
+        [Newtonsoft.Json.JsonProperty("DealIds")]
         public string[] DealIds{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserGroupInfo : AbstractModel
+    public class UserGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 昵称，长度限制：64个字符。 默认与用户名相同。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 用户组ID，是用户组全局唯一标识，长度限制：64个字符。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserGroupId")]
+        [Newtonsoft.Json.JsonProperty("UserGroupId")]
         public string UserGroupId{ get; set; }
 
         /// <summary>
         /// 用户组备注。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedDate")]
+        [Newtonsoft.Json.JsonProperty("CreatedDate")]
         public string CreatedDate{ get; set; }
 
 

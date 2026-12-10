@@ -17,126 +17,124 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CBSInstance : AbstractModel
+    public class CBSInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘ID
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// 云硬盘类型
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
         /// 云硬盘名称
         /// </summary>
-        [JsonProperty("DiskName")]
+        [Newtonsoft.Json.JsonProperty("DiskName")]
         public string DiskName{ get; set; }
 
         /// <summary>
         /// 云硬盘大小
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 云盘介质类型
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 是否跟随实例删除
         /// </summary>
-        [JsonProperty("DeleteWithInstance")]
+        [Newtonsoft.Json.JsonProperty("DeleteWithInstance")]
         public bool? DeleteWithInstance{ get; set; }
 
         /// <summary>
         /// 云硬盘收费类型
         /// </summary>
-        [JsonProperty("DiskChargeType")]
+        [Newtonsoft.Json.JsonProperty("DiskChargeType")]
         public string DiskChargeType{ get; set; }
 
         /// <summary>
         /// 云硬盘运行状态
         /// </summary>
-        [JsonProperty("DiskState")]
+        [Newtonsoft.Json.JsonProperty("DiskState")]
         public string DiskState{ get; set; }
 
         /// <summary>
         /// 是否自动续费
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// </summary>
-        [JsonProperty("DeadlineTime")]
+        [Newtonsoft.Json.JsonProperty("DeadlineTime")]
         public string DeadlineTime{ get; set; }
 
         /// <summary>
         /// 云盘是否挂载到云主机上
         /// </summary>
-        [JsonProperty("Attached")]
+        [Newtonsoft.Json.JsonProperty("Attached")]
         public bool? Attached{ get; set; }
 
         /// <summary>
         /// 当前时间距离盘到期的天数
         /// </summary>
-        [JsonProperty("DifferDaysOfDeadline")]
+        [Newtonsoft.Json.JsonProperty("DifferDaysOfDeadline")]
         public long? DifferDaysOfDeadline{ get; set; }
 
         /// <summary>
         /// 该云盘当前被挂载到的CVM实例InstanceId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdList")]
         public string[] InstanceIdList{ get; set; }
 
         /// <summary>
         /// 云硬盘挂载的云主机ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 云盘是否为共享型云盘。
         /// </summary>
-        [JsonProperty("Shareable")]
+        [Newtonsoft.Json.JsonProperty("Shareable")]
         public bool? Shareable{ get; set; }
 
         /// <summary>
         /// emr节点ID
         /// </summary>
-        [JsonProperty("EmrResourceId")]
+        [Newtonsoft.Json.JsonProperty("EmrResourceId")]
         public string EmrResourceId{ get; set; }
 
         /// <summary>
         /// 包销到期时间
         /// </summary>
-        [JsonProperty("UnderwriteExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("UnderwriteExpiredTime")]
         public string UnderwriteExpiredTime{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 云硬盘额外性能值，单位：MB/s
         /// </summary>
-        [JsonProperty("ThroughputPerformance")]
+        [Newtonsoft.Json.JsonProperty("ThroughputPerformance")]
         public long? ThroughputPerformance{ get; set; }
 
 

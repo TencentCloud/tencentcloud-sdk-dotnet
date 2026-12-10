@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableControlPlaneLogsRequest : AbstractModel
+    public class DisableControlPlaneLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群类型。当前只支持tke
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 组件名称列表，目前支持的组件有：cluster-autoscaler、kapenter
         /// </summary>
-        [JsonProperty("ComponentNames")]
+        [Newtonsoft.Json.JsonProperty("ComponentNames")]
         public string[] ComponentNames{ get; set; }
 
         /// <summary>
         /// 是否删除日志集和topic。 如果日志集和topic被其他采集规则使用，则不会被删除
         /// </summary>
-        [JsonProperty("DeleteLogSetAndTopic")]
+        [Newtonsoft.Json.JsonProperty("DeleteLogSetAndTopic")]
         public bool? DeleteLogSetAndTopic{ get; set; }
 
 

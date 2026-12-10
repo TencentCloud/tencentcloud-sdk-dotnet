@@ -17,105 +17,103 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackageListItem : AbstractModel
+    public class PackageListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public ulong? DomainId{ get; set; }
 
         /// <summary>
         /// 域名的原始格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 套餐等级代码
         /// </summary>
-        [JsonProperty("Grade")]
+        [Newtonsoft.Json.JsonProperty("Grade")]
         public string Grade{ get; set; }
 
         /// <summary>
         /// 套餐名称
         /// </summary>
-        [JsonProperty("GradeTitle")]
+        [Newtonsoft.Json.JsonProperty("GradeTitle")]
         public string GradeTitle{ get; set; }
 
         /// <summary>
         /// 付费套餐开通时间
         /// </summary>
-        [JsonProperty("VipStartAt")]
+        [Newtonsoft.Json.JsonProperty("VipStartAt")]
         public string VipStartAt{ get; set; }
 
         /// <summary>
         /// 付费套餐到期时间
         /// </summary>
-        [JsonProperty("VipEndAt")]
+        [Newtonsoft.Json.JsonProperty("VipEndAt")]
         public string VipEndAt{ get; set; }
 
         /// <summary>
         /// 域名是否开通VIP自动续费，是：YES，否：NO，默认：DEFAULT
         /// </summary>
-        [JsonProperty("VipAutoRenew")]
+        [Newtonsoft.Json.JsonProperty("VipAutoRenew")]
         public string VipAutoRenew{ get; set; }
 
         /// <summary>
         /// 套餐剩余换绑/绑定域名次数
         /// </summary>
-        [JsonProperty("RemainTimes")]
+        [Newtonsoft.Json.JsonProperty("RemainTimes")]
         public ulong? RemainTimes{ get; set; }
 
         /// <summary>
         /// 套餐资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 域名等级代号
         /// </summary>
-        [JsonProperty("GradeLevel")]
+        [Newtonsoft.Json.JsonProperty("GradeLevel")]
         public ulong? GradeLevel{ get; set; }
 
         /// <summary>
         /// 套餐绑定的域名的状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 套餐是否处于宽限期
         /// </summary>
-        [JsonProperty("IsGracePeriod")]
+        [Newtonsoft.Json.JsonProperty("IsGracePeriod")]
         public string IsGracePeriod{ get; set; }
 
         /// <summary>
         /// 是否降级
         /// </summary>
-        [JsonProperty("Downgrade")]
+        [Newtonsoft.Json.JsonProperty("Downgrade")]
         public bool? Downgrade{ get; set; }
 
         /// <summary>
         /// 关联安全防护信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityInfo")]
+        [Newtonsoft.Json.JsonProperty("SecurityInfo")]
         public SecurityInfo SecurityInfo{ get; set; }
 
         /// <summary>
         /// 套餐绑定的域名是否为子域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsSubDomain")]
+        [Newtonsoft.Json.JsonProperty("IsSubDomain")]
         public bool? IsSubDomain{ get; set; }
 
 

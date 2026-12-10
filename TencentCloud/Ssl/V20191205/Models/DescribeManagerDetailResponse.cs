@@ -17,158 +17,156 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeManagerDetailResponse : AbstractModel
+    public class DescribeManagerDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态: audit: 审核中 ok: 审核通过 invalid: 失效 expiring: 即将过期 expired: 已过期
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         [System.Obsolete]
         public string Status{ get; set; }
 
         /// <summary>
         /// 管理人姓名
         /// </summary>
-        [JsonProperty("ManagerFirstName")]
+        [Newtonsoft.Json.JsonProperty("ManagerFirstName")]
         public string ManagerFirstName{ get; set; }
 
         /// <summary>
         /// 管理人邮箱
         /// </summary>
-        [JsonProperty("ManagerMail")]
+        [Newtonsoft.Json.JsonProperty("ManagerMail")]
         public string ManagerMail{ get; set; }
 
         /// <summary>
         /// 联系人姓名
         /// </summary>
-        [JsonProperty("ContactFirstName")]
+        [Newtonsoft.Json.JsonProperty("ContactFirstName")]
         public string ContactFirstName{ get; set; }
 
         /// <summary>
         /// 管理人姓名
         /// </summary>
-        [JsonProperty("ManagerLastName")]
+        [Newtonsoft.Json.JsonProperty("ManagerLastName")]
         public string ManagerLastName{ get; set; }
 
         /// <summary>
         /// 联系人职位
         /// </summary>
-        [JsonProperty("ContactPosition")]
+        [Newtonsoft.Json.JsonProperty("ContactPosition")]
         public string ContactPosition{ get; set; }
 
         /// <summary>
         /// 管理人职位
         /// </summary>
-        [JsonProperty("ManagerPosition")]
+        [Newtonsoft.Json.JsonProperty("ManagerPosition")]
         public string ManagerPosition{ get; set; }
 
         /// <summary>
         /// 核验通过时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VerifyTime")]
+        [Newtonsoft.Json.JsonProperty("VerifyTime")]
         public string VerifyTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 核验过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 联系人姓名
         /// </summary>
-        [JsonProperty("ContactLastName")]
+        [Newtonsoft.Json.JsonProperty("ContactLastName")]
         public string ContactLastName{ get; set; }
 
         /// <summary>
         /// 管理人电话
         /// </summary>
-        [JsonProperty("ManagerPhone")]
+        [Newtonsoft.Json.JsonProperty("ManagerPhone")]
         public string ManagerPhone{ get; set; }
 
         /// <summary>
         /// 联系人电话
         /// </summary>
-        [JsonProperty("ContactPhone")]
+        [Newtonsoft.Json.JsonProperty("ContactPhone")]
         public string ContactPhone{ get; set; }
 
         /// <summary>
         /// 联系人邮箱
         /// </summary>
-        [JsonProperty("ContactMail")]
+        [Newtonsoft.Json.JsonProperty("ContactMail")]
         public string ContactMail{ get; set; }
 
         /// <summary>
         /// 管理人所属部门
         /// </summary>
-        [JsonProperty("ManagerDepartment")]
+        [Newtonsoft.Json.JsonProperty("ManagerDepartment")]
         public string ManagerDepartment{ get; set; }
 
         /// <summary>
         /// 管理人所属公司信息
         /// </summary>
-        [JsonProperty("CompanyInfo")]
+        [Newtonsoft.Json.JsonProperty("CompanyInfo")]
         public CompanyInfo CompanyInfo{ get; set; }
 
         /// <summary>
         /// 管理人公司ID
         /// </summary>
-        [JsonProperty("CompanyId")]
+        [Newtonsoft.Json.JsonProperty("CompanyId")]
         public long? CompanyId{ get; set; }
 
         /// <summary>
         /// 管理人ID
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public long? ManagerId{ get; set; }
 
         /// <summary>
         /// 审核状态详细信息
         /// </summary>
-        [JsonProperty("StatusInfo")]
+        [Newtonsoft.Json.JsonProperty("StatusInfo")]
         public ManagerStatusInfo[] StatusInfo{ get; set; }
 
         /// <summary>
         /// 管理员证件类型，SFZ代表身份证，HZ代表护照
         /// </summary>
-        [JsonProperty("ManagerIdType")]
+        [Newtonsoft.Json.JsonProperty("ManagerIdType")]
         public string ManagerIdType{ get; set; }
 
         /// <summary>
         /// 管理员证件号码
         /// </summary>
-        [JsonProperty("ManagerIdNumber")]
+        [Newtonsoft.Json.JsonProperty("ManagerIdNumber")]
         public string ManagerIdNumber{ get; set; }
 
         /// <summary>
         /// 联系人证件类型，SFZ代表身份证，HZ代表护照
         /// </summary>
-        [JsonProperty("ContactIdType")]
+        [Newtonsoft.Json.JsonProperty("ContactIdType")]
         public string ContactIdType{ get; set; }
 
         /// <summary>
         /// 联系人证件号码
         /// </summary>
-        [JsonProperty("ContactIdNumber")]
+        [Newtonsoft.Json.JsonProperty("ContactIdNumber")]
         public string ContactIdNumber{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

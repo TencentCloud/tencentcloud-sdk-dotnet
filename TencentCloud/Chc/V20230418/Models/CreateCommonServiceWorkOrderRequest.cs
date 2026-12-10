@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCommonServiceWorkOrderRequest : AbstractModel
+    public class CreateCommonServiceWorkOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备及位置信息列表
         /// </summary>
-        [JsonProperty("DevicePositionSet")]
+        [Newtonsoft.Json.JsonProperty("DevicePositionSet")]
         public DevicePosition[] DevicePositionSet{ get; set; }
 
         /// <summary>
         /// 服务级别，只支持传入 1、2、3，分别对应 L1、L2、L3
         /// </summary>
-        [JsonProperty("ServiceLevel")]
+        [Newtonsoft.Json.JsonProperty("ServiceLevel")]
         public ulong? ServiceLevel{ get; set; }
 
         /// <summary>
         /// 操作预授权
         /// </summary>
-        [JsonProperty("PreAuthorization")]
+        [Newtonsoft.Json.JsonProperty("PreAuthorization")]
         public bool? PreAuthorization{ get; set; }
 
         /// <summary>
         /// 业务联系人
         /// </summary>
-        [JsonProperty("ContactName")]
+        [Newtonsoft.Json.JsonProperty("ContactName")]
         public string ContactName{ get; set; }
 
         /// <summary>
         /// 联系人电话
         /// </summary>
-        [JsonProperty("ContactPhone")]
+        [Newtonsoft.Json.JsonProperty("ContactPhone")]
         public string ContactPhone{ get; set; }
 
         /// <summary>
         /// 设备类型 server 服务器，netDevice 网络设备	
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 操作说明
         /// </summary>
-        [JsonProperty("Instructions")]
+        [Newtonsoft.Json.JsonProperty("Instructions")]
         public string Instructions{ get; set; }
 
 

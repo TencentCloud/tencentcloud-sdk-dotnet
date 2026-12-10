@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartSubtitleTaskTextResultOutput : AbstractModel
+    public class SmartSubtitleTaskTextResultOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>智能字幕识别片段列表。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public SmartSubtitleTaskFullTextSegmentItem[] SegmentSet{ get; set; }
 
         /// <summary>
         /// <p>识别字幕结果</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecognizeSubtitleResult")]
+        [Newtonsoft.Json.JsonProperty("RecognizeSubtitleResult")]
         public SubtitleResult[] RecognizeSubtitleResult{ get; set; }
 
         /// <summary>
         /// <p>翻译字幕结果</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TransSubtitleResult")]
+        [Newtonsoft.Json.JsonProperty("TransSubtitleResult")]
         public SubtitleResult[] TransSubtitleResult{ get; set; }
 
         /// <summary>
         /// <p>字幕文件存储位置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
 

@@ -17,86 +17,84 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TreeJobSets : AbstractModel
+    public class TreeJobSets : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业Id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>作业名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>作业类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public long? JobType{ get; set; }
 
         /// <summary>
         /// <p>作业占用资源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunningCu")]
+        [Newtonsoft.Json.JsonProperty("RunningCu")]
         public float? RunningCu{ get; set; }
 
         /// <summary>
         /// <p>作业状态 启动或者停止或者暂停</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>0:代表没开启调优任务，1:开启智能调优，2:代表定时调优</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScalingType")]
+        [Newtonsoft.Json.JsonProperty("ScalingType")]
         public long? ScalingType{ get; set; }
 
         /// <summary>
         /// <p>RunningCpu</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunningCpu")]
+        [Newtonsoft.Json.JsonProperty("RunningCpu")]
         public float? RunningCpu{ get; set; }
 
         /// <summary>
         /// <p>RunningMem</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunningMem")]
+        [Newtonsoft.Json.JsonProperty("RunningMem")]
         public float? RunningMem{ get; set; }
 
         /// <summary>
         /// <p>sql</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DecodeSqlCode")]
+        [Newtonsoft.Json.JsonProperty("DecodeSqlCode")]
         public string DecodeSqlCode{ get; set; }
 
         /// <summary>
         /// <p>发布版本配置id</p>
         /// </summary>
-        [JsonProperty("PublishedJobConfigId")]
+        [Newtonsoft.Json.JsonProperty("PublishedJobConfigId")]
         public long? PublishedJobConfigId{ get; set; }
 
         /// <summary>
         /// <p>完整的文件夹路径，仅在平铺模式下返回</p>
         /// </summary>
-        [JsonProperty("FolderPath")]
+        [Newtonsoft.Json.JsonProperty("FolderPath")]
         public string FolderPath{ get; set; }
 
 

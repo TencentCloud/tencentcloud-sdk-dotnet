@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRequestDataRequest : AbstractModel
+    public class DescribeRequestDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求量统计起始时间，格式：2020-11-22 00:00:00
         /// </summary>
-        [JsonProperty("TimeRangeBegin")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeBegin")]
         public string TimeRangeBegin{ get; set; }
 
         /// <summary>
         /// 筛选参数：
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 请求量统计结束时间，格式：2020-11-22 23:59:59
         /// </summary>
-        [JsonProperty("TimeRangeEnd")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeEnd")]
         public string TimeRangeEnd{ get; set; }
 
         /// <summary>
         /// 是否导出：true导出，false不导出
         /// </summary>
-        [JsonProperty("Export")]
+        [Newtonsoft.Json.JsonProperty("Export")]
         public bool? Export{ get; set; }
 
 

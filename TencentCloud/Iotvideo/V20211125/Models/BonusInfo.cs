@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BonusInfo : AbstractModel
+    public class BonusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源包ID
         /// </summary>
-        [JsonProperty("BonusId")]
+        [Newtonsoft.Json.JsonProperty("BonusId")]
         public ulong? BonusId{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 资源包配置ID
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// 资源总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 资源消耗总数
         /// </summary>
-        [JsonProperty("Used")]
+        [Newtonsoft.Json.JsonProperty("Used")]
         public ulong? Used{ get; set; }
 
         /// <summary>
         /// 资源包过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 资源包创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 资源包状态 0.未使用 1.使用中 2.已退款 3.已过期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

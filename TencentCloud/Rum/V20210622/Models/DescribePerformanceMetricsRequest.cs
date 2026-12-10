@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePerformanceMetricsRequest : AbstractModel
+    public class DescribePerformanceMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>平台</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>过滤条件</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public string Filters{ get; set; }
 
         /// <summary>
         /// <p>分位值</p>
         /// </summary>
-        [JsonProperty("Quantile")]
+        [Newtonsoft.Json.JsonProperty("Quantile")]
         public float? Quantile{ get; set; }
 
         /// <summary>
         /// <p>旅程筛选条件 JSON 字符串，格式与 Filters 相同：[{Key,Op,Values}]。可选。不传表示不过滤。</p>
         /// </summary>
-        [JsonProperty("JourneyFilters")]
+        [Newtonsoft.Json.JsonProperty("JourneyFilters")]
         public string JourneyFilters{ get; set; }
 
         /// <summary>
         /// <p>是否只看包含挣扎的会话。可选。不传表示不过滤。</p>
         /// </summary>
-        [JsonProperty("HasStruggle")]
+        [Newtonsoft.Json.JsonProperty("HasStruggle")]
         public bool? HasStruggle{ get; set; }
 
         /// <summary>
         /// <p>旅程起点页面。可选。不传表示不过滤。</p>
         /// </summary>
-        [JsonProperty("StartPage")]
+        [Newtonsoft.Json.JsonProperty("StartPage")]
         public string StartPage{ get; set; }
 
         /// <summary>
         /// <p>旅程终点页面。可选。不传表示不过滤。</p>
         /// </summary>
-        [JsonProperty("EndPage")]
+        [Newtonsoft.Json.JsonProperty("EndPage")]
         public string EndPage{ get; set; }
 
 

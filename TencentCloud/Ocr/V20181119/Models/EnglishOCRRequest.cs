@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnglishOCRRequest : AbstractModel
+    public class EnglishOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 支持的图片大小：所下载图片经Base64编码后不超过 7M。图片下载时间不超过 3 秒。像素须介于20-10000px之间。
         /// 图片的 ImageUrl、ImageBase64 必须提供一个，如果都提供，只使用 ImageUrl。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
@@ -40,27 +38,27 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 图片存储于腾讯云的 Url 可保障更高的下载速度和稳定性，建议图片存储于腾讯云。
         /// 非腾讯云存储的 Url 速度和稳定性可能受一定影响。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 单词四点坐标开关，开启可返回图片中单词的四点坐标。
         /// 该参数默认值为false。
         /// </summary>
-        [JsonProperty("EnableCoordPoint")]
+        [Newtonsoft.Json.JsonProperty("EnableCoordPoint")]
         public bool? EnableCoordPoint{ get; set; }
 
         /// <summary>
         /// 候选字开关，开启可返回识别时多个可能的候选字（每个候选字对应其置信度）。
         /// 该参数默认值为false。
         /// </summary>
-        [JsonProperty("EnableCandWord")]
+        [Newtonsoft.Json.JsonProperty("EnableCandWord")]
         public bool? EnableCandWord{ get; set; }
 
         /// <summary>
         /// 预处理开关，功能是检测图片倾斜的角度，将原本倾斜的图片矫正。该参数默认值为true。
         /// </summary>
-        [JsonProperty("Preprocess")]
+        [Newtonsoft.Json.JsonProperty("Preprocess")]
         public bool? Preprocess{ get; set; }
 
 

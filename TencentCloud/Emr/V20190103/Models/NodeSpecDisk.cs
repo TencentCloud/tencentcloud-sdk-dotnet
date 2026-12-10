@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeSpecDisk : AbstractModel
+    public class NodeSpecDisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 磁盘类型
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 指定磁盘大小
         /// </summary>
-        [JsonProperty("DefaultDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DefaultDiskSize")]
         public long? DefaultDiskSize{ get; set; }
 
         /// <summary>
         /// 是否为特殊的数据盘，如：单副本盘
         /// </summary>
-        [JsonProperty("IsSpecialDisk")]
+        [Newtonsoft.Json.JsonProperty("IsSpecialDisk")]
         public bool? IsSpecialDisk{ get; set; }
 
 

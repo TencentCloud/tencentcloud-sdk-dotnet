@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDomainErrorPageInfoRequest : AbstractModel
+    public class CreateDomainErrorPageInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>监听器ID</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>原始错误码</p>
         /// </summary>
-        [JsonProperty("ErrorNos")]
+        [Newtonsoft.Json.JsonProperty("ErrorNos")]
         public long?[] ErrorNos{ get; set; }
 
         /// <summary>
         /// <p>新的响应包体</p>
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
         /// <summary>
         /// <p>新错误码</p>
         /// </summary>
-        [JsonProperty("NewErrorNo")]
+        [Newtonsoft.Json.JsonProperty("NewErrorNo")]
         public long? NewErrorNo{ get; set; }
 
         /// <summary>
         /// <p>需要删除的响应头</p>
         /// </summary>
-        [JsonProperty("ClearHeaders")]
+        [Newtonsoft.Json.JsonProperty("ClearHeaders")]
         public string[] ClearHeaders{ get; set; }
 
         /// <summary>
         /// <p>需要设置的响应头</p>
         /// </summary>
-        [JsonProperty("SetHeaders")]
+        [Newtonsoft.Json.JsonProperty("SetHeaders")]
         public HttpHeaderParam[] SetHeaders{ get; set; }
 
 

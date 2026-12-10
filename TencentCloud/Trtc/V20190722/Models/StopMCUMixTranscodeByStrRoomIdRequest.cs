@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopMCUMixTranscodeByStrRoomIdRequest : AbstractModel
+    public class StopMCUMixTranscodeByStrRoomIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TRTC的SDKAppId。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 字符串房间号。
         /// </summary>
-        [JsonProperty("StrRoomId")]
+        [Newtonsoft.Json.JsonProperty("StrRoomId")]
         public string StrRoomId{ get; set; }
 
 

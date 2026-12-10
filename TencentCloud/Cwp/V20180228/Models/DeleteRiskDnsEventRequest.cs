@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRiskDnsEventRequest : AbstractModel
+    public class DeleteRiskDnsEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 恶意请求记录ID数组，(最大100条), 为空时全部删除
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public long?[] Ids{ get; set; }
 
 

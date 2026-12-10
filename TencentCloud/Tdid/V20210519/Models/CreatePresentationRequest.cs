@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePresentationRequest : AbstractModel
+    public class CreatePresentationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DID应用id
         /// </summary>
-        [JsonProperty("DAPId")]
+        [Newtonsoft.Json.JsonProperty("DAPId")]
         public ulong? DAPId{ get; set; }
 
         /// <summary>
         /// 用户应用id
         /// </summary>
-        [JsonProperty("UAPId")]
+        [Newtonsoft.Json.JsonProperty("UAPId")]
         public ulong? UAPId{ get; set; }
 
         /// <summary>
         /// 凭证列表
         /// </summary>
-        [JsonProperty("Credentials")]
+        [Newtonsoft.Json.JsonProperty("Credentials")]
         public string[] Credentials{ get; set; }
 
         /// <summary>
         /// VP持有人的DID标识
         /// </summary>
-        [JsonProperty("Did")]
+        [Newtonsoft.Json.JsonProperty("Did")]
         public string Did{ get; set; }
 
         /// <summary>
         /// VP随机验证码
         /// </summary>
-        [JsonProperty("VerifyCode")]
+        [Newtonsoft.Json.JsonProperty("VerifyCode")]
         public string VerifyCode{ get; set; }
 
         /// <summary>
         /// 选择性披露策略
         /// </summary>
-        [JsonProperty("PolicyJson")]
+        [Newtonsoft.Json.JsonProperty("PolicyJson")]
         public string PolicyJson{ get; set; }
 
         /// <summary>
         /// 是否签名，ture时signatureValue为待签名内容由调用端自行签名，false时signatureValue为平台自动已签名的内容。默认false
         /// </summary>
-        [JsonProperty("Unsigned")]
+        [Newtonsoft.Json.JsonProperty("Unsigned")]
         public bool? Unsigned{ get; set; }
 
         /// <summary>
         /// 可验证凭证证明列表
         /// </summary>
-        [JsonProperty("CredentialList")]
+        [Newtonsoft.Json.JsonProperty("CredentialList")]
         public CredentialProof[] CredentialList{ get; set; }
 
 

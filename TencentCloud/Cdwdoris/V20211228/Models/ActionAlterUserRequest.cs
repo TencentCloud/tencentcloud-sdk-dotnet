@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActionAlterUserRequest : AbstractModel
+    public class ActionAlterUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户信息
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public UserInfo UserInfo{ get; set; }
 
         /// <summary>
         /// api接口类型
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public string ApiType{ get; set; }
 
         /// <summary>
         /// 用户权限类型 0:普通用户 1:管理员
         /// </summary>
-        [JsonProperty("UserPrivilege")]
+        [Newtonsoft.Json.JsonProperty("UserPrivilege")]
         public long? UserPrivilege{ get; set; }
 
         /// <summary>
         /// 计算组列表
         /// </summary>
-        [JsonProperty("ComputeGroups")]
+        [Newtonsoft.Json.JsonProperty("ComputeGroups")]
         public string[] ComputeGroups{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

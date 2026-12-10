@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoolDownPolicyInfo : AbstractModel
+    public class CoolDownPolicyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// cooldown_ttl
         /// </summary>
-        [JsonProperty("CooldownDatetime")]
+        [Newtonsoft.Json.JsonProperty("CooldownDatetime")]
         public string CooldownDatetime{ get; set; }
 
         /// <summary>
         /// cooldown_datetime
         /// </summary>
-        [JsonProperty("CooldownTtl")]
+        [Newtonsoft.Json.JsonProperty("CooldownTtl")]
         public string CooldownTtl{ get; set; }
 
 

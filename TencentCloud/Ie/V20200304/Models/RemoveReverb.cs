@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveReverb : AbstractModel
+    public class RemoveReverb : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 去混响类型，可选项：normal
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

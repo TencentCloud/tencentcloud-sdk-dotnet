@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AcquireDeploymentTokenResponse : AbstractModel
+    public class AcquireDeploymentTokenResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>只用于目标 Deployment 数据面入口的短期 bearer Token，格式为 dpt_ 加非空、无 padding 的 Base64URL opaque 后缀。</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// <p>Token 的绝对过期时间，UTC、秒精度 RFC3339 格式。</p>
         /// </summary>
-        [JsonProperty("ExpiresAt")]
+        [Newtonsoft.Json.JsonProperty("ExpiresAt")]
         public string ExpiresAt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

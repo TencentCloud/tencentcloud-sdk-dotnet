@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewEastWestDetail : AbstractModel
+    public class OverviewEastWestDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>东西向总带宽，单位为 Mbps。</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("TotalMbps")]
+        [Newtonsoft.Json.JsonProperty("TotalMbps")]
         public long? TotalMbps{ get; set; }
 
         /// <summary>
         /// <p>当前已使用流量，单位为 bps。</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("UsedBps")]
+        [Newtonsoft.Json.JsonProperty("UsedBps")]
         public long? UsedBps{ get; set; }
 
         /// <summary>
         /// <p>当前带宽使用率。</p><p>单位：%</p>
         /// </summary>
-        [JsonProperty("UsagePercent")]
+        [Newtonsoft.Json.JsonProperty("UsagePercent")]
         public float? UsagePercent{ get; set; }
 
         /// <summary>
         /// <p>已分配并使用的带宽，单位为 Mbps。</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("AllocatedBandwidthUsedMbps")]
+        [Newtonsoft.Json.JsonProperty("AllocatedBandwidthUsedMbps")]
         public long? AllocatedBandwidthUsedMbps{ get; set; }
 
         /// <summary>
         /// <p>当前仍可使用带宽，单位为 Mbps。</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("CanUsedBandwidthMbps")]
+        [Newtonsoft.Json.JsonProperty("CanUsedBandwidthMbps")]
         public long? CanUsedBandwidthMbps{ get; set; }
 
         /// <summary>
         /// <p>集群模式带宽，单位为 Mbps。</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("ClusterModeWidthMbps")]
+        [Newtonsoft.Json.JsonProperty("ClusterModeWidthMbps")]
         public long? ClusterModeWidthMbps{ get; set; }
 
         /// <summary>
         /// <p>主备模式带宽，单位为 Mbps。</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("MasterSlaveModeWidthMbps")]
+        [Newtonsoft.Json.JsonProperty("MasterSlaveModeWidthMbps")]
         public long? MasterSlaveModeWidthMbps{ get; set; }
 
         /// <summary>
         /// <p>同地域防火墙实例 ID。</p>
         /// </summary>
-        [JsonProperty("SameRegionFwInsId")]
+        [Newtonsoft.Json.JsonProperty("SameRegionFwInsId")]
         public string SameRegionFwInsId{ get; set; }
 
         /// <summary>
         /// <p>同地域防火墙实例名称。</p>
         /// </summary>
-        [JsonProperty("SameRegionFwInsName")]
+        [Newtonsoft.Json.JsonProperty("SameRegionFwInsName")]
         public string SameRegionFwInsName{ get; set; }
 
         /// <summary>
         /// <p>同地域防火墙实例峰值流量，单位为 bps。</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("SameRegionMaxFlowBps")]
+        [Newtonsoft.Json.JsonProperty("SameRegionMaxFlowBps")]
         public long? SameRegionMaxFlowBps{ get; set; }
 
         /// <summary>
         /// <p>跨地域防火墙实例 ID。</p>
         /// </summary>
-        [JsonProperty("DiffRegionFwInsId")]
+        [Newtonsoft.Json.JsonProperty("DiffRegionFwInsId")]
         public string DiffRegionFwInsId{ get; set; }
 
         /// <summary>
         /// <p>跨地域防火墙实例名称。</p>
         /// </summary>
-        [JsonProperty("DiffRegionFwInsName")]
+        [Newtonsoft.Json.JsonProperty("DiffRegionFwInsName")]
         public string DiffRegionFwInsName{ get; set; }
 
         /// <summary>
         /// <p>跨地域防火墙实例峰值流量，单位为 bps。</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("DiffRegionMaxFlowBps")]
+        [Newtonsoft.Json.JsonProperty("DiffRegionMaxFlowBps")]
         public long? DiffRegionMaxFlowBps{ get; set; }
 
         /// <summary>
         /// <p>防火墙实例组 ID。</p>
         /// </summary>
-        [JsonProperty("FwGroupId")]
+        [Newtonsoft.Json.JsonProperty("FwGroupId")]
         public string FwGroupId{ get; set; }
 
         /// <summary>
         /// <p>防火墙实例组名称。</p>
         /// </summary>
-        [JsonProperty("FwGroupName")]
+        [Newtonsoft.Json.JsonProperty("FwGroupName")]
         public string FwGroupName{ get; set; }
 
         /// <summary>
         /// <p>防火墙实例组峰值流量，单位为 bps。</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("FwGroupMaxFlowBps")]
+        [Newtonsoft.Json.JsonProperty("FwGroupMaxFlowBps")]
         public long? FwGroupMaxFlowBps{ get; set; }
 
         /// <summary>
         /// <p>防火墙实例 ID。</p>
         /// </summary>
-        [JsonProperty("FwInsId")]
+        [Newtonsoft.Json.JsonProperty("FwInsId")]
         public string FwInsId{ get; set; }
 
         /// <summary>
         /// <p>防火墙实例名称。</p>
         /// </summary>
-        [JsonProperty("FwInsName")]
+        [Newtonsoft.Json.JsonProperty("FwInsName")]
         public string FwInsName{ get; set; }
 
         /// <summary>
         /// <p>防火墙实例峰值流量，单位为 bps。</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("FwInsMaxFlowBps")]
+        [Newtonsoft.Json.JsonProperty("FwInsMaxFlowBps")]
         public long? FwInsMaxFlowBps{ get; set; }
 
         /// <summary>
         /// <p>集群 VPC 峰值流量，单位为 bps。</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("ClusterVpcMaxFlowBps")]
+        [Newtonsoft.Json.JsonProperty("ClusterVpcMaxFlowBps")]
         public long? ClusterVpcMaxFlowBps{ get; set; }
 
 

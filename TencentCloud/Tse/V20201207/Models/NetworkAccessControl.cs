@@ -17,30 +17,70 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkAccessControl : AbstractModel
+    public class NetworkAccessControl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问模式：Whitelist|Blacklist
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 白名单列表
         /// </summary>
-        [JsonProperty("CidrWhiteList")]
+        [Newtonsoft.Json.JsonProperty("CidrWhiteList")]
         public string[] CidrWhiteList{ get; set; }
 
         /// <summary>
         /// 黑名单列表
         /// </summary>
-        [JsonProperty("CidrBlackList")]
+        [Newtonsoft.Json.JsonProperty("CidrBlackList")]
         public string[] CidrBlackList{ get; set; }
+
+        /// <summary>
+        /// 访问策略来源：GlobalConfig / Custom。Describe 回填；Modify 入参不传默认 Custom。
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AccessControlSource")]
+        public string AccessControlSource{ get; set; }
+
+        /// <summary>
+        /// 全局配置ID
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GlobalConfigId")]
+        public string GlobalConfigId{ get; set; }
+
+        /// <summary>
+        /// 引用配置名（Describe 回填）
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
+        public string ConfigName{ get; set; }
+
+        /// <summary>
+        /// 引用配置的 Type（Describe 回填）
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConfigType")]
+        public string ConfigType{ get; set; }
+
+        /// <summary>
+        /// 同步状态：pushing / synced / failed（Describe 回填）
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SyncStatus")]
+        public string SyncStatus{ get; set; }
+
+        /// <summary>
+        /// 同步失败原因（Describe 回填）
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SyncMessage")]
+        public string SyncMessage{ get; set; }
 
 
         /// <summary>
@@ -51,6 +91,12 @@ namespace TencentCloud.Tse.V20201207.Models
             this.SetParamSimple(map, prefix + "Mode", this.Mode);
             this.SetParamArraySimple(map, prefix + "CidrWhiteList.", this.CidrWhiteList);
             this.SetParamArraySimple(map, prefix + "CidrBlackList.", this.CidrBlackList);
+            this.SetParamSimple(map, prefix + "AccessControlSource", this.AccessControlSource);
+            this.SetParamSimple(map, prefix + "GlobalConfigId", this.GlobalConfigId);
+            this.SetParamSimple(map, prefix + "ConfigName", this.ConfigName);
+            this.SetParamSimple(map, prefix + "ConfigType", this.ConfigType);
+            this.SetParamSimple(map, prefix + "SyncStatus", this.SyncStatus);
+            this.SetParamSimple(map, prefix + "SyncMessage", this.SyncMessage);
         }
     }
 }

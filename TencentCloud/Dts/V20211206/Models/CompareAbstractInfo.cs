@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareAbstractInfo : AbstractModel
+    public class CompareAbstractInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>校验配置参数</p>
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public CompareOptions Options{ get; set; }
 
         /// <summary>
         /// <p>一致性校验对比对象</p>
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public CompareObject Objects{ get; set; }
 
         /// <summary>
         /// <p>对比结论: same,different</p>
         /// </summary>
-        [JsonProperty("Conclusion")]
+        [Newtonsoft.Json.JsonProperty("Conclusion")]
         public string Conclusion{ get; set; }
 
         /// <summary>
         /// <p>任务状态: success,failed</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>总的表数量</p>
         /// </summary>
-        [JsonProperty("TotalTables")]
+        [Newtonsoft.Json.JsonProperty("TotalTables")]
         public ulong? TotalTables{ get; set; }
 
         /// <summary>
         /// <p>已校验的表数量</p>
         /// </summary>
-        [JsonProperty("CheckedTables")]
+        [Newtonsoft.Json.JsonProperty("CheckedTables")]
         public ulong? CheckedTables{ get; set; }
 
         /// <summary>
         /// <p>不一致的表数量</p>
         /// </summary>
-        [JsonProperty("DifferentTables")]
+        [Newtonsoft.Json.JsonProperty("DifferentTables")]
         public ulong? DifferentTables{ get; set; }
 
         /// <summary>
         /// <p>跳过校验的表数量</p>
         /// </summary>
-        [JsonProperty("SkippedTables")]
+        [Newtonsoft.Json.JsonProperty("SkippedTables")]
         public ulong? SkippedTables{ get; set; }
 
         /// <summary>
         /// <p>预估表总数</p>
         /// </summary>
-        [JsonProperty("NearlyTableCount")]
+        [Newtonsoft.Json.JsonProperty("NearlyTableCount")]
         public ulong? NearlyTableCount{ get; set; }
 
         /// <summary>
         /// <p>不一致的数据行数量</p>
         /// </summary>
-        [JsonProperty("DifferentRows")]
+        [Newtonsoft.Json.JsonProperty("DifferentRows")]
         public ulong? DifferentRows{ get; set; }
 
         /// <summary>
         /// <p>源库行数，当对比类型为<strong>行数对比</strong>时此项有意义</p>
         /// </summary>
-        [JsonProperty("SrcSampleRows")]
+        [Newtonsoft.Json.JsonProperty("SrcSampleRows")]
         public ulong? SrcSampleRows{ get; set; }
 
         /// <summary>
         /// <p>目标库行数，当对比类型为<strong>行数对比</strong>时此项有意义</p>
         /// </summary>
-        [JsonProperty("DstSampleRows")]
+        [Newtonsoft.Json.JsonProperty("DstSampleRows")]
         public ulong? DstSampleRows{ get; set; }
 
         /// <summary>
         /// <p>开始时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
         /// </summary>
-        [JsonProperty("StartedAt")]
+        [Newtonsoft.Json.JsonProperty("StartedAt")]
         public string StartedAt{ get; set; }
 
         /// <summary>
         /// <p>结束时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
         /// </summary>
-        [JsonProperty("FinishedAt")]
+        [Newtonsoft.Json.JsonProperty("FinishedAt")]
         public string FinishedAt{ get; set; }
 
 

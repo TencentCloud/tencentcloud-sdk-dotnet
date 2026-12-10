@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomPackRequest : AbstractModel
+    public class CreateCustomPackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 商户ID
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// 生码数量, 普通码包时必填
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public ulong? Amount{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 码包类型 0: 普通码包 1: 层级码包
         /// </summary>
-        [JsonProperty("PackType")]
+        [Newtonsoft.Json.JsonProperty("PackType")]
         public ulong? PackType{ get; set; }
 
         /// <summary>
         /// 码包层级
         /// </summary>
-        [JsonProperty("PackLevel")]
+        [Newtonsoft.Json.JsonProperty("PackLevel")]
         public ulong? PackLevel{ get; set; }
 
         /// <summary>
         /// 层级码包规则
         /// </summary>
-        [JsonProperty("PackSpec")]
+        [Newtonsoft.Json.JsonProperty("PackSpec")]
         public PackSpec[] PackSpec{ get; set; }
 
         /// <summary>
         /// 码规则ID,  和CodeParts二选一必填
         /// </summary>
-        [JsonProperty("CustomId")]
+        [Newtonsoft.Json.JsonProperty("CustomId")]
         public string CustomId{ get; set; }
 
         /// <summary>
         /// 码段配置，和CustomId二选一必填
         /// </summary>
-        [JsonProperty("CodeParts")]
+        [Newtonsoft.Json.JsonProperty("CodeParts")]
         public CodePart[] CodeParts{ get; set; }
 
         /// <summary>
         /// 批次ID，如果传了生码后会同时绑定批次，并激活码
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 是否有流水码 0:无 1:有
         /// </summary>
-        [JsonProperty("SerialType")]
+        [Newtonsoft.Json.JsonProperty("SerialType")]
         public ulong? SerialType{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
@@ -95,13 +93,13 @@ namespace TencentCloud.Trp.V20210515.Models
         /// 0: 否, 1:是
         /// 默认为1，仅对层级码有效
         /// </summary>
-        [JsonProperty("RelateType")]
+        [Newtonsoft.Json.JsonProperty("RelateType")]
         public long? RelateType{ get; set; }
 
         /// <summary>
         /// 场景值
         /// </summary>
-        [JsonProperty("SceneCode")]
+        [Newtonsoft.Json.JsonProperty("SceneCode")]
         public long? SceneCode{ get; set; }
 
 

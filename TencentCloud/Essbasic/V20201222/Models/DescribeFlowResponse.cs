@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlowResponse : AbstractModel
+    public class DescribeFlowResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流程创建者信息
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public Caller Creator{ get; set; }
 
         /// <summary>
         /// 流程编号
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 流程名称
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// 流程描述
         /// </summary>
-        [JsonProperty("FlowDescription")]
+        [Newtonsoft.Json.JsonProperty("FlowDescription")]
         public string FlowDescription{ get; set; }
 
         /// <summary>
         /// 流程的类型: ”劳务合同“,”租赁合同“,”销售合同“,”其他“
         /// </summary>
-        [JsonProperty("FlowType")]
+        [Newtonsoft.Json.JsonProperty("FlowType")]
         public string FlowType{ get; set; }
 
         /// <summary>
@@ -65,43 +63,43 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 6-已销毁
         /// 7-签署完成未归档
         /// </summary>
-        [JsonProperty("FlowStatus")]
+        [Newtonsoft.Json.JsonProperty("FlowStatus")]
         public long? FlowStatus{ get; set; }
 
         /// <summary>
         /// 流程创建时间
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public long? CreatedOn{ get; set; }
 
         /// <summary>
         /// 流程完成时间
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public long? UpdatedOn{ get; set; }
 
         /// <summary>
         /// 流程截止日期
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public long? Deadline{ get; set; }
 
         /// <summary>
         /// 回调地址
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// 流程中止原因
         /// </summary>
-        [JsonProperty("FlowMessage")]
+        [Newtonsoft.Json.JsonProperty("FlowMessage")]
         public string FlowMessage{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

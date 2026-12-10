@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulAffectedRegistryImageInfo : AbstractModel
+    public class VulAffectedRegistryImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像ID
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// 镜像名称
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 镜像版本
         /// </summary>
-        [JsonProperty("ImageTag")]
+        [Newtonsoft.Json.JsonProperty("ImageTag")]
         public string ImageTag{ get; set; }
 
         /// <summary>
         /// 镜像命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 镜像地址
         /// </summary>
-        [JsonProperty("ImageRepoAddress")]
+        [Newtonsoft.Json.JsonProperty("ImageRepoAddress")]
         public string ImageRepoAddress{ get; set; }
 
         /// <summary>
         /// 组件列表
         /// </summary>
-        [JsonProperty("ComponentList")]
+        [Newtonsoft.Json.JsonProperty("ComponentList")]
         public VulAffectedImageComponentInfo[] ComponentList{ get; set; }
 
         /// <summary>
         /// 是否为镜像的最新版本
         /// </summary>
-        [JsonProperty("IsLatestImage")]
+        [Newtonsoft.Json.JsonProperty("IsLatestImage")]
         public bool? IsLatestImage{ get; set; }
 
         /// <summary>
         /// 内部镜像资产ID
         /// </summary>
-        [JsonProperty("ImageAssetId")]
+        [Newtonsoft.Json.JsonProperty("ImageAssetId")]
         public long? ImageAssetId{ get; set; }
 
 

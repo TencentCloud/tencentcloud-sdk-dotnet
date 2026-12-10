@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsoleRoleInfo : AbstractModel
+    public class ConsoleRoleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色基本信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BasicInfo")]
+        [Newtonsoft.Json.JsonProperty("BasicInfo")]
         public RoleBasicInfo BasicInfo{ get; set; }
 
         /// <summary>
         /// 角色元信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public RoleMetaData MetaData{ get; set; }
 
         /// <summary>
         /// 角色权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public RolePermission[] Permissions{ get; set; }
 
 

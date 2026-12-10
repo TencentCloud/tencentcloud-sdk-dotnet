@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestStatus : AbstractModel
+    public class RequestStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 函数的名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 函数执行完成后的返回值
         /// </summary>
-        [JsonProperty("RetMsg")]
+        [Newtonsoft.Json.JsonProperty("RetMsg")]
         public string RetMsg{ get; set; }
 
         /// <summary>
         /// 查询的请求 id
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// 请求开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 请求执行结果， 0 表示执行成功，1表示运行中，-1 表示执行异常。
         /// </summary>
-        [JsonProperty("RetCode")]
+        [Newtonsoft.Json.JsonProperty("RetCode")]
         public long? RetCode{ get; set; }
 
         /// <summary>
         /// 请求运行耗时，单位：ms
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// 请求消耗内存，单位为 MB
         /// </summary>
-        [JsonProperty("MemUsage")]
+        [Newtonsoft.Json.JsonProperty("MemUsage")]
         public float? MemUsage{ get; set; }
 
         /// <summary>
         /// 重试次数
         /// </summary>
-        [JsonProperty("RetryNum")]
+        [Newtonsoft.Json.JsonProperty("RetryNum")]
         public long? RetryNum{ get; set; }
 
 

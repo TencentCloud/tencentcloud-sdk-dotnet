@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateConfContext : AbstractModel
+    public class UpdateConfContext : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数类型，可选：StaticConfigType，DynamicConfigType
         /// </summary>
-        [JsonProperty("ConfigType")]
+        [Newtonsoft.Json.JsonProperty("ConfigType")]
         public string ConfigType{ get; set; }
 
         /// <summary>
         /// 参数的配置数组
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public Param[] Params{ get; set; }
 
 

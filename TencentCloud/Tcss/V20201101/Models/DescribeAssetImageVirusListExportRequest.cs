@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetImageVirusListExportRequest : AbstractModel
+    public class DescribeAssetImageVirusListExportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列表支持字段
         /// </summary>
-        [JsonProperty("ExportField")]
+        [Newtonsoft.Json.JsonProperty("ExportField")]
         public string[] ExportField{ get; set; }
 
         /// <summary>
         /// 镜像id
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// <li>Name- String - 是否必填：否 - 镜像名称筛选，</li>
         /// <li>RiskLevel - String - 是否必填：否 - 风险等级  1,2,3,4</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AssetFilters[] Filters{ get; set; }
 
 

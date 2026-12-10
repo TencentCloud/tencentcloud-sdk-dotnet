@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AcceptAttachCcnInstancesRequest : AbstractModel
+    public class AcceptAttachCcnInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CCN实例ID。形如：ccn-f49l6u0z。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 接受关联实例列表。
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public CcnInstance[] Instances{ get; set; }
 
 

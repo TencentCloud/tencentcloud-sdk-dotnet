@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserGroupsRequest : AbstractModel
+    public class DescribeUserGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由实例ID。</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>用户组ID列表，用于按ID过滤，单次最多100个；可包含「未分组」虚拟分组 ugrp-ungrouped。</p>
         /// </summary>
-        [JsonProperty("UserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("UserGroupIds")]
         public string[] UserGroupIds{ get; set; }
 
         /// <summary>
         /// <p>过滤列表。支持：UserGroupName、Status、tag-key、tag:&lt;tag-key&gt;。</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>本次查询限制的数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>本次查询偏移量</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

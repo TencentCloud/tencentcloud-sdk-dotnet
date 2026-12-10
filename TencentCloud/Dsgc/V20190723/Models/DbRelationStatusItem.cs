@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DbRelationStatusItem : AbstractModel
+    public class DbRelationStatusItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DB名称。
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// DB绑定状态。
         /// </summary>
-        [JsonProperty("BindStatus")]
+        [Newtonsoft.Json.JsonProperty("BindStatus")]
         public string BindStatus{ get; set; }
 
         /// <summary>
         /// DB有效性状态。
         /// </summary>
-        [JsonProperty("ValidStatus")]
+        [Newtonsoft.Json.JsonProperty("ValidStatus")]
         public string ValidStatus{ get; set; }
 
 

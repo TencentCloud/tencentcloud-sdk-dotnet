@@ -17,249 +17,247 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowRun : AbstractModel
+    public class WorkflowRun : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主账号ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>工作流名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// <p>工作流ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// <p>工作流运行ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
         /// <summary>
         /// <p>工作空间ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>触发方式，Scheduler、ManualTrigger、Event (参考SchedulerTriggerType)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// <p>运行开始时间，单位：毫秒时间戳</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunStartTime")]
+        [Newtonsoft.Json.JsonProperty("RunStartTime")]
         public string RunStartTime{ get; set; }
 
         /// <summary>
         /// <p>pending 状态开始时间，单位：毫秒时间戳</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PendingStartTime")]
+        [Newtonsoft.Json.JsonProperty("PendingStartTime")]
         public string PendingStartTime{ get; set; }
 
         /// <summary>
         /// <p>queue 状态开始时间，单位：毫秒时间戳</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueueStartTime")]
+        [Newtonsoft.Json.JsonProperty("QueueStartTime")]
         public string QueueStartTime{ get; set; }
 
         /// <summary>
         /// <p>运行结束时间，单位：毫秒时间戳</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunEndTime")]
+        [Newtonsoft.Json.JsonProperty("RunEndTime")]
         public string RunEndTime{ get; set; }
 
         /// <summary>
         /// <p>终态时间，运行进入终态时都有值，单位：毫秒时间戳</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>运行时长，单位：秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunCostTime")]
+        [Newtonsoft.Json.JsonProperty("RunCostTime")]
         public string RunCostTime{ get; set; }
 
         /// <summary>
         /// <p>并发排队花费时间，单位：秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueueCostTime")]
+        [Newtonsoft.Json.JsonProperty("QueueCostTime")]
         public string QueueCostTime{ get; set; }
 
         /// <summary>
         /// <p>等待资源花费时间，单位：秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PendingCostTime")]
+        [Newtonsoft.Json.JsonProperty("PendingCostTime")]
         public string PendingCostTime{ get; set; }
 
         /// <summary>
         /// <p>运行状态。CREATE(&quot;初始化&quot;),     QUEUED(&quot;等待中&quot;),     PENDING(&quot;准备中&quot;),     RUNNING(&quot;运行中&quot;),     SKIPPED(&quot;跳过运行&quot;),     SUCCESS(&quot;成功&quot;),     FAILED(&quot;失败&quot;),     TERMINATING(&quot;终止中&quot;),     TERMINATED(&quot;终止&quot;),     CANCELLED(&quot;被手动终止&quot;)等</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunState")]
+        [Newtonsoft.Json.JsonProperty("RunState")]
         public string RunState{ get; set; }
 
         /// <summary>
         /// <p>计算资源（任务的资源组ID集合）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupIds")]
         public string[] ResourceGroupIds{ get; set; }
 
         /// <summary>
         /// <p>运行用户UIN</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunUserUin")]
+        [Newtonsoft.Json.JsonProperty("RunUserUin")]
         public string RunUserUin{ get; set; }
 
         /// <summary>
         /// <p>运行用户名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunUserName")]
+        [Newtonsoft.Json.JsonProperty("RunUserName")]
         public string RunUserName{ get; set; }
 
         /// <summary>
         /// <p>错误码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorCodeString")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeString")]
         public string ErrorCodeString{ get; set; }
 
         /// <summary>
         /// <p>运行参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowParams")]
+        [Newtonsoft.Json.JsonProperty("WorkflowParams")]
         public string WorkflowParams{ get; set; }
 
         /// <summary>
         /// <p>工作流版本ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowVersionId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowVersionId")]
         public string WorkflowVersionId{ get; set; }
 
         /// <summary>
         /// <p>当前工作流是否支持重跑</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportRerun")]
+        [Newtonsoft.Json.JsonProperty("SupportRerun")]
         public bool? SupportRerun{ get; set; }
 
         /// <summary>
         /// <p>工作流运行创建时间，单位：毫秒时间戳</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>重跑次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RerunTimes")]
+        [Newtonsoft.Json.JsonProperty("RerunTimes")]
         public long? RerunTimes{ get; set; }
 
         /// <summary>
         /// <p>运行的任务范围，任务ID列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SelectedTaskIds")]
+        [Newtonsoft.Json.JsonProperty("SelectedTaskIds")]
         public string[] SelectedTaskIds{ get; set; }
 
         /// <summary>
         /// <p>资源组信息列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupInfoList")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupInfoList")]
         public ResourceGroupInfo[] ResourceGroupInfoList{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelList")]
+        [Newtonsoft.Json.JsonProperty("LabelList")]
         public LabelBrief[] LabelList{ get; set; }
 
         /// <summary>
         /// <p>父工作流运行ID 【由嵌套工作流触发独有】</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentWorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("ParentWorkflowRunId")]
         public string ParentWorkflowRunId{ get; set; }
 
         /// <summary>
         /// <p>父工作流任务运行ID 【由嵌套工作流触发独有】</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentWorkflowTaskRunId")]
+        [Newtonsoft.Json.JsonProperty("ParentWorkflowTaskRunId")]
         public string ParentWorkflowTaskRunId{ get; set; }
 
         /// <summary>
         /// <p>父工作流任务运行名称 【由嵌套工作流触发独有】</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentWorkflowTaskRunName")]
+        [Newtonsoft.Json.JsonProperty("ParentWorkflowTaskRunName")]
         public string ParentWorkflowTaskRunName{ get; set; }
 
         /// <summary>
         /// <p>授权权限类型<br>PERMISSION_TYPE_UNSPECIFIED：未指定权限<br>MANAGE : 管理权限：包含所有操作权限<br>RUN : 运行权限：可执行实体<br>VIEW : 查看权限：可查看实体内容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public string Permission{ get; set; }
 
         /// <summary>
         /// <p>工作流高级运行时用户填入的参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdvancedParameters")]
+        [Newtonsoft.Json.JsonProperty("AdvancedParameters")]
         public AdvancedParameter[] AdvancedParameters{ get; set; }
 
         /// <summary>
         /// <p>计划调度时间</p><p>参数格式：毫秒时间戳（UTC）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScheduledTime")]
+        [Newtonsoft.Json.JsonProperty("ScheduledTime")]
         public string ScheduledTime{ get; set; }
 
         /// <summary>
         /// <p>工作流调度文件到达方式配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileArrivalConfig")]
+        [Newtonsoft.Json.JsonProperty("FileArrivalConfig")]
         public FileArrivalConfig FileArrivalConfig{ get; set; }
 
 

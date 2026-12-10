@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetCoreModuleDetail : AbstractModel
+    public class AssetCoreModuleDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 大小
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// 依赖进程
         /// </summary>
-        [JsonProperty("Processes")]
+        [Newtonsoft.Json.JsonProperty("Processes")]
         public string Processes{ get; set; }
 
         /// <summary>
         /// 被依赖模块
         /// </summary>
-        [JsonProperty("Modules")]
+        [Newtonsoft.Json.JsonProperty("Modules")]
         public string Modules{ get; set; }
 
         /// <summary>
         /// 参数信息
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public AssetCoreModuleParam[] Params{ get; set; }
 
         /// <summary>
         /// 数据更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

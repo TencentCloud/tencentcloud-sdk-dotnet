@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAppAccountRequest : AbstractModel
+    public class ModifyAppAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号ID。
         /// </summary>
-        [JsonProperty("AccountId")]
+        [Newtonsoft.Json.JsonProperty("AccountId")]
         public string AccountId{ get; set; }
 
         /// <summary>
         /// 账号名称。未传入该参数时，表示不进行修改。
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// 账号密码。未传入该参数时，表示不进行修改。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 描述，未传入该参数时，表示不进行修改。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

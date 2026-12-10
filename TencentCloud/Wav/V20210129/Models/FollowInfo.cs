@@ -17,92 +17,90 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FollowInfo : AbstractModel
+    public class FollowInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 线索id
         /// </summary>
-        [JsonProperty("ClueId")]
+        [Newtonsoft.Json.JsonProperty("ClueId")]
         public ulong? ClueId{ get; set; }
 
         /// <summary>
         /// 客户档案id
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public ulong? CustomerId{ get; set; }
 
         /// <summary>
         /// 客户姓名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 客户的手机号
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 是否逾期
         /// </summary>
-        [JsonProperty("IsOverdue")]
+        [Newtonsoft.Json.JsonProperty("IsOverdue")]
         public long? IsOverdue{ get; set; }
 
         /// <summary>
         /// 逾期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OverdueTime")]
+        [Newtonsoft.Json.JsonProperty("OverdueTime")]
         public ulong? OverdueTime{ get; set; }
 
         /// <summary>
         /// 发生事件
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
         /// 发生事件名称
         /// </summary>
-        [JsonProperty("EventTypeName")]
+        [Newtonsoft.Json.JsonProperty("EventTypeName")]
         public string EventTypeName{ get; set; }
 
         /// <summary>
         /// 跟进方式
         /// </summary>
-        [JsonProperty("FollowWayType")]
+        [Newtonsoft.Json.JsonProperty("FollowWayType")]
         public string FollowWayType{ get; set; }
 
         /// <summary>
         /// 跟进方式名称
         /// </summary>
-        [JsonProperty("FollowWayName")]
+        [Newtonsoft.Json.JsonProperty("FollowWayName")]
         public string FollowWayName{ get; set; }
 
         /// <summary>
         /// 本次跟进时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FollowTime")]
+        [Newtonsoft.Json.JsonProperty("FollowTime")]
         public ulong? FollowTime{ get; set; }
 
         /// <summary>
         /// 下次跟进时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NextFollowTime")]
+        [Newtonsoft.Json.JsonProperty("NextFollowTime")]
         public ulong? NextFollowTime{ get; set; }
 
         /// <summary>
         /// 跟进记录
         /// </summary>
-        [JsonProperty("FollowRecord")]
+        [Newtonsoft.Json.JsonProperty("FollowRecord")]
         public string FollowRecord{ get; set; }
 
 

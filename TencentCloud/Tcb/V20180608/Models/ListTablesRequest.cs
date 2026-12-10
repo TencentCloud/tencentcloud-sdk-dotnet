@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTablesRequest : AbstractModel
+    public class ListTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每页返回数量（0-1000)
         /// </summary>
-        [JsonProperty("MgoLimit")]
+        [Newtonsoft.Json.JsonProperty("MgoLimit")]
         public long? MgoLimit{ get; set; }
 
         /// <summary>
         /// FlexDB实例ID
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// 分页偏移量
         /// </summary>
-        [JsonProperty("MgoOffset")]
+        [Newtonsoft.Json.JsonProperty("MgoOffset")]
         public long? MgoOffset{ get; set; }
 
         /// <summary>
         /// 过滤标签数组，用于过滤表名，可选值如：HIDDEN、WEDA、WEDA_SYSTEM
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public string[] Filters{ get; set; }
 
         /// <summary>
         /// 模糊搜索查询值
         /// </summary>
-        [JsonProperty("SearchValue")]
+        [Newtonsoft.Json.JsonProperty("SearchValue")]
         public string SearchValue{ get; set; }
 
         /// <summary>
         /// 是否展示隐藏表
         /// </summary>
-        [JsonProperty("ShowHidden")]
+        [Newtonsoft.Json.JsonProperty("ShowHidden")]
         public bool? ShowHidden{ get; set; }
 
         /// <summary>
         /// 云开发环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// mongo连接器信息
         /// </summary>
-        [JsonProperty("MongoConnector")]
+        [Newtonsoft.Json.JsonProperty("MongoConnector")]
         public MongoConnector MongoConnector{ get; set; }
 
 

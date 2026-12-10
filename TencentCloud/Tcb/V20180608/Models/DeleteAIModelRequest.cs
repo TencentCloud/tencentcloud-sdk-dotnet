@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAIModelRequest : AbstractModel
+    public class DeleteAIModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>环境id</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>分组名列表</p>
         /// </summary>
-        [JsonProperty("GroupNames")]
+        [Newtonsoft.Json.JsonProperty("GroupNames")]
         public string[] GroupNames{ get; set; }
 
 

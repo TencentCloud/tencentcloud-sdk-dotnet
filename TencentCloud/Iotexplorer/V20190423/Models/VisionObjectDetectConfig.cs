@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VisionObjectDetectConfig : AbstractModel
+    public class VisionObjectDetectConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `adult`：成年人
         /// - `child`：儿童
         /// </summary>
-        [JsonProperty("DetectTypes")]
+        [Newtonsoft.Json.JsonProperty("DetectTypes")]
         public string[] DetectTypes{ get; set; }
 
 

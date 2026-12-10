@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExtNamespaceRequest : AbstractModel
+    public class DescribeExtNamespaceRequest : TencentCloud.Common.AbstractModel
     {
         
 

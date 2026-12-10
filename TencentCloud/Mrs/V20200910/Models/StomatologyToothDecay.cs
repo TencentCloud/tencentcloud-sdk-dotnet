@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StomatologyToothDecay : AbstractModel
+    public class StomatologyToothDecay : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 龋齿总体描述
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public KeyValueItem Text{ get; set; }
 
 

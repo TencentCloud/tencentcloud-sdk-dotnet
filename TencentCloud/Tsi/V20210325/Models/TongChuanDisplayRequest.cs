@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsi.V20210325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TongChuanDisplayRequest : AbstractModel
+    public class TongChuanDisplayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一段完整的语音对应一个SessionUuid
         /// </summary>
-        [JsonProperty("SessionUuid")]
+        [Newtonsoft.Json.JsonProperty("SessionUuid")]
         public string SessionUuid{ get; set; }
 
         /// <summary>
         /// 句子排序方式，1-由新到旧
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public ulong? IsNew{ get; set; }
 
         /// <summary>
         /// 最多返回几句，目前只支持 5 条数据
         /// </summary>
-        [JsonProperty("SeMax")]
+        [Newtonsoft.Json.JsonProperty("SeMax")]
         public ulong? SeMax{ get; set; }
 
 

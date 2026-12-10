@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAuditKeywordsResponse : AbstractModel
+    public class DeleteAuditKeywordsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成功删除关键词的数量。
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// 关键词详情列表。
         /// </summary>
-        [JsonProperty("Infos")]
+        [Newtonsoft.Json.JsonProperty("Infos")]
         public AuditKeywordDeleteDetail[] Infos{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

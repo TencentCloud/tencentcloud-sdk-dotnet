@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManageMarketingRiskRequest : AbstractModel
+    public class ManageMarketingRiskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务入参
         /// </summary>
-        [JsonProperty("BusinessSecurityData")]
+        [Newtonsoft.Json.JsonProperty("BusinessSecurityData")]
         public InputManageMarketingRisk BusinessSecurityData{ get; set; }
 
         /// <summary>
         /// 业务入参
         /// </summary>
-        [JsonProperty("BusinessCryptoData")]
+        [Newtonsoft.Json.JsonProperty("BusinessCryptoData")]
         public InputCryptoManageMarketingRisk BusinessCryptoData{ get; set; }
 
 

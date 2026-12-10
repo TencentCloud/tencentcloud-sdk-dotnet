@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DevicePositionInfo : AbstractModel
+    public class DevicePositionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 所在可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 业务IP
         /// </summary>
-        [JsonProperty("LanIp")]
+        [Newtonsoft.Json.JsonProperty("LanIp")]
         public string LanIp{ get; set; }
 
         /// <summary>
         /// 实例别名
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 机架名称
         /// </summary>
-        [JsonProperty("RckName")]
+        [Newtonsoft.Json.JsonProperty("RckName")]
         public string RckName{ get; set; }
 
         /// <summary>
         /// 机位
         /// </summary>
-        [JsonProperty("PosCode")]
+        [Newtonsoft.Json.JsonProperty("PosCode")]
         public ulong? PosCode{ get; set; }
 
         /// <summary>
         /// 交换机名称
         /// </summary>
-        [JsonProperty("SwitchName")]
+        [Newtonsoft.Json.JsonProperty("SwitchName")]
         public string SwitchName{ get; set; }
 
         /// <summary>
         /// 设备交付时间
         /// </summary>
-        [JsonProperty("DeliverTime")]
+        [Newtonsoft.Json.JsonProperty("DeliverTime")]
         public string DeliverTime{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
 

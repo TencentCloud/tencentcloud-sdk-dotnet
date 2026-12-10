@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLocalGatewayRequest : AbstractModel
+    public class CreateLocalGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本地网关名称。
         /// </summary>
-        [JsonProperty("LocalGatewayName")]
+        [Newtonsoft.Json.JsonProperty("LocalGatewayName")]
         public string LocalGatewayName{ get; set; }
 
         /// <summary>
         /// VPC实例ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// CDC实例ID。
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// 指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

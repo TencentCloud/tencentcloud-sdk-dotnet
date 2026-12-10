@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyVersionItem : AbstractModel
+    public class PolicyVersionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略版本号
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public ulong? VersionId{ get; set; }
 
         /// <summary>
         /// 策略版本创建时间
         /// </summary>
-        [JsonProperty("CreateDate")]
+        [Newtonsoft.Json.JsonProperty("CreateDate")]
         public string CreateDate{ get; set; }
 
         /// <summary>
         /// 是否是正在生效的版本。0表示不是，1表示是
         /// </summary>
-        [JsonProperty("IsDefaultVersion")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultVersion")]
         public long? IsDefaultVersion{ get; set; }
 
 

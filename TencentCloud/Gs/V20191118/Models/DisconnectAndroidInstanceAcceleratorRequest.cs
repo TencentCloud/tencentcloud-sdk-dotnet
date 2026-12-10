@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisconnectAndroidInstanceAcceleratorRequest : AbstractModel
+    public class DisconnectAndroidInstanceAcceleratorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("AndroidInstanceId")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceId")]
         public string AndroidInstanceId{ get; set; }
 
         /// <summary>
         /// 用户 ID。用户 ID 为空，将断开该实例的所有用户连接；用户 ID 不为空，只断开该用户的连接。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuditInstanceListRequest : AbstractModel
+    public class DescribeAuditInstanceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务产品类型，支持值包括： "dcdb" - 云数据库 Tdsql， "mariadb" - 云数据库 MariaDB。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// NodeRequestType主要标识数据库产品类型，与Product保持一致。如："dcdb" ,"mariadb"。
         /// </summary>
-        [JsonProperty("NodeRequestType")]
+        [Newtonsoft.Json.JsonProperty("NodeRequestType")]
         public string NodeRequestType{ get; set; }
 
         /// <summary>
         /// 审计状态标识，0-未开通审计；1-已开通审计，默认为0。
         /// </summary>
-        [JsonProperty("AuditSwitch")]
+        [Newtonsoft.Json.JsonProperty("AuditSwitch")]
         public long? AuditSwitch{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 查询数目，默认为20，最大为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 查询实例的搜索条件。Name包括：InstanceId， InstanceName。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AuditInstanceFilter[] Filters{ get; set; }
 
 

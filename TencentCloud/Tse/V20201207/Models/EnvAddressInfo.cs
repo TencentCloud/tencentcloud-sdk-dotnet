@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvAddressInfo : AbstractModel
+    public class EnvAddressInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境名
         /// </summary>
-        [JsonProperty("EnvName")]
+        [Newtonsoft.Json.JsonProperty("EnvName")]
         public string EnvName{ get; set; }
 
         /// <summary>
         /// 是否开启config公网
         /// </summary>
-        [JsonProperty("EnableConfigInternet")]
+        [Newtonsoft.Json.JsonProperty("EnableConfigInternet")]
         public bool? EnableConfigInternet{ get; set; }
 
         /// <summary>
         /// config公网ip
         /// </summary>
-        [JsonProperty("ConfigInternetServiceIp")]
+        [Newtonsoft.Json.JsonProperty("ConfigInternetServiceIp")]
         public string ConfigInternetServiceIp{ get; set; }
 
         /// <summary>
         /// config内网访问地址
         /// </summary>
-        [JsonProperty("ConfigIntranetAddress")]
+        [Newtonsoft.Json.JsonProperty("ConfigIntranetAddress")]
         public string ConfigIntranetAddress{ get; set; }
 
         /// <summary>
         /// 是否开启config内网clb
         /// </summary>
-        [JsonProperty("EnableConfigIntranet")]
+        [Newtonsoft.Json.JsonProperty("EnableConfigIntranet")]
         public bool? EnableConfigIntranet{ get; set; }
 
         /// <summary>
         /// 客户端公网带宽
         /// </summary>
-        [JsonProperty("InternetBandWidth")]
+        [Newtonsoft.Json.JsonProperty("InternetBandWidth")]
         public long? InternetBandWidth{ get; set; }
 
         /// <summary>
         /// 客户端公网CLB多可用区信息
         /// </summary>
-        [JsonProperty("CLBMultiRegion")]
+        [Newtonsoft.Json.JsonProperty("CLBMultiRegion")]
         public CLBMultiRegion CLBMultiRegion{ get; set; }
 
 

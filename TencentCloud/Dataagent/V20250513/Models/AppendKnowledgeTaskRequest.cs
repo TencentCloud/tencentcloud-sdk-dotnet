@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppendKnowledgeTaskRequest : AbstractModel
+    public class AppendKnowledgeTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>知识库id</p>
         /// </summary>
-        [JsonProperty("KnowledgeBaseId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseId")]
         public string KnowledgeBaseId{ get; set; }
 
         /// <summary>
         /// <p>文件id</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>追加的文档列表</p>
         /// </summary>
-        [JsonProperty("Documents")]
+        [Newtonsoft.Json.JsonProperty("Documents")]
         public AppendDocument[] Documents{ get; set; }
 
 

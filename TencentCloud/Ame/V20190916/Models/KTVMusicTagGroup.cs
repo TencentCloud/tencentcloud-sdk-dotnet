@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KTVMusicTagGroup : AbstractModel
+    public class KTVMusicTagGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签分组英文名
         /// </summary>
-        [JsonProperty("EnglishGroupName")]
+        [Newtonsoft.Json.JsonProperty("EnglishGroupName")]
         public string EnglishGroupName{ get; set; }
 
         /// <summary>
         /// 标签分组中文名
         /// </summary>
-        [JsonProperty("ChineseGroupName")]
+        [Newtonsoft.Json.JsonProperty("ChineseGroupName")]
         public string ChineseGroupName{ get; set; }
 
         /// <summary>
         /// 标签分类下标签列表
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public KTVMusicTagInfo[] TagSet{ get; set; }
 
 

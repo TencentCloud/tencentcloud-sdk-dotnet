@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlobalSceneInfo : AbstractModel
+    public class GlobalSceneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景ID
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
         /// <summary>
         /// 场景名称
         /// </summary>
-        [JsonProperty("SceneName")]
+        [Newtonsoft.Json.JsonProperty("SceneName")]
         public string SceneName{ get; set; }
 
         /// <summary>
         /// 场景优先级
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 场景更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

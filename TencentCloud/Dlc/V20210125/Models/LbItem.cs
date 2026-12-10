@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LbItem : AbstractModel
+    public class LbItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>负载均衡实例 ID，例如 lb-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// <p>负载均衡实例名称</p>
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// <p>网络类型：OPEN=公网属性；INTERNAL=内网属性</p>
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
 

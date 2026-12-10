@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSSubtitleOutlineConfig : AbstractModel
+    public class MPSSubtitleOutlineConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文字描边配置开关，0关闭，1开启，默认0</p>
         /// </summary>
-        [JsonProperty("SubtitleOutlineConfigSwitch")]
+        [Newtonsoft.Json.JsonProperty("SubtitleOutlineConfigSwitch")]
         public long? SubtitleOutlineConfigSwitch{ get; set; }
 
         /// <summary>
         /// <p>描边宽度，默认单位像素，底层默认值为源视频高度的0.3%</p>
         /// </summary>
-        [JsonProperty("OutlineWidth")]
+        [Newtonsoft.Json.JsonProperty("OutlineWidth")]
         public float? OutlineWidth{ get; set; }
 
         /// <summary>
         /// <p>描边宽度单位，0 像素，1百分比，默认为0，像素</p>
         /// </summary>
-        [JsonProperty("OutlineWidthUnit")]
+        [Newtonsoft.Json.JsonProperty("OutlineWidthUnit")]
         public long? OutlineWidthUnit{ get; set; }
 
         /// <summary>
         /// <p>描边颜色。6位16进制RGB。不填默认黑色。</p>
         /// </summary>
-        [JsonProperty("OutlineColor")]
+        [Newtonsoft.Json.JsonProperty("OutlineColor")]
         public string OutlineColor{ get; set; }
 
         /// <summary>
         /// <p>描边透明度。(0，1] 正浮点数。不填默认1，完全不透明</p>
         /// </summary>
-        [JsonProperty("OutlineAlpha")]
+        [Newtonsoft.Json.JsonProperty("OutlineAlpha")]
         public float? OutlineAlpha{ get; set; }
 
 

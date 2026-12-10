@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QrcodeImgSize : AbstractModel
+    public class QrcodeImgSize : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 宽
         /// </summary>
-        [JsonProperty("Wide")]
+        [Newtonsoft.Json.JsonProperty("Wide")]
         public long? Wide{ get; set; }
 
         /// <summary>
         /// 高
         /// </summary>
-        [JsonProperty("High")]
+        [Newtonsoft.Json.JsonProperty("High")]
         public long? High{ get; set; }
 
 

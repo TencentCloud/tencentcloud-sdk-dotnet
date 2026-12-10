@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySmartEraseTemplateRequest : AbstractModel
+    public class ModifySmartEraseTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>智能擦除模板唯一标识</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>智能擦除模板名称长度限制：64 个字符。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>智能擦除模板描述信息长度限制：256 个字符。</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>擦除类型</p><ul><li>subtitle 去字幕</li><li>watermark 去水印</li><li>privacy 隐私保护</li></ul>
         /// </summary>
-        [JsonProperty("EraseType")]
+        [Newtonsoft.Json.JsonProperty("EraseType")]
         public string EraseType{ get; set; }
 
         /// <summary>
         /// <p>字幕擦除配置，EraseType取subtitle或者EraseType不填，对应模板原EraseType为subtitle时生效。</p>
         /// </summary>
-        [JsonProperty("EraseSubtitleConfig")]
+        [Newtonsoft.Json.JsonProperty("EraseSubtitleConfig")]
         public SmartEraseSubtitleConfig EraseSubtitleConfig{ get; set; }
 
         /// <summary>
         /// <p>水印擦除配置，EraseType取watermark或者EraseType不填，对应模板原EraseType为watermark时生效。</p>
         /// </summary>
-        [JsonProperty("EraseWatermarkConfig")]
+        [Newtonsoft.Json.JsonProperty("EraseWatermarkConfig")]
         public SmartEraseWatermarkConfig EraseWatermarkConfig{ get; set; }
 
         /// <summary>
         /// <p>隐私保护配置，EraseType取privacy或者EraseType不填，对应模板原EraseType为privacy时生效。</p>
         /// </summary>
-        [JsonProperty("ErasePrivacyConfig")]
+        [Newtonsoft.Json.JsonProperty("ErasePrivacyConfig")]
         public SmartErasePrivacyConfig ErasePrivacyConfig{ get; set; }
 
 

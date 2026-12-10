@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrainingCheckpointsResponse : AbstractModel
+    public class DescribeTrainingCheckpointsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前层级文件/目录列表</p>
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public SharedMountFileItem[] Items{ get; set; }
 
         /// <summary>
         /// <p>当前挂载路径</p>
         /// </summary>
-        [JsonProperty("MountPath")]
+        [Newtonsoft.Json.JsonProperty("MountPath")]
         public string MountPath{ get; set; }
 
         /// <summary>
         /// <p>当前浏览的子路径</p>
         /// </summary>
-        [JsonProperty("SubPath")]
+        [Newtonsoft.Json.JsonProperty("SubPath")]
         public string SubPath{ get; set; }
 
         /// <summary>
         /// <p>存储类型：COS / CFS / CFS_TURBO / GOOSEFS</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>存储路径（COS 桶路径或 CFS/GooseFSx 挂载路径）</p>
         /// </summary>
-        [JsonProperty("StoragePath")]
+        [Newtonsoft.Json.JsonProperty("StoragePath")]
         public string StoragePath{ get; set; }
 
         /// <summary>
         /// <p>训练产物根的完整存储 URI（注册推理模型用，如 cos://bucket/path/、cfs://fs-id/path/）；作为 CreateInferenceModel / CreateModelVersion 的 StorageUri 传回（配合 UseCustomStorage=true）</p>
         /// </summary>
-        [JsonProperty("ArtifactRootUri")]
+        [Newtonsoft.Json.JsonProperty("ArtifactRootUri")]
         public string ArtifactRootUri{ get; set; }
 
         /// <summary>
         /// <p>错误或提示信息（仅在请求异常时有值）</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>快照时间戳（仅 CFS/GooseFSx 存储时有值）</p>
         /// </summary>
-        [JsonProperty("SnapshotTimestamp")]
+        [Newtonsoft.Json.JsonProperty("SnapshotTimestamp")]
         public long? SnapshotTimestamp{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

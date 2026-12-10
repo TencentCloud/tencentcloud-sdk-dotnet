@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetVocabStateRequest : AbstractModel
+    public class SetVocabStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 热词表ID。
         /// </summary>
-        [JsonProperty("VocabId")]
+        [Newtonsoft.Json.JsonProperty("VocabId")]
         public string VocabId{ get; set; }
 
         /// <summary>
         /// 热词表状态，1：设为默认状态；0：设为非默认状态。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
 

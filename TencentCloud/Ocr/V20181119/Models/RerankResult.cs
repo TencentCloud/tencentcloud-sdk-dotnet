@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RerankResult : AbstractModel
+    public class RerankResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文档在输入 Docs 列表中的索引，从 0 开始，用于回溯原文档。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// 文档与查询内容的相关性得分，数值越大越相关。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
 

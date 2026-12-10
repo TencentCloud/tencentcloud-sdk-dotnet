@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAccountSummaryResponse : AbstractModel
+    public class GetAccountSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略数
         /// </summary>
-        [JsonProperty("Policies")]
+        [Newtonsoft.Json.JsonProperty("Policies")]
         public ulong? Policies{ get; set; }
 
         /// <summary>
         /// 角色数
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public ulong? Roles{ get; set; }
 
         /// <summary>
         /// 身份提供商数
         /// </summary>
-        [JsonProperty("Idps")]
+        [Newtonsoft.Json.JsonProperty("Idps")]
         [System.Obsolete]
         public ulong? Idps{ get; set; }
 
         /// <summary>
         /// 子账户数
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public ulong? User{ get; set; }
 
         /// <summary>
         /// 分组数
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public ulong? Group{ get; set; }
 
         /// <summary>
         /// 分组用户总数
         /// </summary>
-        [JsonProperty("Member")]
+        [Newtonsoft.Json.JsonProperty("Member")]
         public ulong? Member{ get; set; }
 
         /// <summary>
         /// 身份提供商数。
         /// </summary>
-        [JsonProperty("IdentityProviders")]
+        [Newtonsoft.Json.JsonProperty("IdentityProviders")]
         public ulong? IdentityProviders{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

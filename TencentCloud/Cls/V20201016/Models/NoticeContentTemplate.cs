@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NoticeContentTemplate : AbstractModel
+    public class NoticeContentTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通知内容模板ID。
         /// </summary>
-        [JsonProperty("NoticeContentId")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentId")]
         public string NoticeContentId{ get; set; }
 
         /// <summary>
         /// 通知内容模板名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 0： 中文
         /// 1： 英文
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 通知内容模板信息。
         /// </summary>
-        [JsonProperty("NoticeContents")]
+        [Newtonsoft.Json.JsonProperty("NoticeContents")]
         public NoticeContent[] NoticeContents{ get; set; }
 
         /// <summary>
@@ -57,31 +55,31 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 0： 用户自定义
         /// 1： 系统内置
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public ulong? Flag{ get; set; }
 
         /// <summary>
         /// 创建者主账号。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// 创建/修改者子账号。
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public ulong? SubUin{ get; set; }
 
         /// <summary>
         /// 创建时间 秒级(s)时间戳。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间 秒级(s)时间戳。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecc.V20181213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskRequest : AbstractModel
+    public class DescribeTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 业务应用ID，与账号应用APPID无关，是用来方便客户管理服务的参数（暂时无需传入）。
         /// </summary>
-        [JsonProperty("EccAppid")]
+        [Newtonsoft.Json.JsonProperty("EccAppid")]
         public string EccAppid{ get; set; }
 
 

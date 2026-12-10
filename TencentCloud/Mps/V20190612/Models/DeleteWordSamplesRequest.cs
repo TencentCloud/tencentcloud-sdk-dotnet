@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWordSamplesRequest : AbstractModel
+    public class DeleteWordSamplesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>关键词，数组长度限制：100 个词。</p>
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
 

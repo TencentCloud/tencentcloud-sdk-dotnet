@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNodeRunRequest : AbstractModel
+    public class DescribeNodeRunRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("AppBizId")]
+        [Newtonsoft.Json.JsonProperty("AppBizId")]
         public string AppBizId{ get; set; }
 
         /// <summary>
         /// 节点运行实例ID
         /// </summary>
-        [JsonProperty("NodeRunId")]
+        [Newtonsoft.Json.JsonProperty("NodeRunId")]
         public string NodeRunId{ get; set; }
 
 

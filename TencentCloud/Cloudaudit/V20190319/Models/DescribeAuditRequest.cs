@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuditRequest : AbstractModel
+    public class DescribeAuditRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 跟踪集名称
         /// </summary>
-        [JsonProperty("AuditName")]
+        [Newtonsoft.Json.JsonProperty("AuditName")]
         public string AuditName{ get; set; }
 
 

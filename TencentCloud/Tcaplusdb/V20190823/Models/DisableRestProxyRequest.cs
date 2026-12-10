@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableRestProxyRequest : AbstractModel
+    public class DisableRestProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对应appid
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

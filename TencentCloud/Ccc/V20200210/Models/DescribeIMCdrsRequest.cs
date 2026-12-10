@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIMCdrsRequest : AbstractModel
+    public class DescribeIMCdrsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 起始时间（必填），Unix 秒级时间戳
         /// </summary>
-        [JsonProperty("StartTimestamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimestamp")]
         public long? StartTimestamp{ get; set; }
 
         /// <summary>
         /// 结束时间（必填），Unix 秒级时间戳
         /// </summary>
-        [JsonProperty("EndTimestamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimestamp")]
         public long? EndTimestamp{ get; set; }
 
         /// <summary>
         /// 实例 ID（废弃）
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         [System.Obsolete]
         public long? InstanceId{ get; set; }
 
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 返回记录条数，最大为100默认20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 返回记录偏移，默认为 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 1为全媒体，2为文本客服，不填则查询全部
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
 

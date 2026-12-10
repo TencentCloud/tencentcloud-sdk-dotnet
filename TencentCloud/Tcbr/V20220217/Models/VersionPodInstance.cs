@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VersionPodInstance : AbstractModel
+    public class VersionPodInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例webshell链接
         /// </summary>
-        [JsonProperty("Webshell")]
+        [Newtonsoft.Json.JsonProperty("Webshell")]
         public string Webshell{ get; set; }
 
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("PodId")]
+        [Newtonsoft.Json.JsonProperty("PodId")]
         public string PodId{ get; set; }
 
         /// <summary>
         /// 实例状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

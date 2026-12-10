@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DashboardNoticeMode : AbstractModel
+    public class DashboardNoticeMode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - DingTalk：钉钉
         /// - Lark：飞书
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 当ReceiverType为：`Group` 时，Values为用户组id，通过 [查询用户组列表](https://cloud.tencent.com/document/product/598/34589) 获取用户组 ID 。
         /// - 当ReceiverType为：`Email` 时，Values为用户邮箱信息。
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -  当ReceiverType为 `Email` 或 `WeCom` 时，ReceiverChannels无效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiverChannels")]
+        [Newtonsoft.Json.JsonProperty("ReceiverChannels")]
         public string[] ReceiverChannels{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Cls.V20201016.Models
         ///     - 为：`Lark` 时，Url为 飞书机器人Webhook地址。
         /// - 当ReceiverType为：`Uin`、`Group`、`Email` 时，Url字段必须为空。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

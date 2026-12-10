@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNodePoolDesiredCapacityAboutAsgRequest : AbstractModel
+    public class ModifyNodePoolDesiredCapacityAboutAsgRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 节点池id
         /// </summary>
-        [JsonProperty("NodePoolId")]
+        [Newtonsoft.Json.JsonProperty("NodePoolId")]
         public string NodePoolId{ get; set; }
 
         /// <summary>
         /// 节点池所关联的伸缩组的期望实例数，单位个
         /// </summary>
-        [JsonProperty("DesiredCapacity")]
+        [Newtonsoft.Json.JsonProperty("DesiredCapacity")]
         public long? DesiredCapacity{ get; set; }
 
 

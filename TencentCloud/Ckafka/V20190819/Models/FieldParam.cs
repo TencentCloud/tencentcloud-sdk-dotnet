@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FieldParam : AbstractModel
+    public class FieldParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解析
         /// </summary>
-        [JsonProperty("Analyse")]
+        [Newtonsoft.Json.JsonProperty("Analyse")]
         public AnalyseParam Analyse{ get; set; }
 
         /// <summary>
         /// 二次解析
         /// </summary>
-        [JsonProperty("SecondaryAnalyse")]
+        [Newtonsoft.Json.JsonProperty("SecondaryAnalyse")]
         public SecondaryAnalyseParam SecondaryAnalyse{ get; set; }
 
         /// <summary>
         /// 数据处理
         /// </summary>
-        [JsonProperty("SMT")]
+        [Newtonsoft.Json.JsonProperty("SMT")]
         public SMTParam[] SMT{ get; set; }
 
         /// <summary>
         /// 测试结果
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 解析结果
         /// </summary>
-        [JsonProperty("AnalyseResult")]
+        [Newtonsoft.Json.JsonProperty("AnalyseResult")]
         public SMTParam[] AnalyseResult{ get; set; }
 
         /// <summary>
         /// 二次解析结果
         /// </summary>
-        [JsonProperty("SecondaryAnalyseResult")]
+        [Newtonsoft.Json.JsonProperty("SecondaryAnalyseResult")]
         public SMTParam[] SecondaryAnalyseResult{ get; set; }
 
         /// <summary>
         /// JSON格式解析结果
         /// </summary>
-        [JsonProperty("AnalyseJsonResult")]
+        [Newtonsoft.Json.JsonProperty("AnalyseJsonResult")]
         public string AnalyseJsonResult{ get; set; }
 
         /// <summary>
         /// JSON格式二次解析结果
         /// </summary>
-        [JsonProperty("SecondaryAnalyseJsonResult")]
+        [Newtonsoft.Json.JsonProperty("SecondaryAnalyseJsonResult")]
         public string SecondaryAnalyseJsonResult{ get; set; }
 
 

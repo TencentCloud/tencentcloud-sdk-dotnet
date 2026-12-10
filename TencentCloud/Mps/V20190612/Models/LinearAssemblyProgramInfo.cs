@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LinearAssemblyProgramInfo : AbstractModel
+    public class LinearAssemblyProgramInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>program名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>编排的目标source的类型，分直播和点播。</p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// <p>关联的source location id。</p>
         /// </summary>
-        [JsonProperty("SourceLocationId")]
+        [Newtonsoft.Json.JsonProperty("SourceLocationId")]
         public string SourceLocationId{ get; set; }
 
         /// <summary>
         /// <p>SourceId，唯一标识一个source。</p>
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// <p>关联的直播or点播，source名称，location下全局唯一。</p>
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// <p>绑定的channel。</p>
         /// </summary>
-        [JsonProperty("AttachedChannel")]
+        [Newtonsoft.Json.JsonProperty("AttachedChannel")]
         public string AttachedChannel{ get; set; }
 
         /// <summary>
         /// <p>播放配置。</p>
         /// </summary>
-        [JsonProperty("PlaybackConf")]
+        [Newtonsoft.Json.JsonProperty("PlaybackConf")]
         public PlaybackInfo PlaybackConf{ get; set; }
 
         /// <summary>
         /// <p>AdBreaks。</p>
         /// </summary>
-        [JsonProperty("AdBreaks")]
+        [Newtonsoft.Json.JsonProperty("AdBreaks")]
         public AdBreakInfo[] AdBreaks{ get; set; }
 
         /// <summary>
         /// <p>Id。</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>Region。</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>SourceLocation名称。</p>
         /// </summary>
-        [JsonProperty("SourceLocationName")]
+        [Newtonsoft.Json.JsonProperty("SourceLocationName")]
         public string SourceLocationName{ get; set; }
 
         /// <summary>
         /// <p>VOD获取方式，支持PreCaching和DynamicUpdating，默认PreCaching，仅Linear频道支持</p>
         /// </summary>
-        [JsonProperty("VodAcquisitionMethod")]
+        [Newtonsoft.Json.JsonProperty("VodAcquisitionMethod")]
         public string VodAcquisitionMethod{ get; set; }
 
 

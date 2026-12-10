@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountInfo : AbstractModel
+    public class AccountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账号备注信息</p>
         /// </summary>
-        [JsonProperty("Notes")]
+        [Newtonsoft.Json.JsonProperty("Notes")]
         public string Notes{ get; set; }
 
         /// <summary>
         /// <p>账号的域名</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>账号的名称</p>
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// <p>账号信息修改时间</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>修改密码的时间</p>
         /// </summary>
-        [JsonProperty("ModifyPasswordTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyPasswordTime")]
         public string ModifyPasswordTime{ get; set; }
 
         /// <summary>
         /// <p>该值已废弃</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         [System.Obsolete]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>用户最大可用实例连接数</p>
         /// </summary>
-        [JsonProperty("MaxUserConnections")]
+        [Newtonsoft.Json.JsonProperty("MaxUserConnections")]
         public long? MaxUserConnections{ get; set; }
 
         /// <summary>
         /// <p>用户账号是否开启了密码轮转</p>
         /// </summary>
-        [JsonProperty("OpenCam")]
+        [Newtonsoft.Json.JsonProperty("OpenCam")]
         public bool? OpenCam{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserProvisioningsTask : AbstractModel
+    public class UserProvisioningsTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 授权的集团账号目标账号的UIN
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public long? TargetUin{ get; set; }
 
         /// <summary>
         /// 同步的集团账号目标账号的类型，ManagerUin管理账号;MemberUin成员账号
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// 任务类型。StartProvisioning：用户同步，DeleteProvisioning：删除用户同步
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 任务状态：InProgress: 进行中，Failed: 失败 3:Success: 成功
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// 用户同步ID。
         /// </summary>
-        [JsonProperty("UserProvisioningId")]
+        [Newtonsoft.Json.JsonProperty("UserProvisioningId")]
         public string UserProvisioningId{ get; set; }
 
         /// <summary>
         ///  CAM 用户同步的身份 ID。取值： 当PrincipalType取值为Group时，该值为CIC 用户组 ID（g-********）。 当PrincipalType取值为User时，该值为CIC 用户 ID（u-********）。
         /// </summary>
-        [JsonProperty("PrincipalId")]
+        [Newtonsoft.Json.JsonProperty("PrincipalId")]
         public string PrincipalId{ get; set; }
 
         /// <summary>
         /// CAM 用户同步的身份类型。取值： User：表示该 CAM 用户同步的身份是CIC 用户。 Group：表示该 CAM 用户同步的身份是CIC 用户组。
         /// </summary>
-        [JsonProperty("PrincipalType")]
+        [Newtonsoft.Json.JsonProperty("PrincipalType")]
         public string PrincipalType{ get; set; }
 
         /// <summary>
         /// 用户或者用户组名称。
         /// </summary>
-        [JsonProperty("PrincipalName")]
+        [Newtonsoft.Json.JsonProperty("PrincipalName")]
         public string PrincipalName{ get; set; }
 
         /// <summary>
         /// 冲突策略。KeepBoth:两者都保留;TakeOver:替换
         /// </summary>
-        [JsonProperty("DuplicationStrategy")]
+        [Newtonsoft.Json.JsonProperty("DuplicationStrategy")]
         public string DuplicationStrategy{ get; set; }
 
         /// <summary>
         /// 删除策略。Delete:删除;Keep:保留
         /// </summary>
-        [JsonProperty("DeletionStrategy")]
+        [Newtonsoft.Json.JsonProperty("DeletionStrategy")]
         public string DeletionStrategy{ get; set; }
 
 

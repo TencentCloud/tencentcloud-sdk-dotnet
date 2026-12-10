@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcFaceInfo : AbstractModel
+    public class AigcFaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主体 ID。需自行记录下返回的主体 ID。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 人脸信息列表。
         /// </summary>
-        [JsonProperty("FaceInfoList")]
+        [Newtonsoft.Json.JsonProperty("FaceInfoList")]
         public AigcFaceIdentityInfo[] FaceInfoList{ get; set; }
 
 

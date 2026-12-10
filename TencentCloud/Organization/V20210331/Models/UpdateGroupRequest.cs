@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateGroupRequest : AbstractModel
+    public class UpdateGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 用户组ID。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 新的用户组名称。
         /// </summary>
-        [JsonProperty("NewGroupName")]
+        [Newtonsoft.Json.JsonProperty("NewGroupName")]
         public string NewGroupName{ get; set; }
 
         /// <summary>
         /// 新的用户组描述。
         /// </summary>
-        [JsonProperty("NewDescription")]
+        [Newtonsoft.Json.JsonProperty("NewDescription")]
         public string NewDescription{ get; set; }
 
 

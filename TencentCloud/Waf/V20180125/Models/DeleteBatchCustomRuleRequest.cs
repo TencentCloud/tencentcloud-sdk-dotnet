@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBatchCustomRuleRequest : AbstractModel
+    public class DeleteBatchCustomRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据类型 
         /// "custom-rule"-自定义规则、"custom-white-rule"-精准白名单
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public string DataType{ get; set; }
 
         /// <summary>
         /// 0-指定Id删除、1-删除全部（除部分排除的Id）
         /// </summary>
-        [JsonProperty("IsDeleteAll")]
+        [Newtonsoft.Json.JsonProperty("IsDeleteAll")]
         public long? IsDeleteAll{ get; set; }
 
         /// <summary>
         /// 具体Ids 由IsDeleteAll而定
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// 筛选条件
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public FiltersItemNew[] Filters{ get; set; }
 
 

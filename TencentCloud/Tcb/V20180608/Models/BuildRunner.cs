@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BuildRunner : AbstractModel
+    public class BuildRunner : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>构建服务所需 CPU 规格</p>
         /// </summary>
-        [JsonProperty("Cpus")]
+        [Newtonsoft.Json.JsonProperty("Cpus")]
         public long? Cpus{ get; set; }
 
 

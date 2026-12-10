@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CancelTaskRequest : AbstractModel
+    public class CancelTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务Id，全局唯一
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

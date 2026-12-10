@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareCloudNativeAPIGatewayMCPToolVersionRequest : AbstractModel
+    public class CompareCloudNativeAPIGatewayMCPToolVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>对比源版本号</p>
         /// </summary>
-        [JsonProperty("BaseVersion")]
+        [Newtonsoft.Json.JsonProperty("BaseVersion")]
         public string BaseVersion{ get; set; }
 
         /// <summary>
         /// <p>网关实例 id</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>MCPserverId</p>
         /// </summary>
-        [JsonProperty("ServerId")]
+        [Newtonsoft.Json.JsonProperty("ServerId")]
         public string ServerId{ get; set; }
 
         /// <summary>
         /// <p>对比目标版本号</p>
         /// </summary>
-        [JsonProperty("TargetVersion")]
+        [Newtonsoft.Json.JsonProperty("TargetVersion")]
         public string TargetVersion{ get; set; }
 
         /// <summary>
         /// <p>工具 id</p>
         /// </summary>
-        [JsonProperty("ToolId")]
+        [Newtonsoft.Json.JsonProperty("ToolId")]
         public string ToolId{ get; set; }
 
 

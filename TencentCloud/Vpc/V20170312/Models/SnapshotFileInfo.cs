@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotFileInfo : AbstractModel
+    public class SnapshotFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 快照策略Id。
         /// </summary>
-        [JsonProperty("SnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotPolicyId")]
         public string SnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// 实例Id。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 快照文件Id。
         /// </summary>
-        [JsonProperty("SnapshotFileId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotFileId")]
         public string SnapshotFileId{ get; set; }
 
         /// <summary>
         /// 备份时间。
         /// </summary>
-        [JsonProperty("BackupTime")]
+        [Newtonsoft.Json.JsonProperty("BackupTime")]
         public string BackupTime{ get; set; }
 
         /// <summary>
         /// 操作者Uin。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

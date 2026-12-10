@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationQuestion : AbstractModel
+    public class ConversationQuestion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>问题序号</p>
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public ulong? Index{ get; set; }
 
         /// <summary>
         /// <p>问题内容</p>
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// <p>是否必答</p>
         /// </summary>
-        [JsonProperty("Required")]
+        [Newtonsoft.Json.JsonProperty("Required")]
         public bool? Required{ get; set; }
 
         /// <summary>
         /// <p>问题类型 枚举值: 0-QUESTION_TYPE_UNSPECIFIED(未指定), 1-QUESTION_TYPE_SINGLE(单选), 2-QUESTION_TYPE_MULTIPLE(多选)</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>选项列表</p>
         /// </summary>
-        [JsonProperty("OptionList")]
+        [Newtonsoft.Json.JsonProperty("OptionList")]
         public ConversationQuestionOption[] OptionList{ get; set; }
 
         /// <summary>
         /// <p>选项列表</p>
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public ConversationQuestionOption[] Options{ get; set; }
 
 

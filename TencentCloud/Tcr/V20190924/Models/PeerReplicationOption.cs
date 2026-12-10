@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PeerReplicationOption : AbstractModel
+    public class PeerReplicationOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待同步实例的uin
         /// </summary>
-        [JsonProperty("PeerRegistryUin")]
+        [Newtonsoft.Json.JsonProperty("PeerRegistryUin")]
         public string PeerRegistryUin{ get; set; }
 
         /// <summary>
         /// 待同步实例的访问永久Token
         /// </summary>
-        [JsonProperty("PeerRegistryToken")]
+        [Newtonsoft.Json.JsonProperty("PeerRegistryToken")]
         public string PeerRegistryToken{ get; set; }
 
         /// <summary>
         /// 是否开启跨主账号实例同步
         /// </summary>
-        [JsonProperty("EnablePeerReplication")]
+        [Newtonsoft.Json.JsonProperty("EnablePeerReplication")]
         public bool? EnablePeerReplication{ get; set; }
 
 

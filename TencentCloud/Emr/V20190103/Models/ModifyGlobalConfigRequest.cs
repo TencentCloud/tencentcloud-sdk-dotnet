@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGlobalConfigRequest : AbstractModel
+    public class ModifyGlobalConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// emr集群的英文id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// 5. 动态配置项：`DescribeGlobalConfig`接口返回的DefaultSettings中的Name字段。
         /// Value的取值都是字符串，对于**是否覆盖用户指定队列**、**程序上限**，json规范中的null表示清空该配置的值。支持修改单个配置项的值。对于**动态配置项**则需要全量传递以进行覆盖。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public Item[] Items{ get; set; }
 
 

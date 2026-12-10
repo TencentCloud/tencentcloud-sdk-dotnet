@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActionHistory : AbstractModel
+    public class ActionHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 动作Id
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public string ActionId{ get; set; }
 
         /// <summary>
         /// 动作名称
         /// </summary>
-        [JsonProperty("ActionName")]
+        [Newtonsoft.Json.JsonProperty("ActionName")]
         public string ActionName{ get; set; }
 
         /// <summary>
         /// 请求时间
         /// </summary>
-        [JsonProperty("ReqTime")]
+        [Newtonsoft.Json.JsonProperty("ReqTime")]
         public ulong? ReqTime{ get; set; }
 
         /// <summary>
         /// 响应时间
         /// </summary>
-        [JsonProperty("RspTime")]
+        [Newtonsoft.Json.JsonProperty("RspTime")]
         public ulong? RspTime{ get; set; }
 
         /// <summary>
         /// 输入参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputParams")]
+        [Newtonsoft.Json.JsonProperty("InputParams")]
         public string InputParams{ get; set; }
 
         /// <summary>
         /// 输出参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputParams")]
+        [Newtonsoft.Json.JsonProperty("OutputParams")]
         public string OutputParams{ get; set; }
 
         /// <summary>
         /// 调用方式
         /// </summary>
-        [JsonProperty("Calling")]
+        [Newtonsoft.Json.JsonProperty("Calling")]
         public string Calling{ get; set; }
 
         /// <summary>
         /// 调用Id
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// 调用状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

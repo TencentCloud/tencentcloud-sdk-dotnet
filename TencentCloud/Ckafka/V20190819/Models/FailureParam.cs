@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FailureParam : AbstractModel
+    public class FailureParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型，DLQ死信队列，IGNORE_ERROR保留，DROP丢弃
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Ckafka类型死信队列
         /// </summary>
-        [JsonProperty("KafkaParam")]
+        [Newtonsoft.Json.JsonProperty("KafkaParam")]
         public KafkaParam KafkaParam{ get; set; }
 
         /// <summary>
         /// 重试间隔
         /// </summary>
-        [JsonProperty("RetryInterval")]
+        [Newtonsoft.Json.JsonProperty("RetryInterval")]
         public ulong? RetryInterval{ get; set; }
 
         /// <summary>
         /// 重试次数
         /// </summary>
-        [JsonProperty("MaxRetryAttempts")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryAttempts")]
         public ulong? MaxRetryAttempts{ get; set; }
 
         /// <summary>
         /// DIP Topic类型死信队列
         /// </summary>
-        [JsonProperty("TopicParam")]
+        [Newtonsoft.Json.JsonProperty("TopicParam")]
         public TopicParam TopicParam{ get; set; }
 
         /// <summary>
         /// 死信队列类型，CKAFKA，TOPIC
         /// </summary>
-        [JsonProperty("DlqType")]
+        [Newtonsoft.Json.JsonProperty("DlqType")]
         public string DlqType{ get; set; }
 
 

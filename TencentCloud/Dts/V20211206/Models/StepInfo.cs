@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StepInfo : AbstractModel
+    public class StepInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>步骤编号</p>
         /// </summary>
-        [JsonProperty("StepNo")]
+        [Newtonsoft.Json.JsonProperty("StepNo")]
         public ulong? StepNo{ get; set; }
 
         /// <summary>
         /// <p>步骤名</p>
         /// </summary>
-        [JsonProperty("StepName")]
+        [Newtonsoft.Json.JsonProperty("StepName")]
         public string StepName{ get; set; }
 
         /// <summary>
         /// <p>步骤标号</p>
         /// </summary>
-        [JsonProperty("StepId")]
+        [Newtonsoft.Json.JsonProperty("StepId")]
         public string StepId{ get; set; }
 
         /// <summary>
         /// <p>当前步骤状态,可能返回有 notStarted(未开始)、running(校验中)、failed(校验任务失败)、finished(完成)、skipped(跳过)、paused(暂停)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>步骤开始时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>完成时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>错误信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Errors")]
+        [Newtonsoft.Json.JsonProperty("Errors")]
         public StepTip[] Errors{ get; set; }
 
         /// <summary>
         /// <p>警告信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Warnings")]
+        [Newtonsoft.Json.JsonProperty("Warnings")]
         public StepTip[] Warnings{ get; set; }
 
         /// <summary>
         /// <p>当前步骤进度，范围为[0-100]，若为-1表示当前步骤不支持查看进度</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
 

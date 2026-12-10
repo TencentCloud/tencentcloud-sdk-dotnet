@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserCSPMInfo : AbstractModel
+    public class UserCSPMInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>APPID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>UIN</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>账号昵称</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>CSPM扫描配额</p>
         /// </summary>
-        [JsonProperty("CSPMNum")]
+        [Newtonsoft.Json.JsonProperty("CSPMNum")]
         public long? CSPMNum{ get; set; }
 
         /// <summary>
         /// <p>已消耗CSPM扫描配额</p>
         /// </summary>
-        [JsonProperty("UsedCount")]
+        [Newtonsoft.Json.JsonProperty("UsedCount")]
         public long? UsedCount{ get; set; }
 
         /// <summary>
         /// <p>赠送CSPM扫描配额</p>
         /// </summary>
-        [JsonProperty("GrantedCSPMNum")]
+        [Newtonsoft.Json.JsonProperty("GrantedCSPMNum")]
         public long? GrantedCSPMNum{ get; set; }
 
         /// <summary>
         /// <p>是否被共享，1-被共享，2-未被共享</p>
         /// </summary>
-        [JsonProperty("IsShared")]
+        [Newtonsoft.Json.JsonProperty("IsShared")]
         public long? IsShared{ get; set; }
 
         /// <summary>
         /// <p>是否单独购买，1-单独购买，2-未单独购买</p>
         /// </summary>
-        [JsonProperty("IsSelfBuy")]
+        [Newtonsoft.Json.JsonProperty("IsSelfBuy")]
         public long? IsSelfBuy{ get; set; }
 
         /// <summary>
         /// <p>配额来源账号</p>
         /// </summary>
-        [JsonProperty("ShareFromAppID")]
+        [Newtonsoft.Json.JsonProperty("ShareFromAppID")]
         public long? ShareFromAppID{ get; set; }
 
         /// <summary>
         /// <p>角色:member:成员;admin:管理员;delegatedAdmin:委派管理员</p>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// <p>所在部门</p>
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public string Department{ get; set; }
 
 

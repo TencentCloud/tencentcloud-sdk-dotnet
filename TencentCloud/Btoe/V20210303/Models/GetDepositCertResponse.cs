@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Btoe.V20210303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDepositCertResponse : AbstractModel
+    public class GetDepositCertResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存证编码
         /// </summary>
-        [JsonProperty("EvidenceId")]
+        [Newtonsoft.Json.JsonProperty("EvidenceId")]
         public string EvidenceId{ get; set; }
 
         /// <summary>
         /// 存证证书文件临时链接
         /// </summary>
-        [JsonProperty("EvidenceCert")]
+        [Newtonsoft.Json.JsonProperty("EvidenceCert")]
         public string EvidenceCert{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

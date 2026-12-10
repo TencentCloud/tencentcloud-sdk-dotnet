@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFaceResponse : AbstractModel
+    public class CreateFaceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加入成功的人脸数量
         /// </summary>
-        [JsonProperty("SucFaceNum")]
+        [Newtonsoft.Json.JsonProperty("SucFaceNum")]
         public ulong? SucFaceNum{ get; set; }
 
         /// <summary>
         /// 加入成功的人脸ID列表
         /// </summary>
-        [JsonProperty("SucFaceIds")]
+        [Newtonsoft.Json.JsonProperty("SucFaceIds")]
         public string[] SucFaceIds{ get; set; }
 
         /// <summary>
@@ -42,32 +40,32 @@ namespace TencentCloud.Iai.V20180301.Models
         /// 其他非 0 值代表算法服务异常。 
         /// RetCode的顺序和入参中 Images 或 Urls 的顺序一致。
         /// </summary>
-        [JsonProperty("RetCode")]
+        [Newtonsoft.Json.JsonProperty("RetCode")]
         public long?[] RetCode{ get; set; }
 
         /// <summary>
         /// 加入成功的人脸索引。索引顺序和入参中 Images 或 Urls 的顺序一致。 
         /// 例， Urls 中 有 3 个 url，第二个 url 失败，则 SucIndexes 值为 [0,2] 。
         /// </summary>
-        [JsonProperty("SucIndexes")]
+        [Newtonsoft.Json.JsonProperty("SucIndexes")]
         public ulong?[] SucIndexes{ get; set; }
 
         /// <summary>
         /// 加入成功的人脸框位置。顺序和入参中 Images 或 Urls 的顺序一致。
         /// </summary>
-        [JsonProperty("SucFaceRects")]
+        [Newtonsoft.Json.JsonProperty("SucFaceRects")]
         public FaceRect[] SucFaceRects{ get; set; }
 
         /// <summary>
         /// 人脸识别所用的算法模型版本。
         /// </summary>
-        [JsonProperty("FaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FaceModelVersion")]
         public string FaceModelVersion{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BillingLabel : AbstractModel
+    public class BillingLabel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计费项标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 存储大小
         /// </summary>
-        [JsonProperty("VolumeSize")]
+        [Newtonsoft.Json.JsonProperty("VolumeSize")]
         public long? VolumeSize{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Tione.V20191022.Models
         /// StorageOnly: 仅存储计费
         /// Computing: 计算和存储都计费
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FenceEventItem : AbstractModel
+    public class FenceEventItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 围栏事件的产品Id
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 围栏事件的设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 围栏Id
         /// </summary>
-        [JsonProperty("FenceId")]
+        [Newtonsoft.Json.JsonProperty("FenceId")]
         public long? FenceId{ get; set; }
 
         /// <summary>
         /// 围栏事件的告警类型（In，进围栏报警；Out，出围栏报警；InOrOut，进围栏或者出围栏均报警）
         /// </summary>
-        [JsonProperty("AlertType")]
+        [Newtonsoft.Json.JsonProperty("AlertType")]
         public string AlertType{ get; set; }
 
         /// <summary>
         /// 围栏事件的设备位置信息
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public FenceAlarmPoint Data{ get; set; }
 
 

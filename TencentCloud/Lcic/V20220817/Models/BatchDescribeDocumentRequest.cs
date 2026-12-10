@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDescribeDocumentRequest : AbstractModel
+    public class BatchDescribeDocumentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 低代码互动课堂的SdkAppId。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 分页查询当前页数，从1开始递增
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// 每页数据量，最大200
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 课件权限。[0]：获取owner的私有课件；[1]：获取owner的公开课件; [0,1]：则获取owner的私有课件和公开课件；[2]：获取owner的私有课件和所有人(包括owner)的公开课件
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public ulong?[] Permission{ get; set; }
 
         /// <summary>
         /// 课件所有者的user_id，不填默认获取SdkAppId下所有课件
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// 课件名称搜索词
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 课件id列表，从列表中查询，忽略错误的id
         /// </summary>
-        [JsonProperty("DocumentId")]
+        [Newtonsoft.Json.JsonProperty("DocumentId")]
         public string[] DocumentId{ get; set; }
 
 

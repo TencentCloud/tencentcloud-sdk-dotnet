@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Location : AbstractModel
+    public class Location : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大区
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 机房
         /// </summary>
-        [JsonProperty("Campus")]
+        [Newtonsoft.Json.JsonProperty("Campus")]
         public string Campus{ get; set; }
 
 

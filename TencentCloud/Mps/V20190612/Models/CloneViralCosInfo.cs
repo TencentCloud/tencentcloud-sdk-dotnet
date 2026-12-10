@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneViralCosInfo : AbstractModel
+    public class CloneViralCosInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>区域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>COS桶</p>
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// <p>目录。空时默认根目录</p>
         /// </summary>
-        [JsonProperty("Dir")]
+        [Newtonsoft.Json.JsonProperty("Dir")]
         public string Dir{ get; set; }
 
 

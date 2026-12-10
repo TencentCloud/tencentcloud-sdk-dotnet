@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailedRolePerm : AbstractModel
+    public class DetailedRolePerm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,31 +27,31 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 可以是主题名称，从 [DescribeTopicList](https://cloud.tencent.com/document/api/1493/96030) 接口返回的 [TopicItem](https://cloud.tencent.com/document/api/1493/96031#TopicItem) 或控制台获得。
         /// 可以是消费组名称，从 [DescribeConsumerGroupList](https://cloud.tencent.com/document/api/1493/101535) 接口返回的 [ConsumeGroupItem](https://cloud.tencent.com/document/api/1493/96031#ConsumeGroupItem) 或控制台获得。
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// 是否开启生产权限
         /// </summary>
-        [JsonProperty("PermWrite")]
+        [Newtonsoft.Json.JsonProperty("PermWrite")]
         public bool? PermWrite{ get; set; }
 
         /// <summary>
         /// 是否开启消费权限
         /// </summary>
-        [JsonProperty("PermRead")]
+        [Newtonsoft.Json.JsonProperty("PermRead")]
         public bool? PermRead{ get; set; }
 
         /// <summary>
         /// 授权资源类型（Topic:主题; Group:消费组）
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 资源备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

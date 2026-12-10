@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNamespaceRequest : AbstractModel
+    public class CreateNamespaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// 私有网络名称
         /// </summary>
-        [JsonProperty("Vpc")]
+        [Newtonsoft.Json.JsonProperty("Vpc")]
         public string Vpc{ get; set; }
 
         /// <summary>
         /// 子网列表
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// 命名空间描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// K8s version
         /// </summary>
-        [JsonProperty("K8sVersion")]
+        [Newtonsoft.Json.JsonProperty("K8sVersion")]
         public string K8sVersion{ get; set; }
 
         /// <summary>
         /// 来源渠道
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// 是否开启tsw服务
         /// </summary>
-        [JsonProperty("EnableTswTraceService")]
+        [Newtonsoft.Json.JsonProperty("EnableTswTraceService")]
         public bool? EnableTswTraceService{ get; set; }
 
 

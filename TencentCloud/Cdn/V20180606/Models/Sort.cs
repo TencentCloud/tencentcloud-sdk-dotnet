@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Sort : AbstractModel
+    public class Sort : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// certExpireTime，证书过期时间
         /// 默认createTime。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// asc/desc，默认desc。
         /// </summary>
-        [JsonProperty("Sequence")]
+        [Newtonsoft.Json.JsonProperty("Sequence")]
         public string Sequence{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKTVMusicTagsResponse : AbstractModel
+    public class DescribeKTVMusicTagsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签分组列表
         /// </summary>
-        [JsonProperty("TagGroupSet")]
+        [Newtonsoft.Json.JsonProperty("TagGroupSet")]
         public KTVMusicTagGroup[] TagGroupSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

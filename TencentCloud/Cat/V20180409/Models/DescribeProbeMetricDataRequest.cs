@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cat.V20180409.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProbeMetricDataRequest : AbstractModel
+    public class DescribeProbeMetricDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分析任务类型，支持以下几种类型：<br>AnalyzeTaskType_Network：网络质量<br>AnalyzeTaskType_Browse：页面性能<br>AnalyzeTaskType_Transport：端口性能<br>AnalyzeTaskType_UploadDownload：文件传输<br>AnalyzeTaskType_MediaStream：音视频体验</p>
         /// </summary>
-        [JsonProperty("AnalyzeTaskType")]
+        [Newtonsoft.Json.JsonProperty("AnalyzeTaskType")]
         public string AnalyzeTaskType{ get; set; }
 
         /// <summary>
         /// <p>指标类型（counter、gauge以及histogram），指标查询默认传gauge</p>
         /// </summary>
-        [JsonProperty("MetricType")]
+        [Newtonsoft.Json.JsonProperty("MetricType")]
         public string MetricType{ get; set; }
 
         /// <summary>
         /// <p>指标详细字段，可以传递传具体的指标也可以对指标进行聚合查询例如：&quot;avg(ping_time)&quot;代表整体时延(ms)；不同的任务类型支持不同的field查询，以及聚合规则，详情可见https://cloud.tencent.com/document/product/248/87584。</p>
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// <p>过滤条件可以传单个过滤条件也可以拼接多个参数</p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
         /// <summary>
         /// <p>聚合时间, 1m、1d、30d 等等</p>
         /// </summary>
-        [JsonProperty("GroupBy")]
+        [Newtonsoft.Json.JsonProperty("GroupBy")]
         public string GroupBy{ get; set; }
 
         /// <summary>
         /// <p>多条件过滤，支持多个过滤条件组合查询<br>例如：[&quot;&quot;host&quot; = &#39;www.test.com&#39;&quot;, &quot;time &gt;= now()-1h&quot;]</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public string[] Filters{ get; set; }
 
 

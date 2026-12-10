@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionMapRelation : AbstractModel
+    public class RegionMapRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 区域ID。
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// 子区域ID列表
         /// </summary>
-        [JsonProperty("SubRegionIdList")]
+        [Newtonsoft.Json.JsonProperty("SubRegionIdList")]
         public long?[] SubRegionIdList{ get; set; }
 
 

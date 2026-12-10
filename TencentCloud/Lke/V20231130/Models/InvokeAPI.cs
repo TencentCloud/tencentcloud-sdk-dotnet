@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvokeAPI : AbstractModel
+    public class InvokeAPI : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求方法，如GET/POST等
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 请求地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// header参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeaderValues")]
+        [Newtonsoft.Json.JsonProperty("HeaderValues")]
         public StrValue[] HeaderValues{ get; set; }
 
         /// <summary>
         /// 入参Query
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryValues")]
+        [Newtonsoft.Json.JsonProperty("QueryValues")]
         public StrValue[] QueryValues{ get; set; }
 
         /// <summary>
         /// Post请求的原始数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestPostBody")]
+        [Newtonsoft.Json.JsonProperty("RequestPostBody")]
         public string RequestPostBody{ get; set; }
 
         /// <summary>
         /// 返回的原始数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseBody")]
+        [Newtonsoft.Json.JsonProperty("ResponseBody")]
         public string ResponseBody{ get; set; }
 
         /// <summary>
         /// 出参
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseValues")]
+        [Newtonsoft.Json.JsonProperty("ResponseValues")]
         public ValueInfo[] ResponseValues{ get; set; }
 
         /// <summary>
         /// 异常信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailMessage")]
+        [Newtonsoft.Json.JsonProperty("FailMessage")]
         public string FailMessage{ get; set; }
 
 

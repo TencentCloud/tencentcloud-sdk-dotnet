@@ -17,311 +17,309 @@
 
 namespace TencentCloud.Securitylake.V20240117.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityAlarmTable : AbstractModel
+    public class SecurityAlarmTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// 告警名称
         /// </summary>
-        [JsonProperty("AlarmName")]
+        [Newtonsoft.Json.JsonProperty("AlarmName")]
         public string AlarmName{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 告警id
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public long? AlarmId{ get; set; }
 
         /// <summary>
         /// 安全性
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public long? Severity{ get; set; }
 
         /// <summary>
         /// 评分
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 分类
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 子分类
         /// </summary>
-        [JsonProperty("SubCategory")]
+        [Newtonsoft.Json.JsonProperty("SubCategory")]
         public string SubCategory{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
         /// <summary>
         /// 有效载荷
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// 结果
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 可信度
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 规则主题
         /// </summary>
-        [JsonProperty("RuleTopic")]
+        [Newtonsoft.Json.JsonProperty("RuleTopic")]
         public string RuleTopic{ get; set; }
 
         /// <summary>
         /// 处理时间
         /// </summary>
-        [JsonProperty("HandleTime")]
+        [Newtonsoft.Json.JsonProperty("HandleTime")]
         public string HandleTime{ get; set; }
 
         /// <summary>
         /// 建议
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 来源名称
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// APPID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// 事件时间
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public string EventTime{ get; set; }
 
         /// <summary>
         /// 规则类型
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// 攻击次数
         /// </summary>
-        [JsonProperty("AttackNum")]
+        [Newtonsoft.Json.JsonProperty("AttackNum")]
         public long? AttackNum{ get; set; }
 
         /// <summary>
         /// 告警数量
         /// </summary>
-        [JsonProperty("AlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmCount")]
         public long? AlarmCount{ get; set; }
 
         /// <summary>
         /// ATT&CK子技术
         /// </summary>
-        [JsonProperty("AttackSubTechnique")]
+        [Newtonsoft.Json.JsonProperty("AttackSubTechnique")]
         public string AttackSubTechnique{ get; set; }
 
         /// <summary>
         /// ATT&CK技术
         /// </summary>
-        [JsonProperty("AttackTechnique")]
+        [Newtonsoft.Json.JsonProperty("AttackTechnique")]
         public string AttackTechnique{ get; set; }
 
         /// <summary>
         /// ATT&CK战术
         /// </summary>
-        [JsonProperty("AttackTactic")]
+        [Newtonsoft.Json.JsonProperty("AttackTactic")]
         public string AttackTactic{ get; set; }
 
         /// <summary>
         /// ATT&CK子技术名称
         /// </summary>
-        [JsonProperty("AttackSubTechniqueName")]
+        [Newtonsoft.Json.JsonProperty("AttackSubTechniqueName")]
         public string AttackSubTechniqueName{ get; set; }
 
         /// <summary>
         /// ATT&CK技术名称
         /// </summary>
-        [JsonProperty("AttackTechniqueName")]
+        [Newtonsoft.Json.JsonProperty("AttackTechniqueName")]
         public string AttackTechniqueName{ get; set; }
 
         /// <summary>
         /// 凭证访问
         /// </summary>
-        [JsonProperty("AttackTacticName")]
+        [Newtonsoft.Json.JsonProperty("AttackTacticName")]
         public string AttackTacticName{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 规则表达式
         /// </summary>
-        [JsonProperty("RuleExpression")]
+        [Newtonsoft.Json.JsonProperty("RuleExpression")]
         public string RuleExpression{ get; set; }
 
         /// <summary>
         /// 表达式类型
         /// </summary>
-        [JsonProperty("ExpressionType")]
+        [Newtonsoft.Json.JsonProperty("ExpressionType")]
         public string ExpressionType{ get; set; }
 
         /// <summary>
         /// 下钻表达式
         /// </summary>
-        [JsonProperty("DrillDownExpression")]
+        [Newtonsoft.Json.JsonProperty("DrillDownExpression")]
         public string DrillDownExpression{ get; set; }
 
         /// <summary>
         /// 源IP
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string SrcIp{ get; set; }
 
         /// <summary>
         /// 源端口
         /// </summary>
-        [JsonProperty("SrcPort")]
+        [Newtonsoft.Json.JsonProperty("SrcPort")]
         public long? SrcPort{ get; set; }
 
         /// <summary>
         /// 目的IP
         /// </summary>
-        [JsonProperty("DstIp")]
+        [Newtonsoft.Json.JsonProperty("DstIp")]
         public string DstIp{ get; set; }
 
         /// <summary>
         /// 目的端口
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public long? DstPort{ get; set; }
 
         /// <summary>
         /// 主机IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 主机资产
         /// </summary>
-        [JsonProperty("HostAsset")]
+        [Newtonsoft.Json.JsonProperty("HostAsset")]
         public string HostAsset{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("SdlId")]
+        [Newtonsoft.Json.JsonProperty("SdlId")]
         public string SdlId{ get; set; }
 
         /// <summary>
         /// 自定义富化字段信息
         /// </summary>
-        [JsonProperty("RichCustomInfos")]
+        [Newtonsoft.Json.JsonProperty("RichCustomInfos")]
         public string[] RichCustomInfos{ get; set; }
 
         /// <summary>
         /// 攻击者ip
         /// </summary>
-        [JsonProperty("AttackerIp")]
+        [Newtonsoft.Json.JsonProperty("AttackerIp")]
         public string AttackerIp{ get; set; }
 
         /// <summary>
         /// 攻击者资产ID
         /// </summary>
-        [JsonProperty("AttackerAsset")]
+        [Newtonsoft.Json.JsonProperty("AttackerAsset")]
         public string AttackerAsset{ get; set; }
 
         /// <summary>
         /// 受害者ip
         /// </summary>
-        [JsonProperty("VictimIp")]
+        [Newtonsoft.Json.JsonProperty("VictimIp")]
         public string VictimIp{ get; set; }
 
         /// <summary>
         /// 受害者资产ID
         /// </summary>
-        [JsonProperty("VictimAsset")]
+        [Newtonsoft.Json.JsonProperty("VictimAsset")]
         public string VictimAsset{ get; set; }
 
         /// <summary>
         /// 攻击方向
         /// </summary>
-        [JsonProperty("AttackDirection")]
+        [Newtonsoft.Json.JsonProperty("AttackDirection")]
         public string AttackDirection{ get; set; }
 
         /// <summary>
         /// 流量方向
         /// </summary>
-        [JsonProperty("TrafficDirection")]
+        [Newtonsoft.Json.JsonProperty("TrafficDirection")]
         public string TrafficDirection{ get; set; }
 
         /// <summary>
         /// 测试
         /// </summary>
-        [JsonProperty("SecurityGroupAlertInfos")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupAlertInfos")]
         public SecurityGroupAlertInfo[] SecurityGroupAlertInfos{ get; set; }
 
 

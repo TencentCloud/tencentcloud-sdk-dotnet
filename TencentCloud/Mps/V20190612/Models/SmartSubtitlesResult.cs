@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartSubtitlesResult : AbstractModel
+    public class SmartSubtitlesResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - PureSubtitleTrans:   纯字幕翻译
         /// - OcrFullTextRecognition：文字提取字幕
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Mps.V20190612.Models
         ///  AsrFullTextRecognition 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AsrFullTextTask")]
+        [Newtonsoft.Json.JsonProperty("AsrFullTextTask")]
         public SmartSubtitleTaskAsrFullTextResult AsrFullTextTask{ get; set; }
 
         /// <summary>
@@ -48,14 +46,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// TransTextRecognition 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TransTextTask")]
+        [Newtonsoft.Json.JsonProperty("TransTextTask")]
         public SmartSubtitleTaskTransTextResult TransTextTask{ get; set; }
 
         /// <summary>
         /// 当翻译类型为：PureSubtitleTrans 是返回纯字幕文件翻译结果。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PureSubtitleTransTask")]
+        [Newtonsoft.Json.JsonProperty("PureSubtitleTransTask")]
         public PureSubtitleTransResult PureSubtitleTransTask{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Mps.V20190612.Models
         ///  OcrFullTextRecognition 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OcrFullTextTask")]
+        [Newtonsoft.Json.JsonProperty("OcrFullTextTask")]
         public SmartSubtitleTaskFullTextResult OcrFullTextTask{ get; set; }
 
 

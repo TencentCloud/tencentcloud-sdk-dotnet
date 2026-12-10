@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Image : AbstractModel
+    public class Image : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像ID
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 镜像操作系统
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
@@ -42,32 +40,32 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// * `PRIVATE_IMAGE` 自定义镜像
         /// * `SHARED_IMAGE` 共享镜像
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
         /// <summary>
         /// 镜像创建时间。
         /// 按照 ISO8601 标准表示，并且使用 UTC 时间，格式为：YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 镜像名称
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 镜像描述
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// 镜像大小，单位 GiB。
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public long? ImageSize{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// * `arm`
         /// * `i386`
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string Architecture{ get; set; }
 
         /// <summary>
@@ -88,19 +86,19 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// IMPORTING-导入中
         /// IMPORTFAILED-导入失败
         /// </summary>
-        [JsonProperty("ImageState")]
+        [Newtonsoft.Json.JsonProperty("ImageState")]
         public string ImageState{ get; set; }
 
         /// <summary>
         /// 镜像来源平台，包括如TencentOS、 CentOS、 Windows、 Ubuntu、 Debian、Fedora等。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 镜像创建者
         /// </summary>
-        [JsonProperty("ImageCreator")]
+        [Newtonsoft.Json.JsonProperty("ImageCreator")]
         public string ImageCreator{ get; set; }
 
         /// <summary>
@@ -109,32 +107,32 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// * `CREATE_IMAGE` 用户自建镜像
         /// * `EXTERNAL_IMPORT` 用户外部导入镜像
         /// </summary>
-        [JsonProperty("ImageSource")]
+        [Newtonsoft.Json.JsonProperty("ImageSource")]
         public string ImageSource{ get; set; }
 
         /// <summary>
         /// 同步百分比
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SyncPercent")]
+        [Newtonsoft.Json.JsonProperty("SyncPercent")]
         public long? SyncPercent{ get; set; }
 
         /// <summary>
         /// 镜像是否支持cloud-init
         /// </summary>
-        [JsonProperty("IsSupportCloudinit")]
+        [Newtonsoft.Json.JsonProperty("IsSupportCloudinit")]
         public bool? IsSupportCloudinit{ get; set; }
 
         /// <summary>
         /// 镜像关联的快照信息
         /// </summary>
-        [JsonProperty("SnapshotSet")]
+        [Newtonsoft.Json.JsonProperty("SnapshotSet")]
         public Snapshot[] SnapshotSet{ get; set; }
 
         /// <summary>
         /// 镜像关联的标签列表。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
@@ -142,25 +140,25 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// * `TencentCloud` 腾讯云官方许可
         /// * `BYOL` 用户自带许可
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
         /// <summary>
         /// 镜像族
         /// </summary>
-        [JsonProperty("ImageFamily")]
+        [Newtonsoft.Json.JsonProperty("ImageFamily")]
         public string ImageFamily{ get; set; }
 
         /// <summary>
         /// 镜像是否废弃
         /// </summary>
-        [JsonProperty("ImageDeprecated")]
+        [Newtonsoft.Json.JsonProperty("ImageDeprecated")]
         public bool? ImageDeprecated{ get; set; }
 
         /// <summary>
         /// CDC镜像缓存状态
         /// </summary>
-        [JsonProperty("CdcCacheStatus")]
+        [Newtonsoft.Json.JsonProperty("CdcCacheStatus")]
         public string CdcCacheStatus{ get; set; }
 
 

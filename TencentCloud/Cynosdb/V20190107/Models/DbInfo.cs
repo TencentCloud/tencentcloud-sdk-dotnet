@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DbInfo : AbstractModel
+    public class DbInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 字符集类型
         /// </summary>
-        [JsonProperty("CharacterSet")]
+        [Newtonsoft.Json.JsonProperty("CharacterSet")]
         public string CharacterSet{ get; set; }
 
         /// <summary>
         /// 数据库状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 排序规则
         /// </summary>
-        [JsonProperty("CollateRule")]
+        [Newtonsoft.Json.JsonProperty("CollateRule")]
         public string CollateRule{ get; set; }
 
         /// <summary>
         /// 数据库备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 用户权限
         /// </summary>
-        [JsonProperty("UserHostPrivileges")]
+        [Newtonsoft.Json.JsonProperty("UserHostPrivileges")]
         public UserHostPrivilege[] UserHostPrivileges{ get; set; }
 
         /// <summary>
         /// 数据库ID
         /// </summary>
-        [JsonProperty("DbId")]
+        [Newtonsoft.Json.JsonProperty("DbId")]
         public long? DbId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 用户appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 用户Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 集群Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationAverageData : AbstractModel
+    public class AllocationAverageData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 起始月份
         /// </summary>
-        [JsonProperty("BeginMonth")]
+        [Newtonsoft.Json.JsonProperty("BeginMonth")]
         public string BeginMonth{ get; set; }
 
         /// <summary>
         /// 结束月份
         /// </summary>
-        [JsonProperty("EndMonth")]
+        [Newtonsoft.Json.JsonProperty("EndMonth")]
         public string EndMonth{ get; set; }
 
         /// <summary>
         /// 合计费用(折后总额)平均值
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
 
 

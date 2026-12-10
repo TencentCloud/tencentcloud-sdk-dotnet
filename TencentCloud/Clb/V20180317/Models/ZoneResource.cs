@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneResource : AbstractModel
+    public class ZoneResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主可用区，如"ap-guangzhou-1"。
         /// </summary>
-        [JsonProperty("MasterZone")]
+        [Newtonsoft.Json.JsonProperty("MasterZone")]
         public string MasterZone{ get; set; }
 
         /// <summary>
         /// 资源列表。
         /// </summary>
-        [JsonProperty("ResourceSet")]
+        [Newtonsoft.Json.JsonProperty("ResourceSet")]
         public Resource[] ResourceSet{ get; set; }
 
         /// <summary>
         /// 备可用区，如"ap-guangzhou-2"，单可用区时，备可用区为null。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SlaveZone")]
+        [Newtonsoft.Json.JsonProperty("SlaveZone")]
         public string SlaveZone{ get; set; }
 
         /// <summary>
         /// IP版本，如IPv4，IPv6，IPv6_Nat。
         /// </summary>
-        [JsonProperty("IPVersion")]
+        [Newtonsoft.Json.JsonProperty("IPVersion")]
         public string IPVersion{ get; set; }
 
         /// <summary>
         /// 可用区所属地域，如：ap-guangzhou
         /// </summary>
-        [JsonProperty("ZoneRegion")]
+        [Newtonsoft.Json.JsonProperty("ZoneRegion")]
         public string ZoneRegion{ get; set; }
 
         /// <summary>
         /// 可用区是否是LocalZone可用区，如：false
         /// </summary>
-        [JsonProperty("LocalZone")]
+        [Newtonsoft.Json.JsonProperty("LocalZone")]
         public bool? LocalZone{ get; set; }
 
         /// <summary>
         /// 可用区资源的类型，SHARED表示共享资源，EXCLUSIVE表示独占资源。
         /// </summary>
-        [JsonProperty("ZoneResourceType")]
+        [Newtonsoft.Json.JsonProperty("ZoneResourceType")]
         public string ZoneResourceType{ get; set; }
 
         /// <summary>
         /// 可用区是否是EdgeZone可用区，如：false
         /// </summary>
-        [JsonProperty("EdgeZone")]
+        [Newtonsoft.Json.JsonProperty("EdgeZone")]
         public bool? EdgeZone{ get; set; }
 
         /// <summary>
         /// 网络出口
         /// </summary>
-        [JsonProperty("Egress")]
+        [Newtonsoft.Json.JsonProperty("Egress")]
         public string Egress{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SegmentSpecificInfo : AbstractModel
+    public class SegmentSpecificInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,21 +29,21 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认off
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 启动时分片时长，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FragmentTime")]
+        [Newtonsoft.Json.JsonProperty("FragmentTime")]
         public long? FragmentTime{ get; set; }
 
         /// <summary>
         /// 生效分片数，表示前FragmentEndNum个分片以FragmentTime时长切片，取值>=1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FragmentEndNum")]
+        [Newtonsoft.Json.JsonProperty("FragmentEndNum")]
         public long? FragmentEndNum{ get; set; }
 
 

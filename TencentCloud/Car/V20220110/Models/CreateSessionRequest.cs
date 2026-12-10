@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSessionRequest : AbstractModel
+    public class CreateSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一用户身份标识，由业务方自定义，平台不予理解。（可根据业务需要决定使用用户的唯一身份标识或是使用时间戳随机生成；在用户重连时应保持UserId不变）
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户IP，用户客户端的公网IP，用于就近调度
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
         /// 客户端session信息，从SDK请求中获得。特殊的，当 RunMode 参数为 RunWithoutClient 时，该字段可以为空
         /// </summary>
-        [JsonProperty("ClientSession")]
+        [Newtonsoft.Json.JsonProperty("ClientSession")]
         public string ClientSession{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Car.V20220110.Models
         /// RunWithoutClient：允许无客户端连接的情况下仍保持云端 App 运行
         /// 默认值（空）：要求必须有客户端连接才会保持云端 App 运行。
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public string RunMode{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Car.V20220110.Models
         /// 注意：在此参数生效的情况下，将会被追加到控制台应用或项目配置的启动参数的后面。
         /// 例如，对于某关闭预启动的单应用独享项目，若在控制台中项目配置的启动参数为bar=0，而ApplicationParameters参数为foo=1，则实际应用启动参数为bar=0 foo=1。
         /// </summary>
-        [JsonProperty("ApplicationParameters")]
+        [Newtonsoft.Json.JsonProperty("ApplicationParameters")]
         public string ApplicationParameters{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Car.V20220110.Models
         /// 如果该用户是房主，HostUserId需要和UserId保持一致；
         /// 如果该用户非房主，HostUserId需要填写房主的HostUserId。
         /// </summary>
-        [JsonProperty("HostUserId")]
+        [Newtonsoft.Json.JsonProperty("HostUserId")]
         public string HostUserId{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Car.V20220110.Models
         /// Player：玩家（可通过键鼠等操作应用）
         /// Viewer：观察者（只能观看，无法操作）
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
 

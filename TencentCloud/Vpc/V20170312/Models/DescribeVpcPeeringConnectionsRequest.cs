@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcPeeringConnectionsRequest : AbstractModel
+    public class DescribeVpcPeeringConnectionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对等连接唯一ID数组。
         /// </summary>
-        [JsonProperty("PeeringConnectionIds")]
+        [Newtonsoft.Json.JsonProperty("PeeringConnectionIds")]
         public string[] PeeringConnectionIds{ get; set; }
 
         /// <summary>
@@ -36,31 +34,31 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>state String - （过滤条件）对等连接状态，可选值有：PENDING，投放中；ACTIVE，使用中；EXPIRED，已过期；REJECTED，拒绝。</li>
         /// <li>peering-connection-name - String - （过滤条件）对等连接名称。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 请求对象个数。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 排序字段，可选值有：CreatedTime，PeeringConnectionName。
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序方式：DESC，降序；ASC，升序。
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
 

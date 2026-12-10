@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaUsageItem : AbstractModel
+    public class MediaUsageItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入图片数</p><p>单位：个数</p>
         /// </summary>
-        [JsonProperty("InputImageCount")]
+        [Newtonsoft.Json.JsonProperty("InputImageCount")]
         public long? InputImageCount{ get; set; }
 
         /// <summary>
         /// <p>输入秒数</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("InputSeconds")]
+        [Newtonsoft.Json.JsonProperty("InputSeconds")]
         public long? InputSeconds{ get; set; }
 
         /// <summary>
         /// <p>输出秒数</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("OutputSeconds")]
+        [Newtonsoft.Json.JsonProperty("OutputSeconds")]
         public long? OutputSeconds{ get; set; }
 
         /// <summary>
         /// <p>总秒数</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("TotalSeconds")]
+        [Newtonsoft.Json.JsonProperty("TotalSeconds")]
         public long? TotalSeconds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableClusterMonitorRequest : AbstractModel
+    public class EnableClusterMonitorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID。</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Prometheus实例ID</p>
         /// </summary>
-        [JsonProperty("PrometheusId")]
+        [Newtonsoft.Json.JsonProperty("PrometheusId")]
         public string PrometheusId{ get; set; }
 
 

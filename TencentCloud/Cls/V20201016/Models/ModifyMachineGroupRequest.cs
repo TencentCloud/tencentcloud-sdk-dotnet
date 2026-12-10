@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMachineGroupRequest : AbstractModel
+    public class ModifyMachineGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器组Id
         /// - 通过[获取机器组列表](https://cloud.tencent.com/document/product/614/56438)获取机器组Id。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 不能为空字符串
         /// - 不能包含字符'|'
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
@@ -45,51 +43,51 @@ namespace TencentCloud.Cls.V20201016.Models
         /// Type：ip，Values中为ip字符串列表机器组；
         /// Type：label，Values中为标签字符串列表机器组。
         /// </summary>
-        [JsonProperty("MachineGroupType")]
+        [Newtonsoft.Json.JsonProperty("MachineGroupType")]
         public MachineGroupTypeInfo MachineGroupType{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 是否开启机器组自动更新
         /// </summary>
-        [JsonProperty("AutoUpdate")]
+        [Newtonsoft.Json.JsonProperty("AutoUpdate")]
         public bool? AutoUpdate{ get; set; }
 
         /// <summary>
         /// 升级开始时间，建议业务低峰期升级LogListener
         /// 时间格式：HH:mm:ss
         /// </summary>
-        [JsonProperty("UpdateStartTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateStartTime")]
         public string UpdateStartTime{ get; set; }
 
         /// <summary>
         /// 升级结束时间，建议业务低峰期升级LogListener
         /// 时间格式：HH:mm:ss
         /// </summary>
-        [JsonProperty("UpdateEndTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateEndTime")]
         public string UpdateEndTime{ get; set; }
 
         /// <summary>
         /// 是否开启服务日志，用于记录因Loglistener 服务自身产生的log，开启后，会创建内部日志集cls_service_logging和日志主题loglistener_status,loglistener_alarm,loglistener_business，不产生计费
         /// </summary>
-        [JsonProperty("ServiceLogging")]
+        [Newtonsoft.Json.JsonProperty("ServiceLogging")]
         public bool? ServiceLogging{ get; set; }
 
         /// <summary>
         /// 机器组中机器定期离线清理时间。单位：天
         /// </summary>
-        [JsonProperty("DelayCleanupTime")]
+        [Newtonsoft.Json.JsonProperty("DelayCleanupTime")]
         public long? DelayCleanupTime{ get; set; }
 
         /// <summary>
         /// 机器组元数据信息列表
         /// </summary>
-        [JsonProperty("MetaTags")]
+        [Newtonsoft.Json.JsonProperty("MetaTags")]
         public MetaTagInfo[] MetaTags{ get; set; }
 
 

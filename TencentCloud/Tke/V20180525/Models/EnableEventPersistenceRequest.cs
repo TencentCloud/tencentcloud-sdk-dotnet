@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableEventPersistenceRequest : AbstractModel
+    public class EnableEventPersistenceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>cls服务的logsetID，通过cls接口或者控制台获取</p>
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// <p>cls服务的topicID，通过cls接口或者控制台获取</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>topic所在地域，默认为集群所在地域</p>
         /// </summary>
-        [JsonProperty("TopicRegion")]
+        [Newtonsoft.Json.JsonProperty("TopicRegion")]
         public string TopicRegion{ get; set; }
 
         /// <summary>
         /// <p>集群类型 tke/eks</p><p>默认值：tke</p>
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
 

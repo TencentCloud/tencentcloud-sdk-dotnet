@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuUserInfoParams : AbstractModel
+    public class McuUserInfoParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户参数。
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public MixUserInfo UserInfo{ get; set; }
 
         /// <summary>
         /// 混音的音量调整：取值范围是0到100，100为原始上行音量，不填默认为100，值越小则音量越低。
         /// 注：该参数只在音量白名单下配置生效，其他场景配置无效。
         /// </summary>
-        [JsonProperty("SoundLevel")]
+        [Newtonsoft.Json.JsonProperty("SoundLevel")]
         public ulong? SoundLevel{ get; set; }
 
 

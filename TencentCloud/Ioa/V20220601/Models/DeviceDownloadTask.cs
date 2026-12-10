@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceDownloadTask : AbstractModel
+    public class DeviceDownloadTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 同步数据下载的url
         /// </summary>
-        [JsonProperty("DownloadURL")]
+        [Newtonsoft.Json.JsonProperty("DownloadURL")]
         public string DownloadURL{ get; set; }
 
         /// <summary>
         /// 异步任务id，需要根据id去任务中心下载
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
 

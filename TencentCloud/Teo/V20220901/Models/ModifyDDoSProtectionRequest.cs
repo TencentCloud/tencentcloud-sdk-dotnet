@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDDoSProtectionRequest : AbstractModel
+    public class ModifyDDoSProtectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 独立 DDoS 防护配置。
         /// </summary>
-        [JsonProperty("DDoSProtection")]
+        [Newtonsoft.Json.JsonProperty("DDoSProtection")]
         public DDoSProtection DDoSProtection{ get; set; }
 
 

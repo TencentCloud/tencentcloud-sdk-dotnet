@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IsolateHourDCDBInstanceResponse : AbstractModel
+    public class IsolateHourDCDBInstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 隔离成功的实例id列表
         /// </summary>
-        [JsonProperty("SuccessInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("SuccessInstanceIds")]
         public string[] SuccessInstanceIds{ get; set; }
 
         /// <summary>
         /// 隔离失败的实例id列表
         /// </summary>
-        [JsonProperty("FailedInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("FailedInstanceIds")]
         public string[] FailedInstanceIds{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

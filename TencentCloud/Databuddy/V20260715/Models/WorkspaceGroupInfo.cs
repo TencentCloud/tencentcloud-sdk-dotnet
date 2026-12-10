@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkspaceGroupInfo : AbstractModel
+    public class WorkspaceGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户组ID</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>用户组名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>角色列表</p>
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public RoleBasicInfo[] Roles{ get; set; }
 
         /// <summary>
         /// <p>创建时间，毫秒时间戳</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间，毫秒时间戳</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>用户组下用户数量</p>
         /// </summary>
-        [JsonProperty("UserCount")]
+        [Newtonsoft.Json.JsonProperty("UserCount")]
         public long? UserCount{ get; set; }
 
         /// <summary>
         /// <p>用户组类型。取值为枚举数值的字符串形式：&quot;0&quot;=控制台系统类型（包含全部user）、&quot;1&quot;=控制台自定义类型、&quot;2&quot;=工作空间系统类型（包含工作空间全部user）、&quot;3&quot;=工作空间自定义类型</p>
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// <p>该组直接绑定的标签（不含继承）</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public UserTagInfo[] Tags{ get; set; }
 
 

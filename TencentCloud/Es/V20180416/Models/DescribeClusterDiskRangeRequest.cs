@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterDiskRangeRequest : AbstractModel
+    public class DescribeClusterDiskRangeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

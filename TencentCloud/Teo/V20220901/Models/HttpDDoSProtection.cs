@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HttpDDoSProtection : AbstractModel
+    public class HttpDDoSProtection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自适应频控的具体配置。
         /// </summary>
-        [JsonProperty("AdaptiveFrequencyControl")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveFrequencyControl")]
         public AdaptiveFrequencyControl AdaptiveFrequencyControl{ get; set; }
 
         /// <summary>
         /// 智能客户端过滤的具体配置。
         /// </summary>
-        [JsonProperty("ClientFiltering")]
+        [Newtonsoft.Json.JsonProperty("ClientFiltering")]
         public ClientFiltering ClientFiltering{ get; set; }
 
         /// <summary>
         /// 流量防盗刷的具体配置。
         /// </summary>
-        [JsonProperty("BandwidthAbuseDefense")]
+        [Newtonsoft.Json.JsonProperty("BandwidthAbuseDefense")]
         public BandwidthAbuseDefense BandwidthAbuseDefense{ get; set; }
 
         /// <summary>
         /// 慢速攻击防护的具体配置。
         /// </summary>
-        [JsonProperty("SlowAttackDefense")]
+        [Newtonsoft.Json.JsonProperty("SlowAttackDefense")]
         public SlowAttackDefense SlowAttackDefense{ get; set; }
 
 

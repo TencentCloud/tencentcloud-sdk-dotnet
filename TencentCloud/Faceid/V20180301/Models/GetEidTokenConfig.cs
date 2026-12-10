@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetEidTokenConfig : AbstractModel
+    public class GetEidTokenConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 默认值：1。
         /// - 注意：使用OCR时仅支持用户修改结果中的姓名。
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 默认不使用。
         /// - 注意：如开启使用，则计费标签按【意愿核身】计费标签计价；如不开启，则计费标签按【E证通】计费标签计价，价格详见：[价格说明](https://cloud.tencent.com/document/product/1007/56804)。
         /// </summary>
-        [JsonProperty("UseIntentionVerify")]
+        [Newtonsoft.Json.JsonProperty("UseIntentionVerify")]
         public bool? UseIntentionVerify{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 3：点头确认模式。
         /// - 默认值为1。
         /// </summary>
-        [JsonProperty("IntentionMode")]
+        [Newtonsoft.Json.JsonProperty("IntentionMode")]
         public string IntentionMode{ get; set; }
 
         /// <summary>
@@ -62,14 +60,14 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 若未使用意愿核身朗读功能，该字段无需传入。
         /// - 默认为空，最长可接受120的字符串长度。
         /// </summary>
-        [JsonProperty("IntentionVerifyText")]
+        [Newtonsoft.Json.JsonProperty("IntentionVerifyText")]
         public string IntentionVerifyText{ get; set; }
 
         /// <summary>
         /// 意愿核身问答模式的配置列表。
         /// - 问答模式支持1-10轮（不超过10轮）的意愿确认。
         /// </summary>
-        [JsonProperty("IntentionQuestions")]
+        [Newtonsoft.Json.JsonProperty("IntentionQuestions")]
         public IntentionQuestion[] IntentionQuestions{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 默认为空，最长可接受150的字符串长度。
         /// - 点头确认模式支持1-10轮（不超过10轮）的意愿确认。
         /// </summary>
-        [JsonProperty("IntentionActions")]
+        [Newtonsoft.Json.JsonProperty("IntentionActions")]
         public IntentionActionConfig[] IntentionActions{ get; set; }
 
         /// <summary>
@@ -86,13 +84,13 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 开启后除了IntentionQuestions的Answers列表中的标准回答会通过，近似意图的回答也会通过。
         /// - 默认开启。
         /// </summary>
-        [JsonProperty("IntentionRecognition")]
+        [Newtonsoft.Json.JsonProperty("IntentionRecognition")]
         public bool? IntentionRecognition{ get; set; }
 
         /// <summary>
         /// 是否支持港澳台居住证识别。
         /// </summary>
-        [JsonProperty("IsSupportHMTResidentPermitOCR")]
+        [Newtonsoft.Json.JsonProperty("IsSupportHMTResidentPermitOCR")]
         public bool? IsSupportHMTResidentPermitOCR{ get; set; }
 
         /// <summary>
@@ -100,7 +98,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 默认不开启。
         /// - 仅在意愿核身问答模式中使用。
         /// </summary>
-        [JsonProperty("MouthOpenRecognition")]
+        [Newtonsoft.Json.JsonProperty("MouthOpenRecognition")]
         public bool? MouthOpenRecognition{ get; set; }
 
         /// <summary>
@@ -113,7 +111,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 2：固定1.2倍速。
         /// 3：固定1.5倍速。
         /// </summary>
-        [JsonProperty("Speed")]
+        [Newtonsoft.Json.JsonProperty("Speed")]
         public ulong? Speed{ get; set; }
 
 

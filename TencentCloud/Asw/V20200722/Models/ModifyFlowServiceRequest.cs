@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Asw.V20200722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFlowServiceRequest : AbstractModel
+    public class ModifyFlowServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态机资源名
         /// </summary>
-        [JsonProperty("FlowServiceResource")]
+        [Newtonsoft.Json.JsonProperty("FlowServiceResource")]
         public string FlowServiceResource{ get; set; }
 
         /// <summary>
         /// 定义JSON
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public string Definition{ get; set; }
 
         /// <summary>
         /// 状态机所属服务名
         /// </summary>
-        [JsonProperty("FlowServiceName")]
+        [Newtonsoft.Json.JsonProperty("FlowServiceName")]
         public string FlowServiceName{ get; set; }
 
         /// <summary>
         /// 状态机所属服务中文名
         /// </summary>
-        [JsonProperty("FlowServiceChineseName")]
+        [Newtonsoft.Json.JsonProperty("FlowServiceChineseName")]
         public string FlowServiceChineseName{ get; set; }
 
         /// <summary>
         /// 是否是新角色
         /// </summary>
-        [JsonProperty("IsNewRole")]
+        [Newtonsoft.Json.JsonProperty("IsNewRole")]
         public bool? IsNewRole{ get; set; }
 
         /// <summary>
         /// 状态机类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 角色资源名
         /// </summary>
-        [JsonProperty("RoleResource")]
+        [Newtonsoft.Json.JsonProperty("RoleResource")]
         public string RoleResource{ get; set; }
 
         /// <summary>
         /// 状态机备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 是否允许日志投递
         /// </summary>
-        [JsonProperty("EnableCLS")]
+        [Newtonsoft.Json.JsonProperty("EnableCLS")]
         public bool? EnableCLS{ get; set; }
 
 

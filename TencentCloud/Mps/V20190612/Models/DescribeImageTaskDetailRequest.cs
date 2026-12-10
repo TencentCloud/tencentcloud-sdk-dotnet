@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageTaskDetailRequest : AbstractModel
+    public class DescribeImageTaskDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>图片处理任务的任务 ID。</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

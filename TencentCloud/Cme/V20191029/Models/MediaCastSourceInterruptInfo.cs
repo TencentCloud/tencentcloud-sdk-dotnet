@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCastSourceInterruptInfo : AbstractModel
+    public class MediaCastSourceInterruptInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发生断流的输入源信息。
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public MediaCastSourceInfo SourceInfo{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>SystemError：系统错误；</li>
         /// <li>Unknown：未知错误。</li>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

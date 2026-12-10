@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransferInDomainBatchRequest : AbstractModel
+    public class TransferInDomainBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转入的域名名称数组。
         /// 一次提交不大于4000个
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// 域名转移码数组。
         /// </summary>
-        [JsonProperty("PassWords")]
+        [Newtonsoft.Json.JsonProperty("PassWords")]
         public string[] PassWords{ get; set; }
 
         /// <summary>
         /// 模板ID。 
         /// 可通过[DescribeTemplateList](https://cloud.tencent.com/document/api/242/48940)接口获取
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 付费模式 0手动在线付费，1使用余额付费。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// 0 表示关闭，不自动续费（默认值）
         /// 1 表示开启，将自动续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
@@ -63,37 +61,37 @@ namespace TencentCloud.Domain.V20180808.Models
         /// false：关闭60天内禁止转移注册商锁定
         /// 默认 true
         /// </summary>
-        [JsonProperty("LockTransfer")]
+        [Newtonsoft.Json.JsonProperty("LockTransfer")]
         public bool? LockTransfer{ get; set; }
 
         /// <summary>
         /// 是否开启更新锁：0=默认不开启，1=开启
         /// </summary>
-        [JsonProperty("UpdateProhibition")]
+        [Newtonsoft.Json.JsonProperty("UpdateProhibition")]
         public long? UpdateProhibition{ get; set; }
 
         /// <summary>
         /// 是否开启转移锁：0=默认不开启，1=开启
         /// </summary>
-        [JsonProperty("TransferProhibition")]
+        [Newtonsoft.Json.JsonProperty("TransferProhibition")]
         public long? TransferProhibition{ get; set; }
 
         /// <summary>
         /// 渠道来源，pc/miniprogram/h5等
         /// </summary>
-        [JsonProperty("ChannelFrom")]
+        [Newtonsoft.Json.JsonProperty("ChannelFrom")]
         public string ChannelFrom{ get; set; }
 
         /// <summary>
         /// 订单来源，common正常/dianshi_active点石活动等
         /// </summary>
-        [JsonProperty("OrderFrom")]
+        [Newtonsoft.Json.JsonProperty("OrderFrom")]
         public string OrderFrom{ get; set; }
 
         /// <summary>
         /// 活动id
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public string ActivityId{ get; set; }
 
 

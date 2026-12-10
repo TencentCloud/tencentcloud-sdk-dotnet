@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGrafanaInstancesResponse : AbstractModel
+    public class DescribeGrafanaInstancesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>已废弃，请使用 Instances</p>
         /// </summary>
-        [JsonProperty("InstanceSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceSet")]
         public GrafanaInstanceInfo[] InstanceSet{ get; set; }
 
         /// <summary>
         /// <p>符合查询条件的实例总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>实例列表</p>
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public GrafanaInstanceInfo[] Instances{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

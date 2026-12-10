@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GovernanceNamespaceInput : AbstractModel
+    public class GovernanceNamespaceInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>命名空间名。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>描述信息。</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>新增的可以操作此命名空间的用户ID列表</p>
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// <p>新增的可以操作此命名空间的用户组ID列表</p>
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
         /// <p>移除可以操作此命名空间的用户ID列表</p>
         /// </summary>
-        [JsonProperty("RemoveUserIds")]
+        [Newtonsoft.Json.JsonProperty("RemoveUserIds")]
         public string[] RemoveUserIds{ get; set; }
 
         /// <summary>
         /// <p>移除可以操作此命名空间的用户组ID列表</p>
         /// </summary>
-        [JsonProperty("RemoveGroupIds")]
+        [Newtonsoft.Json.JsonProperty("RemoveGroupIds")]
         public string[] RemoveGroupIds{ get; set; }
 
         /// <summary>
         /// <p>该命名空间下的服务对哪些命名空间下可见，<br>1、为空或者不填写，表示仅当前命名空间可见<br>2、列表内容仅一个元素，且为字符 *，表示所有命名空间可见（包括新增）<br>3、列表内容为部份命名空间名称，则只对这些命名空间下可见</p>
         /// </summary>
-        [JsonProperty("ServiceExportTo")]
+        [Newtonsoft.Json.JsonProperty("ServiceExportTo")]
         public string[] ServiceExportTo{ get; set; }
 
         /// <summary>
         /// <p>是否开启同步到全局注册中心</p>
         /// </summary>
-        [JsonProperty("SyncToGlobalRegistry")]
+        [Newtonsoft.Json.JsonProperty("SyncToGlobalRegistry")]
         public bool? SyncToGlobalRegistry{ get; set; }
 
 

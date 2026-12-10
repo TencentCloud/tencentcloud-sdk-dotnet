@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTriggerRequest : AbstractModel
+    public class DeleteTriggerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 函数的名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 要删除的触发器名称
         /// </summary>
-        [JsonProperty("TriggerName")]
+        [Newtonsoft.Json.JsonProperty("TriggerName")]
         public string TriggerName{ get; set; }
 
         /// <summary>
         /// 要删除的触发器类型，目前只支持  timer、ckafka 、apigw 、cls 、cos 、cmq 、http 类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 函数所属命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 如果删除的触发器类型为 COS 触发器，该字段为必填值，存放 JSON 格式的数据 {"event":"cos:ObjectCreated:*"}，数据内容和 SetTrigger 接口中该字段的格式相同；如果删除的触发器类型为定时触发器或 CMQ 触发器，可以不指定该字段
         /// </summary>
-        [JsonProperty("TriggerDesc")]
+        [Newtonsoft.Json.JsonProperty("TriggerDesc")]
         public string TriggerDesc{ get; set; }
 
         /// <summary>
         /// 要删除的触发器实际所指向的版本或别名，默认值为 $LATEST
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
 

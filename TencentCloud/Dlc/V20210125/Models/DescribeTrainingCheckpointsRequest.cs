@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrainingCheckpointsRequest : AbstractModel
+    public class DescribeTrainingCheckpointsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>训练作业实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>当前浏览的子路径</p>
         /// </summary>
-        [JsonProperty("SubPath")]
+        [Newtonsoft.Json.JsonProperty("SubPath")]
         public string SubPath{ get; set; }
 
 

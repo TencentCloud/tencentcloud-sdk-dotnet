@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLogInfo : AbstractModel
+    public class AuditLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 操作人uin
         /// </summary>
-        [JsonProperty("OperatorUin")]
+        [Newtonsoft.Json.JsonProperty("OperatorUin")]
         public string OperatorUin{ get; set; }
 
         /// <summary>
         /// 日志内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

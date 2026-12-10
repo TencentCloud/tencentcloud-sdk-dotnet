@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadAudioInfo : AbstractModel
+    public class UploadAudioInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件别名（可重复）
         /// </summary>
-        [JsonProperty("CustomFileName")]
+        [Newtonsoft.Json.JsonProperty("CustomFileName")]
         public string CustomFileName{ get; set; }
 
         /// <summary>
         /// 音频文件链接。(支持mp3和wav格式，文件不超过5MB)
         /// </summary>
-        [JsonProperty("AudioUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioUrl")]
         public string AudioUrl{ get; set; }
 
 

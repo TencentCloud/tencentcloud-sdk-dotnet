@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpaceDataTotalStatsRes : AbstractModel
+    public class SpaceDataTotalStatsRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总楼栋数量
         /// </summary>
-        [JsonProperty("BuildingCount")]
+        [Newtonsoft.Json.JsonProperty("BuildingCount")]
         public ulong? BuildingCount{ get; set; }
 
         /// <summary>
         /// 总建筑面积
         /// </summary>
-        [JsonProperty("BuildingArea")]
+        [Newtonsoft.Json.JsonProperty("BuildingArea")]
         public float? BuildingArea{ get; set; }
 
 

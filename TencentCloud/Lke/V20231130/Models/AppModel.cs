@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppModel : AbstractModel
+    public class AppModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模型描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 上下文指代轮次
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContextLimit")]
+        [Newtonsoft.Json.JsonProperty("ContextLimit")]
         public ulong? ContextLimit{ get; set; }
 
         /// <summary>
         /// 模型别名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// token余量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TokenBalance")]
+        [Newtonsoft.Json.JsonProperty("TokenBalance")]
         public float? TokenBalance{ get; set; }
 
         /// <summary>
         /// 是否使用上下文指代轮次
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsUseContext")]
+        [Newtonsoft.Json.JsonProperty("IsUseContext")]
         public bool? IsUseContext{ get; set; }
 
         /// <summary>
         /// 上下文记忆轮数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HistoryLimit")]
+        [Newtonsoft.Json.JsonProperty("HistoryLimit")]
         public ulong? HistoryLimit{ get; set; }
 
         /// <summary>
         /// 使用类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsageType")]
+        [Newtonsoft.Json.JsonProperty("UsageType")]
         public string UsageType{ get; set; }
 
         /// <summary>
         /// 模型温度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Temperature")]
+        [Newtonsoft.Json.JsonProperty("Temperature")]
         public string Temperature{ get; set; }
 
         /// <summary>
         /// 模型TopP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopP")]
+        [Newtonsoft.Json.JsonProperty("TopP")]
         public string TopP{ get; set; }
 
         /// <summary>
         /// 模型资源状态 1：资源可用；2：资源已用尽
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public ulong? ResourceStatus{ get; set; }
 
         /// <summary>
         /// 模型参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelParams")]
+        [Newtonsoft.Json.JsonProperty("ModelParams")]
         public ModelParams ModelParams{ get; set; }
 
 

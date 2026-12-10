@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAutoScaleRecordsRequest : AbstractModel
+    public class DescribeAutoScaleRecordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -36,31 +34,31 @@ namespace TencentCloud.Emr.V20190103.Models
         /// ActionStatus：0:INITED,1:SUCCESS, 2:FAILED,3:LIMITED_SUCCESSED,4:IN_PROCESS,5:IN_RETRY
         /// ScaleAction：1:扩容  2:缩容
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public KeyValue[] Filters{ get; set; }
 
         /// <summary>
         /// 分页参数。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页参数。最大支持100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 表示是自动(0)还是托管伸缩(1)
         /// </summary>
-        [JsonProperty("RecordSource")]
+        [Newtonsoft.Json.JsonProperty("RecordSource")]
         public long? RecordSource{ get; set; }
 
         /// <summary>
         /// 是否升序，1:升序，0:降序
         /// </summary>
-        [JsonProperty("Asc")]
+        [Newtonsoft.Json.JsonProperty("Asc")]
         public long? Asc{ get; set; }
 
 

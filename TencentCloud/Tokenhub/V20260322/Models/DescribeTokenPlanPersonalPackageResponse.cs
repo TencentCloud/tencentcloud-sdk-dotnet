@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTokenPlanPersonalPackageResponse : AbstractModel
+    public class DescribeTokenPlanPersonalPackageResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品类型。</p>
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
         /// <summary>
         /// <p>套餐状态。取值：active（生效中）、processing（处理中）、failed（创建失败）、isolated（隔离/欠费）、destroyed（已销毁）、used_up（额度用尽）、stopped（已停止）、unpurchased（未购买）。</p>
         /// </summary>
-        [JsonProperty("PackageStatus")]
+        [Newtonsoft.Json.JsonProperty("PackageStatus")]
         public string PackageStatus{ get; set; }
 
         /// <summary>
         /// <p>计费资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>总额度。</p>
         /// </summary>
-        [JsonProperty("TotalCredits")]
+        [Newtonsoft.Json.JsonProperty("TotalCredits")]
         public string TotalCredits{ get; set; }
 
         /// <summary>
         /// <p>已使用额度。</p>
         /// </summary>
-        [JsonProperty("TotalUsed")]
+        [Newtonsoft.Json.JsonProperty("TotalUsed")]
         public string TotalUsed{ get; set; }
 
         /// <summary>
         /// <p>单周期额度。</p>
         /// </summary>
-        [JsonProperty("CycleCredits")]
+        [Newtonsoft.Json.JsonProperty("CycleCredits")]
         public string CycleCredits{ get; set; }
 
         /// <summary>
         /// <p>总周期数。</p>
         /// </summary>
-        [JsonProperty("TotalCycles")]
+        [Newtonsoft.Json.JsonProperty("TotalCycles")]
         public long? TotalCycles{ get; set; }
 
         /// <summary>
         /// <p>当前周期序号。</p>
         /// </summary>
-        [JsonProperty("CurrentCycle")]
+        [Newtonsoft.Json.JsonProperty("CurrentCycle")]
         public long? CurrentCycle{ get; set; }
 
         /// <summary>
         /// <p>剩余周期数。</p>
         /// </summary>
-        [JsonProperty("RemainCycles")]
+        [Newtonsoft.Json.JsonProperty("RemainCycles")]
         public long? RemainCycles{ get; set; }
 
         /// <summary>
         /// <p>套餐生效时间，ISO 8601 格式。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>套餐过期时间，ISO 8601 格式。</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>当前周期到期日，ISO 8601 格式。</p>
         /// </summary>
-        [JsonProperty("PeriodEndDate")]
+        [Newtonsoft.Json.JsonProperty("PeriodEndDate")]
         public string PeriodEndDate{ get; set; }
 
         /// <summary>
         /// <p>自动续费标识。取值：0（未开启）、1（已开启）。</p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>输出token数</p><p>单位：tokens</p>
         /// </summary>
-        [JsonProperty("OutputToken")]
+        [Newtonsoft.Json.JsonProperty("OutputToken")]
         public long? OutputToken{ get; set; }
 
         /// <summary>
         /// <p>输入token数</p><p>单位：token</p>
         /// </summary>
-        [JsonProperty("InputToken")]
+        [Newtonsoft.Json.JsonProperty("InputToken")]
         public long? InputToken{ get; set; }
 
         /// <summary>
         /// <p>缓存命中token数</p><p>单位：token</p>
         /// </summary>
-        [JsonProperty("CacheToken")]
+        [Newtonsoft.Json.JsonProperty("CacheToken")]
         public long? CacheToken{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

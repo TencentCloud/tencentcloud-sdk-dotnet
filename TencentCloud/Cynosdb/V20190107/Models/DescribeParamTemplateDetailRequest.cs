@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeParamTemplateDetailRequest : AbstractModel
+    public class DescribeParamTemplateDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数模板ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
 

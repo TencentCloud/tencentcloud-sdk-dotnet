@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExpertModeConfiguration : AbstractModel
+    public class ExpertModeConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Job graph
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobGraph")]
+        [Newtonsoft.Json.JsonProperty("JobGraph")]
         public JobGraph JobGraph{ get; set; }
 
         /// <summary>
         /// Node configuration
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeConfig")]
+        [Newtonsoft.Json.JsonProperty("NodeConfig")]
         public NodeConfig[] NodeConfig{ get; set; }
 
         /// <summary>
         /// Slot sharing groups
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SlotSharingGroups")]
+        [Newtonsoft.Json.JsonProperty("SlotSharingGroups")]
         public SlotSharingGroup[] SlotSharingGroups{ get; set; }
 
 

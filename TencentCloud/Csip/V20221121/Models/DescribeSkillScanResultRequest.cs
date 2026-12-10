@@ -17,34 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSkillScanResultRequest : AbstractModel
+    public class DescribeSkillScanResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// ZIP 文件的 SHA256 Hash
-        /// 参数格式：sha256:<64位hex>
+        /// <p>ZIP 文件的 SHA256 Hash<br>参数格式：sha256:&lt;64位hex&gt;</p>
         /// </summary>
-        [JsonProperty("ContentHash")]
+        [Newtonsoft.Json.JsonProperty("ContentHash")]
         public string ContentHash{ get; set; }
 
         /// <summary>
-        /// 指定引擎版本号
-        /// 取值参考：由 CreateSkillScan 接口返回
+        /// <p>指定引擎版本号<br>取值参考：由 CreateSkillScan 接口返回</p>
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public long? EngineVersion{ get; set; }
 
         /// <summary>
-        /// 报告签名地址有效期
-        /// 单位：小时
-        /// 默认值：8760（1年）
-        /// 补充说明：对返回的 ReportURL 生效
+        /// <p>报告签名地址有效期<br>单位：小时<br>默认值：8760（1年）<br>补充说明：对返回的 ReportURL 生效</p>
         /// </summary>
-        [JsonProperty("ReportURLExpireHours")]
+        [Newtonsoft.Json.JsonProperty("ReportURLExpireHours")]
         public long? ReportURLExpireHours{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePostCLSFlowRequest : AbstractModel
+    public class CreatePostCLSFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 投递的CLS所在区域，默认为ap-shanghai
         /// </summary>
-        [JsonProperty("CLSRegion")]
+        [Newtonsoft.Json.JsonProperty("CLSRegion")]
         public string CLSRegion{ get; set; }
 
         /// <summary>
         /// 投递的CLS所在日志集合名称，默认为 waf_post_logset
         /// </summary>
-        [JsonProperty("LogsetName")]
+        [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
         /// <summary>
         /// 1-访问日志，2-攻击日志，默认为访问日志。
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public long? LogType{ get; set; }
 
         /// <summary>
         /// 投递的CLS所在日志主题的名称，默认为 waf_post_logtopic
         /// </summary>
-        [JsonProperty("LogTopicName")]
+        [Newtonsoft.Json.JsonProperty("LogTopicName")]
         public string LogTopicName{ get; set; }
 
 

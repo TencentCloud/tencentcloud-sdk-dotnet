@@ -17,164 +17,162 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Setats : AbstractModel
+    public class Setats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>setats serialId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SetatsSerialId")]
+        [Newtonsoft.Json.JsonProperty("SetatsSerialId")]
         public string SetatsSerialId{ get; set; }
 
         /// <summary>
         /// <p>1  // 停止<br>2  // 运行中<br>3  // 初始化中<br>4  // 扩容中<br>5  // Warehoouse未配置<br>6  // Warehoouse配置中<br>7  // 重启中<br>-2 // 已删除(集群被销毁时更新为此状态)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>setats warehouse</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Warehouse")]
+        [Newtonsoft.Json.JsonProperty("Warehouse")]
         public Warehouse Warehouse{ get; set; }
 
         /// <summary>
         /// <p>setats master 机器规格</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MasterInfo")]
+        [Newtonsoft.Json.JsonProperty("MasterInfo")]
         public SetatsCvmInfo MasterInfo{ get; set; }
 
         /// <summary>
         /// <p>setats worker规格</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkerInfo")]
+        [Newtonsoft.Json.JsonProperty("WorkerInfo")]
         public SetatsCvmInfo WorkerInfo{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>自动续费</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>过期时间 秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecondsUntilExpiry")]
+        [Newtonsoft.Json.JsonProperty("SecondsUntilExpiry")]
         public string SecondsUntilExpiry{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>manager url</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ManagerUrl")]
+        [Newtonsoft.Json.JsonProperty("ManagerUrl")]
         public string ManagerUrl{ get; set; }
 
         /// <summary>
         /// <p>隔离时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsolatedTime")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTime")]
         public string IsolatedTime{ get; set; }
 
         /// <summary>
         /// <p>Setats集群自己的id</p>
         /// </summary>
-        [JsonProperty("OwnerClusterGroupSerialId")]
+        [Newtonsoft.Json.JsonProperty("OwnerClusterGroupSerialId")]
         public string OwnerClusterGroupSerialId{ get; set; }
 
         /// <summary>
         /// <p>setats 集群类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// <p>Setats UI url</p>
         /// </summary>
-        [JsonProperty("SetatsUiUrl")]
+        [Newtonsoft.Json.JsonProperty("SetatsUiUrl")]
         public string SetatsUiUrl{ get; set; }
 
         /// <summary>
         /// <p>setats镜像版本</p>
         /// </summary>
-        [JsonProperty("ImageVersion")]
+        [Newtonsoft.Json.JsonProperty("ImageVersion")]
         public string ImageVersion{ get; set; }
 
         /// <summary>
         /// <p>类型：0 公网，1 内网</p><p>枚举值：</p><ul><li>0： 公网</li><li>1： 内网</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("WebUIType")]
+        [Newtonsoft.Json.JsonProperty("WebUIType")]
         public long? WebUIType{ get; set; }
 
         /// <summary>
         /// <p>Setats集群名字</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Setats集群描述</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>集群隔离时间，0为7天，1为15天</p>
         /// </summary>
-        [JsonProperty("IsolationPolicyVersion")]
+        [Newtonsoft.Json.JsonProperty("IsolationPolicyVersion")]
         public long? IsolationPolicyVersion{ get; set; }
 
         /// <summary>
         /// <p>安全组信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// <p>网络信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CCNs")]
+        [Newtonsoft.Json.JsonProperty("CCNs")]
         public CCN[] CCNs{ get; set; }
 
         /// <summary>
         /// <p>挂靠的宿主集群</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterGroupSerialId")]
+        [Newtonsoft.Json.JsonProperty("ClusterGroupSerialId")]
         public string ClusterGroupSerialId{ get; set; }
 
 

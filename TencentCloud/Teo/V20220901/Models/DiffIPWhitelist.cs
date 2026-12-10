@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiffIPWhitelist : AbstractModel
+    public class DiffIPWhitelist : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最新IP白名单列表。
         /// </summary>
-        [JsonProperty("LatestIPWhitelist")]
+        [Newtonsoft.Json.JsonProperty("LatestIPWhitelist")]
         public IPWhitelist LatestIPWhitelist{ get; set; }
 
         /// <summary>
         /// 最新IP白名单列表相比于当前IP白名单列表，新增部分。
         /// </summary>
-        [JsonProperty("AddedIPWhitelist")]
+        [Newtonsoft.Json.JsonProperty("AddedIPWhitelist")]
         public IPWhitelist AddedIPWhitelist{ get; set; }
 
         /// <summary>
         /// 最新IP白名单列表相比于当前IP白名单列表，删减部分。
         /// </summary>
-        [JsonProperty("RemovedIPWhitelist")]
+        [Newtonsoft.Json.JsonProperty("RemovedIPWhitelist")]
         public IPWhitelist RemovedIPWhitelist{ get; set; }
 
         /// <summary>
         /// 最新IP白名单列表相比于当前IP白名单列表，不变部分。
         /// </summary>
-        [JsonProperty("NoChangeIPWhitelist")]
+        [Newtonsoft.Json.JsonProperty("NoChangeIPWhitelist")]
         public IPWhitelist NoChangeIPWhitelist{ get; set; }
 
 

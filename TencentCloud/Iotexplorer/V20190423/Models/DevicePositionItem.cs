@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DevicePositionItem : AbstractModel
+    public class DevicePositionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 位置信息时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 设备经度信息
         /// </summary>
-        [JsonProperty("Longitude")]
+        [Newtonsoft.Json.JsonProperty("Longitude")]
         public float? Longitude{ get; set; }
 
         /// <summary>
         /// 设备纬度信息
         /// </summary>
-        [JsonProperty("Latitude")]
+        [Newtonsoft.Json.JsonProperty("Latitude")]
         public float? Latitude{ get; set; }
 
 

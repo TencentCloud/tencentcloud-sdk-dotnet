@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatFwInstance : AbstractModel
+    public class NatFwInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// nat实例id
         /// </summary>
-        [JsonProperty("NatinsId")]
+        [Newtonsoft.Json.JsonProperty("NatinsId")]
         public string NatinsId{ get; set; }
 
         /// <summary>
         /// nat实例名称
         /// </summary>
-        [JsonProperty("NatinsName")]
+        [Newtonsoft.Json.JsonProperty("NatinsName")]
         public string NatinsName{ get; set; }
 
         /// <summary>
         /// 实例所在地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 0:新增模式，1:接入模式
         /// </summary>
-        [JsonProperty("FwMode")]
+        [Newtonsoft.Json.JsonProperty("FwMode")]
         public long? FwMode{ get; set; }
 
         /// <summary>
         /// 0:正常状态， 1: 正在创建
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// nat公网ip
         /// </summary>
-        [JsonProperty("NatIp")]
+        [Newtonsoft.Json.JsonProperty("NatIp")]
         public string NatIp{ get; set; }
 
 

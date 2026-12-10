@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlPresetRequest : AbstractModel
+    public class ControlPresetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Iotvideoindustry.V20201201.Models
         /// Del-删除指定的预置位
         /// Call-调用指定的预置位
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 预置位编码 范围1-8
         /// </summary>
-        [JsonProperty("PresetId")]
+        [Newtonsoft.Json.JsonProperty("PresetId")]
         public long? PresetId{ get; set; }
 
         /// <summary>
         /// 设备Id
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
 

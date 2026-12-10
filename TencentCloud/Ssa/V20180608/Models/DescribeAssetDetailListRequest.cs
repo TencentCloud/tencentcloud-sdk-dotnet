@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetDetailListRequest : AbstractModel
+    public class DescribeAssetDetailListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询条件，可支持的查询字段：AssetUniqid,AssetName,AssetIpAll,AssetVpcid,Tag
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public AssetQueryFilter[] Filter{ get; set; }
 
         /// <summary>
         /// 排序条件，可支持的排序字段：
         /// AssetCspmRiskNum,AssetVulNum,AssetEventNum,SsaAssetDiscoverTime
         /// </summary>
-        [JsonProperty("Sorter")]
+        [Newtonsoft.Json.JsonProperty("Sorter")]
         public QuerySort[] Sorter{ get; set; }
 
         /// <summary>
         /// 风险标签
         /// </summary>
-        [JsonProperty("RiskTags")]
+        [Newtonsoft.Json.JsonProperty("RiskTags")]
         public string[] RiskTags{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// 页
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public ulong? PageIndex{ get; set; }
 
         /// <summary>
         /// 页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

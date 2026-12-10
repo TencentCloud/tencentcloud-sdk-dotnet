@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRisk : AbstractModel
+    public class ImageRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高危行为
         /// </summary>
-        [JsonProperty("Behavior")]
+        [Newtonsoft.Json.JsonProperty("Behavior")]
         public ulong? Behavior{ get; set; }
 
         /// <summary>
         /// 种类
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 解决方案
         /// </summary>
-        [JsonProperty("InstructionContent")]
+        [Newtonsoft.Json.JsonProperty("InstructionContent")]
         public string InstructionContent{ get; set; }
 
 

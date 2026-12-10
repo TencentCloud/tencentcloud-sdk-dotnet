@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Iotvideo.V20201215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataForward : AbstractModel
+    public class DataForward : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID。
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 转发地址。
         /// </summary>
-        [JsonProperty("ForwardAddr")]
+        [Newtonsoft.Json.JsonProperty("ForwardAddr")]
         public string ForwardAddr{ get; set; }
 
         /// <summary>
         /// 转发状态。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// 1-数据信息转发 2-设备上下线状态转发 3-数据信息转发&设备上下线状态转发
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataChose")]
+        [Newtonsoft.Json.JsonProperty("DataChose")]
         public long? DataChose{ get; set; }
 
 

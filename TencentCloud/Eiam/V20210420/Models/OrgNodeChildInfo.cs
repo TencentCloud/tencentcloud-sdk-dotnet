@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrgNodeChildInfo : AbstractModel
+    public class OrgNodeChildInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机构节点展示名称，长度限制：64个字符。 默认与机构名相同。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 机构节点最后修改时间，符合 ISO8601 标准。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastModifiedDate")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedDate")]
         public string LastModifiedDate{ get; set; }
 
         /// <summary>
         /// 用户自定义可选填的机构节点对外ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomizedOrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("CustomizedOrgNodeId")]
         public string CustomizedOrgNodeId{ get; set; }
 
         /// <summary>
         /// 当前机构节点的父节点ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentOrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("ParentOrgNodeId")]
         public string ParentOrgNodeId{ get; set; }
 
         /// <summary>
         /// 机构节点ID，是机构节点的全局唯一标识。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeId")]
         public string OrgNodeId{ get; set; }
 
         /// <summary>
         /// 数据来源。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataSource")]
+        [Newtonsoft.Json.JsonProperty("DataSource")]
         public string DataSource{ get; set; }
 
         /// <summary>
         /// 机构节点创建时间，符合 ISO8601 标准。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedDate")]
+        [Newtonsoft.Json.JsonProperty("CreatedDate")]
         public string CreatedDate{ get; set; }
 
         /// <summary>
         /// 机构节点描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

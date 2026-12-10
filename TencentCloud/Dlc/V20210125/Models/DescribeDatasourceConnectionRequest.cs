@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDatasourceConnectionRequest : AbstractModel
+    public class DescribeDatasourceConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接ID列表，指定要查询的连接ID
         /// </summary>
-        [JsonProperty("DatasourceConnectionIds")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionIds")]
         public string[] DatasourceConnectionIds{ get; set; }
 
         /// <summary>
         /// 过滤条件，当前支持的过滤键为：DatasourceConnectionName（数据源连接名）。
         /// DatasourceConnectionType   （数据源连接连接类型）
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认20，最大值100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 排序字段，支持如下字段类型，create-time（默认，创建时间）、update-time（更新时间）
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public string SortBy{ get; set; }
 
         /// <summary>
         /// 排序方式，desc表示正序，asc表示反序， 默认为desc
         /// </summary>
-        [JsonProperty("Sorting")]
+        [Newtonsoft.Json.JsonProperty("Sorting")]
         public string Sorting{ get; set; }
 
         /// <summary>
         /// 筛选字段：起始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 筛选字段：截止时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 连接名称列表，指定要查询的连接名称
         /// </summary>
-        [JsonProperty("DatasourceConnectionNames")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionNames")]
         public string[] DatasourceConnectionNames{ get; set; }
 
         /// <summary>
         /// 连接类型，支持Mysql/HiveCos/Kafka/DataLakeCatalog
         /// </summary>
-        [JsonProperty("DatasourceConnectionTypes")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionTypes")]
         public string[] DatasourceConnectionTypes{ get; set; }
 
         /// <summary>
         /// 返回指定hive版本的数据源，该参数指定后，会过滤掉该参数指定版本以外的hive数据源，非hive数据源正常返回
         /// </summary>
-        [JsonProperty("HiveVersion")]
+        [Newtonsoft.Json.JsonProperty("HiveVersion")]
         public string[] HiveVersion{ get; set; }
 
 

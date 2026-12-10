@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Bizlive.V20190313.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPlayInfoListRequest : AbstractModel
+    public class DescribeStreamPlayInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结束时间，北京时间，格式：2019-04-28 10:36:00
         /// 结束时间 和 开始时间  必须在同一天内。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 播放域名。
         /// </summary>
-        [JsonProperty("PlayDomain")]
+        [Newtonsoft.Json.JsonProperty("PlayDomain")]
         public string PlayDomain{ get; set; }
 
         /// <summary>
         /// 开始时间，北京时间，格式：2019-04-28 10:36:00
         /// 当前时间 和 开始时间 间隔不超过30天。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 流名称，精确匹配。
         /// 若不填，则为查询总体播放数据。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
 

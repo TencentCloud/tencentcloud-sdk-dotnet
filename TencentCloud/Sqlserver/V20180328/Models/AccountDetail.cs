@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountDetail : AbstractModel
+    public class AccountDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账户名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 账户备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 账户创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 账户状态，1-创建中，2-正常，3-修改中，4-密码重置中，-1-删除中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 账户更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 密码更新时间
         /// </summary>
-        [JsonProperty("PassTime")]
+        [Newtonsoft.Json.JsonProperty("PassTime")]
         public string PassTime{ get; set; }
 
         /// <summary>
         /// 账户内部状态，正常为enable
         /// </summary>
-        [JsonProperty("InternalStatus")]
+        [Newtonsoft.Json.JsonProperty("InternalStatus")]
         public string InternalStatus{ get; set; }
 
         /// <summary>
         /// 该账户对相关db的读写权限信息
         /// </summary>
-        [JsonProperty("Dbs")]
+        [Newtonsoft.Json.JsonProperty("Dbs")]
         public DBPrivilege[] Dbs{ get; set; }
 
         /// <summary>
         /// 是否为管理员账户
         /// </summary>
-        [JsonProperty("IsAdmin")]
+        [Newtonsoft.Json.JsonProperty("IsAdmin")]
         public bool? IsAdmin{ get; set; }
 
         /// <summary>
         /// 是否为cam托管账户
         /// </summary>
-        [JsonProperty("IsCam")]
+        [Newtonsoft.Json.JsonProperty("IsCam")]
         public bool? IsCam{ get; set; }
 
         /// <summary>
         /// win-windows鉴权,sql-sqlserver鉴权
         /// </summary>
-        [JsonProperty("Authentication")]
+        [Newtonsoft.Json.JsonProperty("Authentication")]
         public string Authentication{ get; set; }
 
         /// <summary>
         /// win-windows鉴权账户需要host
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 账号类型。L0-超级权限(基础版独有),L1-高级权限,L2-特殊权限,L3-普通权限
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public string AccountType{ get; set; }
 
 

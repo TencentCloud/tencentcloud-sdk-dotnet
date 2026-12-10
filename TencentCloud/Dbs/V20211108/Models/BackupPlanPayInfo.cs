@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupPlanPayInfo : AbstractModel
+    public class BackupPlanPayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例规格。
         /// </summary>
-        [JsonProperty("InstanceClass")]
+        [Newtonsoft.Json.JsonProperty("InstanceClass")]
         public string InstanceClass{ get; set; }
 
         /// <summary>
@@ -35,55 +33,55 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// - postPay：后付费
         /// - prePay：预付费
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public string PayType{ get; set; }
 
         /// <summary>
         /// 免费额度，单位：字节。取值为 -1 表示不限量。
         /// </summary>
-        [JsonProperty("FreeSpace")]
+        [Newtonsoft.Json.JsonProperty("FreeSpace")]
         public long? FreeSpace{ get; set; }
 
         /// <summary>
         /// 本月计费空间，单位：字节。
         /// </summary>
-        [JsonProperty("TotalChargeSpace")]
+        [Newtonsoft.Json.JsonProperty("TotalChargeSpace")]
         public long? TotalChargeSpace{ get; set; }
 
         /// <summary>
         /// 全量计费空间，单位：字节。
         /// </summary>
-        [JsonProperty("FullChargeSpace")]
+        [Newtonsoft.Json.JsonProperty("FullChargeSpace")]
         public long? FullChargeSpace{ get; set; }
 
         /// <summary>
         /// 增量计费空间，单位：字节。
         /// </summary>
-        [JsonProperty("IncrementChargeSpace")]
+        [Newtonsoft.Json.JsonProperty("IncrementChargeSpace")]
         public long? IncrementChargeSpace{ get; set; }
 
         /// <summary>
         /// 本月全量备份集大小，单位：字节。
         /// </summary>
-        [JsonProperty("FullBackupSetSize")]
+        [Newtonsoft.Json.JsonProperty("FullBackupSetSize")]
         public long? FullBackupSetSize{ get; set; }
 
         /// <summary>
         /// 本月增量备份集大小，单位：字节。
         /// </summary>
-        [JsonProperty("IncrementBackupSetSize")]
+        [Newtonsoft.Json.JsonProperty("IncrementBackupSetSize")]
         public long? IncrementBackupSetSize{ get; set; }
 
         /// <summary>
         /// 创建时间。格式为 YYYY-MM-DD HH:mm:ss，如 2024-01-01 00:00:00。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 统计周期，格式为“开始时间 - 结束时间”。
         /// </summary>
-        [JsonProperty("TimeRange")]
+        [Newtonsoft.Json.JsonProperty("TimeRange")]
         public string TimeRange{ get; set; }
 
 

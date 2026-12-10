@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServerRelatedDirInfoResponse : AbstractModel
+    public class DescribeServerRelatedDirInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务器名称
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 服务器IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 防护目录数量
         /// </summary>
-        [JsonProperty("ProtectDirNum")]
+        [Newtonsoft.Json.JsonProperty("ProtectDirNum")]
         public ulong? ProtectDirNum{ get; set; }
 
         /// <summary>
         /// 防护文件数量
         /// </summary>
-        [JsonProperty("ProtectFileNum")]
+        [Newtonsoft.Json.JsonProperty("ProtectFileNum")]
         public ulong? ProtectFileNum{ get; set; }
 
         /// <summary>
         /// 防篡改数量
         /// </summary>
-        [JsonProperty("ProtectTamperNum")]
+        [Newtonsoft.Json.JsonProperty("ProtectTamperNum")]
         public ulong? ProtectTamperNum{ get; set; }
 
         /// <summary>
         /// 防护软链数量
         /// </summary>
-        [JsonProperty("ProtectLinkNum")]
+        [Newtonsoft.Json.JsonProperty("ProtectLinkNum")]
         public ulong? ProtectLinkNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

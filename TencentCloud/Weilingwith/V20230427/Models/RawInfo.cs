@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RawInfo : AbstractModel
+    public class RawInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加密向量（如果视频网关选择流为非加密传输这个参数可忽略）
         /// </summary>
-        [JsonProperty("SM4Vector")]
+        [Newtonsoft.Json.JsonProperty("SM4Vector")]
         public string SM4Vector{ get; set; }
 
         /// <summary>
         /// 专线ip (非专线接入可忽略)
         /// </summary>
-        [JsonProperty("NATIP")]
+        [Newtonsoft.Json.JsonProperty("NATIP")]
         public string NATIP{ get; set; }
 
         /// <summary>
         /// 客户端握手鉴权参数
         /// </summary>
-        [JsonProperty("StreamToken")]
+        [Newtonsoft.Json.JsonProperty("StreamToken")]
         public string StreamToken{ get; set; }
 
         /// <summary>
         /// 拉流端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 视频流加密key,目前为AES128加密KEY（如果视频网关选择流为非加密传输这个参数可忽略）
         /// </summary>
-        [JsonProperty("StreamEnKey")]
+        [Newtonsoft.Json.JsonProperty("StreamEnKey")]
         public string StreamEnKey{ get; set; }
 
         /// <summary>
         /// 拉流公网地址（非公网接入时，这个地址是内网地址）
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// 拉流内网地址
         /// </summary>
-        [JsonProperty("InnerIP")]
+        [Newtonsoft.Json.JsonProperty("InnerIP")]
         public string InnerIP{ get; set; }
 
 

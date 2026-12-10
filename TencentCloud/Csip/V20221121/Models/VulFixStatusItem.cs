@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixStatusItem : AbstractModel
+    public class VulFixStatusItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞ID（KB补丁修复任务时为空）
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public long? VulId{ get; set; }
 
         /// <summary>
         /// KB补丁ID（漏洞修复任务时为空）
         /// </summary>
-        [JsonProperty("KBId")]
+        [Newtonsoft.Json.JsonProperty("KBId")]
         public long? KBId{ get; set; }
 
         /// <summary>
         /// 漏洞名称或KB补丁名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
@@ -50,25 +48,25 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 2：部分失败
         /// 3：全部失败
         /// </summary>
-        [JsonProperty("FixStatus")]
+        [Newtonsoft.Json.JsonProperty("FixStatus")]
         public long? FixStatus{ get; set; }
 
         /// <summary>
         /// 该漏洞/KB补丁关联的主机总数
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// 该漏洞/KB补丁修复成功的主机数
         /// </summary>
-        [JsonProperty("SuccessHostCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessHostCount")]
         public long? SuccessHostCount{ get; set; }
 
         /// <summary>
         /// 该漏洞/KB补丁修复失败的主机数
         /// </summary>
-        [JsonProperty("FailHostCount")]
+        [Newtonsoft.Json.JsonProperty("FailHostCount")]
         public long? FailHostCount{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupBaseInfo : AbstractModel
+    public class GroupBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待创建群组名
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 群组主讲人ID
         /// </summary>
-        [JsonProperty("TeacherId")]
+        [Newtonsoft.Json.JsonProperty("TeacherId")]
         public string TeacherId{ get; set; }
 
 

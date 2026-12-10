@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainRuleSet : AbstractModel
+    public class DomainRuleSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发规则域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 该域名对应的转发规则列表。
         /// </summary>
-        [JsonProperty("RuleSet")]
+        [Newtonsoft.Json.JsonProperty("RuleSet")]
         public RuleInfo[] RuleSet{ get; set; }
 
         /// <summary>
         /// 该域名对应的服务器证书ID，值为default时，表示使用默认证书（监听器配置的证书）。
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// 该域名对应服务器证书名称。
         /// </summary>
-        [JsonProperty("CertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("CertificateAlias")]
         public string CertificateAlias{ get; set; }
 
         /// <summary>
         /// 该域名对应的客户端证书ID，值为default时，表示使用默认证书（监听器配置的证书）。
         /// </summary>
-        [JsonProperty("ClientCertificateId")]
+        [Newtonsoft.Json.JsonProperty("ClientCertificateId")]
         public string ClientCertificateId{ get; set; }
 
         /// <summary>
         /// 该域名对应客户端证书名称。
         /// </summary>
-        [JsonProperty("ClientCertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("ClientCertificateAlias")]
         public string ClientCertificateAlias{ get; set; }
 
         /// <summary>
         /// 该域名对应基础认证配置ID。
         /// </summary>
-        [JsonProperty("BasicAuthConfId")]
+        [Newtonsoft.Json.JsonProperty("BasicAuthConfId")]
         public string BasicAuthConfId{ get; set; }
 
         /// <summary>
@@ -71,19 +69,19 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 0，表示未开启；
         /// 1，表示已开启。
         /// </summary>
-        [JsonProperty("BasicAuth")]
+        [Newtonsoft.Json.JsonProperty("BasicAuth")]
         public long? BasicAuth{ get; set; }
 
         /// <summary>
         /// 该域名对应基础认证配置名称。
         /// </summary>
-        [JsonProperty("BasicAuthConfAlias")]
+        [Newtonsoft.Json.JsonProperty("BasicAuthConfAlias")]
         public string BasicAuthConfAlias{ get; set; }
 
         /// <summary>
         /// 该域名对应源站认证证书ID。
         /// </summary>
-        [JsonProperty("RealServerCertificateId")]
+        [Newtonsoft.Json.JsonProperty("RealServerCertificateId")]
         public string RealServerCertificateId{ get; set; }
 
         /// <summary>
@@ -91,19 +89,19 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 0，表示未开启；
         /// 1，表示已开启。
         /// </summary>
-        [JsonProperty("RealServerAuth")]
+        [Newtonsoft.Json.JsonProperty("RealServerAuth")]
         public long? RealServerAuth{ get; set; }
 
         /// <summary>
         /// 该域名对应源站认证证书名称。
         /// </summary>
-        [JsonProperty("RealServerCertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("RealServerCertificateAlias")]
         public string RealServerCertificateAlias{ get; set; }
 
         /// <summary>
         /// 该域名对应通道认证证书ID。
         /// </summary>
-        [JsonProperty("GaapCertificateId")]
+        [Newtonsoft.Json.JsonProperty("GaapCertificateId")]
         public string GaapCertificateId{ get; set; }
 
         /// <summary>
@@ -111,31 +109,31 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 0，表示未开启；
         /// 1，表示已开启。
         /// </summary>
-        [JsonProperty("GaapAuth")]
+        [Newtonsoft.Json.JsonProperty("GaapAuth")]
         public long? GaapAuth{ get; set; }
 
         /// <summary>
         /// 该域名对应通道认证证书名称。
         /// </summary>
-        [JsonProperty("GaapCertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("GaapCertificateAlias")]
         public string GaapCertificateAlias{ get; set; }
 
         /// <summary>
         /// 源站认证域名。
         /// </summary>
-        [JsonProperty("RealServerCertificateDomain")]
+        [Newtonsoft.Json.JsonProperty("RealServerCertificateDomain")]
         public string RealServerCertificateDomain{ get; set; }
 
         /// <summary>
         /// 多客户端证书时，返回多个证书的id和别名
         /// </summary>
-        [JsonProperty("PolyClientCertificateAliasInfo")]
+        [Newtonsoft.Json.JsonProperty("PolyClientCertificateAliasInfo")]
         public CertificateAliasInfo[] PolyClientCertificateAliasInfo{ get; set; }
 
         /// <summary>
         /// 多源站证书时，返回多个证书的id和别名
         /// </summary>
-        [JsonProperty("PolyRealServerCertificateAliasInfo")]
+        [Newtonsoft.Json.JsonProperty("PolyRealServerCertificateAliasInfo")]
         public CertificateAliasInfo[] PolyRealServerCertificateAliasInfo{ get; set; }
 
         /// <summary>
@@ -144,13 +142,13 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1表示变更中，
         /// 2表示删除中。
         /// </summary>
-        [JsonProperty("DomainStatus")]
+        [Newtonsoft.Json.JsonProperty("DomainStatus")]
         public ulong? DomainStatus{ get; set; }
 
         /// <summary>
         /// 封禁解封状态：BANNED表示已封禁，RECOVER表示已解封或未封禁，BANNING表示封禁中，RECOVERING表示解封中，BAN_FAILED表示封禁失败，RECOVER_FAILED表示解封失败。
         /// </summary>
-        [JsonProperty("BanStatus")]
+        [Newtonsoft.Json.JsonProperty("BanStatus")]
         public string BanStatus{ get; set; }
 
         /// <summary>
@@ -158,25 +156,25 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 0表示关闭；
         /// 1表示启用。
         /// </summary>
-        [JsonProperty("Http3Supported")]
+        [Newtonsoft.Json.JsonProperty("Http3Supported")]
         public long? Http3Supported{ get; set; }
 
         /// <summary>
         /// 是否为默认域名
         /// </summary>
-        [JsonProperty("IsDefaultServer")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultServer")]
         public bool? IsDefaultServer{ get; set; }
 
         /// <summary>
         /// TLS套件包
         /// </summary>
-        [JsonProperty("TLSCiphers")]
+        [Newtonsoft.Json.JsonProperty("TLSCiphers")]
         public string TLSCiphers{ get; set; }
 
         /// <summary>
         /// TLS版本
         /// </summary>
-        [JsonProperty("TLSSupportVersion")]
+        [Newtonsoft.Json.JsonProperty("TLSSupportVersion")]
         public string[] TLSSupportVersion{ get; set; }
 
 

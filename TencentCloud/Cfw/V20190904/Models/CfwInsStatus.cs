@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CfwInsStatus : AbstractModel
+    public class CfwInsStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>防火墙实例id</p>
         /// </summary>
-        [JsonProperty("CfwInsId")]
+        [Newtonsoft.Json.JsonProperty("CfwInsId")]
         public string CfwInsId{ get; set; }
 
         /// <summary>
         /// <p>防火墙类型，nat：nat防火墙；ew：vpc间防火墙</p>
         /// </summary>
-        [JsonProperty("FwType")]
+        [Newtonsoft.Json.JsonProperty("FwType")]
         public string FwType{ get; set; }
 
         /// <summary>
         /// <p>实例所属地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>实例运行状态，Running：正常运行；BypassAutoFix：bypass修复；Updating：升级中；Expand：扩容中；BypassManual：手动触发bypass中；BypassAuto：自动触发bypass中；BypassTcDrop：丢包触发bypass中</p><p>枚举值：</p><ul><li>Running： 正常运行</li><li>BypassAutoFix： 自动bypass已修复</li><li>Updating： 实例升级中</li><li>Expand： 实例扩容中</li><li>BypassManual： 手动触发bypass中</li><li>BypassAuto： 自动触发bypass中</li><li>BypassTcDrop： 丢包触发bypass中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>事件时间</p>
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public string EventTime{ get; set; }
 
         /// <summary>
         /// <p>恢复时间</p>
         /// </summary>
-        [JsonProperty("RecoverTime")]
+        [Newtonsoft.Json.JsonProperty("RecoverTime")]
         public string RecoverTime{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("CfwInsName")]
+        [Newtonsoft.Json.JsonProperty("CfwInsName")]
         public string CfwInsName{ get; set; }
 
         /// <summary>
         /// <p>Normal: 正常模式<br>OnlyRoute: 透明模式</p>
         /// </summary>
-        [JsonProperty("TrafficMode")]
+        [Newtonsoft.Json.JsonProperty("TrafficMode")]
         public string TrafficMode{ get; set; }
 
 

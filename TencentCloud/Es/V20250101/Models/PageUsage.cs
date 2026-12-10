@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PageUsage : AbstractModel
+    public class PageUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消耗总页数
         /// </summary>
-        [JsonProperty("TotalPages")]
+        [Newtonsoft.Json.JsonProperty("TotalPages")]
         public long? TotalPages{ get; set; }
 
 

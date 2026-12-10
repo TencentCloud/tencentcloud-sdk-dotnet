@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPolicyGroupRequest : AbstractModel
+    public class ModifyPolicyGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>固定值，为&quot;monitor&quot;</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>策略组id</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// <p>告警类型</p>
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// <p>策略组名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>是否复合告警</p><p>枚举值：</p><ul><li>1： 所有指标告警条件都达到才告警</li><li>0： 任意指标告警条件达到都告警</li></ul>
         /// </summary>
-        [JsonProperty("IsUnionRule")]
+        [Newtonsoft.Json.JsonProperty("IsUnionRule")]
         public long? IsUnionRule{ get; set; }
 
         /// <summary>
         /// <p>指标告警条件规则，不填表示删除已有的所有指标告警条件规则</p>
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public ModifyPolicyGroupCondition[] Conditions{ get; set; }
 
         /// <summary>
         /// <p>事件告警条件，不填表示删除已有的事件告警条件</p>
         /// </summary>
-        [JsonProperty("EventConditions")]
+        [Newtonsoft.Json.JsonProperty("EventConditions")]
         public ModifyPolicyGroupEventCondition[] EventConditions{ get; set; }
 
         /// <summary>
         /// <p>模板策略组id</p>
         /// </summary>
-        [JsonProperty("ConditionTempGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConditionTempGroupId")]
         public long? ConditionTempGroupId{ get; set; }
 
 

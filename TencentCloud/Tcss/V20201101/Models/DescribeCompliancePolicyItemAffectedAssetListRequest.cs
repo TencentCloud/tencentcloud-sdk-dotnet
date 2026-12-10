@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCompliancePolicyItemAffectedAssetListRequest : AbstractModel
+    public class DescribeCompliancePolicyItemAffectedAssetListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DescribeComplianceTaskPolicyItemSummaryList返回的CustomerPolicyItemId，表示检测项的ID。
         /// </summary>
-        [JsonProperty("CustomerPolicyItemId")]
+        [Newtonsoft.Json.JsonProperty("CustomerPolicyItemId")]
         public ulong? CustomerPolicyItemId{ get; set; }
 
         /// <summary>
         /// 起始偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 需要返回的数量，默认为10，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// Name - String
         /// Name 可取值：NodeName, CheckResult
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ComplianceFilters[] Filters{ get; set; }
 
 

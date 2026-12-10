@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRegistryExportJobInfo : AbstractModel
+    public class ImageRegistryExportJobInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>导出任务id</p>
         /// </summary>
-        [JsonProperty("JobID")]
+        [Newtonsoft.Json.JsonProperty("JobID")]
         public string JobID{ get; set; }
 
         /// <summary>
         /// <p>任务状态</p><p>枚举值：</p><ul><li>SUCCESS： 任务成功</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>任务所属账号appid</p>
         /// </summary>
-        [JsonProperty("OwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
         /// <p>导出类型</p>
         /// </summary>
-        [JsonProperty("ExportType")]
+        [Newtonsoft.Json.JsonProperty("ExportType")]
         public string ExportType{ get; set; }
 
         /// <summary>
         /// <p>任务名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>导出时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("ExportCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ExportCreateTime")]
         public string ExportCreateTime{ get; set; }
 
 

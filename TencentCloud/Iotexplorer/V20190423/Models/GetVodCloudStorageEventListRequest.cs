@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetVodCloudStorageEventListRequest : AbstractModel
+    public class GetVodCloudStorageEventListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品id</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>设备名</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>日期</p><p>参数格式：格式 yyyy-MM-dd</p>
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// <p>分页游标，首页为空。</p>
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// <p>分页大小</p><p>取值范围：[10, 100]</p><p>默认值：10</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// <p>通道id</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
         /// <summary>
         /// <p>用户id</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>时区</p>
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// <p>非加密 URL 签名有效期</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("ExpireSec")]
+        [Newtonsoft.Json.JsonProperty("ExpireSec")]
         public ulong? ExpireSec{ get; set; }
 
         /// <summary>
         /// <p>请求平台：0 Android，1 小程序，2 iOS，3 鸿蒙</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public ulong? Platform{ get; set; }
 
 

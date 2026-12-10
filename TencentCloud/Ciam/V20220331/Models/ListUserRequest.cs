@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListUserRequest : AbstractModel
+    public class ListUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户目录ID</p>
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
         /// <p>分页数据</p>
         /// </summary>
-        [JsonProperty("Pageable")]
+        [Newtonsoft.Json.JsonProperty("Pageable")]
         public Pageable Pageable{ get; set; }
 
         /// <summary>
         /// <p>Key可选值为condition、userGroup、userOrg、weComUserOrg<li> <strong>condition</strong> </li>    Values = 查询条件，用户ID，用户名称，手机或邮箱<li> <strong>userGroup</strong> </li>    Values = 用户组ID<li> <strong>userOrg</strong> </li>    Values = 用户所属机构ID<li> <strong>weComUserOrg</strong> </li>    Values = 用户所属企业微信机构ID</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>返回信息是否为原文</p>
         /// </summary>
-        [JsonProperty("Original")]
+        [Newtonsoft.Json.JsonProperty("Original")]
         public bool? Original{ get; set; }
 
 

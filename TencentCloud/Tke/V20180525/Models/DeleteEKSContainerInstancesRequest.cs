@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteEKSContainerInstancesRequest : AbstractModel
+    public class DeleteEKSContainerInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要删除的EksCi的Id。 最大数量不超过20
         /// </summary>
-        [JsonProperty("EksCiIds")]
+        [Newtonsoft.Json.JsonProperty("EksCiIds")]
         public string[] EksCiIds{ get; set; }
 
         /// <summary>
         /// 是否释放为EksCi自动创建的Eip
         /// </summary>
-        [JsonProperty("ReleaseAutoCreatedEip")]
+        [Newtonsoft.Json.JsonProperty("ReleaseAutoCreatedEip")]
         public bool? ReleaseAutoCreatedEip{ get; set; }
 
 

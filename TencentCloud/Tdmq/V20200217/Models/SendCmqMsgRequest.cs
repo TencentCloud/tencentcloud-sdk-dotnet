@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendCmqMsgRequest : AbstractModel
+    public class SendCmqMsgRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 队列名
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// 消息内容
         /// </summary>
-        [JsonProperty("MsgContent")]
+        [Newtonsoft.Json.JsonProperty("MsgContent")]
         public string MsgContent{ get; set; }
 
         /// <summary>
         /// 延迟时间。单位为秒，默认值为0秒，最大不能超过队列配置的消息最长未确认时间。
         /// </summary>
-        [JsonProperty("DelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("DelaySeconds")]
         public long? DelaySeconds{ get; set; }
 
 

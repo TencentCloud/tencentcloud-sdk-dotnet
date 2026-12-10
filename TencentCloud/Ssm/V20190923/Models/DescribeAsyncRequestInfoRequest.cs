@@ -17,18 +17,22 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAsyncRequestInfoRequest : AbstractModel
+    public class DescribeAsyncRequestInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 异步任务ID号
+        /// <p>异步任务ID号</p>
         /// </summary>
-        [JsonProperty("FlowID")]
+        [Newtonsoft.Json.JsonProperty("FlowID")]
         public long? FlowID{ get; set; }
+
+        /// <summary>
+        /// <p>异步任务所属凭据的腾讯云主账号 UIN。</p><p>参数格式：规范的十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，查询当前账号的任务；查询其他账号的任务时，需指定任务所属账号，并满足集团账号关系、管理角色及权限校验。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
+        public string OwnerUin{ get; set; }
 
 
         /// <summary>
@@ -37,6 +41,7 @@ namespace TencentCloud.Ssm.V20190923.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "FlowID", this.FlowID);
+            this.SetParamSimple(map, prefix + "OwnerUin", this.OwnerUin);
         }
     }
 }

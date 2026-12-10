@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateContentReviewTemplateRequest : AbstractModel
+    public class CreateContentReviewTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内容审核模板名称，长度限制：64 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 内容审核模板描述信息，长度限制：256 个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 鉴黄任务控制参数。
         /// </summary>
-        [JsonProperty("PornConfigure")]
+        [Newtonsoft.Json.JsonProperty("PornConfigure")]
         public PornConfigureInfo PornConfigure{ get; set; }
 
         /// <summary>
         /// 涉暴任务控制参数。
         /// </summary>
-        [JsonProperty("TerrorismConfigure")]
+        [Newtonsoft.Json.JsonProperty("TerrorismConfigure")]
         public TerrorismConfigureInfo TerrorismConfigure{ get; set; }
 
         /// <summary>
         /// 涉敏任务控制参数。
         /// </summary>
-        [JsonProperty("PoliticalConfigure")]
+        [Newtonsoft.Json.JsonProperty("PoliticalConfigure")]
         public PoliticalConfigureInfo PoliticalConfigure{ get; set; }
 
         /// <summary>
@@ -60,13 +58,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>涉毒违法。</li>
         /// 注意：此参数尚未支持。
         /// </summary>
-        [JsonProperty("ProhibitedConfigure")]
+        [Newtonsoft.Json.JsonProperty("ProhibitedConfigure")]
         public ProhibitedConfigureInfo ProhibitedConfigure{ get; set; }
 
         /// <summary>
         /// 用户自定义内容审核控制参数。
         /// </summary>
-        [JsonProperty("UserDefineConfigure")]
+        [Newtonsoft.Json.JsonProperty("UserDefineConfigure")]
         public UserDefineConfigureInfo UserDefineConfigure{ get; set; }
 
 

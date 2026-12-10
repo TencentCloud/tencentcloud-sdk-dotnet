@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteIndexRequest : AbstractModel
+    public class DeleteIndexRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ES集群ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>删除的索引类型。auto：自治索引；normal：普通索引</p>
         /// </summary>
-        [JsonProperty("IndexType")]
+        [Newtonsoft.Json.JsonProperty("IndexType")]
         public string IndexType{ get; set; }
 
         /// <summary>
         /// <p>删除的索引名</p>
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// <p>集群访问用户名</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>集群访问密码</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>后备索引名</p>
         /// </summary>
-        [JsonProperty("BackingIndexName")]
+        [Newtonsoft.Json.JsonProperty("BackingIndexName")]
         public string BackingIndexName{ get; set; }
 
         /// <summary>
         /// <p>索引生命阶段</p>
         /// </summary>
-        [JsonProperty("IndexPhrase")]
+        [Newtonsoft.Json.JsonProperty("IndexPhrase")]
         public string IndexPhrase{ get; set; }
 
         /// <summary>
         /// <p>索引列表</p>
         /// </summary>
-        [JsonProperty("IndexNames")]
+        [Newtonsoft.Json.JsonProperty("IndexNames")]
         public string[] IndexNames{ get; set; }
 
 

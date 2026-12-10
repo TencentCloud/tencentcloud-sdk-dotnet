@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmRuleDetail : AbstractModel
+    public class AlarmRuleDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 2 --所有重试完成触发 (默认)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public long? Trigger{ get; set; }
 
         /// <summary>
@@ -41,69 +39,69 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 2 – 所有重试完成触发
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataBackfillOrRerunTrigger")]
+        [Newtonsoft.Json.JsonProperty("DataBackfillOrRerunTrigger")]
         public long? DataBackfillOrRerunTrigger{ get; set; }
 
         /// <summary>
         /// 周期实例超时配置明细
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeOutExtInfo")]
+        [Newtonsoft.Json.JsonProperty("TimeOutExtInfo")]
         public TimeOutStrategyInfo[] TimeOutExtInfo{ get; set; }
 
         /// <summary>
         /// 重跑补录实例超时配置明细
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataBackfillOrRerunTimeOutExtInfo")]
+        [Newtonsoft.Json.JsonProperty("DataBackfillOrRerunTimeOutExtInfo")]
         public TimeOutStrategyInfo[] DataBackfillOrRerunTimeOutExtInfo{ get; set; }
 
         /// <summary>
         /// 项目波动告警配置明细
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectInstanceStatisticsAlarmInfoList")]
+        [Newtonsoft.Json.JsonProperty("ProjectInstanceStatisticsAlarmInfoList")]
         public ProjectInstanceStatisticsAlarmInfo[] ProjectInstanceStatisticsAlarmInfoList{ get; set; }
 
         /// <summary>
         /// 离线集成对账告警配置信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReconciliationExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ReconciliationExtInfo")]
         public ReconciliationStrategyInfo[] ReconciliationExtInfo{ get; set; }
 
         /// <summary>
         /// 监控对象的白名单配置
         /// </summary>
-        [JsonProperty("MonitorWhiteTasks")]
+        [Newtonsoft.Json.JsonProperty("MonitorWhiteTasks")]
         public MonitorWhiteTask[] MonitorWhiteTasks{ get; set; }
 
         /// <summary>
         /// 3.0 Workflow 完成时间（周期）告警策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowCompletionTimeCycleExtInfo")]
+        [Newtonsoft.Json.JsonProperty("WorkflowCompletionTimeCycleExtInfo")]
         public TimeOutStrategyInfo[] WorkflowCompletionTimeCycleExtInfo{ get; set; }
 
         /// <summary>
         /// 工作流执行触发告警条件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowExecutionTrigger")]
+        [Newtonsoft.Json.JsonProperty("WorkflowExecutionTrigger")]
         public long? WorkflowExecutionTrigger{ get; set; }
 
         /// <summary>
         /// 工作流执行失败告警条件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowExecutionFailureTrigger")]
+        [Newtonsoft.Json.JsonProperty("WorkflowExecutionFailureTrigger")]
         public long? WorkflowExecutionFailureTrigger{ get; set; }
 
         /// <summary>
         /// 工作流执行成功告警条件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowExecutionSuccessTrigger")]
+        [Newtonsoft.Json.JsonProperty("WorkflowExecutionSuccessTrigger")]
         public long? WorkflowExecutionSuccessTrigger{ get; set; }
 
 

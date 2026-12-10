@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayDarkWeb : AbstractModel
+    public class DisplayDarkWeb : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主键ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 命中关键字
         /// </summary>
-        [JsonProperty("MatchedKeywords")]
+        [Newtonsoft.Json.JsonProperty("MatchedKeywords")]
         public string MatchedKeywords{ get; set; }
 
         /// <summary>
         /// APP地址
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 公共字段
         /// </summary>
-        [JsonProperty("DisplayToolCommon")]
+        [Newtonsoft.Json.JsonProperty("DisplayToolCommon")]
         public DisplayToolCommon DisplayToolCommon{ get; set; }
 
         /// <summary>
         /// 状态：unrepaired:未修复，repaired:已修复，ignore:已忽略
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

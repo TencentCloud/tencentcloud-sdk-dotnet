@@ -17,215 +17,213 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetImageDetailResponse : AbstractModel
+    public class DescribeAssetImageDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像ID</p>
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// <p>镜像名称</p>
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// <p>镜像摘要</p>
         /// </summary>
-        [JsonProperty("ImageDigest")]
+        [Newtonsoft.Json.JsonProperty("ImageDigest")]
         public string ImageDigest{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>镜像大小</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// <p>关联主机个数(包含普通节点数和超级节点数)</p>
         /// </summary>
-        [JsonProperty("HostCnt")]
+        [Newtonsoft.Json.JsonProperty("HostCnt")]
         public ulong? HostCnt{ get; set; }
 
         /// <summary>
         /// <p>关联容器个数</p>
         /// </summary>
-        [JsonProperty("ContainerCnt")]
+        [Newtonsoft.Json.JsonProperty("ContainerCnt")]
         public ulong? ContainerCnt{ get; set; }
 
         /// <summary>
         /// <p>超级节点数</p>
         /// </summary>
-        [JsonProperty("SuperNodeCnt")]
+        [Newtonsoft.Json.JsonProperty("SuperNodeCnt")]
         public ulong? SuperNodeCnt{ get; set; }
 
         /// <summary>
         /// <p>最近扫描时间</p>
         /// </summary>
-        [JsonProperty("ScanTime")]
+        [Newtonsoft.Json.JsonProperty("ScanTime")]
         public string ScanTime{ get; set; }
 
         /// <summary>
         /// <p>漏洞个数</p>
         /// </summary>
-        [JsonProperty("VulCnt")]
+        [Newtonsoft.Json.JsonProperty("VulCnt")]
         public ulong? VulCnt{ get; set; }
 
         /// <summary>
         /// <p>风险行为数</p>
         /// </summary>
-        [JsonProperty("RiskCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskCnt")]
         public ulong? RiskCnt{ get; set; }
 
         /// <summary>
         /// <p>敏感信息数</p>
         /// </summary>
-        [JsonProperty("SensitiveInfoCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveInfoCnt")]
         public ulong? SensitiveInfoCnt{ get; set; }
 
         /// <summary>
         /// <p>是否信任镜像</p>
         /// </summary>
-        [JsonProperty("IsTrustImage")]
+        [Newtonsoft.Json.JsonProperty("IsTrustImage")]
         public bool? IsTrustImage{ get; set; }
 
         /// <summary>
         /// <p>镜像系统</p>
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// <p>agent镜像扫描错误</p>
         /// </summary>
-        [JsonProperty("AgentError")]
+        [Newtonsoft.Json.JsonProperty("AgentError")]
         public string AgentError{ get; set; }
 
         /// <summary>
         /// <p>后端镜像扫描错误</p>
         /// </summary>
-        [JsonProperty("ScanError")]
+        [Newtonsoft.Json.JsonProperty("ScanError")]
         public string ScanError{ get; set; }
 
         /// <summary>
         /// <p>系统架构</p>
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string Architecture{ get; set; }
 
         /// <summary>
         /// <p>作者</p>
         /// </summary>
-        [JsonProperty("Author")]
+        [Newtonsoft.Json.JsonProperty("Author")]
         public string Author{ get; set; }
 
         /// <summary>
         /// <p>构建历史</p>
         /// </summary>
-        [JsonProperty("BuildHistory")]
+        [Newtonsoft.Json.JsonProperty("BuildHistory")]
         public string BuildHistory{ get; set; }
 
         /// <summary>
         /// <p>木马扫描进度</p>
         /// </summary>
-        [JsonProperty("ScanVirusProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanVirusProgress")]
         public ulong? ScanVirusProgress{ get; set; }
 
         /// <summary>
         /// <p>漏洞扫进度</p>
         /// </summary>
-        [JsonProperty("ScanVulProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanVulProgress")]
         public ulong? ScanVulProgress{ get; set; }
 
         /// <summary>
         /// <p>敏感信息扫描进度</p>
         /// </summary>
-        [JsonProperty("ScanRiskProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanRiskProgress")]
         public ulong? ScanRiskProgress{ get; set; }
 
         /// <summary>
         /// <p>木马扫描错误</p>
         /// </summary>
-        [JsonProperty("ScanVirusError")]
+        [Newtonsoft.Json.JsonProperty("ScanVirusError")]
         public string ScanVirusError{ get; set; }
 
         /// <summary>
         /// <p>漏洞扫描错误</p>
         /// </summary>
-        [JsonProperty("ScanVulError")]
+        [Newtonsoft.Json.JsonProperty("ScanVulError")]
         public string ScanVulError{ get; set; }
 
         /// <summary>
         /// <p>敏感信息错误</p>
         /// </summary>
-        [JsonProperty("ScanRiskError")]
+        [Newtonsoft.Json.JsonProperty("ScanRiskError")]
         public string ScanRiskError{ get; set; }
 
         /// <summary>
         /// <p>镜像扫描状态</p>
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public string ScanStatus{ get; set; }
 
         /// <summary>
         /// <p>木马病毒数</p>
         /// </summary>
-        [JsonProperty("VirusCnt")]
+        [Newtonsoft.Json.JsonProperty("VirusCnt")]
         public ulong? VirusCnt{ get; set; }
 
         /// <summary>
         /// <p>镜像扫描状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>剩余扫描时间</p>
         /// </summary>
-        [JsonProperty("RemainScanTime")]
+        [Newtonsoft.Json.JsonProperty("RemainScanTime")]
         public ulong? RemainScanTime{ get; set; }
 
         /// <summary>
         /// <p>授权为：1，未授权为：0</p>
         /// </summary>
-        [JsonProperty("IsAuthorized")]
+        [Newtonsoft.Json.JsonProperty("IsAuthorized")]
         public long? IsAuthorized{ get; set; }
 
         /// <summary>
         /// <p>解决方案</p>
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// <p>原因</p>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// <p>仓库Digests</p>
         /// </summary>
-        [JsonProperty("RepoDigests")]
+        [Newtonsoft.Json.JsonProperty("RepoDigests")]
         public string[] RepoDigests{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

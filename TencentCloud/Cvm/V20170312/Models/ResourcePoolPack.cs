@@ -17,111 +17,109 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourcePoolPack : AbstractModel
+    public class ResourcePoolPack : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例资源池ID。形如：rpp-rn99mzt2。
         /// </summary>
-        [JsonProperty("DedicatedResourcePackId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedResourcePackId")]
         public string DedicatedResourcePackId{ get; set; }
 
         /// <summary>
         /// 实例资源池的名称。
         /// </summary>
-        [JsonProperty("DedicatedResourcePackName")]
+        [Newtonsoft.Json.JsonProperty("DedicatedResourcePackName")]
         public string DedicatedResourcePackName{ get; set; }
 
         /// <summary>
         /// 实例资源池预扣包所在可用区。形如：ap-guangzhou-6。
         /// 返回项：<a href="https://cloud.tencent.com/document/product/213/6091">可用区列表</a>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 实例资源池预扣包的规格，仅支持半整机/整机规格。形如：SA9.96XLARGE1152（SA9半整机）。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 实例资源池预扣包的实例类型。形如：SA9。
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// 实例资源池类型。
         /// 返回项：EXCLUSIVE (独享) | SHARED (共享)。
         /// </summary>
-        [JsonProperty("ResourcePoolPackType")]
+        [Newtonsoft.Json.JsonProperty("ResourcePoolPackType")]
         public string ResourcePoolPackType{ get; set; }
 
         /// <summary>
         /// 实例资源池状态。
         /// 返回项：CREATING (创建中) | ACTIVE (运行中) | FAILED (创建失败) | RETIRED (已过期)。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 实例资源池总容量。
         /// </summary>
-        [JsonProperty("TotalCapacity")]
+        [Newtonsoft.Json.JsonProperty("TotalCapacity")]
         public ResourceCount TotalCapacity{ get; set; }
 
         /// <summary>
         /// 实例资源池剩余容量。
         /// </summary>
-        [JsonProperty("AvailableCapacity")]
+        [Newtonsoft.Json.JsonProperty("AvailableCapacity")]
         public ResourceCount AvailableCapacity{ get; set; }
 
         /// <summary>
         /// 底层物理机IP（已加密）。
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 机架ID（已加密）。
         /// </summary>
-        [JsonProperty("RackId")]
+        [Newtonsoft.Json.JsonProperty("RackId")]
         public string RackId{ get; set; }
 
         /// <summary>
         /// 交换机ID（已加密）。
         /// </summary>
-        [JsonProperty("SwitchId")]
+        [Newtonsoft.Json.JsonProperty("SwitchId")]
         public string SwitchId{ get; set; }
 
         /// <summary>
         /// 自动放置开关状态。开启则在不指定实例资源池创建实例时，系统会在开启了该能力的实例资源池里寻找合适的池子创建实例。关闭则在不指定实例资源池创建实例时，系统不会在该池子里创建实例，只有在指定实例资源池创建实例时，指定了该池子的ID，才允许在池子内创建实例。
         /// </summary>
-        [JsonProperty("AutoPlacement")]
+        [Newtonsoft.Json.JsonProperty("AutoPlacement")]
         public bool? AutoPlacement{ get; set; }
 
         /// <summary>
         /// 自动续费标识。
         /// 返回项：NOTIFY_AND_AUTO_RENEW (通知且自动续费) | NOTIFY_AND_MANUAL_RENEW (通知不自动续费) | DISABLE_NOTIFY_AND_MANUAL_RENEW (不通知不自动续费)。
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// 实例资源池预扣包创建时间。按照`ISO8601`标准表示，并且使用`UTC`时间。格式为：`YYYY-MM-DDThh:mm:ssZ`。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 实例资源池到期时间。按照`ISO8601`标准表示，并且使用`UTC`时间。格式为：`YYYY-MM-DDThh:mm:ssZ`。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

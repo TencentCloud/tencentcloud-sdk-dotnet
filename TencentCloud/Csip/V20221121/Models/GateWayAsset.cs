@@ -17,191 +17,189 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GateWayAsset : AbstractModel
+    public class GateWayAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 资产ID
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 资产名
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// 资产类型
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 私有ip
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 公网ip
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 区域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 私有网络id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络名
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag[] Tag{ get; set; }
 
         /// <summary>
         /// 出向峰值带宽
         /// </summary>
-        [JsonProperty("OutboundPeakBandwidth")]
+        [Newtonsoft.Json.JsonProperty("OutboundPeakBandwidth")]
         public string OutboundPeakBandwidth{ get; set; }
 
         /// <summary>
         /// 入向峰值带宽
         /// </summary>
-        [JsonProperty("InboundPeakBandwidth")]
+        [Newtonsoft.Json.JsonProperty("InboundPeakBandwidth")]
         public string InboundPeakBandwidth{ get; set; }
 
         /// <summary>
         /// 出站累计流量
         /// </summary>
-        [JsonProperty("OutboundCumulativeFlow")]
+        [Newtonsoft.Json.JsonProperty("OutboundCumulativeFlow")]
         public string OutboundCumulativeFlow{ get; set; }
 
         /// <summary>
         /// 入站累计流量
         /// </summary>
-        [JsonProperty("InboundCumulativeFlow")]
+        [Newtonsoft.Json.JsonProperty("InboundCumulativeFlow")]
         public string InboundCumulativeFlow{ get; set; }
 
         /// <summary>
         /// 网络攻击
         /// </summary>
-        [JsonProperty("NetworkAttack")]
+        [Newtonsoft.Json.JsonProperty("NetworkAttack")]
         public long? NetworkAttack{ get; set; }
 
         /// <summary>
         /// 暴露端口
         /// </summary>
-        [JsonProperty("ExposedPort")]
+        [Newtonsoft.Json.JsonProperty("ExposedPort")]
         public long? ExposedPort{ get; set; }
 
         /// <summary>
         /// 暴露漏洞
         /// </summary>
-        [JsonProperty("ExposedVUL")]
+        [Newtonsoft.Json.JsonProperty("ExposedVUL")]
         public long? ExposedVUL{ get; set; }
 
         /// <summary>
         /// 配置风险
         /// </summary>
-        [JsonProperty("ConfigureRisk")]
+        [Newtonsoft.Json.JsonProperty("ConfigureRisk")]
         public long? ConfigureRisk{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务数
         /// </summary>
-        [JsonProperty("ScanTask")]
+        [Newtonsoft.Json.JsonProperty("ScanTask")]
         public long? ScanTask{ get; set; }
 
         /// <summary>
         /// 最后扫描时间
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// 昵称
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// ipv6地址
         /// </summary>
-        [JsonProperty("AddressIPV6")]
+        [Newtonsoft.Json.JsonProperty("AddressIPV6")]
         public string AddressIPV6{ get; set; }
 
         /// <summary>
         /// 是否核心
         /// </summary>
-        [JsonProperty("IsCore")]
+        [Newtonsoft.Json.JsonProperty("IsCore")]
         public ulong? IsCore{ get; set; }
 
         /// <summary>
         /// 风险服务暴露
         /// </summary>
-        [JsonProperty("RiskExposure")]
+        [Newtonsoft.Json.JsonProperty("RiskExposure")]
         public long? RiskExposure{ get; set; }
 
         /// <summary>
         /// 是否新资产 1新
         /// </summary>
-        [JsonProperty("IsNewAsset")]
+        [Newtonsoft.Json.JsonProperty("IsNewAsset")]
         public ulong? IsNewAsset{ get; set; }
 
         /// <summary>
         /// 网关状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// TSE的网关真实地域
         /// </summary>
-        [JsonProperty("EngineRegion")]
+        [Newtonsoft.Json.JsonProperty("EngineRegion")]
         public string EngineRegion{ get; set; }
 
         /// <summary>
         /// 弱口令风险
         /// </summary>
-        [JsonProperty("WeakPasswordRisk")]
+        [Newtonsoft.Json.JsonProperty("WeakPasswordRisk")]
         public ulong? WeakPasswordRisk{ get; set; }
 
 

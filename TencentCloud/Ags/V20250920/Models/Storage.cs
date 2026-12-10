@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Storage : AbstractModel
+    public class Storage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>真实 COS 存储来源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cos")]
+        [Newtonsoft.Json.JsonProperty("Cos")]
         public CosSource Cos{ get; set; }
 
         /// <summary>
         /// <p>真实 CFS 存储来源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cfs")]
+        [Newtonsoft.Json.JsonProperty("Cfs")]
         public CfsSource Cfs{ get; set; }
 
         /// <summary>
         /// <p>AgentCBS 配置</p>
         /// </summary>
-        [JsonProperty("AgentCbs")]
+        [Newtonsoft.Json.JsonProperty("AgentCbs")]
         public AgentCbsSource AgentCbs{ get; set; }
 
 

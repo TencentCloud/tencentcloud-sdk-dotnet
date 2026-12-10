@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupPolicy : AbstractModel
+    public class SecurityGroupPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略，ACCEPT 或者 DROP
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 目的 IP 或 IP 段，例如172.16.0.0/12
         /// </summary>
-        [JsonProperty("CidrIp")]
+        [Newtonsoft.Json.JsonProperty("CidrIp")]
         public string CidrIp{ get; set; }
 
         /// <summary>
         /// 端口或者端口范围
         /// </summary>
-        [JsonProperty("PortRange")]
+        [Newtonsoft.Json.JsonProperty("PortRange")]
         public string PortRange{ get; set; }
 
         /// <summary>
         /// 网络协议，支持 UDP、TCP等
         /// </summary>
-        [JsonProperty("IpProtocol")]
+        [Newtonsoft.Json.JsonProperty("IpProtocol")]
         public string IpProtocol{ get; set; }
 
         /// <summary>
         /// 规则限定的方向，OUTPUT-出战规则  INPUT-进站规则
         /// </summary>
-        [JsonProperty("Dir")]
+        [Newtonsoft.Json.JsonProperty("Dir")]
         public string Dir{ get; set; }
 
 

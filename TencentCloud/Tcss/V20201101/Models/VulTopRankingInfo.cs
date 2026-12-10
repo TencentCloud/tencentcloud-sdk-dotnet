@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulTopRankingInfo : AbstractModel
+    public class VulTopRankingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// 威胁等级,CRITICAL:严重 HIGH:高/MIDDLE:中/LOW:低
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 影响的镜像数
         /// </summary>
-        [JsonProperty("AffectedImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedImageCount")]
         public long? AffectedImageCount{ get; set; }
 
         /// <summary>
         /// 影响的容器数
         /// </summary>
-        [JsonProperty("AffectedContainerCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedContainerCount")]
         public long? AffectedContainerCount{ get; set; }
 
         /// <summary>
         /// 漏洞ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 漏洞PocID
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
 

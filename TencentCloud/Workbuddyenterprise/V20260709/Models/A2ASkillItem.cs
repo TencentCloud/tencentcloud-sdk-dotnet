@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class A2ASkillItem : AbstractModel
+    public class A2ASkillItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// A2A skill ID（加 A2A 前缀与内部 SkillId 概念区分）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("A2ASkillId")]
+        [Newtonsoft.Json.JsonProperty("A2ASkillId")]
         public string A2ASkillId{ get; set; }
 
         /// <summary>
         /// skill 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// skill 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

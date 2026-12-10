@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineAggregatedItem : AbstractModel
+    public class BaselineAggregatedItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>检测项基础信息（含 ID、名称、风险等级、分类等）。</p>
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public BaselineItem Item{ get; set; }
 
         /// <summary>
         /// <p>该检测项最近一次扫描中结果为 PASS 的资产数量。</p>
         /// </summary>
-        [JsonProperty("PassAssetCount")]
+        [Newtonsoft.Json.JsonProperty("PassAssetCount")]
         public ulong? PassAssetCount{ get; set; }
 
         /// <summary>
         /// <p>该检测项最近一次扫描中结果为 NOT_PASS 的资产数量。</p>
         /// </summary>
-        [JsonProperty("NotPassAssetCount")]
+        [Newtonsoft.Json.JsonProperty("NotPassAssetCount")]
         public ulong? NotPassAssetCount{ get; set; }
 
         /// <summary>
         /// <p>该检测项最近一次扫描中结果为 PASS NOT_PASS 以及 CHECKING 的资产数量。</p>
         /// </summary>
-        [JsonProperty("TotalAssetCount")]
+        [Newtonsoft.Json.JsonProperty("TotalAssetCount")]
         public ulong? TotalAssetCount{ get; set; }
 
         /// <summary>
         /// <p>该检测项最近一次扫描的资产通过率，单位为百分比（0~100）。</p>
         /// </summary>
-        [JsonProperty("PassRate")]
+        [Newtonsoft.Json.JsonProperty("PassRate")]
         public float? PassRate{ get; set; }
 
         /// <summary>
         /// <p>该检测项最近一次完成扫描的时间。</p>
         /// </summary>
-        [JsonProperty("LatestCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LatestCheckTime")]
         public string LatestCheckTime{ get; set; }
 
         /// <summary>
         /// <p>上次扫描结果状态。取值：</p><ul><li>CHECKING：检测中</li><li>PASS：通过</li><li>NOT_PASS：未通过</li><li>CHECK_FAILED：检测失败</li><li>NOT_INVOLVED：不涉及</li></ul>
         /// </summary>
-        [JsonProperty("ResultStatus")]
+        [Newtonsoft.Json.JsonProperty("ResultStatus")]
         public string ResultStatus{ get; set; }
 
         /// <summary>
         /// <p>该聚合结果涉及的租户 Appid 列表。</p>
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong?[] Appid{ get; set; }
 
         /// <summary>
         /// <p>该聚合结果涉及的扫描 JobID 列表。</p>
         /// </summary>
-        [JsonProperty("JobID")]
+        [Newtonsoft.Json.JsonProperty("JobID")]
         public string[] JobID{ get; set; }
 
 

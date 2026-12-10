@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNamespaceRequest : AbstractModel
+    public class CreateNamespaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// 命名空间的名称（长度2-30个字符，只能包含小写字母、数字及分隔符("."、"_"、"-")，且不能以分隔符开头、结尾或连续）
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// 是否公开，true为公开，fale为私有
         /// </summary>
-        [JsonProperty("IsPublic")]
+        [Newtonsoft.Json.JsonProperty("IsPublic")]
         public bool? IsPublic{ get; set; }
 
         /// <summary>
         /// 云标签描述
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification TagSpecification{ get; set; }
 
         /// <summary>
         /// 自动扫描级别，true为自动，false为手动
         /// </summary>
-        [JsonProperty("IsAutoScan")]
+        [Newtonsoft.Json.JsonProperty("IsAutoScan")]
         public bool? IsAutoScan{ get; set; }
 
         /// <summary>
         /// 安全阻断级别，true为自动，false为手动
         /// </summary>
-        [JsonProperty("IsPreventVUL")]
+        [Newtonsoft.Json.JsonProperty("IsPreventVUL")]
         public bool? IsPreventVUL{ get; set; }
 
         /// <summary>
         /// 阻断漏洞等级，目前仅支持low、medium、high
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
         /// <summary>
         /// 漏洞白名单列表
         /// </summary>
-        [JsonProperty("CVEWhitelistItems")]
+        [Newtonsoft.Json.JsonProperty("CVEWhitelistItems")]
         public CVEWhitelistItem[] CVEWhitelistItems{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceScheduleResponse : AbstractModel
+    public class DescribeResourceScheduleResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源调度功能是否开启
         /// </summary>
-        [JsonProperty("OpenSwitch")]
+        [Newtonsoft.Json.JsonProperty("OpenSwitch")]
         public bool? OpenSwitch{ get; set; }
 
         /// <summary>
         /// 正在使用的资源调度器
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// 公平调度器的信息
         /// </summary>
-        [JsonProperty("FSInfo")]
+        [Newtonsoft.Json.JsonProperty("FSInfo")]
         public string FSInfo{ get; set; }
 
         /// <summary>
         /// 容量调度器的信息
         /// </summary>
-        [JsonProperty("CSInfo")]
+        [Newtonsoft.Json.JsonProperty("CSInfo")]
         public string CSInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

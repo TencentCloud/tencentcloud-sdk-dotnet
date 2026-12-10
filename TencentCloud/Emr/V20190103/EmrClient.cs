@@ -18,25 +18,22 @@
 namespace TencentCloud.Emr.V20190103
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Emr.V20190103.Models;
 
-   public class EmrClient : AbstractClient{
+   public class EmrClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "emr.tencentcloudapi.com";
        private const string version = "2019-01-03";
-       private const string sdkVersion = "SDK_NET_3.0.1547";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public EmrClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public EmrClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Emr.V20190103
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public EmrClient(Credential credential, string region, ClientProfile profile)
+        public EmrClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -413,6 +410,27 @@ namespace TencentCloud.Emr.V20190103
         public DeployYarnConfResponse DeployYarnConfSync(DeployYarnConfRequest req)
         {
             return InternalRequestAsync<DeployYarnConfResponse>(req, "DeployYarnConf")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询Airflow Dag目录源
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAirflowDagSourceRequest"/></param>
+        /// <returns><see cref="DescribeAirflowDagSourceResponse"/></returns>
+        public Task<DescribeAirflowDagSourceResponse> DescribeAirflowDagSource(DescribeAirflowDagSourceRequest req)
+        {
+            return InternalRequestAsync<DescribeAirflowDagSourceResponse>(req, "DescribeAirflowDagSource");
+        }
+
+        /// <summary>
+        /// 查询Airflow Dag目录源
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAirflowDagSourceRequest"/></param>
+        /// <returns><see cref="DescribeAirflowDagSourceResponse"/></returns>
+        public DescribeAirflowDagSourceResponse DescribeAirflowDagSourceSync(DescribeAirflowDagSourceRequest req)
+        {
+            return InternalRequestAsync<DescribeAirflowDagSourceResponse>(req, "DescribeAirflowDagSource")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1549,6 +1567,27 @@ namespace TencentCloud.Emr.V20190103
         public InstallSoftwareResponse InstallSoftwareSync(InstallSoftwareRequest req)
         {
             return InternalRequestAsync<InstallSoftwareResponse>(req, "InstallSoftware")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 测试Airflow Dag源是否可达
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAirflowDagSourceRequest"/></param>
+        /// <returns><see cref="ModifyAirflowDagSourceResponse"/></returns>
+        public Task<ModifyAirflowDagSourceResponse> ModifyAirflowDagSource(ModifyAirflowDagSourceRequest req)
+        {
+            return InternalRequestAsync<ModifyAirflowDagSourceResponse>(req, "ModifyAirflowDagSource");
+        }
+
+        /// <summary>
+        /// 测试Airflow Dag源是否可达
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAirflowDagSourceRequest"/></param>
+        /// <returns><see cref="ModifyAirflowDagSourceResponse"/></returns>
+        public ModifyAirflowDagSourceResponse ModifyAirflowDagSourceSync(ModifyAirflowDagSourceRequest req)
+        {
+            return InternalRequestAsync<ModifyAirflowDagSourceResponse>(req, "ModifyAirflowDagSource")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

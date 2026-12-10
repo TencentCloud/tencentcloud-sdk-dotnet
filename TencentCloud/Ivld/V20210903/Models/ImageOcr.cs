@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageOcr : AbstractModel
+    public class ImageOcr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片中可视文本识别结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 可视文本在图片中的位置信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppearRect")]
+        [Newtonsoft.Json.JsonProperty("AppearRect")]
         public Rectf AppearRect{ get; set; }
 
 

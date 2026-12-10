@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDatabaseWhiteListRulesRequest : AbstractModel
+    public class CreateDatabaseWhiteListRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建白名单数据
         /// </summary>
-        [JsonProperty("DatabaseWhiteListRuleData")]
+        [Newtonsoft.Json.JsonProperty("DatabaseWhiteListRuleData")]
         public DatabaseWhiteListRuleData[] DatabaseWhiteListRuleData{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopDBCustomNodesRequest : AbstractModel
+    public class StopDBCustomNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>节点 ID 列表</p><p>入参限制：最多支持 100 个</p>
         /// </summary>
-        [JsonProperty("NodeIds")]
+        [Newtonsoft.Json.JsonProperty("NodeIds")]
         public string[] NodeIds{ get; set; }
 
         /// <summary>
         /// <p>关机类型</p><p>枚举值：</p><ul><li>SOFT： 软关机</li><li>HARD： 硬关机</li><li>SOFT_FIRST： 优先软关机，失败再执行硬关机</li></ul><p>默认值：SOFT</p>
         /// </summary>
-        [JsonProperty("StopType")]
+        [Newtonsoft.Json.JsonProperty("StopType")]
         public string StopType{ get; set; }
 
 

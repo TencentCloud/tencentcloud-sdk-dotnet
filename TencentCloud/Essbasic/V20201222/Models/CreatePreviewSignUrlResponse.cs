@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePreviewSignUrlResponse : AbstractModel
+    public class CreatePreviewSignUrlResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同预览URL
         /// </summary>
-        [JsonProperty("PreviewSignUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewSignUrl")]
         public string PreviewSignUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

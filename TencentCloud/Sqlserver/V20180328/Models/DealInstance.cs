@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DealInstance : AbstractModel
+    public class DealInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string[] InstanceId{ get; set; }
 
         /// <summary>
         /// 订单号
         /// </summary>
-        [JsonProperty("DealName")]
+        [Newtonsoft.Json.JsonProperty("DealName")]
         public string DealName{ get; set; }
 
 

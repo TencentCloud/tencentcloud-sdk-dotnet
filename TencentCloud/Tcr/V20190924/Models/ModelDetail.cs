@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelDetail : AbstractModel
+    public class ModelDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Digest")]
+        [Newtonsoft.Json.JsonProperty("Digest")]
         public string Digest{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Framework")]
+        [Newtonsoft.Json.JsonProperty("Framework")]
         public string Framework{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Precision")]
+        [Newtonsoft.Json.JsonProperty("Precision")]
         public string Precision{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("FileFormat")]
+        [Newtonsoft.Json.JsonProperty("FileFormat")]
         public string FileFormat{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ParamSize")]
+        [Newtonsoft.Json.JsonProperty("ParamSize")]
         public string ParamSize{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Family")]
+        [Newtonsoft.Json.JsonProperty("Family")]
         public string Family{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("IsRecommended")]
+        [Newtonsoft.Json.JsonProperty("IsRecommended")]
         public bool? IsRecommended{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("PushTime")]
+        [Newtonsoft.Json.JsonProperty("PushTime")]
         public string PushTime{ get; set; }
 
 

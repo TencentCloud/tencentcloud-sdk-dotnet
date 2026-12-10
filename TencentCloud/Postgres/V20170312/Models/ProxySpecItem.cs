@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxySpecItem : AbstractModel
+    public class ProxySpecItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CPU 核数</p><p>单位：核</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// <p>内存大小</p><p>单位：MB</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// <p>最小节点数</p>
         /// </summary>
-        [JsonProperty("MinNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MinNodeNum")]
         public ulong? MinNodeNum{ get; set; }
 
         /// <summary>
         /// <p>最大节点数</p>
         /// </summary>
-        [JsonProperty("MaxNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodeNum")]
         public ulong? MaxNodeNum{ get; set; }
 
 

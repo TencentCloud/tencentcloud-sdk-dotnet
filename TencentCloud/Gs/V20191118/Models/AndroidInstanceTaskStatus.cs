@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AndroidInstanceTaskStatus : AbstractModel
+    public class AndroidInstanceTaskStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务状态：SUCCESS，FAILED，PROCESSING，PENDING,CANCELED
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("AndroidInstanceId")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceId")]
         public string AndroidInstanceId{ get; set; }
 
         /// <summary>
         /// 任务执行结果描述，针对某些任务，可以是可解析的 json
         /// </summary>
-        [JsonProperty("TaskResult")]
+        [Newtonsoft.Json.JsonProperty("TaskResult")]
         public string TaskResult{ get; set; }
 
         /// <summary>
         /// 任务类型
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 任务创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务完成时间
         /// </summary>
-        [JsonProperty("CompleteTime")]
+        [Newtonsoft.Json.JsonProperty("CompleteTime")]
         public string CompleteTime{ get; set; }
 
 

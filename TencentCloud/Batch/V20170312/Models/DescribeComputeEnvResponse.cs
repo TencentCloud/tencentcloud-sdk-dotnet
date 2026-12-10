@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComputeEnvResponse : AbstractModel
+    public class DescribeComputeEnvResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计算环境ID，环境ID通过调用接口 [DescribeComputeEnv](https://cloud.tencent.com/document/api/599/15892)获取。
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 计算环境名称
         /// </summary>
-        [JsonProperty("EnvName")]
+        [Newtonsoft.Json.JsonProperty("EnvName")]
         public string EnvName{ get; set; }
 
         /// <summary>
         /// 位置信息
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// 计算环境创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 计算节点列表信息
         /// </summary>
-        [JsonProperty("ComputeNodeSet")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeSet")]
         public ComputeNode[] ComputeNodeSet{ get; set; }
 
         /// <summary>
         /// 计算节点统计指标
         /// </summary>
-        [JsonProperty("ComputeNodeMetrics")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeMetrics")]
         public ComputeNodeMetrics ComputeNodeMetrics{ get; set; }
 
         /// <summary>
         /// 计算节点期望个数
         /// </summary>
-        [JsonProperty("DesiredComputeNodeCount")]
+        [Newtonsoft.Json.JsonProperty("DesiredComputeNodeCount")]
         public ulong? DesiredComputeNodeCount{ get; set; }
 
         /// <summary>
         /// 计算环境管理类型，枚举如下： MANAGED: 由客户在Batch平台主动创建； THPC_QUEUE: 由thpc平台创建，关联thpc平台集群队列。
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// 计算环境资源类型，当前为CVM和CPM（黑石）
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 下一步的动作，枚举如下： DELETING: 删除中
         /// </summary>
-        [JsonProperty("NextAction")]
+        [Newtonsoft.Json.JsonProperty("NextAction")]
         public string NextAction{ get; set; }
 
         /// <summary>
         /// 用户添加到计算环境中的计算节点个数
         /// </summary>
-        [JsonProperty("AttachedComputeNodeCount")]
+        [Newtonsoft.Json.JsonProperty("AttachedComputeNodeCount")]
         public ulong? AttachedComputeNodeCount{ get; set; }
 
         /// <summary>
         /// 计算环境绑定的标签列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

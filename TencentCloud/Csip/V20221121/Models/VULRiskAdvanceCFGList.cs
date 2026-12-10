@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VULRiskAdvanceCFGList : AbstractModel
+    public class VULRiskAdvanceCFGList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险ID
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VULName")]
+        [Newtonsoft.Json.JsonProperty("VULName")]
         public string VULName{ get; set; }
 
         /// <summary>
         /// 风险等级，low-低危，high-高危，middle-中危，info-提示，extreme-严重。
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// 识别来源
         /// </summary>
-        [JsonProperty("CheckFrom")]
+        [Newtonsoft.Json.JsonProperty("CheckFrom")]
         public string CheckFrom{ get; set; }
 
         /// <summary>
         /// 是否启用，1-启用，0-禁用
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// 风险类型
         /// </summary>
-        [JsonProperty("VULType")]
+        [Newtonsoft.Json.JsonProperty("VULType")]
         public string VULType{ get; set; }
 
         /// <summary>
         /// 影响版本
         /// </summary>
-        [JsonProperty("ImpactVersion")]
+        [Newtonsoft.Json.JsonProperty("ImpactVersion")]
         public string ImpactVersion{ get; set; }
 
         /// <summary>
         /// CVE
         /// </summary>
-        [JsonProperty("CVE")]
+        [Newtonsoft.Json.JsonProperty("CVE")]
         public string CVE{ get; set; }
 
         /// <summary>
         /// 漏洞标签
         /// </summary>
-        [JsonProperty("VULTag")]
+        [Newtonsoft.Json.JsonProperty("VULTag")]
         public string[] VULTag{ get; set; }
 
         /// <summary>
         /// 修复方式
         /// </summary>
-        [JsonProperty("FixMethod")]
+        [Newtonsoft.Json.JsonProperty("FixMethod")]
         public string[] FixMethod{ get; set; }
 
         /// <summary>
         /// 披露时间
         /// </summary>
-        [JsonProperty("ReleaseTime")]
+        [Newtonsoft.Json.JsonProperty("ReleaseTime")]
         public string ReleaseTime{ get; set; }
 
         /// <summary>
         /// 应急漏洞类型，1-应急漏洞，0-非应急漏洞
         /// </summary>
-        [JsonProperty("EMGCVulType")]
+        [Newtonsoft.Json.JsonProperty("EMGCVulType")]
         public long? EMGCVulType{ get; set; }
 
         /// <summary>
         /// 漏洞描述
         /// </summary>
-        [JsonProperty("VULDescribe")]
+        [Newtonsoft.Json.JsonProperty("VULDescribe")]
         public string VULDescribe{ get; set; }
 
         /// <summary>
         /// 影响组件
         /// </summary>
-        [JsonProperty("ImpactComponent")]
+        [Newtonsoft.Json.JsonProperty("ImpactComponent")]
         public string ImpactComponent{ get; set; }
 
         /// <summary>
         /// 漏洞Payload
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// 技术参考
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public string References{ get; set; }
 
         /// <summary>
         /// cvss评分
         /// </summary>
-        [JsonProperty("CVSS")]
+        [Newtonsoft.Json.JsonProperty("CVSS")]
         public string CVSS{ get; set; }
 
         /// <summary>
         /// 攻击热度
         /// </summary>
-        [JsonProperty("AttackHeat")]
+        [Newtonsoft.Json.JsonProperty("AttackHeat")]
         public string AttackHeat{ get; set; }
 
         /// <summary>
         /// 安全产品支持情况
         /// </summary>
-        [JsonProperty("ServiceSupport")]
+        [Newtonsoft.Json.JsonProperty("ServiceSupport")]
         public ServiceSupport[] ServiceSupport{ get; set; }
 
         /// <summary>
         /// 最新检测时间
         /// </summary>
-        [JsonProperty("RecentScanTime")]
+        [Newtonsoft.Json.JsonProperty("RecentScanTime")]
         public string RecentScanTime{ get; set; }
 
 

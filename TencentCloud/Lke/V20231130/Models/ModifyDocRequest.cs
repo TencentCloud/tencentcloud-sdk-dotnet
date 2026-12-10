@@ -17,116 +17,114 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDocRequest : AbstractModel
+    public class ModifyDocRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID，获取方法参看[如何获取   BotBizId](https://cloud.tencent.com/document/product/1759/109469#4eecb8c1-6ce4-45f5-8fa2-b269449d8efa)
         /// 修改知识库文档时，该参数填入知识库ID。
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// 文档ID
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
         /// <summary>
         /// 是否引用链接
         /// </summary>
-        [JsonProperty("IsRefer")]
+        [Newtonsoft.Json.JsonProperty("IsRefer")]
         public bool? IsRefer{ get; set; }
 
         /// <summary>
         /// 标签适用范围，1:全部，2:按条件。默认为1。
         /// </summary>
-        [JsonProperty("AttrRange")]
+        [Newtonsoft.Json.JsonProperty("AttrRange")]
         public ulong? AttrRange{ get; set; }
 
         /// <summary>
         /// 登录用户主账号(集成商模式必填)
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// 登录用户子账号(集成商模式必填)
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
         /// <summary>
         /// 关联的标签
         /// </summary>
-        [JsonProperty("AttrLabels")]
+        [Newtonsoft.Json.JsonProperty("AttrLabels")]
         public AttrLabelRefer[] AttrLabels{ get; set; }
 
         /// <summary>
         /// 网页(或自定义链接)地址
         /// </summary>
-        [JsonProperty("WebUrl")]
+        [Newtonsoft.Json.JsonProperty("WebUrl")]
         public string WebUrl{ get; set; }
 
         /// <summary>
         /// 外部引用链接类型 0：系统链接 1：自定义链接
         /// 值为1时，WebUrl 字段不能为空，否则不生效。
         /// </summary>
-        [JsonProperty("ReferUrlType")]
+        [Newtonsoft.Json.JsonProperty("ReferUrlType")]
         public ulong? ReferUrlType{ get; set; }
 
         /// <summary>
         /// 有效开始时间，单位为unix时间戳
         /// </summary>
-        [JsonProperty("ExpireStart")]
+        [Newtonsoft.Json.JsonProperty("ExpireStart")]
         public string ExpireStart{ get; set; }
 
         /// <summary>
         /// 有效结束时间，单位为unix时间戳，默认值为0代表永久有效
         /// </summary>
-        [JsonProperty("ExpireEnd")]
+        [Newtonsoft.Json.JsonProperty("ExpireEnd")]
         public string ExpireEnd{ get; set; }
 
         /// <summary>
         /// 分类ID
         /// </summary>
-        [JsonProperty("CateBizId")]
+        [Newtonsoft.Json.JsonProperty("CateBizId")]
         public string CateBizId{ get; set; }
 
         /// <summary>
         /// 是否可下载，IsRefer为true并且ReferUrlType为0时，该值才有意义
         /// </summary>
-        [JsonProperty("IsDownload")]
+        [Newtonsoft.Json.JsonProperty("IsDownload")]
         public bool? IsDownload{ get; set; }
 
         /// <summary>
         /// 需要修改的内容类型  0  无效 1 更新文档cos信息 2 更新文档引用信息 3 更新文档刷新频率 4 腾讯文档刷新
         /// </summary>
-        [JsonProperty("ModifyTypes")]
+        [Newtonsoft.Json.JsonProperty("ModifyTypes")]
         public ulong?[] ModifyTypes{ get; set; }
 
         /// <summary>
         /// 文档更新频率
         /// </summary>
-        [JsonProperty("UpdatePeriodInfo")]
+        [Newtonsoft.Json.JsonProperty("UpdatePeriodInfo")]
         public UpdatePeriodInfo UpdatePeriodInfo{ get; set; }
 
         /// <summary>
         /// 自定义切分规则
         /// </summary>
-        [JsonProperty("SplitRule")]
+        [Newtonsoft.Json.JsonProperty("SplitRule")]
         public string SplitRule{ get; set; }
 
         /// <summary>
         /// 文档生效域: 1-不生效；2-仅开发域生效；3-仅发布域生效；4-开发域和发布域均生效。
         /// 若不传，则不会修改文档生效域。
         /// </summary>
-        [JsonProperty("EnableScope")]
+        [Newtonsoft.Json.JsonProperty("EnableScope")]
         public long? EnableScope{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeItemByIdRequest : AbstractModel
+    public class DescribeItemByIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌曲ID，目前暂不支持批量查询
         /// </summary>
-        [JsonProperty("ItemIDs")]
+        [Newtonsoft.Json.JsonProperty("ItemIDs")]
         public string ItemIDs{ get; set; }
 
 

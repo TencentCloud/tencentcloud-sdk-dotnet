@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSAttackSourceRecord : AbstractModel
+    public class DDoSAttackSourceRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 攻击源ip
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string SrcIp{ get; set; }
 
         /// <summary>
         /// 省份（国内有效，不包含港澳台）
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// 国家
         /// </summary>
-        [JsonProperty("Nation")]
+        [Newtonsoft.Json.JsonProperty("Nation")]
         public string Nation{ get; set; }
 
         /// <summary>
         /// 累计攻击包量
         /// </summary>
-        [JsonProperty("PacketSum")]
+        [Newtonsoft.Json.JsonProperty("PacketSum")]
         public ulong? PacketSum{ get; set; }
 
         /// <summary>
         /// 累计攻击流量
         /// </summary>
-        [JsonProperty("PacketLen")]
+        [Newtonsoft.Json.JsonProperty("PacketLen")]
         public ulong? PacketLen{ get; set; }
 
 

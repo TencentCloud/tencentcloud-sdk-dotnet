@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProgramRequest : AbstractModel
+    public class CreateProgramRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据集名称
         /// </summary>
-        [JsonProperty("ProgramName")]
+        [Newtonsoft.Json.JsonProperty("ProgramName")]
         public string ProgramName{ get; set; }
 
         /// <summary>
         /// 数据集描述
         /// </summary>
-        [JsonProperty("ProgramDesc")]
+        [Newtonsoft.Json.JsonProperty("ProgramDesc")]
         public string ProgramDesc{ get; set; }
 
         /// <summary>
         /// 数据项列表，传入null或空数组时不新增
         /// </summary>
-        [JsonProperty("ProgramItemList")]
+        [Newtonsoft.Json.JsonProperty("ProgramItemList")]
         public ProgramItem[] ProgramItemList{ get; set; }
 
 

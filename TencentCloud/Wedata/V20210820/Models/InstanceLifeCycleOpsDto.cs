@@ -17,157 +17,155 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceLifeCycleOpsDto : AbstractModel
+    public class InstanceLifeCycleOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>数据时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// <p>实例生命次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LifeRound")]
+        [Newtonsoft.Json.JsonProperty("LifeRound")]
         public long? LifeRound{ get; set; }
 
         /// <summary>
         /// <p>运行类型 重跑/补录/周期/非周期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunType")]
+        [Newtonsoft.Json.JsonProperty("RunType")]
         public string RunType{ get; set; }
 
         /// <summary>
         /// <p>重跑次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tries")]
+        [Newtonsoft.Json.JsonProperty("Tries")]
         public long? Tries{ get; set; }
 
         /// <summary>
         /// <p>实例生命周期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceLifeDetailDtoList")]
+        [Newtonsoft.Json.JsonProperty("InstanceLifeDetailDtoList")]
         public InstanceLifeDetailDto[] InstanceLifeDetailDtoList{ get; set; }
 
         /// <summary>
         /// <p>Runner运行状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunnerState")]
+        [Newtonsoft.Json.JsonProperty("RunnerState")]
         public string RunnerState{ get; set; }
 
         /// <summary>
         /// <p>错误码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorDesc")]
+        [Newtonsoft.Json.JsonProperty("ErrorDesc")]
         public string ErrorDesc{ get; set; }
 
         /// <summary>
         /// <p>错误告警级别</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorCodeLevel")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeLevel")]
         public string ErrorCodeLevel{ get; set; }
 
         /// <summary>
         /// <p>实例日志简略信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceLogListOpsDto")]
+        [Newtonsoft.Json.JsonProperty("InstanceLogListOpsDto")]
         public InstanceLogInfo InstanceLogListOpsDto{ get; set; }
 
         /// <summary>
         /// <p>实例状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// <p>调度运行方式, 0: 周期调度, 1: 空跑调度</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScheduleRunType")]
+        [Newtonsoft.Json.JsonProperty("ScheduleRunType")]
         public ulong? ScheduleRunType{ get; set; }
 
         /// <summary>
         /// <p>统一执行平台，下发执行Id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionJobId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionJobId")]
         public string ExecutionJobId{ get; set; }
 
         /// <summary>
         /// <p>实例运行类型: 0: 普通运行, 1: 空跑运行</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceRunType")]
+        [Newtonsoft.Json.JsonProperty("InstanceRunType")]
         public ulong? InstanceRunType{ get; set; }
 
         /// <summary>
         /// <p>实例当前总生命周期数</p>
         /// </summary>
-        [JsonProperty("TotalLifeRound")]
+        [Newtonsoft.Json.JsonProperty("TotalLifeRound")]
         public long? TotalLifeRound{ get; set; }
 
         /// <summary>
         /// <p>任务类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public TaskTypeOpsDto TaskType{ get; set; }
 
         /// <summary>
         /// <p>资源组id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroup")]
         public string ResourceGroup{ get; set; }
 
         /// <summary>
         /// <p>Serverless 资源规格（CU）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServerlessResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("ServerlessResourceSpec")]
         public string ServerlessResourceSpec{ get; set; }
 
         /// <summary>
         /// <p>Serverless 镜像 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServerlessImageId")]
+        [Newtonsoft.Json.JsonProperty("ServerlessImageId")]
         public string ServerlessImageId{ get; set; }
 
         /// <summary>
         /// <p>Serverless 镜像名称，按镜像 ID 查询执行平台最新值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServerlessImageName")]
+        [Newtonsoft.Json.JsonProperty("ServerlessImageName")]
         public string ServerlessImageName{ get; set; }
 
 

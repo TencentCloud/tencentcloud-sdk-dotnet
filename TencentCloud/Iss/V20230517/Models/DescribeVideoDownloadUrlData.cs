@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVideoDownloadUrlData : AbstractModel
+    public class DescribeVideoDownloadUrlData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,21 +29,21 @@ namespace TencentCloud.Iss.V20230517.Models
         /// 录像文件下载采用分块传输编码，响应头Transfer-Encoding:chunked 
         /// 下载文件命名格式为{ChannelId}-{BeginTime}-{EndTime}.{FileType} 
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 实际下载录像的开始时间
         /// 注意：当请求中指定IsRespActualTime参数为true时，才有该字段
         /// </summary>
-        [JsonProperty("ActualBeginTime")]
+        [Newtonsoft.Json.JsonProperty("ActualBeginTime")]
         public string ActualBeginTime{ get; set; }
 
         /// <summary>
         /// 实际下载录像的结束时间
         /// 注意：当请求中指定IsRespActualTime参数为true时，才有该字段
         /// </summary>
-        [JsonProperty("ActualEndTime")]
+        [Newtonsoft.Json.JsonProperty("ActualEndTime")]
         public string ActualEndTime{ get; set; }
 
 

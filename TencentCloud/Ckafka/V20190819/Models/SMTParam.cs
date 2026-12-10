@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SMTParam : AbstractModel
+    public class SMTParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据处理KEY
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 操作，DATE系统预设-时间戳，CUSTOMIZE自定义，MAPPING映射，JSONPATH
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public string Operate{ get; set; }
 
         /// <summary>
         /// 数据类型，ORIGINAL原始，STRING，INT64，FLOAT64，BOOLEAN，MAP，ARRAY
         /// </summary>
-        [JsonProperty("SchemeType")]
+        [Newtonsoft.Json.JsonProperty("SchemeType")]
         public string SchemeType{ get; set; }
 
         /// <summary>
         /// 数据处理VALUE
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// VALUE处理
         /// </summary>
-        [JsonProperty("ValueOperate")]
+        [Newtonsoft.Json.JsonProperty("ValueOperate")]
         public ValueParam ValueOperate{ get; set; }
 
         /// <summary>
         /// 原始VALUE
         /// </summary>
-        [JsonProperty("OriginalValue")]
+        [Newtonsoft.Json.JsonProperty("OriginalValue")]
         public string OriginalValue{ get; set; }
 
         /// <summary>
         /// VALUE处理链
         /// </summary>
-        [JsonProperty("ValueOperates")]
+        [Newtonsoft.Json.JsonProperty("ValueOperates")]
         public ValueParam[] ValueOperates{ get; set; }
 
 

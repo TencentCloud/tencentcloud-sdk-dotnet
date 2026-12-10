@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cds.V20180420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateReportPdfRequest : AbstractModel
+    public class CreateReportPdfRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>报表 Id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

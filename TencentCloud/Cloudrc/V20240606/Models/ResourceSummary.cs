@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cloudrc.V20240606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceSummary : AbstractModel
+    public class ResourceSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>资源别名</p>
         /// </summary>
-        [JsonProperty("ResourceAlias")]
+        [Newtonsoft.Json.JsonProperty("ResourceAlias")]
         public string ResourceAlias{ get; set; }
 
         /// <summary>
         /// <p>uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public long? Uin{ get; set; }
 
         /// <summary>
         /// <p>资源类型</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>地域编码</p>
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// <p>可用区编码</p>
         /// </summary>
-        [JsonProperty("ZoneCode")]
+        [Newtonsoft.Json.JsonProperty("ZoneCode")]
         public string ZoneCode{ get; set; }
 
         /// <summary>
         /// <p>付费类型，包括后付费(0)、预付费(1)、预留实例(2)</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>资源创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>资源过期时间</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>内网IP</p>
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string[] PrivateIpAddress{ get; set; }
 
         /// <summary>
         /// <p>外网IP</p>
         /// </summary>
-        [JsonProperty("PublicIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddress")]
         public string[] PublicIpAddress{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L4DelRule : AbstractModel
+    public class L4DelRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 资源IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 规则Id
         /// </summary>
-        [JsonProperty("RuleIdList")]
+        [Newtonsoft.Json.JsonProperty("RuleIdList")]
         public string[] RuleIdList{ get; set; }
 
 

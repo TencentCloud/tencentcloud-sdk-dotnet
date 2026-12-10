@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployStrategyConf : AbstractModel
+    public class DeployStrategyConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总分批数
         /// </summary>
-        [JsonProperty("TotalBatchCount")]
+        [Newtonsoft.Json.JsonProperty("TotalBatchCount")]
         public long? TotalBatchCount{ get; set; }
 
         /// <summary>
         /// beta分批实例数
         /// </summary>
-        [JsonProperty("BetaBatchNum")]
+        [Newtonsoft.Json.JsonProperty("BetaBatchNum")]
         public long? BetaBatchNum{ get; set; }
 
         /// <summary>
         /// 分批策略：0-全自动，1-全手动，beta分批一定是手动的，这里的策略指定的是剩余批次
         /// </summary>
-        [JsonProperty("DeployStrategyType")]
+        [Newtonsoft.Json.JsonProperty("DeployStrategyType")]
         public long? DeployStrategyType{ get; set; }
 
         /// <summary>
         /// 每批暂停间隔
         /// </summary>
-        [JsonProperty("BatchInterval")]
+        [Newtonsoft.Json.JsonProperty("BatchInterval")]
         public long? BatchInterval{ get; set; }
 
 

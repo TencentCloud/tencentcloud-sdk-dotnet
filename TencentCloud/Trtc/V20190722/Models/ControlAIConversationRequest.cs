@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlAIConversationRequest : AbstractModel
+    public class ControlAIConversationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务唯一标识</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>控制命令，目前支持命令如下：- ServerPushText，服务端发送文本给AI机器人，AI机器人会播报该文本. - InvokeLLM，服务端发送文本给大模型，触发对话。- TransparentData，透传信息给客户端。</p>
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// <p>服务端发送播报文本命令，当Command为ServerPushText时必填</p>
         /// </summary>
-        [JsonProperty("ServerPushText")]
+        [Newtonsoft.Json.JsonProperty("ServerPushText")]
         public ServerPushText ServerPushText{ get; set; }
 
         /// <summary>
         /// <p>服务端发送命令主动请求大模型,当Command为InvokeLLM时会把content请求到大模型,头部增加X-Invoke-LLM=&quot;1&quot;</p>
         /// </summary>
-        [JsonProperty("InvokeLLM")]
+        [Newtonsoft.Json.JsonProperty("InvokeLLM")]
         public InvokeLLM InvokeLLM{ get; set; }
 
         /// <summary>
         /// <p>ai对话需要透传给客户端的信息</p>
         /// </summary>
-        [JsonProperty("TransparentData")]
+        [Newtonsoft.Json.JsonProperty("TransparentData")]
         public TransparentData TransparentData{ get; set; }
 
 

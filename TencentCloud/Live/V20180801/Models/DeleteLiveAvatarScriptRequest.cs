@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLiveAvatarScriptRequest : AbstractModel
+    public class DeleteLiveAvatarScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 话术ID。
         /// </summary>
-        [JsonProperty("ScriptId")]
+        [Newtonsoft.Json.JsonProperty("ScriptId")]
         public string ScriptId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceStatisticsResults : AbstractModel
+    public class ServiceStatisticsResults : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回结果
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public ServiceStatisticsResult[] Content{ get; set; }
 
         /// <summary>
         /// 条数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

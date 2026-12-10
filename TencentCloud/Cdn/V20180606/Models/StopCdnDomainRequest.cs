@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopCdnDomainRequest : AbstractModel
+    public class StopCdnDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// 域名需要为【已启动】状态
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRouteTableAssociatedInstancesRequest : AbstractModel
+    public class DescribeRouteTableAssociatedInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// VPN网关：`VPNGW`</li>
         /// <li>instance-id- String -（过滤条件）实例ID。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 一次查询最大返回的数量。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

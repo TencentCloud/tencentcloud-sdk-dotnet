@@ -17,86 +17,84 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountProductDetailStats : AbstractModel
+    public class AccountProductDetailStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 体检策略数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicyCount")]
+        [Newtonsoft.Json.JsonProperty("PolicyCount")]
         public long? PolicyCount{ get; set; }
 
         /// <summary>
         /// 待整改风险数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UntreatedRiskCount")]
+        [Newtonsoft.Json.JsonProperty("UntreatedRiskCount")]
         public long? UntreatedRiskCount{ get; set; }
 
         /// <summary>
         /// 总风险数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalRiskCount")]
+        [Newtonsoft.Json.JsonProperty("TotalRiskCount")]
         public long? TotalRiskCount{ get; set; }
 
         /// <summary>
         /// 已处置数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TreatedRiskCount")]
+        [Newtonsoft.Json.JsonProperty("TreatedRiskCount")]
         public long? TreatedRiskCount{ get; set; }
 
         /// <summary>
         /// 已忽略数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IgnoredRiskCount")]
+        [Newtonsoft.Json.JsonProperty("IgnoredRiskCount")]
         public long? IgnoredRiskCount{ get; set; }
 
         /// <summary>
         /// 整改率，如 50%，无需整改时为 无需整改
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RectifyRate")]
+        [Newtonsoft.Json.JsonProperty("RectifyRate")]
         public string RectifyRate{ get; set; }
 
         /// <summary>
         /// 最近一次体检时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
         /// <summary>
         /// 子类 ID 列表
         /// </summary>
-        [JsonProperty("SubcategoryIds")]
+        [Newtonsoft.Json.JsonProperty("SubcategoryIds")]
         public string[] SubcategoryIds{ get; set; }
 
         /// <summary>
         /// 是否超时未体检
         /// </summary>
-        [JsonProperty("IsOverdue")]
+        [Newtonsoft.Json.JsonProperty("IsOverdue")]
         public bool? IsOverdue{ get; set; }
 
 

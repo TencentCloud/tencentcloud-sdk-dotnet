@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobListRequest : AbstractModel
+    public class DescribeJobListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>页码，从1开始，默认为1.</p>
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// <p>每页返回数量，默认为10.</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>高级过滤条件列表，元素 Name 为过滤字段名（PascalCase，可用字段与操作符约束见各接口 Filters 说明），Values 为过滤值列表；未列入白名单或非 PascalCase 的 Name 报 InvalidParameter。</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>排序字段列表，元素 Field 为排序字段名（PascalCase，与响应字段命名对齐，可用字段见各接口 SortFields 说明），Order 为排序方向（ASC/DESC，不传默认 DESC）；未列入白名单或非 PascalCase 的 Field 报 InvalidParameter。</p>
         /// </summary>
-        [JsonProperty("SortFields")]
+        [Newtonsoft.Json.JsonProperty("SortFields")]
         public SortField[] SortFields{ get; set; }
 
         /// <summary>
         /// <p>创建时间下限（Unix 毫秒时间戳）。</p>
         /// </summary>
-        [JsonProperty("CreateTimeStart")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeStart")]
         public long? CreateTimeStart{ get; set; }
 
         /// <summary>
         /// <p>创建时间上限（Unix 毫秒时间戳）。</p>
         /// </summary>
-        [JsonProperty("CreateTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeEnd")]
         public long? CreateTimeEnd{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadMedicalFileRequest : AbstractModel
+    public class UploadMedicalFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件的字节内容。File与FileURL有一个不为空即可，若FileURL参数也存在，会只取File的内容。
         /// </summary>
-        [JsonProperty("File")]
+        [Newtonsoft.Json.JsonProperty("File")]
         public string File{ get; set; }
 
         /// <summary>
         /// 文件的URL地址。File与FileURL不能同时为空，若File参数也存在，会只取File的内容。
         /// </summary>
-        [JsonProperty("FileURL")]
+        [Newtonsoft.Json.JsonProperty("FileURL")]
         public string FileURL{ get; set; }
 
 

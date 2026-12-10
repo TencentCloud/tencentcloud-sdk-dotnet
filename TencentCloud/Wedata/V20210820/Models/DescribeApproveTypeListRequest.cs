@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApproveTypeListRequest : AbstractModel
+    public class DescribeApproveTypeListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型key
         /// </summary>
-        [JsonProperty("Classification")]
+        [Newtonsoft.Json.JsonProperty("Classification")]
         public string Classification{ get; set; }
 
 

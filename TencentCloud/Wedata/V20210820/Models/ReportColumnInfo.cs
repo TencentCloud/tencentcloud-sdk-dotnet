@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportColumnInfo : AbstractModel
+    public class ReportColumnInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段名称,字符长度128内
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 字段类型,字符长度128内
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 字段位置,1开始
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public long? Position{ get; set; }
 
         /// <summary>
         /// 字段描述,字符长度256内
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建时间戳,毫秒,为空默认当前时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间戳,毫秒,为空默认当前时间
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
 

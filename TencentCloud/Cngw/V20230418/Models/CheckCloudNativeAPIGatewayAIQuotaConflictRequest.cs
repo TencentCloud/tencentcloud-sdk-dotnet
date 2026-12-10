@@ -17,42 +17,58 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckCloudNativeAPIGatewayAIQuotaConflictRequest : AbstractModel
+    public class CheckCloudNativeAPIGatewayAIQuotaConflictRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>资源类型</p><p>枚举值：</p><ul><li>Consumer： 消费者</li><li>ConsumerGroup： 消费者组 / 组织节点</li><li>ModelService： 模型服务</li></ul>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>配额类型</p><p>枚举值：</p><ul><li>RequestCount： 请求数</li><li>TotalToken： 总token</li><li>Cost： 成本</li></ul>
         /// </summary>
-        [JsonProperty("QuotaType")]
+        [Newtonsoft.Json.JsonProperty("QuotaType")]
         public string QuotaType{ get; set; }
 
         /// <summary>
-        /// 配额周期：Day（日）、Week（周）、Month（月）、Year（年）、Unlimit（不按周期重置，不表示额度无限）。
+        /// <p>配额周期</p><p>枚举值：</p><ul><li>Day： 天</li><li>Week： 周</li><li>Month： 月</li><li>Year： 年</li></ul>
         /// </summary>
-        [JsonProperty("PeriodUnit")]
+        [Newtonsoft.Json.JsonProperty("PeriodUnit")]
         public string PeriodUnit{ get; set; }
 
         /// <summary>
         /// <p>资源 ID。Consumer 传消费者 ID；ResourceType=ConsumerGroup 时填写组织节点 UUID。</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
+
+        /// <summary>
+        /// <p>配额子资源类型</p><p>枚举值：</p><ul><li>ModelService： 模型服务</li><li>MCPServer： MCP服务</li><li>MCPTool： MCP工具</li></ul><p>默认值：ModelService</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SubResourceType")]
+        public string SubResourceType{ get; set; }
+
+        /// <summary>
+        /// <p>仅 ResourceType=User 时必填。Each 为每个用户配置独立额度，Specified 为一个指定用户配置独立额度。相同子资源类型、配额类型和周期下，启用的指定用户规则优先。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UserScope")]
+        public string UserScope{ get; set; }
+
+        /// <summary>
+        /// <p>UserScope=Specified 时必填一个用户 ID。UserScope=Each 时省略或传空串。去除首尾 ASCII 空白后长度为 1～128 字节，区分大小写，仅支持英文字母、数字和字符 _、-、.、@。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UserId")]
+        public string UserId{ get; set; }
 
 
         /// <summary>
@@ -65,6 +81,9 @@ namespace TencentCloud.Cngw.V20230418.Models
             this.SetParamSimple(map, prefix + "QuotaType", this.QuotaType);
             this.SetParamSimple(map, prefix + "PeriodUnit", this.PeriodUnit);
             this.SetParamSimple(map, prefix + "ResourceId", this.ResourceId);
+            this.SetParamSimple(map, prefix + "SubResourceType", this.SubResourceType);
+            this.SetParamSimple(map, prefix + "UserScope", this.UserScope);
+            this.SetParamSimple(map, prefix + "UserId", this.UserId);
         }
     }
 }

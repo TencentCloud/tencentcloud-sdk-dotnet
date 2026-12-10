@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageHotDetect : AbstractModel
+    public class ImageHotDetect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关键词明细
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
         /// <summary>
@@ -35,25 +33,25 @@ namespace TencentCloud.Cms.V20190321.Models
         /// 100：正常
         /// 20103：性感
         /// </summary>
-        [JsonProperty("EvilType")]
+        [Newtonsoft.Json.JsonProperty("EvilType")]
         public long? EvilType{ get; set; }
 
         /// <summary>
         /// 性感标签：性感特征中文描述
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string[] Labels{ get; set; }
 
         /// <summary>
         /// 性感分：分值范围 0-100，分数越高性感倾向越明显
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 处置判定 0：正常 1：可疑
         /// </summary>
-        [JsonProperty("HitFlag")]
+        [Newtonsoft.Json.JsonProperty("HitFlag")]
         public long? HitFlag{ get; set; }
 
 

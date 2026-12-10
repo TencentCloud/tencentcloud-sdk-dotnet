@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DstSubtitleInput : AbstractModel
+    public class DstSubtitleInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>外部翻译字幕信息。</p>
         /// </summary>
-        [JsonProperty("DstSubtitleInfo")]
+        [Newtonsoft.Json.JsonProperty("DstSubtitleInfo")]
         public MediaInputInfo DstSubtitleInfo{ get; set; }
 
 

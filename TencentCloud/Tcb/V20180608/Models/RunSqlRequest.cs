@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunSqlRequest : AbstractModel
+    public class RunSqlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要执行的SQL语句
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// 云开发环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 数据库连接器实例信息
         /// </summary>
-        [JsonProperty("DbInstance")]
+        [Newtonsoft.Json.JsonProperty("DbInstance")]
         public DbInstance DbInstance{ get; set; }
 
         /// <summary>
         /// 是否只读；当 `true` 时仅允许以 `SELECT/WITH/SHOW/DESCRIBE/DESC/EXPLAIN` 开头的 SQL
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public bool? ReadOnly{ get; set; }
 
 

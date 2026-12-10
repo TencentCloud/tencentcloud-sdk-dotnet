@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskStepInfo : AbstractModel
+    public class TaskStepInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 步骤名称
         /// </summary>
-        [JsonProperty("Step")]
+        [Newtonsoft.Json.JsonProperty("Step")]
         public string Step{ get; set; }
 
         /// <summary>
@@ -37,28 +35,28 @@ namespace TencentCloud.Cetcd.V20220325.Models
         /// success: 步骤成功完成
         /// failed: 步骤失败
         /// </summary>
-        [JsonProperty("LifeState")]
+        [Newtonsoft.Json.JsonProperty("LifeState")]
         public string LifeState{ get; set; }
 
         /// <summary>
         /// 步骤开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartAt")]
+        [Newtonsoft.Json.JsonProperty("StartAt")]
         public string StartAt{ get; set; }
 
         /// <summary>
         /// 步骤结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndAt")]
+        [Newtonsoft.Json.JsonProperty("EndAt")]
         public string EndAt{ get; set; }
 
         /// <summary>
         /// 若步骤生命周期为failed,则此字段显示错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailedMsg")]
+        [Newtonsoft.Json.JsonProperty("FailedMsg")]
         public string FailedMsg{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackUpJobDisplay : AbstractModel
+    public class BackUpJobDisplay : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份任务id
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// 备份任务名
         /// </summary>
-        [JsonProperty("Snapshot")]
+        [Newtonsoft.Json.JsonProperty("Snapshot")]
         public string Snapshot{ get; set; }
 
         /// <summary>
         /// 任务类型(元数据),(数据)
         /// </summary>
-        [JsonProperty("BackUpType")]
+        [Newtonsoft.Json.JsonProperty("BackUpType")]
         public string BackUpType{ get; set; }
 
         /// <summary>
         /// 备份数据量
         /// </summary>
-        [JsonProperty("BackUpSize")]
+        [Newtonsoft.Json.JsonProperty("BackUpSize")]
         public long? BackUpSize{ get; set; }
 
         /// <summary>
         /// 任务创建时间
         /// </summary>
-        [JsonProperty("BackUpTime")]
+        [Newtonsoft.Json.JsonProperty("BackUpTime")]
         public string BackUpTime{ get; set; }
 
         /// <summary>
         /// 任务过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 任务状态
         /// </summary>
-        [JsonProperty("JobStatus")]
+        [Newtonsoft.Json.JsonProperty("JobStatus")]
         public string JobStatus{ get; set; }
 
         /// <summary>
         /// 处理数据量
         /// </summary>
-        [JsonProperty("ProcessSize")]
+        [Newtonsoft.Json.JsonProperty("ProcessSize")]
         public long? ProcessSize{ get; set; }
 
         /// <summary>
         /// 错误原因
         /// </summary>
-        [JsonProperty("ErrorReason")]
+        [Newtonsoft.Json.JsonProperty("ErrorReason")]
         public string ErrorReason{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSecurityIPGroupRequest : AbstractModel
+    public class CreateSecurityIPGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 Id。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// IP 组信息。
         /// </summary>
-        [JsonProperty("IPGroup")]
+        [Newtonsoft.Json.JsonProperty("IPGroup")]
         public IPGroup IPGroup{ get; set; }
 
 

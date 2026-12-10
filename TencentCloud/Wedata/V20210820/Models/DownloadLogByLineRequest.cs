@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadLogByLineRequest : AbstractModel
+    public class DownloadLogByLineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始行
         /// </summary>
-        [JsonProperty("StartLine")]
+        [Newtonsoft.Json.JsonProperty("StartLine")]
         public long? StartLine{ get; set; }
 
         /// <summary>
         /// 读取行
         /// </summary>
-        [JsonProperty("LineCount")]
+        [Newtonsoft.Json.JsonProperty("LineCount")]
         public long? LineCount{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 实例运行时间
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// 任务详情id，用于读取切分的日志文件
         /// </summary>
-        [JsonProperty("DetailId")]
+        [Newtonsoft.Json.JsonProperty("DetailId")]
         public string DetailId{ get; set; }
 
         /// <summary>
         /// base64编码的文件路径
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// 任务记录id
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// 子job id
         /// </summary>
-        [JsonProperty("SubJobId")]
+        [Newtonsoft.Json.JsonProperty("SubJobId")]
         public string SubJobId{ get; set; }
 
         /// <summary>
         /// hiveSql:34,sparkSql:36 dlcSql: 32
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public string JobType{ get; set; }
 
         /// <summary>
         /// true:解析错误信息。false:不解析错误信息
         /// </summary>
-        [JsonProperty("ParseErrorTip")]
+        [Newtonsoft.Json.JsonProperty("ParseErrorTip")]
         public bool? ParseErrorTip{ get; set; }
 
         /// <summary>
         /// log 0 code 1 result 2 custo 3
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public long? FileType{ get; set; }
 
         /// <summary>
         /// 查询文件标志：0: 从执行机获取，1: 从cos获取，获取不到会再从执行机获取
         /// </summary>
-        [JsonProperty("QueryFileFlag")]
+        [Newtonsoft.Json.JsonProperty("QueryFileFlag")]
         public long? QueryFileFlag{ get; set; }
 
         /// <summary>
         /// 透传字段，如果queryFileFlag为1，则ext回作为上一页的分页标识offset
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
 

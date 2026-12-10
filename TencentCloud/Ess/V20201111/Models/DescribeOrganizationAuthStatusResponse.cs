@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrganizationAuthStatusResponse : AbstractModel
+    public class DescribeOrganizationAuthStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业是否已认证
         /// </summary>
-        [JsonProperty("IsVerified")]
+        [Newtonsoft.Json.JsonProperty("IsVerified")]
         public bool? IsVerified{ get; set; }
 
         /// <summary>
         /// 企业认证状态 0-未认证 1-认证中 2-已认证
         /// </summary>
-        [JsonProperty("AuthStatus")]
+        [Newtonsoft.Json.JsonProperty("AuthStatus")]
         public long? AuthStatus{ get; set; }
 
         /// <summary>
         /// 企业认证信息
         /// </summary>
-        [JsonProperty("AuthRecords")]
+        [Newtonsoft.Json.JsonProperty("AuthRecords")]
         public AuthRecord[] AuthRecords{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 可登录腾讯电子签控制台，在 "更多"->"企业设置"->"企业中心"- 中查看企业电子签账号。
         /// p.s. 只有当前企业认证成功的时候返回
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAccessKeyRequest : AbstractModel
+    public class DeleteAccessKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定需要删除的AccessKeyId
         /// </summary>
-        [JsonProperty("AccessKeyId")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyId")]
         public string AccessKeyId{ get; set; }
 
         /// <summary>
         /// 指定用户Uin，不填默认为当前用户删除访问密钥
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public ulong? TargetUin{ get; set; }
 
 

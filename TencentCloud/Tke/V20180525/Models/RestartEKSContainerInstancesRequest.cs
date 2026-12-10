@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartEKSContainerInstancesRequest : AbstractModel
+    public class RestartEKSContainerInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EKS instance ids
         /// </summary>
-        [JsonProperty("EksCiIds")]
+        [Newtonsoft.Json.JsonProperty("EksCiIds")]
         public string[] EksCiIds{ get; set; }
 
 

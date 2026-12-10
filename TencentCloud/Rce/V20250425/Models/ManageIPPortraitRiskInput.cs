@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rce.V20250425.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManageIPPortraitRiskInput : AbstractModel
+    public class ManageIPPortraitRiskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户公网ip（仅支持IPv4）</p>
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
         /// <p>渠道号<br>1：pc<br>2：H5<br>3：app<br>4：ott</p>
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public long? Channel{ get; set; }
 
 

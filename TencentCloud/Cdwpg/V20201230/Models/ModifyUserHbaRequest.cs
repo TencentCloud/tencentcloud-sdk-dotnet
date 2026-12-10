@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserHbaRequest : AbstractModel
+    public class ModifyUserHbaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// hba数组
         /// </summary>
-        [JsonProperty("HbaConfigs")]
+        [Newtonsoft.Json.JsonProperty("HbaConfigs")]
         public HbaConfig[] HbaConfigs{ get; set; }
 
 

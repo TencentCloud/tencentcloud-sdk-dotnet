@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HttpHeaderPathRule : AbstractModel
+    public class HttpHeaderPathRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,14 +29,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// add：增加。增加指定的头部参数，默认允许重复添加，即重复添加相同的头部（注：重复添加可能会影响浏览器响应，请优先使用set操作）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeaderMode")]
+        [Newtonsoft.Json.JsonProperty("HeaderMode")]
         public string HeaderMode{ get; set; }
 
         /// <summary>
         /// http 头部名称，最多可设置 100 个字符
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeaderName")]
+        [Newtonsoft.Json.JsonProperty("HeaderName")]
         public string HeaderName{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Mode 为 add/set 时必填
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeaderValue")]
+        [Newtonsoft.Json.JsonProperty("HeaderValue")]
         public string HeaderValue{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// path：指定绝对路径生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// path 时填充绝对路径，如 /xxx/test.html
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
 

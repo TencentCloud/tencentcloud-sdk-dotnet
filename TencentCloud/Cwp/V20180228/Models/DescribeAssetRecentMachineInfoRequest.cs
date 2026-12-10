@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetRecentMachineInfoRequest : AbstractModel
+    public class DescribeAssetRecentMachineInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间，如：2020-09-22
         /// </summary>
-        [JsonProperty("BeginDate")]
+        [Newtonsoft.Json.JsonProperty("BeginDate")]
         public string BeginDate{ get; set; }
 
         /// <summary>
         /// 结束时间，如：2020-09-22
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
 

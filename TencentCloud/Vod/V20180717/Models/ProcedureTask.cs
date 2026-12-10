@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcedureTask : AbstractModel
+    public class ProcedureTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音视频处理任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -35,20 +33,20 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>PROCESSING：处理中；</li>
         /// <li>FINISH：已完成。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 已弃用，请使用各个具体任务的 ErrCode。
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         [System.Obsolete]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// 已弃用，请使用各个具体任务的 Message。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         [System.Obsolete]
         public string Message{ get; set; }
 
@@ -57,7 +55,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>若流程由 [ProcessMedia](https://cloud.tencent.com/document/product/266/33427) 发起，该字段表示 [MediaInfo](https://cloud.tencent.com/document/product/266/31773#MediaInfo) 的 FileId；</li>
         /// <li>若流程由 [ProcessMediaByUrl](https://cloud.tencent.com/document/product/266/33426) 发起，该字段表示 [MediaInputInfo](https://cloud.tencent.com/document/product/266/31773#MediaInputInfo) 的 Id。</li>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>若流程由 [ProcessMedia](https://cloud.tencent.com/document/product/266/33427) 发起，该字段表示 [MediaInfo](https://cloud.tencent.com/document/product/266/31773#MediaInfo) 的 BasicInfo.Name；</li>
         /// <li>若流程由 [ProcessMediaByUrl](https://cloud.tencent.com/document/product/266/33426) 发起，该字段表示 [MediaInputInfo](https://cloud.tencent.com/document/product/266/31773#MediaInputInfo) 的 Name。</li>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
@@ -73,44 +71,44 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>若流程由 [ProcessMedia](https://cloud.tencent.com/document/product/266/33427) 发起，该字段表示 [MediaInfo](https://cloud.tencent.com/document/product/266/31773#MediaInfo) 的 BasicInfo.MediaUrl；</li>
         /// <li>若流程由 [ProcessMediaByUrl](https://cloud.tencent.com/document/product/266/33426) 发起，该字段表示 [MediaInputInfo](https://cloud.tencent.com/document/product/266/31773#MediaInputInfo) 的 Url。</li>
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// 原始音视频的元信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public MediaMetaData MetaData{ get; set; }
 
         /// <summary>
         /// 音视频处理任务的执行状态与结果。
         /// </summary>
-        [JsonProperty("MediaProcessResultSet")]
+        [Newtonsoft.Json.JsonProperty("MediaProcessResultSet")]
         public MediaProcessTaskResult[] MediaProcessResultSet{ get; set; }
 
         /// <summary>
         /// 音视频审核任务的执行状态与结果。
         /// </summary>
-        [JsonProperty("AiContentReviewResultSet")]
+        [Newtonsoft.Json.JsonProperty("AiContentReviewResultSet")]
         public AiContentReviewResult[] AiContentReviewResultSet{ get; set; }
 
         /// <summary>
         /// 音视频内容分析任务的执行状态与结果。
         /// </summary>
-        [JsonProperty("AiAnalysisResultSet")]
+        [Newtonsoft.Json.JsonProperty("AiAnalysisResultSet")]
         public AiAnalysisResult[] AiAnalysisResultSet{ get; set; }
 
         /// <summary>
         /// 音视频内容识别任务的执行状态与结果。
         /// </summary>
-        [JsonProperty("AiRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("AiRecognitionResultSet")]
         public AiRecognitionResult[] AiRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// 任务流的优先级，取值范围为 [-10, 10]。
         /// </summary>
-        [JsonProperty("TasksPriority")]
+        [Newtonsoft.Json.JsonProperty("TasksPriority")]
         public long? TasksPriority{ get; set; }
 
         /// <summary>
@@ -119,33 +117,33 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Change：只要任务流中每个子任务的状态发生变化，都进行事件通知；</li>
         /// <li>None：不接受该任务流回调。</li>
         /// </summary>
-        [JsonProperty("TasksNotifyMode")]
+        [Newtonsoft.Json.JsonProperty("TasksNotifyMode")]
         public string TasksNotifyMode{ get; set; }
 
         /// <summary>
         /// 来源上下文，用于透传用户请求信息，任务流状态变更回调将返回该字段值，最长 1000 个字符。
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
         /// <summary>
         /// 用于去重的识别码，如果七天内曾有过相同的识别码的请求，则本次的请求会返回错误。最长 50 个字符，不带或者带空字符串表示不做去重。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 操作者。取值范围：
         /// <li>System: 表示系统触发。</li>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 操作类型。取值范围：
         /// <li>TSC: 表示使用极速高清进行智能降码。</li>
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
 

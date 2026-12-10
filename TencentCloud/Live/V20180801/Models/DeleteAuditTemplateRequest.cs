@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAuditTemplateRequest : AbstractModel
+    public class DeleteAuditTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>审核模板 ID 。</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
 

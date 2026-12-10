@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsedDetail : AbstractModel
+    public class UsedDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量包唯一ID
         /// </summary>
-        [JsonProperty("TrafficPackageId")]
+        [Newtonsoft.Json.JsonProperty("TrafficPackageId")]
         public string TrafficPackageId{ get; set; }
 
         /// <summary>
         /// 流量包名称
         /// </summary>
-        [JsonProperty("TrafficPackageName")]
+        [Newtonsoft.Json.JsonProperty("TrafficPackageName")]
         public string TrafficPackageName{ get; set; }
 
         /// <summary>
         /// 流量包总量
         /// </summary>
-        [JsonProperty("TotalAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalAmount")]
         public TrafficFlow TotalAmount{ get; set; }
 
         /// <summary>
         /// 本次抵扣
         /// </summary>
-        [JsonProperty("Deduction")]
+        [Newtonsoft.Json.JsonProperty("Deduction")]
         public TrafficFlow Deduction{ get; set; }
 
         /// <summary>
         /// 本次抵扣后剩余量
         /// </summary>
-        [JsonProperty("RemainingAmount")]
+        [Newtonsoft.Json.JsonProperty("RemainingAmount")]
         public TrafficFlow RemainingAmount{ get; set; }
 
         /// <summary>
         /// 抵扣时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 资源类型。可选值: EIP, BWP, LB
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源名称
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 流量包到期时间
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
 

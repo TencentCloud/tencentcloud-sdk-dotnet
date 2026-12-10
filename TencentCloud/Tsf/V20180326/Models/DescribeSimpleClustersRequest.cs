@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSimpleClustersRequest : AbstractModel
+    public class DescribeSimpleClustersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要查询的集群ID列表，不填或不传入时查询所有内容
         /// </summary>
-        [JsonProperty("ClusterIdList")]
+        [Newtonsoft.Json.JsonProperty("ClusterIdList")]
         public string[] ClusterIdList{ get; set; }
 
         /// <summary>
         /// 需要查询的集群类型，不填或不传入时查询所有内容
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 查询偏移量，默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页个数，默认为20， 取值应为1~50
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 对id和name进行关键词过滤
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// 是否关闭鉴权
         /// </summary>
-        [JsonProperty("DisableProgramAuthCheck")]
+        [Newtonsoft.Json.JsonProperty("DisableProgramAuthCheck")]
         public bool? DisableProgramAuthCheck{ get; set; }
 
 

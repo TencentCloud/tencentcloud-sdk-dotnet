@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotvideo.V20201215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadFirmwareRequest : AbstractModel
+    public class UploadFirmwareRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductID")]
+        [Newtonsoft.Json.JsonProperty("ProductID")]
         public string ProductID{ get; set; }
 
         /// <summary>
         /// 固件版本号
         /// </summary>
-        [JsonProperty("FirmwareVersion")]
+        [Newtonsoft.Json.JsonProperty("FirmwareVersion")]
         public string FirmwareVersion{ get; set; }
 
         /// <summary>
         /// 固件的MD5值
         /// </summary>
-        [JsonProperty("Md5sum")]
+        [Newtonsoft.Json.JsonProperty("Md5sum")]
         public string Md5sum{ get; set; }
 
         /// <summary>
         /// 固件的大小
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// 固件名称
         /// </summary>
-        [JsonProperty("FirmwareName")]
+        [Newtonsoft.Json.JsonProperty("FirmwareName")]
         public string FirmwareName{ get; set; }
 
         /// <summary>
         /// 固件描述
         /// </summary>
-        [JsonProperty("FirmwareDescription")]
+        [Newtonsoft.Json.JsonProperty("FirmwareDescription")]
         public string FirmwareDescription{ get; set; }
 
 

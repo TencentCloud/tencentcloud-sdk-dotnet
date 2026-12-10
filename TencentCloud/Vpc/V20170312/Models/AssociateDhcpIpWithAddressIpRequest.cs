@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateDhcpIpWithAddressIpRequest : AbstractModel
+    public class AssociateDhcpIpWithAddressIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `DhcpIp`唯一`ID`，形如：`dhcpip-9o233uri`。必须是没有绑定`EIP`的`DhcpIp`
         /// </summary>
-        [JsonProperty("DhcpIpId")]
+        [Newtonsoft.Json.JsonProperty("DhcpIpId")]
         public string DhcpIpId{ get; set; }
 
         /// <summary>
         /// 弹性公网`IP`。必须是没有绑定`DhcpIp`的`EIP`
         /// </summary>
-        [JsonProperty("AddressIp")]
+        [Newtonsoft.Json.JsonProperty("AddressIp")]
         public string AddressIp{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetryReleaseRequest : AbstractModel
+    public class RetryReleaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 发布任务ID
         /// </summary>
-        [JsonProperty("ReleaseId")]
+        [Newtonsoft.Json.JsonProperty("ReleaseId")]
         public string ReleaseId{ get; set; }
 
 

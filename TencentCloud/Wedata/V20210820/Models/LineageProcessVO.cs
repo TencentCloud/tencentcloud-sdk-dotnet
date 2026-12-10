@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineageProcessVO : AbstractModel
+    public class LineageProcessVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 原始唯一ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public string ProcessId{ get; set; }
 
         /// <summary>
         /// 任务类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public string ProcessType{ get; set; }
 
         /// <summary>
         /// 任务子类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessSubType")]
+        [Newtonsoft.Json.JsonProperty("ProcessSubType")]
         public string ProcessSubType{ get; set; }
 
         /// <summary>
         /// 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 唯一ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QualifiedId")]
+        [Newtonsoft.Json.JsonProperty("QualifiedId")]
         public string QualifiedId{ get; set; }
 
         /// <summary>
         /// 来源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 额外扩展参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessProperties")]
+        [Newtonsoft.Json.JsonProperty("ProcessProperties")]
         public LineageProperty[] ProcessProperties{ get; set; }
 
 

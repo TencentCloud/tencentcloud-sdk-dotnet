@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginPullTimeout : AbstractModel
+    public class OriginPullTimeout : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回源建连超时时间，单位为秒，要求5~60之间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnectTimeout")]
         public ulong? ConnectTimeout{ get; set; }
 
         /// <summary>
         /// 回源接收超时时间，单位为秒，要求10 ~ 300之间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiveTimeout")]
+        [Newtonsoft.Json.JsonProperty("ReceiveTimeout")]
         public ulong? ReceiveTimeout{ get; set; }
 
 

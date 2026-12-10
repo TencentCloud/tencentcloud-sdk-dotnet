@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ArithmeticOCRRequest : AbstractModel
+    public class ArithmeticOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 支持的图片大小：所下载图片经Base64编码后不超过 7M。图片下载时间不超过 3 秒。
         /// 图片的 ImageUrl、ImageBase64 必须提供一个，如果都提供，只使用 ImageUrl。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
@@ -40,43 +38,43 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 图片存储于腾讯云的 Url 可保障更高的下载速度和稳定性，建议图片存储于腾讯云。
         /// 非腾讯云存储的 Url 速度和稳定性可能受一定影响。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 用于选择是否支持横屏拍摄。打开则支持横屏拍摄图片角度判断，角度信息在返回参数的angle中，默认值为true
         /// </summary>
-        [JsonProperty("SupportHorizontalImage")]
+        [Newtonsoft.Json.JsonProperty("SupportHorizontalImage")]
         public bool? SupportHorizontalImage{ get; set; }
 
         /// <summary>
         /// 是否拒绝非速算图，打开则拒绝非速算图(注：非速算图是指风景人物等明显不是速算图片的图片)，默认值为false
         /// </summary>
-        [JsonProperty("RejectNonArithmeticPic")]
+        [Newtonsoft.Json.JsonProperty("RejectNonArithmeticPic")]
         public bool? RejectNonArithmeticPic{ get; set; }
 
         /// <summary>
         /// 是否展开耦合算式中的竖式计算，默认值为false
         /// </summary>
-        [JsonProperty("EnableDispRelatedVertical")]
+        [Newtonsoft.Json.JsonProperty("EnableDispRelatedVertical")]
         public bool? EnableDispRelatedVertical{ get; set; }
 
         /// <summary>
         /// 是否展示竖式算式的中间结果和格式控制字符，默认值为false
         /// </summary>
-        [JsonProperty("EnableDispMidResult")]
+        [Newtonsoft.Json.JsonProperty("EnableDispMidResult")]
         public bool? EnableDispMidResult{ get; set; }
 
         /// <summary>
         /// 是否开启pdf识别，默认值为true
         /// </summary>
-        [JsonProperty("EnablePdfRecognize")]
+        [Newtonsoft.Json.JsonProperty("EnablePdfRecognize")]
         public bool? EnablePdfRecognize{ get; set; }
 
         /// <summary>
         /// pdf页码，从0开始，默认为0
         /// </summary>
-        [JsonProperty("PdfPageIndex")]
+        [Newtonsoft.Json.JsonProperty("PdfPageIndex")]
         public long? PdfPageIndex{ get; set; }
 
 

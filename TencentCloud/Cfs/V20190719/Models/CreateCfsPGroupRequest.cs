@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCfsPGroupRequest : AbstractModel
+    public class CreateCfsPGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限组名称，1-64个字符且只能为中文，字母，数字，下划线或横线
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 权限组描述信息，1-255个字符
         /// </summary>
-        [JsonProperty("DescInfo")]
+        [Newtonsoft.Json.JsonProperty("DescInfo")]
         public string DescInfo{ get; set; }
 
 

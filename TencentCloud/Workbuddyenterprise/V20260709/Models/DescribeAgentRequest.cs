@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentRequest : AbstractModel
+    public class DescribeAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent 业务 ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
 

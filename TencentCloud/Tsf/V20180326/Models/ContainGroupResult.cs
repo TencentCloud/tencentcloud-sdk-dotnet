@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainGroupResult : AbstractModel
+    public class ContainGroupResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部署组列表
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public ContainGroup[] Content{ get; set; }
 
         /// <summary>
         /// 总记录数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

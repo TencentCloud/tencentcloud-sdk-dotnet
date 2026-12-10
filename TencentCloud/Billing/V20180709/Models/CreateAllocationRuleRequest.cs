@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAllocationRuleRequest : AbstractModel
+    public class CreateAllocationRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>公摊规则列表</p>
         /// </summary>
-        [JsonProperty("RuleList")]
+        [Newtonsoft.Json.JsonProperty("RuleList")]
         public AllocationRulesSummary RuleList{ get; set; }
 
         /// <summary>
         /// <p>月份，不传默认当前月</p>
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
 

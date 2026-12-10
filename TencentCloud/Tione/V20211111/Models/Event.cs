@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Event : AbstractModel
+    public class Event : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件的id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 事件的具体信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 事件第一次发生的时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstTimestamp")]
+        [Newtonsoft.Json.JsonProperty("FirstTimestamp")]
         public string FirstTimestamp{ get; set; }
 
         /// <summary>
         /// 事件最后一次发生的时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastTimestamp")]
         public string LastTimestamp{ get; set; }
 
         /// <summary>
         /// 事件发生的次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 事件的类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 事件关联的资源的类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceKind")]
+        [Newtonsoft.Json.JsonProperty("ResourceKind")]
         public string ResourceKind{ get; set; }
 
         /// <summary>
         /// 事件关联的资源的名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
 

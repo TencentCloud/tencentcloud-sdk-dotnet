@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveRecordTemplateRequest : AbstractModel
+    public class CreateLiveRecordTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HLS配置参数，和MP4Configure需要二选一必填。
         /// </summary>
-        [JsonProperty("HLSConfigure")]
+        [Newtonsoft.Json.JsonProperty("HLSConfigure")]
         public HLSConfigureInfo HLSConfigure{ get; set; }
 
         /// <summary>
         /// MP4配置参数，和HLSConfigure需要二选一必填。
         /// </summary>
-        [JsonProperty("MP4Configure")]
+        [Newtonsoft.Json.JsonProperty("MP4Configure")]
         public MP4ConfigureInfo MP4Configure{ get; set; }
 
         /// <summary>
         /// 录制模板名称，长度限制：64 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模板描述信息，长度限制：256 个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 录制类型，取值为video（音视频录制）、audio（纯音频录制）、auto（自动探测）。不填时默认值为video。
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
 

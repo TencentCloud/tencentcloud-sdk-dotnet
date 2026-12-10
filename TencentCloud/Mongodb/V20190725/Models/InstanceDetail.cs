@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceDetail : AbstractModel
+    public class InstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 1：包年包月。
         /// - 0：按量计费。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// 项目 ID。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
@@ -55,19 +53,19 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 0：副本集实例。
         /// - 1：分片实例。
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public ulong? ClusterType{ get; set; }
 
         /// <summary>
         /// 地域信息。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 可用区信息。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
@@ -75,19 +73,19 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 0：基础网络。
         /// - 1：私有网络。
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public ulong? NetType{ get; set; }
 
         /// <summary>
         /// 私有网络的ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络的子网ID。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
@@ -98,31 +96,31 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - -2：已隔离（包年包月）。
         /// - -3：已隔离（按量计费）。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 实例IP。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 端口号。
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public ulong? Vport{ get; set; }
 
         /// <summary>
         /// 实例创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 实例到期时间。
         /// </summary>
-        [JsonProperty("DeadLine")]
+        [Newtonsoft.Json.JsonProperty("DeadLine")]
         public string DeadLine{ get; set; }
 
         /// <summary>
@@ -136,25 +134,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MONGO_70_WT：MongoDB 7.0 WiredTiger存储引擎版本。
         /// - MONGO_80_WT：MongoDB 8.0 WiredTiger存储引擎版本。
         /// </summary>
-        [JsonProperty("MongoVersion")]
+        [Newtonsoft.Json.JsonProperty("MongoVersion")]
         public string MongoVersion{ get; set; }
 
         /// <summary>
         /// 实例内存规格，单位：MB。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// 实例磁盘规格，单位：MB。
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public ulong? Volume{ get; set; }
 
         /// <summary>
         /// 实例 CPU 核心数。
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public ulong? CpuNum{ get; set; }
 
         /// <summary>
@@ -162,19 +160,19 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - HIO10G：通用高 HIO 万兆型。
         /// - HCD：云盘版类型。
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// 实例从节点数。
         /// </summary>
-        [JsonProperty("SecondaryNum")]
+        [Newtonsoft.Json.JsonProperty("SecondaryNum")]
         public ulong? SecondaryNum{ get; set; }
 
         /// <summary>
         /// 实例分片数。
         /// </summary>
-        [JsonProperty("ReplicationSetNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicationSetNum")]
         public ulong? ReplicationSetNum{ get; set; }
 
         /// <summary>
@@ -183,79 +181,79 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 1：自动续费。
         /// - 2：确认不续费。
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 已用容量，单位：MB。
         /// </summary>
-        [JsonProperty("UsedVolume")]
+        [Newtonsoft.Json.JsonProperty("UsedVolume")]
         public ulong? UsedVolume{ get; set; }
 
         /// <summary>
         /// 维护窗口起始时间。
         /// </summary>
-        [JsonProperty("MaintenanceStart")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceStart")]
         public string MaintenanceStart{ get; set; }
 
         /// <summary>
         /// 维护窗口结束时间。
         /// </summary>
-        [JsonProperty("MaintenanceEnd")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceEnd")]
         public string MaintenanceEnd{ get; set; }
 
         /// <summary>
         /// 分片信息。
         /// </summary>
-        [JsonProperty("ReplicaSets")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSets")]
         public ShardInfo[] ReplicaSets{ get; set; }
 
         /// <summary>
         /// 只读实例信息。
         /// </summary>
-        [JsonProperty("ReadonlyInstances")]
+        [Newtonsoft.Json.JsonProperty("ReadonlyInstances")]
         public DBInstanceInfo[] ReadonlyInstances{ get; set; }
 
         /// <summary>
         /// 灾备实例信息。
         /// </summary>
-        [JsonProperty("StandbyInstances")]
+        [Newtonsoft.Json.JsonProperty("StandbyInstances")]
         public DBInstanceInfo[] StandbyInstances{ get; set; }
 
         /// <summary>
         /// 临时实例信息。
         /// </summary>
-        [JsonProperty("CloneInstances")]
+        [Newtonsoft.Json.JsonProperty("CloneInstances")]
         public DBInstanceInfo[] CloneInstances{ get; set; }
 
         /// <summary>
         /// 关联实例信息，对于正式实例，该字段表示它的临时实例信息；对于临时实例，则表示它的正式实例信息;如果为只读/灾备实例,则表示他的主实例信息。
         /// </summary>
-        [JsonProperty("RelatedInstance")]
+        [Newtonsoft.Json.JsonProperty("RelatedInstance")]
         public DBInstanceInfo RelatedInstance{ get; set; }
 
         /// <summary>
         /// 实例标签信息集合。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 实例版本标记。
         /// </summary>
-        [JsonProperty("InstanceVer")]
+        [Newtonsoft.Json.JsonProperty("InstanceVer")]
         public ulong? InstanceVer{ get; set; }
 
         /// <summary>
         /// 实例版本标记。
         /// </summary>
-        [JsonProperty("ClusterVer")]
+        [Newtonsoft.Json.JsonProperty("ClusterVer")]
         public ulong? ClusterVer{ get; set; }
 
         /// <summary>
         /// 协议信息：mongodb。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public ulong? Protocol{ get; set; }
 
         /// <summary>
@@ -266,73 +264,73 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 3：只读实例。
         /// - -1：同时包括正式实例、只读实例与灾备实例。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
         /// 实例状态描述。
         /// </summary>
-        [JsonProperty("InstanceStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatusDesc")]
         public string InstanceStatusDesc{ get; set; }
 
         /// <summary>
         /// 实例对应的物理实例 ID。回档并替换过的实例有不同的 InstanceId 和 RealInstanceId，从 barad 获取监控数据等场景下需要用物理 ID 获取。
         /// </summary>
-        [JsonProperty("RealInstanceId")]
+        [Newtonsoft.Json.JsonProperty("RealInstanceId")]
         public string RealInstanceId{ get; set; }
 
         /// <summary>
         /// 实例当前可用区信息。
         /// </summary>
-        [JsonProperty("ZoneList")]
+        [Newtonsoft.Json.JsonProperty("ZoneList")]
         public string[] ZoneList{ get; set; }
 
         /// <summary>
         /// mongos 节点个数。
         /// </summary>
-        [JsonProperty("MongosNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MongosNodeNum")]
         public ulong? MongosNodeNum{ get; set; }
 
         /// <summary>
         /// mongos 节点内存。单位：MB。
         /// </summary>
-        [JsonProperty("MongosMemory")]
+        [Newtonsoft.Json.JsonProperty("MongosMemory")]
         public ulong? MongosMemory{ get; set; }
 
         /// <summary>
         /// mongos 节点 CPU 核数。
         /// </summary>
-        [JsonProperty("MongosCpuNum")]
+        [Newtonsoft.Json.JsonProperty("MongosCpuNum")]
         public ulong? MongosCpuNum{ get; set; }
 
         /// <summary>
         /// Config Server节点个数。
         /// </summary>
-        [JsonProperty("ConfigServerNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ConfigServerNodeNum")]
         public ulong? ConfigServerNodeNum{ get; set; }
 
         /// <summary>
         /// Config Server节点内存。单位：MB。
         /// </summary>
-        [JsonProperty("ConfigServerMemory")]
+        [Newtonsoft.Json.JsonProperty("ConfigServerMemory")]
         public ulong? ConfigServerMemory{ get; set; }
 
         /// <summary>
         /// Config Server节点磁盘大小。单位：MB。
         /// </summary>
-        [JsonProperty("ConfigServerVolume")]
+        [Newtonsoft.Json.JsonProperty("ConfigServerVolume")]
         public ulong? ConfigServerVolume{ get; set; }
 
         /// <summary>
         /// Config Server 节点 CPU 核数。
         /// </summary>
-        [JsonProperty("ConfigServerCpuNum")]
+        [Newtonsoft.Json.JsonProperty("ConfigServerCpuNum")]
         public ulong? ConfigServerCpuNum{ get; set; }
 
         /// <summary>
         /// readonly节点个数。
         /// </summary>
-        [JsonProperty("ReadonlyNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ReadonlyNodeNum")]
         public ulong? ReadonlyNodeNum{ get; set; }
 
 

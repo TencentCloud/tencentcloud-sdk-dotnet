@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNetworkAclRequest : AbstractModel
+    public class CreateNetworkAclRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC实例ID。可通过<a href="https://cloud.tencent.com/document/product/215/15778">DescribeVpcs</a>接口返回值中的VpcId获取。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 网络ACL名称，最大长度不能超过60个字节。
         /// </summary>
-        [JsonProperty("NetworkAclName")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclName")]
         public string NetworkAclName{ get; set; }
 
         /// <summary>
         /// 网络ACL类型，三元组(TRIPLE)或五元组(QUINTUPLE)。默认值三元组(TRIPLE)。
         /// </summary>
-        [JsonProperty("NetworkAclType")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclType")]
         public string NetworkAclType{ get; set; }
 
         /// <summary>
         /// 指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

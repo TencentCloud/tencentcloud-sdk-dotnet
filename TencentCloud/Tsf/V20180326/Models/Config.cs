@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Config : AbstractModel
+    public class Config : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置项ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// 配置项名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// 配置项版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigVersion")]
+        [Newtonsoft.Json.JsonProperty("ConfigVersion")]
         public string ConfigVersion{ get; set; }
 
         /// <summary>
         /// 配置项版本描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigVersionDesc")]
+        [Newtonsoft.Json.JsonProperty("ConfigVersionDesc")]
         public string ConfigVersionDesc{ get; set; }
 
         /// <summary>
         /// 配置项值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigValue")]
+        [Newtonsoft.Json.JsonProperty("ConfigValue")]
         public string ConfigValue{ get; set; }
 
         /// <summary>
         /// 配置项类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigType")]
+        [Newtonsoft.Json.JsonProperty("ConfigType")]
         public string ConfigType{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 删除标识，true：可以删除；false：不可删除
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeleteFlag")]
+        [Newtonsoft.Json.JsonProperty("DeleteFlag")]
         public bool? DeleteFlag{ get; set; }
 
         /// <summary>
         /// 最后更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public string LastUpdateTime{ get; set; }
 
         /// <summary>
         /// 配置项版本数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigVersionCount")]
+        [Newtonsoft.Json.JsonProperty("ConfigVersionCount")]
         public long? ConfigVersionCount{ get; set; }
 
 

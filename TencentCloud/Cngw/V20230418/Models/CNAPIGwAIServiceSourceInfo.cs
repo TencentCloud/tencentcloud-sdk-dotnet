@@ -17,30 +17,34 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CNAPIGwAIServiceSourceInfo : AbstractModel
+    public class CNAPIGwAIServiceSourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务来源实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>授权信息</p>
         /// </summary>
-        [JsonProperty("Auth")]
+        [Newtonsoft.Json.JsonProperty("Auth")]
         public CNAPIGwAIServiceSourceAuth Auth{ get; set; }
 
         /// <summary>
         /// <p>地址列表</p>
         /// </summary>
-        [JsonProperty("Addresses")]
+        [Newtonsoft.Json.JsonProperty("Addresses")]
         public string[] Addresses{ get; set; }
+
+        /// <summary>
+        /// <p>地域</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Region")]
+        public string Region{ get; set; }
 
 
         /// <summary>
@@ -51,6 +55,7 @@ namespace TencentCloud.Cngw.V20230418.Models
             this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
             this.SetParamObj(map, prefix + "Auth.", this.Auth);
             this.SetParamArraySimple(map, prefix + "Addresses.", this.Addresses);
+            this.SetParamSimple(map, prefix + "Region", this.Region);
         }
     }
 }

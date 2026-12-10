@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamespaceLimit : AbstractModel
+    public class NamespaceLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 函数总数
         /// </summary>
-        [JsonProperty("FunctionsCount")]
+        [Newtonsoft.Json.JsonProperty("FunctionsCount")]
         public long? FunctionsCount{ get; set; }
 
         /// <summary>
         /// Trigger信息
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public TriggerCount Trigger{ get; set; }
 
         /// <summary>
         /// Namespace名称
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 并发量
         /// </summary>
-        [JsonProperty("ConcurrentExecutions")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentExecutions")]
         public long? ConcurrentExecutions{ get; set; }
 
         /// <summary>
         /// Timeout限制
         /// </summary>
-        [JsonProperty("TimeoutLimit")]
+        [Newtonsoft.Json.JsonProperty("TimeoutLimit")]
         public long? TimeoutLimit{ get; set; }
 
         /// <summary>
         /// 测试事件限制
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TestModelLimit")]
+        [Newtonsoft.Json.JsonProperty("TestModelLimit")]
         public long? TestModelLimit{ get; set; }
 
         /// <summary>
         /// 初始化超时限制
         /// </summary>
-        [JsonProperty("InitTimeoutLimit")]
+        [Newtonsoft.Json.JsonProperty("InitTimeoutLimit")]
         public long? InitTimeoutLimit{ get; set; }
 
         /// <summary>
         /// 异步重试次数限制
         /// </summary>
-        [JsonProperty("RetryNumLimit")]
+        [Newtonsoft.Json.JsonProperty("RetryNumLimit")]
         public long? RetryNumLimit{ get; set; }
 
         /// <summary>
         /// 异步重试消息保留时间下限
         /// </summary>
-        [JsonProperty("MinMsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MinMsgTTL")]
         public long? MinMsgTTL{ get; set; }
 
         /// <summary>
         /// 异步重试消息保留时间上限
         /// </summary>
-        [JsonProperty("MaxMsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgTTL")]
         public long? MaxMsgTTL{ get; set; }
 
 

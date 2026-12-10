@@ -17,396 +17,394 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Certificates : AbstractModel
+    public class Certificates : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户 UIN。</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>项目 ID。</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>证书来源：<br>trustasia：亚洲诚信，<br>upload：用户上传。<br>wosign：沃通<br>sheca：上海CA</p>
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// <p>证书套餐类型：<br>null：用户上传证书（没有套餐类型），<br>2：TrustAsia TLS RSA CA，<br>3：SecureSite 增强型企业版（EV Pro），<br>4：SecureSite 增强型（EV），<br>5：SecureSite 企业型专业版（OV Pro），<br>6：SecureSite 企业型（OV），<br>7：SecureSite 企业型（OV）通配符，<br>8：Geotrust 增强型（EV），<br>9：Geotrust 企业型（OV），<br>10：Geotrust 企业型（OV）通配符，<br>11：TrustAsia 域名型多域名 SSL 证书，<br>12：TrustAsia 域名型（DV）通配符，<br>13：TrustAsia 企业型通配符（OV）SSL 证书（D3），<br>14：TrustAsia 企业型（OV）SSL 证书（D3），<br>15：TrustAsia 企业型多域名 （OV）SSL 证书（D3），<br>16：TrustAsia 增强型 （EV）SSL 证书（D3），<br>17：TrustAsia 增强型多域名（EV）SSL 证书（D3），<br>18：GlobalSign 企业型（OV）SSL 证书，<br>19：GlobalSign 企业型通配符 （OV）SSL 证书，<br>20：GlobalSign 增强型 （EV）SSL 证书，<br>21：TrustAsia 企业型通配符多域名（OV）SSL 证书（D3），<br>22：GlobalSign 企业型多域名（OV）SSL 证书，<br>23：GlobalSign 企业型通配符多域名（OV）SSL 证书，<br>24：GlobalSign 增强型多域名（EV）SSL 证书，<br>25：Wotrus 域名型证书，<br>26：Wotrus 域名型多域名证书，<br>27：Wotrus 域名型通配符证书，<br>28：Wotrus 企业型证书，<br>29：Wotrus 企业型多域名证书，<br>30：Wotrus 企业型通配符证书，<br>31：Wotrus 增强型证书，<br>32：Wotrus 增强型多域名证书，<br>33：WoTrus-国密域名型证书，<br>34：WoTrus-国密域名型证书（多域名），<br>35：WoTrus-国密域名型证书（通配符），<br>37：WoTrus-国密企业型证书，<br>38：WoTrus-国密企业型证书（多域名），<br>39：WoTrus-国密企业型证书（通配符），<br>40：WoTrus-国密增强型证书，<br>41：WoTrus-国密增强型证书（多域名），<br>42：TrustAsia-域名型证书（通配符多域名），<br>43：DNSPod-企业型(OV)SSL证书<br>44：DNSPod-企业型(OV)通配符SSL证书<br>45：DNSPod-企业型(OV)多域名SSL证书<br>46：DNSPod-增强型(EV)SSL证书<br>47：DNSPod-增强型(EV)多域名SSL证书<br>48：DNSPod-域名型(DV)SSL证书<br>49：DNSPod-域名型(DV)通配符SSL证书<br>50：DNSPod-域名型(DV)多域名SSL证书<br>51：DNSPod（国密）-企业型(OV)SSL证书<br>52：DNSPod（国密）-企业型(OV)通配符SSL证书<br>53：DNSPod（国密）-企业型(OV)多域名SSL证书<br>54：DNSPod（国密）-域名型(DV)SSL证书<br>55：DNSPod（国密）-域名型(DV)通配符SSL证书<br>56：DNSPod（国密）-域名型(DV)多域名SSL证书<br>57：SecureSite 企业型专业版多域名(OV Pro)<br>58：SecureSite 企业型多域名(OV)<br>59：SecureSite 增强型专业版多域名(EV Pro)<br>60：SecureSite 增强型多域名(EV)<br>61：Geotrust 增强型多域名(EV)<br>75：SecureSite 企业型(OV)<br>76：SecureSite 企业型(OV)通配符<br>77：SecureSite 增强型(EV)<br>78：Geotrust 企业型(OV)<br>79：Geotrust 企业型(OV)通配符<br>80：Geotrust 增强型(EV)<br>81：GlobalSign 企业型（OV）SSL证书<br>82：GlobalSign 企业型通配符 （OV）SSL证书<br>83：TrustAsia C1 DV Free<br>85：GlobalSign 增强型 （EV）SSL证书<br>88：GlobalSign 企业型通配符多域名 （OV）SSL证书<br>89：GlobalSign 企业型多域名 （OV）SSL证书<br>90：GlobalSign 增强型多域名（EV） SSL证书<br>91：Geotrust 增强型多域名(EV)<br>92：SecureSite 企业型专业版多域名(OV Pro)<br>93：SecureSite 企业型多域名(OV)<br>94：SecureSite 增强型专业版多域名(EV Pro)<br>95：SecureSite 增强型多域名(EV)<br>96：SecureSite 增强型专业版(EV Pro)<br>97：SecureSite 企业型专业版(OV Pro)<br>98：CFCA 企业型(OV)SSL证书<br>99：CFCA 企业型多域名(OV)SSL证书<br>100：CFCA 企业型通配符(OV)SSL证书<br>101：CFCA 增强型(EV)SSL证书</p>
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// <p>证书类型：CA = 客户端证书，SVR = 服务器证书。</p>
         /// </summary>
-        [JsonProperty("CertificateType")]
+        [Newtonsoft.Json.JsonProperty("CertificateType")]
         public string CertificateType{ get; set; }
 
         /// <summary>
         /// <p>证书产品名称</p>
         /// </summary>
-        [JsonProperty("ProductZhName")]
+        [Newtonsoft.Json.JsonProperty("ProductZhName")]
         public string ProductZhName{ get; set; }
 
         /// <summary>
         /// <p>主域名。</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>备注名称。</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>证书状态：0 = 审核中，1 = 已通过，2 = 审核失败，3 = 已过期，4 = 自动添加DNS记录，5 = 企业证书，待提交资料，6 = 订单取消中，7 = 已取消，8 = 已提交资料， 待上传确认函，9 = 证书吊销中，10 = 已吊销，11 = 重颁发中，12 = 待上传吊销确认函，13 = 免费证书待提交资料。14 = 证书已退款。 15 = 证书迁移中</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>证书扩展信息。</p>
         /// </summary>
-        [JsonProperty("CertificateExtra")]
+        [Newtonsoft.Json.JsonProperty("CertificateExtra")]
         public CertificateExtra CertificateExtra{ get; set; }
 
         /// <summary>
         /// <p>漏洞扫描状态：INACTIVE = 未开启，ACTIVE = 已开启</p>
         /// </summary>
-        [JsonProperty("VulnerabilityStatus")]
+        [Newtonsoft.Json.JsonProperty("VulnerabilityStatus")]
         public string VulnerabilityStatus{ get; set; }
 
         /// <summary>
         /// <p>状态信息。</p>
         /// </summary>
-        [JsonProperty("StatusMsg")]
+        [Newtonsoft.Json.JsonProperty("StatusMsg")]
         public string StatusMsg{ get; set; }
 
         /// <summary>
         /// <p>验证类型：DNS_AUTO = 自动DNS验证，DNS = 手动DNS验证，FILE = 文件验证，DNS_PROXY = DNS代理验证。FILE_PROXY = 文件代理验证</p>
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
         /// <summary>
         /// <p>证书生效时间。时区为GMT+8:00</p>
         /// </summary>
-        [JsonProperty("CertBeginTime")]
+        [Newtonsoft.Json.JsonProperty("CertBeginTime")]
         public string CertBeginTime{ get; set; }
 
         /// <summary>
         /// <p>证书过期时间。时区为GMT+8:00</p>
         /// </summary>
-        [JsonProperty("CertEndTime")]
+        [Newtonsoft.Json.JsonProperty("CertEndTime")]
         public string CertEndTime{ get; set; }
 
         /// <summary>
         /// <p>证书有效期，单位（月）。</p>
         /// </summary>
-        [JsonProperty("ValidityPeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidityPeriod")]
         public string ValidityPeriod{ get; set; }
 
         /// <summary>
         /// <p>创建时间。时区为GMT+8:00</p>
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// <p>证书 ID。</p>
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// <p>证书包含的多个域名（包含主域名）。</p>
         /// </summary>
-        [JsonProperty("SubjectAltName")]
+        [Newtonsoft.Json.JsonProperty("SubjectAltName")]
         public string[] SubjectAltName{ get; set; }
 
         /// <summary>
         /// <p>证书类型名称。</p>
         /// </summary>
-        [JsonProperty("PackageTypeName")]
+        [Newtonsoft.Json.JsonProperty("PackageTypeName")]
         public string PackageTypeName{ get; set; }
 
         /// <summary>
         /// <p>状态名称。</p>
         /// </summary>
-        [JsonProperty("StatusName")]
+        [Newtonsoft.Json.JsonProperty("StatusName")]
         public string StatusName{ get; set; }
 
         /// <summary>
         /// <p>是否为 VIP 客户。</p>
         /// </summary>
-        [JsonProperty("IsVip")]
+        [Newtonsoft.Json.JsonProperty("IsVip")]
         public bool? IsVip{ get; set; }
 
         /// <summary>
         /// <p>是否为 DV 版证书。</p>
         /// </summary>
-        [JsonProperty("IsDv")]
+        [Newtonsoft.Json.JsonProperty("IsDv")]
         public bool? IsDv{ get; set; }
 
         /// <summary>
         /// <p>是否为泛域名证书。</p>
         /// </summary>
-        [JsonProperty("IsWildcard")]
+        [Newtonsoft.Json.JsonProperty("IsWildcard")]
         public bool? IsWildcard{ get; set; }
 
         /// <summary>
         /// <p>是否启用了漏洞扫描功能。</p>
         /// </summary>
-        [JsonProperty("IsVulnerability")]
+        [Newtonsoft.Json.JsonProperty("IsVulnerability")]
         public bool? IsVulnerability{ get; set; }
 
         /// <summary>
         /// <p>是否可续费。</p>
         /// </summary>
-        [JsonProperty("RenewAble")]
+        [Newtonsoft.Json.JsonProperty("RenewAble")]
         public bool? RenewAble{ get; set; }
 
         /// <summary>
         /// <p>项目信息。</p>
         /// </summary>
-        [JsonProperty("ProjectInfo")]
+        [Newtonsoft.Json.JsonProperty("ProjectInfo")]
         public ProjectInfo ProjectInfo{ get; set; }
 
         /// <summary>
         /// <p>关联的云资源，暂不可用</p>
         /// </summary>
-        [JsonProperty("BoundResource")]
+        [Newtonsoft.Json.JsonProperty("BoundResource")]
         public string[] BoundResource{ get; set; }
 
         /// <summary>
         /// <p>是否可部署。</p>
         /// </summary>
-        [JsonProperty("Deployable")]
+        [Newtonsoft.Json.JsonProperty("Deployable")]
         public bool? Deployable{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// <p>是否已忽略到期通知</p>
         /// </summary>
-        [JsonProperty("IsIgnore")]
+        [Newtonsoft.Json.JsonProperty("IsIgnore")]
         public bool? IsIgnore{ get; set; }
 
         /// <summary>
         /// <p>是否国密证书</p>
         /// </summary>
-        [JsonProperty("IsSM")]
+        [Newtonsoft.Json.JsonProperty("IsSM")]
         public bool? IsSM{ get; set; }
 
         /// <summary>
         /// <p>证书算法</p>
         /// </summary>
-        [JsonProperty("EncryptAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("EncryptAlgorithm")]
         public string EncryptAlgorithm{ get; set; }
 
         /// <summary>
         /// <p>上传CA证书的加密算法</p>
         /// </summary>
-        [JsonProperty("CAEncryptAlgorithms")]
+        [Newtonsoft.Json.JsonProperty("CAEncryptAlgorithms")]
         public string[] CAEncryptAlgorithms{ get; set; }
 
         /// <summary>
         /// <p>上传CA证书的过期时间</p>
         /// </summary>
-        [JsonProperty("CAEndTimes")]
+        [Newtonsoft.Json.JsonProperty("CAEndTimes")]
         public string[] CAEndTimes{ get; set; }
 
         /// <summary>
         /// <p>上传CA证书的通用名称</p>
         /// </summary>
-        [JsonProperty("CACommonNames")]
+        [Newtonsoft.Json.JsonProperty("CACommonNames")]
         public string[] CACommonNames{ get; set; }
 
         /// <summary>
         /// <p>证书预审核信息</p>
         /// </summary>
-        [JsonProperty("PreAuditInfo")]
+        [Newtonsoft.Json.JsonProperty("PreAuditInfo")]
         public PreAuditInfo PreAuditInfo{ get; set; }
 
         /// <summary>
         /// <p>是否自动续费</p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>托管状态，0，托管中，5，资源替换中， 10， 托管完成， -1未托管</p>
         /// </summary>
-        [JsonProperty("HostingStatus")]
+        [Newtonsoft.Json.JsonProperty("HostingStatus")]
         public long? HostingStatus{ get; set; }
 
         /// <summary>
         /// <p>托管完成时间</p>
         /// </summary>
-        [JsonProperty("HostingCompleteTime")]
+        [Newtonsoft.Json.JsonProperty("HostingCompleteTime")]
         public string HostingCompleteTime{ get; set; }
 
         /// <summary>
         /// <p>托管新证书ID</p>
         /// </summary>
-        [JsonProperty("HostingRenewCertId")]
+        [Newtonsoft.Json.JsonProperty("HostingRenewCertId")]
         public string HostingRenewCertId{ get; set; }
 
         /// <summary>
         /// <p>存在的续费证书ID</p>
         /// </summary>
-        [JsonProperty("HasRenewOrder")]
+        [Newtonsoft.Json.JsonProperty("HasRenewOrder")]
         public string HasRenewOrder{ get; set; }
 
         /// <summary>
         /// <p>重颁发证书原证书是否删除</p>
         /// </summary>
-        [JsonProperty("ReplaceOriCertIsDelete")]
+        [Newtonsoft.Json.JsonProperty("ReplaceOriCertIsDelete")]
         public bool? ReplaceOriCertIsDelete{ get; set; }
 
         /// <summary>
         /// <p>是否即将过期， 证书即将到期的30天内为即将过期</p>
         /// </summary>
-        [JsonProperty("IsExpiring")]
+        [Newtonsoft.Json.JsonProperty("IsExpiring")]
         public bool? IsExpiring{ get; set; }
 
         /// <summary>
         /// <p>DV证书添加验证截止时间，时区为GMT+8:00</p>
         /// </summary>
-        [JsonProperty("DVAuthDeadline")]
+        [Newtonsoft.Json.JsonProperty("DVAuthDeadline")]
         public string DVAuthDeadline{ get; set; }
 
         /// <summary>
         /// <p>域名验证通过时间，时区为GMT+8:00</p>
         /// </summary>
-        [JsonProperty("ValidationPassedTime")]
+        [Newtonsoft.Json.JsonProperty("ValidationPassedTime")]
         public string ValidationPassedTime{ get; set; }
 
         /// <summary>
         /// <p>证书关联的多域名</p>
         /// </summary>
-        [JsonProperty("CertSANs")]
+        [Newtonsoft.Json.JsonProperty("CertSANs")]
         public string[] CertSANs{ get; set; }
 
         /// <summary>
         /// <p>域名验证驳回信息</p>
         /// </summary>
-        [JsonProperty("AwaitingValidationMsg")]
+        [Newtonsoft.Json.JsonProperty("AwaitingValidationMsg")]
         public string AwaitingValidationMsg{ get; set; }
 
         /// <summary>
         /// <p>是否允许下载</p>
         /// </summary>
-        [JsonProperty("AllowDownload")]
+        [Newtonsoft.Json.JsonProperty("AllowDownload")]
         public bool? AllowDownload{ get; set; }
 
         /// <summary>
         /// <p>证书域名是否全部在DNSPOD托管解析</p>
         /// </summary>
-        [JsonProperty("IsDNSPODResolve")]
+        [Newtonsoft.Json.JsonProperty("IsDNSPODResolve")]
         public bool? IsDNSPODResolve{ get; set; }
 
         /// <summary>
         /// <p>是否是权益点购买的证书</p>
         /// </summary>
-        [JsonProperty("IsPackage")]
+        [Newtonsoft.Json.JsonProperty("IsPackage")]
         public bool? IsPackage{ get; set; }
 
         /// <summary>
         /// <p>是否存在私钥密码</p>
         /// </summary>
-        [JsonProperty("KeyPasswordCustomFlag")]
+        [Newtonsoft.Json.JsonProperty("KeyPasswordCustomFlag")]
         public bool? KeyPasswordCustomFlag{ get; set; }
 
         /// <summary>
         /// <p>支持下载的WEB服务器类型： nginx、apache、iis、tomcat、jks、root、other</p>
         /// </summary>
-        [JsonProperty("SupportDownloadType")]
+        [Newtonsoft.Json.JsonProperty("SupportDownloadType")]
         public SupportDownloadType SupportDownloadType{ get; set; }
 
         /// <summary>
         /// <p>证书吊销完成时间，时区为GMT+8:00</p>
         /// </summary>
-        [JsonProperty("CertRevokedTime")]
+        [Newtonsoft.Json.JsonProperty("CertRevokedTime")]
         public string CertRevokedTime{ get; set; }
 
         /// <summary>
         /// <p>托管资源类型列表</p>
         /// </summary>
-        [JsonProperty("HostingResourceTypes")]
+        [Newtonsoft.Json.JsonProperty("HostingResourceTypes")]
         public string[] HostingResourceTypes{ get; set; }
 
         /// <summary>
         /// <p>托管配置信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostingConfig")]
+        [Newtonsoft.Json.JsonProperty("HostingConfig")]
         public HostingConfig HostingConfig{ get; set; }
 
         /// <summary>
         /// <p>是否是上传托管续费证书</p>
         /// </summary>
-        [JsonProperty("IsHostingUploadRenewCert")]
+        [Newtonsoft.Json.JsonProperty("IsHostingUploadRenewCert")]
         public bool? IsHostingUploadRenewCert{ get; set; }
 
         /// <summary>
         /// <p>订阅服务ID</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>订阅服务状态</p><p>枚举值：</p><ul><li>initing： 未激活</li><li>running： 生效中</li><li>expired： 已过期</li><li>refunded： 已退款</li><li>nearExpire： 即将到期</li></ul>
         /// </summary>
-        [JsonProperty("ServiceStatus")]
+        [Newtonsoft.Json.JsonProperty("ServiceStatus")]
         public string ServiceStatus{ get; set; }
 
         /// <summary>
         /// <p>订阅服务开始时间</p>
         /// </summary>
-        [JsonProperty("CertServiceBeginTime")]
+        [Newtonsoft.Json.JsonProperty("CertServiceBeginTime")]
         public string CertServiceBeginTime{ get; set; }
 
         /// <summary>
         /// <p>订阅服务结束时间</p>
         /// </summary>
-        [JsonProperty("CertServiceEndTime")]
+        [Newtonsoft.Json.JsonProperty("CertServiceEndTime")]
         public string CertServiceEndTime{ get; set; }
 
         /// <summary>
         /// <p>是否开启订阅服务共享</p>
         /// </summary>
-        [JsonProperty("CertServiceShareEnabled")]
+        [Newtonsoft.Json.JsonProperty("CertServiceShareEnabled")]
         public bool? CertServiceShareEnabled{ get; set; }
 
         /// <summary>
         /// <p>当前订阅服务下已经签发未过期的证书数量</p>
         /// </summary>
-        [JsonProperty("CertServiceValidCertificateCount")]
+        [Newtonsoft.Json.JsonProperty("CertServiceValidCertificateCount")]
         public long? CertServiceValidCertificateCount{ get; set; }
 
         /// <summary>
         /// <p>是否可重新提交。</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("ResubmitAble")]
+        [Newtonsoft.Json.JsonProperty("ResubmitAble")]
         public bool? ResubmitAble{ get; set; }
 
 

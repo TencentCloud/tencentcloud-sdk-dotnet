@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTrafficPackagesRequest : AbstractModel
+    public class DeleteTrafficPackagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待删除的流量包唯一ID数组
         /// </summary>
-        [JsonProperty("TrafficPackageIds")]
+        [Newtonsoft.Json.JsonProperty("TrafficPackageIds")]
         public string[] TrafficPackageIds{ get; set; }
 
 

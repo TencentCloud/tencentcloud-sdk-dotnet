@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWCrossServiceFallbackConfig : AbstractModel
+    public class AIGWCrossServiceFallbackConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>触发条件</p><p>枚举值：</p><ul><li>ServiceUnavailable： 服务不可用</li><li>ConnectionTimeout： 连接超时</li><li>RateLimited： 限流</li></ul>
         /// </summary>
-        [JsonProperty("TriggerConditions")]
+        [Newtonsoft.Json.JsonProperty("TriggerConditions")]
         public string[] TriggerConditions{ get; set; }
 
         /// <summary>
         /// <p>fallback 服务链</p>
         /// </summary>
-        [JsonProperty("FallbackServiceChain")]
+        [Newtonsoft.Json.JsonProperty("FallbackServiceChain")]
         public AIGWFallbackServiceItem[] FallbackServiceChain{ get; set; }
 
         /// <summary>
         /// <p>额度降级触发配置</p>
         /// </summary>
-        [JsonProperty("QuotaFallbackTrigger")]
+        [Newtonsoft.Json.JsonProperty("QuotaFallbackTrigger")]
         public AIGWLLMQuotaFallbackTrigger QuotaFallbackTrigger{ get; set; }
 
 

@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Plugin : AbstractModel
+    public class Plugin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 插件ID。
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// 插件名称。
         /// </summary>
-        [JsonProperty("PluginName")]
+        [Newtonsoft.Json.JsonProperty("PluginName")]
         public string PluginName{ get; set; }
 
         /// <summary>
         /// 插件类型。
         /// </summary>
-        [JsonProperty("PluginType")]
+        [Newtonsoft.Json.JsonProperty("PluginType")]
         public string PluginType{ get; set; }
 
         /// <summary>
         /// 插件定义语句。
         /// </summary>
-        [JsonProperty("PluginData")]
+        [Newtonsoft.Json.JsonProperty("PluginData")]
         public string PluginData{ get; set; }
 
         /// <summary>
         /// 插件描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 插件创建时间。按照 ISO8601 标准表示，并且使用 UTC 时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 插件修改时间。按照 ISO8601 标准表示，并且使用 UTC 时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// 插件绑定的API总数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttachedApiTotalCount")]
+        [Newtonsoft.Json.JsonProperty("AttachedApiTotalCount")]
         public long? AttachedApiTotalCount{ get; set; }
 
         /// <summary>
         /// 插件绑定的API信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttachedApis")]
+        [Newtonsoft.Json.JsonProperty("AttachedApis")]
         public AttachedApiInfo[] AttachedApis{ get; set; }
 
 

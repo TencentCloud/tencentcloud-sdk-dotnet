@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSessionStatisticsResponse : AbstractModel
+    public class DescribeSessionStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>会话数量</p>
         /// </summary>
-        [JsonProperty("SessionNum")]
+        [Newtonsoft.Json.JsonProperty("SessionNum")]
         public ulong? SessionNum{ get; set; }
 
         /// <summary>
         /// <p>通话时长，单位：分钟</p>
         /// </summary>
-        [JsonProperty("TotalDuration")]
+        [Newtonsoft.Json.JsonProperty("TotalDuration")]
         public ulong? TotalDuration{ get; set; }
 
         /// <summary>
         /// <p>活跃现场设备数</p>
         /// </summary>
-        [JsonProperty("ActiveFieldDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("ActiveFieldDeviceNum")]
         public ulong? ActiveFieldDeviceNum{ get; set; }
 
         /// <summary>
         /// <p>活跃远端设备数</p>
         /// </summary>
-        [JsonProperty("ActiveRemoteDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("ActiveRemoteDeviceNum")]
         public ulong? ActiveRemoteDeviceNum{ get; set; }
 
         /// <summary>
         /// <p>优良会话占比，单位：%</p>
         /// </summary>
-        [JsonProperty("NotBadSessionRatio")]
+        [Newtonsoft.Json.JsonProperty("NotBadSessionRatio")]
         public ulong? NotBadSessionRatio{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

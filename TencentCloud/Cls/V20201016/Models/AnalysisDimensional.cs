@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalysisDimensional : AbstractModel
+    public class AnalysisDimensional : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分析名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 分析类型：query(自定义检索分析)，field(字段TOP5及占比统计) ，original(相关原始日志)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 分析内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Cls.V20201016.Models
         ///     "Value": "0"//0:Lucene, 1:CQL
         /// }
         /// </summary>
-        [JsonProperty("ConfigInfo")]
+        [Newtonsoft.Json.JsonProperty("ConfigInfo")]
         public AlarmAnalysisConfig[] ConfigInfo{ get; set; }
 
 

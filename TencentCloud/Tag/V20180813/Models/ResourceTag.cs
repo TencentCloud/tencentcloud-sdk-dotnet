@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceTag : AbstractModel
+    public class ResourceTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源所在地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// 业务类型
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 资源前缀
         /// </summary>
-        [JsonProperty("ResourcePrefix")]
+        [Newtonsoft.Json.JsonProperty("ResourcePrefix")]
         public string ResourcePrefix{ get; set; }
 
         /// <summary>
         /// 资源唯一标记
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

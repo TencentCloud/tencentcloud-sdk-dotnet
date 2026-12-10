@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionConf : AbstractModel
+    public class RegionConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 地域名称
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 地域简称
         /// </summary>
-        [JsonProperty("RegionShortName")]
+        [Newtonsoft.Json.JsonProperty("RegionShortName")]
         public string RegionShortName{ get; set; }
 
         /// <summary>
         /// 地域所在大区名称
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 可用区信息
         /// </summary>
-        [JsonProperty("ZoneSet")]
+        [Newtonsoft.Json.JsonProperty("ZoneSet")]
         public ZoneCapacityConf[] ZoneSet{ get; set; }
 
 

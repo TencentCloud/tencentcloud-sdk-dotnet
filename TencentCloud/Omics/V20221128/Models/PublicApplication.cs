@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicApplication : AbstractModel
+    public class PublicApplication : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用ID。</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// <p>名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>类型。</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>应用标记</p><p>枚举值：</p><ul><li>SUB_APP： 子应用</li><li>APP_COLLECTION： 合集</li><li>STANDALONE_APP： 独立应用</li></ul>
         /// </summary>
-        [JsonProperty("AppGroupType")]
+        [Newtonsoft.Json.JsonProperty("AppGroupType")]
         public string AppGroupType{ get; set; }
 
         /// <summary>
         /// <p>Nextflow版本</p>
         /// </summary>
-        [JsonProperty("NextflowVersion")]
+        [Newtonsoft.Json.JsonProperty("NextflowVersion")]
         public string[] NextflowVersion{ get; set; }
 
         /// <summary>
         /// <p>应用分类</p>
         /// </summary>
-        [JsonProperty("AppTags")]
+        [Newtonsoft.Json.JsonProperty("AppTags")]
         public ToolRepoTag[] AppTags{ get; set; }
 
         /// <summary>
         /// <p>应用标识</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
 

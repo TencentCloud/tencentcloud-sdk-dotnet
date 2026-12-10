@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleFormatsOperation : AbstractModel
+    public class SubtitleFormatsOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>delete：删除 Formats 指定的格式列表；<l/i>
         /// <li>reset：将已配置的格式列表重置为  Formats 指定的格式列表。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>vtt：生成 WebVTT 字幕文件；</li>
         /// <li>srt：生成 SRT 字幕文件。</li>
         /// </summary>
-        [JsonProperty("Formats")]
+        [Newtonsoft.Json.JsonProperty("Formats")]
         public string[] Formats{ get; set; }
 
 

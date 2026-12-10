@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NormSize : AbstractModel
+    public class NormSize : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数量
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string[] Number{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 归一化值
         /// </summary>
-        [JsonProperty("Impl")]
+        [Newtonsoft.Json.JsonProperty("Impl")]
         public string Impl{ get; set; }
 
 

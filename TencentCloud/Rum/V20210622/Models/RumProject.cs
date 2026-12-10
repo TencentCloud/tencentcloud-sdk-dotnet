@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RumProject : AbstractModel
+    public class RumProject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 创建者 id
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 实例 id
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 项目类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 项目仓库地址
         /// </summary>
-        [JsonProperty("Repo")]
+        [Newtonsoft.Json.JsonProperty("Repo")]
         public string Repo{ get; set; }
 
         /// <summary>
         /// 项目网址地址
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// 项目采样频率
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public string Rate{ get; set; }
 
         /// <summary>
         /// 项目唯一key（长度 12 位）
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 是否开启url聚类
         /// </summary>
-        [JsonProperty("EnableURLGroup")]
+        [Newtonsoft.Json.JsonProperty("EnableURLGroup")]
         public long? EnableURLGroup{ get; set; }
 
         /// <summary>
         /// 实例名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 项目 ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 实例 key
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
         /// 项目描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 是否星标  1:是 0:否
         /// </summary>
-        [JsonProperty("IsStar")]
+        [Newtonsoft.Json.JsonProperty("IsStar")]
         public long? IsStar{ get; set; }
 
         /// <summary>
         /// 项目状态(1 创建中，2 运行中，3 异常，4 重启中，5 停止中，6 已停止， 7 销毁中，8 已销毁)
         /// </summary>
-        [JsonProperty("ProjectStatus")]
+        [Newtonsoft.Json.JsonProperty("ProjectStatus")]
         public long? ProjectStatus{ get; set; }
 
         /// <summary>
         /// 日志接入点，用户忽略。
         /// </summary>
-        [JsonProperty("AccessPoint")]
+        [Newtonsoft.Json.JsonProperty("AccessPoint")]
         public string AccessPoint{ get; set; }
 
         /// <summary>
         /// kafka旁路配置信息
         /// </summary>
-        [JsonProperty("Kafka")]
+        [Newtonsoft.Json.JsonProperty("Kafka")]
         public Kafka Kafka{ get; set; }
 
 

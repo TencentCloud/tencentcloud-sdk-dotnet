@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterEventRequest : AbstractModel
+    public class RegisterEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 事件名称，支持英文、数字和下划线，最长20个字符, 不能以数字下划线开头。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 事件分割类型，周期类型: DAY，HOUR，MIN，SECOND
         /// </summary>
-        [JsonProperty("EventSubType")]
+        [Newtonsoft.Json.JsonProperty("EventSubType")]
         public string EventSubType{ get; set; }
 
         /// <summary>
         /// 广播：BROADCAST,单播：SINGLE
         /// </summary>
-        [JsonProperty("EventBroadcastType")]
+        [Newtonsoft.Json.JsonProperty("EventBroadcastType")]
         public string EventBroadcastType{ get; set; }
 
         /// <summary>
         /// 周期类型为天和小时为HOURS ，周期类型为分钟 ：MINUTES,周期类型为秒：SECONDS
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 事件所属人
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// 事件类型，不填会使用默认值 TIME_SERIES 填充
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// 对应day： yyyyMMdd，对应HOUR：yyyyMMddHH，对应MIN：yyyyMMddHHmm，对应SECOND：yyyyMMddHHmmss，默认值：yyyyMMdd
         /// </summary>
-        [JsonProperty("DimensionFormat")]
+        [Newtonsoft.Json.JsonProperty("DimensionFormat")]
         public string DimensionFormat{ get; set; }
 
         /// <summary>
         /// 存活时间
         /// </summary>
-        [JsonProperty("TimeToLive")]
+        [Newtonsoft.Json.JsonProperty("TimeToLive")]
         public long? TimeToLive{ get; set; }
 
         /// <summary>
         /// 事件描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

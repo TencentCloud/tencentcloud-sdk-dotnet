@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportBaselineHostDetectListRequest : AbstractModel
+    public class ExportBaselineHostDetectListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <li>HostTag - string - 是否必填：否 - 主机标签</li><li>ItemId - int64 - 是否必填：否 - 项Id</li><li>RuleId - int64 - 是否必填：否 - 规则Id</li><li>IsPassed - int - 是否必填：否 - 是否通过</li><li>RiskTier - int - 是否必填：否 - 风险等级</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 0:过滤的结果导出；1:全部导出
         /// </summary>
-        [JsonProperty("ExportAll")]
+        [Newtonsoft.Json.JsonProperty("ExportAll")]
         public long? ExportAll{ get; set; }
 
         /// <summary>
         /// 0:导出界面展示；1:导出全部结果事件
         /// </summary>
-        [JsonProperty("IsExportDetail")]
+        [Newtonsoft.Json.JsonProperty("IsExportDetail")]
         public long? IsExportDetail{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Browser : AbstractModel
+    public class Browser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>与网站交互的浏览器的用户代理</p>
         /// </summary>
-        [JsonProperty("UserAgent")]
+        [Newtonsoft.Json.JsonProperty("UserAgent")]
         public string UserAgent{ get; set; }
 
         /// <summary>
         /// <p>浏览器支持的用户请求语言</p><p>参数格式：符合ISO 3166标准</p>
         /// </summary>
-        [JsonProperty("AcceptLanguage")]
+        [Newtonsoft.Json.JsonProperty("AcceptLanguage")]
         public string AcceptLanguage{ get; set; }
 
         /// <summary>
         /// <p>浏览器当前网站内容的语言</p><p>参数格式：符合ISO 3166标准</p>
         /// </summary>
-        [JsonProperty("ContentLanguage")]
+        [Newtonsoft.Json.JsonProperty("ContentLanguage")]
         public string ContentLanguage{ get; set; }
 
 

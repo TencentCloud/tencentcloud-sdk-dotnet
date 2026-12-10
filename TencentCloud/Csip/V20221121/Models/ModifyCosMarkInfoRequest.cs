@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCosMarkInfoRequest : AbstractModel
+    public class ModifyCosMarkInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要修改的存储桶列表
         /// </summary>
-        [JsonProperty("BucketNameSet")]
+        [Newtonsoft.Json.JsonProperty("BucketNameSet")]
         public CosBucketInfo[] BucketNameSet{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("MarkInfo")]
+        [Newtonsoft.Json.JsonProperty("MarkInfo")]
         public string MarkInfo{ get; set; }
 
 

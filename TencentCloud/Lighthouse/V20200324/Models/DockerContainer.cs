@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DockerContainer : AbstractModel
+    public class DockerContainer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 容器ID
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// 容器名称
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// 容器镜像地址
         /// </summary>
-        [JsonProperty("ContainerImage")]
+        [Newtonsoft.Json.JsonProperty("ContainerImage")]
         public string ContainerImage{ get; set; }
 
         /// <summary>
         /// 容器Command
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 容器状态描述
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 容器状态，和docker的容器状态保持一致，当前取值有：created（已创建）、restarting（重启中）、running（运行中）、removing（迁移中）、paused（暂停）、exited（停止）和dead（死亡）
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 容器端口主机端口映射列表
         /// </summary>
-        [JsonProperty("PublishPortSet")]
+        [Newtonsoft.Json.JsonProperty("PublishPortSet")]
         public DockerContainerPublishPort[] PublishPortSet{ get; set; }
 
         /// <summary>
         /// 容器挂载本地卷列表
         /// </summary>
-        [JsonProperty("VolumeSet")]
+        [Newtonsoft.Json.JsonProperty("VolumeSet")]
         public DockerContainerVolume[] VolumeSet{ get; set; }
 
         /// <summary>
         /// 创建时间。按照 ISO8601 标准表示，并且使用 UTC 时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
 

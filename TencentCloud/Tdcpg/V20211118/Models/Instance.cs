@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tdcpg.V20211118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instance : AbstractModel
+    public class Instance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，集群下唯一
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名字，默认和实例ID一致
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 实例所在的访问点ID
         /// </summary>
-        [JsonProperty("EndpointId")]
+        [Newtonsoft.Json.JsonProperty("EndpointId")]
         public string EndpointId{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 数据库版本
         /// </summary>
-        [JsonProperty("DBVersion")]
+        [Newtonsoft.Json.JsonProperty("DBVersion")]
         public string DBVersion{ get; set; }
 
         /// <summary>
         /// 实例状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 实例状态中文含义
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 实例创建时间。按照RFC3339标准表示，并且使用东八区时区时间，格式为：YYYY-MM-DDThh:mm:ss+08:00。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -91,25 +89,25 @@ namespace TencentCloud.Tdcpg.V20211118.Models
         /// 
         /// 同一集群下付费模式需要保持一致。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 实例到期时间。同一集群下到期时间需要保持一致。按照RFC3339标准表示，并且使用东八区时区时间，格式为：YYYY-MM-DDThh:mm:ss+08:00。
         /// </summary>
-        [JsonProperty("PayPeriodEndTime")]
+        [Newtonsoft.Json.JsonProperty("PayPeriodEndTime")]
         public string PayPeriodEndTime{ get; set; }
 
         /// <summary>
         /// CPU核数
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public ulong? CPU{ get; set; }
 
         /// <summary>
         /// 内存大小，单位GiB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
@@ -117,19 +115,19 @@ namespace TencentCloud.Tdcpg.V20211118.Models
         ///  - RW：读写实例
         ///  - RO：只读实例
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// TDSQL-C PostgreSQL 合入的社区主要版本号
         /// </summary>
-        [JsonProperty("DBMajorVersion")]
+        [Newtonsoft.Json.JsonProperty("DBMajorVersion")]
         public string DBMajorVersion{ get; set; }
 
         /// <summary>
         /// TDSQL-C PostgreSQL 内核版本号
         /// </summary>
-        [JsonProperty("DBKernelVersion")]
+        [Newtonsoft.Json.JsonProperty("DBKernelVersion")]
         public string DBKernelVersion{ get; set; }
 
 

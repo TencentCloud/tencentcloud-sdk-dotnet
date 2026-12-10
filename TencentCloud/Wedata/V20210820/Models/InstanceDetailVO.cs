@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceDetailVO : AbstractModel
+    public class InstanceDetailVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例唯一标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 文件夹ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// 文件夹名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
         /// <summary>
         /// 工作流ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 工作流名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// 负责人列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InChargeList")]
+        [Newtonsoft.Json.JsonProperty("InChargeList")]
         public string[] InChargeList{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
@@ -100,63 +98,63 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// * C: CRONTAB_CYCLE
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskCycleType")]
+        [Newtonsoft.Json.JsonProperty("TaskCycleType")]
         public string TaskCycleType{ get; set; }
 
         /// <summary>
         /// 任务类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public TaskTypeOpsDto TaskType{ get; set; }
 
         /// <summary>
         /// 执行资源组ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
         /// <summary>
         /// 资源组名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutorGroupName")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupName")]
         public string ExecutorGroupName{ get; set; }
 
         /// <summary>
         /// 实例数据时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// 下一个实例数据时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NextCurDate")]
+        [Newtonsoft.Json.JsonProperty("NextCurDate")]
         public string NextCurDate{ get; set; }
 
         /// <summary>
         /// 每次运行失败，下发重试次数限制
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TryLimit")]
+        [Newtonsoft.Json.JsonProperty("TryLimit")]
         public ulong? TryLimit{ get; set; }
 
         /// <summary>
         /// 当前运行已下发运行次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tries")]
+        [Newtonsoft.Json.JsonProperty("Tries")]
         public ulong? Tries{ get; set; }
 
         /// <summary>
         /// 累计运行次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalRunNum")]
+        [Newtonsoft.Json.JsonProperty("TotalRunNum")]
         public ulong? TotalRunNum{ get; set; }
 
         /// <summary>
@@ -165,7 +163,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 例如：周期实例第一次运行的编号为0，用户后期又重跑了该实例，第二次的执行的编号为1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LifeRoundNum")]
+        [Newtonsoft.Json.JsonProperty("LifeRoundNum")]
         public ulong? LifeRoundNum{ get; set; }
 
         /// <summary>
@@ -176,7 +174,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - 2 表示非周期实例
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
@@ -192,35 +190,35 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - [2] 表示 成功
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public ulong? InstanceState{ get; set; }
 
         /// <summary>
         /// 计划调度时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchedulerTime")]
+        [Newtonsoft.Json.JsonProperty("SchedulerTime")]
         public string SchedulerTime{ get; set; }
 
         /// <summary>
         /// 运行开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 运行完成时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 耗费时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public string CostTime{ get; set; }
 
         /// <summary>
@@ -238,28 +236,28 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - RERUN_MANUAL_TRIGGER 表示手动触发 - 重跑
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceRunType")]
+        [Newtonsoft.Json.JsonProperty("InstanceRunType")]
         public string InstanceRunType{ get; set; }
 
         /// <summary>
         /// **下发执行ID**
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionJobId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionJobId")]
         public string ExecutionJobId{ get; set; }
 
         /// <summary>
         /// **实例生命周期列表**
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceLifeCycleList")]
+        [Newtonsoft.Json.JsonProperty("InstanceLifeCycleList")]
         public InstanceLifeCycleVO[] InstanceLifeCycleList{ get; set; }
 
         /// <summary>
         /// **实例最近一次的执行日志**
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatestLog")]
+        [Newtonsoft.Json.JsonProperty("LatestLog")]
         public InstanceLogVO LatestLog{ get; set; }
 
 

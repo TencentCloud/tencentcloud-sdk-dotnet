@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputManageMarketingRiskValue : AbstractModel
+    public class OutputManageMarketingRiskValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,26 +31,26 @@ namespace TencentCloud.Captcha.V20190722.Models
         /// AccountType 是 10004 时，对应手机号的 MD5。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 操作时间戳，单位秒（对应输入参数）。 
         /// </summary>
-        [JsonProperty("PostTime")]
+        [Newtonsoft.Json.JsonProperty("PostTime")]
         public long? PostTime{ get; set; }
 
         /// <summary>
         /// 对应输入参数，AccountType 是 QQ 或微信开放账号时，用于标识 QQ 或微信用户登录 后关联业务自身的账号 ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssociateAccount")]
+        [Newtonsoft.Json.JsonProperty("AssociateAccount")]
         public string AssociateAccount{ get; set; }
 
         /// <summary>
         /// 业务详情
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Captcha.V20190722.Models
         /// review：需要人工审核
         /// reject：拒绝，高风险恶意
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Captcha.V20190722.Models
         /// 	非公网有效 ip 	205	传进来的 IP 地址为内网 ip 地址或者 ip 保留地
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public long?[] RiskType{ get; set; }
 
 

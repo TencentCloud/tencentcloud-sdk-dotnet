@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenUsage : AbstractModel
+    public class TokenUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入Token</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputTokens")]
+        [Newtonsoft.Json.JsonProperty("InputTokens")]
         public long? InputTokens{ get; set; }
 
         /// <summary>
         /// <p>输出Token</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputTokens")]
+        [Newtonsoft.Json.JsonProperty("OutputTokens")]
         public long? OutputTokens{ get; set; }
 
         /// <summary>
         /// <p>总Token</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public long? TotalTokens{ get; set; }
 
         /// <summary>
         /// <p>统计口径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
 

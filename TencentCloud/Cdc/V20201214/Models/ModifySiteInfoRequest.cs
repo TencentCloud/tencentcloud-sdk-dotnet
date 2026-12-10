@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySiteInfoRequest : AbstractModel
+    public class ModifySiteInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机房ID
         /// </summary>
-        [JsonProperty("SiteId")]
+        [Newtonsoft.Json.JsonProperty("SiteId")]
         public string SiteId{ get; set; }
 
         /// <summary>
         /// 站点名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 站点描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 注意事项
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// 站点所在国家
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// 站点所在省份
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// 站点所在城市
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 站点所在地区的邮编
         /// </summary>
-        [JsonProperty("PostalCode")]
+        [Newtonsoft.Json.JsonProperty("PostalCode")]
         public string PostalCode{ get; set; }
 
         /// <summary>
         /// 站点所在地区的详细地址信息
         /// </summary>
-        [JsonProperty("AddressLine")]
+        [Newtonsoft.Json.JsonProperty("AddressLine")]
         public string AddressLine{ get; set; }
 
 

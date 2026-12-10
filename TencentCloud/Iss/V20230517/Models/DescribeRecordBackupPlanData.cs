@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordBackupPlanData : AbstractModel
+    public class DescribeRecordBackupPlanData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录像上云计划ID
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// 录像上云计划名称
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// 录像上云模板ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 录像上云计划描述
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// 云文件生命周期
         /// </summary>
-        [JsonProperty("LifeCycle")]
+        [Newtonsoft.Json.JsonProperty("LifeCycle")]
         public LifeCycleData LifeCycle{ get; set; }
 
         /// <summary>
         /// 录像上云计划状态，1:正常使用中，0:删除中，无法使用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 通道数量
         /// </summary>
-        [JsonProperty("ChannelCount")]
+        [Newtonsoft.Json.JsonProperty("ChannelCount")]
         public long? ChannelCount{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateAt")]
+        [Newtonsoft.Json.JsonProperty("CreateAt")]
         public string CreateAt{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("UpdateAt")]
+        [Newtonsoft.Json.JsonProperty("UpdateAt")]
         public string UpdateAt{ get; set; }
 
 

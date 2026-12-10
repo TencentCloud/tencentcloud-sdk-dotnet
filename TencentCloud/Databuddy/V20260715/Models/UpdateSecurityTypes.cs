@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateSecurityTypes : AbstractModel
+    public class UpdateSecurityTypes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全规范列表（覆盖更新；空数组 = 显式清空）；取值范围：PII / GDPR / HIPAA / PCI-DSS / CCPA / PDPA
         /// </summary>
-        [JsonProperty("SecurityTypes")]
+        [Newtonsoft.Json.JsonProperty("SecurityTypes")]
         public string[] SecurityTypes{ get; set; }
 
 

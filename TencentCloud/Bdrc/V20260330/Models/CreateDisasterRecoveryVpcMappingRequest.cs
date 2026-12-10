@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDisasterRecoveryVpcMappingRequest : AbstractModel
+    public class CreateDisasterRecoveryVpcMappingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源端VPC ID
         /// </summary>
-        [JsonProperty("SourceVpcId")]
+        [Newtonsoft.Json.JsonProperty("SourceVpcId")]
         public string SourceVpcId{ get; set; }
 
         /// <summary>
         /// 源端子网ID
         /// </summary>
-        [JsonProperty("SourceSubnetId")]
+        [Newtonsoft.Json.JsonProperty("SourceSubnetId")]
         public string SourceSubnetId{ get; set; }
 
         /// <summary>
         /// 目标端VPC ID
         /// </summary>
-        [JsonProperty("TargetVpcId")]
+        [Newtonsoft.Json.JsonProperty("TargetVpcId")]
         public string TargetVpcId{ get; set; }
 
         /// <summary>
         /// 目标端子网ID
         /// </summary>
-        [JsonProperty("TargetSubnetId")]
+        [Newtonsoft.Json.JsonProperty("TargetSubnetId")]
         public string TargetSubnetId{ get; set; }
 
         /// <summary>
         /// 站点对ID
         /// </summary>
-        [JsonProperty("SitePairId")]
+        [Newtonsoft.Json.JsonProperty("SitePairId")]
         public string SitePairId{ get; set; }
 
 

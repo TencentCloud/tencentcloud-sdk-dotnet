@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorStreamPlayInfo : AbstractModel
+    public class MonitorStreamPlayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 播放域名。
         /// </summary>
-        [JsonProperty("PlayDomain")]
+        [Newtonsoft.Json.JsonProperty("PlayDomain")]
         public string PlayDomain{ get; set; }
 
         /// <summary>
         /// 流id。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// 播放码率，0表示原始码率。
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public ulong? Rate{ get; set; }
 
         /// <summary>
         /// 播放协议，可选值包括 Unknown，Flv，Hls，Rtmp，Huyap2p。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 带宽，单位是Mbps。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public float? Bandwidth{ get; set; }
 
         /// <summary>
         /// 在线人数，1分钟采样一个点，统计采样点的tcp链接数目。
         /// </summary>
-        [JsonProperty("Online")]
+        [Newtonsoft.Json.JsonProperty("Online")]
         public ulong? Online{ get; set; }
 
         /// <summary>
         /// 请求数。
         /// </summary>
-        [JsonProperty("Request")]
+        [Newtonsoft.Json.JsonProperty("Request")]
         public ulong? Request{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnhancedService : AbstractModel
+    public class EnhancedService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开启云安全服务。若不指定该参数，则默认开启云安全服务。
         /// </summary>
-        [JsonProperty("SecurityService")]
+        [Newtonsoft.Json.JsonProperty("SecurityService")]
         public RunSecurityServiceEnabled SecurityService{ get; set; }
 
         /// <summary>
         /// 开启云监控服务。若不指定该参数，则默认开启云监控服务。
         /// </summary>
-        [JsonProperty("MonitorService")]
+        [Newtonsoft.Json.JsonProperty("MonitorService")]
         public RunSecurityServiceEnabled MonitorService{ get; set; }
 
         /// <summary>
         /// 安装 tat-agent。若不指定该参数，则默认逻辑与 CVM 控制台一致：境外地域不安装、境内非 GPU 机型默认安装、境内 GPU 机型默认不安装。
         /// </summary>
-        [JsonProperty("AutomationService")]
+        [Newtonsoft.Json.JsonProperty("AutomationService")]
         public AutomationServiceEnabled AutomationService{ get; set; }
 
         /// <summary>
         /// 开启基础服务。
         /// </summary>
-        [JsonProperty("BasicService")]
+        [Newtonsoft.Json.JsonProperty("BasicService")]
         public BasicServicesSettings BasicService{ get; set; }
 
 

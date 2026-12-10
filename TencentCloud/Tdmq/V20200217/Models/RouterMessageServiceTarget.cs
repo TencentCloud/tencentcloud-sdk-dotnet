@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RouterMessageServiceTarget : AbstractModel
+    public class RouterMessageServiceTarget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>access key</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// <p>mns接入点，需要和router内网联通，一般是公网接入点</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
         /// <p>secret key</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// <p>mns queue名字。可以在https://mns.console.aliyun.com/region/cn-shenzhen/queues 看到</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// <p>是否用base64编码发送mns消息。<br> ON：发送base64编码的消息体到mns</p><p>OFF：将原始消息体发送到mns</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SendWithBase64")]
+        [Newtonsoft.Json.JsonProperty("SendWithBase64")]
         public string SendWithBase64{ get; set; }
 
         /// <summary>
         /// <p>发送mns的并发数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetProduceConcurrentThreadCount")]
+        [Newtonsoft.Json.JsonProperty("TargetProduceConcurrentThreadCount")]
         public long? TargetProduceConcurrentThreadCount{ get; set; }
 
         /// <summary>
         /// <p>topic名字。可以在https://mns.console.aliyun.com/region/cn-shenzhen/topics 看到</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
 

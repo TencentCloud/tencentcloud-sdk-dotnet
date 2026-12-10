@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetUpgradeGroupFaceModelVersionResultResponse : AbstractModel
+    public class GetUpgradeGroupFaceModelVersionResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Iai.V20200303.Models
         /// Unix 纪元时间是 1970 年 1 月 1 日星期四，协调世界时 (UTC) 00:00:00。 
         /// 如果为0表示这个任务已经执行完毕。
         /// </summary>
-        [JsonProperty("EndTimestamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimestamp")]
         public ulong? EndTimestamp{ get; set; }
 
         /// <summary>
         /// 升级任务完成进度。取值[0.0，100.0]。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// 0表示升级中，1表示升级完毕，2表示回滚完毕，3表示升级失败。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
@@ -50,37 +48,37 @@ namespace TencentCloud.Iai.V20200303.Models
         /// Unix 纪元时间是 1970 年 1 月 1 日星期四，协调世界时 (UTC) 00:00:00。 
         /// 有关更多信息，请参阅 Unix 时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 当前算法模型版本。
         /// </summary>
-        [JsonProperty("FromFaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FromFaceModelVersion")]
         public string FromFaceModelVersion{ get; set; }
 
         /// <summary>
         /// 目标算法模型版本。
         /// </summary>
-        [JsonProperty("ToFaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ToFaceModelVersion")]
         public string ToFaceModelVersion{ get; set; }
 
         /// <summary>
         /// 人员库ID。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 无法升级的人脸Id信息，文件格式为json。内容参见下方示例。url有效期为半小时。
         /// </summary>
-        [JsonProperty("FailedFacesUrl")]
+        [Newtonsoft.Json.JsonProperty("FailedFacesUrl")]
         public string FailedFacesUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

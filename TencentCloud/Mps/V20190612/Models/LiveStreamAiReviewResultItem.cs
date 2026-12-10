@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamAiReviewResultItem : AbstractModel
+    public class LiveStreamAiReviewResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>ImagePolitical：图片涉敏</li>
         /// <li>VoicePorn：声音违规</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 图片鉴黄的结果，当 Type 为 ImagePorn 时有效。
         /// </summary>
-        [JsonProperty("ImagePornResultSet")]
+        [Newtonsoft.Json.JsonProperty("ImagePornResultSet")]
         public LiveStreamAiReviewImagePornResult[] ImagePornResultSet{ get; set; }
 
         /// <summary>
         /// 图片涉敏的结果，当 Type 为 ImageTerrorism 时有效。
         /// </summary>
-        [JsonProperty("ImageTerrorismResultSet")]
+        [Newtonsoft.Json.JsonProperty("ImageTerrorismResultSet")]
         public LiveStreamAiReviewImageTerrorismResult[] ImageTerrorismResultSet{ get; set; }
 
         /// <summary>
         /// 图片涉敏的结果，当 Type 为 ImagePolitical 时有效。
         /// </summary>
-        [JsonProperty("ImagePoliticalResultSet")]
+        [Newtonsoft.Json.JsonProperty("ImagePoliticalResultSet")]
         public LiveStreamAiReviewImagePoliticalResult[] ImagePoliticalResultSet{ get; set; }
 
         /// <summary>
         /// 声音违规的结果，当 Type 为 VoicePorn 时有效。
         /// </summary>
-        [JsonProperty("VoicePornResultSet")]
+        [Newtonsoft.Json.JsonProperty("VoicePornResultSet")]
         public LiveStreamAiReviewVoicePornResult[] VoicePornResultSet{ get; set; }
 
 

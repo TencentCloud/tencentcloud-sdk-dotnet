@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAggregateCompliancePackRequest : AbstractModel
+    public class UpdateAggregateCompliancePackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合规包名称
         /// </summary>
-        [JsonProperty("CompliancePackName")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackName")]
         public string CompliancePackName{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public ulong? RiskLevel{ get; set; }
 
         /// <summary>
         /// 合规包ID
         /// </summary>
-        [JsonProperty("CompliancePackId")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackId")]
         public string CompliancePackId{ get; set; }
 
         /// <summary>
         /// 合规包规则
         /// </summary>
-        [JsonProperty("ConfigRules")]
+        [Newtonsoft.Json.JsonProperty("ConfigRules")]
         public CompliancePackRule[] ConfigRules{ get; set; }
 
         /// <summary>
         /// 账号组ID
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

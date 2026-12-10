@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLivePullStreamTaskRequest : AbstractModel
+    public class CreateLivePullStreamTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// PullVodPushLive -点播，
         /// PullPicPushLive -图片。
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 6. 点播源请使用小文件，尽量时长保持在1小时内，较大文件打开和续播耗时较久，耗时超过15秒会有无法正常转推风险。
         /// 7. 避免使用低频存储的文件，该类文件因低频存储，拉取时容易出现慢速，影响拉转推质量。
         /// </summary>
-        [JsonProperty("SourceUrls")]
+        [Newtonsoft.Json.JsonProperty("SourceUrls")]
         public string[] SourceUrls{ get; set; }
 
         /// <summary>
@@ -56,21 +54,21 @@ namespace TencentCloud.Live.V20180801.Models
         /// 将拉取过来的流推到该域名。
         /// 注意：如果目标地址为非云直播，且样式不同于云直播，请使用 ToUrl 传入完整推流地址，详细用法请参考 ToUrl 参数说明。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 推流路径。
         /// 将拉取过来的流推到该路径。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 推流名称。
         /// 将拉取过来的流推到该流名称。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
@@ -79,19 +77,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// 例如：2019-01-08T10:00:00Z。
         /// 注意：北京时间值为 UTC 时间值 + 8 小时。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间，注意：1. 结束时间必须大于开始时间；2. 结束时间必须大于当前时间；3. 结束时间 和 开始时间 间隔必须小于30天。使用 UTC 格式时间，例如：2019-01-08T10:00:00Z。注意：北京时间值为 UTC 时间值 + 8 小时。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 任务操作人备注。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
@@ -100,7 +98,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 示例：
         /// bak=1&test=2 。
         /// </summary>
-        [JsonProperty("PushArgs")]
+        [Newtonsoft.Json.JsonProperty("PushArgs")]
         public string PushArgs{ get; set; }
 
         /// <summary>
@@ -118,7 +116,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// PushStreamFailed - 推流出现失败，
         /// FileEndEarly - 文件提前结束。
         /// </summary>
-        [JsonProperty("CallbackEvents")]
+        [Newtonsoft.Json.JsonProperty("CallbackEvents")]
         public string[] CallbackEvents{ get; set; }
 
         /// <summary>
@@ -128,7 +126,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// >0：具体循环次数。次数和时间以先结束的为准。
         /// 注意：该配置仅对拉流源为点播时生效。
         /// </summary>
-        [JsonProperty("VodLoopTimes")]
+        [Newtonsoft.Json.JsonProperty("VodLoopTimes")]
         public string VodLoopTimes{ get; set; }
 
         /// <summary>
@@ -138,7 +136,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 
         /// 注意：该配置生效仅对变更前拉流源为点播时生效。
         /// </summary>
-        [JsonProperty("VodRefreshType")]
+        [Newtonsoft.Json.JsonProperty("VodRefreshType")]
         public string VodRefreshType{ get; set; }
 
         /// <summary>
@@ -148,14 +146,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// https://cloud.tencent.com/document/product/267/32744
         /// https://cloud.tencent.com/document/product/267/56208
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// 其他参数。
         /// 示例: ignore_region  用于忽略传入地域, 内部按负载分配。
         /// </summary>
-        [JsonProperty("ExtraCmd")]
+        [Newtonsoft.Json.JsonProperty("ExtraCmd")]
         public string ExtraCmd{ get; set; }
 
         /// <summary>
@@ -164,13 +162,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1. 该自定义 ID 为可选参数，如果传入，请确保该账号下传入的 ID 唯一。
         /// 2. 该自定义 ID 用于防止重复发起请求时产生重复任务。后面也可以用 SpecifyTaskId 来修改或删除任务。
         /// </summary>
-        [JsonProperty("SpecifyTaskId")]
+        [Newtonsoft.Json.JsonProperty("SpecifyTaskId")]
         public string SpecifyTaskId{ get; set; }
 
         /// <summary>
         /// 任务描述，限制 512 字节。不可以使用特殊字符，如Unicode的特殊字符集。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -182,7 +180,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 
         /// 注意：签名时间需要超过任务结束时间，避免因签名过期造成任务失败。
         /// </summary>
-        [JsonProperty("ToUrl")]
+        [Newtonsoft.Json.JsonProperty("ToUrl")]
         public string ToUrl{ get; set; }
 
         /// <summary>
@@ -191,7 +189,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2. 该偏移仅在首次轮播时有效。
         /// 3. 提前创建的任务指定的偏移最长有效期为24小时，24小时后未开始的任务偏移失效。
         /// </summary>
-        [JsonProperty("FileIndex")]
+        [Newtonsoft.Json.JsonProperty("FileIndex")]
         public long? FileIndex{ get; set; }
 
         /// <summary>
@@ -199,7 +197,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 注意：
         /// 1. 单位：秒，配合FileIndex使用。
         /// </summary>
-        [JsonProperty("OffsetTime")]
+        [Newtonsoft.Json.JsonProperty("OffsetTime")]
         public long? OffsetTime{ get; set; }
 
         /// <summary>
@@ -211,14 +209,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2. 主直播源拉流中断时，自动使用备源进行拉流。
         /// 3. 如果备源为点播文件时，则每次轮播完点播文件就检查主源是否恢复，如果主源恢复则自动切回到主源，否则继续拉备源。
         /// </summary>
-        [JsonProperty("BackupSourceType")]
+        [Newtonsoft.Json.JsonProperty("BackupSourceType")]
         public string BackupSourceType{ get; set; }
 
         /// <summary>
         /// 备源 URL。
         /// 只允许填一个备源 URL
         /// </summary>
-        [JsonProperty("BackupSourceUrl")]
+        [Newtonsoft.Json.JsonProperty("BackupSourceUrl")]
         public string BackupSourceUrl{ get; set; }
 
         /// <summary>
@@ -228,7 +226,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2. 水印图片 URL 请使用合法外网可访问地址。
         /// 3. 支持的水印图片格式：png，jpg，gif 等。
         /// </summary>
-        [JsonProperty("WatermarkList")]
+        [Newtonsoft.Json.JsonProperty("WatermarkList")]
         public PullPushWatermarkInfo[] WatermarkList{ get; set; }
 
         /// <summary>
@@ -237,25 +235,25 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1 - 启用。
         /// 注意：启用本地模式后，会将源列表中的 MP4 文件进行本地下载，优先使用本地已下载文件进行推流，提高点播源推流稳定性。使用本地下载文件推流时，会产生增值费用。
         /// </summary>
-        [JsonProperty("VodLocalMode")]
+        [Newtonsoft.Json.JsonProperty("VodLocalMode")]
         public long? VodLocalMode{ get; set; }
 
         /// <summary>
         /// 录制模板 ID。
         /// </summary>
-        [JsonProperty("RecordTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RecordTemplateId")]
         public string RecordTemplateId{ get; set; }
 
         /// <summary>
         /// 新的目标地址，用于任务同时推两路场景。
         /// </summary>
-        [JsonProperty("BackupToUrl")]
+        [Newtonsoft.Json.JsonProperty("BackupToUrl")]
         public string BackupToUrl{ get; set; }
 
         /// <summary>
         /// 直播转码模板，使用云直播的转码功能进行转码后再转推出去。转码模板需在云直播控制台创建。
         /// </summary>
-        [JsonProperty("TranscodeTemplateName")]
+        [Newtonsoft.Json.JsonProperty("TranscodeTemplateName")]
         public string TranscodeTemplateName{ get; set; }
 
 

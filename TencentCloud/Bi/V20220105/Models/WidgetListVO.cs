@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WidgetListVO : AbstractModel
+    public class WidgetListVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public string CorpId{ get; set; }
 
         /// <summary>
         /// 项目id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 页面id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public string PageId{ get; set; }
 
         /// <summary>
         /// 组件数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WidgetList")]
+        [Newtonsoft.Json.JsonProperty("WidgetList")]
         public WidgetVO[] WidgetList{ get; set; }
 
 

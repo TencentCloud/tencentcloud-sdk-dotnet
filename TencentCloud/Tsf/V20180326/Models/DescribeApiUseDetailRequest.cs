@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApiUseDetailRequest : AbstractModel
+    public class DescribeApiUseDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关部署组ID
         /// </summary>
-        [JsonProperty("GatewayDeployGroupId")]
+        [Newtonsoft.Json.JsonProperty("GatewayDeployGroupId")]
         public string GatewayDeployGroupId{ get; set; }
 
         /// <summary>
         /// 网关分组Api ID
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// 查询的日期,格式：yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 查询的日期,格式：yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

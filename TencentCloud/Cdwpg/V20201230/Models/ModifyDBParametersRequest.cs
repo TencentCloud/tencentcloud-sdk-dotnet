@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBParametersRequest : AbstractModel
+    public class ModifyDBParametersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance 名字
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// node参数
         /// </summary>
-        [JsonProperty("NodeConfigParams")]
+        [Newtonsoft.Json.JsonProperty("NodeConfigParams")]
         public NodeConfigParams[] NodeConfigParams{ get; set; }
 
 

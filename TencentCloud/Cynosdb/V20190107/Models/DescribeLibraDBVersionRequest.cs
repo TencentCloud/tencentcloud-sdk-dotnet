@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLibraDBVersionRequest : AbstractModel
+    public class DescribeLibraDBVersionRequest : TencentCloud.Common.AbstractModel
     {
         
 

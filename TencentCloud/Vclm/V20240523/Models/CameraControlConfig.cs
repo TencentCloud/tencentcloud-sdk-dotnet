@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CameraControlConfig : AbstractModel
+    public class CameraControlConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 
         /// 取值范围：[-10, 10]，负值表示向左平移，正值表示向右平移
         /// </summary>
-        [JsonProperty("Horizontal")]
+        [Newtonsoft.Json.JsonProperty("Horizontal")]
         public float? Horizontal{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 
         /// 取值范围：[-10, 10]，负值表示向下平移，正值表示向上平移
         /// </summary>
-        [JsonProperty("Vertical")]
+        [Newtonsoft.Json.JsonProperty("Vertical")]
         public float? Vertical{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 
         /// 取值范围：[-10, 10]，负值表示绕y轴向左旋转，正值表示绕y轴向右旋转
         /// </summary>
-        [JsonProperty("Pan")]
+        [Newtonsoft.Json.JsonProperty("Pan")]
         public float? Pan{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 
         /// 取值范围：[-10, 10]，负值表示绕x轴向下旋转，正值表示绕x轴向上旋转
         /// </summary>
-        [JsonProperty("Tilt")]
+        [Newtonsoft.Json.JsonProperty("Tilt")]
         public float? Tilt{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 
         /// 取值范围：[-10, 10]，负值表示绕z轴逆时针旋转，正值表示绕z轴顺时针旋转
         /// </summary>
-        [JsonProperty("Roll")]
+        [Newtonsoft.Json.JsonProperty("Roll")]
         public float? Roll{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 
         /// 取值范围：[-10, 10]，负值表示焦距变长、视野范围变小，正值表示焦距变短、视野范围变大
         /// </summary>
-        [JsonProperty("Zoom")]
+        [Newtonsoft.Json.JsonProperty("Zoom")]
         public float? Zoom{ get; set; }
 
 

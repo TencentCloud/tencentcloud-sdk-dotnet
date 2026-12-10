@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssessRiskRsp : AbstractModel
+    public class AssessRiskRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>决策信息</p>
         /// </summary>
-        [JsonProperty("Decision")]
+        [Newtonsoft.Json.JsonProperty("Decision")]
         public Decision Decision{ get; set; }
 
         /// <summary>
         /// <p>风险分，根据您开启的产品服务计算的评分结果</p>
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public Score Score{ get; set; }
 
         /// <summary>
         /// <p>扩展信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public Cust[] ExtraInfo{ get; set; }
 
 

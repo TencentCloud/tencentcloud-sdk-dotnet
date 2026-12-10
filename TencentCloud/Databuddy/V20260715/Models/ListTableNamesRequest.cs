@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTableNamesRequest : AbstractModel
+    public class ListTableNamesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据目录名，必填</p>
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// <p>数据库名，必填</p>
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// <p>调用时所在workspace唯一id，必填</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>最大结果条数，可选，默认10</p>
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public string MaxResults{ get; set; }
 
         /// <summary>
         /// <p>分页token信息(base64编码，包含offset、snapshotId等)</p>
         /// </summary>
-        [JsonProperty("PageToken")]
+        [Newtonsoft.Json.JsonProperty("PageToken")]
         public string PageToken{ get; set; }
 
         /// <summary>
         /// <p>数据源连接ID，可选（融合版新增字段）</p>
         /// </summary>
-        [JsonProperty("ConnectionId")]
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
         public string ConnectionId{ get; set; }
 
         /// <summary>
         /// <p>数据目录来源，取值参考CatalogSourceEnum：METALAKE/CONNECTION/SETATS</p>
         /// </summary>
-        [JsonProperty("CatalogSource")]
+        [Newtonsoft.Json.JsonProperty("CatalogSource")]
         public string CatalogSource{ get; set; }
 
 

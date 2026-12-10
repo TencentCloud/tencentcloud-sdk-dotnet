@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetNatFwEipRequest : AbstractModel
+    public class SetNatFwEipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>bind：绑定eip；unbind：解绑eip；newAdd：新增防火墙弹性公网ip</p>
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// <p>防火墙实例id</p>
         /// </summary>
-        [JsonProperty("CfwInstance")]
+        [Newtonsoft.Json.JsonProperty("CfwInstance")]
         public string CfwInstance{ get; set; }
 
         /// <summary>
         /// <p>当OperationType 为bind或unbind操作时，使用该字段。</p>
         /// </summary>
-        [JsonProperty("EipList")]
+        [Newtonsoft.Json.JsonProperty("EipList")]
         public string[] EipList{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpliceInsertInfo : AbstractModel
+    public class SpliceInsertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EventID。
         /// </summary>
-        [JsonProperty("EventID")]
+        [Newtonsoft.Json.JsonProperty("EventID")]
         public string EventID{ get; set; }
 
         /// <summary>
         /// AvailNum。
         /// </summary>
-        [JsonProperty("AvailNum")]
+        [Newtonsoft.Json.JsonProperty("AvailNum")]
         public string AvailNum{ get; set; }
 
         /// <summary>
         /// AvailExpected。
         /// </summary>
-        [JsonProperty("AvailExpected")]
+        [Newtonsoft.Json.JsonProperty("AvailExpected")]
         public string AvailExpected{ get; set; }
 
         /// <summary>
         /// ProgramID。
         /// </summary>
-        [JsonProperty("ProgramID")]
+        [Newtonsoft.Json.JsonProperty("ProgramID")]
         public string ProgramID{ get; set; }
 
 

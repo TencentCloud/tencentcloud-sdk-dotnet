@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCCThresholdRequest : AbstractModel
+    public class ModifyCCThresholdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大禹子产品代号（bgpip表示高防IP；bgp表示独享包；bgp-multip表示共享包；net表示高防IP专业版；basic表示基础防护）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
@@ -43,68 +41,68 @@ namespace TencentCloud.Dayu.V20180709.Models
         ///   80:  250000,
         ///   100: 300000,
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public ulong? Threshold{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 可选字段，代表CC防护类型，取值[http（HTTP协议的CC防护），https（HTTPS协议的CC防护）]；当不填时，默认为HTTP协议的CC防护；当填写https时还需要填写RuleId字段；
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 可选字段，表示HTTPS协议的7层转发规则ID（通过获取7层转发规则接口可以获取规则ID）；
         /// 当Protocol=https时必须填写；
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 查询的IP地址（仅基础防护提供），取值如：1.1.1.1
         /// </summary>
-        [JsonProperty("BasicIp")]
+        [Newtonsoft.Json.JsonProperty("BasicIp")]
         public string BasicIp{ get; set; }
 
         /// <summary>
         /// 查询IP所属地域（仅基础防护提供），取值如：gz、bj、sh、hk等地域缩写
         /// </summary>
-        [JsonProperty("BasicRegion")]
+        [Newtonsoft.Json.JsonProperty("BasicRegion")]
         public string BasicRegion{ get; set; }
 
         /// <summary>
         /// 专区类型（仅基础防护提供），取值如：公有云专区：public，黑石专区：bm, NAT服务器专区：nat，互联网通道：channel。
         /// </summary>
-        [JsonProperty("BasicBizType")]
+        [Newtonsoft.Json.JsonProperty("BasicBizType")]
         public string BasicBizType{ get; set; }
 
         /// <summary>
         /// 设备类型（仅基础防护提供），取值如：服务器：cvm，公有云负载均衡：clb，黑石负载均衡：lb，NAT服务器：nat，互联网通道：channel.
         /// </summary>
-        [JsonProperty("BasicDeviceType")]
+        [Newtonsoft.Json.JsonProperty("BasicDeviceType")]
         public string BasicDeviceType{ get; set; }
 
         /// <summary>
         /// 仅基础防护提供。可选，IPInstance Nat 网关（如果查询的设备类型是NAT服务器，需要传此参数，通过nat资源查询接口获取）
         /// </summary>
-        [JsonProperty("BasicIpInstance")]
+        [Newtonsoft.Json.JsonProperty("BasicIpInstance")]
         public string BasicIpInstance{ get; set; }
 
         /// <summary>
         /// 仅基础防护提供。可选，运营商线路（如果查询的设备类型是NAT服务器，需要传此参数为5）
         /// </summary>
-        [JsonProperty("BasicIspCode")]
+        [Newtonsoft.Json.JsonProperty("BasicIspCode")]
         public ulong? BasicIspCode{ get; set; }
 
         /// <summary>
         /// 可选字段，当协议取值HTTPS时，必填
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

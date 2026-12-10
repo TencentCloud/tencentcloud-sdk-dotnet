@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryUserGroupMemberRequest : AbstractModel
+    public class QueryUserGroupMemberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户组id集合</p>
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public long?[] GroupIds{ get; set; }
 
         /// <summary>
         /// <p>搜索关键字</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>分页大小</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// <p>分页页码</p>
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public ulong? PageNo{ get; set; }
 
         /// <summary>
         /// <p>是否需要分页</p>
         /// </summary>
-        [JsonProperty("AllPage")]
+        [Newtonsoft.Json.JsonProperty("AllPage")]
         public bool? AllPage{ get; set; }
 
         /// <summary>
         /// <p>用户组节点信息</p>
         /// </summary>
-        [JsonProperty("Nodes")]
+        [Newtonsoft.Json.JsonProperty("Nodes")]
         public UserGroupTreeNodeDTO[] Nodes{ get; set; }
 
         /// <summary>
         /// <p>标签值</p>
         /// </summary>
-        [JsonProperty("TagValueList")]
+        [Newtonsoft.Json.JsonProperty("TagValueList")]
         public ResourceTagValue[] TagValueList{ get; set; }
 
         /// <summary>
         /// <p>需要过滤的用户组</p>
         /// </summary>
-        [JsonProperty("FilterGroupIds")]
+        [Newtonsoft.Json.JsonProperty("FilterGroupIds")]
         public long?[] FilterGroupIds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EsRechargeInfo : AbstractModel
+    public class EsRechargeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 主账号id。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
@@ -41,43 +39,43 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 通过 [获取日志主题列表](https://cloud.tencent.com/document/product/614/56454) 获取日志主题Id。
         /// - 通过 [创建日志主题](https://cloud.tencent.com/document/product/614/56456) 获取日志主题Id。
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 配置名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// es索引。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// es查询语句。
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// es集群信息。
         /// </summary>
-        [JsonProperty("EsInfo")]
+        [Newtonsoft.Json.JsonProperty("EsInfo")]
         public EsInfo EsInfo{ get; set; }
 
         /// <summary>
         /// es导入信息。
         /// </summary>
-        [JsonProperty("ImportInfo")]
+        [Newtonsoft.Json.JsonProperty("ImportInfo")]
         public EsImportInfo ImportInfo{ get; set; }
 
         /// <summary>
         /// es导入时间配置信息。
         /// </summary>
-        [JsonProperty("TimeInfo")]
+        [Newtonsoft.Json.JsonProperty("TimeInfo")]
         public EsTimeInfo TimeInfo{ get; set; }
 
         /// <summary>
@@ -87,37 +85,37 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 3. 完成
         /// 4. 异常
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 任务进度 0~100 百分比。100：表示完成。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// 子账号id。
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public ulong? SubUin{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// 是否开启投递服务日志。1：关闭，2：开启。
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
 

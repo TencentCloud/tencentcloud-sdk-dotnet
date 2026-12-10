@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUserGroupsRequest : AbstractModel
+    public class DeleteUserGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户组ID数组
         /// </summary>
-        [JsonProperty("UserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("UserGroupIds")]
         public string[] UserGroupIds{ get; set; }
 
         /// <summary>
         /// 用户目录ID
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
 

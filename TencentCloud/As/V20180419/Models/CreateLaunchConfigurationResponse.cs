@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLaunchConfigurationResponse : AbstractModel
+    public class CreateLaunchConfigurationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当通过本接口来创建启动配置时会返回该参数，表示启动配置ID。</p>
         /// </summary>
-        [JsonProperty("LaunchConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationId")]
         public string LaunchConfigurationId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

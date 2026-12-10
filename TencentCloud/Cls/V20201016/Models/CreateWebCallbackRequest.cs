@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWebCallbackRequest : AbstractModel
+    public class CreateWebCallbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通知内容名称。最大支持255个字节
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// WeCom:企业微信;DingTalk:钉钉;Lark:飞书;Http:自定义回调。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Webhook地址。
         /// </summary>
-        [JsonProperty("Webhook")]
+        [Newtonsoft.Json.JsonProperty("Webhook")]
         public string Webhook{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 当Type为Http时，必填。
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 秘钥。最大支持1024个字节
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
 

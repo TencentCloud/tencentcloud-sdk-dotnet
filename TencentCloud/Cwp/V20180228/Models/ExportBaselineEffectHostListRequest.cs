@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportBaselineEffectHostListRequest : AbstractModel
+    public class ExportBaselineEffectHostListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基线id
         /// </summary>
-        [JsonProperty("BaselineId")]
+        [Newtonsoft.Json.JsonProperty("BaselineId")]
         public ulong? BaselineId{ get; set; }
 
         /// <summary>
         /// 筛选条件
         /// <li>AliasName- String- 主机别名</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
         /// 主机uuid数组
         /// </summary>
-        [JsonProperty("UuidList")]
+        [Newtonsoft.Json.JsonProperty("UuidList")]
         public string[] UuidList{ get; set; }
 
         /// <summary>
         /// 基线名称
         /// </summary>
-        [JsonProperty("BaselineName")]
+        [Newtonsoft.Json.JsonProperty("BaselineName")]
         public string BaselineName{ get; set; }
 
 

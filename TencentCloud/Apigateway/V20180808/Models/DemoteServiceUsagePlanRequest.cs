@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DemoteServiceUsagePlanRequest : AbstractModel
+    public class DemoteServiceUsagePlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 使用计划ID。
         /// </summary>
-        [JsonProperty("UsagePlanId")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanId")]
         public string UsagePlanId{ get; set; }
 
         /// <summary>
         /// 待降级的服务唯一 ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 环境名称。
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
 

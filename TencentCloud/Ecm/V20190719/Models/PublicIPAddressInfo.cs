@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicIPAddressInfo : AbstractModel
+    public class PublicIPAddressInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计费模式。
         /// </summary>
-        [JsonProperty("ChargeMode")]
+        [Newtonsoft.Json.JsonProperty("ChargeMode")]
         public string ChargeMode{ get; set; }
 
         /// <summary>
         /// 实例的公网ip。
         /// </summary>
-        [JsonProperty("PublicIPAddress")]
+        [Newtonsoft.Json.JsonProperty("PublicIPAddress")]
         public string PublicIPAddress{ get; set; }
 
         /// <summary>
         /// 实例的公网ip所属的运营商。
         /// </summary>
-        [JsonProperty("ISP")]
+        [Newtonsoft.Json.JsonProperty("ISP")]
         public ISP ISP{ get; set; }
 
         /// <summary>
         /// 实例的最大出带宽上限，单位为Mbps。
         /// </summary>
-        [JsonProperty("MaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidthOut")]
         public long? MaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 实例的最大入带宽上限，单位为Mbps。
         /// </summary>
-        [JsonProperty("MaxBandwidthIn")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidthIn")]
         public long? MaxBandwidthIn{ get; set; }
 
 

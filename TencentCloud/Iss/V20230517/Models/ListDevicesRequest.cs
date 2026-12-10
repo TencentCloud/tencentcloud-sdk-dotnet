@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListDevicesRequest : AbstractModel
+    public class ListDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组织ID
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
         /// <summary>
         /// 是否获取当前层级及子层级的设备列表，默认false
         /// </summary>
-        [JsonProperty("IsContainSubLevel")]
+        [Newtonsoft.Json.JsonProperty("IsContainSubLevel")]
         public bool? IsContainSubLevel{ get; set; }
 
         /// <summary>
         /// 是否包含当前用户已关联的设备，默认false
         /// </summary>
-        [JsonProperty("IsContainUser")]
+        [Newtonsoft.Json.JsonProperty("IsContainUser")]
         public bool? IsContainUser{ get; set; }
 
         /// <summary>
         /// 设备接入协议。1:RTMP，2:GB，3:GW，4:IVCP(私有协议)
         /// </summary>
-        [JsonProperty("AccessProtocol")]
+        [Newtonsoft.Json.JsonProperty("AccessProtocol")]
         public ulong? AccessProtocol{ get; set; }
 
         /// <summary>
         /// 设备类型。1:IPC，2:NVR
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 设备状态。0:未注册，1:在线，2:离线，3:禁用	
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 服务节点ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 模糊搜索设备的关键字
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 当前用户Uin
         /// </summary>
-        [JsonProperty("CurrentUin")]
+        [Newtonsoft.Json.JsonProperty("CurrentUin")]
         public ulong? CurrentUin{ get; set; }
 
         /// <summary>
         /// 页码，默认为1。
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页数量，默认为20，单页最大10000条
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCRObtainStatusRequest : AbstractModel
+    public class ModifyCRObtainStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 侵权ID
         /// </summary>
-        [JsonProperty("TortId")]
+        [Newtonsoft.Json.JsonProperty("TortId")]
         public long? TortId{ get; set; }
 
         /// <summary>
         /// 取证类型：1-网页取证 2-过程取证(暂不提供)
         /// </summary>
-        [JsonProperty("ObtainType")]
+        [Newtonsoft.Json.JsonProperty("ObtainType")]
         public long? ObtainType{ get; set; }
 
         /// <summary>
         /// 过程取证的取证时长，单位分钟，范围0-120
         /// </summary>
-        [JsonProperty("ObtainDuration")]
+        [Newtonsoft.Json.JsonProperty("ObtainDuration")]
         public long? ObtainDuration{ get; set; }
 
         /// <summary>
         /// 取证结果回调地址
         /// </summary>
-        [JsonProperty("ObtainUrl")]
+        [Newtonsoft.Json.JsonProperty("ObtainUrl")]
         public string ObtainUrl{ get; set; }
 
 

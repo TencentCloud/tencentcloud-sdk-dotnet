@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ColumnInfo : AbstractModel
+    public class ColumnInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>字段名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>字段类型</p><p>枚举值：</p><ul><li>integer： 数值类型</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>字段描述</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>字段设置（已废弃）</p>
         /// </summary>
-        [JsonProperty("FieldSetting")]
+        [Newtonsoft.Json.JsonProperty("FieldSetting")]
         public string FieldSetting{ get; set; }
 
         /// <summary>
         /// <p>是否为主键（已废弃）</p><p>枚举值：</p><ul><li>true： 是主键</li></ul>
         /// </summary>
-        [JsonProperty("IsPrimaryKey")]
+        [Newtonsoft.Json.JsonProperty("IsPrimaryKey")]
         public bool? IsPrimaryKey{ get; set; }
 
         /// <summary>
         /// <p>字段类型 sqlType 格式</p>
         /// </summary>
-        [JsonProperty("TypeText")]
+        [Newtonsoft.Json.JsonProperty("TypeText")]
         public string TypeText{ get; set; }
 
 

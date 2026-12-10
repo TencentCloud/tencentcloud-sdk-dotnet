@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanTaskResult : AbstractModel
+    public class ScanTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务最新一次运行结果ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 任务扫描结束的时间，格式如：2021-12-12 12:12:12
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 任务状态，-1待触发 0待扫描 1扫描中 2扫描终止 3扫描成功 4扫描失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 扫描任务结果展示，如果扫描失败，则显示失败原因
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 结果描述
         /// </summary>
-        [JsonProperty("ResultDescription")]
+        [Newtonsoft.Json.JsonProperty("ResultDescription")]
         public string ResultDescription{ get; set; }
 
         /// <summary>
         /// 结果建议
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 扫描进度
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
 

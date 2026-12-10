@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudAppWebHook : AbstractModel
+    public class CloudAppWebHook : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>开启 webhook 触发</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>触发分支</p>
         /// </summary>
-        [JsonProperty("Branches")]
+        [Newtonsoft.Json.JsonProperty("Branches")]
         public string[] Branches{ get; set; }
 
         /// <summary>
         /// <p>触发事件</p>
         /// </summary>
-        [JsonProperty("Events")]
+        [Newtonsoft.Json.JsonProperty("Events")]
         public string[] Events{ get; set; }
 
 

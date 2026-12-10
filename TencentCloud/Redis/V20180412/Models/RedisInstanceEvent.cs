@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedisInstanceEvent : AbstractModel
+    public class RedisInstanceEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件 ID。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 事件类型，当前仅支持配置实例迁移、资源腾挪、机房裁撤相关的运维操作。该参数仅支持配置为 **InstanceMigration**。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -55,31 +53,31 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - Middle：中等
         /// - Low：一般
         /// </summary>
-        [JsonProperty("Grade")]
+        [Newtonsoft.Json.JsonProperty("Grade")]
         public string Grade{ get; set; }
 
         /// <summary>
         /// 事件计划执行日期。
         /// </summary>
-        [JsonProperty("ExecutionDate")]
+        [Newtonsoft.Json.JsonProperty("ExecutionDate")]
         public string ExecutionDate{ get; set; }
 
         /// <summary>
         /// 事件计划执行开始时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 事件计划执行结束时间。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 运维事件最迟执行的日期，即该事件必须在该日期之前完成，否则可能会对业务产生影响。
         /// </summary>
-        [JsonProperty("LatestExecutionDate")]
+        [Newtonsoft.Json.JsonProperty("LatestExecutionDate")]
         public string LatestExecutionDate{ get; set; }
 
         /// <summary>
@@ -89,25 +87,25 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - Finished：已全部完成维护的事件。
         /// - Canceled：已取消执行的事件。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 事件执行任务完成时间。
         /// </summary>
-        [JsonProperty("TaskEndTime")]
+        [Newtonsoft.Json.JsonProperty("TaskEndTime")]
         public string TaskEndTime{ get; set; }
 
         /// <summary>
         /// 事件影响信息。
         /// </summary>
-        [JsonProperty("EffectInfo")]
+        [Newtonsoft.Json.JsonProperty("EffectInfo")]
         public string EffectInfo{ get; set; }
 
         /// <summary>
         /// 事件最初计划执行日期。
         /// </summary>
-        [JsonProperty("InitialExecutionDate")]
+        [Newtonsoft.Json.JsonProperty("InitialExecutionDate")]
         public string InitialExecutionDate{ get; set; }
 
 

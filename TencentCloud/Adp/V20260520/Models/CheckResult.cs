@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckResult : AbstractModel
+    public class CheckResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否通过校验
         /// </summary>
-        [JsonProperty("Passed")]
+        [Newtonsoft.Json.JsonProperty("Passed")]
         public bool? Passed{ get; set; }
 
         /// <summary>
         /// 失败原因（passed=false 时填充）
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

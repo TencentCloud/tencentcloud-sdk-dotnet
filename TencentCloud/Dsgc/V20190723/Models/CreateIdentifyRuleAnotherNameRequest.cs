@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIdentifyRuleAnotherNameRequest : AbstractModel
+    public class CreateIdentifyRuleAnotherNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 合规组ID
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public long? ComplianceId{ get; set; }
 
         /// <summary>
         /// 规则绑定的分类id
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public long? CategoryId{ get; set; }
 
         /// <summary>
         /// 规则id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 规则别名
         /// </summary>
-        [JsonProperty("AnotherName")]
+        [Newtonsoft.Json.JsonProperty("AnotherName")]
         public string AnotherName{ get; set; }
 
         /// <summary>
         /// 别名规则id
         /// </summary>
-        [JsonProperty("AliasRuleId")]
+        [Newtonsoft.Json.JsonProperty("AliasRuleId")]
         public long? AliasRuleId{ get; set; }
 
         /// <summary>
         /// 别名规则名称
         /// </summary>
-        [JsonProperty("AliasRuleName")]
+        [Newtonsoft.Json.JsonProperty("AliasRuleName")]
         public string AliasRuleName{ get; set; }
 
 

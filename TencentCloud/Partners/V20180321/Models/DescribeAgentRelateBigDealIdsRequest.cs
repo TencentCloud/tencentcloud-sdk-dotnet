@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentRelateBigDealIdsRequest : AbstractModel
+    public class DescribeAgentRelateBigDealIdsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大订单号
         /// </summary>
-        [JsonProperty("BigDealId")]
+        [Newtonsoft.Json.JsonProperty("BigDealId")]
         public string BigDealId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmAssetAccessTopologyRequest : AbstractModel
+    public class DescribeDspmAssetAccessTopologyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// 视图类型。ip或instance
         /// </summary>
-        [JsonProperty("View")]
+        [Newtonsoft.Json.JsonProperty("View")]
         public string View{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 	}
         /// }
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
 

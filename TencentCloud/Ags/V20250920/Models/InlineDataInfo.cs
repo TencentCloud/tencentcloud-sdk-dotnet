@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InlineDataInfo : AbstractModel
+    public class InlineDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体类型，最大长度 128 字符。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MimeType")]
+        [Newtonsoft.Json.JsonProperty("MimeType")]
         public string MimeType{ get; set; }
 
         /// <summary>
         /// Base64 编码数据，最大长度 8192 字符。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
 

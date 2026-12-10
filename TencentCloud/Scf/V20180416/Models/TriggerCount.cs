@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerCount : AbstractModel
+    public class TriggerCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cos触发器数量
         /// </summary>
-        [JsonProperty("Cos")]
+        [Newtonsoft.Json.JsonProperty("Cos")]
         public long? Cos{ get; set; }
 
         /// <summary>
         /// Timer触发器数量
         /// </summary>
-        [JsonProperty("Timer")]
+        [Newtonsoft.Json.JsonProperty("Timer")]
         public long? Timer{ get; set; }
 
         /// <summary>
         /// Cmq触发器数量
         /// </summary>
-        [JsonProperty("Cmq")]
+        [Newtonsoft.Json.JsonProperty("Cmq")]
         public long? Cmq{ get; set; }
 
         /// <summary>
         /// 触发器总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// Ckafka触发器数量
         /// </summary>
-        [JsonProperty("Ckafka")]
+        [Newtonsoft.Json.JsonProperty("Ckafka")]
         public long? Ckafka{ get; set; }
 
         /// <summary>
         /// Apigw触发器数量
         /// </summary>
-        [JsonProperty("Apigw")]
+        [Newtonsoft.Json.JsonProperty("Apigw")]
         public long? Apigw{ get; set; }
 
         /// <summary>
         /// Cls触发器数量
         /// </summary>
-        [JsonProperty("Cls")]
+        [Newtonsoft.Json.JsonProperty("Cls")]
         public long? Cls{ get; set; }
 
         /// <summary>
         /// Clb触发器数量
         /// </summary>
-        [JsonProperty("Clb")]
+        [Newtonsoft.Json.JsonProperty("Clb")]
         public long? Clb{ get; set; }
 
         /// <summary>
         /// Mps触发器数量
         /// </summary>
-        [JsonProperty("Mps")]
+        [Newtonsoft.Json.JsonProperty("Mps")]
         public long? Mps{ get; set; }
 
         /// <summary>
         /// Cm触发器数量
         /// </summary>
-        [JsonProperty("Cm")]
+        [Newtonsoft.Json.JsonProperty("Cm")]
         public long? Cm{ get; set; }
 
         /// <summary>
         /// Vod触发器数量
         /// </summary>
-        [JsonProperty("Vod")]
+        [Newtonsoft.Json.JsonProperty("Vod")]
         public long? Vod{ get; set; }
 
         /// <summary>
         /// Eb触发器数量
         /// </summary>
-        [JsonProperty("Eb")]
+        [Newtonsoft.Json.JsonProperty("Eb")]
         public long? Eb{ get; set; }
 
 

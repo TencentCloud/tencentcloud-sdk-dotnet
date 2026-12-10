@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTaskJobLogDetailRequest : AbstractModel
+    public class ListTaskJobLogDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始运行时间，unix时间戳（毫秒）
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 结束运行时间，unix时间戳（毫秒）
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 分页大小，最大1000，配合Context一起使用
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 下一次分页参数，第一次传空
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// 列表返回的Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 最近1000条日志是否升序排列，true:升序排序，false:倒序，默认false，倒序排列
         /// </summary>
-        [JsonProperty("Asc")]
+        [Newtonsoft.Json.JsonProperty("Asc")]
         public bool? Asc{ get; set; }
 
         /// <summary>
         /// 预览日志的通用过滤条件
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// SparkSQL任务唯一ID
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 引擎id
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// 资源组id
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
 

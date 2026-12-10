@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOutputRTMPSettings : AbstractModel
+    public class CreateOutputRTMPSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转推的目标地址，可填1~2个。
         /// </summary>
-        [JsonProperty("Destinations")]
+        [Newtonsoft.Json.JsonProperty("Destinations")]
         public CreateOutputRtmpSettingsDestinations[] Destinations{ get; set; }
 
         /// <summary>
         /// RTMP的Chunk大小，范围为[4096, 40960]。
         /// </summary>
-        [JsonProperty("ChunkSize")]
+        [Newtonsoft.Json.JsonProperty("ChunkSize")]
         public long? ChunkSize{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginAuthenticationTypeA : AbstractModel
+    public class OriginAuthenticationTypeA : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用于计算签名的密钥，只允许字母和数字，长度6-32字节。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
 

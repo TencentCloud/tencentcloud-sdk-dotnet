@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GovernanceServiceContract : AbstractModel
+    public class GovernanceServiceContract : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 契约名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 所属服务命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 契约ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 所属服务名称
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 信息摘要
         /// </summary>
-        [JsonProperty("Revision")]
+        [Newtonsoft.Json.JsonProperty("Revision")]
         public string Revision{ get; set; }
 
         /// <summary>
         /// 额外内容描述
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 契约接口列表
         /// </summary>
-        [JsonProperty("Interfaces")]
+        [Newtonsoft.Json.JsonProperty("Interfaces")]
         public GovernanceInterfaceDescription[] Interfaces{ get; set; }
 
         /// <summary>
         /// 元数据
         /// </summary>
-        [JsonProperty("Metadatas")]
+        [Newtonsoft.Json.JsonProperty("Metadatas")]
         public Metadata[] Metadatas{ get; set; }
 
 

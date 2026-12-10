@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskResult : AbstractModel
+    public class TaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命令执行ExitCode。
         /// </summary>
-        [JsonProperty("ExitCode")]
+        [Newtonsoft.Json.JsonProperty("ExitCode")]
         public long? ExitCode{ get; set; }
 
         /// <summary>
         /// Base64编码后的命令输出。最大长度24KB。
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// 命令执行开始时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExecStartTime")]
         public string ExecStartTime{ get; set; }
 
         /// <summary>
         /// 命令执行结束时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExecEndTime")]
         public string ExecEndTime{ get; set; }
 
         /// <summary>
         /// 命令最终输出被截断的字节数。
         /// </summary>
-        [JsonProperty("Dropped")]
+        [Newtonsoft.Json.JsonProperty("Dropped")]
         public ulong? Dropped{ get; set; }
 
         /// <summary>
         /// 日志在cos中的地址
         /// </summary>
-        [JsonProperty("OutputUrl")]
+        [Newtonsoft.Json.JsonProperty("OutputUrl")]
         public string OutputUrl{ get; set; }
 
         /// <summary>
         /// 日志上传cos的错误信息。
         /// </summary>
-        [JsonProperty("OutputUploadCOSErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("OutputUploadCOSErrorInfo")]
         public string OutputUploadCOSErrorInfo{ get; set; }
 
 

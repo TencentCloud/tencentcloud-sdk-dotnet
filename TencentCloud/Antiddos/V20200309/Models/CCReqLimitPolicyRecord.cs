@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCReqLimitPolicyRecord : AbstractModel
+    public class CCReqLimitPolicyRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 统计周期，可取值1，10，30，60，单位秒
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// 请求数，取值1~20000
         /// </summary>
-        [JsonProperty("RequestNum")]
+        [Newtonsoft.Json.JsonProperty("RequestNum")]
         public ulong? RequestNum{ get; set; }
 
         /// <summary>
         /// 频率限制策略方式，可取值alg表示验证码，drop表示丢弃
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 频率限制策略时长，可取值1~86400，单位秒
         /// </summary>
-        [JsonProperty("ExecuteDuration")]
+        [Newtonsoft.Json.JsonProperty("ExecuteDuration")]
         public ulong? ExecuteDuration{ get; set; }
 
         /// <summary>
         /// 策略项比对方式，可取值include表示包含，equal表示等于
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Uri，三个策略项仅可填其中之一
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
         /// <summary>
         /// User-Agent，三个策略项仅可填其中之一
         /// </summary>
-        [JsonProperty("UserAgent")]
+        [Newtonsoft.Json.JsonProperty("UserAgent")]
         public string UserAgent{ get; set; }
 
         /// <summary>
         /// Cookie，三个策略项仅可填其中之一
         /// </summary>
-        [JsonProperty("Cookie")]
+        [Newtonsoft.Json.JsonProperty("Cookie")]
         public string Cookie{ get; set; }
 
 

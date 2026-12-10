@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindVirtualAccountsRequest : AbstractModel
+    public class BindVirtualAccountsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Comment: 虚拟组id;Required:true</p>
         /// </summary>
-        [JsonProperty("VirtualGroupId")]
+        [Newtonsoft.Json.JsonProperty("VirtualGroupId")]
         public long? VirtualGroupId{ get; set; }
 
         /// <summary>
         /// <p>Comment: 要绑定的账户Id集合，这里的Id指的是DescribeLocalAccountsData结构体里返回的Id;Required:true</p>
         /// </summary>
-        [JsonProperty("AccountIdList")]
+        [Newtonsoft.Json.JsonProperty("AccountIdList")]
         public long?[] AccountIdList{ get; set; }
 
         /// <summary>
         /// <p>Comment: 要绑定的账户(目录MenuId+登录账号UserId)集合，与AccountIdList二选一或并用，查不到的账号会被跳过;Required:false</p>
         /// </summary>
-        [JsonProperty("AccountUserList")]
+        [Newtonsoft.Json.JsonProperty("AccountUserList")]
         public AccountUserIdItem[] AccountUserList{ get; set; }
 
         /// <summary>
         /// Comment: 管理域实例ID，用于CAM管理域权限分配。若企业未进行管理域的划分，可直接传入根域"1"，此时表示针对当前企业的全部设备和账号进行接口CRUD，具体CRUD的影响范围限制于相应接口的入参。
         /// </summary>
-        [JsonProperty("DomainInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DomainInstanceId")]
         public string DomainInstanceId{ get; set; }
 
 

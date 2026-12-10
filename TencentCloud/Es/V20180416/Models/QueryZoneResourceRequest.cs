@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryZoneResourceRequest : AbstractModel
+    public class QueryZoneResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要检查的可用区
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// 操作类型（create数据节点创建，masterCreate专用主节点创建，scaleUp数据节点纵向扩容，masterAdd添加专用主节点，masterScaleUp专用主节点纵向扩容）
         /// </summary>
-        [JsonProperty("OptType")]
+        [Newtonsoft.Json.JsonProperty("OptType")]
         public string OptType{ get; set; }
 
         /// <summary>
         /// 实例ID(变配检查需要传递)
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -47,25 +45,25 @@ namespace TencentCloud.Es.V20180416.Models
         /// <li>0, 单可用区部署</li>
         /// <li>1, 多可用区部署</li>
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public ulong? DeployMode{ get; set; }
 
         /// <summary>
         /// 计费类型<li>PREPAID：预付费，即包年包月</li><li>POSTPAID_BY_HOUR：按小时后付费</li>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// ES版本号如5.6.4，6.4.3，6.8.2，7.5.1
         /// </summary>
-        [JsonProperty("EsVersion")]
+        [Newtonsoft.Json.JsonProperty("EsVersion")]
         public string EsVersion{ get; set; }
 
         /// <summary>
         /// cdcId，使用cdc子网时传递
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
 

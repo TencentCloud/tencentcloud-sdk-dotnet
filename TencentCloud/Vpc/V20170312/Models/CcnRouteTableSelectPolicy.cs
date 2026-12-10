@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnRouteTableSelectPolicy : AbstractModel
+    public class CcnRouteTableSelectPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,31 +32,31 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// EDGE网关: `EDGE_VPNGW`
         /// VPN网关：`VPNGW`
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 源端CIDR。
         /// </summary>
-        [JsonProperty("SourceCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("SourceCidrBlock")]
         public string SourceCidrBlock{ get; set; }
 
         /// <summary>
         /// 路由表ID。
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// 路由表备注。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

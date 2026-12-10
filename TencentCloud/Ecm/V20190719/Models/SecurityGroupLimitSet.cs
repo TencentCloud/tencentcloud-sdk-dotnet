@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupLimitSet : AbstractModel
+    public class SecurityGroupLimitSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可创建安全组总数
         /// </summary>
-        [JsonProperty("SecurityGroupLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupLimit")]
         public long? SecurityGroupLimit{ get; set; }
 
         /// <summary>
         /// 安全组下的最大规则数
         /// </summary>
-        [JsonProperty("SecurityGroupPolicyLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupPolicyLimit")]
         public long? SecurityGroupPolicyLimit{ get; set; }
 
         /// <summary>
         /// 安全组下嵌套安全组规则数
         /// </summary>
-        [JsonProperty("ReferedSecurityGroupLimit")]
+        [Newtonsoft.Json.JsonProperty("ReferedSecurityGroupLimit")]
         public long? ReferedSecurityGroupLimit{ get; set; }
 
         /// <summary>
         /// 单安全组关联实例数
         /// </summary>
-        [JsonProperty("SecurityGroupInstanceLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupInstanceLimit")]
         public long? SecurityGroupInstanceLimit{ get; set; }
 
         /// <summary>
         /// 实例关联安全组数
         /// </summary>
-        [JsonProperty("InstanceSecurityGroupLimit")]
+        [Newtonsoft.Json.JsonProperty("InstanceSecurityGroupLimit")]
         public long? InstanceSecurityGroupLimit{ get; set; }
 
         /// <summary>
         /// 单安全组关联的模块数
         /// </summary>
-        [JsonProperty("SecurityGroupModuleLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupModuleLimit")]
         public long? SecurityGroupModuleLimit{ get; set; }
 
         /// <summary>
         /// 模块关联的安全组数
         /// </summary>
-        [JsonProperty("ModuleSecurityGroupLimit")]
+        [Newtonsoft.Json.JsonProperty("ModuleSecurityGroupLimit")]
         public long? ModuleSecurityGroupLimit{ get; set; }
 
 

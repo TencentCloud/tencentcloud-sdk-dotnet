@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalyseConditionDetail : AbstractModel
+    public class AnalyseConditionDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public AnalyseBusinessDetail[] Business{ get; set; }
 
         /// <summary>
         /// 项目
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public AnalyseProjectDetail[] Project{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public AnalyseRegionDetail[] Region{ get; set; }
 
         /// <summary>
         /// 计费模式
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public AnalysePayModeDetail[] PayMode{ get; set; }
 
         /// <summary>
         /// 交易类型
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public AnalyseActionTypeDetail[] ActionType{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public AnalyseZoneDetail[] Zone{ get; set; }
 
         /// <summary>
         /// 资源所有者Uin
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public AnalyseOwnerUinDetail[] OwnerUin{ get; set; }
 
         /// <summary>
         /// 费用类型
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public AnalyseAmountDetail[] Amount{ get; set; }
 
 

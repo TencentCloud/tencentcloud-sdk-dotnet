@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceDestroyProtectRequest : AbstractModel
+    public class ModifyInstanceDestroyProtectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID 列表
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 开启或关闭实例销毁保护
         /// </summary>
-        [JsonProperty("DestroyProtect")]
+        [Newtonsoft.Json.JsonProperty("DestroyProtect")]
         public string DestroyProtect{ get; set; }
 
 

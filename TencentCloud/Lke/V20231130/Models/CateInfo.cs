@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CateInfo : AbstractModel
+    public class CateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分类ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CateBizId")]
+        [Newtonsoft.Json.JsonProperty("CateBizId")]
         public string CateBizId{ get; set; }
 
         /// <summary>
@@ -36,14 +34,14 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 分类下的Record（如文档、同义词等）数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CanAdd")]
+        [Newtonsoft.Json.JsonProperty("CanAdd")]
         public bool? CanAdd{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CanEdit")]
+        [Newtonsoft.Json.JsonProperty("CanEdit")]
         public bool? CanEdit{ get; set; }
 
         /// <summary>
@@ -67,21 +65,21 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CanDelete")]
+        [Newtonsoft.Json.JsonProperty("CanDelete")]
         public bool? CanDelete{ get; set; }
 
         /// <summary>
         /// 子分类
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public CateInfo[] Children{ get; set; }
 
         /// <summary>
         /// 是否为叶子节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsLeaf")]
+        [Newtonsoft.Json.JsonProperty("IsLeaf")]
         public bool? IsLeaf{ get; set; }
 
 

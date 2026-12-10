@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CKafkaInstanceInfo : AbstractModel
+    public class CKafkaInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 版本号
         /// </summary>
-        [JsonProperty("KafkaVersion")]
+        [Newtonsoft.Json.JsonProperty("KafkaVersion")]
         public string KafkaVersion{ get; set; }
 
         /// <summary>
         /// 主题列表
         /// </summary>
-        [JsonProperty("TopicList")]
+        [Newtonsoft.Json.JsonProperty("TopicList")]
         public CKafkaTopicInfo[] TopicList{ get; set; }
 
         /// <summary>
         /// 路由列表
         /// </summary>
-        [JsonProperty("RouteList")]
+        [Newtonsoft.Json.JsonProperty("RouteList")]
         public CKafkaRouteInfo[] RouteList{ get; set; }
 
         /// <summary>
         /// 磁盘容量，单位GB
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// vpcId，如果为空，说明是基础网络
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 状态，1表示健康，2表示告警，3 表示实例状态异常
         /// </summary>
-        [JsonProperty("Healthy")]
+        [Newtonsoft.Json.JsonProperty("Healthy")]
         public long? Healthy{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Az")]
+        [Newtonsoft.Json.JsonProperty("Az")]
         public string Az{ get; set; }
 
         /// <summary>
         /// 实例带宽，单位Mbps
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
 

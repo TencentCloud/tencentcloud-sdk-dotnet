@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceParameter : AbstractModel
+    public class ServiceParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API的后端服务参数名称。只有ServiceType是HTTP才会用到此参数。前后端参数名称可不同。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// API 的后端服务参数位置，如 head。只有 ServiceType 是 HTTP 才会用到此参数。前后端参数位置可配置不同。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public string Position{ get; set; }
 
         /// <summary>
         /// API 的后端服务参数对应的前端参数位置，如 head。只有 ServiceType 是 HTTP 才会用到此参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelevantRequestParameterPosition")]
+        [Newtonsoft.Json.JsonProperty("RelevantRequestParameterPosition")]
         public string RelevantRequestParameterPosition{ get; set; }
 
         /// <summary>
         /// API 的后端服务参数对应的前端参数名称。只有 ServiceType 是 HTTP 才会用到此参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelevantRequestParameterName")]
+        [Newtonsoft.Json.JsonProperty("RelevantRequestParameterName")]
         public string RelevantRequestParameterName{ get; set; }
 
         /// <summary>
         /// API 的后端服务参数默认值。只有 ServiceType 是 HTTP 才会用到此参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// API 的后端服务参数备注。只有 ServiceType 是 HTTP 才会用到此参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelevantRequestParameterDesc")]
+        [Newtonsoft.Json.JsonProperty("RelevantRequestParameterDesc")]
         public string RelevantRequestParameterDesc{ get; set; }
 
         /// <summary>
         /// API 的后端服务参数类型。只有 ServiceType 是 HTTP 才会用到此参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelevantRequestParameterType")]
+        [Newtonsoft.Json.JsonProperty("RelevantRequestParameterType")]
         public string RelevantRequestParameterType{ get; set; }
 
 

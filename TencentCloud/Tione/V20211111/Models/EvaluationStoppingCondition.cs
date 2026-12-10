@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationStoppingCondition : AbstractModel
+    public class EvaluationStoppingCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最大并发数，达到后停止（容量探测模式下生效）
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public long? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// 最大运行时长（秒），达到后停止
         /// </summary>
-        [JsonProperty("MaxDurationInSeconds")]
+        [Newtonsoft.Json.JsonProperty("MaxDurationInSeconds")]
         public long? MaxDurationInSeconds{ get; set; }
 
         /// <summary>
         /// 最大失败率（0~1），达到后停止，例如 0.1 表示 10%
         /// </summary>
-        [JsonProperty("MaxFailureRate")]
+        [Newtonsoft.Json.JsonProperty("MaxFailureRate")]
         public float? MaxFailureRate{ get; set; }
 
         /// <summary>
         /// token 最低生成速度，单位为 token/s，达到后停止
         /// </summary>
-        [JsonProperty("MinOutputThroughput")]
+        [Newtonsoft.Json.JsonProperty("MinOutputThroughput")]
         public float? MinOutputThroughput{ get; set; }
 
         /// <summary>
         /// 其他终止条件列表，采用 key-value 结构，满足任一条件即触发停止
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public StoppingConditionItem[] Conditions{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineInfo : AbstractModel
+    public class BaselineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基线名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 危害等级：1-低危；2-中危；3-高危；4-严重
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 检测项数量
         /// </summary>
-        [JsonProperty("RuleCount")]
+        [Newtonsoft.Json.JsonProperty("RuleCount")]
         public ulong? RuleCount{ get; set; }
 
         /// <summary>
         /// 影响服务器数量
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public ulong? HostCount{ get; set; }
 
         /// <summary>
         /// 通过状态:0:未通过,1:已通过
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 基线id
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public ulong? CategoryId{ get; set; }
 
         /// <summary>
         /// 最后检测时间
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// 检测中状态: 5
         /// </summary>
-        [JsonProperty("MaxStatus")]
+        [Newtonsoft.Json.JsonProperty("MaxStatus")]
         public ulong? MaxStatus{ get; set; }
 
         /// <summary>
         /// 基线风险项
         /// </summary>
-        [JsonProperty("BaselineFailCount")]
+        [Newtonsoft.Json.JsonProperty("BaselineFailCount")]
         public ulong? BaselineFailCount{ get; set; }
 
 

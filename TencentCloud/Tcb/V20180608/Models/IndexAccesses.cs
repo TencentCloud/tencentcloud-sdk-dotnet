@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndexAccesses : AbstractModel
+    public class IndexAccesses : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 索引命中次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ops")]
+        [Newtonsoft.Json.JsonProperty("Ops")]
         public long? Ops{ get; set; }
 
         /// <summary>
         /// 命中次数从何时开始计数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Since")]
+        [Newtonsoft.Json.JsonProperty("Since")]
         public string Since{ get; set; }
 
 

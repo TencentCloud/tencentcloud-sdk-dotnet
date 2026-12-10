@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmSecurityAnalyseStatusCount : AbstractModel
+    public class DspmSecurityAnalyseStatusCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产安全分析开启数
         /// </summary>
-        [JsonProperty("OpenCount")]
+        [Newtonsoft.Json.JsonProperty("OpenCount")]
         public long? OpenCount{ get; set; }
 
         /// <summary>
         /// 资产安全分析开启中数
         /// </summary>
-        [JsonProperty("OpeningCount")]
+        [Newtonsoft.Json.JsonProperty("OpeningCount")]
         public long? OpeningCount{ get; set; }
 
         /// <summary>
         /// 资产安全分析关闭中数
         /// </summary>
-        [JsonProperty("ClosingCount")]
+        [Newtonsoft.Json.JsonProperty("ClosingCount")]
         public long? ClosingCount{ get; set; }
 
         /// <summary>
         /// 资产安全分析未开启数
         /// </summary>
-        [JsonProperty("CloseCount")]
+        [Newtonsoft.Json.JsonProperty("CloseCount")]
         public long? CloseCount{ get; set; }
 
         /// <summary>
         /// 按照资产类型分组的资产安全分析状态统计数
         /// </summary>
-        [JsonProperty("AssetTypeCountSet")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeCountSet")]
         public DspmAssetTypeCount[] AssetTypeCountSet{ get; set; }
 
 

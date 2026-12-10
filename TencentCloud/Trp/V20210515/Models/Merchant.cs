@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Merchant : AbstractModel
+    public class Merchant : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 商户标识码
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// 企业id
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public long? CorpId{ get; set; }
 
         /// <summary>
         /// 商户名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 商户码规则
         /// </summary>
-        [JsonProperty("CodeRule")]
+        [Newtonsoft.Json.JsonProperty("CodeRule")]
         public string CodeRule{ get; set; }
 
         /// <summary>
         /// 码来源类型 0: 安心平台 1: 第三方码
         /// </summary>
-        [JsonProperty("CodeType")]
+        [Newtonsoft.Json.JsonProperty("CodeType")]
         public long? CodeType{ get; set; }
 
         /// <summary>
         /// 第三方码域名前缀
         /// </summary>
-        [JsonProperty("CodeUrl")]
+        [Newtonsoft.Json.JsonProperty("CodeUrl")]
         public string CodeUrl{ get; set; }
 
 

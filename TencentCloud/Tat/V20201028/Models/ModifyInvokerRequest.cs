@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInvokerRequest : AbstractModel
+    public class ModifyInvokerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// 可通过 [DescribeInvokers(查询执行器)](https://cloud.tencent.com/document/api/1340/61759) 接口获取。
         /// </summary>
-        [JsonProperty("InvokerId")]
+        [Newtonsoft.Json.JsonProperty("InvokerId")]
         public string InvokerId{ get; set; }
 
         /// <summary>
         /// 待修改的执行器名称。长度不超过 120 字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// - `SCHEDULE`：周期类型执行器。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// 可通过 [DescribeCommands(查询命令详情)](https://cloud.tencent.com/document/api/1340/52681) 接口获取。
         /// </summary>
-        [JsonProperty("CommandId")]
+        [Newtonsoft.Json.JsonProperty("CommandId")]
         public string CommandId{ get; set; }
 
         /// <summary>
         /// 待修改的用户名。长度不超过 256 字符。
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// 仅在 CommandId 所指命令的 EnableParameter 为 true 时，才允许设置此参数。可通过 [DescribeCommands(查询命令详情)](https://cloud.tencent.com/document/api/1340/52681) 接口获取命令的 EnableParameter 设置。
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public string Parameters{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// 实例需要安装 TAT 客户端, 且客户端为 Online 状态。可通过 [DescribeAutomationAgentStatus(查询客户端状态)](https://cloud.tencent.com/document/api/1340/52682) 接口查询客户端状态。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// 要将执行器类型修改为 `SCHEDULE` 时，必须指定此参数。
         /// </summary>
-        [JsonProperty("ScheduleSettings")]
+        [Newtonsoft.Json.JsonProperty("ScheduleSettings")]
         public ScheduleSettings ScheduleSettings{ get; set; }
 
 

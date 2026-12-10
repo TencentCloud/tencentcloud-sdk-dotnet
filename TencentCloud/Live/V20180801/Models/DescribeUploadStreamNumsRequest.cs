@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUploadStreamNumsRequest : AbstractModel
+    public class DescribeUploadStreamNumsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1）YYYY-MM-DDThh:mm:ssZ：UTC时间格式，详见IOS日期格式说明文档: https://cloud.tencent.com/document/product/266/11732#I
         /// 2）YYYY-MM-DD hh:mm:ss：使用此格式时，默认代表北京时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -38,13 +36,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2）YYYY-MM-DD hh:mm:ss：使用此格式时，默认代表北京时间。
         /// 起始和结束时间跨度不支持超过31天。支持最近31天的数据查询
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 直播域名，若不填，表示总体数据。
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1440：天粒度（跨度不支持超过一个月）。
         /// 默认值：5。
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public ulong? Granularity{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchAvatarEditingSceneRequest : AbstractModel
+    public class SwitchAvatarEditingSceneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>通道ID，通常是待编辑的直播流的源ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// <p>支持的编辑类型</p><p>枚举值：</p><ul><li>style_transfer： 整体风格迁移</li><li>virtual_tryon： 虚拟试穿</li><li>subject_replacement： 主体替换</li><li>background_replacement： 背景替换</li></ul>
         /// </summary>
-        [JsonProperty("EditingType")]
+        [Newtonsoft.Json.JsonProperty("EditingType")]
         public string EditingType{ get; set; }
 
         /// <summary>
         /// <p>各种编辑场景的参考图</p>
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
 

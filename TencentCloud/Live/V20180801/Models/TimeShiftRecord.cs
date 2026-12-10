@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeShiftRecord : AbstractModel
+    public class TimeShiftRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时移录制会话标识。
         /// </summary>
-        [JsonProperty("Sid")]
+        [Newtonsoft.Json.JsonProperty("Sid")]
         public string Sid{ get; set; }
 
         /// <summary>
         /// 录制会话开始时间，Unix 时间戳。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 录制会话结束时间，Unix 时间戳。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

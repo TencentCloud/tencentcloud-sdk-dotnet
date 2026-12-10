@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserGroupInformation : AbstractModel
+    public class UserGroupInformation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户组ID。
         /// </summary>
-        [JsonProperty("UserGroupId")]
+        [Newtonsoft.Json.JsonProperty("UserGroupId")]
         public string UserGroupId{ get; set; }
 
         /// <summary>
         /// 用户组名称。
         /// </summary>
-        [JsonProperty("UserGroupName")]
+        [Newtonsoft.Json.JsonProperty("UserGroupName")]
         public string UserGroupName{ get; set; }
 
         /// <summary>
         /// 上次更新时间，符合 ISO8601 标准。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastModifiedDate")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedDate")]
         public string LastModifiedDate{ get; set; }
 
 

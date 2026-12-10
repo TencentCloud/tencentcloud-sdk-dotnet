@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatementResult : AbstractModel
+    public class StatementResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回结果列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public ResultColumn[] Columns{ get; set; }
 
         /// <summary>
         /// 格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RowFormat")]
+        [Newtonsoft.Json.JsonProperty("RowFormat")]
         public string RowFormat{ get; set; }
 
         /// <summary>
         /// 结果值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public ResultData[] Data{ get; set; }
 
 

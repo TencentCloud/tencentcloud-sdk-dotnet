@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RevokeDomainValidateAuths : AbstractModel
+    public class RevokeDomainValidateAuths : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DV 认证值路径。
         /// </summary>
-        [JsonProperty("DomainValidateAuthPath")]
+        [Newtonsoft.Json.JsonProperty("DomainValidateAuthPath")]
         public string DomainValidateAuthPath{ get; set; }
 
         /// <summary>
         /// DV 认证 KEY。
         /// </summary>
-        [JsonProperty("DomainValidateAuthKey")]
+        [Newtonsoft.Json.JsonProperty("DomainValidateAuthKey")]
         public string DomainValidateAuthKey{ get; set; }
 
         /// <summary>
         /// DV 认证值。
         /// </summary>
-        [JsonProperty("DomainValidateAuthValue")]
+        [Newtonsoft.Json.JsonProperty("DomainValidateAuthValue")]
         public string DomainValidateAuthValue{ get; set; }
 
         /// <summary>
         /// DV 认证域名。
         /// </summary>
-        [JsonProperty("DomainValidateAuthDomain")]
+        [Newtonsoft.Json.JsonProperty("DomainValidateAuthDomain")]
         public string DomainValidateAuthDomain{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LivePullInputInfo : AbstractModel
+    public class LivePullInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 直播拉流地址。
         /// </summary>
-        [JsonProperty("InputUrl")]
+        [Newtonsoft.Json.JsonProperty("InputUrl")]
         public string InputUrl{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssessEnvironmentRiskRequest : AbstractModel
+    public class AssessEnvironmentRiskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>客户端 IP 地址（IPv4或IPv6）</p>
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
 

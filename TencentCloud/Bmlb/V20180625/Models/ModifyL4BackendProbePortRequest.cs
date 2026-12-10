@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyL4BackendProbePortRequest : AbstractModel
+    public class ModifyL4BackendProbePortRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID，可通过接口DescribeLoadBalancers查询。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 负载均衡四层监听器ID，可通过接口DescribeL7Listeners查询。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 黑石物理机主机ID、虚拟机IP或者是半托管主机ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 已绑定的主机端口。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 新的探测端口，可选值1~65535。
         /// </summary>
-        [JsonProperty("ProbePort")]
+        [Newtonsoft.Json.JsonProperty("ProbePort")]
         public long? ProbePort{ get; set; }
 
         /// <summary>
         /// 绑定类型。0：物理机 1：虚拟机IP 2：半托管机器
         /// </summary>
-        [JsonProperty("BindType")]
+        [Newtonsoft.Json.JsonProperty("BindType")]
         public long? BindType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDSPASelfBuildMetaResourceResponse : AbstractModel
+    public class CreateDSPASelfBuildMetaResourceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连通性测试情况，success表示可正常访问，failed表示无法访问。
         /// </summary>
-        [JsonProperty("ConnectivityStatus")]
+        [Newtonsoft.Json.JsonProperty("ConnectivityStatus")]
         public string ConnectivityStatus{ get; set; }
 
         /// <summary>
         /// 连通性描述字段，如果连通性测试失败，这里会返回无法访问的相关信息说明。
         /// </summary>
-        [JsonProperty("ConnectivityDescription")]
+        [Newtonsoft.Json.JsonProperty("ConnectivityDescription")]
         public string ConnectivityDescription{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

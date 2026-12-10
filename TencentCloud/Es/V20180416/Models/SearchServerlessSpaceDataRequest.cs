@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchServerlessSpaceDataRequest : AbstractModel
+    public class SearchServerlessSpaceDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>space空间id</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>请求url</p>
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
         /// <summary>
         /// <p>method</p><p>枚举值：</p><ul><li>GET： get请求</li><li>POST： post请求</li><li>PUT： put请求</li></ul>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// <p>请求体</p>
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
 

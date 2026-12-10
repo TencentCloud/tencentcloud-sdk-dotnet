@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveModerationStorageParams : AbstractModel
+    public class LiveModerationStorageParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>直播流ai理解文件转存</p>
         /// </summary>
-        [JsonProperty("CloudModerationStorage")]
+        [Newtonsoft.Json.JsonProperty("CloudModerationStorage")]
         public CloudModerationStorage CloudModerationStorage{ get; set; }
 
 

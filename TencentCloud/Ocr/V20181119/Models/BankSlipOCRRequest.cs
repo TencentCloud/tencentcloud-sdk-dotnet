@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BankSlipOCRRequest : AbstractModel
+    public class BankSlipOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片的 Base64 值。要求图片经Base64编码后不超过 7M，分辨率建议500*800以上，支持PNG、JPG、JPEG、BMP格式。
         /// 图片的 ImageUrl、ImageBase64 必须提供一个，如果都提供，只使用 ImageUrl。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// 图片的 Url 地址。要求图片经Base64编码后不超过 7M，分辨率建议500*800以上，支持PNG、JPG、JPEG、BMP格式。
         /// 建议图片存储于腾讯云，可保障更高的下载速度和稳定性。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 是否开启PDF识别，默认值为true，开启后可同时支持图片和PDF的识别。
         /// </summary>
-        [JsonProperty("IsPdf")]
+        [Newtonsoft.Json.JsonProperty("IsPdf")]
         public bool? IsPdf{ get; set; }
 
         /// <summary>
         /// 需要识别的PDF页面的对应页码，仅支持PDF单页识别，当上传文件为PDF且IsPdf参数值为true时有效，默认值为1。
         /// </summary>
-        [JsonProperty("PdfPageNumber")]
+        [Newtonsoft.Json.JsonProperty("PdfPageNumber")]
         public long? PdfPageNumber{ get; set; }
 
 

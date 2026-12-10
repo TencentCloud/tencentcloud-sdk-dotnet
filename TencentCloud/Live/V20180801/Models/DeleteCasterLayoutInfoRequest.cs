@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCasterLayoutInfoRequest : AbstractModel
+    public class DeleteCasterLayoutInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>导播台ID。</p>
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public ulong? CasterId{ get; set; }
 
         /// <summary>
         /// <p>要删除的布局Index。注：待删除的Index对应的布局需存在。</p>
         /// </summary>
-        [JsonProperty("LayoutIndex")]
+        [Newtonsoft.Json.JsonProperty("LayoutIndex")]
         public ulong? LayoutIndex{ get; set; }
 
 

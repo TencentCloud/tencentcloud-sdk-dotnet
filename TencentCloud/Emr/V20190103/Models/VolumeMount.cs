@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolumeMount : AbstractModel
+    public class VolumeMount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 挂载卷名称
         /// </summary>
-        [JsonProperty("MountName")]
+        [Newtonsoft.Json.JsonProperty("MountName")]
         public string MountName{ get; set; }
 
         /// <summary>
         /// 挂载路径
         /// </summary>
-        [JsonProperty("MountPath")]
+        [Newtonsoft.Json.JsonProperty("MountPath")]
         public string MountPath{ get; set; }
 
         /// <summary>
         /// 挂载类型
         /// </summary>
-        [JsonProperty("SubPathMode")]
+        [Newtonsoft.Json.JsonProperty("SubPathMode")]
         public string SubPathMode{ get; set; }
 
         /// <summary>
         /// 子路径
         /// </summary>
-        [JsonProperty("SubPath")]
+        [Newtonsoft.Json.JsonProperty("SubPath")]
         public string SubPath{ get; set; }
 
         /// <summary>
         /// 挂载模式，仅支持ReadWrite和OnlyRead
         /// </summary>
-        [JsonProperty("MountMode")]
+        [Newtonsoft.Json.JsonProperty("MountMode")]
         public string MountMode{ get; set; }
 
 

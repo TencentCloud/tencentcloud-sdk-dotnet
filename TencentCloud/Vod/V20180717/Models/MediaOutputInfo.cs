@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaOutputInfo : AbstractModel
+    public class MediaOutputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输出文件 Bucket 所属地域，如 ap-guangzhou  。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 输出文件 Bucket 。
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// 输出文件目录，目录名必须以 "/" 结尾。
         /// </summary>
-        [JsonProperty("Dir")]
+        [Newtonsoft.Json.JsonProperty("Dir")]
         public string Dir{ get; set; }
 
 

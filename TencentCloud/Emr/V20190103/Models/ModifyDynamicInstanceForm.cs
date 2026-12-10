@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDynamicInstanceForm : AbstractModel
+    public class ModifyDynamicInstanceForm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>更新作用域：<br>1：添加workerGroup（DynamicInstance级别）<br>2：更新存储配置（DynamicInstance级别）<br>3：更新标签配置（DynamicInstance级别）<br>4：更新高级配置（DynamicInstance级别）<br>5：更新PodCpu、PodMem（DynamicInstance-group级别）<br>6：更新PodNum、MinPodNum、MaxPodNum（DynamicInstance-group级别）<br>7：更新存储配置（DynamicInstance-group级别）<br>8：更新标签配置（DynamicInstance-group级别）</p>
         /// </summary>
-        [JsonProperty("ModifyScope")]
+        [Newtonsoft.Json.JsonProperty("ModifyScope")]
         public long? ModifyScope{ get; set; }
 
         /// <summary>
         /// <p>添加的workerGroup信息</p>
         /// </summary>
-        [JsonProperty("AddDynamicInstanceGroup")]
+        [Newtonsoft.Json.JsonProperty("AddDynamicInstanceGroup")]
         public DynamicInstanceGroup AddDynamicInstanceGroup{ get; set; }
 
         /// <summary>
         /// <p>是否支持存储配置</p>
         /// </summary>
-        [JsonProperty("SupportPV")]
+        [Newtonsoft.Json.JsonProperty("SupportPV")]
         public bool? SupportPV{ get; set; }
 
         /// <summary>
         /// <p>cbs存储卷列表</p>
         /// </summary>
-        [JsonProperty("CBSVolumes")]
+        [Newtonsoft.Json.JsonProperty("CBSVolumes")]
         public CBSVolume[] CBSVolumes{ get; set; }
 
         /// <summary>
         /// <p>cfs存储卷列表，不包含cfs turbo列表</p>
         /// </summary>
-        [JsonProperty("CFSVolumes")]
+        [Newtonsoft.Json.JsonProperty("CFSVolumes")]
         public CFSVolume[] CFSVolumes{ get; set; }
 
         /// <summary>
         /// <p>cos存储卷列表</p>
         /// </summary>
-        [JsonProperty("COSVolumes")]
+        [Newtonsoft.Json.JsonProperty("COSVolumes")]
         public COSVolume[] COSVolumes{ get; set; }
 
         /// <summary>
         /// <p>挂载卷列表</p>
         /// </summary>
-        [JsonProperty("VolumeMounts")]
+        [Newtonsoft.Json.JsonProperty("VolumeMounts")]
         public VolumeMount[] VolumeMounts{ get; set; }
 
         /// <summary>
         /// <p>pod标签</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public TkeLabel[] Labels{ get; set; }
 
         /// <summary>
         /// <p>Tolerations定义</p>
         /// </summary>
-        [JsonProperty("Tolerations")]
+        [Newtonsoft.Json.JsonProperty("Tolerations")]
         public Toleration[] Tolerations{ get; set; }
 
         /// <summary>
         /// <p>环境变量</p>
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public NameValue[] Envs{ get; set; }
 
         /// <summary>
         /// <p>依赖外部组件</p>
         /// </summary>
-        [JsonProperty("DependServices")]
+        [Newtonsoft.Json.JsonProperty("DependServices")]
         public DependService[] DependServices{ get; set; }
 
         /// <summary>
         /// <p>是否生成新token鉴权</p>
         /// </summary>
-        [JsonProperty("SupportNewToken")]
+        [Newtonsoft.Json.JsonProperty("SupportNewToken")]
         public bool? SupportNewToken{ get; set; }
 
         /// <summary>
         /// <p>DynamicInstance-group级别的更新信息</p>
         /// </summary>
-        [JsonProperty("ModifyDynamicInstanceGroup")]
+        [Newtonsoft.Json.JsonProperty("ModifyDynamicInstanceGroup")]
         public DynamicInstanceGroup ModifyDynamicInstanceGroup{ get; set; }
 
         /// <summary>
         /// <p>cfs turbo挂载列表，不包含标准版</p>
         /// </summary>
-        [JsonProperty("CFSTurboVolumes")]
+        [Newtonsoft.Json.JsonProperty("CFSTurboVolumes")]
         public CFSTurboVolume[] CFSTurboVolumes{ get; set; }
 
         /// <summary>
         /// <p>自定义镜像</p>
         /// </summary>
-        [JsonProperty("CustomImage")]
+        [Newtonsoft.Json.JsonProperty("CustomImage")]
         public CustomImage CustomImage{ get; set; }
 
         /// <summary>
         /// <p>自定义镜像</p>
         /// </summary>
-        [JsonProperty("ImageInfoV2")]
+        [Newtonsoft.Json.JsonProperty("ImageInfoV2")]
         public ImageInfoV2 ImageInfoV2{ get; set; }
 
         /// <summary>
         /// <p>GooseFS盘</p>
         /// </summary>
-        [JsonProperty("GooseFSVolumes")]
+        [Newtonsoft.Json.JsonProperty("GooseFSVolumes")]
         public GooseFSVolume[] GooseFSVolumes{ get; set; }
 
         /// <summary>
         /// <p>是否开启日志收集</p>
         /// </summary>
-        [JsonProperty("EnableHistoryServer")]
+        [Newtonsoft.Json.JsonProperty("EnableHistoryServer")]
         public bool? EnableHistoryServer{ get; set; }
 
 

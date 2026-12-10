@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceTemplateInfo : AbstractModel
+    public class FaceTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色ID。需要与MergeInfos中的TemplateFaceID依次对应。需要填数字，建议填"0"、"1"，依次累加。
         /// </summary>
-        [JsonProperty("TemplateFaceID")]
+        [Newtonsoft.Json.JsonProperty("TemplateFaceID")]
         public string TemplateFaceID{ get; set; }
 
         /// <summary>
         /// 视频模板中要替换的人脸图片
         /// </summary>
-        [JsonProperty("TemplateFaceImage")]
+        [Newtonsoft.Json.JsonProperty("TemplateFaceImage")]
         public Image TemplateFaceImage{ get; set; }
 
         /// <summary>
         /// 视频模板中要替换的人脸图片的人脸框。不填默认取要替换的人脸图片中最大人脸。
         /// </summary>
-        [JsonProperty("TemplateFaceRect")]
+        [Newtonsoft.Json.JsonProperty("TemplateFaceRect")]
         public FaceRect TemplateFaceRect{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySpaceRequest : AbstractModel
+    public class ModifySpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间名称,长度最大30个字符
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 空间描述，长度最大150个字符
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 空间id
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// 指定需要更新的字段，支持Name和Description
         /// </summary>
-        [JsonProperty("FieldMask")]
+        [Newtonsoft.Json.JsonProperty("FieldMask")]
         public FieldMask FieldMask{ get; set; }
 
 

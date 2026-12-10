@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIdentifyComplianceCategoryRelation : AbstractModel
+    public class DspmIdentifyComplianceCategoryRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分类ID</p>
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public ulong? CategoryId{ get; set; }
 
         /// <summary>
         /// <p>分类名称</p>
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// <p>父分类ID</p>
         /// </summary>
-        [JsonProperty("CategoryParentId")]
+        [Newtonsoft.Json.JsonProperty("CategoryParentId")]
         public string CategoryParentId{ get; set; }
 
         /// <summary>
         /// <p>是否叶子节点</p>
         /// </summary>
-        [JsonProperty("IsLeaf")]
+        [Newtonsoft.Json.JsonProperty("IsLeaf")]
         public bool? IsLeaf{ get; set; }
 
         /// <summary>
         /// <p>分类类型</p><p>枚举值：</p><ul><li>0： 内置</li><li>1： 自定义</li></ul>
         /// </summary>
-        [JsonProperty("CategoryType")]
+        [Newtonsoft.Json.JsonProperty("CategoryType")]
         public ulong? CategoryType{ get; set; }
 
         /// <summary>
         /// <p>分类层级</p><p>单位：层</p>
         /// </summary>
-        [JsonProperty("CategoryGrade")]
+        [Newtonsoft.Json.JsonProperty("CategoryGrade")]
         public ulong? CategoryGrade{ get; set; }
 
         /// <summary>
         /// <p>关联的数据项信息</p>
         /// </summary>
-        [JsonProperty("RuleRelations")]
+        [Newtonsoft.Json.JsonProperty("RuleRelations")]
         public DspmIdentifyComplianceRuleRelation[] RuleRelations{ get; set; }
 
         /// <summary>
         /// <p>子节点信息</p>
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public DspmIdentifyComplianceCategoryRelation[] Children{ get; set; }
 
 

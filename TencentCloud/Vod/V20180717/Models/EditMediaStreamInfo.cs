@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditMediaStreamInfo : AbstractModel
+    public class EditMediaStreamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录制的流 ID
         /// </summary>
-        [JsonProperty("StreamId")]
+        [Newtonsoft.Json.JsonProperty("StreamId")]
         public string StreamId{ get; set; }
 
         /// <summary>
         /// 流剪辑的起始时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 流剪辑的结束时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

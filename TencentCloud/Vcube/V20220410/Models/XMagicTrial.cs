@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class XMagicTrial : AbstractModel
+    public class XMagicTrial : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 功能名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 可以申请的次数
         /// </summary>
-        [JsonProperty("TrialCount")]
+        [Newtonsoft.Json.JsonProperty("TrialCount")]
         public ulong? TrialCount{ get; set; }
 
         /// <summary>
         /// 每次申请的时长单位：天
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 功能类别
         /// </summary>
-        [JsonProperty("Plan")]
+        [Newtonsoft.Json.JsonProperty("Plan")]
         public string Plan{ get; set; }
 
         /// <summary>
         /// single: 原子能力,combined:套餐
         /// </summary>
-        [JsonProperty("XMagicType")]
+        [Newtonsoft.Json.JsonProperty("XMagicType")]
         public string XMagicType{ get; set; }
 
         /// <summary>
         /// vod：点播 live：直播
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public string BizType{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareTableResult : AbstractModel
+    public class CompareTableResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>库名</p>
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// <p>schema名</p>
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// <p>表名</p>
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// <p>校验结果</p>
         /// </summary>
-        [JsonProperty("Conclusion")]
+        [Newtonsoft.Json.JsonProperty("Conclusion")]
         public string Conclusion{ get; set; }
 
         /// <summary>
         /// <p>校验状态。仅全量阶段有意义</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>校验进度。仅全量阶段有意义</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// <p>不一致行数</p>
         /// </summary>
-        [JsonProperty("RowCount")]
+        [Newtonsoft.Json.JsonProperty("RowCount")]
         public long? RowCount{ get; set; }
 
         /// <summary>
         /// <p>该表开始校验的时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
         /// </summary>
-        [JsonProperty("StartedAt")]
+        [Newtonsoft.Json.JsonProperty("StartedAt")]
         public string StartedAt{ get; set; }
 
         /// <summary>
         /// <p>该表校验结束的时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
         /// </summary>
-        [JsonProperty("FinishedAt")]
+        [Newtonsoft.Json.JsonProperty("FinishedAt")]
         public string FinishedAt{ get; set; }
 
         /// <summary>
         /// <p>预计该表校验结束的时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
         /// </summary>
-        [JsonProperty("ExpectedAt")]
+        [Newtonsoft.Json.JsonProperty("ExpectedAt")]
         public string ExpectedAt{ get; set; }
 
         /// <summary>
         /// <p>源端行数，如果是行数校验此值有意义</p>
         /// </summary>
-        [JsonProperty("SrcItem")]
+        [Newtonsoft.Json.JsonProperty("SrcItem")]
         public string SrcItem{ get; set; }
 
         /// <summary>
         /// <p>目标端行数，如果是行数校验此值有意义</p>
         /// </summary>
-        [JsonProperty("DstItem")]
+        [Newtonsoft.Json.JsonProperty("DstItem")]
         public string DstItem{ get; set; }
 
 

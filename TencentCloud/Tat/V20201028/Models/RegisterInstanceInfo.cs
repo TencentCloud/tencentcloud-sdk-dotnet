@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterInstanceInfo : AbstractModel
+    public class RegisterInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 注册码ID。
         /// </summary>
-        [JsonProperty("RegisterCodeId")]
+        [Newtonsoft.Json.JsonProperty("RegisterCodeId")]
         public string RegisterCodeId{ get; set; }
 
         /// <summary>
         /// 托管实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 托管实例名。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 机器ID。
         /// </summary>
-        [JsonProperty("MachineId")]
+        [Newtonsoft.Json.JsonProperty("MachineId")]
         public string MachineId{ get; set; }
 
         /// <summary>
         /// 系统名。取值：Linux | Windows。
         /// </summary>
-        [JsonProperty("SystemName")]
+        [Newtonsoft.Json.JsonProperty("SystemName")]
         public string SystemName{ get; set; }
 
         /// <summary>
         /// 主机名。
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 内网IP。
         /// </summary>
-        [JsonProperty("LocalIp")]
+        [Newtonsoft.Json.JsonProperty("LocalIp")]
         public string LocalIp{ get; set; }
 
         /// <summary>
         /// 公钥。
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
         /// 托管状态。
         /// 返回Online表示实例正在托管，返回Offline表示实例未托管。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 创建时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 上次更新时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

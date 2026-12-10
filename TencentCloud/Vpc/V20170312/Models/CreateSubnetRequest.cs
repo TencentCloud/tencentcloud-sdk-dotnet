@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSubnetRequest : AbstractModel
+    public class CreateSubnetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待操作的VPC实例ID。可通过DescribeVpcs接口返回值中的VpcId获取。</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网名称，最大长度不能超过60个字节。</p>
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// <p>子网所在的可用区ID，不同子网选择不同可用区可以做跨可用区灾备。</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>协议栈类型</p><p>枚举值：</p><ul><li>DualStack： IPv4和IPv6双栈</li><li>IPv6Only： IPv6单栈</li></ul>
         /// </summary>
-        [JsonProperty("StackType")]
+        [Newtonsoft.Json.JsonProperty("StackType")]
         public string StackType{ get; set; }
 
         /// <summary>
         /// <p>子网网段，子网网段必须在VPC网段内，相同VPC内子网网段不能重叠。</p>
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// <p>IPv6网段</p>
         /// </summary>
-        [JsonProperty("Ipv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrBlock")]
         public string Ipv6CidrBlock{ get; set; }
 
         /// <summary>
         /// <p>指定绑定的标签列表，例如：[{&quot;Key&quot;: &quot;city&quot;, &quot;Value&quot;: &quot;shanghai&quot;}]</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>CDC实例ID。</p>
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCodeRepositoryRequest : AbstractModel
+    public class DeleteCodeRepositoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储库名称
         /// </summary>
-        [JsonProperty("CodeRepositoryName")]
+        [Newtonsoft.Json.JsonProperty("CodeRepositoryName")]
         public string CodeRepositoryName{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveWatermarkRulesRequest : AbstractModel
+    public class DescribeLiveWatermarkRulesRequest : TencentCloud.Common.AbstractModel
     {
         
 

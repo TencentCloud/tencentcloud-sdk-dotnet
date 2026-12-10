@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppMemoryConfig : AbstractModel
+    public class AppMemoryConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启长记忆
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 长记忆时长
         /// </summary>
-        [JsonProperty("LongMemoryDay")]
+        [Newtonsoft.Json.JsonProperty("LongMemoryDay")]
         public ulong? LongMemoryDay{ get; set; }
 
         /// <summary>
         /// 模型配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public ModelDetailInfo Model{ get; set; }
 
         /// <summary>
         /// prompt内容
         /// </summary>
-        [JsonProperty("PromptContent")]
+        [Newtonsoft.Json.JsonProperty("PromptContent")]
         public string PromptContent{ get; set; }
 
         /// <summary>
         /// 提示词模式。枚举值: 1:自定义
         /// </summary>
-        [JsonProperty("PromptMode")]
+        [Newtonsoft.Json.JsonProperty("PromptMode")]
         public long? PromptMode{ get; set; }
 
 

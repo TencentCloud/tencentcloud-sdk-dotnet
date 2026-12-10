@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProductRequest : AbstractModel
+    public class ModifyProductRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 产品描述
         /// </summary>
-        [JsonProperty("ProductDescription")]
+        [Newtonsoft.Json.JsonProperty("ProductDescription")]
         public string ProductDescription{ get; set; }
 
         /// <summary>
         /// 主芯片产商ID
         /// </summary>
-        [JsonProperty("ChipManufactureId")]
+        [Newtonsoft.Json.JsonProperty("ChipManufactureId")]
         public string ChipManufactureId{ get; set; }
 
         /// <summary>
         /// 主芯片ID
         /// </summary>
-        [JsonProperty("ChipId")]
+        [Newtonsoft.Json.JsonProperty("ChipId")]
         public string ChipId{ get; set; }
 
 

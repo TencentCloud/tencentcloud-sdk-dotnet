@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowRunConfig : AbstractModel
+    public class WorkflowRunConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作流运行最大并发数，取值范围：[1, 1000]</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxConcurrentNum")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrentNum")]
         public ulong? MaxConcurrentNum{ get; set; }
 
         /// <summary>
         /// <p>1：开启  0：关闭<br>当工作流达到最大并发上限时，若开启，新工作流运行排队等待，直到其他运行释放并发，最大等待时长为48小时，超过则自动跳过不再执行；若关闭，新工作流直接跳过结束。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueuingMode")]
+        [Newtonsoft.Json.JsonProperty("QueuingMode")]
         public ulong? QueuingMode{ get; set; }
 
 

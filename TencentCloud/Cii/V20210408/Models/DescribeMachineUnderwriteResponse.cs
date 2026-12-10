@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMachineUnderwriteResponse : AbstractModel
+    public class DescribeMachineUnderwriteResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云主账号ID
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 操作人子账户ID
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// 保单ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// 主任务ID
         /// </summary>
-        [JsonProperty("MainTaskId")]
+        [Newtonsoft.Json.JsonProperty("MainTaskId")]
         public string MainTaskId{ get; set; }
 
         /// <summary>
         /// 核保任务ID
         /// </summary>
-        [JsonProperty("UnderwriteTaskId")]
+        [Newtonsoft.Json.JsonProperty("UnderwriteTaskId")]
         public string UnderwriteTaskId{ get; set; }
 
         /// <summary>
@@ -60,19 +58,19 @@ namespace TencentCloud.Cii.V20210408.Models
         /// 1：结果未生成
         /// 2：结果生成失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 机器核保结果
         /// </summary>
-        [JsonProperty("UnderwriteResults")]
+        [Newtonsoft.Json.JsonProperty("UnderwriteResults")]
         public MachineUnderwriteOutput[] UnderwriteResults{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

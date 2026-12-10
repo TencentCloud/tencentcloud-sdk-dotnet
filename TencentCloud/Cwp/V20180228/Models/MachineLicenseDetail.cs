@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineLicenseDetail : AbstractModel
+    public class MachineLicenseDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 计费模式, 0 按量计费 , 1 预付费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 授权类型
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public ulong? LicenseType{ get; set; }
 
         /// <summary>
         /// 订单类型,0 默认计费订单 1 试用订单, 2 赠送 3 体验
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// 废弃字段,
         /// </summary>
-        [JsonProperty("InquireKey")]
+        [Newtonsoft.Json.JsonProperty("InquireKey")]
         public string InquireKey{ get; set; }
 
         /// <summary>
         /// 自动续费标识 0 默认不自动付费, 1 自动付费 2 手动设置不续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 到期时间,按量付费该值为空
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
         /// <summary>
         /// 购买时间
         /// </summary>
-        [JsonProperty("BuyTime")]
+        [Newtonsoft.Json.JsonProperty("BuyTime")]
         public string BuyTime{ get; set; }
 
         /// <summary>
         /// 授权数量
         /// </summary>
-        [JsonProperty("LicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("LicenseCnt")]
         public ulong? LicenseCnt{ get; set; }
 
 

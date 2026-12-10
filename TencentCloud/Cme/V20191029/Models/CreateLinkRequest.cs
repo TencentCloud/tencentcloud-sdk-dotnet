@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLinkRequest : AbstractModel
+    public class CreateLinkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台 Id，指定访问的平台。关于平台概念，请参见文档 [平台](https://cloud.tencent.com/document/product/1156/43767)。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>CLASS: 分类链接；</li>
         /// <li> MATERIAL：媒体文件链接。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 链接名称，不能超过30个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 链接归属者。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public Entity Owner{ get; set; }
 
         /// <summary>
@@ -55,25 +53,25 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>当 Type 为 MATERIAL 时填媒体 ID；</li>
         /// <li>当 Type 为 CLASS 时填写分类路径。</li>
         /// </summary>
-        [JsonProperty("DestinationId")]
+        [Newtonsoft.Json.JsonProperty("DestinationId")]
         public string DestinationId{ get; set; }
 
         /// <summary>
         /// 目标资源归属者。
         /// </summary>
-        [JsonProperty("DestinationOwner")]
+        [Newtonsoft.Json.JsonProperty("DestinationOwner")]
         public Entity DestinationOwner{ get; set; }
 
         /// <summary>
         /// 链接的分类路径，如填"/a/b"则代表链接属于该分类路径，不填则默认为根路径。
         /// </summary>
-        [JsonProperty("ClassPath")]
+        [Newtonsoft.Json.JsonProperty("ClassPath")]
         public string ClassPath{ get; set; }
 
         /// <summary>
         /// 操作者。如不填，默认为 `cmeid_system`，表示平台管理员操作，可以创建任意源及目标资源的链接。如果指定操作者，则操作者必须对源资源有读权限，对目标媒体有写权限。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

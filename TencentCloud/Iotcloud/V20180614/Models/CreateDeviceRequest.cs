@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeviceRequest : AbstractModel
+    public class CreateDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品 ID 。创建产品时腾讯云为用户分配全局唯一的 ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称。命名规则：[a-zA-Z0-9:_-]{1,48}。
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 设备属性
         /// </summary>
-        [JsonProperty("Attribute")]
+        [Newtonsoft.Json.JsonProperty("Attribute")]
         public Attribute Attribute{ get; set; }
 
         /// <summary>
         /// 是否使用自定义PSK，默认不使用
         /// </summary>
-        [JsonProperty("DefinedPsk")]
+        [Newtonsoft.Json.JsonProperty("DefinedPsk")]
         public string DefinedPsk{ get; set; }
 
         /// <summary>
         /// 运营商类型，当产品是NB-IoT产品时，此字段必填。1表示中国电信，2表示中国移动，3表示中国联通
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public ulong? Isp{ get; set; }
 
         /// <summary>
         /// IMEI，当产品是NB-IoT产品时，此字段必填
         /// </summary>
-        [JsonProperty("Imei")]
+        [Newtonsoft.Json.JsonProperty("Imei")]
         public string Imei{ get; set; }
 
         /// <summary>
         /// LoRa设备的DevEui，当创建LoRa时，此字段必填
         /// </summary>
-        [JsonProperty("LoraDevEui")]
+        [Newtonsoft.Json.JsonProperty("LoraDevEui")]
         public string LoraDevEui{ get; set; }
 
         /// <summary>
         /// LoRa设备的MoteType
         /// </summary>
-        [JsonProperty("LoraMoteType")]
+        [Newtonsoft.Json.JsonProperty("LoraMoteType")]
         public ulong? LoraMoteType{ get; set; }
 
         /// <summary>
         /// 创建LoRa设备需要skey
         /// </summary>
-        [JsonProperty("Skey")]
+        [Newtonsoft.Json.JsonProperty("Skey")]
         public string Skey{ get; set; }
 
         /// <summary>
         /// LoRa设备的AppKey
         /// </summary>
-        [JsonProperty("LoraAppKey")]
+        [Newtonsoft.Json.JsonProperty("LoraAppKey")]
         public string LoraAppKey{ get; set; }
 
 

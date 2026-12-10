@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServiceForApiAppRequest : AbstractModel
+    public class DescribeServiceForApiAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待查询的服务唯一 ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 服务所属的地域
         /// </summary>
-        [JsonProperty("ApiRegion")]
+        [Newtonsoft.Json.JsonProperty("ApiRegion")]
         public string ApiRegion{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeekCommandInput : AbstractModel
+    public class SeekCommandInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 播放位置，单位：毫秒。
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public ulong? Position{ get; set; }
 
 

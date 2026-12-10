@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Resource : AbstractModel
+    public class Resource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源 ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 付费模式，取值有：
         /// <li>0：后付费。</li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 生效时间。
         /// </summary>
-        [JsonProperty("EnableTime")]
+        [Newtonsoft.Json.JsonProperty("EnableTime")]
         public string EnableTime{ get; set; }
 
         /// <summary>
         /// 失效时间。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
@@ -61,13 +59,13 @@ namespace TencentCloud.Teo.V20220106.Models
         /// <li>isolated：隔离；</li>
         /// <li>destroyed：销毁。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 询价参数。
         /// </summary>
-        [JsonProperty("Sv")]
+        [Newtonsoft.Json.JsonProperty("Sv")]
         public Sv[] Sv{ get; set; }
 
         /// <summary>
@@ -76,13 +74,13 @@ namespace TencentCloud.Teo.V20220106.Models
         /// <li>1：自动续费；</li>
         /// <li>2：不自动续费。</li>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 套餐关联资源 ID。
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// <li>mainland：国内；</li>
         /// <li>overseas：海外。</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnhanceConfig : AbstractModel
+    public class EnhanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频增强配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoEnhance")]
+        [Newtonsoft.Json.JsonProperty("VideoEnhance")]
         public VideoEnhanceConfig VideoEnhance{ get; set; }
 
         /// <summary>
         /// 音频增强配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioEnhance")]
+        [Newtonsoft.Json.JsonProperty("AudioEnhance")]
         public AudioEnhanceConfig AudioEnhance{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckBashRuleParamsRequest : AbstractModel
+    public class CheckBashRuleParamsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 校验内容 Name或Rule ，两个都要校验时逗号分割
+        /// <p>校验内容 Name或Rule ，两个都要校验时逗号分割</p>
         /// </summary>
-        [JsonProperty("CheckField")]
+        [Newtonsoft.Json.JsonProperty("CheckField")]
         public string CheckField{ get; set; }
 
         /// <summary>
-        /// 在事件列表中新增白名时需要提交事件ID
+        /// <p>在事件列表中新增白名时需要提交事件ID</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
         /// <summary>
-        /// 填入的规则名称
+        /// <p>填入的规则名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 用户填入的正则表达式："正则表达式" 需与 "提交EventId对应的命令内容" 相匹配
+        /// <p>用户填入的正则表达式：&quot;正则表达式&quot; 需与 &quot;提交EventId对应的命令内容&quot; 相匹配</p>
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
-        /// 编辑时传的规则id
+        /// <p>编辑时传的规则id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

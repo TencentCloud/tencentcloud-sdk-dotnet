@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLibraDBForwardConfigRequest : AbstractModel
+    public class ModifyLibraDBForwardConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 只读分析引擎实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 转发模式
         /// </summary>
-        [JsonProperty("ForwardMode")]
+        [Newtonsoft.Json.JsonProperty("ForwardMode")]
         public string ForwardMode{ get; set; }
 
         /// <summary>
         /// 转发实例列表
         /// </summary>
-        [JsonProperty("ForwardList")]
+        [Newtonsoft.Json.JsonProperty("ForwardList")]
         public ForwardInstanceInfo[] ForwardList{ get; set; }
 
 

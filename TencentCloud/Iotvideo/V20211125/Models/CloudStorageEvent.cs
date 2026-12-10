@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudStorageEvent : AbstractModel
+    public class CloudStorageEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件起始时间（Unix 时间戳，秒级
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 事件结束时间（Unix 时间戳，秒级
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// 事件缩略图
         /// </summary>
-        [JsonProperty("Thumbnail")]
+        [Newtonsoft.Json.JsonProperty("Thumbnail")]
         public string Thumbnail{ get; set; }
 
         /// <summary>
         /// 事件ID
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// 事件录像上传状态，Finished: 全部上传成功 Partial: 部分上传成功 Failed: 上传失败
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UploadStatus")]
+        [Newtonsoft.Json.JsonProperty("UploadStatus")]
         public string UploadStatus{ get; set; }
 
         /// <summary>
         /// 事件自定义数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
 

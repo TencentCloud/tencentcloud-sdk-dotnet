@@ -17,245 +17,243 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BenchmarkTaskInfo : AbstractModel
+    public class BenchmarkTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>benchmark任务id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>关联的推理服务ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>关联的推理服务名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>任务状态（Running/Completed/Failed/Pending/Stopped）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>输入 Token 数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputTokens")]
+        [Newtonsoft.Json.JsonProperty("InputTokens")]
         public ulong? InputTokens{ get; set; }
 
         /// <summary>
         /// <p>输出 Token 数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputTokens")]
+        [Newtonsoft.Json.JsonProperty("OutputTokens")]
         public ulong? OutputTokens{ get; set; }
 
         /// <summary>
         /// <p>每秒请求数 (QPS)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestsPerSecond")]
+        [Newtonsoft.Json.JsonProperty("RequestsPerSecond")]
         public float? RequestsPerSecond{ get; set; }
 
         /// <summary>
         /// <p>最大并发数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public ulong? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// <p>Prompts 总数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalPrompts")]
+        [Newtonsoft.Json.JsonProperty("TotalPrompts")]
         public ulong? TotalPrompts{ get; set; }
 
         /// <summary>
         /// <p>是否经 Ingress 网关（true=网关, false=集群内直连 SVC）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UseGateway")]
+        [Newtonsoft.Json.JsonProperty("UseGateway")]
         public bool? UseGateway{ get; set; }
 
         /// <summary>
         /// <p>直连模式下使用的部署名称（仅 UseGateway=false 时有值）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeploymentName")]
+        [Newtonsoft.Json.JsonProperty("DeploymentName")]
         public string DeploymentName{ get; set; }
 
         /// <summary>
         /// <p>API Key ID（走网关时使用的 API Key 标识）</p>
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
         /// <p>API Key 名称</p>
         /// </summary>
-        [JsonProperty("ApiKeyName")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyName")]
         public string ApiKeyName{ get; set; }
 
         /// <summary>
         /// <p>TTFT 平均值(ms)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeToFirstTokenAvg")]
+        [Newtonsoft.Json.JsonProperty("TimeToFirstTokenAvg")]
         public float? TimeToFirstTokenAvg{ get; set; }
 
         /// <summary>
         /// <p>TTFT 中间值(ms)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeToFirstTokenMedian")]
+        [Newtonsoft.Json.JsonProperty("TimeToFirstTokenMedian")]
         public float? TimeToFirstTokenMedian{ get; set; }
 
         /// <summary>
         /// <p>TTFT P99 值(ms)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeToFirstTokenP99")]
+        [Newtonsoft.Json.JsonProperty("TimeToFirstTokenP99")]
         public float? TimeToFirstTokenP99{ get; set; }
 
         /// <summary>
         /// <p>TPOT 平均值(ms)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimePerOutputTokenAvg")]
+        [Newtonsoft.Json.JsonProperty("TimePerOutputTokenAvg")]
         public float? TimePerOutputTokenAvg{ get; set; }
 
         /// <summary>
         /// <p>TPOT 中间值(ms)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimePerOutputTokenMedian")]
+        [Newtonsoft.Json.JsonProperty("TimePerOutputTokenMedian")]
         public float? TimePerOutputTokenMedian{ get; set; }
 
         /// <summary>
         /// <p>TPOT P99 值(ms)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimePerOutputTokenP99")]
+        [Newtonsoft.Json.JsonProperty("TimePerOutputTokenP99")]
         public float? TimePerOutputTokenP99{ get; set; }
 
         /// <summary>
         /// <p>ITL 平均值(ms)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InterTokenLatencyAvg")]
+        [Newtonsoft.Json.JsonProperty("InterTokenLatencyAvg")]
         public float? InterTokenLatencyAvg{ get; set; }
 
         /// <summary>
         /// <p>ITL 中间值(ms)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InterTokenLatencyMedian")]
+        [Newtonsoft.Json.JsonProperty("InterTokenLatencyMedian")]
         public float? InterTokenLatencyMedian{ get; set; }
 
         /// <summary>
         /// <p>ITL P99 值(ms)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InterTokenLatencyP99")]
+        [Newtonsoft.Json.JsonProperty("InterTokenLatencyP99")]
         public float? InterTokenLatencyP99{ get; set; }
 
         /// <summary>
         /// <p>E2E 平均值(ms)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndToEndAvg")]
+        [Newtonsoft.Json.JsonProperty("EndToEndAvg")]
         public float? EndToEndAvg{ get; set; }
 
         /// <summary>
         /// <p>E2E 中间值(ms)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndToEndMedian")]
+        [Newtonsoft.Json.JsonProperty("EndToEndMedian")]
         public float? EndToEndMedian{ get; set; }
 
         /// <summary>
         /// <p>E2E P99 值(ms)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndToEndP99")]
+        [Newtonsoft.Json.JsonProperty("EndToEndP99")]
         public float? EndToEndP99{ get; set; }
 
         /// <summary>
         /// <p>Token 吞吐量 (output tokens/s)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TokenThroughput")]
+        [Newtonsoft.Json.JsonProperty("TokenThroughput")]
         public float? TokenThroughput{ get; set; }
 
         /// <summary>
         /// <p>请求吞吐量 (requests/s)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestThroughput")]
+        [Newtonsoft.Json.JsonProperty("RequestThroughput")]
         public float? RequestThroughput{ get; set; }
 
         /// <summary>
         /// <p>错误信息（失败时）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>appid</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>创建时间（毫秒时间戳）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间（毫秒时间戳）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>主账号uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>子账号uin</p>
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
 

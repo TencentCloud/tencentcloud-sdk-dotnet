@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HiveTablePartition : AbstractModel
+    public class HiveTablePartition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分区信息名称
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public string Partition{ get; set; }
 
         /// <summary>
         /// 分区记录数
         /// </summary>
-        [JsonProperty("Records")]
+        [Newtonsoft.Json.JsonProperty("Records")]
         public long? Records{ get; set; }
 
         /// <summary>
         /// 分区数据文件存储量
         /// </summary>
-        [JsonProperty("DataFileStorage")]
+        [Newtonsoft.Json.JsonProperty("DataFileStorage")]
         public long? DataFileStorage{ get; set; }
 
         /// <summary>
         /// 分区创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 分区schema更新时间
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// 最后一次分区更新的访问时间
         /// </summary>
-        [JsonProperty("LastAccessTime")]
+        [Newtonsoft.Json.JsonProperty("LastAccessTime")]
         public string LastAccessTime{ get; set; }
 
 

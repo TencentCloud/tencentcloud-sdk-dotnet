@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNoticeContentRequest : AbstractModel
+    public class ModifyNoticeContentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通知内容模板ID。-通过[获取通知内容模板](https://cloud.tencent.com/document/api/614/111714)获取通知内容模板ID
         /// </summary>
-        [JsonProperty("NoticeContentId")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentId")]
         public string NoticeContentId{ get; set; }
 
         /// <summary>
         /// 通知内容模板名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 0：中文 1：英文
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 通知内容模板详细信息。
         /// </summary>
-        [JsonProperty("NoticeContents")]
+        [Newtonsoft.Json.JsonProperty("NoticeContents")]
         public NoticeContent[] NoticeContents{ get; set; }
 
 

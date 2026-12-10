@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubnetInfos : AbstractModel
+    public class SubnetInfos : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 子网节点名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 安全组id
         /// </summary>
-        [JsonProperty("SecurityGroups")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroups")]
         public string[] SecurityGroups{ get; set; }
 
         /// <summary>
         /// 系统，默认linux
         /// </summary>
-        [JsonProperty("Os")]
+        [Newtonsoft.Json.JsonProperty("Os")]
         public string Os{ get; set; }
 
         /// <summary>
         /// 硬件架构，默认amd64
         /// </summary>
-        [JsonProperty("Arch")]
+        [Newtonsoft.Json.JsonProperty("Arch")]
         public string Arch{ get; set; }
 
 

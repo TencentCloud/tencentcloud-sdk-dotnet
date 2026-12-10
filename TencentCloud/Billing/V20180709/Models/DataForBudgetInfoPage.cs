@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataForBudgetInfoPage : AbstractModel
+    public class DataForBudgetInfoPage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页
         /// </summary>
-        [JsonProperty("Pages")]
+        [Newtonsoft.Json.JsonProperty("Pages")]
         public ulong? Pages{ get; set; }
 
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// 总量
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 查询数据列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Records")]
+        [Newtonsoft.Json.JsonProperty("Records")]
         public BudgetExtend[] Records{ get; set; }
 
         /// <summary>
         /// 当前页
         /// </summary>
-        [JsonProperty("Current")]
+        [Newtonsoft.Json.JsonProperty("Current")]
         public ulong? Current{ get; set; }
 
 

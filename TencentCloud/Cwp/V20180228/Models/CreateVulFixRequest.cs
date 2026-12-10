@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVulFixRequest : AbstractModel
+    public class CreateVulFixRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞对应要修复的主机列表
         /// </summary>
-        [JsonProperty("CreateVulFixTaskQuuids")]
+        [Newtonsoft.Json.JsonProperty("CreateVulFixTaskQuuids")]
         public CreateVulFixTaskQuuids[] CreateVulFixTaskQuuids{ get; set; }
 
         /// <summary>
         /// 快照保存天数，  0 天表示不创建快照。24小时没有快照的主机必须要创建快照才能修复
         /// </summary>
-        [JsonProperty("SaveDays")]
+        [Newtonsoft.Json.JsonProperty("SaveDays")]
         public ulong? SaveDays{ get; set; }
 
         /// <summary>
         /// 快照名称
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
 

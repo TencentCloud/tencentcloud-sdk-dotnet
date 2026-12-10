@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DevicesBindInfoBackend : AbstractModel
+    public class DevicesBindInfoBackend : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 黑石物理机的主机ID、托管主机ID或虚拟机IP。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 主机端口。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
 

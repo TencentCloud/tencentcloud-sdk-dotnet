@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNetAttackWhiteListRequest : AbstractModel
+    public class CreateNetAttackWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否全部主机； 0否，1是。
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// 来源IP 单IP:1.1.1.1  IP范围:1.1.1.1-1.1.2.1  IP范围：1.1.1.0/24 
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string[] SrcIp{ get; set; }
 
         /// <summary>
         /// quuid 列表
         /// </summary>
-        [JsonProperty("QuuidList")]
+        [Newtonsoft.Json.JsonProperty("QuuidList")]
         public string[] QuuidList{ get; set; }
 
         /// <summary>
         /// 事件id
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
         /// <summary>
         /// 是否加白所有符合该规则的告警 ，1:处理,0:不处理
         /// </summary>
-        [JsonProperty("DealOldEvents")]
+        [Newtonsoft.Json.JsonProperty("DealOldEvents")]
         public ulong? DealOldEvents{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

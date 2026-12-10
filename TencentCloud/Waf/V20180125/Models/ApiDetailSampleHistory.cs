@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiDetailSampleHistory : AbstractModel
+    public class ApiDetailSampleHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 样例名称
         /// </summary>
-        [JsonProperty("SampleNme")]
+        [Newtonsoft.Json.JsonProperty("SampleNme")]
         public string SampleNme{ get; set; }
 
         /// <summary>
         /// 请求样例
         /// </summary>
-        [JsonProperty("RepLog")]
+        [Newtonsoft.Json.JsonProperty("RepLog")]
         public string RepLog{ get; set; }
 
         /// <summary>
         /// 响应样例
         /// </summary>
-        [JsonProperty("RspLog")]
+        [Newtonsoft.Json.JsonProperty("RspLog")]
         public string RspLog{ get; set; }
 
         /// <summary>
         /// 完整请求样例
         /// </summary>
-        [JsonProperty("FullReqLog")]
+        [Newtonsoft.Json.JsonProperty("FullReqLog")]
         public string FullReqLog{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyInfo : AbstractModel
+    public class PolicyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 远端设备ID
         /// </summary>
-        [JsonProperty("RemoteDeviceId")]
+        [Newtonsoft.Json.JsonProperty("RemoteDeviceId")]
         public string RemoteDeviceId{ get; set; }
 
         /// <summary>
         /// 关联的现场设备ID
         /// </summary>
-        [JsonProperty("FieldDeviceIds")]
+        [Newtonsoft.Json.JsonProperty("FieldDeviceIds")]
         public string[] FieldDeviceIds{ get; set; }
 
         /// <summary>
         /// 最近添加时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

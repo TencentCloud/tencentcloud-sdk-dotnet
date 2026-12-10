@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonBackupPoint : AbstractModel
+    public class CommonBackupPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共同时间点（精确到小时）
         /// </summary>
-        [JsonProperty("BackupCommonTime")]
+        [Newtonsoft.Json.JsonProperty("BackupCommonTime")]
         public string BackupCommonTime{ get; set; }
 
         /// <summary>
         /// 共同备份点信息
         /// </summary>
-        [JsonProperty("BackupDetailSet")]
+        [Newtonsoft.Json.JsonProperty("BackupDetailSet")]
         public BackupDetail[] BackupDetailSet{ get; set; }
 
 

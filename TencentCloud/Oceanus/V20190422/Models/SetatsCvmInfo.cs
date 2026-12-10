@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetatsCvmInfo : AbstractModel
+    public class SetatsCvmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// setats机器cpu
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public float? Cpu{ get; set; }
 
         /// <summary>
         /// setats机器内存
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public float? Mem{ get; set; }
 
         /// <summary>
         /// setats worker 并行度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultParallelism")]
+        [Newtonsoft.Json.JsonProperty("DefaultParallelism")]
         public long? DefaultParallelism{ get; set; }
 
         /// <summary>
         /// setats 机器磁盘
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Disk")]
+        [Newtonsoft.Json.JsonProperty("Disk")]
         public SetatsDisk Disk{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndPoint : AbstractModel
+    public class EndPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 终端节点ID。
         /// </summary>
-        [JsonProperty("EndPointId")]
+        [Newtonsoft.Json.JsonProperty("EndPointId")]
         public string EndPointId{ get; set; }
 
         /// <summary>
         /// VPC唯一ID。可通过[DescribeVpcs](https://cloud.tencent.com/document/product/215/15778)接口获取。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// APPID。
         /// </summary>
-        [JsonProperty("EndPointOwner")]
+        [Newtonsoft.Json.JsonProperty("EndPointOwner")]
         public string EndPointOwner{ get; set; }
 
         /// <summary>
         /// 终端节点名称。
         /// </summary>
-        [JsonProperty("EndPointName")]
+        [Newtonsoft.Json.JsonProperty("EndPointName")]
         public string EndPointName{ get; set; }
 
         /// <summary>
         /// 终端节点服务的VPCID。
         /// </summary>
-        [JsonProperty("ServiceVpcId")]
+        [Newtonsoft.Json.JsonProperty("ServiceVpcId")]
         public string ServiceVpcId{ get; set; }
 
         /// <summary>
         /// 终端节点服务的VIP。
         /// </summary>
-        [JsonProperty("ServiceVip")]
+        [Newtonsoft.Json.JsonProperty("ServiceVip")]
         public string ServiceVip{ get; set; }
 
         /// <summary>
         /// 终端节点服务的ID。
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
         /// <summary>
         /// 终端节点的VIP。
         /// </summary>
-        [JsonProperty("EndPointVip")]
+        [Newtonsoft.Json.JsonProperty("EndPointVip")]
         public string EndPointVip{ get; set; }
 
         /// <summary>
         /// 终端节点状态，ACTIVE：可用，PENDING：待接受，ACCEPTING：接受中，REJECTED：已拒绝，FAILED：失败。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 创建时间。格式：YYYY-MM-DD HH:MM:SS。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 终端节点绑定的安全组实例ID列表。
         /// </summary>
-        [JsonProperty("GroupSet")]
+        [Newtonsoft.Json.JsonProperty("GroupSet")]
         public string[] GroupSet{ get; set; }
 
         /// <summary>
         /// 终端节点服务名称。
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// CDC 集群唯一 ID
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// 标签键值对。	
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

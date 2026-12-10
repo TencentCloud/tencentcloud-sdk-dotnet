@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewNorthSouthDetail : AbstractModel
+    public class OverviewNorthSouthDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>南北向互联网总带宽，单位为 Mbps。</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("InternetBandwidthTotalMbps")]
+        [Newtonsoft.Json.JsonProperty("InternetBandwidthTotalMbps")]
         public float? InternetBandwidthTotalMbps{ get; set; }
 
         /// <summary>
         /// <p>南北向网络峰值流量，单位为 bps。</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("NetMaxFlowBps")]
+        [Newtonsoft.Json.JsonProperty("NetMaxFlowBps")]
         public float? NetMaxFlowBps{ get; set; }
 
         /// <summary>
         /// <p>串行接入总带宽，单位为 Mbps。</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("SerialBandwidthTotalMbps")]
+        [Newtonsoft.Json.JsonProperty("SerialBandwidthTotalMbps")]
         public long? SerialBandwidthTotalMbps{ get; set; }
 
         /// <summary>
         /// <p>NAT 防火墙总带宽，单位为 Mbps。</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("NatBandwidthTotalMbps")]
+        [Newtonsoft.Json.JsonProperty("NatBandwidthTotalMbps")]
         public long? NatBandwidthTotalMbps{ get; set; }
 
         /// <summary>
         /// <p>仅旁路接入带宽，单位为 Mbps。</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("BypassOnlyBandwidthMbps")]
+        [Newtonsoft.Json.JsonProperty("BypassOnlyBandwidthMbps")]
         public long? BypassOnlyBandwidthMbps{ get; set; }
 
         /// <summary>
         /// <p>未使用带宽，单位为 Mbps。</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("UnusedBandwidthMbps")]
+        [Newtonsoft.Json.JsonProperty("UnusedBandwidthMbps")]
         public long? UnusedBandwidthMbps{ get; set; }
 
         /// <summary>
         /// <p>当前仍可使用带宽，单位为 Mbps。</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("CanUsedBandwidthMbps")]
+        [Newtonsoft.Json.JsonProperty("CanUsedBandwidthMbps")]
         public long? CanUsedBandwidthMbps{ get; set; }
 
         /// <summary>
         /// <p>串行链路峰值流量最高的地域名称。</p>
         /// </summary>
-        [JsonProperty("MaxSerialRegion")]
+        [Newtonsoft.Json.JsonProperty("MaxSerialRegion")]
         public string MaxSerialRegion{ get; set; }
 
         /// <summary>
         /// <p>峰值最高地域的入站流量峰值，单位为 bps。</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("SerialRegionInFlowMax")]
+        [Newtonsoft.Json.JsonProperty("SerialRegionInFlowMax")]
         public long? SerialRegionInFlowMax{ get; set; }
 
         /// <summary>
         /// <p>峰值最高地域的出方向最大流量，单位为 bps。</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("SerialRegionOutFlowMax")]
+        [Newtonsoft.Json.JsonProperty("SerialRegionOutFlowMax")]
         public long? SerialRegionOutFlowMax{ get; set; }
 
 

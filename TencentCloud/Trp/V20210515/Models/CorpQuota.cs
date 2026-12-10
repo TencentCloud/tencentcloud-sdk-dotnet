@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CorpQuota : AbstractModel
+    public class CorpQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 企业名称
         /// </summary>
-        [JsonProperty("CorpName")]
+        [Newtonsoft.Json.JsonProperty("CorpName")]
         public string CorpName{ get; set; }
 
         /// <summary>
         /// 额度
         /// </summary>
-        [JsonProperty("Quota")]
+        [Newtonsoft.Json.JsonProperty("Quota")]
         public Quota Quota{ get; set; }
 
         /// <summary>
         /// 额度使用量
         /// </summary>
-        [JsonProperty("UsageQuota")]
+        [Newtonsoft.Json.JsonProperty("UsageQuota")]
         public UsageQuota UsageQuota{ get; set; }
 
 

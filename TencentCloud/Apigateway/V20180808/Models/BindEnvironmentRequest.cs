@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindEnvironmentRequest : AbstractModel
+    public class BindEnvironmentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待绑定的使用计划唯一 ID 列表。
         /// </summary>
-        [JsonProperty("UsagePlanIds")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanIds")]
         public string[] UsagePlanIds{ get; set; }
 
         /// <summary>
         /// 绑定类型，取值为API、SERVICE，默认值为SERVICE。
         /// </summary>
-        [JsonProperty("BindType")]
+        [Newtonsoft.Json.JsonProperty("BindType")]
         public string BindType{ get; set; }
 
         /// <summary>
         /// 待绑定的环境。
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
         /// 待绑定的服务唯一 ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// API唯一ID数组，当bindType=API时，需要传入此参数。
         /// </summary>
-        [JsonProperty("ApiIds")]
+        [Newtonsoft.Json.JsonProperty("ApiIds")]
         public string[] ApiIds{ get; set; }
 
 

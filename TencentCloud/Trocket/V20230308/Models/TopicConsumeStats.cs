@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicConsumeStats : AbstractModel
+    public class TopicConsumeStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主题名称
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
@@ -39,31 +37,31 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// - DELAY：延时消息
         /// - TRANSACTION：事务消息
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public string TopicType{ get; set; }
 
         /// <summary>
         /// 单节点主题队列数量
         /// </summary>
-        [JsonProperty("QueueNum")]
+        [Newtonsoft.Json.JsonProperty("QueueNum")]
         public long? QueueNum{ get; set; }
 
         /// <summary>
         /// 消费堆积
         /// </summary>
-        [JsonProperty("ConsumerLag")]
+        [Newtonsoft.Json.JsonProperty("ConsumerLag")]
         public long? ConsumerLag{ get; set; }
 
         /// <summary>
         /// 订阅规则，`*`表示订阅全部TAG
         /// </summary>
-        [JsonProperty("SubString")]
+        [Newtonsoft.Json.JsonProperty("SubString")]
         public string SubString{ get; set; }
 
         /// <summary>
         /// 最后消费进度更新时间，**Unix时间戳（毫秒）**
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public long? LastUpdateTime{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpecSellStatusRequest : AbstractModel
+    public class DescribeSpecSellStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区英文ID，形如ap-guangzhou-3
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 实例规格ID，可通过DescribeProductConfig接口获取。
         /// </summary>
-        [JsonProperty("SpecIdSet")]
+        [Newtonsoft.Json.JsonProperty("SpecIdSet")]
         public ulong?[] SpecIdSet{ get; set; }
 
         /// <summary>
         /// 数据库版本信息，可通过DescribeProductConfig接口获取。
         /// </summary>
-        [JsonProperty("DBVersion")]
+        [Newtonsoft.Json.JsonProperty("DBVersion")]
         public string DBVersion{ get; set; }
 
         /// <summary>
         /// 产品ID，可通过DescribeProductConfig接口获取。
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public ulong? Pid{ get; set; }
 
         /// <summary>
         /// 付费模式，POST-按量计费 PRE-包年包月
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 付费模式，CNY-人民币 USD-美元
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
 

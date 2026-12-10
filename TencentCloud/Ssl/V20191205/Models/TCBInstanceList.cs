@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TCBInstanceList : AbstractModel
+    public class TCBInstanceList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// tcb环境实例详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Environments")]
+        [Newtonsoft.Json.JsonProperty("Environments")]
         public TCBEnvironments[] Environments{ get; set; }
 
         /// <summary>
         /// 是否查询异常
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowMaxPermission : AbstractModel
+    public class WorkflowMaxPermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 授权权限类型(CAN_VIEW/CAN_RUN/CAN_EDIT/CAN_MANAGE，当前仅支持CAN_MANAGE)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PermissionType")]
+        [Newtonsoft.Json.JsonProperty("PermissionType")]
         public string PermissionType{ get; set; }
 
 

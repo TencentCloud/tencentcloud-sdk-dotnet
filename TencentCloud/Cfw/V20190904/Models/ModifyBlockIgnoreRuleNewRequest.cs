@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBlockIgnoreRuleNewRequest : AbstractModel
+    public class ModifyBlockIgnoreRuleNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则</p>
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public BanAndAllowRule Rule{ get; set; }
 
         /// <summary>
         /// <p>RuleType: 1放通列表 2外部IP 3域名 4情报 5资产 6自定义规则  7入侵防御规则</p>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// <p>冲突选择</p><p>枚举值：</p><ul><li>1： 删除对端写入</li><li>0： 跳过写入</li></ul>
         /// </summary>
-        [JsonProperty("CoverDuplicate")]
+        [Newtonsoft.Json.JsonProperty("CoverDuplicate")]
         public long? CoverDuplicate{ get; set; }
 
 

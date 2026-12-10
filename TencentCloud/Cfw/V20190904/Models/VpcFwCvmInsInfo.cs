@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcFwCvmInsInfo : AbstractModel
+    public class VpcFwCvmInsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC防火墙实例ID
         /// </summary>
-        [JsonProperty("FwInsId")]
+        [Newtonsoft.Json.JsonProperty("FwInsId")]
         public string FwInsId{ get; set; }
 
         /// <summary>
         /// CVM所在地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// CVM所在地域中文
         /// </summary>
-        [JsonProperty("RegionZh")]
+        [Newtonsoft.Json.JsonProperty("RegionZh")]
         public string RegionZh{ get; set; }
 
         /// <summary>
         /// CVM所在地域详情
         /// </summary>
-        [JsonProperty("RegionDetail")]
+        [Newtonsoft.Json.JsonProperty("RegionDetail")]
         public string RegionDetail{ get; set; }
 
         /// <summary>
         /// 主机所在可用区
         /// </summary>
-        [JsonProperty("ZoneZh")]
+        [Newtonsoft.Json.JsonProperty("ZoneZh")]
         public string ZoneZh{ get; set; }
 
         /// <summary>
         /// 备机所在可用区
         /// </summary>
-        [JsonProperty("ZoneZhBack")]
+        [Newtonsoft.Json.JsonProperty("ZoneZhBack")]
         public string ZoneZhBack{ get; set; }
 
         /// <summary>
         /// 防火墙CVM带宽值
         /// </summary>
-        [JsonProperty("BandWidth")]
+        [Newtonsoft.Json.JsonProperty("BandWidth")]
         public long? BandWidth{ get; set; }
 
         /// <summary>
         /// 实例主机所在可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 实例备机所在可用区
         /// </summary>
-        [JsonProperty("ZoneBak")]
+        [Newtonsoft.Json.JsonProperty("ZoneBak")]
         public string ZoneBak{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SegmentInfo : AbstractModel
+    public class SegmentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每个切片平均时长，默认10s。
         /// </summary>
-        [JsonProperty("FragmentTime")]
+        [Newtonsoft.Json.JsonProperty("FragmentTime")]
         public long? FragmentTime{ get; set; }
 
         /// <summary>
         /// 切片类型，可选项：hls，不填时默认hls。
         /// </summary>
-        [JsonProperty("SegmentType")]
+        [Newtonsoft.Json.JsonProperty("SegmentType")]
         public string SegmentType{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 1.不填切片文件名时，默认按照按照如下格式命名：m3u8文件名{order}。
         /// 2.若填了切片文件名字，则会按照如下格式命名：用户指定文件名{order}。
         /// </summary>
-        [JsonProperty("FragmentName")]
+        [Newtonsoft.Json.JsonProperty("FragmentName")]
         public string FragmentName{ get; set; }
 
 

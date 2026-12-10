@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCommonDBInstancesRequest : AbstractModel
+    public class DescribeCommonDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc网络ID信息列表
         /// </summary>
-        [JsonProperty("VpcIds")]
+        [Newtonsoft.Json.JsonProperty("VpcIds")]
         public long?[] VpcIds{ get; set; }
 
         /// <summary>
         /// 子网ID信息列表
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public long?[] SubnetIds{ get; set; }
 
         /// <summary>
         /// 计费类型过滤列表；0表示包年包月，1表示按量计费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 实例ID过滤信息列表，数组最大长度限制为100
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 实例名称过滤信息列表
         /// </summary>
-        [JsonProperty("InstanceNames")]
+        [Newtonsoft.Json.JsonProperty("InstanceNames")]
         public string[] InstanceNames{ get; set; }
 
         /// <summary>
         /// 实例状态信息过滤列表
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 排序方式
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
         /// <summary>
         /// 实例vip信息列表
         /// </summary>
-        [JsonProperty("Vips")]
+        [Newtonsoft.Json.JsonProperty("Vips")]
         public string[] Vips{ get; set; }
 
         /// <summary>
         /// vpc网络ID信息列表
         /// </summary>
-        [JsonProperty("UniqVpcIds")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcIds")]
         public string[] UniqVpcIds{ get; set; }
 
         /// <summary>
         /// 子网统一ID列表
         /// </summary>
-        [JsonProperty("UniqSubnetIds")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetIds")]
         public string[] UniqSubnetIds{ get; set; }
 
         /// <summary>
         /// 数量限制，默认推荐100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteConsumerRouteConfigsRequest : AbstractModel
+    public class DeleteConsumerRouteConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云 RocketMQ 实例 ID，从 [DescribeFusionInstanceList](https://cloud.tencent.com/document/api/1493/106745) 接口或控制台获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>批量删除的消费组路由列表</p><p>入参限制：批量上限为 32 条</p><p>传入 Label 表示只删除该标签路由，不传表示删除完整路由</p>
         /// </summary>
-        [JsonProperty("Configs")]
+        [Newtonsoft.Json.JsonProperty("Configs")]
         public ConsumerRouteLabelKey[] Configs{ get; set; }
 
 

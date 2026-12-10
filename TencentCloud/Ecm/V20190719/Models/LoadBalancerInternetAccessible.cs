@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancerInternetAccessible : AbstractModel
+    public class LoadBalancerInternetAccessible : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最大出带宽，单位Mbps。默认值10
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
 

@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PostgresSpaceObjectItem : AbstractModel
+    public class PostgresSpaceObjectItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据库名（PostgreSQL 顶层 catalog）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableCatalog")]
+        [Newtonsoft.Json.JsonProperty("TableCatalog")]
         public string TableCatalog{ get; set; }
 
         /// <summary>
         /// <p>Schema 名（Level=TABLE 时返回）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableSchema")]
+        [Newtonsoft.Json.JsonProperty("TableSchema")]
         public string TableSchema{ get; set; }
 
         /// <summary>
         /// <p>表名（Level=TABLE 时返回）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>表状态（仅单表查询 DescribeTableSpaceDataV2 返回；取值：-1 表示库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableStatus")]
+        [Newtonsoft.Json.JsonProperty("TableStatus")]
         public long? TableStatus{ get; set; }
 
         /// <summary>
         /// <p>表本身大小（MB），对应 pg_relation_size。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelationSize")]
+        [Newtonsoft.Json.JsonProperty("RelationSize")]
         public float? RelationSize{ get; set; }
 
         /// <summary>
         /// <p>表数据大小（MB），含 TOAST 但不含索引，对应 pg_table_size。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableSize")]
+        [Newtonsoft.Json.JsonProperty("TableSize")]
         public float? TableSize{ get; set; }
 
         /// <summary>
         /// <p>索引大小（MB），对应 pg_indexes_size。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexSize")]
+        [Newtonsoft.Json.JsonProperty("IndexSize")]
         public float? IndexSize{ get; set; }
 
         /// <summary>
         /// <p>总大小（MB），含数据、索引、TOAST，对应 pg_total_relation_size。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalRelationSize")]
+        [Newtonsoft.Json.JsonProperty("TotalRelationSize")]
         public float? TotalRelationSize{ get; set; }
 
         /// <summary>
         /// <p>表膨胀率（PostgreSQL 特有指标）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableBloat")]
+        [Newtonsoft.Json.JsonProperty("TableBloat")]
         public float? TableBloat{ get; set; }
 
         /// <summary>
         /// <p>表行数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableRows")]
+        [Newtonsoft.Json.JsonProperty("TableRows")]
         public long? TableRows{ get; set; }
 
 

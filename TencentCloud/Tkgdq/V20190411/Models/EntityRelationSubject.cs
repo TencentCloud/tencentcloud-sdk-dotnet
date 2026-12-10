@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tkgdq.V20190411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EntityRelationSubject : AbstractModel
+    public class EntityRelationSubject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subject对应id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string[] Id{ get; set; }
 
         /// <summary>
         /// Subject对应name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string[] Name{ get; set; }
 
         /// <summary>
         /// Subject对应popular
         /// </summary>
-        [JsonProperty("Popular")]
+        [Newtonsoft.Json.JsonProperty("Popular")]
         public long?[] Popular{ get; set; }
 
 

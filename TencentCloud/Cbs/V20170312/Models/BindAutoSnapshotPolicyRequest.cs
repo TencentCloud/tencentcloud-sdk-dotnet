@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindAutoSnapshotPolicyRequest : AbstractModel
+    public class BindAutoSnapshotPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要绑定的定期快照策略ID，通过[ DescribeAutoSnapshotPolicies](https://cloud.tencent.com/document/api/362/33556)接口查询。
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyId")]
         public string AutoSnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// 要绑定的云硬盘ID列表，一次请求最多绑定80块云盘。
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
 

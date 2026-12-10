@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BuildClientNodeMountCommandRequest : AbstractModel
+    public class BuildClientNodeMountCommandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件系统ID</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>自定义挂载目录的绝对路径, 如果未指定, 则会使用默认值, 格式/goosefsx/${fs_id}-proxy. 比如/goosefsx/x-c60-a2b3d4-proxy</p>
         /// </summary>
-        [JsonProperty("CustomMountDir")]
+        [Newtonsoft.Json.JsonProperty("CustomMountDir")]
         public string CustomMountDir{ get; set; }
 
         /// <summary>
         /// <p>客户端集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

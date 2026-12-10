@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAISchedulePlanListRequest : AbstractModel
+    public class DescribeAISchedulePlanListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AI 定时任务 ID。可通过 DescribeAIScheduleList 接口获取。</p>
         /// </summary>
-        [JsonProperty("ScheduleId")]
+        [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public string ScheduleId{ get; set; }
 
         /// <summary>
         /// <p>预览窗口开始时间，Unix 毫秒时间戳，0 表示当前时间。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>预览窗口结束时间，Unix 毫秒时间戳。</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>分页偏移量，默认 0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>最大返回条数，默认 20，最大 100。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

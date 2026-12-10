@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateActivityLicenseResponse : AbstractModel
+    public class CreateActivityLicenseResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// app名称
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// ios包名
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// 安卓包名
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 有效时长
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// license秘钥
         /// </summary>
-        [JsonProperty("LicenseKey")]
+        [Newtonsoft.Json.JsonProperty("LicenseKey")]
         public string LicenseKey{ get; set; }
 
         /// <summary>
         /// license 授权文件下载链接
         /// </summary>
-        [JsonProperty("LicenseUrl")]
+        [Newtonsoft.Json.JsonProperty("LicenseUrl")]
         public string LicenseUrl{ get; set; }
 
         /// <summary>
         /// license剩余天数，最后一天以及过期显示0
         /// </summary>
-        [JsonProperty("ResidueDay")]
+        [Newtonsoft.Json.JsonProperty("ResidueDay")]
         public ulong? ResidueDay{ get; set; }
 
         /// <summary>
         /// license剩余秒数
         /// </summary>
-        [JsonProperty("Residue")]
+        [Newtonsoft.Json.JsonProperty("Residue")]
         public ulong? Residue{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

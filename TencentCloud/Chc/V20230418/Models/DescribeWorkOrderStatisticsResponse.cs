@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkOrderStatisticsResponse : AbstractModel
+    public class DescribeWorkOrderStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总工单数量
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// 进行中的工单数量
         /// </summary>
-        [JsonProperty("ProcessingNum")]
+        [Newtonsoft.Json.JsonProperty("ProcessingNum")]
         public ulong? ProcessingNum{ get; set; }
 
         /// <summary>
         /// 待确认的工单数量
         /// </summary>
-        [JsonProperty("ConfirmingNum")]
+        [Newtonsoft.Json.JsonProperty("ConfirmingNum")]
         public ulong? ConfirmingNum{ get; set; }
 
         /// <summary>
         /// 完成的工单数量
         /// </summary>
-        [JsonProperty("FinishNum")]
+        [Newtonsoft.Json.JsonProperty("FinishNum")]
         public ulong? FinishNum{ get; set; }
 
         /// <summary>
         /// 拒绝的工单数量
         /// </summary>
-        [JsonProperty("RejectNum")]
+        [Newtonsoft.Json.JsonProperty("RejectNum")]
         public ulong? RejectNum{ get; set; }
 
         /// <summary>
         /// 异常的工单数量
         /// </summary>
-        [JsonProperty("ExceptionNum")]
+        [Newtonsoft.Json.JsonProperty("ExceptionNum")]
         public ulong? ExceptionNum{ get; set; }
 
         /// <summary>
         /// 客户取消的工单数量
         /// </summary>
-        [JsonProperty("CancelNum")]
+        [Newtonsoft.Json.JsonProperty("CancelNum")]
         public ulong? CancelNum{ get; set; }
 
         /// <summary>
         /// 围笼进出审核的工单数量
         /// </summary>
-        [JsonProperty("CheckingNum")]
+        [Newtonsoft.Json.JsonProperty("CheckingNum")]
         public ulong? CheckingNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

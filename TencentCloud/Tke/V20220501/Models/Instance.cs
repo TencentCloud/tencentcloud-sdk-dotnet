@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instance : AbstractModel
+    public class Instance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 节点角色, MASTER, WORKER, ETCD, MASTER_ETCD,ALL, 默认为WORKER
         /// </summary>
-        [JsonProperty("InstanceRole")]
+        [Newtonsoft.Json.JsonProperty("InstanceRole")]
         public string InstanceRole{ get; set; }
 
         /// <summary>
         /// 实例异常(或者处于初始化中)的原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailedReason")]
+        [Newtonsoft.Json.JsonProperty("FailedReason")]
         public string FailedReason{ get; set; }
 
         /// <summary>
@@ -49,69 +47,69 @@ namespace TencentCloud.Tke.V20220501.Models
         /// - running 运行中
         /// - failed 异常
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// 是否不可调度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Unschedulable")]
+        [Newtonsoft.Json.JsonProperty("Unschedulable")]
         public bool? Unschedulable{ get; set; }
 
         /// <summary>
         /// 添加时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 节点内网IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LanIP")]
+        [Newtonsoft.Json.JsonProperty("LanIP")]
         public string LanIP{ get; set; }
 
         /// <summary>
         /// 资源池ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodePoolId")]
+        [Newtonsoft.Json.JsonProperty("NodePoolId")]
         public string NodePoolId{ get; set; }
 
         /// <summary>
         /// 原生节点参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Native")]
+        [Newtonsoft.Json.JsonProperty("Native")]
         public NativeNodeInfo Native{ get; set; }
 
         /// <summary>
         /// 普通节点参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Regular")]
+        [Newtonsoft.Json.JsonProperty("Regular")]
         public RegularNodeInfo Regular{ get; set; }
 
         /// <summary>
         /// 超级节点参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Super")]
+        [Newtonsoft.Json.JsonProperty("Super")]
         public SuperNodeInfo Super{ get; set; }
 
         /// <summary>
         /// 第三方节点参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("External")]
+        [Newtonsoft.Json.JsonProperty("External")]
         public ExternalNodeInfo External{ get; set; }
 
         /// <summary>
         /// 节点类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
 

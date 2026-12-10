@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBasicResourceUsageRequest : AbstractModel
+    public class DescribeBasicResourceUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否拥有权限查询全租户的，默认 true。注：无论 true 还是 false，PackageSpaceUsed 和 ConsulInstanceCount  都是全租户的
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         public bool? All{ get; set; }
 
 

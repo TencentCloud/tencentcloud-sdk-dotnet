@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FilterGroup : AbstractModel
+    public class FilterGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filters 条件过滤
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

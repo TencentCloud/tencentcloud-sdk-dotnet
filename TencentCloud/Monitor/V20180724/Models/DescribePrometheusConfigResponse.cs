@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusConfigResponse : AbstractModel
+    public class DescribePrometheusConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全局配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// ServiceMonitor配置
         /// </summary>
-        [JsonProperty("ServiceMonitors")]
+        [Newtonsoft.Json.JsonProperty("ServiceMonitors")]
         public PrometheusConfigItem[] ServiceMonitors{ get; set; }
 
         /// <summary>
         /// PodMonitor配置
         /// </summary>
-        [JsonProperty("PodMonitors")]
+        [Newtonsoft.Json.JsonProperty("PodMonitors")]
         public PrometheusConfigItem[] PodMonitors{ get; set; }
 
         /// <summary>
         /// 原生Job
         /// </summary>
-        [JsonProperty("RawJobs")]
+        [Newtonsoft.Json.JsonProperty("RawJobs")]
         public PrometheusConfigItem[] RawJobs{ get; set; }
 
         /// <summary>
         /// Probes
         /// </summary>
-        [JsonProperty("Probes")]
+        [Newtonsoft.Json.JsonProperty("Probes")]
         public PrometheusConfigItem[] Probes{ get; set; }
 
         /// <summary>
         /// 实例组件是否需要升级
         /// </summary>
-        [JsonProperty("ImageNeedUpdate")]
+        [Newtonsoft.Json.JsonProperty("ImageNeedUpdate")]
         public bool? ImageNeedUpdate{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

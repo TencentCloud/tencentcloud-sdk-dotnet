@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlgDetectSession : AbstractModel
+    public class AlgDetectSession : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>detect：仅校验；</li>
         /// <li>update_detect：更新Cookie并校验。</li>
         /// </summary>
-        [JsonProperty("DetectMode")]
+        [Newtonsoft.Json.JsonProperty("DetectMode")]
         public string DetectMode{ get; set; }
 
         /// <summary>
@@ -43,31 +41,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>off：关闭；</li>
         /// <li>on：打开。</li>
         /// </summary>
-        [JsonProperty("SessionAnalyzeSwitch")]
+        [Newtonsoft.Json.JsonProperty("SessionAnalyzeSwitch")]
         public string SessionAnalyzeSwitch{ get; set; }
 
         /// <summary>
         /// 校验结果为未携带Cookie或Cookie已过期的统计周期。单位为秒，默认10，取值：5～3600。
         /// </summary>
-        [JsonProperty("InvalidStatTime")]
+        [Newtonsoft.Json.JsonProperty("InvalidStatTime")]
         public long? InvalidStatTime{ get; set; }
 
         /// <summary>
         /// 校验结果为未携带Cookie或Cookie已过期的触发阈值。单位为次，默认300，取值：1～100000000。
         /// </summary>
-        [JsonProperty("InvalidThreshold")]
+        [Newtonsoft.Json.JsonProperty("InvalidThreshold")]
         public long? InvalidThreshold{ get; set; }
 
         /// <summary>
         /// Cookie校验校验结果。
         /// </summary>
-        [JsonProperty("AlgDetectResults")]
+        [Newtonsoft.Json.JsonProperty("AlgDetectResults")]
         public AlgDetectResult[] AlgDetectResults{ get; set; }
 
         /// <summary>
         /// 会话速率和周期特征校验结果。
         /// </summary>
-        [JsonProperty("SessionBehaviors")]
+        [Newtonsoft.Json.JsonProperty("SessionBehaviors")]
         public AlgDetectResult[] SessionBehaviors{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TsfPageSimpleGroup : AbstractModel
+    public class TsfPageSimpleGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总条数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 简单部署组列表
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public SimpleGroup[] Content{ get; set; }
 
 

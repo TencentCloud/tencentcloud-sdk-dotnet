@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Fp2NdItem : AbstractModel
+    public class Fp2NdItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 手术编码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public BaseItem Code{ get; set; }
 
         /// <summary>
         /// 手术名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public BaseItem Name{ get; set; }
 
         /// <summary>
         /// 手术开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public BaseItem StartTime{ get; set; }
 
         /// <summary>
         /// 手术结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public BaseItem EndTime{ get; set; }
 
         /// <summary>
         /// 手术等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public BaseItem Level{ get; set; }
 
         /// <summary>
         /// 手术类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public BaseItem Type{ get; set; }
 
         /// <summary>
         /// 醉愈合方式
         /// </summary>
-        [JsonProperty("IncisionHealingGrade")]
+        [Newtonsoft.Json.JsonProperty("IncisionHealingGrade")]
         public BaseItem IncisionHealingGrade{ get; set; }
 
         /// <summary>
         /// 麻醉方法
         /// </summary>
-        [JsonProperty("AnesthesiaMethod")]
+        [Newtonsoft.Json.JsonProperty("AnesthesiaMethod")]
         public BaseItem AnesthesiaMethod{ get; set; }
 
 

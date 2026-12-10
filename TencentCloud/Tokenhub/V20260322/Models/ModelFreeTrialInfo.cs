@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelFreeTrialInfo : AbstractModel
+    public class ModelFreeTrialInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推荐顺序，值越小排序越靠前。为空表示使用模型默认权重。
         /// </summary>
-        [JsonProperty("RecommendWeight")]
+        [Newtonsoft.Json.JsonProperty("RecommendWeight")]
         public long? RecommendWeight{ get; set; }
 
         /// <summary>
         /// 体验包容量大小。
         /// </summary>
-        [JsonProperty("CapacitySize")]
+        [Newtonsoft.Json.JsonProperty("CapacitySize")]
         public long? CapacitySize{ get; set; }
 
         /// <summary>
         /// 容量单位。取值：token。
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 有效期天数（如90天）。为空表示不限期。
         /// </summary>
-        [JsonProperty("ValidityDays")]
+        [Newtonsoft.Json.JsonProperty("ValidityDays")]
         public long? ValidityDays{ get; set; }
 
 

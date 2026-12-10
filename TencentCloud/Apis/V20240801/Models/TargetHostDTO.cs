@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetHostDTO : AbstractModel
+    public class TargetHostDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务器
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 权重
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Rank")]
+        [Newtonsoft.Json.JsonProperty("Rank")]
         public long? Rank{ get; set; }
 
 

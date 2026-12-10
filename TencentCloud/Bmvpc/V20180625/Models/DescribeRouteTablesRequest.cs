@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRouteTablesRequest : AbstractModel
+    public class DescribeRouteTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由表实例ID，例如：rtb-azd4dt1c。
         /// </summary>
-        [JsonProperty("RouteTableIds")]
+        [Newtonsoft.Json.JsonProperty("RouteTableIds")]
         public string[] RouteTableIds{ get; set; }
 
         /// <summary>
@@ -39,31 +37,31 @@ namespace TencentCloud.Bmvpc.V20180625.Models
         /// vpc-id - String - （过滤条件）VPC实例ID，形如：vpc-f49l6u0z。
         /// zone - String - （过滤条件）可用区。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 初始行的偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页行数，默认为20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 排序字段, 支持按“RouteTableId”，“VpcId”, "RouteTableName", "CreateTime"
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序方向, “asc”、“desc”
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
 

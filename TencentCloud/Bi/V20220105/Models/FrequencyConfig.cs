@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FrequencyConfig : AbstractModel
+    public class FrequencyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 周期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public string Frequency{ get; set; }
 
         /// <summary>
         /// 日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Dates")]
+        [Newtonsoft.Json.JsonProperty("Dates")]
         public long?[] Dates{ get; set; }
 
         /// <summary>
         /// 时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 间隔时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public ulong? IntervalTime{ get; set; }
 
         /// <summary>
         /// 1:SECOND,2:MINUTE,3:HOUR,4:DAY
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntervalTimeUnit")]
+        [Newtonsoft.Json.JsonProperty("IntervalTimeUnit")]
         public ulong? IntervalTimeUnit{ get; set; }
 
         /// <summary>
         /// 小时列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Hours")]
+        [Newtonsoft.Json.JsonProperty("Hours")]
         public long?[] Hours{ get; set; }
 
         /// <summary>
         /// 分钟列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Minute")]
+        [Newtonsoft.Json.JsonProperty("Minute")]
         public long?[] Minute{ get; set; }
 
 

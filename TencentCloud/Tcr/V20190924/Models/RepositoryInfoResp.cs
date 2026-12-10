@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RepositoryInfoResp : AbstractModel
+    public class RepositoryInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像仓库名字
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// 镜像仓库类型
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public string RepoType{ get; set; }
 
         /// <summary>
         /// 镜像仓库服务地址
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string Server{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 镜像仓库描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 是否为公有镜像
         /// </summary>
-        [JsonProperty("Public")]
+        [Newtonsoft.Json.JsonProperty("Public")]
         public long? Public{ get; set; }
 
         /// <summary>
         /// 下载次数
         /// </summary>
-        [JsonProperty("PullCount")]
+        [Newtonsoft.Json.JsonProperty("PullCount")]
         public long? PullCount{ get; set; }
 
         /// <summary>
         /// 收藏次数
         /// </summary>
-        [JsonProperty("FavorCount")]
+        [Newtonsoft.Json.JsonProperty("FavorCount")]
         public long? FavorCount{ get; set; }
 
         /// <summary>
         /// 是否为用户收藏
         /// </summary>
-        [JsonProperty("IsUserFavor")]
+        [Newtonsoft.Json.JsonProperty("IsUserFavor")]
         public bool? IsUserFavor{ get; set; }
 
         /// <summary>
         /// 是否为腾讯云官方镜像
         /// </summary>
-        [JsonProperty("IsQcloudOfficial")]
+        [Newtonsoft.Json.JsonProperty("IsQcloudOfficial")]
         public bool? IsQcloudOfficial{ get; set; }
 
 

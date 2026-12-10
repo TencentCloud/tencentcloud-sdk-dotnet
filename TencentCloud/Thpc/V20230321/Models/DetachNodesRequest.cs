@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetachNodesRequest : AbstractModel
+    public class DetachNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群中的节点id</p>
         /// </summary>
-        [JsonProperty("NodeIds")]
+        [Newtonsoft.Json.JsonProperty("NodeIds")]
         public string[] NodeIds{ get; set; }
 
 

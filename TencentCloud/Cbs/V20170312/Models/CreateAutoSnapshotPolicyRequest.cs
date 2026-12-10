@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAutoSnapshotPolicyRequest : AbstractModel
+    public class CreateAutoSnapshotPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定期快照的执行策略。
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public Policy[] Policy{ get; set; }
 
         /// <summary>
         /// 是否创建定期快照的执行策略。TRUE表示只需获取首次开始备份的时间，不实际创建定期快照策略，FALSE表示创建，默认为FALSE。
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// 是否激活定期快照策略，FALSE表示未激活，TRUE表示激活，默认为TRUE。
         /// </summary>
-        [JsonProperty("IsActivated")]
+        [Newtonsoft.Json.JsonProperty("IsActivated")]
         public bool? IsActivated{ get; set; }
 
         /// <summary>
         /// 要创建的定期快照策略名。不传则默认为“未命名”。最大长度不能超60个字节。
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyName")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyName")]
         public string AutoSnapshotPolicyName{ get; set; }
 
         /// <summary>
         /// 通过该定期快照策略创建的快照是否永久保留。FALSE表示非永久保留，TRUE表示永久保留，默认为FALSE。
         /// </summary>
-        [JsonProperty("IsPermanent")]
+        [Newtonsoft.Json.JsonProperty("IsPermanent")]
         public bool? IsPermanent{ get; set; }
 
         /// <summary>
         /// 通过该定期快照策略创建的快照保留天数，默认保留7天。如果指定本参数，则IsPermanent入参不可指定为TRUE，否则会产生冲突。
         /// </summary>
-        [JsonProperty("RetentionDays")]
+        [Newtonsoft.Json.JsonProperty("RetentionDays")]
         public ulong? RetentionDays{ get; set; }
 
 

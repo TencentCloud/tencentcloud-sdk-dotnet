@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateImportTaskRequest : AbstractModel
+    public class CreateImportTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据来源，cos
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
         /// <summary>
         /// 输入配置
         /// </summary>
-        [JsonProperty("InputConf")]
+        [Newtonsoft.Json.JsonProperty("InputConf")]
         public KVPair[] InputConf{ get; set; }
 
         /// <summary>
         /// 输出配置
         /// </summary>
-        [JsonProperty("OutputConf")]
+        [Newtonsoft.Json.JsonProperty("OutputConf")]
         public KVPair[] OutputConf{ get; set; }
 
         /// <summary>
         /// 目标数据源的类型，目前支持导入到托管存储，即lakefsStorage
         /// </summary>
-        [JsonProperty("OutputType")]
+        [Newtonsoft.Json.JsonProperty("OutputType")]
         public string OutputType{ get; set; }
 
 

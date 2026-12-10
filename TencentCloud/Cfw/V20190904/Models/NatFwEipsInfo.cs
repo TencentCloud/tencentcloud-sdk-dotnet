@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatFwEipsInfo : AbstractModel
+    public class NatFwEipsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 弹性公网ip
         /// </summary>
-        [JsonProperty("Eip")]
+        [Newtonsoft.Json.JsonProperty("Eip")]
         public string Eip{ get; set; }
 
         /// <summary>
         /// 所属的Nat网关Id
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// Nat网关名称
         /// </summary>
-        [JsonProperty("NatGatewayName")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayName")]
         public string NatGatewayName{ get; set; }
 
 

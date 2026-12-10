@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnterprisePackageConfig : AbstractModel
+    public class EnterprisePackageConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 购买高防包所属地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 防护IP数
         /// </summary>
-        [JsonProperty("ProtectIpCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectIpCount")]
         public ulong? ProtectIpCount{ get; set; }
 
         /// <summary>
         /// 保底防护带宽
         /// </summary>
-        [JsonProperty("BasicProtectBandwidth")]
+        [Newtonsoft.Json.JsonProperty("BasicProtectBandwidth")]
         public ulong? BasicProtectBandwidth{ get; set; }
 
         /// <summary>
         /// 业务带宽规模
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// 弹性带宽 Gbps，可选择的弹性带宽[0,400,500,600,800,1000]
         /// 默认为0
         /// </summary>
-        [JsonProperty("ElasticProtectBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ElasticProtectBandwidth")]
         public ulong? ElasticProtectBandwidth{ get; set; }
 
         /// <summary>
         /// 是否开启弹性业务带宽
         /// 默认为false
         /// </summary>
-        [JsonProperty("ElasticBandwidthFlag")]
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidthFlag")]
         public bool? ElasticBandwidthFlag{ get; set; }
 
 

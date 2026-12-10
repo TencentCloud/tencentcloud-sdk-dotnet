@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceNodesRequest : AbstractModel
+    public class DescribeInstanceNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 集群角色类型，“DATA” 为数据节点、“COMMON” 为 ZooKeeper 节点，默认为 "DATA" 数据节点。
         /// </summary>
-        [JsonProperty("NodeRole")]
+        [Newtonsoft.Json.JsonProperty("NodeRole")]
         public string NodeRole{ get; set; }
 
         /// <summary>
         /// 分页参数，第一页为0，第二页为10
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页参数，分页步长，默认为10
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 展现策略，All时显示所有
         /// </summary>
-        [JsonProperty("DisplayPolicy")]
+        [Newtonsoft.Json.JsonProperty("DisplayPolicy")]
         public string DisplayPolicy{ get; set; }
 
         /// <summary>
         /// 当true的时候返回所有节点，即Limit无限大
         /// </summary>
-        [JsonProperty("ForceAll")]
+        [Newtonsoft.Json.JsonProperty("ForceAll")]
         public bool? ForceAll{ get; set; }
 
 

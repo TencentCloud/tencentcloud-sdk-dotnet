@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotvideo.V20201215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCategoryRequest : AbstractModel
+    public class DescribeCategoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Category ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

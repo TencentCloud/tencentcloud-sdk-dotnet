@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompanyStateInfo : AbstractModel
+    public class CompanyStateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 申请单ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 公司名称
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 审核时间
         /// </summary>
-        [JsonProperty("CheckTime")]
+        [Newtonsoft.Json.JsonProperty("CheckTime")]
         public long? CheckTime{ get; set; }
 
         /// <summary>
         /// 审核备注
         /// </summary>
-        [JsonProperty("CheckMsg")]
+        [Newtonsoft.Json.JsonProperty("CheckMsg")]
         public string CheckMsg{ get; set; }
 
         /// <summary>
         /// 审核状态，1-待审核，2-审核通过，3-驳回
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// 公司统一社会信用代码
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public long? ModifyTime{ get; set; }
 
         /// <summary>
         /// 合同编号
         /// </summary>
-        [JsonProperty("ContractNo")]
+        [Newtonsoft.Json.JsonProperty("ContractNo")]
         public string ContractNo{ get; set; }
 
 

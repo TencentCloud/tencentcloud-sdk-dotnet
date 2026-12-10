@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReferDetail : AbstractModel
+    public class ReferDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引用ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReferBizId")]
+        [Newtonsoft.Json.JsonProperty("ReferBizId")]
         public string ReferBizId{ get; set; }
 
         /// <summary>
         /// 文档类型 (1 QA, 2 文档段)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DocType")]
+        [Newtonsoft.Json.JsonProperty("DocType")]
         public ulong? DocType{ get; set; }
 
         /// <summary>
         /// 文档名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DocName")]
+        [Newtonsoft.Json.JsonProperty("DocName")]
         public string DocName{ get; set; }
 
         /// <summary>
         /// 分片内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageContent")]
+        [Newtonsoft.Json.JsonProperty("PageContent")]
         public string PageContent{ get; set; }
 
         /// <summary>
         /// 问题
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// 答案
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
         /// <summary>
         /// 置信度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// 标记
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mark")]
+        [Newtonsoft.Json.JsonProperty("Mark")]
         public ulong? Mark{ get; set; }
 
         /// <summary>
         /// 分片高亮内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Highlights")]
+        [Newtonsoft.Json.JsonProperty("Highlights")]
         public Highlight[] Highlights{ get; set; }
 
         /// <summary>
         /// 原始内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrgData")]
+        [Newtonsoft.Json.JsonProperty("OrgData")]
         public string OrgData{ get; set; }
 
         /// <summary>
         /// 页码信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageInfos")]
+        [Newtonsoft.Json.JsonProperty("PageInfos")]
         public ulong?[] PageInfos{ get; set; }
 
         /// <summary>
         /// sheet信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SheetInfos")]
+        [Newtonsoft.Json.JsonProperty("SheetInfos")]
         public string[] SheetInfos{ get; set; }
 
         /// <summary>
         /// 文档ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
         /// <summary>
         /// 知识库ID
         /// </summary>
-        [JsonProperty("KnowledgeBizId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBizId")]
         public string KnowledgeBizId{ get; set; }
 
 

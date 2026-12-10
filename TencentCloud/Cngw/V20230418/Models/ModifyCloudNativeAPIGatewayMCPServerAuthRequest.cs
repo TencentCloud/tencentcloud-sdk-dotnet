@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudNativeAPIGatewayMCPServerAuthRequest : AbstractModel
+    public class ModifyCloudNativeAPIGatewayMCPServerAuthRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>MCP服务ID</p>
         /// </summary>
-        [JsonProperty("ServerId")]
+        [Newtonsoft.Json.JsonProperty("ServerId")]
         public string ServerId{ get; set; }
 
         /// <summary>
         /// <p>认证类型</p><p>枚举值：</p><ul><li>None： 无认证</li><li>ApiKey： API Key认证</li></ul>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// <p>JWT认证配置</p>
         /// </summary>
-        [JsonProperty("JWTAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("JWTAuthConfig")]
         public AIGWJWTAuthPluginConfig JWTAuthConfig{ get; set; }
 
         /// <summary>
         /// <p>OAuth认证配置</p>
         /// </summary>
-        [JsonProperty("OAuthAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("OAuthAuthConfig")]
         public AIGWOAuthAuthPluginConfig OAuthAuthConfig{ get; set; }
 
         /// <summary>
         /// <p>OIDC认证配置</p>
         /// </summary>
-        [JsonProperty("OIDCAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("OIDCAuthConfig")]
         public AIGWOIDCAuthPluginConfig OIDCAuthConfig{ get; set; }
 
 

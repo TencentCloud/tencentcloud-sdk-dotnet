@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCrossAccountLogsRequest : AbstractModel
+    public class DescribeCrossAccountLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 跨账号 CLS 拉取公共配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public UserLogConfig Config{ get; set; }
 
         /// <summary>
         /// 要检索分析的日志的起始时间，Unix 时间戳（毫秒）
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public long? From{ get; set; }
 
         /// <summary>
         /// 要检索分析的日志的结束时间，Unix 时间戳（毫秒）
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public long? To{ get; set; }
 
         /// <summary>
         /// 检索分析语句，最大长度 12KB
         /// </summary>
-        [JsonProperty("QueryString")]
+        [Newtonsoft.Json.JsonProperty("QueryString")]
         public string QueryString{ get; set; }
 
         /// <summary>
         /// 检索语法规则，0:Lucene，1:CQL（默认 1）
         /// </summary>
-        [JsonProperty("QuerySyntax")]
+        [Newtonsoft.Json.JsonProperty("QuerySyntax")]
         public ulong? QuerySyntax{ get; set; }
 
         /// <summary>
         /// 单个日志主题 ID（与 Topics 二选一）
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 多日志主题列表（与 TopicId 二选一），最大 50 个
         /// </summary>
-        [JsonProperty("Topics")]
+        [Newtonsoft.Json.JsonProperty("Topics")]
         public ClsMultiTopicSearchInformation[] Topics{ get; set; }
 
         /// <summary>
         /// 原始日志按时间排序返回，asc/desc，默认 desc
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// 单次查询返回的原始日志条数，默认 100，最大 1000
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 查询原始日志的偏移量，默认 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 透传上次接口返回的 Context 值
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// 统计分析采样率，默认 1（不采样）
         /// </summary>
-        [JsonProperty("SamplingRate")]
+        [Newtonsoft.Json.JsonProperty("SamplingRate")]
         public float? SamplingRate{ get; set; }
 
         /// <summary>
         /// true 使用新的检索结果返回方式（AnalysisRecords/Columns）
         /// </summary>
-        [JsonProperty("UseNewAnalysis")]
+        [Newtonsoft.Json.JsonProperty("UseNewAnalysis")]
         public bool? UseNewAnalysis{ get; set; }
 
         /// <summary>
         /// 是否高亮符合检索条件的关键词
         /// </summary>
-        [JsonProperty("HighLight")]
+        [Newtonsoft.Json.JsonProperty("HighLight")]
         public bool? HighLight{ get; set; }
 
 

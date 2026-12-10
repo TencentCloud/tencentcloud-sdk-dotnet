@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTaskFromActionRequest : AbstractModel
+    public class CreateTaskFromActionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动作ID，可从动作列表接口DescribeActionLibraryList获取
         /// </summary>
-        [JsonProperty("TaskActionId")]
+        [Newtonsoft.Json.JsonProperty("TaskActionId")]
         public ulong? TaskActionId{ get; set; }
 
         /// <summary>
         /// 参与演练的实例ID
         /// </summary>
-        [JsonProperty("TaskInstances")]
+        [Newtonsoft.Json.JsonProperty("TaskInstances")]
         public string[] TaskInstances{ get; set; }
 
         /// <summary>
         /// 演练名称，不填则默认取动作名称
         /// </summary>
-        [JsonProperty("TaskTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskTitle")]
         public string TaskTitle{ get; set; }
 
         /// <summary>
         /// 演练描述，不填则默认取动作描述
         /// </summary>
-        [JsonProperty("TaskDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskDescription")]
         public string TaskDescription{ get; set; }
 
         /// <summary>
         /// 动作通用参数，需要json序列化传入，可以从动作详情接口DescribeActionFieldConfigList获取，不填默认使用动作默认参数
         /// </summary>
-        [JsonProperty("TaskActionGeneralConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskActionGeneralConfiguration")]
         public string TaskActionGeneralConfiguration{ get; set; }
 
         /// <summary>
         /// 动作自定义参数，需要json序列化传入，可以从动作详情接口DescribeActionFieldConfigList获取，不填默认使用动作默认参数，注意：必填参数，是没有默认值的 ，务必保证传入有效值
         /// </summary>
-        [JsonProperty("TaskActionCustomConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskActionCustomConfiguration")]
         public string TaskActionCustomConfiguration{ get; set; }
 
         /// <summary>
         /// 演练自动暂停时间，单位分钟, 不填则默认为60
         /// </summary>
-        [JsonProperty("TaskPauseDuration")]
+        [Newtonsoft.Json.JsonProperty("TaskPauseDuration")]
         public ulong? TaskPauseDuration{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// </summary>
-        [JsonProperty("TaskTags")]
+        [Newtonsoft.Json.JsonProperty("TaskTags")]
         public TagWithCreate[] TaskTags{ get; set; }
 
 

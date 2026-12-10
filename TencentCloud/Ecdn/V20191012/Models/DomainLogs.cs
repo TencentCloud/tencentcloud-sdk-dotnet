@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainLogs : AbstractModel
+    public class DomainLogs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志起始时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 日志结束时间。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 日志下载路径。
         /// </summary>
-        [JsonProperty("LogPath")]
+        [Newtonsoft.Json.JsonProperty("LogPath")]
         public string LogPath{ get; set; }
 
 

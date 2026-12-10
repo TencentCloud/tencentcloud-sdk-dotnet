@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkInfo : AbstractModel
+    public class NetworkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 当前子网可用ip数
         /// </summary>
-        [JsonProperty("SubnetIpNum")]
+        [Newtonsoft.Json.JsonProperty("SubnetIpNum")]
         public long? SubnetIpNum{ get; set; }
 
 

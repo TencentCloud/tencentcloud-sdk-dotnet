@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulScanImageInfo : AbstractModel
+    public class VulScanImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像ID
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// 镜像名称
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 镜像大小
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public float? Size{ get; set; }
 
         /// <summary>
         /// 任务状态:SCANNING:扫描中 FAILED:失败 FINISHED:完成 CANCELED:取消
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public string ScanStatus{ get; set; }
 
         /// <summary>
         /// 扫描时长
         /// </summary>
-        [JsonProperty("ScanDuration")]
+        [Newtonsoft.Json.JsonProperty("ScanDuration")]
         public float? ScanDuration{ get; set; }
 
         /// <summary>
         /// 高危漏洞数
         /// </summary>
-        [JsonProperty("HighLevelVulCount")]
+        [Newtonsoft.Json.JsonProperty("HighLevelVulCount")]
         public long? HighLevelVulCount{ get; set; }
 
         /// <summary>
         /// 中危漏洞数
         /// </summary>
-        [JsonProperty("MediumLevelVulCount")]
+        [Newtonsoft.Json.JsonProperty("MediumLevelVulCount")]
         public long? MediumLevelVulCount{ get; set; }
 
         /// <summary>
         /// 低危漏洞数
         /// </summary>
-        [JsonProperty("LowLevelVulCount")]
+        [Newtonsoft.Json.JsonProperty("LowLevelVulCount")]
         public long? LowLevelVulCount{ get; set; }
 
         /// <summary>
         /// 严重漏洞数
         /// </summary>
-        [JsonProperty("CriticalLevelVulCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalLevelVulCount")]
         public long? CriticalLevelVulCount{ get; set; }
 
         /// <summary>
         /// 本地镜像漏洞扫描任务ID
         /// </summary>
-        [JsonProperty("TaskID")]
+        [Newtonsoft.Json.JsonProperty("TaskID")]
         public long? TaskID{ get; set; }
 
         /// <summary>
         /// 漏洞扫描的开始时间
         /// </summary>
-        [JsonProperty("ScanStartTime")]
+        [Newtonsoft.Json.JsonProperty("ScanStartTime")]
         public string ScanStartTime{ get; set; }
 
         /// <summary>
         /// 漏洞扫描的结束时间
         /// </summary>
-        [JsonProperty("ScanEndTime")]
+        [Newtonsoft.Json.JsonProperty("ScanEndTime")]
         public string ScanEndTime{ get; set; }
 
         /// <summary>
         /// 失败原因:TIMEOUT:超时 TOO_MANY:任务过多 OFFLINE:离线
         /// </summary>
-        [JsonProperty("ErrorStatus")]
+        [Newtonsoft.Json.JsonProperty("ErrorStatus")]
         public string ErrorStatus{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Attribute : AbstractModel
+    public class Attribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 实例的自定义数据。
+        /// <p>实例的自定义数据。</p>
         /// </summary>
-        [JsonProperty("UserData")]
+        [Newtonsoft.Json.JsonProperty("UserData")]
         public string UserData{ get; set; }
 
 

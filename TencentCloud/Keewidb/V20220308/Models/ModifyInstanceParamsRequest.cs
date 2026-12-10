@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceParamsRequest : AbstractModel
+    public class ModifyInstanceParamsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，如：kee-6ubh****。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例修改的参数列表。
         /// </summary>
-        [JsonProperty("InstanceParams")]
+        [Newtonsoft.Json.JsonProperty("InstanceParams")]
         public InstanceParam[] InstanceParams{ get; set; }
 
 

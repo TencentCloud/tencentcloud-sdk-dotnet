@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RevokeBindUserDeviceRequest : AbstractModel
+    public class RevokeBindUserDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 AppKey，用于解析 IotAppID 并完成签名校验</p>
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// <p>产品 ID</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>设备名</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>用户 OpenID（仅只读定位，不会创建）</p>
         /// </summary>
-        [JsonProperty("OpenID")]
+        [Newtonsoft.Json.JsonProperty("OpenID")]
         public string OpenID{ get; set; }
 
         /// <summary>
         /// <p>家庭名，默认 default</p>
         /// </summary>
-        [JsonProperty("FamilyName")]
+        [Newtonsoft.Json.JsonProperty("FamilyName")]
         public string FamilyName{ get; set; }
 
 

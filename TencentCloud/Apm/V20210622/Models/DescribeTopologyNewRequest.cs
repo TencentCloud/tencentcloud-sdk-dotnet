@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTopologyNewRequest : AbstractModel
+    public class DescribeTopologyNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>业务系统 ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>查询开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>查询结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>应用名</p>
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>上游层级</p>
         /// </summary>
-        [JsonProperty("UpLevel")]
+        [Newtonsoft.Json.JsonProperty("UpLevel")]
         public long? UpLevel{ get; set; }
 
         /// <summary>
         /// <p>应用实例信息</p>
         /// </summary>
-        [JsonProperty("ServiceInstance")]
+        [Newtonsoft.Json.JsonProperty("ServiceInstance")]
         public string ServiceInstance{ get; set; }
 
         /// <summary>
         /// <p>下游层级</p>
         /// </summary>
-        [JsonProperty("DownLevel")]
+        [Newtonsoft.Json.JsonProperty("DownLevel")]
         public long? DownLevel{ get; set; }
 
         /// <summary>
         /// <p>视角</p>
         /// </summary>
-        [JsonProperty("View")]
+        [Newtonsoft.Json.JsonProperty("View")]
         public string View{ get; set; }
 
         /// <summary>
         /// <p>过滤器</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>表示Topic（MQ拓扑图用）</p>
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// <p>视图筛选列表</p>
         /// </summary>
-        [JsonProperty("Selectors")]
+        [Newtonsoft.Json.JsonProperty("Selectors")]
         public Selectors Selectors{ get; set; }
 
         /// <summary>
         /// <p>视图ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>TraceID</p>
         /// </summary>
-        [JsonProperty("TraceID")]
+        [Newtonsoft.Json.JsonProperty("TraceID")]
         public string TraceID{ get; set; }
 
         /// <summary>
         /// <p>查询top5慢响应节点</p>
         /// </summary>
-        [JsonProperty("IsSlowTopFive")]
+        [Newtonsoft.Json.JsonProperty("IsSlowTopFive")]
         public bool? IsSlowTopFive{ get; set; }
 
         /// <summary>
         /// <p>是否获取资源层信息</p>
         /// </summary>
-        [JsonProperty("GetResource")]
+        [Newtonsoft.Json.JsonProperty("GetResource")]
         public bool? GetResource{ get; set; }
 
         /// <summary>
         /// <p>根据应用标签过滤</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>不显示的节点类型</p>
         /// </summary>
-        [JsonProperty("Hidden")]
+        [Newtonsoft.Json.JsonProperty("Hidden")]
         public Selectors Hidden{ get; set; }
 
         /// <summary>
         /// <p>是否开启云资源关联</p>
         /// </summary>
-        [JsonProperty("EnableResourceLink")]
+        [Newtonsoft.Json.JsonProperty("EnableResourceLink")]
         public bool? EnableResourceLink{ get; set; }
 
 

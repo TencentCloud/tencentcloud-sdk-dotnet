@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Agent : AbstractModel
+    public class Agent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,31 +27,31 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 
         /// ![image](https://qcloudimg.tencent-cloud.cn/raw/fac77e0d3f28aaec56669f67e65c8db8.png)
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 第三方应用平台自定义，对应第三方平台子客企业的唯一标识。一个第三方平台子客企业主体与子客企业ProxyOrganizationOpenId是一一对应的，不可更改，不可重复使用。（例如，可以使用企业名称的hash值，或者社会统一信用代码的hash值，或者随机hash值，需要第三方应用平台保存），最大64位字符串
         /// </summary>
-        [JsonProperty("ProxyOrganizationOpenId")]
+        [Newtonsoft.Json.JsonProperty("ProxyOrganizationOpenId")]
         public string ProxyOrganizationOpenId{ get; set; }
 
         /// <summary>
         /// 第三方平台子客企业中的员工/经办人，通过第三方应用平台进入电子签完成实名、且被赋予相关权限后，可以参与到企业资源的管理或签署流程中。
         /// </summary>
-        [JsonProperty("ProxyOperator")]
+        [Newtonsoft.Json.JsonProperty("ProxyOperator")]
         public UserInfo ProxyOperator{ get; set; }
 
         /// <summary>
         /// **不用填写**，在第三方平台子客企业开通电子签后，会生成唯一的子客应用Id（ProxyAppId）用于代理调用时的鉴权，在子客开通的回调中获取。
         /// </summary>
-        [JsonProperty("ProxyAppId")]
+        [Newtonsoft.Json.JsonProperty("ProxyAppId")]
         public string ProxyAppId{ get; set; }
 
         /// <summary>
         /// 内部参数，暂未开放使用
         /// </summary>
-        [JsonProperty("ProxyOrganizationId")]
+        [Newtonsoft.Json.JsonProperty("ProxyOrganizationId")]
         [System.Obsolete]
         public string ProxyOrganizationId{ get; set; }
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduleDataKeyDeletionRequest : AbstractModel
+    public class ScheduleDataKeyDeletionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据密钥的唯一标志符
         /// </summary>
-        [JsonProperty("DataKeyId")]
+        [Newtonsoft.Json.JsonProperty("DataKeyId")]
         public string DataKeyId{ get; set; }
 
         /// <summary>
         /// 计划删除时间区间[7,30]
         /// </summary>
-        [JsonProperty("PendingWindowInDays")]
+        [Newtonsoft.Json.JsonProperty("PendingWindowInDays")]
         public ulong? PendingWindowInDays{ get; set; }
 
         /// <summary>
         /// 可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
         /// </summary>
-        [JsonProperty("MemberAccount")]
+        [Newtonsoft.Json.JsonProperty("MemberAccount")]
         public MemberAccount MemberAccount{ get; set; }
 
 

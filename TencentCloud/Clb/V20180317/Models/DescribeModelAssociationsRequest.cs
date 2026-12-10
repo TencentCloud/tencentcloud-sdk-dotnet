@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelAssociationsRequest : AbstractModel
+    public class DescribeModelAssociationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由实例ID</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>翻页限制</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>翻页偏移量</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li></ul>
         /// </summary>
-        [JsonProperty("Capability")]
+        [Newtonsoft.Json.JsonProperty("Capability")]
         public string Capability{ get; set; }
 
         /// <summary>
         /// <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>rerank： 重排序</li><li>video： 视频</li></ul>
         /// </summary>
-        [JsonProperty("Capabilities")]
+        [Newtonsoft.Json.JsonProperty("Capabilities")]
         public string[] Capabilities{ get; set; }
 
 

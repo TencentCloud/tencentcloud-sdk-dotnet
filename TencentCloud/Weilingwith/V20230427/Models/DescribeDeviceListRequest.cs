@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceListRequest : AbstractModel
+    public class DescribeDeviceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 分页查询，第几页，必传，大于0
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页条数，必传大于0
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 应用token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
         /// <summary>
         /// 设备类型，非必填
         /// </summary>
-        [JsonProperty("DeviceTypeSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceTypeSet")]
         public string[] DeviceTypeSet{ get; set; }
 
         /// <summary>
         /// 产品 pid，非必填
         /// </summary>
-        [JsonProperty("ProductIdSet")]
+        [Newtonsoft.Json.JsonProperty("ProductIdSet")]
         public long?[] ProductIdSet{ get; set; }
 
         /// <summary>
         /// 设备标签，非必填
         /// </summary>
-        [JsonProperty("TagIdSet")]
+        [Newtonsoft.Json.JsonProperty("TagIdSet")]
         public long?[] TagIdSet{ get; set; }
 
         /// <summary>
         /// 空间层级
         /// </summary>
-        [JsonProperty("SpaceCodeSet")]
+        [Newtonsoft.Json.JsonProperty("SpaceCodeSet")]
         public string[] SpaceCodeSet{ get; set; }
 
         /// <summary>
         /// 设备标签名，非必填
         /// </summary>
-        [JsonProperty("DeviceTagSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceTagSet")]
         public string[] DeviceTagSet{ get; set; }
 
         /// <summary>
         /// 设备wid,非必填
         /// </summary>
-        [JsonProperty("WIDSet")]
+        [Newtonsoft.Json.JsonProperty("WIDSet")]
         public string[] WIDSet{ get; set; }
 
         /// <summary>
         /// 自定义字段
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public CustomField Field{ get; set; }
 
         /// <summary>
         /// 分组id列表，非必填
         /// </summary>
-        [JsonProperty("GroupIdSet")]
+        [Newtonsoft.Json.JsonProperty("GroupIdSet")]
         public long?[] GroupIdSet{ get; set; }
 
         /// <summary>
         /// 是否激活，默认全部，"1"激活，"0"未激活
         /// </summary>
-        [JsonProperty("IsActive")]
+        [Newtonsoft.Json.JsonProperty("IsActive")]
         public string IsActive{ get; set; }
 
         /// <summary>
         /// 是否为摄像头，默认全部，"true"摄像头，"false"非摄像头
         /// </summary>
-        [JsonProperty("IsCamera")]
+        [Newtonsoft.Json.JsonProperty("IsCamera")]
         public string IsCamera{ get; set; }
 
 

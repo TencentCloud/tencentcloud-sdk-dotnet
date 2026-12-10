@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePublishSubscribeRequest : AbstractModel
+    public class DescribePublishSubscribeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，形如mssql-j8kv137v
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 订阅/发布实例ID，与InstanceId是发布实例还是订阅实例有关；当InstanceId为发布实例时，本字段按照订阅实例ID做筛选；当InstanceId为订阅实例时，本字段按照发布实例ID做筛选；
         /// </summary>
-        [JsonProperty("PubOrSubInstanceId")]
+        [Newtonsoft.Json.JsonProperty("PubOrSubInstanceId")]
         public string PubOrSubInstanceId{ get; set; }
 
         /// <summary>
         /// 订阅/发布实例内网IP，与InstanceId是发布实例还是订阅实例有关；当InstanceId为发布实例时，本字段按照订阅实例内网IP做筛选；当InstanceId为订阅实例时，本字段按照发布实例内网IP做筛选；
         /// </summary>
-        [JsonProperty("PubOrSubInstanceIp")]
+        [Newtonsoft.Json.JsonProperty("PubOrSubInstanceIp")]
         public string PubOrSubInstanceIp{ get; set; }
 
         /// <summary>
         /// 订阅发布ID，用于筛选
         /// </summary>
-        [JsonProperty("PublishSubscribeId")]
+        [Newtonsoft.Json.JsonProperty("PublishSubscribeId")]
         public ulong? PublishSubscribeId{ get; set; }
 
         /// <summary>
         /// 订阅发布名字，用于筛选
         /// </summary>
-        [JsonProperty("PublishSubscribeName")]
+        [Newtonsoft.Json.JsonProperty("PublishSubscribeName")]
         public string PublishSubscribeName{ get; set; }
 
         /// <summary>
         /// 发布库名字，用于筛选
         /// </summary>
-        [JsonProperty("PublishDBName")]
+        [Newtonsoft.Json.JsonProperty("PublishDBName")]
         public string PublishDBName{ get; set; }
 
         /// <summary>
         /// 订阅库名字，用于筛选
         /// </summary>
-        [JsonProperty("SubscribeDBName")]
+        [Newtonsoft.Json.JsonProperty("SubscribeDBName")]
         public string SubscribeDBName{ get; set; }
 
         /// <summary>
         /// 分页，页数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页，页大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

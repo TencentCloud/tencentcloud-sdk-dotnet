@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PresetTagInfo : AbstractModel
+    public class PresetTagInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签 Id 。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 标签名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 父级预设 Id。
         /// </summary>
-        [JsonProperty("ParentTagId")]
+        [Newtonsoft.Json.JsonProperty("ParentTagId")]
         public string ParentTagId{ get; set; }
 
 

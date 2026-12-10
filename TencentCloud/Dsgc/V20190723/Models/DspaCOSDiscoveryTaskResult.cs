@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaCOSDiscoveryTaskResult : AbstractModel
+    public class DspaCOSDiscoveryTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 扫描bucket结果ID
         /// </summary>
-        [JsonProperty("BucketResultId")]
+        [Newtonsoft.Json.JsonProperty("BucketResultId")]
         public long? BucketResultId{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 扫描任务最新一次扫描结果ID
         /// </summary>
-        [JsonProperty("ResultId")]
+        [Newtonsoft.Json.JsonProperty("ResultId")]
         public long? ResultId{ get; set; }
 
         /// <summary>
         /// 数据源ID
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// 桶名称
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// 总文件数
         /// </summary>
-        [JsonProperty("TotalFiles")]
+        [Newtonsoft.Json.JsonProperty("TotalFiles")]
         public long? TotalFiles{ get; set; }
 
         /// <summary>
         /// 被识别出的敏感数据数
         /// </summary>
-        [JsonProperty("SensitiveDataNums")]
+        [Newtonsoft.Json.JsonProperty("SensitiveDataNums")]
         public long? SensitiveDataNums{ get; set; }
 
         /// <summary>
         /// Bucket扫描的结束时间，格式如：2006-01-02 15:04:05
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// </summary>
-        [JsonProperty("DataSourceName")]
+        [Newtonsoft.Json.JsonProperty("DataSourceName")]
         public string DataSourceName{ get; set; }
 
         /// <summary>
         /// Bucket扫描状态，0待扫描 1扫描中 2扫描终止 3扫描成功 4扫描失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Bucket扫描结果错误信息
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
         /// <summary>
         /// 资源所在地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// 是否超额
         /// </summary>
-        [JsonProperty("OverSize")]
+        [Newtonsoft.Json.JsonProperty("OverSize")]
         public string OverSize{ get; set; }
 
         /// <summary>
         /// 任务实例id
         /// </summary>
-        [JsonProperty("TaskInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceId")]
         public string TaskInstanceId{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSecurityPolicyRequest : AbstractModel
+    public class DeleteSecurityPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全策略 ID 列表，ID 格式为 tls- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("SecurityPolicyIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyIds")]
         public string[] SecurityPolicyIds{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**：仅执行预检请求，不实际删除资源。预检请求将验证参数格式、权限及安全策略是否被引用等，帮助您在正式操作前发现潜在问题。
         /// - **false**（默认）：执行正常请求，通过预检后将直接删除安全策略。
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

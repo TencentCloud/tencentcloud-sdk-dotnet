@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGroupsRequest : AbstractModel
+    public class DescribeGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组ID列表
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
 

@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlockIgnoreRule : AbstractModel
+    public class BlockIgnoreRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则类型，取值：1 封禁，2外部IP，3域名，4情报，5assets，6自定义策略，7入侵防御规则id （2-7属于白名单类型）
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// 规则ip或白名单内容
         /// </summary>
-        [JsonProperty("Ioc")]
+        [Newtonsoft.Json.JsonProperty("Ioc")]
         public string Ioc{ get; set; }
 
         /// <summary>
         /// 资产实例名称、自定义策略名称等
         /// </summary>
-        [JsonProperty("IocName")]
+        [Newtonsoft.Json.JsonProperty("IocName")]
         public string IocName{ get; set; }
 
         /// <summary>
         /// 白名单信息
         /// </summary>
-        [JsonProperty("IocInfo")]
+        [Newtonsoft.Json.JsonProperty("IocInfo")]
         public string IocInfo{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// IP
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// 危险等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 来源事件名称
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// 方向：1入站，0出站
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public long? Direction{ get; set; }
 
         /// <summary>
         /// 所有方向聚合成字符串
         /// </summary>
-        [JsonProperty("DirectionList")]
+        [Newtonsoft.Json.JsonProperty("DirectionList")]
         public string DirectionList{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 地理位置
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 规则类型：1封禁，2放通
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public long? Action{ get; set; }
 
         /// <summary>
         /// 规则生效开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 规则生效结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 忽略原因
         /// </summary>
-        [JsonProperty("IgnoreReason")]
+        [Newtonsoft.Json.JsonProperty("IgnoreReason")]
         public string IgnoreReason{ get; set; }
 
         /// <summary>
         /// 安全事件来源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 规则id
         /// </summary>
-        [JsonProperty("UniqueId")]
+        [Newtonsoft.Json.JsonProperty("UniqueId")]
         public string UniqueId{ get; set; }
 
         /// <summary>
         /// 规则命中次数
         /// </summary>
-        [JsonProperty("MatchTimes")]
+        [Newtonsoft.Json.JsonProperty("MatchTimes")]
         public long? MatchTimes{ get; set; }
 
         /// <summary>
         /// 国家
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 上次命中时间
         /// </summary>
-        [JsonProperty("LastHitTime")]
+        [Newtonsoft.Json.JsonProperty("LastHitTime")]
         public string LastHitTime{ get; set; }
 
         /// <summary>
         /// 自定义规则细节
         /// </summary>
-        [JsonProperty("CustomRule")]
+        [Newtonsoft.Json.JsonProperty("CustomRule")]
         public CustomWhiteRule CustomRule{ get; set; }
 
         /// <summary>
         /// 1 border 2 nat 4 vpc 8 border-serial
         /// </summary>
-        [JsonProperty("FwType")]
+        [Newtonsoft.Json.JsonProperty("FwType")]
         public long? FwType{ get; set; }
 
 

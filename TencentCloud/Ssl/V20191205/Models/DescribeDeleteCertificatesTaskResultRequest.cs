@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeleteCertificatesTaskResultRequest : AbstractModel
+    public class DescribeDeleteCertificatesTaskResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DeleteCertificates接口返回的任务ID， 最大支持100个
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
 

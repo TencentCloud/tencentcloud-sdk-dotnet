@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NDRAssetServiceInfo : AbstractModel
+    public class NDRAssetServiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产ID
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 服务IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 服务端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// "0": IPv4
         /// "1": IPv6
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
         /// <summary>
@@ -92,31 +90,31 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// "1": EIP
         /// "-1": 内网IP
         /// </summary>
-        [JsonProperty("IpType")]
+        [Newtonsoft.Json.JsonProperty("IpType")]
         public string IpType{ get; set; }
 
         /// <summary>
         /// 服务名称
         /// </summary>
-        [JsonProperty("AssetService")]
+        [Newtonsoft.Json.JsonProperty("AssetService")]
         public string AssetService{ get; set; }
 
         /// <summary>
         /// 服务版本
         /// </summary>
-        [JsonProperty("AssetVersion")]
+        [Newtonsoft.Json.JsonProperty("AssetVersion")]
         public string AssetVersion{ get; set; }
 
         /// <summary>
         /// 服务类型
         /// </summary>
-        [JsonProperty("AssetCategory")]
+        [Newtonsoft.Json.JsonProperty("AssetCategory")]
         public string AssetCategory{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -124,25 +122,25 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// "0": 流量识别
         /// "1": 云资产实例
         /// </summary>
-        [JsonProperty("IdentificationSource")]
+        [Newtonsoft.Json.JsonProperty("IdentificationSource")]
         public string IdentificationSource{ get; set; }
 
         /// <summary>
         /// 首次识别时间
         /// </summary>
-        [JsonProperty("FirstIdentificationTime")]
+        [Newtonsoft.Json.JsonProperty("FirstIdentificationTime")]
         public string FirstIdentificationTime{ get; set; }
 
         /// <summary>
         /// 最近识别时间
         /// </summary>
-        [JsonProperty("LatestIdentificationTime")]
+        [Newtonsoft.Json.JsonProperty("LatestIdentificationTime")]
         public string LatestIdentificationTime{ get; set; }
 
         /// <summary>
         /// 服务地址
         /// </summary>
-        [JsonProperty("ServerAddr")]
+        [Newtonsoft.Json.JsonProperty("ServerAddr")]
         public string ServerAddr{ get; set; }
 
 

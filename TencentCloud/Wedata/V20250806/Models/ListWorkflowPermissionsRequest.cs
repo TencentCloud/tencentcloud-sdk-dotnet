@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListWorkflowPermissionsRequest : AbstractModel
+    public class ListWorkflowPermissionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 授权实体ID
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// 授权实体类型,folder/workflow
         /// </summary>
-        [JsonProperty("EntityType")]
+        [Newtonsoft.Json.JsonProperty("EntityType")]
         public string EntityType{ get; set; }
 
         /// <summary>
         /// 请求的数据页数。默认值为1，取值大于等于1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页显示的数据条数。默认值为10 ，最小值为10，最大值为200。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

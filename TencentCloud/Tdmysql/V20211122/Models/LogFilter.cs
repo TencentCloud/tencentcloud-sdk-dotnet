@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogFilter : AbstractModel
+    public class LogFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Tdmysql.V20211122.Models
         /// affectRows - 影响行数
         /// sentRows - 返回行数
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -59,13 +57,13 @@ namespace TencentCloud.Tdmysql.V20211122.Models
         /// 
         /// RG – 范围；
         /// </summary>
-        [JsonProperty("Compare")]
+        [Newtonsoft.Json.JsonProperty("Compare")]
         public string Compare{ get; set; }
 
         /// <summary>
         /// 过滤条件匹配值。当Compare=RG时，例：["1-100","200-300"]
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }
 
 

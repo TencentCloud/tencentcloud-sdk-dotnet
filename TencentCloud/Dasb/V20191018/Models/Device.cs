@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Device : AbstractModel
+    public class Device : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 实例ID，对应CVM、CDB等实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 资产名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 公网IP
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 内网IP
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 地域编码
         /// </summary>
-        [JsonProperty("ApCode")]
+        [Newtonsoft.Json.JsonProperty("ApCode")]
         public string ApCode{ get; set; }
 
         /// <summary>
         /// 操作系统名称
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// 资产类型 1 - Linux, 2 - Windows, 3 - MySQL, 4 - SQLServer
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public ulong? Kind{ get; set; }
 
         /// <summary>
         /// 管理端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 所属资产组列表
         /// </summary>
-        [JsonProperty("GroupSet")]
+        [Newtonsoft.Json.JsonProperty("GroupSet")]
         public Group[] GroupSet{ get; set; }
 
         /// <summary>
         /// 资产绑定的账号数
         /// </summary>
-        [JsonProperty("AccountCount")]
+        [Newtonsoft.Json.JsonProperty("AccountCount")]
         public ulong? AccountCount{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 堡垒机服务信息，注意没有绑定服务时为null
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public Resource Resource{ get; set; }
 
         /// <summary>
         /// 资产所属部门
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public Department Department{ get; set; }
 
         /// <summary>
         /// 数据库资产的多节点
         /// </summary>
-        [JsonProperty("IpPortSet")]
+        [Newtonsoft.Json.JsonProperty("IpPortSet")]
         public string[] IpPortSet{ get; set; }
 
         /// <summary>
         /// 网络域Id
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// 网络域名称
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 是否启用SSL，仅支持Redis资产。0：禁用 1：启用
         /// </summary>
-        [JsonProperty("EnableSSL")]
+        [Newtonsoft.Json.JsonProperty("EnableSSL")]
         public long? EnableSSL{ get; set; }
 
         /// <summary>
         /// 已上传的SSL证书名称
         /// </summary>
-        [JsonProperty("SSLCertName")]
+        [Newtonsoft.Json.JsonProperty("SSLCertName")]
         public string SSLCertName{ get; set; }
 
 

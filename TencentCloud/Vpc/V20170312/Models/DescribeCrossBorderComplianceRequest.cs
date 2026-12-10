@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCrossBorderComplianceRequest : AbstractModel
+    public class DescribeCrossBorderComplianceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// （精确匹配）服务商，可选值：`UNICOM`。
         /// </summary>
-        [JsonProperty("ServiceProvider")]
+        [Newtonsoft.Json.JsonProperty("ServiceProvider")]
         public string ServiceProvider{ get; set; }
 
         /// <summary>
         /// （精确匹配）合规化审批单`ID`。
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public ulong? ComplianceId{ get; set; }
 
         /// <summary>
         /// （模糊查询）公司名称。
         /// </summary>
-        [JsonProperty("Company")]
+        [Newtonsoft.Json.JsonProperty("Company")]
         public string Company{ get; set; }
 
         /// <summary>
         /// （精确匹配）统一社会信用代码。
         /// </summary>
-        [JsonProperty("UniformSocialCreditCode")]
+        [Newtonsoft.Json.JsonProperty("UniformSocialCreditCode")]
         public string UniformSocialCreditCode{ get; set; }
 
         /// <summary>
         /// （模糊查询）法定代表人。
         /// </summary>
-        [JsonProperty("LegalPerson")]
+        [Newtonsoft.Json.JsonProperty("LegalPerson")]
         public string LegalPerson{ get; set; }
 
         /// <summary>
         /// （精确查询）法人身份证号。
         /// </summary>
-        [JsonProperty("LegalPersonId")]
+        [Newtonsoft.Json.JsonProperty("LegalPersonId")]
         public string LegalPersonId{ get; set; }
 
         /// <summary>
         /// （模糊查询）发证机关。
         /// </summary>
-        [JsonProperty("IssuingAuthority")]
+        [Newtonsoft.Json.JsonProperty("IssuingAuthority")]
         public string IssuingAuthority{ get; set; }
 
         /// <summary>
         /// （模糊查询）营业执照住所。
         /// </summary>
-        [JsonProperty("BusinessAddress")]
+        [Newtonsoft.Json.JsonProperty("BusinessAddress")]
         public string BusinessAddress{ get; set; }
 
         /// <summary>
         /// （精确匹配）邮编。
         /// </summary>
-        [JsonProperty("PostCode")]
+        [Newtonsoft.Json.JsonProperty("PostCode")]
         public ulong? PostCode{ get; set; }
 
         /// <summary>
         /// （模糊查询）经办人。
         /// </summary>
-        [JsonProperty("Manager")]
+        [Newtonsoft.Json.JsonProperty("Manager")]
         public string Manager{ get; set; }
 
         /// <summary>
         /// （精确查询）经办人身份证号。
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public string ManagerId{ get; set; }
 
         /// <summary>
         /// （模糊查询）经办人身份证地址。
         /// </summary>
-        [JsonProperty("ManagerAddress")]
+        [Newtonsoft.Json.JsonProperty("ManagerAddress")]
         public string ManagerAddress{ get; set; }
 
         /// <summary>
         /// （精确匹配）经办人联系电话。
         /// </summary>
-        [JsonProperty("ManagerTelephone")]
+        [Newtonsoft.Json.JsonProperty("ManagerTelephone")]
         public string ManagerTelephone{ get; set; }
 
         /// <summary>
         /// （精确匹配）电子邮箱。
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// （精确匹配）服务开始日期，如：`2020-07-28`。
         /// </summary>
-        [JsonProperty("ServiceStartDate")]
+        [Newtonsoft.Json.JsonProperty("ServiceStartDate")]
         public string ServiceStartDate{ get; set; }
 
         /// <summary>
         /// （精确匹配）服务结束日期，如：`2021-07-28`。
         /// </summary>
-        [JsonProperty("ServiceEndDate")]
+        [Newtonsoft.Json.JsonProperty("ServiceEndDate")]
         public string ServiceEndDate{ get; set; }
 
         /// <summary>
         /// （精确匹配）状态。待审批：`PENDING`，通过：`APPROVED `，拒绝：`DENY`。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

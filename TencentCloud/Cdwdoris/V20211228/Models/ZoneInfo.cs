@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneInfo : AbstractModel
+    public class ZoneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区名称，例如"ap-guangzhou-1"
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 可用区描述信息，例如“广州一区”
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 可用区唯一标记
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// Encrypted
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public long? Encrypt{ get; set; }
 
         /// <summary>
         /// 是否为主力园区
         /// </summary>
-        [JsonProperty("Main")]
+        [Newtonsoft.Json.JsonProperty("Main")]
         public bool? Main{ get; set; }
 
         /// <summary>
         /// 0表示未开通容器化，1表示已开通容器化
         /// </summary>
-        [JsonProperty("ContainerEnabled")]
+        [Newtonsoft.Json.JsonProperty("ContainerEnabled")]
         public long? ContainerEnabled{ get; set; }
 
 

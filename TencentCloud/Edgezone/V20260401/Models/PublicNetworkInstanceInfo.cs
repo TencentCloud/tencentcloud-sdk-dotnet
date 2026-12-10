@@ -17,93 +17,91 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicNetworkInstanceInfo : AbstractModel
+    public class PublicNetworkInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公网实例ID
         /// </summary>
-        [JsonProperty("NetworkInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceId")]
         public string NetworkInstanceId{ get; set; }
 
         /// <summary>
         /// 可用区ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 公网实例名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetworkInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceName")]
         public string NetworkInstanceName{ get; set; }
 
         /// <summary>
         /// 带宽，单位Mbps
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// 线路信息
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public string Line{ get; set; }
 
         /// <summary>
         /// 路由模式，枚举值：STATIC、BGP、OSPF
         /// </summary>
-        [JsonProperty("RouteMode")]
+        [Newtonsoft.Json.JsonProperty("RouteMode")]
         public string RouteMode{ get; set; }
 
         /// <summary>
         /// 关联的物理服务器数量
         /// </summary>
-        [JsonProperty("ServerCount")]
+        [Newtonsoft.Json.JsonProperty("ServerCount")]
         public long? ServerCount{ get; set; }
 
         /// <summary>
         /// 已申请的Ipv4数量
         /// </summary>
-        [JsonProperty("Ipv4Count")]
+        [Newtonsoft.Json.JsonProperty("Ipv4Count")]
         public long? Ipv4Count{ get; set; }
 
         /// <summary>
         /// 已申请的Ipv6数量
         /// </summary>
-        [JsonProperty("Ipv6Count")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Count")]
         public long? Ipv6Count{ get; set; }
 
         /// <summary>
         /// 关联的Ipv4网段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ipv4CidrSet")]
+        [Newtonsoft.Json.JsonProperty("Ipv4CidrSet")]
         public PublicNetworkSegment[] Ipv4CidrSet{ get; set; }
 
         /// <summary>
         /// 关联的Ipv6网段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ipv6CidrSet")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrSet")]
         public PublicNetworkSegment[] Ipv6CidrSet{ get; set; }
 
         /// <summary>
         /// 公网实例创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 公网实例修改时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

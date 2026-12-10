@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteImagesRequest : AbstractModel
+    public class DeleteImagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>准备删除的镜像Id列表</p>
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
 

@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Soe.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WordRsp : AbstractModel
+    public class WordRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前单词语音起始时间点，单位为ms，该字段段落模式下无意义。
         /// </summary>
-        [JsonProperty("MemBeginTime")]
+        [Newtonsoft.Json.JsonProperty("MemBeginTime")]
         public long? MemBeginTime{ get; set; }
 
         /// <summary>
         /// 当前单词语音终止时间点，单位为ms，该字段段落模式下无意义。
         /// </summary>
-        [JsonProperty("MemEndTime")]
+        [Newtonsoft.Json.JsonProperty("MemEndTime")]
         public long? MemEndTime{ get; set; }
 
         /// <summary>
         /// 单词发音准确度，取值范围[-1, 100]，当取-1时指完全不匹配
         /// </summary>
-        [JsonProperty("PronAccuracy")]
+        [Newtonsoft.Json.JsonProperty("PronAccuracy")]
         public float? PronAccuracy{ get; set; }
 
         /// <summary>
         /// 单词发音流利度，取值范围[0, 1]
         /// </summary>
-        [JsonProperty("PronFluency")]
+        [Newtonsoft.Json.JsonProperty("PronFluency")]
         public float? PronFluency{ get; set; }
 
         /// <summary>
         /// 当前词
         /// </summary>
-        [JsonProperty("Word")]
+        [Newtonsoft.Json.JsonProperty("Word")]
         public string Word{ get; set; }
 
         /// <summary>
         /// 当前词与输入语句的匹配情况，0：匹配单词、1：新增单词、2：缺少单词、3：错读的词、4：未录入单词。
         /// </summary>
-        [JsonProperty("MatchTag")]
+        [Newtonsoft.Json.JsonProperty("MatchTag")]
         public long? MatchTag{ get; set; }
 
         /// <summary>
         /// 音节评估详情
         /// </summary>
-        [JsonProperty("PhoneInfos")]
+        [Newtonsoft.Json.JsonProperty("PhoneInfos")]
         public PhoneInfo[] PhoneInfos{ get; set; }
 
         /// <summary>
         /// 参考词，目前为保留字段。
         /// </summary>
-        [JsonProperty("ReferenceWord")]
+        [Newtonsoft.Json.JsonProperty("ReferenceWord")]
         public string ReferenceWord{ get; set; }
 
         /// <summary>
         /// 主题词命中标志，0表示没命中，1表示命中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KeywordTag")]
+        [Newtonsoft.Json.JsonProperty("KeywordTag")]
         public long? KeywordTag{ get; set; }
 
         /// <summary>
         /// 声调检测结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tone")]
+        [Newtonsoft.Json.JsonProperty("Tone")]
         public Tone Tone{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecAction : AbstractModel
+    public class ExecAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行命令列表
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string[] Command{ get; set; }
 
 

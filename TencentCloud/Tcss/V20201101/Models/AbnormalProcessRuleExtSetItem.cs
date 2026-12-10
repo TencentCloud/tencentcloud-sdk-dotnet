@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalProcessRuleExtSetItem : AbstractModel
+    public class AbnormalProcessRuleExtSetItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户自定义策略子规则列表。IsDefault=false时有值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChildRules")]
+        [Newtonsoft.Json.JsonProperty("ChildRules")]
         public AbnormalProcessChildRuleInfo[] ChildRules{ get; set; }
 
         /// <summary>
         /// 编辑用户名称
         /// </summary>
-        [JsonProperty("EditUserName")]
+        [Newtonsoft.Json.JsonProperty("EditUserName")]
         public string EditUserName{ get; set; }
 
         /// <summary>
         /// 策略生效镜像数量
         /// </summary>
-        [JsonProperty("EffectImageCount")]
+        [Newtonsoft.Json.JsonProperty("EffectImageCount")]
         public ulong? EffectImageCount{ get; set; }
 
         /// <summary>
         /// true: 默认策略，false:自定义策略
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// 是否为全部镜像规则。true表示对所有镜像生效
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public bool? IsGlobal{ get; set; }
 
         /// <summary>
         /// true: 策略启用，false：策略禁用
         /// </summary>
-        [JsonProperty("IsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsEnable")]
         public bool? IsEnable{ get; set; }
 
         /// <summary>
         /// 规则组中所有执行动作的去重列表。RULE_MODE_ALERT:告警 RULE_MODE_HOLDUP:拦截
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleActions")]
+        [Newtonsoft.Json.JsonProperty("RuleActions")]
         public string[] RuleActions{ get; set; }
 
         /// <summary>
         /// 策略Id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 策略名字
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 系统策略子规则列表。IsDefault=true时有值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SystemChildRules")]
+        [Newtonsoft.Json.JsonProperty("SystemChildRules")]
         public AbnormalProcessSystemChildRuleInfo[] SystemChildRules{ get; set; }
 
         /// <summary>
         /// 策略更新时间, 存在为空的情况
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

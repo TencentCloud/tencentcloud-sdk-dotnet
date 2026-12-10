@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteResourceConfigsRequest : AbstractModel
+    public class DeleteResourceConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>资源版本数组</p>
         /// </summary>
-        [JsonProperty("ResourceConfigVersions")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfigVersions")]
         public long?[] ResourceConfigVersions{ get; set; }
 
         /// <summary>
         /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeL4RulesErrHealthResponse : AbstractModel
+    public class DescribeL4RulesErrHealthResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异常规则的总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 异常规则列表，返回值说明: Key值为规则ID，Value值为异常IP，多个IP用","分割
         /// </summary>
-        [JsonProperty("ErrHealths")]
+        [Newtonsoft.Json.JsonProperty("ErrHealths")]
         public KeyValue[] ErrHealths{ get; set; }
 
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// 健康检查异常信息的格式为"SourceIp:1.1.1.1|SourcePort:1234|AbnormalStatTime:1570689065|AbnormalReason:connection time out|Interval:20|CheckNum:6|FailNum:6" 多个源IP的错误信息用，分割,
         /// SourceIp表示源站IP，SourcePort表示源站端口，AbnormalStatTime表示异常时间，AbnormalReason表示异常原因，Interval表示检查周期，CheckNum表示检查次数，FailNum表示失败次数；
         /// </summary>
-        [JsonProperty("ExtErrHealths")]
+        [Newtonsoft.Json.JsonProperty("ExtErrHealths")]
         public KeyValueRecord[] ExtErrHealths{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

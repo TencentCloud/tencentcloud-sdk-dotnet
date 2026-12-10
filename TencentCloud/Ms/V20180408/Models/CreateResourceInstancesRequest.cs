@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateResourceInstancesRequest : AbstractModel
+    public class CreateResourceInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源类型id。13624：加固专业版。
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public ulong? Pid{ get; set; }
 
         /// <summary>
         /// 时间单位，取值为d，m，y，分别表示天，月，年。
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 时间数量。
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         /// 资源数量。
         /// </summary>
-        [JsonProperty("ResourceNum")]
+        [Newtonsoft.Json.JsonProperty("ResourceNum")]
         public ulong? ResourceNum{ get; set; }
 
 

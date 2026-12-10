@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryCallbackRequest : AbstractModel
+    public class QueryCallbackRequest : TencentCloud.Common.AbstractModel
     {
         
 

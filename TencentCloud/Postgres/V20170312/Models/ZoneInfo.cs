@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneInfo : AbstractModel
+    public class ZoneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该可用区的英文名称
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 该可用区的中文名称
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 该可用区对应的数字编号
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
@@ -49,20 +47,20 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// SELLOUT：售罄。
         /// SUPPORTMODIFYONLY：支持变配。
         /// </summary>
-        [JsonProperty("ZoneState")]
+        [Newtonsoft.Json.JsonProperty("ZoneState")]
         public string ZoneState{ get; set; }
 
         /// <summary>
         /// 该可用区是否支持Ipv6
         /// </summary>
-        [JsonProperty("ZoneSupportIpv6")]
+        [Newtonsoft.Json.JsonProperty("ZoneSupportIpv6")]
         public ulong? ZoneSupportIpv6{ get; set; }
 
         /// <summary>
         /// 该可用区对应的备可用区集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StandbyZoneSet")]
+        [Newtonsoft.Json.JsonProperty("StandbyZoneSet")]
         public string[] StandbyZoneSet{ get; set; }
 
 

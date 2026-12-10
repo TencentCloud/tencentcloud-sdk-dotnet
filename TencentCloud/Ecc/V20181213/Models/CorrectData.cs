@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecc.V20181213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CorrectData : AbstractModel
+    public class CorrectData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总得分
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// 各项得分详情
         /// </summary>
-        [JsonProperty("ScoreCat")]
+        [Newtonsoft.Json.JsonProperty("ScoreCat")]
         public ScoreCategory ScoreCat{ get; set; }
 
         /// <summary>
         /// 综合评价
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 句子点评
         /// </summary>
-        [JsonProperty("SentenceComments")]
+        [Newtonsoft.Json.JsonProperty("SentenceComments")]
         public SentenceCom[] SentenceComments{ get; set; }
 
 

@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentPluginConfig : AbstractModel
+    public class AgentPluginConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Helm Chart 版本，一般无需指定
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChartVersion")]
+        [Newtonsoft.Json.JsonProperty("ChartVersion")]
         public string ChartVersion{ get; set; }
 
         /// <summary>
         /// 外部 PostgreSQL 内网地址；配置后跳过内置 PostgreSQL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 外部 PostgreSQL 密码，配置 Host 时必填
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 外部 PostgreSQL 端口
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// SSL 模式，取值：disable / require / verify-full
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SSLMode")]
+        [Newtonsoft.Json.JsonProperty("SSLMode")]
         public string SSLMode{ get; set; }
 
         /// <summary>
         /// Agent 实例访问域名，不填则不创建域名路由
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceDomain")]
+        [Newtonsoft.Json.JsonProperty("ServiceDomain")]
         public string ServiceDomain{ get; set; }
 
         /// <summary>
         /// 外部 PostgreSQL 用户名，配置 Host 时必填
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
 

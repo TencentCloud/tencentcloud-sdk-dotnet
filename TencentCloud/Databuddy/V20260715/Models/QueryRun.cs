@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryRun : AbstractModel
+    public class QueryRun : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>结束时间戳(毫秒)</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>运行失败的错误信息</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>子查询执行记录</p>
         /// </summary>
-        [JsonProperty("Executions")]
+        [Newtonsoft.Json.JsonProperty("Executions")]
         public QueryRunExecution[] Executions{ get; set; }
 
         /// <summary>
         /// <p>SQL脚本ID</p>
         /// </summary>
-        [JsonProperty("QueryId")]
+        [Newtonsoft.Json.JsonProperty("QueryId")]
         public string QueryId{ get; set; }
 
         /// <summary>
         /// <p>运行记录ID</p>
         /// </summary>
-        [JsonProperty("RunId")]
+        [Newtonsoft.Json.JsonProperty("RunId")]
         public string RunId{ get; set; }
 
         /// <summary>
         /// <p>运行记录名称</p>
         /// </summary>
-        [JsonProperty("RunName")]
+        [Newtonsoft.Json.JsonProperty("RunName")]
         public string RunName{ get; set; }
 
         /// <summary>
         /// <p>开始时间戳(毫秒)</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>运行状态</p><p>枚举值：</p><ul><li>FAILED： 运行失败</li><li>RUNNING： 运行中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>执行耗时(毫秒)</p>
         /// </summary>
-        [JsonProperty("TimeCost")]
+        [Newtonsoft.Json.JsonProperty("TimeCost")]
         public string TimeCost{ get; set; }
 
         /// <summary>
         /// <p>SQL语法标记快照：SPARK_SQL-Spark SQL语法(默认)，DORIS_SQL-Doris SQL语法</p><p>枚举值：</p><ul><li>SPARK_SQL： Spark SQL语法</li><li>DORIS_SQL： Doris SQL语法</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlSyntax")]
+        [Newtonsoft.Json.JsonProperty("SqlSyntax")]
         public string SqlSyntax{ get; set; }
 
 

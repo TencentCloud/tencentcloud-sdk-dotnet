@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShardBriefInfo : AbstractModel
+    public class ShardBriefInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分片SerialId
         /// </summary>
-        [JsonProperty("ShardSerialId")]
+        [Newtonsoft.Json.JsonProperty("ShardSerialId")]
         public string ShardSerialId{ get; set; }
 
         /// <summary>
         /// 分片ID，形如shard-7vg1o339
         /// </summary>
-        [JsonProperty("ShardInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ShardInstanceId")]
         public string ShardInstanceId{ get; set; }
 
         /// <summary>
         /// 分片运行状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 分片运行状态描述
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 分片创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 分片内存大小，单位GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 分片磁盘大小，单位GB
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// 分片日志磁盘空间大小，单位GB
         /// </summary>
-        [JsonProperty("LogDisk")]
+        [Newtonsoft.Json.JsonProperty("LogDisk")]
         public long? LogDisk{ get; set; }
 
         /// <summary>
         /// 分片节点个数
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// 分片磁盘空间使用率
         /// </summary>
-        [JsonProperty("StorageUsage")]
+        [Newtonsoft.Json.JsonProperty("StorageUsage")]
         public float? StorageUsage{ get; set; }
 
         /// <summary>
         /// 分片Proxy版本信息
         /// </summary>
-        [JsonProperty("ProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("ProxyVersion")]
         public string ProxyVersion{ get; set; }
 
         /// <summary>
         /// 分片主DB可用区
         /// </summary>
-        [JsonProperty("ShardMasterZone")]
+        [Newtonsoft.Json.JsonProperty("ShardMasterZone")]
         public string ShardMasterZone{ get; set; }
 
         /// <summary>
         /// 分片从DB可用区
         /// </summary>
-        [JsonProperty("ShardSlaveZones")]
+        [Newtonsoft.Json.JsonProperty("ShardSlaveZones")]
         public string[] ShardSlaveZones{ get; set; }
 
         /// <summary>
         /// 分片Cpu核数
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// DB节点信息
         /// </summary>
-        [JsonProperty("NodesInfo")]
+        [Newtonsoft.Json.JsonProperty("NodesInfo")]
         public NodeInfo[] NodesInfo{ get; set; }
 
 

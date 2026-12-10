@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLog : AbstractModel
+    public class AuditLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 影响行数
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public ulong? AffectRows{ get; set; }
 
         /// <summary>
         /// 操作类型。如：grantRolesToRole、dropRole等。
         /// </summary>
-        [JsonProperty("Atype")]
+        [Newtonsoft.Json.JsonProperty("Atype")]
         public string Atype{ get; set; }
 
         /// <summary>
         /// 执行时间。单位为：ms。
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public ulong? ExecTime{ get; set; }
 
         /// <summary>
         /// 客户端地址。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 操作参数。包含操作的详细参数信息。
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public string Param{ get; set; }
 
         /// <summary>
         /// 执行结果。0表示成功，非0表示失败。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long? Result{ get; set; }
 
         /// <summary>
         /// 用户角色列表。格式为：role@db,role@db。
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public string Roles{ get; set; }
 
         /// <summary>
         /// 操作时间戳。格式为：YYYY-MM-DD HH:mm:ss。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// 用户名。格式为：user@db。
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
 

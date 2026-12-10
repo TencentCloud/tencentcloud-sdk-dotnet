@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InboundEndpointSet : AbstractModel
+    public class InboundEndpointSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 终端节点ID
         /// </summary>
-        [JsonProperty("EndPointId")]
+        [Newtonsoft.Json.JsonProperty("EndPointId")]
         public string EndPointId{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("EndPointName")]
+        [Newtonsoft.Json.JsonProperty("EndPointName")]
         public string EndPointName{ get; set; }
 
         /// <summary>
         /// vpcid
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 终端节点信息
         /// </summary>
-        [JsonProperty("EndPointService")]
+        [Newtonsoft.Json.JsonProperty("EndPointService")]
         public EndPointServiceInfo[] EndPointService{ get; set; }
 
 

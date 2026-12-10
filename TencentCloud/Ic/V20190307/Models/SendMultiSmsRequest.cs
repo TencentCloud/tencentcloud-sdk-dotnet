@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ic.V20190307.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendMultiSmsRequest : AbstractModel
+    public class SendMultiSmsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("Sdkappid")]
+        [Newtonsoft.Json.JsonProperty("Sdkappid")]
         public string Sdkappid{ get; set; }
 
         /// <summary>
         /// 卡片列表
         /// </summary>
-        [JsonProperty("Iccids")]
+        [Newtonsoft.Json.JsonProperty("Iccids")]
         public string[] Iccids{ get; set; }
 
         /// <summary>
         /// 短信内容 长度限制 70
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

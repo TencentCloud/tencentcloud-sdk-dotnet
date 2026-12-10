@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportCustomerWorkOrderDetailRequest : AbstractModel
+    public class ExportCustomerWorkOrderDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>要导出的工单的起始时间</p>
         /// </summary>
-        [JsonProperty("BeginDateTime")]
+        [Newtonsoft.Json.JsonProperty("BeginDateTime")]
         public string BeginDateTime{ get; set; }
 
         /// <summary>
         /// <p>要导出的工单的结束时间</p>
         /// </summary>
-        [JsonProperty("EndDateTime")]
+        [Newtonsoft.Json.JsonProperty("EndDateTime")]
         public string EndDateTime{ get; set; }
 
         /// <summary>
         /// <p>服务工单类型</p>
         /// </summary>
-        [JsonProperty("WorkOrderType")]
+        [Newtonsoft.Json.JsonProperty("WorkOrderType")]
         public string[] WorkOrderType{ get; set; }
 
 

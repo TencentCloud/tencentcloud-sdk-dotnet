@@ -17,235 +17,233 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelAccelerateTask : AbstractModel
+    public class ModelAccelerateTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型加速任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelAccTaskId")]
+        [Newtonsoft.Json.JsonProperty("ModelAccTaskId")]
         public string ModelAccTaskId{ get; set; }
 
         /// <summary>
         /// 模型加速任务名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelAccTaskName")]
+        [Newtonsoft.Json.JsonProperty("ModelAccTaskName")]
         public string ModelAccTaskName{ get; set; }
 
         /// <summary>
         /// 模型ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 模型名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 模型版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// 模型来源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelSource")]
+        [Newtonsoft.Json.JsonProperty("ModelSource")]
         public string ModelSource{ get; set; }
 
         /// <summary>
         /// 优化级别
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OptimizationLevel")]
+        [Newtonsoft.Json.JsonProperty("OptimizationLevel")]
         public string OptimizationLevel{ get; set; }
 
         /// <summary>
         /// 任务状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// input节点个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelInputNum")]
+        [Newtonsoft.Json.JsonProperty("ModelInputNum")]
         public ulong? ModelInputNum{ get; set; }
 
         /// <summary>
         /// input节点信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelInputInfos")]
+        [Newtonsoft.Json.JsonProperty("ModelInputInfos")]
         public ModelInputInfo[] ModelInputInfos{ get; set; }
 
         /// <summary>
         /// GPU型号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GPUType")]
+        [Newtonsoft.Json.JsonProperty("GPUType")]
         public string GPUType{ get; set; }
 
         /// <summary>
         /// 计费模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 加速比
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Speedup")]
+        [Newtonsoft.Json.JsonProperty("Speedup")]
         public string Speedup{ get; set; }
 
         /// <summary>
         /// 模型输入cos路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelInputPath")]
+        [Newtonsoft.Json.JsonProperty("ModelInputPath")]
         public CosPathInfo ModelInputPath{ get; set; }
 
         /// <summary>
         /// 模型输出cos路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelOutputPath")]
+        [Newtonsoft.Json.JsonProperty("ModelOutputPath")]
         public CosPathInfo ModelOutputPath{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// 算法框架
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlgorithmFramework")]
+        [Newtonsoft.Json.JsonProperty("AlgorithmFramework")]
         public string AlgorithmFramework{ get; set; }
 
         /// <summary>
         /// 排队个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WaitNumber")]
+        [Newtonsoft.Json.JsonProperty("WaitNumber")]
         public ulong? WaitNumber{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务进度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskProgress")]
+        [Newtonsoft.Json.JsonProperty("TaskProgress")]
         public ulong? TaskProgress{ get; set; }
 
         /// <summary>
         /// 模型格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelFormat")]
+        [Newtonsoft.Json.JsonProperty("ModelFormat")]
         public string ModelFormat{ get; set; }
 
         /// <summary>
         /// 模型Tensor信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TensorInfos")]
+        [Newtonsoft.Json.JsonProperty("TensorInfos")]
         public string[] TensorInfos{ get; set; }
 
         /// <summary>
         /// 模型专业参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HyperParameter")]
+        [Newtonsoft.Json.JsonProperty("HyperParameter")]
         public HyperParameter HyperParameter{ get; set; }
 
         /// <summary>
         /// 加速引擎版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccEngineVersion")]
+        [Newtonsoft.Json.JsonProperty("AccEngineVersion")]
         public string AccEngineVersion{ get; set; }
 
         /// <summary>
         /// 标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 优化模型是否已保存到模型仓库
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsSaved")]
+        [Newtonsoft.Json.JsonProperty("IsSaved")]
         public bool? IsSaved{ get; set; }
 
         /// <summary>
         /// SAVED_MODEL保存时配置的签名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelSignature")]
+        [Newtonsoft.Json.JsonProperty("ModelSignature")]
         public string ModelSignature{ get; set; }
 
         /// <summary>
         /// 是否是QAT模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QATModel")]
+        [Newtonsoft.Json.JsonProperty("QATModel")]
         public bool? QATModel{ get; set; }
 
         /// <summary>
         /// 加速引擎对应的框架版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FrameworkVersion")]
+        [Newtonsoft.Json.JsonProperty("FrameworkVersion")]
         public string FrameworkVersion{ get; set; }
 
         /// <summary>
         /// 模型版本ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelVersionId")]
+        [Newtonsoft.Json.JsonProperty("ModelVersionId")]
         public string ModelVersionId{ get; set; }
 
         /// <summary>
         /// 资源组id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// 资源组名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
 

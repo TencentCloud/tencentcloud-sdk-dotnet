@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelSpec : AbstractModel
+    public class ChannelSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>渠道名称</p>
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// <p>渠道类型，详见ChannelType枚举</p><p>枚举值：</p><ul><li>10000： 微信服务号(Wechat)</li><li>10002： 企微应用(WeComApp)</li><li>10004： 微信客服(WechatCustomerService)</li><li>10009： 企微智能机器人(WeComRobot)</li><li>10013： 钉钉机器人(DingTalk)</li><li>10014： 企微智能机器人WebSocket(WeComRobot)</li><li>10015： 微信ClawBot(WechatClawBot)</li><li>10011： LINE(Line)</li><li>10012： Telegram(Telegram)</li><li>10016： 飞书机器人(Lark) </li></ul><p>C端场景（Scene=1时）只支持10014和10015</p>
         /// </summary>
-        [JsonProperty("ChannelType")]
+        [Newtonsoft.Json.JsonProperty("ChannelType")]
         public long? ChannelType{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>钉钉机器人配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DingTalk")]
+        [Newtonsoft.Json.JsonProperty("DingTalk")]
         public DingTalkChannelConfig DingTalk{ get; set; }
 
         /// <summary>
         /// <p>飞书机器人配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Lark")]
+        [Newtonsoft.Json.JsonProperty("Lark")]
         public LarkChannelConfig Lark{ get; set; }
 
         /// <summary>
         /// <p>LINE配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public LineChannelConfig Line{ get; set; }
 
         /// <summary>
         /// <p>渠道场景：0-B端场景，1-C端场景</p>
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public long? Scene{ get; set; }
 
         /// <summary>
         /// <p>Telegram配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Telegram")]
+        [Newtonsoft.Json.JsonProperty("Telegram")]
         public TelegramChannelConfig Telegram{ get; set; }
 
         /// <summary>
         /// <p>归属用户+Agent运行态标识（C端）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserAgent")]
+        [Newtonsoft.Json.JsonProperty("UserAgent")]
         public UserAgentReference UserAgent{ get; set; }
 
         /// <summary>
         /// <p>微信公众号/小程序配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Wechat")]
+        [Newtonsoft.Json.JsonProperty("Wechat")]
         public WechatChannelConfig Wechat{ get; set; }
 
         /// <summary>
         /// <p>微信ClawBot配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WechatClawBot")]
+        [Newtonsoft.Json.JsonProperty("WechatClawBot")]
         public WechatClawBotChannelConfig WechatClawBot{ get; set; }
 
         /// <summary>
         /// <p>微信客服配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WechatCustomerService")]
+        [Newtonsoft.Json.JsonProperty("WechatCustomerService")]
         public WechatCustomerServiceChannelConfig WechatCustomerService{ get; set; }
 
         /// <summary>
         /// <p>企微应用配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WecomApp")]
+        [Newtonsoft.Json.JsonProperty("WecomApp")]
         public WecomAppChannelConfig WecomApp{ get; set; }
 
         /// <summary>
         /// <p>企微机器人配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WecomRobot")]
+        [Newtonsoft.Json.JsonProperty("WecomRobot")]
         public WecomRobotChannelConfig WecomRobot{ get; set; }
 
         /// <summary>
         /// <p>共享群聊会话</p><p>false不共享群聊会话; true共享群聊会话</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShareGroupConversation")]
+        [Newtonsoft.Json.JsonProperty("ShareGroupConversation")]
         public bool? ShareGroupConversation{ get; set; }
 
         /// <summary>
         /// <p>是否调试态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsDebug")]
+        [Newtonsoft.Json.JsonProperty("IsDebug")]
         public bool? IsDebug{ get; set; }
 
 

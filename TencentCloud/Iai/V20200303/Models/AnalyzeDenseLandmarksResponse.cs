@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalyzeDenseLandmarksResponse : AbstractModel
+    public class AnalyzeDenseLandmarksResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求的图片宽度。
         /// </summary>
-        [JsonProperty("ImageWidth")]
+        [Newtonsoft.Json.JsonProperty("ImageWidth")]
         public long? ImageWidth{ get; set; }
 
         /// <summary>
         /// 请求的图片高度。
         /// </summary>
-        [JsonProperty("ImageHeight")]
+        [Newtonsoft.Json.JsonProperty("ImageHeight")]
         public long? ImageHeight{ get; set; }
 
         /// <summary>
         /// 稠密人脸关键点具体信息。
         /// </summary>
-        [JsonProperty("DenseFaceShapeSet")]
+        [Newtonsoft.Json.JsonProperty("DenseFaceShapeSet")]
         public DenseFaceShape[] DenseFaceShapeSet{ get; set; }
 
         /// <summary>
         /// 人脸识别服务所用的算法模型版本。本接口仅支持 “3.0“ 输入。
         /// </summary>
-        [JsonProperty("FaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FaceModelVersion")]
         public string FaceModelVersion{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileTamperRule : AbstractModel
+    public class FileTamperRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 进程路径
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// 被访问文件路径
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// 执行动作 跳过：skip，告警：alert
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>write 修改文件</li>
         /// <li>read-write 读取修改文件</li>
         /// </summary>
-        [JsonProperty("FileAction")]
+        [Newtonsoft.Json.JsonProperty("FileAction")]
         public string FileAction{ get; set; }
 
         /// <summary>
         /// 命令行参数 没有填*
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string Args{ get; set; }
 
 

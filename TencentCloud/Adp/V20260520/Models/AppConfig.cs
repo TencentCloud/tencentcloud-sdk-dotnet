@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppConfig : AbstractModel
+    public class AppConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 体验配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Experience")]
+        [Newtonsoft.Json.JsonProperty("Experience")]
         public AppExperienceConfig Experience{ get; set; }
 
         /// <summary>
         /// 欢迎语配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Greeting")]
+        [Newtonsoft.Json.JsonProperty("Greeting")]
         public AppGreetingConfig Greeting{ get; set; }
 
         /// <summary>
         /// 记忆配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public AppMemoryConfig Memory{ get; set; }
 
         /// <summary>
         /// 模式相关配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public AppModeConfig Mode{ get; set; }
 
         /// <summary>
         /// 模型配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public AppModelConfig Model{ get; set; }
 
         /// <summary>
         /// 联网搜索配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebSearch")]
+        [Newtonsoft.Json.JsonProperty("WebSearch")]
         public AppWebSearchConfig WebSearch{ get; set; }
 
         /// <summary>
         /// 工作流配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Workflow")]
+        [Newtonsoft.Json.JsonProperty("Workflow")]
         public AppWorkflowConfig Workflow{ get; set; }
 
 

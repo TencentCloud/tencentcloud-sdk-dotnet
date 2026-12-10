@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpaceDeviceRelation : AbstractModel
+    public class SpaceDeviceRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备id
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 构件id
         /// </summary>
-        [JsonProperty("ElementId")]
+        [Newtonsoft.Json.JsonProperty("ElementId")]
         public string ElementId{ get; set; }
 
 

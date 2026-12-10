@@ -17,317 +17,315 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DCDBInstanceInfo : AbstractModel
+    public class DCDBInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// VPC数字ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public long? VpcId{ get; set; }
 
         /// <summary>
         /// Subnet数字ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public long? SubnetId{ get; set; }
 
         /// <summary>
         /// 状态中文描述
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 实例状态：0 创建中，1 流程处理中， 2 运行中，3 实例未初始化，-1 实例已隔离，4 实例初始化中，5 实例删除中，6 实例重启中，7 数据迁移中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 内网IP
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 内网端口
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 自动续费标志
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 内存大小，单位 GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 存储大小，单位 GB
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// 分片个数
         /// </summary>
-        [JsonProperty("ShardCount")]
+        [Newtonsoft.Json.JsonProperty("ShardCount")]
         public long? ShardCount{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// </summary>
-        [JsonProperty("PeriodEndTime")]
+        [Newtonsoft.Json.JsonProperty("PeriodEndTime")]
         public string PeriodEndTime{ get; set; }
 
         /// <summary>
         /// 隔离时间
         /// </summary>
-        [JsonProperty("IsolatedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTimestamp")]
         public string IsolatedTimestamp{ get; set; }
 
         /// <summary>
         /// 账号ID
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 分片详情
         /// </summary>
-        [JsonProperty("ShardDetail")]
+        [Newtonsoft.Json.JsonProperty("ShardDetail")]
         public ShardInfo[] ShardDetail{ get; set; }
 
         /// <summary>
         /// 节点数，2 为一主一从， 3 为一主二从
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// 临时实例标记，0 为非临时实例
         /// </summary>
-        [JsonProperty("IsTmp")]
+        [Newtonsoft.Json.JsonProperty("IsTmp")]
         public long? IsTmp{ get; set; }
 
         /// <summary>
         /// 独享集群ID，为空表示非独享集群实例
         /// </summary>
-        [JsonProperty("ExclusterId")]
+        [Newtonsoft.Json.JsonProperty("ExclusterId")]
         public string ExclusterId{ get; set; }
 
         /// <summary>
         /// 字符串型的私有网络ID
         /// </summary>
-        [JsonProperty("UniqueVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqueVpcId")]
         public string UniqueVpcId{ get; set; }
 
         /// <summary>
         /// 字符串型的私有网络子网ID
         /// </summary>
-        [JsonProperty("UniqueSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqueSubnetId")]
         public string UniqueSubnetId{ get; set; }
 
         /// <summary>
         /// 数字实例ID（过时字段，请勿依赖该值）
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 外网访问的域名，公网可解析
         /// </summary>
-        [JsonProperty("WanDomain")]
+        [Newtonsoft.Json.JsonProperty("WanDomain")]
         public string WanDomain{ get; set; }
 
         /// <summary>
         /// 外网 IP 地址，公网可访问
         /// </summary>
-        [JsonProperty("WanVip")]
+        [Newtonsoft.Json.JsonProperty("WanVip")]
         public string WanVip{ get; set; }
 
         /// <summary>
         /// 外网端口
         /// </summary>
-        [JsonProperty("WanPort")]
+        [Newtonsoft.Json.JsonProperty("WanPort")]
         public long? WanPort{ get; set; }
 
         /// <summary>
         /// 产品类型 ID（过时字段，请勿依赖该值）
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// 实例最后更新时间，格式为 2006-01-02 15:04:05
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 数据库引擎
         /// </summary>
-        [JsonProperty("DbEngine")]
+        [Newtonsoft.Json.JsonProperty("DbEngine")]
         public string DbEngine{ get; set; }
 
         /// <summary>
         /// 数据库引擎版本
         /// </summary>
-        [JsonProperty("DbVersion")]
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
         public string DbVersion{ get; set; }
 
         /// <summary>
         /// 付费模式
         /// </summary>
-        [JsonProperty("Paymode")]
+        [Newtonsoft.Json.JsonProperty("Paymode")]
         public string Paymode{ get; set; }
 
         /// <summary>
         /// 实例处于异步任务状态时，表示异步任务流程ID
         /// </summary>
-        [JsonProperty("Locker")]
+        [Newtonsoft.Json.JsonProperty("Locker")]
         public long? Locker{ get; set; }
 
         /// <summary>
         /// 外网状态，0-未开通；1-已开通；2-关闭；3-开通中
         /// </summary>
-        [JsonProperty("WanStatus")]
+        [Newtonsoft.Json.JsonProperty("WanStatus")]
         public long? WanStatus{ get; set; }
 
         /// <summary>
         /// 该实例是否支持审计。1-支持；0-不支持
         /// </summary>
-        [JsonProperty("IsAuditSupported")]
+        [Newtonsoft.Json.JsonProperty("IsAuditSupported")]
         public ulong? IsAuditSupported{ get; set; }
 
         /// <summary>
         /// Cpu核数
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// 实例IPv6标志
         /// </summary>
-        [JsonProperty("Ipv6Flag")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Flag")]
         public ulong? Ipv6Flag{ get; set; }
 
         /// <summary>
         /// 内网IPv6
         /// </summary>
-        [JsonProperty("Vipv6")]
+        [Newtonsoft.Json.JsonProperty("Vipv6")]
         public string Vipv6{ get; set; }
 
         /// <summary>
         /// 外网IPv6
         /// </summary>
-        [JsonProperty("WanVipv6")]
+        [Newtonsoft.Json.JsonProperty("WanVipv6")]
         public string WanVipv6{ get; set; }
 
         /// <summary>
         /// 外网IPv6端口
         /// </summary>
-        [JsonProperty("WanPortIpv6")]
+        [Newtonsoft.Json.JsonProperty("WanPortIpv6")]
         public ulong? WanPortIpv6{ get; set; }
 
         /// <summary>
         /// 外网IPv6状态
         /// </summary>
-        [JsonProperty("WanStatusIpv6")]
+        [Newtonsoft.Json.JsonProperty("WanStatusIpv6")]
         public ulong? WanStatusIpv6{ get; set; }
 
         /// <summary>
         /// DCN标志，0-无，1-主实例，2-灾备实例
         /// </summary>
-        [JsonProperty("DcnFlag")]
+        [Newtonsoft.Json.JsonProperty("DcnFlag")]
         public long? DcnFlag{ get; set; }
 
         /// <summary>
         /// DCN状态，0-无，1-创建中，2-同步中，3-已断开
         /// </summary>
-        [JsonProperty("DcnStatus")]
+        [Newtonsoft.Json.JsonProperty("DcnStatus")]
         public long? DcnStatus{ get; set; }
 
         /// <summary>
         /// DCN灾备实例数
         /// </summary>
-        [JsonProperty("DcnDstNum")]
+        [Newtonsoft.Json.JsonProperty("DcnDstNum")]
         public long? DcnDstNum{ get; set; }
 
         /// <summary>
         /// 1： 主实例（独享型）, 2: 主实例, 3： 灾备实例, 4： 灾备实例（独享型）
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
         /// <summary>
         /// 实例标签信息
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// 数据库引擎版本
         /// </summary>
-        [JsonProperty("DbVersionId")]
+        [Newtonsoft.Json.JsonProperty("DbVersionId")]
         public string DbVersionId{ get; set; }
 
         /// <summary>
         /// 实例删除保护标签，1: 已开启删除保护，0: 未开启删除保护
         /// </summary>
-        [JsonProperty("ProtectedProperty")]
+        [Newtonsoft.Json.JsonProperty("ProtectedProperty")]
         public long? ProtectedProperty{ get; set; }
 
 

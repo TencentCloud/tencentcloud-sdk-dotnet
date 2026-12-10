@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribeRecordUserIds : AbstractModel
+    public class SubscribeRecordUserIds : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订阅音频流黑名单，指定不订阅哪几个UserId的音频流，例如["1", "2", "3"], 代表不订阅UserId 1，2，3的音频流。默认不填订阅房间内所有音频流，订阅列表用户数不超过20。
         /// 注意：只能同时设置UnSubscribeAudioUserIds、SubscribeAudioUserIds 其中1个参数
         /// </summary>
-        [JsonProperty("UnSubscribeUserIds")]
+        [Newtonsoft.Json.JsonProperty("UnSubscribeUserIds")]
         public string[] UnSubscribeUserIds{ get; set; }
 
         /// <summary>
         /// 订阅音频流白名单，指定订阅哪几个UserId的音频流，例如["1", "2", "3"], 代表订阅UserId 1，2，3的音频流。默认不填订阅房间内所有音频流，订阅列表用户数不超过20。
         /// 注意：只能同时设置UnSubscribeAudioUserIds、SubscribeAudioUserIds 其中1个参数。
         /// </summary>
-        [JsonProperty("SubscribeUserIds")]
+        [Newtonsoft.Json.JsonProperty("SubscribeUserIds")]
         public string[] SubscribeUserIds{ get; set; }
 
 

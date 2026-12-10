@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceSet : AbstractModel
+    public class InstanceSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库模式
         /// </summary>
-        [JsonProperty("DbMode")]
+        [Newtonsoft.Json.JsonProperty("DbMode")]
         public string DbMode{ get; set; }
 
         /// <summary>
         /// cpu核数
         /// </summary>
-        [JsonProperty("InstanceCpu")]
+        [Newtonsoft.Json.JsonProperty("InstanceCpu")]
         public long? InstanceCpu{ get; set; }
 
         /// <summary>
         /// 实例类型
         /// </summary>
-        [JsonProperty("InstanceDeviceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceDeviceType")]
         public string InstanceDeviceType{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 内存
         /// </summary>
-        [JsonProperty("InstanceMemory")]
+        [Newtonsoft.Json.JsonProperty("InstanceMemory")]
         public long? InstanceMemory{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例角色
         /// </summary>
-        [JsonProperty("InstanceRole")]
+        [Newtonsoft.Json.JsonProperty("InstanceRole")]
         public string InstanceRole{ get; set; }
 
         /// <summary>
         /// 实例状态
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// 状态描述
         /// </summary>
-        [JsonProperty("InstanceStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatusDesc")]
         public string InstanceStatusDesc{ get; set; }
 
         /// <summary>
         /// 硬盘
         /// </summary>
-        [JsonProperty("InstanceStorage")]
+        [Newtonsoft.Json.JsonProperty("InstanceStorage")]
         public long? InstanceStorage{ get; set; }
 
         /// <summary>
         /// 硬盘类型
         /// </summary>
-        [JsonProperty("InstanceStorageType")]
+        [Newtonsoft.Json.JsonProperty("InstanceStorageType")]
         public string InstanceStorageType{ get; set; }
 
         /// <summary>
         /// 引擎类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 持续的时间
         /// </summary>
-        [JsonProperty("MaintainDuration")]
+        [Newtonsoft.Json.JsonProperty("MaintainDuration")]
         public long? MaintainDuration{ get; set; }
 
         /// <summary>
         /// 执行开始时间(距离0点的秒数)
         /// </summary>
-        [JsonProperty("MaintainStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaintainStartTime")]
         public long? MaintainStartTime{ get; set; }
 
         /// <summary>
         /// 可以执行的时间，枚举值：["Mon","Tue","Wed","Thu","Fri", "Sat", "Sun"]
         /// </summary>
-        [JsonProperty("MaintainWeekDays")]
+        [Newtonsoft.Json.JsonProperty("MaintainWeekDays")]
         public string[] MaintainWeekDays{ get; set; }
 
         /// <summary>
         /// 节点列表
         /// </summary>
-        [JsonProperty("NodeList")]
+        [Newtonsoft.Json.JsonProperty("NodeList")]
         public string[] NodeList{ get; set; }
 
         /// <summary>
         /// 实例任务
         /// </summary>
-        [JsonProperty("InstanceTasks")]
+        [Newtonsoft.Json.JsonProperty("InstanceTasks")]
         public ObjectTask[] InstanceTasks{ get; set; }
 
 

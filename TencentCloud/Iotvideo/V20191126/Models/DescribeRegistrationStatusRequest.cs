@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRegistrationStatusRequest : AbstractModel
+    public class DescribeRegistrationStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 终端用户的唯一ID列表，0<元素数量<=100
         /// </summary>
-        [JsonProperty("CunionIds")]
+        [Newtonsoft.Json.JsonProperty("CunionIds")]
         public string[] CunionIds{ get; set; }
 
 

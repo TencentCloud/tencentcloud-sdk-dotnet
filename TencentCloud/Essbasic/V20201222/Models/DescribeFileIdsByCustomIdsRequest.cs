@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFileIdsByCustomIdsRequest : AbstractModel
+    public class DescribeFileIdsByCustomIdsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息, OrganizationId必填
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 用户自定义ID
         /// </summary>
-        [JsonProperty("CustomIds")]
+        [Newtonsoft.Json.JsonProperty("CustomIds")]
         public string[] CustomIds{ get; set; }
 
 

@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimpleCFSConfig : AbstractModel
+    public class SimpleCFSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>cfs的实例的ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>存储的路径</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>评测集类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>评测集名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>本评测集使用时的推理参数</p>
         /// </summary>
-        [JsonProperty("InferParam")]
+        [Newtonsoft.Json.JsonProperty("InferParam")]
         public string InferParam{ get; set; }
 
         /// <summary>
         /// <p>裁判模型打分代码环境变量</p>
         /// </summary>
-        [JsonProperty("JudgingFrameworkEnvs")]
+        [Newtonsoft.Json.JsonProperty("JudgingFrameworkEnvs")]
         public EvaluationFrameworkEnv[] JudgingFrameworkEnvs{ get; set; }
 
         /// <summary>
         /// <p>数据集-指标配置的ID（非内置评测集必传）</p>
         /// </summary>
-        [JsonProperty("DatasetMetricsId")]
+        [Newtonsoft.Json.JsonProperty("DatasetMetricsId")]
         public string DatasetMetricsId{ get; set; }
 
         /// <summary>
         /// <p>本数据集已配置的指标的指标名：后端返回用</p>
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
         /// <summary>
         /// <p>COS物料</p>
         /// </summary>
-        [JsonProperty("CosPathInfo")]
+        [Newtonsoft.Json.JsonProperty("CosPathInfo")]
         public CosPathInfo CosPathInfo{ get; set; }
 
         /// <summary>
         /// <p>评测集包含推理结果的模型名称</p>
         /// </summary>
-        [JsonProperty("InferredForModels")]
+        [Newtonsoft.Json.JsonProperty("InferredForModels")]
         public string[] InferredForModels{ get; set; }
 
         /// <summary>
         /// <p>自定义评测任务配置</p>
         /// </summary>
-        [JsonProperty("CustomSpec")]
+        [Newtonsoft.Json.JsonProperty("CustomSpec")]
         public EvaluationCustomSpec CustomSpec{ get; set; }
 
         /// <summary>
         /// <p>待评测的文件名，为空默认为评测目录下所有文件</p>
         /// </summary>
-        [JsonProperty("FileRelativePaths")]
+        [Newtonsoft.Json.JsonProperty("FileRelativePaths")]
         public string[] FileRelativePaths{ get; set; }
 
         /// <summary>
         /// <p>GooseFS配置</p>
         /// </summary>
-        [JsonProperty("GooseFSSource")]
+        [Newtonsoft.Json.JsonProperty("GooseFSSource")]
         public GooseFS GooseFSSource{ get; set; }
 
         /// <summary>
         /// GooseFSx 配置
         /// </summary>
-        [JsonProperty("GooseFSx")]
+        [Newtonsoft.Json.JsonProperty("GooseFSx")]
         public GooseFSx GooseFSx{ get; set; }
 
         /// <summary>
         /// GooseFSx 客户端集群 ID
         /// </summary>
-        [JsonProperty("GooseFSxClientClusterId")]
+        [Newtonsoft.Json.JsonProperty("GooseFSxClientClusterId")]
         public string GooseFSxClientClusterId{ get; set; }
 
         /// <summary>
         /// CLS 日志数据拉取配置 【后端校验】Type = `CLS_LOG` 时必填；拉取结果保存到本 Input 的 CosPathInfo
         /// </summary>
-        [JsonProperty("LogPullConfig")]
+        [Newtonsoft.Json.JsonProperty("LogPullConfig")]
         public LogPullConfig LogPullConfig{ get; set; }
 
         /// <summary>
         /// CLS 日志数据拉取目标存储类型 【后端校验】Type = `CLS_LOG` 时必填
         /// </summary>
-        [JsonProperty("LogPullTargetStorageType")]
+        [Newtonsoft.Json.JsonProperty("LogPullTargetStorageType")]
         public string LogPullTargetStorageType{ get; set; }
 
 

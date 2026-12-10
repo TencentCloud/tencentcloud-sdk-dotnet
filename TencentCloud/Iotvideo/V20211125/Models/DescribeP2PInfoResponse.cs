@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeP2PInfoResponse : AbstractModel
+    public class DescribeP2PInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// xp2pinfo信息
         /// </summary>
-        [JsonProperty("P2PInfo")]
+        [Newtonsoft.Json.JsonProperty("P2PInfo")]
         public string P2PInfo{ get; set; }
 
         /// <summary>
         /// 上报时间
         /// </summary>
-        [JsonProperty("ReportTime")]
+        [Newtonsoft.Json.JsonProperty("ReportTime")]
         public long? ReportTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

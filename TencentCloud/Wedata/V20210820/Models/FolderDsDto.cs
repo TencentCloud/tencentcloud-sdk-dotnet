@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FolderDsDto : AbstractModel
+    public class FolderDsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件夹id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>文件夹名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>所属项目id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>父文件夹id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentsFolderId")]
+        [Newtonsoft.Json.JsonProperty("ParentsFolderId")]
         public string ParentsFolderId{ get; set; }
 
         /// <summary>
         /// <p>工作流总数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// <p>工作流列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Workflows")]
+        [Newtonsoft.Json.JsonProperty("Workflows")]
         public WorkflowCanvasOpsDto[] Workflows{ get; set; }
 
         /// <summary>
         /// <p>子文件夹总数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalFolders")]
+        [Newtonsoft.Json.JsonProperty("TotalFolders")]
         public long? TotalFolders{ get; set; }
 
         /// <summary>
         /// <p>子文件夹列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Folders")]
+        [Newtonsoft.Json.JsonProperty("Folders")]
         public FolderDsDto[] Folders{ get; set; }
 
         /// <summary>
         /// <p>搜索类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FindType")]
+        [Newtonsoft.Json.JsonProperty("FindType")]
         public string FindType{ get; set; }
 
         /// <summary>
         /// <p>用户对该资源的最高权限</p><p>枚举值：</p><ul><li>NO_PERMISSIONS： 无权限</li><li>CAN_VIEW： 只读权限</li><li>CAN_MANAGE： 管理权限</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public string Privilege{ get; set; }
 
 

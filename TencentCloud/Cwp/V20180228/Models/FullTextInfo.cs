@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FullTextInfo : AbstractModel
+    public class FullTextInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否大小写敏感
         /// </summary>
-        [JsonProperty("CaseSensitive")]
+        [Newtonsoft.Json.JsonProperty("CaseSensitive")]
         public bool? CaseSensitive{ get; set; }
 
         /// <summary>
         /// 分词符
         /// </summary>
-        [JsonProperty("Tokenizer")]
+        [Newtonsoft.Json.JsonProperty("Tokenizer")]
         public string Tokenizer{ get; set; }
 
         /// <summary>
         /// 是否包含中文
         /// </summary>
-        [JsonProperty("ContainZH")]
+        [Newtonsoft.Json.JsonProperty("ContainZH")]
         public bool? ContainZH{ get; set; }
 
 

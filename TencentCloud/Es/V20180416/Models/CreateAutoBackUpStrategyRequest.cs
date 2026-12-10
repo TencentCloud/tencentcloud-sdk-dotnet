@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAutoBackUpStrategyRequest : AbstractModel
+    public class CreateAutoBackUpStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 策略信息
         /// </summary>
-        [JsonProperty("CosBackup")]
+        [Newtonsoft.Json.JsonProperty("CosBackup")]
         public CosBackup CosBackup{ get; set; }
 
 

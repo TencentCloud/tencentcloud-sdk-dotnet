@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyAddress : AbstractModel
+    public class ProxyAddress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Proxy 接入地址 ID</p>
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
         /// <p>Proxy 接入地址 IP</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>Proxy 接入地址端口</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// <p>VPC ID</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网 ID</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>接入地址描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>是否开启连接池：0-未开启，1-开启</p>
         /// </summary>
-        [JsonProperty("ConnectionPool")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPool")]
         public bool? ConnectionPool{ get; set; }
 
         /// <summary>
         /// <p>路由列表</p>
         /// </summary>
-        [JsonProperty("Routes")]
+        [Newtonsoft.Json.JsonProperty("Routes")]
         public ProxyRoute[] Routes{ get; set; }
 
         /// <summary>
         /// <p>连接池大小</p>
         /// </summary>
-        [JsonProperty("ConnectionPoolLimit")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolLimit")]
         public ulong? ConnectionPoolLimit{ get; set; }
 
         /// <summary>
         /// <p>读写分离开关。启用后 proxy 将读请求分发到只读节点，写请求仍走主节点。</p>
         /// </summary>
-        [JsonProperty("RwSplitEnable")]
+        [Newtonsoft.Json.JsonProperty("RwSplitEnable")]
         public bool? RwSplitEnable{ get; set; }
 
         /// <summary>
         /// <p>权重模式</p><p>枚举值：</p><ul><li>system： 系统自动分配</li><li>custom： 用户自定义权重</li></ul>
         /// </summary>
-        [JsonProperty("WeightMode")]
+        [Newtonsoft.Json.JsonProperty("WeightMode")]
         public string WeightMode{ get; set; }
 
         /// <summary>
         /// <p>新增只读是否自动加入读写分离</p>
         /// </summary>
-        [JsonProperty("RoAutoAdd")]
+        [Newtonsoft.Json.JsonProperty("RoAutoAdd")]
         public bool? RoAutoAdd{ get; set; }
 
         /// <summary>
         /// <p>延迟剔除开关</p>
         /// </summary>
-        [JsonProperty("LatencyRemove")]
+        [Newtonsoft.Json.JsonProperty("LatencyRemove")]
         public bool? LatencyRemove{ get; set; }
 
         /// <summary>
         /// <p>延迟剔除阈值</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("LatencyRemoveTime")]
+        [Newtonsoft.Json.JsonProperty("LatencyRemoveTime")]
         public ulong? LatencyRemoveTime{ get; set; }
 
         /// <summary>
         /// <p>最小保留路由数。在延迟/故障剔除时，至少保留的路由数量，防止所有节点被剔除导致服务不可用。</p>
         /// </summary>
-        [JsonProperty("MinRouteNum")]
+        [Newtonsoft.Json.JsonProperty("MinRouteNum")]
         public ulong? MinRouteNum{ get; set; }
 
         /// <summary>
         /// <p>只读全部异常时是否回切到主</p>
         /// </summary>
-        [JsonProperty("FailOver")]
+        [Newtonsoft.Json.JsonProperty("FailOver")]
         public bool? FailOver{ get; set; }
 
         /// <summary>
         /// <p>负载均衡策略</p><p>枚举值：</p><ul><li>0： 按活跃连接数(默认)</li><li>1： 按请求数</li></ul>
         /// </summary>
-        [JsonProperty("LoadBalancePolicy")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancePolicy")]
         public long? LoadBalancePolicy{ get; set; }
 
 

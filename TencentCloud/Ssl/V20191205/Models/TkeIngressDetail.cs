@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TkeIngressDetail : AbstractModel
+    public class TkeIngressDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ingress名称
         /// </summary>
-        [JsonProperty("IngressName")]
+        [Newtonsoft.Json.JsonProperty("IngressName")]
         public string IngressName{ get; set; }
 
         /// <summary>
         /// tls域名列表
         /// </summary>
-        [JsonProperty("TlsDomains")]
+        [Newtonsoft.Json.JsonProperty("TlsDomains")]
         public string[] TlsDomains{ get; set; }
 
         /// <summary>
         /// ingress域名列表
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
 

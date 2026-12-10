@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttackLogInfo : AbstractModel
+    public class AttackLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 攻击日志的详情内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// CLS返回内容
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// CLS返回内容
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// CLS返回内容
         /// </summary>
-        [JsonProperty("TimeStamp")]
+        [Newtonsoft.Json.JsonProperty("TimeStamp")]
         public string TimeStamp{ get; set; }
 
 

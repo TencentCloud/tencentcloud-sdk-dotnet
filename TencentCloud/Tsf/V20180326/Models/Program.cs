@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Program : AbstractModel
+    public class Program : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据集ID
         /// </summary>
-        [JsonProperty("ProgramId")]
+        [Newtonsoft.Json.JsonProperty("ProgramId")]
         public string ProgramId{ get; set; }
 
         /// <summary>
         /// 数据集名称
         /// </summary>
-        [JsonProperty("ProgramName")]
+        [Newtonsoft.Json.JsonProperty("ProgramName")]
         public string ProgramName{ get; set; }
 
         /// <summary>
         /// 数据集描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProgramDesc")]
+        [Newtonsoft.Json.JsonProperty("ProgramDesc")]
         public string ProgramDesc{ get; set; }
 
         /// <summary>
         /// 删除标识，true: 可以删除; false: 不可删除
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeleteFlag")]
+        [Newtonsoft.Json.JsonProperty("DeleteFlag")]
         public bool? DeleteFlag{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public long? CreationTime{ get; set; }
 
         /// <summary>
         /// 最后更新时间
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public long? LastUpdateTime{ get; set; }
 
         /// <summary>
         /// 数据项列表，无值时返回空数组
         /// </summary>
-        [JsonProperty("ProgramItemList")]
+        [Newtonsoft.Json.JsonProperty("ProgramItemList")]
         public ProgramItem[] ProgramItemList{ get; set; }
 
 

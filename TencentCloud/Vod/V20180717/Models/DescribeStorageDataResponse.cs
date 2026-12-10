@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStorageDataResponse : AbstractModel
+    public class DescribeStorageDataResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前媒体总量。
         /// </summary>
-        [JsonProperty("MediaCount")]
+        [Newtonsoft.Json.JsonProperty("MediaCount")]
         public ulong? MediaCount{ get; set; }
 
         /// <summary>
         /// 当前总存储量，单位是字节。
         /// </summary>
-        [JsonProperty("TotalStorage")]
+        [Newtonsoft.Json.JsonProperty("TotalStorage")]
         public ulong? TotalStorage{ get; set; }
 
         /// <summary>
         /// 当前标准存储量，单位是字节。
         /// </summary>
-        [JsonProperty("StandardStorage")]
+        [Newtonsoft.Json.JsonProperty("StandardStorage")]
         public ulong? StandardStorage{ get; set; }
 
         /// <summary>
         /// 当前低频存储量，单位是字节。
         /// </summary>
-        [JsonProperty("InfrequentStorage")]
+        [Newtonsoft.Json.JsonProperty("InfrequentStorage")]
         public ulong? InfrequentStorage{ get; set; }
 
         /// <summary>
         /// 当前归档存储量，单位是字节。
         /// </summary>
-        [JsonProperty("ArchiveStorage")]
+        [Newtonsoft.Json.JsonProperty("ArchiveStorage")]
         public ulong? ArchiveStorage{ get; set; }
 
         /// <summary>
         /// 当前深度归档存储量，单位是字节。
         /// </summary>
-        [JsonProperty("DeepArchiveStorage")]
+        [Newtonsoft.Json.JsonProperty("DeepArchiveStorage")]
         public ulong? DeepArchiveStorage{ get; set; }
 
         /// <summary>
         /// 各计费区域的存储用量。
         /// </summary>
-        [JsonProperty("StorageStat")]
+        [Newtonsoft.Json.JsonProperty("StorageStat")]
         public StorageStatData[] StorageStat{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

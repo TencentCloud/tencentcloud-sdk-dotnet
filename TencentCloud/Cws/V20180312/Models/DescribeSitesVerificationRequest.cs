@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSitesVerificationRequest : AbstractModel
+    public class DescribeSitesVerificationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点的url列表
         /// </summary>
-        [JsonProperty("Urls")]
+        [Newtonsoft.Json.JsonProperty("Urls")]
         public string[] Urls{ get; set; }
 
 

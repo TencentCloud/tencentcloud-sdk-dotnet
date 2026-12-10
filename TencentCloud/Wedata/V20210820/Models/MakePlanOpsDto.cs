@@ -17,306 +17,304 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MakePlanOpsDto : AbstractModel
+    public class MakePlanOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>补录计划ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// <p>补录计划名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MakeName")]
+        [Newtonsoft.Json.JsonProperty("MakeName")]
         public string MakeName{ get; set; }
 
         /// <summary>
         /// <p>项目ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>补录是否检查父任务状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckParent")]
+        [Newtonsoft.Json.JsonProperty("CheckParent")]
         public bool? CheckParent{ get; set; }
 
         /// <summary>
         /// <p>是否使用任务原有自依赖配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SameSelfDependType")]
+        [Newtonsoft.Json.JsonProperty("SameSelfDependType")]
         public bool? SameSelfDependType{ get; set; }
 
         /// <summary>
         /// <p>并行度，在SameSelfDependType为false时生效</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParallelNum")]
+        [Newtonsoft.Json.JsonProperty("ParallelNum")]
         public long? ParallelNum{ get; set; }
 
         /// <summary>
         /// <p>补录实例生成周期是否修改</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SameCycle")]
+        [Newtonsoft.Json.JsonProperty("SameCycle")]
         public bool? SameCycle{ get; set; }
 
         /// <summary>
         /// <p>调度周期转换方式-原始周期类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceTaskCycle")]
+        [Newtonsoft.Json.JsonProperty("SourceTaskCycle")]
         public string SourceTaskCycle{ get; set; }
 
         /// <summary>
         /// <p>调度周期转换方式-目标周期类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetTaskCycle")]
+        [Newtonsoft.Json.JsonProperty("TargetTaskCycle")]
         public string TargetTaskCycle{ get; set; }
 
         /// <summary>
         /// <p>调度周期转换方式-目标周期类型指定时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetTaskAction")]
+        [Newtonsoft.Json.JsonProperty("TargetTaskAction")]
         public long? TargetTaskAction{ get; set; }
 
         /// <summary>
         /// <p>补录实例自定义参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MapParamList")]
+        [Newtonsoft.Json.JsonProperty("MapParamList")]
         public StrToStrMap[] MapParamList{ get; set; }
 
         /// <summary>
         /// <p>补录扩展属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MakeExtList")]
+        [Newtonsoft.Json.JsonProperty("MakeExtList")]
         public StrToStrMap[] MakeExtList{ get; set; }
 
         /// <summary>
         /// <p>创建人ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatorId")]
+        [Newtonsoft.Json.JsonProperty("CreatorId")]
         public string CreatorId{ get; set; }
 
         /// <summary>
         /// <p>创建人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>补录任务ID集合</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string[] TaskIdList{ get; set; }
 
         /// <summary>
         /// <p>补录计划日期范围</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MakeDatetimeList")]
+        [Newtonsoft.Json.JsonProperty("MakeDatetimeList")]
         public CreateMakeDatetimeInfo[] MakeDatetimeList{ get; set; }
 
         /// <summary>
         /// <p>补录计划说明</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>补录指定的调度资源组（ID）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchedulerResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("SchedulerResourceGroup")]
         public string SchedulerResourceGroup{ get; set; }
 
         /// <summary>
         /// <p>补录指定的调度资源组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchedulerResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("SchedulerResourceGroupName")]
         public string SchedulerResourceGroupName{ get; set; }
 
         /// <summary>
         /// <p>补录指定的集成资源组（ID）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntegrationResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroup")]
         public string IntegrationResourceGroup{ get; set; }
 
         /// <summary>
         /// <p>补录指定的集成资源组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntegrationResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroupName")]
         public string IntegrationResourceGroupName{ get; set; }
 
         /// <summary>
         /// <p>补录计划任务数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskCount")]
+        [Newtonsoft.Json.JsonProperty("TaskCount")]
         public long? TaskCount{ get; set; }
 
         /// <summary>
         /// <p>补录计划实例完成百分数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompletePercent")]
+        [Newtonsoft.Json.JsonProperty("CompletePercent")]
         public long? CompletePercent{ get; set; }
 
         /// <summary>
         /// <p>补录计划实例成功百分数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessPercent")]
+        [Newtonsoft.Json.JsonProperty("SuccessPercent")]
         public long? SuccessPercent{ get; set; }
 
         /// <summary>
         /// <p>补录检查父任务类型。取值范围：</p><li> NONE: 全部不检查 </li><li> ALL: 检查全部上游父任务 </li><li> MAKE_SCOPE: 只在（当前补录计划）选中任务中检查 </li>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckParentType")]
+        [Newtonsoft.Json.JsonProperty("CheckParentType")]
         public string CheckParentType{ get; set; }
 
         /// <summary>
         /// <p>是否和原任务保持相同工作流自依赖属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SameSelfWorkflowDependType")]
+        [Newtonsoft.Json.JsonProperty("SameSelfWorkflowDependType")]
         public bool? SameSelfWorkflowDependType{ get; set; }
 
         /// <summary>
         /// <p>工作流自依赖类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SelfWorkflowDependency")]
+        [Newtonsoft.Json.JsonProperty("SelfWorkflowDependency")]
         public string SelfWorkflowDependency{ get; set; }
 
         /// <summary>
         /// <p>补录时间顺序<br>NORMAL： 正常<br>ORDER ： 按照实例时间顺序执行<br>REVERSE： 实例数据时间逆序</p>
         /// </summary>
-        [JsonProperty("MakeDataTimeOrder")]
+        [Newtonsoft.Json.JsonProperty("MakeDataTimeOrder")]
         public string MakeDataTimeOrder{ get; set; }
 
         /// <summary>
         /// <p>补录时间范围的时区</p>
         /// </summary>
-        [JsonProperty("ScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeZone")]
         public string ScheduleTimeZone{ get; set; }
 
         /// <summary>
         /// <p>执行应用参数</p>
         /// </summary>
-        [JsonProperty("AppParam")]
+        [Newtonsoft.Json.JsonProperty("AppParam")]
         public string AppParam{ get; set; }
 
         /// <summary>
         /// <p>补录计划时间范围的类型：<br>DATA_TIME：实例数据时间；SCHEDULE_TIME 计划调度时间</p>
         /// </summary>
-        [JsonProperty("TimeType")]
+        [Newtonsoft.Json.JsonProperty("TimeType")]
         public string TimeType{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>失败百分比</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailurePercent")]
+        [Newtonsoft.Json.JsonProperty("FailurePercent")]
         public long? FailurePercent{ get; set; }
 
         /// <summary>
         /// <p>补录计划的告警规则</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmRule")]
+        [Newtonsoft.Json.JsonProperty("AlarmRule")]
         public MakePlanAlarmRule AlarmRule{ get; set; }
 
         /// <summary>
         /// <p>运行类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunType")]
+        [Newtonsoft.Json.JsonProperty("RunType")]
         public long? RunType{ get; set; }
 
         /// <summary>
         /// <p>定时运行时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunDateTime")]
+        [Newtonsoft.Json.JsonProperty("RunDateTime")]
         public string RunDateTime{ get; set; }
 
         /// <summary>
         /// <p>定时补录计划 或者 指定时间段补录 执行时间点的时区</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("RunScheduleTimeZone")]
         public string RunScheduleTimeZone{ get; set; }
 
         /// <summary>
         /// <p>指定时间段补录开始时间</p><p>参数格式：00:00 - 23:59</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunScheduleRangeStartTime")]
+        [Newtonsoft.Json.JsonProperty("RunScheduleRangeStartTime")]
         public string RunScheduleRangeStartTime{ get; set; }
 
         /// <summary>
         /// <p>指定时间段补录结束时间</p><p>参数格式：00:00 - 23:59</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunScheduleRangeEndTime")]
+        [Newtonsoft.Json.JsonProperty("RunScheduleRangeEndTime")]
         public string RunScheduleRangeEndTime{ get; set; }
 
         /// <summary>
         /// <p>指定时间段补录生效日，星期一到星期日，1-7</p><p>枚举值：</p><ul><li>星期一： 1</li><li>星期二： 2</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunScheduleRangeWeekDays")]
+        [Newtonsoft.Json.JsonProperty("RunScheduleRangeWeekDays")]
         public long?[] RunScheduleRangeWeekDays{ get; set; }
 
         /// <summary>
         /// <p>资源权限</p><p>枚举值：</p><ul><li>NO_PERMISSIONS： 无权限</li><li>CAN_VIEW： 可见</li><li>CAN_MANAGE： 可管理</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public string Privilege{ get; set; }
 
 

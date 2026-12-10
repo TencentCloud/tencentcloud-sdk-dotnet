@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Target : AbstractModel
+    public class Target : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目标类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>事件集ID</p>
         /// </summary>
-        [JsonProperty("EventBusId")]
+        [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }
 
         /// <summary>
         /// <p>目标ID</p>
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
         /// <p>目标描述</p>
         /// </summary>
-        [JsonProperty("TargetDescription")]
+        [Newtonsoft.Json.JsonProperty("TargetDescription")]
         public TargetDescription TargetDescription{ get; set; }
 
         /// <summary>
         /// <p>事件规则ID</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>开启批量投递使能</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableBatchDelivery")]
+        [Newtonsoft.Json.JsonProperty("EnableBatchDelivery")]
         public bool? EnableBatchDelivery{ get; set; }
 
         /// <summary>
         /// <p>批量投递最长等待时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BatchTimeout")]
+        [Newtonsoft.Json.JsonProperty("BatchTimeout")]
         public long? BatchTimeout{ get; set; }
 
         /// <summary>
         /// <p>批量投递最大事件条数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BatchEventCount")]
+        [Newtonsoft.Json.JsonProperty("BatchEventCount")]
         public long? BatchEventCount{ get; set; }
 
 

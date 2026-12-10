@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllDeviceListRequest : AbstractModel
+    public class DescribeAllDeviceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移量，默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 限制，默认200
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 设备名称，需要模糊匹配设备名称时为必填
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// DeviceId列表，需要精确查找设备时为必填
         /// </summary>
-        [JsonProperty("DeviceIds")]
+        [Newtonsoft.Json.JsonProperty("DeviceIds")]
         public string[] DeviceIds{ get; set; }
 
         /// <summary>
         /// 设备类型过滤，设备类型，1：国标VMS设备(公有云不支持此类型)，2：国标IPC设备，3：国标NVR设备，9：智能告警设备(公有云不支持此类型)
         /// </summary>
-        [JsonProperty("DeviceTypes")]
+        [Newtonsoft.Json.JsonProperty("DeviceTypes")]
         public long?[] DeviceTypes{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunOption : AbstractModel
+    public class RunOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,37 +27,37 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - ContinueWhilePossible
         /// - NoNewCalls
         /// </summary>
-        [JsonProperty("FailureMode")]
+        [Newtonsoft.Json.JsonProperty("FailureMode")]
         public string FailureMode{ get; set; }
 
         /// <summary>
         /// 是否使用Call-Caching功能。
         /// </summary>
-        [JsonProperty("UseCallCache")]
+        [Newtonsoft.Json.JsonProperty("UseCallCache")]
         public bool? UseCallCache{ get; set; }
 
         /// <summary>
         /// 是否使用错误挂起功能。
         /// </summary>
-        [JsonProperty("UseErrorOnHold")]
+        [Newtonsoft.Json.JsonProperty("UseErrorOnHold")]
         public bool? UseErrorOnHold{ get; set; }
 
         /// <summary>
         /// 输出归档COS路径。
         /// </summary>
-        [JsonProperty("FinalWorkflowOutputsDir")]
+        [Newtonsoft.Json.JsonProperty("FinalWorkflowOutputsDir")]
         public string FinalWorkflowOutputsDir{ get; set; }
 
         /// <summary>
         /// 是否使用相对目录归档输出。
         /// </summary>
-        [JsonProperty("UseRelativeOutputPaths")]
+        [Newtonsoft.Json.JsonProperty("UseRelativeOutputPaths")]
         public bool? UseRelativeOutputPaths{ get; set; }
 
         /// <summary>
         /// 是否添加运行信息到输出目录中
         /// </summary>
-        [JsonProperty("AddRunInfoToOutputDir")]
+        [Newtonsoft.Json.JsonProperty("AddRunInfoToOutputDir")]
         public bool? AddRunInfoToOutputDir{ get; set; }
 
 

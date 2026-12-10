@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMediaRequest : AbstractModel
+    public class DeleteMediaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒资文件在系统中的ID
         /// </summary>
-        [JsonProperty("MediaId")]
+        [Newtonsoft.Json.JsonProperty("MediaId")]
         public string MediaId{ get; set; }
 
 

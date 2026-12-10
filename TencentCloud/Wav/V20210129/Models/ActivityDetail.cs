@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActivityDetail : AbstractModel
+    public class ActivityDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 活动id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public long? ActivityId{ get; set; }
 
         /// <summary>
         /// 活动名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActivityName")]
+        [Newtonsoft.Json.JsonProperty("ActivityName")]
         public string ActivityName{ get; set; }
 
         /// <summary>
         /// 活动状态，10:未开始状态、20:已开始（进行中）状态、30:已结束状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActivityState")]
+        [Newtonsoft.Json.JsonProperty("ActivityState")]
         public long? ActivityState{ get; set; }
 
         /// <summary>
         /// 活动类型，100:留资活动
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActivityType")]
+        [Newtonsoft.Json.JsonProperty("ActivityType")]
         public long? ActivityType{ get; set; }
 
         /// <summary>
         /// 活动开始时间戳，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 活动结束时间戳，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 活动主图
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MainPhoto")]
+        [Newtonsoft.Json.JsonProperty("MainPhoto")]
         public string MainPhoto{ get; set; }
 
         /// <summary>
         /// 协议编号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivacyAgreementId")]
+        [Newtonsoft.Json.JsonProperty("PrivacyAgreementId")]
         public string PrivacyAgreementId{ get; set; }
 
         /// <summary>
         /// 活动更新时间戳，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// 活动数据列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActivityDataList")]
+        [Newtonsoft.Json.JsonProperty("ActivityDataList")]
         public string ActivityDataList{ get; set; }
 
 

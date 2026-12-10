@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ViewInfo : AbstractModel
+    public class ViewInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 字段信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public ColumnInfo[] Columns{ get; set; }
 
         /// <summary>
         /// 属性值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public KVPair[] Properties{ get; set; }
 
         /// <summary>
         /// 编辑者
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Audit")]
+        [Newtonsoft.Json.JsonProperty("Audit")]
         public Audit Audit{ get; set; }
 
         /// <summary>
         /// owner信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaOwner")]
+        [Newtonsoft.Json.JsonProperty("MetaOwner")]
         public MetaOwner MetaOwner{ get; set; }
 
         /// <summary>
         /// 资产全局唯一ID
         /// </summary>
-        [JsonProperty("AssetGuid")]
+        [Newtonsoft.Json.JsonProperty("AssetGuid")]
         public string AssetGuid{ get; set; }
 
         /// <summary>
         /// 当前用户对该实体的权限信息
         /// </summary>
-        [JsonProperty("PermissionDetail")]
+        [Newtonsoft.Json.JsonProperty("PermissionDetail")]
         public PermissionDetail PermissionDetail{ get; set; }
 
         /// <summary>
         /// 标签信息列表。注意：仅当请求中 FetchTags=true 时返回，默认不返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public CommonTagInfo[] Tags{ get; set; }
 
 

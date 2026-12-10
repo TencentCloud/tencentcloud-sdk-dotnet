@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiInfoList : AbstractModel
+    public class ApiInfoList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API列表
         /// </summary>
-        [JsonProperty("ApiInfo")]
+        [Newtonsoft.Json.JsonProperty("ApiInfo")]
         public ApiInfo[] ApiInfo{ get; set; }
 
         /// <summary>
         /// 数据总条数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

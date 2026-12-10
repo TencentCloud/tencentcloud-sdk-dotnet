@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetLoadBalancerClsLogRequest : AbstractModel
+    public class SetLoadBalancerClsLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例 ID，可以通过 [DescribeLoadBalancers](https://cloud.tencent.com/document/product/1108/48459) 接口查询。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Clb.V20180317.Models
         /// <li>增加和更新日志主题时可调用 [DescribeLogsets](https://cloud.tencent.com/document/product/614/58624) 接口获取日志集 ID。</li>
         /// <li>删除日志主题时，此参数填写为**空字符串**即可。</li>
         /// </summary>
-        [JsonProperty("LogSetId")]
+        [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Clb.V20180317.Models
         /// <li>增加和更新日志主题时可调用 [DescribeTopics](https://cloud.tencent.com/document/product/614/56454) 接口获取日志主题 ID。</li>
         /// <li>删除日志主题时，此参数填写为**空字符串**即可。</li>
         /// </summary>
-        [JsonProperty("LogTopicId")]
+        [Newtonsoft.Json.JsonProperty("LogTopicId")]
         public string LogTopicId{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Clb.V20180317.Models
         /// <li>HEALTH：健康检查日志</li>
         /// 默认为ACCESS。
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
 

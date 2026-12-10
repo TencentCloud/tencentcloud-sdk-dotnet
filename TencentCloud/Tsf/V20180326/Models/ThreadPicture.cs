@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThreadPicture : AbstractModel
+    public class ThreadPicture : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总线程数
         /// </summary>
-        [JsonProperty("ThreadCount")]
+        [Newtonsoft.Json.JsonProperty("ThreadCount")]
         public CurvePoint[] ThreadCount{ get; set; }
 
         /// <summary>
         /// 活跃线程数
         /// </summary>
-        [JsonProperty("ThreadActive")]
+        [Newtonsoft.Json.JsonProperty("ThreadActive")]
         public CurvePoint[] ThreadActive{ get; set; }
 
         /// <summary>
         /// 守护线程数 拼写错误，废弃
         /// </summary>
-        [JsonProperty("DeamonThreadCount")]
+        [Newtonsoft.Json.JsonProperty("DeamonThreadCount")]
         [System.Obsolete]
         public CurvePoint[] DeamonThreadCount{ get; set; }
 
         /// <summary>
         /// 守护线程数
         /// </summary>
-        [JsonProperty("DaemonThreadCount")]
+        [Newtonsoft.Json.JsonProperty("DaemonThreadCount")]
         public CurvePoint[] DaemonThreadCount{ get; set; }
 
 

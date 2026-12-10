@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceEventsRequest : AbstractModel
+    public class DescribeInstanceEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置查询事件执行计划的起始日期，查询日期最大跨度30天。
         /// </summary>
-        [JsonProperty("ExecutionStartDate")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStartDate")]
         public string ExecutionStartDate{ get; set; }
 
         /// <summary>
         /// 配置查询事件执行计划的结束日期，查询日期最大跨度30天。
         /// </summary>
-        [JsonProperty("ExecutionEndDate")]
+        [Newtonsoft.Json.JsonProperty("ExecutionEndDate")]
         public string ExecutionEndDate{ get; set; }
 
         /// <summary>
         /// 指定实例 ID。例如：crs-xjhsdj****。请登录[Redis控制台](https://console.cloud.tencent.com/redis)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 默认值：10。
         /// - 取值范围：[1,100]。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 默认值：1。
         /// - 取值范围：大于0 的正整数。
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
@@ -65,13 +63,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - Finished：已全部完成维护的事件。
         /// - Canceled：已取消执行的事件。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
         /// 事件类型，当前仅支持配置实例迁移、资源腾挪、机房裁撤相关的运维操作。该参数仅支持配置为 **InstanceMigration**。
         /// </summary>
-        [JsonProperty("EventTypes")]
+        [Newtonsoft.Json.JsonProperty("EventTypes")]
         public string[] EventTypes{ get; set; }
 
         /// <summary>
@@ -81,7 +79,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - Middle：中等
         /// - Low：一般
         /// </summary>
-        [JsonProperty("Grades")]
+        [Newtonsoft.Json.JsonProperty("Grades")]
         public string[] Grades{ get; set; }
 
 

@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserQuota : AbstractModel
+    public class UserQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定配额类型，包括Uid、Gid、Dir</p>
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
         /// <summary>
         /// <p>UID/GID信息</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>容量硬限制，单位GiB</p>
         /// </summary>
-        [JsonProperty("CapacityHardLimit")]
+        [Newtonsoft.Json.JsonProperty("CapacityHardLimit")]
         public ulong? CapacityHardLimit{ get; set; }
 
         /// <summary>
         /// <p>文件硬限制，单位个</p>
         /// </summary>
-        [JsonProperty("FileHardLimit")]
+        [Newtonsoft.Json.JsonProperty("FileHardLimit")]
         public ulong? FileHardLimit{ get; set; }
 
         /// <summary>
         /// <p>文件系统ID</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>容量使用，单位GiB</p>
         /// </summary>
-        [JsonProperty("CapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("CapacityUsed")]
         public ulong? CapacityUsed{ get; set; }
 
         /// <summary>
         /// <p>文件使用个数，单位个</p>
         /// </summary>
-        [JsonProperty("FileUsed")]
+        [Newtonsoft.Json.JsonProperty("FileUsed")]
         public ulong? FileUsed{ get; set; }
 
         /// <summary>
         /// <p>需设置配额的目录路径，必须以 /cfs/ 开头，代表文件存储实例内部的逻辑路径，而非本地挂载点路径。不同目录之间不可存在包含关系。<br>示例：</p><ul><li>若挂载的是CFS根目录 /，需对挂载路径下的 test1/test2 设置配额，则入参值为 /cfs/test1/test2</li><li>若挂载的是CFS子目录 /subdir，需对挂载路径下的 test1/test2 设置配额，则入参值为 /cfs/subdir/test1/test2</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DirectoryPath")]
+        [Newtonsoft.Json.JsonProperty("DirectoryPath")]
         public string DirectoryPath{ get; set; }
 
         /// <summary>
         /// <p>配置规则状态，inavailable---配置中，available --已生效，deleting--删除中，deleted 已删除，failed--配置失败</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

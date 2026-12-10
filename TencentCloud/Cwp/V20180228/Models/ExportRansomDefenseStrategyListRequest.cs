@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportRansomDefenseStrategyListRequest : AbstractModel
+    public class ExportRansomDefenseStrategyListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,19 +31,19 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>Status - String - 是否必填：否 - 策略状态：0关闭，1开启 </li>
         /// <li>BackupType - String - 是否必填：否 - 备份模式：0-按周;1-按天 </li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// 排序方法 ASC DESC
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 排序字段支持CreateTime、MachineCount
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

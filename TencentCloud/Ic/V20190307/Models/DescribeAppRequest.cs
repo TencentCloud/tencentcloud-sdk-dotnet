@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ic.V20190307.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppRequest : AbstractModel
+    public class DescribeAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 物联卡应用ID
         /// </summary>
-        [JsonProperty("Sdkappid")]
+        [Newtonsoft.Json.JsonProperty("Sdkappid")]
         public long? Sdkappid{ get; set; }
 
 

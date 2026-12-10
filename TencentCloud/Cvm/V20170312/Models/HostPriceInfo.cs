@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostPriceInfo : AbstractModel
+    public class HostPriceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 描述了cdh实例相关的价格信息
         /// </summary>
-        [JsonProperty("HostPrice")]
+        [Newtonsoft.Json.JsonProperty("HostPrice")]
         public ItemPrice HostPrice{ get; set; }
 
 

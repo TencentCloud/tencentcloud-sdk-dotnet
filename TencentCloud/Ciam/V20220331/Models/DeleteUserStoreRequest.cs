@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUserStoreRequest : AbstractModel
+    public class DeleteUserStoreRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户池ID
         /// </summary>
-        [JsonProperty("UserPoolId")]
+        [Newtonsoft.Json.JsonProperty("UserPoolId")]
         public string UserPoolId{ get; set; }
 
 

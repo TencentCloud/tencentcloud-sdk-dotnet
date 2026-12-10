@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReplayMetaRequest : AbstractModel
+    public class DescribeReplayMetaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>回放id</p>
         /// </summary>
-        [JsonProperty("ReplayId")]
+        [Newtonsoft.Json.JsonProperty("ReplayId")]
         public string ReplayId{ get; set; }
 
         /// <summary>
         /// <p>会话id</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>是否仅查询指定录制分片的轻量索引。默认false。为true时必须通过IndexSegmentIds指定1～16个分片ID，返回IndexEntries，不返回录制正文。</p>
         /// </summary>
-        [JsonProperty("IndexOnly")]
+        [Newtonsoft.Json.JsonProperty("IndexOnly")]
         public bool? IndexOnly{ get; set; }
 
         /// <summary>
         /// <p>待查询索引的录制分片ID列表。仅在IndexOnly为true时使用，包含1～16个非负且不重复的分片ID。ProbeMissingIndex为true时仅允许指定一个分片ID。</p>
         /// </summary>
-        [JsonProperty("IndexSegmentIds")]
+        [Newtonsoft.Json.JsonProperty("IndexSegmentIds")]
         public long?[] IndexSegmentIds{ get; set; }
 
         /// <summary>
         /// <p>是否在录制分片缺少索引时进行受限兼容探测。默认false。为true时必须同时设置IndexOnly为true，且IndexSegmentIds仅包含一个分片ID。</p>
         /// </summary>
-        [JsonProperty("ProbeMissingIndex")]
+        [Newtonsoft.Json.JsonProperty("ProbeMissingIndex")]
         public bool? ProbeMissingIndex{ get; set; }
 
 

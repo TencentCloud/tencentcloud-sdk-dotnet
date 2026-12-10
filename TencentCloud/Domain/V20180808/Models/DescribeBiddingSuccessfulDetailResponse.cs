@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBiddingSuccessfulDetailResponse : AbstractModel
+    public class DescribeBiddingSuccessfulDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 得标时间
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("SuccessfulTime")]
+        [Newtonsoft.Json.JsonProperty("SuccessfulTime")]
         public string SuccessfulTime{ get; set; }
 
         /// <summary>
         /// 得标价格 单位元
         /// </summary>
-        [JsonProperty("SuccessfulPrice")]
+        [Newtonsoft.Json.JsonProperty("SuccessfulPrice")]
         public float? SuccessfulPrice{ get; set; }
 
         /// <summary>
         ///  注册时间
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("RegTime")]
+        [Newtonsoft.Json.JsonProperty("RegTime")]
         public string RegTime{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 删除时间
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("DeleteTime")]
+        [Newtonsoft.Json.JsonProperty("DeleteTime")]
         public string DeleteTime{ get; set; }
 
         /// <summary>
         /// 付款结束时间
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("PayEndTime")]
+        [Newtonsoft.Json.JsonProperty("PayEndTime")]
         public string PayEndTime{ get; set; }
 
         /// <summary>
         /// 保证金，是否退款，yes表示退款，no表示不退款
         /// </summary>
-        [JsonProperty("BiddingBondRefund")]
+        [Newtonsoft.Json.JsonProperty("BiddingBondRefund")]
         public string BiddingBondRefund{ get; set; }
 
         /// <summary>
         /// 保证金 单位元
         /// </summary>
-        [JsonProperty("BiddingBondPrice")]
+        [Newtonsoft.Json.JsonProperty("BiddingBondPrice")]
         public float? BiddingBondPrice{ get; set; }
 
         /// <summary>
         /// 状态：5 等待支付 6 等待转移， 7 转移中，8 交易成功，11 尾款阶段持有者索回，12 已违约
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 交割时间
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("ModifyOwnerEndTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyOwnerEndTime")]
         public string ModifyOwnerEndTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

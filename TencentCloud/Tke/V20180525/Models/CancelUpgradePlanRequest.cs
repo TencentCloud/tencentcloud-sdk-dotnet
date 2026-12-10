@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CancelUpgradePlanRequest : AbstractModel
+    public class CancelUpgradePlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// 升级计划ID
         /// </summary>
-        [JsonProperty("PlanID")]
+        [Newtonsoft.Json.JsonProperty("PlanID")]
         public long? PlanID{ get; set; }
 
 

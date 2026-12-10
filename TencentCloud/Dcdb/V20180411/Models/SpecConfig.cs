@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecConfig : AbstractModel
+    public class SpecConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规格机型
         /// </summary>
-        [JsonProperty("Machine")]
+        [Newtonsoft.Json.JsonProperty("Machine")]
         public string Machine{ get; set; }
 
         /// <summary>
         /// 规格列表
         /// </summary>
-        [JsonProperty("SpecConfigInfos")]
+        [Newtonsoft.Json.JsonProperty("SpecConfigInfos")]
         public SpecConfigInfo[] SpecConfigInfos{ get; set; }
 
 

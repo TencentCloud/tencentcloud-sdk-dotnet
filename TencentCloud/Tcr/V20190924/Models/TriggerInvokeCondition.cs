@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerInvokeCondition : AbstractModel
+    public class TriggerInvokeCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 触发方式
         /// </summary>
-        [JsonProperty("InvokeMethod")]
+        [Newtonsoft.Json.JsonProperty("InvokeMethod")]
         public string InvokeMethod{ get; set; }
 
         /// <summary>
         /// 触发表达式
         /// </summary>
-        [JsonProperty("InvokeExpr")]
+        [Newtonsoft.Json.JsonProperty("InvokeExpr")]
         public string InvokeExpr{ get; set; }
 
 

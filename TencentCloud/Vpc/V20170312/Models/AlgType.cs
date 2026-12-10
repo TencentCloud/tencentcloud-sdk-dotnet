@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlgType : AbstractModel
+    public class AlgType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>true：开启Ftp协议Alg功能</li>
         /// <li>false：不开启Ftp协议Alg功能</li>
         /// </summary>
-        [JsonProperty("Ftp")]
+        [Newtonsoft.Json.JsonProperty("Ftp")]
         public bool? Ftp{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>true：开启Sip协议Alg功能</li>
         /// <li>false：不开启Sip协议Alg功能</li>
         /// </summary>
-        [JsonProperty("Sip")]
+        [Newtonsoft.Json.JsonProperty("Sip")]
         public bool? Sip{ get; set; }
 
 

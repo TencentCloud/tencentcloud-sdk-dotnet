@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySearchViewRequest : AbstractModel
+    public class ModifySearchViewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>视图ID</p>
         /// </summary>
-        [JsonProperty("ViewId")]
+        [Newtonsoft.Json.JsonProperty("ViewId")]
         public string ViewId{ get; set; }
 
         /// <summary>
         /// <p>视图名称</p><p>参数格式：<code>^[a-z0-9][a-z0-9_-]{1,61}[a-z0-9]$</code></p>
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// <p>视图类型</p><p>枚举值：</p><ul><li>log： 日志主题</li><li>metric： 指标主题</li></ul><p>Topics字段中配置的主题信息应该与ViewType类型匹配</p>
         /// </summary>
-        [JsonProperty("ViewType")]
+        [Newtonsoft.Json.JsonProperty("ViewType")]
         public string ViewType{ get; set; }
 
         /// <summary>
         /// <p>查询视图中包含的主题，最大可包含10个主题</p>
         /// </summary>
-        [JsonProperty("Topics")]
+        [Newtonsoft.Json.JsonProperty("Topics")]
         public ViewSearchTopic[] Topics{ get; set; }
 
         /// <summary>
         /// <p>描述信息</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

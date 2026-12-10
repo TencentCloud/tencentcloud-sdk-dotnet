@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAndroidAppVersionRequest : AbstractModel
+    public class DeleteAndroidAppVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓应用 Id
         /// </summary>
-        [JsonProperty("AndroidAppId")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppId")]
         public string AndroidAppId{ get; set; }
 
         /// <summary>
         /// 安卓应用版本
         /// </summary>
-        [JsonProperty("AndroidAppVersion")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppVersion")]
         public string AndroidAppVersion{ get; set; }
 
 

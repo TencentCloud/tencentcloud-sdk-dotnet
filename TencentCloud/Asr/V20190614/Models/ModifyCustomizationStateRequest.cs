@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCustomizationStateRequest : AbstractModel
+    public class ModifyCustomizationStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自学习模型ID
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 想要变换的模型状态，-1代表下线，1代表上线
         /// </summary>
-        [JsonProperty("ToState")]
+        [Newtonsoft.Json.JsonProperty("ToState")]
         public long? ToState{ get; set; }
 
 

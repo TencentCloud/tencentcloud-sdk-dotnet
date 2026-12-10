@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScenariosRequest : AbstractModel
+    public class DescribeScenariosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景ID数组
         /// </summary>
-        [JsonProperty("ScenarioIds")]
+        [Newtonsoft.Json.JsonProperty("ScenarioIds")]
         public string[] ScenarioIds{ get; set; }
 
         /// <summary>
         /// 场景名
         /// </summary>
-        [JsonProperty("ScenarioName")]
+        [Newtonsoft.Json.JsonProperty("ScenarioName")]
         public string ScenarioName{ get; set; }
 
         /// <summary>
         /// 场景状态数组
         /// </summary>
-        [JsonProperty("ScenarioStatus")]
+        [Newtonsoft.Json.JsonProperty("ScenarioStatus")]
         public long?[] ScenarioStatus{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 排序的列
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 是否正序
         /// </summary>
-        [JsonProperty("Ascend")]
+        [Newtonsoft.Json.JsonProperty("Ascend")]
         public bool? Ascend{ get; set; }
 
         /// <summary>
         /// 项目ID数组
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
         /// 场景类型
         /// </summary>
-        [JsonProperty("ScenarioType")]
+        [Newtonsoft.Json.JsonProperty("ScenarioType")]
         public string ScenarioType{ get; set; }
 
 

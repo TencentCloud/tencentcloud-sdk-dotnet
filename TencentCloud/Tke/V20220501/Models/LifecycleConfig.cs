@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifecycleConfig : AbstractModel
+    public class LifecycleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点初始化前自定义脚本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PreInit")]
+        [Newtonsoft.Json.JsonProperty("PreInit")]
         public string PreInit{ get; set; }
 
         /// <summary>
         /// 节点初始化后自定义脚本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PostInit")]
+        [Newtonsoft.Json.JsonProperty("PostInit")]
         public string PostInit{ get; set; }
 
 

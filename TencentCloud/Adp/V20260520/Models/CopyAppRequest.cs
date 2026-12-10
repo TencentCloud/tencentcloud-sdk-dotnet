@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyAppRequest : AbstractModel
+    public class CopyAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// app_id
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// target_space_id
         /// </summary>
-        [JsonProperty("TargetSpaceId")]
+        [Newtonsoft.Json.JsonProperty("TargetSpaceId")]
         public string TargetSpaceId{ get; set; }
 
 

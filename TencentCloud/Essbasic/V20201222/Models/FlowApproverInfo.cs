@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowApproverInfo : AbstractModel
+    public class FlowApproverInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// VERIFYCODE - 验证码；
         /// THIRD - 第三方 (暂不支持)
         /// </summary>
-        [JsonProperty("VerifyChannel")]
+        [Newtonsoft.Json.JsonProperty("VerifyChannel")]
         public string[] VerifyChannel{ get; set; }
 
         /// <summary>
@@ -51,118 +49,118 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 13-审核驳回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveStatus")]
+        [Newtonsoft.Json.JsonProperty("ApproveStatus")]
         public long? ApproveStatus{ get; set; }
 
         /// <summary>
         /// 拒签/签署/审核驳回原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveMessage")]
+        [Newtonsoft.Json.JsonProperty("ApproveMessage")]
         public string ApproveMessage{ get; set; }
 
         /// <summary>
         /// 签约时间的时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveTime")]
+        [Newtonsoft.Json.JsonProperty("ApproveTime")]
         public long? ApproveTime{ get; set; }
 
         /// <summary>
         /// 签署企业ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubOrganizationId")]
+        [Newtonsoft.Json.JsonProperty("SubOrganizationId")]
         public string SubOrganizationId{ get; set; }
 
         /// <summary>
         /// 签署完成后跳转的URL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JumpUrl")]
+        [Newtonsoft.Json.JsonProperty("JumpUrl")]
         public string JumpUrl{ get; set; }
 
         /// <summary>
         /// 用户签署区ID到印章ID的映射集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComponentSeals")]
+        [Newtonsoft.Json.JsonProperty("ComponentSeals")]
         public ComponentSeal[] ComponentSeals{ get; set; }
 
         /// <summary>
         /// 签署前置条件：是否强制用户全文阅读，即阅读到待签署文档的最后一页。默认FALSE
         /// </summary>
-        [JsonProperty("IsFullText")]
+        [Newtonsoft.Json.JsonProperty("IsFullText")]
         public bool? IsFullText{ get; set; }
 
         /// <summary>
         /// 签署前置条件：强制阅读时长，页面停留时长不足则不允许签署。默认不限制
         /// </summary>
-        [JsonProperty("PreReadTime")]
+        [Newtonsoft.Json.JsonProperty("PreReadTime")]
         public long? PreReadTime{ get; set; }
 
         /// <summary>
         /// 签署人手机号，脱敏显示
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 签署链接截止时间，默认签署流程发起后7天失效
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public long? Deadline{ get; set; }
 
         /// <summary>
         /// 是否为最后一个签署人, 若为最后一人，则其签署完成后自动归档
         /// </summary>
-        [JsonProperty("IsLastApprover")]
+        [Newtonsoft.Json.JsonProperty("IsLastApprover")]
         public bool? IsLastApprover{ get; set; }
 
         /// <summary>
         /// 短信模板
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SmsTemplate")]
+        [Newtonsoft.Json.JsonProperty("SmsTemplate")]
         public SmsTemplate SmsTemplate{ get; set; }
 
         /// <summary>
         /// 身份证号，脱敏显示
         /// </summary>
-        [JsonProperty("IdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("IdCardNumber")]
         public string IdCardNumber{ get; set; }
 
         /// <summary>
         /// 用户姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 是否支持线下核身
         /// </summary>
-        [JsonProperty("CanOffLine")]
+        [Newtonsoft.Json.JsonProperty("CanOffLine")]
         public bool? CanOffLine{ get; set; }
 
         /// <summary>
         /// 证件号码类型：ID_CARD - 身份证，PASSPORT - 护照，MAINLAND_TRAVEL_PERMIT_FOR_HONGKONG_AND_MACAO_RESIDENTS - 港澳居民来往内地通行证; 暂不支持用于电子签自有平台实名认证，MAINLAND_TRAVEL_PERMIT_FOR_TAIWAN_RESIDENTS - 台湾居民来往大陆通行证; 暂不支持用于电子签自有平台实名认证，HOUSEHOLD_REGISTER - 户口本; 暂不支持用于电子签自有平台实名认证，TEMP_ID_CARD - 临时居民身份证; 暂不支持用于电子签自有平台实名认证
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdCardType")]
+        [Newtonsoft.Json.JsonProperty("IdCardType")]
         public string IdCardType{ get; set; }
 
         /// <summary>
         /// 签署回调地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// 签署任务ID，标识每一次的流程发送
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SignId")]
+        [Newtonsoft.Json.JsonProperty("SignId")]
         public string SignId{ get; set; }
 
 

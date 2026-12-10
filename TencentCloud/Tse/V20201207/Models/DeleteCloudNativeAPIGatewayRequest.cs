@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudNativeAPIGatewayRequest : AbstractModel
+    public class DeleteCloudNativeAPIGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云原生API网关实例ID。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 是否删除实例关联的 CLS 日志主题。
         /// </summary>
-        [JsonProperty("DeleteClsTopic")]
+        [Newtonsoft.Json.JsonProperty("DeleteClsTopic")]
         public bool? DeleteClsTopic{ get; set; }
 
 

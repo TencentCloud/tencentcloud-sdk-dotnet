@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MoveOrganizationNodeMembersRequest : AbstractModel
+    public class MoveOrganizationNodeMembersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组织节点ID。可以通过[DescribeOrganizationNodes](https://cloud.tencent.com/document/product/850/82926)获取
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public long? NodeId{ get; set; }
 
         /// <summary>
         /// 成员Uin列表。
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public long?[] MemberUin{ get; set; }
 
 

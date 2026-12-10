@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserPasswordPersonalRequest : AbstractModel
+    public class ModifyUserPasswordPersonalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 更新后的密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

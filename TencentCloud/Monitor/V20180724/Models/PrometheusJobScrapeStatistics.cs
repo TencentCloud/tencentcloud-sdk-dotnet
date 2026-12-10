@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusJobScrapeStatistics : AbstractModel
+    public class PrometheusJobScrapeStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Job 名
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// 被采集的点数
         /// </summary>
-        [JsonProperty("ScrapedRate")]
+        [Newtonsoft.Json.JsonProperty("ScrapedRate")]
         public float? ScrapedRate{ get; set; }
 
         /// <summary>
         /// 指标列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public PrometheusMetricScrapeStatistics[] Metrics{ get; set; }
 
         /// <summary>
         /// Job 类型
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public string JobType{ get; set; }
 
 

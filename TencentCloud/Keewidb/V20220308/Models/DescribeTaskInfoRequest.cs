@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskInfoRequest : AbstractModel
+    public class DescribeTaskInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
 

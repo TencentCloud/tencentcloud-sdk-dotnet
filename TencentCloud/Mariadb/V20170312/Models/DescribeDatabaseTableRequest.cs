@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDatabaseTableRequest : AbstractModel
+    public class DescribeDatabaseTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，形如：dcdbt-ow7t8lmc。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 数据库名称，通过 DescribeDatabases 接口获取。
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 表名称，通过 DescribeDatabaseObjects 接口获取。
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
 

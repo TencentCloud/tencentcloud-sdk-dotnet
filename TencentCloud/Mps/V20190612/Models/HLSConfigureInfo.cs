@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HLSConfigureInfo : AbstractModel
+    public class HLSConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 不填默认为 30 秒。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ItemDuration")]
+        [Newtonsoft.Json.JsonProperty("ItemDuration")]
         public long? ItemDuration{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 不填默认为 10分钟（3600 秒）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 不填默认为0（不启用续录）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContinueTimeout")]
+        [Newtonsoft.Json.JsonProperty("ContinueTimeout")]
         public long? ContinueTimeout{ get; set; }
 
 

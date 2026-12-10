@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceUpgradeProgressItem : AbstractModel
+    public class InstanceUpgradeProgressItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点instanceID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
@@ -40,31 +38,31 @@ namespace TencentCloud.Tke.V20180525.Models
         /// aborted 已取消
         /// pending 还未开始
         /// </summary>
-        [JsonProperty("LifeState")]
+        [Newtonsoft.Json.JsonProperty("LifeState")]
         public string LifeState{ get; set; }
 
         /// <summary>
         /// 升级开始时间
         /// </summary>
-        [JsonProperty("StartAt")]
+        [Newtonsoft.Json.JsonProperty("StartAt")]
         public string StartAt{ get; set; }
 
         /// <summary>
         /// 升级结束时间
         /// </summary>
-        [JsonProperty("EndAt")]
+        [Newtonsoft.Json.JsonProperty("EndAt")]
         public string EndAt{ get; set; }
 
         /// <summary>
         /// 升级前检查结果
         /// </summary>
-        [JsonProperty("CheckResult")]
+        [Newtonsoft.Json.JsonProperty("CheckResult")]
         public InstanceUpgradePreCheckResult CheckResult{ get; set; }
 
         /// <summary>
         /// 升级步骤详情
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public TaskStepInfo[] Detail{ get; set; }
 
 

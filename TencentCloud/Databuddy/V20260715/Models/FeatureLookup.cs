@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FeatureLookup : AbstractModel
+    public class FeatureLookup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 特征表全名
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 关联键
         /// </summary>
-        [JsonProperty("LookupKey")]
+        [Newtonsoft.Json.JsonProperty("LookupKey")]
         public string[] LookupKey{ get; set; }
 
         /// <summary>
         /// 时间戳关联键
         /// </summary>
-        [JsonProperty("TimestampLookupKey")]
+        [Newtonsoft.Json.JsonProperty("TimestampLookupKey")]
         public string TimestampLookupKey{ get; set; }
 
         /// <summary>
         /// 特征列名列表
         /// </summary>
-        [JsonProperty("FeatureNames")]
+        [Newtonsoft.Json.JsonProperty("FeatureNames")]
         public string[] FeatureNames{ get; set; }
 
 

@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputEncryptData : AbstractModel
+    public class InputEncryptData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加密方式，0：AES加密；
         /// </summary>
-        [JsonProperty("EncryptMethod")]
+        [Newtonsoft.Json.JsonProperty("EncryptMethod")]
         public long? EncryptMethod{ get; set; }
 
         /// <summary>
         /// 加密算法中的块处理模式，1：CBC模式； 目前只支持CBC模式
         /// </summary>
-        [JsonProperty("EncryptMode")]
+        [Newtonsoft.Json.JsonProperty("EncryptMode")]
         public long? EncryptMode{ get; set; }
 
         /// <summary>
         /// 填充模式，0：ZeroPadding；1：PKCS5Padding；2：
         /// PKCS7Padding。
         /// </summary>
-        [JsonProperty("PaddingType")]
+        [Newtonsoft.Json.JsonProperty("PaddingType")]
         public long? PaddingType{ get; set; }
 
         /// <summary>
         /// 加密数据，将AuthorizedData结构体数组（数组最大长度不超过20）序列化成JSON字符串，对得到的字符串加密并填充到该字段。
         /// </summary>
-        [JsonProperty("EncryptData")]
+        [Newtonsoft.Json.JsonProperty("EncryptData")]
         public string EncryptData{ get; set; }
 
         /// <summary>
         /// 用户是否授权，本接口取值：1，已授权。
         /// </summary>
-        [JsonProperty("IsAuthorized")]
+        [Newtonsoft.Json.JsonProperty("IsAuthorized")]
         public long? IsAuthorized{ get; set; }
 
 

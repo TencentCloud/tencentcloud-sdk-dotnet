@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecTendencyEventInfo : AbstractModel
+    public class SecTendencyEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 趋势列表
         /// </summary>
-        [JsonProperty("EventSet")]
+        [Newtonsoft.Json.JsonProperty("EventSet")]
         public RunTimeTendencyInfo[] EventSet{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// ET_VIRUS 木马事件
         /// ET_MALICIOUS_CONNECTION 恶意外连事件
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
 

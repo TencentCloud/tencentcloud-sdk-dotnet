@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HttpCallbackConfig : AbstractModel
+    public class HttpCallbackConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>http 标准 url</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>http header 参数</p>
         /// </summary>
-        [JsonProperty("HeaderParams")]
+        [Newtonsoft.Json.JsonProperty("HeaderParams")]
         public HeaderParams[] HeaderParams{ get; set; }
 
         /// <summary>
         /// <p>http 请求包参数</p>
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public HttpParams[] Params{ get; set; }
 
         /// <summary>
         /// <p>对端输出值，由对端 url 返回的 json 包里包含该字段就行</p>
         /// </summary>
-        [JsonProperty("Returns")]
+        [Newtonsoft.Json.JsonProperty("Returns")]
         public ReturnKey[] Returns{ get; set; }
 
         /// <summary>
         /// <p>是否异步</p>
         /// </summary>
-        [JsonProperty("Async")]
+        [Newtonsoft.Json.JsonProperty("Async")]
         public bool? Async{ get; set; }
 
         /// <summary>
         /// <p>是否鉴权</p><p>枚举值：</p><ul><li>0： 不开启鉴权</li><li>1： 启用鉴权</li></ul>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public ulong? AuthType{ get; set; }
 
         /// <summary>
         /// <p>basic token 鉴权</p>
         /// </summary>
-        [JsonProperty("BasicAuth")]
+        [Newtonsoft.Json.JsonProperty("BasicAuth")]
         public BasicAuth BasicAuth{ get; set; }
 
         /// <summary>
         /// <p>bearer token 鉴权</p>
         /// </summary>
-        [JsonProperty("BearerAuth")]
+        [Newtonsoft.Json.JsonProperty("BearerAuth")]
         public BearerAuth BearerAuth{ get; set; }
 
         /// <summary>
         /// <p>自定义鉴权</p>
         /// </summary>
-        [JsonProperty("CustomAuth")]
+        [Newtonsoft.Json.JsonProperty("CustomAuth")]
         public HttpParams CustomAuth{ get; set; }
 
         /// <summary>
         /// <p>oauth2 鉴权</p>
         /// </summary>
-        [JsonProperty("Oauth2Auth")]
+        [Newtonsoft.Json.JsonProperty("Oauth2Auth")]
         public OauthConfig Oauth2Auth{ get; set; }
 
 

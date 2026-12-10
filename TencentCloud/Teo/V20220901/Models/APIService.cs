@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class APIService : AbstractModel
+    public class APIService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API 服务 ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// API 服务名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 基础路径。
         /// </summary>
-        [JsonProperty("BasePath")]
+        [Newtonsoft.Json.JsonProperty("BasePath")]
         public string BasePath{ get; set; }
 
 

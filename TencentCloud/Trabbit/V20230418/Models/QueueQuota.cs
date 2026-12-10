@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueueQuota : AbstractModel
+    public class QueueQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可创建最大Queue数
         /// </summary>
-        [JsonProperty("MaxQueue")]
+        [Newtonsoft.Json.JsonProperty("MaxQueue")]
         public long? MaxQueue{ get; set; }
 
         /// <summary>
         /// 已创建Queue数
         /// </summary>
-        [JsonProperty("UsedQueue")]
+        [Newtonsoft.Json.JsonProperty("UsedQueue")]
         public long? UsedQueue{ get; set; }
 
 

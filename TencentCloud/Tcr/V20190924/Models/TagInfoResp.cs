@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagInfoResp : AbstractModel
+    public class TagInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag的总数
         /// </summary>
-        [JsonProperty("TagCount")]
+        [Newtonsoft.Json.JsonProperty("TagCount")]
         public long? TagCount{ get; set; }
 
         /// <summary>
         /// TagInfo列表
         /// </summary>
-        [JsonProperty("TagInfo")]
+        [Newtonsoft.Json.JsonProperty("TagInfo")]
         public TagInfo[] TagInfo{ get; set; }
 
         /// <summary>
         /// Server
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string Server{ get; set; }
 
         /// <summary>
         /// 仓库名称
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
 

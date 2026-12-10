@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainFilter : AbstractModel
+    public class DomainFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -38,20 +36,20 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// - originPullProtocol：回源协议类型，支持http，follow或https。
         /// - tagKey：标签键。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 过滤字段值，默认最多传 5 个。当 Name 是 origin/domain 且 Fuzzy 传 true，最多传 1 个。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }
 
         /// <summary>
         /// 是否启用模糊查询，仅支持过滤字段名为origin，domain。
         /// 模糊查询时，Value长度最大为1，否则Value长度最大为5。
         /// </summary>
-        [JsonProperty("Fuzzy")]
+        [Newtonsoft.Json.JsonProperty("Fuzzy")]
         public bool? Fuzzy{ get; set; }
 
 

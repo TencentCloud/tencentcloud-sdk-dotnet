@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountParam : AbstractModel
+    public class AccountParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名称，当前仅支持参数：max_user_connections
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// 参数值
         /// </summary>
-        [JsonProperty("ParamValue")]
+        [Newtonsoft.Json.JsonProperty("ParamValue")]
         public string ParamValue{ get; set; }
 
 

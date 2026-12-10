@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimilarQuestionModify : AbstractModel
+    public class SimilarQuestionModify : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要添加的相似问(内容)列表
         /// </summary>
-        [JsonProperty("AddQuestions")]
+        [Newtonsoft.Json.JsonProperty("AddQuestions")]
         public string[] AddQuestions{ get; set; }
 
         /// <summary>
         /// 需要更新的相似问列表
         /// </summary>
-        [JsonProperty("UpdateQuestions")]
+        [Newtonsoft.Json.JsonProperty("UpdateQuestions")]
         public SimilarQuestion[] UpdateQuestions{ get; set; }
 
         /// <summary>
         /// 需要删除的相似问列表
         /// </summary>
-        [JsonProperty("DeleteQuestions")]
+        [Newtonsoft.Json.JsonProperty("DeleteQuestions")]
         public SimilarQuestion[] DeleteQuestions{ get; set; }
 
 

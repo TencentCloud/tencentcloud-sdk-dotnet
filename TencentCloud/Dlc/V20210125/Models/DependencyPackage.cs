@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DependencyPackage : AbstractModel
+    public class DependencyPackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 依赖包类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageSource")]
+        [Newtonsoft.Json.JsonProperty("PackageSource")]
         public string PackageSource{ get; set; }
 
         /// <summary>
         /// 依赖包信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MavenPackage")]
+        [Newtonsoft.Json.JsonProperty("MavenPackage")]
         public string MavenPackage{ get; set; }
 
         /// <summary>
         /// 依赖包仓库
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MavenRepository")]
+        [Newtonsoft.Json.JsonProperty("MavenRepository")]
         public string MavenRepository{ get; set; }
 
         /// <summary>
         /// maven包exclusion信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MavenExclusion")]
+        [Newtonsoft.Json.JsonProperty("MavenExclusion")]
         public string MavenExclusion{ get; set; }
 
         /// <summary>
         /// pypi包信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PypiPackage")]
+        [Newtonsoft.Json.JsonProperty("PypiPackage")]
         public string PypiPackage{ get; set; }
 
         /// <summary>
         /// pypi索引地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PypiIndexUrl")]
+        [Newtonsoft.Json.JsonProperty("PypiIndexUrl")]
         public string PypiIndexUrl{ get; set; }
 
         /// <summary>
         /// 文件包的类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// 文件包的路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackagePath")]
+        [Newtonsoft.Json.JsonProperty("PackagePath")]
         public string PackagePath{ get; set; }
 
 

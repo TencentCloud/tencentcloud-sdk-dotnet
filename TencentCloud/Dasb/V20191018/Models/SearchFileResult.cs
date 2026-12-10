@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchFileResult : AbstractModel
+    public class SearchFileResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件传输的时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 姓名
         /// </summary>
-        [JsonProperty("RealName")]
+        [Newtonsoft.Json.JsonProperty("RealName")]
         public string RealName{ get; set; }
 
         /// <summary>
         /// 资产ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 资产名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 资产公网IP
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 资产内网IP
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 操作结果：1 - 已执行，2 - 已阻断
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public ulong? Action{ get; set; }
 
         /// <summary>
         /// 操作类型：1 - 文件上传，2 - 文件下载，3 - 文件删除，4 - 文件(夹)移动，5 - 文件(夹)重命名，6 - 新建文件夹，9 - 删除文件夹
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public ulong? Method{ get; set; }
 
         /// <summary>
         /// 下载的文件（夹）路径及名称
         /// </summary>
-        [JsonProperty("FileCurr")]
+        [Newtonsoft.Json.JsonProperty("FileCurr")]
         public string FileCurr{ get; set; }
 
         /// <summary>
         /// 上传或新建文件（夹）路径及名称
         /// </summary>
-        [JsonProperty("FileNew")]
+        [Newtonsoft.Json.JsonProperty("FileNew")]
         public string FileNew{ get; set; }
 
         /// <summary>
         /// 签名值
         /// </summary>
-        [JsonProperty("SignValue")]
+        [Newtonsoft.Json.JsonProperty("SignValue")]
         public string SignValue{ get; set; }
 
 

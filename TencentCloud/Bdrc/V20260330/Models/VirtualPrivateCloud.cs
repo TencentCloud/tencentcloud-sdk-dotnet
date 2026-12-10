@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VirtualPrivateCloud : AbstractModel
+    public class VirtualPrivateCloud : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络ID，形如 vpc-xxxxxxxx。私有网络ID可通过登录控制台查询，也可通过调用接口 [DescribeVpcEx]的返回值中的unVpcId字段获取。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络子网ID，形如 subnet-xxxxxxxx。私有网络子网ID可通过登录控制台查询，也可通过调用接口 [DescribeSubnets](https://cloud.tencent.com/document/api/215/15784) 的返回值中的 unSubnetId 字段获取。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 私有网络子网名称。
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// 是否用作公网网关。公网网关只有在实例拥有公网IP以及处于私有网络下时才能正常使用。取值范围：true（用作公网网关）/false（不作为公网网关），默认取值：false。
         /// </summary>
-        [JsonProperty("AsVpcGateway")]
+        [Newtonsoft.Json.JsonProperty("AsVpcGateway")]
         public bool? AsVpcGateway{ get; set; }
 
         /// <summary>
         /// 私有网络子网 IP 数组，在创建实例、修改实例 vpc 属性操作中可使用此参数。当前仅批量创建多台实例时支持传入相同子网的多个 IP。
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
         /// <summary>
         /// 私有网络名称，仅做展示用。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 为弹性网卡指定随机生成的 IPv6 地址数量。
         /// </summary>
-        [JsonProperty("Ipv6AddressCount")]
+        [Newtonsoft.Json.JsonProperty("Ipv6AddressCount")]
         public long? Ipv6AddressCount{ get; set; }
 
 

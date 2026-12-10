@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNetworkAclEntriesRequest : AbstractModel
+    public class CreateNetworkAclEntriesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络ACL实例ID。例如：acl-12345678。
         /// </summary>
-        [JsonProperty("NetworkAclId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclId")]
         public string NetworkAclId{ get; set; }
 
         /// <summary>
         /// 网络三元组ACL规则集。
         /// </summary>
-        [JsonProperty("NetworkAclEntrySet")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclEntrySet")]
         public NetworkAclEntrySet NetworkAclEntrySet{ get; set; }
 
 

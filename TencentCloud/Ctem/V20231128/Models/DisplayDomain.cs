@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayDomain : AbstractModel
+    public class DisplayDomain : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主键ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>主域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>ICP</p>
         /// </summary>
-        [JsonProperty("ICP")]
+        [Newtonsoft.Json.JsonProperty("ICP")]
         public string ICP{ get; set; }
 
         /// <summary>
         /// <p>注册时间</p>
         /// </summary>
-        [JsonProperty("RegisteredTime")]
+        [Newtonsoft.Json.JsonProperty("RegisteredTime")]
         public string RegisteredTime{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p>
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// <p>公司</p>
         /// </summary>
-        [JsonProperty("Company")]
+        [Newtonsoft.Json.JsonProperty("Company")]
         public string Company{ get; set; }
 
         /// <summary>
         /// <p>公共字段</p>
         /// </summary>
-        [JsonProperty("DisplayToolCommon")]
+        [Newtonsoft.Json.JsonProperty("DisplayToolCommon")]
         public DisplayToolCommon DisplayToolCommon{ get; set; }
 
         /// <summary>
         /// <p>是否为云资产</p>
         /// </summary>
-        [JsonProperty("IsCloudAsset")]
+        [Newtonsoft.Json.JsonProperty("IsCloudAsset")]
         public long? IsCloudAsset{ get; set; }
 
         /// <summary>
         /// <p>云资产状态，-1为下线</p>
         /// </summary>
-        [JsonProperty("CloudAssetStatus")]
+        [Newtonsoft.Json.JsonProperty("CloudAssetStatus")]
         public long? CloudAssetStatus{ get; set; }
 
 

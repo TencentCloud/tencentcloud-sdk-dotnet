@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDCDBRenewalPriceRequest : AbstractModel
+    public class DescribeDCDBRenewalPriceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待续费的实例ID。形如：dcdbt-ow728lmc，可以通过 DescribeDCDBInstances 查询实例详情获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 续费时长，单位：月。不传则默认为1个月。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Dcdb.V20180411.Models
         /// * pent：分
         /// * microPent：微分
         /// </summary>
-        [JsonProperty("AmountUnit")]
+        [Newtonsoft.Json.JsonProperty("AmountUnit")]
         public string AmountUnit{ get; set; }
 
 

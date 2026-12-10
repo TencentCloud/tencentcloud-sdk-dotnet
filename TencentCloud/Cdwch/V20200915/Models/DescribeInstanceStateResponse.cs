@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceStateResponse : AbstractModel
+    public class DescribeInstanceStateResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群状态，例如：Serving
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// 集群操作创建时间
         /// </summary>
-        [JsonProperty("FlowCreateTime")]
+        [Newtonsoft.Json.JsonProperty("FlowCreateTime")]
         public string FlowCreateTime{ get; set; }
 
         /// <summary>
         /// 集群操作名称
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// 集群操作进度
         /// </summary>
-        [JsonProperty("FlowProgress")]
+        [Newtonsoft.Json.JsonProperty("FlowProgress")]
         public float? FlowProgress{ get; set; }
 
         /// <summary>
         /// 集群状态描述，例如：运行中
         /// </summary>
-        [JsonProperty("InstanceStateDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceStateDesc")]
         public string InstanceStateDesc{ get; set; }
 
         /// <summary>
         /// 集群流程错误信息，例如：“创建失败，资源不足”
         /// </summary>
-        [JsonProperty("FlowMsg")]
+        [Newtonsoft.Json.JsonProperty("FlowMsg")]
         public string FlowMsg{ get; set; }
 
         /// <summary>
         /// 当前步骤的名称，例如：”购买资源中“
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// 当前步骤的名称，例如：”购买资源中“
         /// </summary>
-        [JsonProperty("ProcessSubName")]
+        [Newtonsoft.Json.JsonProperty("ProcessSubName")]
         public string ProcessSubName{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Zone : AbstractModel
+    public class Zone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 站点名称。
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 同名站点标识。允许输入数字、英文、"." 、"-" 和 "_" 组合，长度 200 个字符以内。
         /// </summary>
-        [JsonProperty("AliasZoneName")]
+        [Newtonsoft.Json.JsonProperty("AliasZoneName")]
         public string AliasZoneName{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> mainland：中国大陆可用区；</li>
         /// <li> overseas：全球可用区（不含中国大陆）。</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -60,49 +58,49 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> pages：Pages 类型；</li>
         /// <li> ai：边缘推理接入类型。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 站点关联的标签。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 计费资源列表。
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public Resource[] Resources{ get; set; }
 
         /// <summary>
         /// NS 类型站点详情。仅当 Type = full 时返回值。
         /// </summary>
-        [JsonProperty("NSDetail")]
+        [Newtonsoft.Json.JsonProperty("NSDetail")]
         public NSDetail NSDetail{ get; set; }
 
         /// <summary>
         /// CNAME 类型站点详情。仅当 Type = partial 时返回值。
         /// </summary>
-        [JsonProperty("CNAMEDetail")]
+        [Newtonsoft.Json.JsonProperty("CNAMEDetail")]
         public CNAMEDetail CNAMEDetail{ get; set; }
 
         /// <summary>
         /// DNSPod 托管类型站点详情。仅当 Type = dnsPodAccess 时返回值。
         /// </summary>
-        [JsonProperty("DNSPodDetail")]
+        [Newtonsoft.Json.JsonProperty("DNSPodDetail")]
         public DNSPodDetail DNSPodDetail{ get; set; }
 
         /// <summary>
         /// 站点创建时间。
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// 站点修改时间。
         /// </summary>
-        [JsonProperty("ModifiedOn")]
+        [Newtonsoft.Json.JsonProperty("ModifiedOn")]
         public string ModifiedOn{ get; set; }
 
         /// <summary>
@@ -113,7 +111,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> deactivated：被封禁。 </li>
         /// <li> initializing：待绑定套餐。 </li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -121,7 +119,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> finished：站点已验证；</li>
         /// <li> pending：站点验证中。</li>
         /// </summary>
-        [JsonProperty("CnameStatus")]
+        [Newtonsoft.Json.JsonProperty("CnameStatus")]
         public string CnameStatus{ get; set; }
 
         /// <summary>
@@ -130,19 +128,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> inactive：未生效；</li>
         /// <li> paused：已停用。</li>
         /// </summary>
-        [JsonProperty("ActiveStatus")]
+        [Newtonsoft.Json.JsonProperty("ActiveStatus")]
         public string ActiveStatus{ get; set; }
 
         /// <summary>
         /// 锁定状态，取值有：<li> enable：正常，允许进行修改操作；</li><li> disable：锁定中，不允许进行修改操作；</li><li> plan_migrate：套餐迁移中，不允许进行修改操作。</li>
         /// </summary>
-        [JsonProperty("LockStatus")]
+        [Newtonsoft.Json.JsonProperty("LockStatus")]
         public string LockStatus{ get; set; }
 
         /// <summary>
         /// 站点是否关闭。
         /// </summary>
-        [JsonProperty("Paused")]
+        [Newtonsoft.Json.JsonProperty("Paused")]
         public bool? Paused{ get; set; }
 
         /// <summary>
@@ -150,7 +148,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> 0：非伪站点；</li>
         /// <li> 1：伪站点。</li>
         /// </summary>
-        [JsonProperty("IsFake")]
+        [Newtonsoft.Json.JsonProperty("IsFake")]
         public long? IsFake{ get; set; }
 
         /// <summary>
@@ -158,46 +156,46 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> enabled：开启；</li>
         /// <li> disabled：关闭。</li>
         /// </summary>
-        [JsonProperty("CnameSpeedUp")]
+        [Newtonsoft.Json.JsonProperty("CnameSpeedUp")]
         public string CnameSpeedUp{ get; set; }
 
         /// <summary>
         /// 归属权验证信息。（该字段为历史保留字段，已不再维护，请根据站点类型参考对应字段）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnershipVerification")]
+        [Newtonsoft.Json.JsonProperty("OwnershipVerification")]
         public OwnershipVerification OwnershipVerification{ get; set; }
 
         /// <summary>
         /// 站点当前使用的 NS 列表。（该字段为历史保留字段，已不再维护，请根据站点类型参考对应字段）
         /// </summary>
-        [JsonProperty("OriginalNameServers")]
+        [Newtonsoft.Json.JsonProperty("OriginalNameServers")]
         public string[] OriginalNameServers{ get; set; }
 
         /// <summary>
         /// 腾讯云分配的 NS 列表。（该字段为历史保留字段，已不再维护，请根据站点类型参考对应字段）
         /// </summary>
-        [JsonProperty("NameServers")]
+        [Newtonsoft.Json.JsonProperty("NameServers")]
         public string[] NameServers{ get; set; }
 
         /// <summary>
         /// 用户自定义 NS 信息。（该字段为历史保留字段，已不再维护，请根据站点类型参考对应字段）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VanityNameServers")]
+        [Newtonsoft.Json.JsonProperty("VanityNameServers")]
         public VanityNameServers VanityNameServers{ get; set; }
 
         /// <summary>
         /// 用户自定义 NS IP 信息。（该字段为历史保留字段，已不再维护，请根据站点类型参考对应字段）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VanityNameServersIps")]
+        [Newtonsoft.Json.JsonProperty("VanityNameServersIps")]
         public VanityNameServersIps[] VanityNameServersIps{ get; set; }
 
         /// <summary>
         /// 版本管理配置组工作模式。站点各配置模块可按照配置组维度开启「版本管理模式」或「即时生效模式」，详情请参考 [版本管理](https://cloud.tencent.com/document/product/1552/113690)。
         /// </summary>
-        [JsonProperty("WorkModeInfos")]
+        [Newtonsoft.Json.JsonProperty("WorkModeInfos")]
         public ConfigGroupWorkModeInfo[] WorkModeInfos{ get; set; }
 
 

@@ -18,25 +18,22 @@
 namespace TencentCloud.Workbuddyenterprise.V20260709
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Workbuddyenterprise.V20260709.Models;
 
-   public class WorkbuddyenterpriseClient : AbstractClient{
+   public class WorkbuddyenterpriseClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "workbuddyenterprise.tencentcloudapi.com";
        private const string version = "2026-07-09";
-       private const string sdkVersion = "SDK_NET_3.0.1550";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public WorkbuddyenterpriseClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public WorkbuddyenterpriseClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public WorkbuddyenterpriseClient(Credential credential, string region, ClientProfile profile)
+        public WorkbuddyenterpriseClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -96,6 +93,69 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
         public CreateAgentResponse CreateAgentSync(CreateAgentRequest req)
         {
             return InternalRequestAsync<CreateAgentResponse>(req, "CreateAgent")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 按 Scope 提交一条自然语言修改指令，立即返回受理状态，最终结果通过 DescribeAgentMemorySummary 的 LatestEdit 查看。Scope=AGENT 仅创建人与管理员；Scope=USER 修改调用者本人的个人记忆，本人尚无记忆时直接返回 NO_CHANGE 且不创建 Space。同一 Space 的修改串行排队。记忆已关闭的 Agent 不接受修改。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAgentMemoryEditRequest"/></param>
+        /// <returns><see cref="CreateAgentMemoryEditResponse"/></returns>
+        public Task<CreateAgentMemoryEditResponse> CreateAgentMemoryEdit(CreateAgentMemoryEditRequest req)
+        {
+            return InternalRequestAsync<CreateAgentMemoryEditResponse>(req, "CreateAgentMemoryEdit");
+        }
+
+        /// <summary>
+        /// 按 Scope 提交一条自然语言修改指令，立即返回受理状态，最终结果通过 DescribeAgentMemorySummary 的 LatestEdit 查看。Scope=AGENT 仅创建人与管理员；Scope=USER 修改调用者本人的个人记忆，本人尚无记忆时直接返回 NO_CHANGE 且不创建 Space。同一 Space 的修改串行排队。记忆已关闭的 Agent 不接受修改。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAgentMemoryEditRequest"/></param>
+        /// <returns><see cref="CreateAgentMemoryEditResponse"/></returns>
+        public CreateAgentMemoryEditResponse CreateAgentMemoryEditSync(CreateAgentMemoryEditRequest req)
+        {
+            return InternalRequestAsync<CreateAgentMemoryEditResponse>(req, "CreateAgentMemoryEdit")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 整轮批准或驳回，仅 Agent 创建人与管理员可调用。批准发布所有未被单条驳回的变更，整轮驳回全部不发布。提交时实时校验：这一轮必须仍在待审；批准时重新拉取变更，确认没有未确认的冲突组（整轮驳回不受限）。批准不等于已写入：受理时 Status 恒为 SUBMITTING，后台跟踪到 SUCCEEDED 才算生效。同一轮的修正与审批按序处理；ClientToken 防止重复点击产生两次审批。记忆已关闭的 Agent 不接受审批。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAgentMemoryEvolutionReviewRequest"/></param>
+        /// <returns><see cref="CreateAgentMemoryEvolutionReviewResponse"/></returns>
+        public Task<CreateAgentMemoryEvolutionReviewResponse> CreateAgentMemoryEvolutionReview(CreateAgentMemoryEvolutionReviewRequest req)
+        {
+            return InternalRequestAsync<CreateAgentMemoryEvolutionReviewResponse>(req, "CreateAgentMemoryEvolutionReview");
+        }
+
+        /// <summary>
+        /// 整轮批准或驳回，仅 Agent 创建人与管理员可调用。批准发布所有未被单条驳回的变更，整轮驳回全部不发布。提交时实时校验：这一轮必须仍在待审；批准时重新拉取变更，确认没有未确认的冲突组（整轮驳回不受限）。批准不等于已写入：受理时 Status 恒为 SUBMITTING，后台跟踪到 SUCCEEDED 才算生效。同一轮的修正与审批按序处理；ClientToken 防止重复点击产生两次审批。记忆已关闭的 Agent 不接受审批。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAgentMemoryEvolutionReviewRequest"/></param>
+        /// <returns><see cref="CreateAgentMemoryEvolutionReviewResponse"/></returns>
+        public CreateAgentMemoryEvolutionReviewResponse CreateAgentMemoryEvolutionReviewSync(CreateAgentMemoryEvolutionReviewRequest req)
+        {
+            return InternalRequestAsync<CreateAgentMemoryEvolutionReviewResponse>(req, "CreateAgentMemoryEvolutionReview")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 按 Scope 导入文本：后端切分（每段不超过 9000 个字符）并按顺序逐段写入，立即返回受理结果，进度通过 DescribeAgentMemorySummary 的 LatestImport 查看。Content 最多 100000 个 Unicode 字符，切分后最多 50 段。同一 Space 上一次导入未结束时返回 ResourceInUse.MemoryImportRunning。重试：重新提交同一段文本即可，24 小时内已成功的段由平台去重复用，只重写失败的段。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAgentMemoryImportRequest"/></param>
+        /// <returns><see cref="CreateAgentMemoryImportResponse"/></returns>
+        public Task<CreateAgentMemoryImportResponse> CreateAgentMemoryImport(CreateAgentMemoryImportRequest req)
+        {
+            return InternalRequestAsync<CreateAgentMemoryImportResponse>(req, "CreateAgentMemoryImport");
+        }
+
+        /// <summary>
+        /// 按 Scope 导入文本：后端切分（每段不超过 9000 个字符）并按顺序逐段写入，立即返回受理结果，进度通过 DescribeAgentMemorySummary 的 LatestImport 查看。Content 最多 100000 个 Unicode 字符，切分后最多 50 段。同一 Space 上一次导入未结束时返回 ResourceInUse.MemoryImportRunning。重试：重新提交同一段文本即可，24 小时内已成功的段由平台去重复用，只重写失败的段。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAgentMemoryImportRequest"/></param>
+        /// <returns><see cref="CreateAgentMemoryImportResponse"/></returns>
+        public CreateAgentMemoryImportResponse CreateAgentMemoryImportSync(CreateAgentMemoryImportRequest req)
+        {
+            return InternalRequestAsync<CreateAgentMemoryImportResponse>(req, "CreateAgentMemoryImport")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -291,6 +351,69 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
         }
 
         /// <summary>
+        /// 审批详情：变更列表、冲突组、单条驳回状态与审批历史，仅 Agent 创建人与管理员可调用。变更由服务端向 kinfra 拉全后在内存里分页（Offset / Limit 分页的是 ChangeSet），并顺带刷新计数。待审的记录读取变更失败时直接返回 ResourceUnavailable.MemoryBackend；已结束的记录读取失败时 ChangesUnavailable=true。来源只含脱敏后的 domain / topic，不返回来源 Space。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentMemoryEvolutionRequest"/></param>
+        /// <returns><see cref="DescribeAgentMemoryEvolutionResponse"/></returns>
+        public Task<DescribeAgentMemoryEvolutionResponse> DescribeAgentMemoryEvolution(DescribeAgentMemoryEvolutionRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentMemoryEvolutionResponse>(req, "DescribeAgentMemoryEvolution");
+        }
+
+        /// <summary>
+        /// 审批详情：变更列表、冲突组、单条驳回状态与审批历史，仅 Agent 创建人与管理员可调用。变更由服务端向 kinfra 拉全后在内存里分页（Offset / Limit 分页的是 ChangeSet），并顺带刷新计数。待审的记录读取变更失败时直接返回 ResourceUnavailable.MemoryBackend；已结束的记录读取失败时 ChangesUnavailable=true。来源只含脱敏后的 domain / topic，不返回来源 Space。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentMemoryEvolutionRequest"/></param>
+        /// <returns><see cref="DescribeAgentMemoryEvolutionResponse"/></returns>
+        public DescribeAgentMemoryEvolutionResponse DescribeAgentMemoryEvolutionSync(DescribeAgentMemoryEvolutionRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentMemoryEvolutionResponse>(req, "DescribeAgentMemoryEvolution")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 该版本的进化记录，仅 Agent 创建人与管理员可调用。打开时服务端先立即向 kinfra 拉取一次（按 Space 限频，拉取失败不影响列表，返回已有数据）。Status=PENDING_REVIEW 时的 TotalCount 是“进化记录”页签红点的数据源。记忆关闭时仍可查看已有记录。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentMemoryEvolutionListRequest"/></param>
+        /// <returns><see cref="DescribeAgentMemoryEvolutionListResponse"/></returns>
+        public Task<DescribeAgentMemoryEvolutionListResponse> DescribeAgentMemoryEvolutionList(DescribeAgentMemoryEvolutionListRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentMemoryEvolutionListResponse>(req, "DescribeAgentMemoryEvolutionList");
+        }
+
+        /// <summary>
+        /// 该版本的进化记录，仅 Agent 创建人与管理员可调用。打开时服务端先立即向 kinfra 拉取一次（按 Space 限频，拉取失败不影响列表，返回已有数据）。Status=PENDING_REVIEW 时的 TotalCount 是“进化记录”页签红点的数据源。记忆关闭时仍可查看已有记录。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentMemoryEvolutionListRequest"/></param>
+        /// <returns><see cref="DescribeAgentMemoryEvolutionListResponse"/></returns>
+        public DescribeAgentMemoryEvolutionListResponse DescribeAgentMemoryEvolutionListSync(DescribeAgentMemoryEvolutionListRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentMemoryEvolutionListResponse>(req, "DescribeAgentMemoryEvolutionList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 一次返回该版本两级记忆的概览，以及最近一次对话修改与最近一次导入。Agent 级（AgentMemory）仅创建人与管理员可见，其他人只返回 Visible=false 且不含任何内容；个人级（UserMemory）恒为调用者本人，管理员也看不到他人的。只读平台已保存的概览，不触发重新生成，不创建 Space。记忆关闭时已有概览照常返回并带 MemoryEnabled=false。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentMemorySummaryRequest"/></param>
+        /// <returns><see cref="DescribeAgentMemorySummaryResponse"/></returns>
+        public Task<DescribeAgentMemorySummaryResponse> DescribeAgentMemorySummary(DescribeAgentMemorySummaryRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentMemorySummaryResponse>(req, "DescribeAgentMemorySummary");
+        }
+
+        /// <summary>
+        /// 一次返回该版本两级记忆的概览，以及最近一次对话修改与最近一次导入。Agent 级（AgentMemory）仅创建人与管理员可见，其他人只返回 Visible=false 且不含任何内容；个人级（UserMemory）恒为调用者本人，管理员也看不到他人的。只读平台已保存的概览，不触发重新生成，不创建 Space。记忆关闭时已有概览照常返回并带 MemoryEnabled=false。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentMemorySummaryRequest"/></param>
+        /// <returns><see cref="DescribeAgentMemorySummaryResponse"/></returns>
+        public DescribeAgentMemorySummaryResponse DescribeAgentMemorySummarySync(DescribeAgentMemorySummaryRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentMemorySummaryResponse>(req, "DescribeAgentMemorySummary")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询单个 Agent 会话详情：返回会话基础信息（会话名称 / Agent / 版本 / 状态 / 来源 / 发起人）与可用的聊天接入点列表（EndpointSet）。数据面鉴权走 DescribeUserAccessToken 的用户级访问令牌。
         /// </summary>
         /// <param name="req"><see cref="DescribeAgentSessionRequest"/></param>
@@ -476,6 +599,27 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
         public DescribeExternalAgentListResponse DescribeExternalAgentListSync(DescribeExternalAgentListRequest req)
         {
             return InternalRequestAsync<DescribeExternalAgentListResponse>(req, "DescribeExternalAgentList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 跨 Agent 的待审列表：调用者作为创建人或管理员、且已开启记忆的所有 Agent 下的进化记录，供管理台首页待办与侧栏角标使用。云下普通成员只看自己创建的 Agent，超管与云上调用者不收敛。数据来自 WMA 待办表，不实时查询 kinfra，最多滞后一个发现周期（默认 15 分钟加抖动）。角标取数传 Limit=1 只读 TotalCount（Limit=0 按默认 20 条处理）。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeMemoryEvolutionReviewListRequest"/></param>
+        /// <returns><see cref="DescribeMemoryEvolutionReviewListResponse"/></returns>
+        public Task<DescribeMemoryEvolutionReviewListResponse> DescribeMemoryEvolutionReviewList(DescribeMemoryEvolutionReviewListRequest req)
+        {
+            return InternalRequestAsync<DescribeMemoryEvolutionReviewListResponse>(req, "DescribeMemoryEvolutionReviewList");
+        }
+
+        /// <summary>
+        /// 跨 Agent 的待审列表：调用者作为创建人或管理员、且已开启记忆的所有 Agent 下的进化记录，供管理台首页待办与侧栏角标使用。云下普通成员只看自己创建的 Agent，超管与云上调用者不收敛。数据来自 WMA 待办表，不实时查询 kinfra，最多滞后一个发现周期（默认 15 分钟加抖动）。角标取数传 Limit=1 只读 TotalCount（Limit=0 按默认 20 条处理）。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeMemoryEvolutionReviewListRequest"/></param>
+        /// <returns><see cref="DescribeMemoryEvolutionReviewListResponse"/></returns>
+        public DescribeMemoryEvolutionReviewListResponse DescribeMemoryEvolutionReviewListSync(DescribeMemoryEvolutionReviewListRequest req)
+        {
+            return InternalRequestAsync<DescribeMemoryEvolutionReviewListResponse>(req, "DescribeMemoryEvolutionReviewList")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -732,6 +876,27 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
         }
 
         /// <summary>
+        /// 修正一条待审变更：标题与正文、冲突选边、驳回或取消驳回本条，仅 Agent 创建人与管理员可调用。Title / Body / Rejected 未传即不改，至少要有一项改动；RejectReason 只在 Rejected=true 时使用。这一轮必须仍在待审。修正与审批按 Run 串行，另一个操作进行中时返回 ResourceInUse.MemoryEvolutionBusy。成功后返回修正后的该条变更与重新拉全计算的计数。不开放 Domain / Topic 编辑。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAgentMemoryEvolutionChangeRequest"/></param>
+        /// <returns><see cref="ModifyAgentMemoryEvolutionChangeResponse"/></returns>
+        public Task<ModifyAgentMemoryEvolutionChangeResponse> ModifyAgentMemoryEvolutionChange(ModifyAgentMemoryEvolutionChangeRequest req)
+        {
+            return InternalRequestAsync<ModifyAgentMemoryEvolutionChangeResponse>(req, "ModifyAgentMemoryEvolutionChange");
+        }
+
+        /// <summary>
+        /// 修正一条待审变更：标题与正文、冲突选边、驳回或取消驳回本条，仅 Agent 创建人与管理员可调用。Title / Body / Rejected 未传即不改，至少要有一项改动；RejectReason 只在 Rejected=true 时使用。这一轮必须仍在待审。修正与审批按 Run 串行，另一个操作进行中时返回 ResourceInUse.MemoryEvolutionBusy。成功后返回修正后的该条变更与重新拉全计算的计数。不开放 Domain / Topic 编辑。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAgentMemoryEvolutionChangeRequest"/></param>
+        /// <returns><see cref="ModifyAgentMemoryEvolutionChangeResponse"/></returns>
+        public ModifyAgentMemoryEvolutionChangeResponse ModifyAgentMemoryEvolutionChangeSync(ModifyAgentMemoryEvolutionChangeRequest req)
+        {
+            return InternalRequestAsync<ModifyAgentMemoryEvolutionChangeResponse>(req, "ModifyAgentMemoryEvolutionChange")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 覆盖式写入 Agent 路由配置（版本权重）。所有 VersionId 必须属于同一 Agent 且未弃用；允许空数组（下线 Agent 对外流量）；非空时权重总和须等于 1。
         /// </summary>
         /// <param name="req"><see cref="ModifyAgentRoutingRequest"/></param>
@@ -835,6 +1000,27 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
         public UnbindExternalAgentResponse UnbindExternalAgentSync(UnbindExternalAgentRequest req)
         {
             return InternalRequestAsync<UnbindExternalAgentResponse>(req, "UnbindExternalAgent")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 向已有会话上传一份附件。调用方需要具备该会话的写入权限。文件内容使用标准 Base64 编码，保存成功后返回产物 ID，可在该会话的下一条消息中引用。
+        /// </summary>
+        /// <param name="req"><see cref="UploadSessionAttachmentRequest"/></param>
+        /// <returns><see cref="UploadSessionAttachmentResponse"/></returns>
+        public Task<UploadSessionAttachmentResponse> UploadSessionAttachment(UploadSessionAttachmentRequest req)
+        {
+            return InternalRequestAsync<UploadSessionAttachmentResponse>(req, "UploadSessionAttachment");
+        }
+
+        /// <summary>
+        /// 向已有会话上传一份附件。调用方需要具备该会话的写入权限。文件内容使用标准 Base64 编码，保存成功后返回产物 ID，可在该会话的下一条消息中引用。
+        /// </summary>
+        /// <param name="req"><see cref="UploadSessionAttachmentRequest"/></param>
+        /// <returns><see cref="UploadSessionAttachmentResponse"/></returns>
+        public UploadSessionAttachmentResponse UploadSessionAttachmentSync(UploadSessionAttachmentRequest req)
+        {
+            return InternalRequestAsync<UploadSessionAttachmentResponse>(req, "UploadSessionAttachment")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

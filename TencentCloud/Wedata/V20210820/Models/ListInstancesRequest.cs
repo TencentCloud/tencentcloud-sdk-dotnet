@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListInstancesRequest : AbstractModel
+    public class ListInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// **项目ID**
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// **实例计划调度时间过滤条件**
         /// 过滤起始时间，时间格式为 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("ScheduleTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeFrom")]
         public string ScheduleTimeFrom{ get; set; }
 
         /// <summary>
         /// **实例计划调度时间过滤条件**
         /// 过滤截止时间，时间格式为 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("ScheduleTimeTo")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeTo")]
         public string ScheduleTimeTo{ get; set; }
 
         /// <summary>
         /// **页码，整型**
         /// 配合pageSize使用且不能小于1， 默认值1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// **每页数目，整型**
         /// 配合pageNumber使用且不能大于200, 默认值 10
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - END_TIME 表示 根据实例结束执行时间排序
         /// - COST_TIME 表示 根据实例执行时长排序
         /// </summary>
-        [JsonProperty("SortColumn")]
+        [Newtonsoft.Json.JsonProperty("SortColumn")]
         public string SortColumn{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - ASC 
         /// - DESC
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - 1 表示周期实例
         /// - 2 表示非周期实例
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
@@ -101,7 +99,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - [8, 4, 5, 13] 表示 失败
         /// - [2] 表示 成功
         /// </summary>
-        [JsonProperty("InstanceStateList")]
+        [Newtonsoft.Json.JsonProperty("InstanceStateList")]
         public ulong?[] InstanceStateList{ get; set; }
 
         /// <summary>
@@ -110,7 +108,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - 支持过滤多个，条件间为 或 的过滤关系
         /// - 可以通过接口 DescribeAllTaskType 获取项目支持的全部任务类型
         /// </summary>
-        [JsonProperty("TaskTypeIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeIdList")]
         public ulong?[] TaskTypeIdList{ get; set; }
 
         /// <summary>
@@ -125,21 +123,21 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// * I: MINUTE_CYCLE
         /// * C: CRONTAB_CYCLE
         /// </summary>
-        [JsonProperty("TaskCycleList")]
+        [Newtonsoft.Json.JsonProperty("TaskCycleList")]
         public string[] TaskCycleList{ get; set; }
 
         /// <summary>
         /// **任务名称 或 任务ID**
         /// 支持模糊搜索过滤, 多个用 英文逗号, 分割
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// **任务负责人**
         /// 支持过滤多个，条件间为 或 的过滤关系
         /// </summary>
-        [JsonProperty("InChargeList")]
+        [Newtonsoft.Json.JsonProperty("InChargeList")]
         public string[] InChargeList{ get; set; }
 
         /// <summary>
@@ -147,7 +145,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 支持过滤多个，条件间为 或 的过滤关系
         /// 可以通过接口 FindAllFolder 获取项目下的所有文件夹列表
         /// </summary>
-        [JsonProperty("TaskFolderIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderIdList")]
         public string[] TaskFolderIdList{ get; set; }
 
         /// <summary>
@@ -155,7 +153,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 支持过滤多个，条件间为 或 的过滤关系
         /// 可以通过接口 DescribeOpsWorkflows 获取项目下的所有工作流列表
         /// </summary>
-        [JsonProperty("WorkflowIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowIdList")]
         public string[] WorkflowIdList{ get; set; }
 
         /// <summary>
@@ -164,42 +162,42 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 可以通过接口 DescribeNormalSchedulerExecutorGroups 获取项目下的所有调度资源组列表
         /// 可以通过接口 DescribeNormalIntegrationExecutorGroups 获取项目下的所有集成资源组列表
         /// </summary>
-        [JsonProperty("ExecutorGroupIdList")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupIdList")]
         public string[] ExecutorGroupIdList{ get; set; }
 
         /// <summary>
         /// **实例执行开始时间过滤条件**
         /// 过滤起始时间，时间格式为 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("StartTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("StartTimeFrom")]
         public string StartTimeFrom{ get; set; }
 
         /// <summary>
         /// **实例执行开始时间过滤条件**
         /// 过滤截止时间，时间格式为 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("StartTimeTo")]
+        [Newtonsoft.Json.JsonProperty("StartTimeTo")]
         public string StartTimeTo{ get; set; }
 
         /// <summary>
         /// **时区**
         /// timeZone, 默认UTC+8
         /// </summary>
-        [JsonProperty("ScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeZone")]
         public string ScheduleTimeZone{ get; set; }
 
         /// <summary>
         /// **实例最近更新时间过滤条件**
         /// 过滤截止时间，时间格式为 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("LastUpdateTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTimeFrom")]
         public string LastUpdateTimeFrom{ get; set; }
 
         /// <summary>
         /// **实例最近更新时间过滤条件**
         /// 过滤截止时间，时间格式为 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("LastUpdateTimeTo")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTimeTo")]
         public string LastUpdateTimeTo{ get; set; }
 
 

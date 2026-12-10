@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDosageDetail : AbstractModel
+    public class DescribeDosageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 账号 ID 是用户在腾讯云的唯一账号标识
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 用量统计类型
         /// </summary>
-        [JsonProperty("DosageType")]
+        [Newtonsoft.Json.JsonProperty("DosageType")]
         public string DosageType{ get; set; }
 
         /// <summary>
         /// 产品编码
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// 子产品编码
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// 组件类型编码
         /// </summary>
-        [JsonProperty("BillingItemCode")]
+        [Newtonsoft.Json.JsonProperty("BillingItemCode")]
         public string BillingItemCode{ get; set; }
 
         /// <summary>
         /// 组件编码
         /// </summary>
-        [JsonProperty("SubBillingItemCode")]
+        [Newtonsoft.Json.JsonProperty("SubBillingItemCode")]
         public string SubBillingItemCode{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductCodeName")]
+        [Newtonsoft.Json.JsonProperty("ProductCodeName")]
         public string ProductCodeName{ get; set; }
 
         /// <summary>
         /// 子产品名称
         /// </summary>
-        [JsonProperty("SubProductCodeName")]
+        [Newtonsoft.Json.JsonProperty("SubProductCodeName")]
         public string SubProductCodeName{ get; set; }
 
         /// <summary>
         /// 组件类型
         /// </summary>
-        [JsonProperty("BillingItemCodeName")]
+        [Newtonsoft.Json.JsonProperty("BillingItemCodeName")]
         public string BillingItemCodeName{ get; set; }
 
         /// <summary>
         /// 组件
         /// </summary>
-        [JsonProperty("SubBillingItemCodeName")]
+        [Newtonsoft.Json.JsonProperty("SubBillingItemCodeName")]
         public string SubBillingItemCodeName{ get; set; }
 
         /// <summary>
         /// 用量单位
         /// </summary>
-        [JsonProperty("DosageUnit")]
+        [Newtonsoft.Json.JsonProperty("DosageUnit")]
         public string DosageUnit{ get; set; }
 
         /// <summary>
         /// 用量起始时间
         /// </summary>
-        [JsonProperty("DosageBeginTime")]
+        [Newtonsoft.Json.JsonProperty("DosageBeginTime")]
         public string DosageBeginTime{ get; set; }
 
         /// <summary>
         /// 用量截止时间
         /// </summary>
-        [JsonProperty("DosageEndTime")]
+        [Newtonsoft.Json.JsonProperty("DosageEndTime")]
         public string DosageEndTime{ get; set; }
 
         /// <summary>
         /// 标准用量
         /// </summary>
-        [JsonProperty("DosageValue")]
+        [Newtonsoft.Json.JsonProperty("DosageValue")]
         public float? DosageValue{ get; set; }
 
         /// <summary>
         /// 抵扣用量
         /// </summary>
-        [JsonProperty("DeductValue")]
+        [Newtonsoft.Json.JsonProperty("DeductValue")]
         public float? DeductValue{ get; set; }
 
         /// <summary>
         /// 抵扣余量
         /// </summary>
-        [JsonProperty("RemainValue")]
+        [Newtonsoft.Json.JsonProperty("RemainValue")]
         public float? RemainValue{ get; set; }
 
         /// <summary>
         /// sdkAppId
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public string SdkAppId{ get; set; }
 
         /// <summary>
         /// 其他信息
         /// </summary>
-        [JsonProperty("AttrStr")]
+        [Newtonsoft.Json.JsonProperty("AttrStr")]
         public JsonObject[] AttrStr{ get; set; }
 
         /// <summary>
         /// 用量模板名称
         /// </summary>
-        [JsonProperty("SheetName")]
+        [Newtonsoft.Json.JsonProperty("SheetName")]
         public string[] SheetName{ get; set; }
 
 

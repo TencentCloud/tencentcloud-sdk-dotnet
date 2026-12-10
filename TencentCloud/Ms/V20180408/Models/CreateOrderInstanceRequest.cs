@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrderInstanceRequest : AbstractModel
+    public class CreateOrderInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台类型枚举值：1-android加固  ；2-ios源码混淆 ； 3-sdk加固 ； 4-applet小程序加固
         /// </summary>
-        [JsonProperty("PlatformType")]
+        [Newtonsoft.Json.JsonProperty("PlatformType")]
         public long? PlatformType{ get; set; }
 
         /// <summary>
         /// 订单采购类型 1-免费试用 ；2-按年收费 ；3-按次收费
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public long? OrderType{ get; set; }
 
         /// <summary>
         /// 代表应用包名列表，值为单个包名（例如：“a.b.xxx”）或多个包名用逗号隔开(例如：“a.b.xxx,b.c.xxx”)。
         /// 当android按年收费加固或android免费试用加固时，该字段要求非空，即PlatformType=1 并且 OrderType=2时，AppPkgNameList必传值。
         /// </summary>
-        [JsonProperty("AppPkgNameList")]
+        [Newtonsoft.Json.JsonProperty("AppPkgNameList")]
         public string AppPkgNameList{ get; set; }
 
 

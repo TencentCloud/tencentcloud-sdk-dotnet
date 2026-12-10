@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PsaRegulation : AbstractModel
+    public class PsaRegulation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("PsaId")]
+        [Newtonsoft.Json.JsonProperty("PsaId")]
         public string PsaId{ get; set; }
 
         /// <summary>
         /// 规则别名
         /// </summary>
-        [JsonProperty("PsaName")]
+        [Newtonsoft.Json.JsonProperty("PsaName")]
         public string PsaName{ get; set; }
 
         /// <summary>
         /// 关联标签数量
         /// </summary>
-        [JsonProperty("TagCount")]
+        [Newtonsoft.Json.JsonProperty("TagCount")]
         public ulong? TagCount{ get; set; }
 
         /// <summary>
         /// 关联实例数量
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
         /// 故障实例数量
         /// </summary>
-        [JsonProperty("RepairCount")]
+        [Newtonsoft.Json.JsonProperty("RepairCount")]
         public ulong? RepairCount{ get; set; }
 
         /// <summary>
         /// 故障实例上限
         /// </summary>
-        [JsonProperty("RepairLimit")]
+        [Newtonsoft.Json.JsonProperty("RepairLimit")]
         public ulong? RepairLimit{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 规则备注
         /// </summary>
-        [JsonProperty("PsaDescription")]
+        [Newtonsoft.Json.JsonProperty("PsaDescription")]
         public string PsaDescription{ get; set; }
 
         /// <summary>
         /// 关联标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 关联故障类型id
         /// </summary>
-        [JsonProperty("TaskTypeIds")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeIds")]
         public ulong?[] TaskTypeIds{ get; set; }
 
 

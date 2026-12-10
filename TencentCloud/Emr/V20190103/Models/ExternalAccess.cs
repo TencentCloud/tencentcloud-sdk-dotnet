@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalAccess : AbstractModel
+    public class ExternalAccess : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 外部访问类型，当前仅支持CLB字段
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// CLB设置信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CLBServer")]
+        [Newtonsoft.Json.JsonProperty("CLBServer")]
         public CLBSetting CLBServer{ get; set; }
 
 

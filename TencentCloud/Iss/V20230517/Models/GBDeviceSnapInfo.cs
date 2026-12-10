@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GBDeviceSnapInfo : AbstractModel
+    public class GBDeviceSnapInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件名称
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 下载地址，空值表示存储图片过期
         /// </summary>
-        [JsonProperty("DownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("DownloadUrl")]
         public string DownloadUrl{ get; set; }
 
         /// <summary>
         /// 图片大小，单位B
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public long? ImageSize{ get; set; }
 
         /// <summary>
         /// 文件的创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 图片的接收时间
         /// </summary>
-        [JsonProperty("ReceivedTime")]
+        [Newtonsoft.Json.JsonProperty("ReceivedTime")]
         public string ReceivedTime{ get; set; }
 
         /// <summary>
         /// 预览地址，空值表示存储图片过期
         /// </summary>
-        [JsonProperty("PreviewUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewUrl")]
         public string PreviewUrl{ get; set; }
 
         /// <summary>
         /// 国标信令会话ID，同时对应控制设备抓拍 ( ControlDeviceSnapshot )接口返回的request_id
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
 

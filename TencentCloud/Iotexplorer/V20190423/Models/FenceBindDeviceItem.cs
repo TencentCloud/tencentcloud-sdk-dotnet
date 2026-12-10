@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FenceBindDeviceItem : AbstractModel
+    public class FenceBindDeviceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 告警条件(In，进围栏报警；Out，出围栏报警；InOrOut，进围栏或者出围栏均报警)
         /// </summary>
-        [JsonProperty("AlertCondition")]
+        [Newtonsoft.Json.JsonProperty("AlertCondition")]
         public string AlertCondition{ get; set; }
 
         /// <summary>
         /// 是否使能围栏(true，使能；false，禁用)
         /// </summary>
-        [JsonProperty("FenceEnable")]
+        [Newtonsoft.Json.JsonProperty("FenceEnable")]
         public bool? FenceEnable{ get; set; }
 
         /// <summary>
         /// 告警处理方法
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
 

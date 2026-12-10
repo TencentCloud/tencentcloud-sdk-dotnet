@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiValueDataPoints : AbstractModel
+    public class MultiValueDataPoints : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 多值数据点
         /// </summary>
-        [JsonProperty("Points")]
+        [Newtonsoft.Json.JsonProperty("Points")]
         public MultiValue[] Points{ get; set; }
 
         /// <summary>
         /// 指标名称
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 多值数据点key列表，每个值表示当前数据点所在区域的下限
         /// </summary>
-        [JsonProperty("PointKeys")]
+        [Newtonsoft.Json.JsonProperty("PointKeys")]
         public string[] PointKeys{ get; set; }
 
 

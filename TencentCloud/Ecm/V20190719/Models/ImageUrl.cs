@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageUrl : AbstractModel
+    public class ImageUrl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像文件COS链接，如设置私有读写，需授权腾讯云ECM运营账号访问权限。
         /// </summary>
-        [JsonProperty("ImageFile")]
+        [Newtonsoft.Json.JsonProperty("ImageFile")]
         public string ImageFile{ get; set; }
 
 

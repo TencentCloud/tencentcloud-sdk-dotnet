@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableColumn : AbstractModel
+    public class TableColumn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列名称
         /// </summary>
-        [JsonProperty("Col")]
+        [Newtonsoft.Json.JsonProperty("Col")]
         public string Col{ get; set; }
 
         /// <summary>
         /// 列类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

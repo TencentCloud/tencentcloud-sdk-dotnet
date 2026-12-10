@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPersonSampleRequest : AbstractModel
+    public class ModifyPersonSampleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 素材 ID。
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// 名称，长度限制：128 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述，长度限制：1024 个字符。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 2. Review：用于不适宜的内容识别，等价于 Review.Face。
         /// 3. All：用于内容识别、不适宜的内容识别，等价于 1+2。
         /// </summary>
-        [JsonProperty("Usages")]
+        [Newtonsoft.Json.JsonProperty("Usages")]
         public string[] Usages{ get; set; }
 
         /// <summary>
         /// 五官操作信息。
         /// </summary>
-        [JsonProperty("FaceOperationInfo")]
+        [Newtonsoft.Json.JsonProperty("FaceOperationInfo")]
         public AiSampleFaceOperation FaceOperationInfo{ get; set; }
 
         /// <summary>
         /// 标签操作信息。
         /// </summary>
-        [JsonProperty("TagOperationInfo")]
+        [Newtonsoft.Json.JsonProperty("TagOperationInfo")]
         public AiSampleTagOperation TagOperationInfo{ get; set; }
 
 

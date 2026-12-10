@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RouteWafStatus : AbstractModel
+    public class RouteWafStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由的名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 路由的 ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         ///  路由是否开启 WAF 防护
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 方法
         /// </summary>
-        [JsonProperty("Methods")]
+        [Newtonsoft.Json.JsonProperty("Methods")]
         public string[] Methods{ get; set; }
 
         /// <summary>
         /// 路径
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public string[] Paths{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Hosts")]
+        [Newtonsoft.Json.JsonProperty("Hosts")]
         public string[] Hosts{ get; set; }
 
         /// <summary>
         /// 路由对应服务的名字
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 路由对应服务的ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
 

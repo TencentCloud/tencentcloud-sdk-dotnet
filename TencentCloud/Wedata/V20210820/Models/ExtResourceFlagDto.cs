@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtResourceFlagDto : AbstractModel
+    public class ExtResourceFlagDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 父任务信息获取标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentTask")]
+        [Newtonsoft.Json.JsonProperty("ParentTask")]
         public bool? ParentTask{ get; set; }
 
         /// <summary>
         /// 生产事件获取标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventListener")]
+        [Newtonsoft.Json.JsonProperty("EventListener")]
         public string EventListener{ get; set; }
 
         /// <summary>
         /// Dlc相关配置获取标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DlcResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("DlcResourceConfig")]
         public string DlcResourceConfig{ get; set; }
 
         /// <summary>
         /// 脚本信息获取标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Script")]
+        [Newtonsoft.Json.JsonProperty("Script")]
         public string Script{ get; set; }
 
         /// <summary>
         /// 离线任务信息获取标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OfflineSyncTask")]
+        [Newtonsoft.Json.JsonProperty("OfflineSyncTask")]
         public string OfflineSyncTask{ get; set; }
 
 

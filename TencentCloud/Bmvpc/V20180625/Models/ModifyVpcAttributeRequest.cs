@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpcAttributeRequest : AbstractModel
+    public class ModifyVpcAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 是否开启内网监控，0为关闭，1为开启
         /// </summary>
-        [JsonProperty("EnableMonitor")]
+        [Newtonsoft.Json.JsonProperty("EnableMonitor")]
         public bool? EnableMonitor{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribleL7RulesRequest : AbstractModel
+    public class DescribleL7RulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大禹子产品代号（bgpip表示高防IP；net表示高防IP专业版）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 规则ID，可选参数，填写后获取指定的规则
         /// </summary>
-        [JsonProperty("RuleIdList")]
+        [Newtonsoft.Json.JsonProperty("RuleIdList")]
         public string[] RuleIdList{ get; set; }
 
         /// <summary>
         /// 一页条数，填0表示不分页
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 页起始偏移，取值为(页码-1)*一页条数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 域名搜索，选填，当需要搜索域名请填写
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 转发协议搜索，选填，取值[http, https, http/https]
         /// </summary>
-        [JsonProperty("ProtocolList")]
+        [Newtonsoft.Json.JsonProperty("ProtocolList")]
         public string[] ProtocolList{ get; set; }
 
         /// <summary>
         /// 状态搜索，选填，取值[0(规则配置成功)，1(规则配置生效中)，2(规则配置失败)，3(规则删除生效中)，5(规则删除失败)，6(规则等待配置)，7(规则等待删除)，8(规则待配置证书)]
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public ulong?[] StatusList{ get; set; }
 
 

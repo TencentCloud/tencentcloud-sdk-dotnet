@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccountConfigRequest : AbstractModel
+    public class ModifyAccountConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，格式如：tdsqlshard-kpkvq5oj，与云数据库控制台页面中显示的实例 ID 相同。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 账号的名称
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 账号的域名
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 配置列表，每一个元素是Config和Value的组合
         /// </summary>
-        [JsonProperty("Configs")]
+        [Newtonsoft.Json.JsonProperty("Configs")]
         public ConfigValue[] Configs{ get; set; }
 
 

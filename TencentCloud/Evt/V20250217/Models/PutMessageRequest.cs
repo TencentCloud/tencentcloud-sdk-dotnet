@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Evt.V20250217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PutMessageRequest : AbstractModel
+    public class PutMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>事件ID</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// <p>需要推送的事件数据内容，格式为json，字段定义需要与事件中的定义一致</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// <p>数据推送来源，会在生成的单据中展示数据来源</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>插件ID</p>
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
 

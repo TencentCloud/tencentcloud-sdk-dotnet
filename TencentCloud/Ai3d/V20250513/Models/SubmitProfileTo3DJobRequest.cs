@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ai3d.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitProfileTo3DJobRequest : AbstractModel
+    public class SubmitProfileTo3DJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Ai3d.V20250513.Models
         /// - Base64 和 Url 必须提供一个，如果都提供以 Url 为准。
         /// - 图片限制：单边分辨率小于4096且大于500，转成 Base64 字符串后小于 10MB，格式支持 jpg、jpeg、png。
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public Image Profile{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Ai3d.V20250513.Models
         /// 
         /// manstandpose2: 演讲之星；
         /// </summary>
-        [JsonProperty("Template")]
+        [Newtonsoft.Json.JsonProperty("Template")]
         public string Template{ get; set; }
 
 

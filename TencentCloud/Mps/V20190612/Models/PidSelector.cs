@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PidSelector : AbstractModel
+    public class PidSelector : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对于含有多音轨的流, 可以通过输入PID来指定需要使用的音轨，PID可以输入1到8191之间的正整数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioPID")]
+        [Newtonsoft.Json.JsonProperty("AudioPID")]
         public long?[] AudioPID{ get; set; }
 
         /// <summary>
         /// 对于含有多个视频轨的流，可以通过输入PID来指定需要使用的视频轨，PID可以输入1到8191之间的正整数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoPID")]
+        [Newtonsoft.Json.JsonProperty("VideoPID")]
         public long?[] VideoPID{ get; set; }
 
 

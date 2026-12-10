@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountGroupQuotaDetail : AbstractModel
+    public class AccountGroupQuotaDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号组Id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 账号组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 账号组成员数
         /// </summary>
-        [JsonProperty("MemberCount")]
+        [Newtonsoft.Json.JsonProperty("MemberCount")]
         public long? MemberCount{ get; set; }
 
         /// <summary>
         /// 取组内 RemainQuota 最小成员的值
         /// </summary>
-        [JsonProperty("RemainQuota")]
+        [Newtonsoft.Json.JsonProperty("RemainQuota")]
         public long? RemainQuota{ get; set; }
 
         /// <summary>
         /// 同上成员的 TotalQuota
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public long? TotalQuota{ get; set; }
 
         /// <summary>
         /// 同上成员的 DispatchRuleNum
         /// </summary>
-        [JsonProperty("DispatchRuleNum")]
+        [Newtonsoft.Json.JsonProperty("DispatchRuleNum")]
         public long? DispatchRuleNum{ get; set; }
 
         /// <summary>
         /// 同上成员的 OriginRuleNum
         /// </summary>
-        [JsonProperty("OriginRuleNum")]
+        [Newtonsoft.Json.JsonProperty("OriginRuleNum")]
         public long? OriginRuleNum{ get; set; }
 
         /// <summary>
         /// 配额最少的成员 Uin
         /// </summary>
-        [JsonProperty("BottleneckUin")]
+        [Newtonsoft.Json.JsonProperty("BottleneckUin")]
         public string BottleneckUin{ get; set; }
 
         /// <summary>
         /// 成员列表
         /// </summary>
-        [JsonProperty("Members")]
+        [Newtonsoft.Json.JsonProperty("Members")]
         public Account[] Members{ get; set; }
 
 

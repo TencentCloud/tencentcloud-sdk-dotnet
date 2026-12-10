@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VehicleLicenseOCRResponse : AbstractModel
+    public class VehicleLicenseOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 行驶证主页正面的识别结果，CardSide 为 FRONT。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FrontInfo")]
+        [Newtonsoft.Json.JsonProperty("FrontInfo")]
         public TextVehicleFront FrontInfo{ get; set; }
 
         /// <summary>
         /// 行驶证副页正面的识别结果，CardSide 为 BACK。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackInfo")]
+        [Newtonsoft.Json.JsonProperty("BackInfo")]
         public TextVehicleBack BackInfo{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// -9106  边框不完整告警
         /// 注：告警码可以同时存在多个
         /// </summary>
-        [JsonProperty("RecognizeWarnCode")]
+        [Newtonsoft.Json.JsonProperty("RecognizeWarnCode")]
         public long?[] RecognizeWarnCode{ get; set; }
 
         /// <summary>
@@ -59,26 +57,26 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// WARN_DRIVER_LICENSE_BORDER_INCOMPLETE 边框不完整告警
         /// 注：告警信息可以同时存在多个
         /// </summary>
-        [JsonProperty("RecognizeWarnMsg")]
+        [Newtonsoft.Json.JsonProperty("RecognizeWarnMsg")]
         public string[] RecognizeWarnMsg{ get; set; }
 
         /// <summary>
         /// 行驶证类型 电子行驶证：Electronic 普通行驶证：Normal
         /// </summary>
-        [JsonProperty("VehicleLicenseType")]
+        [Newtonsoft.Json.JsonProperty("VehicleLicenseType")]
         public string VehicleLicenseType{ get; set; }
 
         /// <summary>
         /// 拖拉机行驶证副页正面的识别结果，CardSide 为 BACK。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TractorBackInfo")]
+        [Newtonsoft.Json.JsonProperty("TractorBackInfo")]
         public TextTractorVehicleBack TractorBackInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

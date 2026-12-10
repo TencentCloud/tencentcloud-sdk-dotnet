@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShutdownDevicesRequest : AbstractModel
+    public class ShutdownDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要关闭的设备ID列表
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

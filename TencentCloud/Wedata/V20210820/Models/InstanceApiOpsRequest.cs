@@ -17,233 +17,231 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceApiOpsRequest : AbstractModel
+    public class InstanceApiOpsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 单个查询条件
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public InstanceOpsDto Instance{ get; set; }
 
         /// <summary>
         /// 排序字段，目前包含：重试次数，实例数据时间，运行耗时
         /// </summary>
-        [JsonProperty("SortCol")]
+        [Newtonsoft.Json.JsonProperty("SortCol")]
         public string SortCol{ get; set; }
 
         /// <summary>
         /// 任务id列表
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string[] TaskIdList{ get; set; }
 
         /// <summary>
         /// 按照taskName模糊查询
         /// </summary>
-        [JsonProperty("TaskNameList")]
+        [Newtonsoft.Json.JsonProperty("TaskNameList")]
         public string[] TaskNameList{ get; set; }
 
         /// <summary>
         /// 文件夹列表
         /// </summary>
-        [JsonProperty("FolderList")]
+        [Newtonsoft.Json.JsonProperty("FolderList")]
         public string[] FolderList{ get; set; }
 
         /// <summary>
         /// 升序或者降序
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// 实例状态列表
         /// </summary>
-        [JsonProperty("StateList")]
+        [Newtonsoft.Json.JsonProperty("StateList")]
         public long?[] StateList{ get; set; }
 
         /// <summary>
         /// 实例类型列表
         /// </summary>
-        [JsonProperty("TaskTypeList")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeList")]
         public long?[] TaskTypeList{ get; set; }
 
         /// <summary>
         /// 周期类型
         /// </summary>
-        [JsonProperty("CycleList")]
+        [Newtonsoft.Json.JsonProperty("CycleList")]
         public string[] CycleList{ get; set; }
 
         /// <summary>
         /// 责任人
         /// </summary>
-        [JsonProperty("OwnerList")]
+        [Newtonsoft.Json.JsonProperty("OwnerList")]
         public string[] OwnerList{ get; set; }
 
         /// <summary>
         /// 数据时间
         /// </summary>
-        [JsonProperty("DateFrom")]
+        [Newtonsoft.Json.JsonProperty("DateFrom")]
         public string DateFrom{ get; set; }
 
         /// <summary>
         /// 数据时间
         /// </summary>
-        [JsonProperty("DateTo")]
+        [Newtonsoft.Json.JsonProperty("DateTo")]
         public string DateTo{ get; set; }
 
         /// <summary>
         /// 实例入库时间
         /// </summary>
-        [JsonProperty("CreateTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeFrom")]
         public string CreateTimeFrom{ get; set; }
 
         /// <summary>
         /// 实例入库时间
         /// </summary>
-        [JsonProperty("CreateTimeTo")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeTo")]
         public string CreateTimeTo{ get; set; }
 
         /// <summary>
         ///  开始执行时间
         /// </summary>
-        [JsonProperty("StartFrom")]
+        [Newtonsoft.Json.JsonProperty("StartFrom")]
         public string StartFrom{ get; set; }
 
         /// <summary>
         ///  开始执行时间
         /// </summary>
-        [JsonProperty("StartTo")]
+        [Newtonsoft.Json.JsonProperty("StartTo")]
         public string StartTo{ get; set; }
 
         /// <summary>
         /// 所属工作流
         /// </summary>
-        [JsonProperty("WorkflowIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowIdList")]
         public string[] WorkflowIdList{ get; set; }
 
         /// <summary>
         /// 按照workflowName模糊查询
         /// </summary>
-        [JsonProperty("WorkflowNameList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowNameList")]
         public string[] WorkflowNameList{ get; set; }
 
         /// <summary>
         /// 关键字模糊查询
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// searchColumns是搜索的字段名列表
         /// </summary>
-        [JsonProperty("SearchColumns")]
+        [Newtonsoft.Json.JsonProperty("SearchColumns")]
         public string[] SearchColumns{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 任务类型映射关系, 存储任务类型id和任务类型描述信息
         /// </summary>
-        [JsonProperty("TaskTypeMap")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeMap")]
         public TaskTypeMap[] TaskTypeMap{ get; set; }
 
         /// <summary>
         /// 0 补录类型 1 周期实例 2 非周期实例
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 是否dag
         /// </summary>
-        [JsonProperty("DagDeal")]
+        [Newtonsoft.Json.JsonProperty("DagDeal")]
         public bool? DagDeal{ get; set; }
 
         /// <summary>
         ///  1 父实例 2 子实例
         /// </summary>
-        [JsonProperty("DagType")]
+        [Newtonsoft.Json.JsonProperty("DagType")]
         public string DagType{ get; set; }
 
         /// <summary>
         /// 1 自依赖 2 任务依赖  3 所有依赖
         /// </summary>
-        [JsonProperty("DagDependent")]
+        [Newtonsoft.Json.JsonProperty("DagDependent")]
         public string DagDependent{ get; set; }
 
         /// <summary>
         /// dag深度 默认为1，取值 1-6
         /// </summary>
-        [JsonProperty("DagDepth")]
+        [Newtonsoft.Json.JsonProperty("DagDepth")]
         public long? DagDepth{ get; set; }
 
         /// <summary>
         /// 租户id
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// 根据当前数据时间或者是下一个数据时间查询, 默认当前数据时间
         /// </summary>
-        [JsonProperty("DataTimeCycle")]
+        [Newtonsoft.Json.JsonProperty("DataTimeCycle")]
         public string DataTimeCycle{ get; set; }
 
         /// <summary>
         /// 资源组id,多个资源组id用英文逗号分隔
         /// </summary>
-        [JsonProperty("ExecutorGroupIdList")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupIdList")]
         public string[] ExecutorGroupIdList{ get; set; }
 
         /// <summary>
         /// true 只过滤重跑过的实例，false 忽略此过滤条件，结果集过滤条件中不包括是否重跑
         /// </summary>
-        [JsonProperty("OnlyRerun")]
+        [Newtonsoft.Json.JsonProperty("OnlyRerun")]
         public bool? OnlyRerun{ get; set; }
 
         /// <summary>
         /// 时区
         /// </summary>
-        [JsonProperty("ScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeZone")]
         public string ScheduleTimeZone{ get; set; }
 
         /// <summary>
         /// 计划调度时间
         /// </summary>
-        [JsonProperty("ScheduleTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeFrom")]
         public string ScheduleTimeFrom{ get; set; }
 
         /// <summary>
         /// 计划调度时间
         /// </summary>
-        [JsonProperty("ScheduleTimeTo")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeTo")]
         public string ScheduleTimeTo{ get; set; }
 
         /// <summary>
         /// 任务优先级过滤实例列表
         /// </summary>
-        [JsonProperty("RunPriorityList")]
+        [Newtonsoft.Json.JsonProperty("RunPriorityList")]
         public long?[] RunPriorityList{ get; set; }
 
         /// <summary>
         /// 实例调度周期筛选
         /// </summary>
-        [JsonProperty("InstanceCycleType")]
+        [Newtonsoft.Json.JsonProperty("InstanceCycleType")]
         public string[] InstanceCycleType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddCasterMarkPicInfoRequest : AbstractModel
+    public class AddCasterMarkPicInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导播台ID
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public ulong? CasterId{ get; set; }
 
         /// <summary>
         /// 图片水印详细参数。
         /// </summary>
-        [JsonProperty("MarkPicInfo")]
+        [Newtonsoft.Json.JsonProperty("MarkPicInfo")]
         public CasterMarkPicInfo MarkPicInfo{ get; set; }
 
 

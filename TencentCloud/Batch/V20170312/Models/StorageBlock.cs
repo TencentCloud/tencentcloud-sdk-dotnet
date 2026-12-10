@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageBlock : AbstractModel
+    public class StorageBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HDD本地存储类型，值为：LOCAL_PRO.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// HDD本地存储的最小容量。单位：GiB。
         /// </summary>
-        [JsonProperty("MinSize")]
+        [Newtonsoft.Json.JsonProperty("MinSize")]
         public long? MinSize{ get; set; }
 
         /// <summary>
         /// HDD本地存储的最大容量。单位：GiB。
         /// </summary>
-        [JsonProperty("MaxSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSize")]
         public long? MaxSize{ get; set; }
 
 

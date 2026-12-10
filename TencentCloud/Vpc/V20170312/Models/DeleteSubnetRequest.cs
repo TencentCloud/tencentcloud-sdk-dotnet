@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSubnetRequest : AbstractModel
+    public class DeleteSubnetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子网实例ID。可通过DescribeSubnets接口返回值中的SubnetId获取。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
 

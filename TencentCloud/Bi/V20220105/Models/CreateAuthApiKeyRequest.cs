@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAuthApiKeyRequest : AbstractModel
+    public class CreateAuthApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>默认用户</p>
         /// </summary>
-        [JsonProperty("DefaultUser")]
+        [Newtonsoft.Json.JsonProperty("DefaultUser")]
         public string DefaultUser{ get; set; }
 
 

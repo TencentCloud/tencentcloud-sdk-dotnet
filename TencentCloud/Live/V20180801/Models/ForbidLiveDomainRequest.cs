@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForbidLiveDomainRequest : AbstractModel
+    public class ForbidLiveDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待停用的直播域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
 

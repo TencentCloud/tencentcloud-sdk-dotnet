@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKBLicenseRequest : AbstractModel
+    public class DescribeKBLicenseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// License表达式
         /// </summary>
-        [JsonProperty("LicenseExpression")]
+        [Newtonsoft.Json.JsonProperty("LicenseExpression")]
         public string LicenseExpression{ get; set; }
 
 

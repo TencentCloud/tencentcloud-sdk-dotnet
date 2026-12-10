@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DoctorInfo : AbstractModel
+    public class DoctorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 医生ID
         /// </summary>
-        [JsonProperty("DoctorId")]
+        [Newtonsoft.Json.JsonProperty("DoctorId")]
         public string DoctorId{ get; set; }
 
         /// <summary>
         /// 医生姓名
         /// </summary>
-        [JsonProperty("DoctorName")]
+        [Newtonsoft.Json.JsonProperty("DoctorName")]
         public string DoctorName{ get; set; }
 
         /// <summary>
         /// 医生电话
         /// </summary>
-        [JsonProperty("DoctorPhone")]
+        [Newtonsoft.Json.JsonProperty("DoctorPhone")]
         public string DoctorPhone{ get; set; }
 
 

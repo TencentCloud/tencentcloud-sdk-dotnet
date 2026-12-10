@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationRulesSummary : AbstractModel
+    public class AllocationRulesSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新增公摊规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Billing.V20180709.Models
         /// 2 - 等比分摊
         /// 3 - 按占比分摊
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 公摊规则表达式
         /// </summary>
-        [JsonProperty("RuleDetail")]
+        [Newtonsoft.Json.JsonProperty("RuleDetail")]
         public AllocationRuleExpression RuleDetail{ get; set; }
 
         /// <summary>
         /// 公摊比例表达式，按占比分摊不传
         /// </summary>
-        [JsonProperty("RatioDetail")]
+        [Newtonsoft.Json.JsonProperty("RatioDetail")]
         public AllocationRationExpression[] RatioDetail{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageInfo : AbstractModel
+    public class StorageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储桶 ID。
         /// </summary>
-        [JsonProperty("BucketId")]
+        [Newtonsoft.Json.JsonProperty("BucketId")]
         public string BucketId{ get; set; }
 
         /// <summary>
         /// 存储名称。
         /// </summary>
-        [JsonProperty("StorageName")]
+        [Newtonsoft.Json.JsonProperty("StorageName")]
         public string StorageName{ get; set; }
 
         /// <summary>
         /// 存储所在区域。
         /// </summary>
-        [JsonProperty("StorageRegion")]
+        [Newtonsoft.Json.JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>ONLINE：已生效；</li>
         /// <li>DEPLOYING： 部署中。</li>
         /// </summary>
-        [JsonProperty("InternetAccessDomainStatus")]
+        [Newtonsoft.Json.JsonProperty("InternetAccessDomainStatus")]
         public string InternetAccessDomainStatus{ get; set; }
 
         /// <summary>
         /// 存储公网源站访问域名。
         /// </summary>
-        [JsonProperty("InternetAccessDomain")]
+        [Newtonsoft.Json.JsonProperty("InternetAccessDomain")]
         public string InternetAccessDomain{ get; set; }
 
         /// <summary>
         /// 存储的创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

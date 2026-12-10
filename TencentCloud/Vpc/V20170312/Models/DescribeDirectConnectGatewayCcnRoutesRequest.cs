@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDirectConnectGatewayCcnRoutesRequest : AbstractModel
+    public class DescribeDirectConnectGatewayCcnRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专线网关ID，形如：`dcg-prpqlmg1`。
         /// </summary>
-        [JsonProperty("DirectConnectGatewayId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayId")]
         public string DirectConnectGatewayId{ get; set; }
 
         /// <summary>
@@ -35,25 +33,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>`BGP` - 自动学习。</li>
         /// <li>`STATIC` - 静态，即用户配置，默认值。</li>
         /// </summary>
-        [JsonProperty("CcnRouteType")]
+        [Newtonsoft.Json.JsonProperty("CcnRouteType")]
         public string CcnRouteType{ get; set; }
 
         /// <summary>
         /// 地址类型，支持：IPv4、IPv6。默认IPv4。
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
         /// <summary>
         /// 偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

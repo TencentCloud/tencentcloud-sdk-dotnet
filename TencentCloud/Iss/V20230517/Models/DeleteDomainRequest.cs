@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDomainRequest : AbstractModel
+    public class DeleteDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名 ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

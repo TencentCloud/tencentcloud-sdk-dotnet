@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSourceInfo : AbstractModel
+    public class DataSourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源ID
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// 针对rbd-就是绑定的db_name
         /// </summary>
-        [JsonProperty("BindList")]
+        [Newtonsoft.Json.JsonProperty("BindList")]
         public string[] BindList{ get; set; }
 
 

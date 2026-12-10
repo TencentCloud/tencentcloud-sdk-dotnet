@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StripTaskResultItem : AbstractModel
+    public class StripTaskResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频拆条片段地址。
         /// </summary>
-        [JsonProperty("SegmentUrl")]
+        [Newtonsoft.Json.JsonProperty("SegmentUrl")]
         public string SegmentUrl{ get; set; }
 
         /// <summary>
         /// 拆条封面图片地址。
         /// </summary>
-        [JsonProperty("CovImgUrl")]
+        [Newtonsoft.Json.JsonProperty("CovImgUrl")]
         public string CovImgUrl{ get; set; }
 
         /// <summary>
         /// 置信度，取值范围是 0 到 100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// 拆条片段起始的偏移时间，单位：秒。
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// 拆条片段终止的偏移时间，单位：秒。
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
 

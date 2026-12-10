@@ -17,144 +17,142 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PulsarProInstance : AbstractModel
+    public class PulsarProInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>实例版本</p>
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public string InstanceVersion{ get; set; }
 
         /// <summary>
         /// <p>实例状态，0-创建中，1-正常，2-隔离中，3-已销毁，4 - 异常, 5 - 发货失败，6-变配中，7-变配失败</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>实例配置规格名称</p>
         /// </summary>
-        [JsonProperty("ConfigDisplay")]
+        [Newtonsoft.Json.JsonProperty("ConfigDisplay")]
         public string ConfigDisplay{ get; set; }
 
         /// <summary>
         /// <p>峰值TPS</p>
         /// </summary>
-        [JsonProperty("MaxTps")]
+        [Newtonsoft.Json.JsonProperty("MaxTps")]
         public ulong? MaxTps{ get; set; }
 
         /// <summary>
         /// <p>存储容量，GB为单位</p>
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public ulong? MaxStorage{ get; set; }
 
         /// <summary>
         /// <p>实例到期时间，毫秒为单位</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>0-后付费，1-预付费</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// <p>备注信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>实例配置ID</p>
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// <p>规格外弹性TPS</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScalableTps")]
+        [Newtonsoft.Json.JsonProperty("ScalableTps")]
         public ulong? ScalableTps{ get; set; }
 
         /// <summary>
         /// <p>VPC的id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>峰值带宽。单位：mbps</p>
         /// </summary>
-        [JsonProperty("MaxBandWidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandWidth")]
         public ulong? MaxBandWidth{ get; set; }
 
         /// <summary>
         /// <p>集群的标签列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>集群创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>代表是专业版和标准版的不同计费规格<br>PULSAR.P1固定存储<br>PULSAR.P2弹性存储<br>PULSAR.S2标准版</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BillingLabelVersion")]
+        [Newtonsoft.Json.JsonProperty("BillingLabelVersion")]
         public string BillingLabelVersion{ get; set; }
 
         /// <summary>
         /// <p>自定义租户</p>
         /// </summary>
-        [JsonProperty("Tenant")]
+        [Newtonsoft.Json.JsonProperty("Tenant")]
         public string Tenant{ get; set; }
 
         /// <summary>
         /// <p>集群的证书列表</p>
         /// </summary>
-        [JsonProperty("CertificateList")]
+        [Newtonsoft.Json.JsonProperty("CertificateList")]
         public CertificateInfo[] CertificateList{ get; set; }
 
 

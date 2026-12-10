@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BooleanResponse : AbstractModel
+    public class BooleanResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否成功
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public bool? Success{ get; set; }
 
         /// <summary>
         /// 失败返回提示信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 基线Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BaselineId")]
+        [Newtonsoft.Json.JsonProperty("BaselineId")]
         public long? BaselineId{ get; set; }
 
         /// <summary>
         /// 错误码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogBackupStatisticsModel : AbstractModel
+    public class LogBackupStatisticsModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>平均每个日志备份大小,单位Byte</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AverageSizePerBackup")]
+        [Newtonsoft.Json.JsonProperty("AverageSizePerBackup")]
         public long? AverageSizePerBackup{ get; set; }
 
         /// <summary>
         /// <p>平均每天日志备份大小,单位Byte</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AverageSizePerDay")]
+        [Newtonsoft.Json.JsonProperty("AverageSizePerDay")]
         public long? AverageSizePerDay{ get; set; }
 
         /// <summary>
         /// <p>日志备份个数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>日志备份大小，单位Byte</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public long? TotalSize{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOperationTaskRequest : AbstractModel
+    public class CreateOperationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 运维任务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 运维任务类型,1 - 手工执行, 2 - 周期性自动执行
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 执行账号
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// 超时时间,单位秒
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// 执行脚本内容
         /// </summary>
-        [JsonProperty("Script")]
+        [Newtonsoft.Json.JsonProperty("Script")]
         public string Script{ get; set; }
 
         /// <summary>
         /// 执行主机集合，满足条件以下三个条件：1. 资产绑定可用的专业版或国密版堡垒机服务；2、资产类型为linux资产；3、用户具有资产权限，且资产添加了指定执行账号
         /// </summary>
-        [JsonProperty("DeviceIdSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceIdSet")]
         public ulong?[] DeviceIdSet{ get; set; }
 
         /// <summary>
         /// 执行间隔，单位天. 手工执行时无需传入
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// 首次执行日期 默认1970-01-01T08:00:01+08:00,手工执行时无需传入
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// Script参数是否需要进行base64编码后传递，1-需要进行base64编码后传递，非1值-不需要进行base64编码后传递
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public ulong? Encoding{ get; set; }
 
 

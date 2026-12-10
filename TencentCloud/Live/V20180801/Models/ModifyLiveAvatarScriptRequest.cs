@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLiveAvatarScriptRequest : AbstractModel
+    public class ModifyLiveAvatarScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数字人直播间话术 ID。
         /// </summary>
-        [JsonProperty("ScriptId")]
+        [Newtonsoft.Json.JsonProperty("ScriptId")]
         public string ScriptId{ get; set; }
 
         /// <summary>
         /// 话术标题，限制500字节。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 话术内容，限制1000字节。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 可将第三条话术改到第一条和第二条中间，则可指定第三条话术的位置为 150。
         /// 每次指定尽量取两条话术的中间位置，如50,150等，为后面顺序调整预留位置。
         /// </summary>
-        [JsonProperty("SpecifyPosition")]
+        [Newtonsoft.Json.JsonProperty("SpecifyPosition")]
         public long? SpecifyPosition{ get; set; }
 
         /// <summary>
         /// 操作者。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

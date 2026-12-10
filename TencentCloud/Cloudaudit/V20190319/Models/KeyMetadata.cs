@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyMetadata : AbstractModel
+    public class KeyMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作为密钥更容易辨识，更容易被人看懂的别名
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// CMK的全局唯一标识
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
 

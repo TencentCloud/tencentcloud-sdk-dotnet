@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVLPlanRequest : AbstractModel
+    public class ModifyVLPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>计划 ID</p>
         /// </summary>
-        [JsonProperty("VLPlanId")]
+        [Newtonsoft.Json.JsonProperty("VLPlanId")]
         public string VLPlanId{ get; set; }
 
         /// <summary>
         /// <p>新计划名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>新计划描述</p>
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// <p>新关联视觉理解模板 ID</p>
         /// </summary>
-        [JsonProperty("VLTemplateId")]
+        [Newtonsoft.Json.JsonProperty("VLTemplateId")]
         public string VLTemplateId{ get; set; }
 
         /// <summary>
         /// <p>新存储天数，范围 [7, 1080]，0 表示不修改</p>
         /// </summary>
-        [JsonProperty("FileExpires")]
+        [Newtonsoft.Json.JsonProperty("FileExpires")]
         public long? FileExpires{ get; set; }
 
         /// <summary>
         /// <p>新回调配置</p>
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public CallbackURL Callback{ get; set; }
 
 

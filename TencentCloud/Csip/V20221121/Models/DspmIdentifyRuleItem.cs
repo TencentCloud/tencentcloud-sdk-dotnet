@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIdentifyRuleItem : AbstractModel
+    public class DspmIdentifyRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据项id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>数据项名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>数据项描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>数据项是否启用</p><p>枚举值：</p><ul><li>0： 否</li><li>1： 是</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>数据项类型</p><p>枚举值：</p><ul><li>0： 内置</li><li>1： 自定义</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>结构化规则配置状态</p>
         /// </summary>
-        [JsonProperty("StructuredStatus")]
+        [Newtonsoft.Json.JsonProperty("StructuredStatus")]
         public bool? StructuredStatus{ get; set; }
 
         /// <summary>
         /// <p>非结构化规则配置状态</p>
         /// </summary>
-        [JsonProperty("UnStructuredStatus")]
+        [Newtonsoft.Json.JsonProperty("UnStructuredStatus")]
         public bool? UnStructuredStatus{ get; set; }
 
         /// <summary>
         /// <p>关联的识别模板信息</p>
         /// </summary>
-        [JsonProperty("ComplianceRelations")]
+        [Newtonsoft.Json.JsonProperty("ComplianceRelations")]
         public DspmIdentifyRefComplianceInfo[] ComplianceRelations{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaTrack : AbstractModel
+    public class MediaTrack : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,13 +30,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Sticker ：贴图轨道。贴图轨道以下 Item 组成：<ul><li> StickerTrackItem</li><li>EmptyTrackItem</li></ul></li>	
         /// </ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 轨道上的媒体片段列表。
         /// </summary>
-        [JsonProperty("TrackItems")]
+        [Newtonsoft.Json.JsonProperty("TrackItems")]
         public MediaTrackItem[] TrackItems{ get; set; }
 
 

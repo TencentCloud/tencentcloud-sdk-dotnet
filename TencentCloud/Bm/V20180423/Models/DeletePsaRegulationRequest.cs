@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePsaRegulationRequest : AbstractModel
+    public class DeletePsaRegulationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预授权规则ID
         /// </summary>
-        [JsonProperty("PsaId")]
+        [Newtonsoft.Json.JsonProperty("PsaId")]
         public string PsaId{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncCustomDnsHostRequest : AbstractModel
+    public class SyncCustomDnsHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名实例ID
         /// 可通过[DescribeDomainNameList](https://cloud.tencent.com/document/api/242/48941)接口获取
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
 

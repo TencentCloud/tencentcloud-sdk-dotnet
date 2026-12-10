@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperateSealsRequest : AbstractModel
+    public class OperateSealsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息。 注: 在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 代理企业和员工的信息。 在集团企业代理子企业操作的场景中，需设置此参数。在此情境下，ProxyOrganizationId（子企业的组织ID）为必填项。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <ul><li>1：启用印章</li></ul>
         /// <ul><li>2：停用印章</li></ul>
         /// </summary>
-        [JsonProperty("Act")]
+        [Newtonsoft.Json.JsonProperty("Act")]
         public long? Act{ get; set; }
 
         /// <summary>
         /// 需要操作的印章ID，数组形式，印章ID可从【web控制台->印章 】获取。
         /// </summary>
-        [JsonProperty("SealIds")]
+        [Newtonsoft.Json.JsonProperty("SealIds")]
         public string[] SealIds{ get; set; }
 
         /// <summary>
         /// 个性化配置字段，默认不传。
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public Option[] Options{ get; set; }
 
 

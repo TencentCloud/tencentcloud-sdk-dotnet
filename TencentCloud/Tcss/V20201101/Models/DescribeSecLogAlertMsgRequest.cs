@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecLogAlertMsgRequest : AbstractModel
+    public class DescribeSecLogAlertMsgRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// kafka 用户名密码错误: kafka_user_passwd_wrong
         /// kafka后台报错字段: kafka_field_wrong
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
 

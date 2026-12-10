@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportExternalDeviceRequest : AbstractModel
+    public class ImportExternalDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产参数列表
         /// </summary>
-        [JsonProperty("DeviceSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceSet")]
         public ExternalDevice[] DeviceSet{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKTVMusicAccompanySegmentUrlResponse : AbstractModel
+    public class DescribeKTVMusicAccompanySegmentUrlResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,50 +30,50 @@ namespace TencentCloud.Yinsuda.V20220527.Models
         /// 3：没伴奏
         /// 当返回2时，其他参数有可能全部为空
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 伴奏链接
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 伴奏类型，如mkv，mp3等
         /// </summary>
-        [JsonProperty("ExtName")]
+        [Newtonsoft.Json.JsonProperty("ExtName")]
         public string ExtName{ get; set; }
 
         /// <summary>
         /// 高潮开始时间
         /// </summary>
-        [JsonProperty("SegmentBegin")]
+        [Newtonsoft.Json.JsonProperty("SegmentBegin")]
         public long? SegmentBegin{ get; set; }
 
         /// <summary>
         /// 高潮结束时间
         /// </summary>
-        [JsonProperty("SegmentEnd")]
+        [Newtonsoft.Json.JsonProperty("SegmentEnd")]
         public long? SegmentEnd{ get; set; }
 
         /// <summary>
         /// 链接文件大小 单位 字节
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// 其它片段时间（可用于抢唱）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OtherSegments")]
+        [Newtonsoft.Json.JsonProperty("OtherSegments")]
         public KTVOtherSegments[] OtherSegments{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

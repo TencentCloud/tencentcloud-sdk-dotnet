@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricSummaryBatchItem : AbstractModel
+    public class MetricSummaryBatchItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>条目 Key</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>指标列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public FloatNameValue[] Metrics{ get; set; }
 
         /// <summary>
         /// <p>可能尚未采集，false 时省略</p>
         /// </summary>
-        [JsonProperty("MaybeUncollected")]
+        [Newtonsoft.Json.JsonProperty("MaybeUncollected")]
         public bool? MaybeUncollected{ get; set; }
 
 

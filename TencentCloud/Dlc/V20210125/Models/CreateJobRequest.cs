@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateJobRequest : AbstractModel
+    public class CreateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业名称，长度 ≤256；可省略，省略时服务端回退为 JobId。</p>
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// <p>流作业 checkpoint 路径（如 cosn://bucket/path/checkpoint）。MinorType=SPARK_STREAM 时必填；同一作业的多次运行必须复用同一路径，变更等于重置消费进度。</p>
         /// </summary>
-        [JsonProperty("CheckpointLocation")]
+        [Newtonsoft.Json.JsonProperty("CheckpointLocation")]
         public string CheckpointLocation{ get; set; }
 
         /// <summary>
         /// <p>引擎大类，非必传，缺省 SPARK；当前仅支持 SPARK。</p>
         /// </summary>
-        [JsonProperty("MajorType")]
+        [Newtonsoft.Json.JsonProperty("MajorType")]
         public string MajorType{ get; set; }
 
         /// <summary>
         /// <p>作业子类型，决定入口形态：SPARK_SQL（SQL 作业，Entrypoint.Statement 必填）/ SPARK_BATCH（批处理作业，Entrypoint.EntryFile 必填）/ SPARK_STREAM（流作业，EntryFile 与 CheckpointLocation 必填）。</p>
         /// </summary>
-        [JsonProperty("MinorType")]
+        [Newtonsoft.Json.JsonProperty("MinorType")]
         public string MinorType{ get; set; }
 
         /// <summary>
         /// <p>工作流实例关联 ID（长度 ≤64）：同一工作流/会话的多条 SQL 作业传相同 FlowId，可共享同一 Spark 会话、复用已就绪引擎。MinorType=SPARK_SQL 时必填；FlowId 非空时必须同时传 ExecutionId。WAREHOUSE 模式下 FlowId 即会话句柄（一个 FlowId 只对应一个会话）：会话过期或已销毁后须换新 FlowId，否则返回 FailedOperation.FlowIdNotExists。</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// <p>工作流内部执行标识（长度 ≤64），同一 FlowId 下每次提交须唯一（如自增序号/UUID）。用于重复提交防重：同一账号下命中未删除的同 (FlowId, ExecutionId) 作业时返回 FailedOperation.FlowExecutionConflict。FlowId 非空时必填（SPARK_SQL 因 FlowId 必填而必填）。</p>
         /// </summary>
-        [JsonProperty("ExecutionId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionId")]
         public string ExecutionId{ get; set; }
 
         /// <summary>
         /// <p>任务渠道标签：调用方传入则用，否则兜底 UNKNOWN。</p>
         /// </summary>
-        [JsonProperty("JobSource")]
+        [Newtonsoft.Json.JsonProperty("JobSource")]
         public string JobSource{ get; set; }
 
         /// <summary>
         /// <p>任务子渠道标签：调用方传入则用，否则为空。</p>
         /// </summary>
-        [JsonProperty("SourceExtra")]
+        [Newtonsoft.Json.JsonProperty("SourceExtra")]
         public string SourceExtra{ get; set; }
 
         /// <summary>
         /// <p>运行模式，必填。WAREHOUSE / JOB.</p>
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public string RunMode{ get; set; }
 
         /// <summary>
         /// <p>计算仓库 ID。RunMode=WAREHOUSE 时必填（仓库需处于 RUNNING，或 STOPPED 且 AutoStart 开启（提交后冷启动拉起））；RunMode=JOB 时必须为空。</p>
         /// </summary>
-        [JsonProperty("WarehouseId")]
+        [Newtonsoft.Json.JsonProperty("WarehouseId")]
         public string WarehouseId{ get; set; }
 
         /// <summary>
         /// <p>运行时/镜像编码（可选值见 DescribeSparkRuntimes）。RunMode=JOB 时必填；RunMode=WAREHOUSE 时忽略。</p>
         /// </summary>
-        [JsonProperty("RuntimeCode")]
+        [Newtonsoft.Json.JsonProperty("RuntimeCode")]
         public string RuntimeCode{ get; set; }
 
         /// <summary>
         /// <p>内置 Catalog 版本码（取值为 DescribeSysCatalogList 返回的目录子类型）。RunMode=JOB 时条件必填：未传时若可用（enabled）SysCatalog 唯一则自动选中，多个/零个报错；RunMode=WAREHOUSE 时禁止传。</p>
         /// </summary>
-        [JsonProperty("SysCatalogVersion")]
+        [Newtonsoft.Json.JsonProperty("SysCatalogVersion")]
         public string SysCatalogVersion{ get; set; }
 
         /// <summary>
         /// <p>资源分区代码，仅 RunMode=JOB 可传（QueueName 非空时必填）；RunMode=WAREHOUSE 时禁止传。</p>
         /// </summary>
-        [JsonProperty("PartitionCode")]
+        [Newtonsoft.Json.JsonProperty("PartitionCode")]
         public string PartitionCode{ get; set; }
 
         /// <summary>
         /// <p>队列名称，必须与 PartitionCode 成对使用（RunMode=JOB 下可选）；RunMode=WAREHOUSE 下被仓库反查值覆盖，无需传。</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>集群规格配置。RunMode=JOB 时必填（MajorType 对应引擎字段须非空、其余引擎字段须为空）；RunMode=WAREHOUSE 时忽略。</p>
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public Spec Spec{ get; set; }
 
         /// <summary>
         /// <p>自定义 Spark conf（JSON 字符串，亦接受多行 key=value 文本，归一化为 JSON 存储、出参恒为 JSON），作为 SPARK_CUSTOM 配置通道落库，两种运行模式均生效。</p>
         /// </summary>
-        [JsonProperty("CustomProperties")]
+        [Newtonsoft.Json.JsonProperty("CustomProperties")]
         public string CustomProperties{ get; set; }
 
         /// <summary>
         /// <p>依赖管理（jars / files / archives / pyFiles）。仅 RunMode=JOB 可传；RunMode=WAREHOUSE 时禁止传。</p>
         /// </summary>
-        [JsonProperty("Dependencies")]
+        [Newtonsoft.Json.JsonProperty("Dependencies")]
         public EngineConfigDependencies Dependencies{ get; set; }
 
         /// <summary>
         /// <p>环境变量（KEY=VALUE）列表。仅 RunMode=JOB 可传；RunMode=WAREHOUSE 时禁止传。</p>
         /// </summary>
-        [JsonProperty("EnvVars")]
+        [Newtonsoft.Json.JsonProperty("EnvVars")]
         public KVPair[] EnvVars{ get; set; }
 
         /// <summary>
         /// <p>入口点配置，必填。SPARK_SQL 时 Statement 必填（≤1MB）；SPARK_BATCH 时 Statement 或 EntryFile 至少其一（EntryFile 须匹配路径前缀白名单）。</p>
         /// </summary>
-        [JsonProperty("Entrypoint")]
+        [Newtonsoft.Json.JsonProperty("Entrypoint")]
         public EntrypointInfo Entrypoint{ get; set; }
 
 

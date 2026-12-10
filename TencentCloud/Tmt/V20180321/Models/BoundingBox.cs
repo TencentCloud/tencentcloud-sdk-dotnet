@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tmt.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BoundingBox : AbstractModel
+    public class BoundingBox : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>左上顶点x坐标</p>
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public long? X{ get; set; }
 
         /// <summary>
         /// <p>左上顶点y坐标</p>
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public long? Y{ get; set; }
 
         /// <summary>
         /// <p>宽</p><p>单位：px</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>高</p><p>单位：px</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

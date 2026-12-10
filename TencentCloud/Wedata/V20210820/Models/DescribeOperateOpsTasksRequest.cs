@@ -17,197 +17,195 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOperateOpsTasksRequest : AbstractModel
+    public class DescribeOperateOpsTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 文件夹id，多个文件夹以逗号分隔
         /// </summary>
-        [JsonProperty("FolderIdList")]
+        [Newtonsoft.Json.JsonProperty("FolderIdList")]
         public string FolderIdList{ get; set; }
 
         /// <summary>
         /// 工作流id，多个工作流id之间以英文字符逗号分隔
         /// </summary>
-        [JsonProperty("WorkFlowIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowIdList")]
         public string WorkFlowIdList{ get; set; }
 
         /// <summary>
         /// 工作流名称，多个工作流名称之间以英文字符逗号分隔
         /// </summary>
-        [JsonProperty("WorkFlowNameList")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowNameList")]
         public string WorkFlowNameList{ get; set; }
 
         /// <summary>
         /// 任务名称，多个任务名称之间以英文字符逗号分隔
         /// </summary>
-        [JsonProperty("TaskNameList")]
+        [Newtonsoft.Json.JsonProperty("TaskNameList")]
         public string TaskNameList{ get; set; }
 
         /// <summary>
         /// 任务id，多个任务id之间以英文字符逗号分隔
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string TaskIdList{ get; set; }
 
         /// <summary>
         /// 页号
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public string PageNumber{ get; set; }
 
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public string PageSize{ get; set; }
 
         /// <summary>
         /// 排序字段，支持字段为FirstSubmitTime和FirstRunTime，标识最近提交和首次执行事件
         /// </summary>
-        [JsonProperty("SortItem")]
+        [Newtonsoft.Json.JsonProperty("SortItem")]
         public string SortItem{ get; set; }
 
         /// <summary>
         /// 排序类型。两种取值 DESC、ASC
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
         /// 责任人，多个责任人之间以英文字符逗号分隔
         /// </summary>
-        [JsonProperty("InChargeList")]
+        [Newtonsoft.Json.JsonProperty("InChargeList")]
         public string InChargeList{ get; set; }
 
         /// <summary>
         /// 任务类型Id字符串，多个任务类型id之间以英文字符逗号分隔
         /// </summary>
-        [JsonProperty("TaskTypeIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeIdList")]
         public string TaskTypeIdList{ get; set; }
 
         /// <summary>
         /// 任务状态字符串，多个任务状态之间以英文字符逗号分隔
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public string StatusList{ get; set; }
 
         /// <summary>
         /// 任务周期类型字符串，多个任务周期之间以英文字符逗号分隔
         /// </summary>
-        [JsonProperty("TaskCycleUnitList")]
+        [Newtonsoft.Json.JsonProperty("TaskCycleUnitList")]
         public string TaskCycleUnitList{ get; set; }
 
         /// <summary>
         /// 任务所属产品类型
         /// </summary>
-        [JsonProperty("ProductNameList")]
+        [Newtonsoft.Json.JsonProperty("ProductNameList")]
         public string ProductNameList{ get; set; }
 
         /// <summary>
         /// 数据源id或（仅针对离线同步任务）来源数据源id
         /// </summary>
-        [JsonProperty("SourceServiceId")]
+        [Newtonsoft.Json.JsonProperty("SourceServiceId")]
         public string SourceServiceId{ get; set; }
 
         /// <summary>
         /// 数据源类型或（仅针对离线同步任务）来源数据源类型
         /// </summary>
-        [JsonProperty("SourceServiceType")]
+        [Newtonsoft.Json.JsonProperty("SourceServiceType")]
         public string SourceServiceType{ get; set; }
 
         /// <summary>
         /// （仅针对离线同步任务）目标数据源id
         /// </summary>
-        [JsonProperty("TargetServiceId")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceId")]
         public string TargetServiceId{ get; set; }
 
         /// <summary>
         /// （仅针对离线同步任务）目标数据源类型
         /// </summary>
-        [JsonProperty("TargetServiceType")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceType")]
         public string TargetServiceType{ get; set; }
 
         /// <summary>
         /// 告警类型，多个类型以逗号分隔
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public string AlarmType{ get; set; }
 
         /// <summary>
         /// 资源组id,多个资源组id之间以英文字符逗号分隔
         /// </summary>
-        [JsonProperty("ExecutorGroupIdList")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupIdList")]
         public string ExecutorGroupIdList{ get; set; }
 
         /// <summary>
         /// 任务标签
         /// </summary>
-        [JsonProperty("TaskTags")]
+        [Newtonsoft.Json.JsonProperty("TaskTags")]
         public TaskTag[] TaskTags{ get; set; }
 
         /// <summary>
         /// 查询关键字
         /// </summary>
-        [JsonProperty("KeyWord")]
+        [Newtonsoft.Json.JsonProperty("KeyWord")]
         public string KeyWord{ get; set; }
 
         /// <summary>
         /// 实例生成方式
         /// </summary>
-        [JsonProperty("InitStrategy")]
+        [Newtonsoft.Json.JsonProperty("InitStrategy")]
         public string InitStrategy{ get; set; }
 
         /// <summary>
         /// 额外请求的资源类型
         /// </summary>
-        [JsonProperty("RequestResourceTypes")]
+        [Newtonsoft.Json.JsonProperty("RequestResourceTypes")]
         public string[] RequestResourceTypes{ get; set; }
 
         /// <summary>
         /// 项目ID列表
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
         /// 黑名单任务ID列表，传了该值在筛选的时候会将列表中的任务ID剔除
         /// </summary>
-        [JsonProperty("BlackTaskIdList")]
+        [Newtonsoft.Json.JsonProperty("BlackTaskIdList")]
         public string[] BlackTaskIdList{ get; set; }
 
         /// <summary>
         /// 时区
         /// </summary>
-        [JsonProperty("ScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeZone")]
         public string ScheduleTimeZone{ get; set; }
 
         /// <summary>
         /// 根据任务优先级筛选
         /// </summary>
-        [JsonProperty("RunPriorityList")]
+        [Newtonsoft.Json.JsonProperty("RunPriorityList")]
         public long?[] RunPriorityList{ get; set; }
 
         /// <summary>
         /// 是否包含手动工作流
         /// </summary>
-        [JsonProperty("IncludeManualTask")]
+        [Newtonsoft.Json.JsonProperty("IncludeManualTask")]
         public string IncludeManualTask{ get; set; }
 
         /// <summary>
         /// 是否检查权限
         /// </summary>
-        [JsonProperty("CheckPrivilege")]
+        [Newtonsoft.Json.JsonProperty("CheckPrivilege")]
         public bool? CheckPrivilege{ get; set; }
 
 

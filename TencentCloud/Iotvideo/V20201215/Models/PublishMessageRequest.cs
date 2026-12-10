@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotvideo.V20201215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublishMessageRequest : AbstractModel
+    public class PublishMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 消息发往的主题
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// 云端下发到设备的控制报文
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// 消息服务质量等级，取值为0或1
         /// </summary>
-        [JsonProperty("Qos")]
+        [Newtonsoft.Json.JsonProperty("Qos")]
         public ulong? Qos{ get; set; }
 
         /// <summary>
         /// Payload的内容编码格式，取值为base64或空。base64表示云端将接收到的base64编码后的报文再转换成二进制报文下发至设备，为空表示不作转换，透传下发至设备
         /// </summary>
-        [JsonProperty("PayloadEncoding")]
+        [Newtonsoft.Json.JsonProperty("PayloadEncoding")]
         public string PayloadEncoding{ get; set; }
 
 

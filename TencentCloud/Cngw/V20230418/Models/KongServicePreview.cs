@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongServicePreview : AbstractModel
+    public class KongServicePreview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 是否可编辑
         /// </summary>
-        [JsonProperty("Editable")]
+        [Newtonsoft.Json.JsonProperty("Editable")]
         public bool? Editable{ get; set; }
 
         /// <summary>
         /// 服务名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 请求路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// 后端配置
         /// </summary>
-        [JsonProperty("UpstreamInfo")]
+        [Newtonsoft.Json.JsonProperty("UpstreamInfo")]
         public KongUpstreamInfo UpstreamInfo{ get; set; }
 
         /// <summary>
         /// 后端类型
         /// </summary>
-        [JsonProperty("UpstreamType")]
+        [Newtonsoft.Json.JsonProperty("UpstreamType")]
         public string UpstreamType{ get; set; }
 
 

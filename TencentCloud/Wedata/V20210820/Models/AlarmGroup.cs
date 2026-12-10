@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmGroup : AbstractModel
+    public class AlarmGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警方式,1.邮件，2.短信，3.微信，4.语音，5.企业微信，6.Http，7.企业微信群；告警方式code列表（默认1.邮件）
         /// </summary>
-        [JsonProperty("AlarmWays")]
+        [Newtonsoft.Json.JsonProperty("AlarmWays")]
         public string[] AlarmWays{ get; set; }
 
         /// <summary>
         /// 告警接收人类型：1.指定人员，2.任务责任人，3.值班表（默认1.指定人员）
         /// </summary>
-        [JsonProperty("AlarmRecipientType")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientType")]
         public ulong? AlarmRecipientType{ get; set; }
 
         /// <summary>
         /// 告警接收人
         /// </summary>
-        [JsonProperty("AlarmRecipients")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipients")]
         public string[] AlarmRecipients{ get; set; }
 
         /// <summary>
         /// 告警接收人ID
         /// </summary>
-        [JsonProperty("AlarmRecipientIds")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientIds")]
         public string[] AlarmRecipientIds{ get; set; }
 
         /// <summary>
         /// 告警升级人
         /// </summary>
-        [JsonProperty("AlarmEscalationRecipients")]
+        [Newtonsoft.Json.JsonProperty("AlarmEscalationRecipients")]
         public string[] AlarmEscalationRecipients{ get; set; }
 
         /// <summary>
         /// 告警升级人ID
         /// </summary>
-        [JsonProperty("AlarmEscalationRecipientIds")]
+        [Newtonsoft.Json.JsonProperty("AlarmEscalationRecipientIds")]
         public string[] AlarmEscalationRecipientIds{ get; set; }
 
         /// <summary>
         /// 告警升级间隔
         /// </summary>
-        [JsonProperty("AlarmEscalationInterval")]
+        [Newtonsoft.Json.JsonProperty("AlarmEscalationInterval")]
         public ulong? AlarmEscalationInterval{ get; set; }
 
         /// <summary>
         /// 告警通知疲劳度配置。
         /// </summary>
-        [JsonProperty("NotificationFatigue")]
+        [Newtonsoft.Json.JsonProperty("NotificationFatigue")]
         public NotificationFatigue NotificationFatigue{ get; set; }
 
         /// <summary>
         /// 告警渠道规则 json 格式
         /// </summary>
-        [JsonProperty("AlarmMessageRule")]
+        [Newtonsoft.Json.JsonProperty("AlarmMessageRule")]
         public string AlarmMessageRule{ get; set; }
 
 

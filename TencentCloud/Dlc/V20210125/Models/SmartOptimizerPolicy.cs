@@ -17,58 +17,56 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartOptimizerPolicy : AbstractModel
+    public class SmartOptimizerPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否继承
         /// </summary>
-        [JsonProperty("Inherit")]
+        [Newtonsoft.Json.JsonProperty("Inherit")]
         public string Inherit{ get; set; }
 
         /// <summary>
         /// 数据治理资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public ResourceInfo[] Resources{ get; set; }
 
         /// <summary>
         /// 数据重写策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Written")]
+        [Newtonsoft.Json.JsonProperty("Written")]
         public SmartOptimizerWrittenPolicy Written{ get; set; }
 
         /// <summary>
         /// 数据过期策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Lifecycle")]
+        [Newtonsoft.Json.JsonProperty("Lifecycle")]
         public SmartOptimizerLifecyclePolicy Lifecycle{ get; set; }
 
         /// <summary>
         /// SmartOptimizerIndexPolicy
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public SmartOptimizerIndexPolicy Index{ get; set; }
 
         /// <summary>
         /// SmartOptimizerChangeTablePolicy
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChangeTable")]
+        [Newtonsoft.Json.JsonProperty("ChangeTable")]
         public SmartOptimizerChangeTablePolicy ChangeTable{ get; set; }
 
         /// <summary>
         /// 表过期策略
         /// </summary>
-        [JsonProperty("TableExpiration")]
+        [Newtonsoft.Json.JsonProperty("TableExpiration")]
         public TableExpirationPolicy TableExpiration{ get; set; }
 
 

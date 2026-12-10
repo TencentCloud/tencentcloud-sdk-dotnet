@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoraVersionMeta : AbstractModel
+    public class LoraVersionMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Lora Rank</p>
         /// </summary>
-        [JsonProperty("Rank")]
+        [Newtonsoft.Json.JsonProperty("Rank")]
         public long? Rank{ get; set; }
 
         /// <summary>
         /// <p>Lora Alpha</p>
         /// </summary>
-        [JsonProperty("Alpha")]
+        [Newtonsoft.Json.JsonProperty("Alpha")]
         public long? Alpha{ get; set; }
 
         /// <summary>
         /// <p>LoRA dropout</p>
         /// </summary>
-        [JsonProperty("Dropout")]
+        [Newtonsoft.Json.JsonProperty("Dropout")]
         public float? Dropout{ get; set; }
 
         /// <summary>
         /// <p>注入的目标模块</p>
         /// </summary>
-        [JsonProperty("TargetModules")]
+        [Newtonsoft.Json.JsonProperty("TargetModules")]
         public string[] TargetModules{ get; set; }
 
         /// <summary>
         /// <p>PEFT 类型（如 LORA）</p>
         /// </summary>
-        [JsonProperty("PEFTType")]
+        [Newtonsoft.Json.JsonProperty("PEFTType")]
         public string PEFTType{ get; set; }
 
         /// <summary>
         /// <p>任务类型（如 CAUSAL_LM）</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>训练时声明的基座名称或路径（base_model_name_or_path）</p>
         /// </summary>
-        [JsonProperty("BaseModelNameOrPath")]
+        [Newtonsoft.Json.JsonProperty("BaseModelNameOrPath")]
         public string BaseModelNameOrPath{ get; set; }
 
         /// <summary>
         /// <p>最大 rank（含 rank_pattern 分模块 rank；仅当其大于 Rank 时返回）</p>
         /// </summary>
-        [JsonProperty("MaxRank")]
+        [Newtonsoft.Json.JsonProperty("MaxRank")]
         public long? MaxRank{ get; set; }
 
 

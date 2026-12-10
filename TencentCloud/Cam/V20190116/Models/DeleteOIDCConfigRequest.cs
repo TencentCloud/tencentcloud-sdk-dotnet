@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteOIDCConfigRequest : AbstractModel
+    public class DeleteOIDCConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// OIDC身份提供商名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

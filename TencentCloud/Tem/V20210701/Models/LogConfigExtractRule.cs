@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogConfigExtractRule : AbstractModel
+    public class LogConfigExtractRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 首行正则表达式
         /// </summary>
-        [JsonProperty("BeginningRegex")]
+        [Newtonsoft.Json.JsonProperty("BeginningRegex")]
         public string BeginningRegex{ get; set; }
 
         /// <summary>
         /// 提取结果
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public string[] Keys{ get; set; }
 
         /// <summary>
         /// 过滤键
         /// </summary>
-        [JsonProperty("FilterKeys")]
+        [Newtonsoft.Json.JsonProperty("FilterKeys")]
         public string[] FilterKeys{ get; set; }
 
         /// <summary>
         /// 过滤值
         /// </summary>
-        [JsonProperty("FilterRegex")]
+        [Newtonsoft.Json.JsonProperty("FilterRegex")]
         public string[] FilterRegex{ get; set; }
 
         /// <summary>
         /// 日志正则表达式
         /// </summary>
-        [JsonProperty("LogRegex")]
+        [Newtonsoft.Json.JsonProperty("LogRegex")]
         public string LogRegex{ get; set; }
 
         /// <summary>
         /// 时间字段
         /// </summary>
-        [JsonProperty("TimeKey")]
+        [Newtonsoft.Json.JsonProperty("TimeKey")]
         public string TimeKey{ get; set; }
 
         /// <summary>
         /// 时间格式
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
         /// <summary>
         /// 是否上传解析失败日志
         /// </summary>
-        [JsonProperty("UnMatchUpload")]
+        [Newtonsoft.Json.JsonProperty("UnMatchUpload")]
         public string UnMatchUpload{ get; set; }
 
         /// <summary>
         /// 解析失败日志的键名称
         /// </summary>
-        [JsonProperty("UnMatchedKey")]
+        [Newtonsoft.Json.JsonProperty("UnMatchedKey")]
         public string UnMatchedKey{ get; set; }
 
         /// <summary>
         /// tracking
         /// </summary>
-        [JsonProperty("Backtracking")]
+        [Newtonsoft.Json.JsonProperty("Backtracking")]
         public string Backtracking{ get; set; }
 
         /// <summary>
         /// 分隔符
         /// </summary>
-        [JsonProperty("Delimiter")]
+        [Newtonsoft.Json.JsonProperty("Delimiter")]
         public string Delimiter{ get; set; }
 
 

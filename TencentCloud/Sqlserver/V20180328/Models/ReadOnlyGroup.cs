@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReadOnlyGroup : AbstractModel
+    public class ReadOnlyGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 只读组ID
         /// </summary>
-        [JsonProperty("ReadOnlyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupId")]
         public string ReadOnlyGroupId{ get; set; }
 
         /// <summary>
         /// 只读组名称
         /// </summary>
-        [JsonProperty("ReadOnlyGroupName")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupName")]
         public string ReadOnlyGroupName{ get; set; }
 
         /// <summary>
         /// 只读组的地域ID，与主实例相同
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 只读组的可用区ID，与主实例相同
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 是否启动超时剔除功能，0-不开启剔除功能，1-开启剔除功能
         /// </summary>
-        [JsonProperty("IsOfflineDelay")]
+        [Newtonsoft.Json.JsonProperty("IsOfflineDelay")]
         public long? IsOfflineDelay{ get; set; }
 
         /// <summary>
         /// 启动超时剔除功能后，使用的超时阈值
         /// </summary>
-        [JsonProperty("ReadOnlyMaxDelayTime")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyMaxDelayTime")]
         public long? ReadOnlyMaxDelayTime{ get; set; }
 
         /// <summary>
         /// 启动超时剔除功能后，只读组至少保留的只读副本数
         /// </summary>
-        [JsonProperty("MinReadOnlyInGroup")]
+        [Newtonsoft.Json.JsonProperty("MinReadOnlyInGroup")]
         public long? MinReadOnlyInGroup{ get; set; }
 
         /// <summary>
         /// 只读组vip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 只读组vport
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// 只读组私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 只读组私有网络子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 只读组状态: 1-申请成功运行中，5-申请中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 主实例ID，形如mssql-sgeshe3th
         /// </summary>
-        [JsonProperty("MasterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("MasterInstanceId")]
         public string MasterInstanceId{ get; set; }
 
         /// <summary>
         /// 只读实例副本集合
         /// </summary>
-        [JsonProperty("ReadOnlyInstanceSet")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyInstanceSet")]
         public ReadOnlyInstance[] ReadOnlyInstanceSet{ get; set; }
 
         /// <summary>
         /// RO组外网地址域名
         /// </summary>
-        [JsonProperty("DnsPodDomain")]
+        [Newtonsoft.Json.JsonProperty("DnsPodDomain")]
         public string DnsPodDomain{ get; set; }
 
         /// <summary>
         /// RO组外网地址端口
         /// </summary>
-        [JsonProperty("TgwWanVPort")]
+        [Newtonsoft.Json.JsonProperty("TgwWanVPort")]
         public ulong? TgwWanVPort{ get; set; }
 
         /// <summary>
         /// RO只读组类型，1-按照一个实例一个只读组的方式发货，2-新建只读组后发货的所有实例都在这个只读组下面， 3-发货的所有实例都在已有的只读组下面
         /// </summary>
-        [JsonProperty("ReadOnlyGroupType")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupType")]
         public long? ReadOnlyGroupType{ get; set; }
 
         /// <summary>
         /// 部署RO副本模式，0-默认不升级主实例，1-强制升级主实例完成RO部署
         /// </summary>
-        [JsonProperty("ReadOnlyGroupForcedUpgrade")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupForcedUpgrade")]
         public long? ReadOnlyGroupForcedUpgrade{ get; set; }
 
 

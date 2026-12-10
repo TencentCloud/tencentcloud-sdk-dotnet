@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVirtualAccountsPageData : AbstractModel
+    public class DescribeVirtualAccountsPageData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分页公共对象</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public Paging Page{ get; set; }
 
         /// <summary>
         /// <p>列表虚拟组的账户分页数据集合</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public DescribeVirtualAccountsData[] Items{ get; set; }
 
 

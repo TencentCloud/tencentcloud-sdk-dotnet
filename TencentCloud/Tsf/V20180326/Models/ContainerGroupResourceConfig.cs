@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerGroupResourceConfig : AbstractModel
+    public class ContainerGroupResourceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 不同类型的应用的容器部署组，部署时的额外资源要求
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdditionalResourceRequirement")]
+        [Newtonsoft.Json.JsonProperty("AdditionalResourceRequirement")]
         public ContainerAdditionalResourceRequirementMap AdditionalResourceRequirement{ get; set; }
 
 

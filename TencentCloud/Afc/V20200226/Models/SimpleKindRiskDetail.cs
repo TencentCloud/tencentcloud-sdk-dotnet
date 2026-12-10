@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Afc.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimpleKindRiskDetail : AbstractModel
+    public class SimpleKindRiskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskCode")]
+        [Newtonsoft.Json.JsonProperty("RiskCode")]
         public string RiskCode{ get; set; }
 
         /// <summary>
         /// 风险码详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskCodeValue")]
+        [Newtonsoft.Json.JsonProperty("RiskCodeValue")]
         public string RiskCodeValue{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DefaultKongRoute : AbstractModel
+    public class DefaultKongRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务名字</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>服务ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>HTTP Method</p>
         /// </summary>
-        [JsonProperty("Methods")]
+        [Newtonsoft.Json.JsonProperty("Methods")]
         public string[] Methods{ get; set; }
 
         /// <summary>
         /// <p>Http Path</p>
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public string[] Paths{ get; set; }
 
 

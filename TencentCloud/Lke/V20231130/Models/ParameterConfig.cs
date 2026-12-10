@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParameterConfig : AbstractModel
+    public class ParameterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 字段描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 字段类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 是否必填
         /// </summary>
-        [JsonProperty("IsRequired")]
+        [Newtonsoft.Json.JsonProperty("IsRequired")]
         public bool? IsRequired{ get; set; }
 
         /// <summary>
         /// 子参数
         /// </summary>
-        [JsonProperty("SubParams")]
+        [Newtonsoft.Json.JsonProperty("SubParams")]
         public ParameterConfig[] SubParams{ get; set; }
 
         /// <summary>
         /// OneOf类型的参数
         /// </summary>
-        [JsonProperty("OneOf")]
+        [Newtonsoft.Json.JsonProperty("OneOf")]
         public ParameterConfig[] OneOf{ get; set; }
 
         /// <summary>
         /// AnyOf类型的参数
         /// </summary>
-        [JsonProperty("AnyOf")]
+        [Newtonsoft.Json.JsonProperty("AnyOf")]
         public ParameterConfig[] AnyOf{ get; set; }
 
 

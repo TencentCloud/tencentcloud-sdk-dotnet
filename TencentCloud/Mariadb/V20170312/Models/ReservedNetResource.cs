@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReservedNetResource : AbstractModel
+    public class ReservedNetResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// VpcId,SubnetId下保留的内网ip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Vip下的端口
         /// </summary>
-        [JsonProperty("Vports")]
+        [Newtonsoft.Json.JsonProperty("Vports")]
         public long?[] Vports{ get; set; }
 
         /// <summary>
         /// vip的回收时间
         /// </summary>
-        [JsonProperty("RecycleTime")]
+        [Newtonsoft.Json.JsonProperty("RecycleTime")]
         public string RecycleTime{ get; set; }
 
 

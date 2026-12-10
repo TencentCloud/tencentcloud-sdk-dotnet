@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMonitorDetailRequest : AbstractModel
+    public class DescribeMonitorDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>监控器id</p>
         /// </summary>
-        [JsonProperty("MonitorId")]
+        [Newtonsoft.Json.JsonProperty("MonitorId")]
         public ulong? MonitorId{ get; set; }
 
 

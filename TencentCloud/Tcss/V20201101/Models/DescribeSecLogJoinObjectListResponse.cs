@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecLogJoinObjectListResponse : AbstractModel
+    public class DescribeSecLogJoinObjectListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 接入对象列表
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public SecLogJoinObjectInfo[] List{ get; set; }
 
         /// <summary>
         /// 日志节点范围类型,0自选 1全部
         /// </summary>
-        [JsonProperty("RangeType")]
+        [Newtonsoft.Json.JsonProperty("RangeType")]
         public long? RangeType{ get; set; }
 
         /// <summary>
         /// 新增资产是否自动加入，节点范围为全部时生效
         /// </summary>
-        [JsonProperty("AutoJoin")]
+        [Newtonsoft.Json.JsonProperty("AutoJoin")]
         public bool? AutoJoin{ get; set; }
 
         /// <summary>
         /// 剔除节点数
         /// </summary>
-        [JsonProperty("ExcludedCount")]
+        [Newtonsoft.Json.JsonProperty("ExcludedCount")]
         public ulong? ExcludedCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

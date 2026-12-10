@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBruteAttacksRequest : AbstractModel
+    public class DeleteBruteAttacksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 暴力破解事件Id数组。
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
 

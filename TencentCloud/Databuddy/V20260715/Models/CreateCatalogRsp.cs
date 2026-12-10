@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCatalogRsp : AbstractModel
+    public class CreateCatalogRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新创建的数据目录的id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogId")]
+        [Newtonsoft.Json.JsonProperty("CatalogId")]
         public string CatalogId{ get; set; }
 
         /// <summary>
         /// 采集任务是否正常配置：仅确认任务已持久化时为 true；未开启、创建失败或无法确认时为 false。不包含首次执行结果，目录创建结果不受该字段影响。
         /// </summary>
-        [JsonProperty("MetaCollectTaskConfigured")]
+        [Newtonsoft.Json.JsonProperty("MetaCollectTaskConfigured")]
         public bool? MetaCollectTaskConfigured{ get; set; }
 
 

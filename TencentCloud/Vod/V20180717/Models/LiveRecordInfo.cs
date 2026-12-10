@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveRecordInfo : AbstractModel
+    public class LiveRecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>直播录制域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>直播录制Path</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>直播录制流 ID。</p>
         /// </summary>
-        [JsonProperty("StreamId")]
+        [Newtonsoft.Json.JsonProperty("StreamId")]
         public string StreamId{ get; set; }
 
         /// <summary>
         /// <p>录制起始时间，使用  <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
         /// </summary>
-        [JsonProperty("RecordStartTime")]
+        [Newtonsoft.Json.JsonProperty("RecordStartTime")]
         public string RecordStartTime{ get; set; }
 
         /// <summary>
         /// <p>录制结束时间，使用  <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
         /// </summary>
-        [JsonProperty("RecordEndTime")]
+        [Newtonsoft.Json.JsonProperty("RecordEndTime")]
         public string RecordEndTime{ get; set; }
 
 

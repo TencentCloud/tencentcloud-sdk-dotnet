@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextInfo : AbstractModel
+    public class TextInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// OCR提取的内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// OCR起始时间戳，从0开始
         /// </summary>
-        [JsonProperty("StartTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimeStamp")]
         public float? StartTimeStamp{ get; set; }
 
         /// <summary>
         /// OCR结束时间戳，从0开始
         /// </summary>
-        [JsonProperty("EndTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimeStamp")]
         public float? EndTimeStamp{ get; set; }
 
         /// <summary>
         /// OCR标签信息
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
 

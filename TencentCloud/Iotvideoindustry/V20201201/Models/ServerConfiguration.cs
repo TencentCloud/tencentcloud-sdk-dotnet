@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerConfiguration : AbstractModel
+    public class ServerConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SIP服务器地址
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// SIP服务器端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// SIP服务器编码
         /// </summary>
-        [JsonProperty("Serial")]
+        [Newtonsoft.Json.JsonProperty("Serial")]
         public string Serial{ get; set; }
 
         /// <summary>
         /// SIP服务器域
         /// </summary>
-        [JsonProperty("Realm")]
+        [Newtonsoft.Json.JsonProperty("Realm")]
         public string Realm{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTagRetentionExecutionTaskRequest : AbstractModel
+    public class DescribeTagRetentionExecutionTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主实例iD
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// 规则Id
         /// </summary>
-        [JsonProperty("RetentionId")]
+        [Newtonsoft.Json.JsonProperty("RetentionId")]
         public long? RetentionId{ get; set; }
 
         /// <summary>
         /// 规则执行Id
         /// </summary>
-        [JsonProperty("ExecutionId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionId")]
         public long? ExecutionId{ get; set; }
 
         /// <summary>
         /// 页数，第几页，用于分页
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 每页个数，用于分页，最大值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthToken : AbstractModel
+    public class AuthToken : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 认证Token
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// 服务器时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurrentTime")]
+        [Newtonsoft.Json.JsonProperty("CurrentTime")]
         public long? CurrentTime{ get; set; }
 
         /// <summary>
         /// 毫秒时间戳，根据轮转周期准确计算得到
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NextRotationTime")]
+        [Newtonsoft.Json.JsonProperty("NextRotationTime")]
         public long? NextRotationTime{ get; set; }
 
         /// <summary>
         /// 毫秒，如果轮转失败则为 -1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastRotationTimeCost")]
+        [Newtonsoft.Json.JsonProperty("LastRotationTimeCost")]
         public long? LastRotationTimeCost{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Cam.V20190116.Models
         /// 失败：failed
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RotationStatus")]
+        [Newtonsoft.Json.JsonProperty("RotationStatus")]
         public string RotationStatus{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Cam.V20190116.Models
         /// 失败：失败信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RotationMessage")]
+        [Newtonsoft.Json.JsonProperty("RotationMessage")]
         public string RotationMessage{ get; set; }
 
 

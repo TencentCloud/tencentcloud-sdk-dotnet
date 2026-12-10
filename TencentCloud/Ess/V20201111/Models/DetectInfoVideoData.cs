@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectInfoVideoData : AbstractModel
+    public class DetectInfoVideoData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 注:`需进行base64解码获取活体视频文件`
         /// </summary>
-        [JsonProperty("LiveNessVideo")]
+        [Newtonsoft.Json.JsonProperty("LiveNessVideo")]
         public string LiveNessVideo{ get; set; }
 
 

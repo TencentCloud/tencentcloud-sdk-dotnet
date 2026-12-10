@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceHardwareInfo : AbstractModel
+    public class DeviceHardwareInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备实例 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 是否自定义机型
         /// </summary>
-        [JsonProperty("IsElastic")]
+        [Newtonsoft.Json.JsonProperty("IsElastic")]
         public ulong? IsElastic{ get; set; }
 
         /// <summary>
         /// 机型计费模式，1 为预付费，2 为后付费
         /// </summary>
-        [JsonProperty("CpmPayMode")]
+        [Newtonsoft.Json.JsonProperty("CpmPayMode")]
         public ulong? CpmPayMode{ get; set; }
 
         /// <summary>
         /// 自定义机型，CPU 型号 ID（非自定义机型返回0）
         /// </summary>
-        [JsonProperty("CpuId")]
+        [Newtonsoft.Json.JsonProperty("CpuId")]
         public ulong? CpuId{ get; set; }
 
         /// <summary>
         /// 自定义机型，内存大小, 单位 GB（非自定义机型返回0）
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public ulong? Mem{ get; set; }
 
         /// <summary>
         /// 是否有 RAID 卡，0：没有 RAID 卡； 1：有 RAID 卡
         /// </summary>
-        [JsonProperty("ContainRaidCard")]
+        [Newtonsoft.Json.JsonProperty("ContainRaidCard")]
         public ulong? ContainRaidCard{ get; set; }
 
         /// <summary>
         /// 自定义机型系统盘类型ID（若没有则返回0）
         /// </summary>
-        [JsonProperty("SystemDiskTypeId")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskTypeId")]
         public ulong? SystemDiskTypeId{ get; set; }
 
         /// <summary>
         /// 自定义机型系统盘数量（若没有则返回0）
         /// </summary>
-        [JsonProperty("SystemDiskCount")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskCount")]
         public ulong? SystemDiskCount{ get; set; }
 
         /// <summary>
         /// 自定义机型数据盘类型 ID（若没有则返回0）
         /// </summary>
-        [JsonProperty("DataDiskTypeId")]
+        [Newtonsoft.Json.JsonProperty("DataDiskTypeId")]
         public ulong? DataDiskTypeId{ get; set; }
 
         /// <summary>
         /// 自定义机型数据盘数量（若没有则返回0）
         /// </summary>
-        [JsonProperty("DataDiskCount")]
+        [Newtonsoft.Json.JsonProperty("DataDiskCount")]
         public ulong? DataDiskCount{ get; set; }
 
         /// <summary>
         /// CPU 型号描述
         /// </summary>
-        [JsonProperty("CpuDescription")]
+        [Newtonsoft.Json.JsonProperty("CpuDescription")]
         public string CpuDescription{ get; set; }
 
         /// <summary>
         /// 内存描述
         /// </summary>
-        [JsonProperty("MemDescription")]
+        [Newtonsoft.Json.JsonProperty("MemDescription")]
         public string MemDescription{ get; set; }
 
         /// <summary>
         /// 磁盘描述
         /// </summary>
-        [JsonProperty("DiskDescription")]
+        [Newtonsoft.Json.JsonProperty("DiskDescription")]
         public string DiskDescription{ get; set; }
 
         /// <summary>
         /// 网卡描述
         /// </summary>
-        [JsonProperty("NicDescription")]
+        [Newtonsoft.Json.JsonProperty("NicDescription")]
         public string NicDescription{ get; set; }
 
         /// <summary>
         /// 是否支持 RAID 的描述
         /// </summary>
-        [JsonProperty("RaidDescription")]
+        [Newtonsoft.Json.JsonProperty("RaidDescription")]
         public string RaidDescription{ get; set; }
 
         /// <summary>
         /// cpu的核心数。仅是物理服务器未开启超线程的核心数， 超线程的核心数为Cpu*2
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// 机型外部代号
         /// </summary>
-        [JsonProperty("DeviceClassCode")]
+        [Newtonsoft.Json.JsonProperty("DeviceClassCode")]
         public string DeviceClassCode{ get; set; }
 
 

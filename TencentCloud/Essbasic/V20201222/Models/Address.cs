@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Address : AbstractModel
+    public class Address : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 省份
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// 城市
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 区县
         /// </summary>
-        [JsonProperty("County")]
+        [Newtonsoft.Json.JsonProperty("County")]
         public string County{ get; set; }
 
         /// <summary>
         /// 详细地址
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public string Details{ get; set; }
 
         /// <summary>
         /// 国家，默认中国
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
 

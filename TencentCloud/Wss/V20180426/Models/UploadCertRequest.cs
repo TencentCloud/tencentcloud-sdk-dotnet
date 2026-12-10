@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wss.V20180426.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadCertRequest : AbstractModel
+    public class UploadCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书内容。
         /// </summary>
-        [JsonProperty("Cert")]
+        [Newtonsoft.Json.JsonProperty("Cert")]
         public string Cert{ get; set; }
 
         /// <summary>
         /// 证书类型（目前支持：CA 为客户端证书，SVR 为服务器证书）。
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public string CertType{ get; set; }
 
         /// <summary>
         /// 项目ID，详见用户指南的 [项目与标签](https://cloud.tencent.com/document/product/598/32738)。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 模块名称，应填 ssl。
         /// </summary>
-        [JsonProperty("ModuleType")]
+        [Newtonsoft.Json.JsonProperty("ModuleType")]
         public string ModuleType{ get; set; }
 
         /// <summary>
         /// 证书私钥，certType=SVR 时必填。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 证书备注。
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
 

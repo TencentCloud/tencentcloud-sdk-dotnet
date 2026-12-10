@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDBSBackupRequest : AbstractModel
+    public class CreateDBSBackupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份方式：physical、snapshot 这个值和DescribeDBSBackupPolicy接口返回的backupMethod保持一致</p><p>枚举值：</p><ul><li>physical： 物理备份</li><li>snapshot： 快照备份</li></ul>
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// <p>备份类型：暂时只支持full</p>
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>备份备注</p>
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
 

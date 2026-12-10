@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetFolderRsp : AbstractModel
+    public class GetFolderRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件夹信息</p>
         /// </summary>
-        [JsonProperty("Folder")]
+        [Newtonsoft.Json.JsonProperty("Folder")]
         public FileNode Folder{ get; set; }
 
 

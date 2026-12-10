@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KTVRobotInfo : AbstractModel
+    public class KTVRobotInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器人Id。
         /// </summary>
-        [JsonProperty("RobotId")]
+        [Newtonsoft.Json.JsonProperty("RobotId")]
         public string RobotId{ get; set; }
 
         /// <summary>
@@ -36,44 +34,44 @@ namespace TencentCloud.Ame.V20190916.Models
         /// <li>Pause：暂停</li>
         /// <li>Destroy：销毁</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 播放列表。
         /// </summary>
-        [JsonProperty("Playlists")]
+        [Newtonsoft.Json.JsonProperty("Playlists")]
         public string[] Playlists{ get; set; }
 
         /// <summary>
         /// 当前歌单索引位置。
         /// </summary>
-        [JsonProperty("CurIndex")]
+        [Newtonsoft.Json.JsonProperty("CurIndex")]
         public long? CurIndex{ get; set; }
 
         /// <summary>
         /// 播放进度，单位：毫秒。
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public ulong? Position{ get; set; }
 
         /// <summary>
         /// 音频参数。
         /// </summary>
-        [JsonProperty("SetAudioParamInput")]
+        [Newtonsoft.Json.JsonProperty("SetAudioParamInput")]
         public SetAudioParamCommandInput SetAudioParamInput{ get; set; }
 
         /// <summary>
         /// 进房信息。
         /// </summary>
-        [JsonProperty("JoinRoomInput")]
+        [Newtonsoft.Json.JsonProperty("JoinRoomInput")]
         public JoinRoomInput JoinRoomInput{ get; set; }
 
         /// <summary>
         /// RTC厂商类型，取值有：
         /// <li>TRTC</li>
         /// </summary>
-        [JsonProperty("RTCSystem")]
+        [Newtonsoft.Json.JsonProperty("RTCSystem")]
         public string RTCSystem{ get; set; }
 
         /// <summary>
@@ -83,19 +81,19 @@ namespace TencentCloud.Ame.V20190916.Models
         /// <li>RepeatSingle：单曲循环</li>
         /// <li>Shuffle：随机播放</li>
         /// </summary>
-        [JsonProperty("SetPlayModeInput")]
+        [Newtonsoft.Json.JsonProperty("SetPlayModeInput")]
         public SetPlayModeCommandInput SetPlayModeInput{ get; set; }
 
         /// <summary>
         /// <del>音量，范围 0~100，默认为 50。</del>（已废弃，请采用 SetRealVolumeInput ）
         /// </summary>
-        [JsonProperty("SetVolumeInput")]
+        [Newtonsoft.Json.JsonProperty("SetVolumeInput")]
         public SetVolumeCommandInput SetVolumeInput{ get; set; }
 
         /// <summary>
         /// 真实音量，范围 0~100，默认为 50。
         /// </summary>
-        [JsonProperty("SetRealVolumeInput")]
+        [Newtonsoft.Json.JsonProperty("SetRealVolumeInput")]
         public SetRealVolumeCommandInput SetRealVolumeInput{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vdb.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleUpInstanceRequest : AbstractModel
+    public class ScaleUpInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定需升级配置的实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vdb.V20230616.Models
         /// - 节点规格可选项（CPU & 内存）必须 >= 当前配置。
         /// - 可选择的规格信息，请参见[选择节点规格与数量](https://cloud.tencent.com/document/product/1709/113399)。
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public float? Cpu{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Vdb.V20230616.Models
         /// - 节点规格可选项（CPU & 内存）必须 >= 当前配置。
         /// - 不同实例类型对 CPU 与内存资源的配置比例有不同的要求。例如，计算型实例，CPU 与内存的分配比例要求为 1:2。CPU 被指定为 4 核，那么内存则应被指定为 8GB。节点规格的详细信息，请参见[选择节点规格与数量](https://cloud.tencent.com/document/product/1709/113399)。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public float? Memory{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Vdb.V20230616.Models
         /// - 取值范围为：[10,1000]。
         /// - 取值必须为10的倍数。
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public ulong? StorageSize{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Vdb.V20230616.Models
         /// - false：默认值，指在下一个维护时间段内执行升配节点规格的任务。实例列表中“状态”列将显示“待执行配置变更”，等到维护时间窗内启动任务。维护时间的更多信息，请参见维护时间窗。
         /// - true：立即执行升级配置的任务，请确保此时没有重大业务操作。
         /// </summary>
-        [JsonProperty("RunNow")]
+        [Newtonsoft.Json.JsonProperty("RunNow")]
         public bool? RunNow{ get; set; }
 
 

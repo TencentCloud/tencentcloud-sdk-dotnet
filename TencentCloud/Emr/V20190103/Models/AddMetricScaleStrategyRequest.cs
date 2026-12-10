@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddMetricScaleStrategyRequest : AbstractModel
+    public class AddMetricScaleStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 1表示按负载规则扩缩容，2表示按时间规则扩缩容。必须填写，并且和下面的规则策略匹配
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public long? StrategyType{ get; set; }
 
         /// <summary>
         /// 按负载扩容的规则。
         /// </summary>
-        [JsonProperty("LoadAutoScaleStrategy")]
+        [Newtonsoft.Json.JsonProperty("LoadAutoScaleStrategy")]
         public LoadAutoScaleStrategy LoadAutoScaleStrategy{ get; set; }
 
         /// <summary>
         /// 按时间扩缩容的规则。
         /// </summary>
-        [JsonProperty("TimeAutoScaleStrategy")]
+        [Newtonsoft.Json.JsonProperty("TimeAutoScaleStrategy")]
         public TimeAutoScaleStrategy TimeAutoScaleStrategy{ get; set; }
 
 

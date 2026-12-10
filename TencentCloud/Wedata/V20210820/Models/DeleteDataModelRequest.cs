@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDataModelRequest : AbstractModel
+    public class DeleteDataModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云应用的实例id
         /// </summary>
-        [JsonProperty("CloudappId")]
+        [Newtonsoft.Json.JsonProperty("CloudappId")]
         public string CloudappId{ get; set; }
 
         /// <summary>
         /// 数据建模的实例id
         /// </summary>
-        [JsonProperty("DataModelId")]
+        [Newtonsoft.Json.JsonProperty("DataModelId")]
         public string DataModelId{ get; set; }
 
         /// <summary>
         /// 用户的子账号id
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

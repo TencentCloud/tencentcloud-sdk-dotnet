@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShareUnitResource : AbstractModel
+    public class ShareUnitResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享资源ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 共享资源类型。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 产品资源ID。
         /// </summary>
-        [JsonProperty("ProductResourceId")]
+        [Newtonsoft.Json.JsonProperty("ProductResourceId")]
         public string ProductResourceId{ get; set; }
 
         /// <summary>
         /// 共享单元成员数。
         /// </summary>
-        [JsonProperty("SharedMemberNum")]
+        [Newtonsoft.Json.JsonProperty("SharedMemberNum")]
         public ulong? SharedMemberNum{ get; set; }
 
         /// <summary>
         /// 使用中共享单元成员数。
         /// </summary>
-        [JsonProperty("SharedMemberUseNum")]
+        [Newtonsoft.Json.JsonProperty("SharedMemberUseNum")]
         public ulong? SharedMemberUseNum{ get; set; }
 
         /// <summary>
         /// 共享管理员OwnerUin。
         /// </summary>
-        [JsonProperty("ShareManagerUin")]
+        [Newtonsoft.Json.JsonProperty("ShareManagerUin")]
         public long? ShareManagerUin{ get; set; }
 
 

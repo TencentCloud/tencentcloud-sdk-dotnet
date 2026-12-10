@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileTamperRuleDetail : AbstractModel
+    public class FileTamperRuleDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 状态 0: 启用 1: 已关闭
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 规则
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public FileTamperRule[] Rule{ get; set; }
 
         /// <summary>
         /// 生效主机uuid,空表示全部主机，通过参数可控制返回的条数
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
         /// 规则id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 是否全局规则(默认否) 0：否 ，1：是
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// 风险等级 0：无， 1: 高危， 2:中危， 3: 低危
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 生效主机的总数
         /// </summary>
-        [JsonProperty("UuidTotalCount")]
+        [Newtonsoft.Json.JsonProperty("UuidTotalCount")]
         public ulong? UuidTotalCount{ get; set; }
 
         /// <summary>
@@ -89,7 +87,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>cur 仅对当前加白</li>
         /// <li>all 所有符合条件加白</li>
         /// </summary>
-        [JsonProperty("AddWhiteType")]
+        [Newtonsoft.Json.JsonProperty("AddWhiteType")]
         public string AddWhiteType{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConcurrencyUsageRequest : AbstractModel
+    public class DescribeConcurrencyUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型标识
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 开始时间戳, 单位为秒(废弃)
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间戳, 单位为秒(废弃)
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 应用id列表
         /// </summary>
-        [JsonProperty("AppBizIds")]
+        [Newtonsoft.Json.JsonProperty("AppBizIds")]
         public string[] AppBizIds{ get; set; }
 
         /// <summary>
         /// 空间id
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// 开始时间戳, 单位为秒
         /// </summary>
-        [JsonProperty("StatStartTime")]
+        [Newtonsoft.Json.JsonProperty("StatStartTime")]
         public long? StatStartTime{ get; set; }
 
         /// <summary>
         /// 结束时间戳, 单位为秒
         /// </summary>
-        [JsonProperty("StatEndTime")]
+        [Newtonsoft.Json.JsonProperty("StatEndTime")]
         public long? StatEndTime{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMultimodalDocParseJobRequest : AbstractModel
+    public class DescribeMultimodalDocParseJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>解析任务ID。由创建任务接口返回。</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

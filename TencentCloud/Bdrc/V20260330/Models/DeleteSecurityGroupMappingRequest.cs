@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSecurityGroupMappingRequest : AbstractModel
+    public class DeleteSecurityGroupMappingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除安全组映射所属的站点对ID
         /// </summary>
-        [JsonProperty("SitePairId")]
+        [Newtonsoft.Json.JsonProperty("SitePairId")]
         public string SitePairId{ get; set; }
 
         /// <summary>
         /// 要删除的安全组映射ID列表
         /// </summary>
-        [JsonProperty("SecurityGroupMappingIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupMappingIds")]
         public string[] SecurityGroupMappingIds{ get; set; }
 
 

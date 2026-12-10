@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreCollection : AbstractModel
+    public class RestoreCollection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待回档的原collection
         /// </summary>
-        [JsonProperty("OldCollection")]
+        [Newtonsoft.Json.JsonProperty("OldCollection")]
         public string OldCollection{ get; set; }
 
         /// <summary>
         /// 回档后的collection
         /// </summary>
-        [JsonProperty("NewCollection")]
+        [Newtonsoft.Json.JsonProperty("NewCollection")]
         public string NewCollection{ get; set; }
 
 

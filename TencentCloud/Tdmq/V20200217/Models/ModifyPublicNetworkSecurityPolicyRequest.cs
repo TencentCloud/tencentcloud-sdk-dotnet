@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPublicNetworkSecurityPolicyRequest : AbstractModel
+    public class ModifyPublicNetworkSecurityPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 策略列表
         /// </summary>
-        [JsonProperty("PolicyList")]
+        [Newtonsoft.Json.JsonProperty("PolicyList")]
         public SecurityPolicy[] PolicyList{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuestionAnswerAgentRequest : AbstractModel
+    public class QuestionAnswerAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>图片的 Base64 值，不包含 data: 前缀，解码后不超过 20MB。支持 PNG、JPG、JPEG、BMP、GIF、WEBP、HEIC、HEIF、TIFF 格式。ImageBase64 与 ImageUrl 至少需传入其一，都传入时以 ImageBase64 为准。</p>
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// <p>图片的 URL 地址，最大长度 2048 字符，图片下载时间不超过 3 秒。支持格式同 ImageBase64。建议图片存储于腾讯云，可保障更高的下载速度和稳定性。</p>
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// <p>是否开启切边增强（含弯曲矫正与方向矫正）。默认为 true。关闭时不返回 ImagePreprocess 事件；开启后增强失败会自动使用原图继续处理，不影响结果返回。</p>
         /// </summary>
-        [JsonProperty("EnableCropEnhance")]
+        [Newtonsoft.Json.JsonProperty("EnableCropEnhance")]
         public bool? EnableCropEnhance{ get; set; }
 
         /// <summary>
         /// <p>是否补齐题干与作答应答原文。默认为 false。开启后会在 Complete 事件中补齐 Question 与 Answer 的文本内容，并额外返回 Struct 阶段的 Progress 事件，处理耗时相应增加。</p>
         /// </summary>
-        [JsonProperty("EnableQuestionText")]
+        [Newtonsoft.Json.JsonProperty("EnableQuestionText")]
         public bool? EnableQuestionText{ get; set; }
 
         /// <summary>
         /// <p>题目信息输出配置。当前版本暂不生效，可省略。</p>
         /// </summary>
-        [JsonProperty("QuestionConfigMap")]
+        [Newtonsoft.Json.JsonProperty("QuestionConfigMap")]
         public QuestionConfig QuestionConfigMap{ get; set; }
 
 

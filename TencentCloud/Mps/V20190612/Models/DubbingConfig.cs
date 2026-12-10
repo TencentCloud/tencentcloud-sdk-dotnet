@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DubbingConfig : AbstractModel
+    public class DubbingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配音类型，可选值：FullAutoEmotionClone：全自动高情感克隆配音；RoleBasedSmartDubbing：按角色智能配音；SingleVoice：指定单一音色；</p>
         /// </summary>
-        [JsonProperty("DubbingMode")]
+        [Newtonsoft.Json.JsonProperty("DubbingMode")]
         public string DubbingMode{ get; set; }
 
         /// <summary>
         /// <p>背景音音量，范围0-100</p><p>默认值：80</p>
         /// </summary>
-        [JsonProperty("BackgroundVolume")]
+        [Newtonsoft.Json.JsonProperty("BackgroundVolume")]
         public long? BackgroundVolume{ get; set; }
 
         /// <summary>
         /// <p>二次微调开关，可选值：<br>ON: 开启二次微调；<br>OFF: 不开启二次微调；</p><p>默认值：OFF</p><p>仅 RoleBasedSmartDubbing 时允许设为 ON</p>
         /// </summary>
-        [JsonProperty("SecondaryTuning")]
+        [Newtonsoft.Json.JsonProperty("SecondaryTuning")]
         public string SecondaryTuning{ get; set; }
 
         /// <summary>
         /// <p>指定音色</p><p>仅 SingleVoice 时有效且 Create 必填</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>配音版本，可选值：v1，v2</p><p>默认值：v2</p><p>只在（FullAutoEmotionClone：全自动高情感克隆配音）模式下生效</p>
         /// </summary>
-        [JsonProperty("DubbingVersion")]
+        [Newtonsoft.Json.JsonProperty("DubbingVersion")]
         public string DubbingVersion{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageUrl : AbstractModel
+    public class ImageUrl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片的 Url（以 http:// 或 https:// 开头）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

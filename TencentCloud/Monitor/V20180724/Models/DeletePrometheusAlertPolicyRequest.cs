@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePrometheusAlertPolicyRequest : AbstractModel
+    public class DeletePrometheusAlertPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID(可通过 DescribePrometheusInstances 接口获取)
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 告警策略ID列表(可通过 DescribePrometheusAlertPolicy 接口获取)
         /// </summary>
-        [JsonProperty("AlertIds")]
+        [Newtonsoft.Json.JsonProperty("AlertIds")]
         public string[] AlertIds{ get; set; }
 
         /// <summary>
         /// 告警策略名称(可通过 DescribePrometheusAlertPolicy 接口获取)，名称完全相同的告警策略才会删除
         /// </summary>
-        [JsonProperty("Names")]
+        [Newtonsoft.Json.JsonProperty("Names")]
         public string[] Names{ get; set; }
 
 

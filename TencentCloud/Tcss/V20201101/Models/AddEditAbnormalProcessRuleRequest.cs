@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddEditAbnormalProcessRuleRequest : AbstractModel
+    public class AddEditAbnormalProcessRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 增加策略信息，策略id为空，编辑策略是id不能为空
         /// </summary>
-        [JsonProperty("RuleInfo")]
+        [Newtonsoft.Json.JsonProperty("RuleInfo")]
         public AbnormalProcessRuleInfo RuleInfo{ get; set; }
 
         /// <summary>
         /// 仅在加白的时候带上
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
 

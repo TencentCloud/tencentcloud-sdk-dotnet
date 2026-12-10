@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCreateMySQLResult : AbstractModel
+    public class DescribeCreateMySQLResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态 notexist | init | doing | success | fail
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 失败原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
         /// 是否已被冻结（只在 Status=success时有效）
         /// </summary>
-        [JsonProperty("FreezeStatus")]
+        [Newtonsoft.Json.JsonProperty("FreezeStatus")]
         public bool? FreezeStatus{ get; set; }
 
 

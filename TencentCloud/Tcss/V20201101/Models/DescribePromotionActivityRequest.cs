@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePromotionActivityRequest : AbstractModel
+    public class DescribePromotionActivityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 活动ID
         /// </summary>
-        [JsonProperty("ActiveID")]
+        [Newtonsoft.Json.JsonProperty("ActiveID")]
         public ulong? ActiveID{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRabbitMQServerlessUserRequest : AbstractModel
+    public class CreateRabbitMQServerlessUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 用户名，登录时使用
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 密码，登录时使用
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// serverless 实例该字段无效
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// 该用户的最大连接数，不填写则不限制
         /// </summary>
-        [JsonProperty("MaxConnections")]
+        [Newtonsoft.Json.JsonProperty("MaxConnections")]
         public long? MaxConnections{ get; set; }
 
         /// <summary>
         /// 该用户的最大channel数，不填写则不限制
         /// </summary>
-        [JsonProperty("MaxChannels")]
+        [Newtonsoft.Json.JsonProperty("MaxChannels")]
         public long? MaxChannels{ get; set; }
 
 

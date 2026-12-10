@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BuiltInEvaluationDatasetItem : AbstractModel
+    public class BuiltInEvaluationDatasetItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内置数据集原始题目文本
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 标准答案
         /// </summary>
-        [JsonProperty("GT")]
+        [Newtonsoft.Json.JsonProperty("GT")]
         public string GT{ get; set; }
 
 

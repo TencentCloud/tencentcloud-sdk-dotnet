@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunWorkflowRequest : AbstractModel
+    public class RunWorkflowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务批次名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 投递环境ID。
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 工作流Git仓库信息。
         /// </summary>
-        [JsonProperty("GitSource")]
+        [Newtonsoft.Json.JsonProperty("GitSource")]
         public GitInfo GitSource{ get; set; }
 
         /// <summary>
@@ -48,64 +46,64 @@ namespace TencentCloud.Omics.V20221128.Models
         /// 支持类型：
         /// - NEXTFLOW
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Nextflow选项。
         /// </summary>
-        [JsonProperty("NFOption")]
+        [Newtonsoft.Json.JsonProperty("NFOption")]
         public NFOption NFOption{ get; set; }
 
         /// <summary>
         /// 项目ID。
         /// （不填使用指定地域下的默认项目）
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 任务批次描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 任务输入JSON。需要进行base64编码。
         /// （InputBase64和InputCosUri必选其一）
         /// </summary>
-        [JsonProperty("InputBase64")]
+        [Newtonsoft.Json.JsonProperty("InputBase64")]
         public string InputBase64{ get; set; }
 
         /// <summary>
         /// 任务输入COS地址。
         /// （InputBase64和InputCosUri必选其一）
         /// </summary>
-        [JsonProperty("InputCosUri")]
+        [Newtonsoft.Json.JsonProperty("InputCosUri")]
         public string InputCosUri{ get; set; }
 
         /// <summary>
         /// 任务缓存清理时间（小时）。不填或0表示不清理。
         /// </summary>
-        [JsonProperty("CacheClearDelay")]
+        [Newtonsoft.Json.JsonProperty("CacheClearDelay")]
         public ulong? CacheClearDelay{ get; set; }
 
         /// <summary>
         /// 工作目录，可填写指定缓存卷内的绝对路径，不填使用默认缓存卷内的默认路径，暂时仅支持Nextflow。
         /// </summary>
-        [JsonProperty("WorkDir")]
+        [Newtonsoft.Json.JsonProperty("WorkDir")]
         public string WorkDir{ get; set; }
 
         /// <summary>
         /// 缓存卷ID，不填使用默认缓存卷，暂时仅支持Nextflow。
         /// </summary>
-        [JsonProperty("VolumeIds")]
+        [Newtonsoft.Json.JsonProperty("VolumeIds")]
         public string[] VolumeIds{ get; set; }
 
         /// <summary>
         /// 工作流入口文件，不填使用默认入口文件。
         /// </summary>
-        [JsonProperty("Entrypoint")]
+        [Newtonsoft.Json.JsonProperty("Entrypoint")]
         public string Entrypoint{ get; set; }
 
 

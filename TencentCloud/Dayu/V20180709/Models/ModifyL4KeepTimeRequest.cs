@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyL4KeepTimeRequest : AbstractModel
+    public class ModifyL4KeepTimeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大禹子产品代号（bgpip表示高防IP；net表示高防IP专业版）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 会话保持开关，取值[0(会话保持关闭)，1(会话保持开启)]
         /// </summary>
-        [JsonProperty("KeepEnable")]
+        [Newtonsoft.Json.JsonProperty("KeepEnable")]
         public ulong? KeepEnable{ get; set; }
 
         /// <summary>
         /// 会话保持时间，单位秒
         /// </summary>
-        [JsonProperty("KeepTime")]
+        [Newtonsoft.Json.JsonProperty("KeepTime")]
         public ulong? KeepTime{ get; set; }
 
 

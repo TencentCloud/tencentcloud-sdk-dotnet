@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayStrategyCronScalerConfigParam : AbstractModel
+    public class CloudNativeAPIGatewayStrategyCronScalerConfigParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定时伸缩周期
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public string Period{ get; set; }
 
         /// <summary>
         /// 定时伸缩开始时间
         /// </summary>
-        [JsonProperty("StartAt")]
+        [Newtonsoft.Json.JsonProperty("StartAt")]
         public string StartAt{ get; set; }
 
         /// <summary>
         /// 定时伸缩目标节点数，不超过指标伸缩中定义的最大节点数
         /// </summary>
-        [JsonProperty("TargetReplicas")]
+        [Newtonsoft.Json.JsonProperty("TargetReplicas")]
         public long? TargetReplicas{ get; set; }
 
         /// <summary>
         /// 定时伸缩cron表达式，无需输入
         /// </summary>
-        [JsonProperty("Crontab")]
+        [Newtonsoft.Json.JsonProperty("Crontab")]
         public string Crontab{ get; set; }
 
 

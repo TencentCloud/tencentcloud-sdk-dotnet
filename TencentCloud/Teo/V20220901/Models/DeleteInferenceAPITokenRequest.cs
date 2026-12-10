@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteInferenceAPITokenRequest : AbstractModel
+    public class DeleteInferenceAPITokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 推理 API Token 的 ID。
         /// </summary>
-        [JsonProperty("TokenId")]
+        [Newtonsoft.Json.JsonProperty("TokenId")]
         public string TokenId{ get; set; }
 
 

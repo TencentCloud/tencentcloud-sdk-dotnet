@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataStreamInfo : AbstractModel
+    public class DataStreamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自治索引名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataStreamName")]
+        [Newtonsoft.Json.JsonProperty("DataStreamName")]
         public string DataStreamName{ get; set; }
 
         /// <summary>
         /// 分片状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsShardComplete")]
+        [Newtonsoft.Json.JsonProperty("IsShardComplete")]
         public long? IsShardComplete{ get; set; }
 
 

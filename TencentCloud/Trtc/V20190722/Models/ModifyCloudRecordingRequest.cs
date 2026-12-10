@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudRecordingRequest : AbstractModel
+    public class ModifyCloudRecordingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TRTC的SDKAppId，和录制的房间所对应的SDKAppId相同。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 录制任务的唯一Id，在启动录制成功后会返回。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 需要更新的混流的布局参数。
         /// </summary>
-        [JsonProperty("MixLayoutParams")]
+        [Newtonsoft.Json.JsonProperty("MixLayoutParams")]
         public MixLayoutParams MixLayoutParams{ get; set; }
 
         /// <summary>
         /// 指定订阅流白名单或者黑名单。
         /// </summary>
-        [JsonProperty("SubscribeStreamUserIds")]
+        [Newtonsoft.Json.JsonProperty("SubscribeStreamUserIds")]
         public SubscribeStreamUserIds SubscribeStreamUserIds{ get; set; }
 
 

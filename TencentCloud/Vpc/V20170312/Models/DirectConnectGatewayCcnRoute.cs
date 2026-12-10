@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DirectConnectGatewayCcnRoute : AbstractModel
+    public class DirectConnectGatewayCcnRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由ID。
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public string RouteId{ get; set; }
 
         /// <summary>
         /// IDC网段。
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
         /// `BGP`的`AS-Path`属性。
         /// </summary>
-        [JsonProperty("ASPath")]
+        [Newtonsoft.Json.JsonProperty("ASPath")]
         public string[] ASPath{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 最后更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

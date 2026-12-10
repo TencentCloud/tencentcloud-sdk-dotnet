@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShareResource : AbstractModel
+    public class ShareResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享资源ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         [System.Obsolete]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 产品资源ID。
         /// </summary>
-        [JsonProperty("ProductResourceId")]
+        [Newtonsoft.Json.JsonProperty("ProductResourceId")]
         public string ProductResourceId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReadOnlyGroupListResponse : AbstractModel
+    public class DescribeReadOnlyGroupListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 只读组列表
         /// </summary>
-        [JsonProperty("ReadOnlyGroupSet")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupSet")]
         public ReadOnlyGroup[] ReadOnlyGroupSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

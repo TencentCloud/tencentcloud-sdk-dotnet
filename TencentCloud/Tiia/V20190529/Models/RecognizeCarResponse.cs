@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizeCarResponse : AbstractModel
+    public class RecognizeCarResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 汽车的四个矩形顶点坐标，如果图片中存在多辆车，则输出最大车辆的坐标。
         /// </summary>
-        [JsonProperty("CarCoords")]
+        [Newtonsoft.Json.JsonProperty("CarCoords")]
         public Coord[] CarCoords{ get; set; }
 
         /// <summary>
         /// 车辆属性识别的结果数组，如果识别到多辆车，则会输出每辆车的top1结果。
         /// </summary>
-        [JsonProperty("CarTags")]
+        [Newtonsoft.Json.JsonProperty("CarTags")]
         public CarTagItem[] CarTags{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

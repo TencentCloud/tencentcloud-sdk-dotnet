@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyValueInt : AbstractModel
+    public class KeyValueInt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>键</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public long? Key{ get; set; }
 
         /// <summary>
         /// <p>值</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
 

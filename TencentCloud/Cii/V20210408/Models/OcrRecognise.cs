@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OcrRecognise : AbstractModel
+    public class OcrRecognise : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 原文字段
         /// </summary>
-        [JsonProperty("OriginalField")]
+        [Newtonsoft.Json.JsonProperty("OriginalField")]
         public string OriginalField{ get; set; }
 
         /// <summary>
         /// 识别结果
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 置信度
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// 位置信息
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public Location Location{ get; set; }
 
         /// <summary>
         /// 字段名
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
 

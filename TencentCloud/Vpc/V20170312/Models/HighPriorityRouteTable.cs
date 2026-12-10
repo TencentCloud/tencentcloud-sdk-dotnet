@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HighPriorityRouteTable : AbstractModel
+    public class HighPriorityRouteTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高优路由表唯一 ID。
         /// </summary>
-        [JsonProperty("HighPriorityRouteTableId")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityRouteTableId")]
         public string HighPriorityRouteTableId{ get; set; }
 
         /// <summary>
         /// VPC实例ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 高优路由表名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 高优路由表关联的子网列表。
         /// </summary>
-        [JsonProperty("SubnetSet")]
+        [Newtonsoft.Json.JsonProperty("SubnetSet")]
         public string[] SubnetSet{ get; set; }
 
         /// <summary>
         /// 高优路由表条目信息
         /// </summary>
-        [JsonProperty("HighPriorityRouteSet")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityRouteSet")]
         public HighPriorityRoute[] HighPriorityRouteSet{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
 

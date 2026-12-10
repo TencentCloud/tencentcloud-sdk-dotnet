@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListEntityPermissionScopesRsp : AbstractModel
+    public class ListEntityPermissionScopesRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可授权的权限类型列表
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public string[] Permissions{ get; set; }
 
 

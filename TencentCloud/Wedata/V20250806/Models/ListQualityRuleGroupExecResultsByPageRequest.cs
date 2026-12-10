@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListQualityRuleGroupExecResultsByPageRequest : AbstractModel
+    public class ListQualityRuleGroupExecResultsByPageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 分页序号，默认1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 分页大小，默认10
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
@@ -158,7 +156,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 描述：数据目录名称。
         /// 取值：字符串
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
@@ -170,7 +168,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 1 - 升序（ASC）
         /// 2 - 降序（DESC）
         /// </summary>
-        [JsonProperty("OrderFields")]
+        [Newtonsoft.Json.JsonProperty("OrderFields")]
         public OrderField[] OrderFields{ get; set; }
 
 

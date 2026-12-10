@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ams.V20200608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputInfo : AbstractModel
+    public class InputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 传入的类型可选：URL，COS
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Url地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 桶信息。当输入当时COS时，该字段不为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BucketInfo")]
+        [Newtonsoft.Json.JsonProperty("BucketInfo")]
         public BucketInfo BucketInfo{ get; set; }
 
 

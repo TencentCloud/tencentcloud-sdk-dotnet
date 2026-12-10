@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelServicesResponseVO : AbstractModel
+    public class DescribeModelServicesResponseVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 条目
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 列表
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public DescribeModelServiceResponseVO[] Items{ get; set; }
 
 

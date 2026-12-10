@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceScheduledScalingPolicy : AbstractModel
+    public class InferenceScheduledScalingPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定时伸缩动作列表。至少填写 1 个，最多支持 10 个。
         /// </summary>
-        [JsonProperty("ScheduledActions")]
+        [Newtonsoft.Json.JsonProperty("ScheduledActions")]
         public InferenceScheduledScalingAction[] ScheduledActions{ get; set; }
 
         /// <summary>
         /// 有效期范围，用于描述该定时伸缩策略长期有效或仅在指定日期范围内有效。
         /// </summary>
-        [JsonProperty("EffectiveRange")]
+        [Newtonsoft.Json.JsonProperty("EffectiveRange")]
         public InferenceScheduledScalingEffectiveRange EffectiveRange{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 
         /// 
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

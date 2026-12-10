@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdBreakInfo : AbstractModel
+    public class AdBreakInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SourceLocationId。
         /// </summary>
-        [JsonProperty("SourceLocationId")]
+        [Newtonsoft.Json.JsonProperty("SourceLocationId")]
         public string SourceLocationId{ get; set; }
 
         /// <summary>
         /// VodSourceName。
         /// </summary>
-        [JsonProperty("VodSourceName")]
+        [Newtonsoft.Json.JsonProperty("VodSourceName")]
         public string VodSourceName{ get; set; }
 
         /// <summary>
         /// Offset。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// MessageType，分SpliceInsert和TimeSignal。
         /// </summary>
-        [JsonProperty("MessageType")]
+        [Newtonsoft.Json.JsonProperty("MessageType")]
         public string MessageType{ get; set; }
 
         /// <summary>
         /// TimeSignalConf。
         /// </summary>
-        [JsonProperty("TimeSignalConf")]
+        [Newtonsoft.Json.JsonProperty("TimeSignalConf")]
         public TimeSignalInfo TimeSignalConf{ get; set; }
 
         /// <summary>
         /// SpliceInsertConf。
         /// </summary>
-        [JsonProperty("SpliceInsertConf")]
+        [Newtonsoft.Json.JsonProperty("SpliceInsertConf")]
         public SpliceInsertInfo SpliceInsertConf{ get; set; }
 
         /// <summary>
         /// Metadatas。
         /// </summary>
-        [JsonProperty("Metadatas")]
+        [Newtonsoft.Json.JsonProperty("Metadatas")]
         public Metadata[] Metadatas{ get; set; }
 
         /// <summary>
         /// SourceLocationName。
         /// </summary>
-        [JsonProperty("SourceLocationName")]
+        [Newtonsoft.Json.JsonProperty("SourceLocationName")]
         public string SourceLocationName{ get; set; }
 
 

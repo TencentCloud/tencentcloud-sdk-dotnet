@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateProductDynamicRegisterRequest : AbstractModel
+    public class UpdateProductDynamicRegisterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品Id
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 动态注册类型，0-关闭 1-预创建设备 2-自动创建设备
         /// </summary>
-        [JsonProperty("RegisterType")]
+        [Newtonsoft.Json.JsonProperty("RegisterType")]
         public ulong? RegisterType{ get; set; }
 
         /// <summary>
         /// 动态注册设备上限
         /// </summary>
-        [JsonProperty("RegisterLimit")]
+        [Newtonsoft.Json.JsonProperty("RegisterLimit")]
         public ulong? RegisterLimit{ get; set; }
 
 

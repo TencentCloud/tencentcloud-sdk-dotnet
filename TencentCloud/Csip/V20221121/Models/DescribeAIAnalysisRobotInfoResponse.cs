@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIAnalysisRobotInfoResponse : AbstractModel
+    public class DescribeAIAnalysisRobotInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>机器人配置url</p>
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// <p>访问token</p>
         /// </summary>
-        [JsonProperty("AccessToken")]
+        [Newtonsoft.Json.JsonProperty("AccessToken")]
         public string AccessToken{ get; set; }
 
         /// <summary>
         /// <p>aes key</p>
         /// </summary>
-        [JsonProperty("AesKey")]
+        [Newtonsoft.Json.JsonProperty("AesKey")]
         public string AesKey{ get; set; }
 
         /// <summary>
         /// <p>机器人ID</p>
         /// </summary>
-        [JsonProperty("BotID")]
+        [Newtonsoft.Json.JsonProperty("BotID")]
         public string BotID{ get; set; }
 
         /// <summary>
         /// <p>二维码图片获取地址</p>
         /// </summary>
-        [JsonProperty("QrcodeImageContext")]
+        [Newtonsoft.Json.JsonProperty("QrcodeImageContext")]
         public string QrcodeImageContext{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

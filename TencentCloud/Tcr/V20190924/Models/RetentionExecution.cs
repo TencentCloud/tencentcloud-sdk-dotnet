@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetentionExecution : AbstractModel
+    public class RetentionExecution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行Id
         /// </summary>
-        [JsonProperty("ExecutionId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionId")]
         public long? ExecutionId{ get; set; }
 
         /// <summary>
         /// 所属规则id
         /// </summary>
-        [JsonProperty("RetentionId")]
+        [Newtonsoft.Json.JsonProperty("RetentionId")]
         public long? RetentionId{ get; set; }
 
         /// <summary>
         /// 执行的开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 执行的结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 执行的状态，Failed, Succeed, Stopped, InProgress
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

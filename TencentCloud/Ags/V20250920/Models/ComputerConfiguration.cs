@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComputerConfiguration : AbstractModel
+    public class ComputerConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>waa沙箱工具配置</p>
         /// </summary>
-        [JsonProperty("WAAConfiguration")]
+        [Newtonsoft.Json.JsonProperty("WAAConfiguration")]
         public WAAConfiguration WAAConfiguration{ get; set; }
 
         /// <summary>
         /// <p>配置内置 OSWorld</p>
         /// </summary>
-        [JsonProperty("OSWorldConfiguration")]
+        [Newtonsoft.Json.JsonProperty("OSWorldConfiguration")]
         public OSWorldConfiguration OSWorldConfiguration{ get; set; }
 
 

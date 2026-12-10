@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class History : AbstractModel
+    public class History : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对话的 ID，用于唯一标识一轮对话
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChatId")]
+        [Newtonsoft.Json.JsonProperty("ChatId")]
         public string ChatId{ get; set; }
 
         /// <summary>
         /// 原始输入的 Prompt 文本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// 扩写后的 Prompt 文本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RevisedPrompt")]
+        [Newtonsoft.Json.JsonProperty("RevisedPrompt")]
         public string RevisedPrompt{ get; set; }
 
         /// <summary>
         /// 生成图的随机种子
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Seed")]
+        [Newtonsoft.Json.JsonProperty("Seed")]
         public long? Seed{ get; set; }
 
 

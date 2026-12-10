@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalUserEventInfo : AbstractModel
+    public class ExternalUserEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件编码, 添加外部联系人(ADD_EXTERNAL_CUSTOMER)/成员删除外部联系人(DELETE_EXTERNAL_CUSTOMER)/外部联系人删除成员(DELETE_FOLLOW_USER)
         /// </summary>
-        [JsonProperty("EventCode")]
+        [Newtonsoft.Json.JsonProperty("EventCode")]
         public string EventCode{ get; set; }
 
         /// <summary>
         /// 外部联系人id
         /// </summary>
-        [JsonProperty("ExternalUserId")]
+        [Newtonsoft.Json.JsonProperty("ExternalUserId")]
         public string ExternalUserId{ get; set; }
 
         /// <summary>
         /// 企微SaaS的成员id
         /// </summary>
-        [JsonProperty("SalesId")]
+        [Newtonsoft.Json.JsonProperty("SalesId")]
         public string SalesId{ get; set; }
 
         /// <summary>
         /// 事件上报时间戳，单位：秒
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public ulong? EventTime{ get; set; }
 
 

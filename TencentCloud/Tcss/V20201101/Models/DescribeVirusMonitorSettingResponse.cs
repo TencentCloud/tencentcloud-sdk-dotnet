@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVirusMonitorSettingResponse : AbstractModel
+    public class DescribeVirusMonitorSettingResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启实时监控
         /// </summary>
-        [JsonProperty("EnableScan")]
+        [Newtonsoft.Json.JsonProperty("EnableScan")]
         public bool? EnableScan{ get; set; }
 
         /// <summary>
         /// 扫描全部路径
         /// </summary>
-        [JsonProperty("ScanPathAll")]
+        [Newtonsoft.Json.JsonProperty("ScanPathAll")]
         public bool? ScanPathAll{ get; set; }
 
         /// <summary>
         /// 当ScanPathAll为true 生效 0扫描以下路径 1、扫描除以下路径
         /// </summary>
-        [JsonProperty("ScanPathType")]
+        [Newtonsoft.Json.JsonProperty("ScanPathType")]
         public ulong? ScanPathType{ get; set; }
 
         /// <summary>
         /// 自选排除或扫描的地址
         /// </summary>
-        [JsonProperty("ScanPath")]
+        [Newtonsoft.Json.JsonProperty("ScanPath")]
         public string[] ScanPath{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// SCAN_PATH_DEFAULT：默认路径
         /// SCAN_PATH_USER_DEFINE：用户自定义路径
         /// </summary>
-        [JsonProperty("ScanPathMode")]
+        [Newtonsoft.Json.JsonProperty("ScanPathMode")]
         public string ScanPathMode{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

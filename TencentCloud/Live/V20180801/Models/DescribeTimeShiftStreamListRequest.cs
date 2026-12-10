@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimeShiftStreamListRequest : AbstractModel
+    public class DescribeTimeShiftStreamListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询范围起始时间，Unix 时间戳。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 查询范围结束时间，Unix 时间戳。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// 推流域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 推流域名所属域名组。
         /// </summary>
-        [JsonProperty("DomainGroup")]
+        [Newtonsoft.Json.JsonProperty("DomainGroup")]
         public string DomainGroup{ get; set; }
 
         /// <summary>
         /// 用户指定要返回的最大结果数，取值范围[0,100]，不指定或者指定为0时，API 
         /// 默认值为100。指定超过100时，API 强制使用100。指定值为负数时，接口返回错误。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 指定拉取的页码，不传时默认为1。
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
 

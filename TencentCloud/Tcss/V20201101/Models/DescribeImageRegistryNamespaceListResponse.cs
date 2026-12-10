@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageRegistryNamespaceListResponse : AbstractModel
+    public class DescribeImageRegistryNamespaceListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可返回的命令空间的总量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 返回的命令空间列表
         /// </summary>
-        [JsonProperty("NamespaceList")]
+        [Newtonsoft.Json.JsonProperty("NamespaceList")]
         public string[] NamespaceList{ get; set; }
 
         /// <summary>
         /// 返回的命令空间详细信息列表
         /// </summary>
-        [JsonProperty("NamespaceDetail")]
+        [Newtonsoft.Json.JsonProperty("NamespaceDetail")]
         public NamespaceInfo[] NamespaceDetail{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

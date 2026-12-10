@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNamespaceRequest : AbstractModel
+    public class CreateNamespaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 命名空间描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 资源池配置
         /// </summary>
-        [JsonProperty("ResourceEnv")]
+        [Newtonsoft.Json.JsonProperty("ResourceEnv")]
         public NamespaceResourceEnv ResourceEnv{ get; set; }
 
 

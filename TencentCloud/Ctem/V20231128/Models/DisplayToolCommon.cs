@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayToolCommon : AbstractModel
+    public class DisplayToolCommon : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>子公司ID</p>
         /// </summary>
-        [JsonProperty("EnterpriseUid")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseUid")]
         public string EnterpriseUid{ get; set; }
 
         /// <summary>
         /// <p>子公司名称</p>
         /// </summary>
-        [JsonProperty("EnterpriseName")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseName")]
         public string EnterpriseName{ get; set; }
 
         /// <summary>
         /// <p>主任务ID</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// <p>单任务ID</p>
         /// </summary>
-        [JsonProperty("JobStageId")]
+        [Newtonsoft.Json.JsonProperty("JobStageId")]
         public long? JobStageId{ get; set; }
 
         /// <summary>
         /// <p>是否忽略</p>
         /// </summary>
-        [JsonProperty("Ignored")]
+        [Newtonsoft.Json.JsonProperty("Ignored")]
         public bool? Ignored{ get; set; }
 
         /// <summary>
         /// <p>子任务ID</p>
         /// </summary>
-        [JsonProperty("JobRecordId")]
+        [Newtonsoft.Json.JsonProperty("JobRecordId")]
         public long? JobRecordId{ get; set; }
 
         /// <summary>
         /// <p>企业ID</p>
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public long? CustomerId{ get; set; }
 
         /// <summary>
         /// <p>企业名称</p>
         /// </summary>
-        [JsonProperty("CustomerName")]
+        [Newtonsoft.Json.JsonProperty("CustomerName")]
         public string CustomerName{ get; set; }
 
         /// <summary>
         /// <p>详情</p>
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// <p>Md5值</p>
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateAt")]
+        [Newtonsoft.Json.JsonProperty("CreateAt")]
         public string CreateAt{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateAt")]
+        [Newtonsoft.Json.JsonProperty("UpdateAt")]
         public string UpdateAt{ get; set; }
 
         /// <summary>
         /// <p>标签列表，json格式：{"tag1":["责任人xxx"],"tag2":["测试站"]}</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string Labels{ get; set; }
 
         /// <summary>
         /// <p>演示模式是否明文展示</p><p>枚举值：</p><ul><li>0： 否</li><li>1： 是</li></ul>
         /// </summary>
-        [JsonProperty("IsPlainTextInDemo")]
+        [Newtonsoft.Json.JsonProperty("IsPlainTextInDemo")]
         public long? IsPlainTextInDemo{ get; set; }
 
 

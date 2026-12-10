@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IdCardVerificationRequest : AbstractModel
+    public class IdCardVerificationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 身份证号。
         /// </summary>
-        [JsonProperty("IdCard")]
+        [Newtonsoft.Json.JsonProperty("IdCard")]
         public string IdCard{ get; set; }
 
         /// <summary>
         /// 姓名。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 敏感数据加密信息。
         /// - 对传入信息（姓名、身份证号）有加密需求的用户可使用此参数，详情请点击左侧链接。
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public Encryption Encryption{ get; set; }
 
 

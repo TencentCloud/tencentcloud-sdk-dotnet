@@ -17,288 +17,286 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatasourceInfo : AbstractModel
+    public class DatasourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 域类型，1、腾讯云，2、本地
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 数据库别名
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// 数据库驱动
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// HOST
         /// </summary>
-        [JsonProperty("DbHost")]
+        [Newtonsoft.Json.JsonProperty("DbHost")]
         public string DbHost{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("DbPort")]
+        [Newtonsoft.Json.JsonProperty("DbPort")]
         public ulong? DbPort{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("DbUser")]
+        [Newtonsoft.Json.JsonProperty("DbUser")]
         public string DbUser{ get; set; }
 
         /// <summary>
         /// 数据库编码
         /// </summary>
-        [JsonProperty("Charset")]
+        [Newtonsoft.Json.JsonProperty("Charset")]
         public string Charset{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 创建人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedUser")]
+        [Newtonsoft.Json.JsonProperty("CreatedUser")]
         public string CreatedUser{ get; set; }
 
         /// <summary>
         /// catalog值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// 连接类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConnectType")]
+        [Newtonsoft.Json.JsonProperty("ConnectType")]
         public string ConnectType{ get; set; }
 
         /// <summary>
         /// 项目id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 数据源描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 数据源状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 来源平台
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourcePlat")]
+        [Newtonsoft.Json.JsonProperty("SourcePlat")]
         public string SourcePlat{ get; set; }
 
         /// <summary>
         /// 扩展参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraParam")]
+        [Newtonsoft.Json.JsonProperty("ExtraParam")]
         public string ExtraParam{ get; set; }
 
         /// <summary>
         /// 额外信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AddInfo")]
+        [Newtonsoft.Json.JsonProperty("AddInfo")]
         public string AddInfo{ get; set; }
 
         /// <summary>
         /// 项目名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 引擎类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// 数据源负责人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Manager")]
+        [Newtonsoft.Json.JsonProperty("Manager")]
         public string Manager{ get; set; }
 
         /// <summary>
         /// 特定操作人员白名单
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperatorWhitelist")]
+        [Newtonsoft.Json.JsonProperty("OperatorWhitelist")]
         public string OperatorWhitelist{ get; set; }
 
         /// <summary>
         /// 数据源的vpc信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 数据源的uniqVpc信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 数据源的地域信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 操作属性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StateAction")]
+        [Newtonsoft.Json.JsonProperty("StateAction")]
         public BaseStateAction StateAction{ get; set; }
 
         /// <summary>
         /// 更新人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedUser")]
+        [Newtonsoft.Json.JsonProperty("UpdatedUser")]
         public string UpdatedUser{ get; set; }
 
         /// <summary>
         /// 权限列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PermissionList")]
+        [Newtonsoft.Json.JsonProperty("PermissionList")]
         public PermissionGroup[] PermissionList{ get; set; }
 
         /// <summary>
         /// 权限值列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthList")]
+        [Newtonsoft.Json.JsonProperty("AuthList")]
         public string[] AuthList{ get; set; }
 
         /// <summary>
         /// 第三方数据源标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataOrigin")]
+        [Newtonsoft.Json.JsonProperty("DataOrigin")]
         public string DataOrigin{ get; set; }
 
         /// <summary>
         /// 第三方项目id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataOriginProjectId")]
+        [Newtonsoft.Json.JsonProperty("DataOriginProjectId")]
         public string DataOriginProjectId{ get; set; }
 
         /// <summary>
         /// 第三方数据源id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataOriginDatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DataOriginDatasourceId")]
         public string DataOriginDatasourceId{ get; set; }
 
         /// <summary>
         /// 集群id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbTypeName")]
+        [Newtonsoft.Json.JsonProperty("DbTypeName")]
         public string DbTypeName{ get; set; }
 
         /// <summary>
         /// 开启vpc
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UseVPC")]
+        [Newtonsoft.Json.JsonProperty("UseVPC")]
         public bool? UseVPC{ get; set; }
 
         /// <summary>
         /// 所属人ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// 所属人名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
         /// <summary>
         /// 数据库schema
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// 数据库版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbVersion")]
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
         public string DbVersion{ get; set; }
 
 

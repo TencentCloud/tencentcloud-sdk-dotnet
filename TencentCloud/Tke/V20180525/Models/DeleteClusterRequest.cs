@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteClusterRequest : AbstractModel
+    public class DeleteClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群实例删除时的策略：terminate（销毁实例，仅支持按量计费云主机实例） retain （仅移除，保留实例）
         /// </summary>
-        [JsonProperty("InstanceDeleteMode")]
+        [Newtonsoft.Json.JsonProperty("InstanceDeleteMode")]
         public string InstanceDeleteMode{ get; set; }
 
         /// <summary>
         /// 集群删除时资源的删除策略，目前支持CBS（默认保留CBS）
         /// </summary>
-        [JsonProperty("ResourceDeleteOptions")]
+        [Newtonsoft.Json.JsonProperty("ResourceDeleteOptions")]
         public ResourceDeleteOption[] ResourceDeleteOptions{ get; set; }
 
 

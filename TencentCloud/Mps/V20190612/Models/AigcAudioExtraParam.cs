@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcAudioExtraParam : AbstractModel
+    public class AigcAudioExtraParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源id，根据具体需要填写。</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>指定的音频输出格式。</p>
         /// </summary>
-        [JsonProperty("OutputAudioFormat")]
+        [Newtonsoft.Json.JsonProperty("OutputAudioFormat")]
         public string OutputAudioFormat{ get; set; }
 
 

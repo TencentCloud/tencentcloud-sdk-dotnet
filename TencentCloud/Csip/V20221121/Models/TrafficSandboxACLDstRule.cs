@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxACLDstRule : AbstractModel
+    public class TrafficSandboxACLDstRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标 IP 列表
         /// 入参限制：每项支持三种格式：单个 IP（如 10.0.0.1）、网段（如 10.0.0.1/24）、IP 范围（如 10.0.0.1-10.0.2.0）
         /// </summary>
-        [JsonProperty("DstIP")]
+        [Newtonsoft.Json.JsonProperty("DstIP")]
         public string[] DstIP{ get; set; }
 
         /// <summary>
         /// 排除的目标 IP 列表
         /// 入参限制：格式同 DstIP
         /// </summary>
-        [JsonProperty("DstIPExcept")]
+        [Newtonsoft.Json.JsonProperty("DstIPExcept")]
         public string[] DstIPExcept{ get; set; }
 
         /// <summary>
         /// 目标端口或端口范围
         /// 入参限制：单端口如 80，端口范围如 8000-9000
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public string[] DstPort{ get; set; }
 
         /// <summary>
         /// 排除的目标端口列表
         /// 入参限制：格式同 DstPort
         /// </summary>
-        [JsonProperty("DstPortExcept")]
+        [Newtonsoft.Json.JsonProperty("DstPortExcept")]
         public string[] DstPortExcept{ get; set; }
 
 

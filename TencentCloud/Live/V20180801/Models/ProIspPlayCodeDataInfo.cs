@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProIspPlayCodeDataInfo : AbstractModel
+    public class ProIspPlayCodeDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 国家或地区。
         /// </summary>
-        [JsonProperty("CountryAreaName")]
+        [Newtonsoft.Json.JsonProperty("CountryAreaName")]
         public string CountryAreaName{ get; set; }
 
         /// <summary>
         /// 省份。
         /// </summary>
-        [JsonProperty("ProvinceName")]
+        [Newtonsoft.Json.JsonProperty("ProvinceName")]
         public string ProvinceName{ get; set; }
 
         /// <summary>
         /// 运营商。
         /// </summary>
-        [JsonProperty("IspName")]
+        [Newtonsoft.Json.JsonProperty("IspName")]
         public string IspName{ get; set; }
 
         /// <summary>
         /// 错误码为2开头的次数。
         /// </summary>
-        [JsonProperty("Code2xx")]
+        [Newtonsoft.Json.JsonProperty("Code2xx")]
         public ulong? Code2xx{ get; set; }
 
         /// <summary>
         /// 错误码为3开头的次数。
         /// </summary>
-        [JsonProperty("Code3xx")]
+        [Newtonsoft.Json.JsonProperty("Code3xx")]
         public ulong? Code3xx{ get; set; }
 
         /// <summary>
         /// 错误码为4开头的次数。
         /// </summary>
-        [JsonProperty("Code4xx")]
+        [Newtonsoft.Json.JsonProperty("Code4xx")]
         public ulong? Code4xx{ get; set; }
 
         /// <summary>
         /// 错误码为5开头的次数。
         /// </summary>
-        [JsonProperty("Code5xx")]
+        [Newtonsoft.Json.JsonProperty("Code5xx")]
         public ulong? Code5xx{ get; set; }
 
 

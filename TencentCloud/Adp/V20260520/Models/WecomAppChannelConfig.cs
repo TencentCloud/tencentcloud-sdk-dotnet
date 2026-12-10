@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WecomAppChannelConfig : AbstractModel
+    public class WecomAppChannelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>回调配置</p>
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public CallbackConfig Callback{ get; set; }
 
         /// <summary>
         /// <p>第三方企业ID</p>
         /// </summary>
-        [JsonProperty("ThirdChannelCorpId")]
+        [Newtonsoft.Json.JsonProperty("ThirdChannelCorpId")]
         public string ThirdChannelCorpId{ get; set; }
 
         /// <summary>
         /// <p>第三方渠道ID</p>
         /// </summary>
-        [JsonProperty("ThirdChannelId")]
+        [Newtonsoft.Json.JsonProperty("ThirdChannelId")]
         public string ThirdChannelId{ get; set; }
 
         /// <summary>
         /// <p>企微应用ID</p>
         /// </summary>
-        [JsonProperty("WecomAgentId")]
+        [Newtonsoft.Json.JsonProperty("WecomAgentId")]
         public string WecomAgentId{ get; set; }
 
         /// <summary>
         /// <p>企微应用Secret</p>
         /// </summary>
-        [JsonProperty("WecomAgentSecret")]
+        [Newtonsoft.Json.JsonProperty("WecomAgentSecret")]
         public string WecomAgentSecret{ get; set; }
 
         /// <summary>
         /// <p>企业ID</p>
         /// </summary>
-        [JsonProperty("WecomCorpId")]
+        [Newtonsoft.Json.JsonProperty("WecomCorpId")]
         public string WecomCorpId{ get; set; }
 
 

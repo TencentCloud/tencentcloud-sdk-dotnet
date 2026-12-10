@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayRateLimitDetail : AbstractModel
+    public class CloudNativeAPIGatewayRateLimitDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 插件启用状态
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// qps阈值
         /// </summary>
-        [JsonProperty("QpsThresholds")]
+        [Newtonsoft.Json.JsonProperty("QpsThresholds")]
         public QpsThreshold[] QpsThresholds{ get; set; }
 
         /// <summary>
         /// 需要进行流量控制的请求路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 需要进行流量控制的请求头Key
         /// </summary>
-        [JsonProperty("Header")]
+        [Newtonsoft.Json.JsonProperty("Header")]
         public string Header{ get; set; }
 
         /// <summary>
         /// 限流依据
         /// ip service consumer credential path header
         /// </summary>
-        [JsonProperty("LimitBy")]
+        [Newtonsoft.Json.JsonProperty("LimitBy")]
         public string LimitBy{ get; set; }
 
         /// <summary>
         /// 外部redis配置
         /// </summary>
-        [JsonProperty("ExternalRedis")]
+        [Newtonsoft.Json.JsonProperty("ExternalRedis")]
         public ExternalRedis ExternalRedis{ get; set; }
 
         /// <summary>
         /// 全局配置中的redis配置
         /// </summary>
-        [JsonProperty("GlobalConfigId")]
+        [Newtonsoft.Json.JsonProperty("GlobalConfigId")]
         public string GlobalConfigId{ get; set; }
 
         /// <summary>
@@ -73,19 +71,19 @@ namespace TencentCloud.Tse.V20201207.Models
         /// redis  默认redis
         /// external_redis 外部redis
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// 响应配置，响应策略为text
         /// </summary>
-        [JsonProperty("RateLimitResponse")]
+        [Newtonsoft.Json.JsonProperty("RateLimitResponse")]
         public RateLimitResponse RateLimitResponse{ get; set; }
 
         /// <summary>
         /// 请求转发地址
         /// </summary>
-        [JsonProperty("RateLimitResponseUrl")]
+        [Newtonsoft.Json.JsonProperty("RateLimitResponseUrl")]
         public string RateLimitResponseUrl{ get; set; }
 
         /// <summary>
@@ -94,39 +92,39 @@ namespace TencentCloud.Tse.V20201207.Models
         /// text 响应配置
         /// default 直接返回
         /// </summary>
-        [JsonProperty("ResponseType")]
+        [Newtonsoft.Json.JsonProperty("ResponseType")]
         public string ResponseType{ get; set; }
 
         /// <summary>
         /// 是否隐藏限流客户端响应头
         /// </summary>
-        [JsonProperty("HideClientHeaders")]
+        [Newtonsoft.Json.JsonProperty("HideClientHeaders")]
         public bool? HideClientHeaders{ get; set; }
 
         /// <summary>
         /// 排队时间
         /// </summary>
-        [JsonProperty("LineUpTime")]
+        [Newtonsoft.Json.JsonProperty("LineUpTime")]
         public long? LineUpTime{ get; set; }
 
         /// <summary>
         /// 是否开启请求排队
         /// </summary>
-        [JsonProperty("IsDelay")]
+        [Newtonsoft.Json.JsonProperty("IsDelay")]
         public bool? IsDelay{ get; set; }
 
         /// <summary>
         /// 基础限流
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BasicLimitQpsThresholds")]
+        [Newtonsoft.Json.JsonProperty("BasicLimitQpsThresholds")]
         public QpsThreshold[] BasicLimitQpsThresholds{ get; set; }
 
         /// <summary>
         /// 参数限流的规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LimitRules")]
+        [Newtonsoft.Json.JsonProperty("LimitRules")]
         public LimitRule[] LimitRules{ get; set; }
 
 

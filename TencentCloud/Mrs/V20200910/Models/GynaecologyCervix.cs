@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GynaecologyCervix : AbstractModel
+    public class GynaecologyCervix : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子宫颈总体描述
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public KeyValueItem Text{ get; set; }
 
 

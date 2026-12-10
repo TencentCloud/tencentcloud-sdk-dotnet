@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCaptchaAppIdInfoRequest : AbstractModel
+    public class DescribeCaptchaAppIdInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 验证码应用注册APPID
         /// </summary>
-        [JsonProperty("CaptchaAppId")]
+        [Newtonsoft.Json.JsonProperty("CaptchaAppId")]
         public ulong? CaptchaAppId{ get; set; }
 
 

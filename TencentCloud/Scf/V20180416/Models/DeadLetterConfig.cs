@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeadLetterConfig : AbstractModel
+    public class DeadLetterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 死信队列模式
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 死信队列名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 死信队列主题模式的标签形式
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public string FilterType{ get; set; }
 
 

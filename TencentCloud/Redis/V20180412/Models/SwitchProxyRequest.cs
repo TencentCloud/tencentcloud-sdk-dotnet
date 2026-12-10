@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchProxyRequest : AbstractModel
+    public class SwitchProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，请登录[Redis控制台](https://console.cloud.tencent.com/redis/instance/list)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例 ProxyID，请通过接口[DescribeInstanceNodeInfo](https://cloud.tencent.com/document/product/239/48603)的返回参数**Proxy**中的**NodeId**获取。  
         /// </summary>
-        [JsonProperty("ProxyID")]
+        [Newtonsoft.Json.JsonProperty("ProxyID")]
         public string ProxyID{ get; set; }
 
         /// <summary>
         /// 实例 ProxyID列表，请通过接口[DescribeInstanceNodeInfo](https://cloud.tencent.com/document/product/239/48603)的返回参数**Proxy**中的**NodeId**获取。
         /// </summary>
-        [JsonProperty("ProxyIDList")]
+        [Newtonsoft.Json.JsonProperty("ProxyIDList")]
         public string[] ProxyIDList{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageProcessingTemplate : AbstractModel
+    public class ImageProcessingTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片处理模板唯一标识。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -35,32 +33,32 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Preset：系统预置模板；</li>
         /// <li>Custom：用户自定义模板。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 图片处理模板名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模板描述信息。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 图片处理操作数组，操作将以数组顺序执行。
         /// <li>长度限制：3。</li>
         /// </summary>
-        [JsonProperty("Operations")]
+        [Newtonsoft.Json.JsonProperty("Operations")]
         public ImageOperation[] Operations{ get; set; }
 
         /// <summary>
         /// 模板创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

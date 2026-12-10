@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadSpec : AbstractModel
+    public class LoadSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 并发施压模式的配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Concurrency")]
+        [Newtonsoft.Json.JsonProperty("Concurrency")]
         public Concurrency Concurrency{ get; set; }
 
         /// <summary>
         /// RPS施压模式的配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestsPerSecond")]
+        [Newtonsoft.Json.JsonProperty("RequestsPerSecond")]
         public RequestsPerSecond RequestsPerSecond{ get; set; }
 
         /// <summary>
         /// 脚本内置压力模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScriptOrigin")]
+        [Newtonsoft.Json.JsonProperty("ScriptOrigin")]
         public ScriptOrigin ScriptOrigin{ get; set; }
 
 

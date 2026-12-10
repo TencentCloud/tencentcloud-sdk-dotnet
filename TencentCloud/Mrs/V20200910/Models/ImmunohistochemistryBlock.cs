@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImmunohistochemistryBlock : AbstractModel
+    public class ImmunohistochemistryBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 原文
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public string Src{ get; set; }
 
         /// <summary>
         /// 免疫组化详情
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public IHCBlock[] Value{ get; set; }
 
 

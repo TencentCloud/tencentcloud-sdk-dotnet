@@ -17,75 +17,73 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueueInfo : AbstractModel
+    public class QueueInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>队列ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>不可变的Code</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>队列别名（用户可改显示名）；alias 为空时回落为 QueueName</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>资源用量列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceUsage")]
+        [Newtonsoft.Json.JsonProperty("ResourceUsage")]
         public ResourceUsage[] ResourceUsage{ get; set; }
 
         /// <summary>
         /// <p>队列各资源类型的实时余量（总量 / 已用量 / 可用量）。由 Kueue Prometheus 指标实时计算；监控关闭或查询失败时为 null，字段省略不返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceQuotas")]
+        [Newtonsoft.Json.JsonProperty("ResourceQuotas")]
         public QueueResourceQuota[] ResourceQuotas{ get; set; }
 
         /// <summary>
         /// <p>队列描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>是否为默认队列</p>
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
         /// <summary>
         /// <p>队列类型：1-独占型，2-共享型</p>
         /// </summary>
-        [JsonProperty("QueueType")]
+        [Newtonsoft.Json.JsonProperty("QueueType")]
         public long? QueueType{ get; set; }
 
         /// <summary>
         /// <p>队列混合计费弹性状态（由队列开关与分区按量身份状态派生）</p><p>枚举值：</p><ul><li>NONE：未开通</li><li>PENDING：已提交开通，等待分区按量身份创建完成</li><li>ENABLED：已开通，分区按量身份运行中</li><li>FROZEN：已开通，但分区按量身份非运行中（欠费冻结等），弹性量已清零，恢复前不可扩容</li></ul>
         /// </summary>
-        [JsonProperty("HybridElasticStatus")]
+        [Newtonsoft.Json.JsonProperty("HybridElasticStatus")]
         public string HybridElasticStatus{ get; set; }
 
         /// <summary>
         /// <p>队列级混合弹性上限（CU），开通（HybridElasticEnabled=true）/修改（MaxElasticCu）时指定</p><p>仅 PENDING / ENABLED / FROZEN 状态的队列返回；未开通（NONE）或已关闭（自然回落中）时省略</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxElasticCu")]
+        [Newtonsoft.Json.JsonProperty("MaxElasticCu")]
         public long? MaxElasticCu{ get; set; }
 
 

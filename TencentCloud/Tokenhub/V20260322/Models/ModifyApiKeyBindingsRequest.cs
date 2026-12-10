@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApiKeyBindingsRequest : AbstractModel
+    public class ModifyApiKeyBindingsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>API 密钥 ID。</p>
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
         /// <p>平台类型。取值：maas。</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>绑定类型。取值：all（全部模型和接入点）、model_custom_endpoint_custom（自定义模型+自定义接入点）。</p><p>枚举值：</p><ul><li>model_custom_endpoint_custom： 自定义模型+自定义接入点</li></ul>
         /// </summary>
-        [JsonProperty("BindType")]
+        [Newtonsoft.Json.JsonProperty("BindType")]
         public string BindType{ get; set; }
 
         /// <summary>
         /// <p>修改后的apikey的模型或服务绑定列表</p>
         /// </summary>
-        [JsonProperty("Bindings")]
+        [Newtonsoft.Json.JsonProperty("Bindings")]
         public BindingItem[] Bindings{ get; set; }
 
 

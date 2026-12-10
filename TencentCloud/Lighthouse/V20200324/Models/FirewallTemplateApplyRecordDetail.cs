@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FirewallTemplateApplyRecordDetail : AbstractModel
+    public class FirewallTemplateApplyRecordDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例标识信息。
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public InstanceIdentifier Instance{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// - FAILED：失败
         /// - RUNNING：运行中
         /// </summary>
-        [JsonProperty("ApplyState")]
+        [Newtonsoft.Json.JsonProperty("ApplyState")]
         public string ApplyState{ get; set; }
 
         /// <summary>
         /// 防火墙模板应用错误信息。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

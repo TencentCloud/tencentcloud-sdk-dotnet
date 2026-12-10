@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetInfo : AbstractModel
+    public class SetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘仓库id
         /// </summary>
-        [JsonProperty("SetId")]
+        [Newtonsoft.Json.JsonProperty("SetId")]
         public string SetId{ get; set; }
 
         /// <summary>
         /// 云硬盘仓库名称
         /// </summary>
-        [JsonProperty("SetName")]
+        [Newtonsoft.Json.JsonProperty("SetName")]
         public string SetName{ get; set; }
 
         /// <summary>
         /// 云硬盘仓库类型
         /// </summary>
-        [JsonProperty("SetType")]
+        [Newtonsoft.Json.JsonProperty("SetType")]
         public string SetType{ get; set; }
 
         /// <summary>
         /// 云硬盘仓库容量
         /// </summary>
-        [JsonProperty("SetSize")]
+        [Newtonsoft.Json.JsonProperty("SetSize")]
         public float? SetSize{ get; set; }
 
         /// <summary>
         /// 云硬盘仓库状态
         /// </summary>
-        [JsonProperty("SetStatus")]
+        [Newtonsoft.Json.JsonProperty("SetStatus")]
         public string SetStatus{ get; set; }
 
         /// <summary>
         /// 云硬盘仓库创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 读流量
         /// </summary>
-        [JsonProperty("ReadTraffic")]
+        [Newtonsoft.Json.JsonProperty("ReadTraffic")]
         public DetailData ReadTraffic{ get; set; }
 
         /// <summary>
         /// 写流量
         /// </summary>
-        [JsonProperty("WriteTraffic")]
+        [Newtonsoft.Json.JsonProperty("WriteTraffic")]
         public DetailData WriteTraffic{ get; set; }
 
         /// <summary>
         /// 读IO
         /// </summary>
-        [JsonProperty("ReadIO")]
+        [Newtonsoft.Json.JsonProperty("ReadIO")]
         public DetailData ReadIO{ get; set; }
 
         /// <summary>
         /// 写IO
         /// </summary>
-        [JsonProperty("WriteIO")]
+        [Newtonsoft.Json.JsonProperty("WriteIO")]
         public DetailData WriteIO{ get; set; }
 
         /// <summary>
         /// 平均等待时间
         /// </summary>
-        [JsonProperty("Await")]
+        [Newtonsoft.Json.JsonProperty("Await")]
         public DetailData Await{ get; set; }
 
         /// <summary>
         /// 利用率
         /// </summary>
-        [JsonProperty("Util")]
+        [Newtonsoft.Json.JsonProperty("Util")]
         public DetailData Util{ get; set; }
 
 

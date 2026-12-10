@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTDEMUsageSummaryResponse : AbstractModel
+    public class DescribeTDEMUsageSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>上报总量</p>
         /// </summary>
-        [JsonProperty("ReportVolume")]
+        [Newtonsoft.Json.JsonProperty("ReportVolume")]
         public long? ReportVolume{ get; set; }
 
         /// <summary>
         /// <p>窗口内有量应用数</p>
         /// </summary>
-        [JsonProperty("ResourceCount")]
+        [Newtonsoft.Json.JsonProperty("ResourceCount")]
         public long? ResourceCount{ get; set; }
 
         /// <summary>
         /// <p>hour 或 day</p>
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public string Granularity{ get; set; }
 
         /// <summary>
         /// <p>趋势</p>
         /// </summary>
-        [JsonProperty("ByDate")]
+        [Newtonsoft.Json.JsonProperty("ByDate")]
         public UsageTimePoint[] ByDate{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

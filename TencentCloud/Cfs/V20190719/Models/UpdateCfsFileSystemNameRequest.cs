@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCfsFileSystemNameRequest : AbstractModel
+    public class UpdateCfsFileSystemNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统 ID,通过[查询文件系统接口](https://cloud.tencent.com/document/api/582/38170)获取
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 用户自定义文件系统名称，64字节内的中文字母数字或者 _,-,与CreationToken 至少填一个
         /// </summary>
-        [JsonProperty("FsName")]
+        [Newtonsoft.Json.JsonProperty("FsName")]
         public string FsName{ get; set; }
 
 

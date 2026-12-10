@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityInspectStrategy : AbstractModel
+    public class QualityInspectStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略类型。</p><p>枚举值：</p><ul><li>TimeSpotCheck： 根据时间的抽检策略。</li></ul>
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public string StrategyType{ get; set; }
 
         /// <summary>
         /// <p>根据时间的抽检策略参数，当 StrategyType 为 TimeSpotCheck 时有效。</p>
         /// </summary>
-        [JsonProperty("TimeSpotCheck")]
+        [Newtonsoft.Json.JsonProperty("TimeSpotCheck")]
         public QualityInspectTimeSpotCheck TimeSpotCheck{ get; set; }
 
 

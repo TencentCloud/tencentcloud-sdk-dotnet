@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityInspectLLMDetectionReport : AbstractModel
+    public class QualityInspectLLMDetectionReport : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>检测结果数量。</p>
         /// </summary>
-        [JsonProperty("ResultCount")]
+        [Newtonsoft.Json.JsonProperty("ResultCount")]
         public long? ResultCount{ get; set; }
 
         /// <summary>
         /// <p>各检测项结果列表。</p>
         /// </summary>
-        [JsonProperty("ResultSet")]
+        [Newtonsoft.Json.JsonProperty("ResultSet")]
         public QualityInspectLLMDetectionResultItem[] ResultSet{ get; set; }
 
 

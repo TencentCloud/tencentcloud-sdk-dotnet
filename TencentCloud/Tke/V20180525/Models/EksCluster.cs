@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EksCluster : AbstractModel
+    public class EksCluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Vpc Id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网列表
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// k8s 版本号
         /// </summary>
-        [JsonProperty("K8SVersion")]
+        [Newtonsoft.Json.JsonProperty("K8SVersion")]
         public string K8SVersion{ get; set; }
 
         /// <summary>
         /// 集群状态(running 运行中，initializing 初始化中，Failed 异常，Idling 空闲中，Activating 激活中，Terminating 删除中)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 集群描述信息
         /// </summary>
-        [JsonProperty("ClusterDesc")]
+        [Newtonsoft.Json.JsonProperty("ClusterDesc")]
         public string ClusterDesc{ get; set; }
 
         /// <summary>
         /// 集群创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Service 子网Id
         /// </summary>
-        [JsonProperty("ServiceSubnetId")]
+        [Newtonsoft.Json.JsonProperty("ServiceSubnetId")]
         public string ServiceSubnetId{ get; set; }
 
         /// <summary>
         /// 集群的自定义dns 服务器信息
         /// </summary>
-        [JsonProperty("DnsServers")]
+        [Newtonsoft.Json.JsonProperty("DnsServers")]
         public DnsServerConf[] DnsServers{ get; set; }
 
         /// <summary>
         /// 将来删除集群时是否要删除cbs。默认为 FALSE
         /// </summary>
-        [JsonProperty("NeedDeleteCbs")]
+        [Newtonsoft.Json.JsonProperty("NeedDeleteCbs")]
         public bool? NeedDeleteCbs{ get; set; }
 
         /// <summary>
         /// 是否在用户集群内开启Dns。默认为TRUE
         /// </summary>
-        [JsonProperty("EnableVpcCoreDNS")]
+        [Newtonsoft.Json.JsonProperty("EnableVpcCoreDNS")]
         public bool? EnableVpcCoreDNS{ get; set; }
 
         /// <summary>
         /// 标签描述列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
 

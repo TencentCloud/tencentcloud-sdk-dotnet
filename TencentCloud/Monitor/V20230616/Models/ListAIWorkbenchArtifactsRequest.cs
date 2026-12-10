@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAIWorkbenchArtifactsRequest : AbstractModel
+    public class ListAIWorkbenchArtifactsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>每页数量</p>
         /// </summary>
-        [JsonProperty("PerPage")]
+        [Newtonsoft.Json.JsonProperty("PerPage")]
         public long? PerPage{ get; set; }
 
         /// <summary>
         /// <p>页码</p>
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// <p>会话ID</p>
         /// </summary>
-        [JsonProperty("SessionIds")]
+        [Newtonsoft.Json.JsonProperty("SessionIds")]
         public string[] SessionIds{ get; set; }
 
         /// <summary>
         /// <p>消息内容类型</p>
         /// </summary>
-        [JsonProperty("MimeTypes")]
+        [Newtonsoft.Json.JsonProperty("MimeTypes")]
         public string[] MimeTypes{ get; set; }
 
         /// <summary>
         /// <p>排序</p><p>枚举值：</p><ul><li>ASC： 正序</li><li>DESC： 倒序</li></ul>
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// <p>数字分身ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>模糊搜索制品信息</p>
         /// </summary>
-        [JsonProperty("NameKeyword")]
+        [Newtonsoft.Json.JsonProperty("NameKeyword")]
         public string NameKeyword{ get; set; }
 
 

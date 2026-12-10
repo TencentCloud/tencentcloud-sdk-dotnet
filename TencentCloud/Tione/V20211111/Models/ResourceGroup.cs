@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceGroup : AbstractModel
+    public class ResourceGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源组id</p>
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// <p>资源组名称</p>
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// <p>可用节点个数(运行中的节点)</p>
         /// </summary>
-        [JsonProperty("FreeInstance")]
+        [Newtonsoft.Json.JsonProperty("FreeInstance")]
         public ulong? FreeInstance{ get; set; }
 
         /// <summary>
         /// <p>总节点个数(所有节点)</p>
         /// </summary>
-        [JsonProperty("TotalInstance")]
+        [Newtonsoft.Json.JsonProperty("TotalInstance")]
         public ulong? TotalInstance{ get; set; }
 
         /// <summary>
         /// <p>资源组已用的资源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsedResource")]
+        [Newtonsoft.Json.JsonProperty("UsedResource")]
         public GroupResource UsedResource{ get; set; }
 
         /// <summary>
         /// <p>资源组总资源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalResource")]
+        [Newtonsoft.Json.JsonProperty("TotalResource")]
         public GroupResource TotalResource{ get; set; }
 
         /// <summary>
         /// <p>节点信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceSet")]
         public Instance[] InstanceSet{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

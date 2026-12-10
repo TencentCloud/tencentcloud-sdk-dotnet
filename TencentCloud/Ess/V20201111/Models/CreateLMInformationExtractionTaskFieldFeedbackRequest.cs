@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLMInformationExtractionTaskFieldFeedbackRequest : AbstractModel
+    public class CreateLMInformationExtractionTaskFieldFeedbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行合同智能提取任务的员工信息。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 合同智能提取任务结果字段ID值。该参数通过调用接口[获取合同智能提取任务详情](https://qian.tencent.com/developers/companyApis/%E5%90%88%E5%90%8C%E6%99%BA%E8%83%BD%E7%9B%B8%E5%85%B3%E6%8E%A5%E5%8F%A3/DescribeInformationExtractionTask)返回中的Results. ExtractionFieldResults.Id获取。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 合同智能提取任务反馈信息
         /// </summary>
-        [JsonProperty("Feedback")]
+        [Newtonsoft.Json.JsonProperty("Feedback")]
         public FeedbackInfo Feedback{ get; set; }
 
 

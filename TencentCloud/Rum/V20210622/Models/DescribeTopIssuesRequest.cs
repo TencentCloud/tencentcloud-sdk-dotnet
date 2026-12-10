@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTopIssuesRequest : AbstractModel
+    public class DescribeTopIssuesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品Id</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>需要对比的查询条件，没有则不填</p>
         /// </summary>
-        [JsonProperty("Compare")]
+        [Newtonsoft.Json.JsonProperty("Compare")]
         public CompareCondition Compare{ get; set; }
 
         /// <summary>
         /// <p>查询条件</p>
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public CompareCondition Condition{ get; set; }
 
         /// <summary>
         /// <p>问题类型</p>
         /// </summary>
-        [JsonProperty("IssueType")]
+        [Newtonsoft.Json.JsonProperty("IssueType")]
         public long? IssueType{ get; set; }
 
         /// <summary>
         /// <p>排序字段</p>
         /// </summary>
-        [JsonProperty("SortField")]
+        [Newtonsoft.Json.JsonProperty("SortField")]
         public string SortField{ get; set; }
 
         /// <summary>
         /// <p>排序方式</p>
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
         /// <p>topN</p>
         /// </summary>
-        [JsonProperty("TopNum")]
+        [Newtonsoft.Json.JsonProperty("TopNum")]
         public long? TopNum{ get; set; }
 
         /// <summary>
         /// <p>拓展字段</p>
         /// </summary>
-        [JsonProperty("ExtraData")]
+        [Newtonsoft.Json.JsonProperty("ExtraData")]
         public string ExtraData{ get; set; }
 
         /// <summary>
         /// <p>请求头</p>
         /// </summary>
-        [JsonProperty("RequestHeader")]
+        [Newtonsoft.Json.JsonProperty("RequestHeader")]
         public string RequestHeader{ get; set; }
 
 

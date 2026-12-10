@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataContentInfo : AbstractModel
+    public class DataContentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名单数据内容
         /// </summary>
-        [JsonProperty("DataContent")]
+        [Newtonsoft.Json.JsonProperty("DataContent")]
         public string DataContent{ get; set; }
 
         /// <summary>
         /// 名单数据描述
         /// </summary>
-        [JsonProperty("DataRemark")]
+        [Newtonsoft.Json.JsonProperty("DataRemark")]
         public string DataRemark{ get; set; }
 
         /// <summary>
         /// 名单数据开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 名单数据结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAddressTemplateRequest : AbstractModel
+    public class DeleteAddressTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板id
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
 

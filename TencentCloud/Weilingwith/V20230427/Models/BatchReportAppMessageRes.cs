@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchReportAppMessageRes : AbstractModel
+    public class BatchReportAppMessageRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 上报数量
         /// </summary>
-        [JsonProperty("TotalElements")]
+        [Newtonsoft.Json.JsonProperty("TotalElements")]
         public long? TotalElements{ get; set; }
 
         /// <summary>
         /// 提交数量（推送成功）
         /// </summary>
-        [JsonProperty("Commit")]
+        [Newtonsoft.Json.JsonProperty("Commit")]
         public long? Commit{ get; set; }
 
         /// <summary>
         /// 消息推送结果列表
         /// </summary>
-        [JsonProperty("SpanMap")]
+        [Newtonsoft.Json.JsonProperty("SpanMap")]
         public ReportMsgRes[] SpanMap{ get; set; }
 
 

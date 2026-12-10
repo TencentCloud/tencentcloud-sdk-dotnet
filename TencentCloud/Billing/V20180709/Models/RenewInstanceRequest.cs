@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewInstanceRequest : AbstractModel
+    public class RenewInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ClientToken是一个由客户端生成的唯一的、区分大小写、不超过64个ASCII字符的字符串。例如，ClientToken=123e4567-e89b-12d3-a456-42665544****。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// 产品一层code
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// 产品二层code
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// 地域code
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 手动续费时长，取值上限：36，默认取值1
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 手动续费时长单位，取值：m：按月续费，y：按年续费，默认取值m
         /// </summary>
-        [JsonProperty("PeriodUnit")]
+        [Newtonsoft.Json.JsonProperty("PeriodUnit")]
         public string PeriodUnit{ get; set; }
 
 

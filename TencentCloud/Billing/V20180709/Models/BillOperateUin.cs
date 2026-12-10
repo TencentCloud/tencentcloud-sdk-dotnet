@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BillOperateUin : AbstractModel
+    public class BillOperateUin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作者 UIN：操作者账号 ID（预付费资源下单或后付费操作开通资源账号的ID或者角色 ID）
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string OperateUin{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenLengthRouteDTO : AbstractModel
+    public class TokenLengthRouteDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Token 区间下限</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinTokens")]
+        [Newtonsoft.Json.JsonProperty("MinTokens")]
         public long? MinTokens{ get; set; }
 
         /// <summary>
         /// <p>Token 区间上限</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxTokens")]
+        [Newtonsoft.Json.JsonProperty("MaxTokens")]
         public long? MaxTokens{ get; set; }
 
         /// <summary>
         /// <p>模型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetModels")]
+        [Newtonsoft.Json.JsonProperty("TargetModels")]
         public TargetModelDTO[] TargetModels{ get; set; }
 
 

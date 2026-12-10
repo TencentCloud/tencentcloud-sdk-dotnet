@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInfo : AbstractModel
+    public class TaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异步任务 ID。
         /// </summary>
-        [JsonProperty("AsyncRequestId")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestId")]
         public long? AsyncRequestId{ get; set; }
 
         /// <summary>
         /// 当前实例所有 proxy 列表。
         /// </summary>
-        [JsonProperty("InstProxyList")]
+        [Newtonsoft.Json.JsonProperty("InstProxyList")]
         public string[] InstProxyList{ get; set; }
 
         /// <summary>
         /// 当前实例所有 proxy 数量。
         /// </summary>
-        [JsonProperty("InstProxyCount")]
+        [Newtonsoft.Json.JsonProperty("InstProxyCount")]
         public long? InstProxyCount{ get; set; }
 
         /// <summary>
         /// 任务创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务启动时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 任务的状态，支持的取值包括："created" - 新建；"chosen" - 待执行； "running" - 执行中；"failed" - 失败；"finished" - 已完成。
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// 完成 kill 任务的 proxyId。
         /// </summary>
-        [JsonProperty("FinishedProxyList")]
+        [Newtonsoft.Json.JsonProperty("FinishedProxyList")]
         public string[] FinishedProxyList{ get; set; }
 
         /// <summary>
         /// kill 任务实行失败的 proxyId。
         /// </summary>
-        [JsonProperty("FailedProxyList")]
+        [Newtonsoft.Json.JsonProperty("FailedProxyList")]
         public string[] FailedProxyList{ get; set; }
 
         /// <summary>
         /// 任务结束时间。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 任务执行进度。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// 实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

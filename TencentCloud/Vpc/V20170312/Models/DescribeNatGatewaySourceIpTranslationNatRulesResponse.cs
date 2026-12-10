@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNatGatewaySourceIpTranslationNatRulesResponse : AbstractModel
+    public class DescribeNatGatewaySourceIpTranslationNatRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT网关SNAT规则对象数组。
         /// </summary>
-        [JsonProperty("SourceIpTranslationNatRuleSet")]
+        [Newtonsoft.Json.JsonProperty("SourceIpTranslationNatRuleSet")]
         public SourceIpTranslationNatRule[] SourceIpTranslationNatRuleSet{ get; set; }
 
         /// <summary>
         /// 符合条件的NAT网关端口转发规则对象数目。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

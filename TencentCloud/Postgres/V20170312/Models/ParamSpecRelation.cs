@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamSpecRelation : AbstractModel
+    public class ParamSpecRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 参数信息所属规格
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public string Memory{ get; set; }
 
         /// <summary>
         /// 参数在该规格下的默认值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 参数值单位。参数没有单位时，该字段返回空
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 数值类型（integer、real）参数，取值上界
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public float? Max{ get; set; }
 
         /// <summary>
         /// 数值类型（integer、real）参数，取值下界
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public float? Min{ get; set; }
 
         /// <summary>
         /// 枚举类型参数，取值范围
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnumValue")]
+        [Newtonsoft.Json.JsonProperty("EnumValue")]
         public string[] EnumValue{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GatewayGroupIds : AbstractModel
+    public class GatewayGroupIds : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关部署组ID
         /// </summary>
-        [JsonProperty("GatewayDeployGroupId")]
+        [Newtonsoft.Json.JsonProperty("GatewayDeployGroupId")]
         public string GatewayDeployGroupId{ get; set; }
 
         /// <summary>
         /// 分组id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

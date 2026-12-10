@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateJustInTimeTranscodeTemplateRequest : AbstractModel
+    public class CreateJustInTimeTranscodeTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 即时转码模板名称，长度限制：64 个字符。
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 模板描述信息，长度限制：256 个字符。默认为空。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>默认值：on。
         /// </summary>
-        [JsonProperty("VideoStreamSwitch")]
+        [Newtonsoft.Json.JsonProperty("VideoStreamSwitch")]
         public string VideoStreamSwitch{ get; set; }
 
         /// <summary>
@@ -55,19 +53,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>默认值：on。
         /// </summary>
-        [JsonProperty("AudioStreamSwitch")]
+        [Newtonsoft.Json.JsonProperty("AudioStreamSwitch")]
         public string AudioStreamSwitch{ get; set; }
 
         /// <summary>
         /// 视频流配置参数，当 VideoStreamSwitch 为 on，该字段必填。
         /// </summary>
-        [JsonProperty("VideoTemplate")]
+        [Newtonsoft.Json.JsonProperty("VideoTemplate")]
         public VideoTemplateInfo VideoTemplate{ get; set; }
 
         /// <summary>
         /// 音频流配置参数，当 AudioStreamSwitch 为 on，该字段必填。
         /// </summary>
-        [JsonProperty("AudioTemplate")]
+        [Newtonsoft.Json.JsonProperty("AudioTemplate")]
         public AudioTemplateInfo AudioTemplate{ get; set; }
 
 

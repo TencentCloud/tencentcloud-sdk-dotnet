@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogstashBindedES : AbstractModel
+    public class LogstashBindedES : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES集群ID
         /// </summary>
-        [JsonProperty("ESInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ESInstanceId")]
         public string ESInstanceId{ get; set; }
 
         /// <summary>
         /// ES集群用户名
         /// </summary>
-        [JsonProperty("ESUserName")]
+        [Newtonsoft.Json.JsonProperty("ESUserName")]
         public string ESUserName{ get; set; }
 
         /// <summary>
         /// ES集群密码
         /// </summary>
-        [JsonProperty("ESPassword")]
+        [Newtonsoft.Json.JsonProperty("ESPassword")]
         public string ESPassword{ get; set; }
 
 

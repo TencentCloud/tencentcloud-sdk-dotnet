@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulScanInfoRequest : AbstractModel
+    public class DescribeVulScanInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本地镜像漏洞扫描任务ID，无则返回最近一次的漏洞任务扫描
         /// </summary>
-        [JsonProperty("LocalTaskID")]
+        [Newtonsoft.Json.JsonProperty("LocalTaskID")]
         public long? LocalTaskID{ get; set; }
 
         /// <summary>
         /// 仓库镜像漏洞扫描任务ID，无则返回最近一次的漏洞任务扫描
         /// </summary>
-        [JsonProperty("RegistryTaskID")]
+        [Newtonsoft.Json.JsonProperty("RegistryTaskID")]
         public long? RegistryTaskID{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateConsoleSharingRequest : AbstractModel
+    public class CreateConsoleSharingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 免密分享配置
         /// </summary>
-        [JsonProperty("SharingConfig")]
+        [Newtonsoft.Json.JsonProperty("SharingConfig")]
         public ConsoleSharingConfig SharingConfig{ get; set; }
 
 

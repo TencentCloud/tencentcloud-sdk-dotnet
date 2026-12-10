@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShareKnowledgeBase : AbstractModel
+    public class ShareKnowledgeBase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享知识库ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgeBizId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBizId")]
         public string KnowledgeBizId{ get; set; }
 
         /// <summary>
         /// 检索范围
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SearchRange")]
+        [Newtonsoft.Json.JsonProperty("SearchRange")]
         public SearchRange SearchRange{ get; set; }
 
         /// <summary>
         /// 知识库模型设置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgeModelConfig")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeModelConfig")]
         public KnowledgeModelConfig KnowledgeModelConfig{ get; set; }
 
         /// <summary>
         /// 检索策略配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SearchStrategy")]
+        [Newtonsoft.Json.JsonProperty("SearchStrategy")]
         public SearchStrategy SearchStrategy{ get; set; }
 
         /// <summary>
         /// 检索配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Search")]
+        [Newtonsoft.Json.JsonProperty("Search")]
         public KnowledgeQaSearch[] Search{ get; set; }
 
         /// <summary>
         /// // 问答-回复灵活度 1：已采纳答案直接回复 2：已采纳润色后回复
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReplyFlexibility")]
+        [Newtonsoft.Json.JsonProperty("ReplyFlexibility")]
         public long? ReplyFlexibility{ get; set; }
 
         /// <summary>
         /// 共享知识库名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgeName")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeName")]
         public string KnowledgeName{ get; set; }
 
 

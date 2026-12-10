@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlueprintPrice : AbstractModel
+    public class BlueprintPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像单价，原价。单位元。
         /// </summary>
-        [JsonProperty("OriginalBlueprintPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalBlueprintPrice")]
         public float? OriginalBlueprintPrice{ get; set; }
 
         /// <summary>
         /// 镜像总价，原价。单位元。
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// 折扣。
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public float? Discount{ get; set; }
 
         /// <summary>
         /// 镜像折扣后总价。单位元。
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
 

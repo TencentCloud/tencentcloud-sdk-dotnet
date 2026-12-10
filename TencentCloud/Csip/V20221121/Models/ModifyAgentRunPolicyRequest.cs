@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentRunPolicyRequest : AbstractModel
+    public class ModifyAgentRunPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>自定义运行策略（CPU/Memory/NetworkPps），不传则不修改</p>
         /// </summary>
-        [JsonProperty("CustomPolicy")]
+        [Newtonsoft.Json.JsonProperty("CustomPolicy")]
         public CustomAgentRunModePolicy CustomPolicy{ get; set; }
 
         /// <summary>
         /// <p>高级模式机器instance_id列表，后台自动转为quuid存储</p>
         /// </summary>
-        [JsonProperty("AdvanceModeInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("AdvanceModeInstanceIDs")]
         public string[] AdvanceModeInstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>自定义模式机器instance_id列表，后台自动转为quuid存储</p>
         /// </summary>
-        [JsonProperty("CustomModeInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("CustomModeInstanceIDs")]
         public string[] CustomModeInstanceIDs{ get; set; }
 
 

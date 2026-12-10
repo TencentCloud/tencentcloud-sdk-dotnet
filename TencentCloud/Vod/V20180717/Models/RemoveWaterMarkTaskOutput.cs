@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveWaterMarkTaskOutput : AbstractModel
+    public class RemoveWaterMarkTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体文件 ID。
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 文件类型，例如 mp4、mp3 等。
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 媒体文件播放地址。
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// 文件名称，最长 64 个字符。
         /// </summary>
-        [JsonProperty("MediaName")]
+        [Newtonsoft.Json.JsonProperty("MediaName")]
         public string MediaName{ get; set; }
 
         /// <summary>
         /// 元信息。包括大小、时长、视频流信息、音频流信息等。
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public MediaMetaData MetaData{ get; set; }
 
 

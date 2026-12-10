@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceSSLRequest : AbstractModel
+    public class ModifyDBInstanceSSLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 操作类型。enable-开启SSL，disable-关闭SSL，renew-更新证书有效期
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 操作设置。0-立即执行，1- 维护时间内执行，默认取值0。
         /// </summary>
-        [JsonProperty("WaitSwitch")]
+        [Newtonsoft.Json.JsonProperty("WaitSwitch")]
         public ulong? WaitSwitch{ get; set; }
 
         /// <summary>
         /// 是否被KMS加密保护，0-表示否，1表示被KMS保护，默认取值0
         /// </summary>
-        [JsonProperty("IsKMS")]
+        [Newtonsoft.Json.JsonProperty("IsKMS")]
         public long? IsKMS{ get; set; }
 
         /// <summary>
         /// IsKMS为1时必填
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// IsKMS为1时必填
         /// </summary>
-        [JsonProperty("KeyRegion")]
+        [Newtonsoft.Json.JsonProperty("KeyRegion")]
         public string KeyRegion{ get; set; }
 
 

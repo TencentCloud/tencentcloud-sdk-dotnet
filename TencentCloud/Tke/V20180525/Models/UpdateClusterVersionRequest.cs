@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateClusterVersionRequest : AbstractModel
+    public class UpdateClusterVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群 Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 需要升级到的版本
         /// </summary>
-        [JsonProperty("DstVersion")]
+        [Newtonsoft.Json.JsonProperty("DstVersion")]
         public string DstVersion{ get; set; }
 
         /// <summary>
         /// 集群自定义参数
         /// </summary>
-        [JsonProperty("ExtraArgs")]
+        [Newtonsoft.Json.JsonProperty("ExtraArgs")]
         public ClusterExtraArgs ExtraArgs{ get; set; }
 
         /// <summary>
         /// 可容忍的最大不可用pod数目。默认0
         /// </summary>
-        [JsonProperty("MaxNotReadyPercent")]
+        [Newtonsoft.Json.JsonProperty("MaxNotReadyPercent")]
         public float? MaxNotReadyPercent{ get; set; }
 
         /// <summary>
         /// 是否跳过预检查阶段，默认false
         /// </summary>
-        [JsonProperty("SkipPreCheck")]
+        [Newtonsoft.Json.JsonProperty("SkipPreCheck")]
         public bool? SkipPreCheck{ get; set; }
 
 

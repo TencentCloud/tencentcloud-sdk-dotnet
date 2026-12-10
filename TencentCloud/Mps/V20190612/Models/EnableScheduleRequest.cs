@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableScheduleRequest : AbstractModel
+    public class EnableScheduleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 编排唯一标识。
         /// </summary>
-        [JsonProperty("ScheduleId")]
+        [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public long? ScheduleId{ get; set; }
 
 

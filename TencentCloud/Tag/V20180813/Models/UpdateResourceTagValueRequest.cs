@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateResourceTagValueRequest : AbstractModel
+    public class UpdateResourceTagValueRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源关联的标签键
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// 修改后的标签值
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// [ 资源六段式描述 ](https://cloud.tencent.com/document/product/598/10606)
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
 

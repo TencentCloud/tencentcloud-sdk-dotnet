@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteClusterGroupRequest : AbstractModel
+    public class DeleteClusterGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群组 ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>是否强制删除（Detach 模式）；false=Block（默认），true=Detach</p>
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
 

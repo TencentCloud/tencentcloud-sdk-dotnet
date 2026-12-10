@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerMount : AbstractModel
+    public class ContainerMount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 挂载类型 bind
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 宿主机路径
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 容器内路径
         /// </summary>
-        [JsonProperty("Destination")]
+        [Newtonsoft.Json.JsonProperty("Destination")]
         public string Destination{ get; set; }
 
         /// <summary>
         /// 模式
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 读写权限
         /// </summary>
-        [JsonProperty("RW")]
+        [Newtonsoft.Json.JsonProperty("RW")]
         public bool? RW{ get; set; }
 
         /// <summary>
         /// 传播类型
         /// </summary>
-        [JsonProperty("Propagation")]
+        [Newtonsoft.Json.JsonProperty("Propagation")]
         public string Propagation{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 驱动
         /// </summary>
-        [JsonProperty("Driver")]
+        [Newtonsoft.Json.JsonProperty("Driver")]
         public string Driver{ get; set; }
 
 

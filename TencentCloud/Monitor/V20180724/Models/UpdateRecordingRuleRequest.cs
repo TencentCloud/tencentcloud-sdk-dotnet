@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRecordingRuleRequest : AbstractModel
+    public class UpdateRecordingRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 聚合规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 聚合规则组内容，格式为 yaml，通过 base64 进行编码。
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// Prometheus 实例 ID(可通过 DescribePrometheusInstances 接口获取)
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Prometheus 聚合规则 ID(可通过 DescribeRecordingRules 接口获取)
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li>3=RuleDisabled</li>
         /// 默认状态码为 2 启用。
         /// </summary>
-        [JsonProperty("RuleState")]
+        [Newtonsoft.Json.JsonProperty("RuleState")]
         public long? RuleState{ get; set; }
 
 

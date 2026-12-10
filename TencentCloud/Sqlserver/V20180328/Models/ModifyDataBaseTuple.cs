@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDataBaseTuple : AbstractModel
+    public class ModifyDataBaseTuple : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要修改的订阅关系
         /// </summary>
-        [JsonProperty("DatabaseTuple")]
+        [Newtonsoft.Json.JsonProperty("DatabaseTuple")]
         public DatabaseTuple DatabaseTuple{ get; set; }
 
         /// <summary>
         /// 修改后的订阅关系。DeleteDataBasesTuple为false时有效
         /// </summary>
-        [JsonProperty("NewDatabaseTuple")]
+        [Newtonsoft.Json.JsonProperty("NewDatabaseTuple")]
         public DatabaseTuple NewDatabaseTuple{ get; set; }
 
         /// <summary>
         /// 是否删除订阅关系。此选项为true时，NewDatabaseTuple无效
         /// </summary>
-        [JsonProperty("DeleteDataBasesTuple")]
+        [Newtonsoft.Json.JsonProperty("DeleteDataBasesTuple")]
         public bool? DeleteDataBasesTuple{ get; set; }
 
 

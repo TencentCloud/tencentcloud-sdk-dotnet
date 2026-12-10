@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LibraDBClusterSrcInfo : AbstractModel
+    public class LibraDBClusterSrcInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源端类型
         /// </summary>
-        [JsonProperty("SrcInstanceType")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceType")]
         public string SrcInstanceType{ get; set; }
 
         /// <summary>
         /// 网络类型
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// 源端实例ID
         /// </summary>
-        [JsonProperty("SrcInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceId")]
         public string SrcInstanceId{ get; set; }
 
         /// <summary>
         /// 源端集群ID
         /// </summary>
-        [JsonProperty("SrcClusterId")]
+        [Newtonsoft.Json.JsonProperty("SrcClusterId")]
         public string SrcClusterId{ get; set; }
 
         /// <summary>
         /// 地址
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 源端sql_mode
         /// </summary>
-        [JsonProperty("SqlMode")]
+        [Newtonsoft.Json.JsonProperty("SqlMode")]
         public string SqlMode{ get; set; }
 
         /// <summary>
         /// 源端应用id
         /// </summary>
-        [JsonProperty("SrcAppId")]
+        [Newtonsoft.Json.JsonProperty("SrcAppId")]
         public long? SrcAppId{ get; set; }
 
         /// <summary>
         /// 源端账号
         /// </summary>
-        [JsonProperty("SrcUin")]
+        [Newtonsoft.Json.JsonProperty("SrcUin")]
         public string SrcUin{ get; set; }
 
         /// <summary>
         /// 源端子账号
         /// </summary>
-        [JsonProperty("SrcSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SrcSubAccountUin")]
         public string SrcSubAccountUin{ get; set; }
 
         /// <summary>
         /// 账号
         /// </summary>
-        [JsonProperty("AccountMode")]
+        [Newtonsoft.Json.JsonProperty("AccountMode")]
         public string AccountMode{ get; set; }
 
         /// <summary>
         /// 源端实例地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 对源端实例的操作
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallbackWorkflowToolNodeRequest : AbstractModel
+    public class CallbackWorkflowToolNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ADP调用外部API时,通过HTTP Header(X-ADP-Callback-Token)传递回调CallbackToken
         /// </summary>
-        [JsonProperty("CallbackToken")]
+        [Newtonsoft.Json.JsonProperty("CallbackToken")]
         public string CallbackToken{ get; set; }
 
         /// <summary>
         /// 回调结果,可选,为JSON字符串
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 登录用户主账号(集成商模式必填)
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// 登录用户子账号(集成商模式必填)
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("AppBizId")]
+        [Newtonsoft.Json.JsonProperty("AppBizId")]
         public string AppBizId{ get; set; }
 
 

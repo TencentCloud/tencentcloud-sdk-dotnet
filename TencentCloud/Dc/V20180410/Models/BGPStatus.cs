@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BGPStatus : AbstractModel
+    public class BGPStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯侧主互联IP BGP状态
         /// </summary>
-        [JsonProperty("TencentAddressBgpState")]
+        [Newtonsoft.Json.JsonProperty("TencentAddressBgpState")]
         public string TencentAddressBgpState{ get; set; }
 
         /// <summary>
         /// 腾讯侧备互联IP BGP状态
         /// </summary>
-        [JsonProperty("TencentBackupAddressBgpState")]
+        [Newtonsoft.Json.JsonProperty("TencentBackupAddressBgpState")]
         public string TencentBackupAddressBgpState{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MongoDBProcessItem : AbstractModel
+    public class MongoDBProcessItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否内部IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsInternalIp")]
+        [Newtonsoft.Json.JsonProperty("IsInternalIp")]
         public bool? IsInternalIp{ get; set; }
 
         /// <summary>
         /// 语句类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 语句详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 节点ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceNodeId")]
+        [Newtonsoft.Json.JsonProperty("InstanceNodeId")]
         public string InstanceNodeId{ get; set; }
 
         /// <summary>
         /// 客户端ip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 运行时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public float? Time{ get; set; }
 
         /// <summary>
@@ -71,28 +69,28 @@ namespace TencentCloud.Dbbrain.V20210527.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// 分片名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShardName")]
+        [Newtonsoft.Json.JsonProperty("ShardName")]
         public string ShardName{ get; set; }
 
         /// <summary>
         /// 用户
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 数据库
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DB")]
+        [Newtonsoft.Json.JsonProperty("DB")]
         public string DB{ get; set; }
 
 

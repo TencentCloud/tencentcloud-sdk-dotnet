@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAsrHotwordsRequest : AbstractModel
+    public class DescribeAsrHotwordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要查询的热词库 id
         /// **注意：HotwordsId 与 Name 必须选择填写一个，如果同时填写，HotwordsId 优先级高于 Name**
         /// </summary>
-        [JsonProperty("HotwordsId")]
+        [Newtonsoft.Json.JsonProperty("HotwordsId")]
         public string HotwordsId{ get; set; }
 
         /// <summary>
         /// 热词库名称，
         /// **注意：HotwordsId 与 Name 必须选择填写一个，如果同时填写，HotwordsId 优先级高于 Name**
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 分页偏移量，默认值：0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回记录条数，默认值：10，最大值：100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - Weight：权重排序
         /// - Lexical：热词文本排序
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 热词排序顺序 0：升序（默认） 1：降序
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public ulong? OrderType{ get; set; }
 
 

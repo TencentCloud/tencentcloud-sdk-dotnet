@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateReleaseRequest : AbstractModel
+    public class CreateReleaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>应用分享访问控制配置</p>
         /// </summary>
-        [JsonProperty("AppShareAccessControl")]
+        [Newtonsoft.Json.JsonProperty("AppShareAccessControl")]
         public AppShareAccessControl AppShareAccessControl{ get; set; }
 
         /// <summary>
         /// <p>渠道ID列表</p>
         /// </summary>
-        [JsonProperty("ChannelIdList")]
+        [Newtonsoft.Json.JsonProperty("ChannelIdList")]
         public string[] ChannelIdList{ get; set; }
 
         /// <summary>
         /// <p>企业共享配置</p>
         /// </summary>
-        [JsonProperty("CorpShareConfig")]
+        [Newtonsoft.Json.JsonProperty("CorpShareConfig")]
         public CorpShareConfig CorpShareConfig{ get; set; }
 
         /// <summary>
         /// <p>发布描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>将默认知识库中，仅调试生效的知识批量变更为&quot;调试/发布都生效&quot;</p>
         /// </summary>
-        [JsonProperty("IsDevToRelease")]
+        [Newtonsoft.Json.JsonProperty("IsDevToRelease")]
         public bool? IsDevToRelease{ get; set; }
 
         /// <summary>
         /// <p>是否同步发布为应用模板</p>
         /// </summary>
-        [JsonProperty("IsPublishAsTemplate")]
+        [Newtonsoft.Json.JsonProperty("IsPublishAsTemplate")]
         public bool? IsPublishAsTemplate{ get; set; }
 
         /// <summary>
         /// <p>portal配置</p>
         /// </summary>
-        [JsonProperty("PortalShareConfig")]
+        [Newtonsoft.Json.JsonProperty("PortalShareConfig")]
         public PortalShareConfig PortalShareConfig{ get; set; }
 
         /// <summary>
         /// <p>A2A配置</p>
         /// </summary>
-        [JsonProperty("A2AConfig")]
+        [Newtonsoft.Json.JsonProperty("A2AConfig")]
         public A2AConfig A2AConfig{ get; set; }
 
 

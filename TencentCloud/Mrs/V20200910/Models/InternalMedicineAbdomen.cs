@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternalMedicineAbdomen : AbstractModel
+    public class InternalMedicineAbdomen : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内科腹部小结
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public KeyValueItem Text{ get; set; }
 
         /// <summary>
         /// 肝脏
         /// </summary>
-        [JsonProperty("Liver")]
+        [Newtonsoft.Json.JsonProperty("Liver")]
         public InternalMedicineAbdomenLiver Liver{ get; set; }
 
         /// <summary>
         /// 胆囊
         /// </summary>
-        [JsonProperty("GallBladder")]
+        [Newtonsoft.Json.JsonProperty("GallBladder")]
         public InternalMedicineAbdomenGallBladder GallBladder{ get; set; }
 
         /// <summary>
         /// 胰腺
         /// </summary>
-        [JsonProperty("Pancreas")]
+        [Newtonsoft.Json.JsonProperty("Pancreas")]
         public InternalMedicineAbdomenPancreas Pancreas{ get; set; }
 
         /// <summary>
         /// 脾脏
         /// </summary>
-        [JsonProperty("Spleen")]
+        [Newtonsoft.Json.JsonProperty("Spleen")]
         public InternalMedicineAbdomenSpleen Spleen{ get; set; }
 
         /// <summary>
         /// 肾脏
         /// </summary>
-        [JsonProperty("Kidney")]
+        [Newtonsoft.Json.JsonProperty("Kidney")]
         public InternalMedicineAbdomenKidney Kidney{ get; set; }
 
         /// <summary>
         /// 腹部其他
         /// </summary>
-        [JsonProperty("Others")]
+        [Newtonsoft.Json.JsonProperty("Others")]
         public KeyValueItem[] Others{ get; set; }
 
 

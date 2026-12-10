@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCollationTimeZoneRequest : AbstractModel
+    public class DescribeCollationTimeZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 购买实例的宿主机类型，PM-物理机, CLOUD_PREMIUM-云服务器高性能云盘，
         /// CLOUD_SSD-云服务器SSD云盘,CLOUD_HSSD-云服务器加强型SSD云盘，CLOUD_TSSD-云服务器极速型SSD云盘，CLOUD_BSSD-云服务器通用型SSD云盘,CLOUD_BASIC-云服务器云硬盘，默认取值PM
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// 购买实例版本号
         /// </summary>
-        [JsonProperty("DBVersion")]
+        [Newtonsoft.Json.JsonProperty("DBVersion")]
         public string DBVersion{ get; set; }
 
 

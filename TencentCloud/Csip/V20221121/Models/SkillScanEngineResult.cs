@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillScanEngineResult : AbstractModel
+    public class SkillScanEngineResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// AI：AI 引擎
         /// STATIC：静态分析引擎
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string ScanType{ get; set; }
 
         /// <summary>
         /// 命中规则列表
         /// </summary>
-        [JsonProperty("RuleList")]
+        [Newtonsoft.Json.JsonProperty("RuleList")]
         public SkillScanRuleHit[] RuleList{ get; set; }
 
 

@@ -17,138 +17,136 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Subnet : AbstractModel
+    public class Subnet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC实例ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网实例ID，例如：subnet-bthucmmy。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 子网名称。
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// 子网的 IPv4 CIDR。
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 是否默认子网。
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// 是否开启广播。
         /// </summary>
-        [JsonProperty("EnableBroadcast")]
+        [Newtonsoft.Json.JsonProperty("EnableBroadcast")]
         public bool? EnableBroadcast{ get; set; }
 
         /// <summary>
         /// 路由表实例ID，例如：rtb-l2h8d7c2。
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 可用IP数。
         /// </summary>
-        [JsonProperty("AvailableIpAddressCount")]
+        [Newtonsoft.Json.JsonProperty("AvailableIpAddressCount")]
         public ulong? AvailableIpAddressCount{ get; set; }
 
         /// <summary>
         /// 子网的 IPv6 CIDR。
         /// </summary>
-        [JsonProperty("Ipv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrBlock")]
         public string Ipv6CidrBlock{ get; set; }
 
         /// <summary>
         /// 关联ACLID
         /// </summary>
-        [JsonProperty("NetworkAclId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclId")]
         public string NetworkAclId{ get; set; }
 
         /// <summary>
         /// 是否为 SNAT 地址池子网。
         /// </summary>
-        [JsonProperty("IsRemoteVpcSnat")]
+        [Newtonsoft.Json.JsonProperty("IsRemoteVpcSnat")]
         public bool? IsRemoteVpcSnat{ get; set; }
 
         /// <summary>
         /// 标签键值对。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// 所在区域
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 可用区名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 实例数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
         /// VPC的 IPv4 CIDR。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// VPC的 IPv6 CIDR。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcIpv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcIpv6CidrBlock")]
         public string VpcIpv6CidrBlock{ get; set; }
 
         /// <summary>
         /// 地域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 运营商类型。'CMCC'-中国移动, 'CTCC'-中国电信, 'CUCC'-中国联调	
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ISPType")]
+        [Newtonsoft.Json.JsonProperty("ISPType")]
         public string ISPType{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExecutorGroupMetricRequest : AbstractModel
+    public class DescribeExecutorGroupMetricRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行资源组id
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
         /// <summary>
         /// 使用趋势开始时间(毫秒)
         /// </summary>
-        [JsonProperty("TrendStartTime")]
+        [Newtonsoft.Json.JsonProperty("TrendStartTime")]
         public long? TrendStartTime{ get; set; }
 
         /// <summary>
         /// 使用趋势结束时间(毫秒)
         /// </summary>
-        [JsonProperty("TrendEndTime")]
+        [Newtonsoft.Json.JsonProperty("TrendEndTime")]
         public long? TrendEndTime{ get; set; }
 
         /// <summary>
         /// 执行资源组类型
         /// </summary>
-        [JsonProperty("ExecutorGroupType")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupType")]
         public string ExecutorGroupType{ get; set; }
 
         /// <summary>
         /// 执行资源类型
         /// </summary>
-        [JsonProperty("ExecutorResourceType")]
+        [Newtonsoft.Json.JsonProperty("ExecutorResourceType")]
         public string ExecutorResourceType{ get; set; }
 
         /// <summary>
         /// 执行机ID
         /// </summary>
-        [JsonProperty("LoaderId")]
+        [Newtonsoft.Json.JsonProperty("LoaderId")]
         public string LoaderId{ get; set; }
 
         /// <summary>
         /// 指标维度
         /// </summary>
-        [JsonProperty("MetricType")]
+        [Newtonsoft.Json.JsonProperty("MetricType")]
         public string MetricType{ get; set; }
 
         /// <summary>
         /// 指标采集粒度
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public long? Granularity{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiGuardContent : AbstractModel
+    public class ApiGuardContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>prompt</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
 

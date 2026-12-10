@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerlessDi : AbstractModel
+    public class ServerlessDi : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据链路采集源类型，如cvm_collector、tke_collector
         /// </summary>
-        [JsonProperty("DiSourceType")]
+        [Newtonsoft.Json.JsonProperty("DiSourceType")]
         public string DiSourceType{ get; set; }
 
         /// <summary>
         /// cvm数据源
         /// </summary>
-        [JsonProperty("DiSourceCvm")]
+        [Newtonsoft.Json.JsonProperty("DiSourceCvm")]
         public DiSourceCvm DiSourceCvm{ get; set; }
 
         /// <summary>
         /// tke数据源
         /// </summary>
-        [JsonProperty("DiSourceTke")]
+        [Newtonsoft.Json.JsonProperty("DiSourceTke")]
         public DiSourceTke DiSourceTke{ get; set; }
 
 

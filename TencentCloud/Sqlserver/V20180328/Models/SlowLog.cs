@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLog : AbstractModel
+    public class SlowLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 慢查询日志文件唯一标识
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 文件生成的开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 文件生成的结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 文件大小（KB）
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 文件中log条数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 内网下载地址
         /// </summary>
-        [JsonProperty("InternalAddr")]
+        [Newtonsoft.Json.JsonProperty("InternalAddr")]
         public string InternalAddr{ get; set; }
 
         /// <summary>
         /// 外网下载地址
         /// </summary>
-        [JsonProperty("ExternalAddr")]
+        [Newtonsoft.Json.JsonProperty("ExternalAddr")]
         public string ExternalAddr{ get; set; }
 
         /// <summary>
         /// 状态（1成功 2失败）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Spec : AbstractModel
+    public class Spec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SPARK 资源规格（CU 维度）；MajorType=SPARK 时必填，其余引擎字段须为空。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Spark")]
+        [Newtonsoft.Json.JsonProperty("Spark")]
         public SparkJobSpec Spark{ get; set; }
 
 

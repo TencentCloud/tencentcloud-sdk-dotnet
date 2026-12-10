@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaintenanceExclusion : AbstractModel
+    public class MaintenanceExclusion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 维护排除项名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 维护排除项开始时间
         /// </summary>
-        [JsonProperty("StartAt")]
+        [Newtonsoft.Json.JsonProperty("StartAt")]
         public string StartAt{ get; set; }
 
         /// <summary>
         /// 维护排除项结束时间
         /// </summary>
-        [JsonProperty("EndAt")]
+        [Newtonsoft.Json.JsonProperty("EndAt")]
         public string EndAt{ get; set; }
 
         /// <summary>
         /// 维护排除项ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternetAccessible : AbstractModel
+    public class InternetAccessible : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>按流量包付费：TRAFFIC_POSTPAID_BY_HOUR</li>
         /// <li>按带宽付费： BANDWIDTH_POSTPAID_BY_HOUR</li>
         /// </summary>
-        [JsonProperty("InternetChargeType")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeType")]
         public string InternetChargeType{ get; set; }
 
         /// <summary>
         /// 公网出带宽上限，单位：Mbps。
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 是否分配公网 IP。
         /// </summary>
-        [JsonProperty("PublicIpAssigned")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAssigned")]
         public bool? PublicIpAssigned{ get; set; }
 
 

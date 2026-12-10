@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWVDBConfig : AbstractModel
+    public class AIGWVDBConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>请求地址</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>API key</p>
         /// </summary>
-        [JsonProperty("ApiKey")]
+        [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
 
         /// <summary>
         /// <p>vdb 数据库</p>
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// <p>vdb 账号</p>
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// <p>向量数据库类型</p><p>枚举值：</p><ul><li>ExternalVDB： 固定为外部VDB集群</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>VDB 引用ID</p>
         /// </summary>
-        [JsonProperty("VDBConfigId")]
+        [Newtonsoft.Json.JsonProperty("VDBConfigId")]
         public string VDBConfigId{ get; set; }
 
         /// <summary>
         /// <p>VDB 引用配置名称</p>
         /// </summary>
-        [JsonProperty("VDBConfigName")]
+        [Newtonsoft.Json.JsonProperty("VDBConfigName")]
         public string VDBConfigName{ get; set; }
 
 

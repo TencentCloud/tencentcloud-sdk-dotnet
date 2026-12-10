@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Drm.V20181115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEncryptKeysRequest : AbstractModel
+    public class CreateEncryptKeysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 使用的DRM方案类型，接口取值WIDEVINE、FAIRPLAY、NORMALAES。
         /// </summary>
-        [JsonProperty("DrmType")]
+        [Newtonsoft.Json.JsonProperty("DrmType")]
         public string DrmType{ get; set; }
 
         /// <summary>
         /// 设置的加密密钥列表。
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public KeyParam[] Keys{ get; set; }
 
         /// <summary>
         /// 一个加密内容的唯一标识。
         /// </summary>
-        [JsonProperty("ContentId")]
+        [Newtonsoft.Json.JsonProperty("ContentId")]
         public string ContentId{ get; set; }
 
         /// <summary>
         /// 内容类型。接口取值VodVideo,LiveVideo。
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstancePostData : AbstractModel
+    public class CreateInstancePostData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CreateInstancePre返回固定为0，不能作为CheckTaskStatus的查询条件。只是为了保证和后台数据结构对齐。</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
         /// <summary>
         /// <p>订单号列表</p>
         /// </summary>
-        [JsonProperty("DealNames")]
+        [Newtonsoft.Json.JsonProperty("DealNames")]
         public string[] DealNames{ get; set; }
 
         /// <summary>
         /// <p>ckafka集群实例Id，当购买多个实例时，默认返回购买的第一个实例 id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>订单和购买实例对应映射列表</p>
         /// </summary>
-        [JsonProperty("DealNameInstanceIdMapping")]
+        [Newtonsoft.Json.JsonProperty("DealNameInstanceIdMapping")]
         public DealInstanceDTO[] DealNameInstanceIdMapping{ get; set; }
 
         /// <summary>
         /// <p>CAM鉴权返回的eventId</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
 

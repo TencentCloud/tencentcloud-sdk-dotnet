@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelDatasetMetrics : AbstractModel
+    public class ModelDatasetMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评测集索引，从1开始
         /// </summary>
-        [JsonProperty("DatasetIndex")]
+        [Newtonsoft.Json.JsonProperty("DatasetIndex")]
         public ulong? DatasetIndex{ get; set; }
 
         /// <summary>
         /// 该模型在该数据集上的分数
         /// </summary>
-        [JsonProperty("DatasetScore")]
+        [Newtonsoft.Json.JsonProperty("DatasetScore")]
         public float? DatasetScore{ get; set; }
 
         /// <summary>
         /// 该分数是否无效
         /// </summary>
-        [JsonProperty("IsScoreInvalid")]
+        [Newtonsoft.Json.JsonProperty("IsScoreInvalid")]
         public bool? IsScoreInvalid{ get; set; }
 
         /// <summary>
         /// 这个评测集占模型总分的权重，0~1的数字
         /// </summary>
-        [JsonProperty("DatasetWeight")]
+        [Newtonsoft.Json.JsonProperty("DatasetWeight")]
         public float? DatasetWeight{ get; set; }
 
         /// <summary>
         /// 该模型在该数据集下的所有指标和权重
         /// </summary>
-        [JsonProperty("MetricsAndWeights")]
+        [Newtonsoft.Json.JsonProperty("MetricsAndWeights")]
         public JudgedMetricAndWeight[] MetricsAndWeights{ get; set; }
 
         /// <summary>
         /// 失败的错误码
         /// </summary>
-        [JsonProperty("FailureCode")]
+        [Newtonsoft.Json.JsonProperty("FailureCode")]
         public string FailureCode{ get; set; }
 
         /// <summary>
         /// 失败的错误信息
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
         /// <summary>
         /// 透传对应模型、对应数据集的（Subject 为 `MODEL_DATASET`） Event 的 Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 数据集名称
         /// </summary>
-        [JsonProperty("DatasetName")]
+        [Newtonsoft.Json.JsonProperty("DatasetName")]
         public string DatasetName{ get; set; }
 
         /// <summary>
         /// 数据集类型
         /// </summary>
-        [JsonProperty("DatasetType")]
+        [Newtonsoft.Json.JsonProperty("DatasetType")]
         public string DatasetType{ get; set; }
 
 

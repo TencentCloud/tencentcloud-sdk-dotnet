@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackupRequest : AbstractModel
+    public class CreateBackupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份策略(0-实例备份 1-多库备份)
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public long? Strategy{ get; set; }
 
         /// <summary>
         /// 需要备份库名的列表(多库备份才填写)
         /// </summary>
-        [JsonProperty("DBNames")]
+        [Newtonsoft.Json.JsonProperty("DBNames")]
         public string[] DBNames{ get; set; }
 
         /// <summary>
         /// 实例ID，形如mssql-i1z41iwd
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 备份名称，若不填则自动生成“实例ID_备份开始时间戳”
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
         /// <summary>
         /// 备份存储策略 0-跟随自定义备份保留策略 1-跟随实例生命周期直到实例下线，默认取值0
         /// </summary>
-        [JsonProperty("StorageStrategy")]
+        [Newtonsoft.Json.JsonProperty("StorageStrategy")]
         public long? StorageStrategy{ get; set; }
 
 

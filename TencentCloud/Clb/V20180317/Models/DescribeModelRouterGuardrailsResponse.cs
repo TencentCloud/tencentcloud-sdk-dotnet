@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelRouterGuardrailsResponse : AbstractModel
+    public class DescribeModelRouterGuardrailsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前已关联的 Guardrail 防护配置列表。</p><p>当前最多返回 1 个元素。</p>
         /// </summary>
-        [JsonProperty("Guardrails")]
+        [Newtonsoft.Json.JsonProperty("Guardrails")]
         public GuardrailConfig[] Guardrails{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

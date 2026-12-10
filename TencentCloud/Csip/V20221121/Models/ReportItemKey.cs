@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportItemKey : AbstractModel
+    public class ReportItemKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志Id列表
         /// </summary>
-        [JsonProperty("TaskLogList")]
+        [Newtonsoft.Json.JsonProperty("TaskLogList")]
         public string[] TaskLogList{ get; set; }
 
 

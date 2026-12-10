@@ -17,98 +17,96 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmRiskCount : AbstractModel
+    public class DspmRiskCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待处理风险个数</p>
         /// </summary>
-        [JsonProperty("UnprocessedRisk")]
+        [Newtonsoft.Json.JsonProperty("UnprocessedRisk")]
         public long? UnprocessedRisk{ get; set; }
 
         /// <summary>
         /// <p>配置风险个数</p>
         /// </summary>
-        [JsonProperty("ConfigurationRisk")]
+        [Newtonsoft.Json.JsonProperty("ConfigurationRisk")]
         [System.Obsolete]
         public long? ConfigurationRisk{ get; set; }
 
         /// <summary>
         /// <p>基线风险个数</p>
         /// </summary>
-        [JsonProperty("BaselineDeviation")]
+        [Newtonsoft.Json.JsonProperty("BaselineDeviation")]
         [System.Obsolete]
         public long? BaselineDeviation{ get; set; }
 
         /// <summary>
         /// <p>泄露风险个数</p>
         /// </summary>
-        [JsonProperty("LeakDetection")]
+        [Newtonsoft.Json.JsonProperty("LeakDetection")]
         [System.Obsolete]
         public long? LeakDetection{ get; set; }
 
         /// <summary>
         /// <p>SQL行为异常风险个数</p>
         /// </summary>
-        [JsonProperty("SQLBehaviorAnomaly")]
+        [Newtonsoft.Json.JsonProperty("SQLBehaviorAnomaly")]
         public long? SQLBehaviorAnomaly{ get; set; }
 
         /// <summary>
         /// <p>权限异常风险个数</p>
         /// </summary>
-        [JsonProperty("PermissionAnomaly")]
+        [Newtonsoft.Json.JsonProperty("PermissionAnomaly")]
         public long? PermissionAnomaly{ get; set; }
 
         /// <summary>
         /// <p>登录行为异常风险个数</p>
         /// </summary>
-        [JsonProperty("LoginBehaviorAnomaly")]
+        [Newtonsoft.Json.JsonProperty("LoginBehaviorAnomaly")]
         public long? LoginBehaviorAnomaly{ get; set; }
 
         /// <summary>
         /// <p>攻击面风险个数</p>
         /// </summary>
-        [JsonProperty("AttackSurfaceRisk")]
+        [Newtonsoft.Json.JsonProperty("AttackSurfaceRisk")]
         public long? AttackSurfaceRisk{ get; set; }
 
         /// <summary>
         /// <p>账号敏感操作个数</p>
         /// </summary>
-        [JsonProperty("AccountSensitiveOperation")]
+        [Newtonsoft.Json.JsonProperty("AccountSensitiveOperation")]
         public long? AccountSensitiveOperation{ get; set; }
 
         /// <summary>
         /// <p>待处理告警个数</p>
         /// </summary>
-        [JsonProperty("UnprocessedAlarm")]
+        [Newtonsoft.Json.JsonProperty("UnprocessedAlarm")]
         public long? UnprocessedAlarm{ get; set; }
 
         /// <summary>
         /// <p>新增事件告警</p>
         /// </summary>
-        [JsonProperty("NumOfNewAlarmEvent")]
+        [Newtonsoft.Json.JsonProperty("NumOfNewAlarmEvent")]
         public long? NumOfNewAlarmEvent{ get; set; }
 
         /// <summary>
         /// <p>新增配置风险</p>
         /// </summary>
-        [JsonProperty("NumOfNewConfigRisk")]
+        [Newtonsoft.Json.JsonProperty("NumOfNewConfigRisk")]
         public long? NumOfNewConfigRisk{ get; set; }
 
         /// <summary>
         /// <p>账号风险条数</p>
         /// </summary>
-        [JsonProperty("AccountRisk")]
+        [Newtonsoft.Json.JsonProperty("AccountRisk")]
         public long? AccountRisk{ get; set; }
 
         /// <summary>
         /// <p>配置风险条数</p>
         /// </summary>
-        [JsonProperty("ConfigRisk")]
+        [Newtonsoft.Json.JsonProperty("ConfigRisk")]
         public long? ConfigRisk{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PasswordSetting : AbstractModel
+    public class PasswordSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 密码最小长度，8-20，默认8。
         /// </summary>
-        [JsonProperty("MinLength")]
+        [Newtonsoft.Json.JsonProperty("MinLength")]
         public ulong? MinLength{ get; set; }
 
         /// <summary>
         /// 密码复杂度，0不限制，1包含字母和数字，2至少包括大写字母、小写字母、数字、特殊符号，默认2。
         /// </summary>
-        [JsonProperty("Complexity")]
+        [Newtonsoft.Json.JsonProperty("Complexity")]
         public ulong? Complexity{ get; set; }
 
         /// <summary>
         /// 密码有效期，0不限制，30天，90天，180天。
         /// </summary>
-        [JsonProperty("ValidTerm")]
+        [Newtonsoft.Json.JsonProperty("ValidTerm")]
         public ulong? ValidTerm{ get; set; }
 
         /// <summary>
         /// 检查最近n次密码设置是否存在相同密码，2-10，默认5。
         /// </summary>
-        [JsonProperty("CheckHistory")]
+        [Newtonsoft.Json.JsonProperty("CheckHistory")]
         public ulong? CheckHistory{ get; set; }
 
 

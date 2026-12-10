@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisasterRecoverGroup : AbstractModel
+    public class DisasterRecoverGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>置放群组ID</p>
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupId")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupId")]
         public string DisasterRecoverGroupId{ get; set; }
 
         /// <summary>
         /// <p>置放群组名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>置放群组类型</p><p>枚举值：</p><ul><li>HOST： 物理机</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>置放群组状态</p><p>枚举值：</p><ul><li>Creating： 创建中</li><li>Available： 正常可使用</li><li>CreateFailed： 创建失败</li><li>Deleting： 删除中</li><li>Modifying： 变更中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>置放群组内最大容纳节点数</p>
         /// </summary>
-        [JsonProperty("NodeQuotaTotal")]
+        [Newtonsoft.Json.JsonProperty("NodeQuotaTotal")]
         public ulong? NodeQuotaTotal{ get; set; }
 
         /// <summary>
         /// <p>置放群组内当前节点数</p>
         /// </summary>
-        [JsonProperty("CurrentNum")]
+        [Newtonsoft.Json.JsonProperty("CurrentNum")]
         public ulong? CurrentNum{ get; set; }
 
         /// <summary>
         /// <p>亲和度</p><p>取值范围：[1, 10]</p>
         /// </summary>
-        [JsonProperty("Affinity")]
+        [Newtonsoft.Json.JsonProperty("Affinity")]
         public ulong? Affinity{ get; set; }
 
         /// <summary>
         /// <p>置放群组策略</p><p>枚举值：</p><ul><li>SPREAD： 分散置放群组</li></ul>
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public string Strategy{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>标签信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>置放群组内 DB Custom 节点数量</p>
         /// </summary>
-        [JsonProperty("NodeIds")]
+        [Newtonsoft.Json.JsonProperty("NodeIds")]
         public string[] NodeIds{ get; set; }
 
 

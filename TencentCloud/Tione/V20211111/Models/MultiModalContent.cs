@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiModalContent : AbstractModel
+    public class MultiModalContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对话类型，text表示文本对话内容，image_url表示图片对话内容
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 文本对话内容，当Type为text时需要填写该值
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 图片对话内容，当Type为image_url时需要填写该值
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public ImageUrl ImageUrl{ get; set; }
 
 

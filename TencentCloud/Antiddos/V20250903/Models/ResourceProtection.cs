@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceProtection : AbstractModel
+    public class ResourceProtection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>防护资源的资源六段式标识。</p>
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// <p>该资源绑定的防护实例 ID。</p>
         /// </summary>
-        [JsonProperty("ProtectionId")]
+        [Newtonsoft.Json.JsonProperty("ProtectionId")]
         public string ProtectionId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskObjectResultItem : AbstractModel
+    public class AiRecognitionTaskObjectResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别的物体名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 物体出现的片段列表。
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public AiRecognitionTaskObjectSeqmentItem[] SegmentSet{ get; set; }
 
 

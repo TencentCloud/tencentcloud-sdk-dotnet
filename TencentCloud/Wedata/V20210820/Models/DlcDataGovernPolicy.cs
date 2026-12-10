@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcDataGovernPolicy : AbstractModel
+    public class DlcDataGovernPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据排布治理项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RewriteDataPolicy")]
+        [Newtonsoft.Json.JsonProperty("RewriteDataPolicy")]
         public DlcRewriteDataInfo RewriteDataPolicy{ get; set; }
 
         /// <summary>
         /// 快照过期治理项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpiredSnapshotsPolicy")]
+        [Newtonsoft.Json.JsonProperty("ExpiredSnapshotsPolicy")]
         public DlcExpiredSnapshotsInfo ExpiredSnapshotsPolicy{ get; set; }
 
         /// <summary>
         /// 移除孤立文件治理项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RemoveOrphanFilesPolicy")]
+        [Newtonsoft.Json.JsonProperty("RemoveOrphanFilesPolicy")]
         public DlcRemoveOrphanFilesInfo RemoveOrphanFilesPolicy{ get; set; }
 
         /// <summary>
         /// 合并元数据Manifests治理项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MergeManifestsPolicy")]
+        [Newtonsoft.Json.JsonProperty("MergeManifestsPolicy")]
         public DlcMergeManifestsInfo MergeManifestsPolicy{ get; set; }
 
         /// <summary>
         /// 是否集成库规则：default（默认继承）、none（不继承）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InheritDataBase")]
+        [Newtonsoft.Json.JsonProperty("InheritDataBase")]
         public string InheritDataBase{ get; set; }
 
         /// <summary>
         /// 治理规则类型，Customize: 自定义；Intelligence: 智能治理
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// 治理引擎
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GovernEngine")]
+        [Newtonsoft.Json.JsonProperty("GovernEngine")]
         public string GovernEngine{ get; set; }
 
 

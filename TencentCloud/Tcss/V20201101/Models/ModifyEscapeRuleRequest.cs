@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEscapeRuleRequest : AbstractModel
+    public class ModifyEscapeRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要修改的数组
         /// </summary>
-        [JsonProperty("RuleSet")]
+        [Newtonsoft.Json.JsonProperty("RuleSet")]
         public EscapeRuleEnabled[] RuleSet{ get; set; }
 
 

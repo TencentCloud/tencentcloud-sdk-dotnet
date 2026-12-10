@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleInstanceRelation : AbstractModel
+    public class RuleInstanceRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源实例的IP
         /// </summary>
-        [JsonProperty("EipList")]
+        [Newtonsoft.Json.JsonProperty("EipList")]
         public string[] EipList{ get; set; }
 
         /// <summary>
         /// 资源实例的ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 资源实例的Cname
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
 

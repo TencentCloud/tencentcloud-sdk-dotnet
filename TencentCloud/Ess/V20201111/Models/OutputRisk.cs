@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputRisk : AbstractModel
+    public class OutputRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同审查风险结果ID
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
         /// <summary>
         /// 风险名称
         /// </summary>
-        [JsonProperty("RiskName")]
+        [Newtonsoft.Json.JsonProperty("RiskName")]
         public string RiskName{ get; set; }
 
         /// <summary>
         /// 风险描述
         /// </summary>
-        [JsonProperty("RiskDescription")]
+        [Newtonsoft.Json.JsonProperty("RiskDescription")]
         public string RiskDescription{ get; set; }
 
         /// <summary>
@@ -51,91 +49,91 @@ namespace TencentCloud.Ess.V20201111.Models
         ///     <li>**NORMAL** - 风险</li>   
         /// </ul>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// 风险建议
         /// </summary>
-        [JsonProperty("RiskAdvice")]
+        [Newtonsoft.Json.JsonProperty("RiskAdvice")]
         public string RiskAdvice{ get; set; }
 
         /// <summary>
         /// 风险评估
         /// </summary>
-        [JsonProperty("RiskPresentation")]
+        [Newtonsoft.Json.JsonProperty("RiskPresentation")]
         public string[] RiskPresentation{ get; set; }
 
         /// <summary>
         /// PDF风险原文内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 审查出的PDF段落位置信息
         /// </summary>
-        [JsonProperty("Positions")]
+        [Newtonsoft.Json.JsonProperty("Positions")]
         public PositionInfo[] Positions{ get; set; }
 
         /// <summary>
         /// 是否已修订
         /// </summary>
-        [JsonProperty("IsMark")]
+        [Newtonsoft.Json.JsonProperty("IsMark")]
         public bool? IsMark{ get; set; }
 
         /// <summary>
         /// 是否已忽略
         /// </summary>
-        [JsonProperty("IsIgnore")]
+        [Newtonsoft.Json.JsonProperty("IsIgnore")]
         public bool? IsIgnore{ get; set; }
 
         /// <summary>
         /// 审查依据
         /// </summary>
-        [JsonProperty("RiskBasis")]
+        [Newtonsoft.Json.JsonProperty("RiskBasis")]
         public string RiskBasis{ get; set; }
 
         /// <summary>
         /// 风险等级id。1 为最高风险等级，0 为最低风险等级，从[2,n]数字越大风险等级逐渐降低。
         /// </summary>
-        [JsonProperty("RiskLevelId")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelId")]
         public long? RiskLevelId{ get; set; }
 
         /// <summary>
         /// 风险标签
         /// </summary>
-        [JsonProperty("RiskLabels")]
+        [Newtonsoft.Json.JsonProperty("RiskLabels")]
         public string[] RiskLabels{ get; set; }
 
         /// <summary>
         /// 风险来源 0:模型标注的风险 1:人工标注的风险
         /// </summary>
-        [JsonProperty("RiskOrigin")]
+        [Newtonsoft.Json.JsonProperty("RiskOrigin")]
         public long? RiskOrigin{ get; set; }
 
         /// <summary>
         /// 创建人
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 创建人ID
         /// </summary>
-        [JsonProperty("CreatorId")]
+        [Newtonsoft.Json.JsonProperty("CreatorId")]
         public string CreatorId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public long? CreatedOn{ get; set; }
 
         /// <summary>
         /// 风险等级别名
         /// </summary>
-        [JsonProperty("RiskLevelAliasName")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelAliasName")]
         public string RiskLevelAliasName{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Event : AbstractModel
+    public class Event : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// pod名称
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// 事件原因内容
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 事件类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 事件出现次数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 事件第一次出现时间
         /// </summary>
-        [JsonProperty("FirstTimestamp")]
+        [Newtonsoft.Json.JsonProperty("FirstTimestamp")]
         public string FirstTimestamp{ get; set; }
 
         /// <summary>
         /// 事件最后一次出现时间
         /// </summary>
-        [JsonProperty("LastTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastTimestamp")]
         public string LastTimestamp{ get; set; }
 
         /// <summary>
         /// 事件内容
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitServerRollbackRequest : AbstractModel
+    public class SubmitServerRollbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境Id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 服务名
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
         /// 当前版本
         /// </summary>
-        [JsonProperty("CurrentVersionName")]
+        [Newtonsoft.Json.JsonProperty("CurrentVersionName")]
         public string CurrentVersionName{ get; set; }
 
         /// <summary>
         /// 回滚版本
         /// </summary>
-        [JsonProperty("RollbackVersionName")]
+        [Newtonsoft.Json.JsonProperty("RollbackVersionName")]
         public string RollbackVersionName{ get; set; }
 
         /// <summary>
         /// 操作标识
         /// </summary>
-        [JsonProperty("OperatorRemark")]
+        [Newtonsoft.Json.JsonProperty("OperatorRemark")]
         public string OperatorRemark{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamTagRecognitionResult : AbstractModel
+    public class LiveStreamTagRecognitionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 打点事件。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 识别片段起始的 PTS 时间，单位：秒。
         /// </summary>
-        [JsonProperty("StartPtsTime")]
+        [Newtonsoft.Json.JsonProperty("StartPtsTime")]
         public float? StartPtsTime{ get; set; }
 
         /// <summary>
         /// 识别片段终止的 PTS 时间，单位：秒。
         /// </summary>
-        [JsonProperty("EndPtsTime")]
+        [Newtonsoft.Json.JsonProperty("EndPtsTime")]
         public float? EndPtsTime{ get; set; }
 
         /// <summary>
         /// 识别片段置信度。取值：0~100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
 

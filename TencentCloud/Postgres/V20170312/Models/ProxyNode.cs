@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyNode : AbstractModel
+    public class ProxyNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Proxy 节点 ID</p>
         /// </summary>
-        [JsonProperty("ProxyNodeId")]
+        [Newtonsoft.Json.JsonProperty("ProxyNodeId")]
         public string ProxyNodeId{ get; set; }
 
         /// <summary>
         /// <p>Proxy 节点所在可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>节点 CPU 核数（核）</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>节点内存大小（MB）</p><p>单位：MB</p>
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
         /// <summary>
         /// <p>节点状态：running/isolated/abnormal 等</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>节点当前连接数</p>
         /// </summary>
-        [JsonProperty("Connection")]
+        [Newtonsoft.Json.JsonProperty("Connection")]
         public long? Connection{ get; set; }
 
 

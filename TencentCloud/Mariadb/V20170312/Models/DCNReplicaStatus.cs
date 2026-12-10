@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DCNReplicaStatus : AbstractModel
+    public class DCNReplicaStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DCN 的运行状态，START为正常运行，STOP为暂停，
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 当前延迟情况，取备实例的 master 节点的 delay 值
         /// </summary>
-        [JsonProperty("Delay")]
+        [Newtonsoft.Json.JsonProperty("Delay")]
         public long? Delay{ get; set; }
 
 

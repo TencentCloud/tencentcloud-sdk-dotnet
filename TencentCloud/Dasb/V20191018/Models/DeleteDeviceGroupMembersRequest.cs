@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDeviceGroupMembersRequest : AbstractModel
+    public class DeleteDeviceGroupMembersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产组ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 需要删除的资产ID集合
         /// </summary>
-        [JsonProperty("MemberIdSet")]
+        [Newtonsoft.Json.JsonProperty("MemberIdSet")]
         public ulong?[] MemberIdSet{ get; set; }
 
 

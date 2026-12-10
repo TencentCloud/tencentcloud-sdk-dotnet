@@ -17,401 +17,399 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterInstanceDetail : AbstractModel
+    public class ClusterInstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户Uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>用户AppId</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>引擎类型</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>实例状态</p><p>枚举值：</p><ul><li>creating： 创建中</li><li>running： 运行中</li><li>isolating： 隔离中</li><li>isolated： 已隔离</li><li>activating： 恢复中</li><li>offlining： 下线中</li><li>offlined： 已下线</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>实例状态</p>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         [System.Obsolete]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>实例状态中文描述</p>
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// <p>实例状态描述</p>
         /// </summary>
-        [JsonProperty("InstanceStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatusDesc")]
         [System.Obsolete]
         public string InstanceStatusDesc{ get; set; }
 
         /// <summary>
         /// <p>Cpu</p><p>单位：核</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>cpu核数</p>
         /// </summary>
-        [JsonProperty("InstanceCpu")]
+        [Newtonsoft.Json.JsonProperty("InstanceCpu")]
         [System.Obsolete]
         public long? InstanceCpu{ get; set; }
 
         /// <summary>
         /// <p>serverless实例cpu下限</p><p>单位：核</p>
         /// </summary>
-        [JsonProperty("MinCpu")]
+        [Newtonsoft.Json.JsonProperty("MinCpu")]
         public float? MinCpu{ get; set; }
 
         /// <summary>
         /// <p>serverless实例cpu上限</p><p>单位：核</p>
         /// </summary>
-        [JsonProperty("MaxCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxCpu")]
         public float? MaxCpu{ get; set; }
 
         /// <summary>
         /// <p>内存</p><p>单位：GB</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// <p>内存</p>
         /// </summary>
-        [JsonProperty("InstanceMemory")]
+        [Newtonsoft.Json.JsonProperty("InstanceMemory")]
         [System.Obsolete]
         public long? InstanceMemory{ get; set; }
 
         /// <summary>
         /// <p>硬盘</p>
         /// </summary>
-        [JsonProperty("InstanceStorage")]
+        [Newtonsoft.Json.JsonProperty("InstanceStorage")]
         public long? InstanceStorage{ get; set; }
 
         /// <summary>
         /// <p>实例角色</p>
         /// </summary>
-        [JsonProperty("InstanceRole")]
+        [Newtonsoft.Json.JsonProperty("InstanceRole")]
         public string InstanceRole{ get; set; }
 
         /// <summary>
         /// <p>执行开始时间(距离0点的秒数)</p>
         /// </summary>
-        [JsonProperty("MaintainStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaintainStartTime")]
         public long? MaintainStartTime{ get; set; }
 
         /// <summary>
         /// <p>持续的时间(单位：秒)</p>
         /// </summary>
-        [JsonProperty("MaintainDuration")]
+        [Newtonsoft.Json.JsonProperty("MaintainDuration")]
         public long? MaintainDuration{ get; set; }
 
         /// <summary>
         /// <p>可以执行的时间，枚举值：[&quot;Mon&quot;,&quot;Tue&quot;,&quot;Wed&quot;,&quot;Thu&quot;,&quot;Fri&quot;, &quot;Sat&quot;, &quot;Sun&quot;]</p>
         /// </summary>
-        [JsonProperty("MaintainWeekDays")]
+        [Newtonsoft.Json.JsonProperty("MaintainWeekDays")]
         public string[] MaintainWeekDays{ get; set; }
 
         /// <summary>
         /// <p>实例任务信息</p>
         /// </summary>
-        [JsonProperty("InstanceTasks")]
+        [Newtonsoft.Json.JsonProperty("InstanceTasks")]
         public ObjectTask[] InstanceTasks{ get; set; }
 
         /// <summary>
         /// <p>实例机器类型</p><p>枚举值：</p><ul><li>common： 通用型</li><li>exclusive： 独享型</li></ul>
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// <p>实例机器类型</p><ol><li>common，通用型。</li><li>exclusive，独享型。</li></ol>
         /// </summary>
-        [JsonProperty("InstanceDeviceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceDeviceType")]
         [System.Obsolete]
         public string InstanceDeviceType{ get; set; }
 
         /// <summary>
         /// <p>实例存储类型<br>说明：仅当要查询的资源为 LibraDB 时，此参数才会返回值。</p>
         /// </summary>
-        [JsonProperty("InstanceStorageType")]
+        [Newtonsoft.Json.JsonProperty("InstanceStorageType")]
         public string InstanceStorageType{ get; set; }
 
         /// <summary>
         /// <p>数据库类型</p>
         /// </summary>
-        [JsonProperty("DbMode")]
+        [Newtonsoft.Json.JsonProperty("DbMode")]
         public string DbMode{ get; set; }
 
         /// <summary>
         /// <p>节点列表<br>说明：仅当要查询的资源为 LibraDB 时，此参数才会返回值。</p>
         /// </summary>
-        [JsonProperty("NodeList")]
+        [Newtonsoft.Json.JsonProperty("NodeList")]
         public string[] NodeList{ get; set; }
 
         /// <summary>
         /// <p>serverless实例子状态</p>
         /// </summary>
-        [JsonProperty("ServerlessStatus")]
+        [Newtonsoft.Json.JsonProperty("ServerlessStatus")]
         public string ServerlessStatus{ get; set; }
 
         /// <summary>
         /// <p>实例Serverless弹性配置信息</p>
         /// </summary>
-        [JsonProperty("ServerlessQuotaInfo")]
+        [Newtonsoft.Json.JsonProperty("ServerlessQuotaInfo")]
         public InstanceServerlessQuotaInfo ServerlessQuotaInfo{ get; set; }
 
         /// <summary>
         /// <p>AI优化器状态</p>
         /// </summary>
-        [JsonProperty("AIOptimizerStatus")]
+        [Newtonsoft.Json.JsonProperty("AIOptimizerStatus")]
         public AIOptimizerStatus AIOptimizerStatus{ get; set; }
 
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>实例所在的物理可用区</p>
         /// </summary>
-        [JsonProperty("PhysicalZone")]
+        [Newtonsoft.Json.JsonProperty("PhysicalZone")]
         public string PhysicalZone{ get; set; }
 
         /// <summary>
         /// <p>数据库类型</p>
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// <p>数据库版本</p>
         /// </summary>
-        [JsonProperty("DbVersion")]
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
         public string DbVersion{ get; set; }
 
         /// <summary>
         /// <p>存储量</p><p>单位：GB</p>
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// <p>预付费存储Id</p>
         /// </summary>
-        [JsonProperty("StorageId")]
+        [Newtonsoft.Json.JsonProperty("StorageId")]
         public string StorageId{ get; set; }
 
         /// <summary>
         /// <p>存储付费类型</p><p>枚举值：</p><ul><li>0： 后付费</li><li>1： 预付费</li></ul>
         /// </summary>
-        [JsonProperty("StoragePayMode")]
+        [Newtonsoft.Json.JsonProperty("StoragePayMode")]
         public long? StoragePayMode{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>隔离时间</p>
         /// </summary>
-        [JsonProperty("IsolateTime")]
+        [Newtonsoft.Json.JsonProperty("IsolateTime")]
         public string IsolateTime{ get; set; }
 
         /// <summary>
         /// <p>实例销毁时间</p>
         /// </summary>
-        [JsonProperty("DestroyTime")]
+        [Newtonsoft.Json.JsonProperty("DestroyTime")]
         public string DestroyTime{ get; set; }
 
         /// <summary>
         /// <p>销毁期限</p>
         /// </summary>
-        [JsonProperty("DestroyDeadlineText")]
+        [Newtonsoft.Json.JsonProperty("DestroyDeadlineText")]
         public string DestroyDeadlineText{ get; set; }
 
         /// <summary>
         /// <p>实例过期时间</p>
         /// </summary>
-        [JsonProperty("PeriodEndTime")]
+        [Newtonsoft.Json.JsonProperty("PeriodEndTime")]
         public string PeriodEndTime{ get; set; }
 
         /// <summary>
         /// <p>VPC网络ID</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网ID</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>实例内网IP</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>实例内网端口</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// <p>网络类型</p>
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public long? NetType{ get; set; }
 
         /// <summary>
         /// <p>外网IP</p>
         /// </summary>
-        [JsonProperty("WanIP")]
+        [Newtonsoft.Json.JsonProperty("WanIP")]
         public string WanIP{ get; set; }
 
         /// <summary>
         /// <p>外网端口</p>
         /// </summary>
-        [JsonProperty("WanPort")]
+        [Newtonsoft.Json.JsonProperty("WanPort")]
         public long? WanPort{ get; set; }
 
         /// <summary>
         /// <p>外网开启状态</p>
         /// </summary>
-        [JsonProperty("WanStatus")]
+        [Newtonsoft.Json.JsonProperty("WanStatus")]
         public string WanStatus{ get; set; }
 
         /// <summary>
         /// <p>实例外网域名</p>
         /// </summary>
-        [JsonProperty("WanDomain")]
+        [Newtonsoft.Json.JsonProperty("WanDomain")]
         public string WanDomain{ get; set; }
 
         /// <summary>
         /// <p>实例的网络信息</p>
         /// </summary>
-        [JsonProperty("InstanceNetInfo")]
+        [Newtonsoft.Json.JsonProperty("InstanceNetInfo")]
         public InstanceNetInfo[] InstanceNetInfo{ get; set; }
 
         /// <summary>
         /// <p>付费模式</p><p>枚举值：</p><ul><li>0： 后付费</li><li>1： 预付费</li></ul>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// <p>正在处理的任务</p>
         /// </summary>
-        [JsonProperty("ProcessingTask")]
+        [Newtonsoft.Json.JsonProperty("ProcessingTask")]
         public string ProcessingTask{ get; set; }
 
         /// <summary>
         /// <p>续费标志</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>任务</p>
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public ObjectTask[] Tasks{ get; set; }
 
         /// <summary>
         /// <p>是否冻结</p>
         /// </summary>
-        [JsonProperty("IsFreeze")]
+        [Newtonsoft.Json.JsonProperty("IsFreeze")]
         public string IsFreeze{ get; set; }
 
         /// <summary>
         /// <p>资源标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public Tag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// <p>当前实例支持的能力</p>
         /// </summary>
-        [JsonProperty("InstanceAbility")]
+        [Newtonsoft.Json.JsonProperty("InstanceAbility")]
         public InstanceAbility InstanceAbility{ get; set; }
 
         /// <summary>
         /// <p>全球数据库唯一标识</p>
         /// </summary>
-        [JsonProperty("GdnId")]
+        [Newtonsoft.Json.JsonProperty("GdnId")]
         public string GdnId{ get; set; }
 
 

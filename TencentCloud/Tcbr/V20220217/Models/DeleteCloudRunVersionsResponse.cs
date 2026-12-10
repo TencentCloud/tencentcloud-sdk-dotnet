@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudRunVersionsResponse : AbstractModel
+    public class DeleteCloudRunVersionsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// succ | fail | partial
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 删除失败的版本列表
         /// </summary>
-        [JsonProperty("FailVersions")]
+        [Newtonsoft.Json.JsonProperty("FailVersions")]
         public FailDeleteVersions[] FailVersions{ get; set; }
 
         /// <summary>
         /// 删除成功的版本列表
         /// </summary>
-        [JsonProperty("SuccessVersions")]
+        [Newtonsoft.Json.JsonProperty("SuccessVersions")]
         public SuccessDeleteVersions[] SuccessVersions{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

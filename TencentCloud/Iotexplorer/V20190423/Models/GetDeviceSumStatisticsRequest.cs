@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDeviceSumStatisticsRequest : AbstractModel
+    public class GetDeviceSumStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 产品id列表，长度为0则拉取项目内全部产品
         /// </summary>
-        [JsonProperty("ProductIds")]
+        [Newtonsoft.Json.JsonProperty("ProductIds")]
         public string[] ProductIds{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConsoleSharingListRequest : AbstractModel
+    public class DescribeConsoleSharingListRequest : TencentCloud.Common.AbstractModel
     {
         
 

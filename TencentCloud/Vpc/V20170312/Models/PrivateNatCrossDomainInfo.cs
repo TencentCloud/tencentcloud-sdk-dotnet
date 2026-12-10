@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivateNatCrossDomainInfo : AbstractModel
+    public class PrivateNatCrossDomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 跨域私网NAT关联的云联网ID
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 跨域私网NAT本端Vpc
         /// </summary>
-        [JsonProperty("LocalVpcId")]
+        [Newtonsoft.Json.JsonProperty("LocalVpcId")]
         public string LocalVpcId{ get; set; }
 
         /// <summary>
         /// 跨域私网NAT对端Vpc
         /// </summary>
-        [JsonProperty("PeerVpcId")]
+        [Newtonsoft.Json.JsonProperty("PeerVpcId")]
         public string PeerVpcId{ get; set; }
 
 

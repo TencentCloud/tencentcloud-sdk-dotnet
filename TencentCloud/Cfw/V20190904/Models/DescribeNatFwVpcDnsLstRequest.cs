@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNatFwVpcDnsLstRequest : AbstractModel
+    public class DescribeNatFwVpcDnsLstRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>natfw 防火墙实例id</p>
         /// </summary>
-        [JsonProperty("NatFwInsId")]
+        [Newtonsoft.Json.JsonProperty("NatFwInsId")]
         public string NatFwInsId{ get; set; }
 
         /// <summary>
         /// <p>natfw 过滤，以&#39;,&#39;分隔</p>
         /// </summary>
-        [JsonProperty("NatInsIdFilter")]
+        [Newtonsoft.Json.JsonProperty("NatInsIdFilter")]
         public string NatInsIdFilter{ get; set; }
 
         /// <summary>
         /// <p>分页页数</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>每页最多个数</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

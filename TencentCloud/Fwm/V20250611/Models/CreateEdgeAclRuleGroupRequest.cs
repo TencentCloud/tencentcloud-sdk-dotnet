@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEdgeAclRuleGroupRequest : AbstractModel
+    public class CreateEdgeAclRuleGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则组名称，长度1-50字符</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>产品类型，固定为 cfw_edge_acl</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>规则列表</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public EdgeAclRuleInfo[] Rules{ get; set; }
 
 

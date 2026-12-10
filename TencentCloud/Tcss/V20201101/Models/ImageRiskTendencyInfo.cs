@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRiskTendencyInfo : AbstractModel
+    public class ImageRiskTendencyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 趋势列表
         /// </summary>
-        [JsonProperty("ImageRiskSet")]
+        [Newtonsoft.Json.JsonProperty("ImageRiskSet")]
         public RunTimeTendencyInfo[] ImageRiskSet{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// IRT_MALWARE_VIRUS: 木马病毒
         /// IRT_RISK:敏感信息
         /// </summary>
-        [JsonProperty("ImageRiskType")]
+        [Newtonsoft.Json.JsonProperty("ImageRiskType")]
         public string ImageRiskType{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkOrderTypesRequest : AbstractModel
+    public class DescribeWorkOrderTypesRequest : TencentCloud.Common.AbstractModel
     {
         
 

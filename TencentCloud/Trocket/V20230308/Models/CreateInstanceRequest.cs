@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstanceRequest : AbstractModel
+    public class CreateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,61 +33,61 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 
         /// - PLATINUM：铂金版
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 集群名称，不能为空， 3-64个字符，只能包含数字、字母、“-”和“_”
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 商品规格，从 [DescribeProductSKUs](https://cloud.tencent.com/document/api/1493/107676) 接口中的 [ProductSKU](https://cloud.tencent.com/document/api/1493/96031#ProductSKU) 出参获得。
         /// </summary>
-        [JsonProperty("SkuCode")]
+        [Newtonsoft.Json.JsonProperty("SkuCode")]
         public string SkuCode{ get; set; }
 
         /// <summary>
         /// 集群绑定的VPC信息
         /// </summary>
-        [JsonProperty("VpcList")]
+        [Newtonsoft.Json.JsonProperty("VpcList")]
         public VpcInfo[] VpcList{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
         /// <summary>
         /// 是否开启公网，默认值为false表示不开启
         /// </summary>
-        [JsonProperty("EnablePublic")]
+        [Newtonsoft.Json.JsonProperty("EnablePublic")]
         public bool? EnablePublic{ get; set; }
 
         /// <summary>
         /// 公网是否按流量计费，默认值为false表示不按流量计费
         /// </summary>
-        [JsonProperty("BillingFlow")]
+        [Newtonsoft.Json.JsonProperty("BillingFlow")]
         public bool? BillingFlow{ get; set; }
 
         /// <summary>
         /// 公网带宽（单位：兆），默认值为0。如果开启公网，该字段必须为大于0的正整数
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// 公网访问白名单，不填表示拒绝所有 IP 访问
         /// </summary>
-        [JsonProperty("IpRules")]
+        [Newtonsoft.Json.JsonProperty("IpRules")]
         public IpRule[] IpRules{ get; set; }
 
         /// <summary>
@@ -99,25 +97,25 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// - 最小值：RetentionLowerLimit 参数
         /// - 最大值：RetentionUpperLimit 参数
         /// </summary>
-        [JsonProperty("MessageRetention")]
+        [Newtonsoft.Json.JsonProperty("MessageRetention")]
         public long? MessageRetention{ get; set; }
 
         /// <summary>
         /// 付费模式（0: 后付费；1: 预付费），默认值为0
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 预付费集群是否自动续费（0: 不自动续费；1: 自动续费），默认值为0
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// 预付费集群的购买时长（单位：月），取值范围为1～60，默认值为1
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
@@ -126,13 +124,13 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// - 默认值和最小值：TopicNumLimit 参数
         /// - 最大值：TopicNumUpperLimit 参数
         /// </summary>
-        [JsonProperty("MaxTopicNum")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicNum")]
         public long? MaxTopicNum{ get; set; }
 
         /// <summary>
         /// 部署可用区列表，从 [DescribeZones](https://cloud.tencent.com/document/product/1596/77929) 接口返回中的 [ZoneInfo](https://cloud.tencent.com/document/api/1596/77932#ZoneInfo) 数据结构中获得。
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public long?[] ZoneIds{ get; set; }
 
 

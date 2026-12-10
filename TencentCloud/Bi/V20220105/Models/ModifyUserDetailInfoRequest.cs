@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserDetailInfoRequest : AbstractModel
+    public class ModifyUserDetailInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 角色ID 列表
         /// </summary>
-        [JsonProperty("RoleIdList")]
+        [Newtonsoft.Json.JsonProperty("RoleIdList")]
         public long?[] RoleIdList{ get; set; }
 
         /// <summary>
         /// 邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 手机号
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// 手机区号
         /// </summary>
-        [JsonProperty("AreaCode")]
+        [Newtonsoft.Json.JsonProperty("AreaCode")]
         public string AreaCode{ get; set; }
 
         /// <summary>
         /// 企业微信应用用户id
         /// </summary>
-        [JsonProperty("AppUserId")]
+        [Newtonsoft.Json.JsonProperty("AppUserId")]
         public string AppUserId{ get; set; }
 
         /// <summary>
         /// 是否开启手机验证码登录（0 关闭，1 开启）
         /// </summary>
-        [JsonProperty("LoginSecurityStatus")]
+        [Newtonsoft.Json.JsonProperty("LoginSecurityStatus")]
         public long? LoginSecurityStatus{ get; set; }
 
         /// <summary>
         /// 是否开启密码过期提醒（0 关闭，1 开启
         /// </summary>
-        [JsonProperty("ResetPassWordTip")]
+        [Newtonsoft.Json.JsonProperty("ResetPassWordTip")]
         public long? ResetPassWordTip{ get; set; }
 
         /// <summary>
         /// 强制修改密码（0 关闭，1 开启）
         /// </summary>
-        [JsonProperty("ForceResetPassWord")]
+        [Newtonsoft.Json.JsonProperty("ForceResetPassWord")]
         public long? ForceResetPassWord{ get; set; }
 
         /// <summary>
         /// 密码过期提醒时间，30、60、90（默认）、180天
         /// </summary>
-        [JsonProperty("PasswordExpired")]
+        [Newtonsoft.Json.JsonProperty("PasswordExpired")]
         public long? PasswordExpired{ get; set; }
 
         /// <summary>
         /// 用户组id
         /// </summary>
-        [JsonProperty("UserGroupIdList")]
+        [Newtonsoft.Json.JsonProperty("UserGroupIdList")]
         public long?[] UserGroupIdList{ get; set; }
 
 

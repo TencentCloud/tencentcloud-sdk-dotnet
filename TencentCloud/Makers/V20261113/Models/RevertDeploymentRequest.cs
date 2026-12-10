@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RevertDeploymentRequest : AbstractModel
+    public class RevertDeploymentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Makers 站点 ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>项目 ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>目标部署 ID。必须是 Env 为 Production、Status 为 Success 的部署</p>
         /// </summary>
-        [JsonProperty("DeploymentId")]
+        [Newtonsoft.Json.JsonProperty("DeploymentId")]
         public string DeploymentId{ get; set; }
 
 

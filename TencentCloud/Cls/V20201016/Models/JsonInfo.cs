@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JsonInfo : AbstractModel
+    public class JsonInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 启用标志
         /// </summary>
-        [JsonProperty("EnableTag")]
+        [Newtonsoft.Json.JsonProperty("EnableTag")]
         public bool? EnableTag{ get; set; }
 
         /// <summary>
@@ -39,13 +37,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - __HOSTNAME__：日志来源机器名称，需使用2.7.4及以上版本的 Loglistener 才会采集该字段，示例：localhost
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaFields")]
+        [Newtonsoft.Json.JsonProperty("MetaFields")]
         public string[] MetaFields{ get; set; }
 
         /// <summary>
         /// 投递Json格式，0：字符串方式投递；1:以结构化方式投递
         /// </summary>
-        [JsonProperty("JsonType")]
+        [Newtonsoft.Json.JsonProperty("JsonType")]
         public long? JsonType{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTaskNewRequest : AbstractModel
+    public class CreateTaskNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 工作流id
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 任务名
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 26离线同步，30Python，31PySpark，32DLC，33Impala，34Hive SQL，35Shell，36Spark SQL，39Spark，40CDW PG，92MapReduce
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// （必填参数）指定脚本内容，base64编码
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 扩展属性
         /// </summary>
-        [JsonProperty("TaskExt")]
+        [Newtonsoft.Json.JsonProperty("TaskExt")]
         public TaskExtInfo[] TaskExt{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 任务实例初始化策略
         /// </summary>
-        [JsonProperty("InstanceInitStrategy")]
+        [Newtonsoft.Json.JsonProperty("InstanceInitStrategy")]
         public string InstanceInitStrategy{ get; set; }
 
         /// <summary>
         /// 画布坐标横轴
         /// </summary>
-        [JsonProperty("LeftCoordinate")]
+        [Newtonsoft.Json.JsonProperty("LeftCoordinate")]
         public float? LeftCoordinate{ get; set; }
 
         /// <summary>
         /// 画布坐标纵轴
         /// </summary>
-        [JsonProperty("TopCoordinate")]
+        [Newtonsoft.Json.JsonProperty("TopCoordinate")]
         public float? TopCoordinate{ get; set; }
 
         /// <summary>
         /// 工作流目录ID
         /// </summary>
-        [JsonProperty("TaskFolderId")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderId")]
         public string TaskFolderId{ get; set; }
 
         /// <summary>
         /// 代码模板ID
         /// </summary>
-        [JsonProperty("CodeTemplateId")]
+        [Newtonsoft.Json.JsonProperty("CodeTemplateId")]
         public string CodeTemplateId{ get; set; }
 
 

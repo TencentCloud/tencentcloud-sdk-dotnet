@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCageListRequest : AbstractModel
+    public class DescribeCageListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>金融围拢ID、或者独享集群ID</p>
         /// </summary>
-        [JsonProperty("CageIds")]
+        [Newtonsoft.Json.JsonProperty("CageIds")]
         public string[] CageIds{ get; set; }
 
         /// <summary>
         /// <p>金融围拢名称/独享集群名称</p>
         /// </summary>
-        [JsonProperty("CageName")]
+        [Newtonsoft.Json.JsonProperty("CageName")]
         public string CageName{ get; set; }
 
         /// <summary>
         /// <p>本地专属集群所在可用用ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>查询本地专属集群列表LIMIT</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

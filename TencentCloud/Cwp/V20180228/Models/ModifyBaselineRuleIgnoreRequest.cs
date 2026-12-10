@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBaselineRuleIgnoreRequest : AbstractModel
+    public class ModifyBaselineRuleIgnoreRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 资产类型[0:所有专业版旗舰版|1:id|2:ip]
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public long? AssetType{ get; set; }
 
         /// <summary>
         /// 规则Id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// 关联项
         /// </summary>
-        [JsonProperty("ItemIds")]
+        [Newtonsoft.Json.JsonProperty("ItemIds")]
         public long?[] ItemIds{ get; set; }
 
         /// <summary>
         /// 主机Id
         /// </summary>
-        [JsonProperty("HostIds")]
+        [Newtonsoft.Json.JsonProperty("HostIds")]
         public string[] HostIds{ get; set; }
 
         /// <summary>
         /// 主机Ip
         /// </summary>
-        [JsonProperty("HostIps")]
+        [Newtonsoft.Json.JsonProperty("HostIps")]
         public string[] HostIps{ get; set; }
 
         /// <summary>
         /// 是否全选过滤
         /// </summary>
-        [JsonProperty("SelectAll")]
+        [Newtonsoft.Json.JsonProperty("SelectAll")]
         public long? SelectAll{ get; set; }
 
         /// <summary>
         /// <li>ItemName - string - 是否必填：否 - 项名称</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

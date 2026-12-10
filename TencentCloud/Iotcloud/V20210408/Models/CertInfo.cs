@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertInfo : AbstractModel
+    public class CertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书名称
         /// </summary>
-        [JsonProperty("CertName")]
+        [Newtonsoft.Json.JsonProperty("CertName")]
         public string CertName{ get; set; }
 
         /// <summary>
         /// 证书的序列号，16进制编码
         /// </summary>
-        [JsonProperty("CertSN")]
+        [Newtonsoft.Json.JsonProperty("CertSN")]
         public string CertSN{ get; set; }
 
         /// <summary>
         /// 证书颁发着名称
         /// </summary>
-        [JsonProperty("IssuerName")]
+        [Newtonsoft.Json.JsonProperty("IssuerName")]
         public string IssuerName{ get; set; }
 
         /// <summary>
         /// 证书主题
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
         /// <summary>
         /// 证书创建时间，秒级时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 证书生效时间，秒级时间戳
         /// </summary>
-        [JsonProperty("EffectiveTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveTime")]
         public ulong? EffectiveTime{ get; set; }
 
         /// <summary>
         /// 证书失效时间，秒级时间戳
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// X509证书内容
         /// </summary>
-        [JsonProperty("CertText")]
+        [Newtonsoft.Json.JsonProperty("CertText")]
         public string CertText{ get; set; }
 
 

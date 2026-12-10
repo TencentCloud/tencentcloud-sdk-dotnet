@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCallInMetricsResponse : AbstractModel
+    public class DescribeCallInMetricsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间戳
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// 总体指标
         /// </summary>
-        [JsonProperty("TotalMetrics")]
+        [Newtonsoft.Json.JsonProperty("TotalMetrics")]
         public CallInMetrics TotalMetrics{ get; set; }
 
         /// <summary>
         /// 线路维度指标
         /// </summary>
-        [JsonProperty("NumberMetrics")]
+        [Newtonsoft.Json.JsonProperty("NumberMetrics")]
         public CallInNumberMetrics[] NumberMetrics{ get; set; }
 
         /// <summary>
         /// 技能组维度指标
         /// </summary>
-        [JsonProperty("SkillGroupMetrics")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupMetrics")]
         public CallInSkillGroupMetrics[] SkillGroupMetrics{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

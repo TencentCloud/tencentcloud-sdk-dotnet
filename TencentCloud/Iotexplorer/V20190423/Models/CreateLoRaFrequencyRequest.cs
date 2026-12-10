@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLoRaFrequencyRequest : AbstractModel
+    public class CreateLoRaFrequencyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 频点配置名称
         /// </summary>
-        [JsonProperty("FreqName")]
+        [Newtonsoft.Json.JsonProperty("FreqName")]
         public string FreqName{ get; set; }
 
         /// <summary>
         /// 数据上行信道
         /// </summary>
-        [JsonProperty("ChannelsDataUp")]
+        [Newtonsoft.Json.JsonProperty("ChannelsDataUp")]
         public ulong?[] ChannelsDataUp{ get; set; }
 
         /// <summary>
         /// 数据下行RX1信道
         /// </summary>
-        [JsonProperty("ChannelsDataRX1")]
+        [Newtonsoft.Json.JsonProperty("ChannelsDataRX1")]
         public ulong?[] ChannelsDataRX1{ get; set; }
 
         /// <summary>
         /// 数据下行RX2信道
         /// </summary>
-        [JsonProperty("ChannelsDataRX2")]
+        [Newtonsoft.Json.JsonProperty("ChannelsDataRX2")]
         public ulong?[] ChannelsDataRX2{ get; set; }
 
         /// <summary>
         /// 入网上行信道
         /// </summary>
-        [JsonProperty("ChannelsJoinUp")]
+        [Newtonsoft.Json.JsonProperty("ChannelsJoinUp")]
         public ulong?[] ChannelsJoinUp{ get; set; }
 
         /// <summary>
         /// 入网下行RX1信道
         /// </summary>
-        [JsonProperty("ChannelsJoinRX1")]
+        [Newtonsoft.Json.JsonProperty("ChannelsJoinRX1")]
         public ulong?[] ChannelsJoinRX1{ get; set; }
 
         /// <summary>
         /// 入网下行RX2信道
         /// </summary>
-        [JsonProperty("ChannelsJoinRX2")]
+        [Newtonsoft.Json.JsonProperty("ChannelsJoinRX2")]
         public ulong?[] ChannelsJoinRX2{ get; set; }
 
         /// <summary>
         /// 频点配置描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

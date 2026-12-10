@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AreaBanRule : AbstractModel
+    public class AreaBanRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态 0：未开启地域封禁、1：开启地域封禁
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 数据来源 custom：自定义(默认)、batch：批量防护
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 配置的地域列表
         /// </summary>
-        [JsonProperty("Areas")]
+        [Newtonsoft.Json.JsonProperty("Areas")]
         public Area[] Areas{ get; set; }
 
         /// <summary>
         /// 规则执行的方式，TimedJob为定时执行，CronJob为周期执行
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public string JobType{ get; set; }
 
         /// <summary>
         /// 定时任务配置
         /// </summary>
-        [JsonProperty("JobDateTime")]
+        [Newtonsoft.Json.JsonProperty("JobDateTime")]
         public JobDateTime JobDateTime{ get; set; }
 
         /// <summary>
         /// 如果是周期任务类型，那么表示周期的类型，支持 Week：按周、Month：按月
         /// </summary>
-        [JsonProperty("CronType")]
+        [Newtonsoft.Json.JsonProperty("CronType")]
         public string CronType{ get; set; }
 
         /// <summary>
         /// 地域信息的语言，支持cn、en，默认为中文cn
         /// </summary>
-        [JsonProperty("Lang")]
+        [Newtonsoft.Json.JsonProperty("Lang")]
         public string Lang{ get; set; }
 
 

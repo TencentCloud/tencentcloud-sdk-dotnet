@@ -17,192 +17,190 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LibraDBClusterDetail : AbstractModel
+    public class LibraDBClusterDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>状态描述</p>
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// <p>存储大小</p>
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// <p>VPC名称</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>vpc唯一id</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网名称</p>
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// <p>子网ID</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>数据库版本</p>
         /// </summary>
-        [JsonProperty("DbVersion")]
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
         public string DbVersion{ get; set; }
 
         /// <summary>
         /// <p>使用容量</p>
         /// </summary>
-        [JsonProperty("UsedStorage")]
+        [Newtonsoft.Json.JsonProperty("UsedStorage")]
         public long? UsedStorage{ get; set; }
 
         /// <summary>
         /// <p>vip地址</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>vport端口</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// <p>集群只读实例的vip地址和vport端口</p>
         /// </summary>
-        [JsonProperty("RoAddr")]
+        [Newtonsoft.Json.JsonProperty("RoAddr")]
         public RoAddr[] RoAddr{ get; set; }
 
         /// <summary>
         /// <p>cynos版本</p>
         /// </summary>
-        [JsonProperty("CynosVersion")]
+        [Newtonsoft.Json.JsonProperty("CynosVersion")]
         public string CynosVersion{ get; set; }
 
         /// <summary>
         /// <p>是否冻结</p>
         /// </summary>
-        [JsonProperty("IsFreeze")]
+        [Newtonsoft.Json.JsonProperty("IsFreeze")]
         public string IsFreeze{ get; set; }
 
         /// <summary>
         /// <p>任务列表</p>
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public ObjectTask[] Tasks{ get; set; }
 
         /// <summary>
         /// <p>主可用区</p>
         /// </summary>
-        [JsonProperty("MasterZone")]
+        [Newtonsoft.Json.JsonProperty("MasterZone")]
         public string MasterZone{ get; set; }
 
         /// <summary>
         /// <p>实例集合</p>
         /// </summary>
-        [JsonProperty("InstanceSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceSet")]
         public InstanceSet[] InstanceSet{ get; set; }
 
         /// <summary>
         /// <p>付费模式</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// <p>到期时间</p>
         /// </summary>
-        [JsonProperty("PeriodEndTime")]
+        [Newtonsoft.Json.JsonProperty("PeriodEndTime")]
         public string PeriodEndTime{ get; set; }
 
         /// <summary>
         /// <p>项目id</p>
         /// </summary>
-        [JsonProperty("ProjectID")]
+        [Newtonsoft.Json.JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
         /// <p>自动续费标识</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>版本标签</p>
         /// </summary>
-        [JsonProperty("CynosVersionTag")]
+        [Newtonsoft.Json.JsonProperty("CynosVersionTag")]
         public string CynosVersionTag{ get; set; }
 
         /// <summary>
         /// <p>不支持添加ro yes-不支持添加ro， no/null/&quot;&quot; 支持添加ro</p>
         /// </summary>
-        [JsonProperty("NoSupportAddRo")]
+        [Newtonsoft.Json.JsonProperty("NoSupportAddRo")]
         public string NoSupportAddRo{ get; set; }
 
         /// <summary>
         /// <p>可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>物理可用区</p>
         /// </summary>
-        [JsonProperty("PhysicalZone")]
+        [Newtonsoft.Json.JsonProperty("PhysicalZone")]
         public string PhysicalZone{ get; set; }
 
         /// <summary>
         /// <p>版本升级灰度信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnalysisUpgradeVersionInfo")]
+        [Newtonsoft.Json.JsonProperty("AnalysisUpgradeVersionInfo")]
         public UpgradeAnalysisInstanceVersionInfo AnalysisUpgradeVersionInfo{ get; set; }
 
 

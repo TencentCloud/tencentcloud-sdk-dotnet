@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInterfaceEncryptKeyV2Request : AbstractModel
+    public class DescribeInterfaceEncryptKeyV2Request : TencentCloud.Common.AbstractModel
     {
         
 

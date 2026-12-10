@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLibraDBClusterTableMappingRequest : AbstractModel
+    public class DescribeLibraDBClusterTableMappingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分析集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 分析引擎实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 节点ID
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 页面记录限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 源端schema列表
         /// </summary>
-        [JsonProperty("SrcSchemas")]
+        [Newtonsoft.Json.JsonProperty("SrcSchemas")]
         public string[] SrcSchemas{ get; set; }
 
         /// <summary>
         /// 源端表列表
         /// </summary>
-        [JsonProperty("SrcTableName")]
+        [Newtonsoft.Json.JsonProperty("SrcTableName")]
         public string[] SrcTableName{ get; set; }
 
         /// <summary>
         /// 状态列表
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public string[] StatusList{ get; set; }
 
         /// <summary>
         /// 映射数据库名称
         /// </summary>
-        [JsonProperty("MapSchemas")]
+        [Newtonsoft.Json.JsonProperty("MapSchemas")]
         public string[] MapSchemas{ get; set; }
 
         /// <summary>
         /// 映射表名
         /// </summary>
-        [JsonProperty("MapTableName")]
+        [Newtonsoft.Json.JsonProperty("MapTableName")]
         public string[] MapTableName{ get; set; }
 
         /// <summary>
         /// 是否查询映射数据库名称不为空的记录
         /// </summary>
-        [JsonProperty("MapSchemaNotEmpty")]
+        [Newtonsoft.Json.JsonProperty("MapSchemaNotEmpty")]
         public bool? MapSchemaNotEmpty{ get; set; }
 
         /// <summary>
         /// 是否查询映射表名不为空的记录
         /// </summary>
-        [JsonProperty("MapTableNameNotEmpty")]
+        [Newtonsoft.Json.JsonProperty("MapTableNameNotEmpty")]
         public bool? MapTableNameNotEmpty{ get; set; }
 
 

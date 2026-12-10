@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatSnatRuleItem : AbstractModel
+    public class NatSnatRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关SNat ID</p>
         /// </summary>
-        [JsonProperty("NatGatewaySnatId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewaySnatId")]
         public string NatGatewaySnatId{ get; set; }
 
         /// <summary>
         /// <p>资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>资源类型</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>内网IP地址</p>
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
         /// <summary>
         /// <p>公网IP地址</p>
         /// </summary>
-        [JsonProperty("PublicIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddresses")]
         public string PublicIpAddresses{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
 

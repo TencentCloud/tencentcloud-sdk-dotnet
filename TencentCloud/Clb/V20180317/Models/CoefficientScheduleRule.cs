@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoefficientScheduleRule : AbstractModel
+    public class CoefficientScheduleRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>1～7，表示周一至周日</p>
         /// </summary>
-        [JsonProperty("Weekdays")]
+        [Newtonsoft.Json.JsonProperty("Weekdays")]
         public ulong?[] Weekdays{ get; set; }
 
         /// <summary>
         /// <p>00:00～23:59，固定 UTC+8，窗口左闭</p><p>参数格式：HH:mm</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>大于 StartTime，最大 24:00，窗口右开；跨午夜拆分并调整星期</p><p>参数格式：HH:mm</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>有限非负数，建议最多 6 位小数；0 免费、0.5 半价、1 原价，可大于 1；倍率计算后的价格须在服务支持的数值范围内</p>
         /// </summary>
-        [JsonProperty("Multiplier")]
+        [Newtonsoft.Json.JsonProperty("Multiplier")]
         public float? Multiplier{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KTVMusicTopInfo : AbstractModel
+    public class KTVMusicTopInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌曲Id
         /// </summary>
-        [JsonProperty("MusicId")]
+        [Newtonsoft.Json.JsonProperty("MusicId")]
         public string MusicId{ get; set; }
 
         /// <summary>
         /// 歌曲名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 歌手名称列表
         /// </summary>
-        [JsonProperty("SingerInfoSet")]
+        [Newtonsoft.Json.JsonProperty("SingerInfoSet")]
         public KTVSingerBaseInfo[] SingerInfoSet{ get; set; }
 
         /// <summary>
         /// 歌词名称列表
         /// </summary>
-        [JsonProperty("LyricistSet")]
+        [Newtonsoft.Json.JsonProperty("LyricistSet")]
         public string[] LyricistSet{ get; set; }
 
         /// <summary>
         /// 作曲列表
         /// </summary>
-        [JsonProperty("ComposerSet")]
+        [Newtonsoft.Json.JsonProperty("ComposerSet")]
         public string[] ComposerSet{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public string[] TagSet{ get; set; }
 
         /// <summary>
         /// 播放时长
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
 

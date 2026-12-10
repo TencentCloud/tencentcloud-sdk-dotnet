@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvInfo : AbstractModel
+    public class EnvInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账户下该环境唯一标识</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>环境来源。包含以下取值：</p><li>miniapp：微信小程序</li><li>qcloud ：腾讯云</li>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>环境别名，要以a-z开头，不能包含 a-zA-z0-9- 以外的字符</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>最后修改时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>环境状态。包含以下取值：</p><li>NORMAL：正常可用</li><li>UNAVAILABLE：服务不可用，可能是尚未初始化或者初始化过程中</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>数据库列表</p>
         /// </summary>
-        [JsonProperty("Databases")]
+        [Newtonsoft.Json.JsonProperty("Databases")]
         public DatabasesInfo[] Databases{ get; set; }
 
         /// <summary>
         /// <p>存储列表</p>
         /// </summary>
-        [JsonProperty("Storages")]
+        [Newtonsoft.Json.JsonProperty("Storages")]
         public StorageInfo[] Storages{ get; set; }
 
         /// <summary>
         /// <p>函数列表</p>
         /// </summary>
-        [JsonProperty("Functions")]
+        [Newtonsoft.Json.JsonProperty("Functions")]
         public FunctionInfo[] Functions{ get; set; }
 
         /// <summary>
         /// <p>tcb产品套餐ID，参考DescribePackages接口的返回值。</p>
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// <p>套餐中文名称，参考DescribePackages接口的返回值。</p>
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// <p>云日志服务列表</p>
         /// </summary>
-        [JsonProperty("LogServices")]
+        [Newtonsoft.Json.JsonProperty("LogServices")]
         public LogServiceInfo[] LogServices{ get; set; }
 
         /// <summary>
         /// <p>静态资源信息</p>
         /// </summary>
-        [JsonProperty("StaticStorages")]
+        [Newtonsoft.Json.JsonProperty("StaticStorages")]
         public StaticStorageInfo[] StaticStorages{ get; set; }
 
         /// <summary>
         /// <p>是否到期自动降为免费版</p>
         /// </summary>
-        [JsonProperty("IsAutoDegrade")]
+        [Newtonsoft.Json.JsonProperty("IsAutoDegrade")]
         public bool? IsAutoDegrade{ get; set; }
 
         /// <summary>
         /// <p>环境渠道</p>
         /// </summary>
-        [JsonProperty("EnvChannel")]
+        [Newtonsoft.Json.JsonProperty("EnvChannel")]
         public string EnvChannel{ get; set; }
 
         /// <summary>
         /// <p>支付方式。包含以下取值：</p><li> prepayment：预付费</li><li> postpaid：后付费</li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>是否为默认环境</p>
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// <p>环境所属地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>环境标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>自定义日志服务</p>
         /// </summary>
-        [JsonProperty("CustomLogServices")]
+        [Newtonsoft.Json.JsonProperty("CustomLogServices")]
         public ClsInfo[] CustomLogServices{ get; set; }
 
         /// <summary>
         /// <p>环境类型：baas, run, hoting, weda</p>
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// <p>是否是dau新套餐</p>
         /// </summary>
-        [JsonProperty("IsDauPackage")]
+        [Newtonsoft.Json.JsonProperty("IsDauPackage")]
         public bool? IsDauPackage{ get; set; }
 
         /// <summary>
         /// <p>套餐类型:空\baas\tcbr</p>
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// <p>架构类型</p>
         /// </summary>
-        [JsonProperty("ArchitectureType")]
+        [Newtonsoft.Json.JsonProperty("ArchitectureType")]
         public string ArchitectureType{ get; set; }
 
         /// <summary>
         /// <p>回收标志，默认为空</p>
         /// </summary>
-        [JsonProperty("Recycle")]
+        [Newtonsoft.Json.JsonProperty("Recycle")]
         public string Recycle{ get; set; }
 
         /// <summary>
         /// <p>环境meta信息列表</p>
         /// </summary>
-        [JsonProperty("Meta")]
+        [Newtonsoft.Json.JsonProperty("Meta")]
         public KVPair[] Meta{ get; set; }
 
         /// <summary>
         /// <p>pg信息</p>
         /// </summary>
-        [JsonProperty("PostgreSQL")]
+        [Newtonsoft.Json.JsonProperty("PostgreSQL")]
         public PostgreSQLInfo[] PostgreSQL{ get; set; }
 
 

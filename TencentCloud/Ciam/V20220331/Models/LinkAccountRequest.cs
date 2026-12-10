@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LinkAccountRequest : AbstractModel
+    public class LinkAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户目录ID
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
         /// 主用户ID
         /// </summary>
-        [JsonProperty("PrimaryUserId")]
+        [Newtonsoft.Json.JsonProperty("PrimaryUserId")]
         public string PrimaryUserId{ get; set; }
 
         /// <summary>
         /// 从用户ID
         /// </summary>
-        [JsonProperty("SecondaryUserId")]
+        [Newtonsoft.Json.JsonProperty("SecondaryUserId")]
         public string SecondaryUserId{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// <li> **PHONENUMBER** </li>	  手机号码
         /// <li> **EMAIL** </li>  邮箱
         /// </summary>
-        [JsonProperty("UserLinkedOnAttribute")]
+        [Newtonsoft.Json.JsonProperty("UserLinkedOnAttribute")]
         public string UserLinkedOnAttribute{ get; set; }
 
 

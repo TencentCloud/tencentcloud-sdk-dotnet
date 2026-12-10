@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IngressPrivateLinkInfo : AbstractModel
+    public class IngressPrivateLinkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户VpcId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 用户子网ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 内网http调用地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InnerHttpAddr")]
+        [Newtonsoft.Json.JsonProperty("InnerHttpAddr")]
         public string[] InnerHttpAddr{ get; set; }
 
         /// <summary>
         /// 内网https调用地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InnerHttpsAddr")]
+        [Newtonsoft.Json.JsonProperty("InnerHttpsAddr")]
         public string[] InnerHttpsAddr{ get; set; }
 
         /// <summary>
         /// 私有连接状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
 

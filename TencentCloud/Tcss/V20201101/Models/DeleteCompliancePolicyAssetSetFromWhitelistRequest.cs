@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCompliancePolicyAssetSetFromWhitelistRequest : AbstractModel
+    public class DeleteCompliancePolicyAssetSetFromWhitelistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// （检查项ID+资产ID列表）的列表
         /// </summary>
-        [JsonProperty("PolicyAssetSetList")]
+        [Newtonsoft.Json.JsonProperty("PolicyAssetSetList")]
         public CompliancePolicyAssetSetItem[] PolicyAssetSetList{ get; set; }
 
 

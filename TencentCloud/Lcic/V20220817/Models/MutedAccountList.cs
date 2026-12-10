@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MutedAccountList : AbstractModel
+    public class MutedAccountList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户 ID
         /// </summary>
-        [JsonProperty("MemberAccount")]
+        [Newtonsoft.Json.JsonProperty("MemberAccount")]
         public string MemberAccount{ get; set; }
 
         /// <summary>
         /// 禁言到的时间（使用 UTC 时间，即世界协调时间）
         /// </summary>
-        [JsonProperty("MutedUntil")]
+        [Newtonsoft.Json.JsonProperty("MutedUntil")]
         public ulong? MutedUntil{ get; set; }
 
 

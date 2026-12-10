@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSubnetsRequest : AbstractModel
+    public class CreateSubnetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `VPC`实例`ID`。形如：`vpc-6v2ht8q5`。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网对象列表。
         /// </summary>
-        [JsonProperty("Subnets")]
+        [Newtonsoft.Json.JsonProperty("Subnets")]
         public SubnetInput[] Subnets{ get; set; }
 
         /// <summary>
         /// 指定绑定的标签列表，注意这里的标签集合为列表中所有子网对象所共享，不能为每个子网对象单独指定标签，例如：[{"Key": "city", "Value": "shanghai"}]。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 需要增加到的CDC实例ID。
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
 

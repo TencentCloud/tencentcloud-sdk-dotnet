@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskHeadTailResultInput : AbstractModel
+    public class AiRecognitionTaskHeadTailResultInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频片头片尾识别模板 ID。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
 

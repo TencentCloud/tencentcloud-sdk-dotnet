@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountPrivilegesRequest : AbstractModel
+    public class DescribeAccountPrivilegesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。	可通过[DescribeDBInstances](https://cloud.tencent.com/document/api/409/16773)接口获取
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// 查询此账号对某数据库对象所拥有的权限信息。账号名可通过[DescribeAccounts](https://cloud.tencent.com/document/api/409/18109)接口获取
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 要查询的数据库对象信息
         /// </summary>
-        [JsonProperty("DatabaseObjectSet")]
+        [Newtonsoft.Json.JsonProperty("DatabaseObjectSet")]
         public DatabaseObject[] DatabaseObjectSet{ get; set; }
 
 

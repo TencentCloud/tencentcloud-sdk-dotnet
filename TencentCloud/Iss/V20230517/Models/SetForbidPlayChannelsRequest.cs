@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetForbidPlayChannelsRequest : AbstractModel
+    public class SetForbidPlayChannelsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要禁播的通道参数，一次最多可以设置200个通道
         /// </summary>
-        [JsonProperty("Channels")]
+        [Newtonsoft.Json.JsonProperty("Channels")]
         public SetForbidplayChannelParam[] Channels{ get; set; }
 
         /// <summary>
         /// 用户uin，可以是子用户的也可以是主用户的uin
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

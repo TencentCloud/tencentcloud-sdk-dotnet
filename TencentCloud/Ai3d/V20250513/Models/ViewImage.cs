@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Ai3d.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ViewImage : AbstractModel
+    public class ViewImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视角类型。
         /// 取值：back、left、right
         /// </summary>
-        [JsonProperty("ViewType")]
+        [Newtonsoft.Json.JsonProperty("ViewType")]
         public string ViewType{ get; set; }
 
         /// <summary>
         /// 图片Url地址
         /// </summary>
-        [JsonProperty("ViewImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ViewImageUrl")]
         public string ViewImageUrl{ get; set; }
 
         /// <summary>
         /// 图片base64地址
         /// </summary>
-        [JsonProperty("ViewImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ViewImageBase64")]
         public string ViewImageBase64{ get; set; }
 
 

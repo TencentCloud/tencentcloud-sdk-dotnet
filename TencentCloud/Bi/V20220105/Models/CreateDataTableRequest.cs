@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDataTableRequest : AbstractModel
+    public class CreateDataTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 后端提供字典：数据表类型，1、数据库建表，2、SQL建表，3、Excel上传，4、API接入，5、腾讯文档，6、云数据库，7、手工输入，8、关联查询
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 数据表名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 所属文件夹
         /// </summary>
-        [JsonProperty("FoldId")]
+        [Newtonsoft.Json.JsonProperty("FoldId")]
         public ulong? FoldId{ get; set; }
 
         /// <summary>
         /// 数据源Id
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// 物理表名
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// sql语句
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// excel地址
         /// </summary>
-        [JsonProperty("ExcelUrl")]
+        [Newtonsoft.Json.JsonProperty("ExcelUrl")]
         public string ExcelUrl{ get; set; }
 
         /// <summary>
         /// 字段配置
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public TableField[] Fields{ get; set; }
 
         /// <summary>
         /// 多表关联使用: 1:数据源原表,2:本地表,3:Excel表,4:API表
         /// </summary>
-        [JsonProperty("TableNodeType")]
+        [Newtonsoft.Json.JsonProperty("TableNodeType")]
         public ulong? TableNodeType{ get; set; }
 
         /// <summary>
         /// 多表关联的原始表信息
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public JoinSourceTable[] Tables{ get; set; }
 
         /// <summary>
         /// 多表关联的关联信息
         /// </summary>
-        [JsonProperty("Joins")]
+        [Newtonsoft.Json.JsonProperty("Joins")]
         public JoinRelation[] Joins{ get; set; }
 
         /// <summary>
         /// 补充信息，如api数据源信息，腾讯文档接入信息等
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
         /// <summary>
         /// 是否是异步
         /// </summary>
-        [JsonProperty("AsyncRequest")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequest")]
         public bool? AsyncRequest{ get; set; }
 
         /// <summary>
         /// 依赖的异步事务id
         /// </summary>
-        [JsonProperty("ParentTranId")]
+        [Newtonsoft.Json.JsonProperty("ParentTranId")]
         public string ParentTranId{ get; set; }
 
         /// <summary>
         /// API数据源配置
         /// </summary>
-        [JsonProperty("ApiDatasourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ApiDatasourceConfig")]
         public ApiDatasourceConfig ApiDatasourceConfig{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public ParamCreateDTO[] ParamList{ get; set; }
 
         /// <summary>
         /// dlc高级参数
         /// </summary>
-        [JsonProperty("DlcExtInfo")]
+        [Newtonsoft.Json.JsonProperty("DlcExtInfo")]
         public string DlcExtInfo{ get; set; }
 
         /// <summary>
         /// 是否查询数据库
         /// </summary>
-        [JsonProperty("QueryDbData")]
+        [Newtonsoft.Json.JsonProperty("QueryDbData")]
         public string QueryDbData{ get; set; }
 
         /// <summary>
         /// 数据表备注
         /// </summary>
-        [JsonProperty("TableComment")]
+        [Newtonsoft.Json.JsonProperty("TableComment")]
         public string TableComment{ get; set; }
 
         /// <summary>
         /// 是否查询字段备注
         /// </summary>
-        [JsonProperty("QueryFieldRemark")]
+        [Newtonsoft.Json.JsonProperty("QueryFieldRemark")]
         public long? QueryFieldRemark{ get; set; }
 
         /// <summary>
         /// 字段备注列表
         /// </summary>
-        [JsonProperty("FieldRemarkList")]
+        [Newtonsoft.Json.JsonProperty("FieldRemarkList")]
         public FieldRemarkDTO[] FieldRemarkList{ get; set; }
 
 

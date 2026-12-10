@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTagRetentionRuleRequest : AbstractModel
+    public class ModifyTagRetentionRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主实例iD</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// <p>命名空间的Id，必须填写原有的命名空间id</p>
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public long? NamespaceId{ get; set; }
 
         /// <summary>
         /// <p>执行周期，必须填写为原来的设置</p>
         /// </summary>
-        [JsonProperty("CronSetting")]
+        [Newtonsoft.Json.JsonProperty("CronSetting")]
         public string CronSetting{ get; set; }
 
         /// <summary>
         /// <p>规则Id</p>
         /// </summary>
-        [JsonProperty("RetentionId")]
+        [Newtonsoft.Json.JsonProperty("RetentionId")]
         public long? RetentionId{ get; set; }
 
         /// <summary>
         /// <p>保留策略，当基本保留策略和高级保留策略同时配置时，优先使用高级保留策略</p>
         /// </summary>
-        [JsonProperty("RetentionRule")]
+        [Newtonsoft.Json.JsonProperty("RetentionRule")]
         public RetentionRule RetentionRule{ get; set; }
 
         /// <summary>
         /// <p>高级保留策略，当基本保留策略和高级保留策略同时配置时，优先使用高级保留策略</p>
         /// </summary>
-        [JsonProperty("AdvancedRuleItems")]
+        [Newtonsoft.Json.JsonProperty("AdvancedRuleItems")]
         public RetentionRuleItem[] AdvancedRuleItems{ get; set; }
 
         /// <summary>
         /// <p>是否禁用规则</p>
         /// </summary>
-        [JsonProperty("Disabled")]
+        [Newtonsoft.Json.JsonProperty("Disabled")]
         public bool? Disabled{ get; set; }
 
 

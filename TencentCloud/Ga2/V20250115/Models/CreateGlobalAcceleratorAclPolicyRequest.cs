@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGlobalAcceleratorAclPolicyRequest : AbstractModel
+    public class CreateGlobalAcceleratorAclPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全球加速实例ID。</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>默认行为。</p><p>枚举值：</p><ul><li>ACCEPT： 默认准许所有流量访问通道</li><li>DROP： 默认拒绝所有流量访问通道</li></ul>
         /// </summary>
-        [JsonProperty("DefaultAction")]
+        [Newtonsoft.Json.JsonProperty("DefaultAction")]
         public string DefaultAction{ get; set; }
 
 

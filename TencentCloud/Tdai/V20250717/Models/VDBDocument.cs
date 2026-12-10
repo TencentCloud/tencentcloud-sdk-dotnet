@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VDBDocument : AbstractModel
+    public class VDBDocument : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>vdb document数据id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>vdb document数据标量字段</p>
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public VDBFieldMap[] Fields{ get; set; }
 
 

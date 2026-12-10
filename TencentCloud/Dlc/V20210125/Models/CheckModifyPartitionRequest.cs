@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckModifyPartitionRequest : AbstractModel
+    public class CheckModifyPartitionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分区编码</p>
         /// </summary>
-        [JsonProperty("PartitionCode")]
+        [Newtonsoft.Json.JsonProperty("PartitionCode")]
         public string PartitionCode{ get; set; }
 
         /// <summary>
         /// <p>目标资源配额列表（计费项+目标数量）</p>
         /// </summary>
-        [JsonProperty("TargetResourceQuotaList")]
+        [Newtonsoft.Json.JsonProperty("TargetResourceQuotaList")]
         public ResourceQuota[] TargetResourceQuotaList{ get; set; }
 
 

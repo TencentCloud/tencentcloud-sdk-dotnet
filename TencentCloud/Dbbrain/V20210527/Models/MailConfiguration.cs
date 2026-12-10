@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MailConfiguration : AbstractModel
+    public class MailConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启邮件发送: 0, 否; 1, 是。
         /// </summary>
-        [JsonProperty("SendMail")]
+        [Newtonsoft.Json.JsonProperty("SendMail")]
         public long? SendMail{ get; set; }
 
         /// <summary>
         /// 地域配置, 如["ap-guangzhou", "ap-shanghai"]。巡检的邮件发送模板，配置需要发送巡检邮件的地域；订阅的邮件发送模板，配置当前订阅实例的所属地域。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string[] Region{ get; set; }
 
         /// <summary>
         /// 包含的健康等级，包括值：HEALTH-健康，SUB_HEALTH-亚健康，RISK-风险，HIGH_RISK-高危。
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public string[] HealthStatus{ get; set; }
 
         /// <summary>
         /// 联系人id, 联系人/联系组不能都为空。
         /// </summary>
-        [JsonProperty("ContactPerson")]
+        [Newtonsoft.Json.JsonProperty("ContactPerson")]
         public long?[] ContactPerson{ get; set; }
 
         /// <summary>
         /// 联系组id, 联系人/联系组不能都为空。
         /// </summary>
-        [JsonProperty("ContactGroup")]
+        [Newtonsoft.Json.JsonProperty("ContactGroup")]
         public long?[] ContactGroup{ get; set; }
 
 

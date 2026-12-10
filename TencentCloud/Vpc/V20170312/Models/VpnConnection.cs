@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpnConnection : AbstractModel
+    public class VpnConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>通道实例ID。</p>
         /// </summary>
-        [JsonProperty("VpnConnectionId")]
+        [Newtonsoft.Json.JsonProperty("VpnConnectionId")]
         public string VpnConnectionId{ get; set; }
 
         /// <summary>
         /// <p>通道名称。</p>
         /// </summary>
-        [JsonProperty("VpnConnectionName")]
+        [Newtonsoft.Json.JsonProperty("VpnConnectionName")]
         public string VpnConnectionName{ get; set; }
 
         /// <summary>
         /// <p>VPC实例ID。</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>VPN网关实例ID。</p>
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
         /// <summary>
         /// <p>对端网关实例ID。</p>
         /// </summary>
-        [JsonProperty("CustomerGatewayId")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayId")]
         public string CustomerGatewayId{ get; set; }
 
         /// <summary>
         /// <p>预共享密钥。</p>
         /// </summary>
-        [JsonProperty("PreShareKey")]
+        [Newtonsoft.Json.JsonProperty("PreShareKey")]
         public string PreShareKey{ get; set; }
 
         /// <summary>
         /// <p>通道传输协议。</p>
         /// </summary>
-        [JsonProperty("VpnProto")]
+        [Newtonsoft.Json.JsonProperty("VpnProto")]
         public string VpnProto{ get; set; }
 
         /// <summary>
         /// <p>通道加密协议。</p>
         /// </summary>
-        [JsonProperty("EncryptProto")]
+        [Newtonsoft.Json.JsonProperty("EncryptProto")]
         public string EncryptProto{ get; set; }
 
         /// <summary>
         /// <p>路由类型。</p>
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public string RouteType{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>通道的生产状态，PENDING：生产中，AVAILABLE：运行中，DELETING：删除中。</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>通道连接状态，AVAILABLE：已连接。</p>
         /// </summary>
-        [JsonProperty("NetStatus")]
+        [Newtonsoft.Json.JsonProperty("NetStatus")]
         public string NetStatus{ get; set; }
 
         /// <summary>
         /// <p>SPD。</p>
         /// </summary>
-        [JsonProperty("SecurityPolicyDatabaseSet")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyDatabaseSet")]
         public SecurityPolicyDatabase[] SecurityPolicyDatabaseSet{ get; set; }
 
         /// <summary>
         /// <p>IKE选项。</p>
         /// </summary>
-        [JsonProperty("IKEOptionsSpecification")]
+        [Newtonsoft.Json.JsonProperty("IKEOptionsSpecification")]
         public IKEOptionsSpecification IKEOptionsSpecification{ get; set; }
 
         /// <summary>
         /// <p>IPSEC选择。</p>
         /// </summary>
-        [JsonProperty("IPSECOptionsSpecification")]
+        [Newtonsoft.Json.JsonProperty("IPSECOptionsSpecification")]
         public IPSECOptionsSpecification IPSECOptionsSpecification{ get; set; }
 
         /// <summary>
         /// <p>是否支持健康状态探测</p>
         /// </summary>
-        [JsonProperty("EnableHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableHealthCheck")]
         public bool? EnableHealthCheck{ get; set; }
 
         /// <summary>
         /// <p>本端探测ip</p>
         /// </summary>
-        [JsonProperty("HealthCheckLocalIp")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckLocalIp")]
         public string HealthCheckLocalIp{ get; set; }
 
         /// <summary>
         /// <p>对端探测ip</p>
         /// </summary>
-        [JsonProperty("HealthCheckRemoteIp")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckRemoteIp")]
         public string HealthCheckRemoteIp{ get; set; }
 
         /// <summary>
         /// <p>通道健康检查状态，AVAILABLE：正常，UNAVAILABLE：不正常。 未配置健康检查不返回该对象</p>
         /// </summary>
-        [JsonProperty("HealthCheckStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckStatus")]
         public string HealthCheckStatus{ get; set; }
 
         /// <summary>
         /// <p>DPD探测开关。默认为0，表示关闭DPD探测。可选值：0（关闭），1（开启）</p>
         /// </summary>
-        [JsonProperty("DpdEnable")]
+        [Newtonsoft.Json.JsonProperty("DpdEnable")]
         public long? DpdEnable{ get; set; }
 
         /// <summary>
         /// <p>DPD超时时间。即探测确认对端不存在需要的时间。</p>
         /// </summary>
-        [JsonProperty("DpdTimeout")]
+        [Newtonsoft.Json.JsonProperty("DpdTimeout")]
         public string DpdTimeout{ get; set; }
 
         /// <summary>
         /// <p>DPD超时后的动作。默认为clear。dpdEnable为1（开启）时有效。可取值为clear（断开）和restart（重试）</p>
         /// </summary>
-        [JsonProperty("DpdAction")]
+        [Newtonsoft.Json.JsonProperty("DpdAction")]
         public string DpdAction{ get; set; }
 
         /// <summary>
         /// <p>标签键值对数组</p>
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// <p>协商类型</p><p>枚举值：</p><ul><li>active： 主动协商</li><li>passive： 被动协商</li><li>flowTrigger： 流量协商</li></ul>
         /// </summary>
-        [JsonProperty("NegotiationType")]
+        [Newtonsoft.Json.JsonProperty("NegotiationType")]
         public string NegotiationType{ get; set; }
 
         /// <summary>
         /// <p>Bgp配置信息</p>
         /// </summary>
-        [JsonProperty("BgpConfig")]
+        [Newtonsoft.Json.JsonProperty("BgpConfig")]
         public BgpConfigAndAsn BgpConfig{ get; set; }
 
         /// <summary>
         /// <p>Nqa配置信息</p>
         /// </summary>
-        [JsonProperty("HealthCheckConfig")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckConfig")]
         public HealthCheckConfig HealthCheckConfig{ get; set; }
 
 

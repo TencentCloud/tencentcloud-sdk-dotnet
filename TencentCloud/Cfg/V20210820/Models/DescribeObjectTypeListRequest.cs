@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeObjectTypeListRequest : AbstractModel
+    public class DescribeObjectTypeListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cfg.V20210820.Models
         /// 1：平台接入的对象
         /// 2：应用所支持的部分对象
         /// </summary>
-        [JsonProperty("SupportType")]
+        [Newtonsoft.Json.JsonProperty("SupportType")]
         public long? SupportType{ get; set; }
 
 

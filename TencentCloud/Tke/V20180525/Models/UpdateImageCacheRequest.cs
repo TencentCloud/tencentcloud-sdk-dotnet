@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateImageCacheRequest : AbstractModel
+    public class UpdateImageCacheRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像缓存ID
         /// </summary>
-        [JsonProperty("ImageCacheId")]
+        [Newtonsoft.Json.JsonProperty("ImageCacheId")]
         public string ImageCacheId{ get; set; }
 
         /// <summary>
         /// 镜像缓存名称
         /// </summary>
-        [JsonProperty("ImageCacheName")]
+        [Newtonsoft.Json.JsonProperty("ImageCacheName")]
         public string ImageCacheName{ get; set; }
 
         /// <summary>
         /// 镜像仓库凭证数组
         /// </summary>
-        [JsonProperty("ImageRegistryCredentials")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryCredentials")]
         public ImageRegistryCredential[] ImageRegistryCredentials{ get; set; }
 
         /// <summary>
         /// 用于制作镜像缓存的容器镜像列表
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public string[] Images{ get; set; }
 
         /// <summary>
         /// 镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
         /// </summary>
-        [JsonProperty("ImageCacheSize")]
+        [Newtonsoft.Json.JsonProperty("ImageCacheSize")]
         public ulong? ImageCacheSize{ get; set; }
 
         /// <summary>
         /// 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
         /// </summary>
-        [JsonProperty("RetentionDays")]
+        [Newtonsoft.Json.JsonProperty("RetentionDays")]
         public ulong? RetentionDays{ get; set; }
 
         /// <summary>
         /// 安全组Id
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 腾讯云标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

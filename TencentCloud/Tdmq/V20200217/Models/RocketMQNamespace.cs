@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQNamespace : AbstractModel
+    public class RocketMQNamespace : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间名称，3-64个字符，只能包含字母、数字、“-”及“_”
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 已废弃，未消费消息的保留时间，以毫秒单位，范围60秒到15天
         /// </summary>
-        [JsonProperty("Ttl")]
+        [Newtonsoft.Json.JsonProperty("Ttl")]
         public ulong? Ttl{ get; set; }
 
         /// <summary>
         /// 消息持久化后保留的时间，以毫秒单位
         /// </summary>
-        [JsonProperty("RetentionTime")]
+        [Newtonsoft.Json.JsonProperty("RetentionTime")]
         public ulong? RetentionTime{ get; set; }
 
         /// <summary>
         /// 说明
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 公网接入点地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicEndpoint")]
         public string PublicEndpoint{ get; set; }
 
         /// <summary>
         /// VPC接入点地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcEndpoint")]
+        [Newtonsoft.Json.JsonProperty("VpcEndpoint")]
         public string VpcEndpoint{ get; set; }
 
         /// <summary>
         /// 内部接入点地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InternalEndpoint")]
+        [Newtonsoft.Json.JsonProperty("InternalEndpoint")]
         public string InternalEndpoint{ get; set; }
 
 

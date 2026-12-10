@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class K8sApiAbnormalRuleInfo : AbstractModel
+    public class K8sApiAbnormalRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否所有集群生效
         /// </summary>
-        [JsonProperty("EffectAllCluster")]
+        [Newtonsoft.Json.JsonProperty("EffectAllCluster")]
         public bool? EffectAllCluster{ get; set; }
 
         /// <summary>
         /// 生效集群IDSet
         /// </summary>
-        [JsonProperty("EffectClusterIDSet")]
+        [Newtonsoft.Json.JsonProperty("EffectClusterIDSet")]
         public string[] EffectClusterIDSet{ get; set; }
 
         /// <summary>
         /// 规则信息列表
         /// </summary>
-        [JsonProperty("RuleInfoList")]
+        [Newtonsoft.Json.JsonProperty("RuleInfoList")]
         public K8sApiAbnormalRuleScopeInfo[] RuleInfoList{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -53,19 +51,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// RT_SYSTEM 系统规则
         /// RT_USER 用户自定义
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
 

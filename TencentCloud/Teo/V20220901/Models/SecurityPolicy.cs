@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityPolicy : AbstractModel
+    public class SecurityPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义规则配置。</p>
         /// </summary>
-        [JsonProperty("CustomRules")]
+        [Newtonsoft.Json.JsonProperty("CustomRules")]
         public CustomRules CustomRules{ get; set; }
 
         /// <summary>
         /// <p>托管规则配置。</p>
         /// </summary>
-        [JsonProperty("ManagedRules")]
+        [Newtonsoft.Json.JsonProperty("ManagedRules")]
         public ManagedRules ManagedRules{ get; set; }
 
         /// <summary>
         /// <p>HTTP DDOS 防护配置。</p>
         /// </summary>
-        [JsonProperty("HttpDDoSProtection")]
+        [Newtonsoft.Json.JsonProperty("HttpDDoSProtection")]
         public HttpDDoSProtection HttpDDoSProtection{ get; set; }
 
         /// <summary>
         /// <p>速率限制规则配置。</p>
         /// </summary>
-        [JsonProperty("RateLimitingRules")]
+        [Newtonsoft.Json.JsonProperty("RateLimitingRules")]
         public RateLimitingRules RateLimitingRules{ get; set; }
 
         /// <summary>
         /// <p>例外规则配置。</p>
         /// </summary>
-        [JsonProperty("ExceptionRules")]
+        [Newtonsoft.Json.JsonProperty("ExceptionRules")]
         public ExceptionRules ExceptionRules{ get; set; }
 
         /// <summary>
         /// <p>Bot 管理配置。</p>
         /// </summary>
-        [JsonProperty("BotManagement")]
+        [Newtonsoft.Json.JsonProperty("BotManagement")]
         public BotManagement BotManagement{ get; set; }
 
         /// <summary>
         /// <p>基础 Bot 管理配置。</p>
         /// </summary>
-        [JsonProperty("BotManagementLite")]
+        [Newtonsoft.Json.JsonProperty("BotManagementLite")]
         public BotManagementLite BotManagementLite{ get; set; }
 
         /// <summary>
         /// <p>默认拦截动作配置。</p>
         /// </summary>
-        [JsonProperty("DefaultDenySecurityActionParameters")]
+        [Newtonsoft.Json.JsonProperty("DefaultDenySecurityActionParameters")]
         public DefaultDenySecurityActionParameters DefaultDenySecurityActionParameters{ get; set; }
 
         /// <summary>
         /// <p>回源请求携带安全头部配置，配置生效后将携带对应 keyname 的请求头部回源。</p>
         /// </summary>
-        [JsonProperty("SecurityHeadersToOrigin")]
+        [Newtonsoft.Json.JsonProperty("SecurityHeadersToOrigin")]
         public SecurityHeadersToOrigin SecurityHeadersToOrigin{ get; set; }
 
 

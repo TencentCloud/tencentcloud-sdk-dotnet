@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tsw.V20210412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTokenRequest : AbstractModel
+    public class DescribeTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExclusiveInstanceDetailRequest : AbstractModel
+    public class DescribeExclusiveInstanceDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 独享实例唯一id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

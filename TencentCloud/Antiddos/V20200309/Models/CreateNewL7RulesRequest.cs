@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNewL7RulesRequest : AbstractModel
+    public class CreateNewL7RulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则列表
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public L7RuleEntry[] Rules{ get; set; }
 
         /// <summary>
         /// DDoS防护子产品代号（bgpip表示高防IP）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 资源ID列表
         /// </summary>
-        [JsonProperty("IdList")]
+        [Newtonsoft.Json.JsonProperty("IdList")]
         public string[] IdList{ get; set; }
 
         /// <summary>
         /// 资源IP列表
         /// </summary>
-        [JsonProperty("VipList")]
+        [Newtonsoft.Json.JsonProperty("VipList")]
         public string[] VipList{ get; set; }
 
 

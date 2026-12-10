@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationVersion : AbstractModel
+    public class ApplicationVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本类型。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 版本ID。
         /// </summary>
-        [JsonProperty("ApplicationVersionId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersionId")]
         public string ApplicationVersionId{ get; set; }
 
         /// <summary>
         /// 发布名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 发布描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 入口文件。
         /// </summary>
-        [JsonProperty("Entrypoint")]
+        [Newtonsoft.Json.JsonProperty("Entrypoint")]
         public string Entrypoint{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 创建者名称。
         /// </summary>
-        [JsonProperty("CreatorName")]
+        [Newtonsoft.Json.JsonProperty("CreatorName")]
         public string CreatorName{ get; set; }
 
         /// <summary>
         /// 创建者ID。
         /// </summary>
-        [JsonProperty("CreatorId")]
+        [Newtonsoft.Json.JsonProperty("CreatorId")]
         public string CreatorId{ get; set; }
 
         /// <summary>
         /// Git信息。
         /// </summary>
-        [JsonProperty("GitInfo")]
+        [Newtonsoft.Json.JsonProperty("GitInfo")]
         [System.Obsolete]
         public string GitInfo{ get; set; }
 
         /// <summary>
         /// Git信息。
         /// </summary>
-        [JsonProperty("GitSource")]
+        [Newtonsoft.Json.JsonProperty("GitSource")]
         public GitInfo GitSource{ get; set; }
 
         /// <summary>
         /// COS信息。
         /// </summary>
-        [JsonProperty("CosSource")]
+        [Newtonsoft.Json.JsonProperty("CosSource")]
         public CosFileInfo CosSource{ get; set; }
 
 

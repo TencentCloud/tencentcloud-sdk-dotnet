@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CVEWhitelistItem : AbstractModel
+    public class CVEWhitelistItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞白名单 ID
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
 

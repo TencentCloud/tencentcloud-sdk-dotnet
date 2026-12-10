@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVulContainerExportJobRequest : AbstractModel
+    public class CreateVulContainerExportJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞PocID
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
         /// <summary>
         /// 需要返回的数量，默认为50000，最大值为50000
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// <li>ContainerID- string - 是否必填：否 - 容器ID</li>
         /// <li>ContainerName- String -是否必填: 否 - 容器名称</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public RunTimeFilters[] Filters{ get; set; }
 
 

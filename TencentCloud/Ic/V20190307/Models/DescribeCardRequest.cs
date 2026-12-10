@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ic.V20190307.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCardRequest : AbstractModel
+    public class DescribeCardRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("Sdkappid")]
+        [Newtonsoft.Json.JsonProperty("Sdkappid")]
         public long? Sdkappid{ get; set; }
 
         /// <summary>
         /// 卡片ID
         /// </summary>
-        [JsonProperty("Iccid")]
+        [Newtonsoft.Json.JsonProperty("Iccid")]
         public string Iccid{ get; set; }
 
 

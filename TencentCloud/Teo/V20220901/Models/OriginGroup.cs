@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginGroup : AbstractModel
+    public class OriginGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源站组ID。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 源站组名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -41,37 +39,37 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>GENERAL：通用型源站组；</li>
         /// <li>HTTP： HTTP专用型源站组。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 源站记录信息。
         /// </summary>
-        [JsonProperty("Records")]
+        [Newtonsoft.Json.JsonProperty("Records")]
         public OriginRecord[] Records{ get; set; }
 
         /// <summary>
         /// 源站组被引用实例列表。	
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public OriginGroupReference[] References{ get; set; }
 
         /// <summary>
         /// 源站组创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 源站组更新时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 回源Host Header。
         /// </summary>
-        [JsonProperty("HostHeader")]
+        [Newtonsoft.Json.JsonProperty("HostHeader")]
         public string HostHeader{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginOutResponseData : AbstractModel
+    public class LoginOutResponseData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务器时间戳毫秒
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
 

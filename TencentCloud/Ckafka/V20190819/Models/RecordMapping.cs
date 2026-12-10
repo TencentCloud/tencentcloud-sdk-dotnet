@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordMapping : AbstractModel
+    public class RecordMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息的 key 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JsonKey")]
+        [Newtonsoft.Json.JsonProperty("JsonKey")]
         public string JsonKey{ get; set; }
 
         /// <summary>
         /// 消息类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 消息是否允许为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AllowNull")]
+        [Newtonsoft.Json.JsonProperty("AllowNull")]
         public bool? AllowNull{ get; set; }
 
         /// <summary>
         /// 对应映射列名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
         /// <summary>
         /// 数据库表额外字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public string ExtraInfo{ get; set; }
 
         /// <summary>
         /// 当前列大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColumnSize")]
+        [Newtonsoft.Json.JsonProperty("ColumnSize")]
         public string ColumnSize{ get; set; }
 
         /// <summary>
         /// 当前列精度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DecimalDigits")]
+        [Newtonsoft.Json.JsonProperty("DecimalDigits")]
         public string DecimalDigits{ get; set; }
 
         /// <summary>
         /// 是否为自增列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoIncrement")]
+        [Newtonsoft.Json.JsonProperty("AutoIncrement")]
         public bool? AutoIncrement{ get; set; }
 
         /// <summary>
         /// 数据库表默认参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
 

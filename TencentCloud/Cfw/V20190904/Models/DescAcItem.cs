@@ -17,246 +17,244 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescAcItem : AbstractModel
+    public class DescAcItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问源
         /// </summary>
-        [JsonProperty("SourceContent")]
+        [Newtonsoft.Json.JsonProperty("SourceContent")]
         public string SourceContent{ get; set; }
 
         /// <summary>
         /// 访问目的
         /// </summary>
-        [JsonProperty("TargetContent")]
+        [Newtonsoft.Json.JsonProperty("TargetContent")]
         public string TargetContent{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 访问控制策略中设置的流量通过云防火墙的方式。取值： accept：放行 drop：拒绝 log：观察
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 命中次数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 执行顺序
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public ulong? OrderIndex{ get; set; }
 
         /// <summary>
         /// 访问源类型：入向规则时类型可以为 ip,net,template,location；出向规则时可以为 ip,net,template,instance,group,tag
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// 访问目的类型：入向规则时类型可以为ip,net,template,instance,group,tag；出向规则时可以为 ip,net,domain,template,location,dnsparse
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// 规则对应的唯一id
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public ulong? Uuid{ get; set; }
 
         /// <summary>
         /// 规则有效性
         /// </summary>
-        [JsonProperty("Invalid")]
+        [Newtonsoft.Json.JsonProperty("Invalid")]
         public ulong? Invalid{ get; set; }
 
         /// <summary>
         /// 0为正常规则,1为地域规则
         /// </summary>
-        [JsonProperty("IsRegion")]
+        [Newtonsoft.Json.JsonProperty("IsRegion")]
         public ulong? IsRegion{ get; set; }
 
         /// <summary>
         /// 国家id
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public ulong? CountryCode{ get; set; }
 
         /// <summary>
         /// 城市id
         /// </summary>
-        [JsonProperty("CityCode")]
+        [Newtonsoft.Json.JsonProperty("CityCode")]
         public ulong? CityCode{ get; set; }
 
         /// <summary>
         /// 国家名称
         /// </summary>
-        [JsonProperty("CountryName")]
+        [Newtonsoft.Json.JsonProperty("CountryName")]
         public string CountryName{ get; set; }
 
         /// <summary>
         /// 省名称
         /// </summary>
-        [JsonProperty("CityName")]
+        [Newtonsoft.Json.JsonProperty("CityName")]
         public string CityName{ get; set; }
 
         /// <summary>
         /// 云厂商code
         /// </summary>
-        [JsonProperty("CloudCode")]
+        [Newtonsoft.Json.JsonProperty("CloudCode")]
         public string CloudCode{ get; set; }
 
         /// <summary>
         /// 0为正常规则,1为云厂商规则
         /// </summary>
-        [JsonProperty("IsCloud")]
+        [Newtonsoft.Json.JsonProperty("IsCloud")]
         public ulong? IsCloud{ get; set; }
 
         /// <summary>
         /// 规则状态，true表示启用，false表示禁用
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public string Enable{ get; set; }
 
         /// <summary>
         /// 规则方向：1，入向；0，出向
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 内部使用的uuid，一般情况下不会使用到该字段
         /// </summary>
-        [JsonProperty("InternalUuid")]
+        [Newtonsoft.Json.JsonProperty("InternalUuid")]
         public long? InternalUuid{ get; set; }
 
         /// <summary>
         /// 规则状态，查询规则命中详情时该字段有效，0：新增，1: 已删除, 2: 编辑删除
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 关联任务详情
         /// </summary>
-        [JsonProperty("BetaList")]
+        [Newtonsoft.Json.JsonProperty("BetaList")]
         public BetaInfoByACL[] BetaList{ get; set; }
 
         /// <summary>
         /// （1）互联网边界防火墙，生效范围：serial，串行；side，旁路；all，全局；
         /// （2）NAT边界防火墙：ALL，全局生效；ap-guangzhou，生效的地域；cfwnat-xxx，生效基于实例维度
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// 生效范围描述
         /// </summary>
-        [JsonProperty("ScopeDesc")]
+        [Newtonsoft.Json.JsonProperty("ScopeDesc")]
         public string ScopeDesc{ get; set; }
 
         /// <summary>
         /// 互联网边界防火墙使用的内部规则id
         /// </summary>
-        [JsonProperty("InternetBorderUuid")]
+        [Newtonsoft.Json.JsonProperty("InternetBorderUuid")]
         public string InternetBorderUuid{ get; set; }
 
         /// <summary>
         /// 协议端口组名称
         /// </summary>
-        [JsonProperty("ParamTemplateName")]
+        [Newtonsoft.Json.JsonProperty("ParamTemplateName")]
         public string ParamTemplateName{ get; set; }
 
         /// <summary>
         /// 协议端口组ID
         /// </summary>
-        [JsonProperty("ParamTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ParamTemplateId")]
         public string ParamTemplateId{ get; set; }
 
         /// <summary>
         /// 访问源名称
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// 访问目的名称
         /// </summary>
-        [JsonProperty("TargetName")]
+        [Newtonsoft.Json.JsonProperty("TargetName")]
         public string TargetName{ get; set; }
 
         /// <summary>
         /// 规则最近命中时间
         /// </summary>
-        [JsonProperty("LastHitTime")]
+        [Newtonsoft.Json.JsonProperty("LastHitTime")]
         public string LastHitTime{ get; set; }
 
         /// <summary>
         /// 地区简称
         /// </summary>
-        [JsonProperty("CountryKey")]
+        [Newtonsoft.Json.JsonProperty("CountryKey")]
         public string CountryKey{ get; set; }
 
         /// <summary>
         /// 省份、城市简称
         /// </summary>
-        [JsonProperty("CityKey")]
+        [Newtonsoft.Json.JsonProperty("CityKey")]
         public string CityKey{ get; set; }
 
         /// <summary>
         /// 规则创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 规则最近更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 目的值的类型，与TargetType或DestType所代表的目的类型含义有所不同，如目的类型是template,但template分ip模板和域名模板，故需通过DestValueType进一步区分
         /// </summary>
-        [JsonProperty("DestValueType")]
+        [Newtonsoft.Json.JsonProperty("DestValueType")]
         public string DestValueType{ get; set; }
 
         /// <summary>
         /// 规则分区，1最前分区，2中间分区，3最后分区
         /// </summary>
-        [JsonProperty("RulePartition")]
+        [Newtonsoft.Json.JsonProperty("RulePartition")]
         public long? RulePartition{ get; set; }
 
 

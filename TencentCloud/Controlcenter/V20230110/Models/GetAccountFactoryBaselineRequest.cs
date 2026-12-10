@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Controlcenter.V20230110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAccountFactoryBaselineRequest : AbstractModel
+    public class GetAccountFactoryBaselineRequest : TencentCloud.Common.AbstractModel
     {
         
 

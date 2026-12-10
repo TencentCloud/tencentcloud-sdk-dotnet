@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MessageLocalized : AbstractModel
+    public class MessageLocalized : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字符串
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 在该语言中
         /// </summary>
-        [JsonProperty("Locale")]
+        [Newtonsoft.Json.JsonProperty("Locale")]
         public string Locale{ get; set; }
 
 

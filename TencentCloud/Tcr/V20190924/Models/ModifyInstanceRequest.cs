@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceRequest : AbstractModel
+    public class ModifyInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// <p>实例的规格,<br>基础版：basic<br>标准版：standard<br>高级版：premium</p>
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// <p>实例删除保护，false为关闭</p>
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
         /// <summary>
         /// <p>实例是否开启多版本控制，false为关闭</p>
         /// </summary>
-        [JsonProperty("EnableCosVersioning")]
+        [Newtonsoft.Json.JsonProperty("EnableCosVersioning")]
         public bool? EnableCosVersioning{ get; set; }
 
 

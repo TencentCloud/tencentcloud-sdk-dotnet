@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SAMLServiceProvider : AbstractModel
+    public class SAMLServiceProvider : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// https://tencentcloudsso.com/saml/sp/z-sjw8ensa**
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// 空间ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// SP 元数据文档（Base64 编码）。
         /// </summary>
-        [JsonProperty("EncodedMetadataDocument")]
+        [Newtonsoft.Json.JsonProperty("EncodedMetadataDocument")]
         public string EncodedMetadataDocument{ get; set; }
 
         /// <summary>
         /// SP 的 ACS URL。
         /// </summary>
-        [JsonProperty("AcsUrl")]
+        [Newtonsoft.Json.JsonProperty("AcsUrl")]
         public string AcsUrl{ get; set; }
 
 

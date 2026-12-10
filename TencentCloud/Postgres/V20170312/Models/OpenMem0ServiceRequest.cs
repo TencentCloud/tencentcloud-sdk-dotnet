@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenMem0ServiceRequest : AbstractModel
+    public class OpenMem0ServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// <p>AgenticBaseID，开启Mem0服务前请先开通AgenticBase套餐</p>
         /// </summary>
-        [JsonProperty("AgenticBaseId")]
+        [Newtonsoft.Json.JsonProperty("AgenticBaseId")]
         public string AgenticBaseId{ get; set; }
 
         /// <summary>
         /// <p>Mem0服务使用的LLM模型</p><p>枚举值：</p><ul><li>auto： 自动选择合适的模型</li><li>deepseek-v4-flash： deepseek-v4-flash</li><li>deepseek-v4-pro： deepseek-v4-pro</li><li>glm-5： glm-5</li><li>glm-5-turbo： glm-5-turbo</li><li>glm-5.1： glm-5.1</li><li>kimi-k2.5： kimi-k2.5</li><li>kimi-k2.6： kimi-k2.6</li><li>minimax-m2.5： minimax-m2.5</li><li>minimax-m2.7： minimax-m2.7</li></ul>
         /// </summary>
-        [JsonProperty("LLMModel")]
+        [Newtonsoft.Json.JsonProperty("LLMModel")]
         public string LLMModel{ get; set; }
 
         /// <summary>
         /// <p>请前往腾讯云Tokenhub开通服务将ApiKey填入</p>
         /// </summary>
-        [JsonProperty("EmbeddingApiKey")]
+        [Newtonsoft.Json.JsonProperty("EmbeddingApiKey")]
         public string EmbeddingApiKey{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShipperTaskInfo : AbstractModel
+    public class ShipperTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 投递任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 投递信息ID
         /// </summary>
-        [JsonProperty("ShipperId")]
+        [Newtonsoft.Json.JsonProperty("ShipperId")]
         public string ShipperId{ get; set; }
 
         /// <summary>
         /// 日志主题ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 本批投递的日志的开始时间戳，毫秒
         /// </summary>
-        [JsonProperty("RangeStart")]
+        [Newtonsoft.Json.JsonProperty("RangeStart")]
         public long? RangeStart{ get; set; }
 
         /// <summary>
         /// 本批投递的日志的结束时间戳， 毫秒
         /// </summary>
-        [JsonProperty("RangeEnd")]
+        [Newtonsoft.Json.JsonProperty("RangeEnd")]
         public long? RangeEnd{ get; set; }
 
         /// <summary>
         /// 本次投递任务的开始时间戳， 毫秒
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 本次投递任务的结束时间戳， 毫秒
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
@@ -73,13 +71,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - running：任务处理中。
         /// - failed：任务失败。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 结果的详细信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

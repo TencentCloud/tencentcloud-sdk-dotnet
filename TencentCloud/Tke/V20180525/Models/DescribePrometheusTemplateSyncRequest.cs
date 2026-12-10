@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusTemplateSyncRequest : AbstractModel
+    public class DescribePrometheusTemplateSyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

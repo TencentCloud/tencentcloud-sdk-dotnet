@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationOriginSuffixConfig : AbstractModel
+    public class IncrementalMigrationOriginSuffixConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件后缀；如填充 `.ts` ，则回源地址为：`http(s)://<回源域名>/<文件名>.ts`。
         /// </summary>
-        [JsonProperty("Suffix")]
+        [Newtonsoft.Json.JsonProperty("Suffix")]
         public string Suffix{ get; set; }
 
 

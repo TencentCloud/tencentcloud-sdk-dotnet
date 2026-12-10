@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateLimitConfigForBudget : AbstractModel
+    public class RateLimitConfigForBudget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>每分钟限制的请求数量。</p><p>单位：次/分钟。</p>
         /// </summary>
-        [JsonProperty("RPM")]
+        [Newtonsoft.Json.JsonProperty("RPM")]
         public ulong? RPM{ get; set; }
 
         /// <summary>
         /// <p>每分钟限制的Token数量。</p><p>单位：个/分钟。</p>
         /// </summary>
-        [JsonProperty("TPM")]
+        [Newtonsoft.Json.JsonProperty("TPM")]
         public ulong? TPM{ get; set; }
 
 

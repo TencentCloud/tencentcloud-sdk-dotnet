@@ -17,121 +17,119 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApisStatusResultApiIdStatusSetInfo : AbstractModel
+    public class DescribeApisStatusResultApiIdStatusSetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务唯一ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// API唯一ID。
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// 用户自定义的 API 接口描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiDesc")]
+        [Newtonsoft.Json.JsonProperty("ApiDesc")]
         public string ApiDesc{ get; set; }
 
         /// <summary>
         /// 创建时间。按照 ISO8601 标准表示，并且使用 UTC 时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 最后修改时间。按照 ISO8601 标准表示，并且使用 UTC 时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// API 接口的名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// VPCID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public long? VpcId{ get; set; }
 
         /// <summary>
         /// VPC唯一ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// API类型。取值为NORMAL（普通API）和TSF（微服务API）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public string ApiType{ get; set; }
 
         /// <summary>
         /// API协议。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 是否买后调试。（云市场预留字段）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsDebugAfterCharge")]
+        [Newtonsoft.Json.JsonProperty("IsDebugAfterCharge")]
         public bool? IsDebugAfterCharge{ get; set; }
 
         /// <summary>
         /// API 鉴权类型。取值为SECRET（密钥对鉴权）、NONE（免鉴权）、OAUTH、EIAM。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// OAUTH API的类型。当AuthType 为 OAUTH时该字段有效， 取值为NORMAL（业务API）和 OAUTH（授权API）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiBusinessType")]
+        [Newtonsoft.Json.JsonProperty("ApiBusinessType")]
         public string ApiBusinessType{ get; set; }
 
         /// <summary>
         /// 关联的授权API 唯一 ID，当AuthType为OAUTH且ApiBusinessType为NORMAL时生效。标示业务API绑定的oauth2.0授权API唯一ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthRelationApiId")]
+        [Newtonsoft.Json.JsonProperty("AuthRelationApiId")]
         public string AuthRelationApiId{ get; set; }
 
         /// <summary>
         /// OAUTH 配置信息。当AuthType是OAUTH时生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OauthConfig")]
+        [Newtonsoft.Json.JsonProperty("OauthConfig")]
         public OauthConfig OauthConfig{ get; set; }
 
         /// <summary>
         /// 授权API关联的业务API列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelationBuniessApiIds")]
+        [Newtonsoft.Json.JsonProperty("RelationBuniessApiIds")]
         [System.Obsolete]
         public string[] RelationBuniessApiIds{ get; set; }
 
@@ -139,21 +137,21 @@ namespace TencentCloud.Apigateway.V20180808.Models
         /// API关联的标签信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApigatewayTags[] Tags{ get; set; }
 
         /// <summary>
         /// API 的路径，如 /path。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// API 的请求方法，如 GET。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
 

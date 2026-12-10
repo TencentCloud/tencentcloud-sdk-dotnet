@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvoiceItem : AbstractModel
+    public class InvoiceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// FailedOperation.UnKnowError：表示识别失败；
         /// 其它错误码见各个票据接口的定义。
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
@@ -54,74 +52,74 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 19：海关缴款书
         /// 20：银行回单
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 该发票在原图片中的四点坐标。
         /// </summary>
-        [JsonProperty("Polygon")]
+        [Newtonsoft.Json.JsonProperty("Polygon")]
         public Polygon Polygon{ get; set; }
 
         /// <summary>
         /// 识别出切图后各图片的旋转角度。
         /// </summary>
-        [JsonProperty("Angle")]
+        [Newtonsoft.Json.JsonProperty("Angle")]
         public float? Angle{ get; set; }
 
         /// <summary>
         /// 识别到的内容。
         /// </summary>
-        [JsonProperty("SingleInvoiceInfos")]
+        [Newtonsoft.Json.JsonProperty("SingleInvoiceInfos")]
         public SingleInvoiceItem SingleInvoiceInfos{ get; set; }
 
         /// <summary>
         /// 发票处于识别图片或PDF文件中的页码，默认从1开始。
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// 发票详细类型，详见票据识别（高级版）接口文档说明中 SubType 返回值说明
         /// </summary>
-        [JsonProperty("SubType")]
+        [Newtonsoft.Json.JsonProperty("SubType")]
         public string SubType{ get; set; }
 
         /// <summary>
         /// 发票类型描述，详见票据识别（高级版）接口文档说明中 TypeDescription  返回值说明
         /// </summary>
-        [JsonProperty("TypeDescription")]
+        [Newtonsoft.Json.JsonProperty("TypeDescription")]
         public string TypeDescription{ get; set; }
 
         /// <summary>
         /// 切割单图文件，Base64编码后的切图后的图片文件，开启 EnableCutImage 后进行返回
         /// </summary>
-        [JsonProperty("CutImage")]
+        [Newtonsoft.Json.JsonProperty("CutImage")]
         public string CutImage{ get; set; }
 
         /// <summary>
         /// 发票详细类型描述，详见上方 SubType 返回值说明
         /// </summary>
-        [JsonProperty("SubTypeDescription")]
+        [Newtonsoft.Json.JsonProperty("SubTypeDescription")]
         public string SubTypeDescription{ get; set; }
 
         /// <summary>
         /// 该发票中所有字段坐标信息。包括字段英文名称、字段值所在位置四点坐标、字段所属行号，具体内容请点击左侧链接。
         /// 字段在原始图的坐标可以根据Polygon转换得出。
         /// </summary>
-        [JsonProperty("ItemPolygon")]
+        [Newtonsoft.Json.JsonProperty("ItemPolygon")]
         public ItemPolygonInfo[] ItemPolygon{ get; set; }
 
         /// <summary>
         /// 二维码数据。
         /// </summary>
-        [JsonProperty("QRCode")]
+        [Newtonsoft.Json.JsonProperty("QRCode")]
         public string QRCode{ get; set; }
 
         /// <summary>
         /// 印章信息
         /// </summary>
-        [JsonProperty("InvoiceSealInfo")]
+        [Newtonsoft.Json.JsonProperty("InvoiceSealInfo")]
         public InvoiceSealInfo InvoiceSealInfo{ get; set; }
 
 

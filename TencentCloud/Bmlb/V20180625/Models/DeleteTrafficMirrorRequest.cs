@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTrafficMirrorRequest : AbstractModel
+    public class DeleteTrafficMirrorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量镜像实例ID数组，可以批量删除，每次删除上限为20
         /// </summary>
-        [JsonProperty("TrafficMirrorIds")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorIds")]
         public string[] TrafficMirrorIds{ get; set; }
 
 

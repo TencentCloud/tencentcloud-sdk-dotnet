@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiagnosisInfo : AbstractModel
+    public class DiagnosisInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 默认0，0:初诊-常规诊疗 1:复诊 2:检验检查/取药/咨询/疫苗 3:信息缺失 4:信息错误
         /// </summary>
-        [JsonProperty("IntentType")]
+        [Newtonsoft.Json.JsonProperty("IntentType")]
         public long? IntentType{ get; set; }
 
         /// <summary>
         /// 诊断风险
         /// </summary>
-        [JsonProperty("RiskInfo")]
+        [Newtonsoft.Json.JsonProperty("RiskInfo")]
         public string RiskInfo{ get; set; }
 
         /// <summary>
         /// 疑似诊断列表
         /// </summary>
-        [JsonProperty("SuspectedDiagnosis")]
+        [Newtonsoft.Json.JsonProperty("SuspectedDiagnosis")]
         public SuspectedDiagnosis[] SuspectedDiagnosis{ get; set; }
 
         /// <summary>
         /// 转诊提醒
         /// </summary>
-        [JsonProperty("ReferralInfo")]
+        [Newtonsoft.Json.JsonProperty("ReferralInfo")]
         public ReferralInfo ReferralInfo{ get; set; }
 
         /// <summary>
         /// 危急重症
         /// </summary>
-        [JsonProperty("CriticalInfo")]
+        [Newtonsoft.Json.JsonProperty("CriticalInfo")]
         public CriticalInfo[] CriticalInfo{ get; set; }
 
         /// <summary>
         /// 生命体征风险
         /// </summary>
-        [JsonProperty("VitalSignsInfo")]
+        [Newtonsoft.Json.JsonProperty("VitalSignsInfo")]
         public VitalSignsInfo VitalSignsInfo{ get; set; }
 
         /// <summary>
         /// 鉴别诊断
         /// </summary>
-        [JsonProperty("DifferDiagnosis")]
+        [Newtonsoft.Json.JsonProperty("DifferDiagnosis")]
         public DifferDiagnosis[] DifferDiagnosis{ get; set; }
 
         /// <summary>
         /// 病历质控
         /// </summary>
-        [JsonProperty("RecordQuality")]
+        [Newtonsoft.Json.JsonProperty("RecordQuality")]
         public RecordQuality RecordQuality{ get; set; }
 
         /// <summary>
         /// 当前诊断
         /// </summary>
-        [JsonProperty("CurrentDiagnosis")]
+        [Newtonsoft.Json.JsonProperty("CurrentDiagnosis")]
         public CurrentDiagnosis[] CurrentDiagnosis{ get; set; }
 
         /// <summary>
         /// 治疗方案
         /// </summary>
-        [JsonProperty("TreatmentGuide")]
+        [Newtonsoft.Json.JsonProperty("TreatmentGuide")]
         public TreatmentGuide[] TreatmentGuide{ get; set; }
 
         /// <summary>
         /// 病历质控
         /// </summary>
-        [JsonProperty("EmrQuality")]
+        [Newtonsoft.Json.JsonProperty("EmrQuality")]
         public EmrQuality EmrQuality{ get; set; }
 
         /// <summary>
         /// 健康处方
         /// </summary>
-        [JsonProperty("HealthPrescriptions")]
+        [Newtonsoft.Json.JsonProperty("HealthPrescriptions")]
         public HealthPrescriptions[] HealthPrescriptions{ get; set; }
 
 

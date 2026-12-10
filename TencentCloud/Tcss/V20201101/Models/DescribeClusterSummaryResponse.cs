@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterSummaryResponse : AbstractModel
+    public class DescribeClusterSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 有风险的集群数量
         /// </summary>
-        [JsonProperty("RiskClusterCount")]
+        [Newtonsoft.Json.JsonProperty("RiskClusterCount")]
         public ulong? RiskClusterCount{ get; set; }
 
         /// <summary>
         /// 未检查的集群数量
         /// </summary>
-        [JsonProperty("UncheckClusterCount")]
+        [Newtonsoft.Json.JsonProperty("UncheckClusterCount")]
         public ulong? UncheckClusterCount{ get; set; }
 
         /// <summary>
         /// 托管集群数量
         /// </summary>
-        [JsonProperty("ManagedClusterCount")]
+        [Newtonsoft.Json.JsonProperty("ManagedClusterCount")]
         public ulong? ManagedClusterCount{ get; set; }
 
         /// <summary>
         /// 独立集群数量
         /// </summary>
-        [JsonProperty("IndependentClusterCount")]
+        [Newtonsoft.Json.JsonProperty("IndependentClusterCount")]
         public ulong? IndependentClusterCount{ get; set; }
 
         /// <summary>
         /// 无风险的集群数量
         /// </summary>
-        [JsonProperty("NoRiskClusterCount")]
+        [Newtonsoft.Json.JsonProperty("NoRiskClusterCount")]
         public ulong? NoRiskClusterCount{ get; set; }
 
         /// <summary>
         /// 已经检查集群数
         /// </summary>
-        [JsonProperty("CheckedClusterCount")]
+        [Newtonsoft.Json.JsonProperty("CheckedClusterCount")]
         public ulong? CheckedClusterCount{ get; set; }
 
         /// <summary>
         /// 自动检查集群数
         /// </summary>
-        [JsonProperty("AutoCheckClusterCount")]
+        [Newtonsoft.Json.JsonProperty("AutoCheckClusterCount")]
         public ulong? AutoCheckClusterCount{ get; set; }
 
         /// <summary>
         /// 手动检查集群数
         /// </summary>
-        [JsonProperty("ManualCheckClusterCount")]
+        [Newtonsoft.Json.JsonProperty("ManualCheckClusterCount")]
         public ulong? ManualCheckClusterCount{ get; set; }
 
         /// <summary>
         /// 检查失败集群数
         /// </summary>
-        [JsonProperty("FailedClusterCount")]
+        [Newtonsoft.Json.JsonProperty("FailedClusterCount")]
         public ulong? FailedClusterCount{ get; set; }
 
         /// <summary>
         /// 未导入的集群数量
         /// </summary>
-        [JsonProperty("NotImportedClusterCount")]
+        [Newtonsoft.Json.JsonProperty("NotImportedClusterCount")]
         public ulong? NotImportedClusterCount{ get; set; }
 
         /// <summary>
         /// eks集群数量
         /// </summary>
-        [JsonProperty("ServerlessClusterCount")]
+        [Newtonsoft.Json.JsonProperty("ServerlessClusterCount")]
         public ulong? ServerlessClusterCount{ get; set; }
 
         /// <summary>
         /// TKE集群数量
         /// </summary>
-        [JsonProperty("TkeClusterCount")]
+        [Newtonsoft.Json.JsonProperty("TkeClusterCount")]
         public ulong? TkeClusterCount{ get; set; }
 
         /// <summary>
         /// 用户自建腾讯云集群数量
         /// </summary>
-        [JsonProperty("UserCreateTencentClusterCount")]
+        [Newtonsoft.Json.JsonProperty("UserCreateTencentClusterCount")]
         public ulong? UserCreateTencentClusterCount{ get; set; }
 
         /// <summary>
         /// 用户自建集群混合云数量
         /// </summary>
-        [JsonProperty("UserCreateHybridClusterCount")]
+        [Newtonsoft.Json.JsonProperty("UserCreateHybridClusterCount")]
         public ulong? UserCreateHybridClusterCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

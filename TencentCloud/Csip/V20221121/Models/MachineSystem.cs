@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineSystem : AbstractModel
+    public class MachineSystem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CPU信息</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public string Cpu{ get; set; }
 
         /// <summary>
         /// <p>CPU使用率</p>
         /// </summary>
-        [JsonProperty("CpuLoad")]
+        [Newtonsoft.Json.JsonProperty("CpuLoad")]
         public string CpuLoad{ get; set; }
 
         /// <summary>
         /// <p>CPU负载指标</p>
         /// </summary>
-        [JsonProperty("CpuLoadNum")]
+        [Newtonsoft.Json.JsonProperty("CpuLoadNum")]
         public string CpuLoadNum{ get; set; }
 
         /// <summary>
         /// <p>CPU核数</p>
         /// </summary>
-        [JsonProperty("CpuSize")]
+        [Newtonsoft.Json.JsonProperty("CpuSize")]
         public ulong? CpuSize{ get; set; }
 
         /// <summary>
         /// <p>磁盘使用率</p>
         /// </summary>
-        [JsonProperty("DiskLoad")]
+        [Newtonsoft.Json.JsonProperty("DiskLoad")]
         public string DiskLoad{ get; set; }
 
         /// <summary>
         /// <p>磁盘大小(MB)</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
         /// <p>首次采集时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public long? FirstTime{ get; set; }
 
         /// <summary>
         /// <p>是否新增</p>
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public long? IsNew{ get; set; }
 
         /// <summary>
         /// <p>主机基本信息</p>
         /// </summary>
-        [JsonProperty("MachineInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineInfo")]
         public MachineBaseInfo MachineInfo{ get; set; }
 
         /// <summary>
         /// <p>内存使用率</p>
         /// </summary>
-        [JsonProperty("MemLoad")]
+        [Newtonsoft.Json.JsonProperty("MemLoad")]
         public string MemLoad{ get; set; }
 
         /// <summary>
         /// <p>内存大小(MB)</p>
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public ulong? MemSize{ get; set; }
 
         /// <summary>
         /// <p>分区数</p>
         /// </summary>
-        [JsonProperty("PartitionCount")]
+        [Newtonsoft.Json.JsonProperty("PartitionCount")]
         public ulong? PartitionCount{ get; set; }
 
         /// <summary>
         /// <p>数据更新时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

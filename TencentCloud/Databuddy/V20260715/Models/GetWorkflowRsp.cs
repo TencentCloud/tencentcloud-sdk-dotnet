@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWorkflowRsp : AbstractModel
+    public class GetWorkflowRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>工作流基本信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BaseInfo")]
+        [Newtonsoft.Json.JsonProperty("BaseInfo")]
         public WorkflowBaseInfoDetail BaseInfo{ get; set; }
 
         /// <summary>
         /// <p>工作流调度配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public WorkflowTriggerConfiguration[] Trigger{ get; set; }
 
         /// <summary>
         /// <p>工作流参数列表 参数名必填且只能包含数字、大小写字母、空格、.$@#!%^&amp;*()-_+=&gt;</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public ParamInfo[] ParamList{ get; set; }
 
         /// <summary>
         /// <p>标签 标签名必填且只能包含数字、大小写字母、空格、.$@#!%^&amp;*()-_+=&gt;</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelList")]
+        [Newtonsoft.Json.JsonProperty("LabelList")]
         public LabelBrief[] LabelList{ get; set; }
 
         /// <summary>
         /// <p>工作流告警配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Alarm")]
+        [Newtonsoft.Json.JsonProperty("Alarm")]
         public AlarmBrief Alarm{ get; set; }
 
         /// <summary>
         /// <p>监控指标配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MonitorMetric")]
+        [Newtonsoft.Json.JsonProperty("MonitorMetric")]
         public MonitorMetricBrief MonitorMetric{ get; set; }
 
         /// <summary>
         /// <p>工作流高级设置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdvanceConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvanceConfig")]
         public WorkflowAdvanceConfig AdvanceConfig{ get; set; }
 
         /// <summary>
         /// <p>工作流任务列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskList")]
+        [Newtonsoft.Json.JsonProperty("TaskList")]
         public WorkflowTask[] TaskList{ get; set; }
 
         /// <summary>
         /// <p>工作流绑定的 Bundle唯一标识，未绑定时为空</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// <p>Bundle信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
         /// <summary>
         /// <p>Git配置ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GitConfigId")]
+        [Newtonsoft.Json.JsonProperty("GitConfigId")]
         public string GitConfigId{ get; set; }
 
         /// <summary>
         /// <p>Git分支信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GitBranch")]
+        [Newtonsoft.Json.JsonProperty("GitBranch")]
         public string GitBranch{ get; set; }
 
 

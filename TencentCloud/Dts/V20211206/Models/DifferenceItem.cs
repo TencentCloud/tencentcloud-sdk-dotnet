@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DifferenceItem : AbstractModel
+    public class DifferenceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据库名</p>
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// <p>schema</p>
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// <p>表名</p>
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// <p>分块号</p>
         /// </summary>
-        [JsonProperty("Chunk")]
+        [Newtonsoft.Json.JsonProperty("Chunk")]
         public long? Chunk{ get; set; }
 
         /// <summary>
         /// <p>源库数值</p>
         /// </summary>
-        [JsonProperty("SrcItem")]
+        [Newtonsoft.Json.JsonProperty("SrcItem")]
         public string SrcItem{ get; set; }
 
         /// <summary>
         /// <p>目标库数值</p>
         /// </summary>
-        [JsonProperty("DstItem")]
+        [Newtonsoft.Json.JsonProperty("DstItem")]
         public string DstItem{ get; set; }
 
         /// <summary>
         /// <p>索引名称</p>
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// <p>索引下边界</p>
         /// </summary>
-        [JsonProperty("LowerBoundary")]
+        [Newtonsoft.Json.JsonProperty("LowerBoundary")]
         public string LowerBoundary{ get; set; }
 
         /// <summary>
         /// <p>索引上边界</p>
         /// </summary>
-        [JsonProperty("UpperBoundary")]
+        [Newtonsoft.Json.JsonProperty("UpperBoundary")]
         public string UpperBoundary{ get; set; }
 
         /// <summary>
         /// <p>对比消耗时间,单位为 ms</p>
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public float? CostTime{ get; set; }
 
         /// <summary>
         /// <p>完成时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
         /// </summary>
-        [JsonProperty("FinishedAt")]
+        [Newtonsoft.Json.JsonProperty("FinishedAt")]
         public string FinishedAt{ get; set; }
 
 

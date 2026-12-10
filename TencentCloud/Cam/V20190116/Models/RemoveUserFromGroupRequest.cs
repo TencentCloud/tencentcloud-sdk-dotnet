@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveUserFromGroupRequest : AbstractModel
+    public class RemoveUserFromGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的用户 UIN/UID和用户组 ID对应数组
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public GroupIdOfUidInfo[] Info{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Attachments : AbstractModel
+    public class Attachments : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>cos key</p>
         /// </summary>
-        [JsonProperty("CosKey")]
+        [Newtonsoft.Json.JsonProperty("CosKey")]
         public string CosKey{ get; set; }
 
         /// <summary>
         /// <p>图片类型</p>
         /// </summary>
-        [JsonProperty("MimeType")]
+        [Newtonsoft.Json.JsonProperty("MimeType")]
         public string MimeType{ get; set; }
 
 

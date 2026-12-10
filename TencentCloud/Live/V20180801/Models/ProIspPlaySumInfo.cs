@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProIspPlaySumInfo : AbstractModel
+    public class ProIspPlaySumInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 省份/运营商/国家或地区。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 总流量，单位: MB。
         /// </summary>
-        [JsonProperty("TotalFlux")]
+        [Newtonsoft.Json.JsonProperty("TotalFlux")]
         public float? TotalFlux{ get; set; }
 
         /// <summary>
         /// 总请求数。
         /// </summary>
-        [JsonProperty("TotalRequest")]
+        [Newtonsoft.Json.JsonProperty("TotalRequest")]
         public ulong? TotalRequest{ get; set; }
 
         /// <summary>
         /// 平均下载流量，单位: MB/s。
         /// </summary>
-        [JsonProperty("AvgFluxPerSecond")]
+        [Newtonsoft.Json.JsonProperty("AvgFluxPerSecond")]
         public float? AvgFluxPerSecond{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProxyGroupRequest : AbstractModel
+    public class CreateProxyGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>通道组所属项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>通道组别名</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>源站地域，参考接口 [https://cloud.tencent.com/document/api/608/36964] 返回参数RegionDetail中的RegionId</p>
         /// </summary>
-        [JsonProperty("RealServerRegion")]
+        [Newtonsoft.Json.JsonProperty("RealServerRegion")]
         public string RealServerRegion{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public TagPair[] TagSet{ get; set; }
 
         /// <summary>
         /// <p>加速地域列表，包括加速地域名，及该地域对应的带宽和并发配置。</p>
         /// </summary>
-        [JsonProperty("AccessRegionSet")]
+        [Newtonsoft.Json.JsonProperty("AccessRegionSet")]
         public AccessConfiguration[] AccessRegionSet{ get; set; }
 
         /// <summary>
         /// <p>IP版本，可取值：IPv4、IPv6，默认值IPv4</p>
         /// </summary>
-        [JsonProperty("IPAddressVersion")]
+        [Newtonsoft.Json.JsonProperty("IPAddressVersion")]
         public string IPAddressVersion{ get; set; }
 
         /// <summary>
         /// <p>通道组套餐类型，可取值：Thunder、Accelerator，默认值Thunder</p>
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// <p>该字段已废弃，当IPAddressVersion为IPv4时，所创建的通道组默认支持Http3.0；当为IPv6，默认不支持Http3.0。</p>
         /// </summary>
-        [JsonProperty("Http3Supported")]
+        [Newtonsoft.Json.JsonProperty("Http3Supported")]
         public long? Http3Supported{ get; set; }
 
 

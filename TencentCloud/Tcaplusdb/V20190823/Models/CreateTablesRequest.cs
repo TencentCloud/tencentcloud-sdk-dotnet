@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTablesRequest : AbstractModel
+    public class CreateTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待创建表格所属集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 用户选定的建表格IDL文件列表
         /// </summary>
-        [JsonProperty("IdlFiles")]
+        [Newtonsoft.Json.JsonProperty("IdlFiles")]
         public IdlFileInfo[] IdlFiles{ get; set; }
 
         /// <summary>
         /// 待创建表格信息列表
         /// </summary>
-        [JsonProperty("SelectedTables")]
+        [Newtonsoft.Json.JsonProperty("SelectedTables")]
         public SelectedTableInfoNew[] SelectedTables{ get; set; }
 
         /// <summary>
         /// 表格标签列表
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public TagInfoUnit[] ResourceTags{ get; set; }
 
 

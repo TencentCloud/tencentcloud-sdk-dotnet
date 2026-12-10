@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetVideoInfo : AbstractModel
+    public class TargetVideoInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频宽度，单位像素，一般要求是偶数，否则会向下对齐。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 视频高度，单位像素，一般要求是偶数，否则会向下对齐。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// 视频帧率，范围在1到120之间
         /// </summary>
-        [JsonProperty("FrameRate")]
+        [Newtonsoft.Json.JsonProperty("FrameRate")]
         public long? FrameRate{ get; set; }
 
 

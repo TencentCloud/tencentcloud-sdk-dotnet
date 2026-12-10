@@ -17,106 +17,104 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataConfig : AbstractModel
+    public class DataConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>映射路径</p>
         /// </summary>
-        [JsonProperty("MappingPath")]
+        [Newtonsoft.Json.JsonProperty("MappingPath")]
         public string MappingPath{ get; set; }
 
         /// <summary>
         /// <p>存储用途，用于标识该数据配置中数据的使用场景。</p><p>枚举值：</p><ul><li>BUILTIN_CODE： 内置代码</li><li>BUILTIN_DATA： 内置数据</li><li>BUILTIN_MODEL： 内置模型</li><li>USER_DATA： 用户数据</li><li>USER_CODE： 用户代码</li><li>USER_MODEL： 用户模型</li><li>OUTPUT： 训练输出</li><li>DEFAULT： 其他</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataSourceUsage")]
+        [Newtonsoft.Json.JsonProperty("DataSourceUsage")]
         public string DataSourceUsage{ get; set; }
 
         /// <summary>
         /// <p>存储类型，各取值对应的数据结构见下方枚举值说明。</p><p>枚举值：</p><ul><li>DATASET： 数据集，填 DataSetSource</li><li>COS： COS 对象存储，填 COSSource；仅 Train 支持</li><li>COSFS： COS 挂载（COSFS），填 COSSource</li><li>CFS： CFS 文件存储，填 CFSSource</li><li>CFSTurbo： CFSTurbo 文件存储，填 CFSSource；兼容历史字段 CFSTurboSource；仅 Train 支持</li><li>GooseFS： GooseFS 实例，填 GooseFSSource</li><li>GooseFSx： GooseFSx 实例，填 GooseFSSource</li><li>HDFS： HDFS 存储，填 HDFSSource；仅 Train 支持</li><li>LOCAL_DISK： 本地磁盘，填 LocalDiskSource</li><li>HOST_PATH： 宿主机路径，填 HostPathSource</li><li>PUBLIC_DATA_SOURCE： 公有云数据源，填 PublicDataSource</li><li>CLOUD_PREMIUM： 高性能云硬盘（CBS），填 CBSSource，需指定 VolumeSizeInGB；仅 Notebook 支持</li><li>CLOUD_SSD： SSD 云硬盘（CBS），填 CBSSource，需指定 VolumeSizeInGB；仅 Notebook 支持</li><li>FREE： 免费云硬盘（CBS），填 CBSSource；仅 Notebook 支持</li><li>CFS_TURBO： CFSTurbo 文件存储，填 CFSSource；仅 Notebook 支持</li><li>BUILTIN_DATASET： 平台内置数据集，填 DataSetSource</li><li>PRELOAD_FILE： 预加载文件，填 PreloadFileSource</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataSourceType")]
+        [Newtonsoft.Json.JsonProperty("DataSourceType")]
         public string DataSourceType{ get; set; }
 
         /// <summary>
         /// <p>来自数据集的数据</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataSetSource")]
+        [Newtonsoft.Json.JsonProperty("DataSetSource")]
         public DataSetConfig DataSetSource{ get; set; }
 
         /// <summary>
         /// <p>来自cos的数据</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("COSSource")]
+        [Newtonsoft.Json.JsonProperty("COSSource")]
         public CosPathInfo COSSource{ get; set; }
 
         /// <summary>
         /// <p>来自CFS的数据</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CFSSource")]
+        [Newtonsoft.Json.JsonProperty("CFSSource")]
         public CFSConfig CFSSource{ get; set; }
 
         /// <summary>
         /// <p>来自HDFS的数据</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HDFSSource")]
+        [Newtonsoft.Json.JsonProperty("HDFSSource")]
         public HDFSConfig HDFSSource{ get; set; }
 
         /// <summary>
         /// <p>配置GooseFS的数据</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GooseFSSource")]
+        [Newtonsoft.Json.JsonProperty("GooseFSSource")]
         public GooseFS GooseFSSource{ get; set; }
 
         /// <summary>
         /// <p>配置TurboFS的数据</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CFSTurboSource")]
+        [Newtonsoft.Json.JsonProperty("CFSTurboSource")]
         public CFSTurbo CFSTurboSource{ get; set; }
 
         /// <summary>
         /// <p>来自本地磁盘的信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalDiskSource")]
+        [Newtonsoft.Json.JsonProperty("LocalDiskSource")]
         public LocalDisk LocalDiskSource{ get; set; }
 
         /// <summary>
         /// <p>CBS配置信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CBSSource")]
+        [Newtonsoft.Json.JsonProperty("CBSSource")]
         public CBSConfig CBSSource{ get; set; }
 
         /// <summary>
         /// <p>主机路径信息</p>
         /// </summary>
-        [JsonProperty("HostPathSource")]
+        [Newtonsoft.Json.JsonProperty("HostPathSource")]
         public HostPath HostPathSource{ get; set; }
 
         /// <summary>
         /// <p>公有云数据源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicDataSource")]
+        [Newtonsoft.Json.JsonProperty("PublicDataSource")]
         public PublicDataSourceFS PublicDataSource{ get; set; }
 
         /// <summary>
         /// <p>是否是只读存储</p>
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public bool? ReadOnly{ get; set; }
 
 

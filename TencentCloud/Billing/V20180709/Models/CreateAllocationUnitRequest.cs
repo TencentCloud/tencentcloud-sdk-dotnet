@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAllocationUnitRequest : AbstractModel
+    public class CreateAllocationUnitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>新增分账单元父节点ID</p>
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public ulong? ParentId{ get; set; }
 
         /// <summary>
         /// <p>新增分账单元名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>月份，不传默认当前月</p>
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
 

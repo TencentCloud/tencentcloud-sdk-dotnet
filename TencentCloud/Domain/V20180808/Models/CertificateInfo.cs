@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertificateInfo : AbstractModel
+    public class CertificateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证件号码。
         /// </summary>
-        [JsonProperty("CertificateCode")]
+        [Newtonsoft.Json.JsonProperty("CertificateCode")]
         public string CertificateCode{ get; set; }
 
         /// <summary>
@@ -61,25 +59,25 @@ namespace TencentCloud.Domain.V20180808.Models
         /// QTTYDM: 其他-统一社会信用代码证书。
         /// GZJGZY: 公证机构执业证。
         /// </summary>
-        [JsonProperty("CertificateType")]
+        [Newtonsoft.Json.JsonProperty("CertificateType")]
         public string CertificateType{ get; set; }
 
         /// <summary>
         /// 证件照片地址。
         /// </summary>
-        [JsonProperty("ImgUrl")]
+        [Newtonsoft.Json.JsonProperty("ImgUrl")]
         public string ImgUrl{ get; set; }
 
         /// <summary>
         /// 原始照片地址
         /// </summary>
-        [JsonProperty("OriginImgUrl")]
+        [Newtonsoft.Json.JsonProperty("OriginImgUrl")]
         public string OriginImgUrl{ get; set; }
 
         /// <summary>
         /// 联系人证件号码。
         /// </summary>
-        [JsonProperty("RegistrantCertificateCode")]
+        [Newtonsoft.Json.JsonProperty("RegistrantCertificateCode")]
         public string RegistrantCertificateCode{ get; set; }
 
         /// <summary>
@@ -113,13 +111,13 @@ namespace TencentCloud.Domain.V20180808.Models
         /// QTTYDM: 其他-统一社会信用代码证书。
         /// GZJGZY: 公证机构执业证。
         /// </summary>
-        [JsonProperty("RegistrantCertificateType")]
+        [Newtonsoft.Json.JsonProperty("RegistrantCertificateType")]
         public string RegistrantCertificateType{ get; set; }
 
         /// <summary>
         /// 联系人证件照片地址。
         /// </summary>
-        [JsonProperty("RegistrantImgUrl")]
+        [Newtonsoft.Json.JsonProperty("RegistrantImgUrl")]
         public string RegistrantImgUrl{ get; set; }
 
 

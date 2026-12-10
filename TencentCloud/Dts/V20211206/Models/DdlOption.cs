@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DdlOption : AbstractModel
+    public class DdlOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ddl类型，如Database,Table,View,Index等
         /// </summary>
-        [JsonProperty("DdlObject")]
+        [Newtonsoft.Json.JsonProperty("DdlObject")]
         public string DdlObject{ get; set; }
 
         /// <summary>
         /// ddl具体值，对于Database可取值[Create,Drop,Alter]<br>对于Table可取值[Create,Drop,Alter,Truncate,Rename]<br/>对于View可取值[Create,Drop]<br/>对于Index可取值[Create,Drop]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DdlValue")]
+        [Newtonsoft.Json.JsonProperty("DdlValue")]
         public string[] DdlValue{ get; set; }
 
 

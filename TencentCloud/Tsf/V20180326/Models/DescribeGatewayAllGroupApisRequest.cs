@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGatewayAllGroupApisRequest : AbstractModel
+    public class DescribeGatewayAllGroupApisRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关部署组ID
         /// </summary>
-        [JsonProperty("GatewayDeployGroupId")]
+        [Newtonsoft.Json.JsonProperty("GatewayDeployGroupId")]
         public string GatewayDeployGroupId{ get; set; }
 
         /// <summary>
         /// 搜索关键字，支持命名空间名称或服务名称
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
 

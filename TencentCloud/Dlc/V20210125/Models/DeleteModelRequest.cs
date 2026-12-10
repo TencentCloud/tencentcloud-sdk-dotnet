@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteModelRequest : AbstractModel
+    public class DeleteModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型 UID</p>
         /// </summary>
-        [JsonProperty("ModelUid")]
+        [Newtonsoft.Json.JsonProperty("ModelUid")]
         public string ModelUid{ get; set; }
 
 

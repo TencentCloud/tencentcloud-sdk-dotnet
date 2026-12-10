@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProxiesAttributeRequest : AbstractModel
+    public class ModifyProxiesAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// （旧参数，请切换到ProxyIds）一个或多个待操作的通道ID。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 通道名称。可任意命名，但不得超过32个字符。
         /// </summary>
-        [JsonProperty("ProxyName")]
+        [Newtonsoft.Json.JsonProperty("ProxyName")]
         public string ProxyName{ get; set; }
 
         /// <summary>
         /// 用于保证请求幂等性的字符串。该字符串由客户生成，需保证不同请求之间唯一，最大值不超过64个ASCII字符。若不指定该参数，则无法保证请求的幂等性。
         /// 更多详细信息请参阅：如何保证幂等性。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// （新参数）一个或多个待操作的通道ID。
         /// </summary>
-        [JsonProperty("ProxyIds")]
+        [Newtonsoft.Json.JsonProperty("ProxyIds")]
         public string[] ProxyIds{ get; set; }
 
 

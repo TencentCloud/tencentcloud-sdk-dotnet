@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableInfo : AbstractModel
+    public class TableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据表配置信息。
         /// </summary>
-        [JsonProperty("TableBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("TableBaseInfo")]
         public TableBaseInfo TableBaseInfo{ get; set; }
 
         /// <summary>
         /// 数据表格式。每次入参可选如下其一的KV结构，[TextFile，CSV，Json, Parquet, ORC, AVRD]。
         /// </summary>
-        [JsonProperty("DataFormat")]
+        [Newtonsoft.Json.JsonProperty("DataFormat")]
         public DataFormat DataFormat{ get; set; }
 
         /// <summary>
         /// 数据表列信息。
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public Column[] Columns{ get; set; }
 
         /// <summary>
         /// 数据表分块信息。
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public Partition[] Partitions{ get; set; }
 
         /// <summary>
         /// 数据存储路径。当前仅支持cos路径，格式如下：cosn://bucket-name/filepath。
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
 

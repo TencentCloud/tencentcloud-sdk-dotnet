@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterStorageRequest : AbstractModel
+    public class ModifyClusterStorageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群新存储大小（单位G）
         /// </summary>
-        [JsonProperty("NewStorageLimit")]
+        [Newtonsoft.Json.JsonProperty("NewStorageLimit")]
         public long? NewStorageLimit{ get; set; }
 
         /// <summary>
         /// 集群原存储大小（单位G）
         /// </summary>
-        [JsonProperty("OldStorageLimit")]
+        [Newtonsoft.Json.JsonProperty("OldStorageLimit")]
         public long? OldStorageLimit{ get; set; }
 
         /// <summary>
         /// 交易模式 0-下单并支付 1-下单
         /// </summary>
-        [JsonProperty("DealMode")]
+        [Newtonsoft.Json.JsonProperty("DealMode")]
         public long? DealMode{ get; set; }
 
 

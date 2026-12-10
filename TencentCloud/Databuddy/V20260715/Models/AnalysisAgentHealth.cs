@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalysisAgentHealth : AbstractModel
+    public class AnalysisAgentHealth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 健康状态。取值：NEEDS_ACTION / IMPROVABLE / GOOD / UNCHECKED
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public string HealthStatus{ get; set; }
 
         /// <summary>
         /// 检查后智能体配置或绑定资产有变化，结果已过期
         /// </summary>
-        [JsonProperty("Stale")]
+        [Newtonsoft.Json.JsonProperty("Stale")]
         public bool? Stale{ get; set; }
 
         /// <summary>
         /// BLOCKER 级别结论数
         /// </summary>
-        [JsonProperty("BlockerCount")]
+        [Newtonsoft.Json.JsonProperty("BlockerCount")]
         public long? BlockerCount{ get; set; }
 
         /// <summary>
         /// SUGGESTION 级别结论数
         /// </summary>
-        [JsonProperty("SuggestionCount")]
+        [Newtonsoft.Json.JsonProperty("SuggestionCount")]
         public long? SuggestionCount{ get; set; }
 
         /// <summary>
         /// HINT 级别结论数
         /// </summary>
-        [JsonProperty("HintCount")]
+        [Newtonsoft.Json.JsonProperty("HintCount")]
         public long? HintCount{ get; set; }
 
         /// <summary>
         /// 最近一次成功检查的完成时间，毫秒时间戳；从未成功检查过为 0
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
         /// <summary>
         /// 进行中的检查 ID；空串表示没有进行中的检查
         /// </summary>
-        [JsonProperty("RunningCheckId")]
+        [Newtonsoft.Json.JsonProperty("RunningCheckId")]
         public string RunningCheckId{ get; set; }
 
 

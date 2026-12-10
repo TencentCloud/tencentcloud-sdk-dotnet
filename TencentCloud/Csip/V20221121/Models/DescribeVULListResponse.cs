@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVULListResponse : AbstractModel
+    public class DescribeVULListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 漏洞列表
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public VULBaseInfo[] Data{ get; set; }
 
         /// <summary>
         /// 漏洞类型列表
         /// </summary>
-        [JsonProperty("VULTypeLists")]
+        [Newtonsoft.Json.JsonProperty("VULTypeLists")]
         public FilterDataObject[] VULTypeLists{ get; set; }
 
         /// <summary>
         /// 风险等级列表
         /// </summary>
-        [JsonProperty("RiskLevels")]
+        [Newtonsoft.Json.JsonProperty("RiskLevels")]
         public FilterDataObject[] RiskLevels{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public FilterDataObject[] Tags{ get; set; }
 
         /// <summary>
         /// 产品支持情况
         /// </summary>
-        [JsonProperty("ProductSupport")]
+        [Newtonsoft.Json.JsonProperty("ProductSupport")]
         public FilterDataObject[] ProductSupport{ get; set; }
 
         /// <summary>
         /// 产品支持情况
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public FilterDataObject[] CheckStatus{ get; set; }
 
         /// <summary>
         /// 攻击热度枚举
         /// </summary>
-        [JsonProperty("AttackHeat")]
+        [Newtonsoft.Json.JsonProperty("AttackHeat")]
         public FilterDataObject[] AttackHeat{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChatArchivingDetail : AbstractModel
+    public class ChatArchivingDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息id
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// 动作名称，switch表示切换企微账号，send表示企微普通消息
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
@@ -41,49 +39,49 @@ namespace TencentCloud.Wav.V20210129.Models
         /// https://open.work.weixin.qq.com/api/doc/90000/90135/91774
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgType")]
+        [Newtonsoft.Json.JsonProperty("MsgType")]
         public string MsgType{ get; set; }
 
         /// <summary>
         /// 消息发送人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// 消息接收人列表，注意接收人可能只有一个
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ToList")]
+        [Newtonsoft.Json.JsonProperty("ToList")]
         public string[] ToList{ get; set; }
 
         /// <summary>
         /// 如果是群消息，则不为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 消息发送的时间戳，单位为秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgTime")]
+        [Newtonsoft.Json.JsonProperty("MsgTime")]
         public ulong? MsgTime{ get; set; }
 
         /// <summary>
         /// MsgType=video时的消息体，忽略此字段，见BodyJson字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public ChatArchivingMsgTypeVideo Video{ get; set; }
 
         /// <summary>
         /// 根据MsgType的不同取值，解析内容不同，参考：https://open.work.weixin.qq.com/api/doc/90000/90135/91774
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BodyJson")]
+        [Newtonsoft.Json.JsonProperty("BodyJson")]
         public string BodyJson{ get; set; }
 
 

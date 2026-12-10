@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteApplicationRequest : AbstractModel
+    public class DeleteApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务Id
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 来源渠道(用户不需要关心此参数)
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// 当服务没有任何运行版本时，是否删除此服务
         /// </summary>
-        [JsonProperty("DeleteApplicationIfNoRunningVersion")]
+        [Newtonsoft.Json.JsonProperty("DeleteApplicationIfNoRunningVersion")]
         public bool? DeleteApplicationIfNoRunningVersion{ get; set; }
 
 

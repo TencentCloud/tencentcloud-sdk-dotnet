@@ -17,108 +17,118 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudNativeAPIGatewayMCPServerRequest : AbstractModel
+    public class CreateCloudNativeAPIGatewayMCPServerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例 ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>名字</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>展示名字</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
-        /// <p>MCP服务类型</p><ul><li>MCP</li><li>Rest2MCP</li></ul>
+        /// <p>MCP服务类型</p><p>枚举值：</p><ul><li>MCP： MCP</li><li>Rest2MCP： Rest2MCP</li><li>Database： Database</li></ul>
         /// </summary>
-        [JsonProperty("ServerType")]
+        [Newtonsoft.Json.JsonProperty("ServerType")]
         public string ServerType{ get; set; }
 
         /// <summary>
         /// <p>传输协议：StreamableHttp或SSE</p><p>枚举值：</p><ul><li>StreamableHttp： Streamable HTTP</li><li>SSE： Server-Sent Events</li></ul>
         /// </summary>
-        [JsonProperty("Transport")]
+        [Newtonsoft.Json.JsonProperty("Transport")]
         public string Transport{ get; set; }
 
         /// <summary>
-        /// <p>后端类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Registry： 普通注册中心</li><li>HostIP： 域名或ip</li><li>VirtualMCPServer： 虚拟MCPServer</li><li>DNS： 私有域名</li><li>Kubernetes： Kubernetes服务</li></ul>
+        /// <p>后端类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Registry： 普通注册中心</li><li>HostIP： 域名或ip</li><li>VirtualMCPServer： 虚拟MCPServer</li><li>DNS： 私有域名</li><li>Kubernetes： Kubernetes服务</li><li>Database： 数据库</li></ul>
         /// </summary>
-        [JsonProperty("UpstreamType")]
+        [Newtonsoft.Json.JsonProperty("UpstreamType")]
         public string UpstreamType{ get; set; }
 
         /// <summary>
         /// <p>注册中心来源信息</p>
         /// </summary>
-        [JsonProperty("UpstreamInfo")]
+        [Newtonsoft.Json.JsonProperty("UpstreamInfo")]
         public AIGWMCPUpstreamInfo UpstreamInfo{ get; set; }
 
         /// <summary>
         /// <p>会话配置</p>
         /// </summary>
-        [JsonProperty("SessionConfig")]
+        [Newtonsoft.Json.JsonProperty("SessionConfig")]
         public AIGWMCPSessionConfig SessionConfig{ get; set; }
 
         /// <summary>
         /// <p>超时时间，单位ms，最大60000</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// <p>重试次数，最大3次</p>
         /// </summary>
-        [JsonProperty("RetryCount")]
+        [Newtonsoft.Json.JsonProperty("RetryCount")]
         public ulong? RetryCount{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>是否启用健康检查</p>
         /// </summary>
-        [JsonProperty("EnableHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableHealthCheck")]
         public bool? EnableHealthCheck{ get; set; }
 
         /// <summary>
         /// <p>健康检查配置</p>
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public AIGWHealthCheckSetting HealthCheck{ get; set; }
 
         /// <summary>
         /// <p>是否开启保留原Host功能</p>
         /// </summary>
-        [JsonProperty("PreserveHost")]
+        [Newtonsoft.Json.JsonProperty("PreserveHost")]
         public bool? PreserveHost{ get; set; }
 
         /// <summary>
         /// <p>日志采集配置</p>
         /// </summary>
-        [JsonProperty("LogConfig")]
+        [Newtonsoft.Json.JsonProperty("LogConfig")]
         public AIGWLogConfig LogConfig{ get; set; }
 
         /// <summary>
         /// <p>服务级参数改写规则</p>
         /// </summary>
-        [JsonProperty("ParamRewriteConfig")]
+        [Newtonsoft.Json.JsonProperty("ParamRewriteConfig")]
         public AIGWMCPServerParamRewriteConfig ParamRewriteConfig{ get; set; }
+
+        /// <summary>
+        /// <p>Rest2MCP类型服务的响应格式</p><p>枚举值：</p><ul><li>text/event-stream： 流式传输</li><li>application/json： json格式</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ResponseContentType")]
+        public string ResponseContentType{ get; set; }
+
+        /// <summary>
+        /// <p>数据库映射配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MappingConfig")]
+        public AIGWDBMappingConfig MappingConfig{ get; set; }
 
 
         /// <summary>
@@ -142,6 +152,8 @@ namespace TencentCloud.Cngw.V20230418.Models
             this.SetParamSimple(map, prefix + "PreserveHost", this.PreserveHost);
             this.SetParamObj(map, prefix + "LogConfig.", this.LogConfig);
             this.SetParamObj(map, prefix + "ParamRewriteConfig.", this.ParamRewriteConfig);
+            this.SetParamSimple(map, prefix + "ResponseContentType", this.ResponseContentType);
+            this.SetParamObj(map, prefix + "MappingConfig.", this.MappingConfig);
         }
     }
 }

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnRouteTableBroadcastPolicy : AbstractModel
+    public class CcnRouteTableBroadcastPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>路由条件</p>
         /// </summary>
-        [JsonProperty("RouteConditions")]
+        [Newtonsoft.Json.JsonProperty("RouteConditions")]
         public CcnRouteBroadcastPolicyRouteCondition[] RouteConditions{ get; set; }
 
         /// <summary>
         /// <p>传播条件</p>
         /// </summary>
-        [JsonProperty("BroadcastConditions")]
+        [Newtonsoft.Json.JsonProperty("BroadcastConditions")]
         public CcnRouteBroadcastPolicyRouteCondition[] BroadcastConditions{ get; set; }
 
         /// <summary>
         /// <p>路由行为，<code>accept</code> 允许，<code>drop</code> 拒绝</p>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>策略描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>as-path操作</p>
         /// </summary>
-        [JsonProperty("OperateAsPath")]
+        [Newtonsoft.Json.JsonProperty("OperateAsPath")]
         public string OperateAsPath{ get; set; }
 
         /// <summary>
         /// <p>as-path操作模式</p>
         /// </summary>
-        [JsonProperty("AsPathOperateMode")]
+        [Newtonsoft.Json.JsonProperty("AsPathOperateMode")]
         public string AsPathOperateMode{ get; set; }
 
         /// <summary>
         /// <p>community操作</p>
         /// </summary>
-        [JsonProperty("OperateCommunitySet")]
+        [Newtonsoft.Json.JsonProperty("OperateCommunitySet")]
         public string[] OperateCommunitySet{ get; set; }
 
         /// <summary>
         /// <p>community操作模式</p>
         /// </summary>
-        [JsonProperty("CommunityOperateMode")]
+        [Newtonsoft.Json.JsonProperty("CommunityOperateMode")]
         public string CommunityOperateMode{ get; set; }
 
 

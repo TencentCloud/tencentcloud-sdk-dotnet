@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePluginsRequest : AbstractModel
+    public class DescribePluginsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要查询的插件列表。
         /// </summary>
-        [JsonProperty("PluginIds")]
+        [Newtonsoft.Json.JsonProperty("PluginIds")]
         public string[] PluginIds{ get; set; }
 
         /// <summary>
         /// 要查询的插件名称。
         /// </summary>
-        [JsonProperty("PluginName")]
+        [Newtonsoft.Json.JsonProperty("PluginName")]
         public string PluginName{ get; set; }
 
         /// <summary>
         /// 要查询的插件类型。
         /// </summary>
-        [JsonProperty("PluginType")]
+        [Newtonsoft.Json.JsonProperty("PluginType")]
         public string PluginType{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为 20，最大值为 100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为 0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 过滤条件。预留字段，目前不支持过滤。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

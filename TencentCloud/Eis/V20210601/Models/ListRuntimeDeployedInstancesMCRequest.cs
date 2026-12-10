@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Eis.V20210601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListRuntimeDeployedInstancesMCRequest : AbstractModel
+    public class ListRuntimeDeployedInstancesMCRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 运行时id
         /// </summary>
-        [JsonProperty("RuntimeId")]
+        [Newtonsoft.Json.JsonProperty("RuntimeId")]
         public long? RuntimeId{ get; set; }
 
         /// <summary>
         /// 最大请求数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 请求偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 排序类型：1:创建时间排序, 2:更新时间排序（默认）
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public long? SortType{ get; set; }
 
         /// <summary>
         /// 排序方式：asc，desc（默认）
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// 运行时地域
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 1:3.0版本新控制台传1；否则传0
         /// </summary>
-        [JsonProperty("ApiVersion")]
+        [Newtonsoft.Json.JsonProperty("ApiVersion")]
         public long? ApiVersion{ get; set; }
 
         /// <summary>
         /// -1:不按项目筛选，获取所有
         /// >=0: 按项目id筛选
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Eis.V20210601.Models
         /// 0: 运行中
         /// 2: 已停止
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
@@ -86,7 +84,7 @@ namespace TencentCloud.Eis.V20210601.Models
         /// 1: API管理
         /// 2: ETL
         /// </summary>
-        [JsonProperty("RuntimeClass")]
+        [Newtonsoft.Json.JsonProperty("RuntimeClass")]
         public long? RuntimeClass{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBaselineSelfDefinedPolicyListRequest : AbstractModel
+    public class DeleteBaselineSelfDefinedPolicyListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待删除的自定义策略 ID 列表，不可为空且元素不可为 0。</p>
         /// </summary>
-        [JsonProperty("PolicyIDList")]
+        [Newtonsoft.Json.JsonProperty("PolicyIDList")]
         public ulong?[] PolicyIDList{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionSet : AbstractModel
+    public class RegionSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域名称
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 可用区信息
         /// </summary>
-        [JsonProperty("ZoneSet")]
+        [Newtonsoft.Json.JsonProperty("ZoneSet")]
         public ZoneInfo[] ZoneSet{ get; set; }
 
 

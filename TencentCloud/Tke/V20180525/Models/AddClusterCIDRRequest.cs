@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddClusterCIDRRequest : AbstractModel
+    public class AddClusterCIDRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 增加的ClusterCIDR
         /// </summary>
-        [JsonProperty("ClusterCIDRs")]
+        [Newtonsoft.Json.JsonProperty("ClusterCIDRs")]
         public string[] ClusterCIDRs{ get; set; }
 
         /// <summary>
         /// 是否忽略ClusterCIDR与VPC路由表的冲突，默认false，为true时忽略冲突
         /// </summary>
-        [JsonProperty("IgnoreClusterCIDRConflict")]
+        [Newtonsoft.Json.JsonProperty("IgnoreClusterCIDRConflict")]
         public bool? IgnoreClusterCIDRConflict{ get; set; }
 
 

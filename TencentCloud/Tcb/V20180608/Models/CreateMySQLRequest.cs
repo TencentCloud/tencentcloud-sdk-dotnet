@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMySQLRequest : AbstractModel
+    public class CreateMySQLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云开发环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// Db类型: MYSQL
         /// </summary>
-        [JsonProperty("DbInstanceType")]
+        [Newtonsoft.Json.JsonProperty("DbInstanceType")]
         public string DbInstanceType{ get; set; }
 
         /// <summary>
         /// mysql版本
         /// </summary>
-        [JsonProperty("MysqlVersion")]
+        [Newtonsoft.Json.JsonProperty("MysqlVersion")]
         public string MysqlVersion{ get; set; }
 
         /// <summary>
         /// vpc Id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 0 区分表名大小写；1 不区分表名大小写(默认)
         /// </summary>
-        [JsonProperty("LowerCaseTableNames")]
+        [Newtonsoft.Json.JsonProperty("LowerCaseTableNames")]
         public string LowerCaseTableNames{ get; set; }
 
 

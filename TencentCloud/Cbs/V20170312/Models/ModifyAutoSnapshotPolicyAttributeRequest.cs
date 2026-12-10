@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAutoSnapshotPolicyAttributeRequest : AbstractModel
+    public class ModifyAutoSnapshotPolicyAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定期快照策略ID。可以通过[查询定期快照策略](https://cloud.tencent.com/document/product/362/33556)API查询。
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyId")]
         public string AutoSnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// 是否激活定期快照策略，`false`表示未激活，`true`表示激活；默认为`true`。
         /// </summary>
-        [JsonProperty("IsActivated")]
+        [Newtonsoft.Json.JsonProperty("IsActivated")]
         public bool? IsActivated{ get; set; }
 
         /// <summary>
         /// 通过该定期快照策略创建的快照是否永久保留。`false`表示非永久保留，`true`表示永久保留，默认为`false`。
         /// </summary>
-        [JsonProperty("IsPermanent")]
+        [Newtonsoft.Json.JsonProperty("IsPermanent")]
         public bool? IsPermanent{ get; set; }
 
         /// <summary>
         /// 要创建的定期快照策略名。不传则默认为“未命名”。最大长度不能超60个字节。
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyName")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyName")]
         public string AutoSnapshotPolicyName{ get; set; }
 
         /// <summary>
         /// 定期快照的执行策略。
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public Policy[] Policy{ get; set; }
 
         /// <summary>
         /// 通过该定期快照策略创建的快照保留天数。如果指定本参数，则IsPermanent入参不可指定为TRUE，否则会产生冲突。
         /// </summary>
-        [JsonProperty("RetentionDays")]
+        [Newtonsoft.Json.JsonProperty("RetentionDays")]
         public ulong? RetentionDays{ get; set; }
 
 

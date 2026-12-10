@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalContactDetailPro : AbstractModel
+    public class ExternalContactDetailPro : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Customer")]
+        [Newtonsoft.Json.JsonProperty("Customer")]
         public ExternalContact Customer{ get; set; }
 
         /// <summary>
         /// 添加了此外部联系人的企业成员信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FollowUser")]
+        [Newtonsoft.Json.JsonProperty("FollowUser")]
         public FollowUserPro[] FollowUser{ get; set; }
 
 

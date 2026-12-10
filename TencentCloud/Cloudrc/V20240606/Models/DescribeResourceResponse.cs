@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cloudrc.V20240606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceResponse : AbstractModel
+    public class DescribeResourceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>资源别名</p>
         /// </summary>
-        [JsonProperty("ResourceAlias")]
+        [Newtonsoft.Json.JsonProperty("ResourceAlias")]
         public string ResourceAlias{ get; set; }
 
         /// <summary>
         /// <p>uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public long? Uin{ get; set; }
 
         /// <summary>
         /// <p>资源类型</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>地域编码</p>
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// <p>可用区编码</p>
         /// </summary>
-        [JsonProperty("ZoneCode")]
+        [Newtonsoft.Json.JsonProperty("ZoneCode")]
         public string ZoneCode{ get; set; }
 
         /// <summary>
         /// <p>付费类型</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>资源创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>资源过期时间</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>内网IP</p>
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string[] PrivateIpAddress{ get; set; }
 
         /// <summary>
         /// <p>外网IP</p>
         /// </summary>
-        [JsonProperty("PublicIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddress")]
         public string[] PublicIpAddress{ get; set; }
 
         /// <summary>
         /// <p>资源属性</p>
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public string Properties{ get; set; }
 
         /// <summary>
         /// <p>标签信息</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

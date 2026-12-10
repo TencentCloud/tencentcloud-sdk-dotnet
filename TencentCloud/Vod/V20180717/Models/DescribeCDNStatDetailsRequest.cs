@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCDNStatDetailsRequest : AbstractModel
+    public class DescribeCDNStatDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,31 +30,31 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>QUICRequests：QUIC 请求数。</li>
         /// <li>IpVisit：IP 访问数。</li>
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 起始时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// 域名列表。一次最多查询20个域名的数据。默认返回所有域名叠加的用量数据。
         /// </summary>
-        [JsonProperty("DomainNames")]
+        [Newtonsoft.Json.JsonProperty("DomainNames")]
         public string[] DomainNames{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Africa：非洲。</li>
         /// 默认为中国大陆。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -112,7 +110,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Outside Chinese Mainland：海外。</li>
         /// <li>Other：其他 。</li>
         /// </summary>
-        [JsonProperty("Districts")]
+        [Newtonsoft.Json.JsonProperty("Districts")]
         public string[] Districts{ get; set; }
 
         /// <summary>
@@ -126,7 +124,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ISPs outside Chinese Mainland：海外运营商。</li>
         /// <li>Other ISPs：其他运营商。</li>
         /// </summary>
-        [JsonProperty("Isps")]
+        [Newtonsoft.Json.JsonProperty("Isps")]
         public string[] Isps{ get; set; }
 
         /// <summary>
@@ -135,7 +133,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>1440：天粒度，返回指定查询时间内1天粒度的数据。起始时间和结束时间跨度大于24小时，只支持天粒度的数据。</li>
         /// 当 StartTime 和 EndTime 时间跨度大于24小时时，DataInterval 默认为 1440。
         /// </summary>
-        [JsonProperty("DataInterval")]
+        [Newtonsoft.Json.JsonProperty("DataInterval")]
         public ulong? DataInterval{ get; set; }
 
 

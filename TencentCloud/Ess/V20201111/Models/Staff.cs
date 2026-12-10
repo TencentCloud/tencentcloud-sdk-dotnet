@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Staff : AbstractModel
+    public class Staff : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 员工在腾讯电子签平台的唯一身份标识，为32位字符串。
         /// 注：`创建和更新场景无需填写。`
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 显示的用户名/昵称。
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 用户手机号码， 支持中国大陆手机号11位数字(无需加+86前缀或其他字符)。
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 用户邮箱。
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 用户在第三方平台ID。
         /// 注：`如需在此接口提醒员工实名，该参数不传。`
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         public string OpenId{ get; set; }
 
         /// <summary>
         /// 员工角色信息。
         /// 注：`创建和更新场景无需填写。`
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public StaffRole[] Roles{ get; set; }
 
         /// <summary>
         /// 员工部门信息。
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public Department Department{ get; set; }
 
         /// <summary>
         /// 员工是否实名。
         /// 注：`创建和更新场景无需填写。`
         /// </summary>
-        [JsonProperty("Verified")]
+        [Newtonsoft.Json.JsonProperty("Verified")]
         public bool? Verified{ get; set; }
 
         /// <summary>
         /// 员工创建时间戳，单位秒。
         /// 注：`创建和更新场景无需填写。`
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public long? CreatedOn{ get; set; }
 
         /// <summary>
         /// 员工实名时间戳，单位秒。
         /// 注：`创建和更新场景无需填写。`
         /// </summary>
-        [JsonProperty("VerifiedOn")]
+        [Newtonsoft.Json.JsonProperty("VerifiedOn")]
         public long? VerifiedOn{ get; set; }
 
         /// <summary>
@@ -95,28 +93,28 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <ul><li>**0**：未离职</li><li>**1**：离职</li></ul>
         /// 注：`创建和更新场景无需填写。`
         /// </summary>
-        [JsonProperty("QuiteJob")]
+        [Newtonsoft.Json.JsonProperty("QuiteJob")]
         public long? QuiteJob{ get; set; }
 
         /// <summary>
         /// 员工离职交接人用户ID。
         /// 注：`创建和更新场景无需填写。`
         /// </summary>
-        [JsonProperty("ReceiveUserId")]
+        [Newtonsoft.Json.JsonProperty("ReceiveUserId")]
         public string ReceiveUserId{ get; set; }
 
         /// <summary>
         /// 员工离职交接人用户OpenId。
         /// 注：`创建和更新场景无需填写。`
         /// </summary>
-        [JsonProperty("ReceiveOpenId")]
+        [Newtonsoft.Json.JsonProperty("ReceiveOpenId")]
         public string ReceiveOpenId{ get; set; }
 
         /// <summary>
         /// 企业微信用户账号ID。
         /// 注：`仅企微类型的企业创建员工接口支持该字段。`
         /// </summary>
-        [JsonProperty("WeworkOpenId")]
+        [Newtonsoft.Json.JsonProperty("WeworkOpenId")]
         public string WeworkOpenId{ get; set; }
 
 

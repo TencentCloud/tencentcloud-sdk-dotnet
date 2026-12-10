@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeMediaTaskInput : AbstractModel
+    public class ComposeMediaTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入的媒体轨道列表，包括视频、音频、图片等素材组成的多个轨道信息。
         /// </summary>
-        [JsonProperty("Tracks")]
+        [Newtonsoft.Json.JsonProperty("Tracks")]
         public MediaTrack[] Tracks{ get; set; }
 
         /// <summary>
         /// 制作视频文件时使用的画布。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Canvas")]
+        [Newtonsoft.Json.JsonProperty("Canvas")]
         public Canvas Canvas{ get; set; }
 
         /// <summary>
         /// 输出的媒体文件信息。
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public ComposeMediaOutput Output{ get; set; }
 
 

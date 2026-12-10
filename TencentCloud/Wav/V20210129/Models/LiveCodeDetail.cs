@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveCodeDetail : AbstractModel
+    public class LiveCodeDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 活码id
         /// </summary>
-        [JsonProperty("LiveCodeId")]
+        [Newtonsoft.Json.JsonProperty("LiveCodeId")]
         public ulong? LiveCodeId{ get; set; }
 
         /// <summary>
         /// 活码名称
         /// </summary>
-        [JsonProperty("LiveCodeName")]
+        [Newtonsoft.Json.JsonProperty("LiveCodeName")]
         public string LiveCodeName{ get; set; }
 
         /// <summary>
         /// 短链url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShortChainAddress")]
+        [Newtonsoft.Json.JsonProperty("ShortChainAddress")]
         public string ShortChainAddress{ get; set; }
 
         /// <summary>
         /// 活码二维码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LiveCodePreview")]
+        [Newtonsoft.Json.JsonProperty("LiveCodePreview")]
         public string LiveCodePreview{ get; set; }
 
         /// <summary>
         /// 活动id
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public long? ActivityId{ get; set; }
 
         /// <summary>
         /// 活动名称
         /// </summary>
-        [JsonProperty("ActivityName")]
+        [Newtonsoft.Json.JsonProperty("ActivityName")]
         public string ActivityName{ get; set; }
 
         /// <summary>
         /// 活码状态，-1：删除，0：启用，1禁用，默认为0
         /// </summary>
-        [JsonProperty("LiveCodeState")]
+        [Newtonsoft.Json.JsonProperty("LiveCodeState")]
         public long? LiveCodeState{ get; set; }
 
         /// <summary>
         /// 活码参数，每个活码参数都是不一样的， 这个的值对应的是字符串json类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LiveCodeData")]
+        [Newtonsoft.Json.JsonProperty("LiveCodeData")]
         public string LiveCodeData{ get; set; }
 
         /// <summary>
         /// 创建时间戳，单位为秒
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间戳，单位为秒
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
 

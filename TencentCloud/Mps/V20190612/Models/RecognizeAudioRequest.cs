@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizeAudioRequest : AbstractModel
+    public class RecognizeAudioRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// base64编码的音频数据
         /// </summary>
-        [JsonProperty("AudioData")]
+        [Newtonsoft.Json.JsonProperty("AudioData")]
         public string AudioData{ get; set; }
 
         /// <summary>
@@ -114,7 +112,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// xh: 科萨语
         /// zu: 祖鲁语
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
@@ -124,7 +122,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// pcm (16000 采样率的单声道 16 位采样 pcm 数据)
         /// ogg-opus (16000 / 24000 / 48000 采样率的单声道 opus 编码的 ogg 数据)
         /// </summary>
-        [JsonProperty("AudioFormat")]
+        [Newtonsoft.Json.JsonProperty("AudioFormat")]
         public string AudioFormat{ get; set; }
 
         /// <summary>
@@ -134,13 +132,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// pcm 16000
         /// ogg-opus 16000 / 24000 / 48000
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
         /// 扩展参数，默认不填，特殊需求使用
         /// </summary>
-        [JsonProperty("UserExtPara")]
+        [Newtonsoft.Json.JsonProperty("UserExtPara")]
         public string UserExtPara{ get; set; }
 
 

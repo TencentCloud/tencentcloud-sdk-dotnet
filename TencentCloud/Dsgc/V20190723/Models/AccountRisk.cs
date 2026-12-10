@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountRisk : AbstractModel
+    public class AccountRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// id（可不参考）
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 风险账户
         /// </summary>
-        [JsonProperty("RiskAccount")]
+        [Newtonsoft.Json.JsonProperty("RiskAccount")]
         public string RiskAccount{ get; set; }
 
 

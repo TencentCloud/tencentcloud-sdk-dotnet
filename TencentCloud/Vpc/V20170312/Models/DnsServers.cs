@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DnsServers : AbstractModel
+    public class DnsServers : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主DNS配置
         /// </summary>
-        [JsonProperty("PrimaryDns")]
+        [Newtonsoft.Json.JsonProperty("PrimaryDns")]
         public string PrimaryDns{ get; set; }
 
         /// <summary>
         /// 备DNS配置
         /// </summary>
-        [JsonProperty("SecondaryDns")]
+        [Newtonsoft.Json.JsonProperty("SecondaryDns")]
         public string SecondaryDns{ get; set; }
 
 

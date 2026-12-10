@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InspectionTaskSettings : AbstractModel
+    public class InspectionTaskSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 巡检任务的唯一标记
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 巡检任务组名称
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// 巡检任务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 巡检任务参数设置
         /// </summary>
-        [JsonProperty("TaskSettings")]
+        [Newtonsoft.Json.JsonProperty("TaskSettings")]
         public TaskSettings[] TaskSettings{ get; set; }
 
         /// <summary>
         /// 是否选中，”true“ ”false“
         /// </summary>
-        [JsonProperty("Selected")]
+        [Newtonsoft.Json.JsonProperty("Selected")]
         public string Selected{ get; set; }
 
         /// <summary>
         /// 是否开启监控
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public string Enable{ get; set; }
 
         /// <summary>
         /// 事件Json模板
         /// </summary>
-        [JsonProperty("SettingsJson")]
+        [Newtonsoft.Json.JsonProperty("SettingsJson")]
         public string SettingsJson{ get; set; }
 
 

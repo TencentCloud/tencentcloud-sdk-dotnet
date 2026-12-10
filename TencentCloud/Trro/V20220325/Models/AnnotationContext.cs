@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnnotationContext : AbstractModel
+    public class AnnotationContext : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务目标（整段视频的总目标）</p>
         /// </summary>
-        [JsonProperty("TaskGoal")]
+        [Newtonsoft.Json.JsonProperty("TaskGoal")]
         public string TaskGoal{ get; set; }
 
         /// <summary>
         /// <p>关键物体列表</p>
         /// </summary>
-        [JsonProperty("KeyObjects")]
+        [Newtonsoft.Json.JsonProperty("KeyObjects")]
         public string[] KeyObjects{ get; set; }
 
         /// <summary>
         /// <p>原子动词参考列表</p>
         /// </summary>
-        [JsonProperty("AtomicVerbs")]
+        [Newtonsoft.Json.JsonProperty("AtomicVerbs")]
         public string[] AtomicVerbs{ get; set; }
 
 

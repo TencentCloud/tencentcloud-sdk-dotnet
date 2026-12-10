@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDBDiagReportTaskRequest : AbstractModel
+    public class CreateDBDiagReportTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例 ID。可通过 <a href="https://cloud.tencent.com/document/api/1130/57798">DescribeDiagDBInstances</a> 接口获取。TDSQL MySQL数据库类型，实例ID应填写为“实例ID&amp;分片ID”的格式。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>开始时间，如“2020-11-08T14:00:00+08:00”。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间，如“2020-11-09T14:00:00+08:00”。</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>是否发送邮件: 0 - 否，1 - 是。</p>
         /// </summary>
-        [JsonProperty("SendMailFlag")]
+        [Newtonsoft.Json.JsonProperty("SendMailFlag")]
         public long? SendMailFlag{ get; set; }
 
         /// <summary>
         /// <p>接收邮件的联系人ID数组。</p>
         /// </summary>
-        [JsonProperty("ContactPerson")]
+        [Newtonsoft.Json.JsonProperty("ContactPerson")]
         public long?[] ContactPerson{ get; set; }
 
         /// <summary>
         /// <p>接收邮件的联系组ID数组。</p>
         /// </summary>
-        [JsonProperty("ContactGroup")]
+        [Newtonsoft.Json.JsonProperty("ContactGroup")]
         public long?[] ContactGroup{ get; set; }
 
         /// <summary>
         /// <p>服务产品类型，支持值：&quot;mysql&quot; - 云数据库 MySQL；&quot;cynosdb&quot; - 云数据库 TDSQL-C for MySQL，&quot;redis&quot; - 云数据库 Redis，&quot;mongodb&quot; - 云数据库 MongoDB，&quot;mariadb&quot; - 云数据库 MariaDB，&quot;dcdb&quot; - 云数据库 TDSQL MySQL，默认为&quot;mysql&quot;。</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

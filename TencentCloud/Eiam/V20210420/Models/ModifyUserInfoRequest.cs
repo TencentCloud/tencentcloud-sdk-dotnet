@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserInfoRequest : AbstractModel
+    public class ModifyUserInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户名，长度限制：32个字符。 Username 和 UserId 需选择一个作为搜索条件；如两个条件同时使用则默认使用Username作为搜索条件。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 昵称，长度限制：64个字符。 默认与用户名相同。
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 用户备注，长度限制：512个字符。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 用户所属用户组ID列表。
         /// </summary>
-        [JsonProperty("UserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("UserGroupIds")]
         public string[] UserGroupIds{ get; set; }
 
         /// <summary>
         /// 用户 id。 Username 和 UserId 需选择一个作为搜索条件；如两个条件同时使用则默认使用Username作为搜索条件。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户手机号。
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 用户过期时间，遵循 ISO 8601 标准。
         /// </summary>
-        [JsonProperty("ExpirationTime")]
+        [Newtonsoft.Json.JsonProperty("ExpirationTime")]
         public string ExpirationTime{ get; set; }
 
         /// <summary>
         /// 用户密码， 需要符合密码策略的配置。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 用户邮箱。
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 密码是否需要重置，为空默认为false不需要重置密码。
         /// </summary>
-        [JsonProperty("PwdNeedReset")]
+        [Newtonsoft.Json.JsonProperty("PwdNeedReset")]
         public bool? PwdNeedReset{ get; set; }
 
         /// <summary>
         /// 用户所属的主组织机构唯一ID。如果为空，默认为在根节点下创建用户。
         /// </summary>
-        [JsonProperty("OrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeId")]
         public string OrgNodeId{ get; set; }
 
         /// <summary>
         /// 用户所属的次要组织机构ID列表。
         /// </summary>
-        [JsonProperty("SecondaryOrgNodeIdList")]
+        [Newtonsoft.Json.JsonProperty("SecondaryOrgNodeIdList")]
         public string[] SecondaryOrgNodeIdList{ get; set; }
 
 

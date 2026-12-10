@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{621A4001-F8F8-394B-BCE2-5A65FE5DDEA5}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1522</VersionPrefix>
+    <VersionPrefix>3.0.1551</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -161,6 +161,7 @@
     <Compile Include="V20230308\Models\DetailedRolePerm.cs" />
     <Compile Include="V20230308\Models\DoHealthCheckOnMigratingTopicRequest.cs" />
     <Compile Include="V20230308\Models\DoHealthCheckOnMigratingTopicResponse.cs" />
+    <Compile Include="V20230308\Models\DuplicateMessageItem.cs" />
     <Compile Include="V20230308\Models\Endpoint.cs" />
     <Compile Include="V20230308\Models\ErrorInfo.cs" />
     <Compile Include="V20230308\Models\Filter.cs" />
@@ -202,6 +203,7 @@
     <Compile Include="V20230308\Models\ResendDeadLetterMessageResponse.cs" />
     <Compile Include="V20230308\Models\ResetConsumerGroupOffsetRequest.cs" />
     <Compile Include="V20230308\Models\ResetConsumerGroupOffsetResponse.cs" />
+    <Compile Include="V20230308\Models\ResourcePermVo.cs" />
     <Compile Include="V20230308\Models\RetryPolicy.cs" />
     <Compile Include="V20230308\Models\RoleItem.cs" />
     <Compile Include="V20230308\Models\RollbackMigratingTopicStageRequest.cs" />

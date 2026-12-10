@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindNumberCallInInterfaceRequest : AbstractModel
+    public class BindNumberCallInInterfaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 待绑定的号码
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// 待绑定的回调地址
         /// </summary>
-        [JsonProperty("CallInInterface")]
+        [Newtonsoft.Json.JsonProperty("CallInInterface")]
         public Interface CallInInterface{ get; set; }
 
         /// <summary>
         /// 绑定号码类型: inner: 内线号码 | number: 正常线路号码
         /// </summary>
-        [JsonProperty("NumberType")]
+        [Newtonsoft.Json.JsonProperty("NumberType")]
         public string NumberType{ get; set; }
 
 

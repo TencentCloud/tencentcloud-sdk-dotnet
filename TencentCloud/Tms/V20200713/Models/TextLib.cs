@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tms.V20200713.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextLib : AbstractModel
+    public class TextLib : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 库id
         /// </summary>
-        [JsonProperty("LibId")]
+        [Newtonsoft.Json.JsonProperty("LibId")]
         public long? LibId{ get; set; }
 
         /// <summary>
         /// 库名
         /// </summary>
-        [JsonProperty("LibName")]
+        [Newtonsoft.Json.JsonProperty("LibName")]
         public string LibName{ get; set; }
 
 

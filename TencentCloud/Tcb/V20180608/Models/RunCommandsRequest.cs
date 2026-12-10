@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunCommandsRequest : AbstractModel
+    public class RunCommandsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待执行命令
         /// </summary>
-        [JsonProperty("MgoCommands")]
+        [Newtonsoft.Json.JsonProperty("MgoCommands")]
         public MgoCommandParam[] MgoCommands{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// 环境id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// Mongo连接器实例信息
         /// </summary>
-        [JsonProperty("MongoConnector")]
+        [Newtonsoft.Json.JsonProperty("MongoConnector")]
         public MongoConnector MongoConnector{ get; set; }
 
 

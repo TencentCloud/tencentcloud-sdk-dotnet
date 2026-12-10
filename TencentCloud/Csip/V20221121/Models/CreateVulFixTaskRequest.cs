@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVulFixTaskRequest : AbstractModel
+    public class CreateVulFixTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>修复项列表，每项指定一个漏洞/KB补丁及其需要修复的主机<br>入参限制：最多100项，总实例数不超过5000</p>
         /// </summary>
-        [JsonProperty("FixItems")]
+        [Newtonsoft.Json.JsonProperty("FixItems")]
         public VulFixItem[] FixItems{ get; set; }
 
         /// <summary>
         /// <p>最大修复时间<br>单位：秒<br>默认值：3600</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// <p>是否在修复前创建磁盘快照<br>默认值：false</p>
         /// </summary>
-        [JsonProperty("CreateSnapshot")]
+        [Newtonsoft.Json.JsonProperty("CreateSnapshot")]
         public bool? CreateSnapshot{ get; set; }
 
         /// <summary>
         /// <p>快照名称，CreateSnapshot为true时有效入参限制：最长60个字符超长自动截断</p>
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
         /// <p>快照保存天数，CreateSnapshot为true时有效</p>
         /// </summary>
-        [JsonProperty("SaveDays")]
+        [Newtonsoft.Json.JsonProperty("SaveDays")]
         public long? SaveDays{ get; set; }
 
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

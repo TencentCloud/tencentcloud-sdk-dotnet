@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCRCompanyVerifyRequest : AbstractModel
+    public class CreateCRCompanyVerifyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业名称
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// 企业证件号码
         /// </summary>
-        [JsonProperty("CompanyID")]
+        [Newtonsoft.Json.JsonProperty("CompanyID")]
         public string CompanyID{ get; set; }
 
         /// <summary>
         /// 企业法人姓名
         /// </summary>
-        [JsonProperty("CompanyLegalName")]
+        [Newtonsoft.Json.JsonProperty("CompanyLegalName")]
         public string CompanyLegalName{ get; set; }
 
         /// <summary>
         /// 联系人姓名
         /// </summary>
-        [JsonProperty("ManagerName")]
+        [Newtonsoft.Json.JsonProperty("ManagerName")]
         public string ManagerName{ get; set; }
 
         /// <summary>
         /// 联系人手机号
         /// </summary>
-        [JsonProperty("ManagerPhone")]
+        [Newtonsoft.Json.JsonProperty("ManagerPhone")]
         public string ManagerPhone{ get; set; }
 
         /// <summary>
         /// 手机验证码，接口接入可以置空
         /// </summary>
-        [JsonProperty("VerificationCode")]
+        [Newtonsoft.Json.JsonProperty("VerificationCode")]
         public string VerificationCode{ get; set; }
 
         /// <summary>
         /// 字段已废弃，企业认证号码类型 1：社会信用代码 2：组织机构代码 3：企业工商注册码 4：其他 默认为1
         /// </summary>
-        [JsonProperty("CompanyIDType")]
+        [Newtonsoft.Json.JsonProperty("CompanyIDType")]
         public string CompanyIDType{ get; set; }
 
         /// <summary>
         /// 字段已废弃，认证类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

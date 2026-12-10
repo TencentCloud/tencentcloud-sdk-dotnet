@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PutWxAppIdToWeAppRequest : AbstractModel
+    public class PutWxAppIdToWeAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("WeAppId")]
+        [Newtonsoft.Json.JsonProperty("WeAppId")]
         public string WeAppId{ get; set; }
 
         /// <summary>
         /// 微信AppId
         /// </summary>
-        [JsonProperty("WxAppId")]
+        [Newtonsoft.Json.JsonProperty("WxAppId")]
         public string WxAppId{ get; set; }
 
 

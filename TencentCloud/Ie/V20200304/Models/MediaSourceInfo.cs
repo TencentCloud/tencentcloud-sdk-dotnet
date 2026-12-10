@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSourceInfo : AbstractModel
+    public class MediaSourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体源资源下载信息。
         /// </summary>
-        [JsonProperty("DownInfo")]
+        [Newtonsoft.Json.JsonProperty("DownInfo")]
         public DownInfo DownInfo{ get; set; }
 
         /// <summary>
         /// 媒体源ID标记，用于多个输入源时，请内媒体源的定位，对于多输入的任务，一般要求必选。
         /// ID只能包含字母、数字、下划线、中划线，长读不能超过128。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// Image：图片
         /// Audio：音频
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

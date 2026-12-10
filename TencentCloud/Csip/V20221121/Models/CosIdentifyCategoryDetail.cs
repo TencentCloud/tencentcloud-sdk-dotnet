@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosIdentifyCategoryDetail : AbstractModel
+    public class CosIdentifyCategoryDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分类id</p>
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public ulong? CategoryId{ get; set; }
 
         /// <summary>
         /// <p>分类名称</p>
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// <p>数据项集合</p>
         /// </summary>
-        [JsonProperty("RuleSet")]
+        [Newtonsoft.Json.JsonProperty("RuleSet")]
         [System.Obsolete]
         public CosIdentifyRuleDetail[] RuleSet{ get; set; }
 

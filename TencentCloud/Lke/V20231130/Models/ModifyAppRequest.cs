@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAppRequest : AbstractModel
+    public class ModifyAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID, 获取方法参看如何获取   [BotBizId](https://cloud.tencent.com/document/product/1759/109469#4eecb8c1-6ce4-45f5-8fa2-b269449d8efa)。
         /// </summary>
-        [JsonProperty("AppBizId")]
+        [Newtonsoft.Json.JsonProperty("AppBizId")]
         public string AppBizId{ get; set; }
 
         /// <summary>
         /// 应用类型；"knowledge_qa" 知识问答应用（包含标准模式 单工作流 Multi-Agent 等模式）
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// 应用基础配置
         /// </summary>
-        [JsonProperty("BaseConfig")]
+        [Newtonsoft.Json.JsonProperty("BaseConfig")]
         public BaseConfig BaseConfig{ get; set; }
 
         /// <summary>
         /// 应用配置
         /// </summary>
-        [JsonProperty("AppConfig")]
+        [Newtonsoft.Json.JsonProperty("AppConfig")]
         public AppConfig AppConfig{ get; set; }
 
         /// <summary>
         /// 登录用户子账号(集成商模式必填)	
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
 

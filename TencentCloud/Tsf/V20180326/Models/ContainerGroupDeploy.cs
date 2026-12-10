@@ -17,292 +17,445 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerGroupDeploy : AbstractModel
+    public class ContainerGroupDeploy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 部署组id
+        /// <p>部署组id</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
-        /// 分组名称
+        /// <p>分组名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
-        /// 实例总数
+        /// <p>实例总数</p>
         /// </summary>
-        [JsonProperty("InstanceNum")]
+        [Newtonsoft.Json.JsonProperty("InstanceNum")]
         public long? InstanceNum{ get; set; }
 
         /// <summary>
-        /// 已启动实例总数
+        /// <p>已启动实例总数</p>
         /// </summary>
-        [JsonProperty("CurrentNum")]
+        [Newtonsoft.Json.JsonProperty("CurrentNum")]
         public long? CurrentNum{ get; set; }
 
         /// <summary>
-        /// 镜像server
+        /// <p>镜像server</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string Server{ get; set; }
 
         /// <summary>
-        /// 镜像名，如/tsf/nginx
+        /// <p>无</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Reponame")]
+        [Newtonsoft.Json.JsonProperty("Reponame")]
+        [System.Obsolete]
         public string Reponame{ get; set; }
 
         /// <summary>
-        /// 镜像版本名称
+        /// <p>镜像版本名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
-        /// 业务容器初始分配的 CPU 核数，对应 K8S request
+        /// <p>业务容器初始分配的 CPU 核数，对应 K8S request</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuRequest")]
+        [Newtonsoft.Json.JsonProperty("CpuRequest")]
         public string CpuRequest{ get; set; }
 
         /// <summary>
-        /// 业务容器最大分配的 CPU 核数，对应 K8S limit
+        /// <p>业务容器最大分配的 CPU 核数，对应 K8S limit</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuLimit")]
+        [Newtonsoft.Json.JsonProperty("CpuLimit")]
         public string CpuLimit{ get; set; }
 
         /// <summary>
-        /// 业务容器初始分配的内存 MiB 数，对应 K8S request
+        /// <p>业务容器初始分配的内存 MiB 数，对应 K8S request</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemRequest")]
+        [Newtonsoft.Json.JsonProperty("MemRequest")]
         public string MemRequest{ get; set; }
 
         /// <summary>
-        /// 业务容器最大分配的内存 MiB 数，对应 K8S limit
+        /// <p>业务容器最大分配的内存 MiB 数，对应 K8S limit</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemLimit")]
+        [Newtonsoft.Json.JsonProperty("MemLimit")]
         public string MemLimit{ get; set; }
 
         /// <summary>
-        /// 0:公网 1:集群内访问 2：NodePort
+        /// <p>0:公网 1:集群内访问 2：NodePort</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public long? AccessType{ get; set; }
 
         /// <summary>
-        /// 端口映射
+        /// <p>端口映射</p>
         /// </summary>
-        [JsonProperty("ProtocolPorts")]
+        [Newtonsoft.Json.JsonProperty("ProtocolPorts")]
         public ProtocolPort[] ProtocolPorts{ get; set; }
 
         /// <summary>
-        /// 更新方式：0:快速更新 1:滚动更新
+        /// <p>更新方式：0:快速更新 1:滚动更新</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateType")]
+        [Newtonsoft.Json.JsonProperty("UpdateType")]
         public long? UpdateType{ get; set; }
 
         /// <summary>
-        /// 更新间隔,单位秒
+        /// <p>更新间隔,单位秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateIvl")]
+        [Newtonsoft.Json.JsonProperty("UpdateIvl")]
         public long? UpdateIvl{ get; set; }
 
         /// <summary>
-        /// jvm参数
+        /// <p>jvm参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JvmOpts")]
+        [Newtonsoft.Json.JsonProperty("JvmOpts")]
         public string JvmOpts{ get; set; }
 
         /// <summary>
-        /// 子网id
+        /// <p>子网id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
-        /// agent容器初始分配的 CPU 核数，对应 K8S request
+        /// <p>agent容器初始分配的 CPU 核数，对应 K8S request</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentCpuRequest")]
+        [Newtonsoft.Json.JsonProperty("AgentCpuRequest")]
         public string AgentCpuRequest{ get; set; }
 
         /// <summary>
-        /// agent容器最大分配的 CPU 核数，对应 K8S limit
+        /// <p>agent容器最大分配的 CPU 核数，对应 K8S limit</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentCpuLimit")]
+        [Newtonsoft.Json.JsonProperty("AgentCpuLimit")]
         public string AgentCpuLimit{ get; set; }
 
         /// <summary>
-        /// agent容器初始分配的内存 MiB 数，对应 K8S request
+        /// <p>agent容器初始分配的内存 MiB 数，对应 K8S request</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentMemRequest")]
+        [Newtonsoft.Json.JsonProperty("AgentMemRequest")]
         public string AgentMemRequest{ get; set; }
 
         /// <summary>
-        /// agent容器最大分配的内存 MiB 数，对应 K8S limit
+        /// <p>agent容器最大分配的内存 MiB 数，对应 K8S limit</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentMemLimit")]
+        [Newtonsoft.Json.JsonProperty("AgentMemLimit")]
         public string AgentMemLimit{ get; set; }
 
         /// <summary>
-        /// istioproxy容器初始分配的 CPU 核数，对应 K8S request
+        /// <p>istioproxy容器初始分配的 CPU 核数，对应 K8S request</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IstioCpuRequest")]
+        [Newtonsoft.Json.JsonProperty("IstioCpuRequest")]
         public string IstioCpuRequest{ get; set; }
 
         /// <summary>
-        /// istioproxy容器最大分配的 CPU 核数，对应 K8S limit
+        /// <p>istioproxy容器最大分配的 CPU 核数，对应 K8S limit</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IstioCpuLimit")]
+        [Newtonsoft.Json.JsonProperty("IstioCpuLimit")]
         public string IstioCpuLimit{ get; set; }
 
         /// <summary>
-        /// istioproxy容器初始分配的内存 MiB 数，对应 K8S request
+        /// <p>istioproxy容器初始分配的内存 MiB 数，对应 K8S request</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IstioMemRequest")]
+        [Newtonsoft.Json.JsonProperty("IstioMemRequest")]
         public string IstioMemRequest{ get; set; }
 
         /// <summary>
-        /// istioproxy容器最大分配的内存 MiB 数，对应 K8S limit
+        /// <p>istioproxy容器最大分配的内存 MiB 数，对应 K8S limit</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IstioMemLimit")]
+        [Newtonsoft.Json.JsonProperty("IstioMemLimit")]
         public string IstioMemLimit{ get; set; }
 
         /// <summary>
-        /// 部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。
+        /// <p>部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public Env[] Envs{ get; set; }
 
         /// <summary>
-        /// 健康检查配置信息，若不指定该参数，则默认不设置健康检查。
+        /// <p>健康检查配置信息，若不指定该参数，则默认不设置健康检查。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheckSettings")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckSettings")]
         public HealthCheckSettings HealthCheckSettings{ get; set; }
 
         /// <summary>
-        /// 是否部署Agent容器
+        /// <p>是否部署Agent容器</p>
         /// </summary>
-        [JsonProperty("DeployAgent")]
+        [Newtonsoft.Json.JsonProperty("DeployAgent")]
         public bool? DeployAgent{ get; set; }
 
         /// <summary>
-        /// 部署组备注
+        /// <p>部署组备注</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
-        /// 是否创建 k8s service
+        /// <p>是否创建 k8s service</p>
         /// </summary>
-        [JsonProperty("DisableService")]
+        [Newtonsoft.Json.JsonProperty("DisableService")]
         public bool? DisableService{ get; set; }
 
         /// <summary>
-        /// service 是否为 headless 类型
+        /// <p>service 是否为 headless 类型</p>
         /// </summary>
-        [JsonProperty("HeadlessService")]
+        [Newtonsoft.Json.JsonProperty("HeadlessService")]
         public bool? HeadlessService{ get; set; }
 
         /// <summary>
-        /// TcrRepoInfo值
+        /// <p>TcrRepoInfo值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TcrRepoInfo")]
+        [Newtonsoft.Json.JsonProperty("TcrRepoInfo")]
         public TcrRepoInfo TcrRepoInfo{ get; set; }
 
         /// <summary>
-        /// 数据卷信息，数组结构
+        /// <p>数据卷信息，数组结构</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeInfos")]
+        [Newtonsoft.Json.JsonProperty("VolumeInfos")]
         public VolumeInfo[] VolumeInfos{ get; set; }
 
         /// <summary>
-        /// 数据卷挂载信息，list
+        /// <p>数据卷挂载信息，list</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeMountInfos")]
+        [Newtonsoft.Json.JsonProperty("VolumeMountInfos")]
         public VolumeMountInfo[] VolumeMountInfos{ get; set; }
 
         /// <summary>
-        /// KubeInjectEnable值
+        /// <p>KubeInjectEnable值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KubeInjectEnable")]
+        [Newtonsoft.Json.JsonProperty("KubeInjectEnable")]
         public bool? KubeInjectEnable{ get; set; }
 
         /// <summary>
-        /// 仓库类型 (person, tcr)
+        /// <p>仓库类型 (person, tcr)</p>
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public string RepoType{ get; set; }
 
         /// <summary>
-        /// 预热配置设置
+        /// <p>预热配置设置</p>
         /// </summary>
-        [JsonProperty("WarmupSetting")]
+        [Newtonsoft.Json.JsonProperty("WarmupSetting")]
         public WarmupSetting WarmupSetting{ get; set; }
 
         /// <summary>
-        /// Envoy网关服务配置
+        /// <p>Envoy网关服务配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GatewayConfig")]
+        [Newtonsoft.Json.JsonProperty("GatewayConfig")]
         public GatewayConfig GatewayConfig{ get; set; }
 
         /// <summary>
-        /// 容器名称
+        /// <p>容器名称</p>
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
-        /// 附加容器列表
+        /// <p>附加容器列表</p>
         /// </summary>
-        [JsonProperty("AdditionalContainerList")]
+        [Newtonsoft.Json.JsonProperty("AdditionalContainerList")]
         public GroupContainerInfo[] AdditionalContainerList{ get; set; }
 
         /// <summary>
-        /// 内部容器列表
+        /// <p>内部容器列表</p>
         /// </summary>
-        [JsonProperty("InternalContainerList")]
+        [Newtonsoft.Json.JsonProperty("InternalContainerList")]
         public GroupContainerInfo[] InternalContainerList{ get; set; }
 
         /// <summary>
-        /// service列表
+        /// <p>service列表</p>
         /// </summary>
-        [JsonProperty("ServiceSettingList")]
+        [Newtonsoft.Json.JsonProperty("ServiceSettingList")]
         public ServiceSetting[] ServiceSettingList{ get; set; }
+
+        /// <summary>
+        /// <p>mesh版本选择</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MeshSidecarVersion")]
+        public string MeshSidecarVersion{ get; set; }
+
+        /// <summary>
+        /// <p>工作负载类型</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ContainerKind")]
+        public string ContainerKind{ get; set; }
+
+        /// <summary>
+        /// <p>容器平台集群 ID；空则回落为 ClusterId</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CpClusterId")]
+        public string CpClusterId{ get; set; }
+
+        /// <summary>
+        /// <p>部署描述</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DeployDesc")]
+        public string DeployDesc{ get; set; }
+
+        /// <summary>
+        /// <p>镜像拉取 Secret 名称列表</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ImagePullSecretList")]
+        public string[] ImagePullSecretList{ get; set; }
+
+        /// <summary>
+        /// <p>实际使用的 K8s 命名空间</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("K8sNamespaceName")]
+        public string K8sNamespaceName{ get; set; }
+
+        /// <summary>
+        /// <p>可观测配置（agent 资源、业务日志配置等）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ObservabilityConfig")]
+        public ObservabilityConfig ObservabilityConfig{ get; set; }
+
+        /// <summary>
+        /// <p>StatefulSet 滚动更新 partition</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Partition")]
+        public long? Partition{ get; set; }
+
+        /// <summary>
+        /// <p>StatefulSet Pod 管理策略</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PodManagementPolicyType")]
+        public string PodManagementPolicyType{ get; set; }
+
+        /// <summary>
+        /// <p>DB 中镜像仓库名</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RepoNameFromDB")]
+        public string RepoNameFromDB{ get; set; }
+
+        /// <summary>
+        /// <p>Pod 重启策略</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RestartPolicy")]
+        public string RestartPolicy{ get; set; }
+
+        /// <summary>
+        /// <p>容器启动参数</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RunArg")]
+        public string RunArg{ get; set; }
+
+        /// <summary>
+        /// <p>容器启动命令</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RunCommand")]
+        public string RunCommand{ get; set; }
+
+        /// <summary>
+        /// <p>服务治理配置（开关、类型、Mesh/Istio 等）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ServiceGovernanceConfig")]
+        public ServiceGovernanceConfig ServiceGovernanceConfig{ get; set; }
+
+        /// <summary>
+        /// <p>是否开启静态 IP</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StaticIpEnabled")]
+        public bool? StaticIpEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>DB 中镜像 tag</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TagNameFromDB")]
+        public string TagNameFromDB{ get; set; }
+
+        /// <summary>
+        /// <p>TSF 内置环境变量名列表（展示用）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TsfDefaultEnvs")]
+        public string[] TsfDefaultEnvs{ get; set; }
+
+        /// <summary>
+        /// <p>已更新实例数</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UpdatedNum")]
+        public long? UpdatedNum{ get; set; }
+
+        /// <summary>
+        /// <p>数据卷定义列表</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("VolumeInfoList")]
+        public VolumeInfo[] VolumeInfoList{ get; set; }
+
+        /// <summary>
+        /// <p>数据卷挂载列表</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("VolumeMountInfoList")]
+        public VolumeMountInfo[] VolumeMountInfoList{ get; set; }
+
+        /// <summary>
+        /// <p>生命周期钩子</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LifeCycleHookList")]
+        public LifeCycleHook[] LifeCycleHookList{ get; set; }
+
+        /// <summary>
+        /// <p>是否特权容器</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PrivilegeContainerEnable")]
+        public bool? PrivilegeContainerEnable{ get; set; }
 
 
         /// <summary>
@@ -352,6 +505,28 @@ namespace TencentCloud.Tsf.V20180326.Models
             this.SetParamArrayObj(map, prefix + "AdditionalContainerList.", this.AdditionalContainerList);
             this.SetParamArrayObj(map, prefix + "InternalContainerList.", this.InternalContainerList);
             this.SetParamArrayObj(map, prefix + "ServiceSettingList.", this.ServiceSettingList);
+            this.SetParamSimple(map, prefix + "MeshSidecarVersion", this.MeshSidecarVersion);
+            this.SetParamSimple(map, prefix + "ContainerKind", this.ContainerKind);
+            this.SetParamSimple(map, prefix + "CpClusterId", this.CpClusterId);
+            this.SetParamSimple(map, prefix + "DeployDesc", this.DeployDesc);
+            this.SetParamArraySimple(map, prefix + "ImagePullSecretList.", this.ImagePullSecretList);
+            this.SetParamSimple(map, prefix + "K8sNamespaceName", this.K8sNamespaceName);
+            this.SetParamObj(map, prefix + "ObservabilityConfig.", this.ObservabilityConfig);
+            this.SetParamSimple(map, prefix + "Partition", this.Partition);
+            this.SetParamSimple(map, prefix + "PodManagementPolicyType", this.PodManagementPolicyType);
+            this.SetParamSimple(map, prefix + "RepoNameFromDB", this.RepoNameFromDB);
+            this.SetParamSimple(map, prefix + "RestartPolicy", this.RestartPolicy);
+            this.SetParamSimple(map, prefix + "RunArg", this.RunArg);
+            this.SetParamSimple(map, prefix + "RunCommand", this.RunCommand);
+            this.SetParamObj(map, prefix + "ServiceGovernanceConfig.", this.ServiceGovernanceConfig);
+            this.SetParamSimple(map, prefix + "StaticIpEnabled", this.StaticIpEnabled);
+            this.SetParamSimple(map, prefix + "TagNameFromDB", this.TagNameFromDB);
+            this.SetParamArraySimple(map, prefix + "TsfDefaultEnvs.", this.TsfDefaultEnvs);
+            this.SetParamSimple(map, prefix + "UpdatedNum", this.UpdatedNum);
+            this.SetParamArrayObj(map, prefix + "VolumeInfoList.", this.VolumeInfoList);
+            this.SetParamArrayObj(map, prefix + "VolumeMountInfoList.", this.VolumeMountInfoList);
+            this.SetParamArrayObj(map, prefix + "LifeCycleHookList.", this.LifeCycleHookList);
+            this.SetParamSimple(map, prefix + "PrivilegeContainerEnable", this.PrivilegeContainerEnable);
         }
     }
 }

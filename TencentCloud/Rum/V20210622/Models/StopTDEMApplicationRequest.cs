@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopTDEMApplicationRequest : AbstractModel
+    public class StopTDEMApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID（必填）</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTenantProjectsRequest : AbstractModel
+    public class DescribeTenantProjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 第几页
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 一页几条
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 是否展示关联执行组的信息。正常应该不是从项目列表里获取
         /// </summary>
-        [JsonProperty("DescribeExecutors")]
+        [Newtonsoft.Json.JsonProperty("DescribeExecutors")]
         public bool? DescribeExecutors{ get; set; }
 
         /// <summary>
         /// 是否展示项目管理员信息，减少默认返回的请求内容
         /// </summary>
-        [JsonProperty("DescribeAdminUsers")]
+        [Newtonsoft.Json.JsonProperty("DescribeAdminUsers")]
         public bool? DescribeAdminUsers{ get; set; }
 
         /// <summary>
         /// 统计项目人员数量。数据地图需求
         /// </summary>
-        [JsonProperty("DescribeMemberCount")]
+        [Newtonsoft.Json.JsonProperty("DescribeMemberCount")]
         public bool? DescribeMemberCount{ get; set; }
 
         /// <summary>
         /// 自定义条件查询
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("OrderFields")]
+        [Newtonsoft.Json.JsonProperty("OrderFields")]
         public OrderField[] OrderFields{ get; set; }
 
         /// <summary>
         /// 默认不提供创建者信息，该参数与CAM交互比较耗时
         /// </summary>
-        [JsonProperty("DescribeCreator")]
+        [Newtonsoft.Json.JsonProperty("DescribeCreator")]
         public bool? DescribeCreator{ get; set; }
 
         /// <summary>
         /// 是否展示关联资源池信息
         /// </summary>
-        [JsonProperty("DescribeResourcePools")]
+        [Newtonsoft.Json.JsonProperty("DescribeResourcePools")]
         public bool? DescribeResourcePools{ get; set; }
 
 

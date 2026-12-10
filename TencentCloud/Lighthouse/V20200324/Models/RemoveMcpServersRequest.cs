@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveMcpServersRequest : AbstractModel
+    public class RemoveMcpServersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。可以通过[DescribeInstances](https://cloud.tencent.com/document/api/1207/47573)接口返回值中的InstanceId获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// MCP Server ID列表。可通过DescribeMcpServers接口返回值中的McpServerId获取。最大长度：10
         /// </summary>
-        [JsonProperty("McpServerIds")]
+        [Newtonsoft.Json.JsonProperty("McpServerIds")]
         public string[] McpServerIds{ get; set; }
 
 

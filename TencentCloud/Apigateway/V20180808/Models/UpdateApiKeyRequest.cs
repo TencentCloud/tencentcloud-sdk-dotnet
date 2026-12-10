@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateApiKeyRequest : AbstractModel
+    public class UpdateApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待更换的密钥 ID。
         /// </summary>
-        [JsonProperty("AccessKeyId")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyId")]
         public string AccessKeyId{ get; set; }
 
         /// <summary>
         /// 待更换的密钥 Key，更新自定义密钥时，该字段为必传。长度10 - 50字符，包括字母、数字、英文下划线。
         /// </summary>
-        [JsonProperty("AccessKeySecret")]
+        [Newtonsoft.Json.JsonProperty("AccessKeySecret")]
         public string AccessKeySecret{ get; set; }
 
 

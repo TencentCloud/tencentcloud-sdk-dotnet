@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkerSpecDTO : AbstractModel
+    public class WorkerSpecDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>worker名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Pod CPU核数</p>
         /// </summary>
-        [JsonProperty("PodCpu")]
+        [Newtonsoft.Json.JsonProperty("PodCpu")]
         public long? PodCpu{ get; set; }
 
         /// <summary>
         /// <p>Pod 内存大小</p>
         /// </summary>
-        [JsonProperty("PodMem")]
+        [Newtonsoft.Json.JsonProperty("PodMem")]
         public long? PodMem{ get; set; }
 
         /// <summary>
         /// <p>GPU类型</p>
         /// </summary>
-        [JsonProperty("GpuType")]
+        [Newtonsoft.Json.JsonProperty("GpuType")]
         public string GpuType{ get; set; }
 
         /// <summary>
         /// <p>GPU数量</p>
         /// </summary>
-        [JsonProperty("GpuNum")]
+        [Newtonsoft.Json.JsonProperty("GpuNum")]
         public long? GpuNum{ get; set; }
 
         /// <summary>
         /// <p>环境变量列表</p>
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public Env[] Envs{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// <p>资源标签列表（用于追加到 headGroupSpec/workerGroupSpec 的 resources map 中，对应 Ray/K8s 的自定义资源声明），Value 必须为字符串形式的整数</p>
         /// </summary>
-        [JsonProperty("ResourcesLabels")]
+        [Newtonsoft.Json.JsonProperty("ResourcesLabels")]
         public Label[] ResourcesLabels{ get; set; }
 
         /// <summary>
         /// <p>最小Pod数量</p>
         /// </summary>
-        [JsonProperty("MinPodNum")]
+        [Newtonsoft.Json.JsonProperty("MinPodNum")]
         public long? MinPodNum{ get; set; }
 
         /// <summary>
         /// <p>最大Pod数量</p>
         /// </summary>
-        [JsonProperty("MaxPodNum")]
+        [Newtonsoft.Json.JsonProperty("MaxPodNum")]
         public long? MaxPodNum{ get; set; }
 
         /// <summary>
         /// <p>是否开启弹性伸缩（true=开启，false/null=关闭）。开启后按 MinPodNum/MaxPodNum 弹性伸缩，关闭则按固定副本数运行</p>
         /// </summary>
-        [JsonProperty("EnableAutoScaling")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoScaling")]
         public bool? EnableAutoScaling{ get; set; }
 
         /// <summary>
         /// <p>资源类型,CPU,GPU</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>机型，例如X40/T20</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>规格数量</p>
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public long? Spec{ get; set; }
 
         /// <summary>
         /// <p>资源ID(唯一)</p>
         /// </summary>
-        [JsonProperty("BillingItem")]
+        [Newtonsoft.Json.JsonProperty("BillingItem")]
         public string BillingItem{ get; set; }
 
 

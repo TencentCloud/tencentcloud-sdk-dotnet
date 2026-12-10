@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DispenseCondition : AbstractModel
+    public class DispenseCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对外指标名
         /// </summary>
-        [JsonProperty("ExtMetric")]
+        [Newtonsoft.Json.JsonProperty("ExtMetric")]
         public string ExtMetric{ get; set; }
 
         /// <summary>
         /// 过滤条件表
         /// </summary>
-        [JsonProperty("DispenseFilters")]
+        [Newtonsoft.Json.JsonProperty("DispenseFilters")]
         public DispenseFilter[] DispenseFilters{ get; set; }
 
         /// <summary>
         /// 过滤条件id
         /// </summary>
-        [JsonProperty("ConditionId")]
+        [Newtonsoft.Json.JsonProperty("ConditionId")]
         public long? ConditionId{ get; set; }
 
 

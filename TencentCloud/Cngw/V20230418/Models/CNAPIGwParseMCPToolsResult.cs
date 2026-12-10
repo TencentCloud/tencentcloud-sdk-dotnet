@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CNAPIGwParseMCPToolsResult : AbstractModel
+    public class CNAPIGwParseMCPToolsResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>MCP Tools列表</p>
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public CNAPIGwMCPToolPreview[] DataList{ get; set; }
 
         /// <summary>
         /// <p>MCP tools的数量</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePlatformsRequest : AbstractModel
+    public class DescribePlatformsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>平台版套餐id列表</p><p>默认值：若不指定，则分页返回当前账号下所有平台版资源</p>
         /// </summary>
-        [JsonProperty("PlatformIds")]
+        [Newtonsoft.Json.JsonProperty("PlatformIds")]
         public string[] PlatformIds{ get; set; }
 
         /// <summary>
         /// <p>分页限制</p><p>取值范围：[10, 100]</p><p>默认值：10</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页偏移量</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSignaturePolicyRequest : AbstractModel
+    public class CreateSignaturePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 Id
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// KMS 密钥
         /// </summary>
-        [JsonProperty("KmsId")]
+        [Newtonsoft.Json.JsonProperty("KmsId")]
         public string KmsId{ get; set; }
 
         /// <summary>
         /// KMS 密钥所属地域
         /// </summary>
-        [JsonProperty("KmsRegion")]
+        [Newtonsoft.Json.JsonProperty("KmsRegion")]
         public string KmsRegion{ get; set; }
 
         /// <summary>
         /// 用户自定义域名，为空时使用 TCR 实例默认域名生成签名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 禁用加签策略，默认为 false
         /// </summary>
-        [JsonProperty("Disabled")]
+        [Newtonsoft.Json.JsonProperty("Disabled")]
         public bool? Disabled{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileUploadURL : AbstractModel
+    public class FileUploadURL : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 上传地址
         /// </summary>
-        [JsonProperty("UploadURL")]
+        [Newtonsoft.Json.JsonProperty("UploadURL")]
         public string UploadURL{ get; set; }
 
         /// <summary>
         /// 文件Id
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 下载地址
         /// </summary>
-        [JsonProperty("DownloadURL")]
+        [Newtonsoft.Json.JsonProperty("DownloadURL")]
         public string DownloadURL{ get; set; }
 
 

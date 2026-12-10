@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Cat.V20180409.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskResult : AbstractModel
+    public class TaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 是否成功
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public bool? Success{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAlarmRiskIdInfo : AbstractModel
+    public class CosAlarmRiskIdInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警id
         /// </summary>
-        [JsonProperty("AlarmRiskId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRiskId")]
         public long? AlarmRiskId{ get; set; }
 
         /// <summary>
         /// 租户id
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
 

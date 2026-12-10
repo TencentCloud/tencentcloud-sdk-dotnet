@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogTopSqlItem : AbstractModel
+    public class SlowLogTopSqlItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// sql总锁等待时间
         /// </summary>
-        [JsonProperty("LockTime")]
+        [Newtonsoft.Json.JsonProperty("LockTime")]
         public float? LockTime{ get; set; }
 
         /// <summary>
         /// 最大锁等待时间
         /// </summary>
-        [JsonProperty("LockTimeMax")]
+        [Newtonsoft.Json.JsonProperty("LockTimeMax")]
         public float? LockTimeMax{ get; set; }
 
         /// <summary>
         /// 最小锁等待时间
         /// </summary>
-        [JsonProperty("LockTimeMin")]
+        [Newtonsoft.Json.JsonProperty("LockTimeMin")]
         public float? LockTimeMin{ get; set; }
 
         /// <summary>
         /// 总扫描行数
         /// </summary>
-        [JsonProperty("RowsExamined")]
+        [Newtonsoft.Json.JsonProperty("RowsExamined")]
         public long? RowsExamined{ get; set; }
 
         /// <summary>
         /// 最大扫描行数
         /// </summary>
-        [JsonProperty("RowsExaminedMax")]
+        [Newtonsoft.Json.JsonProperty("RowsExaminedMax")]
         public long? RowsExaminedMax{ get; set; }
 
         /// <summary>
         /// 最小扫描行数
         /// </summary>
-        [JsonProperty("RowsExaminedMin")]
+        [Newtonsoft.Json.JsonProperty("RowsExaminedMin")]
         public long? RowsExaminedMin{ get; set; }
 
         /// <summary>
         /// 总耗时
         /// </summary>
-        [JsonProperty("QueryTime")]
+        [Newtonsoft.Json.JsonProperty("QueryTime")]
         public float? QueryTime{ get; set; }
 
         /// <summary>
         /// 最大执行时间
         /// </summary>
-        [JsonProperty("QueryTimeMax")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeMax")]
         public float? QueryTimeMax{ get; set; }
 
         /// <summary>
         /// 最小执行时间
         /// </summary>
-        [JsonProperty("QueryTimeMin")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeMin")]
         public float? QueryTimeMin{ get; set; }
 
         /// <summary>
         /// 总返回行数
         /// </summary>
-        [JsonProperty("RowsSent")]
+        [Newtonsoft.Json.JsonProperty("RowsSent")]
         public long? RowsSent{ get; set; }
 
         /// <summary>
         /// 最大返回行数
         /// </summary>
-        [JsonProperty("RowsSentMax")]
+        [Newtonsoft.Json.JsonProperty("RowsSentMax")]
         public long? RowsSentMax{ get; set; }
 
         /// <summary>
         /// 最小返回行数
         /// </summary>
-        [JsonProperty("RowsSentMin")]
+        [Newtonsoft.Json.JsonProperty("RowsSentMin")]
         public long? RowsSentMin{ get; set; }
 
         /// <summary>
         /// 执行次数
         /// </summary>
-        [JsonProperty("ExecTimes")]
+        [Newtonsoft.Json.JsonProperty("ExecTimes")]
         public long? ExecTimes{ get; set; }
 
         /// <summary>
         /// sql模板
         /// </summary>
-        [JsonProperty("SqlTemplate")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplate")]
         public string SqlTemplate{ get; set; }
 
         /// <summary>
         /// 带参数SQL（随机）
         /// </summary>
-        [JsonProperty("SqlText")]
+        [Newtonsoft.Json.JsonProperty("SqlText")]
         public string SqlText{ get; set; }
 
         /// <summary>
         /// 数据库名
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// 总耗时占比
         /// </summary>
-        [JsonProperty("QueryTimeRatio")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeRatio")]
         public float? QueryTimeRatio{ get; set; }
 
         /// <summary>
         /// sql总锁等待时间占比
         /// </summary>
-        [JsonProperty("LockTimeRatio")]
+        [Newtonsoft.Json.JsonProperty("LockTimeRatio")]
         public float? LockTimeRatio{ get; set; }
 
         /// <summary>
         /// 总扫描行数占比
         /// </summary>
-        [JsonProperty("RowsExaminedRatio")]
+        [Newtonsoft.Json.JsonProperty("RowsExaminedRatio")]
         public float? RowsExaminedRatio{ get; set; }
 
         /// <summary>
         /// 总返回行数占比
         /// </summary>
-        [JsonProperty("RowsSentRatio")]
+        [Newtonsoft.Json.JsonProperty("RowsSentRatio")]
         public float? RowsSentRatio{ get; set; }
 
         /// <summary>
         /// 平均执行时间
         /// </summary>
-        [JsonProperty("QueryTimeAvg")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeAvg")]
         public float? QueryTimeAvg{ get; set; }
 
         /// <summary>
         /// 平均返回行数
         /// </summary>
-        [JsonProperty("RowsSentAvg")]
+        [Newtonsoft.Json.JsonProperty("RowsSentAvg")]
         public float? RowsSentAvg{ get; set; }
 
         /// <summary>
         /// 平均锁等待时间
         /// </summary>
-        [JsonProperty("LockTimeAvg")]
+        [Newtonsoft.Json.JsonProperty("LockTimeAvg")]
         public float? LockTimeAvg{ get; set; }
 
         /// <summary>
         /// 平均扫描行数
         /// </summary>
-        [JsonProperty("RowsExaminedAvg")]
+        [Newtonsoft.Json.JsonProperty("RowsExaminedAvg")]
         public float? RowsExaminedAvg{ get; set; }
 
         /// <summary>
         /// SQL模板的MD5值
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
 

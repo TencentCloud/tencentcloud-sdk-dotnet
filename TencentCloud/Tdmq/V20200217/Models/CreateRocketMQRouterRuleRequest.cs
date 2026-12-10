@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRocketMQRouterRuleRequest : AbstractModel
+    public class CreateRocketMQRouterRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>true: 立即启动任务<br>false: 创建任务后不立即启动，可以在控制台操作启动</p>
         /// </summary>
-        [JsonProperty("StartNow")]
+        [Newtonsoft.Json.JsonProperty("StartNow")]
         public bool? StartNow{ get; set; }
 
         /// <summary>
         /// <p>规则数据结构</p>
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public RocketMQRouterRuleInfo Rule{ get; set; }
 
         /// <summary>
         /// <p>数据同步类型。<br>Topic：按照topic维度同步</p>
         /// </summary>
-        [JsonProperty("SyncType")]
+        [Newtonsoft.Json.JsonProperty("SyncType")]
         public string SyncType{ get; set; }
 
 

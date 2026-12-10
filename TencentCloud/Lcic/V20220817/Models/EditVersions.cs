@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditVersions : AbstractModel
+    public class EditVersions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>版本号</p><p>取值范围：[0, 100]</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public ulong? Version{ get; set; }
 
         /// <summary>
         /// <p>版本状态</p><p>枚举值：</p><ul><li>READY： 已完成</li><li>FAILED： 失败</li><li>PROCESSING： 进行中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>是否是主版本</p><p>枚举值：</p><ul><li>true： 是</li><li>false： 否</li></ul>
         /// </summary>
-        [JsonProperty("IsMain")]
+        [Newtonsoft.Json.JsonProperty("IsMain")]
         public bool? IsMain{ get; set; }
 
         /// <summary>
         /// <p>是否源头版本</p><p>枚举值：</p><ul><li>true： 是</li><li>false： 否</li></ul>
         /// </summary>
-        [JsonProperty("IsSource")]
+        [Newtonsoft.Json.JsonProperty("IsSource")]
         public bool? IsSource{ get; set; }
 
         /// <summary>
         /// <p>版本时长</p><p>取值范围：[0, 1000000]</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("KeepDurationSec")]
+        [Newtonsoft.Json.JsonProperty("KeepDurationSec")]
         public ulong? KeepDurationSec{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p><p>取值范围：[0, 10000000]</p>
         /// </summary>
-        [JsonProperty("CreatedAtMs")]
+        [Newtonsoft.Json.JsonProperty("CreatedAtMs")]
         public ulong? CreatedAtMs{ get; set; }
 
         /// <summary>
         /// <p>创建用户id</p>
         /// </summary>
-        [JsonProperty("CreatorUserId")]
+        [Newtonsoft.Json.JsonProperty("CreatorUserId")]
         public string CreatorUserId{ get; set; }
 
         /// <summary>
         /// <p>失败原因</p><p>默认值：空</p><p>仅失败才会有原因</p>
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p><p>取值范围：[0, 100000]</p>
         /// </summary>
-        [JsonProperty("UpdatedAtMs")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAtMs")]
         public ulong? UpdatedAtMs{ get; set; }
 
         /// <summary>
         /// <p>版本名字</p>
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
 

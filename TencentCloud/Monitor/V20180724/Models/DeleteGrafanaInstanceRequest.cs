@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGrafanaInstanceRequest : AbstractModel
+    public class DeleteGrafanaInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID数组
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
 

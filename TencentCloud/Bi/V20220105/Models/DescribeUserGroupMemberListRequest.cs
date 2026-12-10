@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserGroupMemberListRequest : AbstractModel
+    public class DescribeUserGroupMemberListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户组id集合</p>
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public long?[] GroupIds{ get; set; }
 
         /// <summary>
         /// <p>asc正序,desc倒序</p>
         /// </summary>
-        [JsonProperty("CreatedOnOrder")]
+        [Newtonsoft.Json.JsonProperty("CreatedOnOrder")]
         public string CreatedOnOrder{ get; set; }
 
         /// <summary>
         /// <p>搜索关键字</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>分页大小</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// <p>分页页码</p>
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public ulong? PageNo{ get; set; }
 
         /// <summary>
         /// <p>是否需要分页</p>
         /// </summary>
-        [JsonProperty("AllPage")]
+        [Newtonsoft.Json.JsonProperty("AllPage")]
         public bool? AllPage{ get; set; }
 
 

@@ -17,123 +17,121 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActivityJoinDetail : AbstractModel
+    public class ActivityJoinDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 活动id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public long? ActivityId{ get; set; }
 
         /// <summary>
         /// 活动名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActivityName")]
+        [Newtonsoft.Json.JsonProperty("ActivityName")]
         public string ActivityName{ get; set; }
 
         /// <summary>
         /// 销售姓名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SalesName")]
+        [Newtonsoft.Json.JsonProperty("SalesName")]
         public string SalesName{ get; set; }
 
         /// <summary>
         /// 销售电话
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SalesPhone")]
+        [Newtonsoft.Json.JsonProperty("SalesPhone")]
         public string SalesPhone{ get; set; }
 
         /// <summary>
         /// 参与id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JoinId")]
+        [Newtonsoft.Json.JsonProperty("JoinId")]
         public long? JoinId{ get; set; }
 
         /// <summary>
         /// 活码id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LiveCodeId")]
+        [Newtonsoft.Json.JsonProperty("LiveCodeId")]
         public long? LiveCodeId{ get; set; }
 
         /// <summary>
         /// 用户电话
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserPhone")]
+        [Newtonsoft.Json.JsonProperty("UserPhone")]
         public string UserPhone{ get; set; }
 
         /// <summary>
         /// 用户姓名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 活动数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActivityData")]
+        [Newtonsoft.Json.JsonProperty("ActivityData")]
         public string ActivityData{ get; set; }
 
         /// <summary>
         /// 线索id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LeadId")]
+        [Newtonsoft.Json.JsonProperty("LeadId")]
         public long? LeadId{ get; set; }
 
         /// <summary>
         /// 参与时间戳，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JoinTime")]
+        [Newtonsoft.Json.JsonProperty("JoinTime")]
         public long? JoinTime{ get; set; }
 
         /// <summary>
         /// 线索是否是重复创建， 0 ：新建、 1：合并、 2：重复， 默认为0
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duplicate")]
+        [Newtonsoft.Json.JsonProperty("Duplicate")]
         public long? Duplicate{ get; set; }
 
         /// <summary>
         /// 重复线索id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DuplicateLeadId")]
+        [Newtonsoft.Json.JsonProperty("DuplicateLeadId")]
         public long? DuplicateLeadId{ get; set; }
 
         /// <summary>
         /// 是否为参与多次活动， 1：参与一次、2、参与多次，默认为0
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JoinState")]
+        [Newtonsoft.Json.JsonProperty("JoinState")]
         public long? JoinState{ get; set; }
 
         /// <summary>
         /// 创建时间戳，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间戳，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

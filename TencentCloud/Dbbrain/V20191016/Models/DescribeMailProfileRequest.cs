@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMailProfileRequest : AbstractModel
+    public class DescribeMailProfileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置类型，支持值包括："dbScan_mail_configuration" - 数据库巡检邮件配置，"scheduler_mail_configuration" - 定期生成邮件配置。
         /// </summary>
-        [JsonProperty("ProfileType")]
+        [Newtonsoft.Json.JsonProperty("ProfileType")]
         public string ProfileType{ get; set; }
 
         /// <summary>
         /// 服务产品类型，支持值包括： "mysql" - 云数据库 MySQL， "cynosdb" - 云数据库 TDSQL-C for MySQL，默认为"mysql"。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 分页偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页单位，最大支持50。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 根据邮件配置名称查询，定期发送的邮件配置名称遵循："scheduler_"+{instanceId}的规则。
         /// </summary>
-        [JsonProperty("ProfileName")]
+        [Newtonsoft.Json.JsonProperty("ProfileName")]
         public string ProfileName{ get; set; }
 
 

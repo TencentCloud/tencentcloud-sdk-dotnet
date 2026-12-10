@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PutMusicOnTheShelvesRequest : AbstractModel
+    public class PutMusicOnTheShelvesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源方歌曲Id
         /// </summary>
-        [JsonProperty("MusicIds")]
+        [Newtonsoft.Json.JsonProperty("MusicIds")]
         public string[] MusicIds{ get; set; }
 
 

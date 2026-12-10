@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogOutputConf : AbstractModel
+    public class LogOutputConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志消费端类型
         /// </summary>
-        [JsonProperty("OutputType")]
+        [Newtonsoft.Json.JsonProperty("OutputType")]
         public string OutputType{ get; set; }
 
         /// <summary>
         /// cls日志集
         /// </summary>
-        [JsonProperty("ClsLogsetName")]
+        [Newtonsoft.Json.JsonProperty("ClsLogsetName")]
         public string ClsLogsetName{ get; set; }
 
         /// <summary>
         /// cls日志主题
         /// </summary>
-        [JsonProperty("ClsLogTopicId")]
+        [Newtonsoft.Json.JsonProperty("ClsLogTopicId")]
         public string ClsLogTopicId{ get; set; }
 
         /// <summary>
         /// cls日志集id
         /// </summary>
-        [JsonProperty("ClsLogsetId")]
+        [Newtonsoft.Json.JsonProperty("ClsLogsetId")]
         public string ClsLogsetId{ get; set; }
 
         /// <summary>
         /// cls日志名称
         /// </summary>
-        [JsonProperty("ClsLogTopicName")]
+        [Newtonsoft.Json.JsonProperty("ClsLogTopicName")]
         public string ClsLogTopicName{ get; set; }
 
 

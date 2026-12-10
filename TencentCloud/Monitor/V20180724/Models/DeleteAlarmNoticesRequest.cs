@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAlarmNoticesRequest : AbstractModel
+    public class DeleteAlarmNoticesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名，这里填“monitor”
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 告警通知模板id列表
         /// </summary>
-        [JsonProperty("NoticeIds")]
+        [Newtonsoft.Json.JsonProperty("NoticeIds")]
         public string[] NoticeIds{ get; set; }
 
         /// <summary>
         /// 通知模板与策略绑定关系
         /// </summary>
-        [JsonProperty("NoticeBindPolicys")]
+        [Newtonsoft.Json.JsonProperty("NoticeBindPolicys")]
         public NoticeBindPolicys[] NoticeBindPolicys{ get; set; }
 
 

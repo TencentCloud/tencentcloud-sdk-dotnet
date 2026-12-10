@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLiveAvatarCloneFigureRequest : AbstractModel
+    public class DeleteLiveAvatarCloneFigureRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待查的克隆形象的TaskId</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

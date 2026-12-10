@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskModel : AbstractModel
+    public class DiskModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云盘类型
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 云盘大小（单位GB，范围 (0, 32000]）
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 是否随实例删除（仅 DataDisks 元素能传）
         /// </summary>
-        [JsonProperty("DeleteWithInstance")]
+        [Newtonsoft.Json.JsonProperty("DeleteWithInstance")]
         public bool? DeleteWithInstance{ get; set; }
 
 

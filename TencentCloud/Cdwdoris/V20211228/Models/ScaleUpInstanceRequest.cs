@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleUpInstanceRequest : AbstractModel
+    public class ScaleUpInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 节点规格
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// 角色（MASTER/CORE），MASTER 对应 FE，CORE对应BE
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 前端鉴权使用，后端API调用传false，传true不会执行变配
         /// </summary>
-        [JsonProperty("CheckAuth")]
+        [Newtonsoft.Json.JsonProperty("CheckAuth")]
         public bool? CheckAuth{ get; set; }
 
         /// <summary>
         /// 是否滚动重启
         /// </summary>
-        [JsonProperty("RollingRestart")]
+        [Newtonsoft.Json.JsonProperty("RollingRestart")]
         public bool? RollingRestart{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolumeMountInfo : AbstractModel
+    public class VolumeMountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 挂载数据卷名称
         /// </summary>
-        [JsonProperty("VolumeMountName")]
+        [Newtonsoft.Json.JsonProperty("VolumeMountName")]
         public string VolumeMountName{ get; set; }
 
         /// <summary>
         /// 挂载路径
         /// </summary>
-        [JsonProperty("VolumeMountPath")]
+        [Newtonsoft.Json.JsonProperty("VolumeMountPath")]
         public string VolumeMountPath{ get; set; }
 
         /// <summary>
         /// 挂载子路径
         /// </summary>
-        [JsonProperty("VolumeMountSubPath")]
+        [Newtonsoft.Json.JsonProperty("VolumeMountSubPath")]
         public string VolumeMountSubPath{ get; set; }
 
         /// <summary>
         /// 读写，1：读 2：读写
         /// </summary>
-        [JsonProperty("ReadOrWrite")]
+        [Newtonsoft.Json.JsonProperty("ReadOrWrite")]
         public string ReadOrWrite{ get; set; }
 
 

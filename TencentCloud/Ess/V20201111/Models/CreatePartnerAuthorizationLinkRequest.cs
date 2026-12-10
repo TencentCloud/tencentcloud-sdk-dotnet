@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePartnerAuthorizationLinkRequest : AbstractModel
+    public class CreatePartnerAuthorizationLinkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息。<br/>注: `在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 腾讯电子签平台给生态集成方分配的**生态集成业务标识**，
         /// <font color="red">**此生态集成业务标识需要提前联系产品经理配置**。</font>
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
         /// <summary>
@@ -43,14 +41,14 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// ![image](https://qcloudimg.tencent-cloud.cn/raw/20ce774cf8118b9f3742b8519ef935db.png)
         /// </summary>
-        [JsonProperty("PartnerOrganizationId")]
+        [Newtonsoft.Json.JsonProperty("PartnerOrganizationId")]
         public string PartnerOrganizationId{ get; set; }
 
         /// <summary>
         /// 第三方应用的配置信息。
         /// 其中包括 回调地址，加密KEY等信息。
         /// </summary>
-        [JsonProperty("ApplicationInfo")]
+        [Newtonsoft.Json.JsonProperty("ApplicationInfo")]
         public CallbackInfo ApplicationInfo{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 其中包括企业的OrganizationOpenId和超管的UserOpenId。
         /// 具体含义请参考结构体解释
         /// </summary>
-        [JsonProperty("ProxyOrganizationInfo")]
+        [Newtonsoft.Json.JsonProperty("ProxyOrganizationInfo")]
         public ProxyOrganizationInfo ProxyOrganizationInfo{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 应用号可以从下图位置获取。
         /// ![image](https://qcloudimg.tencent-cloud.cn/raw/9bc4ee2bd5972035d12033608df157c9.png)
         /// </summary>
-        [JsonProperty("PartnerApplicationId")]
+        [Newtonsoft.Json.JsonProperty("PartnerApplicationId")]
         public string PartnerApplicationId{ get; set; }
 
 

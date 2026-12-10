@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedisPreKeySpaceData : AbstractModel
+    public class RedisPreKeySpaceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平均元素长度。
         /// </summary>
-        [JsonProperty("AveElementSize")]
+        [Newtonsoft.Json.JsonProperty("AveElementSize")]
         public long? AveElementSize{ get; set; }
 
         /// <summary>
         /// 总占用内存（Byte）。
         /// </summary>
-        [JsonProperty("Length")]
+        [Newtonsoft.Json.JsonProperty("Length")]
         public long? Length{ get; set; }
 
         /// <summary>
         /// key前缀。
         /// </summary>
-        [JsonProperty("KeyPreIndex")]
+        [Newtonsoft.Json.JsonProperty("KeyPreIndex")]
         public string KeyPreIndex{ get; set; }
 
         /// <summary>
         /// 元素数量。
         /// </summary>
-        [JsonProperty("ItemCount")]
+        [Newtonsoft.Json.JsonProperty("ItemCount")]
         public long? ItemCount{ get; set; }
 
         /// <summary>
         /// key个数。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 最大元素长度。
         /// </summary>
-        [JsonProperty("MaxElementSize")]
+        [Newtonsoft.Json.JsonProperty("MaxElementSize")]
         public long? MaxElementSize{ get; set; }
 
 

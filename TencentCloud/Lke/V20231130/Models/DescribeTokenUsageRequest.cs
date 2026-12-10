@@ -17,91 +17,89 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTokenUsageRequest : AbstractModel
+    public class DescribeTokenUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子账号标识列表，用于筛选指定子账号的统计数据，不填时查询主账号下所有子账号的汇总数据
         /// </summary>
-        [JsonProperty("UinAccount")]
+        [Newtonsoft.Json.JsonProperty("UinAccount")]
         public string[] UinAccount{ get; set; }
 
         /// <summary>
         /// 登录用户主账号(集成商模式必填)
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// 登录用户子账号(集成商模式必填)
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
         /// <summary>
         /// 知识引擎子业务类型:  FileParse(文档解析)、Embedding、Rewrite(多轮改写)、 Concurrency(并发)、KnowledgeSummary(知识总结)   KnowledgeQA(知识问答)、KnowledgeCapacity(知识库容量)、SearchEngine(搜索引擎)
         /// </summary>
-        [JsonProperty("SubBizType")]
+        [Newtonsoft.Json.JsonProperty("SubBizType")]
         public string SubBizType{ get; set; }
 
         /// <summary>
         /// 模型标识
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 开始时间戳, 单位为秒(默认值0)(废弃)
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         [System.Obsolete]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间戳, 单位为秒(默认值0， 必须大于开始时间戳)(废弃)
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         [System.Obsolete]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 应用id列表
         /// </summary>
-        [JsonProperty("AppBizIds")]
+        [Newtonsoft.Json.JsonProperty("AppBizIds")]
         public string[] AppBizIds{ get; set; }
 
         /// <summary>
         /// 筛选子场景(文档解析场景使用)
         /// </summary>
-        [JsonProperty("SubScenes")]
+        [Newtonsoft.Json.JsonProperty("SubScenes")]
         public string[] SubScenes{ get; set; }
 
         /// <summary>
         /// 应用类型(knowledge_qa应用管理， shared_knowlege 共享知识库)
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// 空间ID，用于限定查询范围。不填时查询所有空间的数据
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// 开始时间。Unix 时间戳，单位是秒，默认为空。
         /// </summary>
-        [JsonProperty("StatStartTime")]
+        [Newtonsoft.Json.JsonProperty("StatStartTime")]
         public long? StatStartTime{ get; set; }
 
         /// <summary>
         /// 结束时间。Unix 时间戳，单位是秒，默认为空。
         /// </summary>
-        [JsonProperty("StatEndTime")]
+        [Newtonsoft.Json.JsonProperty("StatEndTime")]
         public long? StatEndTime{ get; set; }
 
 

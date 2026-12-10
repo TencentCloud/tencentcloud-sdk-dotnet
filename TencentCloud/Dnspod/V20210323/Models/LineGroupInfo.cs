@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineGroupInfo : AbstractModel
+    public class LineGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 线路分组ID
         /// </summary>
-        [JsonProperty("LineId")]
+        [Newtonsoft.Json.JsonProperty("LineId")]
         public string LineId{ get; set; }
 
         /// <summary>
         /// 线路分组名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 分组类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 线路分组包含的线路列表
         /// </summary>
-        [JsonProperty("LineList")]
+        [Newtonsoft.Json.JsonProperty("LineList")]
         public string[] LineList{ get; set; }
 
 

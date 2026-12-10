@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleResult : AbstractModel
+    public class SubtitleResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 语音字幕数组
         /// </summary>
-        [JsonProperty("SubtitleItems")]
+        [Newtonsoft.Json.JsonProperty("SubtitleItems")]
         public SubtitleItem[] SubtitleItems{ get; set; }
 
 

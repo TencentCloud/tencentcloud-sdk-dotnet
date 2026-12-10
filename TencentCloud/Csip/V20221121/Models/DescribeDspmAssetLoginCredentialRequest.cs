@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmAssetLoginCredentialRequest : AbstractModel
+    public class DescribeDspmAssetLoginCredentialRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库资产id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 主机。默认'%'
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 加密算法
         /// </summary>
-        [JsonProperty("EncryptMethod")]
+        [Newtonsoft.Json.JsonProperty("EncryptMethod")]
         public string EncryptMethod{ get; set; }
 
 

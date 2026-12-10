@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpnGatewaySslServerLogsRequest : AbstractModel
+    public class DescribeVpnGatewaySslServerLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SSL-VPN-SERVER实例ID。形如：vpns-f49l6u0z。</p>
         /// </summary>
-        [JsonProperty("SslVpnServerId")]
+        [Newtonsoft.Json.JsonProperty("SslVpnServerId")]
         public string SslVpnServerId{ get; set; }
 
         /// <summary>
         /// <p>查询SSL-VPN-SERVER日志的开始时间；查询的起始时间，Unix 时间戳，单位：毫秒（ms）。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>查询SSL-VPN-SERVER日志的结束时间；Unix 时间戳，单位：毫秒（ms）u200b，需晚于 StartTime。</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>请求对象个数</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>时区信息，IANA 时区格式</p><p>默认值：Asia/Shanghai</p>
         /// </summary>
-        [JsonProperty("Timezone")]
+        [Newtonsoft.Json.JsonProperty("Timezone")]
         public string Timezone{ get; set; }
 
 

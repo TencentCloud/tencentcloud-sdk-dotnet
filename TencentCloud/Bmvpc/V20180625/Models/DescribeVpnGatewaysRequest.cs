@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpnGatewaysRequest : AbstractModel
+    public class DescribeVpnGatewaysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPN网关实例ID。形如：bmvpngw-f49l6u0z。每次请求的实例的上限为100。参数不支持同时指定VpnGatewayIds和Filters。
         /// </summary>
-        [JsonProperty("VpnGatewayIds")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayIds")]
         public string[] VpnGatewayIds{ get; set; }
 
         /// <summary>
@@ -37,31 +35,31 @@ namespace TencentCloud.Bmvpc.V20180625.Models
         /// <li>zone - String - （过滤条件）VPN所在可用区，形如：ap-guangzhou-2。</li>
         /// <li>vpngw-name - String - （过滤条件）vpn网关名称。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 请求对象个数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 排序字段, 支持"CreateTime"排序
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序方向, “asc”、“desc”
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserDirectoryRequest : AbstractModel
+    public class ModifyUserDirectoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目录id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>ioa分组信息</p>
         /// </summary>
-        [JsonProperty("UserOrgSet")]
+        [Newtonsoft.Json.JsonProperty("UserOrgSet")]
         public UserOrg[] UserOrgSet{ get; set; }
 
         /// <summary>
         /// <p>是否开启自动同步</p>
         /// </summary>
-        [JsonProperty("AutoSync")]
+        [Newtonsoft.Json.JsonProperty("AutoSync")]
         public bool? AutoSync{ get; set; }
 
         /// <summary>
         /// <p>同步周期（5段式 crontab 表达式）</p>
         /// </summary>
-        [JsonProperty("SyncCron")]
+        [Newtonsoft.Json.JsonProperty("SyncCron")]
         public string SyncCron{ get; set; }
 
 

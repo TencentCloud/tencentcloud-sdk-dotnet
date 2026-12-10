@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadMetricsCondition : AbstractModel
+    public class LoadMetricsCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则统计周期，提供1min,3min,5min。
         /// </summary>
-        [JsonProperty("StatisticPeriod")]
+        [Newtonsoft.Json.JsonProperty("StatisticPeriod")]
         public long? StatisticPeriod{ get; set; }
 
         /// <summary>
         /// 触发次数，当连续触发超过TriggerThreshold次后才开始扩缩容。
         /// </summary>
-        [JsonProperty("TriggerThreshold")]
+        [Newtonsoft.Json.JsonProperty("TriggerThreshold")]
         public long? TriggerThreshold{ get; set; }
 
         /// <summary>
         /// 扩缩容负载指标。
         /// </summary>
-        [JsonProperty("LoadMetrics")]
+        [Newtonsoft.Json.JsonProperty("LoadMetrics")]
         public string LoadMetrics{ get; set; }
 
         /// <summary>
         /// 规则元数据记录ID。
         /// </summary>
-        [JsonProperty("MetricId")]
+        [Newtonsoft.Json.JsonProperty("MetricId")]
         public long? MetricId{ get; set; }
 
         /// <summary>
         /// 触发条件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public TriggerCondition[] Conditions{ get; set; }
 
 

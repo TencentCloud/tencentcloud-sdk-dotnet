@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Scene : AbstractModel
+    public class Scene : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景 ID 。
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
         /// <summary>
         /// 场景名称。
         /// </summary>
-        [JsonProperty("SceneName")]
+        [Newtonsoft.Json.JsonProperty("SceneName")]
         public string SceneName{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// - TAT：公共场景
         /// </summary>
-        [JsonProperty("CreatedBy")]
+        [Newtonsoft.Json.JsonProperty("CreatedBy")]
         public string CreatedBy{ get; set; }
 
         /// <summary>
         /// 创建时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 更新时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
 

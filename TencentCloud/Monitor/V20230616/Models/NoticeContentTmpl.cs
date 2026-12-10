@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NoticeContentTmpl : AbstractModel
+    public class NoticeContentTmpl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义通知内容模板id，唯一id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TmplID")]
+        [Newtonsoft.Json.JsonProperty("TmplID")]
         public string TmplID{ get; set; }
 
         /// <summary>
         /// <p>自定义通知内容模板名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TmplName")]
+        [Newtonsoft.Json.JsonProperty("TmplName")]
         public string TmplName{ get; set; }
 
         /// <summary>
         /// <p>通知内容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TmplContents")]
+        [Newtonsoft.Json.JsonProperty("TmplContents")]
         public NoticeContentTmplItem TmplContents{ get; set; }
 
         /// <summary>
         /// <p>Unix时间戳，秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Unix时间戳，秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>最后修改人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastModifier")]
+        [Newtonsoft.Json.JsonProperty("LastModifier")]
         public string LastModifier{ get; set; }
 
         /// <summary>
         /// <p>创建人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>监控类型</p>
         /// </summary>
-        [JsonProperty("MonitorType")]
+        [Newtonsoft.Json.JsonProperty("MonitorType")]
         public string MonitorType{ get; set; }
 
         /// <summary>
         /// <p>模板语言 en/zh</p>
         /// </summary>
-        [JsonProperty("TmplLanguage")]
+        [Newtonsoft.Json.JsonProperty("TmplLanguage")]
         public string TmplLanguage{ get; set; }
 
 

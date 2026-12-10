@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLDAPSettingRequest : AbstractModel
+    public class ModifyLDAPSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启LDAP认证，false-不开启，true-开启</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>服务器地址</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>备用服务器地址</p>
         /// </summary>
-        [JsonProperty("IpBackup")]
+        [Newtonsoft.Json.JsonProperty("IpBackup")]
         public string IpBackup{ get; set; }
 
         /// <summary>
         /// <p>服务端口</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// <p>是否开启SSL，false-不开启，true-开启</p>
         /// </summary>
-        [JsonProperty("EnableSSL")]
+        [Newtonsoft.Json.JsonProperty("EnableSSL")]
         public bool? EnableSSL{ get; set; }
 
         /// <summary>
         /// <p>Base DN</p>
         /// </summary>
-        [JsonProperty("BaseDN")]
+        [Newtonsoft.Json.JsonProperty("BaseDN")]
         public string BaseDN{ get; set; }
 
         /// <summary>
         /// <p>管理员账号</p>
         /// </summary>
-        [JsonProperty("AdminAccount")]
+        [Newtonsoft.Json.JsonProperty("AdminAccount")]
         public string AdminAccount{ get; set; }
 
         /// <summary>
         /// <p>管理员密码</p>
         /// </summary>
-        [JsonProperty("AdminPassword")]
+        [Newtonsoft.Json.JsonProperty("AdminPassword")]
         public string AdminPassword{ get; set; }
 
         /// <summary>
         /// <p>用户属性</p>
         /// </summary>
-        [JsonProperty("AttributeUser")]
+        [Newtonsoft.Json.JsonProperty("AttributeUser")]
         public string AttributeUser{ get; set; }
 
         /// <summary>
         /// <p>用户名属性</p>
         /// </summary>
-        [JsonProperty("AttributeUserName")]
+        [Newtonsoft.Json.JsonProperty("AttributeUserName")]
         public string AttributeUserName{ get; set; }
 
         /// <summary>
         /// <p>自动同步，false-不开启，true-开启</p>
         /// </summary>
-        [JsonProperty("AutoSync")]
+        [Newtonsoft.Json.JsonProperty("AutoSync")]
         public bool? AutoSync{ get; set; }
 
         /// <summary>
         /// <p>覆盖用户信息，false-不开启，true-开启</p>
         /// </summary>
-        [JsonProperty("Overwrite")]
+        [Newtonsoft.Json.JsonProperty("Overwrite")]
         public bool? Overwrite{ get; set; }
 
         /// <summary>
         /// <p>同步周期，30～60000之间的整数</p>
         /// </summary>
-        [JsonProperty("SyncPeriod")]
+        [Newtonsoft.Json.JsonProperty("SyncPeriod")]
         public ulong? SyncPeriod{ get; set; }
 
         /// <summary>
         /// <p>是否同步全部，false-不开启，true-开启</p>
         /// </summary>
-        [JsonProperty("SyncAll")]
+        [Newtonsoft.Json.JsonProperty("SyncAll")]
         public bool? SyncAll{ get; set; }
 
         /// <summary>
         /// <p>同步OU列表，SyncAll为false时必传</p>
         /// </summary>
-        [JsonProperty("SyncUnitSet")]
+        [Newtonsoft.Json.JsonProperty("SyncUnitSet")]
         public string[] SyncUnitSet{ get; set; }
 
         /// <summary>
         /// <p>组织单元属性</p>
         /// </summary>
-        [JsonProperty("AttributeUnit")]
+        [Newtonsoft.Json.JsonProperty("AttributeUnit")]
         public string AttributeUnit{ get; set; }
 
         /// <summary>
         /// <p>用户姓名属性</p>
         /// </summary>
-        [JsonProperty("AttributeRealName")]
+        [Newtonsoft.Json.JsonProperty("AttributeRealName")]
         public string AttributeRealName{ get; set; }
 
         /// <summary>
         /// <p>手机号属性</p>
         /// </summary>
-        [JsonProperty("AttributePhone")]
+        [Newtonsoft.Json.JsonProperty("AttributePhone")]
         public string AttributePhone{ get; set; }
 
         /// <summary>
         /// <p>邮箱属性</p>
         /// </summary>
-        [JsonProperty("AttributeEmail")]
+        [Newtonsoft.Json.JsonProperty("AttributeEmail")]
         public string AttributeEmail{ get; set; }
 
         /// <summary>
         /// <p>网络域Id</p>
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// <p>堡垒机实例ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

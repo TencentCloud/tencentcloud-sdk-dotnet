@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceRequest : AbstractModel
+    public class DescribeInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>是否是open api查询</p>
         /// </summary>
-        [JsonProperty("IsOpenApi")]
+        [Newtonsoft.Json.JsonProperty("IsOpenApi")]
         public bool? IsOpenApi{ get; set; }
 
 

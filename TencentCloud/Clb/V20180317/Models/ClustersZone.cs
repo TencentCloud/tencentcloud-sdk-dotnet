@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClustersZone : AbstractModel
+    public class ClustersZone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群所在的主可用区。
         /// </summary>
-        [JsonProperty("MasterZone")]
+        [Newtonsoft.Json.JsonProperty("MasterZone")]
         public string[] MasterZone{ get; set; }
 
         /// <summary>
         /// 集群所在的备可用区。
         /// </summary>
-        [JsonProperty("SlaveZone")]
+        [Newtonsoft.Json.JsonProperty("SlaveZone")]
         public string[] SlaveZone{ get; set; }
 
 

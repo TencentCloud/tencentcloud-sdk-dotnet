@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchDocInfo : AbstractModel
+    public class SearchDocInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 知识库名称
         /// </summary>
-        [JsonProperty("CollectionViewName")]
+        [Newtonsoft.Json.JsonProperty("CollectionViewName")]
         public string CollectionViewName{ get; set; }
 
         /// <summary>
         /// 文档Id
         /// </summary>
-        [JsonProperty("DocSetId")]
+        [Newtonsoft.Json.JsonProperty("DocSetId")]
         public string DocSetId{ get; set; }
 
         /// <summary>
         /// 文档Name
         /// </summary>
-        [JsonProperty("DocSetName")]
+        [Newtonsoft.Json.JsonProperty("DocSetName")]
         public string DocSetName{ get; set; }
 
         /// <summary>
         /// 文档类型
         /// </summary>
-        [JsonProperty("DocType")]
+        [Newtonsoft.Json.JsonProperty("DocType")]
         public string DocType{ get; set; }
 
         /// <summary>
         /// 文档标题
         /// </summary>
-        [JsonProperty("FileTitle")]
+        [Newtonsoft.Json.JsonProperty("FileTitle")]
         public string FileTitle{ get; set; }
 
         /// <summary>
         /// 文档元信息
         /// </summary>
-        [JsonProperty("FileMetaData")]
+        [Newtonsoft.Json.JsonProperty("FileMetaData")]
         public string FileMetaData{ get; set; }
 
         /// <summary>
         /// 文档描述
         /// </summary>
-        [JsonProperty("DocDesc")]
+        [Newtonsoft.Json.JsonProperty("DocDesc")]
         public string DocDesc{ get; set; }
 
         /// <summary>
         /// 文档大小
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// Cos存储文件ID
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
 

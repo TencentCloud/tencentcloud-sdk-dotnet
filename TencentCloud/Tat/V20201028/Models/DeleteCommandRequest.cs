@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCommandRequest : AbstractModel
+    public class DeleteCommandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待删除的命令 ID。可通过 [DescribeCommands(查询命令详情)](https://cloud.tencent.com/document/api/1340/52681) 接口获取。
         /// </summary>
-        [JsonProperty("CommandId")]
+        [Newtonsoft.Json.JsonProperty("CommandId")]
         public string CommandId{ get; set; }
 
 

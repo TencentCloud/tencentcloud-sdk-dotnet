@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLocationRequest : AbstractModel
+    public class CreateLocationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// COS 文件事件订阅配置，可选；不设置时不订阅（仅 COS 类型 Location 生效）。设置时先订阅 COS 桶事件投递到 CKafka 再创建 Location，创建失败自动回滚退订
         /// </summary>
-        [JsonProperty("FileEventSubscription")]
+        [Newtonsoft.Json.JsonProperty("FileEventSubscription")]
         public CosEventSubscription FileEventSubscription{ get; set; }
 
 

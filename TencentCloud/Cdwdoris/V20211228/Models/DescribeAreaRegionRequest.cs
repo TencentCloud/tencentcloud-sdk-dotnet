@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAreaRegionRequest : AbstractModel
+    public class DescribeAreaRegionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否是国际站
         /// </summary>
-        [JsonProperty("IsInternationalSite")]
+        [Newtonsoft.Json.JsonProperty("IsInternationalSite")]
         public bool? IsInternationalSite{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePictureRequest : AbstractModel
+    public class DeletePictureRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片id
         /// </summary>
-        [JsonProperty("PictureId")]
+        [Newtonsoft.Json.JsonProperty("PictureId")]
         public ulong? PictureId{ get; set; }
 
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
 

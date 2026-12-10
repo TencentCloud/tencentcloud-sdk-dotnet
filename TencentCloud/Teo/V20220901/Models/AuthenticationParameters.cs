@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthenticationParameters : AbstractModel
+    public class AuthenticationParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,13 +31,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>TypeD：鉴权方式 D 类型，具体含义请参考 [鉴权方式 D](https://cloud.tencent.com/document/product/1552/109332)；</li>
         /// <li>TypeVOD：鉴权方式 V 类型，具体含义请参考 [鉴权方式 V](https://cloud.tencent.com/document/product/1552/109333)。</li>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// 主鉴权密钥，由 6～40 位大小写英文字母或数字组成，不能包含 " 和 $。
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
@@ -47,25 +45,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>若当前时间超过 “timestamp + 有效时长” 时间，则为过期请求，直接返回 403。</li>
         /// <li>若当前时间未超过 “timestamp + 有效时长” 时间，则请求未过期，继续校验 md5 字符串。</li>注意：当 AuthType 为 TypeA、TypeB、TypeC、TypeD 之一时，此字段必填。
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// 备鉴权密钥，由 6～40 位大小写英文字母或数字组成，不能包含 " 和 $。
         /// </summary>
-        [JsonProperty("BackupSecretKey")]
+        [Newtonsoft.Json.JsonProperty("BackupSecretKey")]
         public string BackupSecretKey{ get; set; }
 
         /// <summary>
         /// 鉴权参数名称，节点将校验此参数名对应的值。由 1～100 位大小写字母、数字或下划线组成。<br>注意：当 AuthType 为 TypeA、TypeD 之一时，此字段必填。
         /// </summary>
-        [JsonProperty("AuthParam")]
+        [Newtonsoft.Json.JsonProperty("AuthParam")]
         public string AuthParam{ get; set; }
 
         /// <summary>
         /// 鉴权时间戳，和 AuthParam 字段的值不能相同。<br>注意：当 AuthType 为 TypeD 时，此字段必填。
         /// </summary>
-        [JsonProperty("TimeParam")]
+        [Newtonsoft.Json.JsonProperty("TimeParam")]
         public string TimeParam{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>dec：十进制；</li>
         /// <li>hex：十六进制。</li>注意：当 AuthType 为 TypeD 时，此字段必填。默认为 hex。
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindDocumentFromRoomRequest : AbstractModel
+    public class UnbindDocumentFromRoomRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 房间ID。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// 文档ID。
         /// </summary>
-        [JsonProperty("DocumentId")]
+        [Newtonsoft.Json.JsonProperty("DocumentId")]
         public string DocumentId{ get; set; }
 
 

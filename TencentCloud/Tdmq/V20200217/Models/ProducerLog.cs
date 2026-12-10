@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProducerLog : AbstractModel
+    public class ProducerLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息ID。
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// 生产者名称。
         /// </summary>
-        [JsonProperty("ProducerName")]
+        [Newtonsoft.Json.JsonProperty("ProducerName")]
         public string ProducerName{ get; set; }
 
         /// <summary>
         /// 消息生产时间。
         /// </summary>
-        [JsonProperty("ProduceTime")]
+        [Newtonsoft.Json.JsonProperty("ProduceTime")]
         public string ProduceTime{ get; set; }
 
         /// <summary>
         /// 生产者客户端。
         /// </summary>
-        [JsonProperty("ProducerAddr")]
+        [Newtonsoft.Json.JsonProperty("ProducerAddr")]
         public string ProducerAddr{ get; set; }
 
         /// <summary>
         /// 生产耗时（秒）。
         /// </summary>
-        [JsonProperty("ProduceUseTime")]
+        [Newtonsoft.Json.JsonProperty("ProduceUseTime")]
         public ulong? ProduceUseTime{ get; set; }
 
         /// <summary>
         /// 状态。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

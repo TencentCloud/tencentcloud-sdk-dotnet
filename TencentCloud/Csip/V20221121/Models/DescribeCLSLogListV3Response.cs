@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCLSLogListV3Response : AbstractModel
+    public class DescribeCLSLogListV3Response : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>上下文</p>
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// <p>listover</p>
         /// </summary>
-        [JsonProperty("ListOver")]
+        [Newtonsoft.Json.JsonProperty("ListOver")]
         public bool? ListOver{ get; set; }
 
         /// <summary>
         /// <p>是否采用分析</p>
         /// </summary>
-        [JsonProperty("Analysis")]
+        [Newtonsoft.Json.JsonProperty("Analysis")]
         public bool? Analysis{ get; set; }
 
         /// <summary>
         /// <p>结果</p>
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public LogSearchResult[] Results{ get; set; }
 
         /// <summary>
         /// <p>列名</p>
         /// </summary>
-        [JsonProperty("ColNames")]
+        [Newtonsoft.Json.JsonProperty("ColNames")]
         public string[] ColNames{ get; set; }
 
         /// <summary>
         /// <p>分析结果</p>
         /// </summary>
-        [JsonProperty("AnalysisResults")]
+        [Newtonsoft.Json.JsonProperty("AnalysisResults")]
         public LogItems[] AnalysisResults{ get; set; }
 
         /// <summary>
         /// <p>分析记录</p>
         /// </summary>
-        [JsonProperty("AnalysisRecords")]
+        [Newtonsoft.Json.JsonProperty("AnalysisRecords")]
         public string[] AnalysisRecords{ get; set; }
 
         /// <summary>
         /// <p>列名</p>
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public LogColumn[] Columns{ get; set; }
 
         /// <summary>
         /// <p>采样</p>
         /// </summary>
-        [JsonProperty("SamplingRate")]
+        [Newtonsoft.Json.JsonProperty("SamplingRate")]
         public float? SamplingRate{ get; set; }
 
         /// <summary>
         /// <p>主题信息</p>
         /// </summary>
-        [JsonProperty("Topics")]
+        [Newtonsoft.Json.JsonProperty("Topics")]
         public LogSearchTopics Topics{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

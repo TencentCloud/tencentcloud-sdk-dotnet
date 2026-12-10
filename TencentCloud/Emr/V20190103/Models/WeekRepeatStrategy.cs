@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WeekRepeatStrategy : AbstractModel
+    public class WeekRepeatStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 重复任务执行的具体时刻，例如"01:02:00"
         /// </summary>
-        [JsonProperty("ExecuteAtTimeOfDay")]
+        [Newtonsoft.Json.JsonProperty("ExecuteAtTimeOfDay")]
         public string ExecuteAtTimeOfDay{ get; set; }
 
         /// <summary>
         /// 每周几的数字描述，例如，[1,3,4]表示每周周一、周三、周四。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DaysOfWeek")]
+        [Newtonsoft.Json.JsonProperty("DaysOfWeek")]
         public ulong?[] DaysOfWeek{ get; set; }
 
 

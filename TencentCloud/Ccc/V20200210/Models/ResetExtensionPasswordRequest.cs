@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetExtensionPasswordRequest : AbstractModel
+    public class ResetExtensionPasswordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 分机号
         /// </summary>
-        [JsonProperty("ExtensionId")]
+        [Newtonsoft.Json.JsonProperty("ExtensionId")]
         public string ExtensionId{ get; set; }
 
 

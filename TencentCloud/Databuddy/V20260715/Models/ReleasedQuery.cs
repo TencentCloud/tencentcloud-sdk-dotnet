@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleasedQuery : AbstractModel
+    public class ReleasedQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点路径，用/分隔
         /// </summary>
-        [JsonProperty("NodePath")]
+        [Newtonsoft.Json.JsonProperty("NodePath")]
         public string NodePath{ get; set; }
 
         /// <summary>
         /// SQL脚本配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryConfig")]
+        [Newtonsoft.Json.JsonProperty("QueryConfig")]
         public QueryConfig QueryConfig{ get; set; }
 
         /// <summary>
         /// SQL脚本ID
         /// </summary>
-        [JsonProperty("QueryId")]
+        [Newtonsoft.Json.JsonProperty("QueryId")]
         public string QueryId{ get; set; }
 
         /// <summary>
         /// SQL脚本名称
         /// </summary>
-        [JsonProperty("QueryName")]
+        [Newtonsoft.Json.JsonProperty("QueryName")]
         public string QueryName{ get; set; }
 
         /// <summary>
         /// 发布版本ID
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
 

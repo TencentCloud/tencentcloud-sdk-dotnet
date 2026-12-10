@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUsersRequest : AbstractModel
+    public class DeleteUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待删除的用户ID集合
         /// </summary>
-        [JsonProperty("IdSet")]
+        [Newtonsoft.Json.JsonProperty("IdSet")]
         public ulong?[] IdSet{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePrometheusTempRequest : AbstractModel
+    public class CreatePrometheusTempRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板设置
         /// </summary>
-        [JsonProperty("Template")]
+        [Newtonsoft.Json.JsonProperty("Template")]
         public PrometheusTemp Template{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableInternetAddressRequest : AbstractModel
+    public class EnableInternetAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 互联网公网地址ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

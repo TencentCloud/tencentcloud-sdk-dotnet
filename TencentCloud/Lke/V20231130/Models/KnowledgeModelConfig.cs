@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeModelConfig : AbstractModel
+    public class KnowledgeModelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 向量模型，该字段只有共享知识库有，应用知识库没有
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EmbeddingModel")]
+        [Newtonsoft.Json.JsonProperty("EmbeddingModel")]
         public string EmbeddingModel{ get; set; }
 
         /// <summary>
         /// 问答对生成模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QaExtractModel")]
+        [Newtonsoft.Json.JsonProperty("QaExtractModel")]
         public string QaExtractModel{ get; set; }
 
         /// <summary>
         /// schema生成模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchemaModel")]
+        [Newtonsoft.Json.JsonProperty("SchemaModel")]
         public string SchemaModel{ get; set; }
 
 

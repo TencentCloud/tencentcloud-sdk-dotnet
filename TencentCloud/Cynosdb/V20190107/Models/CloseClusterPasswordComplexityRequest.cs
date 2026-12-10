@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloseClusterPasswordComplexityRequest : AbstractModel
+    public class CloseClusterPasswordComplexityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID数组
         /// </summary>
-        [JsonProperty("ClusterIds")]
+        [Newtonsoft.Json.JsonProperty("ClusterIds")]
         public string[] ClusterIds{ get; set; }
 
 

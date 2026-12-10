@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListLogPayloadRequest : AbstractModel
+    public class ListLogPayloadRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志开始时间，毫秒级时间戳
         /// </summary>
-        [JsonProperty("MinTime")]
+        [Newtonsoft.Json.JsonProperty("MinTime")]
         public ulong? MinTime{ get; set; }
 
         /// <summary>
         /// 日志结束时间，毫秒级时间戳
         /// </summary>
-        [JsonProperty("MaxTime")]
+        [Newtonsoft.Json.JsonProperty("MaxTime")]
         public ulong? MaxTime{ get; set; }
 
         /// <summary>
         /// 查询关键字，可以同时支持键值查询和文本查询，例如，查询某key的值为value，并且包含某word的日志，该参数为：key:value word。键值或文本可以包含多个，以空格隔开。其中可以索引的key比如：RequestID、ProductID、DeviceName等。
         /// 一个典型的查询示例：ProductID:ABCDE12345 DeviceName:test publish
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string Keywords{ get; set; }
 
         /// <summary>
         /// 日志检索上下文
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// 日志最大条数
         /// </summary>
-        [JsonProperty("MaxNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNum")]
         public long? MaxNum{ get; set; }
 
 

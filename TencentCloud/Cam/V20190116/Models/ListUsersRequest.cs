@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListUsersRequest : AbstractModel
+    public class ListUsersRequest : TencentCloud.Common.AbstractModel
     {
         
 

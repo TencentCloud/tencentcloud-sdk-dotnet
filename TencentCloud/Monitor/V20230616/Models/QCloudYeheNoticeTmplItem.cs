@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QCloudYeheNoticeTmplItem : AbstractModel
+    public class QCloudYeheNoticeTmplItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内容模板
         /// </summary>
-        [JsonProperty("ContentTmpl")]
+        [Newtonsoft.Json.JsonProperty("ContentTmpl")]
         public string ContentTmpl{ get; set; }
 
         /// <summary>
         /// 标题
         /// </summary>
-        [JsonProperty("TitleTmpl")]
+        [Newtonsoft.Json.JsonProperty("TitleTmpl")]
         public string TitleTmpl{ get; set; }
 
 

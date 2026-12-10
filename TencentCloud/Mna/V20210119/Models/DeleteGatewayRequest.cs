@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGatewayRequest : AbstractModel
+    public class DeleteGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群 ID。可通过 GetCustomerGatewayClusterList 接口获取。</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>网关ID。</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>网关内网IP。</p>
         /// </summary>
-        [JsonProperty("GatewayIp")]
+        [Newtonsoft.Json.JsonProperty("GatewayIp")]
         public string GatewayIp{ get; set; }
 
 

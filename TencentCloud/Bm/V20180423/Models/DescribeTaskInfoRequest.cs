@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskInfoRequest : AbstractModel
+    public class DescribeTaskInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始位置
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 数据条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 时间过滤下限
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// 时间过滤上限
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// 任务状态ID过滤
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public ulong?[] TaskStatus{ get; set; }
 
         /// <summary>
         /// 排序字段，目前支持：CreateTime，AuthTime，EndTime
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序方式 0:递增(默认) 1:递减
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public ulong? Order{ get; set; }
 
         /// <summary>
         /// 任务ID过滤
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// 实例ID过滤
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 实例别名过滤
         /// </summary>
-        [JsonProperty("Aliases")]
+        [Newtonsoft.Json.JsonProperty("Aliases")]
         public string[] Aliases{ get; set; }
 
         /// <summary>
         /// 故障类型ID过滤
         /// </summary>
-        [JsonProperty("TaskTypeIds")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeIds")]
         public ulong?[] TaskTypeIds{ get; set; }
 
 

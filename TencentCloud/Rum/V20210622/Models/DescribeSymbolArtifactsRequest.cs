@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSymbolArtifactsRequest : AbstractModel
+    public class DescribeSymbolArtifactsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>制品类型。取值：js_sourcemap、ios_dsym、macos_dsym、windows_pdb、android_mapping、android_native、system_symbol。native_symbol 仅查询历史数据。</p>
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// <p>应用 ID。js_sourcemap 必填，其他应用级制品用于过滤。</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>兼容别名，未传 AppId 时使用。</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>JS 应用版本过滤条件。</p>
         /// </summary>
-        [JsonProperty("Release")]
+        [Newtonsoft.Json.JsonProperty("Release")]
         public string Release{ get; set; }
 
         /// <summary>
         /// <p>JS 制品的历史 Dist 过滤条件。</p>
         /// </summary>
-        [JsonProperty("Dist")]
+        [Newtonsoft.Json.JsonProperty("Dist")]
         public string Dist{ get; set; }
 
         /// <summary>
         /// <p>JS 制品文件类型过滤条件。</p>
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// <p>应用版本过滤条件。</p>
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// <p>历史 native_symbol 的平台过滤条件。</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>系统名称。system_symbol 场景过滤条件。</p>
         /// </summary>
-        [JsonProperty("OS")]
+        [Newtonsoft.Json.JsonProperty("OS")]
         public string OS{ get; set; }
 
         /// <summary>
         /// <p>系统版本。system_symbol 场景过滤条件。</p>
         /// </summary>
-        [JsonProperty("OSVersion")]
+        [Newtonsoft.Json.JsonProperty("OSVersion")]
         public string OSVersion{ get; set; }
 
         /// <summary>
         /// <p>状态过滤。可按 active、superseded、deleted、invalid 过滤。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>分页大小。默认 50。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页游标。</p>
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public string Cursor{ get; set; }
 
 

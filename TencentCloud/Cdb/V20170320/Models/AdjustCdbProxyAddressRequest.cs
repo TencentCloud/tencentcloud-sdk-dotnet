@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdjustCdbProxyAddressRequest : AbstractModel
+    public class AdjustCdbProxyAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>代理组 ID。可通过 <a href="https://cloud.tencent.com/document/api/236/90585">DescribeCdbProxyInfo</a> 接口获取。</p>
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// <p>权重分配模式，<br>系统自动分配：&quot;system&quot;， 自定义：&quot;custom&quot;</p>
         /// </summary>
-        [JsonProperty("WeightMode")]
+        [Newtonsoft.Json.JsonProperty("WeightMode")]
         public string WeightMode{ get; set; }
 
         /// <summary>
         /// <p>是否开启延迟剔除，取值：&quot;true&quot; | &quot;false&quot;</p>
         /// </summary>
-        [JsonProperty("IsKickOut")]
+        [Newtonsoft.Json.JsonProperty("IsKickOut")]
         public bool? IsKickOut{ get; set; }
 
         /// <summary>
         /// <p>最小保留数量，最小取值：0。<br>说明：当 IsKickOut 为 true 时才有效。</p>
         /// </summary>
-        [JsonProperty("MinCount")]
+        [Newtonsoft.Json.JsonProperty("MinCount")]
         public ulong? MinCount{ get; set; }
 
         /// <summary>
         /// <p>延迟剔除阈值，最小取值：1，取值范围：[1,10000]，整数。</p>
         /// </summary>
-        [JsonProperty("MaxDelay")]
+        [Newtonsoft.Json.JsonProperty("MaxDelay")]
         public ulong? MaxDelay{ get; set; }
 
         /// <summary>
         /// <p>是否开启故障转移，取值：&quot;true&quot; | &quot;false&quot;</p>
         /// </summary>
-        [JsonProperty("FailOver")]
+        [Newtonsoft.Json.JsonProperty("FailOver")]
         public bool? FailOver{ get; set; }
 
         /// <summary>
         /// <p>是否自动添加RO，取值：&quot;true&quot; | &quot;false&quot;</p>
         /// </summary>
-        [JsonProperty("AutoAddRo")]
+        [Newtonsoft.Json.JsonProperty("AutoAddRo")]
         public bool? AutoAddRo{ get; set; }
 
         /// <summary>
         /// <p>是否是只读，取值：&quot;true&quot; | &quot;false&quot;</p>
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public bool? ReadOnly{ get; set; }
 
         /// <summary>
         /// <p>代理组地址 ID。可通过 <a href="https://cloud.tencent.com/document/api/236/90585">DescribeCdbProxyInfo</a> 接口获取。</p>
         /// </summary>
-        [JsonProperty("ProxyAddressId")]
+        [Newtonsoft.Json.JsonProperty("ProxyAddressId")]
         public string ProxyAddressId{ get; set; }
 
         /// <summary>
         /// <p>是否开启事务分离，取值：&quot;true&quot; | &quot;false&quot;，默认值 false。</p>
         /// </summary>
-        [JsonProperty("TransSplit")]
+        [Newtonsoft.Json.JsonProperty("TransSplit")]
         public bool? TransSplit{ get; set; }
 
         /// <summary>
         /// <p>是否开启连接池。默认关闭。<br>注意：如需使用数据库代理连接池能力，MySQL 8.0 主实例的内核小版本要大于等于 MySQL 8.0 20230630。</p>
         /// </summary>
-        [JsonProperty("ConnectionPool")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPool")]
         public bool? ConnectionPool{ get; set; }
 
         /// <summary>
         /// <p>读写权重分配。如果 WeightMode 传的是 system ，则传入的权重不生效，由系统分配默认权重。</p>
         /// </summary>
-        [JsonProperty("ProxyAllocation")]
+        [Newtonsoft.Json.JsonProperty("ProxyAllocation")]
         public ProxyAllocation[] ProxyAllocation{ get; set; }
 
         /// <summary>
         /// <p>是否开启自适应负载均衡。默认关闭。</p>
         /// </summary>
-        [JsonProperty("AutoLoadBalance")]
+        [Newtonsoft.Json.JsonProperty("AutoLoadBalance")]
         public bool? AutoLoadBalance{ get; set; }
 
         /// <summary>
         /// <p>访问模式。</p><p>枚举值：</p><ul><li>nearby： 就近访问</li><li>balance： 均衡分配</li><li>direct_nearby： 纯网络转发就近访问</li><li>direct_balance： 纯网络转发均衡分配</li></ul>
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string AccessMode{ get; set; }
 
         /// <summary>
         /// <p>是否将libra节点当作普通RO节点</p>
         /// </summary>
-        [JsonProperty("ApNodeAsRoNode")]
+        [Newtonsoft.Json.JsonProperty("ApNodeAsRoNode")]
         public bool? ApNodeAsRoNode{ get; set; }
 
         /// <summary>
         /// <p>libra节点故障，是否转发给其他节点</p>
         /// </summary>
-        [JsonProperty("ApQueryToOtherNode")]
+        [Newtonsoft.Json.JsonProperty("ApQueryToOtherNode")]
         public bool? ApQueryToOtherNode{ get; set; }
 
 

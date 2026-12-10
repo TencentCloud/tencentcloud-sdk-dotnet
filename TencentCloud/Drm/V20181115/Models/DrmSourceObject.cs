@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Drm.V20181115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrmSourceObject : AbstractModel
+    public class DrmSourceObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入的桶名称。
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// 输入对象名称。
         /// </summary>
-        [JsonProperty("ObjectName")]
+        [Newtonsoft.Json.JsonProperty("ObjectName")]
         public string ObjectName{ get; set; }
 
 

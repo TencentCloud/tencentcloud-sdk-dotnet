@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunChangePwdTaskRequest : AbstractModel
+    public class RunChangePwdTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务Id
         /// </summary>
-        [JsonProperty("OperationId")]
+        [Newtonsoft.Json.JsonProperty("OperationId")]
         public string OperationId{ get; set; }
 
         /// <summary>
         /// 部门id
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// 改密任务详情
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public RunChangePwdTaskDetail[] Details{ get; set; }
 
 

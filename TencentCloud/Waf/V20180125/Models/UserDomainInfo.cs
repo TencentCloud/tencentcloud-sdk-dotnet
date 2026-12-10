@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserDomainInfo : AbstractModel
+    public class UserDomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户id</p>
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// <p>域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>域名id</p>
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>waf类型</p>
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// <p>版本</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>指定域名访问日志字段的开关</p>
         /// </summary>
-        [JsonProperty("WriteConfig")]
+        [Newtonsoft.Json.JsonProperty("WriteConfig")]
         public string WriteConfig{ get; set; }
 
         /// <summary>
         /// <p>指定域名是否写cls的开关 1:写 0:不写</p>
         /// </summary>
-        [JsonProperty("Cls")]
+        [Newtonsoft.Json.JsonProperty("Cls")]
         public ulong? Cls{ get; set; }
 
         /// <summary>
         /// <p>标记是否是混合云接入。hybrid表示混合云接入域名</p>
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public string CloudType{ get; set; }
 
         /// <summary>
         /// <p>标记clbwaf类型</p>
         /// </summary>
-        [JsonProperty("AlbType")]
+        [Newtonsoft.Json.JsonProperty("AlbType")]
         public string AlbType{ get; set; }
 
         /// <summary>
         /// <p>BOT开关状态</p>
         /// </summary>
-        [JsonProperty("BotStatus")]
+        [Newtonsoft.Json.JsonProperty("BotStatus")]
         public long? BotStatus{ get; set; }
 
         /// <summary>
         /// <p>API开关状态</p>
         /// </summary>
-        [JsonProperty("ApiStatus")]
+        [Newtonsoft.Json.JsonProperty("ApiStatus")]
         public long? ApiStatus{ get; set; }
 
         /// <summary>
         /// <p>是否是四层clbwaf域名</p>
         /// </summary>
-        [JsonProperty("IsREIP")]
+        [Newtonsoft.Json.JsonProperty("IsREIP")]
         public long? IsREIP{ get; set; }
 
 

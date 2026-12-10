@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunningTaskItem : AbstractModel
+    public class RunningTaskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用SdkAppID
         /// </summary>
-        [JsonProperty("SdkAppID")]
+        [Newtonsoft.Json.JsonProperty("SdkAppID")]
         public long? SdkAppID{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskID")]
+        [Newtonsoft.Json.JsonProperty("TaskID")]
         public string TaskID{ get; set; }
 
         /// <summary>
@@ -43,20 +41,20 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - WhiteboardPush: 白板推流任务
         /// - OnlineRecord: 实时录制任务
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 任务创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务取消时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CancelTime")]
+        [Newtonsoft.Json.JsonProperty("CancelTime")]
         public string CancelTime{ get; set; }
 
         /// <summary>
@@ -65,13 +63,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - PROCESSING: 任务正在执行中 
         /// - FINISHED: 任务已完成
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 任务当前进度
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 此参数只有任务类型为TranscodeH5、TranscodeJPG类型时才会有有效值。其他任务类型为空字符串。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileURL")]
+        [Newtonsoft.Json.JsonProperty("FileURL")]
         public string FileURL{ get; set; }
 
         /// <summary>
@@ -88,7 +86,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 当任务类型为TranscodeH5、TranscodeJPG时，房间号为0。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoomID")]
+        [Newtonsoft.Json.JsonProperty("RoomID")]
         public long? RoomID{ get; set; }
 
 

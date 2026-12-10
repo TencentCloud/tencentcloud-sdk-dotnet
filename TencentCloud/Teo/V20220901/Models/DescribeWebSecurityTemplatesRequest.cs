@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWebSecurityTemplatesRequest : AbstractModel
+    public class DescribeWebSecurityTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID 列表。单次查询最多传入 100 个站点。
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupUnitApiUseStatistics : AbstractModel
+    public class GroupUnitApiUseStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总记录数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 查询网关API监控明细对象集合
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public GroupUnitApiDailyUseStatistics[] Content{ get; set; }
 
 

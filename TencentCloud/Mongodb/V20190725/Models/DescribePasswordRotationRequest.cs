@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePasswordRotationRequest : AbstractModel
+    public class DescribePasswordRotationRequest : TencentCloud.Common.AbstractModel
     {
         
 

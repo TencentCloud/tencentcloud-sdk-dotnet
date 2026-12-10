@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlackListItem : AbstractModel
+    public class BlackListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>黑名单条目 ID，客户创建条目时自定义，用于回溯是哪一条命中</p>
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// <p>条目类型。当前仅有 face（人脸）</p>
         /// </summary>
-        [JsonProperty("ModelType")]
+        [Newtonsoft.Json.JsonProperty("ModelType")]
         public string ModelType{ get; set; }
 
         /// <summary>
         /// <p>人脸相似度，字符串形式表示，保留 4 位小数，取值 0.0000–1.0000</p>
         /// </summary>
-        [JsonProperty("FaceScore")]
+        [Newtonsoft.Json.JsonProperty("FaceScore")]
         public string FaceScore{ get; set; }
 
         /// <summary>
         /// <p>背景相似度</p>
         /// </summary>
-        [JsonProperty("BackgroundScore")]
+        [Newtonsoft.Json.JsonProperty("BackgroundScore")]
         public string BackgroundScore{ get; set; }
 
 

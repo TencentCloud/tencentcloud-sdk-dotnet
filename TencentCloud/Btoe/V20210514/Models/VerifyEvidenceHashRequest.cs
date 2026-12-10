@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Btoe.V20210514.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyEvidenceHashRequest : AbstractModel
+    public class VerifyEvidenceHashRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存证内容hash，hash类型即为用户在存证时所用或所选的hash类型
         /// </summary>
-        [JsonProperty("EvidenceHash")]
+        [Newtonsoft.Json.JsonProperty("EvidenceHash")]
         public string EvidenceHash{ get; set; }
 
 

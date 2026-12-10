@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L7ExListener : AbstractModel
+    public class L7ExListener : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 绑定的监听器唯一ID。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 监听器名称。
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// 七层监听器协议类型，可选值：http,https。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 监听器的监听端口。
         /// </summary>
-        [JsonProperty("LoadBalancerPort")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerPort")]
         public ulong? LoadBalancerPort{ get; set; }
 
         /// <summary>
         /// 当前带宽。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// 带宽上限。
         /// </summary>
-        [JsonProperty("MaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidth")]
         public ulong? MaxBandwidth{ get; set; }
 
         /// <summary>
         /// 监听器类型。
         /// </summary>
-        [JsonProperty("ListenerType")]
+        [Newtonsoft.Json.JsonProperty("ListenerType")]
         public string ListenerType{ get; set; }
 
         /// <summary>
         /// 认证方式：0（不认证，用于http），1（单向认证，用于https），2（双向认证，用于https）。
         /// </summary>
-        [JsonProperty("SslMode")]
+        [Newtonsoft.Json.JsonProperty("SslMode")]
         public long? SslMode{ get; set; }
 
         /// <summary>
         /// 服务端证书ID。
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// 客户端证书ID。
         /// </summary>
-        [JsonProperty("CertCaId")]
+        [Newtonsoft.Json.JsonProperty("CertCaId")]
         public string CertCaId{ get; set; }
 
         /// <summary>
         /// 添加时间。
         /// </summary>
-        [JsonProperty("AddTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AddTimestamp")]
         public string AddTimestamp{ get; set; }
 
         /// <summary>
         /// 负载均衡名ID。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 私有网络名称。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 私有网络Cidr。
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// 负载均衡的VIP。
         /// </summary>
-        [JsonProperty("LoadBalancerVips")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerVips")]
         public string[] LoadBalancerVips{ get; set; }
 
         /// <summary>
         /// 负载均衡名称。
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// 负载均衡IPV6的VIP。
         /// </summary>
-        [JsonProperty("LoadBalancerVipv6s")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerVipv6s")]
         public string[] LoadBalancerVipv6s{ get; set; }
 
         /// <summary>
         /// 支持的IP协议类型。ipv4或者是ipv6。
         /// </summary>
-        [JsonProperty("IpProtocolType")]
+        [Newtonsoft.Json.JsonProperty("IpProtocolType")]
         public string IpProtocolType{ get; set; }
 
         /// <summary>
         /// 是否绑定在入参指定的流量镜像中。
         /// </summary>
-        [JsonProperty("BindTrafficMirror")]
+        [Newtonsoft.Json.JsonProperty("BindTrafficMirror")]
         public bool? BindTrafficMirror{ get; set; }
 
 

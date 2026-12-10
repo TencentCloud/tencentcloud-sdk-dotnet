@@ -17,132 +17,130 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployGroupRequest : AbstractModel
+    public class DeployGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部署组ID，可通过调用[DescribeContainerGroups](https://cloud.tencent.com/document/api/649/36068)查询已创建的部署组列表或登录控制台进行查看；也可以调用[CreateContainGroup](https://cloud.tencent.com/document/api/649/36075)创建新的部署组。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 软件包ID，可通过调用DescribeUploadInfo接口时[获取上传程序包信息](https://cloud.tencent.com/document/api/649/36078)返回的COS上传信息获取，登录[控制台](https://console.cloud.tencent.com/tsf/product?rid=1)进行查看
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// 部署组启动参数
         /// </summary>
-        [JsonProperty("StartupParameters")]
+        [Newtonsoft.Json.JsonProperty("StartupParameters")]
         public string StartupParameters{ get; set; }
 
         /// <summary>
         /// 部署应用描述信息
         /// </summary>
-        [JsonProperty("DeployDesc")]
+        [Newtonsoft.Json.JsonProperty("DeployDesc")]
         public string DeployDesc{ get; set; }
 
         /// <summary>
         /// 是否允许强制启动
         /// </summary>
-        [JsonProperty("ForceStart")]
+        [Newtonsoft.Json.JsonProperty("ForceStart")]
         public bool? ForceStart{ get; set; }
 
         /// <summary>
         /// 是否开启健康检查
         /// </summary>
-        [JsonProperty("EnableHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableHealthCheck")]
         public bool? EnableHealthCheck{ get; set; }
 
         /// <summary>
         /// 开启健康检查时，配置健康检查
         /// </summary>
-        [JsonProperty("HealthCheckSettings")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckSettings")]
         public HealthCheckSettings HealthCheckSettings{ get; set; }
 
         /// <summary>
         /// 部署方式，0表示快速更新，1表示滚动更新
         /// </summary>
-        [JsonProperty("UpdateType")]
+        [Newtonsoft.Json.JsonProperty("UpdateType")]
         public ulong? UpdateType{ get; set; }
 
         /// <summary>
         /// 是否启用beta批次
         /// </summary>
-        [JsonProperty("DeployBetaEnable")]
+        [Newtonsoft.Json.JsonProperty("DeployBetaEnable")]
         public bool? DeployBetaEnable{ get; set; }
 
         /// <summary>
         /// 滚动发布每个批次参与的实例比率
         /// </summary>
-        [JsonProperty("DeployBatch")]
+        [Newtonsoft.Json.JsonProperty("DeployBatch")]
         public float?[] DeployBatch{ get; set; }
 
         /// <summary>
         /// 滚动发布的执行方式，auto表示自动， manual表示手动
         /// </summary>
-        [JsonProperty("DeployExeMode")]
+        [Newtonsoft.Json.JsonProperty("DeployExeMode")]
         public string DeployExeMode{ get; set; }
 
         /// <summary>
         /// 滚动发布每个批次的时间间隔，单位min。默认值是0，不等待。
         /// </summary>
-        [JsonProperty("DeployWaitTime")]
+        [Newtonsoft.Json.JsonProperty("DeployWaitTime")]
         public ulong? DeployWaitTime{ get; set; }
 
         /// <summary>
         /// 启动脚本 base64编码
         /// </summary>
-        [JsonProperty("StartScript")]
+        [Newtonsoft.Json.JsonProperty("StartScript")]
         public string StartScript{ get; set; }
 
         /// <summary>
         /// 停止脚本 base64编码
         /// </summary>
-        [JsonProperty("StopScript")]
+        [Newtonsoft.Json.JsonProperty("StopScript")]
         public string StopScript{ get; set; }
 
         /// <summary>
         /// 是否进行增量部署，默认为false，全量更新
         /// </summary>
-        [JsonProperty("IncrementalDeployment")]
+        [Newtonsoft.Json.JsonProperty("IncrementalDeployment")]
         public bool? IncrementalDeployment{ get; set; }
 
         /// <summary>
         /// JDK名称: konaJDK或openJDK
         /// </summary>
-        [JsonProperty("JdkName")]
+        [Newtonsoft.Json.JsonProperty("JdkName")]
         public string JdkName{ get; set; }
 
         /// <summary>
         /// konaJDK版本：8、11和17
         /// openJDK版本：8、17
         /// </summary>
-        [JsonProperty("JdkVersion")]
+        [Newtonsoft.Json.JsonProperty("JdkVersion")]
         public string JdkVersion{ get; set; }
 
         /// <summary>
         /// 部署agent的类型、版本
         /// </summary>
-        [JsonProperty("AgentProfileList")]
+        [Newtonsoft.Json.JsonProperty("AgentProfileList")]
         public AgentProfile[] AgentProfileList{ get; set; }
 
         /// <summary>
         /// 预热参数配置
         /// </summary>
-        [JsonProperty("WarmupSetting")]
+        [Newtonsoft.Json.JsonProperty("WarmupSetting")]
         public WarmupSetting WarmupSetting{ get; set; }
 
         /// <summary>
         /// 开启分批健康检查
         /// </summary>
-        [JsonProperty("EnableBatchHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableBatchHealthCheck")]
         public bool? EnableBatchHealthCheck{ get; set; }
 
 

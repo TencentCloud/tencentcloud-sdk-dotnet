@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaCOSDiscoveryTaskDetail : AbstractModel
+    public class DspaCOSDiscoveryTaskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 任务描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 执行周期，0单次 1每天 2每周 3每月
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 执行计划，0立即 1定时
         /// </summary>
-        [JsonProperty("Plan")]
+        [Newtonsoft.Json.JsonProperty("Plan")]
         public long? Plan{ get; set; }
 
         /// <summary>
         /// 任务开关；1 打开，0 关闭
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// 数据源对象信息
         /// </summary>
-        [JsonProperty("DataSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("DataSourceInfo")]
         public DspaCOSDiscoveryTaskDataSourceInfo DataSourceInfo{ get; set; }
 
         /// <summary>
         /// 通用规则集开关，0 关闭，1 启用
         /// </summary>
-        [JsonProperty("GeneralRuleSetEnable")]
+        [Newtonsoft.Json.JsonProperty("GeneralRuleSetEnable")]
         public long? GeneralRuleSetEnable{ get; set; }
 
         /// <summary>
         /// 当创建任务时，用户打开了通用规则集开关，则该字段就会保存默认合规组信息
         /// </summary>
-        [JsonProperty("DefaultComplianceInfo")]
+        [Newtonsoft.Json.JsonProperty("DefaultComplianceInfo")]
         public ScanTaskComplianceInfo[] DefaultComplianceInfo{ get; set; }
 
         /// <summary>
         /// 该任务中用户选择的合规组信息列表
         /// </summary>
-        [JsonProperty("CustomComplianceInfo")]
+        [Newtonsoft.Json.JsonProperty("CustomComplianceInfo")]
         public ScanTaskComplianceInfo[] CustomComplianceInfo{ get; set; }
 
         /// <summary>
         /// 定时开始时间
         /// </summary>
-        [JsonProperty("TimingStartTime")]
+        [Newtonsoft.Json.JsonProperty("TimingStartTime")]
         public string TimingStartTime{ get; set; }
 
 

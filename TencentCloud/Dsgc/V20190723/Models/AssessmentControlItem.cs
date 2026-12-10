@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssessmentControlItem : AbstractModel
+    public class AssessmentControlItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评估项Id
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// 评估项名称
         /// </summary>
-        [JsonProperty("ItemName")]
+        [Newtonsoft.Json.JsonProperty("ItemName")]
         public string ItemName{ get; set; }
 
         /// <summary>
         /// 评估项描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 评估项来源，内置/用户自定，取值（system，user）
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 评估项类型，问卷/自动化，取值（questionnaire，auto）
         /// </summary>
-        [JsonProperty("ItemType")]
+        [Newtonsoft.Json.JsonProperty("ItemType")]
         public string ItemType{ get; set; }
 
         /// <summary>
         /// 评估项子类型，单选/多选/时间/文本/AKSK等，取值（singlechoice，multichoice，date，text，AKSK……等）
         /// </summary>
-        [JsonProperty("ItemSubType")]
+        [Newtonsoft.Json.JsonProperty("ItemSubType")]
         public string ItemSubType{ get; set; }
 
         /// <summary>
         /// 评估项创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 评估项启用状态，启用/未启用，取值draft / launched
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 评估项关联的模板数量
         /// </summary>
-        [JsonProperty("TemplateCount")]
+        [Newtonsoft.Json.JsonProperty("TemplateCount")]
         public long? TemplateCount{ get; set; }
 
 

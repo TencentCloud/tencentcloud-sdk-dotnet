@@ -17,245 +17,243 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainAssetVO : AbstractModel
+    public class DomainAssetVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string[] AssetId{ get; set; }
 
         /// <summary>
         /// 资产名
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string[] AssetName{ get; set; }
 
         /// <summary>
         /// 资产类型
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string[] AssetType{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string[] Region{ get; set; }
 
         /// <summary>
         /// Waf状态
         /// </summary>
-        [JsonProperty("WAFStatus")]
+        [Newtonsoft.Json.JsonProperty("WAFStatus")]
         public ulong? WAFStatus{ get; set; }
 
         /// <summary>
         /// 资产创建时间
         /// </summary>
-        [JsonProperty("AssetCreateTime")]
+        [Newtonsoft.Json.JsonProperty("AssetCreateTime")]
         public string AssetCreateTime{ get; set; }
 
         /// <summary>
         /// Appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 账号id
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 账号名称
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// 是否核心
         /// </summary>
-        [JsonProperty("IsCore")]
+        [Newtonsoft.Json.JsonProperty("IsCore")]
         public ulong? IsCore{ get; set; }
 
         /// <summary>
         /// 是否云上资产
         /// </summary>
-        [JsonProperty("IsCloud")]
+        [Newtonsoft.Json.JsonProperty("IsCloud")]
         public ulong? IsCloud{ get; set; }
 
         /// <summary>
         /// 网络攻击
         /// </summary>
-        [JsonProperty("Attack")]
+        [Newtonsoft.Json.JsonProperty("Attack")]
         public ulong? Attack{ get; set; }
 
         /// <summary>
         /// 网络访问
         /// </summary>
-        [JsonProperty("Access")]
+        [Newtonsoft.Json.JsonProperty("Access")]
         public ulong? Access{ get; set; }
 
         /// <summary>
         /// 网络拦截
         /// </summary>
-        [JsonProperty("Intercept")]
+        [Newtonsoft.Json.JsonProperty("Intercept")]
         public ulong? Intercept{ get; set; }
 
         /// <summary>
         /// 入站峰值带宽
         /// </summary>
-        [JsonProperty("InBandwidth")]
+        [Newtonsoft.Json.JsonProperty("InBandwidth")]
         public string InBandwidth{ get; set; }
 
         /// <summary>
         /// 出站峰值带宽
         /// </summary>
-        [JsonProperty("OutBandwidth")]
+        [Newtonsoft.Json.JsonProperty("OutBandwidth")]
         public string OutBandwidth{ get; set; }
 
         /// <summary>
         /// 入站累计流量
         /// </summary>
-        [JsonProperty("InFlow")]
+        [Newtonsoft.Json.JsonProperty("InFlow")]
         public string InFlow{ get; set; }
 
         /// <summary>
         /// 出站累计流量
         /// </summary>
-        [JsonProperty("OutFlow")]
+        [Newtonsoft.Json.JsonProperty("OutFlow")]
         public string OutFlow{ get; set; }
 
         /// <summary>
         /// 最近扫描时间
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// 端口风险
         /// </summary>
-        [JsonProperty("PortRisk")]
+        [Newtonsoft.Json.JsonProperty("PortRisk")]
         public ulong? PortRisk{ get; set; }
 
         /// <summary>
         /// 漏洞风险
         /// </summary>
-        [JsonProperty("VulnerabilityRisk")]
+        [Newtonsoft.Json.JsonProperty("VulnerabilityRisk")]
         public ulong? VulnerabilityRisk{ get; set; }
 
         /// <summary>
         /// 配置风险
         /// </summary>
-        [JsonProperty("ConfigurationRisk")]
+        [Newtonsoft.Json.JsonProperty("ConfigurationRisk")]
         public ulong? ConfigurationRisk{ get; set; }
 
         /// <summary>
         /// 扫描任务
         /// </summary>
-        [JsonProperty("ScanTask")]
+        [Newtonsoft.Json.JsonProperty("ScanTask")]
         public ulong? ScanTask{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("SubDomain")]
+        [Newtonsoft.Json.JsonProperty("SubDomain")]
         public string SubDomain{ get; set; }
 
         /// <summary>
         /// 解析ip
         /// </summary>
-        [JsonProperty("SeverIp")]
+        [Newtonsoft.Json.JsonProperty("SeverIp")]
         public string[] SeverIp{ get; set; }
 
         /// <summary>
         /// bot攻击数量
         /// </summary>
-        [JsonProperty("BotCount")]
+        [Newtonsoft.Json.JsonProperty("BotCount")]
         public ulong? BotCount{ get; set; }
 
         /// <summary>
         /// 弱口令风险
         /// </summary>
-        [JsonProperty("WeakPassword")]
+        [Newtonsoft.Json.JsonProperty("WeakPassword")]
         public ulong? WeakPassword{ get; set; }
 
         /// <summary>
         /// 内容风险
         /// </summary>
-        [JsonProperty("WebContentRisk")]
+        [Newtonsoft.Json.JsonProperty("WebContentRisk")]
         public ulong? WebContentRisk{ get; set; }
 
         /// <summary>
         /// tag标签
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag[] Tag{ get; set; }
 
         /// <summary>
         /// 关联实例类型
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// memberId信息
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
         /// <summary>
         /// cc攻击
         /// </summary>
-        [JsonProperty("CCAttack")]
+        [Newtonsoft.Json.JsonProperty("CCAttack")]
         public long? CCAttack{ get; set; }
 
         /// <summary>
         /// web攻击
         /// </summary>
-        [JsonProperty("WebAttack")]
+        [Newtonsoft.Json.JsonProperty("WebAttack")]
         public long? WebAttack{ get; set; }
 
         /// <summary>
         /// 风险服务暴露数量
         /// </summary>
-        [JsonProperty("ServiceRisk")]
+        [Newtonsoft.Json.JsonProperty("ServiceRisk")]
         public ulong? ServiceRisk{ get; set; }
 
         /// <summary>
         /// 是否新资产 1新
         /// </summary>
-        [JsonProperty("IsNewAsset")]
+        [Newtonsoft.Json.JsonProperty("IsNewAsset")]
         public ulong? IsNewAsset{ get; set; }
 
         /// <summary>
         /// 待确认资产的随机三级域名
         /// </summary>
-        [JsonProperty("VerifyDomain")]
+        [Newtonsoft.Json.JsonProperty("VerifyDomain")]
         public string VerifyDomain{ get; set; }
 
         /// <summary>
         /// 待确认资产的TXT记录内容
         /// </summary>
-        [JsonProperty("VerifyTXTRecord")]
+        [Newtonsoft.Json.JsonProperty("VerifyTXTRecord")]
         public string VerifyTXTRecord{ get; set; }
 
         /// <summary>
         /// 待确认资产的认证状态，0-待认证，1-认证成功，2-认证中，3-txt认证失败，4-人工认证失败
         /// </summary>
-        [JsonProperty("VerifyStatus")]
+        [Newtonsoft.Json.JsonProperty("VerifyStatus")]
         public long? VerifyStatus{ get; set; }
 
         /// <summary>
         /// bot访问数量
         /// </summary>
-        [JsonProperty("BotAccessCount")]
+        [Newtonsoft.Json.JsonProperty("BotAccessCount")]
         public long? BotAccessCount{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAutoDenyIPRequest : AbstractModel
+    public class DescribeAutoDenyIPRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 查询IP自动封禁状态
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 计数标识
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 类别
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 有效时间最小时间戳
         /// </summary>
-        [JsonProperty("VtsMin")]
+        [Newtonsoft.Json.JsonProperty("VtsMin")]
         public ulong? VtsMin{ get; set; }
 
         /// <summary>
         /// 有效时间最大时间戳
         /// </summary>
-        [JsonProperty("VtsMax")]
+        [Newtonsoft.Json.JsonProperty("VtsMax")]
         public ulong? VtsMax{ get; set; }
 
         /// <summary>
         /// 创建时间最小时间戳
         /// </summary>
-        [JsonProperty("CtsMin")]
+        [Newtonsoft.Json.JsonProperty("CtsMin")]
         public ulong? CtsMin{ get; set; }
 
         /// <summary>
         /// 创建时间最大时间戳
         /// </summary>
-        [JsonProperty("CtsMax")]
+        [Newtonsoft.Json.JsonProperty("CtsMax")]
         public ulong? CtsMax{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Skip")]
+        [Newtonsoft.Json.JsonProperty("Skip")]
         public ulong? Skip{ get; set; }
 
         /// <summary>
         /// 限制条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 策略名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 排序参数
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
 

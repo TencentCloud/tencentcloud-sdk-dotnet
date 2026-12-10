@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputAudioStream : AbstractModel
+    public class OutputAudioStream : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>libfdk_aac：适合 mp4 文件。</li>
         /// 默认值：libfdk_aac。
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 单位：Hz。
         /// 默认值：16000。
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
@@ -50,14 +48,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>2：双声道</li>
         /// 默认值：2。
         /// </summary>
-        [JsonProperty("AudioChannel")]
+        [Newtonsoft.Json.JsonProperty("AudioChannel")]
         public long? AudioChannel{ get; set; }
 
         /// <summary>
         /// 音频流的码率，取值范围：0 和 [26, 256]，单位：kbps。
         /// 当取值为 0，将自动设置音频码率。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomizedConfigAssociateListRequest : AbstractModel
+    public class DescribeCustomizedConfigAssociateListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置ID，可以通过 [DescribeCustomizedConfigList](https://cloud.tencent.com/document/product/214/60009) 接口获取。
         /// </summary>
-        [JsonProperty("UconfigId")]
+        [Newtonsoft.Json.JsonProperty("UconfigId")]
         public string UconfigId{ get; set; }
 
         /// <summary>
         /// 拉取绑定关系列表开始位置，默认值 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 拉取绑定关系列表数目，默认值 20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 搜索域名，可以通过 [DescribeLoadBalancersDetail](https://cloud.tencent.com/document/product/214/46916) 接口返回值的 `Domain` 字段查询。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

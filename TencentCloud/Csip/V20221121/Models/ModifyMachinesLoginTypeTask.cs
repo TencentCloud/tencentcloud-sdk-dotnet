@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMachinesLoginTypeTask : AbstractModel
+    public class ModifyMachinesLoginTypeTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>1-进行中，2已完成</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>执行成功数量</p>
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public ulong? SuccessCount{ get; set; }
 
         /// <summary>
         /// <p>执行失败主机列表</p>
         /// </summary>
-        [JsonProperty("FailList")]
+        [Newtonsoft.Json.JsonProperty("FailList")]
         public ModifyLoginTypeFailInfo[] FailList{ get; set; }
 
         /// <summary>
         /// <p>修改成功的实例ID列表</p>
         /// </summary>
-        [JsonProperty("SuccessInstances")]
+        [Newtonsoft.Json.JsonProperty("SuccessInstances")]
         public string[] SuccessInstances{ get; set; }
 
         /// <summary>
         /// <p>修改中的实例ID列表</p>
         /// </summary>
-        [JsonProperty("ProgressingInstances")]
+        [Newtonsoft.Json.JsonProperty("ProgressingInstances")]
         public string[] ProgressingInstances{ get; set; }
 
         /// <summary>
         /// <p>失败主机数</p>
         /// </summary>
-        [JsonProperty("FailedHostCount")]
+        [Newtonsoft.Json.JsonProperty("FailedHostCount")]
         public ulong? FailedHostCount{ get; set; }
 
 

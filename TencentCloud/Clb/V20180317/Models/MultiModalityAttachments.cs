@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiModalityAttachments : AbstractModel
+    public class MultiModalityAttachments : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>附件文件内容。image、pdf、video 使用完整 Base64 data URL；audio 使用 PCM WAV 文件的纯 Base64 字符串，不带 data URL 前缀。</p><p>audio 仅用于 /v1/realtime；原始 WAV 文件不超过 5 MiB，音频时长大于 0 且不超过 10 秒。</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// <p>附件类型</p><p>枚举值：</p><ul><li>image： 图像</li><li>pdf： pdf（文件）</li><li>video： 视频</li><li>audio： 音频，仅用于 RequestPath=/v1/realtime，Data 为 PCM WAV 纯 Base64</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

@@ -17,82 +17,80 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RawSlowQuery : AbstractModel
+    public class RawSlowQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>慢SQL 语句</p>
         /// </summary>
-        [JsonProperty("RawQuery")]
+        [Newtonsoft.Json.JsonProperty("RawQuery")]
         public string RawQuery{ get; set; }
 
         /// <summary>
         /// <p>慢SQL 查询的数据库</p>
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// <p>慢SQL执行 耗时</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// <p>执行慢SQL的客户端</p>
         /// </summary>
-        [JsonProperty("ClientAddr")]
+        [Newtonsoft.Json.JsonProperty("ClientAddr")]
         public string ClientAddr{ get; set; }
 
         /// <summary>
         /// <p>执行慢SQL的用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>慢SQL执行的开始时间</p>
         /// </summary>
-        [JsonProperty("SessionStartTime")]
+        [Newtonsoft.Json.JsonProperty("SessionStartTime")]
         public string SessionStartTime{ get; set; }
 
         /// <summary>
         /// <p>执行慢SQL的进程ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public long? ProcessId{ get; set; }
 
         /// <summary>
         /// <p>执行慢SQL的会话ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>执行慢SQL的事务ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VirtualTransactionId")]
+        [Newtonsoft.Json.JsonProperty("VirtualTransactionId")]
         public string VirtualTransactionId{ get; set; }
 
         /// <summary>
         /// <p>执行慢SQL的状态码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlStateCode")]
+        [Newtonsoft.Json.JsonProperty("SqlStateCode")]
         public string SqlStateCode{ get; set; }
 
         /// <summary>
         /// <p>执行慢SQL的客户端名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
 

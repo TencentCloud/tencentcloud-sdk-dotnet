@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Sslpod.V20190605.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertInfo : AbstractModel
+    public class CertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书sha1
         /// </summary>
-        [JsonProperty("Hash")]
+        [Newtonsoft.Json.JsonProperty("Hash")]
         public string Hash{ get; set; }
 
         /// <summary>
         /// 证书通用名称
         /// </summary>
-        [JsonProperty("CN")]
+        [Newtonsoft.Json.JsonProperty("CN")]
         public string CN{ get; set; }
 
         /// <summary>
         /// 备用名称
         /// </summary>
-        [JsonProperty("SANs")]
+        [Newtonsoft.Json.JsonProperty("SANs")]
         public string SANs{ get; set; }
 
         /// <summary>
         /// 公钥算法
         /// </summary>
-        [JsonProperty("KeyAlgo")]
+        [Newtonsoft.Json.JsonProperty("KeyAlgo")]
         public string KeyAlgo{ get; set; }
 
         /// <summary>
         /// 颁发者
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// 有效期开始
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// 有效期结束
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 剩余天数
         /// </summary>
-        [JsonProperty("Days")]
+        [Newtonsoft.Json.JsonProperty("Days")]
         public long? Days{ get; set; }
 
         /// <summary>
         /// 品牌
         /// </summary>
-        [JsonProperty("Brand")]
+        [Newtonsoft.Json.JsonProperty("Brand")]
         public string Brand{ get; set; }
 
         /// <summary>
         /// 信任状态
         /// </summary>
-        [JsonProperty("TrustStatus")]
+        [Newtonsoft.Json.JsonProperty("TrustStatus")]
         public string TrustStatus{ get; set; }
 
         /// <summary>
         /// 证书类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public string CertType{ get; set; }
 
 

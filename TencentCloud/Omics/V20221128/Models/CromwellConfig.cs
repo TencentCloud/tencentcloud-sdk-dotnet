@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CromwellConfig : AbstractModel
+    public class CromwellConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作流并发数
         /// </summary>
-        [JsonProperty("MaxConcurrentWorkflows")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrentWorkflows")]
         public ulong? MaxConcurrentWorkflows{ get; set; }
 
         /// <summary>
         /// 作业并发数
         /// </summary>
-        [JsonProperty("ConcurrentJobLimit")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentJobLimit")]
         public ulong? ConcurrentJobLimit{ get; set; }
 
 

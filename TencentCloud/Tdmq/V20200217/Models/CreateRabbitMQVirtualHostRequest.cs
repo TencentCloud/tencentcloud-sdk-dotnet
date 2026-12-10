@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRabbitMQVirtualHostRequest : AbstractModel
+    public class CreateRabbitMQVirtualHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例 ID，形如amqp-xxxxxxxx。有效的 InstanceId 可通过登录 <a href="https://console.cloud.tencent.com/trabbitmq/cluster?rid=1">TDMQ RabbitMQ 控制台</a>查询。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>vhost名</p>
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>消息轨迹开关,true打开,false关闭,默认关闭</p>
         /// </summary>
-        [JsonProperty("TraceFlag")]
+        [Newtonsoft.Json.JsonProperty("TraceFlag")]
         public bool? TraceFlag{ get; set; }
 
         /// <summary>
         /// <p>是否创建镜像队列策略，默认值 true。该参数对4.x集群不生效。</p>
         /// </summary>
-        [JsonProperty("MirrorQueuePolicyFlag")]
+        [Newtonsoft.Json.JsonProperty("MirrorQueuePolicyFlag")]
         public bool? MirrorQueuePolicyFlag{ get; set; }
 
 

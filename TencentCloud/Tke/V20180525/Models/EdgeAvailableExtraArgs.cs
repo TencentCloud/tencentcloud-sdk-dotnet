@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgeAvailableExtraArgs : AbstractModel
+    public class EdgeAvailableExtraArgs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// kube-apiserver可用的自定义参数
         /// </summary>
-        [JsonProperty("KubeAPIServer")]
+        [Newtonsoft.Json.JsonProperty("KubeAPIServer")]
         public EdgeArgsFlag[] KubeAPIServer{ get; set; }
 
         /// <summary>
         /// kube-controller-manager可用的自定义参数
         /// </summary>
-        [JsonProperty("KubeControllerManager")]
+        [Newtonsoft.Json.JsonProperty("KubeControllerManager")]
         public EdgeArgsFlag[] KubeControllerManager{ get; set; }
 
         /// <summary>
         /// kube-scheduler可用的自定义参数
         /// </summary>
-        [JsonProperty("KubeScheduler")]
+        [Newtonsoft.Json.JsonProperty("KubeScheduler")]
         public EdgeArgsFlag[] KubeScheduler{ get; set; }
 
         /// <summary>
         /// kubelet可用的自定义参数
         /// </summary>
-        [JsonProperty("Kubelet")]
+        [Newtonsoft.Json.JsonProperty("Kubelet")]
         public EdgeArgsFlag[] Kubelet{ get; set; }
 
 

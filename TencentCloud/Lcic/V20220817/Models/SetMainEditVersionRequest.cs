@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetMainEditVersionRequest : AbstractModel
+    public class SetMainEditVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用ID</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>课堂ID</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// <p>版本号，可通过DescribeEditVersion接口获取当前课堂全部版本，来查看到版本号。</p>
         /// </summary>
-        [JsonProperty("VersionNo")]
+        [Newtonsoft.Json.JsonProperty("VersionNo")]
         public ulong? VersionNo{ get; set; }
 
         /// <summary>
         /// <p>操作者ID</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePolicyRuleRequest : AbstractModel
+    public class CreatePolicyRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件系统id</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>扫描目录</p>
         /// </summary>
-        [JsonProperty("ScanDir")]
+        [Newtonsoft.Json.JsonProperty("ScanDir")]
         public string ScanDir{ get; set; }
 
         /// <summary>
         /// <p>规则名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>执行计划</p>
         /// </summary>
-        [JsonProperty("Execution")]
+        [Newtonsoft.Json.JsonProperty("Execution")]
         public ExecutionPlan Execution{ get; set; }
 
         /// <summary>
         /// <p>过滤规则</p>
         /// </summary>
-        [JsonProperty("PolicyRuleSet")]
+        [Newtonsoft.Json.JsonProperty("PolicyRuleSet")]
         public PolicyRuleOperator[] PolicyRuleSet{ get; set; }
 
         /// <summary>
         /// <p>是否输出清单</p>
         /// </summary>
-        [JsonProperty("EnableManifest")]
+        [Newtonsoft.Json.JsonProperty("EnableManifest")]
         public bool? EnableManifest{ get; set; }
 
         /// <summary>
         /// <p>清单配置</p>
         /// </summary>
-        [JsonProperty("Manifest")]
+        [Newtonsoft.Json.JsonProperty("Manifest")]
         public ManifestAttr Manifest{ get; set; }
 
 

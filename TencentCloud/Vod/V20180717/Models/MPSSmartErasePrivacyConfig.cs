@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSSmartErasePrivacyConfig : AbstractModel
+    public class MPSSmartErasePrivacyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>隐私保护擦除方式。</p><p>枚举值：</p><ul><li>blur： 模糊</li><li>mosaic： 马赛克</li></ul>
         /// </summary>
-        [JsonProperty("PrivacyModel")]
+        [Newtonsoft.Json.JsonProperty("PrivacyModel")]
         public string PrivacyModel{ get; set; }
 
         /// <summary>
         /// <p>隐私保护目标，（在API Explorer上使用时无需传入数组，添加相应项并填入对应值即可）。</p><p>枚举值：</p><ul><li>face： 人脸</li><li>plate： 车牌</li></ul>
         /// </summary>
-        [JsonProperty("PrivacyTargets")]
+        [Newtonsoft.Json.JsonProperty("PrivacyTargets")]
         public string[] PrivacyTargets{ get; set; }
 
 

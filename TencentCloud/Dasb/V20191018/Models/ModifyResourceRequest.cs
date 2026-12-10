@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyResourceRequest : AbstractModel
+    public class ModifyResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要开通服务的资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 已废弃
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 已废弃
         /// </summary>
-        [JsonProperty("ModuleSet")]
+        [Newtonsoft.Json.JsonProperty("ModuleSet")]
         public string[] ModuleSet{ get; set; }
 
         /// <summary>
         /// 实例版本
         /// </summary>
-        [JsonProperty("ResourceEdition")]
+        [Newtonsoft.Json.JsonProperty("ResourceEdition")]
         public string ResourceEdition{ get; set; }
 
         /// <summary>
         /// 资源节点数
         /// </summary>
-        [JsonProperty("ResourceNode")]
+        [Newtonsoft.Json.JsonProperty("ResourceNode")]
         public long? ResourceNode{ get; set; }
 
         /// <summary>
         /// 自动续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 带宽扩展包个数(4M)
         /// </summary>
-        [JsonProperty("PackageBandwidth")]
+        [Newtonsoft.Json.JsonProperty("PackageBandwidth")]
         public long? PackageBandwidth{ get; set; }
 
         /// <summary>
         /// 授权点数扩展包个数(50点)
         /// </summary>
-        [JsonProperty("PackageNode")]
+        [Newtonsoft.Json.JsonProperty("PackageNode")]
         public long? PackageNode{ get; set; }
 
         /// <summary>
         /// 日志投递
         /// </summary>
-        [JsonProperty("LogDelivery")]
+        [Newtonsoft.Json.JsonProperty("LogDelivery")]
         public long? LogDelivery{ get; set; }
 
 

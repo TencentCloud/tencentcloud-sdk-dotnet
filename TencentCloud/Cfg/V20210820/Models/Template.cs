@@ -17,138 +17,136 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Template : AbstractModel
+    public class Template : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 经验库ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// 经验库标题
         /// </summary>
-        [JsonProperty("TemplateTitle")]
+        [Newtonsoft.Json.JsonProperty("TemplateTitle")]
         public string TemplateTitle{ get; set; }
 
         /// <summary>
         /// 经验库描述
         /// </summary>
-        [JsonProperty("TemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TemplateDescription")]
         public string TemplateDescription{ get; set; }
 
         /// <summary>
         /// 自定义标签
         /// </summary>
-        [JsonProperty("TemplateTag")]
+        [Newtonsoft.Json.JsonProperty("TemplateTag")]
         public string TemplateTag{ get; set; }
 
         /// <summary>
         /// 使用状态。1 ---- 使用中，2 --- 停用
         /// </summary>
-        [JsonProperty("TemplateIsUsed")]
+        [Newtonsoft.Json.JsonProperty("TemplateIsUsed")]
         public long? TemplateIsUsed{ get; set; }
 
         /// <summary>
         /// 经验库创建时间
         /// </summary>
-        [JsonProperty("TemplateCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TemplateCreateTime")]
         public string TemplateCreateTime{ get; set; }
 
         /// <summary>
         /// 经验库更新时间
         /// </summary>
-        [JsonProperty("TemplateUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TemplateUpdateTime")]
         public string TemplateUpdateTime{ get; set; }
 
         /// <summary>
         /// 经验库模式。1:手工执行，2:自动执行
         /// </summary>
-        [JsonProperty("TemplateMode")]
+        [Newtonsoft.Json.JsonProperty("TemplateMode")]
         public long? TemplateMode{ get; set; }
 
         /// <summary>
         /// 自动暂停时长。单位分钟
         /// </summary>
-        [JsonProperty("TemplatePauseDuration")]
+        [Newtonsoft.Json.JsonProperty("TemplatePauseDuration")]
         public long? TemplatePauseDuration{ get; set; }
 
         /// <summary>
         /// 演练创建者Uin
         /// </summary>
-        [JsonProperty("TemplateOwnerUin")]
+        [Newtonsoft.Json.JsonProperty("TemplateOwnerUin")]
         public string TemplateOwnerUin{ get; set; }
 
         /// <summary>
         /// 地域ID
         /// </summary>
-        [JsonProperty("TemplateRegionId")]
+        [Newtonsoft.Json.JsonProperty("TemplateRegionId")]
         public long? TemplateRegionId{ get; set; }
 
         /// <summary>
         /// 动作组
         /// </summary>
-        [JsonProperty("TemplateGroups")]
+        [Newtonsoft.Json.JsonProperty("TemplateGroups")]
         public TemplateGroup[] TemplateGroups{ get; set; }
 
         /// <summary>
         /// 监控指标
         /// </summary>
-        [JsonProperty("TemplateMonitors")]
+        [Newtonsoft.Json.JsonProperty("TemplateMonitors")]
         public TemplateMonitor[] TemplateMonitors{ get; set; }
 
         /// <summary>
         /// 护栏监控
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TemplatePolicy")]
+        [Newtonsoft.Json.JsonProperty("TemplatePolicy")]
         public TemplatePolicy TemplatePolicy{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagWithDescribe[] Tags{ get; set; }
 
         /// <summary>
         /// 经验来源 0-自建 1-专家推荐
         /// </summary>
-        [JsonProperty("TemplateSource")]
+        [Newtonsoft.Json.JsonProperty("TemplateSource")]
         public long? TemplateSource{ get; set; }
 
         /// <summary>
         /// apm应用信息
         /// </summary>
-        [JsonProperty("ApmServiceList")]
+        [Newtonsoft.Json.JsonProperty("ApmServiceList")]
         public ApmServiceInfo[] ApmServiceList{ get; set; }
 
         /// <summary>
         /// 告警指标
         /// </summary>
-        [JsonProperty("AlarmPolicy")]
+        [Newtonsoft.Json.JsonProperty("AlarmPolicy")]
         public string[] AlarmPolicy{ get; set; }
 
         /// <summary>
         /// 护栏处理方式，1--顺序回滚，2--演练暂停
         /// </summary>
-        [JsonProperty("PolicyDealType")]
+        [Newtonsoft.Json.JsonProperty("PolicyDealType")]
         public long? PolicyDealType{ get; set; }
 
         /// <summary>
         /// 演练场景
         /// </summary>
-        [JsonProperty("TemplateScenario")]
+        [Newtonsoft.Json.JsonProperty("TemplateScenario")]
         public TaskTarget[] TemplateScenario{ get; set; }
 
         /// <summary>
         /// 演练目的
         /// </summary>
-        [JsonProperty("TemplatePurpose")]
+        [Newtonsoft.Json.JsonProperty("TemplatePurpose")]
         public TaskTarget[] TemplatePurpose{ get; set; }
 
 

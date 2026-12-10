@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterEndpointVipRequest : AbstractModel
+    public class CreateClusterEndpointVipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 安全策略放通单个IP或CIDR(例如: "192.168.1.0/24",默认为拒绝所有)
         /// </summary>
-        [JsonProperty("SecurityPolicies")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicies")]
         public string[] SecurityPolicies{ get; set; }
 
 

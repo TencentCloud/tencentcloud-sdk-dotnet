@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSampleSnapshotInfo : AbstractModel
+    public class MediaSampleSnapshotInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 特定规格的采样截图信息集合，每个元素代表一套相同规格的采样截图。
         /// </summary>
-        [JsonProperty("SampleSnapshotSet")]
+        [Newtonsoft.Json.JsonProperty("SampleSnapshotSet")]
         public MediaSampleSnapshotItem[] SampleSnapshotSet{ get; set; }
 
 

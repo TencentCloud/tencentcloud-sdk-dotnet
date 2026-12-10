@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskGroupForAction : AbstractModel
+    public class TaskGroupForAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动作ID
         /// </summary>
-        [JsonProperty("TaskActionId")]
+        [Newtonsoft.Json.JsonProperty("TaskActionId")]
         public long? TaskActionId{ get; set; }
 
         /// <summary>
         /// {"ActionTimeout":1800}
         /// </summary>
-        [JsonProperty("TaskActionGeneralConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskActionGeneralConfiguration")]
         public string TaskActionGeneralConfiguration{ get; set; }
 
         /// <summary>
         /// {"ip": "0.0.0.0"}
         /// </summary>
-        [JsonProperty("TaskActionCustomConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskActionCustomConfiguration")]
         public string TaskActionCustomConfiguration{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ams.V20200608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAmsListRequest : AbstractModel
+    public class DescribeAmsListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageToken")]
+        [Newtonsoft.Json.JsonProperty("PageToken")]
         public string PageToken{ get; set; }
 
         /// <summary>
         /// 过滤条件
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 查询方向
         /// </summary>
-        [JsonProperty("PageDirection")]
+        [Newtonsoft.Json.JsonProperty("PageDirection")]
         public string PageDirection{ get; set; }
 
         /// <summary>
         /// 过滤条件
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserItem : AbstractModel
+    public class UserItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>登录用户appid</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>用户类型</p>
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public ulong? AccountType{ get; set; }
 
         /// <summary>
         /// <p>用户付费类型</p>
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public ulong? PayType{ get; set; }
 
         /// <summary>
         /// <p>总配额次数</p>
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public ulong? TotalQuota{ get; set; }
 
         /// <summary>
         /// <p>已消耗配额次数</p>
         /// </summary>
-        [JsonProperty("CostQuota")]
+        [Newtonsoft.Json.JsonProperty("CostQuota")]
         public ulong? CostQuota{ get; set; }
 
         /// <summary>
         /// <p>云厂商信息</p>
         /// </summary>
-        [JsonProperty("Providers")]
+        [Newtonsoft.Json.JsonProperty("Providers")]
         public string[] Providers{ get; set; }
 
         /// <summary>
         /// <p>refresh:下次仍会刷新;expire:下次不再刷新</p>
         /// </summary>
-        [JsonProperty("QuotaFlushType")]
+        [Newtonsoft.Json.JsonProperty("QuotaFlushType")]
         public string QuotaFlushType{ get; set; }
 
         /// <summary>
         /// <p>下次配额刷新时间</p>
         /// </summary>
-        [JsonProperty("QuotaFlushTime")]
+        [Newtonsoft.Json.JsonProperty("QuotaFlushTime")]
         public string QuotaFlushTime{ get; set; }
 
         /// <summary>
         /// <p>购买类型</p>
         /// </summary>
-        [JsonProperty("QuotaSource")]
+        [Newtonsoft.Json.JsonProperty("QuotaSource")]
         public ulong? QuotaSource{ get; set; }
 
         /// <summary>
         /// <p>被共享时为共享方appid，自购或无配额时为0</p>
         /// </summary>
-        [JsonProperty("ShareFromAppID")]
+        [Newtonsoft.Json.JsonProperty("ShareFromAppID")]
         public ulong? ShareFromAppID{ get; set; }
 
         /// <summary>
         /// <p>配额共享方账号</p>
         /// </summary>
-        [JsonProperty("ShareFromUser")]
+        [Newtonsoft.Json.JsonProperty("ShareFromUser")]
         public string ShareFromUser{ get; set; }
 
         /// <summary>
         /// <p>是否试用订单</p>
         /// </summary>
-        [JsonProperty("IsTrialOrder")]
+        [Newtonsoft.Json.JsonProperty("IsTrialOrder")]
         public ulong? IsTrialOrder{ get; set; }
 
 

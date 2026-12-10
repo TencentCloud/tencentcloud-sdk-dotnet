@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMaterialListRequest : AbstractModel
+    public class DescribeMaterialListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 活动Id
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public string ActivityId{ get; set; }
 
         /// <summary>
         /// 素材Id
         /// </summary>
-        [JsonProperty("MaterialId")]
+        [Newtonsoft.Json.JsonProperty("MaterialId")]
         public string MaterialId{ get; set; }
 
         /// <summary>
         /// 每次拉取条数。
         /// 每次拉取素材最多可支持拉取20条素材信息，如果需要拉取全部素材信息，可以分多次请求拉取全部素材信息。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

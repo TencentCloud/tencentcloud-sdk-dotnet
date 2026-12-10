@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetOS : AbstractModel
+    public class TargetOS : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标操作系统类型
         /// </summary>
-        [JsonProperty("TargetOSType")]
+        [Newtonsoft.Json.JsonProperty("TargetOSType")]
         public string TargetOSType{ get; set; }
 
         /// <summary>
         /// 目标操作系统版本
         /// </summary>
-        [JsonProperty("TargetOSVersion")]
+        [Newtonsoft.Json.JsonProperty("TargetOSVersion")]
         public string TargetOSVersion{ get; set; }
 
 

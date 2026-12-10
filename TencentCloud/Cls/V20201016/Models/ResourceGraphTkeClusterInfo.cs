@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceGraphTkeClusterInfo : AbstractModel
+    public class ResourceGraphTkeClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>tke集群id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>资源图谱id</p>
         /// </summary>
-        [JsonProperty("ResourceGraphId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGraphId")]
         public string ResourceGraphId{ get; set; }
 
         /// <summary>
         /// <p>资源图谱名称</p>
         /// </summary>
-        [JsonProperty("ResourceGraphName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGraphName")]
         public string ResourceGraphName{ get; set; }
 
         /// <summary>
         /// <p>资源图谱接入任务id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>资源图谱接入任务名称</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
 

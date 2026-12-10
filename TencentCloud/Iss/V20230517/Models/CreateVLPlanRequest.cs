@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVLPlanRequest : AbstractModel
+    public class CreateVLPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>计划名称，仅支持中文/英文/数字/_/-，最长 32 个字符</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>关联的视觉理解模板 ID</p>
         /// </summary>
-        [JsonProperty("VLTemplateId")]
+        [Newtonsoft.Json.JsonProperty("VLTemplateId")]
         public string VLTemplateId{ get; set; }
 
         /// <summary>
         /// <p>计划描述，最长 256 个字符</p>
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// <p>截图文件存储天数，范围 [7, 1080]；图片模式必填，视频模式不传</p>
         /// </summary>
-        [JsonProperty("FileExpires")]
+        [Newtonsoft.Json.JsonProperty("FileExpires")]
         public long? FileExpires{ get; set; }
 
         /// <summary>
         /// <p>回调通知配置</p>
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public CallbackURL Callback{ get; set; }
 
 

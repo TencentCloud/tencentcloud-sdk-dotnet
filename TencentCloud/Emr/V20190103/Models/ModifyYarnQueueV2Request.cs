@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyYarnQueueV2Request : AbstractModel
+    public class ModifyYarnQueueV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Emr.V20190103.Models
         /// 1. capacity
         /// 2. fair
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// 资源池数据
         /// </summary>
-        [JsonProperty("ConfigModifyInfoList")]
+        [Newtonsoft.Json.JsonProperty("ConfigModifyInfoList")]
         public ConfigModifyInfoV2[] ConfigModifyInfoList{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterRelationMeta : AbstractModel
+    public class ClusterRelationMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群类型
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 集群id列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterIdList")]
+        [Newtonsoft.Json.JsonProperty("ClusterIdList")]
         public string[] ClusterIdList{ get; set; }
 
 

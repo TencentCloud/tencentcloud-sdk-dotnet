@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvalidSample : AbstractModel
+    public class InvalidSample : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关键词
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 无效代码:1-标签不存在;2-词过长;3-词类型不匹配;4-备注超长
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InvalidCode")]
+        [Newtonsoft.Json.JsonProperty("InvalidCode")]
         public long? InvalidCode{ get; set; }
 
         /// <summary>
         /// 无效描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InvalidMessage")]
+        [Newtonsoft.Json.JsonProperty("InvalidMessage")]
         public string InvalidMessage{ get; set; }
 
 

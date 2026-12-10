@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NoticeContentTmplBindPolicyCount : AbstractModel
+    public class NoticeContentTmplBindPolicyCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通知内容模板ID
         /// </summary>
-        [JsonProperty("NoticeContentTmplID")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentTmplID")]
         public string NoticeContentTmplID{ get; set; }
 
         /// <summary>
         /// 绑定告警策略数量
         /// </summary>
-        [JsonProperty("BindCount")]
+        [Newtonsoft.Json.JsonProperty("BindCount")]
         public ulong? BindCount{ get; set; }
 
 

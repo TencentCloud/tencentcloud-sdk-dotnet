@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PutConsumerRouteConfigsRequest : AbstractModel
+    public class PutConsumerRouteConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云 RocketMQ 实例 ID，从 [DescribeFusionInstanceList](https://cloud.tencent.com/document/api/1493/106745) 接口或控制台获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>批量写入的消费者路由配置列表</p><p>入参限制：批量上限为 32 条</p><p>覆盖式写入</p>
         /// </summary>
-        [JsonProperty("Configs")]
+        [Newtonsoft.Json.JsonProperty("Configs")]
         public PutConsumerRouteConfigItem[] Configs{ get; set; }
 
 

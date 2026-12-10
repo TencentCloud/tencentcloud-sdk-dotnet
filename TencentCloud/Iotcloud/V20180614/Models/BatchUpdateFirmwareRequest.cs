@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchUpdateFirmwareRequest : AbstractModel
+    public class BatchUpdateFirmwareRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductID")]
+        [Newtonsoft.Json.JsonProperty("ProductID")]
         public string ProductID{ get; set; }
 
         /// <summary>
         /// 固件新版本号
         /// </summary>
-        [JsonProperty("FirmwareVersion")]
+        [Newtonsoft.Json.JsonProperty("FirmwareVersion")]
         public string FirmwareVersion{ get; set; }
 
         /// <summary>
         /// 固件原版本号，根据文件列表升级固件不需要填写此参数
         /// </summary>
-        [JsonProperty("FirmwareOriVersion")]
+        [Newtonsoft.Json.JsonProperty("FirmwareOriVersion")]
         public string FirmwareOriVersion{ get; set; }
 
         /// <summary>
         /// 升级方式，0 静默升级  1 用户确认升级。 不填默认为静默升级方式
         /// </summary>
-        [JsonProperty("UpgradeMethod")]
+        [Newtonsoft.Json.JsonProperty("UpgradeMethod")]
         public ulong? UpgradeMethod{ get; set; }
 
         /// <summary>
         /// 设备列表文件名称，根据文件列表升级固件需要填写此参数
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 设备列表的文件md5值
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// 设备列表的文件大小值
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// 需要升级的设备名称列表
         /// </summary>
-        [JsonProperty("DeviceNames")]
+        [Newtonsoft.Json.JsonProperty("DeviceNames")]
         public string[] DeviceNames{ get; set; }
 
         /// <summary>
         /// 固件升级任务，默认超时时间。 最小取值60秒，最大为3600秒
         /// </summary>
-        [JsonProperty("TimeoutInterval")]
+        [Newtonsoft.Json.JsonProperty("TimeoutInterval")]
         public ulong? TimeoutInterval{ get; set; }
 
 

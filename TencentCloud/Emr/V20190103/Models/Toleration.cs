@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Toleration : AbstractModel
+    public class Toleration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 键
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 操作符
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 污点排斥效果
         /// </summary>
-        [JsonProperty("Effect")]
+        [Newtonsoft.Json.JsonProperty("Effect")]
         public string Effect{ get; set; }
 
         /// <summary>
         /// 驱逐等待时间
         /// </summary>
-        [JsonProperty("TolerationSeconds")]
+        [Newtonsoft.Json.JsonProperty("TolerationSeconds")]
         public long? TolerationSeconds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseOverview : AbstractModel
+    public class LicenseOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>激活码统计信息</p>
         /// </summary>
-        [JsonProperty("ActivationLicense")]
+        [Newtonsoft.Json.JsonProperty("ActivationLicense")]
         public ActivationLicense[] ActivationLicense{ get; set; }
 
         /// <summary>
         /// <p>激活码类型</p>
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OphthalmologyBaseItem : AbstractModel
+    public class OphthalmologyBaseItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 裸眼视力
         /// </summary>
-        [JsonProperty("BareEyeSight")]
+        [Newtonsoft.Json.JsonProperty("BareEyeSight")]
         public OphthalmologyBareEyeSight BareEyeSight{ get; set; }
 
         /// <summary>
         /// 矫正视力
         /// </summary>
-        [JsonProperty("CorrectedVisualAcuity")]
+        [Newtonsoft.Json.JsonProperty("CorrectedVisualAcuity")]
         public OphthalmologyCorrectedVisualAcuity CorrectedVisualAcuity{ get; set; }
 
         /// <summary>
         /// 色觉
         /// </summary>
-        [JsonProperty("ColourVision")]
+        [Newtonsoft.Json.JsonProperty("ColourVision")]
         public OphthalmologyColourVision ColourVision{ get; set; }
 
         /// <summary>
         /// 眼底
         /// </summary>
-        [JsonProperty("Fundoscopy")]
+        [Newtonsoft.Json.JsonProperty("Fundoscopy")]
         public OphthalmologyFundoscopy Fundoscopy{ get; set; }
 
         /// <summary>
         /// 眼科其他
         /// </summary>
-        [JsonProperty("Others")]
+        [Newtonsoft.Json.JsonProperty("Others")]
         public KeyValueItem[] Others{ get; set; }
 
         /// <summary>
         /// 眼科小结
         /// </summary>
-        [JsonProperty("BriefSummary")]
+        [Newtonsoft.Json.JsonProperty("BriefSummary")]
         public OphthalmologyBriefSummary BriefSummary{ get; set; }
 
 

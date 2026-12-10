@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackageInfo : AbstractModel
+    public class PackageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云存开启状态，0为未开启，2为正在生效，1为已过期
         /// 注：这里只返回状态为0的数据
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 云存类型，1为全时云存，2为事件云存
         /// </summary>
-        [JsonProperty("CSType")]
+        [Newtonsoft.Json.JsonProperty("CSType")]
         public ulong? CSType{ get; set; }
 
         /// <summary>
         /// 云存回看时长
         /// </summary>
-        [JsonProperty("CSShiftDuration")]
+        [Newtonsoft.Json.JsonProperty("CSShiftDuration")]
         public ulong? CSShiftDuration{ get; set; }
 
         /// <summary>
         /// 云存套餐过期时间
         /// </summary>
-        [JsonProperty("CSExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("CSExpiredTime")]
         public long? CSExpiredTime{ get; set; }
 
         /// <summary>
         /// 云存套餐创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public long? CreatedAt{ get; set; }
 
         /// <summary>
         /// 云存套餐更新时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public long? UpdatedAt{ get; set; }
 
         /// <summary>
         /// 套餐id
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// 订单id
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// 通道id
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
         /// <summary>
         /// 用户id
         /// </summary>
-        [JsonProperty("CSUserId")]
+        [Newtonsoft.Json.JsonProperty("CSUserId")]
         public string CSUserId{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRulesRequest : AbstractModel
+    public class DescribeRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动化规则ID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// 自动化规则ID
         /// </summary>
-        [JsonProperty("RuleIDs")]
+        [Newtonsoft.Json.JsonProperty("RuleIDs")]
         public long?[] RuleIDs{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 是否激活
         /// </summary>
-        [JsonProperty("IsActive")]
+        [Newtonsoft.Json.JsonProperty("IsActive")]
         public long? IsActive{ get; set; }
 
         /// <summary>
         /// 翻页大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 翻页偏移
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

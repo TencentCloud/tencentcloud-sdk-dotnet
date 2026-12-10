@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeZonesRequest : AbstractModel
+    public class DescribeZonesRequest : TencentCloud.Common.AbstractModel
     {
         
 

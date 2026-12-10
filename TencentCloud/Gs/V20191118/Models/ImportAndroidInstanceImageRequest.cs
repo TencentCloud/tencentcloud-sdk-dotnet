@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportAndroidInstanceImageRequest : AbstractModel
+    public class ImportAndroidInstanceImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 镜像文件下载地址，要求是 tgz 压缩文件
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// 镜像文件 MD5 值
         /// </summary>
-        [JsonProperty("MD5")]
+        [Newtonsoft.Json.JsonProperty("MD5")]
         public string MD5{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Gs.V20191118.Models
         /// ANDROID12：安卓12
         /// ANDROID14：安卓14
         /// </summary>
-        [JsonProperty("AndroidVersion")]
+        [Newtonsoft.Json.JsonProperty("AndroidVersion")]
         public string AndroidVersion{ get; set; }
 
         /// <summary>
         /// 镜像可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

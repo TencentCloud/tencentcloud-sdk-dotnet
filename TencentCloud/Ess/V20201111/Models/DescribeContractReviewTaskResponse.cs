@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeContractReviewTaskResponse : AbstractModel
+    public class DescribeContractReviewTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该字段已不再使用！
         /// 用于审查任务的审查清单ID。注意：如果用户没有配置清单时此值可能为空，需要等大模型根据合同内容推荐出可以使用的审查清单。
         /// </summary>
-        [JsonProperty("ChecklistId")]
+        [Newtonsoft.Json.JsonProperty("ChecklistId")]
         public string ChecklistId{ get; set; }
 
         /// <summary>
         /// 用于审查任务的审查清单ID。注意：如果用户没有配置清单时此值可能为空，需要等大模型根据合同内容推荐出可以使用的审查清单。
         /// </summary>
-        [JsonProperty("ChecklistIds")]
+        [Newtonsoft.Json.JsonProperty("ChecklistIds")]
         public string[] ChecklistIds{ get; set; }
 
         /// <summary>
         /// 合同审查任务创建时间。
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public long? CreatedOn{ get; set; }
 
         /// <summary>
         /// 合同审查任务完成时间。
         /// </summary>
-        [JsonProperty("FinishedOn")]
+        [Newtonsoft.Json.JsonProperty("FinishedOn")]
         public long? FinishedOn{ get; set; }
 
         /// <summary>
@@ -59,13 +57,13 @@ namespace TencentCloud.Ess.V20201111.Models
         ///     <li>**2** - 【宽松】以促成交易为核心，对合同条款的修改要求较为宽松，倾向于接受对方提出的条款，以尽快达成合作。</li>  
         /// </ul>
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public long? PolicyType{ get; set; }
 
         /// <summary>
         /// 合同审查的PDF、WORD文件资源ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 注意：`审查结果由AI生成，仅供参考。请结合相关法律法规和公司制度要求综合判断。`
         /// </summary>
-        [JsonProperty("Risks")]
+        [Newtonsoft.Json.JsonProperty("Risks")]
         public OutputRisk[] Risks{ get; set; }
 
         /// <summary>
@@ -81,13 +79,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 合同审查中的角色信息。注意： `如果用户没有配置审查角色时此值可能为null，需要等大模型根据合同内容推荐出审查角色信息。`
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public RiskIdentificationRoleInfo Role{ get; set; }
 
         /// <summary>
         /// 合同审查中的角色信息。注意： `如果用户没有配置审查角色时此值可能为null，需要等大模型根据合同内容推荐出审查角色信息。`
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public RiskIdentificationRoleInfo[] Roles{ get; set; }
 
         /// <summary>
@@ -101,19 +99,19 @@ namespace TencentCloud.Ess.V20201111.Models
         ///     <li>**5** - 合同审查任务执行失败</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 合同审查任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 审查任务备注信息，长度不能超过100个字符
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -121,38 +119,38 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 在合同状态变更的回调信息等场景中，该字段的信息将原封不动地透传给贵方。回调的相关说明可参考开发者中心的[回调通知](https://qian.tencent.com/developers/company/callback_types_v2)模块。
         /// </summary>
-        [JsonProperty("UserData")]
+        [Newtonsoft.Json.JsonProperty("UserData")]
         public string UserData{ get; set; }
 
         /// <summary>
         /// 合同审查出的高风险项数量
         /// </summary>
-        [JsonProperty("HighRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HighRiskCount")]
         public long? HighRiskCount{ get; set; }
 
         /// <summary>
         /// 合同审查出的风险总数
         /// </summary>
-        [JsonProperty("TotalRiskCount")]
+        [Newtonsoft.Json.JsonProperty("TotalRiskCount")]
         public long? TotalRiskCount{ get; set; }
 
         /// <summary>
         /// 通过项信息(详细引文信息)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApprovedLists")]
+        [Newtonsoft.Json.JsonProperty("ApprovedLists")]
         public OutputReference[] ApprovedLists{ get; set; }
 
         /// <summary>
         /// 摘要信息
         /// </summary>
-        [JsonProperty("Summaries")]
+        [Newtonsoft.Json.JsonProperty("Summaries")]
         public ContractSummary[] Summaries{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

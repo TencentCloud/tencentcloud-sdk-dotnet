@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBaselinePolicyEnableRequest : AbstractModel
+    public class ModifyBaselinePolicyEnableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待修改的基线策略 ID 列表，不可为空且元素不可为 0。</p>
         /// </summary>
-        [JsonProperty("PolicyIDList")]
+        [Newtonsoft.Json.JsonProperty("PolicyIDList")]
         public ulong?[] PolicyIDList{ get; set; }
 
         /// <summary>
         /// <p>基线策略类型。取值：</p><ul><li>SYSTEM：系统策略（CSIP 内置）</li><li>SELF：用户自定义策略</li></ul>
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// <p>目标启用状态。0 停用，1 启用。</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

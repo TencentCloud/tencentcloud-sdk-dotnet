@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentClientGradeRequest : AbstractModel
+    public class DescribeAgentClientGradeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代客uin
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public string ClientUin{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BudgetRemindRecords : AbstractModel
+    public class BudgetRemindRecords : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预算周期
         /// </summary>
-        [JsonProperty("DateDesc")]
+        [Newtonsoft.Json.JsonProperty("DateDesc")]
         public string DateDesc{ get; set; }
 
         /// <summary>
         /// 实际费用
         /// </summary>
-        [JsonProperty("RealCost")]
+        [Newtonsoft.Json.JsonProperty("RealCost")]
         public string RealCost{ get; set; }
 
         /// <summary>
         /// 预算值额度
         /// </summary>
-        [JsonProperty("BudgetQuota")]
+        [Newtonsoft.Json.JsonProperty("BudgetQuota")]
         public string BudgetQuota{ get; set; }
 
         /// <summary>
@@ -49,28 +47,28 @@ namespace TencentCloud.Billing.V20180709.Models
         /// WAVE 波动提醒.
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public string AlarmType{ get; set; }
 
         /// <summary>
         /// 消息内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MessageContent")]
+        [Newtonsoft.Json.JsonProperty("MessageContent")]
         public string MessageContent{ get; set; }
 
         /// <summary>
         /// 发送时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SendTime")]
+        [Newtonsoft.Json.JsonProperty("SendTime")]
         public long? SendTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAuthorizedApplicationsToUserRequest : AbstractModel
+    public class ListAuthorizedApplicationsToUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户 ID。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 查询范围是否包括用户关联的用户组、组织机构的应用访问权限。默认为不查询 。传false表示不查询该范围，传true表示应用查询该范围。
         /// </summary>
-        [JsonProperty("IncludeInheritedAuthorizations")]
+        [Newtonsoft.Json.JsonProperty("IncludeInheritedAuthorizations")]
         public bool? IncludeInheritedAuthorizations{ get; set; }
 
 

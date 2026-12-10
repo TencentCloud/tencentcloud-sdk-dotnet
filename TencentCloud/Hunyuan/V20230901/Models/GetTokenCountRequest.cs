@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTokenCountRequest : AbstractModel
+    public class GetTokenCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入文本
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
 

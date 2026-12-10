@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrafficQosPolicyRequest : AbstractModel
+    public class DescribeTrafficQosPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CCN实例ID。形如：ccn-f49l6u0z。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 本端地域。
         /// </summary>
-        [JsonProperty("LocalRegion")]
+        [Newtonsoft.Json.JsonProperty("LocalRegion")]
         public string LocalRegion{ get; set; }
 
         /// <summary>
         /// 远端地域。
         /// </summary>
-        [JsonProperty("RemoteRegion")]
+        [Newtonsoft.Json.JsonProperty("RemoteRegion")]
         public string RemoteRegion{ get; set; }
 
 

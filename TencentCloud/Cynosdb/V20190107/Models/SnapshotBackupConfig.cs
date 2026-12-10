@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotBackupConfig : AbstractModel
+    public class SnapshotBackupConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 系统自动时间
         /// </summary>
-        [JsonProperty("BackupCustomAutoTime")]
+        [Newtonsoft.Json.JsonProperty("BackupCustomAutoTime")]
         public bool? BackupCustomAutoTime{ get; set; }
 
         /// <summary>
         /// 表示全备开始时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200
         /// </summary>
-        [JsonProperty("BackupTimeBeg")]
+        [Newtonsoft.Json.JsonProperty("BackupTimeBeg")]
         public ulong? BackupTimeBeg{ get; set; }
 
         /// <summary>
         /// 表示全备结束时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200
         /// </summary>
-        [JsonProperty("BackupTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("BackupTimeEnd")]
         public ulong? BackupTimeEnd{ get; set; }
 
         /// <summary>
         /// 该参数目前不支持修改，无需填写。备份频率，长度为7的数组，分别对应周日到周六的备份方式，full-全量备份，increment-增量备份
         /// </summary>
-        [JsonProperty("BackupWeekDays")]
+        [Newtonsoft.Json.JsonProperty("BackupWeekDays")]
         public string[] BackupWeekDays{ get; set; }
 
         /// <summary>
         /// 间隔时间
         /// </summary>
-        [JsonProperty("BackupIntervalTime")]
+        [Newtonsoft.Json.JsonProperty("BackupIntervalTime")]
         public long? BackupIntervalTime{ get; set; }
 
         /// <summary>
         /// 表示保留备份时长, 单位秒，超过该时间将被清理, 七天表示为3600247=604800，最大为158112000
         /// </summary>
-        [JsonProperty("ReserveDuration")]
+        [Newtonsoft.Json.JsonProperty("ReserveDuration")]
         public ulong? ReserveDuration{ get; set; }
 
         /// <summary>
         /// 自动数据备份触发策略，periodically:自动周期备份,frequent:高频备份
         /// </summary>
-        [JsonProperty("BackupTriggerStrategy")]
+        [Newtonsoft.Json.JsonProperty("BackupTriggerStrategy")]
         public string BackupTriggerStrategy{ get; set; }
 
         /// <summary>
         /// 保险箱信息
         /// </summary>
-        [JsonProperty("AutoCopyVaults")]
+        [Newtonsoft.Json.JsonProperty("AutoCopyVaults")]
         public CreateBackupVaultItem[] AutoCopyVaults{ get; set; }
 
 

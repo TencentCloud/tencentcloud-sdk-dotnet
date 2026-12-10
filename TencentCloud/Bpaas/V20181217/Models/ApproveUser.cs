@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Bpaas.V20181217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApproveUser : AbstractModel
+    public class ApproveUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// 用户类型 (1:用户  2:用户组)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 用户描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 用户昵称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// 动态获取Scf
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Scf")]
+        [Newtonsoft.Json.JsonProperty("Scf")]
         public Scf Scf{ get; set; }
 
         /// <summary>
         /// 审批状态 （取值范围 0:待审批  1:审批通过  2:拒绝  6:其他人已审批）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveStatus")]
+        [Newtonsoft.Json.JsonProperty("ApproveStatus")]
         public ulong? ApproveStatus{ get; set; }
 
         /// <summary>
         /// 审批意见
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveMsg")]
+        [Newtonsoft.Json.JsonProperty("ApproveMsg")]
         public string ApproveMsg{ get; set; }
 
         /// <summary>
         /// 审批时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveTime")]
+        [Newtonsoft.Json.JsonProperty("ApproveTime")]
         public string ApproveTime{ get; set; }
 
         /// <summary>
         /// 审批组名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveGroup")]
+        [Newtonsoft.Json.JsonProperty("ApproveGroup")]
         public string ApproveGroup{ get; set; }
 
 

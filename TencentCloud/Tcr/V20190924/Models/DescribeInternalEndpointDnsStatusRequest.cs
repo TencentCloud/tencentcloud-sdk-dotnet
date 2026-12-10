@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInternalEndpointDnsStatusRequest : AbstractModel
+    public class DescribeInternalEndpointDnsStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc列表
         /// </summary>
-        [JsonProperty("VpcSet")]
+        [Newtonsoft.Json.JsonProperty("VpcSet")]
         public VpcAndDomainInfo[] VpcSet{ get; set; }
 
 

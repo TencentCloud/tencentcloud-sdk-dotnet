@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataTransformSqlDataSource : AbstractModel
+    public class DataTransformSqlDataSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源类型 1:MySql;2:自建mysql;3:pgsql
         /// </summary>
-        [JsonProperty("DataSource")]
+        [Newtonsoft.Json.JsonProperty("DataSource")]
         public ulong? DataSource{ get; set; }
 
         /// <summary>
         /// InstanceId所属地域。例如：ap-guangzhou
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 实例Id。
         /// - 当DataSource为1时，表示云数据库Mysql 实例id，如：cdb-zxcvbnm
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// mysql访问用户名
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 别名。数据加工语句中使用
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// mysql访问密码。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareTableItem : AbstractModel
+    public class CompareTableItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表名称
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// column 模式，all 为全部，partial 表示部分(该参数仅对数据同步任务有效)
         /// </summary>
-        [JsonProperty("ColumnMode")]
+        [Newtonsoft.Json.JsonProperty("ColumnMode")]
         public string ColumnMode{ get; set; }
 
         /// <summary>
         /// 当 ColumnMode 为 partial 时必填(该参数仅对数据同步任务有效)
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public CompareColumnItem[] Columns{ get; set; }
 
         /// <summary>
         /// 过滤条件
         /// </summary>
-        [JsonProperty("FilterCondition")]
+        [Newtonsoft.Json.JsonProperty("FilterCondition")]
         public string FilterCondition{ get; set; }
 
         /// <summary>
         /// 时区选择。如 "+08:00", "-08:00", "+00:00"（空值等价于"+00:00"）	
         /// </summary>
-        [JsonProperty("FilterTimeZone")]
+        [Newtonsoft.Json.JsonProperty("FilterTimeZone")]
         public string FilterTimeZone{ get; set; }
 
 

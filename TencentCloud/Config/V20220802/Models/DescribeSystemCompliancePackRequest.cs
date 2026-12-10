@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSystemCompliancePackRequest : AbstractModel
+    public class DescribeSystemCompliancePackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>合规包ID</p>
         /// </summary>
-        [JsonProperty("CompliancePackId")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackId")]
         public string CompliancePackId{ get; set; }
 
 

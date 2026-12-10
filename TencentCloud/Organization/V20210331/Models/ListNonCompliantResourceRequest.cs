@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListNonCompliantResourceRequest : AbstractModel
+    public class ListNonCompliantResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 限制数目。取值范围：1~50。
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
         /// <summary>
         /// 成员Uin。
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public ulong? MemberUin{ get; set; }
 
         /// <summary>
         /// 从上一页的响应中获取的下一页的Token值。
         /// 如果是第一次请求，设置为空。
         /// </summary>
-        [JsonProperty("PaginationToken")]
+        [Newtonsoft.Json.JsonProperty("PaginationToken")]
         public string PaginationToken{ get; set; }
 
         /// <summary>
         /// 标签键。
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
 

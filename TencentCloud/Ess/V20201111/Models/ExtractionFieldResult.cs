@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractionFieldResult : AbstractModel
+    public class ExtractionFieldResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 用于合同智能提取的字段名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -41,25 +39,25 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 类型支持如下： 1、TEXT（文本） 2、DATE（日期） 3、NUMBER（数字） 4、OPTION（选项值）
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 提取出合同中的字段信息。
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
         /// 是否需要语义提取，默认为false
         /// </summary>
-        [JsonProperty("RequiresSemanticExtraction")]
+        [Newtonsoft.Json.JsonProperty("RequiresSemanticExtraction")]
         public bool? RequiresSemanticExtraction{ get; set; }
 
         /// <summary>
         /// 提取出值在合同中的坐标位置信息
         /// </summary>
-        [JsonProperty("Positions")]
+        [Newtonsoft.Json.JsonProperty("Positions")]
         public PositionInfo[] Positions{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBinlogBackupOverviewResponse : AbstractModel
+    public class DescribeBinlogBackupOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总的日志备份容量，包含异地日志备份（单位为字节）。
         /// </summary>
-        [JsonProperty("BinlogBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("BinlogBackupVolume")]
         public long? BinlogBackupVolume{ get; set; }
 
         /// <summary>
         /// 总的日志备份个数，包含异地日志备份。
         /// </summary>
-        [JsonProperty("BinlogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("BinlogBackupCount")]
         public long? BinlogBackupCount{ get; set; }
 
         /// <summary>
         /// 异地日志备份容量（单位为字节）。
         /// </summary>
-        [JsonProperty("RemoteBinlogVolume")]
+        [Newtonsoft.Json.JsonProperty("RemoteBinlogVolume")]
         public long? RemoteBinlogVolume{ get; set; }
 
         /// <summary>
         /// 异地日志备份个数。
         /// </summary>
-        [JsonProperty("RemoteBinlogCount")]
+        [Newtonsoft.Json.JsonProperty("RemoteBinlogCount")]
         public long? RemoteBinlogCount{ get; set; }
 
         /// <summary>
         /// 归档日志备份容量（单位为字节）。
         /// </summary>
-        [JsonProperty("BinlogArchiveVolume")]
+        [Newtonsoft.Json.JsonProperty("BinlogArchiveVolume")]
         public long? BinlogArchiveVolume{ get; set; }
 
         /// <summary>
         /// 归档日志备份个数。
         /// </summary>
-        [JsonProperty("BinlogArchiveCount")]
+        [Newtonsoft.Json.JsonProperty("BinlogArchiveCount")]
         public long? BinlogArchiveCount{ get; set; }
 
         /// <summary>
         /// 标准存储日志备份容量（单位为字节）。
         /// </summary>
-        [JsonProperty("BinlogStandbyVolume")]
+        [Newtonsoft.Json.JsonProperty("BinlogStandbyVolume")]
         public long? BinlogStandbyVolume{ get; set; }
 
         /// <summary>
         /// 标准存储日志备份个数。
         /// </summary>
-        [JsonProperty("BinlogStandbyCount")]
+        [Newtonsoft.Json.JsonProperty("BinlogStandbyCount")]
         public long? BinlogStandbyCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

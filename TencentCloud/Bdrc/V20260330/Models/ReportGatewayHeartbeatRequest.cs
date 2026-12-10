@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportGatewayHeartbeatRequest : AbstractModel
+    public class ReportGatewayHeartbeatRequest : TencentCloud.Common.AbstractModel
     {
         
 

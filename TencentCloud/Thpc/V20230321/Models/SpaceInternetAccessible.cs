@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpaceInternetAccessible : AbstractModel
+    public class SpaceInternetAccessible : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络计费类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InternetChargeType")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeType")]
         public string InternetChargeType{ get; set; }
 
         /// <summary>
         /// 公网出带宽上限，默认为0
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 是否分配公网IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicIpAssigned")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAssigned")]
         public bool? PublicIpAssigned{ get; set; }
 
         /// <summary>
         /// 带宽包ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceConfig : AbstractModel
+    public class VoiceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公有云音色id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VoiceType")]
+        [Newtonsoft.Json.JsonProperty("VoiceType")]
         public ulong? VoiceType{ get; set; }
 
         /// <summary>
         /// 音色key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimbreKey")]
+        [Newtonsoft.Json.JsonProperty("TimbreKey")]
         public string TimbreKey{ get; set; }
 
         /// <summary>
         /// 音色名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VoiceName")]
+        [Newtonsoft.Json.JsonProperty("VoiceName")]
         public string VoiceName{ get; set; }
 
 

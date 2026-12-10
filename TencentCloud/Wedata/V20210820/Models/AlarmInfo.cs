@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmInfo : AbstractModel
+    public class AlarmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关联任务id
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string TaskIds{ get; set; }
 
         /// <summary>
         /// 告警类别；failure表示失败告警；overtime表示超时告警
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public string AlarmType{ get; set; }
 
         /// <summary>
         /// 告警方式；SMS表示短信；Email表示邮件；HTTP 表示接口方式；Wechat表示微信方式
         /// </summary>
-        [JsonProperty("AlarmWay")]
+        [Newtonsoft.Json.JsonProperty("AlarmWay")]
         public string AlarmWay{ get; set; }
 
         /// <summary>
         /// 告警接收人，多个告警接收人以;分割
         /// </summary>
-        [JsonProperty("AlarmRecipient")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipient")]
         public string AlarmRecipient{ get; set; }
 
         /// <summary>
         /// 告警接收人id，多个告警接收人id以;分割
         /// </summary>
-        [JsonProperty("AlarmRecipientId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientId")]
         public string AlarmRecipientId{ get; set; }
 
         /// <summary>
         /// 预计运行的小时，取值范围0-23
         /// </summary>
-        [JsonProperty("Hours")]
+        [Newtonsoft.Json.JsonProperty("Hours")]
         public ulong? Hours{ get; set; }
 
         /// <summary>
         /// 预计运行分钟，取值范围0-59
         /// </summary>
-        [JsonProperty("Minutes")]
+        [Newtonsoft.Json.JsonProperty("Minutes")]
         public ulong? Minutes{ get; set; }
 
         /// <summary>
         /// 告警出发时机；1表示第一次运行失败；2表示所有重试完成后失败；
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public ulong? TriggerType{ get; set; }
 
         /// <summary>
         /// 告警信息id
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public string AlarmId{ get; set; }
 
         /// <summary>
         /// 告警状态设置；1表示可用；0表示不可用，默认可用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

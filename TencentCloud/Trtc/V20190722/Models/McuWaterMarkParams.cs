@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuWaterMarkParams : AbstractModel
+    public class McuWaterMarkParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印类型，0为图片（默认），1为文字。
         /// </summary>
-        [JsonProperty("WaterMarkType")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkType")]
         public ulong? WaterMarkType{ get; set; }
 
         /// <summary>
         /// 图片水印参数。WaterMarkType为0指定。图片分辨率限制不超过2K，图片大小限制不超过5MB。
         /// </summary>
-        [JsonProperty("WaterMarkImage")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkImage")]
         public McuWaterMarkImage WaterMarkImage{ get; set; }
 
         /// <summary>
         /// 文字水印参数。WaterMarkType为1指定。
         /// </summary>
-        [JsonProperty("WaterMarkText")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkText")]
         public McuWaterMarkText WaterMarkText{ get; set; }
 
 

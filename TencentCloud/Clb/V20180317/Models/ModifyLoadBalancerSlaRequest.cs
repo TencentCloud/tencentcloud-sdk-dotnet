@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoadBalancerSlaRequest : AbstractModel
+    public class ModifyLoadBalancerSlaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例信息。
         /// </summary>
-        [JsonProperty("LoadBalancerSla")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerSla")]
         public SlaUpdateParam[] LoadBalancerSla{ get; set; }
 
         /// <summary>
         /// 是否强制升级，默认否。
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
 

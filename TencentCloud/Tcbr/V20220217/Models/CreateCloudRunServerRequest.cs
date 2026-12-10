@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudRunServerRequest : AbstractModel
+    public class CreateCloudRunServerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>环境Id</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>服务名</p>
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
         /// <p>部署信息</p>
         /// </summary>
-        [JsonProperty("DeployInfo")]
+        [Newtonsoft.Json.JsonProperty("DeployInfo")]
         public DeployParam DeployInfo{ get; set; }
 
         /// <summary>
         /// <p>服务配置信息(已废弃)</p>
         /// </summary>
-        [JsonProperty("ServerConfig")]
+        [Newtonsoft.Json.JsonProperty("ServerConfig")]
         public ServerBaseConfig ServerConfig{ get; set; }
 
         /// <summary>
         /// <p>服务配置信息</p>
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public DiffConfigItem[] Items{ get; set; }
 
         /// <summary>
         /// <p>vpc 信息</p>
         /// </summary>
-        [JsonProperty("VpcInfo")]
+        [Newtonsoft.Json.JsonProperty("VpcInfo")]
         public CreateVpcInfo VpcInfo{ get; set; }
 
 

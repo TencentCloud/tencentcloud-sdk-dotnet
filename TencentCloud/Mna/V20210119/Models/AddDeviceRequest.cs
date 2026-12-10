@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddDeviceRequest : AbstractModel
+    public class AddDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>新建设备的名称</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>新建设备的备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成</p>
         /// </summary>
-        [JsonProperty("DataKey")]
+        [Newtonsoft.Json.JsonProperty("DataKey")]
         public string DataKey{ get; set; }
 
         /// <summary>
         /// <p>是否设置预置密钥。<br>true：设置预置密钥；<br>false：不设置预置密钥。</p>
         /// </summary>
-        [JsonProperty("Encrypted")]
+        [Newtonsoft.Json.JsonProperty("Encrypted")]
         public bool? Encrypted{ get; set; }
 
         /// <summary>
         /// <p>接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。<br>具体含义：<br>公有云网关：即该设备只能接入公有云网关（就近接入）<br>自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）<br>公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）</p>
         /// </summary>
-        [JsonProperty("AccessScope")]
+        [Newtonsoft.Json.JsonProperty("AccessScope")]
         public long? AccessScope{ get; set; }
 
         /// <summary>
         /// <p>license付费方式：<br>0，月度授权<br>1，永久授权<br>若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用</p>
         /// </summary>
-        [JsonProperty("LicensePayMode")]
+        [Newtonsoft.Json.JsonProperty("LicensePayMode")]
         public long? LicensePayMode{ get; set; }
 
         /// <summary>
         /// <p>设备分组名称，非必选，预留参数，需要分组时传入GroupId</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>设备分组ID，非必选，如果不填写则默认设备无分组</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>设备无流量包处理方式，0: 按量付费，1: 截断加速</p>
         /// </summary>
-        [JsonProperty("FlowTrunc")]
+        [Newtonsoft.Json.JsonProperty("FlowTrunc")]
         public long? FlowTrunc{ get; set; }
 
 

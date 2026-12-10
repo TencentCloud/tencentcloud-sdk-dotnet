@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateBandwidthPackageResourcesRequest : AbstractModel
+    public class MigrateBandwidthPackageResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前资源所在的共享带宽包ID
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
         /// <summary>
         /// 要迁移的目标共享带宽包的ID
         /// </summary>
-        [JsonProperty("TargetBandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("TargetBandwidthPackageId")]
         public string TargetBandwidthPackageId{ get; set; }
 
         /// <summary>
         /// 要迁移的资源的ID列表
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
 

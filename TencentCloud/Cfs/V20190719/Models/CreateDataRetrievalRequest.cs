@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDataRetrievalRequest : AbstractModel
+    public class CreateDataRetrievalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件系统实例 ID，通过查询文件系统 DescribeCfsFileSystems 获取 示例值：cfs-xxxxxx</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>数据检索名称 示例值：DataDive</p>
         /// </summary>
-        [JsonProperty("DataRetrievalName")]
+        [Newtonsoft.Json.JsonProperty("DataRetrievalName")]
         public string DataRetrievalName{ get; set; }
 
         /// <summary>
         /// <p>聚合检索条件 示例值：from entries|where size &gt;4096</p>
         /// </summary>
-        [JsonProperty("CompoundCondition")]
+        [Newtonsoft.Json.JsonProperty("CompoundCondition")]
         public string CompoundCondition{ get; set; }
 
         /// <summary>
         /// <p>列表检索条件</p>
         /// </summary>
-        [JsonProperty("QueryCondition")]
+        [Newtonsoft.Json.JsonProperty("QueryCondition")]
         public string QueryCondition{ get; set; }
 
         /// <summary>
         /// <p>数据检索按月重复，每月1-31号，选择一天，每月将在这一天自动创建快照；例如1 代表1号；与DayOfWeek二选一 示例值：1</p>
         /// </summary>
-        [JsonProperty("DayOfMonth")]
+        [Newtonsoft.Json.JsonProperty("DayOfMonth")]
         public string DayOfMonth{ get; set; }
 
         /// <summary>
         /// <p>数据检索重复日期，星期一到星期日。 1代表星期一、7代表星期天，与DayOfMonth，二选一 示例值：2,3</p>
         /// </summary>
-        [JsonProperty("DayOfWeek")]
+        [Newtonsoft.Json.JsonProperty("DayOfWeek")]
         public string DayOfWeek{ get; set; }
 
         /// <summary>
         /// <p>重复时间点,0-23，小时 示例值：1,3,5</p>
         /// </summary>
-        [JsonProperty("Hour")]
+        [Newtonsoft.Json.JsonProperty("Hour")]
         public string Hour{ get; set; }
 
 

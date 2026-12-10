@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HistorySummary : AbstractModel
+    public class HistorySummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 助手
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Assistant")]
+        [Newtonsoft.Json.JsonProperty("Assistant")]
         public string Assistant{ get; set; }
 
         /// <summary>
         /// 用户
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
 

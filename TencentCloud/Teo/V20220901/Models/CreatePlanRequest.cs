@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePlanRequest : AbstractModel
+    public class CreatePlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,21 +27,21 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 计费概述参考 [Edgeone计费概述](https://cloud.tencent.com/document/product/1552/94156)
         /// 不同套餐区别参考 [Edgeone计费套餐选型对比](https://cloud.tencent.com/document/product/1552/94165)
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
         /// <summary>
         /// 是否自动使用代金券，取值有：<li> true：是；</li><li> false：否。</li>该参数仅在 PlanType 为 personal, basic, standard 时有效。
         /// 不填写使用默认值 false。
         /// </summary>
-        [JsonProperty("AutoUseVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoUseVoucher")]
         public string AutoUseVoucher{ get; set; }
 
         /// <summary>
         /// 订阅预付费套餐参数，PlanType 为 personal, basic, standard 时，可以选填该参数，用于传入套餐的订阅时长和是否开启自动续费。
         /// 不填该参数时，默认开通套餐时长为 1 个月，不开启自动续费。
         /// </summary>
-        [JsonProperty("PrepaidPlanParam")]
+        [Newtonsoft.Json.JsonProperty("PrepaidPlanParam")]
         public PrepaidPlanParam PrepaidPlanParam{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthorizationInfo : AbstractModel
+    public class AuthorizationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用唯一ID。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 应用名称。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 类型名称。
         /// </summary>
-        [JsonProperty("EntityName")]
+        [Newtonsoft.Json.JsonProperty("EntityName")]
         public string EntityName{ get; set; }
 
         /// <summary>
         /// 类型唯一ID。
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// 上次更新时间，符合 ISO8601 标准。
         /// </summary>
-        [JsonProperty("LastModifiedDate")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedDate")]
         public string LastModifiedDate{ get; set; }
 
         /// <summary>
         /// 授权类型唯一ID。
         /// </summary>
-        [JsonProperty("AuthorizationId")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationId")]
         public string AuthorizationId{ get; set; }
 
 

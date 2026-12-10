@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTKEEdgeClusterRequest : AbstractModel
+    public class CreateTKEEdgeClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// k8s版本号
         /// </summary>
-        [JsonProperty("K8SVersion")]
+        [Newtonsoft.Json.JsonProperty("K8SVersion")]
         public string K8SVersion{ get; set; }
 
         /// <summary>
         /// vpc 的Id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群pod cidr
         /// </summary>
-        [JsonProperty("PodCIDR")]
+        [Newtonsoft.Json.JsonProperty("PodCIDR")]
         public string PodCIDR{ get; set; }
 
         /// <summary>
         /// 集群service cidr
         /// </summary>
-        [JsonProperty("ServiceCIDR")]
+        [Newtonsoft.Json.JsonProperty("ServiceCIDR")]
         public string ServiceCIDR{ get; set; }
 
         /// <summary>
         /// 集群描述信息
         /// </summary>
-        [JsonProperty("ClusterDesc")]
+        [Newtonsoft.Json.JsonProperty("ClusterDesc")]
         public string ClusterDesc{ get; set; }
 
         /// <summary>
         /// 集群高级设置
         /// </summary>
-        [JsonProperty("ClusterAdvancedSettings")]
+        [Newtonsoft.Json.JsonProperty("ClusterAdvancedSettings")]
         public EdgeClusterAdvancedSettings ClusterAdvancedSettings{ get; set; }
 
         /// <summary>
         /// 节点上最大Pod数量
         /// </summary>
-        [JsonProperty("MaxNodePodNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodePodNum")]
         public long? MaxNodePodNum{ get; set; }
 
         /// <summary>
         /// 边缘计算集群公网访问LB信息
         /// </summary>
-        [JsonProperty("PublicLB")]
+        [Newtonsoft.Json.JsonProperty("PublicLB")]
         public EdgeClusterPublicLB PublicLB{ get; set; }
 
         /// <summary>
         /// 集群的级别
         /// </summary>
-        [JsonProperty("ClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("ClusterLevel")]
         public string ClusterLevel{ get; set; }
 
         /// <summary>
         /// 集群是否支持自动升配
         /// </summary>
-        [JsonProperty("AutoUpgradeClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("AutoUpgradeClusterLevel")]
         public bool? AutoUpgradeClusterLevel{ get; set; }
 
         /// <summary>
         /// 集群计费方式
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 边缘集群版本，此版本区别于k8s版本，是整个集群各组件版本集合
         /// </summary>
-        [JsonProperty("EdgeVersion")]
+        [Newtonsoft.Json.JsonProperty("EdgeVersion")]
         public string EdgeVersion{ get; set; }
 
         /// <summary>
         /// 边缘组件镜像仓库前缀
         /// </summary>
-        [JsonProperty("RegistryPrefix")]
+        [Newtonsoft.Json.JsonProperty("RegistryPrefix")]
         public string RegistryPrefix{ get; set; }
 
         /// <summary>
         /// 集群绑定的云标签
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification TagSpecification{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetProviderDistributeInfo : AbstractModel
+    public class AssetProviderDistributeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>腾讯云资产总数</p>
         /// </summary>
-        [JsonProperty("TencentAssetCount")]
+        [Newtonsoft.Json.JsonProperty("TencentAssetCount")]
         public ulong? TencentAssetCount{ get; set; }
 
         /// <summary>
         /// <p>阿里云资产总数</p>
         /// </summary>
-        [JsonProperty("AliAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AliAssetCount")]
         public ulong? AliAssetCount{ get; set; }
 
         /// <summary>
         /// <p>亚马逊云资产总数</p>
         /// </summary>
-        [JsonProperty("AwsAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AwsAssetCount")]
         public ulong? AwsAssetCount{ get; set; }
 
         /// <summary>
         /// <p>其他云环境资产总数</p>
         /// </summary>
-        [JsonProperty("OtherAssetCount")]
+        [Newtonsoft.Json.JsonProperty("OtherAssetCount")]
         public ulong? OtherAssetCount{ get; set; }
 
         /// <summary>
         /// <p>微软云资产数量</p>
         /// </summary>
-        [JsonProperty("AzureAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AzureAssetCount")]
         public ulong? AzureAssetCount{ get; set; }
 
         /// <summary>
         /// <p>腾讯TCE专有云资产数量</p>
         /// </summary>
-        [JsonProperty("TceAssetCount")]
+        [Newtonsoft.Json.JsonProperty("TceAssetCount")]
         public ulong? TceAssetCount{ get; set; }
 
 

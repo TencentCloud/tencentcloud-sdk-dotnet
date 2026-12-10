@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tsw.V20200924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentShellRequest : AbstractModel
+    public class DescribeAgentShellRequest : TencentCloud.Common.AbstractModel
     {
         
 

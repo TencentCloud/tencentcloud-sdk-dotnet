@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateLimit : AbstractModel
+    public class TemplateLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数模板IP地址成员配额。
         /// </summary>
-        [JsonProperty("AddressTemplateMemberLimit")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateMemberLimit")]
         public ulong? AddressTemplateMemberLimit{ get; set; }
 
         /// <summary>
         /// 参数模板IP地址组成员配额。
         /// </summary>
-        [JsonProperty("AddressTemplateGroupMemberLimit")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateGroupMemberLimit")]
         public ulong? AddressTemplateGroupMemberLimit{ get; set; }
 
         /// <summary>
         /// 参数模板I协议端口成员配额。
         /// </summary>
-        [JsonProperty("ServiceTemplateMemberLimit")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateMemberLimit")]
         public ulong? ServiceTemplateMemberLimit{ get; set; }
 
         /// <summary>
         /// 参数模板协议端口组成员配额。
         /// </summary>
-        [JsonProperty("ServiceTemplateGroupMemberLimit")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateGroupMemberLimit")]
         public ulong? ServiceTemplateGroupMemberLimit{ get; set; }
 
 

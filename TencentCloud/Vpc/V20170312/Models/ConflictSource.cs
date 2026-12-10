@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConflictSource : AbstractModel
+    public class ConflictSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 冲突资源ID
         /// </summary>
-        [JsonProperty("ConflictSourceId")]
+        [Newtonsoft.Json.JsonProperty("ConflictSourceId")]
         public string ConflictSourceId{ get; set; }
 
         /// <summary>
         /// 冲突资源
         /// </summary>
-        [JsonProperty("SourceItem")]
+        [Newtonsoft.Json.JsonProperty("SourceItem")]
         public string SourceItem{ get; set; }
 
         /// <summary>
         /// 冲突资源条目信息
         /// </summary>
-        [JsonProperty("ConflictItemSet")]
+        [Newtonsoft.Json.JsonProperty("ConflictItemSet")]
         public ConflictItem[] ConflictItemSet{ get; set; }
 
 

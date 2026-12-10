@@ -17,235 +17,233 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlertType : AbstractModel
+    public class AlertType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标准时间格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlertTime")]
+        [Newtonsoft.Json.JsonProperty("AlertTime")]
         public string AlertTime{ get; set; }
 
         /// <summary>
         /// 唯一id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlertId")]
+        [Newtonsoft.Json.JsonProperty("AlertId")]
         public string AlertId{ get; set; }
 
         /// <summary>
         /// 资产id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 内网ip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetPrivateIp")]
+        [Newtonsoft.Json.JsonProperty("AssetPrivateIp")]
         public string[] AssetPrivateIp{ get; set; }
 
         /// <summary>
         /// 名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlertName")]
+        [Newtonsoft.Json.JsonProperty("AlertName")]
         public string AlertName{ get; set; }
 
         /// <summary>
         /// 告警级别  0:未知 1:低危 2:中危 3:高危 4:严重
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 来源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 攻击字段1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttackChain")]
+        [Newtonsoft.Json.JsonProperty("AttackChain")]
         public string AttackChain{ get; set; }
 
         /// <summary>
         /// 攻击字段2
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttackId")]
+        [Newtonsoft.Json.JsonProperty("AttackId")]
         public string AttackId{ get; set; }
 
         /// <summary>
         /// 关注点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Concerns")]
+        [Newtonsoft.Json.JsonProperty("Concerns")]
         public ConcernInfo[] Concerns{ get; set; }
 
         /// <summary>
         /// 1：已防御，0,2：仅检测(0:告警类 1:拦截类 2:放行类 )
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public long? Action{ get; set; }
 
         /// <summary>
         /// 0/空：未知，1：未成功，2：成功
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttackResult")]
+        [Newtonsoft.Json.JsonProperty("AttackResult")]
         public long? AttackResult{ get; set; }
 
         /// <summary>
         /// //调查状态  0/空：未启用，1：调查中，2：完成调查
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventStatus")]
+        [Newtonsoft.Json.JsonProperty("EventStatus")]
         public long? EventStatus{ get; set; }
 
         /// <summary>
         /// //关联事件ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// //处置状态  0：未关闭，1：已关闭
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 资产名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// 恶意实体
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConcernMaliciousCount")]
+        [Newtonsoft.Json.JsonProperty("ConcernMaliciousCount")]
         public long? ConcernMaliciousCount{ get; set; }
 
         /// <summary>
         /// 受害者实体
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConcernVictimCount")]
+        [Newtonsoft.Json.JsonProperty("ConcernVictimCount")]
         public long? ConcernVictimCount{ get; set; }
 
         /// <summary>
         /// 资产类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VictimAssetType")]
+        [Newtonsoft.Json.JsonProperty("VictimAssetType")]
         public string VictimAssetType{ get; set; }
 
         /// <summary>
         /// 告警子类
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubType")]
+        [Newtonsoft.Json.JsonProperty("SubType")]
         public string SubType{ get; set; }
 
         /// <summary>
         /// 攻击技术名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttackName")]
+        [Newtonsoft.Json.JsonProperty("AttackName")]
         public string AttackName{ get; set; }
 
         /// <summary>
         /// 外网ip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetPublicIp")]
+        [Newtonsoft.Json.JsonProperty("AssetPublicIp")]
         public string[] AssetPublicIp{ get; set; }
 
         /// <summary>
         /// 攻击战术名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttackTactic")]
+        [Newtonsoft.Json.JsonProperty("AttackTactic")]
         public string AttackTactic{ get; set; }
 
         /// <summary>
         /// 资产子网
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VictimAssetSub")]
+        [Newtonsoft.Json.JsonProperty("VictimAssetSub")]
         public string VictimAssetSub{ get; set; }
 
         /// <summary>
         /// 资产vpc
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VictimAssetVpc")]
+        [Newtonsoft.Json.JsonProperty("VictimAssetVpc")]
         public string VictimAssetVpc{ get; set; }
 
         /// <summary>
         /// 时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// 资产组名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetGroupName")]
+        [Newtonsoft.Json.JsonProperty("AssetGroupName")]
         public string[] AssetGroupName{ get; set; }
 
         /// <summary>
         /// 资产项目名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetProjectName")]
+        [Newtonsoft.Json.JsonProperty("AssetProjectName")]
         public string AssetProjectName{ get; set; }
 
         /// <summary>
         /// 失陷资产内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VictimAssetContent")]
+        [Newtonsoft.Json.JsonProperty("VictimAssetContent")]
         public string[] VictimAssetContent{ get; set; }
 
         /// <summary>
         /// 错误报告状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WrongReportStatus")]
+        [Newtonsoft.Json.JsonProperty("WrongReportStatus")]
         public long? WrongReportStatus{ get; set; }
 
         /// <summary>
         /// 错误报告Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WrongReportConditionId")]
+        [Newtonsoft.Json.JsonProperty("WrongReportConditionId")]
         public long? WrongReportConditionId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExtendedServiceAuthInfoResponse : AbstractModel
+    public class DescribeExtendedServiceAuthInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务开通和授权的信息列表，根据查询类型返回所有支持的扩展服务开通和授权状况，或者返回特定扩展服务的开通和授权状况。</p>
         /// </summary>
-        [JsonProperty("AuthInfo")]
+        [Newtonsoft.Json.JsonProperty("AuthInfo")]
         public ExtentServiceAuthInfo[] AuthInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

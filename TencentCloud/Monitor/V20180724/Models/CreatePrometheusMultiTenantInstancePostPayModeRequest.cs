@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePrometheusMultiTenantInstancePostPayModeRequest : AbstractModel
+    public class CreatePrometheusMultiTenantInstancePostPayModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例名</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>VPC ID(可通过 vpc:DescribeVpcs 接口获取，与实例同地域)</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网 ID(可通过 vpc:DescribeSubnets 接口获取)</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>数据存储时间（单位天），限制值为15, 30, 45, 90, 180, 365, 730之一</p>
         /// </summary>
-        [JsonProperty("DataRetentionTime")]
+        [Newtonsoft.Json.JsonProperty("DataRetentionTime")]
         public long? DataRetentionTime{ get; set; }
 
         /// <summary>
         /// <p>可用区(与子网同可用区)</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>实例的标签</p>
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public PrometheusTag[] TagSpecification{ get; set; }
 
         /// <summary>
         /// <p>需要关联的 Grafana 实例</p>
         /// </summary>
-        [JsonProperty("GrafanaInstanceId")]
+        [Newtonsoft.Json.JsonProperty("GrafanaInstanceId")]
         public string GrafanaInstanceId{ get; set; }
 
         /// <summary>
         /// <p>标识prom实例特殊属性</p><p>归档存储时长(天):<br>key: LongTermStorageRetentionTime<br>value: 60-730</p>
         /// </summary>
-        [JsonProperty("InstanceAttributes")]
+        [Newtonsoft.Json.JsonProperty("InstanceAttributes")]
         public PrometheusRuleKV[] InstanceAttributes{ get; set; }
 
 

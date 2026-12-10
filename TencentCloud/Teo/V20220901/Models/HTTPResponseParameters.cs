@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPResponseParameters : AbstractModel
+    public class HTTPResponseParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 响应状态码。支持 2XX、4XX、5XX，不包括 499、514、101、301、302、303、509、520-599。
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// 响应页面 ID。
         /// </summary>
-        [JsonProperty("ResponsePage")]
+        [Newtonsoft.Json.JsonProperty("ResponsePage")]
         public string ResponsePage{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentVersionResponse : AbstractModel
+    public class ModifyAgentVersionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>版本 ID</p>
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// <p>Agent 业务 ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>版本名称</p>
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// <p>版本类型：DEFAULT / TEST / PROD</p>
         /// </summary>
-        [JsonProperty("VersionType")]
+        [Newtonsoft.Json.JsonProperty("VersionType")]
         public string VersionType{ get; set; }
 
         /// <summary>
         /// <p>版本变更说明</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>模型标识</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>Manifest v2.0 精简 manifest 原文（JSON 字符串）</p>
         /// </summary>
-        [JsonProperty("Manifest")]
+        [Newtonsoft.Json.JsonProperty("Manifest")]
         public string Manifest{ get; set; }
 
         /// <summary>
         /// <p>版本状态：DRAFT / ENABLED / DISABLED</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// <p>绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。</p>
         /// </summary>
-        [JsonProperty("SandboxTemplateId")]
+        [Newtonsoft.Json.JsonProperty("SandboxTemplateId")]
         public string SandboxTemplateId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

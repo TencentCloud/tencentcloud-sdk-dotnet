@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tchd.V20230306.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TotalStatus : AbstractModel
+    public class TotalStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 正常状态的数目
         /// </summary>
-        [JsonProperty("NormalCount")]
+        [Newtonsoft.Json.JsonProperty("NormalCount")]
         public long? NormalCount{ get; set; }
 
         /// <summary>
         /// 通知状态的数目
         /// </summary>
-        [JsonProperty("NotifyCount")]
+        [Newtonsoft.Json.JsonProperty("NotifyCount")]
         public long? NotifyCount{ get; set; }
 
         /// <summary>
         /// 异常状态的数目
         /// </summary>
-        [JsonProperty("AbnormalCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalCount")]
         public long? AbnormalCount{ get; set; }
 
 

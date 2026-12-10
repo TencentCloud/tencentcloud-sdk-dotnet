@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaDiscoveryRDBRules : AbstractModel
+    public class DspaDiscoveryRDBRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则状态；0 不启用, 1 启用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 只能取and 、or两个值其中之一，and：字段和内容同时满足，or：字段和内容满足其一
         /// </summary>
-        [JsonProperty("MatchOperator")]
+        [Newtonsoft.Json.JsonProperty("MatchOperator")]
         public string MatchOperator{ get; set; }
 
         /// <summary>
         /// 字段名包含规则，最大支持选择9项
         /// </summary>
-        [JsonProperty("MetaRule")]
+        [Newtonsoft.Json.JsonProperty("MetaRule")]
         public DspaDiscoveryDataRules MetaRule{ get; set; }
 
         /// <summary>
         /// 内容包含规则，最大支持选择9项
         /// </summary>
-        [JsonProperty("ContentRule")]
+        [Newtonsoft.Json.JsonProperty("ContentRule")]
         public DspaDiscoveryDataRules ContentRule{ get; set; }
 
 

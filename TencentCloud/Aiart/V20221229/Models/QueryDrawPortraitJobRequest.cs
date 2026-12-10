@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Aiart.V20221229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryDrawPortraitJobRequest : AbstractModel
+    public class QueryDrawPortraitJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询生成写真图片任务 ID。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

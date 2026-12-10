@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancerDetail : AbstractModel
+    public class LoadBalancerDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问日志配置。
         /// </summary>
-        [JsonProperty("AccessLogConfig")]
+        [Newtonsoft.Json.JsonProperty("AccessLogConfig")]
         public AccessLogConfig AccessLogConfig{ get; set; }
 
         /// <summary>
         /// IP 地址版本，取值 IPv4 或 IPv6。
         /// </summary>
-        [JsonProperty("AddressIpVersion")]
+        [Newtonsoft.Json.JsonProperty("AddressIpVersion")]
         public string AddressIpVersion{ get; set; }
 
         /// <summary>
@@ -44,37 +42,37 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **Intranet/Internal**：负载均衡只有私网IP地址，DNS域名被解析到私网IP，因此只能被负载均衡所在VPC的内网环境访问。
         /// 
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
         /// <summary>
         /// 资源创建时间，格式为`yyyy-MM-ddTHH:mm:ss±hh:mm`。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 删除保护设置信息。
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public DeletionProtectionConfig DeletionProtection{ get; set; }
 
         /// <summary>
         /// DNS域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 负载均衡实例付计费配置信息
         /// </summary>
-        [JsonProperty("LoadBalancerBillingConfig")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerBillingConfig")]
         public LoadBalancerBillingConfig LoadBalancerBillingConfig{ get; set; }
 
         /// <summary>
         /// 负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
@@ -82,13 +80,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// 长度为1~80个字符，可包含中文、字母、数字、短划线（-）、正斜线（/）、半角句号（.）和下划线（_）。
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// 应用型负载均衡操作锁配置。
         /// </summary>
-        [JsonProperty("LoadBalancerOperationLocks")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerOperationLocks")]
         public LoadBalancerOperationLocksItem[] LoadBalancerOperationLocks{ get; set; }
 
         /// <summary>
@@ -103,37 +101,37 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **DeletionFailed**：删除失败。
         /// - **Abnormal**：异常状态，具体异常原因参见LoadBalancerOperationLocks字段。
         /// </summary>
-        [JsonProperty("LoadBalancerStatus")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerStatus")]
         public string LoadBalancerStatus{ get; set; }
 
         /// <summary>
         /// 修改保护设置信息。
         /// </summary>
-        [JsonProperty("ModificationProtection")]
+        [Newtonsoft.Json.JsonProperty("ModificationProtection")]
         public ModificationProtectionInfo ModificationProtection{ get; set; }
 
         /// <summary>
         /// 应用型负载均衡实例绑定的安全组ID集合。
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 标签。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 私有网络 ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 可用区及子网映射列表，最多返回10个可用区。若当前地域支持2个及以上可用区，至少返回2个及以上可用区。
         /// </summary>
-        [JsonProperty("ZoneMappings")]
+        [Newtonsoft.Json.JsonProperty("ZoneMappings")]
         public ZoneMappingInfo[] ZoneMappings{ get; set; }
 
 

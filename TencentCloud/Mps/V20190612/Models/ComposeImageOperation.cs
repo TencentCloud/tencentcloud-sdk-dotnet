@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeImageOperation : AbstractModel
+    public class ComposeImageOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Rotate：图像旋转。</li>
         /// <li>Flip：图像翻转。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 当 Type = Rotate 时有效。图像以中心点为原点进行旋转的角度，取值范围0~360。
         /// </summary>
-        [JsonProperty("RotateAngle")]
+        [Newtonsoft.Json.JsonProperty("RotateAngle")]
         public float? RotateAngle{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Horizental：水平翻转，即左右镜像。</li>
         /// <li>Vertical：垂直翻转，即上下镜像。</li>
         /// </summary>
-        [JsonProperty("FlipType")]
+        [Newtonsoft.Json.JsonProperty("FlipType")]
         public string FlipType{ get; set; }
 
 

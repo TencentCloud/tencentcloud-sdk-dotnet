@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ds.V20180523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SignKeyword : AbstractModel
+    public class SignKeyword : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关键字
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// X轴偏移坐标
         /// </summary>
-        [JsonProperty("OffsetCoordX")]
+        [Newtonsoft.Json.JsonProperty("OffsetCoordX")]
         public string OffsetCoordX{ get; set; }
 
         /// <summary>
         /// Y轴偏移坐标
         /// </summary>
-        [JsonProperty("OffsetCoordY")]
+        [Newtonsoft.Json.JsonProperty("OffsetCoordY")]
         public string OffsetCoordY{ get; set; }
 
         /// <summary>
         /// 签章图片宽度
         /// </summary>
-        [JsonProperty("ImageWidth")]
+        [Newtonsoft.Json.JsonProperty("ImageWidth")]
         public string ImageWidth{ get; set; }
 
         /// <summary>
         /// 签章图片高度
         /// </summary>
-        [JsonProperty("ImageHeight")]
+        [Newtonsoft.Json.JsonProperty("ImageHeight")]
         public string ImageHeight{ get; set; }
 
 

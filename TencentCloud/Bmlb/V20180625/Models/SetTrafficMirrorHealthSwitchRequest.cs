@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetTrafficMirrorHealthSwitchRequest : AbstractModel
+    public class SetTrafficMirrorHealthSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量镜像实例ID。
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// 健康检查开关，0：关闭，1：打开
         /// </summary>
-        [JsonProperty("HealthSwitch")]
+        [Newtonsoft.Json.JsonProperty("HealthSwitch")]
         public long? HealthSwitch{ get; set; }
 
         /// <summary>
         /// 健康检查判断健康的次数，最小值2，最大值10。
         /// </summary>
-        [JsonProperty("HealthNum")]
+        [Newtonsoft.Json.JsonProperty("HealthNum")]
         public long? HealthNum{ get; set; }
 
         /// <summary>
         /// 健康检查判断不健康的次数，最小值2，最大值10。
         /// </summary>
-        [JsonProperty("UnhealthNum")]
+        [Newtonsoft.Json.JsonProperty("UnhealthNum")]
         public long? UnhealthNum{ get; set; }
 
         /// <summary>
         /// 健康检查间隔，单位：秒，最小值5，最大值300。
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public long? IntervalTime{ get; set; }
 
         /// <summary>
         /// 检查的域名配置。
         /// </summary>
-        [JsonProperty("HttpCheckDomain")]
+        [Newtonsoft.Json.JsonProperty("HttpCheckDomain")]
         public string HttpCheckDomain{ get; set; }
 
         /// <summary>
         /// 检查的路径配置。
         /// </summary>
-        [JsonProperty("HttpCheckPath")]
+        [Newtonsoft.Json.JsonProperty("HttpCheckPath")]
         public string HttpCheckPath{ get; set; }
 
         /// <summary>
         /// 健康检查中认为健康的HTTP返回码的组合。可选值为1~5的集合，1表示HTTP返回码为1xx认为健康。2表示HTTP返回码为2xx认为健康。3表示HTTP返回码为3xx认为健康。4表示HTTP返回码为4xx认为健康。5表示HTTP返回码为5xx认为健康。
         /// </summary>
-        [JsonProperty("HttpCodes")]
+        [Newtonsoft.Json.JsonProperty("HttpCodes")]
         public long?[] HttpCodes{ get; set; }
 
 

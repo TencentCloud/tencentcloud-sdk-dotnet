@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveDatabaseRequest : AbstractModel
+    public class RemoveDatabaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源id
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public long? DatasourceId{ get; set; }
 
         /// <summary>
         /// database名称
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionStatusItem : AbstractModel
+    public class SessionStatusItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对话 Session ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 沙箱 Runtime ID
         /// </summary>
-        [JsonProperty("RuntimeId")]
+        [Newtonsoft.Json.JsonProperty("RuntimeId")]
         public string RuntimeId{ get; set; }
 
         /// <summary>
         /// 任务运行状态: planning/working/pending/completed/failed
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
 

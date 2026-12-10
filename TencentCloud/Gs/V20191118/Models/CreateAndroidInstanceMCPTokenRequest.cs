@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAndroidInstanceMCPTokenRequest : AbstractModel
+    public class CreateAndroidInstanceMCPTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ROOT / USER（大小写敏感），默认 USER。ROOT 可访问该 AppId 下全部实例</p><p>枚举值：</p><ul><li>ROOT： 可访问该 AppId 下全部实例</li><li>USER： 可访问本角色实例白名单内的实例</li></ul><p>默认值：USER</p>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// <p>有效期（秒）；0 或不传表示永不过期（负值等同不过期）</p>
         /// </summary>
-        [JsonProperty("ExpireSeconds")]
+        [Newtonsoft.Json.JsonProperty("ExpireSeconds")]
         public long? ExpireSeconds{ get; set; }
 
         /// <summary>
         /// <p>备注名</p>
         /// </summary>
-        [JsonProperty("TokenName")]
+        [Newtonsoft.Json.JsonProperty("TokenName")]
         public string TokenName{ get; set; }
 
         /// <summary>
         /// <p>USER 角色可访问的实例白名单</p>
         /// </summary>
-        [JsonProperty("AllowedInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("AllowedInstanceIds")]
         public string[] AllowedInstanceIds{ get; set; }
 
 

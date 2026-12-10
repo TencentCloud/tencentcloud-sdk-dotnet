@@ -17,30 +17,34 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDocRequest : AbstractModel
+    public class DescribeDocRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文档 ID</p>
         /// </summary>
-        [JsonProperty("DocId")]
+        [Newtonsoft.Json.JsonProperty("DocId")]
         public string DocId{ get; set; }
 
         /// <summary>
         /// <p>所属知识库 ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>字段掩码：当前支持的 Path：DocLink.CosUrl，其他未列举的字段默认都返回</p>
         /// </summary>
-        [JsonProperty("ReadMask")]
+        [Newtonsoft.Json.JsonProperty("ReadMask")]
         public FieldMask ReadMask{ get; set; }
+
+        /// <summary>
+        /// <p>空间ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
+        public string SpaceId{ get; set; }
 
 
         /// <summary>
@@ -51,6 +55,7 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamSimple(map, prefix + "DocId", this.DocId);
             this.SetParamSimple(map, prefix + "KbId", this.KbId);
             this.SetParamObj(map, prefix + "ReadMask.", this.ReadMask);
+            this.SetParamSimple(map, prefix + "SpaceId", this.SpaceId);
         }
     }
 }

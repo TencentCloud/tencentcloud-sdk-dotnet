@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectLabelResponse : AbstractModel
+    public class DetectLabelResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Web网络版标签结果数组。如未选择WEB场景，则为空。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public DetectLabelItem[] Labels{ get; set; }
 
         /// <summary>
         /// Camera摄像头版标签结果数组。如未选择CAMERA场景，则为空。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CameraLabels")]
+        [Newtonsoft.Json.JsonProperty("CameraLabels")]
         public DetectLabelItem[] CameraLabels{ get; set; }
 
         /// <summary>
         /// Album相册版标签结果数组。如未选择ALBUM场景，则为空。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlbumLabels")]
+        [Newtonsoft.Json.JsonProperty("AlbumLabels")]
         public DetectLabelItem[] AlbumLabels{ get; set; }
 
         /// <summary>
@@ -50,13 +48,13 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 新闻版目前为测试阶段，暂不提供每个标签的一级、二级分类信息的输出。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NewsLabels")]
+        [Newtonsoft.Json.JsonProperty("NewsLabels")]
         public DetectLabelItem[] NewsLabels{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

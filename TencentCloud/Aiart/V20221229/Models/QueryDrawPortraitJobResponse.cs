@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Aiart.V20221229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryDrawPortraitJobResponse : AbstractModel
+    public class QueryDrawPortraitJobResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务状态码。
         /// INIT: 初始化、WAIT：等待中、RUN：运行中、FAIL：处理失败、DONE：处理完成。
         /// </summary>
-        [JsonProperty("JobStatusCode")]
+        [Newtonsoft.Json.JsonProperty("JobStatusCode")]
         public string JobStatusCode{ get; set; }
 
         /// <summary>
         /// 任务状态信息。
         /// </summary>
-        [JsonProperty("JobStatusMsg")]
+        [Newtonsoft.Json.JsonProperty("JobStatusMsg")]
         public string JobStatusMsg{ get; set; }
 
         /// <summary>
         /// 任务错误码。
         /// </summary>
-        [JsonProperty("JobErrorCode")]
+        [Newtonsoft.Json.JsonProperty("JobErrorCode")]
         public string JobErrorCode{ get; set; }
 
         /// <summary>
         /// 任务错误信息。
         /// </summary>
-        [JsonProperty("JobErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("JobErrorMsg")]
         public string JobErrorMsg{ get; set; }
 
         /// <summary>
         /// 结果 URL 数组。
         /// URL 有效期1小时，请及时保存。
         /// </summary>
-        [JsonProperty("ResultUrls")]
+        [Newtonsoft.Json.JsonProperty("ResultUrls")]
         public string[] ResultUrls{ get; set; }
 
         /// <summary>
         /// 结果描述数组。
         /// </summary>
-        [JsonProperty("ResultDetails")]
+        [Newtonsoft.Json.JsonProperty("ResultDetails")]
         public string[] ResultDetails{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimedScanTaskPreviewInfo : AbstractModel
+    public class TimedScanTaskPreviewInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>预览数据id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>镜像id</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>镜像名</p>
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// <p>镜像tag</p>
         /// </summary>
-        [JsonProperty("ImageTag")]
+        [Newtonsoft.Json.JsonProperty("ImageTag")]
         public string ImageTag{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库类型</p>
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// <p>定时任务所属账号名</p>
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
         /// <p>定时任务所属账号uin</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>定时任务所属账号appid</p>
         /// </summary>
-        [JsonProperty("OwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
         /// <p>是否最新镜像</p>
         /// </summary>
-        [JsonProperty("IsLatestImage")]
+        [Newtonsoft.Json.JsonProperty("IsLatestImage")]
         public bool? IsLatestImage{ get; set; }
 
         /// <summary>
         /// <p>镜像地址</p>
         /// </summary>
-        [JsonProperty("ImageRepoAddress")]
+        [Newtonsoft.Json.JsonProperty("ImageRepoAddress")]
         public string ImageRepoAddress{ get; set; }
 
 

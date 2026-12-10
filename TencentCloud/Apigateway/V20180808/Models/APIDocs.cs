@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class APIDocs : AbstractModel
+    public class APIDocs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API文档数量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// API文档基本信息
         /// </summary>
-        [JsonProperty("APIDocSet")]
+        [Newtonsoft.Json.JsonProperty("APIDocSet")]
         public APIDoc[] APIDocSet{ get; set; }
 
 

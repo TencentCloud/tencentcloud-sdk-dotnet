@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelChatCompletionUsage : AbstractModel
+    public class ModelChatCompletionUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入 token 数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PromptTokens")]
+        [Newtonsoft.Json.JsonProperty("PromptTokens")]
         public long? PromptTokens{ get; set; }
 
         /// <summary>
         /// <p>输出 token 数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompletionTokens")]
+        [Newtonsoft.Json.JsonProperty("CompletionTokens")]
         public long? CompletionTokens{ get; set; }
 
         /// <summary>
         /// <p>总 token 数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public long? TotalTokens{ get; set; }
 
 

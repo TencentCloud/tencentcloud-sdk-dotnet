@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBackupConfigsRequest : AbstractModel
+    public class ModifyBackupConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，格式如：tdsql-c1nl9rpv，与云数据库控制台页面中显示的实例 ID 相同。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 常规备份存储时长，范围[1, 3650]。
         /// </summary>
-        [JsonProperty("Days")]
+        [Newtonsoft.Json.JsonProperty("Days")]
         public ulong? Days{ get; set; }
 
         /// <summary>
         /// 每天备份执行的区间的开始时间，格式 mm:ss，形如 22:00。
         /// </summary>
-        [JsonProperty("StartBackupTime")]
+        [Newtonsoft.Json.JsonProperty("StartBackupTime")]
         public string StartBackupTime{ get; set; }
 
         /// <summary>
         /// 每天备份执行的区间的结束时间，格式 mm:ss，形如 23:59。
         /// </summary>
-        [JsonProperty("EndBackupTime")]
+        [Newtonsoft.Json.JsonProperty("EndBackupTime")]
         public string EndBackupTime{ get; set; }
 
         /// <summary>
         /// 执行备份周期，枚举值：Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday
         /// </summary>
-        [JsonProperty("WeekDays")]
+        [Newtonsoft.Json.JsonProperty("WeekDays")]
         public string[] WeekDays{ get; set; }
 
         /// <summary>
         /// 沉降到归档存储时长，-1表示关闭归档设置。
         /// </summary>
-        [JsonProperty("ArchiveDays")]
+        [Newtonsoft.Json.JsonProperty("ArchiveDays")]
         public long? ArchiveDays{ get; set; }
 
         /// <summary>
         /// 超期备份配置。
         /// </summary>
-        [JsonProperty("BackupConfigSet")]
+        [Newtonsoft.Json.JsonProperty("BackupConfigSet")]
         public NewBackupConfig[] BackupConfigSet{ get; set; }
 
 

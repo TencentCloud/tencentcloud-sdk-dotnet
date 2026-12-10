@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparkSessionBatchLogOperate : AbstractModel
+    public class SparkSessionBatchLogOperate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作提示
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 操作类型：COPY、LOG、UI、RESULT、List、TAB
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public string Operate{ get; set; }
 
         /// <summary>
         /// 补充信息：如：taskid、sessionid、sparkui等
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Supplement")]
+        [Newtonsoft.Json.JsonProperty("Supplement")]
         public KVPair[] Supplement{ get; set; }
 
 

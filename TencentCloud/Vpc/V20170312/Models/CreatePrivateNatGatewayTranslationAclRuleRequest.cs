@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePrivateNatGatewayTranslationAclRuleRequest : AbstractModel
+    public class CreatePrivateNatGatewayTranslationAclRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私网网关唯一`ID`，形如：`intranat-xxxxxxxx`。
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// 转换规则目标，可选值LOCAL。
         /// </summary>
-        [JsonProperty("TranslationDirection")]
+        [Newtonsoft.Json.JsonProperty("TranslationDirection")]
         public string TranslationDirection{ get; set; }
 
         /// <summary>
         /// 转换规则类型，可选值NETWORK_LAYER、TRANSPORT_LAYER。分别对应三层、四层。
         /// </summary>
-        [JsonProperty("TranslationType")]
+        [Newtonsoft.Json.JsonProperty("TranslationType")]
         public string TranslationType{ get; set; }
 
         /// <summary>
         /// 映射后`IP`,当转换规则类型为四层时为`IP`池。
         /// </summary>
-        [JsonProperty("TranslationIp")]
+        [Newtonsoft.Json.JsonProperty("TranslationIp")]
         public string TranslationIp{ get; set; }
 
         /// <summary>
         /// 访问控制列表。
         /// </summary>
-        [JsonProperty("TranslationAclRules")]
+        [Newtonsoft.Json.JsonProperty("TranslationAclRules")]
         public TranslationAclRule[] TranslationAclRules{ get; set; }
 
         /// <summary>
         /// 映射前`IP`,当转换规则类型为三层时有效。
         /// </summary>
-        [JsonProperty("OriginalIp")]
+        [Newtonsoft.Json.JsonProperty("OriginalIp")]
         public string OriginalIp{ get; set; }
 
 

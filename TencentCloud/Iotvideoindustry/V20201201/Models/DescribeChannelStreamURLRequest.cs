@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeChannelStreamURLRequest : AbstractModel
+    public class DescribeChannelStreamURLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备唯一标识，必填参数
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 流地址失效时间，固定值填写0，其他参数无效，必填参数
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// 通道唯一标识（接口升级字段为必填），必填参数
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
 

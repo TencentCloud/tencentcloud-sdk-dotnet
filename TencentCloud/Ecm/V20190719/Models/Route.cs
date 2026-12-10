@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Route : AbstractModel
+    public class Route : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目的IPv4网段
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
         /// 下一跳类型
         /// NORMAL_CVM：普通云服务器；
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
@@ -42,25 +40,25 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 这里只需要指定不同下一跳类型的网关ID，系统会自动匹配到下一跳地址
         /// 当 GatewayType 为 EIP 时，GatewayId 固定值 '0'
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 路由策略唯一ID
         /// </summary>
-        [JsonProperty("RouteItemId")]
+        [Newtonsoft.Json.JsonProperty("RouteItemId")]
         public string RouteItemId{ get; set; }
 
         /// <summary>
         /// 路由策略描述
         /// </summary>
-        [JsonProperty("RouteDescription")]
+        [Newtonsoft.Json.JsonProperty("RouteDescription")]
         public string RouteDescription{ get; set; }
 
         /// <summary>
         /// 是否启用
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
@@ -70,19 +68,19 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// CCN：云联网路由，系统默认下发，不可编辑与删除。
         /// 用户只能添加和操作 USER 类型的路由。
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public string RouteType{ get; set; }
 
         /// <summary>
         /// 路由策略ID。IPv4路由策略ID是有意义的值，IPv6路由策略是无意义的值0。后续建议完全使用字符串唯一ID `RouteItemId`操作路由策略
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public ulong? RouteId{ get; set; }
 
         /// <summary>
         /// 路由表实例ID，例如：rtb-azd4dt1c。
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
 

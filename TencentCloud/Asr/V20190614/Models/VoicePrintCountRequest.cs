@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoicePrintCountRequest : AbstractModel
+    public class VoicePrintCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组ID,仅支持大小写字母和下划线的组合，不超过128个字符
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 0: 统计所有声纹数量
         /// 1: 统计指定分组下的声纹数量
         /// </summary>
-        [JsonProperty("CountMod")]
+        [Newtonsoft.Json.JsonProperty("CountMod")]
         public long? CountMod{ get; set; }
 
 

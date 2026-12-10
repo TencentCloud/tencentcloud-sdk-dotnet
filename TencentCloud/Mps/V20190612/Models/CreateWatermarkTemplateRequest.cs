@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWatermarkTemplateRequest : AbstractModel
+    public class CreateWatermarkTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>text：文字水印；</li>
         /// <li>svg：SVG 水印。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 水印模板名称，长度限制：64 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模板描述信息，长度限制：256 个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>BottomRight：表示坐标原点位于视频图像的右下角，水印原点为图片或文字的右下角。</li>
         /// 默认值：TopLeft。
         /// </summary>
-        [JsonProperty("CoordinateOrigin")]
+        [Newtonsoft.Json.JsonProperty("CoordinateOrigin")]
         public string CoordinateOrigin{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>当字符串以 px 结尾，表示水印 XPos 为指定像素，如 100px 表示 XPos 为 100 像素。</li>
         /// 默认值：0px。
         /// </summary>
-        [JsonProperty("XPos")]
+        [Newtonsoft.Json.JsonProperty("XPos")]
         public string XPos{ get; set; }
 
         /// <summary>
@@ -71,25 +69,25 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>当字符串以 px 结尾，表示水印 YPos 为指定像素，如 100px 表示 YPos 为 100 像素。</li>
         /// 默认值：0px。
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public string YPos{ get; set; }
 
         /// <summary>
         /// 图片水印模板，仅当 Type 为 image，该字段必填且有效。
         /// </summary>
-        [JsonProperty("ImageTemplate")]
+        [Newtonsoft.Json.JsonProperty("ImageTemplate")]
         public ImageWatermarkInput ImageTemplate{ get; set; }
 
         /// <summary>
         /// 文字水印模板，仅当 Type 为 text，该字段必填且有效。
         /// </summary>
-        [JsonProperty("TextTemplate")]
+        [Newtonsoft.Json.JsonProperty("TextTemplate")]
         public TextWatermarkTemplateInput TextTemplate{ get; set; }
 
         /// <summary>
         /// SVG 水印模板，仅当 Type 为 svg，该字段必填且有效。
         /// </summary>
-        [JsonProperty("SvgTemplate")]
+        [Newtonsoft.Json.JsonProperty("SvgTemplate")]
         public SvgWatermarkInput SvgTemplate{ get; set; }
 
 

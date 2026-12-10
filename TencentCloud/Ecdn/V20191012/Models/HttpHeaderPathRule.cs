@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HttpHeaderPathRule : AbstractModel
+    public class HttpHeaderPathRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,35 +27,35 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// 请求头部暂不支持set。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeaderMode")]
+        [Newtonsoft.Json.JsonProperty("HeaderMode")]
         public string HeaderMode{ get; set; }
 
         /// <summary>
         /// http头部名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeaderName")]
+        [Newtonsoft.Json.JsonProperty("HeaderName")]
         public string HeaderName{ get; set; }
 
         /// <summary>
         /// http头部值。del时可不填写该字段。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeaderValue")]
+        [Newtonsoft.Json.JsonProperty("HeaderValue")]
         public string HeaderValue{ get; set; }
 
         /// <summary>
         /// 生效的url路径规则类型，支持all，file，directory或path，分别表示全部路径，文件后缀类型，目录或绝对路径生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// url路径或文件类型列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
 

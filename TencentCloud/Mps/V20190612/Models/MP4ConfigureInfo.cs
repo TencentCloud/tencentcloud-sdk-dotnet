@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MP4ConfigureInfo : AbstractModel
+    public class MP4ConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录制周期，单位：秒，取值范围 10 分钟到720分钟。默认值：60分钟（3600秒）。
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
 

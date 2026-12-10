@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSealRequest : AbstractModel
+    public class CreateSealRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
@@ -40,43 +38,43 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 6. SPECIAL_NATIONWIDE_INVOICE - 发票专用章
         /// 7. OTHER-其他
         /// </summary>
-        [JsonProperty("SealType")]
+        [Newtonsoft.Json.JsonProperty("SealType")]
         public string SealType{ get; set; }
 
         /// <summary>
         /// 印章名称
         /// </summary>
-        [JsonProperty("SealName")]
+        [Newtonsoft.Json.JsonProperty("SealName")]
         public string SealName{ get; set; }
 
         /// <summary>
         /// 请求创建印章的客户端IP
         /// </summary>
-        [JsonProperty("SourceIp")]
+        [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
         /// 印章图片，base64编码（与FileId参数二选一，同时传入参数时优先使用Image参数）
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// 印章文件图片ID（与Image参数二选一，同时传入参数时优先使用Image参数）
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 需要创建印章的用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 是否是默认印章 true：是，false：否
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
 

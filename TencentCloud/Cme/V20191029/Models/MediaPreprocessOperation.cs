@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaPreprocessOperation : AbstractModel
+    public class MediaPreprocessOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预处理操作的类型，取值范围：
         /// <li>ImageTextMask：图片文字遮罩。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 预处理操作参数。
         /// 当 Type 取值 ImageTextMask 时，参数为要保留的文字。
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string[] Args{ get; set; }
 
 

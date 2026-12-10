@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListConfigManualPeriod : AbstractModel
+    public class DescribePolicyConditionListConfigManualPeriod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>默认周期，单位：秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public long? Default{ get; set; }
 
         /// <summary>
         /// <p>可选周期，单位：秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public long?[] Keys{ get; set; }
 
         /// <summary>
         /// <p>是否必须</p>
         /// </summary>
-        [JsonProperty("Need")]
+        [Newtonsoft.Json.JsonProperty("Need")]
         public bool? Need{ get; set; }
 
 

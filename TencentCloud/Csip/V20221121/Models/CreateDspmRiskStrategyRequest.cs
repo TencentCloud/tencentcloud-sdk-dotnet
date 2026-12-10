@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDspmRiskStrategyRequest : AbstractModel
+    public class CreateDspmRiskStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>策略规则，JSON 字符串</p>
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>英文策略名</p>
         /// </summary>
-        [JsonProperty("EnName")]
+        [Newtonsoft.Json.JsonProperty("EnName")]
         public string EnName{ get; set; }
 
         /// <summary>
         /// <p>策略描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>英文策略描述</p>
         /// </summary>
-        [JsonProperty("EnDescription")]
+        [Newtonsoft.Json.JsonProperty("EnDescription")]
         public string EnDescription{ get; set; }
 
         /// <summary>
         /// <p>风险等级，可选值：Info/Low/Medium/High。不传默认 Medium</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>是否启用。0-禁用，1-启用，不传默认启用</p>
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public long? IsEnabled{ get; set; }
 
         /// <summary>
         /// <p>风险类型。当前仅支持 alarm，不传默认 alarm</p>
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// <p>策略类别。当前仅支持 SQLOperationAnomaly，不传默认 SQLOperationAnomaly</p>
         /// </summary>
-        [JsonProperty("StrategyCategory")]
+        [Newtonsoft.Json.JsonProperty("StrategyCategory")]
         public string StrategyCategory{ get; set; }
 
 

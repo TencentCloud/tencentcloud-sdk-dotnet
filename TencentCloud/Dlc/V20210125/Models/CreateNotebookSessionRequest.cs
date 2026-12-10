@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNotebookSessionRequest : AbstractModel
+    public class CreateNotebookSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Session名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 类型，当前支持：spark、pyspark、sparkr、sql
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// DLC Spark作业引擎名称
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// session文件地址，当前支持：cosn://和lakefs://两种路径
         /// </summary>
-        [JsonProperty("ProgramDependentFiles")]
+        [Newtonsoft.Json.JsonProperty("ProgramDependentFiles")]
         public string[] ProgramDependentFiles{ get; set; }
 
         /// <summary>
         /// 依赖的jar程序地址，当前支持：cosn://和lakefs://两种路径
         /// </summary>
-        [JsonProperty("ProgramDependentJars")]
+        [Newtonsoft.Json.JsonProperty("ProgramDependentJars")]
         public string[] ProgramDependentJars{ get; set; }
 
         /// <summary>
         /// 依赖的python程序地址，当前支持：cosn://和lakefs://两种路径
         /// </summary>
-        [JsonProperty("ProgramDependentPython")]
+        [Newtonsoft.Json.JsonProperty("ProgramDependentPython")]
         public string[] ProgramDependentPython{ get; set; }
 
         /// <summary>
         /// 依赖的pyspark虚拟环境地址，当前支持：cosn://和lakefs://两种路径
         /// </summary>
-        [JsonProperty("ProgramArchives")]
+        [Newtonsoft.Json.JsonProperty("ProgramArchives")]
         public string[] ProgramArchives{ get; set; }
 
         /// <summary>
         /// 指定的Driver规格，当前支持：small（默认，1cu）、medium（2cu）、large（4cu）、xlarge（8cu）
         /// </summary>
-        [JsonProperty("DriverSize")]
+        [Newtonsoft.Json.JsonProperty("DriverSize")]
         public string DriverSize{ get; set; }
 
         /// <summary>
         /// 指定的Executor规格，当前支持：small（默认，1cu）、medium（2cu）、large（4cu）、xlarge（8cu）
         /// </summary>
-        [JsonProperty("ExecutorSize")]
+        [Newtonsoft.Json.JsonProperty("ExecutorSize")]
         public string ExecutorSize{ get; set; }
 
         /// <summary>
         /// 指定的Executor数量，默认为1
         /// </summary>
-        [JsonProperty("ExecutorNumbers")]
+        [Newtonsoft.Json.JsonProperty("ExecutorNumbers")]
         public ulong? ExecutorNumbers{ get; set; }
 
         /// <summary>
@@ -90,37 +88,37 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// 2. dlc.role.arn: 用户配置的roleArn鉴权策略配置信息，可以通过该字段设置；
         /// 3. dlc.sql.set.config: 用户配置的集群配置信息，可以通过该字段设置；
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public KVPair[] Arguments{ get; set; }
 
         /// <summary>
         /// 代理用户，默认为root
         /// </summary>
-        [JsonProperty("ProxyUser")]
+        [Newtonsoft.Json.JsonProperty("ProxyUser")]
         public string ProxyUser{ get; set; }
 
         /// <summary>
         /// 指定的Session超时时间，单位秒，默认3600秒
         /// </summary>
-        [JsonProperty("TimeoutInSecond")]
+        [Newtonsoft.Json.JsonProperty("TimeoutInSecond")]
         public long? TimeoutInSecond{ get; set; }
 
         /// <summary>
         /// 指定的Executor数量（最大值），默认为1，当开启动态分配有效，若未开启，则该值等于ExecutorNumbers
         /// </summary>
-        [JsonProperty("ExecutorMaxNumbers")]
+        [Newtonsoft.Json.JsonProperty("ExecutorMaxNumbers")]
         public ulong? ExecutorMaxNumbers{ get; set; }
 
         /// <summary>
         /// 指定spark版本名称，当前任务使用该spark镜像运行
         /// </summary>
-        [JsonProperty("SparkImage")]
+        [Newtonsoft.Json.JsonProperty("SparkImage")]
         public string SparkImage{ get; set; }
 
         /// <summary>
         /// 是否继承集群的资源类配置：0：自定义（默认），1：继承集群；
         /// </summary>
-        [JsonProperty("IsInherit")]
+        [Newtonsoft.Json.JsonProperty("IsInherit")]
         public long? IsInherit{ get; set; }
 
 

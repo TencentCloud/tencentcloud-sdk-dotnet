@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareMaskFaceRequest : AbstractModel
+    public class CompareMaskFaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 若图片中包含多张人脸，只选取其中人脸面积最大的人脸。
         /// - 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("ImageA")]
+        [Newtonsoft.Json.JsonProperty("ImageA")]
         public string ImageA{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 若图片中包含多张人脸，只选取其中人脸面积最大的人脸。
         /// - 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("ImageB")]
+        [Newtonsoft.Json.JsonProperty("ImageB")]
         public string ImageB{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 若图片中包含多张人脸，只选取其中人脸面积最大的人脸。
         /// - 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("UrlA")]
+        [Newtonsoft.Json.JsonProperty("UrlA")]
         public string UrlA{ get; set; }
 
         /// <summary>
@@ -67,13 +65,13 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 若图片中包含多张人脸，只选取其中人脸面积最大的人脸。
         /// - 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("UrlB")]
+        [Newtonsoft.Json.JsonProperty("UrlB")]
         public string UrlB{ get; set; }
 
         /// <summary>
         /// 人脸识别服务所用的算法模型版本。该接口只支持"3.0"
         /// </summary>
-        [JsonProperty("FaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FaceModelVersion")]
         public string FaceModelVersion{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 默认 0。 
         /// - 若图片质量不满足要求，则返回结果中会提示图片质量检测不符要求。
         /// </summary>
-        [JsonProperty("QualityControl")]
+        [Newtonsoft.Json.JsonProperty("QualityControl")]
         public ulong? QualityControl{ get; set; }
 
 

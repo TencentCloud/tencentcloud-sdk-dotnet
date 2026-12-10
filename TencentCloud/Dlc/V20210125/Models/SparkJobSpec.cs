@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparkJobSpec : AbstractModel
+    public class SparkJobSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Driver 资源规格（CU 数）.</p>
         /// </summary>
-        [JsonProperty("DriverCU")]
+        [Newtonsoft.Json.JsonProperty("DriverCU")]
         public long? DriverCU{ get; set; }
 
         /// <summary>
         /// <p>Executor 资源规格（CU 数）.</p>
         /// </summary>
-        [JsonProperty("ExecutorCU")]
+        [Newtonsoft.Json.JsonProperty("ExecutorCU")]
         public long? ExecutorCU{ get; set; }
 
         /// <summary>
         /// <p>Executor 实例数量（弹性伸缩关闭时的固定数量）.</p>
         /// </summary>
-        [JsonProperty("ExecutorNum")]
+        [Newtonsoft.Json.JsonProperty("ExecutorNum")]
         public long? ExecutorNum{ get; set; }
 
         /// <summary>
         /// <p>是否开启弹性扩缩容.</p>
         /// </summary>
-        [JsonProperty("DynamicAllocation")]
+        [Newtonsoft.Json.JsonProperty("DynamicAllocation")]
         public bool? DynamicAllocation{ get; set; }
 
         /// <summary>
         /// <p>弹性扩缩容最小 Executor 数.</p>
         /// </summary>
-        [JsonProperty("MinExecutors")]
+        [Newtonsoft.Json.JsonProperty("MinExecutors")]
         public long? MinExecutors{ get; set; }
 
         /// <summary>
         /// <p>弹性扩缩容最大 Executor 数.</p>
         /// </summary>
-        [JsonProperty("MaxExecutors")]
+        [Newtonsoft.Json.JsonProperty("MaxExecutors")]
         public long? MaxExecutors{ get; set; }
 
 

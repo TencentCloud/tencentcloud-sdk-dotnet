@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DailyUsageList : AbstractModel
+    public class DailyUsageList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源点用量</p>
         /// </summary>
-        [JsonProperty("Credits")]
+        [Newtonsoft.Json.JsonProperty("Credits")]
         public ulong? Credits{ get; set; }
 
         /// <summary>
         /// <p>资源点用量日期</p><p>参数格式：YYYY-MM-DD</p>
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// <p>原始资源用量</p>
         /// </summary>
-        [JsonProperty("UsageValue")]
+        [Newtonsoft.Json.JsonProperty("UsageValue")]
         public ulong? UsageValue{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateUserFlowType : AbstractModel
+    public class TemplateUserFlowType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>合同类型id</p>
         /// </summary>
-        [JsonProperty("UserFlowTypeId")]
+        [Newtonsoft.Json.JsonProperty("UserFlowTypeId")]
         public string UserFlowTypeId{ get; set; }
 
         /// <summary>
         /// <p>合同类型名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>合同类型的具体描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>每个合同类型绑定的模板数量</p>
         /// </summary>
-        [JsonProperty("TemplateNum")]
+        [Newtonsoft.Json.JsonProperty("TemplateNum")]
         public long? TemplateNum{ get; set; }
 
         /// <summary>
         /// <p>自定义合同类型状态</p><p>枚举值：</p><ul><li>0： 未启用</li><li>1： 启用</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

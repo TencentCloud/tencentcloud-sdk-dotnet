@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PeriodStrategy : AbstractModel
+    public class PeriodStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 扩容周期
         /// </summary>
-        [JsonProperty("TimeCycle")]
+        [Newtonsoft.Json.JsonProperty("TimeCycle")]
         public TImeCycle TimeCycle{ get; set; }
 
         /// <summary>
         /// 时间间隔
         /// </summary>
-        [JsonProperty("TimeInterval")]
+        [Newtonsoft.Json.JsonProperty("TimeInterval")]
         public TimeInterval TimeInterval{ get; set; }
 
 

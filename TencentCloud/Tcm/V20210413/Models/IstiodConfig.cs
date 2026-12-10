@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IstiodConfig : AbstractModel
+    public class IstiodConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作负载配置
         /// </summary>
-        [JsonProperty("Workload")]
+        [Newtonsoft.Json.JsonProperty("Workload")]
         public WorkloadConfig Workload{ get; set; }
 
 

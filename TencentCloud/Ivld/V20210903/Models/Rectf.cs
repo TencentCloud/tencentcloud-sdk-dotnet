@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Rectf : AbstractModel
+    public class Rectf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>矩形框左上角水平座标</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public float? X{ get; set; }
 
         /// <summary>
         /// <p>矩形框左上角竖直座标</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public float? Y{ get; set; }
 
         /// <summary>
         /// <p>矩形框宽度</p><p>单位：像素（px）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public float? Width{ get; set; }
 
         /// <summary>
         /// <p>矩形框长度</p><p>单位：像素（px）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public float? Height{ get; set; }
 
 

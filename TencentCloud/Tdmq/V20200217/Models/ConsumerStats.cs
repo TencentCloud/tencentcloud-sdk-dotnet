@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumerStats : AbstractModel
+    public class ConsumerStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主题名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 所属Broker
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BrokerName")]
+        [Newtonsoft.Json.JsonProperty("BrokerName")]
         public string BrokerName{ get; set; }
 
         /// <summary>
         /// 队列编号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueueId")]
+        [Newtonsoft.Json.JsonProperty("QueueId")]
         public long? QueueId{ get; set; }
 
         /// <summary>
         /// 消费者ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumerClientId")]
+        [Newtonsoft.Json.JsonProperty("ConsumerClientId")]
         public string ConsumerClientId{ get; set; }
 
         /// <summary>
         /// 消费位点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumerOffset")]
+        [Newtonsoft.Json.JsonProperty("ConsumerOffset")]
         public long? ConsumerOffset{ get; set; }
 
         /// <summary>
         /// 服务端位点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BrokerOffset")]
+        [Newtonsoft.Json.JsonProperty("BrokerOffset")]
         public long? BrokerOffset{ get; set; }
 
         /// <summary>
         /// 消息堆积条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiffTotal")]
+        [Newtonsoft.Json.JsonProperty("DiffTotal")]
         public long? DiffTotal{ get; set; }
 
         /// <summary>
         /// 最近消费时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastTimestamp")]
         public long? LastTimestamp{ get; set; }
 
 

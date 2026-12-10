@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceShardsRequest : AbstractModel
+    public class DescribeInstanceShardsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定实例 ID。例如：crs-xjhsdj****。请登录[Redis控制台](https://console.cloud.tencent.com/redis)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - true；过滤从节点。
         /// - false：不过滤。默认为 false。
         /// </summary>
-        [JsonProperty("FilterSlave")]
+        [Newtonsoft.Json.JsonProperty("FilterSlave")]
         public bool? FilterSlave{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShareArea : AbstractModel
+    public class ShareArea : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 地域标识。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 地域ID。
         /// </summary>
-        [JsonProperty("AreaId")]
+        [Newtonsoft.Json.JsonProperty("AreaId")]
         public long? AreaId{ get; set; }
 
 

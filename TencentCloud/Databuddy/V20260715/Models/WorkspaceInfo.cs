@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkspaceInfo : AbstractModel
+    public class WorkspaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间ID
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// 工作空间名称
         /// </summary>
-        [JsonProperty("WorkspaceName")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceName")]
         public string WorkspaceName{ get; set; }
 
         /// <summary>
         /// 工作空间描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 工作空间地域（如 ap-guangzhou）
         /// </summary>
-        [JsonProperty("WorkspaceRegion")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceRegion")]
         public string WorkspaceRegion{ get; set; }
 
         /// <summary>
         /// 工作空间状态：0=未指定 1=创建中 2=创建失败 3=正常运行中 4=已删除
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 失败原因（Status=2 创建失败时有值）
         /// </summary>
-        [JsonProperty("ErrorReason")]
+        [Newtonsoft.Json.JsonProperty("ErrorReason")]
         public string ErrorReason{ get; set; }
 
         /// <summary>
         /// 创建者信息
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public StandardUserInfo Creator{ get; set; }
 
         /// <summary>
         /// 创建时间，毫秒时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间，毫秒时间戳
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 当前用户是否拥有该工作空间的访问权限
         /// </summary>
-        [JsonProperty("HasAccess")]
+        [Newtonsoft.Json.JsonProperty("HasAccess")]
         public bool? HasAccess{ get; set; }
 
 

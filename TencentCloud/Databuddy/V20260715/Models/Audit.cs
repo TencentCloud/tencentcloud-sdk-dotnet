@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Audit : AbstractModel
+    public class Audit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建者。注意：此字段可能返回null，表示取不到有效值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 创建时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 最后修改者。注意：此字段可能返回null，表示取不到有效值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastModifier")]
+        [Newtonsoft.Json.JsonProperty("LastModifier")]
         public string LastModifier{ get; set; }
 
         /// <summary>
         /// 最后修改时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastModifiedAt")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedAt")]
         public string LastModifiedAt{ get; set; }
 
         /// <summary>
         /// 创建者名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatorName")]
+        [Newtonsoft.Json.JsonProperty("CreatorName")]
         public string CreatorName{ get; set; }
 
         /// <summary>
         /// 最后修改者名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastModifierName")]
+        [Newtonsoft.Json.JsonProperty("LastModifierName")]
         public string LastModifierName{ get; set; }
 
 

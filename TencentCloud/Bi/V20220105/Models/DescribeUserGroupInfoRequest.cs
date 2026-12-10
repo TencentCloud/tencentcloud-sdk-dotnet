@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserGroupInfoRequest : AbstractModel
+    public class DescribeUserGroupInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户组id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

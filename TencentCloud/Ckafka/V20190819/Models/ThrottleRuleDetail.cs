@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThrottleRuleDetail : AbstractModel
+    public class ThrottleRuleDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>限流规则标识</p>
         /// </summary>
-        [JsonProperty("ThrottleRuleId")]
+        [Newtonsoft.Json.JsonProperty("ThrottleRuleId")]
         public ulong? ThrottleRuleId{ get; set; }
 
         /// <summary>
         /// <p>限流类型</p><p>枚举值：</p><ul><li>1： 用户/客户端限流</li><li>2： 消费组限流</li><li>3： topic限流</li></ul>
         /// </summary>
-        [JsonProperty("ThrottleType")]
+        [Newtonsoft.Json.JsonProperty("ThrottleType")]
         public long? ThrottleType{ get; set; }
 
         /// <summary>
         /// <p>客户端id</p>
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>消费限流值,单位MB/s</p>
         /// </summary>
-        [JsonProperty("ConsumeThrottle")]
+        [Newtonsoft.Json.JsonProperty("ConsumeThrottle")]
         public ulong? ConsumeThrottle{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>topic名称</p>
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// <p>topicId</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
 

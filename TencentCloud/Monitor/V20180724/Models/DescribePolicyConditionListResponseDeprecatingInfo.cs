@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListResponseDeprecatingInfo : AbstractModel
+    public class DescribePolicyConditionListResponseDeprecatingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否隐藏</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Hidden")]
+        [Newtonsoft.Json.JsonProperty("Hidden")]
         public bool? Hidden{ get; set; }
 
         /// <summary>
         /// <p>新视图名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NewViewNames")]
+        [Newtonsoft.Json.JsonProperty("NewViewNames")]
         public string[] NewViewNames{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

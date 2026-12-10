@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTokenPlanRequest : AbstractModel
+    public class DescribeTokenPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 套餐 ID。可通过 DescribeTokenPlanList 接口获取。
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
 

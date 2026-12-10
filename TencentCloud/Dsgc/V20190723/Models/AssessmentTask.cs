@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssessmentTask : AbstractModel
+    public class AssessmentTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评估任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 评估任务的自增ID
         /// </summary>
-        [JsonProperty("TaskUid")]
+        [Newtonsoft.Json.JsonProperty("TaskUid")]
         public long? TaskUid{ get; set; }
 
         /// <summary>
         /// 评估任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 业务名称
         /// </summary>
-        [JsonProperty("BusinessName")]
+        [Newtonsoft.Json.JsonProperty("BusinessName")]
         public string BusinessName{ get; set; }
 
         /// <summary>
         /// 业务所属部门
         /// </summary>
-        [JsonProperty("BusinessDept")]
+        [Newtonsoft.Json.JsonProperty("BusinessDept")]
         public string BusinessDept{ get; set; }
 
         /// <summary>
         /// 业务负责人
         /// </summary>
-        [JsonProperty("BusinessOwner")]
+        [Newtonsoft.Json.JsonProperty("BusinessOwner")]
         public string BusinessOwner{ get; set; }
 
         /// <summary>
         /// 评估模板Id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 评估模板名称
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 分类分级模板Id
         /// </summary>
-        [JsonProperty("ComplianceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceGroupId")]
         public long? ComplianceGroupId{ get; set; }
 
         /// <summary>
         /// 分类分级模板名称
         /// </summary>
-        [JsonProperty("ComplianceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ComplianceGroupName")]
         public string ComplianceGroupName{ get; set; }
 
         /// <summary>
         /// 评估项数量
         /// </summary>
-        [JsonProperty("ControlItemCount")]
+        [Newtonsoft.Json.JsonProperty("ControlItemCount")]
         public long? ControlItemCount{ get; set; }
 
         /// <summary>
         /// 风险项数量（仅状态为finished的风险项不计入总数，其余状态均算入该数量）
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public long? RiskCount{ get; set; }
 
         /// <summary>
         /// 评估任务完成时间
         /// </summary>
-        [JsonProperty("FinishedTime")]
+        [Newtonsoft.Json.JsonProperty("FinishedTime")]
         public string FinishedTime{ get; set; }
 
         /// <summary>
         /// 评估任务发起时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 评估状态。(waiting待评估，processing评估中, , finished已评估, failed评估失败)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 待处理各等级风险项信息
         /// </summary>
-        [JsonProperty("RiskCountInfoList")]
+        [Newtonsoft.Json.JsonProperty("RiskCountInfoList")]
         public RiskCountInfo[] RiskCountInfoList{ get; set; }
 
         /// <summary>
         /// 数据源信息
         /// </summary>
-        [JsonProperty("DiscoveryCondition")]
+        [Newtonsoft.Json.JsonProperty("DiscoveryCondition")]
         public DiscoveryCondition DiscoveryCondition{ get; set; }
 
         /// <summary>
         /// 评估任务失败信息
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
         /// <summary>
         /// 模板主键id
         /// </summary>
-        [JsonProperty("TemplateUid")]
+        [Newtonsoft.Json.JsonProperty("TemplateUid")]
         public long? TemplateUid{ get; set; }
 
         /// <summary>
         /// 进度百分比
         /// </summary>
-        [JsonProperty("ProgressPercent")]
+        [Newtonsoft.Json.JsonProperty("ProgressPercent")]
         public long? ProgressPercent{ get; set; }
 
 

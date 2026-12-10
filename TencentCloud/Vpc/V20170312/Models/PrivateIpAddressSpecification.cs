@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivateIpAddressSpecification : AbstractModel
+    public class PrivateIpAddressSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内网IP地址。
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
         /// <summary>
         /// 是否是主IP。
         /// </summary>
-        [JsonProperty("Primary")]
+        [Newtonsoft.Json.JsonProperty("Primary")]
         public bool? Primary{ get; set; }
 
         /// <summary>
         /// 公网IP地址。
         /// </summary>
-        [JsonProperty("PublicIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddress")]
         public string PublicIpAddress{ get; set; }
 
         /// <summary>
         /// EIP实例ID，例如：eip-11112222。
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
         /// 内网IP描述信息。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 公网IP是否被封堵。
         /// </summary>
-        [JsonProperty("IsWanIpBlocked")]
+        [Newtonsoft.Json.JsonProperty("IsWanIpBlocked")]
         public bool? IsWanIpBlocked{ get; set; }
 
         /// <summary>
@@ -67,13 +65,13 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// DELETING：删除中
         /// AVAILABLE：可用的
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// IP服务质量等级，可选值：PT（云金）、AU（云银）、AG(云铜）、DEFAULT（默认）。
         /// </summary>
-        [JsonProperty("QosLevel")]
+        [Newtonsoft.Json.JsonProperty("QosLevel")]
         public string QosLevel{ get; set; }
 
 

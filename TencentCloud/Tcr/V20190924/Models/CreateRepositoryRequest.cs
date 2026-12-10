@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRepositoryRequest : AbstractModel
+    public class CreateRepositoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Tcr.V20190924.Models
         /// 1. 长度需 ​大于2且小于245个字符 
         /// 2. 仅允许小写字母、数字及符号 . _ -
         /// </summary>
-        [JsonProperty("RepositoryName")]
+        [Newtonsoft.Json.JsonProperty("RepositoryName")]
         public string RepositoryName{ get; set; }
 
         /// <summary>
         /// 仓库简短描述
         /// </summary>
-        [JsonProperty("BriefDescription")]
+        [Newtonsoft.Json.JsonProperty("BriefDescription")]
         public string BriefDescription{ get; set; }
 
         /// <summary>
         /// 仓库详细描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

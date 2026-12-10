@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SqlGatewayItem : AbstractModel
+    public class SqlGatewayItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>唯一标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SerialId")]
+        [Newtonsoft.Json.JsonProperty("SerialId")]
         public string SerialId{ get; set; }
 
         /// <summary>
         /// <p>Flink内核版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlinkVersion")]
+        [Newtonsoft.Json.JsonProperty("FlinkVersion")]
         public string FlinkVersion{ get; set; }
 
         /// <summary>
         /// <p>状态，1.停止 2. 开启中 3. 开启 4. 开启失败 5. 停止中</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>创建人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatorUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUin")]
         public string CreatorUin{ get; set; }
 
         /// <summary>
         /// <p>引用资源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceRefs")]
+        [Newtonsoft.Json.JsonProperty("ResourceRefs")]
         public GatewayRefItem[] ResourceRefs{ get; set; }
 
         /// <summary>
         /// <p>Cu规格</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CuSpec")]
+        [Newtonsoft.Json.JsonProperty("CuSpec")]
         public float? CuSpec{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>配置参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
         /// <p>Cpu</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public float? Cpu{ get; set; }
 
         /// <summary>
         /// <p>Mem</p>
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public float? Mem{ get; set; }
 
         /// <summary>
         /// <p>jdk版本</p>
         /// </summary>
-        [JsonProperty("JdkVersion")]
+        [Newtonsoft.Json.JsonProperty("JdkVersion")]
         public string JdkVersion{ get; set; }
 
         /// <summary>
         /// <p>session id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionClusterId")]
+        [Newtonsoft.Json.JsonProperty("SessionClusterId")]
         public string SessionClusterId{ get; set; }
 
         /// <summary>
         /// <p>pg用户名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PgUser")]
+        [Newtonsoft.Json.JsonProperty("PgUser")]
         public string PgUser{ get; set; }
 
         /// <summary>
         /// <p>协议</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Endpoints")]
+        [Newtonsoft.Json.JsonProperty("Endpoints")]
         public SqlGatewayEndpoint[] Endpoints{ get; set; }
 
 

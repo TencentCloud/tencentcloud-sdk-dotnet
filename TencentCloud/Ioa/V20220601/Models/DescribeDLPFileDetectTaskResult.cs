@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDLPFileDetectTaskResult : AbstractModel
+    public class DescribeDLPFileDetectTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 提交任务时的文件md5
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// 提交任务时的文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 检测执行状态：0未执行 1等待执行 2执行中 3执行失败 4执行完成 
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
@@ -70,13 +68,13 @@ namespace TencentCloud.Ioa.V20220601.Models
         ///     OperateTime 文件操作时间
         ///     Url 文件下载Url
         /// </summary>
-        [JsonProperty("DetectResult")]
+        [Newtonsoft.Json.JsonProperty("DetectResult")]
         public string DetectResult{ get; set; }
 
         /// <summary>
         /// 检测执行状态描述
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

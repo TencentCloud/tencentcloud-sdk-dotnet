@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RealtimeTaskInstanceVO : AbstractModel
+    public class RealtimeTaskInstanceVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例生成时间</p>
         /// </summary>
-        [JsonProperty("InstanceDate")]
+        [Newtonsoft.Json.JsonProperty("InstanceDate")]
         public string InstanceDate{ get; set; }
 
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("RunningOrderId")]
+        [Newtonsoft.Json.JsonProperty("RunningOrderId")]
         public long? RunningOrderId{ get; set; }
 
 

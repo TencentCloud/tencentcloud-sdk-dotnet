@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Targets : AbstractModel
+    public class Targets : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 在线数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Up")]
+        [Newtonsoft.Json.JsonProperty("Up")]
         public ulong? Up{ get; set; }
 
         /// <summary>
         /// 不在线数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Down")]
+        [Newtonsoft.Json.JsonProperty("Down")]
         public ulong? Down{ get; set; }
 
         /// <summary>
         /// 未知状态数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Unknown")]
+        [Newtonsoft.Json.JsonProperty("Unknown")]
         public ulong? Unknown{ get; set; }
 
 

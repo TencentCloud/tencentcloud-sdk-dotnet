@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOsInfoRequest : AbstractModel
+    public class DescribeOsInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备类型代号。 可以从DescribeDeviceClass查询设备类型列表
         /// </summary>
-        [JsonProperty("DeviceClassCode")]
+        [Newtonsoft.Json.JsonProperty("DeviceClassCode")]
         public string DeviceClassCode{ get; set; }
 
 

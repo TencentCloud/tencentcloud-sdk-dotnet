@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CategoryRule : AbstractModel
+    public class CategoryRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分类id
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public ulong? CategoryId{ get; set; }
 
         /// <summary>
         /// 规则id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 级别id
         /// </summary>
-        [JsonProperty("LevelId")]
+        [Newtonsoft.Json.JsonProperty("LevelId")]
         public ulong? LevelId{ get; set; }
 
         /// <summary>
         /// 级别名称
         /// </summary>
-        [JsonProperty("LevelName")]
+        [Newtonsoft.Json.JsonProperty("LevelName")]
         public string LevelName{ get; set; }
 
         /// <summary>
         /// 分类规则绑定关系id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 别名ID
         /// </summary>
-        [JsonProperty("AliasRuleId")]
+        [Newtonsoft.Json.JsonProperty("AliasRuleId")]
         public long? AliasRuleId{ get; set; }
 
         /// <summary>
         /// 别名规则名称
         /// </summary>
-        [JsonProperty("AliasRuleName")]
+        [Newtonsoft.Json.JsonProperty("AliasRuleName")]
         public string AliasRuleName{ get; set; }
 
         /// <summary>
         /// 各类分类分级规则数量
         /// </summary>
-        [JsonProperty("RuleEffectItems")]
+        [Newtonsoft.Json.JsonProperty("RuleEffectItems")]
         public RuleEffectItem[] RuleEffectItems{ get; set; }
 
         /// <summary>
         /// 规则状态
         /// </summary>
-        [JsonProperty("RuleStatus")]
+        [Newtonsoft.Json.JsonProperty("RuleStatus")]
         public long? RuleStatus{ get; set; }
 
 

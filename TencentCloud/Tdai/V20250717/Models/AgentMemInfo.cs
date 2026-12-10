@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentMemInfo : AbstractModel
+    public class AgentMemInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Memory实例ID</p>
         /// </summary>
-        [JsonProperty("MemInstanceId")]
+        [Newtonsoft.Json.JsonProperty("MemInstanceId")]
         public string MemInstanceId{ get; set; }
 
         /// <summary>
         /// <p>1=active, 0=disabled（软删/关闭/下线历史行）</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>0=待安装,1=成功,2=失败待重试,3=开启中,4=关闭中/已关闭</p>
         /// </summary>
-        [JsonProperty("InstallStatus")]
+        [Newtonsoft.Json.JsonProperty("InstallStatus")]
         public long? InstallStatus{ get; set; }
 
         /// <summary>
         /// <p>creating/online/isolated/error/</p>
         /// </summary>
-        [JsonProperty("MemStatus")]
+        [Newtonsoft.Json.JsonProperty("MemStatus")]
         public string MemStatus{ get; set; }
 
 

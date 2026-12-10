@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationRequest : AbstractModel
+    public class ModifyApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public ulong? ApplicationId{ get; set; }
 
         /// <summary>
         /// 应用名
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// 包名
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// Windows 进程名
         /// </summary>
-        [JsonProperty("WinProcessName")]
+        [Newtonsoft.Json.JsonProperty("WinProcessName")]
         public string WinProcessName{ get; set; }
 
         /// <summary>
         /// Mac 进程名
         /// </summary>
-        [JsonProperty("MacBundleId")]
+        [Newtonsoft.Json.JsonProperty("MacBundleId")]
         public string MacBundleId{ get; set; }
 
         /// <summary>
         /// 要追加的web域名列表
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
 

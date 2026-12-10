@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInputSRTSettings : AbstractModel
+    public class DescribeInputSRTSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SRT模式。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 流Id。
         /// </summary>
-        [JsonProperty("StreamId")]
+        [Newtonsoft.Json.JsonProperty("StreamId")]
         public string StreamId{ get; set; }
 
         /// <summary>
         /// 延迟。
         /// </summary>
-        [JsonProperty("Latency")]
+        [Newtonsoft.Json.JsonProperty("Latency")]
         public long? Latency{ get; set; }
 
         /// <summary>
         /// 接收延迟。
         /// </summary>
-        [JsonProperty("RecvLatency")]
+        [Newtonsoft.Json.JsonProperty("RecvLatency")]
         public long? RecvLatency{ get; set; }
 
         /// <summary>
         /// 对端延迟。
         /// </summary>
-        [JsonProperty("PeerLatency")]
+        [Newtonsoft.Json.JsonProperty("PeerLatency")]
         public long? PeerLatency{ get; set; }
 
         /// <summary>
         /// 对端空闲超时时间。
         /// </summary>
-        [JsonProperty("PeerIdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("PeerIdleTimeout")]
         public long? PeerIdleTimeout{ get; set; }
 
         /// <summary>
         /// 解密密钥。
         /// </summary>
-        [JsonProperty("Passphrase")]
+        [Newtonsoft.Json.JsonProperty("Passphrase")]
         public string Passphrase{ get; set; }
 
         /// <summary>
         /// 密钥长度。
         /// </summary>
-        [JsonProperty("PbKeyLen")]
+        [Newtonsoft.Json.JsonProperty("PbKeyLen")]
         public long? PbKeyLen{ get; set; }
 
         /// <summary>
         /// SRT对端地址。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceAddresses")]
+        [Newtonsoft.Json.JsonProperty("SourceAddresses")]
         public SRTSourceAddressResp[] SourceAddresses{ get; set; }
 
         /// <summary>
         /// FEC  设置
         /// </summary>
-        [JsonProperty("FEC")]
+        [Newtonsoft.Json.JsonProperty("FEC")]
         public SRTFECSimpleOptions FEC{ get; set; }
 
 

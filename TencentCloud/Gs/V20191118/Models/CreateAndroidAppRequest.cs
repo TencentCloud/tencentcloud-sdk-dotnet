@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAndroidAppRequest : AbstractModel
+    public class CreateAndroidAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓应用名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 用户 Id
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 应用模式（NORMAL : 普通模式、只支持 apk 文件上传，为默认值；ADVANCED : 高级模式、只支持上传 tgz 文件 和 自定义 shell 命令执行）
         /// </summary>
-        [JsonProperty("AppMode")]
+        [Newtonsoft.Json.JsonProperty("AppMode")]
         public string AppMode{ get; set; }
 
 

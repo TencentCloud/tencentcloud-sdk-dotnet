@@ -17,142 +17,140 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMachineGeneralResponse : AbstractModel
+    public class DescribeMachineGeneralResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产总数</p>
         /// </summary>
-        [JsonProperty("MachineCnt")]
+        [Newtonsoft.Json.JsonProperty("MachineCnt")]
         public ulong? MachineCnt{ get; set; }
 
         /// <summary>
         /// <p>腾讯云服务商机器数</p>
         /// </summary>
-        [JsonProperty("TencentCloudMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("TencentCloudMachineCnt")]
         [System.Obsolete]
         public ulong? TencentCloudMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>阿里云服务商机器数</p>
         /// </summary>
-        [JsonProperty("AliCloudMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("AliCloudMachineCnt")]
         [System.Obsolete]
         public ulong? AliCloudMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>百度云服务商机器数</p>
         /// </summary>
-        [JsonProperty("BaiduCloudMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("BaiduCloudMachineCnt")]
         [System.Obsolete]
         public ulong? BaiduCloudMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>IDC机器数</p>
         /// </summary>
-        [JsonProperty("IDCMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("IDCMachineCnt")]
         [System.Obsolete]
         public ulong? IDCMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>其他云服务商机器数</p>
         /// </summary>
-        [JsonProperty("OtherCloudMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("OtherCloudMachineCnt")]
         [System.Obsolete]
         public ulong? OtherCloudMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>已防护机器数</p>
         /// </summary>
-        [JsonProperty("ProtectMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("ProtectMachineCnt")]
         public ulong? ProtectMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>已防护基础版机器数</p>
         /// </summary>
-        [JsonProperty("BaseMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("BaseMachineCnt")]
         public ulong? BaseMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>已防护专业版机器数</p>
         /// </summary>
-        [JsonProperty("SpecialtyMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("SpecialtyMachineCnt")]
         public ulong? SpecialtyMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>已防护旗舰版机器数</p>
         /// </summary>
-        [JsonProperty("FlagshipMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("FlagshipMachineCnt")]
         public ulong? FlagshipMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>存在风险的机器数</p>
         /// </summary>
-        [JsonProperty("RiskMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskMachineCnt")]
         public ulong? RiskMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>比较昨日风险机器数</p>
         /// </summary>
-        [JsonProperty("CompareYesterdayRiskMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("CompareYesterdayRiskMachineCnt")]
         public long? CompareYesterdayRiskMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>比较昨日未防护机器数</p>
         /// </summary>
-        [JsonProperty("CompareYesterdayNotProtectMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("CompareYesterdayNotProtectMachineCnt")]
         public long? CompareYesterdayNotProtectMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>比较昨日即将到期的机器数</p>
         /// </summary>
-        [JsonProperty("CompareYesterdayDeadlineMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("CompareYesterdayDeadlineMachineCnt")]
         public long? CompareYesterdayDeadlineMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>即将到期的机器数</p>
         /// </summary>
-        [JsonProperty("DeadlineMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("DeadlineMachineCnt")]
         public ulong? DeadlineMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>未防护机器数</p>
         /// </summary>
-        [JsonProperty("NotProtectMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("NotProtectMachineCnt")]
         public ulong? NotProtectMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>已防护轻量机器数（Lighthouse机器）</p>
         /// </summary>
-        [JsonProperty("LHGeneralDiscountCnt")]
+        [Newtonsoft.Json.JsonProperty("LHGeneralDiscountCnt")]
         public ulong? LHGeneralDiscountCnt{ get; set; }
 
         /// <summary>
         /// <p>比较昨日新增的主机数</p>
         /// </summary>
-        [JsonProperty("CompareYesterdayMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("CompareYesterdayMachineCnt")]
         public long? CompareYesterdayMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>自动清理时间,最大720小时,最小0, 默认0 ,0=关闭</p>
         /// </summary>
-        [JsonProperty("MachineDestroyAfterOfflineHours")]
+        [Newtonsoft.Json.JsonProperty("MachineDestroyAfterOfflineHours")]
         public ulong? MachineDestroyAfterOfflineHours{ get; set; }
 
         /// <summary>
         /// <p>云服务器类型数组</p>
         /// </summary>
-        [JsonProperty("CloudFrom")]
+        [Newtonsoft.Json.JsonProperty("CloudFrom")]
         public CloudFromCnt[] CloudFrom{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

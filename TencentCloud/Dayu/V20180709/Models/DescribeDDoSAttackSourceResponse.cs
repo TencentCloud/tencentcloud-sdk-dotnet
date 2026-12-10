@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDDoSAttackSourceResponse : AbstractModel
+    public class DescribeDDoSAttackSourceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总攻击源条数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 攻击源列表
         /// </summary>
-        [JsonProperty("AttackSourceList")]
+        [Newtonsoft.Json.JsonProperty("AttackSourceList")]
         public DDoSAttackSourceRecord[] AttackSourceList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

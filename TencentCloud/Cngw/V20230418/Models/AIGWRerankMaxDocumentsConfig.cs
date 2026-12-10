@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWRerankMaxDocumentsConfig : AbstractModel
+    public class AIGWRerankMaxDocumentsConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>启用最大文档数限制</p>
         /// </summary>
-        [JsonProperty("EnableMaxDocuments")]
+        [Newtonsoft.Json.JsonProperty("EnableMaxDocuments")]
         public bool? EnableMaxDocuments{ get; set; }
 
         /// <summary>
         /// <p>Rerank场景最大文档数限制</p>
         /// </summary>
-        [JsonProperty("MaxDocumentValue")]
+        [Newtonsoft.Json.JsonProperty("MaxDocumentValue")]
         public long? MaxDocumentValue{ get; set; }
 
 

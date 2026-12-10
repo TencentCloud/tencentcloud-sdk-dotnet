@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageInfo : AbstractModel
+    public class ImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片名称。
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// 用户自定义的内容。
         /// </summary>
-        [JsonProperty("CustomContent")]
+        [Newtonsoft.Json.JsonProperty("CustomContent")]
         public string CustomContent{ get; set; }
 
         /// <summary>
         /// 图片自定义标签，JSON格式。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
         /// <summary>
         /// 图片名称。
         /// </summary>
-        [JsonProperty("PicName")]
+        [Newtonsoft.Json.JsonProperty("PicName")]
         public string PicName{ get; set; }
 
         /// <summary>
         /// 相似度。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
 

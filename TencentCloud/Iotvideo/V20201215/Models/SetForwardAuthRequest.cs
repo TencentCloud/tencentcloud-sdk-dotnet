@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideo.V20201215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetForwardAuthRequest : AbstractModel
+    public class SetForwardAuthRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 控制台Skey
         /// </summary>
-        [JsonProperty("Skey")]
+        [Newtonsoft.Json.JsonProperty("Skey")]
         public string Skey{ get; set; }
 
         /// <summary>
         /// 消息队列类型  0.CMQ 1.CKafka
         /// </summary>
-        [JsonProperty("QueueType")]
+        [Newtonsoft.Json.JsonProperty("QueueType")]
         public ulong? QueueType{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaveDeviceGroupRes : AbstractModel
+    public class SaveDeviceGroupRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 保存or修改设备分组回包信息
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOutputSRTSettings : AbstractModel
+    public class CreateOutputSRTSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转推的目标地址，当Mode为CALLER时必填，且只能填1组。
         /// </summary>
-        [JsonProperty("Destinations")]
+        [Newtonsoft.Json.JsonProperty("Destinations")]
         public CreateOutputSRTSettingsDestinations[] Destinations{ get; set; }
 
         /// <summary>
         /// 转推SRT的流Id，可选大小写字母、数字和特殊字符（.#!:&,=_-），长度为0~512。
         /// </summary>
-        [JsonProperty("StreamId")]
+        [Newtonsoft.Json.JsonProperty("StreamId")]
         public string StreamId{ get; set; }
 
         /// <summary>
         /// 转推SRT的延迟，默认120，单位ms，范围为[0, 3000]。此参数同时设置了发送方和接收方的延迟（recvlatency和peerlatency）为相同的值。建议配置为至少3倍RTT，以确保在网络拥塞时能够有效处理数据包的重传和确认
         /// </summary>
-        [JsonProperty("Latency")]
+        [Newtonsoft.Json.JsonProperty("Latency")]
         public long? Latency{ get; set; }
 
         /// <summary>
         /// 转推SRT的接收延迟，默认120，单位ms，范围为[0, 3000]。 此参数表示接收方用于缓存数据包的时间长度
         /// </summary>
-        [JsonProperty("RecvLatency")]
+        [Newtonsoft.Json.JsonProperty("RecvLatency")]
         public long? RecvLatency{ get; set; }
 
         /// <summary>
         /// 转推SRT的对端延迟，默认120，单位ms，范围为[0, 3000]。 此参数由发送方设置，用于告知接收方其期望的延迟缓冲时间
         /// </summary>
-        [JsonProperty("PeerLatency")]
+        [Newtonsoft.Json.JsonProperty("PeerLatency")]
         public long? PeerLatency{ get; set; }
 
         /// <summary>
         /// 转推SRT的对端空闲超时时间，默认5000，单位ms，范围为[1000, 10000]。 如果连接在设定的超时时间内没有活动，将会被关闭
         /// </summary>
-        [JsonProperty("PeerIdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("PeerIdleTimeout")]
         public long? PeerIdleTimeout{ get; set; }
 
         /// <summary>
         /// 转推SRT的加密密钥，默认为空，表示不加密。只可填ascii码值，长度为[10, 79]。
         /// </summary>
-        [JsonProperty("Passphrase")]
+        [Newtonsoft.Json.JsonProperty("Passphrase")]
         public string Passphrase{ get; set; }
 
         /// <summary>
         /// 转推SRT的密钥长度，默认为0，可选[0|16|24|32]。
         /// </summary>
-        [JsonProperty("PbKeyLen")]
+        [Newtonsoft.Json.JsonProperty("PbKeyLen")]
         public long? PbKeyLen{ get; set; }
 
         /// <summary>
         /// SRT模式，可选[LISTENER|CALLER]，默认为CALLER。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// SRT FEC 设置
         /// </summary>
-        [JsonProperty("FEC")]
+        [Newtonsoft.Json.JsonProperty("FEC")]
         public SRTFECFullOptions FEC{ get; set; }
 
 

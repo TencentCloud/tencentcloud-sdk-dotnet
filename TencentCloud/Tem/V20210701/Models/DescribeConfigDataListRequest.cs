@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConfigDataListRequest : AbstractModel
+    public class DescribeConfigDataListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境 ID
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 来源渠道
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// 查询游标
         /// </summary>
-        [JsonProperty("ContinueToken")]
+        [Newtonsoft.Json.JsonProperty("ContinueToken")]
         public string ContinueToken{ get; set; }
 
         /// <summary>
         /// 分页 limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

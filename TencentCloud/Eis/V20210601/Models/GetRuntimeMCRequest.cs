@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Eis.V20210601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetRuntimeMCRequest : AbstractModel
+    public class GetRuntimeMCRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境id
         /// </summary>
-        [JsonProperty("RuntimeId")]
+        [Newtonsoft.Json.JsonProperty("RuntimeId")]
         public long? RuntimeId{ get; set; }
 
         /// <summary>
         /// 环境地域
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 环境运行类型：0:运行时类型、1:api类型
         /// </summary>
-        [JsonProperty("RuntimeClass")]
+        [Newtonsoft.Json.JsonProperty("RuntimeClass")]
         public long? RuntimeClass{ get; set; }
 
 

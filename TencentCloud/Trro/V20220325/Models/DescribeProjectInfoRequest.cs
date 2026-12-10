@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectInfoRequest : AbstractModel
+    public class DescribeProjectInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标项目ID，必填参数
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

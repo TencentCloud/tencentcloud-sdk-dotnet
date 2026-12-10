@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCodeTemplateRequest : AbstractModel
+    public class UpdateCodeTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 模版id
         /// </summary>
-        [JsonProperty("CodeTemplateId")]
+        [Newtonsoft.Json.JsonProperty("CodeTemplateId")]
         public string CodeTemplateId{ get; set; }
 
         /// <summary>
         /// 模版名	
         /// </summary>
-        [JsonProperty("CodeTemplateName")]
+        [Newtonsoft.Json.JsonProperty("CodeTemplateName")]
         public string CodeTemplateName{ get; set; }
 
         /// <summary>
         /// 责任人列表
         /// </summary>
-        [JsonProperty("InChargeId")]
+        [Newtonsoft.Json.JsonProperty("InChargeId")]
         public string InChargeId{ get; set; }
 
         /// <summary>
         /// 责任人名称
         /// </summary>
-        [JsonProperty("InCharge")]
+        [Newtonsoft.Json.JsonProperty("InCharge")]
         public string InCharge{ get; set; }
 
         /// <summary>
         /// 扩展属性
         /// </summary>
-        [JsonProperty("Ext")]
+        [Newtonsoft.Json.JsonProperty("Ext")]
         public TaskExtDsVO Ext{ get; set; }
 
         /// <summary>
         /// 执行机ip
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
         /// 资源组id
         /// </summary>
-        [JsonProperty("ResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroup")]
         public string ResourceGroup{ get; set; }
 
         /// <summary>
         /// 模版描述	
         /// </summary>
-        [JsonProperty("CodeTemplateDesc")]
+        [Newtonsoft.Json.JsonProperty("CodeTemplateDesc")]
         public string CodeTemplateDesc{ get; set; }
 
         /// <summary>
         /// 请求来源，WEB 前端；CLIENT 客户端
         /// </summary>
-        [JsonProperty("RequestFromSource")]
+        [Newtonsoft.Json.JsonProperty("RequestFromSource")]
         public string RequestFromSource{ get; set; }
 
         /// <summary>
         /// 脚本是否发生变化
         /// </summary>
-        [JsonProperty("ScriptChange")]
+        [Newtonsoft.Json.JsonProperty("ScriptChange")]
         public bool? ScriptChange{ get; set; }
 
         /// <summary>
         /// 转Base64的代码内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

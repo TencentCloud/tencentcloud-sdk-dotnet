@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SingleFieldPartitioning : AbstractModel
+    public class SingleFieldPartitioning : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分区字段
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
 

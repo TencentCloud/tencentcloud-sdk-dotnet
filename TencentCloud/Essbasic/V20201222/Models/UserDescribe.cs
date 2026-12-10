@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserDescribe : AbstractModel
+    public class UserDescribe : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 手机号，隐藏中间4位数字，用*代替
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 注册时间点 (UNIX时间戳)
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public long? CreatedOn{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 0 - 未实名；
         /// 1 - 通过实名
         /// </summary>
-        [JsonProperty("VerifyStatus")]
+        [Newtonsoft.Json.JsonProperty("VerifyStatus")]
         public long? VerifyStatus{ get; set; }
 
         /// <summary>
         /// 真实姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 实名认证通过时间 (UNIX时间戳)
         /// </summary>
-        [JsonProperty("VerifiedOn")]
+        [Newtonsoft.Json.JsonProperty("VerifiedOn")]
         public long? VerifiedOn{ get; set; }
 
         /// <summary>
@@ -71,13 +69,13 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// HOUSEHOLD_REGISTER - 户口本；
         /// TEMP_ID_CARD - 临时居民身份证
         /// </summary>
-        [JsonProperty("IdCardType")]
+        [Newtonsoft.Json.JsonProperty("IdCardType")]
         public string IdCardType{ get; set; }
 
         /// <summary>
         /// 身份证件号码 (脱敏)
         /// </summary>
-        [JsonProperty("IdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("IdCardNumber")]
         public string IdCardNumber{ get; set; }
 
 

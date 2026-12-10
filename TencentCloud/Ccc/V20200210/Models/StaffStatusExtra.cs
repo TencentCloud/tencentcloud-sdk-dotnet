@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaffStatusExtra : AbstractModel
+    public class StaffStatusExtra : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// im - 文本 | tel - 电话 | all - 全媒体
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// in - 呼入 | out - 呼出
         /// </summary>
-        [JsonProperty("Direct")]
+        [Newtonsoft.Json.JsonProperty("Direct")]
         public string Direct{ get; set; }
 
 

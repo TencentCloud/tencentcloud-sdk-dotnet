@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenLogRequest : AbstractModel
+    public class OpenLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID，例如：mssql-xjhsdj****。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>日志类型。</p><p>枚举值：</p><ul><li>auditLog： 审计日志</li></ul>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// <p>日志有效期, 单位：天。</p><p>枚举值：</p><ul><li>7：  7 天</li><li>30： 30 天</li></ul><p>默认值：7</p>
         /// </summary>
-        [JsonProperty("LogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LogExpireDay")]
         public long? LogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>高频日志有效期, 单位：天。</p><p>枚举值：</p><ul><li>7： 7天</li></ul><p>默认值：7</p>
         /// </summary>
-        [JsonProperty("HighLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("HighLogExpireDay")]
         public long? HighLogExpireDay{ get; set; }
 
 

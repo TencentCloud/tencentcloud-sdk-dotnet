@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportKeyPairRequest : AbstractModel
+    public class ImportKeyPairRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 密钥对名称，可由数字，字母和下划线组成，长度不超过25个字符。
         /// </summary>
-        [JsonProperty("KeyName")]
+        [Newtonsoft.Json.JsonProperty("KeyName")]
         public string KeyName{ get; set; }
 
         /// <summary>
         /// 密钥对创建后所属的[项目](https://cloud.tencent.com/document/product/378/10861)ID。<br>可以通过以下方式获取项目ID：<li>通过[项目列表](https://console.cloud.tencent.com/project)查询项目ID。</li><li>通过调用接口 [DescribeProjects](https://cloud.tencent.com/document/api/651/78725)，取返回信息中的 `projectId ` 获取项目ID。</li>如果是默认项目，直接填0就可以。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 密钥对的公钥内容，`OpenSSH RSA` 格式。
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
         /// 标签描述列表。通过指定该参数可以同时绑定标签到密钥对。
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
 

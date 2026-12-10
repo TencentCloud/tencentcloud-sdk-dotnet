@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetDomainAutoRenewRequest : AbstractModel
+    public class SetDomainAutoRenewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名实例ID
         /// 可通过[DescribeDomainNameList](https://cloud.tencent.com/document/api/242/48941)接口获取
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// 1：设置自动续费
         /// 2：设置到期后不续费
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public ulong? AutoRenew{ get; set; }
 
 

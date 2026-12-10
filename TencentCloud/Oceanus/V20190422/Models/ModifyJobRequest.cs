@@ -17,54 +17,58 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyJobRequest : AbstractModel
+    public class ModifyJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 作业Id
+        /// <p>作业Id</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
-        /// 作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名
+        /// <p>作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 描述
+        /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// 拖拽文件需传入此参数
+        /// <p>拖拽文件需传入此参数</p>
         /// </summary>
-        [JsonProperty("TargetFolderId")]
+        [Newtonsoft.Json.JsonProperty("TargetFolderId")]
         public string TargetFolderId{ get; set; }
 
         /// <summary>
-        /// 工作空间 SerialId
+        /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
-        /// 作业描述
+        /// <p>作业描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 停止持续告警
+        /// <p>停止持续告警</p>
         /// </summary>
-        [JsonProperty("ContinueAlarm")]
+        [Newtonsoft.Json.JsonProperty("ContinueAlarm")]
         public long? ContinueAlarm{ get; set; }
+
+        /// <summary>
+        /// <p>增量作业调度开关</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleEnabled")]
+        public long? ScheduleEnabled{ get; set; }
 
 
         /// <summary>
@@ -79,6 +83,7 @@ namespace TencentCloud.Oceanus.V20190422.Models
             this.SetParamSimple(map, prefix + "WorkSpaceId", this.WorkSpaceId);
             this.SetParamSimple(map, prefix + "Description", this.Description);
             this.SetParamSimple(map, prefix + "ContinueAlarm", this.ContinueAlarm);
+            this.SetParamSimple(map, prefix + "ScheduleEnabled", this.ScheduleEnabled);
         }
     }
 }

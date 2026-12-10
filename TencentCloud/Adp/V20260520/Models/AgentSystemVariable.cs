@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentSystemVariable : AbstractModel
+    public class AgentSystemVariable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>系统参数名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>对话历史轮数的配置；如果Input是系统变量中的“对话历史”时才使用；</p>
         /// </summary>
-        [JsonProperty("DialogHistoryLimit")]
+        [Newtonsoft.Json.JsonProperty("DialogHistoryLimit")]
         public long? DialogHistoryLimit{ get; set; }
 
 

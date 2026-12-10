@@ -17,123 +17,121 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourcePathTree : AbstractModel
+    public class ResourcePathTree : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 是否为叶子节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsLeaf")]
+        [Newtonsoft.Json.JsonProperty("IsLeaf")]
         public bool? IsLeaf{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 本地路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalPath")]
+        [Newtonsoft.Json.JsonProperty("LocalPath")]
         public string LocalPath{ get; set; }
 
         /// <summary>
         /// 远程路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RemotePath")]
+        [Newtonsoft.Json.JsonProperty("RemotePath")]
         public string RemotePath{ get; set; }
 
         /// <summary>
         /// 文件类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileExtensionType")]
+        [Newtonsoft.Json.JsonProperty("FileExtensionType")]
         public string FileExtensionType{ get; set; }
 
         /// <summary>
         /// 文件大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 文件MD5值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Md5Value")]
+        [Newtonsoft.Json.JsonProperty("Md5Value")]
         public string Md5Value{ get; set; }
 
         /// <summary>
         /// 文件拥有者名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
         /// <summary>
         /// 更新人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateUser")]
+        [Newtonsoft.Json.JsonProperty("UpdateUser")]
         public string UpdateUser{ get; set; }
 
         /// <summary>
         /// 文件更新人uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateUserId")]
+        [Newtonsoft.Json.JsonProperty("UpdateUserId")]
         public string UpdateUserId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// Cos存储桶名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosBucket")]
+        [Newtonsoft.Json.JsonProperty("CosBucket")]
         public string CosBucket{ get; set; }
 
         /// <summary>
         /// Cos地域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosRegion")]
+        [Newtonsoft.Json.JsonProperty("CosRegion")]
         public string CosRegion{ get; set; }
 
         /// <summary>
         /// 额外信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public string ExtraInfo{ get; set; }
 
 

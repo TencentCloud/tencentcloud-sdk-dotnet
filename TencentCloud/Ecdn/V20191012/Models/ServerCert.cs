@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerCert : AbstractModel
+    public class ServerCert : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务器证书id，当证书为腾讯云托管证书时必填。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// 服务器证书名称，当证书为腾讯云托管证书时必填。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CertName")]
+        [Newtonsoft.Json.JsonProperty("CertName")]
         public string CertName{ get; set; }
 
         /// <summary>
         /// 服务器证书信息，上传自有证书时必填，必须包含完整的证书链信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Certificate")]
+        [Newtonsoft.Json.JsonProperty("Certificate")]
         public string Certificate{ get; set; }
 
         /// <summary>
         /// 服务器密钥信息，上传自有证书时必填。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// 证书过期时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 证书颁发时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeployTime")]
+        [Newtonsoft.Json.JsonProperty("DeployTime")]
         public string DeployTime{ get; set; }
 
         /// <summary>
         /// 证书备注信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMappingResultsRequest : AbstractModel
+    public class DescribeMappingResultsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤条件，FilterKey 取值范围：AssetId，AssetIp，PrivateIp，Protocol，Service，OS，Process，Component，AssetType，Domain，Port，LastMappingTime，MappingType，Disposal，Vpc
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public AssetQueryFilter[] Filter{ get; set; }
 
         /// <summary>
         /// 排序条件，SortKey取值范围：CreateTime，LastMappingTime
         /// </summary>
-        [JsonProperty("Sorter")]
+        [Newtonsoft.Json.JsonProperty("Sorter")]
         public QuerySort[] Sorter{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public ulong? PageIndex{ get; set; }
 
         /// <summary>
         /// 页大小，默认大小20
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

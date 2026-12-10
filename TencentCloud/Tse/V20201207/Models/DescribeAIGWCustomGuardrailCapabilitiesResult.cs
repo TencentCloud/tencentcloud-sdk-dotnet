@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIGWCustomGuardrailCapabilitiesResult : AbstractModel
+    public class DescribeAIGWCustomGuardrailCapabilitiesResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>支持该能力的最低网关版本，当前为 3.9.6</p>
         /// </summary>
-        [JsonProperty("MinGatewayVersion")]
+        [Newtonsoft.Json.JsonProperty("MinGatewayVersion")]
         public string MinGatewayVersion{ get; set; }
 
         /// <summary>
         /// <p>支持绑定的业务资源类型</p>
         /// </summary>
-        [JsonProperty("SupportedResourceTypes")]
+        [Newtonsoft.Json.JsonProperty("SupportedResourceTypes")]
         public string[] SupportedResourceTypes{ get; set; }
 
         /// <summary>
         /// <p>当前控制面允许绑定的协议分类，以返回值为准；不表示每种协议变体均可用。目前不开放 Dify、Custom Agent、Legacy SSE MCP。</p>
         /// </summary>
-        [JsonProperty("SupportedProtocols")]
+        [Newtonsoft.Json.JsonProperty("SupportedProtocols")]
         public string[] SupportedProtocols{ get; set; }
 
         /// <summary>
         /// <p>当前允许配置的审核方向，仅 input（仅输入）和 both（输入加输出）。</p>
         /// </summary>
-        [JsonProperty("SupportedDirections")]
+        [Newtonsoft.Json.JsonProperty("SupportedDirections")]
         public string[] SupportedDirections{ get; set; }
 
         /// <summary>
         /// <p>是否支持流式请求与响应审核</p>
         /// </summary>
-        [JsonProperty("SupportsStreaming")]
+        [Newtonsoft.Json.JsonProperty("SupportsStreaming")]
         public bool? SupportsStreaming{ get; set; }
 
         /// <summary>
         /// <p>是否支持自定义审核响应字段映射</p>
         /// </summary>
-        [JsonProperty("SupportsFieldMapping")]
+        [Newtonsoft.Json.JsonProperty("SupportsFieldMapping")]
         public bool? SupportsFieldMapping{ get; set; }
 
         /// <summary>
         /// <p>系统默认拦截提示</p>
         /// </summary>
-        [JsonProperty("DefaultBlockMessage")]
+        [Newtonsoft.Json.JsonProperty("DefaultBlockMessage")]
         public string DefaultBlockMessage{ get; set; }
 
         /// <summary>
         /// <p>拦截提示最大字符数</p>
         /// </summary>
-        [JsonProperty("MaxBlockMessageLength")]
+        [Newtonsoft.Json.JsonProperty("MaxBlockMessageLength")]
         public long? MaxBlockMessageLength{ get; set; }
 
         /// <summary>
         /// <p>控制面公布的能力限制/默认值，不是当前请求可修改的配置对象，也不是逐个 DP 实时读取值。窗口大小、并发审核数等未作为策略 API 入参开放。</p>
         /// </summary>
-        [JsonProperty("Limits")]
+        [Newtonsoft.Json.JsonProperty("Limits")]
         public CustomGuardrailCapabilityLimits Limits{ get; set; }
 
 

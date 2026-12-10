@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FieldsInfo : AbstractModel
+    public class FieldsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户自定义的提取字段名。</p>
         /// </summary>
-        [JsonProperty("KeyName")]
+        [Newtonsoft.Json.JsonProperty("KeyName")]
         public string KeyName{ get; set; }
 
         /// <summary>
         /// <p>用户自定义的提取字段名的提示词。</p>
         /// </summary>
-        [JsonProperty("KeyPrompt")]
+        [Newtonsoft.Json.JsonProperty("KeyPrompt")]
         public string KeyPrompt{ get; set; }
 
         /// <summary>
         /// <p>出参字段对应的值。</p><p>注意：此字段可能返回 null，表示取不到有效值。</p>
         /// </summary>
-        [JsonProperty("KeyValue")]
+        [Newtonsoft.Json.JsonProperty("KeyValue")]
         public string KeyValue{ get; set; }
 
         /// <summary>
         /// <p>出参类型。</p><p>注：与入参对应同个值。</p>
         /// </summary>
-        [JsonProperty("KeyType")]
+        [Newtonsoft.Json.JsonProperty("KeyType")]
         public long? KeyType{ get; set; }
 
         /// <summary>
         /// <p>文本行坐标，以四个顶点坐标表示。</p><p>注：仅当入参EnableCoord不为null时生效，默认是false。</p>
         /// </summary>
-        [JsonProperty("Polygon")]
+        [Newtonsoft.Json.JsonProperty("Polygon")]
         public CoordList Polygon{ get; set; }
 
         /// <summary>
         /// <p>嵌套FieldsInfo结构，仅当KeyType=1时有效。</p>
         /// </summary>
-        [JsonProperty("SubItems")]
+        [Newtonsoft.Json.JsonProperty("SubItems")]
         public SubItemGroup[] SubItems{ get; set; }
 
 

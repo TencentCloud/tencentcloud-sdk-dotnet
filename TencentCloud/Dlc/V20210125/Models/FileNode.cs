@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileNode : AbstractModel
+    public class FileNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件/目录名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>节点类型：file 或 directory</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>文件大小（字节），目录为 null</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// <p>子节点列表（仅目录有效）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public FileNode[] Children{ get; set; }
 
         /// <summary>
         /// <p>文件最后修改时间（毫秒时间戳）</p><p>单位：ms</p>
         /// </summary>
-        [JsonProperty("LastModifyTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTime")]
         public long? LastModifyTime{ get; set; }
 
 

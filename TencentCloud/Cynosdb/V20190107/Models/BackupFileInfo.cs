@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupFileInfo : AbstractModel
+    public class BackupFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>快照文件ID，已废弃，请使用BackupId</p>
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public ulong? SnapshotId{ get; set; }
 
         /// <summary>
         /// <p>备份文件名</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>备份文件大小</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// <p>备份开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>备份完成时间</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>备份类型：snapshot，快照备份；logic，逻辑备份</p>
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// <p>备份方式：auto，自动备份；manual，手动备份</p>
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// <p>备份文件状态：success：备份成功；fail：备份失败；creating：备份文件创建中；deleting：备份文件删除中</p>
         /// </summary>
-        [JsonProperty("BackupStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupStatus")]
         public string BackupStatus{ get; set; }
 
         /// <summary>
         /// <p>备份文件时间</p>
         /// </summary>
-        [JsonProperty("SnapshotTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotTime")]
         public string SnapshotTime{ get; set; }
 
         /// <summary>
         /// <p>备份ID</p>
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public long? BackupId{ get; set; }
 
         /// <summary>
         /// <p>快照类型，可选值：full，全量；increment，增量</p>
         /// </summary>
-        [JsonProperty("SnapShotType")]
+        [Newtonsoft.Json.JsonProperty("SnapShotType")]
         public string SnapShotType{ get; set; }
 
         /// <summary>
         /// <p>备份文件备注</p>
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
         /// <summary>
         /// <p>备份文件所在地域</p>
         /// </summary>
-        [JsonProperty("ExistRegions")]
+        [Newtonsoft.Json.JsonProperty("ExistRegions")]
         public BackupRegionAndIds[] ExistRegions{ get; set; }
 
         /// <summary>
         /// <p>投递状态</p>
         /// </summary>
-        [JsonProperty("CopyStatus")]
+        [Newtonsoft.Json.JsonProperty("CopyStatus")]
         public string CopyStatus{ get; set; }
 
         /// <summary>
         /// <p>秘钥id</p>
         /// </summary>
-        [JsonProperty("EncryptKeyId")]
+        [Newtonsoft.Json.JsonProperty("EncryptKeyId")]
         public string EncryptKeyId{ get; set; }
 
         /// <summary>
         /// <p>秘钥地域</p>
         /// </summary>
-        [JsonProperty("EncryptRegion")]
+        [Newtonsoft.Json.JsonProperty("EncryptRegion")]
         public string EncryptRegion{ get; set; }
 
         /// <summary>
         /// <p>保险箱信息</p>
         /// </summary>
-        [JsonProperty("VaultInfos")]
+        [Newtonsoft.Json.JsonProperty("VaultInfos")]
         public VaultInfo[] VaultInfos{ get; set; }
 
         /// <summary>
         /// <p>备份周期策略</p>
         /// </summary>
-        [JsonProperty("BackupPeriodStrategy")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriodStrategy")]
         public string BackupPeriodStrategy{ get; set; }
 
 

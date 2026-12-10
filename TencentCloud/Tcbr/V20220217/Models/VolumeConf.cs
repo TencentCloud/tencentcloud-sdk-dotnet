@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolumeConf : AbstractModel
+    public class VolumeConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>存储类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>对象存储桶名称</p>
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// <p>存储连接地址</p>
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
         /// <p>存储连接用户密码</p>
         /// </summary>
-        [JsonProperty("KeyID")]
+        [Newtonsoft.Json.JsonProperty("KeyID")]
         public string KeyID{ get; set; }
 
         /// <summary>
         /// <p>存储挂载目的目录</p>
         /// </summary>
-        [JsonProperty("DstPath")]
+        [Newtonsoft.Json.JsonProperty("DstPath")]
         public string DstPath{ get; set; }
 
         /// <summary>
         /// <p>存储挂载源目录</p>
         /// </summary>
-        [JsonProperty("SrcPath")]
+        [Newtonsoft.Json.JsonProperty("SrcPath")]
         public string SrcPath{ get; set; }
 
         /// <summary>
         /// <p>cfs 实例ip</p>
         /// </summary>
-        [JsonProperty("MountIP")]
+        [Newtonsoft.Json.JsonProperty("MountIP")]
         public string MountIP{ get; set; }
 
         /// <summary>
         /// <p>默认读写</p>
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public bool? ReadOnly{ get; set; }
 
         /// <summary>
         /// <p>CFS 实例 ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

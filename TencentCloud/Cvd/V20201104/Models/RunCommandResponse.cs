@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunCommandResponse : AbstractModel
+    public class RunCommandResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>本次任务对应的任务ID。方便异步查询执行状态。</p>
         /// </summary>
-        [JsonProperty("InvokeId")]
+        [Newtonsoft.Json.JsonProperty("InvokeId")]
         public string InvokeId{ get; set; }
 
         /// <summary>
         /// <p>执行详细情况。WaitUntilDone为true，在接口返回时的执行状态。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public Invocation Detail{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

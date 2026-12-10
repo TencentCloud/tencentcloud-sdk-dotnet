@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetImageHostListRequest : AbstractModel
+    public class DescribeAssetImageHostListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤条件 支持ImageID,HostID
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AssetFilters[] Filters{ get; set; }
 
 

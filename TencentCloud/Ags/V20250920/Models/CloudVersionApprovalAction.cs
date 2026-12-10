@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudVersionApprovalAction : AbstractModel
+    public class CloudVersionApprovalAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>动作 ID。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public string ActionId{ get; set; }
 
         /// <summary>
         /// <p>动作类型。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// <p>动作发起者类型。USER 用户；SYSTEM 系统自动通过。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActorType")]
+        [Newtonsoft.Json.JsonProperty("ActorType")]
         public string ActorType{ get; set; }
 
         /// <summary>
         /// <p>发起者主账号 UIN。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActorUin")]
+        [Newtonsoft.Json.JsonProperty("ActorUin")]
         public string ActorUin{ get; set; }
 
         /// <summary>
         /// <p>发起者子账号 UIN。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActorSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("ActorSubAccountUin")]
         public string ActorSubAccountUin{ get; set; }
 
         /// <summary>
         /// <p>动作留言。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>发生时间。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>对应云 API 请求的 RequestId。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

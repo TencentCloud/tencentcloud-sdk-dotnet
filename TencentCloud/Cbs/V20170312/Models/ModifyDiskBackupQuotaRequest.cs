@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDiskBackupQuotaRequest : AbstractModel
+    public class ModifyDiskBackupQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘ID。可通过[DescribeDisks](/document/product/362/16315)接口查询。
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// 调整之后的云硬盘备份点配额。取值范围为1 ~ 1024。
         /// </summary>
-        [JsonProperty("DiskBackupQuota")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupQuota")]
         public ulong? DiskBackupQuota{ get; set; }
 
 

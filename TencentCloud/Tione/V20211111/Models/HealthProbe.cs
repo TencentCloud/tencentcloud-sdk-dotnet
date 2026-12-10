@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthProbe : AbstractModel
+    public class HealthProbe : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存活探针
         /// </summary>
-        [JsonProperty("LivenessProbe")]
+        [Newtonsoft.Json.JsonProperty("LivenessProbe")]
         public Probe LivenessProbe{ get; set; }
 
         /// <summary>
         /// 就绪探针
         /// </summary>
-        [JsonProperty("ReadinessProbe")]
+        [Newtonsoft.Json.JsonProperty("ReadinessProbe")]
         public Probe ReadinessProbe{ get; set; }
 
         /// <summary>
         /// 启动探针
         /// </summary>
-        [JsonProperty("StartupProbe")]
+        [Newtonsoft.Json.JsonProperty("StartupProbe")]
         public Probe StartupProbe{ get; set; }
 
 

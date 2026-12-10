@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateL4ListenersRequest : AbstractModel
+    public class CreateL4ListenersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID，可通过接口DescribeLoadBalancers查询。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 监听器信息数组，可以创建多个监听器。目前一个负载均衡下面最多允许创建50个监听器
         /// </summary>
-        [JsonProperty("ListenerSet")]
+        [Newtonsoft.Json.JsonProperty("ListenerSet")]
         public CreateL4Listener[] ListenerSet{ get; set; }
 
 

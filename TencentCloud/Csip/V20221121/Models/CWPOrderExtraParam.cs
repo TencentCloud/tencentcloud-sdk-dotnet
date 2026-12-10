@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CWPOrderExtraParam : AbstractModel
+    public class CWPOrderExtraParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// PostPay 按量计费
         /// Disposable 一次性交付
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// false 未验收
         /// true 已验收
         /// </summary>
-        [JsonProperty("DisposableStatus")]
+        [Newtonsoft.Json.JsonProperty("DisposableStatus")]
         public bool? DisposableStatus{ get; set; }
 
 

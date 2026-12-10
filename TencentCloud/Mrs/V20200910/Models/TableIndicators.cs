@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableIndicators : AbstractModel
+    public class TableIndicators : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目列表
         /// </summary>
-        [JsonProperty("Indicators")]
+        [Newtonsoft.Json.JsonProperty("Indicators")]
         public IndicatorItemV2[] Indicators{ get; set; }
 
         /// <summary>
         /// 采样标本
         /// </summary>
-        [JsonProperty("Sample")]
+        [Newtonsoft.Json.JsonProperty("Sample")]
         public BaseItem Sample{ get; set; }
 
 

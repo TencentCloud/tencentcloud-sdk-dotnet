@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{595222B7-5CB7-3D99-999E-AB13EC4D4012}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1550</VersionPrefix>
+    <VersionPrefix>3.0.1551</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -61,7 +61,10 @@
     <Compile Include="V20180608\Models\ApiKeyToken.cs" />
     <Compile Include="V20180608\Models\AssumeRoleForAllocatedEnvRequest.cs" />
     <Compile Include="V20180608\Models\AssumeRoleForAllocatedEnvResponse.cs" />
+    <Compile Include="V20180608\Models\AuthConfig.cs" />
     <Compile Include="V20180608\Models\AuthDomain.cs" />
+    <Compile Include="V20180608\Models\AuthIdentity.cs" />
+    <Compile Include="V20180608\Models\AuthUser.cs" />
     <Compile Include="V20180608\Models\BaasPackageInfo.cs" />
     <Compile Include="V20180608\Models\BanConfig.cs" />
     <Compile Include="V20180608\Models\BindClsRequest.cs" />
@@ -96,10 +99,14 @@
     <Compile Include="V20180608\Models\CreateApiKeyResponse.cs" />
     <Compile Include="V20180608\Models\CreateAuthDomainRequest.cs" />
     <Compile Include="V20180608\Models\CreateAuthDomainResponse.cs" />
+    <Compile Include="V20180608\Models\CreateAuthUserRequest.cs" />
+    <Compile Include="V20180608\Models\CreateAuthUserResponse.cs" />
     <Compile Include="V20180608\Models\CreateBillDealRequest.cs" />
     <Compile Include="V20180608\Models\CreateBillDealResponse.cs" />
     <Compile Include="V20180608\Models\CreateCloudAppRequest.cs" />
     <Compile Include="V20180608\Models\CreateCloudAppResponse.cs" />
+    <Compile Include="V20180608\Models\CreateCustomAuthProviderRequest.cs" />
+    <Compile Include="V20180608\Models\CreateCustomAuthProviderResponse.cs" />
     <Compile Include="V20180608\Models\CreateCustomLoginKeyRequest.cs" />
     <Compile Include="V20180608\Models\CreateCustomLoginKeyResponse.cs" />
     <Compile Include="V20180608\Models\CreateEnvRequest.cs" />
@@ -127,7 +134,9 @@
     <Compile Include="V20180608\Models\CreateUserRequest.cs" />
     <Compile Include="V20180608\Models\CreateUserResp.cs" />
     <Compile Include="V20180608\Models\CreateUserResponse.cs" />
+    <Compile Include="V20180608\Models\CustomAuthProvider.cs" />
     <Compile Include="V20180608\Models\CustomLogConfig.cs" />
+    <Compile Include="V20180608\Models\CustomSamlProvider.cs" />
     <Compile Include="V20180608\Models\DailyUsageList.cs" />
     <Compile Include="V20180608\Models\DatabasesInfo.cs" />
     <Compile Include="V20180608\Models\DbInstance.cs" />
@@ -137,10 +146,14 @@
     <Compile Include="V20180608\Models\DeleteApiKeyResponse.cs" />
     <Compile Include="V20180608\Models\DeleteAuthDomainRequest.cs" />
     <Compile Include="V20180608\Models\DeleteAuthDomainResponse.cs" />
+    <Compile Include="V20180608\Models\DeleteAuthUserRequest.cs" />
+    <Compile Include="V20180608\Models\DeleteAuthUserResponse.cs" />
     <Compile Include="V20180608\Models\DeleteCloudAppRequest.cs" />
     <Compile Include="V20180608\Models\DeleteCloudAppResponse.cs" />
     <Compile Include="V20180608\Models\DeleteCloudAppVersionRequest.cs" />
     <Compile Include="V20180608\Models\DeleteCloudAppVersionResponse.cs" />
+    <Compile Include="V20180608\Models\DeleteCustomAuthProviderRequest.cs" />
+    <Compile Include="V20180608\Models\DeleteCustomAuthProviderResponse.cs" />
     <Compile Include="V20180608\Models\DeleteFunctionRequest.cs" />
     <Compile Include="V20180608\Models\DeleteFunctionResponse.cs" />
     <Compile Include="V20180608\Models\DeleteHTTPServiceRouteRequest.cs" />
@@ -158,8 +171,14 @@
     <Compile Include="V20180608\Models\DescribeAIModelsResponse.cs" />
     <Compile Include="V20180608\Models\DescribeApiKeyListRequest.cs" />
     <Compile Include="V20180608\Models\DescribeApiKeyListResponse.cs" />
+    <Compile Include="V20180608\Models\DescribeAuthConfigRequest.cs" />
+    <Compile Include="V20180608\Models\DescribeAuthConfigResponse.cs" />
     <Compile Include="V20180608\Models\DescribeAuthDomainsRequest.cs" />
     <Compile Include="V20180608\Models\DescribeAuthDomainsResponse.cs" />
+    <Compile Include="V20180608\Models\DescribeAuthUserRequest.cs" />
+    <Compile Include="V20180608\Models\DescribeAuthUserResponse.cs" />
+    <Compile Include="V20180608\Models\DescribeAuthUsersRequest.cs" />
+    <Compile Include="V20180608\Models\DescribeAuthUsersResponse.cs" />
     <Compile Include="V20180608\Models\DescribeBaasPackageListRequest.cs" />
     <Compile Include="V20180608\Models\DescribeBaasPackageListResponse.cs" />
     <Compile Include="V20180608\Models\DescribeBillingInfoRequest.cs" />
@@ -191,6 +210,10 @@
     <Compile Include="V20180608\Models\DescribeCreditsUsageResponse.cs" />
     <Compile Include="V20180608\Models\DescribeCurveDataRequest.cs" />
     <Compile Include="V20180608\Models\DescribeCurveDataResponse.cs" />
+    <Compile Include="V20180608\Models\DescribeCustomAuthProviderRequest.cs" />
+    <Compile Include="V20180608\Models\DescribeCustomAuthProviderResponse.cs" />
+    <Compile Include="V20180608\Models\DescribeCustomAuthProvidersRequest.cs" />
+    <Compile Include="V20180608\Models\DescribeCustomAuthProvidersResponse.cs" />
     <Compile Include="V20180608\Models\DescribeDatabaseACLRequest.cs" />
     <Compile Include="V20180608\Models\DescribeDatabaseACLResponse.cs" />
     <Compile Include="V20180608\Models\DescribeEnvAccessControlRequest.cs" />
@@ -231,6 +254,8 @@
     <Compile Include="V20180608\Models\DescribePlatformCreditsUsageResponse.cs" />
     <Compile Include="V20180608\Models\DescribePlatformEnvUsageRequest.cs" />
     <Compile Include="V20180608\Models\DescribePlatformEnvUsageResponse.cs" />
+    <Compile Include="V20180608\Models\DescribePlatformHTTPServiceCachePurgeTaskRequest.cs" />
+    <Compile Include="V20180608\Models\DescribePlatformHTTPServiceCachePurgeTaskResponse.cs" />
     <Compile Include="V20180608\Models\DescribePlatformHTTPServiceRouteRequest.cs" />
     <Compile Include="V20180608\Models\DescribePlatformHTTPServiceRouteResponse.cs" />
     <Compile Include="V20180608\Models\DescribePlatformsRequest.cs" />
@@ -310,6 +335,9 @@
     <Compile Include="V20180608\Models\HTTPServiceRouteParam.cs" />
     <Compile Include="V20180608\Models\HTTPServiceRouteQPSPolicy.cs" />
     <Compile Include="V20180608\Models\HTTPServiceRuleCondition.cs" />
+    <Compile Include="V20180608\Models\HTTPServiceSecurityRule.cs" />
+    <Compile Include="V20180608\Models\HTTPServiceSecurityRuleCondition.cs" />
+    <Compile Include="V20180608\Models\HTTPServiceSecuritySet.cs" />
     <Compile Include="V20180608\Models\HpaPolicy.cs" />
     <Compile Include="V20180608\Models\IndexAccesses.cs" />
     <Compile Include="V20180608\Models\IndexInfo.cs" />
@@ -342,10 +370,18 @@
     <Compile Include="V20180608\Models\MigrationSummary.cs" />
     <Compile Include="V20180608\Models\ModifyAIModelStatusRequest.cs" />
     <Compile Include="V20180608\Models\ModifyAIModelStatusResponse.cs" />
+    <Compile Include="V20180608\Models\ModifyAuthConfigRequest.cs" />
+    <Compile Include="V20180608\Models\ModifyAuthConfigResponse.cs" />
+    <Compile Include="V20180608\Models\ModifyAuthEmailTemplateRequest.cs" />
+    <Compile Include="V20180608\Models\ModifyAuthEmailTemplateResponse.cs" />
+    <Compile Include="V20180608\Models\ModifyAuthUserRequest.cs" />
+    <Compile Include="V20180608\Models\ModifyAuthUserResponse.cs" />
     <Compile Include="V20180608\Models\ModifyClientRequest.cs" />
     <Compile Include="V20180608\Models\ModifyClientResponse.cs" />
     <Compile Include="V20180608\Models\ModifyClsTopicRequest.cs" />
     <Compile Include="V20180608\Models\ModifyClsTopicResponse.cs" />
+    <Compile Include="V20180608\Models\ModifyCustomAuthProviderRequest.cs" />
+    <Compile Include="V20180608\Models\ModifyCustomAuthProviderResponse.cs" />
     <Compile Include="V20180608\Models\ModifyDatabaseACLRequest.cs" />
     <Compile Include="V20180608\Models\ModifyDatabaseACLResponse.cs" />
     <Compile Include="V20180608\Models\ModifyEnvAccessControlRequest.cs" />
@@ -408,6 +444,8 @@
     <Compile Include="V20180608\Models\ProviderResponseParametersMap.cs" />
     <Compile Include="V20180608\Models\PurgeHTTPServiceCacheRequest.cs" />
     <Compile Include="V20180608\Models\PurgeHTTPServiceCacheResponse.cs" />
+    <Compile Include="V20180608\Models\PurgePlatformHTTPServiceCacheRequest.cs" />
+    <Compile Include="V20180608\Models\PurgePlatformHTTPServiceCacheResponse.cs" />
     <Compile Include="V20180608\Models\PushPGUserMigrationsRequest.cs" />
     <Compile Include="V20180608\Models\PushPGUserMigrationsResponse.cs" />
     <Compile Include="V20180608\Models\ReleaseEnvRequest.cs" />

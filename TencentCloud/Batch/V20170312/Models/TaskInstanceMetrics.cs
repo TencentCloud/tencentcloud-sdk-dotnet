@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInstanceMetrics : AbstractModel
+    public class TaskInstanceMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Submitted个数
         /// </summary>
-        [JsonProperty("SubmittedCount")]
+        [Newtonsoft.Json.JsonProperty("SubmittedCount")]
         public long? SubmittedCount{ get; set; }
 
         /// <summary>
         /// Pending个数
         /// </summary>
-        [JsonProperty("PendingCount")]
+        [Newtonsoft.Json.JsonProperty("PendingCount")]
         public long? PendingCount{ get; set; }
 
         /// <summary>
         /// Runnable个数
         /// </summary>
-        [JsonProperty("RunnableCount")]
+        [Newtonsoft.Json.JsonProperty("RunnableCount")]
         public long? RunnableCount{ get; set; }
 
         /// <summary>
         /// Starting个数
         /// </summary>
-        [JsonProperty("StartingCount")]
+        [Newtonsoft.Json.JsonProperty("StartingCount")]
         public long? StartingCount{ get; set; }
 
         /// <summary>
         /// Running个数
         /// </summary>
-        [JsonProperty("RunningCount")]
+        [Newtonsoft.Json.JsonProperty("RunningCount")]
         public long? RunningCount{ get; set; }
 
         /// <summary>
         /// Succeed个数
         /// </summary>
-        [JsonProperty("SucceedCount")]
+        [Newtonsoft.Json.JsonProperty("SucceedCount")]
         public long? SucceedCount{ get; set; }
 
         /// <summary>
         /// FailedInterrupted个数
         /// </summary>
-        [JsonProperty("FailedInterruptedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedInterruptedCount")]
         public long? FailedInterruptedCount{ get; set; }
 
         /// <summary>
         /// Failed个数
         /// </summary>
-        [JsonProperty("FailedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCount")]
         public long? FailedCount{ get; set; }
 
 

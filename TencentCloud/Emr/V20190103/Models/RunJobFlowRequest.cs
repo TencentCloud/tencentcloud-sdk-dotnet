@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunJobFlowRequest : AbstractModel
+    public class RunJobFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作业名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Emr.V20190103.Models
         /// true，新创建集群，则使用Instance中的参数进行集群创建。
         /// false，使用已有集群，则通过InstanceId传入。
         /// </summary>
-        [JsonProperty("CreateCluster")]
+        [Newtonsoft.Json.JsonProperty("CreateCluster")]
         public bool? CreateCluster{ get; set; }
 
         /// <summary>
         /// 作业流程执行步骤。
         /// </summary>
-        [JsonProperty("Steps")]
+        [Newtonsoft.Json.JsonProperty("Steps")]
         public Step[] Steps{ get; set; }
 
         /// <summary>
@@ -49,69 +47,69 @@ namespace TencentCloud.Emr.V20190103.Models
         /// Terminate 销毁集群。
         /// Reserve 保留集群。
         /// </summary>
-        [JsonProperty("InstancePolicy")]
+        [Newtonsoft.Json.JsonProperty("InstancePolicy")]
         public string InstancePolicy{ get; set; }
 
         /// <summary>
         /// 只有CreateCluster为true时生效，目前只支持EMR版本，例如EMR-2.2.0，不支持ClickHouse和Druid版本。
         /// </summary>
-        [JsonProperty("ProductVersion")]
+        [Newtonsoft.Json.JsonProperty("ProductVersion")]
         public string ProductVersion{ get; set; }
 
         /// <summary>
         /// 只在CreateCluster为true时生效。
         /// true 表示安装kerberos，false表示不安装kerberos。
         /// </summary>
-        [JsonProperty("SecurityClusterFlag")]
+        [Newtonsoft.Json.JsonProperty("SecurityClusterFlag")]
         public bool? SecurityClusterFlag{ get; set; }
 
         /// <summary>
         /// 只在CreateCluster为true时生效。
         /// 新建集群时，要安装的软件列表。
         /// </summary>
-        [JsonProperty("Software")]
+        [Newtonsoft.Json.JsonProperty("Software")]
         public string[] Software{ get; set; }
 
         /// <summary>
         /// 引导脚本。
         /// </summary>
-        [JsonProperty("BootstrapActions")]
+        [Newtonsoft.Json.JsonProperty("BootstrapActions")]
         public BootstrapAction[] BootstrapActions{ get; set; }
 
         /// <summary>
         /// 指定配置创建集群。
         /// </summary>
-        [JsonProperty("Configurations")]
+        [Newtonsoft.Json.JsonProperty("Configurations")]
         public Configuration[] Configurations{ get; set; }
 
         /// <summary>
         /// 作业日志保存地址。
         /// </summary>
-        [JsonProperty("LogUri")]
+        [Newtonsoft.Json.JsonProperty("LogUri")]
         public string LogUri{ get; set; }
 
         /// <summary>
         /// 只在CreateCluster为false时生效。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 自定义应用角色，大数据应用访问外部服务时使用的角色，默认为"EME_QCSRole"。
         /// </summary>
-        [JsonProperty("ApplicationRole")]
+        [Newtonsoft.Json.JsonProperty("ApplicationRole")]
         public string ApplicationRole{ get; set; }
 
         /// <summary>
         /// 重入标签，用来可重入检查，防止在一段时间内，创建相同的流程作业。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// 只在CreateCluster为true时生效，使用该配置创建集群。
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public ClusterSetting Instance{ get; set; }
 
 

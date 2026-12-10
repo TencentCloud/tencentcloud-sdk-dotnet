@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageExtraConf : AbstractModel
+    public class StorageExtraConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>cfs的存储类型<br>  // HP:通用性能型<br>  // SD:通用标准型<br>  // TP:turbo性能型<br>  // TB:turbo标准型<br>  // THP:吞吐型</p>
         /// </summary>
-        [JsonProperty("CFSStorageType")]
+        [Newtonsoft.Json.JsonProperty("CFSStorageType")]
         public string CFSStorageType{ get; set; }
 
         /// <summary>
         /// <p>cfs的协议</p>
         /// </summary>
-        [JsonProperty("CFSProtocol")]
+        [Newtonsoft.Json.JsonProperty("CFSProtocol")]
         public string CFSProtocol{ get; set; }
 
 

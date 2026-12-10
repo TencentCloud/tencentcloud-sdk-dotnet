@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ESDataAssetCountDto : AbstractModel
+    public class ESDataAssetCountDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// es
         /// </summary>
-        [JsonProperty("DataAssetType")]
+        [Newtonsoft.Json.JsonProperty("DataAssetType")]
         public long? DataAssetType{ get; set; }
 
         /// <summary>
         /// 敏感索引个数
         /// </summary>
-        [JsonProperty("SensitiveIndexCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveIndexCnt")]
         public long? SensitiveIndexCnt{ get; set; }
 
         /// <summary>
         /// 总的索引个数
         /// </summary>
-        [JsonProperty("TotalIndexCnt")]
+        [Newtonsoft.Json.JsonProperty("TotalIndexCnt")]
         public long? TotalIndexCnt{ get; set; }
 
         /// <summary>
         /// 敏感字段个数
         /// </summary>
-        [JsonProperty("SensitiveFieldCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveFieldCnt")]
         public long? SensitiveFieldCnt{ get; set; }
 
         /// <summary>
         /// 总的字段个数
         /// </summary>
-        [JsonProperty("TotalFieldCnt")]
+        [Newtonsoft.Json.JsonProperty("TotalFieldCnt")]
         public long? TotalFieldCnt{ get; set; }
 
         /// <summary>
         /// 敏感分类的个数
         /// </summary>
-        [JsonProperty("SensitiveCategoryCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveCategoryCnt")]
         public long? SensitiveCategoryCnt{ get; set; }
 
         /// <summary>
         /// 敏感分级的分布
         /// </summary>
-        [JsonProperty("SensitiveLevel")]
+        [Newtonsoft.Json.JsonProperty("SensitiveLevel")]
         public SensitiveLevel[] SensitiveLevel{ get; set; }
 
         /// <summary>
         /// 敏感分类的分布
         /// </summary>
-        [JsonProperty("CategoryDistributed")]
+        [Newtonsoft.Json.JsonProperty("CategoryDistributed")]
         public DspaDataCategoryDistributed[] CategoryDistributed{ get; set; }
 
 

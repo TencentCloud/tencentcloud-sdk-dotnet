@@ -17,120 +17,118 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstanceNewRequest : AbstractModel
+    public class CreateInstanceNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>是否高可用</p>
         /// </summary>
-        [JsonProperty("HaFlag")]
+        [Newtonsoft.Json.JsonProperty("HaFlag")]
         public bool? HaFlag{ get; set; }
 
         /// <summary>
         /// <p>私有网络</p>
         /// </summary>
-        [JsonProperty("UserVPCId")]
+        [Newtonsoft.Json.JsonProperty("UserVPCId")]
         public string UserVPCId{ get; set; }
 
         /// <summary>
         /// <p>子网</p>
         /// </summary>
-        [JsonProperty("UserSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UserSubnetId")]
         public string UserSubnetId{ get; set; }
 
         /// <summary>
         /// <p>系统版本</p>
         /// </summary>
-        [JsonProperty("ProductVersion")]
+        [Newtonsoft.Json.JsonProperty("ProductVersion")]
         public string ProductVersion{ get; set; }
 
         /// <summary>
         /// <p>计费方式</p>
         /// </summary>
-        [JsonProperty("ChargeProperties")]
+        [Newtonsoft.Json.JsonProperty("ChargeProperties")]
         public Charge ChargeProperties{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>数据节点<br>SpecName从DescribeSpec接口中返回的DataSpec.Name获取</p>
         /// </summary>
-        [JsonProperty("DataSpec")]
+        [Newtonsoft.Json.JsonProperty("DataSpec")]
         public NodeSpec DataSpec{ get; set; }
 
         /// <summary>
         /// <p>标签列表（废弃）</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         [System.Obsolete]
         public Tag Tags{ get; set; }
 
         /// <summary>
         /// <p>日志主题ID</p>
         /// </summary>
-        [JsonProperty("ClsLogSetId")]
+        [Newtonsoft.Json.JsonProperty("ClsLogSetId")]
         public string ClsLogSetId{ get; set; }
 
         /// <summary>
         /// <p>COS桶名称</p>
         /// </summary>
-        [JsonProperty("CosBucketName")]
+        [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
         /// <p>是否是裸盘挂载，默认值 0 为 未挂载，1 为挂载。</p>
         /// </summary>
-        [JsonProperty("MountDiskType")]
+        [Newtonsoft.Json.JsonProperty("MountDiskType")]
         public long? MountDiskType{ get; set; }
 
         /// <summary>
         /// <p>是否是ZK高可用</p>
         /// </summary>
-        [JsonProperty("HAZk")]
+        [Newtonsoft.Json.JsonProperty("HAZk")]
         public bool? HAZk{ get; set; }
 
         /// <summary>
         /// <p>ZK节点SpecName从DescribeSpec接口中返回的CommonSpec结构体的Name（ZK节点）获取</p>
         /// </summary>
-        [JsonProperty("CommonSpec")]
+        [Newtonsoft.Json.JsonProperty("CommonSpec")]
         public NodeSpec CommonSpec{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public Tag[] TagItems{ get; set; }
 
         /// <summary>
         /// <p>副可用区信息</p>
         /// </summary>
-        [JsonProperty("SecondaryZoneInfo")]
+        [Newtonsoft.Json.JsonProperty("SecondaryZoneInfo")]
         public SecondaryZoneInfo[] SecondaryZoneInfo{ get; set; }
 
         /// <summary>
         /// <p>default账号登录实例的密码。8-16个字符，至少包含大写字母、小写字母、数字和特殊字符!@#%^*中的三种，第一个字符不能为特殊字符</p>
         /// </summary>
-        [JsonProperty("CkDefaultUserPwd")]
+        [Newtonsoft.Json.JsonProperty("CkDefaultUserPwd")]
         public string CkDefaultUserPwd{ get; set; }
 
         /// <summary>
         /// <p>集群类型</p>
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
 

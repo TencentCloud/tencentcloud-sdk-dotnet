@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSitesScansRequest : AbstractModel
+    public class CreateSitesScansRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点的ID列表
         /// </summary>
-        [JsonProperty("SiteIds")]
+        [Newtonsoft.Json.JsonProperty("SiteIds")]
         public ulong?[] SiteIds{ get; set; }
 
         /// <summary>
         /// 扫描模式，normal-正常扫描；deep-深度扫描
         /// </summary>
-        [JsonProperty("ScannerType")]
+        [Newtonsoft.Json.JsonProperty("ScannerType")]
         public string ScannerType{ get; set; }
 
         /// <summary>
         /// 扫描速率限制，每秒发送X个HTTP请求
         /// </summary>
-        [JsonProperty("RateLimit")]
+        [Newtonsoft.Json.JsonProperty("RateLimit")]
         public ulong? RateLimit{ get; set; }
 
 

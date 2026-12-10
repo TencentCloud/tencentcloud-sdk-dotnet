@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LinkOpsDto : AbstractModel
+    public class LinkOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 边的id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 边的key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LinkKey")]
+        [Newtonsoft.Json.JsonProperty("LinkKey")]
         public string LinkKey{ get; set; }
 
         /// <summary>
         /// 边的源节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskFrom")]
+        [Newtonsoft.Json.JsonProperty("TaskFrom")]
         public string TaskFrom{ get; set; }
 
         /// <summary>
         /// 边的目标节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskTo")]
+        [Newtonsoft.Json.JsonProperty("TaskTo")]
         public string TaskTo{ get; set; }
 
         /// <summary>
         /// 责任人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InCharge")]
+        [Newtonsoft.Json.JsonProperty("InCharge")]
         public string InCharge{ get; set; }
 
         /// <summary>
         /// 父子任务之间的依赖关系
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LinkDependencyType")]
+        [Newtonsoft.Json.JsonProperty("LinkDependencyType")]
         public string LinkDependencyType{ get; set; }
 
         /// <summary>
         /// 父子任务之间依赖偏移量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public string Offset{ get; set; }
 
         /// <summary>
         /// 边的类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LinkType")]
+        [Newtonsoft.Json.JsonProperty("LinkType")]
         public string LinkType{ get; set; }
 
         /// <summary>
         /// 工作流id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
 

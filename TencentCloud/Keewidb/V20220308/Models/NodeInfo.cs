@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeInfo : AbstractModel
+    public class NodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点类型，0 为主节点，1 为副本节点
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public long? NodeType{ get; set; }
 
         /// <summary>
         /// 主节点或者副本节点的ID，创建时不需要传递此参数。
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public long? NodeId{ get; set; }
 
         /// <summary>
         /// 主节点或者副本节点的可用区ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// 主节点或者副本节点的可用区名称
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
 

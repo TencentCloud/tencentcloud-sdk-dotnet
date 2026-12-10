@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNewL4RulesErrHealthRequest : AbstractModel
+    public class DescribeNewL4RulesErrHealthRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大禹子产品代号（bgpip表示高防IP）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 规则ID列表
         /// </summary>
-        [JsonProperty("RuleIdList")]
+        [Newtonsoft.Json.JsonProperty("RuleIdList")]
         public string[] RuleIdList{ get; set; }
 
 

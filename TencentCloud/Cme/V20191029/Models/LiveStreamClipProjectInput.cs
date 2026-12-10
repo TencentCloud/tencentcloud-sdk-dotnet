@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamClipProjectInput : AbstractModel
+    public class LiveStreamClipProjectInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 直播流播放地址，目前仅支持 HLS 和 FLV 格式。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 直播流录制时长，单位为秒，最大值为 7200。
         /// </summary>
-        [JsonProperty("StreamRecordDuration")]
+        [Newtonsoft.Json.JsonProperty("StreamRecordDuration")]
         public ulong? StreamRecordDuration{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInitNodeScriptsResponse : AbstractModel
+    public class DescribeInitNodeScriptsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点初始化脚本列表。
         /// </summary>
-        [JsonProperty("InitNodeScriptSet")]
+        [Newtonsoft.Json.JsonProperty("InitNodeScriptSet")]
         public NodeScript[] InitNodeScriptSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTopDataRequest : AbstractModel
+    public class ListTopDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 仅支持按分钟粒度的数据查询，按入参抹去秒位作为起始时间，如 StartTime为2018-09-04 10:40:23，返回数据的起始时间为2018-09-04 10:40:00
         /// 仅支持 90 天内数据查询
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 仅支持按天粒度的数据查询，取入参中的天信息作为结束日期 返回小于等于结束日期当天 23:59:59 产生的数据，如EndTime为2018-09-05 22:40:00，返回数据的结束时间为2018-09-05 23:59:59
         /// EndTime 需要大于等于 StartTime
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// host：域名访问数据排序，支持的Filter 为：flux、request、bandwidth、fluxHitRate、2XX、3XX、4XX、5XX、statusCode   
         /// originHost：域名回源数据排序，支持的 Filter 为 flux、request、bandwidth、origin_2XX、origin_3XX、origin_4XX、origin_5XX、OriginStatusCode
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
@@ -68,33 +66,33 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// statusCode：指定访问状态码统计，在 Code 参数中填充指定状态码
         /// OriginStatusCode：指定回源状态码统计，在 Code 参数中填充指定状态码
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
         /// <summary>
         /// 指定查询域名列表，最多可一次性查询 30 个加速域名明细
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// 指定要查询的项目 ID，[前往查看项目 ID](https://console.cloud.tencent.com/project)
         /// 未填充域名情况下，指定项目查询，若填充了具体域名信息，以域名为主
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public long? Project{ get; set; }
 
         /// <summary>
         /// 多域名查询时，默认（false)返回所有域名汇总排序结果
         /// Metric 为 url、path、district、isp，Filter 为 flux、request 时，可设置为 true，返回每一个 Domain 的排序数据
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public bool? Detail{ get; set; }
 
         /// <summary>
         /// Filter 为 statusCode、OriginStatusCode 时，填充指定状态码查询排序结果
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
@@ -102,7 +100,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// mainland：指定查询中国境内 CDN 数据
         /// overseas：指定查询中国境外 CDN 数据，支持的 Metric 为 url、district、host、originHost，当 Metric 为 originHost 时仅支持 flux、request、bandwidth Filter
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -110,19 +108,19 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// server：指定查询服务地区（腾讯云 CDN 节点服务器所在地区）数据
         /// client：指定查询客户端地区（用户请求终端所在地区）数据，当 Metric 为 host 时仅支持 flux、request、bandwidth Filter
         /// </summary>
-        [JsonProperty("AreaType")]
+        [Newtonsoft.Json.JsonProperty("AreaType")]
         public string AreaType{ get; set; }
 
         /// <summary>
         /// 指定查询的产品数据，可选为cdn或者ecdn，默认为cdn
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 只返回前N条数据，默认为最大值100，metric=url时默认为最大值1000
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

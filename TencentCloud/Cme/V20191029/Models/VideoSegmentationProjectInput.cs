@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoSegmentationProjectInput : AbstractModel
+    public class VideoSegmentationProjectInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>2:1。</li>
         /// 默认值 16:9 。
         /// </summary>
-        [JsonProperty("AspectRatio")]
+        [Newtonsoft.Json.JsonProperty("AspectRatio")]
         public string AspectRatio{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>AI.PersonSegmentation：人物集锦  ;</li>
         /// <li>AI.NewsSegmentation：新闻拆条。</li>
         /// </summary>
-        [JsonProperty("ProcessModel")]
+        [Newtonsoft.Json.JsonProperty("ProcessModel")]
         public string ProcessModel{ get; set; }
 
 

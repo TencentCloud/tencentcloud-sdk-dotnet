@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SplitParam : AbstractModel
+    public class SplitParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分隔符
         /// </summary>
-        [JsonProperty("Regex")]
+        [Newtonsoft.Json.JsonProperty("Regex")]
         public string Regex{ get; set; }
 
 

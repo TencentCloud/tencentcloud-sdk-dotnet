@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Application : AbstractModel
+    public class Application : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审批单号
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 申请类型
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public long? ApplicationType{ get; set; }
 
         /// <summary>
         /// 集群Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 表格组名称
         /// </summary>
-        [JsonProperty("TableGroupName")]
+        [Newtonsoft.Json.JsonProperty("TableGroupName")]
         public string TableGroupName{ get; set; }
 
         /// <summary>
         /// 表格名称
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 申请人
         /// </summary>
-        [JsonProperty("Applicant")]
+        [Newtonsoft.Json.JsonProperty("Applicant")]
         public string Applicant{ get; set; }
 
         /// <summary>
         /// 建单时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 处理状态 -1 撤回 0-待审核 1-已经审核并提交任务 2-已驳回
         /// </summary>
-        [JsonProperty("ApplicationStatus")]
+        [Newtonsoft.Json.JsonProperty("ApplicationStatus")]
         public long? ApplicationStatus{ get; set; }
 
         /// <summary>
         /// 表格组Id
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// 已提交的任务Id，未提交申请为0
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 腾讯云上table的唯一键
         /// </summary>
-        [JsonProperty("TableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TableInstanceId")]
         public string TableInstanceId{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 审批人
         /// </summary>
-        [JsonProperty("ExecuteUser")]
+        [Newtonsoft.Json.JsonProperty("ExecuteUser")]
         public string ExecuteUser{ get; set; }
 
         /// <summary>
         /// 执行状态
         /// </summary>
-        [JsonProperty("ExecuteStatus")]
+        [Newtonsoft.Json.JsonProperty("ExecuteStatus")]
         public string ExecuteStatus{ get; set; }
 
         /// <summary>
         /// 该申请单是否可以被当前用户审批
         /// </summary>
-        [JsonProperty("CanCensor")]
+        [Newtonsoft.Json.JsonProperty("CanCensor")]
         public bool? CanCensor{ get; set; }
 
         /// <summary>
         /// 该申请单是否可以被当前用户撤回
         /// </summary>
-        [JsonProperty("CanWithdrawal")]
+        [Newtonsoft.Json.JsonProperty("CanWithdrawal")]
         public bool? CanWithdrawal{ get; set; }
 
 

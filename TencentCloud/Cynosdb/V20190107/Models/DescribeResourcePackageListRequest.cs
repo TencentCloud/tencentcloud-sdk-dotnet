@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourcePackageListRequest : AbstractModel
+    public class DescribeResourcePackageListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源包唯一ID
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string[] PackageId{ get; set; }
 
         /// <summary>
         /// 资源包名称
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string[] PackageName{ get; set; }
 
         /// <summary>
         /// 资源包类型
         /// CCU-计算资源包，DISK-存储资源包
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string[] PackageType{ get; set; }
 
         /// <summary>
         /// 资源包使用地域
         /// china-中国内地通用，overseas-港澳台及海外通用
         /// </summary>
-        [JsonProperty("PackageRegion")]
+        [Newtonsoft.Json.JsonProperty("PackageRegion")]
         public string[] PackageRegion{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// apply_refund-申请退费中；
         /// refund-已退费。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
@@ -67,25 +65,25 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// expireTime-过期时间，packageUsedSpec-使用容量，packageTotalSpec-总存储量。
         /// 按照数组顺序排列；
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string[] OrderBy{ get; set; }
 
         /// <summary>
         /// 排序方式，DESC-降序，ASC-升序
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

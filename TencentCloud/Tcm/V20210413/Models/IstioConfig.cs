@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IstioConfig : AbstractModel
+    public class IstioConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 外部流量策略
         /// </summary>
-        [JsonProperty("OutboundTrafficPolicy")]
+        [Newtonsoft.Json.JsonProperty("OutboundTrafficPolicy")]
         public string OutboundTrafficPolicy{ get; set; }
 
         /// <summary>
         /// 调用链配置（Deprecated，请使用 MeshConfig.Tracing 进行配置）
         /// </summary>
-        [JsonProperty("Tracing")]
+        [Newtonsoft.Json.JsonProperty("Tracing")]
         public TracingConfig Tracing{ get; set; }
 
         /// <summary>
         /// 禁用策略检查功能
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisablePolicyChecks")]
+        [Newtonsoft.Json.JsonProperty("DisablePolicyChecks")]
         public bool? DisablePolicyChecks{ get; set; }
 
         /// <summary>
         /// 支持HTTP1.0协议
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnablePilotHTTP")]
+        [Newtonsoft.Json.JsonProperty("EnablePilotHTTP")]
         public bool? EnablePilotHTTP{ get; set; }
 
         /// <summary>
         /// 禁用HTTP重试策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisableHTTPRetry")]
+        [Newtonsoft.Json.JsonProperty("DisableHTTPRetry")]
         public bool? DisableHTTPRetry{ get; set; }
 
         /// <summary>
         /// SmartDNS策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SmartDNS")]
+        [Newtonsoft.Json.JsonProperty("SmartDNS")]
         public SmartDNSConfig SmartDNS{ get; set; }
 
 

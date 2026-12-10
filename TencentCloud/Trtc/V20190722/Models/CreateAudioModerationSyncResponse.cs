@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAudioModerationSyncResponse : AbstractModel
+    public class CreateAudioModerationSyncResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>返回传入的DataId</p>
         /// </summary>
-        [JsonProperty("DataId")]
+        [Newtonsoft.Json.JsonProperty("DataId")]
         public string DataId{ get; set; }
 
         /// <summary>
         /// <p>审核返回的任务id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>文件名</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>1：语音。 2：图片。</p>
         /// </summary>
-        [JsonProperty("MediaType")]
+        [Newtonsoft.Json.JsonProperty("MediaType")]
         public long? MediaType{ get; set; }
 
         /// <summary>
         /// <p>0：建议通过。 1 ：建议人工重新内容识别。 2：建议屏蔽。</p>
         /// </summary>
-        [JsonProperty("Suggest")]
+        [Newtonsoft.Json.JsonProperty("Suggest")]
         public long? Suggest{ get; set; }
 
         /// <summary>
         /// <p>置信度分数，取值范围：0（置信度最低）-100（置信度最高 ），越高代表越有可能属于当前返回的标签。 实例值：100</p>
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public long? Rate{ get; set; }
 
         /// <summary>
         /// <p>Normal：正常文本  Ad:广告 Porn：色情 Abuse：谩骂 Illegal: 违禁 Polity: 涉政 Terror: 暴恐 Sexy: 性感 Moan: 呻吟/娇喘 QRCode: 二维码 Custom: 自定义</p>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// <p>子标签</p>
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
         /// <summary>
         /// <p>音频链接地址</p>
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public string Audio{ get; set; }
 
         /// <summary>
         /// <p>审核识别音频文本</p>
         /// </summary>
-        [JsonProperty("AudioText")]
+        [Newtonsoft.Json.JsonProperty("AudioText")]
         public string AudioText{ get; set; }
 
         /// <summary>
         /// <p>音频时长，单位 ms</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// <p>审核明细</p>
         /// </summary>
-        [JsonProperty("CheckDetail")]
+        [Newtonsoft.Json.JsonProperty("CheckDetail")]
         public ModerationCheckDetail[] CheckDetail{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

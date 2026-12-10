@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamDesc : AbstractModel
+    public class ParamDesc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名字
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public string Param{ get; set; }
 
         /// <summary>
         /// 当前参数值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 设置过的值，参数生效后，该值和value一样。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SetValue")]
+        [Newtonsoft.Json.JsonProperty("SetValue")]
         public string SetValue{ get; set; }
 
         /// <summary>
         /// 系统默认值
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
         /// <summary>
         /// 参数限制
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Constraint")]
+        [Newtonsoft.Json.JsonProperty("Constraint")]
         public ParamConstraint Constraint{ get; set; }
 
         /// <summary>
         /// 是否有设置过值，false:没有设置过值，true:有设置过值。
         /// </summary>
-        [JsonProperty("HaveSetValue")]
+        [Newtonsoft.Json.JsonProperty("HaveSetValue")]
         public bool? HaveSetValue{ get; set; }
 
         /// <summary>
         /// true:需要重启
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public bool? NeedRestart{ get; set; }
 
         /// <summary>
         /// 参数描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPullStreamStatusRequest : AbstractModel
+    public class ModifyPullStreamStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置 ID 列表。
         /// </summary>
-        [JsonProperty("ConfigIds")]
+        [Newtonsoft.Json.JsonProperty("ConfigIds")]
         public string[] ConfigIds{ get; set; }
 
         /// <summary>
         /// 目标状态。0无效，2正在运行，4暂停。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

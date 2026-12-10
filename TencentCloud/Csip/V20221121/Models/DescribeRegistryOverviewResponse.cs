@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRegistryOverviewResponse : AbstractModel
+    public class DescribeRegistryOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像仓库总数</p>
         /// </summary>
-        [JsonProperty("RegistryCount")]
+        [Newtonsoft.Json.JsonProperty("RegistryCount")]
         public ulong? RegistryCount{ get; set; }
 
         /// <summary>
         /// <p>连接镜像仓库失败数</p>
         /// </summary>
-        [JsonProperty("RegistryConnectFailedCount")]
+        [Newtonsoft.Json.JsonProperty("RegistryConnectFailedCount")]
         public ulong? RegistryConnectFailedCount{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库类型数列表</p>
         /// </summary>
-        [JsonProperty("RegistryTypeList")]
+        [Newtonsoft.Json.JsonProperty("RegistryTypeList")]
         public ImageRegistryTypeCountItem[] RegistryTypeList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

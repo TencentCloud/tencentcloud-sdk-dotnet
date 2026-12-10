@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaterialFaces : AbstractModel
+    public class MaterialFaces : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人脸序号
         /// </summary>
-        [JsonProperty("FaceId")]
+        [Newtonsoft.Json.JsonProperty("FaceId")]
         public string FaceId{ get; set; }
 
         /// <summary>
         /// 人脸框信息
         /// </summary>
-        [JsonProperty("FaceInfo")]
+        [Newtonsoft.Json.JsonProperty("FaceInfo")]
         public FaceInfo FaceInfo{ get; set; }
 
 

@@ -17,287 +17,285 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartDrugInfoResp : AbstractModel
+    public class SmartDrugInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 药品ID
         /// </summary>
-        [JsonProperty("DrugId")]
+        [Newtonsoft.Json.JsonProperty("DrugId")]
         public string DrugId{ get; set; }
 
         /// <summary>
         /// 序列ID
         /// </summary>
-        [JsonProperty("SequenceId")]
+        [Newtonsoft.Json.JsonProperty("SequenceId")]
         public long? SequenceId{ get; set; }
 
         /// <summary>
         /// 药品哈希ID
         /// </summary>
-        [JsonProperty("DrugHashId")]
+        [Newtonsoft.Json.JsonProperty("DrugHashId")]
         public string DrugHashId{ get; set; }
 
         /// <summary>
         /// 图片URL
         /// </summary>
-        [JsonProperty("ImgUrl")]
+        [Newtonsoft.Json.JsonProperty("ImgUrl")]
         public string ImgUrl{ get; set; }
 
         /// <summary>
         /// 药品名称
         /// </summary>
-        [JsonProperty("DrugName")]
+        [Newtonsoft.Json.JsonProperty("DrugName")]
         public string DrugName{ get; set; }
 
         /// <summary>
         /// 商品名
         /// </summary>
-        [JsonProperty("TradeName")]
+        [Newtonsoft.Json.JsonProperty("TradeName")]
         public string TradeName{ get; set; }
 
         /// <summary>
         /// 英文名称
         /// </summary>
-        [JsonProperty("EnglishName")]
+        [Newtonsoft.Json.JsonProperty("EnglishName")]
         public string EnglishName{ get; set; }
 
         /// <summary>
         /// 英文商品名
         /// </summary>
-        [JsonProperty("EnglishTradeName")]
+        [Newtonsoft.Json.JsonProperty("EnglishTradeName")]
         public string EnglishTradeName{ get; set; }
 
         /// <summary>
         /// 拼音
         /// </summary>
-        [JsonProperty("Pinyin")]
+        [Newtonsoft.Json.JsonProperty("Pinyin")]
         public string Pinyin{ get; set; }
 
         /// <summary>
         /// 其他名称
         /// </summary>
-        [JsonProperty("OtherNames")]
+        [Newtonsoft.Json.JsonProperty("OtherNames")]
         public string OtherNames{ get; set; }
 
         /// <summary>
         /// 化学名称
         /// </summary>
-        [JsonProperty("ChemicalName")]
+        [Newtonsoft.Json.JsonProperty("ChemicalName")]
         public string ChemicalName{ get; set; }
 
         /// <summary>
         /// 英文化学名称
         /// </summary>
-        [JsonProperty("EnglishChemicalName")]
+        [Newtonsoft.Json.JsonProperty("EnglishChemicalName")]
         public string EnglishChemicalName{ get; set; }
 
         /// <summary>
         /// 批准文号
         /// </summary>
-        [JsonProperty("ApprovalNumber")]
+        [Newtonsoft.Json.JsonProperty("ApprovalNumber")]
         public string ApprovalNumber{ get; set; }
 
         /// <summary>
         /// 药品属性标签 多个标签时 | 分隔，如抗菌药|抗生素|贵重药品
         /// </summary>
-        [JsonProperty("Property")]
+        [Newtonsoft.Json.JsonProperty("Property")]
         public string Property{ get; set; }
 
         /// <summary>
         /// 药品成分
         /// </summary>
-        [JsonProperty("Ingredients")]
+        [Newtonsoft.Json.JsonProperty("Ingredients")]
         public string Ingredients{ get; set; }
 
         /// <summary>
         /// 药品性状
         /// </summary>
-        [JsonProperty("PhenotypicTrait")]
+        [Newtonsoft.Json.JsonProperty("PhenotypicTrait")]
         public string PhenotypicTrait{ get; set; }
 
         /// <summary>
         /// 适应症
         /// </summary>
-        [JsonProperty("Indications")]
+        [Newtonsoft.Json.JsonProperty("Indications")]
         public string Indications{ get; set; }
 
         /// <summary>
         /// 规格
         /// </summary>
-        [JsonProperty("Specifications")]
+        [Newtonsoft.Json.JsonProperty("Specifications")]
         public string Specifications{ get; set; }
 
         /// <summary>
         /// 用法用量
         /// </summary>
-        [JsonProperty("UsageAndDosage")]
+        [Newtonsoft.Json.JsonProperty("UsageAndDosage")]
         public string UsageAndDosage{ get; set; }
 
         /// <summary>
         /// 推荐用法
         /// </summary>
-        [JsonProperty("RecommendedUsage")]
+        [Newtonsoft.Json.JsonProperty("RecommendedUsage")]
         public RecommendedUsage RecommendedUsage{ get; set; }
 
         /// <summary>
         /// 不良反应
         /// </summary>
-        [JsonProperty("AdverseReaction")]
+        [Newtonsoft.Json.JsonProperty("AdverseReaction")]
         public string AdverseReaction{ get; set; }
 
         /// <summary>
         /// 禁忌
         /// </summary>
-        [JsonProperty("Contraindication")]
+        [Newtonsoft.Json.JsonProperty("Contraindication")]
         public string Contraindication{ get; set; }
 
         /// <summary>
         /// 注意事项
         /// </summary>
-        [JsonProperty("Attentions")]
+        [Newtonsoft.Json.JsonProperty("Attentions")]
         public string Attentions{ get; set; }
 
         /// <summary>
         /// 药物过量
         /// </summary>
-        [JsonProperty("Overdose")]
+        [Newtonsoft.Json.JsonProperty("Overdose")]
         public string Overdose{ get; set; }
 
         /// <summary>
         /// 孕妇及哺乳期妇女用药
         /// </summary>
-        [JsonProperty("PregnantAndLactatingWomen")]
+        [Newtonsoft.Json.JsonProperty("PregnantAndLactatingWomen")]
         public string PregnantAndLactatingWomen{ get; set; }
 
         /// <summary>
         /// 老年患者用药
         /// </summary>
-        [JsonProperty("ElderlyPatients")]
+        [Newtonsoft.Json.JsonProperty("ElderlyPatients")]
         public string ElderlyPatients{ get; set; }
 
         /// <summary>
         /// 儿童用药
         /// </summary>
-        [JsonProperty("PediatricDrugs")]
+        [Newtonsoft.Json.JsonProperty("PediatricDrugs")]
         public string PediatricDrugs{ get; set; }
 
         /// <summary>
         /// 药物相互作用
         /// </summary>
-        [JsonProperty("Interactions")]
+        [Newtonsoft.Json.JsonProperty("Interactions")]
         public string Interactions{ get; set; }
 
         /// <summary>
         /// 临床研究
         /// </summary>
-        [JsonProperty("ClinicalResearch")]
+        [Newtonsoft.Json.JsonProperty("ClinicalResearch")]
         public string ClinicalResearch{ get; set; }
 
         /// <summary>
         /// 药理毒理
         /// </summary>
-        [JsonProperty("PharmacologyToxicology")]
+        [Newtonsoft.Json.JsonProperty("PharmacologyToxicology")]
         public string PharmacologyToxicology{ get; set; }
 
         /// <summary>
         /// 药代动力学
         /// </summary>
-        [JsonProperty("Pharmacokinetics")]
+        [Newtonsoft.Json.JsonProperty("Pharmacokinetics")]
         public string Pharmacokinetics{ get; set; }
 
         /// <summary>
         /// 警告
         /// </summary>
-        [JsonProperty("Warning")]
+        [Newtonsoft.Json.JsonProperty("Warning")]
         public string Warning{ get; set; }
 
         /// <summary>
         /// 有效期
         /// </summary>
-        [JsonProperty("ExpireDate")]
+        [Newtonsoft.Json.JsonProperty("ExpireDate")]
         public string ExpireDate{ get; set; }
 
         /// <summary>
         /// 贮藏
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public string Storage{ get; set; }
 
         /// <summary>
         /// 包装
         /// </summary>
-        [JsonProperty("Pack")]
+        [Newtonsoft.Json.JsonProperty("Pack")]
         public string Pack{ get; set; }
 
         /// <summary>
         /// 生产企业
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// 生产企业地址
         /// </summary>
-        [JsonProperty("ManufacturerAddress")]
+        [Newtonsoft.Json.JsonProperty("ManufacturerAddress")]
         public string ManufacturerAddress{ get; set; }
 
         /// <summary>
         /// 生产企业电话
         /// </summary>
-        [JsonProperty("ManufacturerPhone")]
+        [Newtonsoft.Json.JsonProperty("ManufacturerPhone")]
         public string ManufacturerPhone{ get; set; }
 
         /// <summary>
         /// 生产企业邮箱
         /// </summary>
-        [JsonProperty("ManufacturerEmail")]
+        [Newtonsoft.Json.JsonProperty("ManufacturerEmail")]
         public string ManufacturerEmail{ get; set; }
 
         /// <summary>
         /// 生产企业网站
         /// </summary>
-        [JsonProperty("ManufacturerWebsite")]
+        [Newtonsoft.Json.JsonProperty("ManufacturerWebsite")]
         public string ManufacturerWebsite{ get; set; }
 
         /// <summary>
         /// 说明书制定和修订时间
         /// </summary>
-        [JsonProperty("DocRevisionTime")]
+        [Newtonsoft.Json.JsonProperty("DocRevisionTime")]
         public string DocRevisionTime{ get; set; }
 
         /// <summary>
         /// 参考文献
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public string References{ get; set; }
 
         /// <summary>
         /// 剂型
         /// </summary>
-        [JsonProperty("DrugDosageForm")]
+        [Newtonsoft.Json.JsonProperty("DrugDosageForm")]
         public string DrugDosageForm{ get; set; }
 
         /// <summary>
         /// 给药途径
         /// </summary>
-        [JsonProperty("DrugRoute")]
+        [Newtonsoft.Json.JsonProperty("DrugRoute")]
         public string DrugRoute{ get; set; }
 
         /// <summary>
         /// 药品本位码
         /// </summary>
-        [JsonProperty("DrugBasicCode")]
+        [Newtonsoft.Json.JsonProperty("DrugBasicCode")]
         public string DrugBasicCode{ get; set; }
 
         /// <summary>
         /// OTC标签
         /// </summary>
-        [JsonProperty("OctTag")]
+        [Newtonsoft.Json.JsonProperty("OctTag")]
         public string OctTag{ get; set; }
 
 

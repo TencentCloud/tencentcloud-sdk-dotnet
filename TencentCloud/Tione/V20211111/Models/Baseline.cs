@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Baseline : AbstractModel
+    public class Baseline : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基线标准ID，编辑时需要填写
         /// </summary>
-        [JsonProperty("BaselineId")]
+        [Newtonsoft.Json.JsonProperty("BaselineId")]
         public string BaselineId{ get; set; }
 
         /// <summary>
         /// 类别/来源：SUPPLIER(供应商)、OTHERS(其他)
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 基线标准名称，不超过60个字符，仅支持中英文、数字、下划线、短横、英文句号和空格，只能以中英文、数字开头
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 类型：CAPABILITY(功能)、EFFICIENCY(性能)、QUALITY(效果)
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 创建者信息
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public UserBriefInfo Creator{ get; set; }
 
         /// <summary>
         /// 负责人列表
         /// </summary>
-        [JsonProperty("AdministratorList")]
+        [Newtonsoft.Json.JsonProperty("AdministratorList")]
         public UserBriefInfo[] AdministratorList{ get; set; }
 
         /// <summary>
         /// 备注，最大长度512
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 模型名称，不超过60个字符，仅支持中英文、数字、下划线、短横、英文句号和空格，只能以中英文、数字开头
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 供应商名称，当Source为SUPPLIER时不为空，不超过60个字符，仅支持中英文、数字、下划线、短横、英文句号和空格，只能以中英文、数字开头
         /// </summary>
-        [JsonProperty("SupplierName")]
+        [Newtonsoft.Json.JsonProperty("SupplierName")]
         public string SupplierName{ get; set; }
 
         /// <summary>
         /// 评测任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 评测集基线指标的列表
         /// </summary>
-        [JsonProperty("EvaluationSetBaselineList")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSetBaselineList")]
         public EvaluationSetBaseline[] EvaluationSetBaselineList{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 模型版本；历史数据允许为空
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 模型卡型；历史数据允许为空
         /// </summary>
-        [JsonProperty("GPUType")]
+        [Newtonsoft.Json.JsonProperty("GPUType")]
         public string GPUType{ get; set; }
 
         /// <summary>
         /// 配置管理中的模型 ID；与 SupplierId 同时非空表示 MANAGED，手工录入或历史数据允许为空
         /// </summary>
-        [JsonProperty("EvaluationModelInfoId")]
+        [Newtonsoft.Json.JsonProperty("EvaluationModelInfoId")]
         public string EvaluationModelInfoId{ get; set; }
 
         /// <summary>
         /// 配置管理中的供应商 ID；与 EvaluationModelInfoId 同时非空表示 MANAGED MANAGED 时后端使用配置覆盖 SupplierName、ModelName、Version 和 GPUType
         /// </summary>
-        [JsonProperty("SupplierId")]
+        [Newtonsoft.Json.JsonProperty("SupplierId")]
         public string SupplierId{ get; set; }
 
 

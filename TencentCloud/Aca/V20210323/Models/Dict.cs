@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Dict : AbstractModel
+    public class Dict : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 给药频次编码
         /// </summary>
-        [JsonProperty("FreqCode")]
+        [Newtonsoft.Json.JsonProperty("FreqCode")]
         public string FreqCode{ get; set; }
 
         /// <summary>
         /// 给药频次名称
         /// </summary>
-        [JsonProperty("FreqName")]
+        [Newtonsoft.Json.JsonProperty("FreqName")]
         public string FreqName{ get; set; }
 
         /// <summary>
         /// 是否禁用 0-启用 1-禁用
         /// </summary>
-        [JsonProperty("Disable")]
+        [Newtonsoft.Json.JsonProperty("Disable")]
         public long? Disable{ get; set; }
 
         /// <summary>
         /// 给药途径编码
         /// </summary>
-        [JsonProperty("UsageCode")]
+        [Newtonsoft.Json.JsonProperty("UsageCode")]
         public string UsageCode{ get; set; }
 
         /// <summary>
         /// 给药途径名称
         /// </summary>
-        [JsonProperty("UsageName")]
+        [Newtonsoft.Json.JsonProperty("UsageName")]
         public string UsageName{ get; set; }
 
         /// <summary>
         /// 科室ID
         /// </summary>
-        [JsonProperty("DeptId")]
+        [Newtonsoft.Json.JsonProperty("DeptId")]
         public string DeptId{ get; set; }
 
         /// <summary>
         /// 科室名称
         /// </summary>
-        [JsonProperty("DeptName")]
+        [Newtonsoft.Json.JsonProperty("DeptName")]
         public string DeptName{ get; set; }
 
         /// <summary>
         /// 科室区域类型 0:门诊  1:住院  2:门诊+住院
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// 门诊开关
         /// </summary>
-        [JsonProperty("OutpatientOn")]
+        [Newtonsoft.Json.JsonProperty("OutpatientOn")]
         public bool? OutpatientOn{ get; set; }
 
         /// <summary>
         /// 住院
         /// </summary>
-        [JsonProperty("InHospitalOn")]
+        [Newtonsoft.Json.JsonProperty("InHospitalOn")]
         public bool? InHospitalOn{ get; set; }
 
         /// <summary>
         /// 诊断编码
         /// </summary>
-        [JsonProperty("DiagCode")]
+        [Newtonsoft.Json.JsonProperty("DiagCode")]
         public string DiagCode{ get; set; }
 
         /// <summary>
         /// 诊断名称
         /// </summary>
-        [JsonProperty("DiagName")]
+        [Newtonsoft.Json.JsonProperty("DiagName")]
         public string DiagName{ get; set; }
 
         /// <summary>
         /// ICD代码
         /// </summary>
-        [JsonProperty("IcdCode")]
+        [Newtonsoft.Json.JsonProperty("IcdCode")]
         public string IcdCode{ get; set; }
 
 

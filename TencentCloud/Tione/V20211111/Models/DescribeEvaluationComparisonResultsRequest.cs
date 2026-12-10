@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEvaluationComparisonResultsRequest : AbstractModel
+    public class DescribeEvaluationComparisonResultsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// 上限 20：性能结果需要按 execution 下载并解压结果文件，无上限会打死接口
         /// </summary>
-        [JsonProperty("Selections")]
+        [Newtonsoft.Json.JsonProperty("Selections")]
         public ComparisonTaskSelection[] Selections{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RansomDefenseStrategyMachineInfo : AbstractModel
+    public class RansomDefenseStrategyMachineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 指定硬盘列表，为空时表示所有硬盘：disk_id1|disk_name1;disk_id2|disk_name2
         /// </summary>
-        [JsonProperty("DiskInfo")]
+        [Newtonsoft.Json.JsonProperty("DiskInfo")]
         public string DiskInfo{ get; set; }
 
 

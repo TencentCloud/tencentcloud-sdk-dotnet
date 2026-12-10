@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceIds : AbstractModel
+    public class ResourceIds : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络ID。
         /// </summary>
-        [JsonProperty("VPCId")]
+        [Newtonsoft.Json.JsonProperty("VPCId")]
         public string VPCId{ get; set; }
 
         /// <summary>
         /// 子网ID。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 安全组ID。
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// TDSQL-C Mysql版数据库ID。
         /// </summary>
-        [JsonProperty("TDSQLCId")]
+        [Newtonsoft.Json.JsonProperty("TDSQLCId")]
         public string TDSQLCId{ get; set; }
 
         /// <summary>
         /// 文件存储ID。
         /// </summary>
-        [JsonProperty("CFSId")]
+        [Newtonsoft.Json.JsonProperty("CFSId")]
         public string CFSId{ get; set; }
 
         /// <summary>
@@ -61,31 +59,31 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - TB：turbo标准型
         /// - TP：turbo性能型
         /// </summary>
-        [JsonProperty("CFSStorageType")]
+        [Newtonsoft.Json.JsonProperty("CFSStorageType")]
         public string CFSStorageType{ get; set; }
 
         /// <summary>
         /// 云服务器ID。
         /// </summary>
-        [JsonProperty("CVMId")]
+        [Newtonsoft.Json.JsonProperty("CVMId")]
         public string CVMId{ get; set; }
 
         /// <summary>
         /// 弹性容器集群ID。
         /// </summary>
-        [JsonProperty("EKSId")]
+        [Newtonsoft.Json.JsonProperty("EKSId")]
         public string EKSId{ get; set; }
 
         /// <summary>
         /// TKE容器集群ID。
         /// </summary>
-        [JsonProperty("TKEId")]
+        [Newtonsoft.Json.JsonProperty("TKEId")]
         public string TKEId{ get; set; }
 
         /// <summary>
         /// TKE系统节点池ID。
         /// </summary>
-        [JsonProperty("TKESystemNodePoolId")]
+        [Newtonsoft.Json.JsonProperty("TKESystemNodePoolId")]
         public string TKESystemNodePoolId{ get; set; }
 
 

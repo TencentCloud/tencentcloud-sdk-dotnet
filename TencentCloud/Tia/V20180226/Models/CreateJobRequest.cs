@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tia.V20180226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateJobRequest : AbstractModel
+    public class CreateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 运行任务的集群，详见 [使用集群](https://cloud.tencent.com/document/product/851/17317)
         /// </summary>
-        [JsonProperty("Cluster")]
+        [Newtonsoft.Json.JsonProperty("Cluster")]
         public string Cluster{ get; set; }
 
         /// <summary>
         /// 运行任务的环境，详见 [运行环境](https://cloud.tencent.com/document/product/851/17320)
         /// </summary>
-        [JsonProperty("RuntimeVersion")]
+        [Newtonsoft.Json.JsonProperty("RuntimeVersion")]
         public string RuntimeVersion{ get; set; }
 
         /// <summary>
         /// 挂载的路径，支持 NFS，[CFS](https://cloud.tencent.com/product/cfs) 和 [COS](https://cloud.tencent.com/product/cos)，其中 COS 只在 [TI-A 定制环境](https://cloud.tencent.com/document/product/851/17320#ti-a-.E5.AE.9A.E5.88.B6.E7.8E.AF.E5.A2.83) 中支持
         /// </summary>
-        [JsonProperty("PackageDir")]
+        [Newtonsoft.Json.JsonProperty("PackageDir")]
         public string[] PackageDir{ get; set; }
 
         /// <summary>
         /// 任务启动命令
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string[] Command{ get; set; }
 
         /// <summary>
         /// 任务启动参数
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string[] Args{ get; set; }
 
         /// <summary>
         /// 运行任务的配置信息，详见 [训练规模](https://cloud.tencent.com/document/product/851/17319)
         /// </summary>
-        [JsonProperty("ScaleTier")]
+        [Newtonsoft.Json.JsonProperty("ScaleTier")]
         public string ScaleTier{ get; set; }
 
         /// <summary>
         /// Master 机器类型，ScaleTier 取值为 `CUSTOM` 时必填，详见 [训练规模](https://cloud.tencent.com/document/product/851/17319)
         /// </summary>
-        [JsonProperty("MasterType")]
+        [Newtonsoft.Json.JsonProperty("MasterType")]
         public string MasterType{ get; set; }
 
         /// <summary>
         /// Worker 机器类型，ScaleTier 取值为 `CUSTOM` 时必填，详见 [训练规模](https://cloud.tencent.com/document/product/851/17319)
         /// </summary>
-        [JsonProperty("WorkerType")]
+        [Newtonsoft.Json.JsonProperty("WorkerType")]
         public string WorkerType{ get; set; }
 
         /// <summary>
         /// Parameter server 机器类型，ScaleTier 取值为 `CUSTOM` 时必填,详见 [训练规模](https://cloud.tencent.com/document/product/851/17319)
         /// </summary>
-        [JsonProperty("ParameterServerType")]
+        [Newtonsoft.Json.JsonProperty("ParameterServerType")]
         public string ParameterServerType{ get; set; }
 
         /// <summary>
         /// Worker 机器数量，ScaleTier 取值为 `CUSTOM` 时必填,详见 [训练规模](https://cloud.tencent.com/document/product/851/17319)
         /// </summary>
-        [JsonProperty("WorkerCount")]
+        [Newtonsoft.Json.JsonProperty("WorkerCount")]
         public ulong? WorkerCount{ get; set; }
 
         /// <summary>
         /// Parameter server 机器数量，ScaleTier 取值为 `CUSTOM` 时必填,详见 [训练规模](https://cloud.tencent.com/document/product/851/17319)
         /// </summary>
-        [JsonProperty("ParameterServerCount")]
+        [Newtonsoft.Json.JsonProperty("ParameterServerCount")]
         public ulong? ParameterServerCount{ get; set; }
 
         /// <summary>
         /// 启动 debug 模式，默认为 false
         /// </summary>
-        [JsonProperty("Debug")]
+        [Newtonsoft.Json.JsonProperty("Debug")]
         public bool? Debug{ get; set; }
 
         /// <summary>
         /// 运行任务的其他配置信息
         /// </summary>
-        [JsonProperty("RuntimeConf")]
+        [Newtonsoft.Json.JsonProperty("RuntimeConf")]
         public string[] RuntimeConf{ get; set; }
 
 

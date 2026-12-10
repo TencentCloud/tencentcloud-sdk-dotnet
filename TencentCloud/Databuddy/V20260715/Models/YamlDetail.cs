@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class YamlDetail : AbstractModel
+    public class YamlDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("ItemType")]
+        [Newtonsoft.Json.JsonProperty("ItemType")]
         public string ItemType{ get; set; }
 
         /// <summary>
         /// 操作
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// 成功
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public bool? Success{ get; set; }
 
         /// <summary>
         /// 错误
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

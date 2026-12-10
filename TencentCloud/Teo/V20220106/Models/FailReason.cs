@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FailReason : AbstractModel
+    public class FailReason : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 失败原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 处理失败的资源列表。
         /// 该列表元素来源于输入参数中的Targets，因此格式和入参中的Targets保持一致
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public string[] Targets{ get; set; }
 
 

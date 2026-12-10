@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StrategyDetail : AbstractModel
+    public class StrategyDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
         /// 策略名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 线路
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public Source[] Source{ get; set; }
 
         /// <summary>
         /// 主力地址池集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MainAddressPoolSet")]
+        [Newtonsoft.Json.JsonProperty("MainAddressPoolSet")]
         public MainAddressPool[] MainAddressPoolSet{ get; set; }
 
         /// <summary>
         /// 兜底地址池id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FallbackAddressPoolSet")]
+        [Newtonsoft.Json.JsonProperty("FallbackAddressPoolSet")]
         public MainAddressPool[] FallbackAddressPoolSet{ get; set; }
 
         /// <summary>
         /// 是否保留线路：enabled保留，disabled不保留，只保留默认线路
         /// </summary>
-        [JsonProperty("KeepDomainRecords")]
+        [Newtonsoft.Json.JsonProperty("KeepDomainRecords")]
         public string KeepDomainRecords{ get; set; }
 
         /// <summary>
         /// 生效主力地址池id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActivateMainPoolId")]
+        [Newtonsoft.Json.JsonProperty("ActivateMainPoolId")]
         public ulong? ActivateMainPoolId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public string UpdatedOn{ get; set; }
 
         /// <summary>
         /// 调度模式：AUTO默认；PAUSE仅暂停不切换
         /// </summary>
-        [JsonProperty("SwitchPoolType")]
+        [Newtonsoft.Json.JsonProperty("SwitchPoolType")]
         public string SwitchPoolType{ get; set; }
 
 

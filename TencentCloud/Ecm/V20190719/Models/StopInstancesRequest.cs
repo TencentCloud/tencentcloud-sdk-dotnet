@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopInstancesRequest : AbstractModel
+    public class StopInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要关机的实例ID列表。在单次请求的过程中，单个region下的请求实例数上限为100。
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// 是否在正常关闭失败后选择强制关闭实例，默认为false，即否。
         /// </summary>
-        [JsonProperty("ForceStop")]
+        [Newtonsoft.Json.JsonProperty("ForceStop")]
         public bool? ForceStop{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// SOFT：仅软关机；
         /// 默认为SOFT。
         /// </summary>
-        [JsonProperty("StopType")]
+        [Newtonsoft.Json.JsonProperty("StopType")]
         public string StopType{ get; set; }
 
 

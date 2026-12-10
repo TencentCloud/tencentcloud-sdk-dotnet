@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InterconnectPair : AbstractModel
+    public class InterconnectPair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集合A
         /// </summary>
-        [JsonProperty("GroupA")]
+        [Newtonsoft.Json.JsonProperty("GroupA")]
         public AccessInstanceInfo[] GroupA{ get; set; }
 
         /// <summary>
         /// 集合B
         /// </summary>
-        [JsonProperty("GroupB")]
+        [Newtonsoft.Json.JsonProperty("GroupB")]
         public AccessInstanceInfo[] GroupB{ get; set; }
 
         /// <summary>
         /// 互联模式："CrossConnect": 交叉互联（组A内每个实例和组B内每个实例互联），"FullMesh": 全互联（组A实际和组B内容一致，相当于组内两两互联）
         /// </summary>
-        [JsonProperty("InterconnectMode")]
+        [Newtonsoft.Json.JsonProperty("InterconnectMode")]
         public string InterconnectMode{ get; set; }
 
 

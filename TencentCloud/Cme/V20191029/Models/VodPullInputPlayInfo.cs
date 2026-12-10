@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VodPullInputPlayInfo : AbstractModel
+    public class VodPullInputPlayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前正在播放文件 Url 。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 点播文件已播放时长，单位：秒。
         /// </summary>
-        [JsonProperty("TimeOffset")]
+        [Newtonsoft.Json.JsonProperty("TimeOffset")]
         public float? TimeOffset{ get; set; }
 
 

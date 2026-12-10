@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataLeakOutAlertEvent : AbstractModel
+    public class DataLeakOutAlertEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险ID
         /// </summary>
-        [JsonProperty("RiskID")]
+        [Newtonsoft.Json.JsonProperty("RiskID")]
         public string RiskID{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 源IP
         /// </summary>
-        [JsonProperty("SrcIP")]
+        [Newtonsoft.Json.JsonProperty("SrcIP")]
         public string SrcIP{ get; set; }
 
         /// <summary>
         /// 目的IP端口，多个以逗号连接：1.1.1.1:80,1.1.1.1:8080
         /// </summary>
-        [JsonProperty("DstIPPort")]
+        [Newtonsoft.Json.JsonProperty("DstIPPort")]
         public string DstIPPort{ get; set; }
 
         /// <summary>
         /// hostname
         /// </summary>
-        [JsonProperty("Hostname")]
+        [Newtonsoft.Json.JsonProperty("Hostname")]
         public string Hostname{ get; set; }
 
         /// <summary>
         /// 目的服务类型
         /// </summary>
-        [JsonProperty("DstServiceType")]
+        [Newtonsoft.Json.JsonProperty("DstServiceType")]
         public string DstServiceType{ get; set; }
 
         /// <summary>
         /// 目的服务名称
         /// </summary>
-        [JsonProperty("DstServiceName")]
+        [Newtonsoft.Json.JsonProperty("DstServiceName")]
         public string DstServiceName{ get; set; }
 
         /// <summary>
         /// 以逗号连接的敏感类型ID集合: 10001,10002,10003
         /// </summary>
-        [JsonProperty("LeakTypeSet")]
+        [Newtonsoft.Json.JsonProperty("LeakTypeSet")]
         public string LeakTypeSet{ get; set; }
 
         /// <summary>
         /// 事件数量
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public ulong? EventCount{ get; set; }
 
         /// <summary>
         /// 首次识别时间
         /// </summary>
-        [JsonProperty("FirstIdentificationTime")]
+        [Newtonsoft.Json.JsonProperty("FirstIdentificationTime")]
         public string FirstIdentificationTime{ get; set; }
 
         /// <summary>
         /// 最近识别时间
         /// </summary>
-        [JsonProperty("LatestIdentificationTime")]
+        [Newtonsoft.Json.JsonProperty("LatestIdentificationTime")]
         public string LatestIdentificationTime{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 处置状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// API
         /// </summary>
-        [JsonProperty("ApiPattern")]
+        [Newtonsoft.Json.JsonProperty("ApiPattern")]
         public string ApiPattern{ get; set; }
 
         /// <summary>
         /// AI分析状态
         /// </summary>
-        [JsonProperty("AnalysisStatus")]
+        [Newtonsoft.Json.JsonProperty("AnalysisStatus")]
         public ulong? AnalysisStatus{ get; set; }
 
         /// <summary>
         /// AI分析失败原因（失败时）
         /// </summary>
-        [JsonProperty("AnalysisFailReason")]
+        [Newtonsoft.Json.JsonProperty("AnalysisFailReason")]
         public string AnalysisFailReason{ get; set; }
 
         /// <summary>
         /// API业务类型
         /// </summary>
-        [JsonProperty("ApiBizType")]
+        [Newtonsoft.Json.JsonProperty("ApiBizType")]
         public string ApiBizType{ get; set; }
 
         /// <summary>
         /// 风险类型（风险场景）
         /// </summary>
-        [JsonProperty("RiskScenario")]
+        [Newtonsoft.Json.JsonProperty("RiskScenario")]
         public string RiskScenario{ get; set; }
 
         /// <summary>
         /// AI建议风险等级
         /// </summary>
-        [JsonProperty("AiSuggestedLevel")]
+        [Newtonsoft.Json.JsonProperty("AiSuggestedLevel")]
         public long? AiSuggestedLevel{ get; set; }
 
         /// <summary>
         /// 目的IP地理信息
         /// </summary>
-        [JsonProperty("DstGeoLocation")]
+        [Newtonsoft.Json.JsonProperty("DstGeoLocation")]
         public string DstGeoLocation{ get; set; }
 
         /// <summary>
         /// 最高敏感等级
         /// </summary>
-        [JsonProperty("HighestLevel")]
+        [Newtonsoft.Json.JsonProperty("HighestLevel")]
         public string HighestLevel{ get; set; }
 
 

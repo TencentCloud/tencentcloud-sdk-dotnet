@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostAlias : AbstractModel
+    public class HostAlias : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需绑定的域名列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostNames")]
+        [Newtonsoft.Json.JsonProperty("HostNames")]
         public string[] HostNames{ get; set; }
 
         /// <summary>
         /// 需绑定的 IP 地址
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
 

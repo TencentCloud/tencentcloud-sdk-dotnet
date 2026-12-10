@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrdersRequest : AbstractModel
+    public class DescribeOrdersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单名集合
         /// </summary>
-        [JsonProperty("DealNames")]
+        [Newtonsoft.Json.JsonProperty("DealNames")]
         public string[] DealNames{ get; set; }
 
 

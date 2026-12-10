@@ -17,288 +17,286 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRepoInfo : AbstractModel
+    public class ImageRepoInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像Digest
         /// </summary>
-        [JsonProperty("ImageDigest")]
+        [Newtonsoft.Json.JsonProperty("ImageDigest")]
         public string ImageDigest{ get; set; }
 
         /// <summary>
         /// 镜像仓库地址
         /// </summary>
-        [JsonProperty("ImageRepoAddress")]
+        [Newtonsoft.Json.JsonProperty("ImageRepoAddress")]
         public string ImageRepoAddress{ get; set; }
 
         /// <summary>
         /// 仓库类型
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// 镜像名称
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 镜像版本
         /// </summary>
-        [JsonProperty("ImageTag")]
+        [Newtonsoft.Json.JsonProperty("ImageTag")]
         public string ImageTag{ get; set; }
 
         /// <summary>
         /// 镜像大小
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public ulong? ImageSize{ get; set; }
 
         /// <summary>
         /// 最近扫描时间
         /// </summary>
-        [JsonProperty("ScanTime")]
+        [Newtonsoft.Json.JsonProperty("ScanTime")]
         public string ScanTime{ get; set; }
 
         /// <summary>
         /// 扫描状态
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public string ScanStatus{ get; set; }
 
         /// <summary>
         /// 安全漏洞数
         /// </summary>
-        [JsonProperty("VulCnt")]
+        [Newtonsoft.Json.JsonProperty("VulCnt")]
         public ulong? VulCnt{ get; set; }
 
         /// <summary>
         /// 木马病毒数
         /// </summary>
-        [JsonProperty("VirusCnt")]
+        [Newtonsoft.Json.JsonProperty("VirusCnt")]
         public ulong? VirusCnt{ get; set; }
 
         /// <summary>
         /// 风险行为数
         /// </summary>
-        [JsonProperty("RiskCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskCnt")]
         public ulong? RiskCnt{ get; set; }
 
         /// <summary>
         /// 敏感信息数
         /// </summary>
-        [JsonProperty("SentiveInfoCnt")]
+        [Newtonsoft.Json.JsonProperty("SentiveInfoCnt")]
         [System.Obsolete]
         public ulong? SentiveInfoCnt{ get; set; }
 
         /// <summary>
         /// 是否可信镜像
         /// </summary>
-        [JsonProperty("IsTrustImage")]
+        [Newtonsoft.Json.JsonProperty("IsTrustImage")]
         public bool? IsTrustImage{ get; set; }
 
         /// <summary>
         /// 镜像系统
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// 木马扫描错误
         /// </summary>
-        [JsonProperty("ScanVirusError")]
+        [Newtonsoft.Json.JsonProperty("ScanVirusError")]
         public string ScanVirusError{ get; set; }
 
         /// <summary>
         /// 漏洞扫描错误
         /// </summary>
-        [JsonProperty("ScanVulError")]
+        [Newtonsoft.Json.JsonProperty("ScanVulError")]
         public string ScanVulError{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 高危扫描错误
         /// </summary>
-        [JsonProperty("ScanRiskError")]
+        [Newtonsoft.Json.JsonProperty("ScanRiskError")]
         public string ScanRiskError{ get; set; }
 
         /// <summary>
         /// 敏感信息扫描进度
         /// </summary>
-        [JsonProperty("ScanVirusProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanVirusProgress")]
         public ulong? ScanVirusProgress{ get; set; }
 
         /// <summary>
         /// 木马扫描进度
         /// </summary>
-        [JsonProperty("ScanVulProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanVulProgress")]
         public ulong? ScanVulProgress{ get; set; }
 
         /// <summary>
         /// 漏洞扫描进度
         /// </summary>
-        [JsonProperty("ScanRiskProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanRiskProgress")]
         public ulong? ScanRiskProgress{ get; set; }
 
         /// <summary>
         /// 剩余扫描时间秒
         /// </summary>
-        [JsonProperty("ScanRemainTime")]
+        [Newtonsoft.Json.JsonProperty("ScanRemainTime")]
         public ulong? ScanRemainTime{ get; set; }
 
         /// <summary>
         /// cve扫描状态
         /// </summary>
-        [JsonProperty("CveStatus")]
+        [Newtonsoft.Json.JsonProperty("CveStatus")]
         public string CveStatus{ get; set; }
 
         /// <summary>
         /// 高危扫描状态
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public string RiskStatus{ get; set; }
 
         /// <summary>
         /// 木马扫描状态
         /// </summary>
-        [JsonProperty("VirusStatus")]
+        [Newtonsoft.Json.JsonProperty("VirusStatus")]
         public string VirusStatus{ get; set; }
 
         /// <summary>
         /// 总进度
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// 授权状态
         /// </summary>
-        [JsonProperty("IsAuthorized")]
+        [Newtonsoft.Json.JsonProperty("IsAuthorized")]
         public ulong? IsAuthorized{ get; set; }
 
         /// <summary>
         /// 仓库区域
         /// </summary>
-        [JsonProperty("RegistryRegion")]
+        [Newtonsoft.Json.JsonProperty("RegistryRegion")]
         public string RegistryRegion{ get; set; }
 
         /// <summary>
         /// 列表id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 镜像Id
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 镜像创建的时间
         /// </summary>
-        [JsonProperty("ImageCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ImageCreateTime")]
         public string ImageCreateTime{ get; set; }
 
         /// <summary>
         /// 是否为镜像的最新版本
         /// </summary>
-        [JsonProperty("IsLatestImage")]
+        [Newtonsoft.Json.JsonProperty("IsLatestImage")]
         public bool? IsLatestImage{ get; set; }
 
         /// <summary>
         /// low级别漏洞个数
         /// </summary>
-        [JsonProperty("LowLevelVulCnt")]
+        [Newtonsoft.Json.JsonProperty("LowLevelVulCnt")]
         public ulong? LowLevelVulCnt{ get; set; }
 
         /// <summary>
         /// medium级别漏洞个数
         /// </summary>
-        [JsonProperty("MediumLevelVulCnt")]
+        [Newtonsoft.Json.JsonProperty("MediumLevelVulCnt")]
         public ulong? MediumLevelVulCnt{ get; set; }
 
         /// <summary>
         /// high级别漏洞个数
         /// </summary>
-        [JsonProperty("HighLevelVulCnt")]
+        [Newtonsoft.Json.JsonProperty("HighLevelVulCnt")]
         public ulong? HighLevelVulCnt{ get; set; }
 
         /// <summary>
         /// critical级别漏洞个数
         /// </summary>
-        [JsonProperty("CriticalLevelVulCnt")]
+        [Newtonsoft.Json.JsonProperty("CriticalLevelVulCnt")]
         public ulong? CriticalLevelVulCnt{ get; set; }
 
         /// <summary>
         /// 关联容器数
         /// </summary>
-        [JsonProperty("ContainerCnt")]
+        [Newtonsoft.Json.JsonProperty("ContainerCnt")]
         public ulong? ContainerCnt{ get; set; }
 
         /// <summary>
         /// 组件数
         /// </summary>
-        [JsonProperty("ComponentCnt")]
+        [Newtonsoft.Json.JsonProperty("ComponentCnt")]
         public ulong? ComponentCnt{ get; set; }
 
         /// <summary>
         /// 是否运行中
         /// </summary>
-        [JsonProperty("IsRunning")]
+        [Newtonsoft.Json.JsonProperty("IsRunning")]
         public bool? IsRunning{ get; set; }
 
         /// <summary>
         /// 是否存在必修漏洞
         /// </summary>
-        [JsonProperty("HasNeedFixVul")]
+        [Newtonsoft.Json.JsonProperty("HasNeedFixVul")]
         public bool? HasNeedFixVul{ get; set; }
 
         /// <summary>
         /// 敏感信息
         /// </summary>
-        [JsonProperty("SensitiveInfoCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveInfoCnt")]
         public ulong? SensitiveInfoCnt{ get; set; }
 
         /// <summary>
         /// 是否推荐处置
         /// </summary>
-        [JsonProperty("RecommendedFix")]
+        [Newtonsoft.Json.JsonProperty("RecommendedFix")]
         public bool? RecommendedFix{ get; set; }
 
         /// <summary>
         /// 解决方案
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// 原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

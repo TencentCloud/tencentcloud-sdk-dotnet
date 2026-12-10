@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentConfigSettingResponse : AbstractModel
+    public class DescribeAgentConfigSettingResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>增强日志模式开关，0-关闭 1-开启（未配置时为空）</p>
         /// </summary>
-        [JsonProperty("EnhanceLogMode")]
+        [Newtonsoft.Json.JsonProperty("EnhanceLogMode")]
         public ulong? EnhanceLogMode{ get; set; }
 
         /// <summary>
         /// <p>恶意软件 POC 模式开关，0-关闭 1-开启（未配置时为空）</p>
         /// </summary>
-        [JsonProperty("MalwarePocMode")]
+        [Newtonsoft.Json.JsonProperty("MalwarePocMode")]
         public ulong? MalwarePocMode{ get; set; }
 
         /// <summary>
         /// <p>上报源端口开关（兼容旧版本），0-关闭 1-开启</p>
         /// </summary>
-        [JsonProperty("ReportSourcePort")]
+        [Newtonsoft.Json.JsonProperty("ReportSourcePort")]
         public ulong? ReportSourcePort{ get; set; }
 
         /// <summary>
         /// <p>已开启的日志采集类型列表，如 tcp_ingress、tcp_src_port、http_egress、http_ingress、app_access</p>
         /// </summary>
-        [JsonProperty("LogCollectSettings")]
+        [Newtonsoft.Json.JsonProperty("LogCollectSettings")]
         public string[] LogCollectSettings{ get; set; }
 
         /// <summary>
         /// <p>资产选择方式：all/tag/direct</p>
         /// </summary>
-        [JsonProperty("AssetSelectionType")]
+        [Newtonsoft.Json.JsonProperty("AssetSelectionType")]
         public string AssetSelectionType{ get; set; }
 
         /// <summary>
         /// <p>按标签选择时的标签ID数组</p>
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public string[] TagIds{ get; set; }
 
         /// <summary>
         /// <p>直接选择的主机instance_id列表</p>
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>排除的主机instance_id列表</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDs")]
         public string[] ExcludeInstanceIDs{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

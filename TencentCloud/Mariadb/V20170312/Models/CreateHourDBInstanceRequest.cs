@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHourDBInstanceRequest : AbstractModel
+    public class CreateHourDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点可用区分布，可填写多个可用区。
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// 节点个数
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// 内存大小，单位：GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 储存大小，单位：GB
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// 购买实例数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 项目ID，不传表示默认项目
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 统一网络ID，不传表示基础网络
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 统一子网ID，VpcId有值时需填写
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 数据库引擎版本，当前可选：8.0，5.7，10.1。
         /// </summary>
-        [JsonProperty("DbVersionId")]
+        [Newtonsoft.Json.JsonProperty("DbVersionId")]
         public string DbVersionId{ get; set; }
 
         /// <summary>
         /// 自定义实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 安全组ID，不传表示不绑定安全组
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 是否支持IPv6，0:不支持，1:支持
         /// </summary>
-        [JsonProperty("Ipv6Flag")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Flag")]
         public long? Ipv6Flag{ get; set; }
 
         /// <summary>
         /// 标签键值对数组
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// DCN源地域
         /// </summary>
-        [JsonProperty("DcnRegion")]
+        [Newtonsoft.Json.JsonProperty("DcnRegion")]
         public string DcnRegion{ get; set; }
 
         /// <summary>
         /// DCN源实例ID
         /// </summary>
-        [JsonProperty("DcnInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DcnInstanceId")]
         public string DcnInstanceId{ get; set; }
 
         /// <summary>
@@ -119,31 +117,31 @@ namespace TencentCloud.Mariadb.V20170312.Models
         /// character_set_server（字符集，必传），lower_case_table_names（表名大小写敏感，必传，0 - 敏感；1-不敏感），
         /// innodb_page_size（innodb数据页，默认16K），sync_mode（同步模式：0 - 异步； 1 - 强同步；2 - 强同步可退化，默认为强同步可退化）。
         /// </summary>
-        [JsonProperty("InitParams")]
+        [Newtonsoft.Json.JsonProperty("InitParams")]
         public DBParamValue[] InitParams{ get; set; }
 
         /// <summary>
         /// 回档源实例ID，例如“2021-11-22 00:00:00”
         /// </summary>
-        [JsonProperty("RollbackInstanceId")]
+        [Newtonsoft.Json.JsonProperty("RollbackInstanceId")]
         public string RollbackInstanceId{ get; set; }
 
         /// <summary>
         /// 回档时间
         /// </summary>
-        [JsonProperty("RollbackTime")]
+        [Newtonsoft.Json.JsonProperty("RollbackTime")]
         public string RollbackTime{ get; set; }
 
         /// <summary>
         /// DCN同步模式，0：异步， 1：强同步
         /// </summary>
-        [JsonProperty("DcnSyncMode")]
+        [Newtonsoft.Json.JsonProperty("DcnSyncMode")]
         public long? DcnSyncMode{ get; set; }
 
         /// <summary>
         /// cpu类型，英特尔：Intel/AMD，海光：Hygon，默认Intel/AMD
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
 

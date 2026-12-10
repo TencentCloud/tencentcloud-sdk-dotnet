@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeESHitsRequest : AbstractModel
+    public class DescribeESHitsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES查询条件JSON
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 日志类型列表
         /// </summary>
-        [JsonProperty("LogTypes")]
+        [Newtonsoft.Json.JsonProperty("LogTypes")]
         public string[] LogTypes{ get; set; }
 
 

@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskStatus : AbstractModel
+    public class TaskStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务标识。注意：TaskId数据类型为uint64。</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务状态码，0：任务等待，1：任务执行中，2：任务成功，3：任务失败。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>任务状态，waiting：任务等待，doing：任务执行中，success：任务成功，failed：任务失败。</p>
         /// </summary>
-        [JsonProperty("StatusStr")]
+        [Newtonsoft.Json.JsonProperty("StatusStr")]
         public string StatusStr{ get; set; }
 
         /// <summary>
         /// <p>识别结果。</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// <p>失败原因说明。</p>
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// <p>识别结果详情，包含每个句子中的词时间偏移，一般用于生成字幕的场景。(录音识别请求中ResTextFormat=1时该字段不为空)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultDetail")]
+        [Newtonsoft.Json.JsonProperty("ResultDetail")]
         public SentenceDetail[] ResultDetail{ get; set; }
 
         /// <summary>
         /// <p>音频时长(秒)。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioDuration")]
+        [Newtonsoft.Json.JsonProperty("AudioDuration")]
         public float? AudioDuration{ get; set; }
 
         /// <summary>
         /// <p>大模型后处理结果</p>
         /// </summary>
-        [JsonProperty("LlmResults")]
+        [Newtonsoft.Json.JsonProperty("LlmResults")]
         public LlmResult[] LlmResults{ get; set; }
 
         /// <summary>
         /// <p>说话人上下文 ID</p>
         /// </summary>
-        [JsonProperty("SpeakerContextId")]
+        [Newtonsoft.Json.JsonProperty("SpeakerContextId")]
         public string SpeakerContextId{ get; set; }
 
 

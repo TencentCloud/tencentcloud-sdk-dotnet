@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionInfo : AbstractModel
+    public class RegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域名称，例如，ap-guangzhou。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 地域描述，例如，华南地区(广州)。
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 地域是否可用状态，取值仅为AVAILABLE（表示可用状态）。
         /// </summary>
-        [JsonProperty("RegionState")]
+        [Newtonsoft.Json.JsonProperty("RegionState")]
         public string RegionState{ get; set; }
 
         /// <summary>
         /// 是否中国大陆地域
         /// </summary>
-        [JsonProperty("IsChinaMainland")]
+        [Newtonsoft.Json.JsonProperty("IsChinaMainland")]
         public bool? IsChinaMainland{ get; set; }
 
 

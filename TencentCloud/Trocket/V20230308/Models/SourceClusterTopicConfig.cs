@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceClusterTopicConfig : AbstractModel
+    public class SourceClusterTopicConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主题名称，可在[DescribeMigratingTopicList](https://cloud.tencent.com/document/api/1493/118007)接口返回的[MigratingTopic](https://cloud.tencent.com/document/api/1493/96031#MigratingTopic)数据结构中获得。
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
@@ -45,31 +43,31 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// Transaction 事务消息
         /// DelayScheduled 延时消息
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public string TopicType{ get; set; }
 
         /// <summary>
         /// 队列数
         /// </summary>
-        [JsonProperty("QueueNum")]
+        [Newtonsoft.Json.JsonProperty("QueueNum")]
         public long? QueueNum{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否已导入，作为入参时无效
         /// </summary>
-        [JsonProperty("Imported")]
+        [Newtonsoft.Json.JsonProperty("Imported")]
         public bool? Imported{ get; set; }
 
         /// <summary>
         /// 命名空间，仅4.x集群有效
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
@@ -81,25 +79,25 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 
         /// 仅作为出参可用
         /// </summary>
-        [JsonProperty("ImportStatus")]
+        [Newtonsoft.Json.JsonProperty("ImportStatus")]
         public string ImportStatus{ get; set; }
 
         /// <summary>
         /// 4.x的命名空间，出参使用
         /// </summary>
-        [JsonProperty("NamespaceV4")]
+        [Newtonsoft.Json.JsonProperty("NamespaceV4")]
         public string NamespaceV4{ get; set; }
 
         /// <summary>
         /// 4.x的主题名，出参使用
         /// </summary>
-        [JsonProperty("TopicNameV4")]
+        [Newtonsoft.Json.JsonProperty("TopicNameV4")]
         public string TopicNameV4{ get; set; }
 
         /// <summary>
         /// 4.x的完整命名空间，出参使用
         /// </summary>
-        [JsonProperty("FullNamespaceV4")]
+        [Newtonsoft.Json.JsonProperty("FullNamespaceV4")]
         public string FullNamespaceV4{ get; set; }
 
 

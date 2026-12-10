@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppSharedKbInfo : AbstractModel
+    public class AppSharedKbInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享知识库ID
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// 共享知识库名称
         /// </summary>
-        [JsonProperty("KbName")]
+        [Newtonsoft.Json.JsonProperty("KbName")]
         public string KbName{ get; set; }
 
 

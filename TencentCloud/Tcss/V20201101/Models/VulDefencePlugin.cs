@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulDefencePlugin : AbstractModel
+    public class VulDefencePlugin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// java进程pid
         /// </summary>
-        [JsonProperty("PID")]
+        [Newtonsoft.Json.JsonProperty("PID")]
         public long? PID{ get; set; }
 
         /// <summary>
         /// 进程主类名
         /// </summary>
-        [JsonProperty("MainClass")]
+        [Newtonsoft.Json.JsonProperty("MainClass")]
         public string MainClass{ get; set; }
 
         /// <summary>
         /// 插件运行状态：注入中:INJECTING，注入成功：SUCCESS，注入失败：FAIL，插件超时：TIMEOUT，插件退出：QUIT
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 错误日志
         /// </summary>
-        [JsonProperty("ErrorLog")]
+        [Newtonsoft.Json.JsonProperty("ErrorLog")]
         public string ErrorLog{ get; set; }
 
 

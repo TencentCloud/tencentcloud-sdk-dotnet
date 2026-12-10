@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmNoticesRequest : AbstractModel
+    public class DescribeAlarmNoticesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模块名，这里填“monitor”</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>页码 最小为1</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>分页大小 1～200</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>按更新时间排序方式 ASC=正序 DESC=倒序</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>主账号 uid 用于创建预设通知</p>
         /// </summary>
-        [JsonProperty("OwnerUid")]
+        [Newtonsoft.Json.JsonProperty("OwnerUid")]
         public long? OwnerUid{ get; set; }
 
         /// <summary>
         /// <p>告警通知模板名称 用来模糊搜索</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>根据接收人过滤告警通知模板需要选定通知用户类型 USER=用户 GROUP=用户组 传空=不按接收人过滤</p>
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
         /// <p>接收对象列表</p>
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public long?[] UserIds{ get; set; }
 
         /// <summary>
         /// <p>接收组列表</p>
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public long?[] GroupIds{ get; set; }
 
         /// <summary>
         /// <p>根据通知模板 id 过滤，空数组/不传则不过滤</p>
         /// </summary>
-        [JsonProperty("NoticeIds")]
+        [Newtonsoft.Json.JsonProperty("NoticeIds")]
         public string[] NoticeIds{ get; set; }
 
         /// <summary>
         /// <p>模板根据标签过滤</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>值班列表</p>
         /// </summary>
-        [JsonProperty("OnCallFormIDs")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormIDs")]
         public string[] OnCallFormIDs{ get; set; }
 
 

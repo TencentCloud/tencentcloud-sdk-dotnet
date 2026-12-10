@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudStorageAIServiceTaskRequest : AbstractModel
+    public class DescribeCloudStorageAIServiceTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// 
         /// 若传入该参数，则响应中将包含所有文件的下载 URL
         /// </summary>
-        [JsonProperty("FileURLExpireTime")]
+        [Newtonsoft.Json.JsonProperty("FileURLExpireTime")]
         public long? FileURLExpireTime{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotificationFatigue : AbstractModel
+    public class NotificationFatigue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通知次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotifyCount")]
+        [Newtonsoft.Json.JsonProperty("NotifyCount")]
         public long? NotifyCount{ get; set; }
 
         /// <summary>
         /// 通知间隔，单位分钟。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotifyInterval")]
+        [Newtonsoft.Json.JsonProperty("NotifyInterval")]
         public long? NotifyInterval{ get; set; }
 
         /// <summary>
         /// 免打扰时间，例如示例值每周一、周二的00:00到09:00免打扰
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QuietIntervals")]
+        [Newtonsoft.Json.JsonProperty("QuietIntervals")]
         public AlarmQuietInterval[] QuietIntervals{ get; set; }
 
 

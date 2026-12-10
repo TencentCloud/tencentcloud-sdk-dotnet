@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLogDownloadTaskRequest : AbstractModel
+    public class CreateLogDownloadTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("NodeNames")]
+        [Newtonsoft.Json.JsonProperty("NodeNames")]
         public string[] NodeNames{ get; set; }
 
         /// <summary>
         /// 日志类别
         /// </summary>
-        [JsonProperty("LogComponents")]
+        [Newtonsoft.Json.JsonProperty("LogComponents")]
         public string[] LogComponents{ get; set; }
 
         /// <summary>
         /// 日志等级
         /// </summary>
-        [JsonProperty("LogLevels")]
+        [Newtonsoft.Json.JsonProperty("LogLevels")]
         public string[] LogLevels{ get; set; }
 
         /// <summary>
         /// 日志ID
         /// </summary>
-        [JsonProperty("LogIds")]
+        [Newtonsoft.Json.JsonProperty("LogIds")]
         public string[] LogIds{ get; set; }
 
         /// <summary>
         /// 日志连接信息
         /// </summary>
-        [JsonProperty("LogConnections")]
+        [Newtonsoft.Json.JsonProperty("LogConnections")]
         public string[] LogConnections{ get; set; }
 
         /// <summary>
         /// 日志详情过滤字段
         /// </summary>
-        [JsonProperty("LogDetailParams")]
+        [Newtonsoft.Json.JsonProperty("LogDetailParams")]
         public string[] LogDetailParams{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIdentifyCount : AbstractModel
+    public class DspmIdentifyCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 身份类型。0-未定义 2-长期身份 3-临时身份
         /// </summary>
-        [JsonProperty("IdentifyType")]
+        [Newtonsoft.Json.JsonProperty("IdentifyType")]
         public long? IdentifyType{ get; set; }
 
         /// <summary>
         /// 个数。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

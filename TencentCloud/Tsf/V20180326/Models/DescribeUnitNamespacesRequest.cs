@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUnitNamespacesRequest : AbstractModel
+    public class DescribeUnitNamespacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关实体ID
         /// </summary>
-        [JsonProperty("GatewayInstanceId")]
+        [Newtonsoft.Json.JsonProperty("GatewayInstanceId")]
         public string GatewayInstanceId{ get; set; }
 
         /// <summary>
         /// 根据命名空间名或ID模糊查询
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// 翻页查询偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 翻页查询每页记录数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

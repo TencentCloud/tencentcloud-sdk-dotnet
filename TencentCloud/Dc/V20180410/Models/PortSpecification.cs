@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PortSpecification : AbstractModel
+    public class PortSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 端口名称
         /// </summary>
-        [JsonProperty("InternationalName")]
+        [Newtonsoft.Json.JsonProperty("InternationalName")]
         public string InternationalName{ get; set; }
 
         /// <summary>
         /// 端口规格（M）
         /// </summary>
-        [JsonProperty("Specification")]
+        [Newtonsoft.Json.JsonProperty("Specification")]
         public ulong? Specification{ get; set; }
 
         /// <summary>
         /// 端口类型：T-电口，X-光口
         /// </summary>
-        [JsonProperty("PortType")]
+        [Newtonsoft.Json.JsonProperty("PortType")]
         public string PortType{ get; set; }
 
 

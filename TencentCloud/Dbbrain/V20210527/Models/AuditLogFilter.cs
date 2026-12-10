@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLogFilter : AbstractModel
+    public class AuditLogFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户端地址。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string[] Host{ get; set; }
 
         /// <summary>
         /// 数据库名称。
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string[] DBName{ get; set; }
 
         /// <summary>
         /// 用户名。
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string[] User{ get; set; }
 
         /// <summary>
         /// 返回行数。表示筛选返回行数大于该值的审计日志。
         /// </summary>
-        [JsonProperty("SentRows")]
+        [Newtonsoft.Json.JsonProperty("SentRows")]
         public long? SentRows{ get; set; }
 
         /// <summary>
         /// 影响行数。表示筛选影响行数大于该值的审计日志。
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public long? AffectRows{ get; set; }
 
         /// <summary>
         /// 执行时间。单位为：µs。表示筛选执行时间大于该值的审计日志。
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public long? ExecTime{ get; set; }
 
 

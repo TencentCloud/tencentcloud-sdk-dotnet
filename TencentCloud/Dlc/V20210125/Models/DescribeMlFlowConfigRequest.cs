@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMlFlowConfigRequest : AbstractModel
+    public class DescribeMlFlowConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>训练实例 ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

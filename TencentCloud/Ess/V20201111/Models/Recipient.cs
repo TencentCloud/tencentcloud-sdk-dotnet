@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Recipient : AbstractModel
+    public class Recipient : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 签署参与者ID，唯一标识
         /// </summary>
-        [JsonProperty("RecipientId")]
+        [Newtonsoft.Json.JsonProperty("RecipientId")]
         public string RecipientId{ get; set; }
 
         /// <summary>
@@ -37,64 +35,64 @@ namespace TencentCloud.Ess.V20201111.Models
         /// INDIVIDUAL-个人；
         /// PROMOTER-发起方
         /// </summary>
-        [JsonProperty("RecipientType")]
+        [Newtonsoft.Json.JsonProperty("RecipientType")]
         public string RecipientType{ get; set; }
 
         /// <summary>
         /// 描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 角色名称
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// 是否需要验证，
         /// 默认为false-不需要验证
         /// </summary>
-        [JsonProperty("RequireValidation")]
+        [Newtonsoft.Json.JsonProperty("RequireValidation")]
         public bool? RequireValidation{ get; set; }
 
         /// <summary>
         /// 是否需要签署，
         /// 默认为true-需要签署
         /// </summary>
-        [JsonProperty("RequireSign")]
+        [Newtonsoft.Json.JsonProperty("RequireSign")]
         public bool? RequireSign{ get; set; }
 
         /// <summary>
         /// 此参与方添加的顺序，从0～N
         /// </summary>
-        [JsonProperty("RoutingOrder")]
+        [Newtonsoft.Json.JsonProperty("RoutingOrder")]
         public long? RoutingOrder{ get; set; }
 
         /// <summary>
         /// 是否需要发送，
         /// 默认为true-需要发送
         /// </summary>
-        [JsonProperty("RequireDelivery")]
+        [Newtonsoft.Json.JsonProperty("RequireDelivery")]
         public bool? RequireDelivery{ get; set; }
 
         /// <summary>
         /// 邮箱地址
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 电话号码
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 关联的用户ID，电子签系统的用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
@@ -103,13 +101,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// MOBILE-手机短信；
         /// WECHAT-微信通知
         /// </summary>
-        [JsonProperty("DeliveryMethod")]
+        [Newtonsoft.Json.JsonProperty("DeliveryMethod")]
         public string DeliveryMethod{ get; set; }
 
         /// <summary>
         /// 参与方的一些附属信息，json格式
         /// </summary>
-        [JsonProperty("RecipientExtra")]
+        [Newtonsoft.Json.JsonProperty("RecipientExtra")]
         public string RecipientExtra{ get; set; }
 
         /// <summary>
@@ -117,7 +115,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <ul><li> 1 :实名认证查看</li>
         /// <li> 2 :手机号校验查看</li></ul>
         /// </summary>
-        [JsonProperty("ApproverVerifyTypes")]
+        [Newtonsoft.Json.JsonProperty("ApproverVerifyTypes")]
         public long?[] ApproverVerifyTypes{ get; set; }
 
         /// <summary>
@@ -129,7 +127,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li> 5 :设备指纹识别</li>
         /// <li> 6 :设备面容识别</li></ul>
         /// </summary>
-        [JsonProperty("ApproverSignTypes")]
+        [Newtonsoft.Json.JsonProperty("ApproverSignTypes")]
         public long?[] ApproverSignTypes{ get; set; }
 
         /// <summary>
@@ -138,7 +136,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <ul><li> **false** : ( 默认)可以转他人处理</li>
         /// <li> **true** :不可以转他人处理</li></ul>
         /// </summary>
-        [JsonProperty("NoTransfer")]
+        [Newtonsoft.Json.JsonProperty("NoTransfer")]
         public bool? NoTransfer{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoleItem : AbstractModel
+    public class RoleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色名称
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// 迁移后的角色名称
         /// </summary>
-        [JsonProperty("NewRoleName")]
+        [Newtonsoft.Json.JsonProperty("NewRoleName")]
         public string NewRoleName{ get; set; }
 
 

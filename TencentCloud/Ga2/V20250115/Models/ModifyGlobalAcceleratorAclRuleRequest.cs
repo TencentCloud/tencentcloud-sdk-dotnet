@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGlobalAcceleratorAclRuleRequest : AbstractModel
+    public class ModifyGlobalAcceleratorAclRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全球加速实例ID。</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>安全策略ID</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorAclPolicyId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorAclPolicyId")]
         public string GlobalAcceleratorAclPolicyId{ get; set; }
 
         /// <summary>
         /// <p>Acl规则ID。</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorAclRuleId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorAclRuleId")]
         public string GlobalAcceleratorAclRuleId{ get; set; }
 
         /// <summary>
         /// <p>协议。</p><p>入参限制：支持选择&#39;TCP&#39;, &#39;UDP&#39;。</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>端口。</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// <p>网段。</p>
         /// </summary>
-        [JsonProperty("SourceCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("SourceCidrBlock")]
         public string SourceCidrBlock{ get; set; }
 
         /// <summary>
         /// <p>动作。</p><p>入参限制：支持选择&#39;ACCEPT&#39;, &#39;DROP&#39;。</p><p>枚举值：</p><ul><li>ACCEPT： 允许。</li><li>DROP： 拒绝。</li></ul>
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// <p>描述信息，最大长度不能超过100个字节。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

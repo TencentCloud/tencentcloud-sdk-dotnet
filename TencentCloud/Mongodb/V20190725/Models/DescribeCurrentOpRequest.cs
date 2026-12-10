@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCurrentOpRequest : AbstractModel
+    public class DescribeCurrentOpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定要查询的实例 ID。请登录 [MongoDB 控制台](https://console.cloud.tencent.com/mongodb)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 操作所属的命名空间 namespace，格式为 db.collection。
         /// </summary>
-        [JsonProperty("Ns")]
+        [Newtonsoft.Json.JsonProperty("Ns")]
         public string Ns{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 默认值为0，取值范围为[0, 3600000]，单位：毫秒。
         /// - 结果将返回超过设置时间的操作。
         /// </summary>
-        [JsonProperty("MillisecondRunning")]
+        [Newtonsoft.Json.JsonProperty("MillisecondRunning")]
         public ulong? MillisecondRunning{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - remove：删除操作。
         /// - killcursors：释放查询游标的操作。
         /// </summary>
-        [JsonProperty("Op")]
+        [Newtonsoft.Json.JsonProperty("Op")]
         public string Op{ get; set; }
 
         /// <summary>
         /// 筛选条件，分片名称。
         /// </summary>
-        [JsonProperty("ReplicaSetName")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSetName")]
         public string ReplicaSetName{ get; set; }
 
         /// <summary>
@@ -69,25 +67,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - primary：主节点。
         /// - secondary：从节点。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 单次请求返回的数量，默认值为100，取值范围为[0,100]。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认值为0，取值范围为[0,10000]。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回结果集排序的字段，目前支持按照 MicrosecsRunning（操作任务已执行的时间）排序。
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
@@ -95,7 +93,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - ASC：升序。默认为 ASC，按照升序排序。
         /// - DESC：降序。
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextMsgContent : AbstractModel
+    public class TextMsgContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本消息。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

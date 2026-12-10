@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSubtitleInfo : AbstractModel
+    public class MediaSubtitleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字幕信息列表。
         /// </summary>
-        [JsonProperty("SubtitleSet")]
+        [Newtonsoft.Json.JsonProperty("SubtitleSet")]
         public MediaSubtitleItem[] SubtitleSet{ get; set; }
 
 

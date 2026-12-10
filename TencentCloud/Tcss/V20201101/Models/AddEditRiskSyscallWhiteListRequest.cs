@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddEditRiskSyscallWhiteListRequest : AbstractModel
+    public class AddEditRiskSyscallWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仅在添加事件白名单时候使用
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// 增加或编辑白名单信。新增白名单时WhiteListInfo.id为空，编辑白名单WhiteListInfo.id不能为空.
         /// </summary>
-        [JsonProperty("WhiteListInfo")]
+        [Newtonsoft.Json.JsonProperty("WhiteListInfo")]
         public RiskSyscallWhiteListInfo WhiteListInfo{ get; set; }
 
 

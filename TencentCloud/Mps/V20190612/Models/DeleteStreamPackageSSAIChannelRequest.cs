@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteStreamPackageSSAIChannelRequest : AbstractModel
+    public class DeleteStreamPackageSSAIChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要删除的广告插入配置ID。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
 

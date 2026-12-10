@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdnData : AbstractModel
+    public class CdnData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -37,19 +35,19 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 5XX：返回 5XX 状态码汇总及各 5 开头状态码数据，单位为 个
         /// 或指定查询的某一具体状态码
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 明细数据组合
         /// </summary>
-        [JsonProperty("DetailData")]
+        [Newtonsoft.Json.JsonProperty("DetailData")]
         public TimestampData[] DetailData{ get; set; }
 
         /// <summary>
         /// 汇总数据组合
         /// </summary>
-        [JsonProperty("SummarizedData")]
+        [Newtonsoft.Json.JsonProperty("SummarizedData")]
         public SummarizedData SummarizedData{ get; set; }
 
 

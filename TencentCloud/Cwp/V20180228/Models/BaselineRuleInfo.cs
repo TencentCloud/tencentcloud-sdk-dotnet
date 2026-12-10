@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineRuleInfo : AbstractModel
+    public class BaselineRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测项名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 检测项描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 修复建议
         /// </summary>
-        [JsonProperty("FixMessage")]
+        [Newtonsoft.Json.JsonProperty("FixMessage")]
         public string FixMessage{ get; set; }
 
         /// <summary>
         /// 危害等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 检测项id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 最后检测时间
         /// </summary>
-        [JsonProperty("LastScanAt")]
+        [Newtonsoft.Json.JsonProperty("LastScanAt")]
         public string LastScanAt{ get; set; }
 
         /// <summary>
         /// 具体原因说明
         /// </summary>
-        [JsonProperty("RuleRemark")]
+        [Newtonsoft.Json.JsonProperty("RuleRemark")]
         public string RuleRemark{ get; set; }
 
         /// <summary>
         /// 唯一Uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 唯一事件ID
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
 

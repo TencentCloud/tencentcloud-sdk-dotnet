@@ -17,401 +17,399 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CVMAssetVO : AbstractModel
+    public class CVMAssetVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 资产名
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// 资产类型
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 防护状态
         /// </summary>
-        [JsonProperty("CWPStatus")]
+        [Newtonsoft.Json.JsonProperty("CWPStatus")]
         public ulong? CWPStatus{ get; set; }
 
         /// <summary>
         /// 资产创建时间
         /// </summary>
-        [JsonProperty("AssetCreateTime")]
+        [Newtonsoft.Json.JsonProperty("AssetCreateTime")]
         public string AssetCreateTime{ get; set; }
 
         /// <summary>
         /// 公网IP
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 私网IP
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// vpc id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// vpc 名
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// appid信息
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 用户uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 昵称
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("AvailableArea")]
+        [Newtonsoft.Json.JsonProperty("AvailableArea")]
         public string AvailableArea{ get; set; }
 
         /// <summary>
         /// 是否核心
         /// </summary>
-        [JsonProperty("IsCore")]
+        [Newtonsoft.Json.JsonProperty("IsCore")]
         public ulong? IsCore{ get; set; }
 
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 子网名
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// 主机安全Agent UUID
         /// </summary>
-        [JsonProperty("InstanceUuid")]
+        [Newtonsoft.Json.JsonProperty("InstanceUuid")]
         public string InstanceUuid{ get; set; }
 
         /// <summary>
         /// 云主机 CVM UUID
         /// </summary>
-        [JsonProperty("InstanceQUuid")]
+        [Newtonsoft.Json.JsonProperty("InstanceQUuid")]
         public string InstanceQUuid{ get; set; }
 
         /// <summary>
         /// os名
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// 分区
         /// </summary>
-        [JsonProperty("PartitionCount")]
+        [Newtonsoft.Json.JsonProperty("PartitionCount")]
         public ulong? PartitionCount{ get; set; }
 
         /// <summary>
         /// cpu信息
         /// </summary>
-        [JsonProperty("CPUInfo")]
+        [Newtonsoft.Json.JsonProperty("CPUInfo")]
         public string CPUInfo{ get; set; }
 
         /// <summary>
         /// cpu大小
         /// </summary>
-        [JsonProperty("CPUSize")]
+        [Newtonsoft.Json.JsonProperty("CPUSize")]
         public ulong? CPUSize{ get; set; }
 
         /// <summary>
         /// cpu负载
         /// </summary>
-        [JsonProperty("CPULoad")]
+        [Newtonsoft.Json.JsonProperty("CPULoad")]
         public string CPULoad{ get; set; }
 
         /// <summary>
         /// 内存大小
         /// </summary>
-        [JsonProperty("MemorySize")]
+        [Newtonsoft.Json.JsonProperty("MemorySize")]
         public string MemorySize{ get; set; }
 
         /// <summary>
         /// 内存负载
         /// </summary>
-        [JsonProperty("MemoryLoad")]
+        [Newtonsoft.Json.JsonProperty("MemoryLoad")]
         public string MemoryLoad{ get; set; }
 
         /// <summary>
         /// 硬盘大小
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public string DiskSize{ get; set; }
 
         /// <summary>
         /// 硬盘负载
         /// </summary>
-        [JsonProperty("DiskLoad")]
+        [Newtonsoft.Json.JsonProperty("DiskLoad")]
         public string DiskLoad{ get; set; }
 
         /// <summary>
         /// 账号数
         /// </summary>
-        [JsonProperty("AccountCount")]
+        [Newtonsoft.Json.JsonProperty("AccountCount")]
         public string AccountCount{ get; set; }
 
         /// <summary>
         /// 进程数
         /// </summary>
-        [JsonProperty("ProcessCount")]
+        [Newtonsoft.Json.JsonProperty("ProcessCount")]
         public string ProcessCount{ get; set; }
 
         /// <summary>
         /// 软件应用
         /// </summary>
-        [JsonProperty("AppCount")]
+        [Newtonsoft.Json.JsonProperty("AppCount")]
         public string AppCount{ get; set; }
 
         /// <summary>
         /// 监听端口
         /// </summary>
-        [JsonProperty("PortCount")]
+        [Newtonsoft.Json.JsonProperty("PortCount")]
         public ulong? PortCount{ get; set; }
 
         /// <summary>
         /// 网络攻击
         /// </summary>
-        [JsonProperty("Attack")]
+        [Newtonsoft.Json.JsonProperty("Attack")]
         public ulong? Attack{ get; set; }
 
         /// <summary>
         /// 网络访问
         /// </summary>
-        [JsonProperty("Access")]
+        [Newtonsoft.Json.JsonProperty("Access")]
         public ulong? Access{ get; set; }
 
         /// <summary>
         /// 网络拦截
         /// </summary>
-        [JsonProperty("Intercept")]
+        [Newtonsoft.Json.JsonProperty("Intercept")]
         public ulong? Intercept{ get; set; }
 
         /// <summary>
         /// 入向峰值带宽
         /// </summary>
-        [JsonProperty("InBandwidth")]
+        [Newtonsoft.Json.JsonProperty("InBandwidth")]
         public string InBandwidth{ get; set; }
 
         /// <summary>
         /// 出向峰值带宽
         /// </summary>
-        [JsonProperty("OutBandwidth")]
+        [Newtonsoft.Json.JsonProperty("OutBandwidth")]
         public string OutBandwidth{ get; set; }
 
         /// <summary>
         /// 入向累计流量
         /// </summary>
-        [JsonProperty("InFlow")]
+        [Newtonsoft.Json.JsonProperty("InFlow")]
         public string InFlow{ get; set; }
 
         /// <summary>
         /// 出向累计流量
         /// </summary>
-        [JsonProperty("OutFlow")]
+        [Newtonsoft.Json.JsonProperty("OutFlow")]
         public string OutFlow{ get; set; }
 
         /// <summary>
         /// 最近扫描时间
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// 恶意主动外联
         /// </summary>
-        [JsonProperty("NetWorkOut")]
+        [Newtonsoft.Json.JsonProperty("NetWorkOut")]
         public ulong? NetWorkOut{ get; set; }
 
         /// <summary>
         /// 端口风险
         /// </summary>
-        [JsonProperty("PortRisk")]
+        [Newtonsoft.Json.JsonProperty("PortRisk")]
         public ulong? PortRisk{ get; set; }
 
         /// <summary>
         /// 漏洞风险
         /// </summary>
-        [JsonProperty("VulnerabilityRisk")]
+        [Newtonsoft.Json.JsonProperty("VulnerabilityRisk")]
         public ulong? VulnerabilityRisk{ get; set; }
 
         /// <summary>
         /// 配置风险
         /// </summary>
-        [JsonProperty("ConfigurationRisk")]
+        [Newtonsoft.Json.JsonProperty("ConfigurationRisk")]
         public ulong? ConfigurationRisk{ get; set; }
 
         /// <summary>
         /// 扫描任务数
         /// </summary>
-        [JsonProperty("ScanTask")]
+        [Newtonsoft.Json.JsonProperty("ScanTask")]
         public ulong? ScanTask{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag[] Tag{ get; set; }
 
         /// <summary>
         /// memberId
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
         /// <summary>
         /// os全称
         /// </summary>
-        [JsonProperty("Os")]
+        [Newtonsoft.Json.JsonProperty("Os")]
         public string Os{ get; set; }
 
         /// <summary>
         /// 风险服务暴露
         /// </summary>
-        [JsonProperty("RiskExposure")]
+        [Newtonsoft.Json.JsonProperty("RiskExposure")]
         public long? RiskExposure{ get; set; }
 
         /// <summary>
         /// 模拟攻击工具状态。0代表未安装，1代表已安装，2代表已离线
         /// </summary>
-        [JsonProperty("BASAgentStatus")]
+        [Newtonsoft.Json.JsonProperty("BASAgentStatus")]
         public long? BASAgentStatus{ get; set; }
 
         /// <summary>
         /// 1新资产；0 非新资产
         /// </summary>
-        [JsonProperty("IsNewAsset")]
+        [Newtonsoft.Json.JsonProperty("IsNewAsset")]
         public ulong? IsNewAsset{ get; set; }
 
         /// <summary>
         /// 0 未安装  1安装 2:安装中
         /// </summary>
-        [JsonProperty("CVMAgentStatus")]
+        [Newtonsoft.Json.JsonProperty("CVMAgentStatus")]
         public long? CVMAgentStatus{ get; set; }
 
         /// <summary>
         /// 1:开启 0:未开启
         /// </summary>
-        [JsonProperty("CVMStatus")]
+        [Newtonsoft.Json.JsonProperty("CVMStatus")]
         public long? CVMStatus{ get; set; }
 
         /// <summary>
         /// 1:客户端已安装 0：未安装 2: Agentless
         /// </summary>
-        [JsonProperty("DefenseModel")]
+        [Newtonsoft.Json.JsonProperty("DefenseModel")]
         public long? DefenseModel{ get; set; }
 
         /// <summary>
         /// 1:已安装 0:未安装
         /// </summary>
-        [JsonProperty("TatStatus")]
+        [Newtonsoft.Json.JsonProperty("TatStatus")]
         public long? TatStatus{ get; set; }
 
         /// <summary>
         /// cpu趋势图
         /// </summary>
-        [JsonProperty("CpuTrend")]
+        [Newtonsoft.Json.JsonProperty("CpuTrend")]
         public Element[] CpuTrend{ get; set; }
 
         /// <summary>
         /// 内存趋势图
         /// </summary>
-        [JsonProperty("MemoryTrend")]
+        [Newtonsoft.Json.JsonProperty("MemoryTrend")]
         public Element[] MemoryTrend{ get; set; }
 
         /// <summary>
         /// 1:agent在线 0:agent离线 2:主机离线
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public long? AgentStatus{ get; set; }
 
         /// <summary>
         /// 本月防护关闭次数
         /// </summary>
-        [JsonProperty("CloseDefenseCount")]
+        [Newtonsoft.Json.JsonProperty("CloseDefenseCount")]
         public long? CloseDefenseCount{ get; set; }
 
         /// <summary>
         /// 运行状态
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// 安全组数据
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 物理内存占用KB
         /// </summary>
-        [JsonProperty("AgentMemRss")]
+        [Newtonsoft.Json.JsonProperty("AgentMemRss")]
         public long? AgentMemRss{ get; set; }
 
         /// <summary>
         /// CPU使用率百分比
         /// </summary>
-        [JsonProperty("AgentCpuPer")]
+        [Newtonsoft.Json.JsonProperty("AgentCpuPer")]
         public float? AgentCpuPer{ get; set; }
 
         /// <summary>
         /// cvm真正所属的appid
         /// </summary>
-        [JsonProperty("RealAppid")]
+        [Newtonsoft.Json.JsonProperty("RealAppid")]
         public long? RealAppid{ get; set; }
 
         /// <summary>
         /// 云资产类型：0：腾讯云，1：aws，2：azure
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
@@ -424,13 +422,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 5：已离线
         /// 6：已关机
         /// </summary>
-        [JsonProperty("ProtectStatus")]
+        [Newtonsoft.Json.JsonProperty("ProtectStatus")]
         public long? ProtectStatus{ get; set; }
 
         /// <summary>
         /// 最后离线时间
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
 

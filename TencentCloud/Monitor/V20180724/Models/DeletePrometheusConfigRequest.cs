@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePrometheusConfigRequest : AbstractModel
+    public class DeletePrometheusConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 集群类型
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 要删除的ServiceMonitor名字列表
         /// </summary>
-        [JsonProperty("ServiceMonitors")]
+        [Newtonsoft.Json.JsonProperty("ServiceMonitors")]
         public string[] ServiceMonitors{ get; set; }
 
         /// <summary>
         /// 要删除的PodMonitor名字列表
         /// </summary>
-        [JsonProperty("PodMonitors")]
+        [Newtonsoft.Json.JsonProperty("PodMonitors")]
         public string[] PodMonitors{ get; set; }
 
         /// <summary>
         /// 要删除的RawJobs名字列表
         /// </summary>
-        [JsonProperty("RawJobs")]
+        [Newtonsoft.Json.JsonProperty("RawJobs")]
         public string[] RawJobs{ get; set; }
 
 

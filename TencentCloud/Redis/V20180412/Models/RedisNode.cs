@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedisNode : AbstractModel
+    public class RedisNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Redis 节点上 Key 的个数。
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public long? Keys{ get; set; }
 
         /// <summary>
         /// Redis 节点 Slot 分布范围。例如：0-5460。
         /// </summary>
-        [JsonProperty("Slot")]
+        [Newtonsoft.Json.JsonProperty("Slot")]
         public string Slot{ get; set; }
 
         /// <summary>
         /// 节点的序列 ID。
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// 节点的状态。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 节点角色。
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
 

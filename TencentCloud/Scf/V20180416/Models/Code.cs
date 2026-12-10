@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Code : AbstractModel
+    public class Code : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对象存储桶名称（填写存储桶名称自定义部分，不包含-appid）
         /// </summary>
-        [JsonProperty("CosBucketName")]
+        [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
         /// 对象存储中代码包文件路径，以/开头
         /// </summary>
-        [JsonProperty("CosObjectName")]
+        [Newtonsoft.Json.JsonProperty("CosObjectName")]
         public string CosObjectName{ get; set; }
 
         /// <summary>
         /// 包含函数代码文件及其依赖项的 zip 格式文件，zip包大小上限为 50MB，使用该接口时要求将 zip 文件的内容转成 base64 编码
         /// </summary>
-        [JsonProperty("ZipFile")]
+        [Newtonsoft.Json.JsonProperty("ZipFile")]
         public string ZipFile{ get; set; }
 
         /// <summary>
         /// 对象存储的地域，地域为北京时需要传入ap-beijing,北京一区时需要传递ap-beijing-1，其他的地域不需要传递。
         /// </summary>
-        [JsonProperty("CosBucketRegion")]
+        [Newtonsoft.Json.JsonProperty("CosBucketRegion")]
         public string CosBucketRegion{ get; set; }
 
         /// <summary>
         /// 如果是通过Demo创建的话，需要传入DemoId
         /// </summary>
-        [JsonProperty("DemoId")]
+        [Newtonsoft.Json.JsonProperty("DemoId")]
         public string DemoId{ get; set; }
 
         /// <summary>
         /// 如果是从TempCos创建的话，需要传入TempCosObjectName
         /// </summary>
-        [JsonProperty("TempCosObjectName")]
+        [Newtonsoft.Json.JsonProperty("TempCosObjectName")]
         public string TempCosObjectName{ get; set; }
 
         /// <summary>
         /// Git地址。该功能已下线。
         /// </summary>
-        [JsonProperty("GitUrl")]
+        [Newtonsoft.Json.JsonProperty("GitUrl")]
         public string GitUrl{ get; set; }
 
         /// <summary>
         /// Git用户名。该功能已下线。
         /// </summary>
-        [JsonProperty("GitUserName")]
+        [Newtonsoft.Json.JsonProperty("GitUserName")]
         public string GitUserName{ get; set; }
 
         /// <summary>
         /// Git密码。该功能已下线。
         /// </summary>
-        [JsonProperty("GitPassword")]
+        [Newtonsoft.Json.JsonProperty("GitPassword")]
         public string GitPassword{ get; set; }
 
         /// <summary>
         /// 加密后的Git密码，一般无需指定。该功能已下线。
         /// </summary>
-        [JsonProperty("GitPasswordSecret")]
+        [Newtonsoft.Json.JsonProperty("GitPasswordSecret")]
         public string GitPasswordSecret{ get; set; }
 
         /// <summary>
         /// Git分支。该功能已下线。
         /// </summary>
-        [JsonProperty("GitBranch")]
+        [Newtonsoft.Json.JsonProperty("GitBranch")]
         public string GitBranch{ get; set; }
 
         /// <summary>
         /// 代码在Git仓库中的路径。该功能已下线。
         /// </summary>
-        [JsonProperty("GitDirectory")]
+        [Newtonsoft.Json.JsonProperty("GitDirectory")]
         public string GitDirectory{ get; set; }
 
         /// <summary>
         /// 指定要拉取的版本。该功能已下线。
         /// </summary>
-        [JsonProperty("GitCommitId")]
+        [Newtonsoft.Json.JsonProperty("GitCommitId")]
         public string GitCommitId{ get; set; }
 
         /// <summary>
         /// 加密后的Git用户名，一般无需指定。该功能已下线。
         /// </summary>
-        [JsonProperty("GitUserNameSecret")]
+        [Newtonsoft.Json.JsonProperty("GitUserNameSecret")]
         public string GitUserNameSecret{ get; set; }
 
         /// <summary>
         /// 镜像部署时配置TCR镜像信息
         /// </summary>
-        [JsonProperty("ImageConfig")]
+        [Newtonsoft.Json.JsonProperty("ImageConfig")]
         public ImageConfig ImageConfig{ get; set; }
 
 

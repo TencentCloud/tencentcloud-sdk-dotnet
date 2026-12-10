@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TurnDetection : AbstractModel
+    public class TurnDetection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 如果您希望在用户停顿时，AI能够等待片刻，可以将 SemanticEagerness 设置为 low
         /// 无论什么模式，最终都会分割送个大模型进行回复
         /// </summary>
-        [JsonProperty("SemanticEagerness")]
+        [Newtonsoft.Json.JsonProperty("SemanticEagerness")]
         public string SemanticEagerness{ get; set; }
 
 

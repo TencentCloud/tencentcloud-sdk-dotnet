@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UebaUserSummaryElement : AbstractModel
+    public class UebaUserSummaryElement : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成员id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemberID")]
+        [Newtonsoft.Json.JsonProperty("MemberID")]
         public string MemberID{ get; set; }
 
         /// <summary>
         /// 日志类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// 用户ID依据字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserID")]
+        [Newtonsoft.Json.JsonProperty("UserID")]
         public string UserID{ get; set; }
 
         /// <summary>
         /// 数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
 

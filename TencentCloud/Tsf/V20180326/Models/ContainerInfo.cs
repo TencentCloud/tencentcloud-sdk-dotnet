@@ -17,200 +17,198 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerInfo : AbstractModel
+    public class ContainerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 容器名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 容器ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// 容器状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 容器的Reason
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 镜像地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// 是否为业务主容器
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsBusinessMainContainer")]
+        [Newtonsoft.Json.JsonProperty("IsBusinessMainContainer")]
         public bool? IsBusinessMainContainer{ get; set; }
 
         /// <summary>
         /// 镜像Server
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string Server{ get; set; }
 
         /// <summary>
         /// 镜像名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// 仓库类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public string RepoType{ get; set; }
 
         /// <summary>
         /// TCR 仓库信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TcrRepoInfo")]
+        [Newtonsoft.Json.JsonProperty("TcrRepoInfo")]
         public TcrRepoInfo TcrRepoInfo{ get; set; }
 
         /// <summary>
         /// 容器访问凭证名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// 镜像版本号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 健康检查
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheckSettings")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckSettings")]
         public HealthCheckSettings HealthCheckSettings{ get; set; }
 
         /// <summary>
         /// 容器Cpu request
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuRequest")]
+        [Newtonsoft.Json.JsonProperty("CpuRequest")]
         public string CpuRequest{ get; set; }
 
         /// <summary>
         /// 容器Cpu limit
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuLimit")]
+        [Newtonsoft.Json.JsonProperty("CpuLimit")]
         public string CpuLimit{ get; set; }
 
         /// <summary>
         /// 容器Mem request
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemRequest")]
+        [Newtonsoft.Json.JsonProperty("MemRequest")]
         public string MemRequest{ get; set; }
 
         /// <summary>
         /// 容器Mem Limit
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemLimit")]
+        [Newtonsoft.Json.JsonProperty("MemLimit")]
         public string MemLimit{ get; set; }
 
         /// <summary>
         /// 环境变量参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public Env[] Envs{ get; set; }
 
         /// <summary>
         /// 环境变量参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserEnvs")]
+        [Newtonsoft.Json.JsonProperty("UserEnvs")]
         public Env[] UserEnvs{ get; set; }
 
         /// <summary>
         /// JVM参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JvmOpts")]
+        [Newtonsoft.Json.JsonProperty("JvmOpts")]
         public string JvmOpts{ get; set; }
 
         /// <summary>
         /// 挂载信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeMountInfoList")]
+        [Newtonsoft.Json.JsonProperty("VolumeMountInfoList")]
         public VolumeMountInfo[] VolumeMountInfoList{ get; set; }
 
         /// <summary>
         /// 是否为初始化容器
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InitContainerEnable")]
+        [Newtonsoft.Json.JsonProperty("InitContainerEnable")]
         public bool? InitContainerEnable{ get; set; }
 
         /// <summary>
         /// 生命周期钩子
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LifeCycleHookList")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleHookList")]
         public LifeCycleHook[] LifeCycleHookList{ get; set; }
 
         /// <summary>
         /// 是否为特权容器
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivilegeContainerEnable")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeContainerEnable")]
         public bool? PrivilegeContainerEnable{ get; set; }
 
         /// <summary>
         /// 运行命令
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunCommand")]
+        [Newtonsoft.Json.JsonProperty("RunCommand")]
         public string RunCommand{ get; set; }
 
         /// <summary>
         /// 运行参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunArg")]
+        [Newtonsoft.Json.JsonProperty("RunArg")]
         public string RunArg{ get; set; }
 
         /// <summary>
         /// 容器名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
 

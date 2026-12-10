@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActivateHardwareRequest : AbstractModel
+    public class ActivateHardwareRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待激活的设备列表
         /// </summary>
-        [JsonProperty("Hardware")]
+        [Newtonsoft.Json.JsonProperty("Hardware")]
         public ActivateHardware[] Hardware{ get; set; }
 
 

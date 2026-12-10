@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlDeviceSet : AbstractModel
+    public class ControlDeviceSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备控制后返回结果集合
         /// </summary>
-        [JsonProperty("Set")]
+        [Newtonsoft.Json.JsonProperty("Set")]
         public ControlDeviceRes[] Set{ get; set; }
 
 

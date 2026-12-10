@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchRegisterRequest : AbstractModel
+    public class BatchRegisterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量注册用户信息列表
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public BatchUserRequest[] Users{ get; set; }
 
 

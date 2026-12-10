@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetachUserPolicyRequest : AbstractModel
+    public class DetachUserPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户Id，和CAM侧Uin匹配</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>解绑的权限集合</p>
         /// </summary>
-        [JsonProperty("PolicySet")]
+        [Newtonsoft.Json.JsonProperty("PolicySet")]
         public Policy[] PolicySet{ get; set; }
 
         /// <summary>
         /// <p>用户来源类型TencentAccount（普通腾讯云用户） / EntraAccount（微软用户）</p>
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public string AccountType{ get; set; }
 
         /// <summary>
         /// <p>要授权的策略列表</p>
         /// </summary>
-        [JsonProperty("PolicyIds")]
+        [Newtonsoft.Json.JsonProperty("PolicyIds")]
         public string[] PolicyIds{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FrameTagResult : AbstractModel
+    public class FrameTagResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 帧标签结果数组
         /// </summary>
-        [JsonProperty("FrameTagItems")]
+        [Newtonsoft.Json.JsonProperty("FrameTagItems")]
         public FrameTagItem[] FrameTagItems{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionInstanceCount : AbstractModel
+    public class RegionInstanceCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域码
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 地域码（新规范）
         /// </summary>
-        [JsonProperty("RegionV3")]
+        [Newtonsoft.Json.JsonProperty("RegionV3")]
         public string RegionV3{ get; set; }
 
         /// <summary>
         /// 资源实例数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
 

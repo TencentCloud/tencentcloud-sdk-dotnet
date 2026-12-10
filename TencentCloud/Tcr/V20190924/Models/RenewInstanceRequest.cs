@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewInstanceRequest : AbstractModel
+    public class RenewInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// 预付费自动续费标识和购买时长,0：手动续费，1：自动续费，2：不续费并且不通知;单位为月
         /// </summary>
-        [JsonProperty("RegistryChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("RegistryChargePrepaid")]
         public RegistryChargePrepaid RegistryChargePrepaid{ get; set; }
 
         /// <summary>
         /// 0 续费， 1按量转包年包月
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public long? Flag{ get; set; }
 
 

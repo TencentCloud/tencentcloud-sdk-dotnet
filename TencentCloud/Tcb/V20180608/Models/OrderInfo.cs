@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrderInfo : AbstractModel
+    public class OrderInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单号
         /// </summary>
-        [JsonProperty("TranId")]
+        [Newtonsoft.Json.JsonProperty("TranId")]
         public string TranId{ get; set; }
 
         /// <summary>
         /// 订单要切换的套餐ID
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// <li>2 续费</li>
         /// <li>3 变配</li>
         /// </summary>
-        [JsonProperty("TranType")]
+        [Newtonsoft.Json.JsonProperty("TranType")]
         public string TranType{ get; set; }
 
         /// <summary>
@@ -56,19 +54,19 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// <li>7 已取消</li>
         /// <li>100 已删除</li>
         /// </summary>
-        [JsonProperty("TranStatus")]
+        [Newtonsoft.Json.JsonProperty("TranStatus")]
         public string TranStatus{ get; set; }
 
         /// <summary>
         /// 订单更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 订单创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -76,19 +74,19 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// <li>prepayment 预付费</li>
         /// <li>postpaid 后付费</li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 订单绑定的扩展ID
         /// </summary>
-        [JsonProperty("ExtensionId")]
+        [Newtonsoft.Json.JsonProperty("ExtensionId")]
         public string ExtensionId{ get; set; }
 
         /// <summary>
         /// 资源初始化结果(仅当ExtensionId不为空时有效): successful(初始化成功), failed(初始化失败), doing(初始化进行中), init(准备初始化)
         /// </summary>
-        [JsonProperty("ResourceReady")]
+        [Newtonsoft.Json.JsonProperty("ResourceReady")]
         public string ResourceReady{ get; set; }
 
         /// <summary>
@@ -96,13 +94,13 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// <li>QuickStart：快速启动来源</li>
         /// <li>Activity：活动来源</li>
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public string Flag{ get; set; }
 
         /// <summary>
         /// 下单时的参数
         /// </summary>
-        [JsonProperty("ReqBody")]
+        [Newtonsoft.Json.JsonProperty("ReqBody")]
         public string ReqBody{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartSubtitleTaskResultInput : AbstractModel
+    public class SmartSubtitleTaskResultInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>智能字幕模板 ID。</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>智能字幕自定义参数，当 Definition 填 0 时有效。<br>该参数用于高度定制场景，建议您优先使用 Definition 指定智能字幕参数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RawParameter")]
+        [Newtonsoft.Json.JsonProperty("RawParameter")]
         public RawSmartSubtitleParameter RawParameter{ get; set; }
 
         /// <summary>
         /// <p>扩展参数。</p>
         /// </summary>
-        [JsonProperty("UserExtPara")]
+        [Newtonsoft.Json.JsonProperty("UserExtPara")]
         public string UserExtPara{ get; set; }
 
 

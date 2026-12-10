@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaTrack : AbstractModel
+    public class MediaTrack : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>Audio ：音频轨道。音频轨道由以下 Item 组成：<ul><li>AudioTrackItem</li><li>EmptyTrackItem</li></ul> </li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 轨道上的媒体片段列表。
         /// </summary>
-        [JsonProperty("TrackItems")]
+        [Newtonsoft.Json.JsonProperty("TrackItems")]
         public MediaTrackItem[] TrackItems{ get; set; }
 
 

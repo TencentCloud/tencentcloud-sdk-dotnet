@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Mesh : AbstractModel
+    public class Mesh : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mesh实例Id
         /// </summary>
-        [JsonProperty("MeshId")]
+        [Newtonsoft.Json.JsonProperty("MeshId")]
         public string MeshId{ get; set; }
 
         /// <summary>
         /// Mesh名称
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Tcm.V20210413.Models
         /// - STANDALONE：独立网格
         /// - HOSTED：托管网格
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
@@ -71,44 +69,44 @@ namespace TencentCloud.Tcm.V20210413.Models
         /// - UPGRADE_FAILED：升级失败
         /// - ROLLBACK_FAILED：回滚失败
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// 集群列表
         /// </summary>
-        [JsonProperty("ClusterList")]
+        [Newtonsoft.Json.JsonProperty("ClusterList")]
         public Cluster[] ClusterList{ get; set; }
 
         /// <summary>
         /// Mesh配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public MeshConfig Config{ get; set; }
 
         /// <summary>
         /// Mesh详细状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public MeshStatus Status{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
 

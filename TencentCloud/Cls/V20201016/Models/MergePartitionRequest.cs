@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MergePartitionRequest : AbstractModel
+    public class MergePartitionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志主题Id
         /// - 通过[获取日志主题列表](https://cloud.tencent.com/document/product/614/56454)获取日志主题Id。
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 2. 入参PartitionId不能是最后一个分区（PartitionId的ExclusiveEndKey不能是ffffffffffffffffffffffffffffffff）；
         /// 3. topic的分区数量是有限制的（默认50个），合并之后不能超过最大分区，否则不能合并。
         /// </summary>
-        [JsonProperty("PartitionId")]
+        [Newtonsoft.Json.JsonProperty("PartitionId")]
         public long? PartitionId{ get; set; }
 
 

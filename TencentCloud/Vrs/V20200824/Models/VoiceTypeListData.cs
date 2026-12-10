@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Vrs.V20200824.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceTypeListData : AbstractModel
+    public class VoiceTypeListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音色信息列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VoiceTypeList")]
+        [Newtonsoft.Json.JsonProperty("VoiceTypeList")]
         public VoiceTypeInfo[] VoiceTypeList{ get; set; }
 
 

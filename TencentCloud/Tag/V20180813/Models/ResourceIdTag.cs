@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceIdTag : AbstractModel
+    public class ResourceIdTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源唯一标识
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 标签键值对
         /// </summary>
-        [JsonProperty("TagKeyValues")]
+        [Newtonsoft.Json.JsonProperty("TagKeyValues")]
         public Tag[] TagKeyValues{ get; set; }
 
 

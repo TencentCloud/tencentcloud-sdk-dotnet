@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorsDetail : AbstractModel
+    public class MonitorsDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监控任务基础信息。
         /// </summary>
-        [JsonProperty("Basic")]
+        [Newtonsoft.Json.JsonProperty("Basic")]
         public Monitor Basic{ get; set; }
 
         /// <summary>
         /// 监控任务包含的站点列表。
         /// </summary>
-        [JsonProperty("Sites")]
+        [Newtonsoft.Json.JsonProperty("Sites")]
         public MonitorMiniSite[] Sites{ get; set; }
 
         /// <summary>
         /// 监控任务包含的站点列表数量。
         /// </summary>
-        [JsonProperty("SiteNumber")]
+        [Newtonsoft.Json.JsonProperty("SiteNumber")]
         public ulong? SiteNumber{ get; set; }
 
         /// <summary>
         /// 监控任务包含的受漏洞威胁的站点列表。
         /// </summary>
-        [JsonProperty("ImpactSites")]
+        [Newtonsoft.Json.JsonProperty("ImpactSites")]
         public MonitorMiniSite[] ImpactSites{ get; set; }
 
         /// <summary>
         /// 监控任务包含的受漏洞威胁的站点列表数量。
         /// </summary>
-        [JsonProperty("ImpactSiteNumber")]
+        [Newtonsoft.Json.JsonProperty("ImpactSiteNumber")]
         public ulong? ImpactSiteNumber{ get; set; }
 
         /// <summary>
         /// 高风险漏洞数量。
         /// </summary>
-        [JsonProperty("VulsHighNumber")]
+        [Newtonsoft.Json.JsonProperty("VulsHighNumber")]
         public ulong? VulsHighNumber{ get; set; }
 
         /// <summary>
         /// 中风险漏洞数量。
         /// </summary>
-        [JsonProperty("VulsMiddleNumber")]
+        [Newtonsoft.Json.JsonProperty("VulsMiddleNumber")]
         public ulong? VulsMiddleNumber{ get; set; }
 
         /// <summary>
         /// 低风险漏洞数量。
         /// </summary>
-        [JsonProperty("VulsLowNumber")]
+        [Newtonsoft.Json.JsonProperty("VulsLowNumber")]
         public ulong? VulsLowNumber{ get; set; }
 
         /// <summary>
         /// 提示数量。
         /// </summary>
-        [JsonProperty("VulsNoticeNumber")]
+        [Newtonsoft.Json.JsonProperty("VulsNoticeNumber")]
         public ulong? VulsNoticeNumber{ get; set; }
 
         /// <summary>
         /// 监控任务包含的站点列表的平均扫描进度。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// 扫描页面总数。
         /// </summary>
-        [JsonProperty("PageCount")]
+        [Newtonsoft.Json.JsonProperty("PageCount")]
         public ulong? PageCount{ get; set; }
 
         /// <summary>
         /// 内容检测数量。
         /// </summary>
-        [JsonProperty("ContentNumber")]
+        [Newtonsoft.Json.JsonProperty("ContentNumber")]
         public ulong? ContentNumber{ get; set; }
 
 

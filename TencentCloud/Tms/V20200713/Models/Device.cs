@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tms.V20200713.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Device : AbstractModel
+    public class Device : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户IP
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// Mac地址
         /// </summary>
-        [JsonProperty("Mac")]
+        [Newtonsoft.Json.JsonProperty("Mac")]
         public string Mac{ get; set; }
 
         /// <summary>
         /// 设备指纹Token
         /// </summary>
-        [JsonProperty("TokenId")]
+        [Newtonsoft.Json.JsonProperty("TokenId")]
         public string TokenId{ get; set; }
 
         /// <summary>
         /// 设备指纹ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 设备序列号
         /// </summary>
-        [JsonProperty("IMEI")]
+        [Newtonsoft.Json.JsonProperty("IMEI")]
         public string IMEI{ get; set; }
 
         /// <summary>
         /// IOS设备，Identifier For Advertising（广告标识符）
         /// </summary>
-        [JsonProperty("IDFA")]
+        [Newtonsoft.Json.JsonProperty("IDFA")]
         public string IDFA{ get; set; }
 
         /// <summary>
         /// IOS设备，IDFV - Identifier For Vendor（应用开发商标识符）
         /// </summary>
-        [JsonProperty("IDFV")]
+        [Newtonsoft.Json.JsonProperty("IDFV")]
         public string IDFV{ get; set; }
 
 

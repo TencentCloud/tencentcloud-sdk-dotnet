@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKBComponentVersionListRequest : AbstractModel
+    public class DescribeKBComponentVersionListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要查询的组件 PURL
         /// </summary>
-        [JsonProperty("PURL")]
+        [Newtonsoft.Json.JsonProperty("PURL")]
         public PURL PURL{ get; set; }
 
         /// <summary>
         /// 页号
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 排序方式，可以是"ASC"或"DESC"，默认"DESC"
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 排序字段，可能的字段包括“Version”、"PublishTime"
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string[] OrderBy{ get; set; }
 
         /// <summary>
         /// Tag筛选
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public ComponentTagFilter Filter{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Process : AbstractModel
+    public class Process : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 线程ID​​：唯一标识当前连接/线程的整数。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 用户名​​：发起连接的 MySQL 用户。
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 客户端地址​​：发起连接的客户端主机名及端口（格式：host:port）。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 当前数据库​​：线程正在使用的数据库名（未选择数据库时为 空串）。
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
@@ -57,19 +55,19 @@ namespace TencentCloud.Mariadb.V20170312.Models
         /// - Connect：客户端正在连接。
         /// - Killed：线程被终止但未完全退出。
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 执行时间（秒）​​：线程在当前状态持续的秒数。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public long? Time{ get; set; }
 
         /// <summary>
         /// 执行开始时间（秒）​​：线程在当前状态开始执行的时间。
         /// </summary>
-        [JsonProperty("ProcessStartTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartTime")]
         public string ProcessStartTime{ get; set; }
 
         /// <summary>
@@ -81,13 +79,13 @@ namespace TencentCloud.Mariadb.V20170312.Models
         /// - Updating：更新表中数据。
         /// - 当为NULL返回空串：无明确状态（如 Sleep 时）。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 执行语句​​：正在执行的 SQL 语句（前 1024 字符）。
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public string Info{ get; set; }
 
 

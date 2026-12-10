@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDirectConnectRequest : AbstractModel
+    public class DeleteDirectConnectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>物理专线的ID。</p>
         /// </summary>
-        [JsonProperty("DirectConnectId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectId")]
         public string DirectConnectId{ get; set; }
 
         /// <summary>
         /// <p>预计裁撤时间</p>
         /// </summary>
-        [JsonProperty("PlannedRepealDate")]
+        [Newtonsoft.Json.JsonProperty("PlannedRepealDate")]
         public string PlannedRepealDate{ get; set; }
 
 

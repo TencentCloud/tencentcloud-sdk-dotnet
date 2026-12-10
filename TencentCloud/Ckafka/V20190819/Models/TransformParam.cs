@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransformParam : AbstractModel
+    public class TransformParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解析格式，JSON，DELIMITER分隔符，REGULAR正则提取
         /// </summary>
-        [JsonProperty("AnalysisFormat")]
+        [Newtonsoft.Json.JsonProperty("AnalysisFormat")]
         public string AnalysisFormat{ get; set; }
 
         /// <summary>
         /// 输出格式
         /// </summary>
-        [JsonProperty("OutputFormat")]
+        [Newtonsoft.Json.JsonProperty("OutputFormat")]
         public string OutputFormat{ get; set; }
 
         /// <summary>
         /// 是否保留解析失败数据
         /// </summary>
-        [JsonProperty("FailureParam")]
+        [Newtonsoft.Json.JsonProperty("FailureParam")]
         public FailureParam FailureParam{ get; set; }
 
         /// <summary>
         /// 原始数据
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 数据来源，TOPIC从源topic拉取，CUSTOMIZE自定义
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// 分隔符、正则表达式
         /// </summary>
-        [JsonProperty("Regex")]
+        [Newtonsoft.Json.JsonProperty("Regex")]
         public string Regex{ get; set; }
 
         /// <summary>
         /// Map
         /// </summary>
-        [JsonProperty("MapParam")]
+        [Newtonsoft.Json.JsonProperty("MapParam")]
         public MapParam[] MapParam{ get; set; }
 
         /// <summary>
         /// 过滤器
         /// </summary>
-        [JsonProperty("FilterParam")]
+        [Newtonsoft.Json.JsonProperty("FilterParam")]
         public FilterMapParam[] FilterParam{ get; set; }
 
         /// <summary>
         /// 测试结果
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 解析结果
         /// </summary>
-        [JsonProperty("AnalyseResult")]
+        [Newtonsoft.Json.JsonProperty("AnalyseResult")]
         public MapParam[] AnalyseResult{ get; set; }
 
         /// <summary>
         /// 底层引擎是否使用eb
         /// </summary>
-        [JsonProperty("UseEventBus")]
+        [Newtonsoft.Json.JsonProperty("UseEventBus")]
         public bool? UseEventBus{ get; set; }
 
 

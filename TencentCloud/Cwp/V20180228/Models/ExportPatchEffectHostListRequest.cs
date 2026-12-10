@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportPatchEffectHostListRequest : AbstractModel
+    public class ExportPatchEffectHostListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 补丁id
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public ulong? KbId{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>IpAddress : string类型 非必填 主机的ip地址 </li>
         /// <li>Uuid : string类型 非必填 主机uuid</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

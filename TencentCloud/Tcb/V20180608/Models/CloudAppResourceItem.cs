@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudAppResourceItem : AbstractModel
+    public class CloudAppResourceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务名称</p>
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>服务类型</p><p>枚举值：</p><ul><li>http-function： HTTP 云函数</li><li>function： 普通云函数</li><li>static-hosting： 静态托管</li></ul>
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// <p>服务部署版本</p>
         /// </summary>
-        [JsonProperty("DeployedRef")]
+        [Newtonsoft.Json.JsonProperty("DeployedRef")]
         public string DeployedRef{ get; set; }
 
         /// <summary>
         /// <p>服务动作</p>
         /// </summary>
-        [JsonProperty("DiffCategory")]
+        [Newtonsoft.Json.JsonProperty("DiffCategory")]
         public string DiffCategory{ get; set; }
 
         /// <summary>
         /// <p>服务状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

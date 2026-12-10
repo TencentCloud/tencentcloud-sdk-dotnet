@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExtensionResponse : AbstractModel
+    public class DescribeExtensionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分机号
         /// </summary>
-        [JsonProperty("ExtensionId")]
+        [Newtonsoft.Json.JsonProperty("ExtensionId")]
         public string ExtensionId{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("ExtensionDomain")]
+        [Newtonsoft.Json.JsonProperty("ExtensionDomain")]
         public string ExtensionDomain{ get; set; }
 
         /// <summary>
         /// 注册密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 代理服务器地址
         /// </summary>
-        [JsonProperty("OutboundProxy")]
+        [Newtonsoft.Json.JsonProperty("OutboundProxy")]
         public string OutboundProxy{ get; set; }
 
         /// <summary>
         /// 传输协议
         /// </summary>
-        [JsonProperty("Transport")]
+        [Newtonsoft.Json.JsonProperty("Transport")]
         public string Transport{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

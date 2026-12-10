@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCodeFileRequest : AbstractModel
+    public class GetCodeFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 代码文件ID，参数值来自CreateCodeFile接口的返回
         /// </summary>
-        [JsonProperty("CodeFileId")]
+        [Newtonsoft.Json.JsonProperty("CodeFileId")]
         public string CodeFileId{ get; set; }
 
         /// <summary>
         /// true：返回文件内容+配置，false：不返回文件内容，只返回配置信息；默认为false
         /// </summary>
-        [JsonProperty("IncludeContent")]
+        [Newtonsoft.Json.JsonProperty("IncludeContent")]
         public bool? IncludeContent{ get; set; }
 
 

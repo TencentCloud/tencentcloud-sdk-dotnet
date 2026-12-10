@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindTrafficMirrorListenersRequest : AbstractModel
+    public class UnbindTrafficMirrorListenersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量镜像实例ID。
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// 七层监听器实例ID数组，可通过接口DescribeL7Listeners查询。
         /// </summary>
-        [JsonProperty("ListenerIds")]
+        [Newtonsoft.Json.JsonProperty("ListenerIds")]
         public string[] ListenerIds{ get; set; }
 
 

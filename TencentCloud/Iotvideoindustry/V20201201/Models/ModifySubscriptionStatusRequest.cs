@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySubscriptionStatusRequest : AbstractModel
+    public class ModifySubscriptionStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 订阅状态 1：关闭订阅 2：开启订阅
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 订阅类型 Alarm:告警订阅 Catalog:目录订阅 MobilePosition:移动位置订阅
         /// </summary>
-        [JsonProperty("SubscriptionItem")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionItem")]
         public string SubscriptionItem{ get; set; }
 
 

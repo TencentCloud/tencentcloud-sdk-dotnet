@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUserGroupsRequest : AbstractModel
+    public class DeleteUserGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由实例ID。</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>待删除的用户组ID列表，单次1-100个。不可包含「未分组」虚拟分组 ugrp-ungrouped。组内仍有 Key 时将拒绝删除，需先将 Key 移出或迁移到其他组。</p>
         /// </summary>
-        [JsonProperty("UserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("UserGroupIds")]
         public string[] UserGroupIds{ get; set; }
 
 

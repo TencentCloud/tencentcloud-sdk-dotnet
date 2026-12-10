@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDealsGoods : AbstractModel
+    public class CreateDealsGoods : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 商品数量
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public long? GoodsNum{ get; set; }
 
         /// <summary>
         /// 商品明细
         /// </summary>
-        [JsonProperty("GoodsDetail")]
+        [Newtonsoft.Json.JsonProperty("GoodsDetail")]
         public CreateDealsGoodsDetail GoodsDetail{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 域名包-CLB: 101207(新购),101208(续费),101209(变配)
         /// 业务扩展包-CLB: 101210(新购),101211(续费),101212(变配)
         /// </summary>
-        [JsonProperty("GoodsCategoryId")]
+        [Newtonsoft.Json.JsonProperty("GoodsCategoryId")]
         public long? GoodsCategoryId{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 1 表示购买大陆资源;
         /// 9表示购买非中国大陆资源
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
 

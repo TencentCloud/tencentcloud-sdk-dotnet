@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAvailableTKEEdgeVersionResponse : AbstractModel
+    public class DescribeAvailableTKEEdgeVersionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本列表
         /// </summary>
-        [JsonProperty("Versions")]
+        [Newtonsoft.Json.JsonProperty("Versions")]
         public string[] Versions{ get; set; }
 
         /// <summary>
         /// 边缘集群最新版本
         /// </summary>
-        [JsonProperty("EdgeVersionLatest")]
+        [Newtonsoft.Json.JsonProperty("EdgeVersionLatest")]
         public string EdgeVersionLatest{ get; set; }
 
         /// <summary>
         /// 边缘集群当前版本
         /// </summary>
-        [JsonProperty("EdgeVersionCurrent")]
+        [Newtonsoft.Json.JsonProperty("EdgeVersionCurrent")]
         public string EdgeVersionCurrent{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

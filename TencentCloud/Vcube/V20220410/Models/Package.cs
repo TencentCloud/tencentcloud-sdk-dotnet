@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Package : AbstractModel
+    public class Package : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源包Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 资源包资源Id
         /// </summary>
-        [JsonProperty("BizResourceId")]
+        [Newtonsoft.Json.JsonProperty("BizResourceId")]
         public string BizResourceId{ get; set; }
 
         /// <summary>
         /// 站点 中国站还是国际站
         /// </summary>
-        [JsonProperty("Site")]
+        [Newtonsoft.Json.JsonProperty("Site")]
         public string Site{ get; set; }
 
         /// <summary>
         /// 资源包开始生效时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 资源包过期时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 资源包退费时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RefundTime")]
+        [Newtonsoft.Json.JsonProperty("RefundTime")]
         public string RefundTime{ get; set; }
 
         /// <summary>
         /// 资源包名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 资源包类型ID,对应点播：PackageId 对应直播：TypeId
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

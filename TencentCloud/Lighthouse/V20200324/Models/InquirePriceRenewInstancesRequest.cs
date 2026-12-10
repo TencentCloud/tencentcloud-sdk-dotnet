@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceRenewInstancesRequest : AbstractModel
+    public class InquirePriceRenewInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待续费的实例ID。可通过[DescribeInstances](https://cloud.tencent.com/document/api/1207/47573 )接口返回值中的InstanceId获取。每次请求批量实例的上限为50。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月实例的购买时长、是否设置自动续费等属性。
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
         /// 是否续费数据盘。默认值: false, 即不续费。
         /// </summary>
-        [JsonProperty("RenewDataDisk")]
+        [Newtonsoft.Json.JsonProperty("RenewDataDisk")]
         public bool? RenewDataDisk{ get; set; }
 
         /// <summary>
         /// 数据盘是否对齐实例到期时间。默认值: false, 即不对齐。
         /// </summary>
-        [JsonProperty("AlignInstanceExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("AlignInstanceExpiredTime")]
         public bool? AlignInstanceExpiredTime{ get; set; }
 
 

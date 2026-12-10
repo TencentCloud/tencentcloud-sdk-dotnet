@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveStreamModerationRequest : AbstractModel
+    public class DescribeLiveStreamModerationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TRTC的SDKAppId，和录制的房间所对应的SDKAppId相同。</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>AI 内容理解任务的唯一Id，在启动切片任务成功后会返回。</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

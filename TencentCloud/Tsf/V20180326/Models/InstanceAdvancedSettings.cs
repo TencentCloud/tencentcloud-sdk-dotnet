@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceAdvancedSettings : AbstractModel
+    public class InstanceAdvancedSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Tsf.V20180326.Models
         /// 注意，注意，多盘场景请使用下方的DataDisks数据结构，设置对应的云盘类型、云盘大小、挂载路径、是否格式化等信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MountTarget")]
+        [Newtonsoft.Json.JsonProperty("MountTarget")]
         public string MountTarget{ get; set; }
 
         /// <summary>
         /// dockerd --graph 指定值, 默认为 /var/lib/docker
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DockerGraphPath")]
+        [Newtonsoft.Json.JsonProperty("DockerGraphPath")]
         public string DockerGraphPath{ get; set; }
 
 

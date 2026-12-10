@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupDeleteDeviceRequest : AbstractModel
+    public class GroupDeleteDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 待删除的设备列表
         /// </summary>
-        [JsonProperty("DeviceList")]
+        [Newtonsoft.Json.JsonProperty("DeviceList")]
         public string[] DeviceList{ get; set; }
 
 

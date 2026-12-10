@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentCbsSpec : AbstractModel
+    public class AgentCbsSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AgentCBS 数据盘容量。</p><p>参数格式：无前导零的正整数加 Gi 后缀。</p><p>入参限制：容量须符合支持的容量档位；新建模板时不得超过账号在当前地域的生效上限。</p>
         /// </summary>
-        [JsonProperty("Capacity")]
+        [Newtonsoft.Json.JsonProperty("Capacity")]
         public string Capacity{ get; set; }
 
 

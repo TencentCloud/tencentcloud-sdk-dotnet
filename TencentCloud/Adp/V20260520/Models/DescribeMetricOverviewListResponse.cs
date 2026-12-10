@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMetricOverviewListResponse : AbstractModel
+    public class DescribeMetricOverviewListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>所有域 Overview 统一出参：KPI 卡片列表，key 字符串标识指标，客户端按 resource_type 解析；key 白名单参考 platform.common.v2.MetricOverview 注释</p>
         /// </summary>
-        [JsonProperty("MetricList")]
+        [Newtonsoft.Json.JsonProperty("MetricList")]
         public MetricOverview[] MetricList{ get; set; }
 
         /// <summary>
         /// <p>总记录数，等于 MetricList 长度，仅为列表接口一致性预留</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public string TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

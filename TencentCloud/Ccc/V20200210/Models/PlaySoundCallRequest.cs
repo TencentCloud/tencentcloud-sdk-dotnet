@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlaySoundCallRequest : AbstractModel
+    public class PlaySoundCallRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 会话ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 音频文件 ID，参见管理端-电话客服-放音文件管理
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public long? FileId{ get; set; }
 
         /// <summary>
         /// 放音次数，默认 1 次
         /// </summary>
-        [JsonProperty("PlayTimes")]
+        [Newtonsoft.Json.JsonProperty("PlayTimes")]
         public long? PlayTimes{ get; set; }
 
 

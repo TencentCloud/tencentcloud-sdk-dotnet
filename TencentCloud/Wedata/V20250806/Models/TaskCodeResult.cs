@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskCodeResult : AbstractModel
+    public class TaskCodeResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>base64编码的代码内容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeInfo")]
+        [Newtonsoft.Json.JsonProperty("CodeInfo")]
         public string CodeInfo{ get; set; }
 
         /// <summary>
         /// <p>代码文件大小，单位KB</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeFileSize")]
+        [Newtonsoft.Json.JsonProperty("CodeFileSize")]
         public string CodeFileSize{ get; set; }
 
 

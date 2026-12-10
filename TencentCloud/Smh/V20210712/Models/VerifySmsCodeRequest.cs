@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifySmsCodeRequest : AbstractModel
+    public class VerifySmsCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 验证码目的，当前支持换绑超级管理员账号，BindSuperAdmin；体验版企业升级验证ChannelUpdateVerify，等
         /// </summary>
-        [JsonProperty("Purpose")]
+        [Newtonsoft.Json.JsonProperty("Purpose")]
         public string Purpose{ get; set; }
 
         /// <summary>
         /// 将作为超级管理员账号的手机号码
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// 短信验证码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 官方云盘实例 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 将作为超级管理员账号的手机号码的国家代码。默认为 +86。
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public string CountryCode{ get; set; }
 
 

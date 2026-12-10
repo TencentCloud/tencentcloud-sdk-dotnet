@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRumLogTotalV2Request : AbstractModel
+    public class DescribeRumLogTotalV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>排序方式 desc asc</p>
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// <p>Unix纳秒开始时间，包含该时刻；不猜测时间单位。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>单次查询返回的原始日志条数，最大值为100（必填）</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>过滤条件，其中key与运算符(Operator)对应可选字段枚举值与示例查看文档：<a href="https://cloud.tencent.com/document/product/248/87223">日志查询相关</a></p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
         /// <summary>
         /// <p>Unix纳秒结束时间，不包含该时刻。</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>项目ID（必填）</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>上次查询的最后一个日志的时间戳</p>
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public long? LastTime{ get; set; }
 
         /// <summary>
         /// <p>上次查询的最后一个日志的rowId</p>
         /// </summary>
-        [JsonProperty("LastRowId")]
+        [Newtonsoft.Json.JsonProperty("LastRowId")]
         public long? LastRowId{ get; set; }
 
 

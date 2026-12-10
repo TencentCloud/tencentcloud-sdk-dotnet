@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongCertificate : AbstractModel
+    public class KongCertificate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("Cert")]
+        [Newtonsoft.Json.JsonProperty("Cert")]
         public KongCertificatesPreview Cert{ get; set; }
 
 

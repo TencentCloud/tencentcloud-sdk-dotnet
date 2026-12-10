@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BiologicalProductInfo : AbstractModel
+    public class BiologicalProductInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 药品名称，包括通用名和商品名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public BiologicalProductInfoName Name{ get; set; }
 
         /// <summary>
         /// 成份和性状
         /// </summary>
-        [JsonProperty("IngredientAndAppearance")]
+        [Newtonsoft.Json.JsonProperty("IngredientAndAppearance")]
         public BiologicalProductInfoIngredientAndAppearance IngredientAndAppearance{ get; set; }
 
         /// <summary>
         /// 接种对象
         /// </summary>
-        [JsonProperty("VaccinationTarget")]
+        [Newtonsoft.Json.JsonProperty("VaccinationTarget")]
         public BiologicalProductInfoVaccinationTarget VaccinationTarget{ get; set; }
 
         /// <summary>
         /// 作用与用途
         /// </summary>
-        [JsonProperty("Indications")]
+        [Newtonsoft.Json.JsonProperty("Indications")]
         public BiologicalProductInfoIndications Indications{ get; set; }
 
         /// <summary>
         /// 规格
         /// </summary>
-        [JsonProperty("Brochure")]
+        [Newtonsoft.Json.JsonProperty("Brochure")]
         public BiologicalProductInfoBrochure Brochure{ get; set; }
 
         /// <summary>
         /// 免疫程序和剂量
         /// </summary>
-        [JsonProperty("Dosage")]
+        [Newtonsoft.Json.JsonProperty("Dosage")]
         public BiologicalProductInfoDosage Dosage{ get; set; }
 
         /// <summary>
         /// 不良反应
         /// </summary>
-        [JsonProperty("AdverseReaction")]
+        [Newtonsoft.Json.JsonProperty("AdverseReaction")]
         public BiologicalProductInfoAdverseReaction AdverseReaction{ get; set; }
 
         /// <summary>
         /// 禁忌情况
         /// </summary>
-        [JsonProperty("Contraindications")]
+        [Newtonsoft.Json.JsonProperty("Contraindications")]
         public BiologicalProductInfoContraindications Contraindications{ get; set; }
 
         /// <summary>
         /// 注意事项
         /// </summary>
-        [JsonProperty("Precautions")]
+        [Newtonsoft.Json.JsonProperty("Precautions")]
         public BiologicalProductInfoPrecautions Precautions{ get; set; }
 
         /// <summary>
         /// 储存条件
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public BiologicalProductInfoStorage Storage{ get; set; }
 
         /// <summary>
         /// 包装信息
         /// </summary>
-        [JsonProperty("Packaging")]
+        [Newtonsoft.Json.JsonProperty("Packaging")]
         public BiologicalProductInfoPackaging Packaging{ get; set; }
 
         /// <summary>
         /// 有效期
         /// </summary>
-        [JsonProperty("ValidityPeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidityPeriod")]
         public BiologicalProductInfoValidityPeriod ValidityPeriod{ get; set; }
 
         /// <summary>
         /// 执行标准
         /// </summary>
-        [JsonProperty("ExecutiveStandards")]
+        [Newtonsoft.Json.JsonProperty("ExecutiveStandards")]
         public BiologicalProductInfoExecutiveStandards ExecutiveStandards{ get; set; }
 
         /// <summary>
         /// 批准文号
         /// </summary>
-        [JsonProperty("Approval")]
+        [Newtonsoft.Json.JsonProperty("Approval")]
         public BiologicalProductInfoApproval Approval{ get; set; }
 
         /// <summary>
         /// 生产企业名称和地址
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public BiologicalProductInfoManufacturer Manufacturer{ get; set; }
 
 

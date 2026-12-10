@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetExternalSAMLIdentityProviderRequest : AbstractModel
+    public class SetExternalSAMLIdentityProviderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// IdP 元数据文档（Base64 编码）。  由支持 SAML 2.0 协议的 IdP 提供。
         /// </summary>
-        [JsonProperty("EncodedMetadataDocument")]
+        [Newtonsoft.Json.JsonProperty("EncodedMetadataDocument")]
         public string EncodedMetadataDocument{ get; set; }
 
         /// <summary>
         /// SSO 登录的启用状态。取值：  Enabled：启用。 Disabled（默认值）：禁用。
         /// </summary>
-        [JsonProperty("SSOStatus")]
+        [Newtonsoft.Json.JsonProperty("SSOStatus")]
         public string SSOStatus{ get; set; }
 
         /// <summary>
         /// IdP 标识。
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// IdP 的登录地址。
         /// </summary>
-        [JsonProperty("LoginUrl")]
+        [Newtonsoft.Json.JsonProperty("LoginUrl")]
         public string LoginUrl{ get; set; }
 
         /// <summary>
         /// PEM 格式的 X509 证书。指定该参数会替换所有已经存在的证书。
         /// </summary>
-        [JsonProperty("X509Certificate")]
+        [Newtonsoft.Json.JsonProperty("X509Certificate")]
         public string X509Certificate{ get; set; }
 
 

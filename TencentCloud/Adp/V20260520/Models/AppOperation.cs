@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppOperation : AbstractModel
+    public class AppOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建人
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 创建人UIN
         /// </summary>
-        [JsonProperty("CreatorUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUin")]
         public string CreatorUin{ get; set; }
 
         /// <summary>
         /// 创建人账号(私有化场景使用)
         /// </summary>
-        [JsonProperty("CreatorUserAccount")]
+        [Newtonsoft.Json.JsonProperty("CreatorUserAccount")]
         public string CreatorUserAccount{ get; set; }
 
         /// <summary>
         /// 修改时间 (Unix时间戳,秒级)
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 最后修改人
         /// </summary>
-        [JsonProperty("Updater")]
+        [Newtonsoft.Json.JsonProperty("Updater")]
         public string Updater{ get; set; }
 
         /// <summary>
         /// 修改人UIN
         /// </summary>
-        [JsonProperty("UpdaterUin")]
+        [Newtonsoft.Json.JsonProperty("UpdaterUin")]
         public string UpdaterUin{ get; set; }
 
 

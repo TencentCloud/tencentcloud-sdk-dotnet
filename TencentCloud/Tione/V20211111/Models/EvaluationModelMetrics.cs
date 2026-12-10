@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationModelMetrics : AbstractModel
+    public class EvaluationModelMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评测任务相关的评测指标
         /// </summary>
-        [JsonProperty("ModelMetrics")]
+        [Newtonsoft.Json.JsonProperty("ModelMetrics")]
         public ModelMetrics[] ModelMetrics{ get; set; }
 
 

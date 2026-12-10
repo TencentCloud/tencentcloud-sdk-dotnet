@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyInfo : AbstractModel
+    public class PolicyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Cvd.V20201104.Models
         /// 3：外设重定向策略
         /// 4：水印策略
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public long? PolicyType{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Cvd.V20201104.Models
         ///                                         17:  云桌面ID， 平铺策略
         ///                                         18:  云桌面ID+当前时间， 平铺策略
         /// </summary>
-        [JsonProperty("PolicyValue")]
+        [Newtonsoft.Json.JsonProperty("PolicyValue")]
         public long? PolicyValue{ get; set; }
 
 

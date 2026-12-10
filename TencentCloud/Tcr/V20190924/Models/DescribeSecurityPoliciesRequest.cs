@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityPoliciesRequest : AbstractModel
+    public class DescribeSecurityPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例的Id
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
 

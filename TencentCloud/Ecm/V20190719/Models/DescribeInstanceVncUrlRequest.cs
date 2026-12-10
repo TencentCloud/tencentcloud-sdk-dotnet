@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceVncUrlRequest : AbstractModel
+    public class DescribeInstanceVncUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一个操作的实例ID。可通过DescribeInstances API返回值中的InstanceId获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

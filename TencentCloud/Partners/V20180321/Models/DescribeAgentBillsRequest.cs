@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentBillsRequest : AbstractModel
+    public class DescribeAgentBillsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支付月份，如2018-02
         /// </summary>
-        [JsonProperty("SettleMonth")]
+        [Newtonsoft.Json.JsonProperty("SettleMonth")]
         public string SettleMonth{ get; set; }
 
         /// <summary>
         /// 客户账号ID
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public string ClientUin{ get; set; }
 
         /// <summary>
         /// 支付方式，prepay/postpay
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 预付费订单号
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// 客户备注名称
         /// </summary>
-        [JsonProperty("ClientRemark")]
+        [Newtonsoft.Json.JsonProperty("ClientRemark")]
         public string ClientRemark{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 限制数目
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

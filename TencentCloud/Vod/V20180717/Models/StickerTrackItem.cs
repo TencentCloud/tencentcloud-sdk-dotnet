@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StickerTrackItem : AbstractModel
+    public class StickerTrackItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>其他媒体文件的下载 URL。</li>
         /// 注意：当使用其他媒体文件的下载 URL 作为素材来源，且开启了访问控制（如防盗链）时，需要在 URL 携带访问控制参数（如防盗链签名）。
         /// </summary>
-        [JsonProperty("SourceMedia")]
+        [Newtonsoft.Json.JsonProperty("SourceMedia")]
         public string SourceMedia{ get; set; }
 
         /// <summary>
         /// 贴图的持续时间，单位为秒。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// 贴图在轨道上的起始时间，单位为秒。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public float? StartTime{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Center：坐标原点为中心位置，如画布中心。</li>
         /// 默认值：Center。
         /// </summary>
-        [JsonProperty("CoordinateOrigin")]
+        [Newtonsoft.Json.JsonProperty("CoordinateOrigin")]
         public string CoordinateOrigin{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当字符串以 % 结尾，表示贴图 XPos 为画布宽度指定百分比的位置，如 10% 表示 XPos 为画布宽度的 10%。</li><li>当字符串以 px 结尾，表示贴图 XPos 单位为像素，如 100px 表示 XPos 为 100 像素。</li>
         /// 默认值：0px。
         /// </summary>
-        [JsonProperty("XPos")]
+        [Newtonsoft.Json.JsonProperty("XPos")]
         public string XPos{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当字符串以 px 结尾，表示贴图 YPos 单位为像素，如 100px 表示 YPos 为 100 像素。</li>
         /// 默认值：0px。
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public string YPos{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当 Width 为空0，Height 非空，则 Width 按比例缩放</li>
         /// <li>当 Width 非空，Height 为空，则 Height 按比例缩放。</li>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public string Width{ get; set; }
 
         /// <summary>
@@ -89,13 +87,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当 Width 为空，Height 非空，则 Width 按比例缩放</li>
         /// <li>当 Width 非空，Height 为空，则 Height 按比例缩放。</li>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
         /// 对贴图进行的操作，如图像旋转等。
         /// </summary>
-        [JsonProperty("ImageOperations")]
+        [Newtonsoft.Json.JsonProperty("ImageOperations")]
         public ImageTransform[] ImageOperations{ get; set; }
 
 

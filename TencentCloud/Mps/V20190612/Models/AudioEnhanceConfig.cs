@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioEnhanceConfig : AbstractModel
+    public class AudioEnhanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>音频降噪配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Denoise")]
+        [Newtonsoft.Json.JsonProperty("Denoise")]
         public AudioDenoiseConfig Denoise{ get; set; }
 
         /// <summary>
         /// <p>音频分离配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Separate")]
+        [Newtonsoft.Json.JsonProperty("Separate")]
         public AudioSeparateConfig Separate{ get; set; }
 
         /// <summary>
         /// <p>音量均衡配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeBalance")]
+        [Newtonsoft.Json.JsonProperty("VolumeBalance")]
         public VolumeBalanceConfig VolumeBalance{ get; set; }
 
         /// <summary>
         /// <p>音频美化配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Beautify")]
+        [Newtonsoft.Json.JsonProperty("Beautify")]
         public AudioBeautifyConfig Beautify{ get; set; }
 
         /// <summary>
         /// <p>音频增强编辑。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioEnhanceEdit")]
+        [Newtonsoft.Json.JsonProperty("AudioEnhanceEdit")]
         public AudioEnhanceEditConfig AudioEnhanceEdit{ get; set; }
 
         /// <summary>
         /// <p>音频超分配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioSR")]
+        [Newtonsoft.Json.JsonProperty("AudioSR")]
         public AudioSRConfig AudioSR{ get; set; }
 
         /// <summary>
         /// <p>空间音频配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpatialAudio")]
+        [Newtonsoft.Json.JsonProperty("SpatialAudio")]
         public SpatialAudioConfig SpatialAudio{ get; set; }
 
 

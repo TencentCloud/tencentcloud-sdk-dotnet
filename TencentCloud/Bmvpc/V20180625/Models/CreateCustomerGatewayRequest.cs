@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomerGatewayRequest : AbstractModel
+    public class CreateCustomerGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对端网关名称，可任意命名，但不得超过60个字符。
         /// </summary>
-        [JsonProperty("CustomerGatewayName")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayName")]
         public string CustomerGatewayName{ get; set; }
 
         /// <summary>
         /// 对端网关公网IP。
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
 
         /// <summary>
         /// 可用区ID
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

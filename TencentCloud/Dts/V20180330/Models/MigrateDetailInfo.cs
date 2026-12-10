@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateDetailInfo : AbstractModel
+    public class MigrateDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总步骤数
         /// </summary>
-        [JsonProperty("StepAll")]
+        [Newtonsoft.Json.JsonProperty("StepAll")]
         public long? StepAll{ get; set; }
 
         /// <summary>
         /// 当前步骤
         /// </summary>
-        [JsonProperty("StepNow")]
+        [Newtonsoft.Json.JsonProperty("StepNow")]
         public long? StepNow{ get; set; }
 
         /// <summary>
         /// 总进度,如："10"
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public string Progress{ get; set; }
 
         /// <summary>
         /// 当前步骤进度,如:"1"
         /// </summary>
-        [JsonProperty("CurrentStepProgress")]
+        [Newtonsoft.Json.JsonProperty("CurrentStepProgress")]
         public string CurrentStepProgress{ get; set; }
 
         /// <summary>
         /// 主从差距，MB；在增量同步阶段有效，目前支持产品为：redis和mysql
         /// </summary>
-        [JsonProperty("MasterSlaveDistance")]
+        [Newtonsoft.Json.JsonProperty("MasterSlaveDistance")]
         public long? MasterSlaveDistance{ get; set; }
 
         /// <summary>
         /// 主从差距，秒；在增量同步阶段有效，目前支持产品为：mysql
         /// </summary>
-        [JsonProperty("SecondsBehindMaster")]
+        [Newtonsoft.Json.JsonProperty("SecondsBehindMaster")]
         public long? SecondsBehindMaster{ get; set; }
 
         /// <summary>
         /// 步骤信息
         /// </summary>
-        [JsonProperty("StepInfo")]
+        [Newtonsoft.Json.JsonProperty("StepInfo")]
         public MigrateStepDetailInfo[] StepInfo{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentRoutingRequest : AbstractModel
+    public class ModifyAgentRoutingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent 业务 ID
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// 路由配置，覆盖式写入（与出参 AgentInfo.RoutingSet 命名对齐）
         /// </summary>
-        [JsonProperty("RoutingSet")]
+        [Newtonsoft.Json.JsonProperty("RoutingSet")]
         public RoutingItem[] RoutingSet{ get; set; }
 
 

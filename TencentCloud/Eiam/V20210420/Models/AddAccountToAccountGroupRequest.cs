@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddAccountToAccountGroupRequest : AbstractModel
+    public class AddAccountToAccountGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号组ID
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// 加入账号组的账号ID列表。
         /// </summary>
-        [JsonProperty("AccountIds")]
+        [Newtonsoft.Json.JsonProperty("AccountIds")]
         public string[] AccountIds{ get; set; }
 
 

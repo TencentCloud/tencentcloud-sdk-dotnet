@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyUserRequest : AbstractModel
+    public class VerifyUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 电子签平台用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 是否需要下发个人长效证书，默认为false
         /// 注：如您有下发个人长效证书需求，请提前邮件至e-contract@oa.com进行申请。
         /// </summary>
-        [JsonProperty("CertificateRequired")]
+        [Newtonsoft.Json.JsonProperty("CertificateRequired")]
         public bool? CertificateRequired{ get; set; }
 
 

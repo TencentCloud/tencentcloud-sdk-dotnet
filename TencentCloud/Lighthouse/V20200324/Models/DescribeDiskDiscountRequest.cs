@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDiskDiscountRequest : AbstractModel
+    public class DescribeDiskDiscountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘类型, 取值范围: CLOUD_PREMIUM: 高性能云硬盘，CLOUD_SSD: SSD云硬盘
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 云硬盘大小, 单位: GB。
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 指定云硬盘备份点配额，不传时默认为不带备份点配额。目前只支持不带或设置[0 - 500]个云硬盘备份点配额。
         /// </summary>
-        [JsonProperty("DiskBackupQuota")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupQuota")]
         public long? DiskBackupQuota{ get; set; }
 
 

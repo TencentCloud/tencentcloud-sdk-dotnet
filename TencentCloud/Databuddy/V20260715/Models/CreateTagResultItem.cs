@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTagResultItem : AbstractModel
+    public class CreateTagResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签名称（回填请求入参 Tags[].Name）
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 标签 ID；Result=1 时非 0，Result=2 时为 0
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public string TagId{ get; set; }
 
         /// <summary>
         /// 处理结果状态码；1-成功（含同名复用），2-失败
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long? Result{ get; set; }
 
         /// <summary>
         /// 是否本次新增；true-本次新建，false-同名已存在复用
         /// </summary>
-        [JsonProperty("IsNewAdd")]
+        [Newtonsoft.Json.JsonProperty("IsNewAdd")]
         public bool? IsNewAdd{ get; set; }
 
         /// <summary>
         /// 失败错误码（Result=2 时非空）
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// 失败错误文案（Result=2 时非空）
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 该标签下的标签值创建结果（顺序与请求 Tags[i].TagValues[] 对应）
         /// </summary>
-        [JsonProperty("TagValues")]
+        [Newtonsoft.Json.JsonProperty("TagValues")]
         public CreateTagValueResultItem[] TagValues{ get; set; }
 
 

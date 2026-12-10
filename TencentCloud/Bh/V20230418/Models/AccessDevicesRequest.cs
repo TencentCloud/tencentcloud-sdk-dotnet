@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessDevicesRequest : AbstractModel
+    public class AccessDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产的登录账号
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// 运维端登录账号
         /// </summary>
-        [JsonProperty("LoginAccount")]
+        [Newtonsoft.Json.JsonProperty("LoginAccount")]
         [System.Obsolete]
         public string LoginAccount{ get; set; }
 
         /// <summary>
         /// 运维端登录密码
         /// </summary>
-        [JsonProperty("LoginPassword")]
+        [Newtonsoft.Json.JsonProperty("LoginPassword")]
         [System.Obsolete]
         public string LoginPassword{ get; set; }
 
         /// <summary>
         /// 资产ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public ulong? DeviceId{ get; set; }
 
         /// <summary>
         /// 资源id(优先使用DeviceId)
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 未托管密码私钥时，填入
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 未托管密码私钥时，填入
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// 未托管密码私钥时，填入
         /// </summary>
-        [JsonProperty("PrivateKeyPassword")]
+        [Newtonsoft.Json.JsonProperty("PrivateKeyPassword")]
         public string PrivateKeyPassword{ get; set; }
 
         /// <summary>
         /// 客户端工具
         /// </summary>
-        [JsonProperty("Exe")]
+        [Newtonsoft.Json.JsonProperty("Exe")]
         public string Exe{ get; set; }
 
         /// <summary>
         /// RDP挂载盘符驱动（mstsc支持）
         /// </summary>
-        [JsonProperty("Drivers")]
+        [Newtonsoft.Json.JsonProperty("Drivers")]
         public string[] Drivers{ get; set; }
 
         /// <summary>
         /// 窗口宽度（RDP支持）
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// 窗口高度（RDP支持）
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// 是否内网访问（默认不是）
         /// </summary>
-        [JsonProperty("IntranetAccess")]
+        [Newtonsoft.Json.JsonProperty("IntranetAccess")]
         public bool? IntranetAccess{ get; set; }
 
         /// <summary>
         /// 是否自动管理访问串，删掉过期的，新建可用的（默认false）
         /// </summary>
-        [JsonProperty("AutoManageAccessCredential")]
+        [Newtonsoft.Json.JsonProperty("AutoManageAccessCredential")]
         public bool? AutoManageAccessCredential{ get; set; }
 
 

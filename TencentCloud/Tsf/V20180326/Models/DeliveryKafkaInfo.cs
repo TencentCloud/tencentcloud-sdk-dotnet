@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeliveryKafkaInfo : AbstractModel
+    public class DeliveryKafkaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 投递kafka的topic
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// 采集日志的path
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string[] Path{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Tsf.V20180326.Models
         /// time，按时间分行
         /// custom, 选了custom那么CustomRule就要填入具体的自定义值
         /// </summary>
-        [JsonProperty("LineRule")]
+        [Newtonsoft.Json.JsonProperty("LineRule")]
         public string LineRule{ get; set; }
 
         /// <summary>
         /// 自定义的分行值
         /// </summary>
-        [JsonProperty("CustomRule")]
+        [Newtonsoft.Json.JsonProperty("CustomRule")]
         public string CustomRule{ get; set; }
 
 

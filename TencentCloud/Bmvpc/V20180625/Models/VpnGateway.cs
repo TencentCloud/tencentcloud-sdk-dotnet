@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpnGateway : AbstractModel
+    public class VpnGateway : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关实例ID。
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
         /// <summary>
         /// VPC实例ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 网关实例名称。
         /// </summary>
-        [JsonProperty("VpnGatewayName")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayName")]
         public string VpnGatewayName{ get; set; }
 
         /// <summary>
         /// VPC网段
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// VPC名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 网关出带宽。
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 网关实例状态
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 网关公网IP。
         /// </summary>
-        [JsonProperty("PublicIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddress")]
         public string PublicIpAddress{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 可用区，如：ap-guangzhou
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// VPN网关的通道数
         /// </summary>
-        [JsonProperty("VpnConnNum")]
+        [Newtonsoft.Json.JsonProperty("VpnConnNum")]
         public ulong? VpnConnNum{ get; set; }
 
 

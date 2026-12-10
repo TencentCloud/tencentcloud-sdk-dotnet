@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JudgedMetricAndWeight : AbstractModel
+    public class JudgedMetricAndWeight : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型在该数据集下的一个评测指标
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public JudgedMetric Metric{ get; set; }
 
         /// <summary>
         /// 该指标的权重
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public float? Weight{ get; set; }
 
 

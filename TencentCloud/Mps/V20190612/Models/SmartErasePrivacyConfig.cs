@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartErasePrivacyConfig : AbstractModel
+    public class SmartErasePrivacyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - blur 模糊
         /// - mosaic 马赛克
         /// </summary>
-        [JsonProperty("PrivacyModel")]
+        [Newtonsoft.Json.JsonProperty("PrivacyModel")]
         public string PrivacyModel{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - face 人脸
         /// - plate 车牌
         /// </summary>
-        [JsonProperty("PrivacyTargets")]
+        [Newtonsoft.Json.JsonProperty("PrivacyTargets")]
         public string[] PrivacyTargets{ get; set; }
 
 

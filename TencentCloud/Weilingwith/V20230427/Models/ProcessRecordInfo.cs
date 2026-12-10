@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessRecordInfo : AbstractModel
+    public class ProcessRecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警的id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 处理时间，毫秒
         /// </summary>
-        [JsonProperty("ProcessTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessTime")]
         public long? ProcessTime{ get; set; }
 
         /// <summary>
         /// 处理类型，此处操作类型固定填add_record
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public string ProcessType{ get; set; }
 
         /// <summary>
         /// 注:此字段填写的是孪生中台的用户，非孪生中台用户不填该字段
         /// [{\"id\":\"123\",\"name\":\"tes\"}]
         /// </summary>
-        [JsonProperty("Processor")]
+        [Newtonsoft.Json.JsonProperty("Processor")]
         public string Processor{ get; set; }
 
         /// <summary>
         /// 处理描述信息
         /// </summary>
-        [JsonProperty("ProcessDescription")]
+        [Newtonsoft.Json.JsonProperty("ProcessDescription")]
         public string ProcessDescription{ get; set; }
 
         /// <summary>
         /// 附加文件标识
         /// </summary>
-        [JsonProperty("AttachedFileId")]
+        [Newtonsoft.Json.JsonProperty("AttachedFileId")]
         public string AttachedFileId{ get; set; }
 
 

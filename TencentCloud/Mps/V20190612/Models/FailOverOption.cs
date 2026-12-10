@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FailOverOption : AbstractModel
+    public class FailOverOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 热备
         /// </summary>
-        [JsonProperty("FailOverType")]
+        [Newtonsoft.Json.JsonProperty("FailOverType")]
         public string FailOverType{ get; set; }
 
 

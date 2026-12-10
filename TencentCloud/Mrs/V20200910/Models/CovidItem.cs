@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CovidItem : AbstractModel
+    public class CovidItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 采样时间
         /// </summary>
-        [JsonProperty("SampleTime")]
+        [Newtonsoft.Json.JsonProperty("SampleTime")]
         public BaseItem SampleTime{ get; set; }
 
         /// <summary>
         /// 检测时间
         /// </summary>
-        [JsonProperty("TestTime")]
+        [Newtonsoft.Json.JsonProperty("TestTime")]
         public BaseItem TestTime{ get; set; }
 
         /// <summary>
         /// 检测机构
         /// </summary>
-        [JsonProperty("TestOrganization")]
+        [Newtonsoft.Json.JsonProperty("TestOrganization")]
         public BaseItem TestOrganization{ get; set; }
 
         /// <summary>
         /// 检测结果
         /// </summary>
-        [JsonProperty("TestResult")]
+        [Newtonsoft.Json.JsonProperty("TestResult")]
         public BaseItem TestResult{ get; set; }
 
         /// <summary>
         /// 健康码颜色
         /// </summary>
-        [JsonProperty("CodeColor")]
+        [Newtonsoft.Json.JsonProperty("CodeColor")]
         public BaseItem CodeColor{ get; set; }
 
 

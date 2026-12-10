@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomCategoriesRequest : AbstractModel
+    public class DescribeCustomCategoriesRequest : TencentCloud.Common.AbstractModel
     {
         
 

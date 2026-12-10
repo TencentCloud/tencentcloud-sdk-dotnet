@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateStandardEngineResourceGroupConfigInfoRequest : AbstractModel
+    public class UpdateStandardEngineResourceGroupConfigInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎资源组名称
         /// </summary>
-        [JsonProperty("EngineResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("EngineResourceGroupName")]
         public string EngineResourceGroupName{ get; set; }
 
         /// <summary>
         /// 需要更新的配置
         /// </summary>
-        [JsonProperty("UpdateConfContext")]
+        [Newtonsoft.Json.JsonProperty("UpdateConfContext")]
         public UpdateConfContext[] UpdateConfContext{ get; set; }
 
         /// <summary>
         /// 是否立即重启资源组生效，0--立即生效，1--只保持不重启生效
         /// </summary>
-        [JsonProperty("IsEffectiveNow")]
+        [Newtonsoft.Json.JsonProperty("IsEffectiveNow")]
         public long? IsEffectiveNow{ get; set; }
 
 

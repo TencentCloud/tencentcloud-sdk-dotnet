@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCallbackUrlRequest : AbstractModel
+    public class ModifyCallbackUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 回调URL
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// 回调签名密钥，用于校验回调信息的完整性
         /// </summary>
-        [JsonProperty("SignKey")]
+        [Newtonsoft.Json.JsonProperty("SignKey")]
         public string SignKey{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCustomizationRequest : AbstractModel
+    public class DeleteCustomizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除的模型ID
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 应用 ID，登录控制台创建应用得到的AppID
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public long? BizId{ get; set; }
 
 

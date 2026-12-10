@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContentReference : AbstractModel
+    public class ContentReference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引用来源索引ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// 参考来源名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -43,28 +41,28 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 2：文档片段
         /// 4：联网检索到的内容
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 文档片段参考信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DocRefer")]
+        [Newtonsoft.Json.JsonProperty("DocRefer")]
         public DocReference DocRefer{ get; set; }
 
         /// <summary>
         /// 问答参考信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QaRefer")]
+        [Newtonsoft.Json.JsonProperty("QaRefer")]
         public QaReference QaRefer{ get; set; }
 
         /// <summary>
         /// 联网检索内容参考信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebSearchRefer")]
+        [Newtonsoft.Json.JsonProperty("WebSearchRefer")]
         public WebSearchReference WebSearchRefer{ get; set; }
 
 

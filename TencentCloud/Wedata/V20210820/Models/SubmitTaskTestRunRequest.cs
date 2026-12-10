@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitTaskTestRunRequest : AbstractModel
+    public class SubmitTaskTestRunRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// taskId列表
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string TaskIds{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 工作流id
         /// </summary>
-        [JsonProperty("WorkFlowId")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowId")]
         public string WorkFlowId{ get; set; }
 
         /// <summary>
         /// 工作流名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 工作流任务列表
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public StageCloudApiRequest[] Tasks{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 运行参数，map的Json形式
         /// </summary>
-        [JsonProperty("RunParams")]
+        [Newtonsoft.Json.JsonProperty("RunParams")]
         public string RunParams{ get; set; }
 
         /// <summary>
         /// 脚本内容
         /// </summary>
-        [JsonProperty("ScriptContent")]
+        [Newtonsoft.Json.JsonProperty("ScriptContent")]
         public string ScriptContent{ get; set; }
 
         /// <summary>
         /// 版本号
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// 提交任务测试运行类型
         /// </summary>
-        [JsonProperty("SubmitTaskTestRunType")]
+        [Newtonsoft.Json.JsonProperty("SubmitTaskTestRunType")]
         public string SubmitTaskTestRunType{ get; set; }
 
 

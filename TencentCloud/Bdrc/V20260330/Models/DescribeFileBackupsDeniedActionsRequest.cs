@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFileBackupsDeniedActionsRequest : AbstractModel
+    public class DescribeFileBackupsDeniedActionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要查询的文件备份ID列表
         /// </summary>
-        [JsonProperty("BackupIds")]
+        [Newtonsoft.Json.JsonProperty("BackupIds")]
         public string[] BackupIds{ get; set; }
 
 

@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskOutputStorage : AbstractModel
+    public class TaskOutputStorage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>媒体处理输出对象存储位置的类型，支持：</p><li>COS：COS存储</li><li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li><li> VOD：点播专业版 </li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosOutputStorage")]
+        [Newtonsoft.Json.JsonProperty("CosOutputStorage")]
         public CosOutputStorage CosOutputStorage{ get; set; }
 
         /// <summary>
         /// <p>当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("S3OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("S3OutputStorage")]
         public S3OutputStorage S3OutputStorage{ get; set; }
 
         /// <summary>
         /// <p>当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VODOutputStorage")]
+        [Newtonsoft.Json.JsonProperty("VODOutputStorage")]
         public VODOutputStorage VODOutputStorage{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectsRequest : AbstractModel
+    public class DescribeProjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页每页数目，整型
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页页码，整型
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 过滤参数；demo模式传{"Name": "IsDemo", "Values":["1"]}
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 该参数已废弃，demo模式请在Filters内注明
         /// </summary>
-        [JsonProperty("IsDemo")]
+        [Newtonsoft.Json.JsonProperty("IsDemo")]
         [System.Obsolete]
         public long? IsDemo{ get; set; }
 

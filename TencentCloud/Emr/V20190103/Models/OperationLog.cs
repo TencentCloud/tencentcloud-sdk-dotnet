@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperationLog : AbstractModel
+    public class OperationLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>EMR实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public long? InstanceId{ get; set; }
 
         /// <summary>
         /// <p>操作名称</p>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// <p>操作类型</p>
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public long? OperationType{ get; set; }
 
         /// <summary>
         /// <p>用户类型</p>
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public long? UserType{ get; set; }
 
         /// <summary>
         /// <p>操作者</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// <p>操作时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>操作对象</p>
         /// </summary>
-        [JsonProperty("Operand")]
+        [Newtonsoft.Json.JsonProperty("Operand")]
         public string Operand{ get; set; }
 
         /// <summary>
         /// <p>操作详情</p>
         /// </summary>
-        [JsonProperty("OperationDesc")]
+        [Newtonsoft.Json.JsonProperty("OperationDesc")]
         public string OperationDesc{ get; set; }
 
         /// <summary>
         /// <p>安全级别</p>
         /// </summary>
-        [JsonProperty("SecurityLevel")]
+        [Newtonsoft.Json.JsonProperty("SecurityLevel")]
         public string SecurityLevel{ get; set; }
 
         /// <summary>
         /// <p>操作者名称</p>
         /// </summary>
-        [JsonProperty("OperatorName")]
+        [Newtonsoft.Json.JsonProperty("OperatorName")]
         public string OperatorName{ get; set; }
 
 

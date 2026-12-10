@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcLimit : AbstractModel
+    public class VpcLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络配额描述
         /// </summary>
-        [JsonProperty("LimitType")]
+        [Newtonsoft.Json.JsonProperty("LimitType")]
         public string LimitType{ get; set; }
 
         /// <summary>
         /// 私有网络配额值
         /// </summary>
-        [JsonProperty("LimitValue")]
+        [Newtonsoft.Json.JsonProperty("LimitValue")]
         public ulong? LimitValue{ get; set; }
 
 

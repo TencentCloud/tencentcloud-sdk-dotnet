@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventDataInfo : AbstractModel
+    public class EventDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>事件发生的房间号。</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// <p>事件发生的用户。</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>用户设备类型。0: Unknown; 1: Windows; 2: macOS; 3: Android; 4: iOS; 5: Web; 6: Mobile webpage; 7: Weixin Mini Program.</p>
         /// </summary>
-        [JsonProperty("Device")]
+        [Newtonsoft.Json.JsonProperty("Device")]
         public ulong? Device{ get; set; }
 
         /// <summary>
         /// <p>录制时长。单位：秒</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// <p>录制文件大小</p>
         /// </summary>
-        [JsonProperty("RecordSize")]
+        [Newtonsoft.Json.JsonProperty("RecordSize")]
         public ulong? RecordSize{ get; set; }
 
         /// <summary>
         /// <p>录制url</p>
         /// </summary>
-        [JsonProperty("RecordUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordUrl")]
         public string RecordUrl{ get; set; }
 
         /// <summary>
         /// <p>MemberQuit事件，对应Reason（0:主动退出 1:被踢 2:永久被踢 4:失去心跳下线 5:房间结束，成员自动退出）</p>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public ulong? Reason{ get; set; }
 
         /// <summary>
         /// <p>角色</p><p>枚举值：</p><ul><li>0： 学生</li><li>1： 老师</li><li>2： 助教</li><li>3： 巡课/督导</li></ul>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public ulong? Role{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GovernanceServiceInput : AbstractModel
+    public class GovernanceServiceInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务名。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>服务所属命名空间。</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>服务描述信息。</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>服务元数据。</p>
         /// </summary>
-        [JsonProperty("Metadatas")]
+        [Newtonsoft.Json.JsonProperty("Metadatas")]
         public Metadata[] Metadatas{ get; set; }
 
         /// <summary>
         /// <p>服务所属部门。</p>
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public string Department{ get; set; }
 
         /// <summary>
         /// <p>服务所属业务。</p>
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// <p>被添加进来可以操作此命名空间的用户ID列表</p>
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// <p>被添加进来可以操作此命名空间的用户组ID列表</p>
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
         /// <p>从操作此命名空间的用户组ID列表被移除的ID列表</p>
         /// </summary>
-        [JsonProperty("RemoveUserIds")]
+        [Newtonsoft.Json.JsonProperty("RemoveUserIds")]
         public string[] RemoveUserIds{ get; set; }
 
         /// <summary>
         /// <p>从可以操作此命名空间的用户组ID列表中被移除的ID列表</p>
         /// </summary>
-        [JsonProperty("RemoveGroupIds")]
+        [Newtonsoft.Json.JsonProperty("RemoveGroupIds")]
         public string[] RemoveGroupIds{ get; set; }
 
         /// <summary>
         /// <p>该服务对哪些命名空间可见</p>
         /// </summary>
-        [JsonProperty("ExportTo")]
+        [Newtonsoft.Json.JsonProperty("ExportTo")]
         public string[] ExportTo{ get; set; }
 
         /// <summary>
         /// <p>是否开启同步到全局注册中心</p>
         /// </summary>
-        [JsonProperty("SyncToGlobalRegistry")]
+        [Newtonsoft.Json.JsonProperty("SyncToGlobalRegistry")]
         public bool? SyncToGlobalRegistry{ get; set; }
 
         /// <summary>
         /// <p>服务类型</p><p>枚举值：</p><ul><li>0： 微服务（默认）</li><li>1： MCP Server</li><li>2： AI Agent</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// <p>拓展服务元数据</p>
         /// </summary>
-        [JsonProperty("ExtendedMetadata")]
+        [Newtonsoft.Json.JsonProperty("ExtendedMetadata")]
         public ExtendedMetadata[] ExtendedMetadata{ get; set; }
 
 

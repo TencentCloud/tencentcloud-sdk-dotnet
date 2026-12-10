@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelVersionCount : AbstractModel
+    public class ModelVersionCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 型号名称
         /// </summary>
-        [JsonProperty("DevModel")]
+        [Newtonsoft.Json.JsonProperty("DevModel")]
         public string DevModel{ get; set; }
 
         /// <summary>
         /// 版本数量
         /// </summary>
-        [JsonProperty("VersionCount")]
+        [Newtonsoft.Json.JsonProperty("VersionCount")]
         public ulong? VersionCount{ get; set; }
 
 

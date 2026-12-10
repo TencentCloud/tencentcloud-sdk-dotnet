@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TPartition : AbstractModel
+    public class TPartition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 字段类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 字段描述
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 分区类型（已废弃）
         /// </summary>
-        [JsonProperty("PartitionType")]
+        [Newtonsoft.Json.JsonProperty("PartitionType")]
         public string PartitionType{ get; set; }
 
         /// <summary>
         /// 分区格式（已废弃）
         /// </summary>
-        [JsonProperty("PartitionFormat")]
+        [Newtonsoft.Json.JsonProperty("PartitionFormat")]
         public string PartitionFormat{ get; set; }
 
         /// <summary>
         /// 分区分隔数（已废弃）
         /// </summary>
-        [JsonProperty("PartitionDot")]
+        [Newtonsoft.Json.JsonProperty("PartitionDot")]
         public long? PartitionDot{ get; set; }
 
         /// <summary>
         /// 分区转换策略
         /// </summary>
-        [JsonProperty("Transform")]
+        [Newtonsoft.Json.JsonProperty("Transform")]
         public string Transform{ get; set; }
 
         /// <summary>
         /// 策略参数
         /// </summary>
-        [JsonProperty("TransformArgs")]
+        [Newtonsoft.Json.JsonProperty("TransformArgs")]
         public string[] TransformArgs{ get; set; }
 
 

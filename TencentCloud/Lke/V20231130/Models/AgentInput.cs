@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentInput : AbstractModel
+    public class AgentInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入来源类型：0 用户输入，3 自定义变量（API参数）
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public ulong? InputType{ get; set; }
 
         /// <summary>
         /// 用户手写输入
         /// </summary>
-        [JsonProperty("UserInputValue")]
+        [Newtonsoft.Json.JsonProperty("UserInputValue")]
         public AgentInputUserInputValue UserInputValue{ get; set; }
 
         /// <summary>
         /// 自定义变量（API参数）
         /// </summary>
-        [JsonProperty("CustomVarId")]
+        [Newtonsoft.Json.JsonProperty("CustomVarId")]
         public string CustomVarId{ get; set; }
 
         /// <summary>
         /// 环境变量参数
         /// </summary>
-        [JsonProperty("EnvVarId")]
+        [Newtonsoft.Json.JsonProperty("EnvVarId")]
         public string EnvVarId{ get; set; }
 
         /// <summary>
         /// 应用变量参数
         /// </summary>
-        [JsonProperty("AppVarId")]
+        [Newtonsoft.Json.JsonProperty("AppVarId")]
         public string AppVarId{ get; set; }
 
         /// <summary>
         /// 系统参数
         /// </summary>
-        [JsonProperty("SystemVariable")]
+        [Newtonsoft.Json.JsonProperty("SystemVariable")]
         public AgentInputSystemVariable SystemVariable{ get; set; }
 
         /// <summary>
         /// 工具参数
         /// </summary>
-        [JsonProperty("ToolParam")]
+        [Newtonsoft.Json.JsonProperty("ToolParam")]
         public string ToolParam{ get; set; }
 
 

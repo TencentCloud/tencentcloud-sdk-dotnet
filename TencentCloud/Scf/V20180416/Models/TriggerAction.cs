@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerAction : AbstractModel
+    public class TriggerAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定时预置名称
         /// </summary>
-        [JsonProperty("TriggerName")]
+        [Newtonsoft.Json.JsonProperty("TriggerName")]
         public string TriggerName{ get; set; }
 
         /// <summary>
         /// 定时预置并发数量
         /// </summary>
-        [JsonProperty("TriggerProvisionedConcurrencyNum")]
+        [Newtonsoft.Json.JsonProperty("TriggerProvisionedConcurrencyNum")]
         public ulong? TriggerProvisionedConcurrencyNum{ get; set; }
 
         /// <summary>
         /// 设置定时触发器的时间配置，cron表达式。Cron 表达式有七个必需字段，按空格分隔。
         /// </summary>
-        [JsonProperty("TriggerCronConfig")]
+        [Newtonsoft.Json.JsonProperty("TriggerCronConfig")]
         public string TriggerCronConfig{ get; set; }
 
         /// <summary>
         /// 预置类型 Default
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProvisionedType")]
+        [Newtonsoft.Json.JsonProperty("ProvisionedType")]
         public string ProvisionedType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCloudNativeAPIGatewayMCPToolsRequest : AbstractModel
+    public class UpdateCloudNativeAPIGatewayMCPToolsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>MCP Server ID</p>
         /// </summary>
-        [JsonProperty("MCPServerId")]
+        [Newtonsoft.Json.JsonProperty("MCPServerId")]
         public string MCPServerId{ get; set; }
 
         /// <summary>
         /// <p>待导入的MCP Tools列表</p>
         /// </summary>
-        [JsonProperty("Tools")]
+        [Newtonsoft.Json.JsonProperty("Tools")]
         public CNAPIGwMCPTool[] Tools{ get; set; }
 
 

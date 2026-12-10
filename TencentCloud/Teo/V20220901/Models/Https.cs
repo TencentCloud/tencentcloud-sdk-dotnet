@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Https : AbstractModel
+    public class Https : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Http2")]
+        [Newtonsoft.Json.JsonProperty("Http2")]
         public string Http2{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("OcspStapling")]
+        [Newtonsoft.Json.JsonProperty("OcspStapling")]
         public string OcspStapling{ get; set; }
 
         /// <summary>
@@ -47,21 +45,21 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>TLSv1.2：TLSv1.2版本；</li>
         /// <li>TLSv1.3：TLSv1.3版本。</li>修改时必须开启连续的版本。
         /// </summary>
-        [JsonProperty("TlsVersion")]
+        [Newtonsoft.Json.JsonProperty("TlsVersion")]
         public string[] TlsVersion{ get; set; }
 
         /// <summary>
         /// HSTS 配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Hsts")]
+        [Newtonsoft.Json.JsonProperty("Hsts")]
         public Hsts Hsts{ get; set; }
 
         /// <summary>
         /// 证书配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CertInfo")]
+        [Newtonsoft.Json.JsonProperty("CertInfo")]
         public ServerCertInfo[] CertInfo{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>apply：托管EdgeOne；</li>
         /// <li>none：不托管EdgeOne。</li>不填，默认取值为none。
         /// </summary>
-        [JsonProperty("ApplyType")]
+        [Newtonsoft.Json.JsonProperty("ApplyType")]
         public string ApplyType{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>general-v2023：提供较高兼容性，安全性中等，支持 TLS 1.2-1.3 密码套件；</li>
         /// <li>strict-v2023：提供高安全性能，禁用所有含不安全隐患的加密套件，支持 TLS 1.2-1.3 密码套件。</li>
         /// </summary>
-        [JsonProperty("CipherSuite")]
+        [Newtonsoft.Json.JsonProperty("CipherSuite")]
         public string CipherSuite{ get; set; }
 
 

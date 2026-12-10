@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectLengthLimitConfig : AbstractModel
+    public class DetectLengthLimitConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测长度限制的规则列表。
         /// </summary>
-        [JsonProperty("DetectLengthLimitRules")]
+        [Newtonsoft.Json.JsonProperty("DetectLengthLimitRules")]
         public DetectLengthLimitRule[] DetectLengthLimitRules{ get; set; }
 
 

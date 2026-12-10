@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Database : AbstractModel
+    public class Database : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 数据库所有者
         /// </summary>
-        [JsonProperty("DatabaseOwner")]
+        [Newtonsoft.Json.JsonProperty("DatabaseOwner")]
         public string DatabaseOwner{ get; set; }
 
         /// <summary>
         /// 数据库字符编码
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public string Encoding{ get; set; }
 
         /// <summary>
         /// 数据库排序规则
         /// </summary>
-        [JsonProperty("Collate")]
+        [Newtonsoft.Json.JsonProperty("Collate")]
         public string Collate{ get; set; }
 
         /// <summary>
         /// 数据库字符分类
         /// </summary>
-        [JsonProperty("Ctype")]
+        [Newtonsoft.Json.JsonProperty("Ctype")]
         public string Ctype{ get; set; }
 
         /// <summary>
         /// 数据库是否允许连接
         /// </summary>
-        [JsonProperty("AllowConn")]
+        [Newtonsoft.Json.JsonProperty("AllowConn")]
         public bool? AllowConn{ get; set; }
 
         /// <summary>
         /// 数据库最大连接数，-1表示无限制
         /// </summary>
-        [JsonProperty("ConnLimit")]
+        [Newtonsoft.Json.JsonProperty("ConnLimit")]
         public long? ConnLimit{ get; set; }
 
         /// <summary>
         /// 数据库权限列表
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public string Privileges{ get; set; }
 
 

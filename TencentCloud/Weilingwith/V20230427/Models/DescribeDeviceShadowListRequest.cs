@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceShadowListRequest : AbstractModel
+    public class DescribeDeviceShadowListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// WID
         /// </summary>
-        [JsonProperty("WIDSet")]
+        [Newtonsoft.Json.JsonProperty("WIDSet")]
         public string[] WIDSet{ get; set; }
 
         /// <summary>
         /// 分页查询，第几页
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页条数
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 应用token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
         /// <summary>
         /// 设备类型code
         /// </summary>
-        [JsonProperty("DeviceTypeSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceTypeSet")]
         public string[] DeviceTypeSet{ get; set; }
 
         /// <summary>
         /// 产品 pid
         /// </summary>
-        [JsonProperty("ProductIdSet")]
+        [Newtonsoft.Json.JsonProperty("ProductIdSet")]
         public long?[] ProductIdSet{ get; set; }
 
         /// <summary>
         /// 设备标签id
         /// </summary>
-        [JsonProperty("TagIdSet")]
+        [Newtonsoft.Json.JsonProperty("TagIdSet")]
         public long?[] TagIdSet{ get; set; }
 
         /// <summary>
         /// 空间层级，（支持空间多层，比如具体建筑、具体楼层）
         /// </summary>
-        [JsonProperty("SpaceCodeSet")]
+        [Newtonsoft.Json.JsonProperty("SpaceCodeSet")]
         public string[] SpaceCodeSet{ get; set; }
 
         /// <summary>
         /// 设备标签名
         /// </summary>
-        [JsonProperty("DeviceTagSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceTagSet")]
         public string[] DeviceTagSet{ get; set; }
 
 

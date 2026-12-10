@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserGroupRequest : AbstractModel
+    public class CreateUserGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户组名，最大长度32字符
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 用户组所属部门的ID，如：1.2.3
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
 

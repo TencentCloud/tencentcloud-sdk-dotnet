@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtherInvoiceList : AbstractModel
+    public class OtherInvoiceList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列表
         /// </summary>
-        [JsonProperty("OtherInvoiceItemList")]
+        [Newtonsoft.Json.JsonProperty("OtherInvoiceItemList")]
         public OtherInvoiceItem[] OtherInvoiceItemList{ get; set; }
 
 

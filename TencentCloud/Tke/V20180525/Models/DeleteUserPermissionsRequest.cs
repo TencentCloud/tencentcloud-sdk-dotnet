@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUserPermissionsRequest : AbstractModel
+    public class DeleteUserPermissionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要授权的用户的唯一标识符（支持子账号 UIN和角色UIN）
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public string TargetUin{ get; set; }
 
         /// <summary>
         /// 用户最终应拥有的完整权限列表。采用声明式语义，传入的列表代表用户最终应该拥有的全部权限，系统会自动计算差异并执行必要的创建/删除操作。为空或不提供时将清除该用户的所有权限。最大支持 100 个权限项。
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public PermissionItem[] Permissions{ get; set; }
 
 

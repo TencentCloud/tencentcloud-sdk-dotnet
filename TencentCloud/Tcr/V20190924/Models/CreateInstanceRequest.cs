@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstanceRequest : AbstractModel
+    public class CreateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业版实例名称</p>
         /// </summary>
-        [JsonProperty("RegistryName")]
+        [Newtonsoft.Json.JsonProperty("RegistryName")]
         public string RegistryName{ get; set; }
 
         /// <summary>
         /// <p>企业版实例类型（basic 基础版；standard 标准版；premium 高级版）</p>
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// <p>云标签描述</p>
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification TagSpecification{ get; set; }
 
         /// <summary>
         /// <p>实例计费类型，0表示按量计费，1表示预付费，默认为按量计费</p>
         /// </summary>
-        [JsonProperty("RegistryChargeType")]
+        [Newtonsoft.Json.JsonProperty("RegistryChargeType")]
         public long? RegistryChargeType{ get; set; }
 
         /// <summary>
         /// <p>预付费自动续费标识和购买时长</p>
         /// </summary>
-        [JsonProperty("RegistryChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("RegistryChargePrepaid")]
         public RegistryChargePrepaid RegistryChargePrepaid{ get; set; }
 
         /// <summary>
         /// <p>是否同步TCR云标签至生成的COS Bucket</p>
         /// </summary>
-        [JsonProperty("SyncTag")]
+        [Newtonsoft.Json.JsonProperty("SyncTag")]
         public bool? SyncTag{ get; set; }
 
         /// <summary>
         /// <p>是否开启Cos桶多AZ特性</p>
         /// </summary>
-        [JsonProperty("EnableCosMAZ")]
+        [Newtonsoft.Json.JsonProperty("EnableCosMAZ")]
         public bool? EnableCosMAZ{ get; set; }
 
         /// <summary>
         /// <p>是否开启实例删除保护</p>
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
         /// <summary>
         /// <p>是否开启cos桶多版本控制</p>
         /// </summary>
-        [JsonProperty("EnableCosVersioning")]
+        [Newtonsoft.Json.JsonProperty("EnableCosVersioning")]
         public bool? EnableCosVersioning{ get; set; }
 
 

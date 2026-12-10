@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDevicesRequest : AbstractModel
+    public class DescribeDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产ID集合
         /// </summary>
-        [JsonProperty("IdSet")]
+        [Newtonsoft.Json.JsonProperty("IdSet")]
         public ulong?[] IdSet{ get; set; }
 
         /// <summary>
         /// 资产名或资产IP，模糊查询
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 暂未使用
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 地域码集合
         /// </summary>
-        [JsonProperty("ApCodeSet")]
+        [Newtonsoft.Json.JsonProperty("ApCodeSet")]
         public string[] ApCodeSet{ get; set; }
 
         /// <summary>
         /// 操作系统类型, 1 - Linux, 2 - Windows, 3 - MySQL, 4 - SQLServer, 5 - TDSQL MySQL, 6 - TDSQL-C MySQL, 7 - MariaDB, 8 - PostgreSQL, 9 - MongoDB副本集群, 10 - MongoDB分片集群, 11 - Redis
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public ulong? Kind{ get; set; }
 
         /// <summary>
         /// 分页偏移位置，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页条目数量，默认20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 有该资产访问权限的用户ID集合
         /// </summary>
-        [JsonProperty("AuthorizedUserIdSet")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedUserIdSet")]
         public ulong?[] AuthorizedUserIdSet{ get; set; }
 
         /// <summary>
         /// 过滤条件，资产绑定的堡垒机服务ID集合
         /// </summary>
-        [JsonProperty("ResourceIdSet")]
+        [Newtonsoft.Json.JsonProperty("ResourceIdSet")]
         public string[] ResourceIdSet{ get; set; }
 
         /// <summary>
         /// 可提供按照多种类型过滤, 取值范围与Kind一致
         /// </summary>
-        [JsonProperty("KindSet")]
+        [Newtonsoft.Json.JsonProperty("KindSet")]
         public ulong?[] KindSet{ get; set; }
 
         /// <summary>
         /// 资产是否包含托管账号。1，包含；0，不包含
         /// </summary>
-        [JsonProperty("ManagedAccount")]
+        [Newtonsoft.Json.JsonProperty("ManagedAccount")]
         public string ManagedAccount{ get; set; }
 
         /// <summary>
         /// 过滤条件，可按照部门ID进行过滤
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// 过滤条件，可按照标签键、标签进行过滤。如果同时指定标签键和标签过滤条件，它们之间为“AND”的关系
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
         /// <summary>
         /// 过滤数组。支持的Name：
         /// BindingStatus 绑定状态
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

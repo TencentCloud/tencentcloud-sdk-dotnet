@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PatientBaseInfo : AbstractModel
+    public class PatientBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 性别
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// 身高 单位cm
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
         /// 体重 单位kg
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public string Weight{ get; set; }
 
         /// <summary>
         /// 患者ID
         /// </summary>
-        [JsonProperty("PatientId")]
+        [Newtonsoft.Json.JsonProperty("PatientId")]
         public string PatientId{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 年龄
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public string Age{ get; set; }
 
         /// <summary>
         /// 出生地
         /// </summary>
-        [JsonProperty("BirthPlace")]
+        [Newtonsoft.Json.JsonProperty("BirthPlace")]
         public string BirthPlace{ get; set; }
 
         /// <summary>
         /// 居住地
         /// </summary>
-        [JsonProperty("LivePlace")]
+        [Newtonsoft.Json.JsonProperty("LivePlace")]
         public string LivePlace{ get; set; }
 
         /// <summary>
         /// 出生日期和年龄必须传一个
         /// </summary>
-        [JsonProperty("BirthDay")]
+        [Newtonsoft.Json.JsonProperty("BirthDay")]
         public string BirthDay{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputKeyInfo : AbstractModel
+    public class InputKeyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Key的名称</p>
         /// </summary>
-        [JsonProperty("KeyName")]
+        [Newtonsoft.Json.JsonProperty("KeyName")]
         public string KeyName{ get; set; }
 
         /// <summary>
         /// <p>导入的明文Key</p><p>仅允许导入Key模式下输入</p>
         /// </summary>
-        [JsonProperty("PlainKey")]
+        [Newtonsoft.Json.JsonProperty("PlainKey")]
         public string PlainKey{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpeakerRoleInfo : AbstractModel
+    public class SpeakerRoleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>音频url地址，建议不超过30秒，最大45秒（配合RoleName字段一起使用，仅限16k_zh_en、16k_zh_en_2.0引擎）</p>
         /// </summary>
-        [JsonProperty("RoleAudioUrl")]
+        [Newtonsoft.Json.JsonProperty("RoleAudioUrl")]
         public string RoleAudioUrl{ get; set; }
 
         /// <summary>
         /// <p>不超过32字节（配合RoleAudioUrl字段一起使用，仅限16k_zh_en、16k_zh_en_2.0引擎）</p>
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// <p>声纹 ID（与SpeakerNick配合使用，仅限16k_zh_en_meeting引擎支持），注意：- 传入未注册或不属于本 AppId 的声纹 ID，该 ID 会被跳过（不报错，相当于没有传入这个说话人信息）</p>
         /// </summary>
-        [JsonProperty("VoicePrintId")]
+        [Newtonsoft.Json.JsonProperty("VoicePrintId")]
         public string VoicePrintId{ get; set; }
 
         /// <summary>
         /// <p>角色昵称（与VoicePrintId配合使用，仅限16k_zh_en_meeting引擎支持），注意：- 传空字符串或者不传入则使用声纹注册时指定的角色名- 否则将覆盖声纹注册时指定的角色名- 角色名不超过 32 字节。- 这里指定的角色名只影响本次识别，不影响声纹库中注册的角色名</p>
         /// </summary>
-        [JsonProperty("SpeakerNick")]
+        [Newtonsoft.Json.JsonProperty("SpeakerNick")]
         public string SpeakerNick{ get; set; }
 
 

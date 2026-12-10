@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineWebApp : AbstractModel
+    public class MachineWebApp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用描述</p>
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// <p>域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>首次采集时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public long? FirstTime{ get; set; }
 
         /// <summary>
         /// <p>是否新增</p>
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public long? IsNew{ get; set; }
 
         /// <summary>
         /// <p>主机基本信息</p>
         /// </summary>
-        [JsonProperty("MachineInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineInfo")]
         public MachineBaseInfo MachineInfo{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>插件数</p>
         /// </summary>
-        [JsonProperty("PluginCount")]
+        [Newtonsoft.Json.JsonProperty("PluginCount")]
         public long? PluginCount{ get; set; }
 
         /// <summary>
         /// <p>根路径</p>
         /// </summary>
-        [JsonProperty("RootPath")]
+        [Newtonsoft.Json.JsonProperty("RootPath")]
         public string RootPath{ get; set; }
 
         /// <summary>
         /// <p>服务类型</p>
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// <p>数据更新时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>版本</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>虚拟路径</p>
         /// </summary>
-        [JsonProperty("VirtualPath")]
+        [Newtonsoft.Json.JsonProperty("VirtualPath")]
         public string VirtualPath{ get; set; }
 
 

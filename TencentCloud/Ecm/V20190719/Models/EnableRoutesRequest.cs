@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableRoutesRequest : AbstractModel
+    public class EnableRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由表唯一ID。
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// 路由策略ID。
         /// </summary>
-        [JsonProperty("RouteIds")]
+        [Newtonsoft.Json.JsonProperty("RouteIds")]
         public ulong?[] RouteIds{ get; set; }
 
 

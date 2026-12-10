@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RebootInstancesRequest : AbstractModel
+    public class RebootInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待重启的实例ID列表。在单次请求的过程中，单个region下的请求实例数上限为100。
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// FALSE：表示在正常重启失败后不进行强制重启；
         /// 默认取值：FALSE。
         /// </summary>
-        [JsonProperty("ForceReboot")]
+        [Newtonsoft.Json.JsonProperty("ForceReboot")]
         public bool? ForceReboot{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 
         /// 默认取值：SOFT。
         /// </summary>
-        [JsonProperty("StopType")]
+        [Newtonsoft.Json.JsonProperty("StopType")]
         public string StopType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMemberGroupRequest : AbstractModel
+    public class ModifyMemberGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标成员 AppId
         /// </summary>
-        [JsonProperty("UserMemberId")]
+        [Newtonsoft.Json.JsonProperty("UserMemberId")]
         public string UserMemberId{ get; set; }
 
         /// <summary>
         /// 账户组ID（空字符串表示移出账户组）
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

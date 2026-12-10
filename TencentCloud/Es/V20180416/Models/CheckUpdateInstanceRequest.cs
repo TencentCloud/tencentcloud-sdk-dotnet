@@ -17,94 +17,92 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckUpdateInstanceRequest : AbstractModel
+    public class CheckUpdateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 已废弃，请使用NodeInfoList
         /// 变配后的节点个数（2-50个）
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public ulong? NodeNum{ get; set; }
 
         /// <summary>
         /// 已废弃，请使用NodeInfoList
         /// 变配后的节点规格<li>ES.S1.SMALL2：1核2G</li><li>ES.S1.MEDIUM4：2核4G</li><li>ES.S1.MEDIUM8：2核8G</li><li>ES.S1.LARGE16：4核16G</li><li>ES.S1.2XLARGE32：8核32G</li><li>ES.S1.4XLARGE64：16核64G</li>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 已废弃，请使用NodeInfoList
         /// 变配后的磁盘大小（单位GB）
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
         /// 已废弃，请使用NodeInfoList
         /// 变配后的专用主节点个数（仅支持3个和5个）
         /// </summary>
-        [JsonProperty("MasterNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MasterNodeNum")]
         public ulong? MasterNodeNum{ get; set; }
 
         /// <summary>
         /// 已废弃，请使用NodeInfoList
         /// 变配后的专用主节点规格<li>ES.S1.SMALL2：1核2G</li><li>ES.S1.MEDIUM4：2核4G</li><li>ES.S1.MEDIUM8：2核8G</li><li>ES.S1.LARGE16：4核16G</li><li>ES.S1.2XLARGE32：8核32G</li><li>ES.S1.4XLARGE64：16核64G</li>
         /// </summary>
-        [JsonProperty("MasterNodeType")]
+        [Newtonsoft.Json.JsonProperty("MasterNodeType")]
         public string MasterNodeType{ get; set; }
 
         /// <summary>
         /// 节点信息列表，可以只传递要更新的节点及其对应的规格信息。支持的操作包括<li>修改一种节点的个数</li><li>修改一种节点的节点规格及磁盘大小</li><li>增加一种节点类型（需要同时指定该节点的类型，个数，规格，磁盘等信息）</li>上述操作一次只能进行一种，且磁盘类型不支持修改
         /// </summary>
-        [JsonProperty("NodeInfoList")]
+        [Newtonsoft.Json.JsonProperty("NodeInfoList")]
         public NodeInfo[] NodeInfoList{ get; set; }
 
         /// <summary>
         /// 更新配置时是否强制重启<li>true强制重启</li><li>false不强制重启</li>默认值为false
         /// </summary>
-        [JsonProperty("ForceRestart")]
+        [Newtonsoft.Json.JsonProperty("ForceRestart")]
         public bool? ForceRestart{ get; set; }
 
         /// <summary>
         /// 0: 蓝绿变更方式扩容，集群不重启 （默认） 1: 磁盘解挂载扩容，集群滚动重启
         /// </summary>
-        [JsonProperty("ScaleType")]
+        [Newtonsoft.Json.JsonProperty("ScaleType")]
         public long? ScaleType{ get; set; }
 
         /// <summary>
         /// 多可用区部署
         /// </summary>
-        [JsonProperty("MultiZoneInfo")]
+        [Newtonsoft.Json.JsonProperty("MultiZoneInfo")]
         public ZoneDetail[] MultiZoneInfo{ get; set; }
 
         /// <summary>
         /// 可视化节点配置
         /// </summary>
-        [JsonProperty("WebNodeTypeInfo")]
+        [Newtonsoft.Json.JsonProperty("WebNodeTypeInfo")]
         public WebNodeTypeInfo WebNodeTypeInfo{ get; set; }
 
         /// <summary>
         /// COS自动备份信息
         /// </summary>
-        [JsonProperty("CosBackup")]
+        [Newtonsoft.Json.JsonProperty("CosBackup")]
         public CosBackup CosBackup{ get; set; }
 
         /// <summary>
         /// 读写分离模式：-1-不开启，1-本地读写分离，2-远端读写分离
         /// </summary>
-        [JsonProperty("ReadWriteMode")]
+        [Newtonsoft.Json.JsonProperty("ReadWriteMode")]
         public long? ReadWriteMode{ get; set; }
 
 

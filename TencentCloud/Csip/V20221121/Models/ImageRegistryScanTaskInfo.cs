@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRegistryScanTaskInfo : AbstractModel
+    public class ImageRegistryScanTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>定时扫描任务id</p>
         /// </summary>
-        [JsonProperty("TimedScanConfigId")]
+        [Newtonsoft.Json.JsonProperty("TimedScanConfigId")]
         public ulong? TimedScanConfigId{ get; set; }
 
         /// <summary>
         /// <p>自动匹配模式</p><p>枚举值：</p><ul><li>BY_CLUSTER： 按集群选择</li><li>LATEST_VERSION： 仅扫描最新版本镜像</li><li>LOCAL_IMAGE： 本地镜像</li></ul>
         /// </summary>
-        [JsonProperty("AutoMatchMode")]
+        [Newtonsoft.Json.JsonProperty("AutoMatchMode")]
         public string[] AutoMatchMode{ get; set; }
 
         /// <summary>
         /// <p>扫描资产模式</p><p>枚举值：</p><ul><li>ALL： 全部</li><li>MANUAL： 手动选择</li><li>AUTO_MATCH： 自动匹配</li></ul>
         /// </summary>
-        [JsonProperty("ScopeMode")]
+        [Newtonsoft.Json.JsonProperty("ScopeMode")]
         public string ScopeMode{ get; set; }
 
         /// <summary>
         /// <p>任务触发类型</p><p>枚举值：</p><ul><li>TIMED： 定时任务</li><li>MANUAL： 手动触发</li></ul>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// <p>扫描类别</p><p>枚举值：</p><ul><li>CVE： 漏洞</li><li>RISK： 风险</li><li>VIRUS： 木马</li></ul>
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string[] ScanType{ get; set; }
 
         /// <summary>
         /// <p>扫描的镜像id</p>
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public ulong?[] ImageIds{ get; set; }
 
         /// <summary>
         /// <p>任务状态</p><p>枚举值：</p><ul><li>RUNNING： 执行中</li><li>SUCCESS： 任务成功</li><li>TIMEOUT： 任务超时</li><li>FAILED： 任务失败</li><li>CANCELLED： 已取消</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>定时任务所属账号名</p>
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
         /// <p>定时任务所属账号appid</p>
         /// </summary>
-        [JsonProperty("OwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
         /// <p>定时任务所属账号uin</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>扫描镜像数</p>
         /// </summary>
-        [JsonProperty("ScanImageCount")]
+        [Newtonsoft.Json.JsonProperty("ScanImageCount")]
         public ulong? ScanImageCount{ get; set; }
 
         /// <summary>
         /// <p>扫描成功镜像数</p>
         /// </summary>
-        [JsonProperty("SuccessImageCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessImageCount")]
         public ulong? SuccessImageCount{ get; set; }
 
         /// <summary>
         /// <p>扫描失败镜像数</p>
         /// </summary>
-        [JsonProperty("FailureImageCount")]
+        [Newtonsoft.Json.JsonProperty("FailureImageCount")]
         public ulong? FailureImageCount{ get; set; }
 
         /// <summary>
         /// <p>任务忽略的镜像数</p>
         /// </summary>
-        [JsonProperty("IgnoredImageCount")]
+        [Newtonsoft.Json.JsonProperty("IgnoredImageCount")]
         public ulong? IgnoredImageCount{ get; set; }
 
         /// <summary>
         /// <p>任务被取消镜像数</p>
         /// </summary>
-        [JsonProperty("CancelledImageCount")]
+        [Newtonsoft.Json.JsonProperty("CancelledImageCount")]
         public ulong? CancelledImageCount{ get; set; }
 
         /// <summary>
         /// <p>扫描启动时间</p><p>参数格式：hh:mm</p>
         /// </summary>
-        [JsonProperty("ScanStartTime")]
+        [Newtonsoft.Json.JsonProperty("ScanStartTime")]
         public string ScanStartTime{ get; set; }
 
         /// <summary>
         /// <p>扫描停止时间</p><p>参数格式：hh:mm</p>
         /// </summary>
-        [JsonProperty("ScanEndTime")]
+        [Newtonsoft.Json.JsonProperty("ScanEndTime")]
         public string ScanEndTime{ get; set; }
 
         /// <summary>
         /// <p>超时时间，单位秒</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// <p>任务取消原因</p>
         /// </summary>
-        [JsonProperty("CancelReason")]
+        [Newtonsoft.Json.JsonProperty("CancelReason")]
         public string CancelReason{ get; set; }
 
         /// <summary>
         /// <p>任务名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>扫描任务调度配置</p>
         /// </summary>
-        [JsonProperty("Schedule")]
+        [Newtonsoft.Json.JsonProperty("Schedule")]
         public ImageScanScheduleConfig Schedule{ get; set; }
 
         /// <summary>
         /// <p>扫描任务目标</p>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public ImageScanAssetTarget Target{ get; set; }
 
         /// <summary>
         /// <p>扫描任务过滤配置</p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public ImageScanRegistryFilter Filter{ get; set; }
 
 

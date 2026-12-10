@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDocListRequest : AbstractModel
+    public class ModifyDocListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待修改的文档 ID 列表（数量：1~20）</p>
         /// </summary>
-        [JsonProperty("DocIdList")]
+        [Newtonsoft.Json.JsonProperty("DocIdList")]
         public string[] DocIdList{ get; set; }
 
         /// <summary>
         /// <p>所属知识库 ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>归属分类 ID</p>
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// <p>生效作用域<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_UNKNOWN</td><td>0</td><td></td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_NONE</td><td>1</td><td>停用</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_DEV</td><td>2</td><td>仅开发域</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_RELEASE</td><td>3</td><td>仅发布域</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_ALL</td><td>4</td><td>全域</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("EffectiveDomain")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDomain")]
         public long? EffectiveDomain{ get; set; }
 
         /// <summary>
         /// <p>过期策略（有效时间与超过有效时间后的行为）</p>
         /// </summary>
-        [JsonProperty("ExpirationPolicy")]
+        [Newtonsoft.Json.JsonProperty("ExpirationPolicy")]
         public ExpirationPolicy ExpirationPolicy{ get; set; }
 
         /// <summary>
         /// <p>外部链接</p>
         /// </summary>
-        [JsonProperty("ExternalLink")]
+        [Newtonsoft.Json.JsonProperty("ExternalLink")]
         public DocExternalLink ExternalLink{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("LabelRefList")]
+        [Newtonsoft.Json.JsonProperty("LabelRefList")]
         public LabelRefIdentityList LabelRefList{ get; set; }
 
         /// <summary>
         /// <p>开关配置</p>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public DocSwitch Switch{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SurgeryUrogenitalSystem : AbstractModel
+    public class SurgeryUrogenitalSystem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 泌尿生殖系统总体描述
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public KeyValueItem Text{ get; set; }
 
         /// <summary>
         /// 前列腺
         /// </summary>
-        [JsonProperty("Prostate")]
+        [Newtonsoft.Json.JsonProperty("Prostate")]
         public KeyValueItem Prostate{ get; set; }
 
         /// <summary>
         /// 外生殖器（男性）
         /// </summary>
-        [JsonProperty("ExternalReproductiveOrgans")]
+        [Newtonsoft.Json.JsonProperty("ExternalReproductiveOrgans")]
         public KeyValueItem ExternalReproductiveOrgans{ get; set; }
 
 

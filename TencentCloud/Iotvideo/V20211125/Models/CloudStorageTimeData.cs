@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudStorageTimeData : AbstractModel
+    public class CloudStorageTimeData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云存时间轴信息列表
         /// </summary>
-        [JsonProperty("TimeList")]
+        [Newtonsoft.Json.JsonProperty("TimeList")]
         public CloudStorageTimeInfo[] TimeList{ get; set; }
 
         /// <summary>
         /// 播放地址
         /// </summary>
-        [JsonProperty("VideoURL")]
+        [Newtonsoft.Json.JsonProperty("VideoURL")]
         public string VideoURL{ get; set; }
 
 

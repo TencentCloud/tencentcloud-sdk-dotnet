@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadInfo : AbstractModel
+    public class UploadInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件所有分片数
         /// </summary>
-        [JsonProperty("AllSliceNum")]
+        [Newtonsoft.Json.JsonProperty("AllSliceNum")]
         public long? AllSliceNum{ get; set; }
 
         /// <summary>
         /// 已完成分片数
         /// </summary>
-        [JsonProperty("CompleteNum")]
+        [Newtonsoft.Json.JsonProperty("CompleteNum")]
         public long? CompleteNum{ get; set; }
 
 

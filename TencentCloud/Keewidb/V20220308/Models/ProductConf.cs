@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductConf : AbstractModel
+    public class ProductConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品类型，13-KeewiDB标准架构，14-KeewiDB集群架构
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// KeewiDB标准架构，KeewiDB集群架构
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// 购买时的最小数量
         /// </summary>
-        [JsonProperty("MinBuyNum")]
+        [Newtonsoft.Json.JsonProperty("MinBuyNum")]
         public long? MinBuyNum{ get; set; }
 
         /// <summary>
         /// 购买时的最大数量
         /// </summary>
-        [JsonProperty("MaxBuyNum")]
+        [Newtonsoft.Json.JsonProperty("MaxBuyNum")]
         public long? MaxBuyNum{ get; set; }
 
         /// <summary>
         /// 产品是否售罄
         /// </summary>
-        [JsonProperty("Saleout")]
+        [Newtonsoft.Json.JsonProperty("Saleout")]
         public bool? Saleout{ get; set; }
 
         /// <summary>
         /// 产品引擎，keewidb
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// 兼容版本，Redis-2.8，Redis-3.2，Redis-4.0
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 副本数量
         /// </summary>
-        [JsonProperty("ReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNum")]
         public string[] ReplicaNum{ get; set; }
 
         /// <summary>
         /// 支持的计费模式，1-包年包月，0-按量计费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
 

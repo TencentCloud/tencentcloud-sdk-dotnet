@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeHourDBInstanceRequest : AbstractModel
+    public class UpgradeHourDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 内存大小，单位：GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 存储大小，单位：GB
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// 切换开始时间，格式如: "2019-12-12 07:00:00"。开始时间必须在当前时间一个小时以后，3天以内。
         /// </summary>
-        [JsonProperty("SwitchStartTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchStartTime")]
         public string SwitchStartTime{ get; set; }
 
         /// <summary>
         /// 切换结束时间,  格式如: "2019-12-12 07:15:00"，结束时间必须大于开始时间。
         /// </summary>
-        [JsonProperty("SwitchEndTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchEndTime")]
         public string SwitchEndTime{ get; set; }
 
         /// <summary>
         /// 是否自动重试。 0：不自动重试  1：自动重试
         /// </summary>
-        [JsonProperty("SwitchAutoRetry")]
+        [Newtonsoft.Json.JsonProperty("SwitchAutoRetry")]
         public long? SwitchAutoRetry{ get; set; }
 
         /// <summary>
         /// 变更部署时指定的新可用区列表，第1个为主可用区，其余为从可用区
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
 

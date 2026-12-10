@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportYamlRsp : AbstractModel
+    public class ExportYamlRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>YAML</p>
         /// </summary>
-        [JsonProperty("YamlContent")]
+        [Newtonsoft.Json.JsonProperty("YamlContent")]
         public string YamlContent{ get; set; }
 
         /// <summary>
         /// <p>类型</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
 

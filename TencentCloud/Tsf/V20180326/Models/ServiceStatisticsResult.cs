@@ -17,191 +17,189 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceStatisticsResult : AbstractModel
+    public class ServiceStatisticsResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求模板路径:type为接口时返回，服务时不返回
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 请求方法:type为接口时返回，服务时不返回
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 微服务ID
         /// </summary>
-        [JsonProperty("MicroserviceId")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceId")]
         public string MicroserviceId{ get; set; }
 
         /// <summary>
         /// 微服务名称
         /// </summary>
-        [JsonProperty("MicroserviceName")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceName")]
         public string MicroserviceName{ get; set; }
 
         /// <summary>
         /// 请求数
         /// </summary>
-        [JsonProperty("RequestCount")]
+        [Newtonsoft.Json.JsonProperty("RequestCount")]
         public ulong? RequestCount{ get; set; }
 
         /// <summary>
         /// 请求错误率，不带百分号
         /// </summary>
-        [JsonProperty("ErrorRate")]
+        [Newtonsoft.Json.JsonProperty("ErrorRate")]
         public float? ErrorRate{ get; set; }
 
         /// <summary>
         /// 平均响应耗时ms
         /// </summary>
-        [JsonProperty("AvgTimeConsuming")]
+        [Newtonsoft.Json.JsonProperty("AvgTimeConsuming")]
         public float? AvgTimeConsuming{ get; set; }
 
         /// <summary>
         /// 响应耗时曲线
         /// </summary>
-        [JsonProperty("MetricDataCurves")]
+        [Newtonsoft.Json.JsonProperty("MetricDataCurves")]
         public MetricDataCurve[] MetricDataCurves{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 部署组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 部署组name
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 集群类型，C：容器集群，V：虚拟机集群
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 部署组是否存在
         /// </summary>
-        [JsonProperty("GroupExist")]
+        [Newtonsoft.Json.JsonProperty("GroupExist")]
         public long? GroupExist{ get; set; }
 
         /// <summary>
         /// 实例是否存在，仅限cvm
         /// </summary>
-        [JsonProperty("InstanceExist")]
+        [Newtonsoft.Json.JsonProperty("InstanceExist")]
         public long? InstanceExist{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 微服务类型。RAW：裸应用，M：mesh应用，N：普通应用，G：网关应用
         /// </summary>
-        [JsonProperty("MicroserviceType")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceType")]
         public string MicroserviceType{ get; set; }
 
         /// <summary>
         /// cpu使用率
         /// </summary>
-        [JsonProperty("CpuPercent")]
+        [Newtonsoft.Json.JsonProperty("CpuPercent")]
         public long? CpuPercent{ get; set; }
 
         /// <summary>
         /// 已用堆大小,单位KB
         /// </summary>
-        [JsonProperty("HeapUsed")]
+        [Newtonsoft.Json.JsonProperty("HeapUsed")]
         public long? HeapUsed{ get; set; }
 
         /// <summary>
         /// 数据库
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Script值
         /// </summary>
-        [JsonProperty("Script")]
+        [Newtonsoft.Json.JsonProperty("Script")]
         public string Script{ get; set; }
 
         /// <summary>
         /// 数据库类型
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// Apdex值
         /// </summary>
-        [JsonProperty("Apdex")]
+        [Newtonsoft.Json.JsonProperty("Apdex")]
         public float? Apdex{ get; set; }
 
         /// <summary>
         /// Qps值
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public float? Qps{ get; set; }
 
         /// <summary>
         /// 实例在线数
         /// </summary>
-        [JsonProperty("InstanceOnlineCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceOnlineCount")]
         public long? InstanceOnlineCount{ get; set; }
 
         /// <summary>
         /// 实例总数
         /// </summary>
-        [JsonProperty("InstanceTotalCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceTotalCount")]
         public long? InstanceTotalCount{ get; set; }
 
         /// <summary>
         /// 状态。normal：正常，warn：警告，error：错误
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 请求错误率等级。normal：正常，warn：警告，error：错误
         /// </summary>
-        [JsonProperty("ErrorRateLevel")]
+        [Newtonsoft.Json.JsonProperty("ErrorRateLevel")]
         public string ErrorRateLevel{ get; set; }
 
         /// <summary>
         /// 请求平均耗时等级。normal：正常，warn：警告，error：错误
         /// </summary>
-        [JsonProperty("AvgTimeConsumingLevel")]
+        [Newtonsoft.Json.JsonProperty("AvgTimeConsumingLevel")]
         public string AvgTimeConsumingLevel{ get; set; }
 
         /// <summary>
         /// 应用程序性能指数等级。normal：正常，warn：警告，error：错误
         /// </summary>
-        [JsonProperty("ApdexLevel")]
+        [Newtonsoft.Json.JsonProperty("ApdexLevel")]
         public string ApdexLevel{ get; set; }
 
 

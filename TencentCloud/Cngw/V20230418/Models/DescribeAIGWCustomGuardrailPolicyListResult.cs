@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIGWCustomGuardrailPolicyListResult : AbstractModel
+    public class DescribeAIGWCustomGuardrailPolicyListResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>符合条件的策略总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>策略列表</p>
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public CustomGuardrailPolicy[] DataList{ get; set; }
 
 

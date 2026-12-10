@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLicenseListRequest : AbstractModel
+    public class DescribeLicenseListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -36,37 +34,37 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>OrderStatus 订单状态 1 正常 2 隔离 3 销毁</li>
         /// <li>DealNames 子订单号,最大长度10个,超出会失败</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// 限制条数,默认10.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量,默认0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 标签筛选,平台标签能力,这里传入 标签键,标签值作为一个对象
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// ASC 正序,  DESC 倒序
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// LicenseCnt 授权数量
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

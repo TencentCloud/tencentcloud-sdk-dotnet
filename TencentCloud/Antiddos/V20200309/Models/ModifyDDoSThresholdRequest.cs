@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDDoSThresholdRequest : AbstractModel
+    public class ModifyDDoSThresholdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DDoS清洗阈值，取值[0, 60, 80, 100, 150, 200, 250, 300, 400, 500, 700, 1000];
         /// 当设置值为0时，表示采用默认值；
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public ulong? Threshold{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// DDoS防护子产品代号（bgpip表示高防IP；bgp表示独享包；bgp-multip表示共享包；net表示高防IP专业版）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 配置其他阈值标志位，1表示配置其他阈值
         /// </summary>
-        [JsonProperty("OtherThresholdFlag")]
+        [Newtonsoft.Json.JsonProperty("OtherThresholdFlag")]
         public long? OtherThresholdFlag{ get; set; }
 
         /// <summary>
         /// SYN FLOOD流量阈值
         /// </summary>
-        [JsonProperty("SynFloodThreshold")]
+        [Newtonsoft.Json.JsonProperty("SynFloodThreshold")]
         public ulong? SynFloodThreshold{ get; set; }
 
         /// <summary>
         /// SYN FLOOD包量阈值
         /// </summary>
-        [JsonProperty("SynFloodPktThreshold")]
+        [Newtonsoft.Json.JsonProperty("SynFloodPktThreshold")]
         public ulong? SynFloodPktThreshold{ get; set; }
 
         /// <summary>
         /// UDP FLOOD流量阈值
         /// </summary>
-        [JsonProperty("UdpFloodThreshold")]
+        [Newtonsoft.Json.JsonProperty("UdpFloodThreshold")]
         public ulong? UdpFloodThreshold{ get; set; }
 
         /// <summary>
         /// UDP FLOOD包量阈值
         /// </summary>
-        [JsonProperty("UdpFloodPktThreshold")]
+        [Newtonsoft.Json.JsonProperty("UdpFloodPktThreshold")]
         public ulong? UdpFloodPktThreshold{ get; set; }
 
         /// <summary>
         /// ACK FLOOD流量阈值
         /// </summary>
-        [JsonProperty("AckFloodThreshold")]
+        [Newtonsoft.Json.JsonProperty("AckFloodThreshold")]
         public ulong? AckFloodThreshold{ get; set; }
 
         /// <summary>
         /// ACK FLOOD包量阈值
         /// </summary>
-        [JsonProperty("AckFloodPktThreshold")]
+        [Newtonsoft.Json.JsonProperty("AckFloodPktThreshold")]
         public ulong? AckFloodPktThreshold{ get; set; }
 
         /// <summary>
         /// SYNACK FLOOD流量阈值
         /// </summary>
-        [JsonProperty("SynAckFloodThreshold")]
+        [Newtonsoft.Json.JsonProperty("SynAckFloodThreshold")]
         public ulong? SynAckFloodThreshold{ get; set; }
 
         /// <summary>
         /// SYNACK FLOOD包量阈值
         /// </summary>
-        [JsonProperty("SynAckFloodPktThreshold")]
+        [Newtonsoft.Json.JsonProperty("SynAckFloodPktThreshold")]
         public ulong? SynAckFloodPktThreshold{ get; set; }
 
         /// <summary>
         /// RST FLOOD流量阈值
         /// </summary>
-        [JsonProperty("RstFloodThreshold")]
+        [Newtonsoft.Json.JsonProperty("RstFloodThreshold")]
         public ulong? RstFloodThreshold{ get; set; }
 
         /// <summary>
         /// RST FLOOD包量阈值
         /// </summary>
-        [JsonProperty("RstFloodPktThreshold")]
+        [Newtonsoft.Json.JsonProperty("RstFloodPktThreshold")]
         public ulong? RstFloodPktThreshold{ get; set; }
 
 

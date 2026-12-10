@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOwnNumberApplyRequest : AbstractModel
+    public class ModifyOwnNumberApplyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 线路相关参数
         /// </summary>
-        [JsonProperty("DetailList")]
+        [Newtonsoft.Json.JsonProperty("DetailList")]
         public OwnNumberApplyDetailItem[] DetailList{ get; set; }
 
         /// <summary>
         /// 审批单号
         /// </summary>
-        [JsonProperty("ApplyId")]
+        [Newtonsoft.Json.JsonProperty("ApplyId")]
         public ulong? ApplyId{ get; set; }
 
         /// <summary>
         /// 送号前缀
         /// </summary>
-        [JsonProperty("Prefix")]
+        [Newtonsoft.Json.JsonProperty("Prefix")]
         public string Prefix{ get; set; }
 
         /// <summary>
         /// 国内长途手机前缀码
         /// </summary>
-        [JsonProperty("MobileNddPrefix")]
+        [Newtonsoft.Json.JsonProperty("MobileNddPrefix")]
         public string MobileNddPrefix{ get; set; }
 
         /// <summary>
         /// 同市固话去掉区号
         /// </summary>
-        [JsonProperty("LocalNumberTrimAC")]
+        [Newtonsoft.Json.JsonProperty("LocalNumberTrimAC")]
         public bool? LocalNumberTrimAC{ get; set; }
 
         /// <summary>
         /// 被叫格式透传 （完成透传用户输入，不做处理）
         /// </summary>
-        [JsonProperty("CalleeFormatPassthrough")]
+        [Newtonsoft.Json.JsonProperty("CalleeFormatPassthrough")]
         public bool? CalleeFormatPassthrough{ get; set; }
 
         /// <summary>
         /// 主叫格式透传 （完成透传用户输入，不做处理）
         /// </summary>
-        [JsonProperty("CallerFormatPassthrough")]
+        [Newtonsoft.Json.JsonProperty("CallerFormatPassthrough")]
         public bool? CallerFormatPassthrough{ get; set; }
 
         /// <summary>
         /// 国际长途前缀码
         /// </summary>
-        [JsonProperty("InternationalNumberPrefix")]
+        [Newtonsoft.Json.JsonProperty("InternationalNumberPrefix")]
         public string InternationalNumberPrefix{ get; set; }
 
 

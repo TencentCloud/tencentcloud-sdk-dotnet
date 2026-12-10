@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MakePlanAlarmRule : AbstractModel
+    public class MakePlanAlarmRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 2 -- 重要
         /// 3 -- 紧急
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public long? AlarmLevel{ get; set; }
 
         /// <summary>
@@ -40,19 +38,19 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// success：成功告警
         /// overtime：超过配置时间告警
         /// </summary>
-        [JsonProperty("AlarmTypes")]
+        [Newtonsoft.Json.JsonProperty("AlarmTypes")]
         public string[] AlarmTypes{ get; set; }
 
         /// <summary>
         /// 告警超时时间
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
         /// <summary>
         /// 告警接受人 升级人配置信息
         /// </summary>
-        [JsonProperty("AlarmGroup")]
+        [Newtonsoft.Json.JsonProperty("AlarmGroup")]
         public AlarmGroup[] AlarmGroup{ get; set; }
 
 

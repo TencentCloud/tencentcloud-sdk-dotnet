@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateResourceRequest : AbstractModel
+    public class CreateResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境 Id
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 资源类型，目前支持文件系统：CFS；注册中心：TSE_SRE
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 资源 Id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 来源渠道
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// 资源来源，目前支持：existing，已有资源；creating，自动创建
         /// </summary>
-        [JsonProperty("ResourceFrom")]
+        [Newtonsoft.Json.JsonProperty("ResourceFrom")]
         public string ResourceFrom{ get; set; }
 
         /// <summary>
         /// 设置 resource 的额外配置
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public string ResourceConfig{ get; set; }
 
 

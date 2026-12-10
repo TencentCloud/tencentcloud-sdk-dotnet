@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataSourceAuthorityRequest : AbstractModel
+    public class DescribeDataSourceAuthorityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对象唯一ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

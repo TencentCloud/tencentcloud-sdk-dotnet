@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityPolicyRuleIn : AbstractModel
+    public class SecurityPolicyRuleIn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求来源IP或IP段。
         /// </summary>
-        [JsonProperty("SourceCidr")]
+        [Newtonsoft.Json.JsonProperty("SourceCidr")]
         public string SourceCidr{ get; set; }
 
         /// <summary>
         /// 策略：允许（ACCEPT）或拒绝（DROP）
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 规则别名
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// 协议：TCP或UDP，ALL表示所有协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 连续端口: 3306-20000
         /// 所有端口: ALL
         /// </summary>
-        [JsonProperty("DestPortRange")]
+        [Newtonsoft.Json.JsonProperty("DestPortRange")]
         public string DestPortRange{ get; set; }
 
 

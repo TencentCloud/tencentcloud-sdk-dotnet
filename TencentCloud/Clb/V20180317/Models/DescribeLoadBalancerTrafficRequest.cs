@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoadBalancerTrafficRequest : AbstractModel
+    public class DescribeLoadBalancerTrafficRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡所在地域，不传默认返回所有地域负载均衡。
         /// </summary>
-        [JsonProperty("LoadBalancerRegion")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerRegion")]
         public string LoadBalancerRegion{ get; set; }
 
 

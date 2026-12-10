@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateResourceConfigRequest : AbstractModel
+    public class CreateResourceConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 资源ID
+        /// <p>资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
-        /// 位置信息
+        /// <p>位置信息</p>
         /// </summary>
-        [JsonProperty("ResourceLoc")]
+        [Newtonsoft.Json.JsonProperty("ResourceLoc")]
         public ResourceLoc ResourceLoc{ get; set; }
 
         /// <summary>
-        /// 资源描述信息
+        /// <p>资源描述信息</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// 1： 资源版本达到上限，自动删除最早可删除的版本
+        /// <p>1： 资源版本达到上限，自动删除最早可删除的版本</p>
         /// </summary>
-        [JsonProperty("AutoDelete")]
+        [Newtonsoft.Json.JsonProperty("AutoDelete")]
         public long? AutoDelete{ get; set; }
 
         /// <summary>
-        /// 工作空间 SerialId
+        /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
 

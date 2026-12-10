@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteEscapeWhiteListRequest : AbstractModel
+    public class DeleteEscapeWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 白名单记录ID数组
         /// </summary>
-        [JsonProperty("IDSet")]
+        [Newtonsoft.Json.JsonProperty("IDSet")]
         public long?[] IDSet{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWTokenLengthRoute : AbstractModel
+    public class AIGWTokenLengthRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>默认tokenizer编码器</p><p>枚举值：</p><ul><li>o200k_base： OpenApi o200k_base</li><li>cl100k_base： OpenApi cl100k_base</li><li>p50k_base： OpenApi p50k_base</li><li>r50k_base： OpenApi r50k_base</li></ul>
         /// </summary>
-        [JsonProperty("DefaultEncodingName")]
+        [Newtonsoft.Json.JsonProperty("DefaultEncodingName")]
         public string DefaultEncodingName{ get; set; }
 
         /// <summary>
         /// <p>token 计数失败、规则为空或未命中任何规则时执行的默认二级路由（暂时只能选择一个指定模型路由）</p>
         /// </summary>
-        [JsonProperty("DefaultTarget")]
+        [Newtonsoft.Json.JsonProperty("DefaultTarget")]
         public AIGWLLMModelServiceSubRoute DefaultTarget{ get; set; }
 
         /// <summary>
         /// <p>规则</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public AIGWTokenLengthRouteRule[] Rules{ get; set; }
 
 

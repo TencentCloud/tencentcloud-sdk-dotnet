@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSnapshotByTimeOffsetInfo : AbstractModel
+    public class MediaSnapshotByTimeOffsetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 特定规格的指定时间点截图信息集合。目前每种规格只能有一套截图。
         /// </summary>
-        [JsonProperty("SnapshotByTimeOffsetSet")]
+        [Newtonsoft.Json.JsonProperty("SnapshotByTimeOffsetSet")]
         public MediaSnapshotByTimeOffsetItem[] SnapshotByTimeOffsetSet{ get; set; }
 
 

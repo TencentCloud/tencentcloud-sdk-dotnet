@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateSecurityGroupRequest : AbstractModel
+    public class AssociateSecurityGroupRequest : TencentCloud.Common.AbstractModel
     {
         
 

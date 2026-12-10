@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WechatClawBotChannelConfig : AbstractModel
+    public class WechatClawBotChannelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ClawBot机器人ID（扫码后回填）</p>
         /// </summary>
-        [JsonProperty("BotId")]
+        [Newtonsoft.Json.JsonProperty("BotId")]
         public string BotId{ get; set; }
 
         /// <summary>
         /// <p>ClawBot机器人Token（扫码后回填）</p>
         /// </summary>
-        [JsonProperty("BotToken")]
+        [Newtonsoft.Json.JsonProperty("BotToken")]
         public string BotToken{ get; set; }
 
         /// <summary>
         /// <p>二维码状态（wait/confirmed/expired）</p>
         /// </summary>
-        [JsonProperty("QrcodeStatus")]
+        [Newtonsoft.Json.JsonProperty("QrcodeStatus")]
         public string QrcodeStatus{ get; set; }
 
         /// <summary>
         /// <p>二维码URL（创建后回填）</p>
         /// </summary>
-        [JsonProperty("QrcodeUrl")]
+        [Newtonsoft.Json.JsonProperty("QrcodeUrl")]
         public string QrcodeUrl{ get; set; }
 
         /// <summary>
         /// <p>微信用户ID（扫码后回填）</p>
         /// </summary>
-        [JsonProperty("WechatUserId")]
+        [Newtonsoft.Json.JsonProperty("WechatUserId")]
         public string WechatUserId{ get; set; }
 
 

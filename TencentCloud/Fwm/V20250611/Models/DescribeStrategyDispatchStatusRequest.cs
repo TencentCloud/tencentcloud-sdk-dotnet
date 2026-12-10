@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStrategyDispatchStatusRequest : AbstractModel
+    public class DescribeStrategyDispatchStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

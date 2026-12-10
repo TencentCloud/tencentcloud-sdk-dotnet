@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAddonRequest : AbstractModel
+    public class UpdateAddonRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，请从容器服务控制台集群列表中获取（https://console.cloud.tencent.com/tke2/cluster）。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// addon名称，请从容器服务控制台进入集群详情页后，在组件管理页面中获取。
         /// </summary>
-        [JsonProperty("AddonName")]
+        [Newtonsoft.Json.JsonProperty("AddonName")]
         public string AddonName{ get; set; }
 
         /// <summary>
         /// addon版本（不传默认不更新，不传AddonVersion时RawValues必传）
         /// </summary>
-        [JsonProperty("AddonVersion")]
+        [Newtonsoft.Json.JsonProperty("AddonVersion")]
         public string AddonVersion{ get; set; }
 
         /// <summary>
         /// addon的参数，是一个json格式的base64转码后的字符串（addon参数由DescribeAddonValues获取，不传RawValues时AddonVersion必传）。不同的addon组件支持的RawValues参数参考文档：https://cloud.tencent.com/document/product/457/39048。
         /// </summary>
-        [JsonProperty("RawValues")]
+        [Newtonsoft.Json.JsonProperty("RawValues")]
         public string RawValues{ get; set; }
 
         /// <summary>
         /// addon参数的更新策略，支持replace和merge两种策略，默认值为merge，兼容旧版本API。replace：使用新RawValues全量替换addon原RawValues，merge：根据新RawValues新增或更新addon原RawValues中对应参数。
         /// </summary>
-        [JsonProperty("UpdateStrategy")]
+        [Newtonsoft.Json.JsonProperty("UpdateStrategy")]
         public string UpdateStrategy{ get; set; }
 
         /// <summary>
         /// 是否仅做更新检查，设置为true时仅做检查，不会更新组件。默认值为 false。
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

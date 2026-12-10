@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCSIPRaspLicenseBindsRequest : AbstractModel
+    public class ModifyCSIPRaspLicenseBindsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源ID（指定绑定到哪个订单）</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>授权类型。枚举值：rasp(RASP) / enterprise_hp(旗舰版)。为空默认 rasp</p>
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
         /// <summary>
         /// <p>资产类型。枚举值：host(主机) / cluster(容器节点) / eks(EKS超级节点)。为空默认 host</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>待绑定的实例ID列表（IsAll=true时可不传）</p>
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>是否绑定全部未绑定机器（true时自动算差集）</p>
         /// </summary>
-        [JsonProperty("IsAll")]
+        [Newtonsoft.Json.JsonProperty("IsAll")]
         public bool? IsAll{ get; set; }
 
 

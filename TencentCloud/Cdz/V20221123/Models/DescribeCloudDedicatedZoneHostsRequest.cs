@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdz.V20221123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudDedicatedZoneHostsRequest : AbstractModel
+    public class DescribeCloudDedicatedZoneHostsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>专属可用区ID</p>
         /// </summary>
-        [JsonProperty("CloudDedicatedZoneID")]
+        [Newtonsoft.Json.JsonProperty("CloudDedicatedZoneID")]
         public string CloudDedicatedZoneID{ get; set; }
 
         /// <summary>
         /// <p>一个或多个Host面的CVM实例信息。最大支持查询100台Host。</p>
         /// </summary>
-        [JsonProperty("HostUuids")]
+        [Newtonsoft.Json.JsonProperty("HostUuids")]
         public string[] HostUuids{ get; set; }
 
         /// <summary>
         /// <p>查询一个实例或者多个实例所在的Host上面的CVM实例信息。最大支持查询100台实例。</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认为0。关于Offset的更进一步介绍请参考 API 简介中的相关小节。该参数仅与CloudDedicatedZoneID有关，传递了HostUuids和InstanceIds则会失效。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>返回数量，默认为20，最大值为100。关于Limit的更进一步介绍请参考 API 简介中的相关小节。该参数仅与CloudDedicatedZoneID有关，传递了HostUuids和InstanceIds则会失效。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

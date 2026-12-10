@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserDirectory : AbstractModel
+    public class UserDirectory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目录id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>ioa目录id</p>
         /// </summary>
-        [JsonProperty("DirId")]
+        [Newtonsoft.Json.JsonProperty("DirId")]
         public ulong? DirId{ get; set; }
 
         /// <summary>
         /// <p>ioa目录名称</p>
         /// </summary>
-        [JsonProperty("DirName")]
+        [Newtonsoft.Json.JsonProperty("DirName")]
         public string DirName{ get; set; }
 
         /// <summary>
         /// <p>ioa关联用户源类型</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
         /// <summary>
         /// <p>ioa关联用户源名称</p>
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// <p>目录包含用户数</p>
         /// </summary>
-        [JsonProperty("UserTotal")]
+        [Newtonsoft.Json.JsonProperty("UserTotal")]
         public ulong? UserTotal{ get; set; }
 
         /// <summary>
         /// <p>目录接入时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>目录下的组织细节信息</p>
         /// </summary>
-        [JsonProperty("UserOrgSet")]
+        [Newtonsoft.Json.JsonProperty("UserOrgSet")]
         public UserOrg[] UserOrgSet{ get; set; }
 
         /// <summary>
         /// <p>是否开启自动同步</p>
         /// </summary>
-        [JsonProperty("AutoSync")]
+        [Newtonsoft.Json.JsonProperty("AutoSync")]
         public bool? AutoSync{ get; set; }
 
         /// <summary>
         /// <p>同步周期（5段式 crontab 表达式）</p>
         /// </summary>
-        [JsonProperty("SyncCron")]
+        [Newtonsoft.Json.JsonProperty("SyncCron")]
         public string SyncCron{ get; set; }
 
         /// <summary>
         /// <p>下次同步时间</p><p>参数格式：2026-06-05T11:30:00+08:00</p>
         /// </summary>
-        [JsonProperty("NextSyncTime")]
+        [Newtonsoft.Json.JsonProperty("NextSyncTime")]
         public string NextSyncTime{ get; set; }
 
 

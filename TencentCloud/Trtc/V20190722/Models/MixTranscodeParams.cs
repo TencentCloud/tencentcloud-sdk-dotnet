@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MixTranscodeParams : AbstractModel
+    public class MixTranscodeParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录制视频转码参数，注意如果设置了这个参数，那么里面的字段都是必填的，没有默认值，如果不填这个参数，那么取值为默认值。
         /// </summary>
-        [JsonProperty("VideoParams")]
+        [Newtonsoft.Json.JsonProperty("VideoParams")]
         public VideoParams VideoParams{ get; set; }
 
         /// <summary>
         /// 录制音频转码参数，注意如果设置了这个参数，那么里面的字段都是必填的，没有默认值，如果不填这个参数，那么取值为默认值。
         /// </summary>
-        [JsonProperty("AudioParams")]
+        [Newtonsoft.Json.JsonProperty("AudioParams")]
         public AudioParams AudioParams{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppDimensionMetricsRequest : AbstractModel
+    public class DescribeAppDimensionMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// app 项目ID
         /// </summary>
-        [JsonProperty("ProjectID")]
+        [Newtonsoft.Json.JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
         /// 查询的表名
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// 查询指标 fields
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public string Fields{ get; set; }
 
         /// <summary>
         /// 查询的过滤条件
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
         /// <summary>
         /// 查询简单过滤条件
         /// </summary>
-        [JsonProperty("FilterSimple")]
+        [Newtonsoft.Json.JsonProperty("FilterSimple")]
         public string FilterSimple{ get; set; }
 
         /// <summary>
         /// group by 条件
         /// </summary>
-        [JsonProperty("GroupBy")]
+        [Newtonsoft.Json.JsonProperty("GroupBy")]
         public string[] GroupBy{ get; set; }
 
         /// <summary>
         /// order by 条件
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string[] OrderBy{ get; set; }
 
         /// <summary>
         /// limit 参数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// offset 参数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 业务上下文参数
         /// </summary>
-        [JsonProperty("BusinessContext")]
+        [Newtonsoft.Json.JsonProperty("BusinessContext")]
         public string BusinessContext{ get; set; }
 
 

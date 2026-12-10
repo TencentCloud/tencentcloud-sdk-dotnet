@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartBaselineDetectRequest : AbstractModel
+    public class StartBaselineDetectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基线检测参数
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public BaselineDetectParam Param{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoicePrintCountData : AbstractModel
+    public class VoicePrintCountData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 说话人id列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VoicePrintList")]
+        [Newtonsoft.Json.JsonProperty("VoicePrintList")]
         public VoicePrintBaseData[] VoicePrintList{ get; set; }
 
 

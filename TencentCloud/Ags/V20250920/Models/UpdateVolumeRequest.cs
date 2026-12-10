@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateVolumeRequest : AbstractModel
+    public class UpdateVolumeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>稳定 Volume ID，格式 vol-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("VolumeId")]
+        [Newtonsoft.Json.JsonProperty("VolumeId")]
         public string VolumeId{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>volume 名称</p><p> 和 VolumeId 二选一</p>
         /// </summary>
-        [JsonProperty("VolumeName")]
+        [Newtonsoft.Json.JsonProperty("VolumeName")]
         public string VolumeName{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAssetDataScanDetail : AbstractModel
+    public class CosAssetDataScanDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>识别任务状态 0:未识别 1:识别中 2:识别终止 3:识别成功 4:识别失败</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>识别进度</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// <p>最近扫描时间</p>
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public ulong? LatestScanTime{ get; set; }
 
         /// <summary>
         /// <p>识别失败信息</p>
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
         /// <summary>
         /// <p>识别结果分类详情</p>
         /// </summary>
-        [JsonProperty("CategoryDetails")]
+        [Newtonsoft.Json.JsonProperty("CategoryDetails")]
         public CosIdentifyCategoryDetail[] CategoryDetails{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("RuleDetails")]
+        [Newtonsoft.Json.JsonProperty("RuleDetails")]
         public CosIdentifyRuleDetail[] RuleDetails{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("LevelDetails")]
+        [Newtonsoft.Json.JsonProperty("LevelDetails")]
         public CosIdentifyLevelDetail[] LevelDetails{ get; set; }
 
         /// <summary>
         /// <p>是否已发起全量扫描</p>
         /// </summary>
-        [JsonProperty("IsFullScanned")]
+        [Newtonsoft.Json.JsonProperty("IsFullScanned")]
         public bool? IsFullScanned{ get; set; }
 
 

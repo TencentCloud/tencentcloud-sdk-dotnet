@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EcdnData : AbstractModel
+    public class EcdnData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询指定的指标名称：Bandwidth，Flux，Request，Delay，状态码，LogBandwidth，LogFlux，LogRequest
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public string[] Metrics{ get; set; }
 
         /// <summary>
         /// 明细数据组合
         /// </summary>
-        [JsonProperty("DetailData")]
+        [Newtonsoft.Json.JsonProperty("DetailData")]
         public TimestampData[] DetailData{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Topic_Simplification : AbstractModel
+    public class Topic_Simplification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主题名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 3: 持久分区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PulsarTopicType")]
+        [Newtonsoft.Json.JsonProperty("PulsarTopicType")]
         public long? PulsarTopicType{ get; set; }
 
 

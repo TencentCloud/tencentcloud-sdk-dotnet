@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchStopOpsTasksRequest : AbstractModel
+    public class BatchStopOpsTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量停止任务的TaskId
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string[] TaskIdList{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 是否终止已生成的实例
         /// </summary>
-        [JsonProperty("KillInstance")]
+        [Newtonsoft.Json.JsonProperty("KillInstance")]
         public bool? KillInstance{ get; set; }
 
         /// <summary>
         /// 是否异步模式
         /// </summary>
-        [JsonProperty("AsyncMode")]
+        [Newtonsoft.Json.JsonProperty("AsyncMode")]
         public bool? AsyncMode{ get; set; }
 
 

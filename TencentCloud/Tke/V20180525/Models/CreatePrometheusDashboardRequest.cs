@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePrometheusDashboardRequest : AbstractModel
+    public class CreatePrometheusDashboardRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 面板组名称
         /// </summary>
-        [JsonProperty("DashboardName")]
+        [Newtonsoft.Json.JsonProperty("DashboardName")]
         public string DashboardName{ get; set; }
 
         /// <summary>
         /// 面板列表
         /// 每一项是一个grafana dashboard的json定义
         /// </summary>
-        [JsonProperty("Contents")]
+        [Newtonsoft.Json.JsonProperty("Contents")]
         public string[] Contents{ get; set; }
 
 

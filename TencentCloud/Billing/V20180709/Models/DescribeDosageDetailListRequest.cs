@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDosageDetailListRequest : AbstractModel
+    public class DescribeDosageDetailListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用量起始时间，如：2023-02-01
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 用量截止时间，如：2023-02-28
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -45,19 +43,19 @@ namespace TencentCloud.Billing.V20180709.Models
         /// p_coding_devops（CODING DevOps）
         /// p_dsa（全球IP应用加速）
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// 数据偏移量（从0开始）
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 单次数据量（最大3000）
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// p_coding_devops（CODING DevOps）：comm、day
         /// p_dsa（全球IP应用加速）：minute
         /// </summary>
-        [JsonProperty("DosageType")]
+        [Newtonsoft.Json.JsonProperty("DosageType")]
         public string DosageType{ get; set; }
 
 

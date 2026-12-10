@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckpointConfig : AbstractModel
+    public class CheckpointConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Checkpoint 产出存储的 Catalog 配置 JSON（结构同顶层 Catalog）</p>
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// <p>保存策略：steps / epoch / none，默认 steps；GRPO 仅支持 steps / none</p>
         /// </summary>
-        [JsonProperty("SaveStrategy")]
+        [Newtonsoft.Json.JsonProperty("SaveStrategy")]
         public string SaveStrategy{ get; set; }
 
         /// <summary>
         /// <p>保存频率（每 N 步或每 N epoch），默认 500</p>
         /// </summary>
-        [JsonProperty("SaveFreq")]
+        [Newtonsoft.Json.JsonProperty("SaveFreq")]
         public long? SaveFreq{ get; set; }
 
         /// <summary>
         /// <p>最大保留数量，0 表示不限制，默认 3</p>
         /// </summary>
-        [JsonProperty("MaxKeep")]
+        [Newtonsoft.Json.JsonProperty("MaxKeep")]
         public long? MaxKeep{ get; set; }
 
         /// <summary>
         /// <p>容器内输出目录回退值（可选；正常场景由 Checkpoint 挂载路径决定，仅在挂载路径为空时生效，默认 /workspace/output/{mode}）</p>
         /// </summary>
-        [JsonProperty("OutputDir")]
+        [Newtonsoft.Json.JsonProperty("OutputDir")]
         public string OutputDir{ get; set; }
 
 

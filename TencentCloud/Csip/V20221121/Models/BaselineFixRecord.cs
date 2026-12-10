@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineFixRecord : AbstractModel
+    public class BaselineFixRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>修复记录主键 ID。</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>租户 AppID。</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>被修复的检测项基础信息。</p>
         /// </summary>
-        [JsonProperty("ItemInfo")]
+        [Newtonsoft.Json.JsonProperty("ItemInfo")]
         public BaselineItem ItemInfo{ get; set; }
 
         /// <summary>
         /// <p>本次修复涉及的主机资产信息，无数据时为 null。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostInfo")]
+        [Newtonsoft.Json.JsonProperty("HostInfo")]
         public BaselineHostAsset HostInfo{ get; set; }
 
         /// <summary>
         /// <p>集群资产信息，无数据时为 null。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterInfo")]
         public BaselineClusterAsset ClusterInfo{ get; set; }
 
         /// <summary>
         /// <p>资产类型：HOST（主机）、CLUSTER（容器集群）。</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>修复完成时间。</p>
         /// </summary>
-        [JsonProperty("FixTime")]
+        [Newtonsoft.Json.JsonProperty("FixTime")]
         public string FixTime{ get; set; }
 
         /// <summary>
         /// <p>该风险首次被发现的时间。</p>
         /// </summary>
-        [JsonProperty("DiscoveryTime")]
+        [Newtonsoft.Json.JsonProperty("DiscoveryTime")]
         public string DiscoveryTime{ get; set; }
 
 

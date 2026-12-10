@@ -17,225 +17,223 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQClusterInfo : AbstractModel
+    public class RocketMQClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>地域信息</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>创建时间，毫秒为单位</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>集群说明信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>公网接入地址</p>
         /// </summary>
-        [JsonProperty("PublicEndPoint")]
+        [Newtonsoft.Json.JsonProperty("PublicEndPoint")]
         public string PublicEndPoint{ get; set; }
 
         /// <summary>
         /// <p>VPC接入地址</p>
         /// </summary>
-        [JsonProperty("VpcEndPoint")]
+        [Newtonsoft.Json.JsonProperty("VpcEndPoint")]
         public string VpcEndPoint{ get; set; }
 
         /// <summary>
         /// <p>是否支持命名空间接入点</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportNamespaceEndpoint")]
+        [Newtonsoft.Json.JsonProperty("SupportNamespaceEndpoint")]
         public bool? SupportNamespaceEndpoint{ get; set; }
 
         /// <summary>
         /// <p>VPC信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Vpcs")]
+        [Newtonsoft.Json.JsonProperty("Vpcs")]
         public VpcConfig[] Vpcs{ get; set; }
 
         /// <summary>
         /// <p>是否为专享实例</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsVip")]
+        [Newtonsoft.Json.JsonProperty("IsVip")]
         public bool? IsVip{ get; set; }
 
         /// <summary>
         /// <p>Rocketmq集群标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RocketMQFlag")]
+        [Newtonsoft.Json.JsonProperty("RocketMQFlag")]
         public bool? RocketMQFlag{ get; set; }
 
         /// <summary>
         /// <p>计费状态，1表示正常，2表示已停服，3表示已销毁</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>欠费停服时间，毫秒为单位</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsolateTime")]
+        [Newtonsoft.Json.JsonProperty("IsolateTime")]
         public long? IsolateTime{ get; set; }
 
         /// <summary>
         /// <p>HTTP协议公网接入地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HttpPublicEndpoint")]
+        [Newtonsoft.Json.JsonProperty("HttpPublicEndpoint")]
         public string HttpPublicEndpoint{ get; set; }
 
         /// <summary>
         /// <p>HTTP协议VPC接入地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HttpVpcEndpoint")]
+        [Newtonsoft.Json.JsonProperty("HttpVpcEndpoint")]
         public string HttpVpcEndpoint{ get; set; }
 
         /// <summary>
         /// <p>TCP内部接入地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InternalEndpoint")]
+        [Newtonsoft.Json.JsonProperty("InternalEndpoint")]
         public string InternalEndpoint{ get; set; }
 
         /// <summary>
         /// <p>HTTP协议内部接入地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HttpInternalEndpoint")]
+        [Newtonsoft.Json.JsonProperty("HttpInternalEndpoint")]
         public string HttpInternalEndpoint{ get; set; }
 
         /// <summary>
         /// <p>是否开启ACL鉴权，专享实例支持关闭</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AclEnabled")]
+        [Newtonsoft.Json.JsonProperty("AclEnabled")]
         public bool? AclEnabled{ get; set; }
 
         /// <summary>
         /// <p>公网CLB实例ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicClbId")]
+        [Newtonsoft.Json.JsonProperty("PublicClbId")]
         public string PublicClbId{ get; set; }
 
         /// <summary>
         /// <p>vip</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>所属VPC</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>是否支持迁移</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportMigration")]
+        [Newtonsoft.Json.JsonProperty("SupportMigration")]
         public bool? SupportMigration{ get; set; }
 
         /// <summary>
         /// <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败，6 - 变配中，7 - 变配失败</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public long? InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>集群所属可用区，表明集群归属的可用区</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>集群节点所在的可用区，若该集群为跨可用区集群，则包含该集群节点所在的多个可用区。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public long?[] ZoneIds{ get; set; }
 
         /// <summary>
         /// <p>是否已冻结</p>
         /// </summary>
-        [JsonProperty("IsFrozen")]
+        [Newtonsoft.Json.JsonProperty("IsFrozen")]
         public bool? IsFrozen{ get; set; }
 
         /// <summary>
         /// <p>是否开启自动创建主题</p>
         /// </summary>
-        [JsonProperty("AutoCreateTopicEnabled")]
+        [Newtonsoft.Json.JsonProperty("AutoCreateTopicEnabled")]
         public bool? AutoCreateTopicEnabled{ get; set; }
 
         /// <summary>
         /// <p>是否开启集群Admin能力</p>
         /// </summary>
-        [JsonProperty("AdminFeatureEnabled")]
+        [Newtonsoft.Json.JsonProperty("AdminFeatureEnabled")]
         public bool? AdminFeatureEnabled{ get; set; }
 
         /// <summary>
         /// <p>Admin AK</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdminAccessKey")]
+        [Newtonsoft.Json.JsonProperty("AdminAccessKey")]
         public string AdminAccessKey{ get; set; }
 
         /// <summary>
         /// <p>Admin SK</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdminSecretKey")]
+        [Newtonsoft.Json.JsonProperty("AdminSecretKey")]
         public string AdminSecretKey{ get; set; }
 
         /// <summary>
         /// <p>是否开启删除保护</p>
         /// </summary>
-        [JsonProperty("EnableDeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("EnableDeletionProtection")]
         public bool? EnableDeletionProtection{ get; set; }
 
         /// <summary>
         /// <p>是否开启自动创建消费组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoCreateConsumeGroupEnabled")]
+        [Newtonsoft.Json.JsonProperty("AutoCreateConsumeGroupEnabled")]
         public bool? AutoCreateConsumeGroupEnabled{ get; set; }
 
 

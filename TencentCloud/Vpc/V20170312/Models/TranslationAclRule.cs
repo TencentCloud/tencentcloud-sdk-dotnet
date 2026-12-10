@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranslationAclRule : AbstractModel
+    public class TranslationAclRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ACL协议类型，可选值:"ALL","TCP","UDP"
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 源端口。
         /// </summary>
-        [JsonProperty("SourcePort")]
+        [Newtonsoft.Json.JsonProperty("SourcePort")]
         public string SourcePort{ get; set; }
 
         /// <summary>
         /// 目的端口。
         /// </summary>
-        [JsonProperty("DestinationPort")]
+        [Newtonsoft.Json.JsonProperty("DestinationPort")]
         public string DestinationPort{ get; set; }
 
         /// <summary>
         /// 目的地址。
         /// </summary>
-        [JsonProperty("DestinationCidr")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidr")]
         public string DestinationCidr{ get; set; }
 
         /// <summary>
         /// 源地址。支持`ip`或`cidr`格式"xxx.xxx.xxx.000/xx"
         /// </summary>
-        [JsonProperty("SourceCidr")]
+        [Newtonsoft.Json.JsonProperty("SourceCidr")]
         public string SourceCidr{ get; set; }
 
         /// <summary>
         /// ACL规则`ID`。
         /// </summary>
-        [JsonProperty("AclRuleId")]
+        [Newtonsoft.Json.JsonProperty("AclRuleId")]
         public ulong? AclRuleId{ get; set; }
 
         /// <summary>
         /// 是否匹配。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public ulong? Action{ get; set; }
 
         /// <summary>
         /// ACL规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStreamPackageSourceLocationRequest : AbstractModel
+    public class ModifyStreamPackageSourceLocationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SourceLocation Id。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 修改后的名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 基准URL。	
         /// </summary>
-        [JsonProperty("BaseUrl")]
+        [Newtonsoft.Json.JsonProperty("BaseUrl")]
         public string BaseUrl{ get; set; }
 
         /// <summary>
         /// 是否开启补片。
         /// </summary>
-        [JsonProperty("SegmentDeliverEnable")]
+        [Newtonsoft.Json.JsonProperty("SegmentDeliverEnable")]
         public bool? SegmentDeliverEnable{ get; set; }
 
         /// <summary>
         /// 补片配置。	
         /// </summary>
-        [JsonProperty("SegmentDeliverConf")]
+        [Newtonsoft.Json.JsonProperty("SegmentDeliverConf")]
         public SegmentDeliverInfo SegmentDeliverConf{ get; set; }
 
         /// <summary>
         /// 是否开启package分发分片，默认开启。	
         /// </summary>
-        [JsonProperty("SegmentDeliverUsePackageEnable")]
+        [Newtonsoft.Json.JsonProperty("SegmentDeliverUsePackageEnable")]
         public bool? SegmentDeliverUsePackageEnable{ get; set; }
 
 

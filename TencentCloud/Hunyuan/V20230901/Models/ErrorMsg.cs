@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrorMsg : AbstractModel
+    public class ErrorMsg : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 错误提示信息。
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 4000 服务内部异常。
         /// 4001 请求模型超时。
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
 

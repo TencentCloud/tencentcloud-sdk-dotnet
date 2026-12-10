@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRaspRulesRequest : AbstractModel
+    public class ModifyRaspRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID(新增时请留空，编辑时候必传)
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 漏洞id数组
         /// </summary>
-        [JsonProperty("VulVulsIDs")]
+        [Newtonsoft.Json.JsonProperty("VulVulsIDs")]
         public ulong?[] VulVulsIDs{ get; set; }
 
         /// <summary>
         /// 自定义请求范围加白正则表达式，选择全部请求范围时候为空，否则不能为空，base64编码
         /// </summary>
-        [JsonProperty("URLRegexp")]
+        [Newtonsoft.Json.JsonProperty("URLRegexp")]
         public string URLRegexp{ get; set; }
 
         /// <summary>
         /// 加白方式，0：自定义请求范围加白。1：全部请求加白
         /// </summary>
-        [JsonProperty("WhiteType")]
+        [Newtonsoft.Json.JsonProperty("WhiteType")]
         public ulong? WhiteType{ get; set; }
 
 

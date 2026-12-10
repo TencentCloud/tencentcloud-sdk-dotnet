@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveStreamMonitorListRequest : AbstractModel
+    public class DescribeLiveStreamMonitorListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询列表时的起始偏移。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public ulong? Index{ get; set; }
 
         /// <summary>
         /// 本次查询的记录个数。最小值为1。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
 

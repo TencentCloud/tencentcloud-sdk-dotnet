@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceUsage : AbstractModel
+    public class ResourceUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源规格</p>
         /// </summary>
-        [JsonProperty("ResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("ResourceSpec")]
         public ResourceSpec ResourceSpec{ get; set; }
 
         /// <summary>
         /// <p>最小用量</p>
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public long? Min{ get; set; }
 
         /// <summary>
         /// <p>最大用量</p>
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public long? Max{ get; set; }
 
 

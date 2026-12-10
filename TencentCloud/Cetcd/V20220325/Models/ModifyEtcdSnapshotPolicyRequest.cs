@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEtcdSnapshotPolicyRequest : AbstractModel
+    public class ModifyEtcdSnapshotPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// etcd实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 快照策略名称
         /// </summary>
-        [JsonProperty("SnapshotPolicyName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotPolicyName")]
         public string SnapshotPolicyName{ get; set; }
 
         /// <summary>
         /// 备份参数设置
         /// </summary>
-        [JsonProperty("BackupSettings")]
+        [Newtonsoft.Json.JsonProperty("BackupSettings")]
         public EtcdBackupSettings BackupSettings{ get; set; }
 
 

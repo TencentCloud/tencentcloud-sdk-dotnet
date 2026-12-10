@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMetricSubscribeRequest : AbstractModel
+    public class CreateMetricSubscribeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称：长度不超过64字符，以字母开头，接受0-9,a-z,A-Z, _,-,中文字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 日志主题id。
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 云产品命名空间。
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 数据库配置信息。
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public MetricConfig[] Metrics{ get; set; }
 
         /// <summary>
         /// 实例配置配置。
         /// </summary>
-        [JsonProperty("InstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("InstanceInfo")]
         public InstanceConfig InstanceInfo{ get; set; }
 
 

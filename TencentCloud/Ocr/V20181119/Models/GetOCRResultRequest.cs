@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetOCRResultRequest : AbstractModel
+    public class GetOCRResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// token值
         /// </summary>
-        [JsonProperty("OCRToken")]
+        [Newtonsoft.Json.JsonProperty("OCRToken")]
         public string OCRToken{ get; set; }
 
 

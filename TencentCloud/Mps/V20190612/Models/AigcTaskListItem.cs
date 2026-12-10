@@ -17,100 +17,98 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcTaskListItem : AbstractModel
+    public class AigcTaskListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务类型</p><p>枚举值：</p><ul><li>VideoRedraw： 转绘任务</li><li>AIDrama： AI漫剧任务</li></ul>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>任务状态</p><p>枚举值：</p><ul><li>PENDING： 任务等待调度</li><li>RUNNING： 任务运行中</li><li>FINISHED： 任务执行成功</li><li>STOP： 任务被中止</li><li>FAILED： 任务失败</li><li>TIMEOUT： 任务超时</li></ul>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>任务创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>任务开始调度时间</p>
         /// </summary>
-        [JsonProperty("ScheduledTime")]
+        [Newtonsoft.Json.JsonProperty("ScheduledTime")]
         public string ScheduledTime{ get; set; }
 
         /// <summary>
         /// <p>任务结束时间</p>
         /// </summary>
-        [JsonProperty("FinishedTime")]
+        [Newtonsoft.Json.JsonProperty("FinishedTime")]
         public string FinishedTime{ get; set; }
 
         /// <summary>
         /// <p>任务结果Url</p>
         /// </summary>
-        [JsonProperty("Urls")]
+        [Newtonsoft.Json.JsonProperty("Urls")]
         public string[] Urls{ get; set; }
 
         /// <summary>
         /// <p>任务执行错误码</p>
         /// </summary>
-        [JsonProperty("TaskResultCode")]
+        [Newtonsoft.Json.JsonProperty("TaskResultCode")]
         public long? TaskResultCode{ get; set; }
 
         /// <summary>
         /// <p>任务执行错误信息</p>
         /// </summary>
-        [JsonProperty("TaskResultMsg")]
+        [Newtonsoft.Json.JsonProperty("TaskResultMsg")]
         public string TaskResultMsg{ get; set; }
 
         /// <summary>
         /// <p>输出视频的分辨率</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// <p>输出视频的宽高比</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ratio")]
+        [Newtonsoft.Json.JsonProperty("Ratio")]
         public string Ratio{ get; set; }
 
         /// <summary>
         /// <p>任务请求包</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestBody")]
+        [Newtonsoft.Json.JsonProperty("RequestBody")]
         public string RequestBody{ get; set; }
 
         /// <summary>
         /// <p>任务其他信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskInfo")]
         public string TaskInfo{ get; set; }
 
         /// <summary>
         /// <p>任务子状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public string Stage{ get; set; }
 
 

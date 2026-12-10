@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteJustInTimeTranscodeTemplatesRequest : AbstractModel
+    public class DeleteJustInTimeTranscodeTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 需删除的即时转码模板唯一标识数组，长度限制：100。
         /// </summary>
-        [JsonProperty("TemplateIds")]
+        [Newtonsoft.Json.JsonProperty("TemplateIds")]
         public string[] TemplateIds{ get; set; }
 
 

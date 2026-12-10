@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsgPolicy : AbstractModel
+    public class UsgPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cidr格式地址
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 安全组id代表的地址集合
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 地址组id代表的地址集合
         /// </summary>
-        [JsonProperty("AddressModule")]
+        [Newtonsoft.Json.JsonProperty("AddressModule")]
         public string AddressModule{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Proto")]
+        [Newtonsoft.Json.JsonProperty("Proto")]
         public string Proto{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 服务组id代表的协议和端口集合
         /// </summary>
-        [JsonProperty("ServiceModule")]
+        [Newtonsoft.Json.JsonProperty("ServiceModule")]
         public string ServiceModule{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 匹配后行为:ACCEPT/DROP
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
 

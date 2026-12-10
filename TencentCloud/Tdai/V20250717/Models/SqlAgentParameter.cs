@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SqlAgentParameter : AbstractModel
+    public class SqlAgentParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库实例信息列表
         /// </summary>
-        [JsonProperty("InstanceInfos")]
+        [Newtonsoft.Json.JsonProperty("InstanceInfos")]
         public InstanceInfos[] InstanceInfos{ get; set; }
 
         /// <summary>
         /// 代码仓库信息
         /// </summary>
-        [JsonProperty("CodeRepo")]
+        [Newtonsoft.Json.JsonProperty("CodeRepo")]
         public CodeRepo CodeRepo{ get; set; }
 
 

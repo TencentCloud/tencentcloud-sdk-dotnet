@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleInfo : AbstractModel
+    public class RuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则信息
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 监听器信息
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 规则域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 规则路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 源站类型
         /// </summary>
-        [JsonProperty("RealServerType")]
+        [Newtonsoft.Json.JsonProperty("RealServerType")]
         public string RealServerType{ get; set; }
 
         /// <summary>
         /// 监听器源站访问策略，其中：rr表示轮询；wrr表示加权轮询；lc表示最小连接数；lrtt表示最小时延。
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// 是否开启健康检查标志，1表示开启，0表示关闭
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public ulong? HealthCheck{ get; set; }
 
         /// <summary>
         /// 规则状态，0表示运行中，1表示创建中，2表示销毁中，3表示绑定解绑源站中，4表示配置更新中
         /// </summary>
-        [JsonProperty("RuleStatus")]
+        [Newtonsoft.Json.JsonProperty("RuleStatus")]
         public ulong? RuleStatus{ get; set; }
 
         /// <summary>
         /// 健康检查相关参数
         /// </summary>
-        [JsonProperty("CheckParams")]
+        [Newtonsoft.Json.JsonProperty("CheckParams")]
         public RuleCheckParams CheckParams{ get; set; }
 
         /// <summary>
         /// 已绑定的源站相关信息
         /// </summary>
-        [JsonProperty("RealServerSet")]
+        [Newtonsoft.Json.JsonProperty("RealServerSet")]
         public BindRealServer[] RealServerSet{ get; set; }
 
         /// <summary>
@@ -89,40 +87,40 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 未开启健康检查时，该状态始终为正常。
         /// 只要有一个源站健康状态为异常时，该状态为异常，具体源站的状态请查看RealServerSet。
         /// </summary>
-        [JsonProperty("BindStatus")]
+        [Newtonsoft.Json.JsonProperty("BindStatus")]
         public ulong? BindStatus{ get; set; }
 
         /// <summary>
         /// 通道转发到源站的请求所携带的host，其中default表示直接转发接收到的host。
         /// </summary>
-        [JsonProperty("ForwardHost")]
+        [Newtonsoft.Json.JsonProperty("ForwardHost")]
         public string ForwardHost{ get; set; }
 
         /// <summary>
         /// 服务器名称指示（ServerNameIndication，简称SNI）开关。ON表示开启，OFF表示关闭。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServerNameIndicationSwitch")]
+        [Newtonsoft.Json.JsonProperty("ServerNameIndicationSwitch")]
         public string ServerNameIndicationSwitch{ get; set; }
 
         /// <summary>
         /// 服务器名称指示（ServerNameIndication，简称SNI），当SNI开关打开时，该字段必填。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServerNameIndication")]
+        [Newtonsoft.Json.JsonProperty("ServerNameIndication")]
         public string ServerNameIndication{ get; set; }
 
         /// <summary>
         /// 强转HTTPS指示，当传递值为https:时表示强转为https
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ForcedRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForcedRedirect")]
         public string ForcedRedirect{ get; set; }
 
         /// <summary>
         /// 七层转发规则的回源协议类型
         /// </summary>
-        [JsonProperty("ForwardProtocol")]
+        [Newtonsoft.Json.JsonProperty("ForwardProtocol")]
         public string ForwardProtocol{ get; set; }
 
 

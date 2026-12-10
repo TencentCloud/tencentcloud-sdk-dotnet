@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecutionRecord : AbstractModel
+    public class ExecutionRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行记录 ID（execution id）；切换详情及调用具体能力时使用
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 逻辑任务内的执行序号，从 1 开始
         /// </summary>
-        [JsonProperty("ExecutionSeq")]
+        [Newtonsoft.Json.JsonProperty("ExecutionSeq")]
         public long? ExecutionSeq{ get; set; }
 
         /// <summary>
         /// 本次执行创建/启动时间，RFC3339
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 本次执行进入终态的时间，RFC3339；未终态时为空
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 本次执行状态，枚举值与同类型列表项 Status 一致
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 是否为该逻辑任务下最新 execution（冗余展示字段）
         /// </summary>
-        [JsonProperty("IsLatest")]
+        [Newtonsoft.Json.JsonProperty("IsLatest")]
         public bool? IsLatest{ get; set; }
 
 

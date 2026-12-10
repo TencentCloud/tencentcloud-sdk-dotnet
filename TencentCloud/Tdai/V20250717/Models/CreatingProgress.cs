@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatingProgress : AbstractModel
+    public class CreatingProgress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总步骤数</p>
         /// </summary>
-        [JsonProperty("TotalSteps")]
+        [Newtonsoft.Json.JsonProperty("TotalSteps")]
         public long? TotalSteps{ get; set; }
 
         /// <summary>
         /// <p>当前步骤</p>
         /// </summary>
-        [JsonProperty("CurrentStep")]
+        [Newtonsoft.Json.JsonProperty("CurrentStep")]
         public long? CurrentStep{ get; set; }
 
         /// <summary>
         /// <p>步骤详情</p>
         /// </summary>
-        [JsonProperty("Steps")]
+        [Newtonsoft.Json.JsonProperty("Steps")]
         public CreatingStepInfo[] Steps{ get; set; }
 
 

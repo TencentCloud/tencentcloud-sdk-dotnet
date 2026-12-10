@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOtherCHDFSBindingListRequest : AbstractModel
+    public class DescribeOtherCHDFSBindingListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 桶名
         /// </summary>
-        [JsonProperty("BucketId")]
+        [Newtonsoft.Json.JsonProperty("BucketId")]
         public string BucketId{ get; set; }
 
 

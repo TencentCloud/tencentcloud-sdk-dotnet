@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTWeSeeDirectUploadCredentialResponse : AbstractModel
+    public class CreateTWeSeeDirectUploadCredentialResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>访问 COS 的临时密钥过期时间（秒级 UNIX 时间戳）</p>
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public long? ExpiredTime{ get; set; }
 
         /// <summary>
         /// <p>访问 COS 的临时密钥 SecretId</p>
         /// </summary>
-        [JsonProperty("SecretId")]
+        [Newtonsoft.Json.JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
         /// <p>访问 COS 的临时密钥 SecretKey</p>
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// <p>COS 存储桶名称</p>
         /// </summary>
-        [JsonProperty("StorageBucket")]
+        [Newtonsoft.Json.JsonProperty("StorageBucket")]
         public string StorageBucket{ get; set; }
 
         /// <summary>
         /// <p>COS 对象 Key 前缀。返回的临时凭据仅允许上传到此前缀下，格式为 Direct/{Uin}/{SessionId}/。</p>
         /// </summary>
-        [JsonProperty("StoragePath")]
+        [Newtonsoft.Json.JsonProperty("StoragePath")]
         public string StoragePath{ get; set; }
 
         /// <summary>
         /// <p>COS 存储桶所在地域</p>
         /// </summary>
-        [JsonProperty("StorageRegion")]
+        [Newtonsoft.Json.JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
         /// <p>访问 COS 的临时密钥 Token</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ItemInfo : AbstractModel
+    public class ItemInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>key信息组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public Key Key{ get; set; }
 
         /// <summary>
         /// <p>Value信息组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public Value Value{ get; set; }
 
         /// <summary>
         /// <p>返回这个字段是否比对审核通过</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("AuditResult")]
+        [Newtonsoft.Json.JsonProperty("AuditResult")]
         public bool? AuditResult{ get; set; }
 
 

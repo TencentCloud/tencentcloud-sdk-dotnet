@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdcRegion : AbstractModel
+    public class CdcRegion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 该地域对应的集群信息
         /// </summary>
-        [JsonProperty("Clusters")]
+        [Newtonsoft.Json.JsonProperty("Clusters")]
         public CdcCluster[] Clusters{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportTaskLineageRequest : AbstractModel
+    public class ReportTaskLineageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 上报渠道
         /// </summary>
-        [JsonProperty("ChannelType")]
+        [Newtonsoft.Json.JsonProperty("ChannelType")]
         public string ChannelType{ get; set; }
 
         /// <summary>
         /// 血缘任务
         /// </summary>
-        [JsonProperty("Task")]
+        [Newtonsoft.Json.JsonProperty("Task")]
         public LineageTask Task{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 表血缘关系
         /// </summary>
-        [JsonProperty("TableLineages")]
+        [Newtonsoft.Json.JsonProperty("TableLineages")]
         public TableLineagePair[] TableLineages{ get; set; }
 
         /// <summary>
         /// 列血缘关系
         /// </summary>
-        [JsonProperty("ColumnLineages")]
+        [Newtonsoft.Json.JsonProperty("ColumnLineages")]
         public ColumnLineagePair[] ColumnLineages{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewBlockListQuotaDetail : AbstractModel
+    public class OverviewBlockListQuotaDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>封禁列表总配额数量。</p>
         /// </summary>
-        [JsonProperty("TotalCnt")]
+        [Newtonsoft.Json.JsonProperty("TotalCnt")]
         public long? TotalCnt{ get; set; }
 
         /// <summary>
         /// <p>封禁列表已使用数量。</p>
         /// </summary>
-        [JsonProperty("UsedCnt")]
+        [Newtonsoft.Json.JsonProperty("UsedCnt")]
         public long? UsedCnt{ get; set; }
 
         /// <summary>
         /// <p>封禁列表剩余配额数量。</p>
         /// </summary>
-        [JsonProperty("RemainCnt")]
+        [Newtonsoft.Json.JsonProperty("RemainCnt")]
         public long? RemainCnt{ get; set; }
 
         /// <summary>
         /// <p>基础配额总数量。</p>
         /// </summary>
-        [JsonProperty("BaseTotalCnt")]
+        [Newtonsoft.Json.JsonProperty("BaseTotalCnt")]
         public long? BaseTotalCnt{ get; set; }
 
         /// <summary>
         /// <p>基础配额已使用数量。</p>
         /// </summary>
-        [JsonProperty("BaseUsedCnt")]
+        [Newtonsoft.Json.JsonProperty("BaseUsedCnt")]
         public long? BaseUsedCnt{ get; set; }
 
         /// <summary>
         /// <p>基础配额剩余数量。</p>
         /// </summary>
-        [JsonProperty("BaseRemainCnt")]
+        [Newtonsoft.Json.JsonProperty("BaseRemainCnt")]
         public long? BaseRemainCnt{ get; set; }
 
         /// <summary>
         /// <p>扩容配额总数量。</p>
         /// </summary>
-        [JsonProperty("ExtensionTotalCnt")]
+        [Newtonsoft.Json.JsonProperty("ExtensionTotalCnt")]
         public long? ExtensionTotalCnt{ get; set; }
 
         /// <summary>
         /// <p>扩容配额已使用数量。</p>
         /// </summary>
-        [JsonProperty("ExtensionUsedCnt")]
+        [Newtonsoft.Json.JsonProperty("ExtensionUsedCnt")]
         public long? ExtensionUsedCnt{ get; set; }
 
         /// <summary>
         /// <p>扩容配额剩余数量。</p>
         /// </summary>
-        [JsonProperty("ExtensionRemainCnt")]
+        [Newtonsoft.Json.JsonProperty("ExtensionRemainCnt")]
         public long? ExtensionRemainCnt{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeNatGatewayProductVersionRequest : AbstractModel
+    public class UpgradeNatGatewayProductVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC实例ID。可通过DescribeVpcs接口返回值中的VpcId获取。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// NAT网关的ID，形如：`nat-ig8xpno8`。
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// 是否热迁移。1表示冷迁移，0表示热迁移，默认值是0。
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public long? Force{ get; set; }
 
         /// <summary>
         /// 是否仅校验迁移可能性。true表示仅校验能否迁移，不做实际迁移。false表示正常迁移。默认值为false。
         /// 仅校验模式，不报错表示校验迁移成功。
         /// </summary>
-        [JsonProperty("CheckOnlyMode")]
+        [Newtonsoft.Json.JsonProperty("CheckOnlyMode")]
         public bool? CheckOnlyMode{ get; set; }
 
 

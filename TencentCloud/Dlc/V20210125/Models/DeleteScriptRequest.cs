@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteScriptRequest : AbstractModel
+    public class DeleteScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 脚本id，其可以通过DescribeScripts接口提取
         /// </summary>
-        [JsonProperty("ScriptIds")]
+        [Newtonsoft.Json.JsonProperty("ScriptIds")]
         public string[] ScriptIds{ get; set; }
 
 

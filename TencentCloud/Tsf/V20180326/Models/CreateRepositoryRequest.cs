@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRepositoryRequest : AbstractModel
+    public class CreateRepositoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库名称
         /// </summary>
-        [JsonProperty("RepositoryName")]
+        [Newtonsoft.Json.JsonProperty("RepositoryName")]
         public string RepositoryName{ get; set; }
 
         /// <summary>
         /// 仓库类型（默认仓库：default，私有仓库：private）
         /// </summary>
-        [JsonProperty("RepositoryType")]
+        [Newtonsoft.Json.JsonProperty("RepositoryType")]
         public string RepositoryType{ get; set; }
 
         /// <summary>
         /// 仓库所在桶名称，[存储桶概述和创建](https://cloud.tencent.com/document/product/436/13312)
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// 仓库所在桶地域，[存储桶概述和创建](https://cloud.tencent.com/document/product/436/13312)
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// 目录
         /// </summary>
-        [JsonProperty("Directory")]
+        [Newtonsoft.Json.JsonProperty("Directory")]
         public string Directory{ get; set; }
 
         /// <summary>
         /// 仓库描述
         /// </summary>
-        [JsonProperty("RepositoryDesc")]
+        [Newtonsoft.Json.JsonProperty("RepositoryDesc")]
         public string RepositoryDesc{ get; set; }
 
 

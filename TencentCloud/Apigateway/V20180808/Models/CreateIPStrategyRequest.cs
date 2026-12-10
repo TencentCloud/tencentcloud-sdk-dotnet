@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIPStrategyRequest : AbstractModel
+    public class CreateIPStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务的唯一ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 用户自定义的策略名称。
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// 策略类型。支持WHITE（白名单）和BLACK（黑名单）。
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public string StrategyType{ get; set; }
 
         /// <summary>
         /// 策略详情，多个ip 使用\n 分隔符分开。
         /// </summary>
-        [JsonProperty("StrategyData")]
+        [Newtonsoft.Json.JsonProperty("StrategyData")]
         public string StrategyData{ get; set; }
 
 

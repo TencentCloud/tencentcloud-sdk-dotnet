@@ -18,25 +18,22 @@
 namespace TencentCloud.Tcb.V20180608
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Tcb.V20180608.Models;
 
-   public class TcbClient : AbstractClient{
+   public class TcbClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "tcb.tencentcloudapi.com";
        private const string version = "2018-06-08";
-       private const string sdkVersion = "SDK_NET_3.0.1550";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public TcbClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public TcbClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Tcb.V20180608
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public TcbClient(Credential credential, string region, ClientProfile profile)
+        public TcbClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -283,6 +280,27 @@ namespace TencentCloud.Tcb.V20180608
         }
 
         /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-创建认证用户
+        /// </summary>
+        /// <param name="req"><see cref="CreateAuthUserRequest"/></param>
+        /// <returns><see cref="CreateAuthUserResponse"/></returns>
+        public Task<CreateAuthUserResponse> CreateAuthUser(CreateAuthUserRequest req)
+        {
+            return InternalRequestAsync<CreateAuthUserResponse>(req, "CreateAuthUser");
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-创建认证用户
+        /// </summary>
+        /// <param name="req"><see cref="CreateAuthUserRequest"/></param>
+        /// <returns><see cref="CreateAuthUserResponse"/></returns>
+        public CreateAuthUserResponse CreateAuthUserSync(CreateAuthUserRequest req)
+        {
+            return InternalRequestAsync<CreateAuthUserResponse>(req, "CreateAuthUser")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 创建云开发产品计费订单，用于以下几种场景：
         /// 1. 购买云开发环境
         /// 2. 续费云开发环境
@@ -337,6 +355,29 @@ namespace TencentCloud.Tcb.V20180608
         public CreateCloudAppResponse CreateCloudAppSync(CreateCloudAppRequest req)
         {
             return InternalRequestAsync<CreateCloudAppResponse>(req, "CreateCloudApp")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-创建自定义OAuth2/OIDC Provider(需先打开CustomOauthEnabled)。
+        /// 注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源使用AuthV3版本的[添加第三方身份源](https://cloud.tencent.com/document/api/876/129357)接口来创建。
+        /// </summary>
+        /// <param name="req"><see cref="CreateCustomAuthProviderRequest"/></param>
+        /// <returns><see cref="CreateCustomAuthProviderResponse"/></returns>
+        public Task<CreateCustomAuthProviderResponse> CreateCustomAuthProvider(CreateCustomAuthProviderRequest req)
+        {
+            return InternalRequestAsync<CreateCustomAuthProviderResponse>(req, "CreateCustomAuthProvider");
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-创建自定义OAuth2/OIDC Provider(需先打开CustomOauthEnabled)。
+        /// 注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源使用AuthV3版本的[添加第三方身份源](https://cloud.tencent.com/document/api/876/129357)接口来创建。
+        /// </summary>
+        /// <param name="req"><see cref="CreateCustomAuthProviderRequest"/></param>
+        /// <returns><see cref="CreateCustomAuthProviderResponse"/></returns>
+        public CreateCustomAuthProviderResponse CreateCustomAuthProviderSync(CreateCustomAuthProviderRequest req)
+        {
+            return InternalRequestAsync<CreateCustomAuthProviderResponse>(req, "CreateCustomAuthProvider")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -722,6 +763,27 @@ namespace TencentCloud.Tcb.V20180608
         }
 
         /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-删除认证用户，支持批量Id及软删除
+        /// </summary>
+        /// <param name="req"><see cref="DeleteAuthUserRequest"/></param>
+        /// <returns><see cref="DeleteAuthUserResponse"/></returns>
+        public Task<DeleteAuthUserResponse> DeleteAuthUser(DeleteAuthUserRequest req)
+        {
+            return InternalRequestAsync<DeleteAuthUserResponse>(req, "DeleteAuthUser");
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-删除认证用户，支持批量Id及软删除
+        /// </summary>
+        /// <param name="req"><see cref="DeleteAuthUserRequest"/></param>
+        /// <returns><see cref="DeleteAuthUserResponse"/></returns>
+        public DeleteAuthUserResponse DeleteAuthUserSync(DeleteAuthUserRequest req)
+        {
+            return InternalRequestAsync<DeleteAuthUserResponse>(req, "DeleteAuthUser")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 删除云应用服务
         /// </summary>
         /// <param name="req"><see cref="DeleteCloudAppRequest"/></param>
@@ -760,6 +822,29 @@ namespace TencentCloud.Tcb.V20180608
         public DeleteCloudAppVersionResponse DeleteCloudAppVersionSync(DeleteCloudAppVersionRequest req)
         {
             return InternalRequestAsync<DeleteCloudAppVersionResponse>(req, "DeleteCloudAppVersion")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-删除指定自定义OAuth Provider。
+        /// 注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源使用AuthV3版本的[删除第三方身份源](https://cloud.tencent.com/document/api/876/129356)接口来删除。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCustomAuthProviderRequest"/></param>
+        /// <returns><see cref="DeleteCustomAuthProviderResponse"/></returns>
+        public Task<DeleteCustomAuthProviderResponse> DeleteCustomAuthProvider(DeleteCustomAuthProviderRequest req)
+        {
+            return InternalRequestAsync<DeleteCustomAuthProviderResponse>(req, "DeleteCustomAuthProvider");
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-删除指定自定义OAuth Provider。
+        /// 注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源使用AuthV3版本的[删除第三方身份源](https://cloud.tencent.com/document/api/876/129356)接口来删除。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCustomAuthProviderRequest"/></param>
+        /// <returns><see cref="DeleteCustomAuthProviderResponse"/></returns>
+        public DeleteCustomAuthProviderResponse DeleteCustomAuthProviderSync(DeleteCustomAuthProviderRequest req)
+        {
+            return InternalRequestAsync<DeleteCustomAuthProviderResponse>(req, "DeleteCustomAuthProvider")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -956,6 +1041,27 @@ namespace TencentCloud.Tcb.V20180608
         }
 
         /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询当前环境Auth服务配置(敏感字段掩码)
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAuthConfigRequest"/></param>
+        /// <returns><see cref="DescribeAuthConfigResponse"/></returns>
+        public Task<DescribeAuthConfigResponse> DescribeAuthConfig(DescribeAuthConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeAuthConfigResponse>(req, "DescribeAuthConfig");
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询当前环境Auth服务配置(敏感字段掩码)
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAuthConfigRequest"/></param>
+        /// <returns><see cref="DescribeAuthConfigResponse"/></returns>
+        public DescribeAuthConfigResponse DescribeAuthConfigSync(DescribeAuthConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeAuthConfigResponse>(req, "DescribeAuthConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 本接口用于获取当前环境的安全域名列表。
         /// 云开发会校验网页应用请求的来源域名，您需要将来源域名加入到WEB安全域名列表中。
         /// 可以通过接口 [CreateAuthDomain](https://cloud.tencent.com/document/product/876/42764) 增加安全域名。
@@ -977,6 +1083,48 @@ namespace TencentCloud.Tcb.V20180608
         public DescribeAuthDomainsResponse DescribeAuthDomainsSync(DescribeAuthDomainsRequest req)
         {
             return InternalRequestAsync<DescribeAuthDomainsResponse>(req, "DescribeAuthDomains")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询认证用户详情，返回包含Factors/Identities的完整用户对象
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAuthUserRequest"/></param>
+        /// <returns><see cref="DescribeAuthUserResponse"/></returns>
+        public Task<DescribeAuthUserResponse> DescribeAuthUser(DescribeAuthUserRequest req)
+        {
+            return InternalRequestAsync<DescribeAuthUserResponse>(req, "DescribeAuthUser");
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询认证用户详情，返回包含Factors/Identities的完整用户对象
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAuthUserRequest"/></param>
+        /// <returns><see cref="DescribeAuthUserResponse"/></returns>
+        public DescribeAuthUserResponse DescribeAuthUserSync(DescribeAuthUserRequest req)
+        {
+            return InternalRequestAsync<DescribeAuthUserResponse>(req, "DescribeAuthUser")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-用于查询某环境下的认证用户，常出现在用户管理列表场景
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAuthUsersRequest"/></param>
+        /// <returns><see cref="DescribeAuthUsersResponse"/></returns>
+        public Task<DescribeAuthUsersResponse> DescribeAuthUsers(DescribeAuthUsersRequest req)
+        {
+            return InternalRequestAsync<DescribeAuthUsersResponse>(req, "DescribeAuthUsers");
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-用于查询某环境下的认证用户，常出现在用户管理列表场景
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAuthUsersRequest"/></param>
+        /// <returns><see cref="DescribeAuthUsersResponse"/></returns>
+        public DescribeAuthUsersResponse DescribeAuthUsersSync(DescribeAuthUsersRequest req)
+        {
+            return InternalRequestAsync<DescribeAuthUsersResponse>(req, "DescribeAuthUsers")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1310,6 +1458,50 @@ namespace TencentCloud.Tcb.V20180608
         public DescribeCurveDataResponse DescribeCurveDataSync(DescribeCurveDataRequest req)
         {
             return InternalRequestAsync<DescribeCurveDataResponse>(req, "DescribeCurveData")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询指定自定义OAuth Provider详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomAuthProviderRequest"/></param>
+        /// <returns><see cref="DescribeCustomAuthProviderResponse"/></returns>
+        public Task<DescribeCustomAuthProviderResponse> DescribeCustomAuthProvider(DescribeCustomAuthProviderRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomAuthProviderResponse>(req, "DescribeCustomAuthProvider");
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询指定自定义OAuth Provider详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomAuthProviderRequest"/></param>
+        /// <returns><see cref="DescribeCustomAuthProviderResponse"/></returns>
+        public DescribeCustomAuthProviderResponse DescribeCustomAuthProviderSync(DescribeCustomAuthProviderRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomAuthProviderResponse>(req, "DescribeCustomAuthProvider")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询当前环境已配置的自定义OAuth Provider，可按Type过滤。
+        /// 注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源使用AuthV3版本的[获取第三方身份源列表](https://cloud.tencent.com/document/api/876/129353)接口查询。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomAuthProvidersRequest"/></param>
+        /// <returns><see cref="DescribeCustomAuthProvidersResponse"/></returns>
+        public Task<DescribeCustomAuthProvidersResponse> DescribeCustomAuthProviders(DescribeCustomAuthProvidersRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomAuthProvidersResponse>(req, "DescribeCustomAuthProviders");
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询当前环境已配置的自定义OAuth Provider，可按Type过滤。
+        /// 注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源使用AuthV3版本的[获取第三方身份源列表](https://cloud.tencent.com/document/api/876/129353)接口查询。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomAuthProvidersRequest"/></param>
+        /// <returns><see cref="DescribeCustomAuthProvidersResponse"/></returns>
+        public DescribeCustomAuthProvidersResponse DescribeCustomAuthProvidersSync(DescribeCustomAuthProvidersRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomAuthProvidersResponse>(req, "DescribeCustomAuthProviders")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1820,6 +2012,27 @@ namespace TencentCloud.Tcb.V20180608
         public DescribePlatformEnvUsageResponse DescribePlatformEnvUsageSync(DescribePlatformEnvUsageRequest req)
         {
             return InternalRequestAsync<DescribePlatformEnvUsageResponse>(req, "DescribePlatformEnvUsage")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口DescribePlatformHTTPServiceCachePurgeTask为只读查询，不修改任何缓存或平台资源，仅返回指定平台下域名缓存刷新任务的状态与时间等信息。通过PurgePlatformHTTPServiceCache清除域名缓存后，可通过此接口传入任务id可查询清除任务状态、时间、缓存类型等信息。也可通过此接口查询历史任务记录。
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformHTTPServiceCachePurgeTaskRequest"/></param>
+        /// <returns><see cref="DescribePlatformHTTPServiceCachePurgeTaskResponse"/></returns>
+        public Task<DescribePlatformHTTPServiceCachePurgeTaskResponse> DescribePlatformHTTPServiceCachePurgeTask(DescribePlatformHTTPServiceCachePurgeTaskRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformHTTPServiceCachePurgeTaskResponse>(req, "DescribePlatformHTTPServiceCachePurgeTask");
+        }
+
+        /// <summary>
+        /// 本接口DescribePlatformHTTPServiceCachePurgeTask为只读查询，不修改任何缓存或平台资源，仅返回指定平台下域名缓存刷新任务的状态与时间等信息。通过PurgePlatformHTTPServiceCache清除域名缓存后，可通过此接口传入任务id可查询清除任务状态、时间、缓存类型等信息。也可通过此接口查询历史任务记录。
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformHTTPServiceCachePurgeTaskRequest"/></param>
+        /// <returns><see cref="DescribePlatformHTTPServiceCachePurgeTaskResponse"/></returns>
+        public DescribePlatformHTTPServiceCachePurgeTaskResponse DescribePlatformHTTPServiceCachePurgeTaskSync(DescribePlatformHTTPServiceCachePurgeTaskRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformHTTPServiceCachePurgeTaskResponse>(req, "DescribePlatformHTTPServiceCachePurgeTask")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2363,6 +2576,69 @@ namespace TencentCloud.Tcb.V20180608
         }
 
         /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-增量修改当前环境Auth服务配置(PATCH语义，未传字段保持不变)
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAuthConfigRequest"/></param>
+        /// <returns><see cref="ModifyAuthConfigResponse"/></returns>
+        public Task<ModifyAuthConfigResponse> ModifyAuthConfig(ModifyAuthConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyAuthConfigResponse>(req, "ModifyAuthConfig");
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-增量修改当前环境Auth服务配置(PATCH语义，未传字段保持不变)
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAuthConfigRequest"/></param>
+        /// <returns><see cref="ModifyAuthConfigResponse"/></returns>
+        public ModifyAuthConfigResponse ModifyAuthConfigSync(ModifyAuthConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyAuthConfigResponse>(req, "ModifyAuthConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-把指定Auth邮件模板正文置空以恢复内置默认模板
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAuthEmailTemplateRequest"/></param>
+        /// <returns><see cref="ModifyAuthEmailTemplateResponse"/></returns>
+        public Task<ModifyAuthEmailTemplateResponse> ModifyAuthEmailTemplate(ModifyAuthEmailTemplateRequest req)
+        {
+            return InternalRequestAsync<ModifyAuthEmailTemplateResponse>(req, "ModifyAuthEmailTemplate");
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-把指定Auth邮件模板正文置空以恢复内置默认模板
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAuthEmailTemplateRequest"/></param>
+        /// <returns><see cref="ModifyAuthEmailTemplateResponse"/></returns>
+        public ModifyAuthEmailTemplateResponse ModifyAuthEmailTemplateSync(ModifyAuthEmailTemplateRequest req)
+        {
+            return InternalRequestAsync<ModifyAuthEmailTemplateResponse>(req, "ModifyAuthEmailTemplate")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-更新认证用户，支持增量PATCH语义、封禁/解封
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAuthUserRequest"/></param>
+        /// <returns><see cref="ModifyAuthUserResponse"/></returns>
+        public Task<ModifyAuthUserResponse> ModifyAuthUser(ModifyAuthUserRequest req)
+        {
+            return InternalRequestAsync<ModifyAuthUserResponse>(req, "ModifyAuthUser");
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-更新认证用户，支持增量PATCH语义、封禁/解封
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAuthUserRequest"/></param>
+        /// <returns><see cref="ModifyAuthUserResponse"/></returns>
+        public ModifyAuthUserResponse ModifyAuthUserSync(ModifyAuthUserRequest req)
+        {
+            return InternalRequestAsync<ModifyAuthUserResponse>(req, "ModifyAuthUser")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 修改客户端配置。采用增量更新策略，仅更新请求中传入的非空字段，未传入的字段保持原值不变。支持修改客户端基本信息（名称、图标、描述、主页地址）、安全域名、允许的 Scope 列表、Token 有效期、会话控制策略及启用状态等配置。
         /// Id、Secret、CreatedAt、Meta 等字段在该接口中不可修改，当客户端 ID 等于环境 ID 且客户端尚未创建时，将自动创建默认客户端配置。
         /// </summary>
@@ -2403,6 +2679,29 @@ namespace TencentCloud.Tcb.V20180608
         public ModifyClsTopicResponse ModifyClsTopicSync(ModifyClsTopicRequest req)
         {
             return InternalRequestAsync<ModifyClsTopicResponse>(req, "ModifyClsTopic")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-增量修改自定义OAuth Provider(PATCH语义)。
+        /// 注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源可使用AuthV3版本的[修改第三方身份源](https://cloud.tencent.com/document/api/876/129350)接口来修改。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCustomAuthProviderRequest"/></param>
+        /// <returns><see cref="ModifyCustomAuthProviderResponse"/></returns>
+        public Task<ModifyCustomAuthProviderResponse> ModifyCustomAuthProvider(ModifyCustomAuthProviderRequest req)
+        {
+            return InternalRequestAsync<ModifyCustomAuthProviderResponse>(req, "ModifyCustomAuthProvider");
+        }
+
+        /// <summary>
+        /// [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-增量修改自定义OAuth Provider(PATCH语义)。
+        /// 注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源可使用AuthV3版本的[修改第三方身份源](https://cloud.tencent.com/document/api/876/129350)接口来修改。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCustomAuthProviderRequest"/></param>
+        /// <returns><see cref="ModifyCustomAuthProviderResponse"/></returns>
+        public ModifyCustomAuthProviderResponse ModifyCustomAuthProviderSync(ModifyCustomAuthProviderRequest req)
+        {
+            return InternalRequestAsync<ModifyCustomAuthProviderResponse>(req, "ModifyCustomAuthProvider")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2790,6 +3089,27 @@ namespace TencentCloud.Tcb.V20180608
         public PurgeHTTPServiceCacheResponse PurgeHTTPServiceCacheSync(PurgeHTTPServiceCacheRequest req)
         {
             return InternalRequestAsync<PurgeHTTPServiceCacheResponse>(req, "PurgeHTTPServiceCache")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口PurgePlatformHTTPServiceCache为异步操作，清除指定平台下 HTTPService 域名的缓存，操作不可逆，仅影响指定 Domain 的缓存命中，不影响源站数据。用于清除HTTP访问服务域名缓存。支持刷新CDN和EO两种类型。清除缓存后会生成任务id，通过DescribePlatformHTTPServiceCachePurgeTask传入任务id可查询任务进度和详细信息。
+        /// </summary>
+        /// <param name="req"><see cref="PurgePlatformHTTPServiceCacheRequest"/></param>
+        /// <returns><see cref="PurgePlatformHTTPServiceCacheResponse"/></returns>
+        public Task<PurgePlatformHTTPServiceCacheResponse> PurgePlatformHTTPServiceCache(PurgePlatformHTTPServiceCacheRequest req)
+        {
+            return InternalRequestAsync<PurgePlatformHTTPServiceCacheResponse>(req, "PurgePlatformHTTPServiceCache");
+        }
+
+        /// <summary>
+        /// 本接口PurgePlatformHTTPServiceCache为异步操作，清除指定平台下 HTTPService 域名的缓存，操作不可逆，仅影响指定 Domain 的缓存命中，不影响源站数据。用于清除HTTP访问服务域名缓存。支持刷新CDN和EO两种类型。清除缓存后会生成任务id，通过DescribePlatformHTTPServiceCachePurgeTask传入任务id可查询任务进度和详细信息。
+        /// </summary>
+        /// <param name="req"><see cref="PurgePlatformHTTPServiceCacheRequest"/></param>
+        /// <returns><see cref="PurgePlatformHTTPServiceCacheResponse"/></returns>
+        public PurgePlatformHTTPServiceCacheResponse PurgePlatformHTTPServiceCacheSync(PurgePlatformHTTPServiceCacheRequest req)
+        {
+            return InternalRequestAsync<PurgePlatformHTTPServiceCacheResponse>(req, "PurgePlatformHTTPServiceCache")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

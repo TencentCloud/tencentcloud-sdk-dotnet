@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Price : AbstractModel
+    public class Price : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例价格信息
         /// </summary>
-        [JsonProperty("InstancePrice")]
+        [Newtonsoft.Json.JsonProperty("InstancePrice")]
         public ItemPrice InstancePrice{ get; set; }
 
         /// <summary>
         /// 云盘价格信息
         /// </summary>
-        [JsonProperty("CloudDiskPrice")]
+        [Newtonsoft.Json.JsonProperty("CloudDiskPrice")]
         public ItemPrice CloudDiskPrice{ get; set; }
 
         /// <summary>
         /// 分实例价格
         /// </summary>
-        [JsonProperty("PriceDetailSet")]
+        [Newtonsoft.Json.JsonProperty("PriceDetailSet")]
         public ItemPriceDetail[] PriceDetailSet{ get; set; }
 
 

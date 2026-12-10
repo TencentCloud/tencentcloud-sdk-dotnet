@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowInfo : AbstractModel
+    public class FlowInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同名字
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// 签署截止时间戳，超过有效签署时间则该签署流程失败
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public long? Deadline{ get; set; }
 
         /// <summary>
         /// 合同描述
         /// </summary>
-        [JsonProperty("FlowDescription")]
+        [Newtonsoft.Json.JsonProperty("FlowDescription")]
         public string FlowDescription{ get; set; }
 
         /// <summary>
@@ -49,19 +47,19 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 3. “租赁”
         /// 4. “其他”
         /// </summary>
-        [JsonProperty("FlowType")]
+        [Newtonsoft.Json.JsonProperty("FlowType")]
         public string FlowType{ get; set; }
 
         /// <summary>
         /// 回调地址
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// 用户自定义数据
         /// </summary>
-        [JsonProperty("UserData")]
+        [Newtonsoft.Json.JsonProperty("UserData")]
         public string UserData{ get; set; }
 
 

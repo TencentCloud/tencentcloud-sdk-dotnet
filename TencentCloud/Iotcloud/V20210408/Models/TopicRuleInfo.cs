@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicRuleInfo : AbstractModel
+    public class TopicRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public ulong? CreatedAt{ get; set; }
 
         /// <summary>
         /// 不生效
         /// </summary>
-        [JsonProperty("RuleDisabled")]
+        [Newtonsoft.Json.JsonProperty("RuleDisabled")]
         public bool? RuleDisabled{ get; set; }
 
         /// <summary>
         /// 规则模式
         /// </summary>
-        [JsonProperty("TopicPattern")]
+        [Newtonsoft.Json.JsonProperty("TopicPattern")]
         public string TopicPattern{ get; set; }
 
 

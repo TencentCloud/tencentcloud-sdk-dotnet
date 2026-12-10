@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VPCWhiteListConfig : AbstractModel
+    public class VPCWhiteListConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>VPC 白名单配置状态</p><p>枚举值：</p><ul><li>OPEN： 开启白名单，VPCs 必填，覆盖写入</li><li>CLOSE： 关闭白名单，VPCs 填入时，覆盖写入</li></ul>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>VPC 信息</p>
         /// </summary>
-        [JsonProperty("VPCs")]
+        [Newtonsoft.Json.JsonProperty("VPCs")]
         public VPCInfo[] VPCs{ get; set; }
 
 

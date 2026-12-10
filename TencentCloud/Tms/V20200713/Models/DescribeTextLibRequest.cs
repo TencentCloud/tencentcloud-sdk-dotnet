@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tms.V20200713.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTextLibRequest : AbstractModel
+    public class DescribeTextLibRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内容类型 text: 1; image: 2; audio: 3; video: 4
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public long? StrategyType{ get; set; }
 
 

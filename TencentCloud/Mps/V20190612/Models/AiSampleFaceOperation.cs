@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiSampleFaceOperation : AbstractModel
+    public class AiSampleFaceOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作类型，可选值：add（添加）、delete（删除）、reset（重置）。重置操作将清空该人物已有人脸数据，并添加 FaceContents 指定人脸数据。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 人脸 ID 集合，当 Type为delete 时，该字段必填。
         /// </summary>
-        [JsonProperty("FaceIds")]
+        [Newtonsoft.Json.JsonProperty("FaceIds")]
         public string[] FaceIds{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>数组长度限制：5 张图片。</li>
         /// 注意：图片必须是单人像正面人脸较清晰的照片，像素不低于 200*200。
         /// </summary>
-        [JsonProperty("FaceContents")]
+        [Newtonsoft.Json.JsonProperty("FaceContents")]
         public string[] FaceContents{ get; set; }
 
 

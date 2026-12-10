@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoverBySnapshotTaskOutput : AbstractModel
+    public class CoverBySnapshotTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 封面 URL。
         /// </summary>
-        [JsonProperty("CoverUrl")]
+        [Newtonsoft.Json.JsonProperty("CoverUrl")]
         public string CoverUrl{ get; set; }
 
 

@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskVideoRemakeResult : AbstractModel
+    public class AiAnalysisTaskVideoRemakeResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务状态，有 `PROCESSING`，`SUCCESS` 和 `FAIL` 三种
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 错误码，0：成功，其他值：失败
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 去重任务输入
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public AiAnalysisTaskVideoRemakeInput Input{ get; set; }
 
         /// <summary>
         /// 去重任务输出
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public AiAnalysisTaskVideoRemakeOutput Output{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KuaishouPublishInfo : AbstractModel
+    public class KuaishouPublishInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频发布标题，限30个字符。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
 

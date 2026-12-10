@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalysisSpaceResourceItem : AbstractModel
+    public class AnalysisSpaceResourceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源类型枚举：TABLE=数据表；SEMANTIC_MODEL=指标模型；ENTITY=本体实体；LOGICAL_VIEW=逻辑视图。其他值返回 InvalidParameter.InvalidParameter。</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>资源稳定唯一标识。TABLE 时为 catalog.schema.table 三段全名；SEMANTIC_MODEL 时为指标模型 ID 字符串；ENTITY 时为实体名称，例如 order_entity；LOGICAL_VIEW 时为逻辑视图 ID 的 int64 字符串形式。</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>直连TABLE类型数据的数据源id，非直连TABLE此字段为空</p>
         /// </summary>
-        [JsonProperty("ConnectionId")]
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
         public string ConnectionId{ get; set; }
 
         /// <summary>
         /// <p>判断是否是外部数据（联邦型/直连型）-表专用</p>
         /// </summary>
-        [JsonProperty("IsExternal")]
+        [Newtonsoft.Json.JsonProperty("IsExternal")]
         public bool? IsExternal{ get; set; }
 
         /// <summary>
         /// <p>数据目录来源。METALAKE（专业版tclake）/ CONNECTION（分析版Linked Catalog）/ SETATS（Setats元数据）</p>
         /// </summary>
-        [JsonProperty("CatalogSource")]
+        [Newtonsoft.Json.JsonProperty("CatalogSource")]
         public string CatalogSource{ get; set; }
 
 

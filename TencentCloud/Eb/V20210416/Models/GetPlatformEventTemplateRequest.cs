@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetPlatformEventTemplateRequest : AbstractModel
+    public class GetPlatformEventTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>平台产品事件类型</p>
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
 

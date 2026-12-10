@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComparisonModelTemplateSelection : AbstractModel
+    public class ComparisonModelTemplateSelection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型身份
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public ComparisonModelIdentity Model{ get; set; }
 
         /// <summary>
         /// 显式选择；空列表表示该模型明确不选择任何模板
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EvaluationTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("EvaluationTemplateIds")]
         public string[] EvaluationTemplateIds{ get; set; }
 
 

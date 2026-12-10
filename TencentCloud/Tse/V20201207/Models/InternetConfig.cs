@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternetConfig : AbstractModel
+    public class InternetConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公网地址版本，可选："IPV4" | "IPV6" 。不填默认 IPV4 。
         /// </summary>
-        [JsonProperty("InternetAddressVersion")]
+        [Newtonsoft.Json.JsonProperty("InternetAddressVersion")]
         public string InternetAddressVersion{ get; set; }
 
         /// <summary>
         /// 公网付费类型，当前仅可选："BANDWIDTH"。不填默认为 "BANDWIDTH"
         /// </summary>
-        [JsonProperty("InternetPayMode")]
+        [Newtonsoft.Json.JsonProperty("InternetPayMode")]
         public string InternetPayMode{ get; set; }
 
         /// <summary>
         /// 公网带宽。
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 负载均衡描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 负载均衡的规格类型，支持clb.c2.medium、clb.c3.small、clb.c3.medium、clb.c4.small、clb.c4.medium、clb.c4.large、clb.c4.xlarge，不传为共享型。
         /// </summary>
-        [JsonProperty("SlaType")]
+        [Newtonsoft.Json.JsonProperty("SlaType")]
         public string SlaType{ get; set; }
 
         /// <summary>
         /// 负载均衡是否多可用区
         /// </summary>
-        [JsonProperty("MultiZoneFlag")]
+        [Newtonsoft.Json.JsonProperty("MultiZoneFlag")]
         public bool? MultiZoneFlag{ get; set; }
 
         /// <summary>
         /// 主可用区
         /// </summary>
-        [JsonProperty("MasterZoneId")]
+        [Newtonsoft.Json.JsonProperty("MasterZoneId")]
         public string MasterZoneId{ get; set; }
 
         /// <summary>
         /// 备可用区
         /// </summary>
-        [JsonProperty("SlaveZoneId")]
+        [Newtonsoft.Json.JsonProperty("SlaveZoneId")]
         public string SlaveZoneId{ get; set; }
 
 

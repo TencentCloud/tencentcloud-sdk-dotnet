@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppVariableValue : AbstractModel
+    public class AppVariableValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>变量ID</p>
         /// </summary>
-        [JsonProperty("VariableId")]
+        [Newtonsoft.Json.JsonProperty("VariableId")]
         public string VariableId{ get; set; }
 
         /// <summary>
         /// <p>变量值</p>
         /// </summary>
-        [JsonProperty("VariableValue")]
+        [Newtonsoft.Json.JsonProperty("VariableValue")]
         public string VariableValue{ get; set; }
 
 

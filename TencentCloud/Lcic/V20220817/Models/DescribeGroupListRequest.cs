@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGroupListRequest : AbstractModel
+    public class DescribeGroupListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 低代码平台应用ID
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 分页查询当前页数，默认从1开始递增。
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public ulong? Page{ get; set; }
 
         /// <summary>
         /// 每页数据量，默认20，最大1000。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 主讲人ID筛选群组，与MemberId有且只有一个,都传时以此字段获取
         /// </summary>
-        [JsonProperty("TeacherId")]
+        [Newtonsoft.Json.JsonProperty("TeacherId")]
         public string TeacherId{ get; set; }
 
         /// <summary>
         /// 成员ID刷选群组，与TeacherId有且只有一个
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
 

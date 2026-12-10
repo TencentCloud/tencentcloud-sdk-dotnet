@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimerScheduleConfig : AbstractModel
+    public class TimerScheduleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cron配置
         /// </summary>
-        [JsonProperty("Cron")]
+        [Newtonsoft.Json.JsonProperty("Cron")]
         public CronSchedule Cron{ get; set; }
 
         /// <summary>
         /// 每日触发
         /// </summary>
-        [JsonProperty("Daily")]
+        [Newtonsoft.Json.JsonProperty("Daily")]
         public DailySchedule Daily{ get; set; }
 
         /// <summary>
         /// 固定间隔
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public IntervalSchedule Interval{ get; set; }
 
         /// <summary>
         /// 仅手动
         /// </summary>
-        [JsonProperty("ManualOnly")]
+        [Newtonsoft.Json.JsonProperty("ManualOnly")]
         public ManualOnlySchedule ManualOnly{ get; set; }
 
         /// <summary>
         /// 单次
         /// </summary>
-        [JsonProperty("Once")]
+        [Newtonsoft.Json.JsonProperty("Once")]
         public OnceSchedule Once{ get; set; }
 
         /// <summary>
@@ -67,19 +65,19 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 5 | 一次性 |
         /// | 6 | Cron |
         /// </summary>
-        [JsonProperty("ScheduleType")]
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
         public long? ScheduleType{ get; set; }
 
         /// <summary>
         /// 时区
         /// </summary>
-        [JsonProperty("Timezone")]
+        [Newtonsoft.Json.JsonProperty("Timezone")]
         public string Timezone{ get; set; }
 
         /// <summary>
         /// 每周固定时间触发
         /// </summary>
-        [JsonProperty("Weekly")]
+        [Newtonsoft.Json.JsonProperty("Weekly")]
         public WeeklySchedule Weekly{ get; set; }
 
 

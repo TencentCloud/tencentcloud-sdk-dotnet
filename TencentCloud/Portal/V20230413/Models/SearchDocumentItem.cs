@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Portal.V20230413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchDocumentItem : AbstractModel
+    public class SearchDocumentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文档URL</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>文档标题</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>产品名称</p>
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// <p>文档片段</p>
         /// </summary>
-        [JsonProperty("Snippet")]
+        [Newtonsoft.Json.JsonProperty("Snippet")]
         public string Snippet{ get; set; }
 
 

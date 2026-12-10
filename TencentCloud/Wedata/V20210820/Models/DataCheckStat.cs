@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataCheckStat : AbstractModel
+    public class DataCheckStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表总数
         /// </summary>
-        [JsonProperty("TableTotal")]
+        [Newtonsoft.Json.JsonProperty("TableTotal")]
         public ulong? TableTotal{ get; set; }
 
         /// <summary>
         /// 字段总数
         /// </summary>
-        [JsonProperty("ColumnTotal")]
+        [Newtonsoft.Json.JsonProperty("ColumnTotal")]
         public ulong? ColumnTotal{ get; set; }
 
         /// <summary>
         /// 表配置检测数
         /// </summary>
-        [JsonProperty("TableConfig")]
+        [Newtonsoft.Json.JsonProperty("TableConfig")]
         public ulong? TableConfig{ get; set; }
 
         /// <summary>
         /// 字段配置检测数
         /// </summary>
-        [JsonProperty("ColumnConfig")]
+        [Newtonsoft.Json.JsonProperty("ColumnConfig")]
         public ulong? ColumnConfig{ get; set; }
 
         /// <summary>
         /// 表实际检测数
         /// </summary>
-        [JsonProperty("TableExec")]
+        [Newtonsoft.Json.JsonProperty("TableExec")]
         public ulong? TableExec{ get; set; }
 
         /// <summary>
         /// 字段实际检测数
         /// </summary>
-        [JsonProperty("ColumnExec")]
+        [Newtonsoft.Json.JsonProperty("ColumnExec")]
         public ulong? ColumnExec{ get; set; }
 
 

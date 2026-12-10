@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataEngineImageVersionsRequest : AbstractModel
+    public class DescribeDataEngineImageVersionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎类型：SparkSQL、PrestoSQL、SparkBatch、StandardSpark、StandardPresto
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// 排序字段: InsertTime（插入时间，默认），UpdateTime（更新时间）
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// 排序方式：false（降序，默认），true（升序）
         /// </summary>
-        [JsonProperty("Asc")]
+        [Newtonsoft.Json.JsonProperty("Asc")]
         public bool? Asc{ get; set; }
 
 

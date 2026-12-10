@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeContractComparisonTaskResponse : AbstractModel
+    public class DescribeContractComparisonTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同对比任务ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -39,79 +37,79 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li> **3**：对比失败</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 对比失败的具体原因描述，仅当状态为失败时返回此字段。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 原版文件ID，对比基准的旧版本文件唯一标识。
         /// </summary>
-        [JsonProperty("OriginalFileResourceId")]
+        [Newtonsoft.Json.JsonProperty("OriginalFileResourceId")]
         public string OriginalFileResourceId{ get; set; }
 
         /// <summary>
         /// 新版文件ID，与旧版进行对比的新版本文件唯一标识。
         /// </summary>
-        [JsonProperty("DiffFileResourceId")]
+        [Newtonsoft.Json.JsonProperty("DiffFileResourceId")]
         public string DiffFileResourceId{ get; set; }
 
         /// <summary>
         /// 对比任务备注，长度不能超过50个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 合同对比差异点总数。
         /// </summary>
-        [JsonProperty("TotalDiffCount")]
+        [Newtonsoft.Json.JsonProperty("TotalDiffCount")]
         public long? TotalDiffCount{ get; set; }
 
         /// <summary>
         /// 合同对比新增点数量。
         /// </summary>
-        [JsonProperty("AddDiffCount")]
+        [Newtonsoft.Json.JsonProperty("AddDiffCount")]
         public long? AddDiffCount{ get; set; }
 
         /// <summary>
         /// 合同对比修改点数量。
         /// </summary>
-        [JsonProperty("ChangeDiffCount")]
+        [Newtonsoft.Json.JsonProperty("ChangeDiffCount")]
         public long? ChangeDiffCount{ get; set; }
 
         /// <summary>
         /// 合同对比删除点数量。
         /// </summary>
-        [JsonProperty("DeleteDiffCount")]
+        [Newtonsoft.Json.JsonProperty("DeleteDiffCount")]
         public long? DeleteDiffCount{ get; set; }
 
         /// <summary>
         /// 提交人，提交此任务或请求的用户唯一标识。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 合同对比任务创建时间，时间戳。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 对比差异详情，请求参数ShowDetail为true时返回。
         /// </summary>
-        [JsonProperty("ComparisonDetail")]
+        [Newtonsoft.Json.JsonProperty("ComparisonDetail")]
         public ComparisonDetail[] ComparisonDetail{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

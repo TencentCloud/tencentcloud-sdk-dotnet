@@ -17,317 +17,315 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineDetail : AbstractModel
+    public class MachineDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent状态</p>
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// <p>Agent版本</p>
         /// </summary>
-        [JsonProperty("AgentVersion")]
+        [Newtonsoft.Json.JsonProperty("AgentVersion")]
         public string AgentVersion{ get; set; }
 
         /// <summary>
         /// <p>账号AppId</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>资产类型名称</p>
         /// </summary>
-        [JsonProperty("AssetTypeName")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeName")]
         public string AssetTypeName{ get; set; }
 
         /// <summary>
         /// <p>系统启动时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("BootTime")]
+        [Newtonsoft.Json.JsonProperty("BootTime")]
         public long? BootTime{ get; set; }
 
         /// <summary>
         /// <p>购买时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("BuyTime")]
+        [Newtonsoft.Json.JsonProperty("BuyTime")]
         public long? BuyTime{ get; set; }
 
         /// <summary>
         /// <p>云服务商</p>
         /// </summary>
-        [JsonProperty("CloudFromEnum")]
+        [Newtonsoft.Json.JsonProperty("CloudFromEnum")]
         public string CloudFromEnum{ get; set; }
 
         /// <summary>
         /// <p>云标签列表</p>
         /// </summary>
-        [JsonProperty("CloudTags")]
+        [Newtonsoft.Json.JsonProperty("CloudTags")]
         public Tags[] CloudTags{ get; set; }
 
         /// <summary>
         /// <p>内核版本</p>
         /// </summary>
-        [JsonProperty("CoreVersion")]
+        [Newtonsoft.Json.JsonProperty("CoreVersion")]
         public string CoreVersion{ get; set; }
 
         /// <summary>
         /// <p>CPU信息</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public string Cpu{ get; set; }
 
         /// <summary>
         /// <p>CPU负载</p>
         /// </summary>
-        [JsonProperty("CpuLoad")]
+        [Newtonsoft.Json.JsonProperty("CpuLoad")]
         public string CpuLoad{ get; set; }
 
         /// <summary>
         /// <p>CPU核数</p>
         /// </summary>
-        [JsonProperty("CpuSize")]
+        [Newtonsoft.Json.JsonProperty("CpuSize")]
         public ulong? CpuSize{ get; set; }
 
         /// <summary>
         /// <p>设备型号</p>
         /// </summary>
-        [JsonProperty("DeviceVersion")]
+        [Newtonsoft.Json.JsonProperty("DeviceVersion")]
         public string DeviceVersion{ get; set; }
 
         /// <summary>
         /// <p>磁盘分区信息</p>
         /// </summary>
-        [JsonProperty("Disks")]
+        [Newtonsoft.Json.JsonProperty("Disks")]
         public DiskPartitionInfo[] Disks{ get; set; }
 
         /// <summary>
         /// <p>到期时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>暴露状态</p>
         /// </summary>
-        [JsonProperty("ExposedStatus")]
+        [Newtonsoft.Json.JsonProperty("ExposedStatus")]
         public string ExposedStatus{ get; set; }
 
         /// <summary>
         /// <p>安装时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("InstallTime")]
+        [Newtonsoft.Json.JsonProperty("InstallTime")]
         public long? InstallTime{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>实例状态</p>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>内核版本</p>
         /// </summary>
-        [JsonProperty("KernelVersion")]
+        [Newtonsoft.Json.JsonProperty("KernelVersion")]
         public string KernelVersion{ get; set; }
 
         /// <summary>
         /// <p>最近一次在线时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("LatestLiveTime")]
+        [Newtonsoft.Json.JsonProperty("LatestLiveTime")]
         public long? LatestLiveTime{ get; set; }
 
         /// <summary>
         /// <p>最近一次离线时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("LatestOfflineTime")]
+        [Newtonsoft.Json.JsonProperty("LatestOfflineTime")]
         public long? LatestOfflineTime{ get; set; }
 
         /// <summary>
         /// <p>内网IP</p>
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// <p>主机名称</p>
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// <p>操作系统（云采集）</p>
         /// </summary>
-        [JsonProperty("MachineOs")]
+        [Newtonsoft.Json.JsonProperty("MachineOs")]
         public string MachineOs{ get; set; }
 
         /// <summary>
         /// <p>主机状态</p>
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
         /// <p>外网IP</p>
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// <p>内存大小(MB)</p>
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public ulong? MemSize{ get; set; }
 
         /// <summary>
         /// <p>内存使用率</p>
         /// </summary>
-        [JsonProperty("MemoryLoad")]
+        [Newtonsoft.Json.JsonProperty("MemoryLoad")]
         public string MemoryLoad{ get; set; }
 
         /// <summary>
         /// <p>网卡信息</p>
         /// </summary>
-        [JsonProperty("NetCards")]
+        [Newtonsoft.Json.JsonProperty("NetCards")]
         public NetworkCardInfo[] NetCards{ get; set; }
 
         /// <summary>
         /// <p>操作系统（端采集）</p>
         /// </summary>
-        [JsonProperty("OsByAgent")]
+        [Newtonsoft.Json.JsonProperty("OsByAgent")]
         public string OsByAgent{ get; set; }
 
         /// <summary>
         /// <p>付费模式</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>已防护天数</p>
         /// </summary>
-        [JsonProperty("ProtectDays")]
+        [Newtonsoft.Json.JsonProperty("ProtectDays")]
         public ulong? ProtectDays{ get; set; }
 
         /// <summary>
         /// <p>防护类型</p>
         /// </summary>
-        [JsonProperty("ProtectType")]
+        [Newtonsoft.Json.JsonProperty("ProtectType")]
         public string ProtectType{ get; set; }
 
         /// <summary>
         /// <p>主机唯一标识</p>
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// <p>地域信息</p>
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>序列号</p>
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// <p>资产标签列表</p>
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public MiniTagItem[] TagItems{ get; set; }
 
         /// <summary>
         /// <p>标签修改信息</p>
         /// </summary>
-        [JsonProperty("TagModifyInfo")]
+        [Newtonsoft.Json.JsonProperty("TagModifyInfo")]
         public AssetTagModifyAssetItem TagModifyInfo{ get; set; }
 
         /// <summary>
         /// <p>Agent唯一标识</p>
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// <p>VPC CIDR</p>
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// <p>VPC ID</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>VPC名称</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>主机节点类型</p><p>枚举值：</p><ul><li>NONE： 主机节点</li><li>CLUSTER： 集群节点</li><li>CONTAINER： 容器节点</li></ul>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>容器防护状态</p><p>枚举值：</p><ul><li>Enabled： 开启防护</li><li>Disabled： 关闭防护</li><li>Unknown： 未知</li></ul>
         /// </summary>
-        [JsonProperty("ContainerDefendStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerDefendStatus")]
         public string ContainerDefendStatus{ get; set; }
 
         /// <summary>
         /// <p>集群签证md5</p>
         /// </summary>
-        [JsonProperty("ClusterCaMd5")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMd5")]
         public string ClusterCaMd5{ get; set; }
 
         /// <summary>
         /// <p>容器环境信息</p>
         /// </summary>
-        [JsonProperty("ContainerEnvInfo")]
+        [Newtonsoft.Json.JsonProperty("ContainerEnvInfo")]
         public ContainerEnvInfo ContainerEnvInfo{ get; set; }
 
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupPolicySet : AbstractModel
+    public class SecurityGroupPolicySet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全组规则当前版本。用户每次更新安全规则版本会自动加1，防止更新的路由规则已过期，不填不考虑冲突。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 出站规则。
         /// </summary>
-        [JsonProperty("Egress")]
+        [Newtonsoft.Json.JsonProperty("Egress")]
         public SecurityGroupPolicy[] Egress{ get; set; }
 
         /// <summary>
         /// 入站规则。
         /// </summary>
-        [JsonProperty("Ingress")]
+        [Newtonsoft.Json.JsonProperty("Ingress")]
         public SecurityGroupPolicy[] Ingress{ get; set; }
 
         /// <summary>
         /// 安全组策略条目统计。只用于出参。
         /// </summary>
-        [JsonProperty("PolicyStatistics")]
+        [Newtonsoft.Json.JsonProperty("PolicyStatistics")]
         public PolicyStatistics PolicyStatistics{ get; set; }
 
 

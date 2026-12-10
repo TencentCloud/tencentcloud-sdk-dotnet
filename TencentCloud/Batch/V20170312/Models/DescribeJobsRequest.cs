@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobsRequest : AbstractModel
+    public class DescribeJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作业ID列表，与Filters参数不能同时指定。
         /// </summary>
-        [JsonProperty("JobIds")]
+        [Newtonsoft.Json.JsonProperty("JobIds")]
         public string[] JobIds{ get; set; }
 
         /// <summary>
@@ -51,19 +49,19 @@ namespace TencentCloud.Batch.V20170312.Models
         /// <li> tag:tag-key - String - 是否必填：否 -（过滤条件）按照标签键值对进行过滤。 tag-key使用具体的标签键进行替换。</li>
         /// 与JobIds参数不能同时指定。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回job数量限制，最大值: 100，默认值: 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

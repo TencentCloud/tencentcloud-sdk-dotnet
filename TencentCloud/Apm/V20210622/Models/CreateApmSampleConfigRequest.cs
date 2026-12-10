@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApmSampleConfigRequest : AbstractModel
+    public class CreateApmSampleConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务系统ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 采样率
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
         /// 应用名
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 采样规则名
         /// </summary>
-        [JsonProperty("SampleName")]
+        [Newtonsoft.Json.JsonProperty("SampleName")]
         public string SampleName{ get; set; }
 
         /// <summary>
         /// 采样Tags
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public APMKVItem[] Tags{ get; set; }
 
         /// <summary>
         /// 接口名
         /// </summary>
-        [JsonProperty("OperationName")]
+        [Newtonsoft.Json.JsonProperty("OperationName")]
         public string OperationName{ get; set; }
 
         /// <summary>
         /// 0=精确匹配（默认）；1=前缀匹配；2=后缀匹配
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public long? OperationType{ get; set; }
 
 

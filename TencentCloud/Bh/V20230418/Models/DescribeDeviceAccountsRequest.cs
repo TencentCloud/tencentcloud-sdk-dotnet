@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceAccountsRequest : AbstractModel
+    public class DescribeDeviceAccountsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数
         /// </summary>
-        [JsonProperty("IdSet")]
+        [Newtonsoft.Json.JsonProperty("IdSet")]
         public ulong?[] IdSet{ get; set; }
 
         /// <summary>
         /// 主机账号名，模糊查询，不能单独出现，必须于DeviceId一起提交
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// 主机ID，未使用IdSet时必须携带
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public ulong? DeviceId{ get; set; }
 
         /// <summary>
         /// 分页偏移位置，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页条目数量，默认20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

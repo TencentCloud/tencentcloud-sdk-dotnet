@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Speakers : AbstractModel
+    public class Speakers : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>角色唯一标识</p>
         /// </summary>
-        [JsonProperty("SpeakerId")]
+        [Newtonsoft.Json.JsonProperty("SpeakerId")]
         public string SpeakerId{ get; set; }
 
         /// <summary>
         /// <p>绑定的音色 ID</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>性别：male / female，默认 male</p>
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// <p>年龄段：child / teenager / youth / middle_aged/ senior，默认 youth</p>
         /// </summary>
-        [JsonProperty("AgeGroup")]
+        [Newtonsoft.Json.JsonProperty("AgeGroup")]
         public string AgeGroup{ get; set; }
 
         /// <summary>
         /// <p>角色描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>角色人名术语表</p>
         /// </summary>
-        [JsonProperty("NameTerms")]
+        [Newtonsoft.Json.JsonProperty("NameTerms")]
         public TermBase[] NameTerms{ get; set; }
 
 

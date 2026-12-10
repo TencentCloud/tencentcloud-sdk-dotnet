@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterFwPreAccessCheckStage : AbstractModel
+    public class ClusterFwPreAccessCheckStage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检查项 key，与发起检查接口返回的 CheckItems[].Stage 一一对应
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public string Stage{ get; set; }
 
         /// <summary>
         /// 该检查项状态，0：进行中，1：通过，2：失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 失败时的错误码（仅 Status=2 时有值）
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// 失败时的具体错误信息（仅 Status=2 时有值）
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyPresentationRequest : AbstractModel
+    public class VerifyPresentationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VP持有人的did标识
         /// </summary>
-        [JsonProperty("Did")]
+        [Newtonsoft.Json.JsonProperty("Did")]
         public string Did{ get; set; }
 
         /// <summary>
         /// 可验证表达内容
         /// </summary>
-        [JsonProperty("PresentationData")]
+        [Newtonsoft.Json.JsonProperty("PresentationData")]
         public string PresentationData{ get; set; }
 
         /// <summary>
         /// DID应用id
         /// </summary>
-        [JsonProperty("DAPId")]
+        [Newtonsoft.Json.JsonProperty("DAPId")]
         public ulong? DAPId{ get; set; }
 
         /// <summary>
         /// 随机验证码
         /// </summary>
-        [JsonProperty("VerifyCode")]
+        [Newtonsoft.Json.JsonProperty("VerifyCode")]
         public string VerifyCode{ get; set; }
 
 

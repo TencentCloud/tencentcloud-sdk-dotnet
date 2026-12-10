@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRemoteDisksRequest : AbstractModel
+    public class DescribeRemoteDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>过滤条件。此参数不支持与 RemoteDiskIds 同时指定。</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

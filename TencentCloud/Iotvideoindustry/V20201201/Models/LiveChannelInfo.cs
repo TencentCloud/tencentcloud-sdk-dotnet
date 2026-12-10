@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveChannelInfo : AbstractModel
+    public class LiveChannelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 频道ID
         /// </summary>
-        [JsonProperty("LiveChannelId")]
+        [Newtonsoft.Json.JsonProperty("LiveChannelId")]
         public string LiveChannelId{ get; set; }
 
         /// <summary>
         /// 频道名称
         /// </summary>
-        [JsonProperty("LiveChannelName")]
+        [Newtonsoft.Json.JsonProperty("LiveChannelName")]
         public string LiveChannelName{ get; set; }
 
         /// <summary>
         /// 频道类型
         /// </summary>
-        [JsonProperty("LiveChannelType")]
+        [Newtonsoft.Json.JsonProperty("LiveChannelType")]
         public long? LiveChannelType{ get; set; }
 
         /// <summary>
         /// 通道直播状态：1: 未推流，2: 推流中
         /// </summary>
-        [JsonProperty("LiveStatus")]
+        [Newtonsoft.Json.JsonProperty("LiveStatus")]
         public long? LiveStatus{ get; set; }
 
         /// <summary>
         /// 推流地址
         /// </summary>
-        [JsonProperty("PushStreamAddress")]
+        [Newtonsoft.Json.JsonProperty("PushStreamAddress")]
         public string PushStreamAddress{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

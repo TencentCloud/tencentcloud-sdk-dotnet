@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCPolicy : AbstractModel
+    public class CCPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 匹配模式，取值[matching(匹配模式), speedlimit(限速模式)]
         /// </summary>
-        [JsonProperty("Smode")]
+        [Newtonsoft.Json.JsonProperty("Smode")]
         public string Smode{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("SetId")]
+        [Newtonsoft.Json.JsonProperty("SetId")]
         public string SetId{ get; set; }
 
         /// <summary>
         /// 每分钟限制的次数
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public ulong? Frequency{ get; set; }
 
         /// <summary>
         /// 执行策略模式，拦截或者验证码，取值[alg（验证码）, drop（拦截）]
         /// </summary>
-        [JsonProperty("ExeMode")]
+        [Newtonsoft.Json.JsonProperty("ExeMode")]
         public string ExeMode{ get; set; }
 
         /// <summary>
         /// 生效开关
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public ulong? Switch{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 规则列表
         /// </summary>
-        [JsonProperty("RuleList")]
+        [Newtonsoft.Json.JsonProperty("RuleList")]
         public CCRule[] RuleList{ get; set; }
 
         /// <summary>
         /// IP列表，如果不填时，请传空数组但不能为null；
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
         /// <summary>
         /// cc防护类型，取值[http，https]
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 可选字段，表示HTTPS的CC防护域名对应的转发规则ID;
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// HTTPS的CC防护域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

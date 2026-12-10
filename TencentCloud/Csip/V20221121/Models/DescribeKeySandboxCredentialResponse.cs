@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKeySandboxCredentialResponse : AbstractModel
+    public class DescribeKeySandboxCredentialResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 凭证ID
         /// </summary>
-        [JsonProperty("CredentialId")]
+        [Newtonsoft.Json.JsonProperty("CredentialId")]
         public string CredentialId{ get; set; }
 
         /// <summary>
         /// 凭证名称
         /// </summary>
-        [JsonProperty("CredentialName")]
+        [Newtonsoft.Json.JsonProperty("CredentialName")]
         public string CredentialName{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// access：常规密钥
         /// sts：STS临时密钥
         /// </summary>
-        [JsonProperty("CredentialType")]
+        [Newtonsoft.Json.JsonProperty("CredentialType")]
         public string CredentialType{ get; set; }
 
         /// <summary>
         /// 生效机器范围
         /// </summary>
-        [JsonProperty("CredentialEffectScope")]
+        [Newtonsoft.Json.JsonProperty("CredentialEffectScope")]
         public CredentialEffectScope CredentialEffectScope{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 补充说明：Key为原文，Value为打码后的值（保留前3后4位，中间用***替代）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Access")]
+        [Newtonsoft.Json.JsonProperty("Access")]
         public AccessCredentialOutput[] Access{ get; set; }
 
         /// <summary>
@@ -64,27 +62,27 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 补充说明：System为原文，SecretID和SecretKey为打码后的值（保留前3后4位，中间用***替代）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("STS")]
+        [Newtonsoft.Json.JsonProperty("STS")]
         public STSCredentialOutput STS{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

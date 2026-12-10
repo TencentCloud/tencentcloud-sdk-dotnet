@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CMEExportInfo : AbstractModel
+    public class CMEExportInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导出媒体归属，个人或团队。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public Entity Owner{ get; set; }
 
         /// <summary>
         /// 导出的媒体名称，不得超过30个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 导出的媒体信息，不得超过50个字符。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 导出的媒体分类路径，长度不能超过15字符。不存在默认创建。
         /// </summary>
-        [JsonProperty("ClassPath")]
+        [Newtonsoft.Json.JsonProperty("ClassPath")]
         public string ClassPath{ get; set; }
 
         /// <summary>
         /// 导出的媒体标签，单个标签不得超过10个字符。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public string[] TagSet{ get; set; }
 
         /// <summary>
         /// 第三方平台发布信息列表。暂未正式对外，请勿使用。
         /// </summary>
-        [JsonProperty("ThirdPartyPublishInfos")]
+        [Newtonsoft.Json.JsonProperty("ThirdPartyPublishInfos")]
         public ThirdPartyPublishInfo[] ThirdPartyPublishInfos{ get; set; }
 
 

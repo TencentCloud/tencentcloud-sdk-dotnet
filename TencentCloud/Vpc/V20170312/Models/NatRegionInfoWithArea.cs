@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatRegionInfoWithArea : AbstractModel
+    public class NatRegionInfoWithArea : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域ID，如：ap-guangzhou。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

@@ -17,184 +17,182 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodePool : AbstractModel
+    public class NodePool : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NodePoolId 资源池id
         /// </summary>
-        [JsonProperty("NodePoolId")]
+        [Newtonsoft.Json.JsonProperty("NodePoolId")]
         public string NodePoolId{ get; set; }
 
         /// <summary>
         /// Name 资源池名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// ClusterInstanceId 集群实例id
         /// </summary>
-        [JsonProperty("ClusterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ClusterInstanceId")]
         public string ClusterInstanceId{ get; set; }
 
         /// <summary>
         /// LifeState 状态，当前节点池生命周期状态包括：creating，normal，updating，deleting，deleted
         /// </summary>
-        [JsonProperty("LifeState")]
+        [Newtonsoft.Json.JsonProperty("LifeState")]
         public string LifeState{ get; set; }
 
         /// <summary>
         /// LaunchConfigurationId 配置
         /// </summary>
-        [JsonProperty("LaunchConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationId")]
         public string LaunchConfigurationId{ get; set; }
 
         /// <summary>
         /// AutoscalingGroupId 分组id
         /// </summary>
-        [JsonProperty("AutoscalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoscalingGroupId")]
         public string AutoscalingGroupId{ get; set; }
 
         /// <summary>
         /// Labels 标签
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// Taints 污点标记
         /// </summary>
-        [JsonProperty("Taints")]
+        [Newtonsoft.Json.JsonProperty("Taints")]
         public Taint[] Taints{ get; set; }
 
         /// <summary>
         /// 节点 Annotation 列表
         /// </summary>
-        [JsonProperty("Annotations")]
+        [Newtonsoft.Json.JsonProperty("Annotations")]
         public AnnotationValue[] Annotations{ get; set; }
 
         /// <summary>
         /// NodeCountSummary 节点列表
         /// </summary>
-        [JsonProperty("NodeCountSummary")]
+        [Newtonsoft.Json.JsonProperty("NodeCountSummary")]
         public NodeCountSummary NodeCountSummary{ get; set; }
 
         /// <summary>
         /// 状态信息
         /// </summary>
-        [JsonProperty("AutoscalingGroupStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoscalingGroupStatus")]
         public string AutoscalingGroupStatus{ get; set; }
 
         /// <summary>
         /// 最大节点数量
         /// </summary>
-        [JsonProperty("MaxNodesNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodesNum")]
         public long? MaxNodesNum{ get; set; }
 
         /// <summary>
         /// 最小节点数量
         /// </summary>
-        [JsonProperty("MinNodesNum")]
+        [Newtonsoft.Json.JsonProperty("MinNodesNum")]
         public long? MinNodesNum{ get; set; }
 
         /// <summary>
         /// 期望的节点数量
         /// </summary>
-        [JsonProperty("DesiredNodesNum")]
+        [Newtonsoft.Json.JsonProperty("DesiredNodesNum")]
         public long? DesiredNodesNum{ get; set; }
 
         /// <summary>
         /// 运行时描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuntimeConfig")]
+        [Newtonsoft.Json.JsonProperty("RuntimeConfig")]
         public RuntimeConfig RuntimeConfig{ get; set; }
 
         /// <summary>
         /// 节点池osName
         /// </summary>
-        [JsonProperty("NodePoolOs")]
+        [Newtonsoft.Json.JsonProperty("NodePoolOs")]
         public string NodePoolOs{ get; set; }
 
         /// <summary>
         /// 容器的镜像版本，"DOCKER_CUSTOMIZE"(容器定制版),"GENERAL"(普通版本，默认值)
         /// </summary>
-        [JsonProperty("OsCustomizeType")]
+        [Newtonsoft.Json.JsonProperty("OsCustomizeType")]
         public string OsCustomizeType{ get; set; }
 
         /// <summary>
         /// 镜像id
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 集群属于节点podCIDR大小自定义模式时，节点池需要带上pod数量属性
         /// </summary>
-        [JsonProperty("DesiredPodNum")]
+        [Newtonsoft.Json.JsonProperty("DesiredPodNum")]
         public long? DesiredPodNum{ get; set; }
 
         /// <summary>
         /// 用户自定义脚本
         /// </summary>
-        [JsonProperty("UserScript")]
+        [Newtonsoft.Json.JsonProperty("UserScript")]
         public string UserScript{ get; set; }
 
         /// <summary>
         /// 资源标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 删除保护开关
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
         /// <summary>
         /// 节点配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraArgs")]
+        [Newtonsoft.Json.JsonProperty("ExtraArgs")]
         public InstanceExtraArgs ExtraArgs{ get; set; }
 
         /// <summary>
         /// GPU驱动相关参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GPUArgs")]
+        [Newtonsoft.Json.JsonProperty("GPUArgs")]
         public GPUArgs GPUArgs{ get; set; }
 
         /// <summary>
         /// dockerd --graph 指定值, 默认为 /var/lib/docker
         /// </summary>
-        [JsonProperty("DockerGraphPath")]
+        [Newtonsoft.Json.JsonProperty("DockerGraphPath")]
         public string DockerGraphPath{ get; set; }
 
         /// <summary>
         /// 多盘数据盘挂载信息：新建节点时请确保购买CVM的参数传递了购买多个数据盘的信息，如CreateClusterInstances API的RunInstancesPara下的DataDisks也需要设置购买多个数据盘, 具体可以参考CreateClusterInstances接口的添加集群节点(多块数据盘)样例；添加已有节点时，请确保填写的分区信息在节点上真实存在
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DataDisk[] DataDisks{ get; set; }
 
         /// <summary>
         /// 是否不可调度
         /// </summary>
-        [JsonProperty("Unschedulable")]
+        [Newtonsoft.Json.JsonProperty("Unschedulable")]
         public long? Unschedulable{ get; set; }
 
         /// <summary>
         /// 用户自定义脚本,在UserScript前执行
         /// </summary>
-        [JsonProperty("PreStartUserScript")]
+        [Newtonsoft.Json.JsonProperty("PreStartUserScript")]
         public string PreStartUserScript{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EsRecordMapping : AbstractModel
+    public class EsRecordMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// es 索引成员名称
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
         /// <summary>
         /// 消息字段名称
         /// </summary>
-        [JsonProperty("JsonKey")]
+        [Newtonsoft.Json.JsonProperty("JsonKey")]
         public string JsonKey{ get; set; }
 
 

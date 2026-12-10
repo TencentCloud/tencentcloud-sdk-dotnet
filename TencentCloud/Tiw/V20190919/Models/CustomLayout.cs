@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomLayout : AbstractModel
+    public class CustomLayout : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 混流画布参数
         /// </summary>
-        [JsonProperty("Canvas")]
+        [Newtonsoft.Json.JsonProperty("Canvas")]
         public Canvas Canvas{ get; set; }
 
         /// <summary>
         /// 流布局参数，每路流的布局不能超出画布区域
         /// </summary>
-        [JsonProperty("InputStreamList")]
+        [Newtonsoft.Json.JsonProperty("InputStreamList")]
         public StreamLayout[] InputStreamList{ get; set; }
 
 

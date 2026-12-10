@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WeeklyReportBruteAttack : AbstractModel
+    public class WeeklyReportBruteAttack : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机IP。
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// 被破解用户名。
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// 源IP。
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string SrcIp{ get; set; }
 
         /// <summary>
         /// 尝试次数。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 攻击时间。
         /// </summary>
-        [JsonProperty("AttackTime")]
+        [Newtonsoft.Json.JsonProperty("AttackTime")]
         public string AttackTime{ get; set; }
 
 

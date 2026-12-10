@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationMessageExtraInfo : AbstractModel
+    public class ConversationMessageExtraInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>智能体图标</p>
         /// </summary>
-        [JsonProperty("AgentIcon")]
+        [Newtonsoft.Json.JsonProperty("AgentIcon")]
         public string AgentIcon{ get; set; }
 
         /// <summary>
         /// <p>智能体名称</p>
         /// </summary>
-        [JsonProperty("AgentName")]
+        [Newtonsoft.Json.JsonProperty("AgentName")]
         public string AgentName{ get; set; }
 
         /// <summary>
         /// <p>消息处理耗时</p>
         /// </summary>
-        [JsonProperty("Elapsed")]
+        [Newtonsoft.Json.JsonProperty("Elapsed")]
         public string Elapsed{ get; set; }
 
         /// <summary>
         /// <p>父消息 ID</p>
         /// </summary>
-        [JsonProperty("ParentMessageId")]
+        [Newtonsoft.Json.JsonProperty("ParentMessageId")]
         public string ParentMessageId{ get; set; }
 
         /// <summary>
         /// <p>关联记录 ID</p>
         /// </summary>
-        [JsonProperty("RelatedRecordId")]
+        [Newtonsoft.Json.JsonProperty("RelatedRecordId")]
         public string RelatedRecordId{ get; set; }
 
         /// <summary>
         /// <p>消息处理开始时间戳（毫秒）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>工具图标</p>
         /// </summary>
-        [JsonProperty("ToolIcon")]
+        [Newtonsoft.Json.JsonProperty("ToolIcon")]
         public string ToolIcon{ get; set; }
 
         /// <summary>
         /// <p>工具名称</p>
         /// </summary>
-        [JsonProperty("ToolName")]
+        [Newtonsoft.Json.JsonProperty("ToolName")]
         public string ToolName{ get; set; }
 
         /// <summary>
         /// <p>Trace ID</p>
         /// </summary>
-        [JsonProperty("TraceId")]
+        [Newtonsoft.Json.JsonProperty("TraceId")]
         public string TraceId{ get; set; }
 
         /// <summary>
         /// <p>是否可以反馈</p>
         /// </summary>
-        [JsonProperty("CanFeedback")]
+        [Newtonsoft.Json.JsonProperty("CanFeedback")]
         public bool? CanFeedback{ get; set; }
 
         /// <summary>
         /// <p>是否可以点赞点踩</p>
         /// </summary>
-        [JsonProperty("CanRate")]
+        [Newtonsoft.Json.JsonProperty("CanRate")]
         public bool? CanRate{ get; set; }
 
         /// <summary>
         /// <p>命令执行信息</p>
         /// </summary>
-        [JsonProperty("CommandExecutionInfo")]
+        [Newtonsoft.Json.JsonProperty("CommandExecutionInfo")]
         public CommandExecutionInfo[] CommandExecutionInfo{ get; set; }
 
         /// <summary>
         /// <p>消息处理开始时间戳（毫秒）</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>是否已读</p>
         /// </summary>
-        [JsonProperty("HasRead")]
+        [Newtonsoft.Json.JsonProperty("HasRead")]
         public bool? HasRead{ get; set; }
 
         /// <summary>
         /// <p>是否大模型生成</p>
         /// </summary>
-        [JsonProperty("IsModelGenerated")]
+        [Newtonsoft.Json.JsonProperty("IsModelGenerated")]
         public bool? IsModelGenerated{ get; set; }
 
         /// <summary>
         /// <p>是否是子 Agent 的消息</p>
         /// </summary>
-        [JsonProperty("IsSubAgent")]
+        [Newtonsoft.Json.JsonProperty("IsSubAgent")]
         public bool? IsSubAgent{ get; set; }
 
         /// <summary>
         /// <p>是否是 Agent Team 模式下的 teammate 成员</p>
         /// </summary>
-        [JsonProperty("IsTeammate")]
+        [Newtonsoft.Json.JsonProperty("IsTeammate")]
         public bool? IsTeammate{ get; set; }
 
         /// <summary>
         /// <p>用户反馈标签列表</p>
         /// </summary>
-        [JsonProperty("ReasonList")]
+        [Newtonsoft.Json.JsonProperty("ReasonList")]
         public string[] ReasonList{ get; set; }
 
         /// <summary>
         /// <p>回复方式</p>
         /// </summary>
-        [JsonProperty("ReplyMethod")]
+        [Newtonsoft.Json.JsonProperty("ReplyMethod")]
         public long? ReplyMethod{ get; set; }
 
         /// <summary>
         /// <p>用户打分</p>
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// <p>子 Agent 运行 Id</p>
         /// </summary>
-        [JsonProperty("SubAgentRunId")]
+        [Newtonsoft.Json.JsonProperty("SubAgentRunId")]
         public string SubAgentRunId{ get; set; }
 
         /// <summary>
         /// <p>子 Agent 线程 ID</p>
         /// </summary>
-        [JsonProperty("SubAgentThreadId")]
+        [Newtonsoft.Json.JsonProperty("SubAgentThreadId")]
         public string SubAgentThreadId{ get; set; }
 
         /// <summary>
         /// <p>Agent Team 模式下的 teammate 名称</p>
         /// </summary>
-        [JsonProperty("TeammateName")]
+        [Newtonsoft.Json.JsonProperty("TeammateName")]
         public string TeammateName{ get; set; }
 
         /// <summary>
         /// <p>工作流节点名称</p>
         /// </summary>
-        [JsonProperty("WorkflowNodeName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowNodeName")]
         public string WorkflowNodeName{ get; set; }
 
         /// <summary>
         /// <p>工具描述</p>
         /// </summary>
-        [JsonProperty("ToolDescription")]
+        [Newtonsoft.Json.JsonProperty("ToolDescription")]
         public string ToolDescription{ get; set; }
 
 

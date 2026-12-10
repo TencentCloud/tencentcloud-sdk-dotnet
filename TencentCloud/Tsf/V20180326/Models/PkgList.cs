@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PkgList : AbstractModel
+    public class PkgList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 程序包总量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 程序包信息列表
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public PkgInfo[] Content{ get; set; }
 
         /// <summary>
         /// 程序包仓库id
         /// </summary>
-        [JsonProperty("RepositoryId")]
+        [Newtonsoft.Json.JsonProperty("RepositoryId")]
         public string RepositoryId{ get; set; }
 
         /// <summary>
         /// 程序包仓库类型
         /// </summary>
-        [JsonProperty("RepositoryType")]
+        [Newtonsoft.Json.JsonProperty("RepositoryType")]
         public string RepositoryType{ get; set; }
 
         /// <summary>
         /// 程序包仓库名称
         /// </summary>
-        [JsonProperty("RepositoryName")]
+        [Newtonsoft.Json.JsonProperty("RepositoryName")]
         public string RepositoryName{ get; set; }
 
 

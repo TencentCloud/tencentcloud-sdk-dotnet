@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoadBalancerRequest : AbstractModel
+    public class ModifyLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 负载均衡实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称，可输入 1-200 个字符，允许字符为 a-z，A-Z，0-9，_，-。不填写表示维持原有配置。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 源站组列表及其对应的容灾调度优先级。详情请参考 [快速创建负载均衡实例](https://cloud.tencent.com/document/product/1552/104223) 中的示例场景。不填写表示维持原有配置。
         /// </summary>
-        [JsonProperty("OriginGroups")]
+        [Newtonsoft.Json.JsonProperty("OriginGroups")]
         public OriginGroupInLoadBalancer[] OriginGroups{ get; set; }
 
         /// <summary>
         /// 健康检查策略。详情请参考 [健康检查策略介绍](https://cloud.tencent.com/document/product/1552/104228)。不填写表示维持原有配置。
         /// </summary>
-        [JsonProperty("HealthChecker")]
+        [Newtonsoft.Json.JsonProperty("HealthChecker")]
         public HealthChecker HealthChecker{ get; set; }
 
         /// <summary>
         /// 源站组间的流量调度策略，取值有：
         /// <li>Pritory：按优先级顺序进行故障转移 。</li>不填写表示维持原有配置。
         /// </summary>
-        [JsonProperty("SteeringPolicy")]
+        [Newtonsoft.Json.JsonProperty("SteeringPolicy")]
         public string SteeringPolicy{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>OtherOriginGroup：单次请求失败后，请求优先重试下一优先级源站组；</li>
         /// <li>OtherRecordInOriginGroup：单次请求失败后，请求优先重试同源站组内的其他源站。</li>不填写表示维持原有配置。
         /// </summary>
-        [JsonProperty("FailoverPolicy")]
+        [Newtonsoft.Json.JsonProperty("FailoverPolicy")]
         public string FailoverPolicy{ get; set; }
 
 

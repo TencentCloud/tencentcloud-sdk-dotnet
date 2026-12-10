@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryDataRepositoryBandwidthResponse : AbstractModel
+    public class QueryDataRepositoryBandwidthResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据流动带宽, 单位MB/s
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// 带宽状态。1:待扩容;2:运行中;3:扩容中
         /// </summary>
-        [JsonProperty("BandwidthStatus")]
+        [Newtonsoft.Json.JsonProperty("BandwidthStatus")]
         public ulong? BandwidthStatus{ get; set; }
 
         /// <summary>
         /// 能设置的最小带宽, 单位MB/s
         /// </summary>
-        [JsonProperty("MinBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MinBandwidth")]
         public ulong? MinBandwidth{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

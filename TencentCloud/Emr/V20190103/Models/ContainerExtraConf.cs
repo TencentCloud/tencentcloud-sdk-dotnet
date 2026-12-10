@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerExtraConf : AbstractModel
+    public class ContainerExtraConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>计算作业代理访问类型，如Spark作业和RayCluster UI；不填写默认使用Internal</p><p>枚举值：</p><ul><li>Internal： 使用内网LB代理访问</li><li>Public： 使用公网LB代理访问</li><li>None： 不创建LB代理访问</li></ul>
         /// </summary>
-        [JsonProperty("JobAccessProxyType")]
+        [Newtonsoft.Json.JsonProperty("JobAccessProxyType")]
         public string JobAccessProxyType{ get; set; }
 
 

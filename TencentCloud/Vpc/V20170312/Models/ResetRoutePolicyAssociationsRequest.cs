@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetRoutePolicyAssociationsRequest : AbstractModel
+    public class ResetRoutePolicyAssociationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由表实例ID，例如：rtb-azd4dt1c。
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// 路由策略绑定对象（RoutePolicyAssociation）列表。注意：路由策略绑定中的路由表实例ID（RouteTableId）需要和该接口的RouteTableId参数保持一致（也就是该接口只支持修改同一个路由表实例下的路有策略绑定关系及优先级）。
         /// </summary>
-        [JsonProperty("RoutePolicyAssociationSet")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyAssociationSet")]
         public RoutePolicyAssociation[] RoutePolicyAssociationSet{ get; set; }
 
 

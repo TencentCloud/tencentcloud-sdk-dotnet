@@ -17,215 +17,213 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataBridgeUrlV2Request : AbstractModel
+    public class DescribeDataBridgeUrlV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// pagepv：性能视图，allcount：性能视图，falls：页面加载瀑布图，samp：首屏时间，day：14天数据，nettype：网络/平台视图，performance：页面性能TOP视图，version/platform/isp/region/device/browser/ext1/ext2/ext3/ret/status/from/url/env/：ISP视图/地区视图/浏览器视图等
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 日志等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 运营商
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public string Isp{ get; set; }
 
         /// <summary>
         /// 地区
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 网络类型
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// 平台
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 机型
         /// </summary>
-        [JsonProperty("Device")]
+        [Newtonsoft.Json.JsonProperty("Device")]
         public string Device{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("VersionNum")]
+        [Newtonsoft.Json.JsonProperty("VersionNum")]
         public string VersionNum{ get; set; }
 
         /// <summary>
         /// 自定义1
         /// </summary>
-        [JsonProperty("ExtFirst")]
+        [Newtonsoft.Json.JsonProperty("ExtFirst")]
         public string ExtFirst{ get; set; }
 
         /// <summary>
         /// 自定义2
         /// </summary>
-        [JsonProperty("ExtSecond")]
+        [Newtonsoft.Json.JsonProperty("ExtSecond")]
         public string ExtSecond{ get; set; }
 
         /// <summary>
         /// 自定义3
         /// </summary>
-        [JsonProperty("ExtThird")]
+        [Newtonsoft.Json.JsonProperty("ExtThird")]
         public string ExtThird{ get; set; }
 
         /// <summary>
         /// 是否海外
         /// </summary>
-        [JsonProperty("IsAbroad")]
+        [Newtonsoft.Json.JsonProperty("IsAbroad")]
         public string IsAbroad{ get; set; }
 
         /// <summary>
         /// 浏览器
         /// </summary>
-        [JsonProperty("Browser")]
+        [Newtonsoft.Json.JsonProperty("Browser")]
         public string Browser{ get; set; }
 
         /// <summary>
         /// 操作系统
         /// </summary>
-        [JsonProperty("Os")]
+        [Newtonsoft.Json.JsonProperty("Os")]
         public string Os{ get; set; }
 
         /// <summary>
         /// 浏览器引擎
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// 品牌
         /// </summary>
-        [JsonProperty("Brand")]
+        [Newtonsoft.Json.JsonProperty("Brand")]
         public string Brand{ get; set; }
 
         /// <summary>
         /// 来源页面
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// 耗时计算方式
         /// </summary>
-        [JsonProperty("CostType")]
+        [Newtonsoft.Json.JsonProperty("CostType")]
         public string CostType{ get; set; }
 
         /// <summary>
         /// 环境变量
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
         /// url名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// http状态码
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// retcode
         /// </summary>
-        [JsonProperty("Ret")]
+        [Newtonsoft.Json.JsonProperty("Ret")]
         public string Ret{ get; set; }
 
         /// <summary>
         /// 网络状态
         /// </summary>
-        [JsonProperty("NetStatus")]
+        [Newtonsoft.Json.JsonProperty("NetStatus")]
         public string NetStatus{ get; set; }
 
         /// <summary>
         /// 自定义4
         /// </summary>
-        [JsonProperty("ExtFourth")]
+        [Newtonsoft.Json.JsonProperty("ExtFourth")]
         public string ExtFourth{ get; set; }
 
         /// <summary>
         /// 自定义5
         /// </summary>
-        [JsonProperty("ExtFifth")]
+        [Newtonsoft.Json.JsonProperty("ExtFifth")]
         public string ExtFifth{ get; set; }
 
         /// <summary>
         /// 自定义6
         /// </summary>
-        [JsonProperty("ExtSixth")]
+        [Newtonsoft.Json.JsonProperty("ExtSixth")]
         public string ExtSixth{ get; set; }
 
         /// <summary>
         /// 自定义7
         /// </summary>
-        [JsonProperty("ExtSeventh")]
+        [Newtonsoft.Json.JsonProperty("ExtSeventh")]
         public string ExtSeventh{ get; set; }
 
         /// <summary>
         /// 自定义8
         /// </summary>
-        [JsonProperty("ExtEighth")]
+        [Newtonsoft.Json.JsonProperty("ExtEighth")]
         public string ExtEighth{ get; set; }
 
         /// <summary>
         /// 自定义9
         /// </summary>
-        [JsonProperty("ExtNinth")]
+        [Newtonsoft.Json.JsonProperty("ExtNinth")]
         public string ExtNinth{ get; set; }
 
         /// <summary>
         /// 自定义10
         /// </summary>
-        [JsonProperty("ExtTenth")]
+        [Newtonsoft.Json.JsonProperty("ExtTenth")]
         public string ExtTenth{ get; set; }
 
         /// <summary>
         /// 时间段
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public string Granularity{ get; set; }
 
 

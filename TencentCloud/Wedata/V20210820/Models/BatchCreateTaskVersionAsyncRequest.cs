@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchCreateTaskVersionAsyncRequest : AbstractModel
+    public class BatchCreateTaskVersionAsyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务信息</p>
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public BatchCreateTaskVersionDTO[] Tasks{ get; set; }
 
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>是否自动运行</p>
         /// </summary>
-        [JsonProperty("AutoRun")]
+        [Newtonsoft.Json.JsonProperty("AutoRun")]
         public bool? AutoRun{ get; set; }
 
         /// <summary>
         /// <p>告警方式:email-邮件;sms-短信;wecom-企业微信</p>
         /// </summary>
-        [JsonProperty("AlarmWays")]
+        [Newtonsoft.Json.JsonProperty("AlarmWays")]
         public string AlarmWays{ get; set; }
 
         /// <summary>
         /// <p>告警对象:1-项目管理员，2-任务责任人</p>
         /// </summary>
-        [JsonProperty("AlarmRecipientTypes")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientTypes")]
         public string AlarmRecipientTypes{ get; set; }
 
         /// <summary>
         /// <p>是否需要校验父任务已经提交到调度</p>
         /// </summary>
-        [JsonProperty("NeedCheckParentSubmitted")]
+        [Newtonsoft.Json.JsonProperty("NeedCheckParentSubmitted")]
         public bool? NeedCheckParentSubmitted{ get; set; }
 
         /// <summary>
         /// <p>是否需要补录中间实例</p>
         /// </summary>
-        [JsonProperty("EnableMakeUp")]
+        [Newtonsoft.Json.JsonProperty("EnableMakeUp")]
         public bool? EnableMakeUp{ get; set; }
 
         /// <summary>
         /// <p>指定审批人列表</p>
         /// </summary>
-        [JsonProperty("AssignApprovalList")]
+        [Newtonsoft.Json.JsonProperty("AssignApprovalList")]
         public string[] AssignApprovalList{ get; set; }
 
         /// <summary>
         /// <p>任务缺失实例处理策略</p><p>MAKEUP:补录缺失的实例;FORCE_SUCCESS:将缺失的实例置成功;SKIP:不处理，忽略缺失的实例</p>
         /// </summary>
-        [JsonProperty("PerTaskMissingInstanceStrategy")]
+        [Newtonsoft.Json.JsonProperty("PerTaskMissingInstanceStrategy")]
         public TaskMissingInstanceStrategy[] PerTaskMissingInstanceStrategy{ get; set; }
 
 

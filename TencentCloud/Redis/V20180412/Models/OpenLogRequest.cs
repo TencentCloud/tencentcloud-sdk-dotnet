@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenLogRequest : AbstractModel
+    public class OpenLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定实例 ID。例如：crs-xjhsdj****。请登录<a href="https://console.cloud.tencent.com/redis">Redis控制台</a>在实例列表复制实例 ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>日志类型。</p><p>枚举值：</p><ul><li>auditLog： 审计日志。</li></ul>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// <p>日志子类型。</p><p>枚举值：</p><ul><li>write： 写命令。</li><li>read： 读命令。</li><li>all： 读写命令。</li></ul>
         /// </summary>
-        [JsonProperty("LogSubType")]
+        [Newtonsoft.Json.JsonProperty("LogSubType")]
         public string LogSubType{ get; set; }
 
         /// <summary>
         /// <p>日志有效期, 单位：天。</p><p>枚举值：</p><ul><li>7：  7 天</li><li>30： 30 天</li></ul><p>默认值：7</p>
         /// </summary>
-        [JsonProperty("LogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LogExpireDay")]
         public long? LogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>高频日志有效期, 单位：天。</p><p>枚举值：</p><ul><li>7： 7天</li></ul><p>默认值：7</p>
         /// </summary>
-        [JsonProperty("HighLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("HighLogExpireDay")]
         public long? HighLogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>日志降级策略阈值。当实例 P99 延迟达到该阈值后，系统将自动丢弃审计日志数据，以优先保障业务可用性。</p><ul><li>单位：毫秒。</li><li>默认值：500。</li><li>取值范围：[300, 1000]。</li></ul>
         /// </summary>
-        [JsonProperty("DegradeStrategy")]
+        [Newtonsoft.Json.JsonProperty("DegradeStrategy")]
         public long? DegradeStrategy{ get; set; }
 
 

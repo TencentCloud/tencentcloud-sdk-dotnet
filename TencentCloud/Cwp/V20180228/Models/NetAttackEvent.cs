@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetAttackEvent : AbstractModel
+    public class NetAttackEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 客户端ID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 目标端口
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public ulong? DstPort{ get; set; }
 
         /// <summary>
         /// 来源IP
         /// </summary>
-        [JsonProperty("SrcIP")]
+        [Newtonsoft.Json.JsonProperty("SrcIP")]
         public string SrcIP{ get; set; }
 
         /// <summary>
         /// 来源地
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// 漏洞id
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// 攻击时间
         /// </summary>
-        [JsonProperty("MergeTime")]
+        [Newtonsoft.Json.JsonProperty("MergeTime")]
         public string MergeTime{ get; set; }
 
         /// <summary>
         /// 主机额外信息
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// 攻击状态，0: 尝试攻击 1: 实锤攻击(攻击成功)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 处理状态，0 待处理 1 已处理 2 已加白  3 已忽略 4 已删除 5: 已开启防御
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 漏洞是否支持防御，0:不支持 1:支持
         /// </summary>
-        [JsonProperty("VulSupportDefense")]
+        [Newtonsoft.Json.JsonProperty("VulSupportDefense")]
         public ulong? VulSupportDefense{ get; set; }
 
         /// <summary>
         /// 是否开启漏洞防御，0关1开
         /// </summary>
-        [JsonProperty("VulDefenceStatus")]
+        [Newtonsoft.Json.JsonProperty("VulDefenceStatus")]
         public ulong? VulDefenceStatus{ get; set; }
 
         /// <summary>
         /// 机器付费版本，0 基础版，1专业版，2旗舰版，3轻量版
         /// </summary>
-        [JsonProperty("PayVersion")]
+        [Newtonsoft.Json.JsonProperty("PayVersion")]
         public ulong? PayVersion{ get; set; }
 
         /// <summary>
         /// cvm uuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 攻击次数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 是否今日新增主机
         /// </summary>
-        [JsonProperty("New")]
+        [Newtonsoft.Json.JsonProperty("New")]
         public bool? New{ get; set; }
 
         /// <summary>
         /// 是否开启应用防护，0关闭，1开启
         /// </summary>
-        [JsonProperty("RaspOpen")]
+        [Newtonsoft.Json.JsonProperty("RaspOpen")]
         public long? RaspOpen{ get; set; }
 
         /// <summary>
         /// ip分析
         /// </summary>
-        [JsonProperty("IPAnalyse")]
+        [Newtonsoft.Json.JsonProperty("IPAnalyse")]
         public IPAnalyse IPAnalyse{ get; set; }
 
 

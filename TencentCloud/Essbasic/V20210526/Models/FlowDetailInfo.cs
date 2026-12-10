@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowDetailInfo : AbstractModel
+    public class FlowDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同流程ID，为32位字符串。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 合同流程的名称（可自定义此名称），长度不能超过200，只能由中文、字母、数字和下划线组成。
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// 合同流程的类别分类（如销售合同/入职合同等）。
         /// 该字段将被废弃，不建议使用。	请使用 UserFlowType
         /// </summary>
-        [JsonProperty("FlowType")]
+        [Newtonsoft.Json.JsonProperty("FlowType")]
         public string FlowType{ get; set; }
 
         /// <summary>
@@ -55,44 +53,44 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li> **RELIEVED** :解除协议（已解除）</li></ul>
         ///  
         /// </summary>
-        [JsonProperty("FlowStatus")]
+        [Newtonsoft.Json.JsonProperty("FlowStatus")]
         public string FlowStatus{ get; set; }
 
         /// <summary>
         /// 当合同流程状态为已拒签（即 FlowStatus=REJECT）或已撤销（即 FlowStatus=CANCEL ）时，此字段 FlowMessage 为拒签或撤销原因。
         /// </summary>
-        [JsonProperty("FlowMessage")]
+        [Newtonsoft.Json.JsonProperty("FlowMessage")]
         public string FlowMessage{ get; set; }
 
         /// <summary>
         /// 合同流程的创建时间戳，格式为Unix标准时间戳（秒）。
         /// </summary>
-        [JsonProperty("CreateOn")]
+        [Newtonsoft.Json.JsonProperty("CreateOn")]
         public long? CreateOn{ get; set; }
 
         /// <summary>
         /// 签署流程的签署截止时间, 值为unix时间戳, 精确到秒。
         /// </summary>
-        [JsonProperty("DeadLine")]
+        [Newtonsoft.Json.JsonProperty("DeadLine")]
         public long? DeadLine{ get; set; }
 
         /// <summary>
         /// 调用方自定义的个性化字段(可自定义此字段的值)，并以base64方式编码，支持的最大数据大小为 1000长度。
         /// 在合同状态变更的回调信息等场景中，该字段的信息将原封不动地透传给贵方。
         /// </summary>
-        [JsonProperty("CustomData")]
+        [Newtonsoft.Json.JsonProperty("CustomData")]
         public string CustomData{ get; set; }
 
         /// <summary>
         /// 合同流程的签署方数组
         /// </summary>
-        [JsonProperty("FlowApproverInfos")]
+        [Newtonsoft.Json.JsonProperty("FlowApproverInfos")]
         public FlowApproverDetail[] FlowApproverInfos{ get; set; }
 
         /// <summary>
         /// 合同流程的关注方信息数组
         /// </summary>
-        [JsonProperty("CcInfos")]
+        [Newtonsoft.Json.JsonProperty("CcInfos")]
         public FlowApproverDetail[] CcInfos{ get; set; }
 
         /// <summary>
@@ -100,7 +98,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <ul><li>当NeedCreateReview为true，表明当前流程是需要发起前审核的合同，可能无法进行查看，签署操作，需要等审核完成后，才可以继续后续流程</li>
         /// <li>当NeedCreateReview为false，不需要发起前审核的合同</li></ul>
         /// </summary>
-        [JsonProperty("NeedCreateReview")]
+        [Newtonsoft.Json.JsonProperty("NeedCreateReview")]
         public bool? NeedCreateReview{ get; set; }
 
         /// <summary>
@@ -109,13 +107,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 自定义合同类型的位置，在下图所示地方:
         /// ![image](https://qcloudimg.tencent-cloud.cn/raw/37138cc5f3c38e6f788f4b82f695cebf.png)
         /// </summary>
-        [JsonProperty("UserFlowType")]
+        [Newtonsoft.Json.JsonProperty("UserFlowType")]
         public UserFlowType UserFlowType{ get; set; }
 
         /// <summary>
         /// 发起模板时,使用的模板Id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

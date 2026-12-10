@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateEntityPermissionRsp : AbstractModel
+    public class UpdateEntityPermissionRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否全部成功
         /// </summary>
-        [JsonProperty("AllSuccess")]
+        [Newtonsoft.Json.JsonProperty("AllSuccess")]
         public bool? AllSuccess{ get; set; }
 
         /// <summary>
         /// 失败的项
         /// </summary>
-        [JsonProperty("FailedItems")]
+        [Newtonsoft.Json.JsonProperty("FailedItems")]
         public PermissionFailItem[] FailedItems{ get; set; }
 
 

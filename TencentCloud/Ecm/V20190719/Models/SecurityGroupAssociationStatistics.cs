@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupAssociationStatistics : AbstractModel
+    public class SecurityGroupAssociationStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全组实例ID。
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// ECM实例数。
         /// </summary>
-        [JsonProperty("ECM")]
+        [Newtonsoft.Json.JsonProperty("ECM")]
         public long? ECM{ get; set; }
 
         /// <summary>
         /// ECM模块数。
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public long? Module{ get; set; }
 
         /// <summary>
         /// 弹性网卡实例数。
         /// </summary>
-        [JsonProperty("ENI")]
+        [Newtonsoft.Json.JsonProperty("ENI")]
         public long? ENI{ get; set; }
 
         /// <summary>
         /// 被安全组引用数。
         /// </summary>
-        [JsonProperty("SG")]
+        [Newtonsoft.Json.JsonProperty("SG")]
         public long? SG{ get; set; }
 
         /// <summary>
         /// 负载均衡实例数。
         /// </summary>
-        [JsonProperty("CLB")]
+        [Newtonsoft.Json.JsonProperty("CLB")]
         public long? CLB{ get; set; }
 
         /// <summary>
         /// 全量实例的绑定统计。
         /// </summary>
-        [JsonProperty("InstanceStatistics")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatistics")]
         public InstanceStatistic[] InstanceStatistics{ get; set; }
 
         /// <summary>
         /// 所有资源的总计数（不包含被安全组引用数）。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

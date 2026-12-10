@@ -17,226 +17,224 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddDeploymentResponse : AbstractModel
+    public class AddDeploymentResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DeploymentId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeploymentId")]
+        [Newtonsoft.Json.JsonProperty("DeploymentId")]
         public string DeploymentId{ get; set; }
 
         /// <summary>
         /// <p>部署名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>关联的服务ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>部署使用的模型版本号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// <p>部署状态（Running/Stopped/Deploying/Failed）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>推理引擎（vLLM/SGLang 等）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// <p>期望副本数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
         /// <summary>
         /// <p>可用副本数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AvailableReplicas")]
+        [Newtonsoft.Json.JsonProperty("AvailableReplicas")]
         public long? AvailableReplicas{ get; set; }
 
         /// <summary>
         /// <p>资源配置（JSON 字符串）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public string ResourceConfig{ get; set; }
 
         /// <summary>
         /// <p>是否开启 ray head 高可用</p>
         /// </summary>
-        [JsonProperty("HeadHighAvailabilityEnabled")]
+        [Newtonsoft.Json.JsonProperty("HeadHighAvailabilityEnabled")]
         public bool? HeadHighAvailabilityEnabled{ get; set; }
 
         /// <summary>
         /// <p>高级参数（JSON 字符串）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdvancedParams")]
+        [Newtonsoft.Json.JsonProperty("AdvancedParams")]
         public string AdvancedParams{ get; set; }
 
         /// <summary>
         /// <p>是否开启自动伸缩</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoscalingEnabled")]
+        [Newtonsoft.Json.JsonProperty("AutoscalingEnabled")]
         public bool? AutoscalingEnabled{ get; set; }
 
         /// <summary>
         /// <p>最小副本数（自动伸缩时使用）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinReplicas")]
         public long? MinReplicas{ get; set; }
 
         /// <summary>
         /// <p>最大副本数（自动伸缩时使用）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxReplicas")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicas")]
         public long? MaxReplicas{ get; set; }
 
         /// <summary>
         /// <p>弹性伸缩配置（JSON 字符串）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoscalerOptions")]
+        [Newtonsoft.Json.JsonProperty("AutoscalerOptions")]
         public string AutoscalerOptions{ get; set; }
 
         /// <summary>
         /// <p>模型存储配置（Catalog JSON，记录模型 COS 挂载信息）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelStorageConfig")]
+        [Newtonsoft.Json.JsonProperty("ModelStorageConfig")]
         public string ModelStorageConfig{ get; set; }
 
         /// <summary>
         /// <p>AppId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>Uin</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>创建时间（毫秒时间戳）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间（毫秒时间戳）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Neutrino Serve ID (RayService CR name)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NeutrinoServeId")]
+        [Newtonsoft.Json.JsonProperty("NeutrinoServeId")]
         public string NeutrinoServeId{ get; set; }
 
         /// <summary>
         /// <p>Ray Dashboard 访问地址（通过 Ingress 代理，仅 Running 状态的部署有值）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RayDashboardUrl")]
+        [Newtonsoft.Json.JsonProperty("RayDashboardUrl")]
         public string RayDashboardUrl{ get; set; }
 
         /// <summary>
         /// <p>资源分区 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourcePartitionId")]
+        [Newtonsoft.Json.JsonProperty("ResourcePartitionId")]
         public string ResourcePartitionId{ get; set; }
 
         /// <summary>
         /// <p>资源队列名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// <p>SubAccountUin</p>
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// <p>镜像名称</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>资源分区名称</p>
         /// </summary>
-        [JsonProperty("ResourcePartitionName")]
+        [Newtonsoft.Json.JsonProperty("ResourcePartitionName")]
         public string ResourcePartitionName{ get; set; }
 
         /// <summary>
         /// <p>高级参数</p>
         /// </summary>
-        [JsonProperty("AdvancedOptions")]
+        [Newtonsoft.Json.JsonProperty("AdvancedOptions")]
         public string AdvancedOptions{ get; set; }
 
         /// <summary>
         /// <p>用户代码包 URL</p>
         /// </summary>
-        [JsonProperty("CodePackageUri")]
+        [Newtonsoft.Json.JsonProperty("CodePackageUri")]
         public string CodePackageUri{ get; set; }
 
         /// <summary>
         /// <p>用户上传代码包的原始文件名</p>
         /// </summary>
-        [JsonProperty("CodePackageOriginalName")]
+        [Newtonsoft.Json.JsonProperty("CodePackageOriginalName")]
         public string CodePackageOriginalName{ get; set; }
 
         /// <summary>
         /// <p>部署当前挂载的 LoRA 模型版本列表。</p>
         /// </summary>
-        [JsonProperty("LoraBindings")]
+        [Newtonsoft.Json.JsonProperty("LoraBindings")]
         public LoraItem[] LoraBindings{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

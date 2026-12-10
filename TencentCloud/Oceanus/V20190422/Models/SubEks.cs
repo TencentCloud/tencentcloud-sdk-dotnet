@@ -17,70 +17,68 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubEks : AbstractModel
+    public class SubEks : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SerialId")]
+        [Newtonsoft.Json.JsonProperty("SerialId")]
         public string SerialId{ get; set; }
 
         /// <summary>
         /// cu数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CuNum")]
+        [Newtonsoft.Json.JsonProperty("CuNum")]
         public long? CuNum{ get; set; }
 
         /// <summary>
         /// 状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 状态描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 运行cu
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunningCu")]
+        [Newtonsoft.Json.JsonProperty("RunningCu")]
         public float? RunningCu{ get; set; }
 
         /// <summary>
         /// 总的CPU
         /// </summary>
-        [JsonProperty("TotalCpu")]
+        [Newtonsoft.Json.JsonProperty("TotalCpu")]
         public float? TotalCpu{ get; set; }
 
         /// <summary>
         /// 总的内存
         /// </summary>
-        [JsonProperty("TotalMem")]
+        [Newtonsoft.Json.JsonProperty("TotalMem")]
         public float? TotalMem{ get; set; }
 
         /// <summary>
         /// 运行的CPU
         /// </summary>
-        [JsonProperty("RunningCpu")]
+        [Newtonsoft.Json.JsonProperty("RunningCpu")]
         public float? RunningCpu{ get; set; }
 
         /// <summary>
         /// 运行的内存
         /// </summary>
-        [JsonProperty("RunningMem")]
+        [Newtonsoft.Json.JsonProperty("RunningMem")]
         public float? RunningMem{ get; set; }
 
 

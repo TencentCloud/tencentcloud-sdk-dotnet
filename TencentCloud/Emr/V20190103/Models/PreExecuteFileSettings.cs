@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreExecuteFileSettings : AbstractModel
+    public class PreExecuteFileSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>脚本在COS上路径，已废弃</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>执行脚本参数</p>
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string[] Args{ get; set; }
 
         /// <summary>
         /// <p>COS的Bucket名称，已废弃</p>
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// <p>COS的Region名称，已废弃</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>COS的Domain数据，已废弃</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>执行顺序</p>
         /// </summary>
-        [JsonProperty("RunOrder")]
+        [Newtonsoft.Json.JsonProperty("RunOrder")]
         public long? RunOrder{ get; set; }
 
         /// <summary>
         /// <p>resourceAfter 或 clusterAfter</p>
         /// </summary>
-        [JsonProperty("WhenRun")]
+        [Newtonsoft.Json.JsonProperty("WhenRun")]
         public string WhenRun{ get; set; }
 
         /// <summary>
         /// <p>脚本文件名，已废弃</p>
         /// </summary>
-        [JsonProperty("CosFileName")]
+        [Newtonsoft.Json.JsonProperty("CosFileName")]
         public string CosFileName{ get; set; }
 
         /// <summary>
         /// <p>脚本的cos地址</p>
         /// </summary>
-        [JsonProperty("CosFileURI")]
+        [Newtonsoft.Json.JsonProperty("CosFileURI")]
         public string CosFileURI{ get; set; }
 
         /// <summary>
         /// <p>cos的SecretId</p>
         /// </summary>
-        [JsonProperty("CosSecretId")]
+        [Newtonsoft.Json.JsonProperty("CosSecretId")]
         public string CosSecretId{ get; set; }
 
         /// <summary>
         /// <p>Cos的SecretKey</p>
         /// </summary>
-        [JsonProperty("CosSecretKey")]
+        [Newtonsoft.Json.JsonProperty("CosSecretKey")]
         public string CosSecretKey{ get; set; }
 
         /// <summary>
         /// <p>cos的appid，已废弃</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

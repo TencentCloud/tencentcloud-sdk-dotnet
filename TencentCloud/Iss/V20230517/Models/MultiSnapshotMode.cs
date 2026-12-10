@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiSnapshotMode : AbstractModel
+    public class MultiSnapshotMode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否启用多张模式</p><p>false时为单张模式，忽略Interval、Total参数</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>截帧间隔</p><p>取值范围：[10, 600]</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
         /// <p>截帧张数</p><p>取值范围：[1, 10]</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
 

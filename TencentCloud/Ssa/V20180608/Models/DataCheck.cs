@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataCheck : AbstractModel
+    public class DataCheck : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检查项唯一标识符uuid
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 检查项名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 检查项类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 最近一次检查时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
         /// <summary>
         /// 初始未检测状态0, 已通过为1，未通过为2
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 0-未忽略,1-已忽略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsIgnored")]
+        [Newtonsoft.Json.JsonProperty("IsIgnored")]
         public ulong? IsIgnored{ get; set; }
 
         /// <summary>
         /// 有风险的资源总数，未通过数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public ulong? RiskCount{ get; set; }
 
         /// <summary>
         /// 0-检测中,1-结束检测
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsChecked")]
+        [Newtonsoft.Json.JsonProperty("IsChecked")]
         public ulong? IsChecked{ get; set; }
 
         /// <summary>
         /// 总资产数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetTotal")]
+        [Newtonsoft.Json.JsonProperty("AssetTotal")]
         public long? AssetTotal{ get; set; }
 
         /// <summary>
         /// 备注内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remarks")]
+        [Newtonsoft.Json.JsonProperty("Remarks")]
         public string Remarks{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployConfigGroupVersionRequest : AbstractModel
+    public class DeployConfigGroupVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 环境 ID。请填写版本需要发布到的环境 ID。
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 需要发布的版本信息。可以同时变更多个不同配置组的版本，每个配置组一次仅支持变更一个版本。
         /// </summary>
-        [JsonProperty("ConfigGroupVersionInfos")]
+        [Newtonsoft.Json.JsonProperty("ConfigGroupVersionInfos")]
         public ConfigGroupVersionInfo[] ConfigGroupVersionInfos{ get; set; }
 
         /// <summary>
         /// 变更说明。用于描述此次变更的内容、原因，最大支持 100 个字符。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

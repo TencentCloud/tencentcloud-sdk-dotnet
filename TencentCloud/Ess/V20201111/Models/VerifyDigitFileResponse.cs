@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyDigitFileResponse : AbstractModel
+    public class VerifyDigitFileResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加签文件MD5哈希值
         /// </summary>
-        [JsonProperty("PdfResourceMd5")]
+        [Newtonsoft.Json.JsonProperty("PdfResourceMd5")]
         public string PdfResourceMd5{ get; set; }
 
         /// <summary>
         /// 验签结果代码，代码的含义如下：<ul><li>**1**：文件验证成功。</li><li>**2**：文件验证失败。</li></ul>
         /// </summary>
-        [JsonProperty("VerifyResult")]
+        [Newtonsoft.Json.JsonProperty("VerifyResult")]
         public long? VerifyResult{ get; set; }
 
         /// <summary>
         /// 验签序列号, 为11位数字组成的字符串
         /// </summary>
-        [JsonProperty("VerifySerialNo")]
+        [Newtonsoft.Json.JsonProperty("VerifySerialNo")]
         public string VerifySerialNo{ get; set; }
 
         /// <summary>
         /// 验签结果详情，每个签名域对应的验签结果。
         /// </summary>
-        [JsonProperty("VerifyDigitFileResults")]
+        [Newtonsoft.Json.JsonProperty("VerifyDigitFileResults")]
         public VerifyDigitFileResult[] VerifyDigitFileResults{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

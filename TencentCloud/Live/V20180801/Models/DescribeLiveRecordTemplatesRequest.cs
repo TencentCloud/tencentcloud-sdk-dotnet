@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveRecordTemplatesRequest : AbstractModel
+    public class DescribeLiveRecordTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0： 标准直播。
         /// 1：慢直播。
         /// </summary>
-        [JsonProperty("IsDelayLive")]
+        [Newtonsoft.Json.JsonProperty("IsDelayLive")]
         public long? IsDelayLive{ get; set; }
 
 

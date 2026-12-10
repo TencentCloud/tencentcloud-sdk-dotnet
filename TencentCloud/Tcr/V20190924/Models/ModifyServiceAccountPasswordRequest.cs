@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyServiceAccountPasswordRequest : AbstractModel
+    public class ModifyServiceAccountPasswordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// 服务级账号名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 是否随机生成密码
         /// </summary>
-        [JsonProperty("Random")]
+        [Newtonsoft.Json.JsonProperty("Random")]
         public bool? Random{ get; set; }
 
         /// <summary>
         /// 服务级账号密码，长度在8到20之间且需包含至少一个大写字符，一个小写字符和一个数字
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageDenyRuleDetailRequest : AbstractModel
+    public class DescribeImageDenyRuleDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则RuleID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CodePart : AbstractModel
+    public class CodePart : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 码段名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 码段类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 码段内容
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 码段长度
         /// </summary>
-        [JsonProperty("Length")]
+        [Newtonsoft.Json.JsonProperty("Length")]
         public ulong? Length{ get; set; }
 
         /// <summary>
         /// 扩展字段
         /// </summary>
-        [JsonProperty("Ext")]
+        [Newtonsoft.Json.JsonProperty("Ext")]
         public string Ext{ get; set; }
 
 

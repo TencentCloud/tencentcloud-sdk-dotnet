@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAuditRuleTemplatesRequest : AbstractModel
+    public class DeleteAuditRuleTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审计规则模板ID。
         /// </summary>
-        [JsonProperty("RuleTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateIds")]
         public string[] RuleTemplateIds{ get; set; }
 
 

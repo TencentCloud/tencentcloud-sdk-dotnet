@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionInfo : AbstractModel
+    public class RegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域英文ID
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 地域数字ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// 地域中文名
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 可用区列表
         /// </summary>
-        [JsonProperty("ZoneList")]
+        [Newtonsoft.Json.JsonProperty("ZoneList")]
         public ZonesInfo[] ZoneList{ get; set; }
 
         /// <summary>
         /// 可选择的主可用区和从可用区
         /// </summary>
-        [JsonProperty("AvailableChoice")]
+        [Newtonsoft.Json.JsonProperty("AvailableChoice")]
         public ZoneChooseInfo[] AvailableChoice{ get; set; }
 
         /// <summary>
         /// Cpu类型，如：英特尔：Intel/AMD，海光：Hygon
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
 

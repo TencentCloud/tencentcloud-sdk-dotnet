@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTopicPolicyRequest : AbstractModel
+    public class UpdateTopicPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductID")]
+        [Newtonsoft.Json.JsonProperty("ProductID")]
         public string ProductID{ get; set; }
 
         /// <summary>
         /// 更新前Topic名
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 更新后Topic名
         /// </summary>
-        [JsonProperty("NewTopicName")]
+        [Newtonsoft.Json.JsonProperty("NewTopicName")]
         public string NewTopicName{ get; set; }
 
         /// <summary>
         /// Topic权限
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public ulong? Privilege{ get; set; }
 
         /// <summary>
         /// 代理订阅信息
         /// </summary>
-        [JsonProperty("BrokerSubscribe")]
+        [Newtonsoft.Json.JsonProperty("BrokerSubscribe")]
         public BrokerSubscribe BrokerSubscribe{ get; set; }
 
 

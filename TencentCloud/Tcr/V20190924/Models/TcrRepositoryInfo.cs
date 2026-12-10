@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TcrRepositoryInfo : AbstractModel
+    public class TcrRepositoryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 创建时间，格式"2006-01-02 15:04:05.999999999 -0700 MST"
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 是否公开
         /// </summary>
-        [JsonProperty("Public")]
+        [Newtonsoft.Json.JsonProperty("Public")]
         public bool? Public{ get; set; }
 
         /// <summary>
         /// 仓库详细描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 简单描述
         /// </summary>
-        [JsonProperty("BriefDescription")]
+        [Newtonsoft.Json.JsonProperty("BriefDescription")]
         public string BriefDescription{ get; set; }
 
         /// <summary>
         /// 更新时间，格式"2006-01-02 15:04:05.999999999 -0700 MST"
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

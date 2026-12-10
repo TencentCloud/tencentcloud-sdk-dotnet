@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateLimitTemplate : AbstractModel
+    public class RateLimitTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>strict：严格；</li>
         /// <li>close：关闭，仅精准速率限制生效。</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>alg：JavaScript挑战；</li>
         /// <li>monitor：观察。</li>不填写默认取alg。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 模板值详情。仅出参返回。
         /// </summary>
-        [JsonProperty("RateLimitTemplateDetail")]
+        [Newtonsoft.Json.JsonProperty("RateLimitTemplateDetail")]
         public RateLimitTemplateDetail RateLimitTemplateDetail{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceAddrList : AbstractModel
+    public class DescribeDeviceAddrList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备地址列表
         /// </summary>
-        [JsonProperty("RemoteAddrs")]
+        [Newtonsoft.Json.JsonProperty("RemoteAddrs")]
         public RemoteAddrInfo[] RemoteAddrs{ get; set; }
 
 

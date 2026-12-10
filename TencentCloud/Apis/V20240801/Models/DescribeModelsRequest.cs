@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelsRequest : AbstractModel
+    public class DescribeModelsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 分页参数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// ID列表
         /// </summary>
-        [JsonProperty("IDs")]
+        [Newtonsoft.Json.JsonProperty("IDs")]
         public string[] IDs{ get; set; }
 
         /// <summary>
         /// 排除的ID列表
         /// </summary>
-        [JsonProperty("NotIDs")]
+        [Newtonsoft.Json.JsonProperty("NotIDs")]
         public string[] NotIDs{ get; set; }
 
         /// <summary>
         /// 凭据ID
         /// </summary>
-        [JsonProperty("CredentialID")]
+        [Newtonsoft.Json.JsonProperty("CredentialID")]
         public string CredentialID{ get; set; }
 
         /// <summary>
         /// 关键词
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 排序
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public DescribeModelsSort Sort{ get; set; }
 
 

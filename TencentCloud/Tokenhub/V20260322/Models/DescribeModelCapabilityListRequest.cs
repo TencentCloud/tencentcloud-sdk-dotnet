@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelCapabilityListRequest : AbstractModel
+    public class DescribeModelCapabilityListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>API 来源。取值：Model（模型广场）、ApiKey（推理服务）。默认值为 Model。</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>模型 ID，不传则查询所有能力，传入则查询指定模型的能力。可通过 DescribeModelList 接口获取。</p>
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// <p>返回数量，默认为 20，最大值为 100。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认为 0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>过滤条件列表。支持的过滤字段：CapabilityName。</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public RequestFilter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>排序条件列表。</p>
         /// </summary>
-        [JsonProperty("Sorts")]
+        [Newtonsoft.Json.JsonProperty("Sorts")]
         public RequestSort[] Sorts{ get; set; }
 
 

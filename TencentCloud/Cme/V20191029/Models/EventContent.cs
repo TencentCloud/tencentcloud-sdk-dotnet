@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventContent : AbstractModel
+    public class EventContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,102 +38,102 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>Task.VideoExportCompleted：视频导出完成事件； </li>
         /// <li>Project.MediaCast.StatusChanged：点播转直播项目状态变更事件。 </li>
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// 操作者，表示触发事件的操作者。如果是 `cmeid_system` 表示平台管理员操作。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 新文件产生事件。仅当 EventType 为 Storage.NewFileCreated 时有效。
         /// </summary>
-        [JsonProperty("StorageNewFileCreatedEvent")]
+        [Newtonsoft.Json.JsonProperty("StorageNewFileCreatedEvent")]
         public StorageNewFileCreatedEvent StorageNewFileCreatedEvent{ get; set; }
 
         /// <summary>
         /// 云转推项目状态变更事件。仅当 EventType 为 Project.StreamConnect.StatusChanged 时有效。
         /// </summary>
-        [JsonProperty("ProjectStreamConnectStatusChangedEvent")]
+        [Newtonsoft.Json.JsonProperty("ProjectStreamConnectStatusChangedEvent")]
         public ProjectStreamConnectStatusChangedEvent ProjectStreamConnectStatusChangedEvent{ get; set; }
 
         /// <summary>
         /// 导播台项目状态变更事件。仅当 EventType 为 Project.Switcher.StatusChanged 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectSwitcherStatusChangedEvent")]
+        [Newtonsoft.Json.JsonProperty("ProjectSwitcherStatusChangedEvent")]
         public ProjectSwitcherStatusChangedEvent ProjectSwitcherStatusChangedEvent{ get; set; }
 
         /// <summary>
         /// 媒体导入事件。仅当 EventType 为 Material.Imported 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaterialImportedEvent")]
+        [Newtonsoft.Json.JsonProperty("MaterialImportedEvent")]
         public MaterialImportedEvent MaterialImportedEvent{ get; set; }
 
         /// <summary>
         /// 媒体添加事件。仅当 EventType 为 Material.Added 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaterialAddedEvent")]
+        [Newtonsoft.Json.JsonProperty("MaterialAddedEvent")]
         public MaterialAddedEvent MaterialAddedEvent{ get; set; }
 
         /// <summary>
         /// 媒体移动事件。仅当 EventType 为 Material.Moved 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaterialMovedEvent")]
+        [Newtonsoft.Json.JsonProperty("MaterialMovedEvent")]
         public MaterialMovedEvent MaterialMovedEvent{ get; set; }
 
         /// <summary>
         /// 媒体更新事件。仅当 EventType 为 Material.Modified 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaterialModifiedEvent")]
+        [Newtonsoft.Json.JsonProperty("MaterialModifiedEvent")]
         public MaterialModifiedEvent MaterialModifiedEvent{ get; set; }
 
         /// <summary>
         /// 媒体删除事件。仅当 EventType 为 Material.Deleted 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaterialDeletedEvent")]
+        [Newtonsoft.Json.JsonProperty("MaterialDeletedEvent")]
         public MaterialDeletedEvent MaterialDeletedEvent{ get; set; }
 
         /// <summary>
         /// 分类创建事件。仅当 EventType 为 Class.Created 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClassCreatedEvent")]
+        [Newtonsoft.Json.JsonProperty("ClassCreatedEvent")]
         public ClassCreatedEvent ClassCreatedEvent{ get; set; }
 
         /// <summary>
         /// 分类移动事件。仅当 EventType 为 Class.Moved 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClassMovedEvent")]
+        [Newtonsoft.Json.JsonProperty("ClassMovedEvent")]
         public ClassMovedEvent ClassMovedEvent{ get; set; }
 
         /// <summary>
         /// 分类删除事件。仅当 EventType 为 Class.Deleted 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClassDeletedEvent")]
+        [Newtonsoft.Json.JsonProperty("ClassDeletedEvent")]
         public ClassDeletedEvent ClassDeletedEvent{ get; set; }
 
         /// <summary>
         /// 视频导出完成事件。仅当 EventType 为 Task.VideoExportCompleted 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoExportCompletedEvent")]
+        [Newtonsoft.Json.JsonProperty("VideoExportCompletedEvent")]
         public VideoExportCompletedEvent VideoExportCompletedEvent{ get; set; }
 
         /// <summary>
         /// 点播转直播项目状态变更事件。仅当 EventType 为 Project.MediaCast.StatusChanged 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectMediaCastStatusChangedEvent")]
+        [Newtonsoft.Json.JsonProperty("ProjectMediaCastStatusChangedEvent")]
         public ProjectMediaCastStatusChangedEvent ProjectMediaCastStatusChangedEvent{ get; set; }
 
 

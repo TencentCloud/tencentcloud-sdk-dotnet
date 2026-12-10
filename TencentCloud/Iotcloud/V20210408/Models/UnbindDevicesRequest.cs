@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindDevicesRequest : AbstractModel
+    public class UnbindDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关设备的产品ID
         /// </summary>
-        [JsonProperty("GatewayProductId")]
+        [Newtonsoft.Json.JsonProperty("GatewayProductId")]
         public string GatewayProductId{ get; set; }
 
         /// <summary>
         /// 网关设备的设备名
         /// </summary>
-        [JsonProperty("GatewayDeviceName")]
+        [Newtonsoft.Json.JsonProperty("GatewayDeviceName")]
         public string GatewayDeviceName{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 多个设备名
         /// </summary>
-        [JsonProperty("DeviceNames")]
+        [Newtonsoft.Json.JsonProperty("DeviceNames")]
         public string[] DeviceNames{ get; set; }
 
         /// <summary>
         /// 中兴CLAA设备的解绑需要Skey，普通设备不需要
         /// </summary>
-        [JsonProperty("Skey")]
+        [Newtonsoft.Json.JsonProperty("Skey")]
         public string Skey{ get; set; }
 
 

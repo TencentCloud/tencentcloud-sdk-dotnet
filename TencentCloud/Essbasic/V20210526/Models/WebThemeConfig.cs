@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebThemeConfig : AbstractModel
+    public class WebThemeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <ul><li> **true**：页面底部显示电子签logo</li>
         /// <li> **false**：页面底部不显示电子签logo（默认）</li></ul>
         /// </summary>
-        [JsonProperty("DisplaySignBrandLogo")]
+        [Newtonsoft.Json.JsonProperty("DisplaySignBrandLogo")]
         public bool? DisplaySignBrandLogo{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 支持十六进制颜色值以及RGB格式颜色值，例如：#D54941，rgb(213, 73, 65)
         /// <br/>
         /// </summary>
-        [JsonProperty("WebEmbedThemeColor")]
+        [Newtonsoft.Json.JsonProperty("WebEmbedThemeColor")]
         public string WebEmbedThemeColor{ get; set; }
 
         /// <summary>
         /// 企业认证页背景图（base64图片）
         /// </summary>
-        [JsonProperty("AuthenticateBackground")]
+        [Newtonsoft.Json.JsonProperty("AuthenticateBackground")]
         public string AuthenticateBackground{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <ul><li> **true**：隐藏企业认证页面导航栏</li>
         /// <li> **false**：显示企业认证页面导航栏（默认）</li></ul>
         /// </summary>
-        [JsonProperty("HideAuthenticateNavigationBar")]
+        [Newtonsoft.Json.JsonProperty("HideAuthenticateNavigationBar")]
         public bool? HideAuthenticateNavigationBar{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <ul><li> **true**：隐藏企业认证顶部logo</li>
         /// <li> **false**：显示企业认证顶部logo（默认）</li></ul>
         /// </summary>
-        [JsonProperty("HideAuthenticateTopLogo")]
+        [Newtonsoft.Json.JsonProperty("HideAuthenticateTopLogo")]
         public bool? HideAuthenticateTopLogo{ get; set; }
 
 

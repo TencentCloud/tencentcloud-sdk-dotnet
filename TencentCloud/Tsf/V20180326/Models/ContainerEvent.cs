@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerEvent : AbstractModel
+    public class ContainerEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 第一次出现的时间，以 ms 为单位的时间戳
         /// </summary>
-        [JsonProperty("FirstTimestamp")]
+        [Newtonsoft.Json.JsonProperty("FirstTimestamp")]
         public long? FirstTimestamp{ get; set; }
 
         /// <summary>
         /// 最后一次出现的时间，以 ms 为单位的时间戳
         /// </summary>
-        [JsonProperty("LastTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastTimestamp")]
         public long? LastTimestamp{ get; set; }
 
         /// <summary>
         /// 级别
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Kubernetes 资源类型，典型取值有 Deployment(部署资源)、Pod(容器组)、Service(服务资源) 等
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// 资源名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 内容
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 详细描述
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 出现次数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

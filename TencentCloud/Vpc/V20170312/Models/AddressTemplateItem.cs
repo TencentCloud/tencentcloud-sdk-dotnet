@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddressTemplateItem : AbstractModel
+    public class AddressTemplateItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP地址模板ID
         /// </summary>
-        [JsonProperty("AddressTemplateId")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateId")]
         public string AddressTemplateId{ get; set; }
 
         /// <summary>
         /// IP模板名称，废弃字段。
         /// </summary>
-        [JsonProperty("AddressTemplateName")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateName")]
         [System.Obsolete]
         public string AddressTemplateName{ get; set; }
 
         /// <summary>
         /// 废弃字段。
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         [System.Obsolete]
         public string From{ get; set; }
 
         /// <summary>
         /// 废弃字段
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         [System.Obsolete]
         public string To{ get; set; }
 
         /// <summary>
         /// 备注。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 最后更新时间。
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
 

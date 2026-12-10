@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseDetail : AbstractModel
+    public class LicenseDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 许可证内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 许可证允许信息列表
         /// </summary>
-        [JsonProperty("ConditionSet")]
+        [Newtonsoft.Json.JsonProperty("ConditionSet")]
         public LicenseRestriction[] ConditionSet{ get; set; }
 
         /// <summary>
         /// 许可证要求信息列表
         /// </summary>
-        [JsonProperty("ForbiddenSet")]
+        [Newtonsoft.Json.JsonProperty("ForbiddenSet")]
         public LicenseRestriction[] ForbiddenSet{ get; set; }
 
         /// <summary>
         /// 许可证禁止信息列表
         /// </summary>
-        [JsonProperty("PermissionSet")]
+        [Newtonsoft.Json.JsonProperty("PermissionSet")]
         public LicenseRestriction[] PermissionSet{ get; set; }
 
 

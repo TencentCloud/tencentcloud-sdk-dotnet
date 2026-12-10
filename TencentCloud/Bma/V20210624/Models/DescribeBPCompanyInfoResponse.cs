@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBPCompanyInfoResponse : AbstractModel
+    public class DescribeBPCompanyInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业名称
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// 电话号码
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 营业执照
         /// </summary>
-        [JsonProperty("LicenseName")]
+        [Newtonsoft.Json.JsonProperty("LicenseName")]
         public string LicenseName{ get; set; }
 
         /// <summary>
         /// 营业执照审核状态 1-审核中 2-审核未通过，3、审核通过
         /// </summary>
-        [JsonProperty("LicenseStatus")]
+        [Newtonsoft.Json.JsonProperty("LicenseStatus")]
         public long? LicenseStatus{ get; set; }
 
         /// <summary>
         /// 营业执照备注
         /// </summary>
-        [JsonProperty("LicenseNote")]
+        [Newtonsoft.Json.JsonProperty("LicenseNote")]
         public string LicenseNote{ get; set; }
 
         /// <summary>
         /// 授权书
         /// </summary>
-        [JsonProperty("AuthorizationName")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationName")]
         public string AuthorizationName{ get; set; }
 
         /// <summary>
         /// 授权书审核状态
         /// </summary>
-        [JsonProperty("AuthorizationStatus")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationStatus")]
         public long? AuthorizationStatus{ get; set; }
 
         /// <summary>
         /// 授权书备注
         /// </summary>
-        [JsonProperty("AuthorizationNote")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationNote")]
         public string AuthorizationNote{ get; set; }
 
         /// <summary>
         /// 品牌信息
         /// </summary>
-        [JsonProperty("BrandDatas")]
+        [Newtonsoft.Json.JsonProperty("BrandDatas")]
         public BrandData[] BrandDatas{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CompanyId")]
+        [Newtonsoft.Json.JsonProperty("CompanyId")]
         public long? CompanyId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

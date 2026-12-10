@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CategoryNode : AbstractModel
+    public class CategoryNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产分类名称</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>展示顺序</p>
         /// </summary>
-        [JsonProperty("DisplayOrder")]
+        [Newtonsoft.Json.JsonProperty("DisplayOrder")]
         public ulong? DisplayOrder{ get; set; }
 
         /// <summary>
         /// <p>下级资产类型节点</p>
         /// </summary>
-        [JsonProperty("AssetTypes")]
+        [Newtonsoft.Json.JsonProperty("AssetTypes")]
         public AssetTypeNode[] AssetTypes{ get; set; }
 
 

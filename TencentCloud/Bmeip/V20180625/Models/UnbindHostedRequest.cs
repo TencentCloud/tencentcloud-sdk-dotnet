@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindHostedRequest : AbstractModel
+    public class UnbindHostedRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 托管机器实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Eip实例ID，可通过DescribeBmEip 接口返回字段中的 eipId获取。Eip和EipId参数必须要填写一个。
         /// </summary>
-        [JsonProperty("EipId")]
+        [Newtonsoft.Json.JsonProperty("EipId")]
         public string EipId{ get; set; }
 
         /// <summary>
         /// 弹性IP。Eip和EipId参数必须要填写一个。
         /// </summary>
-        [JsonProperty("Eip")]
+        [Newtonsoft.Json.JsonProperty("Eip")]
         public string Eip{ get; set; }
 
 

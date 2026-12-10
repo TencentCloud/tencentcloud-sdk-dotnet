@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPolicyResponse : AbstractModel
+    public class ModifyPolicyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>添加关联失败的现场设备ID列表</p>
         /// </summary>
-        [JsonProperty("FailedInsertIds")]
+        [Newtonsoft.Json.JsonProperty("FailedInsertIds")]
         public string[] FailedInsertIds{ get; set; }
 
         /// <summary>
         /// <p>解除关联失败的现场设备ID列表</p>
         /// </summary>
-        [JsonProperty("FailedDeleteIds")]
+        [Newtonsoft.Json.JsonProperty("FailedDeleteIds")]
         public string[] FailedDeleteIds{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

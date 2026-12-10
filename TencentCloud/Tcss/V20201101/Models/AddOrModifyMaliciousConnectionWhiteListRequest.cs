@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddOrModifyMaliciousConnectionWhiteListRequest : AbstractModel
+    public class AddOrModifyMaliciousConnectionWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,31 +27,31 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// IP: IP
         /// 域名：DOMAIN
         /// </summary>
-        [JsonProperty("RequestType")]
+        [Newtonsoft.Json.JsonProperty("RequestType")]
         public string RequestType{ get; set; }
 
         /// <summary>
         /// 白名单域名
         /// </summary>
-        [JsonProperty("WhiteDomainList")]
+        [Newtonsoft.Json.JsonProperty("WhiteDomainList")]
         public string[] WhiteDomainList{ get; set; }
 
         /// <summary>
         /// 白名单IP
         /// </summary>
-        [JsonProperty("WhiteIPList")]
+        [Newtonsoft.Json.JsonProperty("WhiteIPList")]
         public string[] WhiteIPList{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 白名单记录id，只有修改时需要
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
 

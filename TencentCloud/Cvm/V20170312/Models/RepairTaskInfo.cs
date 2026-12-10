@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RepairTaskInfo : AbstractModel
+    public class RepairTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 维修任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// 
         /// 各任务类型的具体含义，可参考 [维修任务分类](https://cloud.tencent.com/document/product/213/67789#.E7.BB.B4.E4.BF.AE.E4.BB.BB.E5.8A.A1.E5.88.86.E7.B1.BB)。
         /// </summary>
-        [JsonProperty("TaskTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeId")]
         public ulong? TaskTypeId{ get; set; }
 
         /// <summary>
         /// 任务类型中文名
         /// </summary>
-        [JsonProperty("TaskTypeName")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeName")]
         public string TaskTypeName{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// 
         /// 各任务状态的具体含义，可参考 [任务状态](https://cloud.tencent.com/document/product/213/67789#.E4.BB.BB.E5.8A.A1.E7.8A.B6.E6.80.81)。
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public ulong? TaskStatus{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// - `5`：已取消
         /// - `6`：已避免
         /// </summary>
-        [JsonProperty("DeviceStatus")]
+        [Newtonsoft.Json.JsonProperty("DeviceStatus")]
         public ulong? DeviceStatus{ get; set; }
 
         /// <summary>
@@ -103,90 +101,90 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// - `5`：已取消
         /// - `6`：已避免
         /// </summary>
-        [JsonProperty("OperateStatus")]
+        [Newtonsoft.Json.JsonProperty("OperateStatus")]
         public ulong? OperateStatus{ get; set; }
 
         /// <summary>
         /// 任务创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务授权时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthTime")]
+        [Newtonsoft.Json.JsonProperty("AuthTime")]
         public string AuthTime{ get; set; }
 
         /// <summary>
         /// 任务结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 任务详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskDetail")]
+        [Newtonsoft.Json.JsonProperty("TaskDetail")]
         public string TaskDetail{ get; set; }
 
         /// <summary>
         /// 可用区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 地域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 所在私有网络ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 所在私有网络名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 所在子网ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 所在子网名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// 实例公网IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WanIp")]
+        [Newtonsoft.Json.JsonProperty("WanIp")]
         public string WanIp{ get; set; }
 
         /// <summary>
         /// 实例内网IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LanIp")]
+        [Newtonsoft.Json.JsonProperty("LanIp")]
         public string LanIp{ get; set; }
 
         /// <summary>
@@ -197,14 +195,14 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// - `CPM2.0`：裸金属云服务器
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 任务子类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskSubType")]
+        [Newtonsoft.Json.JsonProperty("TaskSubType")]
         public string TaskSubType{ get; set; }
 
         /// <summary>
@@ -219,7 +217,7 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// - `"7"`：提供【在线维护授权】（默认）、【停机授权】（可选）
         /// - `"8"`：仅提供【弃盘迁移授权】
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public ulong? AuthType{ get; set; }
 
         /// <summary>
@@ -230,7 +228,7 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// - `System_mandatory_auth`：系统默认授权
         /// - `Pre_policy_auth`：预置策略授权
         /// </summary>
-        [JsonProperty("AuthSource")]
+        [Newtonsoft.Json.JsonProperty("AuthSource")]
         public string AuthSource{ get; set; }
 
 

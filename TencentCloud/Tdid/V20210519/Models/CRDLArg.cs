@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CRDLArg : AbstractModel
+    public class CRDLArg : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CPT ID
         /// </summary>
-        [JsonProperty("CPTId")]
+        [Newtonsoft.Json.JsonProperty("CPTId")]
         public ulong? CPTId{ get; set; }
 
         /// <summary>
         /// 签发者 did
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
         /// 声明
         /// </summary>
-        [JsonProperty("ClaimJson")]
+        [Newtonsoft.Json.JsonProperty("ClaimJson")]
         public string ClaimJson{ get; set; }
 
         /// <summary>
         /// 凭证类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
         /// <summary>
         /// 多方签名的用户did
         /// </summary>
-        [JsonProperty("Parties")]
+        [Newtonsoft.Json.JsonProperty("Parties")]
         public string[] Parties{ get; set; }
 
 

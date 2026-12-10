@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumersSchedule : AbstractModel
+    public class ConsumersSchedule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前分区id。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public long? Partitions{ get; set; }
 
         /// <summary>
         /// 消息数量。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NumberOfEntries")]
+        [Newtonsoft.Json.JsonProperty("NumberOfEntries")]
         public ulong? NumberOfEntries{ get; set; }
 
         /// <summary>
         /// 消息积压数量。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgBacklog")]
+        [Newtonsoft.Json.JsonProperty("MsgBacklog")]
         public ulong? MsgBacklog{ get; set; }
 
         /// <summary>
         /// 消费者每秒分发消息的数量之和。
         /// </summary>
-        [JsonProperty("MsgRateOut")]
+        [Newtonsoft.Json.JsonProperty("MsgRateOut")]
         public string MsgRateOut{ get; set; }
 
         /// <summary>
         /// 消费者每秒消息的byte。
         /// </summary>
-        [JsonProperty("MsgThroughputOut")]
+        [Newtonsoft.Json.JsonProperty("MsgThroughputOut")]
         public string MsgThroughputOut{ get; set; }
 
         /// <summary>
         /// 超时丢弃比例。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgRateExpired")]
+        [Newtonsoft.Json.JsonProperty("MsgRateExpired")]
         public string MsgRateExpired{ get; set; }
 
 

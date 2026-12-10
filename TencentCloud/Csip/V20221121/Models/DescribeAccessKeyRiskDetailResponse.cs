@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccessKeyRiskDetailResponse : AbstractModel
+    public class DescribeAccessKeyRiskDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险列表
         /// </summary>
-        [JsonProperty("RiskInfo")]
+        [Newtonsoft.Json.JsonProperty("RiskInfo")]
         public AccessKeyRisk RiskInfo{ get; set; }
 
         /// <summary>
         /// CAM策略总数
         /// </summary>
-        [JsonProperty("CamCount")]
+        [Newtonsoft.Json.JsonProperty("CamCount")]
         public long? CamCount{ get; set; }
 
         /// <summary>
         /// 账号关联告警数量
         /// </summary>
-        [JsonProperty("AlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmCount")]
         public long? AlarmCount{ get; set; }
 
         /// <summary>
         /// 访问方式 0 API 1 控制台与API
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public long? AccessType{ get; set; }
 
         /// <summary>
         /// 访问密钥告警数量列表
         /// </summary>
-        [JsonProperty("AccessKeyAlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyAlarmCount")]
         public AccessKeyAlarmCount[] AccessKeyAlarmCount{ get; set; }
 
         /// <summary>
         /// 操作保护是否开启 0 未开启 1 已开启
         /// </summary>
-        [JsonProperty("ActionFlag")]
+        [Newtonsoft.Json.JsonProperty("ActionFlag")]
         public long? ActionFlag{ get; set; }
 
         /// <summary>
         /// 登录保护是否开启 0 未开启 1 已开启
         /// </summary>
-        [JsonProperty("LoginFlag")]
+        [Newtonsoft.Json.JsonProperty("LoginFlag")]
         public long? LoginFlag{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

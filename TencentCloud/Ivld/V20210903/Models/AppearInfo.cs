@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppearInfo : AbstractModel
+    public class AppearInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关键词在音频文本结果中的出现位置数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioAppearSet")]
+        [Newtonsoft.Json.JsonProperty("AudioAppearSet")]
         public TextAppearInfo[] AudioAppearSet{ get; set; }
 
         /// <summary>
         /// 关键词在可视文本结果中的出现位置数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextAppearSet")]
+        [Newtonsoft.Json.JsonProperty("TextAppearSet")]
         public TextAppearInfo[] TextAppearSet{ get; set; }
 
         /// <summary>
         /// 关键词在视频信息中的出现位置数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoAppearSet")]
+        [Newtonsoft.Json.JsonProperty("VideoAppearSet")]
         public VideoAppearInfo[] VideoAppearSet{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mmps.V20200710.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlySecMiniAppScanReportListRequest : AbstractModel
+    public class DescribeFlySecMiniAppScanReportListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 小程序AppID
         /// </summary>
-        [JsonProperty("MiniAppID")]
+        [Newtonsoft.Json.JsonProperty("MiniAppID")]
         public string MiniAppID{ get; set; }
 
         /// <summary>
         /// 诊断方式 1:基础诊断，2:深度诊断
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// 诊断状态 -1:查询全部, 0:排队中, 1:成功, 2:失败, 3:进行中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 查询数量, 0:查询所有, 其他值:最近几次的诊断数量
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 小程序版本
         /// </summary>
-        [JsonProperty("MiniAppVersion")]
+        [Newtonsoft.Json.JsonProperty("MiniAppVersion")]
         public string MiniAppVersion{ get; set; }
 
 

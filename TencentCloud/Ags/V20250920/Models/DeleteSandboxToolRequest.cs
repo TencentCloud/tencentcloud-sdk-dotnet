@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSandboxToolRequest : AbstractModel
+    public class DeleteSandboxToolRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 沙箱工具ID
         /// </summary>
-        [JsonProperty("ToolId")]
+        [Newtonsoft.Json.JsonProperty("ToolId")]
         public string ToolId{ get; set; }
 
 

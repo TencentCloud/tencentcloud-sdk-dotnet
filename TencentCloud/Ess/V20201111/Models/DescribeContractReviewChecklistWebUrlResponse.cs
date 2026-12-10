@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeContractReviewChecklistWebUrlResponse : AbstractModel
+    public class DescribeContractReviewChecklistWebUrlResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 嵌入式web页面链接。注意：`链接有效期为5分钟，且链接仅能使用一次。`
         /// </summary>
-        [JsonProperty("WebUrl")]
+        [Newtonsoft.Json.JsonProperty("WebUrl")]
         public string WebUrl{ get; set; }
 
         /// <summary>
         /// 清单 id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

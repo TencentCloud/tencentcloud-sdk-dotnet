@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlDevicePresetRequest : AbstractModel
+    public class ControlDevicePresetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道 ID（从通道查询接口DescribeDeviceChannel中获取）
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Iss.V20230517.Models
         /// set:预置位设置；
         /// del:预置位删除）
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public string Cmd{ get; set; }
 
         /// <summary>
         /// 预置位索引（只支持1-10的索引位置，超出报错）
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
 

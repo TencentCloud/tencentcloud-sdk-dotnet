@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchCommandBySidRequest : AbstractModel
+    public class SearchCommandBySidRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>会话Id</p>
         /// </summary>
-        [JsonProperty("Sid")]
+        [Newtonsoft.Json.JsonProperty("Sid")]
         public string Sid{ get; set; }
 
         /// <summary>
         /// <p>命令，可模糊搜索</p>
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public string Cmd{ get; set; }
 
         /// <summary>
         /// <p>Cmd字段是前端传值是否进行base64.<br>0:否，1：是</p>
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public ulong? Encoding{ get; set; }
 
         /// <summary>
         /// <p>偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>每页容量，默认20，最大200</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>根据拦截状态进行过滤，1-已放行，2-已阻断，3-复核</p>
         /// </summary>
-        [JsonProperty("AuditAction")]
+        [Newtonsoft.Json.JsonProperty("AuditAction")]
         public ulong?[] AuditAction{ get; set; }
 
 

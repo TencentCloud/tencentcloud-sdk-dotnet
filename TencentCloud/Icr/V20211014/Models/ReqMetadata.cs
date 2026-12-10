@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Icr.V20211014.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReqMetadata : AbstractModel
+    public class ReqMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 渠道
         /// </summary>
-        [JsonProperty("ChannelID")]
+        [Newtonsoft.Json.JsonProperty("ChannelID")]
         public string ChannelID{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("BusinessName")]
+        [Newtonsoft.Json.JsonProperty("BusinessName")]
         public string BusinessName{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("GUID")]
+        [Newtonsoft.Json.JsonProperty("GUID")]
         public string GUID{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// 位置定位服务
         /// </summary>
-        [JsonProperty("LBS")]
+        [Newtonsoft.Json.JsonProperty("LBS")]
         public ReqMetadataLBS LBS{ get; set; }
 
         /// <summary>
         /// 透传字段
         /// </summary>
-        [JsonProperty("Vagrants")]
+        [Newtonsoft.Json.JsonProperty("Vagrants")]
         public ReqMetadataVagrant[] Vagrants{ get; set; }
 
 

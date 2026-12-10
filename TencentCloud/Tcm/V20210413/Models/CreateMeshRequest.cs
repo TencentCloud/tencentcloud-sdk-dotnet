@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMeshRequest : AbstractModel
+    public class CreateMeshRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mesh名称
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// Mesh版本
         /// </summary>
-        [JsonProperty("MeshVersion")]
+        [Newtonsoft.Json.JsonProperty("MeshVersion")]
         public string MeshVersion{ get; set; }
 
         /// <summary>
         /// Mesh类型，取值范围：
         /// - HOSTED：托管网格
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Mesh配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public MeshConfig Config{ get; set; }
 
         /// <summary>
         /// 关联集群
         /// </summary>
-        [JsonProperty("ClusterList")]
+        [Newtonsoft.Json.JsonProperty("ClusterList")]
         public Cluster[] ClusterList{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
 

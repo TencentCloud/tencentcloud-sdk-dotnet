@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportInfo : AbstractModel
+    public class ExportInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志主题ID</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>日志导出任务ID</p>
         /// </summary>
-        [JsonProperty("ExportId")]
+        [Newtonsoft.Json.JsonProperty("ExportId")]
         public string ExportId{ get; set; }
 
         /// <summary>
         /// <p>日志导出查询语句</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>日志导出文件名</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>日志文件大小</p><p>单位：Byte</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// <p>日志导出时间排序</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>日志导出格式</p>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// <p>日志导出数量</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// <p>日志下载状态。Processing:导出正在进行中，Completed:导出完成，Failed:导出失败，Expired:日志导出已过期(三天有效期), Queuing 排队中</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>日志导出起始时间，毫秒时间戳</p>
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public long? From{ get; set; }
 
         /// <summary>
         /// <p>日志导出结束时间，毫秒时间戳</p>
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public long? To{ get; set; }
 
         /// <summary>
         /// <p>日志导出路径,有效期一个小时，请尽快使用该路径下载。</p>
         /// </summary>
-        [JsonProperty("CosPath")]
+        [Newtonsoft.Json.JsonProperty("CosPath")]
         public string CosPath{ get; set; }
 
         /// <summary>
         /// <p>日志导出创建时间<br>时间格式：yyyy-MM-dd HH:mm:ss</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>语法规则。 默认值为0。<br>0：Lucene语法，1：CQL语法。</p>
         /// </summary>
-        [JsonProperty("SyntaxRule")]
+        [Newtonsoft.Json.JsonProperty("SyntaxRule")]
         public ulong? SyntaxRule{ get; set; }
 
         /// <summary>
         /// <p>导出字段</p>
         /// </summary>
-        [JsonProperty("DerivedFields")]
+        [Newtonsoft.Json.JsonProperty("DerivedFields")]
         public string[] DerivedFields{ get; set; }
 
         /// <summary>
         /// <p>日志导出创建时间，毫秒时间戳</p><p>单位：ms</p>
         /// </summary>
-        [JsonProperty("CreateTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CreateTimestamp")]
         public ulong? CreateTimestamp{ get; set; }
 
 

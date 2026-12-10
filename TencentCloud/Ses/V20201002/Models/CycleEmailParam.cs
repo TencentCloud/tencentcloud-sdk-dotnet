@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CycleEmailParam : AbstractModel
+    public class CycleEmailParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务开始时间
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// 任务周期 小时维度
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public ulong? IntervalTime{ get; set; }
 
         /// <summary>
         /// 是否终止周期，用于任务更新 0否1是
         /// </summary>
-        [JsonProperty("TermCycle")]
+        [Newtonsoft.Json.JsonProperty("TermCycle")]
         public ulong? TermCycle{ get; set; }
 
 

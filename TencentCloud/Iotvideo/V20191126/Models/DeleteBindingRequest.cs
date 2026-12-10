@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBindingRequest : AbstractModel
+    public class DeleteBindingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 终端用户在IoT Video上的唯一标识ID
         /// </summary>
-        [JsonProperty("AccessId")]
+        [Newtonsoft.Json.JsonProperty("AccessId")]
         public string AccessId{ get; set; }
 
         /// <summary>
         /// 设备TID
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
         /// <summary>
         /// 用户角色，owner：主人，guest：访客
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
 

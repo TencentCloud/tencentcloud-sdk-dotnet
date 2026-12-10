@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageData : AbstractModel
+    public class ImageData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,83 +32,83 @@ namespace TencentCloud.Cms.V20190321.Models
         /// 20103：性感
         /// 24001：暴恐
         /// </summary>
-        [JsonProperty("EvilType")]
+        [Newtonsoft.Json.JsonProperty("EvilType")]
         public long? EvilType{ get; set; }
 
         /// <summary>
         /// 图片性感详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HotDetect")]
+        [Newtonsoft.Json.JsonProperty("HotDetect")]
         public ImageHotDetect HotDetect{ get; set; }
 
         /// <summary>
         /// 是否恶意 0：正常 1：可疑
         /// </summary>
-        [JsonProperty("EvilFlag")]
+        [Newtonsoft.Json.JsonProperty("EvilFlag")]
         public long? EvilFlag{ get; set; }
 
         /// <summary>
         /// 图片二维码详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeDetect")]
+        [Newtonsoft.Json.JsonProperty("CodeDetect")]
         public CodeDetect CodeDetect{ get; set; }
 
         /// <summary>
         /// 图片涉政详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolityDetect")]
+        [Newtonsoft.Json.JsonProperty("PolityDetect")]
         public ImagePolityDetect PolityDetect{ get; set; }
 
         /// <summary>
         /// 图片违法详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IllegalDetect")]
+        [Newtonsoft.Json.JsonProperty("IllegalDetect")]
         public ImageIllegalDetect IllegalDetect{ get; set; }
 
         /// <summary>
         /// 图片涉黄详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PornDetect")]
+        [Newtonsoft.Json.JsonProperty("PornDetect")]
         public ImagePornDetect PornDetect{ get; set; }
 
         /// <summary>
         /// 图片暴恐详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TerrorDetect")]
+        [Newtonsoft.Json.JsonProperty("TerrorDetect")]
         public ImageTerrorDetect TerrorDetect{ get; set; }
 
         /// <summary>
         /// 图片OCR详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OCRDetect")]
+        [Newtonsoft.Json.JsonProperty("OCRDetect")]
         public OCRDetect OCRDetect{ get; set; }
 
         /// <summary>
         /// logo详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogoDetect")]
+        [Newtonsoft.Json.JsonProperty("LogoDetect")]
         public LogoDetail LogoDetect{ get; set; }
 
         /// <summary>
         /// 图片相似度详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Similar")]
+        [Newtonsoft.Json.JsonProperty("Similar")]
         public Similar Similar{ get; set; }
 
         /// <summary>
         /// 手机检测详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneDetect")]
+        [Newtonsoft.Json.JsonProperty("PhoneDetect")]
         public PhoneDetect PhoneDetect{ get; set; }
 
 

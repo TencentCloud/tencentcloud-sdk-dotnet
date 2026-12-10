@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AspInfo : AbstractModel
+    public class AspInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份策略ID
         /// </summary>
-        [JsonProperty("AspId")]
+        [Newtonsoft.Json.JsonProperty("AspId")]
         public string AspId{ get; set; }
 
         /// <summary>
         /// 备份策略名称
         /// </summary>
-        [JsonProperty("AspName")]
+        [Newtonsoft.Json.JsonProperty("AspName")]
         public string AspName{ get; set; }
 
         /// <summary>
         /// 备份策略状态
         /// </summary>
-        [JsonProperty("AspState")]
+        [Newtonsoft.Json.JsonProperty("AspState")]
         public string AspState{ get; set; }
 
         /// <summary>
         /// 备份策略执行详情
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public Policy[] Policy{ get; set; }
 
         /// <summary>
         /// 备份策略是否使能
         /// </summary>
-        [JsonProperty("IsActivated")]
+        [Newtonsoft.Json.JsonProperty("IsActivated")]
         public bool? IsActivated{ get; set; }
 
         /// <summary>
         /// 是否永久保留
         /// </summary>
-        [JsonProperty("IsPermanent")]
+        [Newtonsoft.Json.JsonProperty("IsPermanent")]
         public bool? IsPermanent{ get; set; }
 
         /// <summary>
         /// 保留时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetentionDays")]
+        [Newtonsoft.Json.JsonProperty("RetentionDays")]
         public ulong? RetentionDays{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListConsoleGroupsRequest : AbstractModel
+    public class ListConsoleGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>页码，从1开始，默认1</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页大小，默认10，最小10，最大100</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>通过用户组ID批量查询；用户组ID可通过 ListConsoleGroups 接口获取</p>
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
         /// <p>用户组名称模糊匹配</p>
         /// </summary>
-        [JsonProperty("GroupKeyword")]
+        [Newtonsoft.Json.JsonProperty("GroupKeyword")]
         public string GroupKeyword{ get; set; }
 
         /// <summary>
         /// <p>多字段排序，如 [{Name: &#39;CreateTime&#39;, Direction: &#39;Desc&#39;}, {Name: &#39;UserName&#39;, Direction: &#39;Asc&#39;}]，默认按创建时间降序</p>
         /// </summary>
-        [JsonProperty("OrderBys")]
+        [Newtonsoft.Json.JsonProperty("OrderBys")]
         public OrderBy[] OrderBys{ get; set; }
 
 

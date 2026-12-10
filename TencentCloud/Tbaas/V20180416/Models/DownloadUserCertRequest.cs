@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadUserCertRequest : AbstractModel
+    public class DownloadUserCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名，固定字段：cert_mng
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 操作名，固定字段：cert_download_for_user
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 证书ID，可以在证书详情页面获取
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public ulong? CertId{ get; set; }
 
         /// <summary>
         /// 证书DN，可以在证书详情页面获取
         /// </summary>
-        [JsonProperty("CertDn")]
+        [Newtonsoft.Json.JsonProperty("CertDn")]
         public string CertDn{ get; set; }
 
         /// <summary>
         /// 区块链网络ID，可在区块链网络详情或列表中获取
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 下载证书的组织名称，可以在组织管理列表中获取当前组织的名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
 

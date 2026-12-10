@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployRecordDetail : AbstractModel
+    public class DeployRecordDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部署记录详情ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 部署证书ID
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// 原绑定证书ID
         /// </summary>
-        [JsonProperty("OldCertId")]
+        [Newtonsoft.Json.JsonProperty("OldCertId")]
         public string OldCertId{ get; set; }
 
         /// <summary>
         /// 部署实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 部署实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 部署监听器ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 部署域名列表
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// 部署监听器协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 部署状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 部署错误信息
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// 部署记录详情创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 部署记录详情最后一次更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 部署监听器名称
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// 是否开启SNI
         /// </summary>
-        [JsonProperty("SniSwitch")]
+        [Newtonsoft.Json.JsonProperty("SniSwitch")]
         public long? SniSwitch{ get; set; }
 
         /// <summary>
         /// COS存储桶名称
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// secret名称
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// TCB环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 部署的TCB类型
         /// </summary>
-        [JsonProperty("TCBType")]
+        [Newtonsoft.Json.JsonProperty("TCBType")]
         public string TCBType{ get; set; }
 
         /// <summary>
         /// 部署的TCB地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 部署CLB监听器的Url
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string[] Url{ get; set; }
 
         /// <summary>
         /// 当前部署证书加密算法
         /// </summary>
-        [JsonProperty("Algorithm")]
+        [Newtonsoft.Json.JsonProperty("Algorithm")]
         public string Algorithm{ get; set; }
 
         /// <summary>
         /// 原证书加密算法
         /// </summary>
-        [JsonProperty("OldAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("OldAlgorithm")]
         public string OldAlgorithm{ get; set; }
 
         /// <summary>
         /// 实例状态，不同云产品状态不一样
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// 监听器状态
         /// </summary>
-        [JsonProperty("ListenerStatus")]
+        [Newtonsoft.Json.JsonProperty("ListenerStatus")]
         public string ListenerStatus{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInstanceCountDto : AbstractModel
+    public class TaskInstanceCountDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成功的实例数
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public ulong? Success{ get; set; }
 
         /// <summary>
         /// 执行中实例数
         /// </summary>
-        [JsonProperty("Running")]
+        [Newtonsoft.Json.JsonProperty("Running")]
         public ulong? Running{ get; set; }
 
         /// <summary>
         /// 等待中的实例数
         /// </summary>
-        [JsonProperty("Waiting")]
+        [Newtonsoft.Json.JsonProperty("Waiting")]
         public ulong? Waiting{ get; set; }
 
         /// <summary>
         /// 等待上游实例数
         /// </summary>
-        [JsonProperty("Depend")]
+        [Newtonsoft.Json.JsonProperty("Depend")]
         public ulong? Depend{ get; set; }
 
         /// <summary>
         /// 失败实例数
         /// </summary>
-        [JsonProperty("Failed")]
+        [Newtonsoft.Json.JsonProperty("Failed")]
         public ulong? Failed{ get; set; }
 
         /// <summary>
         /// 永久终止实例数
         /// </summary>
-        [JsonProperty("Stopped")]
+        [Newtonsoft.Json.JsonProperty("Stopped")]
         public ulong? Stopped{ get; set; }
 
 

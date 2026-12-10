@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgeIpSwitch : AbstractModel
+    public class EdgeIpSwitch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公网IP
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// vpc 中第一个EIP开关打开，需要指定子网创建私有连接
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 创建私有连接指定IP
         /// </summary>
-        [JsonProperty("EndpointIp")]
+        [Newtonsoft.Json.JsonProperty("EndpointIp")]
         public string EndpointIp{ get; set; }
 
         /// <summary>
         /// 0 : 旁路 1 : 串行
         /// </summary>
-        [JsonProperty("SwitchMode")]
+        [Newtonsoft.Json.JsonProperty("SwitchMode")]
         public long? SwitchMode{ get; set; }
 
 

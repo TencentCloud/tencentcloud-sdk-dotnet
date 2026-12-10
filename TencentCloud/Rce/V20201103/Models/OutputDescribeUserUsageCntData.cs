@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputDescribeUserUsageCntData : AbstractModel
+    public class OutputDescribeUserUsageCntData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 错误码，0 表示成功，非0表示失败错误码。 0：成功 4300：未开通服务
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 业务详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public OutputDescribeUserUsageCnt Value{ get; set; }
 
 

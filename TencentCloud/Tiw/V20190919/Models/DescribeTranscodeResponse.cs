@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTranscodeResponse : AbstractModel
+    public class DescribeTranscodeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文档的总页数
         /// </summary>
-        [JsonProperty("Pages")]
+        [Newtonsoft.Json.JsonProperty("Pages")]
         public long? Pages{ get; set; }
 
         /// <summary>
         /// 转码的当前进度,取值范围为0~100
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// 文档的分辨率
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 静态转码：文档每一页的图片URL前缀，比如，该URL前缀为`http://example.com/g0jb42ps49vtebjshilb/`，那么文档第1页的图片URL为
         /// `http://example.com/g0jb42ps49vtebjshilb/1.jpg`，其它页以此类推
         /// </summary>
-        [JsonProperty("ResultUrl")]
+        [Newtonsoft.Json.JsonProperty("ResultUrl")]
         public string ResultUrl{ get; set; }
 
         /// <summary>
@@ -57,19 +55,19 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - PROCESSING: 转换中
         /// - FINISHED: 转换完成
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 转码任务的唯一标识Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 文档的文件名
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
@@ -78,60 +76,60 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 如果发起文档转码请求参数中带了ThumbnailResolution参数，并且转码类型为动态转码，该参数不为空，其余情况该参数为空字符串
         /// </summary>
-        [JsonProperty("ThumbnailUrl")]
+        [Newtonsoft.Json.JsonProperty("ThumbnailUrl")]
         public string ThumbnailUrl{ get; set; }
 
         /// <summary>
         /// 动态转码缩略图生成分辨率
         /// </summary>
-        [JsonProperty("ThumbnailResolution")]
+        [Newtonsoft.Json.JsonProperty("ThumbnailResolution")]
         public string ThumbnailResolution{ get; set; }
 
         /// <summary>
         /// 转码压缩文件下载的URL，如果发起文档转码请求参数中`CompressFileType`为空或者不是支持的压缩格式，该参数为空字符串
         /// </summary>
-        [JsonProperty("CompressFileUrl")]
+        [Newtonsoft.Json.JsonProperty("CompressFileUrl")]
         public string CompressFileUrl{ get; set; }
 
         /// <summary>
         /// 资源清单文件下载URL(内测体验)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceListUrl")]
+        [Newtonsoft.Json.JsonProperty("ResourceListUrl")]
         public string ResourceListUrl{ get; set; }
 
         /// <summary>
         /// 文档制作方式(内测体验)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ext")]
+        [Newtonsoft.Json.JsonProperty("Ext")]
         public string Ext{ get; set; }
 
         /// <summary>
         /// 文档转码任务创建时间，单位s
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 文档转码任务分配时间，单位s
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssignTime")]
+        [Newtonsoft.Json.JsonProperty("AssignTime")]
         public ulong? AssignTime{ get; set; }
 
         /// <summary>
         /// 文档转码任务完成时间，单位s
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FinishedTime")]
+        [Newtonsoft.Json.JsonProperty("FinishedTime")]
         public ulong? FinishedTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Sts.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssumeRoleWithWebIdentityRequest : AbstractModel
+    public class AssumeRoleWithWebIdentityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 身份提供商名称
         /// </summary>
-        [JsonProperty("ProviderId")]
+        [Newtonsoft.Json.JsonProperty("ProviderId")]
         public string ProviderId{ get; set; }
 
         /// <summary>
         /// IdP签发的OIDC令牌
         /// </summary>
-        [JsonProperty("WebIdentityToken")]
+        [Newtonsoft.Json.JsonProperty("WebIdentityToken")]
         public string WebIdentityToken{ get; set; }
 
         /// <summary>
         /// 角色访问描述名
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
         /// 会话名称
         /// </summary>
-        [JsonProperty("RoleSessionName")]
+        [Newtonsoft.Json.JsonProperty("RoleSessionName")]
         public string RoleSessionName{ get; set; }
 
         /// <summary>
         /// 指定临时访问凭证的有效期，单位：秒，默认 7200 秒，最长可设定有效期为 43200 秒
         /// </summary>
-        [JsonProperty("DurationSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationSeconds")]
         public long? DurationSeconds{ get; set; }
 
 

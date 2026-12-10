@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoBackupPolicy : AbstractModel
+    public class AutoBackupPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>定期备份策略是否激活。</p>
         /// </summary>
-        [JsonProperty("IsActivated")]
+        [Newtonsoft.Json.JsonProperty("IsActivated")]
         public bool? IsActivated{ get; set; }
 
         /// <summary>
         /// <p>使用该定期备份策略创建出来的备份是否永久保留。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsPermanent")]
+        [Newtonsoft.Json.JsonProperty("IsPermanent")]
         public bool? IsPermanent{ get; set; }
 
         /// <summary>
         /// <p>使用该定期备份策略创建出来的备份是否永久保留。</p>
         /// </summary>
-        [JsonProperty("NextTriggerTime")]
+        [Newtonsoft.Json.JsonProperty("NextTriggerTime")]
         public string NextTriggerTime{ get; set; }
 
         /// <summary>
         /// <p>NORMAL</p>
         /// </summary>
-        [JsonProperty("AutoBackupPolicyState")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupPolicyState")]
         public string AutoBackupPolicyState{ get; set; }
 
         /// <summary>
         /// <p>备份策略的名称。</p>
         /// </summary>
-        [JsonProperty("AutoBackupPolicyName")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupPolicyName")]
         public string AutoBackupPolicyName{ get; set; }
 
         /// <summary>
         /// <p>定期备份的执行策略。</p>
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public Policy[] Policy{ get; set; }
 
         /// <summary>
         /// <p>备份策略ID。</p>
         /// </summary>
-        [JsonProperty("AutoBackupPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupPolicyId")]
         public string AutoBackupPolicyId{ get; set; }
 
         /// <summary>
         /// <p>备份策略的创建时间。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>使用该定期备份策略创建出来的备份保留天数。</p>
         /// </summary>
-        [JsonProperty("RetentionDays")]
+        [Newtonsoft.Json.JsonProperty("RetentionDays")]
         public ulong? RetentionDays{ get; set; }
 
         /// <summary>
         /// <p>用户AppId。</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>定期备份策略绑定的实例ID列表。</p>
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// <p>使用该定期备份策略创建的备份最大保留月数</p>
         /// </summary>
-        [JsonProperty("RetentionMonths")]
+        [Newtonsoft.Json.JsonProperty("RetentionMonths")]
         public ulong? RetentionMonths{ get; set; }
 
         /// <summary>
         /// <p>使用该定期备份策略创建的备份最大保留数量</p>
         /// </summary>
-        [JsonProperty("RetentionAmount")]
+        [Newtonsoft.Json.JsonProperty("RetentionAmount")]
         public ulong? RetentionAmount{ get; set; }
 
         /// <summary>
         /// <p>创建人。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// <p>主账号uin。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountUin")]
+        [Newtonsoft.Json.JsonProperty("AccountUin")]
         public string AccountUin{ get; set; }
 
         /// <summary>
         /// <p>子账号uin。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// <p>策略存储类型</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>备份库ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
         /// <summary>
         /// <p>高级保留策略</p>
         /// </summary>
-        [JsonProperty("AdvancedRetentionPolicy")]
+        [Newtonsoft.Json.JsonProperty("AdvancedRetentionPolicy")]
         public AdvancedRetentionPolicy AdvancedRetentionPolicy{ get; set; }
 
         /// <summary>
         /// <p>备份资源信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupResourceInfos")]
+        [Newtonsoft.Json.JsonProperty("BackupResourceInfos")]
         public BackupResourceInfo[] BackupResourceInfos{ get; set; }
 
 

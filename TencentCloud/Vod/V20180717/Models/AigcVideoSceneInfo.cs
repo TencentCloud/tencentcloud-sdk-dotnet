@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcVideoSceneInfo : AbstractModel
+    public class AigcVideoSceneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AIGC 生视频场景类型。</p><p>枚举值：</p><ul><li>product_showcase：  产品360度展示。</li><li>character_scene： 角色场景。</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>产品展示参数配置。</p>
         /// </summary>
-        [JsonProperty("ProductShowcaseConfig")]
+        [Newtonsoft.Json.JsonProperty("ProductShowcaseConfig")]
         public ProductShowcaseConfig ProductShowcaseConfig{ get; set; }
 
         /// <summary>
         /// <p>角色场景参数配置。</p>
         /// </summary>
-        [JsonProperty("CharacterSceneConfig")]
+        [Newtonsoft.Json.JsonProperty("CharacterSceneConfig")]
         public CharacterSceneConfig CharacterSceneConfig{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdz.V20221123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudDedicatedZoneHostsResponse : AbstractModel
+    public class DescribeCloudDedicatedZoneHostsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>返回Host和Host上部署的实例信息之间的关系</p>
         /// </summary>
-        [JsonProperty("CloudDedicatedZoneHostsInfoSet")]
+        [Newtonsoft.Json.JsonProperty("CloudDedicatedZoneHostsInfoSet")]
         public CloudDedicatedZoneHostsInfo[] CloudDedicatedZoneHostsInfoSet{ get; set; }
 
         /// <summary>
         /// <p>母机总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

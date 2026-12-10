@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotRatings : AbstractModel
+    public class BotRatings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 恶意 Bot 请求的执行动作。 SecurityAction 的 Name 取值支持：<li>Deny：拦截；</li><li>Monitor：观察；</li><li>Allow：放行；</li><li>Challenge：挑战，其中 ChallengeActionParameters 中的 ChallengeOption 支持 JSChallenge 和 ManagedChallenge。</li>
         /// </summary>
-        [JsonProperty("HighRiskBotRequestsAction")]
+        [Newtonsoft.Json.JsonProperty("HighRiskBotRequestsAction")]
         public SecurityAction HighRiskBotRequestsAction{ get; set; }
 
         /// <summary>
         /// 疑似 Bot 请求的执行动作。 SecurityAction 的 Name 取值支持：<li>Deny：拦截；</li><li>Monitor：观察；</li><li>Allow：放行；</li><li>Challenge：挑战，其中 ChallengeActionParameters 中的 ChallengeOption 支持 JSChallenge 和 ManagedChallenge。</li>
         /// </summary>
-        [JsonProperty("LikelyBotRequestsAction")]
+        [Newtonsoft.Json.JsonProperty("LikelyBotRequestsAction")]
         public SecurityAction LikelyBotRequestsAction{ get; set; }
 
         /// <summary>
         /// 友好 Bot 请求的执行动作。 SecurityAction 的 Name 取值支持：<li>Deny：拦截；</li><li>Monitor：观察；</li><li>Allow：放行；</li><li>Challenge：挑战，其中 ChallengeActionParameters 中的 ChallengeOption 支持 JSChallenge 和 ManagedChallenge。</li>
         /// </summary>
-        [JsonProperty("VerifiedBotRequestsAction")]
+        [Newtonsoft.Json.JsonProperty("VerifiedBotRequestsAction")]
         public SecurityAction VerifiedBotRequestsAction{ get; set; }
 
         /// <summary>
         /// 正常 Bot 请求的执行动作。 SecurityAction 的 Name 取值支持：<li>Allow：放行。</li>
         /// </summary>
-        [JsonProperty("HumanRequestsAction")]
+        [Newtonsoft.Json.JsonProperty("HumanRequestsAction")]
         public SecurityAction HumanRequestsAction{ get; set; }
 
 

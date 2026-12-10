@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListModelsRsp : AbstractModel
+    public class ListModelsRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型列表
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public ModelInfo[] Items{ get; set; }
 
         /// <summary>
         /// 总数量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public string TotalCount{ get; set; }
 
         /// <summary>
         /// 分页令牌
         /// </summary>
-        [JsonProperty("NextPageToken")]
+        [Newtonsoft.Json.JsonProperty("NextPageToken")]
         public string NextPageToken{ get; set; }
 
 

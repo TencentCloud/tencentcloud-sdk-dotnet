@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RealTimeSpeechStatisticsItem : AbstractModel
+    public class RealTimeSpeechStatisticsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大陆地区DAU
         /// </summary>
-        [JsonProperty("MainLandDau")]
+        [Newtonsoft.Json.JsonProperty("MainLandDau")]
         public ulong? MainLandDau{ get; set; }
 
         /// <summary>
         /// 大陆地区PCU
         /// </summary>
-        [JsonProperty("MainLandPcu")]
+        [Newtonsoft.Json.JsonProperty("MainLandPcu")]
         public ulong? MainLandPcu{ get; set; }
 
         /// <summary>
         /// 大陆地区总使用时长，单位为min
         /// </summary>
-        [JsonProperty("MainLandDuration")]
+        [Newtonsoft.Json.JsonProperty("MainLandDuration")]
         public ulong? MainLandDuration{ get; set; }
 
         /// <summary>
         /// 海外地区DAU
         /// </summary>
-        [JsonProperty("OverseaDau")]
+        [Newtonsoft.Json.JsonProperty("OverseaDau")]
         public ulong? OverseaDau{ get; set; }
 
         /// <summary>
         /// 海外地区PCU
         /// </summary>
-        [JsonProperty("OverseaPcu")]
+        [Newtonsoft.Json.JsonProperty("OverseaPcu")]
         public ulong? OverseaPcu{ get; set; }
 
         /// <summary>
         /// 海外地区总使用时长，单位为min
         /// </summary>
-        [JsonProperty("OverseaDuration")]
+        [Newtonsoft.Json.JsonProperty("OverseaDuration")]
         public ulong? OverseaDuration{ get; set; }
 
 

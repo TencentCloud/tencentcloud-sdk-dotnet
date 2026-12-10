@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoverBySnapshotTaskInput : AbstractModel
+    public class CoverBySnapshotTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定时间点截图模板 ID。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Time：依照时间点截图</li>
         /// <li>Percent：依照百分比截图</li>
         /// </summary>
-        [JsonProperty("PositionType")]
+        [Newtonsoft.Json.JsonProperty("PositionType")]
         public string PositionType{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>对于依照时间点截图，该值表示指定视频第几秒的截图作为封面</li>
         /// <li>对于依照百分比截图，该值表示使用视频百分之多少的截图作为封面</li>
         /// </summary>
-        [JsonProperty("PositionValue")]
+        [Newtonsoft.Json.JsonProperty("PositionValue")]
         public float? PositionValue{ get; set; }
 
         /// <summary>
         /// 水印列表，支持多张图片或文字水印，最大可支持 10 张。
         /// </summary>
-        [JsonProperty("WatermarkSet")]
+        [Newtonsoft.Json.JsonProperty("WatermarkSet")]
         public WatermarkInput[] WatermarkSet{ get; set; }
 
 

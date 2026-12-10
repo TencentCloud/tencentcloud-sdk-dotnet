@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotebookInstanceSummary : AbstractModel
+    public class NotebookInstanceSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 最近修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedTime")]
         public string LastModifiedTime{ get; set; }
 
         /// <summary>
         /// notebook实例名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotebookInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NotebookInstanceName")]
         public string NotebookInstanceName{ get; set; }
 
         /// <summary>
@@ -54,70 +52,70 @@ namespace TencentCloud.Tione.V20191022.Models
         /// Failed: 失败
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotebookInstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("NotebookInstanceStatus")]
         public string NotebookInstanceStatus{ get; set; }
 
         /// <summary>
         /// 算力类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 启动时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartupTime")]
+        [Newtonsoft.Json.JsonProperty("StartupTime")]
         public string StartupTime{ get; set; }
 
         /// <summary>
         /// 运行截止时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
         /// <summary>
         /// 自动停止配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StoppingCondition")]
+        [Newtonsoft.Json.JsonProperty("StoppingCondition")]
         public StoppingCondition StoppingCondition{ get; set; }
 
         /// <summary>
         /// 是否是预付费实例
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Prepay")]
+        [Newtonsoft.Json.JsonProperty("Prepay")]
         public bool? Prepay{ get; set; }
 
         /// <summary>
         /// 计费标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BillingLabel")]
+        [Newtonsoft.Json.JsonProperty("BillingLabel")]
         public BillingLabel BillingLabel{ get; set; }
 
         /// <summary>
         /// 运行时长，秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuntimeInSeconds")]
+        [Newtonsoft.Json.JsonProperty("RuntimeInSeconds")]
         public long? RuntimeInSeconds{ get; set; }
 
         /// <summary>
         /// 剩余时长，秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RemainTimeInSeconds")]
+        [Newtonsoft.Json.JsonProperty("RemainTimeInSeconds")]
         public long? RemainTimeInSeconds{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiScheduleInfo : AbstractModel
+    public class AiScheduleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AI 定时任务 ID。</p>
         /// </summary>
-        [JsonProperty("ScheduleId")]
+        [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public string ScheduleId{ get; set; }
 
         /// <summary>
         /// <p>任务名称。最大 128 字符。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>执行提示词。最大 2048 字符。</p>
         /// </summary>
-        [JsonProperty("Prompts")]
+        [Newtonsoft.Json.JsonProperty("Prompts")]
         public string Prompts{ get; set; }
 
         /// <summary>
         /// <p>状态。取值：1（已启用）、2（已停用）。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>触发器</p>
         /// </summary>
-        [JsonProperty("Triggers")]
+        [Newtonsoft.Json.JsonProperty("Triggers")]
         public AiScheduleTriggerInfo[] Triggers{ get; set; }
 
         /// <summary>
         /// <p>最大触发次数，0 表示无限制。</p>
         /// </summary>
-        [JsonProperty("MaxFireCount")]
+        [Newtonsoft.Json.JsonProperty("MaxFireCount")]
         public long? MaxFireCount{ get; set; }
 
         /// <summary>
         /// <p>已触发次数。</p>
         /// </summary>
-        [JsonProperty("CurrentFireCount")]
+        [Newtonsoft.Json.JsonProperty("CurrentFireCount")]
         public long? CurrentFireCount{ get; set; }
 
         /// <summary>
         /// <p>生效开始时间，Unix 毫秒时间戳，0 表示立即生效。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>生效结束时间，Unix 毫秒时间戳，0 表示永不过期。</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间，Unix 毫秒时间戳。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间，Unix 毫秒时间戳。</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>身份信息</p>
         /// </summary>
-        [JsonProperty("Identity")]
+        [Newtonsoft.Json.JsonProperty("Identity")]
         public AIScheduleUserIdentity Identity{ get; set; }
 
 

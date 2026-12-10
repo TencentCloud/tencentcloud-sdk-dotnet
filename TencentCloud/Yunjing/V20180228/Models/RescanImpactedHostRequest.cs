@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RescanImpactedHostRequest : AbstractModel
+    public class RescanImpactedHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

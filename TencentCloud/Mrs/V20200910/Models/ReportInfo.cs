@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportInfo : AbstractModel
+    public class ReportInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 医院名称
         /// </summary>
-        [JsonProperty("Hospital")]
+        [Newtonsoft.Json.JsonProperty("Hospital")]
         public string Hospital{ get; set; }
 
         /// <summary>
         /// 科室名称
         /// </summary>
-        [JsonProperty("DepartmentName")]
+        [Newtonsoft.Json.JsonProperty("DepartmentName")]
         public string DepartmentName{ get; set; }
 
         /// <summary>
         /// 申请时间
         /// </summary>
-        [JsonProperty("BillingTime")]
+        [Newtonsoft.Json.JsonProperty("BillingTime")]
         public string BillingTime{ get; set; }
 
         /// <summary>
         /// 报告时间
         /// </summary>
-        [JsonProperty("ReportTime")]
+        [Newtonsoft.Json.JsonProperty("ReportTime")]
         public string ReportTime{ get; set; }
 
         /// <summary>
         /// 检查时间
         /// </summary>
-        [JsonProperty("InspectTime")]
+        [Newtonsoft.Json.JsonProperty("InspectTime")]
         public string InspectTime{ get; set; }
 
         /// <summary>
         /// 检查号
         /// </summary>
-        [JsonProperty("CheckNum")]
+        [Newtonsoft.Json.JsonProperty("CheckNum")]
         public string CheckNum{ get; set; }
 
         /// <summary>
         /// 影像号
         /// </summary>
-        [JsonProperty("ImageNum")]
+        [Newtonsoft.Json.JsonProperty("ImageNum")]
         public string ImageNum{ get; set; }
 
         /// <summary>
         /// 放射号
         /// </summary>
-        [JsonProperty("RadiationNum")]
+        [Newtonsoft.Json.JsonProperty("RadiationNum")]
         public string RadiationNum{ get; set; }
 
         /// <summary>
         /// 检验号
         /// </summary>
-        [JsonProperty("TestNum")]
+        [Newtonsoft.Json.JsonProperty("TestNum")]
         public string TestNum{ get; set; }
 
         /// <summary>
         /// 门诊号
         /// </summary>
-        [JsonProperty("OutpatientNum")]
+        [Newtonsoft.Json.JsonProperty("OutpatientNum")]
         public string OutpatientNum{ get; set; }
 
         /// <summary>
         /// 病理号
         /// </summary>
-        [JsonProperty("PathologyNum")]
+        [Newtonsoft.Json.JsonProperty("PathologyNum")]
         public string PathologyNum{ get; set; }
 
         /// <summary>
         /// 住院号
         /// </summary>
-        [JsonProperty("InHospitalNum")]
+        [Newtonsoft.Json.JsonProperty("InHospitalNum")]
         public string InHospitalNum{ get; set; }
 
         /// <summary>
         /// 样本号
         /// </summary>
-        [JsonProperty("SampleNum")]
+        [Newtonsoft.Json.JsonProperty("SampleNum")]
         public string SampleNum{ get; set; }
 
         /// <summary>
         /// 标本种类
         /// </summary>
-        [JsonProperty("SampleType")]
+        [Newtonsoft.Json.JsonProperty("SampleType")]
         public string SampleType{ get; set; }
 
         /// <summary>
         /// 病历号
         /// </summary>
-        [JsonProperty("MedicalRecordNum")]
+        [Newtonsoft.Json.JsonProperty("MedicalRecordNum")]
         public string MedicalRecordNum{ get; set; }
 
         /// <summary>
         /// 报告名称
         /// </summary>
-        [JsonProperty("ReportName")]
+        [Newtonsoft.Json.JsonProperty("ReportName")]
         public string ReportName{ get; set; }
 
         /// <summary>
         /// 超声号
         /// </summary>
-        [JsonProperty("UltraNum")]
+        [Newtonsoft.Json.JsonProperty("UltraNum")]
         public string UltraNum{ get; set; }
 
         /// <summary>
         /// 临床诊断
         /// </summary>
-        [JsonProperty("Diagnose")]
+        [Newtonsoft.Json.JsonProperty("Diagnose")]
         public string Diagnose{ get; set; }
 
         /// <summary>
         /// 检查项目
         /// </summary>
-        [JsonProperty("CheckItem")]
+        [Newtonsoft.Json.JsonProperty("CheckItem")]
         public string CheckItem{ get; set; }
 
         /// <summary>
         /// 检查方法
         /// </summary>
-        [JsonProperty("CheckMethod")]
+        [Newtonsoft.Json.JsonProperty("CheckMethod")]
         public string CheckMethod{ get; set; }
 
         /// <summary>
         /// 诊断时间
         /// </summary>
-        [JsonProperty("DiagnoseTime")]
+        [Newtonsoft.Json.JsonProperty("DiagnoseTime")]
         public string DiagnoseTime{ get; set; }
 
         /// <summary>
         /// 体检号
         /// </summary>
-        [JsonProperty("HealthCheckupNum")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckupNum")]
         public string HealthCheckupNum{ get; set; }
 
         /// <summary>
         /// 其它时间
         /// </summary>
-        [JsonProperty("OtherTime")]
+        [Newtonsoft.Json.JsonProperty("OtherTime")]
         public string OtherTime{ get; set; }
 
         /// <summary>
         /// 打印时间
         /// </summary>
-        [JsonProperty("PrintTime")]
+        [Newtonsoft.Json.JsonProperty("PrintTime")]
         public string PrintTime{ get; set; }
 
         /// <summary>
         /// 未归类时间
         /// </summary>
-        [JsonProperty("Times")]
+        [Newtonsoft.Json.JsonProperty("Times")]
         public Time[] Times{ get; set; }
 
         /// <summary>
         /// 床号
         /// </summary>
-        [JsonProperty("BedNo")]
+        [Newtonsoft.Json.JsonProperty("BedNo")]
         public string BedNo{ get; set; }
 
 

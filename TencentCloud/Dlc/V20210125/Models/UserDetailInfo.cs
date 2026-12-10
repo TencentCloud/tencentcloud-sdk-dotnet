@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserDetailInfo : AbstractModel
+    public class UserDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户Id
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 返回的信息类型，Group：返回的当前用户的工作组信息；DataAuth：返回的当前用户的数据权限信息；EngineAuth：返回的当前用户的引擎权限信息
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 用户类型：ADMIN：管理员 COMMON：一般用户
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
         /// <summary>
         /// 用户描述信息
         /// </summary>
-        [JsonProperty("UserDescription")]
+        [Newtonsoft.Json.JsonProperty("UserDescription")]
         public string UserDescription{ get; set; }
 
         /// <summary>
         /// 数据权限信息集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataPolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("DataPolicyInfo")]
         public Policys DataPolicyInfo{ get; set; }
 
         /// <summary>
         /// 引擎权限集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnginePolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("EnginePolicyInfo")]
         public Policys EnginePolicyInfo{ get; set; }
 
         /// <summary>
         /// 绑定到该用户的工作组集合信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkGroupInfo")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupInfo")]
         public WorkGroups WorkGroupInfo{ get; set; }
 
         /// <summary>
         /// 用户别名
         /// </summary>
-        [JsonProperty("UserAlias")]
+        [Newtonsoft.Json.JsonProperty("UserAlias")]
         public string UserAlias{ get; set; }
 
         /// <summary>
         /// 行过滤集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RowFilterInfo")]
+        [Newtonsoft.Json.JsonProperty("RowFilterInfo")]
         public Policys RowFilterInfo{ get; set; }
 
         /// <summary>
         /// 账号类型
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public string AccountType{ get; set; }
 
         /// <summary>
         /// 数据源权限集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogPolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("CatalogPolicyInfo")]
         public Policys CatalogPolicyInfo{ get; set; }
 
         /// <summary>
         /// 模型权限集合
         /// </summary>
-        [JsonProperty("ModelPolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("ModelPolicyInfo")]
         public Policys ModelPolicyInfo{ get; set; }
 
 

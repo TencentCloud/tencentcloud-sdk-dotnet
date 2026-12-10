@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConsumerOffsetsRequest : AbstractModel
+    public class DescribeConsumerOffsetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志主题对应的消费组标识
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// 时间戳(秒级时间戳)
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// 日志集id(日志主题对应的id)
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// 日志主题id
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 分区id
         /// </summary>
-        [JsonProperty("PartitionId")]
+        [Newtonsoft.Json.JsonProperty("PartitionId")]
         public string PartitionId{ get; set; }
 
         /// <summary>
         /// 获取offset方式。 0 表示 fetch_offset，1 表示 list_offset
         /// </summary>
-        [JsonProperty("OffsetType")]
+        [Newtonsoft.Json.JsonProperty("OffsetType")]
         public long? OffsetType{ get; set; }
 
 

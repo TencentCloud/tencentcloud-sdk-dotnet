@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertificatesRequest : AbstractModel
+    public class DescribeCertificatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,19 +32,19 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// -1，所有类型。
         /// 默认为-1。
         /// </summary>
-        [JsonProperty("CertificateType")]
+        [Newtonsoft.Json.JsonProperty("CertificateType")]
         public long? CertificateType{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 限制数量，默认为20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

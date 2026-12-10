@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosBucketAccessWay : AbstractModel
+    public class CosBucketAccessWay : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Csip.V20221121.Models
         /// specify 指定用户
         /// anonymous 可匿名访问
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// 用户数
         /// </summary>
-        [JsonProperty("AccessUserCount")]
+        [Newtonsoft.Json.JsonProperty("AccessUserCount")]
         public long? AccessUserCount{ get; set; }
 
         /// <summary>
         /// ak数
         /// </summary>
-        [JsonProperty("AccessAkCount")]
+        [Newtonsoft.Json.JsonProperty("AccessAkCount")]
         public long? AccessAkCount{ get; set; }
 
         /// <summary>
         /// 角色数
         /// </summary>
-        [JsonProperty("AccessRoleCount")]
+        [Newtonsoft.Json.JsonProperty("AccessRoleCount")]
         public long? AccessRoleCount{ get; set; }
 
 

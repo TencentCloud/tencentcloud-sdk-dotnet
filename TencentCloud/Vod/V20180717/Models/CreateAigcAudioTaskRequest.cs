@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAigcAudioTaskRequest : AbstractModel
+    public class CreateAigcAudioTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>点播应用 ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>模型名称。</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>指定模型特定版本号。默认使用系统当前所支持的模型稳定版本。</p>
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// <p>指定场景，目前支持sfx（音效）、music（音乐）。</p>
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
         /// <p>生成音频的描述</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// <p>参考视频信息</p>
         /// </summary>
-        [JsonProperty("VideoInfos")]
+        [Newtonsoft.Json.JsonProperty("VideoInfos")]
         public AigcAudioReferenceVideoInfo[] VideoInfos{ get; set; }
 
         /// <summary>
         /// <p>传入参考音频信息。</p><p>比如传入音频生成音乐时需要传入。</p>
         /// </summary>
-        [JsonProperty("AudioInfos")]
+        [Newtonsoft.Json.JsonProperty("AudioInfos")]
         public AigcAudioReferenceAudioInfo[] AudioInfos{ get; set; }
 
         /// <summary>
         /// <p>输出参数</p>
         /// </summary>
-        [JsonProperty("OutputConfig")]
+        [Newtonsoft.Json.JsonProperty("OutputConfig")]
         public AigcAudioOutputConfig OutputConfig{ get; set; }
 
         /// <summary>
         /// <p>用于传入一些模型需要的特殊场景参数，Json格式序列化成字符串。<br>示例：<br>{"camera_control":{"type":"simple"}}</p>
         /// </summary>
-        [JsonProperty("AdditionalParameters")]
+        [Newtonsoft.Json.JsonProperty("AdditionalParameters")]
         public string AdditionalParameters{ get; set; }
 
 

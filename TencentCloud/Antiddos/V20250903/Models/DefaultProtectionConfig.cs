@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DefaultProtectionConfig : AbstractModel
+    public class DefaultProtectionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DDoS 防护等级配置，决定清洗策略的灵敏度。</p><p>枚举值：</p><ul><li>high： 高灵敏度。清洗策略相对严格，建议在正常模式出现攻击透传时使用。</li><li>medium： 适中灵敏度（默认）。清洗策略适配绝大多数业务，可有效防护常见攻击。</li><li>low： 宽松灵敏度。清洗策略相对宽松，仅对具有明确攻击特征的攻击包进行防护。</li></ul><p>详见 <a href="https://cloud.tencent.com/document/product/297/139103">各个防护等级防护策略</a> 说明。</p>
         /// </summary>
-        [JsonProperty("SensitivityLevel")]
+        [Newtonsoft.Json.JsonProperty("SensitivityLevel")]
         public string SensitivityLevel{ get; set; }
 
 

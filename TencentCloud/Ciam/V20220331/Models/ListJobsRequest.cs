@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListJobsRequest : AbstractModel
+    public class ListJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户目录ID
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
         /// 任务ID列表，为空时返回全部任务
         /// </summary>
-        [JsonProperty("JobIds")]
+        [Newtonsoft.Json.JsonProperty("JobIds")]
         public string[] JobIds{ get; set; }
 
 

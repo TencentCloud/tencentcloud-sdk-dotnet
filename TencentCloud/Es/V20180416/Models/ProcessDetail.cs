@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessDetail : AbstractModel
+    public class ProcessDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>已完成数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Completed")]
+        [Newtonsoft.Json.JsonProperty("Completed")]
         public long? Completed{ get; set; }
 
         /// <summary>
         /// <p>剩余数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remain")]
+        [Newtonsoft.Json.JsonProperty("Remain")]
         public long? Remain{ get; set; }
 
         /// <summary>
         /// <p>总数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// <p>任务类型：<br>60：重启型任务<br>70：分片迁移型任务<br>80：节点变配任务</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// <p>预估剩余时间</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("EstimatedTimeRemaining")]
+        [Newtonsoft.Json.JsonProperty("EstimatedTimeRemaining")]
         public long? EstimatedTimeRemaining{ get; set; }
 
 

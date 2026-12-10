@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchBilling : AbstractModel
+    public class SearchBilling : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>计费标签列表</p>
         /// </summary>
-        [JsonProperty("BillingTagList")]
+        [Newtonsoft.Json.JsonProperty("BillingTagList")]
         public KVPair[] BillingTagList{ get; set; }
 
         /// <summary>
         /// <p>计费子业务类型</p>
         /// </summary>
-        [JsonProperty("FinanceSubBusinessType")]
+        [Newtonsoft.Json.JsonProperty("FinanceSubBusinessType")]
         public string FinanceSubBusinessType{ get; set; }
 
 

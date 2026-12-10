@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindSubnetsToNatGatewayRequest : AbstractModel
+    public class BindSubnetsToNatGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT网关ID，例如：nat-kdm476mp
         /// </summary>
-        [JsonProperty("NatId")]
+        [Newtonsoft.Json.JsonProperty("NatId")]
         public string NatId{ get; set; }
 
         /// <summary>
         /// 私有网络ID，例如：vpc-kd7d06of
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID列表，子网下全部IP将加入NAT，不区分网关转发方式
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
 

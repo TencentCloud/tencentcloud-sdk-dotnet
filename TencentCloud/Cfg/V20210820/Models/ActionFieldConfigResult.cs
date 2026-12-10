@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActionFieldConfigResult : AbstractModel
+    public class ActionFieldConfigResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动作ID
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public ulong? ActionId{ get; set; }
 
         /// <summary>
         /// 动作名称
         /// </summary>
-        [JsonProperty("ActionName")]
+        [Newtonsoft.Json.JsonProperty("ActionName")]
         public string ActionName{ get; set; }
 
         /// <summary>
         /// 动作对应的栏位配置详情
         /// </summary>
-        [JsonProperty("ConfigDetail")]
+        [Newtonsoft.Json.JsonProperty("ConfigDetail")]
         public ActionFieldConfigDetail[] ConfigDetail{ get; set; }
 
 

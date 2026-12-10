@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetReconstructDocumentResultResponse : AbstractModel
+    public class GetReconstructDocumentResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务状态。</p><ul><li><code>Success</code>：执行完成</li><li><code>Processing</code>：执行中</li><li><code>Pause</code>: 暂停</li><li><code>Failed</code>：执行失败</li><li><code>WaitExecute</code>：等待执行</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>解析结果的临时下载地址。文件类型为zip压缩包，下载链接有效期30分钟</p>
         /// </summary>
-        [JsonProperty("DocumentRecognizeResultUrl")]
+        [Newtonsoft.Json.JsonProperty("DocumentRecognizeResultUrl")]
         public string DocumentRecognizeResultUrl{ get; set; }
 
         /// <summary>
         /// <p>文档解析失败的页码</p>
         /// </summary>
-        [JsonProperty("FailedPages")]
+        [Newtonsoft.Json.JsonProperty("FailedPages")]
         public ReconstructDocumentFailedPage[] FailedPages{ get; set; }
 
         /// <summary>
         /// <p>文档拆分任务的用量</p>
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public DocumentUsage Usage{ get; set; }
 
         /// <summary>
         /// <p>文档解析任务失败错误信息，当文档解析任务失败会返回具体的错误信息</p>
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         [System.Obsolete]
         public ErrorInfo Error{ get; set; }
 
         /// <summary>
         /// <p>文档解析任务失败错误信息，当文档解析任务失败会返回具体的错误信息</p>
         /// </summary>
-        [JsonProperty("TaskErrInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskErrInfo")]
         public TaskErrInfo TaskErrInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

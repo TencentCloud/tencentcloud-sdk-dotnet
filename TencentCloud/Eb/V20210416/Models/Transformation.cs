@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Transformation : AbstractModel
+    public class Transformation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 描述如何提取数据，{"ExtractionInputPath":"$.data.payload","Format":"JSON"}
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Extraction")]
+        [Newtonsoft.Json.JsonProperty("Extraction")]
         public Extraction Extraction{ get; set; }
 
         /// <summary>
         /// 描述如何过滤数据;{"Filter":"{\"source\":\"ckafka.cloud.tencent\"}"}
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EtlFilter")]
+        [Newtonsoft.Json.JsonProperty("EtlFilter")]
         public EtlFilter EtlFilter{ get; set; }
 
         /// <summary>
         /// 描述如何数据转换;"OutputStructs":[{"Key":"op","Value":"$.op","ValueType":"JSONPATH"}]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Transform")]
+        [Newtonsoft.Json.JsonProperty("Transform")]
         public Transform Transform{ get; set; }
 
 

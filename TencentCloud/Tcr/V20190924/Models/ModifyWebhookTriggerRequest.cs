@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWebhookTriggerRequest : AbstractModel
+    public class ModifyWebhookTriggerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例Id</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// <p>触发器参数</p>
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public WebhookTrigger Trigger{ get; set; }
 
         /// <summary>
         /// <p>命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>产品名称，非空时创建的 webhook 将被隐藏</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>预热目标地域，AGS 镜像预热的目标地域，非 AGS 触发器为空</p>
         /// </summary>
-        [JsonProperty("PreheatRegion")]
+        [Newtonsoft.Json.JsonProperty("PreheatRegion")]
         public string PreheatRegion{ get; set; }
 
 

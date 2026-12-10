@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQServerlessInstance : AbstractModel
+    public class RabbitMQServerlessInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例Id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>实例版本号</p>
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public string InstanceVersion{ get; set; }
 
         /// <summary>
         /// <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>TPS</p>
         /// </summary>
-        [JsonProperty("MaxTps")]
+        [Newtonsoft.Json.JsonProperty("MaxTps")]
         public long? MaxTps{ get; set; }
 
         /// <summary>
         /// <p>带宽</p>
         /// </summary>
-        [JsonProperty("MaxBandWidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandWidth")]
         public long? MaxBandWidth{ get; set; }
 
         /// <summary>
         /// <p>集群过期时间</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>0-后付费，1-预付费</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>集群规格</p>
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// <p>异常信息</p>
         /// </summary>
-        [JsonProperty("ExceptionInformation")]
+        [Newtonsoft.Json.JsonProperty("ExceptionInformation")]
         public string ExceptionInformation{ get; set; }
 
         /// <summary>
         /// <p>公网接入点</p>
         /// </summary>
-        [JsonProperty("PublicAccessEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicAccessEndpoint")]
         public string PublicAccessEndpoint{ get; set; }
 
         /// <summary>
         /// <p>私有网络接入点</p>
         /// </summary>
-        [JsonProperty("Vpcs")]
+        [Newtonsoft.Json.JsonProperty("Vpcs")]
         public RabbitMQServerlessEndpoint[] Vpcs{ get; set; }
 
         /// <summary>
         /// <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public long? ClusterStatus{ get; set; }
 
         /// <summary>
         /// <p>集群类型：1</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>为了兼容托管版，固定值 0</p>
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// <p>为了兼容托管版，固定值 0</p>
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public long? MaxStorage{ get; set; }
 
         /// <summary>
         /// <p>隔离时间</p>
         /// </summary>
-        [JsonProperty("IsolatedTime")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTime")]
         public ulong? IsolatedTime{ get; set; }
 
         /// <summary>
         /// <p>Serverless 扩展字段</p>
         /// </summary>
-        [JsonProperty("ServerlessExt")]
+        [Newtonsoft.Json.JsonProperty("ServerlessExt")]
         public string ServerlessExt{ get; set; }
 
         /// <summary>
         /// <p>实例标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public RabbitMQServerlessTag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>公网TLS接入点</p>
         /// </summary>
-        [JsonProperty("TlsPublicAccessEndpoint")]
+        [Newtonsoft.Json.JsonProperty("TlsPublicAccessEndpoint")]
         public string TlsPublicAccessEndpoint{ get; set; }
 
 

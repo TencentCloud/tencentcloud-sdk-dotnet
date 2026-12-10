@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAIWorkbenchResourceInstancesRequest : AbstractModel
+    public class ListAIWorkbenchResourceInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源地图 ID</p>
         /// </summary>
-        [JsonProperty("ResourceMapId")]
+        [Newtonsoft.Json.JsonProperty("ResourceMapId")]
         public string ResourceMapId{ get; set; }
 
         /// <summary>
         /// <p>分页参数</p>
         /// </summary>
-        [JsonProperty("PageParams")]
+        [Newtonsoft.Json.JsonProperty("PageParams")]
         public PageByNumParams PageParams{ get; set; }
 
 

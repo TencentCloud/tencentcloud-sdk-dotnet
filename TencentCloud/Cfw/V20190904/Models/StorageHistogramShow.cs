@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageHistogramShow : AbstractModel
+    public class StorageHistogramShow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string[] StorageType{ get; set; }
 
         /// <summary>
         /// 日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Dates")]
+        [Newtonsoft.Json.JsonProperty("Dates")]
         public string[] Dates{ get; set; }
 
         /// <summary>
         /// 数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public IntArray[] Data{ get; set; }
 
 

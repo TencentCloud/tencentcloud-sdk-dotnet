@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpGeolocationInfo : AbstractModel
+    public class IpGeolocationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 国家信息
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// 省、州、郡一级行政区域信息
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// 市一级行政区域信息
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 市内区域信息
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 接入运营商信息
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public string Isp{ get; set; }
 
         /// <summary>
         /// 骨干运营商名称
         /// </summary>
-        [JsonProperty("AsName")]
+        [Newtonsoft.Json.JsonProperty("AsName")]
         public string AsName{ get; set; }
 
         /// <summary>
         /// 骨干运营商AS号
         /// </summary>
-        [JsonProperty("AsId")]
+        [Newtonsoft.Json.JsonProperty("AsId")]
         public string AsId{ get; set; }
 
         /// <summary>
         /// 注释信息。目前的填充值为移动接入用户的APN值，如无APN属性则为空
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// IP地址
         /// </summary>
-        [JsonProperty("AddressIp")]
+        [Newtonsoft.Json.JsonProperty("AddressIp")]
         public string AddressIp{ get; set; }
 
 

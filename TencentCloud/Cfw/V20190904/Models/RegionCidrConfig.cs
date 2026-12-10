@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionCidrConfig : AbstractModel
+    public class RegionCidrConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引流地域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// CIDR模式：0-跳过，1-自动，2-自定义
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CidrMode")]
+        [Newtonsoft.Json.JsonProperty("CidrMode")]
         public long? CidrMode{ get; set; }
 
         /// <summary>
         /// 自定义CIDR（CidrMode=2时必填），其它时候为空字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomCidr")]
+        [Newtonsoft.Json.JsonProperty("CustomCidr")]
         public string CustomCidr{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePsaRegulationsRequest : AbstractModel
+    public class DescribePsaRegulationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数量限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 规则ID过滤，支持模糊查询
         /// </summary>
-        [JsonProperty("PsaIds")]
+        [Newtonsoft.Json.JsonProperty("PsaIds")]
         public string[] PsaIds{ get; set; }
 
         /// <summary>
         /// 规则别名过滤，支持模糊查询
         /// </summary>
-        [JsonProperty("PsaNames")]
+        [Newtonsoft.Json.JsonProperty("PsaNames")]
         public string[] PsaNames{ get; set; }
 
         /// <summary>
         /// 标签过滤
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 排序字段，取值支持：CreateTime
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序方式 0:递增(默认) 1:递减
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public ulong? Order{ get; set; }
 
 

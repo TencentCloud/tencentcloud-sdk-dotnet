@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAuditRuleTemplatesRequest : AbstractModel
+    public class DeleteAuditRuleTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审计规则模板 ID，可通过 [DescribeAuditRuleTemplates](https://cloud.tencent.com/document/api/236/101811) 接口获取，单次允许最多删除5个规则模板。
         /// </summary>
-        [JsonProperty("RuleTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateIds")]
         public string[] RuleTemplateIds{ get; set; }
 
 

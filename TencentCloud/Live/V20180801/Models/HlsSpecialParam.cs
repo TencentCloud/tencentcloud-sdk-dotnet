@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HlsSpecialParam : AbstractModel
+    public class HlsSpecialParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 取值范围[0，1800]。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlowContinueDuration")]
+        [Newtonsoft.Json.JsonProperty("FlowContinueDuration")]
         public ulong? FlowContinueDuration{ get; set; }
 
 

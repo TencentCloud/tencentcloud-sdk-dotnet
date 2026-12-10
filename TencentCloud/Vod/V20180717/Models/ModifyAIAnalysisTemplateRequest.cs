@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAIAnalysisTemplateRequest : AbstractModel
+    public class ModifyAIAnalysisTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音视频内容分析模板唯一标识。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// 音视频内容分析模板名称，长度限制：64 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 音视频内容分析模板描述信息，长度限制：256 个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 智能分类任务控制参数。
         /// </summary>
-        [JsonProperty("ClassificationConfigure")]
+        [Newtonsoft.Json.JsonProperty("ClassificationConfigure")]
         public ClassificationConfigureInfoForUpdate ClassificationConfigure{ get; set; }
 
         /// <summary>
         /// 智能标签任务控制参数。
         /// </summary>
-        [JsonProperty("TagConfigure")]
+        [Newtonsoft.Json.JsonProperty("TagConfigure")]
         public TagConfigureInfoForUpdate TagConfigure{ get; set; }
 
         /// <summary>
         /// 智能封面任务控制参数。
         /// </summary>
-        [JsonProperty("CoverConfigure")]
+        [Newtonsoft.Json.JsonProperty("CoverConfigure")]
         public CoverConfigureInfoForUpdate CoverConfigure{ get; set; }
 
         /// <summary>
         /// 智能按帧标签任务控制参数。
         /// </summary>
-        [JsonProperty("FrameTagConfigure")]
+        [Newtonsoft.Json.JsonProperty("FrameTagConfigure")]
         public FrameTagConfigureInfoForUpdate FrameTagConfigure{ get; set; }
 
         /// <summary>
         /// 智能精彩集锦任务控制参数。
         /// </summary>
-        [JsonProperty("HighlightConfigure")]
+        [Newtonsoft.Json.JsonProperty("HighlightConfigure")]
         public HighlightsConfigureInfoForUpdate HighlightConfigure{ get; set; }
 
 

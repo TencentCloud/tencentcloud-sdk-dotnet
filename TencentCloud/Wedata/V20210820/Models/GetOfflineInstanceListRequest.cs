@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetOfflineInstanceListRequest : AbstractModel
+    public class GetOfflineInstanceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 第几页
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public string PageIndex{ get; set; }
 
         /// <summary>
         /// 每页几条
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("SearchCondition")]
+        [Newtonsoft.Json.JsonProperty("SearchCondition")]
         public SearchCondition SearchCondition{ get; set; }
 
 

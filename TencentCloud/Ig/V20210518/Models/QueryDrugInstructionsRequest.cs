@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ig.V20210518.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryDrugInstructionsRequest : AbstractModel
+    public class QueryDrugInstructionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>合作方ID</p>
         /// </summary>
-        [JsonProperty("PartnerId")]
+        [Newtonsoft.Json.JsonProperty("PartnerId")]
         public string PartnerId{ get; set; }
 
         /// <summary>
         /// <p>合作方密钥</p>
         /// </summary>
-        [JsonProperty("PartnerSecret")]
+        [Newtonsoft.Json.JsonProperty("PartnerSecret")]
         public string PartnerSecret{ get; set; }
 
         /// <summary>
         /// <p>医院应用ID</p>
         /// </summary>
-        [JsonProperty("HospitalAppId")]
+        [Newtonsoft.Json.JsonProperty("HospitalAppId")]
         public string HospitalAppId{ get; set; }
 
         /// <summary>
         /// <p>本次问答用户输入的问题，（最大长度1000）</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

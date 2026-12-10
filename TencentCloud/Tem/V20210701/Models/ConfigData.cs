@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigData : AbstractModel
+    public class ConfigData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 关联的服务列表
         /// </summary>
-        [JsonProperty("RelatedApplications")]
+        [Newtonsoft.Json.JsonProperty("RelatedApplications")]
         public TemService[] RelatedApplications{ get; set; }
 
         /// <summary>
         /// 配置条目
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public Pair[] Data{ get; set; }
 
 

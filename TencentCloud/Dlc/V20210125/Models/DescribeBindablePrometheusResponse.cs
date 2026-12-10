@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBindablePrometheusResponse : AbstractModel
+    public class DescribeBindablePrometheusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TKE 集群是否已绑定 Prometheus 实例</p>
         /// </summary>
-        [JsonProperty("Bound")]
+        [Newtonsoft.Json.JsonProperty("Bound")]
         public bool? Bound{ get; set; }
 
         /// <summary>
         /// <p>Prometheus 实例总数（未分页前）；Bound=false 时有意义</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>Prometheus 实例列表；Bound=false 时返回；已按同 VPC 优先稳定排序</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public PrometheusInstanceItem[] Instances{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

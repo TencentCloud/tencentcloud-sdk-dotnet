@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntegrationDepartmentsRequest : AbstractModel
+    public class DescribeIntegrationDepartmentsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息。
         /// 注: `在调用此接口时，请确保指定的员工已获得组织架构管理权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
@@ -36,28 +34,28 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <ul><li>**0**：查询单个部门节点列表，不包含子节点部门信息</li>
         /// <li>**1**：查询单个部门节点级一级子节点部门信息列表</li></ul>
         /// </summary>
-        [JsonProperty("QueryType")]
+        [Newtonsoft.Json.JsonProperty("QueryType")]
         public ulong? QueryType{ get; set; }
 
         /// <summary>
         /// 代理企业和员工的信息。
         /// 在集团企业代理子企业操作的场景中，需设置此参数。在此情境下，ProxyOrganizationId（子企业的组织ID）为必填项。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 查询的部门ID。
         /// 注：`如果同时指定了DeptId与DeptOpenId参数，系统将优先使用DeptId参数进行查询。当二者都未指定时，系统将返回根节点部门数据。`
         /// </summary>
-        [JsonProperty("DeptId")]
+        [Newtonsoft.Json.JsonProperty("DeptId")]
         public string DeptId{ get; set; }
 
         /// <summary>
         /// 查询的客户系统部门ID。
         /// 注：`如果同时指定了DeptId与DeptOpenId参数，系统将优先使用DeptId参数进行查询。当二者都未指定时，系统将返回根节点部门数据。`
         /// </summary>
-        [JsonProperty("DeptOpenId")]
+        [Newtonsoft.Json.JsonProperty("DeptOpenId")]
         public string DeptOpenId{ get; set; }
 
 

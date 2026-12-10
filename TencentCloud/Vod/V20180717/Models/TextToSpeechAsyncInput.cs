@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextToSpeechAsyncInput : AbstractModel
+    public class TextToSpeechAsyncInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>音色ID</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>语音合成文本</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>语音合成语言</p>
         /// </summary>
-        [JsonProperty("LanguageBoost")]
+        [Newtonsoft.Json.JsonProperty("LanguageBoost")]
         public string LanguageBoost{ get; set; }
 
         /// <summary>
         /// <p>扩展参数，json字符串</p>
         /// </summary>
-        [JsonProperty("ExtParam")]
+        [Newtonsoft.Json.JsonProperty("ExtParam")]
         public string ExtParam{ get; set; }
 
 

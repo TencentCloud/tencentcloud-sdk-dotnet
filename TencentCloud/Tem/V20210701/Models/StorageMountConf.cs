@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageMountConf : AbstractModel
+    public class StorageMountConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据卷名
         /// </summary>
-        [JsonProperty("VolumeName")]
+        [Newtonsoft.Json.JsonProperty("VolumeName")]
         public string VolumeName{ get; set; }
 
         /// <summary>
         /// 数据卷绑定路径
         /// </summary>
-        [JsonProperty("MountPath")]
+        [Newtonsoft.Json.JsonProperty("MountPath")]
         public string MountPath{ get; set; }
 
 

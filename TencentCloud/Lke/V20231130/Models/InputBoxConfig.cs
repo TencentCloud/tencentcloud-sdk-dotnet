@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputBoxConfig : AbstractModel
+    public class InputBoxConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入框按钮，1：上传图片、2：上传文档，3：腾讯文档，4：联网搜索
         /// </summary>
-        [JsonProperty("InputBoxButtons")]
+        [Newtonsoft.Json.JsonProperty("InputBoxButtons")]
         public ulong?[] InputBoxButtons{ get; set; }
 
 

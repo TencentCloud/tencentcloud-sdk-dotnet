@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuditResponse : AbstractModel
+    public class DescribeAuditResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启cmq消息通知。1：是，0：否。
         /// </summary>
-        [JsonProperty("IsEnableCmqNotify")]
+        [Newtonsoft.Json.JsonProperty("IsEnableCmqNotify")]
         public long? IsEnableCmqNotify{ get; set; }
 
         /// <summary>
         /// 管理事件读写属性，1：只读，2：只写，3：全部
         /// </summary>
-        [JsonProperty("ReadWriteAttribute")]
+        [Newtonsoft.Json.JsonProperty("ReadWriteAttribute")]
         public long? ReadWriteAttribute{ get; set; }
 
         /// <summary>
         /// CMK的全局唯一标识符。
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 跟踪集状态，1：开启，0：停止。
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public long? AuditStatus{ get; set; }
 
         /// <summary>
         /// 跟踪集名称。
         /// </summary>
-        [JsonProperty("AuditName")]
+        [Newtonsoft.Json.JsonProperty("AuditName")]
         public string AuditName{ get; set; }
 
         /// <summary>
         /// cos存储桶所在地域。
         /// </summary>
-        [JsonProperty("CosRegion")]
+        [Newtonsoft.Json.JsonProperty("CosRegion")]
         public string CosRegion{ get; set; }
 
         /// <summary>
         /// 队列名称。
         /// </summary>
-        [JsonProperty("CmqQueueName")]
+        [Newtonsoft.Json.JsonProperty("CmqQueueName")]
         public string CmqQueueName{ get; set; }
 
         /// <summary>
         /// CMK别名。
         /// </summary>
-        [JsonProperty("KmsAlias")]
+        [Newtonsoft.Json.JsonProperty("KmsAlias")]
         public string KmsAlias{ get; set; }
 
         /// <summary>
         /// kms地域。
         /// </summary>
-        [JsonProperty("KmsRegion")]
+        [Newtonsoft.Json.JsonProperty("KmsRegion")]
         public string KmsRegion{ get; set; }
 
         /// <summary>
         /// 是否开启kms加密。1：是，0：否。如果开启KMS加密，数据在投递到cos时，会将数据加密。
         /// </summary>
-        [JsonProperty("IsEnableKmsEncry")]
+        [Newtonsoft.Json.JsonProperty("IsEnableKmsEncry")]
         public long? IsEnableKmsEncry{ get; set; }
 
         /// <summary>
         /// cos存储桶名称。
         /// </summary>
-        [JsonProperty("CosBucketName")]
+        [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
         /// 队列所在地域。
         /// </summary>
-        [JsonProperty("CmqRegion")]
+        [Newtonsoft.Json.JsonProperty("CmqRegion")]
         public string CmqRegion{ get; set; }
 
         /// <summary>
         /// 日志前缀。
         /// </summary>
-        [JsonProperty("LogFilePrefix")]
+        [Newtonsoft.Json.JsonProperty("LogFilePrefix")]
         public string LogFilePrefix{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

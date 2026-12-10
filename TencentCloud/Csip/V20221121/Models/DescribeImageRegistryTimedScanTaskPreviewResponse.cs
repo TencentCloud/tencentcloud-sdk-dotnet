@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageRegistryTimedScanTaskPreviewResponse : AbstractModel
+    public class DescribeImageRegistryTimedScanTaskPreviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>预览镜像列表</p>
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public TimedScanTaskPreviewInfo[] Images{ get; set; }
 
         /// <summary>
         /// <p>预览数据更新时间</p>
         /// </summary>
-        [JsonProperty("PreviewUpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("PreviewUpdatedAt")]
         public string PreviewUpdatedAt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

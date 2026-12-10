@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunnelStepInput : AbstractModel
+    public class FunnelStepInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("StepName")]
+        [Newtonsoft.Json.JsonProperty("StepName")]
         public string StepName{ get; set; }
 
         /// <summary>
         /// <p>页面特征</p>
         /// </summary>
-        [JsonProperty("PagePattern")]
+        [Newtonsoft.Json.JsonProperty("PagePattern")]
         public string PagePattern{ get; set; }
 
         /// <summary>
         /// <p>页面匹配模式</p>
         /// </summary>
-        [JsonProperty("PageMatchMode")]
+        [Newtonsoft.Json.JsonProperty("PageMatchMode")]
         public string PageMatchMode{ get; set; }
 
         /// <summary>
         /// <p>控件Selector</p>
         /// </summary>
-        [JsonProperty("Selector")]
+        [Newtonsoft.Json.JsonProperty("Selector")]
         public string Selector{ get; set; }
 
         /// <summary>
         /// <p>事件类型</p>
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// <p>可视化名称，如控件文本、自定义事件名</p>
         /// </summary>
-        [JsonProperty("VisualName")]
+        [Newtonsoft.Json.JsonProperty("VisualName")]
         public string VisualName{ get; set; }
 
 

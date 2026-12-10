@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindApiGroupRequest : AbstractModel
+    public class BindApiGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组绑定网关列表
         /// </summary>
-        [JsonProperty("GroupGatewayList")]
+        [Newtonsoft.Json.JsonProperty("GroupGatewayList")]
         public GatewayGroupIds[] GroupGatewayList{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComponentLimit : AbstractModel
+    public class ComponentLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li>SIGN_LEGAL_PERSON_SEAL : 企业法定代表人控件</li>
         /// <li>SIGN_SIGNATURE : 用户签名控件</li></ul>
         /// </summary>
-        [JsonProperty("ComponentType")]
+        [Newtonsoft.Json.JsonProperty("ComponentType")]
         public string ComponentType{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 
         /// 3.当ComponentType 是 SIGN_LEGAL_PERSON_SEAL 时无需传递此参数。
         /// </summary>
-        [JsonProperty("ComponentValue")]
+        [Newtonsoft.Json.JsonProperty("ComponentValue")]
         public string[] ComponentValue{ get; set; }
 
 

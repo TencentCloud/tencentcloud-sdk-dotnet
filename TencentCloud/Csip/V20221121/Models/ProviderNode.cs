@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProviderNode : AbstractModel
+    public class ProviderNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云厂商</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>云厂商名称</p>
         /// </summary>
-        [JsonProperty("ProviderName")]
+        [Newtonsoft.Json.JsonProperty("ProviderName")]
         public string ProviderName{ get; set; }
 
         /// <summary>
         /// <p>下属资产分类节点</p>
         /// </summary>
-        [JsonProperty("Categories")]
+        [Newtonsoft.Json.JsonProperty("Categories")]
         public CategoryNode[] Categories{ get; set; }
 
 

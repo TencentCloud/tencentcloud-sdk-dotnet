@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateUserStoreRequest : AbstractModel
+    public class UpdateUserStoreRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户池ID
         /// </summary>
-        [JsonProperty("UserPoolId")]
+        [Newtonsoft.Json.JsonProperty("UserPoolId")]
         public string UserPoolId{ get; set; }
 
         /// <summary>
         /// 用户池名字
         /// </summary>
-        [JsonProperty("UserPoolName")]
+        [Newtonsoft.Json.JsonProperty("UserPoolName")]
         public string UserPoolName{ get; set; }
 
         /// <summary>
         /// 用户池描述
         /// </summary>
-        [JsonProperty("UserPoolDesc")]
+        [Newtonsoft.Json.JsonProperty("UserPoolDesc")]
         public string UserPoolDesc{ get; set; }
 
         /// <summary>
         /// 用户池logo
         /// </summary>
-        [JsonProperty("UserPoolLogo")]
+        [Newtonsoft.Json.JsonProperty("UserPoolLogo")]
         public string UserPoolLogo{ get; set; }
 
 

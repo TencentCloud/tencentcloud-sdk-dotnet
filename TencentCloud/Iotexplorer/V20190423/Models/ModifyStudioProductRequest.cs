@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStudioProductRequest : AbstractModel
+    public class ModifyStudioProductRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 产品描述
         /// </summary>
-        [JsonProperty("ProductDesc")]
+        [Newtonsoft.Json.JsonProperty("ProductDesc")]
         public string ProductDesc{ get; set; }
 
         /// <summary>
         /// 模型ID
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public long? ModuleId{ get; set; }
 
         /// <summary>
         /// 是否打开二进制转Json功能, 取值为字符串 true/false
         /// </summary>
-        [JsonProperty("EnableProductScript")]
+        [Newtonsoft.Json.JsonProperty("EnableProductScript")]
         public string EnableProductScript{ get; set; }
 
         /// <summary>
         /// 传1或者2；1代表强踢，2代表非强踢。传其它值不做任何处理
         /// </summary>
-        [JsonProperty("BindStrategy")]
+        [Newtonsoft.Json.JsonProperty("BindStrategy")]
         public ulong? BindStrategy{ get; set; }
 
 

@@ -17,93 +17,91 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceLogInfoOpsDto : AbstractModel
+    public class InstanceLogInfoOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例运行日志</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogInfo")]
+        [Newtonsoft.Json.JsonProperty("LogInfo")]
         public string LogInfo{ get; set; }
 
         /// <summary>
         /// <p>实例运行提交的yarn日志地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("YarnLogInfo")]
+        [Newtonsoft.Json.JsonProperty("YarnLogInfo")]
         public string[] YarnLogInfo{ get; set; }
 
         /// <summary>
         /// <p>实例运行产生的datax日志</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataLogInfo")]
+        [Newtonsoft.Json.JsonProperty("DataLogInfo")]
         public string DataLogInfo{ get; set; }
 
         /// <summary>
         /// <p>第三方任务运行日志</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThirdTaskRunLogInfo")]
+        [Newtonsoft.Json.JsonProperty("ThirdTaskRunLogInfo")]
         public string ThirdTaskRunLogInfo{ get; set; }
 
         /// <summary>
         /// <p>第三方任务日志链接描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThirdTaskLogUrlDesc")]
+        [Newtonsoft.Json.JsonProperty("ThirdTaskLogUrlDesc")]
         public string ThirdTaskLogUrlDesc{ get; set; }
 
         /// <summary>
         /// <p>日志行数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LineCount")]
+        [Newtonsoft.Json.JsonProperty("LineCount")]
         public long? LineCount{ get; set; }
 
         /// <summary>
         /// <p>统一执行平台日志分页查询参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
         /// <summary>
         /// <p>日志分页查询，是否最后一页</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsEnd")]
+        [Newtonsoft.Json.JsonProperty("IsEnd")]
         public bool? IsEnd{ get; set; }
 
         /// <summary>
         /// <p>文件大小</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public string FileSize{ get; set; }
 
         /// <summary>
         /// <p>日志匹配节点信息</p>
         /// </summary>
-        [JsonProperty("MatchedBrokerIp")]
+        [Newtonsoft.Json.JsonProperty("MatchedBrokerIp")]
         public string MatchedBrokerIp{ get; set; }
 
         /// <summary>
         /// <p>执行平台通用协议</p>
         /// </summary>
-        [JsonProperty("ExecutionExtendedProps")]
+        [Newtonsoft.Json.JsonProperty("ExecutionExtendedProps")]
         public PairDto[] ExecutionExtendedProps{ get; set; }
 
         /// <summary>
         /// <p>日志诊断规则</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogDiagnosisRules")]
+        [Newtonsoft.Json.JsonProperty("LogDiagnosisRules")]
         [System.Obsolete]
         public LogDiagnosisRules LogDiagnosisRules{ get; set; }
 

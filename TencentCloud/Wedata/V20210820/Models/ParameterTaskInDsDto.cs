@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParameterTaskInDsDto : AbstractModel
+    public class ParameterTaskInDsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 任务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 参数名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamKey")]
+        [Newtonsoft.Json.JsonProperty("ParamKey")]
         public string ParamKey{ get; set; }
 
         /// <summary>
         /// 参数描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamDesc")]
+        [Newtonsoft.Json.JsonProperty("ParamDesc")]
         public string ParamDesc{ get; set; }
 
         /// <summary>
         /// 父任务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FromTaskId")]
+        [Newtonsoft.Json.JsonProperty("FromTaskId")]
         public string FromTaskId{ get; set; }
 
         /// <summary>
         /// 父任务参数key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FromParamKey")]
+        [Newtonsoft.Json.JsonProperty("FromParamKey")]
         public string FromParamKey{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 升级时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 父任务名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FromTaskName")]
+        [Newtonsoft.Json.JsonProperty("FromTaskName")]
         public string FromTaskName{ get; set; }
 
         /// <summary>
         /// 父任务项目id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FromProjectId")]
+        [Newtonsoft.Json.JsonProperty("FromProjectId")]
         public string FromProjectId{ get; set; }
 
         /// <summary>
         /// 父任务项目名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FromProjectName")]
+        [Newtonsoft.Json.JsonProperty("FromProjectName")]
         public string FromProjectName{ get; set; }
 
 

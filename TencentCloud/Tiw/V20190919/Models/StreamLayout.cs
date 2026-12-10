@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamLayout : AbstractModel
+    public class StreamLayout : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流布局配置参数
         /// </summary>
-        [JsonProperty("LayoutParams")]
+        [Newtonsoft.Json.JsonProperty("LayoutParams")]
         public LayoutParams LayoutParams{ get; set; }
 
         /// <summary>
@@ -38,13 +36,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 3. 特定用户ID - 表示当前画面用于显示指定用户的视频流
         /// 4. 不填 - 表示当前画面用于备选，当有新的视频流加入时，会从这些备选的空位中选择一个没有被占用的位置来显示新的视频流画面
         /// </summary>
-        [JsonProperty("InputStreamId")]
+        [Newtonsoft.Json.JsonProperty("InputStreamId")]
         public string InputStreamId{ get; set; }
 
         /// <summary>
         /// 背景颜色，默认为黑色，格式为RGB格式，如红色为"#FF0000"
         /// </summary>
-        [JsonProperty("BackgroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackgroundColor")]
         public string BackgroundColor{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 0 - 自适应模式，对视频画面进行等比例缩放，在指定区域内显示完整的画面。此模式可能存在黑边。
         /// 1 - 全屏模式，对视频画面进行等比例缩放，让画面填充满整个指定区域。此模式不会存在黑边，但会将超出区域的那一部分画面裁剪掉。
         /// </summary>
-        [JsonProperty("FillMode")]
+        [Newtonsoft.Json.JsonProperty("FillMode")]
         public long? FillMode{ get; set; }
 
 

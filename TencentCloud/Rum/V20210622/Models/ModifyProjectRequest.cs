@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProjectRequest : AbstractModel
+    public class ModifyProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目 id
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// 应用名称(可选，不为空且最长为 200字符)
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 项目网页地址(可选，最长为 256)
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// 项目仓库地址(可选，最长为 256)
         /// </summary>
-        [JsonProperty("Repo")]
+        [Newtonsoft.Json.JsonProperty("Repo")]
         public string Repo{ get; set; }
 
         /// <summary>
         /// 项目需要转移到的实例 id(可选)
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 项目采样率(可选)
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public string Rate{ get; set; }
 
         /// <summary>
         /// 是否开启聚类(可选)
         /// </summary>
-        [JsonProperty("EnableURLGroup")]
+        [Newtonsoft.Json.JsonProperty("EnableURLGroup")]
         public ulong? EnableURLGroup{ get; set; }
 
         /// <summary>
         /// 项目类型(可接受值为 "web", "mp", "android", "ios", "node", "hippy", "weex", "viola", "rn")
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 应用描述(可选，最长为 1000字符)
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 启动kafka配置
         /// </summary>
-        [JsonProperty("EnableKafka")]
+        [Newtonsoft.Json.JsonProperty("EnableKafka")]
         public ulong? EnableKafka{ get; set; }
 
         /// <summary>
         /// kafka_host
         /// </summary>
-        [JsonProperty("KafkaHost")]
+        [Newtonsoft.Json.JsonProperty("KafkaHost")]
         public string KafkaHost{ get; set; }
 
         /// <summary>
         /// topic
         /// </summary>
-        [JsonProperty("KafkaTopic")]
+        [Newtonsoft.Json.JsonProperty("KafkaTopic")]
         public string KafkaTopic{ get; set; }
 
         /// <summary>
         /// kafka_version
         /// </summary>
-        [JsonProperty("KafkaVersion")]
+        [Newtonsoft.Json.JsonProperty("KafkaVersion")]
         public string KafkaVersion{ get; set; }
 
         /// <summary>
         /// kafka_username
         /// </summary>
-        [JsonProperty("SaslUserName")]
+        [Newtonsoft.Json.JsonProperty("SaslUserName")]
         public string SaslUserName{ get; set; }
 
         /// <summary>
         /// kafka_pwd
         /// </summary>
-        [JsonProperty("SaslPassword")]
+        [Newtonsoft.Json.JsonProperty("SaslPassword")]
         public string SaslPassword{ get; set; }
 
         /// <summary>
         /// SaslMechanism
         /// </summary>
-        [JsonProperty("SaslMechanism")]
+        [Newtonsoft.Json.JsonProperty("SaslMechanism")]
         public string SaslMechanism{ get; set; }
 
         /// <summary>
         /// sink_id，日知汇算子id
         /// </summary>
-        [JsonProperty("SinkId")]
+        [Newtonsoft.Json.JsonProperty("SinkId")]
         public ulong? SinkId{ get; set; }
 
 

@@ -17,122 +17,120 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClickHouseParam : AbstractModel
+    public class ClickHouseParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ClickHouse的集群
         /// </summary>
-        [JsonProperty("Cluster")]
+        [Newtonsoft.Json.JsonProperty("Cluster")]
         public string Cluster{ get; set; }
 
         /// <summary>
         /// ClickHouse的数据库名
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// ClickHouse的数据表名
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// ClickHouse的schema
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public ClickHouseSchema[] Schema{ get; set; }
 
         /// <summary>
         /// 实例资源
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// ClickHouse的连接ip
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// ClickHouse的连接port
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// ClickHouse的用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// ClickHouse的密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 实例vip
         /// </summary>
-        [JsonProperty("ServiceVip")]
+        [Newtonsoft.Json.JsonProperty("ServiceVip")]
         public string ServiceVip{ get; set; }
 
         /// <summary>
         /// 实例的vpcId
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 是否为自建集群
         /// </summary>
-        [JsonProperty("SelfBuilt")]
+        [Newtonsoft.Json.JsonProperty("SelfBuilt")]
         public bool? SelfBuilt{ get; set; }
 
         /// <summary>
         /// ClickHouse是否抛弃解析失败的消息，默认为true
         /// </summary>
-        [JsonProperty("DropInvalidMessage")]
+        [Newtonsoft.Json.JsonProperty("DropInvalidMessage")]
         public bool? DropInvalidMessage{ get; set; }
 
         /// <summary>
         /// ClickHouse 类型，emr-clickhouse : "emr";cdw-clickhouse : "cdwch";自建 : ""
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 当设置成员参数DropInvalidMessageToCls设置为true时,DropInvalidMessage参数失效
         /// </summary>
-        [JsonProperty("DropCls")]
+        [Newtonsoft.Json.JsonProperty("DropCls")]
         public DropCls DropCls{ get; set; }
 
         /// <summary>
         /// 每批次投递到 ClickHouse 表消息数量，默认为 1000 条。
         /// 提高该参数值，有利于减少往  ClickHouse 投递的次数，但在错误消息过多及网络不稳定等极端情况下时，可能导致频繁重试影响效率。
         /// </summary>
-        [JsonProperty("BatchSize")]
+        [Newtonsoft.Json.JsonProperty("BatchSize")]
         public long? BatchSize{ get; set; }
 
         /// <summary>
         /// 每次从 topic 中拉取消息大小，默认为 1MB，即至少要从 topic 中批量拉取 1MB 消息，才进行数据投递到 ClickHouse 操作。
         /// 提高该参数值，有利于减少往  ClickHouse 投递的次数，但在错误消息过多及网络不稳定等极端情况下时，可能导致频繁重试影响效率。
         /// </summary>
-        [JsonProperty("ConsumerFetchMinBytes")]
+        [Newtonsoft.Json.JsonProperty("ConsumerFetchMinBytes")]
         public long? ConsumerFetchMinBytes{ get; set; }
 
         /// <summary>
         /// 每次从 topic 拉取消息最大等待时间，当超过当前最大等待时间时，即使没有拉取到 ConsumerFetchMinBytes 大小，也将进行 ClickHouse 投递操作。
         /// 提高该参数值，有利于减少往  ClickHouse 投递的次数，但在错误消息过多及网络不稳定等极端情况下时，可能导致频繁重试影响效率。
         /// </summary>
-        [JsonProperty("ConsumerFetchMaxWaitMs")]
+        [Newtonsoft.Json.JsonProperty("ConsumerFetchMaxWaitMs")]
         public long? ConsumerFetchMaxWaitMs{ get; set; }
 
 

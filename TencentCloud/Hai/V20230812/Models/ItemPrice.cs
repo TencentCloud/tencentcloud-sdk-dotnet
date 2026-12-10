@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ItemPrice : AbstractModel
+    public class ItemPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 原单价，元
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public float? UnitPrice{ get; set; }
 
         /// <summary>
         /// 折扣后单价，元
         /// </summary>
-        [JsonProperty("DiscountUnitPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountUnitPrice")]
         public float? DiscountUnitPrice{ get; set; }
 
         /// <summary>
         /// 折扣
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public float? Discount{ get; set; }
 
         /// <summary>
         /// 单位：时/月
         /// </summary>
-        [JsonProperty("ChargeUnit")]
+        [Newtonsoft.Json.JsonProperty("ChargeUnit")]
         public string ChargeUnit{ get; set; }
 
         /// <summary>
         /// 商品数量
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public ulong? Amount{ get; set; }
 
         /// <summary>
         /// 原价
         /// </summary>
-        [JsonProperty("OriginPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginPrice")]
         public float? OriginPrice{ get; set; }
 
         /// <summary>
         /// 折扣价
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTaskInstanceLogRequest : AbstractModel
+    public class GetTaskInstanceLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// **项目ID**
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// **实例唯一标识**
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
         /// **实例生命周期编号，标识实例的某一次执行**例如：周期实例第一次运行的编号为0，用户后期又重跑了该实例，第二次执行的编号为1; 默认最新一次
         /// </summary>
-        [JsonProperty("LifeRoundNum")]
+        [Newtonsoft.Json.JsonProperty("LifeRoundNum")]
         public ulong? LifeRoundNum{ get; set; }
 
         /// <summary>
         /// **日志级别** 默认All - Info - Debug - Warn - Error - All
         /// </summary>
-        [JsonProperty("LogLevel")]
+        [Newtonsoft.Json.JsonProperty("LogLevel")]
         public string LogLevel{ get; set; }
 
         /// <summary>
         /// **分页查询日志时使用，无具体业务含义** 第一次查询时值为null 第二次及以后查询时使用上一次查询返回信息中的NextCursor字段值即可
         /// </summary>
-        [JsonProperty("NextCursor")]
+        [Newtonsoft.Json.JsonProperty("NextCursor")]
         public string NextCursor{ get; set; }
 
 

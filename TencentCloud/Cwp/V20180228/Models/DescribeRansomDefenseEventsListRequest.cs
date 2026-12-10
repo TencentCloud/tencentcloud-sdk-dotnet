@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRansomDefenseEventsListRequest : AbstractModel
+    public class DescribeRansomDefenseEventsListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分页参数 最大100条</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页参数</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>过滤条件。</p><li>HostName- string- 主机名称</li><li>Status - Uint64 - 0待处理，1已处理，2已信任</li><li>HostIp- String - 主机ip</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// <p>排序方法 ASC DESC</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>排序字段支持CreateTime</p>
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// <p>事件创建起始时间</p>
         /// </summary>
-        [JsonProperty("CreateBeginTime")]
+        [Newtonsoft.Json.JsonProperty("CreateBeginTime")]
         public string CreateBeginTime{ get; set; }
 
         /// <summary>
         /// <p>事件创建结束时间</p>
         /// </summary>
-        [JsonProperty("CreateEndTime")]
+        [Newtonsoft.Json.JsonProperty("CreateEndTime")]
         public string CreateEndTime{ get; set; }
 
 

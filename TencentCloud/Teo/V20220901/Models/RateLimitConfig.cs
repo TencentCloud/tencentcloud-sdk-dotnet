@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateLimitConfig : AbstractModel
+    public class RateLimitConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,31 +27,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 速率限制-用户规则列表。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("RateLimitUserRules")]
+        [Newtonsoft.Json.JsonProperty("RateLimitUserRules")]
         public RateLimitUserRule[] RateLimitUserRules{ get; set; }
 
         /// <summary>
         /// 速率限制模板功能。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("RateLimitTemplate")]
+        [Newtonsoft.Json.JsonProperty("RateLimitTemplate")]
         public RateLimitTemplate RateLimitTemplate{ get; set; }
 
         /// <summary>
         /// 智能客户端过滤。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("RateLimitIntelligence")]
+        [Newtonsoft.Json.JsonProperty("RateLimitIntelligence")]
         public RateLimitIntelligence RateLimitIntelligence{ get; set; }
 
         /// <summary>
         /// 速率限制-托管定制规则。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("RateLimitCustomizes")]
+        [Newtonsoft.Json.JsonProperty("RateLimitCustomizes")]
         public RateLimitUserRule[] RateLimitCustomizes{ get; set; }
 
 

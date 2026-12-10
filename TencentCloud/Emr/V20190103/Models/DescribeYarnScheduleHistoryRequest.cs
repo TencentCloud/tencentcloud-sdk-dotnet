@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeYarnScheduleHistoryRequest : AbstractModel
+    public class DescribeYarnScheduleHistoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 页大小
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 调度器类型 可选值为“ALL”，"Capacity Scheduler", "Fair Scheduler"
         /// </summary>
-        [JsonProperty("SchedulerType")]
+        [Newtonsoft.Json.JsonProperty("SchedulerType")]
         public string SchedulerType{ get; set; }
 
         /// <summary>
         /// 任务类型0:等待执行，1:执行中，2：完成，-1:失败 ，-99:全部
         /// </summary>
-        [JsonProperty("TaskState")]
+        [Newtonsoft.Json.JsonProperty("TaskState")]
         public long? TaskState{ get; set; }
 
 

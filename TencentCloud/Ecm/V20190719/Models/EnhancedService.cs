@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnhancedService : AbstractModel
+    public class EnhancedService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启云镜服务。
         /// </summary>
-        [JsonProperty("SecurityService")]
+        [Newtonsoft.Json.JsonProperty("SecurityService")]
         public RunSecurityServiceEnabled SecurityService{ get; set; }
 
         /// <summary>
         /// 是否开启云监控服务。
         /// </summary>
-        [JsonProperty("MonitorService")]
+        [Newtonsoft.Json.JsonProperty("MonitorService")]
         public RunMonitorServiceEnabled MonitorService{ get; set; }
 
         /// <summary>
         /// 是否开通IP直通。若不指定该参数，则Linux镜像默认开通，windows镜像暂不支持IP直通。
         /// </summary>
-        [JsonProperty("EIPDirectService")]
+        [Newtonsoft.Json.JsonProperty("EIPDirectService")]
         public RunEIPDirectServiceEnabled EIPDirectService{ get; set; }
 
 

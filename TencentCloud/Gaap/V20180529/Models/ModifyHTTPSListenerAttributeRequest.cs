@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyHTTPSListenerAttributeRequest : AbstractModel
+    public class ModifyHTTPSListenerAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 通道ID， 若为单通道监听器，此项必须填写
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// 修改后的监听器名称
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// 监听器后端转发与源站之间的协议类型
         /// </summary>
-        [JsonProperty("ForwardProtocol")]
+        [Newtonsoft.Json.JsonProperty("ForwardProtocol")]
         public string ForwardProtocol{ get; set; }
 
         /// <summary>
         /// 修改后的监听器服务器证书ID
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// 修改后的监听器客户端证书ID，不支持多客户端证书，多客户端证书新采用PolyClientCertificateIds字段
         /// </summary>
-        [JsonProperty("ClientCertificateId")]
+        [Newtonsoft.Json.JsonProperty("ClientCertificateId")]
         public string ClientCertificateId{ get; set; }
 
         /// <summary>
         /// 新字段,修改后的监听器客户端证书ID
         /// </summary>
-        [JsonProperty("PolyClientCertificateIds")]
+        [Newtonsoft.Json.JsonProperty("PolyClientCertificateIds")]
         public string[] PolyClientCertificateIds{ get; set; }
 
 

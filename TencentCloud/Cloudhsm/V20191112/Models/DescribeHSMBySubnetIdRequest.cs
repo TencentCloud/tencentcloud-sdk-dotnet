@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHSMBySubnetIdRequest : AbstractModel
+    public class DescribeHSMBySubnetIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subnet标识符
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
 

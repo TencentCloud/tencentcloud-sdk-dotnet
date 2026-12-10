@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlightItem : AbstractModel
+    public class FlightItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 出发航站楼
         /// </summary>
-        [JsonProperty("TerminalGetOn")]
+        [Newtonsoft.Json.JsonProperty("TerminalGetOn")]
         public string TerminalGetOn{ get; set; }
 
         /// <summary>
         /// 到达航站楼
         /// </summary>
-        [JsonProperty("TerminalGetOff")]
+        [Newtonsoft.Json.JsonProperty("TerminalGetOff")]
         public string TerminalGetOff{ get; set; }
 
         /// <summary>
         /// 承运人
         /// </summary>
-        [JsonProperty("Carrier")]
+        [Newtonsoft.Json.JsonProperty("Carrier")]
         public string Carrier{ get; set; }
 
         /// <summary>
         /// 航班号
         /// </summary>
-        [JsonProperty("FlightNumber")]
+        [Newtonsoft.Json.JsonProperty("FlightNumber")]
         public string FlightNumber{ get; set; }
 
         /// <summary>
         /// 座位等级
         /// </summary>
-        [JsonProperty("Seat")]
+        [Newtonsoft.Json.JsonProperty("Seat")]
         public string Seat{ get; set; }
 
         /// <summary>
         /// 乘机日期
         /// </summary>
-        [JsonProperty("DateGetOn")]
+        [Newtonsoft.Json.JsonProperty("DateGetOn")]
         public string DateGetOn{ get; set; }
 
         /// <summary>
         /// 乘机时间
         /// </summary>
-        [JsonProperty("TimeGetOn")]
+        [Newtonsoft.Json.JsonProperty("TimeGetOn")]
         public string TimeGetOn{ get; set; }
 
         /// <summary>
         /// 出发站
         /// </summary>
-        [JsonProperty("StationGetOn")]
+        [Newtonsoft.Json.JsonProperty("StationGetOn")]
         public string StationGetOn{ get; set; }
 
         /// <summary>
         /// 到达站
         /// </summary>
-        [JsonProperty("StationGetOff")]
+        [Newtonsoft.Json.JsonProperty("StationGetOff")]
         public string StationGetOff{ get; set; }
 
         /// <summary>
         /// 免费行李
         /// </summary>
-        [JsonProperty("Allow")]
+        [Newtonsoft.Json.JsonProperty("Allow")]
         public string Allow{ get; set; }
 
         /// <summary>
         /// 客票级别/客票类别
         /// </summary>
-        [JsonProperty("FareBasis")]
+        [Newtonsoft.Json.JsonProperty("FareBasis")]
         public string FareBasis{ get; set; }
 
 

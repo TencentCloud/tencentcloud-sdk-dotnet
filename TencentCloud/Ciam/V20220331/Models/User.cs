@@ -17,316 +17,314 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class User : AbstractModel
+    public class User : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户ID</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>手机号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// <p>邮箱</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// <p>上次登录时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastSignOn")]
+        [Newtonsoft.Json.JsonProperty("LastSignOn")]
         public long? LastSignOn{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedDate")]
+        [Newtonsoft.Json.JsonProperty("CreatedDate")]
         public long? CreatedDate{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>用户来源</p>
         /// </summary>
-        [JsonProperty("UserDataSourceEnum")]
+        [Newtonsoft.Json.JsonProperty("UserDataSourceEnum")]
         public string UserDataSourceEnum{ get; set; }
 
         /// <summary>
         /// <p>昵称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// <p>地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// <p>生日</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Birthdate")]
+        [Newtonsoft.Json.JsonProperty("Birthdate")]
         public long? Birthdate{ get; set; }
 
         /// <summary>
         /// <p>用户组ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserGroups")]
+        [Newtonsoft.Json.JsonProperty("UserGroups")]
         public string[] UserGroups{ get; set; }
 
         /// <summary>
         /// <p>用户组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserGroupNames")]
+        [Newtonsoft.Json.JsonProperty("UserGroupNames")]
         public string[] UserGroupNames{ get; set; }
 
         /// <summary>
         /// <p>上次修改时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastModifiedDate")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedDate")]
         public long? LastModifiedDate{ get; set; }
 
         /// <summary>
         /// <p>自定义属性</p>
         /// </summary>
-        [JsonProperty("CustomAttributes")]
+        [Newtonsoft.Json.JsonProperty("CustomAttributes")]
         public MemberMap[] CustomAttributes{ get; set; }
 
         /// <summary>
         /// <p>身份证号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResidentIdentityCard")]
+        [Newtonsoft.Json.JsonProperty("ResidentIdentityCard")]
         public string ResidentIdentityCard{ get; set; }
 
         /// <summary>
         /// <p>QQ的OpenId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QqOpenId")]
+        [Newtonsoft.Json.JsonProperty("QqOpenId")]
         public string QqOpenId{ get; set; }
 
         /// <summary>
         /// <p>QQ的UnionId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QqUnionId")]
+        [Newtonsoft.Json.JsonProperty("QqUnionId")]
         public string QqUnionId{ get; set; }
 
         /// <summary>
         /// <p>微信的WechatOpenId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WechatOpenId")]
+        [Newtonsoft.Json.JsonProperty("WechatOpenId")]
         public string WechatOpenId{ get; set; }
 
         /// <summary>
         /// <p>微信的WechatUnionId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WechatUnionId")]
+        [Newtonsoft.Json.JsonProperty("WechatUnionId")]
         public string WechatUnionId{ get; set; }
 
         /// <summary>
         /// <p>支付宝的AlipayUserId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlipayUserId")]
+        [Newtonsoft.Json.JsonProperty("AlipayUserId")]
         public string AlipayUserId{ get; set; }
 
         /// <summary>
         /// <p>企业微信的WeComUserId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WeComUserId")]
+        [Newtonsoft.Json.JsonProperty("WeComUserId")]
         public string WeComUserId{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>姓名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>坐标</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Locale")]
+        [Newtonsoft.Json.JsonProperty("Locale")]
         public string Locale{ get; set; }
 
         /// <summary>
         /// <p>性别</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// <p>实名核验方式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdentityVerificationMethod")]
+        [Newtonsoft.Json.JsonProperty("IdentityVerificationMethod")]
         public string IdentityVerificationMethod{ get; set; }
 
         /// <summary>
         /// <p>是否已经实名核验</p>
         /// </summary>
-        [JsonProperty("IdentityVerified")]
+        [Newtonsoft.Json.JsonProperty("IdentityVerified")]
         public bool? IdentityVerified{ get; set; }
 
         /// <summary>
         /// <p>工作</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Job")]
+        [Newtonsoft.Json.JsonProperty("Job")]
         public string Job{ get; set; }
 
         /// <summary>
         /// <p>国家</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// <p>是否主账号（进行过账号融合后，主账号为true，从账号为false）</p>
         /// </summary>
-        [JsonProperty("Primary")]
+        [Newtonsoft.Json.JsonProperty("Primary")]
         public bool? Primary{ get; set; }
 
         /// <summary>
         /// <p>时区</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>是否已经首次登录</p>
         /// </summary>
-        [JsonProperty("AlreadyFirstLogin")]
+        [Newtonsoft.Json.JsonProperty("AlreadyFirstLogin")]
         public bool? AlreadyFirstLogin{ get; set; }
 
         /// <summary>
         /// <p>租户id</p>
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// <p>用户目录id</p>
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
         /// <p>版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public long? Version{ get; set; }
 
         /// <summary>
         /// <p>锁定类型（分为管理员锁定，和登录策略锁定）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LockType")]
+        [Newtonsoft.Json.JsonProperty("LockType")]
         public string LockType{ get; set; }
 
         /// <summary>
         /// <p>锁定时间点</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LockTime")]
+        [Newtonsoft.Json.JsonProperty("LockTime")]
         public long? LockTime{ get; set; }
 
         /// <summary>
         /// <p>索引字段1</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexedAttribute1")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute1")]
         public string IndexedAttribute1{ get; set; }
 
         /// <summary>
         /// <p>索引字段2</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexedAttribute2")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute2")]
         public string IndexedAttribute2{ get; set; }
 
         /// <summary>
         /// <p>索引字段3</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexedAttribute3")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute3")]
         public string IndexedAttribute3{ get; set; }
 
         /// <summary>
         /// <p>索引字段4</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexedAttribute4")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute4")]
         public string IndexedAttribute4{ get; set; }
 
         /// <summary>
         /// <p>索引字段5</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexedAttribute5")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute5")]
         public string IndexedAttribute5{ get; set; }
 
         /// <summary>
         /// <p>用户所属组织机构ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserOrgs")]
+        [Newtonsoft.Json.JsonProperty("UserOrgs")]
         public string[] UserOrgs{ get; set; }
 
         /// <summary>
         /// <p>用户所属企业微信组织机构</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WeComUserOrgs")]
+        [Newtonsoft.Json.JsonProperty("WeComUserOrgs")]
         public long?[] WeComUserOrgs{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StrategyForAntiInfoLeak : AbstractModel
+    public class StrategyForAntiInfoLeak : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 匹配条件，returncode（响应码）、keywords（关键字）、information（敏感信息）
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// 逻辑符号，固定取值为contains
         /// </summary>
-        [JsonProperty("CompareFunc")]
+        [Newtonsoft.Json.JsonProperty("CompareFunc")]
         public string CompareFunc{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 400（状态码400）、403（状态码403）、404（状态码404）、4xx（其它4xx状态码）、500（状态码500）、501（状态码501）、502（状态码502）、504（状态码504）、5xx（其它5xx状态码）。
         /// 当对应Field为keywords时由用户自己输入匹配内容。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

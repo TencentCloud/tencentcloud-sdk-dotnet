@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCasterOutputInfoRequest : AbstractModel
+    public class DeleteCasterOutputInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导播台ID。
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public ulong? CasterId{ get; set; }
 
         /// <summary>
         /// 待删除的推流信息Index。
         /// 注：删除时，该Index对应的配置需要存在。
         /// </summary>
-        [JsonProperty("OutputIndex")]
+        [Newtonsoft.Json.JsonProperty("OutputIndex")]
         public ulong? OutputIndex{ get; set; }
 
 

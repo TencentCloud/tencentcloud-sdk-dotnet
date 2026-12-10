@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInitNodeScriptsRequest : AbstractModel
+    public class ModifyInitNodeScriptsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 节点初始化脚本信息列表。
         /// </summary>
-        [JsonProperty("InitNodeScripts")]
+        [Newtonsoft.Json.JsonProperty("InitNodeScripts")]
         public NodeScript[] InitNodeScripts{ get; set; }
 
 

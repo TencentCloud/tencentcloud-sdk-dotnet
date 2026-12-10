@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTablesRequest : AbstractModel
+    public class DescribeTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列出该数据库下所属数据表。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为10，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 数据偏移量，从0开始，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
@@ -47,56 +45,56 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// table-name - String - （过滤条件）数据表名称,形如：table-001。
         /// table-id - String - （过滤条件）table id形如：12342。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 指定查询的数据源名称，默认为DataLakeCatalog
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// 起始时间：用于对更新时间的筛选，格式为yyyy-mm-dd HH:MM:SS
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 终止时间：用于对更新时间的筛选，格式为yyyy-mm-dd HH:MM:SS
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 排序字段，支持：CreateTime（创建时间）、UpdateTime（更新时间）、StorageSize（存储空间）、RecordCount（行数）、Name（表名称）（不传则默认按name升序）
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// 排序字段，false：降序（默认）；true：升序
         /// </summary>
-        [JsonProperty("Asc")]
+        [Newtonsoft.Json.JsonProperty("Asc")]
         public bool? Asc{ get; set; }
 
         /// <summary>
         /// table type，表类型查询,可用值:EXTERNAL_TABLE,INDEX_TABLE,MANAGED_TABLE,MATERIALIZED_VIEW,TABLE,VIEW,VIRTUAL_VIEW
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// 筛选字段-表格式：不传（默认）为查全部；LAKEFS：托管表；ICEBERG：非托管iceberg表；HIVE：非托管hive表；OTHER：非托管其它；
         /// </summary>
-        [JsonProperty("TableFormat")]
+        [Newtonsoft.Json.JsonProperty("TableFormat")]
         public string TableFormat{ get; set; }
 
         /// <summary>
         /// 查询类型：all：全部数据（默认）、permission：有权限的数据
         /// 注意：此字段需要开启白名单使用，如果需要使用，请提交工单联系我们。
         /// </summary>
-        [JsonProperty("DescribeType")]
+        [Newtonsoft.Json.JsonProperty("DescribeType")]
         public string DescribeType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTargetRequest : AbstractModel
+    public class CreateTargetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件集ID
         /// </summary>
-        [JsonProperty("EventBusId")]
+        [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }
 
         /// <summary>
         /// 目标类型;取值范围:scf(云函数)/cls(日志服务)/amp(消息推送)/ckafka(消息推送)/es(大数据elastic-search)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -48,31 +46,31 @@ namespace TencentCloud.Eb.V20210416.Models
         /// es类型示例:
         /// {"ResourceDescription":"qcs::es:ap-guangzhou:uin/1500000688:instance/es-7cplmhsd","ESTargetParams":{"EsVersion":"7.14.2","UserName":"elastic","Password":"xxxxx","NetMode":"privateLink","IndexPrefix":"auto-test","IndexSuffixMode":"default","RotationInterval":"none","IndexTemplateType":"","OutputMode":"default"}}
         /// </summary>
-        [JsonProperty("TargetDescription")]
+        [Newtonsoft.Json.JsonProperty("TargetDescription")]
         public TargetDescription TargetDescription{ get; set; }
 
         /// <summary>
         /// 事件规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 批量投递最长等待时间
         /// </summary>
-        [JsonProperty("BatchTimeout")]
+        [Newtonsoft.Json.JsonProperty("BatchTimeout")]
         public long? BatchTimeout{ get; set; }
 
         /// <summary>
         /// 批量投递最大事件条数
         /// </summary>
-        [JsonProperty("BatchEventCount")]
+        [Newtonsoft.Json.JsonProperty("BatchEventCount")]
         public long? BatchEventCount{ get; set; }
 
         /// <summary>
         /// 开启批量投递使能
         /// </summary>
-        [JsonProperty("EnableBatchDelivery")]
+        [Newtonsoft.Json.JsonProperty("EnableBatchDelivery")]
         public bool? EnableBatchDelivery{ get; set; }
 
 

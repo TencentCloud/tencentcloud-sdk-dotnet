@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCosPolicyRequest : AbstractModel
+    public class DeleteCosPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的策略集合
         /// </summary>
-        [JsonProperty("PolicyIdSet")]
+        [Newtonsoft.Json.JsonProperty("PolicyIdSet")]
         public long?[] PolicyIdSet{ get; set; }
 
         /// <summary>
         /// 是否删除所有
         /// </summary>
-        [JsonProperty("IsDeleteAll")]
+        [Newtonsoft.Json.JsonProperty("IsDeleteAll")]
         public long? IsDeleteAll{ get; set; }
 
 

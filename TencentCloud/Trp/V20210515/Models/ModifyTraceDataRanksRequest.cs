@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTraceDataRanksRequest : AbstractModel
+    public class ModifyTraceDataRanksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 批次ID
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 生产任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 溯源ID
         /// </summary>
-        [JsonProperty("TraceIds")]
+        [Newtonsoft.Json.JsonProperty("TraceIds")]
         public string[] TraceIds{ get; set; }
 
 

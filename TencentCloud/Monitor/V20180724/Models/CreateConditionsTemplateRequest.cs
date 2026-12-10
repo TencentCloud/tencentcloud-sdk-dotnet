@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateConditionsTemplateRequest : AbstractModel
+    public class CreateConditionsTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>固定值，monitor</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>视图名</p>
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// <p>组名</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>是否为与关系</p>
         /// </summary>
-        [JsonProperty("IsUnionRule")]
+        [Newtonsoft.Json.JsonProperty("IsUnionRule")]
         public long? IsUnionRule{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>父ID</p>
         /// </summary>
-        [JsonProperty("ParentGroupID")]
+        [Newtonsoft.Json.JsonProperty("ParentGroupID")]
         public long? ParentGroupID{ get; set; }
 
         /// <summary>
         /// <p>是否屏蔽</p>
         /// </summary>
-        [JsonProperty("IsShielded")]
+        [Newtonsoft.Json.JsonProperty("IsShielded")]
         public long? IsShielded{ get; set; }
 
         /// <summary>
         /// <p>复合告警表达式</p>
         /// </summary>
-        [JsonProperty("ComplexExpression")]
+        [Newtonsoft.Json.JsonProperty("ComplexExpression")]
         public string ComplexExpression{ get; set; }
 
         /// <summary>
         /// <p>指标告警条件</p>
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public ModifyConditionsTemplateRequestCondition[] Conditions{ get; set; }
 
         /// <summary>
         /// <p>事件告警条件</p>
         /// </summary>
-        [JsonProperty("EventConditions")]
+        [Newtonsoft.Json.JsonProperty("EventConditions")]
         public ModifyConditionsTemplateRequestEventCondition[] EventConditions{ get; set; }
 
 

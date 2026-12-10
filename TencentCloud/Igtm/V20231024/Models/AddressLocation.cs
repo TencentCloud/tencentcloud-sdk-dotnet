@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddressLocation : AbstractModel
+    public class AddressLocation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ip地址
         /// </summary>
-        [JsonProperty("Addr")]
+        [Newtonsoft.Json.JsonProperty("Addr")]
         public string Addr{ get; set; }
 
         /// <summary>
         /// 所属地域
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
 

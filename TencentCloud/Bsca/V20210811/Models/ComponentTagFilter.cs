@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComponentTagFilter : AbstractModel
+    public class ComponentTagFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 包括的Tag
         /// </summary>
-        [JsonProperty("IncludeTags")]
+        [Newtonsoft.Json.JsonProperty("IncludeTags")]
         public string[] IncludeTags{ get; set; }
 
         /// <summary>
         /// 排除的Tag
         /// </summary>
-        [JsonProperty("ExcludeTags")]
+        [Newtonsoft.Json.JsonProperty("ExcludeTags")]
         public string[] ExcludeTags{ get; set; }
 
 

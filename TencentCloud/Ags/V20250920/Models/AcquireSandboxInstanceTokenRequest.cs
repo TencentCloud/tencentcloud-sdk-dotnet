@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AcquireSandboxInstanceTokenRequest : AbstractModel
+    public class AcquireSandboxInstanceTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>沙箱实例ID，生成的访问Token将仅可用于访问此沙箱实例</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

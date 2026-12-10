@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WecomRobotCallbackAccess : AbstractModel
+    public class WecomRobotCallbackAccess : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>回调配置</p>
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public CallbackConfig Callback{ get; set; }
 
         /// <summary>
         /// <p>机器人名称</p>
         /// </summary>
-        [JsonProperty("RobotName")]
+        [Newtonsoft.Json.JsonProperty("RobotName")]
         public string RobotName{ get; set; }
 
         /// <summary>
         /// <p>企微企业ID</p>
         /// </summary>
-        [JsonProperty("WecomCorpId")]
+        [Newtonsoft.Json.JsonProperty("WecomCorpId")]
         public string WecomCorpId{ get; set; }
 
         /// <summary>
         /// <p>企微机器人ID</p>
         /// </summary>
-        [JsonProperty("WecomRobotId")]
+        [Newtonsoft.Json.JsonProperty("WecomRobotId")]
         public string WecomRobotId{ get; set; }
 
 

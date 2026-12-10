@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Af.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AntiFraudRecord : AbstractModel
+    public class AntiFraudRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公共错误码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 业务侧错误码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeDesc")]
+        [Newtonsoft.Json.JsonProperty("CodeDesc")]
         public string CodeDesc{ get; set; }
 
         /// <summary>
         /// 业务侧错误信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 表示该条记录能否查到：1 为能查到；-1 为查不到，此时 RiskScore 返回-1；
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Found")]
+        [Newtonsoft.Json.JsonProperty("Found")]
         public string Found{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Af.V20200226.Models
         /// -1 为查不到
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdFound")]
+        [Newtonsoft.Json.JsonProperty("IdFound")]
         public string IdFound{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Af.V20200226.Models
         /// 当查不到时（即 found=-1），返回-1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskScore")]
+        [Newtonsoft.Json.JsonProperty("RiskScore")]
         public string RiskScore{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Af.V20200226.Models
         /// 然出现。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskInfo")]
+        [Newtonsoft.Json.JsonProperty("RiskInfo")]
         public SimpleKindRiskDetail[] RiskInfo{ get; set; }
 
         /// <summary>
@@ -83,14 +81,14 @@ namespace TencentCloud.Af.V20200226.Models
         /// 要时用到；
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OtherModelScores")]
+        [Newtonsoft.Json.JsonProperty("OtherModelScores")]
         public OtherModelScoresDetail[] OtherModelScores{ get; set; }
 
         /// <summary>
         /// 表示请求时间，标准 sunix 时间戳，非必然出现
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PostTime")]
+        [Newtonsoft.Json.JsonProperty("PostTime")]
         public string PostTime{ get; set; }
 
         /// <summary>
@@ -98,7 +96,7 @@ namespace TencentCloud.Af.V20200226.Models
         /// 注：非必然出现，需要返回时天御侧将说明；
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtensionOut")]
+        [Newtonsoft.Json.JsonProperty("ExtensionOut")]
         public string ExtensionOut{ get; set; }
 
 

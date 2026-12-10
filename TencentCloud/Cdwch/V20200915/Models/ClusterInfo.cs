@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterInfo : AbstractModel
+    public class ClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vcluster名字
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 当前cluster的IP列表
         /// </summary>
-        [JsonProperty("NodeIps")]
+        [Newtonsoft.Json.JsonProperty("NodeIps")]
         public string[] NodeIps{ get; set; }
 
 

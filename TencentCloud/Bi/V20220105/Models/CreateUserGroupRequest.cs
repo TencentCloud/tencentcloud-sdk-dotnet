@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserGroupRequest : AbstractModel
+    public class CreateUserGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>组管理员</p>
         /// </summary>
-        [JsonProperty("AdminUserId")]
+        [Newtonsoft.Json.JsonProperty("AdminUserId")]
         public string AdminUserId{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>用户组名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>位置</p>
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public long? Location{ get; set; }
 
         /// <summary>
         /// <p>父用户组id</p>
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public long? ParentId{ get; set; }
 
 

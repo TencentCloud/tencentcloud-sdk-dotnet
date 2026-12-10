@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageScanInquireInfo : AbstractModel
+    public class ImageScanInquireInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计费项
         /// </summary>
-        [JsonProperty("InquireKey")]
+        [Newtonsoft.Json.JsonProperty("InquireKey")]
         public string InquireKey{ get; set; }
 
         /// <summary>
         /// 总容量
         /// </summary>
-        [JsonProperty("Capcity")]
+        [Newtonsoft.Json.JsonProperty("Capcity")]
         public ulong? Capcity{ get; set; }
 
         /// <summary>
         /// 已使用量
         /// </summary>
-        [JsonProperty("Useage")]
+        [Newtonsoft.Json.JsonProperty("Useage")]
         public ulong? Useage{ get; set; }
 
         /// <summary>
         /// 起始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 截止时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -60,31 +58,31 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// (Normal:正常)
         /// (Isolate:隔离)
         /// </summary>
-        [JsonProperty("PurchaseStatus")]
+        [Newtonsoft.Json.JsonProperty("PurchaseStatus")]
         public string PurchaseStatus{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceID")]
+        [Newtonsoft.Json.JsonProperty("ResourceID")]
         public string ResourceID{ get; set; }
 
         /// <summary>
         /// 购买扫描数
         /// </summary>
-        [JsonProperty("PayNum")]
+        [Newtonsoft.Json.JsonProperty("PayNum")]
         public ulong? PayNum{ get; set; }
 
         /// <summary>
         /// 试用扫描数
         /// </summary>
-        [JsonProperty("TrialNum")]
+        [Newtonsoft.Json.JsonProperty("TrialNum")]
         public ulong? TrialNum{ get; set; }
 
         /// <summary>
         /// 购买已使用量
         /// </summary>
-        [JsonProperty("PayUsage")]
+        [Newtonsoft.Json.JsonProperty("PayUsage")]
         public ulong? PayUsage{ get; set; }
 
 

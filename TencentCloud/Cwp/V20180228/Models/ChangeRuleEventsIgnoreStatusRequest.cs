@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChangeRuleEventsIgnoreStatusRequest : AbstractModel
+    public class ChangeRuleEventsIgnoreStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 忽略状态 0:取消忽略 ； 1:忽略
         /// </summary>
-        [JsonProperty("IgnoreStatus")]
+        [Newtonsoft.Json.JsonProperty("IgnoreStatus")]
         public ulong? IgnoreStatus{ get; set; }
 
         /// <summary>
         /// 检测项id数组
         /// </summary>
-        [JsonProperty("RuleIdList")]
+        [Newtonsoft.Json.JsonProperty("RuleIdList")]
         public ulong?[] RuleIdList{ get; set; }
 
         /// <summary>
         /// 事件id数组
         /// </summary>
-        [JsonProperty("EventIdList")]
+        [Newtonsoft.Json.JsonProperty("EventIdList")]
         public ulong?[] EventIdList{ get; set; }
 
 

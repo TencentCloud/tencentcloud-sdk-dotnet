@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCosTokenRequest : AbstractModel
+    public class GetCosTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目id</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>请求域名</p>
         /// </summary>
-        [JsonProperty("OriginDomain")]
+        [Newtonsoft.Json.JsonProperty("OriginDomain")]
         public string OriginDomain{ get; set; }
 
         /// <summary>
         /// <p>是否需要跨域</p>
         /// </summary>
-        [JsonProperty("CrossFlag")]
+        [Newtonsoft.Json.JsonProperty("CrossFlag")]
         public bool? CrossFlag{ get; set; }
 
         /// <summary>
         /// <p>桶名</p>
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// <p>远程地址</p>
         /// </summary>
-        [JsonProperty("RemotePath")]
+        [Newtonsoft.Json.JsonProperty("RemotePath")]
         public string RemotePath{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("RemoteRegion")]
+        [Newtonsoft.Json.JsonProperty("RemoteRegion")]
         public string RemoteRegion{ get; set; }
 
 

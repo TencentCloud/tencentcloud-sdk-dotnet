@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMiniProgramReplayPackRequest : AbstractModel
+    public class ModifyMiniProgramReplayPackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>回放包id（前缀mpr_）</p>
         /// </summary>
-        [JsonProperty("PackId")]
+        [Newtonsoft.Json.JsonProperty("PackId")]
         public string PackId{ get; set; }
 
         /// <summary>
         /// <p>应用版本（可选）</p>
         /// </summary>
-        [JsonProperty("Release")]
+        [Newtonsoft.Json.JsonProperty("Release")]
         public string Release{ get; set; }
 
 

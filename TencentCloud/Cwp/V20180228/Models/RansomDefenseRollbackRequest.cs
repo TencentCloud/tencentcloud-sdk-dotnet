@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RansomDefenseRollbackRequest : AbstractModel
+    public class RansomDefenseRollbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 快照时间
         /// </summary>
-        [JsonProperty("BackupTime")]
+        [Newtonsoft.Json.JsonProperty("BackupTime")]
         public string BackupTime{ get; set; }
 
         /// <summary>
         /// 主机Quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 需要回滚的硬盘信息，硬盘直接用;分隔，留空为全部已快照磁盘： disk-id1|disk-name1;disk-id2|disk-name2
         /// </summary>
-        [JsonProperty("DiskInfo")]
+        [Newtonsoft.Json.JsonProperty("DiskInfo")]
         public string DiskInfo{ get; set; }
 
 

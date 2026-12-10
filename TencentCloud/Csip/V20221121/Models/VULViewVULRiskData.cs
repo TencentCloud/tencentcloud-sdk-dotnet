@@ -17,203 +17,201 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VULViewVULRiskData : AbstractModel
+    public class VULViewVULRiskData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 影响资产
         /// </summary>
-        [JsonProperty("NoHandleCount")]
+        [Newtonsoft.Json.JsonProperty("NoHandleCount")]
         public long? NoHandleCount{ get; set; }
 
         /// <summary>
         /// 风险等级，low-低危，high-高危，middle-中危，info-提示，extreme-严重。
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 组件
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
         /// <summary>
         /// 最近识别时间
         /// </summary>
-        [JsonProperty("RecentTime")]
+        [Newtonsoft.Json.JsonProperty("RecentTime")]
         public string RecentTime{ get; set; }
 
         /// <summary>
         /// 首次识别时间
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// 影响资产数量
         /// </summary>
-        [JsonProperty("AffectAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AffectAssetCount")]
         public ulong? AffectAssetCount{ get; set; }
 
         /// <summary>
         /// 风险ID
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
         /// <summary>
         /// 扫描来源，具体看接口返回枚举类型
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// 前端索引
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// 漏洞类型
         /// </summary>
-        [JsonProperty("VULType")]
+        [Newtonsoft.Json.JsonProperty("VULType")]
         public string VULType{ get; set; }
 
         /// <summary>
         /// 漏洞名
         /// </summary>
-        [JsonProperty("VULName")]
+        [Newtonsoft.Json.JsonProperty("VULName")]
         public string VULName{ get; set; }
 
         /// <summary>
         /// cve
         /// </summary>
-        [JsonProperty("CVE")]
+        [Newtonsoft.Json.JsonProperty("CVE")]
         public string CVE{ get; set; }
 
         /// <summary>
         /// 漏洞payload
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// 漏洞影响组件
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 漏洞影响版本
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// 风险点
         /// </summary>
-        [JsonProperty("VULURL")]
+        [Newtonsoft.Json.JsonProperty("VULURL")]
         public string VULURL{ get; set; }
 
         /// <summary>
         /// 用户昵称
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// 用户appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 用户uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 应急漏洞类型，1-应急漏洞，0-非应急漏洞
         /// </summary>
-        [JsonProperty("EMGCVulType")]
+        [Newtonsoft.Json.JsonProperty("EMGCVulType")]
         public long? EMGCVulType{ get; set; }
 
         /// <summary>
         /// CVSS评分
         /// </summary>
-        [JsonProperty("CVSS")]
+        [Newtonsoft.Json.JsonProperty("CVSS")]
         public float? CVSS{ get; set; }
 
         /// <summary>
         /// PCMGRId
         /// </summary>
-        [JsonProperty("PCMGRId")]
+        [Newtonsoft.Json.JsonProperty("PCMGRId")]
         public string PCMGRId{ get; set; }
 
         /// <summary>
         /// 漏洞标签。搜索时应急 必修传参VulTag=SuggestRepair/EMGCVul
         /// </summary>
-        [JsonProperty("VulTag")]
+        [Newtonsoft.Json.JsonProperty("VulTag")]
         public string[] VulTag{ get; set; }
 
         /// <summary>
         /// 漏洞披露时间
         /// </summary>
-        [JsonProperty("DisclosureTime")]
+        [Newtonsoft.Json.JsonProperty("DisclosureTime")]
         public string DisclosureTime{ get; set; }
 
         /// <summary>
         /// 攻击热度
         /// </summary>
-        [JsonProperty("AttackHeat")]
+        [Newtonsoft.Json.JsonProperty("AttackHeat")]
         public ulong? AttackHeat{ get; set; }
 
         /// <summary>
         /// 是否必修漏洞，1-是，0-不是
         /// </summary>
-        [JsonProperty("IsSuggest")]
+        [Newtonsoft.Json.JsonProperty("IsSuggest")]
         public long? IsSuggest{ get; set; }
 
         /// <summary>
         /// 处置任务id
         /// </summary>
-        [JsonProperty("HandleTaskId")]
+        [Newtonsoft.Json.JsonProperty("HandleTaskId")]
         public string HandleTaskId{ get; set; }
 
         /// <summary>
         /// 引擎来源
         /// </summary>
-        [JsonProperty("EngineSource")]
+        [Newtonsoft.Json.JsonProperty("EngineSource")]
         public string EngineSource{ get; set; }
 
         /// <summary>
         /// 新的漏洞风险id
         /// </summary>
-        [JsonProperty("VulRiskId")]
+        [Newtonsoft.Json.JsonProperty("VulRiskId")]
         public string VulRiskId{ get; set; }
 
         /// <summary>
         /// 新版漏洞id
         /// </summary>
-        [JsonProperty("TvdID")]
+        [Newtonsoft.Json.JsonProperty("TvdID")]
         public string TvdID{ get; set; }
 
         /// <summary>
         /// 是否可以一键体检，1-可以，0-不可以
         /// </summary>
-        [JsonProperty("IsOneClick")]
+        [Newtonsoft.Json.JsonProperty("IsOneClick")]
         public ulong? IsOneClick{ get; set; }
 
 

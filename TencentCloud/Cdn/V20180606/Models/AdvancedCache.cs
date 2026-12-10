@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedCache : AbstractModel
+    public class AdvancedCache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 缓存过期规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CacheRules")]
+        [Newtonsoft.Json.JsonProperty("CacheRules")]
         public AdvanceCacheRule[] CacheRules{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 默认为关闭状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IgnoreCacheControl")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCacheControl")]
         public string IgnoreCacheControl{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 默认为关闭状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IgnoreSetCookie")]
+        [Newtonsoft.Json.JsonProperty("IgnoreSetCookie")]
         public string IgnoreSetCookie{ get; set; }
 
 

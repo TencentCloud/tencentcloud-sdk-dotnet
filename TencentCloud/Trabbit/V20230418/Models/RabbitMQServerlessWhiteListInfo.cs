@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQServerlessWhiteListInfo : AbstractModel
+    public class RabbitMQServerlessWhiteListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公网数据流白名单
         /// </summary>
-        [JsonProperty("PublicDataStreamWhiteList")]
+        [Newtonsoft.Json.JsonProperty("PublicDataStreamWhiteList")]
         public string PublicDataStreamWhiteList{ get; set; }
 
         /// <summary>
         /// 公网数据流白名单状态
         /// </summary>
-        [JsonProperty("PublicDataStreamWhiteListStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicDataStreamWhiteListStatus")]
         public string PublicDataStreamWhiteListStatus{ get; set; }
 
 

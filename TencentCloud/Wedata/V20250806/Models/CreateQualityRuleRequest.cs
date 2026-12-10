@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateQualityRuleRequest : AbstractModel
+    public class CreateQualityRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 2：多表单规则
         /// 3：克隆创建规则
         /// </summary>
-        [JsonProperty("CreateRuleScene")]
+        [Newtonsoft.Json.JsonProperty("CreateRuleScene")]
         public long? CreateRuleScene{ get; set; }
 
         /// <summary>
         /// 单条规则信息集合	
         /// </summary>
-        [JsonProperty("RuleBOList")]
+        [Newtonsoft.Json.JsonProperty("RuleBOList")]
         public QualityRuleInfo[] RuleBOList{ get; set; }
 
 

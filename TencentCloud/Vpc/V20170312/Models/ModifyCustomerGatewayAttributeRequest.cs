@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCustomerGatewayAttributeRequest : AbstractModel
+    public class ModifyCustomerGatewayAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对端网关ID，例如：cgw-2wqq41m9，可通过[DescribeCustomerGateways](https://cloud.tencent.com/document/api/215/17516)接口查询对端网关。
         /// </summary>
-        [JsonProperty("CustomerGatewayId")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayId")]
         public string CustomerGatewayId{ get; set; }
 
         /// <summary>
         /// 对端网关名称，可任意命名，但不得超过60个字符。
         /// </summary>
-        [JsonProperty("CustomerGatewayName")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayName")]
         public string CustomerGatewayName{ get; set; }
 
         /// <summary>
         /// BGP ASN。只有开启BGP白名单才可以修改此参数。
         /// </summary>
-        [JsonProperty("BgpAsn")]
+        [Newtonsoft.Json.JsonProperty("BgpAsn")]
         public ulong? BgpAsn{ get; set; }
 
 

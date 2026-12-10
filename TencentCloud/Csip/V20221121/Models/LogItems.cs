@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogItems : AbstractModel
+    public class LogItems : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数值</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public LogItem[] Data{ get; set; }
 
 

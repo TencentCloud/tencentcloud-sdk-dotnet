@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcMappingsRequest : AbstractModel
+    public class DescribeVpcMappingsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要查询的站点对id
         /// </summary>
-        [JsonProperty("SitePairId")]
+        [Newtonsoft.Json.JsonProperty("SitePairId")]
         public string SitePairId{ get; set; }
 
         /// <summary>
         /// 过滤条件。支持: source-vpc-id, target-vpc-id, source-subnet-id, target-subnet-id
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public FilterModel[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。关于Offset的更进一步介绍请参考 API 简介中的相关小节。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。关于Limit的更进一步介绍请参考 API 简介中的相关小节。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

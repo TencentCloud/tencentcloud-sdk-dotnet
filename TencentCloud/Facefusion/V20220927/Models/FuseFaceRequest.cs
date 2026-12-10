@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FuseFaceRequest : AbstractModel
+    public class FuseFaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 活动 ID，请在<a href="https://console.cloud.tencent.com/facefusion" target="_blank">人脸融合控制台</a>查看。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 素材 ID，请在<a href="https://console.cloud.tencent.com/facefusion" target="_blank">人脸融合控制台</a>查看。
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 返回图像方式（url 或 base64) ，二选一。url有效期为7天。
         /// </summary>
-        [JsonProperty("RspImgType")]
+        [Newtonsoft.Json.JsonProperty("RspImgType")]
         public string RspImgType{ get; set; }
 
         /// <summary>
@@ -48,21 +46,21 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// ●图片大小限制：base64 编码后大小不可超过5M， url不超过10M。
         /// ●支持图片格式：支持jpg或png
         /// </summary>
-        [JsonProperty("MergeInfos")]
+        [Newtonsoft.Json.JsonProperty("MergeInfos")]
         public MergeInfo[] MergeInfos{ get; set; }
 
         /// <summary>
         /// 脸型融合比例，数值越高，融合后的脸型越像素材人物。取值范围[0,100] 
         /// 若此参数不填写，则使用人脸融合控制台中脸型参数数值。（换脸版算法暂不支持此参数调整）
         /// </summary>
-        [JsonProperty("FuseProfileDegree")]
+        [Newtonsoft.Json.JsonProperty("FuseProfileDegree")]
         public long? FuseProfileDegree{ get; set; }
 
         /// <summary>
         /// 五官融合比例，数值越高，融合后的五官越像素材人物。取值范围[0,100] 
         /// 若此参数不填写，则使用人脸融合控制台中五官参数数值。（换脸版算法暂不支持此参数调整）
         /// </summary>
-        [JsonProperty("FuseFaceDegree")]
+        [Newtonsoft.Json.JsonProperty("FuseFaceDegree")]
         public long? FuseFaceDegree{ get; set; }
 
         /// <summary>
@@ -72,20 +70,20 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// 其他数值：默认按1处理。
         /// 建议您使用显著标识来提示结果图使用了人脸融合技术，是AI合成的图片。
         /// </summary>
-        [JsonProperty("LogoAdd")]
+        [Newtonsoft.Json.JsonProperty("LogoAdd")]
         public long? LogoAdd{ get; set; }
 
         /// <summary>
         /// 标识内容设置。
         /// 默认在融合结果图右下角添加“本图片为AI合成图片”字样，您可根据自身需要替换为其他的Logo图片。
         /// </summary>
-        [JsonProperty("LogoParam")]
+        [Newtonsoft.Json.JsonProperty("LogoParam")]
         public LogoParam LogoParam{ get; set; }
 
         /// <summary>
         /// 融合参数。
         /// </summary>
-        [JsonProperty("FuseParam")]
+        [Newtonsoft.Json.JsonProperty("FuseParam")]
         public FuseParam FuseParam{ get; set; }
 
 

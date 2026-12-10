@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceVirtualDeviceGroupsDetail : AbstractModel
+    public class DeviceVirtualDeviceGroupsDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>终端自定义分组id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>自定义分组名称</p>
         /// </summary>
-        [JsonProperty("DeviceVirtualGroupName")]
+        [Newtonsoft.Json.JsonProperty("DeviceVirtualGroupName")]
         public string DeviceVirtualGroupName{ get; set; }
 
         /// <summary>
         /// <p>设备数</p>
         /// </summary>
-        [JsonProperty("DeviceCount")]
+        [Newtonsoft.Json.JsonProperty("DeviceCount")]
         public long? DeviceCount{ get; set; }
 
         /// <summary>
         /// <p>系统类型（0: win，1：linux，2: mac，4：android，5：ios  ）</p>
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public long? OsType{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("Itime")]
+        [Newtonsoft.Json.JsonProperty("Itime")]
         public string Itime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("Utime")]
+        [Newtonsoft.Json.JsonProperty("Utime")]
         public string Utime{ get; set; }
 
 

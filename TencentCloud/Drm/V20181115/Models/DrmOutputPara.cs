@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Drm.V20181115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrmOutputPara : AbstractModel
+    public class DrmOutputPara : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内容类型。例:video，audio，mpd，m3u8
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 语言,例: en, zh-cn
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
 

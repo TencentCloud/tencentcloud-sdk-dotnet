@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGroupDevicesRequest : AbstractModel
+    public class DescribeGroupDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 偏移量，默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 限制值，默认200
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 设备名称，根据设备名称模糊匹配时必填
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// 过滤不可录制设备
         /// </summary>
-        [JsonProperty("Recordable")]
+        [Newtonsoft.Json.JsonProperty("Recordable")]
         public long? Recordable{ get; set; }
 
         /// <summary>
         /// 当Group是普通组的时候，支持根据DeviceTypes筛选类型，
         ///  设备类型，1：国标VMS设备(公有云不支持此类型)，2：国标IPC设备，3：国标NVR设备，9：智能告警设备(公有云不支持此类型)
         /// </summary>
-        [JsonProperty("DeviceTypes")]
+        [Newtonsoft.Json.JsonProperty("DeviceTypes")]
         public long?[] DeviceTypes{ get; set; }
 
 

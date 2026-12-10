@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedisCommonInstanceList : AbstractModel
+    public class RedisCommonInstanceList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例名称。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 用户APPID。APPID是与账号ID有唯一对应关系的应用 ID，部分腾讯云产品会使用此 APPID。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 实例所属项目 ID。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 实例接入区域。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 实例接入可用区。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 实例私有网络 ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络所属子网 ID。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
@@ -80,25 +78,25 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - -3-实例待回收。
         /// - -4-实例已删除。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 实例私有网络 IP 地址。
         /// </summary>
-        [JsonProperty("Vips")]
+        [Newtonsoft.Json.JsonProperty("Vips")]
         public string[] Vips{ get; set; }
 
         /// <summary>
         /// 实例网络端口。
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// 实例创建时间。
         /// </summary>
-        [JsonProperty("Createtime")]
+        [Newtonsoft.Json.JsonProperty("Createtime")]
         public string Createtime{ get; set; }
 
         /// <summary>
@@ -106,7 +104,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 0：按量计费。
         /// - 1：包年包月。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
@@ -114,7 +112,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 0：基础网络。
         /// - 1：VPC 网络。
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public long? NetType{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Hsts : AbstractModel
+    public class Hsts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// MaxAge 数值。单位为秒，最大值为1天。
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public long? MaxAge{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("IncludeSubDomains")]
+        [Newtonsoft.Json.JsonProperty("IncludeSubDomains")]
         public string IncludeSubDomains{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Preload")]
+        [Newtonsoft.Json.JsonProperty("Preload")]
         public string Preload{ get; set; }
 
 

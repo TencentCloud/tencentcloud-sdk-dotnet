@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertDomainsRequest : AbstractModel
+    public class DescribeCertDomainsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// PEM格式证书Base64编码后的字符串
         /// </summary>
-        [JsonProperty("Cert")]
+        [Newtonsoft.Json.JsonProperty("Cert")]
         public string Cert{ get; set; }
 
         /// <summary>
         /// 托管证书ID，Cert和CertId不能均为空，都填写时以CertId为准。
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// 域名所属产品，cdn或ecdn，默认cdn。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

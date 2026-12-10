@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Product : AbstractModel
+    public class Product : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片中商品的三级分类识别结果，选取所有三级分类中的置信度最大者
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 三级商品分类对应的一级分类和二级分类，两级之间用“-”（中划线）隔开，例如商品名称是“硬盘”，那么Parents输出为“电脑、办公-电脑配件”
         /// </summary>
-        [JsonProperty("Parents")]
+        [Newtonsoft.Json.JsonProperty("Parents")]
         public string Parents{ get; set; }
 
         /// <summary>
         /// 算法对于Name的置信度，0-100之间，值越高，表示对于Name越确定
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// 商品坐标X轴的最小值
         /// </summary>
-        [JsonProperty("XMin")]
+        [Newtonsoft.Json.JsonProperty("XMin")]
         public long? XMin{ get; set; }
 
         /// <summary>
         /// 商品坐标Y轴的最小值
         /// </summary>
-        [JsonProperty("YMin")]
+        [Newtonsoft.Json.JsonProperty("YMin")]
         public long? YMin{ get; set; }
 
         /// <summary>
         /// 商品坐标X轴的最大值
         /// </summary>
-        [JsonProperty("XMax")]
+        [Newtonsoft.Json.JsonProperty("XMax")]
         public long? XMax{ get; set; }
 
         /// <summary>
         /// 商品坐标Y轴的最大值
         /// </summary>
-        [JsonProperty("YMax")]
+        [Newtonsoft.Json.JsonProperty("YMax")]
         public long? YMax{ get; set; }
 
 

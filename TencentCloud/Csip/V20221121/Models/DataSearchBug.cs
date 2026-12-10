@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSearchBug : AbstractModel
+    public class DataSearchBug : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回查询状态
         /// </summary>
-        [JsonProperty("StateCode")]
+        [Newtonsoft.Json.JsonProperty("StateCode")]
         public string StateCode{ get; set; }
 
         /// <summary>
         /// 漏洞详情
         /// </summary>
-        [JsonProperty("DataBug")]
+        [Newtonsoft.Json.JsonProperty("DataBug")]
         public BugInfoDetail[] DataBug{ get; set; }
 
         /// <summary>
         /// 漏洞影响资产详情
         /// </summary>
-        [JsonProperty("DataAsset")]
+        [Newtonsoft.Json.JsonProperty("DataAsset")]
         public AssetInfoDetail[] DataAsset{ get; set; }
 
         /// <summary>
         /// true支持扫描。false不支持扫描
         /// </summary>
-        [JsonProperty("VSSScan")]
+        [Newtonsoft.Json.JsonProperty("VSSScan")]
         public bool? VSSScan{ get; set; }
 
         /// <summary>
         /// 0不支持，1支持
         /// </summary>
-        [JsonProperty("CWPScan")]
+        [Newtonsoft.Json.JsonProperty("CWPScan")]
         public string CWPScan{ get; set; }
 
         /// <summary>
         /// 1支持虚拟补丁，0或空不支持
         /// </summary>
-        [JsonProperty("CFWPatch")]
+        [Newtonsoft.Json.JsonProperty("CFWPatch")]
         public string CFWPatch{ get; set; }
 
         /// <summary>
         /// 0不支持，1支持
         /// </summary>
-        [JsonProperty("WafPatch")]
+        [Newtonsoft.Json.JsonProperty("WafPatch")]
         public long? WafPatch{ get; set; }
 
         /// <summary>
         /// 0不支持，1支持
         /// </summary>
-        [JsonProperty("CWPFix")]
+        [Newtonsoft.Json.JsonProperty("CWPFix")]
         public long? CWPFix{ get; set; }
 
         /// <summary>
         /// 产品支持状态
         /// </summary>
-        [JsonProperty("DataSupport")]
+        [Newtonsoft.Json.JsonProperty("DataSupport")]
         public ProductSupport[] DataSupport{ get; set; }
 
         /// <summary>
         /// cveId
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ig.V20210518.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportFileInfoReq : AbstractModel
+    public class ReportFileInfoReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>报告文件链接</p>
         /// </summary>
-        [JsonProperty("ReportFileUrl")]
+        [Newtonsoft.Json.JsonProperty("ReportFileUrl")]
         public string ReportFileUrl{ get; set; }
 
         /// <summary>
         /// <p>报告文件类型，1:pdf，2:图片</p>
         /// </summary>
-        [JsonProperty("ReportFileType")]
+        [Newtonsoft.Json.JsonProperty("ReportFileType")]
         public long? ReportFileType{ get; set; }
 
         /// <summary>
         /// <p>报告id</p>
         /// </summary>
-        [JsonProperty("ReportId")]
+        [Newtonsoft.Json.JsonProperty("ReportId")]
         public string ReportId{ get; set; }
 
 

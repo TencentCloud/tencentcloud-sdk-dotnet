@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeShardSpecRequest : AbstractModel
+    public class DescribeShardSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cpu类型，如：英特尔：Intel/AMD，海光：Hygon，默认Intel/AMD
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
 

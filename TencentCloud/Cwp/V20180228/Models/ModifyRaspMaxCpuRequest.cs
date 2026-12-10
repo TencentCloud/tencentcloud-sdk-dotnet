@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRaspMaxCpuRequest : AbstractModel
+    public class ModifyRaspMaxCpuRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// rasp当前最大cpu限制，大于0，小于等于100，默认100表示不限制
         /// </summary>
-        [JsonProperty("RaspMaxCpu")]
+        [Newtonsoft.Json.JsonProperty("RaspMaxCpu")]
         public ulong? RaspMaxCpu{ get; set; }
 
 

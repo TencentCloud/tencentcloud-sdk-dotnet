@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventBus : AbstractModel
+    public class EventBus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("ModTime")]
+        [Newtonsoft.Json.JsonProperty("ModTime")]
         public string ModTime{ get; set; }
 
         /// <summary>
         /// 事件集描述，不限字符类型，200字符描述以内
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// 事件集名称，只能包含字母、数字、下划线、连字符，以字母开头，以数字或字母结尾，2~60个字符
         /// </summary>
-        [JsonProperty("EventBusName")]
+        [Newtonsoft.Json.JsonProperty("EventBusName")]
         public string EventBusName{ get; set; }
 
         /// <summary>
         /// 事件集ID
         /// </summary>
-        [JsonProperty("EventBusId")]
+        [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }
 
         /// <summary>
         /// 事件集类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 计费模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 连接器基础信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConnectionBriefs")]
+        [Newtonsoft.Json.JsonProperty("ConnectionBriefs")]
         public ConnectionBrief[] ConnectionBriefs{ get; set; }
 
         /// <summary>
         /// 目标简要信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetBriefs")]
+        [Newtonsoft.Json.JsonProperty("TargetBriefs")]
         public TargetBrief[] TargetBriefs{ get; set; }
 
 

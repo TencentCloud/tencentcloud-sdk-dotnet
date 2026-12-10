@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomerReceipt : AbstractModel
+    public class CustomerReceipt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自提人员姓名
         /// </summary>
-        [JsonProperty("PickUpStuff")]
+        [Newtonsoft.Json.JsonProperty("PickUpStuff")]
         public string PickUpStuff{ get; set; }
 
         /// <summary>
         /// 自提人电话
         /// </summary>
-        [JsonProperty("PickUpStuffContact")]
+        [Newtonsoft.Json.JsonProperty("PickUpStuffContact")]
         public string PickUpStuffContact{ get; set; }
 
         /// <summary>
         /// 到访人证件号码
         /// </summary>
-        [JsonProperty("PickUpStuffIDCard")]
+        [Newtonsoft.Json.JsonProperty("PickUpStuffIDCard")]
         public string PickUpStuffIDCard{ get; set; }
 
         /// <summary>
         /// 自提时间
         /// </summary>
-        [JsonProperty("PickUpTime")]
+        [Newtonsoft.Json.JsonProperty("PickUpTime")]
         public string PickUpTime{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Chc.V20230418.Models
         /// DRIVING_LICENSE: 驾照,
         /// OTHER: 其他
         /// </summary>
-        [JsonProperty("IDCardType")]
+        [Newtonsoft.Json.JsonProperty("IDCardType")]
         public string IDCardType{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEipAclRequest : AbstractModel
+    public class ModifyEipAclRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ACL 实例 ID
         /// </summary>
-        [JsonProperty("AclId")]
+        [Newtonsoft.Json.JsonProperty("AclId")]
         public string AclId{ get; set; }
 
         /// <summary>
         /// ACL 名称
         /// </summary>
-        [JsonProperty("AclName")]
+        [Newtonsoft.Json.JsonProperty("AclName")]
         public string AclName{ get; set; }
 
         /// <summary>
         /// ACL 状态。0：无状态 1：有状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 规则类型（in/out）。in：入站规则 out：出站规则
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// ACL规则列表
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public EipAclRule[] Rules{ get; set; }
 
 

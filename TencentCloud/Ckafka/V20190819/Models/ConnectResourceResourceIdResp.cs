@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConnectResourceResourceIdResp : AbstractModel
+    public class ConnectResourceResourceIdResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接源的Id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

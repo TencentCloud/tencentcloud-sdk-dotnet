@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AirflowCfsSource : AbstractModel
+    public class AirflowCfsSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>cfs实例id</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>cfs实例挂载目录</p>
         /// </summary>
-        [JsonProperty("Directory")]
+        [Newtonsoft.Json.JsonProperty("Directory")]
         public string Directory{ get; set; }
 
 

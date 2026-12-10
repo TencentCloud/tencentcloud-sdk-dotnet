@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Aai.V20180522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SentenceRecognitionResponse : AbstractModel
+    public class SentenceRecognitionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别结果。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

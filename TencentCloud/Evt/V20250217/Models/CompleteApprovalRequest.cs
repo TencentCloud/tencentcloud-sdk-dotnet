@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Evt.V20250217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompleteApprovalRequest : AbstractModel
+    public class CompleteApprovalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>审批单号</p>
         /// </summary>
-        [JsonProperty("ApprovalId")]
+        [Newtonsoft.Json.JsonProperty("ApprovalId")]
         public string ApprovalId{ get; set; }
 
         /// <summary>
         /// <p>审批节点</p>
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// <p>审批结果，1通过2拒绝</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public ulong? Result{ get; set; }
 
         /// <summary>
         /// <p>审批意见</p>
         /// </summary>
-        [JsonProperty("Opinion")]
+        [Newtonsoft.Json.JsonProperty("Opinion")]
         public string Opinion{ get; set; }
 
         /// <summary>
         /// <p>审批人的身份认证Token，通过自定义角色体系回调接口分发</p><p>token信息</p>
         /// </summary>
-        [JsonProperty("UserToken")]
+        [Newtonsoft.Json.JsonProperty("UserToken")]
         public string UserToken{ get; set; }
 
 

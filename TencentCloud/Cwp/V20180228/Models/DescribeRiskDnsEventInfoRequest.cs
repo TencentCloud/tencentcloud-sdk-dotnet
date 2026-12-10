@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRiskDnsEventInfoRequest : AbstractModel
+    public class DescribeRiskDnsEventInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 恶意请求事件Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DBRenameRes : AbstractModel
+    public class DBRenameRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新数据库名称
         /// </summary>
-        [JsonProperty("NewName")]
+        [Newtonsoft.Json.JsonProperty("NewName")]
         public string NewName{ get; set; }
 
         /// <summary>
         /// 老数据库名称
         /// </summary>
-        [JsonProperty("OldName")]
+        [Newtonsoft.Json.JsonProperty("OldName")]
         public string OldName{ get; set; }
 
 

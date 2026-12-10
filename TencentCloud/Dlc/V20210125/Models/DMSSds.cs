@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DMSSds : AbstractModel
+    public class DMSSds : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// 输入格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputFormat")]
+        [Newtonsoft.Json.JsonProperty("InputFormat")]
         public string InputFormat{ get; set; }
 
         /// <summary>
         /// 输出格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputFormat")]
+        [Newtonsoft.Json.JsonProperty("OutputFormat")]
         public string OutputFormat{ get; set; }
 
         /// <summary>
         /// bucket数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NumBuckets")]
+        [Newtonsoft.Json.JsonProperty("NumBuckets")]
         public long? NumBuckets{ get; set; }
 
         /// <summary>
         /// 是是否压缩
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Compressed")]
+        [Newtonsoft.Json.JsonProperty("Compressed")]
         public bool? Compressed{ get; set; }
 
         /// <summary>
         /// 是否有子目录
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StoredAsSubDirectories")]
+        [Newtonsoft.Json.JsonProperty("StoredAsSubDirectories")]
         public bool? StoredAsSubDirectories{ get; set; }
 
         /// <summary>
         /// 序列化lib
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SerdeLib")]
+        [Newtonsoft.Json.JsonProperty("SerdeLib")]
         public string SerdeLib{ get; set; }
 
         /// <summary>
         /// 序列化名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SerdeName")]
+        [Newtonsoft.Json.JsonProperty("SerdeName")]
         public string SerdeName{ get; set; }
 
         /// <summary>
         /// 桶名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BucketCols")]
+        [Newtonsoft.Json.JsonProperty("BucketCols")]
         public string[] BucketCols{ get; set; }
 
         /// <summary>
         /// 序列化参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SerdeParams")]
+        [Newtonsoft.Json.JsonProperty("SerdeParams")]
         public KVPair[] SerdeParams{ get; set; }
 
         /// <summary>
         /// 附加参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public KVPair[] Params{ get; set; }
 
         /// <summary>
         /// 列排序(Expired)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SortCols")]
+        [Newtonsoft.Json.JsonProperty("SortCols")]
         public DMSColumnOrder SortCols{ get; set; }
 
         /// <summary>
         /// 列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cols")]
+        [Newtonsoft.Json.JsonProperty("Cols")]
         public DMSColumn[] Cols{ get; set; }
 
         /// <summary>
         /// 列排序字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SortColumns")]
+        [Newtonsoft.Json.JsonProperty("SortColumns")]
         public DMSColumnOrder[] SortColumns{ get; set; }
 
 

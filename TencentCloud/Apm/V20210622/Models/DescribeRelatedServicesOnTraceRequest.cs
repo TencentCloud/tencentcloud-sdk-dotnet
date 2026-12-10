@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRelatedServicesOnTraceRequest : AbstractModel
+    public class DescribeRelatedServicesOnTraceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务系统 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 查询开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 查询结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 应用名
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 是否为应用拓扑查询
         /// </summary>
-        [JsonProperty("IsServiceTopology")]
+        [Newtonsoft.Json.JsonProperty("IsServiceTopology")]
         public bool? IsServiceTopology{ get; set; }
 
 

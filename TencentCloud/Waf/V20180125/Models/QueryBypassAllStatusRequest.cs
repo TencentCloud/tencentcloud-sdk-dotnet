@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryBypassAllStatusRequest : AbstractModel
+    public class QueryBypassAllStatusRequest : TencentCloud.Common.AbstractModel
     {
         
 

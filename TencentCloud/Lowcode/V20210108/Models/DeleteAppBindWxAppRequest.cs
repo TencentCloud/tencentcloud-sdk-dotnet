@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAppBindWxAppRequest : AbstractModel
+    public class DeleteAppBindWxAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("WeappId")]
+        [Newtonsoft.Json.JsonProperty("WeappId")]
         public string WeappId{ get; set; }
 
 

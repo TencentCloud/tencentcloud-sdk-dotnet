@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceListDTO : AbstractModel
+    public class ResourceListDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public long? EntityId{ get; set; }
 
         /// <summary>
         /// 资源类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public long? NodeType{ get; set; }
 
         /// <summary>
         /// 资源权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceList")]
+        [Newtonsoft.Json.JsonProperty("ResourceList")]
         public ResourceItem[] ResourceList{ get; set; }
 
 

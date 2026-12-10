@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddUsersForUserManagerResponse : AbstractModel
+    public class AddUsersForUserManagerResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 添加成功的用户列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessUserList")]
+        [Newtonsoft.Json.JsonProperty("SuccessUserList")]
         public string[] SuccessUserList{ get; set; }
 
         /// <summary>
         /// 添加失败的用户列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailedUserList")]
+        [Newtonsoft.Json.JsonProperty("FailedUserList")]
         public string[] FailedUserList{ get; set; }
 
         /// <summary>
         /// 流程id。大于0表示启动了流程；等于0表示没有启动流程
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

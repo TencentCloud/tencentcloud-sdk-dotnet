@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTagInfo : AbstractModel
+    public class CreateTagInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标签名称（必填，最大长度255）</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>标签描述（可选，最大长度1000）</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>管控状态（可选，默认为 1 未管控）</p><p>枚举值：</p><ul><li>1：UNCONTROLLED：未管控</li><li>2：SYSTEM_CONTROLLED：系统定义已管控</li><li>3：CUSTOMER_CONTROLLED：用户自定义已管控</li></ul>
         /// </summary>
-        [JsonProperty("Control")]
+        [Newtonsoft.Json.JsonProperty("Control")]
         public long? Control{ get; set; }
 
         /// <summary>
         /// <p>标签值列表（可选）；Type=4（脱敏标签）时非必填</p>
         /// </summary>
-        [JsonProperty("TagValues")]
+        [Newtonsoft.Json.JsonProperty("TagValues")]
         public CreateTagValueInfo[] TagValues{ get; set; }
 
         /// <summary>
         /// <p>标签类型</p><p>枚举值：</p><ul><li>1：治理标签</li><li>2：自定义标签</li><li>3：属性标签</li><li>4：脱敏标签</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>标签来源类型</p><p>枚举值：</p><ul><li>1：系统标签</li><li>2：自定义标签</li></ul>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }
 
         /// <summary>
         /// <p>安全规范类型列表，仅对脱敏标签（Type=4）有效</p><p>枚举值：PII / GDPR / HIPAA / PCI-DSS / CCPA / PDPA</p>
         /// </summary>
-        [JsonProperty("SecurityTypes")]
+        [Newtonsoft.Json.JsonProperty("SecurityTypes")]
         public string[] SecurityTypes{ get; set; }
 
         /// <summary>
         /// <p>关联的脱敏策略ID（仅当 Type=4 脱敏标签时有效，可空）。空字符串=不关联策略，仅创建标签</p>
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// <p>关联调用方的工作空间ID（仅当 PolicyId 非空时有效）</p>
         /// </summary>
-        [JsonProperty("PolicyBindingWorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("PolicyBindingWorkspaceId")]
         public string PolicyBindingWorkspaceId{ get; set; }
 
 

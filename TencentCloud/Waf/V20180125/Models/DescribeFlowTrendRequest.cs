@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlowTrendRequest : AbstractModel
+    public class DescribeFlowTrendRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要获取流量趋势的域名, all表示所有域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 起始时间戳，精度秒
         /// </summary>
-        [JsonProperty("StartTs")]
+        [Newtonsoft.Json.JsonProperty("StartTs")]
         public long? StartTs{ get; set; }
 
         /// <summary>
         /// 结束时间戳，精度秒
         /// </summary>
-        [JsonProperty("EndTs")]
+        [Newtonsoft.Json.JsonProperty("EndTs")]
         public long? EndTs{ get; set; }
 
 

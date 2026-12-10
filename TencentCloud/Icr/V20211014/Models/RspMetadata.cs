@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Icr.V20211014.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RspMetadata : AbstractModel
+    public class RspMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("SessionID")]
+        [Newtonsoft.Json.JsonProperty("SessionID")]
         public string SessionID{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("SessionDelta")]
+        [Newtonsoft.Json.JsonProperty("SessionDelta")]
         public string SessionDelta{ get; set; }
 
 

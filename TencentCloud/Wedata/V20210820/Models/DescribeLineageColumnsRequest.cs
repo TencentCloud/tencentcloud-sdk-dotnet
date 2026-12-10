@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLineageColumnsRequest : AbstractModel
+    public class DescribeLineageColumnsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表id
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
 

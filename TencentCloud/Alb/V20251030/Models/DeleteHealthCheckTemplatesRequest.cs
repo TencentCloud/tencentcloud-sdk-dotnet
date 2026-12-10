@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteHealthCheckTemplatesRequest : AbstractModel
+    public class DeleteHealthCheckTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 健康检查模板 ID 列表，ID 格式为 hct- 后接字母数字。
         /// </summary>
-        [JsonProperty("HealthCheckTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckTemplateIds")]
         public string[] HealthCheckTemplateIds{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **false**（默认）：发送普通请求，直接删除模板。
         /// - **true**：发送预览请求，检查删除模板的参数、格式、业务限制等是否符合要求。
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

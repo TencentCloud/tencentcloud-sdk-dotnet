@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VisionRecognitionResult : AbstractModel
+    public class VisionRecognitionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务状态（1：分析失败；2：下载/读取视频/图片失败；3：成功；4：执行中）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
@@ -42,19 +40,19 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `package`：快递包裹
         /// - `license_plate`：车牌
         /// </summary>
-        [JsonProperty("DetectedClassifications")]
+        [Newtonsoft.Json.JsonProperty("DetectedClassifications")]
         public string[] DetectedClassifications{ get; set; }
 
         /// <summary>
         /// 摘要文本
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// 摘要文本（次选语言）
         /// </summary>
-        [JsonProperty("AlternativeSummary")]
+        [Newtonsoft.Json.JsonProperty("AlternativeSummary")]
         public string AlternativeSummary{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `DownloadFailed`：下载视频/图片文件失败
         /// - `ReadFailed`：读取视频/图片文件失败
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// 目标检测算法检测到的目标列表
         /// </summary>
-        [JsonProperty("DetectedObjects")]
+        [Newtonsoft.Json.JsonProperty("DetectedObjects")]
         public VisionDetectedObject[] DetectedObjects{ get; set; }
 
 

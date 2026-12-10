@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductStatusInfo : AbstractModel
+    public class ProductStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 防护状态，1未防护，2防护中，3试用中，4已过期
         /// </summary>
-        [JsonProperty("FWUserStatus")]
+        [Newtonsoft.Json.JsonProperty("FWUserStatus")]
         public ulong? FWUserStatus{ get; set; }
 
         /// <summary>
         /// 是否可以申请试用，true可以申请
         /// </summary>
-        [JsonProperty("CanApplyTrial")]
+        [Newtonsoft.Json.JsonProperty("CanApplyTrial")]
         public bool? CanApplyTrial{ get; set; }
 
         /// <summary>
         /// 无法试用原因，可试用为空
         /// </summary>
-        [JsonProperty("CanNotApplyReason")]
+        [Newtonsoft.Json.JsonProperty("CanNotApplyReason")]
         public string CanNotApplyReason{ get; set; }
 
         /// <summary>
         /// 上次试用结束时间（不存在试用记录则为空）
         /// </summary>
-        [JsonProperty("LastTrialTime")]
+        [Newtonsoft.Json.JsonProperty("LastTrialTime")]
         public string LastTrialTime{ get; set; }
 
 

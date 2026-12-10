@@ -17,60 +17,70 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMigrationServiceRequest : AbstractModel
+    public class CreateMigrationServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>源实例数据库类型，如mysql,redis,percona,mongodb,postgresql,sqlserver,mariadb,cynosdbmysql(表示TDSQL-C MySQL数据库)tdsqlmysql,keewidb,tdstore</p><p>枚举值：</p><ul><li>mysql： MySQL数据库</li></ul>
         /// </summary>
-        [JsonProperty("SrcDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("SrcDatabaseType")]
         public string SrcDatabaseType{ get; set; }
 
         /// <summary>
         /// <p>目标实例数据库类型，如mysql,redis,percona,mongodb,postgresql,sqlserver,mariadb,cynosdbmysql(表示TDSQL-C MySQL数据库)tdsqlmysql,keewidb,tdstore,tendis</p><p>枚举值：</p><ul><li>mysql： MySQL数据库</li></ul>
         /// </summary>
-        [JsonProperty("DstDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DstDatabaseType")]
         public string DstDatabaseType{ get; set; }
 
         /// <summary>
         /// <p>源实例地域，如：ap-guangzhou</p>
         /// </summary>
-        [JsonProperty("SrcRegion")]
+        [Newtonsoft.Json.JsonProperty("SrcRegion")]
         public string SrcRegion{ get; set; }
 
         /// <summary>
         /// <p>目标实例地域，如：ap-guangzhou。注意，目标地域必须和API请求地域保持一致。</p>
         /// </summary>
-        [JsonProperty("DstRegion")]
+        [Newtonsoft.Json.JsonProperty("DstRegion")]
         public string DstRegion{ get; set; }
 
         /// <summary>
         /// <p>实例规格，包括：small、medium、large、xlarge、2xlarge。当前未计费链路仅支持medium字段值。不同规格类型参考<a href="https://cloud.tencent.com/document/product/571/18736">计费概述</a></p>
         /// </summary>
-        [JsonProperty("InstanceClass")]
+        [Newtonsoft.Json.JsonProperty("InstanceClass")]
         public string InstanceClass{ get; set; }
 
         /// <summary>
         /// <p>购买数量，范围为[1,15]，默认为1</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// <p>迁移服务名称，最大长度128</p>
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// <p>标签信息</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
+
+        /// <summary>
+        /// <p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的迁移任务并返回任务id，规格、标签等在确认购买时再指定。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PurchaseMode")]
+        public string PurchaseMode{ get; set; }
+
+        /// <summary>
+        /// <p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SrcShardCount")]
+        public ulong? SrcShardCount{ get; set; }
 
 
         /// <summary>
@@ -86,6 +96,8 @@ namespace TencentCloud.Dts.V20211206.Models
             this.SetParamSimple(map, prefix + "Count", this.Count);
             this.SetParamSimple(map, prefix + "JobName", this.JobName);
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
+            this.SetParamSimple(map, prefix + "PurchaseMode", this.PurchaseMode);
+            this.SetParamSimple(map, prefix + "SrcShardCount", this.SrcShardCount);
         }
     }
 }

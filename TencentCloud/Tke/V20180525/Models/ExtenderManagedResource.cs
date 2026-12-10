@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtenderManagedResource : AbstractModel
+    public class ExtenderManagedResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义资源的名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>调度器是否忽略该资源的默认处理</p>
         /// </summary>
-        [JsonProperty("IgnoredByScheduler")]
+        [Newtonsoft.Json.JsonProperty("IgnoredByScheduler")]
         public bool? IgnoredByScheduler{ get; set; }
 
 

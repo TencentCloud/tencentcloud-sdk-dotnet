@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachInsInfo : AbstractModel
+    public class AttachInsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例对象可以是cvm类型:ins-ad21xuds1形式;路由表类型:rtb-da12daxd形式;vpc类型:vpc-1dxdad2d形式
         /// </summary>
-        [JsonProperty("InsId")]
+        [Newtonsoft.Json.JsonProperty("InsId")]
         public string InsId{ get; set; }
 
         /// <summary>
         /// 实例对象名称
         /// </summary>
-        [JsonProperty("InsName")]
+        [Newtonsoft.Json.JsonProperty("InsName")]
         public string InsName{ get; set; }
 
         /// <summary>
         /// 实例的cidr
         /// </summary>
-        [JsonProperty("Cidr")]
+        [Newtonsoft.Json.JsonProperty("Cidr")]
         public string Cidr{ get; set; }
 
 

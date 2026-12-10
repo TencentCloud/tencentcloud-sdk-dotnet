@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TDEConfigAttribute : AbstractModel
+    public class TDEConfigAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否已开通TDE加密，enable-已开通，disable-未开通
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public string Encryption{ get; set; }
 
         /// <summary>
         /// 证书归属。self-表示使用该账号自身的证书，others-表示引用其他账号的证书，none-表示没有证书
         /// </summary>
-        [JsonProperty("CertificateAttribution")]
+        [Newtonsoft.Json.JsonProperty("CertificateAttribution")]
         public string CertificateAttribution{ get; set; }
 
         /// <summary>
         /// 开通TDE加密时引用的其他主账号ID
         /// </summary>
-        [JsonProperty("QuoteUin")]
+        [Newtonsoft.Json.JsonProperty("QuoteUin")]
         public string QuoteUin{ get; set; }
 
         /// <summary>
         /// KMS中购买的用户主密钥ID（CMK）
         /// </summary>
-        [JsonProperty("CMKId")]
+        [Newtonsoft.Json.JsonProperty("CMKId")]
         public string CMKId{ get; set; }
 
         /// <summary>
         /// CMK所属的地域，不同地域的CMK不互通
         /// </summary>
-        [JsonProperty("CMKRegion")]
+        [Newtonsoft.Json.JsonProperty("CMKRegion")]
         public string CMKRegion{ get; set; }
 
 

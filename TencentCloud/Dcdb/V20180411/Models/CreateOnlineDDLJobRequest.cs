@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOnlineDDLJobRequest : AbstractModel
+    public class CreateOnlineDDLJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 要执行的 DDL 语句。常用的在线DDL参考此API文档示例部分
         /// </summary>
-        [JsonProperty("Alter")]
+        [Newtonsoft.Json.JsonProperty("Alter")]
         public string Alter{ get; set; }
 
         /// <summary>
         /// 要修改的数据库	
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 要修改的表
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// 指定账号执行DDL，需确保账号有 ALTER, CREATE, INSERT, UPDATE, DROP, DELETE, INDEX, CREATE TEMPORARY TABLES, LOCK TABLES, TRIGGER, REPLICATION CLIENT, REPLICATION SLAVE 等相关权限 （若不填写将默认使用系统账号）
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 指定账号的密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 运行线程数大于此值时，将终止DDL。不填则默认58
         /// </summary>
-        [JsonProperty("CriticalLoad")]
+        [Newtonsoft.Json.JsonProperty("CriticalLoad")]
         public long? CriticalLoad{ get; set; }
 
         /// <summary>
         /// 是否检查自增字段。为1则不允许修改自增字段，0或不填写则不检查
         /// </summary>
-        [JsonProperty("CheckAutoInc")]
+        [Newtonsoft.Json.JsonProperty("CheckAutoInc")]
         public long? CheckAutoInc{ get; set; }
 
         /// <summary>
         /// 允许的主备延迟时间(单位s)，0或不填写则不检查延迟
         /// </summary>
-        [JsonProperty("MaxDelay")]
+        [Newtonsoft.Json.JsonProperty("MaxDelay")]
         public long? MaxDelay{ get; set; }
 
         /// <summary>
         /// 是否使用pt-osc工具做DDL
         /// </summary>
-        [JsonProperty("UsePt")]
+        [Newtonsoft.Json.JsonProperty("UsePt")]
         public long? UsePt{ get; set; }
 
         /// <summary>
         /// 开始执行时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
 

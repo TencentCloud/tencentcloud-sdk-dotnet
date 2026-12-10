@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EsTimeInfo : AbstractModel
+    public class EsTimeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间类型 1: 日志采集时间 2: 指定日志字段
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 时间类型为 2: 指定日志字段时必填
         /// </summary>
-        [JsonProperty("TimeKey")]
+        [Newtonsoft.Json.JsonProperty("TimeKey")]
         public string TimeKey{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 时间类型为 2: 指定日志字段时必填
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 时间类型为 2: 指定日志字段时必填
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

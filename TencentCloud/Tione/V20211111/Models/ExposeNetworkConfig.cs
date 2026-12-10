@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExposeNetworkConfig : AbstractModel
+    public class ExposeNetworkConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ssh配置
         /// </summary>
-        [JsonProperty("SSHConfig")]
+        [Newtonsoft.Json.JsonProperty("SSHConfig")]
         public SSHConfig SSHConfig{ get; set; }
 
         /// <summary>
         /// 容器端口暴露到公网配置
         /// </summary>
-        [JsonProperty("ExposePortConfig")]
+        [Newtonsoft.Json.JsonProperty("ExposePortConfig")]
         public ExposePortConfig ExposePortConfig{ get; set; }
 
 

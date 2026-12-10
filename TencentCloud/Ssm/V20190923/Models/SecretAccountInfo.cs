@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecretAccountInfo : AbstractModel
+    public class SecretAccountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账户名称</p>
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// <p>账户登录主机</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string[] Host{ get; set; }
 
         /// <summary>
         /// <p>账号状态（生效中/待轮转）</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>账号轮转时间</p>
         /// </summary>
-        [JsonProperty("RotatedTime")]
+        [Newtonsoft.Json.JsonProperty("RotatedTime")]
         public string RotatedTime{ get; set; }
 
 

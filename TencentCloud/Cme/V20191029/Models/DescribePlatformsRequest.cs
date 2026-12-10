@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePlatformsRequest : AbstractModel
+    public class DescribePlatformsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台 Id 列表。如果不填，则不按平台 Id 进行过滤。
         /// </summary>
-        [JsonProperty("Platforms")]
+        [Newtonsoft.Json.JsonProperty("Platforms")]
         public string[] Platforms{ get; set; }
 
         /// <summary>
         /// 平台绑定的 License Id 列表。如果不填，则不按平台绑定的 License Id 进行过滤。
         /// </summary>
-        [JsonProperty("LicenseIds")]
+        [Newtonsoft.Json.JsonProperty("LicenseIds")]
         public string[] LicenseIds{ get; set; }
 
         /// <summary>
         /// 分页返回的起始偏移量，默认值：0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页返回的记录条数，默认值：10，最大值：20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

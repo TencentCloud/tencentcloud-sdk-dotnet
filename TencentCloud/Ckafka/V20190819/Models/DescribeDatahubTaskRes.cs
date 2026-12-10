@@ -17,139 +17,137 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDatahubTaskRes : AbstractModel
+    public class DescribeDatahubTaskRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>任务类型，SOURCE数据接入，SINK数据流出</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>状态，-1创建失败，0创建中，1运行中，2删除中，3已删除，4删除失败，5暂停中，6已暂停，7暂停失败，8恢复中，9恢复失败</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>数据源</p>
         /// </summary>
-        [JsonProperty("SourceResource")]
+        [Newtonsoft.Json.JsonProperty("SourceResource")]
         public DatahubResource SourceResource{ get; set; }
 
         /// <summary>
         /// <p>数据目标</p>
         /// </summary>
-        [JsonProperty("TargetResource")]
+        [Newtonsoft.Json.JsonProperty("TargetResource")]
         public DatahubResource TargetResource{ get; set; }
 
         /// <summary>
         /// <p>Connection列表</p>
         /// </summary>
-        [JsonProperty("Connections")]
+        [Newtonsoft.Json.JsonProperty("Connections")]
         public Connection[] Connections{ get; set; }
 
         /// <summary>
         /// <p>任务创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>消息处理规则</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TransformParam")]
+        [Newtonsoft.Json.JsonProperty("TransformParam")]
         public TransformParam TransformParam{ get; set; }
 
         /// <summary>
         /// <p>数据接入ID</p>
         /// </summary>
-        [JsonProperty("DatahubId")]
+        [Newtonsoft.Json.JsonProperty("DatahubId")]
         public string DatahubId{ get; set; }
 
         /// <summary>
         /// <p>绑定的SchemaId</p>
         /// </summary>
-        [JsonProperty("SchemaId")]
+        [Newtonsoft.Json.JsonProperty("SchemaId")]
         public string SchemaId{ get; set; }
 
         /// <summary>
         /// <p>绑定的Schema名称</p>
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// <p>数据处理规则</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TransformsParam")]
+        [Newtonsoft.Json.JsonProperty("TransformsParam")]
         public TransformsParam TransformsParam{ get; set; }
 
         /// <summary>
         /// <p>异常信息</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>任务标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>任务描述信息</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>1:正常 2:隔离中</p>
         /// </summary>
-        [JsonProperty("IsolateStatus")]
+        [Newtonsoft.Json.JsonProperty("IsolateStatus")]
         public long? IsolateStatus{ get; set; }
 
         /// <summary>
         /// <p>并发数</p><p>默认值：1</p>
         /// </summary>
-        [JsonProperty("TaskMax")]
+        [Newtonsoft.Json.JsonProperty("TaskMax")]
         public long? TaskMax{ get; set; }
 
         /// <summary>
         /// <p>并发流量预估参考上限，MB/s</p>
         /// </summary>
-        [JsonProperty("SyncThrottleLimit")]
+        [Newtonsoft.Json.JsonProperty("SyncThrottleLimit")]
         public long? SyncThrottleLimit{ get; set; }
 
         /// <summary>
         /// <p>自动扩容 true:自动扩容 false:手动扩容</p><p>默认值：true</p>
         /// </summary>
-        [JsonProperty("AutoExpandFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoExpandFlag")]
         public bool? AutoExpandFlag{ get; set; }
 
         /// <summary>
         /// <p>不影响任务执行的警告信息</p>
         /// </summary>
-        [JsonProperty("WarnMessage")]
+        [Newtonsoft.Json.JsonProperty("WarnMessage")]
         public string WarnMessage{ get; set; }
 
 

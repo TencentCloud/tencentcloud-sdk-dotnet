@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KubeJarvisStateResultObjInfo : AbstractModel
+    public class KubeJarvisStateResultObjInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对象属性名称
         /// </summary>
-        [JsonProperty("PropertyName")]
+        [Newtonsoft.Json.JsonProperty("PropertyName")]
         public string PropertyName{ get; set; }
 
         /// <summary>
         /// 对象属性值
         /// </summary>
-        [JsonProperty("PropertyValue")]
+        [Newtonsoft.Json.JsonProperty("PropertyValue")]
         public string PropertyValue{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskParams : AbstractModel
+    public class TaskParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 下载地址,需要通过cos桶临时密钥去下载
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosPath")]
+        [Newtonsoft.Json.JsonProperty("CosPath")]
         public string CosPath{ get; set; }
 
 

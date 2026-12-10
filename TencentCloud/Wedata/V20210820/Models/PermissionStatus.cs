@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PermissionStatus : AbstractModel
+    public class PermissionStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 写权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CanWrite")]
+        [Newtonsoft.Json.JsonProperty("CanWrite")]
         public bool? CanWrite{ get; set; }
 
         /// <summary>
         /// 写权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CanDelete")]
+        [Newtonsoft.Json.JsonProperty("CanDelete")]
         public bool? CanDelete{ get; set; }
 
         /// <summary>
         /// 写权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CanRead")]
+        [Newtonsoft.Json.JsonProperty("CanRead")]
         public bool? CanRead{ get; set; }
 
 

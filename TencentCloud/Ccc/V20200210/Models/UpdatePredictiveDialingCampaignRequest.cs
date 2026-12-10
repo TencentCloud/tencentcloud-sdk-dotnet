@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePredictiveDialingCampaignRequest : AbstractModel
+    public class UpdatePredictiveDialingCampaignRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 生成的任务 ID
         /// </summary>
-        [JsonProperty("CampaignId")]
+        [Newtonsoft.Json.JsonProperty("CampaignId")]
         public long? CampaignId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 被叫列表，支持 E.164 或不带国家码形式的号码
         /// </summary>
-        [JsonProperty("Callees")]
+        [Newtonsoft.Json.JsonProperty("Callees")]
         public string[] Callees{ get; set; }
 
         /// <summary>
         /// 主叫列表，使用管理端展示的号码格式
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// 被叫呼叫顺序 0 随机 1 顺序
         /// </summary>
-        [JsonProperty("CallOrder")]
+        [Newtonsoft.Json.JsonProperty("CallOrder")]
         public long? CallOrder{ get; set; }
 
         /// <summary>
         /// 使用的座席技能组 ID
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
         /// <summary>
         /// 相同应用内多个任务运行优先级，从高到底 1 - 5
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 预期呼损率，百分比，5 - 50	
         /// </summary>
-        [JsonProperty("ExpectedAbandonRate")]
+        [Newtonsoft.Json.JsonProperty("ExpectedAbandonRate")]
         public long? ExpectedAbandonRate{ get; set; }
 
         /// <summary>
         /// 呼叫重试间隔时间，单位秒，60 - 86400
         /// </summary>
-        [JsonProperty("RetryInterval")]
+        [Newtonsoft.Json.JsonProperty("RetryInterval")]
         public long? RetryInterval{ get; set; }
 
         /// <summary>
         /// 任务启动时间，Unix 时间戳，到此时间后会自动启动任务
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 任务结束时间，Unix 时间戳，到此时间后会自动终止任务
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 指定的 IVR ID
         /// </summary>
-        [JsonProperty("IVRId")]
+        [Newtonsoft.Json.JsonProperty("IVRId")]
         public long? IVRId{ get; set; }
 
         /// <summary>
         /// 呼叫重试次数，0 - 2
         /// </summary>
-        [JsonProperty("RetryTimes")]
+        [Newtonsoft.Json.JsonProperty("RetryTimes")]
         public long? RetryTimes{ get; set; }
 
         /// <summary>
         /// 自定义变量
         /// </summary>
-        [JsonProperty("Variables")]
+        [Newtonsoft.Json.JsonProperty("Variables")]
         public Variable[] Variables{ get; set; }
 
         /// <summary>
         /// 	UUI
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
         /// <summary>
         /// 被叫属性
         /// </summary>
-        [JsonProperty("CalleeAttributes")]
+        [Newtonsoft.Json.JsonProperty("CalleeAttributes")]
         public CalleeAttribute[] CalleeAttributes{ get; set; }
 
 

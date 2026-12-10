@@ -17,79 +17,77 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccessLogConfigResponse : AbstractModel
+    public class DescribeAccessLogConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问日志输出路径。默认 /dev/stdout
         /// </summary>
-        [JsonProperty("File")]
+        [Newtonsoft.Json.JsonProperty("File")]
         public string File{ get; set; }
 
         /// <summary>
         /// 访问日志的格式。
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// 访问日志输出编码，可取值为 "TEXT" 或 "JSON"，默认 TEXT"
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public string Encoding{ get; set; }
 
         /// <summary>
         /// 选中的范围
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SelectedRange")]
+        [Newtonsoft.Json.JsonProperty("SelectedRange")]
         public SelectedRange SelectedRange{ get; set; }
 
         /// <summary>
         /// 采用的模板，可取值为"istio" 或 "trace"，默认为"istio"
         /// </summary>
-        [JsonProperty("Template")]
+        [Newtonsoft.Json.JsonProperty("Template")]
         public string Template{ get; set; }
 
         /// <summary>
         /// 腾讯云日志服务相关参数
         /// </summary>
-        [JsonProperty("CLS")]
+        [Newtonsoft.Json.JsonProperty("CLS")]
         public CLS CLS{ get; set; }
 
         /// <summary>
         /// GRPC第三方服务器地址
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 是否启用GRPC第三方服务器
         /// </summary>
-        [JsonProperty("EnableServer")]
+        [Newtonsoft.Json.JsonProperty("EnableServer")]
         public bool? EnableServer{ get; set; }
 
         /// <summary>
         /// 是否启用标准输出
         /// </summary>
-        [JsonProperty("EnableStdout")]
+        [Newtonsoft.Json.JsonProperty("EnableStdout")]
         public bool? EnableStdout{ get; set; }
 
         /// <summary>
         /// 是否启用访问日志采集
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

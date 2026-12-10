@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceLogVO : AbstractModel
+    public class InstanceLogVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例唯一标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - [2] 表示 成功
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public ulong? InstanceState{ get; set; }
 
         /// <summary>
@@ -69,28 +67,28 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - RERUN_MANUAL_TRIGGER 表示手动触发 - 重跑
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunType")]
+        [Newtonsoft.Json.JsonProperty("RunType")]
         public string RunType{ get; set; }
 
         /// <summary>
         /// 开始运行时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 运行完成时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// **运行代码内容**
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeInfo")]
+        [Newtonsoft.Json.JsonProperty("CodeInfo")]
         public string CodeInfo{ get; set; }
 
         /// <summary>
@@ -98,21 +96,21 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 单位KB
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeFileSize")]
+        [Newtonsoft.Json.JsonProperty("CodeFileSize")]
         public string CodeFileSize{ get; set; }
 
         /// <summary>
         /// 日志所在节点信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
         /// **日志内容**
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogInfo")]
+        [Newtonsoft.Json.JsonProperty("LogInfo")]
         public string LogInfo{ get; set; }
 
         /// <summary>
@@ -120,14 +118,14 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 单位KB
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogFileSize")]
+        [Newtonsoft.Json.JsonProperty("LogFileSize")]
         public string LogFileSize{ get; set; }
 
         /// <summary>
         /// **本次查询返回的日志行数**
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LineCount")]
+        [Newtonsoft.Json.JsonProperty("LineCount")]
         public ulong? LineCount{ get; set; }
 
         /// <summary>
@@ -137,14 +135,14 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 第二次及以后查询时使用上一次查询返回信息中的ExtInfo字段值即可
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
         /// <summary>
         /// 日志分页查询，是否最后一页
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsEnd")]
+        [Newtonsoft.Json.JsonProperty("IsEnd")]
         public bool? IsEnd{ get; set; }
 
 

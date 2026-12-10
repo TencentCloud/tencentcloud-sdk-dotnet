@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeTransitionOperation : AbstractModel
+    public class ComposeTransitionOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 音频的转场操作，用于两个音频片段间的转场处理：
         /// <li>AudioFadeInFadeOut：声音淡入淡出。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

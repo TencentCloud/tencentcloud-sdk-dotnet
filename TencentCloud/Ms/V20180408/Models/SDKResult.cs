@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SDKResult : AbstractModel
+    public class SDKResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加固任务结果Id
         /// </summary>
-        [JsonProperty("ResultId")]
+        [Newtonsoft.Json.JsonProperty("ResultId")]
         public string ResultId{ get; set; }
 
 

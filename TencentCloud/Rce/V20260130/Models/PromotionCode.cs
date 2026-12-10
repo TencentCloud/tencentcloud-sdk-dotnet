@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PromotionCode : AbstractModel
+    public class PromotionCode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>活动码ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>活动码类型，例如：qrcode-二维码、barcode-条形码、miniprogram_code-小程序码</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>活动码图片URL或链接</p>
         /// </summary>
-        [JsonProperty("ImageLink")]
+        [Newtonsoft.Json.JsonProperty("ImageLink")]
         public string ImageLink{ get; set; }
 
         /// <summary>
         /// <p>营销活动码使用地址</p>
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public Address Address{ get; set; }
 
         /// <summary>
         /// <p>营销活动码关联的商品</p>
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public Item[] Items{ get; set; }
 
 

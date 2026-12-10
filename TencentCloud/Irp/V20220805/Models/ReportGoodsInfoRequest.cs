@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Irp.V20220805.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportGoodsInfoRequest : AbstractModel
+    public class ReportGoodsInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，在控制台获取
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 上报的商品数组，一次数量不超过50
         /// </summary>
-        [JsonProperty("GoodsList")]
+        [Newtonsoft.Json.JsonProperty("GoodsList")]
         public GoodsInfo[] GoodsList{ get; set; }
 
 

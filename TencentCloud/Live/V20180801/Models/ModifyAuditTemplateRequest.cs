@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAuditTemplateRequest : AbstractModel
+    public class ModifyAuditTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>审核模板。</p>
         /// </summary>
-        [JsonProperty("AuditTemplate")]
+        [Newtonsoft.Json.JsonProperty("AuditTemplate")]
         public AuditTemplate AuditTemplate{ get; set; }
 
 

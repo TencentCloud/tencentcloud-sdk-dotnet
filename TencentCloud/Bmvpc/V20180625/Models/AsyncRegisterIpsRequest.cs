@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsyncRegisterIpsRequest : AbstractModel
+    public class AsyncRegisterIpsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络的唯一ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网唯一ID。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 需要注册的IP列表。
         /// </summary>
-        [JsonProperty("Ips")]
+        [Newtonsoft.Json.JsonProperty("Ips")]
         public string[] Ips{ get; set; }
 
 

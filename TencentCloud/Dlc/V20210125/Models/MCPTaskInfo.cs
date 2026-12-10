@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MCPTaskInfo : AbstractModel
+    public class MCPTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务 ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>BatchId</p>
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// <p>任务类型</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>任务类型</p>
         /// </summary>
-        [JsonProperty("TaskKind")]
+        [Newtonsoft.Json.JsonProperty("TaskKind")]
         public string TaskKind{ get; set; }
 
         /// <summary>
         /// <p>引擎详情</p>
         /// </summary>
-        [JsonProperty("EngineTypeDetail")]
+        [Newtonsoft.Json.JsonProperty("EngineTypeDetail")]
         public string EngineTypeDetail{ get; set; }
 
         /// <summary>
         /// <p>SQL 类型</p>
         /// </summary>
-        [JsonProperty("SQLType")]
+        [Newtonsoft.Json.JsonProperty("SQLType")]
         public string SQLType{ get; set; }
 
         /// <summary>
         /// <p>SQL</p>
         /// </summary>
-        [JsonProperty("SQL")]
+        [Newtonsoft.Json.JsonProperty("SQL")]
         public string SQL{ get; set; }
 
         /// <summary>
         /// <p>是否截断</p>
         /// </summary>
-        [JsonProperty("IsSQLCutOff")]
+        [Newtonsoft.Json.JsonProperty("IsSQLCutOff")]
         public bool? IsSQLCutOff{ get; set; }
 
         /// <summary>
         /// <p>数据库名称</p>
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// <p>引擎 ID</p>
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// <p>资源组名称</p>
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// <p>JobId</p>
         /// </summary>
-        [JsonProperty("SparkJobId")]
+        [Newtonsoft.Json.JsonProperty("SparkJobId")]
         public string SparkJobId{ get; set; }
 
         /// <summary>
         /// <p>Job 名称</p>
         /// </summary>
-        [JsonProperty("SparkJobName")]
+        [Newtonsoft.Json.JsonProperty("SparkJobName")]
         public string SparkJobName{ get; set; }
 
         /// <summary>
         /// <p>操作人 Uin</p>
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string OperateUin{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>引擎耗时</p><p>单位：毫秒</p>
         /// </summary>
-        [JsonProperty("UsedTime")]
+        [Newtonsoft.Json.JsonProperty("UsedTime")]
         public long? UsedTime{ get; set; }
 
         /// <summary>
         /// <p>执行总耗时</p><p>单位：毫秒</p>
         /// </summary>
-        [JsonProperty("TotalTime")]
+        [Newtonsoft.Json.JsonProperty("TotalTime")]
         public long? TotalTime{ get; set; }
 
         /// <summary>
         /// <p>进度</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// <p>输出信息</p>
         /// </summary>
-        [JsonProperty("OutputMessage")]
+        [Newtonsoft.Json.JsonProperty("OutputMessage")]
         public string OutputMessage{ get; set; }
 
         /// <summary>
         /// <p>结果集</p>
         /// </summary>
-        [JsonProperty("DataSet")]
+        [Newtonsoft.Json.JsonProperty("DataSet")]
         public string DataSet{ get; set; }
 
 

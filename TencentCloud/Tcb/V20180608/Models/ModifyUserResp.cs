@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserResp : AbstractModel
+    public class ModifyUserResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否成功
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public bool? Success{ get; set; }
 
 

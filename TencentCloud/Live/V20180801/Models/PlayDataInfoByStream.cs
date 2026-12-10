@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlayDataInfoByStream : AbstractModel
+    public class PlayDataInfoByStream : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// 总流量，单位: MB。
         /// </summary>
-        [JsonProperty("TotalFlux")]
+        [Newtonsoft.Json.JsonProperty("TotalFlux")]
         public float? TotalFlux{ get; set; }
 
 

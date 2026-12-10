@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowTrigger : AbstractModel
+    public class WorkflowTrigger : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>AwsS3FileUpload：AWS触发，目前只支持转码任务。只有编排支持，工作流不支持。  </li>
         /// 
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 当 Type 为 CosFileUpload 时必填且有效，为 COS 触发规则。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosFileUploadTrigger")]
+        [Newtonsoft.Json.JsonProperty("CosFileUploadTrigger")]
         public CosFileUploadTrigger CosFileUploadTrigger{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：目前AWS的S3、对应触发队列SQS、回调队列SQS的秘钥需要一致。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AwsS3FileUploadTrigger")]
+        [Newtonsoft.Json.JsonProperty("AwsS3FileUploadTrigger")]
         public AwsS3FileUploadTrigger AwsS3FileUploadTrigger{ get; set; }
 
 

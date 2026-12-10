@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceConversationVisionConfig : AbstractModel
+    public class VoiceConversationVisionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否启用视觉理解。</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>存储类型。</p><p>枚举值：</p><ul><li>0： 不存储。</li><li>1： 指定云存储，这种情况下CloudStorage参数必填。</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public ulong? StorageType{ get; set; }
 
         /// <summary>
         /// <p>第三方云存储归档配置。配置后，后台将从 SDK 收到的 I 帧自动上传至指定云存储桶进行持久化保存。</p>
         /// </summary>
-        [JsonProperty("CloudStorage")]
+        [Newtonsoft.Json.JsonProperty("CloudStorage")]
         public CloudStorage CloudStorage{ get; set; }
 
 

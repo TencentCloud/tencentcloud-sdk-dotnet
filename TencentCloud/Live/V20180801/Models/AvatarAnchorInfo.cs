@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvatarAnchorInfo : AbstractModel
+    public class AvatarAnchorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主播昵称。同一个主播可以存在多个数字人ID。
         /// </summary>
-        [JsonProperty("AnchorName")]
+        [Newtonsoft.Json.JsonProperty("AnchorName")]
         public string AnchorName{ get; set; }
 
         /// <summary>
         /// 主播 ID。用于标识主播形象。同一个主播ID可存在竖屏和横屏两种数字人。
         /// </summary>
-        [JsonProperty("AnchorId")]
+        [Newtonsoft.Json.JsonProperty("AnchorId")]
         public string AnchorId{ get; set; }
 
         /// <summary>
         /// 主播性别。male-男性，femal-女性。
         /// </summary>
-        [JsonProperty("AnchorGender")]
+        [Newtonsoft.Json.JsonProperty("AnchorGender")]
         public string AnchorGender{ get; set; }
 
         /// <summary>
         /// 形象图片。
         /// </summary>
-        [JsonProperty("PoseImage")]
+        [Newtonsoft.Json.JsonProperty("PoseImage")]
         public string PoseImage{ get; set; }
 
         /// <summary>
         /// 主播形象图片的分辨率。
         /// </summary>
-        [JsonProperty("PoseImageResolution")]
+        [Newtonsoft.Json.JsonProperty("PoseImageResolution")]
         public string PoseImageResolution{ get; set; }
 
         /// <summary>
         /// 形象预览视频段。
         /// </summary>
-        [JsonProperty("ReferenceVideoSegmentUrl")]
+        [Newtonsoft.Json.JsonProperty("ReferenceVideoSegmentUrl")]
         public string ReferenceVideoSegmentUrl{ get; set; }
 
         /// <summary>
         /// 横屏数字人信息。
         /// </summary>
-        [JsonProperty("HorizontalAvatar")]
+        [Newtonsoft.Json.JsonProperty("HorizontalAvatar")]
         public AvatarImageInfo HorizontalAvatar{ get; set; }
 
         /// <summary>
         /// 竖屏数字人信息。
         /// </summary>
-        [JsonProperty("VerticalAvatar")]
+        [Newtonsoft.Json.JsonProperty("VerticalAvatar")]
         public AvatarImageInfo VerticalAvatar{ get; set; }
 
         /// <summary>
         /// 推荐音色。
         /// </summary>
-        [JsonProperty("SuggestTimbreKey")]
+        [Newtonsoft.Json.JsonProperty("SuggestTimbreKey")]
         public string SuggestTimbreKey{ get; set; }
 
 

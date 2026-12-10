@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetentionTask : AbstractModel
+    public class RetentionTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 所属的规则执行Id
         /// </summary>
-        [JsonProperty("ExecutionId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionId")]
         public long? ExecutionId{ get; set; }
 
         /// <summary>
         /// 任务开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 任务结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 任务的执行状态，Failed, Succeed, Stopped, InProgress
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 总tag数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 保留tag数
         /// </summary>
-        [JsonProperty("Retained")]
+        [Newtonsoft.Json.JsonProperty("Retained")]
         public long? Retained{ get; set; }
 
         /// <summary>
         /// 应用的仓库
         /// </summary>
-        [JsonProperty("Repository")]
+        [Newtonsoft.Json.JsonProperty("Repository")]
         public string Repository{ get; set; }
 
 

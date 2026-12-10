@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDSPACOSTaskResultRequest : AbstractModel
+    public class ModifyDSPACOSTaskResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 合规组ID
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public long? ComplianceId{ get; set; }
 
         /// <summary>
         /// 文件扫描结果ID
         /// </summary>
-        [JsonProperty("FileResultId")]
+        [Newtonsoft.Json.JsonProperty("FileResultId")]
         public long? FileResultId{ get; set; }
 
         /// <summary>
         /// 是否设置为非敏感文件
         /// </summary>
-        [JsonProperty("IsSetNonSensitiveFile")]
+        [Newtonsoft.Json.JsonProperty("IsSetNonSensitiveFile")]
         public bool? IsSetNonSensitiveFile{ get; set; }
 
         /// <summary>
         /// 文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 桶名
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// 数据源id
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
 

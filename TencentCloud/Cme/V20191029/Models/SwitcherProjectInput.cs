@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitcherProjectInput : AbstractModel
+    public class SwitcherProjectInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导播台停止时间，格式按照 ISO 8601 标准表示。若不填，该值默认为当前时间加七天。
         /// </summary>
-        [JsonProperty("StopTime")]
+        [Newtonsoft.Json.JsonProperty("StopTime")]
         public string StopTime{ get; set; }
 
         /// <summary>
         /// 导播台主监输出配置信息。若不填，默认输出 720P。
         /// </summary>
-        [JsonProperty("PgmOutputConfig")]
+        [Newtonsoft.Json.JsonProperty("PgmOutputConfig")]
         public SwitcherPgmOutputConfig PgmOutputConfig{ get; set; }
 
 

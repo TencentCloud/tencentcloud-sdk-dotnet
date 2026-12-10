@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInputRTPSettings : AbstractModel
+    public class DescribeInputRTPSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否FEC。</p>
         /// </summary>
-        [JsonProperty("FEC")]
+        [Newtonsoft.Json.JsonProperty("FEC")]
         public string FEC{ get; set; }
 
         /// <summary>
         /// <p>空闲超时时间。</p>
         /// </summary>
-        [JsonProperty("IdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeout")]
         public long? IdleTimeout{ get; set; }
 
 

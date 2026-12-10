@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowOperateLimit : AbstractModel
+    public class FlowOperateLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>发起合同流程时，对签署完成后是否能发起对应的解除合同加以限制：<ul><li><b>false（默认值）</b>: 合同流程完成签署后，支持发起对应的解除协议。</li><li><b>true </b>: 合同流程完成签署后，<b>不支持</b>发起对应的解除协议。</li></ul></p>
         /// </summary>
-        [JsonProperty("NoRelease")]
+        [Newtonsoft.Json.JsonProperty("NoRelease")]
         public bool? NoRelease{ get; set; }
 
 

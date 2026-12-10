@@ -17,94 +17,92 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableInfo : AbstractModel
+    public class TableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 字段信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public ColumnInfo[] Columns{ get; set; }
 
         /// <summary>
         /// 属性值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public KVPair[] Properties{ get; set; }
 
         /// <summary>
         /// 分区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Partitioning")]
+        [Newtonsoft.Json.JsonProperty("Partitioning")]
         public Partitioning[] Partitioning{ get; set; }
 
         /// <summary>
         /// 索引
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Indexes")]
+        [Newtonsoft.Json.JsonProperty("Indexes")]
         public Index[] Indexes{ get; set; }
 
         /// <summary>
         /// 编辑者
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Audit")]
+        [Newtonsoft.Json.JsonProperty("Audit")]
         public Audit Audit{ get; set; }
 
         /// <summary>
         /// 表版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableFormat")]
+        [Newtonsoft.Json.JsonProperty("TableFormat")]
         public string TableFormat{ get; set; }
 
         /// <summary>
         /// owner信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaOwner")]
+        [Newtonsoft.Json.JsonProperty("MetaOwner")]
         public MetaOwner MetaOwner{ get; set; }
 
         /// <summary>
         /// 资产全局唯一ID
         /// </summary>
-        [JsonProperty("AssetGuid")]
+        [Newtonsoft.Json.JsonProperty("AssetGuid")]
         public string AssetGuid{ get; set; }
 
         /// <summary>
         /// 总文件数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FilesCount")]
+        [Newtonsoft.Json.JsonProperty("FilesCount")]
         public string FilesCount{ get; set; }
 
         /// <summary>
         /// 总数据量大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FilesSize")]
+        [Newtonsoft.Json.JsonProperty("FilesSize")]
         public string FilesSize{ get; set; }
 
         /// <summary>
@@ -114,32 +112,32 @@ namespace TencentCloud.Databuddy.V20260715.Models
         /// - External 外部
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// 特征表类型：Online-在线表 Offline-离线表 空字符串-非特征表
         /// </summary>
-        [JsonProperty("FeatureTableType")]
+        [Newtonsoft.Json.JsonProperty("FeatureTableType")]
         public string FeatureTableType{ get; set; }
 
         /// <summary>
         /// 特征表详细信息，仅当FeatureTableType不为空时有值
         /// </summary>
-        [JsonProperty("FeatureTableDetail")]
+        [Newtonsoft.Json.JsonProperty("FeatureTableDetail")]
         public FeatureTableDetail FeatureTableDetail{ get; set; }
 
         /// <summary>
         /// 当前用户对该实体的权限信息
         /// </summary>
-        [JsonProperty("PermissionDetail")]
+        [Newtonsoft.Json.JsonProperty("PermissionDetail")]
         public PermissionDetail PermissionDetail{ get; set; }
 
         /// <summary>
         /// 表级标签列表，仅当请求中FetchOption.FetchTags=true时返回，默认不返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public CommonTagInfo[] Tags{ get; set; }
 
 

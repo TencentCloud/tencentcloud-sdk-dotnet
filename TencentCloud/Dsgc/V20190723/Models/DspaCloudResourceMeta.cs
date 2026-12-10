@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaCloudResourceMeta : AbstractModel
+    public class DspaCloudResourceMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户资源ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源名称。
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 资源VIP。
         /// </summary>
-        [JsonProperty("ResourceVip")]
+        [Newtonsoft.Json.JsonProperty("ResourceVip")]
         public string ResourceVip{ get; set; }
 
         /// <summary>
         /// 资源端口。
         /// </summary>
-        [JsonProperty("ResourceVPort")]
+        [Newtonsoft.Json.JsonProperty("ResourceVPort")]
         public ulong? ResourceVPort{ get; set; }
 
         /// <summary>
         /// 资源被创建时间。
         /// </summary>
-        [JsonProperty("ResourceCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ResourceCreateTime")]
         public string ResourceCreateTime{ get; set; }
 
         /// <summary>
         /// 用户资源VPC ID 字符串。
         /// </summary>
-        [JsonProperty("ResourceUniqueVpcId")]
+        [Newtonsoft.Json.JsonProperty("ResourceUniqueVpcId")]
         public string ResourceUniqueVpcId{ get; set; }
 
         /// <summary>
         /// 用户资源Subnet ID 字符串。
         /// </summary>
-        [JsonProperty("ResourceUniqueSubnetId")]
+        [Newtonsoft.Json.JsonProperty("ResourceUniqueSubnetId")]
         public string ResourceUniqueSubnetId{ get; set; }
 
 

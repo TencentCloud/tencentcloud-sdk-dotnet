@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceType : AbstractModel
+    public class DeviceType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备类型编码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 设备类型名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 父设备类型编码
         /// </summary>
-        [JsonProperty("ParentCode")]
+        [Newtonsoft.Json.JsonProperty("ParentCode")]
         public string ParentCode{ get; set; }
 
         /// <summary>
         /// 父设备类型名称
         /// </summary>
-        [JsonProperty("ParentName")]
+        [Newtonsoft.Json.JsonProperty("ParentName")]
         public string ParentName{ get; set; }
 
         /// <summary>
         /// 是否子系统，1是
         /// </summary>
-        [JsonProperty("IsSubsystem")]
+        [Newtonsoft.Json.JsonProperty("IsSubsystem")]
         public long? IsSubsystem{ get; set; }
 
 

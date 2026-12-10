@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetryCreateSnapshotRequest : AbstractModel
+    public class RetryCreateSnapshotRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 修复任务id
         /// </summary>
-        [JsonProperty("FixId")]
+        [Newtonsoft.Json.JsonProperty("FixId")]
         public ulong? FixId{ get; set; }
 
         /// <summary>
         /// 主机quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 任务进度返回的快照唯一Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

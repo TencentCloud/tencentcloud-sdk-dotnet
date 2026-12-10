@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDedicatedClustersRequest : AbstractModel
+    public class DescribeDedicatedClustersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 按照一个或者多个实例ID查询。实例ID形如：`cluster-xxxxxxxx`
         /// </summary>
-        [JsonProperty("DedicatedClusterIds")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterIds")]
         public string[] DedicatedClusterIds{ get; set; }
 
         /// <summary>
         /// 按照可用区名称过滤
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// 按照站点id过滤
         /// </summary>
-        [JsonProperty("SiteIds")]
+        [Newtonsoft.Json.JsonProperty("SiteIds")]
         public string[] SiteIds{ get; set; }
 
         /// <summary>
         /// 按照专用集群生命周期过滤
         /// </summary>
-        [JsonProperty("LifecycleStatuses")]
+        [Newtonsoft.Json.JsonProperty("LifecycleStatuses")]
         public string[] LifecycleStatuses{ get; set; }
 
         /// <summary>
         /// 模糊匹配专用集群名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。关于`Offset`的更进一步介绍请参考 API [简介](https://cloud.tencent.com/document/api/213/15688)中的相关小节。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。关于`Limit`的更进一步介绍请参考 API [简介](https://cloud.tencent.com/document/api/213/15688)中的相关小节。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

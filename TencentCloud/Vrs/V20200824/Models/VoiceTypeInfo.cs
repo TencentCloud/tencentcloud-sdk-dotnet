@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vrs.V20200824.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceTypeInfo : AbstractModel
+    public class VoiceTypeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音色id。（若为一句话复刻时，该值为固定值“200000000”）
         /// </summary>
-        [JsonProperty("VoiceType")]
+        [Newtonsoft.Json.JsonProperty("VoiceType")]
         public long? VoiceType{ get; set; }
 
         /// <summary>
         /// 音色名称
         /// </summary>
-        [JsonProperty("VoiceName")]
+        [Newtonsoft.Json.JsonProperty("VoiceName")]
         public string VoiceName{ get; set; }
 
         /// <summary>
         /// 音色性别: 1-male 2-female
         /// </summary>
-        [JsonProperty("VoiceGender")]
+        [Newtonsoft.Json.JsonProperty("VoiceGender")]
         public long? VoiceGender{ get; set; }
 
         /// <summary>
         /// 复刻类型: 1-基础版复刻
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// 复刻任务 ID
         /// </summary>
-        [JsonProperty("TaskID")]
+        [Newtonsoft.Json.JsonProperty("TaskID")]
         public string TaskID{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("DateCreated")]
+        [Newtonsoft.Json.JsonProperty("DateCreated")]
         public string DateCreated{ get; set; }
 
         /// <summary>
         /// 部署状态。若已部署，则可通过语音合成接口调用该音色
         /// </summary>
-        [JsonProperty("IsDeployed")]
+        [Newtonsoft.Json.JsonProperty("IsDeployed")]
         public bool? IsDeployed{ get; set; }
 
         /// <summary>
@@ -71,14 +69,14 @@ namespace TencentCloud.Vrs.V20200824.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 快速复刻音色ID。（当复刻类型为一句话复刻时展示）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FastVoiceType")]
+        [Newtonsoft.Json.JsonProperty("FastVoiceType")]
         public string FastVoiceType{ get; set; }
 
 

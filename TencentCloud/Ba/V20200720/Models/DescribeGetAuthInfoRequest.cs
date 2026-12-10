@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ba.V20200720.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGetAuthInfoRequest : AbstractModel
+    public class DescribeGetAuthInfoRequest : TencentCloud.Common.AbstractModel
     {
         
 

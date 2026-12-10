@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternalMedicineVessel : AbstractModel
+    public class InternalMedicineVessel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 血管总体描述
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public KeyValueItem Text{ get; set; }
 
         /// <summary>
         /// 血管杂音
         /// </summary>
-        [JsonProperty("VascularMurmur")]
+        [Newtonsoft.Json.JsonProperty("VascularMurmur")]
         public KeyValueItem VascularMurmur{ get; set; }
 
         /// <summary>
         /// 外周血管
         /// </summary>
-        [JsonProperty("PeripheralVessel")]
+        [Newtonsoft.Json.JsonProperty("PeripheralVessel")]
         public KeyValueItem PeripheralVessel{ get; set; }
 
 

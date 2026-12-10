@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRocketMQTopicsRequest : AbstractModel
+    public class DescribeRocketMQTopicsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 查询限制数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 按主题类型过滤查询结果，可选择Normal, GlobalOrder, PartitionedOrder, Transaction
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public string[] FilterType{ get; set; }
 
         /// <summary>
         /// 按主题名称搜索，支持模糊查询
         /// </summary>
-        [JsonProperty("FilterName")]
+        [Newtonsoft.Json.JsonProperty("FilterName")]
         public string FilterName{ get; set; }
 
         /// <summary>
         /// 按订阅消费组名称过滤
         /// </summary>
-        [JsonProperty("FilterGroup")]
+        [Newtonsoft.Json.JsonProperty("FilterGroup")]
         public string FilterGroup{ get; set; }
 
         /// <summary>
         /// 标签过滤器
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
 

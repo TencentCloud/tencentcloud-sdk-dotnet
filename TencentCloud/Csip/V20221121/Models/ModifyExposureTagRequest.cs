@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyExposureTagRequest : AbstractModel
+    public class ModifyExposureTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 云边界分析ID集合
+        /// <p>云边界分析ID集合</p>
         /// </summary>
-        [JsonProperty("ExposureIDs")]
+        [Newtonsoft.Json.JsonProperty("ExposureIDs")]
         public ulong?[] ExposureIDs{ get; set; }
 
         /// <summary>
-        /// 标签
+        /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
-        /// 备注
+        /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
 

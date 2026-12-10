@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceProxySlowlogDetail : AbstractModel
+    public class InstanceProxySlowlogDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 慢查询耗时
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// 客户端地址
         /// </summary>
-        [JsonProperty("Client")]
+        [Newtonsoft.Json.JsonProperty("Client")]
         public string Client{ get; set; }
 
         /// <summary>
         /// 命令
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 详细命令行信息
         /// </summary>
-        [JsonProperty("CommandLine")]
+        [Newtonsoft.Json.JsonProperty("CommandLine")]
         public string CommandLine{ get; set; }
 
         /// <summary>
         /// 执行时间
         /// </summary>
-        [JsonProperty("ExecuteTime")]
+        [Newtonsoft.Json.JsonProperty("ExecuteTime")]
         public string ExecuteTime{ get; set; }
 
 

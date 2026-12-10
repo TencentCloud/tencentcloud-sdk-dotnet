@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRegistryNamespaceInfo : AbstractModel
+    public class ImageRegistryNamespaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
 

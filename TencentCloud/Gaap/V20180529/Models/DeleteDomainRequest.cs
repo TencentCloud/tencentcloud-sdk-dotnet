@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDomainRequest : AbstractModel
+    public class DeleteDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 需要删除的域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 是否强制删除已绑定源站的转发规则，0非强制，1强制。
         /// 当采用非强制删除时，如果域名下已有规则绑定了源站，则无法删除。
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public ulong? Force{ get; set; }
 
 

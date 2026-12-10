@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGeneralResourceQuotasRequest : AbstractModel
+    public class DescribeGeneralResourceQuotasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// - FREE_BLUEPRINT 免费自定义镜像
         /// - DATA_DISK 数据盘
         /// </summary>
-        [JsonProperty("ResourceNames")]
+        [Newtonsoft.Json.JsonProperty("ResourceNames")]
         public string[] ResourceNames{ get; set; }
 
 

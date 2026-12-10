@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImagesRequest : AbstractModel
+    public class DescribeImagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图库名称。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 物品ID。
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// 图片名称。
         /// </summary>
-        [JsonProperty("PicName")]
+        [Newtonsoft.Json.JsonProperty("PicName")]
         public string PicName{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrorSpanConf : AbstractModel
+    public class ErrorSpanConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>错误类型匹配规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorObjectPatterns")]
+        [Newtonsoft.Json.JsonProperty("ErrorObjectPatterns")]
         public string[] ErrorObjectPatterns{ get; set; }
 
         /// <summary>
         /// <p>错误码匹配规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorCodes")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodes")]
         public string[] ErrorCodes{ get; set; }
 
 

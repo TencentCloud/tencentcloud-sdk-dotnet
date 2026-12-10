@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRecordingRuleYamlTaskRequest : AbstractModel
+    public class ModifyRecordingRuleYamlTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Yaml配置id</p>
         /// </summary>
-        [JsonProperty("YamlID")]
+        [Newtonsoft.Json.JsonProperty("YamlID")]
         public string YamlID{ get; set; }
 
         /// <summary>
         /// <p>源指标主题id</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>目标指标主题id</p>
         /// </summary>
-        [JsonProperty("DstTopicId")]
+        [Newtonsoft.Json.JsonProperty("DstTopicId")]
         public string DstTopicId{ get; set; }
 
         /// <summary>
         /// <p>任务状态； 1:开启；2:关闭</p>
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public ulong? EnableFlag{ get; set; }
 
         /// <summary>
         /// <p>调度开始时间,Unix时间戳，单位ms</p>
         /// </summary>
-        [JsonProperty("ProcessStartTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartTime")]
         public ulong? ProcessStartTime{ get; set; }
 
         /// <summary>
         /// <p>调度周期(分钟)，支持范围(0,1440]分钟。</p>
         /// </summary>
-        [JsonProperty("ProcessPeriod")]
+        [Newtonsoft.Json.JsonProperty("ProcessPeriod")]
         public long? ProcessPeriod{ get; set; }
 
         /// <summary>
         /// <p>执行延迟(秒)</p>
         /// </summary>
-        [JsonProperty("ProcessDelay")]
+        [Newtonsoft.Json.JsonProperty("ProcessDelay")]
         public long? ProcessDelay{ get; set; }
 
         /// <summary>
         /// <p>yaml配置名称</p>
         /// </summary>
-        [JsonProperty("YamlConfigName")]
+        [Newtonsoft.Json.JsonProperty("YamlConfigName")]
         public string YamlConfigName{ get; set; }
 
         /// <summary>
         /// <p>yaml配置内容</p>
         /// </summary>
-        [JsonProperty("YamlContent")]
+        [Newtonsoft.Json.JsonProperty("YamlContent")]
         public string YamlContent{ get; set; }
 
         /// <summary>
         /// <p>是否开启投递服务日志。1：关闭，2：开启。</p>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
 

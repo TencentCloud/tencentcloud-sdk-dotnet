@@ -17,58 +17,56 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKBResponse : AbstractModel
+    public class DescribeKBResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>关联的应用 ID 列表</p>
         /// </summary>
-        [JsonProperty("AppIdList")]
+        [Newtonsoft.Json.JsonProperty("AppIdList")]
         public string[] AppIdList{ get; set; }
 
         /// <summary>
         /// <p>容量信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CapacityInfo")]
+        [Newtonsoft.Json.JsonProperty("CapacityInfo")]
         public KBCapacity CapacityInfo{ get; set; }
 
         /// <summary>
         /// <p>ES 配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EsConfig")]
+        [Newtonsoft.Json.JsonProperty("EsConfig")]
         public ESConfig EsConfig{ get; set; }
 
         /// <summary>
         /// <p>模型配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelConfig")]
+        [Newtonsoft.Json.JsonProperty("ModelConfig")]
         public KBModelConfig ModelConfig{ get; set; }
 
         /// <summary>
         /// <p>所有者信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public Operator Owner{ get; set; }
 
         /// <summary>
         /// <p>知识库摘要信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public KBSummary Summary{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

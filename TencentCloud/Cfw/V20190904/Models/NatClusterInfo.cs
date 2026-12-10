@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatClusterInfo : AbstractModel
+    public class NatClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>nat网关ID</p>
         /// </summary>
-        [JsonProperty("NatInsId")]
+        [Newtonsoft.Json.JsonProperty("NatInsId")]
         public string NatInsId{ get; set; }
 
         /// <summary>
         /// <p>nat网关名称</p>
         /// </summary>
-        [JsonProperty("NatInsName")]
+        [Newtonsoft.Json.JsonProperty("NatInsName")]
         public string NatInsName{ get; set; }
 
 

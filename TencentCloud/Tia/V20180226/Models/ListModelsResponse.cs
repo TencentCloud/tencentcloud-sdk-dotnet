@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tia.V20180226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListModelsResponse : AbstractModel
+    public class ListModelsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model 数组，用以显示所有模型的信息
         /// </summary>
-        [JsonProperty("Models")]
+        [Newtonsoft.Json.JsonProperty("Models")]
         public ModelInfo[] Models{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

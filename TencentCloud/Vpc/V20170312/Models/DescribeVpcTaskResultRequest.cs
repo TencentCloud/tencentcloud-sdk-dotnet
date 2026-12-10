@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcTaskResultRequest : AbstractModel
+    public class DescribeVpcTaskResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异步任务请求返回的RequestId。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotvideo.V20201215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBatchRequest : AbstractModel
+    public class DescribeBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批次ID
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public ulong? BatchId{ get; set; }
 
 

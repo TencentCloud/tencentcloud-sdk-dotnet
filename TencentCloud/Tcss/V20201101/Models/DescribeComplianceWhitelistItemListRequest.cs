@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComplianceWhitelistItemListRequest : AbstractModel
+    public class DescribeComplianceWhitelistItemListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 起始偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 要获取的数量，默认为10，最大为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 资产类型列表。
         /// </summary>
-        [JsonProperty("AssetTypeSet")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeSet")]
         public string[] AssetTypeSet{ get; set; }
 
         /// <summary>
         /// 查询过滤器
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ComplianceFilters[] Filters{ get; set; }
 
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// 排序方式 desc asc
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
 

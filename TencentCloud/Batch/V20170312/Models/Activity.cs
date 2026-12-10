@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Activity : AbstractModel
+    public class Activity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 活动ID
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public string ActivityId{ get; set; }
 
         /// <summary>
         /// 计算节点ID
         /// </summary>
-        [JsonProperty("ComputeNodeId")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeId")]
         public string ComputeNodeId{ get; set; }
 
         /// <summary>
         /// 计算节点活动类型，创建或者销毁
         /// </summary>
-        [JsonProperty("ComputeNodeActivityType")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeActivityType")]
         public string ComputeNodeActivityType{ get; set; }
 
         /// <summary>
         /// 计算环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 起因
         /// </summary>
-        [JsonProperty("Cause")]
+        [Newtonsoft.Json.JsonProperty("Cause")]
         public string Cause{ get; set; }
 
         /// <summary>
         /// 活动状态。取值范围：<br><li>SUBMITTED：已提交</li><li>PROCESSING：处理中</li><li>SUCCEED：成功</li><li>FAILED：失败</li>
         /// </summary>
-        [JsonProperty("ActivityState")]
+        [Newtonsoft.Json.JsonProperty("ActivityState")]
         public string ActivityState{ get; set; }
 
         /// <summary>
         /// 状态原因
         /// </summary>
-        [JsonProperty("StateReason")]
+        [Newtonsoft.Json.JsonProperty("StateReason")]
         public string StateReason{ get; set; }
 
         /// <summary>
         /// 活动开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 活动结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 云服务器实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

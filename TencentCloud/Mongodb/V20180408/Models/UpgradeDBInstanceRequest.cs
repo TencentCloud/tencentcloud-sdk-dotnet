@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mongodb.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeDBInstanceRequest : AbstractModel
+    public class UpgradeDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，格式如：cmgo-iga0****。与云数据库控制台页面中显示的实例ID相同
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 升级后的内存大小，单位：GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// 升级后的硬盘大小，单位：GB
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public ulong? Volume{ get; set; }
 
         /// <summary>
         /// 升级后oplog的大小，单位：GB，默认为磁盘空间的10%，允许设置的最小值为磁盘的10%，最大值为磁盘的90%
         /// </summary>
-        [JsonProperty("OplogSize")]
+        [Newtonsoft.Json.JsonProperty("OplogSize")]
         public ulong? OplogSize{ get; set; }
 
 

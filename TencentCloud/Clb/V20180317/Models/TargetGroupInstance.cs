@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupInstance : AbstractModel
+    public class TargetGroupInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标组实例的内网IP
         /// </summary>
-        [JsonProperty("BindIP")]
+        [Newtonsoft.Json.JsonProperty("BindIP")]
         public string BindIP{ get; set; }
 
         /// <summary>
         /// 目标组实例的端口，全监听目标组不支持传此字段。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Clb.V20180317.Models
         /// v2目标组需要配置权重，调用CreateTargetGroup接口创建目标组时该参数与创建接口中的Weight参数必填其一。
         /// 取值范围：0-100
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// 目标组实例的新端口，全监听目标组不支持传此字段。
         /// </summary>
-        [JsonProperty("NewPort")]
+        [Newtonsoft.Json.JsonProperty("NewPort")]
         public ulong? NewPort{ get; set; }
 
 

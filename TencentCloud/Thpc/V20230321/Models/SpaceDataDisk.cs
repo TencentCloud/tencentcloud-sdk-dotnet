@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpaceDataDisk : AbstractModel
+    public class SpaceDataDisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -57,20 +55,20 @@ namespace TencentCloud.Thpc.V20230321.Models
         ///   </li>
         /// </li>
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 数据盘
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// 数据盘大小，单位：GB。最小调整步长为10G，不同数据盘类型取值范围不同，具体限制详见：[存储概述](https://cloud.tencent.com/document/product/213/4952)。默认值为0，表示不购买数据盘。更多限制详见产品文档。
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
@@ -83,14 +81,14 @@ namespace TencentCloud.Thpc.V20230321.Models
         /// </li>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeleteWithInstance")]
+        [Newtonsoft.Json.JsonProperty("DeleteWithInstance")]
         public bool? DeleteWithInstance{ get; set; }
 
         /// <summary>
         /// 数据盘快照ID。选择的数据盘快照大小需小于数据盘大小。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Thpc.V20230321.Models
         /// </li>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public bool? Encrypt{ get; set; }
 
         /// <summary>
@@ -112,14 +110,14 @@ namespace TencentCloud.Thpc.V20230321.Models
         /// 该参数目前仅用于 `CreateWorkspaces` 接口。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
         /// 云硬盘性能，单位：MB/s
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThroughputPerformance")]
+        [Newtonsoft.Json.JsonProperty("ThroughputPerformance")]
         public long? ThroughputPerformance{ get; set; }
 
         /// <summary>
@@ -128,7 +126,7 @@ namespace TencentCloud.Thpc.V20230321.Models
         /// 注：内测中。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BurstPerformance")]
+        [Newtonsoft.Json.JsonProperty("BurstPerformance")]
         public bool? BurstPerformance{ get; set; }
 
 

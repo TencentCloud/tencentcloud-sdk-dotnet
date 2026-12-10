@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordInfo : AbstractModel
+    public class RecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户ID（当混流模式时，取值为0）。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 录制文件名。
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 录制开始时间（unix时间戳如：1234567868）。
         /// </summary>
-        [JsonProperty("RecordBeginTime")]
+        [Newtonsoft.Json.JsonProperty("RecordBeginTime")]
         public ulong? RecordBeginTime{ get; set; }
 
         /// <summary>
         /// 录制状态：2代表正在录制  10代表等待转码  11代表正在转码  12正在上传  13代表上传完成  14代表通知用户完成。
         /// </summary>
-        [JsonProperty("RecordStatus")]
+        [Newtonsoft.Json.JsonProperty("RecordStatus")]
         public ulong? RecordStatus{ get; set; }
 
 

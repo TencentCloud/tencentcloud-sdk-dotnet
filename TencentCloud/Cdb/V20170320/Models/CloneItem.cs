@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneItem : AbstractModel
+    public class CloneItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 克隆任务的源实例Id。
         /// </summary>
-        [JsonProperty("SrcInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceId")]
         public string SrcInstanceId{ get; set; }
 
         /// <summary>
         /// 克隆任务的新产生实例Id。
         /// </summary>
-        [JsonProperty("DstInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DstInstanceId")]
         public string DstInstanceId{ get; set; }
 
         /// <summary>
         /// 克隆任务对应的任务列表Id。
         /// </summary>
-        [JsonProperty("CloneJobId")]
+        [Newtonsoft.Json.JsonProperty("CloneJobId")]
         public long? CloneJobId{ get; set; }
 
         /// <summary>
         /// 克隆实例使用的策略， 包括以下类型：  timepoint:指定时间点回档，  backupset: 指定备份文件回档。
         /// </summary>
-        [JsonProperty("RollbackStrategy")]
+        [Newtonsoft.Json.JsonProperty("RollbackStrategy")]
         public string RollbackStrategy{ get; set; }
 
         /// <summary>
         /// 克隆实例回档的时间点。
         /// </summary>
-        [JsonProperty("RollbackTargetTime")]
+        [Newtonsoft.Json.JsonProperty("RollbackTargetTime")]
         public string RollbackTargetTime{ get; set; }
 
         /// <summary>
         /// 任务开始时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 任务结束时间。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 任务状态，包括以下状态：initial,running,wait_complete,success,failed
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// 克隆实例所在地域Id
         /// </summary>
-        [JsonProperty("NewRegionId")]
+        [Newtonsoft.Json.JsonProperty("NewRegionId")]
         public long? NewRegionId{ get; set; }
 
         /// <summary>
         /// 源实例所在地域Id
         /// </summary>
-        [JsonProperty("SrcRegionId")]
+        [Newtonsoft.Json.JsonProperty("SrcRegionId")]
         public long? SrcRegionId{ get; set; }
 
 

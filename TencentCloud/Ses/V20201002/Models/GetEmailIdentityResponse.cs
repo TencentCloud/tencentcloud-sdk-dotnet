@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetEmailIdentityResponse : AbstractModel
+    public class GetEmailIdentityResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>验证类型。固定值：DOMAIN</p>
         /// </summary>
-        [JsonProperty("IdentityType")]
+        [Newtonsoft.Json.JsonProperty("IdentityType")]
         public string IdentityType{ get; set; }
 
         /// <summary>
         /// <p>是否已通过验证</p>
         /// </summary>
-        [JsonProperty("VerifiedForSendingStatus")]
+        [Newtonsoft.Json.JsonProperty("VerifiedForSendingStatus")]
         public bool? VerifiedForSendingStatus{ get; set; }
 
         /// <summary>
         /// <p>DNS配置详情</p>
         /// </summary>
-        [JsonProperty("Attributes")]
+        [Newtonsoft.Json.JsonProperty("Attributes")]
         public DNSAttributes[] Attributes{ get; set; }
 
         /// <summary>
         /// <p>dkim密钥长度</p><p>枚举值：</p><ul><li>0： 1024</li><li>1： 2048</li><li>2： both</li></ul>
         /// </summary>
-        [JsonProperty("DKIMOption")]
+        [Newtonsoft.Json.JsonProperty("DKIMOption")]
         public ulong? DKIMOption{ get; set; }
 
         /// <summary>
         /// <p>tag 标签</p>
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public TagList[] TagList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

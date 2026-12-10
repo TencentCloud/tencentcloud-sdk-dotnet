@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Trajectory : AbstractModel
+    public class Trajectory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 轨迹点横坐标（在像素二维坐标系下，以输入图片image左下为原点的像素坐标）
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public long? X{ get; set; }
 
         /// <summary>
         /// 轨迹点纵坐标（在像素二维坐标系下，以输入图片image左下为原点的像素坐标）
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public long? Y{ get; set; }
 
 

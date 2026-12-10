@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupOption : AbstractModel
+    public class SecurityGroupOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全组ID。
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
 

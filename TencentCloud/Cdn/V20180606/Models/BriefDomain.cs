@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BriefDomain : AbstractModel
+    public class BriefDomain : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名 ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 腾讯云账号 ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 加速域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 域名对应的 CNAME 地址
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// online：已启动
         /// offline：已关闭
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 项目 ID，可前往腾讯云项目管理页面查看
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
@@ -71,25 +69,25 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// download：下载加速
         /// media：流媒体点播加速
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 域名创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 域名更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 源站配置详情
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public Origin Origin{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// capping：触发配置的带宽阈值上限
         /// readonly：域名存在特殊配置，被锁定
         /// </summary>
-        [JsonProperty("Disable")]
+        [Newtonsoft.Json.JsonProperty("Disable")]
         public string Disable{ get; set; }
 
         /// <summary>
@@ -112,7 +110,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// overseas：中国境外加速
         /// global：全球加速
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -122,19 +120,19 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// overseas：中国境外锁定
         /// global：全球锁定
         /// </summary>
-        [JsonProperty("Readonly")]
+        [Newtonsoft.Json.JsonProperty("Readonly")]
         public string Readonly{ get; set; }
 
         /// <summary>
         /// 域名所属产品，cdn/ecdn
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 主域名
         /// </summary>
-        [JsonProperty("ParentHost")]
+        [Newtonsoft.Json.JsonProperty("ParentHost")]
         public string ParentHost{ get; set; }
 
 

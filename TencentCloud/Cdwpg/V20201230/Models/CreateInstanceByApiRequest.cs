@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstanceByApiRequest : AbstractModel
+    public class CreateInstanceByApiRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 私有网络
         /// </summary>
-        [JsonProperty("UserVPCId")]
+        [Newtonsoft.Json.JsonProperty("UserVPCId")]
         public string UserVPCId{ get; set; }
 
         /// <summary>
         /// 子网
         /// </summary>
-        [JsonProperty("UserSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UserSubnetId")]
         public string UserSubnetId{ get; set; }
 
         /// <summary>
         /// 计费方式
         /// </summary>
-        [JsonProperty("ChargeProperties")]
+        [Newtonsoft.Json.JsonProperty("ChargeProperties")]
         public ChargeProperties ChargeProperties{ get; set; }
 
         /// <summary>
         /// 集群密码
         /// </summary>
-        [JsonProperty("AdminPassword")]
+        [Newtonsoft.Json.JsonProperty("AdminPassword")]
         public string AdminPassword{ get; set; }
 
         /// <summary>
         /// 资源信息
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public ResourceSpecNew[] Resources{ get; set; }
 
         /// <summary>
         /// 废弃，用TagItems
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         [System.Obsolete]
         public Tag Tags{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("ProductVersion")]
+        [Newtonsoft.Json.JsonProperty("ProductVersion")]
         public string ProductVersion{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public Tag[] TagItems{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginActionMfaFlag : AbstractModel
+    public class LoginActionMfaFlag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否设置手机号为登录和敏感操作安全校验方式， 1: 设置，0: 不设置
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public ulong? Phone{ get; set; }
 
         /// <summary>
         /// 是否设置软token为登录和敏感操作安全校验方式， 1: 设置，0: 不设置
         /// </summary>
-        [JsonProperty("Stoken")]
+        [Newtonsoft.Json.JsonProperty("Stoken")]
         public ulong? Stoken{ get; set; }
 
         /// <summary>
         /// 是否设置微信为登录和敏感操作安全校验方式， 1: 设置，0: 不设置
         /// </summary>
-        [JsonProperty("Wechat")]
+        [Newtonsoft.Json.JsonProperty("Wechat")]
         public ulong? Wechat{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vm.V20200709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileOutput : AbstractModel
+    public class FileOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储的Bucket
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// Cos Region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 对象前缀
         /// </summary>
-        [JsonProperty("ObjectPrefix")]
+        [Newtonsoft.Json.JsonProperty("ObjectPrefix")]
         public string ObjectPrefix{ get; set; }
 
 

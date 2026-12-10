@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpAddressInfoSet : AbstractModel
+    public class IpAddressInfoSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>IP地址。</p>
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
 
         /// <summary>
         /// <p>IP类型。</p>
         /// </summary>
-        [JsonProperty("IspType")]
+        [Newtonsoft.Json.JsonProperty("IspType")]
         public string IspType{ get; set; }
 
         /// <summary>
         /// <p>Ddos类型</p>
         /// </summary>
-        [JsonProperty("DdosProtectionType")]
+        [Newtonsoft.Json.JsonProperty("DdosProtectionType")]
         public string DdosProtectionType{ get; set; }
 
 

@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineageNodeInfo : AbstractModel
+    public class LineageNodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public LineageResource Resource{ get; set; }
 
         /// <summary>
         /// 关系
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Relation")]
+        [Newtonsoft.Json.JsonProperty("Relation")]
         public LineageRelation Relation{ get; set; }
 
         /// <summary>
         /// 上游数量
         /// </summary>
-        [JsonProperty("DownStreamCount")]
+        [Newtonsoft.Json.JsonProperty("DownStreamCount")]
         public long? DownStreamCount{ get; set; }
 
         /// <summary>
         /// 下游数量
         /// </summary>
-        [JsonProperty("UpStreamCount")]
+        [Newtonsoft.Json.JsonProperty("UpStreamCount")]
         public long? UpStreamCount{ get; set; }
 
         /// <summary>
         /// 查询字段名（本次请求携带的字段名，用于聚合）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceColumnName")]
+        [Newtonsoft.Json.JsonProperty("SourceColumnName")]
         public string SourceColumnName{ get; set; }
 
         /// <summary>
         /// 当前结果字段名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
 

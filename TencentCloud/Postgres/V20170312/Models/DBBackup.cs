@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DBBackup : AbstractModel
+    public class DBBackup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份文件唯一标识
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 文件生成的开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 文件生成的结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 文件大小(K)
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 策略（0-实例备份；1-多库备份）
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public long? Strategy{ get; set; }
 
         /// <summary>
         /// 类型（0-定时）
         /// </summary>
-        [JsonProperty("Way")]
+        [Newtonsoft.Json.JsonProperty("Way")]
         public long? Way{ get; set; }
 
         /// <summary>
         /// 备份方式（1-完整）
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 状态（1-创建中；2-成功；3-失败）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// DB列表
         /// </summary>
-        [JsonProperty("DbList")]
+        [Newtonsoft.Json.JsonProperty("DbList")]
         public string[] DbList{ get; set; }
 
         /// <summary>
         /// 内网下载地址
         /// </summary>
-        [JsonProperty("InternalAddr")]
+        [Newtonsoft.Json.JsonProperty("InternalAddr")]
         public string InternalAddr{ get; set; }
 
         /// <summary>
         /// 外网下载地址
         /// </summary>
-        [JsonProperty("ExternalAddr")]
+        [Newtonsoft.Json.JsonProperty("ExternalAddr")]
         public string ExternalAddr{ get; set; }
 
         /// <summary>
         /// 备份集ID
         /// </summary>
-        [JsonProperty("SetId")]
+        [Newtonsoft.Json.JsonProperty("SetId")]
         public string SetId{ get; set; }
 
 

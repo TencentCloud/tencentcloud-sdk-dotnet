@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Aiart.V20221229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitTextToImageProJobRequest : AbstractModel
+    public class SubmitTextToImageProJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// 算法将根据输入的文本智能生成与之相关的图像。 
         /// 不能为空，推荐使用中文。最多可传100个 utf-8 字符。
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
@@ -37,14 +35,14 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// 请在 [文生图（高级版）风格列表](https://cloud.tencent.com/document/product/1668/104567) 中选择期望的风格，传入风格编号。
         /// 不传默认不指定风格。
         /// </summary>
-        [JsonProperty("Style")]
+        [Newtonsoft.Json.JsonProperty("Style")]
         public string Style{ get; set; }
 
         /// <summary>
         /// 生成图分辨率。
         /// 支持生成以下分辨率的图片：768:768（1:1）、768:1024（3:4）、1024:768（4:3）、1024:1024（1:1）、720:1280（9:16）、1280:720（16:9）、768:1280（3:5）、1280:768（5:3），不传默认使用1024:1024。
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// 其他数值：默认按1处理。  
         /// 建议您使用显著标识来提示结果图使用了 AI 绘画技术，是 AI 生成的图片。
         /// </summary>
-        [JsonProperty("LogoAdd")]
+        [Newtonsoft.Json.JsonProperty("LogoAdd")]
         public long? LogoAdd{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// engine1
         /// engine2
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// 如果关闭扩写，将直接使用原始输入的 prompt 生成图片。
         /// 建议开启，在多数场景下可提升生成图片效果、丰富生成图片细节。
         /// </summary>
-        [JsonProperty("Revise")]
+        [Newtonsoft.Json.JsonProperty("Revise")]
         public long? Revise{ get; set; }
 
 

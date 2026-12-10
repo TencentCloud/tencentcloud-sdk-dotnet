@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterCondition : AbstractModel
+    public class ClusterCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群创建过程类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 集群创建过程状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 最后一次探测到该状态的时间
         /// </summary>
-        [JsonProperty("LastProbeTime")]
+        [Newtonsoft.Json.JsonProperty("LastProbeTime")]
         public string LastProbeTime{ get; set; }
 
         /// <summary>
         /// 最后一次转换到该过程的时间
         /// </summary>
-        [JsonProperty("LastTransitionTime")]
+        [Newtonsoft.Json.JsonProperty("LastTransitionTime")]
         public string LastTransitionTime{ get; set; }
 
         /// <summary>
         /// 转换到该过程的简明原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 转换到该过程的更多信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

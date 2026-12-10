@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtenderClientConfig : AbstractModel
+    public class ExtenderClientConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问extender服务url设置
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public ServiceReference Service{ get; set; }
 
 

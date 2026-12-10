@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSymbolArtifactRequest : AbstractModel
+    public class DeleteSymbolArtifactRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>制品类型。取值：js_sourcemap、ios_dsym、macos_dsym、windows_pdb、android_mapping、android_native、system_symbol。</p>
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// <p>制品 ID。</p>
         /// </summary>
-        [JsonProperty("ArtifactId")]
+        [Newtonsoft.Json.JsonProperty("ArtifactId")]
         public string ArtifactId{ get; set; }
 
         /// <summary>
         /// <p>应用 ID。删除应用级制品时必填，须与制品所属应用一致。</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>兼容别名，未传 AppId 时使用。</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>兼容字段，请勿传入。</p>
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// <p>兼容字段，请勿传入。</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>系统名称。system_symbol 场景可用于归属校验。</p>
         /// </summary>
-        [JsonProperty("OS")]
+        [Newtonsoft.Json.JsonProperty("OS")]
         public string OS{ get; set; }
 
         /// <summary>
         /// <p>系统版本。system_symbol 场景可用于归属校验。</p>
         /// </summary>
-        [JsonProperty("OSVersion")]
+        [Newtonsoft.Json.JsonProperty("OSVersion")]
         public string OSVersion{ get; set; }
 
 

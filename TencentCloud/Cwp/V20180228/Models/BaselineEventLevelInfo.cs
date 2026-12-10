@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineEventLevelInfo : AbstractModel
+    public class BaselineEventLevelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 危害等级：1-低危；2-中危；3-高危；4-严重
         /// </summary>
-        [JsonProperty("EventLevel")]
+        [Newtonsoft.Json.JsonProperty("EventLevel")]
         public ulong? EventLevel{ get; set; }
 
         /// <summary>
         /// 漏洞数量
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public ulong? EventCount{ get; set; }
 
 

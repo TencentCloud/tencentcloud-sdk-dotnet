@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DefaultAction : AbstractModel
+    public class DefaultAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发目标组配置。创建监听器时转发动作中的目标组配置仅支持单个目标组。
         /// </summary>
-        [JsonProperty("TargetGroupConfig")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupConfig")]
         public TargetGroupConfig TargetGroupConfig{ get; set; }
 
         /// <summary>
         /// 转发动作类型。创建监听器时，默认转发动作类型仅支持转发至目标组。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

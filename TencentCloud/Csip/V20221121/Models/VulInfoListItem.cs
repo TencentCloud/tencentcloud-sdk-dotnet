@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulInfoListItem : AbstractModel
+    public class VulInfoListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险等级
         /// high 高危/ middle 中危 / low 低危 /info 提示
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 漏洞披露时间
         /// </summary>
-        [JsonProperty("SubmitTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitTime")]
         public string SubmitTime{ get; set; }
 
         /// <summary>
         /// 漏洞名
         /// </summary>
-        [JsonProperty("VULName")]
+        [Newtonsoft.Json.JsonProperty("VULName")]
         public string VULName{ get; set; }
 
         /// <summary>
         /// cveID/tvdID/ssvid
         /// </summary>
-        [JsonProperty("VULID")]
+        [Newtonsoft.Json.JsonProperty("VULID")]
         public string VULID{ get; set; }
 
 

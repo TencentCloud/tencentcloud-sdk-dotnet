@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExchangeQuota : AbstractModel
+    public class ExchangeQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可创建最大exchange数
         /// </summary>
-        [JsonProperty("MaxExchange")]
+        [Newtonsoft.Json.JsonProperty("MaxExchange")]
         public long? MaxExchange{ get; set; }
 
         /// <summary>
         /// 已创建exchange数
         /// </summary>
-        [JsonProperty("UsedExchange")]
+        [Newtonsoft.Json.JsonProperty("UsedExchange")]
         public long? UsedExchange{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cat.V20180409.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateProbeTaskConfigurationListRequest : AbstractModel
+    public class UpdateProbeTaskConfigurationListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务 ID，如task-n1wchki8</p>
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// <p>拨测节点，如10001，详细地区运营商拨测编号请联系云拨测。</p>
         /// </summary>
-        [JsonProperty("Nodes")]
+        [Newtonsoft.Json.JsonProperty("Nodes")]
         public string[] Nodes{ get; set; }
 
         /// <summary>
         /// <p>拨测间隔，如30，单位为分钟。</p>
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
         /// <p>拨测参数，详细参数配置可参考云拨测官网文档。</p>
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public string Parameters{ get; set; }
 
         /// <summary>
         /// <p>定时任务cron表达式</p>
         /// </summary>
-        [JsonProperty("Cron")]
+        [Newtonsoft.Json.JsonProperty("Cron")]
         public string Cron{ get; set; }
 
         /// <summary>
         /// <p>预付费套餐id<br>需要与taskId对应</p>
         /// </summary>
-        [JsonProperty("ResourceIDs")]
+        [Newtonsoft.Json.JsonProperty("ResourceIDs")]
         public string[] ResourceIDs{ get; set; }
 
         /// <summary>
         /// <p>拨测节点的IP类型，0-不限，1-IPv4，2-IPv6</p>
         /// </summary>
-        [JsonProperty("NodeIpType")]
+        [Newtonsoft.Json.JsonProperty("NodeIpType")]
         public long? NodeIpType{ get; set; }
 
         /// <summary>
         /// <p>批量任务名-地址</p>
         /// </summary>
-        [JsonProperty("BatchTasks")]
+        [Newtonsoft.Json.JsonProperty("BatchTasks")]
         public ProbeTaskBasicConfiguration[] BatchTasks{ get; set; }
 
 

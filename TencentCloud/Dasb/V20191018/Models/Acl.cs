@@ -17,199 +17,197 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Acl : AbstractModel
+    public class Acl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问权限ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 访问权限名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 是否开启磁盘映射
         /// </summary>
-        [JsonProperty("AllowDiskRedirect")]
+        [Newtonsoft.Json.JsonProperty("AllowDiskRedirect")]
         public bool? AllowDiskRedirect{ get; set; }
 
         /// <summary>
         /// 是否开启剪贴板文件上行
         /// </summary>
-        [JsonProperty("AllowClipFileUp")]
+        [Newtonsoft.Json.JsonProperty("AllowClipFileUp")]
         public bool? AllowClipFileUp{ get; set; }
 
         /// <summary>
         /// 是否开启剪贴板文件下行
         /// </summary>
-        [JsonProperty("AllowClipFileDown")]
+        [Newtonsoft.Json.JsonProperty("AllowClipFileDown")]
         public bool? AllowClipFileDown{ get; set; }
 
         /// <summary>
         /// 是否开启剪贴板文本（目前含图片）上行
         /// </summary>
-        [JsonProperty("AllowClipTextUp")]
+        [Newtonsoft.Json.JsonProperty("AllowClipTextUp")]
         public bool? AllowClipTextUp{ get; set; }
 
         /// <summary>
         /// 是否开启剪贴板文本（目前含图片）下行
         /// </summary>
-        [JsonProperty("AllowClipTextDown")]
+        [Newtonsoft.Json.JsonProperty("AllowClipTextDown")]
         public bool? AllowClipTextDown{ get; set; }
 
         /// <summary>
         /// 是否开启文件传输上传
         /// </summary>
-        [JsonProperty("AllowFileUp")]
+        [Newtonsoft.Json.JsonProperty("AllowFileUp")]
         public bool? AllowFileUp{ get; set; }
 
         /// <summary>
         /// 文件传输上传大小限制（预留参数，暂未启用）
         /// </summary>
-        [JsonProperty("MaxFileUpSize")]
+        [Newtonsoft.Json.JsonProperty("MaxFileUpSize")]
         public ulong? MaxFileUpSize{ get; set; }
 
         /// <summary>
         /// 是否开启文件传输下载
         /// </summary>
-        [JsonProperty("AllowFileDown")]
+        [Newtonsoft.Json.JsonProperty("AllowFileDown")]
         public bool? AllowFileDown{ get; set; }
 
         /// <summary>
         /// 文件传输下载大小限制（预留参数，暂未启用）
         /// </summary>
-        [JsonProperty("MaxFileDownSize")]
+        [Newtonsoft.Json.JsonProperty("MaxFileDownSize")]
         public ulong? MaxFileDownSize{ get; set; }
 
         /// <summary>
         /// 是否允许任意账号登录
         /// </summary>
-        [JsonProperty("AllowAnyAccount")]
+        [Newtonsoft.Json.JsonProperty("AllowAnyAccount")]
         public bool? AllowAnyAccount{ get; set; }
 
         /// <summary>
         /// 关联的用户列表
         /// </summary>
-        [JsonProperty("UserSet")]
+        [Newtonsoft.Json.JsonProperty("UserSet")]
         public User[] UserSet{ get; set; }
 
         /// <summary>
         /// 关联的用户组列表
         /// </summary>
-        [JsonProperty("UserGroupSet")]
+        [Newtonsoft.Json.JsonProperty("UserGroupSet")]
         public Group[] UserGroupSet{ get; set; }
 
         /// <summary>
         /// 关联的资产列表
         /// </summary>
-        [JsonProperty("DeviceSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceSet")]
         public Device[] DeviceSet{ get; set; }
 
         /// <summary>
         /// 关联的资产组列表
         /// </summary>
-        [JsonProperty("DeviceGroupSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceGroupSet")]
         public Group[] DeviceGroupSet{ get; set; }
 
         /// <summary>
         /// 关联的账号列表
         /// </summary>
-        [JsonProperty("AccountSet")]
+        [Newtonsoft.Json.JsonProperty("AccountSet")]
         public string[] AccountSet{ get; set; }
 
         /// <summary>
         /// 关联的高危命令模板列表
         /// </summary>
-        [JsonProperty("CmdTemplateSet")]
+        [Newtonsoft.Json.JsonProperty("CmdTemplateSet")]
         public CmdTemplate[] CmdTemplateSet{ get; set; }
 
         /// <summary>
         /// 是否开启 RDP 磁盘映射文件上传
         /// </summary>
-        [JsonProperty("AllowDiskFileUp")]
+        [Newtonsoft.Json.JsonProperty("AllowDiskFileUp")]
         public bool? AllowDiskFileUp{ get; set; }
 
         /// <summary>
         /// 是否开启 RDP 磁盘映射文件下载
         /// </summary>
-        [JsonProperty("AllowDiskFileDown")]
+        [Newtonsoft.Json.JsonProperty("AllowDiskFileDown")]
         public bool? AllowDiskFileDown{ get; set; }
 
         /// <summary>
         /// 是否开启 rz sz 文件上传
         /// </summary>
-        [JsonProperty("AllowShellFileUp")]
+        [Newtonsoft.Json.JsonProperty("AllowShellFileUp")]
         public bool? AllowShellFileUp{ get; set; }
 
         /// <summary>
         /// 是否开启 rz sz 文件下载
         /// </summary>
-        [JsonProperty("AllowShellFileDown")]
+        [Newtonsoft.Json.JsonProperty("AllowShellFileDown")]
         public bool? AllowShellFileDown{ get; set; }
 
         /// <summary>
         /// 是否开启 SFTP 文件删除
         /// </summary>
-        [JsonProperty("AllowFileDel")]
+        [Newtonsoft.Json.JsonProperty("AllowFileDel")]
         public bool? AllowFileDel{ get; set; }
 
         /// <summary>
         /// 访问权限生效时间，如:"2021-09-22T00:00:00+00:00"
         /// 生效、失效时间不填则访问权限长期有效
         /// </summary>
-        [JsonProperty("ValidateFrom")]
+        [Newtonsoft.Json.JsonProperty("ValidateFrom")]
         public string ValidateFrom{ get; set; }
 
         /// <summary>
         /// 访问权限失效时间，如:"2021-09-23T00:00:00+00:00"
         /// 生效、失效时间不填则访问权限长期有效
         /// </summary>
-        [JsonProperty("ValidateTo")]
+        [Newtonsoft.Json.JsonProperty("ValidateTo")]
         public string ValidateTo{ get; set; }
 
         /// <summary>
         /// 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 所属部门的信息
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public Department Department{ get; set; }
 
         /// <summary>
         /// 是否允许使用访问串，默认允许
         /// </summary>
-        [JsonProperty("AllowAccessCredential")]
+        [Newtonsoft.Json.JsonProperty("AllowAccessCredential")]
         public bool? AllowAccessCredential{ get; set; }
 
         /// <summary>
         /// 关联的数据库高危命令列表
         /// </summary>
-        [JsonProperty("ACTemplateSet")]
+        [Newtonsoft.Json.JsonProperty("ACTemplateSet")]
         public ACTemplate[] ACTemplateSet{ get; set; }
 
         /// <summary>
         /// 关联的白命令命令
         /// </summary>
-        [JsonProperty("WhiteCmds")]
+        [Newtonsoft.Json.JsonProperty("WhiteCmds")]
         public string[] WhiteCmds{ get; set; }
 
         /// <summary>
         /// 是否允许记录键盘
         /// </summary>
-        [JsonProperty("AllowKeyboardLogger")]
+        [Newtonsoft.Json.JsonProperty("AllowKeyboardLogger")]
         public bool? AllowKeyboardLogger{ get; set; }
 
 

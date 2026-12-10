@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceImageInfo : AbstractModel
+    public class DeviceImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备类型, 支持GPU等
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 镜像信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageInfo")]
         public ImageInfo ImageInfo{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceClusterNode : AbstractModel
+    public class InstanceClusterNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点组名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 实例运行时节点 ID。
         /// </summary>
-        [JsonProperty("RunId")]
+        [Newtonsoft.Json.JsonProperty("RunId")]
         public string RunId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 0：master。
         /// - 1：slave。
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public long? Role{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 1：read。
         /// - 2：backup。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
@@ -58,55 +56,55 @@ namespace TencentCloud.Redis.V20180412.Models
         /// 0-down。
         /// 1-on
         /// </summary>
-        [JsonProperty("Connected")]
+        [Newtonsoft.Json.JsonProperty("Connected")]
         public long? Connected{ get; set; }
 
         /// <summary>
         /// 节点创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 节点下线时间。
         /// </summary>
-        [JsonProperty("DownTime")]
+        [Newtonsoft.Json.JsonProperty("DownTime")]
         public string DownTime{ get; set; }
 
         /// <summary>
         /// 节点 Slot 分布区间。
         /// </summary>
-        [JsonProperty("Slots")]
+        [Newtonsoft.Json.JsonProperty("Slots")]
         public string Slots{ get; set; }
 
         /// <summary>
         /// 节点 Key分布。
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public long? Keys{ get; set; }
 
         /// <summary>
         /// 节点 QPS。分片节点每秒执行次数。单位：次/秒。
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public long? Qps{ get; set; }
 
         /// <summary>
         /// 节点 QPS 倾斜度。
         /// </summary>
-        [JsonProperty("QpsSlope")]
+        [Newtonsoft.Json.JsonProperty("QpsSlope")]
         public float? QpsSlope{ get; set; }
 
         /// <summary>
         /// 节点存储。
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// 节点存储倾斜度。
         /// </summary>
-        [JsonProperty("StorageSlope")]
+        [Newtonsoft.Json.JsonProperty("StorageSlope")]
         public float? StorageSlope{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DockerContainerConfiguration : AbstractModel
+    public class DockerContainerConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 容器镜像地址
         /// </summary>
-        [JsonProperty("ContainerImage")]
+        [Newtonsoft.Json.JsonProperty("ContainerImage")]
         public string ContainerImage{ get; set; }
 
         /// <summary>
         /// 容器名称
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// 环境变量列表
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public ContainerEnv[] Envs{ get; set; }
 
         /// <summary>
         /// 容器端口主机端口映射列表
         /// </summary>
-        [JsonProperty("PublishPorts")]
+        [Newtonsoft.Json.JsonProperty("PublishPorts")]
         public DockerContainerPublishPort[] PublishPorts{ get; set; }
 
         /// <summary>
         /// 容器加载本地卷列表
         /// </summary>
-        [JsonProperty("Volumes")]
+        [Newtonsoft.Json.JsonProperty("Volumes")]
         public DockerContainerVolume[] Volumes{ get; set; }
 
         /// <summary>
         /// 运行的命令
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// - on-failure:3 -在容器非正常退出时重启容器，最多重启3次
         /// - always -在容器退出时总是重启容器
         /// </summary>
-        [JsonProperty("RestartPolicy")]
+        [Newtonsoft.Json.JsonProperty("RestartPolicy")]
         public string RestartPolicy{ get; set; }
 
 

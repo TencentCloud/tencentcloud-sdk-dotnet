@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupOverviewGeneralRequest : AbstractModel
+    public class DescribeBackupOverviewGeneralRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否查询全部地域。false-仅当前地域（默认），true-全部地域汇总</p>
         /// </summary>
-        [JsonProperty("AllRegions")]
+        [Newtonsoft.Json.JsonProperty("AllRegions")]
         public bool? AllRegions{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHttpsPackagesRequest : AbstractModel
+    public class DescribeHttpsPackagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页查询起始地址，默认 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页查询记录个数，默认100，最大1000
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

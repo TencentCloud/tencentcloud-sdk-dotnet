@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Aiart.V20221229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitTrainPortraitModelJobRequest : AbstractModel
+    public class SubmitTrainPortraitModelJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 在上传写真训练图片时指定的写真模型 ID。 
         /// 每个 AI 写真模型自训练完成起1年内有效，有效期内可使用模型生成图片，期满后需要重新训练模型。
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SQLTask : AbstractModel
+    public class SQLTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// base64加密后的SQL语句
         /// </summary>
-        [JsonProperty("SQL")]
+        [Newtonsoft.Json.JsonProperty("SQL")]
         public string SQL{ get; set; }
 
         /// <summary>
         /// 任务的配置信息
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public KVPair[] Config{ get; set; }
 
 

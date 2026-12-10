@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTransactionDetailForUserResponse : AbstractModel
+    public class GetTransactionDetailForUserResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 交易ID
         /// </summary>
-        [JsonProperty("TransactionId")]
+        [Newtonsoft.Json.JsonProperty("TransactionId")]
         public string TransactionId{ get; set; }
 
         /// <summary>
         /// 交易hash
         /// </summary>
-        [JsonProperty("TransactionHash")]
+        [Newtonsoft.Json.JsonProperty("TransactionHash")]
         public string TransactionHash{ get; set; }
 
         /// <summary>
         /// 创建交易的组织名
         /// </summary>
-        [JsonProperty("CreateOrgName")]
+        [Newtonsoft.Json.JsonProperty("CreateOrgName")]
         public string CreateOrgName{ get; set; }
 
         /// <summary>
         /// 交易类型（普通交易和配置交易）
         /// </summary>
-        [JsonProperty("TransactionType")]
+        [Newtonsoft.Json.JsonProperty("TransactionType")]
         public string TransactionType{ get; set; }
 
         /// <summary>
         /// 交易状态
         /// </summary>
-        [JsonProperty("TransactionStatus")]
+        [Newtonsoft.Json.JsonProperty("TransactionStatus")]
         public string TransactionStatus{ get; set; }
 
         /// <summary>
         /// 交易创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 交易数据
         /// </summary>
-        [JsonProperty("TransactionData")]
+        [Newtonsoft.Json.JsonProperty("TransactionData")]
         public string TransactionData{ get; set; }
 
         /// <summary>
         /// 交易所在区块号
         /// </summary>
-        [JsonProperty("BlockId")]
+        [Newtonsoft.Json.JsonProperty("BlockId")]
         public ulong? BlockId{ get; set; }
 
         /// <summary>
         /// 交易所在区块哈希
         /// </summary>
-        [JsonProperty("BlockHash")]
+        [Newtonsoft.Json.JsonProperty("BlockHash")]
         public string BlockHash{ get; set; }
 
         /// <summary>
         /// 交易所在区块高度
         /// </summary>
-        [JsonProperty("BlockHeight")]
+        [Newtonsoft.Json.JsonProperty("BlockHeight")]
         public ulong? BlockHeight{ get; set; }
 
         /// <summary>
         /// 通道名称
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// 交易所在合约名称
         /// </summary>
-        [JsonProperty("ContractName")]
+        [Newtonsoft.Json.JsonProperty("ContractName")]
         public string ContractName{ get; set; }
 
         /// <summary>
         /// 背书组织列表
         /// </summary>
-        [JsonProperty("EndorserOrgList")]
+        [Newtonsoft.Json.JsonProperty("EndorserOrgList")]
         public EndorserGroup[] EndorserOrgList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

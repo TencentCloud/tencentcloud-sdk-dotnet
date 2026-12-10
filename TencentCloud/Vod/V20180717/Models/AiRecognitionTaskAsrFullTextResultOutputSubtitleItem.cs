@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskAsrFullTextResultOutputSubtitleItem : AbstractModel
+    public class AiRecognitionTaskAsrFullTextResultOutputSubtitleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒资字幕 ID，用于媒资字幕管理，仅当 Format 为 vtt 时有效。
         /// <font color=red>注意：</font>2024-11-01T10:00:00Z 之前的任务返回此字段无效。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 媒资字幕名字，用于播放器展示，仅当 Format 为 vtt 时有效。
         /// <font color=red>注意：</font>2024-11-01T10:00:00Z 之前的任务返回此字段无效。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 字幕语言。
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>vtt：WebVTT 字幕文件；</li>
         /// <li>srt：SRT 字幕文件。</li>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// 字幕文件 Url。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

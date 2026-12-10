@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBindingPolicyObjectListInstance : AbstractModel
+    public class DescribeBindingPolicyObjectListInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>对象唯一id</p>
         /// </summary>
-        [JsonProperty("UniqueId")]
+        [Newtonsoft.Json.JsonProperty("UniqueId")]
         public string UniqueId{ get; set; }
 
         /// <summary>
         /// <p>表示对象实例的维度集合，jsonObj字符串</p>
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string Dimensions{ get; set; }
 
         /// <summary>
         /// <p>对象是否被屏蔽，0表示未屏蔽，1表示被屏蔽</p>
         /// </summary>
-        [JsonProperty("IsShielded")]
+        [Newtonsoft.Json.JsonProperty("IsShielded")]
         public long? IsShielded{ get; set; }
 
         /// <summary>
         /// <p>对象所在的地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

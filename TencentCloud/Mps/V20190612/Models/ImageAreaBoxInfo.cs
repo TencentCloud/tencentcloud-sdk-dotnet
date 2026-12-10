@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageAreaBoxInfo : AbstractModel
+    public class ImageAreaBoxInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认值：logo。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 示例值：[101, 85, 111, 95]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AreaCoordSet")]
+        [Newtonsoft.Json.JsonProperty("AreaCoordSet")]
         public long?[] AreaCoordSet{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - [50, 50, 350, 280] : 表示像素 （数值大于等于1）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BoundingBox")]
+        [Newtonsoft.Json.JsonProperty("BoundingBox")]
         public float?[] BoundingBox{ get; set; }
 
         /// <summary>
         /// BoundingBox字段单位。设置为0时，按照该字段规则自动选择单位；设置为1时，单位为比例；设置为2时，单位为像素。
         /// </summary>
-        [JsonProperty("BoundingBoxUnitType")]
+        [Newtonsoft.Json.JsonProperty("BoundingBoxUnitType")]
         public ulong? BoundingBoxUnitType{ get; set; }
 
 

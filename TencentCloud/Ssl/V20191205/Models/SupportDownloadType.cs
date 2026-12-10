@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SupportDownloadType : AbstractModel
+    public class SupportDownloadType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否可以下载nginx可用格式
         /// </summary>
-        [JsonProperty("NGINX")]
+        [Newtonsoft.Json.JsonProperty("NGINX")]
         public bool? NGINX{ get; set; }
 
         /// <summary>
         /// 是否可以下载apache可用格式
         /// </summary>
-        [JsonProperty("APACHE")]
+        [Newtonsoft.Json.JsonProperty("APACHE")]
         public bool? APACHE{ get; set; }
 
         /// <summary>
         /// 是否可以下载tomcat可用格式
         /// </summary>
-        [JsonProperty("TOMCAT")]
+        [Newtonsoft.Json.JsonProperty("TOMCAT")]
         public bool? TOMCAT{ get; set; }
 
         /// <summary>
         /// 是否可以下载iis可用格式
         /// </summary>
-        [JsonProperty("IIS")]
+        [Newtonsoft.Json.JsonProperty("IIS")]
         public bool? IIS{ get; set; }
 
         /// <summary>
         /// 是否可以下载JKS可用格式
         /// </summary>
-        [JsonProperty("JKS")]
+        [Newtonsoft.Json.JsonProperty("JKS")]
         public bool? JKS{ get; set; }
 
         /// <summary>
         /// 是否可以下载其他格式
         /// </summary>
-        [JsonProperty("OTHER")]
+        [Newtonsoft.Json.JsonProperty("OTHER")]
         public bool? OTHER{ get; set; }
 
         /// <summary>
         /// 是否可以下载根证书
         /// </summary>
-        [JsonProperty("ROOT")]
+        [Newtonsoft.Json.JsonProperty("ROOT")]
         public bool? ROOT{ get; set; }
 
 

@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EsInfo : AbstractModel
+    public class EsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// es类型。 1:云es, 2:自建es
         /// </summary>
-        [JsonProperty("EsType")]
+        [Newtonsoft.Json.JsonProperty("EsType")]
         public ulong? EsType{ get; set; }
 
         /// <summary>
         /// 访问方式 1:内网, 2:外网。自建es必填
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public ulong? AccessMode{ get; set; }
 
         /// <summary>
         /// 实例id。云es实例必填
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 用户名。
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 访问地址。自建es必填
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 访问端口。自建es必填
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 所属网络。自建es且访问方式为内网访问时必填
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 网络服务类型。自建es且访问方式为内网访问时必填。
         /// 负载均衡 CLB:1025 云服务器CVM:0
         /// </summary>
-        [JsonProperty("VirtualGatewayType")]
+        [Newtonsoft.Json.JsonProperty("VirtualGatewayType")]
         public ulong? VirtualGatewayType{ get; set; }
 
         /// <summary>
         /// 密码。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

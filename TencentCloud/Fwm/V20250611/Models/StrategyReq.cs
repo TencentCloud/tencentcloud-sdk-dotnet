@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StrategyReq : AbstractModel
+    public class StrategyReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则组Id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 优先级
         /// </summary>
-        [JsonProperty("Sequence")]
+        [Newtonsoft.Json.JsonProperty("Sequence")]
         public long? Sequence{ get; set; }
 
 

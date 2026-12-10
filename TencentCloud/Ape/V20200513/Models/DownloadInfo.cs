@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ape.V20200513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadInfo : AbstractModel
+    public class DownloadInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片基础信息
         /// </summary>
-        [JsonProperty("ImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageInfo")]
         public ImageInfo ImageInfo{ get; set; }
 
         /// <summary>
         /// 图片原图URL
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 图片缩略图URL
         /// </summary>
-        [JsonProperty("ImageThumbUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageThumbUrl")]
         public string ImageThumbUrl{ get; set; }
 
         /// <summary>
         /// 订单Id
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// 订单创建时间
         /// </summary>
-        [JsonProperty("OrderCreateTime")]
+        [Newtonsoft.Json.JsonProperty("OrderCreateTime")]
         public string OrderCreateTime{ get; set; }
 
         /// <summary>
         /// 下载Id
         /// </summary>
-        [JsonProperty("DownloadId")]
+        [Newtonsoft.Json.JsonProperty("DownloadId")]
         public string DownloadId{ get; set; }
 
         /// <summary>
         /// 下载时间
         /// </summary>
-        [JsonProperty("DownloadTime")]
+        [Newtonsoft.Json.JsonProperty("DownloadTime")]
         public string DownloadTime{ get; set; }
 
         /// <summary>
         /// 图片购买类型，单张/会员
         /// </summary>
-        [JsonProperty("ConsumeType")]
+        [Newtonsoft.Json.JsonProperty("ConsumeType")]
         public long? ConsumeType{ get; set; }
 
         /// <summary>
         /// 是否首次下载
         /// </summary>
-        [JsonProperty("FirstDownload")]
+        [Newtonsoft.Json.JsonProperty("FirstDownload")]
         public bool? FirstDownload{ get; set; }
 
 

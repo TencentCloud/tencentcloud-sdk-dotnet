@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTablesRequest : AbstractModel
+    public class DescribeTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页条件
         /// </summary>
-        [JsonProperty("MgoLimit")]
+        [Newtonsoft.Json.JsonProperty("MgoLimit")]
         public long? MgoLimit{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// 分页条件
         /// </summary>
-        [JsonProperty("MgoOffset")]
+        [Newtonsoft.Json.JsonProperty("MgoOffset")]
         public long? MgoOffset{ get; set; }
 
         /// <summary>
         /// 环境id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// MongoConnector
         /// </summary>
-        [JsonProperty("MongoConnector")]
+        [Newtonsoft.Json.JsonProperty("MongoConnector")]
         public MongoConnector MongoConnector{ get; set; }
 
         /// <summary>
         /// 指定表名过滤，为空时返回所有表
         /// </summary>
-        [JsonProperty("TableNames")]
+        [Newtonsoft.Json.JsonProperty("TableNames")]
         public string[] TableNames{ get; set; }
 
 

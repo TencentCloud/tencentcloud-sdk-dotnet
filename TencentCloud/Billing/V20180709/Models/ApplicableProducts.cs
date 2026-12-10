@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicableProducts : AbstractModel
+    public class ApplicableProducts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 适用商品名称，值为“全产品通用”或商品名称组成的string，以","分割。
         /// </summary>
-        [JsonProperty("GoodsName")]
+        [Newtonsoft.Json.JsonProperty("GoodsName")]
         public string GoodsName{ get; set; }
 
         /// <summary>
         /// postPay后付费/prePay预付费/riPay预留实例/空字符串或者"*"表示全部模式。如GoodsName为多个商品名以","分割组成的string，而PayMode为"*"，表示每一件商品的模式都为"*"。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
 

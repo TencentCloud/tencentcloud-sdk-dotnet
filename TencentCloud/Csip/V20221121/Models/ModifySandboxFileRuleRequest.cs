@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySandboxFileRuleRequest : AbstractModel
+    public class ModifySandboxFileRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>规则 ID</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// <p>规则内容</p>
         /// </summary>
-        [JsonProperty("RuleContent")]
+        [Newtonsoft.Json.JsonProperty("RuleContent")]
         public CommandSandboxFileRuleBase RuleContent{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Fmu.V20191213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelInfo : AbstractModel
+    public class ModelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唇色素材ID
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 唇色素材 url 。 LUT 文件 url 5分钟有效。
         /// </summary>
-        [JsonProperty("LUTFileUrl")]
+        [Newtonsoft.Json.JsonProperty("LUTFileUrl")]
         public string LUTFileUrl{ get; set; }
 
         /// <summary>
         /// 文件描述信息。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

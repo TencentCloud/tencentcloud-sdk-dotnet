@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanPriorityDisplay : AbstractModel
+    public class ScanPriorityDisplay : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>只对新增资产进行漏洞扫描</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OnlyScanNewAsset")]
+        [Newtonsoft.Json.JsonProperty("OnlyScanNewAsset")]
         public bool? OnlyScanNewAsset{ get; set; }
 
         /// <summary>
         /// <p>启用的优先级规则(有序):new_asset,high_risk_port,admin_panel,high_risk_fingerprint</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PriorityRules")]
+        [Newtonsoft.Json.JsonProperty("PriorityRules")]
         public string[] PriorityRules{ get; set; }
 
 

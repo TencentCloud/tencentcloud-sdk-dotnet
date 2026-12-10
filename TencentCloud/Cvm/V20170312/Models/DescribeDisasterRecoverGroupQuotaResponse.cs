@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDisasterRecoverGroupQuotaResponse : AbstractModel
+    public class DescribeDisasterRecoverGroupQuotaResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可创建置放群组数量的上限。
         /// </summary>
-        [JsonProperty("GroupQuota")]
+        [Newtonsoft.Json.JsonProperty("GroupQuota")]
         public long? GroupQuota{ get; set; }
 
         /// <summary>
         /// 当前用户已经创建的置放群组数量。
         /// </summary>
-        [JsonProperty("CurrentNum")]
+        [Newtonsoft.Json.JsonProperty("CurrentNum")]
         public long? CurrentNum{ get; set; }
 
         /// <summary>
         /// 物理机类型容灾组内实例的配额数。
         /// </summary>
-        [JsonProperty("CvmInHostGroupQuota")]
+        [Newtonsoft.Json.JsonProperty("CvmInHostGroupQuota")]
         public long? CvmInHostGroupQuota{ get; set; }
 
         /// <summary>
         /// 交换机类型容灾组内实例的配额数。
         /// </summary>
-        [JsonProperty("CvmInSwGroupQuota")]
+        [Newtonsoft.Json.JsonProperty("CvmInSwGroupQuota")]
         [System.Obsolete]
         public long? CvmInSwGroupQuota{ get; set; }
 
         /// <summary>
         /// 机架类型容灾组内实例的配额数。
         /// </summary>
-        [JsonProperty("CvmInRackGroupQuota")]
+        [Newtonsoft.Json.JsonProperty("CvmInRackGroupQuota")]
         public long? CvmInRackGroupQuota{ get; set; }
 
         /// <summary>
         /// 交换机类型容灾组内实例的配额数。
         /// </summary>
-        [JsonProperty("CvmInSwitchGroupQuota")]
+        [Newtonsoft.Json.JsonProperty("CvmInSwitchGroupQuota")]
         public long? CvmInSwitchGroupQuota{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

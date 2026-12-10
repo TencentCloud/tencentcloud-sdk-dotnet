@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccessRulesResponse : AbstractModel
+    public class DescribeAccessRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前用户有哪些权限</p>
         /// </summary>
-        [JsonProperty("AccessRules")]
+        [Newtonsoft.Json.JsonProperty("AccessRules")]
         public AccessRule[] AccessRules{ get; set; }
 
         /// <summary>
         /// <p>权限点全量集合</p>
         /// </summary>
-        [JsonProperty("FullAccessRules")]
+        [Newtonsoft.Json.JsonProperty("FullAccessRules")]
         public AccessRule[] FullAccessRules{ get; set; }
 
         /// <summary>
         /// <p>当前用户拥有的空间外角色</p>
         /// </summary>
-        [JsonProperty("GlobalRoles")]
+        [Newtonsoft.Json.JsonProperty("GlobalRoles")]
         public string[] GlobalRoles{ get; set; }
 
         /// <summary>
         /// <p>当前用户可见的空间列表</p>
         /// </summary>
-        [JsonProperty("Workspaces")]
+        [Newtonsoft.Json.JsonProperty("Workspaces")]
         public Workspace[] Workspaces{ get; set; }
 
         /// <summary>
         /// <p>当前用户有哪些空间外权限</p>
         /// </summary>
-        [JsonProperty("OutsideAccessRules")]
+        [Newtonsoft.Json.JsonProperty("OutsideAccessRules")]
         public AccessRule[] OutsideAccessRules{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

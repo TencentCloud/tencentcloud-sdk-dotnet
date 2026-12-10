@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRemoteDisksRequest : AbstractModel
+    public class CreateRemoteDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>单副本SSD硬盘计费类型。 </p><p>枚举值：</p><ul><li>PREPAID： 预付费，即包年包月</li><li>POSTPAID_BY_HOUR： 按小时后付费</li></ul>
         /// </summary>
-        [JsonProperty("DiskChargeType")]
+        [Newtonsoft.Json.JsonProperty("DiskChargeType")]
         public string DiskChargeType{ get; set; }
 
         /// <summary>
         /// <p>单副本SSD硬盘大小，单位为GiB。</p><p>取值范围：[2000, 7000]</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
         /// <p>待挂载单副本SSD硬盘的CVM实例ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例所在的位置。通过该参数可以指定实例所属可用区，所属项目。若不指定项目，将在默认项目下进行创建。</p>
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// <p>预付费模式，即包年包月相关参数设置。通过该参数指定包年包月单副本SSD硬盘的购买时长、是否设置自动续费等属性。 创建预付费单副本SSD硬盘该参数必传，创建按小时后付费单副本SSD硬盘无需传该参数。</p>
         /// </summary>
-        [JsonProperty("DiskChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("DiskChargePrepaid")]
         public RemoteDiskChargePrepaid DiskChargePrepaid{ get; set; }
 
         /// <summary>
         /// <p>创建单副本SSD硬盘数量，不传则默认为1。</p>
         /// </summary>
-        [JsonProperty("DiskCount")]
+        [Newtonsoft.Json.JsonProperty("DiskCount")]
         public ulong? DiskCount{ get; set; }
 
         /// <summary>
         /// <p>单副本SSD的显示名称。</p>
         /// </summary>
-        [JsonProperty("DiskName")]
+        [Newtonsoft.Json.JsonProperty("DiskName")]
         public string DiskName{ get; set; }
 
 

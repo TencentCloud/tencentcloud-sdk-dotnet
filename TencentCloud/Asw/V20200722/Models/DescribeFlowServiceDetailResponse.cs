@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Asw.V20200722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlowServiceDetailResponse : AbstractModel
+    public class DescribeFlowServiceDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态机所属服务名
         /// </summary>
-        [JsonProperty("FlowServiceName")]
+        [Newtonsoft.Json.JsonProperty("FlowServiceName")]
         public string FlowServiceName{ get; set; }
 
         /// <summary>
         /// 状态机状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 定义文本（JSON格式）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public string Definition{ get; set; }
 
         /// <summary>
         /// 角色资源名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoleResource")]
+        [Newtonsoft.Json.JsonProperty("RoleResource")]
         public string RoleResource{ get; set; }
 
         /// <summary>
         /// 状态机的类型，可以为 （EXPRESS/STANDARD）
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 生成时间
         /// </summary>
-        [JsonProperty("CreateDate")]
+        [Newtonsoft.Json.JsonProperty("CreateDate")]
         public string CreateDate{ get; set; }
 
         /// <summary>
         /// 备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 状态机所属服务中文名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlowServiceChineseName")]
+        [Newtonsoft.Json.JsonProperty("FlowServiceChineseName")]
         public string FlowServiceChineseName{ get; set; }
 
         /// <summary>
         /// 是否开启日志CLS服务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableCLS")]
+        [Newtonsoft.Json.JsonProperty("EnableCLS")]
         public bool? EnableCLS{ get; set; }
 
         /// <summary>
         /// CLS日志查看地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CLSUrl")]
+        [Newtonsoft.Json.JsonProperty("CLSUrl")]
         public string CLSUrl{ get; set; }
 
         /// <summary>
         /// 工作流提示输入
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlowInput")]
+        [Newtonsoft.Json.JsonProperty("FlowInput")]
         public string FlowInput{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

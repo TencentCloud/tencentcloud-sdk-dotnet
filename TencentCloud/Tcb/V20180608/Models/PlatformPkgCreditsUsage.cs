@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlatformPkgCreditsUsage : AbstractModel
+    public class PlatformPkgCreditsUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>平台版套餐id</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// <p>模块</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>module总资源点用量</p>
         /// </summary>
-        [JsonProperty("CreditsValue")]
+        [Newtonsoft.Json.JsonProperty("CreditsValue")]
         public float? CreditsValue{ get; set; }
 
         /// <summary>
         /// <p>指标用量明细</p>
         /// </summary>
-        [JsonProperty("MetricUsageDetail")]
+        [Newtonsoft.Json.JsonProperty("MetricUsageDetail")]
         public MetricUsage[] MetricUsageDetail{ get; set; }
 
         /// <summary>
         /// <p>资源点套餐内用量</p>
         /// </summary>
-        [JsonProperty("DeductValue")]
+        [Newtonsoft.Json.JsonProperty("DeductValue")]
         public float? DeductValue{ get; set; }
 
         /// <summary>
         /// <p>资源点资源包用量</p>
         /// </summary>
-        [JsonProperty("PackageDeductValue")]
+        [Newtonsoft.Json.JsonProperty("PackageDeductValue")]
         public float? PackageDeductValue{ get; set; }
 
         /// <summary>
         /// <p>资源点按量用量</p>
         /// </summary>
-        [JsonProperty("ReportValue")]
+        [Newtonsoft.Json.JsonProperty("ReportValue")]
         public float? ReportValue{ get; set; }
 
 

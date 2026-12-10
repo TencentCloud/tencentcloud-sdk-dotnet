@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifiableInfo : AbstractModel
+    public class ModifiableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数是否可被修改, 1:可以 0:不可以
         /// </summary>
-        [JsonProperty("IsModifiable")]
+        [Newtonsoft.Json.JsonProperty("IsModifiable")]
         public long? IsModifiable{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HighRiskAssetsDetail : AbstractModel
+    public class HighRiskAssetsDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 数据源类型
         /// </summary>
-        [JsonProperty("DataSourceType")]
+        [Newtonsoft.Json.JsonProperty("DataSourceType")]
         public string DataSourceType{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// </summary>
-        [JsonProperty("DataSourceName")]
+        [Newtonsoft.Json.JsonProperty("DataSourceName")]
         public string DataSourceName{ get; set; }
 
         /// <summary>
         /// 资产对象名称
         /// </summary>
-        [JsonProperty("AssetsName")]
+        [Newtonsoft.Json.JsonProperty("AssetsName")]
         public string AssetsName{ get; set; }
 
         /// <summary>
         /// 高风险个数
         /// </summary>
-        [JsonProperty("HighRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HighRiskCount")]
         public long? HighRiskCount{ get; set; }
 
         /// <summary>
         /// 风险类型
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// 总的风险个数
         /// </summary>
-        [JsonProperty("TotalRiskCount")]
+        [Newtonsoft.Json.JsonProperty("TotalRiskCount")]
         public long? TotalRiskCount{ get; set; }
 
         /// <summary>
         /// 风险面
         /// </summary>
-        [JsonProperty("RiskSide")]
+        [Newtonsoft.Json.JsonProperty("RiskSide")]
         public string RiskSide{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
 

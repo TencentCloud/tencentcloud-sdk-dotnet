@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudNativeAPIGatewayCertificateRequest : AbstractModel
+    public class ModifyCloudNativeAPIGatewayCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 证书id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 证书名称，即将废弃
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         [System.Obsolete]
         public string Name{ get; set; }
 
         /// <summary>
         /// 证书私钥，CertSource为native时必填。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 证书pem格式，CertSource为native时必填。
         /// </summary>
-        [JsonProperty("Crt")]
+        [Newtonsoft.Json.JsonProperty("Crt")]
         public string Crt{ get; set; }
 
         /// <summary>
         /// 绑定的域名，即将废弃
         /// </summary>
-        [JsonProperty("BindDomains")]
+        [Newtonsoft.Json.JsonProperty("BindDomains")]
         [System.Obsolete]
         public string[] BindDomains{ get; set; }
 
         /// <summary>
         /// ssl平台证书 Id，CertSource为ssl时必填。
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// - ssl (ssl平台证书)，默认值
         /// - native (kong自定义证书) 
         /// </summary>
-        [JsonProperty("CertSource")]
+        [Newtonsoft.Json.JsonProperty("CertSource")]
         public string CertSource{ get; set; }
 
 

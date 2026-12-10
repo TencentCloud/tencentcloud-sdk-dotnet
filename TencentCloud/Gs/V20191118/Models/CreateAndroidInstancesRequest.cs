@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAndroidInstancesRequest : AbstractModel
+    public class CreateAndroidInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Gs.V20191118.Models
         /// ap-xian-ec-1：西安一区
         /// ap-hangzhou-ec-1：杭州一区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
@@ -43,38 +41,38 @@ namespace TencentCloud.Gs.V20191118.Models
         /// A5：五开
         /// A6：六开
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 当 HostSerialNumbers 不为空时，该参数表示每个宿主机要创建的安卓实例数量；
         /// 当 HostSerialNumbers 为空时，该参数表示要创建安卓实例的总数量，最大值为 100。
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public ulong? Number{ get; set; }
 
         /// <summary>
         /// 宿主机 ID 列表。可以指定宿主机 ID 进行创建；也可以不指定由系统自动分配宿主机。
         /// </summary>
-        [JsonProperty("HostSerialNumbers")]
+        [Newtonsoft.Json.JsonProperty("HostSerialNumbers")]
         public string[] HostSerialNumbers{ get; set; }
 
         /// <summary>
         /// 镜像 ID。如果不填，将使用默认的系统镜像
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 安卓实例标签列表
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public AndroidInstanceLabel[] Labels{ get; set; }
 
         /// <summary>
         /// 安卓实例型号。YS1：默认值，基础型云手机GC0、GC1、GC2：三种性能型云手机
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
 

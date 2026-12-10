@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomExpressionField : AbstractModel
+    public class CustomExpressionField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义日志字段名称。可输入1-100个字符，允许的字符为字母、数字、_，仅能以字母开头，该名称不能重复。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>自定义日志字段的取值表达式，表达式长度上限 4KB，语法说明详见 <a href=""> 自定义日志字段表达式</a>。</p>
         /// </summary>
-        [JsonProperty("Expression")]
+        [Newtonsoft.Json.JsonProperty("Expression")]
         public string Expression{ get; set; }
 
         /// <summary>
         /// <p>是否投递该字段，不填表示不投递此字段。</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

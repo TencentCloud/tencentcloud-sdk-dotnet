@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCuttingTaskResult : AbstractModel
+    public class MediaCuttingTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 如果ResultListType不为NoListFile时，结果（TaskResultFile）列表文件的存储位置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ListFile")]
+        [Newtonsoft.Json.JsonProperty("ListFile")]
         public TaskResultFile ListFile{ get; set; }
 
         /// <summary>
         /// 结果个数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultCount")]
+        [Newtonsoft.Json.JsonProperty("ResultCount")]
         public long? ResultCount{ get; set; }
 
         /// <summary>
         /// 第一个结果文件。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstFile")]
+        [Newtonsoft.Json.JsonProperty("FirstFile")]
         public TaskResultFile FirstFile{ get; set; }
 
         /// <summary>
         /// 最后一个结果文件。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastFile")]
+        [Newtonsoft.Json.JsonProperty("LastFile")]
         public TaskResultFile LastFile{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 动图、视频：不计算图片数，为 0。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageCount")]
+        [Newtonsoft.Json.JsonProperty("ImageCount")]
         public long? ImageCount{ get; set; }
 
 

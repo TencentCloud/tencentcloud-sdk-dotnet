@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCcnVpcFwPolicyLimitResponse : AbstractModel
+    public class DescribeCcnVpcFwPolicyLimitResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>支持的引流策略数量（最外层总条数）</p>
         /// </summary>
-        [JsonProperty("CcnPolicyInterconnectPairLenLimit")]
+        [Newtonsoft.Json.JsonProperty("CcnPolicyInterconnectPairLenLimit")]
         public ulong? CcnPolicyInterconnectPairLenLimit{ get; set; }
 
         /// <summary>
         /// <p>单条引流策略中单组的最大配置数量（内层单组总条数）</p>
         /// </summary>
-        [JsonProperty("CcnPolicyGroupLenLimit")]
+        [Newtonsoft.Json.JsonProperty("CcnPolicyGroupLenLimit")]
         public ulong? CcnPolicyGroupLenLimit{ get; set; }
 
         /// <summary>
         /// <p>接入的实例网段长度（网段数量）限制</p>
         /// </summary>
-        [JsonProperty("CcnPolicyCidrLenLimit")]
+        [Newtonsoft.Json.JsonProperty("CcnPolicyCidrLenLimit")]
         public ulong? CcnPolicyCidrLenLimit{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

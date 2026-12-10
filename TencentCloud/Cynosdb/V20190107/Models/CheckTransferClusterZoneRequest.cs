@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckTransferClusterZoneRequest : AbstractModel
+    public class CheckTransferClusterZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源集群Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 目标可用区
         /// </summary>
-        [JsonProperty("DstZone")]
+        [Newtonsoft.Json.JsonProperty("DstZone")]
         public string DstZone{ get; set; }
 
         /// <summary>
         /// proxy迁移的目标可用区信息
         /// </summary>
-        [JsonProperty("ProxyZones")]
+        [Newtonsoft.Json.JsonProperty("ProxyZones")]
         public ProxyZone[] ProxyZones{ get; set; }
 
 

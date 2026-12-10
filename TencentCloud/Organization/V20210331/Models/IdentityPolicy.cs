@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IdentityPolicy : AbstractModel
+    public class IdentityPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CAM预设策略ID。PolicyType 为预设策略时有效且必选
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// CAM预设策略名称。PolicyType 为预设策略时有效且必选
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 策略类型。取值 1-自定义策略  2-预设策略；默认值2
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public ulong? PolicyType{ get; set; }
 
         /// <summary>
         /// 自定义策略内容，遵循CAM策略语法。PolicyType 为自定义策略时有效且必选
         /// </summary>
-        [JsonProperty("PolicyDocument")]
+        [Newtonsoft.Json.JsonProperty("PolicyDocument")]
         public string PolicyDocument{ get; set; }
 
 

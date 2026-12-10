@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBotSceneOverviewResponse : AbstractModel
+    public class DescribeBotSceneOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// BOT总开关
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// 场景总数
         /// </summary>
-        [JsonProperty("SceneCount")]
+        [Newtonsoft.Json.JsonProperty("SceneCount")]
         public long? SceneCount{ get; set; }
 
         /// <summary>
         /// 生效场景数
         /// </summary>
-        [JsonProperty("ValidSceneCount")]
+        [Newtonsoft.Json.JsonProperty("ValidSceneCount")]
         public long? ValidSceneCount{ get; set; }
 
         /// <summary>
         /// 当前开启的、匹配范围为全局、优先级最高的场景
         /// </summary>
-        [JsonProperty("CurrentGlobalScene")]
+        [Newtonsoft.Json.JsonProperty("CurrentGlobalScene")]
         public GlobalSceneInfo CurrentGlobalScene{ get; set; }
 
         /// <summary>
         /// 自定义规则总数，不包括BOT白名单
         /// </summary>
-        [JsonProperty("CustomRuleNums")]
+        [Newtonsoft.Json.JsonProperty("CustomRuleNums")]
         public long? CustomRuleNums{ get; set; }
 
         /// <summary>
         /// 图灵盾开关状态
         /// </summary>
-        [JsonProperty("TldStatus")]
+        [Newtonsoft.Json.JsonProperty("TldStatus")]
         public bool? TldStatus{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

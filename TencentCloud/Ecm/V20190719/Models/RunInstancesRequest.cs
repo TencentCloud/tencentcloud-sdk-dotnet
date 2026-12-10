@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunInstancesRequest : AbstractModel
+    public class RunInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要创建实例的可用区及创建数目及运营商的列表。在单次请求的过程中，单个region下的请求创建实例数上限为100
         /// </summary>
-        [JsonProperty("ZoneInstanceCountISPSet")]
+        [Newtonsoft.Json.JsonProperty("ZoneInstanceCountISPSet")]
         public ZoneInstanceCountISP[] ZoneInstanceCountISPSet{ get; set; }
 
         /// <summary>
         /// 实例登录密码。不同操作系统类型密码复杂度限制不一样，具体如下：
         /// Linux实例密码必须8到30位，至少包括两项[a-z]，[A-Z]、[0-9] 和 [( ) ` ~ ! @ # $ % ^ & - + = | { } [ ] : ; ' , . ? / ]中的特殊符。Windows实例密码必须12到30位，至少包括三项[a-z]，[A-Z]，[0-9] 和 [( ) ` ~ ! @ # $ % ^ & - + = | { } [ ] : ; ' , . ? /]中的特殊符号。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
@@ -42,19 +40,19 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 1.如果未传该参数或者传的值为0，则使用模块下的默认值。
         /// 2.如果未传该参数或者传的值为0且未指定模块，则使用InternetMaxBandwidthIn的值
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 模块ID。如果未传该参数，则必须传ImageId，InstanceType，DataDiskSize，InternetMaxBandwidthOut参数
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// 镜像ID。如果未传该参数或者传的值为空，则使用模块下的默认值
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 如果购买的实例属于不同的地域或运营商，则上述规则在每个地域和运营商内独立计数。
         /// 最多支持60个字符（包含模式串）。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
@@ -75,55 +73,55 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// Windows 实例：名字符长度为[2, 15]，允许字母（不限制大小写）、数字和短横线（-）组成，不支持点号（.），不能全是数字。
         /// 其他类型（Linux 等）实例：字符长度为[2, 60]，允许支持多个点号，点之间为一段，每段允许字母（不限制大小写）、数字和短横线（-）组成。
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 用于保证请求幂等性的字符串。目前为保留参数，请勿使用。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// 增强服务。通过该参数可以指定是否开启云安全、腾讯云可观测平台等服务。若不指定该参数，则默认公共镜像开启腾讯云可观测平台、云安全服务
         /// </summary>
-        [JsonProperty("EnhancedService")]
+        [Newtonsoft.Json.JsonProperty("EnhancedService")]
         public EnhancedService EnhancedService{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
         /// <summary>
         /// 提供给实例使用的用户数据，需要以 base64 方式编码，支持的最大数据大小为 16KB
         /// </summary>
-        [JsonProperty("UserData")]
+        [Newtonsoft.Json.JsonProperty("UserData")]
         public string UserData{ get; set; }
 
         /// <summary>
         /// 机型。如果未传该参数或者传的值为空，则使用模块下的默认值
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 数据盘大小，单位是G。如果未传该参数或者传的值为0，则使用模块下的默认值
         /// </summary>
-        [JsonProperty("DataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DataDiskSize")]
         public long? DataDiskSize{ get; set; }
 
         /// <summary>
         /// 实例所属安全组。该参数可以通过调用 DescribeSecurityGroups 的返回值中的sgId字段来获取。若不指定该参数，则绑定默认安全组。
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 系统盘大小，单位是G。如果未传该参数或者传的值为0，则使用模块下的默认值
         /// </summary>
-        [JsonProperty("SystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskSize")]
         public ulong? SystemDiskSize{ get; set; }
 
         /// <summary>
@@ -131,7 +129,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 1.如果未传该参数或者传的值为0，则使用对应模块的默认值。
         /// 2.如果未传该参数或者传的值为0且未指定模块，则使用InternetMaxBandwidthOut
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthIn")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthIn")]
         public long? InternetMaxBandwidthIn{ get; set; }
 
         /// <summary>
@@ -141,13 +139,13 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 2，按月后付费，单价：xx元/实例/月，仅适用于GNR机型；
         /// 该字段不填时，非GNR机型会默认选择0；GNR机型默认选择2。
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public long? InstanceChargeType{ get; set; }
 
         /// <summary>
         /// 密钥对。
         /// </summary>
-        [JsonProperty("KeyIds")]
+        [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }
 
         /// <summary>
@@ -158,19 +156,19 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 默认取值：FALSE。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KeepImageLogin")]
+        [Newtonsoft.Json.JsonProperty("KeepImageLogin")]
         public string KeepImageLogin{ get; set; }
 
         /// <summary>
         /// 系统盘信息。
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public SystemDisk SystemDisk{ get; set; }
 
         /// <summary>
         /// 数据盘信息。
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DataDisk[] DataDisks{ get; set; }
 
 

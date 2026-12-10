@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWModelNameRoute : AbstractModel
+    public class AIGWModelNameRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型名称和别名列表；对象存在即启用</p>
         /// </summary>
-        [JsonProperty("ModelNames")]
+        [Newtonsoft.Json.JsonProperty("ModelNames")]
         public string[] ModelNames{ get; set; }
 
 

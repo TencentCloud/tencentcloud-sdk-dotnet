@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiAsset : AbstractModel
+    public class ApiAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 请求方法
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// api名称
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// 场景
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// 数据标签
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string[] Label{ get; set; }
 
         /// <summary>
         /// 过去7天是否活跃
         /// </summary>
-        [JsonProperty("Active")]
+        [Newtonsoft.Json.JsonProperty("Active")]
         public bool? Active{ get; set; }
 
         /// <summary>
         /// 最近更新时间
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong? Timestamp{ get; set; }
 
         /// <summary>
         /// api发现时间
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public ulong? InsertTime{ get; set; }
 
         /// <summary>
         /// 资产状态，1:新发现，2，确认中，3，已确认，4，已下线，5，已忽略
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 风险等级，100,200,300对应低中高
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 近30天调用量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否鉴权，1标识是，0表示否
         /// </summary>
-        [JsonProperty("IsAuth")]
+        [Newtonsoft.Json.JsonProperty("IsAuth")]
         public long? IsAuth{ get; set; }
 
         /// <summary>
         /// 如果添加了api入参检测规则，则此id返回值不为0
         /// </summary>
-        [JsonProperty("ApiRequestRuleId")]
+        [Newtonsoft.Json.JsonProperty("ApiRequestRuleId")]
         public long? ApiRequestRuleId{ get; set; }
 
         /// <summary>
         /// 如果添加了api限流规则，则此id返回值不为0
         /// </summary>
-        [JsonProperty("ApiLimitRuleId")]
+        [Newtonsoft.Json.JsonProperty("ApiLimitRuleId")]
         public long? ApiLimitRuleId{ get; set; }
 
         /// <summary>
         /// 对象接入和泛域名接入时，展示host列表
         /// </summary>
-        [JsonProperty("HostList")]
+        [Newtonsoft.Json.JsonProperty("HostList")]
         public string[] HostList{ get; set; }
 
 

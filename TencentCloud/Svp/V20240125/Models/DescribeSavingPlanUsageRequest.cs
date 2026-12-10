@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Svp.V20240125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSavingPlanUsageRequest : AbstractModel
+    public class DescribeSavingPlanUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间，格式yyyy-MM-dd 注：查询范围请勿超过6个月
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// 结束时间，格式yyyy-MM-dd
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// 分页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页数量，最大值为200
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 查询结果数据的时间间隔
         /// </summary>
-        [JsonProperty("TimeInterval")]
+        [Newtonsoft.Json.JsonProperty("TimeInterval")]
         public string TimeInterval{ get; set; }
 
 

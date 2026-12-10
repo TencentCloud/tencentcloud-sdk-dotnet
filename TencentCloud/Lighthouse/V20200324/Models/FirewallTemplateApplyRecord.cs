@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FirewallTemplateApplyRecord : AbstractModel
+    public class FirewallTemplateApplyRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 应用模板的时间。
         /// </summary>
-        [JsonProperty("ApplyTime")]
+        [Newtonsoft.Json.JsonProperty("ApplyTime")]
         public string ApplyTime{ get; set; }
 
         /// <summary>
         /// 模板规则列表。
         /// </summary>
-        [JsonProperty("TemplateRuleSet")]
+        [Newtonsoft.Json.JsonProperty("TemplateRuleSet")]
         public FirewallTemplateRule[] TemplateRuleSet{ get; set; }
 
         /// <summary>
@@ -49,31 +47,31 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// - RUNNING：运行中
         /// - FAILED：失败
         /// </summary>
-        [JsonProperty("ApplyState")]
+        [Newtonsoft.Json.JsonProperty("ApplyState")]
         public string ApplyState{ get; set; }
 
         /// <summary>
         /// 应用成功的实例数量。
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// 应用失败的实例数量。
         /// </summary>
-        [JsonProperty("FailedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCount")]
         public long? FailedCount{ get; set; }
 
         /// <summary>
         /// 正在应用中的实例数量。
         /// </summary>
-        [JsonProperty("RunningCount")]
+        [Newtonsoft.Json.JsonProperty("RunningCount")]
         public long? RunningCount{ get; set; }
 
         /// <summary>
         /// 应用模板的执行细节。
         /// </summary>
-        [JsonProperty("ApplyDetailSet")]
+        [Newtonsoft.Json.JsonProperty("ApplyDetailSet")]
         public FirewallTemplateApplyRecordDetail[] ApplyDetailSet{ get; set; }
 
 

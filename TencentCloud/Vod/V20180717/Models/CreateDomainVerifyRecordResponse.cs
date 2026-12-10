@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDomainVerifyRecordResponse : AbstractModel
+    public class CreateDomainVerifyRecordResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DNS解析信息
         /// </summary>
-        [JsonProperty("DNSVerifyInfo")]
+        [Newtonsoft.Json.JsonProperty("DNSVerifyInfo")]
         public DNSVerifyInfo DNSVerifyInfo{ get; set; }
 
         /// <summary>
         /// 文件验证信息
         /// </summary>
-        [JsonProperty("FileVerifyInfo")]
+        [Newtonsoft.Json.JsonProperty("FileVerifyInfo")]
         public FileVerifyInfo FileVerifyInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

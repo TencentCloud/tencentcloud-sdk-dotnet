@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineUserWeakPasswordConfRequest : AbstractModel
+    public class DescribeBaselineUserWeakPasswordConfRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集团账号场景下的成员账号 Appid 列表。非集团账号或仅查询当前账号时传空。
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

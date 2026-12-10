@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySubnetDHCPRelayRequest : AbstractModel
+    public class ModifySubnetDHCPRelayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 是否开启DHCP Relay
         /// </summary>
-        [JsonProperty("EnableDHCP")]
+        [Newtonsoft.Json.JsonProperty("EnableDHCP")]
         public bool? EnableDHCP{ get; set; }
 
         /// <summary>
         /// DHCP服务器IP
         /// </summary>
-        [JsonProperty("ServerIps")]
+        [Newtonsoft.Json.JsonProperty("ServerIps")]
         public string[] ServerIps{ get; set; }
 
         /// <summary>
         /// 预留IP个数
         /// </summary>
-        [JsonProperty("ReservedIpCount")]
+        [Newtonsoft.Json.JsonProperty("ReservedIpCount")]
         public ulong? ReservedIpCount{ get; set; }
 
 

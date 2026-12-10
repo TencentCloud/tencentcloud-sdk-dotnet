@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoginWhiteInfoRequest : AbstractModel
+    public class ModifyLoginWhiteInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 更新白名单信息实体
         /// </summary>
-        [JsonProperty("HostLoginWhiteObj")]
+        [Newtonsoft.Json.JsonProperty("HostLoginWhiteObj")]
         public UpdateHostLoginWhiteObj HostLoginWhiteObj{ get; set; }
 
 

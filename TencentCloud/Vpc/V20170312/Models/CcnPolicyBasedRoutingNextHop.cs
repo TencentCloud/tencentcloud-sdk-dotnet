@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnPolicyBasedRoutingNextHop : AbstractModel
+    public class CcnPolicyBasedRoutingNextHop : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略路由下一跳ID
         /// </summary>
-        [JsonProperty("PolicyBasedRoutingNextHopId")]
+        [Newtonsoft.Json.JsonProperty("PolicyBasedRoutingNextHopId")]
         public string PolicyBasedRoutingNextHopId{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 下一跳地域
         /// </summary>
-        [JsonProperty("NextHopRegion")]
+        [Newtonsoft.Json.JsonProperty("NextHopRegion")]
         public string NextHopRegion{ get; set; }
 
         /// <summary>
         /// 关联实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 状态(ENABLE/DISABLE)
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 关联实例类型[VPC,DIRECTCONNECT,VPNGW]
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 下一跳资源类型[HAVIP,GWLB_ENDPOINT]
         /// </summary>
-        [JsonProperty("NextHopResourceType")]
+        [Newtonsoft.Json.JsonProperty("NextHopResourceType")]
         public string NextHopResourceType{ get; set; }
 
         /// <summary>
         /// 下一跳资源ID
         /// </summary>
-        [JsonProperty("NextHopResourceId")]
+        [Newtonsoft.Json.JsonProperty("NextHopResourceId")]
         public string NextHopResourceId{ get; set; }
 
         /// <summary>
         /// 下一跳资源ip
         /// </summary>
-        [JsonProperty("NextHopIp")]
+        [Newtonsoft.Json.JsonProperty("NextHopIp")]
         public string NextHopIp{ get; set; }
 
         /// <summary>
         /// 0
         /// </summary>
-        [JsonProperty("PolicyBasedRoutingRulesCount")]
+        [Newtonsoft.Json.JsonProperty("PolicyBasedRoutingRulesCount")]
         public long? PolicyBasedRoutingRulesCount{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployCertificateRecordRetryRequest : AbstractModel
+    public class DeployCertificateRecordRetryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待重试部署记录ID，通过DeployCertificateInstance获得
         /// </summary>
-        [JsonProperty("DeployRecordId")]
+        [Newtonsoft.Json.JsonProperty("DeployRecordId")]
         public long? DeployRecordId{ get; set; }
 
         /// <summary>
         /// 待重试部署记录详情ID，通过DescribeHostDeployRecordDetail获得
         /// </summary>
-        [JsonProperty("DeployRecordDetailId")]
+        [Newtonsoft.Json.JsonProperty("DeployRecordDetailId")]
         public long? DeployRecordDetailId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSitesRequest : AbstractModel
+    public class CreateSitesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点的url列表
         /// </summary>
-        [JsonProperty("Urls")]
+        [Newtonsoft.Json.JsonProperty("Urls")]
         public string[] Urls{ get; set; }
 
         /// <summary>
         /// 访问网站的客户端标识
         /// </summary>
-        [JsonProperty("UserAgent")]
+        [Newtonsoft.Json.JsonProperty("UserAgent")]
         public string UserAgent{ get; set; }
 
 

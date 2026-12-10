@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListCatalogNamesRequest : AbstractModel
+    public class ListCatalogNamesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>workspace唯一id，必填</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>最大结果条数，可选，默认10</p>
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public string MaxResults{ get; set; }
 
         /// <summary>
         /// <p>分页token信息(base64编码，包含offset、snapshotId等)</p>
         /// </summary>
-        [JsonProperty("PageToken")]
+        [Newtonsoft.Json.JsonProperty("PageToken")]
         public string PageToken{ get; set; }
 
         /// <summary>
         /// <p>catalog类型，参考CatalogType(当前支持：TABLE、MODEL、VOLUME)，可选，不填默认查询所有类型</p>
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public string[] Types{ get; set; }
 
         /// <summary>
         /// <p>数据目录来源筛选，取值参考CatalogSourceEnum(METALAKE/CONNECTION/SETATS)</p>
         /// </summary>
-        [JsonProperty("CatalogSources")]
+        [Newtonsoft.Json.JsonProperty("CatalogSources")]
         public string[] CatalogSources{ get; set; }
 
         /// <summary>
         /// 数据源连接ID，可选。传入后仅返回该数据源下的 catalog/database；不传则不做过滤，返回全部数据。
         /// </summary>
-        [JsonProperty("ConnectionId")]
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
         public string ConnectionId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAddonRequest : AbstractModel
+    public class DescribeAddonRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，请从容器服务控制台集群列表中获取（https://console.cloud.tencent.com/tke2/cluster）。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// addon名称（不传时会返回集群下全部的addon）
         /// </summary>
-        [JsonProperty("AddonName")]
+        [Newtonsoft.Json.JsonProperty("AddonName")]
         public string AddonName{ get; set; }
 
 

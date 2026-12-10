@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnAssociatedInstance : AbstractModel
+    public class CcnAssociatedInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>实例类型</p>
         /// </summary>
-        [JsonProperty("InsType")]
+        [Newtonsoft.Json.JsonProperty("InsType")]
         public string InsType{ get; set; }
 
         /// <summary>
         /// <p>实例的网段列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CidrLst")]
+        [Newtonsoft.Json.JsonProperty("CidrLst")]
         public string[] CidrLst{ get; set; }
 
         /// <summary>
         /// <p>实例所属地域</p>
         /// </summary>
-        [JsonProperty("InstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
         public string InstanceRegion{ get; set; }
 
         /// <summary>
         /// <p>是否跨账号</p>
         /// </summary>
-        [JsonProperty("IsCrossInstance")]
+        [Newtonsoft.Json.JsonProperty("IsCrossInstance")]
         public ulong? IsCrossInstance{ get; set; }
 
 

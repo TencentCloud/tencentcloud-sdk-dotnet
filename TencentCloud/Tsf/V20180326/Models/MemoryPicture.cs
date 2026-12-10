@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MemoryPicture : AbstractModel
+    public class MemoryPicture : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内存最大值
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public CurvePoint[] Max{ get; set; }
 
         /// <summary>
         /// 已用内存大小
         /// </summary>
-        [JsonProperty("Used")]
+        [Newtonsoft.Json.JsonProperty("Used")]
         public CurvePoint[] Used{ get; set; }
 
         /// <summary>
         /// 系统分配内存大小
         /// </summary>
-        [JsonProperty("Committed")]
+        [Newtonsoft.Json.JsonProperty("Committed")]
         public CurvePoint[] Committed{ get; set; }
 
 

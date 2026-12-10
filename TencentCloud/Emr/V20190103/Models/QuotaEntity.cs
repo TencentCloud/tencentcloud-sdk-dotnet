@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuotaEntity : AbstractModel
+    public class QuotaEntity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 已使用配额
         /// </summary>
-        [JsonProperty("UsedQuota")]
+        [Newtonsoft.Json.JsonProperty("UsedQuota")]
         public long? UsedQuota{ get; set; }
 
         /// <summary>
         /// 剩余配额
         /// </summary>
-        [JsonProperty("RemainingQuota")]
+        [Newtonsoft.Json.JsonProperty("RemainingQuota")]
         public long? RemainingQuota{ get; set; }
 
         /// <summary>
         /// 总配额
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public long? TotalQuota{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

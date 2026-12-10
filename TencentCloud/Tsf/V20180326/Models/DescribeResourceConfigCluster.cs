@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceConfigCluster : AbstractModel
+    public class DescribeResourceConfigCluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回给前端的控制信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public DescribeResourceConfigClusterContainer Container{ get; set; }
 
 

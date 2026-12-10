@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TestModelInputModalitiesResponse : AbstractModel
+    public class TestModelInputModalitiesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>探测的模型</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>该模型确认支持的输入模态列表</p><p>枚举值：</p><ul><li>text： 支持文本输入</li><li>image： 支持图像输入</li><li>file： 支持文件输入（当前仅支持pdf）</li><li>video： 支持视频输入</li></ul><p>收到上游大模型对于输入模态的响应即为“确认支持”</p>
         /// </summary>
-        [JsonProperty("SupportedModalities")]
+        [Newtonsoft.Json.JsonProperty("SupportedModalities")]
         public string[] SupportedModalities{ get; set; }
 
         /// <summary>
         /// <p>每个待探测模态的详细请求结果</p>
         /// </summary>
-        [JsonProperty("ProbeDetails")]
+        [Newtonsoft.Json.JsonProperty("ProbeDetails")]
         public ModalityProbeDetail[] ProbeDetails{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

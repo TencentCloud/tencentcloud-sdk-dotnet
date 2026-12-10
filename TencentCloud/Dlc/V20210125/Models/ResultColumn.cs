@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResultColumn : AbstractModel
+    public class ResultColumn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>列名。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>列数据类型（如 int / string）。</p>
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public string DataType{ get; set; }
 
         /// <summary>
         /// <p>列注释。</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>是否可为 NULL。</p>
         /// </summary>
-        [JsonProperty("Nullable")]
+        [Newtonsoft.Json.JsonProperty("Nullable")]
         public bool? Nullable{ get; set; }
 
 

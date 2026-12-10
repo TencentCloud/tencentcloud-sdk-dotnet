@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDiagnoseSettingsResponse : AbstractModel
+    public class GetDiagnoseSettingsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 智能运维诊断项和元信息
         /// </summary>
-        [JsonProperty("DiagnoseJobMetas")]
+        [Newtonsoft.Json.JsonProperty("DiagnoseJobMetas")]
         public DiagnoseJobMeta[] DiagnoseJobMetas{ get; set; }
 
         /// <summary>
         /// 0：开启智能运维；-1：关闭智能运维
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 智能运维每天定时巡检时间
         /// </summary>
-        [JsonProperty("CronTime")]
+        [Newtonsoft.Json.JsonProperty("CronTime")]
         public string CronTime{ get; set; }
 
         /// <summary>
         /// 智能运维当天已手动触发诊断次数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 智能运维每天最大可手动触发次数
         /// </summary>
-        [JsonProperty("MaxCount")]
+        [Newtonsoft.Json.JsonProperty("MaxCount")]
         public long? MaxCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

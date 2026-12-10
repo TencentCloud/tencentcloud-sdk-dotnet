@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamItemDetail : AbstractModel
+    public class ParamItemDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前值</p>
         /// </summary>
-        [JsonProperty("CurrentValue")]
+        [Newtonsoft.Json.JsonProperty("CurrentValue")]
         public string CurrentValue{ get; set; }
 
         /// <summary>
         /// <p>默认值</p>
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
         /// <summary>
         /// <p>参数的可选枚举值。如果为非枚举值，则为空</p>
         /// </summary>
-        [JsonProperty("EnumValue")]
+        [Newtonsoft.Json.JsonProperty("EnumValue")]
         public string[] EnumValue{ get; set; }
 
         /// <summary>
         /// <p>1：全局参数，0：非全局参数</p>
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public long? IsGlobal{ get; set; }
 
         /// <summary>
         /// <p>最大值</p>
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public string Max{ get; set; }
 
         /// <summary>
         /// <p>最小值</p>
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public string Min{ get; set; }
 
         /// <summary>
         /// <p>修改参数后，是否需要重启数据库以使参数生效。0-不需要重启，1-需要重启。</p>
         /// </summary>
-        [JsonProperty("NeedReboot")]
+        [Newtonsoft.Json.JsonProperty("NeedReboot")]
         public long? NeedReboot{ get; set; }
 
         /// <summary>
         /// <p>参数名称</p>
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// <p>参数类型：integer，enum，float，string，func</p>
         /// </summary>
-        [JsonProperty("ParamType")]
+        [Newtonsoft.Json.JsonProperty("ParamType")]
         public string ParamType{ get; set; }
 
         /// <summary>
         /// <p>参数是否可修改</p>
         /// </summary>
-        [JsonProperty("ModifiableInfo")]
+        [Newtonsoft.Json.JsonProperty("ModifiableInfo")]
         public ModifiableInfo ModifiableInfo{ get; set; }
 
         /// <summary>
         /// <p>参数描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>类型是否为公式</p>
         /// </summary>
-        [JsonProperty("IsFunc")]
+        [Newtonsoft.Json.JsonProperty("IsFunc")]
         public bool? IsFunc{ get; set; }
 
         /// <summary>
         /// <p>参数配置公式</p>
         /// </summary>
-        [JsonProperty("Func")]
+        [Newtonsoft.Json.JsonProperty("Func")]
         public string Func{ get; set; }
 
         /// <summary>
         /// <p>支持公式的参数的默认公式样式</p>
         /// </summary>
-        [JsonProperty("FuncPattern")]
+        [Newtonsoft.Json.JsonProperty("FuncPattern")]
         public string FuncPattern{ get; set; }
 
 

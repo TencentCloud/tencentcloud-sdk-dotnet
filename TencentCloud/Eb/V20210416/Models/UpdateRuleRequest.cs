@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRuleRequest : AbstractModel
+    public class UpdateRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 事件集ID
         /// </summary>
-        [JsonProperty("EventBusId")]
+        [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }
 
         /// <summary>
         /// 使能开关。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// 事件规则描述，只能包含数字、中英文及常用标点符号，不超过200个字符
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 参考：[事件模式](https://cloud.tencent.com/document/product/1359/56084)
         /// </summary>
-        [JsonProperty("EventPattern")]
+        [Newtonsoft.Json.JsonProperty("EventPattern")]
         public string EventPattern{ get; set; }
 
         /// <summary>
         /// 事件规则名称，只能包含字母、中文、数字、下划线、连字符，以字母/中文开头，以数字、字母或中文结尾，2~60个字符
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
 

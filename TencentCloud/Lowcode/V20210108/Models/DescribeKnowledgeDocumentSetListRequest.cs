@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKnowledgeDocumentSetListRequest : AbstractModel
+    public class DescribeKnowledgeDocumentSetListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 知识库标识
         /// </summary>
-        [JsonProperty("CollectionView")]
+        [Newtonsoft.Json.JsonProperty("CollectionView")]
         public string CollectionView{ get; set; }
 
         /// <summary>
         /// 查询条件
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public PageQuery Query{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulTopRequest : AbstractModel
+    public class DescribeVulTopRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞风险服务器top，1-100
         /// </summary>
-        [JsonProperty("Top")]
+        [Newtonsoft.Json.JsonProperty("Top")]
         public ulong? Top{ get; set; }
 
         /// <summary>
         /// 1:web-cms 漏洞，2.应用漏洞 4: Linux软件漏洞 5: windows系统漏洞 6:应急漏洞，不填或者填0时返回 1，2，4，5 的总统计数据
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public ulong? VulCategory{ get; set; }
 
         /// <summary>
         /// 是否仅统计重点关注漏洞 1=仅统计重点关注漏洞, 0=统计全部漏洞
         /// </summary>
-        [JsonProperty("IsFollowVul")]
+        [Newtonsoft.Json.JsonProperty("IsFollowVul")]
         public ulong? IsFollowVul{ get; set; }
 
 

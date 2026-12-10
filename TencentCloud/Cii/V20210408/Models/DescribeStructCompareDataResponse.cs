@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStructCompareDataResponse : AbstractModel
+    public class DescribeStructCompareDataResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 保单号
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// 主任务号
         /// </summary>
-        [JsonProperty("MainTaskId")]
+        [Newtonsoft.Json.JsonProperty("MainTaskId")]
         public string MainTaskId{ get; set; }
 
         /// <summary>
         /// 客户号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public string CustomerId{ get; set; }
 
         /// <summary>
         /// 客户姓名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomerName")]
+        [Newtonsoft.Json.JsonProperty("CustomerName")]
         public string CustomerName{ get; set; }
 
         /// <summary>
         /// 复核时间
         /// </summary>
-        [JsonProperty("ReviewTime")]
+        [Newtonsoft.Json.JsonProperty("ReviewTime")]
         public string ReviewTime{ get; set; }
 
         /// <summary>
         /// 算法识别结果
         /// </summary>
-        [JsonProperty("MachineResult")]
+        [Newtonsoft.Json.JsonProperty("MachineResult")]
         public string MachineResult{ get; set; }
 
         /// <summary>
         /// 人工复核结果
         /// </summary>
-        [JsonProperty("ManualResult")]
+        [Newtonsoft.Json.JsonProperty("ManualResult")]
         public string ManualResult{ get; set; }
 
         /// <summary>
         /// 结构化对比指标数据
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public CompareMetricsData Metrics{ get; set; }
 
         /// <summary>
         /// 新增项
         /// </summary>
-        [JsonProperty("NewItems")]
+        [Newtonsoft.Json.JsonProperty("NewItems")]
         public string NewItems{ get; set; }
 
         /// <summary>
         /// 修改项
         /// </summary>
-        [JsonProperty("ModifyItems")]
+        [Newtonsoft.Json.JsonProperty("ModifyItems")]
         public string ModifyItems{ get; set; }
 
         /// <summary>
         /// 子任务号
         /// </summary>
-        [JsonProperty("SubTaskId")]
+        [Newtonsoft.Json.JsonProperty("SubTaskId")]
         public string SubTaskId{ get; set; }
 
         /// <summary>
         /// 所有的子任务
         /// </summary>
-        [JsonProperty("AllTasks")]
+        [Newtonsoft.Json.JsonProperty("AllTasks")]
         public ReviewDataTaskInfo[] AllTasks{ get; set; }
 
         /// <summary>
         /// 任务类型
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

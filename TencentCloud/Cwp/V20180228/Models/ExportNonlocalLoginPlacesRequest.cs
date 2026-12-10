@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportNonlocalLoginPlacesRequest : AbstractModel
+    public class ExportNonlocalLoginPlacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <li>Status - int - 是否必填：否 - 状态筛选1:正常登录；2：异地登录</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

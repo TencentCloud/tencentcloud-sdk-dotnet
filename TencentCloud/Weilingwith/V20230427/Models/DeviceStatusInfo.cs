@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceStatusInfo : AbstractModel
+    public class DeviceStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("WID")]
+        [Newtonsoft.Json.JsonProperty("WID")]
         public string WID{ get; set; }
 
         /// <summary>
         /// 设备状态（online=normal+fault、offline）
         /// </summary>
-        [JsonProperty("DeviceStatus")]
+        [Newtonsoft.Json.JsonProperty("DeviceStatus")]
         public string DeviceStatus{ get; set; }
 
         /// <summary>
         /// 设备状态更新时间
         /// </summary>
-        [JsonProperty("DeviceStatusUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("DeviceStatusUpdateTime")]
         public string DeviceStatusUpdateTime{ get; set; }
 
         /// <summary>
         /// 设备业务状态（normal、fault、offline）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 推流状态。推流中-true，未推流-false
         /// </summary>
-        [JsonProperty("IsAlive")]
+        [Newtonsoft.Json.JsonProperty("IsAlive")]
         public bool? IsAlive{ get; set; }
 
 

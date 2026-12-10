@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewRow : AbstractModel
+    public class OverviewRow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表名字
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// 读请求次数
         /// </summary>
-        [JsonProperty("ReadRequestCount")]
+        [Newtonsoft.Json.JsonProperty("ReadRequestCount")]
         public float? ReadRequestCount{ get; set; }
 
         /// <summary>
         /// 写请求次数
         /// </summary>
-        [JsonProperty("WriteRequestCount")]
+        [Newtonsoft.Json.JsonProperty("WriteRequestCount")]
         public float? WriteRequestCount{ get; set; }
 
         /// <summary>
         /// 当前memstore的size
         /// </summary>
-        [JsonProperty("MemstoreSize")]
+        [Newtonsoft.Json.JsonProperty("MemstoreSize")]
         public float? MemstoreSize{ get; set; }
 
         /// <summary>
         /// 当前region中StroreFile的size
         /// </summary>
-        [JsonProperty("StoreFileSize")]
+        [Newtonsoft.Json.JsonProperty("StoreFileSize")]
         public float? StoreFileSize{ get; set; }
 
         /// <summary>
         /// regions，点击可跳转
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// StoreFile数量
         /// </summary>
-        [JsonProperty("StoreFileNum")]
+        [Newtonsoft.Json.JsonProperty("StoreFileNum")]
         public float? StoreFileNum{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PageQuery : AbstractModel
+    public class PageQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件id数组，表示要查询的文件的所有 ID，支持批量查询，数组元素范围[1,20]。
         /// </summary>
-        [JsonProperty("DocumentSetId")]
+        [Newtonsoft.Json.JsonProperty("DocumentSetId")]
         public string[] DocumentSetId{ get; set; }
 
         /// <summary>
         /// 表示要查询的文档名称，支持批量查询，数组元素范围[1,20]。
         /// </summary>
-        [JsonProperty("DocumentSetName")]
+        [Newtonsoft.Json.JsonProperty("DocumentSetName")]
         public string[] DocumentSetName{ get; set; }
 
         /// <summary>
         /// 取值范围：[1,16384]
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Lowcode.V20210108.Models
         /// 计算公式：offset=limit*(page-1)。
         /// 例如：当 limit = 10，page = 2 时，分页偏移量 offset = 10 * (2 - 1) = 10，表示从查询结果的第 11 条记录开始返回数据。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 设置后，其他字段为空值
         /// </summary>
-        [JsonProperty("OutputFields")]
+        [Newtonsoft.Json.JsonProperty("OutputFields")]
         public string[] OutputFields{ get; set; }
 
         /// <summary>
         /// 使用创建 CollectionView 指定的 Filter 索引的字段设置查询过滤表达式。
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
 

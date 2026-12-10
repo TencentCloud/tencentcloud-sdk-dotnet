@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageStrategy : AbstractModel
+    public class StorageStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储类型。目前仅支持 "system" - DBS 内置存储。默认值为 "system"。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// "SSE-COS" - 内置加密存储;
         /// 当该参数用作入参时，默认值为 "UnEncrypted"。
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public string Encryption{ get; set; }
 
         /// <summary>
         /// 日志保留时间，单位为天。取值范围为[7, 3650]，默认值为 30。
         /// </summary>
-        [JsonProperty("BackupRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("BackupRetentionPeriod")]
         public long? BackupRetentionPeriod{ get; set; }
 
 

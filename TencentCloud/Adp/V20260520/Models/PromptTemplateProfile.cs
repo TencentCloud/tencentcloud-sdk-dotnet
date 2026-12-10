@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PromptTemplateProfile : AbstractModel
+    public class PromptTemplateProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分类</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public PromptTemplateCategory Category{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>模板名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>提示词模板ID</p>
         /// </summary>
-        [JsonProperty("PromptTemplateId")]
+        [Newtonsoft.Json.JsonProperty("PromptTemplateId")]
         public string PromptTemplateId{ get; set; }
 
         /// <summary>
         /// <p>模板类型。1-预置模板, 2-自定义模板</p>
         /// </summary>
-        [JsonProperty("PromptTemplateType")]
+        [Newtonsoft.Json.JsonProperty("PromptTemplateType")]
         public long? PromptTemplateType{ get; set; }
 
         /// <summary>
         /// <p>空间ID</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>审计信息</p>
         /// </summary>
-        [JsonProperty("Audit")]
+        [Newtonsoft.Json.JsonProperty("Audit")]
         public Audit Audit{ get; set; }
 
 

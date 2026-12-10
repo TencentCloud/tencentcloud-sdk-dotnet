@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIncidentBacktrackingRequest : AbstractModel
+    public class CreateIncidentBacktrackingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机安全quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBCustomDisasterRecoverGroupQuotaResponse : AbstractModel
+    public class DescribeDBCustomDisasterRecoverGroupQuotaResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>可创建置放群组数量的上限</p>
         /// </summary>
-        [JsonProperty("GroupQuota")]
+        [Newtonsoft.Json.JsonProperty("GroupQuota")]
         public long? GroupQuota{ get; set; }
 
         /// <summary>
         /// <p>已经创建的置放群组数量</p>
         /// </summary>
-        [JsonProperty("CurrentNum")]
+        [Newtonsoft.Json.JsonProperty("CurrentNum")]
         public long? CurrentNum{ get; set; }
 
         /// <summary>
         /// <p>物理机类型置放群组内节点的配额数</p>
         /// </summary>
-        [JsonProperty("NodeInHostGroupQuota")]
+        [Newtonsoft.Json.JsonProperty("NodeInHostGroupQuota")]
         public long? NodeInHostGroupQuota{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

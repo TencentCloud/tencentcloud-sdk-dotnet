@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationOutput : AbstractModel
+    public class EvaluationOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输出配置的类型，例如<br>&quot;&quot;: CFS<br>&quot;PUBLIC_DATA_SOURCE&quot;: 数据源<br>&quot;GOOSEFSX&quot;: GooseFSx<br>&quot;COS&quot;: COS</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>相关输出底层配置的ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>相关输出底层配置的路径</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>当Type填COS时，填写本字段</p>
         /// </summary>
-        [JsonProperty("CosPathInfo")]
+        [Newtonsoft.Json.JsonProperty("CosPathInfo")]
         public CosPathInfo CosPathInfo{ get; set; }
 
         /// <summary>
         /// <p>GooseFS配置</p>
         /// </summary>
-        [JsonProperty("GooseFSSource")]
+        [Newtonsoft.Json.JsonProperty("GooseFSSource")]
         public GooseFS GooseFSSource{ get; set; }
 
         /// <summary>
         /// GooseFSx 配置
         /// </summary>
-        [JsonProperty("GooseFSx")]
+        [Newtonsoft.Json.JsonProperty("GooseFSx")]
         public GooseFSx GooseFSx{ get; set; }
 
         /// <summary>
         /// GooseFSx 客户端集群 ID，输出到公有数据源且底层为 GooseFSx 时填写
         /// </summary>
-        [JsonProperty("GooseFSxClientClusterId")]
+        [Newtonsoft.Json.JsonProperty("GooseFSxClientClusterId")]
         public string GooseFSxClientClusterId{ get; set; }
 
 

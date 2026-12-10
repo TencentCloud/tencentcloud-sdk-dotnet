@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskEncryptInfo : AbstractModel
+    public class DiskEncryptInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>加密类型</p><p>枚举值：</p><ul><li>CUSTOMER_KMS： 客户自定义的KMS密钥信息</li><li>TENCENT_KEY： 使用腾讯云自动创建的KMS密钥信息</li></ul>
         /// </summary>
-        [JsonProperty("EncryptType")]
+        [Newtonsoft.Json.JsonProperty("EncryptType")]
         public string EncryptType{ get; set; }
 
         /// <summary>
         /// <p>KMS 根密钥ID</p>
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
         /// <p>KMS密钥地域</p>
         /// </summary>
-        [JsonProperty("KmsRegion")]
+        [Newtonsoft.Json.JsonProperty("KmsRegion")]
         public string KmsRegion{ get; set; }
 
         /// <summary>
         /// <p>KMS 根密钥 key 名</p>
         /// </summary>
-        [JsonProperty("KmsKeyName")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyName")]
         public string KmsKeyName{ get; set; }
 
 

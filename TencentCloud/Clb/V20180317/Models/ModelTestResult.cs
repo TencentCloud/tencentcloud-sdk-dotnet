@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelTestResult : AbstractModel
+    public class ModelTestResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>健康状况</p><p>枚举值：</p><ul><li>Success： 健康</li><li>Error： 不健康</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>错误信息</p>
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public ProviderTestConnectionErrorInfo ErrorInfo{ get; set; }
 
         /// <summary>
         /// <p>探测请求</p>
         /// </summary>
-        [JsonProperty("TestConnectionRequest")]
+        [Newtonsoft.Json.JsonProperty("TestConnectionRequest")]
         public TestConnectionRequestInfo TestConnectionRequest{ get; set; }
 
 

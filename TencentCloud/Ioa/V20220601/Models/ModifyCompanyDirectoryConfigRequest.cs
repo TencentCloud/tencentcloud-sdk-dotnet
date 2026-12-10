@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCompanyDirectoryConfigRequest : AbstractModel
+    public class ModifyCompanyDirectoryConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业目录类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>企业目录名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>使用 JSON 字符串表示的配置信息</p><p>调用此接口前，需要先调用DescribeCompanyDirectoryConfig获取完整的配置，然后对里面需要更新的配置进行修改，请求的时候必须传完整配置，否则可能导致配置缺失出现错误。如果是脱敏的信息，保持原样的脱敏格式提交，如果和脱敏格式不一致，会认为是新的配置值更新原有配置</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// <p>是否开启定时同步</p>
         /// </summary>
-        [JsonProperty("SyncEnable")]
+        [Newtonsoft.Json.JsonProperty("SyncEnable")]
         public bool? SyncEnable{ get; set; }
 
         /// <summary>
         /// <p>定时同步的策略，枚举值：支持每4小时（4hours）/每日定时（daily）/每周定时（weekly）</p>
         /// </summary>
-        [JsonProperty("SyncPolicy")]
+        [Newtonsoft.Json.JsonProperty("SyncPolicy")]
         public string SyncPolicy{ get; set; }
 
         /// <summary>
         /// <p>JSON 字符串，针对不同类型的同步策略，提取对应不同的值</p>
         /// </summary>
-        [JsonProperty("SyncPolicyParams")]
+        [Newtonsoft.Json.JsonProperty("SyncPolicyParams")]
         public string SyncPolicyParams{ get; set; }
 
         /// <summary>
         /// <p>是否同步创建认证源</p>
         /// </summary>
-        [JsonProperty("CreateAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("CreateAuthConfig")]
         public bool? CreateAuthConfig{ get; set; }
 
         /// <summary>
         /// <p>是否在登录页展示</p>
         /// </summary>
-        [JsonProperty("DisplayOnLoginPage")]
+        [Newtonsoft.Json.JsonProperty("DisplayOnLoginPage")]
         public bool? DisplayOnLoginPage{ get; set; }
 
         /// <summary>
         /// <p>企业目录 ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>名称多语言</p>
         /// </summary>
-        [JsonProperty("NameI18n")]
+        [Newtonsoft.Json.JsonProperty("NameI18n")]
         public I18nString[] NameI18n{ get; set; }
 
 

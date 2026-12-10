@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TEHDConfigForUpdate : AbstractModel
+    public class TEHDConfigForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,14 +29,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 不填代表不修改。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 视频码率上限，不填代表不修改。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxVideoBitrate")]
+        [Newtonsoft.Json.JsonProperty("MaxVideoBitrate")]
         public long? MaxVideoBitrate{ get; set; }
 
 

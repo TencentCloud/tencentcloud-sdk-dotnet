@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApproverRestriction : AbstractModel
+    public class ApproverRestriction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定签署人名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 指定签署人手机号，11位数字
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 指定签署人证件类型，ID_CARD-身份证
         /// </summary>
-        [JsonProperty("IdCardType")]
+        [Newtonsoft.Json.JsonProperty("IdCardType")]
         public string IdCardType{ get; set; }
 
         /// <summary>
         /// 指定签署人证件号码，字母大写
         /// </summary>
-        [JsonProperty("IdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("IdCardNumber")]
         public string IdCardNumber{ get; set; }
 
 

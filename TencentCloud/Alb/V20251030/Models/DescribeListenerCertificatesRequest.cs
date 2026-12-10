@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListenerCertificatesRequest : AbstractModel
+    public class DescribeListenerCertificatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书类型。取值：CA或SVR（服务器证书）。
         /// </summary>
-        [JsonProperty("CertificateType")]
+        [Newtonsoft.Json.JsonProperty("CertificateType")]
         public string CertificateType{ get; set; }
 
         /// <summary>
         /// 监听器 ID，格式为 lst- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 本次读取的最大数据记录数量。取值: 1~100。默认值: 20。
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 第一次查询和没有下一次查询时，均无需填写。
         /// 如果有下一次查询，取值为上一次 API 调用返回的 NextToken 值。
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
 

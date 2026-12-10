@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatSubnetInfo : AbstractModel
+    public class NatSubnetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子网名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// NAT子网类型，其中0表示绑定部分IP的NAT子网，1表示绑定全部IP的NAT子网，2表示绑定网关方式的NAT子网
         /// </summary>
-        [JsonProperty("SubnetNatType")]
+        [Newtonsoft.Json.JsonProperty("SubnetNatType")]
         public ulong? SubnetNatType{ get; set; }
 
         /// <summary>
         /// 子网网段
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
 

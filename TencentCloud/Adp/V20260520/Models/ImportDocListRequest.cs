@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportDocListRequest : AbstractModel
+    public class ImportDocListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待导入文档列表（数量：1~20）</p>
         /// </summary>
-        [JsonProperty("DocList")]
+        [Newtonsoft.Json.JsonProperty("DocList")]
         public DocImportSpec[] DocList{ get; set; }
 
         /// <summary>
         /// <p>知识库 ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
 

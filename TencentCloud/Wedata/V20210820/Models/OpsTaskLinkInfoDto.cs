@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpsTaskLinkInfoDto : AbstractModel
+    public class OpsTaskLinkInfoDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 下游任务id
         /// </summary>
-        [JsonProperty("TaskTo")]
+        [Newtonsoft.Json.JsonProperty("TaskTo")]
         public string TaskTo{ get; set; }
 
         /// <summary>
         /// 上游任务id
         /// </summary>
-        [JsonProperty("TaskFrom")]
+        [Newtonsoft.Json.JsonProperty("TaskFrom")]
         public string TaskFrom{ get; set; }
 
         /// <summary>
         /// 依赖边类型 1、“real_real”表示任务->任务；2、"virtual_real" 跨工作流任务->任务
         /// </summary>
-        [JsonProperty("LinkType")]
+        [Newtonsoft.Json.JsonProperty("LinkType")]
         public string LinkType{ get; set; }
 
         /// <summary>
         /// 依赖边id
         /// </summary>
-        [JsonProperty("LinkId")]
+        [Newtonsoft.Json.JsonProperty("LinkId")]
         public string LinkId{ get; set; }
 
         /// <summary>
         /// 为了区分新增的循环依赖新增的类型。默认是normal，循环依赖则是circulate
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LinkStyle")]
+        [Newtonsoft.Json.JsonProperty("LinkStyle")]
         public string LinkStyle{ get; set; }
 
 

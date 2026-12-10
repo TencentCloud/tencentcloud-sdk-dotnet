@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserAutonomyProfileRequest : AbstractModel
+    public class DescribeUserAutonomyProfileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置类型，为需要配置的功能枚举值，目前包含一下枚举值：AutonomyGlobal（自治功能全局配置）、RedisAutoScaleUp（Redis自治扩容配置）。
         /// </summary>
-        [JsonProperty("ProfileType")]
+        [Newtonsoft.Json.JsonProperty("ProfileType")]
         public string ProfileType{ get; set; }
 
         /// <summary>
         /// 实列ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 服务产品类型，支持值包括： "redis" - 云数据库 Redis。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

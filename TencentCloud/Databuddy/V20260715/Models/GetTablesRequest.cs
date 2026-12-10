@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTablesRequest : AbstractModel
+    public class GetTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>调用时所在workspace唯一id，必填</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>表的全名列表，格式为 catalogName.schemaName.tableName，必填，至少1条，最大20条</p>
         /// </summary>
-        [JsonProperty("FullNames")]
+        [Newtonsoft.Json.JsonProperty("FullNames")]
         public string[] FullNames{ get; set; }
 
         /// <summary>
         /// <p>数据获取选项，可选，控制是否返回权限信息及按权限过滤</p>
         /// </summary>
-        [JsonProperty("FetchOption")]
+        [Newtonsoft.Json.JsonProperty("FetchOption")]
         public FetchOption FetchOption{ get; set; }
 
         /// <summary>
         /// <p>数据源连接ID，可选（融合版新增字段）。非空→走分析版路径，要求所有FullNames属于同一catalog（分析版额外约束）；空/缺省→走专业版TcLake路径。通过ListConnections接口获取</p>
         /// </summary>
-        [JsonProperty("ConnectionId")]
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
         public string ConnectionId{ get; set; }
 
         /// <summary>
         /// <p>数据目录来源，可选（Setats融合新增字段）。取值：METALAKE（专业版tclake）/ CONNECTION（分析版Linked Catalog）/ SETATS（Setats元数据）。路由优先级：显式非空CatalogSource &gt; 非空ConnectionId（视为CONNECTION）&gt; 默认METALAKE；CatalogSource非空时ConnectionId将被忽略。</p>
         /// </summary>
-        [JsonProperty("CatalogSource")]
+        [Newtonsoft.Json.JsonProperty("CatalogSource")]
         public string CatalogSource{ get; set; }
 
 

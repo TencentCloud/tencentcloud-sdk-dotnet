@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceConfigDO : AbstractModel
+    public class InstanceConfigDO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否自动创建主题
         /// </summary>
-        [JsonProperty("AutoCreateTopicsEnable")]
+        [Newtonsoft.Json.JsonProperty("AutoCreateTopicsEnable")]
         public bool? AutoCreateTopicsEnable{ get; set; }
 
         /// <summary>
         /// 分区数
         /// </summary>
-        [JsonProperty("DefaultNumPartitions")]
+        [Newtonsoft.Json.JsonProperty("DefaultNumPartitions")]
         public long? DefaultNumPartitions{ get; set; }
 
         /// <summary>
         /// 默认的复制Factor
         /// </summary>
-        [JsonProperty("DefaultReplicationFactor")]
+        [Newtonsoft.Json.JsonProperty("DefaultReplicationFactor")]
         public long? DefaultReplicationFactor{ get; set; }
 
 

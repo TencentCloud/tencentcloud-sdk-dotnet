@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Component : AbstractModel
+    public class Component : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 云镜客户端唯一Uuid。
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 主机内网IP。
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// 主机名。
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 组件版本号。
         /// </summary>
-        [JsonProperty("ComponentVersion")]
+        [Newtonsoft.Json.JsonProperty("ComponentVersion")]
         public string ComponentVersion{ get; set; }
 
         /// <summary>
@@ -59,19 +57,19 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>SYSTEM：系统组件</li>
         /// <li>WEB：Web组件</li>
         /// </summary>
-        [JsonProperty("ComponentType")]
+        [Newtonsoft.Json.JsonProperty("ComponentType")]
         public string ComponentType{ get; set; }
 
         /// <summary>
         /// 组件名称。
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
         /// 组件检测更新时间。
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

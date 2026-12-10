@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateModelRouterGuardrailsRequest : AbstractModel
+    public class AssociateModelRouterGuardrailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待关联的 Guardrail 防护配置列表。</p><p>当前最多支持 1 个元素。每个元素必须填写 InstanceId、ServiceId；Type 和 InputCheckDepth 为选填，不传时分别使用默认值 WAF 和 5。本结构不包含 GuardrailId，关联成功后由系统生成。</p>
         /// </summary>
-        [JsonProperty("Guardrails")]
+        [Newtonsoft.Json.JsonProperty("Guardrails")]
         public AssociateGuardrailConfig[] Guardrails{ get; set; }
 
         /// <summary>
         /// <p>模型路由实例 ID。</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HearingItem : AbstractModel
+    public class HearingItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 项目原文
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public PhysicalBaseItem Item{ get; set; }
 
         /// <summary>
         /// 方位
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public PhysicalBaseItem Location{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public PhysicalBaseItem Result{ get; set; }
 
 

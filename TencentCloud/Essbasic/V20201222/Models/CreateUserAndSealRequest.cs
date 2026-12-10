@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserAndSealRequest : AbstractModel
+    public class CreateUserAndSealRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 第三方平台唯一标识，要求应用内OpenId唯一
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         public string OpenId{ get; set; }
 
         /// <summary>
         /// 用户姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -48,43 +46,43 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 5. HOUSEHOLD_REGISTER - 户口本
         /// 6. TEMP_ID_CARD - 临时居民身份证
         /// </summary>
-        [JsonProperty("IdCardType")]
+        [Newtonsoft.Json.JsonProperty("IdCardType")]
         public string IdCardType{ get; set; }
 
         /// <summary>
         /// 用户证件号
         /// </summary>
-        [JsonProperty("IdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("IdCardNumber")]
         public string IdCardNumber{ get; set; }
 
         /// <summary>
         /// 请求生成个人印章的客户端IP
         /// </summary>
-        [JsonProperty("SourceIp")]
+        [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
         /// 用户手机号码，不要求唯一
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 用户邮箱，不要求唯一
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 默认印章名称
         /// </summary>
-        [JsonProperty("SealName")]
+        [Newtonsoft.Json.JsonProperty("SealName")]
         public string SealName{ get; set; }
 
         /// <summary>
         /// 是否以OpenId作为UserId (为true时将直接以OpenId生成腾讯电子签平台的UserId)
         /// </summary>
-        [JsonProperty("UseOpenId")]
+        [Newtonsoft.Json.JsonProperty("UseOpenId")]
         public bool? UseOpenId{ get; set; }
 
 

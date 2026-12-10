@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLivePadTemplateRequest : AbstractModel
+    public class DescribeLivePadTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板id。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public ulong? TemplateId{ get; set; }
 
 

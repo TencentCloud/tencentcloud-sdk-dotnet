@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnhancedService : AbstractModel
+    public class EnhancedService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开启云安全服务。若不指定该参数，则默认开启云安全服务。
         /// </summary>
-        [JsonProperty("SecurityService")]
+        [Newtonsoft.Json.JsonProperty("SecurityService")]
         public RunSecurityServiceEnabled SecurityService{ get; set; }
 
         /// <summary>
         /// 开启云监控服务。若不指定该参数，则默认开启云监控服务。
         /// </summary>
-        [JsonProperty("MonitorService")]
+        [Newtonsoft.Json.JsonProperty("MonitorService")]
         public RunMonitorServiceEnabled MonitorService{ get; set; }
 
         /// <summary>
         /// 开启云自动化助手服务（TencentCloud Automation Tools，TAT）。若不指定该参数，则公共镜像默认开启云自动化助手服务，其他镜像默认不开启云自动化助手服务。
         /// </summary>
-        [JsonProperty("AutomationService")]
+        [Newtonsoft.Json.JsonProperty("AutomationService")]
         public RunAutomationServiceEnabled AutomationService{ get; set; }
 
 

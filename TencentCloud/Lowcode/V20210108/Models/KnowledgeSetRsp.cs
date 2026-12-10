@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeSetRsp : AbstractModel
+    public class KnowledgeSetRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 知识库列表
         /// </summary>
-        [JsonProperty("KnowledgeSets")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeSets")]
         public KnowledgeSet[] KnowledgeSets{ get; set; }
 
 

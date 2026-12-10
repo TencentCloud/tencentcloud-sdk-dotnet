@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElementPropertyRes : AbstractModel
+    public class ElementPropertyRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 建筑id
         /// </summary>
-        [JsonProperty("BuildingId")]
+        [Newtonsoft.Json.JsonProperty("BuildingId")]
         public string BuildingId{ get; set; }
 
         /// <summary>
         /// 构件id
         /// </summary>
-        [JsonProperty("ElementId")]
+        [Newtonsoft.Json.JsonProperty("ElementId")]
         public string ElementId{ get; set; }
 
         /// <summary>
         /// 构件属性集合
         /// </summary>
-        [JsonProperty("PropertySet")]
+        [Newtonsoft.Json.JsonProperty("PropertySet")]
         public ElementProperty[] PropertySet{ get; set; }
 
         /// <summary>
         /// 构件地理坐标
         /// </summary>
-        [JsonProperty("Coordinates")]
+        [Newtonsoft.Json.JsonProperty("Coordinates")]
         public ElementCoordinates Coordinates{ get; set; }
 
         /// <summary>
         /// 构件偏移量
         /// </summary>
-        [JsonProperty("Translate")]
+        [Newtonsoft.Json.JsonProperty("Translate")]
         public ElementTranslate Translate{ get; set; }
 
         /// <summary>
         /// 构件名称
         /// </summary>
-        [JsonProperty("ElementName")]
+        [Newtonsoft.Json.JsonProperty("ElementName")]
         public string ElementName{ get; set; }
 
         /// <summary>
         /// 构件类型代码
         /// </summary>
-        [JsonProperty("EntityTypeCode")]
+        [Newtonsoft.Json.JsonProperty("EntityTypeCode")]
         public string EntityTypeCode{ get; set; }
 
         /// <summary>
         /// 构件类型名称
         /// </summary>
-        [JsonProperty("EntityTypeName")]
+        [Newtonsoft.Json.JsonProperty("EntityTypeName")]
         public string EntityTypeName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UebaRule : AbstractModel
+    public class UebaRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0:系统策略
         /// 1:自定义策略
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
@@ -52,55 +50,55 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 3:高危
         /// 4:严重
         /// </summary>
-        [JsonProperty("RuleLevel")]
+        [Newtonsoft.Json.JsonProperty("RuleLevel")]
         public long? RuleLevel{ get; set; }
 
         /// <summary>
         /// 策略内容
         /// </summary>
-        [JsonProperty("RuleContent")]
+        [Newtonsoft.Json.JsonProperty("RuleContent")]
         public string RuleContent{ get; set; }
 
         /// <summary>
         /// 策略开关
         /// </summary>
-        [JsonProperty("RuleStatus")]
+        [Newtonsoft.Json.JsonProperty("RuleStatus")]
         public bool? RuleStatus{ get; set; }
 
         /// <summary>
         /// 命中次数
         /// </summary>
-        [JsonProperty("HitCount")]
+        [Newtonsoft.Json.JsonProperty("HitCount")]
         public ulong? HitCount{ get; set; }
 
         /// <summary>
         /// 所属账号Appid
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public string AppID{ get; set; }
 
         /// <summary>
         /// 多账号，成员ID
         /// </summary>
-        [JsonProperty("MemberID")]
+        [Newtonsoft.Json.JsonProperty("MemberID")]
         public string MemberID{ get; set; }
 
         /// <summary>
         /// Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 昵称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 自定义规则具体内容
         /// </summary>
-        [JsonProperty("CustomRuleDetail")]
+        [Newtonsoft.Json.JsonProperty("CustomRuleDetail")]
         public UebaCustomRule CustomRuleDetail{ get; set; }
 
         /// <summary>
@@ -108,7 +106,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 腾讯云：0
         /// aws：1
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
 

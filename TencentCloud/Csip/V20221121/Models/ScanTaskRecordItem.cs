@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanTaskRecordItem : AbstractModel
+    public class ScanTaskRecordItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskID")]
+        [Newtonsoft.Json.JsonProperty("TaskID")]
         public string TaskID{ get; set; }
 
         /// <summary>
-        /// <p>任务状态</p>
+        /// <p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务运行中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>任务进度</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// <p>消耗配额</p>
         /// </summary>
-        [JsonProperty("CostQuota")]
+        [Newtonsoft.Json.JsonProperty("CostQuota")]
         public ulong? CostQuota{ get; set; }
 
         /// <summary>
         /// <p>任务创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>任务结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
-        /// <p>任务来源</p>
+        /// <p>任务来源</p><p>枚举值：</p><ul><li>cspm_cron： 周期检测任务</li><li>cspm_manual： 手动检测任务</li><li>cspm_increment_asset： 增量资产检测任务</li></ul>
         /// </summary>
-        [JsonProperty("TaskSource")]
+        [Newtonsoft.Json.JsonProperty("TaskSource")]
         public string TaskSource{ get; set; }
 
 

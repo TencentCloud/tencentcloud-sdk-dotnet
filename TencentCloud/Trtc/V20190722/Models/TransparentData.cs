@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransparentData : AbstractModel
+    public class TransparentData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>透传给客户端的信息</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
 

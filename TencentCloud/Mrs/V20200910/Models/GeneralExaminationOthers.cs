@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralExaminationOthers : AbstractModel
+    public class GeneralExaminationOthers : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 面容与表情
         /// </summary>
-        [JsonProperty("Countenance")]
+        [Newtonsoft.Json.JsonProperty("Countenance")]
         public KeyValueItem Countenance{ get; set; }
 
         /// <summary>
         /// 精神状态
         /// </summary>
-        [JsonProperty("MentalStatus")]
+        [Newtonsoft.Json.JsonProperty("MentalStatus")]
         public KeyValueItem MentalStatus{ get; set; }
 
         /// <summary>
         /// 发育及营养状况
         /// </summary>
-        [JsonProperty("DevelopmentCondition")]
+        [Newtonsoft.Json.JsonProperty("DevelopmentCondition")]
         public KeyValueItem DevelopmentCondition{ get; set; }
 
         /// <summary>
         /// 记忆力
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public KeyValueItem Memory{ get; set; }
 
         /// <summary>
         /// 臀围
         /// </summary>
-        [JsonProperty("Hipline")]
+        [Newtonsoft.Json.JsonProperty("Hipline")]
         public ValueUnitItem Hipline{ get; set; }
 
         /// <summary>
         /// 腰臀比
         /// </summary>
-        [JsonProperty("WaistHipRatio")]
+        [Newtonsoft.Json.JsonProperty("WaistHipRatio")]
         public ValueUnitItem WaistHipRatio{ get; set; }
 
         /// <summary>
         /// 生活嗜好
         /// </summary>
-        [JsonProperty("Addiction")]
+        [Newtonsoft.Json.JsonProperty("Addiction")]
         public KeyValueItem Addiction{ get; set; }
 
         /// <summary>
         /// 生活能力评定
         /// </summary>
-        [JsonProperty("AbilityOfLifeADL")]
+        [Newtonsoft.Json.JsonProperty("AbilityOfLifeADL")]
         public KeyValueItem AbilityOfLifeADL{ get; set; }
 
         /// <summary>
         /// 一般检查其他
         /// </summary>
-        [JsonProperty("Others")]
+        [Newtonsoft.Json.JsonProperty("Others")]
         public KeyValueItem[] Others{ get; set; }
 
         /// <summary>
         /// 胸围
         /// </summary>
-        [JsonProperty("ChestCircumference")]
+        [Newtonsoft.Json.JsonProperty("ChestCircumference")]
         public ChestCircumferenceItem ChestCircumference{ get; set; }
 
 

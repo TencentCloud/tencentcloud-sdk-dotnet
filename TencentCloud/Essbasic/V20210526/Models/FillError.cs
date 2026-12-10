@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FillError : AbstractModel
+    public class FillError : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 为签署方经办人在签署合同中的参与方ID，与控件绑定，是控件的归属方，ID为32位字符串。与入参中补充的签署人角色ID对应，批量补充部分失败返回对应的错误信息。
         /// </summary>
-        [JsonProperty("RecipientId")]
+        [Newtonsoft.Json.JsonProperty("RecipientId")]
         public string RecipientId{ get; set; }
 
         /// <summary>
         /// 补充失败错误说明
         /// </summary>
-        [JsonProperty("ErrMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrMessage")]
         public string ErrMessage{ get; set; }
 
         /// <summary>
         /// 合同流程ID，为32位字符串。	
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
 

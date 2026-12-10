@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListWorkspacesRequest : AbstractModel
+    public class ListWorkspacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID精确匹配</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>工作空间名称模糊匹配</p>
         /// </summary>
-        [JsonProperty("WorkspaceKeyword")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceKeyword")]
         public string WorkspaceKeyword{ get; set; }
 
         /// <summary>
         /// <p>工作空间状态过滤（多选）：0=未指定 1=创建中 2=创建失败 3=正常运行中 4=已删除</p>
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public long?[] StatusList{ get; set; }
 
         /// <summary>
         /// <p>多字段排序，如 [{Name: 'CreateTime', Direction: 'Desc'}]；传入单个即单字段排序，默认按创建时间降序</p>
         /// </summary>
-        [JsonProperty("OrderBys")]
+        [Newtonsoft.Json.JsonProperty("OrderBys")]
         public OrderBy[] OrderBys{ get; set; }
 
         /// <summary>
         /// <p>页码，从1开始，默认1</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页大小，默认10，最小10，最大100</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>工作空间地域过滤（多选），如 ap-guangzhou</p>
         /// </summary>
-        [JsonProperty("WorkspaceRegion")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceRegion")]
         public string[] WorkspaceRegion{ get; set; }
 
         /// <summary>
         /// <p>创建者UIN过滤（多选）</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string[] Creator{ get; set; }
 
 

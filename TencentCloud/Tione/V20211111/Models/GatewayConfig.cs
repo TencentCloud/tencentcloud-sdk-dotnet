@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GatewayConfig : AbstractModel
+    public class GatewayConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关类型
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// 网关调度算法：轮询、一致性哈希等
         /// </summary>
-        [JsonProperty("SchedulingAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("SchedulingAlgorithm")]
         public string SchedulingAlgorithm{ get; set; }
 
         /// <summary>
         /// 一致性哈希使用的Header字段名
         /// </summary>
-        [JsonProperty("HashHeaderKey")]
+        [Newtonsoft.Json.JsonProperty("HashHeaderKey")]
         public string HashHeaderKey{ get; set; }
 
 

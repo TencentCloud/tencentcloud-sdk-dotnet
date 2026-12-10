@@ -17,103 +17,108 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkSpaceSetItem : AbstractModel
+    public class WorkSpaceSetItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 工作空间 SerialId
+        /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("SerialId")]
+        [Newtonsoft.Json.JsonProperty("SerialId")]
         public string SerialId{ get; set; }
 
         /// <summary>
-        /// 用户 APPID
+        /// <p>用户 APPID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
-        /// 主账号 UIN
+        /// <p>主账号 UIN</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
-        /// 创建者 UIN
+        /// <p>创建者 UIN</p>
         /// </summary>
-        [JsonProperty("CreatorUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUin")]
         public string CreatorUin{ get; set; }
 
         /// <summary>
-        /// 工作空间名称
+        /// <p>工作空间名称</p>
         /// </summary>
-        [JsonProperty("WorkSpaceName")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceName")]
         public string WorkSpaceName{ get; set; }
 
         /// <summary>
-        /// 区域
+        /// <p>区域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// 创建时间
+        /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 更新时间
+        /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
-        /// 1 未初始化 2 可用  -1 已删除
+        /// <p>1 未初始化 2 可用  -1 已删除</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
-        /// 工作空间描述
+        /// <p>工作空间描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 工作空间包含集群信息
+        /// <p>工作空间包含集群信息</p>
         /// </summary>
-        [JsonProperty("ClusterGroupSetItem")]
+        [Newtonsoft.Json.JsonProperty("ClusterGroupSetItem")]
         public ClusterGroupSetItem[] ClusterGroupSetItem{ get; set; }
 
         /// <summary>
-        /// 工作空间角色的信息
+        /// <p>工作空间角色的信息</p>
         /// </summary>
-        [JsonProperty("RoleAuth")]
+        [Newtonsoft.Json.JsonProperty("RoleAuth")]
         public RoleAuth[] RoleAuth{ get; set; }
 
         /// <summary>
-        /// 工作空间成员数量
+        /// <p>工作空间成员数量</p>
         /// </summary>
-        [JsonProperty("RoleAuthCount")]
+        [Newtonsoft.Json.JsonProperty("RoleAuthCount")]
         public long? RoleAuthCount{ get; set; }
 
         /// <summary>
-        /// 工作空间 SerialId
+        /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
-        /// 1
+        /// <p>1</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobsCount")]
+        [Newtonsoft.Json.JsonProperty("JobsCount")]
         public long? JobsCount{ get; set; }
+
+        /// <summary>
+        /// <p>空间标签</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Tags")]
+        public Tag[] Tags{ get; set; }
 
 
         /// <summary>
@@ -136,6 +141,7 @@ namespace TencentCloud.Oceanus.V20190422.Models
             this.SetParamSimple(map, prefix + "RoleAuthCount", this.RoleAuthCount);
             this.SetParamSimple(map, prefix + "WorkSpaceId", this.WorkSpaceId);
             this.SetParamSimple(map, prefix + "JobsCount", this.JobsCount);
+            this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
         }
     }
 }

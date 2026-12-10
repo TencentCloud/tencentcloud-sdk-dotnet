@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LuckyDrawEvent : AbstractModel
+    public class LuckyDrawEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>营销活动ID</p>
         /// </summary>
-        [JsonProperty("PromotionId")]
+        [Newtonsoft.Json.JsonProperty("PromotionId")]
         public string PromotionId{ get; set; }
 
         /// <summary>
         /// <p>营销活动名称</p>
         /// </summary>
-        [JsonProperty("PromotionName")]
+        [Newtonsoft.Json.JsonProperty("PromotionName")]
         public string PromotionName{ get; set; }
 
         /// <summary>
         /// <p>营销活动描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// <p>邀请人ID</p>
+        /// <p>邀请人ID。客户系统中的用户ID。</p>
         /// </summary>
-        [JsonProperty("InviterUserId")]
+        [Newtonsoft.Json.JsonProperty("InviterUserId")]
         public string InviterUserId{ get; set; }
 
         /// <summary>
         /// <p>抽奖次数</p><p>单位：次数</p>
         /// </summary>
-        [JsonProperty("LuckyDrawCount")]
+        [Newtonsoft.Json.JsonProperty("LuckyDrawCount")]
         public long? LuckyDrawCount{ get; set; }
 
         /// <summary>
         /// <p>抽奖类型</p>
         /// </summary>
-        [JsonProperty("LuckyDrawType")]
+        [Newtonsoft.Json.JsonProperty("LuckyDrawType")]
         public string LuckyDrawType{ get; set; }
 
         /// <summary>
         /// <p>与RCE约定的定制化信息，为K:V 格式的对象数组，示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

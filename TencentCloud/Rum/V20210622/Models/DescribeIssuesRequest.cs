@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIssuesRequest : AbstractModel
+    public class DescribeIssuesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>开始时间，Unix 毫秒时间戳</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间，Unix 毫秒时间戳</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>环境过滤，如 prod、test</p>
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
         /// <p>Issue 类型过滤，可选值：native_crash、js_error、event_loop_block</p>
         /// </summary>
-        [JsonProperty("IssueTypes")]
+        [Newtonsoft.Json.JsonProperty("IssueTypes")]
         public string[] IssueTypes{ get; set; }
 
         /// <summary>
         /// <p>状态过滤，可选值：Unresolved、Resolved、Ignored、Regressed</p>
         /// </summary>
-        [JsonProperty("Statuses")]
+        [Newtonsoft.Json.JsonProperty("Statuses")]
         public string[] Statuses{ get; set; }
 
         /// <summary>
         /// <p>Issue 标题或错误关键字模糊搜索</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>扩展过滤器 JSON 字符串；白名单字段包括 app_version、country、province、city、device_type、browser、os、isp、referrer、user_type、platform、normalized_page_url、event_type、issue_id、environment、process_type</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public string Filters{ get; set; }
 
         /// <summary>
         /// <p>排序字段，可选值：last_seen、first_seen、event_count、affected_users</p>
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public string SortBy{ get; set; }
 
         /// <summary>
         /// <p>排序方向，可选值：asc、desc</p>
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
         /// <summary>
         /// <p>页码，默认 1</p>
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// <p>分页大小，默认 20，范围 1~100</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

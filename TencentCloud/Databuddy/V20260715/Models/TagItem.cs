@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagItem : AbstractModel
+    public class TagItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签主键ID
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public string TagId{ get; set; }
 
         /// <summary>
         /// 标签名称
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 标签描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 工作空间：all-跨工作空间，其他值-工作空间隔离
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// 管控状态；枚举值：1-UNCONTROLLED:未管控，2-SYSTEM_CONTROLLED:系统定义已管控，3-CUSTOMER_CONTROLLED:用户自定义已管控
         /// </summary>
-        [JsonProperty("Control")]
+        [Newtonsoft.Json.JsonProperty("Control")]
         public long? Control{ get; set; }
 
         /// <summary>
         /// 创建人腾讯云子账号UIN
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// 最后修改人腾讯云子账号UIN
         /// </summary>
-        [JsonProperty("UpdateUserUin")]
+        [Newtonsoft.Json.JsonProperty("UpdateUserUin")]
         public string UpdateUserUin{ get; set; }
 
         /// <summary>
         /// 创建时间（毫秒时间戳）
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间（毫秒时间戳）
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 标签值列表；TagType=4（脱敏标签）时可为空
         /// </summary>
-        [JsonProperty("TagValues")]
+        [Newtonsoft.Json.JsonProperty("TagValues")]
         public TagValueItem[] TagValues{ get; set; }
 
         /// <summary>
         /// 标签类型；枚举值：1-GOVERNANCE_LABEL:治理标签，2-CUSTOM_LABEL:自定义标签，3-PROPERTY_LABEL:属性标签，4-DESENSITIZATION_LABEL:脱敏标签
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 标签来源类型：1-系统，2-自定义
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }
 
         /// <summary>
         /// 安全规范类型（仅Type=4有效）；枚举值：PII/GDPR/HIPAA/PCI-DSS/CCPA/PDPA
         /// </summary>
-        [JsonProperty("SecurityTypes")]
+        [Newtonsoft.Json.JsonProperty("SecurityTypes")]
         public string[] SecurityTypes{ get; set; }
 
         /// <summary>
         /// 关联的脱敏策略简要信息（仅Type=4时回填）
         /// </summary>
-        [JsonProperty("MaskPolicy")]
+        [Newtonsoft.Json.JsonProperty("MaskPolicy")]
         public TagMaskPolicyBrief MaskPolicy{ get; set; }
 
 

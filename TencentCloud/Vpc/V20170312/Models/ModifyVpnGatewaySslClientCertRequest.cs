@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpnGatewaySslClientCertRequest : AbstractModel
+    public class ModifyVpnGatewaySslClientCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SSL-VPN-CLIENT 实例ID列表。
         /// </summary>
-        [JsonProperty("SslVpnClientIds")]
+        [Newtonsoft.Json.JsonProperty("SslVpnClientIds")]
         public string[] SslVpnClientIds{ get; set; }
 
 

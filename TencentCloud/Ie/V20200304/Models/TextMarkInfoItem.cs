@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextMarkInfoItem : AbstractModel
+    public class TextMarkInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文字内容。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 文字水印X坐标。
         /// </summary>
-        [JsonProperty("PosX")]
+        [Newtonsoft.Json.JsonProperty("PosX")]
         public long? PosX{ get; set; }
 
         /// <summary>
         /// 文字水印Y坐标。
         /// </summary>
-        [JsonProperty("PosY")]
+        [Newtonsoft.Json.JsonProperty("PosY")]
         public long? PosY{ get; set; }
 
         /// <summary>
         /// 文字大小
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public long? FontSize{ get; set; }
 
         /// <summary>
         /// 字体，可选项：hei,song，simkai,arial；默认hei(黑体）。
         /// </summary>
-        [JsonProperty("FontFile")]
+        [Newtonsoft.Json.JsonProperty("FontFile")]
         public string FontFile{ get; set; }
 
         /// <summary>
         /// 字体颜色，颜色见附录，不填默认black。
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
         /// 文字透明度，可选值0-1。0：不透明，1：全透明。默认为0
         /// </summary>
-        [JsonProperty("FontAlpha")]
+        [Newtonsoft.Json.JsonProperty("FontAlpha")]
         public float? FontAlpha{ get; set; }
 
 

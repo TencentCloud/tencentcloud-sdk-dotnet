@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineDetectOverviewResponse : AbstractModel
+    public class DescribeBaselineDetectOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测服务器数
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// 检测项
         /// </summary>
-        [JsonProperty("ItemCount")]
+        [Newtonsoft.Json.JsonProperty("ItemCount")]
         public long? ItemCount{ get; set; }
 
         /// <summary>
         /// 检测策略项
         /// </summary>
-        [JsonProperty("PolicyCount")]
+        [Newtonsoft.Json.JsonProperty("PolicyCount")]
         public long? PolicyCount{ get; set; }
 
         /// <summary>
         /// 通过率*100%
         /// </summary>
-        [JsonProperty("PassRate")]
+        [Newtonsoft.Json.JsonProperty("PassRate")]
         public long? PassRate{ get; set; }
 
         /// <summary>
         /// 最近一次检测通过个数
         /// </summary>
-        [JsonProperty("LatestPassCount")]
+        [Newtonsoft.Json.JsonProperty("LatestPassCount")]
         public long? LatestPassCount{ get; set; }
 
         /// <summary>
         /// 最近一次检测未通过个数
         /// </summary>
-        [JsonProperty("LatestNotPassCount")]
+        [Newtonsoft.Json.JsonProperty("LatestNotPassCount")]
         public long? LatestNotPassCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

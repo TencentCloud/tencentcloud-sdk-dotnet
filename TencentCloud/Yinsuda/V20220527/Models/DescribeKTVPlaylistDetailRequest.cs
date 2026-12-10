@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKTVPlaylistDetailRequest : AbstractModel
+    public class DescribeKTVPlaylistDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 用户标识。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 歌单 Id。
         /// </summary>
-        [JsonProperty("PlaylistId")]
+        [Newtonsoft.Json.JsonProperty("PlaylistId")]
         public string PlaylistId{ get; set; }
 
         /// <summary>
         /// 滚动标记。
         /// </summary>
-        [JsonProperty("ScrollToken")]
+        [Newtonsoft.Json.JsonProperty("ScrollToken")]
         public string ScrollToken{ get; set; }
 
         /// <summary>
         /// 返回条数，默认：20，最大：50。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -59,14 +57,14 @@ namespace TencentCloud.Yinsuda.V20220527.Models
         /// <li>Play：可播；</li>
         /// <li>Sing：可唱。</li>
         /// </summary>
-        [JsonProperty("RightFilters")]
+        [Newtonsoft.Json.JsonProperty("RightFilters")]
         public string[] RightFilters{ get; set; }
 
         /// <summary>
         /// 播放场景。默认为Chat
         /// <li>Live：直播</li><li>Chat：语聊</li>
         /// </summary>
-        [JsonProperty("PlayScene")]
+        [Newtonsoft.Json.JsonProperty("PlayScene")]
         public string PlayScene{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Yinsuda.V20220527.Models
         /// <li>Lyrics：含有歌词；</li>
         /// <li>Midi：含有音高线。</li>
         /// </summary>
-        [JsonProperty("MaterialFilters")]
+        [Newtonsoft.Json.JsonProperty("MaterialFilters")]
         public string[] MaterialFilters{ get; set; }
 
 

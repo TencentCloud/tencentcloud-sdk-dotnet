@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternetAddressDetail : AbstractModel
+    public class InternetAddressDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 互联网地址ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 互联网网络地址
         /// </summary>
-        [JsonProperty("Subnet")]
+        [Newtonsoft.Json.JsonProperty("Subnet")]
         public string Subnet{ get; set; }
 
         /// <summary>
         /// 网络地址掩码长度
         /// </summary>
-        [JsonProperty("MaskLen")]
+        [Newtonsoft.Json.JsonProperty("MaskLen")]
         public long? MaskLen{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Dc.V20180410.Models
         /// 2:移动
         /// 3:联通
         /// </summary>
-        [JsonProperty("AddrType")]
+        [Newtonsoft.Json.JsonProperty("AddrType")]
         public long? AddrType{ get; set; }
 
         /// <summary>
@@ -56,49 +54,49 @@ namespace TencentCloud.Dc.V20180410.Models
         /// 1:已停用
         /// 2:已退还
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 申请时间
         /// </summary>
-        [JsonProperty("ApplyTime")]
+        [Newtonsoft.Json.JsonProperty("ApplyTime")]
         public string ApplyTime{ get; set; }
 
         /// <summary>
         /// 停用时间
         /// </summary>
-        [JsonProperty("StopTime")]
+        [Newtonsoft.Json.JsonProperty("StopTime")]
         public string StopTime{ get; set; }
 
         /// <summary>
         /// 退还时间
         /// </summary>
-        [JsonProperty("ReleaseTime")]
+        [Newtonsoft.Json.JsonProperty("ReleaseTime")]
         public string ReleaseTime{ get; set; }
 
         /// <summary>
         /// 地域信息
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 0:IPv4 1:IPv6
         /// </summary>
-        [JsonProperty("AddrProto")]
+        [Newtonsoft.Json.JsonProperty("AddrProto")]
         public long? AddrProto{ get; set; }
 
         /// <summary>
         /// 释放状态的IP地址保留的天数
         /// </summary>
-        [JsonProperty("ReserveTime")]
+        [Newtonsoft.Json.JsonProperty("ReserveTime")]
         public long? ReserveTime{ get; set; }
 
 

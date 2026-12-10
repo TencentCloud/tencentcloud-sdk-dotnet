@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceChannelData : AbstractModel
+    public class DescribeDeviceChannelData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备 ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 通道 ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// 通道编码
         /// </summary>
-        [JsonProperty("ChannelCode")]
+        [Newtonsoft.Json.JsonProperty("ChannelCode")]
         public string ChannelCode{ get; set; }
 
         /// <summary>
         /// 通道名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 流状态（0:未传输,1:传输中）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 是否可控 Ptz（0:不可控,1:可控）
         /// </summary>
-        [JsonProperty("PTZType")]
+        [Newtonsoft.Json.JsonProperty("PTZType")]
         public long? PTZType{ get; set; }
 
         /// <summary>
         /// 通道厂商
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// 通道支持分辨率（分辨率列表由‘/’隔开，国标协议样例（6/3），自定义样例（12800960/640480））
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// 通道在离线状态（0:离线,1:在线）
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// 所在地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOtaVersionsRequest : AbstractModel
+    public class DescribeOtaVersionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页数量，0<取值范围<=100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 产品ID，为空时查询客户所有产品的版本信息
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 版本号，支持模糊匹配
         /// </summary>
-        [JsonProperty("OtaVersion")]
+        [Newtonsoft.Json.JsonProperty("OtaVersion")]
         public string OtaVersion{ get; set; }
 
         /// <summary>
         /// 版本类型 1未发布 2测试发布 3正式发布 4禁用
         /// </summary>
-        [JsonProperty("PubStatus")]
+        [Newtonsoft.Json.JsonProperty("PubStatus")]
         public ulong? PubStatus{ get; set; }
 
 

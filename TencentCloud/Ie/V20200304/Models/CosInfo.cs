@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosInfo : AbstractModel
+    public class CosInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cos 区域值。例如：ap-beijing。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// cos 存储桶，格式为BuketName-AppId。例如：test-123456。
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 对于写表示目录，例如：/test； 
         /// 对于读表示文件路径，例如：/test/test.mp4。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// cos 授权信息，不填默认为公有权限。
         /// </summary>
-        [JsonProperty("CosAuthMode")]
+        [Newtonsoft.Json.JsonProperty("CosAuthMode")]
         public CosAuthMode CosAuthMode{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetRequestStatusRequest : AbstractModel
+    public class GetRequestStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 函数名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 需要查询状态的请求 id
         /// </summary>
-        [JsonProperty("FunctionRequestId")]
+        [Newtonsoft.Json.JsonProperty("FunctionRequestId")]
         public string FunctionRequestId{ get; set; }
 
         /// <summary>
         /// 函数的所在的命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 查询的开始时间，例如：2017-05-16 20:00:00，不填默认为当前时间 - 15min
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 查询的结束时间，例如：2017-05-16 20:59:59。StartTime 为空时，EndTime 默认为当前时间；StartTime 有值时，需要同时传 EndTime。EndTime 需要晚于 StartTime。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

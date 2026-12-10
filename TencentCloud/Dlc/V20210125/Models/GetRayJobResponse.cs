@@ -17,209 +17,207 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetRayJobResponse : AbstractModel
+    public class GetRayJobResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>所属集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>所属资源分区ID</p>
         /// </summary>
-        [JsonProperty("ResourcePartitionId")]
+        [Newtonsoft.Json.JsonProperty("ResourcePartitionId")]
         public string ResourcePartitionId{ get; set; }
 
         /// <summary>
         /// <p>默认资源分区名称</p>
         /// </summary>
-        [JsonProperty("ResourcePartitionName")]
+        [Newtonsoft.Json.JsonProperty("ResourcePartitionName")]
         public string ResourcePartitionName{ get; set; }
 
         /// <summary>
         /// <p>所属队列名称</p>
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// <p>所属队列别名</p>
         /// </summary>
-        [JsonProperty("QueueAlias")]
+        [Newtonsoft.Json.JsonProperty("QueueAlias")]
         public string QueueAlias{ get; set; }
 
         /// <summary>
         /// <p>Ray Submission ID</p>
         /// </summary>
-        [JsonProperty("SubmissionId")]
+        [Newtonsoft.Json.JsonProperty("SubmissionId")]
         public string SubmissionId{ get; set; }
 
         /// <summary>
         /// <p>任务状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>入口命令</p>
         /// </summary>
-        [JsonProperty("Entrypoint")]
+        [Newtonsoft.Json.JsonProperty("Entrypoint")]
         public string Entrypoint{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// <p>应用ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>用户主账号UIN</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>创建账号</p>
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// <p>子用户名称（由聚合层通过 CAM 接口回填）</p>
         /// </summary>
-        [JsonProperty("SubAccountName")]
+        [Newtonsoft.Json.JsonProperty("SubAccountName")]
         public string SubAccountName{ get; set; }
 
         /// <summary>
         /// <p>历史记录链接</p>
         /// </summary>
-        [JsonProperty("HistoryUrl")]
+        [Newtonsoft.Json.JsonProperty("HistoryUrl")]
         public string HistoryUrl{ get; set; }
 
         /// <summary>
         /// <p>运行时间(ms)</p>
         /// </summary>
-        [JsonProperty("RunningTime")]
+        [Newtonsoft.Json.JsonProperty("RunningTime")]
         public long? RunningTime{ get; set; }
 
         /// <summary>
         /// <p>完成时间</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public ulong? FinishTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>失败原因/错误信息</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>运行时环境配置(JSON)</p>
         /// </summary>
-        [JsonProperty("RuntimeEnv")]
+        [Newtonsoft.Json.JsonProperty("RuntimeEnv")]
         public string RuntimeEnv{ get; set; }
 
         /// <summary>
         /// <p>镜像地址</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>资源配置(JSON)</p>
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public string ResourceConfig{ get; set; }
 
         /// <summary>
         /// <p>存储卷和挂载卷配置(JSON)</p>
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// <p>镜像拉取策略</p>
         /// </summary>
-        [JsonProperty("ImagePullPolicy")]
+        [Newtonsoft.Json.JsonProperty("ImagePullPolicy")]
         public string ImagePullPolicy{ get; set; }
 
         /// <summary>
         /// <p>弹性伸缩配置(JSON)</p>
         /// </summary>
-        [JsonProperty("AutoscalerOptions")]
+        [Newtonsoft.Json.JsonProperty("AutoscalerOptions")]
         public string AutoscalerOptions{ get; set; }
 
         /// <summary>
         /// <p>来源配置ID</p>
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public string SpecId{ get; set; }
 
         /// <summary>
         /// <p>来源配置名称</p>
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// <p>高级参数，JSON 字符串（透传到 Neutrino）</p>
         /// </summary>
-        [JsonProperty("AdvancedOptions")]
+        [Newtonsoft.Json.JsonProperty("AdvancedOptions")]
         public string AdvancedOptions{ get; set; }
 
         /// <summary>
         /// <p>作业优先级（1-9，数字越大优先级越高）</p>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// <p>标签列表（TagKey-TagValue），用于将资源与腾讯云标签系统中的标签绑定</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>业务来源标识（调用上下文，长度上限 64，禁止控制字符）</p>
         /// </summary>
-        [JsonProperty("JobSource")]
+        [Newtonsoft.Json.JsonProperty("JobSource")]
         public string JobSource{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

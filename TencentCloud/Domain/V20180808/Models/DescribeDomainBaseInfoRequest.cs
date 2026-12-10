@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDomainBaseInfoRequest : AbstractModel
+    public class DescribeDomainBaseInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// 可通过[DescribeDomainNameList](https://cloud.tencent.com/document/api/242/48941)接口获取
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

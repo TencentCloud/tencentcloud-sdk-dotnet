@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateMonitor : AbstractModel
+    public class TemplateMonitor : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// pk
         /// </summary>
-        [JsonProperty("MonitorId")]
+        [Newtonsoft.Json.JsonProperty("MonitorId")]
         public long? MonitorId{ get; set; }
 
         /// <summary>
         /// 监控指标ID
         /// </summary>
-        [JsonProperty("MetricId")]
+        [Newtonsoft.Json.JsonProperty("MetricId")]
         public long? MetricId{ get; set; }
 
         /// <summary>
         /// 监控指标对象类型ID
         /// </summary>
-        [JsonProperty("ObjectTypeId")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeId")]
         public long? ObjectTypeId{ get; set; }
 
         /// <summary>
         /// 指标名称
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 中文指标
         /// </summary>
-        [JsonProperty("MetricChineseName")]
+        [Newtonsoft.Json.JsonProperty("MetricChineseName")]
         public string MetricChineseName{ get; set; }
 
 

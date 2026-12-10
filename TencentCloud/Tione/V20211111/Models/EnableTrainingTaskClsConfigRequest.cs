@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableTrainingTaskClsConfigRequest : AbstractModel
+    public class EnableTrainingTaskClsConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 训练任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 是否开启CLS日志投递
         /// </summary>
-        [JsonProperty("LogEnable")]
+        [Newtonsoft.Json.JsonProperty("LogEnable")]
         public bool? LogEnable{ get; set; }
 
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// 日志配置
         /// </summary>
-        [JsonProperty("LogConfig")]
+        [Newtonsoft.Json.JsonProperty("LogConfig")]
         public LogConfig LogConfig{ get; set; }
 
 

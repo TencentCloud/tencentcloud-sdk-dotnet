@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BinlogRegionInfo : AbstractModel
+    public class BinlogRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份地域</p>
         /// </summary>
-        [JsonProperty("BackupRegion")]
+        [Newtonsoft.Json.JsonProperty("BackupRegion")]
         public string BackupRegion{ get; set; }
 
         /// <summary>
         /// <p>备份ID</p>
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public long? BackupId{ get; set; }
 
 

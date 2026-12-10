@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmHistoryShieldRequest : AbstractModel
+    public class DescribeAlarmHistoryShieldRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名，这里填“monitor”
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("ShieldPolicyId")]
+        [Newtonsoft.Json.JsonProperty("ShieldPolicyId")]
         public string ShieldPolicyId{ get; set; }
 
         /// <summary>
         /// 告警历史维度
         /// </summary>
-        [JsonProperty("ShieldObject")]
+        [Newtonsoft.Json.JsonProperty("ShieldObject")]
         public string[] ShieldObject{ get; set; }
 
         /// <summary>
         /// 指标名称
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 屏蔽策略Id
         /// </summary>
-        [JsonProperty("ShieldId")]
+        [Newtonsoft.Json.JsonProperty("ShieldId")]
         public string ShieldId{ get; set; }
 
         /// <summary>
         /// 告警等级
         /// </summary>
-        [JsonProperty("ShieldAlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("ShieldAlarmLevel")]
         public string ShieldAlarmLevel{ get; set; }
 
         /// <summary>
         /// 告警历史会话ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 监控类型
         /// </summary>
-        [JsonProperty("MonitorType")]
+        [Newtonsoft.Json.JsonProperty("MonitorType")]
         public string MonitorType{ get; set; }
 
 

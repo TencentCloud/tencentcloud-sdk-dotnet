@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIntegrationNodeRequest : AbstractModel
+    public class ModifyIntegrationNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集成节点信息
         /// </summary>
-        [JsonProperty("NodeInfo")]
+        [Newtonsoft.Json.JsonProperty("NodeInfo")]
         public IntegrationNodeInfo NodeInfo{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 任务类型 "201. stream, 202. offline"
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public ulong? TaskType{ get; set; }
 
         /// <summary>
         /// 区分画布模式和表单 "1. 画布, 2. 表单"模式
         /// </summary>
-        [JsonProperty("TaskMode")]
+        [Newtonsoft.Json.JsonProperty("TaskMode")]
         public ulong? TaskMode{ get; set; }
 
 

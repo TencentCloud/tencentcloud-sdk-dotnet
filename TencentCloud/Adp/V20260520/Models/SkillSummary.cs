@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillSummary : AbstractModel
+    public class SkillSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分类信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClassificationInfo")]
+        [Newtonsoft.Json.JsonProperty("ClassificationInfo")]
         public SkillClassification ClassificationInfo{ get; set; }
 
         /// <summary>
         /// 当前版本信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurrentVersionInfo")]
+        [Newtonsoft.Json.JsonProperty("CurrentVersionInfo")]
         public SkillVersion CurrentVersionInfo{ get; set; }
 
         /// <summary>
         /// 当前用户是否收藏
         /// </summary>
-        [JsonProperty("IsFavorite")]
+        [Newtonsoft.Json.JsonProperty("IsFavorite")]
         public bool? IsFavorite{ get; set; }
 
         /// <summary>
         /// 基础信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public SkillProfile Profile{ get; set; }
 
         /// <summary>
         /// Skill ID
         /// </summary>
-        [JsonProperty("SkillId")]
+        [Newtonsoft.Json.JsonProperty("SkillId")]
         public string SkillId{ get; set; }
 
         /// <summary>
         /// Skill 异常通知列表
         /// </summary>
-        [JsonProperty("NoticeList")]
+        [Newtonsoft.Json.JsonProperty("NoticeList")]
         public SkillNotice[] NoticeList{ get; set; }
 
         /// <summary>
         /// 当前用户对该 Skill 的资源操作权限位列表；内置/共享 Skill 固定为空数组
         /// </summary>
-        [JsonProperty("PermissionIdList")]
+        [Newtonsoft.Json.JsonProperty("PermissionIdList")]
         public string[] PermissionIdList{ get; set; }
 
         /// <summary>
         /// 共享信息；可能有两条，一条是已共享的，一条是审核中的
         /// </summary>
-        [JsonProperty("ShareList")]
+        [Newtonsoft.Json.JsonProperty("ShareList")]
         public SkillShare[] ShareList{ get; set; }
 
         /// <summary>
@@ -86,7 +84,7 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 2 | 待发布（无任何已发布版本，且最新版本处于 PENDING_RELEASE） |
         /// | 3 | 已发布（存在任一 RELEASED 版本，吸收态） |
         /// </summary>
-        [JsonProperty("SkillStatus")]
+        [Newtonsoft.Json.JsonProperty("SkillStatus")]
         public long? SkillStatus{ get; set; }
 
 

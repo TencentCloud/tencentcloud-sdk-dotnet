@@ -17,121 +17,119 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CFGViewCFGRisk : AbstractModel
+    public class CFGViewCFGRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 影响资产
         /// </summary>
-        [JsonProperty("NoHandleCount")]
+        [Newtonsoft.Json.JsonProperty("NoHandleCount")]
         public long? NoHandleCount{ get; set; }
 
         /// <summary>
         /// 风险等级，low-低危，high-高危，middle-中危，info-提示，extreme-严重。
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 最近识别时间
         /// </summary>
-        [JsonProperty("RecentTime")]
+        [Newtonsoft.Json.JsonProperty("RecentTime")]
         public string RecentTime{ get; set; }
 
         /// <summary>
         /// 首次识别时间
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// 状态，0未处理、1已处置、2已忽略
         /// </summary>
-        [JsonProperty("AffectAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AffectAssetCount")]
         public ulong? AffectAssetCount{ get; set; }
 
         /// <summary>
         /// 资产唯一id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 资产子类型
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// 前端索引
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// 用户appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 用户昵称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// 用户uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 配置名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CFGName")]
+        [Newtonsoft.Json.JsonProperty("CFGName")]
         public string CFGName{ get; set; }
 
         /// <summary>
         /// 检查类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public string CheckType{ get; set; }
 
         /// <summary>
         /// -
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CFGSTD")]
+        [Newtonsoft.Json.JsonProperty("CFGSTD")]
         public string CFGSTD{ get; set; }
 
         /// <summary>
         /// 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CFGDescribe")]
+        [Newtonsoft.Json.JsonProperty("CFGDescribe")]
         public string CFGDescribe{ get; set; }
 
         /// <summary>
         /// 修复建议
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CFGFix")]
+        [Newtonsoft.Json.JsonProperty("CFGFix")]
         public string CFGFix{ get; set; }
 
         /// <summary>
         /// 帮助文档
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CFGHelpURL")]
+        [Newtonsoft.Json.JsonProperty("CFGHelpURL")]
         public string CFGHelpURL{ get; set; }
 
 

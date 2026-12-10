@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCodePacksRequest : AbstractModel
+    public class DescribeCodePacksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每页数量
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 页数
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 查询关键字
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 是否有流水码 0:无 1:有
         /// </summary>
-        [JsonProperty("SerialType")]
+        [Newtonsoft.Json.JsonProperty("SerialType")]
         public ulong? SerialType{ get; set; }
 
         /// <summary>
         /// 资源类型 batch:批次, order_in 入库, order_out: 出入
         /// </summary>
-        [JsonProperty("ResType")]
+        [Newtonsoft.Json.JsonProperty("ResType")]
         public string ResType{ get; set; }
 
         /// <summary>
         /// 资源ID ResType是 batch 时对应是批次ID, 是 order_in, order_out时，则是订单ID
         /// </summary>
-        [JsonProperty("ResId")]
+        [Newtonsoft.Json.JsonProperty("ResId")]
         public string ResId{ get; set; }
 
         /// <summary>
         /// 应用场景
         /// </summary>
-        [JsonProperty("SceneCode")]
+        [Newtonsoft.Json.JsonProperty("SceneCode")]
         public long? SceneCode{ get; set; }
 
         /// <summary>
         /// 码包状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

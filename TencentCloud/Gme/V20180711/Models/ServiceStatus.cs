@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceStatus : AbstractModel
+    public class ServiceStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实时语音服务开关状态
         /// </summary>
-        [JsonProperty("RealTimeSpeech")]
+        [Newtonsoft.Json.JsonProperty("RealTimeSpeech")]
         public StatusInfo RealTimeSpeech{ get; set; }
 
         /// <summary>
         /// 语音消息服务开关状态
         /// </summary>
-        [JsonProperty("VoiceMessage")]
+        [Newtonsoft.Json.JsonProperty("VoiceMessage")]
         public StatusInfo VoiceMessage{ get; set; }
 
         /// <summary>
         /// 语音内容安全服务开关状态
         /// </summary>
-        [JsonProperty("Porn")]
+        [Newtonsoft.Json.JsonProperty("Porn")]
         public StatusInfo Porn{ get; set; }
 
         /// <summary>
         /// 语音录制服务开关状态
         /// </summary>
-        [JsonProperty("Live")]
+        [Newtonsoft.Json.JsonProperty("Live")]
         public StatusInfo Live{ get; set; }
 
         /// <summary>
         /// 语音转文本服务开关状态
         /// </summary>
-        [JsonProperty("RealTimeAsr")]
+        [Newtonsoft.Json.JsonProperty("RealTimeAsr")]
         public StatusInfo RealTimeAsr{ get; set; }
 
         /// <summary>
         /// 文本翻译服务开关状态
         /// </summary>
-        [JsonProperty("TextTranslate")]
+        [Newtonsoft.Json.JsonProperty("TextTranslate")]
         public StatusInfo TextTranslate{ get; set; }
 
 

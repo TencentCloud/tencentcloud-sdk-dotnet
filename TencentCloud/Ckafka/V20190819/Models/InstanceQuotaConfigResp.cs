@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceQuotaConfigResp : AbstractModel
+    public class InstanceQuotaConfigResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生产限流大小，单位 MB/s
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QuotaProducerByteRate")]
+        [Newtonsoft.Json.JsonProperty("QuotaProducerByteRate")]
         public long? QuotaProducerByteRate{ get; set; }
 
         /// <summary>
         /// 消费限流大小，单位 MB/s
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QuotaConsumerByteRate")]
+        [Newtonsoft.Json.JsonProperty("QuotaConsumerByteRate")]
         public long? QuotaConsumerByteRate{ get; set; }
 
 

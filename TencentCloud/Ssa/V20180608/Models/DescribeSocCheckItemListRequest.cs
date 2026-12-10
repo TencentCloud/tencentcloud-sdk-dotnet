@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSocCheckItemListRequest : AbstractModel
+    public class DescribeSocCheckItemListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询参数,可支持的排序字段:Name,Type,AssetType,Level,Standard,IsFree
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public QueryFilter[] Filter{ get; set; }
 
         /// <summary>
         /// 排序参数:无
         /// </summary>
-        [JsonProperty("Sorter")]
+        [Newtonsoft.Json.JsonProperty("Sorter")]
         public QuerySort[] Sorter{ get; set; }
 
         /// <summary>
         /// 当前页码数据，默认值为10
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 当前页面索引，默认值为0
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateInstanceSettings : AbstractModel
+    public class UpdateInstanceSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内存容量，单位为G
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// CPU核数
         /// </summary>
-        [JsonProperty("CPUCores")]
+        [Newtonsoft.Json.JsonProperty("CPUCores")]
         public ulong? CPUCores{ get; set; }
 
         /// <summary>
         /// 机器资源ID（EMR测资源标识）
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 变配机器规格
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
 

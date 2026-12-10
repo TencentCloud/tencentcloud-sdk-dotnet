@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppStatusInfo : AbstractModel
+    public class AppStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用状态</p><p>枚举值：</p><ul><li>1： 未上线</li><li>2： 运行中</li><li>3： 停用</li><li>4： 导入中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>状态描述</p>
         /// </summary>
-        [JsonProperty("StatusDescription")]
+        [Newtonsoft.Json.JsonProperty("StatusDescription")]
         public string StatusDescription{ get; set; }
 
 

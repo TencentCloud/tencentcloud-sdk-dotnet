@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcFailTableInfo : AbstractModel
+    public class DlcFailTableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DLC的表名称</p>
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>表中的字段名称</p><p>字段类型必须是String类型</p>
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
 

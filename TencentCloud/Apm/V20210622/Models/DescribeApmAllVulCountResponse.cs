@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApmAllVulCountResponse : AbstractModel
+    public class DescribeApmAllVulCountResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 包含漏洞指标以及业务系统个数	
         /// </summary>
-        [JsonProperty("VulnerabilityList")]
+        [Newtonsoft.Json.JsonProperty("VulnerabilityList")]
         public ApmMetricRecord[] VulnerabilityList{ get; set; }
 
         /// <summary>
         /// 总漏洞个数
         /// </summary>
-        [JsonProperty("VulnerabilityCount")]
+        [Newtonsoft.Json.JsonProperty("VulnerabilityCount")]
         public long? VulnerabilityCount{ get; set; }
 
         /// <summary>
         /// 严重漏洞个数
         /// </summary>
-        [JsonProperty("ImportantVulnerabilityCount")]
+        [Newtonsoft.Json.JsonProperty("ImportantVulnerabilityCount")]
         public long? ImportantVulnerabilityCount{ get; set; }
 
         /// <summary>
         /// 高危漏洞个数
         /// </summary>
-        [JsonProperty("CriticalVulnerabilityCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalVulnerabilityCount")]
         public long? CriticalVulnerabilityCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

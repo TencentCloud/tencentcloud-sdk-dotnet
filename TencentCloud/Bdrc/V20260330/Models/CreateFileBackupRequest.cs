@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFileBackupRequest : AbstractModel
+    public class CreateFileBackupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源ID（单个）：CVM 场景传实例ID（ins-xxx），CFS 场景传文件系统ID（cfs-xxx），COS 场景传源桶名称。</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>计划ID</p>
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// <p>备份路径列表，0~20 个。不传或传空数组时，CVM/CFS 默认 ["/"]（根目录），COS 默认整桶；COS 最多 1 个对象前缀。</p>
         /// </summary>
-        [JsonProperty("BackupPaths")]
+        [Newtonsoft.Json.JsonProperty("BackupPaths")]
         public string[] BackupPaths{ get; set; }
 
         /// <summary>
         /// <p>包含文件类型，0~20 个</p>
         /// </summary>
-        [JsonProperty("IncludeFileTypes")]
+        [Newtonsoft.Json.JsonProperty("IncludeFileTypes")]
         public string[] IncludeFileTypes{ get; set; }
 
         /// <summary>
         /// <p>排除文件路径列表，0~20 个</p>
         /// </summary>
-        [JsonProperty("ExcludePatterns")]
+        [Newtonsoft.Json.JsonProperty("ExcludePatterns")]
         public string[] ExcludePatterns{ get; set; }
 
         /// <summary>
         /// <p>是否排除系统目录</p>
         /// </summary>
-        [JsonProperty("ExcludeSystemDirectories")]
+        [Newtonsoft.Json.JsonProperty("ExcludeSystemDirectories")]
         public bool? ExcludeSystemDirectories{ get; set; }
 
         /// <summary>
         /// <p>备份库ID，此参数必填。</p>
         /// </summary>
-        [JsonProperty("BackupStorageId")]
+        [Newtonsoft.Json.JsonProperty("BackupStorageId")]
         public string BackupStorageId{ get; set; }
 
         /// <summary>
         /// <p>备份到期时间</p>
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
         /// <summary>
         /// <p>备份名称，最长128个字符；不传或为空时系统自动生成</p>
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
         /// <summary>
         /// <p>资源类型</p><p>枚举值：</p><ul><li>CVM_AGENT： CVM文件备份</li><li>CFS_AGENT： 文件系统备份</li><li>COS_AGENT： COS备份</li></ul><p>默认值：CVM_AGENT</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>是否备份对象ACL（仅COS备份支持）</p><p>枚举值：</p><ul><li>true： 是</li><li>false： 否</li></ul><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("EnableObjectAcl")]
+        [Newtonsoft.Json.JsonProperty("EnableObjectAcl")]
         public bool? EnableObjectAcl{ get; set; }
 
         /// <summary>
         /// <p>是否备份对象标签（仅COS备份支持）</p><p>枚举值：</p><ul><li>true： 是</li><li>false： 否</li></ul><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("EnableObjectTags")]
+        [Newtonsoft.Json.JsonProperty("EnableObjectTags")]
         public bool? EnableObjectTags{ get; set; }
 
 

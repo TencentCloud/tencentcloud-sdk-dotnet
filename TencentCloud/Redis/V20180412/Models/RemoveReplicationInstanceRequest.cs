@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveReplicationInstanceRequest : AbstractModel
+    public class RemoveReplicationInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 复制组 ID。例如：crs-rpl-m3zt****。请登录[Redis 控制台](https://console.cloud.tencent.com/redis/replication)的全球复制组列表获取复制组 ID。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 指定实例 ID。例如：crs-xjhsdj****。请登录[Redis控制台](https://console.cloud.tencent.com/redis)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - true：需数据强同步。
         /// - false：无需强同步，仅限删除主实例。
         /// </summary>
-        [JsonProperty("SyncType")]
+        [Newtonsoft.Json.JsonProperty("SyncType")]
         public bool? SyncType{ get; set; }
 
 

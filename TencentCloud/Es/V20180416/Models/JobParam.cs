@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobParam : AbstractModel
+    public class JobParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 诊断项列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Jobs")]
+        [Newtonsoft.Json.JsonProperty("Jobs")]
         public string[] Jobs{ get; set; }
 
         /// <summary>
         /// 诊断索引
         /// </summary>
-        [JsonProperty("Indices")]
+        [Newtonsoft.Json.JsonProperty("Indices")]
         public string Indices{ get; set; }
 
         /// <summary>
         /// 历史诊断时间
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
 

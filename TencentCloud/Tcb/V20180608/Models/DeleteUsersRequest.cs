@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUsersRequest : AbstractModel
+    public class DeleteUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// tcb用户id列表, 一次最多支持删除100个
         /// </summary>
-        [JsonProperty("Uids")]
+        [Newtonsoft.Json.JsonProperty("Uids")]
         public string[] Uids{ get; set; }
 
 

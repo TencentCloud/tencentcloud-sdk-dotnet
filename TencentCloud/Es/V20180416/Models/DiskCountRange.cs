@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskCountRange : AbstractModel
+    public class DiskCountRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云盘块数下限
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public ulong? Min{ get; set; }
 
         /// <summary>
         /// 云盘块数上限
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public ulong? Max{ get; set; }
 
 

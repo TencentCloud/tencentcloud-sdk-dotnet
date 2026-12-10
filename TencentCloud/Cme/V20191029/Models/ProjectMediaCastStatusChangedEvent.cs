@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProjectMediaCastStatusChangedEvent : AbstractModel
+    public class ProjectMediaCastStatusChangedEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目 Id。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -37,19 +35,19 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>SourceInterrupted：点播转直播输入断流；</li>
         /// <li>DestinationInterrupted：点播转直播输出断流。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 点播转直播输入断流信息，仅当 Status 取值 SourceInterrupted 时有效。
         /// </summary>
-        [JsonProperty("SourceInterruptInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInterruptInfo")]
         public MediaCastSourceInterruptInfo SourceInterruptInfo{ get; set; }
 
         /// <summary>
         /// 点播转直播输出断流信息，仅当 Status 取值 DestinationInterrupted 时有效。
         /// </summary>
-        [JsonProperty("DestinationInterruptInfo")]
+        [Newtonsoft.Json.JsonProperty("DestinationInterruptInfo")]
         public MediaCastDestinationInterruptInfo DestinationInterruptInfo{ get; set; }
 
 

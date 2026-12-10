@@ -17,61 +17,66 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListSemanticModelsRsp : AbstractModel
+    public class ListSemanticModelsRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Models")]
+        [Newtonsoft.Json.JsonProperty("Models")]
         public SemanticModelVO[] Models{ get; set; }
 
         /// <summary>
         /// 总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 页码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 已发布总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishTotalCount")]
+        [Newtonsoft.Json.JsonProperty("PublishTotalCount")]
         public long? PublishTotalCount{ get; set; }
 
         /// <summary>
         /// 已下线总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisableTotalCount")]
+        [Newtonsoft.Json.JsonProperty("DisableTotalCount")]
         public long? DisableTotalCount{ get; set; }
 
         /// <summary>
         /// 满足查询条件的数据总页数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalPageNumber")]
+        [Newtonsoft.Json.JsonProperty("TotalPageNumber")]
         public long? TotalPageNumber{ get; set; }
+
+        /// <summary>
+        /// 模型列表，与 Models 字段内容相同
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Items")]
+        public SemanticModelVO[] Items{ get; set; }
 
 
         /// <summary>
@@ -86,6 +91,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "PublishTotalCount", this.PublishTotalCount);
             this.SetParamSimple(map, prefix + "DisableTotalCount", this.DisableTotalCount);
             this.SetParamSimple(map, prefix + "TotalPageNumber", this.TotalPageNumber);
+            this.SetParamArrayObj(map, prefix + "Items.", this.Items);
         }
     }
 }

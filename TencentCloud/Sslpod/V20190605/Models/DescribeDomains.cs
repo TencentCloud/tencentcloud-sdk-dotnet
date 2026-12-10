@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Sslpod.V20190605.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDomains : AbstractModel
+    public class DescribeDomains : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列表数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public DomainSiteInfo[] Result{ get; set; }
 
         /// <summary>
         /// 搜索出来的数量
         /// </summary>
-        [JsonProperty("SearchTotal")]
+        [Newtonsoft.Json.JsonProperty("SearchTotal")]
         public long? SearchTotal{ get; set; }
 
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 允许的监控数量
         /// </summary>
-        [JsonProperty("AllowMonitoringCount")]
+        [Newtonsoft.Json.JsonProperty("AllowMonitoringCount")]
         public long? AllowMonitoringCount{ get; set; }
 
         /// <summary>
         /// 当前监控的数量
         /// </summary>
-        [JsonProperty("CurrentMonitoringCount")]
+        [Newtonsoft.Json.JsonProperty("CurrentMonitoringCount")]
         public long? CurrentMonitoringCount{ get; set; }
 
         /// <summary>
         /// 允许添加域名总数
         /// </summary>
-        [JsonProperty("AllowMaxAddDomain")]
+        [Newtonsoft.Json.JsonProperty("AllowMaxAddDomain")]
         public long? AllowMaxAddDomain{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyKBRequest : AbstractModel
+    public class ModifyKBRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>知识库 ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>可写属性（与 update_mask 配合使用）</p>
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public KBSpec Spec{ get; set; }
 
         /// <summary>
         /// <p>字段掩码：指定要修改的字段（蛇形字段名），未列出的字段忽略</p>
         /// </summary>
-        [JsonProperty("UpdateMask")]
+        [Newtonsoft.Json.JsonProperty("UpdateMask")]
         public FieldMask UpdateMask{ get; set; }
 
         /// <summary>
         /// <p>扩展操作（用于承载无法归类到常规字段修改的特殊操作，例如触发超量恢复等；需在 update_mask 中同时传入 &#39;extend_fields&#39; 才会生效，取值参见 KBExtendedAction：1=触发恢复超量）</p>
         /// </summary>
-        [JsonProperty("ExtendFields")]
+        [Newtonsoft.Json.JsonProperty("ExtendFields")]
         public KBModifyExtendFields ExtendFields{ get; set; }
 
 

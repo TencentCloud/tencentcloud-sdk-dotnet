@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BandwidthPackage : AbstractModel
+    public class BandwidthPackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 带宽包唯一标识Id
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>SINGLEISP_CTCC: 中国电信共享带宽包</li>
         /// <li>SINGLEISP_CUCC: 中国联通共享带宽包</li>
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
@@ -51,50 +49,50 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>PEAK_BANDWIDTH_POSTPAID_BY_DAY: 静态单线-后付费-按日结算</li>
         /// <li>TOP5_POSTPAID_BY_MONTH: 后付费-TOP5计费，如需使用，请提交工单申请</li>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 带宽包名称
         /// </summary>
-        [JsonProperty("BandwidthPackageName")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageName")]
         public string BandwidthPackageName{ get; set; }
 
         /// <summary>
         /// 带宽包创建时间。按照`ISO8601`标准表示，并且使用`UTC`时间。格式为：`YYYY-MM-DDThh:mm:ssZ`。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 带宽包状态，包括'CREATING','CREATED','DELETING','DELETED'
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 带宽包资源信息
         /// </summary>
-        [JsonProperty("ResourceSet")]
+        [Newtonsoft.Json.JsonProperty("ResourceSet")]
         public Resource[] ResourceSet{ get; set; }
 
         /// <summary>
         /// 带宽包限速大小。单位：Mbps，-1表示不限速。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// 网络出口
         /// </summary>
-        [JsonProperty("Egress")]
+        [Newtonsoft.Json.JsonProperty("Egress")]
         public string Egress{ get; set; }
 
         /// <summary>
         /// 带宽包到期时间，只有预付费会返回，按量计费返回为null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
 

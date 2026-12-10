@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetSecurityGroupForLoadbalancersRequest : AbstractModel
+    public class SetSecurityGroupForLoadbalancersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID数组
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
         /// <summary>
         /// 安全组ID，如 esg-12345678
         /// </summary>
-        [JsonProperty("SecurityGroup")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroup")]
         public string SecurityGroup{ get; set; }
 
         /// <summary>
         /// ADD 绑定安全组；
         /// DEL 解绑安全组
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
 

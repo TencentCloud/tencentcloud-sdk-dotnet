@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricData : AbstractModel
+    public class MetricData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源描述
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// 表名
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 表数据
         /// </summary>
-        [JsonProperty("DataSet")]
+        [Newtonsoft.Json.JsonProperty("DataSet")]
         public DatePoint[] DataSet{ get; set; }
 
         /// <summary>
         /// 查询范围内的请求总量
         /// </summary>
-        [JsonProperty("MetricCount")]
+        [Newtonsoft.Json.JsonProperty("MetricCount")]
         public long? MetricCount{ get; set; }
 
 

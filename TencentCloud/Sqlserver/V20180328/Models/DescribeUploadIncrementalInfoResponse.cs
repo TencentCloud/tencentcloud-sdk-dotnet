@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUploadIncrementalInfoResponse : AbstractModel
+    public class DescribeUploadIncrementalInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储桶名称
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// 存储桶地域信息
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 存储路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 临时密钥ID
         /// </summary>
-        [JsonProperty("TmpSecretId")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretId")]
         public string TmpSecretId{ get; set; }
 
         /// <summary>
         /// 临时密钥Key
         /// </summary>
-        [JsonProperty("TmpSecretKey")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretKey")]
         public string TmpSecretKey{ get; set; }
 
         /// <summary>
         /// 临时密钥Token
         /// </summary>
-        [JsonProperty("XCosSecurityToken")]
+        [Newtonsoft.Json.JsonProperty("XCosSecurityToken")]
         [System.Obsolete]
         public string XCosSecurityToken{ get; set; }
 
         /// <summary>
         /// 临时密钥开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 临时密钥到期时间
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// 临时密钥Token
         /// </summary>
-        [JsonProperty("CosSecurityToken")]
+        [Newtonsoft.Json.JsonProperty("CosSecurityToken")]
         public string CosSecurityToken{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

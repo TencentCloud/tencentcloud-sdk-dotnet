@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvBillingInfoItem : AbstractModel
+    public class EnvBillingInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>环境ID</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>tcb产品套餐ID，参考DescribePackages接口的返回值。</p>
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// <p>自动续费标记</p>
         /// </summary>
-        [JsonProperty("IsAutoRenew")]
+        [Newtonsoft.Json.JsonProperty("IsAutoRenew")]
         public bool? IsAutoRenew{ get; set; }
 
         /// <summary>
         /// <p>状态。包含以下取值：</p><li> 空字符串：初始化中</li><li> NORMAL：正常</li><li> ISOLATE：隔离</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>支付方式。包含以下取值：</p><li> PREPAYMENT：预付费</li><li> POSTPAID：后付费</li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>隔离时间，最近一次隔离的时间</p>
         /// </summary>
-        [JsonProperty("IsolatedTime")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTime")]
         public string IsolatedTime{ get; set; }
 
         /// <summary>
         /// <p>过期时间，套餐即将到期的时间</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间，第一次接入计费方案的时间。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间，计费信息最近一次更新的时间。</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>true表示从未升级过付费版。</p>
         /// </summary>
-        [JsonProperty("IsAlwaysFree")]
+        [Newtonsoft.Json.JsonProperty("IsAlwaysFree")]
         public bool? IsAlwaysFree{ get; set; }
 
         /// <summary>
         /// <p>付费渠道。</p><li> miniapp：小程序</li><li> qcloud：腾讯云</li>
         /// </summary>
-        [JsonProperty("PaymentChannel")]
+        [Newtonsoft.Json.JsonProperty("PaymentChannel")]
         public string PaymentChannel{ get; set; }
 
         /// <summary>
         /// <p>最新的订单信息</p>
         /// </summary>
-        [JsonProperty("OrderInfo")]
+        [Newtonsoft.Json.JsonProperty("OrderInfo")]
         public OrderInfo OrderInfo{ get; set; }
 
         /// <summary>
         /// <p>免费配额信息。</p>
         /// </summary>
-        [JsonProperty("FreeQuota")]
+        [Newtonsoft.Json.JsonProperty("FreeQuota")]
         public string FreeQuota{ get; set; }
 
         /// <summary>
         /// <p>是否开启 <code>超过套餐额度部分转按量付费</code></p>
         /// </summary>
-        [JsonProperty("EnableOverrun")]
+        [Newtonsoft.Json.JsonProperty("EnableOverrun")]
         public bool? EnableOverrun{ get; set; }
 
         /// <summary>
         /// <p>环境套餐类型</p>
         /// </summary>
-        [JsonProperty("ExtPackageType")]
+        [Newtonsoft.Json.JsonProperty("ExtPackageType")]
         public string ExtPackageType{ get; set; }
 
         /// <summary>
         /// <p>是否付费期环境，可取值：yes/no。</p>
         /// </summary>
-        [JsonProperty("EnvCharged")]
+        [Newtonsoft.Json.JsonProperty("EnvCharged")]
         public string EnvCharged{ get; set; }
 
         /// <summary>
         /// <p>是否已激活，可取值：yes/no。</p>
         /// </summary>
-        [JsonProperty("EnvActivated")]
+        [Newtonsoft.Json.JsonProperty("EnvActivated")]
         public string EnvActivated{ get; set; }
 
 

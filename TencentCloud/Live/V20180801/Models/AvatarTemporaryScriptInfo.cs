@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvatarTemporaryScriptInfo : AbstractModel
+    public class AvatarTemporaryScriptInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 话术内容。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 话术创建时间，UTC时间。
         /// 注意：UTC时间和北京时间相差八小时。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

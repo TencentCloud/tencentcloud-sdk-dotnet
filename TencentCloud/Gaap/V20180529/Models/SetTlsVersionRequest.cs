@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetTlsVersionRequest : AbstractModel
+    public class SetTlsVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// TLS版本,可选TLSv1、TLSv1.1、TLSv1.2、TLSv1.3
         /// </summary>
-        [JsonProperty("TLSSupportVersion")]
+        [Newtonsoft.Json.JsonProperty("TLSSupportVersion")]
         public string[] TLSSupportVersion{ get; set; }
 
         /// <summary>
         /// 密码套件包,可选 GAAP_TLS_CIPHERS_STRICT，GAAP_TLS_CIPHERS_GENERAL，GAAP_TLS_CIPHERS_WIDE(默认)
         /// </summary>
-        [JsonProperty("TLSCiphers")]
+        [Newtonsoft.Json.JsonProperty("TLSCiphers")]
         public string TLSCiphers{ get; set; }
 
 

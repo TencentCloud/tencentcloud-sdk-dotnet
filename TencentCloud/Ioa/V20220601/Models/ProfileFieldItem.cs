@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProfileFieldItem : AbstractModel
+    public class ProfileFieldItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>键值id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>排序key(只支持32位)</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public long? Key{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>输入类型(只支持32位)</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>是否必选(只支持32位)</p>
         /// </summary>
-        [JsonProperty("IsMust")]
+        [Newtonsoft.Json.JsonProperty("IsMust")]
         public long? IsMust{ get; set; }
 
         /// <summary>
         /// <p>是否显示(只支持32位)</p>
         /// </summary>
-        [JsonProperty("IsShow")]
+        [Newtonsoft.Json.JsonProperty("IsShow")]
         public long? IsShow{ get; set; }
 
         /// <summary>
         /// <p>是否自定义(只支持32位)</p>
         /// </summary>
-        [JsonProperty("IsCustom")]
+        [Newtonsoft.Json.JsonProperty("IsCustom")]
         public long? IsCustom{ get; set; }
 
         /// <summary>
         /// <p>下一个选项key(只支持32位)</p>
         /// </summary>
-        [JsonProperty("NextOptionKey")]
+        [Newtonsoft.Json.JsonProperty("NextOptionKey")]
         public long? NextOptionKey{ get; set; }
 
         /// <summary>
         /// <p>选项数据</p>
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public string Options{ get; set; }
 
         /// <summary>
         /// <p>是否覆盖(只支持32位)</p>
         /// </summary>
-        [JsonProperty("IsReplace")]
+        [Newtonsoft.Json.JsonProperty("IsReplace")]
         public long? IsReplace{ get; set; }
 
         /// <summary>
         /// <p>是否可以修改分组</p>
         /// </summary>
-        [JsonProperty("GroupEditable")]
+        [Newtonsoft.Json.JsonProperty("GroupEditable")]
         public bool? GroupEditable{ get; set; }
 
         /// <summary>
         /// <p>是否有规则</p>
         /// </summary>
-        [JsonProperty("HasRules")]
+        [Newtonsoft.Json.JsonProperty("HasRules")]
         public bool? HasRules{ get; set; }
 
         /// <summary>
         /// <p>规则id</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// <p>名称-英文</p>
         /// </summary>
-        [JsonProperty("TitleEn")]
+        [Newtonsoft.Json.JsonProperty("TitleEn")]
         public string TitleEn{ get; set; }
 
         /// <summary>
         /// <p>选项数据-英文</p>
         /// </summary>
-        [JsonProperty("OptionsEn")]
+        [Newtonsoft.Json.JsonProperty("OptionsEn")]
         public string OptionsEn{ get; set; }
 
         /// <summary>
         /// <p>选项数据(包含中英文)</p>
         /// </summary>
-        [JsonProperty("OptionsItem")]
+        [Newtonsoft.Json.JsonProperty("OptionsItem")]
         public OptionsItem[] OptionsItem{ get; set; }
 
 

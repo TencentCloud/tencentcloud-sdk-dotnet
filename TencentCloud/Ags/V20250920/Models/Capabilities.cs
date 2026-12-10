@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Capabilities : AbstractModel
+    public class Capabilities : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>要添加的capabilities</p><p>取值参考：[&quot;SYS_ADMIN&quot;]</p>
         /// </summary>
-        [JsonProperty("Add")]
+        [Newtonsoft.Json.JsonProperty("Add")]
         public string[] Add{ get; set; }
 
         /// <summary>
         /// <p>要移除的capabilities</p><p>取值参考：[&quot;ALL&quot;]</p>
         /// </summary>
-        [JsonProperty("Drop")]
+        [Newtonsoft.Json.JsonProperty("Drop")]
         public string[] Drop{ get; set; }
 
 

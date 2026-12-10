@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunTimeRiskInfo : AbstractModel
+    public class RunTimeRiskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数量
         /// </summary>
-        [JsonProperty("Cnt")]
+        [Newtonsoft.Json.JsonProperty("Cnt")]
         public ulong? Cnt{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// MEDIUM：中
         /// LOW: 低
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
 

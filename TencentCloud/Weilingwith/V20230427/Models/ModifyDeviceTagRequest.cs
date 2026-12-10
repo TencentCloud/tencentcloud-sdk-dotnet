@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDeviceTagRequest : AbstractModel
+    public class ModifyDeviceTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 设备标签修改信息集合
         /// </summary>
-        [JsonProperty("Set")]
+        [Newtonsoft.Json.JsonProperty("Set")]
         public ModifyDeviceTagInfo[] Set{ get; set; }
 
         /// <summary>
         /// 应用token	
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
 

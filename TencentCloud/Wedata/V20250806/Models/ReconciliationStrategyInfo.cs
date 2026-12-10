@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReconciliationStrategyInfo : AbstractModel
+    public class ReconciliationStrategyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,28 +29,28 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// reconciliationMismatch： 离线对账不一致条数告警(需配置不一致条数阀值)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// 对账不一致条数阀值， RuleType=reconciliationMismatch对账不一致条数类型，需要配置该字段，无默认值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MismatchCount")]
+        [Newtonsoft.Json.JsonProperty("MismatchCount")]
         public ulong? MismatchCount{ get; set; }
 
         /// <summary>
         /// 对账任务运行超时阀值： 小时， 默认为0
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Hour")]
+        [Newtonsoft.Json.JsonProperty("Hour")]
         public long? Hour{ get; set; }
 
         /// <summary>
         /// 对账任务运行超时阀值： 分钟， 默认为1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public long? Min{ get; set; }
 
 

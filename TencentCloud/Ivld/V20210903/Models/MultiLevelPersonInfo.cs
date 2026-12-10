@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiLevelPersonInfo : AbstractModel
+    public class MultiLevelPersonInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一级分类名称(分类信息参见自定义人物类型)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("L1ClassifyName")]
+        [Newtonsoft.Json.JsonProperty("L1ClassifyName")]
         public string L1ClassifyName{ get; set; }
 
         /// <summary>
         /// 已分类人物信息数组(所有分类类型为二级分类)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("L2ClassifiedPersonInfoSet")]
+        [Newtonsoft.Json.JsonProperty("L2ClassifiedPersonInfoSet")]
         public ClassifiedPersonInfo[] L2ClassifiedPersonInfoSet{ get; set; }
 
         /// <summary>
         /// 检测结果来源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
 

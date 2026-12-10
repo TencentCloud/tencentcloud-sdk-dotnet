@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolumeInfo : AbstractModel
+    public class VolumeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据卷类型
         /// </summary>
-        [JsonProperty("VolumeType")]
+        [Newtonsoft.Json.JsonProperty("VolumeType")]
         public string VolumeType{ get; set; }
 
         /// <summary>
         /// 数据卷名称
         /// </summary>
-        [JsonProperty("VolumeName")]
+        [Newtonsoft.Json.JsonProperty("VolumeName")]
         public string VolumeName{ get; set; }
 
         /// <summary>
         /// 数据卷配置
         /// </summary>
-        [JsonProperty("VolumeConfig")]
+        [Newtonsoft.Json.JsonProperty("VolumeConfig")]
         public string VolumeConfig{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("ConfigMapOptions")]
+        [Newtonsoft.Json.JsonProperty("ConfigMapOptions")]
         public ConfigMapOption[] ConfigMapOptions{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("EmptyDirOption")]
+        [Newtonsoft.Json.JsonProperty("EmptyDirOption")]
         public EmptyDirOption EmptyDirOption{ get; set; }
 
         /// <summary>
         /// 数据卷PVC声明模板
         /// </summary>
-        [JsonProperty("VolumeClaimTemplateOption")]
+        [Newtonsoft.Json.JsonProperty("VolumeClaimTemplateOption")]
         public VolumeClaimTemplatesOption VolumeClaimTemplateOption{ get; set; }
 
 

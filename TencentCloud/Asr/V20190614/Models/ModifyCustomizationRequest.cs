@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCustomizationRequest : AbstractModel
+    public class ModifyCustomizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要修改的模型ID
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 要修改的模型名称，长度需在1-20个字符之间
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 要修改的模型类型，为8k或者16k
         /// </summary>
-        [JsonProperty("ModelType")]
+        [Newtonsoft.Json.JsonProperty("ModelType")]
         public string ModelType{ get; set; }
 
         /// <summary>
         /// 要修改的模型语料的下载地址，目前仅支持腾讯云cos
         /// </summary>
-        [JsonProperty("TextUrl")]
+        [Newtonsoft.Json.JsonProperty("TextUrl")]
         public string TextUrl{ get; set; }
 
 

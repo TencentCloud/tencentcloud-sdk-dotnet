@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePartitionRequest : AbstractModel
+    public class CreatePartitionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>交易类型：purchase-新购</p>
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// <p>付费模式：1-预付费</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// <p>资源配额列表（计费项+数量）</p>
         /// </summary>
-        [JsonProperty("ResourceQuotaList")]
+        [Newtonsoft.Json.JsonProperty("ResourceQuotaList")]
         public ResourceQuota[] ResourceQuotaList{ get; set; }
 
         /// <summary>
         /// <p>时间大小，预付费时为购买月数</p>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// <p>时间单位，预付费为m（月）</p>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// <p>自动续费标志：0-默认，1-自动续费，2-不自动续费（仅预付费有效）</p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>弹性资源池名称，用于订单页展示</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>资源包描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

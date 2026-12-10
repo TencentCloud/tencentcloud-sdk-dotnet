@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetworkConfigRequest : AbstractModel
+    public class ModifyNetworkConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，请登录[Redis控制台](https://console.cloud.tencent.com/redis/instance/list)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - changeBaseToVpc：指基础网络切换为私有网络。
         /// - changeVPort：指仅修改实例网络端口。
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 指实例私有网络内网 IPv4 地址。当**Operation**为**changeVip**时，需配置该参数。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 当**Operation**为**changeVpc**或**changeBaseToVpc**时，需配置该参数。
         /// - 请登录[Redis控制台](https://console.cloud.tencent.com/redis/instance/list)，切换至**实例详情**页面，在**网络信息**区域，单击所属网络后面的私有网络名称，获取私有网络 ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 当**Operation**为**changeVpc**或**changeBaseToVpc**时，需配置该参数。
         /// - 请登录[Redis控制台](https://console.cloud.tencent.com/redis/instance/list)，切换至**实例详情**页面，在**网络信息**区域，单击所属网络后面的子网名称，获取子网ID。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
@@ -68,13 +66,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 取值范围：0、1、2、3、7、15。
         /// **说明**：保留时长不设置或者设置为0，原网络地址将立即释放。
         /// </summary>
-        [JsonProperty("Recycle")]
+        [Newtonsoft.Json.JsonProperty("Recycle")]
         public long? Recycle{ get; set; }
 
         /// <summary>
         /// 指修改后的网络端口。当**Operation**为**changeVPort**或**changeVip**时，需配置该参数。取值范围为[1024,65535]。
         /// </summary>
-        [JsonProperty("VPort")]
+        [Newtonsoft.Json.JsonProperty("VPort")]
         public long? VPort{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataInfo : AbstractModel
+    public class DataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Song Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 歌曲版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 歌曲总时长（非试听时长）
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// 试听开始时间
         /// </summary>
-        [JsonProperty("AuditionBegin")]
+        [Newtonsoft.Json.JsonProperty("AuditionBegin")]
         public ulong? AuditionBegin{ get; set; }
 
         /// <summary>
         /// 试听结束时间
         /// </summary>
-        [JsonProperty("AuditionEnd")]
+        [Newtonsoft.Json.JsonProperty("AuditionEnd")]
         public ulong? AuditionEnd{ get; set; }
 
         /// <summary>
         /// 标签名称
         /// </summary>
-        [JsonProperty("TagNames")]
+        [Newtonsoft.Json.JsonProperty("TagNames")]
         public string[] TagNames{ get; set; }
 
 

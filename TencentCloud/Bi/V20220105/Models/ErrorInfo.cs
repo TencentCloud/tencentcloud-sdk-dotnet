@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrorInfo : AbstractModel
+    public class ErrorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 错误说明字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorTip")]
+        [Newtonsoft.Json.JsonProperty("ErrorTip")]
         public string ErrorTip{ get; set; }
 
         /// <summary>
         /// 原始异常信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
@@ -45,28 +43,28 @@ namespace TencentCloud.Bi.V20220105.Models
         /// INFO
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorLevel")]
+        [Newtonsoft.Json.JsonProperty("ErrorLevel")]
         public string ErrorLevel{ get; set; }
 
         /// <summary>
         /// 指引文档链接
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DocLink")]
+        [Newtonsoft.Json.JsonProperty("DocLink")]
         public string DocLink{ get; set; }
 
         /// <summary>
         /// 快速指引说明
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FAQ")]
+        [Newtonsoft.Json.JsonProperty("FAQ")]
         public string FAQ{ get; set; }
 
         /// <summary>
         /// 预留字段1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReservedField")]
+        [Newtonsoft.Json.JsonProperty("ReservedField")]
         public string ReservedField{ get; set; }
 
 

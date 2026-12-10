@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePlatformEnvRequest : AbstractModel
+    public class CreatePlatformEnvRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>环境别名</p><p>入参限制：可选字符： 小写字母(a~z)、数字、减号(-) </p><ul><li>不能以 减号(-) 开头或结尾 </li><li>不能有连个连续的 减号(-) </li><li>长度不超过20位</li></ul>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>套餐池标识</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// <p>幂等键</p>
         /// </summary>
-        [JsonProperty("ReqKey")]
+        [Newtonsoft.Json.JsonProperty("ReqKey")]
         public string ReqKey{ get; set; }
 
         /// <summary>
         /// <p>postgresql可选参数配置，不传默认发货1c2g标准pg</p>
         /// </summary>
-        [JsonProperty("PGConfig")]
+        [Newtonsoft.Json.JsonProperty("PGConfig")]
         public PGConfig PGConfig{ get; set; }
 
 

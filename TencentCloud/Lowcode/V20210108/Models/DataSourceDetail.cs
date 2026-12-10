@@ -17,187 +17,185 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSourceDetail : AbstractModel
+    public class DataSourceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源 ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 数据源标识
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 数据源类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 数据源描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 数据源配置
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// cms 项目状态, 0: 重新获取详情信息，1： 不需要重新获取详情信息
         /// </summary>
-        [JsonProperty("CmsProject")]
+        [Newtonsoft.Json.JsonProperty("CmsProject")]
         public string CmsProject{ get; set; }
 
         /// <summary>
         /// 当前为环境 id
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// schema 版本信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchemaVersion")]
+        [Newtonsoft.Json.JsonProperty("SchemaVersion")]
         public string SchemaVersion{ get; set; }
 
         /// <summary>
         /// 创建者用户 ID
         /// </summary>
-        [JsonProperty("CreatorId")]
+        [Newtonsoft.Json.JsonProperty("CreatorId")]
         public string CreatorId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 环境 id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataSourceVersion")]
+        [Newtonsoft.Json.JsonProperty("DataSourceVersion")]
         public string DataSourceVersion{ get; set; }
 
         /// <summary>
         /// 所属应用数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppUsageList")]
+        [Newtonsoft.Json.JsonProperty("AppUsageList")]
         public DataSourceLinkApp[] AppUsageList{ get; set; }
 
         /// <summary>
         /// 发布时间
         /// </summary>
-        [JsonProperty("PublishedAt")]
+        [Newtonsoft.Json.JsonProperty("PublishedAt")]
         public string PublishedAt{ get; set; }
 
         /// <summary>
         /// 子数据源ids
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChildDataSourceIds")]
+        [Newtonsoft.Json.JsonProperty("ChildDataSourceIds")]
         public string[] ChildDataSourceIds{ get; set; }
 
         /// <summary>
         /// 数据源发布信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Fun")]
+        [Newtonsoft.Json.JsonProperty("Fun")]
         public string Fun{ get; set; }
 
         /// <summary>
         /// 云函数状态 1 Active 2 Creating 3 Updating 4 Deleting  9 Deleted 11 CreatFailed  12 UpdateFailed 13 DeleteFailed 21 UpdateTimeOut
         /// </summary>
-        [JsonProperty("ScfStatus")]
+        [Newtonsoft.Json.JsonProperty("ScfStatus")]
         public ulong? ScfStatus{ get; set; }
 
         /// <summary>
         /// 自定义方法
         /// </summary>
-        [JsonProperty("Methods")]
+        [Newtonsoft.Json.JsonProperty("Methods")]
         public string Methods{ get; set; }
 
         /// <summary>
         /// 子数据源名数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChildDataSourceNames")]
+        [Newtonsoft.Json.JsonProperty("ChildDataSourceNames")]
         public string[] ChildDataSourceNames{ get; set; }
 
         /// <summary>
         /// 是否旧数据源 1 新 0 旧
         /// </summary>
-        [JsonProperty("IsNewDataSource")]
+        [Newtonsoft.Json.JsonProperty("IsNewDataSource")]
         public long? IsNewDataSource{ get; set; }
 
         /// <summary>
         /// 数据源视图id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ViewId")]
+        [Newtonsoft.Json.JsonProperty("ViewId")]
         public string ViewId{ get; set; }
 
         /// <summary>
         /// 数据源属性配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Configuration")]
+        [Newtonsoft.Json.JsonProperty("Configuration")]
         public string Configuration{ get; set; }
 
         /// <summary>
         /// 外部数据源模板code
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TemplateCode")]
+        [Newtonsoft.Json.JsonProperty("TemplateCode")]
         public string TemplateCode{ get; set; }
 
         /// <summary>
         /// 外部数据源模板来源 0 空模板 1 腾讯文档 2 腾讯会议 3 企业微信 4 微信电商
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
         /// <summary>
         /// 发布版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishVersion")]
+        [Newtonsoft.Json.JsonProperty("PublishVersion")]
         [System.Obsolete]
         public string PublishVersion{ get; set; }
 
@@ -205,80 +203,80 @@ namespace TencentCloud.Lowcode.V20210108.Models
         /// 发布视图id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishViewId")]
+        [Newtonsoft.Json.JsonProperty("PublishViewId")]
         public string PublishViewId{ get; set; }
 
         /// <summary>
         /// 数据源子类型   "database" 标准模型 "custom-database" 自定义模型 "system" 系统模型 "connector" 连接器 "custom-connector" 自定义连接器 "hidden" 隐藏数据源
         /// </summary>
-        [JsonProperty("SubType")]
+        [Newtonsoft.Json.JsonProperty("SubType")]
         public string SubType{ get; set; }
 
         /// <summary>
         /// 授权状态  0 授权无效 1 授权有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthStatus")]
+        [Newtonsoft.Json.JsonProperty("AuthStatus")]
         public long? AuthStatus{ get; set; }
 
         /// <summary>
         /// 数据源授权信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthInfo")]
+        [Newtonsoft.Json.JsonProperty("AuthInfo")]
         public TicketAuthInfo AuthInfo{ get; set; }
 
         /// <summary>
         /// 1发布0未发布
         /// </summary>
-        [JsonProperty("PublishStatus")]
+        [Newtonsoft.Json.JsonProperty("PublishStatus")]
         public long? PublishStatus{ get; set; }
 
         /// <summary>
         /// 更新版本
         /// </summary>
-        [JsonProperty("UpdateVersion")]
+        [Newtonsoft.Json.JsonProperty("UpdateVersion")]
         public long? UpdateVersion{ get; set; }
 
         /// <summary>
         /// 模型关联关系字段列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelationFieldList")]
+        [Newtonsoft.Json.JsonProperty("RelationFieldList")]
         public RelationField[] RelationFieldList{ get; set; }
 
         /// <summary>
         /// db实例类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbInstanceType")]
+        [Newtonsoft.Json.JsonProperty("DbInstanceType")]
         public string DbInstanceType{ get; set; }
 
         /// <summary>
         /// 体验环境db表名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PreviewTableName")]
+        [Newtonsoft.Json.JsonProperty("PreviewTableName")]
         public string PreviewTableName{ get; set; }
 
         /// <summary>
         /// 正式环境db表名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishedTableName")]
+        [Newtonsoft.Json.JsonProperty("PublishedTableName")]
         public string PublishedTableName{ get; set; }
 
         /// <summary>
         /// DB来源类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbSourceType")]
+        [Newtonsoft.Json.JsonProperty("DbSourceType")]
         public string DbSourceType{ get; set; }
 
         /// <summary>
         /// 模型预览状态开关
         /// </summary>
-        [JsonProperty("StagingSwitch")]
+        [Newtonsoft.Json.JsonProperty("StagingSwitch")]
         public bool? StagingSwitch{ get; set; }
 
 

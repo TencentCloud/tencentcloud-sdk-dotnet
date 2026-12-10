@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CarPlateContent : AbstractModel
+    public class CarPlateContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 车牌信息。
         /// </summary>
-        [JsonProperty("Plate")]
+        [Newtonsoft.Json.JsonProperty("Plate")]
         public string Plate{ get; set; }
 
         /// <summary>
         /// 车牌颜色。
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
@@ -42,32 +40,32 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 此字段可能返回 null，表示取不到有效值。
         /// 此字段结果遮挡污损模糊车牌/异常：包含PlateStatus参数的“遮挡污损模糊车牌”，针对车牌异常，建议参考此字段，更全面
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 车牌在图片中的坐标信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PlateLocation")]
+        [Newtonsoft.Json.JsonProperty("PlateLocation")]
         public Coord[] PlateLocation{ get; set; }
 
         /// <summary>
         /// 判断车牌是否遮挡：“遮挡污损模糊车牌”和"正常车牌"。
         /// </summary>
-        [JsonProperty("PlateStatus")]
+        [Newtonsoft.Json.JsonProperty("PlateStatus")]
         public string PlateStatus{ get; set; }
 
         /// <summary>
         /// 车牌遮挡的置信度，0-100。
         /// </summary>
-        [JsonProperty("PlateStatusConfidence")]
+        [Newtonsoft.Json.JsonProperty("PlateStatusConfidence")]
         public long? PlateStatusConfidence{ get; set; }
 
         /// <summary>
         /// 车牌角度。
         /// </summary>
-        [JsonProperty("PlateAngle")]
+        [Newtonsoft.Json.JsonProperty("PlateAngle")]
         public float? PlateAngle{ get; set; }
 
 

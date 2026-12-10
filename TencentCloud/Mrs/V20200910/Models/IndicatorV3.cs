@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndicatorV3 : AbstractModel
+    public class IndicatorV3 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检验报告V3结论
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableIndictors")]
+        [Newtonsoft.Json.JsonProperty("TableIndictors")]
         [System.Obsolete]
         public TableIndicators[] TableIndictors{ get; set; }
 
         /// <summary>
         /// 版本号
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 检验报告V3结论
         /// </summary>
-        [JsonProperty("TableIndicators")]
+        [Newtonsoft.Json.JsonProperty("TableIndicators")]
         public TableIndicators[] TableIndicators{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

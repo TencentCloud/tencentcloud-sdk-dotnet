@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FrameRateWithDenInfo : AbstractModel
+    public class FrameRateWithDenInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON：开启；</li>
         /// <li>OFF：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 帧率分子，取值范围：非负数，除以分母后小于100，单位：Hz。 默认值 0。 注意：对于转码，该参数会覆盖 VideoTemplate 内部的 Fps。
         /// </summary>
-        [JsonProperty("FpsNum")]
+        [Newtonsoft.Json.JsonProperty("FpsNum")]
         public long? FpsNum{ get; set; }
 
         /// <summary>
         /// 帧率分母，取值范围：大于等于1。 默认值 1。
         /// </summary>
-        [JsonProperty("FpsDen")]
+        [Newtonsoft.Json.JsonProperty("FpsDen")]
         public long? FpsDen{ get; set; }
 
 

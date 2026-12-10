@@ -17,215 +17,213 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackUpJobDisplay : AbstractModel
+    public class BackUpJobDisplay : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份实例id</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// <p>备份实例名</p>
         /// </summary>
-        [JsonProperty("Snapshot")]
+        [Newtonsoft.Json.JsonProperty("Snapshot")]
         public string Snapshot{ get; set; }
 
         /// <summary>
         /// <p>备份数据量</p>
         /// </summary>
-        [JsonProperty("BackUpSize")]
+        [Newtonsoft.Json.JsonProperty("BackUpSize")]
         public long? BackUpSize{ get; set; }
 
         /// <summary>
         /// <p>备份单副本数据量</p>
         /// </summary>
-        [JsonProperty("BackUpSingleSize")]
+        [Newtonsoft.Json.JsonProperty("BackUpSingleSize")]
         public long? BackUpSingleSize{ get; set; }
 
         /// <summary>
         /// <p>实例创建时间</p>
         /// </summary>
-        [JsonProperty("BackUpTime")]
+        [Newtonsoft.Json.JsonProperty("BackUpTime")]
         public string BackUpTime{ get; set; }
 
         /// <summary>
         /// <p>实例过期时间</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>实例状态</p>
         /// </summary>
-        [JsonProperty("JobStatus")]
+        [Newtonsoft.Json.JsonProperty("JobStatus")]
         public string JobStatus{ get; set; }
 
         /// <summary>
         /// <p>0为默认。1时是对远端的doris进行备份，不周期，一次性</p>
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public long? BackupType{ get; set; }
 
         /// <summary>
         /// <p>0为默认。1时是立即备份。2时是迁移</p>
         /// </summary>
-        [JsonProperty("BackupTimeType")]
+        [Newtonsoft.Json.JsonProperty("BackupTimeType")]
         public long? BackupTimeType{ get; set; }
 
         /// <summary>
         /// <p>远端doris的连接信息</p>
         /// </summary>
-        [JsonProperty("DorisSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("DorisSourceInfo")]
         public DorisSourceInfo DorisSourceInfo{ get; set; }
 
         /// <summary>
         /// <p>实例状态对应的数值</p>
         /// </summary>
-        [JsonProperty("JobStatusNum")]
+        [Newtonsoft.Json.JsonProperty("JobStatusNum")]
         public long? JobStatusNum{ get; set; }
 
         /// <summary>
         /// <p>备份实例中关于cos的信息</p>
         /// </summary>
-        [JsonProperty("BackupCosInfo")]
+        [Newtonsoft.Json.JsonProperty("BackupCosInfo")]
         public BackupCosInfo BackupCosInfo{ get; set; }
 
         /// <summary>
         /// <p>是否使用的自定义桶</p>
         /// </summary>
-        [JsonProperty("IsUserDefineBucket")]
+        [Newtonsoft.Json.JsonProperty("IsUserDefineBucket")]
         public bool? IsUserDefineBucket{ get; set; }
 
         /// <summary>
         /// <p>错误原因</p>
         /// </summary>
-        [JsonProperty("ErrorReason")]
+        [Newtonsoft.Json.JsonProperty("ErrorReason")]
         public string ErrorReason{ get; set; }
 
         /// <summary>
         /// <p>快照保留策略</p>
         /// </summary>
-        [JsonProperty("SnapshotRemainPolicy")]
+        [Newtonsoft.Json.JsonProperty("SnapshotRemainPolicy")]
         public SnapshotRemainPolicy SnapshotRemainPolicy{ get; set; }
 
         /// <summary>
         /// <p>隔离次数</p>
         /// </summary>
-        [JsonProperty("IsolationCount")]
+        [Newtonsoft.Json.JsonProperty("IsolationCount")]
         public long? IsolationCount{ get; set; }
 
         /// <summary>
         /// <p>是否开启安全锁</p>
         /// </summary>
-        [JsonProperty("EnableSecurityLock")]
+        [Newtonsoft.Json.JsonProperty("EnableSecurityLock")]
         public ulong? EnableSecurityLock{ get; set; }
 
         /// <summary>
         /// <p>宽限期天数</p>
         /// </summary>
-        [JsonProperty("GracePeriod")]
+        [Newtonsoft.Json.JsonProperty("GracePeriod")]
         public ulong? GracePeriod{ get; set; }
 
         /// <summary>
         /// <p>宽限期开始时间</p>
         /// </summary>
-        [JsonProperty("GraceStartTime")]
+        [Newtonsoft.Json.JsonProperty("GraceStartTime")]
         public string GraceStartTime{ get; set; }
 
         /// <summary>
         /// <p>是否在宽限期内</p>
         /// </summary>
-        [JsonProperty("IsWithinGracePeriod")]
+        [Newtonsoft.Json.JsonProperty("IsWithinGracePeriod")]
         public bool? IsWithinGracePeriod{ get; set; }
 
         /// <summary>
         /// <p>是否使用托管桶</p>
         /// </summary>
-        [JsonProperty("UseManagedBucket")]
+        [Newtonsoft.Json.JsonProperty("UseManagedBucket")]
         public bool? UseManagedBucket{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>实例状态</p>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>实例状态描述</p>
         /// </summary>
-        [JsonProperty("InstanceStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatusDesc")]
         public string InstanceStatusDesc{ get; set; }
 
         /// <summary>
         /// <p>备份远程桶地域</p>
         /// </summary>
-        [JsonProperty("DataRemoteRegion")]
+        [Newtonsoft.Json.JsonProperty("DataRemoteRegion")]
         public string DataRemoteRegion{ get; set; }
 
         /// <summary>
         /// <p>桶加密状态信息</p>
         /// </summary>
-        [JsonProperty("BucketEncryption")]
+        [Newtonsoft.Json.JsonProperty("BucketEncryption")]
         public BucketEncryptionInfo BucketEncryption{ get; set; }
 
         /// <summary>
         /// <p>备份任务创建时记录的加密类型：SSE-COS/SSE-KMS/disabled</p>
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public string Encryption{ get; set; }
 
         /// <summary>
         /// <p>是否开通加密存储：0-未开通，1-已开通</p>
         /// </summary>
-        [JsonProperty("EncryptionEnabled")]
+        [Newtonsoft.Json.JsonProperty("EncryptionEnabled")]
         public bool? EncryptionEnabled{ get; set; }
 
         /// <summary>
         /// <p>任务调度id</p>
         /// </summary>
-        [JsonProperty("ScheduleId")]
+        [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public long? ScheduleId{ get; set; }
 
         /// <summary>
         /// <p>总任务数（库数）</p>
         /// </summary>
-        [JsonProperty("TotalTasks")]
+        [Newtonsoft.Json.JsonProperty("TotalTasks")]
         public long? TotalTasks{ get; set; }
 
         /// <summary>
         /// <p>已完成任务数</p>
         /// </summary>
-        [JsonProperty("CompletedTasks")]
+        [Newtonsoft.Json.JsonProperty("CompletedTasks")]
         public long? CompletedTasks{ get; set; }
 
         /// <summary>
         /// <p>失败任务数</p>
         /// </summary>
-        [JsonProperty("FailedTasks")]
+        [Newtonsoft.Json.JsonProperty("FailedTasks")]
         public long? FailedTasks{ get; set; }
 
         /// <summary>
         /// <p>备份进度描述，如 3/5</p>
         /// </summary>
-        [JsonProperty("BackupProgress")]
+        [Newtonsoft.Json.JsonProperty("BackupProgress")]
         public string BackupProgress{ get; set; }
 
 

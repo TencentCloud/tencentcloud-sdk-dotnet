@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PromptTemplateCategoryGroup : AbstractModel
+    public class PromptTemplateCategoryGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分类列表
         /// </summary>
-        [JsonProperty("CategoryList")]
+        [Newtonsoft.Json.JsonProperty("CategoryList")]
         public PromptTemplateCategory[] CategoryList{ get; set; }
 
         /// <summary>
         /// 模块标识
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
 

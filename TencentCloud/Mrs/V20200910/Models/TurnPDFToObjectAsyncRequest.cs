@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TurnPDFToObjectAsyncRequest : AbstractModel
+    public class TurnPDFToObjectAsyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 体检报告PDF文件信息, 目前只支持传PDF文件的Base64编码字符(PDF文件不能超过10MB，如果超过建议先压缩PDF，再转成base64)
         /// </summary>
-        [JsonProperty("PdfInfo")]
+        [Newtonsoft.Json.JsonProperty("PdfInfo")]
         public PdfInfo PdfInfo{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mrs.V20200910.Models
         /// 如果该字段为true,那么就会自动判断是电子版还是图片，自动选择直接读取文字还是 OCR 方式.
         /// 如果该字段为false, 那么始终采用 OCR 方式
         /// </summary>
-        [JsonProperty("TextBasedPdfFlag")]
+        [Newtonsoft.Json.JsonProperty("TextBasedPdfFlag")]
         public bool? TextBasedPdfFlag{ get; set; }
 
 

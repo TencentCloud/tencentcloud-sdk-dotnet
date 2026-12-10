@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixTaskInfo : AbstractModel
+    public class VulFixTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 修复任务主键ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
@@ -46,37 +44,37 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 4：全部修复失败
         /// 5：停止修复
         /// </summary>
-        [JsonProperty("FixStatus")]
+        [Newtonsoft.Json.JsonProperty("FixStatus")]
         public long? FixStatus{ get; set; }
 
         /// <summary>
         /// 修复资产总数
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public long? AssetCount{ get; set; }
 
         /// <summary>
         /// 修复成功数
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// 修复失败数
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public long? FailCount{ get; set; }
 
         /// <summary>
         /// 修复中数量
         /// </summary>
-        [JsonProperty("FixingCount")]
+        [Newtonsoft.Json.JsonProperty("FixingCount")]
         public long? FixingCount{ get; set; }
 
         /// <summary>
         /// 排队中数量（等待下发或等待快照创建）
         /// </summary>
-        [JsonProperty("QueueCount")]
+        [Newtonsoft.Json.JsonProperty("QueueCount")]
         public long? QueueCount{ get; set; }
 
         /// <summary>
@@ -84,45 +82,45 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 取值范围：[0, 100]
         /// 补充说明：计算方式为(SuccessCount+FailCount)/AssetCount×100
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// 修复成功的漏洞数
         /// </summary>
-        [JsonProperty("SuccessVulCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessVulCount")]
         public long? SuccessVulCount{ get; set; }
 
         /// <summary>
         /// 修复失败的漏洞数
         /// </summary>
-        [JsonProperty("FailVulCount")]
+        [Newtonsoft.Json.JsonProperty("FailVulCount")]
         public long? FailVulCount{ get; set; }
 
         /// <summary>
         /// 修复的漏洞名称列表
         /// </summary>
-        [JsonProperty("VulNames")]
+        [Newtonsoft.Json.JsonProperty("VulNames")]
         public string[] VulNames{ get; set; }
 
         /// <summary>
         /// 修复启动时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 修复结束时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 漏洞维度修复状态列表，每个漏洞的修复状态详情
         /// </summary>
-        [JsonProperty("VulFixStatusList")]
+        [Newtonsoft.Json.JsonProperty("VulFixStatusList")]
         public VulFixStatusItem[] VulFixStatusList{ get; set; }
 
 

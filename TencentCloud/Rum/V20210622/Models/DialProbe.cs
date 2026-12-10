@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DialProbe : AbstractModel
+    public class DialProbe : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>探测目标 IP</p>
         /// </summary>
-        [JsonProperty("TargetIp")]
+        [Newtonsoft.Json.JsonProperty("TargetIp")]
         public string TargetIp{ get; set; }
 
         /// <summary>
         /// <p>本次探测是否成功</p>
         /// </summary>
-        [JsonProperty("PingSuccess")]
+        [Newtonsoft.Json.JsonProperty("PingSuccess")]
         public bool? PingSuccess{ get; set; }
 
         /// <summary>
         /// <p>发送包数</p>
         /// </summary>
-        [JsonProperty("Sent")]
+        [Newtonsoft.Json.JsonProperty("Sent")]
         public float? Sent{ get; set; }
 
         /// <summary>
         /// <p>接收包数</p>
         /// </summary>
-        [JsonProperty("Received")]
+        [Newtonsoft.Json.JsonProperty("Received")]
         public float? Received{ get; set; }
 
         /// <summary>
         /// <p>丢包率，0 到 100</p>
         /// </summary>
-        [JsonProperty("Loss")]
+        [Newtonsoft.Json.JsonProperty("Loss")]
         public float? Loss{ get; set; }
 
         /// <summary>
         /// <p>最小时延，单位毫秒</p>
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public float? Min{ get; set; }
 
         /// <summary>
         /// <p>最大时延，单位毫秒</p>
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public float? Max{ get; set; }
 
         /// <summary>
         /// <p>平均时延，单位毫秒</p>
         /// </summary>
-        [JsonProperty("Avg")]
+        [Newtonsoft.Json.JsonProperty("Avg")]
         public float? Avg{ get; set; }
 
         /// <summary>
         /// <p>探测协议</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>探测目标域名或地址</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>未探测原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SkipReason")]
+        [Newtonsoft.Json.JsonProperty("SkipReason")]
         public string SkipReason{ get; set; }
 
         /// <summary>
         /// <p>目标 IP 所在地区。与客户端地区无关。无法解析时为未知。</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>目标 IP 所属运营商。与客户端运营商无关。无法解析时为未知。</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// <p>目标探测状态。例如，ok 表示探测成功。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

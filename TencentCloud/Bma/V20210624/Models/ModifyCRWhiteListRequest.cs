@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCRWhiteListRequest : AbstractModel
+    public class ModifyCRWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该字段已废弃，白名单ID
         /// </summary>
-        [JsonProperty("WhiteListId")]
+        [Newtonsoft.Json.JsonProperty("WhiteListId")]
         public long? WhiteListId{ get; set; }
 
         /// <summary>
         /// 该字段已废弃，平台名称
         /// </summary>
-        [JsonProperty("PlatForm")]
+        [Newtonsoft.Json.JsonProperty("PlatForm")]
         public string PlatForm{ get; set; }
 
         /// <summary>
         /// 该字段已废弃，平台站点链接
         /// </summary>
-        [JsonProperty("PlatUrl")]
+        [Newtonsoft.Json.JsonProperty("PlatUrl")]
         public string PlatUrl{ get; set; }
 
         /// <summary>
         /// 该字段已废弃，作者ID
         /// </summary>
-        [JsonProperty("AuthorId")]
+        [Newtonsoft.Json.JsonProperty("AuthorId")]
         public string AuthorId{ get; set; }
 
         /// <summary>
         /// 该字段已废弃，作品ID
         /// </summary>
-        [JsonProperty("WorksId")]
+        [Newtonsoft.Json.JsonProperty("WorksId")]
         public long? WorksId{ get; set; }
 
         /// <summary>
         /// 作品ID
         /// </summary>
-        [JsonProperty("WorkId")]
+        [Newtonsoft.Json.JsonProperty("WorkId")]
         public long? WorkId{ get; set; }
 
         /// <summary>
         /// 白名单列表，以\n分割
         /// </summary>
-        [JsonProperty("WhiteSites")]
+        [Newtonsoft.Json.JsonProperty("WhiteSites")]
         public string WhiteSites{ get; set; }
 
 

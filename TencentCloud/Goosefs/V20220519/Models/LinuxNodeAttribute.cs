@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LinuxNodeAttribute : AbstractModel
+    public class LinuxNodeAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cvmId
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 节点所属vpcid
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 节点所属子网id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// linux客户端节点地址
         /// </summary>
-        [JsonProperty("LinuxClientNodeIp")]
+        [Newtonsoft.Json.JsonProperty("LinuxClientNodeIp")]
         public string LinuxClientNodeIp{ get; set; }
 
         /// <summary>
         /// 自定义挂载点
         /// </summary>
-        [JsonProperty("MountPoint")]
+        [Newtonsoft.Json.JsonProperty("MountPoint")]
         public string MountPoint{ get; set; }
 
 

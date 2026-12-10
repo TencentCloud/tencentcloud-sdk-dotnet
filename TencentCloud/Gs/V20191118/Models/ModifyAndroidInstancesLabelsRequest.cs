@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAndroidInstancesLabelsRequest : AbstractModel
+    public class ModifyAndroidInstancesLabelsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓实例 ID 列表
         /// </summary>
-        [JsonProperty("AndroidInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceIds")]
         public string[] AndroidInstanceIds{ get; set; }
 
         /// <summary>
         /// 操作类型。ADD：标签键不存在的添加新标签，标签键存在的将覆盖原有标签REMOVE：根据标签键删除标签REPLACE：使用请求标签列表替换原来所有标签CLEAR：清除所有标签
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 安卓实例标签列表
         /// </summary>
-        [JsonProperty("AndroidInstanceLabels")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceLabels")]
         public AndroidInstanceLabel[] AndroidInstanceLabels{ get; set; }
 
 

@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectTaskPackage : AbstractModel
+    public class DetectTaskPackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源类型
         /// TASK 探测任务
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 额度
         /// </summary>
-        [JsonProperty("Quota")]
+        [Newtonsoft.Json.JsonProperty("Quota")]
         public ulong? Quota{ get; set; }
 
         /// <summary>
         /// 套餐过期时间
         /// </summary>
-        [JsonProperty("CurrentDeadline")]
+        [Newtonsoft.Json.JsonProperty("CurrentDeadline")]
         public string CurrentDeadline{ get; set; }
 
         /// <summary>
         /// 套餐创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 是否过期0否1是
         /// </summary>
-        [JsonProperty("IsExpire")]
+        [Newtonsoft.Json.JsonProperty("IsExpire")]
         public ulong? IsExpire{ get; set; }
 
         /// <summary>
@@ -68,32 +66,32 @@ namespace TencentCloud.Igtm.V20231024.Models
         /// DESTROYED：销毁
         /// REFUNDED：已退款
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 是否自动续费0不1是
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 计费项
         /// </summary>
-        [JsonProperty("CostItemList")]
+        [Newtonsoft.Json.JsonProperty("CostItemList")]
         public CostItem[] CostItemList{ get; set; }
 
         /// <summary>
         /// 探测任务类型：100系统设定；200计费；300管理系统；110D监控迁移的免费任务；120容灾切换任务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public ulong? Group{ get; set; }
 
 

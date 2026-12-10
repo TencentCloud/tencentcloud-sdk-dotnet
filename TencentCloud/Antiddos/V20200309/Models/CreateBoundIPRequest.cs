@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBoundIPRequest : AbstractModel
+    public class CreateBoundIPRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DDoS防护子产品代号（bgp表示独享包；bgp-multip表示共享包）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 资源实例ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 绑定到资源实例的IP数组，当资源实例为高防包(独享包)时，数组只允许填1个IP；当没有要绑定的IP时可以为空数组；但是BoundDevList和UnBoundDevList至少有一个不为空；
         /// </summary>
-        [JsonProperty("BoundDevList")]
+        [Newtonsoft.Json.JsonProperty("BoundDevList")]
         public BoundIpInfo[] BoundDevList{ get; set; }
 
         /// <summary>
         /// 与资源实例解绑的IP数组，当资源实例为高防包(独享包)时，数组只允许填1个IP；当没有要解绑的IP时可以为空数组；但是BoundDevList和UnBoundDevList至少有一个不为空；
         /// </summary>
-        [JsonProperty("UnBoundDevList")]
+        [Newtonsoft.Json.JsonProperty("UnBoundDevList")]
         public BoundIpInfo[] UnBoundDevList{ get; set; }
 
         /// <summary>
         /// 已弃用，不填
         /// </summary>
-        [JsonProperty("CopyPolicy")]
+        [Newtonsoft.Json.JsonProperty("CopyPolicy")]
         public string CopyPolicy{ get; set; }
 
         /// <summary>
         /// 如果该资源实例为域名化资产以及跨地域绑定则，该参数必填
         /// </summary>
-        [JsonProperty("FilterRegion")]
+        [Newtonsoft.Json.JsonProperty("FilterRegion")]
         public string FilterRegion{ get; set; }
 
 

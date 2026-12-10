@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebHookHostLabel : AbstractModel
+    public class WebHookHostLabel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机范围[1:所属项目|2:腾讯云标签|3:主机安全标签|4:自选]空数组为全部
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 主机项目或标签内容
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
 

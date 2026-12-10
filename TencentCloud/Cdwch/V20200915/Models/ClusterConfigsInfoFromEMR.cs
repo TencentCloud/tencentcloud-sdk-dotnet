@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterConfigsInfoFromEMR : AbstractModel
+    public class ClusterConfigsInfoFromEMR : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置文件名称
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 配置文件对应的相关属性信息
         /// </summary>
-        [JsonProperty("FileConf")]
+        [Newtonsoft.Json.JsonProperty("FileConf")]
         public string FileConf{ get; set; }
 
         /// <summary>
         /// 配置文件对应的其他属性信息
         /// </summary>
-        [JsonProperty("KeyConf")]
+        [Newtonsoft.Json.JsonProperty("KeyConf")]
         public string KeyConf{ get; set; }
 
         /// <summary>
         /// 配置文件的内容，base64编码
         /// </summary>
-        [JsonProperty("OriParam")]
+        [Newtonsoft.Json.JsonProperty("OriParam")]
         public string OriParam{ get; set; }
 
         /// <summary>
         /// 用于表示当前配置文件是不是有过修改后没有重启，提醒用户需要重启
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public long? NeedRestart{ get; set; }
 
         /// <summary>
         /// 保存配置文件的路径
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// 节点级配置的ip，当ConfigLevel取值为node时，此参数必选；
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 可选参数，参数取值：node,cluster; node: 节点级参数配置，cluster: 实例级参数配置；
         /// </summary>
-        [JsonProperty("ConfigLevel")]
+        [Newtonsoft.Json.JsonProperty("ConfigLevel")]
         public string ConfigLevel{ get; set; }
 
 

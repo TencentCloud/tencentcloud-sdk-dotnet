@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralExaminationBaseItem : AbstractModel
+    public class GeneralExaminationBaseItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生命体征
         /// </summary>
-        [JsonProperty("VitalSign")]
+        [Newtonsoft.Json.JsonProperty("VitalSign")]
         public GeneralExaminationVitalSign VitalSign{ get; set; }
 
         /// <summary>
         /// 其他
         /// </summary>
-        [JsonProperty("Others")]
+        [Newtonsoft.Json.JsonProperty("Others")]
         public GeneralExaminationOthers Others{ get; set; }
 
         /// <summary>
         /// 小结
         /// </summary>
-        [JsonProperty("BriefSummary")]
+        [Newtonsoft.Json.JsonProperty("BriefSummary")]
         public GeneralExaminationBriefSummary BriefSummary{ get; set; }
 
 

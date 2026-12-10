@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCosAuditBucketMonitorStatusRequest : AbstractModel
+    public class ModifyCosAuditBucketMonitorStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储桶集合
         /// </summary>
-        [JsonProperty("BucketNameSet")]
+        [Newtonsoft.Json.JsonProperty("BucketNameSet")]
         public string[] BucketNameSet{ get; set; }
 
         /// <summary>
         /// 0 关闭 1 开启
         /// </summary>
-        [JsonProperty("MonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("MonitorStatus")]
         public ulong? MonitorStatus{ get; set; }
 
 

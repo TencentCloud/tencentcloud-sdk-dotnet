@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveOfflineExportTaskRequest : AbstractModel
+    public class RemoveOfflineExportTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 是否保留文件，1保留，非1删除
         /// </summary>
-        [JsonProperty("KeepFile")]
+        [Newtonsoft.Json.JsonProperty("KeepFile")]
         public long? KeepFile{ get; set; }
 
 

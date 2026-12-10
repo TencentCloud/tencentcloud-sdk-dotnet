@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadCertificateRequest : AbstractModel
+    public class UploadCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书内容。
         /// </summary>
-        [JsonProperty("CertificatePublicKey")]
+        [Newtonsoft.Json.JsonProperty("CertificatePublicKey")]
         public string CertificatePublicKey{ get; set; }
 
         /// <summary>
         /// 私钥内容，证书类型为 SVR 时必填，为 CA 时可不填。
         /// </summary>
-        [JsonProperty("CertificatePrivateKey")]
+        [Newtonsoft.Json.JsonProperty("CertificatePrivateKey")]
         public string CertificatePrivateKey{ get; set; }
 
         /// <summary>
         /// 证书类型，默认 SVR。CA = CA证书，SVR = 服务器证书。
         /// </summary>
-        [JsonProperty("CertificateType")]
+        [Newtonsoft.Json.JsonProperty("CertificateType")]
         public string CertificateType{ get; set; }
 
         /// <summary>
         /// 备注名称。
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 项目 ID。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 证书用途/证书来源。“CLB，CDN，WAF，LIVE，DDOS”
         /// </summary>
-        [JsonProperty("CertificateUse")]
+        [Newtonsoft.Json.JsonProperty("CertificateUse")]
         public string CertificateUse{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// 相同的证书是否允许重复上传； true：允许上传相同指纹的证书；  false：不允许上传相同指纹的证书； 默认值：true
         /// </summary>
-        [JsonProperty("Repeatable")]
+        [Newtonsoft.Json.JsonProperty("Repeatable")]
         public bool? Repeatable{ get; set; }
 
         /// <summary>
         /// 私钥密码
         /// </summary>
-        [JsonProperty("KeyPassword")]
+        [Newtonsoft.Json.JsonProperty("KeyPassword")]
         public string KeyPassword{ get; set; }
 
 

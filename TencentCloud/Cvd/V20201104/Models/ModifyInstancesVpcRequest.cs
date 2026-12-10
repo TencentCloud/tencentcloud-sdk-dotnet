@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstancesVpcRequest : AbstractModel
+    public class ModifyInstancesVpcRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID数组</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>私有网络ID</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网ID</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>租户vpc的dns</p><p>参数格式：“189.0.01”</p>
         /// </summary>
-        [JsonProperty("DnsServerSet")]
+        [Newtonsoft.Json.JsonProperty("DnsServerSet")]
         public string[] DnsServerSet{ get; set; }
 
 

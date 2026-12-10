@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessRule : AbstractModel
+    public class AccessRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模块</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>功能权限点</p>
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string[] ActionType{ get; set; }
 
         /// <summary>
         /// <p>数据权限点</p>
         /// </summary>
-        [JsonProperty("DataActionType")]
+        [Newtonsoft.Json.JsonProperty("DataActionType")]
         public string[] DataActionType{ get; set; }
 
         /// <summary>
         /// <p>功能权限点名称</p>
         /// </summary>
-        [JsonProperty("ActionTypeName")]
+        [Newtonsoft.Json.JsonProperty("ActionTypeName")]
         public string[] ActionTypeName{ get; set; }
 
 

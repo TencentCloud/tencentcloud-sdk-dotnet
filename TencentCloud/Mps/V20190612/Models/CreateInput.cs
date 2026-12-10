@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInput : AbstractModel
+    public class CreateInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入名称，可填大小写、数字和下划线，长度为[1, 32]。
         /// </summary>
-        [JsonProperty("InputName")]
+        [Newtonsoft.Json.JsonProperty("InputName")]
         public string InputName{ get; set; }
 
         /// <summary>
         /// 输入的协议，可选[SRT|RTP|RTMP|RTMP_PULL|RTSP_PULL|RIST]。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 输入描述，长度为[0, 255]。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 输入的IP白名单，格式为CIDR。
         /// </summary>
-        [JsonProperty("AllowIpList")]
+        [Newtonsoft.Json.JsonProperty("AllowIpList")]
         public string[] AllowIpList{ get; set; }
 
         /// <summary>
         /// 输入的SRT配置信息。
         /// </summary>
-        [JsonProperty("SRTSettings")]
+        [Newtonsoft.Json.JsonProperty("SRTSettings")]
         public CreateInputSRTSettings SRTSettings{ get; set; }
 
         /// <summary>
         /// 输入的RTP配置信息。
         /// </summary>
-        [JsonProperty("RTPSettings")]
+        [Newtonsoft.Json.JsonProperty("RTPSettings")]
         public CreateInputRTPSettings RTPSettings{ get; set; }
 
         /// <summary>
         /// 输入的主备开关，可选[OPEN|CLOSE]，默认为CLOSE。
         /// </summary>
-        [JsonProperty("FailOver")]
+        [Newtonsoft.Json.JsonProperty("FailOver")]
         public string FailOver{ get; set; }
 
         /// <summary>
         /// 输入的RTMP_PULL配置信息。
         /// </summary>
-        [JsonProperty("RTMPPullSettings")]
+        [Newtonsoft.Json.JsonProperty("RTMPPullSettings")]
         public CreateInputRTMPPullSettings RTMPPullSettings{ get; set; }
 
         /// <summary>
         /// 输入的RTSP_PULL配置信息。
         /// </summary>
-        [JsonProperty("RTSPPullSettings")]
+        [Newtonsoft.Json.JsonProperty("RTSPPullSettings")]
         public CreateInputRTSPPullSettings RTSPPullSettings{ get; set; }
 
         /// <summary>
         /// 输入的HLS_PULL配置信息。
         /// </summary>
-        [JsonProperty("HLSPullSettings")]
+        [Newtonsoft.Json.JsonProperty("HLSPullSettings")]
         public CreateInputHLSPullSettings HLSPullSettings{ get; set; }
 
         /// <summary>
         /// 延播平滑吐流配置信息。
         /// </summary>
-        [JsonProperty("ResilientStream")]
+        [Newtonsoft.Json.JsonProperty("ResilientStream")]
         public ResilientStreamConf ResilientStream{ get; set; }
 
         /// <summary>
         /// 绑定的输入安全组 ID。 
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 可用区，非必填，如果开启容灾必须输入两个不同的可用区，否则最多只允许输入一个可用区。	
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// 输入的RIST配置信息。
         /// </summary>
-        [JsonProperty("RISTSettings")]
+        [Newtonsoft.Json.JsonProperty("RISTSettings")]
         public CreateInputRISTSettings RISTSettings{ get; set; }
 
         /// <summary>
         /// 输入节点的地区
         /// </summary>
-        [JsonProperty("InputRegion")]
+        [Newtonsoft.Json.JsonProperty("InputRegion")]
         public string InputRegion{ get; set; }
 
         /// <summary>
         /// 冷热备相关
         /// </summary>
-        [JsonProperty("FailOverOption")]
+        [Newtonsoft.Json.JsonProperty("FailOverOption")]
         public FailOverOption FailOverOption{ get; set; }
 
 

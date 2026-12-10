@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineItem : AbstractModel
+    public class LineItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解析线路名称。
         /// </summary>
-        [JsonProperty("LineName")]
+        [Newtonsoft.Json.JsonProperty("LineName")]
         public string LineName{ get; set; }
 
         /// <summary>
         /// 解析线路 ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LineId")]
+        [Newtonsoft.Json.JsonProperty("LineId")]
         public string LineId{ get; set; }
 
         /// <summary>
         /// 当前线路在当前域名下是否可用。
         /// </summary>
-        [JsonProperty("Useful")]
+        [Newtonsoft.Json.JsonProperty("Useful")]
         public bool? Useful{ get; set; }
 
         /// <summary>
         /// 当前线路最低套餐等级要求。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Grade")]
+        [Newtonsoft.Json.JsonProperty("Grade")]
         public string Grade{ get; set; }
 
         /// <summary>
         /// 当前线路分类下的子线路列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubGroup")]
+        [Newtonsoft.Json.JsonProperty("SubGroup")]
         public LineItem[] SubGroup{ get; set; }
 
         /// <summary>
         /// 自定义线路分组内包含的线路。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Lines")]
+        [Newtonsoft.Json.JsonProperty("Lines")]
         public string[] Lines{ get; set; }
 
 

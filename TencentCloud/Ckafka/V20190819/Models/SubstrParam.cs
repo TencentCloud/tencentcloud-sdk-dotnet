@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubstrParam : AbstractModel
+    public class SubstrParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 截取起始位置
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public long? Start{ get; set; }
 
         /// <summary>
         /// 截取截止位置
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public long? End{ get; set; }
 
 

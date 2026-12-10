@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Controlcenter.V20230110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountFactoryItem : AbstractModel
+    public class AccountFactoryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号工厂基线项唯一标识，只能包含英文字母、数字和@、,._[]-:()（）【】+=，。，长度2-128个字符。
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
         /// 基线项名称，功能项名字唯一，仅支持英文字母、数宇、汉字、符号@、＆_[]-的组合，1-25个中文或英文字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 基线项英文名称，基线项名字唯一，仅支持英文字母、数字、空格、符号@、＆_[]-的组合，1-64个英文字符。
         /// </summary>
-        [JsonProperty("NameEn")]
+        [Newtonsoft.Json.JsonProperty("NameEn")]
         public string NameEn{ get; set; }
 
         /// <summary>
         /// 基线项权重，数值小权重越高，取值范围大于等于0。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// 基线项是否必填，1必填，0非必填
         /// </summary>
-        [JsonProperty("Required")]
+        [Newtonsoft.Json.JsonProperty("Required")]
         public long? Required{ get; set; }
 
         /// <summary>
         /// 基线项依赖项，N的取值范围与该基线项依赖的其它基线项个数有关。
         /// </summary>
-        [JsonProperty("DependsOn")]
+        [Newtonsoft.Json.JsonProperty("DependsOn")]
         public DependsOnItem[] DependsOn{ get; set; }
 
         /// <summary>
         /// 基线描述，长度为2~256个英文或中文字符，默认值为空。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 基线项英文描述，长度为2~1024个英文字符，默认值为空。
         /// </summary>
-        [JsonProperty("DescriptionEn")]
+        [Newtonsoft.Json.JsonProperty("DescriptionEn")]
         public string DescriptionEn{ get; set; }
 
         /// <summary>
         /// 基线分类，长度为2~32个英文或中文字符，不能为空。
         /// </summary>
-        [JsonProperty("Classify")]
+        [Newtonsoft.Json.JsonProperty("Classify")]
         public string Classify{ get; set; }
 
         /// <summary>
         /// 基线英文分类，长度为2~64个英文字符，不能为空。
         /// </summary>
-        [JsonProperty("ClassifyEn")]
+        [Newtonsoft.Json.JsonProperty("ClassifyEn")]
         public string ClassifyEn{ get; set; }
 
 

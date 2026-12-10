@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DenyActionParameters : AbstractModel
+    public class DenyActionParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 启用后，对触发规则的客户端 IP 持续拦截。当启用该选项时，必须同时指定 BlockIpDuration 参数。
         /// 注意：该选项不可与 ReturnCustomPage 或 Stall 选项同时启用。
         /// </summary>
-        [JsonProperty("BlockIp")]
+        [Newtonsoft.Json.JsonProperty("BlockIp")]
         public string BlockIp{ get; set; }
 
         /// <summary>
         /// 当 BlockIP 为 on 时IP 的封禁时长。
         /// </summary>
-        [JsonProperty("BlockIpDuration")]
+        [Newtonsoft.Json.JsonProperty("BlockIpDuration")]
         public string BlockIpDuration{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 启用后，使用自定义页面内容拦截（响应）请求，当启用该选项时，必须同时指定 ResponseCode 和 ErrorPageId 参数。
         /// 注意：该选项不可与 BlockIp 或 Stall 选项同时启用。
         /// </summary>
-        [JsonProperty("ReturnCustomPage")]
+        [Newtonsoft.Json.JsonProperty("ReturnCustomPage")]
         public string ReturnCustomPage{ get; set; }
 
         /// <summary>
         /// 自定义页面的状态码。
         /// </summary>
-        [JsonProperty("ResponseCode")]
+        [Newtonsoft.Json.JsonProperty("ResponseCode")]
         public string ResponseCode{ get; set; }
 
         /// <summary>
         /// 自定义页面的PageId。
         /// </summary>
-        [JsonProperty("ErrorPageId")]
+        [Newtonsoft.Json.JsonProperty("ErrorPageId")]
         public string ErrorPageId{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 启用后，不再响应当前连接会话内请求，且不会主动断开连接。用于爬虫对抗时，消耗客户端连接资源。
         /// 注意：该选项不可与 BlockIp 或 ReturnCustomPage 选项同时启用。
         /// </summary>
-        [JsonProperty("Stall")]
+        [Newtonsoft.Json.JsonProperty("Stall")]
         public string Stall{ get; set; }
 
 

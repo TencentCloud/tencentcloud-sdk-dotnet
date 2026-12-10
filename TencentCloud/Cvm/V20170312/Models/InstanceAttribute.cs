@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceAttribute : AbstractModel
+    public class InstanceAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例属性信息。
         /// </summary>
-        [JsonProperty("Attributes")]
+        [Newtonsoft.Json.JsonProperty("Attributes")]
         public Attribute Attributes{ get; set; }
 
 

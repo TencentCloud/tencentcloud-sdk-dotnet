@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneDetail : AbstractModel
+    public class ZoneDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 是否为隐藏可用区
         /// </summary>
-        [JsonProperty("Hidden")]
+        [Newtonsoft.Json.JsonProperty("Hidden")]
         public bool? Hidden{ get; set; }
 
 

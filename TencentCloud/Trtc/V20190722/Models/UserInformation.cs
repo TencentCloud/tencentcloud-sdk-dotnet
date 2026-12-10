@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserInformation : AbstractModel
+    public class UserInformation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 房间号
         /// </summary>
-        [JsonProperty("RoomStr")]
+        [Newtonsoft.Json.JsonProperty("RoomStr")]
         public string RoomStr{ get; set; }
 
         /// <summary>
         /// 用户Id
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户进房时间
         /// </summary>
-        [JsonProperty("JoinTs")]
+        [Newtonsoft.Json.JsonProperty("JoinTs")]
         public ulong? JoinTs{ get; set; }
 
         /// <summary>
         /// 用户退房时间，用户没有退房则返回当前时间
         /// </summary>
-        [JsonProperty("LeaveTs")]
+        [Newtonsoft.Json.JsonProperty("LeaveTs")]
         public ulong? LeaveTs{ get; set; }
 
         /// <summary>
         /// 终端类型
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// Sdk版本号
         /// </summary>
-        [JsonProperty("SdkVersion")]
+        [Newtonsoft.Json.JsonProperty("SdkVersion")]
         public string SdkVersion{ get; set; }
 
         /// <summary>
         /// 客户端IP地址
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// 判断用户是否已经离开房间
         /// </summary>
-        [JsonProperty("Finished")]
+        [Newtonsoft.Json.JsonProperty("Finished")]
         public bool? Finished{ get; set; }
 
 

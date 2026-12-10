@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneSetting : AbstractModel
+    public class ZoneSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点名称。
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
@@ -35,168 +33,168 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> mainland：中国境内加速；</li>
         /// <li> overseas：中国境外加速。</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 节点缓存键配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CacheKey")]
+        [Newtonsoft.Json.JsonProperty("CacheKey")]
         public CacheKey CacheKey{ get; set; }
 
         /// <summary>
         /// Quic访问配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Quic")]
+        [Newtonsoft.Json.JsonProperty("Quic")]
         public Quic Quic{ get; set; }
 
         /// <summary>
         /// POST请求传输配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PostMaxSize")]
+        [Newtonsoft.Json.JsonProperty("PostMaxSize")]
         public PostMaxSize PostMaxSize{ get; set; }
 
         /// <summary>
         /// 智能压缩配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public Compression Compression{ get; set; }
 
         /// <summary>
         /// Http2回源配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpstreamHttp2")]
+        [Newtonsoft.Json.JsonProperty("UpstreamHttp2")]
         public UpstreamHttp2 UpstreamHttp2{ get; set; }
 
         /// <summary>
         /// 访问协议强制Https跳转配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ForceRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForceRedirect")]
         public ForceRedirect ForceRedirect{ get; set; }
 
         /// <summary>
         /// 缓存过期时间配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CacheConfig")]
+        [Newtonsoft.Json.JsonProperty("CacheConfig")]
         public CacheConfig CacheConfig{ get; set; }
 
         /// <summary>
         /// 源站配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public Origin Origin{ get; set; }
 
         /// <summary>
         /// 智能加速配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SmartRouting")]
+        [Newtonsoft.Json.JsonProperty("SmartRouting")]
         public SmartRouting SmartRouting{ get; set; }
 
         /// <summary>
         /// 浏览器缓存配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public MaxAge MaxAge{ get; set; }
 
         /// <summary>
         /// 离线缓存配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OfflineCache")]
+        [Newtonsoft.Json.JsonProperty("OfflineCache")]
         public OfflineCache OfflineCache{ get; set; }
 
         /// <summary>
         /// WebSocket配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebSocket")]
+        [Newtonsoft.Json.JsonProperty("WebSocket")]
         public WebSocket WebSocket{ get; set; }
 
         /// <summary>
         /// 客户端IP回源请求头配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientIpHeader")]
+        [Newtonsoft.Json.JsonProperty("ClientIpHeader")]
         public ClientIpHeader ClientIpHeader{ get; set; }
 
         /// <summary>
         /// 缓存预刷新配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CachePrefresh")]
+        [Newtonsoft.Json.JsonProperty("CachePrefresh")]
         public CachePrefresh CachePrefresh{ get; set; }
 
         /// <summary>
         /// Ipv6访问配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public Ipv6 Ipv6{ get; set; }
 
         /// <summary>
         /// Https 加速配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Https")]
+        [Newtonsoft.Json.JsonProperty("Https")]
         public Https Https{ get; set; }
 
         /// <summary>
         /// 回源时是否携带客户端IP所属地域信息的配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientIpCountry")]
+        [Newtonsoft.Json.JsonProperty("ClientIpCountry")]
         public ClientIpCountry ClientIpCountry{ get; set; }
 
         /// <summary>
         /// Grpc协议支持配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Grpc")]
+        [Newtonsoft.Json.JsonProperty("Grpc")]
         public Grpc Grpc{ get; set; }
 
         /// <summary>
         /// 网络错误日志记录配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetworkErrorLogging")]
+        [Newtonsoft.Json.JsonProperty("NetworkErrorLogging")]
         public NetworkErrorLogging NetworkErrorLogging{ get; set; }
 
         /// <summary>
         /// 图片优化相关配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageOptimize")]
+        [Newtonsoft.Json.JsonProperty("ImageOptimize")]
         public ImageOptimize ImageOptimize{ get; set; }
 
         /// <summary>
         /// 中国大陆加速优化配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccelerateMainland")]
+        [Newtonsoft.Json.JsonProperty("AccelerateMainland")]
         public AccelerateMainland AccelerateMainland{ get; set; }
 
         /// <summary>
         /// 标准 Debug 配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StandardDebug")]
+        [Newtonsoft.Json.JsonProperty("StandardDebug")]
         public StandardDebug StandardDebug{ get; set; }
 
         /// <summary>
         /// 视频即时处理配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JITVideoProcess")]
+        [Newtonsoft.Json.JsonProperty("JITVideoProcess")]
         public JITVideoProcess JITVideoProcess{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CaCertificateItem : AbstractModel
+    public class CaCertificateItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>证书的公用名(Common Name)</p>
         /// </summary>
-        [JsonProperty("CaCn")]
+        [Newtonsoft.Json.JsonProperty("CaCn")]
         public string CaCn{ get; set; }
 
         /// <summary>
         /// <p>证书内容</p>
         /// </summary>
-        [JsonProperty("CaCertificate")]
+        [Newtonsoft.Json.JsonProperty("CaCertificate")]
         public string CaCertificate{ get; set; }
 
         /// <summary>
         /// <p>CA证书ID号</p>
         /// </summary>
-        [JsonProperty("CaSn")]
+        [Newtonsoft.Json.JsonProperty("CaSn")]
         public string CaSn{ get; set; }
 
         /// <summary>
         /// <p>证书格式，当前仅支持 PEM 格式</p>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// <p>验证证书内容</p>
         /// </summary>
-        [JsonProperty("VerificationCertificate")]
+        [Newtonsoft.Json.JsonProperty("VerificationCertificate")]
         public string VerificationCertificate{ get; set; }
 
         /// <summary>
         /// <p>CA证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>上次激活时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("LastActivationTime")]
+        [Newtonsoft.Json.JsonProperty("LastActivationTime")]
         public long? LastActivationTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public long? CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>上次去激活时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("LastInactivationTime")]
+        [Newtonsoft.Json.JsonProperty("LastInactivationTime")]
         public long? LastInactivationTime{ get; set; }
 
         /// <summary>
         /// <p>Ca证书颁发者CN</p>
         /// </summary>
-        [JsonProperty("CaIssuerCn")]
+        [Newtonsoft.Json.JsonProperty("CaIssuerCn")]
         public string CaIssuerCn{ get; set; }
 
         /// <summary>
         /// <p>生效时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("NotBeforeTime")]
+        [Newtonsoft.Json.JsonProperty("NotBeforeTime")]
         public long? NotBeforeTime{ get; set; }
 
         /// <summary>
         /// <p>失效时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("NotAfterTime")]
+        [Newtonsoft.Json.JsonProperty("NotAfterTime")]
         public long? NotAfterTime{ get; set; }
 
 

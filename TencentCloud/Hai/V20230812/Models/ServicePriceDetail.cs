@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServicePriceDetail : AbstractModel
+    public class ServicePriceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推理集群价格信息	
         /// </summary>
-        [JsonProperty("ServicePrice")]
+        [Newtonsoft.Json.JsonProperty("ServicePrice")]
         public ItemPrice ServicePrice{ get; set; }
 
 

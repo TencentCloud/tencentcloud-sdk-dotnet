@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSceneVideoTaskRequest : AbstractModel
+    public class CreateSceneVideoTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型名称。</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>模型版本号。</p>
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// <p>场景化类型。</p><p>枚举值：</p><ul><li>template_effect： 模板特效。</li></ul>
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
         /// <p>输入的Prompt。避免出现违规词汇，审核会进行拦截。</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// <p>指定输出的视频时长。</p><p>部分场景不支持指定时长。</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// <p>输入的首帧参考图片Url。需外网可访问。</p>
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// <p>输入的尾帧参考图片Url。</p>
         /// </summary>
-        [JsonProperty("LastImageUrl")]
+        [Newtonsoft.Json.JsonProperty("LastImageUrl")]
         public string LastImageUrl{ get; set; }
 
         /// <summary>
         /// <p>多图参考生视频时，通过该参数指定多张参考图。</p>
         /// </summary>
-        [JsonProperty("ImageInfos")]
+        [Newtonsoft.Json.JsonProperty("ImageInfos")]
         public SceneVideoReferenceImageInfo[] ImageInfos{ get; set; }
 
         /// <summary>
         /// <p>视频编辑时，指定参考视频信息。</p>
         /// </summary>
-        [JsonProperty("VideoInfos")]
+        [Newtonsoft.Json.JsonProperty("VideoInfos")]
         public SceneVideoReferenceVideoInfo[] VideoInfos{ get; set; }
 
         /// <summary>
         /// <p>常规扩展参数。</p>
         /// </summary>
-        [JsonProperty("ExtraParameters")]
+        [Newtonsoft.Json.JsonProperty("ExtraParameters")]
         public SceneVideoExtraParam ExtraParameters{ get; set; }
 
         /// <summary>
         /// <p>模型扩展参数，用于透传到模型侧。</p>
         /// </summary>
-        [JsonProperty("AdditionalParameters")]
+        [Newtonsoft.Json.JsonProperty("AdditionalParameters")]
         public string AdditionalParameters{ get; set; }
 
         /// <summary>
         /// <p>输出结果存储到私有cos，需授权响应角色权限。</p>
         /// </summary>
-        [JsonProperty("StoreCosParam")]
+        [Newtonsoft.Json.JsonProperty("StoreCosParam")]
         public SceneStoreCosParam StoreCosParam{ get; set; }
 
         /// <summary>
         /// <p>操作者名称。</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

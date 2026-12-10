@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdminChangeInvitationInfo : AbstractModel
+    public class AdminChangeInvitationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,14 +29,14 @@ namespace TencentCloud.Ess.V20201111.Models
         ///     子企业的企业 Id 可在更多-组织管理-集团组织管理处获取。如图位置![image](https://qcloudimg.tencent-cloud.cn/raw/3d4469c13ca9e66a847560fc4309c58b.png)
         /// 2. 使用接口[创建企业认证链接](https://qian.tencent.com/developers/companyApis/organizations/CreateOrganizationAuthUrl) 创建的企业，企业 Id 可以从回调[企业引导企业实名认证后回调](https://qian.tencent.com/developers/company/callback_types_staffs#%E5%8D%81%E4%B8%80-%E4%BC%81%E4%B8%9A%E5%BC%95%E5%AF%BC%E4%BC%81%E4%B8%9A%E5%AE%9E%E5%90%8D%E8%AE%A4%E8%AF%81%E5%90%8E%E5%9B%9E%E8%B0%83)得到。
         /// </summary>
-        [JsonProperty("ChangeAdminOrganizationId")]
+        [Newtonsoft.Json.JsonProperty("ChangeAdminOrganizationId")]
         public string ChangeAdminOrganizationId{ get; set; }
 
         /// <summary>
         /// 组织机构要变更的超管姓名。 
         /// 跟超管变更的操作人保持一致。
         /// </summary>
-        [JsonProperty("NewAdminName")]
+        [Newtonsoft.Json.JsonProperty("NewAdminName")]
         public string NewAdminName{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// p.s. 如果上传授权书 ，需遵循以下条件
         /// 1. 超管的信息（超管姓名，超管手机号）必须为必填参数。
         /// </summary>
-        [JsonProperty("AuthFiles")]
+        [Newtonsoft.Json.JsonProperty("AuthFiles")]
         public string[] AuthFiles{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 跟超管变更的操作人保持一致。
         /// 超管变更的手机号和超管变更的证件号，必须要传递一个。
         /// </summary>
-        [JsonProperty("NewAdminMobile")]
+        [Newtonsoft.Json.JsonProperty("NewAdminMobile")]
         public string NewAdminMobile{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 跟超管变更的操作人保持一致。
         /// </summary>
-        [JsonProperty("NewAdminIdCardType")]
+        [Newtonsoft.Json.JsonProperty("NewAdminIdCardType")]
         public string NewAdminIdCardType{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 超管变更的手机号和超管变更的证件号，必须要传递一个。
         /// </summary>
-        [JsonProperty("NewAdminIdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("NewAdminIdCardNumber")]
         public string NewAdminIdCardNumber{ get; set; }
 
 

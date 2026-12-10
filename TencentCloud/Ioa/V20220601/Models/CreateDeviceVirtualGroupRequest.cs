@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeviceVirtualGroupRequest : AbstractModel
+    public class CreateDeviceVirtualGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 必填，终端自定义分组名
         /// </summary>
-        [JsonProperty("DeviceVirtualGroupName")]
+        [Newtonsoft.Json.JsonProperty("DeviceVirtualGroupName")]
         public string DeviceVirtualGroupName{ get; set; }
 
         /// <summary>
         /// 管理域实例ID，用于CAM管理域权限分配。若企业未进行管理域的划分，可直接传入根域"1"，此时表示针对当前企业的全部设备和账号进行接口CRUD，具体CRUD的影响范围限制于相应接口的入参。
         /// </summary>
-        [JsonProperty("DomainInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DomainInstanceId")]
         public string DomainInstanceId{ get; set; }
 
         /// <summary>
         /// 详情
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 系统类型（0: win，1：linux，2: mac，4：android，5：ios，-1：全系统（SaaS一体化版本） ； 不传默认为0）(只支持32位)
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public long? OsType{ get; set; }
 
         /// <summary>
         /// 分组类型（0:手动分组；非0为自动划分分组；具体枚举值为：1:自动每小时划分分组、2:自动每天划分分组、3:自定义时间划分分组； 默认值0）(只支持32位)
         /// </summary>
-        [JsonProperty("TimeType")]
+        [Newtonsoft.Json.JsonProperty("TimeType")]
         public long? TimeType{ get; set; }
 
         /// <summary>
         /// 选填，TimeType=3时的自动划分时间，其他情况为0（单位min）(只支持32位)
         /// </summary>
-        [JsonProperty("AutoMinute")]
+        [Newtonsoft.Json.JsonProperty("AutoMinute")]
         public long? AutoMinute{ get; set; }
 
         /// <summary>
         /// 选填，手动分组不填，自动划分分组的划分规则数据
         /// </summary>
-        [JsonProperty("AutoRules")]
+        [Newtonsoft.Json.JsonProperty("AutoRules")]
         public ComplexRule AutoRules{ get; set; }
 
 

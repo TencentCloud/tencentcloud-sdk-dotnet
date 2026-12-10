@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectListRequest : AbstractModel
+    public class DescribeProjectListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>每页返回的最大项目数量，不填默认为10</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>当前页码，不填默认为1（首页）</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
 

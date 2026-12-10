@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordReplayProjectInput : AbstractModel
+    public class RecordReplayProjectInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录制拉流地址。
         /// </summary>
-        [JsonProperty("PullStreamUrl")]
+        [Newtonsoft.Json.JsonProperty("PullStreamUrl")]
         public string PullStreamUrl{ get; set; }
 
         /// <summary>
         /// 录制文件归属者。
         /// </summary>
-        [JsonProperty("MaterialOwner")]
+        [Newtonsoft.Json.JsonProperty("MaterialOwner")]
         public Entity MaterialOwner{ get; set; }
 
         /// <summary>
         /// 录制文件存储分类路径。
         /// </summary>
-        [JsonProperty("MaterialClassPath")]
+        [Newtonsoft.Json.JsonProperty("MaterialClassPath")]
         public string MaterialClassPath{ get; set; }
 
         /// <summary>
         /// 回放推流地址。
         /// </summary>
-        [JsonProperty("PushStreamUrl")]
+        [Newtonsoft.Json.JsonProperty("PushStreamUrl")]
         public string PushStreamUrl{ get; set; }
 
 

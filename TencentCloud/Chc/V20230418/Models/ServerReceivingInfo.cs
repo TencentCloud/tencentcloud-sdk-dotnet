@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerReceivingInfo : AbstractModel
+    public class ServerReceivingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备sn
         /// </summary>
-        [JsonProperty("DeviceSn")]
+        [Newtonsoft.Json.JsonProperty("DeviceSn")]
         public string DeviceSn{ get; set; }
 
         /// <summary>
         /// 设备型号-版本
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// 需要万兆机位
         /// </summary>
-        [JsonProperty("Need10GbSlot")]
+        [Newtonsoft.Json.JsonProperty("Need10GbSlot")]
         public string Need10GbSlot{ get; set; }
 
         /// <summary>
         /// 需要直流电
         /// </summary>
-        [JsonProperty("NeedDCPower")]
+        [Newtonsoft.Json.JsonProperty("NeedDCPower")]
         public string NeedDCPower{ get; set; }
 
         /// <summary>
         /// 需要外网
         /// </summary>
-        [JsonProperty("NeedExtranet")]
+        [Newtonsoft.Json.JsonProperty("NeedExtranet")]
         public string NeedExtranet{ get; set; }
 
         /// <summary>
         /// 需要虚拟化
         /// </summary>
-        [JsonProperty("NeedVirtualization")]
+        [Newtonsoft.Json.JsonProperty("NeedVirtualization")]
         public string NeedVirtualization{ get; set; }
 
         /// <summary>
         /// 硬件备注
         /// </summary>
-        [JsonProperty("HardwareMemo")]
+        [Newtonsoft.Json.JsonProperty("HardwareMemo")]
         public string HardwareMemo{ get; set; }
 
 

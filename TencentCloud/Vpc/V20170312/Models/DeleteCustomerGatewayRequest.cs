@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCustomerGatewayRequest : AbstractModel
+    public class DeleteCustomerGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对端网关ID，例如：cgw-2wqq41m9，可通过[DescribeCustomerGateways](https://cloud.tencent.com/document/api/215/17516)接口查询对端网关。
         /// </summary>
-        [JsonProperty("CustomerGatewayId")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayId")]
         public string CustomerGatewayId{ get; set; }
 
 

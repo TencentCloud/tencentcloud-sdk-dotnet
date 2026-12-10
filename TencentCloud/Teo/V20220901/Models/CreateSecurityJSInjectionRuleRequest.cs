@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSecurityJSInjectionRuleRequest : AbstractModel
+    public class CreateSecurityJSInjectionRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。	
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// JavaScript 注入规则列表。
         /// </summary>
-        [JsonProperty("JSInjectionRules")]
+        [Newtonsoft.Json.JsonProperty("JSInjectionRules")]
         public JSInjectionRule[] JSInjectionRules{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmApproverOrder : AbstractModel
+    public class DspmApproverOrder : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对应申请单id
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// 身份id。
         /// </summary>
-        [JsonProperty("IdentifyId")]
+        [Newtonsoft.Json.JsonProperty("IdentifyId")]
         public string IdentifyId{ get; set; }
 
         /// <summary>
         /// 申请人账号uin
         /// </summary>
-        [JsonProperty("ApplicantUin")]
+        [Newtonsoft.Json.JsonProperty("ApplicantUin")]
         public DspmUinUser ApplicantUin{ get; set; }
 
         /// <summary>
         /// 资产id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 资产名
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// 申请类型。0-关联身份 1-编辑身份 2-创建临时身份
         /// </summary>
-        [JsonProperty("ApplyType")]
+        [Newtonsoft.Json.JsonProperty("ApplyType")]
         public long? ApplyType{ get; set; }
 
         /// <summary>
         /// 申请权限
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public DspmDbAccountPrivilege Privilege{ get; set; }
 
         /// <summary>
         /// 从审批完成后开始计算的访问权限失效时间，临时账号有效。单位毫秒。
         /// </summary>
-        [JsonProperty("ValidatePeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidatePeriod")]
         public long? ValidatePeriod{ get; set; }
 
         /// <summary>
         /// 申请原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 管理类型。0-普通成员 1-管理员
         /// </summary>
-        [JsonProperty("ManagerType")]
+        [Newtonsoft.Json.JsonProperty("ManagerType")]
         public long? ManagerType{ get; set; }
 
         /// <summary>
         /// 个人用户信息
         /// </summary>
-        [JsonProperty("Person")]
+        [Newtonsoft.Json.JsonProperty("Person")]
         public DspmPersonUser Person{ get; set; }
 
         /// <summary>
         /// 云账号用户信息
         /// </summary>
-        [JsonProperty("SubjectUser")]
+        [Newtonsoft.Json.JsonProperty("SubjectUser")]
         public DspmUinUser SubjectUser{ get; set; }
 
         /// <summary>
         /// 对应申请单创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

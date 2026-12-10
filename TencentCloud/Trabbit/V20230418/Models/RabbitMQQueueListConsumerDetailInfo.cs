@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQQueueListConsumerDetailInfo : AbstractModel
+    public class RabbitMQQueueListConsumerDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消费者数量
         /// </summary>
-        [JsonProperty("ConsumersNumber")]
+        [Newtonsoft.Json.JsonProperty("ConsumersNumber")]
         public long? ConsumersNumber{ get; set; }
 
 

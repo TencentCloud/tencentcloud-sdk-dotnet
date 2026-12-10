@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmallVideoLayoutParams : AbstractModel
+    public class SmallVideoLayoutParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代表小画面对应的用户ID。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 代表小画面对应的流类型，0为摄像头，1为屏幕分享。小画面为web用户时此值填0。
         /// </summary>
-        [JsonProperty("StreamType")]
+        [Newtonsoft.Json.JsonProperty("StreamType")]
         public ulong? StreamType{ get; set; }
 
         /// <summary>
         /// 小画面在输出时的宽度，单位为像素值，不填默认为0。
         /// </summary>
-        [JsonProperty("ImageWidth")]
+        [Newtonsoft.Json.JsonProperty("ImageWidth")]
         public ulong? ImageWidth{ get; set; }
 
         /// <summary>
         /// 小画面在输出时的高度，单位为像素值，不填默认为0。
         /// </summary>
-        [JsonProperty("ImageHeight")]
+        [Newtonsoft.Json.JsonProperty("ImageHeight")]
         public ulong? ImageHeight{ get; set; }
 
         /// <summary>
         /// 小画面在输出时的X偏移，单位为像素值，LocationX与ImageWidth之和不能超过混流输出的总宽度，不填默认为0。
         /// </summary>
-        [JsonProperty("LocationX")]
+        [Newtonsoft.Json.JsonProperty("LocationX")]
         public ulong? LocationX{ get; set; }
 
         /// <summary>
         /// 小画面在输出时的Y偏移，单位为像素值，LocationY与ImageHeight之和不能超过混流输出的总高度，不填默认为0。
         /// </summary>
-        [JsonProperty("LocationY")]
+        [Newtonsoft.Json.JsonProperty("LocationY")]
         public ulong? LocationY{ get; set; }
 
 

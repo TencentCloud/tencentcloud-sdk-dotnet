@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteClusterVirtualNodeRequest : AbstractModel
+    public class DeleteClusterVirtualNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，通过DescribeClusters接口获取
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 虚拟节点ID列表
         /// </summary>
-        [JsonProperty("NodeNames")]
+        [Newtonsoft.Json.JsonProperty("NodeNames")]
         public string[] NodeNames{ get; set; }
 
         /// <summary>
         /// 是否强制删除：如果虚拟节点上有运行中Pod，则非强制删除状态下不会进行删除
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
 

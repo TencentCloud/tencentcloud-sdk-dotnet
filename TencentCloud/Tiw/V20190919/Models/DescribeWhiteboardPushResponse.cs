@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWhiteboardPushResponse : AbstractModel
+    public class DescribeWhiteboardPushResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - USER_CALL: 主动调用了停止推流接口
         /// - EXCEPTION: 推流异常结束
         /// </summary>
-        [JsonProperty("FinishReason")]
+        [Newtonsoft.Json.JsonProperty("FinishReason")]
         public string FinishReason{ get; set; }
 
         /// <summary>
         /// 需要查询结果的白板推流任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -45,62 +43,62 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - PUSHING: 表示推流已开始
         /// - STOPPED: 表示推流已停止
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 房间号
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public long? RoomId{ get; set; }
 
         /// <summary>
         /// 白板的群组 Id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 推流用户Id
         /// </summary>
-        [JsonProperty("PushUserId")]
+        [Newtonsoft.Json.JsonProperty("PushUserId")]
         public string PushUserId{ get; set; }
 
         /// <summary>
         /// 实际开始推流时间，Unix 时间戳，单位秒
         /// </summary>
-        [JsonProperty("PushStartTime")]
+        [Newtonsoft.Json.JsonProperty("PushStartTime")]
         public long? PushStartTime{ get; set; }
 
         /// <summary>
         /// 实际停止推流时间，Unix 时间戳，单位秒
         /// </summary>
-        [JsonProperty("PushStopTime")]
+        [Newtonsoft.Json.JsonProperty("PushStopTime")]
         public long? PushStopTime{ get; set; }
 
         /// <summary>
         /// 推流过程中出现异常的次数
         /// </summary>
-        [JsonProperty("ExceptionCnt")]
+        [Newtonsoft.Json.JsonProperty("ExceptionCnt")]
         public long? ExceptionCnt{ get; set; }
 
         /// <summary>
         /// 白板推流首帧对应的IM时间戳，可用于录制回放时IM聊天消息与白板推流视频进行同步对时。
         /// </summary>
-        [JsonProperty("IMSyncTime")]
+        [Newtonsoft.Json.JsonProperty("IMSyncTime")]
         public long? IMSyncTime{ get; set; }
 
         /// <summary>
         /// 备份推流任务结果信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Backup")]
+        [Newtonsoft.Json.JsonProperty("Backup")]
         public string Backup{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

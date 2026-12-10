@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataFormat : AbstractModel
+    public class DataFormat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本格式，TextFile。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextFile")]
+        [Newtonsoft.Json.JsonProperty("TextFile")]
         public TextFile TextFile{ get; set; }
 
         /// <summary>
         /// 文本格式，CSV。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CSV")]
+        [Newtonsoft.Json.JsonProperty("CSV")]
         public CSV CSV{ get; set; }
 
         /// <summary>
         /// 文本格式，Json。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Json")]
+        [Newtonsoft.Json.JsonProperty("Json")]
         public Other Json{ get; set; }
 
         /// <summary>
         /// Parquet格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Parquet")]
+        [Newtonsoft.Json.JsonProperty("Parquet")]
         public Other Parquet{ get; set; }
 
         /// <summary>
         /// ORC格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ORC")]
+        [Newtonsoft.Json.JsonProperty("ORC")]
         public Other ORC{ get; set; }
 
         /// <summary>
         /// AVRO格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AVRO")]
+        [Newtonsoft.Json.JsonProperty("AVRO")]
         public Other AVRO{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserProfile : AbstractModel
+    public class UserProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置的id。
         /// </summary>
-        [JsonProperty("ProfileId")]
+        [Newtonsoft.Json.JsonProperty("ProfileId")]
         public string ProfileId{ get; set; }
 
         /// <summary>
         /// 配置类型。
         /// </summary>
-        [JsonProperty("ProfileType")]
+        [Newtonsoft.Json.JsonProperty("ProfileType")]
         public string ProfileType{ get; set; }
 
         /// <summary>
         /// 配置级别，"User"或"Instance"。
         /// </summary>
-        [JsonProperty("ProfileLevel")]
+        [Newtonsoft.Json.JsonProperty("ProfileLevel")]
         public string ProfileLevel{ get; set; }
 
         /// <summary>
         /// 配置名称。
         /// </summary>
-        [JsonProperty("ProfileName")]
+        [Newtonsoft.Json.JsonProperty("ProfileName")]
         public string ProfileName{ get; set; }
 
         /// <summary>
         /// 配置详情。
         /// </summary>
-        [JsonProperty("ProfileInfo")]
+        [Newtonsoft.Json.JsonProperty("ProfileInfo")]
         public ProfileInfo ProfileInfo{ get; set; }
 
 

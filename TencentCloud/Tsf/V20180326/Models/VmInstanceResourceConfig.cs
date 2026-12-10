@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VmInstanceResourceConfig : AbstractModel
+    public class VmInstanceResourceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例导入方式，可多个，公有云为 ["R", "M"]，独立版的取值仅有 "M" 脚本模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImportMode")]
+        [Newtonsoft.Json.JsonProperty("ImportMode")]
         public string[] ImportMode{ get; set; }
 
 

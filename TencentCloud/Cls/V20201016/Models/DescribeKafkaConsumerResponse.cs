@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKafkaConsumerResponse : AbstractModel
+    public class DescribeKafkaConsumerResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Kafka协议消费是否打开</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// <p>KafkaConsumer 消费时使用的Topic参数</p>
         /// </summary>
-        [JsonProperty("TopicID")]
+        [Newtonsoft.Json.JsonProperty("TopicID")]
         public string TopicID{ get; set; }
 
         /// <summary>
         /// <p>压缩方式[0:NONE；2:SNAPPY；3:LZ4]</p>
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public long? Compression{ get; set; }
 
         /// <summary>
         /// <p>kafka协议消费数据格式</p>
         /// </summary>
-        [JsonProperty("ConsumerContent")]
+        [Newtonsoft.Json.JsonProperty("ConsumerContent")]
         public KafkaConsumerContent ConsumerContent{ get; set; }
 
         /// <summary>
         /// <p>是否开启投递服务日志。1：关闭，2：开启。</p>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// <p>外网消费开关。</p>
         /// </summary>
-        [JsonProperty("EnableInternetConsume")]
+        [Newtonsoft.Json.JsonProperty("EnableInternetConsume")]
         public bool? EnableInternetConsume{ get; set; }
 
         /// <summary>
         /// <p>内网消费开关。</p>
         /// </summary>
-        [JsonProperty("EnableIntranetConsume")]
+        [Newtonsoft.Json.JsonProperty("EnableIntranetConsume")]
         public bool? EnableIntranetConsume{ get; set; }
 
         /// <summary>
         /// <p>消费范围类型，0:最新，1:历史+最新</p>
         /// </summary>
-        [JsonProperty("ScopeType")]
+        [Newtonsoft.Json.JsonProperty("ScopeType")]
         public ulong? ScopeType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

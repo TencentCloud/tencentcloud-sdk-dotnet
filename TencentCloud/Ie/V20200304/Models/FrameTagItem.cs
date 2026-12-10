@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FrameTagItem : AbstractModel
+    public class FrameTagItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签起始时间戳PTS(ms)
         /// </summary>
-        [JsonProperty("StartPts")]
+        [Newtonsoft.Json.JsonProperty("StartPts")]
         public ulong? StartPts{ get; set; }
 
         /// <summary>
         /// 语句结束时间戳PTS(ms)
         /// </summary>
-        [JsonProperty("EndPts")]
+        [Newtonsoft.Json.JsonProperty("EndPts")]
         public ulong? EndPts{ get; set; }
 
         /// <summary>
         /// 字符串形式的起始结束时间
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public string Period{ get; set; }
 
         /// <summary>
         /// 标签数组
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public TagItem[] TagItems{ get; set; }
 
 

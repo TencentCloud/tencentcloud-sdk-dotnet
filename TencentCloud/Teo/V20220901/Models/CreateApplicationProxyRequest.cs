@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationProxyRequest : AbstractModel
+    public class CreateApplicationProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 当 ProxyType=hostname 时，表示域名或子域名；
         /// 当 ProxyType=instance 时，表示代理名称。
         /// </summary>
-        [JsonProperty("ProxyName")]
+        [Newtonsoft.Json.JsonProperty("ProxyName")]
         public string ProxyName{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>ip：表示Anycast IP调度；</li>
         /// <li>domain：表示CNAME调度。</li>
         /// </summary>
-        [JsonProperty("PlatType")]
+        [Newtonsoft.Json.JsonProperty("PlatType")]
         public string PlatType{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>0：关闭安全；</li>
         /// <li>1：开启安全。</li>
         /// </summary>
-        [JsonProperty("SecurityType")]
+        [Newtonsoft.Json.JsonProperty("SecurityType")]
         public long? SecurityType{ get; set; }
 
         /// <summary>
@@ -58,40 +56,40 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>0：关闭加速；</li>
         /// <li>1：开启加速。</li>
         /// </summary>
-        [JsonProperty("AccelerateType")]
+        [Newtonsoft.Json.JsonProperty("AccelerateType")]
         public long? AccelerateType{ get; set; }
 
         /// <summary>
         /// 四层代理模式，取值有： <li>instance：表示实例模式。</li>不填写使用默认值instance。
         /// </summary>
-        [JsonProperty("ProxyType")]
+        [Newtonsoft.Json.JsonProperty("ProxyType")]
         public string ProxyType{ get; set; }
 
         /// <summary>
         /// 会话保持时间，取值范围：30-3600，单位：秒。
         /// 不填写使用默认值600。
         /// </summary>
-        [JsonProperty("SessionPersistTime")]
+        [Newtonsoft.Json.JsonProperty("SessionPersistTime")]
         public ulong? SessionPersistTime{ get; set; }
 
         /// <summary>
         /// Ipv6 访问配置。
         /// 不填写表示关闭 Ipv6 访问。
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public Ipv6 Ipv6{ get; set; }
 
         /// <summary>
         /// 规则详细信息。
         /// 不填写则不创建规则。
         /// </summary>
-        [JsonProperty("ApplicationProxyRules")]
+        [Newtonsoft.Json.JsonProperty("ApplicationProxyRules")]
         public ApplicationProxyRule[] ApplicationProxyRules{ get; set; }
 
         /// <summary>
         /// 中国大陆加速优化配置。不填写表示关闭中国大陆加速优化。
         /// </summary>
-        [JsonProperty("AccelerateMainland")]
+        [Newtonsoft.Json.JsonProperty("AccelerateMainland")]
         public AccelerateMainland AccelerateMainland{ get; set; }
 
 

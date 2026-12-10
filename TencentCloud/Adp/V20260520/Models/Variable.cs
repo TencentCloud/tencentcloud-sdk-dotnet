@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Variable : AbstractModel
+    public class Variable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>默认文件名称</p>
         /// </summary>
-        [JsonProperty("DefaultFileName")]
+        [Newtonsoft.Json.JsonProperty("DefaultFileName")]
         public string DefaultFileName{ get; set; }
 
         /// <summary>
         /// <p>默认值</p>
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// <p>变量描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>变量模块类型</p><p>枚举值：</p><ul><li>0： API参数</li><li>1： 环境参数</li><li>2： 应用参数</li><li>3： 系统参数</li></ul>
         /// </summary>
-        [JsonProperty("ModuleType")]
+        [Newtonsoft.Json.JsonProperty("ModuleType")]
         public long? ModuleType{ get; set; }
 
         /// <summary>
         /// <p>变量名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>变量类型</p><p>枚举值：</p><ul><li>0： 字符串</li><li>1： 整数</li><li>2： 浮点数</li><li>3： 布尔值</li><li>4： 对象</li><li>5： 字符串数组</li><li>6： 整数数组</li><li>7： 浮点数数组</li><li>8： 布尔值数组</li><li>9： 对象数组</li><li>10： 文件</li><li>11： 文档</li><li>12： 图片</li><li>13： 音频</li><li>14： 视频</li><li>15： 文件数组</li><li>16： 文档数组</li><li>17： 图片数组</li><li>18： 音频数组</li><li>19： 视频数组</li><li>20： 数组的数组</li><li>21： 密钥</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>变量ID</p>
         /// </summary>
-        [JsonProperty("VariableId")]
+        [Newtonsoft.Json.JsonProperty("VariableId")]
         public string VariableId{ get; set; }
 
         /// <summary>
         /// <p>是否启用网络策略(仅环境变量生效)</p>
         /// </summary>
-        [JsonProperty("EnableEndpoints")]
+        [Newtonsoft.Json.JsonProperty("EnableEndpoints")]
         public bool? EnableEndpoints{ get; set; }
 
         /// <summary>
         /// <p>网络策略列表(支持: 精确域名、*.通配子域名、可带协议/端口/路径前缀)</p>
         /// </summary>
-        [JsonProperty("EndpointList")]
+        [Newtonsoft.Json.JsonProperty("EndpointList")]
         public string[] EndpointList{ get; set; }
 
         /// <summary>
         /// <p>是否内置变量</p>
         /// </summary>
-        [JsonProperty("IsBuiltin")]
+        [Newtonsoft.Json.JsonProperty("IsBuiltin")]
         public bool? IsBuiltin{ get; set; }
 
         /// <summary>
         /// <p>是否可注入到沙箱环境</p>
         /// </summary>
-        [JsonProperty("EnableSandbox")]
+        [Newtonsoft.Json.JsonProperty("EnableSandbox")]
         public bool? EnableSandbox{ get; set; }
 
         /// <summary>
         /// <p>值作用域</p><p>枚举值：</p><ul><li>0： 同一用户跨会话(默认): 同一用户的所有会话共用一份变量值</li><li>1： 仅当前会话: 变量值按会话隔离, 各会话互不影响</li></ul>
         /// </summary>
-        [JsonProperty("ValueScope")]
+        [Newtonsoft.Json.JsonProperty("ValueScope")]
         public long? ValueScope{ get; set; }
 
 

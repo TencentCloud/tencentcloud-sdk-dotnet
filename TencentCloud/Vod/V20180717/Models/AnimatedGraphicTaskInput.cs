@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnimatedGraphicTaskInput : AbstractModel
+    public class AnimatedGraphicTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频转动图模板 ID
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当数值大于0时（假设为 n），表示从视频的第 n 秒位置开始；</li>
         /// <li>当数值小于0时（假设为 -n），表示从视频结束 n 秒前的位置开始。</li>
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当数值大于0时（假设为 n），表示持续到视频第 n 秒时终止；</li>
         /// <li>当数值小于0时（假设为 -n），表示持续到视频结束 n 秒前终止。</li>
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
 

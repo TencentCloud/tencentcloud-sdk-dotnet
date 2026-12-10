@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpartaProtectionPort : AbstractModel
+    public class SpartaProtectionPort : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分配的服务器id。首次接入的域名和端口该参数填0，已接入的域名和端口分配的id可以通过DescribeDomainDetailsSaas或DescribeDomains接口获取。
         /// </summary>
-        [JsonProperty("NginxServerId")]
+        [Newtonsoft.Json.JsonProperty("NginxServerId")]
         public ulong? NginxServerId{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 后端端口
         /// </summary>
-        [JsonProperty("UpstreamPort")]
+        [Newtonsoft.Json.JsonProperty("UpstreamPort")]
         public string UpstreamPort{ get; set; }
 
         /// <summary>
         /// 后端协议
         /// </summary>
-        [JsonProperty("UpstreamProtocol")]
+        [Newtonsoft.Json.JsonProperty("UpstreamProtocol")]
         public string UpstreamProtocol{ get; set; }
 
 

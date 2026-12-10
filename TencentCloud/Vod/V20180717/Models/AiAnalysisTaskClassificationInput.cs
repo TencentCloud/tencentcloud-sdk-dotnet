@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskClassificationInput : AbstractModel
+    public class AiAnalysisTaskClassificationInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频智能分类模板 ID。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
 

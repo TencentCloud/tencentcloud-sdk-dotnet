@@ -17,197 +17,195 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryEnterpriseBasicInfoResponse : AbstractModel
+    public class QueryEnterpriseBasicInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>请求状态。<br>枚举值：<br>0：成功，计费；<br>1：系统异常，不计费；<br>2：查询无结果，不计费。</p>
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// <p>统一社会信用代码。</p>
         /// </summary>
-        [JsonProperty("CreditCode")]
+        [Newtonsoft.Json.JsonProperty("CreditCode")]
         public string CreditCode{ get; set; }
 
         /// <summary>
         /// <p>企业名称。</p>
         /// </summary>
-        [JsonProperty("EntName")]
+        [Newtonsoft.Json.JsonProperty("EntName")]
         public string EntName{ get; set; }
 
         /// <summary>
         /// <p>主体类型。</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>法人代表。</p>
         /// </summary>
-        [JsonProperty("LrName")]
+        [Newtonsoft.Json.JsonProperty("LrName")]
         public string LrName{ get; set; }
 
         /// <summary>
         /// <p>注册资本。</p>
         /// </summary>
-        [JsonProperty("Capital")]
+        [Newtonsoft.Json.JsonProperty("Capital")]
         public string Capital{ get; set; }
 
         /// <summary>
         /// <p>企业登记住所或注册地址。</p>
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// <p>经营范围。</p>
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// <p>登记机关。</p>
         /// </summary>
-        [JsonProperty("RegistrationAuthority")]
+        [Newtonsoft.Json.JsonProperty("RegistrationAuthority")]
         public string RegistrationAuthority{ get; set; }
 
         /// <summary>
         /// <p>经营状态（标准化），枚举值：<br>1：开业（在营）；<br>2：迁出；<br>3：注销；<br>4：吊销；<br>5：撤销；<br>6：停业；<br>7：撤销登记；<br>0：其他；/：无法查询。</p>
         /// </summary>
-        [JsonProperty("OperatingStatus")]
+        [Newtonsoft.Json.JsonProperty("OperatingStatus")]
         public string OperatingStatus{ get; set; }
 
         /// <summary>
         /// <p>经营状态（原始值）。</p>
         /// </summary>
-        [JsonProperty("RawOperatingStatus")]
+        [Newtonsoft.Json.JsonProperty("RawOperatingStatus")]
         public string RawOperatingStatus{ get; set; }
 
         /// <summary>
         /// <p>成立日期。</p>
         /// </summary>
-        [JsonProperty("SetDate")]
+        [Newtonsoft.Json.JsonProperty("SetDate")]
         public string SetDate{ get; set; }
 
         /// <summary>
         /// <p>营业期限：一般包括营业开始时间和结束时间<br>参数格式：yyyy-MM-dd/yyyy-MM-dd<br>无固定期限的格式为：yyyy-MM-dd/<br>部分企业历史数据可能为空，将返回：/<br>无法查询，将返回：/</p>
         /// </summary>
-        [JsonProperty("OperatingPeriod")]
+        [Newtonsoft.Json.JsonProperty("OperatingPeriod")]
         public string OperatingPeriod{ get; set; }
 
         /// <summary>
         /// <p>核准日期。</p>
         /// </summary>
-        [JsonProperty("ApprovalDate")]
+        [Newtonsoft.Json.JsonProperty("ApprovalDate")]
         public string ApprovalDate{ get; set; }
 
         /// <summary>
         /// <p>所在省份。</p>
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// <p>所在省份的行政区划代码。</p>
         /// </summary>
-        [JsonProperty("ProvinceCode")]
+        [Newtonsoft.Json.JsonProperty("ProvinceCode")]
         public string ProvinceCode{ get; set; }
 
         /// <summary>
         /// <p>所在城市。</p>
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// <p>所在城市的行政区划代码。</p>
         /// </summary>
-        [JsonProperty("CityCode")]
+        [Newtonsoft.Json.JsonProperty("CityCode")]
         public string CityCode{ get; set; }
 
         /// <summary>
         /// <p>所在区县。</p>
         /// </summary>
-        [JsonProperty("District")]
+        [Newtonsoft.Json.JsonProperty("District")]
         public string District{ get; set; }
 
         /// <summary>
         /// <p>所在区县的行政区划代码。</p>
         /// </summary>
-        [JsonProperty("DistrictCode")]
+        [Newtonsoft.Json.JsonProperty("DistrictCode")]
         public string DistrictCode{ get; set; }
 
         /// <summary>
         /// <p>注册资本币种。</p>
         /// </summary>
-        [JsonProperty("CapitalCurrency")]
+        [Newtonsoft.Json.JsonProperty("CapitalCurrency")]
         public string CapitalCurrency{ get; set; }
 
         /// <summary>
         /// <p>组织机构代码。</p>
         /// </summary>
-        [JsonProperty("OrganizationCode")]
+        [Newtonsoft.Json.JsonProperty("OrganizationCode")]
         public string OrganizationCode{ get; set; }
 
         /// <summary>
         /// <p>企业英文名称。</p>
         /// </summary>
-        [JsonProperty("EnglishName")]
+        [Newtonsoft.Json.JsonProperty("EnglishName")]
         public string EnglishName{ get; set; }
 
         /// <summary>
         /// <p>企业曾用名列表。</p>
         /// </summary>
-        [JsonProperty("FormerNames")]
+        [Newtonsoft.Json.JsonProperty("FormerNames")]
         public string[] FormerNames{ get; set; }
 
         /// <summary>
         /// <p>原注册号。</p>
         /// </summary>
-        [JsonProperty("OriginalRegNum")]
+        [Newtonsoft.Json.JsonProperty("OriginalRegNum")]
         public string OriginalRegNum{ get; set; }
 
         /// <summary>
         /// <p>实收资本。</p>
         /// </summary>
-        [JsonProperty("PaidInCapital")]
+        [Newtonsoft.Json.JsonProperty("PaidInCapital")]
         public string PaidInCapital{ get; set; }
 
         /// <summary>
         /// <p>吊销日期。</p>
         /// </summary>
-        [JsonProperty("RevokeDate")]
+        [Newtonsoft.Json.JsonProperty("RevokeDate")]
         public string RevokeDate{ get; set; }
 
         /// <summary>
         /// <p>吊销原因。</p>
         /// </summary>
-        [JsonProperty("RevokeReason")]
+        [Newtonsoft.Json.JsonProperty("RevokeReason")]
         public string RevokeReason{ get; set; }
 
         /// <summary>
         /// <p>注销日期。</p>
         /// </summary>
-        [JsonProperty("CancellationDate")]
+        [Newtonsoft.Json.JsonProperty("CancellationDate")]
         public string CancellationDate{ get; set; }
 
         /// <summary>
         /// <p>注销原因。</p>
         /// </summary>
-        [JsonProperty("CancellationReason")]
+        [Newtonsoft.Json.JsonProperty("CancellationReason")]
         public string CancellationReason{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

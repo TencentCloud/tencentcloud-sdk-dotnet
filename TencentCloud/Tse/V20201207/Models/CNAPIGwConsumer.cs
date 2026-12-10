@@ -17,74 +17,126 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CNAPIGwConsumer : AbstractModel
+    public class CNAPIGwConsumer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>消费者 ID。</p>
         /// </summary>
-        [JsonProperty("ConsumerId")]
+        [Newtonsoft.Json.JsonProperty("ConsumerId")]
         public string ConsumerId{ get; set; }
 
         /// <summary>
         /// <p>名字</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间 yyyy-MM-dd hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
-        /// <p>消费者优先级</p><p>枚举值：</p><ul><li>Low： 低优先级</li><li>Medium： 中优先级</li><li>High： 高优先级</li></ul>
+        /// <p>消费者优先级</p><p>枚举值：</p><ul><li>High： 高优</li><li>Medium： 中优</li><li>Low： 低优</li></ul>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public string Priority{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>消费者分组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumerGroups")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroups")]
         public CNAPIGwConsumerGroup[] ConsumerGroups{ get; set; }
 
         /// <summary>
-        /// <p>同步状态</p><p>枚举值：</p><ul><li>Success： 成功</li><li>Fail： 失败</li></ul>
+        /// <p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li></ul>
         /// </summary>
-        [JsonProperty("SyncStatus")]
+        [Newtonsoft.Json.JsonProperty("SyncStatus")]
         public string SyncStatus{ get; set; }
 
         /// <summary>
-        /// <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 已删除</li></ul>
+        /// <p>资源类型</p><p>枚举值：</p><ul><li>ModelService： 模型服务</li><li>Consumer： 消费者</li><li>SecretKey： 密钥</li></ul>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// <p>同步版本</p>
         /// </summary>
-        [JsonProperty("SyncedVersion")]
+        [Newtonsoft.Json.JsonProperty("SyncedVersion")]
         public string SyncedVersion{ get; set; }
+
+        /// <summary>
+        /// <p>消费者展示名称；目录同步对象可与登录名不同。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
+        public string DisplayName{ get; set; }
+
+        /// <summary>
+        /// <p>消费者登录名称。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UserName")]
+        public string UserName{ get; set; }
+
+        /// <summary>
+        /// <p>目录消费者状态：active / disabled / soft_deleted。保留存量接口原始值，不转换为 AIGW 枚举。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Status")]
+        public string Status{ get; set; }
+
+        /// <summary>
+        /// <p>消费者来源：manual / sync；保留目录隔离和同步对象只读规则。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Origin")]
+        public string Origin{ get; set; }
+
+        /// <summary>
+        /// <p>产生该消费者的同步源 ID；手工消费者可为空。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SyncSourceId")]
+        public string SyncSourceId{ get; set; }
+
+        /// <summary>
+        /// <p>对象在外部目录中的稳定标识；手工消费者可为空。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExternalId")]
+        public string ExternalId{ get; set; }
+
+        /// <summary>
+        /// <p>模型可用范围</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ModelScope")]
+        public AIGWModelScope ModelScope{ get; set; }
+
+        /// <summary>
+        /// <p>生效的模型 + 供应商明细</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EffectiveAllowedModels")]
+        public AIGWAllowedModel[] EffectiveAllowedModels{ get; set; }
+
+        /// <summary>
+        /// <p>从消费者组继承的模型范围</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConsumerInheritModelScope")]
+        public AIGWConsumerModelScope ConsumerInheritModelScope{ get; set; }
 
 
         /// <summary>
@@ -102,6 +154,15 @@ namespace TencentCloud.Tse.V20201207.Models
             this.SetParamSimple(map, prefix + "SyncStatus", this.SyncStatus);
             this.SetParamSimple(map, prefix + "SourceType", this.SourceType);
             this.SetParamSimple(map, prefix + "SyncedVersion", this.SyncedVersion);
+            this.SetParamSimple(map, prefix + "DisplayName", this.DisplayName);
+            this.SetParamSimple(map, prefix + "UserName", this.UserName);
+            this.SetParamSimple(map, prefix + "Status", this.Status);
+            this.SetParamSimple(map, prefix + "Origin", this.Origin);
+            this.SetParamSimple(map, prefix + "SyncSourceId", this.SyncSourceId);
+            this.SetParamSimple(map, prefix + "ExternalId", this.ExternalId);
+            this.SetParamObj(map, prefix + "ModelScope.", this.ModelScope);
+            this.SetParamArrayObj(map, prefix + "EffectiveAllowedModels.", this.EffectiveAllowedModels);
+            this.SetParamObj(map, prefix + "ConsumerInheritModelScope.", this.ConsumerInheritModelScope);
         }
     }
 }

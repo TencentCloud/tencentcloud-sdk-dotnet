@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterPublicLB : AbstractModel
+    public class ClusterPublicLB : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启公网访问LB
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 允许访问的来源CIDR列表
         /// </summary>
-        [JsonProperty("AllowFromCidrs")]
+        [Newtonsoft.Json.JsonProperty("AllowFromCidrs")]
         public string[] AllowFromCidrs{ get; set; }
 
         /// <summary>
         /// 安全策略放通单个IP或CIDR(例如: "192.168.1.0/24",默认为拒绝所有)
         /// </summary>
-        [JsonProperty("SecurityPolicies")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicies")]
         public string[] SecurityPolicies{ get; set; }
 
         /// <summary>
         /// 外网访问相关的扩展参数，格式为json
         /// </summary>
-        [JsonProperty("ExtraParam")]
+        [Newtonsoft.Json.JsonProperty("ExtraParam")]
         public string ExtraParam{ get; set; }
 
         /// <summary>
         /// 新内外网功能，需要传递安全组
         /// </summary>
-        [JsonProperty("SecurityGroup")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroup")]
         public string SecurityGroup{ get; set; }
 
 

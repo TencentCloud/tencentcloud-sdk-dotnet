@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudstudio.V20230508.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunWorkspaceRequest : AbstractModel
+    public class RunWorkspaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间 SpaceKey
         /// </summary>
-        [JsonProperty("SpaceKey")]
+        [Newtonsoft.Json.JsonProperty("SpaceKey")]
         public string SpaceKey{ get; set; }
 
 

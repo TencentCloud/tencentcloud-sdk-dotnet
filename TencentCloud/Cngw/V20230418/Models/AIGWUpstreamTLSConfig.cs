@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWUpstreamTLSConfig : AbstractModel
+    public class AIGWUpstreamTLSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否校验上游服务端证书</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("TLSVerify")]
+        [Newtonsoft.Json.JsonProperty("TLSVerify")]
         public bool? TLSVerify{ get; set; }
 
         /// <summary>
         /// <p>客户端证书 ID（mTLS 用）</p>
         /// </summary>
-        [JsonProperty("ClientCertId")]
+        [Newtonsoft.Json.JsonProperty("ClientCertId")]
         public string ClientCertId{ get; set; }
 
         /// <summary>
         /// <p>信任的 CA 证书 ID 列表</p>
         /// </summary>
-        [JsonProperty("UpstreamCACertIds")]
+        [Newtonsoft.Json.JsonProperty("UpstreamCACertIds")]
         public string[] UpstreamCACertIds{ get; set; }
 
 

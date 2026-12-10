@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserProvisioning : AbstractModel
+    public class UserProvisioning : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Organization.V20210331.Models
         /// Enabled：CAM 用户同步已启用。
         /// Disabled：CAM 用户同步未启用。
         /// </summary>
-        [JsonProperty("UserProvisioningId")]
+        [Newtonsoft.Json.JsonProperty("UserProvisioningId")]
         public string UserProvisioningId{ get; set; }
 
         /// <summary>
         /// 描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Organization.V20210331.Models
         /// Enabled：CAM 用户同步已启用。
         /// Disabled：CAM 用户同步未启用。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Organization.V20210331.Models
         /// 当PrincipalType取值为Group时，该值为CIC用户组 ID（g-********）。
         /// 当PrincipalType取值为User时，该值为CIC用户 ID（u-********）。
         /// </summary>
-        [JsonProperty("PrincipalId")]
+        [Newtonsoft.Json.JsonProperty("PrincipalId")]
         public string PrincipalId{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Organization.V20210331.Models
         /// 当PrincipalType取值为Group时，该值为CIC用户组名称。
         /// 当PrincipalType取值为User时，该值为CIC用户名称。
         /// </summary>
-        [JsonProperty("PrincipalName")]
+        [Newtonsoft.Json.JsonProperty("PrincipalName")]
         public string PrincipalName{ get; set; }
 
         /// <summary>
@@ -69,49 +67,49 @@ namespace TencentCloud.Organization.V20210331.Models
         /// User：表示该 CAM 用户同步的身份是CIC用户。
         /// Group：表示该 CAM 用户同步的身份是CIC用户组。
         /// </summary>
-        [JsonProperty("PrincipalType")]
+        [Newtonsoft.Json.JsonProperty("PrincipalType")]
         public string PrincipalType{ get; set; }
 
         /// <summary>
         /// 集团账号目标账号的UIN。
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public long? TargetUin{ get; set; }
 
         /// <summary>
         /// 集团账号目标账号的名称。
         /// </summary>
-        [JsonProperty("TargetName")]
+        [Newtonsoft.Json.JsonProperty("TargetName")]
         public string TargetName{ get; set; }
 
         /// <summary>
         /// 冲突策略。当CIC 用户同步到 CAM 时，如果 CAM 中存在同名用户时的处理策略。取值： KeepBoth：两者都保留。当CIC 用户被同步到 CAM 时，如果 CAM 已经存在同名用户，则对CIC 用户的用户名添加后缀_cic后尝试创建该用户名的 CAM 用户。 TakeOver：替换。当CIC 用户被同步到 CAM 时，如果 CAM 已经存在同名用户，则直接将已经存在的 CAM 用户替换为CIC 同步用户。
         /// </summary>
-        [JsonProperty("DuplicationStrategy")]
+        [Newtonsoft.Json.JsonProperty("DuplicationStrategy")]
         public string DuplicationStrategy{ get; set; }
 
         /// <summary>
         /// 删除策略。删除 CAM 用户同步时，对已同步的 CAM 用户的处理策略。取值： Delete：删除。删除 CAM 用户同步时，会删除从CIC 已经同步到 CAM 中的 CAM 用户。 Keep：保留。删除 RAM 用户同步时，会保留从CIC 已经同步到 CAM 中的 CAM 用户。
         /// </summary>
-        [JsonProperty("DeletionStrategy")]
+        [Newtonsoft.Json.JsonProperty("DeletionStrategy")]
         public string DeletionStrategy{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 同步的集团账号目标账号的类型，ManagerUin管理账号;MemberUin成员账号
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
 

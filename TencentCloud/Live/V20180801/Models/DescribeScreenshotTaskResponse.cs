@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScreenshotTaskResponse : AbstractModel
+    public class DescribeScreenshotTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 翻页标识，当请求未返回所有数据，该字段表示下一条记录的 Token。当该字段为空，说明已无更多数据。
         /// </summary>
-        [JsonProperty("ScrollToken")]
+        [Newtonsoft.Json.JsonProperty("ScrollToken")]
         public string ScrollToken{ get; set; }
 
         /// <summary>
         /// 截图任务列表。当该字段为空，说明已返回所有数据。
         /// </summary>
-        [JsonProperty("TaskList")]
+        [Newtonsoft.Json.JsonProperty("TaskList")]
         public ScreenshotTask[] TaskList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

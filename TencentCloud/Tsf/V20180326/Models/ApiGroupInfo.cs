@@ -17,144 +17,142 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiGroupInfo : AbstractModel
+    public class ApiGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Api Group Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Api Group 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 分组上下文
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupContext")]
+        [Newtonsoft.Json.JsonProperty("GroupContext")]
         public string GroupContext{ get; set; }
 
         /// <summary>
         /// 鉴权类型。 secret： 密钥鉴权； none:无鉴权
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// 发布状态, drafted: 未发布。 released: 发布
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 分组创建时间 如:2019-06-20 15:51:28
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 分组更新时间 如:2019-06-20 15:51:28
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// api分组已绑定的网关部署组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BindedGatewayDeployGroups")]
+        [Newtonsoft.Json.JsonProperty("BindedGatewayDeployGroups")]
         public GatewayDeployGroup[] BindedGatewayDeployGroups{ get; set; }
 
         /// <summary>
         /// api 个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiCount")]
+        [Newtonsoft.Json.JsonProperty("ApiCount")]
         public long? ApiCount{ get; set; }
 
         /// <summary>
         /// 访问group的ACL类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AclMode")]
+        [Newtonsoft.Json.JsonProperty("AclMode")]
         public string AclMode{ get; set; }
 
         /// <summary>
         /// 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 分组类型。 ms： 微服务分组； external:外部Api分组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// 网关实例的类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GatewayInstanceType")]
+        [Newtonsoft.Json.JsonProperty("GatewayInstanceType")]
         public string GatewayInstanceType{ get; set; }
 
         /// <summary>
         /// 网关实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GatewayInstanceId")]
+        [Newtonsoft.Json.JsonProperty("GatewayInstanceId")]
         public string GatewayInstanceId{ get; set; }
 
         /// <summary>
         /// 命名空间参数key值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceNameKey")]
+        [Newtonsoft.Json.JsonProperty("NamespaceNameKey")]
         public string NamespaceNameKey{ get; set; }
 
         /// <summary>
         /// 微服务名参数key值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceNameKey")]
+        [Newtonsoft.Json.JsonProperty("ServiceNameKey")]
         public string ServiceNameKey{ get; set; }
 
         /// <summary>
         /// 命名空间参数位置，path，header或query，默认是path
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceNameKeyPosition")]
+        [Newtonsoft.Json.JsonProperty("NamespaceNameKeyPosition")]
         public string NamespaceNameKeyPosition{ get; set; }
 
         /// <summary>
         /// 微服务名参数位置，path，header或query，默认是path
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceNameKeyPosition")]
+        [Newtonsoft.Json.JsonProperty("ServiceNameKeyPosition")]
         public string ServiceNameKeyPosition{ get; set; }
 
         /// <summary>
         /// 网关实例ID列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GatewayInstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("GatewayInstanceIdList")]
         public string[] GatewayInstanceIdList{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomerGatewayVendor : AbstractModel
+    public class CustomerGatewayVendor : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 软件版本。
         /// </summary>
-        [JsonProperty("SoftwareVersion")]
+        [Newtonsoft.Json.JsonProperty("SoftwareVersion")]
         public string SoftwareVersion{ get; set; }
 
         /// <summary>
         /// 供应商名称。
         /// </summary>
-        [JsonProperty("VendorName")]
+        [Newtonsoft.Json.JsonProperty("VendorName")]
         public string VendorName{ get; set; }
 
 

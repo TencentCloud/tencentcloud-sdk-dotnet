@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KubeJarvisStateResultsItem : AbstractModel
+    public class KubeJarvisStateResultsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 诊断结果级别
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 诊断对象名
         /// </summary>
-        [JsonProperty("ObjName")]
+        [Newtonsoft.Json.JsonProperty("ObjName")]
         public string ObjName{ get; set; }
 
         /// <summary>
         /// 诊断对象信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ObjInfo")]
+        [Newtonsoft.Json.JsonProperty("ObjInfo")]
         public KubeJarvisStateResultObjInfo[] ObjInfo{ get; set; }
 
         /// <summary>
         /// 诊断项标题
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 诊断项描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 诊断建议
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Proposal")]
+        [Newtonsoft.Json.JsonProperty("Proposal")]
         public string Proposal{ get; set; }
 
         /// <summary>
         /// 诊断建议文档链接
         /// </summary>
-        [JsonProperty("ProposalDocUrl")]
+        [Newtonsoft.Json.JsonProperty("ProposalDocUrl")]
         public string ProposalDocUrl{ get; set; }
 
         /// <summary>
         /// 诊断建议文档名称
         /// </summary>
-        [JsonProperty("ProposalDocName")]
+        [Newtonsoft.Json.JsonProperty("ProposalDocName")]
         public string ProposalDocName{ get; set; }
 
 

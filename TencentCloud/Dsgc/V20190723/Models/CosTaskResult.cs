@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosTaskResult : AbstractModel
+    public class CosTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结果类型。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 结果描述。
         /// </summary>
-        [JsonProperty("ResultDescription")]
+        [Newtonsoft.Json.JsonProperty("ResultDescription")]
         public string ResultDescription{ get; set; }
 
         /// <summary>
         /// 错误信息描述。
         /// </summary>
-        [JsonProperty("ErrDescription")]
+        [Newtonsoft.Json.JsonProperty("ErrDescription")]
         public ErrDescription ErrDescription{ get; set; }
 
         /// <summary>
         /// 资源ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

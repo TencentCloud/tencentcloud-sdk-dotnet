@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SemanticAnalysisRules : AbstractModel
+    public class SemanticAnalysisRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>深度分析规则是否开启。取值有：<li>on：开启，深度分析规则生效；</li><li>off：关闭，深度分析规则不生效。</li></p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
         /// <summary>
         /// <p>深度分析下规则项的具体配置。</p>
         /// </summary>
-        [JsonProperty("RuleActions")]
+        [Newtonsoft.Json.JsonProperty("RuleActions")]
         public ManagedRuleAction[] RuleActions{ get; set; }
 
         /// <summary>
         /// <p>深度分析配置信息，仅出参使用。</p>
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public ManagedRuleGroupMeta MetaData{ get; set; }
 
 

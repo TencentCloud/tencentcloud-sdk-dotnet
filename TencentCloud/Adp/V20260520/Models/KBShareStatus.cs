@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBShareStatus : AbstractModel
+    public class KBShareStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>审批Id</p>
         /// </summary>
-        [JsonProperty("ApprovalId")]
+        [Newtonsoft.Json.JsonProperty("ApprovalId")]
         public string ApprovalId{ get; set; }
 
         /// <summary>
         /// <p>审批/共享状态：1=PENDING 审批中，2=REJECTED 已驳回， 3=APPROVED 同意, 4=CANCELLED 已取消</p>
         /// </summary>
-        [JsonProperty("SubStatusList")]
+        [Newtonsoft.Json.JsonProperty("SubStatusList")]
         public long?[] SubStatusList{ get; set; }
 
 

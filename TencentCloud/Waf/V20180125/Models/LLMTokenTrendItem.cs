@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMTokenTrendItem : AbstractModel
+    public class LLMTokenTrendItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>YYYYMMDD 格式日期</p>
         /// </summary>
-        [JsonProperty("DayTime")]
+        [Newtonsoft.Json.JsonProperty("DayTime")]
         public string DayTime{ get; set; }
 
         /// <summary>
         /// <p>当日token总用量</p>
         /// </summary>
-        [JsonProperty("TokenUsage")]
+        [Newtonsoft.Json.JsonProperty("TokenUsage")]
         public long? TokenUsage{ get; set; }
 
 

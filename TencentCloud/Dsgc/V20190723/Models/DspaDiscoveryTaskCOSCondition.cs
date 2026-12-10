@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaDiscoveryTaskCOSCondition : AbstractModel
+    public class DspaDiscoveryTaskCOSCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据桶名称
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// 文件类型
         /// </summary>
-        [JsonProperty("FileTypes")]
+        [Newtonsoft.Json.JsonProperty("FileTypes")]
         public string[] FileTypes{ get; set; }
 
         /// <summary>
         /// 文件大小上限，单位为KB，如1000, 目前单个文件最大只支持1GB（1048576KB）
         /// </summary>
-        [JsonProperty("FileSizeLimit")]
+        [Newtonsoft.Json.JsonProperty("FileSizeLimit")]
         public long? FileSizeLimit{ get; set; }
 
 

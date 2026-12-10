@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemindFlowRecords : AbstractModel
+    public class RemindFlowRecords : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同流程是否可以催办： true - 可以，false - 不可以。 若无法催办，将返回RemindMessage以解释原因。	
         /// </summary>
-        [JsonProperty("CanRemind")]
+        [Newtonsoft.Json.JsonProperty("CanRemind")]
         public bool? CanRemind{ get; set; }
 
         /// <summary>
         /// 合同流程ID，为32位字符串。	
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。	
         /// </summary>
-        [JsonProperty("RemindMessage")]
+        [Newtonsoft.Json.JsonProperty("RemindMessage")]
         public string RemindMessage{ get; set; }
 
 

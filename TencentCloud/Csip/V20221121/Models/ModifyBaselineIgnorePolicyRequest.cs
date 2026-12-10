@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBaselineIgnorePolicyRequest : AbstractModel
+    public class ModifyBaselineIgnorePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>检测项 ID，标识对哪个检测项设置忽略策略。</p>
         /// </summary>
-        [JsonProperty("ItemID")]
+        [Newtonsoft.Json.JsonProperty("ItemID")]
         public ulong? ItemID{ get; set; }
 
         /// <summary>
         /// <p>忽略范围类型。</p><p>枚举值：</p><ul><li>ALL： 全部资产</li><li>PICK： 指定资产</li></ul>
         /// </summary>
-        [JsonProperty("ScopeType")]
+        [Newtonsoft.Json.JsonProperty("ScopeType")]
         public string ScopeType{ get; set; }
 
         /// <summary>
         /// <p>备注信息。</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>忽略策略记录 ID。新建时传 0，更新时传对应记录 ID。</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>自选资产 ID 列表，PICK 时生效，传入 instance-id 或集群 ID。</p>
         /// </summary>
-        [JsonProperty("ScopeIncludeList")]
+        [Newtonsoft.Json.JsonProperty("ScopeIncludeList")]
         public string[] ScopeIncludeList{ get; set; }
 
         /// <summary>
         /// <p>剔除资产 ID 列表，ALL 时生效，传入 instance-id 或集群 ID。</p>
         /// </summary>
-        [JsonProperty("ScopeExcludeList")]
+        [Newtonsoft.Json.JsonProperty("ScopeExcludeList")]
         public string[] ScopeExcludeList{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

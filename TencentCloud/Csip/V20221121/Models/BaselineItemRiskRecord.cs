@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineItemRiskRecord : AbstractModel
+    public class BaselineItemRiskRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>风险记录主键 ID。</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>命中风险的主机资产信息，无数据时为 null。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostInfo")]
+        [Newtonsoft.Json.JsonProperty("HostInfo")]
         public BaselineHostAsset HostInfo{ get; set; }
 
         /// <summary>
         /// <p>集群资产信息，无数据时为 null。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterInfo")]
         public BaselineClusterAsset ClusterInfo{ get; set; }
 
         /// <summary>
         /// <p>命中资产的资产类型。取值：</p><ul><li>HOST：主机</li><li>CLUSTER：集群</li><li>POD：Pod</li><li>CONTAINER：容器</li><li>IMAGE：镜像</li></ul>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>风险检测结果状态。取值：</p><ul><li>CHECKING：检测中</li><li>PASS：通过</li><li>NOT_PASS：未通过</li><li>CHECK_FAILED：检测失败</li><li>NOT_INVOLVED：不涉及</li><li>IGNORED：已忽略</li></ul>
         /// </summary>
-        [JsonProperty("ResultStatus")]
+        [Newtonsoft.Json.JsonProperty("ResultStatus")]
         public string ResultStatus{ get; set; }
 
         /// <summary>
         /// <p>最近检查时间。</p>
         /// </summary>
-        [JsonProperty("LatestCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LatestCheckTime")]
         public string LatestCheckTime{ get; set; }
 
         /// <summary>
         /// <p>基线检测项 ID。</p>
         /// </summary>
-        [JsonProperty("ItemID")]
+        [Newtonsoft.Json.JsonProperty("ItemID")]
         public ulong? ItemID{ get; set; }
 
         /// <summary>
         /// <p>风险事件 ID，用于唯一标识该风险记录。</p>
         /// </summary>
-        [JsonProperty("RiskID")]
+        [Newtonsoft.Json.JsonProperty("RiskID")]
         public string RiskID{ get; set; }
 
         /// <summary>
         /// <p>本次扫描的全局 JobID。</p>
         /// </summary>
-        [JsonProperty("JobID")]
+        [Newtonsoft.Json.JsonProperty("JobID")]
         public string JobID{ get; set; }
 
 

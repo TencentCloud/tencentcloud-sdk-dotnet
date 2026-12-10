@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CapacityProbingConfig : AbstractModel
+    public class CapacityProbingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 测试方式，取值为 `BY_DURATION`（按时间）或 `BY_REQUEST_COUNT`（按请求数量）
         /// </summary>
-        [JsonProperty("TestMethod")]
+        [Newtonsoft.Json.JsonProperty("TestMethod")]
         public string TestMethod{ get; set; }
 
         /// <summary>
         /// 起始并发数
         /// </summary>
-        [JsonProperty("StartConcurrency")]
+        [Newtonsoft.Json.JsonProperty("StartConcurrency")]
         public long? StartConcurrency{ get; set; }
 
         /// <summary>
         /// 递增步长
         /// </summary>
-        [JsonProperty("ConcurrencyIncrement")]
+        [Newtonsoft.Json.JsonProperty("ConcurrencyIncrement")]
         public long? ConcurrencyIncrement{ get; set; }
 
         /// <summary>
         /// 梯度时长（秒），每个梯度持续的时间
         /// </summary>
-        [JsonProperty("StepDurationInSeconds")]
+        [Newtonsoft.Json.JsonProperty("StepDurationInSeconds")]
         public long? StepDurationInSeconds{ get; set; }
 
         /// <summary>
         /// 输入长度（Token 数）
         /// </summary>
-        [JsonProperty("InputTokenNumber")]
+        [Newtonsoft.Json.JsonProperty("InputTokenNumber")]
         public long? InputTokenNumber{ get; set; }
 
         /// <summary>
         /// 输出长度（Token 数）
         /// </summary>
-        [JsonProperty("OutputTokenNumber")]
+        [Newtonsoft.Json.JsonProperty("OutputTokenNumber")]
         public long? OutputTokenNumber{ get; set; }
 
         /// <summary>
         /// 预热配置
         /// </summary>
-        [JsonProperty("WarmupConfig")]
+        [Newtonsoft.Json.JsonProperty("WarmupConfig")]
         public WarmupConfig WarmupConfig{ get; set; }
 
         /// <summary>
         /// 终止条件
         /// </summary>
-        [JsonProperty("StoppingCondition")]
+        [Newtonsoft.Json.JsonProperty("StoppingCondition")]
         public EvaluationStoppingCondition StoppingCondition{ get; set; }
 
         /// <summary>
         /// 发送策略，`WAITING` 表示等待 worker 收到响应，`CONTINUOUS` 表示不等待持续发送
         /// </summary>
-        [JsonProperty("SendingStrategy")]
+        [Newtonsoft.Json.JsonProperty("SendingStrategy")]
         public string SendingStrategy{ get; set; }
 
         /// <summary>
         /// 目标 TPM，单位为万 TPM，例如 20 表示 200000 TPM
         /// </summary>
-        [JsonProperty("TargetTPM")]
+        [Newtonsoft.Json.JsonProperty("TargetTPM")]
         public float? TargetTPM{ get; set; }
 
         /// <summary>
         /// TPM 探测比例，例如 [0.5, 0.75, 1, 1.2] 表示探测达到 50%、75%、100%、120% 目标 TPM 时的性能表现
         /// </summary>
-        [JsonProperty("TPMProbeRatios")]
+        [Newtonsoft.Json.JsonProperty("TPMProbeRatios")]
         public float?[] TPMProbeRatios{ get; set; }
 
         /// <summary>
         /// 达到目标 TPM 后的持续压测时长（秒）
         /// </summary>
-        [JsonProperty("TargetTPMInSeconds")]
+        [Newtonsoft.Json.JsonProperty("TargetTPMInSeconds")]
         public long? TargetTPMInSeconds{ get; set; }
 
 

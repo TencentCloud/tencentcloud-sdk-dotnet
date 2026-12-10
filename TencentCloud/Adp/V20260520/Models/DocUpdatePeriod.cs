@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocUpdatePeriod : AbstractModel
+    public class DocUpdatePeriod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启周期性更新</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>更新周期（小时）</p>
         /// </summary>
-        [JsonProperty("PeriodHour")]
+        [Newtonsoft.Json.JsonProperty("PeriodHour")]
         public ulong? PeriodHour{ get; set; }
 
 

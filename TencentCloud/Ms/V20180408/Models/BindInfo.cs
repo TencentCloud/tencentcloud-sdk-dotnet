@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindInfo : AbstractModel
+    public class BindInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// app的icon的url
         /// </summary>
-        [JsonProperty("AppIconUrl")]
+        [Newtonsoft.Json.JsonProperty("AppIconUrl")]
         public string AppIconUrl{ get; set; }
 
         /// <summary>
         /// app的名称
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// app的包名
         /// </summary>
-        [JsonProperty("AppPkgName")]
+        [Newtonsoft.Json.JsonProperty("AppPkgName")]
         public string AppPkgName{ get; set; }
 
 

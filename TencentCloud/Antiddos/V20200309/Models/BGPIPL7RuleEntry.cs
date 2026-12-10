@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BGPIPL7RuleEntry : AbstractModel
+    public class BGPIPL7RuleEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发协议，取值[http, https]
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 转发域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 负载均衡方式，取值[1(加权轮询)]
         /// </summary>
-        [JsonProperty("LbType")]
+        [Newtonsoft.Json.JsonProperty("LbType")]
         public ulong? LbType{ get; set; }
 
         /// <summary>
         /// 会话保持开关，取值[0(会话保持关闭)，1(会话保持开启)]
         /// </summary>
-        [JsonProperty("KeepEnable")]
+        [Newtonsoft.Json.JsonProperty("KeepEnable")]
         public ulong? KeepEnable{ get; set; }
 
         /// <summary>
         /// 会话保持时间，单位秒
         /// </summary>
-        [JsonProperty("KeepTime")]
+        [Newtonsoft.Json.JsonProperty("KeepTime")]
         public ulong? KeepTime{ get; set; }
 
         /// <summary>
         /// 回源方式，取值[1(域名回源)，2(IP回源)]
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// 回源列表
         /// </summary>
-        [JsonProperty("SourceList")]
+        [Newtonsoft.Json.JsonProperty("SourceList")]
         public L4RuleSource[] SourceList{ get; set; }
 
         /// <summary>
         /// 区域码
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public ulong? Region{ get; set; }
 
         /// <summary>
         /// 资源Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 资源Ip
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 规则ID，当添加新规则时可以不用填写此字段；当修改或者删除规则时需要填写此字段；
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 证书来源，当转发协议为https时必须填，取值[2(腾讯云托管证书)]，当转发协议为http时也可以填0
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public ulong? CertType{ get; set; }
 
         /// <summary>
         /// 当证书来源为腾讯云托管证书时，此字段必须填写托管证书ID
         /// </summary>
-        [JsonProperty("SSLId")]
+        [Newtonsoft.Json.JsonProperty("SSLId")]
         public string SSLId{ get; set; }
 
         /// <summary>
         /// 当证书来源为自有证书时，此字段必须填写证书内容；(因已不再支持自有证书，此字段已弃用，请不用填写此字段)
         /// </summary>
-        [JsonProperty("Cert")]
+        [Newtonsoft.Json.JsonProperty("Cert")]
         public string Cert{ get; set; }
 
         /// <summary>
         /// 当证书来源为自有证书时，此字段必须填写证书密钥；(因已不再支持自有证书，此字段已弃用，请不用填写此字段)
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// 规则状态，取值[0(规则配置成功)，1(规则配置生效中)，2(规则配置失败)，3(规则删除生效中)，5(规则删除失败)，6(规则等待配置)，7(规则等待删除)，8(规则待配置证书)]
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// cc防护状态，取值[0(关闭), 1(开启)]
         /// </summary>
-        [JsonProperty("CCStatus")]
+        [Newtonsoft.Json.JsonProperty("CCStatus")]
         public ulong? CCStatus{ get; set; }
 
         /// <summary>
         /// HTTPS协议的CC防护状态，取值[0(关闭), 1(开启)]
         /// </summary>
-        [JsonProperty("CCEnable")]
+        [Newtonsoft.Json.JsonProperty("CCEnable")]
         public ulong? CCEnable{ get; set; }
 
         /// <summary>
         /// HTTPS协议的CC防护阈值（已废弃）
         /// </summary>
-        [JsonProperty("CCThreshold")]
+        [Newtonsoft.Json.JsonProperty("CCThreshold")]
         public long? CCThreshold{ get; set; }
 
         /// <summary>
         /// HTTPS协议的CC防护等级
         /// </summary>
-        [JsonProperty("CCLevel")]
+        [Newtonsoft.Json.JsonProperty("CCLevel")]
         public string CCLevel{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 是否开启Https协议使用Http回源，取值[0(关闭), 1(开启)]，不填写默认是关闭
         /// </summary>
-        [JsonProperty("HttpsToHttpEnable")]
+        [Newtonsoft.Json.JsonProperty("HttpsToHttpEnable")]
         public ulong? HttpsToHttpEnable{ get; set; }
 
         /// <summary>
         /// 接入端口值
         /// </summary>
-        [JsonProperty("VirtualPort")]
+        [Newtonsoft.Json.JsonProperty("VirtualPort")]
         public ulong? VirtualPort{ get; set; }
 
         /// <summary>
         /// http强制跳转https，1表示打开，0表示关闭
         /// </summary>
-        [JsonProperty("RewriteHttps")]
+        [Newtonsoft.Json.JsonProperty("RewriteHttps")]
         public ulong? RewriteHttps{ get; set; }
 
         /// <summary>
         /// 规则配置失败时的详细错误原因(仅当Status=2时有效)，1001证书不存在，1002证书获取失败，1003证书上传失败，1004证书已过期
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public ulong? ErrCode{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public ulong? Version{ get; set; }
 
 

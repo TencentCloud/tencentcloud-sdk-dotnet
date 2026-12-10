@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListenerRealServersResponse : AbstractModel
+    public class DescribeListenerRealServersResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可绑定源站的个数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 源站信息列表
         /// </summary>
-        [JsonProperty("RealServerSet")]
+        [Newtonsoft.Json.JsonProperty("RealServerSet")]
         public RealServer[] RealServerSet{ get; set; }
 
         /// <summary>
         /// 已绑定源站的个数
         /// </summary>
-        [JsonProperty("BindRealServerTotalCount")]
+        [Newtonsoft.Json.JsonProperty("BindRealServerTotalCount")]
         public ulong? BindRealServerTotalCount{ get; set; }
 
         /// <summary>
         /// 已绑定源站信息列表
         /// </summary>
-        [JsonProperty("BindRealServerSet")]
+        [Newtonsoft.Json.JsonProperty("BindRealServerSet")]
         public BindRealServer[] BindRealServerSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

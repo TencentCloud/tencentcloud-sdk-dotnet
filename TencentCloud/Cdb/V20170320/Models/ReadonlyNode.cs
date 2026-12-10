@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReadonlyNode : AbstractModel
+    public class ReadonlyNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否分布在随机可用区。传入YES表示随机可用区。否则使用Zone指定的可用区。
         /// </summary>
-        [JsonProperty("IsRandomZone")]
+        [Newtonsoft.Json.JsonProperty("IsRandomZone")]
         public string IsRandomZone{ get; set; }
 
         /// <summary>
         /// 指定该节点分布在哪个可用区。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 升级云盘版实例时，如果要调整只读节点可用区，需要指定节点 ID。
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
 

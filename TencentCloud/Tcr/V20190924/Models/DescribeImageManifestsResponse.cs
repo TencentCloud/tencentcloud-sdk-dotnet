@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageManifestsResponse : AbstractModel
+    public class DescribeImageManifestsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像的Manifest信息
         /// </summary>
-        [JsonProperty("Manifest")]
+        [Newtonsoft.Json.JsonProperty("Manifest")]
         public string Manifest{ get; set; }
 
         /// <summary>
         /// 镜像的配置信息
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// 镜像的Labels信息
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public KeyValueString[] Labels{ get; set; }
 
         /// <summary>
         /// 镜像大小，单位：byte
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

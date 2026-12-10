@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunJobsRequest : AbstractModel
+    public class RunJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 批量启动作业的描述信息
+        /// <p>批量启动作业的描述信息</p>
         /// </summary>
-        [JsonProperty("RunJobDescriptions")]
+        [Newtonsoft.Json.JsonProperty("RunJobDescriptions")]
         public RunJobDescription[] RunJobDescriptions{ get; set; }
 
         /// <summary>
-        /// 工作空间 SerialId
+        /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalysisRelationInfo : AbstractModel
+    public class AnalysisRelationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>源实例Id</p>
         /// </summary>
-        [JsonProperty("PrimaryInstanceId")]
+        [Newtonsoft.Json.JsonProperty("PrimaryInstanceId")]
         public string PrimaryInstanceId{ get; set; }
 
         /// <summary>
         /// <p>分析引擎实例Id</p>
         /// </summary>
-        [JsonProperty("AnalysisInstanceId")]
+        [Newtonsoft.Json.JsonProperty("AnalysisInstanceId")]
         public string AnalysisInstanceId{ get; set; }
 
         /// <summary>
         /// <p>分析引擎关系状态</p><p>枚举值：</p><ul><li>creating： 创建中</li><li>running： 运行中</li><li>destroyed： 已销毁</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateAt")]
+        [Newtonsoft.Json.JsonProperty("CreateAt")]
         public string CreateAt{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateAt")]
+        [Newtonsoft.Json.JsonProperty("UpdateAt")]
         public string UpdateAt{ get; set; }
 
 

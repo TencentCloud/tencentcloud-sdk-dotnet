@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductMetadata : AbstractModel
+    public class ProductMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品创建时间
         /// </summary>
-        [JsonProperty("CreationDate")]
+        [Newtonsoft.Json.JsonProperty("CreationDate")]
         public ulong? CreationDate{ get; set; }
 
         /// <summary>
         /// 创建者 Uin
         /// </summary>
-        [JsonProperty("CreateUserId")]
+        [Newtonsoft.Json.JsonProperty("CreateUserId")]
         public ulong? CreateUserId{ get; set; }
 
         /// <summary>
         /// 账号 Uin
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public ulong? UserId{ get; set; }
 
 

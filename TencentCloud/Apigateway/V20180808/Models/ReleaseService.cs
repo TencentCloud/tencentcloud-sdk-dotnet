@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseService : AbstractModel
+    public class ReleaseService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发布时的备注信息填写。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReleaseDesc")]
+        [Newtonsoft.Json.JsonProperty("ReleaseDesc")]
         public string ReleaseDesc{ get; set; }
 
         /// <summary>
         /// 发布的版本id。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReleaseVersion")]
+        [Newtonsoft.Json.JsonProperty("ReleaseVersion")]
         public string ReleaseVersion{ get; set; }
 
 

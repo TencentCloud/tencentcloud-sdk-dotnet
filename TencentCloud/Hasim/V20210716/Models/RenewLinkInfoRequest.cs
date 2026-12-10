@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewLinkInfoRequest : AbstractModel
+    public class RenewLinkInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云兔ID
         /// </summary>
-        [JsonProperty("LinkID")]
+        [Newtonsoft.Json.JsonProperty("LinkID")]
         public long? LinkID{ get; set; }
 
         /// <summary>
         /// 具体的账号
         /// </summary>
-        [JsonProperty("UinAccount")]
+        [Newtonsoft.Json.JsonProperty("UinAccount")]
         public string UinAccount{ get; set; }
 
 

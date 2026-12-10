@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAttachedUserPoliciesRequest : AbstractModel
+    public class ListAttachedUserPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子账号 uin
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public ulong? TargetUin{ get; set; }
 
         /// <summary>
         /// 页码，默认值是 1，从 1 开始
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public ulong? Page{ get; set; }
 
         /// <summary>
         /// 每页大小，默认值是 20
         /// </summary>
-        [JsonProperty("Rp")]
+        [Newtonsoft.Json.JsonProperty("Rp")]
         public ulong? Rp{ get; set; }
 
 

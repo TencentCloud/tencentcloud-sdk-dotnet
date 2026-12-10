@@ -17,69 +17,67 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentToolInputParameter : AbstractModel
+    public class AgentToolInputParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工具名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>工具描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>工具参数类型</p><p>枚举值：</p><ul><li>0： STRING</li><li>1： INT</li><li>2： FLOAT</li><li>3： BOOL</li><li>4： OBJECT</li><li>5： ARRAY_STRING</li><li>6： ARRAY_INT</li><li>7： ARRAY_FLOAT</li><li>8： ARRAY_BOOL</li><li>9： ARRAY_OBJECT</li><li>20： ARRAY_ARRAY</li><li>99： NULL</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>是否必填</p>
         /// </summary>
-        [JsonProperty("IsRequired")]
+        [Newtonsoft.Json.JsonProperty("IsRequired")]
         public bool? IsRequired{ get; set; }
 
         /// <summary>
         /// <p>子参数，仅 OBJECT 或 ARRAY&lt;&gt; 类型时使用</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubParameterList")]
+        [Newtonsoft.Json.JsonProperty("SubParameterList")]
         public AgentToolInputParameter[] SubParameterList{ get; set; }
 
         /// <summary>
         /// <p>模式下是否对模型隐藏</p>
         /// </summary>
-        [JsonProperty("IsHidden")]
+        [Newtonsoft.Json.JsonProperty("IsHidden")]
         public bool? IsHidden{ get; set; }
 
         /// <summary>
         /// <p>OneOf类型的参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OneOfList")]
+        [Newtonsoft.Json.JsonProperty("OneOfList")]
         public AgentToolInputParameter[] OneOfList{ get; set; }
 
         /// <summary>
         /// <p>AnyOf类型的参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnyOfList")]
+        [Newtonsoft.Json.JsonProperty("AnyOfList")]
         public AgentToolInputParameter[] AnyOfList{ get; set; }
 
         /// <summary>
         /// <p>参数取值来源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public AgentInput Input{ get; set; }
 
 

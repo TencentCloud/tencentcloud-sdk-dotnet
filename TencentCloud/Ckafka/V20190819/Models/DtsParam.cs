@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DtsParam : AbstractModel
+    public class DtsParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dts实例Id
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// Dts的连接ip
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Dts的连接port
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Dts订阅的topic
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// Dts消费分组的Id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Dts消费分组的账号
         /// </summary>
-        [JsonProperty("GroupUser")]
+        [Newtonsoft.Json.JsonProperty("GroupUser")]
         public string GroupUser{ get; set; }
 
         /// <summary>
         /// Dts消费分组的密码
         /// </summary>
-        [JsonProperty("GroupPassword")]
+        [Newtonsoft.Json.JsonProperty("GroupPassword")]
         public string GroupPassword{ get; set; }
 
         /// <summary>
         /// false同步原始数据，true同步解析后的json格式数据,默认true
         /// </summary>
-        [JsonProperty("TranSql")]
+        [Newtonsoft.Json.JsonProperty("TranSql")]
         public bool? TranSql{ get; set; }
 
 

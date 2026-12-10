@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Facefusion.V20181201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FuseFaceReviewResult : AbstractModel
+    public class FuseFaceReviewResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 保留字段
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 状态码， 0为处理成功，其他值为处理失败
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 对应状态码信息描述
         /// </summary>
-        [JsonProperty("CodeDescription")]
+        [Newtonsoft.Json.JsonProperty("CodeDescription")]
         public string CodeDescription{ get; set; }
 
         /// <summary>
         /// 保留字段
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// 保留字段
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 审核详细内容
         /// </summary>
-        [JsonProperty("DetailSet")]
+        [Newtonsoft.Json.JsonProperty("DetailSet")]
         public FuseFaceReviewDetail[] DetailSet{ get; set; }
 
 

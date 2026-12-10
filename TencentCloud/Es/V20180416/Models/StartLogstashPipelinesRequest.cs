@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartLogstashPipelinesRequest : AbstractModel
+    public class StartLogstashPipelinesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 管道ID列表
         /// </summary>
-        [JsonProperty("PipelineIds")]
+        [Newtonsoft.Json.JsonProperty("PipelineIds")]
         public string[] PipelineIds{ get; set; }
 
 

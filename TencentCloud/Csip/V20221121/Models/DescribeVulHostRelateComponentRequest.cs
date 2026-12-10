@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulHostRelateComponentRequest : AbstractModel
+    public class DescribeVulHostRelateComponentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>漏洞 ID（vul_vuls.id）</p>
         /// </summary>
-        [JsonProperty("VulID")]
+        [Newtonsoft.Json.JsonProperty("VulID")]
         public ulong? VulID{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

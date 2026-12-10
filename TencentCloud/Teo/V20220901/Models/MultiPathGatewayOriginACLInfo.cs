@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiPathGatewayOriginACLInfo : AbstractModel
+    public class MultiPathGatewayOriginACLInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前生效的回源 IP 网段。
         /// </summary>
-        [JsonProperty("MultiPathGatewayCurrentOriginACL")]
+        [Newtonsoft.Json.JsonProperty("MultiPathGatewayCurrentOriginACL")]
         public MultiPathGatewayCurrentOriginACL MultiPathGatewayCurrentOriginACL{ get; set; }
 
         /// <summary>
         /// 当回源 IP 网段发生更新时，该字段会返回下一个版本将要生效的回源 IP 网段，包含与当前回源 IP 网段的对比。无更新时该字段为空。
         /// </summary>
-        [JsonProperty("MultiPathGatewayNextOriginACL")]
+        [Newtonsoft.Json.JsonProperty("MultiPathGatewayNextOriginACL")]
         public MultiPathGatewayNextOriginACL MultiPathGatewayNextOriginACL{ get; set; }
 
 

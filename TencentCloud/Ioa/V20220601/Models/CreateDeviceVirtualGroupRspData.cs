@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeviceVirtualGroupRspData : AbstractModel
+    public class CreateDeviceVirtualGroupRspData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回的自定义分组id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanDetail : AbstractModel
+    public class ScanDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 违规场景，参照<a href="https://cloud.tencent.com/document/product/607/37622#Label_Value">Label</a>定义
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 该场景下概率[0.00,100.00],分值越大违规概率越高
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public string Rate{ get; set; }
 
         /// <summary>
         /// 违规关键字
         /// </summary>
-        [JsonProperty("KeyWord")]
+        [Newtonsoft.Json.JsonProperty("KeyWord")]
         public string KeyWord{ get; set; }
 
         /// <summary>
         /// 关键字在音频的开始时间，从0开始的偏移量，单位为毫秒，Label=moan时有效
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 关键字在音频的结束时间，从0开始的偏移量,，单位为毫秒，Label=moan时有效
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
 

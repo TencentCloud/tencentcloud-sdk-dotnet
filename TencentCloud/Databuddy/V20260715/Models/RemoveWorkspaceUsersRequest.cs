@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveWorkspaceUsersRequest : AbstractModel
+    public class RemoveWorkspaceUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>必填，待移除的用户 UIN 列表，用户 UIN 可通过 ListWorkspaceUsers 接口获取，单次最多10个</p>
         /// </summary>
-        [JsonProperty("UserUins")]
+        [Newtonsoft.Json.JsonProperty("UserUins")]
         public string[] UserUins{ get; set; }
 
         /// <summary>
         /// <p>工作空间ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
 

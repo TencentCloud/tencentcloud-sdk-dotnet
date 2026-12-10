@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PassportOCRResponse : AbstractModel
+    public class PassportOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 国家码
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// 护照号
         /// </summary>
-        [JsonProperty("PassportNo")]
+        [Newtonsoft.Json.JsonProperty("PassportNo")]
         public string PassportNo{ get; set; }
 
         /// <summary>
         /// 性别
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// 国籍
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// 出生日期
         /// </summary>
-        [JsonProperty("BirthDate")]
+        [Newtonsoft.Json.JsonProperty("BirthDate")]
         public string BirthDate{ get; set; }
 
         /// <summary>
         /// 出生地点
         /// </summary>
-        [JsonProperty("BirthPlace")]
+        [Newtonsoft.Json.JsonProperty("BirthPlace")]
         public string BirthPlace{ get; set; }
 
         /// <summary>
         /// 签发日期
         /// </summary>
-        [JsonProperty("IssueDate")]
+        [Newtonsoft.Json.JsonProperty("IssueDate")]
         public string IssueDate{ get; set; }
 
         /// <summary>
         /// 签发地点
         /// </summary>
-        [JsonProperty("IssuePlace")]
+        [Newtonsoft.Json.JsonProperty("IssuePlace")]
         public string IssuePlace{ get; set; }
 
         /// <summary>
         /// 有效期
         /// </summary>
-        [JsonProperty("ExpiryDate")]
+        [Newtonsoft.Json.JsonProperty("ExpiryDate")]
         public string ExpiryDate{ get; set; }
 
         /// <summary>
         /// 持证人签名
         /// </summary>
-        [JsonProperty("Signature")]
+        [Newtonsoft.Json.JsonProperty("Signature")]
         public string Signature{ get; set; }
 
         /// <summary>
         /// 最下方第一行 MRZ Code 序列
         /// </summary>
-        [JsonProperty("CodeSet")]
+        [Newtonsoft.Json.JsonProperty("CodeSet")]
         public string CodeSet{ get; set; }
 
         /// <summary>
         /// 最下方第二行 MRZ Code 序列
         /// </summary>
-        [JsonProperty("CodeCrc")]
+        [Newtonsoft.Json.JsonProperty("CodeCrc")]
         public string CodeCrc{ get; set; }
 
         /// <summary>
         /// 姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 姓
         /// </summary>
-        [JsonProperty("FamilyName")]
+        [Newtonsoft.Json.JsonProperty("FamilyName")]
         public string FamilyName{ get; set; }
 
         /// <summary>
         /// 名
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public string FirstName{ get; set; }
 
         /// <summary>
         /// 头像和坐标信息
         /// </summary>
-        [JsonProperty("PortraitImageInfo")]
+        [Newtonsoft.Json.JsonProperty("PortraitImageInfo")]
         public PortraitImageInfo PortraitImageInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

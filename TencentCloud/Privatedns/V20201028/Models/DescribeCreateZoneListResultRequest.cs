@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCreateZoneListResultRequest : AbstractModel
+    public class DescribeCreateZoneListResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有域域名数组，域名格式必须是标准的TLD
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
 

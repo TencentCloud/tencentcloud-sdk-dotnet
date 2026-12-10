@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagFilter : AbstractModel
+    public class TagFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签键名称
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// 标签值列表
         /// </summary>
-        [JsonProperty("TagValues")]
+        [Newtonsoft.Json.JsonProperty("TagValues")]
         public string[] TagValues{ get; set; }
 
 

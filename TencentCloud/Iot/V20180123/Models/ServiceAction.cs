@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceAction : AbstractModel
+    public class ServiceAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务url地址
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

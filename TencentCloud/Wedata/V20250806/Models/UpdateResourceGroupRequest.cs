@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateResourceGroupRequest : AbstractModel
+    public class UpdateResourceGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源组id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -52,25 +50,25 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - ds_m(普及规格)
         /// - ds_l(专业规格)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 续费时长，单位月(变配、续费、修改资源包数量 不能同时操作)
         /// </summary>
-        [JsonProperty("PurchasePeriod")]
+        [Newtonsoft.Json.JsonProperty("PurchasePeriod")]
         public long? PurchasePeriod{ get; set; }
 
         /// <summary>
         /// 增加/减少资源包的数量(变配、续费、修改资源包数量 不能同时操作)
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public ResourceNumber Number{ get; set; }
 
         /// <summary>
         /// 是否自动续费，续费参数PurchasePeriod不为空时可以生效
         /// </summary>
-        [JsonProperty("AutoRenewEnabled")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewEnabled")]
         public bool? AutoRenewEnabled{ get; set; }
 
 

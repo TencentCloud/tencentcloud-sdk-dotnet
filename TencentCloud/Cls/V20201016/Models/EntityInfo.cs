@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EntityInfo : AbstractModel
+    public class EntityInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实体 ID</p>
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// <p>实体所属域</p><p>默认值：实体所在域，如TC，App</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>实体所属产品</p><p>参数格式：实体归属的产品，如CDB, Application</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>实体名称</p>
         /// </summary>
-        [JsonProperty("EntityName")]
+        [Newtonsoft.Json.JsonProperty("EntityName")]
         public string EntityName{ get; set; }
 
         /// <summary>
         /// <p>实体类名称</p><p>参数格式：TC.CDB.Instance</p>
         /// </summary>
-        [JsonProperty("EntityClassName")]
+        [Newtonsoft.Json.JsonProperty("EntityClassName")]
         public string EntityClassName{ get; set; }
 
         /// <summary>
         /// <p>动态属性（base 在前 + 字典序）</p>
         /// </summary>
-        [JsonProperty("Attributes")]
+        [Newtonsoft.Json.JsonProperty("Attributes")]
         public EntityAttribute[] Attributes{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>关联日志主题</p>
         /// </summary>
-        [JsonProperty("RelatedLogTopics")]
+        [Newtonsoft.Json.JsonProperty("RelatedLogTopics")]
         public RelatedTopicItem[] RelatedLogTopics{ get; set; }
 
         /// <summary>
         /// <p> 实体资源ID </p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

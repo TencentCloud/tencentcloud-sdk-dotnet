@@ -17,58 +17,56 @@
 
 namespace TencentCloud.Iotvideo.V20201215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIModelChannelResponse : AbstractModel
+    public class DescribeAIModelChannelResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推送类型。ckafka：消息队列；forward：http/https推送
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 第三方推送地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ForwardAddress")]
+        [Newtonsoft.Json.JsonProperty("ForwardAddress")]
         public string ForwardAddress{ get; set; }
 
         /// <summary>
         /// 第三方推送密钥
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ForwardKey")]
+        [Newtonsoft.Json.JsonProperty("ForwardKey")]
         public string ForwardKey{ get; set; }
 
         /// <summary>
         /// ckafka地域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CKafkaRegion")]
+        [Newtonsoft.Json.JsonProperty("CKafkaRegion")]
         public string CKafkaRegion{ get; set; }
 
         /// <summary>
         /// ckafka实例
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CKafkaInstance")]
+        [Newtonsoft.Json.JsonProperty("CKafkaInstance")]
         public string CKafkaInstance{ get; set; }
 
         /// <summary>
         /// ckafka订阅主题
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CKafkaTopic")]
+        [Newtonsoft.Json.JsonProperty("CKafkaTopic")]
         public string CKafkaTopic{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

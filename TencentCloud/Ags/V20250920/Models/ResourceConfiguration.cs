@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceConfiguration : AbstractModel
+    public class ResourceConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>cpu 资源量</p>
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public string CPU{ get; set; }
 
         /// <summary>
         /// <p>内存资源量</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public string Memory{ get; set; }
 
         /// <summary>
         /// <p>自定义磁盘大小</p><p>枚举值：</p><ul><li>1Gi： 1Gi</li><li>5Gi： 5Gi</li><li>10Gi： 10Gi</li><li>20Gi： 20Gi</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public string Storage{ get; set; }
 
         /// <summary>
         /// <p>关联的GPU资源组ID</p>
         /// </summary>
-        [JsonProperty("GPUResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("GPUResourceGroupId")]
         public string GPUResourceGroupId{ get; set; }
 
 

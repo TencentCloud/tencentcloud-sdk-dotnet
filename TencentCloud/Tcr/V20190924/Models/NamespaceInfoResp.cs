@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamespaceInfoResp : AbstractModel
+    public class NamespaceInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间数量
         /// </summary>
-        [JsonProperty("NamespaceCount")]
+        [Newtonsoft.Json.JsonProperty("NamespaceCount")]
         public long? NamespaceCount{ get; set; }
 
         /// <summary>
         /// 命名空间信息
         /// </summary>
-        [JsonProperty("NamespaceInfo")]
+        [Newtonsoft.Json.JsonProperty("NamespaceInfo")]
         public NamespaceInfo[] NamespaceInfo{ get; set; }
 
 

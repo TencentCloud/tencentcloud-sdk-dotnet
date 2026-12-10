@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSubtitleEmbedTemplateRequest : AbstractModel
+    public class DeleteSubtitleEmbedTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>字幕压制模板唯一标识。</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
 

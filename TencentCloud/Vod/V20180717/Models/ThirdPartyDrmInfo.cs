@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThirdPartyDrmInfo : AbstractModel
+    public class ThirdPartyDrmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>加密类型：</p><ul><li>FairPlay：只能用于HLS，切片格式只能是mp4或mp4-mp4-segment</li><li>Widevine：可以用于HLS和DASH，HLS下切片格式只能是mp4或mp4-mp4-segment，DASH下切片格式只能是mp4或mp4-mp4-byterange</li><li>PlayReady：可以用于HLS和DASH，HLS下切片格式只能是mp4或mp4-mp4-segment，DASH下切片格式只能是mp4或mp4-mp4-byterange</li><li>Widevine+FairPlay，PlayReady+FairPlay，Widevine PlayReady FairPlay组合: 只能用于HLS，切片格式只能是mp4或mp4-mp4-segment</li><li>Widevine PlayReady组合: 可用于HLS和DASH，HLS下切片格式只能是mp4或mp4-mp4-segment，DASH下切片格式只能是mp4或mp4-mp4-byterange</li></ul>
         /// </summary>
-        [JsonProperty("DrmTypes")]
+        [Newtonsoft.Json.JsonProperty("DrmTypes")]
         public string[] DrmTypes{ get; set; }
 
         /// <summary>
         /// <p>第三方DRM厂商信息。</p>
         /// </summary>
-        [JsonProperty("SPEKEDrm")]
+        [Newtonsoft.Json.JsonProperty("SPEKEDrm")]
         public SPEKEDrm SPEKEDrm{ get; set; }
 
 

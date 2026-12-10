@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TJCallInfo : AbstractModel
+    public class TJCallInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HttpAddr")]
+        [Newtonsoft.Json.JsonProperty("HttpAddr")]
         public string HttpAddr{ get; set; }
 
         /// <summary>
         /// token
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// 调用示例
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CallExample")]
+        [Newtonsoft.Json.JsonProperty("CallExample")]
         public string CallExample{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cloudapp.V20220530.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PartnerLicenseData : AbstractModel
+    public class PartnerLicenseData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>License 文本内容。可传入密钥、证书等文本型 License 内容，二进制内容请进行 base64 编码</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>License 的额外信息，JSON 字符串格式</p>
         /// </summary>
-        [JsonProperty("ExtraData")]
+        [Newtonsoft.Json.JsonProperty("ExtraData")]
         public string ExtraData{ get; set; }
 
 

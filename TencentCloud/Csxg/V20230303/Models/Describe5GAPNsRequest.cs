@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csxg.V20230303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Describe5GAPNsRequest : AbstractModel
+    public class Describe5GAPNsRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClientNodeAttribute : AbstractModel
+    public class ClientNodeAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>客户端节点IP</p>
         /// </summary>
-        [JsonProperty("ClientNodeIp")]
+        [Newtonsoft.Json.JsonProperty("ClientNodeIp")]
         public string ClientNodeIp{ get; set; }
 
         /// <summary>
         /// <p>客户端节点服务状态, Active(运行中), Adding(添加中), Destroying(销毁中), Down(已停止)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>客户端节点类型，extend(扩展节点)，manager(管理节点)</p>
         /// </summary>
-        [JsonProperty("ClientType")]
+        [Newtonsoft.Json.JsonProperty("ClientType")]
         public string ClientType{ get; set; }
 
         /// <summary>
         /// <p>节点所属vpcid</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>节点所属子网id</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>cvmId</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>自定义挂载点</p>
         /// </summary>
-        [JsonProperty("MountPoint")]
+        [Newtonsoft.Json.JsonProperty("MountPoint")]
         public string MountPoint{ get; set; }
 
         /// <summary>
         /// <p>客户端集群id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MountPoints")]
+        [Newtonsoft.Json.JsonProperty("MountPoints")]
         public MountPointEntry[] MountPoints{ get; set; }
 
 

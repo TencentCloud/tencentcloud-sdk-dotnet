@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RejectVpcPeeringConnectionRequest : AbstractModel
+    public class RejectVpcPeeringConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对等连接唯一ID。
         /// </summary>
-        [JsonProperty("PeeringConnectionId")]
+        [Newtonsoft.Json.JsonProperty("PeeringConnectionId")]
         public string PeeringConnectionId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListExternalSAMLIdPCertificatesRequest : AbstractModel
+    public class ListExternalSAMLIdPCertificatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
 

@@ -17,91 +17,89 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnitRuleItem : AbstractModel
+    public class UnitRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 逻辑关系：AND/OR
         /// </summary>
-        [JsonProperty("Relationship")]
+        [Newtonsoft.Json.JsonProperty("Relationship")]
         public string Relationship{ get; set; }
 
         /// <summary>
         /// 目的地命名空间ID
         /// </summary>
-        [JsonProperty("DestNamespaceId")]
+        [Newtonsoft.Json.JsonProperty("DestNamespaceId")]
         public string DestNamespaceId{ get; set; }
 
         /// <summary>
         /// 目的地命名空间名称
         /// </summary>
-        [JsonProperty("DestNamespaceName")]
+        [Newtonsoft.Json.JsonProperty("DestNamespaceName")]
         public string DestNamespaceName{ get; set; }
 
         /// <summary>
         /// 规则项名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 规则项ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 单元化规则ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnitRuleId")]
+        [Newtonsoft.Json.JsonProperty("UnitRuleId")]
         public string UnitRuleId{ get; set; }
 
         /// <summary>
         /// 规则顺序，越小优先级越高：默认为0
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 规则标签列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnitRuleTagList")]
+        [Newtonsoft.Json.JsonProperty("UnitRuleTagList")]
         public UnitRuleTag[] UnitRuleTagList{ get; set; }
 
         /// <summary>
         /// 规则项索引
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ItemIndex")]
+        [Newtonsoft.Json.JsonProperty("ItemIndex")]
         public long? ItemIndex{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
 

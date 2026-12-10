@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VatInvoiceVerifyNewResponse : AbstractModel
+    public class VatInvoiceVerifyNewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 增值税发票、购车发票、全电发票的基础要素字段信息。
         /// </summary>
-        [JsonProperty("Invoice")]
+        [Newtonsoft.Json.JsonProperty("Invoice")]
         public VatInvoice Invoice{ get; set; }
 
         /// <summary>
         /// 机动车销售统一发票详细字段信息。
         /// </summary>
-        [JsonProperty("VehicleInvoiceInfo")]
+        [Newtonsoft.Json.JsonProperty("VehicleInvoiceInfo")]
         public VehicleInvoiceInfo VehicleInvoiceInfo{ get; set; }
 
         /// <summary>
         /// 二手车销售统一发票详细字段信息。
         /// </summary>
-        [JsonProperty("UsedVehicleInvoiceInfo")]
+        [Newtonsoft.Json.JsonProperty("UsedVehicleInvoiceInfo")]
         public UsedVehicleInvoiceInfo UsedVehicleInvoiceInfo{ get; set; }
 
         /// <summary>
         /// 通行费发票详细字段信息。
         /// </summary>
-        [JsonProperty("PassInvoiceInfoList")]
+        [Newtonsoft.Json.JsonProperty("PassInvoiceInfoList")]
         public PassInvoiceInfo[] PassInvoiceInfoList{ get; set; }
 
         /// <summary>
         /// 全电发票（铁路电子客票）详细字段信息。
         /// </summary>
-        [JsonProperty("ElectronicTrainTicket")]
+        [Newtonsoft.Json.JsonProperty("ElectronicTrainTicket")]
         public ElectronicTrainTicket ElectronicTrainTicket{ get; set; }
 
         /// <summary>
         /// 全电发票（航空运输电子客票行程单）详细字段信息。
         /// </summary>
-        [JsonProperty("ElectronicAirTransport")]
+        [Newtonsoft.Json.JsonProperty("ElectronicAirTransport")]
         public ElectronicAirTransport ElectronicAirTransport{ get; set; }
 
         /// <summary>
         /// 财政发票详细字段信息
         /// </summary>
-        [JsonProperty("FinancialBill")]
+        [Newtonsoft.Json.JsonProperty("FinancialBill")]
         public FinancialBill FinancialBill{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

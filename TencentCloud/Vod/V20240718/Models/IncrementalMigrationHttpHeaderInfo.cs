@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationHttpHeaderInfo : AbstractModel
+    public class IncrementalMigrationHttpHeaderInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>FOLLOW_PART：透传部分头部信息；</li>
         /// <li>IGNORE_PART：忽略部分头部信息。</li>参数必填。
         /// </summary>
-        [JsonProperty("HeaderFollowMode")]
+        [Newtonsoft.Json.JsonProperty("HeaderFollowMode")]
         public string HeaderFollowMode{ get; set; }
 
         /// <summary>
         /// 需透传 Header Key 集合，仅当 HeaderFollowMode 取值 `FOLLOW_PART` 时需要填充。
         /// </summary>
-        [JsonProperty("FollowHttpHeaderKeySet")]
+        [Newtonsoft.Json.JsonProperty("FollowHttpHeaderKeySet")]
         public string[] FollowHttpHeaderKeySet{ get; set; }
 
         /// <summary>
         /// 新增 Header 键值对集合。
         /// </summary>
-        [JsonProperty("NewHttpHeaderSet")]
+        [Newtonsoft.Json.JsonProperty("NewHttpHeaderSet")]
         public IncrementalMigrationHttpHeader[] NewHttpHeaderSet{ get; set; }
 
 

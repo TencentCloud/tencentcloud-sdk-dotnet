@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoGroupInfoRequest : AbstractModel
+    public class ModifyRoGroupInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RO 组的 ID。可通过 [DescribeRoGroups](https://cloud.tencent.com/document/api/236/40939) 接口获取。
         /// </summary>
-        [JsonProperty("RoGroupId")]
+        [Newtonsoft.Json.JsonProperty("RoGroupId")]
         public string RoGroupId{ get; set; }
 
         /// <summary>
         /// RO 组的详细信息。
         /// </summary>
-        [JsonProperty("RoGroupInfo")]
+        [Newtonsoft.Json.JsonProperty("RoGroupInfo")]
         public RoGroupAttr RoGroupInfo{ get; set; }
 
         /// <summary>
         /// RO 组内实例的权重。若修改 RO 组的权重模式为用户自定义模式（custom），则必须设置该参数，且需要设置每个 RO 实例的权重值。RO 实例 ID 可通过 [DescribeRoGroups](https://cloud.tencent.com/document/api/236/40939) 接口获取。
         /// </summary>
-        [JsonProperty("RoWeightValues")]
+        [Newtonsoft.Json.JsonProperty("RoWeightValues")]
         public RoWeightValue[] RoWeightValues{ get; set; }
 
         /// <summary>
         /// 是否重新均衡 RO 组内的 RO 实例的负载。支持值包括：1 - 重新均衡负载；0 - 不重新均衡负载。默认值为 0。注意，设置为重新均衡负载时，RO 组内 RO 实例会有一次数据库连接瞬断，请确保应用程序能重连数据库。
         /// </summary>
-        [JsonProperty("IsBalanceRoLoad")]
+        [Newtonsoft.Json.JsonProperty("IsBalanceRoLoad")]
         public long? IsBalanceRoLoad{ get; set; }
 
         /// <summary>
         /// 废弃参数，无意义。
         /// </summary>
-        [JsonProperty("ReplicationDelayTime")]
+        [Newtonsoft.Json.JsonProperty("ReplicationDelayTime")]
         [System.Obsolete]
         public long? ReplicationDelayTime{ get; set; }
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Ipv6Address : AbstractModel
+    public class Ipv6Address : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IPv6地址，形如：3402:4e00:20:100:0:8cd9:2a67:71f3
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 是否是主IP。
         /// </summary>
-        [JsonProperty("Primary")]
+        [Newtonsoft.Json.JsonProperty("Primary")]
         public bool? Primary{ get; set; }
 
         /// <summary>
         /// EIP实例ID，形如：eip-hxlqja90。
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
         /// 描述信息。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 公网IP是否被封堵。
         /// </summary>
-        [JsonProperty("IsWanIpBlocked")]
+        [Newtonsoft.Json.JsonProperty("IsWanIpBlocked")]
         public bool? IsWanIpBlocked{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// DELETING：删除中
         /// AVAILABLE：可用的
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
 

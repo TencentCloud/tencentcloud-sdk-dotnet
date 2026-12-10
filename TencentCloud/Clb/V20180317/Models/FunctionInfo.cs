@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionInfo : AbstractModel
+    public class FunctionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 函数命名空间
         /// </summary>
-        [JsonProperty("FunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("FunctionNamespace")]
         public string FunctionNamespace{ get; set; }
 
         /// <summary>
         /// 函数名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 函数的版本名称或别名
         /// </summary>
-        [JsonProperty("FunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("FunctionQualifier")]
         public string FunctionQualifier{ get; set; }
 
         /// <summary>
         /// 标识 FunctionQualifier 参数的类型，可取值： VERSION（版本）、ALIAS（别名）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FunctionQualifierType")]
+        [Newtonsoft.Json.JsonProperty("FunctionQualifierType")]
         public string FunctionQualifierType{ get; set; }
 
 

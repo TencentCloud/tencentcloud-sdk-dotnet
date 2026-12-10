@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindSharedCNAMEMap : AbstractModel
+    public class BindSharedCNAMEMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要绑定或解绑的共享 CNAME。
         /// </summary>
-        [JsonProperty("SharedCNAME")]
+        [Newtonsoft.Json.JsonProperty("SharedCNAME")]
         public string SharedCNAME{ get; set; }
 
         /// <summary>
         /// 加速域名，可传递多个，最多20个。
         /// </summary>
-        [JsonProperty("DomainNames")]
+        [Newtonsoft.Json.JsonProperty("DomainNames")]
         public string[] DomainNames{ get; set; }
 
 

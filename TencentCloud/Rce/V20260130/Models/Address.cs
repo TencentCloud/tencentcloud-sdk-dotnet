@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Address : AbstractModel
+    public class Address : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>国家</p><p>参数格式：符合ISO 3166标准</p>
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// <p>省份</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>城市</p>
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// <p>地区</p>
         /// </summary>
-        [JsonProperty("District")]
+        [Newtonsoft.Json.JsonProperty("District")]
         public string District{ get; set; }
 
         /// <summary>
         /// <p>详细地址</p>
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// <p>邮政编码</p>
         /// </summary>
-        [JsonProperty("ZipCode")]
+        [Newtonsoft.Json.JsonProperty("ZipCode")]
         public string ZipCode{ get; set; }
 
 

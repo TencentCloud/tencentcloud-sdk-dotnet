@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSnapshotByTimePicInfoItem : AbstractModel
+    public class MediaSnapshotByTimePicInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该张截图对应视频文件中的时间偏移，单位为秒。
         /// </summary>
-        [JsonProperty("TimeOffset")]
+        [Newtonsoft.Json.JsonProperty("TimeOffset")]
         public float? TimeOffset{ get; set; }
 
         /// <summary>
         /// 该张截图的路径。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 截图如果被打上了水印，被打水印的模板 ID 列表。
         /// </summary>
-        [JsonProperty("WaterMarkDefinition")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkDefinition")]
         public long?[] WaterMarkDefinition{ get; set; }
 
 

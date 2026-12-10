@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iap.V20240713.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIAPLoginSessionDurationRequest : AbstractModel
+    public class ModifyIAPLoginSessionDurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 登录会话时长
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
 

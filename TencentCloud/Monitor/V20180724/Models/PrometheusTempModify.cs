@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusTempModify : AbstractModel
+    public class PrometheusTempModify : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>修改名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>修改描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// <p>当Level为cluster时有效，<br>模板中的ServiceMonitor规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceMonitors")]
+        [Newtonsoft.Json.JsonProperty("ServiceMonitors")]
         public PrometheusConfigItem[] ServiceMonitors{ get; set; }
 
         /// <summary>
         /// <p>当Level为cluster时有效，<br>模板中的PodMonitors规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodMonitors")]
+        [Newtonsoft.Json.JsonProperty("PodMonitors")]
         public PrometheusConfigItem[] PodMonitors{ get; set; }
 
         /// <summary>
         /// <p>当Level为cluster时有效，<br>模板中的RawJobs规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RawJobs")]
+        [Newtonsoft.Json.JsonProperty("RawJobs")]
         public PrometheusConfigItem[] RawJobs{ get; set; }
 
         /// <summary>
         /// <p>当Level为instance时有效，<br>模板中的聚合规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecordRules")]
+        [Newtonsoft.Json.JsonProperty("RecordRules")]
         public PrometheusConfigItem[] RecordRules{ get; set; }
 
         /// <summary>
         /// <p>修改内容，只有当模板类型是Alert时生效</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlertDetailRules")]
+        [Newtonsoft.Json.JsonProperty("AlertDetailRules")]
         public PrometheusAlertPolicyItem[] AlertDetailRules{ get; set; }
 
 

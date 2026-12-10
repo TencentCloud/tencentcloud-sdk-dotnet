@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WatermarkCycleConfigForUpdate : AbstractModel
+    public class WatermarkCycleConfigForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印在视频里第一次出现的播放时间点，单位：秒。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public float? StartTime{ get; set; }
 
         /// <summary>
         /// 在一个水印周期内，水印显示的持续时间，单位：秒。
         /// </summary>
-        [JsonProperty("DisplayDuration")]
+        [Newtonsoft.Json.JsonProperty("DisplayDuration")]
         public float? DisplayDuration{ get; set; }
 
         /// <summary>
         /// 一个水印周期的持续时间，单位：秒。
         /// 填 0 表示水印只持续一个水印周期（即在整个视频里只显示 DisplayDuration 秒）。
         /// </summary>
-        [JsonProperty("CycleDuration")]
+        [Newtonsoft.Json.JsonProperty("CycleDuration")]
         public float? CycleDuration{ get; set; }
 
 

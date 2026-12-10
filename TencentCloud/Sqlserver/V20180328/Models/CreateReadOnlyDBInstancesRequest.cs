@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateReadOnlyDBInstancesRequest : AbstractModel
+    public class CreateReadOnlyDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主实例ID，格式如：mssql-3l3fgqn7
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例可用区，类似ap-guangzhou-1（广州一区）；实例可售卖区域可以通过接口DescribeZones获取
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 只读组类型选项，1-按照一个实例一个只读组的方式发货，2-新建只读组后发货，所有实例都在这个只读组下面， 3-发货的所有实例都在已有的只读组下面
         /// </summary>
-        [JsonProperty("ReadOnlyGroupType")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupType")]
         public long? ReadOnlyGroupType{ get; set; }
 
         /// <summary>
         /// 实例内存大小，单位GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 实例磁盘大小，单位GB
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// 0-默认不升级主实例，1-强制升级主实例完成ro部署；主实例为非集群版时需要填1，强制升级为集群版。填1 说明您已同意将主实例升级到集群版实例。
         /// </summary>
-        [JsonProperty("ReadOnlyGroupForcedUpgrade")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupForcedUpgrade")]
         public long? ReadOnlyGroupForcedUpgrade{ get; set; }
 
         /// <summary>
         /// ReadOnlyGroupType=3时必填,已存在的只读组ID
         /// </summary>
-        [JsonProperty("ReadOnlyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupId")]
         public string ReadOnlyGroupId{ get; set; }
 
         /// <summary>
         /// ReadOnlyGroupType=2时必填，新建的只读组名称
         /// </summary>
-        [JsonProperty("ReadOnlyGroupName")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupName")]
         public string ReadOnlyGroupName{ get; set; }
 
         /// <summary>
         /// ReadOnlyGroupType=2时必填，新建的只读组是否开启延迟剔除功能，1-开启，0-关闭。当只读副本与主实例延迟大于阈值后，自动剔除。
         /// </summary>
-        [JsonProperty("ReadOnlyGroupIsOfflineDelay")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupIsOfflineDelay")]
         public long? ReadOnlyGroupIsOfflineDelay{ get; set; }
 
         /// <summary>
         /// ReadOnlyGroupType=2 且 ReadOnlyGroupIsOfflineDelay=1时必填，新建的只读组延迟剔除的阈值。
         /// </summary>
-        [JsonProperty("ReadOnlyGroupMaxDelayTime")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupMaxDelayTime")]
         public long? ReadOnlyGroupMaxDelayTime{ get; set; }
 
         /// <summary>
         /// ReadOnlyGroupType=2 且 ReadOnlyGroupIsOfflineDelay=1时必填，新建的只读组延迟剔除后至少保留只读副本的个数。
         /// </summary>
-        [JsonProperty("ReadOnlyGroupMinInGroup")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupMinInGroup")]
         public long? ReadOnlyGroupMinInGroup{ get; set; }
 
         /// <summary>
         /// 付费模式，取值支持 PREPAID（预付费），POSTPAID（后付费）。
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// 本次购买几个只读实例，默认值为2。
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public long? GoodsNum{ get; set; }
 
         /// <summary>
         /// VPC子网ID，形如subnet-bdoe83fa；SubnetId和VpcId需同时设置或者同时不设置
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// VPC网络ID，形如vpc-dsp338hz；SubnetId和VpcId需同时设置或者同时不设置
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 购买实例周期，默认取值为1，表示一个月。取值不超过48
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 安全组列表，填写形如sg-xxx的安全组ID
         /// </summary>
-        [JsonProperty("SecurityGroupList")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupList")]
         public string[] SecurityGroupList{ get; set; }
 
         /// <summary>
         /// 是否自动使用代金券；1 - 是，0 - 否，默认不使用
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public long? AutoVoucher{ get; set; }
 
         /// <summary>
         /// 代金券ID数组，目前单个订单只能使用一张
         /// </summary>
-        [JsonProperty("VoucherIds")]
+        [Newtonsoft.Json.JsonProperty("VoucherIds")]
         public string[] VoucherIds{ get; set; }
 
         /// <summary>
         /// 新建实例绑定的标签集合
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// 系统字符集排序规则，默认：Chinese_PRC_CI_AS
         /// </summary>
-        [JsonProperty("Collation")]
+        [Newtonsoft.Json.JsonProperty("Collation")]
         public string Collation{ get; set; }
 
         /// <summary>
         /// 系统时区，默认：China Standard Time
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

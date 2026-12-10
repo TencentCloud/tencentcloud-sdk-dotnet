@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAiAnalysisTagItem : AbstractModel
+    public class MediaAiAnalysisTagItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签名称。
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// 标签的可信度，取值范围是 0 到 100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// 根据不同类型决定
         /// </summary>
-        [JsonProperty("SpecialInfo")]
+        [Newtonsoft.Json.JsonProperty("SpecialInfo")]
         public string SpecialInfo{ get; set; }
 
 

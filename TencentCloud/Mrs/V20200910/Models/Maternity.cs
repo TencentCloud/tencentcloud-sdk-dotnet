@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Maternity : AbstractModel
+    public class Maternity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 描述部分
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public MaternityDesc Desc{ get; set; }
 
         /// <summary>
         /// 结论部分
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public MaternitySummary Summary{ get; set; }
 
         /// <summary>
         /// 报告原文
         /// </summary>
-        [JsonProperty("OcrText")]
+        [Newtonsoft.Json.JsonProperty("OcrText")]
         public string OcrText{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

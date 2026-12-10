@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTDEMFunnelStepSessionListRequest : AbstractModel
+    public class DescribeTDEMFunnelStepSessionListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>漏斗id</p>
         /// </summary>
-        [JsonProperty("FunnelId")]
+        [Newtonsoft.Json.JsonProperty("FunnelId")]
         public string FunnelId{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>步骤索引</p>
         /// </summary>
-        [JsonProperty("StepIndex")]
+        [Newtonsoft.Json.JsonProperty("StepIndex")]
         public long? StepIndex{ get; set; }
 
         /// <summary>
         /// <p>漏斗步骤</p>
         /// </summary>
-        [JsonProperty("Steps")]
+        [Newtonsoft.Json.JsonProperty("Steps")]
         public string Steps{ get; set; }
 
         /// <summary>
         /// <p>下钻类型</p>
         /// </summary>
-        [JsonProperty("DrillType")]
+        [Newtonsoft.Json.JsonProperty("DrillType")]
         public string DrillType{ get; set; }
 
         /// <summary>
         /// <p>页面号</p>
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// <p>每页大小</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>平台</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>应用版本</p>
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// <p>设备类型</p>
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// <p>浏览器</p>
         /// </summary>
-        [JsonProperty("Browser")]
+        [Newtonsoft.Json.JsonProperty("Browser")]
         public string Browser{ get; set; }
 
         /// <summary>
         /// <p>操作系统</p>
         /// </summary>
-        [JsonProperty("OS")]
+        [Newtonsoft.Json.JsonProperty("OS")]
         public string OS{ get; set; }
 
         /// <summary>
         /// <p>国家</p>
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// <p>页面来源</p>
         /// </summary>
-        [JsonProperty("Referrer")]
+        [Newtonsoft.Json.JsonProperty("Referrer")]
         public string Referrer{ get; set; }
 
         /// <summary>
         /// <p>环境</p>
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
 

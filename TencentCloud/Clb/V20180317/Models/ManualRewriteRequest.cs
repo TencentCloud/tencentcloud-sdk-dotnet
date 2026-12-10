@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManualRewriteRequest : AbstractModel
+    public class ManualRewriteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例 ID。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 源监听器 ID。
         /// </summary>
-        [JsonProperty("SourceListenerId")]
+        [Newtonsoft.Json.JsonProperty("SourceListenerId")]
         public string SourceListenerId{ get; set; }
 
         /// <summary>
         /// 目标监听器 ID。
         /// </summary>
-        [JsonProperty("TargetListenerId")]
+        [Newtonsoft.Json.JsonProperty("TargetListenerId")]
         public string TargetListenerId{ get; set; }
 
         /// <summary>
         /// 转发规则之间的重定向关系。
         /// </summary>
-        [JsonProperty("RewriteInfos")]
+        [Newtonsoft.Json.JsonProperty("RewriteInfos")]
         public RewriteLocationMap[] RewriteInfos{ get; set; }
 
 

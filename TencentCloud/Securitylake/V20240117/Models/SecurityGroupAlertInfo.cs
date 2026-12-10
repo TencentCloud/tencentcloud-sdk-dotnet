@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Securitylake.V20240117.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupAlertInfo : AbstractModel
+    public class SecurityGroupAlertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警Uuid
         /// </summary>
-        [JsonProperty("AlarmUuid")]
+        [Newtonsoft.Json.JsonProperty("AlarmUuid")]
         public string AlarmUuid{ get; set; }
 
         /// <summary>
         /// 告警生成时间
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
 

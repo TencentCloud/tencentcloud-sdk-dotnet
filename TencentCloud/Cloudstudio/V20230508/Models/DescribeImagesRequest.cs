@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cloudstudio.V20230508.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImagesRequest : AbstractModel
+    public class DescribeImagesRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageResizeConfig : AbstractModel
+    public class ImageResizeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>OFF：关闭</li>
         /// 默认值：ON。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认值：percent。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 取值范围：[0.1，10.0]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public float? Percent{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：此字段在Mode非percent时优先使用。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：此字段在Mode非percent时优先使用。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：此字段在Mode非percent且未配置Width和Height时使用。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LongSide")]
+        [Newtonsoft.Json.JsonProperty("LongSide")]
         public ulong? LongSide{ get; set; }
 
         /// <summary>
@@ -94,7 +92,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：此字段在Mode非percent且未配置Width和Height时使用。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShortSide")]
+        [Newtonsoft.Json.JsonProperty("ShortSide")]
         public ulong? ShortSide{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mmps.V20200710.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlySecMiniAppScanTaskParamResponse : AbstractModel
+    public class DescribeFlySecMiniAppScanTaskParamResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回值, 0:成功, 其他值请查看“返回值”定义
         /// </summary>
-        [JsonProperty("Ret")]
+        [Newtonsoft.Json.JsonProperty("Ret")]
         public long? Ret{ get; set; }
 
         /// <summary>
         /// 小程序AppID
         /// </summary>
-        [JsonProperty("MiniAppID")]
+        [Newtonsoft.Json.JsonProperty("MiniAppID")]
         public string MiniAppID{ get; set; }
 
         /// <summary>
         /// 诊断模式 1:基础诊断，2:深度诊断
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// 小程序测试账号(自有账号体系需提供,其他情况不需要)
         /// </summary>
-        [JsonProperty("MiniAppTestAccount")]
+        [Newtonsoft.Json.JsonProperty("MiniAppTestAccount")]
         public string MiniAppTestAccount{ get; set; }
 
         /// <summary>
         /// 小程序测试密码(自有账号体系需提供,其他情况不需要)
         /// </summary>
-        [JsonProperty("MiniAppTestPwd")]
+        [Newtonsoft.Json.JsonProperty("MiniAppTestPwd")]
         public string MiniAppTestPwd{ get; set; }
 
         /// <summary>
         /// 诊断扫描版本 0:正式版 1:体验版
         /// </summary>
-        [JsonProperty("ScanVersion")]
+        [Newtonsoft.Json.JsonProperty("ScanVersion")]
         public long? ScanVersion{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

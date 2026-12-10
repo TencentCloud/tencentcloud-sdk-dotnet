@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubTaskResultItem : AbstractModel
+    public class SubTaskResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子任务名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
@@ -37,41 +35,41 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 1：执行中；
         /// 其他值：失败。
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// 子任务状态描述。
         /// </summary>
-        [JsonProperty("StatusMsg")]
+        [Newtonsoft.Json.JsonProperty("StatusMsg")]
         public string StatusMsg{ get; set; }
 
         /// <summary>
         /// 子任务进度。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProgressRate")]
+        [Newtonsoft.Json.JsonProperty("ProgressRate")]
         public long? ProgressRate{ get; set; }
 
         /// <summary>
         /// 画质重生处理后文件的下载地址。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("DownloadUrl")]
         public string DownloadUrl{ get; set; }
 
         /// <summary>
         /// 画质重生处理后文件的MD5。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
         /// <summary>
         /// 画质重生处理后文件的详细信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileInfo")]
+        [Newtonsoft.Json.JsonProperty("FileInfo")]
         public FileInfo FileInfo{ get; set; }
 
 

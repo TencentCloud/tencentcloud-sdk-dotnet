@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRuleOverviewRequest : AbstractModel
+    public class DescribeRuleOverviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 方向，0：出站，1：入站
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
 

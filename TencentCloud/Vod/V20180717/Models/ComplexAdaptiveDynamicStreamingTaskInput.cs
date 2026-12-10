@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplexAdaptiveDynamicStreamingTaskInput : AbstractModel
+    public class ComplexAdaptiveDynamicStreamingTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自适应码流参数。
         /// </summary>
-        [JsonProperty("StreamPara")]
+        [Newtonsoft.Json.JsonProperty("StreamPara")]
         public ComplexAdaptiveDynamicStreamingTaskStreamPara StreamPara{ get; set; }
 
 

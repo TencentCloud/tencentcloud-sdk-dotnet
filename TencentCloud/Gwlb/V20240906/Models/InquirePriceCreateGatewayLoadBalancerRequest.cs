@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceCreateGatewayLoadBalancerRequest : AbstractModel
+    public class InquirePriceCreateGatewayLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 询价的网关负载均衡实例个数，默认为1
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public ulong? GoodsNum{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FeiShuRobotNoticeTmpl : AbstractModel
+    public class FeiShuRobotNoticeTmpl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内容模板</p>
         /// </summary>
-        [JsonProperty("ContentTmpl")]
+        [Newtonsoft.Json.JsonProperty("ContentTmpl")]
         public string ContentTmpl{ get; set; }
 
         /// <summary>
         /// <p>标题模板</p>
         /// </summary>
-        [JsonProperty("TitleTmpl")]
+        [Newtonsoft.Json.JsonProperty("TitleTmpl")]
         public string TitleTmpl{ get; set; }
 
         /// <summary>
         /// <p>通知内容模版标题自定义颜色</p>
         /// </summary>
-        [JsonProperty("TitleColor")]
+        [Newtonsoft.Json.JsonProperty("TitleColor")]
         public RobotNoticeTitleColor TitleColor{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSlowLogsRequest : AbstractModel
+    public class DescribeSlowLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。请登录 [MongoDB 控制台](https://console.cloud.tencent.com/mongodb)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 格式：yyyy-mm-dd hh:mm:ss，如：2019-06-01 10:00:00。
         /// - 查询起止时间间隔不能超过24小时，只允许查询最近7天内慢日志。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -43,31 +41,31 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 格式：yyyy-mm-dd hh:mm:ss，如：2019-06-02 12:00:00。
         /// - 查询起止时间间隔不能超过24小时，只允许查询最近7天内慢日志。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 慢日志执行时间阈值，返回执行时间超过该阈值的慢日志，单位为毫秒(ms)，最小为100毫秒。
         /// </summary>
-        [JsonProperty("SlowMS")]
+        [Newtonsoft.Json.JsonProperty("SlowMS")]
         public ulong? SlowMS{ get; set; }
 
         /// <summary>
         /// 偏移量，最小值为0，最大值为10000，默认值为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页大小，最小值为1，最大值为100，默认值为20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 慢日志返回格式。默认返回原生慢日志格式，4.4及以上版本可设置为json。
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
 

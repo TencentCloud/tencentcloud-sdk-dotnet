@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BanConfig : AbstractModel
+    public class BanConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ip白名单，支持ipv4、ipv6，支持CIDR
         /// </summary>
-        [JsonProperty("IpWhiteList")]
+        [Newtonsoft.Json.JsonProperty("IpWhiteList")]
         public string[] IpWhiteList{ get; set; }
 
         /// <summary>
         /// ip黑名单，支持ipv4、ipv6，支持CIDR
         /// </summary>
-        [JsonProperty("IpBlackList")]
+        [Newtonsoft.Json.JsonProperty("IpBlackList")]
         public string[] IpBlackList{ get; set; }
 
         /// <summary>
         /// 地域白名单（国家英文名）
         /// </summary>
-        [JsonProperty("CountryWhiteList")]
+        [Newtonsoft.Json.JsonProperty("CountryWhiteList")]
         public string[] CountryWhiteList{ get; set; }
 
         /// <summary>
         /// 地域黑名单（国家英文名）
         /// </summary>
-        [JsonProperty("CountryBlackList")]
+        [Newtonsoft.Json.JsonProperty("CountryBlackList")]
         public string[] CountryBlackList{ get; set; }
 
 

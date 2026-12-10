@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosRiskViewInfo : AbstractModel
+    public class CosRiskViewInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// 策略分类
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public long? PolicyType{ get; set; }
 
         /// <summary>
         /// 策略风险等级
         /// </summary>
-        [JsonProperty("PolicyRiskLevel")]
+        [Newtonsoft.Json.JsonProperty("PolicyRiskLevel")]
         public long? PolicyRiskLevel{ get; set; }
 
         /// <summary>
         /// 策略描述
         /// </summary>
-        [JsonProperty("PolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("PolicyDescription")]
         public string PolicyDescription{ get; set; }
 
         /// <summary>
         /// 待处理的桶数
         /// </summary>
-        [JsonProperty("HandleBucketCount")]
+        [Newtonsoft.Json.JsonProperty("HandleBucketCount")]
         public long? HandleBucketCount{ get; set; }
 
         /// <summary>
         /// 最近风险检出时间Unix时间单位毫秒
         /// </summary>
-        [JsonProperty("LastScanTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastScanTimestamp")]
         public long? LastScanTimestamp{ get; set; }
 
 

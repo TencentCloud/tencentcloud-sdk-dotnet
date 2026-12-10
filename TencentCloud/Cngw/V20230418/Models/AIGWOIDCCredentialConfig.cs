@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWOIDCCredentialConfig : AbstractModel
+    public class AIGWOIDCCredentialConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>IdP 注册的 client_id</p>
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// <p>IdP 注册的 client_secret</p>
         /// </summary>
-        [JsonProperty("ClientSecret")]
+        [Newtonsoft.Json.JsonProperty("ClientSecret")]
         public string ClientSecret{ get; set; }
 
         /// <summary>
         /// <p>IdP Issuer URL</p>
         /// </summary>
-        [JsonProperty("IssuerURL")]
+        [Newtonsoft.Json.JsonProperty("IssuerURL")]
         public string IssuerURL{ get; set; }
 
         /// <summary>
         /// <p>IdP 中该用户的 claim 值</p>
         /// </summary>
-        [JsonProperty("ConsumerClaimValue")]
+        [Newtonsoft.Json.JsonProperty("ConsumerClaimValue")]
         public string ConsumerClaimValue{ get; set; }
 
 

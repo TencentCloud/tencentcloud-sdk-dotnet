@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowStatistics : AbstractModel
+    public class FlowStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话Id。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 对端IP。
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// 总带宽。
         /// </summary>
-        [JsonProperty("Network")]
+        [Newtonsoft.Json.JsonProperty("Network")]
         public long? Network{ get; set; }
 
         /// <summary>
         /// 视频数据。
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public FlowVideo[] Video{ get; set; }
 
         /// <summary>
         /// 音频数据。
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public FlowAudio[] Audio{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogToCLSConfig : AbstractModel
+    public class LogToCLSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CLS服务所在地域</p>
         /// </summary>
-        [JsonProperty("CLSRegion")]
+        [Newtonsoft.Json.JsonProperty("CLSRegion")]
         public string CLSRegion{ get; set; }
 
         /// <summary>
         /// <p>投递状态打开或者关闭</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>CLS日志集ID</p>
         /// </summary>
-        [JsonProperty("LogSetId")]
+        [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
         /// <p>日志主题ID</p>
         /// </summary>
-        [JsonProperty("LogTopicId")]
+        [Newtonsoft.Json.JsonProperty("LogTopicId")]
         public string LogTopicId{ get; set; }
 
 

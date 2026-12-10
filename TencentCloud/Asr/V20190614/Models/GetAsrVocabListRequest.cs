@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAsrVocabListRequest : AbstractModel
+    public class GetAsrVocabListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签信息，格式为“$TagKey : $TagValue ”，中间分隔符为“空格”+“:”+“空格”
         /// </summary>
-        [JsonProperty("TagInfos")]
+        [Newtonsoft.Json.JsonProperty("TagInfos")]
         [System.Obsolete]
         public string[] TagInfos{ get; set; }
 
         /// <summary>
         /// 分页Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页Limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

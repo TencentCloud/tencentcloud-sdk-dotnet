@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VatInvoiceUserInfo : AbstractModel
+    public class VatInvoiceUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 纳税人识别号
         /// </summary>
-        [JsonProperty("TaxId")]
+        [Newtonsoft.Json.JsonProperty("TaxId")]
         public string TaxId{ get; set; }
 
         /// <summary>
         /// 地 址、电 话
         /// </summary>
-        [JsonProperty("AddrTel")]
+        [Newtonsoft.Json.JsonProperty("AddrTel")]
         public string AddrTel{ get; set; }
 
         /// <summary>
         /// 开户行及账号
         /// </summary>
-        [JsonProperty("FinancialAccount")]
+        [Newtonsoft.Json.JsonProperty("FinancialAccount")]
         public string FinancialAccount{ get; set; }
 
 

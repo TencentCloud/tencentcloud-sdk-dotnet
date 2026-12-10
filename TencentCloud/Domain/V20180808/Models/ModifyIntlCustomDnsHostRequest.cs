@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIntlCustomDnsHostRequest : AbstractModel
+    public class ModifyIntlCustomDnsHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// DNS Host
         /// </summary>
-        [JsonProperty("DnsName")]
+        [Newtonsoft.Json.JsonProperty("DnsName")]
         public string DnsName{ get; set; }
 
         /// <summary>
         /// IP地址
         /// </summary>
-        [JsonProperty("IpSet")]
+        [Newtonsoft.Json.JsonProperty("IpSet")]
         public string[] IpSet{ get; set; }
 
 

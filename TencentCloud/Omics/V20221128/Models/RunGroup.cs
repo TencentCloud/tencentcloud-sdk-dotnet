@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunGroup : AbstractModel
+    public class RunGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务批次ID。
         /// </summary>
-        [JsonProperty("RunGroupId")]
+        [Newtonsoft.Json.JsonProperty("RunGroupId")]
         public string RunGroupId{ get; set; }
 
         /// <summary>
         /// 项目ID。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 项目名称。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 应用ID。
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 应用名称。
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 应用类型。
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
         /// <summary>
         /// 应用版本。
         /// </summary>
-        [JsonProperty("ApplicationVersion")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersion")]
         public ApplicationVersion ApplicationVersion{ get; set; }
 
         /// <summary>
@@ -71,43 +69,43 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - PRIVATE 私有应用
         /// - PUBLIC 公共应用
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string AccessMode{ get; set; }
 
         /// <summary>
         /// 环境ID。
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 环境名称。
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// 表格ID，单例运行为空。
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 任务名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 任务描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 任务状态。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -115,19 +113,19 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - WDL
         /// - NEXTFLOW
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 工作目录。
         /// </summary>
-        [JsonProperty("WorkDir")]
+        [Newtonsoft.Json.JsonProperty("WorkDir")]
         public string WorkDir{ get; set; }
 
         /// <summary>
         /// 任务输入。
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
@@ -136,97 +134,97 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - MANUAL: 手动输入
         /// - COS: COS文件
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
         /// <summary>
         /// 输入COS地址。
         /// </summary>
-        [JsonProperty("InputCosUri")]
+        [Newtonsoft.Json.JsonProperty("InputCosUri")]
         public string InputCosUri{ get; set; }
 
         /// <summary>
         /// 输入模板ID。
         /// </summary>
-        [JsonProperty("InputTemplateId")]
+        [Newtonsoft.Json.JsonProperty("InputTemplateId")]
         public string InputTemplateId{ get; set; }
 
         /// <summary>
         /// WDL运行选项。
         /// </summary>
-        [JsonProperty("Option")]
+        [Newtonsoft.Json.JsonProperty("Option")]
         public RunOption Option{ get; set; }
 
         /// <summary>
         /// Nextflow运行选项。
         /// </summary>
-        [JsonProperty("NFOption")]
+        [Newtonsoft.Json.JsonProperty("NFOption")]
         public NFOption NFOption{ get; set; }
 
         /// <summary>
         /// 使用的缓存卷。
         /// </summary>
-        [JsonProperty("Volumes")]
+        [Newtonsoft.Json.JsonProperty("Volumes")]
         public VolumeInfo[] Volumes{ get; set; }
 
         /// <summary>
         /// 任务总数量。
         /// </summary>
-        [JsonProperty("TotalRun")]
+        [Newtonsoft.Json.JsonProperty("TotalRun")]
         public ulong? TotalRun{ get; set; }
 
         /// <summary>
         /// 各状态任务的数量。
         /// </summary>
-        [JsonProperty("RunStatusCounts")]
+        [Newtonsoft.Json.JsonProperty("RunStatusCounts")]
         public RunStatusCount[] RunStatusCounts{ get; set; }
 
         /// <summary>
         /// 执行时间。
         /// </summary>
-        [JsonProperty("ExecutionTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionTime")]
         public ExecutionTime ExecutionTime{ get; set; }
 
         /// <summary>
         /// 错误信息。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 任务批次通知。
         /// </summary>
-        [JsonProperty("Notification")]
+        [Newtonsoft.Json.JsonProperty("Notification")]
         public RunGroupNotification Notification{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 创建者。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 创建者ID。
         /// </summary>
-        [JsonProperty("CreatorId")]
+        [Newtonsoft.Json.JsonProperty("CreatorId")]
         public string CreatorId{ get; set; }
 
         /// <summary>
         /// 运行结果通知方式。
         /// </summary>
-        [JsonProperty("ResultNotify")]
+        [Newtonsoft.Json.JsonProperty("ResultNotify")]
         public string ResultNotify{ get; set; }
 
 

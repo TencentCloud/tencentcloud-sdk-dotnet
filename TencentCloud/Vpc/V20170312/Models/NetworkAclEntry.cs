@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkAclEntry : AbstractModel
+    public class NetworkAclEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协议, 取值: TCP,UDP, ICMP, ALL。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 端口(all, 单个port,  range)。当Protocol为ALL或ICMP时，不能指定Port。使用-指定端口范围，如：10-20。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 网段或IP(互斥)。增量创建ACL规则时，CidrBlock和Ipv6CidrBlock至少提供一个。
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 网段或IPv6(互斥)。
         /// </summary>
-        [JsonProperty("Ipv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrBlock")]
         public string Ipv6CidrBlock{ get; set; }
 
         /// <summary>
         /// ACCEPT 或 DROP。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 规则描述，最大长度100。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 修改时间。
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 优先级，从1开始。	
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// IPv4网络ACL条目唯一ID。当修改ACL条目时，NetworkAclIpv4EntryId和NetworkAclIpv6EntryID至少提供一个。
         /// </summary>
-        [JsonProperty("NetworkAclIpv4EntryId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclIpv4EntryId")]
         public string NetworkAclIpv4EntryId{ get; set; }
 
         /// <summary>
         /// IPv6网络ACL条目唯一ID。当修改ACL条目时，NetworkAclIpv4EntryId和NetworkAclIpv6EntryId至少提供一个。
         /// </summary>
-        [JsonProperty("NetworkAclIpv6EntryId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclIpv6EntryId")]
         public string NetworkAclIpv6EntryId{ get; set; }
 
 

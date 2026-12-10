@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EDRExportJobItem : AbstractModel
+    public class EDRExportJobItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>任务名</p>
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// <p>数据源</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>导出状态</p>
         /// </summary>
-        [JsonProperty("ExportStatus")]
+        [Newtonsoft.Json.JsonProperty("ExportStatus")]
         public string ExportStatus{ get; set; }
 
         /// <summary>
         /// <p>导出进度</p>
         /// </summary>
-        [JsonProperty("ExportProgress")]
+        [Newtonsoft.Json.JsonProperty("ExportProgress")]
         public long? ExportProgress{ get; set; }
 
         /// <summary>
         /// <p>失败信息</p>
         /// </summary>
-        [JsonProperty("FailureMsg")]
+        [Newtonsoft.Json.JsonProperty("FailureMsg")]
         public string FailureMsg{ get; set; }
 
         /// <summary>
         /// <p>超时时间</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public string Timeout{ get; set; }
 
         /// <summary>
         /// <p>插入时间</p>
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
 

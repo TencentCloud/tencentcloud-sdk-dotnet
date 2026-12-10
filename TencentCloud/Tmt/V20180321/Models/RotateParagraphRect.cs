@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tmt.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RotateParagraphRect : AbstractModel
+    public class RotateParagraphRect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 段落文本坐标
         /// </summary>
-        [JsonProperty("Coord")]
+        [Newtonsoft.Json.JsonProperty("Coord")]
         public Coord[] Coord{ get; set; }
 
         /// <summary>
         /// 旋转角度
         /// </summary>
-        [JsonProperty("TiltAngle")]
+        [Newtonsoft.Json.JsonProperty("TiltAngle")]
         public float? TiltAngle{ get; set; }
 
         /// <summary>
         /// 段落文本信息是否有效
         /// </summary>
-        [JsonProperty("Valid")]
+        [Newtonsoft.Json.JsonProperty("Valid")]
         public bool? Valid{ get; set; }
 
 

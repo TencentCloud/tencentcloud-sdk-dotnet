@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Msp.V20180319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Task : AbstractModel
+    public class Task : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 迁移类型
         /// </summary>
-        [JsonProperty("MigrationType")]
+        [Newtonsoft.Json.JsonProperty("MigrationType")]
         public string MigrationType{ get; set; }
 
         /// <summary>
         /// 迁移状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 项目名称
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 迁移源信息
         /// </summary>
-        [JsonProperty("SrcInfo")]
+        [Newtonsoft.Json.JsonProperty("SrcInfo")]
         public SrcInfo SrcInfo{ get; set; }
 
         /// <summary>
         /// 迁移时间信息
         /// </summary>
-        [JsonProperty("MigrationTimeLine")]
+        [Newtonsoft.Json.JsonProperty("MigrationTimeLine")]
         public TimeObj MigrationTimeLine{ get; set; }
 
         /// <summary>
         /// 状态更新时间
         /// </summary>
-        [JsonProperty("Updated")]
+        [Newtonsoft.Json.JsonProperty("Updated")]
         public string Updated{ get; set; }
 
         /// <summary>
         /// 迁移目的信息
         /// </summary>
-        [JsonProperty("DstInfo")]
+        [Newtonsoft.Json.JsonProperty("DstInfo")]
         public DstInfo DstInfo{ get; set; }
 
 

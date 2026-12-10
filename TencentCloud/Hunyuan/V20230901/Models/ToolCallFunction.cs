@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ToolCallFunction : AbstractModel
+    public class ToolCallFunction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// function名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// function参数，一般为json字符串
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public string Arguments{ get; set; }
 
 

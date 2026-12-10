@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecommendedParamsRequest : AbstractModel
+    public class DescribeRecommendedParamsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型业务唯一标识</p>
         /// </summary>
-        [JsonProperty("ModelUid")]
+        [Newtonsoft.Json.JsonProperty("ModelUid")]
         public string ModelUid{ get; set; }
 
         /// <summary>
         /// <p>推理引擎 ID，如 vllm、xgboost（必填）</p>
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
 

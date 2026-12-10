@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveDataDisksRequest : AbstractModel
+    public class RemoveDataDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 数据盘磁盘 ID，可以通过 DescribeInstances 查下实例数据盘
         /// </summary>
-        [JsonProperty("DataDiskIds")]
+        [Newtonsoft.Json.JsonProperty("DataDiskIds")]
         public string[] DataDiskIds{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainFilter : AbstractModel
+    public class DomainFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// - area：加速区域，支持mainland，overseas或global。
         /// - tagKey：标签键。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 过滤字段值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }
 
         /// <summary>
         /// 是否启用模糊查询，仅支持过滤字段名为origin，domain。
         /// </summary>
-        [JsonProperty("Fuzzy")]
+        [Newtonsoft.Json.JsonProperty("Fuzzy")]
         public bool? Fuzzy{ get; set; }
 
 

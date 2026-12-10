@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttributeKeyDetail : AbstractModel
+    public class AttributeKeyDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入框类型
         /// </summary>
-        [JsonProperty("LabelType")]
+        [Newtonsoft.Json.JsonProperty("LabelType")]
         public string LabelType{ get; set; }
 
         /// <summary>
         /// 初始化展示
         /// </summary>
-        [JsonProperty("Starter")]
+        [Newtonsoft.Json.JsonProperty("Starter")]
         public string Starter{ get; set; }
 
         /// <summary>
         /// 展示排序
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// AttributeKey值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 中文标签
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
 

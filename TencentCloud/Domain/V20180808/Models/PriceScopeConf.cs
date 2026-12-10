@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PriceScopeConf : AbstractModel
+    public class PriceScopeConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最高价格 单位元
         /// </summary>
-        [JsonProperty("MaxPrice")]
+        [Newtonsoft.Json.JsonProperty("MaxPrice")]
         public float? MaxPrice{ get; set; }
 
         /// <summary>
         /// 最低价格 单位元
         /// </summary>
-        [JsonProperty("MinPrice")]
+        [Newtonsoft.Json.JsonProperty("MinPrice")]
         public float? MinPrice{ get; set; }
 
         /// <summary>
         /// 价格幅度 单位元
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public float? Price{ get; set; }
 
         /// <summary>
         /// 保证金 单位元
         /// </summary>
-        [JsonProperty("DepositPrice")]
+        [Newtonsoft.Json.JsonProperty("DepositPrice")]
         public float? DepositPrice{ get; set; }
 
 

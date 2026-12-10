@@ -17,129 +17,127 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EksCi : AbstractModel
+    public class EksCi : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动为用户创建的EipId
         /// </summary>
-        [JsonProperty("AutoCreatedEipId")]
+        [Newtonsoft.Json.JsonProperty("AutoCreatedEipId")]
         public string AutoCreatedEipId{ get; set; }
 
         /// <summary>
         /// 为容器实例关联 CAM 角色，value 填写 CAM 角色名称，容器实例可获取该 CAM 角色包含的权限策略，方便 容器实例 内的程序进行如购买资源、读写存储等云资源操作。
         /// </summary>
-        [JsonProperty("CamRoleName")]
+        [Newtonsoft.Json.JsonProperty("CamRoleName")]
         public string CamRoleName{ get; set; }
 
         /// <summary>
         /// 容器列表
         /// </summary>
-        [JsonProperty("Containers")]
+        [Newtonsoft.Json.JsonProperty("Containers")]
         public Container[] Containers{ get; set; }
 
         /// <summary>
         /// CPU大小
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public float? Cpu{ get; set; }
 
         /// <summary>
         /// CPU类型
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
         /// <summary>
         /// 接到请求后的系统创建时间。
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 容器实例绑定的Eip地址，注意可能为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EipAddress")]
+        [Newtonsoft.Json.JsonProperty("EipAddress")]
         public string EipAddress{ get; set; }
 
         /// <summary>
         /// EKS Container Instance Id
         /// </summary>
-        [JsonProperty("EksCiId")]
+        [Newtonsoft.Json.JsonProperty("EksCiId")]
         public string EksCiId{ get; set; }
 
         /// <summary>
         /// EKS Container Instance Name
         /// </summary>
-        [JsonProperty("EksCiName")]
+        [Newtonsoft.Json.JsonProperty("EksCiName")]
         public string EksCiName{ get; set; }
 
         /// <summary>
         /// 数据卷信息
         /// </summary>
-        [JsonProperty("EksCiVolume")]
+        [Newtonsoft.Json.JsonProperty("EksCiVolume")]
         public EksCiVolume EksCiVolume{ get; set; }
 
         /// <summary>
         /// GPU卡数量
         /// </summary>
-        [JsonProperty("GpuCount")]
+        [Newtonsoft.Json.JsonProperty("GpuCount")]
         public ulong? GpuCount{ get; set; }
 
         /// <summary>
         /// GPU类型。如无使用GPU则不返回
         /// </summary>
-        [JsonProperty("GpuType")]
+        [Newtonsoft.Json.JsonProperty("GpuType")]
         public string GpuType{ get; set; }
 
         /// <summary>
         /// 初始化容器列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InitContainers")]
+        [Newtonsoft.Json.JsonProperty("InitContainers")]
         public Container[] InitContainers{ get; set; }
 
         /// <summary>
         /// 内存大小
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public float? Memory{ get; set; }
 
         /// <summary>
         /// 容器状态是否持久化
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PersistStatus")]
+        [Newtonsoft.Json.JsonProperty("PersistStatus")]
         public bool? PersistStatus{ get; set; }
 
         /// <summary>
         /// 内网ip地址
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 容器组的重启策略
         /// </summary>
-        [JsonProperty("RestartPolicy")]
+        [Newtonsoft.Json.JsonProperty("RestartPolicy")]
         public string RestartPolicy{ get; set; }
 
         /// <summary>
         /// 容器组运行的安全上下文
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityContext")]
+        [Newtonsoft.Json.JsonProperty("SecurityContext")]
         public SecurityContext SecurityContext{ get; set; }
 
         /// <summary>
         /// 安全组ID
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
@@ -149,25 +147,25 @@ namespace TencentCloud.Tke.V20180525.Models
         /// Failed和Succeeded这两种状态都会停止运行，停止计费。
         /// Pending是创建中，Running是 运行中。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 实例所属子网Id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 容器全部成功退出后的时间
         /// </summary>
-        [JsonProperty("SucceededTime")]
+        [Newtonsoft.Json.JsonProperty("SucceededTime")]
         public string SucceededTime{ get; set; }
 
         /// <summary>
         /// 实例所属VPC的Id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

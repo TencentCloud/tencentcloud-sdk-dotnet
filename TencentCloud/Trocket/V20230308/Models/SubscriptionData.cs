@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscriptionData : AbstractModel
+    public class SubscriptionData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 主题名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// 主题类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public string TopicType{ get; set; }
 
         /// <summary>
         /// 单个节点上主题队列数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicQueueNum")]
+        [Newtonsoft.Json.JsonProperty("TopicQueueNum")]
         public long? TopicQueueNum{ get; set; }
 
         /// <summary>
         /// 消费组名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// 是否在线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsOnline")]
+        [Newtonsoft.Json.JsonProperty("IsOnline")]
         public bool? IsOnline{ get; set; }
 
         /// <summary>
@@ -74,21 +72,21 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// - POP：POP 消费类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumeType")]
+        [Newtonsoft.Json.JsonProperty("ConsumeType")]
         public string ConsumeType{ get; set; }
 
         /// <summary>
         /// 订阅规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubString")]
+        [Newtonsoft.Json.JsonProperty("SubString")]
         public string SubString{ get; set; }
 
         /// <summary>
         /// 过滤类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpressionType")]
+        [Newtonsoft.Json.JsonProperty("ExpressionType")]
         public string ExpressionType{ get; set; }
 
         /// <summary>
@@ -98,35 +96,35 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// - 1: 订阅不一致
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Consistency")]
+        [Newtonsoft.Json.JsonProperty("Consistency")]
         public long? Consistency{ get; set; }
 
         /// <summary>
         /// 消费堆积
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumerLag")]
+        [Newtonsoft.Json.JsonProperty("ConsumerLag")]
         public long? ConsumerLag{ get; set; }
 
         /// <summary>
         /// 最后消费进度更新时间，**Unix时间戳（毫秒）**
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public long? LastUpdateTime{ get; set; }
 
         /// <summary>
         /// 最大重试次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxRetryTimes")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryTimes")]
         public long? MaxRetryTimes{ get; set; }
 
         /// <summary>
         /// 是否顺序消费
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumeMessageOrderly")]
+        [Newtonsoft.Json.JsonProperty("ConsumeMessageOrderly")]
         public bool? ConsumeMessageOrderly{ get; set; }
 
         /// <summary>
@@ -135,14 +133,14 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// CLUSTERING 集群模式;
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MessageModel")]
+        [Newtonsoft.Json.JsonProperty("MessageModel")]
         public string MessageModel{ get; set; }
 
         /// <summary>
         /// 订阅不一致的客户端列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientSubscriptionInfos")]
+        [Newtonsoft.Json.JsonProperty("ClientSubscriptionInfos")]
         public ClientSubscriptionInfo[] ClientSubscriptionInfos{ get; set; }
 
 

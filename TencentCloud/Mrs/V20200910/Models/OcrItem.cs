@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OcrItem : AbstractModel
+    public class OcrItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片中文字的字符串
         /// </summary>
-        [JsonProperty("Words")]
+        [Newtonsoft.Json.JsonProperty("Words")]
         public string Words{ get; set; }
 
         /// <summary>
         /// Words 中每个文字的坐标数组，顺序与Words中的字符顺序一致
         /// </summary>
-        [JsonProperty("Coords")]
+        [Newtonsoft.Json.JsonProperty("Coords")]
         public Coordinate[] Coords{ get; set; }
 
         /// <summary>
         /// 整个字符块的坐标信息
         /// </summary>
-        [JsonProperty("WordCoords")]
+        [Newtonsoft.Json.JsonProperty("WordCoords")]
         public Coordinate WordCoords{ get; set; }
 
 

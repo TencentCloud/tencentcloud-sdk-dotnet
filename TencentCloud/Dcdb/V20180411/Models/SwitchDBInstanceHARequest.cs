@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchDBInstanceHARequest : AbstractModel
+    public class SwitchDBInstanceHARequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id，形如 tdsql-ow728lmc。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -37,19 +35,19 @@ namespace TencentCloud.Dcdb.V20180411.Models
         /// 
         /// - 当zoneMode为avoid时表示需避开的故障可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 指定分片实例id进行切换
         /// </summary>
-        [JsonProperty("ShardInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ShardInstanceIds")]
         public string[] ShardInstanceIds{ get; set; }
 
         /// <summary>
         /// 可用区模式选择器，定义zone参数的语义类型。  - 默认值：target  - 可选值：target, avoid
         /// </summary>
-        [JsonProperty("ZoneMode")]
+        [Newtonsoft.Json.JsonProperty("ZoneMode")]
         public string ZoneMode{ get; set; }
 
 

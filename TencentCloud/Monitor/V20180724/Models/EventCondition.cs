@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventCondition : AbstractModel
+    public class EventCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警通知频率</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmNotifyPeriod")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyPeriod")]
         public string AlarmNotifyPeriod{ get; set; }
 
         /// <summary>
         /// <p>重复通知策略预定义（0 - 只告警一次， 1 - 指数告警，2 - 连接告警）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmNotifyType")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyType")]
         public string AlarmNotifyType{ get; set; }
 
         /// <summary>
         /// <p>事件ID</p>
         /// </summary>
-        [JsonProperty("EventID")]
+        [Newtonsoft.Json.JsonProperty("EventID")]
         public string EventID{ get; set; }
 
         /// <summary>
         /// <p>事件展示名称（对外）</p>
         /// </summary>
-        [JsonProperty("EventDisplayName")]
+        [Newtonsoft.Json.JsonProperty("EventDisplayName")]
         public string EventDisplayName{ get; set; }
 
         /// <summary>
         /// <p>规则ID</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// <p>指标名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
 

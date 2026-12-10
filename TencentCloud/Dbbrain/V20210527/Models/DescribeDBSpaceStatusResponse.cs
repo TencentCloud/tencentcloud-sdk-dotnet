@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBSpaceStatusResponse : AbstractModel
+    public class DescribeDBSpaceStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>磁盘增长量(MB)。</p>
         /// </summary>
-        [JsonProperty("Growth")]
+        [Newtonsoft.Json.JsonProperty("Growth")]
         public long? Growth{ get; set; }
 
         /// <summary>
         /// <p>磁盘剩余(MB)。</p>
         /// </summary>
-        [JsonProperty("Remain")]
+        [Newtonsoft.Json.JsonProperty("Remain")]
         public long? Remain{ get; set; }
 
         /// <summary>
         /// <p>磁盘总量(MB)。</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// <p>预计可用天数。</p>
         /// </summary>
-        [JsonProperty("AvailableDays")]
+        [Newtonsoft.Json.JsonProperty("AvailableDays")]
         public long? AvailableDays{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

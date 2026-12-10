@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeL7ListenerInfoRequest : AbstractModel
+    public class DescribeL7ListenerInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID，可通过接口DescribeLoadBalancers查询。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 查找的键值，可用于模糊查找有该转发域名的监听器。
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// 主机ID或虚机IP列表，可用于获取绑定了该主机的监听器。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 是否获取转发规则下的主机信息。默认为0，不获取。
         /// </summary>
-        [JsonProperty("IfGetBackendInfo")]
+        [Newtonsoft.Json.JsonProperty("IfGetBackendInfo")]
         public long? IfGetBackendInfo{ get; set; }
 
 

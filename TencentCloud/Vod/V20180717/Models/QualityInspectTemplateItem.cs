@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityInspectTemplateItem : AbstractModel
+    public class QualityInspectTemplateItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模板 ID。</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>模板类型，可选值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>模板名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>模板描述。</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>音画质检测的配置参数。</p>
         /// </summary>
-        [JsonProperty("Configs")]
+        [Newtonsoft.Json.JsonProperty("Configs")]
         public QualityInspectConfig[] Configs{ get; set; }
 
         /// <summary>
         /// <p>音画质检测的抽检策略。</p>
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public QualityInspectStrategy Strategy{ get; set; }
 
         /// <summary>
         /// <p>模板创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>模板最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>（不推荐，使用 Configs 替代）截帧间隔，单位为秒。</p>
         /// </summary>
-        [JsonProperty("ScreenshotInterval")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotInterval")]
         public float? ScreenshotInterval{ get; set; }
 
         /// <summary>
         /// <p>（不推荐，使用 Configs 替代）视频画面抖动重影检测的控制参数。</p>
         /// </summary>
-        [JsonProperty("JitterConfigure")]
+        [Newtonsoft.Json.JsonProperty("JitterConfigure")]
         public JitterConfigureInfo JitterConfigure{ get; set; }
 
         /// <summary>
         /// <p>（不推荐，使用 Configs 替代）视频画面模糊检测的控制参数。</p>
         /// </summary>
-        [JsonProperty("BlurConfigure")]
+        [Newtonsoft.Json.JsonProperty("BlurConfigure")]
         public BlurConfigureInfo BlurConfigure{ get; set; }
 
         /// <summary>
         /// <p>（不推荐，使用 Configs 替代）视频画面低光、过曝检测的控制参数。</p>
         /// </summary>
-        [JsonProperty("AbnormalLightingConfigure")]
+        [Newtonsoft.Json.JsonProperty("AbnormalLightingConfigure")]
         public AbnormalLightingConfigureInfo AbnormalLightingConfigure{ get; set; }
 
         /// <summary>
         /// <p>（不推荐，使用 Configs 替代）视频画面花屏检测的控制参数。</p>
         /// </summary>
-        [JsonProperty("CrashScreenConfigure")]
+        [Newtonsoft.Json.JsonProperty("CrashScreenConfigure")]
         public CrashScreenConfigureInfo CrashScreenConfigure{ get; set; }
 
         /// <summary>
         /// <p>视频画面黑边、白边、黑屏、白屏检测的控制参数。</p>
         /// </summary>
-        [JsonProperty("BlackWhiteEdgeConfigure")]
+        [Newtonsoft.Json.JsonProperty("BlackWhiteEdgeConfigure")]
         public BlackWhiteEdgeConfigureInfo BlackWhiteEdgeConfigure{ get; set; }
 
         /// <summary>
         /// <p>（不推荐，使用 Configs 替代）视频画面噪点检测的控制参数。</p>
         /// </summary>
-        [JsonProperty("NoiseConfigure")]
+        [Newtonsoft.Json.JsonProperty("NoiseConfigure")]
         public NoiseConfigureInfo NoiseConfigure{ get; set; }
 
         /// <summary>
         /// <p>（不推荐，使用 Configs 替代）视频画面马赛克检测的控制参数。</p>
         /// </summary>
-        [JsonProperty("MosaicConfigure")]
+        [Newtonsoft.Json.JsonProperty("MosaicConfigure")]
         public MosaicConfigureInfo MosaicConfigure{ get; set; }
 
         /// <summary>
         /// <p>（不推荐，使用 Configs 替代）视频画面二维码检测的控制参数。</p>
         /// </summary>
-        [JsonProperty("QRCodeConfigure")]
+        [Newtonsoft.Json.JsonProperty("QRCodeConfigure")]
         public QRCodeConfigureInfo QRCodeConfigure{ get; set; }
 
         /// <summary>
         /// <p>（不推荐，使用 Configs 替代）视频画面质量评价的控制参数。</p>
         /// </summary>
-        [JsonProperty("QualityEvaluationConfigure")]
+        [Newtonsoft.Json.JsonProperty("QualityEvaluationConfigure")]
         public QualityEvaluationConfigureInfo QualityEvaluationConfigure{ get; set; }
 
         /// <summary>
         /// <p>（不推荐，使用 Configs 替代）音频（静音、低音、爆音）检测的控制参数。</p>
         /// </summary>
-        [JsonProperty("VoiceConfigure")]
+        [Newtonsoft.Json.JsonProperty("VoiceConfigure")]
         public VoiceConfigureInfo VoiceConfigure{ get; set; }
 
 

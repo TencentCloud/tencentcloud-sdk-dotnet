@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResolveCountDataItem : AbstractModel
+    public class ResolveCountDataItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解析量
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public ulong? Num{ get; set; }
 
         /// <summary>
         /// 统计的时间点
         /// </summary>
-        [JsonProperty("DateKey")]
+        [Newtonsoft.Json.JsonProperty("DateKey")]
         public string DateKey{ get; set; }
 
 

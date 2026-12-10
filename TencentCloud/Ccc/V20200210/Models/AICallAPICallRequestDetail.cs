@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AICallAPICallRequestDetail : AbstractModel
+    public class AICallAPICallRequestDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>HTTP 请求方法，如 GET、POST。</p>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// <p>请求地址。</p>
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// <p>请求参数（节点配置的入参与 URL query），json 序列化后的字符串，键升序排列。敏感值已脱敏，无参数时为空字符串。</p>
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
         /// <summary>
         /// <p>请求头，json 序列化后的字符串，键升序排列。敏感值已脱敏，无请求头时为空字符串。</p>
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public string Headers{ get; set; }
 
         /// <summary>
         /// <p>请求体，超长时被截断，是否截断见 Truncated。</p>
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
         /// <summary>
         /// <p>请求体 Body 是否被截断。</p>
         /// </summary>
-        [JsonProperty("Truncated")]
+        [Newtonsoft.Json.JsonProperty("Truncated")]
         public bool? Truncated{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmrQuality : AbstractModel
+    public class EmrQuality : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 缺失体格检查项目
         /// </summary>
-        [JsonProperty("MissPhysicalExamination")]
+        [Newtonsoft.Json.JsonProperty("MissPhysicalExamination")]
         public string[] MissPhysicalExamination{ get; set; }
 
 

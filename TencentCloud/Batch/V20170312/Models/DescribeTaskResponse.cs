@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskResponse : AbstractModel
+    public class DescribeTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作业ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 任务状态
         /// </summary>
-        [JsonProperty("TaskState")]
+        [Newtonsoft.Json.JsonProperty("TaskState")]
         public string TaskState{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 任务实例总数
         /// </summary>
-        [JsonProperty("TaskInstanceTotalCount")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceTotalCount")]
         public long? TaskInstanceTotalCount{ get; set; }
 
         /// <summary>
         /// 任务实例信息
         /// </summary>
-        [JsonProperty("TaskInstanceSet")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceSet")]
         public TaskInstanceView[] TaskInstanceSet{ get; set; }
 
         /// <summary>
         /// 任务实例统计指标
         /// </summary>
-        [JsonProperty("TaskInstanceMetrics")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceMetrics")]
         public TaskInstanceMetrics TaskInstanceMetrics{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

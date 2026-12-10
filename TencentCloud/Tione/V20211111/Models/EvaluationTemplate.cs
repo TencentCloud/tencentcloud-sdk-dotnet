@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationTemplate : AbstractModel
+    public class EvaluationTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>评测模板ID</p>
         /// </summary>
-        [JsonProperty("EvaluationTemplateId")]
+        [Newtonsoft.Json.JsonProperty("EvaluationTemplateId")]
         public string EvaluationTemplateId{ get; set; }
 
         /// <summary>
         /// <p>类型：CAPABILITY(功能)、EFFICIENCY(性能)、QUALITY(效果)</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>评测模板名称，不超过60个字符，仅支持中英文、数字、下划线、短横、英文句号和空格，只能以中英文、数字开头</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>【入参】评测模板对评测集的引用，以及独立出来可修改的部分</p>
         /// </summary>
-        [JsonProperty("EvaluationSetReferenceList")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSetReferenceList")]
         public EvaluationSetReference[] EvaluationSetReferenceList{ get; set; }
 
         /// <summary>
         /// <p>【出参】评测项列表</p>
         /// </summary>
-        [JsonProperty("EvaluationSetList")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSetList")]
         public EvaluationSet[] EvaluationSetList{ get; set; }
 
         /// <summary>
         /// <p>创建者信息</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public UserBriefInfo Creator{ get; set; }
 
         /// <summary>
         /// <p>负责人列表</p>
         /// </summary>
-        [JsonProperty("AdministratorList")]
+        [Newtonsoft.Json.JsonProperty("AdministratorList")]
         public UserBriefInfo[] AdministratorList{ get; set; }
 
         /// <summary>
         /// <p>备注，最大长度512</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>重复运行次数</p>
         /// </summary>
-        [JsonProperty("Repetition")]
+        [Newtonsoft.Json.JsonProperty("Repetition")]
         public ulong? Repetition{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>评测配置</p>
         /// </summary>
-        [JsonProperty("PerformanceEvaluationConfigList")]
+        [Newtonsoft.Json.JsonProperty("PerformanceEvaluationConfigList")]
         public PerformanceEvaluationConfig[] PerformanceEvaluationConfigList{ get; set; }
 
         /// <summary>
         /// <p>评测使用资源</p>
         /// </summary>
-        [JsonProperty("JobResource")]
+        [Newtonsoft.Json.JsonProperty("JobResource")]
         public EvaluationResource JobResource{ get; set; }
 
 

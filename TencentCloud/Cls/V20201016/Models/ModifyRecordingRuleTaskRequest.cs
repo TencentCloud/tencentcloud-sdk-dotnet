@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRecordingRuleTaskRequest : AbstractModel
+    public class ModifyRecordingRuleTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>源指标主题id</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>目标指标主题id</p>
         /// </summary>
-        [JsonProperty("DstTopicId")]
+        [Newtonsoft.Json.JsonProperty("DstTopicId")]
         public string DstTopicId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>任务启动状态.   1开启,  2关闭</p>
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public long? EnableFlag{ get; set; }
 
         /// <summary>
         /// <p>调度开始时间,Unix时间戳，单位ms</p>
         /// </summary>
-        [JsonProperty("ProcessStartTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartTime")]
         public long? ProcessStartTime{ get; set; }
 
         /// <summary>
         /// <p>调度周期(分钟)，支持范围(0,1440]分钟。</p>
         /// </summary>
-        [JsonProperty("ProcessPeriod")]
+        [Newtonsoft.Json.JsonProperty("ProcessPeriod")]
         public long? ProcessPeriod{ get; set; }
 
         /// <summary>
         /// <p>执行延迟(秒)</p>
         /// </summary>
-        [JsonProperty("ProcessDelay")]
+        [Newtonsoft.Json.JsonProperty("ProcessDelay")]
         public long? ProcessDelay{ get; set; }
 
         /// <summary>
         /// <p>指标名称</p>
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// <p>执行语句(PromQL)</p>
         /// </summary>
-        [JsonProperty("RecordingRuleContent")]
+        [Newtonsoft.Json.JsonProperty("RecordingRuleContent")]
         public string RecordingRuleContent{ get; set; }
 
         /// <summary>
         /// <p>自定义指标名称</p>
         /// </summary>
-        [JsonProperty("CustomMetricLabels")]
+        [Newtonsoft.Json.JsonProperty("CustomMetricLabels")]
         public MetricLabel[] CustomMetricLabels{ get; set; }
 
         /// <summary>
         /// <p>是否开启投递服务日志。1：关闭，2：开启。</p>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
 

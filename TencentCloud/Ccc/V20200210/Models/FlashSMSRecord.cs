@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlashSMSRecord : AbstractModel
+    public class FlashSMSRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话 ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 闪信投递号码（被叫）
         /// </summary>
-        [JsonProperty("DeliveryNumber")]
+        [Newtonsoft.Json.JsonProperty("DeliveryNumber")]
         public string DeliveryNumber{ get; set; }
 
         /// <summary>
         /// 呼叫关联的系统号码
         /// </summary>
-        [JsonProperty("ServingNumber")]
+        [Newtonsoft.Json.JsonProperty("ServingNumber")]
         public string ServingNumber{ get; set; }
 
         /// <summary>
         /// 投递状态，1 表示成功，其他表示失败
         /// </summary>
-        [JsonProperty("DeliveryStatus")]
+        [Newtonsoft.Json.JsonProperty("DeliveryStatus")]
         public long? DeliveryStatus{ get; set; }
 
         /// <summary>
         /// 投递失败原因
         /// </summary>
-        [JsonProperty("DeliveryMessage")]
+        [Newtonsoft.Json.JsonProperty("DeliveryMessage")]
         public string DeliveryMessage{ get; set; }
 
         /// <summary>
         /// 投递时间戳，Unix 秒级时间戳
         /// </summary>
-        [JsonProperty("DeliveryTimestamp")]
+        [Newtonsoft.Json.JsonProperty("DeliveryTimestamp")]
         public long? DeliveryTimestamp{ get; set; }
 
         /// <summary>
         /// 送达时间（送达成功），Unix 秒级时间戳
         /// </summary>
-        [JsonProperty("ArriveTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ArriveTimestamp")]
         public long? ArriveTimestamp{ get; set; }
 
 

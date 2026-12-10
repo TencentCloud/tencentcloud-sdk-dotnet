@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaxAgeParameters : AbstractModel
+    public class MaxAgeParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：遵循源站，忽略 CacheTime 时间设置；</li>
         /// <li>off：不遵循源站，使用 CacheTime 时间设置。</li>
         /// </summary>
-        [JsonProperty("FollowOrigin")]
+        [Newtonsoft.Json.JsonProperty("FollowOrigin")]
         public string FollowOrigin{ get; set; }
 
         /// <summary>
         /// 自定义缓存时间数值，单位为秒，取值：0～315360000。<br>注意：当 FollowOrigin 为 off 时，表示不遵循源站，使用 CacheTime 设置缓存时间，否则此字段不生效。
         /// </summary>
-        [JsonProperty("CacheTime")]
+        [Newtonsoft.Json.JsonProperty("CacheTime")]
         public long? CacheTime{ get; set; }
 
 

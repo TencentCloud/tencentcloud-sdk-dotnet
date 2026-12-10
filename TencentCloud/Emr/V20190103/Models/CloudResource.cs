@@ -17,118 +17,116 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudResource : AbstractModel
+    public class CloudResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>组件角色名</p>
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
         /// <p>pod请求数量</p>
         /// </summary>
-        [JsonProperty("PodNumber")]
+        [Newtonsoft.Json.JsonProperty("PodNumber")]
         public long? PodNumber{ get; set; }
 
         /// <summary>
         /// <p>Cpu请求数量最大值</p>
         /// </summary>
-        [JsonProperty("LimitCpu")]
+        [Newtonsoft.Json.JsonProperty("LimitCpu")]
         public long? LimitCpu{ get; set; }
 
         /// <summary>
         /// <p>内存请求数量最大值</p>
         /// </summary>
-        [JsonProperty("LimitMemory")]
+        [Newtonsoft.Json.JsonProperty("LimitMemory")]
         public long? LimitMemory{ get; set; }
 
         /// <summary>
         /// <p>服务名称，如HIVE</p>
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// <p>数据卷目录设置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeDir")]
+        [Newtonsoft.Json.JsonProperty("VolumeDir")]
         public VolumeSetting VolumeDir{ get; set; }
 
         /// <summary>
         /// <p>组件外部访问设置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExternalAccess")]
+        [Newtonsoft.Json.JsonProperty("ExternalAccess")]
         public ExternalAccess ExternalAccess{ get; set; }
 
         /// <summary>
         /// <p>节点亲和性设置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Affinity")]
+        [Newtonsoft.Json.JsonProperty("Affinity")]
         public NodeAffinity Affinity{ get; set; }
 
         /// <summary>
         /// <p>所选数据盘信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Disks")]
+        [Newtonsoft.Json.JsonProperty("Disks")]
         public Disk[] Disks{ get; set; }
 
         /// <summary>
         /// <p>容忍</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tolerations")]
+        [Newtonsoft.Json.JsonProperty("Tolerations")]
         public Toleration[] Tolerations{ get; set; }
 
         /// <summary>
         /// <p>pod亲和性</p>
         /// </summary>
-        [JsonProperty("PodAffinity")]
+        [Newtonsoft.Json.JsonProperty("PodAffinity")]
         public PodAffinitySpec PodAffinity{ get; set; }
 
         /// <summary>
         /// <p>pod反亲和性</p>
         /// </summary>
-        [JsonProperty("PodAntiAffinity")]
+        [Newtonsoft.Json.JsonProperty("PodAntiAffinity")]
         public PodAffinitySpec PodAntiAffinity{ get; set; }
 
         /// <summary>
         /// <p>拓扑分布约束</p>
         /// </summary>
-        [JsonProperty("TopologySpreadConstraints")]
+        [Newtonsoft.Json.JsonProperty("TopologySpreadConstraints")]
         public TopologySpreadConstraint[] TopologySpreadConstraints{ get; set; }
 
         /// <summary>
         /// <p>pod标签</p>
         /// </summary>
-        [JsonProperty("PodLabels")]
+        [Newtonsoft.Json.JsonProperty("PodLabels")]
         public StringMap[] PodLabels{ get; set; }
 
         /// <summary>
         /// <p>是否创建默认raycluster</p>
         /// </summary>
-        [JsonProperty("EnableDefaultRayCluster")]
+        [Newtonsoft.Json.JsonProperty("EnableDefaultRayCluster")]
         public bool? EnableDefaultRayCluster{ get; set; }
 
         /// <summary>
         /// <p>自定义镜像</p>
         /// </summary>
-        [JsonProperty("ImageInfoV2")]
+        [Newtonsoft.Json.JsonProperty("ImageInfoV2")]
         public ImageInfoV2 ImageInfoV2{ get; set; }
 
         /// <summary>
         /// <p>创建动态实例参数</p>
         /// </summary>
-        [JsonProperty("DynamicInstanceForm")]
+        [Newtonsoft.Json.JsonProperty("DynamicInstanceForm")]
         public DynamicInstanceForm DynamicInstanceForm{ get; set; }
 
 

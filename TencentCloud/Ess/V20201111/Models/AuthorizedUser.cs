@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthorizedUser : AbstractModel
+    public class AuthorizedUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 电子签系统中的用户id
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

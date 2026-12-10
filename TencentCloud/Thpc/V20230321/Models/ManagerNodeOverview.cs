@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagerNodeOverview : AbstractModel
+    public class ManagerNodeOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 管控节点ID。
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindProjectExecutorResourceRequest : AbstractModel
+    public class BindProjectExecutorResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行资源组id
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 需要绑定项目的资源包id集合，为空则绑定整个资源组
         /// </summary>
-        [JsonProperty("ExecutorResourcePackageIds")]
+        [Newtonsoft.Json.JsonProperty("ExecutorResourcePackageIds")]
         public string[] ExecutorResourcePackageIds{ get; set; }
 
         /// <summary>
         /// 可选: 需要绑定的多个项目id, 若申明将带上ProjectId一起绑定
         /// </summary>
-        [JsonProperty("ProjectIdList")]
+        [Newtonsoft.Json.JsonProperty("ProjectIdList")]
         public string[] ProjectIdList{ get; set; }
 
 

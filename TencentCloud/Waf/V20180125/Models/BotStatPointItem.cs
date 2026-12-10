@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotStatPointItem : AbstractModel
+    public class BotStatPointItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 横坐标
         /// </summary>
-        [JsonProperty("TimeStamp")]
+        [Newtonsoft.Json.JsonProperty("TimeStamp")]
         public string TimeStamp{ get; set; }
 
         /// <summary>
         /// value的所属对象
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 纵列表
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
         /// <summary>
         /// Key对应的页面展示内容
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
 

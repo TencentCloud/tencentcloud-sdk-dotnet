@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowActivityDetail : AbstractModel
+    public class FlowActivityDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>活动编码；国际站返回英文编码，国内站返回中文描述</p>
         /// </summary>
-        [JsonProperty("ActivityCode")]
+        [Newtonsoft.Json.JsonProperty("ActivityCode")]
         public string ActivityCode{ get; set; }
 
         /// <summary>
         /// <p>活动状态：1-运行中，2-已完成，-2-失败</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>活动创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>耗时（秒），活动未完成时省略</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
 

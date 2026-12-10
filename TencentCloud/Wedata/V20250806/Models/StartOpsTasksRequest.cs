@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartOpsTasksRequest : AbstractModel
+    public class StartOpsTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 所属项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 任务Id列表
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// 启动时是否补录上次暂停到当前的中间实例，默认false即不补录
         /// </summary>
-        [JsonProperty("EnableDataBackfill")]
+        [Newtonsoft.Json.JsonProperty("EnableDataBackfill")]
         public bool? EnableDataBackfill{ get; set; }
 
 

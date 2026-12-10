@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlackAddressDetail : AbstractModel
+    public class BlackAddressDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 黑名单地址id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 邮箱地址
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpireDate")]
+        [Newtonsoft.Json.JsonProperty("ExpireDate")]
         public string ExpireDate{ get; set; }
 
         /// <summary>
         /// 黑名单状态，0:已过期，1:生效中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

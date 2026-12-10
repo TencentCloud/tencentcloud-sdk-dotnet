@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWarningsRequest : AbstractModel
+    public class DescribeWarningsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 1:创建时间倒序 2：创建时间升序 3：level倒序 4：leve升序
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public long? OrderType{ get; set; }
 
         /// <summary>
         /// 可选设备id
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 如果不传则查询所有，取值参见配置
         /// </summary>
-        [JsonProperty("WarnLevelArray")]
+        [Newtonsoft.Json.JsonProperty("WarnLevelArray")]
         public long?[] WarnLevelArray{ get; set; }
 
         /// <summary>
         /// 如果不传则查询所有，取值参见配置
         /// </summary>
-        [JsonProperty("WarnModeArray")]
+        [Newtonsoft.Json.JsonProperty("WarnModeArray")]
         public long?[] WarnModeArray{ get; set; }
 
         /// <summary>
         /// 不传认为是0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 不传认为是20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 形似：2021-05-21 00:00:00 .取值在当前日前30天内，不传默认是当前日前30天日期
         /// </summary>
-        [JsonProperty("DateBegin")]
+        [Newtonsoft.Json.JsonProperty("DateBegin")]
         public string DateBegin{ get; set; }
 
         /// <summary>
         /// 形似：2021-05-21 23:59:59 .取值在当前日前30天内，不传默认是当前日前30天日期
         /// </summary>
-        [JsonProperty("DateEnd")]
+        [Newtonsoft.Json.JsonProperty("DateEnd")]
         public string DateEnd{ get; set; }
 
 

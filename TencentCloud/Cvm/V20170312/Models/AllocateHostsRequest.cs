@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocateHostsRequest : AbstractModel
+    public class AllocateHostsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例所在的位置。通过该参数可以指定实例所属可用区，所属项目等属性。
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// 用于保证请求幂等性的字符串。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// 预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月实例的购买时长、是否设置自动续费等属性。若指定实例的付费模式为预付费则该参数必传。
         /// </summary>
-        [JsonProperty("HostChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("HostChargePrepaid")]
         public ChargePrepaid HostChargePrepaid{ get; set; }
 
         /// <summary>
         /// 实例计费类型。目前仅支持：PREPAID（预付费，即包年包月模式），默认为：'PREPAID'。
         /// </summary>
-        [JsonProperty("HostChargeType")]
+        [Newtonsoft.Json.JsonProperty("HostChargeType")]
         public string HostChargeType{ get; set; }
 
         /// <summary>
         /// CDH实例机型，默认为：'HS1'。
         /// </summary>
-        [JsonProperty("HostType")]
+        [Newtonsoft.Json.JsonProperty("HostType")]
         public string HostType{ get; set; }
 
         /// <summary>
         /// 购买CDH实例数量，默认为：1。
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public ulong? HostCount{ get; set; }
 
         /// <summary>
         /// 标签描述列表。通过指定该参数可以同时绑定标签到相应的资源实例。
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
 

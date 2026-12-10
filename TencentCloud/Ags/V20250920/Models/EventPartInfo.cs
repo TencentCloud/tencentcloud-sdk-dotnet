@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventPartInfo : AbstractModel
+    public class EventPartInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本内容，最大长度 8192 字符。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 是否为思考内容。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Thought")]
+        [Newtonsoft.Json.JsonProperty("Thought")]
         public bool? Thought{ get; set; }
 
         /// <summary>
         /// 工具调用信息，JSON 字符串，最大长度 8192 字符。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FunctionCall")]
+        [Newtonsoft.Json.JsonProperty("FunctionCall")]
         public string FunctionCall{ get; set; }
 
         /// <summary>
         /// 工具返回信息，JSON 字符串，最大长度 8192 字符。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FunctionResponse")]
+        [Newtonsoft.Json.JsonProperty("FunctionResponse")]
         public string FunctionResponse{ get; set; }
 
         /// <summary>
         /// 内联数据。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InlineData")]
+        [Newtonsoft.Json.JsonProperty("InlineData")]
         public InlineDataInfo InlineData{ get; set; }
 
 

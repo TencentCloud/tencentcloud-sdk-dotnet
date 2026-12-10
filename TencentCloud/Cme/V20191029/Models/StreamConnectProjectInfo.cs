@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamConnectProjectInfo : AbstractModel
+    public class StreamConnectProjectInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>Working ：转推中；</li>
         /// <li>Idle ：空闲中。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -37,45 +35,45 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>Main ：主输入源；</li>
         /// <li>Backup ：备输入源。</li>
         /// </summary>
-        [JsonProperty("CurrentInputEndpoint")]
+        [Newtonsoft.Json.JsonProperty("CurrentInputEndpoint")]
         public string CurrentInputEndpoint{ get; set; }
 
         /// <summary>
         /// 当前转推开始时间， 采用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。仅 Status 取值 Working 时有效。
         /// </summary>
-        [JsonProperty("CurrentStartTime")]
+        [Newtonsoft.Json.JsonProperty("CurrentStartTime")]
         public string CurrentStartTime{ get; set; }
 
         /// <summary>
         /// 当前转推计划结束时间， 采用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。仅 Status 取值 Working 时有效。
         /// </summary>
-        [JsonProperty("CurrentStopTime")]
+        [Newtonsoft.Json.JsonProperty("CurrentStopTime")]
         public string CurrentStopTime{ get; set; }
 
         /// <summary>
         /// 上一次转推结束时间， 采用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。仅 Status 取值 Idle 时有效。
         /// </summary>
-        [JsonProperty("LastStopTime")]
+        [Newtonsoft.Json.JsonProperty("LastStopTime")]
         public string LastStopTime{ get; set; }
 
         /// <summary>
         /// 云转推主输入源。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MainInput")]
+        [Newtonsoft.Json.JsonProperty("MainInput")]
         public StreamInputInfo MainInput{ get; set; }
 
         /// <summary>
         /// 云转推备输入源。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupInput")]
+        [Newtonsoft.Json.JsonProperty("BackupInput")]
         public StreamInputInfo BackupInput{ get; set; }
 
         /// <summary>
         /// 云转推输出源。
         /// </summary>
-        [JsonProperty("OutputSet")]
+        [Newtonsoft.Json.JsonProperty("OutputSet")]
         public StreamConnectOutputInfo[] OutputSet{ get; set; }
 
 

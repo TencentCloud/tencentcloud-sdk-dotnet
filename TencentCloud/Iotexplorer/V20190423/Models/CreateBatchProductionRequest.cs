@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBatchProductionRequest : AbstractModel
+    public class CreateBatchProductionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 烧录方式，0为直接烧录，1为动态注册。
         /// </summary>
-        [JsonProperty("BurnMethod")]
+        [Newtonsoft.Json.JsonProperty("BurnMethod")]
         public long? BurnMethod{ get; set; }
 
         /// <summary>
         /// 生成方式，0为系统生成，1为文件上传。
         /// </summary>
-        [JsonProperty("GenerationMethod")]
+        [Newtonsoft.Json.JsonProperty("GenerationMethod")]
         public long? GenerationMethod{ get; set; }
 
         /// <summary>
         /// 文件上传URL，用于文件上传时填写。
         /// </summary>
-        [JsonProperty("UploadUrl")]
+        [Newtonsoft.Json.JsonProperty("UploadUrl")]
         public string UploadUrl{ get; set; }
 
         /// <summary>
         /// 量产数量，用于系统生成时填写。
         /// </summary>
-        [JsonProperty("BatchCnt")]
+        [Newtonsoft.Json.JsonProperty("BatchCnt")]
         public long? BatchCnt{ get; set; }
 
         /// <summary>
         /// 是否生成二维码,0为不生成，1为生成。
         /// </summary>
-        [JsonProperty("GenerationQRCode")]
+        [Newtonsoft.Json.JsonProperty("GenerationQRCode")]
         public long? GenerationQRCode{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTasksRequest : AbstractModel
+    public class DescribeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>按照任务ID进行查询。其余云API中返回的FlowId和TaskId等价。</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// <p>按照数据库实例ID进行查询。</p>
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// <p>任务的最早开始时间，形如2024-08-23 00:00:00,默认只展示180天内的数据。</p>
         /// </summary>
-        [JsonProperty("MinStartTime")]
+        [Newtonsoft.Json.JsonProperty("MinStartTime")]
         public string MinStartTime{ get; set; }
 
         /// <summary>
         /// <p>任务的最晚开始时间，形如2024-08-23 00:00:00，默认为当前时间。</p>
         /// </summary>
-        [JsonProperty("MaxStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaxStartTime")]
         public string MaxStartTime{ get; set; }
 
         /// <summary>
         /// <p>每页显示数量，取值范围为1-100，默认为返回20条。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>数据偏移量，从0开始。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>排序字段，支持StartTime,EndTime，默认为StartTime。</p>
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// <p>排序方式，包括升序：asc，降序：desc，默认为desc。</p>
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

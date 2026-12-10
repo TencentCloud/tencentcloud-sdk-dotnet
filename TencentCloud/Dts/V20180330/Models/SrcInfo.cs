@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SrcInfo : AbstractModel
+    public class SrcInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 阿里云AccessKey。源库是阿里云RDS5.6适用
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// 实例的IP地址
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 实例的端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 实例的用户名
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 实例的密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 阿里云RDS实例ID。源库是阿里云RDS5.6/5.6适用
         /// </summary>
-        [JsonProperty("RdsInstanceId")]
+        [Newtonsoft.Json.JsonProperty("RdsInstanceId")]
         public string RdsInstanceId{ get; set; }
 
         /// <summary>
         /// CVM实例短ID，格式如：ins-olgl39y8，与云服务器控制台页面显示的实例ID相同。如果是CVM自建实例，需要传递此字段
         /// </summary>
-        [JsonProperty("CvmInstanceId")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceId")]
         public string CvmInstanceId{ get; set; }
 
         /// <summary>
         /// 专线网关ID，格式如：dcg-0rxtqqxb
         /// </summary>
-        [JsonProperty("UniqDcgId")]
+        [Newtonsoft.Json.JsonProperty("UniqDcgId")]
         public string UniqDcgId{ get; set; }
 
         /// <summary>
         /// 私有网络ID，格式如：vpc-92jblxto
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络下的子网ID，格式如：subnet-3paxmkdz
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// VPN网关ID，格式如：vpngw-9ghexg7q
         /// </summary>
-        [JsonProperty("UniqVpnGwId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpnGwId")]
         public string UniqVpnGwId{ get; set; }
 
         /// <summary>
         /// 数据库实例ID，格式如：cdb-powiqx8q
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 地域英文名，如：ap-guangzhou
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 当实例为RDS实例时，填写为aliyun, 其他情况均填写others
         /// </summary>
-        [JsonProperty("Supplier")]
+        [Newtonsoft.Json.JsonProperty("Supplier")]
         public string Supplier{ get; set; }
 
         /// <summary>
         /// 云联网ID，如：ccn-afp6kltc
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 数据库版本，当实例为RDS实例时才有效，格式如：5.6或者5.7，默认为5.6
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
 

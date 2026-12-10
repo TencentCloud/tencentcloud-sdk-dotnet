@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyReplicationRequest : AbstractModel
+    public class ModifyReplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>复制源实例ID</p>
         /// </summary>
-        [JsonProperty("SourceRegistryId")]
+        [Newtonsoft.Json.JsonProperty("SourceRegistryId")]
         public string SourceRegistryId{ get; set; }
 
         /// <summary>
         /// <p>实例同步规则名称</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>同步规则</p>
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public ModifyReplicationRule Rule{ get; set; }
 
         /// <summary>
         /// <p>规则描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

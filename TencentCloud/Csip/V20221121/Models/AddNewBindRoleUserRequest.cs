@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddNewBindRoleUserRequest : AbstractModel
+    public class AddNewBindRoleUserRequest : TencentCloud.Common.AbstractModel
     {
         
 

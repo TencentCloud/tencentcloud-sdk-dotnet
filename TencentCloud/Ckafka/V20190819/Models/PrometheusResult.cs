@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusResult : AbstractModel
+    public class PrometheusResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回的code，0为正常，非0为错误
         /// </summary>
-        [JsonProperty("ReturnCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public string ReturnCode{ get; set; }
 
         /// <summary>
         /// 成功消息
         /// </summary>
-        [JsonProperty("ReturnMessage")]
+        [Newtonsoft.Json.JsonProperty("ReturnMessage")]
         public string ReturnMessage{ get; set; }
 
         /// <summary>
         /// 操作型返回的Data数据,可能有flowId等
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public OperateResponseData Data{ get; set; }
 
 

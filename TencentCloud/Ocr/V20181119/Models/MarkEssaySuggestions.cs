@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MarkEssaySuggestions : AbstractModel
+    public class MarkEssaySuggestions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作文批改序号
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 批改类型：主要包括：词汇、语句
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -43,25 +41,25 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 
         /// 语句：语法硬伤、逻辑问题、表达不佳、标点误用、优美句子
         /// </summary>
-        [JsonProperty("SubType")]
+        [Newtonsoft.Json.JsonProperty("SubType")]
         public string SubType{ get; set; }
 
         /// <summary>
         /// 原文内容
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public string Origin{ get; set; }
 
         /// <summary>
         /// 批改后的内容
         /// </summary>
-        [JsonProperty("Replace")]
+        [Newtonsoft.Json.JsonProperty("Replace")]
         public string Replace{ get; set; }
 
         /// <summary>
         /// 点评内容
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// (4,5) 右下角坐标
         /// (6,7) 左下角坐标
         /// </summary>
-        [JsonProperty("Positions")]
+        [Newtonsoft.Json.JsonProperty("Positions")]
         public Positions[] Positions{ get; set; }
 
 

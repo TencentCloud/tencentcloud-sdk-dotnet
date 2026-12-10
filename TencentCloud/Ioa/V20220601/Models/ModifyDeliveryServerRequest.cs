@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDeliveryServerRequest : AbstractModel
+    public class ModifyDeliveryServerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>编辑的数据内容</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public DeliverServerItem Data{ get; set; }
 
 

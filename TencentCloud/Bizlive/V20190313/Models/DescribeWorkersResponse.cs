@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bizlive.V20190313.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkersResponse : AbstractModel
+    public class DescribeWorkersResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 各个区域的机器情况
         /// </summary>
-        [JsonProperty("RegionDetail")]
+        [Newtonsoft.Json.JsonProperty("RegionDetail")]
         public WorkerRegionInfo[] RegionDetail{ get; set; }
 
         /// <summary>
         /// 空闲机器总数量
         /// </summary>
-        [JsonProperty("Idle")]
+        [Newtonsoft.Json.JsonProperty("Idle")]
         public ulong? Idle{ get; set; }
 
         /// <summary>
         /// 区域个数
         /// </summary>
-        [JsonProperty("RegionNum")]
+        [Newtonsoft.Json.JsonProperty("RegionNum")]
         public ulong? RegionNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

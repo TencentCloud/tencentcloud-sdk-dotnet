@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteStreamPackageSourceLocationRequest : AbstractModel
+    public class DeleteStreamPackageSourceLocationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SourceLocation Id。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

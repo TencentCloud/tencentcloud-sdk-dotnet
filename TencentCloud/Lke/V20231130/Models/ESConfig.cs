@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ESConfig : AbstractModel
+    public class ESConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>存储类型，0: 未知类型， 1:默认存储(平台提供)，2: 自定义存储(用户自建ES)</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public long? StorageType{ get; set; }
 
         /// <summary>
         /// <p>ES集群名称(自定义存储时必填)</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>ES集群ID(自定义存储时必填)</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>ES用户名(自定义存储时必填)</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>ES密码(自定义存储时必填)</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>允许修改存储方式</p>
         /// </summary>
-        [JsonProperty("CanModify")]
+        [Newtonsoft.Json.JsonProperty("CanModify")]
         public bool? CanModify{ get; set; }
 
 

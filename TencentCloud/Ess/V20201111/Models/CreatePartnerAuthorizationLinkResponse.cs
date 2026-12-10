@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePartnerAuthorizationLinkResponse : AbstractModel
+    public class CreatePartnerAuthorizationLinkResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,19 +31,19 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 2. 生成的链路后面不能再增加参数（会出现覆盖链接中已有参数导致错误）
         /// </summary>
-        [JsonProperty("Link")]
+        [Newtonsoft.Json.JsonProperty("Link")]
         public string Link{ get; set; }
 
         /// <summary>
         /// 链接过期时间以 Unix 时间戳格式表示，从生成链接时间起，往后7天有效期。过期后短链将失效，无法打开。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

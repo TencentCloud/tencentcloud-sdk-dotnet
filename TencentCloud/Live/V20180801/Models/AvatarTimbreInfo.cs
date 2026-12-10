@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvatarTimbreInfo : AbstractModel
+    public class AvatarTimbreInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音色 Key。
         /// </summary>
-        [JsonProperty("TimbreKey")]
+        [Newtonsoft.Json.JsonProperty("TimbreKey")]
         public string TimbreKey{ get; set; }
 
         /// <summary>
         /// 音色名称。
         /// </summary>
-        [JsonProperty("TimbreName")]
+        [Newtonsoft.Json.JsonProperty("TimbreName")]
         public string TimbreName{ get; set; }
 
         /// <summary>
         /// 音色描述。
         /// </summary>
-        [JsonProperty("TimbreDesc")]
+        [Newtonsoft.Json.JsonProperty("TimbreDesc")]
         public string TimbreDesc{ get; set; }
 
         /// <summary>
         /// 音色试听样例 URL。
         /// </summary>
-        [JsonProperty("TimbreSample")]
+        [Newtonsoft.Json.JsonProperty("TimbreSample")]
         public string TimbreSample{ get; set; }
 
         /// <summary>
         /// 音色性别，male:男音，femal:女音。
         /// </summary>
-        [JsonProperty("TimbreGender")]
+        [Newtonsoft.Json.JsonProperty("TimbreGender")]
         public string TimbreGender{ get; set; }
 
 

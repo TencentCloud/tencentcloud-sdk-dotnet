@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class APIDoc : AbstractModel
+    public class APIDoc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API文档ID
         /// </summary>
-        [JsonProperty("ApiDocId")]
+        [Newtonsoft.Json.JsonProperty("ApiDocId")]
         public string ApiDocId{ get; set; }
 
         /// <summary>
         /// API文档名称
         /// </summary>
-        [JsonProperty("ApiDocName")]
+        [Newtonsoft.Json.JsonProperty("ApiDocName")]
         public string ApiDocName{ get; set; }
 
         /// <summary>
         /// API文档构建状态
         /// </summary>
-        [JsonProperty("ApiDocStatus")]
+        [Newtonsoft.Json.JsonProperty("ApiDocStatus")]
         public string ApiDocStatus{ get; set; }
 
         /// <summary>
         /// 标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

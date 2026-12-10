@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLDAPUnitSetRequest : AbstractModel
+    public class DescribeLDAPUnitSetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启LDAP认证，true-开启</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>服务器地址</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>服务端口</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// <p>是否开启SSL，false-不开启，true-开启</p>
         /// </summary>
-        [JsonProperty("EnableSSL")]
+        [Newtonsoft.Json.JsonProperty("EnableSSL")]
         public bool? EnableSSL{ get; set; }
 
         /// <summary>
         /// <p>Base DN</p>
         /// </summary>
-        [JsonProperty("BaseDN")]
+        [Newtonsoft.Json.JsonProperty("BaseDN")]
         public string BaseDN{ get; set; }
 
         /// <summary>
         /// <p>管理员账号</p>
         /// </summary>
-        [JsonProperty("AdminAccount")]
+        [Newtonsoft.Json.JsonProperty("AdminAccount")]
         public string AdminAccount{ get; set; }
 
         /// <summary>
         /// <p>管理员密码</p>
         /// </summary>
-        [JsonProperty("AdminPassword")]
+        [Newtonsoft.Json.JsonProperty("AdminPassword")]
         public string AdminPassword{ get; set; }
 
         /// <summary>
         /// <p>用户名映射属性</p>
         /// </summary>
-        [JsonProperty("AttributeUserName")]
+        [Newtonsoft.Json.JsonProperty("AttributeUserName")]
         public string AttributeUserName{ get; set; }
 
         /// <summary>
         /// <p>部门过滤</p>
         /// </summary>
-        [JsonProperty("AttributeUnit")]
+        [Newtonsoft.Json.JsonProperty("AttributeUnit")]
         public string AttributeUnit{ get; set; }
 
         /// <summary>
         /// <p>备用服务器地址</p>
         /// </summary>
-        [JsonProperty("IpBackup")]
+        [Newtonsoft.Json.JsonProperty("IpBackup")]
         public string IpBackup{ get; set; }
 
         /// <summary>
         /// <p>网络域Id</p>
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// <p>堡垒机实例ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

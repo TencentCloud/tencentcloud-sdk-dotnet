@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetTagInfo : AbstractModel
+    public class AssetTagInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签ID
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public string TagId{ get; set; }
 
         /// <summary>
         /// 标签名称
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 标签值ID，属性标签可为0；TagType=4时非必填
         /// </summary>
-        [JsonProperty("TagValueId")]
+        [Newtonsoft.Json.JsonProperty("TagValueId")]
         public string TagValueId{ get; set; }
 
         /// <summary>
         /// 标签值；TagType=4时非必填
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// 标签是否已被删除（true=已删除，前端可据此置灰展示）
         /// </summary>
-        [JsonProperty("IsDeleted")]
+        [Newtonsoft.Json.JsonProperty("IsDeleted")]
         public bool? IsDeleted{ get; set; }
 
         /// <summary>
         /// 标签类型；枚举值：1-治理标签，2-自定义标签，3-属性标签，4-脱敏标签
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
 

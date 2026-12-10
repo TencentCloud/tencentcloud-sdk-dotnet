@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVLTemplateRequest : AbstractModel
+    public class CreateVLTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AI 模型</p><p>枚举值：</p><ul><li>ivc-vl-1.0： 视图大模型</li></ul>
         /// </summary>
-        [JsonProperty("AIModel")]
+        [Newtonsoft.Json.JsonProperty("AIModel")]
         public string AIModel{ get; set; }
 
         /// <summary>
         /// <p>模板名称，仅支持中文/英文/数字/_/-，最长 32 个字符</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>提示词，最大 2MB</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// <p>分析模式</p><p>枚举值：</p><ul><li>image： 图片模式</li><li>video： 视频模式</li></ul>
         /// </summary>
-        [JsonProperty("AnalysisMode")]
+        [Newtonsoft.Json.JsonProperty("AnalysisMode")]
         public string AnalysisMode{ get; set; }
 
         /// <summary>
         /// <p>生效时段列表，最多 100 条</p>
         /// </summary>
-        [JsonProperty("Times")]
+        [Newtonsoft.Json.JsonProperty("Times")]
         public EffectiveTime[] Times{ get; set; }
 
         /// <summary>
         /// <p>模板描述，最长 256 个字符</p>
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// <p>图片场景配置（AnalysisMode=image 时必填）</p>
         /// </summary>
-        [JsonProperty("ImageConfig")]
+        [Newtonsoft.Json.JsonProperty("ImageConfig")]
         public ImageSceneInfo ImageConfig{ get; set; }
 
 

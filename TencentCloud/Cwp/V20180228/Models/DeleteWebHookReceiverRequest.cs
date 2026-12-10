@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWebHookReceiverRequest : AbstractModel
+    public class DeleteWebHookReceiverRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// id数组
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public long?[] Ids{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MgoCommandParam : AbstractModel
+    public class MgoCommandParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表名
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 操作类型，可选类型为：UPDATE/QUERY/INSERT/DELETE/COMMAND，本操作必须按实际填写，监控会依赖该字段统计本次操作的类型，并实时减少用户配额，如果填写错误会误扣用户请求配额
         /// </summary>
-        [JsonProperty("CommandType")]
+        [Newtonsoft.Json.JsonProperty("CommandType")]
         public string CommandType{ get; set; }
 
         /// <summary>
         /// 待执行命令
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
 

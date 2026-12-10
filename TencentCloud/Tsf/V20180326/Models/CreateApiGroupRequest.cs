@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApiGroupRequest : AbstractModel
+    public class CreateApiGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组名称, 不能包含中文
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 分组上下文
         /// </summary>
-        [JsonProperty("GroupContext")]
+        [Newtonsoft.Json.JsonProperty("GroupContext")]
         public string GroupContext{ get; set; }
 
         /// <summary>
         /// 鉴权类型。secret： 密钥鉴权； none:无鉴权
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 分组类型,默认ms。 ms： 微服务分组； external:外部Api分组
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// 网关实体ID
         /// </summary>
-        [JsonProperty("GatewayInstanceId")]
+        [Newtonsoft.Json.JsonProperty("GatewayInstanceId")]
         public string GatewayInstanceId{ get; set; }
 
         /// <summary>
         /// 命名空间参数key值
         /// </summary>
-        [JsonProperty("NamespaceNameKey")]
+        [Newtonsoft.Json.JsonProperty("NamespaceNameKey")]
         public string NamespaceNameKey{ get; set; }
 
         /// <summary>
         /// 微服务名参数key值
         /// </summary>
-        [JsonProperty("ServiceNameKey")]
+        [Newtonsoft.Json.JsonProperty("ServiceNameKey")]
         public string ServiceNameKey{ get; set; }
 
         /// <summary>
         /// 命名空间参数位置，path，header或query，默认是path
         /// </summary>
-        [JsonProperty("NamespaceNameKeyPosition")]
+        [Newtonsoft.Json.JsonProperty("NamespaceNameKeyPosition")]
         public string NamespaceNameKeyPosition{ get; set; }
 
         /// <summary>
         /// 微服务名参数位置，path，header或query，默认是path
         /// </summary>
-        [JsonProperty("ServiceNameKeyPosition")]
+        [Newtonsoft.Json.JsonProperty("ServiceNameKeyPosition")]
         public string ServiceNameKeyPosition{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRealServerStatisticsRequest : AbstractModel
+    public class DescribeRealServerStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源站ID
         /// </summary>
-        [JsonProperty("RealServerId")]
+        [Newtonsoft.Json.JsonProperty("RealServerId")]
         public string RealServerId{ get; set; }
 
         /// <summary>
         /// 监听器ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// L7层规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 统计时长，单位：小时。仅支持最近1,3,6,12,24小时的统计查询
         /// </summary>
-        [JsonProperty("WithinTime")]
+        [Newtonsoft.Json.JsonProperty("WithinTime")]
         public ulong? WithinTime{ get; set; }
 
         /// <summary>
         /// 统计开始时间(2020-08-19 00:00:00)
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 统计结束时间(2020-08-19 23:59:59)
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 统计的数据粒度，单位：秒，仅支持1分钟-60和5分钟-300粒度
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public ulong? Granularity{ get; set; }
 
 

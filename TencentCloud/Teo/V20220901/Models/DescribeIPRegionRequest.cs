@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIPRegionRequest : AbstractModel
+    public class DescribeIPRegionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待查询的 IP 列表，支持 IPV4 和 IPV6，最大可查询 100 条。
         /// </summary>
-        [JsonProperty("IPs")]
+        [Newtonsoft.Json.JsonProperty("IPs")]
         public string[] IPs{ get; set; }
 
 

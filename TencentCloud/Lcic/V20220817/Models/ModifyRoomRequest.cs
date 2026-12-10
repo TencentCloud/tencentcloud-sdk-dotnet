@@ -17,198 +17,196 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoomRequest : AbstractModel
+    public class ModifyRoomRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>房间ID。</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// <p>低代码互动课堂的SdkAppId</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>预定的房间开始时间，unix时间戳（秒）。直播开始后不允许修改。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// <p>预定的房间结束时间，unix时间戳（秒）。直播开始后不允许修改。</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// <p>老师ID。直播开始后不允许修改。</p>
         /// </summary>
-        [JsonProperty("TeacherId")]
+        [Newtonsoft.Json.JsonProperty("TeacherId")]
         public string TeacherId{ get; set; }
 
         /// <summary>
         /// <p>房间名称。<br>字符数不超过256</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>分辨率。可以有如下取值：<br>1 标清<br>2 高清<br>3 全高清<br>直播开始后不允许修改。</p>
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public ulong? Resolution{ get; set; }
 
         /// <summary>
         /// <p>设置房间/课堂同时最大可与老师进行连麦互动的人数，该参数支持正式上课/开播前调用修改房间修改。小班课取值范围[0,16]，大班课取值范围[0,1]，当取值为0时表示当前课堂/直播，不支持连麦互动。</p>
         /// </summary>
-        [JsonProperty("MaxMicNumber")]
+        [Newtonsoft.Json.JsonProperty("MaxMicNumber")]
         public ulong? MaxMicNumber{ get; set; }
 
         /// <summary>
         /// <p>进入房间时是否自动连麦。可以有以下取值：<br>0 不自动连麦（默认值）<br>1 自动连麦<br>直播开始后不允许修改。</p>
         /// </summary>
-        [JsonProperty("AutoMic")]
+        [Newtonsoft.Json.JsonProperty("AutoMic")]
         public ulong? AutoMic{ get; set; }
 
         /// <summary>
         /// <p>高音质模式。可以有以下取值：<br>0 不开启高音质（默认值）<br>1 开启高音质<br>直播开始后不允许修改。</p>
         /// </summary>
-        [JsonProperty("AudioQuality")]
+        [Newtonsoft.Json.JsonProperty("AudioQuality")]
         public ulong? AudioQuality{ get; set; }
 
         /// <summary>
         /// <p>房间子类型，可以有以下取值：<br>videodoc 文档+视频<br>video 纯视频<br>直播开始后不允许修改。</p>
         /// </summary>
-        [JsonProperty("SubType")]
+        [Newtonsoft.Json.JsonProperty("SubType")]
         public string SubType{ get; set; }
 
         /// <summary>
         /// <p>录制方式。</p><p>枚举值：</p><ul><li>0： 开启自动录制</li><li>1： 禁止录制</li><li>2： 开启手动录制。（仅支持页面录制，需通过startRecord、stopRecord接口控制录制的开始和结束。）</li><li>3： 信令录制</li></ul>
         /// </summary>
-        [JsonProperty("DisableRecord")]
+        [Newtonsoft.Json.JsonProperty("DisableRecord")]
         public ulong? DisableRecord{ get; set; }
 
         /// <summary>
         /// <p>助教Id列表。直播开始后不允许修改。</p>
         /// </summary>
-        [JsonProperty("Assistants")]
+        [Newtonsoft.Json.JsonProperty("Assistants")]
         public string[] Assistants{ get; set; }
 
         /// <summary>
         /// <p>房间绑定的群组ID。直播开始后不允许修改。</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>打开学生麦克风/摄像头的授权开关。直播开始后不允许修改。</p>
         /// </summary>
-        [JsonProperty("EnableDirectControl")]
+        [Newtonsoft.Json.JsonProperty("EnableDirectControl")]
         public ulong? EnableDirectControl{ get; set; }
 
         /// <summary>
         /// <p>开启专注模式。<br>0 收看全部角色音视频(默认)<br>1 只看老师和助教</p>
         /// </summary>
-        [JsonProperty("InteractionMode")]
+        [Newtonsoft.Json.JsonProperty("InteractionMode")]
         public ulong? InteractionMode{ get; set; }
 
         /// <summary>
         /// <p>横竖屏。0：横屏开播（默认值）; 1：竖屏开播，当前仅支持移动端的纯视频类型</p>
         /// </summary>
-        [JsonProperty("VideoOrientation")]
+        [Newtonsoft.Json.JsonProperty("VideoOrientation")]
         public ulong? VideoOrientation{ get; set; }
 
         /// <summary>
         /// <p>开启课后评分。 0：不开启(默认)  1：开启</p>
         /// </summary>
-        [JsonProperty("IsGradingRequiredPostClass")]
+        [Newtonsoft.Json.JsonProperty("IsGradingRequiredPostClass")]
         public ulong? IsGradingRequiredPostClass{ get; set; }
 
         /// <summary>
         /// <p>房间类型: 0 小班课（默认值）; 1 大班课; 2 1V1 （预留参数、暂未开放)<br>注：大班课的布局(layout)只有三分屏</p>
         /// </summary>
-        [JsonProperty("RoomType")]
+        [Newtonsoft.Json.JsonProperty("RoomType")]
         public ulong? RoomType{ get; set; }
 
         /// <summary>
         /// <p>录制模板。仅可修改还未开始的房间。录制模板枚举值参考：https://cloud.tencent.com/document/product/1639/89744</p>
         /// </summary>
-        [JsonProperty("RecordLayout")]
+        [Newtonsoft.Json.JsonProperty("RecordLayout")]
         public ulong? RecordLayout{ get; set; }
 
         /// <summary>
         /// <p>拖堂时间：单位分钟，0为不限制(默认值), -1为不能拖堂，大于0为拖堂的时间，最大值120分钟</p>
         /// </summary>
-        [JsonProperty("EndDelayTime")]
+        [Newtonsoft.Json.JsonProperty("EndDelayTime")]
         public long? EndDelayTime{ get; set; }
 
         /// <summary>
         /// <p>直播方式：0 常规模式（默认）1 回放直播模式（伪直播）。 目前支持从回放直播模式（伪直播）改为常规模式，不支持从常规模式改为回放直播模式（伪直播）</p>
         /// </summary>
-        [JsonProperty("LiveType")]
+        [Newtonsoft.Json.JsonProperty("LiveType")]
         public ulong? LiveType{ get; set; }
 
         /// <summary>
         /// <p>伪直播链接。 支持的协议以及格式： 协议：HTTP、HTTPS、RTMP、HLS 。格式：FLV、MP3、MP4、MPEG-TS、MOV、MKV、M4A。视频编码：H.264、VP8。音频编码：AAC、OPUS。</p><p>注意：伪直播视频规格建议最高使用1080p 30fps，4k视频会有兼容性问题导致直播失败。</p>
         /// </summary>
-        [JsonProperty("RecordLiveUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordLiveUrl")]
         public string RecordLiveUrl{ get; set; }
 
         /// <summary>
         /// <p>是否自动开始上课：0 不自动上课（默认） 1 自动上课 live_type=1的时候有效</p>
         /// </summary>
-        [JsonProperty("EnableAutoStart")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoStart")]
         public ulong? EnableAutoStart{ get; set; }
 
         /// <summary>
         /// <p>录制自定义场景，仅recordlayout=9的时候此参数有效,数据内容为用户自定义场景参数，数据格式为json键值对方式，其中键值对的value为string类型。</p>
         /// </summary>
-        [JsonProperty("RecordScene")]
+        [Newtonsoft.Json.JsonProperty("RecordScene")]
         public string RecordScene{ get; set; }
 
         /// <summary>
         /// <p>录制自定义语言，仅recordlayout=9的时候此参数有效</p>
         /// </summary>
-        [JsonProperty("RecordLang")]
+        [Newtonsoft.Json.JsonProperty("RecordLang")]
         [System.Obsolete]
         public string RecordLang{ get; set; }
 
         /// <summary>
         /// <p>板书截图生成类型。0 不生成板书；1 全量模式；2 单页去重模式</p>
         /// </summary>
-        [JsonProperty("WhiteBoardSnapshotMode")]
+        [Newtonsoft.Json.JsonProperty("WhiteBoardSnapshotMode")]
         public ulong? WhiteBoardSnapshotMode{ get; set; }
 
         /// <summary>
         /// <p>字幕转写功能开关。可以有以下取值：<br>0 不开启字幕转写功能（默认值）<br>1 自动转写模式：上课自动开启，下课自动停止<br>2 手动转写模式：支持老师或者助教通过客户端API手动开启/关闭字幕转写<br>设置0和1时客户端均不展示手动开关，设置2时老师或者助教端展示字幕转写开关</p>
         /// </summary>
-        [JsonProperty("SubtitlesTranscription")]
+        [Newtonsoft.Json.JsonProperty("SubtitlesTranscription")]
         public ulong? SubtitlesTranscription{ get; set; }
 
         /// <summary>
         /// <p>嘉宾Id列表。当圆桌会议模式（RoomType==3）时生效</p>
         /// </summary>
-        [JsonProperty("Guests")]
+        [Newtonsoft.Json.JsonProperty("Guests")]
         public string[] Guests{ get; set; }
 
         /// <summary>
         /// <p>录制文件合并开关。0 关闭 1 开启 注：只有在一节课多次启用手动录制时，此功能才有效</p>
         /// </summary>
-        [JsonProperty("RecordMerge")]
+        [Newtonsoft.Json.JsonProperty("RecordMerge")]
         public ulong? RecordMerge{ get; set; }
 
         /// <summary>
         /// <p>转推开关</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul>
         /// </summary>
-        [JsonProperty("EnableLiveRelay")]
+        [Newtonsoft.Json.JsonProperty("EnableLiveRelay")]
         public ulong? EnableLiveRelay{ get; set; }
 
 

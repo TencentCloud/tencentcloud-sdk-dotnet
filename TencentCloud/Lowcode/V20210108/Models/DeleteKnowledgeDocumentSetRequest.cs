@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteKnowledgeDocumentSetRequest : AbstractModel
+    public class DeleteKnowledgeDocumentSetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 知识库标识
         /// </summary>
-        [JsonProperty("CollectionView")]
+        [Newtonsoft.Json.JsonProperty("CollectionView")]
         public string CollectionView{ get; set; }
 
         /// <summary>
         /// 删除时制定的条件
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public DocumentQuery Query{ get; set; }
 
 

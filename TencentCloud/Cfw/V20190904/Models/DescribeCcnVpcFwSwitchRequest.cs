@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCcnVpcFwSwitchRequest : AbstractModel
+    public class DescribeCcnVpcFwSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云联网ID</p>
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
 

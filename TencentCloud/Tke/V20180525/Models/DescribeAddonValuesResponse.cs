@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAddonValuesResponse : AbstractModel
+    public class DescribeAddonValuesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数列表，如果addon已安装，会使用已设置的参数和chart里的默认参数做渲染，是一个json格式的字符串，未安装addon时返回为空值。
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string Values{ get; set; }
 
         /// <summary>
         /// addon支持的参数列表，值为chart的默认值，是一个json格式的字符串。
         /// </summary>
-        [JsonProperty("DefaultValues")]
+        [Newtonsoft.Json.JsonProperty("DefaultValues")]
         public string DefaultValues{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

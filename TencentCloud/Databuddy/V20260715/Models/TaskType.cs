@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskType : AbstractModel
+    public class TaskType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务类型：SQL：用于执行SQL查询和数据处理操作；DATA_INTEGRATION：用于离线数据接入操作；NOTEBOOK：用于运行Notebook脚本；RUN_WORKFLOW：用于执行嵌套工作流；PYTHON：用于运行Python脚本；RAY_JOB：用于运行Ray作业；DATA_QUALITY：用于数据质量监控；IF_ELSE：用于条件分支判断；FOR_EACH：用于循环遍历执行；</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskTypeName")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeName")]
         public string TaskTypeName{ get; set; }
 
         /// <summary>
         /// <p>Notebook 类型扩展信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Notebook")]
+        [Newtonsoft.Json.JsonProperty("Notebook")]
         [System.Obsolete]
         public TaskTypeNotebookExt Notebook{ get; set; }
 
@@ -43,14 +41,14 @@ namespace TencentCloud.Databuddy.V20260715.Models
         /// <p>任务扩展属性列表，具体填写参考TaskType.TaskPropertyList描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskTypePropertyList")]
+        [Newtonsoft.Json.JsonProperty("TaskTypePropertyList")]
         public TaskTypeProperty[] TaskTypePropertyList{ get; set; }
 
         /// <summary>
         /// <p>运行时属性列表，具体填写参考TaskType.RuntimePropertyList描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuntimePropertyList")]
+        [Newtonsoft.Json.JsonProperty("RuntimePropertyList")]
         public TaskTypeProperty[] RuntimePropertyList{ get; set; }
 
 

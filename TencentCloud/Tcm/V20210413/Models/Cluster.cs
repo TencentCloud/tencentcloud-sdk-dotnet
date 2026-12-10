@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cluster : AbstractModel
+    public class Cluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
@@ -41,49 +39,49 @@ namespace TencentCloud.Tcm.V20210413.Models
         /// - MASTER：控制面所在的主集群
         /// - REMOTE：主集群管理的远端集群
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 私有网络Id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网Id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 名称，只读
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 状态，只读
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 关联时间，只读
         /// </summary>
-        [JsonProperty("LinkedTime")]
+        [Newtonsoft.Json.JsonProperty("LinkedTime")]
         public string LinkedTime{ get; set; }
 
         /// <summary>
         /// 集群配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public ClusterConfig Config{ get; set; }
 
         /// <summary>
         /// 详细状态，只读
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ClusterStatus Status{ get; set; }
 
         /// <summary>
@@ -91,13 +89,13 @@ namespace TencentCloud.Tcm.V20210413.Models
         /// - TKE
         /// - EKS
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 集群关联的 Namespace 列表
         /// </summary>
-        [JsonProperty("HostedNamespaces")]
+        [Newtonsoft.Json.JsonProperty("HostedNamespaces")]
         public string[] HostedNamespaces{ get; set; }
 
 

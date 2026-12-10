@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtocolParams : AbstractModel
+    public class ProtocolParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// WebSockets协议支持的参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WSParams")]
+        [Newtonsoft.Json.JsonProperty("WSParams")]
         public WSParams WSParams{ get; set; }
 
 

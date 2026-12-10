@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoCalloutTaskCalleeInfo : AbstractModel
+    public class AutoCalloutTaskCalleeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 被叫号码
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// 呼叫状态 0初始 1已接听 2未接听 3呼叫中 4待重试
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public ulong? State{ get; set; }
 
         /// <summary>
         /// 会话ID列表
         /// </summary>
-        [JsonProperty("Sessions")]
+        [Newtonsoft.Json.JsonProperty("Sessions")]
         public string[] Sessions{ get; set; }
 
 

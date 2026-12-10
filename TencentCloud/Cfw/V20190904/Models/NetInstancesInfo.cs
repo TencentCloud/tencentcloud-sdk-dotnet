@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetInstancesInfo : AbstractModel
+    public class NetInstancesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 网络实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 网络cidr (多段以逗号分隔)
         /// </summary>
-        [JsonProperty("InstanceCidr")]
+        [Newtonsoft.Json.JsonProperty("InstanceCidr")]
         public string InstanceCidr{ get; set; }
 
         /// <summary>
         /// 网络实例所在地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

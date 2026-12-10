@@ -17,150 +17,148 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceTypeQuotaItem : AbstractModel
+    public class InstanceTypeQuotaItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 实例机型。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 实例计费模式。取值范围： <br><li>PREPAID：表示预付费，即包年包月<br></li><li>POSTPAID_BY_HOUR：表示后付费，即按量计费</li><li>CDHPAID：表示[专用宿主机](https://cloud.tencent.com/document/product/416)付费，即只对`专用宿主机`计费，不对`专用宿主机`上的实例计费。<br></li><li>SPOTPAID：表示竞价实例付费。</li>
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// 网卡类型，例如：25代表25G网卡
         /// </summary>
-        [JsonProperty("NetworkCard")]
+        [Newtonsoft.Json.JsonProperty("NetworkCard")]
         public long? NetworkCard{ get; set; }
 
         /// <summary>
         /// 扩展属性。
         /// </summary>
-        [JsonProperty("Externals")]
+        [Newtonsoft.Json.JsonProperty("Externals")]
         public Externals Externals{ get; set; }
 
         /// <summary>
         /// 实例的CPU核数，单位：核。
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// 实例内存容量，单位：`GB`。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 实例机型系列。
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// 机型名称。
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// 本地磁盘规格列表。当该参数返回为空值时，表示当前情况下无法创建本地盘。
         /// </summary>
-        [JsonProperty("LocalDiskTypeList")]
+        [Newtonsoft.Json.JsonProperty("LocalDiskTypeList")]
         public LocalDiskType[] LocalDiskTypeList{ get; set; }
 
         /// <summary>
         /// 实例是否售卖。取值范围： <br><li>SELL：表示实例可购买<br></li><li>SOLD_OUT：表示实例已售罄。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 实例的售卖价格。
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public ItemPrice Price{ get; set; }
 
         /// <summary>
         /// 售罄原因。
         /// </summary>
-        [JsonProperty("SoldOutReason")]
+        [Newtonsoft.Json.JsonProperty("SoldOutReason")]
         public string SoldOutReason{ get; set; }
 
         /// <summary>
         /// 内网带宽，单位Gbps。
         /// </summary>
-        [JsonProperty("InstanceBandwidth")]
+        [Newtonsoft.Json.JsonProperty("InstanceBandwidth")]
         public float? InstanceBandwidth{ get; set; }
 
         /// <summary>
         /// 网络收发包能力，单位万PPS。
         /// </summary>
-        [JsonProperty("InstancePps")]
+        [Newtonsoft.Json.JsonProperty("InstancePps")]
         public long? InstancePps{ get; set; }
 
         /// <summary>
         /// 本地存储块数量。
         /// </summary>
-        [JsonProperty("StorageBlockAmount")]
+        [Newtonsoft.Json.JsonProperty("StorageBlockAmount")]
         public long? StorageBlockAmount{ get; set; }
 
         /// <summary>
         /// 处理器型号。
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
         /// <summary>
         /// 实例的GPU数量。
         /// </summary>
-        [JsonProperty("Gpu")]
+        [Newtonsoft.Json.JsonProperty("Gpu")]
         public long? Gpu{ get; set; }
 
         /// <summary>
         /// 实例的FPGA数量。
         /// </summary>
-        [JsonProperty("Fpga")]
+        [Newtonsoft.Json.JsonProperty("Fpga")]
         public long? Fpga{ get; set; }
 
         /// <summary>
         /// 实例备注信息。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 实例机型映射的物理GPU卡数，单位：卡。vGPU卡型小于1，直通卡型大于等于1。vGPU是通过分片虚拟化技术，将物理GPU卡重新划分，同一块GPU卡经虚拟化分割后可分配至不同的实例使用。直通卡型会将GPU设备直接挂载给实例使用。
         /// </summary>
-        [JsonProperty("GpuCount")]
+        [Newtonsoft.Json.JsonProperty("GpuCount")]
         public float? GpuCount{ get; set; }
 
         /// <summary>
         /// 实例的CPU主频信息
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public string Frequency{ get; set; }
 
         /// <summary>
         /// 描述库存情况。取值范围：
         /// <li> EnoughStock：表示对应库存非常充足</li> <li>NormalStock：表示对应库存供应有保障</li><li> UnderStock：表示对应库存即将售罄</li> <li>WithoutStock：表示对应库存已经售罄</li>
         /// </summary>
-        [JsonProperty("StatusCategory")]
+        [Newtonsoft.Json.JsonProperty("StatusCategory")]
         public string StatusCategory{ get; set; }
 
 

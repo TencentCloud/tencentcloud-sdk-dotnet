@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConfigsResponse : AbstractModel
+    public class DescribeConfigsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 数组
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public DisplayConfig[] List{ get; set; }
 
         /// <summary>
         /// 全部路径数量
         /// </summary>
-        [JsonProperty("AllConfigNum")]
+        [Newtonsoft.Json.JsonProperty("AllConfigNum")]
         public long? AllConfigNum{ get; set; }
 
         /// <summary>
         /// 高风险路径数量
         /// </summary>
-        [JsonProperty("HighRiskConfigNum")]
+        [Newtonsoft.Json.JsonProperty("HighRiskConfigNum")]
         public long? HighRiskConfigNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

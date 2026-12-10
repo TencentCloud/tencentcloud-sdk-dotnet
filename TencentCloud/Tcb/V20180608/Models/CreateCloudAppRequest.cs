@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudAppRequest : AbstractModel
+    public class CreateCloudAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>环境ID</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>服务名</p>
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>部署类型</p><p>枚举值：</p><ul><li>statis-hosting： 静态托管应用</li><li>custom： 自定义流水线</li></ul>
         /// </summary>
-        [JsonProperty("DeployType")]
+        [Newtonsoft.Json.JsonProperty("DeployType")]
         public string DeployType{ get; set; }
 
         /// <summary>
         /// <p>构建类型</p>
         /// </summary>
-        [JsonProperty("BuildType")]
+        [Newtonsoft.Json.JsonProperty("BuildType")]
         public string BuildType{ get; set; }
 
         /// <summary>
         /// <p>静态应用创建配置信息</p>
         /// </summary>
-        [JsonProperty("StaticConfig")]
+        [Newtonsoft.Json.JsonProperty("StaticConfig")]
         public StaticConfig StaticConfig{ get; set; }
 
         /// <summary>
         /// <p>源码定义</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public BuildSource Source{ get; set; }
 
         /// <summary>
         /// <p>Commands 与 CustomSteps 至少填一个</p>
         /// </summary>
-        [JsonProperty("Commands")]
+        [Newtonsoft.Json.JsonProperty("Commands")]
         public BuildCommands Commands{ get; set; }
 
         /// <summary>
         /// <p>Commands 与 CustomSteps 至少填一个，docker 镜像构建场景强烈建议用 CustomSteps</p>
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public Variable[] Env{ get; set; }
 
         /// <summary>
         /// <p>非敏感环境变量，构建容器中以 $KEY 引用</p>
         /// </summary>
-        [JsonProperty("CustomSteps")]
+        [Newtonsoft.Json.JsonProperty("CustomSteps")]
         public BuildStep[] CustomSteps{ get; set; }
 
         /// <summary>
         /// <p>敏感凭证（AES 加密落库），构建容器中以 $SECRET_NAME 引用</p>
         /// </summary>
-        [JsonProperty("Secrets")]
+        [Newtonsoft.Json.JsonProperty("Secrets")]
         public BuildSecret[] Secrets{ get; set; }
 
         /// <summary>
         /// <p>选择 NodeRuntime 版本: 16,18,20,22,24 等</p>
         /// </summary>
-        [JsonProperty("NodeJsVersion")]
+        [Newtonsoft.Json.JsonProperty("NodeJsVersion")]
         public string NodeJsVersion{ get; set; }
 
         /// <summary>
         /// <p>暂不支持：Webhook 触发器功能尚未对外开放，客户端传入的 Trigger 字段会被平台静默忽略（仅日志告警，不拒绝请求）</p>
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public CloudAppTrigger Trigger{ get; set; }
 
         /// <summary>
         /// <p>服务列表</p>
         /// </summary>
-        [JsonProperty("ServiceList")]
+        [Newtonsoft.Json.JsonProperty("ServiceList")]
         public CloudAppLinkService[] ServiceList{ get; set; }
 
         /// <summary>
         /// <p>全局工作目录</p>
         /// </summary>
-        [JsonProperty("WorkingDir")]
+        [Newtonsoft.Json.JsonProperty("WorkingDir")]
         public string WorkingDir{ get; set; }
 
         /// <summary>
         /// <p>路由列表</p>
         /// </summary>
-        [JsonProperty("Routes")]
+        [Newtonsoft.Json.JsonProperty("Routes")]
         public CloudAppRoute[] Routes{ get; set; }
 
         /// <summary>
         /// <p>部署类型</p>
         /// </summary>
-        [JsonProperty("PromoteType")]
+        [Newtonsoft.Json.JsonProperty("PromoteType")]
         public string PromoteType{ get; set; }
 
         /// <summary>
         /// <p>发布 Token 校验</p>
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// <p>前置执行命令</p>
         /// </summary>
-        [JsonProperty("PreDeployCommand")]
+        [Newtonsoft.Json.JsonProperty("PreDeployCommand")]
         public string PreDeployCommand{ get; set; }
 
         /// <summary>
         /// <p>后置执行命令</p>
         /// </summary>
-        [JsonProperty("PostDeployCommand")]
+        [Newtonsoft.Json.JsonProperty("PostDeployCommand")]
         public string PostDeployCommand{ get; set; }
 
         /// <summary>
         /// <p>流水线运行配置</p>
         /// </summary>
-        [JsonProperty("Runner")]
+        [Newtonsoft.Json.JsonProperty("Runner")]
         public BuildRunner Runner{ get; set; }
 
 

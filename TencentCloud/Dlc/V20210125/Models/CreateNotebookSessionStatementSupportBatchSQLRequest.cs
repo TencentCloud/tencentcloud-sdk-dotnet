@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNotebookSessionStatementSupportBatchSQLRequest : AbstractModel
+    public class CreateNotebookSessionStatementSupportBatchSQLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Session唯一标识
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 执行的代码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 类型，当前支持：sql
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// 是否保存运行结果
         /// </summary>
-        [JsonProperty("SaveResult")]
+        [Newtonsoft.Json.JsonProperty("SaveResult")]
         public bool? SaveResult{ get; set; }
 
 

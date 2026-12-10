@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomerClusterAttr : AbstractModel
+    public class CustomerClusterAttr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// vpc网络id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 客户端数量
         /// </summary>
-        [JsonProperty("ClientNum")]
+        [Newtonsoft.Json.JsonProperty("ClientNum")]
         public ulong? ClientNum{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群类型：0: 默认集群（文件系统创建时构建，不可销毁）；1: 扩展集群（客户端数量为0时可销毁）
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public ulong? ClusterType{ get; set; }
 
         /// <summary>
         /// 管理节点信息
         /// </summary>
-        [JsonProperty("ManagerNodes")]
+        [Newtonsoft.Json.JsonProperty("ManagerNodes")]
         public ClientClusterManagerNodeInfo[] ManagerNodes{ get; set; }
 
         /// <summary>
         /// 集群状态：0:creating 创建中；1: created 创建完成; 2: deleting 删除中； 3: deleted 删除完成； 4:  failed 创建失败 
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 客户端集群挂载存储集合
         /// </summary>
-        [JsonProperty("ClusterMountSet")]
+        [Newtonsoft.Json.JsonProperty("ClusterMountSet")]
         public ClusterMountAttr[] ClusterMountSet{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MountStorageNum")]
+        [Newtonsoft.Json.JsonProperty("MountStorageNum")]
         public ulong? MountStorageNum{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("StorageFileSystemId")]
+        [Newtonsoft.Json.JsonProperty("StorageFileSystemId")]
         public string StorageFileSystemId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Personnel : AbstractModel
+    public class Personnel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证件号码
         /// </summary>
-        [JsonProperty("IDCardNumber")]
+        [Newtonsoft.Json.JsonProperty("IDCardNumber")]
         public string IDCardNumber{ get; set; }
 
         /// <summary>
@@ -37,50 +35,62 @@ namespace TencentCloud.Chc.V20230418.Models
         /// DRIVING_LICENSE: 驾照,
         /// OTHER: 其他
         /// </summary>
-        [JsonProperty("IDCardType")]
+        [Newtonsoft.Json.JsonProperty("IDCardType")]
         public string IDCardType{ get; set; }
 
         /// <summary>
         /// 公司名称
         /// </summary>
-        [JsonProperty("Company")]
+        [Newtonsoft.Json.JsonProperty("Company")]
         public string Company{ get; set; }
 
         /// <summary>
         /// 语言。对应关系：ENGLISH: 英文, CHINESE: 中文
         /// </summary>
-        [JsonProperty("LanguageType")]
+        [Newtonsoft.Json.JsonProperty("LanguageType")]
         public string LanguageType{ get; set; }
 
         /// <summary>
         /// 姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 电话
         /// </summary>
-        [JsonProperty("TelNumber")]
+        [Newtonsoft.Json.JsonProperty("TelNumber")]
         public string TelNumber{ get; set; }
 
         /// <summary>
         /// 职位
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public string Position{ get; set; }
 
         /// <summary>
         /// 微信
         /// </summary>
-        [JsonProperty("Wechat")]
+        [Newtonsoft.Json.JsonProperty("Wechat")]
         public string Wechat{ get; set; }
 
         /// <summary>
         /// 邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Id")]
+        public ulong? Id{ get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
+        public string CreateTime{ get; set; }
 
 
         /// <summary>
@@ -97,6 +107,8 @@ namespace TencentCloud.Chc.V20230418.Models
             this.SetParamSimple(map, prefix + "Position", this.Position);
             this.SetParamSimple(map, prefix + "Wechat", this.Wechat);
             this.SetParamSimple(map, prefix + "Email", this.Email);
+            this.SetParamSimple(map, prefix + "Id", this.Id);
+            this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
         }
     }
 }

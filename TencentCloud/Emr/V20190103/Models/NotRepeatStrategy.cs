@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotRepeatStrategy : AbstractModel
+    public class NotRepeatStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该次任务执行的具体完整时间，格式为"2020-07-13 00:00:00"
         /// </summary>
-        [JsonProperty("ExecuteAt")]
+        [Newtonsoft.Json.JsonProperty("ExecuteAt")]
         public string ExecuteAt{ get; set; }
 
 

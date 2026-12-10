@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMediaQualityRestorationTaskRequest : AbstractModel
+    public class CreateMediaQualityRestorationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源文件地址。
         /// </summary>
-        [JsonProperty("DownInfo")]
+        [Newtonsoft.Json.JsonProperty("DownInfo")]
         public DownInfo DownInfo{ get; set; }
 
         /// <summary>
         /// 画质重生任务参数信息。
         /// </summary>
-        [JsonProperty("TransInfo")]
+        [Newtonsoft.Json.JsonProperty("TransInfo")]
         public SubTaskTranscodeInfo[] TransInfo{ get; set; }
 
         /// <summary>
         /// 任务结束后文件存储信息。
         /// </summary>
-        [JsonProperty("SaveInfo")]
+        [Newtonsoft.Json.JsonProperty("SaveInfo")]
         public SaveInfo SaveInfo{ get; set; }
 
         /// <summary>
         /// 任务结果回调地址信息。
         /// </summary>
-        [JsonProperty("CallbackInfo")]
+        [Newtonsoft.Json.JsonProperty("CallbackInfo")]
         public CallbackInfo CallbackInfo{ get; set; }
 
         /// <summary>
         /// 极速高清体验馆渠道标志。
         /// </summary>
-        [JsonProperty("TopSpeedCodecChannel")]
+        [Newtonsoft.Json.JsonProperty("TopSpeedCodecChannel")]
         public ulong? TopSpeedCodecChannel{ get; set; }
 
 

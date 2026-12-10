@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentAppMcpServerVO : AbstractModel
+    public class AgentAppMcpServerVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>绑定ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>需要认证</p>
         /// </summary>
-        [JsonProperty("NeedAuth")]
+        [Newtonsoft.Json.JsonProperty("NeedAuth")]
         public bool? NeedAuth{ get; set; }
 
         /// <summary>
         /// <p>凭据ID</p>
         /// </summary>
-        [JsonProperty("AgentCredentialID")]
+        [Newtonsoft.Json.JsonProperty("AgentCredentialID")]
         public string AgentCredentialID{ get; set; }
 
         /// <summary>
         /// <p>凭据详情</p>
         /// </summary>
-        [JsonProperty("AgentCredentialVO")]
+        [Newtonsoft.Json.JsonProperty("AgentCredentialVO")]
         public DescribeAgentCredentialResp AgentCredentialVO{ get; set; }
 
         /// <summary>
         /// <p>mcp详情</p>
         /// </summary>
-        [JsonProperty("McpServerVO")]
+        [Newtonsoft.Json.JsonProperty("McpServerVO")]
         public DescribeMcpServerResponseVO McpServerVO{ get; set; }
 
         /// <summary>
         /// <p>关联时间</p>
         /// </summary>
-        [JsonProperty("RelateTime")]
+        [Newtonsoft.Json.JsonProperty("RelateTime")]
         public string RelateTime{ get; set; }
 
         /// <summary>
         /// <p>应用为OAuth2认证时，sse模式请求mcp时的资源标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SSEResourceIdentifier")]
+        [Newtonsoft.Json.JsonProperty("SSEResourceIdentifier")]
         public string SSEResourceIdentifier{ get; set; }
 
         /// <summary>
         /// <p>应用为OAuth2认证时，streamable模式请求mcp时的资源标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StreamableResourceIdentifier")]
+        [Newtonsoft.Json.JsonProperty("StreamableResourceIdentifier")]
         public string StreamableResourceIdentifier{ get; set; }
 
         /// <summary>
         /// <p>应用ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentAppID")]
+        [Newtonsoft.Json.JsonProperty("AgentAppID")]
         public string AgentAppID{ get; set; }
 
         /// <summary>
         /// <p>mcp ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("McpServerID")]
+        [Newtonsoft.Json.JsonProperty("McpServerID")]
         public string McpServerID{ get; set; }
 
         /// <summary>
         /// <p>应用</p>
         /// </summary>
-        [JsonProperty("AgentAppVO")]
+        [Newtonsoft.Json.JsonProperty("AgentAppVO")]
         public DescribeAgentAppResp AgentAppVO{ get; set; }
 
 

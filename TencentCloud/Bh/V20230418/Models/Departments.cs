@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Departments : AbstractModel
+    public class Departments : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部门列表
         /// </summary>
-        [JsonProperty("DepartmentSet")]
+        [Newtonsoft.Json.JsonProperty("DepartmentSet")]
         public Department[] DepartmentSet{ get; set; }
 
         /// <summary>
         /// 是否开启了部门管理 true - 已开启, false - 未开启
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 当前操作UIN是否是根部门管理员
         /// </summary>
-        [JsonProperty("RootManager")]
+        [Newtonsoft.Json.JsonProperty("RootManager")]
         public bool? RootManager{ get; set; }
 
 

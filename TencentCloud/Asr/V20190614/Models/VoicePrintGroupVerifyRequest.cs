@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoicePrintGroupVerifyRequest : AbstractModel
+    public class VoicePrintGroupVerifyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频格式 0: pcm, 1: wav
         /// </summary>
-        [JsonProperty("VoiceFormat")]
+        [Newtonsoft.Json.JsonProperty("VoiceFormat")]
         public long? VoiceFormat{ get; set; }
 
         /// <summary>
         /// 音频采样率，目前支持16000，单位：Hz，必填
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
         /// 音频数据, base64 编码, 音频时长不能超过30s，数据大小不超过2M
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// 分组id, 支持数字，字母，下划线，长度不超过128
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 返回打分结果降序排列topN, TopN大于0， 小于可创建声纹最大数量
         /// </summary>
-        [JsonProperty("TopN")]
+        [Newtonsoft.Json.JsonProperty("TopN")]
         public ulong? TopN{ get; set; }
 
 

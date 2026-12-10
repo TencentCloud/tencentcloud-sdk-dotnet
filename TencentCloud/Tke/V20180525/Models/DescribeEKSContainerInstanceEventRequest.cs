@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEKSContainerInstanceEventRequest : AbstractModel
+    public class DescribeEKSContainerInstanceEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 容器实例id
         /// </summary>
-        [JsonProperty("EksCiId")]
+        [Newtonsoft.Json.JsonProperty("EksCiId")]
         public string EksCiId{ get; set; }
 
         /// <summary>
         /// 最大事件数量。默认为50，最大取值100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

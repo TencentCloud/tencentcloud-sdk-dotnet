@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertificateInfo : AbstractModel
+    public class CertificateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书 ID。来源于 SSL 侧，您可以前往 [SSL 证书列表](https://console.cloud.tencent.com/ssl) 查看 CertId。
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// 证书备注名。
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
@@ -42,25 +40,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>upload：用户上传；</li>
         /// <li>managed：腾讯云托管。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 证书过期时间。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 证书部署时间。
         /// </summary>
-        [JsonProperty("DeployTime")]
+        [Newtonsoft.Json.JsonProperty("DeployTime")]
         public string DeployTime{ get; set; }
 
         /// <summary>
         /// 签名算法。
         /// </summary>
-        [JsonProperty("SignAlgo")]
+        [Newtonsoft.Json.JsonProperty("SignAlgo")]
         public string SignAlgo{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>failed：申请失败；</li>
         /// <li>issued：绑定失败。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

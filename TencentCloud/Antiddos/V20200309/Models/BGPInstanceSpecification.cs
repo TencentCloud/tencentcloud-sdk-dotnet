@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BGPInstanceSpecification : AbstractModel
+    public class BGPInstanceSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 保底防护峰值，单位Gbps
         /// </summary>
-        [JsonProperty("ProtectBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ProtectBandwidth")]
         public ulong? ProtectBandwidth{ get; set; }
 
         /// <summary>
         /// 防护次数，单位次
         /// </summary>
-        [JsonProperty("ProtectCountLimit")]
+        [Newtonsoft.Json.JsonProperty("ProtectCountLimit")]
         public ulong? ProtectCountLimit{ get; set; }
 
         /// <summary>
         /// 防护IP数，单位个
         /// </summary>
-        [JsonProperty("ProtectIPNumberLimit")]
+        [Newtonsoft.Json.JsonProperty("ProtectIPNumberLimit")]
         public ulong? ProtectIPNumberLimit{ get; set; }
 
         /// <summary>
@@ -48,49 +46,49 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 1：开启了自动续费
         /// ]
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 联合产品标记，0代表普通高防包，1代表联合高防包
         /// </summary>
-        [JsonProperty("UnionPackFlag")]
+        [Newtonsoft.Json.JsonProperty("UnionPackFlag")]
         public ulong? UnionPackFlag{ get; set; }
 
         /// <summary>
         /// 业务带宽
         /// </summary>
-        [JsonProperty("ServiceBandWidth")]
+        [Newtonsoft.Json.JsonProperty("ServiceBandWidth")]
         public ulong? ServiceBandWidth{ get; set; }
 
         /// <summary>
         /// 战斗服版本标记，0表示普通高防包，1表示战斗服高防包
         /// </summary>
-        [JsonProperty("BattleEditionFlag")]
+        [Newtonsoft.Json.JsonProperty("BattleEditionFlag")]
         public ulong? BattleEditionFlag{ get; set; }
 
         /// <summary>
         /// 渠道版标记，0表示普通高防包，1表示渠道版高防包
         /// </summary>
-        [JsonProperty("ChannelEditionFlag")]
+        [Newtonsoft.Json.JsonProperty("ChannelEditionFlag")]
         public ulong? ChannelEditionFlag{ get; set; }
 
         /// <summary>
         /// 高防包企业版标记，0表示普通高防包；1表示企业版高防包
         /// </summary>
-        [JsonProperty("EnterpriseFlag")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseFlag")]
         public ulong? EnterpriseFlag{ get; set; }
 
         /// <summary>
         /// 高防包企业版弹性阈值，0表示未开启；大于0为弹性防护阈值
         /// </summary>
-        [JsonProperty("ElasticLimit")]
+        [Newtonsoft.Json.JsonProperty("ElasticLimit")]
         public ulong? ElasticLimit{ get; set; }
 
         /// <summary>
         /// 降配后的防护能力，单位Gbps
         /// </summary>
-        [JsonProperty("DownGradeProtect")]
+        [Newtonsoft.Json.JsonProperty("DownGradeProtect")]
         public ulong? DownGradeProtect{ get; set; }
 
 

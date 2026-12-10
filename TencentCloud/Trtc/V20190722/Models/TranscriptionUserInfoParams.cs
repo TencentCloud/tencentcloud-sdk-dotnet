@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranscriptionUserInfoParams : AbstractModel
+    public class TranscriptionUserInfoParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户ID。</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

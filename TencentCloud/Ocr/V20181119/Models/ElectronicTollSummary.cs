@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElectronicTollSummary : AbstractModel
+    public class ElectronicTollSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发票名称
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 金额
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// 列表
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public ElectronicTollSummaryItem[] Items{ get; set; }
 
         /// <summary>
         /// 表格
         /// </summary>
-        [JsonProperty("TableItems")]
+        [Newtonsoft.Json.JsonProperty("TableItems")]
         public ElectronicTollSummaryList[] TableItems{ get; set; }
 
         /// <summary>
         /// 发票日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
 

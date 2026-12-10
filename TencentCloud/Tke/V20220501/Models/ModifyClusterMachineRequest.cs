@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterMachineRequest : AbstractModel
+    public class ModifyClusterMachineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群 ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>节点名列表</p>
         /// </summary>
-        [JsonProperty("MachineNames")]
+        [Newtonsoft.Json.JsonProperty("MachineNames")]
         public string[] MachineNames{ get; set; }
 
         /// <summary>
         /// <p>machine的display name</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>系统盘的信息</p>
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public Disk SystemDisk{ get; set; }
 
         /// <summary>
         /// <p>安全组列表</p>
         /// </summary>
-        [JsonProperty("SecurityGroupIDs")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIDs")]
         public string[] SecurityGroupIDs{ get; set; }
 
         /// <summary>
         /// <p>节点预付费信息</p>
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
         /// <p>节点计费类型变更</p><p>枚举值：</p><ul><li>POSTPAID_BY_HOUR： 目标计费类型为按量计费</li><li>PREPAID： 目标计费类型为包年包月计费</li></ul>
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// <p>是否同时切换弹性数据云盘计费模式。取值范围：  true：表示切换弹性数据云盘计费模式 false：表示不切换弹性数据云盘计费模式 默认取值：true。</p><p>默认值：true</p>
         /// </summary>
-        [JsonProperty("ModifyPortableDataDisk")]
+        [Newtonsoft.Json.JsonProperty("ModifyPortableDataDisk")]
         public bool? ModifyPortableDataDisk{ get; set; }
 
 

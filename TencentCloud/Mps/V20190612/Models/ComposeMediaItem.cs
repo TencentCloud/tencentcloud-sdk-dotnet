@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeMediaItem : AbstractModel
+    public class ComposeMediaItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>元素类型。取值有：</p><li>Video：视频元素。</li><li>Audio：音频元素。</li><li>Image：图片元素。</li><li>Transition：转场元素。</li><li>Subtitle：字幕元素。</li><li>Empty：空白元素。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>视频元素，当 Type = Video 时有效。</p>
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public ComposeVideoItem Video{ get; set; }
 
         /// <summary>
         /// <p>音频元素，当 Type = Audio 时有效。</p>
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public ComposeAudioItem Audio{ get; set; }
 
         /// <summary>
         /// <p>图片元素，当 Type = Image 时有效。</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public ComposeImageItem Image{ get; set; }
 
         /// <summary>
         /// <p>转场元素，当 Type = Transition 时有效。</p>
         /// </summary>
-        [JsonProperty("Transition")]
+        [Newtonsoft.Json.JsonProperty("Transition")]
         public ComposeTransitionItem Transition{ get; set; }
 
         /// <summary>
         /// <p>字幕元素，当&nbsp;Type = Subtitle 时有效。</p>
         /// </summary>
-        [JsonProperty("Subtitle")]
+        [Newtonsoft.Json.JsonProperty("Subtitle")]
         public ComposeSubtitleItem Subtitle{ get; set; }
 
         /// <summary>
         /// <p>空白元素，当 Type = Empty 时有效。用于时间轴的占位。</p>
         /// </summary>
-        [JsonProperty("Empty")]
+        [Newtonsoft.Json.JsonProperty("Empty")]
         public ComposeEmptyItem Empty{ get; set; }
 
 

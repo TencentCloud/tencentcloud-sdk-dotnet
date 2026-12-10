@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PassWordRule : AbstractModel
+    public class PassWordRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最小长度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinimumLength")]
+        [Newtonsoft.Json.JsonProperty("MinimumLength")]
         public long? MinimumLength{ get; set; }
 
         /// <summary>
         /// 必须包含的字符
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MustContain")]
+        [Newtonsoft.Json.JsonProperty("MustContain")]
         public string MustContain{ get; set; }
 
         /// <summary>
         /// 强制修改周期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ForcePasswordChange")]
+        [Newtonsoft.Json.JsonProperty("ForcePasswordChange")]
         public long? ForcePasswordChange{ get; set; }
 
         /// <summary>
         /// 重复使用次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReusePasswordLimit")]
+        [Newtonsoft.Json.JsonProperty("ReusePasswordLimit")]
         public long? ReusePasswordLimit{ get; set; }
 
         /// <summary>
         /// 密码重试次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetryPasswordLimit")]
+        [Newtonsoft.Json.JsonProperty("RetryPasswordLimit")]
         public long? RetryPasswordLimit{ get; set; }
 
         /// <summary>
         /// 密码过期失效 1：是，2：否（是：密码过期后，子用户无法登录，需要管理员重置密码。否：密码过期后，子用户可登录，登录后强制根据旧密码修改密码）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PasswordExpirationInvalidation")]
+        [Newtonsoft.Json.JsonProperty("PasswordExpirationInvalidation")]
         public long? PasswordExpirationInvalidation{ get; set; }
 
 

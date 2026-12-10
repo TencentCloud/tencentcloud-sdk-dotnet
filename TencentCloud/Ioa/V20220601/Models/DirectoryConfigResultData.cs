@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DirectoryConfigResultData : AbstractModel
+    public class DirectoryConfigResultData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业目录 ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>企业目录名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>身份源配置 ID</p>
         /// </summary>
-        [JsonProperty("IdentifySourceId")]
+        [Newtonsoft.Json.JsonProperty("IdentifySourceId")]
         public string IdentifySourceId{ get; set; }
 
         /// <summary>
         /// <p>是否同步创建了认证配置</p>
         /// </summary>
-        [JsonProperty("CreateAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("CreateAuthConfig")]
         public bool? CreateAuthConfig{ get; set; }
 
         /// <summary>
         /// <p>认证源配置 ID</p>
         /// </summary>
-        [JsonProperty("AuthSourceId")]
+        [Newtonsoft.Json.JsonProperty("AuthSourceId")]
         public string AuthSourceId{ get; set; }
 
         /// <summary>
         /// <p>认证配置 ID</p>
         /// </summary>
-        [JsonProperty("AuthConfigId")]
+        [Newtonsoft.Json.JsonProperty("AuthConfigId")]
         public long? AuthConfigId{ get; set; }
 
         /// <summary>
         /// <p>认证策略 ID</p>
         /// </summary>
-        [JsonProperty("AuthPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AuthPolicyId")]
         public long? AuthPolicyId{ get; set; }
 
         /// <summary>
         /// <p>认证支持的平台, PC 或 Mobile</p>
         /// </summary>
-        [JsonProperty("AuthSupportPlatforms")]
+        [Newtonsoft.Json.JsonProperty("AuthSupportPlatforms")]
         public string[] AuthSupportPlatforms{ get; set; }
 
         /// <summary>
         /// <p>认证方式，授权认证/扫码认证 等</p>
         /// </summary>
-        [JsonProperty("AuthMethods")]
+        [Newtonsoft.Json.JsonProperty("AuthMethods")]
         public string[] AuthMethods{ get; set; }
 
         /// <summary>
         /// <p>名称多语言支持</p>
         /// </summary>
-        [JsonProperty("NameI18n")]
+        [Newtonsoft.Json.JsonProperty("NameI18n")]
         public I18nString[] NameI18n{ get; set; }
 
 

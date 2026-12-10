@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoMapRule : AbstractModel
+    public class AutoMapRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源端实例Id
         /// </summary>
-        [JsonProperty("SrcInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceId")]
         public string SrcInstanceId{ get; set; }
 
         /// <summary>
         /// 源端数据库正则
         /// </summary>
-        [JsonProperty("SrcDatabaseRegex")]
+        [Newtonsoft.Json.JsonProperty("SrcDatabaseRegex")]
         public string SrcDatabaseRegex{ get; set; }
 
         /// <summary>
         /// 源端表正则
         /// </summary>
-        [JsonProperty("SrcTableRegex")]
+        [Newtonsoft.Json.JsonProperty("SrcTableRegex")]
         public string SrcTableRegex{ get; set; }
 
         /// <summary>
         /// 目标端数据库正则
         /// </summary>
-        [JsonProperty("DstDatabaseRegex")]
+        [Newtonsoft.Json.JsonProperty("DstDatabaseRegex")]
         public string DstDatabaseRegex{ get; set; }
 
         /// <summary>
         /// 目标端表正则
         /// </summary>
-        [JsonProperty("DstTableRegex")]
+        [Newtonsoft.Json.JsonProperty("DstTableRegex")]
         public string DstTableRegex{ get; set; }
 
 

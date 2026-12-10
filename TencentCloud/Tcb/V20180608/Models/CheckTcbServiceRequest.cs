@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckTcbServiceRequest : AbstractModel
+    public class CheckTcbServiceRequest : TencentCloud.Common.AbstractModel
     {
         
 

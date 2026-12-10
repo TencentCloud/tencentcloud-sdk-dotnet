@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LatestBrokerVersion : AbstractModel
+    public class LatestBrokerVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ckafka集群实例版本
         /// </summary>
-        [JsonProperty("KafkaVersion")]
+        [Newtonsoft.Json.JsonProperty("KafkaVersion")]
         public string KafkaVersion{ get; set; }
 
         /// <summary>
         /// broker版本号
         /// </summary>
-        [JsonProperty("BrokerVersion")]
+        [Newtonsoft.Json.JsonProperty("BrokerVersion")]
         public string BrokerVersion{ get; set; }
 
 

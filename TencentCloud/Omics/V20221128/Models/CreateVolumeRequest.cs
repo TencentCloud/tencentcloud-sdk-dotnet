@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVolumeRequest : AbstractModel
+    public class CreateVolumeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID。
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 缓存卷类型，取值范围：
         /// * SHARED：多点挂载共享存储
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -51,31 +49,31 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - TB：turbo标准型
         /// - TP：turbo性能型
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// 描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 缓存卷大小（GB），Turbo系列需要指定。
         /// </summary>
-        [JsonProperty("Capacity")]
+        [Newtonsoft.Json.JsonProperty("Capacity")]
         public ulong? Capacity{ get; set; }
 
         /// <summary>
         /// 是否开启默认扩容，仅turbo类型文件存储支持
         /// </summary>
-        [JsonProperty("EnableAutoScaleUp")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoScaleUp")]
         public bool? EnableAutoScaleUp{ get; set; }
 
         /// <summary>
         /// turbo文件系统元数据属性，basic：标准型元数据；enhanced：增强型元数据
         /// </summary>
-        [JsonProperty("MetaType")]
+        [Newtonsoft.Json.JsonProperty("MetaType")]
         public string MetaType{ get; set; }
 
 

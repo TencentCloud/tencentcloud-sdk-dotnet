@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CpuInfo : AbstractModel
+    public class CpuInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CPU的ID
         /// </summary>
-        [JsonProperty("CpuId")]
+        [Newtonsoft.Json.JsonProperty("CpuId")]
         public ulong? CpuId{ get; set; }
 
         /// <summary>
         /// CPU型号描述
         /// </summary>
-        [JsonProperty("CpuDescription")]
+        [Newtonsoft.Json.JsonProperty("CpuDescription")]
         public string CpuDescription{ get; set; }
 
         /// <summary>
         /// 机型序列
         /// </summary>
-        [JsonProperty("Series")]
+        [Newtonsoft.Json.JsonProperty("Series")]
         public ulong? Series{ get; set; }
 
         /// <summary>
         /// 支持的RAID方式，0：有RAID卡，1：没有RAID卡
         /// </summary>
-        [JsonProperty("ContainRaidCard")]
+        [Newtonsoft.Json.JsonProperty("ContainRaidCard")]
         public ulong?[] ContainRaidCard{ get; set; }
 
 

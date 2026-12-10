@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInfo : AbstractModel
+    public class TaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 权限配置ID。
         /// </summary>
-        [JsonProperty("RoleConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationId")]
         public string RoleConfigurationId{ get; set; }
 
         /// <summary>
         /// 权限配置名称。
         /// </summary>
-        [JsonProperty("RoleConfigurationName")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationName")]
         public string RoleConfigurationName{ get; set; }
 
         /// <summary>
         /// 授权的目标成员账号的UIN
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public long? TargetUin{ get; set; }
 
         /// <summary>
         /// 同步的目标账号的类型，ManagerUin管理账号;MemberUin成员账号
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// 用户授权的身份ID,如果是身份类型是CIC用户,则为用户ID; 如果是用户组，则为用户组ID;
         /// </summary>
-        [JsonProperty("PrincipalId")]
+        [Newtonsoft.Json.JsonProperty("PrincipalId")]
         public string PrincipalId{ get; set; }
 
         /// <summary>
         /// 用户授权的身份类型, User代表CIC用户, Group代表CIC用户组
         /// </summary>
-        [JsonProperty("PrincipalType")]
+        [Newtonsoft.Json.JsonProperty("PrincipalType")]
         public string PrincipalType{ get; set; }
 
         /// <summary>
         /// 任务类型。
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// InProgress：任务执行中。 Success：任务执行成功。 Failed：任务执行失败。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 失败原因
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
 

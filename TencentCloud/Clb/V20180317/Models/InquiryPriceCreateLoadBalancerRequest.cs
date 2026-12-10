@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceCreateLoadBalancerRequest : AbstractModel
+    public class InquiryPriceCreateLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 询价的负载均衡类型，OPEN为公网类型，INTERNAL为内网类型
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
         /// <summary>
         /// 询价的收费类型，POSTPAID为按量计费，"PREPAID"为预付费包年包月
         /// </summary>
-        [JsonProperty("LoadBalancerChargeType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerChargeType")]
         public string LoadBalancerChargeType{ get; set; }
 
         /// <summary>
         /// 询价的收费周期。（仅包年包月支持该参数）
         /// </summary>
-        [JsonProperty("LoadBalancerChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerChargePrepaid")]
         public LBChargePrepaid LoadBalancerChargePrepaid{ get; set; }
 
         /// <summary>
         /// 询价的网络计费方式
         /// </summary>
-        [JsonProperty("InternetAccessible")]
+        [Newtonsoft.Json.JsonProperty("InternetAccessible")]
         public InternetAccessible InternetAccessible{ get; set; }
 
         /// <summary>
         /// 询价的负载均衡实例个数，默认为1
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public ulong? GoodsNum{ get; set; }
 
         /// <summary>
         /// 指定可用区询价。如：ap-guangzhou-1
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -65,19 +63,19 @@ namespace TencentCloud.Clb.V20180317.Models
         /// <li>clb.c4.small（超强型1）</li><li>clb.c4.medium（超强型2）</li><li>clb.c4.large（超强型3）</li><li>clb.c4.xlarge（超强型4）</li>
         /// 按量付费询价时传SLA
         /// </summary>
-        [JsonProperty("SlaType")]
+        [Newtonsoft.Json.JsonProperty("SlaType")]
         public string SlaType{ get; set; }
 
         /// <summary>
         /// IP版本，可取值：IPV4、IPV6、IPv6FullChain，不区分大小写，默认值 IPV4。说明：取值为IPV6表示为IPV6 NAT64版本；取值为IPv6FullChain，表示为IPv6版本。
         /// </summary>
-        [JsonProperty("AddressIPVersion")]
+        [Newtonsoft.Json.JsonProperty("AddressIPVersion")]
         public string AddressIPVersion{ get; set; }
 
         /// <summary>
         /// 仅适用于公网负载均衡。目前仅广州、上海、南京、济南、杭州、福州、北京、石家庄、武汉、长沙、成都、重庆地域支持静态单线 IP 线路类型，如需体验，请联系商务经理申请。申请通过后，即可选择中国移动（CMCC）、中国联通（CUCC）或中国电信（CTCC）的运营商类型，网络计费模式只能使用按带宽包计费(BANDWIDTH_PACKAGE)。 如果不指定本参数，则默认使用BGP。可通过 DescribeResources 接口查询一个地域所支持的Isp。
         /// </summary>
-        [JsonProperty("VipIsp")]
+        [Newtonsoft.Json.JsonProperty("VipIsp")]
         public string VipIsp{ get; set; }
 
 

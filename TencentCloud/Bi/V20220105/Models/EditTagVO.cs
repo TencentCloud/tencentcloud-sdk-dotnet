@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditTagVO : AbstractModel
+    public class EditTagVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TranId")]
+        [Newtonsoft.Json.JsonProperty("TranId")]
         public string TranId{ get; set; }
 
         /// <summary>
         /// 事务状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TranStatus")]
+        [Newtonsoft.Json.JsonProperty("TranStatus")]
         public long? TranStatus{ get; set; }
 
         /// <summary>
         /// 标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

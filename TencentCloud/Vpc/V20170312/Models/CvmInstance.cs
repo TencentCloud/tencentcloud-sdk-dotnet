@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CvmInstance : AbstractModel
+    public class CvmInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC实例ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网实例ID。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 云主机实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 云主机名称。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 云主机状态。
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// 实例的CPU核数，单位：核。
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public ulong? CPU{ get; set; }
 
         /// <summary>
         /// 实例内存容量，单位：GB。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 实例机型。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 实例弹性网卡配额（包含主网卡）。
         /// </summary>
-        [JsonProperty("EniLimit")]
+        [Newtonsoft.Json.JsonProperty("EniLimit")]
         public ulong? EniLimit{ get; set; }
 
         /// <summary>
         /// 实例弹性网卡内网IP配额（包含主网卡）。
         /// </summary>
-        [JsonProperty("EniIpLimit")]
+        [Newtonsoft.Json.JsonProperty("EniIpLimit")]
         public ulong? EniIpLimit{ get; set; }
 
         /// <summary>
         /// 实例已绑定弹性网卡的个数（包含主网卡）。
         /// </summary>
-        [JsonProperty("InstanceEniCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceEniCount")]
         public ulong? InstanceEniCount{ get; set; }
 
 

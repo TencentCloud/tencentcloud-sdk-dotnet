@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityControlItem : AbstractModel
+    public class QualityControlItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 置信度，取值范围是 0 到 100
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public ulong? Confidence{ get; set; }
 
         /// <summary>
         /// 出现的起始时间戳，秒
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// 出现的结束时间戳，秒
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// 区域坐标(px)，即左上角坐标、右下角坐标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AreaCoordsSet")]
+        [Newtonsoft.Json.JsonProperty("AreaCoordsSet")]
         public ulong?[] AreaCoordsSet{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelModifyRoleRequest : AbstractModel
+    public class ChannelModifyRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代理企业和员工的信息。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 角色名称，最大长度为20个字符，仅限中文、字母、数字和下划线组成。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 角色Id，可通过接口 ChannelDescribeRoles 查询获取
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public string RoleId{ get; set; }
 
         /// <summary>
         /// 角色描述，最大长度为50个字符
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 权限树，权限树内容 PermissionGroups 可参考接口 ChannelDescribeRoles的输出
         /// </summary>
-        [JsonProperty("PermissionGroups")]
+        [Newtonsoft.Json.JsonProperty("PermissionGroups")]
         public PermissionGroup[] PermissionGroups{ get; set; }
 
 

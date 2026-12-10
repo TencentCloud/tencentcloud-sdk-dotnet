@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceInfoRspData : AbstractModel
+    public class DescribeDeviceInfoRspData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页的具体数据对象
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessList")]
+        [Newtonsoft.Json.JsonProperty("ProcessList")]
         public DeviceProcessInfo[] ProcessList{ get; set; }
 
         /// <summary>
         /// 分页的具体数据对象
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetworkList")]
+        [Newtonsoft.Json.JsonProperty("NetworkList")]
         public DeviceNetworkInfo[] NetworkList{ get; set; }
 
         /// <summary>
         /// 分页的具体数据对象
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceList")]
+        [Newtonsoft.Json.JsonProperty("ServiceList")]
         public DeviceServiceInfo[] ServiceList{ get; set; }
 
 

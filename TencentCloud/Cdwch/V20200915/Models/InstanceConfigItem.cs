@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceConfigItem : AbstractModel
+    public class InstanceConfigItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>key</p>
         /// </summary>
-        [JsonProperty("ConfKey")]
+        [Newtonsoft.Json.JsonProperty("ConfKey")]
         public string ConfKey{ get; set; }
 
         /// <summary>
         /// <p>value</p>
         /// </summary>
-        [JsonProperty("ConfValue")]
+        [Newtonsoft.Json.JsonProperty("ConfValue")]
         public string ConfValue{ get; set; }
 
         /// <summary>
         /// <p>add/delete/update</p>
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public string ModifyType{ get; set; }
 
         /// <summary>
         /// <p>是否需要重启</p>
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public bool? NeedRestart{ get; set; }
 
         /// <summary>
         /// <p>修改前的值</p>
         /// </summary>
-        [JsonProperty("OriginalConfValue")]
+        [Newtonsoft.Json.JsonProperty("OriginalConfValue")]
         public string OriginalConfValue{ get; set; }
 
 

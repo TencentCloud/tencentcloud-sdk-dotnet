@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NativeGatewayServerGroup : AbstractModel
+    public class NativeGatewayServerGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云原生网关分组唯一id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 分组名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 节点规格、节点数信息
         /// </summary>
-        [JsonProperty("NodeConfig")]
+        [Newtonsoft.Json.JsonProperty("NodeConfig")]
         public CloudNativeAPIGatewayNodeConfig NodeConfig{ get; set; }
 
         /// <summary>
         /// 网关分组状态。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -65,61 +63,61 @@ namespace TencentCloud.Tse.V20201207.Models
         /// 0：否。
         /// 1：是。
         /// </summary>
-        [JsonProperty("IsFirstGroup")]
+        [Newtonsoft.Json.JsonProperty("IsFirstGroup")]
         public long? IsFirstGroup{ get; set; }
 
         /// <summary>
         /// 关联策略信息
         /// </summary>
-        [JsonProperty("BindingStrategy")]
+        [Newtonsoft.Json.JsonProperty("BindingStrategy")]
         public CloudNativeAPIGatewayStrategy BindingStrategy{ get; set; }
 
         /// <summary>
         /// 网关实例 id
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 带宽
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string SubnetIds{ get; set; }
 
         /// <summary>
         /// 分组默认权重
         /// </summary>
-        [JsonProperty("DefaultWeight")]
+        [Newtonsoft.Json.JsonProperty("DefaultWeight")]
         public long? DefaultWeight{ get; set; }
 
         /// <summary>
         /// 弹性节点
         /// </summary>
-        [JsonProperty("ElasticNumber")]
+        [Newtonsoft.Json.JsonProperty("ElasticNumber")]
         public ulong? ElasticNumber{ get; set; }
 
         /// <summary>
         /// 是否支持TOA
         /// </summary>
-        [JsonProperty("SupportTOA")]
+        [Newtonsoft.Json.JsonProperty("SupportTOA")]
         public bool? SupportTOA{ get; set; }
 
         /// <summary>
         /// 是否支持IPV6
         /// </summary>
-        [JsonProperty("SupportIPV6")]
+        [Newtonsoft.Json.JsonProperty("SupportIPV6")]
         public bool? SupportIPV6{ get; set; }
 
 

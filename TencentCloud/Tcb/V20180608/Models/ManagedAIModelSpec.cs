@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagedAIModelSpec : AbstractModel
+    public class ManagedAIModelSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>最大输入 Token</p>
         /// </summary>
-        [JsonProperty("MaxInputToken")]
+        [Newtonsoft.Json.JsonProperty("MaxInputToken")]
         public string MaxInputToken{ get; set; }
 
         /// <summary>
         /// <p>最大输出 Token</p>
         /// </summary>
-        [JsonProperty("MaxOutputToken")]
+        [Newtonsoft.Json.JsonProperty("MaxOutputToken")]
         public string MaxOutputToken{ get; set; }
 
         /// <summary>
         /// <p>上下文长度</p>
         /// </summary>
-        [JsonProperty("ContextLength")]
+        [Newtonsoft.Json.JsonProperty("ContextLength")]
         public string ContextLength{ get; set; }
 
 

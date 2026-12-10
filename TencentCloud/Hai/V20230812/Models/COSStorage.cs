@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class COSStorage : AbstractModel
+    public class COSStorage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cos桶uri
         /// </summary>
-        [JsonProperty("URI")]
+        [Newtonsoft.Json.JsonProperty("URI")]
         public string URI{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetAttackTopInfo : AbstractModel
+    public class NetAttackTopInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络攻击主机维度top统计数据
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public TopInfo[] Agent{ get; set; }
 
         /// <summary>
         /// 网络攻击ip来源维度top统计数据
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public TopInfo[] SrcIp{ get; set; }
 
         /// <summary>
         /// 网络攻击目标端口维度top统计数据
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public TopInfo[] DstPort{ get; set; }
 
         /// <summary>
         /// 网络攻击漏洞维度top统计数据
         /// </summary>
-        [JsonProperty("Vul")]
+        [Newtonsoft.Json.JsonProperty("Vul")]
         public TopInfo[] Vul{ get; set; }
 
 

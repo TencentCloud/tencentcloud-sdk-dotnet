@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlertChannel : AbstractModel
+    public class AlertChannel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通知模板ID
         /// </summary>
-        [JsonProperty("NoticeId")]
+        [Newtonsoft.Json.JsonProperty("NoticeId")]
         public string NoticeId{ get; set; }
 
         /// <summary>
         /// AMP consumer ID
         /// </summary>
-        [JsonProperty("AMPConsumerId")]
+        [Newtonsoft.Json.JsonProperty("AMPConsumerId")]
         public string AMPConsumerId{ get; set; }
 
 

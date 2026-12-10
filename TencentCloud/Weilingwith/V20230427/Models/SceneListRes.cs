@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SceneListRes : AbstractModel
+    public class SceneListRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景列表
         /// </summary>
-        [JsonProperty("SceneList")]
+        [Newtonsoft.Json.JsonProperty("SceneList")]
         public SceneInfo[] SceneList{ get; set; }
 
 

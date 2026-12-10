@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWForwardDesensitizeConfig : AbstractModel
+    public class AIGWForwardDesensitizeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>转发脱敏配置总开关</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>内置规则类型：Phone、IdCard、BankCard、Email、IP、Name</p>
         /// </summary>
-        [JsonProperty("PredefinedRuleTypes")]
+        [Newtonsoft.Json.JsonProperty("PredefinedRuleTypes")]
         public string[] PredefinedRuleTypes{ get; set; }
 
         /// <summary>
         /// <p>自定义规则，最多 20 条</p>
         /// </summary>
-        [JsonProperty("CustomRules")]
+        [Newtonsoft.Json.JsonProperty("CustomRules")]
         public AIGWCustomDesensitizeRule[] CustomRules{ get; set; }
 
         /// <summary>
         /// <p>内置规则占位符格式，最长 32；为空时默认 [{type}]</p>
         /// </summary>
-        [JsonProperty("PlaceholderFormat")]
+        [Newtonsoft.Json.JsonProperty("PlaceholderFormat")]
         public string PlaceholderFormat{ get; set; }
 
         /// <summary>
         /// <p>脱敏失败处理：Reject（拒绝请求）或 Skip（跳过脱敏并转发）</p>
         /// </summary>
-        [JsonProperty("OnFailure")]
+        [Newtonsoft.Json.JsonProperty("OnFailure")]
         public string OnFailure{ get; set; }
 
 

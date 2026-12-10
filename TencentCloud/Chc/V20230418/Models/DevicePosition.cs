@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DevicePosition : AbstractModel
+    public class DevicePosition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备SN
         /// </summary>
-        [JsonProperty("Sn")]
+        [Newtonsoft.Json.JsonProperty("Sn")]
         public string Sn{ get; set; }
 
         /// <summary>
         /// 机架名称
         /// </summary>
-        [JsonProperty("RackName")]
+        [Newtonsoft.Json.JsonProperty("RackName")]
         public string RackName{ get; set; }
 
         /// <summary>
         /// 机房管理单元ID
         /// </summary>
-        [JsonProperty("IdcUnitId")]
+        [Newtonsoft.Json.JsonProperty("IdcUnitId")]
         public ulong? IdcUnitId{ get; set; }
 
         /// <summary>
         /// 机房名称
         /// </summary>
-        [JsonProperty("IdcName")]
+        [Newtonsoft.Json.JsonProperty("IdcName")]
         public string IdcName{ get; set; }
 
         /// <summary>
         /// 机房管理单元名称
         /// </summary>
-        [JsonProperty("IdcUnitName")]
+        [Newtonsoft.Json.JsonProperty("IdcUnitName")]
         public string IdcUnitName{ get; set; }
 
         /// <summary>
         /// 设备固资。只有服务器设备才需要这个值
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 机位编号，只有服务器设备才需要传这个值
         /// </summary>
-        [JsonProperty("PositionCode")]
+        [Newtonsoft.Json.JsonProperty("PositionCode")]
         public ulong? PositionCode{ get; set; }
 
         /// <summary>
         /// server 代表服务器，netDevice 代表网络设备
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
 

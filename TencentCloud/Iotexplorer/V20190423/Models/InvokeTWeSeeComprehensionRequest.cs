@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvokeTWeSeeComprehensionRequest : AbstractModel
+    public class InvokeTWeSeeComprehensionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入视频 / 图片的 URL</p>
         /// </summary>
-        [JsonProperty("InputURL")]
+        [Newtonsoft.Json.JsonProperty("InputURL")]
         public string InputURL{ get; set; }
 
         /// <summary>
         /// <p>算法类型。可选值：</p><ul><li><code>VID_COMP</code>：视频理解</li><li><code>IMG_COMP</code>：图片理解</li></ul>
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// <p>任务元数据</p>
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public SeeTaskMetadata Metadata{ get; set; }
 
         /// <summary>
         /// <p>视觉理解配置项</p>
         /// </summary>
-        [JsonProperty("ComprehensionConfig")]
+        [Newtonsoft.Json.JsonProperty("ComprehensionConfig")]
         public SeeComprehensionConfig ComprehensionConfig{ get; set; }
 
         /// <summary>
         /// <p>等待结果的超时时间（单位：秒）。填 0 表示无需等待结果。最大超时时长 25 秒，默认超时时长 20 秒。</p>
         /// </summary>
-        [JsonProperty("WaitResultTimeout")]
+        [Newtonsoft.Json.JsonProperty("WaitResultTimeout")]
         public long? WaitResultTimeout{ get; set; }
 
         /// <summary>
         /// <p>需额外等待结果的字段列表</p><p>枚举值：</p><ul><li>FaceRecognitionResult： 等待人脸检测结果（仅当 ComprehensionConfig.EnableFaceDetection = true 时有效）</li></ul><p>接口固定会等待视觉理解结果，可选增加等待人脸检测结果</p>
         /// </summary>
-        [JsonProperty("WaitResultFields")]
+        [Newtonsoft.Json.JsonProperty("WaitResultFields")]
         public string[] WaitResultFields{ get; set; }
 
         /// <summary>
         /// <p>回调目标 ID</p>
         /// </summary>
-        [JsonProperty("CallbackId")]
+        [Newtonsoft.Json.JsonProperty("CallbackId")]
         public string CallbackId{ get; set; }
 
 

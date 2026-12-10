@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayEnterprise : AbstractModel
+    public class DisplayEnterprise : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主键Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 公共字段
         /// </summary>
-        [JsonProperty("DisplayToolCommon")]
+        [Newtonsoft.Json.JsonProperty("DisplayToolCommon")]
         public DisplayToolCommon DisplayToolCommon{ get; set; }
 
         /// <summary>
         /// 子公司上级
         /// </summary>
-        [JsonProperty("ParentEnterpriseUid")]
+        [Newtonsoft.Json.JsonProperty("ParentEnterpriseUid")]
         public string ParentEnterpriseUid{ get; set; }
 
         /// <summary>
         /// 企业名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 公司简称
         /// </summary>
-        [JsonProperty("Abbreviation")]
+        [Newtonsoft.Json.JsonProperty("Abbreviation")]
         public string Abbreviation{ get; set; }
 
         /// <summary>
         /// 统一社会信用代码
         /// </summary>
-        [JsonProperty("CreditCode")]
+        [Newtonsoft.Json.JsonProperty("CreditCode")]
         public string CreditCode{ get; set; }
 
         /// <summary>
         /// 企业状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 注册资本
         /// </summary>
-        [JsonProperty("RegisteredCapital")]
+        [Newtonsoft.Json.JsonProperty("RegisteredCapital")]
         public string RegisteredCapital{ get; set; }
 
         /// <summary>
         /// 持股比例
         /// </summary>
-        [JsonProperty("ShareholdingRatio")]
+        [Newtonsoft.Json.JsonProperty("ShareholdingRatio")]
         public string ShareholdingRatio{ get; set; }
 
         /// <summary>
         /// 法人代表
         /// </summary>
-        [JsonProperty("LegalPerson")]
+        [Newtonsoft.Json.JsonProperty("LegalPerson")]
         public string LegalPerson{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 行业类型
         /// </summary>
-        [JsonProperty("Industry")]
+        [Newtonsoft.Json.JsonProperty("Industry")]
         public string Industry{ get; set; }
 
         /// <summary>
         /// 子公司唯一uid
         /// </summary>
-        [JsonProperty("EnterpriseUid")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseUid")]
         public string EnterpriseUid{ get; set; }
 
         /// <summary>
         /// 主域名数量
         /// </summary>
-        [JsonProperty("DomainCount")]
+        [Newtonsoft.Json.JsonProperty("DomainCount")]
         public long? DomainCount{ get; set; }
 
         /// <summary>
         /// 子域名数量
         /// </summary>
-        [JsonProperty("SubDomainCount")]
+        [Newtonsoft.Json.JsonProperty("SubDomainCount")]
         public long? SubDomainCount{ get; set; }
 
         /// <summary>
         /// 网站数量
         /// </summary>
-        [JsonProperty("HttpCount")]
+        [Newtonsoft.Json.JsonProperty("HttpCount")]
         public long? HttpCount{ get; set; }
 
         /// <summary>
         /// 漏洞数量
         /// </summary>
-        [JsonProperty("VulCount")]
+        [Newtonsoft.Json.JsonProperty("VulCount")]
         public long? VulCount{ get; set; }
 
 

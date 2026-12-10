@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrationTaskItem : AbstractModel
+    public class MigrationTaskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 0 - 未指定（存量）
         /// 1 - 元数据导入
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 主题总数
         /// </summary>
-        [JsonProperty("TopicNum")]
+        [Newtonsoft.Json.JsonProperty("TopicNum")]
         public long? TopicNum{ get; set; }
 
         /// <summary>
         /// 消费组总数
         /// </summary>
-        [JsonProperty("GroupNum")]
+        [Newtonsoft.Json.JsonProperty("GroupNum")]
         public long? GroupNum{ get; set; }
 
         /// <summary>
         /// 任务状态： 0，迁移中 1，迁移成功 2，迁移完成，只有部分数据完成迁移
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulDefenceSetting : AbstractModel
+    public class VulDefenceSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
@@ -36,14 +34,14 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 1自定义策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public ulong? StrategyType{ get; set; }
 
         /// <summary>
         /// 威胁等级
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThreatLevel")]
+        [Newtonsoft.Json.JsonProperty("ThreatLevel")]
         public ulong? ThreatLevel{ get; set; }
 
         /// <summary>
@@ -51,35 +49,35 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 0自选主机
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// 支持的漏洞个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportVulNum")]
+        [Newtonsoft.Json.JsonProperty("SupportVulNum")]
         public ulong? SupportVulNum{ get; set; }
 
         /// <summary>
         /// 0 关闭 1 开启
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// 用户appid
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 用户MemberId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
         /// <summary>
@@ -88,21 +86,21 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 1防御
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StrategyAction")]
+        [Newtonsoft.Json.JsonProperty("StrategyAction")]
         public ulong? StrategyAction{ get; set; }
 
         /// <summary>
         /// 用户uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 用户昵称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
@@ -111,21 +109,21 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 1攻击检测
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefenceType")]
+        [Newtonsoft.Json.JsonProperty("DefenceType")]
         public ulong? DefenceType{ get; set; }
 
         /// <summary>
         /// 自选主机数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceNum")]
+        [Newtonsoft.Json.JsonProperty("InstanceNum")]
         public ulong? InstanceNum{ get; set; }
 
         /// <summary>
         /// 策略id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }
 
 

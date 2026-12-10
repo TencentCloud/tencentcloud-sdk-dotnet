@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCorpTagRequest : AbstractModel
+    public class CreateCorpTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

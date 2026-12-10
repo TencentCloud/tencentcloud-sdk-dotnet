@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStorageServiceRequest : AbstractModel
+    public class DescribeStorageServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云存服务ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 是否返回已结束的订单信息(已过期/已退订/已转移)
         /// </summary>
-        [JsonProperty("GetFinishedOrder")]
+        [Newtonsoft.Json.JsonProperty("GetFinishedOrder")]
         public bool? GetFinishedOrder{ get; set; }
 
 

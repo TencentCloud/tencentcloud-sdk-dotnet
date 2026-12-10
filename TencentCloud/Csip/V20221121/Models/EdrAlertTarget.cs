@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdrAlertTarget : AbstractModel
+    public class EdrAlertTarget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警主键ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>告警所属账号ID（跨账号，前端必传）</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>告警唯一标识</p>
         /// </summary>
-        [JsonProperty("AlertId")]
+        [Newtonsoft.Json.JsonProperty("AlertId")]
         public string AlertId{ get; set; }
 
         /// <summary>
         /// <p>主机UUID（可选，由列表带回透传）</p>
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// <p>实例ID（可选，由列表带回透传，用于安全中心标签富化）</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>告警子类型</p>
         /// </summary>
-        [JsonProperty("AlertSubType")]
+        [Newtonsoft.Json.JsonProperty("AlertSubType")]
         public string AlertSubType{ get; set; }
 
 

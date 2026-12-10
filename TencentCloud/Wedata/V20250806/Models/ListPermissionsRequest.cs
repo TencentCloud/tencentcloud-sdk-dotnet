@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListPermissionsRequest : AbstractModel
+    public class ListPermissionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,25 +31,25 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - Schema，取catalogName.SchemaName
         /// - Table，取catalogName.SchemaName.TableName
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public PrivilegeResource Resource{ get; set; }
 
         /// <summary>
         /// 过滤条件(此参数还未支持)
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public SecurityFilter[] Filters{ get; set; }
 
         /// <summary>
         /// 排序字段(此参数还未支持)
         /// </summary>
-        [JsonProperty("OrderFields")]
+        [Newtonsoft.Json.JsonProperty("OrderFields")]
         public OrderField[] OrderFields{ get; set; }
 
         /// <summary>
         /// 页参数(此参数还未支持)
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public Page Page{ get; set; }
 
 

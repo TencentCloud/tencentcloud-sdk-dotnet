@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeStatItem : AbstractModel
+    public class SeeStatItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>时间</p>
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// <p>任务数量</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// <p>基础能力后付费用量</p>
         /// </summary>
-        [JsonProperty("CostBasic")]
+        [Newtonsoft.Json.JsonProperty("CostBasic")]
         public long? CostBasic{ get; set; }
 
         /// <summary>
         /// <p>高级能力后付费用量</p>
         /// </summary>
-        [JsonProperty("CostAdvanced")]
+        [Newtonsoft.Json.JsonProperty("CostAdvanced")]
         public long? CostAdvanced{ get; set; }
 
         /// <summary>
         /// <p>预付费额度用量</p>
         /// </summary>
-        [JsonProperty("CostCredits")]
+        [Newtonsoft.Json.JsonProperty("CostCredits")]
         public float? CostCredits{ get; set; }
 
 

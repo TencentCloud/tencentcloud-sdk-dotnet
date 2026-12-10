@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityInspectTimeSpotCheck : AbstractModel
+    public class QualityInspectTimeSpotCheck : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>每次循环检测的时长。</p><p>取值范围：[10, 86400]</p><p>单位：秒。</p>
         /// </summary>
-        [JsonProperty("CheckDuration")]
+        [Newtonsoft.Json.JsonProperty("CheckDuration")]
         public long? CheckDuration{ get; set; }
 
         /// <summary>
         /// <p>抽检间隔，表示在一次检测结束后，等待多长时间后，再次检测</p><p>取值范围：[10, 3600]</p><p>单位：秒。</p>
         /// </summary>
-        [JsonProperty("CheckInterval")]
+        [Newtonsoft.Json.JsonProperty("CheckInterval")]
         public long? CheckInterval{ get; set; }
 
         /// <summary>
         /// <p>片头跳过时长。</p><p>取值范围：[1, 1800]</p><p>单位：秒。</p>
         /// </summary>
-        [JsonProperty("SkipDuration")]
+        [Newtonsoft.Json.JsonProperty("SkipDuration")]
         public long? SkipDuration{ get; set; }
 
         /// <summary>
         /// <p>循环次数。</p><p>取值范围：[0, 1000]</p>
         /// </summary>
-        [JsonProperty("CirclesNumber")]
+        [Newtonsoft.Json.JsonProperty("CirclesNumber")]
         public long? CirclesNumber{ get; set; }
 
 

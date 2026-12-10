@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoreInfo : AbstractModel
+    public class CoreInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间戳(毫秒)数组
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long?[] Timestamp{ get; set; }
 
         /// <summary>
         /// core 用量
         /// </summary>
-        [JsonProperty("CoreUsage")]
+        [Newtonsoft.Json.JsonProperty("CoreUsage")]
         public long?[] CoreUsage{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBotUCBRuleRsp : AbstractModel
+    public class DescribeBotUCBRuleRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则列表
         /// </summary>
-        [JsonProperty("Res")]
+        [Newtonsoft.Json.JsonProperty("Res")]
         public InOutputBotUCBRule[] Res{ get; set; }
 
         /// <summary>
         /// 规则总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

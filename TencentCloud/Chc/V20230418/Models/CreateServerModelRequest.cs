@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateServerModelRequest : AbstractModel
+    public class CreateServerModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备型号详情
         /// </summary>
-        [JsonProperty("ModelDetail")]
+        [Newtonsoft.Json.JsonProperty("ModelDetail")]
         public ServerModel ModelDetail{ get; set; }
 
 

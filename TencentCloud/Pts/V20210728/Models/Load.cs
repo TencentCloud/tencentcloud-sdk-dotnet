@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Load : AbstractModel
+    public class Load : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 施压配置
         /// </summary>
-        [JsonProperty("LoadSpec")]
+        [Newtonsoft.Json.JsonProperty("LoadSpec")]
         public LoadSpec LoadSpec{ get; set; }
 
         /// <summary>
         /// 压力来源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcLoadDistribution")]
+        [Newtonsoft.Json.JsonProperty("VpcLoadDistribution")]
         public VpcLoadDistribution VpcLoadDistribution{ get; set; }
 
         /// <summary>
         /// 多地域压力分布
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GeoRegionsLoadDistribution")]
+        [Newtonsoft.Json.JsonProperty("GeoRegionsLoadDistribution")]
         public GeoRegionsLoadItem[] GeoRegionsLoadDistribution{ get; set; }
 
 

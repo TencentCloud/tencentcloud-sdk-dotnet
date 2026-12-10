@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTWeSeeCallbackRequest : AbstractModel
+    public class ModifyTWeSeeCallbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>回调目标 ID</p>
         /// </summary>
-        [JsonProperty("CallbackId")]
+        [Newtonsoft.Json.JsonProperty("CallbackId")]
         public string CallbackId{ get; set; }
 
         /// <summary>
         /// <p>回调类型</p><p>枚举值：</p><ul><li>none： 不回调</li><li>http： HTTP 回调</li><li>ckafka： 投递 CKafka Topic</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>回调 URL，需要可访问并通过 Echo 校验</p>
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// <p>回调签名 token，最大长度 128</p>
         /// </summary>
-        [JsonProperty("CallbackToken")]
+        [Newtonsoft.Json.JsonProperty("CallbackToken")]
         public string CallbackToken{ get; set; }
 
         /// <summary>
         /// <p>回调 CKafka 配置</p>
         /// </summary>
-        [JsonProperty("CallbackCKafka")]
+        [Newtonsoft.Json.JsonProperty("CallbackCKafka")]
         public SeeCallbackCKafkaConfig CallbackCKafka{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySandboxLLMAuditRuleRequest : AbstractModel
+    public class ModifySandboxLLMAuditRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则 ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 入参限制：长度 1-128
         /// 默认值：不传则不修改
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -48,21 +46,21 @@ namespace TencentCloud.Csip.V20221121.Models
         /// CRITICAL：严重
         /// 默认值：不传则不修改
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 引用的 LLM 审计系统规则 ID 列表（字符串）
         /// 入参限制：不传表示不修改；传值则覆盖全量，长度 1-1000；单个元素长度 1-128
         /// </summary>
-        [JsonProperty("SystemRuleIDList")]
+        [Newtonsoft.Json.JsonProperty("SystemRuleIDList")]
         public string[] SystemRuleIDList{ get; set; }
 
         /// <summary>
         /// 生效范围
         /// 默认值：不传则不修改
         /// </summary>
-        [JsonProperty("EffectScope")]
+        [Newtonsoft.Json.JsonProperty("EffectScope")]
         public TrafficSandboxEffectScope EffectScope{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// MONITOR：告警
         /// 默认值：不传则不修改
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// OFF：禁用
         /// 默认值：不传则不修改
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Docker : AbstractModel
+    public class Docker : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 容器镜像地址
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// 容器运行参数
         /// </summary>
-        [JsonProperty("RunArgs")]
+        [Newtonsoft.Json.JsonProperty("RunArgs")]
         public string[] RunArgs{ get; set; }
 
 

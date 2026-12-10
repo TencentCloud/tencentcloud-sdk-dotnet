@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAssetSortingReportTaskRequest : AbstractModel
+    public class CreateAssetSortingReportTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// dspa实例id
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 识别模板id
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public ulong? ComplianceId{ get; set; }
 
         /// <summary>
         /// 选中资产列表
         /// </summary>
-        [JsonProperty("AssetList")]
+        [Newtonsoft.Json.JsonProperty("AssetList")]
         public AssetList[] AssetList{ get; set; }
 
 

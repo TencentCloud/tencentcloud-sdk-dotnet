@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVulsReportResponse : AbstractModel
+    public class CreateVulsReportResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 报告下载地址
         /// </summary>
-        [JsonProperty("ReportFileUrl")]
+        [Newtonsoft.Json.JsonProperty("ReportFileUrl")]
         public string ReportFileUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

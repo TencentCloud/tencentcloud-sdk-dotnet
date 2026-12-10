@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCCCSkillGroupRequest : AbstractModel
+    public class UpdateCCCSkillGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 技能组ID
         /// </summary>
-        [JsonProperty("SkillGroupID")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupID")]
         public long? SkillGroupID{ get; set; }
 
         /// <summary>
         /// 修改后的技能组名字
         /// </summary>
-        [JsonProperty("SkillGroupName")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupName")]
         public string SkillGroupName{ get; set; }
 
         /// <summary>
         /// 修改后的最大并发数,同振最大为2
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public long? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// true同振，false顺振
         /// </summary>
-        [JsonProperty("RingAll")]
+        [Newtonsoft.Json.JsonProperty("RingAll")]
         public bool? RingAll{ get; set; }
 
 

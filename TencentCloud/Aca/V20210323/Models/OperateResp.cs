@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperateResp : AbstractModel
+    public class OperateResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作结果
         /// </summary>
-        [JsonProperty("Dummy")]
+        [Newtonsoft.Json.JsonProperty("Dummy")]
         public bool? Dummy{ get; set; }
 
 

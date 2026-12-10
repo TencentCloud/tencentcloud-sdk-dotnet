@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkCustomPolicy : AbstractModel
+    public class NetworkCustomPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络策略方向，分为FROM和TO
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// 网络策略策略端口
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public NetworkPorts[] Ports{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 
         /// 待开启：unPublishEdit
         /// </summary>
-        [JsonProperty("Peer")]
+        [Newtonsoft.Json.JsonProperty("Peer")]
         public NetworkPeer[] Peer{ get; set; }
 
 

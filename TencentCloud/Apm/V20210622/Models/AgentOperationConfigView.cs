@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentOperationConfigView : AbstractModel
+    public class AgentOperationConfigView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前接口配置是否开启了接口白名单配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetentionValid")]
+        [Newtonsoft.Json.JsonProperty("RetentionValid")]
         public bool? RetentionValid{ get; set; }
 
         /// <summary>
         /// RetentionValid为false时生效，接口配置中的黑名单配置，配置中的接口不采集
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IgnoreOperation")]
+        [Newtonsoft.Json.JsonProperty("IgnoreOperation")]
         public string IgnoreOperation{ get; set; }
 
         /// <summary>
         /// RetentionValid为true时生效，接口配置中的白名单配置，仅采集配置中的接口
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetentionOperation")]
+        [Newtonsoft.Json.JsonProperty("RetentionOperation")]
         public string RetentionOperation{ get; set; }
 
 

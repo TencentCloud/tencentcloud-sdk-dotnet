@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateJobRequest : AbstractModel
+    public class TerminateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作业ID；JobId详见[作业列表](https://cloud.tencent.com/document/product/599/15909)
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaTrackItem : AbstractModel
+    public class MediaTrackItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,35 +30,35 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Transition：转场。</li>
         /// <li>Empty：空白片段。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 视频片段，当 Type = Video 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoItem")]
+        [Newtonsoft.Json.JsonProperty("VideoItem")]
         public VideoTrackItem VideoItem{ get; set; }
 
         /// <summary>
         /// 音频片段，当 Type = Audio 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioItem")]
+        [Newtonsoft.Json.JsonProperty("AudioItem")]
         public AudioTrackItem AudioItem{ get; set; }
 
         /// <summary>
         /// 贴图片段，当 Type = Sticker 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StickerItem")]
+        [Newtonsoft.Json.JsonProperty("StickerItem")]
         public StickerTrackItem StickerItem{ get; set; }
 
         /// <summary>
         /// 转场，当 Type = Transition 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TransitionItem")]
+        [Newtonsoft.Json.JsonProperty("TransitionItem")]
         public MediaTransitionItem TransitionItem{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>使用 EmptyTrackItem 进行占位，来定位某个Item。</li>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EmptyItem")]
+        [Newtonsoft.Json.JsonProperty("EmptyItem")]
         public EmptyTrackItem EmptyItem{ get; set; }
 
 

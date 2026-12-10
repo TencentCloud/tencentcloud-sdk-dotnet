@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChcDeployExtraConfig : AbstractModel
+    public class ChcDeployExtraConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>MiniOS类型。是使用腾讯云的MiniOS，还是客户私有的MiniOS。</p><p>枚举值：</p><ul><li>public： 腾讯云的MiniOS。</li><li>private： 客户私有的MiniOS。</li></ul>
         /// </summary>
-        [JsonProperty("MiniOsType")]
+        [Newtonsoft.Json.JsonProperty("MiniOsType")]
         public string MiniOsType{ get; set; }
 
         /// <summary>
         /// <p>服务器的架构和启动方式。</p><p>枚举值：</p><ul><li>x86_legacy： X86架构、Legacy启动模式。</li><li>x86_uefi： X86架构、UEFI启动模式。</li><li>arm_uefi： ARM架构，UEFI启动模式。</li></ul>
         /// </summary>
-        [JsonProperty("BootType")]
+        [Newtonsoft.Json.JsonProperty("BootType")]
         public string BootType{ get; set; }
 
         /// <summary>
         /// <p>PXE使用的引导文件。默认为pxelinux.0。</p>
         /// </summary>
-        [JsonProperty("BootFile")]
+        [Newtonsoft.Json.JsonProperty("BootFile")]
         public string BootFile{ get; set; }
 
         /// <summary>
         /// <p>TFTP服务器的IP地址。</p>
         /// </summary>
-        [JsonProperty("NextServerAddress")]
+        [Newtonsoft.Json.JsonProperty("NextServerAddress")]
         public string NextServerAddress{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeviceGroupRequest : AbstractModel
+    public class CreateDeviceGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产组名，最大长度32字符
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 资产组所属部门ID，如：1.2.3
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
 

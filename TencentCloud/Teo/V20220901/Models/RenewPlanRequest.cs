@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewPlanRequest : AbstractModel
+    public class RenewPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 套餐 ID，形如 edgeone-2unuvzjmmn2q。
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// 续费套餐的时长，单位：月，取值有：1，2，3，4，5，6，7，8，9，10，11，12，24，36。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 是否自动使用代金券，取值有：<li> true：是；</li><li> false：否。</li>不填写使用默认值 false。
         /// </summary>
-        [JsonProperty("AutoUseVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoUseVoucher")]
         public string AutoUseVoucher{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bma.V20221115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBPFakeAPPListRequest : AbstractModel
+    public class CreateBPFakeAPPListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量模板
         /// </summary>
-        [JsonProperty("FakeAPPs")]
+        [Newtonsoft.Json.JsonProperty("FakeAPPs")]
         public string FakeAPPs{ get; set; }
 
 

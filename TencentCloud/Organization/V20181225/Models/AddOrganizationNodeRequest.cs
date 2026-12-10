@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20181225.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddOrganizationNodeRequest : AbstractModel
+    public class AddOrganizationNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 父组织单元ID
         /// </summary>
-        [JsonProperty("ParentNodeId")]
+        [Newtonsoft.Json.JsonProperty("ParentNodeId")]
         public ulong? ParentNodeId{ get; set; }
 
         /// <summary>
         /// 组织单元名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

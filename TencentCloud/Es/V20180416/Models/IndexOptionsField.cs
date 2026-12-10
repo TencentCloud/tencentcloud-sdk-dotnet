@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndexOptionsField : AbstractModel
+    public class IndexOptionsField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>过期时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireMaxAge")]
+        [Newtonsoft.Json.JsonProperty("ExpireMaxAge")]
         public string ExpireMaxAge{ get; set; }
 
         /// <summary>
         /// <p>过期大小</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireMaxSize")]
+        [Newtonsoft.Json.JsonProperty("ExpireMaxSize")]
         public string ExpireMaxSize{ get; set; }
 
         /// <summary>
         /// <p>滚动周期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RolloverMaxAge")]
+        [Newtonsoft.Json.JsonProperty("RolloverMaxAge")]
         public string RolloverMaxAge{ get; set; }
 
         /// <summary>
         /// <p>是否开启动态滚动</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RolloverDynamic")]
+        [Newtonsoft.Json.JsonProperty("RolloverDynamic")]
         public string RolloverDynamic{ get; set; }
 
         /// <summary>
         /// <p>是否开启动态分片</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShardNumDynamic")]
+        [Newtonsoft.Json.JsonProperty("ShardNumDynamic")]
         public string ShardNumDynamic{ get; set; }
 
         /// <summary>
         /// <p>时间分区字段</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimestampField")]
+        [Newtonsoft.Json.JsonProperty("TimestampField")]
         public string TimestampField{ get; set; }
 
         /// <summary>
         /// <p>写入模式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WriteMode")]
+        [Newtonsoft.Json.JsonProperty("WriteMode")]
         public string WriteMode{ get; set; }
 
         /// <summary>
         /// <p>是否开启完全卸载</p><p>枚举值：</p><ul><li>true： 开启完全卸载</li><li>false： 关闭完全卸载</li></ul>
         /// </summary>
-        [JsonProperty("FullOffloadedEnable")]
+        [Newtonsoft.Json.JsonProperty("FullOffloadedEnable")]
         public string FullOffloadedEnable{ get; set; }
 
         /// <summary>
         /// <p>完全卸载生命周期</p>
         /// </summary>
-        [JsonProperty("FullOffloadedMaxAge")]
+        [Newtonsoft.Json.JsonProperty("FullOffloadedMaxAge")]
         public string FullOffloadedMaxAge{ get; set; }
 
         /// <summary>
         /// <p>完全卸载后备索引取回后生命周期</p>
         /// </summary>
-        [JsonProperty("FullOffloadedRetrieveMaxAge")]
+        [Newtonsoft.Json.JsonProperty("FullOffloadedRetrieveMaxAge")]
         public string FullOffloadedRetrieveMaxAge{ get; set; }
 
 

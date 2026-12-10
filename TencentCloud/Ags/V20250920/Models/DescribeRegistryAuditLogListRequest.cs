@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRegistryAuditLogListRequest : AbstractModel
+    public class DescribeRegistryAuditLogListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>父 Registry ID。</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// <p>Record ID。</p>
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// <p>Version ID；仅过滤 Version 维度动作，可选。</p>
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// <p>Action 精确过滤（如 <code>record.version.create</code>），可选。</p>
         /// </summary>
-        [JsonProperty("ActionFilter")]
+        [Newtonsoft.Json.JsonProperty("ActionFilter")]
         public string ActionFilter{ get; set; }
 
         /// <summary>
         /// <p>发起者过滤（主账号 UIN 或子账号 UIN），可选。</p>
         /// </summary>
-        [JsonProperty("Actor")]
+        [Newtonsoft.Json.JsonProperty("Actor")]
         public string Actor{ get; set; }
 
         /// <summary>
         /// <p>起始时间；ISO 8601，可选。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间；ISO 8601，可选。</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>分页起始偏移，默认 0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>分页条数，默认 20，最大 100。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

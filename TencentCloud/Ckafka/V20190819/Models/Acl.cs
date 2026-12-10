@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Acl : AbstractModel
+    public class Acl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Acl资源类型，（0:UNKNOWN，1:ANY，2:TOPIC，3:GROUP，4:CLUSTER，5:TRANSACTIONAL_ID）当前只有TOPIC，
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public long? ResourceType{ get; set; }
 
         /// <summary>
         /// 资源名称，和resourceType相关如当resourceType为TOPIC时，则该字段表示topic名称，当resourceType为GROUP时，该字段表示group名称
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 用户列表，默认为User:*，表示任何user都可以访问，当前用户只能是用户列表中包含的用户
         /// </summary>
-        [JsonProperty("Principal")]
+        [Newtonsoft.Json.JsonProperty("Principal")]
         public string Principal{ get; set; }
 
         /// <summary>
         /// 默认\*,表示任何host都可以访问，当前ckafka不支持host为\*，但是后面开源kafka的产品化会直接支持
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Acl操作方式(0:UNKNOWN，1:ANY，2:ALL，3:READ，4:WRITE，5:CREATE，6:DELETE，7:ALTER，8:DESCRIBE，9:CLUSTER_ACTION，10:DESCRIBE_CONFIGS，11:ALTER_CONFIGS，12:IDEMPOTEN_WRITE)
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public long? Operation{ get; set; }
 
         /// <summary>
         /// 权限类型(0:UNKNOWN，1:ANY，2:DENY，3:ALLOW)
         /// </summary>
-        [JsonProperty("PermissionType")]
+        [Newtonsoft.Json.JsonProperty("PermissionType")]
         public long? PermissionType{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceInstancesRequest : AbstractModel
+    public class DescribeResourceInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支持CreateTime、ExpireTime、AppName、AppPkgName、BindValue、IsBind过滤
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 数量限制，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 资源类别id数组，13624：加固专业版，12750：企业版。空数组表示返回全部资源。
         /// </summary>
-        [JsonProperty("Pids")]
+        [Newtonsoft.Json.JsonProperty("Pids")]
         public ulong?[] Pids{ get; set; }
 
         /// <summary>
         /// 按某个字段排序，目前支持CreateTime、ExpireTime其中的一个排序。
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 升序（asc）还是降序（desc），默认：desc。
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
 

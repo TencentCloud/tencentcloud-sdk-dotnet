@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifecyclePolicy : AbstractModel
+    public class LifecyclePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>生命周期管理策略创建的时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>生命周期管理策略ID</p>
         /// </summary>
-        [JsonProperty("LifecyclePolicyID")]
+        [Newtonsoft.Json.JsonProperty("LifecyclePolicyID")]
         public string LifecyclePolicyID{ get; set; }
 
         /// <summary>
         /// <p>生命周期管理策略名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LifecyclePolicyName")]
+        [Newtonsoft.Json.JsonProperty("LifecyclePolicyName")]
         public string LifecyclePolicyName{ get; set; }
 
         /// <summary>
         /// <p>生命周期管理策略关联的管理规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LifecycleRules")]
+        [Newtonsoft.Json.JsonProperty("LifecycleRules")]
         public LifecycleRule[] LifecycleRules{ get; set; }
 
         /// <summary>
         /// <p>生命周期管理策略关联目录的绝对路径列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public PathInfo[] Paths{ get; set; }
 
 

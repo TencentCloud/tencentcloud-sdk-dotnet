@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Blueprint : AbstractModel
+    public class Blueprint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像 ID  ，是 Blueprint 的唯一标识。
         /// </summary>
-        [JsonProperty("BlueprintId")]
+        [Newtonsoft.Json.JsonProperty("BlueprintId")]
         public string BlueprintId{ get; set; }
 
         /// <summary>
         /// 镜像对外展示标题。
         /// </summary>
-        [JsonProperty("DisplayTitle")]
+        [Newtonsoft.Json.JsonProperty("DisplayTitle")]
         public string DisplayTitle{ get; set; }
 
         /// <summary>
         /// 镜像对外展示版本。
         /// </summary>
-        [JsonProperty("DisplayVersion")]
+        [Newtonsoft.Json.JsonProperty("DisplayVersion")]
         public string DisplayVersion{ get; set; }
 
         /// <summary>
         /// 镜像描述信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 操作系统名称。
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// 操作系统平台。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 操作系统平台类型，如 LINUX_UNIX、WINDOWS。
         /// </summary>
-        [JsonProperty("PlatformType")]
+        [Newtonsoft.Json.JsonProperty("PlatformType")]
         public string PlatformType{ get; set; }
 
         /// <summary>
         /// 镜像类型，如 APP_OS（应用镜像）, PURE_OS（系统镜像）, DOCKER（容器）, PRIVATE（私有镜像）, SHARED（共享镜像）, GAME_PORTAL（游戏专区镜像）。
         /// </summary>
-        [JsonProperty("BlueprintType")]
+        [Newtonsoft.Json.JsonProperty("BlueprintType")]
         public string BlueprintType{ get; set; }
 
         /// <summary>
         /// 镜像图片 URL。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 镜像所需系统盘大小，单位 GB。
         /// </summary>
-        [JsonProperty("RequiredSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("RequiredSystemDiskSize")]
         public long? RequiredSystemDiskSize{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 可选值：
         /// NORMAL（正常）、SYNCING（同步中）、OFFLINE（下线）、CREATEFAILED（创建失败）、SYNCING_FAILED（目的地域同步失败）、ISOLATING（隔离中）、ISOLATED（已隔离）、DELETING（删除中）、DESTROYING（销毁中）。
         /// </summary>
-        [JsonProperty("BlueprintState")]
+        [Newtonsoft.Json.JsonProperty("BlueprintState")]
         public string BlueprintState{ get; set; }
 
         /// <summary>
@@ -98,68 +96,68 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 格式为： YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 镜像名称。
         /// </summary>
-        [JsonProperty("BlueprintName")]
+        [Newtonsoft.Json.JsonProperty("BlueprintName")]
         public string BlueprintName{ get; set; }
 
         /// <summary>
         /// 镜像是否支持自动化助手。
         /// </summary>
-        [JsonProperty("SupportAutomationTools")]
+        [Newtonsoft.Json.JsonProperty("SupportAutomationTools")]
         public bool? SupportAutomationTools{ get; set; }
 
         /// <summary>
         /// 镜像所需内存大小, 单位: GB
         /// </summary>
-        [JsonProperty("RequiredMemorySize")]
+        [Newtonsoft.Json.JsonProperty("RequiredMemorySize")]
         public long? RequiredMemorySize{ get; set; }
 
         /// <summary>
         /// CVM镜像共享到轻量应用服务器轻量应用服务器后的CVM镜像ID。
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 官方网站Url。
         /// </summary>
-        [JsonProperty("CommunityUrl")]
+        [Newtonsoft.Json.JsonProperty("CommunityUrl")]
         public string CommunityUrl{ get; set; }
 
         /// <summary>
         /// 指导文章Url。
         /// </summary>
-        [JsonProperty("GuideUrl")]
+        [Newtonsoft.Json.JsonProperty("GuideUrl")]
         public string GuideUrl{ get; set; }
 
         /// <summary>
         /// 镜像关联使用场景Id列表。
         /// </summary>
-        [JsonProperty("SceneIdSet")]
+        [Newtonsoft.Json.JsonProperty("SceneIdSet")]
         public string[] SceneIdSet{ get; set; }
 
         /// <summary>
         /// Docker版本号。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DockerVersion")]
+        [Newtonsoft.Json.JsonProperty("DockerVersion")]
         public string DockerVersion{ get; set; }
 
         /// <summary>
         /// 镜像是否已共享。
         /// </summary>
-        [JsonProperty("BlueprintShared")]
+        [Newtonsoft.Json.JsonProperty("BlueprintShared")]
         public bool? BlueprintShared{ get; set; }
 
         /// <summary>
         /// 镜像绑定的标签列表。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

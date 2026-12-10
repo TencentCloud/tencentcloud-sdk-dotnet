@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TsfConfigCenter : AbstractModel
+    public class TsfConfigCenter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,49 +28,49 @@ namespace TencentCloud.Tsf.V20180326.Models
         /// - EXCLUSIVE：独占型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigType")]
+        [Newtonsoft.Json.JsonProperty("ConfigType")]
         public string ConfigType{ get; set; }
 
         /// <summary>
         /// 配置中心实例id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigCenterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ConfigCenterInstanceId")]
         public string ConfigCenterInstanceId{ get; set; }
 
         /// <summary>
         /// 配置中心实例名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigCenterInstanceName")]
+        [Newtonsoft.Json.JsonProperty("ConfigCenterInstanceName")]
         public string ConfigCenterInstanceName{ get; set; }
 
         /// <summary>
         /// 实例地域id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 命名空间id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 当前版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurrentVersion")]
+        [Newtonsoft.Json.JsonProperty("CurrentVersion")]
         public string CurrentVersion{ get; set; }
 
         /// <summary>
         /// 需要升级的版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetVersion")]
+        [Newtonsoft.Json.JsonProperty("TargetVersion")]
         public string TargetVersion{ get; set; }
 
 

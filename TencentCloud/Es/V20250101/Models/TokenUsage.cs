@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenUsage : AbstractModel
+    public class TokenUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表示prompt的tokens数，多次返回中保持不变
         /// </summary>
-        [JsonProperty("PromptTokens")]
+        [Newtonsoft.Json.JsonProperty("PromptTokens")]
         public ulong? PromptTokens{ get; set; }
 
         /// <summary>
         /// 回答的token总数，在流式返回中，表示到目前为止所有completion的tokens总数，多次返回中持续累加        
         /// </summary>
-        [JsonProperty("CompletionTokens")]
+        [Newtonsoft.Json.JsonProperty("CompletionTokens")]
         public ulong? CompletionTokens{ get; set; }
 
         /// <summary>
         /// 表示prompt_tokens和completion_tokens之和 
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public ulong? TotalTokens{ get; set; }
 
 

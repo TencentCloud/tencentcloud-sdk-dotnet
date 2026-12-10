@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePrivateZoneRequest : AbstractModel
+    public class DeletePrivateZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有域ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 私有域ID数组，ZoneId 优先
         /// </summary>
-        [JsonProperty("ZoneIdSet")]
+        [Newtonsoft.Json.JsonProperty("ZoneIdSet")]
         public string[] ZoneIdSet{ get; set; }
 
 

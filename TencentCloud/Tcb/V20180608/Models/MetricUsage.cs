@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricUsage : AbstractModel
+    public class MetricUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指标名称</p>
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// <p>资源类型</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>原始资源用量</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
         /// <summary>
         /// <p>资源点用量</p>
         /// </summary>
-        [JsonProperty("CreditsValue")]
+        [Newtonsoft.Json.JsonProperty("CreditsValue")]
         public float? CreditsValue{ get; set; }
 
         /// <summary>
         /// <p>计费周期类型，取值为hourly/daily</p>
         /// </summary>
-        [JsonProperty("BillingCycleType")]
+        [Newtonsoft.Json.JsonProperty("BillingCycleType")]
         public string BillingCycleType{ get; set; }
 
         /// <summary>
         /// <p>原始资源用量单位</p>
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// <p>原始资源用量明细</p>
         /// </summary>
-        [JsonProperty("ValueDetailList")]
+        [Newtonsoft.Json.JsonProperty("ValueDetailList")]
         public ValueDetail[] ValueDetailList{ get; set; }
 
         /// <summary>
         /// <p>资源点套餐内用量</p>
         /// </summary>
-        [JsonProperty("DeductValue")]
+        [Newtonsoft.Json.JsonProperty("DeductValue")]
         public float? DeductValue{ get; set; }
 
         /// <summary>
         /// <p>资源点资源包用量</p>
         /// </summary>
-        [JsonProperty("PackageDeductValue")]
+        [Newtonsoft.Json.JsonProperty("PackageDeductValue")]
         public float? PackageDeductValue{ get; set; }
 
         /// <summary>
         /// <p>资源点按量用量</p>
         /// </summary>
-        [JsonProperty("ReportValue")]
+        [Newtonsoft.Json.JsonProperty("ReportValue")]
         public float? ReportValue{ get; set; }
 
 

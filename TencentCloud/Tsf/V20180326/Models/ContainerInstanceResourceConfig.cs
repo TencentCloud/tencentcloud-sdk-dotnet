@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerInstanceResourceConfig : AbstractModel
+    public class ContainerInstanceResourceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例导入方式，可多个，公有云为 ["R"]，独立版的取值有 "M" 脚本模式、"S" SSH 模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImportMode")]
+        [Newtonsoft.Json.JsonProperty("ImportMode")]
         public string[] ImportMode{ get; set; }
 
         /// <summary>
         /// SSH 模式时，前端应该限制用户填这个数量的 master 主机信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MasterNumLimit")]
+        [Newtonsoft.Json.JsonProperty("MasterNumLimit")]
         public long? MasterNumLimit{ get; set; }
 
         /// <summary>
         /// SSH 模式时，前端应该限制用户填的最高数量的 node 主机信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeNumLimitPerSetup")]
+        [Newtonsoft.Json.JsonProperty("NodeNumLimitPerSetup")]
         public long? NodeNumLimitPerSetup{ get; set; }
 
 

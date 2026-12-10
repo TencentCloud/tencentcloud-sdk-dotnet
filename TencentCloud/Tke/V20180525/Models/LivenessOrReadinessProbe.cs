@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LivenessOrReadinessProbe : AbstractModel
+    public class LivenessOrReadinessProbe : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 探针参数
         /// </summary>
-        [JsonProperty("Probe")]
+        [Newtonsoft.Json.JsonProperty("Probe")]
         public Probe Probe{ get; set; }
 
         /// <summary>
         /// 容器内检测命令参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Exec")]
+        [Newtonsoft.Json.JsonProperty("Exec")]
         public Exec Exec{ get; set; }
 
         /// <summary>
         /// HttpGet检测参数
         /// </summary>
-        [JsonProperty("HttpGet")]
+        [Newtonsoft.Json.JsonProperty("HttpGet")]
         public HttpGet HttpGet{ get; set; }
 
         /// <summary>
         /// TcpSocket检测的端口参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TcpSocket")]
+        [Newtonsoft.Json.JsonProperty("TcpSocket")]
         public TcpSocket TcpSocket{ get; set; }
 
 

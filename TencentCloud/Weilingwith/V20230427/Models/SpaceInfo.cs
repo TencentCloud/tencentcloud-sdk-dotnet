@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpaceInfo : AbstractModel
+    public class SpaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public ulong? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 租户id
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public ulong? TenantId{ get; set; }
 
         /// <summary>
         /// 英文名
         /// </summary>
-        [JsonProperty("EnglishName")]
+        [Newtonsoft.Json.JsonProperty("EnglishName")]
         public string EnglishName{ get; set; }
 
         /// <summary>
         /// 中文名
         /// </summary>
-        [JsonProperty("ChineseName")]
+        [Newtonsoft.Json.JsonProperty("ChineseName")]
         public string ChineseName{ get; set; }
 
         /// <summary>
         /// 项目空间描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 项目空间状态:0 启用 1 停用 -1 已删除
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 是否是公共空间
         /// </summary>
-        [JsonProperty("IsCommWorkspace")]
+        [Newtonsoft.Json.JsonProperty("IsCommWorkspace")]
         public bool? IsCommWorkspace{ get; set; }
 
         /// <summary>
         /// 有效期开始时间
         /// </summary>
-        [JsonProperty("ValidityStartTime")]
+        [Newtonsoft.Json.JsonProperty("ValidityStartTime")]
         public string ValidityStartTime{ get; set; }
 
         /// <summary>
         /// 有效期结束时间
         /// </summary>
-        [JsonProperty("ValidityEndTime")]
+        [Newtonsoft.Json.JsonProperty("ValidityEndTime")]
         public string ValidityEndTime{ get; set; }
 
         /// <summary>
         /// 选中状态
         /// </summary>
-        [JsonProperty("Selected")]
+        [Newtonsoft.Json.JsonProperty("Selected")]
         public ulong? Selected{ get; set; }
 
         /// <summary>
         /// 系统生成状态
         /// </summary>
-        [JsonProperty("IsSystem")]
+        [Newtonsoft.Json.JsonProperty("IsSystem")]
         public ulong? IsSystem{ get; set; }
 
 

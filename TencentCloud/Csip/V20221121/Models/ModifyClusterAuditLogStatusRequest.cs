@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterAuditLogStatusRequest : AbstractModel
+    public class ModifyClusterAuditLogStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>审计日志开关，审计日志目标状态：true-开启，false-关闭。开启要求集群已开启防护，关闭不要求。</p>
         /// </summary>
-        [JsonProperty("AuditLogSwitch")]
+        [Newtonsoft.Json.JsonProperty("AuditLogSwitch")]
         public bool? AuditLogSwitch{ get; set; }
 
         /// <summary>
         /// <p>集群资产 id（已废弃）</p>
         /// </summary>
-        [JsonProperty("ClusterAssetId")]
+        [Newtonsoft.Json.JsonProperty("ClusterAssetId")]
         public string ClusterAssetId{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// 被调用的集团账号的成员id
         /// </summary>
-        [JsonProperty("OperatedMemberId")]
+        [Newtonsoft.Json.JsonProperty("OperatedMemberId")]
         public string[] OperatedMemberId{ get; set; }
 
         /// <summary>
         /// <p>集群 CA 证书 MD5 列表，集群的唯一标识，支持单个或批量修改</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5List")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5List")]
         public string[] ClusterCaMD5List{ get; set; }
 
 

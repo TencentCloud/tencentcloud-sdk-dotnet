@@ -17,112 +17,110 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagerInfo : AbstractModel
+    public class ManagerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态: audit: 审核中 ok: 审核通过 invalid: 失效 expiring: 即将过期 expired: 已过期
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 管理人姓名
         /// </summary>
-        [JsonProperty("ManagerFirstName")]
+        [Newtonsoft.Json.JsonProperty("ManagerFirstName")]
         public string ManagerFirstName{ get; set; }
 
         /// <summary>
         /// 管理人姓名
         /// </summary>
-        [JsonProperty("ManagerLastName")]
+        [Newtonsoft.Json.JsonProperty("ManagerLastName")]
         public string ManagerLastName{ get; set; }
 
         /// <summary>
         /// 管理人职位
         /// </summary>
-        [JsonProperty("ManagerPosition")]
+        [Newtonsoft.Json.JsonProperty("ManagerPosition")]
         public string ManagerPosition{ get; set; }
 
         /// <summary>
         /// 管理人电话
         /// </summary>
-        [JsonProperty("ManagerPhone")]
+        [Newtonsoft.Json.JsonProperty("ManagerPhone")]
         public string ManagerPhone{ get; set; }
 
         /// <summary>
         /// 管理人邮箱
         /// </summary>
-        [JsonProperty("ManagerMail")]
+        [Newtonsoft.Json.JsonProperty("ManagerMail")]
         public string ManagerMail{ get; set; }
 
         /// <summary>
         /// 管理人所属部门
         /// </summary>
-        [JsonProperty("ManagerDepartment")]
+        [Newtonsoft.Json.JsonProperty("ManagerDepartment")]
         public string ManagerDepartment{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 管理人域名数量
         /// </summary>
-        [JsonProperty("DomainCount")]
+        [Newtonsoft.Json.JsonProperty("DomainCount")]
         public long? DomainCount{ get; set; }
 
         /// <summary>
         /// 管理人证书数量
         /// </summary>
-        [JsonProperty("CertCount")]
+        [Newtonsoft.Json.JsonProperty("CertCount")]
         public long? CertCount{ get; set; }
 
         /// <summary>
         /// 管理人ID
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public long? ManagerId{ get; set; }
 
         /// <summary>
         /// 审核有效到期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 最近一次提交审核时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubmitAuditTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitAuditTime")]
         public string SubmitAuditTime{ get; set; }
 
         /// <summary>
         /// 审核通过时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VerifyTime")]
+        [Newtonsoft.Json.JsonProperty("VerifyTime")]
         public string VerifyTime{ get; set; }
 
         /// <summary>
         /// 具体审核状态信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusInfo")]
+        [Newtonsoft.Json.JsonProperty("StatusInfo")]
         public ManagerStatusInfo[] StatusInfo{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
 

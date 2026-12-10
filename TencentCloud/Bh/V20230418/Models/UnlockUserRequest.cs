@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnlockUserRequest : AbstractModel
+    public class UnlockUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户id
         /// </summary>
-        [JsonProperty("IdSet")]
+        [Newtonsoft.Json.JsonProperty("IdSet")]
         public ulong?[] IdSet{ get; set; }
 
 

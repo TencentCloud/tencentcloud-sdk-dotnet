@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StoreInfo : AbstractModel
+    public class StoreInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别出的字段名称(关键字)，如商店名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 识别出的字段名称对应的值，也就是字段Name对应的字符串结果。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 文本行在旋转纠正之后的图像中的像素坐标
         /// </summary>
-        [JsonProperty("Rect")]
+        [Newtonsoft.Json.JsonProperty("Rect")]
         public Rect Rect{ get; set; }
 
 

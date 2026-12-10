@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L4RuleHealth : AbstractModel
+    public class L4RuleHealth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// =1表示开启；=0表示关闭
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// 响应超时时间，单位秒
         /// </summary>
-        [JsonProperty("TimeOut")]
+        [Newtonsoft.Json.JsonProperty("TimeOut")]
         public ulong? TimeOut{ get; set; }
 
         /// <summary>
         /// 检测间隔时间，单位秒，必须要大于响应超时时间
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// 不健康阈值，单位次
         /// </summary>
-        [JsonProperty("KickNum")]
+        [Newtonsoft.Json.JsonProperty("KickNum")]
         public ulong? KickNum{ get; set; }
 
         /// <summary>
         /// 健康阈值，单位次
         /// </summary>
-        [JsonProperty("AliveNum")]
+        [Newtonsoft.Json.JsonProperty("AliveNum")]
         public ulong? AliveNum{ get; set; }
 
 

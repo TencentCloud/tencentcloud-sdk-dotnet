@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLBListenersRequest : AbstractModel
+    public class DescribeLBListenersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要查询的内网ip列表
         /// </summary>
-        [JsonProperty("Backends")]
+        [Newtonsoft.Json.JsonProperty("Backends")]
         public LbRsItem[] Backends{ get; set; }
 
 

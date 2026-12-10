@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSaleZonesInfo : AbstractModel
+    public class DescribeSaleZonesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Zone英文字符串</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Zone中文字符串</p>
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// <p>是否售卖，1：售卖；0：不售卖</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>是否是默认主可用区,0不是，1是</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsDefaultMaster")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultMaster")]
         public long? IsDefaultMaster{ get; set; }
 
         /// <summary>
         /// <p>可用区可选磁盘类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AvailableDiskTypes")]
+        [Newtonsoft.Json.JsonProperty("AvailableDiskTypes")]
         public string[] AvailableDiskTypes{ get; set; }
 
         /// <summary>
         /// <p>是否是独享可用区</p>
         /// </summary>
-        [JsonProperty("SupportTypes")]
+        [Newtonsoft.Json.JsonProperty("SupportTypes")]
         public string[] SupportTypes{ get; set; }
 
         /// <summary>
         /// <p>是否支持serverless</p>
         /// </summary>
-        [JsonProperty("IsSupportServerless")]
+        [Newtonsoft.Json.JsonProperty("IsSupportServerless")]
         public bool? IsSupportServerless{ get; set; }
 
 

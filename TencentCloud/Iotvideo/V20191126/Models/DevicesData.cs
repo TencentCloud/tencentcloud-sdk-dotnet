@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DevicesData : AbstractModel
+    public class DevicesData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备TID
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 激活时间 0代表未激活
         /// </summary>
-        [JsonProperty("ActiveTime")]
+        [Newtonsoft.Json.JsonProperty("ActiveTime")]
         public ulong? ActiveTime{ get; set; }
 
         /// <summary>
         /// 设备是否被禁用
         /// </summary>
-        [JsonProperty("Disabled")]
+        [Newtonsoft.Json.JsonProperty("Disabled")]
         public bool? Disabled{ get; set; }
 
         /// <summary>
         /// 设备推流状态
         /// </summary>
-        [JsonProperty("StreamStatus")]
+        [Newtonsoft.Json.JsonProperty("StreamStatus")]
         public bool? StreamStatus{ get; set; }
 
         /// <summary>
         /// 固件版本
         /// </summary>
-        [JsonProperty("OtaVersion")]
+        [Newtonsoft.Json.JsonProperty("OtaVersion")]
         public string OtaVersion{ get; set; }
 
         /// <summary>
         /// 设备在线状态
         /// </summary>
-        [JsonProperty("Online")]
+        [Newtonsoft.Json.JsonProperty("Online")]
         public ulong? Online{ get; set; }
 
         /// <summary>
         /// 设备最后上线时间（mqtt连接成功时间），UNIX时间戳，单位秒
         /// </summary>
-        [JsonProperty("LastOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("LastOnlineTime")]
         public ulong? LastOnlineTime{ get; set; }
 
         /// <summary>
         /// 物模型json数据
         /// </summary>
-        [JsonProperty("IotModel")]
+        [Newtonsoft.Json.JsonProperty("IotModel")]
         public string IotModel{ get; set; }
 
         /// <summary>
         /// 设备固件最新更新时间，UNIX时间戳，单位秒
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public ulong? LastUpdateTime{ get; set; }
 
 

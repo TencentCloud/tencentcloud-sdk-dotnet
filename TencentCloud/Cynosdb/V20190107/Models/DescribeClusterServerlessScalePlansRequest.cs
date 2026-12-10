@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterServerlessScalePlansRequest : AbstractModel
+    public class DescribeClusterServerlessScalePlansRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 实例列表
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 策略类型. PolicyTypePeriodScale - 周期弹性
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// 计划ID
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public long? PlanId{ get; set; }
 
         /// <summary>
         /// 分页数量限制，默认10
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 查询偏移，默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 按计划预期执行时间为条件查询的开始时间点，包含当前时间
         /// </summary>
-        [JsonProperty("ExpectedStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectedStartTime")]
         public string ExpectedStartTime{ get; set; }
 
         /// <summary>
         /// 按计划预期执行时间为条件查询的结束时间点，包含当前时间
         /// </summary>
-        [JsonProperty("ExpectedEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectedEndTime")]
         public string ExpectedEndTime{ get; set; }
 
 

@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleItem : AbstractModel
+    public class SubtitleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 语音识别结果
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 中文翻译结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Zh")]
+        [Newtonsoft.Json.JsonProperty("Zh")]
         public string Zh{ get; set; }
 
         /// <summary>
         /// 英文翻译结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("En")]
+        [Newtonsoft.Json.JsonProperty("En")]
         public string En{ get; set; }
 
         /// <summary>
         /// 语句起始时间戳PTS(ms)
         /// </summary>
-        [JsonProperty("StartPts")]
+        [Newtonsoft.Json.JsonProperty("StartPts")]
         public ulong? StartPts{ get; set; }
 
         /// <summary>
         /// 语句结束时间戳PTS(ms)
         /// </summary>
-        [JsonProperty("EndPts")]
+        [Newtonsoft.Json.JsonProperty("EndPts")]
         public ulong? EndPts{ get; set; }
 
         /// <summary>
         /// 字符串形式的起始结束时间
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public string Period{ get; set; }
 
         /// <summary>
         /// 结果的置信度（百分制）
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// 当前语句是否结束
         /// </summary>
-        [JsonProperty("EndFlag")]
+        [Newtonsoft.Json.JsonProperty("EndFlag")]
         public bool? EndFlag{ get; set; }
 
         /// <summary>
         /// 语句分割时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PuncEndTs")]
+        [Newtonsoft.Json.JsonProperty("PuncEndTs")]
         public string PuncEndTs{ get; set; }
 
 

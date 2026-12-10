@@ -17,120 +17,118 @@
 
 namespace TencentCloud.Vm.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioResult : AbstractModel
+    public class AudioResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该字段用于返回审核内容是否命中审核模型；取值：0（**未命中**）、1（**命中**）。
         /// </summary>
-        [JsonProperty("HitFlag")]
+        [Newtonsoft.Json.JsonProperty("HitFlag")]
         public long? HitFlag{ get; set; }
 
         /// <summary>
         /// 该字段用于返回检测结果所对应的恶意标签。<br>返回值：**Normal**：正常，**Porn**：色情，**Abuse**：谩骂，**Ad**：广告，**Custom**：自定义违规；以及其他令人反感、不安全或不适宜的内容类型。
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 该字段用于返回后续操作建议。当您获取到判定结果后，返回值表示具体的后续建议操作。<br>
         /// 返回值：**Block**：建议屏蔽，**Review** ：建议人工复审，**Pass**：建议通过
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 该字段用于返回当前标签下的置信度，取值范围：0（**置信度最低**）-100（**置信度最高** ），越高代表文本越有可能属于当前返回的标签；如：*色情 99*，则表明该文本非常有可能属于色情内容。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 该字段用于返回音频文件经ASR识别后的文本信息。最长可识别**5小时**的音频文件，若超出时长限制，接口将会报错。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 该字段用于返回审核结果的访问链接（URL）。<br>备注：链接默认有效期为12小时。如果您需要更长时效的链接，请使用[COS预签名](https://cloud.tencent.com/document/product/1265/104001)功能更新签名时效。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 该字段用于返回音频文件的时长，单位为毫秒。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// 该字段用于返回输入参数中的额外附加信息（Extra），如未配置则默认返回值为空。<br>备注：不同客户或Biztype下返回信息不同，如需配置该字段请提交工单咨询或联系售后专员处理。
         /// </summary>
-        [JsonProperty("Extra")]
+        [Newtonsoft.Json.JsonProperty("Extra")]
         public string Extra{ get; set; }
 
         /// <summary>
         /// 该字段用于返回音频文件经ASR识别后产生的文本的详细审核结果。具体结果内容请参见AudioResultDetailLanguageResult数据结构的细节描述。
         /// </summary>
-        [JsonProperty("TextResults")]
+        [Newtonsoft.Json.JsonProperty("TextResults")]
         public AudioResultDetailTextResult[] TextResults{ get; set; }
 
         /// <summary>
         /// 该字段用于返回音频文件呻吟检测的详细审核结果。具体结果内容请参见AudioResultDetailMoanResult数据结构的细节描述。
         /// </summary>
-        [JsonProperty("MoanResults")]
+        [Newtonsoft.Json.JsonProperty("MoanResults")]
         public AudioResultDetailMoanResult[] MoanResults{ get; set; }
 
         /// <summary>
         /// 该字段用于返回音频小语种检测的详细审核结果。具体结果内容请参见AudioResultDetailLanguageResult数据结构的细节描述。
         /// </summary>
-        [JsonProperty("LanguageResults")]
+        [Newtonsoft.Json.JsonProperty("LanguageResults")]
         public AudioResultDetailLanguageResult[] LanguageResults{ get; set; }
 
         /// <summary>
         /// 该字段用于返回当前标签（Lable）下的二级标签。
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
         /// <summary>
         /// 识别类标签结果信息列表
         /// </summary>
-        [JsonProperty("RecognitionResults")]
+        [Newtonsoft.Json.JsonProperty("RecognitionResults")]
         public RecognitionResult[] RecognitionResults{ get; set; }
 
         /// <summary>
         /// 该字段用于返回音频文件说话人检测的详细审核结果。
         /// </summary>
-        [JsonProperty("SpeakerResults")]
+        [Newtonsoft.Json.JsonProperty("SpeakerResults")]
         public SpeakerResult[] SpeakerResults{ get; set; }
 
         /// <summary>
         /// 该字段用于返回音频文件歌曲检测的详细审核结果。
         /// </summary>
-        [JsonProperty("LabelResults")]
+        [Newtonsoft.Json.JsonProperty("LabelResults")]
         public AudioLabelResult[] LabelResults{ get; set; }
 
         /// <summary>
         /// 该字段用于返回音频文件出行检测的详细审核结果。
         /// </summary>
-        [JsonProperty("TravelResults")]
+        [Newtonsoft.Json.JsonProperty("TravelResults")]
         public TravelResult[] TravelResults{ get; set; }
 
         /// <summary>
         /// 三级标签
         /// </summary>
-        [JsonProperty("SubTag")]
+        [Newtonsoft.Json.JsonProperty("SubTag")]
         public string SubTag{ get; set; }
 
         /// <summary>
         /// 三级标签码
         /// </summary>
-        [JsonProperty("SubTagCode")]
+        [Newtonsoft.Json.JsonProperty("SubTagCode")]
         public string SubTagCode{ get; set; }
 
 

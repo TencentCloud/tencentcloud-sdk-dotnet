@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePriceCreateCopyPairsRequest : AbstractModel
+    public class DescribePriceCreateCopyPairsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每个复制对的容量列表，长度 1~10。数组长度即为询价的复制对个数，每个元素对应一个复制对的容量
         /// </summary>
-        [JsonProperty("DataCapacities")]
+        [Newtonsoft.Json.JsonProperty("DataCapacities")]
         public long?[] DataCapacities{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Relabeling : AbstractModel
+    public class Relabeling : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -39,28 +37,28 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - labelmap:Label映射, 必填: Regex, Replacement
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 原始label
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceLabels")]
+        [Newtonsoft.Json.JsonProperty("SourceLabels")]
         public string[] SourceLabels{ get; set; }
 
         /// <summary>
         /// 原始label连接符。 必填时不能为空串， 长度不能超过256
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Separator")]
+        [Newtonsoft.Json.JsonProperty("Separator")]
         public string Separator{ get; set; }
 
         /// <summary>
         /// 目标label。必填时不能为空串，校验格式：`^[a-zA-Z_][a-zA-Z0-9_]*$` ， 长度不能超过256
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetLabel")]
+        [Newtonsoft.Json.JsonProperty("TargetLabel")]
         public string TargetLabel{ get; set; }
 
         /// <summary>
@@ -69,21 +67,21 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 当action为LabelMap时， Replacement 校验格式：`^(?:(?:[a-zA-Z_]|\$(?:\{\w+\}|\w+))+\w*)+$`
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Replacement")]
+        [Newtonsoft.Json.JsonProperty("Replacement")]
         public string Replacement{ get; set; }
 
         /// <summary>
         /// 正则表达式。提取与之匹配值。必填时不能为空串，校验必须是一个合法的 RE2 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Regex")]
+        [Newtonsoft.Json.JsonProperty("Regex")]
         public string Regex{ get; set; }
 
         /// <summary>
         /// 获取源标签值的哈希值。必填时不能为空,不能为0
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Modulus")]
+        [Newtonsoft.Json.JsonProperty("Modulus")]
         public ulong? Modulus{ get; set; }
 
 

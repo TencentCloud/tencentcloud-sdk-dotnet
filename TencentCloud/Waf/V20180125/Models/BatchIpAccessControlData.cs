@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchIpAccessControlData : AbstractModel
+    public class BatchIpAccessControlData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 黑白名单条目
         /// </summary>
-        [JsonProperty("Res")]
+        [Newtonsoft.Json.JsonProperty("Res")]
         public BatchIpAccessControlItem[] Res{ get; set; }
 
 

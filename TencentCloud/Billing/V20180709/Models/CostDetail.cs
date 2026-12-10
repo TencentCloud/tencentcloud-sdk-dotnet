@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CostDetail : AbstractModel
+    public class CostDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>支付者uin</p>
         /// </summary>
-        [JsonProperty("PayerUin")]
+        [Newtonsoft.Json.JsonProperty("PayerUin")]
         public string PayerUin{ get; set; }
 
         /// <summary>
         /// <p>产品名称</p>
         /// </summary>
-        [JsonProperty("BusinessCodeName")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodeName")]
         public string BusinessCodeName{ get; set; }
 
         /// <summary>
         /// <p>子产品名称</p>
         /// </summary>
-        [JsonProperty("ProductCodeName")]
+        [Newtonsoft.Json.JsonProperty("ProductCodeName")]
         public string ProductCodeName{ get; set; }
 
         /// <summary>
         /// <p>计费模式名称</p>
         /// </summary>
-        [JsonProperty("PayModeName")]
+        [Newtonsoft.Json.JsonProperty("PayModeName")]
         public string PayModeName{ get; set; }
 
         /// <summary>
         /// <p>项目名称</p>
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// <p>区域名称</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>地区名称</p>
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// <p>资源id</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>资源名称</p>
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// <p>类型名称</p>
         /// </summary>
-        [JsonProperty("ActionTypeName")]
+        [Newtonsoft.Json.JsonProperty("ActionTypeName")]
         public string ActionTypeName{ get; set; }
 
         /// <summary>
         /// <p>订单id</p>
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// <p>交易id</p>
         /// </summary>
-        [JsonProperty("BillId")]
+        [Newtonsoft.Json.JsonProperty("BillId")]
         public string BillId{ get; set; }
 
         /// <summary>
         /// <p>费用开始时间</p>
         /// </summary>
-        [JsonProperty("FeeBeginTime")]
+        [Newtonsoft.Json.JsonProperty("FeeBeginTime")]
         public string FeeBeginTime{ get; set; }
 
         /// <summary>
         /// <p>费用结束时间</p>
         /// </summary>
-        [JsonProperty("FeeEndTime")]
+        [Newtonsoft.Json.JsonProperty("FeeEndTime")]
         public string FeeEndTime{ get; set; }
 
         /// <summary>
         /// <p>组件明细</p>
         /// </summary>
-        [JsonProperty("ComponentSet")]
+        [Newtonsoft.Json.JsonProperty("ComponentSet")]
         public CostComponentSet[] ComponentSet{ get; set; }
 
         /// <summary>
         /// <p>子产品名称代码</p>
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// <p>标签信息</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public BillTagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>操作者UIN：操作者账号 ID（预付费资源下单或后付费操作开通资源账号的 ID 或者角色 ID ）</p>
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string OperateUin{ get; set; }
 
         /// <summary>
         /// <p>使用者UIN：实际使用资源的账号 ID</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>扣费时间：结算扣费时间</p>
         /// </summary>
-        [JsonProperty("PayTime")]
+        [Newtonsoft.Json.JsonProperty("PayTime")]
         public string PayTime{ get; set; }
 
         /// <summary>
         /// <p>产品名称code</p>
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
 

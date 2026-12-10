@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChatEndpoint : AbstractModel
+    public class ChatEndpoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接入点类型：PUBLIC（公网）/ PRIVATE（私网，预留）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndpointType")]
+        [Newtonsoft.Json.JsonProperty("EndpointType")]
         public string EndpointType{ get; set; }
 
         /// <summary>
         /// 接入点地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

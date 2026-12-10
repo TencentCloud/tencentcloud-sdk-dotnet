@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalStorage : AbstractModel
+    public class ExternalStorage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 桶名。
         /// 当 Provider=cos 时，表示腾讯云对象存储桶。
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// Bucket所属地域。
         /// 当 Provider=cos 时，表示腾讯云对象存储桶的所属地域。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
@@ -44,13 +42,13 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// 例如：
         ///   BasePath=my-cloudbase-path ， 当用户访问云存储内的 /tencentcloud.png 时，实际访问的完整路径是：/my-cloudbase-path/tencentcloud.png
         /// </summary>
-        [JsonProperty("BasePath")]
+        [Newtonsoft.Json.JsonProperty("BasePath")]
         public string BasePath{ get; set; }
 
         /// <summary>
         /// 是否启用外部存储
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

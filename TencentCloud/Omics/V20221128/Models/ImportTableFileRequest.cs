@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportTableFileRequest : AbstractModel
+    public class ImportTableFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表格关联的项目ID。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 表格名称。最多支持200个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 表格文件Cos对象路径。
         /// </summary>
-        [JsonProperty("CosUri")]
+        [Newtonsoft.Json.JsonProperty("CosUri")]
         public string CosUri{ get; set; }
 
         /// <summary>
         /// 表格文件中每列的数据类型，支持的类型包括：Int、Float、String、File、Boolean、Array[Int]、Array[Float]、Array[String]、Array[File]、Array[Boolean]
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public string[] DataType{ get; set; }
 
         /// <summary>
         /// 表格描述。最多支持500个字符。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

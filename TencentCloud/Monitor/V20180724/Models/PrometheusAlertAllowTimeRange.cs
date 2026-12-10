@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusAlertAllowTimeRange : AbstractModel
+    public class PrometheusAlertAllowTimeRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 从0点开始的秒数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public string Start{ get; set; }
 
         /// <summary>
         /// 从0点开始的秒数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public string End{ get; set; }
 
 

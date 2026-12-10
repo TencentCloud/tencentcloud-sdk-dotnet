@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDetectInfoEnhancedResponse : AbstractModel
+    public class GetDetectInfoEnhancedResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人脸核身识别结果及文本类信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public DetectInfoText Text{ get; set; }
 
         /// <summary>
         /// 身份证照片信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdCardData")]
+        [Newtonsoft.Json.JsonProperty("IdCardData")]
         public DetectInfoIdCardData IdCardData{ get; set; }
 
         /// <summary>
         /// 最佳帧信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BestFrame")]
+        [Newtonsoft.Json.JsonProperty("BestFrame")]
         public DetectInfoBestFrame BestFrame{ get; set; }
 
         /// <summary>
         /// 视频信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoData")]
+        [Newtonsoft.Json.JsonProperty("VideoData")]
         public DetectInfoVideoData VideoData{ get; set; }
 
         /// <summary>
         /// 敏感数据加密信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public Encryption Encryption{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 若未使用意愿核身功能，该字段返回值可以不处理。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntentionVerifyData")]
+        [Newtonsoft.Json.JsonProperty("IntentionVerifyData")]
         public IntentionVerifyData IntentionVerifyData{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 若未使用该意愿核身功能，该字段返回值可以不处理。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntentionQuestionResult")]
+        [Newtonsoft.Json.JsonProperty("IntentionQuestionResult")]
         public IntentionQuestionResult IntentionQuestionResult{ get; set; }
 
         /// <summary>
@@ -81,14 +79,14 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 若未使用该意愿核身功能，该字段返回值可以不处理。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntentionActionResult")]
+        [Newtonsoft.Json.JsonProperty("IntentionActionResult")]
         public IntentionActionResult IntentionActionResult{ get; set; }
 
         /// <summary>
         /// 加密后的数据。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EncryptedBody")]
+        [Newtonsoft.Json.JsonProperty("EncryptedBody")]
         public string EncryptedBody{ get; set; }
 
         /// <summary>
@@ -97,7 +95,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// true：已开启意愿核身校验 
         /// 说明：若请求开启了意愿核身校验，可结合IntentionVerifyType中具体使用的校验模式从对应的出参Result中获取最终的核验结果；若请求没有开启意愿核身校验，则可在出参Text中获取最终的核验结果。
         /// </summary>
-        [JsonProperty("IsVerifyIntention")]
+        [Newtonsoft.Json.JsonProperty("IsVerifyIntention")]
         public bool? IsVerifyIntention{ get; set; }
 
         /// <summary>
@@ -108,13 +106,13 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 若未使用意愿核身功能，该字段返回值可以不处理。
         /// 注意：此字段可能返回 null，表示取不到有效值
         /// </summary>
-        [JsonProperty("IntentionVerifyType")]
+        [Newtonsoft.Json.JsonProperty("IntentionVerifyType")]
         public string IntentionVerifyType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

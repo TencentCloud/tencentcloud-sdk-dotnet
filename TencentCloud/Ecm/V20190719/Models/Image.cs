@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Image : AbstractModel
+    public class Image : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像ID
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 镜像名称
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 镜像状态
         /// </summary>
-        [JsonProperty("ImageState")]
+        [Newtonsoft.Json.JsonProperty("ImageState")]
         public string ImageState{ get; set; }
 
         /// <summary>
         /// 镜像类型
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
         /// <summary>
         /// 操作系统名称
         /// </summary>
-        [JsonProperty("ImageOsName")]
+        [Newtonsoft.Json.JsonProperty("ImageOsName")]
         public string ImageOsName{ get; set; }
 
         /// <summary>
         /// 镜像描述
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// 镜像导入时间
         /// </summary>
-        [JsonProperty("ImageCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ImageCreateTime")]
         public string ImageCreateTime{ get; set; }
 
         /// <summary>
         /// 操作系统位数
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string Architecture{ get; set; }
 
         /// <summary>
         /// 操作系统类型
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public string OsType{ get; set; }
 
         /// <summary>
         /// 操作系统版本
         /// </summary>
-        [JsonProperty("OsVersion")]
+        [Newtonsoft.Json.JsonProperty("OsVersion")]
         public string OsVersion{ get; set; }
 
         /// <summary>
         /// 操作系统平台
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 镜像所有者
         /// </summary>
-        [JsonProperty("ImageOwner")]
+        [Newtonsoft.Json.JsonProperty("ImageOwner")]
         public long? ImageOwner{ get; set; }
 
         /// <summary>
         /// 镜像大小。单位：GB
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public long? ImageSize{ get; set; }
 
         /// <summary>
         /// 镜像来源信息
         /// </summary>
-        [JsonProperty("SrcImage")]
+        [Newtonsoft.Json.JsonProperty("SrcImage")]
         public SrcImage SrcImage{ get; set; }
 
         /// <summary>
         /// 镜像来源类型
         /// </summary>
-        [JsonProperty("ImageSource")]
+        [Newtonsoft.Json.JsonProperty("ImageSource")]
         public string ImageSource{ get; set; }
 
         /// <summary>
         /// 中间态和失败时候的任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 是否支持CloudInit
         /// </summary>
-        [JsonProperty("IsSupportCloudInit")]
+        [Newtonsoft.Json.JsonProperty("IsSupportCloudInit")]
         public bool? IsSupportCloudInit{ get; set; }
 
 

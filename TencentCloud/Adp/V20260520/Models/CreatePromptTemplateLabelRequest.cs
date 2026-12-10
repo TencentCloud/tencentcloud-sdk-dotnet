@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePromptTemplateLabelRequest : AbstractModel
+    public class CreatePromptTemplateLabelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标签内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlatformResUsageItem : AbstractModel
+    public class PlatformResUsageItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源类型</p><p>枚举值：</p><ul><li>Storage： 云存储</li><li>Function： 云函数</li></ul>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>资源点</p>
         /// </summary>
-        [JsonProperty("TotalCredits")]
+        [Newtonsoft.Json.JsonProperty("TotalCredits")]
         public ulong? TotalCredits{ get; set; }
 
         /// <summary>
         /// <p>指标用量信息</p>
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public PlatformMetricUsageItem[] Metrics{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FilterSubscription : AbstractModel
+    public class FilterSubscription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否仅展示包含真实消费者的订阅。
         /// </summary>
-        [JsonProperty("ConsumerHasCount")]
+        [Newtonsoft.Json.JsonProperty("ConsumerHasCount")]
         public bool? ConsumerHasCount{ get; set; }
 
         /// <summary>
         /// 是否仅展示消息堆积的订阅。
         /// </summary>
-        [JsonProperty("ConsumerHasBacklog")]
+        [Newtonsoft.Json.JsonProperty("ConsumerHasBacklog")]
         public bool? ConsumerHasBacklog{ get; set; }
 
         /// <summary>
         /// 是否仅展示存在消息超期丢弃的订阅。
         /// </summary>
-        [JsonProperty("ConsumerHasExpired")]
+        [Newtonsoft.Json.JsonProperty("ConsumerHasExpired")]
         public bool? ConsumerHasExpired{ get; set; }
 
         /// <summary>
         /// 按照订阅名过滤，精确查询。
         /// </summary>
-        [JsonProperty("SubscriptionNames")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionNames")]
         public string[] SubscriptionNames{ get; set; }
 
 

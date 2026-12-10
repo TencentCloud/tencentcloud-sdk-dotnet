@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchCreateDeviceRes : AbstractModel
+    public class BatchCreateDeviceRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新增成功的设备列表
         /// </summary>
-        [JsonProperty("SuccessSet")]
+        [Newtonsoft.Json.JsonProperty("SuccessSet")]
         public CreateDeviceSucceeded[] SuccessSet{ get; set; }
 
         /// <summary>
         /// 新增失败的设备列表
         /// </summary>
-        [JsonProperty("FailSet")]
+        [Newtonsoft.Json.JsonProperty("FailSet")]
         public CreateDeviceFailed[] FailSet{ get; set; }
 
 

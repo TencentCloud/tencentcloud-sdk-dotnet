@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCertificateByPackageRequest : AbstractModel
+    public class CreateCertificateByPackageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -88,103 +86,103 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// 60. 1004161 - WoTrus-域名型证书（多域名）
         /// 61. 1004157 - WoTrus-域名型证书
         /// </summary>
-        [JsonProperty("ProductPid")]
+        [Newtonsoft.Json.JsonProperty("ProductPid")]
         public ulong? ProductPid{ get; set; }
 
         /// <summary>
         /// 要消耗的权益包ID。
         /// </summary>
-        [JsonProperty("PackageIds")]
+        [Newtonsoft.Json.JsonProperty("PackageIds")]
         public string[] PackageIds{ get; set; }
 
         /// <summary>
         /// 证书域名数量。
         /// </summary>
-        [JsonProperty("DomainCount")]
+        [Newtonsoft.Json.JsonProperty("DomainCount")]
         public string DomainCount{ get; set; }
 
         /// <summary>
         /// 多年期证书年限。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// 要续费的原证书ID（续费时填写）。
         /// </summary>
-        [JsonProperty("OldCertificateId")]
+        [Newtonsoft.Json.JsonProperty("OldCertificateId")]
         public string OldCertificateId{ get; set; }
 
         /// <summary>
         /// 续费时CSR生成方式（original、upload、online）。
         /// </summary>
-        [JsonProperty("RenewGenCsrMethod")]
+        [Newtonsoft.Json.JsonProperty("RenewGenCsrMethod")]
         public string RenewGenCsrMethod{ get; set; }
 
         /// <summary>
         /// 续费时选择上传CSR时填写CSR。
         /// </summary>
-        [JsonProperty("RenewCsr")]
+        [Newtonsoft.Json.JsonProperty("RenewCsr")]
         public string RenewCsr{ get; set; }
 
         /// <summary>
         /// 续费证书CSR的算法类型：RSA,ECC,SM2
         /// </summary>
-        [JsonProperty("RenewAlgorithmType")]
+        [Newtonsoft.Json.JsonProperty("RenewAlgorithmType")]
         public string RenewAlgorithmType{ get; set; }
 
         /// <summary>
         /// 续费证书CSR的算法参数:2048,4096,prime256v1
         /// </summary>
-        [JsonProperty("RenewAlgorithmParam")]
+        [Newtonsoft.Json.JsonProperty("RenewAlgorithmParam")]
         public string RenewAlgorithmParam{ get; set; }
 
         /// <summary>
         /// 项目ID。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 标签。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// 续费证书的私钥密码。
         /// </summary>
-        [JsonProperty("RenewKeyPass")]
+        [Newtonsoft.Json.JsonProperty("RenewKeyPass")]
         public string RenewKeyPass{ get; set; }
 
         /// <summary>
         /// 批量购买证书时预填写的域名。
         /// </summary>
-        [JsonProperty("DomainNames")]
+        [Newtonsoft.Json.JsonProperty("DomainNames")]
         public string DomainNames{ get; set; }
 
         /// <summary>
         /// 批量购买证书数量。
         /// </summary>
-        [JsonProperty("CertificateCount")]
+        [Newtonsoft.Json.JsonProperty("CertificateCount")]
         public ulong? CertificateCount{ get; set; }
 
         /// <summary>
         /// 预填写的管理人ID。
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public ulong? ManagerId{ get; set; }
 
         /// <summary>
         /// 预填写的公司ID。
         /// </summary>
-        [JsonProperty("CompanyId")]
+        [Newtonsoft.Json.JsonProperty("CompanyId")]
         public ulong? CompanyId{ get; set; }
 
         /// <summary>
         /// 验证方式
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
         /// <summary>
@@ -251,7 +249,7 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// 60. sv_ssl_cost_wotrus_dvmultidomain - WoTrus-域名型证书（多域名）
         /// 61. sv_ssl_cost_wotrus_dv - WoTrus-域名型证书
         /// </summary>
-        [JsonProperty("PriceKey")]
+        [Newtonsoft.Json.JsonProperty("PriceKey")]
         public string PriceKey{ get; set; }
 
 

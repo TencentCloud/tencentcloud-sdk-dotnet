@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateNatGatewayAddressRequest : AbstractModel
+    public class AssociateNatGatewayAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT网关的ID，形如：`nat-df45454`。
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// 需要申请的弹性IP个数，系统会按您的要求生产N个弹性IP, 其中AddressCount和PublicAddresses至少传递一个。
         /// </summary>
-        [JsonProperty("AddressCount")]
+        [Newtonsoft.Json.JsonProperty("AddressCount")]
         public ulong? AddressCount{ get; set; }
 
         /// <summary>
         /// 绑定NAT网关的弹性IP数组，其中AddressCount和PublicAddresses至少传递一个。
         /// </summary>
-        [JsonProperty("PublicIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddresses")]
         public string[] PublicIpAddresses{ get; set; }
 
         /// <summary>
         /// 弹性IP可用区，自动分配弹性IP时传递。
         /// 其中产品可用区查询接口为[查询产品可用区列表](https://cloud.tencent.com/document/product/1596/77929)
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 绑定NAT网关的弹性IP带宽大小（单位Mbps），默认为当前用户类型所能使用的最大值。
         /// </summary>
-        [JsonProperty("StockPublicIpAddressesBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("StockPublicIpAddressesBandwidthOut")]
         public ulong? StockPublicIpAddressesBandwidthOut{ get; set; }
 
         /// <summary>
         /// 需要申请公网IP带宽大小（单位Mbps），默认为当前用户类型所能使用的最大值。
         /// </summary>
-        [JsonProperty("PublicIpAddressesBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddressesBandwidthOut")]
         public ulong? PublicIpAddressesBandwidthOut{ get; set; }
 
         /// <summary>
         /// 公网IP是否强制与NAT网关来自同可用区，true表示需要与NAT网关同可用区；false表示可与NAT网关不是同一个可用区。此参数只有当参数Zone存在时才能生效。
         /// </summary>
-        [JsonProperty("PublicIpFromSameZone")]
+        [Newtonsoft.Json.JsonProperty("PublicIpFromSameZone")]
         public bool? PublicIpFromSameZone{ get; set; }
 
         /// <summary>
         /// 启用或者禁用NAT网关绑定的EIP
         /// </summary>
-        [JsonProperty("IpAddressEnableMode")]
+        [Newtonsoft.Json.JsonProperty("IpAddressEnableMode")]
         public bool? IpAddressEnableMode{ get; set; }
 
 

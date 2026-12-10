@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigRule : AbstractModel
+    public class ConfigRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则标识
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
         /// 规则名
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 规则参数
         /// </summary>
-        [JsonProperty("InputParameter")]
+        [Newtonsoft.Json.JsonProperty("InputParameter")]
         public InputParameter[] InputParameter{ get; set; }
 
         /// <summary>
         /// 规则触发条件
         /// </summary>
-        [JsonProperty("SourceCondition")]
+        [Newtonsoft.Json.JsonProperty("SourceCondition")]
         public SourceConditionForManage[] SourceCondition{ get; set; }
 
         /// <summary>
         /// 规则支持的资源类型，规则仅对指定资源类型的资源生效。
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string[] ResourceType{ get; set; }
 
         /// <summary>
         /// 规则所属标签
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string[] Labels{ get; set; }
 
         /// <summary>
@@ -66,33 +64,33 @@ namespace TencentCloud.Config.V20220802.Models
         /// 2:中风险
         /// 3:高风险
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// 规则对应的函数
         /// </summary>
-        [JsonProperty("ServiceFunction")]
+        [Newtonsoft.Json.JsonProperty("ServiceFunction")]
         public string ServiceFunction{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 格式：YYYY-MM-DD h:i:s
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// ACTIVE：启用
         /// NO_ACTIVE：停止
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -100,39 +98,39 @@ namespace TencentCloud.Config.V20220802.Models
         /// 不合规： 'NON_COMPLIANT'
         /// 无法应用规则： 'NOT_APPLICABLE'
         /// </summary>
-        [JsonProperty("ComplianceResult")]
+        [Newtonsoft.Json.JsonProperty("ComplianceResult")]
         public string ComplianceResult{ get; set; }
 
         /// <summary>
         /// ["",""]
         /// </summary>
-        [JsonProperty("Annotation")]
+        [Newtonsoft.Json.JsonProperty("Annotation")]
         public Annotation Annotation{ get; set; }
 
         /// <summary>
         /// 规则评估时间
         /// 格式：YYYY-MM-DD h:i:s
         /// </summary>
-        [JsonProperty("ConfigRuleInvokedTime")]
+        [Newtonsoft.Json.JsonProperty("ConfigRuleInvokedTime")]
         public string ConfigRuleInvokedTime{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("ConfigRuleId")]
+        [Newtonsoft.Json.JsonProperty("ConfigRuleId")]
         public string ConfigRuleId{ get; set; }
 
         /// <summary>
         /// CUSTOMIZE：自定义规则、
         /// SYSTEM：托管规则
         /// </summary>
-        [JsonProperty("IdentifierType")]
+        [Newtonsoft.Json.JsonProperty("IdentifierType")]
         public string IdentifierType{ get; set; }
 
         /// <summary>
         /// 合规包ID
         /// </summary>
-        [JsonProperty("CompliancePackId")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackId")]
         public string CompliancePackId{ get; set; }
 
         /// <summary>
@@ -140,55 +138,55 @@ namespace TencentCloud.Config.V20220802.Models
         /// ScheduledNotification：周期触发、
         /// ConfigurationItemChangeNotification：变更触发
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public TriggerType[] TriggerType{ get; set; }
 
         /// <summary>
         /// 参数详情
         /// </summary>
-        [JsonProperty("ManageInputParameter")]
+        [Newtonsoft.Json.JsonProperty("ManageInputParameter")]
         public InputParameterForManage[] ManageInputParameter{ get; set; }
 
         /// <summary>
         /// 合规包名称
         /// </summary>
-        [JsonProperty("CompliancePackName")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackName")]
         public string CompliancePackName{ get; set; }
 
         /// <summary>
         /// 关联地域
         /// </summary>
-        [JsonProperty("RegionsScope")]
+        [Newtonsoft.Json.JsonProperty("RegionsScope")]
         public string[] RegionsScope{ get; set; }
 
         /// <summary>
         /// 关联标签
         /// </summary>
-        [JsonProperty("TagsScope")]
+        [Newtonsoft.Json.JsonProperty("TagsScope")]
         public Tag[] TagsScope{ get; set; }
 
         /// <summary>
         ///  规则对指定资源ID无效，即不对该资源执行评估。
         /// </summary>
-        [JsonProperty("ExcludeResourceIdsScope")]
+        [Newtonsoft.Json.JsonProperty("ExcludeResourceIdsScope")]
         public string[] ExcludeResourceIdsScope{ get; set; }
 
         /// <summary>
         /// 账号组ID
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// 账号组名称
         /// </summary>
-        [JsonProperty("AccountGroupName")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupName")]
         public string AccountGroupName{ get; set; }
 
         /// <summary>
         /// 规则所属用户ID
         /// </summary>
-        [JsonProperty("RuleOwnerId")]
+        [Newtonsoft.Json.JsonProperty("RuleOwnerId")]
         public ulong? RuleOwnerId{ get; set; }
 
         /// <summary>
@@ -196,7 +194,7 @@ namespace TencentCloud.Config.V20220802.Models
         /// ScheduledNotification：周期触发
         /// ConfigurationItemChangeNotification：变更触发
         /// </summary>
-        [JsonProperty("ManageTriggerType")]
+        [Newtonsoft.Json.JsonProperty("ManageTriggerType")]
         public string[] ManageTriggerType{ get; set; }
 
 

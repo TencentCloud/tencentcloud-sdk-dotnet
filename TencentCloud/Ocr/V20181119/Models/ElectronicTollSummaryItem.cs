@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElectronicTollSummaryItem : AbstractModel
+    public class ElectronicTollSummaryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 票面key值
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 票面value值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 字段所在行，下标从0开始，非行字段或未能识别行号的返回-1
         /// </summary>
-        [JsonProperty("Row")]
+        [Newtonsoft.Json.JsonProperty("Row")]
         public long? Row{ get; set; }
 
 

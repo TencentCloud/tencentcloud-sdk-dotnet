@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUnderwriteTaskRequest : AbstractModel
+    public class DescribeUnderwriteTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("UnderwriteTaskId")]
+        [Newtonsoft.Json.JsonProperty("UnderwriteTaskId")]
         public string UnderwriteTaskId{ get; set; }
 
 

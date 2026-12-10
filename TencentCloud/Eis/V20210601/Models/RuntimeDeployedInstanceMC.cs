@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Eis.V20210601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuntimeDeployedInstanceMC : AbstractModel
+    public class RuntimeDeployedInstanceMC : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// 项目名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 应用实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public long? InstanceId{ get; set; }
 
         /// <summary>
         /// 应用实例版本
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public long? InstanceVersion{ get; set; }
 
         /// <summary>
         /// 应用实例创建时间
         /// </summary>
-        [JsonProperty("InstanceCreatedAt")]
+        [Newtonsoft.Json.JsonProperty("InstanceCreatedAt")]
         public long? InstanceCreatedAt{ get; set; }
 
         /// <summary>
         /// 应用实例部署状态. 0:running, 1:deleting
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 应用实例部署创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public long? CreatedAt{ get; set; }
 
         /// <summary>
         /// 应用实例部署更新时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public long? UpdatedAt{ get; set; }
 
         /// <summary>
         /// 应用类型：0:NormalApp普通应用 1:TemplateApp模板应用 2:LightApp轻应用 3:MicroConnTemplate微连接模板 4:MicroConnApp微连接应用
         /// </summary>
-        [JsonProperty("ProjectType")]
+        [Newtonsoft.Json.JsonProperty("ProjectType")]
         public long? ProjectType{ get; set; }
 
         /// <summary>
         /// 应用版本：0:旧版 1:3.0新控制台
         /// </summary>
-        [JsonProperty("ProjectVersion")]
+        [Newtonsoft.Json.JsonProperty("ProjectVersion")]
         public long? ProjectVersion{ get; set; }
 
 

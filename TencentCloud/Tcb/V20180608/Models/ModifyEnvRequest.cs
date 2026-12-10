@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEnvRequest : AbstractModel
+    public class ModifyEnvRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>环境ID</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>环境备注名</p><p>入参限制：最大长度为32</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>按量计费QPS上限，大于套餐配额时生效。-1表示关闭QPS按量计费。</p>
         /// </summary>
-        [JsonProperty("CustomQps")]
+        [Newtonsoft.Json.JsonProperty("CustomQps")]
         public long? CustomQps{ get; set; }
 
 

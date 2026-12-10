@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Nlp.V20190408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Entity : AbstractModel
+    public class Entity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基础词。
         /// </summary>
-        [JsonProperty("Word")]
+        [Newtonsoft.Json.JsonProperty("Word")]
         public string Word{ get; set; }
 
         /// <summary>
         /// 基础词在NormalText中的起始位置。
         /// </summary>
-        [JsonProperty("BeginOffset")]
+        [Newtonsoft.Json.JsonProperty("BeginOffset")]
         public long? BeginOffset{ get; set; }
 
         /// <summary>
         /// 基础词的长度。
         /// </summary>
-        [JsonProperty("Length")]
+        [Newtonsoft.Json.JsonProperty("Length")]
         public long? Length{ get; set; }
 
         /// <summary>
         /// 实体类型的标准名字。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 类型名字的自然语言表达。（中文或英文）
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

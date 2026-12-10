@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeAutoScaleStrategy : AbstractModel
+    public class TimeAutoScaleStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略名字，集群内唯一。
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// 策略触发后的冷却时间，该段时间内，将不能触发弹性扩缩容。
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public ulong? IntervalTime{ get; set; }
 
         /// <summary>
         /// 扩缩容动作，1表示扩容，2表示缩容。
         /// </summary>
-        [JsonProperty("ScaleAction")]
+        [Newtonsoft.Json.JsonProperty("ScaleAction")]
         public ulong? ScaleAction{ get; set; }
 
         /// <summary>
         /// 扩缩容数量。
         /// </summary>
-        [JsonProperty("ScaleNum")]
+        [Newtonsoft.Json.JsonProperty("ScaleNum")]
         public ulong? ScaleNum{ get; set; }
 
         /// <summary>
         /// 规则状态，1表示有效，2表示无效，3表示暂停。必须填写
         /// </summary>
-        [JsonProperty("StrategyStatus")]
+        [Newtonsoft.Json.JsonProperty("StrategyStatus")]
         public ulong? StrategyStatus{ get; set; }
 
         /// <summary>
         /// 规则优先级，越小越高。
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
         /// 当多条规则同时触发，其中某些未真正执行时，在该时间范围内，将会重试。
         /// </summary>
-        [JsonProperty("RetryValidTime")]
+        [Newtonsoft.Json.JsonProperty("RetryValidTime")]
         public ulong? RetryValidTime{ get; set; }
 
         /// <summary>
         /// 时间扩缩容重复策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RepeatStrategy")]
+        [Newtonsoft.Json.JsonProperty("RepeatStrategy")]
         public RepeatStrategy RepeatStrategy{ get; set; }
 
         /// <summary>
         /// 策略唯一ID。
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
         /// 优雅缩容开关
         /// </summary>
-        [JsonProperty("GraceDownFlag")]
+        [Newtonsoft.Json.JsonProperty("GraceDownFlag")]
         public bool? GraceDownFlag{ get; set; }
 
         /// <summary>
         /// 优雅缩容等待时间
         /// </summary>
-        [JsonProperty("GraceDownTime")]
+        [Newtonsoft.Json.JsonProperty("GraceDownTime")]
         public long? GraceDownTime{ get; set; }
 
         /// <summary>
         /// 是否开启任务保护
         /// </summary>
-        [JsonProperty("GraceDownProtectFlag")]
+        [Newtonsoft.Json.JsonProperty("GraceDownProtectFlag")]
         public bool? GraceDownProtectFlag{ get; set; }
 
         /// <summary>
         /// 绑定标签列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 预设配置组
         /// </summary>
-        [JsonProperty("ConfigGroupAssigned")]
+        [Newtonsoft.Json.JsonProperty("ConfigGroupAssigned")]
         public string ConfigGroupAssigned{ get; set; }
 
         /// <summary>
@@ -117,57 +115,57 @@ namespace TencentCloud.Emr.V20190103.Models
         /// "CPU"表示按照机器的核数计算。
         /// "MEMORYGB"表示按照机器内存数计算。
         /// </summary>
-        [JsonProperty("MeasureMethod")]
+        [Newtonsoft.Json.JsonProperty("MeasureMethod")]
         public string MeasureMethod{ get; set; }
 
         /// <summary>
         /// 销毁策略, "DEFAULT",默认销毁策略，由缩容规则触发缩容，"TIMING"表示定时销毁
         /// </summary>
-        [JsonProperty("TerminatePolicy")]
+        [Newtonsoft.Json.JsonProperty("TerminatePolicy")]
         public string TerminatePolicy{ get; set; }
 
         /// <summary>
         /// 最长使用时间， 秒数，最短1小时，最长24小时
         /// </summary>
-        [JsonProperty("MaxUse")]
+        [Newtonsoft.Json.JsonProperty("MaxUse")]
         public long? MaxUse{ get; set; }
 
         /// <summary>
         /// 节点部署服务列表。部署服务仅填写HDFS、YARN。[组件名对应的映射关系表](https://cloud.tencent.com/document/product/589/98760)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SoftDeployInfo")]
+        [Newtonsoft.Json.JsonProperty("SoftDeployInfo")]
         public long?[] SoftDeployInfo{ get; set; }
 
         /// <summary>
         /// 启动进程列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceNodeInfo")]
+        [Newtonsoft.Json.JsonProperty("ServiceNodeInfo")]
         public long?[] ServiceNodeInfo{ get; set; }
 
         /// <summary>
         /// 补偿扩容，0表示不开启，1表示开启
         /// </summary>
-        [JsonProperty("CompensateFlag")]
+        [Newtonsoft.Json.JsonProperty("CompensateFlag")]
         public long? CompensateFlag{ get; set; }
 
         /// <summary>
         /// 伸缩组id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// 优雅缩容业务pod标签，当node不存在上述pod或超过优雅缩容时间时，缩容节点
         /// </summary>
-        [JsonProperty("GraceDownLabel")]
+        [Newtonsoft.Json.JsonProperty("GraceDownLabel")]
         public TkeLabel[] GraceDownLabel{ get; set; }
 
         /// <summary>
         /// 任务保护时间
         /// </summary>
-        [JsonProperty("GraceDownProtectTime")]
+        [Newtonsoft.Json.JsonProperty("GraceDownProtectTime")]
         public long? GraceDownProtectTime{ get; set; }
 
 

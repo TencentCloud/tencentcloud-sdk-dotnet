@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSealPoliciesRequest : AbstractModel
+    public class DeleteSealPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息。
         /// 注: `在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 印章授权编码数组。这个参数跟下面的SealId其中一个必填，另外一个可选填
         /// </summary>
-        [JsonProperty("PolicyIds")]
+        [Newtonsoft.Json.JsonProperty("PolicyIds")]
         public string[] PolicyIds{ get; set; }
 
         /// <summary>
@@ -43,21 +41,21 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 可登录腾讯电子签控制台，在 "印章"->"印章中心"选择查看的印章，在"印章详情" 中查看某个印章的SealId(在页面中展示为印章ID)。
         /// 注：印章ID。这个参数跟上面的PolicyIds其中一个必填，另外一个可选填。
         /// </summary>
-        [JsonProperty("SealId")]
+        [Newtonsoft.Json.JsonProperty("SealId")]
         public string SealId{ get; set; }
 
         /// <summary>
         /// 待授权的员工ID，员工在腾讯电子签平台的唯一身份标识，为32位字符串。
         /// 可登录腾讯电子签控制台，在 "更多能力"->"组织管理" 中查看某位员工的UserId(在页面中展示为用户ID)。
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// 代理企业和员工的信息。
         /// 在集团企业代理子企业操作的场景中，需设置此参数。在此情境下，ProxyOrganizationId（子企业的组织ID）为必填项。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
 

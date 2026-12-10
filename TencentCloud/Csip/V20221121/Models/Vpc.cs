@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Vpc : AbstractModel
+    public class Vpc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子网(只支持32位)
         /// </summary>
-        [JsonProperty("Subnet")]
+        [Newtonsoft.Json.JsonProperty("Subnet")]
         public ulong? Subnet{ get; set; }
 
         /// <summary>
         /// 互通vpc(只支持32位)
         /// </summary>
-        [JsonProperty("ConnectedVpc")]
+        [Newtonsoft.Json.JsonProperty("ConnectedVpc")]
         public ulong? ConnectedVpc{ get; set; }
 
         /// <summary>
         /// 资产id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// region区域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 云服务器(只支持32位)
         /// </summary>
-        [JsonProperty("CVM")]
+        [Newtonsoft.Json.JsonProperty("CVM")]
         public ulong? CVM{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag[] Tag{ get; set; }
 
         /// <summary>
         /// dns域名
         /// </summary>
-        [JsonProperty("DNS")]
+        [Newtonsoft.Json.JsonProperty("DNS")]
         public string[] DNS{ get; set; }
 
         /// <summary>
         /// 资产名称
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// cidr网段
         /// </summary>
-        [JsonProperty("CIDR")]
+        [Newtonsoft.Json.JsonProperty("CIDR")]
         public string CIDR{ get; set; }
 
         /// <summary>
         /// 资产创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 昵称
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// 是否新资产 1新
         /// </summary>
-        [JsonProperty("IsNewAsset")]
+        [Newtonsoft.Json.JsonProperty("IsNewAsset")]
         public ulong? IsNewAsset{ get; set; }
 
         /// <summary>
         /// 是否核心资产1是 2不是
         /// </summary>
-        [JsonProperty("IsCore")]
+        [Newtonsoft.Json.JsonProperty("IsCore")]
         public ulong? IsCore{ get; set; }
 
 

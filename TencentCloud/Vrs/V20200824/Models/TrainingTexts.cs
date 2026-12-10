@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Vrs.V20200824.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrainingTexts : AbstractModel
+    public class TrainingTexts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 训练文本列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainingTextList")]
+        [Newtonsoft.Json.JsonProperty("TrainingTextList")]
         public TrainingText[] TrainingTextList{ get; set; }
 
 

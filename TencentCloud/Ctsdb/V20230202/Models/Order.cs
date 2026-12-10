@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ctsdb.V20230202.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Order : AbstractModel
+    public class Order : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 排序方式
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

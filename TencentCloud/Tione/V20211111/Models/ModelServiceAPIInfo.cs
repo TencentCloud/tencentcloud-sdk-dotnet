@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelServiceAPIInfo : AbstractModel
+    public class ModelServiceAPIInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务组ID
         /// </summary>
-        [JsonProperty("ServiceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ServiceGroupId")]
         public string ServiceGroupId{ get; set; }
 
         /// <summary>
         /// 服务组名称
         /// </summary>
-        [JsonProperty("ServiceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ServiceGroupName")]
         public string ServiceGroupName{ get; set; }
 
         /// <summary>
         /// 服务ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 服务版本
         /// </summary>
-        [JsonProperty("ServiceVersion")]
+        [Newtonsoft.Json.JsonProperty("ServiceVersion")]
         public string ServiceVersion{ get; set; }
 
         /// <summary>
         /// URL前缀
         /// </summary>
-        [JsonProperty("URLPrefix")]
+        [Newtonsoft.Json.JsonProperty("URLPrefix")]
         public string URLPrefix{ get; set; }
 
         /// <summary>
         /// 路径后缀
         /// </summary>
-        [JsonProperty("PathSuffix")]
+        [Newtonsoft.Json.JsonProperty("PathSuffix")]
         public string PathSuffix{ get; set; }
 
         /// <summary>
         /// 鉴权Token
         /// </summary>
-        [JsonProperty("AuthToken")]
+        [Newtonsoft.Json.JsonProperty("AuthToken")]
         public string AuthToken{ get; set; }
 
 

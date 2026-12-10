@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImmutableTagRule : AbstractModel
+    public class ImmutableTagRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库匹配规则
         /// </summary>
-        [JsonProperty("RepositoryPattern")]
+        [Newtonsoft.Json.JsonProperty("RepositoryPattern")]
         public string RepositoryPattern{ get; set; }
 
         /// <summary>
         /// Tag 匹配规则
         /// </summary>
-        [JsonProperty("TagPattern")]
+        [Newtonsoft.Json.JsonProperty("TagPattern")]
         public string TagPattern{ get; set; }
 
         /// <summary>
         /// repoMatches或repoExcludes
         /// </summary>
-        [JsonProperty("RepositoryDecoration")]
+        [Newtonsoft.Json.JsonProperty("RepositoryDecoration")]
         public string RepositoryDecoration{ get; set; }
 
         /// <summary>
         /// matches或excludes
         /// </summary>
-        [JsonProperty("TagDecoration")]
+        [Newtonsoft.Json.JsonProperty("TagDecoration")]
         public string TagDecoration{ get; set; }
 
         /// <summary>
         /// 禁用规则
         /// </summary>
-        [JsonProperty("Disabled")]
+        [Newtonsoft.Json.JsonProperty("Disabled")]
         public bool? Disabled{ get; set; }
 
         /// <summary>
         /// 规则 Id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("NsName")]
+        [Newtonsoft.Json.JsonProperty("NsName")]
         public string NsName{ get; set; }
 
 

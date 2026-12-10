@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHostWafInstanceListRequest : AbstractModel
+    public class DescribeHostWafInstanceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待部署的证书ID
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// 是否查询缓存，1：是； 0：否， 默认为查询缓存，缓存半小时
         /// </summary>
-        [JsonProperty("IsCache")]
+        [Newtonsoft.Json.JsonProperty("IsCache")]
         public ulong? IsCache{ get; set; }
 
         /// <summary>
         /// 过滤参数列表； FilterKey：domainMatch（查询域名是否匹配的实例列表） FilterValue：1，表示查询匹配； 0，表示查询不匹配； 默认查询匹配
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 部署资源类型，如waf
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         [System.Obsolete]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 已部署的证书ID
         /// </summary>
-        [JsonProperty("OldCertificateId")]
+        [Newtonsoft.Json.JsonProperty("OldCertificateId")]
         public string OldCertificateId{ get; set; }
 
 

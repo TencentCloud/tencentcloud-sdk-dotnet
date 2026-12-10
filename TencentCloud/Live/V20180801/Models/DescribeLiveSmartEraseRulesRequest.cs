@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveSmartEraseRulesRequest : AbstractModel
+    public class DescribeLiveSmartEraseRulesRequest : TencentCloud.Common.AbstractModel
     {
         
 

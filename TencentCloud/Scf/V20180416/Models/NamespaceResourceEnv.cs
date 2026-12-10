@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamespaceResourceEnv : AbstractModel
+    public class NamespaceResourceEnv : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基于TKE集群的资源池
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TKE")]
+        [Newtonsoft.Json.JsonProperty("TKE")]
         public NamespaceResourceEnvTKE TKE{ get; set; }
 
         /// <summary>
         /// 近离线计算类型的命名空间
         /// </summary>
-        [JsonProperty("OFFLINE")]
+        [Newtonsoft.Json.JsonProperty("OFFLINE")]
         public bool? OFFLINE{ get; set; }
 
 

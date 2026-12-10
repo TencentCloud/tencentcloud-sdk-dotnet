@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteApiKeyRequest : AbstractModel
+    public class DeleteApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>apiKey的Id</p>
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
 

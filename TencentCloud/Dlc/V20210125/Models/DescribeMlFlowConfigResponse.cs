@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMlFlowConfigResponse : AbstractModel
+    public class DescribeMlFlowConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>MLflow 的实验 ID，对应训练作业配置</p>
         /// </summary>
-        [JsonProperty("ExperimentID")]
+        [Newtonsoft.Json.JsonProperty("ExperimentID")]
         public string ExperimentID{ get; set; }
 
         /// <summary>
         /// <p>MLflow 的 RunID，对应训练作业实例 ID</p>
         /// </summary>
-        [JsonProperty("RunID")]
+        [Newtonsoft.Json.JsonProperty("RunID")]
         public string RunID{ get; set; }
 
         /// <summary>
         /// <p>实例级 MLflow 模式：local / remote / none。云上一般为 Remote</p><p>枚举值：</p><ul><li>remote： 使用远程 MLflow </li><li>local： 使用本地启动的 MLflow</li><li>none： 不启用 MLflow</li></ul>
         /// </summary>
-        [JsonProperty("MlFlowMode")]
+        [Newtonsoft.Json.JsonProperty("MlFlowMode")]
         public string MlFlowMode{ get; set; }
 
         /// <summary>
         /// <p>实例级 MLflow 访问 URL</p>
         /// </summary>
-        [JsonProperty("MlFlowUrl")]
+        [Newtonsoft.Json.JsonProperty("MlFlowUrl")]
         public string MlFlowUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

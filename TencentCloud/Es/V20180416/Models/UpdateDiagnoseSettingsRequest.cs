@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDiagnoseSettingsRequest : AbstractModel
+    public class UpdateDiagnoseSettingsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 0：开启智能运维；-1：关闭智能运维
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 智能运维每天定时巡检时间，时间格式为HH:00:00，例如15:00:00
         /// </summary>
-        [JsonProperty("CronTime")]
+        [Newtonsoft.Json.JsonProperty("CronTime")]
         public string CronTime{ get; set; }
 
 

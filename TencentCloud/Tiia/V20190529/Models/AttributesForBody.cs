@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttributesForBody : AbstractModel
+    public class AttributesForBody : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人体框。当不开启人体检测时，内部参数默认为0。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Rect")]
+        [Newtonsoft.Json.JsonProperty("Rect")]
         public ImageRect Rect{ get; set; }
 
         /// <summary>
         /// 人体检测置信度。取值0-1之间，当不开启人体检测开关时默认为0。
         /// </summary>
-        [JsonProperty("DetectConfidence")]
+        [Newtonsoft.Json.JsonProperty("DetectConfidence")]
         public float? DetectConfidence{ get; set; }
 
         /// <summary>
         /// 属性信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Attributes")]
+        [Newtonsoft.Json.JsonProperty("Attributes")]
         public BodyAttributes[] Attributes{ get; set; }
 
 

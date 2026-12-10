@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRegionAndPriceRequest : AbstractModel
+    public class DescribeRegionAndPriceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP版本，可取值：IPv4、IPv6，默认值IPv4
         /// </summary>
-        [JsonProperty("IPAddressVersion")]
+        [Newtonsoft.Json.JsonProperty("IPAddressVersion")]
         public string IPAddressVersion{ get; set; }
 
         /// <summary>
         /// 通道套餐类型，Thunder表示标准通道组，Accelerator表示游戏加速器通道，CrossBorder表示跨境通道。
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
 

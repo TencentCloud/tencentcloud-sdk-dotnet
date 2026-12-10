@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationInfo : AbstractModel
+    public class ApplicationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 应用描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 应用的环境配置
         /// </summary>
-        [JsonProperty("ConfigEnvironment")]
+        [Newtonsoft.Json.JsonProperty("ConfigEnvironment")]
         public string ConfigEnvironment{ get; set; }
 
         /// <summary>
         /// 系统盘大小下限，单位GB
         /// </summary>
-        [JsonProperty("MinSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MinSystemDiskSize")]
         public long? MinSystemDiskSize{ get; set; }
 
         /// <summary>
         /// 应用类型，目前该项取值可以为PUBLIC_APPLICATION（公共应用）；PRIVATE_APPLICATION（自定义应用）；COMMUNITY_APPLICATION（社区应用）
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
         /// <summary>
         /// 应用状态：CREATING-创建中；ONLINE -正常在线；DELETING -删除中；ARREARS - 欠费隔离
         /// 示例值：ONLINE
         /// </summary>
-        [JsonProperty("ApplicationState")]
+        [Newtonsoft.Json.JsonProperty("ApplicationState")]
         public string ApplicationState{ get; set; }
 
         /// <summary>
         /// 应用创建时间，格式：%Y-%m-%d %H:%M:%S
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 应用大小，单位GB
         /// </summary>
-        [JsonProperty("ApplicationSize")]
+        [Newtonsoft.Json.JsonProperty("ApplicationSize")]
         public long? ApplicationSize{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLoraDeviceRequest : AbstractModel
+    public class CreateLoraDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品Id ，创建产品时腾讯云为用户分配全局唯一的Id
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 设备类型 ，目前支持A、B、C三种
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// LoRa应用UUID
         /// </summary>
-        [JsonProperty("AppEui")]
+        [Newtonsoft.Json.JsonProperty("AppEui")]
         public string AppEui{ get; set; }
 
         /// <summary>
         /// LoRa设备UUID
         /// </summary>
-        [JsonProperty("DeviceEui")]
+        [Newtonsoft.Json.JsonProperty("DeviceEui")]
         public string DeviceEui{ get; set; }
 
         /// <summary>
         /// LoRa应用密钥
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// LoRa设备验证密钥
         /// </summary>
-        [JsonProperty("AuthKey")]
+        [Newtonsoft.Json.JsonProperty("AuthKey")]
         public string AuthKey{ get; set; }
 
         /// <summary>
         /// 设备备注
         /// </summary>
-        [JsonProperty("Memo")]
+        [Newtonsoft.Json.JsonProperty("Memo")]
         public string Memo{ get; set; }
 
 

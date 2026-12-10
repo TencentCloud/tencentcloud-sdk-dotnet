@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPGroup : AbstractModel
+    public class IPGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>IP 组 Id，创建时填 0 即可。</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// <p>IP 组名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>IP 组内容，仅支持 IP 及 IP 网段。</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string[] Content{ get; set; }
 
         /// <summary>
         /// <p>IP 组中正在生效的 IP 或网段个数。作为出参时有效，作为入参时无需填写该字段。</p>
         /// </summary>
-        [JsonProperty("IPTotalCount")]
+        [Newtonsoft.Json.JsonProperty("IPTotalCount")]
         public long? IPTotalCount{ get; set; }
 
         /// <summary>
         /// <p>IP 定时过期信息。<br>作为入参，用于为指定的 IP 地址或网段配置定时过期时间。<br>作为出参，包含以下两类信息：</p><li>当前未到期的定时过期信息：尚未触发的过期配置。</li><li>一周内已到期的定时过期信息：已触发的过期配置。</li>
         /// </summary>
-        [JsonProperty("IPExpireInfo")]
+        [Newtonsoft.Json.JsonProperty("IPExpireInfo")]
         public IPExpireInfo[] IPExpireInfo{ get; set; }
 
         /// <summary>
         /// <p>IP 组被引用的数量。</p>
         /// </summary>
-        [JsonProperty("RefCount")]
+        [Newtonsoft.Json.JsonProperty("RefCount")]
         public long? RefCount{ get; set; }
 
 

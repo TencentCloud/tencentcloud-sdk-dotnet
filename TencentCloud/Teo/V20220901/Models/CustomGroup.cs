@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomGroup : AbstractModel
+    public class CustomGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义组的唯一标识 ID。</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>自定义组名称。</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>自定义组类型。</p><p>枚举值：</p><ul><li>TLSFingerprint： TLS 指纹组</li><li>UA： UA 组</li><li>Referer： Referer 组</li></ul>
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// <p>自定义组条目列表。</p>
         /// </summary>
-        [JsonProperty("GroupItems")]
+        [Newtonsoft.Json.JsonProperty("GroupItems")]
         public CustomGroupItem[] GroupItems{ get; set; }
 
         /// <summary>
         /// <p>自定义组条目总数量。</p>
         /// </summary>
-        [JsonProperty("GroupItemTotalCount")]
+        [Newtonsoft.Json.JsonProperty("GroupItemTotalCount")]
         public long? GroupItemTotalCount{ get; set; }
 
         /// <summary>
         /// <p>自定义组被引用的次数。</p>
         /// </summary>
-        [JsonProperty("RefCount")]
+        [Newtonsoft.Json.JsonProperty("RefCount")]
         public long? RefCount{ get; set; }
 
 

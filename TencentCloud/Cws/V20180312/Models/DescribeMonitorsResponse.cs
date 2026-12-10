@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMonitorsResponse : AbstractModel
+    public class DescribeMonitorsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监控任务列表。
         /// </summary>
-        [JsonProperty("Monitors")]
+        [Newtonsoft.Json.JsonProperty("Monitors")]
         public MonitorsDetail[] Monitors{ get; set; }
 
         /// <summary>
         /// 监控任务数量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

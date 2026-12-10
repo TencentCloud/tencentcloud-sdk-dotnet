@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMigrationRequest : AbstractModel
+    public class DeleteMigrationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 迁移任务ID
         /// </summary>
-        [JsonProperty("MigrateId")]
+        [Newtonsoft.Json.JsonProperty("MigrateId")]
         public ulong? MigrateId{ get; set; }
 
 

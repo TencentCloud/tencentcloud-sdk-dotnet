@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sslpod.V20190605.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefreshDomainRequest : AbstractModel
+    public class RefreshDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名列表中的ID，可通过搜索域名接口获得
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public long? DomainId{ get; set; }
 
 

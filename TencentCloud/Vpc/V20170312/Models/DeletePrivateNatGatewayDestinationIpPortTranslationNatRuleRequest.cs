@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePrivateNatGatewayDestinationIpPortTranslationNatRuleRequest : AbstractModel
+    public class DeletePrivateNatGatewayDestinationIpPortTranslationNatRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私网网关唯一`ID`，形如：`intranat-xxxxxxxx`。
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// 目的端口转换规则数组。
         /// </summary>
-        [JsonProperty("LocalDestinationIpPortTranslationNatRules")]
+        [Newtonsoft.Json.JsonProperty("LocalDestinationIpPortTranslationNatRules")]
         public LocalDestinationIpPortTranslationNatRule[] LocalDestinationIpPortTranslationNatRules{ get; set; }
 
 

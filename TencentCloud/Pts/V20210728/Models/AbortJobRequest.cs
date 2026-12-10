@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbortJobRequest : AbstractModel
+    public class AbortJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待停止的压测任务的 ID（所有的压测任务 ID 可以从 DescribeJobs 接口获取）
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 场景ID
         /// </summary>
-        [JsonProperty("ScenarioId")]
+        [Newtonsoft.Json.JsonProperty("ScenarioId")]
         public string ScenarioId{ get; set; }
 
         /// <summary>
         /// 中断原因
         /// </summary>
-        [JsonProperty("AbortReason")]
+        [Newtonsoft.Json.JsonProperty("AbortReason")]
         public long? AbortReason{ get; set; }
 
 

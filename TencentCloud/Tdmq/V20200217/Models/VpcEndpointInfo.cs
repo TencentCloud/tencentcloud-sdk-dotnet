@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcEndpointInfo : AbstractModel
+    public class VpcEndpointInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>vpc的id</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网id</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>vpc接入点信息</p>
         /// </summary>
-        [JsonProperty("VpcEndpoint")]
+        [Newtonsoft.Json.JsonProperty("VpcEndpoint")]
         public string VpcEndpoint{ get; set; }
 
         /// <summary>
         /// <p>vpc接入点状态 OFF/ON/CREATING/DELETING</p>
         /// </summary>
-        [JsonProperty("VpcDataStreamEndpointStatus")]
+        [Newtonsoft.Json.JsonProperty("VpcDataStreamEndpointStatus")]
         public string VpcDataStreamEndpointStatus{ get; set; }
 
         /// <summary>
         /// <p>TLS加密的数据流接入点</p>
         /// </summary>
-        [JsonProperty("VpcTlsEndpoint")]
+        [Newtonsoft.Json.JsonProperty("VpcTlsEndpoint")]
         public string VpcTlsEndpoint{ get; set; }
 
         /// <summary>
         /// <p>VPC 接入点操作失败的错误信息</p>
         /// </summary>
-        [JsonProperty("VpcErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("VpcErrorMessage")]
         public string VpcErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>接入点ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>vpc Stream接入点</p>
         /// </summary>
-        [JsonProperty("VpcStreamEndpoint")]
+        [Newtonsoft.Json.JsonProperty("VpcStreamEndpoint")]
         public string VpcStreamEndpoint{ get; set; }
 
 

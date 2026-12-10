@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublishMessageRequest : AbstractModel
+    public class PublishMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息发往的主题。命名规则：${ProductId}/${DeviceName}/[a-zA-Z0-9:_-]{1,128}
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// 消息内容
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 服务质量等级，取值为0或1
         /// </summary>
-        [JsonProperty("Qos")]
+        [Newtonsoft.Json.JsonProperty("Qos")]
         public ulong? Qos{ get; set; }
 
         /// <summary>
         /// Payload内容的编码格式，取值为base64或空。base64表示云端将收到的请求数据进行base64解码后下发到设备，空则直接将原始内容下发到设备
         /// </summary>
-        [JsonProperty("PayloadEncoding")]
+        [Newtonsoft.Json.JsonProperty("PayloadEncoding")]
         public string PayloadEncoding{ get; set; }
 
 

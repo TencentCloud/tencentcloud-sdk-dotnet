@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GovernanceLaneRule : AbstractModel
+    public class GovernanceLaneRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 泳道规则ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 泳道名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 泳道所属泳道组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LaneGroup")]
+        [Newtonsoft.Json.JsonProperty("LaneGroup")]
         public string LaneGroup{ get; set; }
 
         /// <summary>
         /// 泳道规则启用状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// 流量标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrafficLabels")]
+        [Newtonsoft.Json.JsonProperty("TrafficLabels")]
         public Argument[] TrafficLabels{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// OR：或
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrafficMatchMode")]
+        [Newtonsoft.Json.JsonProperty("TrafficMatchMode")]
         public string TrafficMatchMode{ get; set; }
 
         /// <summary>
@@ -74,62 +72,62 @@ namespace TencentCloud.Tse.V20201207.Models
         /// PERMISSIVE：宽松匹配
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LaneMatchMode")]
+        [Newtonsoft.Json.JsonProperty("LaneMatchMode")]
         public string LaneMatchMode{ get; set; }
 
         /// <summary>
         /// 泳道灰度规则
         /// </summary>
-        [JsonProperty("TrafficGray")]
+        [Newtonsoft.Json.JsonProperty("TrafficGray")]
         public TrafficGray TrafficGray{ get; set; }
 
         /// <summary>
         /// 泳道规则描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 泳道标签内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LaneLabelValue")]
+        [Newtonsoft.Json.JsonProperty("LaneLabelValue")]
         public string LaneLabelValue{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 启用时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableTime")]
+        [Newtonsoft.Json.JsonProperty("EnableTime")]
         public string EnableTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 泳道规则优先级
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 规则摘要
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Revision")]
+        [Newtonsoft.Json.JsonProperty("Revision")]
         public string Revision{ get; set; }
 
 

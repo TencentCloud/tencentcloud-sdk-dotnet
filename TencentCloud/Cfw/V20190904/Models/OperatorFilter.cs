@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperatorFilter : AbstractModel
+    public class OperatorFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤字段
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 匹配的值
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 14：按位与 field & value = value
         /// 15：between and field between value1 and value2
         /// </summary>
-        [JsonProperty("OperatorType")]
+        [Newtonsoft.Json.JsonProperty("OperatorType")]
         public ulong? OperatorType{ get; set; }
 
 

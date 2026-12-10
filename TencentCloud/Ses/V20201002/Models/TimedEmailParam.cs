@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimedEmailParam : AbstractModel
+    public class TimedEmailParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定时发送邮件的开始时间
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
 

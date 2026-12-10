@@ -17,242 +17,240 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatasetInfo : AbstractModel
+    public class DatasetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据集id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetId")]
+        [Newtonsoft.Json.JsonProperty("DatasetId")]
         public string DatasetId{ get; set; }
 
         /// <summary>
         /// 数据集名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetName")]
+        [Newtonsoft.Json.JsonProperty("DatasetName")]
         public string DatasetName{ get; set; }
 
         /// <summary>
         /// 数据集创建者
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 数据集版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetVersion")]
+        [Newtonsoft.Json.JsonProperty("DatasetVersion")]
         public string DatasetVersion{ get; set; }
 
         /// <summary>
         /// 数据集类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetType")]
+        [Newtonsoft.Json.JsonProperty("DatasetType")]
         public string DatasetType{ get; set; }
 
         /// <summary>
         /// 数据集标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetTags")]
+        [Newtonsoft.Json.JsonProperty("DatasetTags")]
         public Tag[] DatasetTags{ get; set; }
 
         /// <summary>
         /// 数据集对应标注任务名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetAnnotationTaskName")]
+        [Newtonsoft.Json.JsonProperty("DatasetAnnotationTaskName")]
         public string DatasetAnnotationTaskName{ get; set; }
 
         /// <summary>
         /// 数据集对应标注任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetAnnotationTaskId")]
+        [Newtonsoft.Json.JsonProperty("DatasetAnnotationTaskId")]
         public string DatasetAnnotationTaskId{ get; set; }
 
         /// <summary>
         /// 处理进度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public long? Process{ get; set; }
 
         /// <summary>
         /// 数据集状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetStatus")]
+        [Newtonsoft.Json.JsonProperty("DatasetStatus")]
         public string DatasetStatus{ get; set; }
 
         /// <summary>
         /// 错误详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// 数据集创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 数据集更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 外部任务类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExternalTaskType")]
+        [Newtonsoft.Json.JsonProperty("ExternalTaskType")]
         public string ExternalTaskType{ get; set; }
 
         /// <summary>
         /// 数据集存储大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetSize")]
+        [Newtonsoft.Json.JsonProperty("DatasetSize")]
         public string DatasetSize{ get; set; }
 
         /// <summary>
         /// 数据集数据数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileNum")]
+        [Newtonsoft.Json.JsonProperty("FileNum")]
         public ulong? FileNum{ get; set; }
 
         /// <summary>
         /// 数据集源cos 路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageDataPath")]
+        [Newtonsoft.Json.JsonProperty("StorageDataPath")]
         public CosPathInfo StorageDataPath{ get; set; }
 
         /// <summary>
         /// 数据集输出cos路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageLabelPath")]
+        [Newtonsoft.Json.JsonProperty("StorageLabelPath")]
         public CosPathInfo StorageLabelPath{ get; set; }
 
         /// <summary>
         /// 数据集标注状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnnotationStatus")]
+        [Newtonsoft.Json.JsonProperty("AnnotationStatus")]
         public string AnnotationStatus{ get; set; }
 
         /// <summary>
         /// 数据集类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnnotationType")]
+        [Newtonsoft.Json.JsonProperty("AnnotationType")]
         public string AnnotationType{ get; set; }
 
         /// <summary>
         /// 数据集标注格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnnotationFormat")]
+        [Newtonsoft.Json.JsonProperty("AnnotationFormat")]
         public string AnnotationFormat{ get; set; }
 
         /// <summary>
         /// 数据集范围
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetScope")]
+        [Newtonsoft.Json.JsonProperty("DatasetScope")]
         public string DatasetScope{ get; set; }
 
         /// <summary>
         /// 数据集OCR子场景
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OcrScene")]
+        [Newtonsoft.Json.JsonProperty("OcrScene")]
         public string OcrScene{ get; set; }
 
         /// <summary>
         /// 数据集字典修改状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnnotationKeyStatus")]
+        [Newtonsoft.Json.JsonProperty("AnnotationKeyStatus")]
         public string AnnotationKeyStatus{ get; set; }
 
         /// <summary>
         /// 内容类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// 数据集建模类别。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetScene")]
+        [Newtonsoft.Json.JsonProperty("DatasetScene")]
         public string DatasetScene{ get; set; }
 
         /// <summary>
         /// CFS配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CFSConfig")]
+        [Newtonsoft.Json.JsonProperty("CFSConfig")]
         public CFSConfig CFSConfig{ get; set; }
 
         /// <summary>
         /// 数据集标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SceneTags")]
+        [Newtonsoft.Json.JsonProperty("SceneTags")]
         public string[] SceneTags{ get; set; }
 
         /// <summary>
         /// 已标注数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NumAnnotated")]
+        [Newtonsoft.Json.JsonProperty("NumAnnotated")]
         public ulong? NumAnnotated{ get; set; }
 
         /// <summary>
         /// 标注规范
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnnotationSpecification")]
+        [Newtonsoft.Json.JsonProperty("AnnotationSpecification")]
         public string AnnotationSpecification{ get; set; }
 
         /// <summary>
         /// 标注Schema是否配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnnotationSchemaConfigured")]
+        [Newtonsoft.Json.JsonProperty("AnnotationSchemaConfigured")]
         public bool? AnnotationSchemaConfigured{ get; set; }
 
         /// <summary>
         /// 创建者名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatorNickname")]
+        [Newtonsoft.Json.JsonProperty("CreatorNickname")]
         public string CreatorNickname{ get; set; }
 
         /// <summary>
         /// cfs路径是否有修改
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsCfsUpdated")]
+        [Newtonsoft.Json.JsonProperty("IsCfsUpdated")]
         public bool? IsCfsUpdated{ get; set; }
 
 

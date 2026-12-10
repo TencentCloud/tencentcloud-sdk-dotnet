@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIncrementBackupSetsRequest : AbstractModel
+    public class DescribeIncrementBackupSetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份计划 ID。
         /// </summary>
-        [JsonProperty("BackupPlanId")]
+        [Newtonsoft.Json.JsonProperty("BackupPlanId")]
         public string BackupPlanId{ get; set; }
 
         /// <summary>
         /// 过滤条件，备份集 ID。
         /// </summary>
-        [JsonProperty("BackupSetId")]
+        [Newtonsoft.Json.JsonProperty("BackupSetId")]
         public string BackupSetId{ get; set; }
 
         /// <summary>
         /// 分页参数。取值范围为(0, 100]，默认值为20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页参数。默认值为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

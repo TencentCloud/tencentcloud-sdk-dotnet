@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Cloudapp.V20220530.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaleParam : AbstractModel
+    public class SaleParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>售卖参数标识</p>
         /// </summary>
-        [JsonProperty("ParamKey")]
+        [Newtonsoft.Json.JsonProperty("ParamKey")]
         public string ParamKey{ get; set; }
 
         /// <summary>
         /// <p>售卖参数的展示名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamKeyName")]
+        [Newtonsoft.Json.JsonProperty("ParamKeyName")]
         public string ParamKeyName{ get; set; }
 
         /// <summary>
         /// <p>参数 Id</p>
         /// </summary>
-        [JsonProperty("ParamId")]
+        [Newtonsoft.Json.JsonProperty("ParamId")]
         public string ParamId{ get; set; }
 
         /// <summary>
         /// <p>参数值 Id</p>
         /// </summary>
-        [JsonProperty("ParamValueId")]
+        [Newtonsoft.Json.JsonProperty("ParamValueId")]
         public string ParamValueId{ get; set; }
 
         /// <summary>
         /// <p>售卖参数值，当ParamType=Quant时，该值有可能为Null</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamValue")]
+        [Newtonsoft.Json.JsonProperty("ParamValue")]
         public string ParamValue{ get; set; }
 
         /// <summary>
         /// <p>售卖参数值的展示名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamValueName")]
+        [Newtonsoft.Json.JsonProperty("ParamValueName")]
         public string ParamValueName{ get; set; }
 
         /// <summary>
         /// <p>售卖参数的类型，目前支持枚举类Enum/数量类Quant</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamType")]
+        [Newtonsoft.Json.JsonProperty("ParamType")]
         public string ParamType{ get; set; }
 
         /// <summary>
         /// <p>模块ID</p>
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// <p>模块key</p>
         /// </summary>
-        [JsonProperty("ModuleKey")]
+        [Newtonsoft.Json.JsonProperty("ModuleKey")]
         public string ModuleKey{ get; set; }
 
         /// <summary>
         /// <p>模块名称</p>
         /// </summary>
-        [JsonProperty("ModuleName")]
+        [Newtonsoft.Json.JsonProperty("ModuleName")]
         public string ModuleName{ get; set; }
 
         /// <summary>
         /// <p>规格单位</p>
         /// </summary>
-        [JsonProperty("ParamUnit")]
+        [Newtonsoft.Json.JsonProperty("ParamUnit")]
         public string ParamUnit{ get; set; }
 
 

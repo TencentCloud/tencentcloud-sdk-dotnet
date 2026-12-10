@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParameterInfo : AbstractModel
+    public class ParameterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 当前值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
         /// <summary>
         /// 默认值
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public long? Default{ get; set; }
 
         /// <summary>
         /// 单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 类型, integer|string
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 最小
         /// </summary>
-        [JsonProperty("Minimum")]
+        [Newtonsoft.Json.JsonProperty("Minimum")]
         public long? Minimum{ get; set; }
 
         /// <summary>
         /// 最大
         /// </summary>
-        [JsonProperty("Maximum")]
+        [Newtonsoft.Json.JsonProperty("Maximum")]
         public long? Maximum{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifedTime")]
         [System.Obsolete]
         public string ModifedTime{ get; set; }
 
@@ -77,21 +75,21 @@ namespace TencentCloud.Apigateway.V20180808.Models
         /// 字符类型的值，当Type为string时才有意义
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValueString")]
+        [Newtonsoft.Json.JsonProperty("ValueString")]
         public string ValueString{ get; set; }
 
         /// <summary>
         /// 字符类型的默认值，当Type为string时才有意义
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultValueString")]
+        [Newtonsoft.Json.JsonProperty("DefaultValueString")]
         public string DefaultValueString{ get; set; }
 
         /// <summary>
         /// 可调整范围
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Range")]
+        [Newtonsoft.Json.JsonProperty("Range")]
         public string Range{ get; set; }
 
 

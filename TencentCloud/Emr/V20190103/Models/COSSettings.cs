@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class COSSettings : AbstractModel
+    public class COSSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// COS SecretId
         /// </summary>
-        [JsonProperty("CosSecretId")]
+        [Newtonsoft.Json.JsonProperty("CosSecretId")]
         public string CosSecretId{ get; set; }
 
         /// <summary>
         /// COS SecrectKey
         /// </summary>
-        [JsonProperty("CosSecretKey")]
+        [Newtonsoft.Json.JsonProperty("CosSecretKey")]
         public string CosSecretKey{ get; set; }
 
         /// <summary>
         /// 日志存储在COS上的路径
         /// </summary>
-        [JsonProperty("LogOnCosPath")]
+        [Newtonsoft.Json.JsonProperty("LogOnCosPath")]
         public string LogOnCosPath{ get; set; }
 
 

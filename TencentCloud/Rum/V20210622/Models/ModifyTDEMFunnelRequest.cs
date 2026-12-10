@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTDEMFunnelRequest : AbstractModel
+    public class ModifyTDEMFunnelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>漏斗id</p>
         /// </summary>
-        [JsonProperty("FunnelId")]
+        [Newtonsoft.Json.JsonProperty("FunnelId")]
         public string FunnelId{ get; set; }
 
         /// <summary>
         /// <p>漏斗名</p>
         /// </summary>
-        [JsonProperty("FunnelName")]
+        [Newtonsoft.Json.JsonProperty("FunnelName")]
         public string FunnelName{ get; set; }
 
         /// <summary>
         /// <p>漏斗步骤</p>
         /// </summary>
-        [JsonProperty("Steps")]
+        [Newtonsoft.Json.JsonProperty("Steps")]
         public FunnelStepInput[] Steps{ get; set; }
 
         /// <summary>
         /// <p>漏斗描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>漏斗状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>漏斗来源</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
 

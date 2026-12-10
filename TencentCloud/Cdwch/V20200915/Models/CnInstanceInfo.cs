@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CnInstanceInfo : AbstractModel
+    public class CnInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID值
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// cdwch-cn或者其他
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// cdwch-cn或者其他
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Running
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 运行中
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("InstanceStateInfo")]
+        [Newtonsoft.Json.JsonProperty("InstanceStateInfo")]
         public InstanceStateInfo InstanceStateInfo{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public CNResource[] Resources{ get; set; }
 
         /// <summary>
         /// desc
         /// </summary>
-        [JsonProperty("IsSecondaryZone")]
+        [Newtonsoft.Json.JsonProperty("IsSecondaryZone")]
         public string IsSecondaryZone{ get; set; }
 
         /// <summary>
         /// desc
         /// </summary>
-        [JsonProperty("SecondaryZoneInfo")]
+        [Newtonsoft.Json.JsonProperty("SecondaryZoneInfo")]
         public string SecondaryZoneInfo{ get; set; }
 
 

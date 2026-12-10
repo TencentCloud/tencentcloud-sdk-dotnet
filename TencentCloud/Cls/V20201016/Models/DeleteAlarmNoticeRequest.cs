@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAlarmNoticeRequest : AbstractModel
+    public class DeleteAlarmNoticeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通知渠道组ID。-通过[获取通知渠道组列表](https://cloud.tencent.com/document/api/614/56462)获取通知渠道组ID
         /// </summary>
-        [JsonProperty("AlarmNoticeId")]
+        [Newtonsoft.Json.JsonProperty("AlarmNoticeId")]
         public string AlarmNoticeId{ get; set; }
 
 

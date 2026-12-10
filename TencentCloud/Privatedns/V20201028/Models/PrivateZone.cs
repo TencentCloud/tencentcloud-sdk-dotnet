@@ -17,127 +17,125 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivateZone : AbstractModel
+    public class PrivateZone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有域id: zone-xxxxxxxx
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 域名所有者uin
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public long? OwnerUin{ get; set; }
 
         /// <summary>
         /// 私有域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public string UpdatedOn{ get; set; }
 
         /// <summary>
         /// 记录数
         /// </summary>
-        [JsonProperty("RecordCount")]
+        [Newtonsoft.Json.JsonProperty("RecordCount")]
         public long? RecordCount{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 绑定的Vpc列表
         /// </summary>
-        [JsonProperty("VpcSet")]
+        [Newtonsoft.Json.JsonProperty("VpcSet")]
         public VpcInfo[] VpcSet{ get; set; }
 
         /// <summary>
         /// 私有域绑定VPC状态，未关联vpc：SUSPEND，已关联VPC：ENABLED
         /// ，关联VPC失败：FAILED
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 域名递归解析状态：开通：ENABLED, 关闭，DISABLED
         /// </summary>
-        [JsonProperty("DnsForwardStatus")]
+        [Newtonsoft.Json.JsonProperty("DnsForwardStatus")]
         public string DnsForwardStatus{ get; set; }
 
         /// <summary>
         /// 标签键值对集合
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 绑定的关联账号的vpc列表
         /// </summary>
-        [JsonProperty("AccountVpcSet")]
+        [Newtonsoft.Json.JsonProperty("AccountVpcSet")]
         public AccountVpcInfoOutput[] AccountVpcSet{ get; set; }
 
         /// <summary>
         /// 是否自定义TLD
         /// </summary>
-        [JsonProperty("IsCustomTld")]
+        [Newtonsoft.Json.JsonProperty("IsCustomTld")]
         public bool? IsCustomTld{ get; set; }
 
         /// <summary>
         /// CNAME加速状态：开通：ENABLED, 关闭，DISABLED
         /// </summary>
-        [JsonProperty("CnameSpeedupStatus")]
+        [Newtonsoft.Json.JsonProperty("CnameSpeedupStatus")]
         public string CnameSpeedupStatus{ get; set; }
 
         /// <summary>
         /// 转发规则名称
         /// </summary>
-        [JsonProperty("ForwardRuleName")]
+        [Newtonsoft.Json.JsonProperty("ForwardRuleName")]
         public string ForwardRuleName{ get; set; }
 
         /// <summary>
         /// 转发规则类型：云上到云下，DOWN；云下到云上，UP，目前只支持DOWN
         /// </summary>
-        [JsonProperty("ForwardRuleType")]
+        [Newtonsoft.Json.JsonProperty("ForwardRuleType")]
         public string ForwardRuleType{ get; set; }
 
         /// <summary>
         /// 转发的地址
         /// </summary>
-        [JsonProperty("ForwardAddress")]
+        [Newtonsoft.Json.JsonProperty("ForwardAddress")]
         public string ForwardAddress{ get; set; }
 
         /// <summary>
         /// 终端节点名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndPointName")]
+        [Newtonsoft.Json.JsonProperty("EndPointName")]
         public string EndPointName{ get; set; }
 
         /// <summary>
         /// 已删除的vpc
         /// </summary>
-        [JsonProperty("DeletedVpcSet")]
+        [Newtonsoft.Json.JsonProperty("DeletedVpcSet")]
         public VpcInfo[] DeletedVpcSet{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MountMultipleStorageFileSystemRequest : AbstractModel
+    public class MountMultipleStorageFileSystemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户端集群所属的文件系统id
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 客户端集群Id
         /// </summary>
-        [JsonProperty("CustomerClusterId")]
+        [Newtonsoft.Json.JsonProperty("CustomerClusterId")]
         public string CustomerClusterId{ get; set; }
 
         /// <summary>
         /// 挂载的存储集群的id
         /// </summary>
-        [JsonProperty("StorageFileSystemId")]
+        [Newtonsoft.Json.JsonProperty("StorageFileSystemId")]
         public string StorageFileSystemId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplicaInfo : AbstractModel
+    public class ReplicaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>期望副本数</p>
         /// </summary>
-        [JsonProperty("Desired")]
+        [Newtonsoft.Json.JsonProperty("Desired")]
         public ulong? Desired{ get; set; }
 
         /// <summary>
         /// <p>可用（就绪）副本数</p>
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public ulong? Available{ get; set; }
 
 

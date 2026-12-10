@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListSecretsResponse : AbstractModel
+    public class ListSecretsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>根据State和SearchSecretName 筛选的凭据总数。</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>返回凭据信息列表。</p>
         /// </summary>
-        [JsonProperty("SecretMetadatas")]
+        [Newtonsoft.Json.JsonProperty("SecretMetadatas")]
         public SecretMetadata[] SecretMetadatas{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

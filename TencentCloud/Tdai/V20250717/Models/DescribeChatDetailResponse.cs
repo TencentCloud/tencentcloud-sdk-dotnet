@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeChatDetailResponse : AbstractModel
+    public class DescribeChatDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主账号ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 主账号Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 子账号Uin
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// 智能体实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 会话ID
         /// </summary>
-        [JsonProperty("ChatId")]
+        [Newtonsoft.Json.JsonProperty("ChatId")]
         public string ChatId{ get; set; }
 
         /// <summary>
         /// 最后一条流式TokenID
         /// </summary>
-        [JsonProperty("LastStreamingTokenId")]
+        [Newtonsoft.Json.JsonProperty("LastStreamingTokenId")]
         public long? LastStreamingTokenId{ get; set; }
 
         /// <summary>
         /// Streaming数量
         /// </summary>
-        [JsonProperty("StreamingCount")]
+        [Newtonsoft.Json.JsonProperty("StreamingCount")]
         public long? StreamingCount{ get; set; }
 
         /// <summary>
         /// 对话流列表
         /// </summary>
-        [JsonProperty("Streamings")]
+        [Newtonsoft.Json.JsonProperty("Streamings")]
         public ChatDetail[] Streamings{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

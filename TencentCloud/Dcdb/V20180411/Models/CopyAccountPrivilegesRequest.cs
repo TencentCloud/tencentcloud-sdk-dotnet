@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyAccountPrivilegesRequest : AbstractModel
+    public class CopyAccountPrivilegesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，形如：dcdbt-ow728lmc。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 源用户名
         /// </summary>
-        [JsonProperty("SrcUserName")]
+        [Newtonsoft.Json.JsonProperty("SrcUserName")]
         public string SrcUserName{ get; set; }
 
         /// <summary>
         /// 源用户允许的访问 host
         /// </summary>
-        [JsonProperty("SrcHost")]
+        [Newtonsoft.Json.JsonProperty("SrcHost")]
         public string SrcHost{ get; set; }
 
         /// <summary>
         /// 目的用户名
         /// </summary>
-        [JsonProperty("DstUserName")]
+        [Newtonsoft.Json.JsonProperty("DstUserName")]
         public string DstUserName{ get; set; }
 
         /// <summary>
         /// 目的用户允许的访问 host
         /// </summary>
-        [JsonProperty("DstHost")]
+        [Newtonsoft.Json.JsonProperty("DstHost")]
         public string DstHost{ get; set; }
 
         /// <summary>
         /// 源账号的 ReadOnly 属性
         /// </summary>
-        [JsonProperty("SrcReadOnly")]
+        [Newtonsoft.Json.JsonProperty("SrcReadOnly")]
         public string SrcReadOnly{ get; set; }
 
         /// <summary>
         /// 目的账号的 ReadOnly 属性
         /// </summary>
-        [JsonProperty("DstReadOnly")]
+        [Newtonsoft.Json.JsonProperty("DstReadOnly")]
         public string DstReadOnly{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBinlogListByVaultRequest : AbstractModel
+    public class DescribeBinlogListByVaultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 保险箱ID
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 备份ID列表
         /// </summary>
-        [JsonProperty("BackupIds")]
+        [Newtonsoft.Json.JsonProperty("BackupIds")]
         public long?[] BackupIds{ get; set; }
 
         /// <summary>
         /// 备份名称列表
         /// </summary>
-        [JsonProperty("BackupNames")]
+        [Newtonsoft.Json.JsonProperty("BackupNames")]
         public string[] BackupNames{ get; set; }
 
         /// <summary>
         /// 文件名列表
         /// </summary>
-        [JsonProperty("FileNames")]
+        [Newtonsoft.Json.JsonProperty("FileNames")]
         public string[] FileNames{ get; set; }
 
         /// <summary>
         /// 返回数量，范围: (0, 100]，默认100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，范围: [0, INF)，默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 排序字段，可选值: VaultId, VaultName, BackupSaveSeconds, LockedTime, CreateTime, UpdateTime，默认createTime
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 排序方式，可选值: desc, asc, DESC, ASC，默认desc
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

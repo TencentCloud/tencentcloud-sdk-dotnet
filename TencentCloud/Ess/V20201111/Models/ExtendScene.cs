@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtendScene : AbstractModel
+    public class ExtendScene : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,19 +31,19 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li>SIST_SEAL-深圳电子印章</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("GenerateType")]
+        [Newtonsoft.Json.JsonProperty("GenerateType")]
         public string GenerateType{ get; set; }
 
         /// <summary>
         /// 印章来源类型描述
         /// </summary>
-        [JsonProperty("GenerateTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("GenerateTypeDesc")]
         public string GenerateTypeDesc{ get; set; }
 
         /// <summary>
         /// 印章来源logo
         /// </summary>
-        [JsonProperty("GenerateTypeLogo")]
+        [Newtonsoft.Json.JsonProperty("GenerateTypeLogo")]
         public string GenerateTypeLogo{ get; set; }
 
 

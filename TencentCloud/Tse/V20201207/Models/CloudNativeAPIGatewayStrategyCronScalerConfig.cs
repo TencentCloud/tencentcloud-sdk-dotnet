@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayStrategyCronScalerConfig : AbstractModel
+    public class CloudNativeAPIGatewayStrategyCronScalerConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启定时伸缩
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         [System.Obsolete]
         public bool? Enabled{ get; set; }
 
@@ -36,14 +34,14 @@ namespace TencentCloud.Tse.V20201207.Models
         /// 定时伸缩配置参数列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public CloudNativeAPIGatewayStrategyCronScalerConfigParam[] Params{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         [System.Obsolete]
         public string CreateTime{ get; set; }
 
@@ -51,7 +49,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// 修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         [System.Obsolete]
         public string ModifyTime{ get; set; }
 
@@ -59,7 +57,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// 弹性策略ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         [System.Obsolete]
         public string StrategyId{ get; set; }
 

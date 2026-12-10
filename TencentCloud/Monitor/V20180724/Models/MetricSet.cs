@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricSet : AbstractModel
+    public class MetricSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间，每个云产品会有一个命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 指标名称
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 指标使用的单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 指标使用的单位
         /// </summary>
-        [JsonProperty("UnitCname")]
+        [Newtonsoft.Json.JsonProperty("UnitCname")]
         public string UnitCname{ get; set; }
 
         /// <summary>
         /// 指标支持的统计周期，单位是秒，如60、300
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long?[] Period{ get; set; }
 
         /// <summary>
         /// 统计周期内指标方式
         /// </summary>
-        [JsonProperty("Periods")]
+        [Newtonsoft.Json.JsonProperty("Periods")]
         public PeriodsSt[] Periods{ get; set; }
 
         /// <summary>
         /// 统计指标含义解释
         /// </summary>
-        [JsonProperty("Meaning")]
+        [Newtonsoft.Json.JsonProperty("Meaning")]
         public MetricObjectMeaning Meaning{ get; set; }
 
         /// <summary>
         /// 维度描述信息
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public DimensionsDesc[] Dimensions{ get; set; }
 
         /// <summary>
         /// 指标中文名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricCName")]
+        [Newtonsoft.Json.JsonProperty("MetricCName")]
         public string MetricCName{ get; set; }
 
         /// <summary>
         /// 指标英文名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricEName")]
+        [Newtonsoft.Json.JsonProperty("MetricEName")]
         public string MetricEName{ get; set; }
 
 

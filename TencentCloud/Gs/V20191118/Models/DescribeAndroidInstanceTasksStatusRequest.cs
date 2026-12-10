@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAndroidInstanceTasksStatusRequest : AbstractModel
+    public class DescribeAndroidInstanceTasksStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID 列表
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// 条件过滤器
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter[] Filter{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 限制量，默认为20，最大值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 时间范围限制，以天数为单位
         /// </summary>
-        [JsonProperty("RecentDays")]
+        [Newtonsoft.Json.JsonProperty("RecentDays")]
         public long? RecentDays{ get; set; }
 
 

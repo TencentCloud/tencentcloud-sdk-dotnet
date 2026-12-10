@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigSubmitContext : AbstractModel
+    public class ConfigSubmitContext : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置文件名称
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 配置文件旧内容，base64编码
         /// </summary>
-        [JsonProperty("OldConfValue")]
+        [Newtonsoft.Json.JsonProperty("OldConfValue")]
         public string OldConfValue{ get; set; }
 
         /// <summary>
         /// 配置文件新内容，base64编码
         /// </summary>
-        [JsonProperty("NewConfValue")]
+        [Newtonsoft.Json.JsonProperty("NewConfValue")]
         public string NewConfValue{ get; set; }
 
         /// <summary>
         /// 保存配置文件的路径
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// 节点ip信息，可选参数，当修改集群节点级配置（例如keeper_config.xml）时此参数必填；
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
 

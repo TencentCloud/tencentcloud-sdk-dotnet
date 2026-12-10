@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskOperationLog : AbstractModel
+    public class TaskOperationLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作步骤
         /// </summary>
-        [JsonProperty("TaskStep")]
+        [Newtonsoft.Json.JsonProperty("TaskStep")]
         public string TaskStep{ get; set; }
 
         /// <summary>
         /// 操作人
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 操作描述
         /// </summary>
-        [JsonProperty("OperationDetail")]
+        [Newtonsoft.Json.JsonProperty("OperationDetail")]
         public string OperationDetail{ get; set; }
 
         /// <summary>
         /// 操作时间
         /// </summary>
-        [JsonProperty("OperationTime")]
+        [Newtonsoft.Json.JsonProperty("OperationTime")]
         public string OperationTime{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMTokenUsage : AbstractModel
+    public class LLMTokenUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>今日提示词攻击防护 token 消耗量</p>
         /// </summary>
-        [JsonProperty("PromptUsage")]
+        [Newtonsoft.Json.JsonProperty("PromptUsage")]
         public long? PromptUsage{ get; set; }
 
         /// <summary>
         /// <p>今日内容安全文本检测 token 消耗量</p>
         /// </summary>
-        [JsonProperty("ContentTextUsage")]
+        [Newtonsoft.Json.JsonProperty("ContentTextUsage")]
         public long? ContentTextUsage{ get; set; }
 
         /// <summary>
         /// <p>今日敏感数据检测 token 消耗量</p>
         /// </summary>
-        [JsonProperty("SensitiveDataUsage")]
+        [Newtonsoft.Json.JsonProperty("SensitiveDataUsage")]
         public long? SensitiveDataUsage{ get; set; }
 
         /// <summary>
         /// <p>今日图片送检量（单位：张）</p>
         /// </summary>
-        [JsonProperty("ContentImageUsage")]
+        [Newtonsoft.Json.JsonProperty("ContentImageUsage")]
         public long? ContentImageUsage{ get; set; }
 
         /// <summary>
         /// <p>该实例近7天token总量趋势（按天，缺失日期补0）</p>
         /// </summary>
-        [JsonProperty("TokenTrend")]
+        [Newtonsoft.Json.JsonProperty("TokenTrend")]
         public LLMTokenTrendItem[] TokenTrend{ get; set; }
 
         /// <summary>
         /// <p>该实例近7天图片送检趋势（按天，缺失日期补0）</p>
         /// </summary>
-        [JsonProperty("ImageTrend")]
+        [Newtonsoft.Json.JsonProperty("ImageTrend")]
         public LLMImageTrendItem[] ImageTrend{ get; set; }
 
 

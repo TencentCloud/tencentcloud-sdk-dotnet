@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecLogDeliveryClsSettingInfo : AbstractModel
+    public class SecLogDeliveryClsSettingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志类型
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// 投递状态(true:开启 false:关闭)
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public bool? State{ get; set; }
 
         /// <summary>
         /// 区域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 日志集
         /// </summary>
-        [JsonProperty("LogSet")]
+        [Newtonsoft.Json.JsonProperty("LogSet")]
         public string LogSet{ get; set; }
 
         /// <summary>
         /// 主题ID
         /// </summary>
-        [JsonProperty("TopicID")]
+        [Newtonsoft.Json.JsonProperty("TopicID")]
         public string TopicID{ get; set; }
 
         /// <summary>
         /// 日志集名称
         /// </summary>
-        [JsonProperty("LogSetName")]
+        [Newtonsoft.Json.JsonProperty("LogSetName")]
         public string LogSetName{ get; set; }
 
         /// <summary>
         /// 主题名称
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 日志类型	
         /// </summary>
-        [JsonProperty("SubLogType")]
+        [Newtonsoft.Json.JsonProperty("SubLogType")]
         public string[] SubLogType{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
 

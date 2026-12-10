@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTWeSeeSubscriptionResponse : AbstractModel
+    public class DescribeTWeSeeSubscriptionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源 ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>套餐规格</p><p>枚举值：</p><ul><li>BASIC： 包年包月基础版</li><li>ADVANCED： 包年包月高级版</li></ul>
         /// </summary>
-        [JsonProperty("ServiceTier")]
+        [Newtonsoft.Json.JsonProperty("ServiceTier")]
         public string ServiceTier{ get; set; }
 
         /// <summary>
         /// <p>到期时间，秒级时间戳</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>启用状态，<code>true</code> 为开启，<code>false</code> 为关闭</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>订阅状态。可能取值：</p><ul><li><code>NORMAL</code>：正常</li><li><code>ISOLATED</code>：隔离</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>视觉理解配置（适用于视频理解、图片理解）</p>
         /// </summary>
-        [JsonProperty("ComprehensionConfig")]
+        [Newtonsoft.Json.JsonProperty("ComprehensionConfig")]
         public SeeComprehensionConfig ComprehensionConfig{ get; set; }
 
         /// <summary>
         /// <p>视频语义浓缩配置（适用于视频语义浓缩）</p>
         /// </summary>
-        [JsonProperty("CompHighlightConfig")]
+        [Newtonsoft.Json.JsonProperty("CompHighlightConfig")]
         public SeeCompHighlightConfig CompHighlightConfig{ get; set; }
 
         /// <summary>
         /// <p>云存事件 ID 过滤规则配置项</p>
         /// </summary>
-        [JsonProperty("EventIdFilterConfig")]
+        [Newtonsoft.Json.JsonProperty("EventIdFilterConfig")]
         public SeeEventIdFilterConfig EventIdFilterConfig{ get; set; }
 
         /// <summary>
         /// <p>每日与每周总结配置</p>
         /// </summary>
-        [JsonProperty("SummarizeConfig")]
+        [Newtonsoft.Json.JsonProperty("SummarizeConfig")]
         public SeeSummarizeConfig SummarizeConfig{ get; set; }
 
         /// <summary>
         /// <p>当前周期内的额度总量</p>
         /// </summary>
-        [JsonProperty("CreditsQuota")]
+        [Newtonsoft.Json.JsonProperty("CreditsQuota")]
         public float? CreditsQuota{ get; set; }
 
         /// <summary>
         /// <p>当前周期内的已使用额度</p>
         /// </summary>
-        [JsonProperty("CreditsUsed")]
+        [Newtonsoft.Json.JsonProperty("CreditsUsed")]
         public float? CreditsUsed{ get; set; }
 
         /// <summary>
         /// <p>额度刷新时间</p>
         /// </summary>
-        [JsonProperty("QuotaRefreshTime")]
+        [Newtonsoft.Json.JsonProperty("QuotaRefreshTime")]
         public long? QuotaRefreshTime{ get; set; }
 
         /// <summary>
         /// <p>当前周期基础能力总额度（已废弃，当 ServiceTier=BASIC 时，取值等于 CreditsQuota）</p>
         /// </summary>
-        [JsonProperty("QuotaBasic")]
+        [Newtonsoft.Json.JsonProperty("QuotaBasic")]
         public long? QuotaBasic{ get; set; }
 
         /// <summary>
         /// <p>当前周期基础能力已用额度（已废弃，当 ServiceTier=BASIC 时，取值等于 CreditsUsed 向下取整）</p>
         /// </summary>
-        [JsonProperty("QuotaUsedBasic")]
+        [Newtonsoft.Json.JsonProperty("QuotaUsedBasic")]
         public long? QuotaUsedBasic{ get; set; }
 
         /// <summary>
         /// <p>当前周期高级能力总额度（已废弃，当 ServiceTier=ADVANCED 时，取值等于 CreditsQuota）</p>
         /// </summary>
-        [JsonProperty("QuotaAdvanced")]
+        [Newtonsoft.Json.JsonProperty("QuotaAdvanced")]
         public long? QuotaAdvanced{ get; set; }
 
         /// <summary>
         /// <p>当前周期高级能力已用额度（已废弃，当 ServiceTier=ADVANCED 时，取值等于 CreditsUsed 向下取整）</p>
         /// </summary>
-        [JsonProperty("QuotaUsedAdvanced")]
+        [Newtonsoft.Json.JsonProperty("QuotaUsedAdvanced")]
         public long? QuotaUsedAdvanced{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

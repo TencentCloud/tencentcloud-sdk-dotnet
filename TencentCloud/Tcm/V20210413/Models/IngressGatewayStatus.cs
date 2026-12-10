@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IngressGatewayStatus : AbstractModel
+    public class IngressGatewayStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例状态
         /// </summary>
-        [JsonProperty("LoadBalancer")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancer")]
         public LoadBalancerStatus LoadBalancer{ get; set; }
 
         /// <summary>
         /// ingress gateway 当前的版本
         /// </summary>
-        [JsonProperty("CurrentVersion")]
+        [Newtonsoft.Json.JsonProperty("CurrentVersion")]
         public string CurrentVersion{ get; set; }
 
         /// <summary>
         /// ingress gateway 目标的版本
         /// </summary>
-        [JsonProperty("DesiredVersion")]
+        [Newtonsoft.Json.JsonProperty("DesiredVersion")]
         public string DesiredVersion{ get; set; }
 
         /// <summary>
         /// ingress gateway的状态，取值running, upgrading, rollbacking
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
 

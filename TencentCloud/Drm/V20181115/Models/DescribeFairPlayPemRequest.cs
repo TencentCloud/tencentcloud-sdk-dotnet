@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Drm.V20181115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFairPlayPemRequest : AbstractModel
+    public class DescribeFairPlayPemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 委托者Id,适用于托管自身证书的客户。普通客户无需填该字段。
         /// </summary>
-        [JsonProperty("BailorId")]
+        [Newtonsoft.Json.JsonProperty("BailorId")]
         public ulong? BailorId{ get; set; }
 
         /// <summary>
         /// 需要查询的pem id。
         /// 当该值未填入时，将返回所有的私钥信息。
         /// </summary>
-        [JsonProperty("FairPlayPemId")]
+        [Newtonsoft.Json.JsonProperty("FairPlayPemId")]
         public ulong? FairPlayPemId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagInfo : AbstractModel
+    public class TagInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签Key值
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// 标签值
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
 

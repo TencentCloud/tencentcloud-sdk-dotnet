@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartIncrementalMigrationRequest : AbstractModel
+    public class StartIncrementalMigrationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导入目标实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 备份导入任务ID，由CreateBackupMigration接口返回
         /// </summary>
-        [JsonProperty("BackupMigrationId")]
+        [Newtonsoft.Json.JsonProperty("BackupMigrationId")]
         public string BackupMigrationId{ get; set; }
 
         /// <summary>
         /// 增量备份导入任务ID
         /// </summary>
-        [JsonProperty("IncrementalMigrationId")]
+        [Newtonsoft.Json.JsonProperty("IncrementalMigrationId")]
         public string IncrementalMigrationId{ get; set; }
 
 

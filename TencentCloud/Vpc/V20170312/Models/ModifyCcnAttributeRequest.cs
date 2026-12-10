@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCcnAttributeRequest : AbstractModel
+    public class ModifyCcnAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CCN实例ID。形如：ccn-f49l6u0z。</p>
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// <p>CCN名称，最大长度不能超过60个字节，限制：CcnName和CcnDescription必须至少选择一个参数输入，否则报错。</p>
         /// </summary>
-        [JsonProperty("CcnName")]
+        [Newtonsoft.Json.JsonProperty("CcnName")]
         public string CcnName{ get; set; }
 
         /// <summary>
         /// <p>CCN描述信息，最大长度不能超过100个字节，限制：CcnName和CcnDescription必须至少选择一个参数输入，否则报错。</p>
         /// </summary>
-        [JsonProperty("CcnDescription")]
+        [Newtonsoft.Json.JsonProperty("CcnDescription")]
         public string CcnDescription{ get; set; }
 
         /// <summary>
         /// <p>是否开启等价路由功能。<code>False</code> 不开启，<code>True</code> 开启。</p>
         /// </summary>
-        [JsonProperty("RouteECMPFlag")]
+        [Newtonsoft.Json.JsonProperty("RouteECMPFlag")]
         public bool? RouteECMPFlag{ get; set; }
 
         /// <summary>
         /// <p>是否开启路由重叠功能。<code>False</code> 不开启，<code>True</code> 开启。</p>
         /// </summary>
-        [JsonProperty("RouteOverlapFlag")]
+        [Newtonsoft.Json.JsonProperty("RouteOverlapFlag")]
         public bool? RouteOverlapFlag{ get; set; }
 
         /// <summary>
         /// <p>是否开启qos功能。<code>False</code> 不开启，<code>True</code> 开启。</p>
         /// </summary>
-        [JsonProperty("TrafficMarkingPolicyFlag")]
+        [Newtonsoft.Json.JsonProperty("TrafficMarkingPolicyFlag")]
         public bool? TrafficMarkingPolicyFlag{ get; set; }
 
         /// <summary>
         /// <p>是否切换为混合计费</p>
         /// </summary>
-        [JsonProperty("MixedBillingFlag")]
+        [Newtonsoft.Json.JsonProperty("MixedBillingFlag")]
         public bool? MixedBillingFlag{ get; set; }
 
 

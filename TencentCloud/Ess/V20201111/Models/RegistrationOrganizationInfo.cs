@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegistrationOrganizationInfo : AbstractModel
+    public class RegistrationOrganizationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,28 +27,28 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 请确认该名称与企业营业执照中注册的名称一致。
         /// 如果名称中包含英文括号()，请使用中文括号（）代替。
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// 组织机构企业统一社会信用代码。
         /// 请确认该企业统一社会信用代码与企业营业执照中注册的统一社会信用代码一致。
         /// </summary>
-        [JsonProperty("UniformSocialCreditCode")]
+        [Newtonsoft.Json.JsonProperty("UniformSocialCreditCode")]
         public string UniformSocialCreditCode{ get; set; }
 
         /// <summary>
         /// 组织机构法人的姓名。
         /// 请确认该企业统一社会信用代码与企业营业执照中注册的法人姓名一致。
         /// </summary>
-        [JsonProperty("LegalName")]
+        [Newtonsoft.Json.JsonProperty("LegalName")]
         public string LegalName{ get; set; }
 
         /// <summary>
         /// 组织机构企业注册地址。
         /// 请确认该企业注册地址与企业营业执照中注册的地址一致。
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 如果法人做为超管管理组织机构,超管姓名就是法人姓名
         /// 如果入参中传递超管授权书PowerOfAttorneys，则此参数为必填参数。
         /// </summary>
-        [JsonProperty("AdminName")]
+        [Newtonsoft.Json.JsonProperty("AdminName")]
         public string AdminName{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 在注册流程中，这个手机号必须跟操作人在电子签注册的个人手机号一致。
         /// 如果入参中传递超管授权书PowerOfAttorneys，则此参数为必填参数
         /// </summary>
-        [JsonProperty("AdminMobile")]
+        [Newtonsoft.Json.JsonProperty("AdminMobile")]
         public string AdminMobile{ get; set; }
 
         /// <summary>
@@ -82,13 +80,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// `2. 如果当前的企业类型是政府/事业单位, 则只支持上传授权书+对公打款`
         /// `3. 如果当前操作人是法人,则是法人认证`
         /// </summary>
-        [JsonProperty("AuthorizationTypes")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationTypes")]
         public ulong?[] AuthorizationTypes{ get; set; }
 
         /// <summary>
         /// 认证人身份证号，如果入参中传递超管授权书PowerOfAttorneys，则此参数为必填参数
         /// </summary>
-        [JsonProperty("AdminIdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("AdminIdCardNumber")]
         public string AdminIdCardNumber{ get; set; }
 
         /// <summary>
@@ -98,13 +96,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li>HONGKONG_AND_MACAO : 中国港澳居民来往内地通行证</li>
         /// <li>HONGKONG_MACAO_AND_TAIWAN : 中国港澳台居民居住证(格式同中国大陆居民身份证)</li></ul>
         /// </summary>
-        [JsonProperty("AdminIdCardType")]
+        [Newtonsoft.Json.JsonProperty("AdminIdCardType")]
         public string AdminIdCardType{ get; set; }
 
         /// <summary>
         /// 营业执照正面照(PNG或JPG) base64格式, 大小不超过5M
         /// </summary>
-        [JsonProperty("BusinessLicense")]
+        [Newtonsoft.Json.JsonProperty("BusinessLicense")]
         public string BusinessLicense{ get; set; }
 
         /// <summary>
@@ -114,7 +112,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 2. 超管的个人身份必须在电子签已经实名。
         /// 2. 认证方式AuthorizationTypes必须只能是上传授权书方式 
         /// </summary>
-        [JsonProperty("PowerOfAttorneys")]
+        [Newtonsoft.Json.JsonProperty("PowerOfAttorneys")]
         public string[] PowerOfAttorneys{ get; set; }
 
 

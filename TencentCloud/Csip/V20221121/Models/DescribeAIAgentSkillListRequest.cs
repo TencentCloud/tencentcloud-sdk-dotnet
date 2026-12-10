@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIAgentSkillListRequest : AbstractModel
+    public class DescribeAIAgentSkillListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Agent 名称
         /// </summary>
-        [JsonProperty("AgentName")]
+        [Newtonsoft.Json.JsonProperty("AgentName")]
         public string AgentName{ get; set; }
 
         /// <summary>
         /// 实例 ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 容器 ID
         /// </summary>
-        [JsonProperty("ContainerID")]
+        [Newtonsoft.Json.JsonProperty("ContainerID")]
         public string ContainerID{ get; set; }
 
 

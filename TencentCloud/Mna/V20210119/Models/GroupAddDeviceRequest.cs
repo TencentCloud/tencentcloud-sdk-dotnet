@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupAddDeviceRequest : AbstractModel
+    public class GroupAddDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 待添加的设备列表
         /// </summary>
-        [JsonProperty("DeviceList")]
+        [Newtonsoft.Json.JsonProperty("DeviceList")]
         public string[] DeviceList{ get; set; }
 
 

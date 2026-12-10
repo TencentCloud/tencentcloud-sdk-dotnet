@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DimensionCount : AbstractModel
+    public class DimensionCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 维度类型1：准确性，2：唯一性，3：完整性，4：一致性，5：及时性，6：有效性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DimType")]
+        [Newtonsoft.Json.JsonProperty("DimType")]
         [System.Obsolete]
         public ulong? DimType{ get; set; }
 
@@ -36,14 +34,14 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 统计值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 维度类型1：准确性，2：唯一性，3：完整性，4：一致性，5：及时性，6：有效性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QualityDim")]
+        [Newtonsoft.Json.JsonProperty("QualityDim")]
         public ulong? QualityDim{ get; set; }
 
 

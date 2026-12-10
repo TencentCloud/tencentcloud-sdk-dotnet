@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttributeLabelRefByWorkflow : AbstractModel
+    public class AttributeLabelRefByWorkflow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签值id
         /// </summary>
-        [JsonProperty("AttributeLabelBizId")]
+        [Newtonsoft.Json.JsonProperty("AttributeLabelBizId")]
         public string AttributeLabelBizId{ get; set; }
 
         /// <summary>
         /// 标签值引用的工作流列表
         /// </summary>
-        [JsonProperty("WorkflowList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowList")]
         public WorkflowRef[] WorkflowList{ get; set; }
 
 

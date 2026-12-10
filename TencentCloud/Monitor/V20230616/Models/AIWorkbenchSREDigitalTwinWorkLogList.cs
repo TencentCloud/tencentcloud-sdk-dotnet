@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIWorkbenchSREDigitalTwinWorkLogList : AbstractModel
+    public class AIWorkbenchSREDigitalTwinWorkLogList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作日志列表
         /// </summary>
-        [JsonProperty("WorkLogs")]
+        [Newtonsoft.Json.JsonProperty("WorkLogs")]
         public AIWorkbenchSREDigitalTwinWorkLog[] WorkLogs{ get; set; }
 
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
 

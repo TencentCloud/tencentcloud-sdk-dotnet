@@ -17,124 +17,122 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterContainerListItem : AbstractModel
+    public class ClusterContainerListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>资产id</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         [System.Obsolete]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>容器id</p>
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// <p>容器名称</p>
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// <p>运行状态</p>
         /// </summary>
-        [JsonProperty("RunStatus")]
+        [Newtonsoft.Json.JsonProperty("RunStatus")]
         public string RunStatus{ get; set; }
 
         /// <summary>
         /// <p>节点id</p>
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// <p>节点类型</p>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>pod唯一id</p>
         /// </summary>
-        [JsonProperty("PodUid")]
+        [Newtonsoft.Json.JsonProperty("PodUid")]
         public string PodUid{ get; set; }
 
         /// <summary>
         /// <p>pod名称</p>
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// <p>镜像id</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>镜像名称</p>
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// <p>隔离状态</p>
         /// </summary>
-        [JsonProperty("IsolateStatus")]
+        [Newtonsoft.Json.JsonProperty("IsolateStatus")]
         public string IsolateStatus{ get; set; }
 
         /// <summary>
         /// <p>严重风险数量</p>
         /// </summary>
-        [JsonProperty("RiskEventCriticalCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventCriticalCount")]
         [System.Obsolete]
         public ulong? RiskEventCriticalCount{ get; set; }
 
         /// <summary>
         /// <p>高危风险数量</p>
         /// </summary>
-        [JsonProperty("RiskEventHighCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventHighCount")]
         [System.Obsolete]
         public ulong? RiskEventHighCount{ get; set; }
 
         /// <summary>
         /// <p>中危风险数量</p>
         /// </summary>
-        [JsonProperty("RiskEventMiddleCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventMiddleCount")]
         [System.Obsolete]
         public ulong? RiskEventMiddleCount{ get; set; }
 
         /// <summary>
         /// <p>低危风险数量</p>
         /// </summary>
-        [JsonProperty("RiskEventLowCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventLowCount")]
         [System.Obsolete]
         public ulong? RiskEventLowCount{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>关联告警数</p>
         /// </summary>
-        [JsonProperty("AlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmCount")]
         public ulong? AlarmCount{ get; set; }
 
 

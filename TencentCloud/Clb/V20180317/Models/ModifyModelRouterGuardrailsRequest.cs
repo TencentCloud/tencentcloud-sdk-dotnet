@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModelRouterGuardrailsRequest : AbstractModel
+    public class ModifyModelRouterGuardrailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待修改的 Guardrail 防护配置列表。</p><p>当前最多支持 1 个元素。每个元素必须填写 GuardrailId；当 Type 为 WAF 或未传按 WAF 处理时，InstanceId 和 ServiceId 必填；InputCheckDepth 为选填，不传时沿用当前已关联 Guardrail 的取值。</p>
         /// </summary>
-        [JsonProperty("Guardrails")]
+        [Newtonsoft.Json.JsonProperty("Guardrails")]
         public GuardrailConfig[] Guardrails{ get; set; }
 
         /// <summary>
         /// <p>模型路由实例 ID。</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
 

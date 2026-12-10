@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdjustmentJudgeResult : AbstractModel
+    public class AdjustmentJudgeResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前数据集某一条数据打分状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 打分各节点详情
         /// </summary>
-        [JsonProperty("PipelineDetailedResults")]
+        [Newtonsoft.Json.JsonProperty("PipelineDetailedResults")]
         public PipelineDetailedResults PipelineDetailedResults{ get; set; }
 
         /// <summary>
         /// 打分失败的具体原因
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
 

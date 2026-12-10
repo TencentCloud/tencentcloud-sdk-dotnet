@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyGroupInfo : AbstractModel
+    public class ProxyGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Proxy 实例 ID，格式形如：proxygroup-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// <p>Proxy 状态：running/isolated/offline 等</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Proxy 任务状态，无任务时为空</p>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>Proxy 描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Proxy 内核版本号</p>
         /// </summary>
-        [JsonProperty("ProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("ProxyVersion")]
         public string ProxyVersion{ get; set; }
 
         /// <summary>
         /// <p>连接池阈值（连接数）</p>
         /// </summary>
-        [JsonProperty("ConnectionPoolLimit")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolLimit")]
         public long? ConnectionPoolLimit{ get; set; }
 
         /// <summary>
         /// <p>Proxy 节点列表</p>
         /// </summary>
-        [JsonProperty("ProxyNodeSet")]
+        [Newtonsoft.Json.JsonProperty("ProxyNodeSet")]
         public ProxyNode[] ProxyNodeSet{ get; set; }
 
         /// <summary>
         /// <p>Proxy 接入地址列表</p>
         /// </summary>
-        [JsonProperty("ProxyAddressSet")]
+        [Newtonsoft.Json.JsonProperty("ProxyAddressSet")]
         public ProxyAddress[] ProxyAddressSet{ get; set; }
 
         /// <summary>
         /// <p>创建时间，格式：YYYY-MM-DD HH:MM:SS</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLogRequest : AbstractModel
+    public class ModifyLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定实例 ID。例如：crs-xjhsdj****。请登录<a href="https://console.cloud.tencent.com/redis">Redis控制台</a>在实例列表复制实例 ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>日志类型。</p><p>枚举值：</p><ul><li>auditLog： 审计日志</li></ul>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// <p>日志子类型。</p><p>枚举值：</p><ul><li>write： 写命令</li><li>read： 读命令</li><li>all： 全部命令</li></ul>
         /// </summary>
-        [JsonProperty("LogSubType")]
+        [Newtonsoft.Json.JsonProperty("LogSubType")]
         public string LogSubType{ get; set; }
 
         /// <summary>
         /// <p>日志过期时间，单位：天。</p><p>枚举值：</p><ul><li>7：  7 天</li><li>30： 30 天</li></ul>
         /// </summary>
-        [JsonProperty("LogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LogExpireDay")]
         public long? LogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>高频日志过期时间，单位：天。</p><p>枚举值：</p><ul><li>7： 7 天</li></ul><p>默认值： 7</p>
         /// </summary>
-        [JsonProperty("HighLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("HighLogExpireDay")]
         public long? HighLogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>降级策略，单位：毫秒，实例P99达到降级策略后，审计数据自动丢弃，优先保障业务的可用性，默认值：500毫秒。</p><p>取值范围：[300, 1000]</p>
         /// </summary>
-        [JsonProperty("DegradeStrategy")]
+        [Newtonsoft.Json.JsonProperty("DegradeStrategy")]
         public long? DegradeStrategy{ get; set; }
 
 

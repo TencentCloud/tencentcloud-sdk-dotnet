@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Drm.V20181115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKeysResponse : AbstractModel
+    public class DescribeKeysResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加密密钥列表
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public KeyInfo[] Keys{ get; set; }
 
         /// <summary>
@@ -35,26 +33,26 @@ namespace TencentCloud.Drm.V20181115.Models
         /// 如果入参中带有RsaPublicKey，则SessionKey为使用Rsa公钥加密后的二进制数据，Base64编码字符串。
         /// 如果入参中没有RsaPublicKey，则SessionKey为原始数据的字符串形式。
         /// </summary>
-        [JsonProperty("SessionKey")]
+        [Newtonsoft.Json.JsonProperty("SessionKey")]
         public string SessionKey{ get; set; }
 
         /// <summary>
         /// 内容ID
         /// </summary>
-        [JsonProperty("ContentId")]
+        [Newtonsoft.Json.JsonProperty("ContentId")]
         public string ContentId{ get; set; }
 
         /// <summary>
         /// Widevine方案的Pssh数据，Base64编码。
         /// Fairplay方案无该值。
         /// </summary>
-        [JsonProperty("Pssh")]
+        [Newtonsoft.Json.JsonProperty("Pssh")]
         public string Pssh{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

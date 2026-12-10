@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cloudrc.V20240606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceRequest : AbstractModel
+    public class DescribeResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源类型</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>地域编码</p>
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// <p>资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>视图ID</p>
         /// </summary>
-        [JsonProperty("ViewId")]
+        [Newtonsoft.Json.JsonProperty("ViewId")]
         public string ViewId{ get; set; }
 
 

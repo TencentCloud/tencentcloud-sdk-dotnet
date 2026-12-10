@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryAsyncBindVpcStatusRequest : AbstractModel
+    public class QueryAsyncBindVpcStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一ID
         /// </summary>
-        [JsonProperty("UniqId")]
+        [Newtonsoft.Json.JsonProperty("UniqId")]
         public string UniqId{ get; set; }
 
 

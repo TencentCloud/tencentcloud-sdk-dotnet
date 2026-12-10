@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetMarqueeRequest : AbstractModel
+    public class SetMarqueeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 学校ID
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 房间号
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         ///  跑马灯类型：1为固定值，2为用户昵称，3为固定值+用户昵称，4为用户ID，5为originId+固定值，6为用户昵称（originId）
         /// </summary>
-        [JsonProperty("MarqueeType")]
+        [Newtonsoft.Json.JsonProperty("MarqueeType")]
         public ulong? MarqueeType{ get; set; }
 
         /// <summary>
         /// 显示方式：1为滚动，2为闪烁
         /// </summary>
-        [JsonProperty("DisplayMode")]
+        [Newtonsoft.Json.JsonProperty("DisplayMode")]
         public ulong? DisplayMode{ get; set; }
 
         /// <summary>
         /// 固定值内容（当MarqueeType=1或5，则展示固定值内容）
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 字体大小（数字，像素单位，范围：10到24）。
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public ulong? FontSize{ get; set; }
 
         /// <summary>
         /// 字体粗细：1为粗体，0为细体
         /// </summary>
-        [JsonProperty("FontWeight")]
+        [Newtonsoft.Json.JsonProperty("FontWeight")]
         public ulong? FontWeight{ get; set; }
 
         /// <summary>
         /// 字体颜色（十六进制颜色值，例如：#00FF00（绿色））
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
         /// 字体透明度（数字，范围 0.0 到 1.0）
         /// </summary>
-        [JsonProperty("FontOpacity")]
+        [Newtonsoft.Json.JsonProperty("FontOpacity")]
         public float? FontOpacity{ get; set; }
 
         /// <summary>
         /// 背景颜色（十六进制颜色值，例如：#FFFF00（黄色））
         /// </summary>
-        [JsonProperty("BackgroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackgroundColor")]
         public string BackgroundColor{ get; set; }
 
         /// <summary>
         /// 背景透明度（数字，范围 0.0 到 1.0）
         /// </summary>
-        [JsonProperty("BackgroundOpacity")]
+        [Newtonsoft.Json.JsonProperty("BackgroundOpacity")]
         public float? BackgroundOpacity{ get; set; }
 
         /// <summary>
         /// 跑马灯文字移动/闪烁指定像素所需时间，范围：1-10；数值越小，跑马灯滚动/闪烁速度越快
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 跑马灯个数：目前仅支持1或2, 对应显示单排或双排
         /// </summary>
-        [JsonProperty("MarqueeCount")]
+        [Newtonsoft.Json.JsonProperty("MarqueeCount")]
         public ulong? MarqueeCount{ get; set; }
 
 

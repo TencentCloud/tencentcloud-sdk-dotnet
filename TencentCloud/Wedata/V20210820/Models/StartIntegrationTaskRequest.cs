@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartIntegrationTaskRequest : AbstractModel
+    public class StartIntegrationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 事件类型(START, STOP, SUSPEND, RESUME, COMMIT, TIMESTAMP)
         /// </summary>
-        [JsonProperty("Event")]
+        [Newtonsoft.Json.JsonProperty("Event")]
         public string Event{ get; set; }
 
         /// <summary>
         /// 额外参数
         /// </summary>
-        [JsonProperty("ExtConfig")]
+        [Newtonsoft.Json.JsonProperty("ExtConfig")]
         public RecordField[] ExtConfig{ get; set; }
 
         /// <summary>
         /// 操作类型描述
         /// </summary>
-        [JsonProperty("EventDesc")]
+        [Newtonsoft.Json.JsonProperty("EventDesc")]
         public string EventDesc{ get; set; }
 
 

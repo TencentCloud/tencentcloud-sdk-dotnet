@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceQualityInfo : AbstractModel
+    public class FaceQualityInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// 建议：人脸入库选取70以上的图片。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// 建议：人脸入库选取80以上的图片。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sharpness")]
+        [Newtonsoft.Json.JsonProperty("Sharpness")]
         public long? Sharpness{ get; set; }
 
         /// <summary>
@@ -49,14 +47,14 @@ namespace TencentCloud.Iai.V20180301.Models
         /// 建议：人脸入库选取[30,70]的图片。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Brightness")]
+        [Newtonsoft.Json.JsonProperty("Brightness")]
         public long? Brightness{ get; set; }
 
         /// <summary>
         /// 五官遮挡分，评价眉毛（Eyebrow）、眼睛（Eye）、鼻子（Nose）、脸颊（Cheek）、嘴巴（Mouth）、下巴（Chin）的被遮挡程度。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Completeness")]
+        [Newtonsoft.Json.JsonProperty("Completeness")]
         public FaceQualityCompleteness Completeness{ get; set; }
 
 

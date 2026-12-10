@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSubOrganizationAndSealRequest : AbstractModel
+    public class CreateSubOrganizationAndSealRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 机构名称全称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 1. USCC - 统一社会信用代码
         /// 2. BIZREGISTNO - 营业执照注册号
         /// </summary>
-        [JsonProperty("IdCardType")]
+        [Newtonsoft.Json.JsonProperty("IdCardType")]
         public string IdCardType{ get; set; }
 
         /// <summary>
         /// 机构证件号码
         /// </summary>
-        [JsonProperty("IdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("IdCardNumber")]
         public string IdCardNumber{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 3. PUBLICINSTITUTION - 政府/事业单位
         /// 4. OTHERS - 其他组织
         /// </summary>
-        [JsonProperty("OrganizationType")]
+        [Newtonsoft.Json.JsonProperty("OrganizationType")]
         public string OrganizationType{ get; set; }
 
         /// <summary>
         /// 机构法人/经营者姓名
         /// </summary>
-        [JsonProperty("LegalName")]
+        [Newtonsoft.Json.JsonProperty("LegalName")]
         public string LegalName{ get; set; }
 
         /// <summary>
@@ -75,26 +73,26 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 5. HOUSEHOLD_REGISTER - 户口本
         /// 6. TEMP_ID_CARD - 临时居民身份证
         /// </summary>
-        [JsonProperty("LegalIdCardType")]
+        [Newtonsoft.Json.JsonProperty("LegalIdCardType")]
         public string LegalIdCardType{ get; set; }
 
         /// <summary>
         /// 机构法人/经营者证件号码；
         /// OrganizationType 为 ENTERPRISE时，INDIVIDUALBIZ 时必填，其他情况选填
         /// </summary>
-        [JsonProperty("LegalIdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("LegalIdCardNumber")]
         public string LegalIdCardNumber{ get; set; }
 
         /// <summary>
         /// 实名认证的客户端IP/请求生成企业印章的客户端Ip
         /// </summary>
-        [JsonProperty("VerifyClientIp")]
+        [Newtonsoft.Json.JsonProperty("VerifyClientIp")]
         public string VerifyClientIp{ get; set; }
 
         /// <summary>
         /// 机构电子邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
@@ -102,49 +100,49 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 1. USCCFILE - 统一社会信用代码证书
         /// 2. LICENSEFILE - 营业执照
         /// </summary>
-        [JsonProperty("IdCardFileType")]
+        [Newtonsoft.Json.JsonProperty("IdCardFileType")]
         public string IdCardFileType{ get; set; }
 
         /// <summary>
         /// 机构证件照片文件，base64编码，支持jpg、jpeg、png格式
         /// </summary>
-        [JsonProperty("BizLicenseFile")]
+        [Newtonsoft.Json.JsonProperty("BizLicenseFile")]
         public string BizLicenseFile{ get; set; }
 
         /// <summary>
         /// 机构证件照片文件名
         /// </summary>
-        [JsonProperty("BizLicenseFileName")]
+        [Newtonsoft.Json.JsonProperty("BizLicenseFileName")]
         public string BizLicenseFileName{ get; set; }
 
         /// <summary>
         /// 机构法人/经营者/联系人手机号码
         /// </summary>
-        [JsonProperty("LegalMobile")]
+        [Newtonsoft.Json.JsonProperty("LegalMobile")]
         public string LegalMobile{ get; set; }
 
         /// <summary>
         /// 组织联系人姓名
         /// </summary>
-        [JsonProperty("ContactName")]
+        [Newtonsoft.Json.JsonProperty("ContactName")]
         public string ContactName{ get; set; }
 
         /// <summary>
         /// 实名认证的服务器IP
         /// </summary>
-        [JsonProperty("VerifyServerIp")]
+        [Newtonsoft.Json.JsonProperty("VerifyServerIp")]
         public string VerifyServerIp{ get; set; }
 
         /// <summary>
         /// 企业联系地址
         /// </summary>
-        [JsonProperty("ContactAddress")]
+        [Newtonsoft.Json.JsonProperty("ContactAddress")]
         public Address ContactAddress{ get; set; }
 
         /// <summary>
         /// 电子印章名称
         /// </summary>
-        [JsonProperty("SealName")]
+        [Newtonsoft.Json.JsonProperty("SealName")]
         public string SealName{ get; set; }
 
         /// <summary>
@@ -156,25 +154,25 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 5. SPECIAL_NATIONWIDE_INVOICE-发票专用章
         /// 6. OTHER-其他
         /// </summary>
-        [JsonProperty("SealType")]
+        [Newtonsoft.Json.JsonProperty("SealType")]
         public string SealType{ get; set; }
 
         /// <summary>
         /// 企业印章横向文字，最多可填8个汉字（可为空，默认为"电子签名专用章"）
         /// </summary>
-        [JsonProperty("SealHorizontalText")]
+        [Newtonsoft.Json.JsonProperty("SealHorizontalText")]
         public string SealHorizontalText{ get; set; }
 
         /// <summary>
         /// 机构在第三方的唯一标识，32位以内标识符
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         public string OpenId{ get; set; }
 
         /// <summary>
         /// 是否使用OpenId作为数据主键，如果为true，请确保OpenId在当前应用号唯一
         /// </summary>
-        [JsonProperty("UseOpenId")]
+        [Newtonsoft.Json.JsonProperty("UseOpenId")]
         public bool? UseOpenId{ get; set; }
 
 

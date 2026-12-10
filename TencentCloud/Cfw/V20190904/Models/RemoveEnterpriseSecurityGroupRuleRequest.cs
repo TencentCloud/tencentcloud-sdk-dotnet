@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveEnterpriseSecurityGroupRuleRequest : AbstractModel
+    public class RemoveEnterpriseSecurityGroupRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>必填的删除类型，只使用 0 或 1。0 表示删除 RuleUuid 指定的单条规则；1 表示删除当前账号的全部可操作企业安全组规则，风险极高。</p>
         /// </summary>
-        [JsonProperty("RemoveType")]
+        [Newtonsoft.Json.JsonProperty("RemoveType")]
         public long? RemoveType{ get; set; }
 
         /// <summary>
         /// <p>必填的规则数值 ID。RemoveType=0 时，调用 DescribeCfwRules，传 RuleType=enterprise_sg、RuleId=&lt;数值 RuleUuid&gt;，并使用返回的 rules[].uuid；规则不存在时返回 ResourceNotFound。RemoveType=1 时传 0，删除当前账号的全部可操作企业安全组规则。成功响应回显请求中的 RuleUuid。</p>
         /// </summary>
-        [JsonProperty("RuleUuid")]
+        [Newtonsoft.Json.JsonProperty("RuleUuid")]
         public long? RuleUuid{ get; set; }
 
         /// <summary>
         /// <p>AI操作来源</p><p>枚举值：</p><ul><li>console： 控制台来源值</li><li>wechat： 微信</li></ul>。
         /// </summary>
-        [JsonProperty("CfwAiAgentOperationSource")]
+        [Newtonsoft.Json.JsonProperty("CfwAiAgentOperationSource")]
         public string CfwAiAgentOperationSource{ get; set; }
 
 

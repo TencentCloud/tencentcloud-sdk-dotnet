@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserVpcConnectionInfo : AbstractModel
+    public class UserVpcConnectionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎网络ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineNetworkId")]
+        [Newtonsoft.Json.JsonProperty("EngineNetworkId")]
         public string EngineNetworkId{ get; set; }
 
         /// <summary>
         /// 用户vpcid
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserVpcId")]
+        [Newtonsoft.Json.JsonProperty("UserVpcId")]
         public string UserVpcId{ get; set; }
 
         /// <summary>
         /// 用户终端节点ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserVpcEndpointId")]
+        [Newtonsoft.Json.JsonProperty("UserVpcEndpointId")]
         public string UserVpcEndpointId{ get; set; }
 
         /// <summary>
         /// 用户终端节点名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserVpcEndpointName")]
+        [Newtonsoft.Json.JsonProperty("UserVpcEndpointName")]
         public string UserVpcEndpointName{ get; set; }
 
         /// <summary>
         /// 接入点信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccessConnectionInfos")]
+        [Newtonsoft.Json.JsonProperty("AccessConnectionInfos")]
         public string[] AccessConnectionInfos{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLLMCacheConfig : AbstractModel
+    public class AIGWLLMCacheConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>资源类型</p><p>枚举值：</p><ul><li>ModelAPI： 模型API</li></ul>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>资源名称</p>
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// <p>是否启用</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>精确缓存配置</p>
         /// </summary>
-        [JsonProperty("ExactCache")]
+        [Newtonsoft.Json.JsonProperty("ExactCache")]
         public AIGWExactCacheConfig ExactCache{ get; set; }
 
         /// <summary>
         /// <p>语义缓存配置</p>
         /// </summary>
-        [JsonProperty("SemanticCache")]
+        [Newtonsoft.Json.JsonProperty("SemanticCache")]
         public AIGWSemanticCacheConfig SemanticCache{ get; set; }
 
         /// <summary>
         /// <p>开启缓存隔离</p>
         /// </summary>
-        [JsonProperty("EnableCacheIsolation")]
+        [Newtonsoft.Json.JsonProperty("EnableCacheIsolation")]
         public bool? EnableCacheIsolation{ get; set; }
 
         /// <summary>
         /// <p>缓存隔离维度</p>
         /// </summary>
-        [JsonProperty("CacheIsolationDimension")]
+        [Newtonsoft.Json.JsonProperty("CacheIsolationDimension")]
         public string CacheIsolationDimension{ get; set; }
 
         /// <summary>
         /// <p>仅缓存成功请求</p>
         /// </summary>
-        [JsonProperty("CacheOnlySuccess")]
+        [Newtonsoft.Json.JsonProperty("CacheOnlySuccess")]
         public bool? CacheOnlySuccess{ get; set; }
 
         /// <summary>
         /// <p>缓存header标识</p>
         /// </summary>
-        [JsonProperty("CacheHeaderIndicator")]
+        [Newtonsoft.Json.JsonProperty("CacheHeaderIndicator")]
         public bool? CacheHeaderIndicator{ get; set; }
 
         /// <summary>
         /// <p>缓存类型列表</p>
         /// </summary>
-        [JsonProperty("CacheTypes")]
+        [Newtonsoft.Json.JsonProperty("CacheTypes")]
         public string[] CacheTypes{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p><p>参数格式：yyyy-MM-dd HH-mm-ss</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p><p>参数格式：yyyy-MM-dd HH-mm-ss</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

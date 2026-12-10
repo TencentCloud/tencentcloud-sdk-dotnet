@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DifferenceOwnerDetail : AbstractModel
+    public class DifferenceOwnerDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// owner不一致总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// owner不一致详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public OwnerDifference[] Items{ get; set; }
 
 

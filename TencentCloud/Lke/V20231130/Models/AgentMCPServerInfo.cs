@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentMCPServerInfo : AbstractModel
+    public class AgentMCPServerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// mcp server URL地址
         /// </summary>
-        [JsonProperty("McpServerUrl")]
+        [Newtonsoft.Json.JsonProperty("McpServerUrl")]
         public string McpServerUrl{ get; set; }
 
         /// <summary>
         /// mcp server header信息
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public AgentPluginHeader[] Headers{ get; set; }
 
         /// <summary>
         /// 超时时间，单位秒
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// sse服务超时时间，单位秒
         /// </summary>
-        [JsonProperty("SseReadTimeout")]
+        [Newtonsoft.Json.JsonProperty("SseReadTimeout")]
         public long? SseReadTimeout{ get; set; }
 
         /// <summary>
         /// mcp server query信息
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public AgentPluginQuery[] Query{ get; set; }
 
 

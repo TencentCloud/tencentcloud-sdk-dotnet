@@ -17,35 +17,33 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instance : AbstractModel
+    public class Instance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 伸缩组ID
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// 启动配置ID
         /// </summary>
-        [JsonProperty("LaunchConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationId")]
         public string LaunchConfigurationId{ get; set; }
 
         /// <summary>
         /// 启动配置名称
         /// </summary>
-        [JsonProperty("LaunchConfigurationName")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationName")]
         public string LaunchConfigurationName{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>IN_LAUNCHING_HOOK：扩容生命周期挂钩中</li>
         /// <li>IN_TERMINATING_HOOK：缩容生命周期挂钩中</li>
         /// </summary>
-        [JsonProperty("LifeCycleState")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleState")]
         public string LifeCycleState{ get; set; }
 
         /// <summary>
@@ -79,49 +77,49 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>UNHEALTHY：实例 ping 不可达</li>
         /// <li>CLB_UNHEALTHY：CLB 监听的实例端口不健康</li>
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public string HealthStatus{ get; set; }
 
         /// <summary>
         /// 是否加入缩容保护
         /// </summary>
-        [JsonProperty("ProtectedFromScaleIn")]
+        [Newtonsoft.Json.JsonProperty("ProtectedFromScaleIn")]
         public bool? ProtectedFromScaleIn{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 创建类型，取值包括AUTO_CREATION, MANUAL_ATTACHING。
         /// </summary>
-        [JsonProperty("CreationType")]
+        [Newtonsoft.Json.JsonProperty("CreationType")]
         public string CreationType{ get; set; }
 
         /// <summary>
         /// 实例加入时间，按照ISO8601标准表示，并且使用UTC时间。
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// 实例类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 版本号
         /// </summary>
-        [JsonProperty("VersionNumber")]
+        [Newtonsoft.Json.JsonProperty("VersionNumber")]
         public long? VersionNumber{ get; set; }
 
         /// <summary>
         /// 伸缩组名称
         /// </summary>
-        [JsonProperty("AutoScalingGroupName")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupName")]
         public string AutoScalingGroupName{ get; set; }
 
         /// <summary>
@@ -131,13 +129,13 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>IN_WARMUP：预热中</li>
         /// <li>AFTER_WARMUP：完成预热</li>
         /// </summary>
-        [JsonProperty("WarmupStatus")]
+        [Newtonsoft.Json.JsonProperty("WarmupStatus")]
         public string WarmupStatus{ get; set; }
 
         /// <summary>
         /// 置放群组id，仅支持指定一个。
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupIds")]
         public string[] DisasterRecoverGroupIds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWorkspacesRenewFlagRequest : AbstractModel
+    public class ModifyWorkspacesRenewFlagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间列表
         /// </summary>
-        [JsonProperty("SpaceIds")]
+        [Newtonsoft.Json.JsonProperty("SpaceIds")]
         public string[] SpaceIds{ get; set; }
 
         /// <summary>
         /// 自动续费标识。取值范围：<br><li>NOTIFY_AND_AUTO_RENEW：通知过期且自动续费</li><li>NOTIFY_AND_MANUAL_RENEW：通知过期不自动续费</li><li>DISABLE_NOTIFY_AND_MANUAL_RENEW：不通知过期不自动续费</li><br>若该参数指定为NOTIFY_AND_AUTO_RENEW，在账户余额充足的情况下，实例到期后将按月自动续费。
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
 

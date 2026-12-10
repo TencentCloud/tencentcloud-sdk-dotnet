@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateQACateRequest : AbstractModel
+    public class CreateQACateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// 若要操作共享知识库，传KnowledgeBizId
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// 父级业务ID，创建顶级分类时传字符串"0"
         /// </summary>
-        [JsonProperty("ParentBizId")]
+        [Newtonsoft.Json.JsonProperty("ParentBizId")]
         public string ParentBizId{ get; set; }
 
         /// <summary>
         /// 创建的分类名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskResultFile : AbstractModel
+    public class TaskResultFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件链接。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 文件大小，部分任务支持，单位：字节
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// 媒体信息，对于媒体文件，部分任务支持返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MediaInfo")]
+        [Newtonsoft.Json.JsonProperty("MediaInfo")]
         public MediaResultInfo MediaInfo{ get; set; }
 
         /// <summary>
         /// 文件对应的md5。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
 

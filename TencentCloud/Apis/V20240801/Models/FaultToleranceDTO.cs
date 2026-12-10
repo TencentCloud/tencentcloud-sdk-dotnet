@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaultToleranceDTO : AbstractModel
+    public class FaultToleranceDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否启用API Key容错配置</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>异常判定状态码，固定3位数字或字母</p>
         /// </summary>
-        [JsonProperty("ErrorCodes")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodes")]
         public string[] ErrorCodes{ get; set; }
 
         /// <summary>
         /// <p>连续异常次数</p><p>单位：次</p>
         /// </summary>
-        [JsonProperty("ErrorCount")]
+        [Newtonsoft.Json.JsonProperty("ErrorCount")]
         public long? ErrorCount{ get; set; }
 
         /// <summary>
         /// <p>隔离时长</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("IsolationTime")]
+        [Newtonsoft.Json.JsonProperty("IsolationTime")]
         public long? IsolationTime{ get; set; }
 
         /// <summary>
         /// <p>最多切换次数</p><p>置0为不开启自动切换</p>
         /// </summary>
-        [JsonProperty("MaxSwitchCount")]
+        [Newtonsoft.Json.JsonProperty("MaxSwitchCount")]
         public long? MaxSwitchCount{ get; set; }
 
         /// <summary>
         /// <p>切换总时间预算</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("SwitchTimeout")]
+        [Newtonsoft.Json.JsonProperty("SwitchTimeout")]
         public long? SwitchTimeout{ get; set; }
 
 

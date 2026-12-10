@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDatabaseObjectV2Request : AbstractModel
+    public class DescribeDatabaseObjectV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务产品类型。取值：sqlserver（云数据库 Sqlserver）。</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>查询对象类型。</p><p>枚举值：</p><ul><li>TableDDL： 建表+索引DDL</li><li>TableStatistics： 表空间统计</li></ul>
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public string ObjectType{ get; set; }
 
         /// <summary>
         /// <p>实例 ID。SQLServer: mssql-xxxx。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>库名（catalog）。TableStatistics 时必填；TableDDL 时可选。</p>
         /// </summary>
-        [JsonProperty("TableSchema")]
+        [Newtonsoft.Json.JsonProperty("TableSchema")]
         public string TableSchema{ get; set; }
 
         /// <summary>
         /// <p>当产品为sqlserver时，表名/视图名，支持 schema.table 格式，未带 schema 默认 dbo</p>
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
 

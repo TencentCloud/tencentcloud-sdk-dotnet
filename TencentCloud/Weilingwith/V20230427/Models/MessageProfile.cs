@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MessageProfile : AbstractModel
+    public class MessageProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用类型
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// 模型Id
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 设备类型
         /// </summary>
-        [JsonProperty("PoiCode")]
+        [Newtonsoft.Json.JsonProperty("PoiCode")]
         public string PoiCode{ get; set; }
 
 

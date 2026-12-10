@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartSubtitlesTaskInput : AbstractModel
+    public class SmartSubtitlesTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 智能字幕模板 ID 。	
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// 用户扩展字段，一般场景不用填。
         /// </summary>
-        [JsonProperty("UserExtPara")]
+        [Newtonsoft.Json.JsonProperty("UserExtPara")]
         public string UserExtPara{ get; set; }
 
         /// <summary>
         /// 智能字幕自定义参数，当 Definition 填 0 时有效。 该参数用于高度定制场景，建议您优先使用 Definition 指定智能字幕参数。	
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RawParameter")]
+        [Newtonsoft.Json.JsonProperty("RawParameter")]
         public RawSmartSubtitleParameter RawParameter{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// **注意**：当InputInfo.Type为URL时，该参数是必填项。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// 如果不填，则默认为相对路径: `{inputName}_smartsubtitle_{definition}.{format}`。
         /// </summary>
-        [JsonProperty("OutputObjectPath")]
+        [Newtonsoft.Json.JsonProperty("OutputObjectPath")]
         public string OutputObjectPath{ get; set; }
 
 

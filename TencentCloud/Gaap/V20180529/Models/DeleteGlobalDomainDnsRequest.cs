@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGlobalDomainDnsRequest : AbstractModel
+    public class DeleteGlobalDomainDnsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解析记录的ID
         /// </summary>
-        [JsonProperty("DnsRecordId")]
+        [Newtonsoft.Json.JsonProperty("DnsRecordId")]
         public ulong? DnsRecordId{ get; set; }
 
 

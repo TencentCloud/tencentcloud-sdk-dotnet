@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPWhitelist : AbstractModel
+    public class IPWhitelist : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IPv4列表。
         /// </summary>
-        [JsonProperty("IPv4")]
+        [Newtonsoft.Json.JsonProperty("IPv4")]
         public string[] IPv4{ get; set; }
 
         /// <summary>
         /// IPv6列表。
         /// </summary>
-        [JsonProperty("IPv6")]
+        [Newtonsoft.Json.JsonProperty("IPv6")]
         public string[] IPv6{ get; set; }
 
 

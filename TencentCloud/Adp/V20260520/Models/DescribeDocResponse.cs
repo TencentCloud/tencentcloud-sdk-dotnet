@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDocResponse : AbstractModel
+    public class DescribeDocResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文档链接（外部链接 + COS 链接）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DocLink")]
+        [Newtonsoft.Json.JsonProperty("DocLink")]
         public DocLink DocLink{ get; set; }
 
         /// <summary>
         /// <p>解析配置（分割规则、内容过滤等）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParseConfig")]
+        [Newtonsoft.Json.JsonProperty("ParseConfig")]
         public DocParseConfig ParseConfig{ get; set; }
 
         /// <summary>
         /// <p>文档基础信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public DocSummary Summary{ get; set; }
 
         /// <summary>
         /// <p>开关配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public DocSwitch Switch{ get; set; }
 
         /// <summary>
         /// <p>更新周期配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatePeriod")]
+        [Newtonsoft.Json.JsonProperty("UpdatePeriod")]
         public DocUpdatePeriod UpdatePeriod{ get; set; }
 
         /// <summary>
         /// <p>用户访问配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserAccessConfig")]
+        [Newtonsoft.Json.JsonProperty("UserAccessConfig")]
         public UserAccessConfig UserAccessConfig{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

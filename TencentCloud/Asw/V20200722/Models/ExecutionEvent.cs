@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Asw.V20200722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecutionEvent : AbstractModel
+    public class ExecutionEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行资源名
         /// </summary>
-        [JsonProperty("ExecutionResourceName")]
+        [Newtonsoft.Json.JsonProperty("ExecutionResourceName")]
         public string ExecutionResourceName{ get; set; }
 
         /// <summary>
         /// 自增序号
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// 事件类型
         /// </summary>
-        [JsonProperty("EventCategory")]
+        [Newtonsoft.Json.JsonProperty("EventCategory")]
         public string EventCategory{ get; set; }
 
         /// <summary>
         /// 步骤节点名称
         /// </summary>
-        [JsonProperty("StepName")]
+        [Newtonsoft.Json.JsonProperty("StepName")]
         public string StepName{ get; set; }
 
         /// <summary>
         /// 该步骤引用的资源名
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 该事件发生时间，毫秒
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// 事件内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 异常信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Exception")]
+        [Newtonsoft.Json.JsonProperty("Exception")]
         public string Exception{ get; set; }
 
 

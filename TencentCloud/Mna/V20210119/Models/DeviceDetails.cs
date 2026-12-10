@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceDetails : AbstractModel
+    public class DeviceDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备基本信息</p>
         /// </summary>
-        [JsonProperty("DeviceBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("DeviceBaseInfo")]
         public DeviceBaseInfo DeviceBaseInfo{ get; set; }
 
         /// <summary>
         /// <p>设备网络信息</p>
         /// </summary>
-        [JsonProperty("DeviceNetInfo")]
+        [Newtonsoft.Json.JsonProperty("DeviceNetInfo")]
         public DeviceNetInfo[] DeviceNetInfo{ get; set; }
 
         /// <summary>
         /// <p>聚合服务器地址</p>
         /// </summary>
-        [JsonProperty("GatewaySite")]
+        [Newtonsoft.Json.JsonProperty("GatewaySite")]
         public string GatewaySite{ get; set; }
 
         /// <summary>
         /// <p>业务下行速率</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("BusinessDownRate")]
+        [Newtonsoft.Json.JsonProperty("BusinessDownRate")]
         public float? BusinessDownRate{ get; set; }
 
         /// <summary>
         /// <p>业务上行速率</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("BusinessUpRate")]
+        [Newtonsoft.Json.JsonProperty("BusinessUpRate")]
         public float? BusinessUpRate{ get; set; }
 
 

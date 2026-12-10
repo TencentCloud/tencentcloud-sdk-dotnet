@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedElementInfo : AbstractModel
+    public class AdvancedElementInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主体 ID。</p>
         /// </summary>
-        [JsonProperty("ElementId")]
+        [Newtonsoft.Json.JsonProperty("ElementId")]
         public string ElementId{ get; set; }
 
         /// <summary>
         /// <p>主体信息。</p>
         /// </summary>
-        [JsonProperty("ElementInfo")]
+        [Newtonsoft.Json.JsonProperty("ElementInfo")]
         public string ElementInfo{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceUpgradePreCheckResultItem : AbstractModel
+    public class InstanceUpgradePreCheckResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作负载的命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 工作负载类型
         /// </summary>
-        [JsonProperty("WorkLoadKind")]
+        [Newtonsoft.Json.JsonProperty("WorkLoadKind")]
         public string WorkLoadKind{ get; set; }
 
         /// <summary>
         /// 工作负载名称
         /// </summary>
-        [JsonProperty("WorkLoadName")]
+        [Newtonsoft.Json.JsonProperty("WorkLoadName")]
         public string WorkLoadName{ get; set; }
 
         /// <summary>
         /// 驱逐节点前工作负载running的pod数目
         /// </summary>
-        [JsonProperty("Before")]
+        [Newtonsoft.Json.JsonProperty("Before")]
         public ulong? Before{ get; set; }
 
         /// <summary>
         /// 驱逐节点后工作负载running的pod数目
         /// </summary>
-        [JsonProperty("After")]
+        [Newtonsoft.Json.JsonProperty("After")]
         public ulong? After{ get; set; }
 
         /// <summary>
         /// 工作负载在本节点上的pod列表
         /// </summary>
-        [JsonProperty("Pods")]
+        [Newtonsoft.Json.JsonProperty("Pods")]
         public string[] Pods{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntentRouterTiersRequest : AbstractModel
+    public class DescribeIntentRouterTiersRequest : TencentCloud.Common.AbstractModel
     {
         
 

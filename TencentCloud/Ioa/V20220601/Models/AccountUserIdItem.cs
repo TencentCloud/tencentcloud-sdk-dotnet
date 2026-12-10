@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountUserIdItem : AbstractModel
+    public class AccountUserIdItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Comment: 账号所在目录ID(MenuId)，与accounts表menu_id一致，用于同一登录账号在不同目录下去重;Required:true</p>
         /// </summary>
-        [JsonProperty("MenuId")]
+        [Newtonsoft.Json.JsonProperty("MenuId")]
         public ulong? MenuId{ get; set; }
 
         /// <summary>
         /// <p>Comment: 登录账号(UserId)，对应DescribeLocalAccount -&gt; UserId;Required:true</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

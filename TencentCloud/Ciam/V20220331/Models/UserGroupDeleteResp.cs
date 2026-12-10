@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserGroupDeleteResp : AbstractModel
+    public class UserGroupDeleteResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 错误详情
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 用户组关联的应用信息
         /// </summary>
-        [JsonProperty("AppAssociatedUserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("AppAssociatedUserGroupIds")]
         public AppAssociatedUserGroupIds[] AppAssociatedUserGroupIds{ get; set; }
 
 

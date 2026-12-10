@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceConfig : AbstractModel
+    public class ServiceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 端口信息列表
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public Ports[] Ports{ get; set; }
 
         /// <summary>
         /// 健康检查配置
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public HealthCheckConfig HealthCheck{ get; set; }
 
 

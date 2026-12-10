@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusIntegrationMetricsRequest : AbstractModel
+    public class DescribePrometheusIntegrationMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集成类型标识。取值参考DescribePrometheusIntegrations接口返回中IntegrationSet[i].Code参数
         /// </summary>
-        [JsonProperty("IntegrationCode")]
+        [Newtonsoft.Json.JsonProperty("IntegrationCode")]
         public string IntegrationCode{ get; set; }
 
 

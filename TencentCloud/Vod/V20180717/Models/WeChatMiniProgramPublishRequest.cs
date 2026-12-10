@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WeChatMiniProgramPublishRequest : AbstractModel
+    public class WeChatMiniProgramPublishRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体文件 ID。
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当 SourceDefinition 为 0 时，视频格式支持 MP4、3GP 格式；</li>
         /// <li>当 SourceDefinition 大于 0 时，视频格式支持 MP4、3GP 及 M3U8 格式。</li>不填默认值为 0。
         /// </summary>
-        [JsonProperty("SourceDefinition")]
+        [Newtonsoft.Json.JsonProperty("SourceDefinition")]
         public long? SourceDefinition{ get; set; }
 
 

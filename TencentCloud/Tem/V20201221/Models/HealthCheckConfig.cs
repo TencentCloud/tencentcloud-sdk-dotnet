@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthCheckConfig : AbstractModel
+    public class HealthCheckConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支持的健康检查类型，如 HttpGet，TcpSocket，Exec
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 仅当健康检查类型为 HttpGet 时有效，表示协议类型，如 HTTP，HTTPS
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 仅当健康检查类型为 HttpGet 时有效，表示请求路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 仅当健康检查类型为 Exec 时有效，表示执行的脚本内容
         /// </summary>
-        [JsonProperty("Exec")]
+        [Newtonsoft.Json.JsonProperty("Exec")]
         public string Exec{ get; set; }
 
         /// <summary>
         /// 仅当健康检查类型为 HttpGet\TcpSocket 时有效，表示请求路径
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 检查延迟开始时间，单位为秒，默认为 0
         /// </summary>
-        [JsonProperty("InitialDelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("InitialDelaySeconds")]
         public long? InitialDelaySeconds{ get; set; }
 
         /// <summary>
         /// 超时时间，单位为秒，默认为 1
         /// </summary>
-        [JsonProperty("TimeoutSeconds")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSeconds")]
         public long? TimeoutSeconds{ get; set; }
 
         /// <summary>
         /// 间隔时间，单位为秒，默认为 10
         /// </summary>
-        [JsonProperty("PeriodSeconds")]
+        [Newtonsoft.Json.JsonProperty("PeriodSeconds")]
         public long? PeriodSeconds{ get; set; }
 
 

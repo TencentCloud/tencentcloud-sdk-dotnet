@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWxNFCResultRequest : AbstractModel
+    public class GetWxNFCResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>前端 NFC SDK返回的唯一标识ID</p>
         /// </summary>
-        [JsonProperty("NFCToken")]
+        [Newtonsoft.Json.JsonProperty("NFCToken")]
         public string NFCToken{ get; set; }
 
 

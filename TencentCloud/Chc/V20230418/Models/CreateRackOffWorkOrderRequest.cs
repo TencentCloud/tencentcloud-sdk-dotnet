@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRackOffWorkOrderRequest : AbstractModel
+    public class CreateRackOffWorkOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机房id
         /// </summary>
-        [JsonProperty("IdcId")]
+        [Newtonsoft.Json.JsonProperty("IdcId")]
         public ulong? IdcId{ get; set; }
 
         /// <summary>
         /// 设备类型，server, netDevice
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 下架人员 1.自行解决 2.由腾讯IDC负责
         /// </summary>
-        [JsonProperty("StuffOption")]
+        [Newtonsoft.Json.JsonProperty("StuffOption")]
         public string StuffOption{ get; set; }
 
         /// <summary>
         /// 关电确认 1.授权时关电 2.关电前需要确认
         /// </summary>
-        [JsonProperty("IsPowerOffConfirm")]
+        [Newtonsoft.Json.JsonProperty("IsPowerOffConfirm")]
         public string IsPowerOffConfirm{ get; set; }
 
         /// <summary>
         /// 设备sn列表
         /// </summary>
-        [JsonProperty("DeviceSnList")]
+        [Newtonsoft.Json.JsonProperty("DeviceSnList")]
         public string[] DeviceSnList{ get; set; }
 
         /// <summary>
         /// 自行解决必填
         /// </summary>
-        [JsonProperty("SelfOperationInfo")]
+        [Newtonsoft.Json.JsonProperty("SelfOperationInfo")]
         public SelfOperation SelfOperationInfo{ get; set; }
 
         /// <summary>
         /// 关电前需要确认时必填
         /// </summary>
-        [JsonProperty("PowerOffConfirmInfo")]
+        [Newtonsoft.Json.JsonProperty("PowerOffConfirmInfo")]
         public PowerOffConfirm PowerOffConfirmInfo{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

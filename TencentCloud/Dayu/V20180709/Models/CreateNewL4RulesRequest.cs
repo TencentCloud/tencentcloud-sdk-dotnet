@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNewL4RulesRequest : AbstractModel
+    public class CreateNewL4RulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高防产品代号：bgpip
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 添加规则资源列表
         /// </summary>
-        [JsonProperty("IdList")]
+        [Newtonsoft.Json.JsonProperty("IdList")]
         public string[] IdList{ get; set; }
 
         /// <summary>
         /// 添加规则IP列表
         /// </summary>
-        [JsonProperty("VipList")]
+        [Newtonsoft.Json.JsonProperty("VipList")]
         public string[] VipList{ get; set; }
 
         /// <summary>
         /// 规则列表
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public L4RuleEntry[] Rules{ get; set; }
 
 

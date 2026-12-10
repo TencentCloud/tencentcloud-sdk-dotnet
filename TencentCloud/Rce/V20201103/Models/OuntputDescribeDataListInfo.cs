@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OuntputDescribeDataListInfo : AbstractModel
+    public class OuntputDescribeDataListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public OutputDescribeDataListFront[] List{ get; set; }
 
 

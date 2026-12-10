@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetachApplicationRoleRequest : AbstractModel
+    public class DetachApplicationRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群 ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>解绑的 CVM 实例列表</p>
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public string[] Instances{ get; set; }
 
 

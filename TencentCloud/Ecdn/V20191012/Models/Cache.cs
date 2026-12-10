@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cache : AbstractModel
+    public class Cache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 缓存配置规则数组。
         /// </summary>
-        [JsonProperty("CacheRules")]
+        [Newtonsoft.Json.JsonProperty("CacheRules")]
         public CacheRule[] CacheRules{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// 开启后，未能匹配 CacheRules 规则的资源将根据源站返回的 max-age 值进行节点缓存；匹配了 CacheRules 规则的资源将按照 CacheRules 中设置的缓存过期时间在节点进行缓存
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FollowOrigin")]
+        [Newtonsoft.Json.JsonProperty("FollowOrigin")]
         public string FollowOrigin{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScriptBootstrapActionConfig : AbstractModel
+    public class ScriptBootstrapActionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 脚本的cos地址，参照格式：https://beijing-111111.cos.ap-beijing.myqcloud.com/data/test.sh查询cos存储桶列表：[存储桶列表](https://console.cloud.tencent.com/cos/bucket)
         /// </summary>
-        [JsonProperty("CosFileURI")]
+        [Newtonsoft.Json.JsonProperty("CosFileURI")]
         public string CosFileURI{ get; set; }
 
         /// <summary>
@@ -36,25 +34,25 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>clusterAfter：集群启动后</li>
         /// <li>clusterBefore：集群启动前</li>
         /// </summary>
-        [JsonProperty("ExecutionMoment")]
+        [Newtonsoft.Json.JsonProperty("ExecutionMoment")]
         public string ExecutionMoment{ get; set; }
 
         /// <summary>
         /// 执行脚本参数，参数格式请遵循标准Shell规范
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string[] Args{ get; set; }
 
         /// <summary>
         /// 脚本文件名
         /// </summary>
-        [JsonProperty("CosFileName")]
+        [Newtonsoft.Json.JsonProperty("CosFileName")]
         public string CosFileName{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

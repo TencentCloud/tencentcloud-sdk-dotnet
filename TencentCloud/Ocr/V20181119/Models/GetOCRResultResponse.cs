@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetOCRResultResponse : AbstractModel
+    public class GetOCRResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ocr业务类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// ocr结果
         /// </summary>
-        [JsonProperty("OCRResult")]
+        [Newtonsoft.Json.JsonProperty("OCRResult")]
         public OCRResult OCRResult{ get; set; }
 
         /// <summary>
         /// requestid 信息
         /// </summary>
-        [JsonProperty("RequestIdInfos")]
+        [Newtonsoft.Json.JsonProperty("RequestIdInfos")]
         public RequestIdInfo[] RequestIdInfos{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

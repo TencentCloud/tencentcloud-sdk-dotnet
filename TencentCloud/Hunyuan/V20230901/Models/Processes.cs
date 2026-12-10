@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Processes : AbstractModel
+    public class Processes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输出信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// recall:找到 n 篇相关资料
         /// quote:引用 n 篇资料作为参考
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 当状态是recall和quote，会给出来相关数量
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public ulong? Num{ get; set; }
 
 

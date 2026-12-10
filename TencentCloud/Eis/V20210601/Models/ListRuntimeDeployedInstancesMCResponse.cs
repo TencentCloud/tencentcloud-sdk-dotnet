@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Eis.V20210601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListRuntimeDeployedInstancesMCResponse : AbstractModel
+    public class ListRuntimeDeployedInstancesMCResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 运行时所部属的应用实例列表
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public RuntimeDeployedInstanceMC[] Instances{ get; set; }
 
         /// <summary>
         /// 满足条件的记录总数，用于分页器
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBasicDDoSAlarmThresholdResponse : AbstractModel
+    public class CreateBasicDDoSAlarmThresholdResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当存在告警阈值配置时，返回告警阈值大于0，当不存在告警配置时，返回告警阈值为0；
         /// </summary>
-        [JsonProperty("AlarmThreshold")]
+        [Newtonsoft.Json.JsonProperty("AlarmThreshold")]
         public ulong? AlarmThreshold{ get; set; }
 
         /// <summary>
         /// 告警阈值类型，1-入流量，2-清洗流量；当AlarmThreshold大于0时有效；
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public ulong? AlarmType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

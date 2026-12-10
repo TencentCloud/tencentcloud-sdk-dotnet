@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceSubDomainMappings : AbstractModel
+    public class ServiceSubDomainMappings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否使用默认路径映射，为 True 表示使用默认路径映射；为 False 的话，表示使用自定义路径映射，此时 PathMappingSet 不为空。
         /// </summary>
-        [JsonProperty("IsDefaultMapping")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultMapping")]
         public bool? IsDefaultMapping{ get; set; }
 
         /// <summary>
         /// 自定义路径映射列表。
         /// </summary>
-        [JsonProperty("PathMappingSet")]
+        [Newtonsoft.Json.JsonProperty("PathMappingSet")]
         public PathMapping[] PathMappingSet{ get; set; }
 
 

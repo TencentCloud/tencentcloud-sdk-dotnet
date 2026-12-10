@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateImageVulSummaryListExportJobRequest : AbstractModel
+    public class CreateImageVulSummaryListExportJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>筛选项</p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
         /// <summary>
         /// <p>是否保存到导出任务中</p><p>枚举值：</p><ul><li>0： 不保存</li><li>1： 保存</li></ul>
         /// </summary>
-        [JsonProperty("Save")]
+        [Newtonsoft.Json.JsonProperty("Save")]
         public ulong? Save{ get; set; }
 
         /// <summary>
         /// <p>导出文件名</p>
         /// </summary>
-        [JsonProperty("ExportName")]
+        [Newtonsoft.Json.JsonProperty("ExportName")]
         public string ExportName{ get; set; }
 
 

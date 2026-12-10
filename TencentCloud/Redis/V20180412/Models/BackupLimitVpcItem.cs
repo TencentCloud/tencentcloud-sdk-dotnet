@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupLimitVpcItem : AbstractModel
+    public class BackupLimitVpcItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份文件的下载地址对应VPC 所属的地域。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 备份文件下载地址的 VPC 列表。
         /// </summary>
-        [JsonProperty("VpcList")]
+        [Newtonsoft.Json.JsonProperty("VpcList")]
         public string[] VpcList{ get; set; }
 
 

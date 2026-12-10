@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceRenewInstanceRequest : AbstractModel
+    public class InquiryPriceRenewInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例续费的时长。需要结合TimeUnit一起使用。1表示续费一个月
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         /// 实例计费模式。此处只支持取值为1，表示包年包月。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 待续费节点的资源ID列表。资源ID形如：emr-vm-xxxxxxxx。有效的资源ID可通过登录[控制台](https://console.cloud.tencent.com/emr)查询。
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
         /// <summary>
         /// 实例续费的时间单位。取值范围：
         /// <li>m：表示月份。</li>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 货币种类。取值范围：
         /// <li>CNY：表示人民币。</li>
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// 实例所在的位置。通过该参数可以指定实例所属可用区，所属项目等属性。
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// 是否按量转包年包月。0：否，1：是。
         /// </summary>
-        [JsonProperty("ModifyPayMode")]
+        [Newtonsoft.Json.JsonProperty("ModifyPayMode")]
         public long? ModifyPayMode{ get; set; }
 
         /// <summary>
         /// 是否需要每个节点续费价格
         /// </summary>
-        [JsonProperty("NeedDetail")]
+        [Newtonsoft.Json.JsonProperty("NeedDetail")]
         public bool? NeedDetail{ get; set; }
 
         /// <summary>
         /// 集群id，如果需要集群所有包年包月节点续费信息，可以填写该参数
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

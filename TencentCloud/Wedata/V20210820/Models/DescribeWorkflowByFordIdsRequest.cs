@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkflowByFordIdsRequest : AbstractModel
+    public class DescribeWorkflowByFordIdsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 文件夹Id
         /// </summary>
-        [JsonProperty("FolderIdList")]
+        [Newtonsoft.Json.JsonProperty("FolderIdList")]
         public string[] FolderIdList{ get; set; }
 
 

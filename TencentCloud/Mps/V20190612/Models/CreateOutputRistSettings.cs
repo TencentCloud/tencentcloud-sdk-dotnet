@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOutputRistSettings : AbstractModel
+    public class CreateOutputRistSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RIST模式，可选[LISTENER|CALLER]，默认为LISTENER。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// RIST配置方案，可选[MAIN|SIMPLE]，默认为MAIN。
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public string Profile{ get; set; }
 
         /// <summary>
         /// RIST缓冲区大小，单位为毫秒。最小值为50毫秒，最大值为5000毫秒。默认值：120
         /// </summary>
-        [JsonProperty("Buffer")]
+        [Newtonsoft.Json.JsonProperty("Buffer")]
         public long? Buffer{ get; set; }
 
 

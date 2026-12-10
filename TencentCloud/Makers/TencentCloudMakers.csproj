@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{1AEFB0D3-6703-37E6-BC4F-5313F4E8E46F}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1547</VersionPrefix>
+    <VersionPrefix>3.0.1551</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -48,11 +48,34 @@
 
   <ItemGroup>
     <Compile Include="V20261113\MakersClient.cs" />
+    <Compile Include="V20261113\Models\AgentMetricChart.cs" />
+    <Compile Include="V20261113\Models\AgentMetricPoint.cs" />
+    <Compile Include="V20261113\Models\AgentOverviewItem.cs" />
+    <Compile Include="V20261113\Models\AgentZoneProjectMetric.cs" />
+    <Compile Include="V20261113\Models\AnalysisFilter.cs" />
+    <Compile Include="V20261113\Models\BindDatabaseRequest.cs" />
+    <Compile Include="V20261113\Models\BindDatabaseResponse.cs" />
+    <Compile Include="V20261113\Models\BlobStoragePoint.cs" />
+    <Compile Include="V20261113\Models\BlobTimeSeriesItem.cs" />
     <Compile Include="V20261113\Models\BlockProjectRequest.cs" />
     <Compile Include="V20261113\Models\BlockProjectResponse.cs" />
     <Compile Include="V20261113\Models\CancelDeploymentRequest.cs" />
     <Compile Include="V20261113\Models\CancelDeploymentResponse.cs" />
+    <Compile Include="V20261113\Models\CloudFunctionErrorRatePoint.cs" />
+    <Compile Include="V20261113\Models\CloudFunctionMaxAvgPoint.cs" />
+    <Compile Include="V20261113\Models\CloudFunctionMemDurationPoint.cs" />
+    <Compile Include="V20261113\Models\CloudFunctionMetricsData.cs" />
+    <Compile Include="V20261113\Models\CloudFunctionMetricsScope.cs" />
+    <Compile Include="V20261113\Models\CloudFunctionMetricsSeries.cs" />
+    <Compile Include="V20261113\Models\CloudFunctionPathTopItem.cs" />
+    <Compile Include="V20261113\Models\CloudFunctionProjectRequestCountData.cs" />
+    <Compile Include="V20261113\Models\CloudFunctionProjectRequestCountItem.cs" />
+    <Compile Include="V20261113\Models\CloudFunctionProjectRequestCountScope.cs" />
+    <Compile Include="V20261113\Models\CloudFunctionRequestCountPoint.cs" />
+    <Compile Include="V20261113\Models\CloudFunctionStatusCodePoint.cs" />
     <Compile Include="V20261113\Models\CosCredentials.cs" />
+    <Compile Include="V20261113\Models\CreateDatabaseRequest.cs" />
+    <Compile Include="V20261113\Models\CreateDatabaseResponse.cs" />
     <Compile Include="V20261113\Models\CreateDeploymentRequest.cs" />
     <Compile Include="V20261113\Models\CreateDeploymentResponse.cs" />
     <Compile Include="V20261113\Models\CreateProjectRequest.cs" />
@@ -63,6 +86,12 @@
     <Compile Include="V20261113\Models\CreateZoneCustomDomainResponse.cs" />
     <Compile Include="V20261113\Models\CustomDomainInput.cs" />
     <Compile Include="V20261113\Models\CustomDomainItem.cs" />
+    <Compile Include="V20261113\Models\Database.cs" />
+    <Compile Include="V20261113\Models\DatabaseBinding.cs" />
+    <Compile Include="V20261113\Models\DatabaseFilter.cs" />
+    <Compile Include="V20261113\Models\DatabaseTable.cs" />
+    <Compile Include="V20261113\Models\DeleteDatabaseRequest.cs" />
+    <Compile Include="V20261113\Models\DeleteDatabaseResponse.cs" />
     <Compile Include="V20261113\Models\DeleteProjectCustomDomainsRequest.cs" />
     <Compile Include="V20261113\Models\DeleteProjectCustomDomainsResponse.cs" />
     <Compile Include="V20261113\Models\DeleteProjectEnvsRequest.cs" />
@@ -73,27 +102,62 @@
     <Compile Include="V20261113\Models\DeleteTokensResponse.cs" />
     <Compile Include="V20261113\Models\Deployment.cs" />
     <Compile Include="V20261113\Models\DeploymentFilter.cs" />
+    <Compile Include="V20261113\Models\DescribeAgentMetricsByZoneRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeAgentMetricsByZoneResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeBlobStatsRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeBlobStatsResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeCloudFunctionMetricsRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeCloudFunctionMetricsResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeCloudFunctionProjectRequestCountRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeCloudFunctionProjectRequestCountResponse.cs" />
     <Compile Include="V20261113\Models\DescribeCosTempTokenRequest.cs" />
     <Compile Include="V20261113\Models\DescribeCosTempTokenResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeDatabaseBindingsRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeDatabaseBindingsResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeDatabaseDetailRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeDatabaseDetailResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeDatabaseObjectsRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeDatabaseObjectsResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeDatabaseQuotaRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeDatabaseQuotaResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeDatabasesRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeDatabasesResponse.cs" />
     <Compile Include="V20261113\Models\DescribeDeploymentLogRequest.cs" />
     <Compile Include="V20261113\Models\DescribeDeploymentLogResponse.cs" />
     <Compile Include="V20261113\Models\DescribeDeploymentsRequest.cs" />
     <Compile Include="V20261113\Models\DescribeDeploymentsResponse.cs" />
     <Compile Include="V20261113\Models\DescribeEnvironmentsRequest.cs" />
     <Compile Include="V20261113\Models\DescribeEnvironmentsResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeProjectDatabasesRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeProjectDatabasesResponse.cs" />
     <Compile Include="V20261113\Models\DescribeProjectEnvsRequest.cs" />
     <Compile Include="V20261113\Models\DescribeProjectEnvsResponse.cs" />
     <Compile Include="V20261113\Models\DescribeProjectsRequest.cs" />
     <Compile Include="V20261113\Models\DescribeProjectsResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeTimingFunctionAnalysisDataRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeTimingFunctionAnalysisDataResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeTimingFunctionRequestCountDataRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeTimingFunctionRequestCountDataResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeTimingL7StatusCategoryDataRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeTimingL7StatusCategoryDataResponse.cs" />
     <Compile Include="V20261113\Models\DescribeZoneCustomDomainsRequest.cs" />
     <Compile Include="V20261113\Models\DescribeZoneCustomDomainsResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeZoneL7AnalysisDataRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeZoneL7AnalysisDataResponse.cs" />
     <Compile Include="V20261113\Models\DnsVerification.cs" />
     <Compile Include="V20261113\Models\EnvVar.cs" />
     <Compile Include="V20261113\Models\Environment.cs" />
     <Compile Include="V20261113\Models\EnvironmentEnvVar.cs" />
+    <Compile Include="V20261113\Models\ExecuteDatabaseStatementRequest.cs" />
+    <Compile Include="V20261113\Models\ExecuteDatabaseStatementResponse.cs" />
     <Compile Include="V20261113\Models\FileVerification.cs" />
     <Compile Include="V20261113\Models\ForceRedirectConfig.cs" />
+    <Compile Include="V20261113\Models\GroupedTypeValueItem.cs" />
     <Compile Include="V20261113\Models\HstsConfig.cs" />
+    <Compile Include="V20261113\Models\L7AnalysisDataItem.cs" />
+    <Compile Include="V20261113\Models\MetricTypeValue.cs" />
+    <Compile Include="V20261113\Models\ModifyDatabaseBindingRequest.cs" />
+    <Compile Include="V20261113\Models\ModifyDatabaseBindingResponse.cs" />
     <Compile Include="V20261113\Models\ModifyProjectEnvsRequest.cs" />
     <Compile Include="V20261113\Models\ModifyProjectEnvsResponse.cs" />
     <Compile Include="V20261113\Models\ModifyProjectRequest.cs" />
@@ -103,14 +167,22 @@
     <Compile Include="V20261113\Models\NsVerification.cs" />
     <Compile Include="V20261113\Models\OwnershipVerification.cs" />
     <Compile Include="V20261113\Models\Project.cs" />
+    <Compile Include="V20261113\Models\ProjectDatabase.cs" />
     <Compile Include="V20261113\Models\ProjectDeployment.cs" />
     <Compile Include="V20261113\Models\ProjectEnvVar.cs" />
     <Compile Include="V20261113\Models\ProjectFilter.cs" />
     <Compile Include="V20261113\Models\Regions.cs" />
+    <Compile Include="V20261113\Models\RevealDatabaseCredentialRequest.cs" />
+    <Compile Include="V20261113\Models\RevealDatabaseCredentialResponse.cs" />
     <Compile Include="V20261113\Models\RevertDeploymentRequest.cs" />
     <Compile Include="V20261113\Models\RevertDeploymentResponse.cs" />
+    <Compile Include="V20261113\Models\RotateDatabaseCredentialRequest.cs" />
+    <Compile Include="V20261113\Models\RotateDatabaseCredentialResponse.cs" />
     <Compile Include="V20261113\Models\SwitchConfig.cs" />
     <Compile Include="V20261113\Models\TenantTokenData.cs" />
+    <Compile Include="V20261113\Models\TimingDetail.cs" />
+    <Compile Include="V20261113\Models\UnbindDatabaseRequest.cs" />
+    <Compile Include="V20261113\Models\UnbindDatabaseResponse.cs" />
     <Compile Include="V20261113\Models\ZoneDomain.cs" />
   </ItemGroup>
 </Project>

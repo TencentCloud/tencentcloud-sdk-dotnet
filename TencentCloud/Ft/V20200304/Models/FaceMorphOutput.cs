@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ft.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceMorphOutput : AbstractModel
+    public class FaceMorphOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人像渐变输出的url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MorphUrl")]
+        [Newtonsoft.Json.JsonProperty("MorphUrl")]
         public string MorphUrl{ get; set; }
 
         /// <summary>
         /// 人像渐变输出的结果MD5，用于校验
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MorphMd5")]
+        [Newtonsoft.Json.JsonProperty("MorphMd5")]
         public string MorphMd5{ get; set; }
 
         /// <summary>
         /// 人像渐变输出的结果封面图base64字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CoverImage")]
+        [Newtonsoft.Json.JsonProperty("CoverImage")]
         public string CoverImage{ get; set; }
 
 

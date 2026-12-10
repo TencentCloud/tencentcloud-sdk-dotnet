@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEmrOverviewMetricsRequest : AbstractModel
+    public class DescribeEmrOverviewMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public long? End{ get; set; }
 
         /// <summary>
         /// 指标名，NODE.CPU：节点平均CPU利用率和总核数；NODE.CPU.SLHBASE：Serverless实例平均CPU利用率和总核数；HDFS.NN.CAPACITY：存储使用率和总量
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 粒度 30s-max 1m-max 1h-max等
         /// </summary>
-        [JsonProperty("Downsample")]
+        [Newtonsoft.Json.JsonProperty("Downsample")]
         public string Downsample{ get; set; }
 
         /// <summary>
         /// 起始时间，画饼状图时不传
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public long? Start{ get; set; }
 
         /// <summary>
         /// 聚合方法，扩展用，这里目前不用传
         /// </summary>
-        [JsonProperty("Aggregator")]
+        [Newtonsoft.Json.JsonProperty("Aggregator")]
         public string Aggregator{ get; set; }
 
         /// <summary>
         /// 指标要查询的具体type 如："{"type":"CapacityTotal|CapacityRemaining"}"
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
 

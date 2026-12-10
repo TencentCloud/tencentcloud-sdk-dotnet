@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wss.V20180426.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCertRequest : AbstractModel
+    public class DeleteCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书 ID，即通过 GetList 拿到的证书列表的 ID 字段。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 模块名称，应填 ssl。
         /// </summary>
-        [JsonProperty("ModuleType")]
+        [Newtonsoft.Json.JsonProperty("ModuleType")]
         public string ModuleType{ get; set; }
 
 

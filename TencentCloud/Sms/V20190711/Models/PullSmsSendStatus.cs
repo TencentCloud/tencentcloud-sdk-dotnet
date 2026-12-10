@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PullSmsSendStatus : AbstractModel
+    public class PullSmsSendStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户实际接收到短信的时间。
         /// </summary>
-        [JsonProperty("UserReceiveTime")]
+        [Newtonsoft.Json.JsonProperty("UserReceiveTime")]
         public string UserReceiveTime{ get; set; }
 
         /// <summary>
         /// 用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。
         /// </summary>
-        [JsonProperty("UserReceiveUnixTime")]
+        [Newtonsoft.Json.JsonProperty("UserReceiveUnixTime")]
         public ulong? UserReceiveUnixTime{ get; set; }
 
         /// <summary>
         /// 国家（或地区）码。
         /// </summary>
-        [JsonProperty("NationCode")]
+        [Newtonsoft.Json.JsonProperty("NationCode")]
         public string NationCode{ get; set; }
 
         /// <summary>
         /// 手机号码,e.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。
         /// </summary>
-        [JsonProperty("PurePhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PurePhoneNumber")]
         public string PurePhoneNumber{ get; set; }
 
         /// <summary>
         /// 手机号码，普通格式，示例如：18501234444。
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// 本次发送标识 ID。
         /// </summary>
-        [JsonProperty("SerialNo")]
+        [Newtonsoft.Json.JsonProperty("SerialNo")]
         public string SerialNo{ get; set; }
 
         /// <summary>
         /// 实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。
         /// 注：仅当运营商有返回短信接收状态时回包中才会有状态数据。
         /// </summary>
-        [JsonProperty("ReportStatus")]
+        [Newtonsoft.Json.JsonProperty("ReportStatus")]
         public string ReportStatus{ get; set; }
 
         /// <summary>
         /// 用户接收短信状态描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

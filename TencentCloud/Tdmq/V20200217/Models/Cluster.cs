@@ -17,205 +17,203 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cluster : AbstractModel
+    public class Cluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群Id。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群名称。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 说明信息。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 接入点数量
         /// </summary>
-        [JsonProperty("EndPointNum")]
+        [Newtonsoft.Json.JsonProperty("EndPointNum")]
         public long? EndPointNum{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 集群是否健康，1表示健康，0表示异常
         /// </summary>
-        [JsonProperty("Healthy")]
+        [Newtonsoft.Json.JsonProperty("Healthy")]
         public long? Healthy{ get; set; }
 
         /// <summary>
         /// 集群健康信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthyInfo")]
+        [Newtonsoft.Json.JsonProperty("HealthyInfo")]
         public string HealthyInfo{ get; set; }
 
         /// <summary>
         /// 集群状态，0:创建中，1:正常，2:销毁中，3:已删除，4: 隔离中，5:创建失败，6: 删除失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 最大命名空间数量
         /// </summary>
-        [JsonProperty("MaxNamespaceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNamespaceNum")]
         public long? MaxNamespaceNum{ get; set; }
 
         /// <summary>
         /// 最大Topic数量
         /// </summary>
-        [JsonProperty("MaxTopicNum")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicNum")]
         public long? MaxTopicNum{ get; set; }
 
         /// <summary>
         /// 最大QPS
         /// </summary>
-        [JsonProperty("MaxQps")]
+        [Newtonsoft.Json.JsonProperty("MaxQps")]
         public long? MaxQps{ get; set; }
 
         /// <summary>
         /// 最大消息保留时间，秒为单位
         /// </summary>
-        [JsonProperty("MessageRetentionTime")]
+        [Newtonsoft.Json.JsonProperty("MessageRetentionTime")]
         public long? MessageRetentionTime{ get; set; }
 
         /// <summary>
         /// 最大存储容量
         /// </summary>
-        [JsonProperty("MaxStorageCapacity")]
+        [Newtonsoft.Json.JsonProperty("MaxStorageCapacity")]
         public long? MaxStorageCapacity{ get; set; }
 
         /// <summary>
         /// 集群版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 公网访问接入点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicEndPoint")]
+        [Newtonsoft.Json.JsonProperty("PublicEndPoint")]
         public string PublicEndPoint{ get; set; }
 
         /// <summary>
         /// 旧的公网访问接入点
         /// </summary>
-        [JsonProperty("OldPublicEndPoint")]
+        [Newtonsoft.Json.JsonProperty("OldPublicEndPoint")]
         public string OldPublicEndPoint{ get; set; }
 
         /// <summary>
         /// VPC访问接入点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcEndPoint")]
+        [Newtonsoft.Json.JsonProperty("VpcEndPoint")]
         public string VpcEndPoint{ get; set; }
 
         /// <summary>
         /// 旧的VPC访问接入点
         /// </summary>
-        [JsonProperty("OldVpcEndPoint")]
+        [Newtonsoft.Json.JsonProperty("OldVpcEndPoint")]
         public string OldVpcEndPoint{ get; set; }
 
         /// <summary>
         /// 命名空间数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceNum")]
+        [Newtonsoft.Json.JsonProperty("NamespaceNum")]
         public long? NamespaceNum{ get; set; }
 
         /// <summary>
         /// 已使用存储限制，MB为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsedStorageBudget")]
+        [Newtonsoft.Json.JsonProperty("UsedStorageBudget")]
         public long? UsedStorageBudget{ get; set; }
 
         /// <summary>
         /// 最大生产消息速率，以条数为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxPublishRateInMessages")]
+        [Newtonsoft.Json.JsonProperty("MaxPublishRateInMessages")]
         public long? MaxPublishRateInMessages{ get; set; }
 
         /// <summary>
         /// 最大推送消息速率，以条数为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxDispatchRateInMessages")]
+        [Newtonsoft.Json.JsonProperty("MaxDispatchRateInMessages")]
         public long? MaxDispatchRateInMessages{ get; set; }
 
         /// <summary>
         /// 最大生产消息速率，以字节为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxPublishRateInBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxPublishRateInBytes")]
         public long? MaxPublishRateInBytes{ get; set; }
 
         /// <summary>
         /// 最大推送消息速率，以字节为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxDispatchRateInBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxDispatchRateInBytes")]
         public long? MaxDispatchRateInBytes{ get; set; }
 
         /// <summary>
         /// 已创建主题数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicNum")]
+        [Newtonsoft.Json.JsonProperty("TopicNum")]
         public long? TopicNum{ get; set; }
 
         /// <summary>
         /// 最长消息延时，以秒为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxMessageDelayInSeconds")]
+        [Newtonsoft.Json.JsonProperty("MaxMessageDelayInSeconds")]
         public long? MaxMessageDelayInSeconds{ get; set; }
 
         /// <summary>
         /// 是否开启公网访问，不填时默认开启
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicAccessEnabled")]
+        [Newtonsoft.Json.JsonProperty("PublicAccessEnabled")]
         public bool? PublicAccessEnabled{ get; set; }
 
         /// <summary>
         /// 标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 旧的支撑网 Pulsar 接入点
         /// </summary>
-        [JsonProperty("OldInternalPulsarEndPoint")]
+        [Newtonsoft.Json.JsonProperty("OldInternalPulsarEndPoint")]
         public string OldInternalPulsarEndPoint{ get; set; }
 
         /// <summary>
         /// 旧的支撑网 HTTP 接入点
         /// </summary>
-        [JsonProperty("OldInternalHttpEndPoint")]
+        [Newtonsoft.Json.JsonProperty("OldInternalHttpEndPoint")]
         public string OldInternalHttpEndPoint{ get; set; }
 
         /// <summary>
@@ -224,27 +222,27 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 1: 包年包月
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 项目名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 是否支持升级专业版实例
         /// </summary>
-        [JsonProperty("UpgradeProInstance")]
+        [Newtonsoft.Json.JsonProperty("UpgradeProInstance")]
         public bool? UpgradeProInstance{ get; set; }
 
 

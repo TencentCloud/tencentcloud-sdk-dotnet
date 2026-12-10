@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyConsoleNetworkRequest : AbstractModel
+    public class ModifyConsoleNetworkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云原生API网关实例ID。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// - Open 公网
         /// - Internal 内网（暂不支持）
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Tse.V20201207.Models
         /// - Open，开启
         /// - Close，关闭
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public string Operate{ get; set; }
 
         /// <summary>
         /// 访问控制策略
         /// </summary>
-        [JsonProperty("AccessControl")]
+        [Newtonsoft.Json.JsonProperty("AccessControl")]
         public NetworkAccessControl AccessControl{ get; set; }
 
 

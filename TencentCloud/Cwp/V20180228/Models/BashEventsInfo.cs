@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BashEventsInfo : AbstractModel
+    public class BashEventsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 主机uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 主机ID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 主机内网IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 平台类型
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public ulong? Platform{ get; set; }
 
         /// <summary>
         /// 执行命令
         /// </summary>
-        [JsonProperty("BashCmd")]
+        [Newtonsoft.Json.JsonProperty("BashCmd")]
         public string BashCmd{ get; set; }
 
         /// <summary>
         /// 规则ID,等于0表示已规则已被删除或生效范围已修改
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 规则等级：1-高 2-中 3-低
         /// </summary>
-        [JsonProperty("RuleLevel")]
+        [Newtonsoft.Json.JsonProperty("RuleLevel")]
         public ulong? RuleLevel{ get; set; }
 
         /// <summary>
         /// 处理状态： 0 = 待处理 1= 已处理, 2 = 已加白， 3= 已忽略
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 发生时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 主机名
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 进程名称
         /// </summary>
-        [JsonProperty("Exe")]
+        [Newtonsoft.Json.JsonProperty("Exe")]
         public string Exe{ get; set; }
 
         /// <summary>
         /// 处理时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 规则类别  0=系统规则，1=用户规则
         /// </summary>
-        [JsonProperty("RuleCategory")]
+        [Newtonsoft.Json.JsonProperty("RuleCategory")]
         public ulong? RuleCategory{ get; set; }
 
         /// <summary>
         /// 自动生成的正则表达式
         /// </summary>
-        [JsonProperty("RegexBashCmd")]
+        [Newtonsoft.Json.JsonProperty("RegexBashCmd")]
         public string RegexBashCmd{ get; set; }
 
         /// <summary>
         /// 进程树 json  pid:进程id，exe:文件路径 ，account:进程所属用组和用户 ,cmdline:执行命令，ssh_service: SSH服务ip, ssh_soure:登录源
         /// </summary>
-        [JsonProperty("PsTree")]
+        [Newtonsoft.Json.JsonProperty("PsTree")]
         public string PsTree{ get; set; }
 
         /// <summary>
         /// 建议方案
         /// </summary>
-        [JsonProperty("SuggestScheme")]
+        [Newtonsoft.Json.JsonProperty("SuggestScheme")]
         public string SuggestScheme{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("HarmDescribe")]
+        [Newtonsoft.Json.JsonProperty("HarmDescribe")]
         public string HarmDescribe{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// 参考链接
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public string[] References{ get; set; }
 
         /// <summary>
         /// 主机外网ip
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// 主机在线状态 OFFLINE  ONLINE
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
         /// 登录用户
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 进程号
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public string Pid{ get; set; }
 
         /// <summary>
         /// 数据来源
         /// </summary>
-        [JsonProperty("DetectBy")]
+        [Newtonsoft.Json.JsonProperty("DetectBy")]
         public string DetectBy{ get; set; }
 
 

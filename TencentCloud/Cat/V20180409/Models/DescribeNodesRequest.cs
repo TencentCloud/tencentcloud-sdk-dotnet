@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cat.V20180409.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNodesRequest : AbstractModel
+    public class DescribeNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cat.V20180409.Models
         /// <li> 2 = LastMile </li>
         /// <li> 3 = Mobile </li>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public long? NodeType{ get; set; }
 
         /// <summary>
@@ -39,19 +37,19 @@ namespace TencentCloud.Cat.V20180409.Models
         /// <li> 2 = 港澳台 </li>
         /// <li> 3 = 境外</li>
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public long? Location{ get; set; }
 
         /// <summary>
         /// 是否IPv6
         /// </summary>
-        [JsonProperty("IsIPv6")]
+        [Newtonsoft.Json.JsonProperty("IsIPv6")]
         public bool? IsIPv6{ get; set; }
 
         /// <summary>
         /// 名字模糊搜索
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Cat.V20180409.Models
         /// <li>1 = 试用版本</li>
         /// <li> 2 = 付费版本 </li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Cat.V20180409.Models
         /// <li>5 = 网络质量</li>
         /// <li>6 = 音视频体验</li>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
 

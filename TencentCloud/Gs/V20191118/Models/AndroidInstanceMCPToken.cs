@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AndroidInstanceMCPToken : AbstractModel
+    public class AndroidInstanceMCPToken : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内部 ID，格式 k_ + 16 位 hex</p>
         /// </summary>
-        [JsonProperty("TokenId")]
+        [Newtonsoft.Json.JsonProperty("TokenId")]
         public string TokenId{ get; set; }
 
         /// <summary>
         /// <p>ROOT / USER（大小写敏感），默认 USER。ROOT 可访问该 AppId 下全部实例</p>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// <p>备注名</p>
         /// </summary>
-        [JsonProperty("TokenName")]
+        [Newtonsoft.Json.JsonProperty("TokenName")]
         public string TokenName{ get; set; }
 
         /// <summary>
         /// <p>USER 角色可访问的实例白名单</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AllowedInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("AllowedInstanceIds")]
         public string[] AllowedInstanceIds{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p><p>参数格式：ISO8601 字符串；</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p><p>参数格式：ISO8601 字符串；永不过期时为空串</p>
         /// </summary>
-        [JsonProperty("ExpiresTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiresTime")]
         public string ExpiresTime{ get; set; }
 
         /// <summary>
         /// <p>或 EXPIRED；EXPIRED 由 ExpiresTime 推导。已删除的不出现在列表里</p><p>枚举值：</p><ul><li>ACTIVE： 正常可用的</li><li>EXPIRED： 过期的</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRealServerAccessStrategyRequest : AbstractModel
+    public class ModifyRealServerAccessStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，格式如：tdsqlshard-c1nl9rpv，与云数据库控制台页面中显示的实例 ID 相同。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// RS就近模式, 0-无策略, 1-可用区就近访问。
         /// </summary>
-        [JsonProperty("RsAccessStrategy")]
+        [Newtonsoft.Json.JsonProperty("RsAccessStrategy")]
         public long? RsAccessStrategy{ get; set; }
 
 

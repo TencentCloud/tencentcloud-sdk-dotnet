@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoSegment : AbstractModel
+    public class VideoSegment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>视频切片审核结果</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public VideoSegmentResult Result{ get; set; }
 
         /// <summary>
         /// <p>视频切片的起始时间偏移</p>
         /// </summary>
-        [JsonProperty("OffsetTime")]
+        [Newtonsoft.Json.JsonProperty("OffsetTime")]
         public string OffsetTime{ get; set; }
 
         /// <summary>
         /// <p>切片保存时间</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
 

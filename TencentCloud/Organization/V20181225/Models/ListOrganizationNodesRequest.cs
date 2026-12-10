@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Organization.V20181225.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListOrganizationNodesRequest : AbstractModel
+    public class ListOrganizationNodesRequest : TencentCloud.Common.AbstractModel
     {
         
 

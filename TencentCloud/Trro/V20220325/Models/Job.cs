@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Job : AbstractModel
+    public class Job : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务 ID</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>任务类型：1 单视频，2 批量</p><p>枚举值：</p><ul><li>1： 单视频</li><li>2： 批量</li></ul>
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public long? JobType{ get; set; }
 
         /// <summary>
         /// <p>标注模式：3 精标注</p><p>枚举值：</p><ul><li>3： 精标注</li></ul>
         /// </summary>
-        [JsonProperty("AnnotationType")]
+        [Newtonsoft.Json.JsonProperty("AnnotationType")]
         public long? AnnotationType{ get; set; }
 
         /// <summary>
         /// <p>任务状态：1 处理中，2 异常，3 成功</p><p>枚举值：</p><ul><li>1： 处理中</li><li>2： 异常</li><li>3： 成功</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>文件列举状态：0 列举中，1 全部加载，2 超过数量上限截断（仅批量任务）</p><p>枚举值：</p><ul><li>0： 列举中</li><li>1： 全部加载</li><li>2： 超过数量上限截断（仅批量任务）</li></ul>
         /// </summary>
-        [JsonProperty("IngestStatus")]
+        [Newtonsoft.Json.JsonProperty("IngestStatus")]
         public long? IngestStatus{ get; set; }
 
         /// <summary>
         /// <p>输入路径（S3源为桶名/对象路径：批量任务为目录前缀，单文件为文件完整路径；HTTP源为完整URL）</p>
         /// </summary>
-        [JsonProperty("InputPath")]
+        [Newtonsoft.Json.JsonProperty("InputPath")]
         public string InputPath{ get; set; }
 
         /// <summary>
         /// <p>处理项总数</p>
         /// </summary>
-        [JsonProperty("TotalNumber")]
+        [Newtonsoft.Json.JsonProperty("TotalNumber")]
         public long? TotalNumber{ get; set; }
 
         /// <summary>
         /// <p>创建时间，Unix 时间戳（秒）</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>完成时间，Unix 时间戳（秒），未完成为 0</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>任务下各状态处理项的数量分布，JSON 格式字符串</p>
         /// </summary>
-        [JsonProperty("TaskStatusCount")]
+        [Newtonsoft.Json.JsonProperty("TaskStatusCount")]
         public string TaskStatusCount{ get; set; }
 
 

@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FwGroupIpFlowStat : AbstractModel
+    public class FwGroupIpFlowStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// VPCID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 峰值流量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlowMax")]
+        [Newtonsoft.Json.JsonProperty("FlowMax")]
         public long? FlowMax{ get; set; }
 
         /// <summary>
         /// 均值带宽
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlowAvg")]
+        [Newtonsoft.Json.JsonProperty("FlowAvg")]
         public float? FlowAvg{ get; set; }
 
         /// <summary>
         /// 限速状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TcRuleStatus")]
+        [Newtonsoft.Json.JsonProperty("TcRuleStatus")]
         public long? TcRuleStatus{ get; set; }
 
         /// <summary>
         /// 防火墙ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FwInsId")]
+        [Newtonsoft.Json.JsonProperty("FwInsId")]
         public string FwInsId{ get; set; }
 
         /// <summary>
         /// 0 IPV4 , 1 IPV6
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public long? IpVersion{ get; set; }
 
 

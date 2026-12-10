@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunIotModelRequest : AbstractModel
+    public class RunIotModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 物模型定义，json格式的字符串
         /// </summary>
-        [JsonProperty("IotModel")]
+        [Newtonsoft.Json.JsonProperty("IotModel")]
         public string IotModel{ get; set; }
 
 

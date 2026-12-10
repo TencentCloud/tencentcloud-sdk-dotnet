@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccountMaxUserConnectionsRequest : AbstractModel
+    public class ModifyAccountMaxUserConnectionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云数据库账号。可通过 [DescribeAccounts](https://cloud.tencent.com/document/api/236/17499) 接口获取。
         /// </summary>
-        [JsonProperty("Accounts")]
+        [Newtonsoft.Json.JsonProperty("Accounts")]
         public Account[] Accounts{ get; set; }
 
         /// <summary>
         /// 实例 ID，格式如：cdb-c1nl9rpv，与云数据库控制台页面中显示的实例 ID 相同。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 设置账户最大可用连接数，最大可设置值为10240。
         /// </summary>
-        [JsonProperty("MaxUserConnections")]
+        [Newtonsoft.Json.JsonProperty("MaxUserConnections")]
         public long? MaxUserConnections{ get; set; }
 
 

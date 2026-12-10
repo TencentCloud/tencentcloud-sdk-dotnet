@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCfwManagedRequest : AbstractModel
+    public class ModifyCfwManagedRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标成员 Id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
         /// <summary>
         /// 云防火墙纳管：0-关闭，1-开启
         /// </summary>
-        [JsonProperty("CfwManaged")]
+        [Newtonsoft.Json.JsonProperty("CfwManaged")]
         public long? CfwManaged{ get; set; }
 
 

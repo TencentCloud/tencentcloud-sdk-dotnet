@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vdb.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePriceCreateInstanceRequest : AbstractModel
+    public class DescribePriceCreateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Vdb.V20230616.Models
         /// - single：单机版。
         /// - cluster：高可用版。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
@@ -39,25 +37,25 @@ namespace TencentCloud.Vdb.V20230616.Models
         /// - 标准型： 1、2、4、8、12、16。
         /// - 存储型： 1、2、4、6、8。
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// 指定实例所需的内存大小。单位：GB。选择具体规格，请参见[配置规格（选型）](https://cloud.tencent.com/document/product/1709/113399)。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// 指定实例所需的磁盘大小，单位：GB。选择具体规格，请参见[配置规格（选型）](https://cloud.tencent.com/document/product/1709/113399)。
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
         /// 指定实例所需配置的节点数量。选择方法，请参见[配置规格（选型）](https://cloud.tencent.com/document/product/1709/113399)。
         /// </summary>
-        [JsonProperty("WorkerNodeNum")]
+        [Newtonsoft.Json.JsonProperty("WorkerNodeNum")]
         public ulong? WorkerNodeNum{ get; set; }
 
         /// <summary>
@@ -65,19 +63,19 @@ namespace TencentCloud.Vdb.V20230616.Models
         /// - 0：按量付费。
         /// - 1：包年包月。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 购买实例数量。
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public long? GoodsNum{ get; set; }
 
         /// <summary>
         /// 产品版本，0-标准版，1-容量增强版
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public long? ProductType{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Vdb.V20230616.Models
         /// - two：两可用区。
         /// - three：三可用区。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
@@ -93,7 +91,7 @@ namespace TencentCloud.Vdb.V20230616.Models
         /// - 单位：月。
         /// - 取值范围：1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 24, 36。默认为1。
         /// </summary>
-        [JsonProperty("PayPeriod")]
+        [Newtonsoft.Json.JsonProperty("PayPeriod")]
         public long? PayPeriod{ get; set; }
 
 

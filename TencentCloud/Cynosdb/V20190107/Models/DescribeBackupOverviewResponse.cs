@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupOverviewResponse : AbstractModel
+    public class DescribeBackupOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份总容量
         /// </summary>
-        [JsonProperty("BackupTotalVolume")]
+        [Newtonsoft.Json.JsonProperty("BackupTotalVolume")]
         public float? BackupTotalVolume{ get; set; }
 
         /// <summary>
         /// 备份快照容量
         /// </summary>
-        [JsonProperty("BackupSnapshotVolume")]
+        [Newtonsoft.Json.JsonProperty("BackupSnapshotVolume")]
         public float? BackupSnapshotVolume{ get; set; }
 
         /// <summary>
         /// 备份逻辑容量
         /// </summary>
-        [JsonProperty("BackupLogicVolume")]
+        [Newtonsoft.Json.JsonProperty("BackupLogicVolume")]
         public float? BackupLogicVolume{ get; set; }
 
         /// <summary>
         /// 日志总容量
         /// </summary>
-        [JsonProperty("LogTotalVolume")]
+        [Newtonsoft.Json.JsonProperty("LogTotalVolume")]
         public float? LogTotalVolume{ get; set; }
 
         /// <summary>
         /// 日志binlog容量
         /// </summary>
-        [JsonProperty("LogBinlogVolume")]
+        [Newtonsoft.Json.JsonProperty("LogBinlogVolume")]
         public float? LogBinlogVolume{ get; set; }
 
         /// <summary>
         /// 日志redolog容量
         /// </summary>
-        [JsonProperty("LogRedoLogVolume")]
+        [Newtonsoft.Json.JsonProperty("LogRedoLogVolume")]
         public float? LogRedoLogVolume{ get; set; }
 
         /// <summary>
         /// 跨地域备份总容量
         /// </summary>
-        [JsonProperty("CrossTotalVolume")]
+        [Newtonsoft.Json.JsonProperty("CrossTotalVolume")]
         public float? CrossTotalVolume{ get; set; }
 
         /// <summary>
         /// 跨地域备份容量
         /// </summary>
-        [JsonProperty("CrossRegionBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("CrossRegionBackupVolume")]
         public float? CrossRegionBackupVolume{ get; set; }
 
         /// <summary>
         /// 跨地域日志容量
         /// </summary>
-        [JsonProperty("CrossRegionLogVolume")]
+        [Newtonsoft.Json.JsonProperty("CrossRegionLogVolume")]
         public float? CrossRegionLogVolume{ get; set; }
 
         /// <summary>
         /// 备份容量详情
         /// </summary>
-        [JsonProperty("BackupVolumeInfos")]
+        [Newtonsoft.Json.JsonProperty("BackupVolumeInfos")]
         public BackupVolumeInfo[] BackupVolumeInfos{ get; set; }
 
         /// <summary>
         /// 跨地域备份容量详情
         /// </summary>
-        [JsonProperty("CrossRegionBackupVolumeInfos")]
+        [Newtonsoft.Json.JsonProperty("CrossRegionBackupVolumeInfos")]
         public BackupVolumeInfo[] CrossRegionBackupVolumeInfos{ get; set; }
 
         /// <summary>
         /// 跨地域信息
         /// </summary>
-        [JsonProperty("CrossRegions")]
+        [Newtonsoft.Json.JsonProperty("CrossRegions")]
         public string[] CrossRegions{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

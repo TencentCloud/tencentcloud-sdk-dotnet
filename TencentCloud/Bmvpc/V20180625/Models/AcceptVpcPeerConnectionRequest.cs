@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AcceptVpcPeerConnectionRequest : AbstractModel
+    public class AcceptVpcPeerConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 黑石对等连接实例ID
         /// </summary>
-        [JsonProperty("VpcPeerConnectionId")]
+        [Newtonsoft.Json.JsonProperty("VpcPeerConnectionId")]
         public string VpcPeerConnectionId{ get; set; }
 
 

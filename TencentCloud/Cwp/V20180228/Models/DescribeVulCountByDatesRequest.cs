@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulCountByDatesRequest : AbstractModel
+    public class DescribeVulCountByDatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要查询最近几天的数据，需要都 -1后传入
         /// </summary>
-        [JsonProperty("LastDays")]
+        [Newtonsoft.Json.JsonProperty("LastDays")]
         public ulong?[] LastDays{ get; set; }
 
         /// <summary>
         /// 漏洞的分类: 1: web-cms漏洞 2:应用漏洞  4: Linux软件漏洞 5: Windows系统漏洞
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public ulong? VulCategory{ get; set; }
 
         /// <summary>
         /// 是否为应急漏洞筛选  是: yes
         /// </summary>
-        [JsonProperty("IfEmergency")]
+        [Newtonsoft.Json.JsonProperty("IfEmergency")]
         public string IfEmergency{ get; set; }
 
 

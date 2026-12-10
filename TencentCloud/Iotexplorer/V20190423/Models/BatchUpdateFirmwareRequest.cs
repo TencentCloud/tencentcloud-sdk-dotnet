@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchUpdateFirmwareRequest : AbstractModel
+    public class BatchUpdateFirmwareRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品ID</p>
         /// </summary>
-        [JsonProperty("ProductID")]
+        [Newtonsoft.Json.JsonProperty("ProductID")]
         public string ProductID{ get; set; }
 
         /// <summary>
         /// <p>固件新版本号</p>
         /// </summary>
-        [JsonProperty("FirmwareVersion")]
+        [Newtonsoft.Json.JsonProperty("FirmwareVersion")]
         public string FirmwareVersion{ get; set; }
 
         /// <summary>
         /// <p>固件原版本号</p>
         /// </summary>
-        [JsonProperty("FirmwareOriVersion")]
+        [Newtonsoft.Json.JsonProperty("FirmwareOriVersion")]
         public string FirmwareOriVersion{ get; set; }
 
         /// <summary>
         /// <p>升级方式，0 静默升级  1 用户确认升级。 不填默认为静默升级方式</p>
         /// </summary>
-        [JsonProperty("UpgradeMethod")]
+        [Newtonsoft.Json.JsonProperty("UpgradeMethod")]
         public ulong? UpgradeMethod{ get; set; }
 
         /// <summary>
         /// <p>设备列表文件名称，根据文件列表升级固件需要填写此参数</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>设备列表的文件md5值</p>
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// <p>设备列表的文件大小值</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// <p>需要升级的设备名称列表</p>
         /// </summary>
-        [JsonProperty("DeviceNames")]
+        [Newtonsoft.Json.JsonProperty("DeviceNames")]
         public string[] DeviceNames{ get; set; }
 
         /// <summary>
         /// <p>固件升级任务，默认超时时间。 最小取值120秒，最大为900秒</p>
         /// </summary>
-        [JsonProperty("TimeoutInterval")]
+        [Newtonsoft.Json.JsonProperty("TimeoutInterval")]
         public ulong? TimeoutInterval{ get; set; }
 
         /// <summary>
         /// <p>固件升级任务类型，默认静态升级值为空或1，动态升级值为7</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>任务延迟时间</p>
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public long? DelayTime{ get; set; }
 
         /// <summary>
         /// <p>是否覆盖，0不覆盖，1覆盖</p>
         /// </summary>
-        [JsonProperty("OverrideMode")]
+        [Newtonsoft.Json.JsonProperty("OverrideMode")]
         public ulong? OverrideMode{ get; set; }
 
         /// <summary>
         /// <p>失败重试次数</p>
         /// </summary>
-        [JsonProperty("MaxRetryNum")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryNum")]
         public ulong? MaxRetryNum{ get; set; }
 
         /// <summary>
         /// <p>重试间隔min</p>
         /// </summary>
-        [JsonProperty("RetryInterval")]
+        [Newtonsoft.Json.JsonProperty("RetryInterval")]
         public ulong? RetryInterval{ get; set; }
 
         /// <summary>
         /// <p>固件模块</p>
         /// </summary>
-        [JsonProperty("FwType")]
+        [Newtonsoft.Json.JsonProperty("FwType")]
         public string FwType{ get; set; }
 
         /// <summary>
         /// <p>用户自定义信息</p>
         /// </summary>
-        [JsonProperty("TaskUserDefine")]
+        [Newtonsoft.Json.JsonProperty("TaskUserDefine")]
         public string TaskUserDefine{ get; set; }
 
         /// <summary>
         /// <p>每分钟下发设备量</p>
         /// </summary>
-        [JsonProperty("RateLimit")]
+        [Newtonsoft.Json.JsonProperty("RateLimit")]
         public long? RateLimit{ get; set; }
 
         /// <summary>
         /// <p>任务截止时间，Unix 时间戳（单位：秒）。传入 0 或不传表示不设截止，任务按原重试/超时策略执行完毕。</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>任务开始调度时间，Unix 时间戳（单位：秒）。传入 0 或不传时任务立即创建执行，与 DelayTime 同时传入时，本参数优先生效。</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
 

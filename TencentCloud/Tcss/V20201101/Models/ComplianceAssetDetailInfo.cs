@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceAssetDetailInfo : AbstractModel
+    public class ComplianceAssetDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户资产的ID。
         /// </summary>
-        [JsonProperty("CustomerAssetId")]
+        [Newtonsoft.Json.JsonProperty("CustomerAssetId")]
         public ulong? CustomerAssetId{ get; set; }
 
         /// <summary>
         /// 资产类别。
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 资产的名称。
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// 资产所属的节点的名称。
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// 资产所在的主机的名称。
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 资产所在的主机的IP。
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
@@ -67,25 +65,25 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// CHECK_FINISHED, 检测完成
         /// CHECK_FAILED, 检测失败
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public string CheckStatus{ get; set; }
 
         /// <summary>
         /// 此类资产通过的检测项的数目。
         /// </summary>
-        [JsonProperty("PassedPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("PassedPolicyItemCount")]
         public ulong? PassedPolicyItemCount{ get; set; }
 
         /// <summary>
         /// 此类资产未通过的检测的数目。
         /// </summary>
-        [JsonProperty("FailedPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("FailedPolicyItemCount")]
         public ulong? FailedPolicyItemCount{ get; set; }
 
         /// <summary>
         /// 上次检测的时间。
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
         /// <summary>
@@ -93,13 +91,13 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// RESULT_FAILED: 未通过。
         /// RESULT_PASSED: 通过。
         /// </summary>
-        [JsonProperty("CheckResult")]
+        [Newtonsoft.Json.JsonProperty("CheckResult")]
         public string CheckResult{ get; set; }
 
         /// <summary>
         /// 资产的运行状态。
         /// </summary>
-        [JsonProperty("AssetStatus")]
+        [Newtonsoft.Json.JsonProperty("AssetStatus")]
         public string AssetStatus{ get; set; }
 
         /// <summary>
@@ -109,7 +107,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// ASSET_STOPPED: 停止运行，
         /// ASSET_ABNORMAL: 异常
         /// </summary>
-        [JsonProperty("AssetCreateTime")]
+        [Newtonsoft.Json.JsonProperty("AssetCreateTime")]
         public string AssetCreateTime{ get; set; }
 
 

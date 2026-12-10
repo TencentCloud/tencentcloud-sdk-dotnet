@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTasksForCodeTemplateRequest : AbstractModel
+    public class DescribeTasksForCodeTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 页码，最小1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 单页大小，最小10，最大200
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 模板id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 工作流id列表
         /// </summary>
-        [JsonProperty("WorkflowIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowIdList")]
         public string[] WorkflowIdList{ get; set; }
 
         /// <summary>
         /// 责任人名列表
         /// </summary>
-        [JsonProperty("OwnerIdList")]
+        [Newtonsoft.Json.JsonProperty("OwnerIdList")]
         public string[] OwnerIdList{ get; set; }
 
         /// <summary>
         /// 任务名
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 排序提交，目前只支持workflowName
         /// </summary>
-        [JsonProperty("OrderCondition")]
+        [Newtonsoft.Json.JsonProperty("OrderCondition")]
         public OrderCondition OrderCondition{ get; set; }
 
 

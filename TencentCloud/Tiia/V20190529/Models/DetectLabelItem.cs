@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectLabelItem : AbstractModel
+    public class DetectLabelItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片中的物体名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 算法对于Name的置信度，0-100之间，值越高，表示对于Name越确定。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// 标签的一级分类
         /// </summary>
-        [JsonProperty("FirstCategory")]
+        [Newtonsoft.Json.JsonProperty("FirstCategory")]
         public string FirstCategory{ get; set; }
 
         /// <summary>
         /// 标签的二级分类
         /// </summary>
-        [JsonProperty("SecondCategory")]
+        [Newtonsoft.Json.JsonProperty("SecondCategory")]
         public string SecondCategory{ get; set; }
 
 

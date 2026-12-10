@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OneSdkAppIdTranscodeTimeUsagesInfo : AbstractModel
+    public class OneSdkAppIdTranscodeTimeUsagesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 旁路转码时长查询结果数组
         /// </summary>
-        [JsonProperty("SdkAppIdTranscodeTimeUsages")]
+        [Newtonsoft.Json.JsonProperty("SdkAppIdTranscodeTimeUsages")]
         public SdkAppIdTrtcMcuTranscodeTimeUsage[] SdkAppIdTranscodeTimeUsages{ get; set; }
 
         /// <summary>
         /// 查询记录数量
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// 所查询的应用ID，可能值为:1-应用的应用ID，2-total，显示为total则表示查询的是所有应用的用量合计值。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public string SdkAppId{ get; set; }
 
 

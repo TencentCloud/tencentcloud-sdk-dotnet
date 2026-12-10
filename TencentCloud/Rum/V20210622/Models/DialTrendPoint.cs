@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DialTrendPoint : AbstractModel
+    public class DialTrendPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>时间桶，格式 yyyy-MM-dd HH:mm:ss</p>
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// <p>执行批次数</p>
         /// </summary>
-        [JsonProperty("ExecutionCount")]
+        [Newtonsoft.Json.JsonProperty("ExecutionCount")]
         public long? ExecutionCount{ get; set; }
 
         /// <summary>
         /// <p>成功批次数</p>
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// <p>失败批次数</p>
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public long? FailCount{ get; set; }
 
         /// <summary>
         /// <p>平均时延，单位毫秒</p>
         /// </summary>
-        [JsonProperty("AvgDuration")]
+        [Newtonsoft.Json.JsonProperty("AvgDuration")]
         public float? AvgDuration{ get; set; }
 
         /// <summary>
         /// <p>聚合桶时间。与旧字段 Time 同源，保留 Time 及其格式；按查询服务运行时区输出。</p><p>参数格式：RFC3339，带数值时区偏移，例如 2026-10-01T00:00:00+08:00。</p>
         /// </summary>
-        [JsonProperty("Datetime")]
+        [Newtonsoft.Json.JsonProperty("Datetime")]
         public string Datetime{ get; set; }
 
 

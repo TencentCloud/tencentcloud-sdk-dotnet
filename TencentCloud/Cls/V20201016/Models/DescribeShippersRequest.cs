@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeShippersRequest : AbstractModel
+    public class DescribeShippersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,25 +38,25 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 每次请求的Filters的上限为10，Filter.Values的上限为10。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 分页的偏移量，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页单页的限制数目，默认值为20，最大值100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 控制Filters相关字段是否为精确匹配。  0: 默认值，shipperName模糊匹配 1: shipperName 精确匹配
         /// </summary>
-        [JsonProperty("PreciseSearch")]
+        [Newtonsoft.Json.JsonProperty("PreciseSearch")]
         public ulong? PreciseSearch{ get; set; }
 
 

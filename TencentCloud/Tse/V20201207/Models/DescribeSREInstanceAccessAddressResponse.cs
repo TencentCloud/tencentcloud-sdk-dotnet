@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSREInstanceAccessAddressResponse : AbstractModel
+    public class DescribeSREInstanceAccessAddressResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内网访问地址
         /// </summary>
-        [JsonProperty("IntranetAddress")]
+        [Newtonsoft.Json.JsonProperty("IntranetAddress")]
         public string IntranetAddress{ get; set; }
 
         /// <summary>
         /// 公网访问地址
         /// </summary>
-        [JsonProperty("InternetAddress")]
+        [Newtonsoft.Json.JsonProperty("InternetAddress")]
         public string InternetAddress{ get; set; }
 
         /// <summary>
         /// apollo多环境公网ip
         /// </summary>
-        [JsonProperty("EnvAddressInfos")]
+        [Newtonsoft.Json.JsonProperty("EnvAddressInfos")]
         public EnvAddressInfo[] EnvAddressInfos{ get; set; }
 
         /// <summary>
         /// 控制台公网访问地址
         /// </summary>
-        [JsonProperty("ConsoleInternetAddress")]
+        [Newtonsoft.Json.JsonProperty("ConsoleInternetAddress")]
         public string ConsoleInternetAddress{ get; set; }
 
         /// <summary>
         /// 控制台内网访问地址
         /// </summary>
-        [JsonProperty("ConsoleIntranetAddress")]
+        [Newtonsoft.Json.JsonProperty("ConsoleIntranetAddress")]
         public string ConsoleIntranetAddress{ get; set; }
 
         /// <summary>
         /// 客户端公网带宽
         /// </summary>
-        [JsonProperty("InternetBandWidth")]
+        [Newtonsoft.Json.JsonProperty("InternetBandWidth")]
         public long? InternetBandWidth{ get; set; }
 
         /// <summary>
         /// 控制台公网带宽
         /// </summary>
-        [JsonProperty("ConsoleInternetBandWidth")]
+        [Newtonsoft.Json.JsonProperty("ConsoleInternetBandWidth")]
         public long? ConsoleInternetBandWidth{ get; set; }
 
         /// <summary>
         /// 北极星限流server节点接入IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LimiterAddressInfos")]
+        [Newtonsoft.Json.JsonProperty("LimiterAddressInfos")]
         public PolarisLimiterAddress[] LimiterAddressInfos{ get; set; }
 
         /// <summary>
         /// InternetAddress 的公网 CLB 多可用区信息
         /// </summary>
-        [JsonProperty("CLBMultiRegion")]
+        [Newtonsoft.Json.JsonProperty("CLBMultiRegion")]
         public CLBMultiRegion CLBMultiRegion{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

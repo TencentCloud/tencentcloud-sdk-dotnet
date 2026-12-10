@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDisasterRecoveryProtectGroupRequest : AbstractModel
+    public class CreateDisasterRecoveryProtectGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 所属容灾站点对id
         /// </summary>
-        [JsonProperty("SitePairId")]
+        [Newtonsoft.Json.JsonProperty("SitePairId")]
         public string SitePairId{ get; set; }
 
         /// <summary>
         /// 容灾保护组的产品类型
         /// </summary>
-        [JsonProperty("ProtectGroupType")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupType")]
         public string ProtectGroupType{ get; set; }
 
         /// <summary>
         /// 容灾保护组预期rpo, 单位分钟（当前仅支持15分钟）
         /// </summary>
-        [JsonProperty("RecoveryPointObjective")]
+        [Newtonsoft.Json.JsonProperty("RecoveryPointObjective")]
         public long? RecoveryPointObjective{ get; set; }
 
         /// <summary>
         /// 容灾保护组的名称，最大长度不能超60个字符。
         /// </summary>
-        [JsonProperty("ProtectGroupName")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupName")]
         public string ProtectGroupName{ get; set; }
 
         /// <summary>
         /// 数据复制方向， ['POSITIVE', 'REVERSE']
         /// </summary>
-        [JsonProperty("DataDirection")]
+        [Newtonsoft.Json.JsonProperty("DataDirection")]
         public string DataDirection{ get; set; }
 
 

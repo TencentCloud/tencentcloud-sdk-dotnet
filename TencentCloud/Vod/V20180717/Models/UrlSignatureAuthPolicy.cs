@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UrlSignatureAuthPolicy : AbstractModel
+    public class UrlSignatureAuthPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Enabled: 启用。</li>
         /// <li>Disabled: 禁用。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// [Key 防盗链](https://cloud.tencent.com/document/product/266/14047)中用于生成签名的密钥。
         /// EncryptedKey 字符串的长度为8~40个字节，不能包含不可见字符。
         /// </summary>
-        [JsonProperty("EncryptedKey")]
+        [Newtonsoft.Json.JsonProperty("EncryptedKey")]
         public string EncryptedKey{ get; set; }
 
 

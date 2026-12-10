@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetServicePodLogsRequest : AbstractModel
+    public class GetServicePodLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务Id</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>Pod名称</p>
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// <p>日志行数</p>
         /// </summary>
-        [JsonProperty("TailLines")]
+        [Newtonsoft.Json.JsonProperty("TailLines")]
         public string TailLines{ get; set; }
 
 

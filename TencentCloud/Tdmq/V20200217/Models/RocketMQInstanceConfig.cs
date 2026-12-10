@@ -17,138 +17,136 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQInstanceConfig : AbstractModel
+    public class RocketMQInstanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 单命名空间TPS上线
         /// </summary>
-        [JsonProperty("MaxTpsPerNamespace")]
+        [Newtonsoft.Json.JsonProperty("MaxTpsPerNamespace")]
         public ulong? MaxTpsPerNamespace{ get; set; }
 
         /// <summary>
         /// 最大命名空间数量
         /// </summary>
-        [JsonProperty("MaxNamespaceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNamespaceNum")]
         public ulong? MaxNamespaceNum{ get; set; }
 
         /// <summary>
         /// 已使用命名空间数量
         /// </summary>
-        [JsonProperty("UsedNamespaceNum")]
+        [Newtonsoft.Json.JsonProperty("UsedNamespaceNum")]
         public ulong? UsedNamespaceNum{ get; set; }
 
         /// <summary>
         /// 最大Topic数量
         /// </summary>
-        [JsonProperty("MaxTopicNum")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicNum")]
         public ulong? MaxTopicNum{ get; set; }
 
         /// <summary>
         /// 已使用Topic数量
         /// </summary>
-        [JsonProperty("UsedTopicNum")]
+        [Newtonsoft.Json.JsonProperty("UsedTopicNum")]
         public ulong? UsedTopicNum{ get; set; }
 
         /// <summary>
         /// 最大Group数量
         /// </summary>
-        [JsonProperty("MaxGroupNum")]
+        [Newtonsoft.Json.JsonProperty("MaxGroupNum")]
         public ulong? MaxGroupNum{ get; set; }
 
         /// <summary>
         /// 已使用Group数量
         /// </summary>
-        [JsonProperty("UsedGroupNum")]
+        [Newtonsoft.Json.JsonProperty("UsedGroupNum")]
         public ulong? UsedGroupNum{ get; set; }
 
         /// <summary>
         /// 集群类型
         /// </summary>
-        [JsonProperty("ConfigDisplay")]
+        [Newtonsoft.Json.JsonProperty("ConfigDisplay")]
         public string ConfigDisplay{ get; set; }
 
         /// <summary>
         /// 集群节点数
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// 节点分布情况
         /// </summary>
-        [JsonProperty("NodeDistribution")]
+        [Newtonsoft.Json.JsonProperty("NodeDistribution")]
         public InstanceNodeDistribution[] NodeDistribution{ get; set; }
 
         /// <summary>
         /// topic分布情况
         /// </summary>
-        [JsonProperty("TopicDistribution")]
+        [Newtonsoft.Json.JsonProperty("TopicDistribution")]
         public RocketMQTopicDistribution[] TopicDistribution{ get; set; }
 
         /// <summary>
         /// 每个主题最大队列数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxQueuesPerTopic")]
+        [Newtonsoft.Json.JsonProperty("MaxQueuesPerTopic")]
         public ulong? MaxQueuesPerTopic{ get; set; }
 
         /// <summary>
         /// 最大可设置消息保留时间，小时为单位	
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxRetention")]
+        [Newtonsoft.Json.JsonProperty("MaxRetention")]
         public long? MaxRetention{ get; set; }
 
         /// <summary>
         /// 最小可设置消息保留时间，小时为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinRetention")]
+        [Newtonsoft.Json.JsonProperty("MinRetention")]
         public long? MinRetention{ get; set; }
 
         /// <summary>
         /// 实例消息保留时间，小时为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Retention")]
+        [Newtonsoft.Json.JsonProperty("Retention")]
         public long? Retention{ get; set; }
 
         /// <summary>
         /// Topic个数最小配额，即免费额度，默认为集群规格单节点最小配额*节点个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicNumLowerLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumLowerLimit")]
         public long? TopicNumLowerLimit{ get; set; }
 
         /// <summary>
         /// Topic个数最大配额，默认为集群规格单节点最大配额*节点个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicNumUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumUpperLimit")]
         public long? TopicNumUpperLimit{ get; set; }
 
         /// <summary>
         /// 控制生产和消费消息的 TPS 占比，取值范围0～1，默认值为0.5
         /// </summary>
-        [JsonProperty("SendReceiveRatio")]
+        [Newtonsoft.Json.JsonProperty("SendReceiveRatio")]
         public float? SendReceiveRatio{ get; set; }
 
         /// <summary>
         /// 收发 TPS 峰值上限
         /// </summary>
-        [JsonProperty("TpsLimit")]
+        [Newtonsoft.Json.JsonProperty("TpsLimit")]
         public long? TpsLimit{ get; set; }
 
         /// <summary>
         /// 通用集群规格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GeneralSkuCode")]
+        [Newtonsoft.Json.JsonProperty("GeneralSkuCode")]
         public string GeneralSkuCode{ get; set; }
 
 

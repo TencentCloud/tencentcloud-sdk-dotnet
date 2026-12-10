@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowControlRule : AbstractModel
+    public class FlowControlRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流控开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 流控结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 流控规则最大带宽，单位MB/s
         /// </summary>
-        [JsonProperty("MaxBandwidthMBps")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidthMBps")]
         public ulong? MaxBandwidthMBps{ get; set; }
 
 

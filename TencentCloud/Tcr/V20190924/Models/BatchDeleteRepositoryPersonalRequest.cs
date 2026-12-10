@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeleteRepositoryPersonalRequest : AbstractModel
+    public class BatchDeleteRepositoryPersonalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库名称数组
         /// </summary>
-        [JsonProperty("RepoNames")]
+        [Newtonsoft.Json.JsonProperty("RepoNames")]
         public string[] RepoNames{ get; set; }
 
 

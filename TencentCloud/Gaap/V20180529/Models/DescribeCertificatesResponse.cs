@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertificatesResponse : AbstractModel
+    public class DescribeCertificatesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务器证书列表，包括证书ID 和证书名称。
         /// </summary>
-        [JsonProperty("CertificateSet")]
+        [Newtonsoft.Json.JsonProperty("CertificateSet")]
         public Certificate[] CertificateSet{ get; set; }
 
         /// <summary>
         /// 满足查询条件的服务器证书总数量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

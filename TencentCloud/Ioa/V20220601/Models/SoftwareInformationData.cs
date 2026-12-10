@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SoftwareInformationData : AbstractModel
+    public class SoftwareInformationData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 软件名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 安装时间
         /// </summary>
-        [JsonProperty("InstallDate")]
+        [Newtonsoft.Json.JsonProperty("InstallDate")]
         public string InstallDate{ get; set; }
 
         /// <summary>
         /// 软件列表id(只支持32位)
         /// </summary>
-        [JsonProperty("SoftwareId")]
+        [Newtonsoft.Json.JsonProperty("SoftwareId")]
         public long? SoftwareId{ get; set; }
 
         /// <summary>
         /// 唯一标识Mid
         /// </summary>
-        [JsonProperty("Mid")]
+        [Newtonsoft.Json.JsonProperty("Mid")]
         public string Mid{ get; set; }
 
         /// <summary>
         /// 软件版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 公司名
         /// </summary>
-        [JsonProperty("CorpName")]
+        [Newtonsoft.Json.JsonProperty("CorpName")]
         public string CorpName{ get; set; }
 
         /// <summary>
         /// 列表Id(只支持32位)
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 盗版风险（0:未支持，1:风险，2:未发现，3:未开启）
         /// </summary>
-        [JsonProperty("PiracyRisk")]
+        [Newtonsoft.Json.JsonProperty("PiracyRisk")]
         public long? PiracyRisk{ get; set; }
 
         /// <summary>
         /// 设备id
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public long? DeviceId{ get; set; }
 
         /// <summary>
         /// 平台类型
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public long? OsType{ get; set; }
 
 

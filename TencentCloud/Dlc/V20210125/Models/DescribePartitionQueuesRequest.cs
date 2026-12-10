@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePartitionQueuesRequest : AbstractModel
+    public class DescribePartitionQueuesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分区编码
         /// </summary>
-        [JsonProperty("PartitionCode")]
+        [Newtonsoft.Json.JsonProperty("PartitionCode")]
         public string PartitionCode{ get; set; }
 
         /// <summary>
         /// 排序字段列表
         /// </summary>
-        [JsonProperty("SortFields")]
+        [Newtonsoft.Json.JsonProperty("SortFields")]
         public SortField[] SortFields{ get; set; }
 
         /// <summary>
         /// 筛选条件列表
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// 每页返回数量
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 是否返回队列实时余量（ResourceQuotas），默认 false 不返回。余量需实时查询 Prometheus，仅在需要时透传 true。Used 为计费 spec 口径（队列内业务容器 Pod limits，经 kube_pod_labels 队列过滤），依赖 kube_pod_labels 指标采集
         /// </summary>
-        [JsonProperty("ShowResourceQuotas")]
+        [Newtonsoft.Json.JsonProperty("ShowResourceQuotas")]
         public bool? ShowResourceQuotas{ get; set; }
 
 

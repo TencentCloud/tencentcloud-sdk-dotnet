@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAdvancedStoreLocationResponse : AbstractModel
+    public class DescribeAdvancedStoreLocationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用高级设置：0-否，1-是
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// 查询结果保存cos路径
         /// </summary>
-        [JsonProperty("StoreLocation")]
+        [Newtonsoft.Json.JsonProperty("StoreLocation")]
         public string StoreLocation{ get; set; }
 
         /// <summary>
         /// 是否有托管存储权限
         /// </summary>
-        [JsonProperty("HasLakeFs")]
+        [Newtonsoft.Json.JsonProperty("HasLakeFs")]
         public bool? HasLakeFs{ get; set; }
 
         /// <summary>
         /// 托管存储状态，HasLakeFs等于true时，该值才有意义
         /// </summary>
-        [JsonProperty("LakeFsStatus")]
+        [Newtonsoft.Json.JsonProperty("LakeFsStatus")]
         public string LakeFsStatus{ get; set; }
 
         /// <summary>
         /// 托管存储桶类型
         /// </summary>
-        [JsonProperty("BucketType")]
+        [Newtonsoft.Json.JsonProperty("BucketType")]
         public string BucketType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

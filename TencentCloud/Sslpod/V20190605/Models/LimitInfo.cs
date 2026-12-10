@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Sslpod.V20190605.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LimitInfo : AbstractModel
+    public class LimitInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Sslpod.V20190605.Models
         /// limit_wechat：微信
         /// limit_phone：手机
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 总量
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 已发送
         /// </summary>
-        [JsonProperty("Sent")]
+        [Newtonsoft.Json.JsonProperty("Sent")]
         public long? Sent{ get; set; }
 
 

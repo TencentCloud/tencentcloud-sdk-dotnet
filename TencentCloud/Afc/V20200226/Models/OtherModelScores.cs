@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Afc.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtherModelScores : AbstractModel
+    public class OtherModelScores : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型类型
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 该模型评分
         /// </summary>
-        [JsonProperty("ModelScore")]
+        [Newtonsoft.Json.JsonProperty("ModelScore")]
         public string ModelScore{ get; set; }
 
 

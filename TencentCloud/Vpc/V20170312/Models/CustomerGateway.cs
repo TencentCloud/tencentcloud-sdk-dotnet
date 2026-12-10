@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomerGateway : AbstractModel
+    public class CustomerGateway : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户网关唯一ID</p>
         /// </summary>
-        [JsonProperty("CustomerGatewayId")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayId")]
         public string CustomerGatewayId{ get; set; }
 
         /// <summary>
         /// <p>网关名称</p>
         /// </summary>
-        [JsonProperty("CustomerGatewayName")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayName")]
         public string CustomerGatewayName{ get; set; }
 
         /// <summary>
         /// <p>公网地址</p>
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>BGP ASN。</p>
         /// </summary>
-        [JsonProperty("BgpAsn")]
+        [Newtonsoft.Json.JsonProperty("BgpAsn")]
         public ulong? BgpAsn{ get; set; }
 
         /// <summary>
         /// <p>关联通道数</p>
         /// </summary>
-        [JsonProperty("VpnConnNum")]
+        [Newtonsoft.Json.JsonProperty("VpnConnNum")]
         public ulong? VpnConnNum{ get; set; }
 
         /// <summary>
         /// <p>标签信息</p>
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

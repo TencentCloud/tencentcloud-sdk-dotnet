@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableExpirationPolicy : AbstractModel
+    public class TableExpirationPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用策略
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 表过期时间，单位：天
         /// </summary>
-        [JsonProperty("Expiration")]
+        [Newtonsoft.Json.JsonProperty("Expiration")]
         public ulong? Expiration{ get; set; }
 
 

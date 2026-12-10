@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecLogDeliveryClsOptionsResponse : AbstractModel
+    public class DescribeSecLogDeliveryClsOptionsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cls可选日志集合列表(仅当入参ClsRegion不为空时返回)
         /// </summary>
-        [JsonProperty("LogSetList")]
+        [Newtonsoft.Json.JsonProperty("LogSetList")]
         public ClsLogsetInfo[] LogSetList{ get; set; }
 
         /// <summary>
         /// 可选地域列表(仅当入参ClsRegion为空时返回)
         /// </summary>
-        [JsonProperty("RegionList")]
+        [Newtonsoft.Json.JsonProperty("RegionList")]
         public RegionInfo[] RegionList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

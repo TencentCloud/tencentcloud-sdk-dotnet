@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentCredentialContentDTO : AbstractModel
+    public class AgentCredentialContentDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>如果认证类型为sts时，该项必填</p>
         /// </summary>
-        [JsonProperty("STSSystem")]
+        [Newtonsoft.Json.JsonProperty("STSSystem")]
         public string STSSystem{ get; set; }
 
         /// <summary>
         /// <p>如果认证类型为sts时，该项必填</p>
         /// </summary>
-        [JsonProperty("STSService")]
+        [Newtonsoft.Json.JsonProperty("STSService")]
         public string STSService{ get; set; }
 
         /// <summary>
         /// <p>如果认证类型为reqKey时，该项必填</p>
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public AgentCredentialContentHeaderDTO[] Headers{ get; set; }
 
         /// <summary>
         /// <p>如果认证类型为apiKey时，该项必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiKeys")]
+        [Newtonsoft.Json.JsonProperty("ApiKeys")]
         public AgentCredentialApiKeyDTO[] ApiKeys{ get; set; }
 
         /// <summary>
         /// <p>容错策略，仅Type为apiKey时支持</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FaultTolerance")]
+        [Newtonsoft.Json.JsonProperty("FaultTolerance")]
         public FaultToleranceDTO FaultTolerance{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DummyParseZoneFullConfigRequest : AbstractModel
+    public class DummyParseZoneFullConfigRequest : TencentCloud.Common.AbstractModel
     {
         
 

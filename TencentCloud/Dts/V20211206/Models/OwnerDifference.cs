@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OwnerDifference : AbstractModel
+    public class OwnerDifference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// owner不一致的pg对象所在库
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// owner不一致的pg对象所在schema
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// owner不一致的pg对象名
         /// </summary>
-        [JsonProperty("ObjectName")]
+        [Newtonsoft.Json.JsonProperty("ObjectName")]
         public string ObjectName{ get; set; }
 
         /// <summary>
         /// owner不一致的pg对象类型
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public string ObjectType{ get; set; }
 
         /// <summary>
         /// 源库对象owner
         /// </summary>
-        [JsonProperty("SrcOwner")]
+        [Newtonsoft.Json.JsonProperty("SrcOwner")]
         public string SrcOwner{ get; set; }
 
         /// <summary>
         /// 目标库对象owner
         /// </summary>
-        [JsonProperty("DstOwner")]
+        [Newtonsoft.Json.JsonProperty("DstOwner")]
         public string DstOwner{ get; set; }
 
 

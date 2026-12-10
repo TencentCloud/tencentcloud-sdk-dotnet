@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulInfoList : AbstractModel
+    public class VulInfoList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞包含的事件id串，多个用“,”分割
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string Ids{ get; set; }
 
         /// <summary>
         /// 漏洞名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 0: 待处理 1:忽略  3:已修复  5:检测中 6:修复中  8:修复失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 漏洞id
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// 漏洞披露事件
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// 最后检测时间
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
         /// <summary>
         /// 影响主机数
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public ulong? HostCount{ get; set; }
 
         /// <summary>
         /// 漏洞等级 1:低 2:中 3:高 4:严重
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 废弃字段
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public ulong? From{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Descript")]
+        [Newtonsoft.Json.JsonProperty("Descript")]
         public string Descript{ get; set; }
 
         /// <summary>
         /// 废弃字段
         /// </summary>
-        [JsonProperty("PublishTimeWisteria")]
+        [Newtonsoft.Json.JsonProperty("PublishTimeWisteria")]
         public string PublishTimeWisteria{ get; set; }
 
         /// <summary>
         /// 废弃字段
         /// </summary>
-        [JsonProperty("NameWisteria")]
+        [Newtonsoft.Json.JsonProperty("NameWisteria")]
         public string NameWisteria{ get; set; }
 
         /// <summary>
         /// 废弃字段
         /// </summary>
-        [JsonProperty("DescriptWisteria")]
+        [Newtonsoft.Json.JsonProperty("DescriptWisteria")]
         public string DescriptWisteria{ get; set; }
 
         /// <summary>
         /// 聚合后事件状态串
         /// </summary>
-        [JsonProperty("StatusStr")]
+        [Newtonsoft.Json.JsonProperty("StatusStr")]
         public string StatusStr{ get; set; }
 
         /// <summary>
         /// cve编号
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// CVSS评分
         /// </summary>
-        [JsonProperty("CvssScore")]
+        [Newtonsoft.Json.JsonProperty("CvssScore")]
         public float? CvssScore{ get; set; }
 
         /// <summary>
@@ -131,85 +129,85 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 存在POC:POC
         /// 系统重启:RESTART
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string Labels{ get; set; }
 
         /// <summary>
         /// 是否能自动修复且包含能自动修复的主机， 0=否  1=是
         /// </summary>
-        [JsonProperty("FixSwitch")]
+        [Newtonsoft.Json.JsonProperty("FixSwitch")]
         public ulong? FixSwitch{ get; set; }
 
         /// <summary>
         /// 最后扫描任务的id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// 是否支持防御， 0:不支持 1:支持
         /// </summary>
-        [JsonProperty("IsSupportDefense")]
+        [Newtonsoft.Json.JsonProperty("IsSupportDefense")]
         public ulong? IsSupportDefense{ get; set; }
 
         /// <summary>
         /// 已防御的攻击次数
         /// </summary>
-        [JsonProperty("DefenseAttackCount")]
+        [Newtonsoft.Json.JsonProperty("DefenseAttackCount")]
         public ulong? DefenseAttackCount{ get; set; }
 
         /// <summary>
         /// 首次出现时间
         /// </summary>
-        [JsonProperty("FirstAppearTime")]
+        [Newtonsoft.Json.JsonProperty("FirstAppearTime")]
         public string FirstAppearTime{ get; set; }
 
         /// <summary>
         /// 漏洞类别 1: web-cms漏洞 2:应用漏洞  4: Linux软件漏洞 5: Windows系统漏洞
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public ulong? VulCategory{ get; set; }
 
         /// <summary>
         /// 攻击热度级别
         /// </summary>
-        [JsonProperty("AttackLevel")]
+        [Newtonsoft.Json.JsonProperty("AttackLevel")]
         public ulong? AttackLevel{ get; set; }
 
         /// <summary>
         /// 漏洞修复后是否需要重启
         /// </summary>
-        [JsonProperty("FixNoNeedRestart")]
+        [Newtonsoft.Json.JsonProperty("FixNoNeedRestart")]
         public bool? FixNoNeedRestart{ get; set; }
 
         /// <summary>
         /// 检测方式0 - 版本比对, 1 - POC验证
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public ulong? Method{ get; set; }
 
         /// <summary>
         /// 漏洞是否支持修复 0不支持，1支持
         /// </summary>
-        [JsonProperty("VulFixSwitch")]
+        [Newtonsoft.Json.JsonProperty("VulFixSwitch")]
         public ulong? VulFixSwitch{ get; set; }
 
         /// <summary>
         /// 最近修复时间
         /// </summary>
-        [JsonProperty("LatestFixTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFixTime")]
         public string LatestFixTime{ get; set; }
 
         /// <summary>
         /// 漏洞对应机器的应用防护开启数量
         /// </summary>
-        [JsonProperty("RaspOpenNodeCount")]
+        [Newtonsoft.Json.JsonProperty("RaspOpenNodeCount")]
         public long? RaspOpenNodeCount{ get; set; }
 
         /// <summary>
         /// 漏洞对应机器的应用防护关闭数量
         /// </summary>
-        [JsonProperty("RaspClosedNodeCount")]
+        [Newtonsoft.Json.JsonProperty("RaspClosedNodeCount")]
         public long? RaspClosedNodeCount{ get; set; }
 
 

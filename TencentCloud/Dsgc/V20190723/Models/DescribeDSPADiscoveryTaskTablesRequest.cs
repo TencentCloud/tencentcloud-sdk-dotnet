@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPADiscoveryTaskTablesRequest : AbstractModel
+    public class DescribeDSPADiscoveryTaskTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 数据库扫描结果ID
         /// </summary>
-        [JsonProperty("DbResultId")]
+        [Newtonsoft.Json.JsonProperty("DbResultId")]
         [System.Obsolete]
         public long? DbResultId{ get; set; }
 
         /// <summary>
         /// db名称
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 任务扫描id
         /// </summary>
-        [JsonProperty("ScanResultId")]
+        [Newtonsoft.Json.JsonProperty("ScanResultId")]
         public long? ScanResultId{ get; set; }
 
 

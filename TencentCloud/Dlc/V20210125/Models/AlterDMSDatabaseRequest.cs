@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlterDMSDatabaseRequest : AbstractModel
+    public class AlterDMSDatabaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前名称
         /// </summary>
-        [JsonProperty("CurrentName")]
+        [Newtonsoft.Json.JsonProperty("CurrentName")]
         public string CurrentName{ get; set; }
 
         /// <summary>
         /// schema名称
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// 路径
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// 基础对象
         /// </summary>
-        [JsonProperty("Asset")]
+        [Newtonsoft.Json.JsonProperty("Asset")]
         public Asset Asset{ get; set; }
 
         /// <summary>
         /// 数据源连接名
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
 

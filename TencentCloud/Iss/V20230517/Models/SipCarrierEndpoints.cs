@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SipCarrierEndpoints : AbstractModel
+    public class SipCarrierEndpoints : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>电信IP</p>
         /// </summary>
-        [JsonProperty("CT")]
+        [Newtonsoft.Json.JsonProperty("CT")]
         public string CT{ get; set; }
 
         /// <summary>
         /// <p>联通IP</p>
         /// </summary>
-        [JsonProperty("CU")]
+        [Newtonsoft.Json.JsonProperty("CU")]
         public string CU{ get; set; }
 
         /// <summary>
         /// <p>移动IP</p>
         /// </summary>
-        [JsonProperty("CMCC")]
+        [Newtonsoft.Json.JsonProperty("CMCC")]
         public string CMCC{ get; set; }
 
         /// <summary>
         /// <p>腾讯网络IP</p>
         /// </summary>
-        [JsonProperty("BGP")]
+        [Newtonsoft.Json.JsonProperty("BGP")]
         public string BGP{ get; set; }
 
         /// <summary>
         /// <p>中小运营商IP</p>
         /// </summary>
-        [JsonProperty("CAP")]
+        [Newtonsoft.Json.JsonProperty("CAP")]
         public string CAP{ get; set; }
 
 

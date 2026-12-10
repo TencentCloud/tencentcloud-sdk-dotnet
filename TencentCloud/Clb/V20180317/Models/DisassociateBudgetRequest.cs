@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateBudgetRequest : AbstractModel
+    public class DisassociateBudgetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Budget ID。</p>
         /// </summary>
-        [JsonProperty("BudgetId")]
+        [Newtonsoft.Json.JsonProperty("BudgetId")]
         public string BudgetId{ get; set; }
 
         /// <summary>
         /// <p>要解除关联的资源列表。</p>
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public BudgetResource[] Resources{ get; set; }
 
 

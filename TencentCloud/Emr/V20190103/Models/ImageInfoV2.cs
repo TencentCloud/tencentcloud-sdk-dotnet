@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageInfoV2 : AbstractModel
+    public class ImageInfoV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像类型</p><p>枚举值：</p><ul><li>official： 官方镜像</li><li>custom： 自定义镜像</li><li>imageUrl： 镜像地址</li></ul>
         /// </summary>
-        [JsonProperty("ImageMode")]
+        [Newtonsoft.Json.JsonProperty("ImageMode")]
         public string ImageMode{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>是否是存量镜像</p>
         /// </summary>
-        [JsonProperty("LegacyCCR")]
+        [Newtonsoft.Json.JsonProperty("LegacyCCR")]
         public bool? LegacyCCR{ get; set; }
 
         /// <summary>
         /// <p>镜像地址</p>
         /// </summary>
-        [JsonProperty("FullImageUrl")]
+        [Newtonsoft.Json.JsonProperty("FullImageUrl")]
         public string FullImageUrl{ get; set; }
 
         /// <summary>
         /// <p>版本</p>
         /// </summary>
-        [JsonProperty("MainVersion")]
+        [Newtonsoft.Json.JsonProperty("MainVersion")]
         public string MainVersion{ get; set; }
 
         /// <summary>
         /// <p>镜像地址域名</p>
         /// </summary>
-        [JsonProperty("RegistryUrl")]
+        [Newtonsoft.Json.JsonProperty("RegistryUrl")]
         public string RegistryUrl{ get; set; }
 
         /// <summary>
         /// <p>镜像命名空间</p>
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库名</p>
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// <p>镜像版本标签</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>密码</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>镜像拉取密钥</p>
         /// </summary>
-        [JsonProperty("ImagePullSecret")]
+        [Newtonsoft.Json.JsonProperty("ImagePullSecret")]
         public ImagePullSecret ImagePullSecret{ get; set; }
 
         /// <summary>
         /// <p>镜像拉取策略</p>
         /// </summary>
-        [JsonProperty("ImagePullPolicy")]
+        [Newtonsoft.Json.JsonProperty("ImagePullPolicy")]
         public string ImagePullPolicy{ get; set; }
 
 

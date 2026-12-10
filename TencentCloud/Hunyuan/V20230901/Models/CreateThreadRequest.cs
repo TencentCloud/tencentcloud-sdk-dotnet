@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateThreadRequest : AbstractModel
+    public class CreateThreadRequest : TencentCloud.Common.AbstractModel
     {
         
 

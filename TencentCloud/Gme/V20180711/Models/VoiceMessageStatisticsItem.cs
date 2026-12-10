@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceMessageStatisticsItem : AbstractModel
+    public class VoiceMessageStatisticsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 离线语音DAU
         /// </summary>
-        [JsonProperty("Dau")]
+        [Newtonsoft.Json.JsonProperty("Dau")]
         public ulong? Dau{ get; set; }
 
 

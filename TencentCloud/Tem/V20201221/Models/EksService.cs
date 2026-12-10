@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EksService : AbstractModel
+    public class EksService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// service name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 可用端口
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public long?[] Ports{ get; set; }
 
         /// <summary>
         /// yaml 内容
         /// </summary>
-        [JsonProperty("Yaml")]
+        [Newtonsoft.Json.JsonProperty("Yaml")]
         public string Yaml{ get; set; }
 
         /// <summary>
         /// 服务名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 版本名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// 内网ip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterIp")]
+        [Newtonsoft.Json.JsonProperty("ClusterIp")]
         public string[] ClusterIp{ get; set; }
 
         /// <summary>
         /// 外网ip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExternalIp")]
+        [Newtonsoft.Json.JsonProperty("ExternalIp")]
         public string ExternalIp{ get; set; }
 
         /// <summary>
@@ -77,28 +75,28 @@ namespace TencentCloud.Tem.V20201221.Models
         /// - CLUSTER（集群内访问）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 子网ID，只在类型为vpc访问时才有值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 负载均衡ID，只在外网访问和vpc内访问才有值，默认自动创建
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalanceId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalanceId")]
         public string LoadBalanceId{ get; set; }
 
         /// <summary>
         /// 端口映射
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PortMappings")]
+        [Newtonsoft.Json.JsonProperty("PortMappings")]
         public PortMapping[] PortMappings{ get; set; }
 
 

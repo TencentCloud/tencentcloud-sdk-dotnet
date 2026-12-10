@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelSelector : AbstractModel
+    public class LabelSelector : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标签精确匹配条件</p>
         /// </summary>
-        [JsonProperty("MatchLabels")]
+        [Newtonsoft.Json.JsonProperty("MatchLabels")]
         public StringMap[] MatchLabels{ get; set; }
 
         /// <summary>
         /// <p>标签表达式匹配条件</p>
         /// </summary>
-        [JsonProperty("MatchExpressions")]
+        [Newtonsoft.Json.JsonProperty("MatchExpressions")]
         public LabelSelectorRequirement[] MatchExpressions{ get; set; }
 
 

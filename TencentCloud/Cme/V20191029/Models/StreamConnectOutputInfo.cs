@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamConnectOutputInfo : AbstractModel
+    public class StreamConnectOutputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输出源。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StreamConnectOutput")]
+        [Newtonsoft.Json.JsonProperty("StreamConnectOutput")]
         public StreamConnectOutput StreamConnectOutput{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>On ：开；</li>
         /// <li>Off ：关 。</li>
         /// </summary>
-        [JsonProperty("PushSwitch")]
+        [Newtonsoft.Json.JsonProperty("PushSwitch")]
         public string PushSwitch{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Desc : AbstractModel
+    public class Desc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 器官
         /// </summary>
-        [JsonProperty("Organ")]
+        [Newtonsoft.Json.JsonProperty("Organ")]
         public Organ[] Organ{ get; set; }
 
         /// <summary>
         /// 结节
         /// </summary>
-        [JsonProperty("Tuber")]
+        [Newtonsoft.Json.JsonProperty("Tuber")]
         public TuberInfo[] Tuber{ get; set; }
 
         /// <summary>
         /// 坐标
         /// </summary>
-        [JsonProperty("Coords")]
+        [Newtonsoft.Json.JsonProperty("Coords")]
         public Coord[] Coords{ get; set; }
 
 

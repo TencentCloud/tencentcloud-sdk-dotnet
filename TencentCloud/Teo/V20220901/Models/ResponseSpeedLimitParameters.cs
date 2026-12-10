@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResponseSpeedLimitParameters : AbstractModel
+    public class ResponseSpeedLimitParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>LimitAfterSpecificBytesDownloaded：全速下载特定字节后开始限速；</li>
         /// <li>LimitAfterSpecificSecondsDownloaded：全速下载特定时间后开始限速。</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 限速值，指定限速大小，填写含单位的数值或变量。当前支持单位有：KB/s。
         /// </summary>
-        [JsonProperty("MaxSpeed")]
+        [Newtonsoft.Json.JsonProperty("MaxSpeed")]
         public string MaxSpeed{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 
         /// - 当Mode 取值为 LimitAfterSpecificSecondsDownloaded 时，单位取值有： s。
         /// </summary>
-        [JsonProperty("StartAt")]
+        [Newtonsoft.Json.JsonProperty("StartAt")]
         public string StartAt{ get; set; }
 
 

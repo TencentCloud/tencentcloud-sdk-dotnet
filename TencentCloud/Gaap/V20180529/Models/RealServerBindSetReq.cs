@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RealServerBindSetReq : AbstractModel
+    public class RealServerBindSetReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源站id
         /// </summary>
-        [JsonProperty("RealServerId")]
+        [Newtonsoft.Json.JsonProperty("RealServerId")]
         public string RealServerId{ get; set; }
 
         /// <summary>
         /// 源站端口
         /// </summary>
-        [JsonProperty("RealServerPort")]
+        [Newtonsoft.Json.JsonProperty("RealServerPort")]
         public ulong? RealServerPort{ get; set; }
 
         /// <summary>
         /// 源站IP
         /// </summary>
-        [JsonProperty("RealServerIP")]
+        [Newtonsoft.Json.JsonProperty("RealServerIP")]
         public string RealServerIP{ get; set; }
 
         /// <summary>
         /// 源站权重
         /// </summary>
-        [JsonProperty("RealServerWeight")]
+        [Newtonsoft.Json.JsonProperty("RealServerWeight")]
         public ulong? RealServerWeight{ get; set; }
 
         /// <summary>
         /// 源站主备角色：master表示主，slave表示备，该参数必须在监听器打开了源站主备模式。
         /// </summary>
-        [JsonProperty("RealServerFailoverRole")]
+        [Newtonsoft.Json.JsonProperty("RealServerFailoverRole")]
         public string RealServerFailoverRole{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeScope : AbstractModel
+    public class KnowledgeScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>生效作用域<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_UNKNOWN</td><td>0</td><td></td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_NONE</td><td>1</td><td>停用</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_DEV</td><td>2</td><td>仅开发域</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_RELEASE</td><td>3</td><td>仅发布域</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_ALL</td><td>4</td><td>全域</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("EffectiveDomain")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDomain")]
         public long? EffectiveDomain{ get; set; }
 
         /// <summary>
         /// <p>适用范围（标签条件）</p>
         /// </summary>
-        [JsonProperty("LabelRefList")]
+        [Newtonsoft.Json.JsonProperty("LabelRefList")]
         public LabelRef[] LabelRefList{ get; set; }
 
 

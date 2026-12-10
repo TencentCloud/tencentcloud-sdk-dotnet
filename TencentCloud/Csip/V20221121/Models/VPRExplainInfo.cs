@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VPRExplainInfo : AbstractModel
+    public class VPRExplainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>漏洞情报</p>
         /// </summary>
-        [JsonProperty("VulIntel")]
+        [Newtonsoft.Json.JsonProperty("VulIntel")]
         public VPRExplainDimension[] VulIntel{ get; set; }
 
         /// <summary>
         /// <p>资产上下文</p>
         /// </summary>
-        [JsonProperty("AssetContext")]
+        [Newtonsoft.Json.JsonProperty("AssetContext")]
         public VPRExplainDimension[] AssetContext{ get; set; }
 
 

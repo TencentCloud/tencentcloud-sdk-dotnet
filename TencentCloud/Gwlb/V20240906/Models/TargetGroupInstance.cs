@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupInstance : AbstractModel
+    public class TargetGroupInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标组实例的内网IP。
         /// </summary>
-        [JsonProperty("BindIP")]
+        [Newtonsoft.Json.JsonProperty("BindIP")]
         public string BindIP{ get; set; }
 
         /// <summary>
         /// 目标组实例的端口，只支持6081。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 目标组实例的权重，只支持0或16，非0统一按16处理。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
 

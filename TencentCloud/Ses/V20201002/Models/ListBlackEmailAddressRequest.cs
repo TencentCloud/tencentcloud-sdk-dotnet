@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListBlackEmailAddressRequest : AbstractModel
+    public class ListBlackEmailAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始日期，格式为YYYY-MM-DD
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// 结束日期，格式为YYYY-MM-DD
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// 规范，配合Offset使用
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 规范，配合Limit使用，Limit最大取值为100
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 可以指定邮箱进行查询
         /// </summary>
-        [JsonProperty("EmailAddress")]
+        [Newtonsoft.Json.JsonProperty("EmailAddress")]
         public string EmailAddress{ get; set; }
 
         /// <summary>
         /// 已废弃
         /// </summary>
-        [JsonProperty("TaskID")]
+        [Newtonsoft.Json.JsonProperty("TaskID")]
         public string TaskID{ get; set; }
 
 

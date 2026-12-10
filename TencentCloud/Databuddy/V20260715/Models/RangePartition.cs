@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RangePartition : AbstractModel
+    public class RangePartition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分区名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 下界
         /// </summary>
-        [JsonProperty("Lower")]
+        [Newtonsoft.Json.JsonProperty("Lower")]
         public Literal Lower{ get; set; }
 
         /// <summary>
         /// 上界
         /// </summary>
-        [JsonProperty("Upper")]
+        [Newtonsoft.Json.JsonProperty("Upper")]
         public Literal Upper{ get; set; }
 
         /// <summary>
         /// 属性
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public KVPair[] Properties{ get; set; }
 
 

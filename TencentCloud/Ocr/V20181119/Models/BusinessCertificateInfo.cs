@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BusinessCertificateInfo : AbstractModel
+    public class BusinessCertificateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别出的名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 识别出的字段名称对应的值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 坐标
         /// </summary>
-        [JsonProperty("Rect")]
+        [Newtonsoft.Json.JsonProperty("Rect")]
         public Rect Rect{ get; set; }
 
 

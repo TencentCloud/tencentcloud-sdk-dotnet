@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TImeCycle : AbstractModel
+    public class TImeCycle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 按周期扩容时，是否选择周一扩容。
         /// 说明：取值 true，表示选择，取值 false，表示不选择。
         /// </summary>
-        [JsonProperty("Monday")]
+        [Newtonsoft.Json.JsonProperty("Monday")]
         public bool? Monday{ get; set; }
 
         /// <summary>
         /// 按周期扩容时，是否选择周二扩容。
         /// 说明：取值 true，表示选择，取值 false，表示不选择。
         /// </summary>
-        [JsonProperty("Tuesday")]
+        [Newtonsoft.Json.JsonProperty("Tuesday")]
         public bool? Tuesday{ get; set; }
 
         /// <summary>
         /// 按周期扩容时，是否选择周三扩容。
         /// 说明：取值 true，表示选择，取值 false，表示不选择。
         /// </summary>
-        [JsonProperty("Wednesday")]
+        [Newtonsoft.Json.JsonProperty("Wednesday")]
         public bool? Wednesday{ get; set; }
 
         /// <summary>
         /// 按周期扩容时，是否选择周四扩容。
         /// 说明：取值 true，表示选择，取值 false，表示不选择。
         /// </summary>
-        [JsonProperty("Thursday")]
+        [Newtonsoft.Json.JsonProperty("Thursday")]
         public bool? Thursday{ get; set; }
 
         /// <summary>
         /// 按周期扩容时，是否选择周五扩容。
         /// 说明：取值 true，表示选择，取值 false，表示不选择。
         /// </summary>
-        [JsonProperty("Friday")]
+        [Newtonsoft.Json.JsonProperty("Friday")]
         public bool? Friday{ get; set; }
 
         /// <summary>
         /// 按周期扩容时，是否选择周六扩容。
         /// 说明：取值 true，表示选择，取值 false，表示不选择。
         /// </summary>
-        [JsonProperty("Saturday")]
+        [Newtonsoft.Json.JsonProperty("Saturday")]
         public bool? Saturday{ get; set; }
 
         /// <summary>
         /// 按周期扩容时，是否选择周日扩容。
         /// 说明：取值 true，表示选择，取值 false，表示不选择。
         /// </summary>
-        [JsonProperty("Sunday")]
+        [Newtonsoft.Json.JsonProperty("Sunday")]
         public bool? Sunday{ get; set; }
 
 

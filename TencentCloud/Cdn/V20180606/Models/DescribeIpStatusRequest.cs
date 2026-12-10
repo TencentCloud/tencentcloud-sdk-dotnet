@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIpStatusRequest : AbstractModel
+    public class DescribeIpStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加速域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
@@ -36,31 +34,31 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// last：表示回源层节点
         /// 不填充情况下，默认返回边缘节点信息
         /// </summary>
-        [JsonProperty("Layer")]
+        [Newtonsoft.Json.JsonProperty("Layer")]
         public string Layer{ get; set; }
 
         /// <summary>
         /// 查询区域：mainland: 中国境内节点overseas: 海外节点global: 全球节点
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 是否以IP段的格式返回。
         /// </summary>
-        [JsonProperty("Segment")]
+        [Newtonsoft.Json.JsonProperty("Segment")]
         public bool? Segment{ get; set; }
 
         /// <summary>
         /// 是否查询节点 IPV6 信息。
         /// </summary>
-        [JsonProperty("ShowIpv6")]
+        [Newtonsoft.Json.JsonProperty("ShowIpv6")]
         public bool? ShowIpv6{ get; set; }
 
         /// <summary>
         /// 是否对IPV6进行缩写。
         /// </summary>
-        [JsonProperty("AbbreviationIpv6")]
+        [Newtonsoft.Json.JsonProperty("AbbreviationIpv6")]
         public bool? AbbreviationIpv6{ get; set; }
 
 

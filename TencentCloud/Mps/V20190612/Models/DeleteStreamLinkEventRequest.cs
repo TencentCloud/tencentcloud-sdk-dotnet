@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteStreamLinkEventRequest : AbstractModel
+    public class DeleteStreamLinkEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体传输事件Id，删除前需要保证该Event关联的所有Flow都已经删除。
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
 

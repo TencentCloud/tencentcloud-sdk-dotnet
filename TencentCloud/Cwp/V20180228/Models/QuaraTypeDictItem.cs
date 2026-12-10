@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuaraTypeDictItem : AbstractModel
+    public class QuaraTypeDictItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警类型标识，与 QuaraTypes 取值一致</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// <p>展示类型名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>是否推荐隔离</p>
         /// </summary>
-        [JsonProperty("Recommend")]
+        [Newtonsoft.Json.JsonProperty("Recommend")]
         public bool? Recommend{ get; set; }
 
         /// <summary>
         /// <p>描述和建议</p>
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
 

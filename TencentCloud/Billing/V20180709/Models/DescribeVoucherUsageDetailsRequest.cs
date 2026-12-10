@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVoucherUsageDetailsRequest : AbstractModel
+    public class DescribeVoucherUsageDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一页多少条数据，默认是20条，最大不超过1000
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 第多少页，默认是1
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 代金券id
         /// </summary>
-        [JsonProperty("VoucherId")]
+        [Newtonsoft.Json.JsonProperty("VoucherId")]
         public string VoucherId{ get; set; }
 
         /// <summary>
         /// 操作人，默认就是用户uin
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

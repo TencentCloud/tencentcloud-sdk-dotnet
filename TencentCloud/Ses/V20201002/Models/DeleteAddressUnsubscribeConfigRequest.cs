@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAddressUnsubscribeConfigRequest : AbstractModel
+    public class DeleteAddressUnsubscribeConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要操作的发信地址
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
 

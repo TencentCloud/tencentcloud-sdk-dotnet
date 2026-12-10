@@ -1,0 +1,98 @@
+<Project Sdk="Microsoft.NET.Sdk" ToolsVersion="15.0">
+  <PropertyGroup>
+    <RootNamespace>TencentCloud</RootNamespace>
+    <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
+    <ProjectGuid>{0F1D2185-101B-32F2-B282-2BB62BCC5892}</ProjectGuid>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <VersionPrefix>3.0.1551</VersionPrefix>
+    <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
+    <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
+    <Authors>Tencent Cloud API Team</Authors>
+    <Company>Tencent Ltd.</Company>
+    <Product />
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>TencentCloudSDK.Nexa</PackageId>
+    <PackageProjectUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet</PackageProjectUrl>
+    <PackageIconUrl>https://avatars3.githubusercontent.com/u/20101770</PackageIconUrl>
+    <Copyright>Copyright @2018 Tencent. All Rights Reserved.</Copyright>
+    <SignAssembly>True</SignAssembly>
+    <AssemblyOriginatorKeyFile>$(DotnetKeyFile)</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DebugType>Full</DebugType>
+    <NoWarn>1702;1705;1591</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(TargetFramework)'=='netstandard2.0' ">
+    <DefineConstants>NS2</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup Condition=" '$(TargetFramework)' == 'netstandard2.0' ">
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+    <PackageReference Include="System.Text.Encodings.Web" Version="4.5.1" />
+  </ItemGroup>
+  <ItemGroup Condition=" '$(TargetFramework)' == 'net45' ">
+    <Reference Include="System.Net.Http" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+    <PackageReference Include="System.Text.Encodings.Web" Version="4.5.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Common\TencentCloudCommon.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.0" PrivateAssets="All" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="V20260713\NexaClient.cs" />
+    <Compile Include="V20260713\Models\AccountInfo.cs" />
+    <Compile Include="V20260713\Models\AiEngineSpec.cs" />
+    <Compile Include="V20260713\Models\AnalysisSpec.cs" />
+    <Compile Include="V20260713\Models\ConnectionEndpoint.cs" />
+    <Compile Include="V20260713\Models\CreateInstanceAccountRequest.cs" />
+    <Compile Include="V20260713\Models\CreateInstanceAccountResponse.cs" />
+    <Compile Include="V20260713\Models\CreateInstancesRequest.cs" />
+    <Compile Include="V20260713\Models\CreateInstancesResponse.cs" />
+    <Compile Include="V20260713\Models\DescribeInstanceAccountsRequest.cs" />
+    <Compile Include="V20260713\Models\DescribeInstanceAccountsResponse.cs" />
+    <Compile Include="V20260713\Models\DescribeInstanceConnectionRequest.cs" />
+    <Compile Include="V20260713\Models\DescribeInstanceConnectionResponse.cs" />
+    <Compile Include="V20260713\Models\DescribeInstanceDetailRequest.cs" />
+    <Compile Include="V20260713\Models\DescribeInstanceDetailResponse.cs" />
+    <Compile Include="V20260713\Models\DescribeInstanceEnginesRequest.cs" />
+    <Compile Include="V20260713\Models\DescribeInstanceEnginesResponse.cs" />
+    <Compile Include="V20260713\Models\DescribeInstanceNTSRequest.cs" />
+    <Compile Include="V20260713\Models\DescribeInstanceNTSResponse.cs" />
+    <Compile Include="V20260713\Models\DescribeInstancesRequest.cs" />
+    <Compile Include="V20260713\Models\DescribeInstancesResponse.cs" />
+    <Compile Include="V20260713\Models\DescribeSaleInfoRequest.cs" />
+    <Compile Include="V20260713\Models\DescribeSaleInfoResponse.cs" />
+    <Compile Include="V20260713\Models\DescribeSpecsRequest.cs" />
+    <Compile Include="V20260713\Models\DescribeSpecsResponse.cs" />
+    <Compile Include="V20260713\Models\DescribeVersionsRequest.cs" />
+    <Compile Include="V20260713\Models\DescribeVersionsResponse.cs" />
+    <Compile Include="V20260713\Models\DescribeWideTableEngineRequest.cs" />
+    <Compile Include="V20260713\Models\DescribeWideTableEngineResponse.cs" />
+    <Compile Include="V20260713\Models\DestroyInstancesRequest.cs" />
+    <Compile Include="V20260713\Models\DestroyInstancesResponse.cs" />
+    <Compile Include="V20260713\Models\EngineConfig.cs" />
+    <Compile Include="V20260713\Models\InstanceListItem.cs" />
+    <Compile Include="V20260713\Models\IsolateInstancesRequest.cs" />
+    <Compile Include="V20260713\Models\IsolateInstancesResponse.cs" />
+    <Compile Include="V20260713\Models\ModifyInstanceAccountPasswordRequest.cs" />
+    <Compile Include="V20260713\Models\ModifyInstanceAccountPasswordResponse.cs" />
+    <Compile Include="V20260713\Models\NTSSpec.cs" />
+    <Compile Include="V20260713\Models\ReleaseIsolatedInstancesRequest.cs" />
+    <Compile Include="V20260713\Models\ReleaseIsolatedInstancesResponse.cs" />
+    <Compile Include="V20260713\Models\SaleRegionInfo.cs" />
+    <Compile Include="V20260713\Models\SaleZoneInfo.cs" />
+    <Compile Include="V20260713\Models\SearchSpec.cs" />
+    <Compile Include="V20260713\Models\SpecItem.cs" />
+    <Compile Include="V20260713\Models\VersionInfo.cs" />
+    <Compile Include="V20260713\Models\WideTableNodeInfo.cs" />
+    <Compile Include="V20260713\Models\WideTableSpec.cs" />
+  </ItemGroup>
+</Project>

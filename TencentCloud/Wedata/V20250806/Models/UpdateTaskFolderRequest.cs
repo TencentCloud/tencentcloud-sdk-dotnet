@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTaskFolderRequest : AbstractModel
+    public class UpdateTaskFolderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 工作流ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 文件夹ID，可通过ListTaskFolders接口获取
         /// </summary>
-        [JsonProperty("TaskFolderId")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderId")]
         public string TaskFolderId{ get; set; }
 
         /// <summary>
         /// 更新后的任务文件夹名称
         /// </summary>
-        [JsonProperty("TaskFolderName")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderName")]
         public string TaskFolderName{ get; set; }
 
 

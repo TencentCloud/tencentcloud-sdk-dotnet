@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReduceInstanceRequest : AbstractModel
+    public class ReduceInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 节点列表
         /// </summary>
-        [JsonProperty("DelHosts")]
+        [Newtonsoft.Json.JsonProperty("DelHosts")]
         public string[] DelHosts{ get; set; }
 
         /// <summary>
         /// 角色（MATER/CORE），MASTER 对应 FE，CORE对应BE
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 缩容后集群高可用类型：0：非高可用，1：读高可用，2：读写高可用。
         /// </summary>
-        [JsonProperty("HaType")]
+        [Newtonsoft.Json.JsonProperty("HaType")]
         public long? HaType{ get; set; }
 
         /// <summary>
         /// 前端鉴权使用
         /// </summary>
-        [JsonProperty("CheckAuth")]
+        [Newtonsoft.Json.JsonProperty("CheckAuth")]
         public bool? CheckAuth{ get; set; }
 
 

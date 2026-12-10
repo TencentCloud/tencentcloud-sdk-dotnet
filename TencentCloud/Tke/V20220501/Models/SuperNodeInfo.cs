@@ -17,127 +17,125 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SuperNodeInfo : AbstractModel
+    public class SuperNodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 自动续费标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 资源类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 节点的 CPU 规格，单位：核。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public float? CPU{ get; set; }
 
         /// <summary>
         /// 节点上 Pod 的 CPU总和，单位：核。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsedCPU")]
+        [Newtonsoft.Json.JsonProperty("UsedCPU")]
         public float? UsedCPU{ get; set; }
 
         /// <summary>
         /// 节点的内存规格，单位：Gi。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public float? Memory{ get; set; }
 
         /// <summary>
         /// 节点上 Pod 的内存总和，单位：Gi。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsedMemory")]
+        [Newtonsoft.Json.JsonProperty("UsedMemory")]
         public float? UsedMemory{ get; set; }
 
         /// <summary>
         /// 可用区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// VPC 唯一 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网唯一 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 生效时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActiveAt")]
+        [Newtonsoft.Json.JsonProperty("ActiveAt")]
         public string ActiveAt{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireAt")]
+        [Newtonsoft.Json.JsonProperty("ExpireAt")]
         public string ExpireAt{ get; set; }
 
         /// <summary>
         /// 可调度的单 Pod 最大 CPU 规格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxCPUScheduledPod")]
+        [Newtonsoft.Json.JsonProperty("MaxCPUScheduledPod")]
         public long? MaxCPUScheduledPod{ get; set; }
 
         /// <summary>
         /// 实例属性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceAttribute")]
+        [Newtonsoft.Json.JsonProperty("InstanceAttribute")]
         public string InstanceAttribute{ get; set; }
 
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// 包销时长
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// 预付费资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

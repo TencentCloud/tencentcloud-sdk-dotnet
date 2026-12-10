@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceCreateProxyRequest : AbstractModel
+    public class InquiryPriceCreateProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加速区域名称。
         /// </summary>
-        [JsonProperty("AccessRegion")]
+        [Newtonsoft.Json.JsonProperty("AccessRegion")]
         public string AccessRegion{ get; set; }
 
         /// <summary>
         /// 通道带宽上限，单位：Mbps。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// （旧参数，请切换到RealServerRegion）源站区域名称。
         /// </summary>
-        [JsonProperty("DestRegion")]
+        [Newtonsoft.Json.JsonProperty("DestRegion")]
         public string DestRegion{ get; set; }
 
         /// <summary>
         /// （此参数为旧参数，请填写新参数Concurrent，二者必须填写一个）通道并发量上限，表示同时在线的连接数，单位：万。
         /// </summary>
-        [JsonProperty("Concurrency")]
+        [Newtonsoft.Json.JsonProperty("Concurrency")]
         public long? Concurrency{ get; set; }
 
         /// <summary>
         /// （新参数）源站区域名称。
         /// </summary>
-        [JsonProperty("RealServerRegion")]
+        [Newtonsoft.Json.JsonProperty("RealServerRegion")]
         public string RealServerRegion{ get; set; }
 
         /// <summary>
         /// （新参数）通道并发量上限，表示同时在线的连接数，单位：万。
         /// </summary>
-        [JsonProperty("Concurrent")]
+        [Newtonsoft.Json.JsonProperty("Concurrent")]
         public long? Concurrent{ get; set; }
 
         /// <summary>
         /// 计费方式，0表示按带宽计费，1表示按流量计费。默认按带宽计费
         /// </summary>
-        [JsonProperty("BillingType")]
+        [Newtonsoft.Json.JsonProperty("BillingType")]
         public long? BillingType{ get; set; }
 
         /// <summary>
         /// IP版本，可取值：IPv4、IPv6，默认值IPv4
         /// </summary>
-        [JsonProperty("IPAddressVersion")]
+        [Newtonsoft.Json.JsonProperty("IPAddressVersion")]
         public string IPAddressVersion{ get; set; }
 
         /// <summary>
         /// 网络类型，可取值：normal、cn2，默认值normal
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// 通道套餐类型，Thunder表示标准通道组，Accelerator表示游戏加速器通道，CrossBorder表示跨境通道。
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// 该字段已废弃，当IPAddressVersion为IPv4时，所创建的通道默认支持Http3.0；当为IPv6，默认不支持Http3.0。
         /// </summary>
-        [JsonProperty("Http3Supported")]
+        [Newtonsoft.Json.JsonProperty("Http3Supported")]
         public long? Http3Supported{ get; set; }
 
 

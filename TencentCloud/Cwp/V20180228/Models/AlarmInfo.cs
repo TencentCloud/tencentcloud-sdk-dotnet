@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmInfo : AbstractModel
+    public class AlarmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该节点关联的告警，告警的table_name+id（t1:id1,t2:id2,...)
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public string AlarmId{ get; set; }
 
         /// <summary>
         /// 告警事件表状态，当该节点为告警点时生效
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

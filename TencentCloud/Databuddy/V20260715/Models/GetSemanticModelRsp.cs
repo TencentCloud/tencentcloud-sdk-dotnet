@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetSemanticModelRsp : AbstractModel
+    public class GetSemanticModelRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 语义模型详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public SemanticModelVO Model{ get; set; }
 
 

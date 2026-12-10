@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Advisor.V20200721.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStrategiesRequest : AbstractModel
+    public class DescribeStrategiesRequest : TencentCloud.Common.AbstractModel
     {
         
 

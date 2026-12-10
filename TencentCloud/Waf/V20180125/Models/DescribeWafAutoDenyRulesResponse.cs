@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWafAutoDenyRulesResponse : AbstractModel
+    public class DescribeWafAutoDenyRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 攻击次数阈值
         /// </summary>
-        [JsonProperty("AttackThreshold")]
+        [Newtonsoft.Json.JsonProperty("AttackThreshold")]
         public long? AttackThreshold{ get; set; }
 
         /// <summary>
         /// 攻击时间阈值
         /// </summary>
-        [JsonProperty("TimeThreshold")]
+        [Newtonsoft.Json.JsonProperty("TimeThreshold")]
         public long? TimeThreshold{ get; set; }
 
         /// <summary>
         /// 自动封禁时间
         /// </summary>
-        [JsonProperty("DenyTimeThreshold")]
+        [Newtonsoft.Json.JsonProperty("DenyTimeThreshold")]
         public long? DenyTimeThreshold{ get; set; }
 
         /// <summary>
         /// 自动封禁状态
         /// </summary>
-        [JsonProperty("DefenseStatus")]
+        [Newtonsoft.Json.JsonProperty("DefenseStatus")]
         public long? DefenseStatus{ get; set; }
 
         /// <summary>
         /// 数据来源Source字段 custom-自定义(默认)、batch-domain-批量域名
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 重保护网域名状态
         /// </summary>
-        [JsonProperty("HWState")]
+        [Newtonsoft.Json.JsonProperty("HWState")]
         public long? HWState{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

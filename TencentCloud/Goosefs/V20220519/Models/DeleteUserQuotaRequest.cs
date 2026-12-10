@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUserQuotaRequest : AbstractModel
+    public class DeleteUserQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统id
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 配额id
         /// </summary>
-        [JsonProperty("QuotaId")]
+        [Newtonsoft.Json.JsonProperty("QuotaId")]
         public string QuotaId{ get; set; }
 
 

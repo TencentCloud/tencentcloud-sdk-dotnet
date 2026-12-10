@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkConfig : AbstractModel
+    public class NetworkConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最大出带宽
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// EnableInternetInbound信息
         /// </summary>
-        [JsonProperty("EnableInternetInbound")]
+        [Newtonsoft.Json.JsonProperty("EnableInternetInbound")]
         public bool? EnableInternetInbound{ get; set; }
 
         /// <summary>
         /// EnableInternetOutbound信息
         /// </summary>
-        [JsonProperty("EnableInternetOutbound")]
+        [Newtonsoft.Json.JsonProperty("EnableInternetOutbound")]
         public bool? EnableInternetOutbound{ get; set; }
 
         /// <summary>
         /// InboundIpAddresses信息
         /// </summary>
-        [JsonProperty("InboundIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("InboundIpAddresses")]
         public string[] InboundIpAddresses{ get; set; }
 
         /// <summary>
         /// OutboundIpAddresses信息
         /// </summary>
-        [JsonProperty("OutboundIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("OutboundIpAddresses")]
         public string[] OutboundIpAddresses{ get; set; }
 
 

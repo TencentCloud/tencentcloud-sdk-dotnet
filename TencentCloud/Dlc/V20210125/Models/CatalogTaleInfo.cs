@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CatalogTaleInfo : AbstractModel
+    public class CatalogTaleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>表名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>字段信息</p>
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public ColumnInfo[] Columns{ get; set; }
 
         /// <summary>
         /// <p>属性值</p>
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public KVPair[] Properties{ get; set; }
 
         /// <summary>
         /// <p>分区</p>
         /// </summary>
-        [JsonProperty("Partitioning")]
+        [Newtonsoft.Json.JsonProperty("Partitioning")]
         public Partitioning[] Partitioning{ get; set; }
 
         /// <summary>
         /// <p>索引</p>
         /// </summary>
-        [JsonProperty("Indexes")]
+        [Newtonsoft.Json.JsonProperty("Indexes")]
         public IndexInfo[] Indexes{ get; set; }
 
         /// <summary>
         /// <p>编辑者/审计信息</p>
         /// </summary>
-        [JsonProperty("Audit")]
+        [Newtonsoft.Json.JsonProperty("Audit")]
         public Audit Audit{ get; set; }
 
         /// <summary>
         /// <p>数据目录名称</p>
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// <p>数据库名称</p>
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// <p>表格式</p>
         /// </summary>
-        [JsonProperty("TableFormat")]
+        [Newtonsoft.Json.JsonProperty("TableFormat")]
         public string TableFormat{ get; set; }
 
         /// <summary>
         /// <p>表格式类型</p><p>枚举值：</p><ul><li>v2： TcIceberg v2版本</li></ul>
         /// </summary>
-        [JsonProperty("FormatType")]
+        [Newtonsoft.Json.JsonProperty("FormatType")]
         public string FormatType{ get; set; }
 
         /// <summary>
         /// <p>表类型</p><p>枚举值：</p><ul><li>Managed： 内部表</li></ul>
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// <p>场景类型</p><p>枚举值：</p><ul><li>REALTIME： 实时类型</li></ul>
         /// </summary>
-        [JsonProperty("TableMode")]
+        [Newtonsoft.Json.JsonProperty("TableMode")]
         public string TableMode{ get; set; }
 
 

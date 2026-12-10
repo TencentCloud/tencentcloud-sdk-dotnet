@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSessionArtifactDownloadUrlRequest : AbstractModel
+    public class DescribeSessionArtifactDownloadUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>物料ID</p>
         /// </summary>
-        [JsonProperty("ArtifactId")]
+        [Newtonsoft.Json.JsonProperty("ArtifactId")]
         public string ArtifactId{ get; set; }
 
         /// <summary>
         /// <p>产物过期时间</p><p>单位：s</p>
         /// </summary>
-        [JsonProperty("ExpiredSeconds")]
+        [Newtonsoft.Json.JsonProperty("ExpiredSeconds")]
         public long? ExpiredSeconds{ get; set; }
 
 

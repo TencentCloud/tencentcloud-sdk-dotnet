@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportMediaKnowledgeRequest : AbstractModel
+    public class ImportMediaKnowledgeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><b>点播<a href="/document/product/266/14574">应用</a> ID。</b></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>媒体文件 ID，即该文件在云点播上的全局唯一标识符，在上传成功后由云点播后台分配。可以在 <a href="/document/product/266/7830">视频上传完成事件通知</a> 或 <a href="https://console.cloud.tencent.com/vod/media">云点播控制台</a> 获取该字段。</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>大模型理解模板的唯一标识</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>知识库ID列表，留空时将使用默认知识库</p>
         /// </summary>
-        [JsonProperty("KnowledgeBaseIds")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseIds")]
         public string[] KnowledgeBaseIds{ get; set; }
 
         /// <summary>
         /// <p>需要导入知识库任务类型，可选值有：</p><ul><li>AiAnalysis.DescriptionTask</li><li>SmartSubtitle.AsrFullTextTask</li></ul>
         /// </summary>
-        [JsonProperty("ImportTasks")]
+        [Newtonsoft.Json.JsonProperty("ImportTasks")]
         [System.Obsolete]
         public string[] ImportTasks{ get; set; }
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAigcApiTokensResponse : AbstractModel
+    public class DescribeAigcApiTokensResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>API Token 列表</p>
         /// </summary>
-        [JsonProperty("ApiTokens")]
+        [Newtonsoft.Json.JsonProperty("ApiTokens")]
         public string[] ApiTokens{ get; set; }
 
         /// <summary>
         /// <p>ExtInfo信息，和API Token列表一一对应</p>
         /// </summary>
-        [JsonProperty("ExtInfos")]
+        [Newtonsoft.Json.JsonProperty("ExtInfos")]
         public string[] ExtInfos{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

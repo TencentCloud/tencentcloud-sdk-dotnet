@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WxGatewayCustomConfig : AbstractModel
+    public class WxGatewayCustomConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启x-real-ip
         /// </summary>
-        [JsonProperty("IsOpenXRealIp")]
+        [Newtonsoft.Json.JsonProperty("IsOpenXRealIp")]
         public bool? IsOpenXRealIp{ get; set; }
 
         /// <summary>
         /// 封禁配置
         /// </summary>
-        [JsonProperty("BanConfig")]
+        [Newtonsoft.Json.JsonProperty("BanConfig")]
         public BanConfig BanConfig{ get; set; }
 
         /// <summary>
         /// 获取源ip方式，PPV1(Proxy Protocol V1)、PPV2(Proxy Protocol V2)、TOA(tcp option address)
         /// </summary>
-        [JsonProperty("SourceIpType")]
+        [Newtonsoft.Json.JsonProperty("SourceIpType")]
         public string SourceIpType{ get; set; }
 
         /// <summary>
         /// 日志信息
         /// </summary>
-        [JsonProperty("LogConfig")]
+        [Newtonsoft.Json.JsonProperty("LogConfig")]
         public CustomLogConfig LogConfig{ get; set; }
 
         /// <summary>
         /// 是否开启http1.0
         /// </summary>
-        [JsonProperty("IsAcceptHttpOne")]
+        [Newtonsoft.Json.JsonProperty("IsAcceptHttpOne")]
         public bool? IsAcceptHttpOne{ get; set; }
 
 

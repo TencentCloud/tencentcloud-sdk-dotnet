@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionPublicNetConfig : AbstractModel
+    public class FunctionPublicNetConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启公网访问能力取值['DISABLE','ENABLE']
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicNetStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicNetStatus")]
         public string PublicNetStatus{ get; set; }
 
         /// <summary>
         /// Eip配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EipConfig")]
+        [Newtonsoft.Json.JsonProperty("EipConfig")]
         public FunctionEipConfig EipConfig{ get; set; }
 
 

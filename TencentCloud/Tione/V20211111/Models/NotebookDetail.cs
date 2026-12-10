@@ -17,315 +17,313 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotebookDetail : AbstractModel
+    public class NotebookDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>notebook  ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>notebook 名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>生命周期脚本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LifecycleScriptId")]
+        [Newtonsoft.Json.JsonProperty("LifecycleScriptId")]
         public string LifecycleScriptId{ get; set; }
 
         /// <summary>
         /// <p>Pod-Name</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// <p>Update-Time</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>是否访问公网</p>
         /// </summary>
-        [JsonProperty("DirectInternetAccess")]
+        [Newtonsoft.Json.JsonProperty("DirectInternetAccess")]
         public bool? DirectInternetAccess{ get; set; }
 
         /// <summary>
         /// <p>预付费专用资源组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// <p>标签配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>是否自动停止</p>
         /// </summary>
-        [JsonProperty("AutoStopping")]
+        [Newtonsoft.Json.JsonProperty("AutoStopping")]
         public bool? AutoStopping{ get; set; }
 
         /// <summary>
         /// <p>其他GIT存储库，最多3个，单个<br>长度不超过512字符</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdditionalCodeRepoIds")]
+        [Newtonsoft.Json.JsonProperty("AdditionalCodeRepoIds")]
         public string[] AdditionalCodeRepoIds{ get; set; }
 
         /// <summary>
         /// <p>自动停止时间，单位小时</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutomaticStopTime")]
+        [Newtonsoft.Json.JsonProperty("AutomaticStopTime")]
         public long? AutomaticStopTime{ get; set; }
 
         /// <summary>
         /// <p>资源配置</p>
         /// </summary>
-        [JsonProperty("ResourceConf")]
+        [Newtonsoft.Json.JsonProperty("ResourceConf")]
         public ResourceConf ResourceConf{ get; set; }
 
         /// <summary>
         /// <p>默认GIT存储库，长度不超过512字符</p>
         /// </summary>
-        [JsonProperty("DefaultCodeRepoId")]
+        [Newtonsoft.Json.JsonProperty("DefaultCodeRepoId")]
         public string DefaultCodeRepoId{ get; set; }
 
         /// <summary>
         /// <p>训练输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>是否上报日志</p>
         /// </summary>
-        [JsonProperty("LogEnable")]
+        [Newtonsoft.Json.JsonProperty("LogEnable")]
         public bool? LogEnable{ get; set; }
 
         /// <summary>
         /// <p>日志配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogConfig")]
+        [Newtonsoft.Json.JsonProperty("LogConfig")]
         public LogConfig LogConfig{ get; set; }
 
         /// <summary>
         /// <p>VPC ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>任务状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>运行时长</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuntimeInSeconds")]
+        [Newtonsoft.Json.JsonProperty("RuntimeInSeconds")]
         public ulong? RuntimeInSeconds{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>训练开始时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>计费状态，eg：BILLING计费中，ARREARS_STOP欠费停止，NOT_BILLING不在计费中</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChargeStatus")]
+        [Newtonsoft.Json.JsonProperty("ChargeStatus")]
         public string ChargeStatus{ get; set; }
 
         /// <summary>
         /// <p>是否ROOT权限</p>
         /// </summary>
-        [JsonProperty("RootAccess")]
+        [Newtonsoft.Json.JsonProperty("RootAccess")]
         public bool? RootAccess{ get; set; }
 
         /// <summary>
         /// <p>计贺金额信息，eg:2.00元/小时</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BillingInfos")]
+        [Newtonsoft.Json.JsonProperty("BillingInfos")]
         public string[] BillingInfos{ get; set; }
 
         /// <summary>
         /// <p>存储卷大小 （单位时GB，最小10GB，必须是10G的倍数）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeSizeInGB")]
+        [Newtonsoft.Json.JsonProperty("VolumeSizeInGB")]
         public ulong? VolumeSizeInGB{ get; set; }
 
         /// <summary>
         /// <p>失败原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
         /// <summary>
         /// <p>计算资源付费模式 (- PREPAID：预付费，即包年包月 - POSTPAID_BY_HOUR：按小时后付费)</p>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// <p>后付费资源规格说明</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceTypeAlias")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeAlias")]
         public string InstanceTypeAlias{ get; set; }
 
         /// <summary>
         /// <p>预付费资源组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// <p>存储的类型。取值包含：<br>    FREE:        预付费的免费存储<br>    CLOUD_PREMIUM： 高性能云硬盘<br>    CLOUD_SSD： SSD云硬盘<br>    CFS:     CFS存储，包含NFS和turbo</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeSourceType")]
+        [Newtonsoft.Json.JsonProperty("VolumeSourceType")]
         public string VolumeSourceType{ get; set; }
 
         /// <summary>
         /// <p>CFS存储的配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeSourceCFS")]
+        [Newtonsoft.Json.JsonProperty("VolumeSourceCFS")]
         public CFSConfig VolumeSourceCFS{ get; set; }
 
         /// <summary>
         /// <p>数据配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataConfigs")]
+        [Newtonsoft.Json.JsonProperty("DataConfigs")]
         public DataConfig[] DataConfigs{ get; set; }
 
         /// <summary>
         /// <p>notebook 信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>数据源来源，eg：WeData_HDFS</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataSource")]
+        [Newtonsoft.Json.JsonProperty("DataSource")]
         public string DataSource{ get; set; }
 
         /// <summary>
         /// <p>镜像信息</p>
         /// </summary>
-        [JsonProperty("ImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageInfo")]
         public ImageInfo ImageInfo{ get; set; }
 
         /// <summary>
         /// <p>镜像类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
         /// <summary>
         /// <p>SSH配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SSHConfig")]
+        [Newtonsoft.Json.JsonProperty("SSHConfig")]
         public SSHConfig SSHConfig{ get; set; }
 
         /// <summary>
         /// <p>GooseFS存储配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeSourceGooseFS")]
+        [Newtonsoft.Json.JsonProperty("VolumeSourceGooseFS")]
         public GooseFS VolumeSourceGooseFS{ get; set; }
 
         /// <summary>
         /// <p>子用户ID</p>
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// <p>调度节点ID</p>
         /// </summary>
-        [JsonProperty("ResourceGroupInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupInstanceId")]
         public string ResourceGroupInstanceId{ get; set; }
 
         /// <summary>
         /// <p>子用户名称</p>
         /// </summary>
-        [JsonProperty("SubUinName")]
+        [Newtonsoft.Json.JsonProperty("SubUinName")]
         public string SubUinName{ get; set; }
 
         /// <summary>
         /// <p>任务实例创建时间</p>
         /// </summary>
-        [JsonProperty("JobCreateTime")]
+        [Newtonsoft.Json.JsonProperty("JobCreateTime")]
         public string JobCreateTime{ get; set; }
 
         /// <summary>
         /// <p>Appid</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>最后操作者信息</p>
         /// </summary>
-        [JsonProperty("LatestOperatorInfo")]
+        [Newtonsoft.Json.JsonProperty("LatestOperatorInfo")]
         public OperatorInfo LatestOperatorInfo{ get; set; }
 
 

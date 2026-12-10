@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParsedTableInfoNew : AbstractModel
+    public class ParsedTableInfoNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表格描述语言类型：`PROTO`或`TDR`
         /// </summary>
-        [JsonProperty("TableIdlType")]
+        [Newtonsoft.Json.JsonProperty("TableIdlType")]
         public string TableIdlType{ get; set; }
 
         /// <summary>
         /// 表格实例ID
         /// </summary>
-        [JsonProperty("TableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TableInstanceId")]
         public string TableInstanceId{ get; set; }
 
         /// <summary>
         /// 表格名称
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 表格数据结构类型：`GENERIC`或`LIST`
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// 主键字段信息
         /// </summary>
-        [JsonProperty("KeyFields")]
+        [Newtonsoft.Json.JsonProperty("KeyFields")]
         public string KeyFields{ get; set; }
 
         /// <summary>
         /// 原主键字段信息，改表校验时有效
         /// </summary>
-        [JsonProperty("OldKeyFields")]
+        [Newtonsoft.Json.JsonProperty("OldKeyFields")]
         public string OldKeyFields{ get; set; }
 
         /// <summary>
         /// 非主键字段信息
         /// </summary>
-        [JsonProperty("ValueFields")]
+        [Newtonsoft.Json.JsonProperty("ValueFields")]
         public string ValueFields{ get; set; }
 
         /// <summary>
         /// 原非主键字段信息，改表校验时有效
         /// </summary>
-        [JsonProperty("OldValueFields")]
+        [Newtonsoft.Json.JsonProperty("OldValueFields")]
         public string OldValueFields{ get; set; }
 
         /// <summary>
         /// 所属表格组ID
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// 主键字段总大小
         /// </summary>
-        [JsonProperty("SumKeyFieldSize")]
+        [Newtonsoft.Json.JsonProperty("SumKeyFieldSize")]
         public long? SumKeyFieldSize{ get; set; }
 
         /// <summary>
         /// 非主键字段总大小
         /// </summary>
-        [JsonProperty("SumValueFieldSize")]
+        [Newtonsoft.Json.JsonProperty("SumValueFieldSize")]
         public long? SumValueFieldSize{ get; set; }
 
         /// <summary>
         /// 索引键集合
         /// </summary>
-        [JsonProperty("IndexKeySet")]
+        [Newtonsoft.Json.JsonProperty("IndexKeySet")]
         public string IndexKeySet{ get; set; }
 
         /// <summary>
         /// 分表因子集合
         /// </summary>
-        [JsonProperty("ShardingKeySet")]
+        [Newtonsoft.Json.JsonProperty("ShardingKeySet")]
         public string ShardingKeySet{ get; set; }
 
         /// <summary>
         /// TDR版本号
         /// </summary>
-        [JsonProperty("TdrVersion")]
+        [Newtonsoft.Json.JsonProperty("TdrVersion")]
         public long? TdrVersion{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public ErrorInfo Error{ get; set; }
 
         /// <summary>
         /// LIST类型表格元素个数
         /// </summary>
-        [JsonProperty("ListElementNum")]
+        [Newtonsoft.Json.JsonProperty("ListElementNum")]
         public long? ListElementNum{ get; set; }
 
         /// <summary>
         /// SORTLIST类型表格排序字段个数
         /// </summary>
-        [JsonProperty("SortFieldNum")]
+        [Newtonsoft.Json.JsonProperty("SortFieldNum")]
         public long? SortFieldNum{ get; set; }
 
         /// <summary>
         /// SORTLIST类型表格排序顺序
         /// </summary>
-        [JsonProperty("SortRule")]
+        [Newtonsoft.Json.JsonProperty("SortRule")]
         public long? SortRule{ get; set; }
 
 

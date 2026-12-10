@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeviceTaskRequest : AbstractModel
+    public class CreateDeviceTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 管理域实例ID，用于CAM管理域权限分配。若企业未进行管理域的划分，可直接传入根域"1"，此时表示针对当前企业的全部设备和账号进行接口CRUD，具体CRUD的影响范围限制于相应接口的入参。
         /// </summary>
-        [JsonProperty("DomainInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DomainInstanceId")]
         public string DomainInstanceId{ get; set; }
 
         /// <summary>
         /// 终端id
         /// </summary>
-        [JsonProperty("Mid")]
+        [Newtonsoft.Json.JsonProperty("Mid")]
         public string Mid{ get; set; }
 
 

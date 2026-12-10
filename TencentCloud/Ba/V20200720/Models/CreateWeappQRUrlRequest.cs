@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ba.V20200720.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWeappQRUrlRequest : AbstractModel
+    public class CreateWeappQRUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代理角色临时密钥的Token
         /// </summary>
-        [JsonProperty("SessionKey")]
+        [Newtonsoft.Json.JsonProperty("SessionKey")]
         public string SessionKey{ get; set; }
 
 

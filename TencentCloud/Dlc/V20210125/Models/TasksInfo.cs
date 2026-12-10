@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TasksInfo : AbstractModel
+    public class TasksInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务类型，SQLTask：SQL查询任务。SparkSQLTask：Spark SQL查询任务
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 容错策略。Proceed：前面任务出错/取消后继续执行后面的任务。Terminate：前面的任务出错/取消之后终止后面任务的执行，后面的任务全部标记为已取消。
         /// </summary>
-        [JsonProperty("FailureTolerance")]
+        [Newtonsoft.Json.JsonProperty("FailureTolerance")]
         public string FailureTolerance{ get; set; }
 
         /// <summary>
         /// base64加密后的SQL语句，用";"号分隔每个SQL语句，一次最多提交50个任务。严格按照前后顺序执行
         /// </summary>
-        [JsonProperty("SQL")]
+        [Newtonsoft.Json.JsonProperty("SQL")]
         public string SQL{ get; set; }
 
         /// <summary>
         /// 任务的配置信息，当前仅支持SparkSQLTask任务。
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public KVPair[] Config{ get; set; }
 
         /// <summary>
         /// 任务的用户自定义参数信息
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public KVPair[] Params{ get; set; }
 
 

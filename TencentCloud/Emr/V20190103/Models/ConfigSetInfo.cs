@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigSetInfo : AbstractModel
+    public class ConfigSetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置集名称
         /// </summary>
-        [JsonProperty("ConfigSet")]
+        [Newtonsoft.Json.JsonProperty("ConfigSet")]
         public string ConfigSet{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// - maximum-capacity，最大容量，取值为**数字字符串**
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelParams")]
+        [Newtonsoft.Json.JsonProperty("LabelParams")]
         public ItemSeq[] LabelParams{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// - default-application-priority，资源池优先级，取值为**数字字符串**或**null**，其中数字为正整数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BasicParams")]
+        [Newtonsoft.Json.JsonProperty("BasicParams")]
         public Item[] BasicParams{ get; set; }
 
 

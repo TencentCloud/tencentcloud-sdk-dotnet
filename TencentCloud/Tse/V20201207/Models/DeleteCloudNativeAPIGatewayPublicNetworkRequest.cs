@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudNativeAPIGatewayPublicNetworkRequest : AbstractModel
+    public class DeleteCloudNativeAPIGatewayPublicNetworkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云原生API网关实例ID。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 分组id，kong类型时必填
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Tse.V20201207.Models
         /// - IPV4 （默认值）
         /// - IPV6
         /// </summary>
-        [JsonProperty("InternetAddressVersion")]
+        [Newtonsoft.Json.JsonProperty("InternetAddressVersion")]
         public string InternetAddressVersion{ get; set; }
 
         /// <summary>
         /// 公网ip，存在多个公网时必填
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
 

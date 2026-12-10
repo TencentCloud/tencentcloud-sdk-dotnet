@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MqttParam : AbstractModel
+    public class MqttParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要同步的MQTT Topic列表, CSV格式</p>
         /// </summary>
-        [JsonProperty("Topics")]
+        [Newtonsoft.Json.JsonProperty("Topics")]
         public string Topics{ get; set; }
 
         /// <summary>
         /// <p>用于控制会话的持久性。cleanSession 为true时，连接时会创建一个全新的会话。 cleanSession = false时，连接时会恢复之前的会话。</p>
         /// </summary>
-        [JsonProperty("CleanSession")]
+        [Newtonsoft.Json.JsonProperty("CleanSession")]
         public bool? CleanSession{ get; set; }
 
         /// <summary>
         /// <p>MQTT instance-id</p>
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// <p>MQTT实例VIP</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>MQTT VIP 端口</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>MQTT实例用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>MQTT实例内账户密码</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>QoS</p>
         /// </summary>
-        [JsonProperty("Qos")]
+        [Newtonsoft.Json.JsonProperty("Qos")]
         public long? Qos{ get; set; }
 
         /// <summary>
         /// <p>tasks.max 订阅Topic的并发Task个数, 默认为1; 当设置大于1时, 使用Shared Subscription</p>
         /// </summary>
-        [JsonProperty("MaxTasks")]
+        [Newtonsoft.Json.JsonProperty("MaxTasks")]
         public long? MaxTasks{ get; set; }
 
         /// <summary>
         /// <p>MQTT 实例的Service VIP</p>
         /// </summary>
-        [JsonProperty("ServiceVip")]
+        [Newtonsoft.Json.JsonProperty("ServiceVip")]
         public string ServiceVip{ get; set; }
 
         /// <summary>
         /// <p>MQTT实例的VPC ID</p>
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// <p>是否为自建集群, MQTT只支持非自建集群</p>
         /// </summary>
-        [JsonProperty("SelfBuilt")]
+        [Newtonsoft.Json.JsonProperty("SelfBuilt")]
         public bool? SelfBuilt{ get; set; }
 
         /// <summary>
         /// <p>MQTT消息过滤sql语句</p>
         /// </summary>
-        [JsonProperty("SqlFilter")]
+        [Newtonsoft.Json.JsonProperty("SqlFilter")]
         public string SqlFilter{ get; set; }
 
 

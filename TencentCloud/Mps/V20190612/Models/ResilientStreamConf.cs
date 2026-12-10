@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResilientStreamConf : AbstractModel
+    public class ResilientStreamConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启延播平滑吐流，true开启，false不开启，默认不开启。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// 延播时间，单位秒，目前支持的范围为10~300秒。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BufferTime")]
+        [Newtonsoft.Json.JsonProperty("BufferTime")]
         public ulong? BufferTime{ get; set; }
 
 

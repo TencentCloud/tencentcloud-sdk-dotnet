@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordRetrieveTaskRequest : AbstractModel
+    public class DescribeRecordRetrieveTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云录像取回任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskFlowInfo : AbstractModel
+    public class TaskFlowInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务流程ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskFlowId")]
+        [Newtonsoft.Json.JsonProperty("TaskFlowId")]
         public string TaskFlowId{ get; set; }
 
         /// <summary>
         /// 任务流程名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskFlowName")]
+        [Newtonsoft.Json.JsonProperty("TaskFlowName")]
         public string TaskFlowName{ get; set; }
 
         /// <summary>
         /// Query 重写结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryRewrite")]
+        [Newtonsoft.Json.JsonProperty("QueryRewrite")]
         public string QueryRewrite{ get; set; }
 
         /// <summary>
         /// 命中意图
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HitIntent")]
+        [Newtonsoft.Json.JsonProperty("HitIntent")]
         public string HitIntent{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 3: 任务流自定义回复
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

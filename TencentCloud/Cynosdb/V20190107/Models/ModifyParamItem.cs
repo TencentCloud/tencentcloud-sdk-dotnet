@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyParamItem : AbstractModel
+    public class ModifyParamItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// 参数当前值
         /// </summary>
-        [JsonProperty("CurrentValue")]
+        [Newtonsoft.Json.JsonProperty("CurrentValue")]
         public string CurrentValue{ get; set; }
 
         /// <summary>
         /// 参数旧值（只在出参时有用）
         /// </summary>
-        [JsonProperty("OldValue")]
+        [Newtonsoft.Json.JsonProperty("OldValue")]
         public string OldValue{ get; set; }
 
         /// <summary>
         /// libra组件类型
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sslpod.V20190605.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChartNameValue : AbstractModel
+    public class ChartNameValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图表项名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 图表项值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
 

@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McpTool : AbstractModel
+    public class McpTool : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 入参参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputSchema")]
+        [Newtonsoft.Json.JsonProperty("InputSchema")]
         public McpInputOutSchema InputSchema{ get; set; }
 
         /// <summary>
         /// 注释
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Annotations")]
+        [Newtonsoft.Json.JsonProperty("Annotations")]
         public McpToolAnnotation Annotations{ get; set; }
 
         /// <summary>
         /// 出参参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputSchema")]
+        [Newtonsoft.Json.JsonProperty("OutputSchema")]
         public McpInputOutSchema OutputSchema{ get; set; }
 
 

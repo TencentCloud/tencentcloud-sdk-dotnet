@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SalesActionEventDetail : AbstractModel
+    public class SalesActionEventDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件码
         /// </summary>
-        [JsonProperty("EventCode")]
+        [Newtonsoft.Json.JsonProperty("EventCode")]
         public string EventCode{ get; set; }
 
         /// <summary>
         /// 事件类型
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
         /// 事件来源
         /// </summary>
-        [JsonProperty("EventSource")]
+        [Newtonsoft.Json.JsonProperty("EventSource")]
         public long? EventSource{ get; set; }
 
         /// <summary>
         /// 销售顾问id
         /// </summary>
-        [JsonProperty("SalesId")]
+        [Newtonsoft.Json.JsonProperty("SalesId")]
         public ulong? SalesId{ get; set; }
 
         /// <summary>
         /// 素材类型
         /// </summary>
-        [JsonProperty("MaterialType")]
+        [Newtonsoft.Json.JsonProperty("MaterialType")]
         public long? MaterialType{ get; set; }
 
         /// <summary>
         /// 素材编号id
         /// </summary>
-        [JsonProperty("MaterialId")]
+        [Newtonsoft.Json.JsonProperty("MaterialId")]
         public ulong? MaterialId{ get; set; }
 
         /// <summary>
         /// 事件上报时间，单位：秒
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public ulong? EventTime{ get; set; }
 
 

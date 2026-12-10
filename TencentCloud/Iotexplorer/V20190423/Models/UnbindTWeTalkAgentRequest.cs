@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindTWeTalkAgentRequest : AbstractModel
+    public class UnbindTWeTalkAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品 ID</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>智能体 ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>设备名称；BindingScope=device 时必填</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>绑定维度：product 或 device</p>
         /// </summary>
-        [JsonProperty("BindingScope")]
+        [Newtonsoft.Json.JsonProperty("BindingScope")]
         public string BindingScope{ get; set; }
 
 

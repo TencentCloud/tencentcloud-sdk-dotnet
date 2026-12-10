@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindCmqDeadLetterRequest : AbstractModel
+    public class UnbindCmqDeadLetterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 死信策略源队列名称，调用本接口会清空该队列的死信队列策略。
         /// </summary>
-        [JsonProperty("SourceQueueName")]
+        [Newtonsoft.Json.JsonProperty("SourceQueueName")]
         public string SourceQueueName{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceRelation : AbstractModel
+    public class ServiceRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 上游应用集合
         /// </summary>
-        [JsonProperty("UpstreamServices")]
+        [Newtonsoft.Json.JsonProperty("UpstreamServices")]
         public string[] UpstreamServices{ get; set; }
 
         /// <summary>
         /// 下游应用集合
         /// </summary>
-        [JsonProperty("DownstreamServices")]
+        [Newtonsoft.Json.JsonProperty("DownstreamServices")]
         public string[] DownstreamServices{ get; set; }
 
 

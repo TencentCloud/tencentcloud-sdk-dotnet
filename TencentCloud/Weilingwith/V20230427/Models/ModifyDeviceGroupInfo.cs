@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDeviceGroupInfo : AbstractModel
+    public class ModifyDeviceGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备id
         /// </summary>
-        [JsonProperty("WID")]
+        [Newtonsoft.Json.JsonProperty("WID")]
         public string WID{ get; set; }
 
         /// <summary>
         /// 设备分组id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
 

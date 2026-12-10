@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreAuctionInfo : AbstractModel
+    public class PreAuctionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 竞价倒计时
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("BiddingTime")]
+        [Newtonsoft.Json.JsonProperty("BiddingTime")]
         public string BiddingTime{ get; set; }
 
         /// <summary>
         /// 出价次数
         /// </summary>
-        [JsonProperty("BidCount")]
+        [Newtonsoft.Json.JsonProperty("BidCount")]
         public long? BidCount{ get; set; }
 
         /// <summary>
         /// 当前价格 单位元
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public float? Price{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Domain.V20180808.Models
         /// bid：出价 
         /// noAction：无法操作
         /// </summary>
-        [JsonProperty("Op")]
+        [Newtonsoft.Json.JsonProperty("Op")]
         public string Op{ get; set; }
 
         /// <summary>
         /// 业务ID
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
 

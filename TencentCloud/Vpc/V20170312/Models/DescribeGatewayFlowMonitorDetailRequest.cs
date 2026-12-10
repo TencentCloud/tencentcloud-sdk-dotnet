@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGatewayFlowMonitorDetailRequest : AbstractModel
+    public class DescribeGatewayFlowMonitorDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间点。表示要查询这分钟内的明细。如：`2019-02-28 18:15:20`，将查询 `18:15` 这一分钟内的明细。
         /// </summary>
-        [JsonProperty("TimePoint")]
+        [Newtonsoft.Json.JsonProperty("TimePoint")]
         public string TimePoint{ get; set; }
 
         /// <summary>
         /// VPN网关实例ID，形如：`vpn-ltjahce6`。
         /// </summary>
-        [JsonProperty("VpnId")]
+        [Newtonsoft.Json.JsonProperty("VpnId")]
         public string VpnId{ get; set; }
 
         /// <summary>
         /// 专线网关实例ID，形如：`dcg-ltjahce6`。
         /// </summary>
-        [JsonProperty("DirectConnectGatewayId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayId")]
         public string DirectConnectGatewayId{ get; set; }
 
         /// <summary>
         /// 对等连接实例ID，形如：`pcx-ltjahce6`。
         /// </summary>
-        [JsonProperty("PeeringConnectionId")]
+        [Newtonsoft.Json.JsonProperty("PeeringConnectionId")]
         public string PeeringConnectionId{ get; set; }
 
         /// <summary>
         /// NAT网关实例ID，形如：`nat-ltjahce6`。
         /// </summary>
-        [JsonProperty("NatId")]
+        [Newtonsoft.Json.JsonProperty("NatId")]
         public string NatId{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 排序字段。支持 `InPkg` `OutPkg` `InTraffic` `OutTraffic`，标准型nat额外支持 并发连接数`ConcurrentConnectionCount` 、新建连接速率`NewConnectionRate`。默认值`OutTraffic`。
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序方法。顺序：`ASC`，倒序：`DESC`。默认值`DESC`。
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// VPC内部IPv4地址，精确匹配
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AICallLatencyMetrics : AbstractModel
+    public class AICallLatencyMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>asr时延（毫秒）</p><p>-1 表示无 asr时延</p>
         /// </summary>
-        [JsonProperty("AsrLatency")]
+        [Newtonsoft.Json.JsonProperty("AsrLatency")]
         public long? AsrLatency{ get; set; }
 
         /// <summary>
         /// <p>llm首token时延(毫秒)</p>
         /// </summary>
-        [JsonProperty("LLMFirstTokenLatency")]
+        [Newtonsoft.Json.JsonProperty("LLMFirstTokenLatency")]
         public long? LLMFirstTokenLatency{ get; set; }
 
         /// <summary>
         /// <p>tts时延（毫秒）</p><p>-1 表示无 tts时延</p>
         /// </summary>
-        [JsonProperty("TTSLatency")]
+        [Newtonsoft.Json.JsonProperty("TTSLatency")]
         public long? TTSLatency{ get; set; }
 
         /// <summary>
         /// <p>总时延</p>
         /// </summary>
-        [JsonProperty("TotalLatency")]
+        [Newtonsoft.Json.JsonProperty("TotalLatency")]
         public long? TotalLatency{ get; set; }
 
 

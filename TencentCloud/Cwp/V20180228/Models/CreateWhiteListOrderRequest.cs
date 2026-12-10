@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWhiteListOrderRequest : AbstractModel
+    public class CreateWhiteListOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 授权类型
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public ulong? LicenseType{ get; set; }
 
         /// <summary>
         /// 授权数量,最小为1 最大99999
         /// </summary>
-        [JsonProperty("LicenseNum")]
+        [Newtonsoft.Json.JsonProperty("LicenseNum")]
         public ulong? LicenseNum{ get; set; }
 
         /// <summary>
         /// 到期时间,最小为1
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public ulong? Deadline{ get; set; }
 
         /// <summary>
         /// 规则名称,大资产中心:asset_center
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 订单类型, 1 试用 2 赠送 3 体验 4 SSL-证书赠送 5 cvm赠送
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// 地域, 1 广州 9新加坡, 默认为 1. 非必要情况不要选9
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// 额外参数,json字符串,包含ResourceId 资源ID,LicenseType 授权类型
         /// </summary>
-        [JsonProperty("ExtraParam")]
+        [Newtonsoft.Json.JsonProperty("ExtraParam")]
         public string ExtraParam{ get; set; }
 
 

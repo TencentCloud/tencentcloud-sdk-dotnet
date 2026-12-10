@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReconstructDocumentFailedPage : AbstractModel
+    public class ReconstructDocumentFailedPage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>解析失败页码。</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
 

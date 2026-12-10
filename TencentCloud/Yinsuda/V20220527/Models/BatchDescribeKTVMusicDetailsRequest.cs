@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDescribeKTVMusicDetailsRequest : AbstractModel
+    public class BatchDescribeKTVMusicDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 用户标识。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 歌曲 Id 列表。
         /// </summary>
-        [JsonProperty("MusicIds")]
+        [Newtonsoft.Json.JsonProperty("MusicIds")]
         public string[] MusicIds{ get; set; }
 
         /// <summary>
         /// 播放场景。默认为Chat
         /// <li>Live：直播</li><li>Chat：语聊</li>
         /// </summary>
-        [JsonProperty("PlayScene")]
+        [Newtonsoft.Json.JsonProperty("PlayScene")]
         public string PlayScene{ get; set; }
 
         /// <summary>
         /// 玩家用户标识
         /// </summary>
-        [JsonProperty("GuestUserId")]
+        [Newtonsoft.Json.JsonProperty("GuestUserId")]
         public string GuestUserId{ get; set; }
 
         /// <summary>
         /// 房间Id
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
 

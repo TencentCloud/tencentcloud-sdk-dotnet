@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRelatedTasksByTaskIdRequest : AbstractModel
+    public class DescribeRelatedTasksByTaskIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 当前页码，从1开始
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 单页大小，最大200
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 查询直接依赖方向，如UP表示上游、DOWN表示下游
         /// </summary>
-        [JsonProperty("DependencyDirection")]
+        [Newtonsoft.Json.JsonProperty("DependencyDirection")]
         public string DependencyDirection{ get; set; }
 
         /// <summary>
         /// 查询开发环境还是生产环境版本，DEV表示开发环境、PROD表示生产环境
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
         /// 任务名称，模糊搜索
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 任务调度周期,I：分支；H：小时；D：天；W：周；M：月；Y：年；O：一次性。
         /// </summary>
-        [JsonProperty("CycleTypeList")]
+        [Newtonsoft.Json.JsonProperty("CycleTypeList")]
         public string[] CycleTypeList{ get; set; }
 
         /// <summary>
         /// 任务状态，N：新建； Y：调度中； O：已暂停；F：已下线；INVALID：已失效
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public string[] StatusList{ get; set; }
 
         /// <summary>
         /// 任务责任人名
         /// </summary>
-        [JsonProperty("OwnerNameList")]
+        [Newtonsoft.Json.JsonProperty("OwnerNameList")]
         public string[] OwnerNameList{ get; set; }
 
 

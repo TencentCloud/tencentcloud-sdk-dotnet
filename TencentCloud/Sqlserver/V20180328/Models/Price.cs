@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Price : AbstractModel
+    public class Price : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 包年包月参考价格，单位-分
         /// </summary>
-        [JsonProperty("PrepaidPrice")]
+        [Newtonsoft.Json.JsonProperty("PrepaidPrice")]
         public ulong? PrepaidPrice{ get; set; }
 
         /// <summary>
         /// 包年包月价格单位，M-月
         /// </summary>
-        [JsonProperty("PrepaidPriceUnit")]
+        [Newtonsoft.Json.JsonProperty("PrepaidPriceUnit")]
         public string PrepaidPriceUnit{ get; set; }
 
         /// <summary>
         /// 按量付费价格，单位-分
         /// </summary>
-        [JsonProperty("PostpaidPrice")]
+        [Newtonsoft.Json.JsonProperty("PostpaidPrice")]
         public ulong? PostpaidPrice{ get; set; }
 
         /// <summary>
         /// 按量付费价格单位，H-小时
         /// </summary>
-        [JsonProperty("PostpaidPriceUnit")]
+        [Newtonsoft.Json.JsonProperty("PostpaidPriceUnit")]
         public string PostpaidPriceUnit{ get; set; }
 
 

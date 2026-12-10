@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tccatalog.V20241024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TccConnection : AbstractModel
+    public class TccConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎终端节点服务Id
         /// </summary>
-        [JsonProperty("EndpointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndpointServiceId")]
         public string EndpointServiceId{ get; set; }
 
         /// <summary>
         /// 元数据连接串
         /// </summary>
-        [JsonProperty("MetaStoreUrl")]
+        [Newtonsoft.Json.JsonProperty("MetaStoreUrl")]
         public string MetaStoreUrl{ get; set; }
 
         /// <summary>
         /// 网络信息
         /// </summary>
-        [JsonProperty("NetWork")]
+        [Newtonsoft.Json.JsonProperty("NetWork")]
         public NetWork NetWork{ get; set; }
 
         /// <summary>
         /// hive版本
         /// </summary>
-        [JsonProperty("HiveVersion")]
+        [Newtonsoft.Json.JsonProperty("HiveVersion")]
         public string HiveVersion{ get; set; }
 
         /// <summary>
         /// hive location
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// HMS终端节点服务
         /// </summary>
-        [JsonProperty("HmsEndpointServiceId")]
+        [Newtonsoft.Json.JsonProperty("HmsEndpointServiceId")]
         public string HmsEndpointServiceId{ get; set; }
 
 

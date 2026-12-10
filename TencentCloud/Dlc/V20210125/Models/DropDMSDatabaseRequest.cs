@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DropDMSDatabaseRequest : AbstractModel
+    public class DropDMSDatabaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 是否删除数据
         /// </summary>
-        [JsonProperty("DeleteData")]
+        [Newtonsoft.Json.JsonProperty("DeleteData")]
         public bool? DeleteData{ get; set; }
 
         /// <summary>
         /// 是否级联删除
         /// </summary>
-        [JsonProperty("Cascade")]
+        [Newtonsoft.Json.JsonProperty("Cascade")]
         public bool? Cascade{ get; set; }
 
         /// <summary>
         /// 数据源连接名
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmHistoryMetric : AbstractModel
+    public class AlarmHistoryMetric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云产品监控类型查询数据使用的命名空间
         /// </summary>
-        [JsonProperty("QceNamespace")]
+        [Newtonsoft.Json.JsonProperty("QceNamespace")]
         public string QceNamespace{ get; set; }
 
         /// <summary>
         /// 指标名
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 统计周期
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 触发告警的数值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 指标的展示名
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

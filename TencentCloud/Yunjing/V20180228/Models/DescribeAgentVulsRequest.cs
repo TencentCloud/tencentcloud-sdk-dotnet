@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentVulsRequest : AbstractModel
+    public class DescribeAgentVulsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,32 +28,32 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>SYSTEM：系统组件漏洞</li>
         /// <li>BASELINE：安全基线</li>
         /// </summary>
-        [JsonProperty("VulType")]
+        [Newtonsoft.Json.JsonProperty("VulType")]
         public string VulType{ get; set; }
 
         /// <summary>
         /// 客户端UUID。
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为10，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 过滤条件。
         /// <li>Status - String - 是否必填：否 - 状态筛选（UN_OPERATED: 待处理 | FIXED：已修复）
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

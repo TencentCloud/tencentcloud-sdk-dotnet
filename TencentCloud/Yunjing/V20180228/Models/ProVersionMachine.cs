@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProVersionMachine : AbstractModel
+    public class ProVersionMachine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,21 +27,21 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>CVM: 虚拟主机</li>
         /// <li>BM: 黑石物理机</li>
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// 主机所在地域。
         /// 如：ap-guangzhou、ap-beijing
         /// </summary>
-        [JsonProperty("MachineRegion")]
+        [Newtonsoft.Json.JsonProperty("MachineRegion")]
         public string MachineRegion{ get; set; }
 
         /// <summary>
         /// 主机唯一标识Uuid。
         /// 黑石的InstanceId，CVM的Uuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
 

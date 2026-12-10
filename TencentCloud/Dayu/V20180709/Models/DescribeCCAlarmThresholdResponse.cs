@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCCAlarmThresholdResponse : AbstractModel
+    public class DescribeCCAlarmThresholdResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CC告警阈值
         /// </summary>
-        [JsonProperty("CCAlarmThreshold")]
+        [Newtonsoft.Json.JsonProperty("CCAlarmThreshold")]
         public CCAlarmThreshold CCAlarmThreshold{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

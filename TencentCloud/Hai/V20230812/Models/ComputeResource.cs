@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComputeResource : AbstractModel
+    public class ComputeResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 算力套餐的类型
         /// </summary>
-        [JsonProperty("BundleType")]
+        [Newtonsoft.Json.JsonProperty("BundleType")]
         public string BundleType{ get; set; }
 
         /// <summary>
         /// 节点数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
 

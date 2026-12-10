@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PasswordUpdateLoginConfig : AbstractModel
+    public class PasswordUpdateLoginConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 首次登录强制修改密码开关。开启后，用户首次登录时将强制要求修改密码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstLoginUpdate")]
+        [Newtonsoft.Json.JsonProperty("FirstLoginUpdate")]
         public bool? FirstLoginUpdate{ get; set; }
 
         /// <summary>
         /// 定期强制修改密码开关。开启后，用户需按照 PeriodValue 和 PeriodType 指定的周期定期修改密码，超过周期未修改将在登录时强制要求修改。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PeriodUpdate")]
+        [Newtonsoft.Json.JsonProperty("PeriodUpdate")]
         public bool? PeriodUpdate{ get; set; }
 
         /// <summary>
         /// 定期修改密码的周期数值，与 PeriodType 配合使用。例如 PeriodValue 为 6，PeriodType 为 MONTH，表示每 6 个月需修改一次密码。当 PeriodUpdate 为 true 时必填。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PeriodValue")]
+        [Newtonsoft.Json.JsonProperty("PeriodValue")]
         public long? PeriodValue{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// 当 PeriodUpdate 为 true 时必填。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PeriodType")]
+        [Newtonsoft.Json.JsonProperty("PeriodType")]
         public string PeriodType{ get; set; }
 
 

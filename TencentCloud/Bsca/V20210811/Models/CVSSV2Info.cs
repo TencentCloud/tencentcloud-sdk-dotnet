@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CVSSV2Info : AbstractModel
+    public class CVSSV2Info : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CVE评分。
         /// </summary>
-        [JsonProperty("CVSS")]
+        [Newtonsoft.Json.JsonProperty("CVSS")]
         public float? CVSS{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>ADJACENT_NETWORK 近邻</li>
         /// <li>LOCAL 本地</li>
         /// </summary>
-        [JsonProperty("AccessVector")]
+        [Newtonsoft.Json.JsonProperty("AccessVector")]
         public string AccessVector{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>MEDIUM 中</li>
         /// <li>LOW 低</li>
         /// </summary>
-        [JsonProperty("AccessComplexity")]
+        [Newtonsoft.Json.JsonProperty("AccessComplexity")]
         public string AccessComplexity{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>SINGLE 单系统认证</li>
         /// <li>NONE 无</li>
         /// </summary>
-        [JsonProperty("Authentication")]
+        [Newtonsoft.Json.JsonProperty("Authentication")]
         public string Authentication{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>PARTIAL 部分</li>
         /// <li>COMPLETE 完整</li>
         /// </summary>
-        [JsonProperty("ConImpact")]
+        [Newtonsoft.Json.JsonProperty("ConImpact")]
         public string ConImpact{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>PARTIAL 部分</li>
         /// <li>COMPLETE 完整</li>
         /// </summary>
-        [JsonProperty("IntegrityImpact")]
+        [Newtonsoft.Json.JsonProperty("IntegrityImpact")]
         public string IntegrityImpact{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>PARTIAL 部分</li>
         /// <li>COMPLETE 完整</li>
         /// </summary>
-        [JsonProperty("AvailabilityImpact")]
+        [Newtonsoft.Json.JsonProperty("AvailabilityImpact")]
         public string AvailabilityImpact{ get; set; }
 
 

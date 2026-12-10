@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DestroyPrometheusInstanceRequest : AbstractModel
+    public class DestroyPrometheusInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，该实例必须先被 terminate
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

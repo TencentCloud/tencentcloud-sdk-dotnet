@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEipAclResponse : AbstractModel
+    public class CreateEipAclResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ACL 实例 ID
         /// </summary>
-        [JsonProperty("AclId")]
+        [Newtonsoft.Json.JsonProperty("AclId")]
         public string AclId{ get; set; }
 
         /// <summary>
         /// ACL 实例状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// ACL 实例名称
         /// </summary>
-        [JsonProperty("AclName")]
+        [Newtonsoft.Json.JsonProperty("AclName")]
         public string AclName{ get; set; }
 
         /// <summary>
         /// ACL 实例创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

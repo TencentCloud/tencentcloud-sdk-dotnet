@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckSavepointRequest : AbstractModel
+    public class CheckSavepointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业 id</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>快照资源 id</p>
         /// </summary>
-        [JsonProperty("SerialId")]
+        [Newtonsoft.Json.JsonProperty("SerialId")]
         public string SerialId{ get; set; }
 
         /// <summary>
         /// <p>快照类型 1: savepoint；2: checkpoint；3: cancelWithSavepoint</p>
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public long? RecordType{ get; set; }
 
         /// <summary>
         /// <p>快照路径，目前只支持 cos 路径</p>
         /// </summary>
-        [JsonProperty("SavepointPath")]
+        [Newtonsoft.Json.JsonProperty("SavepointPath")]
         public string SavepointPath{ get; set; }
 
         /// <summary>
         /// <p>工作空间 id</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetStaffStatusRequest : AbstractModel
+    public class SetStaffStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 设置座席状态列表，最大个数 10
         /// </summary>
-        [JsonProperty("StaffStatusList")]
+        [Newtonsoft.Json.JsonProperty("StaffStatusList")]
         public SetStaffStatusItem[] StaffStatusList{ get; set; }
 
 

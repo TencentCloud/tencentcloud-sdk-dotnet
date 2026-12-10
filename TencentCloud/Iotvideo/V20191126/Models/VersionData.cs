@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VersionData : AbstractModel
+    public class VersionData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 固件版本号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OtaVersion")]
+        [Newtonsoft.Json.JsonProperty("OtaVersion")]
         public string OtaVersion{ get; set; }
 
         /// <summary>
         /// 版本类型 1未发布 2测试发布 3正式发布 4禁用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PubStatus")]
+        [Newtonsoft.Json.JsonProperty("PubStatus")]
         public ulong? PubStatus{ get; set; }
 
         /// <summary>
         /// 固件版本存储路径URL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionUrl")]
+        [Newtonsoft.Json.JsonProperty("VersionUrl")]
         public string VersionUrl{ get; set; }
 
         /// <summary>
         /// 文件大小，byte
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// 文件校验码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
         /// <summary>
         /// 指定的允许升级的旧版本，PubStatus=3时有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OldVersions")]
+        [Newtonsoft.Json.JsonProperty("OldVersions")]
         public string OldVersions{ get; set; }
 
         /// <summary>
         /// 指定的允许升级的旧设备id，PubStatus=2时有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tids")]
+        [Newtonsoft.Json.JsonProperty("Tids")]
         public string Tids{ get; set; }
 
         /// <summary>
         /// 灰度值（0-100）,PubStatus=3时有效，表示n%的升级总量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GrayValue")]
+        [Newtonsoft.Json.JsonProperty("GrayValue")]
         public ulong? GrayValue{ get; set; }
 
         /// <summary>
         /// 最近一次发布时间，UNIX时间戳，单位秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public ulong? PublishTime{ get; set; }
 
         /// <summary>
         /// 此版本激活的设备总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActiveCount")]
+        [Newtonsoft.Json.JsonProperty("ActiveCount")]
         public long? ActiveCount{ get; set; }
 
         /// <summary>
         /// 此版本在线的设备总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OnlineCount")]
+        [Newtonsoft.Json.JsonProperty("OnlineCount")]
         public long? OnlineCount{ get; set; }
 
         /// <summary>
         /// 上传固件文件的时间，UNIX时间戳，单位秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// 发布记录的最后变更时间，UNIX时间戳，单位秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UploadTime")]
+        [Newtonsoft.Json.JsonProperty("UploadTime")]
         public ulong? UploadTime{ get; set; }
 
         /// <summary>
         /// 该固件版本发布的变更次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyTimes")]
+        [Newtonsoft.Json.JsonProperty("ModifyTimes")]
         public ulong? ModifyTimes{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 版本发布的描述信息，需要国际化，可以为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Contents")]
+        [Newtonsoft.Json.JsonProperty("Contents")]
         public Contents Contents{ get; set; }
 
         /// <summary>
         /// 月活设备数，当月第一天开始有上线的设备数量。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AliveInMonthCnt")]
+        [Newtonsoft.Json.JsonProperty("AliveInMonthCnt")]
         public ulong? AliveInMonthCnt{ get; set; }
 
 

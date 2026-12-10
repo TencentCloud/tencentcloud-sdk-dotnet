@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVideoRecordStreamRequest : AbstractModel
+    public class DescribeVideoRecordStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备唯一标识
         /// </summary>
-        [JsonProperty("WID")]
+        [Newtonsoft.Json.JsonProperty("WID")]
         public string WID{ get; set; }
 
         /// <summary>
@@ -38,49 +36,49 @@ namespace TencentCloud.Weilingwith.V20230427.Models
         /// webrtc
         /// raw (视频原始帧)
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 开始时间（精确到毫秒）
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间（精确到毫秒）
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 倍速 0.5、1、2、4
         /// </summary>
-        [JsonProperty("PlayBackRate")]
+        [Newtonsoft.Json.JsonProperty("PlayBackRate")]
         public float? PlayBackRate{ get; set; }
 
         /// <summary>
         /// 工作空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 应用token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
         /// <summary>
         /// 流的唯一标识，播放链接尾缀
         /// </summary>
-        [JsonProperty("Stream")]
+        [Newtonsoft.Json.JsonProperty("Stream")]
         public string Stream{ get; set; }
 
         /// <summary>
         /// 公有云私有化项目传0或者不传；混合云项目一般传空间id
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
 

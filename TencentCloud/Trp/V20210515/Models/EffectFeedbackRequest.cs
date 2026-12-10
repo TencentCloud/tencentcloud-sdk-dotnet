@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EffectFeedbackRequest : AbstractModel
+    public class EffectFeedbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务加密入参。
         /// </summary>
-        [JsonProperty("BusinessSecurityData")]
+        [Newtonsoft.Json.JsonProperty("BusinessSecurityData")]
         public InputEncryptData BusinessSecurityData{ get; set; }
 
 

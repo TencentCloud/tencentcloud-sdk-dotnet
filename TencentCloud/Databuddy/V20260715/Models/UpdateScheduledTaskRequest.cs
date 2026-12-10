@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateScheduledTaskRequest : AbstractModel
+    public class UpdateScheduledTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间 ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>定时任务唯一标识</p>
         /// </summary>
-        [JsonProperty("ScheduledTaskId")]
+        [Newtonsoft.Json.JsonProperty("ScheduledTaskId")]
         public string ScheduledTaskId{ get; set; }
 
         /// <summary>
         /// <p>本次编辑新上传的文件列表，在 Prompt 中通过占位符 [file:FileId/Name] 引用；只需传本次新增的文件，历史文件已在沙箱中无需重传。</p>
         /// </summary>
-        [JsonProperty("Files")]
+        [Newtonsoft.Json.JsonProperty("Files")]
         public ScheduledTaskFile[] Files{ get; set; }
 
 

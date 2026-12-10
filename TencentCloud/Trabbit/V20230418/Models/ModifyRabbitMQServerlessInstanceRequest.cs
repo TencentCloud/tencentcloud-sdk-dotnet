@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRabbitMQServerlessInstanceRequest : AbstractModel
+    public class ModifyRabbitMQServerlessInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 集群名
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否开启trace
         /// </summary>
-        [JsonProperty("TraceFlag")]
+        [Newtonsoft.Json.JsonProperty("TraceFlag")]
         public bool? TraceFlag{ get; set; }
 
         /// <summary>
         /// 限流生产消费比例
         /// </summary>
-        [JsonProperty("SendReceiveRatio")]
+        [Newtonsoft.Json.JsonProperty("SendReceiveRatio")]
         public float? SendReceiveRatio{ get; set; }
 
         /// <summary>
         /// 是否删除所有标签，默认为false
         /// </summary>
-        [JsonProperty("DeleteAllTags")]
+        [Newtonsoft.Json.JsonProperty("DeleteAllTags")]
         public bool? DeleteAllTags{ get; set; }
 
         /// <summary>
         /// 修改的实例标签列表
         /// </summary>
-        [JsonProperty("InstanceTags")]
+        [Newtonsoft.Json.JsonProperty("InstanceTags")]
         public RabbitMQServerlessTag[] InstanceTags{ get; set; }
 
 

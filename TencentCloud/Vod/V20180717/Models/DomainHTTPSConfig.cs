@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainHTTPSConfig : AbstractModel
+    public class DomainHTTPSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>证书过期时间。<li>格式按照 ISO 8601标准表示，详见 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式说明</a>。</li></p><p>参数格式：YYYY-MM-DDThh:mm:ss+08:00</p>
         /// </summary>
-        [JsonProperty("CertExpireTime")]
+        [Newtonsoft.Json.JsonProperty("CertExpireTime")]
         public string CertExpireTime{ get; set; }
 
         /// <summary>
         /// <p>腾讯云 SSL 产品中的证书 ID。</p>
         /// </summary>
-        [JsonProperty("CloudCertId")]
+        [Newtonsoft.Json.JsonProperty("CloudCertId")]
         public string CloudCertId{ get; set; }
 
 

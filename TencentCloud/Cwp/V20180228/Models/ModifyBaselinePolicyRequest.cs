@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBaselinePolicyRequest : AbstractModel
+    public class ModifyBaselinePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public BaselinePolicy Data{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>CategoryId - int64 - 是否必填：否 自定义筛选为-1 - 规则分类</li>
         /// <li>RuleType - int - 是否必填：否 0:系统 1:自定义 - 规则类型</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 是否按照过滤的全选
         /// </summary>
-        [JsonProperty("SelectAll")]
+        [Newtonsoft.Json.JsonProperty("SelectAll")]
         public long? SelectAll{ get; set; }
 
 

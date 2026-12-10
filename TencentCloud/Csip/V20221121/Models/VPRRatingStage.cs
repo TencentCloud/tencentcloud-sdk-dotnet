@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VPRRatingStage : AbstractModel
+    public class VPRRatingStage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 阶段名称（例如：威胁活跃度、可利用性、漏洞严重性等）
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public string Stage{ get; set; }
 
         /// <summary>
         /// 该阶段的评级结果
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
 

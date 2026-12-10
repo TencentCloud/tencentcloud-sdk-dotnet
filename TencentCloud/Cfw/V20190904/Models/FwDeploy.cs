@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FwDeploy : AbstractModel
+    public class FwDeploy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 防火墙部署地域
         /// </summary>
-        [JsonProperty("DeployRegion")]
+        [Newtonsoft.Json.JsonProperty("DeployRegion")]
         public string DeployRegion{ get; set; }
 
         /// <summary>
         /// 带宽，单位：Mbps
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 异地灾备 1：使用异地灾备；0：不使用异地灾备；为空则默认不使用异地灾备
         /// </summary>
-        [JsonProperty("CrossAZone")]
+        [Newtonsoft.Json.JsonProperty("CrossAZone")]
         public long? CrossAZone{ get; set; }
 
         /// <summary>
         /// 主可用区，为空则选择默认可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 备可用区，为空则选择默认可用区
         /// </summary>
-        [JsonProperty("ZoneBak")]
+        [Newtonsoft.Json.JsonProperty("ZoneBak")]
         public string ZoneBak{ get; set; }
 
         /// <summary>
         /// 若为cdc防火墙时填充该id
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
 

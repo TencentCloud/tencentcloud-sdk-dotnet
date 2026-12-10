@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentAppServiceVO : AbstractModel
+    public class AgentAppServiceVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>应用ID</p>
         /// </summary>
-        [JsonProperty("AgentAppID")]
+        [Newtonsoft.Json.JsonProperty("AgentAppID")]
         public string AgentAppID{ get; set; }
 
         /// <summary>
         /// <p>服务ID</p>
         /// </summary>
-        [JsonProperty("ServiceID")]
+        [Newtonsoft.Json.JsonProperty("ServiceID")]
         public string ServiceID{ get; set; }
 
         /// <summary>
         /// <p>是否限流</p>
         /// </summary>
-        [JsonProperty("InvokeLimitConfigStatus")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfigStatus")]
         public bool? InvokeLimitConfigStatus{ get; set; }
 
         /// <summary>
         /// <p>限流配置</p>
         /// </summary>
-        [JsonProperty("InvokeLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfig")]
         public InvokeLimitConfigDTO InvokeLimitConfig{ get; set; }
 
         /// <summary>
         /// <p>服务详情</p>
         /// </summary>
-        [JsonProperty("ServiceVO")]
+        [Newtonsoft.Json.JsonProperty("ServiceVO")]
         public ServiceVO ServiceVO{ get; set; }
 
         /// <summary>
         /// <p>关联时间</p>
         /// </summary>
-        [JsonProperty("RelateTime")]
+        [Newtonsoft.Json.JsonProperty("RelateTime")]
         public string RelateTime{ get; set; }
 
         /// <summary>
         /// <p>是否需要认证</p>
         /// </summary>
-        [JsonProperty("NeedAuth")]
+        [Newtonsoft.Json.JsonProperty("NeedAuth")]
         public bool? NeedAuth{ get; set; }
 
         /// <summary>
         /// <p>凭据ID</p>
         /// </summary>
-        [JsonProperty("AgentCredentialID")]
+        [Newtonsoft.Json.JsonProperty("AgentCredentialID")]
         public string AgentCredentialID{ get; set; }
 
         /// <summary>
         /// <p>凭据详情</p>
         /// </summary>
-        [JsonProperty("AgentCredentialVO")]
+        [Newtonsoft.Json.JsonProperty("AgentCredentialVO")]
         public DescribeAgentCredentialResp AgentCredentialVO{ get; set; }
 
         /// <summary>
         /// <p>应用</p>
         /// </summary>
-        [JsonProperty("AgentAppVO")]
+        [Newtonsoft.Json.JsonProperty("AgentAppVO")]
         public DescribeAgentAppResp AgentAppVO{ get; set; }
 
 

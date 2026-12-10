@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkAccess : AbstractModel
+    public class NetworkAccess : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络资源id，实例id或RO组id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源类型，1-实例 2-RO组
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public ulong? ResourceType{ get; set; }
 
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// IPV4地址
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// IPV6地址
         /// </summary>
-        [JsonProperty("Vip6")]
+        [Newtonsoft.Json.JsonProperty("Vip6")]
         public string Vip6{ get; set; }
 
         /// <summary>
         /// 访问端口
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 网络状态，1-申请中，2-使用中，3-删除中，4-已删除
         /// </summary>
-        [JsonProperty("VpcStatus")]
+        [Newtonsoft.Json.JsonProperty("VpcStatus")]
         public long? VpcStatus{ get; set; }
 
 

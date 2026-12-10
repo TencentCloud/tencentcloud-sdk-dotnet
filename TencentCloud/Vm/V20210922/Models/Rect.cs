@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Rect : AbstractModel
+    public class Rect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>X坐标</p>
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public long? X{ get; set; }
 
         /// <summary>
         /// <p>Y坐标</p>
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public long? Y{ get; set; }
 
         /// <summary>
         /// <p>宽</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>高</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// <p>旋转角度</p>
         /// </summary>
-        [JsonProperty("Rotate")]
+        [Newtonsoft.Json.JsonProperty("Rotate")]
         public long? Rotate{ get; set; }
 
 

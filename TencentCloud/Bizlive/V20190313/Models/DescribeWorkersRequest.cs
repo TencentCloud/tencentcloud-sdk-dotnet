@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Bizlive.V20190313.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkersRequest : AbstractModel
+    public class DescribeWorkersRequest : TencentCloud.Common.AbstractModel
     {
         
 

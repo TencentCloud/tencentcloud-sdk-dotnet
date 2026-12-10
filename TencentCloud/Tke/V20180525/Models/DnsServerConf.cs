@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DnsServerConf : AbstractModel
+    public class DnsServerConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名。空字符串表示所有域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// dns 服务器地址列表。地址格式 ip:port
         /// </summary>
-        [JsonProperty("DnsServers")]
+        [Newtonsoft.Json.JsonProperty("DnsServers")]
         public string[] DnsServers{ get; set; }
 
 

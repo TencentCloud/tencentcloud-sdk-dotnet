@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClassMovedEvent : AbstractModel
+    public class ClassMovedEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源分类归属。
         /// </summary>
-        [JsonProperty("SourceOwner")]
+        [Newtonsoft.Json.JsonProperty("SourceOwner")]
         public Entity SourceOwner{ get; set; }
 
         /// <summary>
         /// 源分类路径列表。
         /// </summary>
-        [JsonProperty("SourceClassPathSet")]
+        [Newtonsoft.Json.JsonProperty("SourceClassPathSet")]
         public string[] SourceClassPathSet{ get; set; }
 
         /// <summary>
         /// 目标分类归属。
         /// </summary>
-        [JsonProperty("DestinationOwner")]
+        [Newtonsoft.Json.JsonProperty("DestinationOwner")]
         public Entity DestinationOwner{ get; set; }
 
         /// <summary>
         /// 目标分类归属。
         /// </summary>
-        [JsonProperty("DestinationClassPath")]
+        [Newtonsoft.Json.JsonProperty("DestinationClassPath")]
         public string DestinationClassPath{ get; set; }
 
 

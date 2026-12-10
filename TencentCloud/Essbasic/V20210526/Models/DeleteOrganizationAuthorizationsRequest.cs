@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteOrganizationAuthorizationsRequest : AbstractModel
+    public class DeleteOrganizationAuthorizationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,25 +30,25 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li>渠道应用标识:  Agent.AppId</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 认证流Ids数组 认证流 Id 是指在企业认证过程中，当前操作人的认证流程的唯一标识。每个企业在认证过程中只能有一条认证流认证成功。这意味着在同一认证过程内，一个企业只能有一个认证流程处于成功状态，以确保认证的唯一性和有效性。 
         /// </summary>
-        [JsonProperty("AuthorizationIds")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationIds")]
         public string[] AuthorizationIds{ get; set; }
 
         /// <summary>
         /// 认证人姓名，组织机构超管姓名。 在注册流程中，必须是超管本人进行操作。 
         /// </summary>
-        [JsonProperty("AdminName")]
+        [Newtonsoft.Json.JsonProperty("AdminName")]
         public string AdminName{ get; set; }
 
         /// <summary>
         /// 认证人手机号，组织机构超管手机号。 在注册流程中，必须是超管本人进行操作。 
         /// </summary>
-        [JsonProperty("AdminMobile")]
+        [Newtonsoft.Json.JsonProperty("AdminMobile")]
         public string AdminMobile{ get; set; }
 
 

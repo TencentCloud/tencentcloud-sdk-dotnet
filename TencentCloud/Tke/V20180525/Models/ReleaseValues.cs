@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseValues : AbstractModel
+    public class ReleaseValues : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义参数原始值
         /// </summary>
-        [JsonProperty("RawOriginal")]
+        [Newtonsoft.Json.JsonProperty("RawOriginal")]
         public string RawOriginal{ get; set; }
 
         /// <summary>
         /// 自定义参数值类型
         /// </summary>
-        [JsonProperty("ValuesType")]
+        [Newtonsoft.Json.JsonProperty("ValuesType")]
         public string ValuesType{ get; set; }
 
 

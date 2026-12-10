@@ -17,60 +17,66 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetQueryRunRsp : AbstractModel
+    public class GetQueryRunRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 执行内容
+        /// <p>执行内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
-        /// 执行耗时(毫秒)
+        /// <p>执行耗时(毫秒)</p>
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public string CostTime{ get; set; }
 
         /// <summary>
-        /// 执行开始时间
+        /// <p>执行开始时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// Dashboard 配置
+        /// <p>Dashboard 配置</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DashBoardConf")]
+        [Newtonsoft.Json.JsonProperty("DashBoardConf")]
         public string DashBoardConf{ get; set; }
 
         /// <summary>
-        /// 结果数据
+        /// <p>结果数据</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
-        /// 结果文件路径
+        /// <p>结果文件路径</p>
         /// </summary>
-        [JsonProperty("ResultFilePath")]
+        [Newtonsoft.Json.JsonProperty("ResultFilePath")]
         public string ResultFilePath{ get; set; }
 
         /// <summary>
-        /// 结果字段列表
+        /// <p>结果字段列表</p>
         /// </summary>
-        [JsonProperty("ResultSchema")]
+        [Newtonsoft.Json.JsonProperty("ResultSchema")]
         public QueryResultColumn[] ResultSchema{ get; set; }
 
         /// <summary>
-        /// 结果总行数
+        /// <p>结果总行数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public string TotalCount{ get; set; }
+
+        /// <summary>
+        /// <p>Dashboard 配置</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DashboardConf")]
+        public string DashboardConf{ get; set; }
 
 
         /// <summary>
@@ -86,6 +92,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "ResultFilePath", this.ResultFilePath);
             this.SetParamArrayObj(map, prefix + "ResultSchema.", this.ResultSchema);
             this.SetParamSimple(map, prefix + "TotalCount", this.TotalCount);
+            this.SetParamSimple(map, prefix + "DashboardConf", this.DashboardConf);
         }
     }
 }

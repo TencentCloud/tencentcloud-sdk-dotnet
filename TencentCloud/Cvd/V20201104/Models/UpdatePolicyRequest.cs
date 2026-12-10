@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePolicyRequest : AbstractModel
+    public class UpdatePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待更新策略id</p>
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// <p>更新策略后策略名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>更新策略后策略描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>更新策略的具体修改值（全集）</p>
         /// </summary>
-        [JsonProperty("PolicyInfoList")]
+        [Newtonsoft.Json.JsonProperty("PolicyInfoList")]
         public PolicyInfo[] PolicyInfoList{ get; set; }
 
         /// <summary>
         /// <p>新增绑定用户列表</p>
         /// </summary>
-        [JsonProperty("BindUserIds")]
+        [Newtonsoft.Json.JsonProperty("BindUserIds")]
         public string[] BindUserIds{ get; set; }
 
         /// <summary>
         /// <p>移除绑定的用户列表</p>
         /// </summary>
-        [JsonProperty("RemoveUserIds")]
+        [Newtonsoft.Json.JsonProperty("RemoveUserIds")]
         public string[] RemoveUserIds{ get; set; }
 
 

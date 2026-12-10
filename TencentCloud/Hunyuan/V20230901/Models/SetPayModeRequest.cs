@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetPayModeRequest : AbstractModel
+    public class SetPayModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设置后付费状态，0：后付费打开；1：后付费关闭
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
 

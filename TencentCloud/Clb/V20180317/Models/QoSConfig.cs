@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QoSConfig : AbstractModel
+    public class QoSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启QoS功能</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>实例级别的业务默认优先级</p><p>取值范围：[0, 2]</p><p>默认值：0</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。</p>
         /// </summary>
-        [JsonProperty("DefaultPriority")]
+        [Newtonsoft.Json.JsonProperty("DefaultPriority")]
         public ulong? DefaultPriority{ get; set; }
 
         /// <summary>
         /// <p>实例绑定生文模型的各优先级水位配置</p>
         /// </summary>
-        [JsonProperty("ModelWatermarks")]
+        [Newtonsoft.Json.JsonProperty("ModelWatermarks")]
         public ModelWatermarks[] ModelWatermarks{ get; set; }
 
 

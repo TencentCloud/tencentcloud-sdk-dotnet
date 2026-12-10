@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNameListRequest : AbstractModel
+    public class CreateNameListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务入参
         /// </summary>
-        [JsonProperty("BusinessSecurityData")]
+        [Newtonsoft.Json.JsonProperty("BusinessSecurityData")]
         public InputCreateNameListFront BusinessSecurityData{ get; set; }
 
 

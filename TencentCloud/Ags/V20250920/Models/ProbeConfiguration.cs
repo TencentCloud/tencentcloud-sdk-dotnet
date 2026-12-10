@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProbeConfiguration : AbstractModel
+    public class ProbeConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HTTP GET 探测配置
         /// </summary>
-        [JsonProperty("HttpGet")]
+        [Newtonsoft.Json.JsonProperty("HttpGet")]
         public HttpGetAction HttpGet{ get; set; }
 
         /// <summary>
         /// 健康检查就绪超时
         /// </summary>
-        [JsonProperty("ReadyTimeoutMs")]
+        [Newtonsoft.Json.JsonProperty("ReadyTimeoutMs")]
         public long? ReadyTimeoutMs{ get; set; }
 
         /// <summary>
         /// 健康检查单次探测超时
         /// </summary>
-        [JsonProperty("ProbeTimeoutMs")]
+        [Newtonsoft.Json.JsonProperty("ProbeTimeoutMs")]
         public long? ProbeTimeoutMs{ get; set; }
 
         /// <summary>
         /// 健康检查间隔
         /// </summary>
-        [JsonProperty("ProbePeriodMs")]
+        [Newtonsoft.Json.JsonProperty("ProbePeriodMs")]
         public long? ProbePeriodMs{ get; set; }
 
         /// <summary>
         /// 健康检查成功阈值
         /// </summary>
-        [JsonProperty("SuccessThreshold")]
+        [Newtonsoft.Json.JsonProperty("SuccessThreshold")]
         public long? SuccessThreshold{ get; set; }
 
         /// <summary>
         /// 健康检查失败阈值
         /// </summary>
-        [JsonProperty("FailureThreshold")]
+        [Newtonsoft.Json.JsonProperty("FailureThreshold")]
         public long? FailureThreshold{ get; set; }
 
 

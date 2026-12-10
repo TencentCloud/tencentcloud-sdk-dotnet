@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ic.V20190307.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmsRet : AbstractModel
+    public class SmsRet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该iccid请求状态
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 短信发送返回信息
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
         /// <summary>
         /// 卡片ID
         /// </summary>
-        [JsonProperty("Iccid")]
+        [Newtonsoft.Json.JsonProperty("Iccid")]
         public string Iccid{ get; set; }
 
         /// <summary>
         /// 流水ID
         /// </summary>
-        [JsonProperty("Sid")]
+        [Newtonsoft.Json.JsonProperty("Sid")]
         public string Sid{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KubeJarvisStateCatalogue : AbstractModel
+    public class KubeJarvisStateCatalogue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Tke.V20180525.Models
         /// first：一级目录
         /// second：二级目录
         /// </summary>
-        [JsonProperty("CatalogueLevel")]
+        [Newtonsoft.Json.JsonProperty("CatalogueLevel")]
         public string CatalogueLevel{ get; set; }
 
         /// <summary>
         /// 目录名
         /// </summary>
-        [JsonProperty("CatalogueName")]
+        [Newtonsoft.Json.JsonProperty("CatalogueName")]
         public string CatalogueName{ get; set; }
 
 

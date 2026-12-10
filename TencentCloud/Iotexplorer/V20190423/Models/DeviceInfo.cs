@@ -17,138 +17,136 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceInfo : AbstractModel
+    public class DeviceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备名
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 0: 离线, 1: 在线, 2: 获取失败, 3 未激活
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 设备密钥，密钥加密的设备返回
         /// </summary>
-        [JsonProperty("DevicePsk")]
+        [Newtonsoft.Json.JsonProperty("DevicePsk")]
         public string DevicePsk{ get; set; }
 
         /// <summary>
         /// 首次上线时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("FirstOnlineTime")]
         public long? FirstOnlineTime{ get; set; }
 
         /// <summary>
         /// 最后一次上线时间
         /// </summary>
-        [JsonProperty("LoginTime")]
+        [Newtonsoft.Json.JsonProperty("LoginTime")]
         public long? LoginTime{ get; set; }
 
         /// <summary>
         /// 设备创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 设备固件版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 设备证书
         /// </summary>
-        [JsonProperty("DeviceCert")]
+        [Newtonsoft.Json.JsonProperty("DeviceCert")]
         public string DeviceCert{ get; set; }
 
         /// <summary>
         /// 日志级别
         /// </summary>
-        [JsonProperty("LogLevel")]
+        [Newtonsoft.Json.JsonProperty("LogLevel")]
         public long? LogLevel{ get; set; }
 
         /// <summary>
         /// LoRaWAN 设备地址
         /// </summary>
-        [JsonProperty("DevAddr")]
+        [Newtonsoft.Json.JsonProperty("DevAddr")]
         public string DevAddr{ get; set; }
 
         /// <summary>
         /// LoRaWAN 应用密钥
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// LoRaWAN 设备唯一标识
         /// </summary>
-        [JsonProperty("DevEUI")]
+        [Newtonsoft.Json.JsonProperty("DevEUI")]
         public string DevEUI{ get; set; }
 
         /// <summary>
         /// LoRaWAN 应用会话密钥
         /// </summary>
-        [JsonProperty("AppSKey")]
+        [Newtonsoft.Json.JsonProperty("AppSKey")]
         public string AppSKey{ get; set; }
 
         /// <summary>
         /// LoRaWAN 网络会话密钥
         /// </summary>
-        [JsonProperty("NwkSKey")]
+        [Newtonsoft.Json.JsonProperty("NwkSKey")]
         public string NwkSKey{ get; set; }
 
         /// <summary>
         /// 创建人Id
         /// </summary>
-        [JsonProperty("CreateUserId")]
+        [Newtonsoft.Json.JsonProperty("CreateUserId")]
         public long? CreateUserId{ get; set; }
 
         /// <summary>
         /// 创建人昵称
         /// </summary>
-        [JsonProperty("CreatorNickName")]
+        [Newtonsoft.Json.JsonProperty("CreatorNickName")]
         public string CreatorNickName{ get; set; }
 
         /// <summary>
         /// 启用/禁用状态
         /// </summary>
-        [JsonProperty("EnableState")]
+        [Newtonsoft.Json.JsonProperty("EnableState")]
         public long? EnableState{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 设备类型（设备、子设备、网关）
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 是否是 lora 设备
         /// </summary>
-        [JsonProperty("IsLora")]
+        [Newtonsoft.Json.JsonProperty("IsLora")]
         public bool? IsLora{ get; set; }
 
 

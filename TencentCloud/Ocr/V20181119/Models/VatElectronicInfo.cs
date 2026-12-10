@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VatElectronicInfo : AbstractModel
+    public class VatElectronicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发票名称
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 发票号码
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// 开票日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 税前金额
         /// </summary>
-        [JsonProperty("PretaxAmount")]
+        [Newtonsoft.Json.JsonProperty("PretaxAmount")]
         public string PretaxAmount{ get; set; }
 
         /// <summary>
         /// 合计税额
         /// </summary>
-        [JsonProperty("Tax")]
+        [Newtonsoft.Json.JsonProperty("Tax")]
         public string Tax{ get; set; }
 
         /// <summary>
         /// 价税合计（小写）
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// 价税合计（大写）
         /// </summary>
-        [JsonProperty("TotalCn")]
+        [Newtonsoft.Json.JsonProperty("TotalCn")]
         public string TotalCn{ get; set; }
 
         /// <summary>
         /// 销售方名称
         /// </summary>
-        [JsonProperty("Seller")]
+        [Newtonsoft.Json.JsonProperty("Seller")]
         public string Seller{ get; set; }
 
         /// <summary>
         /// 销售方纳税人识别号
         /// </summary>
-        [JsonProperty("SellerTaxID")]
+        [Newtonsoft.Json.JsonProperty("SellerTaxID")]
         public string SellerTaxID{ get; set; }
 
         /// <summary>
         /// 购买方名称
         /// </summary>
-        [JsonProperty("Buyer")]
+        [Newtonsoft.Json.JsonProperty("Buyer")]
         public string Buyer{ get; set; }
 
         /// <summary>
         /// 购买方纳税人识别号
         /// </summary>
-        [JsonProperty("BuyerTaxID")]
+        [Newtonsoft.Json.JsonProperty("BuyerTaxID")]
         public string BuyerTaxID{ get; set; }
 
         /// <summary>
         /// 开票人
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 小计金额
         /// </summary>
-        [JsonProperty("SubTotal")]
+        [Newtonsoft.Json.JsonProperty("SubTotal")]
         public string SubTotal{ get; set; }
 
         /// <summary>
         /// 小计税额
         /// </summary>
-        [JsonProperty("SubTax")]
+        [Newtonsoft.Json.JsonProperty("SubTax")]
         public string SubTax{ get; set; }
 
         /// <summary>
         /// 电子发票详细条目信息
         /// </summary>
-        [JsonProperty("VatElectronicItems")]
+        [Newtonsoft.Json.JsonProperty("VatElectronicItems")]
         public VatElectronicItemInfo[] VatElectronicItems{ get; set; }
 
         /// <summary>
         /// 业务类型标志
         /// </summary>
-        [JsonProperty("ServiceTypeLabel")]
+        [Newtonsoft.Json.JsonProperty("ServiceTypeLabel")]
         public string ServiceTypeLabel{ get; set; }
 
         /// <summary>
         /// 价税合计(大写)前符号
         /// </summary>
-        [JsonProperty("TotalCnMark")]
+        [Newtonsoft.Json.JsonProperty("TotalCnMark")]
         public string TotalCnMark{ get; set; }
 
         /// <summary>
         /// 价税合计(小写)前字样
         /// </summary>
-        [JsonProperty("TotalMark")]
+        [Newtonsoft.Json.JsonProperty("TotalMark")]
         public string TotalMark{ get; set; }
 
         /// <summary>
         /// 合计金额前字样
         /// </summary>
-        [JsonProperty("PretaxAmountMark")]
+        [Newtonsoft.Json.JsonProperty("PretaxAmountMark")]
         public string PretaxAmountMark{ get; set; }
 
         /// <summary>
         /// 合计税额前字样
         /// </summary>
-        [JsonProperty("TaxMark")]
+        [Newtonsoft.Json.JsonProperty("TaxMark")]
         public string TaxMark{ get; set; }
 
         /// <summary>
         /// 是否有公司印章（0：没有，1：有）
         /// </summary>
-        [JsonProperty("CompanySealMark")]
+        [Newtonsoft.Json.JsonProperty("CompanySealMark")]
         public long? CompanySealMark{ get; set; }
 
         /// <summary>
         /// 全电类型的多页pdf票据中，支持输出票面页码：当前第几页，一共第几页。
         /// </summary>
-        [JsonProperty("InvoicePageIndex")]
+        [Newtonsoft.Json.JsonProperty("InvoicePageIndex")]
         public string InvoicePageIndex{ get; set; }
 
 

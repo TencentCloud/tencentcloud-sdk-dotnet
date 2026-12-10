@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomerGatewaysRequest : AbstractModel
+    public class DescribeCustomerGatewaysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对端网关ID，例如：bmcgw-2wqq41m9。每次请求的实例的上限为100。参数不支持同时指定CustomerGatewayIds和Filters。
         /// </summary>
-        [JsonProperty("CustomerGatewayIds")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayIds")]
         public string[] CustomerGatewayIds{ get; set; }
 
         /// <summary>
@@ -37,31 +35,31 @@ namespace TencentCloud.Bmvpc.V20180625.Models
         /// <li>customergateway-id - String - （过滤条件）对端网关唯一ID。</li>
         /// <li>zone - String - （过滤条件）对端所在可用区，形如：ap-guangzhou-2。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。关于Offset的更进一步介绍请参考 API 简介中的相关小节。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 排序字段, 支持"CreateTime"排序
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序方向, “asc”、“desc”
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
 

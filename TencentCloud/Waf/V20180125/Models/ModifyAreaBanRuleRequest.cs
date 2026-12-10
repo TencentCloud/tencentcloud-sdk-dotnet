@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAreaBanRuleRequest : AbstractModel
+    public class ModifyAreaBanRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要修改的域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 需要新增的封禁地域
         /// </summary>
-        [JsonProperty("Areas")]
+        [Newtonsoft.Json.JsonProperty("Areas")]
         public Area[] Areas{ get; set; }
 
         /// <summary>
         /// 规则执行的方式，TimedJob为定时执行，CronJob为周期执行
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public string JobType{ get; set; }
 
         /// <summary>
         /// 定时任务配置
         /// </summary>
-        [JsonProperty("JobDateTime")]
+        [Newtonsoft.Json.JsonProperty("JobDateTime")]
         public JobDateTime JobDateTime{ get; set; }
 
         /// <summary>
         /// 地域信息的语言，支持cn、en，默认为中文cn
         /// </summary>
-        [JsonProperty("Lang")]
+        [Newtonsoft.Json.JsonProperty("Lang")]
         public string Lang{ get; set; }
 
 

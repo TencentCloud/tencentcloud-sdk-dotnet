@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IsolateSubscribeRequest : AbstractModel
+    public class IsolateSubscribeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订阅实例ID
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
 

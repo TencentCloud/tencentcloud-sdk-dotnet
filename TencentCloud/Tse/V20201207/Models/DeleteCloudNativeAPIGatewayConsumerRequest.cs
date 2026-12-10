@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudNativeAPIGatewayConsumerRequest : AbstractModel
+    public class DeleteCloudNativeAPIGatewayConsumerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关实例id
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 消费者ID
         /// </summary>
-        [JsonProperty("ConsumerId")]
+        [Newtonsoft.Json.JsonProperty("ConsumerId")]
         public string ConsumerId{ get; set; }
 
         /// <summary>
         /// <p>调用业务来源，可选 Legacy 或 CustomOrganization；省略或空串按 Legacy。Legacy 保持原行为，CustomOrganization 用于自定义组织架构。该字段不替代鉴权，不改变资源归属，不覆盖 RequestSource。来源保存在操作记录请求内容中。</p>
         /// </summary>
-        [JsonProperty("OperationSource")]
+        [Newtonsoft.Json.JsonProperty("OperationSource")]
         public string OperationSource{ get; set; }
 
 

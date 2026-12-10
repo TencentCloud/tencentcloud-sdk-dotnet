@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestLocalTaskRequest : AbstractModel
+    public class RequestLocalTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client Id
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
 

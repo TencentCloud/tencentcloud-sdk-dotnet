@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlAIConversationRequest : AbstractModel
+    public class ControlAIConversationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务唯一标识
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 控制命令，目前支持命令如下：- ServerPushText，服务端发送文本给AI机器人，AI机器人会播报该文本. - InvokeLLM，服务端发送文本给大模型，触发对话
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 服务端发送播报文本命令，当Command为ServerPushText时必填
         /// </summary>
-        [JsonProperty("ServerPushText")]
+        [Newtonsoft.Json.JsonProperty("ServerPushText")]
         public ServerPushText ServerPushText{ get; set; }
 
         /// <summary>
         /// 服务端发送命令主动请求大模型,当Command为InvokeLLM时会把content请求到大模型,头部增加X-Invoke-LLM="1"
         /// </summary>
-        [JsonProperty("InvokeLLM")]
+        [Newtonsoft.Json.JsonProperty("InvokeLLM")]
         public InvokeLLM InvokeLLM{ get; set; }
 
 

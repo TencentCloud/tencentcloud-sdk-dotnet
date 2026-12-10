@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDeviceCertificateRequest : AbstractModel
+    public class DeleteDeviceCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>设备证书ID号</p>
         /// </summary>
-        [JsonProperty("DeviceCertificateSn")]
+        [Newtonsoft.Json.JsonProperty("DeviceCertificateSn")]
         public string DeviceCertificateSn{ get; set; }
 
 

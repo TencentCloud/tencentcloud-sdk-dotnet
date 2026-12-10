@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulScanInfoResponse : AbstractModel
+    public class DescribeVulScanInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本次扫描的本地镜像总数
         /// </summary>
-        [JsonProperty("LocalImageScanCount")]
+        [Newtonsoft.Json.JsonProperty("LocalImageScanCount")]
         public long? LocalImageScanCount{ get; set; }
 
         /// <summary>
         /// 忽略的漏洞数量
         /// </summary>
-        [JsonProperty("IgnoreVulCount")]
+        [Newtonsoft.Json.JsonProperty("IgnoreVulCount")]
         public long? IgnoreVulCount{ get; set; }
 
         /// <summary>
         /// 漏洞扫描的开始时间
         /// </summary>
-        [JsonProperty("ScanStartTime")]
+        [Newtonsoft.Json.JsonProperty("ScanStartTime")]
         public string ScanStartTime{ get; set; }
 
         /// <summary>
         /// 漏洞扫描的结束时间
         /// </summary>
-        [JsonProperty("ScanEndTime")]
+        [Newtonsoft.Json.JsonProperty("ScanEndTime")]
         public string ScanEndTime{ get; set; }
 
         /// <summary>
         /// 发现风险镜像数量
         /// </summary>
-        [JsonProperty("FoundRiskImageCount")]
+        [Newtonsoft.Json.JsonProperty("FoundRiskImageCount")]
         public long? FoundRiskImageCount{ get; set; }
 
         /// <summary>
         /// 本地发现漏洞数量
         /// </summary>
-        [JsonProperty("FoundVulCount")]
+        [Newtonsoft.Json.JsonProperty("FoundVulCount")]
         public long? FoundVulCount{ get; set; }
 
         /// <summary>
         /// 扫描进度
         /// </summary>
-        [JsonProperty("ScanProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanProgress")]
         public float? ScanProgress{ get; set; }
 
         /// <summary>
         /// 本次扫描的仓库镜像总数
         /// </summary>
-        [JsonProperty("RegistryImageScanCount")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageScanCount")]
         public long? RegistryImageScanCount{ get; set; }
 
         /// <summary>
         /// 本地镜像最近一次的漏洞任务扫描ID
         /// </summary>
-        [JsonProperty("LocalTaskID")]
+        [Newtonsoft.Json.JsonProperty("LocalTaskID")]
         public long? LocalTaskID{ get; set; }
 
         /// <summary>
         /// 扫描状态:NOT_SCAN:未扫描，SCANNING:扫描中,SCANNED:完成，CANCELED：扫描停止
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 剩余时间，秒
         /// </summary>
-        [JsonProperty("RemainingTime")]
+        [Newtonsoft.Json.JsonProperty("RemainingTime")]
         public float? RemainingTime{ get; set; }
 
         /// <summary>
         /// 仓库镜像最近一次的漏洞任务扫描ID
         /// </summary>
-        [JsonProperty("RegistryTaskID")]
+        [Newtonsoft.Json.JsonProperty("RegistryTaskID")]
         public long? RegistryTaskID{ get; set; }
 
         /// <summary>
         /// 仓库发现漏洞数量
         /// </summary>
-        [JsonProperty("RegistryFoundVulCount")]
+        [Newtonsoft.Json.JsonProperty("RegistryFoundVulCount")]
         public long? RegistryFoundVulCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

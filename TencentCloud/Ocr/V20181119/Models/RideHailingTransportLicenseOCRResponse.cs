@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RideHailingTransportLicenseOCRResponse : AbstractModel
+    public class RideHailingTransportLicenseOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 交运管许可字号。
         /// </summary>
-        [JsonProperty("OperationLicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("OperationLicenseNumber")]
         public string OperationLicenseNumber{ get; set; }
 
         /// <summary>
         /// 车辆所有人，对应网约车运输证字段：车辆所有人/车主名称/业户名称。
         /// </summary>
-        [JsonProperty("VehicleOwner")]
+        [Newtonsoft.Json.JsonProperty("VehicleOwner")]
         public string VehicleOwner{ get; set; }
 
         /// <summary>
         /// 车牌号码，对应网约车运输证字段：车牌号码/车辆号牌。
         /// </summary>
-        [JsonProperty("VehicleNumber")]
+        [Newtonsoft.Json.JsonProperty("VehicleNumber")]
         public string VehicleNumber{ get; set; }
 
         /// <summary>
         /// 有效起始日期。
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// 有效期截止时间，对应网约车运输证字段：有效期至/营运期限止。
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// 初始发证日期，对应网约车运输证字段：初始领证日期/发证日期。
         /// </summary>
-        [JsonProperty("ReleaseDate")]
+        [Newtonsoft.Json.JsonProperty("ReleaseDate")]
         public string ReleaseDate{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

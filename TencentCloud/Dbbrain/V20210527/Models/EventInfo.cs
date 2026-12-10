@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventInfo : AbstractModel
+    public class EventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件 ID 。
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// 诊断类型。包含以下值：内存利用率，CPU利用率，磁盘空间利用率，复制，复制IO线程中断。
         /// </summary>
-        [JsonProperty("DiagType")]
+        [Newtonsoft.Json.JsonProperty("DiagType")]
         public string DiagType{ get; set; }
 
         /// <summary>
         /// 开始时间。格式: "yyyy-MM-dd'T'HH:mm:ssXXX"
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间。格式: "yyyy-MM-dd'T'HH:mm:ssXXX"
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 概要。
         /// </summary>
-        [JsonProperty("Outline")]
+        [Newtonsoft.Json.JsonProperty("Outline")]
         public string Outline{ get; set; }
 
         /// <summary>
         /// 严重程度。严重程度分为5级，按影响程度从高至低分别为：1：致命，2：严重，3：告警，4：提示，5：健康。
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public long? Severity{ get; set; }
 
         /// <summary>
         /// 扣分。
         /// </summary>
-        [JsonProperty("ScoreLost")]
+        [Newtonsoft.Json.JsonProperty("ScoreLost")]
         public long? ScoreLost{ get; set; }
 
         /// <summary>
         /// 保留字段。
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 告警数目。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

@@ -17,276 +17,274 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjectiveEvaluation : AbstractModel
+    public class ObjectiveEvaluation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 评测名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 进度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// 状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         ///  失败原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 计费与资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 计费与资源 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// 计费与资源 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public ResourceInfo Resources{ get; set; }
 
         /// <summary>
         /// 资源类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 资源组名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// 错误码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailureCode")]
+        [Newtonsoft.Json.JsonProperty("FailureCode")]
         public string FailureCode{ get; set; }
 
         /// <summary>
         /// 计费信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BillingInfo")]
+        [Newtonsoft.Json.JsonProperty("BillingInfo")]
         public string BillingInfo{ get; set; }
 
         /// <summary>
         /// 计费状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BusinessStatus")]
+        [Newtonsoft.Json.JsonProperty("BusinessStatus")]
         public string BusinessStatus{ get; set; }
 
         /// <summary>
         /// 评测的模型列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Models")]
+        [Newtonsoft.Json.JsonProperty("Models")]
         public EvalModel[] Models{ get; set; }
 
         /// <summary>
         /// 评测集
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Datasets")]
+        [Newtonsoft.Json.JsonProperty("Datasets")]
         public SimpleCFSConfig[] Datasets{ get; set; }
 
         /// <summary>
         /// 评测的开源数据集
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EvaluationSuites")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSuites")]
         public string[] EvaluationSuites{ get; set; }
 
         /// <summary>
         /// 标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 资源组类型
         /// </summary>
-        [JsonProperty("ResourceGroupSWType")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupSWType")]
         public string ResourceGroupSWType{ get; set; }
 
         /// <summary>
         /// 已运行时长（秒）
         /// </summary>
-        [JsonProperty("DurationInSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationInSeconds")]
         public long? DurationInSeconds{ get; set; }
 
         /// <summary>
         /// 部署类型
         /// </summary>
-        [JsonProperty("DeployType")]
+        [Newtonsoft.Json.JsonProperty("DeployType")]
         public string DeployType{ get; set; }
 
         /// <summary>
         /// 单副本下的实例数，仅在部署类型为DIST时生效，默认1
         /// </summary>
-        [JsonProperty("InstancePerReplicas")]
+        [Newtonsoft.Json.JsonProperty("InstancePerReplicas")]
         public long? InstancePerReplicas{ get; set; }
 
         /// <summary>
         /// Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// SubUin
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// SubUinName
         /// </summary>
-        [JsonProperty("SubUinName")]
+        [Newtonsoft.Json.JsonProperty("SubUinName")]
         public string SubUinName{ get; set; }
 
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 评测进度详情
         /// </summary>
-        [JsonProperty("Events")]
+        [Newtonsoft.Json.JsonProperty("Events")]
         public ObjevalEvent[] Events{ get; set; }
 
         /// <summary>
         /// 后付费资源信息
         /// </summary>
-        [JsonProperty("InstanceTypeAlias")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeAlias")]
         public string InstanceTypeAlias{ get; set; }
 
         /// <summary>
         /// TRAIN
         /// </summary>
-        [JsonProperty("CreateSource")]
+        [Newtonsoft.Json.JsonProperty("CreateSource")]
         public string CreateSource{ get; set; }
 
         /// <summary>
         /// 评测进度
         /// </summary>
-        [JsonProperty("JudgingProgress")]
+        [Newtonsoft.Json.JsonProperty("JudgingProgress")]
         public float? JudgingProgress{ get; set; }
 
         /// <summary>
         /// 模型第一个评测集完成的时间
         /// </summary>
-        [JsonProperty("FirstCompletionTime")]
+        [Newtonsoft.Json.JsonProperty("FirstCompletionTime")]
         public string FirstCompletionTime{ get; set; }
 
         /// <summary>
         /// 评测模式
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 评测脚本资源
         /// </summary>
-        [JsonProperty("JobResource")]
+        [Newtonsoft.Json.JsonProperty("JobResource")]
         public EvaluationResource JobResource{ get; set; }
 
         /// <summary>
         /// 评测模板，当 Mode == EVALUATION_TEMPLATE 时返回
         /// </summary>
-        [JsonProperty("EvaluationTemplate")]
+        [Newtonsoft.Json.JsonProperty("EvaluationTemplate")]
         public EvaluationTemplate EvaluationTemplate{ get; set; }
 
         /// <summary>
         /// 逻辑任务 ID；CAM / 标签资源 ID，规则与 TaskId 一致
         /// </summary>
-        [JsonProperty("MainTaskId")]
+        [Newtonsoft.Json.JsonProperty("MainTaskId")]
         public string MainTaskId{ get; set; }
 
         /// <summary>
         /// 逻辑任务内的执行序号，从 1 开始
         /// </summary>
-        [JsonProperty("ExecutionSeq")]
+        [Newtonsoft.Json.JsonProperty("ExecutionSeq")]
         public long? ExecutionSeq{ get; set; }
 
         /// <summary>
         /// 本次 execution 进入终态的时间，RFC3339；未终态时为空
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 是否为该逻辑任务下最新 execution（冗余展示字段）
         /// </summary>
-        [JsonProperty("IsLatest")]
+        [Newtonsoft.Json.JsonProperty("IsLatest")]
         public bool? IsLatest{ get; set; }
 
         /// <summary>
         /// 同逻辑任务下全部 execution 摘要；仅当列表请求 DetailLevel 为 RECORD_BRIEF 时返回，按 ExecutionSeq 降序（最新在前）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionRecords")]
+        [Newtonsoft.Json.JsonProperty("ExecutionRecords")]
         public ExecutionRecord[] ExecutionRecords{ get; set; }
 
         /// <summary>
         /// <p>资源供应属性；SupplyType: TIDE 潮汐 / SPOT 竞价 / 空</p>
         /// </summary>
-        [JsonProperty("ResourceSupplyAttribute")]
+        [Newtonsoft.Json.JsonProperty("ResourceSupplyAttribute")]
         public ResourceSupplyAttribute ResourceSupplyAttribute{ get; set; }
 
         /// <summary>
         /// 资源所属工作空间 ID，默认空间为 "0"
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
 

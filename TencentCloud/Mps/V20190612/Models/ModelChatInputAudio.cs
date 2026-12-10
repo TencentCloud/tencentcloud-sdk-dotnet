@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelChatInputAudio : AbstractModel
+    public class ModelChatInputAudio : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>媒体文件输入</p>
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public ModelChatMediaInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// <p>音频格式</p>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
 

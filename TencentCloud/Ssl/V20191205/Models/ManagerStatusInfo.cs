@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagerStatusInfo : AbstractModel
+    public class ManagerStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审核类型，枚举值：ov,ev
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 审核状态，枚举值：pending,completed,invalid,submitted,expiring,expired
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 管理人预审核的域名列表
         /// </summary>
-        [JsonProperty("ManagerPreAuditDomains")]
+        [Newtonsoft.Json.JsonProperty("ManagerPreAuditDomains")]
         public ManagerPreAuditDomain[] ManagerPreAuditDomains{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskDetail : AbstractModel
+    public class TaskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 任务UUID
         /// </summary>
-        [JsonProperty("TaskUUID")]
+        [Newtonsoft.Json.JsonProperty("TaskUUID")]
         public string TaskUUID{ get; set; }
 
         /// <summary>
         /// 任务状态
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// 任务的状态信息
         /// </summary>
-        [JsonProperty("TaskMessage")]
+        [Newtonsoft.Json.JsonProperty("TaskMessage")]
         public string TaskMessage{ get; set; }
 
         /// <summary>
         /// 任务开始时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 任务结束时间
         /// </summary>
-        [JsonProperty("FinishedTime")]
+        [Newtonsoft.Json.JsonProperty("FinishedTime")]
         public string FinishedTime{ get; set; }
 
 

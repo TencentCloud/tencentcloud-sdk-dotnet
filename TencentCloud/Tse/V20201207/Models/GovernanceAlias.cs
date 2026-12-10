@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GovernanceAlias : AbstractModel
+    public class GovernanceAlias : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务别名
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 服务别名命名空间
         /// </summary>
-        [JsonProperty("AliasNamespace")]
+        [Newtonsoft.Json.JsonProperty("AliasNamespace")]
         public string AliasNamespace{ get; set; }
 
         /// <summary>
         /// 服务别名指向的服务名
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// 服务别名指向的服务命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 服务别名的描述信息
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 服务别名创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 服务别名修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 服务别名ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 该服务别名是否可以编辑
         /// </summary>
-        [JsonProperty("Editable")]
+        [Newtonsoft.Json.JsonProperty("Editable")]
         public bool? Editable{ get; set; }
 
         /// <summary>
         /// 元数据信息
         /// </summary>
-        [JsonProperty("Metadatas")]
+        [Newtonsoft.Json.JsonProperty("Metadatas")]
         public Metadata[] Metadatas{ get; set; }
 
 

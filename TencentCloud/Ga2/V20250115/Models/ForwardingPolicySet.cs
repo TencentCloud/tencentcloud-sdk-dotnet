@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForwardingPolicySet : AbstractModel
+    public class ForwardingPolicySet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全球加速实例ID。
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// 监听器ID。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 策略ID。
         /// </summary>
-        [JsonProperty("ForwardingPolicyId")]
+        [Newtonsoft.Json.JsonProperty("ForwardingPolicyId")]
         public string ForwardingPolicyId{ get; set; }
 
         /// <summary>
         /// 域名。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 是否为默认域名。
         /// </summary>
-        [JsonProperty("DefaultHostFlag")]
+        [Newtonsoft.Json.JsonProperty("DefaultHostFlag")]
         public bool? DefaultHostFlag{ get; set; }
 
 

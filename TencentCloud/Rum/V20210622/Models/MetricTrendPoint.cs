@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricTrendPoint : AbstractModel
+    public class MetricTrendPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>时间戳 Unix 毫秒</p>
         /// </summary>
-        [JsonProperty("Ts")]
+        [Newtonsoft.Json.JsonProperty("Ts")]
         public long? Ts{ get; set; }
 
         /// <summary>
         /// <p>该桶指标</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public FloatNameValue[] Metrics{ get; set; }
 
 

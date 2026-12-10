@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmAnalysisConfig : AbstractModel
+    public class AlarmAnalysisConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// Format：显示形式。value支持 1：每条日志一行；2：每条日志每个字段一行。
         /// Limit：最大日志条数。 value示例： 5。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// Format：显示形式。value支持 1：每条日志一行；2：每条日志每个字段一行。
         /// Limit：最大日志条数。 value示例： 5。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

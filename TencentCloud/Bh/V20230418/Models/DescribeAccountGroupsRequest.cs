@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountGroupsRequest : AbstractModel
+    public class DescribeAccountGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否递归查询，0为不递归，1为递归
         /// </summary>
-        [JsonProperty("DeepIn")]
+        [Newtonsoft.Json.JsonProperty("DeepIn")]
         public long? DeepIn{ get; set; }
 
         /// <summary>
         /// 父账号组ID, 默认0,查询根账号组下所有分组 
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public long? ParentId{ get; set; }
 
         /// <summary>
         /// 账号组名称，模糊查询
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 分页查询，每页条数
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 获取第几页的数据
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
 

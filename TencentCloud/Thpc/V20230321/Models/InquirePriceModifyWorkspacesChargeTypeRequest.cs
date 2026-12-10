@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceModifyWorkspacesChargeTypeRequest : AbstractModel
+    public class InquirePriceModifyWorkspacesChargeTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间 ID 列表。每次请求的工作空间计费模式必须一致。</p>
         /// </summary>
-        [JsonProperty("SpaceIds")]
+        [Newtonsoft.Json.JsonProperty("SpaceIds")]
         public string[] SpaceIds{ get; set; }
 
         /// <summary>
         /// <p>转换的目标计费模式。当前仅支持 PREPAID（按量计费转包年包月）。</p>
         /// </summary>
-        [JsonProperty("SpaceChargeType")]
+        [Newtonsoft.Json.JsonProperty("SpaceChargeType")]
         public string SpaceChargeType{ get; set; }
 
         /// <summary>
         /// <p>是否只进行参数和资源预检。true：不发起询价、组单或正式下单；false：执行对应操作。默认为 false。</p>
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// <p>预付费参数。Period 和 RenewFlag 均为可选字段；未传入时后端使用默认值 Period=1、RenewFlag=NOTIFY_AND_MANUAL_RENEW。</p>
         /// </summary>
-        [JsonProperty("SpaceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("SpaceChargePrepaid")]
         public SpaceChargePrepaid SpaceChargePrepaid{ get; set; }
 
 

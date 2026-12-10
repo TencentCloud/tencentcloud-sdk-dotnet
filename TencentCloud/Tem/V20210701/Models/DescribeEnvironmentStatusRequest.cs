@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEnvironmentStatusRequest : AbstractModel
+    public class DescribeEnvironmentStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间id
         /// </summary>
-        [JsonProperty("EnvironmentIds")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentIds")]
         public string[] EnvironmentIds{ get; set; }
 
         /// <summary>
         /// 来源Channel
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
 

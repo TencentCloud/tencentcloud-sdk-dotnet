@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCredentialStateRequest : AbstractModel
+    public class GetCredentialStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 凭证唯一Id
         /// </summary>
-        [JsonProperty("CredentialId")]
+        [Newtonsoft.Json.JsonProperty("CredentialId")]
         public string CredentialId{ get; set; }
 
         /// <summary>
         /// 用户应用Id
         /// </summary>
-        [JsonProperty("DAPId")]
+        [Newtonsoft.Json.JsonProperty("DAPId")]
         public ulong? DAPId{ get; set; }
 
 

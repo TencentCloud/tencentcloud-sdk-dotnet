@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTaskLineageRequest : AbstractModel
+    public class DeleteTaskLineageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务信息
         /// </summary>
-        [JsonProperty("Task")]
+        [Newtonsoft.Json.JsonProperty("Task")]
         public LineageTask Task{ get; set; }
 
         /// <summary>
         /// wedata内部任务默认SQL
         /// </summary>
-        [JsonProperty("ChannelType")]
+        [Newtonsoft.Json.JsonProperty("ChannelType")]
         public string ChannelType{ get; set; }
 
 

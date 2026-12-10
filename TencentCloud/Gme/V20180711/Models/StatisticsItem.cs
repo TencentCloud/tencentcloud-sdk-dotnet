@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatisticsItem : AbstractModel
+    public class StatisticsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日期，格式为年-月-日，如2018-07-13
         /// </summary>
-        [JsonProperty("StatDate")]
+        [Newtonsoft.Json.JsonProperty("StatDate")]
         public string StatDate{ get; set; }
 
         /// <summary>
         /// 统计值
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public ulong? Data{ get; set; }
 
 

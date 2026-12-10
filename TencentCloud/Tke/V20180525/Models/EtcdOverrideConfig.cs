@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EtcdOverrideConfig : AbstractModel
+    public class EtcdOverrideConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// k8s资源，支持核心资源，控制类资源，配置及敏感资源
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public string[] Resources{ get; set; }
 
 

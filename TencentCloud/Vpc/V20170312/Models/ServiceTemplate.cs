@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceTemplate : AbstractModel
+    public class ServiceTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协议端口实例ID，例如：ppm-f5n1f8da。
         /// </summary>
-        [JsonProperty("ServiceTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateId")]
         public string ServiceTemplateId{ get; set; }
 
         /// <summary>
         /// 模板名称。
         /// </summary>
-        [JsonProperty("ServiceTemplateName")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateName")]
         public string ServiceTemplateName{ get; set; }
 
         /// <summary>
         /// 协议端口信息。
         /// </summary>
-        [JsonProperty("ServiceSet")]
+        [Newtonsoft.Json.JsonProperty("ServiceSet")]
         public string[] ServiceSet{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 最后更新时间。
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// 带备注的协议端口信息。
         /// </summary>
-        [JsonProperty("ServiceExtraSet")]
+        [Newtonsoft.Json.JsonProperty("ServiceExtraSet")]
         public ServicesInfo[] ServiceExtraSet{ get; set; }
 
         /// <summary>
         /// 标签键值对。	
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

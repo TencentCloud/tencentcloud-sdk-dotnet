@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobSubmitInfoResponse : AbstractModel
+    public class DescribeJobSubmitInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作业ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 作业名称
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// 作业描述
         /// </summary>
-        [JsonProperty("JobDescription")]
+        [Newtonsoft.Json.JsonProperty("JobDescription")]
         public string JobDescription{ get; set; }
 
         /// <summary>
         /// 作业优先级，任务（Task）和任务实例（TaskInstance）会继承作业优先级
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 任务信息
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public Task[] Tasks{ get; set; }
 
         /// <summary>
         /// 依赖信息
         /// </summary>
-        [JsonProperty("Dependences")]
+        [Newtonsoft.Json.JsonProperty("Dependences")]
         public Dependence[] Dependences{ get; set; }
 
         /// <summary>
         /// 作业绑定的标签列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

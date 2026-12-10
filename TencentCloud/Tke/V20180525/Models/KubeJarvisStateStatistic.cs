@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KubeJarvisStateStatistic : AbstractModel
+    public class KubeJarvisStateStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,13 +30,13 @@ namespace TencentCloud.Tke.V20180525.Models
         /// good：健康
         /// failed：诊断流程异常
         /// </summary>
-        [JsonProperty("HealthyLevel")]
+        [Newtonsoft.Json.JsonProperty("HealthyLevel")]
         public string HealthyLevel{ get; set; }
 
         /// <summary>
         /// 诊断结果的统计
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

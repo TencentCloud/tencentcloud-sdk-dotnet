@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Ams.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MoanResult : AbstractModel
+    public class MoanResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 固定取值为Moan（呻吟/娇喘），如音频中无复杂类型「MoanResult」的返回则代表该音频中无呻吟/娇喘相关违规内容；
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 机器判断当前分类的置信度，取值范围：0~100。分数越高，表示越有可能属于当前分类。
         /// （如：Moan 99，则该样本属于呻吟/娇喘的置信度非常高。）
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 建议您拿到判断结果后的执行操作。
         /// 建议值，Block：建议屏蔽，Review：建议复审，Pass：建议通过
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 违规事件开始时间，单位为秒（s）；
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public float? StartTime{ get; set; }
 
         /// <summary>
         /// 违规事件结束时间，单位为秒（s）；
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public float? EndTime{ get; set; }
 
         /// <summary>
         /// 该字段用于返回当前标签（Lable）下的二级标签。
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
 

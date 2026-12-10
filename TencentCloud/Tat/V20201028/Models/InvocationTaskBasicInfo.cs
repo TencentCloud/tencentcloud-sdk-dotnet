@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvocationTaskBasicInfo : AbstractModel
+    public class InvocationTaskBasicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行任务ID。
         /// </summary>
-        [JsonProperty("InvocationTaskId")]
+        [Newtonsoft.Json.JsonProperty("InvocationTaskId")]
         public string InvocationTaskId{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - CANCELLED：已取消（命令启动前就被取消）
         /// - TERMINATED：已中止（命令执行期间被取消）
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessInstanceInfo : AbstractModel
+    public class AccessInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例类型VPC or DIRECTCONNECT等类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 实例所在地域
         /// </summary>
-        [JsonProperty("InstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
         public string InstanceRegion{ get; set; }
 
         /// <summary>
         /// 接入防火墙的网段模式：0-不接入，1-接入实例关联的所有网段，2-接入用户自定义的网段
         /// </summary>
-        [JsonProperty("AccessCidrMode")]
+        [Newtonsoft.Json.JsonProperty("AccessCidrMode")]
         public long? AccessCidrMode{ get; set; }
 
         /// <summary>
         /// 接入防火墙的网段列表
         /// </summary>
-        [JsonProperty("AccessCidrList")]
+        [Newtonsoft.Json.JsonProperty("AccessCidrList")]
         public string[] AccessCidrList{ get; set; }
 
 

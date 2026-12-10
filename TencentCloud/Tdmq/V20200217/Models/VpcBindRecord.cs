@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcBindRecord : AbstractModel
+    public class VpcBindRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 租户Vpc Id
         /// </summary>
-        [JsonProperty("UniqueVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqueVpcId")]
         public string UniqueVpcId{ get; set; }
 
         /// <summary>
         /// 租户Vpc子网Id
         /// </summary>
-        [JsonProperty("UniqueSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqueSubnetId")]
         public string UniqueSubnetId{ get; set; }
 
         /// <summary>
         /// 路由Id
         /// </summary>
-        [JsonProperty("RouterId")]
+        [Newtonsoft.Json.JsonProperty("RouterId")]
         public string RouterId{ get; set; }
 
         /// <summary>
         /// Vpc的Id
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Vpc的Port
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 说明，128个字符以内
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

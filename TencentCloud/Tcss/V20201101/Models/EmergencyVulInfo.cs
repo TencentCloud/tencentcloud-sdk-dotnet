@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmergencyVulInfo : AbstractModel
+    public class EmergencyVulInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 漏洞标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// CVSS V3分数
         /// </summary>
-        [JsonProperty("CVSSV3Score")]
+        [Newtonsoft.Json.JsonProperty("CVSSV3Score")]
         public float? CVSSV3Score{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// CVE编号
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
         /// 漏洞类型
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 漏洞披露时间
         /// </summary>
-        [JsonProperty("SubmitTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitTime")]
         public string SubmitTime{ get; set; }
 
         /// <summary>
         /// 最近发现时间
         /// </summary>
-        [JsonProperty("LatestFoundTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFoundTime")]
         public string LatestFoundTime{ get; set; }
 
         /// <summary>
         /// 应急漏洞风险情况：NOT_SCAN：未扫描，SCANNING：扫描中，SCANNED_NOT_RISK：已扫描，暂未风险 ，SCANNED_RISK：已扫描存在风险
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 漏洞ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 漏洞PocID
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
         /// <summary>
         /// 防御状态，NO_DEFENDED:未防御，DEFENDED:已防御
         /// </summary>
-        [JsonProperty("DefenceStatus")]
+        [Newtonsoft.Json.JsonProperty("DefenceStatus")]
         public string DefenceStatus{ get; set; }
 
         /// <summary>
         /// 漏洞防御主机范围: MANUAL:自选主机节点，ALL:全部
         /// </summary>
-        [JsonProperty("DefenceScope")]
+        [Newtonsoft.Json.JsonProperty("DefenceScope")]
         public string DefenceScope{ get; set; }
 
         /// <summary>
         /// 漏洞防御主机数量
         /// </summary>
-        [JsonProperty("DefenceHostCount")]
+        [Newtonsoft.Json.JsonProperty("DefenceHostCount")]
         public long? DefenceHostCount{ get; set; }
 
         /// <summary>
         /// 已防御攻击次数
         /// </summary>
-        [JsonProperty("DefendedCount")]
+        [Newtonsoft.Json.JsonProperty("DefendedCount")]
         public long? DefendedCount{ get; set; }
 
 

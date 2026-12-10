@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTemplateMemberRequest : AbstractModel
+    public class ModifyTemplateMemberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数模板实例ID，支持IP地址、协议端口、IP地址组、协议端口组四种参数模板的实例ID。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 需要修改的参数模板成员信息，支持IP地址、协议端口、IP地址组、协议端口组四种类型，类型需要与TemplateId参数类型一致，修改顺序与TemplateMember参数顺序一一对应，入参长度需要与TemplateMember参数保持一致。
         /// </summary>
-        [JsonProperty("OriginalTemplateMember")]
+        [Newtonsoft.Json.JsonProperty("OriginalTemplateMember")]
         public MemberInfo[] OriginalTemplateMember{ get; set; }
 
         /// <summary>
         /// 新的参数模板成员信息，支持IP地址、协议端口、IP地址组、协议端口组四种类型，类型需要与TemplateId参数类型一致，修改顺序与OriginalTemplateMember参数顺序一一对应，入参长度需要与OriginalTemplateMember参数保持一致。
         /// </summary>
-        [JsonProperty("TemplateMember")]
+        [Newtonsoft.Json.JsonProperty("TemplateMember")]
         public MemberInfo[] TemplateMember{ get; set; }
 
 

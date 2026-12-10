@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourcePackageSaleSpecRequest : AbstractModel
+    public class DescribeResourcePackageSaleSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 资源包使用地域
         /// china-中国内地通用，overseas-港澳台及海外通用
         /// </summary>
-        [JsonProperty("PackageRegion")]
+        [Newtonsoft.Json.JsonProperty("PackageRegion")]
         public string PackageRegion{ get; set; }
 
         /// <summary>
@@ -42,19 +40,19 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// CCU-计算资源包
         /// DISK-存储资源包
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

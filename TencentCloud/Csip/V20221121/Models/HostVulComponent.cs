@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostVulComponent : AbstractModel
+    public class HostVulComponent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主机简要信息</p>
         /// </summary>
-        [JsonProperty("HostInfo")]
+        [Newtonsoft.Json.JsonProperty("HostInfo")]
         public HostBriefInfo HostInfo{ get; set; }
 
         /// <summary>
         /// <p>受影响组件版本</p>
         /// </summary>
-        [JsonProperty("EffectVersion")]
+        [Newtonsoft.Json.JsonProperty("EffectVersion")]
         public string EffectVersion{ get; set; }
 
         /// <summary>
         /// <p>组件在主机上的安装路径</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>关联进程 ID</p>
         /// </summary>
-        [JsonProperty("ProcessID")]
+        [Newtonsoft.Json.JsonProperty("ProcessID")]
         public string ProcessID{ get; set; }
 
         /// <summary>
         /// <p>修复命令（仅展示）</p>
         /// </summary>
-        [JsonProperty("FixCommand")]
+        [Newtonsoft.Json.JsonProperty("FixCommand")]
         public string FixCommand{ get; set; }
 
         /// <summary>
         /// <p>组件名字</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

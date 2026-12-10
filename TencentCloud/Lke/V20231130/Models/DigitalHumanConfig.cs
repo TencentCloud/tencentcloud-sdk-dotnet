@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DigitalHumanConfig : AbstractModel
+    public class DigitalHumanConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数智人资产key
         /// </summary>
-        [JsonProperty("AssetKey")]
+        [Newtonsoft.Json.JsonProperty("AssetKey")]
         public string AssetKey{ get; set; }
 
         /// <summary>
         /// 数智人名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 图像
         /// </summary>
-        [JsonProperty("Avatar")]
+        [Newtonsoft.Json.JsonProperty("Avatar")]
         public string Avatar{ get; set; }
 
         /// <summary>
         /// 预览图
         /// </summary>
-        [JsonProperty("PreviewUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewUrl")]
         public string PreviewUrl{ get; set; }
 
 

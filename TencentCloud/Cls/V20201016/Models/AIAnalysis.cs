@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIAnalysis : AbstractModel
+    public class AIAnalysis : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启告警AI诊断</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>是否显示诊断过程</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("HideProcess")]
+        [Newtonsoft.Json.JsonProperty("HideProcess")]
         public bool? HideProcess{ get; set; }
 
         /// <summary>
         /// <p>AI诊断告警时给AI的提示词</p><p>参数格式：请详细诊断根因</p>
         /// </summary>
-        [JsonProperty("UserPrompt")]
+        [Newtonsoft.Json.JsonProperty("UserPrompt")]
         public string UserPrompt{ get; set; }
 
         /// <summary>
         /// <p>AI 分析的数据范围</p>
         /// </summary>
-        [JsonProperty("AnalysisDataScope")]
+        [Newtonsoft.Json.JsonProperty("AnalysisDataScope")]
         public AIAnalysisDataScope[] AnalysisDataScope{ get; set; }
 
 

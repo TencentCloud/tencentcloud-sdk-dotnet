@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Exame : AbstractModel
+    public class Exame : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结论段落
         /// </summary>
-        [JsonProperty("OverView")]
+        [Newtonsoft.Json.JsonProperty("OverView")]
         public ResultInfo[] OverView{ get; set; }
 
         /// <summary>
         /// 异常与建议段落
         /// </summary>
-        [JsonProperty("Abnormality")]
+        [Newtonsoft.Json.JsonProperty("Abnormality")]
         public ResultInfo[] Abnormality{ get; set; }
 
 

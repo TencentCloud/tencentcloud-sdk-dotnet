@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaasPackageListRequest : AbstractModel
+    public class DescribeBaasPackageListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// tcb产品套餐ID，不填拉取全量package信息。
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 套餐归属方，填写后只返回对应的套餐 包含miniapp与qcloud两种 默认为miniapp
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 套餐归属环境渠道
         /// </summary>
-        [JsonProperty("EnvChannel")]
+        [Newtonsoft.Json.JsonProperty("EnvChannel")]
         public string EnvChannel{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// 2）modify变配
         /// 3）renew续费
         /// </summary>
-        [JsonProperty("TargetAction")]
+        [Newtonsoft.Json.JsonProperty("TargetAction")]
         public string TargetAction{ get; set; }
 
         /// <summary>
@@ -63,19 +61,19 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// 流量型flux
         /// 容量型capactiy
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 类型分组过滤。默认为["default"]
         /// </summary>
-        [JsonProperty("PackageTypeList")]
+        [Newtonsoft.Json.JsonProperty("PackageTypeList")]
         public string[] PackageTypeList{ get; set; }
 
         /// <summary>
         /// 付费渠道，与回包billTags中的计费参数相关，不填返回默认值。
         /// </summary>
-        [JsonProperty("PaymentChannel")]
+        [Newtonsoft.Json.JsonProperty("PaymentChannel")]
         public string PaymentChannel{ get; set; }
 
 

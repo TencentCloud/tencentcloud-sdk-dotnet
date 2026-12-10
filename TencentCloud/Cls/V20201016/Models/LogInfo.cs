@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogInfo : AbstractModel
+    public class LogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志时间，单位ms</p>
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public long? Time{ get; set; }
 
         /// <summary>
         /// <p>日志主题ID</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>日志主题名称</p>
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// <p>日志来源IP</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>日志文件名称</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>日志上报请求包的ID</p>
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// <p>请求包内日志的ID</p>
         /// </summary>
-        [JsonProperty("PkgLogId")]
+        [Newtonsoft.Json.JsonProperty("PkgLogId")]
         public string PkgLogId{ get; set; }
 
         /// <summary>
         /// <p>符合检索条件的关键词，一般用于高亮显示。仅支持键值检索，不支持全文检索</p>
         /// </summary>
-        [JsonProperty("HighLights")]
+        [Newtonsoft.Json.JsonProperty("HighLights")]
         public HighLightItem[] HighLights{ get; set; }
 
         /// <summary>
         /// <p>日志内容的Json序列化字符串</p>
         /// </summary>
-        [JsonProperty("LogJson")]
+        [Newtonsoft.Json.JsonProperty("LogJson")]
         public string LogJson{ get; set; }
 
         /// <summary>
         /// <p>日志来源主机名称</p>
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// <p>原始日志(仅在日志创建索引异常时有值)</p>
         /// </summary>
-        [JsonProperty("RawLog")]
+        [Newtonsoft.Json.JsonProperty("RawLog")]
         public string RawLog{ get; set; }
 
         /// <summary>
         /// <p>日志创建索引异常原因(仅在日志创建索引异常时有值)</p>
         /// </summary>
-        [JsonProperty("IndexStatus")]
+        [Newtonsoft.Json.JsonProperty("IndexStatus")]
         public string IndexStatus{ get; set; }
 
         /// <summary>
         /// <p>日志时间，单位ns</p><p>单位：纳秒</p>
         /// </summary>
-        [JsonProperty("TimeNanos")]
+        [Newtonsoft.Json.JsonProperty("TimeNanos")]
         public long? TimeNanos{ get; set; }
 
 

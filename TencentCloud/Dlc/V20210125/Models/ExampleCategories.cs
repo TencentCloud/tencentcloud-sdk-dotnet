@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExampleCategories : AbstractModel
+    public class ExampleCategories : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分类名称</p>
         /// </summary>
-        [JsonProperty("Categories")]
+        [Newtonsoft.Json.JsonProperty("Categories")]
         public string Categories{ get; set; }
 
 

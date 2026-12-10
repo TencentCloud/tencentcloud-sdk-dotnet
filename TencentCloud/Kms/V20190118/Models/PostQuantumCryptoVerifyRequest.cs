@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PostQuantumCryptoVerifyRequest : AbstractModel
+    public class PostQuantumCryptoVerifyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 密钥的唯一标识
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 签名值，通过调用KMS PostQuantumCryptoSign签名接口生成
         /// </summary>
-        [JsonProperty("SignatureValue")]
+        [Newtonsoft.Json.JsonProperty("SignatureValue")]
         public string SignatureValue{ get; set; }
 
         /// <summary>
         /// Base64 编码的消息原文，消息原文的长度（Base64编码前的长度）不超过4096字节。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

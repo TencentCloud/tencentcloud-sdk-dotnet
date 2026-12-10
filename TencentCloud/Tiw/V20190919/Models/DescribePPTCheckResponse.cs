@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePPTCheckResponse : AbstractModel
+    public class DescribePPTCheckResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务的唯一标识Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// PPT文件是否正常
         /// </summary>
-        [JsonProperty("IsOK")]
+        [Newtonsoft.Json.JsonProperty("IsOK")]
         public bool? IsOK{ get; set; }
 
         /// <summary>
         /// 修复后的PPT URL，只有创建任务时参数AutoHandleUnsupportedElement=true，才返回此参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultUrl")]
+        [Newtonsoft.Json.JsonProperty("ResultUrl")]
         public string ResultUrl{ get; set; }
 
         /// <summary>
         /// 错误PPT页面列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Slides")]
+        [Newtonsoft.Json.JsonProperty("Slides")]
         public PPTErrSlide[] Slides{ get; set; }
 
         /// <summary>
         /// 任务的当前状态 - QUEUED: 正在排队等待 - PROCESSING: 执行中 - FINISHED: 执行完成	
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 当前进度,取值范围为0~100
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// 错误列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Errs")]
+        [Newtonsoft.Json.JsonProperty("Errs")]
         public PPTErr[] Errs{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

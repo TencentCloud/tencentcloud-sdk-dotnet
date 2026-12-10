@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OAuthSetting : AbstractModel
+    public class OAuthSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启OAuth认证
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// OAuth认证方式。
         /// </summary>
-        [JsonProperty("AuthMethod")]
+        [Newtonsoft.Json.JsonProperty("AuthMethod")]
         public string AuthMethod{ get; set; }
 
         /// <summary>
         /// OAuth认证客户端Id。
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// 获取OAuth认证授权码URL。
         /// </summary>
-        [JsonProperty("CodeUrl")]
+        [Newtonsoft.Json.JsonProperty("CodeUrl")]
         public string CodeUrl{ get; set; }
 
         /// <summary>
         /// 获取OAuth令牌URL。
         /// </summary>
-        [JsonProperty("TokenUrl")]
+        [Newtonsoft.Json.JsonProperty("TokenUrl")]
         public string TokenUrl{ get; set; }
 
         /// <summary>
         /// 获取OAuth用户信息URL。
         /// </summary>
-        [JsonProperty("UserInfoUrl")]
+        [Newtonsoft.Json.JsonProperty("UserInfoUrl")]
         public string UserInfoUrl{ get; set; }
 
         /// <summary>
         /// 使用Okta认证时指定范围。
         /// </summary>
-        [JsonProperty("Scopes")]
+        [Newtonsoft.Json.JsonProperty("Scopes")]
         public string[] Scopes{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWExactCacheConfig : AbstractModel
+    public class AIGWExactCacheConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>开启精确缓存</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>缓存超时时间</p>
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public long? TTL{ get; set; }
 
         /// <summary>
         /// <p>缓存策略</p>
         /// </summary>
-        [JsonProperty("CacheKeyStrategy")]
+        [Newtonsoft.Json.JsonProperty("CacheKeyStrategy")]
         public string CacheKeyStrategy{ get; set; }
 
         /// <summary>
         /// <p>缓存维度</p><p>枚举值：</p><ul><li>OnlyMessage： 仅消息</li><li>MessageWithTool： 消息和工具</li></ul>
         /// </summary>
-        [JsonProperty("CacheKeyDimension")]
+        [Newtonsoft.Json.JsonProperty("CacheKeyDimension")]
         public string CacheKeyDimension{ get; set; }
 
         /// <summary>
         /// <p>最大对话深度</p>
         /// </summary>
-        [JsonProperty("MaxChainDepth")]
+        [Newtonsoft.Json.JsonProperty("MaxChainDepth")]
         public long? MaxChainDepth{ get; set; }
 
         /// <summary>
         /// <p>redis配置</p>
         /// </summary>
-        [JsonProperty("RedisConfig")]
+        [Newtonsoft.Json.JsonProperty("RedisConfig")]
         public AIGWRedisConfig RedisConfig{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedObjectsItem : AbstractModel
+    public class AdvancedObjectsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对象类型,可能得值有：account,index,shardkey,schema
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public string ObjectType{ get; set; }
 
         /// <summary>
         /// 源端分块
         /// </summary>
-        [JsonProperty("SrcChunk")]
+        [Newtonsoft.Json.JsonProperty("SrcChunk")]
         public string SrcChunk{ get; set; }
 
         /// <summary>
         /// 目标端分块
         /// </summary>
-        [JsonProperty("DstChunk")]
+        [Newtonsoft.Json.JsonProperty("DstChunk")]
         public string DstChunk{ get; set; }
 
         /// <summary>
         /// 源端值
         /// </summary>
-        [JsonProperty("SrcItem")]
+        [Newtonsoft.Json.JsonProperty("SrcItem")]
         public string SrcItem{ get; set; }
 
         /// <summary>
         /// 目标端值
         /// </summary>
-        [JsonProperty("DstItem")]
+        [Newtonsoft.Json.JsonProperty("DstItem")]
         public string DstItem{ get; set; }
 
 

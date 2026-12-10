@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAsyncJobsRequest : AbstractModel
+    public class DescribeAsyncJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>请求ID列表</p>
         /// </summary>
-        [JsonProperty("RequestIds")]
+        [Newtonsoft.Json.JsonProperty("RequestIds")]
         public string[] RequestIds{ get; set; }
 
         /// <summary>
         /// <p>分页游标</p>
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// <p>本次查询最大数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
 

@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Concurrency : AbstractModel
+    public class Concurrency : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 多阶段配置数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Stages")]
+        [Newtonsoft.Json.JsonProperty("Stages")]
         public Stage[] Stages{ get; set; }
 
         /// <summary>
         /// 运行次数
         /// </summary>
-        [JsonProperty("IterationCount")]
+        [Newtonsoft.Json.JsonProperty("IterationCount")]
         public long? IterationCount{ get; set; }
 
         /// <summary>
         /// 最大RPS
         /// </summary>
-        [JsonProperty("MaxRequestsPerSecond")]
+        [Newtonsoft.Json.JsonProperty("MaxRequestsPerSecond")]
         public long? MaxRequestsPerSecond{ get; set; }
 
         /// <summary>
         /// 优雅终止任务的等待时间
         /// </summary>
-        [JsonProperty("GracefulStopSeconds")]
+        [Newtonsoft.Json.JsonProperty("GracefulStopSeconds")]
         public long? GracefulStopSeconds{ get; set; }
 
         /// <summary>
         /// 资源数
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public long? Resources{ get; set; }
 
         /// <summary>
         /// 压力模型
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
 

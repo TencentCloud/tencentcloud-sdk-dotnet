@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppAdvancedConf : AbstractModel
+    public class AppAdvancedConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启上下文改写</p>
         /// </summary>
-        [JsonProperty("EnableContextRewrite")]
+        [Newtonsoft.Json.JsonProperty("EnableContextRewrite")]
         public bool? EnableContextRewrite{ get; set; }
 
         /// <summary>
         /// <p>是否开启图文检索</p>
         /// </summary>
-        [JsonProperty("EnableImageTextRetrieval")]
+        [Newtonsoft.Json.JsonProperty("EnableImageTextRetrieval")]
         public bool? EnableImageTextRetrieval{ get; set; }
 
         /// <summary>
         /// <p>回复灵活度</p>
         /// </summary>
-        [JsonProperty("ReplyFlexibility")]
+        [Newtonsoft.Json.JsonProperty("ReplyFlexibility")]
         public ulong? ReplyFlexibility{ get; set; }
 
         /// <summary>
         /// <p>对话端自定义配置(所有模式共用,允许对话中动态修改配置)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DialogCustomConfig")]
+        [Newtonsoft.Json.JsonProperty("DialogCustomConfig")]
         public DialogCustomConfig DialogCustomConfig{ get; set; }
 
         /// <summary>
         /// <p>意图达成优先级</p>
         /// </summary>
-        [JsonProperty("IntentAchievement")]
+        [Newtonsoft.Json.JsonProperty("IntentAchievement")]
         public IntentAchievementInfo[] IntentAchievement{ get; set; }
 
 

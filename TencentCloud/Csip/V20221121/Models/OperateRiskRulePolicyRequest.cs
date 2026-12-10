@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperateRiskRulePolicyRequest : AbstractModel
+    public class OperateRiskRulePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 启用或者禁用
         /// </summary>
-        [JsonProperty("OperateType")]
+        [Newtonsoft.Json.JsonProperty("OperateType")]
         public string OperateType{ get; set; }
 
         /// <summary>
         /// 风险规则ID集合
         /// </summary>
-        [JsonProperty("RuleIDs")]
+        [Newtonsoft.Json.JsonProperty("RuleIDs")]
         public string[] RuleIDs{ get; set; }
 
         /// <summary>
         /// 是否选择全部
         /// </summary>
-        [JsonProperty("CheckAll")]
+        [Newtonsoft.Json.JsonProperty("CheckAll")]
         public bool? CheckAll{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// 用户AppID
         /// </summary>
-        [JsonProperty("UserAppID")]
+        [Newtonsoft.Json.JsonProperty("UserAppID")]
         public ulong? UserAppID{ get; set; }
 
 

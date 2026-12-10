@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLiveVideoListRequest : AbstractModel
+    public class DeleteLiveVideoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频ID 列表, 大小限制(100)
         /// </summary>
-        [JsonProperty("IntIDs")]
+        [Newtonsoft.Json.JsonProperty("IntIDs")]
         public ulong?[] IntIDs{ get; set; }
 
 

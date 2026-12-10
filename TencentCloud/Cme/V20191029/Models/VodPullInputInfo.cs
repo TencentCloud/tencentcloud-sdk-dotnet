@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VodPullInputInfo : AbstractModel
+    public class VodPullInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 点播输入拉流 URL 。
         /// </summary>
-        [JsonProperty("InputUrls")]
+        [Newtonsoft.Json.JsonProperty("InputUrls")]
         public string[] InputUrls{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>大于0 : 具体循环次数，次数和时间以先结束的为准。</li>
         /// 默认不循环。
         /// </summary>
-        [JsonProperty("LoopTimes")]
+        [Newtonsoft.Json.JsonProperty("LoopTimes")]
         public long? LoopTimes{ get; set; }
 
 

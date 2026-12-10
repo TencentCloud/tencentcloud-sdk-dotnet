@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanInfo : AbstractModel
+    public class ScanInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 进度
         /// </summary>
-        [JsonProperty("ScanPercent")]
+        [Newtonsoft.Json.JsonProperty("ScanPercent")]
         public float? ScanPercent{ get; set; }
 
         /// <summary>
         /// 扫描结果信息
         /// </summary>
-        [JsonProperty("ScanResultInfo")]
+        [Newtonsoft.Json.JsonProperty("ScanResultInfo")]
         public ScanResultInfo ScanResultInfo{ get; set; }
 
         /// <summary>
         /// 扫描状态 0扫描中 1完成  2未勾选自动扫描
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public long? ScanStatus{ get; set; }
 
         /// <summary>
         /// 预计完成时间
         /// </summary>
-        [JsonProperty("ScanTime")]
+        [Newtonsoft.Json.JsonProperty("ScanTime")]
         public string ScanTime{ get; set; }
 
 

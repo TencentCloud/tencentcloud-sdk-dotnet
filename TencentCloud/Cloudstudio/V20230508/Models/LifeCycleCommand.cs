@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cloudstudio.V20230508.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifeCycleCommand : AbstractModel
+    public class LifeCycleCommand : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指令描述
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 具体命令
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
 

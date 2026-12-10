@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAnalysisSpaceRsp : AbstractModel
+    public class DeleteAnalysisSpaceRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 已删除的分析空间唯一标识，与请求中的 AnalysisSpaceId 一致。
         /// </summary>
-        [JsonProperty("AnalysisSpaceId")]
+        [Newtonsoft.Json.JsonProperty("AnalysisSpaceId")]
         public string AnalysisSpaceId{ get; set; }
 
         /// <summary>
         /// 是否删除成功
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

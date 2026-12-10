@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyZoneCustomVariablesRequest : AbstractModel
+    public class ModifyZoneCustomVariablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>站点 ID。</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>站点级自定义变量列表。CustomVariable.Name 需要使用 user.zone. 作为前缀。变量按照数组顺序依次初始化，InitialValue 仅支持引用位于当前变量之前的变量，不支持引用当前变量自身或位于当前变量之后的变量。</p>
         /// </summary>
-        [JsonProperty("CustomVariables")]
+        [Newtonsoft.Json.JsonProperty("CustomVariables")]
         public CustomVariable[] CustomVariables{ get; set; }
 
         /// <summary>
         /// <p>站点级自定义变量运算规则。运算中支持引用已定义的站点级自定义变量。此列表当前只支持填写一项规则，多填无效。</p>
         /// </summary>
-        [JsonProperty("CustomVariableOperations")]
+        [Newtonsoft.Json.JsonProperty("CustomVariableOperations")]
         public CustomVariableOperation[] CustomVariableOperations{ get; set; }
 
 

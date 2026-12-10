@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthorizationInfo : AbstractModel
+    public class AuthorizationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 被授权者实体。
         /// </summary>
-        [JsonProperty("Authorizee")]
+        [Newtonsoft.Json.JsonProperty("Authorizee")]
         public Entity Authorizee{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>C：可复制，既可以使用该素材（将其添加到 Project），也可以将其复制到自己的媒资库中。</li>
         /// <li>W：可修改、删除媒资。</li>
         /// </summary>
-        [JsonProperty("PermissionSet")]
+        [Newtonsoft.Json.JsonProperty("PermissionSet")]
         public string[] PermissionSet{ get; set; }
 
 

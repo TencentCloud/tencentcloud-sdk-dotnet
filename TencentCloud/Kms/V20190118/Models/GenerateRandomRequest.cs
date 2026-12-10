@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateRandomRequest : AbstractModel
+    public class GenerateRandomRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生成的随机数的长度。最小值为1， 最大值为1024。
         /// </summary>
-        [JsonProperty("NumberOfBytes")]
+        [Newtonsoft.Json.JsonProperty("NumberOfBytes")]
         public ulong? NumberOfBytes{ get; set; }
 
 

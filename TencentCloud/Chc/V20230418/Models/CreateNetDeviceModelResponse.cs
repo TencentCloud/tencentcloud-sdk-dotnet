@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNetDeviceModelResponse : AbstractModel
+    public class CreateNetDeviceModelResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 型号名称
         /// </summary>
-        [JsonProperty("DevModel")]
+        [Newtonsoft.Json.JsonProperty("DevModel")]
         public string DevModel{ get; set; }
 
         /// <summary>
         /// 版本号
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

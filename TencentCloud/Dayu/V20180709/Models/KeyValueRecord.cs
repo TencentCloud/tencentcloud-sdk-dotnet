@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyValueRecord : AbstractModel
+    public class KeyValueRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一条记录的Key-Value数组
         /// </summary>
-        [JsonProperty("Record")]
+        [Newtonsoft.Json.JsonProperty("Record")]
         public KeyValue[] Record{ get; set; }
 
 

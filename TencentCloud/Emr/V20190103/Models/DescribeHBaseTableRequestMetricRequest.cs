@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHBaseTableRequestMetricRequest : AbstractModel
+    public class DescribeHBaseTableRequestMetricRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Hbase表名
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Hbase的RegionServer服务
         /// </summary>
-        [JsonProperty("RegionServer")]
+        [Newtonsoft.Json.JsonProperty("RegionServer")]
         public string RegionServer{ get; set; }
 
         /// <summary>
         /// 获取监控的数据粒度
         /// </summary>
-        [JsonProperty("Downsample")]
+        [Newtonsoft.Json.JsonProperty("Downsample")]
         public string Downsample{ get; set; }
 
         /// <summary>
         /// 查询监控数据起始时间戳
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 查询监控数据结束时间戳
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

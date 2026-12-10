@@ -17,186 +17,184 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CodePack : AbstractModel
+    public class CodePack : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 码id
         /// </summary>
-        [JsonProperty("PackId")]
+        [Newtonsoft.Json.JsonProperty("PackId")]
         public string PackId{ get; set; }
 
         /// <summary>
         /// 企业id
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public long? CorpId{ get; set; }
 
         /// <summary>
         /// 商户id
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 制码状态 init: 初始化, pending: 执行中, done: 完成, error: 失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 执行日志
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public string Log{ get; set; }
 
         /// <summary>
         /// 创建人
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// 码数
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public long? Amount{ get; set; }
 
         /// <summary>
         /// 防伪码长度
         /// </summary>
-        [JsonProperty("CodeLength")]
+        [Newtonsoft.Json.JsonProperty("CodeLength")]
         public long? CodeLength{ get; set; }
 
         /// <summary>
         /// 码类型
         /// </summary>
-        [JsonProperty("CodeType")]
+        [Newtonsoft.Json.JsonProperty("CodeType")]
         public string CodeType{ get; set; }
 
         /// <summary>
         /// 是否暗码
         /// </summary>
-        [JsonProperty("Cipher")]
+        [Newtonsoft.Json.JsonProperty("Cipher")]
         public long? Cipher{ get; set; }
 
         /// <summary>
         /// [弃用] 文字码地址，通过另一个接口查
         /// </summary>
-        [JsonProperty("TextUrl")]
+        [Newtonsoft.Json.JsonProperty("TextUrl")]
         public string TextUrl{ get; set; }
 
         /// <summary>
         /// [弃用] 二维码地址，通过另一个接口查
         /// </summary>
-        [JsonProperty("PackUrl")]
+        [Newtonsoft.Json.JsonProperty("PackUrl")]
         public string PackUrl{ get; set; }
 
         /// <summary>
         /// 商户名
         /// </summary>
-        [JsonProperty("MerchantName")]
+        [Newtonsoft.Json.JsonProperty("MerchantName")]
         public string MerchantName{ get; set; }
 
         /// <summary>
         /// 码规则类型 0: 默认, 1: 自定义
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// 自定义码规则ID
         /// </summary>
-        [JsonProperty("CustomId")]
+        [Newtonsoft.Json.JsonProperty("CustomId")]
         public string CustomId{ get; set; }
 
         /// <summary>
         /// 码包类型 0: 普通码包 1: 层级码包
         /// </summary>
-        [JsonProperty("PackType")]
+        [Newtonsoft.Json.JsonProperty("PackType")]
         public long? PackType{ get; set; }
 
         /// <summary>
         /// 生码层级
         /// </summary>
-        [JsonProperty("PackLevel")]
+        [Newtonsoft.Json.JsonProperty("PackLevel")]
         public ulong? PackLevel{ get; set; }
 
         /// <summary>
         /// 层级码配置
         /// </summary>
-        [JsonProperty("PackSpec")]
+        [Newtonsoft.Json.JsonProperty("PackSpec")]
         public PackSpec[] PackSpec{ get; set; }
 
         /// <summary>
         /// 商品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 商品规格
         /// </summary>
-        [JsonProperty("ProductSpecification")]
+        [Newtonsoft.Json.JsonProperty("ProductSpecification")]
         public string ProductSpecification{ get; set; }
 
         /// <summary>
         /// 商品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 码关系是否预关联
         /// 0:否, 1:是
         /// </summary>
-        [JsonProperty("RelateType")]
+        [Newtonsoft.Json.JsonProperty("RelateType")]
         public long? RelateType{ get; set; }
 
         /// <summary>
         /// 场景码
         /// </summary>
-        [JsonProperty("SceneCode")]
+        [Newtonsoft.Json.JsonProperty("SceneCode")]
         public long? SceneCode{ get; set; }
 
         /// <summary>
         /// 码规则
         /// </summary>
-        [JsonProperty("CodeRule")]
+        [Newtonsoft.Json.JsonProperty("CodeRule")]
         public string CodeRule{ get; set; }
 
         /// <summary>
         /// 已使用码数
         /// </summary>
-        [JsonProperty("UsedAmount")]
+        [Newtonsoft.Json.JsonProperty("UsedAmount")]
         public long? UsedAmount{ get; set; }
 
         /// <summary>
         /// 开始流水号
         /// </summary>
-        [JsonProperty("SerialStart")]
+        [Newtonsoft.Json.JsonProperty("SerialStart")]
         public ulong? SerialStart{ get; set; }
 
         /// <summary>
         /// 结束流水号
         /// </summary>
-        [JsonProperty("SerialEnd")]
+        [Newtonsoft.Json.JsonProperty("SerialEnd")]
         public ulong? SerialEnd{ get; set; }
 
 

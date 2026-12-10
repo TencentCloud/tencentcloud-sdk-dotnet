@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRedoLogListByVaultItem : AbstractModel
+    public class DescribeRedoLogListByVaultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>RedoLog文件信息</p>
         /// </summary>
-        [JsonProperty("RedoFileInfo")]
+        [Newtonsoft.Json.JsonProperty("RedoFileInfo")]
         public RedoLogItem RedoFileInfo{ get; set; }
 
 

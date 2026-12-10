@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePersonRequest : AbstractModel
+    public class CreatePersonRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待加入的人员库ID。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 人员名称。[1，60]个字符，可修改，可重复。
         /// </summary>
-        [JsonProperty("PersonName")]
+        [Newtonsoft.Json.JsonProperty("PersonName")]
         public string PersonName{ get; set; }
 
         /// <summary>
         /// 人员ID，单个腾讯云账号下不可修改，不可重复。支持英文、数字、-%@#&_，长度限制64B。
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// 0代表未填写，1代表男性，2代表女性。
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public long? Gender{ get; set; }
 
         /// <summary>
         /// 人员描述字段内容，key-value。[0，60]个字符，可修改，可重复。
         /// </summary>
-        [JsonProperty("PersonExDescriptionInfos")]
+        [Newtonsoft.Json.JsonProperty("PersonExDescriptionInfos")]
         public PersonExDescriptionInfo[] PersonExDescriptionInfos{ get; set; }
 
         /// <summary>
         /// 图片 base64 数据，base64 编码后大小不可超过5M。
         /// 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// 非腾讯云存储的Url速度和稳定性可能受一定影响。
         /// 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// 默认 0。  
         /// 注： 要求越高，则疑似同一人的概率越小。不同要求对应的误识别率仅为参考值，您可以根据实际情况调整。
         /// </summary>
-        [JsonProperty("UniquePersonControl")]
+        [Newtonsoft.Json.JsonProperty("UniquePersonControl")]
         public ulong? UniquePersonControl{ get; set; }
 
         /// <summary>
@@ -96,13 +94,13 @@ namespace TencentCloud.Iai.V20180301.Models
         /// 默认 0。 
         /// 若图片质量不满足要求，则返回结果中会提示图片质量检测不符要求。
         /// </summary>
-        [JsonProperty("QualityControl")]
+        [Newtonsoft.Json.JsonProperty("QualityControl")]
         public ulong? QualityControl{ get; set; }
 
         /// <summary>
         /// 是否开启图片旋转识别支持。0为不开启，1为开启。默认为0。本参数的作用为，当图片中的人脸被旋转且图片没有exif信息时，如果不开启图片旋转识别支持则无法正确检测、识别图片中的人脸。若您确认图片包含exif信息或者您确认输入图中人脸不会出现被旋转情况，请不要开启本参数。开启后，整体耗时将可能增加数百毫秒。
         /// </summary>
-        [JsonProperty("NeedRotateDetection")]
+        [Newtonsoft.Json.JsonProperty("NeedRotateDetection")]
         public ulong? NeedRotateDetection{ get; set; }
 
 

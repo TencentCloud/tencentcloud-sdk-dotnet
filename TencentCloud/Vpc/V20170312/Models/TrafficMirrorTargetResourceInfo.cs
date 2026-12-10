@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficMirrorTargetResourceInfo : AbstractModel
+    public class TrafficMirrorTargetResourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接收目标的资源Id
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
         /// 接收目标的资源名称
         /// </summary>
-        [JsonProperty("TargetName")]
+        [Newtonsoft.Json.JsonProperty("TargetName")]
         public string TargetName{ get; set; }
 
 

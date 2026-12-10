@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListUserStoreRequest : AbstractModel
+    public class ListUserStoreRequest : TencentCloud.Common.AbstractModel
     {
         
 

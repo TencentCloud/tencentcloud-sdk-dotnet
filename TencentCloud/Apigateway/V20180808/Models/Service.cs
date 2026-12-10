@@ -17,144 +17,142 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Service : AbstractModel
+    public class Service : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内网访问https端口。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InnerHttpsPort")]
+        [Newtonsoft.Json.JsonProperty("InnerHttpsPort")]
         public long? InnerHttpsPort{ get; set; }
 
         /// <summary>
         /// 用户自定义的服务描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceDesc")]
+        [Newtonsoft.Json.JsonProperty("ServiceDesc")]
         public string ServiceDesc{ get; set; }
 
         /// <summary>
         /// 服务的前端请求类型。如http、https 或者 http&https。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 最后修改时间。按照 ISO8601 标准表示，并且使用 UTC 时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// 服务支持的网络类型。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetTypes")]
+        [Newtonsoft.Json.JsonProperty("NetTypes")]
         public string[] NetTypes{ get; set; }
 
         /// <summary>
         /// 独占集群名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExclusiveSetName")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveSetName")]
         public string ExclusiveSetName{ get; set; }
 
         /// <summary>
         /// 服务唯一 ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// IP版本。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
         /// <summary>
         /// 已经发布的环境列表。如test、prepub、release。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AvailableEnvironments")]
+        [Newtonsoft.Json.JsonProperty("AvailableEnvironments")]
         public string[] AvailableEnvironments{ get; set; }
 
         /// <summary>
         /// 用户自定义的服务名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 系统为该服务分配的外网域名。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OuterSubDomain")]
+        [Newtonsoft.Json.JsonProperty("OuterSubDomain")]
         public string OuterSubDomain{ get; set; }
 
         /// <summary>
         /// 创建时间。按照 ISO8601 标准表示，并且使用 UTC 时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 内网访问http端口。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InnerHttpPort")]
+        [Newtonsoft.Json.JsonProperty("InnerHttpPort")]
         public ulong? InnerHttpPort{ get; set; }
 
         /// <summary>
         /// 系统为该服务自动分配的内网域名。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InnerSubDomain")]
+        [Newtonsoft.Json.JsonProperty("InnerSubDomain")]
         public string InnerSubDomain{ get; set; }
 
         /// <summary>
         /// 服务的计费状态。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TradeIsolateStatus")]
+        [Newtonsoft.Json.JsonProperty("TradeIsolateStatus")]
         public long? TradeIsolateStatus{ get; set; }
 
         /// <summary>
         /// 服务绑定的标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 独享实例
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 集群类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SetType")]
+        [Newtonsoft.Json.JsonProperty("SetType")]
         public string SetType{ get; set; }
 
         /// <summary>
         /// 服务部署的集群类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeploymentType")]
+        [Newtonsoft.Json.JsonProperty("DeploymentType")]
         public string DeploymentType{ get; set; }
 
 

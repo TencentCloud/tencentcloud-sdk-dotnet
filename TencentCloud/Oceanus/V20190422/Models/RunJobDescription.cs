@@ -17,68 +17,70 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunJobDescription : AbstractModel
+    public class RunJobDescription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 作业Id
+        /// <p>作业Id</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
-        /// 运行类型，1：启动，2：恢复
+        /// <p>运行类型，1：启动，2：恢复</p>
         /// </summary>
-        [JsonProperty("RunType")]
+        [Newtonsoft.Json.JsonProperty("RunType")]
         public long? RunType{ get; set; }
 
         /// <summary>
-        /// 兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）
-        /// 保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）
+        /// <p>兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）<br>保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）</p>
         /// </summary>
-        [JsonProperty("StartMode")]
+        [Newtonsoft.Json.JsonProperty("StartMode")]
         public string StartMode{ get; set; }
 
         /// <summary>
-        /// 当前作业的某个版本
-        /// （不传默认为非草稿的作业版本）
+        /// <p>当前作业的某个版本<br>（不传默认为非草稿的作业版本）</p>
         /// </summary>
-        [JsonProperty("JobConfigVersion")]
+        [Newtonsoft.Json.JsonProperty("JobConfigVersion")]
         public ulong? JobConfigVersion{ get; set; }
 
         /// <summary>
-        /// Savepoint路径
+        /// <p>Savepoint路径</p>
         /// </summary>
-        [JsonProperty("SavepointPath")]
+        [Newtonsoft.Json.JsonProperty("SavepointPath")]
         public string SavepointPath{ get; set; }
 
         /// <summary>
-        /// Savepoint的Id
+        /// <p>Savepoint的Id</p>
         /// </summary>
-        [JsonProperty("SavepointId")]
+        [Newtonsoft.Json.JsonProperty("SavepointId")]
         public string SavepointId{ get; set; }
 
         /// <summary>
-        /// 使用历史版本系统依赖
+        /// <p>使用历史版本系统依赖</p>
         /// </summary>
-        [JsonProperty("UseOldSystemConnector")]
+        [Newtonsoft.Json.JsonProperty("UseOldSystemConnector")]
         public bool? UseOldSystemConnector{ get; set; }
 
         /// <summary>
-        /// 自定义时间戳
+        /// <p>自定义时间戳</p>
         /// </summary>
-        [JsonProperty("CustomTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CustomTimestamp")]
         public long? CustomTimestamp{ get; set; }
 
         /// <summary>
-        /// timestamp; latest-offset;  earliest-offset; 任选一种
+        /// <p>timestamp; latest-offset;  earliest-offset; 任选一种</p>
         /// </summary>
-        [JsonProperty("KafkaScanMode")]
+        [Newtonsoft.Json.JsonProperty("KafkaScanMode")]
         public string KafkaScanMode{ get; set; }
+
+        /// <summary>
+        /// <p>变量</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RuntimeVars")]
+        public RuntimeVar[] RuntimeVars{ get; set; }
 
 
         /// <summary>
@@ -95,6 +97,7 @@ namespace TencentCloud.Oceanus.V20190422.Models
             this.SetParamSimple(map, prefix + "UseOldSystemConnector", this.UseOldSystemConnector);
             this.SetParamSimple(map, prefix + "CustomTimestamp", this.CustomTimestamp);
             this.SetParamSimple(map, prefix + "KafkaScanMode", this.KafkaScanMode);
+            this.SetParamArrayObj(map, prefix + "RuntimeVars.", this.RuntimeVars);
         }
     }
 }

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceIdPhoto : AbstractModel
+    public class FaceIdPhoto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 0 - 通过；
         /// 1 - 未通过
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long? Result{ get; set; }
 
         /// <summary>
         /// 核身失败描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 照片数据 (base64编码, 一般为JPG或PNG)
         /// </summary>
-        [JsonProperty("Photo")]
+        [Newtonsoft.Json.JsonProperty("Photo")]
         public string Photo{ get; set; }
 
         /// <summary>
         /// 订单号 (orderNo)
         /// </summary>
-        [JsonProperty("OrderNumber")]
+        [Newtonsoft.Json.JsonProperty("OrderNumber")]
         public string OrderNumber{ get; set; }
 
 

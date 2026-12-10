@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSmsSignRequest : AbstractModel
+    public class DeleteSmsSignRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待删除的签名 ID。
         /// </summary>
-        [JsonProperty("SignId")]
+        [Newtonsoft.Json.JsonProperty("SignId")]
         public ulong? SignId{ get; set; }
 
 

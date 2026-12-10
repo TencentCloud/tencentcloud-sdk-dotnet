@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigureBackupPlanRequest : AbstractModel
+    public class ConfigureBackupPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份计划 ID。
         /// </summary>
-        [JsonProperty("BackupPlanId")]
+        [Newtonsoft.Json.JsonProperty("BackupPlanId")]
         public string BackupPlanId{ get; set; }
 
         /// <summary>
         /// 备份计划名称。支持数字、英文大小写字母、中文以及特殊字符_-./()（）[]+=：:@,且长度不能超过60。
         /// </summary>
-        [JsonProperty("BackupPlanName")]
+        [Newtonsoft.Json.JsonProperty("BackupPlanName")]
         public string BackupPlanName{ get; set; }
 
         /// <summary>
         /// 全量备份并发数上限。
         /// </summary>
-        [JsonProperty("UpperParallel")]
+        [Newtonsoft.Json.JsonProperty("UpperParallel")]
         public long? UpperParallel{ get; set; }
 
         /// <summary>
         /// 备份源实例信息。
         /// </summary>
-        [JsonProperty("SourceEndPoint")]
+        [Newtonsoft.Json.JsonProperty("SourceEndPoint")]
         public BackupEndpoint SourceEndPoint{ get; set; }
 
         /// <summary>
         /// 备份对象信息。
         /// </summary>
-        [JsonProperty("BackupObject")]
+        [Newtonsoft.Json.JsonProperty("BackupObject")]
         public BackupObject BackupObject{ get; set; }
 
         /// <summary>
         /// 备份策略。
         /// </summary>
-        [JsonProperty("BackupStrategy")]
+        [Newtonsoft.Json.JsonProperty("BackupStrategy")]
         public BackupStrategy BackupStrategy{ get; set; }
 
         /// <summary>
         /// 加密信息。当需要使用SSE-KMS需要传入该值，你可以通过 KMS 的 GenerateDataKey 接口生成。
         /// </summary>
-        [JsonProperty("PlainText")]
+        [Newtonsoft.Json.JsonProperty("PlainText")]
         public string PlainText{ get; set; }
 
 

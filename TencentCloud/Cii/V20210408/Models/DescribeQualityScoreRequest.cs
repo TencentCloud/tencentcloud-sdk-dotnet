@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeQualityScoreRequest : AbstractModel
+    public class DescribeQualityScoreRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件二进制数据
         /// </summary>
-        [JsonProperty("File")]
+        [Newtonsoft.Json.JsonProperty("File")]
         public string File{ get; set; }
 
 

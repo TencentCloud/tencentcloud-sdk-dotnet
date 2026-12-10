@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckJobSpecNameRequest : AbstractModel
+    public class CheckJobSpecNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>训练作业配置名</p>
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// <p>排除的配置 ID（编辑场景排除自己；创建场景不传）</p>
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public string SpecId{ get; set; }
 
 

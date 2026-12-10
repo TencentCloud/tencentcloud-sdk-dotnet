@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetInfo : AbstractModel
+    public class TargetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 目标文件切片信息
         /// </summary>
-        [JsonProperty("SegmentInfo")]
+        [Newtonsoft.Json.JsonProperty("SegmentInfo")]
         public SegmentInfo SegmentInfo{ get; set; }
 
 

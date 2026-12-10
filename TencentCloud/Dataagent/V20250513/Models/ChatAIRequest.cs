@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChatAIRequest : AbstractModel
+    public class ChatAIRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>会话ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>问题内容</p>
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// <p>上下文</p>
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// <p>模型</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>是否深度思考</p>
         /// </summary>
-        [JsonProperty("DeepThinking")]
+        [Newtonsoft.Json.JsonProperty("DeepThinking")]
         public bool? DeepThinking{ get; set; }
 
         /// <summary>
         /// <p>数据源id</p>
         /// </summary>
-        [JsonProperty("DataSourceIds")]
+        [Newtonsoft.Json.JsonProperty("DataSourceIds")]
         public string[] DataSourceIds{ get; set; }
 
         /// <summary>
         /// <p>agent类型</p>
         /// </summary>
-        [JsonProperty("AgentType")]
+        [Newtonsoft.Json.JsonProperty("AgentType")]
         public string AgentType{ get; set; }
 
         /// <summary>
         /// <p>需要重新生成答案的记录ID</p>
         /// </summary>
-        [JsonProperty("OldRecordId")]
+        [Newtonsoft.Json.JsonProperty("OldRecordId")]
         public string OldRecordId{ get; set; }
 
         /// <summary>
         /// <p>知识库id列表</p>
         /// </summary>
-        [JsonProperty("KnowledgeBaseIds")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseIds")]
         public string[] KnowledgeBaseIds{ get; set; }
 
         /// <summary>
         /// <p>版本信息</p>
         /// </summary>
-        [JsonProperty("ArchVersion")]
+        [Newtonsoft.Json.JsonProperty("ArchVersion")]
         public string ArchVersion{ get; set; }
 
 

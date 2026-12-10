@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigratePrivateIpAddressRequest : AbstractModel
+    public class MigratePrivateIpAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECM 地域，形如ap-xian-ecm。
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// 当前内网IP绑定的弹性网卡实例ID，例如：eni-11112222。
         /// </summary>
-        [JsonProperty("SourceNetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("SourceNetworkInterfaceId")]
         public string SourceNetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 待迁移的目的弹性网卡实例ID。
         /// </summary>
-        [JsonProperty("DestinationNetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("DestinationNetworkInterfaceId")]
         public string DestinationNetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 迁移的内网IP地址，例如：10.0.0.6。
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
 

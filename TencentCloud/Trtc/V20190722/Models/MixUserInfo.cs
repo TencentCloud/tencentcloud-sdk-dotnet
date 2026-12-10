@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MixUserInfo : AbstractModel
+    public class MixUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户ID。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 动态布局时房间信息必须和主房间信息保持一致，自定义布局时房间信息必须和MixLayoutList中对应用户的房间信息保持一致，不填时默认与主房间信息一致。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 房间号类型，0为整型房间号，1为字符串房间号。
         /// </summary>
-        [JsonProperty("RoomIdType")]
+        [Newtonsoft.Json.JsonProperty("RoomIdType")]
         public ulong? RoomIdType{ get; set; }
 
 

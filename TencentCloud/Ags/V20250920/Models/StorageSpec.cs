@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageSpec : AbstractModel
+    public class StorageSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>COS 模板存储规格。</p><p>入参限制：StorageType 为 Cos 时使用，与 Cfs、AgentCbs 互斥。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cos")]
+        [Newtonsoft.Json.JsonProperty("Cos")]
         public CosSpec Cos{ get; set; }
 
         /// <summary>
         /// <p>CFS 模板存储规格。</p><p>入参限制：StorageType 为 Cfs 时使用，与 Cos、AgentCbs 互斥。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cfs")]
+        [Newtonsoft.Json.JsonProperty("Cfs")]
         public CfsSpec Cfs{ get; set; }
 
         /// <summary>
         /// <p>AgentCBS 模板存储规格。</p><p>入参限制：StorageType 为 AgentCbs 时使用，与 Cos、Cfs 互斥。</p>
         /// </summary>
-        [JsonProperty("AgentCbs")]
+        [Newtonsoft.Json.JsonProperty("AgentCbs")]
         public AgentCbsSpec AgentCbs{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CmdPerfInfo : AbstractModel
+    public class CmdPerfInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// redis命令
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 监控数据
         /// </summary>
-        [JsonProperty("SeriesData")]
+        [Newtonsoft.Json.JsonProperty("SeriesData")]
         public MonitorMetricSeriesData SeriesData{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterGroupRequest : AbstractModel
+    public class DescribeClusterGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群组 ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>是否包含已软删除的记录（默认 false，仅返回活跃记录；true 时允许返回 deleted=1 的记录，用于悬挂 cluster 回显场景）</p>
         /// </summary>
-        [JsonProperty("IncludeDeleted")]
+        [Newtonsoft.Json.JsonProperty("IncludeDeleted")]
         public bool? IncludeDeleted{ get; set; }
 
 

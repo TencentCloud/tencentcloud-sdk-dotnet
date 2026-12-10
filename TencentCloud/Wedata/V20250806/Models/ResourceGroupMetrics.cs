@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceGroupMetrics : AbstractModel
+    public class ResourceGroupMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源组规格相关：cpu个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public ulong? CpuNum{ get; set; }
 
         /// <summary>
         /// 资源组规格相关：磁盘规格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskVolume")]
+        [Newtonsoft.Json.JsonProperty("DiskVolume")]
         public ulong? DiskVolume{ get; set; }
 
         /// <summary>
         /// 资源组规格相关：内存大小，单位:G
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public ulong? MemSize{ get; set; }
 
         /// <summary>
         /// 资源组生命周期, 单位：天
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LifeCycle")]
+        [Newtonsoft.Json.JsonProperty("LifeCycle")]
         public ulong? LifeCycle{ get; set; }
 
         /// <summary>
         /// 资源组规格相关：最高并发
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaximumConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaximumConcurrency")]
         public ulong? MaximumConcurrency{ get; set; }
 
         /// <summary>
@@ -77,13 +75,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - 12 --- 未使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 指标详情
         /// </summary>
-        [JsonProperty("MetricSnapshots")]
+        [Newtonsoft.Json.JsonProperty("MetricSnapshots")]
         public MetricData[] MetricSnapshots{ get; set; }
 
 

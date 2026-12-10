@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSupportProxyVersionResponse : AbstractModel
+    public class DescribeSupportProxyVersionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>支持的数据库代理版本集合</p>
         /// </summary>
-        [JsonProperty("SupportProxyVersions")]
+        [Newtonsoft.Json.JsonProperty("SupportProxyVersions")]
         public string[] SupportProxyVersions{ get; set; }
 
         /// <summary>
         /// <p>当前proxy版本号</p>
         /// </summary>
-        [JsonProperty("CurrentProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("CurrentProxyVersion")]
         public string CurrentProxyVersion{ get; set; }
 
         /// <summary>
         /// <p>代理版本详情</p>
         /// </summary>
-        [JsonProperty("SupportProxyVersionDetail")]
+        [Newtonsoft.Json.JsonProperty("SupportProxyVersionDetail")]
         public ProxyVersionInfo[] SupportProxyVersionDetail{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

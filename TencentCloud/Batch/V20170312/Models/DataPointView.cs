@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataPointView : AbstractModel
+    public class DataPointView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监控数据采集的时间
         /// </summary>
-        [JsonProperty("Timestamps")]
+        [Newtonsoft.Json.JsonProperty("Timestamps")]
         public long?[] Timestamps{ get; set; }
 
         /// <summary>
         /// 监控指标数据; 如果涉及到多个实例的监控数据的间隙时间，取值会为null
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public float?[] Values{ get; set; }
 
 

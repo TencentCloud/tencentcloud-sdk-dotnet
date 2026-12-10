@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListBatchDetailResponse : AbstractModel
+    public class ListBatchDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量操作ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public ulong? JobId{ get; set; }
 
         /// <summary>
@@ -37,21 +35,21 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// SYNC-同步
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunType")]
+        [Newtonsoft.Json.JsonProperty("RunType")]
         public string RunType{ get; set; }
 
         /// <summary>
         /// 成功列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessResource")]
+        [Newtonsoft.Json.JsonProperty("SuccessResource")]
         public AsyncResourceVO[] SuccessResource{ get; set; }
 
         /// <summary>
         /// 失败列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailResource")]
+        [Newtonsoft.Json.JsonProperty("FailResource")]
         public AsyncResourceVO[] FailResource{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// FORM_CREATE_VERSION--模版提交
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public string JobType{ get; set; }
 
         /// <summary>
@@ -83,27 +81,27 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// UNKNOWN("UNKNOWN", "未知状态");
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobStatus")]
+        [Newtonsoft.Json.JsonProperty("JobStatus")]
         public string JobStatus{ get; set; }
 
         /// <summary>
         /// 资源总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalResource")]
+        [Newtonsoft.Json.JsonProperty("TotalResource")]
         public ulong? TotalResource{ get; set; }
 
         /// <summary>
         /// 批量提交是是否需要审批，其他的批量操作默认为null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NeedApprove")]
+        [Newtonsoft.Json.JsonProperty("NeedApprove")]
         public bool? NeedApprove{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

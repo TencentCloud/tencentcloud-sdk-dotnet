@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTrialLicenseRequest : AbstractModel
+    public class CreateTrialLicenseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 功能 ID 数组
         /// </summary>
-        [JsonProperty("FeatureIds")]
+        [Newtonsoft.Json.JsonProperty("FeatureIds")]
         public ulong?[] FeatureIds{ get; set; }
 
         /// <summary>
         /// Url分组
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public ulong? Group{ get; set; }
 
 

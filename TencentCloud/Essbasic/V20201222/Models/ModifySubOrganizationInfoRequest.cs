@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySubOrganizationInfoRequest : AbstractModel
+    public class ModifySubOrganizationInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息，该接口 SubOrganizationId 字段与 OpenId 字段二者至少需要传入一个，全部传入时则使用 SubOrganizationId 信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 机构在第三方的唯一标识，32位定长字符串，与 Caller 中 SubOrgnizationId 二者至少需要传入一个，全部传入时则使用 SubOrganizationId 信息
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         public string OpenId{ get; set; }
 
         /// <summary>
         /// 机构名称全称，修改后机构状态将变为未实名，需要调用实名接口重新实名。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -49,61 +47,61 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 3. PUBLICINSTITUTION - 政府/事业单位
         /// 4. OTHERS - 其他组织
         /// </summary>
-        [JsonProperty("OrganizationType")]
+        [Newtonsoft.Json.JsonProperty("OrganizationType")]
         public string OrganizationType{ get; set; }
 
         /// <summary>
         /// 机构证件照片文件，base64编码。支持jpg，jpeg，png格式；如果传值，则重新上传文件后，机构状态将变为未实名，需要调用实名接口重新实名。
         /// </summary>
-        [JsonProperty("BizLicenseFile")]
+        [Newtonsoft.Json.JsonProperty("BizLicenseFile")]
         public string BizLicenseFile{ get; set; }
 
         /// <summary>
         /// 机构证件照片文件名
         /// </summary>
-        [JsonProperty("BizLicenseFileName")]
+        [Newtonsoft.Json.JsonProperty("BizLicenseFileName")]
         public string BizLicenseFileName{ get; set; }
 
         /// <summary>
         /// 机构法人/经营者姓名
         /// </summary>
-        [JsonProperty("LegalName")]
+        [Newtonsoft.Json.JsonProperty("LegalName")]
         public string LegalName{ get; set; }
 
         /// <summary>
         /// 机构法人/经营者证件类型，可选值：ID_CARD - 居民身份证。OrganizationType 为 ENTERPRISE、INDIVIDUALBIZ 时，此项必填，其他情况选填。
         /// </summary>
-        [JsonProperty("LegalIdCardType")]
+        [Newtonsoft.Json.JsonProperty("LegalIdCardType")]
         public string LegalIdCardType{ get; set; }
 
         /// <summary>
         /// 机构法人/经营者证件号码。OrganizationType 为 ENTERPRISE、INDIVIDUALBIZ 时，此项必填，其他情况选填
         /// </summary>
-        [JsonProperty("LegalIdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("LegalIdCardNumber")]
         public string LegalIdCardNumber{ get; set; }
 
         /// <summary>
         /// 机构法人/经营者/联系人手机号码
         /// </summary>
-        [JsonProperty("LegalMobile")]
+        [Newtonsoft.Json.JsonProperty("LegalMobile")]
         public string LegalMobile{ get; set; }
 
         /// <summary>
         /// 组织联系人姓名
         /// </summary>
-        [JsonProperty("ContactName")]
+        [Newtonsoft.Json.JsonProperty("ContactName")]
         public string ContactName{ get; set; }
 
         /// <summary>
         /// 企业联系地址
         /// </summary>
-        [JsonProperty("ContactAddress")]
+        [Newtonsoft.Json.JsonProperty("ContactAddress")]
         public Address ContactAddress{ get; set; }
 
         /// <summary>
         /// 机构电子邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
 

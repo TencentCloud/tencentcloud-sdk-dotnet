@@ -17,233 +17,231 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetFunctionResponse : AbstractModel
+    public class GetFunctionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>函数最后修改时间</p>
         /// </summary>
-        [JsonProperty("ModTime")]
+        [Newtonsoft.Json.JsonProperty("ModTime")]
         public string ModTime{ get; set; }
 
         /// <summary>
         /// <p>函数代码（&gt;1M 不返回）</p>
         /// </summary>
-        [JsonProperty("CodeInfo")]
+        [Newtonsoft.Json.JsonProperty("CodeInfo")]
         public string CodeInfo{ get; set; }
 
         /// <summary>
         /// <p>函数描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>触发器列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Triggers")]
+        [Newtonsoft.Json.JsonProperty("Triggers")]
         public FunctionTrigger[] Triggers{ get; set; }
 
         /// <summary>
         /// <p>入口函数</p>
         /// </summary>
-        [JsonProperty("Handler")]
+        [Newtonsoft.Json.JsonProperty("Handler")]
         public string Handler{ get; set; }
 
         /// <summary>
         /// <p>代码大小（字节）</p>
         /// </summary>
-        [JsonProperty("CodeSize")]
+        [Newtonsoft.Json.JsonProperty("CodeSize")]
         public ulong? CodeSize{ get; set; }
 
         /// <summary>
         /// <p>超时时间（秒）</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// <p>函数版本</p>
         /// </summary>
-        [JsonProperty("FunctionVersion")]
+        [Newtonsoft.Json.JsonProperty("FunctionVersion")]
         public string FunctionVersion{ get; set; }
 
         /// <summary>
         /// <p>内存大小（MB）</p>
         /// </summary>
-        [JsonProperty("MemorySize")]
+        [Newtonsoft.Json.JsonProperty("MemorySize")]
         public ulong? MemorySize{ get; set; }
 
         /// <summary>
         /// <p>运行环境</p>
         /// </summary>
-        [JsonProperty("Runtime")]
+        [Newtonsoft.Json.JsonProperty("Runtime")]
         public string Runtime{ get; set; }
 
         /// <summary>
         /// <p>函数名称</p>
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// <p>VPC 配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcConfig")]
+        [Newtonsoft.Json.JsonProperty("VpcConfig")]
         public FunctionVpcConfig VpcConfig{ get; set; }
 
         /// <summary>
         /// <p>是否使用 GPU (&quot;TRUE&quot;/&quot;FALSE&quot;)</p>
         /// </summary>
-        [JsonProperty("UseGpu")]
+        [Newtonsoft.Json.JsonProperty("UseGpu")]
         public string UseGpu{ get; set; }
 
         /// <summary>
         /// <p>环境变量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public EnvironmentOut Environment{ get; set; }
 
         /// <summary>
         /// <p>代码校验结果 (&quot;success&quot;/&quot;failed&quot;)</p>
         /// </summary>
-        [JsonProperty("CodeResult")]
+        [Newtonsoft.Json.JsonProperty("CodeResult")]
         public string CodeResult{ get; set; }
 
         /// <summary>
         /// <p>代码错误码</p>
         /// </summary>
-        [JsonProperty("ErrNo")]
+        [Newtonsoft.Json.JsonProperty("ErrNo")]
         public long? ErrNo{ get; set; }
 
         /// <summary>
         /// <p>命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>角色</p>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// <p>是否自动安装依赖 (&quot;TRUE&quot;/&quot;FALSE&quot;)</p>
         /// </summary>
-        [JsonProperty("InstallDependency")]
+        [Newtonsoft.Json.JsonProperty("InstallDependency")]
         public string InstallDependency{ get; set; }
 
         /// <summary>
         /// <p>函数状态 (&quot;Active&quot;, &quot;Inactive&quot; 等)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>CLS 日志集 ID</p>
         /// </summary>
-        [JsonProperty("ClsLogsetId")]
+        [Newtonsoft.Json.JsonProperty("ClsLogsetId")]
         public string ClsLogsetId{ get; set; }
 
         /// <summary>
         /// <p>CLS Topic ID</p>
         /// </summary>
-        [JsonProperty("ClsTopicId")]
+        [Newtonsoft.Json.JsonProperty("ClsTopicId")]
         public string ClsTopicId{ get; set; }
 
         /// <summary>
         /// <p>函数 ID</p>
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>EIP 配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EipConfig")]
+        [Newtonsoft.Json.JsonProperty("EipConfig")]
         public EipOutConfig EipConfig{ get; set; }
 
         /// <summary>
         /// <p>函数类型 (&quot;HTTP&quot; 或 &quot;Event&quot;)</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>是否启用 L5 (&quot;TRUE&quot;/&quot;FALSE&quot;)</p>
         /// </summary>
-        [JsonProperty("L5Enable")]
+        [Newtonsoft.Json.JsonProperty("L5Enable")]
         public string L5Enable{ get; set; }
 
         /// <summary>
         /// <p>函数创建时间</p>
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// <p>对应scf.GetFunction接口的OnsEnable，是否启用 Ons (&quot;TRUE&quot;/&quot;FALSE&quot;)</p>
         /// </summary>
-        [JsonProperty("OnsEnable")]
+        [Newtonsoft.Json.JsonProperty("OnsEnable")]
         public string OnsEnable{ get; set; }
 
         /// <summary>
         /// <p>计费状态 (&quot;Available&quot; 等)</p>
         /// </summary>
-        [JsonProperty("AvailableStatus")]
+        [Newtonsoft.Json.JsonProperty("AvailableStatus")]
         public string AvailableStatus{ get; set; }
 
         /// <summary>
         /// <p>函数版本（查询时传入的）</p>
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// <p>初始化超时时间（秒）</p>
         /// </summary>
-        [JsonProperty("InitTimeout")]
+        [Newtonsoft.Json.JsonProperty("InitTimeout")]
         public ulong? InitTimeout{ get; set; }
 
         /// <summary>
         /// <p>是否开启异步 (&quot;TRUE&quot;/&quot;FALSE&quot;)</p>
         /// </summary>
-        [JsonProperty("AsyncRunEnable")]
+        [Newtonsoft.Json.JsonProperty("AsyncRunEnable")]
         public string AsyncRunEnable{ get; set; }
 
         /// <summary>
         /// <p>是否开启事件追踪 (&quot;TRUE&quot;/&quot;FALSE&quot;)</p>
         /// </summary>
-        [JsonProperty("TraceEnable")]
+        [Newtonsoft.Json.JsonProperty("TraceEnable")]
         public string TraceEnable{ get; set; }
 
         /// <summary>
         /// <p>镜像配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageConfig")]
+        [Newtonsoft.Json.JsonProperty("ImageConfig")]
         public AgentRuntimeCodeImageConfig ImageConfig{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

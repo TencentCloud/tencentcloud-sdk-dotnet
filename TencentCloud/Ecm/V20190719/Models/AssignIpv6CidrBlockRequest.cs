@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssignIpv6CidrBlockRequest : AbstractModel
+    public class AssignIpv6CidrBlockRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `VPC`实例`ID`，形如：`vpc-f49l6u0z`。	
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 网络运营商类型 'CMCC'-中国移动, 'CTCC'-中国电信, 'CUCC'-中国联调	
         /// </summary>
-        [JsonProperty("ISPType")]
+        [Newtonsoft.Json.JsonProperty("ISPType")]
         public string ISPType{ get; set; }
 
         /// <summary>
         /// ECM地域。
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
 

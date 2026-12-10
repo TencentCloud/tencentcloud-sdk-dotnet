@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GatewayApiGroupVo : AbstractModel
+    public class GatewayApiGroupVo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 分组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 分组下API个数
         /// </summary>
-        [JsonProperty("GroupApiCount")]
+        [Newtonsoft.Json.JsonProperty("GroupApiCount")]
         public ulong? GroupApiCount{ get; set; }
 
         /// <summary>
         /// 分组API列表
         /// </summary>
-        [JsonProperty("GroupApis")]
+        [Newtonsoft.Json.JsonProperty("GroupApis")]
         public GatewayGroupApiVo[] GroupApis{ get; set; }
 
         /// <summary>
         /// 网关实例的类型
         /// </summary>
-        [JsonProperty("GatewayInstanceType")]
+        [Newtonsoft.Json.JsonProperty("GatewayInstanceType")]
         public string GatewayInstanceType{ get; set; }
 
         /// <summary>
         /// 网关实例ID
         /// </summary>
-        [JsonProperty("GatewayInstanceId")]
+        [Newtonsoft.Json.JsonProperty("GatewayInstanceId")]
         public string GatewayInstanceId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVoiceConversationRequest : AbstractModel
+    public class ModifyVoiceConversationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TRTC的<a href="https://cloud.tencent.com/document/product/647/46351#sdkappid">SdkAppId</a>，和对话的房间所对应的SdkAppId相同。</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>对话任务的唯一Id，在启动对话成功后会返回。</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>需要保证同一个任务，每次更新请求中的SequenceNumber递增，防止请求乱序。</p>
         /// </summary>
-        [JsonProperty("SequenceNumber")]
+        [Newtonsoft.Json.JsonProperty("SequenceNumber")]
         public ulong? SequenceNumber{ get; set; }
 
         /// <summary>
         /// <p>大模型配置。<strong>仅 <code>Cascade</code> 模式生效</strong>；<code>S2S</code> 模式报错。</p>
         /// </summary>
-        [JsonProperty("LLMConfig")]
+        [Newtonsoft.Json.JsonProperty("LLMConfig")]
         public VoiceConversationLLMConfig LLMConfig{ get; set; }
 
         /// <summary>
         /// <p>端到端语音大模型配置。仅 <strong><code>S2S</code> 模式</strong>生效；<code>Cascade</code> 报错。</p>
         /// </summary>
-        [JsonProperty("S2SConfig")]
+        [Newtonsoft.Json.JsonProperty("S2SConfig")]
         public VoiceConversationS2SConfig S2SConfig{ get; set; }
 
         /// <summary>
         /// <p>对话控制配置。<strong>仅 <code>Cascade</code> 模式生效</strong>。</p>
         /// </summary>
-        [JsonProperty("DialogConfig")]
+        [Newtonsoft.Json.JsonProperty("DialogConfig")]
         public VoiceConversationDialogConfig DialogConfig{ get; set; }
 
 

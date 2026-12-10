@@ -17,116 +17,114 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeliveryConfigBindGroup : AbstractModel
+    public class DeliveryConfigBindGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置id
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// 配置名
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// 采集路径
         /// </summary>
-        [JsonProperty("CollectPath")]
+        [Newtonsoft.Json.JsonProperty("CollectPath")]
         public string[] CollectPath{ get; set; }
 
         /// <summary>
         /// 关联部署组信息
         /// </summary>
-        [JsonProperty("Groups")]
+        [Newtonsoft.Json.JsonProperty("Groups")]
         public GroupInfo[] Groups{ get; set; }
 
         /// <summary>
         /// 创建时间，格式yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Kafka的vip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KafkaVIp")]
+        [Newtonsoft.Json.JsonProperty("KafkaVIp")]
         public string KafkaVIp{ get; set; }
 
         /// <summary>
         /// Kafka地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KafkaAddress")]
+        [Newtonsoft.Json.JsonProperty("KafkaAddress")]
         public string KafkaAddress{ get; set; }
 
         /// <summary>
         /// Kafka端口
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KafkaVPort")]
+        [Newtonsoft.Json.JsonProperty("KafkaVPort")]
         public string KafkaVPort{ get; set; }
 
         /// <summary>
         /// Topic
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// LineRule
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LineRule")]
+        [Newtonsoft.Json.JsonProperty("LineRule")]
         public string LineRule{ get; set; }
 
         /// <summary>
         /// 自定义规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomRule")]
+        [Newtonsoft.Json.JsonProperty("CustomRule")]
         public string CustomRule{ get; set; }
 
         /// <summary>
         /// EnableGlobalLineRule
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableGlobalLineRule")]
+        [Newtonsoft.Json.JsonProperty("EnableGlobalLineRule")]
         public bool? EnableGlobalLineRule{ get; set; }
 
         /// <summary>
         /// 是否开启认证
         /// </summary>
-        [JsonProperty("EnableAuth")]
+        [Newtonsoft.Json.JsonProperty("EnableAuth")]
         public bool? EnableAuth{ get; set; }
 
         /// <summary>
         /// 用户名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// 密码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// KafkaInfos
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KafkaInfos")]
+        [Newtonsoft.Json.JsonProperty("KafkaInfos")]
         public DeliveryKafkaInfo[] KafkaInfos{ get; set; }
 
 

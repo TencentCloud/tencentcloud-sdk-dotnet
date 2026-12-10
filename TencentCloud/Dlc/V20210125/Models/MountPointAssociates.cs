@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MountPointAssociates : AbstractModel
+    public class MountPointAssociates : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 桶Id
         /// </summary>
-        [JsonProperty("BucketId")]
+        [Newtonsoft.Json.JsonProperty("BucketId")]
         public string BucketId{ get; set; }
 
         /// <summary>
         /// vpcId
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网地址
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// 权限组Id
         /// </summary>
-        [JsonProperty("AccessGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccessGroupId")]
         public string AccessGroupId{ get; set; }
 
         /// <summary>
         /// 权限规则Id
         /// </summary>
-        [JsonProperty("AccessRuleId")]
+        [Newtonsoft.Json.JsonProperty("AccessRuleId")]
         public long? AccessRuleId{ get; set; }
 
 

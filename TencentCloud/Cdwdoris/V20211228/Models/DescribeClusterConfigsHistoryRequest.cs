@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterConfigsHistoryRequest : AbstractModel
+    public class DescribeClusterConfigsHistoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id名称
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 分页参数，第一页为0，第二页为10
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页参数，分页步长，默认为10
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 配置修改历史的时间范围开始
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 配置修改历史的时间范围结束
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 需要查询的配置文件名称数组，如果为空则查询全部历史记录。目前支持的配置文件名称有：
         /// apache_hdfs_broker.conf、be.conf、fe.conf、core-site.xml、hdfs-site.xml、odbcinst.ini
         /// </summary>
-        [JsonProperty("ConfigFileNames")]
+        [Newtonsoft.Json.JsonProperty("ConfigFileNames")]
         public string[] ConfigFileNames{ get; set; }
 
         /// <summary>
         /// 需要查询的计算组列表
         /// </summary>
-        [JsonProperty("ComputeGroupIds")]
+        [Newtonsoft.Json.JsonProperty("ComputeGroupIds")]
         public string[] ComputeGroupIds{ get; set; }
 
 

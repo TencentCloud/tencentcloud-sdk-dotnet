@@ -17,85 +17,111 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEtcdInstanceRequest : AbstractModel
+    public class CreateEtcdInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// etcd实例名称
+        /// <p>etcd实例名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// etcd所属vpc
+        /// <p>etcd所属vpc</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// etcd对外提供访问ip地址所在子网
+        /// <p>etcd对外提供访问ip地址所在子网</p>
         /// </summary>
-        [JsonProperty("ServiceSubnetId")]
+        [Newtonsoft.Json.JsonProperty("ServiceSubnetId")]
         public string ServiceSubnetId{ get; set; }
 
         /// <summary>
-        /// etcd部署子网
+        /// <p>etcd部署子网</p>
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
-        /// etcd版本
+        /// <p>etcd版本</p>
         /// </summary>
-        [JsonProperty("EtcdVersion")]
+        [Newtonsoft.Json.JsonProperty("EtcdVersion")]
         public string EtcdVersion{ get; set; }
 
         /// <summary>
-        /// etcd节点个数，可选范围: 1, 3, 5, 7, 9
+        /// <p>etcd节点个数，可选范围: 1, 3, 5</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
-        /// etcd集群描述信息
+        /// <p>etcd集群描述信息</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 高级设置
+        /// <p>节点cpu</p>
         /// </summary>
-        [JsonProperty("AdvancedSettings")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
+        public ulong? Cpu{ get; set; }
+
+        /// <summary>
+        /// <p>节点内存</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Mem")]
+        public ulong? Mem{ get; set; }
+
+        /// <summary>
+        /// <p>节点存储类型</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StorageType")]
+        public string StorageType{ get; set; }
+
+        /// <summary>
+        /// <p>高级设置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AdvancedSettings")]
         public EtcdAdvancedSettings AdvancedSettings{ get; set; }
 
         /// <summary>
-        /// 付费类型：
-        /// PREPAID 预付费
-        /// POSTPAID_BY_HOUR 后付费按小时付费
+        /// <p>实例绑定安全组列表</p>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
+        public string[] SecurityGroupIds{ get; set; }
+
+        /// <summary>
+        /// <p>腾讯云标签</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Tags")]
+        public Tag[] Tags{ get; set; }
+
+        /// <summary>
+        /// <p>付费类型：<br>PREPAID 预付费<br>POSTPAID_BY_HOUR 后付费按小时付费</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
-        /// 预付费相关配置
+        /// <p>预付费相关配置</p>
         /// </summary>
-        [JsonProperty("ChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("ChargePrepaid")]
         public ChargePrepaidConfig ChargePrepaid{ get; set; }
 
         /// <summary>
-        /// 存储大小GB
+        /// <p>存储大小GB</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
-        /// 删除保护，true 删除保护开启；false删除保护关闭
+        /// <p>删除保护，true 删除保护开启；false删除保护关闭</p>
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
 
@@ -111,7 +137,12 @@ namespace TencentCloud.Cetcd.V20220325.Models
             this.SetParamSimple(map, prefix + "EtcdVersion", this.EtcdVersion);
             this.SetParamSimple(map, prefix + "Size", this.Size);
             this.SetParamSimple(map, prefix + "Description", this.Description);
+            this.SetParamSimple(map, prefix + "Cpu", this.Cpu);
+            this.SetParamSimple(map, prefix + "Mem", this.Mem);
+            this.SetParamSimple(map, prefix + "StorageType", this.StorageType);
             this.SetParamObj(map, prefix + "AdvancedSettings.", this.AdvancedSettings);
+            this.SetParamArraySimple(map, prefix + "SecurityGroupIds.", this.SecurityGroupIds);
+            this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
             this.SetParamSimple(map, prefix + "ChargeType", this.ChargeType);
             this.SetParamObj(map, prefix + "ChargePrepaid.", this.ChargePrepaid);
             this.SetParamSimple(map, prefix + "DiskSize", this.DiskSize);

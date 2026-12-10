@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSparkSessionBatchSQLRequest : AbstractModel
+    public class CreateSparkSessionBatchSQLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DLC Spark作业引擎名称
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// 运行sql，需要base64编码。
         /// </summary>
-        [JsonProperty("ExecuteSQL")]
+        [Newtonsoft.Json.JsonProperty("ExecuteSQL")]
         public string ExecuteSQL{ get; set; }
 
         /// <summary>
         /// 指定的Driver规格，当前支持：small（默认，1cu）、medium（2cu）、large（4cu）、xlarge（8cu）
         /// </summary>
-        [JsonProperty("DriverSize")]
+        [Newtonsoft.Json.JsonProperty("DriverSize")]
         public string DriverSize{ get; set; }
 
         /// <summary>
         /// 指定的Executor规格，当前支持：small（默认，1cu）、medium（2cu）、large（4cu）、xlarge（8cu）
         /// </summary>
-        [JsonProperty("ExecutorSize")]
+        [Newtonsoft.Json.JsonProperty("ExecutorSize")]
         public string ExecutorSize{ get; set; }
 
         /// <summary>
         /// 指定的Executor数量，默认为1
         /// </summary>
-        [JsonProperty("ExecutorNumbers")]
+        [Newtonsoft.Json.JsonProperty("ExecutorNumbers")]
         public ulong? ExecutorNumbers{ get; set; }
 
         /// <summary>
         /// 指定的Executor数量（最大值），默认为1，当开启动态分配有效，若未开启，则该值等于ExecutorNumbers
         /// </summary>
-        [JsonProperty("ExecutorMaxNumbers")]
+        [Newtonsoft.Json.JsonProperty("ExecutorMaxNumbers")]
         public ulong? ExecutorMaxNumbers{ get; set; }
 
         /// <summary>
         /// 指定的Session超时时间，单位秒，默认3600秒
         /// </summary>
-        [JsonProperty("TimeoutInSecond")]
+        [Newtonsoft.Json.JsonProperty("TimeoutInSecond")]
         public long? TimeoutInSecond{ get; set; }
 
         /// <summary>
         /// Session唯一标识，当指定sessionid，则使用该session运行任务。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 指定要创建的session名称
         /// </summary>
-        [JsonProperty("SessionName")]
+        [Newtonsoft.Json.JsonProperty("SessionName")]
         public string SessionName{ get; set; }
 
         /// <summary>
@@ -83,25 +81,25 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// 2.dlc.role.arn：用户配置的roleArn鉴权策略配置信息，可以用过该字段设置；
         /// 3.dlc.sql.set.config：用户配置的集群配置信息，可以用过该字段设置；
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public KVPair[] Arguments{ get; set; }
 
         /// <summary>
         /// 是否继承集群的资源类配置：0：不继承（默认），1：继承集群；
         /// </summary>
-        [JsonProperty("IsInherit")]
+        [Newtonsoft.Json.JsonProperty("IsInherit")]
         public long? IsInherit{ get; set; }
 
         /// <summary>
         /// 用户自定义主键，需唯一
         /// </summary>
-        [JsonProperty("CustomKey")]
+        [Newtonsoft.Json.JsonProperty("CustomKey")]
         public string CustomKey{ get; set; }
 
         /// <summary>
         /// 任务来源信息
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public KVPair[] SourceInfo{ get; set; }
 
 

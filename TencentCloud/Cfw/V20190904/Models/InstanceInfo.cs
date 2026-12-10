@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceInfo : AbstractModel
+    public class InstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appid信息
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 资产来源
         /// 1公网 2内网
         /// </summary>
-        [JsonProperty("InsSource")]
+        [Newtonsoft.Json.JsonProperty("InsSource")]
         public string InsSource{ get; set; }
 
         /// <summary>
         /// 资产类型
         ///  3是cvm实例,4是clb实例,5是eni实例,6是mysql,7是redis,8是NAT,9是VPN,10是ES,11是MARIADB,12是KAFKA 13 NATFW
         /// </summary>
-        [JsonProperty("InsType")]
+        [Newtonsoft.Json.JsonProperty("InsType")]
         public long? InsType{ get; set; }
 
         /// <summary>
         /// 资产id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 资产名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 漏洞数
         /// </summary>
-        [JsonProperty("LeakNum")]
+        [Newtonsoft.Json.JsonProperty("LeakNum")]
         public string LeakNum{ get; set; }
 
         /// <summary>
         /// 端口数
         /// </summary>
-        [JsonProperty("PortNum")]
+        [Newtonsoft.Json.JsonProperty("PortNum")]
         public string PortNum{ get; set; }
 
         /// <summary>
         /// 内网ip
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 公网ip
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("RegionKey")]
+        [Newtonsoft.Json.JsonProperty("RegionKey")]
         public string RegionKey{ get; set; }
 
         /// <summary>
         /// 资产路径
         /// </summary>
-        [JsonProperty("ResourcePath")]
+        [Newtonsoft.Json.JsonProperty("ResourcePath")]
         public string[] ResourcePath{ get; set; }
 
         /// <summary>
         /// 扫描结果
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string[] Server{ get; set; }
 
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// vpc名称
         /// </summary>
-        [JsonProperty("VPCName")]
+        [Newtonsoft.Json.JsonProperty("VPCName")]
         public string VPCName{ get; set; }
 
         /// <summary>
         /// vpcid信息
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

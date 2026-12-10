@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaTranscodeInfo : AbstractModel
+    public class MediaTranscodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 各规格的转码信息集合，每个元素代表一个规格的转码结果。
         /// </summary>
-        [JsonProperty("TranscodeSet")]
+        [Newtonsoft.Json.JsonProperty("TranscodeSet")]
         public MediaTranscodeItem[] TranscodeSet{ get; set; }
 
 

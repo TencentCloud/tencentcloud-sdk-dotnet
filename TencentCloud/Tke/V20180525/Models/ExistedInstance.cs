@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExistedInstance : AbstractModel
+    public class ExistedInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例是否支持加入集群(TRUE 可以加入 FALSE 不能加入)。
         /// </summary>
-        [JsonProperty("Usable")]
+        [Newtonsoft.Json.JsonProperty("Usable")]
         public bool? Usable{ get; set; }
 
         /// <summary>
         /// 实例不支持加入的原因。
         /// </summary>
-        [JsonProperty("UnusableReason")]
+        [Newtonsoft.Json.JsonProperty("UnusableReason")]
         public string UnusableReason{ get; set; }
 
         /// <summary>
         /// 实例已经所在的集群ID。
         /// </summary>
-        [JsonProperty("AlreadyInCluster")]
+        [Newtonsoft.Json.JsonProperty("AlreadyInCluster")]
         public string AlreadyInCluster{ get; set; }
 
         /// <summary>
         /// 实例ID形如：ins-e55paxnt。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例主网卡的内网IP列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
         /// <summary>
@@ -66,49 +64,49 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddresses")]
         public string[] PublicIpAddresses{ get; set; }
 
         /// <summary>
         /// 创建时间。按照ISO8601标准表示，并且使用UTC时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 实例的CPU核数，单位：核。
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public ulong? CPU{ get; set; }
 
         /// <summary>
         /// 实例内存容量，单位：GB。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// 操作系统名称。
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// 实例机型。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 伸缩组ID
         /// </summary>
-        [JsonProperty("AutoscalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoscalingGroupId")]
         public string AutoscalingGroupId{ get; set; }
 
         /// <summary>
         /// 实例计费模式。取值范围： PREPAID：表示预付费，即包年包月 POSTPAID_BY_HOUR：表示后付费，即按量计费 CDHPAID：CDH付费，即只对CDH计费，不对CDH上的实例计费。
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
@@ -116,7 +114,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IPv6Addresses")]
+        [Newtonsoft.Json.JsonProperty("IPv6Addresses")]
         public string[] IPv6Addresses{ get; set; }
 
 

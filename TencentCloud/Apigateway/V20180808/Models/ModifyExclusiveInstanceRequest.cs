@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyExclusiveInstanceRequest : AbstractModel
+    public class ModifyExclusiveInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 独享实例唯一id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 独享实例name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 独享实例描述
         /// </summary>
-        [JsonProperty("InstanceDescription")]
+        [Newtonsoft.Json.JsonProperty("InstanceDescription")]
         public string InstanceDescription{ get; set; }
 
         /// <summary>
         /// 独享实例参数配置
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public InstanceParameterInput[] Parameters{ get; set; }
 
 

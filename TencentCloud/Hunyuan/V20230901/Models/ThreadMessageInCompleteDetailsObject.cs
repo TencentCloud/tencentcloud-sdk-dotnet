@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThreadMessageInCompleteDetailsObject : AbstractModel
+    public class ThreadMessageInCompleteDetailsObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话消息未完成原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePowerOnWorkOrderRequest : AbstractModel
+    public class CreatePowerOnWorkOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机房id
         /// </summary>
-        [JsonProperty("IdcId")]
+        [Newtonsoft.Json.JsonProperty("IdcId")]
         public ulong? IdcId{ get; set; }
 
         /// <summary>
         /// 设备类型，server, netDevice
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 设备sn列表
         /// </summary>
-        [JsonProperty("DeviceSnList")]
+        [Newtonsoft.Json.JsonProperty("DeviceSnList")]
         public string[] DeviceSnList{ get; set; }
 
 

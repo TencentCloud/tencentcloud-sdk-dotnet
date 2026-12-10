@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppSubStatusInfo : AbstractModel
+    public class AppSubStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审批记录ID (当sub_status_list包含PUBLISH_APPROVING时有效)
         /// </summary>
-        [JsonProperty("ApprovalId")]
+        [Newtonsoft.Json.JsonProperty("ApprovalId")]
         public string ApprovalId{ get; set; }
 
         /// <summary>
         /// 应用子状态列表 (可能同时处于多个子状态)
         /// </summary>
-        [JsonProperty("SubStatusList")]
+        [Newtonsoft.Json.JsonProperty("SubStatusList")]
         public long?[] SubStatusList{ get; set; }
 
 

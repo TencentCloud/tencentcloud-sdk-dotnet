@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEventsRequest : AbstractModel
+    public class DescribeEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 起始时间戳（单位秒，不超过当前时间 90 天）
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间戳（单位秒，查询时间跨度小于 30 天）
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// 查看更多日志的凭证
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public ulong? NextToken{ get; set; }
 
         /// <summary>
         /// 返回日志的最大条数（最大 50 条）
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
         /// <summary>
@@ -65,13 +63,13 @@ namespace TencentCloud.Cloudaudit.V20190319.Models
         /// Tags：标签（AttributeValue格式：[{"key":"*","value":"*"}]）
         /// 备注:检索的各个条件间是与的关系,EventName传多个值内部是或的关系）
         /// </summary>
-        [JsonProperty("LookupAttributes")]
+        [Newtonsoft.Json.JsonProperty("LookupAttributes")]
         public LookupAttribute[] LookupAttributes{ get; set; }
 
         /// <summary>
         /// 是否返回 IP 归属地（1 返回，0 不返回）
         /// </summary>
-        [JsonProperty("IsReturnLocation")]
+        [Newtonsoft.Json.JsonProperty("IsReturnLocation")]
         public ulong? IsReturnLocation{ get; set; }
 
 

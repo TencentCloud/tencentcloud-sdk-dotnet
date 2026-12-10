@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RebateInfoElem : AbstractModel
+    public class RebateInfoElem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代理商账号ID
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 返佣月份，如2018-02
         /// </summary>
-        [JsonProperty("RebateMonth")]
+        [Newtonsoft.Json.JsonProperty("RebateMonth")]
         public string RebateMonth{ get; set; }
 
         /// <summary>
         /// 返佣金额，单位分
         /// </summary>
-        [JsonProperty("Amt")]
+        [Newtonsoft.Json.JsonProperty("Amt")]
         public ulong? Amt{ get; set; }
 
         /// <summary>
         /// 月度业绩，单位分
         /// </summary>
-        [JsonProperty("MonthSales")]
+        [Newtonsoft.Json.JsonProperty("MonthSales")]
         public ulong? MonthSales{ get; set; }
 
         /// <summary>
         /// 季度业绩，单位分
         /// </summary>
-        [JsonProperty("QuarterSales")]
+        [Newtonsoft.Json.JsonProperty("QuarterSales")]
         public ulong? QuarterSales{ get; set; }
 
         /// <summary>
         /// NORMAL(正常)/HAS_OVERDUE_BILL(欠费)/NO_CONTRACT(缺合同)
         /// </summary>
-        [JsonProperty("ExceptionFlag")]
+        [Newtonsoft.Json.JsonProperty("ExceptionFlag")]
         public string ExceptionFlag{ get; set; }
 
 

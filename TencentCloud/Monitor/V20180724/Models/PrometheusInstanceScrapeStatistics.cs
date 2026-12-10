@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusInstanceScrapeStatistics : AbstractModel
+    public class PrometheusInstanceScrapeStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 每秒被采集的点数
         /// </summary>
-        [JsonProperty("ScrapedRate")]
+        [Newtonsoft.Json.JsonProperty("ScrapedRate")]
         public float? ScrapedRate{ get; set; }
 
         /// <summary>
         /// 集群指标列表
         /// </summary>
-        [JsonProperty("Clusters")]
+        [Newtonsoft.Json.JsonProperty("Clusters")]
         public PrometheusClusterScrapeStatistics[] Clusters{ get; set; }
 
         /// <summary>
         /// 非容器指标列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Global")]
+        [Newtonsoft.Json.JsonProperty("Global")]
         public PrometheusClusterScrapeStatistics[] Global{ get; set; }
 
         /// <summary>
         /// 过滤前的每秒指标采集速率
         /// </summary>
-        [JsonProperty("SamplesRate")]
+        [Newtonsoft.Json.JsonProperty("SamplesRate")]
         public float? SamplesRate{ get; set; }
 
 

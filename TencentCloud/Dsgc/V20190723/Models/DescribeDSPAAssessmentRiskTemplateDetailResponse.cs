@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPAAssessmentRiskTemplateDetailResponse : AbstractModel
+    public class DescribeDSPAAssessmentRiskTemplateDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// 模板名称
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 模板的描述
         /// </summary>
-        [JsonProperty("TemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TemplateDescription")]
         public string TemplateDescription{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("RiskLevelId")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelId")]
         public long? RiskLevelId{ get; set; }
 
         /// <summary>
         /// 风险等级名称
         /// </summary>
-        [JsonProperty("RiskLevelName")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelName")]
         public string RiskLevelName{ get; set; }
 
         /// <summary>
         /// 脆弱项配置列表
         /// </summary>
-        [JsonProperty("RiskItemList")]
+        [Newtonsoft.Json.JsonProperty("RiskItemList")]
         public AssessmentRiskItem[] RiskItemList{ get; set; }
 
         /// <summary>
         /// 脆弱项配置条数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 被任务引用次数
         /// </summary>
-        [JsonProperty("TaskCitations")]
+        [Newtonsoft.Json.JsonProperty("TaskCitations")]
         public long? TaskCitations{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

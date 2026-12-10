@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindingPolicyTagRequest : AbstractModel
+    public class BindingPolicyTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 固定取值 monitor
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 策略ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// 用于实例、实例组绑定和解绑接口（BindingPolicyObject、UnBindingAllPolicyObject、UnBindingPolicyObject）的策略 ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 产品类型
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 策略标签
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public PolicyTag Tag{ get; set; }
 
         /// <summary>
         /// 实例分组ID
         /// </summary>
-        [JsonProperty("InstanceGroupId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupId")]
         public long? InstanceGroupId{ get; set; }
 
         /// <summary>
         /// 批量绑定标签
         /// </summary>
-        [JsonProperty("BatchTag")]
+        [Newtonsoft.Json.JsonProperty("BatchTag")]
         public PolicyTag[] BatchTag{ get; set; }
 
         /// <summary>
         /// 是否同步eb
         /// </summary>
-        [JsonProperty("EbEventFlag")]
+        [Newtonsoft.Json.JsonProperty("EbEventFlag")]
         public long? EbEventFlag{ get; set; }
 
         /// <summary>
         /// 事件配置的告警
         /// </summary>
-        [JsonProperty("EbSubject")]
+        [Newtonsoft.Json.JsonProperty("EbSubject")]
         public string EbSubject{ get; set; }
 
         /// <summary>
         /// 标识标签取交/并集关系
         /// </summary>
-        [JsonProperty("TagOperation")]
+        [Newtonsoft.Json.JsonProperty("TagOperation")]
         public string TagOperation{ get; set; }
 
 

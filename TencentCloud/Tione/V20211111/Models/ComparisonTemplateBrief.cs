@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComparisonTemplateBrief : AbstractModel
+    public class ComparisonTemplateBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评测模板ID
         /// </summary>
-        [JsonProperty("EvaluationTemplateId")]
+        [Newtonsoft.Json.JsonProperty("EvaluationTemplateId")]
         public string EvaluationTemplateId{ get; set; }
 
         /// <summary>
         /// 评测模板名称，取任务创建时的名称快照；模板改名或删除后仍按创建时的名称展示
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 评测类别，QUALITY 为效果评测、EFFICIENCY 为性能评测
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
 

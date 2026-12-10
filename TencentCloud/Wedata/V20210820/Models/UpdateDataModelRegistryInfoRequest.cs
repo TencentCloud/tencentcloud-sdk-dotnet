@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDataModelRegistryInfoRequest : AbstractModel
+    public class UpdateDataModelRegistryInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云应用的实例id
         /// </summary>
-        [JsonProperty("CloudappId")]
+        [Newtonsoft.Json.JsonProperty("CloudappId")]
         public string CloudappId{ get; set; }
 
         /// <summary>
         /// 数语的CAM角色
         /// </summary>
-        [JsonProperty("AppCamRole")]
+        [Newtonsoft.Json.JsonProperty("AppCamRole")]
         public string AppCamRole{ get; set; }
 
         /// <summary>
         /// 数语的公网访问ip
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 数语的公网访问端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 数语的CAM角色id
         /// </summary>
-        [JsonProperty("AppCamRoleId")]
+        [Newtonsoft.Json.JsonProperty("AppCamRoleId")]
         public string AppCamRoleId{ get; set; }
 
         /// <summary>
         /// 服务提供方
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// 租户id
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// 主账号id
         /// </summary>
-        [JsonProperty("OwnId")]
+        [Newtonsoft.Json.JsonProperty("OwnId")]
         public string OwnId{ get; set; }
 
         /// <summary>
         /// VpcId
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Vpc地域
         /// </summary>
-        [JsonProperty("VpcRegion")]
+        [Newtonsoft.Json.JsonProperty("VpcRegion")]
         public string VpcRegion{ get; set; }
 
         /// <summary>
         /// 数语的内网访问ip
         /// </summary>
-        [JsonProperty("Pip")]
+        [Newtonsoft.Json.JsonProperty("Pip")]
         public string Pip{ get; set; }
 
         /// <summary>
         /// 数语的内网访问端口
         /// </summary>
-        [JsonProperty("Pport")]
+        [Newtonsoft.Json.JsonProperty("Pport")]
         public ulong? Pport{ get; set; }
 
         /// <summary>
         /// 是否开放公网访问数语, 1:是，0:否，默认1开放
         /// </summary>
-        [JsonProperty("IsPublic")]
+        [Newtonsoft.Json.JsonProperty("IsPublic")]
         public ulong? IsPublic{ get; set; }
 
 

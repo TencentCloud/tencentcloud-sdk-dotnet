@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudNativeAPIGatewayConsumerRequest : AbstractModel
+    public class ModifyCloudNativeAPIGatewayConsumerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例id</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>消费者 ID。</p>
         /// </summary>
-        [JsonProperty("ConsumerId")]
+        [Newtonsoft.Json.JsonProperty("ConsumerId")]
         public string ConsumerId{ get; set; }
 
         /// <summary>
         /// <p>消费者名称，最长 60 字符。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>消费者优先级</p><p>枚举值：</p><ul><li>High： 高优</li><li>Medium： 中优</li><li>Low： 低优</li></ul>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public string Priority{ get; set; }
 
         /// <summary>
         /// <p>消费者描述。最长 200 字符。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

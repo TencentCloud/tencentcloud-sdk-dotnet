@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyValuePair : AbstractModel
+    public class KeyValuePair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 键名。每个键名不能为空，长度为 1-512 个字符，支持合法 UTF-8 字符。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 键值。入参时不能为空，最大支持 1 MB。出参时若键不存在，则返回空字符串。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 过期时间，遵循 ISO 8601 标准，格式为 YYYY-MM-DDThh:mm:ssZ（UTC 时间）。出参时若为空字符串，表示该键值对永不过期。
         /// </summary>
-        [JsonProperty("Expiration")]
+        [Newtonsoft.Json.JsonProperty("Expiration")]
         public string Expiration{ get; set; }
 
 

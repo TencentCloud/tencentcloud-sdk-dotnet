@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricInfo : AbstractModel
+    public class MetricInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 后台指标
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 前台展示指标名称
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 指标描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 指标类型
         /// </summary>
-        [JsonProperty("MetricType")]
+        [Newtonsoft.Json.JsonProperty("MetricType")]
         public string MetricType{ get; set; }
 
         /// <summary>
         /// 默认指标单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 指标支持的聚合函数
         /// </summary>
-        [JsonProperty("Aggregations")]
+        [Newtonsoft.Json.JsonProperty("Aggregations")]
         public AggregationLegend[] Aggregations{ get; set; }
 
         /// <summary>
         /// 是否内部指标，内部指标不可在前台提供用户自由选择
         /// </summary>
-        [JsonProperty("InnerMetric")]
+        [Newtonsoft.Json.JsonProperty("InnerMetric")]
         public bool? InnerMetric{ get; set; }
 
 

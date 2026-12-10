@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TEHDConfig : AbstractModel
+    public class TEHDConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 极速高清类型，可选值：<li>TEHD-100 表示极速高清-100;</li> <li>OFF 表示关闭极速高清。</li>不填表示 OFF。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 视频码率上限，当 Type 指定了极速高清类型时有效。
         /// 不填或填0表示由云点播自动设置码率上限。
         /// </summary>
-        [JsonProperty("MaxVideoBitrate")]
+        [Newtonsoft.Json.JsonProperty("MaxVideoBitrate")]
         public ulong? MaxVideoBitrate{ get; set; }
 
 

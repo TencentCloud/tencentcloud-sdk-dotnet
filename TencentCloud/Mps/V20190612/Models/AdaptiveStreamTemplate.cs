@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdaptiveStreamTemplate : AbstractModel
+    public class AdaptiveStreamTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频参数信息。
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public AudioTemplateInfo Audio{ get; set; }
 
         /// <summary>
         /// 视频参数信息。
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public VideoTemplateInfo Video{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0：否，</li>
         /// <li>1：是。</li>
         /// </summary>
-        [JsonProperty("RemoveAudio")]
+        [Newtonsoft.Json.JsonProperty("RemoveAudio")]
         public ulong? RemoveAudio{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0：否，</li>
         /// <li>1：是。</li>
         /// </summary>
-        [JsonProperty("RemoveVideo")]
+        [Newtonsoft.Json.JsonProperty("RemoveVideo")]
         public ulong? RemoveVideo{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：参数只在自适应转码使用音轨合并多音轨时使用, 参数数组长度最大为64。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioList")]
+        [Newtonsoft.Json.JsonProperty("AudioList")]
         public AudioTemplateInfo[] AudioList{ get; set; }
 
 

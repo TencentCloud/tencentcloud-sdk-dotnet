@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLaunchTemplateVersionsRequest : AbstractModel
+    public class DescribeLaunchTemplateVersionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 启动模板ID。
         /// </summary>
-        [JsonProperty("LaunchTemplateId")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateId")]
         public string LaunchTemplateId{ get; set; }
 
         /// <summary>
         /// 实例启动模板列表。
         /// </summary>
-        [JsonProperty("LaunchTemplateVersions")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateVersions")]
         public ulong?[] LaunchTemplateVersions{ get; set; }
 
         /// <summary>
         /// 通过范围指定版本时的最小版本号，默认为0。
         /// </summary>
-        [JsonProperty("MinVersion")]
+        [Newtonsoft.Json.JsonProperty("MinVersion")]
         public ulong? MinVersion{ get; set; }
 
         /// <summary>
         /// 通过范围指定版本时的最大版本号，默认为30。
         /// </summary>
-        [JsonProperty("MaxVersion")]
+        [Newtonsoft.Json.JsonProperty("MaxVersion")]
         public ulong? MaxVersion{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。关于`Offset`的更进一步介绍请参考 API [简介](https://cloud.tencent.com/document/api/213/15688)中的相关小节。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。关于`Limit`的更进一步介绍请参考 API [简介](https://cloud.tencent.com/document/api/213/15688)中的相关小节。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 是否查询默认版本。默认值：false
         /// </summary>
-        [JsonProperty("DefaultVersion")]
+        [Newtonsoft.Json.JsonProperty("DefaultVersion")]
         public bool? DefaultVersion{ get; set; }
 
 

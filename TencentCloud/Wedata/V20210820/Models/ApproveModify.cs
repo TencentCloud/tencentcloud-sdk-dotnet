@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApproveModify : AbstractModel
+    public class ApproveModify : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审批单id
         /// </summary>
-        [JsonProperty("ApproveId")]
+        [Newtonsoft.Json.JsonProperty("ApproveId")]
         public string ApproveId{ get; set; }
 
         /// <summary>
         /// 是否修改成功
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public bool? Success{ get; set; }
 
 

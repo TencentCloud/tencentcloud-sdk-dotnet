@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditCorpTagRequest : AbstractModel
+    public class EditCorpTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 标签名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 导入标签的模式(manual/auto)
         /// </summary>
-        [JsonProperty("ImportType")]
+        [Newtonsoft.Json.JsonProperty("ImportType")]
         public string ImportType{ get; set; }
 
         /// <summary>
         /// 自动导入标签表的id
         /// </summary>
-        [JsonProperty("AutoImportTagTableId")]
+        [Newtonsoft.Json.JsonProperty("AutoImportTagTableId")]
         public long? AutoImportTagTableId{ get; set; }
 
         /// <summary>
         /// 自动导入标签的关联字段
         /// </summary>
-        [JsonProperty("AutoImportField")]
+        [Newtonsoft.Json.JsonProperty("AutoImportField")]
         public string AutoImportField{ get; set; }
 
         /// <summary>
         /// 是否异步请求
         /// </summary>
-        [JsonProperty("AsyncRequest")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequest")]
         public bool? AsyncRequest{ get; set; }
 
         /// <summary>
         /// 自动导入标签表的表名
         /// </summary>
-        [JsonProperty("AutoImportTagTableName")]
+        [Newtonsoft.Json.JsonProperty("AutoImportTagTableName")]
         public string AutoImportTagTableName{ get; set; }
 
         /// <summary>
         /// 事务id
         /// </summary>
-        [JsonProperty("TranId")]
+        [Newtonsoft.Json.JsonProperty("TranId")]
         public string TranId{ get; set; }
 
 

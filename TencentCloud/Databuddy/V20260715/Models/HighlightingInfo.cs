@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HighlightingInfo : AbstractModel
+    public class HighlightingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// <p>资产全名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FullName")]
+        [Newtonsoft.Json.JsonProperty("FullName")]
         public string FullName{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>代码片段</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeFragments")]
+        [Newtonsoft.Json.JsonProperty("CodeFragments")]
         public Fragment[] CodeFragments{ get; set; }
 
         /// <summary>
         /// <p>文本片段</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextFragments")]
+        [Newtonsoft.Json.JsonProperty("TextFragments")]
         public Fragment[] TextFragments{ get; set; }
 
         /// <summary>
         /// <p>标签(废弃)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagFragments")]
+        [Newtonsoft.Json.JsonProperty("TagFragments")]
         public TagInfo[] TagFragments{ get; set; }
 
         /// <summary>
         /// <p>别名高亮片段列表。使用场景：资产别名命中关键词时，返回带 <em></em> 标签的高亮片段供前端渲染</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AliasFragments")]
+        [Newtonsoft.Json.JsonProperty("AliasFragments")]
         public string[] AliasFragments{ get; set; }
 
 

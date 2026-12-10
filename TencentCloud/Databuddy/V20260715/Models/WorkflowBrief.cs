@@ -17,158 +17,156 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowBrief : AbstractModel
+    public class WorkflowBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作流名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// <p>工作流ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>创建人UIN</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// <p>工作流负责人用户名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerUserName")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserName")]
         public string OwnerUserName{ get; set; }
 
         /// <summary>
         /// <p>工作流负责人UIN</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerUserUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserUin")]
         public string OwnerUserUin{ get; set; }
 
         /// <summary>
         /// <p>工作流负责人展示名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerDisplayName")]
+        [Newtonsoft.Json.JsonProperty("OwnerDisplayName")]
         public string OwnerDisplayName{ get; set; }
 
         /// <summary>
         /// <p>创建时间，单位：毫秒时间戳</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间，单位：毫秒时间戳</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelList")]
+        [Newtonsoft.Json.JsonProperty("LabelList")]
         public LabelBrief[] LabelList{ get; set; }
 
         /// <summary>
         /// <p>工作流调度配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public WorkflowTriggerConfiguration[] Trigger{ get; set; }
 
         /// <summary>
         /// <p>工作流运行人UIN</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunUserUin")]
+        [Newtonsoft.Json.JsonProperty("RunUserUin")]
         public string RunUserUin{ get; set; }
 
         /// <summary>
         /// <p>工作流运行人用户名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunUserName")]
+        [Newtonsoft.Json.JsonProperty("RunUserName")]
         public string RunUserName{ get; set; }
 
         /// <summary>
         /// <p>工作流任务节点列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskList")]
+        [Newtonsoft.Json.JsonProperty("TaskList")]
         public WorkflowTaskNodeBrief[] TaskList{ get; set; }
 
         /// <summary>
         /// <p>工作流运行情况列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowRunList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunList")]
         public WorkflowRunBrief[] WorkflowRunList{ get; set; }
 
         /// <summary>
         /// <p>资源组信息列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupInfoList")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupInfoList")]
         public ResourceGroupInfo[] ResourceGroupInfoList{ get; set; }
 
         /// <summary>
         /// <p>授权权限类型<br>PERMISSION_TYPE_UNSPECIFIED：未指定权限<br>MANAGE : 管理权限：包含所有操作权限<br>RUN : 运行权限：可执行实体<br>VIEW : 查看权限：可查看实体内容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public string Permission{ get; set; }
 
         /// <summary>
         /// <p>工作流绑定的 Bundle 唯一标识，未绑定时为空</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// <p>Bundle信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
         /// <summary>
         /// <p>Git配置ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GitConfigId")]
+        [Newtonsoft.Json.JsonProperty("GitConfigId")]
         public string GitConfigId{ get; set; }
 
         /// <summary>
         /// <p>Git分支信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GitBranch")]
+        [Newtonsoft.Json.JsonProperty("GitBranch")]
         public string GitBranch{ get; set; }
 
 

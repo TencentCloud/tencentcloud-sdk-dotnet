@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomRiskRuleDetailItem : AbstractModel
+    public class CustomRiskRuleDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 规则开启状态
+        /// <p>规则开启状态</p><p>枚举值：</p><ul><li>enable： 已开启</li><li>disable： 已关闭</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// 租户ID
+        /// <p>租户ID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
 

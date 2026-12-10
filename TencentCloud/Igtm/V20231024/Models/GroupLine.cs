@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupLine : AbstractModel
+    public class GroupLine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组线路id
         /// </summary>
-        [JsonProperty("DnsLineId")]
+        [Newtonsoft.Json.JsonProperty("DnsLineId")]
         public ulong? DnsLineId{ get; set; }
 
         /// <summary>
         /// 父节点 0为根节点
         /// </summary>
-        [JsonProperty("Parent")]
+        [Newtonsoft.Json.JsonProperty("Parent")]
         public ulong? Parent{ get; set; }
 
         /// <summary>
         /// 线路名
         /// </summary>
-        [JsonProperty("LineName")]
+        [Newtonsoft.Json.JsonProperty("LineName")]
         public string LineName{ get; set; }
 
         /// <summary>
         /// 10=9 DNSPod 线路 id
         /// </summary>
-        [JsonProperty("LineId")]
+        [Newtonsoft.Json.JsonProperty("LineId")]
         public string LineId{ get; set; }
 
         /// <summary>
         /// 是否已使用过
         /// </summary>
-        [JsonProperty("Useful")]
+        [Newtonsoft.Json.JsonProperty("Useful")]
         public bool? Useful{ get; set; }
 
         /// <summary>
         /// 0为未使用
         /// </summary>
-        [JsonProperty("SubGroup")]
+        [Newtonsoft.Json.JsonProperty("SubGroup")]
         public ulong? SubGroup{ get; set; }
 
         /// <summary>
         /// 权限标识
         /// </summary>
-        [JsonProperty("LinePackage")]
+        [Newtonsoft.Json.JsonProperty("LinePackage")]
         public ulong? LinePackage{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
 

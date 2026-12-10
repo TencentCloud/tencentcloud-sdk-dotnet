@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppRequest : AbstractModel
+    public class DescribeAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("AppBizId")]
+        [Newtonsoft.Json.JsonProperty("AppBizId")]
         public string AppBizId{ get; set; }
 
         /// <summary>
         /// 应用类型；knowledge_qa-知识问答管理；summary-知识摘要；classifys-知识标签提取
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// 是否发布后的配置
         /// </summary>
-        [JsonProperty("IsRelease")]
+        [Newtonsoft.Json.JsonProperty("IsRelease")]
         public bool? IsRelease{ get; set; }
 
 

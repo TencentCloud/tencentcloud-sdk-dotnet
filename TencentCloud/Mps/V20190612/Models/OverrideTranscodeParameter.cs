@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverrideTranscodeParameter : AbstractModel
+    public class OverrideTranscodeParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 封装格式，可选值：mp4、flv、hls、mp3、flac、ogg、m4a。其中，mp3、flac、ogg、m4a 为纯音频文件。
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0：保留；</li>
         /// <li>1：去除。</li>
         /// </summary>
-        [JsonProperty("RemoveVideo")]
+        [Newtonsoft.Json.JsonProperty("RemoveVideo")]
         public ulong? RemoveVideo{ get; set; }
 
         /// <summary>
@@ -43,50 +41,50 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0：保留；</li>
         /// <li>1：去除。</li>
         /// </summary>
-        [JsonProperty("RemoveAudio")]
+        [Newtonsoft.Json.JsonProperty("RemoveAudio")]
         public ulong? RemoveAudio{ get; set; }
 
         /// <summary>
         /// 视频流配置参数。
         /// </summary>
-        [JsonProperty("VideoTemplate")]
+        [Newtonsoft.Json.JsonProperty("VideoTemplate")]
         public VideoTemplateInfoForUpdate VideoTemplate{ get; set; }
 
         /// <summary>
         /// 音频流配置参数。
         /// </summary>
-        [JsonProperty("AudioTemplate")]
+        [Newtonsoft.Json.JsonProperty("AudioTemplate")]
         public AudioTemplateInfoForUpdate AudioTemplate{ get; set; }
 
         /// <summary>
         /// 极速高清转码参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TEHDConfig")]
+        [Newtonsoft.Json.JsonProperty("TEHDConfig")]
         public TEHDConfigForUpdate TEHDConfig{ get; set; }
 
         /// <summary>
         /// 字幕流配置参数。
         /// </summary>
-        [JsonProperty("SubtitleTemplate")]
+        [Newtonsoft.Json.JsonProperty("SubtitleTemplate")]
         public SubtitleTemplate SubtitleTemplate{ get; set; }
 
         /// <summary>
         /// 外挂音轨参数。
         /// </summary>
-        [JsonProperty("AddonAudioStream")]
+        [Newtonsoft.Json.JsonProperty("AddonAudioStream")]
         public MediaInputInfo[] AddonAudioStream{ get; set; }
 
         /// <summary>
         /// 转码扩展字段。
         /// </summary>
-        [JsonProperty("StdExtInfo")]
+        [Newtonsoft.Json.JsonProperty("StdExtInfo")]
         public string StdExtInfo{ get; set; }
 
         /// <summary>
         /// 要插入的字幕文件。
         /// </summary>
-        [JsonProperty("AddOnSubtitles")]
+        [Newtonsoft.Json.JsonProperty("AddOnSubtitles")]
         public AddOnSubtitle[] AddOnSubtitles{ get; set; }
 
 

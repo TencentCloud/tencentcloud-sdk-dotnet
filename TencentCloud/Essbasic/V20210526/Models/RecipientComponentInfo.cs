@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecipientComponentInfo : AbstractModel
+    public class RecipientComponentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参与方的角色ID
         /// </summary>
-        [JsonProperty("RecipientId")]
+        [Newtonsoft.Json.JsonProperty("RecipientId")]
         public string RecipientId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <ul><li> **0** : 还没有填写</li>
         /// <li> **1** : 已经填写</li></ul>
         /// </summary>
-        [JsonProperty("RecipientFillStatus")]
+        [Newtonsoft.Json.JsonProperty("RecipientFillStatus")]
         public string RecipientFillStatus{ get; set; }
 
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <ul><li> **true** : 是发起方角色</li>
         /// <li> **false** : 不是发起方角色</li></ul>
         /// </summary>
-        [JsonProperty("IsPromoter")]
+        [Newtonsoft.Json.JsonProperty("IsPromoter")]
         public bool? IsPromoter{ get; set; }
 
         /// <summary>
         /// 此角色的填写控件列表
         /// </summary>
-        [JsonProperty("Components")]
+        [Newtonsoft.Json.JsonProperty("Components")]
         public FilledComponent[] Components{ get; set; }
 
 

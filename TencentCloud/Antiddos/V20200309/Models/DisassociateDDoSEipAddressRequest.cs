@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateDDoSEipAddressRequest : AbstractModel
+    public class DisassociateDDoSEipAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源实例ID，实例ID形如：bgpip-0000011x。只能填写高防IP实例。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 资源实例ID对应的高防弹性公网IP。
         /// </summary>
-        [JsonProperty("Eip")]
+        [Newtonsoft.Json.JsonProperty("Eip")]
         public string Eip{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TalkActivationStatusInfo : AbstractModel
+    public class TalkActivationStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID，产品ID_设备名称
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 过期时间，秒级时间戳
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// TWeTalk类型：1-基础版；2-高级版；3-多模态；
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public long? ServiceType{ get; set; }
 
 

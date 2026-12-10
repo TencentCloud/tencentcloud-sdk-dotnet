@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchLogRequest : AbstractModel
+    public class SearchLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要检索分析的日志的起始时间，Unix时间戳（毫秒）
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public long? From{ get; set; }
 
         /// <summary>
         /// 要检索分析的日志的结束时间，Unix时间戳（毫秒）
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public long? To{ get; set; }
 
         /// <summary>
         /// 检索分析语句，需要进行base64编码，最大长度为12KB语句由 <a href="https://cloud.tencent.com/document/product/614/47044" target="_blank">[检索条件]</a> | <a href="https://cloud.tencent.com/document/product/614/44061" target="_blank">[SQL语句]</a>构成，无需对日志进行统计分析时，可省略其中的管道符<code> | </code>及SQL语句使用*或空字符串可查询所有日志
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0：Lucene语法，1：CQL语法。
         /// 详细说明参见<a href="https://cloud.tencent.com/document/product/614/47044#RetrievesConditionalRules" target="_blank">检索条件语法规则</a>
         /// </summary>
-        [JsonProperty("SyntaxRule")]
+        [Newtonsoft.Json.JsonProperty("SyntaxRule")]
         public ulong? SyntaxRule{ get; set; }
 
         /// <summary>
         /// 日志主题ID，可以通过DescribeTopics接口获取,访问日志主题ID和攻击日志主题ID方式不同，注意DescribeTopics接口使用方法
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// * 仅当检索分析语句(Query)不包含SQL时有效
         /// * SQL结果排序方式参考<a href="https://cloud.tencent.com/document/product/614/58978" target="_blank">SQL ORDER BY语法</a>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// * Context:透传上次接口返回的Context值，获取后续更多日志，总计最多可获取1万条原始日志
         /// * Offset:偏移量，表示从第几行开始返回原始日志，无日志条数限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// * 不能与Context参数同时使用
         /// * 仅适用于单日志主题检索
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
@@ -95,7 +93,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// * 仅适用于单日志主题检索，检索多个日志主题时，请使用Topics中的Context
         /// * 仅当检索分析语句(Query)不包含SQL时有效，SQL获取后续结果参考<a href="https://cloud.tencent.com/document/product/614/58977" target="_blank">SQL LIMIT语法</a>
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
@@ -105,7 +103,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 1：不采样，即精确分析
         /// 默认值为1
         /// </summary>
-        [JsonProperty("SamplingRate")]
+        [Newtonsoft.Json.JsonProperty("SamplingRate")]
         public float? SamplingRate{ get; set; }
 
         /// <summary>
@@ -113,7 +111,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 为false时代表使用老的检索结果返回方式, 输出AnalysisResults和ColNames有效
         /// 两种返回方式在编码格式上有少量区别，建议使用true
         /// </summary>
-        [JsonProperty("UseNewAnalysis")]
+        [Newtonsoft.Json.JsonProperty("UseNewAnalysis")]
         public bool? UseNewAnalysis{ get; set; }
 
 

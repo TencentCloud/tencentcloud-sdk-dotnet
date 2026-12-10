@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRelatedUsersRequest : AbstractModel
+    public class DescribeRelatedUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色id
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public long? RoleId{ get; set; }
 
         /// <summary>
         /// 环境id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// 页面含量
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 环境类型
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// 新角色id
         /// </summary>
-        [JsonProperty("RoleStringId")]
+        [Newtonsoft.Json.JsonProperty("RoleStringId")]
         public string RoleStringId{ get; set; }
 
 

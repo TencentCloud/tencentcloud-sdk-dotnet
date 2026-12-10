@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageSensitiveInfo : AbstractModel
+    public class ImageSensitiveInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>敏感信息行为类型</p><p>枚举值：</p><ul><li>1： 以root账号启动</li><li>2： 代码泄露</li><li>3： 凭据泄露</li></ul>
         /// </summary>
-        [JsonProperty("Behavior")]
+        [Newtonsoft.Json.JsonProperty("Behavior")]
         public ulong? Behavior{ get; set; }
 
         /// <summary>
         /// <p>规则类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// <p>风险级别</p><p>枚举值：</p><ul><li>1： 低风险</li><li>2： 中分线</li><li>3： 高风险</li><li>4： 严重风险</li></ul>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>风险描述</p>
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// <p>风险内容</p>
         /// </summary>
-        [JsonProperty("InstructionContent")]
+        [Newtonsoft.Json.JsonProperty("InstructionContent")]
         public string InstructionContent{ get; set; }
 
         /// <summary>
         /// <p>镜像id</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>所属账号名</p>
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
         /// <p>所属账号uin</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>所属账号appid</p>
         /// </summary>
-        [JsonProperty("OwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
         /// <p>影响镜像数</p>
         /// </summary>
-        [JsonProperty("AffectImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectImageCount")]
         public ulong? AffectImageCount{ get; set; }
 
         /// <summary>
         /// <p>镜像层Id</p>
         /// </summary>
-        [JsonProperty("LayerId")]
+        [Newtonsoft.Json.JsonProperty("LayerId")]
         public string LayerId{ get; set; }
 
         /// <summary>
         /// <p>镜像Id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>首次发现时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("FirstFoundTime")]
+        [Newtonsoft.Json.JsonProperty("FirstFoundTime")]
         public string FirstFoundTime{ get; set; }
 
         /// <summary>
         /// <p>最近发现时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("LatestFoundTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFoundTime")]
         public string LatestFoundTime{ get; set; }
 
         /// <summary>
         /// <p>镜像层序号</p>
         /// </summary>
-        [JsonProperty("LayerIndex")]
+        [Newtonsoft.Json.JsonProperty("LayerIndex")]
         public ulong? LayerIndex{ get; set; }
 
         /// <summary>
         /// <p>影响仓库镜像数</p>
         /// </summary>
-        [JsonProperty("AffectedRegistryImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedRegistryImageCount")]
         public ulong? AffectedRegistryImageCount{ get; set; }
 
         /// <summary>
         /// <p>影响CICD镜像数</p>
         /// </summary>
-        [JsonProperty("AffectedCICDImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedCICDImageCount")]
         public ulong? AffectedCICDImageCount{ get; set; }
 
 

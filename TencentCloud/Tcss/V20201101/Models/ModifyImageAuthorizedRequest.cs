@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyImageAuthorizedRequest : AbstractModel
+    public class ModifyImageAuthorizedRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本地镜像是否全部授权的标识，优先权高于根据本地镜像ids授权。等于true时需UpdatedLocalImageCnt大于0。
         /// </summary>
-        [JsonProperty("AllLocalImages")]
+        [Newtonsoft.Json.JsonProperty("AllLocalImages")]
         public bool? AllLocalImages{ get; set; }
 
         /// <summary>
         /// 仓库镜像是否全部授权的标识，优先权高于根据镜像ids授权。等于true时需UpdatedRegistryImageCnt大于0。
         /// </summary>
-        [JsonProperty("AllRegistryImages")]
+        [Newtonsoft.Json.JsonProperty("AllRegistryImages")]
         public bool? AllRegistryImages{ get; set; }
 
         /// <summary>
         /// 指定操作授权的本地镜像数量，判断优先权最高，实际多出的镜像随机忽略，实际不足的部分也忽略。
         /// </summary>
-        [JsonProperty("UpdatedLocalImageCnt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedLocalImageCnt")]
         public ulong? UpdatedLocalImageCnt{ get; set; }
 
         /// <summary>
         /// 指定操作授权的仓库镜像数量，判断优先权最高，实际多出的镜像随机忽略，实际不足的部分也忽略；
         /// </summary>
-        [JsonProperty("UpdatedRegistryImageCnt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedRegistryImageCnt")]
         public ulong? UpdatedRegistryImageCnt{ get; set; }
 
         /// <summary>
         /// 根据满足条件的本地镜像授权,本地镜像来源；ASSETIMAGE:本地镜像列表；IMAGEALL:同步本地镜像；AllLocalImages为false且LocalImageIds为空和UpdatedLocalImageCnt大于0时，需要
         /// </summary>
-        [JsonProperty("ImageSourceType")]
+        [Newtonsoft.Json.JsonProperty("ImageSourceType")]
         public string ImageSourceType{ get; set; }
 
         /// <summary>
         /// 根据满足条件的本地镜像授权，AllLocalImages为false且LocalImageIds为空和UpdatedLocalImageCnt大于0时，需要。
         /// </summary>
-        [JsonProperty("LocalImageFilter")]
+        [Newtonsoft.Json.JsonProperty("LocalImageFilter")]
         public AssetFilters[] LocalImageFilter{ get; set; }
 
         /// <summary>
         /// 根据满足条件的仓库镜像授权，AllRegistryImages为false且RegistryImageIds为空和UpdatedRegistryImageCnt大于0时，需要。
         /// </summary>
-        [JsonProperty("RegistryImageFilter")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageFilter")]
         public AssetFilters[] RegistryImageFilter{ get; set; }
 
         /// <summary>
         /// 根据满足条件的镜像授权,同时排除的本地镜像。
         /// </summary>
-        [JsonProperty("ExcludeLocalImageIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeLocalImageIds")]
         public string[] ExcludeLocalImageIds{ get; set; }
 
         /// <summary>
         /// 根据满足条件的镜像授权,同时排除的仓库镜像。
         /// </summary>
-        [JsonProperty("ExcludeRegistryImageIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeRegistryImageIds")]
         public string[] ExcludeRegistryImageIds{ get; set; }
 
         /// <summary>
         /// 根据本地镜像ids授权，优先权高于根据满足条件的镜像授权。AllLocalImages为false且LocalImageFilter为空和UpdatedLocalImageCnt大于0时，需要。
         /// </summary>
-        [JsonProperty("LocalImageIds")]
+        [Newtonsoft.Json.JsonProperty("LocalImageIds")]
         public string[] LocalImageIds{ get; set; }
 
         /// <summary>
         /// 根据仓库镜像Ids授权，优先权高于根据满足条件的镜像授。AllRegistryImages为false且RegistryImageFilter为空和UpdatedRegistryImageCnt大于0时，需要。
         /// </summary>
-        [JsonProperty("RegistryImageIds")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageIds")]
         public string[] RegistryImageIds{ get; set; }
 
         /// <summary>
         /// 是否仅最新的镜像；RegistryImageFilter不为空且UpdatedRegistryImageCnt大于0时仓库镜像需要。
         /// </summary>
-        [JsonProperty("OnlyShowLatest")]
+        [Newtonsoft.Json.JsonProperty("OnlyShowLatest")]
         public bool? OnlyShowLatest{ get; set; }
 
 

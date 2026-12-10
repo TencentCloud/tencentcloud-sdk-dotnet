@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuLayoutVolume : AbstractModel
+    public class McuLayoutVolume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AppData的内容，会被写入自定义SEI中的app_data字段，长度需小于4096。
         /// </summary>
-        [JsonProperty("AppData")]
+        [Newtonsoft.Json.JsonProperty("AppData")]
         public string AppData{ get; set; }
 
         /// <summary>
         /// SEI消息的payload_type，默认值100，取值范围100-254（244除外，244为我们内部自定义的时间戳SEI）
         /// </summary>
-        [JsonProperty("PayloadType")]
+        [Newtonsoft.Json.JsonProperty("PayloadType")]
         public ulong? PayloadType{ get; set; }
 
         /// <summary>
         /// SEI发送间隔，单位毫秒，默认值为1000。
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// 取值范围[0,1]，填1：发送关键帧时会确保带SEI；填0：发送关键帧时不确保带SEI。默认值为0。
         /// </summary>
-        [JsonProperty("FollowIdr")]
+        [Newtonsoft.Json.JsonProperty("FollowIdr")]
         public ulong? FollowIdr{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterDetail : AbstractModel
+    public class ClusterDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启公网访问
         /// </summary>
-        [JsonProperty("IsOpenPubNetAccess")]
+        [Newtonsoft.Json.JsonProperty("IsOpenPubNetAccess")]
         public bool? IsOpenPubNetAccess{ get; set; }
 
         /// <summary>
         /// 最大算力
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxCpu")]
         public float? MaxCpu{ get; set; }
 
         /// <summary>
         /// 最小算力
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinCpu")]
+        [Newtonsoft.Json.JsonProperty("MinCpu")]
         public float? MinCpu{ get; set; }
 
         /// <summary>
         /// TDSQL-C集群状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 存储用量（单位：MB）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsedStorage")]
+        [Newtonsoft.Json.JsonProperty("UsedStorage")]
         public long? UsedStorage{ get; set; }
 
         /// <summary>
         /// 最大存储量（单位：GB）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageLimit")]
+        [Newtonsoft.Json.JsonProperty("StorageLimit")]
         public long? StorageLimit{ get; set; }
 
         /// <summary>
         /// 数据库类型
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// 数据库类型
         /// </summary>
-        [JsonProperty("DbVersion")]
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
         public string DbVersion{ get; set; }
 
         /// <summary>
         /// 公网访问状态；open开启，opening开启中，closed关闭，closing关闭中
         /// </summary>
-        [JsonProperty("WanStatus")]
+        [Newtonsoft.Json.JsonProperty("WanStatus")]
         public string WanStatus{ get; set; }
 
         /// <summary>
         /// 数据库集群状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// serverless状态
         /// </summary>
-        [JsonProperty("ServerlessStatus")]
+        [Newtonsoft.Json.JsonProperty("ServerlessStatus")]
         public string ServerlessStatus{ get; set; }
 
 

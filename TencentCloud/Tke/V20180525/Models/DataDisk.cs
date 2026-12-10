@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataDisk : AbstractModel
+    public class DataDisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云盘类型
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 文件系统(ext3/ext4/xfs)
         /// </summary>
-        [JsonProperty("FileSystem")]
+        [Newtonsoft.Json.JsonProperty("FileSystem")]
         public string FileSystem{ get; set; }
 
         /// <summary>
         /// 云盘大小(G）
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 是否自动化格式盘并挂载
         /// </summary>
-        [JsonProperty("AutoFormatAndMount")]
+        [Newtonsoft.Json.JsonProperty("AutoFormatAndMount")]
         public bool? AutoFormatAndMount{ get; set; }
 
         /// <summary>
         /// 挂载目录
         /// </summary>
-        [JsonProperty("MountTarget")]
+        [Newtonsoft.Json.JsonProperty("MountTarget")]
         public string MountTarget{ get; set; }
 
         /// <summary>
         /// 挂载设备名或分区名，当且仅当添加已有节点时需要
         /// </summary>
-        [JsonProperty("DiskPartition")]
+        [Newtonsoft.Json.JsonProperty("DiskPartition")]
         public string DiskPartition{ get; set; }
 
 

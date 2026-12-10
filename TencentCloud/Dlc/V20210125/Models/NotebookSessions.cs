@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotebookSessions : AbstractModel
+    public class NotebookSessions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型，当前支持：spark、pyspark、sparkr、sql
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// Session唯一标识
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 代理用户，默认为root
         /// </summary>
-        [JsonProperty("ProxyUser")]
+        [Newtonsoft.Json.JsonProperty("ProxyUser")]
         public string ProxyUser{ get; set; }
 
         /// <summary>
         /// Session状态，包含：not_started（未启动）、starting（已启动）、idle（等待输入）、busy(正在运行statement)、shutting_down（停止）、error（异常）、dead（已退出）、killed（被杀死）、success（正常停止）
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Spark任务返回的AppId
         /// </summary>
-        [JsonProperty("SparkAppId")]
+        [Newtonsoft.Json.JsonProperty("SparkAppId")]
         public string SparkAppId{ get; set; }
 
         /// <summary>
         /// Session名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Session创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 引擎名称
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// 最新的运行时间
         /// </summary>
-        [JsonProperty("LastRunningTime")]
+        [Newtonsoft.Json.JsonProperty("LastRunningTime")]
         public string LastRunningTime{ get; set; }
 
         /// <summary>
         /// 创建者
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// spark ui地址
         /// </summary>
-        [JsonProperty("SparkUiUrl")]
+        [Newtonsoft.Json.JsonProperty("SparkUiUrl")]
         public string SparkUiUrl{ get; set; }
 
         /// <summary>
         /// session类型，group：资源组session independent：独立资源session，不依赖资源组
         /// </summary>
-        [JsonProperty("SessionType")]
+        [Newtonsoft.Json.JsonProperty("SessionType")]
         public string SessionType{ get; set; }
 
         /// <summary>
         /// 引擎id
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// 资源组id
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// 资源组名字
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// Kernel id
         /// </summary>
-        [JsonProperty("KernelId")]
+        [Newtonsoft.Json.JsonProperty("KernelId")]
         public string KernelId{ get; set; }
 
         /// <summary>
         /// spark app名称
         /// </summary>
-        [JsonProperty("SparkAppName")]
+        [Newtonsoft.Json.JsonProperty("SparkAppName")]
         public string SparkAppName{ get; set; }
 
 

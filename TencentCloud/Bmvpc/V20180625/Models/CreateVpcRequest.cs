@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVpcRequest : AbstractModel
+    public class CreateVpcRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络的名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 私有网络的CIDR
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 私有网络的可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 子网信息
         /// </summary>
-        [JsonProperty("SubnetSet")]
+        [Newtonsoft.Json.JsonProperty("SubnetSet")]
         public VpcSubnetCreateInfo[] SubnetSet{ get; set; }
 
         /// <summary>
         /// 是否启用内网监控
         /// </summary>
-        [JsonProperty("EnableMonitoring")]
+        [Newtonsoft.Json.JsonProperty("EnableMonitoring")]
         public bool? EnableMonitoring{ get; set; }
 
 

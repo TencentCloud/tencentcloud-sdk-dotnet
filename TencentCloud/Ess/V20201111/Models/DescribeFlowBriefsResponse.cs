@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlowBriefsResponse : AbstractModel
+    public class DescribeFlowBriefsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同流程基础信息列表，包含流程的名称、状态、创建日期等基本信息。 
         /// 注：`与入参 FlowIds 的顺序可能存在不一致的情况。`
         /// </summary>
-        [JsonProperty("FlowBriefs")]
+        [Newtonsoft.Json.JsonProperty("FlowBriefs")]
         public FlowBrief[] FlowBriefs{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

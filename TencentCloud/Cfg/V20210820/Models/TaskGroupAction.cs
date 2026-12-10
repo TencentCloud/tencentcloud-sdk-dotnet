@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskGroupAction : AbstractModel
+    public class TaskGroupAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务分组动作ID</p>
         /// </summary>
-        [JsonProperty("TaskGroupActionId")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionId")]
         public long? TaskGroupActionId{ get; set; }
 
         /// <summary>
         /// <p>任务分组动作实例列表</p>
         /// </summary>
-        [JsonProperty("TaskGroupInstances")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstances")]
         public TaskGroupInstance[] TaskGroupInstances{ get; set; }
 
         /// <summary>
         /// <p>动作ID</p>
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public long? ActionId{ get; set; }
 
         /// <summary>
         /// <p>分组动作顺序</p>
         /// </summary>
-        [JsonProperty("TaskGroupActionOrder")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionOrder")]
         public long? TaskGroupActionOrder{ get; set; }
 
         /// <summary>
         /// <p>分组动作通用配置</p>
         /// </summary>
-        [JsonProperty("TaskGroupActionGeneralConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionGeneralConfiguration")]
         public string TaskGroupActionGeneralConfiguration{ get; set; }
 
         /// <summary>
         /// <p>分组动作自定义配置</p>
         /// </summary>
-        [JsonProperty("TaskGroupActionCustomConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionCustomConfiguration")]
         public string TaskGroupActionCustomConfiguration{ get; set; }
 
         /// <summary>
         /// <p>分组动作状态</p><p>枚举值：</p><ul><li>2001： 未开始</li><li>2002： 待执行</li><li>2003： 执行中</li><li>2004： 执行结束</li></ul>
         /// </summary>
-        [JsonProperty("TaskGroupActionStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionStatus")]
         public long? TaskGroupActionStatus{ get; set; }
 
         /// <summary>
         /// <p>动作分组创建时间</p>
         /// </summary>
-        [JsonProperty("TaskGroupActionCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionCreateTime")]
         public string TaskGroupActionCreateTime{ get; set; }
 
         /// <summary>
         /// <p>动作分组更新时间</p>
         /// </summary>
-        [JsonProperty("TaskGroupActionUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionUpdateTime")]
         public string TaskGroupActionUpdateTime{ get; set; }
 
         /// <summary>
         /// <p>动作名称</p>
         /// </summary>
-        [JsonProperty("ActionTitle")]
+        [Newtonsoft.Json.JsonProperty("ActionTitle")]
         public string ActionTitle{ get; set; }
 
         /// <summary>
         /// <p>状态类型: 0 -- 无状态，1 -- 成功，2-- 失败，3--终止，4--跳过</p>
         /// </summary>
-        [JsonProperty("TaskGroupActionStatusType")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionStatusType")]
         public long? TaskGroupActionStatusType{ get; set; }
 
         /// <summary>
         /// <p>RandomId</p>
         /// </summary>
-        [JsonProperty("TaskGroupActionRandomId")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionRandomId")]
         public long? TaskGroupActionRandomId{ get; set; }
 
         /// <summary>
         /// <p>RecoverId</p>
         /// </summary>
-        [JsonProperty("TaskGroupActionRecoverId")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionRecoverId")]
         public long? TaskGroupActionRecoverId{ get; set; }
 
         /// <summary>
         /// <p>ExecuteId</p>
         /// </summary>
-        [JsonProperty("TaskGroupActionExecuteId")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionExecuteId")]
         public long? TaskGroupActionExecuteId{ get; set; }
 
         /// <summary>
         /// <p>调用api类型，0:tat, 1:云api</p>
         /// </summary>
-        [JsonProperty("ActionApiType")]
+        [Newtonsoft.Json.JsonProperty("ActionApiType")]
         public long? ActionApiType{ get; set; }
 
         /// <summary>
         /// <p>1:故障，2:恢复</p>
         /// </summary>
-        [JsonProperty("ActionAttribute")]
+        [Newtonsoft.Json.JsonProperty("ActionAttribute")]
         public long? ActionAttribute{ get; set; }
 
         /// <summary>
         /// <p>动作类型：平台、自定义</p>
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// <p>是否可重试</p>
         /// </summary>
-        [JsonProperty("IsExecuteRedo")]
+        [Newtonsoft.Json.JsonProperty("IsExecuteRedo")]
         public bool? IsExecuteRedo{ get; set; }
 
         /// <summary>
         /// <p>动作风险级别</p>
         /// </summary>
-        [JsonProperty("ActionRisk")]
+        [Newtonsoft.Json.JsonProperty("ActionRisk")]
         public string ActionRisk{ get; set; }
 
         /// <summary>
         /// <p>动作运行时间</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("TaskGroupActionExecuteTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionExecuteTime")]
         public long? TaskGroupActionExecuteTime{ get; set; }
 
         /// <summary>
         /// <p>动作开始执行时间</p>
         /// </summary>
-        [JsonProperty("TaskGroupActionStartTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionStartTime")]
         public string TaskGroupActionStartTime{ get; set; }
 
 

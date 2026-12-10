@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetOCRTokenRequest : AbstractModel
+    public class GetOCRTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务类型，如身份证识别为IDCardOCR
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 身份证配置信息
         /// </summary>
-        [JsonProperty("IDCardConfig")]
+        [Newtonsoft.Json.JsonProperty("IDCardConfig")]
         public IDCardConfig IDCardConfig{ get; set; }
 
 

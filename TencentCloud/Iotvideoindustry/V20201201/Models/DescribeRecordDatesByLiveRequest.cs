@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordDatesByLiveRequest : AbstractModel
+    public class DescribeRecordDatesByLiveRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 直播频道ID
         /// </summary>
-        [JsonProperty("LiveChannelId")]
+        [Newtonsoft.Json.JsonProperty("LiveChannelId")]
         public string LiveChannelId{ get; set; }
 
         /// <summary>
         /// 分页值，本地录制时参数无效
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 限制值，本地录制时参数无效
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

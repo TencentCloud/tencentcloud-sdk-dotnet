@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConcatTask2017 : AbstractModel
+    public class ConcatTask2017 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频拼接任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 视频拼接源文件信息。
         /// </summary>
-        [JsonProperty("FileInfoSet")]
+        [Newtonsoft.Json.JsonProperty("FileInfoSet")]
         public ConcatFileInfo2017[] FileInfoSet{ get; set; }
 
 

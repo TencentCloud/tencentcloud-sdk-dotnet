@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolumeInfo : AbstractModel
+    public class VolumeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 缓存卷ID。
         /// </summary>
-        [JsonProperty("VolumeId")]
+        [Newtonsoft.Json.JsonProperty("VolumeId")]
         public string VolumeId{ get; set; }
 
         /// <summary>
         /// 名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 挂载路径。
         /// </summary>
-        [JsonProperty("MountPath")]
+        [Newtonsoft.Json.JsonProperty("MountPath")]
         public string MountPath{ get; set; }
 
 

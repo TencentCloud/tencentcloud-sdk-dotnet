@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNotebookLifecycleScriptRequest : AbstractModel
+    public class CreateNotebookLifecycleScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Notebook生命周期脚本名称
         /// </summary>
-        [JsonProperty("NotebookLifecycleScriptsName")]
+        [Newtonsoft.Json.JsonProperty("NotebookLifecycleScriptsName")]
         public string NotebookLifecycleScriptsName{ get; set; }
 
         /// <summary>
         /// 创建脚本，base64编码
         /// base64后的脚本长度不能超过16384个字符
         /// </summary>
-        [JsonProperty("CreateScript")]
+        [Newtonsoft.Json.JsonProperty("CreateScript")]
         public string CreateScript{ get; set; }
 
         /// <summary>
         /// 启动脚本，base64编码
         /// base64后的脚本长度不能超过16384个字符
         /// </summary>
-        [JsonProperty("StartScript")]
+        [Newtonsoft.Json.JsonProperty("StartScript")]
         public string StartScript{ get; set; }
 
 

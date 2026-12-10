@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationOriginFileInfo : AbstractModel
+    public class IncrementalMigrationOriginFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件前缀配置。
         /// </summary>
-        [JsonProperty("PrefixConfig")]
+        [Newtonsoft.Json.JsonProperty("PrefixConfig")]
         public IncrementalMigrationOriginPrefixConfig PrefixConfig{ get; set; }
 
         /// <summary>
         /// 文件后缀配置。
         /// </summary>
-        [JsonProperty("SuffixConfig")]
+        [Newtonsoft.Json.JsonProperty("SuffixConfig")]
         public IncrementalMigrationOriginSuffixConfig SuffixConfig{ get; set; }
 
         /// <summary>
         /// 固定文件配置。
         /// </summary>
-        [JsonProperty("FixedFileConfig")]
+        [Newtonsoft.Json.JsonProperty("FixedFileConfig")]
         public IncrementalMigrationOriginFixedFileConfig FixedFileConfig{ get; set; }
 
 

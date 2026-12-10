@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChangeMasterInstanceRequest : AbstractModel
+    public class ChangeMasterInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 复制组ID。创建复制组时，系统自动分配的 ID，是复制组的唯一标识。例如：crs-rpl-m3zt****，请登录[Redis 控制台](https://console.cloud.tencent.com/redis/replication)的全球复制组列表获取复制组 ID。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 指定待提升为主实例的只读实例 ID。例如：crs-xjhsdj****。请登录[Redis控制台](https://console.cloud.tencent.com/redis)在实例列表复制实例 ID。
         /// 
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - true：强制提主。
         /// - false：不强制提主。
         /// </summary>
-        [JsonProperty("ForceSwitch")]
+        [Newtonsoft.Json.JsonProperty("ForceSwitch")]
         public bool? ForceSwitch{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRocketMQNamespaceRequest : AbstractModel
+    public class CreateRocketMQNamespaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 命名空间名称，3-64个字符，只能包含字母、数字、“-”及“_”
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 已废弃
         /// </summary>
-        [JsonProperty("Ttl")]
+        [Newtonsoft.Json.JsonProperty("Ttl")]
         public ulong? Ttl{ get; set; }
 
         /// <summary>
         /// 已废弃
         /// </summary>
-        [JsonProperty("RetentionTime")]
+        [Newtonsoft.Json.JsonProperty("RetentionTime")]
         public ulong? RetentionTime{ get; set; }
 
         /// <summary>
         /// 说明，最大128个字符
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

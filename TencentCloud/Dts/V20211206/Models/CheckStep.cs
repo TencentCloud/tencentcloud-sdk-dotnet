@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckStep : AbstractModel
+    public class CheckStep : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 步骤编号
         /// </summary>
-        [JsonProperty("StepNo")]
+        [Newtonsoft.Json.JsonProperty("StepNo")]
         public ulong? StepNo{ get; set; }
 
         /// <summary>
         /// 步骤Id， 如：ConnectDBCheck、VersionCheck、SrcPrivilegeCheck等，具体校验项和源目标实例相关
         /// </summary>
-        [JsonProperty("StepId")]
+        [Newtonsoft.Json.JsonProperty("StepId")]
         public string StepId{ get; set; }
 
         /// <summary>
         /// 步骤名称
         /// </summary>
-        [JsonProperty("StepName")]
+        [Newtonsoft.Json.JsonProperty("StepName")]
         public string StepName{ get; set; }
 
         /// <summary>
         /// 此检查步骤的结果，pass(校验通过)、failed(校验失败)、notStarted(校验还未开始进行)、blocked(检验阻塞)、warning(校验有告警，但仍通过)
         /// </summary>
-        [JsonProperty("StepStatus")]
+        [Newtonsoft.Json.JsonProperty("StepStatus")]
         public string StepStatus{ get; set; }
 
         /// <summary>
         /// 此检查步骤的错误消息
         /// </summary>
-        [JsonProperty("StepMessage")]
+        [Newtonsoft.Json.JsonProperty("StepMessage")]
         public string StepMessage{ get; set; }
 
         /// <summary>
         /// 每个检查步骤里的具体检查项
         /// </summary>
-        [JsonProperty("DetailCheckItems")]
+        [Newtonsoft.Json.JsonProperty("DetailCheckItems")]
         public DetailCheckItem[] DetailCheckItems{ get; set; }
 
         /// <summary>
         /// 是否已跳过
         /// </summary>
-        [JsonProperty("HasSkipped")]
+        [Newtonsoft.Json.JsonProperty("HasSkipped")]
         public bool? HasSkipped{ get; set; }
 
 

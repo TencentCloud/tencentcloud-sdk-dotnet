@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlayRecord : AbstractModel
+    public class PlayRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>房间ID。</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// <p>用户ID。</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>单次播放会话ID。</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>播放开始时间，unix时间戳（秒）。</p>
         /// </summary>
-        [JsonProperty("PlayBeginTime")]
+        [Newtonsoft.Json.JsonProperty("PlayBeginTime")]
         public ulong? PlayBeginTime{ get; set; }
 
         /// <summary>
         /// <p>播放结束时间，unix时间戳（秒）。</p>
         /// </summary>
-        [JsonProperty("PlayEndTime")]
+        [Newtonsoft.Json.JsonProperty("PlayEndTime")]
         public ulong? PlayEndTime{ get; set; }
 
         /// <summary>
         /// <p>播放时长（毫秒）。</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
 

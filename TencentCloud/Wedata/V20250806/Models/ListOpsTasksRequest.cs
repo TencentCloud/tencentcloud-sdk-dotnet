@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListOpsTasksRequest : AbstractModel
+    public class ListOpsTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id	
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public string PageSize{ get; set; }
 
         /// <summary>
         /// 分页页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public string PageNumber{ get; set; }
 
         /// <summary>
@@ -66,49 +64,49 @@ namespace TencentCloud.Wedata.V20250806.Models
         ///  - 70：hivesql脚本
         ///  - 1000：自定义业务通用
         /// </summary>
-        [JsonProperty("TaskTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeId")]
         public string TaskTypeId{ get; set; }
 
         /// <summary>
         /// 工作流Id
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 工作流名称
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// 责任人id
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// 文件夹Id
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// 数据源id
         /// </summary>
-        [JsonProperty("SourceServiceId")]
+        [Newtonsoft.Json.JsonProperty("SourceServiceId")]
         public string SourceServiceId{ get; set; }
 
         /// <summary>
         /// 目标数据源id
         /// </summary>
-        [JsonProperty("TargetServiceId")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceId")]
         public string TargetServiceId{ get; set; }
 
         /// <summary>
         /// 资源组id
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
         /// <summary>
@@ -122,7 +120,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// * MINUTE_CYCLE: 分钟
         /// * CRONTAB_CYCLE: crontab表达式类型
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
@@ -133,13 +131,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - T: 停止中
         /// - INVALID: 已失效
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 时区, 默认默认UTC+8
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

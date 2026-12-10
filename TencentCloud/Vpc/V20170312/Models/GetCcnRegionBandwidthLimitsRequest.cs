@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCcnRegionBandwidthLimitsRequest : AbstractModel
+    public class GetCcnRegionBandwidthLimitsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CCN实例ID。形如：ccn-f49l6u0z。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
@@ -35,31 +33,31 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>sregion - String - （过滤条件）源地域，形如：ap-guangzhou。</li>
         /// <li>dregion - String - （过滤条件）目的地域，形如：ap-shanghai-bm</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 排序条件，目前支持带宽（`BandwidthLimit`）和过期时间（`ExpireTime`），默认按 `ExpireTime` 排序。
         /// </summary>
-        [JsonProperty("SortedBy")]
+        [Newtonsoft.Json.JsonProperty("SortedBy")]
         public string SortedBy{ get; set; }
 
         /// <summary>
         /// 偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 排序方式，'ASC':升序,'DESC':降序。默认按'ASC'排序。
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
 

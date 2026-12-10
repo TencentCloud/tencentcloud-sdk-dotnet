@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateVolumeTemplateRequest : AbstractModel
+    public class UpdateVolumeTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>稳定 VolumeTemplate ID，格式 volt-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("VolumeTemplateId")]
+        [Newtonsoft.Json.JsonProperty("VolumeTemplateId")]
         public string VolumeTemplateId{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>默认容量</p>
         /// </summary>
-        [JsonProperty("DefaultCapacity")]
+        [Newtonsoft.Json.JsonProperty("DefaultCapacity")]
         public string DefaultCapacity{ get; set; }
 
         /// <summary>
         /// <p>Template 名称</p><p>和VolumeTemplateId 二选一</p>
         /// </summary>
-        [JsonProperty("VolumeTemplateName")]
+        [Newtonsoft.Json.JsonProperty("VolumeTemplateName")]
         public string VolumeTemplateName{ get; set; }
 
 

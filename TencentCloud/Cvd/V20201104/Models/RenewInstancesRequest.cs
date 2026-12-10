@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewInstancesRequest : AbstractModel
+    public class RenewInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一个或多个待操作的实例ID。每次请求批量实例的上限为50。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月实例的续费时长、是否设置自动续费等属性。包年包月实例该参数为必传参数。
         /// </summary>
-        [JsonProperty("ChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("ChargePrepaid")]
         public ChargePrepaid ChargePrepaid{ get; set; }
 
 

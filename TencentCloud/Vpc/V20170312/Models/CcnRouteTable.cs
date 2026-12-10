@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnRouteTable : AbstractModel
+    public class CcnRouteTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云联网ID。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 云联网路由表ID。
         /// </summary>
-        [JsonProperty("CcnRouteTableId")]
+        [Newtonsoft.Json.JsonProperty("CcnRouteTableId")]
         public string CcnRouteTableId{ get; set; }
 
         /// <summary>
         /// 云联网路由表名称。
         /// </summary>
-        [JsonProperty("RouteTableName")]
+        [Newtonsoft.Json.JsonProperty("RouteTableName")]
         public string RouteTableName{ get; set; }
 
         /// <summary>
         /// 云联网路由表描述。
         /// </summary>
-        [JsonProperty("RouteTableDescription")]
+        [Newtonsoft.Json.JsonProperty("RouteTableDescription")]
         public string RouteTableDescription{ get; set; }
 
         /// <summary>
         /// True：是默认路由表 False：非默认路由表。
         /// </summary>
-        [JsonProperty("IsDefaultTable")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultTable")]
         public bool? IsDefaultTable{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

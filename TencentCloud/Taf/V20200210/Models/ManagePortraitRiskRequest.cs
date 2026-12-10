@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Taf.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagePortraitRiskRequest : AbstractModel
+    public class ManagePortraitRiskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务入参
         /// </summary>
-        [JsonProperty("BusinessSecurityData")]
+        [Newtonsoft.Json.JsonProperty("BusinessSecurityData")]
         public ManagePortraitRiskInput BusinessSecurityData{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EsInfo : AbstractModel
+    public class EsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最小实例数
         /// </summary>
-        [JsonProperty("MinAliveInstances")]
+        [Newtonsoft.Json.JsonProperty("MinAliveInstances")]
         public long? MinAliveInstances{ get; set; }
 
         /// <summary>
         /// 最大实例数
         /// </summary>
-        [JsonProperty("MaxAliveInstances")]
+        [Newtonsoft.Json.JsonProperty("MaxAliveInstances")]
         public long? MaxAliveInstances{ get; set; }
 
         /// <summary>
         /// 弹性策略,1:cpu，2:内存
         /// </summary>
-        [JsonProperty("EsStrategy")]
+        [Newtonsoft.Json.JsonProperty("EsStrategy")]
         public long? EsStrategy{ get; set; }
 
         /// <summary>
         /// 弹性扩缩容条件值
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public ulong? Threshold{ get; set; }
 
         /// <summary>
         /// 版本Id
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
 

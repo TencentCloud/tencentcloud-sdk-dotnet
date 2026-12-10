@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExternalNodeScriptRequest : AbstractModel
+    public class DescribeExternalNodeScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 注册节点池ID
         /// </summary>
-        [JsonProperty("NodePoolId")]
+        [Newtonsoft.Json.JsonProperty("NodePoolId")]
         public string NodePoolId{ get; set; }
 
         /// <summary>
         /// 网卡名
         /// </summary>
-        [JsonProperty("Interface")]
+        [Newtonsoft.Json.JsonProperty("Interface")]
         public string Interface{ get; set; }
 
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 是否内网获取节点初始化脚本
         /// </summary>
-        [JsonProperty("Internal")]
+        [Newtonsoft.Json.JsonProperty("Internal")]
         public bool? Internal{ get; set; }
 
 

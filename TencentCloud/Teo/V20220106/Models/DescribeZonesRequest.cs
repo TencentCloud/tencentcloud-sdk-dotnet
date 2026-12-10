@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeZonesRequest : AbstractModel
+    public class DescribeZonesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页查询偏移量。默认值：0，最小值：0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页查询限制数目。默认值：1000，最大值：1000。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 查询条件过滤器，复杂类型。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ZoneFilter[] Filters{ get; set; }
 
 

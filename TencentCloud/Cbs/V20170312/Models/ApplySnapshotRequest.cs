@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplySnapshotRequest : AbstractModel
+    public class ApplySnapshotRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 快照ID, 可通过[DescribeSnapshots](/document/product/362/15647)查询。
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// 快照原云硬盘ID，可通过[DescribeDisks](/document/product/362/16315)接口查询。
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// 回滚前是否执行自动关机，仅支持回滚快照至已挂载的云硬盘时传入。
         /// 此参数为true时，AutoStartInstance才能为true。
         /// </summary>
-        [JsonProperty("AutoStopInstance")]
+        [Newtonsoft.Json.JsonProperty("AutoStopInstance")]
         public bool? AutoStopInstance{ get; set; }
 
         /// <summary>
         /// 回滚完成后是否自动开机，仅支持回滚快照至已挂载的云硬盘时传入。该参数传入时，需要同时传入AutoStopInstance参数。
         /// </summary>
-        [JsonProperty("AutoStartInstance")]
+        [Newtonsoft.Json.JsonProperty("AutoStartInstance")]
         public bool? AutoStartInstance{ get; set; }
 
 

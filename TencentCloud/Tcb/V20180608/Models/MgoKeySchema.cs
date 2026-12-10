@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MgoKeySchema : AbstractModel
+    public class MgoKeySchema : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>索引字段</p>
         /// </summary>
-        [JsonProperty("MgoIndexKeys")]
+        [Newtonsoft.Json.JsonProperty("MgoIndexKeys")]
         public MgoIndexKeys[] MgoIndexKeys{ get; set; }
 
         /// <summary>
         /// <p>是否唯一索引</p>
         /// </summary>
-        [JsonProperty("MgoIsUnique")]
+        [Newtonsoft.Json.JsonProperty("MgoIsUnique")]
         public bool? MgoIsUnique{ get; set; }
 
         /// <summary>
         /// <p>是否稀疏索引</p>
         /// </summary>
-        [JsonProperty("MgoIsSparse")]
+        [Newtonsoft.Json.JsonProperty("MgoIsSparse")]
         public bool? MgoIsSparse{ get; set; }
 
         /// <summary>
         /// <p>稀疏索引表达式</p>
         /// </summary>
-        [JsonProperty("PartialFilterExpression")]
+        [Newtonsoft.Json.JsonProperty("PartialFilterExpression")]
         public string PartialFilterExpression{ get; set; }
 
 

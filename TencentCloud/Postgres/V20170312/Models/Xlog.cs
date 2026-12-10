@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Xlog : AbstractModel
+    public class Xlog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份文件唯一标识
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 文件生成的开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 文件生成的结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 内网下载地址
         /// </summary>
-        [JsonProperty("InternalAddr")]
+        [Newtonsoft.Json.JsonProperty("InternalAddr")]
         public string InternalAddr{ get; set; }
 
         /// <summary>
         /// 外网下载地址
         /// </summary>
-        [JsonProperty("ExternalAddr")]
+        [Newtonsoft.Json.JsonProperty("ExternalAddr")]
         public string ExternalAddr{ get; set; }
 
         /// <summary>
         /// 备份文件大小
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
 

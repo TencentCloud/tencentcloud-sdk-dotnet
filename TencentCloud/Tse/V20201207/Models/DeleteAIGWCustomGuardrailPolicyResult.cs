@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAIGWCustomGuardrailPolicyResult : AbstractModel
+    public class DeleteAIGWCustomGuardrailPolicyResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否完成插件投影清理并删除策略。false 时策略保留供重试，应检查 FailedResources。</p>
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public bool? Success{ get; set; }
 
         /// <summary>
         /// <p>投影清理失败的业务资源</p>
         /// </summary>
-        [JsonProperty("FailedResources")]
+        [Newtonsoft.Json.JsonProperty("FailedResources")]
         public CustomGuardrailSyncFailure[] FailedResources{ get; set; }
 
 

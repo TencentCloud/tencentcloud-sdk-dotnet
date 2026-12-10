@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMultiDeviceRequest : AbstractModel
+    public class CreateMultiDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品 ID。创建产品时腾讯云为用户分配全局唯一的 ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 批量创建的设备名数组，单次最多创建 100 个设备。命名规则：[a-zA-Z0-9:_-]{1,48}
         /// </summary>
-        [JsonProperty("DeviceNames")]
+        [Newtonsoft.Json.JsonProperty("DeviceNames")]
         public string[] DeviceNames{ get; set; }
 
 

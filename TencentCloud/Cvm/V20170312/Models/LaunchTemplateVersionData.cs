@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LaunchTemplateVersionData : AbstractModel
+    public class LaunchTemplateVersionData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例所在的位置。
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// 实例机型。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 实例名称。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
@@ -49,121 +47,121 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// <li>`CDHPAID`：`专用宿主机`付费，即只对`专用宿主机`计费，不对`专用宿主机`上的实例计费。</li>
         /// <li>`SPOTPAID`：表示竞价实例付费。</li>
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// 实例系统盘信息。
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public SystemDisk SystemDisk{ get; set; }
 
         /// <summary>
         /// 实例数据盘信息。只包含随实例购买的数据盘。
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DataDisk[] DataDisks{ get; set; }
 
         /// <summary>
         /// 实例带宽信息。
         /// </summary>
-        [JsonProperty("InternetAccessible")]
+        [Newtonsoft.Json.JsonProperty("InternetAccessible")]
         public InternetAccessible InternetAccessible{ get; set; }
 
         /// <summary>
         /// 实例所属虚拟私有网络信息。
         /// </summary>
-        [JsonProperty("VirtualPrivateCloud")]
+        [Newtonsoft.Json.JsonProperty("VirtualPrivateCloud")]
         public VirtualPrivateCloud VirtualPrivateCloud{ get; set; }
 
         /// <summary>
         /// 生产实例所使用的镜像`ID`。
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 实例所属安全组。该参数可以通过调用 [DescribeSecurityGroups](https://cloud.tencent.com/document/api/215/15808) 的返回值中的sgId字段来获取。
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 实例登录设置。目前只返回实例所关联的密钥。
         /// </summary>
-        [JsonProperty("LoginSettings")]
+        [Newtonsoft.Json.JsonProperty("LoginSettings")]
         public LoginSettings LoginSettings{ get; set; }
 
         /// <summary>
         /// CAM角色名。
         /// </summary>
-        [JsonProperty("CamRoleName")]
+        [Newtonsoft.Json.JsonProperty("CamRoleName")]
         public string CamRoleName{ get; set; }
 
         /// <summary>
         /// 高性能计算集群`ID`。
         /// </summary>
-        [JsonProperty("HpcClusterId")]
+        [Newtonsoft.Json.JsonProperty("HpcClusterId")]
         public string HpcClusterId{ get; set; }
 
         /// <summary>
         /// 购买实例数量。
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
         /// 增强服务。
         /// </summary>
-        [JsonProperty("EnhancedService")]
+        [Newtonsoft.Json.JsonProperty("EnhancedService")]
         public EnhancedService EnhancedService{ get; set; }
 
         /// <summary>
         /// 提供给实例使用的用户数据，需要以 base64 方式编码，支持的最大数据大小为 16KB。
         /// </summary>
-        [JsonProperty("UserData")]
+        [Newtonsoft.Json.JsonProperty("UserData")]
         public string UserData{ get; set; }
 
         /// <summary>
         /// 置放群组ID，仅支持指定一个。
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupIds")]
         public string[] DisasterRecoverGroupIds{ get; set; }
 
         /// <summary>
         /// 定时任务。通过该参数可以为实例指定定时任务，目前仅支持定时销毁。
         /// </summary>
-        [JsonProperty("ActionTimer")]
+        [Newtonsoft.Json.JsonProperty("ActionTimer")]
         public ActionTimer ActionTimer{ get; set; }
 
         /// <summary>
         /// 实例的市场相关选项，如竞价实例相关参数，若指定实例的付费模式为竞价付费则该参数必传。
         /// </summary>
-        [JsonProperty("InstanceMarketOptions")]
+        [Newtonsoft.Json.JsonProperty("InstanceMarketOptions")]
         public InstanceMarketOptionsRequest InstanceMarketOptions{ get; set; }
 
         /// <summary>
         /// 云服务器的主机名。
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 用于保证请求幂等性的字符串。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// 预付费模式，即包年包月相关参数设置。
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
         /// 标签描述列表。通过指定该参数可以同时绑定标签到相应的云服务器、云硬盘实例。
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
         /// <summary>
@@ -174,7 +172,7 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// 
         /// 默认取值：false。
         /// </summary>
-        [JsonProperty("DisableApiTermination")]
+        [Newtonsoft.Json.JsonProperty("DisableApiTermination")]
         public bool? DisableApiTermination{ get; set; }
 
 

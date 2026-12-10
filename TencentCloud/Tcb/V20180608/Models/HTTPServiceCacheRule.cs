@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPServiceCacheRule : AbstractModel
+    public class HTTPServiceCacheRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义描述，最多 128 字节</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>规则开关：nil/true 启用，false 禁用</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>HTTPService 规则匹配条件（必填）</p>
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public HTTPServiceRuleCondition Condition{ get; set; }
 
         /// <summary>
         /// <p>HTTPService 缓存动作列表，同一规则内相同 Type 至多一个</p>
         /// </summary>
-        [JsonProperty("Actions")]
+        [Newtonsoft.Json.JsonProperty("Actions")]
         public HTTPServiceCacheAction[] Actions{ get; set; }
 
 

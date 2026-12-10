@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListClusterInspectionResultsRequest : AbstractModel
+    public class ListClusterInspectionResultsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标集群列表，为空查询用户所有集群
         /// </summary>
-        [JsonProperty("ClusterIds")]
+        [Newtonsoft.Json.JsonProperty("ClusterIds")]
         public string[] ClusterIds{ get; set; }
 
         /// <summary>
         /// 隐藏的字段信息，为了减少无效的字段返回，隐藏字段不会在返回值中返回。可选值：results
         /// </summary>
-        [JsonProperty("Hide")]
+        [Newtonsoft.Json.JsonProperty("Hide")]
         public string[] Hide{ get; set; }
 
         /// <summary>
         /// 指定查询结果的报告名称，默认查询最新的每个集群只查询最新的一条
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

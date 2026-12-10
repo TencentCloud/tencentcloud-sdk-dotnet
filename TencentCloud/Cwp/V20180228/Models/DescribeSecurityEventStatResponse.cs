@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityEventStatResponse : AbstractModel
+    public class DescribeSecurityEventStatResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 木马事件统计
         /// </summary>
-        [JsonProperty("MalwareStat")]
+        [Newtonsoft.Json.JsonProperty("MalwareStat")]
         public EventStat MalwareStat{ get; set; }
 
         /// <summary>
         /// 异地事件统计
         /// </summary>
-        [JsonProperty("HostLoginStat")]
+        [Newtonsoft.Json.JsonProperty("HostLoginStat")]
         public EventStat HostLoginStat{ get; set; }
 
         /// <summary>
         /// 爆破事件统计
         /// </summary>
-        [JsonProperty("BruteAttackStat")]
+        [Newtonsoft.Json.JsonProperty("BruteAttackStat")]
         public EventStat BruteAttackStat{ get; set; }
 
         /// <summary>
         /// 恶意请求事件统计
         /// </summary>
-        [JsonProperty("MaliciousRequestStat")]
+        [Newtonsoft.Json.JsonProperty("MaliciousRequestStat")]
         public EventStat MaliciousRequestStat{ get; set; }
 
         /// <summary>
         /// 本地提权事件统计
         /// </summary>
-        [JsonProperty("PrivilegeStat")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeStat")]
         public EventStat PrivilegeStat{ get; set; }
 
         /// <summary>
         /// 反弹Shell事件统计
         /// </summary>
-        [JsonProperty("ReverseShellStat")]
+        [Newtonsoft.Json.JsonProperty("ReverseShellStat")]
         public EventStat ReverseShellStat{ get; set; }
 
         /// <summary>
         /// 高危命令事件统计
         /// </summary>
-        [JsonProperty("HighRiskBashStat")]
+        [Newtonsoft.Json.JsonProperty("HighRiskBashStat")]
         public EventStat HighRiskBashStat{ get; set; }
 
         /// <summary>
         /// 网络攻击事件统计
         /// </summary>
-        [JsonProperty("AttackLogsStat")]
+        [Newtonsoft.Json.JsonProperty("AttackLogsStat")]
         public EventStat AttackLogsStat{ get; set; }
 
         /// <summary>
         /// 高危漏洞事件统计
         /// </summary>
-        [JsonProperty("VulHighStat")]
+        [Newtonsoft.Json.JsonProperty("VulHighStat")]
         public EventStat VulHighStat{ get; set; }
 
         /// <summary>
         /// 中危漏洞事件统计
         /// </summary>
-        [JsonProperty("VulNormalStat")]
+        [Newtonsoft.Json.JsonProperty("VulNormalStat")]
         public EventStat VulNormalStat{ get; set; }
 
         /// <summary>
         /// 低危漏洞事件统计
         /// </summary>
-        [JsonProperty("VulLowStat")]
+        [Newtonsoft.Json.JsonProperty("VulLowStat")]
         public EventStat VulLowStat{ get; set; }
 
         /// <summary>
         /// 高危基线漏洞事件统计
         /// </summary>
-        [JsonProperty("BaselineHighStat")]
+        [Newtonsoft.Json.JsonProperty("BaselineHighStat")]
         public EventStat BaselineHighStat{ get; set; }
 
         /// <summary>
         /// 中危基线漏事件统计
         /// </summary>
-        [JsonProperty("BaselineNormalStat")]
+        [Newtonsoft.Json.JsonProperty("BaselineNormalStat")]
         public EventStat BaselineNormalStat{ get; set; }
 
         /// <summary>
         /// 低危基线漏事件统计
         /// </summary>
-        [JsonProperty("BaselineLowStat")]
+        [Newtonsoft.Json.JsonProperty("BaselineLowStat")]
         public EventStat BaselineLowStat{ get; set; }
 
         /// <summary>
         /// 有未处理安全事件的机器总数
         /// </summary>
-        [JsonProperty("MachineTotalAffectNum")]
+        [Newtonsoft.Json.JsonProperty("MachineTotalAffectNum")]
         public ulong? MachineTotalAffectNum{ get; set; }
 
         /// <summary>
         /// 有未处理入侵安全事件的机器总数
         /// </summary>
-        [JsonProperty("InvasionTotalAffectNum")]
+        [Newtonsoft.Json.JsonProperty("InvasionTotalAffectNum")]
         public ulong? InvasionTotalAffectNum{ get; set; }
 
         /// <summary>
         /// 有未处理漏洞安全事件的机器总数
         /// </summary>
-        [JsonProperty("VulTotalAffectNum")]
+        [Newtonsoft.Json.JsonProperty("VulTotalAffectNum")]
         public ulong? VulTotalAffectNum{ get; set; }
 
         /// <summary>
         /// 有未处理基线安全事件的机器总数
         /// </summary>
-        [JsonProperty("BaseLineTotalAffectNum")]
+        [Newtonsoft.Json.JsonProperty("BaseLineTotalAffectNum")]
         public ulong? BaseLineTotalAffectNum{ get; set; }
 
         /// <summary>
         /// 有未处理网络攻击安全事件的机器总数
         /// </summary>
-        [JsonProperty("CyberAttackTotalAffectNum")]
+        [Newtonsoft.Json.JsonProperty("CyberAttackTotalAffectNum")]
         public ulong? CyberAttackTotalAffectNum{ get; set; }
 
         /// <summary>
         /// 严重漏洞事件统计
         /// </summary>
-        [JsonProperty("VulRiskStat")]
+        [Newtonsoft.Json.JsonProperty("VulRiskStat")]
         public EventStat VulRiskStat{ get; set; }
 
         /// <summary>
         /// 严重基线漏洞事件统计
         /// </summary>
-        [JsonProperty("BaselineRiskStat")]
+        [Newtonsoft.Json.JsonProperty("BaselineRiskStat")]
         public EventStat BaselineRiskStat{ get; set; }
 
         /// <summary>
         /// 漏洞数统计
         /// </summary>
-        [JsonProperty("VulStat")]
+        [Newtonsoft.Json.JsonProperty("VulStat")]
         public EventStat VulStat{ get; set; }
 
         /// <summary>
         /// 安全得分
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

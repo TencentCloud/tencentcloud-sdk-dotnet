@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtensiveClusters : AbstractModel
+    public class ExtensiveClusters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 4层集群配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("L4Clusters")]
+        [Newtonsoft.Json.JsonProperty("L4Clusters")]
         public ExtensiveCluster[] L4Clusters{ get; set; }
 
         /// <summary>
         /// 7层集群配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("L7Clusters")]
+        [Newtonsoft.Json.JsonProperty("L7Clusters")]
         public ExtensiveCluster[] L7Clusters{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceMetricsItem : AbstractModel
+    public class ServiceMetricsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务 UID，服务唯一标识</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>服务显示名称</p>
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>服务状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>推理引擎</p>
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// <p>模型名称</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>OpenAI 兼容的模型标识符</p>
         /// </summary>
-        [JsonProperty("ModelIdentifier")]
+        [Newtonsoft.Json.JsonProperty("ModelIdentifier")]
         public string ModelIdentifier{ get; set; }
 
         /// <summary>
         /// <p>副本信息</p>
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public ReplicaInfo Replicas{ get; set; }
 
         /// <summary>
         /// <p>监控指标数据</p>
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public MetricsData Metrics{ get; set; }
 
 

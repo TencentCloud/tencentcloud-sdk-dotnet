@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNotebookInstanceRequest : AbstractModel
+    public class CreateNotebookInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Notebook实例名称，不能超过63个字符
         /// 规则：“^\[a-zA-Z0-9\](-\*\[a-zA-Z0-9\])\*$”
         /// </summary>
-        [JsonProperty("NotebookInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NotebookInstanceName")]
         public string NotebookInstanceName{ get; set; }
 
         /// <summary>
         /// Notebook算力类型
         /// 参考https://cloud.tencent.com/document/product/851/41239
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 数据卷大小(GB)
         /// 用户持久化Notebook实例的数据
         /// </summary>
-        [JsonProperty("VolumeSizeInGB")]
+        [Newtonsoft.Json.JsonProperty("VolumeSizeInGB")]
         public ulong? VolumeSizeInGB{ get; set; }
 
         /// <summary>
         /// 外网访问权限，可取值Enabled/Disabled
         /// 开启后，Notebook实例可以具有访问外网80，443端口的权限
         /// </summary>
-        [JsonProperty("DirectInternetAccess")]
+        [Newtonsoft.Json.JsonProperty("DirectInternetAccess")]
         public string DirectInternetAccess{ get; set; }
 
         /// <summary>
         /// Root用户权限，可取值Enabled/Disabled
         /// 开启后，Notebook实例可以切换至root用户执行命令
         /// </summary>
-        [JsonProperty("RootAccess")]
+        [Newtonsoft.Json.JsonProperty("RootAccess")]
         public string RootAccess{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// 如果需要Notebook实例访问VPC内的资源，则需要选择对应的子网
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 生命周期脚本名称
         /// 必须是已存在的生命周期脚本，具体参考https://cloud.tencent.com/document/product/851/43140
         /// </summary>
-        [JsonProperty("LifecycleScriptsName")]
+        [Newtonsoft.Json.JsonProperty("LifecycleScriptsName")]
         public string LifecycleScriptsName{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Tione.V20191022.Models
         /// 可以是已创建的存储库名称或者已https://开头的公共git库
         /// 参考https://cloud.tencent.com/document/product/851/43139
         /// </summary>
-        [JsonProperty("DefaultCodeRepository")]
+        [Newtonsoft.Json.JsonProperty("DefaultCodeRepository")]
         public string DefaultCodeRepository{ get; set; }
 
         /// <summary>
@@ -86,7 +84,7 @@ namespace TencentCloud.Tione.V20191022.Models
         /// 每个元素可以是已创建的存储库名称或者已https://开头的公共git库
         /// 参考https://cloud.tencent.com/document/product/851/43139
         /// </summary>
-        [JsonProperty("AdditionalCodeRepositories")]
+        [Newtonsoft.Json.JsonProperty("AdditionalCodeRepositories")]
         public string[] AdditionalCodeRepositories{ get; set; }
 
         /// <summary>
@@ -94,14 +92,14 @@ namespace TencentCloud.Tione.V20191022.Models
         /// 是否开启CLS日志服务，可取值Enabled/Disabled，默认为Disabled
         /// 开启后，Notebook运行的日志会收集到CLS中，CLS会产生费用，请根据需要选择
         /// </summary>
-        [JsonProperty("ClsAccess")]
+        [Newtonsoft.Json.JsonProperty("ClsAccess")]
         public string ClsAccess{ get; set; }
 
         /// <summary>
         /// 自动停止配置
         /// 选择定时停止Notebook实例
         /// </summary>
-        [JsonProperty("StoppingCondition")]
+        [Newtonsoft.Json.JsonProperty("StoppingCondition")]
         public StoppingCondition StoppingCondition{ get; set; }
 
         /// <summary>
@@ -109,13 +107,13 @@ namespace TencentCloud.Tione.V20191022.Models
         /// 取值为Disabled的时候StoppingCondition将被忽略
         /// 取值为Enabled的时候读取StoppingCondition作为自动停止的配置
         /// </summary>
-        [JsonProperty("AutoStopping")]
+        [Newtonsoft.Json.JsonProperty("AutoStopping")]
         public string AutoStopping{ get; set; }
 
         /// <summary>
         /// 接入日志的配置，默认接入免费日志
         /// </summary>
-        [JsonProperty("ClsConfig")]
+        [Newtonsoft.Json.JsonProperty("ClsConfig")]
         public ClsConfig ClsConfig{ get; set; }
 
 

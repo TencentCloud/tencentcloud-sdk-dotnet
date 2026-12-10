@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitSqlTaskRequest : AbstractModel
+    public class SubmitSqlTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库类型
         /// </summary>
-        [JsonProperty("DatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DatabaseType")]
         public string DatabaseType{ get; set; }
 
         /// <summary>
         /// 数据源Id
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public long? DatasourceId{ get; set; }
 
         /// <summary>
         /// 资源组Id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 脚本文件id
         /// </summary>
-        [JsonProperty("ScriptId")]
+        [Newtonsoft.Json.JsonProperty("ScriptId")]
         public string ScriptId{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 执行引擎实例ID
         /// </summary>
-        [JsonProperty("EngineId")]
+        [Newtonsoft.Json.JsonProperty("EngineId")]
         public string EngineId{ get; set; }
 
         /// <summary>
         /// 脚本内容
         /// </summary>
-        [JsonProperty("ScriptContent")]
+        [Newtonsoft.Json.JsonProperty("ScriptContent")]
         public string ScriptContent{ get; set; }
 
         /// <summary>
         /// 资源队列
         /// </summary>
-        [JsonProperty("ResourceQueue")]
+        [Newtonsoft.Json.JsonProperty("ResourceQueue")]
         public string ResourceQueue{ get; set; }
 
         /// <summary>
         /// 数据库类型
         /// </summary>
-        [JsonProperty("DatasourceType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceType")]
         public string DatasourceType{ get; set; }
 
         /// <summary>
         /// 计算资源名称
         /// </summary>
-        [JsonProperty("ComputeResource")]
+        [Newtonsoft.Json.JsonProperty("ComputeResource")]
         public string ComputeResource{ get; set; }
 
         /// <summary>
         /// 高级运行参数
         /// </summary>
-        [JsonProperty("RunParams")]
+        [Newtonsoft.Json.JsonProperty("RunParams")]
         public string RunParams{ get; set; }
 
         /// <summary>
         /// 高级设置
         /// </summary>
-        [JsonProperty("ConfParams")]
+        [Newtonsoft.Json.JsonProperty("ConfParams")]
         public string ConfParams{ get; set; }
 
         /// <summary>
         /// 脚本内容是否base64加密
         /// </summary>
-        [JsonProperty("ScriptEncryption")]
+        [Newtonsoft.Json.JsonProperty("ScriptEncryption")]
         public bool? ScriptEncryption{ get; set; }
 
 

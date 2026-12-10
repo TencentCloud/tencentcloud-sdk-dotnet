@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudNativeAPIGatewaySecretKeyRequest : AbstractModel
+    public class DescribeCloudNativeAPIGatewaySecretKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例 ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>密钥id</p>
         /// </summary>
-        [JsonProperty("SecretKeyId")]
+        [Newtonsoft.Json.JsonProperty("SecretKeyId")]
         public string SecretKeyId{ get; set; }
 
         /// <summary>
         /// <p>可选 Boolean，默认 false。仅传 true 且返回记录 ResourceType=Consumer 时，额外返回 CredentialGenerateType、CreationSource、BatchId；省略或 false 时不返回这三个字段，原字段和返回结构保持不变。此参数只控制展示字段，不控制 Filters 是否生效。</p>
         /// </summary>
-        [JsonProperty("IncludeCreationInfo")]
+        [Newtonsoft.Json.JsonProperty("IncludeCreationInfo")]
         public bool? IncludeCreationInfo{ get; set; }
 
 

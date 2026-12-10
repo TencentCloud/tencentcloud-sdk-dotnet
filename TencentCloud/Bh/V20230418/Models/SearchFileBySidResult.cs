@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchFileBySidResult : AbstractModel
+    public class SearchFileBySidResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>会话Id</p>
         /// </summary>
-        [JsonProperty("Sid")]
+        [Newtonsoft.Json.JsonProperty("Sid")]
         public string Sid{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>实例Id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>资产账号</p>
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// <p>来源Ip</p>
         /// </summary>
-        [JsonProperty("FromIp")]
+        [Newtonsoft.Json.JsonProperty("FromIp")]
         public string FromIp{ get; set; }
 
         /// <summary>
         /// <p>文件操作时间</p>
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// <p>1-上传文件 2-下载文件 3-删除文件 4-移动文件 5-重命名文件 6-新建文件夹 7-移动文件夹 8-重命名文件夹 9-删除文件夹</p>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public long? Method{ get; set; }
 
         /// <summary>
         /// <p>文件传输协议</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>method为上传、下载、删除时文件在服务器上的位置, 或重命名、移动文件前文件的位置</p>
         /// </summary>
-        [JsonProperty("FileCurr")]
+        [Newtonsoft.Json.JsonProperty("FileCurr")]
         public string FileCurr{ get; set; }
 
         /// <summary>
         /// <p>method为重命名、移动文件时代表移动后的新位置.其他情况为null</p>
         /// </summary>
-        [JsonProperty("FileNew")]
+        [Newtonsoft.Json.JsonProperty("FileNew")]
         public string FileNew{ get; set; }
 
         /// <summary>
         /// <p>method为上传文件、下载文件、删除文件时显示文件大小。其他情况为null</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// <p>堡垒机拦截情况, 1-已放行，  2-已阻断</p>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public long? Action{ get; set; }
 
         /// <summary>
         /// <p>复核时间，当Action是3时，需有复核时间</p>
         /// </summary>
-        [JsonProperty("ConfirmTime")]
+        [Newtonsoft.Json.JsonProperty("ConfirmTime")]
         public string ConfirmTime{ get; set; }
 
         /// <summary>
         /// <p>用户部门Id</p>
         /// </summary>
-        [JsonProperty("UserDepartmentId")]
+        [Newtonsoft.Json.JsonProperty("UserDepartmentId")]
         public string UserDepartmentId{ get; set; }
 
         /// <summary>
         /// <p>用户部门name</p>
         /// </summary>
-        [JsonProperty("UserDepartmentName")]
+        [Newtonsoft.Json.JsonProperty("UserDepartmentName")]
         public string UserDepartmentName{ get; set; }
 
         /// <summary>
         /// <p>设备部门id</p>
         /// </summary>
-        [JsonProperty("DeviceDepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DeviceDepartmentId")]
         public string DeviceDepartmentId{ get; set; }
 
         /// <summary>
         /// <p>设备部门name</p>
         /// </summary>
-        [JsonProperty("DeviceDepartmentName")]
+        [Newtonsoft.Json.JsonProperty("DeviceDepartmentName")]
         public string DeviceDepartmentName{ get; set; }
 
         /// <summary>
         /// <p>签名值</p>
         /// </summary>
-        [JsonProperty("SignValue")]
+        [Newtonsoft.Json.JsonProperty("SignValue")]
         public string SignValue{ get; set; }
 
 

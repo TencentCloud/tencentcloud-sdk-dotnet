@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Audit : AbstractModel
+    public class Audit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>创建者</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>最后修改者</p>
         /// </summary>
-        [JsonProperty("LastModifier")]
+        [Newtonsoft.Json.JsonProperty("LastModifier")]
         public string LastModifier{ get; set; }
 
         /// <summary>
         /// <p>创建时间戳</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public ulong? CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>最后修改时间戳</p>
         /// </summary>
-        [JsonProperty("LastModifiedAt")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedAt")]
         public ulong? LastModifiedAt{ get; set; }
 
         /// <summary>
         /// <p>最后修改时间（已废弃）</p><p>参数格式：2024-11-01 11:01:01</p>
         /// </summary>
-        [JsonProperty("LastModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedTime")]
         public string LastModifiedTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间（已废弃）</p><p>参数格式：2024-11-01 11:01:01</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
 

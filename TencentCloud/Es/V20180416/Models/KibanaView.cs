@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KibanaView : AbstractModel
+    public class KibanaView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Kibana节点IP</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>节点总磁盘大小</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// <p>磁盘使用率</p>
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public float? DiskUsage{ get; set; }
 
         /// <summary>
         /// <p>节点内存大小</p>
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public long? MemSize{ get; set; }
 
         /// <summary>
         /// <p>内存使用率</p>
         /// </summary>
-        [JsonProperty("MemUsage")]
+        [Newtonsoft.Json.JsonProperty("MemUsage")]
         public float? MemUsage{ get; set; }
 
         /// <summary>
         /// <p>节点cpu个数</p>
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public long? CpuNum{ get; set; }
 
         /// <summary>
         /// <p>cpu使用率</p>
         /// </summary>
-        [JsonProperty("CpuUsage")]
+        [Newtonsoft.Json.JsonProperty("CpuUsage")]
         public float? CpuUsage{ get; set; }
 
         /// <summary>
         /// <p>可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>ts-0noqayxu-az6-hot-03222010-0</p>
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// <p>客户侧Ip信息</p>
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
 

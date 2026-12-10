@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplaceSecurityGroupPoliciesRequest : AbstractModel
+    public class ReplaceSecurityGroupPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全组实例ID，例如sg-33ocnj9n，可通过<a href="https://cloud.tencent.com/document/product/215/15808">DescribeSecurityGroups</a>获取。
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// 安全组规则集合对象。
         /// </summary>
-        [JsonProperty("SecurityGroupPolicySet")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupPolicySet")]
         public SecurityGroupPolicySet SecurityGroupPolicySet{ get; set; }
 
         /// <summary>
         /// 旧的安全组规则集合对象，当更新优先级时为必选，且修改顺序与SecurityGroupPolicySet参数顺序一一对应，入参长度需要与SecurityGroupPolicySet参数保持一致。
         /// </summary>
-        [JsonProperty("OriginalSecurityGroupPolicySet")]
+        [Newtonsoft.Json.JsonProperty("OriginalSecurityGroupPolicySet")]
         public SecurityGroupPolicySet OriginalSecurityGroupPolicySet{ get; set; }
 
         /// <summary>
         /// 更新类型，默认 Policy  Policy：只更新内容  Priority：只更新优先级  Both：内容和优先级都更新
         /// </summary>
-        [JsonProperty("UpdateType")]
+        [Newtonsoft.Json.JsonProperty("UpdateType")]
         public string UpdateType{ get; set; }
 
 

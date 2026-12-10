@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAutoClassifyStructureTaskInfo : AbstractModel
+    public class CreateAutoClassifyStructureTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 报告文件上传的地址列表，需按顺序排列。如果使用ImageList参数，置为空数组即可
         /// </summary>
-        [JsonProperty("FileList")]
+        [Newtonsoft.Json.JsonProperty("FileList")]
         public string[] FileList{ get; set; }
 
         /// <summary>
         /// 客户号
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public string CustomerId{ get; set; }
 
         /// <summary>
         /// 客户姓名
         /// </summary>
-        [JsonProperty("CustomerName")]
+        [Newtonsoft.Json.JsonProperty("CustomerName")]
         public string CustomerName{ get; set; }
 
         /// <summary>
         /// 报告上传的图片内容数组，图片内容采用base64编码，需按顺序排列
         /// </summary>
-        [JsonProperty("ImageList")]
+        [Newtonsoft.Json.JsonProperty("ImageList")]
         public string[] ImageList{ get; set; }
 
 

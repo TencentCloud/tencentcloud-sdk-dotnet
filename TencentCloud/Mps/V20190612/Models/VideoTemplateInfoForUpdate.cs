@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoTemplateInfoForUpdate : AbstractModel
+    public class VideoTemplateInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：MV-HEVC编码容器目前只支持mp4，hls，mov。其中hls格式只支持mp4分片格式。且要求输入源为全景视频（带多视角）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 当取值为 0，表示帧率和原始视频保持一致。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 当取值为 0，表示视频码率和原始视频保持一致。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：自适应模式时，Width不能小于Height。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResolutionAdaptive")]
+        [Newtonsoft.Json.JsonProperty("ResolutionAdaptive")]
         public string ResolutionAdaptive{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：Codec为MV-HEVC时可以支持到7680
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
@@ -91,7 +89,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：Codec为MV-HEVC时可以支持到7680
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
@@ -99,7 +97,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 当填 0 时，系统将自动设置 gop 长度。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Gop")]
+        [Newtonsoft.Json.JsonProperty("Gop")]
         public ulong? Gop{ get; set; }
 
         /// <summary>
@@ -109,7 +107,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认值：frame
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GopUnit")]
+        [Newtonsoft.Json.JsonProperty("GopUnit")]
         public string GopUnit{ get; set; }
 
         /// <summary>
@@ -122,7 +120,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认值：black 。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FillType")]
+        [Newtonsoft.Json.JsonProperty("FillType")]
         public string FillType{ get; set; }
 
         /// <summary>
@@ -134,7 +132,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Vcrf")]
+        [Newtonsoft.Json.JsonProperty("Vcrf")]
         public ulong? Vcrf{ get; set; }
 
         /// <summary>
@@ -144,7 +142,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认值: 0.   当开启该参数时，将会自适应生成多个不同分辨率，不同码率的码流， 其中VideoTemplate的宽和高为多个码流中的最大分辨率，VideoTemplate中的码率为多个码流中的最高码率， VideoTemplate中的vcrf为多个码流中的最高质量。 当不设置分辨率、码率和vcrf时， ContentAdaptStream 参数生成的最高分辨率为视频源的分辨率，视频质量为接近vmaf95分。 若要开启该参数或了解计费细节, 请联系您的腾讯云商务。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContentAdaptStream")]
+        [Newtonsoft.Json.JsonProperty("ContentAdaptStream")]
         public ulong? ContentAdaptStream{ get; set; }
 
         /// <summary>
@@ -153,7 +151,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：只在封装格式HLS时使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HlsTime")]
+        [Newtonsoft.Json.JsonProperty("HlsTime")]
         public ulong? HlsTime{ get; set; }
 
         /// <summary>
@@ -166,7 +164,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：该字段用于普通/极速高清转码设置，对自适应码流不生效，如需给自适应码流配置分片类型，可以使用外层字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SegmentType")]
+        [Newtonsoft.Json.JsonProperty("SegmentType")]
         public long? SegmentType{ get; set; }
 
         /// <summary>
@@ -174,7 +172,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：值必须大于0
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FpsDenominator")]
+        [Newtonsoft.Json.JsonProperty("FpsDenominator")]
         public long? FpsDenominator{ get; set; }
 
         /// <summary>
@@ -185,7 +183,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认值:side_by_side
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Stereo3dType")]
+        [Newtonsoft.Json.JsonProperty("Stereo3dType")]
         public string Stereo3dType{ get; set; }
 
         /// <summary>
@@ -198,7 +196,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 仅编码标准选择h264时出现该配置，默认为：default
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoProfile")]
+        [Newtonsoft.Json.JsonProperty("VideoProfile")]
         public string VideoProfile{ get; set; }
 
         /// <summary>
@@ -207,7 +205,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 若编码标准选择H265: 支持以下选项：""，1 , 2 , 2.1 , 3 , 3.1 , 4 , 4.1 , 5 , 5.1 , 5.2 , 6 , 6.1 , 6.2 , 8.5
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoLevel")]
+        [Newtonsoft.Json.JsonProperty("VideoLevel")]
         public string VideoLevel{ get; set; }
 
         /// <summary>
@@ -216,7 +214,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// -1表示修改为自动值	
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Bframes")]
+        [Newtonsoft.Json.JsonProperty("Bframes")]
         public long? Bframes{ get; set; }
 
         /// <summary>
@@ -228,7 +226,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认选择 VBR
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
@@ -236,7 +234,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认值：default
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sar")]
+        [Newtonsoft.Json.JsonProperty("Sar")]
         public string Sar{ get; set; }
 
         /// <summary>
@@ -246,14 +244,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认值：0	
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NoScenecut")]
+        [Newtonsoft.Json.JsonProperty("NoScenecut")]
         public long? NoScenecut{ get; set; }
 
         /// <summary>
         /// 比特位：支持8/10，默认为8	
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BitDepth")]
+        [Newtonsoft.Json.JsonProperty("BitDepth")]
         public long? BitDepth{ get; set; }
 
         /// <summary>
@@ -263,7 +261,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认是关闭	
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RawPts")]
+        [Newtonsoft.Json.JsonProperty("RawPts")]
         public long? RawPts{ get; set; }
 
         /// <summary>
@@ -271,14 +269,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：-1表示修改为自动	
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Compress")]
+        [Newtonsoft.Json.JsonProperty("Compress")]
         public long? Compress{ get; set; }
 
         /// <summary>
         /// 启动时分片时长
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SegmentSpecificInfo")]
+        [Newtonsoft.Json.JsonProperty("SegmentSpecificInfo")]
         public SegmentSpecificInfo SegmentSpecificInfo{ get; set; }
 
         /// <summary>
@@ -289,7 +287,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：只有此字段值为1时，SceneType和CompressType字段的值才会生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScenarioBased")]
+        [Newtonsoft.Json.JsonProperty("ScenarioBased")]
         public long? ScenarioBased{ get; set; }
 
         /// <summary>
@@ -303,7 +301,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：要使用此值ScenarioBased的值必须为1，否则此值不生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
@@ -317,7 +315,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：要使用此值ScenarioBased的值必须为1，否则此值不生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompressType")]
+        [Newtonsoft.Json.JsonProperty("CompressType")]
         public string CompressType{ get; set; }
 
 

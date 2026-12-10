@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEvaluationComparisonContextRequest : AbstractModel
+    public class DescribeEvaluationComparisonContextRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// 初始化模式使用；与 ModelTemplateSelections 必须且只能填写一个
         /// </summary>
-        [JsonProperty("Models")]
+        [Newtonsoft.Json.JsonProperty("Models")]
         public ComparisonModelIdentity[] Models{ get; set; }
 
         /// <summary>
         /// 显式模板模式使用；与 Models 必须且只能填写一个
         /// </summary>
-        [JsonProperty("ModelTemplateSelections")]
+        [Newtonsoft.Json.JsonProperty("ModelTemplateSelections")]
         public ComparisonModelTemplateSelection[] ModelTemplateSelections{ get; set; }
 
         /// <summary>
         /// 可选；未指定的分组使用最新 completed execution
         /// </summary>
-        [JsonProperty("CurrentTasks")]
+        [Newtonsoft.Json.JsonProperty("CurrentTasks")]
         public ComparisonCurrentTaskSelection[] CurrentTasks{ get; set; }
 
 

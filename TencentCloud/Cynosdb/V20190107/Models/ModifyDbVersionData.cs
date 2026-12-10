@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDbVersionData : AbstractModel
+    public class ModifyDbVersionData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>修改前版本</p>
         /// </summary>
-        [JsonProperty("OldVersion")]
+        [Newtonsoft.Json.JsonProperty("OldVersion")]
         public string OldVersion{ get; set; }
 
         /// <summary>
         /// <p>修改后版本</p>
         /// </summary>
-        [JsonProperty("NewVersion")]
+        [Newtonsoft.Json.JsonProperty("NewVersion")]
         public string NewVersion{ get; set; }
 
         /// <summary>
         /// <p>升级方式</p>
         /// </summary>
-        [JsonProperty("UpgradeType")]
+        [Newtonsoft.Json.JsonProperty("UpgradeType")]
         public string UpgradeType{ get; set; }
 
 

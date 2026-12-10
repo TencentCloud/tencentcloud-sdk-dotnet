@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreAndroidInstanceFromStorageRequest : AbstractModel
+    public class RestoreAndroidInstanceFromStorageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓实例ID
         /// </summary>
-        [JsonProperty("AndroidInstanceId")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceId")]
         public string AndroidInstanceId{ get; set; }
 
         /// <summary>
         /// 自定义备份对象Key
         /// </summary>
-        [JsonProperty("ObjectKey")]
+        [Newtonsoft.Json.JsonProperty("ObjectKey")]
         public string ObjectKey{ get; set; }
 
         /// <summary>
         /// 存储服务器类型，如 COS、S3。注意：使用 COS 和 S3 都将占用外网带宽。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// COS协议选项
         /// </summary>
-        [JsonProperty("COSOptions")]
+        [Newtonsoft.Json.JsonProperty("COSOptions")]
         public COSOptions COSOptions{ get; set; }
 
         /// <summary>
         /// S3存储协议选项
         /// </summary>
-        [JsonProperty("S3Options")]
+        [Newtonsoft.Json.JsonProperty("S3Options")]
         public S3Options S3Options{ get; set; }
 
 

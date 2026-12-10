@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BuildingProfile : AbstractModel
+    public class BuildingProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 建筑id
         /// </summary>
-        [JsonProperty("BuildingId")]
+        [Newtonsoft.Json.JsonProperty("BuildingId")]
         public string BuildingId{ get; set; }
 
         /// <summary>
         /// 建筑名称
         /// </summary>
-        [JsonProperty("BuildingName")]
+        [Newtonsoft.Json.JsonProperty("BuildingName")]
         public string BuildingName{ get; set; }
 
         /// <summary>
         /// 空间编码
         /// </summary>
-        [JsonProperty("SpaceCode")]
+        [Newtonsoft.Json.JsonProperty("SpaceCode")]
         public string SpaceCode{ get; set; }
 
         /// <summary>
         /// 经度
         /// </summary>
-        [JsonProperty("Longitude")]
+        [Newtonsoft.Json.JsonProperty("Longitude")]
         public float? Longitude{ get; set; }
 
         /// <summary>
         /// 纬度
         /// </summary>
-        [JsonProperty("Latitude")]
+        [Newtonsoft.Json.JsonProperty("Latitude")]
         public float? Latitude{ get; set; }
 
         /// <summary>
         /// 地址
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
 

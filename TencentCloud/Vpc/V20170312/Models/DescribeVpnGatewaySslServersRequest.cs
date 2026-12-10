@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpnGatewaySslServersRequest : AbstractModel
+    public class DescribeVpnGatewaySslServersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 请求对象个数。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// SSL-VPN-SERVER实例ID。形如：vpns-0p4rj60。每次请求的实例的上限为100。参数不支持同时指定SslVpnServerIds和Filters。
         /// </summary>
-        [JsonProperty("SslVpnServerIds")]
+        [Newtonsoft.Json.JsonProperty("SslVpnServerIds")]
         public string[] SslVpnServerIds{ get; set; }
 
         /// <summary>
@@ -50,13 +48,13 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>ssl-vpn-server-name - String - （过滤条件）SSL-VPN-SERVER实例名称。</li>
         /// <li>ssl-vpn-server-id - String - （过滤条件）SSL-VPN-SERVER实例ID，形如：vpns-xxx。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public FilterObject[] Filters{ get; set; }
 
         /// <summary>
         /// vpn门户使用。 默认Flase
         /// </summary>
-        [JsonProperty("IsVpnPortal")]
+        [Newtonsoft.Json.JsonProperty("IsVpnPortal")]
         public bool? IsVpnPortal{ get; set; }
 
 

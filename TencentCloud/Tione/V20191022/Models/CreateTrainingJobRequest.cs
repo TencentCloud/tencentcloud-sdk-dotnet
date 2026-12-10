@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTrainingJobRequest : AbstractModel
+    public class CreateTrainingJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 算法镜像配置
         /// </summary>
-        [JsonProperty("AlgorithmSpecification")]
+        [Newtonsoft.Json.JsonProperty("AlgorithmSpecification")]
         public AlgorithmSpecification AlgorithmSpecification{ get; set; }
 
         /// <summary>
         /// 输出数据配置
         /// </summary>
-        [JsonProperty("OutputDataConfig")]
+        [Newtonsoft.Json.JsonProperty("OutputDataConfig")]
         public OutputDataConfig OutputDataConfig{ get; set; }
 
         /// <summary>
         /// 资源实例配置
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public ResourceConfig ResourceConfig{ get; set; }
 
         /// <summary>
         /// 训练任务名称
         /// </summary>
-        [JsonProperty("TrainingJobName")]
+        [Newtonsoft.Json.JsonProperty("TrainingJobName")]
         public string TrainingJobName{ get; set; }
 
         /// <summary>
         /// 输入数据配置
         /// </summary>
-        [JsonProperty("InputDataConfig")]
+        [Newtonsoft.Json.JsonProperty("InputDataConfig")]
         public InputDataConfig[] InputDataConfig{ get; set; }
 
         /// <summary>
         /// 中止条件
         /// </summary>
-        [JsonProperty("StoppingCondition")]
+        [Newtonsoft.Json.JsonProperty("StoppingCondition")]
         public StoppingCondition StoppingCondition{ get; set; }
 
         /// <summary>
         /// 私有网络配置
         /// </summary>
-        [JsonProperty("VpcConfig")]
+        [Newtonsoft.Json.JsonProperty("VpcConfig")]
         public VpcConfig VpcConfig{ get; set; }
 
         /// <summary>
         /// 算法超级参数
         /// </summary>
-        [JsonProperty("HyperParameters")]
+        [Newtonsoft.Json.JsonProperty("HyperParameters")]
         public string HyperParameters{ get; set; }
 
         /// <summary>
         /// 环境变量配置
         /// </summary>
-        [JsonProperty("EnvConfig")]
+        [Newtonsoft.Json.JsonProperty("EnvConfig")]
         public EnvConfig[] EnvConfig{ get; set; }
 
         /// <summary>
         /// 角色名称
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// 在资源不足（ResourceInsufficient）时后台不定时尝试重新创建训练任务。可取值Enabled/Disabled
         /// 默认值为Disabled即不重新尝试。设为Enabled时重新尝试有一定的时间期限，定义在 StoppingCondition 中 MaxWaitTimeInSecond中 ，默认值为1天，超过该期限创建失败。
         /// </summary>
-        [JsonProperty("RetryWhenResourceInsufficient")]
+        [Newtonsoft.Json.JsonProperty("RetryWhenResourceInsufficient")]
         public string RetryWhenResourceInsufficient{ get; set; }
 
 

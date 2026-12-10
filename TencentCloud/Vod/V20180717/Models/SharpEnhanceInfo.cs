@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SharpEnhanceInfo : AbstractModel
+    public class SharpEnhanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON：开启细节增强；</li>
         /// <li>OFF：关闭细节增强。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 细节增强强度，仅当细节增强控制开关为 ON 时有效，取值范围：0.0~1.0。
         /// 默认：0.0。
         /// </summary>
-        [JsonProperty("Intensity")]
+        [Newtonsoft.Json.JsonProperty("Intensity")]
         public float? Intensity{ get; set; }
 
 

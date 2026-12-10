@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductBase : AbstractModel
+    public class ProductBase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 产器型号(APP产品,为APP包名)
         /// </summary>
-        [JsonProperty("ProductModel")]
+        [Newtonsoft.Json.JsonProperty("ProductModel")]
         public string ProductModel{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 产品描述信息
         /// </summary>
-        [JsonProperty("ProductDescription")]
+        [Newtonsoft.Json.JsonProperty("ProductDescription")]
         public string ProductDescription{ get; set; }
 
         /// <summary>
         /// 创建时间，UNIX 时间戳，单位秒
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 物模型发布版本号,0代表物模型尚未发布
         /// </summary>
-        [JsonProperty("IotModelRevision")]
+        [Newtonsoft.Json.JsonProperty("IotModelRevision")]
         public ulong? IotModelRevision{ get; set; }
 
         /// <summary>
         /// 产品密钥
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
@@ -76,14 +74,14 @@ namespace TencentCloud.Iotvideo.V20191126.Models
         /// Google : Google接入;
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FuncCode")]
+        [Newtonsoft.Json.JsonProperty("FuncCode")]
         public string[] FuncCode{ get; set; }
 
         /// <summary>
         /// 产品类别，0 : 普通视频设备；1 : NVR设备
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductCate")]
+        [Newtonsoft.Json.JsonProperty("ProductCate")]
         public long? ProductCate{ get; set; }
 
         /// <summary>
@@ -95,7 +93,7 @@ namespace TencentCloud.Iotvideo.V20191126.Models
         /// Other-Overseas（其他境外地区）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductRegion")]
+        [Newtonsoft.Json.JsonProperty("ProductRegion")]
         public string ProductRegion{ get; set; }
 
 

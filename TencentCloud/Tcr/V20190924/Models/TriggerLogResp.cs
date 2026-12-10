@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerLogResp : AbstractModel
+    public class TriggerLogResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库名称
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// Tag名称
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 触发器名称
         /// </summary>
-        [JsonProperty("TriggerName")]
+        [Newtonsoft.Json.JsonProperty("TriggerName")]
         public string TriggerName{ get; set; }
 
         /// <summary>
         /// 触发方式
         /// </summary>
-        [JsonProperty("InvokeSource")]
+        [Newtonsoft.Json.JsonProperty("InvokeSource")]
         public string InvokeSource{ get; set; }
 
         /// <summary>
         /// 触发动作
         /// </summary>
-        [JsonProperty("InvokeAction")]
+        [Newtonsoft.Json.JsonProperty("InvokeAction")]
         public string InvokeAction{ get; set; }
 
         /// <summary>
         /// 触发时间
         /// </summary>
-        [JsonProperty("InvokeTime")]
+        [Newtonsoft.Json.JsonProperty("InvokeTime")]
         public string InvokeTime{ get; set; }
 
         /// <summary>
         /// 触发条件
         /// </summary>
-        [JsonProperty("InvokeCondition")]
+        [Newtonsoft.Json.JsonProperty("InvokeCondition")]
         public TriggerInvokeCondition InvokeCondition{ get; set; }
 
         /// <summary>
         /// 触发参数
         /// </summary>
-        [JsonProperty("InvokePara")]
+        [Newtonsoft.Json.JsonProperty("InvokePara")]
         public TriggerInvokePara InvokePara{ get; set; }
 
         /// <summary>
         /// 触发结果
         /// </summary>
-        [JsonProperty("InvokeResult")]
+        [Newtonsoft.Json.JsonProperty("InvokeResult")]
         public TriggerInvokeResult InvokeResult{ get; set; }
 
 

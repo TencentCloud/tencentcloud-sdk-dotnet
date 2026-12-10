@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetSyncJobRequest : AbstractModel
+    public class ResetSyncJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要重置的同步任务ID。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

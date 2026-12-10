@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbTestUserItem : AbstractModel
+    public class AbTestUserItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 是否灰度用户
         /// </summary>
-        [JsonProperty("IsAbTestUser")]
+        [Newtonsoft.Json.JsonProperty("IsAbTestUser")]
         public bool? IsAbTestUser{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBRemarkRequest : AbstractModel
+    public class ModifyDBRemarkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，形如mssql-rljoi3bf
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 数据库名称及备注数组，每个元素包含数据库名和对应的备注
         /// </summary>
-        [JsonProperty("DBRemarks")]
+        [Newtonsoft.Json.JsonProperty("DBRemarks")]
         public DBRemark[] DBRemarks{ get; set; }
 
 

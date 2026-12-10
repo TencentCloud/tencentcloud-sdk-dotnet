@@ -17,574 +17,572 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceOpsDto : AbstractModel
+    public class InstanceOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>工作流ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// <p>工作流名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// <p>负责人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InCharge")]
+        [Newtonsoft.Json.JsonProperty("InCharge")]
         public string InCharge{ get; set; }
 
         /// <summary>
         /// <p>周期类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// <p>数据时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// <p>下一个数据时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NextCurDate")]
+        [Newtonsoft.Json.JsonProperty("NextCurDate")]
         public string NextCurDate{ get; set; }
 
         /// <summary>
         /// <p>运行优先级</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunPriority")]
+        [Newtonsoft.Json.JsonProperty("RunPriority")]
         public ulong? RunPriority{ get; set; }
 
         /// <summary>
         /// <p>尝试运行次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TryLimit")]
+        [Newtonsoft.Json.JsonProperty("TryLimit")]
         public ulong? TryLimit{ get; set; }
 
         /// <summary>
         /// <p>当前运行次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tries")]
+        [Newtonsoft.Json.JsonProperty("Tries")]
         public ulong? Tries{ get; set; }
 
         /// <summary>
         /// <p>重跑总次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalRunNum")]
+        [Newtonsoft.Json.JsonProperty("TotalRunNum")]
         public ulong? TotalRunNum{ get; set; }
 
         /// <summary>
         /// <p>是否补录</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DoFlag")]
+        [Newtonsoft.Json.JsonProperty("DoFlag")]
         public ulong? DoFlag{ get; set; }
 
         /// <summary>
         /// <p>是否是重跑</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RedoFlag")]
+        [Newtonsoft.Json.JsonProperty("RedoFlag")]
         public ulong? RedoFlag{ get; set; }
 
         /// <summary>
         /// <p>实例状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>运行节点</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuntimeBroker")]
+        [Newtonsoft.Json.JsonProperty("RuntimeBroker")]
         public string RuntimeBroker{ get; set; }
 
         /// <summary>
         /// <p>失败的原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorDesc")]
+        [Newtonsoft.Json.JsonProperty("ErrorDesc")]
         public string ErrorDesc{ get; set; }
 
         /// <summary>
         /// <p>任务类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public TaskTypeOpsDto TaskType{ get; set; }
 
         /// <summary>
         /// <p>依赖判断完成时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DependenceFulfillTime")]
+        [Newtonsoft.Json.JsonProperty("DependenceFulfillTime")]
         public string DependenceFulfillTime{ get; set; }
 
         /// <summary>
         /// <p>首次依赖判断通过时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstDependenceFulfillTime")]
+        [Newtonsoft.Json.JsonProperty("FirstDependenceFulfillTime")]
         public string FirstDependenceFulfillTime{ get; set; }
 
         /// <summary>
         /// <p>首次启动时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstStartTime")]
+        [Newtonsoft.Json.JsonProperty("FirstStartTime")]
         public string FirstStartTime{ get; set; }
 
         /// <summary>
         /// <p>开始启动时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>运行完成时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>耗费时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public string CostTime{ get; set; }
 
         /// <summary>
         /// <p>耗费时间(ms)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CostMillisecond")]
+        [Newtonsoft.Json.JsonProperty("CostMillisecond")]
         public ulong? CostMillisecond{ get; set; }
 
         /// <summary>
         /// <p>最大运行耗时</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxCostTime")]
+        [Newtonsoft.Json.JsonProperty("MaxCostTime")]
         public ulong? MaxCostTime{ get; set; }
 
         /// <summary>
         /// <p>最小运行耗时</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinCostTime")]
+        [Newtonsoft.Json.JsonProperty("MinCostTime")]
         public ulong? MinCostTime{ get; set; }
 
         /// <summary>
         /// <p>平均运行耗时</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AvgCostTime")]
+        [Newtonsoft.Json.JsonProperty("AvgCostTime")]
         public float? AvgCostTime{ get; set; }
 
         /// <summary>
         /// <p>最近日志</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastLog")]
+        [Newtonsoft.Json.JsonProperty("LastLog")]
         public string LastLog{ get; set; }
 
         /// <summary>
         /// <p>调度时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchedulerDateTime")]
+        [Newtonsoft.Json.JsonProperty("SchedulerDateTime")]
         public string SchedulerDateTime{ get; set; }
 
         /// <summary>
         /// <p>上次调度时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastSchedulerDateTime")]
+        [Newtonsoft.Json.JsonProperty("LastSchedulerDateTime")]
         public string LastSchedulerDateTime{ get; set; }
 
         /// <summary>
         /// <p>最后更新事件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastUpdate")]
+        [Newtonsoft.Json.JsonProperty("LastUpdate")]
         public string LastUpdate{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>分支，依赖关系 and、or</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DependencyRel")]
+        [Newtonsoft.Json.JsonProperty("DependencyRel")]
         public string DependencyRel{ get; set; }
 
         /// <summary>
         /// <p>执行空间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionSpace")]
+        [Newtonsoft.Json.JsonProperty("ExecutionSpace")]
         public string ExecutionSpace{ get; set; }
 
         /// <summary>
         /// <p>忽略事件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IgnoreEvent")]
+        [Newtonsoft.Json.JsonProperty("IgnoreEvent")]
         public bool? IgnoreEvent{ get; set; }
 
         /// <summary>
         /// <p>虚拟任务实例</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VirtualFlag")]
+        [Newtonsoft.Json.JsonProperty("VirtualFlag")]
         public bool? VirtualFlag{ get; set; }
 
         /// <summary>
         /// <p>文件夹ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// <p>文件夹名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
         /// <summary>
         /// <p>递归实例信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SonList")]
+        [Newtonsoft.Json.JsonProperty("SonList")]
         public string SonList{ get; set; }
 
         /// <summary>
         /// <p>产品业务名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// <p>资源组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroup")]
         public string ResourceGroup{ get; set; }
 
         /// <summary>
         /// <p>资源组指定执行节点</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceInstanceId")]
         public string ResourceInstanceId{ get; set; }
 
         /// <summary>
         /// <p>资源队列</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("YarnQueue")]
+        [Newtonsoft.Json.JsonProperty("YarnQueue")]
         public string YarnQueue{ get; set; }
 
         /// <summary>
         /// <p>调度计划</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchedulerDesc")]
+        [Newtonsoft.Json.JsonProperty("SchedulerDesc")]
         public string SchedulerDesc{ get; set; }
 
         /// <summary>
         /// <p>最近提交时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstSubmitTime")]
+        [Newtonsoft.Json.JsonProperty("FirstSubmitTime")]
         public string FirstSubmitTime{ get; set; }
 
         /// <summary>
         /// <p>首次执行时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstRunTime")]
+        [Newtonsoft.Json.JsonProperty("FirstRunTime")]
         public string FirstRunTime{ get; set; }
 
         /// <summary>
         /// <p>项目ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>项目标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("ProjectIdent")]
         public string ProjectIdent{ get; set; }
 
         /// <summary>
         /// <p>项目名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// <p>租户id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// <p>实例标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
         /// <p>资源组id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
         /// <summary>
         /// <p>资源组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutorGroupName")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupName")]
         public string ExecutorGroupName{ get; set; }
 
         /// <summary>
         /// <p>关联实例信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelatedInstanceList")]
+        [Newtonsoft.Json.JsonProperty("RelatedInstanceList")]
         public InstanceOpsDto[] RelatedInstanceList{ get; set; }
 
         /// <summary>
         /// <p>关联实例信息数量，不和RelatedInstanceList强关联。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelatedInstanceSize")]
+        [Newtonsoft.Json.JsonProperty("RelatedInstanceSize")]
         public long? RelatedInstanceSize{ get; set; }
 
         /// <summary>
         /// <p>ownerId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerId")]
+        [Newtonsoft.Json.JsonProperty("OwnerId")]
         public string OwnerId{ get; set; }
 
         /// <summary>
         /// <p>用户id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>实例生命周期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceLifeCycleOpsDto")]
+        [Newtonsoft.Json.JsonProperty("InstanceLifeCycleOpsDto")]
         public InstanceLifeCycleOpsDto InstanceLifeCycleOpsDto{ get; set; }
 
         /// <summary>
         /// <p>自动重试次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetryAttempts")]
+        [Newtonsoft.Json.JsonProperty("RetryAttempts")]
         public ulong? RetryAttempts{ get; set; }
 
         /// <summary>
         /// <p>紧急去除的依赖父实例列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeletedFatherList")]
+        [Newtonsoft.Json.JsonProperty("DeletedFatherList")]
         public string[] DeletedFatherList{ get; set; }
 
         /// <summary>
         /// <p>循环依赖关联的实例</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CirculateInstanceList")]
+        [Newtonsoft.Json.JsonProperty("CirculateInstanceList")]
         public InstanceOpsDto[] CirculateInstanceList{ get; set; }
 
         /// <summary>
         /// <p>并发策略, 0: 等待并发, 1: kill自身</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConcurrentStrategy")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentStrategy")]
         public ulong? ConcurrentStrategy{ get; set; }
 
         /// <summary>
         /// <p>调度运行方式, 0: 周期调度, 1: 空跑调度</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScheduleRunType")]
+        [Newtonsoft.Json.JsonProperty("ScheduleRunType")]
         public ulong? ScheduleRunType{ get; set; }
 
         /// <summary>
         /// <p>允许重跑类型，ALL 表示无论实例运行成功还是失败都允许重跑，NONE表示无论成功或者失败都不允许重跑，FAILURE 表示只有运行失败才能重跑</p>
         /// </summary>
-        [JsonProperty("AllowRedoType")]
+        [Newtonsoft.Json.JsonProperty("AllowRedoType")]
         public string AllowRedoType{ get; set; }
 
         /// <summary>
         /// <p>实例生命周期</p>
         /// </summary>
-        [JsonProperty("InstanceCycleType")]
+        [Newtonsoft.Json.JsonProperty("InstanceCycleType")]
         public string InstanceCycleType{ get; set; }
 
         /// <summary>
         /// <p>实例执行计划描述</p>
         /// </summary>
-        [JsonProperty("InstanceSchedulerDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceSchedulerDesc")]
         public string InstanceSchedulerDesc{ get; set; }
 
         /// <summary>
         /// <p>当前用户对该实例的权限列表</p>
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public string[] Privileges{ get; set; }
 
         /// <summary>
         /// <p>任务执行id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskExecutionId")]
+        [Newtonsoft.Json.JsonProperty("TaskExecutionId")]
         public string TaskExecutionId{ get; set; }
 
         /// <summary>
         /// <p>dlc taskid</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DlcTaskId")]
+        [Newtonsoft.Json.JsonProperty("DlcTaskId")]
         public string DlcTaskId{ get; set; }
 
         /// <summary>
         /// <p>dlc jobid</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DlcSparkJobId")]
+        [Newtonsoft.Json.JsonProperty("DlcSparkJobId")]
         public string DlcSparkJobId{ get; set; }
 
         /// <summary>
         /// <p>扩展属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ext")]
+        [Newtonsoft.Json.JsonProperty("Ext")]
         public StrToStrMap Ext{ get; set; }
 
         /// <summary>
         /// <p>事件列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelatedEventList")]
+        [Newtonsoft.Json.JsonProperty("RelatedEventList")]
         public EventCaseAuditLogOptDto[] RelatedEventList{ get; set; }
 
         /// <summary>
         /// <p>代理任务ID（仅 嵌套场景使用，非 嵌套 场景为 null）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProxyTaskId")]
+        [Newtonsoft.Json.JsonProperty("ProxyTaskId")]
         public string ProxyTaskId{ get; set; }
 
         /// <summary>
         /// <p>嵌套工作流名称（仅 嵌套场景使用，非 嵌套 场景为 null）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowRunName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunName")]
         public string WorkflowRunName{ get; set; }
 
         /// <summary>
         /// <p>代理任务类型（仅 嵌套场景使用，非 嵌套 场景为 null）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProxyTaskType")]
+        [Newtonsoft.Json.JsonProperty("ProxyTaskType")]
         public TaskTypeOpsDto ProxyTaskType{ get; set; }
 
         /// <summary>
         /// <p>权限</p><p>枚举值：</p><ul><li>CAN_MANAGE： 可管理</li><li>CAN_VIEW： 可见</li><li>NO_PERMISSIONS： 无权限</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public string Privilege{ get; set; }
 
         /// <summary>
         /// <p>触发记录来源 (仅嵌套工作流触发场景有值, 取值以 SUB_PROCESS_ 开头时表示由嵌套工作流生成运行记录触发</p><p>枚举值：</p><ul><li>SUB_PROCESS_MAKEUP： 补录</li><li>SUB_PROCESS_TRIGGER： 调度触发</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerSource")]
+        [Newtonsoft.Json.JsonProperty("TriggerSource")]
         public string TriggerSource{ get; set; }
 
         /// <summary>
         /// <p>父 嵌套工作流任务 ID (仅触发记录来源为嵌套工作流时有值)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentSpTaskId")]
+        [Newtonsoft.Json.JsonProperty("ParentSpTaskId")]
         public string ParentSpTaskId{ get; set; }
 
         /// <summary>
         /// <p>父嵌套工作流实例名称 (仅触发记录来源为嵌套工作流时有值)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentSpInstanceName")]
+        [Newtonsoft.Json.JsonProperty("ParentSpInstanceName")]
         public string ParentSpInstanceName{ get; set; }
 
         /// <summary>
         /// <p>父嵌套工作流实例数据时间 (仅触发记录来源为嵌套工作流时有值)</p><p>参数格式：2026-10-12 00:00:00</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentSpInstanceDataTime")]
+        [Newtonsoft.Json.JsonProperty("ParentSpInstanceDataTime")]
         public string ParentSpInstanceDataTime{ get; set; }
 
 

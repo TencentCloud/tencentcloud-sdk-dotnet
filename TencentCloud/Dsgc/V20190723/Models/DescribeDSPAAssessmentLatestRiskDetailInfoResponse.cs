@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPAAssessmentLatestRiskDetailInfoResponse : AbstractModel
+    public class DescribeDSPAAssessmentLatestRiskDetailInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源id
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// 数据源name
         /// </summary>
-        [JsonProperty("DataSourceName")]
+        [Newtonsoft.Json.JsonProperty("DataSourceName")]
         public string DataSourceName{ get; set; }
 
         /// <summary>
         /// 资产对象名称
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// 风险评估模板id
         /// </summary>
-        [JsonProperty("AssessmentTemplateId")]
+        [Newtonsoft.Json.JsonProperty("AssessmentTemplateId")]
         public long? AssessmentTemplateId{ get; set; }
 
         /// <summary>
         /// 分类分级的模板id
         /// </summary>
-        [JsonProperty("IdentifyTemplateId")]
+        [Newtonsoft.Json.JsonProperty("IdentifyTemplateId")]
         public long? IdentifyTemplateId{ get; set; }
 
         /// <summary>
         /// 风险类型
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// 风险项
         /// </summary>
-        [JsonProperty("RiskName")]
+        [Newtonsoft.Json.JsonProperty("RiskName")]
         public string RiskName{ get; set; }
 
         /// <summary>
         /// 风险的描述
         /// </summary>
-        [JsonProperty("RiskDescription")]
+        [Newtonsoft.Json.JsonProperty("RiskDescription")]
         public string RiskDescription{ get; set; }
 
         /// <summary>
         /// 风险的级别
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// 处置的建议
         /// </summary>
-        [JsonProperty("SuggestAction")]
+        [Newtonsoft.Json.JsonProperty("SuggestAction")]
         public string SuggestAction{ get; set; }
 
         /// <summary>
         /// 处置状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 安全产品
         /// </summary>
-        [JsonProperty("SecurityProduct")]
+        [Newtonsoft.Json.JsonProperty("SecurityProduct")]
         public SecurityProduct[] SecurityProduct{ get; set; }
 
         /// <summary>
         /// 风险归属
         /// </summary>
-        [JsonProperty("RiskDimension")]
+        [Newtonsoft.Json.JsonProperty("RiskDimension")]
         public string RiskDimension{ get; set; }
 
         /// <summary>
         /// 关联数据库（如果风险归属是instance）
         /// </summary>
-        [JsonProperty("RelationAsset")]
+        [Newtonsoft.Json.JsonProperty("RelationAsset")]
         public string[] RelationAsset{ get; set; }
 
         /// <summary>
         /// 风险账号详情
         /// </summary>
-        [JsonProperty("AccountRiskDetail")]
+        [Newtonsoft.Json.JsonProperty("AccountRiskDetail")]
         public AccountRisk[] AccountRiskDetail{ get; set; }
 
         /// <summary>
         /// 权限风险详情
         /// </summary>
-        [JsonProperty("PrivilegeRiskDetail")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeRiskDetail")]
         public PrivilegeRisk[] PrivilegeRiskDetail{ get; set; }
 
         /// <summary>
         /// 策略风险的cos风险文件列表
         /// </summary>
-        [JsonProperty("PolicyRiskCosFileList")]
+        [Newtonsoft.Json.JsonProperty("PolicyRiskCosFileList")]
         public string[] PolicyRiskCosFileList{ get; set; }
 
         /// <summary>
         /// AKSK泄漏列表
         /// </summary>
-        [JsonProperty("AKSKLeak")]
+        [Newtonsoft.Json.JsonProperty("AKSKLeak")]
         public AKSKLeak[] AKSKLeak{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

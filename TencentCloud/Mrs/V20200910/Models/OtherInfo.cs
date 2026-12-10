@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtherInfo : AbstractModel
+    public class OtherInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 麻醉方法
         /// </summary>
-        [JsonProperty("Anesthesia")]
+        [Newtonsoft.Json.JsonProperty("Anesthesia")]
         public SurgeryAttr Anesthesia{ get; set; }
 
         /// <summary>
         /// 术中出血
         /// </summary>
-        [JsonProperty("BloodLoss")]
+        [Newtonsoft.Json.JsonProperty("BloodLoss")]
         public SurgeryAttr BloodLoss{ get; set; }
 
         /// <summary>
         /// 输血
         /// </summary>
-        [JsonProperty("BloodTransfusion")]
+        [Newtonsoft.Json.JsonProperty("BloodTransfusion")]
         public SurgeryAttr BloodTransfusion{ get; set; }
 
         /// <summary>
         /// 手术用时
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public SurgeryAttr Duration{ get; set; }
 
         /// <summary>
         /// 手术开始时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public SurgeryAttr EndTime{ get; set; }
 
         /// <summary>
         /// 手术结束时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public SurgeryAttr StartTime{ get; set; }
 
 

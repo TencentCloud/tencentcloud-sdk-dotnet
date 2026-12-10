@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmrDiagnosises : AbstractModel
+    public class EmrDiagnosises : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 诊断名称
         /// </summary>
-        [JsonProperty("DiagnosisName")]
+        [Newtonsoft.Json.JsonProperty("DiagnosisName")]
         public string DiagnosisName{ get; set; }
 
         /// <summary>
         /// ICD代码
         /// </summary>
-        [JsonProperty("IcdCode")]
+        [Newtonsoft.Json.JsonProperty("IcdCode")]
         public string IcdCode{ get; set; }
 
 

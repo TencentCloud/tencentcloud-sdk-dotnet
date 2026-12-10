@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRackOnWorkOrderRequest : AbstractModel
+    public class CreateRackOnWorkOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机房id
         /// </summary>
-        [JsonProperty("IdcId")]
+        [Newtonsoft.Json.JsonProperty("IdcId")]
         public ulong? IdcId{ get; set; }
 
         /// <summary>
         /// 设备类型，server, netDevice
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 上架人员 1.自行解决 2.由腾讯IDC负责
         /// </summary>
-        [JsonProperty("StuffOption")]
+        [Newtonsoft.Json.JsonProperty("StuffOption")]
         public string StuffOption{ get; set; }
 
         /// <summary>
         /// 上架后是否开电
         /// </summary>
-        [JsonProperty("WithPowerOn")]
+        [Newtonsoft.Json.JsonProperty("WithPowerOn")]
         public bool? WithPowerOn{ get; set; }
 
         /// <summary>
         /// 服务器收货列表
         /// </summary>
-        [JsonProperty("DeviceRackOnList")]
+        [Newtonsoft.Json.JsonProperty("DeviceRackOnList")]
         public DeviceRackOn[] DeviceRackOnList{ get; set; }
 
         /// <summary>
         /// 自行解决必填
         /// </summary>
-        [JsonProperty("SelfOperationInfo")]
+        [Newtonsoft.Json.JsonProperty("SelfOperationInfo")]
         public SelfOperation SelfOperationInfo{ get; set; }
 
 

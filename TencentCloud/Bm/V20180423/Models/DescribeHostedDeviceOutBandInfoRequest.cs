@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHostedDeviceOutBandInfoRequest : AbstractModel
+    public class DescribeHostedDeviceOutBandInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 托管设备的唯一ID数组,数组个数不超过20
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 可用区ID
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

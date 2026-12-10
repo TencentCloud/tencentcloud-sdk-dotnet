@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DailyPlayStatInfo : AbstractModel
+    public class DailyPlayStatInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>播放媒体文件的日期，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// <p>媒体文件ID。</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>播放次数。</p>
         /// </summary>
-        [JsonProperty("PlayTimes")]
+        [Newtonsoft.Json.JsonProperty("PlayTimes")]
         public ulong? PlayTimes{ get; set; }
 
         /// <summary>
         /// <p>播放流量，单位：字节。</p>
         /// </summary>
-        [JsonProperty("Traffic")]
+        [Newtonsoft.Json.JsonProperty("Traffic")]
         public ulong? Traffic{ get; set; }
 
 

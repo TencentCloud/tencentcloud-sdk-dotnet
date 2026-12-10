@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePatchEffectHostListResponse : AbstractModel
+    public class DescribePatchEffectHostListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 影响主机总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 补丁影响主机列表
         /// </summary>
-        [JsonProperty("PatchEffectHostList")]
+        [Newtonsoft.Json.JsonProperty("PatchEffectHostList")]
         public PatchEffectHostList[] PatchEffectHostList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentStatus : AbstractModel
+    public class AgentStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 运行中的数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Running")]
+        [Newtonsoft.Json.JsonProperty("Running")]
         public long? Running{ get; set; }
 
         /// <summary>
         /// 异常的数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Abnormal")]
+        [Newtonsoft.Json.JsonProperty("Abnormal")]
         public long? Abnormal{ get; set; }
 
         /// <summary>
         /// 操作中的数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InOperation")]
+        [Newtonsoft.Json.JsonProperty("InOperation")]
         public long? InOperation{ get; set; }
 
 

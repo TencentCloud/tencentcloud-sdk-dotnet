@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupResource : AbstractModel
+    public class GroupResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CPU核数; 单位为1/1000核，比如100表示0.1核
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// 内存；单位为MB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// 总卡数；GPUDetail 显卡数之和；单位为1/100卡，比如100代表1卡
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Gpu")]
+        [Newtonsoft.Json.JsonProperty("Gpu")]
         public ulong? Gpu{ get; set; }
 
         /// <summary>
         /// Gpu详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GpuDetailSet")]
+        [Newtonsoft.Json.JsonProperty("GpuDetailSet")]
         public GpuDetail[] GpuDetailSet{ get; set; }
 
 

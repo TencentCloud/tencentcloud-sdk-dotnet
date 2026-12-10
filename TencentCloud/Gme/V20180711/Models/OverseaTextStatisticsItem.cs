@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverseaTextStatisticsItem : AbstractModel
+    public class OverseaTextStatisticsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 统计值，单位：秒
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public float? Data{ get; set; }
 
 

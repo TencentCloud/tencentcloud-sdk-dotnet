@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobFlowResource : AbstractModel
+    public class JobFlowResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器类型描述。
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// 机器类型描述，可参考CVM的该含义。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 标签KV对。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 磁盘描述列表。
         /// </summary>
-        [JsonProperty("DiskGroups")]
+        [Newtonsoft.Json.JsonProperty("DiskGroups")]
         public DiskGroup[] DiskGroups{ get; set; }
 
 

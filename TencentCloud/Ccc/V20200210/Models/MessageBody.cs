@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MessageBody : AbstractModel
+    public class MessageBody : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息时间戳
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// 发消息的用户ID
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// 消息列表
         /// </summary>
-        [JsonProperty("Messages")]
+        [Newtonsoft.Json.JsonProperty("Messages")]
         public Message[] Messages{ get; set; }
 
 

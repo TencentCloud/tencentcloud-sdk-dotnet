@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApisStatusResultInfo : AbstractModel
+    public class DescribeApisStatusResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合条件的 API 接口数量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// API 接口列表。
         /// </summary>
-        [JsonProperty("ApiIdStatusSet")]
+        [Newtonsoft.Json.JsonProperty("ApiIdStatusSet")]
         public DescribeApisStatusResultApiIdStatusSetInfo[] ApiIdStatusSet{ get; set; }
 
 

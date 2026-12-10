@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionInfo : AbstractModel
+    public class FunctionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>函数名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 函数类型，取值如JAVA、SCALA、PYTHON、SQL等
         /// </summary>
-        [JsonProperty("FunctionType")]
+        [Newtonsoft.Json.JsonProperty("FunctionType")]
         public string FunctionType{ get; set; }
 
         /// <summary>
         /// 引擎类型，取值如SPARK、HIVE、PRESTO等
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// <p>类名</p>
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
         /// <summary>
         /// <p>函数依赖的资源</p>
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public FunctionResource[] Resources{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>属性</p>
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public KVPair[] Properties{ get; set; }
 
         /// <summary>
         /// <p>审计信息</p>
         /// </summary>
-        [JsonProperty("Audit")]
+        [Newtonsoft.Json.JsonProperty("Audit")]
         public Audit Audit{ get; set; }
 
         /// <summary>
         /// <p>owner信息</p>
         /// </summary>
-        [JsonProperty("MetaOwner")]
+        [Newtonsoft.Json.JsonProperty("MetaOwner")]
         public MetaOwner MetaOwner{ get; set; }
 
         /// <summary>
         /// <p>资产全局唯一ID</p>
         /// </summary>
-        [JsonProperty("AssetGuid")]
+        [Newtonsoft.Json.JsonProperty("AssetGuid")]
         public string AssetGuid{ get; set; }
 
         /// <summary>
         /// <p>当前用户对该实体的权限信息</p>
         /// </summary>
-        [JsonProperty("PermissionDetail")]
+        [Newtonsoft.Json.JsonProperty("PermissionDetail")]
         public PermissionDetail PermissionDetail{ get; set; }
 
         /// <summary>
         /// <p>标签信息列表。注意：仅当请求中 FetchTags=true 时返回，默认不返回</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public CommonTagInfo[] Tags{ get; set; }
 
 

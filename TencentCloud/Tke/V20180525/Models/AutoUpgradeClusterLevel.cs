@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoUpgradeClusterLevel : AbstractModel
+    public class AutoUpgradeClusterLevel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启自动变配集群等级
         /// </summary>
-        [JsonProperty("IsAutoUpgrade")]
+        [Newtonsoft.Json.JsonProperty("IsAutoUpgrade")]
         public bool? IsAutoUpgrade{ get; set; }
 
 

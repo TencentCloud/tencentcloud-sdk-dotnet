@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCmdTemplateRequest : AbstractModel
+    public class CreateCmdTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板名，最大长度32字符，不能包含空白字符
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 命令列表，\n分隔，最大长度32768字节
         /// </summary>
-        [JsonProperty("CmdList")]
+        [Newtonsoft.Json.JsonProperty("CmdList")]
         public string CmdList{ get; set; }
 
         /// <summary>
         /// 标识CmdList字段前端是否为base64加密传值.0:表示非base64加密1:表示是base64加密
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public ulong? Encoding{ get; set; }
 
 

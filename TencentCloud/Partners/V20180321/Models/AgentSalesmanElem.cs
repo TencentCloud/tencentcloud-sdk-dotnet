@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentSalesmanElem : AbstractModel
+    public class AgentSalesmanElem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代理商账号ID
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 业务员ID
         /// </summary>
-        [JsonProperty("SalesUin")]
+        [Newtonsoft.Json.JsonProperty("SalesUin")]
         public string SalesUin{ get; set; }
 
         /// <summary>
         /// 业务员姓名
         /// </summary>
-        [JsonProperty("SalesName")]
+        [Newtonsoft.Json.JsonProperty("SalesName")]
         public string SalesName{ get; set; }
 
         /// <summary>
         /// 业务员创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

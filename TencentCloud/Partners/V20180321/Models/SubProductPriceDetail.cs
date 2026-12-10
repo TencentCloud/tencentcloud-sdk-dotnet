@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubProductPriceDetail : AbstractModel
+    public class SubProductPriceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子产品名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 折扣值，=100时表示无折扣，=85时表示8.5折
         /// </summary>
-        [JsonProperty("DiscountValue")]
+        [Newtonsoft.Json.JsonProperty("DiscountValue")]
         public float? DiscountValue{ get; set; }
 
         /// <summary>
         /// 原价，折扣前价格，单位：分
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public long? TotalCost{ get; set; }
 
         /// <summary>
         /// 折后价，单位：分
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public long? RealTotalCost{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineSetScaling : AbstractModel
+    public class MachineSetScaling : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>节点池最小副本数</p>
         /// </summary>
-        [JsonProperty("MinReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinReplicas")]
         public long? MinReplicas{ get; set; }
 
         /// <summary>
         /// <p>节点池最大副本数</p>
         /// </summary>
-        [JsonProperty("MaxReplicas")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicas")]
         public long? MaxReplicas{ get; set; }
 
         /// <summary>
         /// <p>节点池扩容策略。ZoneEquality：多可用区打散；ZonePriority：首选可用区优先；</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatePolicy")]
+        [Newtonsoft.Json.JsonProperty("CreatePolicy")]
         public string CreatePolicy{ get; set; }
 
         /// <summary>
         /// <p>扩缩容模式</p><p>枚举值：</p><ul><li>ShutdownAndDelete： 释放模式，默认</li><li>Shutdown： 停机模式，关机不计费</li></ul><p>默认值：ShutdownAndDelete</p>
         /// </summary>
-        [JsonProperty("ScaleDownMode")]
+        [Newtonsoft.Json.JsonProperty("ScaleDownMode")]
         public string ScaleDownMode{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleBaseInfo : AbstractModel
+    public class RuleBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 编辑用户名称
         /// </summary>
-        [JsonProperty("EditUserName")]
+        [Newtonsoft.Json.JsonProperty("EditUserName")]
         public string EditUserName{ get; set; }
 
         /// <summary>
         /// 策略生效镜像数量
         /// </summary>
-        [JsonProperty("EffectImageCount")]
+        [Newtonsoft.Json.JsonProperty("EffectImageCount")]
         public ulong? EffectImageCount{ get; set; }
 
         /// <summary>
         /// true: 默认策略，false:自定义策略
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// 是否为全部镜像规则。true表示对所有镜像生效
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public bool? IsGlobal{ get; set; }
 
         /// <summary>
         /// true: 策略启用，false：策略禁用
         /// </summary>
-        [JsonProperty("IsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsEnable")]
         public bool? IsEnable{ get; set; }
 
         /// <summary>
         /// 策略Id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 策略名字
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 策略更新时间, 存在为空的情况
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

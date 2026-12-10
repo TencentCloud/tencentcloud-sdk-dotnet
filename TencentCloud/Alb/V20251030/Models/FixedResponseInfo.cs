@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FixedResponseInfo : AbstractModel
+    public class FixedResponseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回的HTTP响应码，支持 2xx、4xx、5xx。
         /// </summary>
-        [JsonProperty("HttpCode")]
+        [Newtonsoft.Json.JsonProperty("HttpCode")]
         public long? HttpCode{ get; set; }
 
         /// <summary>
         /// 返回的固定内容。只支持 ASCII 字符，最大1KB。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 返回固定内容的格式。
         /// 取值：text/plain、text/css、text/html、application/javascript或application/json。
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
 

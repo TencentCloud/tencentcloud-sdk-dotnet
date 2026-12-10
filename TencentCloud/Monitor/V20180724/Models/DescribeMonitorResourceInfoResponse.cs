@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMonitorResourceInfoResponse : AbstractModel
+    public class DescribeMonitorResourceInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 电话告警数量
         /// </summary>
-        [JsonProperty("PhoneAlarmNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneAlarmNumber")]
         public long? PhoneAlarmNumber{ get; set; }
 
         /// <summary>
         /// 高级指标数量
         /// </summary>
-        [JsonProperty("AdvancedMetricNumber")]
+        [Newtonsoft.Json.JsonProperty("AdvancedMetricNumber")]
         public long? AdvancedMetricNumber{ get; set; }
 
         /// <summary>
         /// API调用量
         /// </summary>
-        [JsonProperty("APIUsageNumber")]
+        [Newtonsoft.Json.JsonProperty("APIUsageNumber")]
         public long? APIUsageNumber{ get; set; }
 
         /// <summary>
         /// 告警短信数量
         /// </summary>
-        [JsonProperty("AlarmSMSNumber")]
+        [Newtonsoft.Json.JsonProperty("AlarmSMSNumber")]
         public long? AlarmSMSNumber{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

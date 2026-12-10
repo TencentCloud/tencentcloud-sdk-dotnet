@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RelationField : AbstractModel
+    public class RelationField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关联关系字段
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// 关联关系格式
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// 关联数据源名称
         /// </summary>
-        [JsonProperty("RelateDataSourceName")]
+        [Newtonsoft.Json.JsonProperty("RelateDataSourceName")]
         public string RelateDataSourceName{ get; set; }
 
 

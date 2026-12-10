@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Tag : AbstractModel
+    public class Tag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库标识
         /// </summary>
-        [JsonProperty("Fid")]
+        [Newtonsoft.Json.JsonProperty("Fid")]
         public long? Fid{ get; set; }
 
         /// <summary>
         /// 标签名称字段
         /// </summary>
-        [JsonProperty("Fname")]
+        [Newtonsoft.Json.JsonProperty("Fname")]
         public string Fname{ get; set; }
 
 

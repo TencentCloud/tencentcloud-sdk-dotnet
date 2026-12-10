@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportVideoEditProjectRequest : AbstractModel
+    public class ExportVideoEditProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台名称，指定访问的平台。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 项目 Id。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>11：分辨率为 720P，输出视频格式为 MP4；</li>
         /// <li>12：分辨率为 1080P，输出视频格式为 MP4。</li>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -50,37 +48,37 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>CME：多媒体创作引擎，即导出为多媒体创作引擎媒资库，此导出目标在云点播媒资库依然可见；</li>
         /// <li>VOD：云点播，即导出为云点播媒资库，此导出目标在多媒体创作引擎媒资库将不可见。</li>
         /// </summary>
-        [JsonProperty("ExportDestination")]
+        [Newtonsoft.Json.JsonProperty("ExportDestination")]
         public string ExportDestination{ get; set; }
 
         /// <summary>
         /// 视频封面图片文件（如 jpeg, png 等）进行 Base64 编码后的字符串，仅支持 gif、jpeg、png 三种图片格式，原图片文件不能超过2 M大 小。
         /// </summary>
-        [JsonProperty("CoverData")]
+        [Newtonsoft.Json.JsonProperty("CoverData")]
         public string CoverData{ get; set; }
 
         /// <summary>
         /// 导出的多媒体创作引擎媒体信息。当导出目标为 CME 时必填。
         /// </summary>
-        [JsonProperty("CMEExportInfo")]
+        [Newtonsoft.Json.JsonProperty("CMEExportInfo")]
         public CMEExportInfo CMEExportInfo{ get; set; }
 
         /// <summary>
         /// 导出的云点播媒资信息。当导出目标为 VOD 时必填。
         /// </summary>
-        [JsonProperty("VODExportInfo")]
+        [Newtonsoft.Json.JsonProperty("VODExportInfo")]
         public VODExportInfo VODExportInfo{ get; set; }
 
         /// <summary>
         /// 视频导出扩展参数。可以覆盖导出模板中的参数，灵活的指定导出规格及参数。
         /// </summary>
-        [JsonProperty("ExportExtensionArgs")]
+        [Newtonsoft.Json.JsonProperty("ExportExtensionArgs")]
         public VideoExportExtensionArgs ExportExtensionArgs{ get; set; }
 
         /// <summary>
         /// 操作者。填写用户的 Id，用于标识调用者及校验项目导出权限。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

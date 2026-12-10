@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHiveQueriesRequest : AbstractModel
+    public class DescribeHiveQueriesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 起始时间秒
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间秒，EndTime-StartTime不得超过1天秒数86400
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// 分页起始偏移，从0开始
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页大小，合法范围[1,100]
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 执行状态,ERROR等
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string[] State{ get; set; }
 
         /// <summary>
         /// 结束时间大于的时间点
         /// </summary>
-        [JsonProperty("EndTimeGte")]
+        [Newtonsoft.Json.JsonProperty("EndTimeGte")]
         public ulong? EndTimeGte{ get; set; }
 
         /// <summary>
         /// 结束时间小于时间点
         /// </summary>
-        [JsonProperty("EndTimeLte")]
+        [Newtonsoft.Json.JsonProperty("EndTimeLte")]
         public ulong? EndTimeLte{ get; set; }
 
 

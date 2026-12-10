@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternalMetricQuery : AbstractModel
+    public class InternalMetricQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标名
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 聚合函数。取值范围：Rate,Count,Avg,P90,P95,P99,Gauge
         /// </summary>
-        [JsonProperty("Aggregation")]
+        [Newtonsoft.Json.JsonProperty("Aggregation")]
         public string Aggregation{ get; set; }
 
         /// <summary>
         /// deprecated, 请使用Filters
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// 用标签过滤规则来过滤指标，规则中包含标签名 LabelName、标签值 LabelValue、操作符 Operator（0代表相等，1代表不等）
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 指标分组
         /// </summary>
-        [JsonProperty("GroupBy")]
+        [Newtonsoft.Json.JsonProperty("GroupBy")]
         public string[] GroupBy{ get; set; }
 
 

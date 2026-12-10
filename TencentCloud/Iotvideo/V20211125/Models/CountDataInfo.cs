@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CountDataInfo : AbstractModel
+    public class CountDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频上报异常次数
         /// </summary>
-        [JsonProperty("VideoExceptionNum")]
+        [Newtonsoft.Json.JsonProperty("VideoExceptionNum")]
         public ulong? VideoExceptionNum{ get; set; }
 
         /// <summary>
         /// 视频上报成功次数
         /// </summary>
-        [JsonProperty("VideoSuccessNum")]
+        [Newtonsoft.Json.JsonProperty("VideoSuccessNum")]
         public ulong? VideoSuccessNum{ get; set; }
 
         /// <summary>
         /// 视频上报成功率
         /// </summary>
-        [JsonProperty("VideoSuccessRate")]
+        [Newtonsoft.Json.JsonProperty("VideoSuccessRate")]
         public string VideoSuccessRate{ get; set; }
 
         /// <summary>
         /// 事件上报异常次数
         /// </summary>
-        [JsonProperty("EventExceptionNum")]
+        [Newtonsoft.Json.JsonProperty("EventExceptionNum")]
         public ulong? EventExceptionNum{ get; set; }
 
         /// <summary>
         /// 事件上报成功次数
         /// </summary>
-        [JsonProperty("EventSuccessNum")]
+        [Newtonsoft.Json.JsonProperty("EventSuccessNum")]
         public ulong? EventSuccessNum{ get; set; }
 
         /// <summary>
         /// 事件上报成功率
         /// </summary>
-        [JsonProperty("EventSuccessRate")]
+        [Newtonsoft.Json.JsonProperty("EventSuccessRate")]
         public string EventSuccessRate{ get; set; }
 
 

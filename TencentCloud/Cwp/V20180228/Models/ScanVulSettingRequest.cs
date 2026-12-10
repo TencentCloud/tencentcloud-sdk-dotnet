@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanVulSettingRequest : AbstractModel
+    public class ScanVulSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定期检测间隔时间（天）
         /// </summary>
-        [JsonProperty("TimerInterval")]
+        [Newtonsoft.Json.JsonProperty("TimerInterval")]
         public ulong? TimerInterval{ get; set; }
 
         /// <summary>
         /// 漏洞类型：1: web-cms漏洞 2:应用漏洞  4: Linux软件漏洞 5: Windows系统漏洞, 以数组方式传参[1,2]
         /// </summary>
-        [JsonProperty("VulCategories")]
+        [Newtonsoft.Json.JsonProperty("VulCategories")]
         public ulong?[] VulCategories{ get; set; }
 
         /// <summary>
         /// 危害等级：1-低危；2-中危；3-高危；4-严重,以数组方式传参[1,2,3]
         /// </summary>
-        [JsonProperty("VulLevels")]
+        [Newtonsoft.Json.JsonProperty("VulLevels")]
         public ulong?[] VulLevels{ get; set; }
 
         /// <summary>
         /// 定期检测时间，如：02:10:50
         /// </summary>
-        [JsonProperty("TimerTime")]
+        [Newtonsoft.Json.JsonProperty("TimerTime")]
         public string TimerTime{ get; set; }
 
         /// <summary>
         /// 是否是应急漏洞 0 否 1 是
         /// </summary>
-        [JsonProperty("VulEmergency")]
+        [Newtonsoft.Json.JsonProperty("VulEmergency")]
         public ulong? VulEmergency{ get; set; }
 
         /// <summary>
         /// 扫描开始时间，如：00:00
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 扫描结束时间，如：08:00
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 是否开启扫描 1开启 0不开启
         /// </summary>
-        [JsonProperty("EnableScan")]
+        [Newtonsoft.Json.JsonProperty("EnableScan")]
         public ulong? EnableScan{ get; set; }
 
         /// <summary>
         /// 为空默认扫描全部专业版、旗舰版、轻量版主机，不为空只扫描选中主机
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
         /// 0版本比对，2版本比对+poc
         /// </summary>
-        [JsonProperty("ScanMethod")]
+        [Newtonsoft.Json.JsonProperty("ScanMethod")]
         public ulong? ScanMethod{ get; set; }
 
 

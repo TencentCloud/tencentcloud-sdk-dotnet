@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiPathGatewayLine : AbstractModel
+    public class MultiPathGatewayLine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> line-1： EdgeOne 四层代理线路，支持修改实例和规则，不支持删除；</li>
         /// <li> line-2 及以上：EdgeOne 四层代理线路或者自定义线路，支持修改、删除实例和规则。</li>
         /// </summary>
-        [JsonProperty("LineId")]
+        [Newtonsoft.Json.JsonProperty("LineId")]
         public string LineId{ get; set; }
 
         /// <summary>
@@ -39,25 +37,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>proxy ：EdgeOne 四层代理线路，支持编辑修改实例和规则，不支持删除；</li>
         /// <li>custom ：自定义线路，支持编辑、支持删除。</li>
         /// </summary>
-        [JsonProperty("LineType")]
+        [Newtonsoft.Json.JsonProperty("LineType")]
         public string LineType{ get; set; }
 
         /// <summary>
         /// 线路地址，格式为 host:port 。
         /// </summary>
-        [JsonProperty("LineAddress")]
+        [Newtonsoft.Json.JsonProperty("LineAddress")]
         public string LineAddress{ get; set; }
 
         /// <summary>
         /// 四层代理实例 ID  ，当线路类型 LineType 取值为 proxy（EdgeOne 四层代理）返回。
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// 转发规则 ID ，当线路类型 LineType 取值为 proxy（EdgeOne 四层代理）返回。
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageDetail : AbstractModel
+    public class UsageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子客企业标识
         /// </summary>
-        [JsonProperty("ProxyOrganizationOpenId")]
+        [Newtonsoft.Json.JsonProperty("ProxyOrganizationOpenId")]
         public string ProxyOrganizationOpenId{ get; set; }
 
         /// <summary>
         /// 子客企业名
         /// </summary>
-        [JsonProperty("ProxyOrganizationName")]
+        [Newtonsoft.Json.JsonProperty("ProxyOrganizationName")]
         public string ProxyOrganizationName{ get; set; }
 
         /// <summary>
         /// 对应的消耗日期, **如果是汇总数据则为1970-01-01**
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 消耗合同数量
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public ulong? Usage{ get; set; }
 
         /// <summary>
         /// 撤回合同数量
         /// </summary>
-        [JsonProperty("Cancel")]
+        [Newtonsoft.Json.JsonProperty("Cancel")]
         public ulong? Cancel{ get; set; }
 
         /// <summary>
         /// 消耗渠道
         /// </summary>
-        [JsonProperty("FlowChannel")]
+        [Newtonsoft.Json.JsonProperty("FlowChannel")]
         public string FlowChannel{ get; set; }
 
 

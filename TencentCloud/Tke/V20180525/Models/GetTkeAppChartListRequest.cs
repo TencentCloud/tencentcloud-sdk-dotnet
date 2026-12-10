@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTkeAppChartListRequest : AbstractModel
+    public class GetTkeAppChartListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// app类型，取值log,scheduler,network,storage,monitor,dns,image,other,invisible
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// app支持的操作系统，取值arm32、arm64、amd64
         /// </summary>
-        [JsonProperty("Arch")]
+        [Newtonsoft.Json.JsonProperty("Arch")]
         public string Arch{ get; set; }
 
         /// <summary>
         /// 集群类型，取值tke、eks
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
 

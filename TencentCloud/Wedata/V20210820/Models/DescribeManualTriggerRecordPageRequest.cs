@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeManualTriggerRecordPageRequest : AbstractModel
+    public class DescribeManualTriggerRecordPageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>触发运行名称</p>
         /// </summary>
-        [JsonProperty("TriggerName")]
+        [Newtonsoft.Json.JsonProperty("TriggerName")]
         public string TriggerName{ get; set; }
 
         /// <summary>
         /// <p>工作流过滤关键字，工作流名称 or 工作流ID</p>
         /// </summary>
-        [JsonProperty("WorkflowKeyword")]
+        [Newtonsoft.Json.JsonProperty("WorkflowKeyword")]
         public string WorkflowKeyword{ get; set; }
 
         /// <summary>
         /// <p>触发运行提交人过滤，多个提交人用英文逗号分割</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>触发提交创建时间过滤，起始时间</p>
         /// </summary>
-        [JsonProperty("TriggerStartTime")]
+        [Newtonsoft.Json.JsonProperty("TriggerStartTime")]
         public string TriggerStartTime{ get; set; }
 
         /// <summary>
         /// <p>触发提交创建时间过滤，结束时间</p>
         /// </summary>
-        [JsonProperty("TriggerEndTime")]
+        [Newtonsoft.Json.JsonProperty("TriggerEndTime")]
         public string TriggerEndTime{ get; set; }
 
         /// <summary>
         /// <p>页码，整型</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页数目，整型</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// <p>触发ID</p>
         /// </summary>
-        [JsonProperty("TriggerId")]
+        [Newtonsoft.Json.JsonProperty("TriggerId")]
         public string TriggerId{ get; set; }
 
 

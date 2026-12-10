@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PurgeTask : AbstractModel
+    public class PurgeTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 刷新任务 ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 刷新 URL
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// done：刷新成功
         /// process：刷新中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// url：URL 刷新
         /// path：目录刷新
         /// </summary>
-        [JsonProperty("PurgeType")]
+        [Newtonsoft.Json.JsonProperty("PurgeType")]
         public string PurgeType{ get; set; }
 
         /// <summary>
@@ -58,13 +56,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// flush：刷新更新资源（仅目录刷新时有此类型）
         /// delete：刷新全部资源
         /// </summary>
-        [JsonProperty("FlushType")]
+        [Newtonsoft.Json.JsonProperty("FlushType")]
         public string FlushType{ get; set; }
 
         /// <summary>
         /// 刷新任务提交时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

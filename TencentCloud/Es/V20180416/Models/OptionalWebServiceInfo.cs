@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OptionalWebServiceInfo : AbstractModel
+    public class OptionalWebServiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 公网url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicUrl")]
+        [Newtonsoft.Json.JsonProperty("PublicUrl")]
         public string PublicUrl{ get; set; }
 
         /// <summary>
         /// 内网url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateUrl")]
+        [Newtonsoft.Json.JsonProperty("PrivateUrl")]
         public string PrivateUrl{ get; set; }
 
         /// <summary>
         /// 公网访问权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicAccess")]
+        [Newtonsoft.Json.JsonProperty("PublicAccess")]
         public string PublicAccess{ get; set; }
 
         /// <summary>
         /// 内网访问权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("PrivateAccess")]
         public string PrivateAccess{ get; set; }
 
         /// <summary>
         /// 版本号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// web服务内网vip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateVip")]
+        [Newtonsoft.Json.JsonProperty("PrivateVip")]
         public string PrivateVip{ get; set; }
 
         /// <summary>
         /// 自定义cerebro内网url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomPrivateUrl")]
+        [Newtonsoft.Json.JsonProperty("CustomPrivateUrl")]
         public string CustomPrivateUrl{ get; set; }
 
 

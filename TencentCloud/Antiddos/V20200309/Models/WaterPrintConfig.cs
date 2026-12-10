@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterPrintConfig : AbstractModel
+    public class WaterPrintConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印偏移量，取值范围[0, 100)
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 1（立即运行）
         /// ]
         /// </summary>
-        [JsonProperty("OpenStatus")]
+        [Newtonsoft.Json.JsonProperty("OpenStatus")]
         public long? OpenStatus{ get; set; }
 
         /// <summary>
         /// 水印所属的转发监听器列表
         /// </summary>
-        [JsonProperty("Listeners")]
+        [Newtonsoft.Json.JsonProperty("Listeners")]
         public ForwardListener[] Listeners{ get; set; }
 
         /// <summary>
         /// 水印添加成功后生成的水印密钥列表，一条水印最少1个密钥，最多2个密钥
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public WaterPrintKey[] Keys{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// shortfpcheckall（精简模式）
         /// ]
         /// </summary>
-        [JsonProperty("Verify")]
+        [Newtonsoft.Json.JsonProperty("Verify")]
         public string Verify{ get; set; }
 
         /// <summary>
         /// 是否开启代理，1开启则忽略IP+端口校验；0关闭则需要IP+端口校验
         /// </summary>
-        [JsonProperty("CloudSdkProxy")]
+        [Newtonsoft.Json.JsonProperty("CloudSdkProxy")]
         public long? CloudSdkProxy{ get; set; }
 
 

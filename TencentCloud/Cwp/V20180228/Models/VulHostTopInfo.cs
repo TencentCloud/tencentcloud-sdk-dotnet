@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulHostTopInfo : AbstractModel
+    public class VulHostTopInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机名
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 漏洞等级与数量统计列表
         /// </summary>
-        [JsonProperty("VulLevelList")]
+        [Newtonsoft.Json.JsonProperty("VulLevelList")]
         public VulLevelCountInfo[] VulLevelList{ get; set; }
 
         /// <summary>
         /// 主机Quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// top评分
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
 

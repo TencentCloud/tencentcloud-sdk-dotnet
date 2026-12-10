@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OphthalmologyFundoscopy : AbstractModel
+    public class OphthalmologyFundoscopy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 眼底检查总体描述
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public KeyValueItem Text{ get; set; }
 
 

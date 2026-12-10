@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTcIcebergTableRequest : AbstractModel
+    public class CreateTcIcebergTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表基本信息
         /// </summary>
-        [JsonProperty("TableBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("TableBaseInfo")]
         public TableBaseInfo TableBaseInfo{ get; set; }
 
         /// <summary>
         /// 表字段信息
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public TColumn[] Columns{ get; set; }
 
         /// <summary>
         /// 为true时只获取sql而不执行
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// 表分区信息
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public TPartition[] Partitions{ get; set; }
 
         /// <summary>
         /// 表属性信息
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
 

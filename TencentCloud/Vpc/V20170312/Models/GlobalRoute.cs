@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlobalRoute : AbstractModel
+    public class GlobalRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作为出参展示，表示VPC唯一Id，。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 全局路由唯一Id。
         /// </summary>
-        [JsonProperty("GlobalRouteId")]
+        [Newtonsoft.Json.JsonProperty("GlobalRouteId")]
         public string GlobalRouteId{ get; set; }
 
         /// <summary>
         /// Ipv4目标网段。
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
         /// 下一跳类型，支持 NORMAL_CVM。
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// 下一跳对象，如果GatewayType类型是NORMAL_CVM填写子机IP。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 备注。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// - ECMP_DESTINATION_IP_HASH：目的IP hash
         /// - ECMP_SOURCE_IP_HASH：源IP hash。
         /// </summary>
-        [JsonProperty("SubnetRouteAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("SubnetRouteAlgorithm")]
         public string SubnetRouteAlgorithm{ get; set; }
 
 

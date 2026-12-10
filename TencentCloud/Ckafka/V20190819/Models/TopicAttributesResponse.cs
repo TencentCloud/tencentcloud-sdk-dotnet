@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicAttributesResponse : AbstractModel
+    public class TopicAttributesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主题 ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 创建时间的秒级时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 主题备注
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// 分区个数
         /// </summary>
-        [JsonProperty("PartitionNum")]
+        [Newtonsoft.Json.JsonProperty("PartitionNum")]
         public long? PartitionNum{ get; set; }
 
         /// <summary>
         /// IP 白名单开关，1：打开； 0：关闭
         /// </summary>
-        [JsonProperty("EnableWhiteList")]
+        [Newtonsoft.Json.JsonProperty("EnableWhiteList")]
         public long? EnableWhiteList{ get; set; }
 
         /// <summary>
         /// IP 白名单列表
         /// </summary>
-        [JsonProperty("IpWhiteList")]
+        [Newtonsoft.Json.JsonProperty("IpWhiteList")]
         public string[] IpWhiteList{ get; set; }
 
         /// <summary>
         /// topic 配置数组
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public Config Config{ get; set; }
 
         /// <summary>
         /// 分区详情
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public TopicPartitionDO[] Partitions{ get; set; }
 
         /// <summary>
         /// ACL预设策略开关，1：打开； 0：关闭
         /// </summary>
-        [JsonProperty("EnableAclRule")]
+        [Newtonsoft.Json.JsonProperty("EnableAclRule")]
         public long? EnableAclRule{ get; set; }
 
         /// <summary>
         /// 预设策略列表
         /// </summary>
-        [JsonProperty("AclRuleList")]
+        [Newtonsoft.Json.JsonProperty("AclRuleList")]
         public AclRule[] AclRuleList{ get; set; }
 
         /// <summary>
         /// topic 限流策略
         /// </summary>
-        [JsonProperty("QuotaConfig")]
+        [Newtonsoft.Json.JsonProperty("QuotaConfig")]
         public InstanceQuotaConfigResp QuotaConfig{ get; set; }
 
         /// <summary>
         /// 副本数
         /// </summary>
-        [JsonProperty("ReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNum")]
         public long? ReplicaNum{ get; set; }
 
 

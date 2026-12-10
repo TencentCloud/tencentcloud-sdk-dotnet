@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tia.V20180226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelInfo : AbstractModel
+    public class ModelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模型描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("Cluster")]
+        [Newtonsoft.Json.JsonProperty("Cluster")]
         public string Cluster{ get; set; }
 
         /// <summary>
         /// 模型地址
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// 运行环境编号
         /// </summary>
-        [JsonProperty("RuntimeVersion")]
+        [Newtonsoft.Json.JsonProperty("RuntimeVersion")]
         public string RuntimeVersion{ get; set; }
 
         /// <summary>
         /// 模型创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 模型运行状态
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 提供服务的url
         /// </summary>
-        [JsonProperty("ServingUrl")]
+        [Newtonsoft.Json.JsonProperty("ServingUrl")]
         public string ServingUrl{ get; set; }
 
         /// <summary>
         /// 相关消息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 编号
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 机型
         /// </summary>
-        [JsonProperty("ServType")]
+        [Newtonsoft.Json.JsonProperty("ServType")]
         public string ServType{ get; set; }
 
         /// <summary>
         /// 模型暴露方式
         /// </summary>
-        [JsonProperty("Expose")]
+        [Newtonsoft.Json.JsonProperty("Expose")]
         public string Expose{ get; set; }
 
         /// <summary>
         /// 部署副本数量
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public ulong? Replicas{ get; set; }
 
         /// <summary>
         /// 模型Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 创建任务的Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 模型删除时间，格式为：2006-01-02 15:04:05.999999999 -0700 MST
         /// </summary>
-        [JsonProperty("DelTime")]
+        [Newtonsoft.Json.JsonProperty("DelTime")]
         public string DelTime{ get; set; }
 
 

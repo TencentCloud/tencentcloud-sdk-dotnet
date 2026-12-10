@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAppSummaryResponse : AbstractModel
+    public class GetAppSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户参与应用的统计指标 
         /// </summary>
-        [JsonProperty("AppCounter")]
+        [Newtonsoft.Json.JsonProperty("AppCounter")]
         public ResourceCounterData AppCounter{ get; set; }
 
         /// <summary>
         /// 用户创建资源的统计指标
         /// </summary>
-        [JsonProperty("UserCounter")]
+        [Newtonsoft.Json.JsonProperty("UserCounter")]
         public ResourceCounterData UserCounter{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

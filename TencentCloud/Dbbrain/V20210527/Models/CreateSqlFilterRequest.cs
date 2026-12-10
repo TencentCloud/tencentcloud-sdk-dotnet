@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSqlFilterRequest : AbstractModel
+    public class CreateSqlFilterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。可通过 [DescribeDiagDBInstances](https://cloud.tencent.com/document/api/1130/57798) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -39,37 +37,37 @@ namespace TencentCloud.Dbbrain.V20210527.Models
         /// INSERT   - 插入  
         /// REPLACE  - 替换
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// 关键字，用于筛选SQL语句，多个关键字用英文逗号分隔，逗号不能作为关键词，多个关键词之间的关系为“逻辑与”。
         /// </summary>
-        [JsonProperty("FilterKey")]
+        [Newtonsoft.Json.JsonProperty("FilterKey")]
         public string FilterKey{ get; set; }
 
         /// <summary>
         /// 最大并发度，取值不能小于0，如果该值设为 0，则表示限制所有匹配的SQL执行。
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public long? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// 限流时长，单位秒，支持-1和小于2147483647的正整数，-1表示永不过期。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// 通过 [VerifyUserAccount](https://cloud.tencent.com/document/product/1130/72828) 获取有效期为5分钟的会话token，使用后会自动延长token有效期至五分钟后。
         /// </summary>
-        [JsonProperty("SessionToken")]
+        [Newtonsoft.Json.JsonProperty("SessionToken")]
         public string SessionToken{ get; set; }
 
         /// <summary>
         /// 服务产品类型，支持值："mysql" - 云数据库 MySQL；"cynosdb" - 云数据库 TDSQL-C for MySQL，默认为"mysql"。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

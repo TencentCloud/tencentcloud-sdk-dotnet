@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomerGateway : AbstractModel
+    public class CustomerGateway : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户网关唯一ID
         /// </summary>
-        [JsonProperty("CustomerGatewayId")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayId")]
         public string CustomerGatewayId{ get; set; }
 
         /// <summary>
         /// 网关名称
         /// </summary>
-        [JsonProperty("CustomerGatewayName")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayName")]
         public string CustomerGatewayName{ get; set; }
 
         /// <summary>
         /// 公网地址
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// VPN通道引用个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpnConnNum")]
+        [Newtonsoft.Json.JsonProperty("VpnConnNum")]
         public ulong? VpnConnNum{ get; set; }
 
 

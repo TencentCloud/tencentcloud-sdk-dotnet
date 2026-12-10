@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordTemplateTimeSections : AbstractModel
+    public class RecordTemplateTimeSections : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 周日期，取值范围1～7（对应周一～周日
         /// </summary>
-        [JsonProperty("DayOfWeek")]
+        [Newtonsoft.Json.JsonProperty("DayOfWeek")]
         public long? DayOfWeek{ get; set; }
 
         /// <summary>
         /// 开始时间，格式：HH:MM:SS，范围：[00:00:00～23:59:59]
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间，格式：HH:MM:SS，范围：[00:00:00～23:59:59] 
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

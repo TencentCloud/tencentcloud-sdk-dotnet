@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstallAndroidInstancesAppWithURLRequest : AbstractModel
+    public class InstallAndroidInstancesAppWithURLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("AndroidInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceIds")]
         public string[] AndroidInstanceIds{ get; set; }
 
         /// <summary>
         /// 安卓应用下载 URL
         /// </summary>
-        [JsonProperty("AndroidAppURL")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppURL")]
         public string AndroidAppURL{ get; set; }
 
         /// <summary>
         /// 安卓应用MD5码值（32位小写十六进制字符串）
         /// </summary>
-        [JsonProperty("AndroidAppMD5")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppMD5")]
         public string AndroidAppMD5{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GovernanceInstanceInput : AbstractModel
+    public class GovernanceInstanceInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例所在服务名。
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// 实例服务所在命名空间。
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 实例负载均衡权重信息。不填默认为100。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// 实例默认健康信息。不填默认为健康。
         /// </summary>
-        [JsonProperty("Healthy")]
+        [Newtonsoft.Json.JsonProperty("Healthy")]
         public bool? Healthy{ get; set; }
 
         /// <summary>
         /// 实例隔离信息。不填默认为非隔离。
         /// </summary>
-        [JsonProperty("Isolate")]
+        [Newtonsoft.Json.JsonProperty("Isolate")]
         public bool? Isolate{ get; set; }
 
         /// <summary>
         /// 实例ip。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 实例监听端口。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 实例使用协议。不填默认为空。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 实例版本。不填默认为空。
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public string InstanceVersion{ get; set; }
 
         /// <summary>
         /// 是否启用健康检查。不填默认不启用。
         /// </summary>
-        [JsonProperty("EnableHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableHealthCheck")]
         public bool? EnableHealthCheck{ get; set; }
 
         /// <summary>
         /// 上报心跳时间间隔。若 EnableHealthCheck 为不启用，则此参数不生效；若 EnableHealthCheck 启用，此参数不填，则默认 ttl 为 5s。
         /// </summary>
-        [JsonProperty("Ttl")]
+        [Newtonsoft.Json.JsonProperty("Ttl")]
         public ulong? Ttl{ get; set; }
 
 

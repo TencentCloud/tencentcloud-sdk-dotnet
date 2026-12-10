@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyServiceTemplateAttributeRequest : AbstractModel
+    public class ModifyServiceTemplateAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协议端口模板实例ID，例如：ppm-529nwwj8。
         /// </summary>
-        [JsonProperty("ServiceTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateId")]
         public string ServiceTemplateId{ get; set; }
 
         /// <summary>
         /// 协议端口模板名称。
         /// </summary>
-        [JsonProperty("ServiceTemplateName")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateName")]
         public string ServiceTemplateName{ get; set; }
 
         /// <summary>
         /// 支持单个端口、多个端口、连续端口及所有端口，协议支持：TCP、UDP、ICMP、GRE 协议。协议后面的端口部分长度不能超过128个字符。
         /// </summary>
-        [JsonProperty("Services")]
+        [Newtonsoft.Json.JsonProperty("Services")]
         public string[] Services{ get; set; }
 
         /// <summary>
         /// 支持添加备注的协议端口信息，支持单个端口、多个端口、连续端口及所有端口，协议支持：TCP、UDP、ICMP、GRE 协议。
         /// </summary>
-        [JsonProperty("ServicesExtra")]
+        [Newtonsoft.Json.JsonProperty("ServicesExtra")]
         public ServicesInfo[] ServicesExtra{ get; set; }
 
 

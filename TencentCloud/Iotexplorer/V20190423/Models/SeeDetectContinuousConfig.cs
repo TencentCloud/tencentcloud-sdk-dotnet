@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeDetectContinuousConfig : AbstractModel
+    public class SeeDetectContinuousConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测标签。可选值：
         /// - `person_motionless`：人物静止
         /// </summary>
-        [JsonProperty("DetectType")]
+        [Newtonsoft.Json.JsonProperty("DetectType")]
         public string DetectType{ get; set; }
 
         /// <summary>
         /// 启用检测的按日周期起始时间分钟数。取值范围：0 ~ 1440
         /// </summary>
-        [JsonProperty("DailyStartTime")]
+        [Newtonsoft.Json.JsonProperty("DailyStartTime")]
         public long? DailyStartTime{ get; set; }
 
         /// <summary>
         /// 启用检测的按日周期结束时间分钟数。取值范围：0 ~ 1440
         /// </summary>
-        [JsonProperty("DailyEndTime")]
+        [Newtonsoft.Json.JsonProperty("DailyEndTime")]
         public long? DailyEndTime{ get; set; }
 
         /// <summary>
         /// 检测间隔分钟数。取值范围：5 ~ 60。
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmailProviderConfig : AbstractModel
+    public class EmailProviderConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>smtp配置</p>
         /// </summary>
-        [JsonProperty("SmtpConfig")]
+        [Newtonsoft.Json.JsonProperty("SmtpConfig")]
         public EmailSmtpConfig SmtpConfig{ get; set; }
 
         /// <summary>
         /// <p>可选：TRUE，FALSE，如果On为TRUE，则表示采用默认代发。</p>
         /// </summary>
-        [JsonProperty("On")]
+        [Newtonsoft.Json.JsonProperty("On")]
         public string On{ get; set; }
 
         /// <summary>
         /// <p>邮件模板配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TemplateConfig")]
+        [Newtonsoft.Json.JsonProperty("TemplateConfig")]
         public EmailTemplateConfig TemplateConfig{ get; set; }
 
 

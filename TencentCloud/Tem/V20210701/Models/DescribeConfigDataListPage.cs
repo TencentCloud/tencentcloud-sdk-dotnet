@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConfigDataListPage : AbstractModel
+    public class DescribeConfigDataListPage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 记录
         /// </summary>
-        [JsonProperty("Records")]
+        [Newtonsoft.Json.JsonProperty("Records")]
         public ConfigData[] Records{ get; set; }
 
         /// <summary>
         /// 分页游标，用以查询下一页
         /// </summary>
-        [JsonProperty("ContinueToken")]
+        [Newtonsoft.Json.JsonProperty("ContinueToken")]
         public string ContinueToken{ get; set; }
 
         /// <summary>
         /// 剩余数目
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RemainingCount")]
+        [Newtonsoft.Json.JsonProperty("RemainingCount")]
         public long? RemainingCount{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tms.V20200713.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TipoffResponse : AbstractModel
+    public class TipoffResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 举报结果， "0-举报数据提交成功  99-举报数据提交失败"
         /// </summary>
-        [JsonProperty("ResultCode")]
+        [Newtonsoft.Json.JsonProperty("ResultCode")]
         public long? ResultCode{ get; set; }
 
         /// <summary>
         /// 结果描述
         /// </summary>
-        [JsonProperty("ResultMsg")]
+        [Newtonsoft.Json.JsonProperty("ResultMsg")]
         public string ResultMsg{ get; set; }
 
 

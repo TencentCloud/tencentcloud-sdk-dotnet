@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRabbitMQServerlessQueueRequest : AbstractModel
+    public class CreateRabbitMQServerlessQueueRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// VHost参数
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// 队列名称
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// 只支持 classic
         /// </summary>
-        [JsonProperty("QueueType")]
+        [Newtonsoft.Json.JsonProperty("QueueType")]
         public string QueueType{ get; set; }
 
         /// <summary>
         /// 持久标记,classic类型必传,quorum类型无需传入固定为true
         /// </summary>
-        [JsonProperty("Durable")]
+        [Newtonsoft.Json.JsonProperty("Durable")]
         public bool? Durable{ get; set; }
 
         /// <summary>
         /// 自动清除,classic类型必传,quorum类型无需传入固定为false
         /// </summary>
-        [JsonProperty("AutoDelete")]
+        [Newtonsoft.Json.JsonProperty("AutoDelete")]
         public bool? AutoDelete{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// MessageTTL参数,classic类型专用
         /// </summary>
-        [JsonProperty("MessageTTL")]
+        [Newtonsoft.Json.JsonProperty("MessageTTL")]
         public long? MessageTTL{ get; set; }
 
         /// <summary>
         /// AutoExpire参数，单位为 ms，队列在指定时间内没有被使用，将会被删除
         /// </summary>
-        [JsonProperty("AutoExpire")]
+        [Newtonsoft.Json.JsonProperty("AutoExpire")]
         public long? AutoExpire{ get; set; }
 
         /// <summary>
         /// MaxLength参数。队列可以容纳的最大条数。若超出上限，将根据 overview behavior 处理
         /// </summary>
-        [JsonProperty("MaxLength")]
+        [Newtonsoft.Json.JsonProperty("MaxLength")]
         public long? MaxLength{ get; set; }
 
         /// <summary>
         /// MaxLengthBytes参数。若超出上限，将根据 overview behavior 处理。
         /// </summary>
-        [JsonProperty("MaxLengthBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxLengthBytes")]
         public long? MaxLengthBytes{ get; set; }
 
         /// <summary>
         /// DeliveryLimit参数,quorum类型专用
         /// </summary>
-        [JsonProperty("DeliveryLimit")]
+        [Newtonsoft.Json.JsonProperty("DeliveryLimit")]
         public long? DeliveryLimit{ get; set; }
 
         /// <summary>
         /// OverflowBehaviour参数,取值为drop-head, reject-publish或reject-publish-dlx
         /// </summary>
-        [JsonProperty("OverflowBehaviour")]
+        [Newtonsoft.Json.JsonProperty("OverflowBehaviour")]
         public string OverflowBehaviour{ get; set; }
 
         /// <summary>
         /// DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。
         /// </summary>
-        [JsonProperty("DeadLetterExchange")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterExchange")]
         public string DeadLetterExchange{ get; set; }
 
         /// <summary>
         /// DeadLetterRoutingKey参数。只能包含字母、数字、"."、"-"，"@"，"_"
         /// </summary>
-        [JsonProperty("DeadLetterRoutingKey")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterRoutingKey")]
         public string DeadLetterRoutingKey{ get; set; }
 
         /// <summary>
         /// SingleActiveConsumer参数。若开启，需确保每次有且只有一个消费者从队列中消费
         /// </summary>
-        [JsonProperty("SingleActiveConsumer")]
+        [Newtonsoft.Json.JsonProperty("SingleActiveConsumer")]
         public bool? SingleActiveConsumer{ get; set; }
 
         /// <summary>
         /// MaximumPriority参数,classic类型专用
         /// </summary>
-        [JsonProperty("MaximumPriority")]
+        [Newtonsoft.Json.JsonProperty("MaximumPriority")]
         public long? MaximumPriority{ get; set; }
 
         /// <summary>
         /// LazyMode参数,classic类型专用
         /// </summary>
-        [JsonProperty("LazyMode")]
+        [Newtonsoft.Json.JsonProperty("LazyMode")]
         public bool? LazyMode{ get; set; }
 
         /// <summary>
         /// MasterLocator参数,classic类型专用,取值为min-masters,client-local或random
         /// </summary>
-        [JsonProperty("MasterLocator")]
+        [Newtonsoft.Json.JsonProperty("MasterLocator")]
         public string MasterLocator{ get; set; }
 
         /// <summary>
         /// MaxInMemoryLength参数，quorum类型专用。quorum 队列的内存中最大消息数量
         /// </summary>
-        [JsonProperty("MaxInMemoryLength")]
+        [Newtonsoft.Json.JsonProperty("MaxInMemoryLength")]
         public long? MaxInMemoryLength{ get; set; }
 
         /// <summary>
         /// MaxInMemoryBytes参数，quorum类型专用。quorum 队列的内存中最大数总消息大小
         /// </summary>
-        [JsonProperty("MaxInMemoryBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxInMemoryBytes")]
         public long? MaxInMemoryBytes{ get; set; }
 
         /// <summary>
         /// Node参数，非必填，指定创建 queue 所在节点
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public string Node{ get; set; }
 
         /// <summary>
         /// 仲裁队列死信一致性策略，at-most-once、at-least-once，默认是at-most-once
         /// </summary>
-        [JsonProperty("DeadLetterStrategy")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterStrategy")]
         public string DeadLetterStrategy{ get; set; }
 
         /// <summary>
         /// 仲裁队列的领导者选举策略，client-local、balanced，默认是client-local
         /// </summary>
-        [JsonProperty("QueueLeaderLocator")]
+        [Newtonsoft.Json.JsonProperty("QueueLeaderLocator")]
         public string QueueLeaderLocator{ get; set; }
 
         /// <summary>
         /// 仲裁队列的初始副本组大小，默认3
         /// </summary>
-        [JsonProperty("QuorumInitialGroupSize")]
+        [Newtonsoft.Json.JsonProperty("QuorumInitialGroupSize")]
         public long? QuorumInitialGroupSize{ get; set; }
 
 

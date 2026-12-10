@@ -17,29 +17,27 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifecycleActionResultInfo : AbstractModel
+    public class LifecycleActionResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生命周期挂钩标识。
         /// </summary>
-        [JsonProperty("LifecycleHookId")]
+        [Newtonsoft.Json.JsonProperty("LifecycleHookId")]
         public string LifecycleHookId{ get; set; }
 
         /// <summary>
         /// 实例标识。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 执行活动ID。可通过TAT的[查询执行活动](https://cloud.tencent.com/document/api/1340/52679)API查询具体的执行结果。
         /// </summary>
-        [JsonProperty("InvocationId")]
+        [Newtonsoft.Json.JsonProperty("InvocationId")]
         public string InvocationId{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>FAILED 命令调用失败</li>
         /// <li>NONE</li>
         /// </summary>
-        [JsonProperty("InvokeCommandResult")]
+        [Newtonsoft.Json.JsonProperty("InvokeCommandResult")]
         public string InvokeCommandResult{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>FAILED 通知失败</li>
         /// <li>NONE</li>
         /// </summary>
-        [JsonProperty("NotificationResult")]
+        [Newtonsoft.Json.JsonProperty("NotificationResult")]
         public string NotificationResult{ get; set; }
 
         /// <summary>
         /// 生命周期挂钩动作的执行结果，取值包括 CONTINUE、ABANDON。
         /// </summary>
-        [JsonProperty("LifecycleActionResult")]
+        [Newtonsoft.Json.JsonProperty("LifecycleActionResult")]
         public string LifecycleActionResult{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>COMMAND_EXEC_FAILURE 由于命令执行失败，结果根据DefaultResult设置。</li>
         /// <li>COMMAND_EXEC_RESULT_CHECK_FAILURE 由于命令结果检查失败，结果根据DefaultResult设置。</li>
         /// </summary>
-        [JsonProperty("ResultReason")]
+        [Newtonsoft.Json.JsonProperty("ResultReason")]
         public string ResultReason{ get; set; }
 
 

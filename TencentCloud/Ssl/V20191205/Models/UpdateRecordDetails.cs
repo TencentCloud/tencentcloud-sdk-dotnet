@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRecordDetails : AbstractModel
+    public class UpdateRecordDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -39,19 +37,19 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// - tse
         /// - tcb
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 该云资源更新详情
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public UpdateRecordDetail[] List{ get; set; }
 
         /// <summary>
         /// 该云资源更新资源总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

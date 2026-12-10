@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWCommonResult : AbstractModel
+    public class AIGWCommonResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否成功</p>
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public bool? Success{ get; set; }
 
 

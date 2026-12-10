@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BGPInstanceInfo : AbstractModel
+    public class BGPInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 续费周期相关
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
         /// 企业版高防包配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnterprisePackageConfig")]
+        [Newtonsoft.Json.JsonProperty("EnterprisePackageConfig")]
         public EnterprisePackageConfig EnterprisePackageConfig{ get; set; }
 
         /// <summary>
         /// 标准版高防包配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StandardPackageConfig")]
+        [Newtonsoft.Json.JsonProperty("StandardPackageConfig")]
         public StandardPackageConfig StandardPackageConfig{ get; set; }
 
         /// <summary>
         /// 标准版2.0高防包配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StandardPlusPackageConfig")]
+        [Newtonsoft.Json.JsonProperty("StandardPlusPackageConfig")]
         public StandardPlusPackageConfig StandardPlusPackageConfig{ get; set; }
 
         /// <summary>
         /// tag信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagInfoList")]
+        [Newtonsoft.Json.JsonProperty("TagInfoList")]
         public TagInfo[] TagInfoList{ get; set; }
 
         /// <summary>
         /// 高防包类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// 数量1
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
         /// 付费方式
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// 无实际意义，创建时如果为true，只进行参数校验，默认为false
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

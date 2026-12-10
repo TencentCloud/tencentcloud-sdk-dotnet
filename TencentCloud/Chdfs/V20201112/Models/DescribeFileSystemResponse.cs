@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFileSystemResponse : AbstractModel
+    public class DescribeFileSystemResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统
         /// </summary>
-        [JsonProperty("FileSystem")]
+        [Newtonsoft.Json.JsonProperty("FileSystem")]
         public FileSystem FileSystem{ get; set; }
 
         /// <summary>
         /// 文件系统已使用容量（byte）
         /// </summary>
-        [JsonProperty("CapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("CapacityUsed")]
         public ulong? CapacityUsed{ get; set; }
 
         /// <summary>
         /// 已使用COS归档存储容量（byte）
         /// </summary>
-        [JsonProperty("ArchiveCapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("ArchiveCapacityUsed")]
         public ulong? ArchiveCapacityUsed{ get; set; }
 
         /// <summary>
         /// 已使用COS标准存储容量（byte）
         /// </summary>
-        [JsonProperty("StandardCapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("StandardCapacityUsed")]
         public ulong? StandardCapacityUsed{ get; set; }
 
         /// <summary>
         /// 已使用COS低频存储容量（byte）
         /// </summary>
-        [JsonProperty("DegradeCapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("DegradeCapacityUsed")]
         public ulong? DegradeCapacityUsed{ get; set; }
 
         /// <summary>
         /// 已使用COS深度归档存储容量（byte）
         /// </summary>
-        [JsonProperty("DeepArchiveCapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("DeepArchiveCapacityUsed")]
         public ulong? DeepArchiveCapacityUsed{ get; set; }
 
         /// <summary>
         /// 已使用COS智能分层存储容量（byte）
         /// </summary>
-        [JsonProperty("IntelligentCapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("IntelligentCapacityUsed")]
         public ulong? IntelligentCapacityUsed{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

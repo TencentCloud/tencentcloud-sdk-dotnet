@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AliasDomain : AbstractModel
+    public class AliasDomain : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 别称域名名称。
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 目标域名名称。
         /// </summary>
-        [JsonProperty("TargetName")]
+        [Newtonsoft.Json.JsonProperty("TargetName")]
         public string TargetName{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> conflict：被找回。 </li>
         /// <li> stop：已停用；</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -58,19 +56,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> 11：合规封禁；</li>
         /// <li> 14：未备案封禁。</li>
         /// </summary>
-        [JsonProperty("ForbidMode")]
+        [Newtonsoft.Json.JsonProperty("ForbidMode")]
         public long? ForbidMode{ get; set; }
 
         /// <summary>
         /// 别称域名创建时间。
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// 别称域名修改时间。
         /// </summary>
-        [JsonProperty("ModifiedOn")]
+        [Newtonsoft.Json.JsonProperty("ModifiedOn")]
         public string ModifiedOn{ get; set; }
 
 

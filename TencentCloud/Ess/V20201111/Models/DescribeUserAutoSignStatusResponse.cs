@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserAutoSignStatusResponse : AbstractModel
+    public class DescribeUserAutoSignStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>查询用户是否已开通“授权签”</p>
         /// </summary>
-        [JsonProperty("IsOpen")]
+        [Newtonsoft.Json.JsonProperty("IsOpen")]
         public bool? IsOpen{ get; set; }
 
         /// <summary>
         /// <p>“授权签”许可生效时间。当且仅当已通过许可开通“授权签”时有值。值为unix时间戳,单位为秒。</p>
         /// </summary>
-        [JsonProperty("LicenseFrom")]
+        [Newtonsoft.Json.JsonProperty("LicenseFrom")]
         public long? LicenseFrom{ get; set; }
 
         /// <summary>
         /// <p>“授权签”许可到期时间。当且仅当已通过许可开通“授权签”时有值。值为unix时间戳,单位为秒。</p>
         /// </summary>
-        [JsonProperty("LicenseTo")]
+        [Newtonsoft.Json.JsonProperty("LicenseTo")]
         public long? LicenseTo{ get; set; }
 
         /// <summary>
         /// <p>设置用户开通“授权签”时是否绑定个人“授权签”账号许可。</p><p>枚举值：</p><ul><li>0： 使用个人“授权签”账号许可进行开通，个人“授权签”账号许可有效期1年，注: 不可解绑释放更换他人</li><li>1： 不绑定“授权签”账号许可开通，后续使用合同份额进行合同发起</li></ul>
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public long? LicenseType{ get; set; }
 
         /// <summary>
         /// <p>用户开通“授权签”指定使用的印章，为空则未设置印章，需重新进入开通链接设置印章。</p>
         /// </summary>
-        [JsonProperty("SealId")]
+        [Newtonsoft.Json.JsonProperty("SealId")]
         public string SealId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Module : AbstractModel
+    public class Module : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否支持，可选值:yes,no
         /// </summary>
-        [JsonProperty("IsDisable")]
+        [Newtonsoft.Json.JsonProperty("IsDisable")]
         public string IsDisable{ get; set; }
 
         /// <summary>
         /// 模块名
         /// </summary>
-        [JsonProperty("ModuleName")]
+        [Newtonsoft.Json.JsonProperty("ModuleName")]
         public string ModuleName{ get; set; }
 
 

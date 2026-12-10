@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Smop.V20201203.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskEventData : AbstractModel
+    public class TaskEventData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态码，0为成功，-1为失败
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// 提示信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 当前完成或正在完成的安心用户运营平台的任务订单ID
         /// </summary>
-        [JsonProperty("TaskOrderId")]
+        [Newtonsoft.Json.JsonProperty("TaskOrderId")]
         public string TaskOrderId{ get; set; }
 
         /// <summary>
         /// 当前任务订单状态码。1代表未完成；2代表已完成但未提交任务；3表示已完成，且已提交获得积分任务；4表示过期任务，提交后不获得积分。
         /// </summary>
-        [JsonProperty("TaskCode")]
+        [Newtonsoft.Json.JsonProperty("TaskCode")]
         public long? TaskCode{ get; set; }
 
         /// <summary>
         /// 获得积分数
         /// </summary>
-        [JsonProperty("TaskCoinNumber")]
+        [Newtonsoft.Json.JsonProperty("TaskCoinNumber")]
         public long? TaskCoinNumber{ get; set; }
 
         /// <summary>
         /// 任务类型后台代码
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// 用户的当前积分
         /// </summary>
-        [JsonProperty("TotalCoin")]
+        [Newtonsoft.Json.JsonProperty("TotalCoin")]
         public long? TotalCoin{ get; set; }
 
         /// <summary>
         /// 用户透传的附加数据
         /// </summary>
-        [JsonProperty("Attach")]
+        [Newtonsoft.Json.JsonProperty("Attach")]
         public string Attach{ get; set; }
 
         /// <summary>
         /// 计次任务当前完成次数
         /// </summary>
-        [JsonProperty("DoneTimes")]
+        [Newtonsoft.Json.JsonProperty("DoneTimes")]
         public long? DoneTimes{ get; set; }
 
         /// <summary>
         /// 计次任务当前所需完成次数
         /// </summary>
-        [JsonProperty("TotalTimes")]
+        [Newtonsoft.Json.JsonProperty("TotalTimes")]
         public long? TotalTimes{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 用户当前成长值
         /// </summary>
-        [JsonProperty("GrowScore")]
+        [Newtonsoft.Json.JsonProperty("GrowScore")]
         public long? GrowScore{ get; set; }
 
 

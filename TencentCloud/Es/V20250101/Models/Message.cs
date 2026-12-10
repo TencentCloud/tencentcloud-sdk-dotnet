@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Message : AbstractModel
+    public class Message : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色，可选值包括 system、user、assistant、 tool。
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 具体文本内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 当role为tool时传入，标识具体的函数调用
         /// </summary>
-        [JsonProperty("ToolCallId")]
+        [Newtonsoft.Json.JsonProperty("ToolCallId")]
         public string ToolCallId{ get; set; }
 
         /// <summary>
         /// 模型生成的工具调用
         /// </summary>
-        [JsonProperty("ToolCalls")]
+        [Newtonsoft.Json.JsonProperty("ToolCalls")]
         public ToolCall[] ToolCalls{ get; set; }
 
 

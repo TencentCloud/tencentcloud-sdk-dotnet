@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Soe.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhoneInfo : AbstractModel
+    public class PhoneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前音节语音起始时间点，单位为ms
         /// </summary>
-        [JsonProperty("MemBeginTime")]
+        [Newtonsoft.Json.JsonProperty("MemBeginTime")]
         public long? MemBeginTime{ get; set; }
 
         /// <summary>
         /// 当前音节语音终止时间点，单位为ms
         /// </summary>
-        [JsonProperty("MemEndTime")]
+        [Newtonsoft.Json.JsonProperty("MemEndTime")]
         public long? MemEndTime{ get; set; }
 
         /// <summary>
         /// 音节发音准确度，取值范围[-1, 100]，当取-1时指完全不匹配
         /// </summary>
-        [JsonProperty("PronAccuracy")]
+        [Newtonsoft.Json.JsonProperty("PronAccuracy")]
         public float? PronAccuracy{ get; set; }
 
         /// <summary>
         /// 当前音节是否检测为重音
         /// </summary>
-        [JsonProperty("DetectedStress")]
+        [Newtonsoft.Json.JsonProperty("DetectedStress")]
         public bool? DetectedStress{ get; set; }
 
         /// <summary>
         /// 当前音节，当前评测识别的音素
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 当前音节是否应为重音
         /// </summary>
-        [JsonProperty("Stress")]
+        [Newtonsoft.Json.JsonProperty("Stress")]
         public bool? Stress{ get; set; }
 
         /// <summary>
         /// 参考音素，在单词诊断模式下，代表标准音素
         /// </summary>
-        [JsonProperty("ReferencePhone")]
+        [Newtonsoft.Json.JsonProperty("ReferencePhone")]
         public string ReferencePhone{ get; set; }
 
         /// <summary>
         /// 当前词与输入语句的匹配情况，0：匹配单词、1：新增单词、2：缺少单词、3：错读的词、4：未录入单词。
         /// </summary>
-        [JsonProperty("MatchTag")]
+        [Newtonsoft.Json.JsonProperty("MatchTag")]
         public long? MatchTag{ get; set; }
 
         /// <summary>
         /// 参考字符，在单词诊断模式下，代表音素对应的原始文本
         /// </summary>
-        [JsonProperty("ReferenceLetter")]
+        [Newtonsoft.Json.JsonProperty("ReferenceLetter")]
         public string ReferenceLetter{ get; set; }
 
 

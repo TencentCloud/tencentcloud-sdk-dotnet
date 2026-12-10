@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRiskBucketListRequest : AbstractModel
+    public class DescribeRiskBucketListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关联的appid
         /// </summary>
-        [JsonProperty("RelAppId")]
+        [Newtonsoft.Json.JsonProperty("RelAppId")]
         public long? RelAppId{ get; set; }
 
         /// <summary>
         /// 规则id
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// 过滤器
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
 

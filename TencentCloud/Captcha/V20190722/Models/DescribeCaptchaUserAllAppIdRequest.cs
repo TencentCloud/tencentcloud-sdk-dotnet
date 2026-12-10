@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCaptchaUserAllAppIdRequest : AbstractModel
+    public class DescribeCaptchaUserAllAppIdRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyCasterRequest : AbstractModel
+    public class CopyCasterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源导播台的ID
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public ulong? CasterId{ get; set; }
 
         /// <summary>
         /// 复制产生的新导播台名称
         /// </summary>
-        [JsonProperty("CasterName")]
+        [Newtonsoft.Json.JsonProperty("CasterName")]
         public string CasterName{ get; set; }
 
         /// <summary>
         /// 复制产生的导播台推送到云直播的流id
         /// 注意：该流id不能与云直播中的流id重复
         /// </summary>
-        [JsonProperty("OutputStreamId")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamId")]
         public string OutputStreamId{ get; set; }
 
 

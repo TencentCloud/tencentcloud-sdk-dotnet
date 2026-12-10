@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaProcessInfo : AbstractModel
+    public class MediaProcessInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,25 +29,25 @@ namespace TencentCloud.Ie.V20200304.Models
         /// MediaJoining：媒体拼接。
         /// MediaRecognition: 媒体识别。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 视频剪切任务参数，Type=MediaCutting时必选。
         /// </summary>
-        [JsonProperty("MediaCuttingInfo")]
+        [Newtonsoft.Json.JsonProperty("MediaCuttingInfo")]
         public MediaCuttingInfo MediaCuttingInfo{ get; set; }
 
         /// <summary>
         /// 视频拼接任务参数，Type=MediaJoining时必选。
         /// </summary>
-        [JsonProperty("MediaJoiningInfo")]
+        [Newtonsoft.Json.JsonProperty("MediaJoiningInfo")]
         public MediaJoiningInfo MediaJoiningInfo{ get; set; }
 
         /// <summary>
         /// 媒体识别任务参数，Type=MediaRecognition时必选
         /// </summary>
-        [JsonProperty("MediaRecognitionInfo")]
+        [Newtonsoft.Json.JsonProperty("MediaRecognitionInfo")]
         public MediaRecognitionInfo MediaRecognitionInfo{ get; set; }
 
 

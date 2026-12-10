@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailResult : AbstractModel
+    public class DetailResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该标签下命中的关键词
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
         /// <summary>
@@ -40,19 +38,19 @@ namespace TencentCloud.Cms.V20190321.Models
         /// 20105：广告引流 
         /// 24001：暴恐
         /// </summary>
-        [JsonProperty("EvilType")]
+        [Newtonsoft.Json.JsonProperty("EvilType")]
         public ulong? EvilType{ get; set; }
 
         /// <summary>
         /// 该标签模型命中的分值
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
         /// <summary>
         /// 恶意标签，Normal：正常，Polity：涉政，Porn：色情，Illegal：违法，Abuse：谩骂，Terror：暴恐，Ad：广告，Custom：自定义关键词
         /// </summary>
-        [JsonProperty("EvilLabel")]
+        [Newtonsoft.Json.JsonProperty("EvilLabel")]
         public string EvilLabel{ get; set; }
 
 

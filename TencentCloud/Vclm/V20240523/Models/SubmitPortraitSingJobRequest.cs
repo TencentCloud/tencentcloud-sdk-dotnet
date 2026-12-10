@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitPortraitSingJobRequest : AbstractModel
+    public class SubmitPortraitSingJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// - 音频时长：2秒 - 60秒
         /// - 音频格式：mp3、wav、m4a
         /// </summary>
-        [JsonProperty("AudioUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioUrl")]
         public string AudioUrl{ get; set; }
 
         /// <summary>
@@ -40,14 +38,14 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// - 图片宽高比：图片【宽：高】在1:2到2:1范围内
         /// - 图片内容：避免上传无人脸、无宠物脸或脸部过小、不完整、不清晰、偏转角度过大、嘴部被遮挡的图片。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 传入图片Base64编码，编码后请求体大小不超过10M。
         /// 图片Base64编码与URL地址必传其一，如果都传以ImageBase64为准。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// Person：人像模式，仅支持上传人像图片，人像生成效果更好，如果图中未检测到有效人脸将被拦截，生成时会将视频短边分辨率放缩至512。
         /// Pet：宠物模式，支持宠物等非人像图片，固定生成512:512分辨率视频。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 
         /// 宠物模式下，如果不传该参数，默认将脸部唱演视频回贴原图，生成视频分辨率与原图一致。如不需要脸部回贴，仅保留脸部唱演视频，可传入512:512。
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
@@ -75,13 +73,13 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 其他数值：默认按1处理。 
         /// 建议您使用显著标识来提示，该视频是 AI 生成的视频。
         /// </summary>
-        [JsonProperty("LogoAdd")]
+        [Newtonsoft.Json.JsonProperty("LogoAdd")]
         public long? LogoAdd{ get; set; }
 
         /// <summary>
         /// 标识内容设置。 默认在生成视频的右下角添加“视频由 AI 生成”字样，您可根据自身需要替换为其他的标识图片。
         /// </summary>
-        [JsonProperty("LogoParam")]
+        [Newtonsoft.Json.JsonProperty("LogoParam")]
         public LogoParam LogoParam{ get; set; }
 
 

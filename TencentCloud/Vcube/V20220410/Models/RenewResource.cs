@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewResource : AbstractModel
+    public class RenewResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源Id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 自动续期标记，0：默认，1：自动续期，2：不续期
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 资源冻结时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsolatedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTimestamp")]
         public string IsolatedTimestamp{ get; set; }
 
         /// <summary>
         /// 资源销毁状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Refund")]
+        [Newtonsoft.Json.JsonProperty("Refund")]
         public bool? Refund{ get; set; }
 
         /// <summary>
         /// 子产品码
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// 资源到期时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

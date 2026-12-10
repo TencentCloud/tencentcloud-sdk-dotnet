@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CmdTemplate : AbstractModel
+    public class CmdTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高危命令模板ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 高危命令模板名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 命令列表，命令之间用换行符（"\n"）分隔
         /// </summary>
-        [JsonProperty("CmdList")]
+        [Newtonsoft.Json.JsonProperty("CmdList")]
         public string CmdList{ get; set; }
 
         /// <summary>
         /// 命令模板类型 1-内置 2-自定义	
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

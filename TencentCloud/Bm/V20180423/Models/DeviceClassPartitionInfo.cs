@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceClassPartitionInfo : AbstractModel
+    public class DeviceClassPartitionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RAID类型ID
         /// </summary>
-        [JsonProperty("RaidId")]
+        [Newtonsoft.Json.JsonProperty("RaidId")]
         public ulong? RaidId{ get; set; }
 
         /// <summary>
         /// RAID名称
         /// </summary>
-        [JsonProperty("Raid")]
+        [Newtonsoft.Json.JsonProperty("Raid")]
         public string Raid{ get; set; }
 
         /// <summary>
         /// RAID名称（前台展示用）
         /// </summary>
-        [JsonProperty("RaidDisplay")]
+        [Newtonsoft.Json.JsonProperty("RaidDisplay")]
         public string RaidDisplay{ get; set; }
 
         /// <summary>
         /// 系统盘总大小（单位GiB）
         /// </summary>
-        [JsonProperty("SystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskSize")]
         public ulong? SystemDiskSize{ get; set; }
 
         /// <summary>
         /// 系统盘/分区默认大小（单位GiB）
         /// </summary>
-        [JsonProperty("SysRootSpace")]
+        [Newtonsoft.Json.JsonProperty("SysRootSpace")]
         public ulong? SysRootSpace{ get; set; }
 
         /// <summary>
         /// 系统盘swap分区默认大小（单位GiB）
         /// </summary>
-        [JsonProperty("SysSwaporuefiSpace")]
+        [Newtonsoft.Json.JsonProperty("SysSwaporuefiSpace")]
         public ulong? SysSwaporuefiSpace{ get; set; }
 
         /// <summary>
         /// 系统盘/usr/local分区默认大小（单位GiB）
         /// </summary>
-        [JsonProperty("SysUsrlocalSpace")]
+        [Newtonsoft.Json.JsonProperty("SysUsrlocalSpace")]
         public ulong? SysUsrlocalSpace{ get; set; }
 
         /// <summary>
         /// 系统盘/data分区默认大小（单位GiB）
         /// </summary>
-        [JsonProperty("SysDataSpace")]
+        [Newtonsoft.Json.JsonProperty("SysDataSpace")]
         public ulong? SysDataSpace{ get; set; }
 
         /// <summary>
         /// 设备是否是uefi启动方式。0:legacy启动; 1:uefi启动
         /// </summary>
-        [JsonProperty("SysIsUefiType")]
+        [Newtonsoft.Json.JsonProperty("SysIsUefiType")]
         public ulong? SysIsUefiType{ get; set; }
 
         /// <summary>
         /// 数据盘总大小
         /// </summary>
-        [JsonProperty("DataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DataDiskSize")]
         public ulong? DataDiskSize{ get; set; }
 
         /// <summary>
         /// 硬盘列表
         /// </summary>
-        [JsonProperty("DeviceDiskSizeInfoSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceDiskSizeInfoSet")]
         public DeviceDiskSizeInfo[] DeviceDiskSizeInfoSet{ get; set; }
 
 

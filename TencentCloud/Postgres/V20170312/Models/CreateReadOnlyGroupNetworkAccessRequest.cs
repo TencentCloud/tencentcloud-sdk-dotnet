@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateReadOnlyGroupNetworkAccessRequest : AbstractModel
+    public class CreateReadOnlyGroupNetworkAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RO组ID，形如：pgrogrp-4t9c6g7k。可通过[DescribeReadOnlyGroups](https://cloud.tencent.com/document/api/409/52599)接口获取
         /// </summary>
-        [JsonProperty("ReadOnlyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupId")]
         public string ReadOnlyGroupId{ get; set; }
 
         /// <summary>
         /// 私有网络统一 ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 是否指定分配vip true-指定分配  false-自动分配。
         /// </summary>
-        [JsonProperty("IsAssignVip")]
+        [Newtonsoft.Json.JsonProperty("IsAssignVip")]
         public bool? IsAssignVip{ get; set; }
 
         /// <summary>
         /// 目标VIP地址。当不指定该参数，且IsAssignVip为true时，默认自动分配Vip。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
 

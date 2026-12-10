@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalRole : AbstractModel
+    public class ExternalRole : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>跨账户投递-用户角色RoleArn</p>
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
         /// <p>跨账户投递-用户角色名称</p>
         /// </summary>
-        [JsonProperty("ExternalId")]
+        [Newtonsoft.Json.JsonProperty("ExternalId")]
         public string ExternalId{ get; set; }
 
 

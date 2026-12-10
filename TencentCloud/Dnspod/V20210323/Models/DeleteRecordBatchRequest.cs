@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRecordBatchRequest : AbstractModel
+    public class DeleteRecordBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解析记录 ID 数组
         /// </summary>
-        [JsonProperty("RecordIdList")]
+        [Newtonsoft.Json.JsonProperty("RecordIdList")]
         public ulong?[] RecordIdList{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedisKeySpaceData : AbstractModel
+    public class RedisKeySpaceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// key名。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// key类型。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// key编码方式。包括 int、string、linkedlist、hashtable、skiplist、zipmap、ziplist、intset、quicklist、listpack。
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public string Encoding{ get; set; }
 
         /// <summary>
         /// key过期时间戳（毫秒），0代表未设置过期时间。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// key内存大小，单位Byte。
         /// </summary>
-        [JsonProperty("Length")]
+        [Newtonsoft.Json.JsonProperty("Length")]
         public long? Length{ get; set; }
 
         /// <summary>
         /// 元素个数。
         /// </summary>
-        [JsonProperty("ItemCount")]
+        [Newtonsoft.Json.JsonProperty("ItemCount")]
         public long? ItemCount{ get; set; }
 
         /// <summary>
         /// 最大元素长度。
         /// </summary>
-        [JsonProperty("MaxElementSize")]
+        [Newtonsoft.Json.JsonProperty("MaxElementSize")]
         public long? MaxElementSize{ get; set; }
 
         /// <summary>
         /// 平均元素长度。
         /// </summary>
-        [JsonProperty("AveElementSize")]
+        [Newtonsoft.Json.JsonProperty("AveElementSize")]
         public long? AveElementSize{ get; set; }
 
         /// <summary>
         /// 所属分片序号。
         /// </summary>
-        [JsonProperty("ShardId")]
+        [Newtonsoft.Json.JsonProperty("ShardId")]
         public string ShardId{ get; set; }
 
         /// <summary>
         /// key所属数据库编号。
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public long? Db{ get; set; }
 
 

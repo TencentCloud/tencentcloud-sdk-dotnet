@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Rack : AbstractModel
+    public class Rack : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机架名称
         /// </summary>
-        [JsonProperty("RackName")]
+        [Newtonsoft.Json.JsonProperty("RackName")]
         public string RackName{ get; set; }
 
         /// <summary>
         /// 机架所属的机房管理单元ID
         /// </summary>
-        [JsonProperty("IdcUnitId")]
+        [Newtonsoft.Json.JsonProperty("IdcUnitId")]
         public ulong? IdcUnitId{ get; set; }
 
         /// <summary>
         /// 机架所属的机房管理单元名称
         /// </summary>
-        [JsonProperty("IdcUnitName")]
+        [Newtonsoft.Json.JsonProperty("IdcUnitName")]
         public string IdcUnitName{ get; set; }
 
         /// <summary>
         /// 机架所属的机房名称
         /// </summary>
-        [JsonProperty("IdcName")]
+        [Newtonsoft.Json.JsonProperty("IdcName")]
         public string IdcName{ get; set; }
 
         /// <summary>
         /// 机架所属的机房ID
         /// </summary>
-        [JsonProperty("IdcId")]
+        [Newtonsoft.Json.JsonProperty("IdcId")]
         public ulong? IdcId{ get; set; }
 
         /// <summary>
         /// 机架ID
         /// </summary>
-        [JsonProperty("RackId")]
+        [Newtonsoft.Json.JsonProperty("RackId")]
         public ulong? RackId{ get; set; }
 
         /// <summary>
         /// 是否开电
         /// </summary>
-        [JsonProperty("IsPowerOn")]
+        [Newtonsoft.Json.JsonProperty("IsPowerOn")]
         public bool? IsPowerOn{ get; set; }
 
         /// <summary>
         /// 机架最近一次开电时间，YYYY-MM-DD 格式
         /// </summary>
-        [JsonProperty("RackOpenTime")]
+        [Newtonsoft.Json.JsonProperty("RackOpenTime")]
         public string RackOpenTime{ get; set; }
 
         /// <summary>
         /// 托管类型
         /// </summary>
-        [JsonProperty("HostingType")]
+        [Newtonsoft.Json.JsonProperty("HostingType")]
         public string HostingType{ get; set; }
 
 

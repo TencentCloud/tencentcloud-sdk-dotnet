@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProjectRequest : AbstractModel
+    public class ModifyProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目标修改的项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>项目显示名称，可以为中文名,需要租户范围内唯一</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>true/false则修改，不带该参数不修改。</p>
         /// </summary>
-        [JsonProperty("TaskSubmitApproval")]
+        [Newtonsoft.Json.JsonProperty("TaskSubmitApproval")]
         public bool? TaskSubmitApproval{ get; set; }
 
         /// <summary>
         /// <p>资源池信息</p>
         /// </summary>
-        [JsonProperty("ResourcePoolInfo")]
+        [Newtonsoft.Json.JsonProperty("ResourcePoolInfo")]
         public ResourcePoolInfo ResourcePoolInfo{ get; set; }
 
         /// <summary>
         /// <p>项目管理员</p>
         /// </summary>
-        [JsonProperty("ProjectManagers")]
+        [Newtonsoft.Json.JsonProperty("ProjectManagers")]
         public string[] ProjectManagers{ get; set; }
 
         /// <summary>
         /// <p>调度任务严格模式</p>
         /// </summary>
-        [JsonProperty("TaskStrictMode")]
+        [Newtonsoft.Json.JsonProperty("TaskStrictMode")]
         public bool? TaskStrictMode{ get; set; }
 
         /// <summary>
         /// <p>以后新增选项可以直接通过前端的json格式写入去实现</p>
         /// </summary>
-        [JsonProperty("ExtraOptions")]
+        [Newtonsoft.Json.JsonProperty("ExtraOptions")]
         public string ExtraOptions{ get; set; }
 
         /// <summary>
         /// <p>项目类型，SIMPLE：简单模式 STANDARD：标准模式</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>项目负责人</p>
         /// </summary>
-        [JsonProperty("ProjectOwner")]
+        [Newtonsoft.Json.JsonProperty("ProjectOwner")]
         public string[] ProjectOwner{ get; set; }
 
         /// <summary>
         /// <p>更新类型</p>
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public string ModifyType{ get; set; }
 
 

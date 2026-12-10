@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SponsorInfo : AbstractModel
+    public class SponsorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 助力场景建议填写：活动发起人微信OpenId。
         /// </summary>
-        [JsonProperty("SponsorOpenId")]
+        [Newtonsoft.Json.JsonProperty("SponsorOpenId")]
         public string SponsorOpenId{ get; set; }
 
         /// <summary>
         /// 助力场景建议填写：发起人设备号
         /// </summary>
-        [JsonProperty("SponsorDeviceNumber")]
+        [Newtonsoft.Json.JsonProperty("SponsorDeviceNumber")]
         public string SponsorDeviceNumber{ get; set; }
 
         /// <summary>
         /// 助力场景建议填写：发起人的MD5手机号
         /// </summary>
-        [JsonProperty("SponsorPhone")]
+        [Newtonsoft.Json.JsonProperty("SponsorPhone")]
         public string SponsorPhone{ get; set; }
 
         /// <summary>
         /// 助力场景建议填写：发起人IP
         /// </summary>
-        [JsonProperty("SponsorIp")]
+        [Newtonsoft.Json.JsonProperty("SponsorIp")]
         public string SponsorIp{ get; set; }
 
         /// <summary>
         /// 助力场景建议填写：活动链接
         /// </summary>
-        [JsonProperty("CampaignUrl")]
+        [Newtonsoft.Json.JsonProperty("CampaignUrl")]
         public string CampaignUrl{ get; set; }
 
 

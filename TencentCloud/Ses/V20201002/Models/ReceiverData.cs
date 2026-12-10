@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReceiverData : AbstractModel
+    public class ReceiverData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 收件人列表ID
         /// </summary>
-        [JsonProperty("ReceiverId")]
+        [Newtonsoft.Json.JsonProperty("ReceiverId")]
         public ulong? ReceiverId{ get; set; }
 
         /// <summary>
         /// 收件人列表名称
         /// </summary>
-        [JsonProperty("ReceiversName")]
+        [Newtonsoft.Json.JsonProperty("ReceiversName")]
         public string ReceiversName{ get; set; }
 
         /// <summary>
         /// 收件人地址总数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 收件人列表描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 列表状态(1 待上传 2 上传中 3 上传完成)
         /// </summary>
-        [JsonProperty("ReceiversStatus")]
+        [Newtonsoft.Json.JsonProperty("ReceiversStatus")]
         public ulong? ReceiversStatus{ get; set; }
 
         /// <summary>
         /// 创建时间,如:2021-09-28 16:40:35
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 无效收件人数量
         /// </summary>
-        [JsonProperty("InvalidCount")]
+        [Newtonsoft.Json.JsonProperty("InvalidCount")]
         public ulong? InvalidCount{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBudgetRequest : AbstractModel
+    public class DeleteBudgetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预算项目id
         /// </summary>
-        [JsonProperty("BudgetIds")]
+        [Newtonsoft.Json.JsonProperty("BudgetIds")]
         public string[] BudgetIds{ get; set; }
 
 

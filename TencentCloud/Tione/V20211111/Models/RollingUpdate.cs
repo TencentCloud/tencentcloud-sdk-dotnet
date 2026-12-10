@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollingUpdate : AbstractModel
+    public class RollingUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 滚动更新的最大不可用
         /// </summary>
-        [JsonProperty("MaxUnavailable")]
+        [Newtonsoft.Json.JsonProperty("MaxUnavailable")]
         public NumOrPercent MaxUnavailable{ get; set; }
 
         /// <summary>
         /// 滚动更新的最大新增实例
         /// </summary>
-        [JsonProperty("MaxSurge")]
+        [Newtonsoft.Json.JsonProperty("MaxSurge")]
         public NumOrPercent MaxSurge{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaterialInfo : AbstractModel
+    public class MaterialInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体基本信息。
         /// </summary>
-        [JsonProperty("BasicInfo")]
+        [Newtonsoft.Json.JsonProperty("BasicInfo")]
         public MaterialBasicInfo BasicInfo{ get; set; }
 
         /// <summary>
         /// 视频媒体信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoMaterial")]
+        [Newtonsoft.Json.JsonProperty("VideoMaterial")]
         public VideoMaterial VideoMaterial{ get; set; }
 
         /// <summary>
         /// 音频媒体信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioMaterial")]
+        [Newtonsoft.Json.JsonProperty("AudioMaterial")]
         public AudioMaterial AudioMaterial{ get; set; }
 
         /// <summary>
         /// 图片媒体信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageMaterial")]
+        [Newtonsoft.Json.JsonProperty("ImageMaterial")]
         public ImageMaterial ImageMaterial{ get; set; }
 
         /// <summary>
         /// 链接媒体信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LinkMaterial")]
+        [Newtonsoft.Json.JsonProperty("LinkMaterial")]
         public LinkMaterial LinkMaterial{ get; set; }
 
         /// <summary>
         /// 模板媒体信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoEditTemplateMaterial")]
+        [Newtonsoft.Json.JsonProperty("VideoEditTemplateMaterial")]
         public VideoEditTemplateMaterial VideoEditTemplateMaterial{ get; set; }
 
         /// <summary>
         /// 其他类型媒体信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OtherMaterial")]
+        [Newtonsoft.Json.JsonProperty("OtherMaterial")]
         public OtherMaterial OtherMaterial{ get; set; }
 
 

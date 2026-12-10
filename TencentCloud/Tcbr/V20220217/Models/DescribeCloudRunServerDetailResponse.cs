@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudRunServerDetailResponse : AbstractModel
+    public class DescribeCloudRunServerDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务基本信息
         /// </summary>
-        [JsonProperty("BaseInfo")]
+        [Newtonsoft.Json.JsonProperty("BaseInfo")]
         public ServerBaseInfo BaseInfo{ get; set; }
 
         /// <summary>
         /// 服务配置信息
         /// </summary>
-        [JsonProperty("ServerConfig")]
+        [Newtonsoft.Json.JsonProperty("ServerConfig")]
         public ServerBaseConfig ServerConfig{ get; set; }
 
         /// <summary>
         /// 在线版本信息
         /// </summary>
-        [JsonProperty("OnlineVersionInfos")]
+        [Newtonsoft.Json.JsonProperty("OnlineVersionInfos")]
         public OnlineVersionInfo[] OnlineVersionInfos{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

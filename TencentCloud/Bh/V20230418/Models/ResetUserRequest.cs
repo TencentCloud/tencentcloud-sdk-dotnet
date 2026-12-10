@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetUserRequest : AbstractModel
+    public class ResetUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户ID集合</p>
         /// </summary>
-        [JsonProperty("IdSet")]
+        [Newtonsoft.Json.JsonProperty("IdSet")]
         public ulong?[] IdSet{ get; set; }
 
         /// <summary>
         /// <p>重置类型</p><p>枚举值：</p><ul><li>0： 同时重置本地认证密码、OTP验证码</li><li>1： 仅重置本地认证密码</li><li>2： 仅重置OTP验证码</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("ResetType")]
+        [Newtonsoft.Json.JsonProperty("ResetType")]
         public ulong? ResetType{ get; set; }
 
 

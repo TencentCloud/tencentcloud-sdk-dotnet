@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserDirectoryRequest : AbstractModel
+    public class CreateUserDirectoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目录id</p>
         /// </summary>
-        [JsonProperty("DirId")]
+        [Newtonsoft.Json.JsonProperty("DirId")]
         public ulong? DirId{ get; set; }
 
         /// <summary>
         /// <p>目录名称</p>
         /// </summary>
-        [JsonProperty("DirName")]
+        [Newtonsoft.Json.JsonProperty("DirName")]
         public string DirName{ get; set; }
 
         /// <summary>
         /// <p>ioa分组信息</p>
         /// </summary>
-        [JsonProperty("UserOrgSet")]
+        [Newtonsoft.Json.JsonProperty("UserOrgSet")]
         public UserOrg[] UserOrgSet{ get; set; }
 
         /// <summary>
         /// <p>ioa关联用户源类型</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
         /// <summary>
         /// <p>ioa关联用户源名称</p>
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// <p>目录包含用户数</p>
         /// </summary>
-        [JsonProperty("UserCount")]
+        [Newtonsoft.Json.JsonProperty("UserCount")]
         public ulong? UserCount{ get; set; }
 
         /// <summary>
         /// <p>是否开启自动同步</p>
         /// </summary>
-        [JsonProperty("AutoSync")]
+        [Newtonsoft.Json.JsonProperty("AutoSync")]
         public bool? AutoSync{ get; set; }
 
         /// <summary>
         /// <p>同步周期（5段式 crontab 表达式）</p>
         /// </summary>
-        [JsonProperty("SyncCron")]
+        [Newtonsoft.Json.JsonProperty("SyncCron")]
         public string SyncCron{ get; set; }
 
 

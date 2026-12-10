@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteHostRequest : AbstractModel
+    public class DeleteHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除的域名列表
         /// </summary>
-        [JsonProperty("HostsDel")]
+        [Newtonsoft.Json.JsonProperty("HostsDel")]
         public HostDel[] HostsDel{ get; set; }
 
 

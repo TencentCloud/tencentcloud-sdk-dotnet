@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessImageAsyncInputExtendedParameter : AbstractModel
+    public class ProcessImageAsyncInputExtendedParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入模型的提示词。</p>
         /// </summary>
-        [JsonProperty("Prompts")]
+        [Newtonsoft.Json.JsonProperty("Prompts")]
         public string[] Prompts{ get; set; }
 
         /// <summary>
         /// <p>擦除蒙版。白色区域擦除，黑色区域保留。<br>仅在通用物体人物擦除模板中有效。</p>
         /// </summary>
-        [JsonProperty("MaskInfo")]
+        [Newtonsoft.Json.JsonProperty("MaskInfo")]
         public ImageMaskInfo MaskInfo{ get; set; }
 
 

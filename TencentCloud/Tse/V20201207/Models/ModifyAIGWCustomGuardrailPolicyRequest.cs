@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAIGWCustomGuardrailPolicyRequest : AbstractModel
+    public class ModifyAIGWCustomGuardrailPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例 ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>策略 ID</p>
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// <p>策略名称，长度 1～64</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>策略描述，最长 200；传空字符串可清空</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>是否启用策略</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>审核服务局部更新配置</p>
         /// </summary>
-        [JsonProperty("ServiceConfig")]
+        [Newtonsoft.Json.JsonProperty("ServiceConfig")]
         public CustomGuardrailServiceConfigPatch ServiceConfig{ get; set; }
 
         /// <summary>
         /// <p>审核服务鉴权局部更新配置</p>
         /// </summary>
-        [JsonProperty("AuthConfig")]
+        [Newtonsoft.Json.JsonProperty("AuthConfig")]
         public CustomGuardrailAuthConfigPatch AuthConfig{ get; set; }
 
         /// <summary>
         /// <p>审核响应判定局部更新配置</p>
         /// </summary>
-        [JsonProperty("DecisionConfig")]
+        [Newtonsoft.Json.JsonProperty("DecisionConfig")]
         public CustomGuardrailDecisionConfigPatch DecisionConfig{ get; set; }
 
         /// <summary>
         /// <p>处理行为局部更新配置</p>
         /// </summary>
-        [JsonProperty("BehaviorConfig")]
+        [Newtonsoft.Json.JsonProperty("BehaviorConfig")]
         public CustomGuardrailBehaviorConfigPatch BehaviorConfig{ get; set; }
 
         /// <summary>
         /// <p>过滤与采样局部更新配置</p>
         /// </summary>
-        [JsonProperty("FilterConfig")]
+        [Newtonsoft.Json.JsonProperty("FilterConfig")]
         public CustomGuardrailFilterConfigPatch FilterConfig{ get; set; }
 
         /// <summary>
         /// <p>资源绑定范围，global 或 resource。修改时传入的是新的完整范围，不是增量追加。</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public CustomGuardrailScopeInput Scope{ get; set; }
 
 

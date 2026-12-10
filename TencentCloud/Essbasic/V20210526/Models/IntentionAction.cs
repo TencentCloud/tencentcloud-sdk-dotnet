@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntentionAction : AbstractModel
+    public class IntentionAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 点头确认模式下，系统语音播报使用的问题文本，问题最大长度为150个字符。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

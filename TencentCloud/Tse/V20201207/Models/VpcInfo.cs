@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcInfo : AbstractModel
+    public class VpcInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vpc Id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 内网访问地址
         /// </summary>
-        [JsonProperty("IntranetAddress")]
+        [Newtonsoft.Json.JsonProperty("IntranetAddress")]
         public string IntranetAddress{ get; set; }
 
         /// <summary>
         /// 负载均衡均衡接入点子网ID
         /// </summary>
-        [JsonProperty("LbSubnetId")]
+        [Newtonsoft.Json.JsonProperty("LbSubnetId")]
         public string LbSubnetId{ get; set; }
 
 

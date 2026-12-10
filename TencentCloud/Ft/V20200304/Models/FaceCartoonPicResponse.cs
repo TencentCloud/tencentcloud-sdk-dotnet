@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ft.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceCartoonPicResponse : AbstractModel
+    public class FaceCartoonPicResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结果图片Base64信息。
         /// </summary>
-        [JsonProperty("ResultImage")]
+        [Newtonsoft.Json.JsonProperty("ResultImage")]
         public string ResultImage{ get; set; }
 
         /// <summary>
         /// RspImgType 为 url 时，返回处理后的图片 url 数据。(默认为base64)
         /// </summary>
-        [JsonProperty("ResultUrl")]
+        [Newtonsoft.Json.JsonProperty("ResultUrl")]
         public string ResultUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

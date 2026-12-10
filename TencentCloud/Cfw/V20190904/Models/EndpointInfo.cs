@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndpointInfo : AbstractModel
+    public class EndpointInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引流私有连接端点id
         /// </summary>
-        [JsonProperty("EndpointId")]
+        [Newtonsoft.Json.JsonProperty("EndpointId")]
         public string EndpointId{ get; set; }
 
         /// <summary>
         /// 引流VpcId
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 所属地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 引流Vpc的Cidr
         /// </summary>
-        [JsonProperty("VpcCidr")]
+        [Newtonsoft.Json.JsonProperty("VpcCidr")]
         public string VpcCidr{ get; set; }
 
 

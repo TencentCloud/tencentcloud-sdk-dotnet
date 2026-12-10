@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterExtraArgsRequest : AbstractModel
+    public class ModifyClusterExtraArgsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群自定义参数
         /// </summary>
-        [JsonProperty("ClusterExtraArgs")]
+        [Newtonsoft.Json.JsonProperty("ClusterExtraArgs")]
         public ClusterExtraArgs ClusterExtraArgs{ get; set; }
 
 

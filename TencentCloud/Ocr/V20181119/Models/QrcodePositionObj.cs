@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QrcodePositionObj : AbstractModel
+    public class QrcodePositionObj : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 左上顶点坐标（如果是条形码，X和Y都为-1）
         /// </summary>
-        [JsonProperty("LeftTop")]
+        [Newtonsoft.Json.JsonProperty("LeftTop")]
         public Coord LeftTop{ get; set; }
 
         /// <summary>
         /// 右上顶点坐标（如果是条形码，X和Y都为-1）
         /// </summary>
-        [JsonProperty("RightTop")]
+        [Newtonsoft.Json.JsonProperty("RightTop")]
         public Coord RightTop{ get; set; }
 
         /// <summary>
         /// 右下顶点坐标（如果是条形码，X和Y都为-1）
         /// </summary>
-        [JsonProperty("RightBottom")]
+        [Newtonsoft.Json.JsonProperty("RightBottom")]
         public Coord RightBottom{ get; set; }
 
         /// <summary>
         /// 左下顶点坐标（如果是条形码，X和Y都为-1）
         /// </summary>
-        [JsonProperty("LeftBottom")]
+        [Newtonsoft.Json.JsonProperty("LeftBottom")]
         public Coord LeftBottom{ get; set; }
 
 

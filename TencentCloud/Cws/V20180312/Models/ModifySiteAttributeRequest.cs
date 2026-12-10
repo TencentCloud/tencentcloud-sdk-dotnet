@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySiteAttributeRequest : AbstractModel
+    public class ModifySiteAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点ID
         /// </summary>
-        [JsonProperty("SiteId")]
+        [Newtonsoft.Json.JsonProperty("SiteId")]
         public ulong? SiteId{ get; set; }
 
         /// <summary>
         /// 站点名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 网站是否需要登录扫描：0-未知；-1-不需要；1-需要
         /// </summary>
-        [JsonProperty("NeedLogin")]
+        [Newtonsoft.Json.JsonProperty("NeedLogin")]
         public long? NeedLogin{ get; set; }
 
         /// <summary>
         /// 登录后的cookie
         /// </summary>
-        [JsonProperty("LoginCookie")]
+        [Newtonsoft.Json.JsonProperty("LoginCookie")]
         public string LoginCookie{ get; set; }
 
         /// <summary>
         /// 用于测试cookie是否有效的URL
         /// </summary>
-        [JsonProperty("LoginCheckUrl")]
+        [Newtonsoft.Json.JsonProperty("LoginCheckUrl")]
         public string LoginCheckUrl{ get; set; }
 
         /// <summary>
         /// 用于测试cookie是否有效的关键字
         /// </summary>
-        [JsonProperty("LoginCheckKw")]
+        [Newtonsoft.Json.JsonProperty("LoginCheckKw")]
         public string LoginCheckKw{ get; set; }
 
         /// <summary>
         /// 禁止扫描器扫描的目录关键字
         /// </summary>
-        [JsonProperty("ScanDisallow")]
+        [Newtonsoft.Json.JsonProperty("ScanDisallow")]
         public string ScanDisallow{ get; set; }
 
 

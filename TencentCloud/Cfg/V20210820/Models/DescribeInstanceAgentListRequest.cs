@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceAgentListRequest : AbstractModel
+    public class DescribeInstanceAgentListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>1:CVM<br>2.TKE</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
         /// <p>筛选条件</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AgentFilter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>页数</p>
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public ulong? Page{ get; set; }
 
         /// <summary>
         /// <p>每页大小</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// <p>查询探针场景</p>
         /// </summary>
-        [JsonProperty("AgentScene")]
+        [Newtonsoft.Json.JsonProperty("AgentScene")]
         public ulong? AgentScene{ get; set; }
 
 

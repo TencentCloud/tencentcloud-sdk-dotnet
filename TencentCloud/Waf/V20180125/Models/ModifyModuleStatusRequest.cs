@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModuleStatusRequest : AbstractModel
+    public class ModifyModuleStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要设置的domain</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>Web 安全模块开关，0或1</p>
         /// </summary>
-        [JsonProperty("WebSecurity")]
+        [Newtonsoft.Json.JsonProperty("WebSecurity")]
         public ulong? WebSecurity{ get; set; }
 
         /// <summary>
         /// <p>访问控制模块开关，0或者1</p>
         /// </summary>
-        [JsonProperty("AccessControl")]
+        [Newtonsoft.Json.JsonProperty("AccessControl")]
         public ulong? AccessControl{ get; set; }
 
         /// <summary>
         /// <p>CC模块开关，0或者1</p>
         /// </summary>
-        [JsonProperty("CcProtection")]
+        [Newtonsoft.Json.JsonProperty("CcProtection")]
         public ulong? CcProtection{ get; set; }
 
         /// <summary>
         /// <p>API安全模块开关，0或者1</p>
         /// </summary>
-        [JsonProperty("ApiProtection")]
+        [Newtonsoft.Json.JsonProperty("ApiProtection")]
         public ulong? ApiProtection{ get; set; }
 
         /// <summary>
         /// <p>API安全检测开关，0关闭1开启</p>
         /// </summary>
-        [JsonProperty("ApiDetect")]
+        [Newtonsoft.Json.JsonProperty("ApiDetect")]
         public ulong? ApiDetect{ get; set; }
 
         /// <summary>
         /// <p>防篡改模块开关，0或者1</p>
         /// </summary>
-        [JsonProperty("AntiTamper")]
+        [Newtonsoft.Json.JsonProperty("AntiTamper")]
         public ulong? AntiTamper{ get; set; }
 
         /// <summary>
         /// <p>防泄漏模块开关，0或者1</p>
         /// </summary>
-        [JsonProperty("AntiLeakage")]
+        [Newtonsoft.Json.JsonProperty("AntiLeakage")]
         public ulong? AntiLeakage{ get; set; }
 
         /// <summary>
         /// <p>限流模块开关，0或1</p>
         /// </summary>
-        [JsonProperty("RateLimit")]
+        [Newtonsoft.Json.JsonProperty("RateLimit")]
         public ulong? RateLimit{ get; set; }
 
         /// <summary>
         /// <p>gzip 开关</p>
         /// </summary>
-        [JsonProperty("GzipAnalysis")]
+        [Newtonsoft.Json.JsonProperty("GzipAnalysis")]
         public ulong? GzipAnalysis{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecuteScalingPolicyRequest : AbstractModel
+    public class ExecuteScalingPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警伸缩策略ID，不支持目标追踪策略。可通过 <a href="https://cloud.tencent.com/document/api/377/33178">DescribeScalingPolicies</a> 接口返回的 <code>ScalingPolicyType</code> 参数获取告警策略类型。</p>
         /// </summary>
-        [JsonProperty("AutoScalingPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingPolicyId")]
         public string AutoScalingPolicyId{ get; set; }
 
         /// <summary>
         /// <p>是否检查伸缩组活动处于冷却时间内，默认值为false</p>
         /// </summary>
-        [JsonProperty("HonorCooldown")]
+        [Newtonsoft.Json.JsonProperty("HonorCooldown")]
         public bool? HonorCooldown{ get; set; }
 
         /// <summary>
         /// <p>执行伸缩策略的触发来源，取值包括 API 和 CLOUD_MONITOR，默认值为 API。CLOUD_MONITOR 专门供云监控触发调用。</p>
         /// </summary>
-        [JsonProperty("TriggerSource")]
+        [Newtonsoft.Json.JsonProperty("TriggerSource")]
         public string TriggerSource{ get; set; }
 
 

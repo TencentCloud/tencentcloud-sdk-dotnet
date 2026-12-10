@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDispenseExternalRuleRequest : AbstractModel
+    public class DescribeDispenseExternalRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActionAlterCkUserRequest : AbstractModel
+    public class ActionAlterCkUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户信息
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public CkUserAlterInfo UserInfo{ get; set; }
 
         /// <summary>
         /// api接口类型，
         /// AddSystemUser新增用户，UpdateSystemUser，修改用户
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public string ApiType{ get; set; }
 
 

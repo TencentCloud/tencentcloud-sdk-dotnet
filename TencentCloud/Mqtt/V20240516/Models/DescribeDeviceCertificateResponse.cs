@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceCertificateResponse : AbstractModel
+    public class DescribeDeviceCertificateResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>创建时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public long? CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>上次更新时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>证书失效日期，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("NotAfterTime")]
+        [Newtonsoft.Json.JsonProperty("NotAfterTime")]
         public long? NotAfterTime{ get; set; }
 
         /// <summary>
         /// <p>上次激活时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("LastActivationTime")]
+        [Newtonsoft.Json.JsonProperty("LastActivationTime")]
         public long? LastActivationTime{ get; set; }
 
         /// <summary>
         /// <p>上次取消激活时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("LastInactivationTime")]
+        [Newtonsoft.Json.JsonProperty("LastInactivationTime")]
         public long? LastInactivationTime{ get; set; }
 
         /// <summary>
         /// <p>设备证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Ca证书序列号</p>
         /// </summary>
-        [JsonProperty("CaSn")]
+        [Newtonsoft.Json.JsonProperty("CaSn")]
         public string CaSn{ get; set; }
 
         /// <summary>
         /// <p>设备证书序列号</p>
         /// </summary>
-        [JsonProperty("DeviceCertificateSn")]
+        [Newtonsoft.Json.JsonProperty("DeviceCertificateSn")]
         public string DeviceCertificateSn{ get; set; }
 
         /// <summary>
         /// <p>设备证书内容</p>
         /// </summary>
-        [JsonProperty("DeviceCertificate")]
+        [Newtonsoft.Json.JsonProperty("DeviceCertificate")]
         public string DeviceCertificate{ get; set; }
 
         /// <summary>
         /// <p>设备证书common name</p>
         /// </summary>
-        [JsonProperty("DeviceCertificateCn")]
+        [Newtonsoft.Json.JsonProperty("DeviceCertificateCn")]
         public string DeviceCertificateCn{ get; set; }
 
         /// <summary>
         /// <p>证书格式，当前仅支持PEM格式</p>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// <p>客户端id</p>
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// <p>证书来源<br>API：手动注册<br>JITP：自动注册</p>
         /// </summary>
-        [JsonProperty("CertificateSource")]
+        [Newtonsoft.Json.JsonProperty("CertificateSource")]
         public string CertificateSource{ get; set; }
 
         /// <summary>
         /// <p>证书生效开始时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("NotBeforeTime")]
+        [Newtonsoft.Json.JsonProperty("NotBeforeTime")]
         public long? NotBeforeTime{ get; set; }
 
         /// <summary>
         /// <p>组织单位</p>
         /// </summary>
-        [JsonProperty("OrganizationalUnit")]
+        [Newtonsoft.Json.JsonProperty("OrganizationalUnit")]
         public string OrganizationalUnit{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

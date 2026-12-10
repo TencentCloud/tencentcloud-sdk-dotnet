@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreviewDetail : AbstractModel
+    public class PreviewDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 域名套餐代码
         /// </summary>
-        [JsonProperty("Grade")]
+        [Newtonsoft.Json.JsonProperty("Grade")]
         public string Grade{ get; set; }
 
         /// <summary>
         /// 域名套餐名称
         /// </summary>
-        [JsonProperty("GradeTitle")]
+        [Newtonsoft.Json.JsonProperty("GradeTitle")]
         public string GradeTitle{ get; set; }
 
         /// <summary>
         /// 域名记录数
         /// </summary>
-        [JsonProperty("Records")]
+        [Newtonsoft.Json.JsonProperty("Records")]
         public ulong? Records{ get; set; }
 
         /// <summary>
         /// 域名停靠状态。0 未开启 1 已开启 2 已暂停
         /// </summary>
-        [JsonProperty("DomainParkingStatus")]
+        [Newtonsoft.Json.JsonProperty("DomainParkingStatus")]
         public ulong? DomainParkingStatus{ get; set; }
 
         /// <summary>
         /// 自定义线路数量
         /// </summary>
-        [JsonProperty("LineCount")]
+        [Newtonsoft.Json.JsonProperty("LineCount")]
         public ulong? LineCount{ get; set; }
 
         /// <summary>
         /// 自定义线路分组数量
         /// </summary>
-        [JsonProperty("LineGroupCount")]
+        [Newtonsoft.Json.JsonProperty("LineGroupCount")]
         public ulong? LineGroupCount{ get; set; }
 
         /// <summary>
         /// 域名别名数量
         /// </summary>
-        [JsonProperty("AliasCount")]
+        [Newtonsoft.Json.JsonProperty("AliasCount")]
         public ulong? AliasCount{ get; set; }
 
         /// <summary>
         /// 允许添加的最大域名别名数量
         /// </summary>
-        [JsonProperty("MaxAliasCount")]
+        [Newtonsoft.Json.JsonProperty("MaxAliasCount")]
         public ulong? MaxAliasCount{ get; set; }
 
         /// <summary>
         /// 昨天的解析量
         /// </summary>
-        [JsonProperty("ResolveCount")]
+        [Newtonsoft.Json.JsonProperty("ResolveCount")]
         public ulong? ResolveCount{ get; set; }
 
         /// <summary>
         /// 增值服务数量
         /// </summary>
-        [JsonProperty("VASCount")]
+        [Newtonsoft.Json.JsonProperty("VASCount")]
         public ulong? VASCount{ get; set; }
 
 

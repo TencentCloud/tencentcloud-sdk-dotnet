@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Quota : AbstractModel
+    public class Quota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 服务结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 配额ID
         /// </summary>
-        [JsonProperty("QuotaId")]
+        [Newtonsoft.Json.JsonProperty("QuotaId")]
         public ulong? QuotaId{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 开通服务
         /// </summary>
-        [JsonProperty("Services")]
+        [Newtonsoft.Json.JsonProperty("Services")]
         public string[] Services{ get; set; }
 
         /// <summary>
         /// 商户配额
         /// </summary>
-        [JsonProperty("FactoryQuota")]
+        [Newtonsoft.Json.JsonProperty("FactoryQuota")]
         public long? FactoryQuota{ get; set; }
 
         /// <summary>
         /// 商品配额
         /// </summary>
-        [JsonProperty("ItemQuota")]
+        [Newtonsoft.Json.JsonProperty("ItemQuota")]
         public long? ItemQuota{ get; set; }
 
         /// <summary>
         /// 溯源码配额
         /// </summary>
-        [JsonProperty("TrackQuota")]
+        [Newtonsoft.Json.JsonProperty("TrackQuota")]
         public long? TrackQuota{ get; set; }
 
         /// <summary>
         /// 销售码配额
         /// </summary>
-        [JsonProperty("SaleQuota")]
+        [Newtonsoft.Json.JsonProperty("SaleQuota")]
         public long? SaleQuota{ get; set; }
 
         /// <summary>
         /// 上链配额
         /// </summary>
-        [JsonProperty("ChainQuota")]
+        [Newtonsoft.Json.JsonProperty("ChainQuota")]
         public long? ChainQuota{ get; set; }
 
         /// <summary>
         /// 风控配额
         /// </summary>
-        [JsonProperty("RiskQuota")]
+        [Newtonsoft.Json.JsonProperty("RiskQuota")]
         public long? RiskQuota{ get; set; }
 
         /// <summary>
         /// AI文字数量
         /// </summary>
-        [JsonProperty("AigcTextQuota")]
+        [Newtonsoft.Json.JsonProperty("AigcTextQuota")]
         public long? AigcTextQuota{ get; set; }
 
         /// <summary>
         /// AI图片数量
         /// </summary>
-        [JsonProperty("AigcImageQuota")]
+        [Newtonsoft.Json.JsonProperty("AigcImageQuota")]
         public long? AigcImageQuota{ get; set; }
 
         /// <summary>
         /// 溯源类型
         /// </summary>
-        [JsonProperty("TrackType")]
+        [Newtonsoft.Json.JsonProperty("TrackType")]
         public long? TrackType{ get; set; }
 
         /// <summary>
         /// 开通版本 lite:轻量版, basic:基础版, standard:标准版
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 是否开启企业认证
         /// </summary>
-        [JsonProperty("ProductCertify")]
+        [Newtonsoft.Json.JsonProperty("ProductCertify")]
         public ulong? ProductCertify{ get; set; }
 
 

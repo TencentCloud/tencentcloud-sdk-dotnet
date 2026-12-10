@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNotifySettingAkResponse : AbstractModel
+    public class DescribeNotifySettingAkResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警类型/等级 (类型: AbnBehavior-异常行为, LeakDetect-泄露监测; 等级: 1-提示, 2-低危, 3-中危, 4-高危, 5-严重)</p>
         /// </summary>
-        [JsonProperty("Alert")]
+        [Newtonsoft.Json.JsonProperty("Alert")]
         public LevelOption[] Alert{ get; set; }
 
         /// <summary>
         /// <p>告警通知粒度</p><p>枚举值：</p><ul><li>0： 按告警聚合推送</li><li>1： 按调用记录推送</li></ul>
         /// </summary>
-        [JsonProperty("AlertGranularity")]
+        [Newtonsoft.Json.JsonProperty("AlertGranularity")]
         public long? AlertGranularity{ get; set; }
 
         /// <summary>
         /// <p>资产事件</p><p>枚举值：</p><ul><li>NewAk： AK新增</li></ul>
         /// </summary>
-        [JsonProperty("Asset")]
+        [Newtonsoft.Json.JsonProperty("Asset")]
         public string[] Asset{ get; set; }
 
         /// <summary>
         /// <p>通知开始时间</p><p>参数格式：hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// <p>通知结束时间</p><p>参数格式：hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

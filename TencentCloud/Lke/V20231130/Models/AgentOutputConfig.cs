@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentOutputConfig : AbstractModel
+    public class AgentOutputConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输出类型，1-文本 2-json 3-widget
         /// </summary>
-        [JsonProperty("OutputType")]
+        [Newtonsoft.Json.JsonProperty("OutputType")]
         public long? OutputType{ get; set; }
 
         /// <summary>
         /// Json结构化输出参数列表
         /// </summary>
-        [JsonProperty("StructuredOutputParams")]
+        [Newtonsoft.Json.JsonProperty("StructuredOutputParams")]
         public ParameterConfig[] StructuredOutputParams{ get; set; }
 
         /// <summary>
         /// widget id
         /// </summary>
-        [JsonProperty("WidgetId")]
+        [Newtonsoft.Json.JsonProperty("WidgetId")]
         public string WidgetId{ get; set; }
 
 

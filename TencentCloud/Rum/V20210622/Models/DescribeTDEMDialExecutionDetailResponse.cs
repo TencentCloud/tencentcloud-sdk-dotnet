@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTDEMDialExecutionDetailResponse : AbstractModel
+    public class DescribeTDEMDialExecutionDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务 ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>拨测批次 ID</p>
         /// </summary>
-        [JsonProperty("TaskSessionId")]
+        [Newtonsoft.Json.JsonProperty("TaskSessionId")]
         public string TaskSessionId{ get; set; }
 
         /// <summary>
         /// <p>批次开始时间，毫秒时间戳</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>所属用户会话 ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>本批次是否全部探测成功</p>
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public bool? Success{ get; set; }
 
         /// <summary>
         /// <p>平均时延，单位毫秒</p>
         /// </summary>
-        [JsonProperty("AvgDuration")]
+        [Newtonsoft.Json.JsonProperty("AvgDuration")]
         public float? AvgDuration{ get; set; }
 
         /// <summary>
         /// <p>客户端平台</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>应用版本</p>
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// <p>设备机型</p>
         /// </summary>
-        [JsonProperty("Device")]
+        [Newtonsoft.Json.JsonProperty("Device")]
         public string Device{ get; set; }
 
         /// <summary>
         /// <p>网络类型</p>
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// <p>客户端运营商</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// <p>客户端地区</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>本批次目标 IP</p>
         /// </summary>
-        [JsonProperty("TargetIps")]
+        [Newtonsoft.Json.JsonProperty("TargetIps")]
         public string[] TargetIps{ get; set; }
 
         /// <summary>
         /// <p>每个目标的探测结果</p>
         /// </summary>
-        [JsonProperty("Probes")]
+        [Newtonsoft.Json.JsonProperty("Probes")]
         public DialProbe[] Probes{ get; set; }
 
         /// <summary>
         /// <p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
         /// </summary>
-        [JsonProperty("Os")]
+        [Newtonsoft.Json.JsonProperty("Os")]
         public string Os{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

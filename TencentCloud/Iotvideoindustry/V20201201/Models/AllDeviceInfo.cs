@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllDeviceInfo : AbstractModel
+    public class AllDeviceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备唯一标识
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 设备类型；2：IPC
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public long? DeviceType{ get; set; }
 
         /// <summary>
         /// 设备状态；0：设备不在线；1：设备在线；2：设备隔离中；3：设备未注册
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 设备扩展属性
         /// </summary>
-        [JsonProperty("ExtraInformation")]
+        [Newtonsoft.Json.JsonProperty("ExtraInformation")]
         public string ExtraInformation{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// 设备绑定分组路径
         /// </summary>
-        [JsonProperty("GroupPath")]
+        [Newtonsoft.Json.JsonProperty("GroupPath")]
         public string GroupPath{ get; set; }
 
         /// <summary>
         /// 设备编码
         /// </summary>
-        [JsonProperty("DeviceCode")]
+        [Newtonsoft.Json.JsonProperty("DeviceCode")]
         public string DeviceCode{ get; set; }
 
         /// <summary>
         /// 是否存在录像,，0:不存在；1：存在
         /// </summary>
-        [JsonProperty("IsRecord")]
+        [Newtonsoft.Json.JsonProperty("IsRecord")]
         public long? IsRecord{ get; set; }
 
         /// <summary>
         /// 该设备是否可录制
         /// </summary>
-        [JsonProperty("Recordable")]
+        [Newtonsoft.Json.JsonProperty("Recordable")]
         public long? Recordable{ get; set; }
 
         /// <summary>
         /// 设备接入协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 组Id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 组名
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribeWebHook : AbstractModel
+    public class SubscribeWebHook : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 群机器人类型，当前支持飞书
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HookType")]
+        [Newtonsoft.Json.JsonProperty("HookType")]
         public string HookType{ get; set; }
 
         /// <summary>
         /// 群机器人webhook地址，配置方式参考https://cloud.tencent.com/document/product/1254/70736
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HookAddress")]
+        [Newtonsoft.Json.JsonProperty("HookAddress")]
         public string HookAddress{ get; set; }
 
 

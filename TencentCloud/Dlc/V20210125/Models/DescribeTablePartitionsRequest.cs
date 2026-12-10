@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTablePartitionsRequest : AbstractModel
+    public class DescribeTablePartitionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据目录名称
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// 数据表名称
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// 查询偏移位置
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 当次查询的数量限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 模糊查询的分区名称
         /// </summary>
-        [JsonProperty("FuzzyPartition")]
+        [Newtonsoft.Json.JsonProperty("FuzzyPartition")]
         public string FuzzyPartition{ get; set; }
 
         /// <summary>
         /// 排序信息
         /// </summary>
-        [JsonProperty("Sorts")]
+        [Newtonsoft.Json.JsonProperty("Sorts")]
         public Sort[] Sorts{ get; set; }
 
         /// <summary>
         /// 分页查询的游标信息
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public string Cursor{ get; set; }
 
 

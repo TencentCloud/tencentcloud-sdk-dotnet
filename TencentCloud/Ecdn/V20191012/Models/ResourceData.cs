@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceData : AbstractModel
+    public class ResourceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// 项目 ID：指定项目查询时，显示为项目 ID
         /// all：账号维度明细数据
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// 资源对应的数据明细
         /// </summary>
-        [JsonProperty("EcdnData")]
+        [Newtonsoft.Json.JsonProperty("EcdnData")]
         public EcdnData EcdnData{ get; set; }
 
 

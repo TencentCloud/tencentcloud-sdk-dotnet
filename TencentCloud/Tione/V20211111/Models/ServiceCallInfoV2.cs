@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceCallInfoV2 : AbstractModel
+    public class ServiceCallInfoV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务组id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ServiceGroupId")]
         public string ServiceGroupId{ get; set; }
 
         /// <summary>
         /// 服务的公网调用地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InternetEndpoint")]
+        [Newtonsoft.Json.JsonProperty("InternetEndpoint")]
         public string InternetEndpoint{ get; set; }
 
         /// <summary>
         /// 鉴权是否开启
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthorizationEnable")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationEnable")]
         public bool? AuthorizationEnable{ get; set; }
 
         /// <summary>
         /// 鉴权token，仅当AuthorizationEnable为true时有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthToken")]
+        [Newtonsoft.Json.JsonProperty("AuthToken")]
         public string AuthToken{ get; set; }
 
         /// <summary>
         /// LLM token 列表
         /// </summary>
-        [JsonProperty("AuthTokens")]
+        [Newtonsoft.Json.JsonProperty("AuthTokens")]
         public AuthToken[] AuthTokens{ get; set; }
 
         /// <summary>
         /// 是否开启限流
         /// </summary>
-        [JsonProperty("EnableLimit")]
+        [Newtonsoft.Json.JsonProperty("EnableLimit")]
         public bool? EnableLimit{ get; set; }
 
         /// <summary>
         /// 访问grpc时需携带的虚拟Host
         /// </summary>
-        [JsonProperty("GrpcHost")]
+        [Newtonsoft.Json.JsonProperty("GrpcHost")]
         public string GrpcHost{ get; set; }
 
         /// <summary>
         /// 网关相关配置
         /// </summary>
-        [JsonProperty("GatewayConfig")]
+        [Newtonsoft.Json.JsonProperty("GatewayConfig")]
         public GatewayConfig GatewayConfig{ get; set; }
 
 

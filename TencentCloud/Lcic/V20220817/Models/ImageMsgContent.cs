@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageMsgContent : AbstractModel
+    public class ImageMsgContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片的唯一标识，客户端用于索引图片的键值。
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
@@ -38,13 +36,13 @@ namespace TencentCloud.Lcic.V20220817.Models
         /// BMP = 4
         /// 其他 = 255
         /// </summary>
-        [JsonProperty("ImageFormat")]
+        [Newtonsoft.Json.JsonProperty("ImageFormat")]
         public ulong? ImageFormat{ get; set; }
 
         /// <summary>
         /// 图片信息
         /// </summary>
-        [JsonProperty("ImageInfoList")]
+        [Newtonsoft.Json.JsonProperty("ImageInfoList")]
         public ImageInfo[] ImageInfoList{ get; set; }
 
 

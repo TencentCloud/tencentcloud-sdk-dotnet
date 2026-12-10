@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiDatasourceConfig : AbstractModel
+    public class ApiDatasourceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API数据源解析结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FieldsJsonData")]
+        [Newtonsoft.Json.JsonProperty("FieldsJsonData")]
         public string FieldsJsonData{ get; set; }
 
         /// <summary>
         /// 连接类型1:直连 2:抽取
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConnectionType")]
+        [Newtonsoft.Json.JsonProperty("ConnectionType")]
         public ulong? ConnectionType{ get; set; }
 
         /// <summary>
         /// 抽取频率配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FrequencyConfig")]
+        [Newtonsoft.Json.JsonProperty("FrequencyConfig")]
         public FrequencyConfig FrequencyConfig{ get; set; }
 
         /// <summary>
         /// 请求URL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 1:GET 2:POST
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestMethod")]
+        [Newtonsoft.Json.JsonProperty("RequestMethod")]
         public ulong? RequestMethod{ get; set; }
 
         /// <summary>
         /// 请求头
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestHeader")]
+        [Newtonsoft.Json.JsonProperty("RequestHeader")]
         public string RequestHeader{ get; set; }
 
         /// <summary>
         /// 请求参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestParams")]
+        [Newtonsoft.Json.JsonProperty("RequestParams")]
         public string RequestParams{ get; set; }
 
         /// <summary>
         /// 请求体
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestBody")]
+        [Newtonsoft.Json.JsonProperty("RequestBody")]
         public string RequestBody{ get; set; }
 
         /// <summary>
         /// 用户名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 密码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 1: 无鉴权 2:BASIC_AUTH
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthorizationType")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationType")]
         public ulong? AuthorizationType{ get; set; }
 
         /// <summary>
         /// 表id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public ulong? TableId{ get; set; }
 
         /// <summary>
         /// 路径DbName映射
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JsonPathDbNameMap")]
+        [Newtonsoft.Json.JsonProperty("JsonPathDbNameMap")]
         public string JsonPathDbNameMap{ get; set; }
 
         /// <summary>
         /// 鉴权API
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthApi")]
+        [Newtonsoft.Json.JsonProperty("AuthApi")]
         public string AuthApi{ get; set; }
 
         /// <summary>
         /// 应用Key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// 应用密钥
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppSecret")]
+        [Newtonsoft.Json.JsonProperty("AppSecret")]
         public string AppSecret{ get; set; }
 
         /// <summary>
         /// 数据密钥Key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// 数据密钥初始化向量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecretIv")]
+        [Newtonsoft.Json.JsonProperty("SecretIv")]
         public string SecretIv{ get; set; }
 
 

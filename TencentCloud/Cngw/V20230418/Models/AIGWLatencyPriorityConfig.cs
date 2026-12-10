@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLatencyPriorityConfig : AbstractModel
+    public class AIGWLatencyPriorityConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>路由规则列表</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public AIGWLatencyPriorityRouteRule[] Rules{ get; set; }
 
         /// <summary>
         /// <p>延迟指标</p><p>枚举值：</p><ul><li>LLMLatency： LLM 延迟</li><li>NetworkLatency： 网络延迟</li></ul>
         /// </summary>
-        [JsonProperty("LatencyMetric")]
+        [Newtonsoft.Json.JsonProperty("LatencyMetric")]
         public string LatencyMetric{ get; set; }
 
         /// <summary>
         /// <p>路由策略</p><p>枚举值：</p><ul><li>FastMode： 快速模式</li><li>BalanceMode： 均衡模式</li></ul>
         /// </summary>
-        [JsonProperty("RouteMode")]
+        [Newtonsoft.Json.JsonProperty("RouteMode")]
         public string RouteMode{ get; set; }
 
 

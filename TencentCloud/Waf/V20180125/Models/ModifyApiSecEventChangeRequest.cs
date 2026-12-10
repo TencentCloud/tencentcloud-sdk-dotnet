@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApiSecEventChangeRequest : AbstractModel
+    public class ModifyApiSecEventChangeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 变更状态，1:新发现，2，确认中，3，已确认，4，已下线，5，已忽略
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 处理人
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 备注，有长度显示1k
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 批量操作的事件列表
         /// </summary>
-        [JsonProperty("EventIdList")]
+        [Newtonsoft.Json.JsonProperty("EventIdList")]
         public string[] EventIdList{ get; set; }
 
         /// <summary>
         /// 批量操作的api列表
         /// </summary>
-        [JsonProperty("ApiNameList")]
+        [Newtonsoft.Json.JsonProperty("ApiNameList")]
         public ApiSecKey[] ApiNameList{ get; set; }
 
         /// <summary>
         /// 判断是否删除，包括删除事件和删除资产
         /// </summary>
-        [JsonProperty("IsDelete")]
+        [Newtonsoft.Json.JsonProperty("IsDelete")]
         public bool? IsDelete{ get; set; }
 
         /// <summary>
         /// 判断是否是更新api的备注，更新api备注的时候，为true
         /// </summary>
-        [JsonProperty("UpdateApiRemark")]
+        [Newtonsoft.Json.JsonProperty("UpdateApiRemark")]
         public bool? UpdateApiRemark{ get; set; }
 
 

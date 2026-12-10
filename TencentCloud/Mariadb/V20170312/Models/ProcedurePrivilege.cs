@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcedurePrivilege : AbstractModel
+    public class ProcedurePrivilege : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// 数据库存储过程名
         /// </summary>
-        [JsonProperty("Procedure")]
+        [Newtonsoft.Json.JsonProperty("Procedure")]
         public string Procedure{ get; set; }
 
         /// <summary>
         /// 权限信息
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public string[] Privileges{ get; set; }
 
 

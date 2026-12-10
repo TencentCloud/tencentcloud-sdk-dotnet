@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DynamicFlowResult : AbstractModel
+    public class DynamicFlowResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同流程ID，为32位字符串。 建议开发者妥善保存此流程ID，以便于顺利进行后续操作。 [点击查看FlowId在控制台上的位置](https://qcloudimg.tencent-cloud.cn/raw/05af26573d5106763b4cfbb9f7c64b41.png)	
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 动态合同签署人补充结果信息列表
         /// </summary>
-        [JsonProperty("DynamicFlowApproverList")]
+        [Newtonsoft.Json.JsonProperty("DynamicFlowApproverList")]
         public DynamicFlowApproverResult[] DynamicFlowApproverList{ get; set; }
 
 

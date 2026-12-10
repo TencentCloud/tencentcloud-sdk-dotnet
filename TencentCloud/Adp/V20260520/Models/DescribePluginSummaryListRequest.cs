@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePluginSummaryListRequest : AbstractModel
+    public class DescribePluginSummaryListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>空间ID，查询空间内的插件列表时使用</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>过滤条件列表，支持 PluginKind、CategoryKey、PluginSource、PluginId、PluginClass、BillingType、AuthType、IsShared、IsCreatedByMe</p>
         /// </summary>
-        [JsonProperty("FilterList")]
+        [Newtonsoft.Json.JsonProperty("FilterList")]
         public Filter[] FilterList{ get; set; }
 
         /// <summary>
         /// <p>是否只返回已收藏插件。取 true 时，仅返回当前用户已收藏的插件；取 false 或不传时不按收藏状态过滤。</p>
         /// </summary>
-        [JsonProperty("IsFavoriteOnly")]
+        [Newtonsoft.Json.JsonProperty("IsFavoriteOnly")]
         public bool? IsFavoriteOnly{ get; set; }
 
         /// <summary>
         /// <p>插件展示场景。不传或取 0 时不限定场景。</p><p>枚举值：</p><ul><li>0：不限定场景</li><li>1：Agent 模式</li><li>2：工作流</li><li>3：智能工作台</li></ul>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public long? Module{ get; set; }
 
         /// <summary>
         /// <p>页码 从0开始</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页大小</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>查询内容 模糊匹配：插件名称/插件描述/工具名称/工具描述</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>排序方式。</p><p>枚举值：</p><ul><li>0：未指定，默认排序</li><li>1：按相关性排序</li><li>2：按更新时间排序</li><li>3：默认排序</li><li>4：按热度排序</li></ul>
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public long? SortType{ get; set; }
 
         /// <summary>
         /// <p>筛选当前空间/企业共享插件</p><p>取值范围：[0, 2]</p>
         /// </summary>
-        [JsonProperty("PluginSpaceRelation")]
+        [Newtonsoft.Json.JsonProperty("PluginSpaceRelation")]
         public long? PluginSpaceRelation{ get; set; }
 
 

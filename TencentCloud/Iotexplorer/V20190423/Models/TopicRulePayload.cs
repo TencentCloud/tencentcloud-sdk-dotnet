@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicRulePayload : AbstractModel
+    public class TopicRulePayload : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则的SQL语句，如： SELECT * FROM 'pid/dname/event'，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
@@ -81,19 +79,19 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// }
         /// ]
         /// </summary>
-        [JsonProperty("Actions")]
+        [Newtonsoft.Json.JsonProperty("Actions")]
         public string Actions{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 是否禁用规则
         /// </summary>
-        [JsonProperty("RuleDisabled")]
+        [Newtonsoft.Json.JsonProperty("RuleDisabled")]
         public bool? RuleDisabled{ get; set; }
 
 

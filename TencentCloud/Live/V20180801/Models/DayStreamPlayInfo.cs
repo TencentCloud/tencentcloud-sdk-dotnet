@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DayStreamPlayInfo : AbstractModel
+    public class DayStreamPlayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,31 +28,31 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2）yyyy-MM-dd HH:mm:ss：使用此格式时，默认代表北京时间。
         /// 接口返回的时间格式和查询请求传入的时间格式一致。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 带宽（单位Mbps）。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public float? Bandwidth{ get; set; }
 
         /// <summary>
         /// 流量 （单位MB）。
         /// </summary>
-        [JsonProperty("Flux")]
+        [Newtonsoft.Json.JsonProperty("Flux")]
         public float? Flux{ get; set; }
 
         /// <summary>
         /// 请求数。
         /// </summary>
-        [JsonProperty("Request")]
+        [Newtonsoft.Json.JsonProperty("Request")]
         public ulong? Request{ get; set; }
 
         /// <summary>
         /// 在线人数。当前后端接口数据的统计方式与客户端侧不同，该数据仅供参考，具体数据请以业务客户端侧统计数据为准。
         /// </summary>
-        [JsonProperty("Online")]
+        [Newtonsoft.Json.JsonProperty("Online")]
         public ulong? Online{ get; set; }
 
 

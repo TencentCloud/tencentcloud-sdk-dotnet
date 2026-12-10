@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wss.V20180426.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertListRequest : AbstractModel
+    public class DescribeCertListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名称，应填 ssl。
         /// </summary>
-        [JsonProperty("ModuleType")]
+        [Newtonsoft.Json.JsonProperty("ModuleType")]
         public string ModuleType{ get; set; }
 
         /// <summary>
         /// 页数，默认第一页。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页条数，默认每页20条。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 搜索关键字。
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// 证书类型（目前支持:CA=客户端证书,SVR=服务器证书）。
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public string CertType{ get; set; }
 
         /// <summary>
         /// 证书ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 是否同时获取证书内容。
         /// </summary>
-        [JsonProperty("WithCert")]
+        [Newtonsoft.Json.JsonProperty("WithCert")]
         public string WithCert{ get; set; }
 
         /// <summary>
         /// 如传，则只返回可以给该域名使用的证书。
         /// </summary>
-        [JsonProperty("AltDomain")]
+        [Newtonsoft.Json.JsonProperty("AltDomain")]
         public string AltDomain{ get; set; }
 
 

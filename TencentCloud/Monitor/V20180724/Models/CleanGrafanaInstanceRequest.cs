@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CleanGrafanaInstanceRequest : AbstractModel
+    public class CleanGrafanaInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Grafana 实例 ID，例如：grafana-abcdefgh
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntentionQuestionResult : AbstractModel
+    public class IntentionQuestionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 
         /// 注：`需进行base64解码获取视频文件`
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public string Video{ get; set; }
 
         /// <summary>
         ///  和答案匹配结果列表
         /// </summary>
-        [JsonProperty("ResultCode")]
+        [Newtonsoft.Json.JsonProperty("ResultCode")]
         public string[] ResultCode{ get; set; }
 
         /// <summary>
         /// 回答问题语音识别结果列表
         /// </summary>
-        [JsonProperty("AsrResult")]
+        [Newtonsoft.Json.JsonProperty("AsrResult")]
         public string[] AsrResult{ get; set; }
 
 

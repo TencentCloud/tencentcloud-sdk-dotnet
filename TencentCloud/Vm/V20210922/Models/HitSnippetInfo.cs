@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HitSnippetInfo : AbstractModel
+    public class HitSnippetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>命中内容</p>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// <p>文本命中的文本块</p>
         /// </summary>
-        [JsonProperty("Snippet")]
+        [Newtonsoft.Json.JsonProperty("Snippet")]
         public string Snippet{ get; set; }
 
         /// <summary>
         /// <p>命中场景</p>
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// <p>命中类型</p>
         /// </summary>
-        [JsonProperty("AtomicCategory")]
+        [Newtonsoft.Json.JsonProperty("AtomicCategory")]
         public string AtomicCategory{ get; set; }
 
         /// <summary>
         /// <p>命中类型库/模型名称</p>
         /// </summary>
-        [JsonProperty("AtomicName")]
+        [Newtonsoft.Json.JsonProperty("AtomicName")]
         public string AtomicName{ get; set; }
 
         /// <summary>
         /// <p>命中原子能力</p>
         /// </summary>
-        [JsonProperty("AtomicId")]
+        [Newtonsoft.Json.JsonProperty("AtomicId")]
         public string AtomicId{ get; set; }
 
         /// <summary>
         /// <p>命中单位</p>
         /// </summary>
-        [JsonProperty("UnitId")]
+        [Newtonsoft.Json.JsonProperty("UnitId")]
         public string UnitId{ get; set; }
 
         /// <summary>
         /// <p>命中单位名称</p>
         /// </summary>
-        [JsonProperty("UnitName")]
+        [Newtonsoft.Json.JsonProperty("UnitName")]
         public string UnitName{ get; set; }
 
         /// <summary>
         /// <p>命中颗粒ID</p>
         /// </summary>
-        [JsonProperty("ParticleId")]
+        [Newtonsoft.Json.JsonProperty("ParticleId")]
         public string ParticleId{ get; set; }
 
         /// <summary>
         /// <p>命中文本在原文起始位置</p>
         /// </summary>
-        [JsonProperty("Positions")]
+        [Newtonsoft.Json.JsonProperty("Positions")]
         public Position[] Positions{ get; set; }
 
         /// <summary>
         /// <p>命中图片框位置</p>
         /// </summary>
-        [JsonProperty("Rect")]
+        [Newtonsoft.Json.JsonProperty("Rect")]
         public Rect Rect{ get; set; }
 
         /// <summary>
         /// <p>命中音时间位置</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public Duration Duration{ get; set; }
 
         /// <summary>
         /// <p>分数</p>
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
 

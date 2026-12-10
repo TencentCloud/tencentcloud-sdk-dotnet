@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackingIndexMetaField : AbstractModel
+    public class BackingIndexMetaField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>后备索引名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// <p>后备索引状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexStatus")]
+        [Newtonsoft.Json.JsonProperty("IndexStatus")]
         public string IndexStatus{ get; set; }
 
         /// <summary>
         /// <p>后备索引存储大小</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexStorage")]
+        [Newtonsoft.Json.JsonProperty("IndexStorage")]
         public long? IndexStorage{ get; set; }
 
         /// <summary>
         /// <p>后备索引当前生命周期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexPhrase")]
+        [Newtonsoft.Json.JsonProperty("IndexPhrase")]
         public string IndexPhrase{ get; set; }
 
         /// <summary>
         /// <p>后备索引创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexCreateTime")]
+        [Newtonsoft.Json.JsonProperty("IndexCreateTime")]
         public string IndexCreateTime{ get; set; }
 
         /// <summary>
         /// <p>索引Uuid</p>
         /// </summary>
-        [JsonProperty("IndexUuid")]
+        [Newtonsoft.Json.JsonProperty("IndexUuid")]
         public string IndexUuid{ get; set; }
 
 

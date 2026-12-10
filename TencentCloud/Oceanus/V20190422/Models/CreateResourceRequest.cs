@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateResourceRequest : AbstractModel
+    public class CreateResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 资源位置
+        /// <p>资源位置</p>
         /// </summary>
-        [JsonProperty("ResourceLoc")]
+        [Newtonsoft.Json.JsonProperty("ResourceLoc")]
         public ResourceLoc ResourceLoc{ get; set; }
 
         /// <summary>
-        /// 资源类型。目前只支持 JAR，取值为 1
+        /// <p>资源类型。目前只支持 JAR，取值为 1</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public long? ResourceType{ get; set; }
 
         /// <summary>
-        /// 资源描述
+        /// <p>资源描述</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// 资源名称
+        /// <p>资源名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 资源版本描述
+        /// <p>资源版本描述</p>
         /// </summary>
-        [JsonProperty("ResourceConfigRemark")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfigRemark")]
         public string ResourceConfigRemark{ get; set; }
 
         /// <summary>
-        /// 目录ID
+        /// <p>目录ID</p>
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
-        /// 工作空间 SerialId
+        /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
 

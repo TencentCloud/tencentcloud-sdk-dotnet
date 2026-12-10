@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigFileGroup : AbstractModel
+    public class ConfigFileGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置文件组id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 配置文件组名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 创建者
         /// </summary>
-        [JsonProperty("CreateBy")]
+        [Newtonsoft.Json.JsonProperty("CreateBy")]
         public string CreateBy{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 修改者
         /// </summary>
-        [JsonProperty("ModifyBy")]
+        [Newtonsoft.Json.JsonProperty("ModifyBy")]
         public string ModifyBy{ get; set; }
 
         /// <summary>
         /// 文件数
         /// </summary>
-        [JsonProperty("FileCount")]
+        [Newtonsoft.Json.JsonProperty("FileCount")]
         public ulong? FileCount{ get; set; }
 
         /// <summary>
         /// 关联用户，link_users
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// 组id，link_groups
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
         /// remove_link_users
         /// </summary>
-        [JsonProperty("RemoveUserIds")]
+        [Newtonsoft.Json.JsonProperty("RemoveUserIds")]
         public string[] RemoveUserIds{ get; set; }
 
         /// <summary>
         /// remove_link_groups
         /// </summary>
-        [JsonProperty("RemoveGroupIds")]
+        [Newtonsoft.Json.JsonProperty("RemoveGroupIds")]
         public string[] RemoveGroupIds{ get; set; }
 
         /// <summary>
         /// 是否可编辑
         /// </summary>
-        [JsonProperty("Editable")]
+        [Newtonsoft.Json.JsonProperty("Editable")]
         public bool? Editable{ get; set; }
 
         /// <summary>
         /// 归属者
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// 部门
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public string Department{ get; set; }
 
         /// <summary>
         /// 业务
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 配置文件组标签
         /// </summary>
-        [JsonProperty("ConfigFileGroupTags")]
+        [Newtonsoft.Json.JsonProperty("ConfigFileGroupTags")]
         public ConfigFileGroupTag[] ConfigFileGroupTags{ get; set; }
 
 

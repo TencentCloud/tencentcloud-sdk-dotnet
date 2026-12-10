@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceTextParam : AbstractModel
+    public class InstanceTextParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>参数名称。</p>
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// <p>参数类型。例如：text。</p>
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public string ValueType{ get; set; }
 
         /// <summary>
         /// <p>参数修改后是否需要重启。</p><ul><li>true：需要。</li><li>false：不需要。</li></ul>
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public string NeedRestart{ get; set; }
 
         /// <summary>
         /// <p>参数默认值。</p>
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// <p>参数当前运行值。</p>
         /// </summary>
-        [JsonProperty("CurrentValue")]
+        [Newtonsoft.Json.JsonProperty("CurrentValue")]
         public string CurrentValue{ get; set; }
 
         /// <summary>
         /// <p>参数说明。</p>
         /// </summary>
-        [JsonProperty("Tips")]
+        [Newtonsoft.Json.JsonProperty("Tips")]
         public string Tips{ get; set; }
 
         /// <summary>
         /// <p>参数可取值。</p>
         /// </summary>
-        [JsonProperty("TextValue")]
+        [Newtonsoft.Json.JsonProperty("TextValue")]
         public string[] TextValue{ get; set; }
 
         /// <summary>
         /// <p>参数修改状态。</p><ul><li>1: 修改中。</li><li>2：修改完成。</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>参数类型</p><p>枚举值：</p><ul><li>redis： cache节点支持的参数</li><li>redis-interface： 代理proxy支持的参数</li><li>tendis： tendis支持的参数</li></ul>
         /// </summary>
-        [JsonProperty("ParamType")]
+        [Newtonsoft.Json.JsonProperty("ParamType")]
         public string ParamType{ get; set; }
 
         /// <summary>
         /// <p>当前实例是否支持该特性</p>
         /// </summary>
-        [JsonProperty("FeatureSupported")]
+        [Newtonsoft.Json.JsonProperty("FeatureSupported")]
         public bool? FeatureSupported{ get; set; }
 
         /// <summary>
         /// <p>新特性上线日期</p><p>参数格式：时间格式YYYY-MM-DD</p>
         /// </summary>
-        [JsonProperty("NewFeatureOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("NewFeatureOnlineTime")]
         public string NewFeatureOnlineTime{ get; set; }
 
         /// <summary>
         /// <p>正则校验规则</p>
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
         /// <summary>
         /// <p>输入格式描述</p>
         /// </summary>
-        [JsonProperty("InputDescription")]
+        [Newtonsoft.Json.JsonProperty("InputDescription")]
         public string InputDescription{ get; set; }
 
 

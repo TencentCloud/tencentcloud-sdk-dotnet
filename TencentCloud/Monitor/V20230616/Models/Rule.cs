@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Rule : AbstractModel
+    public class Rule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则Id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 对外namespace
         /// </summary>
-        [JsonProperty("ExtNamespace")]
+        [Newtonsoft.Json.JsonProperty("ExtNamespace")]
         public string ExtNamespace{ get; set; }
 
         /// <summary>
         /// 对外指标列表
         /// </summary>
-        [JsonProperty("ExtMetric")]
+        [Newtonsoft.Json.JsonProperty("ExtMetric")]
         public ExtMetric[] ExtMetric{ get; set; }
 
         /// <summary>
         /// 输出信息
         /// </summary>
-        [JsonProperty("Producer")]
+        [Newtonsoft.Json.JsonProperty("Producer")]
         public Producer Producer{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// 规则触发状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 指标粒度周期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long?[] Period{ get; set; }
 
         /// <summary>
         /// 转发过滤条件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DispenseConditions")]
+        [Newtonsoft.Json.JsonProperty("DispenseConditions")]
         public DispenseCondition[] DispenseConditions{ get; set; }
 
         /// <summary>
         /// 转发地域列表
         /// </summary>
-        [JsonProperty("DispenseRegions")]
+        [Newtonsoft.Json.JsonProperty("DispenseRegions")]
         public string[] DispenseRegions{ get; set; }
 
 

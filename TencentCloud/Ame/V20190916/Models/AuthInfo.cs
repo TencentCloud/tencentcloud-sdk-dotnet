@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthInfo : AbstractModel
+    public class AuthInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主体名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubjectName")]
+        [Newtonsoft.Json.JsonProperty("SubjectName")]
         public string SubjectName{ get; set; }
 
         /// <summary>
         /// 项目名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 应用场景
         /// </summary>
-        [JsonProperty("AppScene")]
+        [Newtonsoft.Json.JsonProperty("AppScene")]
         public long? AppScene{ get; set; }
 
         /// <summary>
         /// 应用地域
         /// </summary>
-        [JsonProperty("AppRegion")]
+        [Newtonsoft.Json.JsonProperty("AppRegion")]
         public long? AppRegion{ get; set; }
 
         /// <summary>
         /// 授权时间
         /// </summary>
-        [JsonProperty("AuthPeriod")]
+        [Newtonsoft.Json.JsonProperty("AuthPeriod")]
         public long? AuthPeriod{ get; set; }
 
         /// <summary>
         /// 是否可商业化
         /// </summary>
-        [JsonProperty("Commercialization")]
+        [Newtonsoft.Json.JsonProperty("Commercialization")]
         public long? Commercialization{ get; set; }
 
         /// <summary>
         /// 是否可跨平台
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public long? Platform{ get; set; }
 
         /// <summary>
         /// 加密后Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

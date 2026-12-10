@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnitRuleTag : AbstractModel
+    public class UnitRuleTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签类型 : U(用户标签)/S(系统标签)
         /// </summary>
-        [JsonProperty("TagType")]
+        [Newtonsoft.Json.JsonProperty("TagType")]
         public string TagType{ get; set; }
 
         /// <summary>
         /// 标签名
         /// </summary>
-        [JsonProperty("TagField")]
+        [Newtonsoft.Json.JsonProperty("TagField")]
         public string TagField{ get; set; }
 
         /// <summary>
         /// 操作符:IN/NOT_IN/EQUAL/NOT_EQUAL/REGEX
         /// </summary>
-        [JsonProperty("TagOperator")]
+        [Newtonsoft.Json.JsonProperty("TagOperator")]
         public string TagOperator{ get; set; }
 
         /// <summary>
         /// 标签值
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// 单元化规则项ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnitRuleItemId")]
+        [Newtonsoft.Json.JsonProperty("UnitRuleItemId")]
         public string UnitRuleItemId{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

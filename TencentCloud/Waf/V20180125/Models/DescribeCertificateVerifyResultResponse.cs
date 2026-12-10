@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertificateVerifyResultResponse : AbstractModel
+    public class DescribeCertificateVerifyResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,19 +29,19 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 311：证书过期
         /// 312：证书即将过期
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 错误详情
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string[] Detail{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("NotAfter")]
+        [Newtonsoft.Json.JsonProperty("NotAfter")]
         public string NotAfter{ get; set; }
 
         /// <summary>
@@ -51,13 +49,13 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0：未变化
         /// 1：有变化
         /// </summary>
-        [JsonProperty("Changed")]
+        [Newtonsoft.Json.JsonProperty("Changed")]
         public long? Changed{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

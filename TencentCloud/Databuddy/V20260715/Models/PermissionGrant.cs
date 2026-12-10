@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PermissionGrant : AbstractModel
+    public class PermissionGrant : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户UIN或用户组ID
         /// </summary>
-        [JsonProperty("PrincipalUin")]
+        [Newtonsoft.Json.JsonProperty("PrincipalUin")]
         public string PrincipalUin{ get; set; }
 
         /// <summary>
         /// 参考 web_standard_enum.proto -> PrincipalType（User / Group / Owner）
         /// </summary>
-        [JsonProperty("PrincipalType")]
+        [Newtonsoft.Json.JsonProperty("PrincipalType")]
         public string PrincipalType{ get; set; }
 
         /// <summary>
         /// 用户名或用户组名
         /// </summary>
-        [JsonProperty("PrincipalName")]
+        [Newtonsoft.Json.JsonProperty("PrincipalName")]
         public string PrincipalName{ get; set; }
 
         /// <summary>
         /// 参考 web_standard_enum.proto -> PermissionType（MANAGE / EDIT / RUN / VIEW / USE）
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public string Permission{ get; set; }
 
         /// <summary>
         /// 是否继承自父级
         /// </summary>
-        [JsonProperty("IsInherit")]
+        [Newtonsoft.Json.JsonProperty("IsInherit")]
         public bool? IsInherit{ get; set; }
 
         /// <summary>
         /// 是否是实体拥有者
         /// </summary>
-        [JsonProperty("IsOwner")]
+        [Newtonsoft.Json.JsonProperty("IsOwner")]
         public bool? IsOwner{ get; set; }
 
         /// <summary>
         /// 是否是系统管理员
         /// </summary>
-        [JsonProperty("IsAdmin")]
+        [Newtonsoft.Json.JsonProperty("IsAdmin")]
         public bool? IsAdmin{ get; set; }
 
 

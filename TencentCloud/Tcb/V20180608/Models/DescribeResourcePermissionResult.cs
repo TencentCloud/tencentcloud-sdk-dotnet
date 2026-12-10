@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourcePermissionResult : AbstractModel
+    public class DescribeResourcePermissionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询到的资源总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 资源权限列表
         /// </summary>
-        [JsonProperty("PermissionList")]
+        [Newtonsoft.Json.JsonProperty("PermissionList")]
         public ResourcePermission[] PermissionList{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterNodesRequest : AbstractModel
+    public class DescribeClusterNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例ID,实例ID形如: emr-xxxxxxxx
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -43,50 +41,50 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>renew：表示获取所有待续费的节点信息，包括cdb信息，自动续费节点不会返回。</li>
         /// 注意：现在只支持以上取值，输入其他值会导致错误。
         /// </summary>
-        [JsonProperty("NodeFlag")]
+        [Newtonsoft.Json.JsonProperty("NodeFlag")]
         public string NodeFlag{ get; set; }
 
         /// <summary>
         /// 导出全部节点信息csv时是否携带cdb信息
         /// </summary>
-        [JsonProperty("ExportDb")]
+        [Newtonsoft.Json.JsonProperty("ExportDb")]
         public bool? ExportDb{ get; set; }
 
         /// <summary>
         /// 页编号，默认值为0，表示第一页。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 每页返回数量，默认值为100，最大值为100。
         /// 如果offset和limit都不填，或者都填0，则返回全部数据
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 资源类型:支持all/host/pod，默认为all
         /// </summary>
-        [JsonProperty("HardwareResourceType")]
+        [Newtonsoft.Json.JsonProperty("HardwareResourceType")]
         public string HardwareResourceType{ get; set; }
 
         /// <summary>
         /// 支持搜索的字段
         /// </summary>
-        [JsonProperty("SearchFields")]
+        [Newtonsoft.Json.JsonProperty("SearchFields")]
         public SearchItem[] SearchFields{ get; set; }
 
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 是否升序，1:升序，0:降序
         /// </summary>
-        [JsonProperty("Asc")]
+        [Newtonsoft.Json.JsonProperty("Asc")]
         public long? Asc{ get; set; }
 
 

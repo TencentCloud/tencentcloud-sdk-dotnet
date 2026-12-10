@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSuspiciousAssetRequest : AbstractModel
+    public class CreateSuspiciousAssetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业Id
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public long? CustomerId{ get; set; }
 
         /// <summary>
         /// Url
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 子公司
         /// </summary>
-        [JsonProperty("EnterpriseUid")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseUid")]
         public string EnterpriseUid{ get; set; }
 
         /// <summary>
         /// 标题
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
         /// <summary>
         /// 所属者
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// 来源类型
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// 来源值
         /// </summary>
-        [JsonProperty("SourceValue")]
+        [Newtonsoft.Json.JsonProperty("SourceValue")]
         public string SourceValue{ get; set; }
 
         /// <summary>
         /// 是否信任
         /// </summary>
-        [JsonProperty("Trusted")]
+        [Newtonsoft.Json.JsonProperty("Trusted")]
         public bool? Trusted{ get; set; }
 
 

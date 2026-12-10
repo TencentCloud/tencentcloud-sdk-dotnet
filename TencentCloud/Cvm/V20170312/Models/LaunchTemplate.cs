@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LaunchTemplate : AbstractModel
+    public class LaunchTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例启动模板ID，通过该参数可使用实例模板中的预设参数创建实例。
         /// </summary>
-        [JsonProperty("LaunchTemplateId")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateId")]
         public string LaunchTemplateId{ get; set; }
 
         /// <summary>
         /// 实例启动模板版本号，若给定，新实例启动模板将基于给定的版本号创建
         /// </summary>
-        [JsonProperty("LaunchTemplateVersion")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateVersion")]
         public ulong? LaunchTemplateVersion{ get; set; }
 
 

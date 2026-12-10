@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPackageDomainRequest : AbstractModel
+    public class ModifyPackageDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作类型：change: 套餐换域名；unbind: 解绑套餐域名；bind: 套餐绑定域名。
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 域名ID。Operation为change时必传，代表更换前的域名。
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public ulong? DomainId{ get; set; }
 
         /// <summary>
         /// 域名ID。Operation为change或bind时必传，代表更换后或要绑定的域名。
         /// </summary>
-        [JsonProperty("NewDomainId")]
+        [Newtonsoft.Json.JsonProperty("NewDomainId")]
         public ulong? NewDomainId{ get; set; }
 
         /// <summary>
         /// 套餐资源ID。Operation为bind或unbind时必传，代表将要操作的套餐资源。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

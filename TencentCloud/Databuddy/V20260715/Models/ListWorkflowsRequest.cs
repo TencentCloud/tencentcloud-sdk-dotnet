@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListWorkflowsRequest : AbstractModel
+    public class ListWorkflowsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID，可通过 ListWorkspaces 获取。必填</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>分页页码，从 1 开始。非必填，默认 1</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页大小。非必填，默认 10，取值范围 [10, 200]</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>工作流名称关键字，对 WorkflowName 做模糊匹配。非必填，单值</p>
         /// </summary>
-        [JsonProperty("WorkflowNameKeyword")]
+        [Newtonsoft.Json.JsonProperty("WorkflowNameKeyword")]
         public string WorkflowNameKeyword{ get; set; }
 
         /// <summary>
         /// <p>工作流名称，精确匹配。非必填，多选（多个值之间为 OR 关系）</p>
         /// </summary>
-        [JsonProperty("WorkflowNames")]
+        [Newtonsoft.Json.JsonProperty("WorkflowNames")]
         public string[] WorkflowNames{ get; set; }
 
         /// <summary>
         /// <p>工作流ID，精确匹配。非必填，多选（多个值之间为 OR 关系）</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1835/138002">ListWorkflows</a> 返回值 <code>Data</code></p>
         /// </summary>
-        [JsonProperty("WorkflowIds")]
+        [Newtonsoft.Json.JsonProperty("WorkflowIds")]
         public string[] WorkflowIds{ get; set; }
 
         /// <summary>
         /// <p>工作流运行人UIN，精确匹配。非必填，多选（多个值之间为 OR 关系）</p>
         /// </summary>
-        [JsonProperty("RunUserUins")]
+        [Newtonsoft.Json.JsonProperty("RunUserUins")]
         public string[] RunUserUins{ get; set; }
 
         /// <summary>
         /// <p>标签名称ID，精确匹配，可通过标签相关接口获取。非必填，多选（多个值之间为 OR 关系）</p>
         /// </summary>
-        [JsonProperty("LabelKeyIds")]
+        [Newtonsoft.Json.JsonProperty("LabelKeyIds")]
         public string[] LabelKeyIds{ get; set; }
 
         /// <summary>
         /// <p>标签值ID，精确匹配，可通过标签相关接口获取。非必填，多选（多个值之间为 OR 关系）</p>
         /// </summary>
-        [JsonProperty("LabelValueIds")]
+        [Newtonsoft.Json.JsonProperty("LabelValueIds")]
         public string[] LabelValueIds{ get; set; }
 
         /// <summary>
         /// <p>快速筛选类型。非必填，单值，当前仅支持 MY_FAVORITE（我收藏的）</p>
         /// </summary>
-        [JsonProperty("QuickSelectionType")]
+        [Newtonsoft.Json.JsonProperty("QuickSelectionType")]
         public string QuickSelectionType{ get; set; }
 
         /// <summary>
         /// <p>排序条件，多个之间按数组顺序表示优先级。非必填。可排序字段白名单：CreateTime</p>
         /// </summary>
-        [JsonProperty("OrderBys")]
+        [Newtonsoft.Json.JsonProperty("OrderBys")]
         public OrderBy[] OrderBys{ get; set; }
 
 

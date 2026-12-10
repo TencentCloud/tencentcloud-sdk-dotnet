@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSkillRequest : AbstractModel
+    public class CreateSkillRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Skill 创建方式，必填；仅允许</p><p>枚举值：</p><ul><li>1： FILE_UPLOAD（文件上传）</li><li>3： AIGC（AIGC生成）</li></ul>
         /// </summary>
-        [JsonProperty("CreateType")]
+        [Newtonsoft.Json.JsonProperty("CreateType")]
         public long? CreateType{ get; set; }
 
         /// <summary>
         /// <p>skill包文件地址（zip）；FILE_UPLOAD / AIGC 均必填</p>
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// <p>空间ID</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>skill展示描述</p>
         /// </summary>
-        [JsonProperty("DisplayDescription")]
+        [Newtonsoft.Json.JsonProperty("DisplayDescription")]
         public string DisplayDescription{ get; set; }
 
         /// <summary>
         /// <p>skill展示名称</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>图标地址</p>
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// <p>skill业务唯一标识名（同企业下唯一）；未传时从skill包解析</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>版本号</p>
         /// </summary>
-        [JsonProperty("SkillVersion")]
+        [Newtonsoft.Json.JsonProperty("SkillVersion")]
         public string SkillVersion{ get; set; }
 
         /// <summary>
         /// <p>版本变更说明</p>
         /// </summary>
-        [JsonProperty("UpdateDescription")]
+        [Newtonsoft.Json.JsonProperty("UpdateDescription")]
         public string UpdateDescription{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogResult : AbstractModel
+    public class LogResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据库ID</p>
         /// </summary>
-        [JsonProperty("DBId")]
+        [Newtonsoft.Json.JsonProperty("DBId")]
         public long? DBId{ get; set; }
 
         /// <summary>
         /// <p>命令延迟（毫秒）</p>
         /// </summary>
-        [JsonProperty("CommandLatency")]
+        [Newtonsoft.Json.JsonProperty("CommandLatency")]
         public long? CommandLatency{ get; set; }
 
         /// <summary>
         /// <p>创建时间（格式：2006-01-02 15:04:05.000）</p>
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// <p>客户端地址</p>
         /// </summary>
-        [JsonProperty("ClientAddr")]
+        [Newtonsoft.Json.JsonProperty("ClientAddr")]
         public string ClientAddr{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>命令类型</p>
         /// </summary>
-        [JsonProperty("CommandType")]
+        [Newtonsoft.Json.JsonProperty("CommandType")]
         public string CommandType{ get; set; }
 
         /// <summary>
         /// <p>缓存代码，后端redis节点</p>
         /// </summary>
-        [JsonProperty("CacheCode")]
+        [Newtonsoft.Json.JsonProperty("CacheCode")]
         public string CacheCode{ get; set; }
 
         /// <summary>
         /// <p>命令详情</p>
         /// </summary>
-        [JsonProperty("CommandDetail")]
+        [Newtonsoft.Json.JsonProperty("CommandDetail")]
         public string CommandDetail{ get; set; }
 
         /// <summary>
         /// <p>错误信息</p>
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// <p>proxy的节点ID</p>
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public string Node{ get; set; }
 
 

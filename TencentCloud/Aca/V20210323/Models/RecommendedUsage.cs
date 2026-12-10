@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecommendedUsage : AbstractModel
+    public class RecommendedUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 给药途径
         /// </summary>
-        [JsonProperty("UsageRoute")]
+        [Newtonsoft.Json.JsonProperty("UsageRoute")]
         public string UsageRoute{ get; set; }
 
         /// <summary>
         /// 给药频率 格式为“最小频次,最大频次,频次单位,频次周期”，如"1,2,次,2"， 表示2天内最少给药1次，最大给药2次。
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public string Frequency{ get; set; }
 
         /// <summary>
         /// 给药剂量 格式为"最小剂量,最大剂量,剂量单位"，如"10,10,ml"，<br>表示每次最大给药量为10ml，最小给药量为10ml。
         /// </summary>
-        [JsonProperty("SingleDose")]
+        [Newtonsoft.Json.JsonProperty("SingleDose")]
         public string SingleDose{ get; set; }
 
 

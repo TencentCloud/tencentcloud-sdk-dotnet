@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ig.V20210518.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthFollowUpQuestion : AbstractModel
+    public class HealthFollowUpQuestion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>追问类型</p>
         /// </summary>
-        [JsonProperty("PromptType")]
+        [Newtonsoft.Json.JsonProperty("PromptType")]
         public string PromptType{ get; set; }
 
         /// <summary>
         /// <p>追问选项列表</p>
         /// </summary>
-        [JsonProperty("Choices")]
+        [Newtonsoft.Json.JsonProperty("Choices")]
         public string[] Choices{ get; set; }
 
         /// <summary>
         /// <p>追问题型，单选或多选</p>
         /// </summary>
-        [JsonProperty("QuestionType")]
+        [Newtonsoft.Json.JsonProperty("QuestionType")]
         public string QuestionType{ get; set; }
 
         /// <summary>
         /// <p>追问特殊类型，如部位题、时间题</p>
         /// </summary>
-        [JsonProperty("SpecialType")]
+        [Newtonsoft.Json.JsonProperty("SpecialType")]
         public string SpecialType{ get; set; }
 
         /// <summary>
         /// <p>追问问题内容</p>
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
 

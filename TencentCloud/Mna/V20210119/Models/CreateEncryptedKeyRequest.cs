@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEncryptedKeyRequest : AbstractModel
+    public class CreateEncryptedKeyRequest : TencentCloud.Common.AbstractModel
     {
         
 

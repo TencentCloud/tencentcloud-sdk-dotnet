@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskDetailResponse : AbstractModel
+    public class DescribeTaskDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务信息，不包含任务结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskInfo")]
         public TaskInfo TaskInfo{ get; set; }
 
         /// <summary>
         /// 视频任务结果数据，只在视频任务结束时返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskData")]
+        [Newtonsoft.Json.JsonProperty("TaskData")]
         public Data TaskData{ get; set; }
 
         /// <summary>
         /// 图片任务结果数据，只在图片任务结束时返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageTaskData")]
+        [Newtonsoft.Json.JsonProperty("ImageTaskData")]
         public ImageData ImageTaskData{ get; set; }
 
         /// <summary>
         /// 音频任务结果数据，只在音频任务结束时返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioTaskData")]
+        [Newtonsoft.Json.JsonProperty("AudioTaskData")]
         public AudioData AudioTaskData{ get; set; }
 
         /// <summary>
         /// 文本任务结果数据，只在文本任务结束时返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextTaskData")]
+        [Newtonsoft.Json.JsonProperty("TextTaskData")]
         public TextData TextTaskData{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

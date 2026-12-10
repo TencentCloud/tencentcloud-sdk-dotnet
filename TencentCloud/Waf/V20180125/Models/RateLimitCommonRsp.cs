@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateLimitCommonRsp : AbstractModel
+    public class RateLimitCommonRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 响应码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public ulong? Code{ get; set; }
 
         /// <summary>
         /// 提示信息
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public string Info{ get; set; }
 
 

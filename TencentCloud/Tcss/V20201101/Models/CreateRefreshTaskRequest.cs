@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRefreshTaskRequest : AbstractModel
+    public class CreateRefreshTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定集群列表,若为空则标识同步所有集群
         /// </summary>
-        [JsonProperty("ClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("ClusterIDs")]
         public string[] ClusterIDs{ get; set; }
 
         /// <summary>
         /// 是否只同步列表
         /// </summary>
-        [JsonProperty("IsSyncListOnly")]
+        [Newtonsoft.Json.JsonProperty("IsSyncListOnly")]
         public bool? IsSyncListOnly{ get; set; }
 
 

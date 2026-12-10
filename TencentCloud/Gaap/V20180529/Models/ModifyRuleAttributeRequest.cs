@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRuleAttributeRequest : AbstractModel
+    public class ModifyRuleAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 转发规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 监听器源站访问策略，其中：rr表示轮询；wrr表示加权轮询；lc表示最小连接数；lrtt表示最小时延。
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
@@ -47,51 +45,51 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1，开启；
         /// 0，关闭。
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public ulong? HealthCheck{ get; set; }
 
         /// <summary>
         /// 健康检查配置参数
         /// </summary>
-        [JsonProperty("CheckParams")]
+        [Newtonsoft.Json.JsonProperty("CheckParams")]
         public RuleCheckParams CheckParams{ get; set; }
 
         /// <summary>
         /// 转发规则路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 加速通道转发到源站的协议类型，支持：default, HTTP和HTTPS。
         /// 当ForwardProtocol=default时，表示使用对应监听器的ForwardProtocol。
         /// </summary>
-        [JsonProperty("ForwardProtocol")]
+        [Newtonsoft.Json.JsonProperty("ForwardProtocol")]
         public string ForwardProtocol{ get; set; }
 
         /// <summary>
         /// 回源Host。加速通道转发到源站的请求中携带的host。
         /// 当ForwardHost=default时，使用规则的域名，其他情况为该字段所设置的值。
         /// </summary>
-        [JsonProperty("ForwardHost")]
+        [Newtonsoft.Json.JsonProperty("ForwardHost")]
         public string ForwardHost{ get; set; }
 
         /// <summary>
         /// 服务器名称指示（ServerNameIndication，简称SNI）开关。ON表示开启，OFF表示关闭。
         /// </summary>
-        [JsonProperty("ServerNameIndicationSwitch")]
+        [Newtonsoft.Json.JsonProperty("ServerNameIndicationSwitch")]
         public string ServerNameIndicationSwitch{ get; set; }
 
         /// <summary>
         /// 服务器名称指示（ServerNameIndication，简称SNI），当SNI开关打开时，该字段必填。
         /// </summary>
-        [JsonProperty("ServerNameIndication")]
+        [Newtonsoft.Json.JsonProperty("ServerNameIndication")]
         public string ServerNameIndication{ get; set; }
 
         /// <summary>
         /// HTTP强制跳转HTTPS。输入当前规则对应的域名与地址。
         /// </summary>
-        [JsonProperty("ForcedRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForcedRedirect")]
         public string ForcedRedirect{ get; set; }
 
 

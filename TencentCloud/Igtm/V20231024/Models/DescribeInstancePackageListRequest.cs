@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancePackageListRequest : AbstractModel
+    public class DescribeInstancePackageListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// InstanceId实例Id，InstanceName实例名称，ResourceId套餐Id，PackageType套餐类型 
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ResourceFilter[] Filters{ get; set; }
 
         /// <summary>
         /// 是否使用：0未使用1已使用
         /// </summary>
-        [JsonProperty("IsUsed")]
+        [Newtonsoft.Json.JsonProperty("IsUsed")]
         public ulong? IsUsed{ get; set; }
 
 

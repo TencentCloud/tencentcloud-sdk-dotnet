@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWarningSettingRequest : AbstractModel
+    public class ModifyWarningSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 修改告警设置的内容
         /// </summary>
-        [JsonProperty("WarningObjects")]
+        [Newtonsoft.Json.JsonProperty("WarningObjects")]
         public WarningObject[] WarningObjects{ get; set; }
 
 

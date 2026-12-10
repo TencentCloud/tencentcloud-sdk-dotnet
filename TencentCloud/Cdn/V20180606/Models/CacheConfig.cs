@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheConfig : AbstractModel
+    public class CacheConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// off：关闭
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeuristicCacheTimeSwitch")]
+        [Newtonsoft.Json.JsonProperty("HeuristicCacheTimeSwitch")]
         public string HeuristicCacheTimeSwitch{ get; set; }
 
         /// <summary>
         /// 单位 秒.
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeuristicCacheTime")]
+        [Newtonsoft.Json.JsonProperty("HeuristicCacheTime")]
         public long? HeuristicCacheTime{ get; set; }
 
 

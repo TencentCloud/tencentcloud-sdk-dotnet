@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateJdkRequest : AbstractModel
+    public class UpdateJdkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Jdk类型，支持kona和oracle
         /// </summary>
-        [JsonProperty("Jdk")]
+        [Newtonsoft.Json.JsonProperty("Jdk")]
         public string Jdk{ get; set; }
 
         /// <summary>
         /// Gc类型，支持g1和cms
         /// </summary>
-        [JsonProperty("Gc")]
+        [Newtonsoft.Json.JsonProperty("Gc")]
         public string Gc{ get; set; }
 
         /// <summary>
         /// 是否强制重启
         /// </summary>
-        [JsonProperty("ForceRestart")]
+        [Newtonsoft.Json.JsonProperty("ForceRestart")]
         public bool? ForceRestart{ get; set; }
 
 

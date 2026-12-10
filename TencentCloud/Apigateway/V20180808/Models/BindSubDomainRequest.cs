@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindSubDomainRequest : AbstractModel
+    public class BindSubDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务唯一 ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 待绑定的自定义的域名。
         /// </summary>
-        [JsonProperty("SubDomain")]
+        [Newtonsoft.Json.JsonProperty("SubDomain")]
         public string SubDomain{ get; set; }
 
         /// <summary>
         /// 服务支持协议，可选值为http、https、http&https。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 网络类型，可选值为OUTER、INNER。
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// 是否使用默认路径映射，默认为 true。为 false 时，表示自定义路径映射，此时 PathMappingSet 必填。
         /// </summary>
-        [JsonProperty("IsDefaultMapping")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultMapping")]
         public bool? IsDefaultMapping{ get; set; }
 
         /// <summary>
         /// 默认域名。
         /// </summary>
-        [JsonProperty("NetSubDomain")]
+        [Newtonsoft.Json.JsonProperty("NetSubDomain")]
         public string NetSubDomain{ get; set; }
 
         /// <summary>
         /// 待绑定自定义域名的证书唯一 ID。针对Protocol 为https或http&https可以选择上传。
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// 自定义域名路径映射，最多输入三个Environment，并且只能分别取值“test”、 ”prepub“、”release“。
         /// </summary>
-        [JsonProperty("PathMappingSet")]
+        [Newtonsoft.Json.JsonProperty("PathMappingSet")]
         public PathMapping[] PathMappingSet{ get; set; }
 
         /// <summary>
         /// 是否将HTTP请求强制跳转 HTTPS，默认为false。参数为 true时，API网关会将所有使用该自定义域名的 HTTP 协议的请求重定向至 HTTPS 协议进行转发。
         /// </summary>
-        [JsonProperty("IsForcedHttps")]
+        [Newtonsoft.Json.JsonProperty("IsForcedHttps")]
         public bool? IsForcedHttps{ get; set; }
 
 

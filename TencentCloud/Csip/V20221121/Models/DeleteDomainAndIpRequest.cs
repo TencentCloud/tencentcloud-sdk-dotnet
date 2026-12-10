@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDomainAndIpRequest : AbstractModel
+    public class DeleteDomainAndIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// 资产
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public PublicIpDomainListKey[] Content{ get; set; }
 
         /// <summary>
         /// 是否保留路径配置，1：保留，其他：不保留，默认不传为不保留
         /// </summary>
-        [JsonProperty("RetainPath")]
+        [Newtonsoft.Json.JsonProperty("RetainPath")]
         public long? RetainPath{ get; set; }
 
         /// <summary>
         /// 以后是否忽略该资产，，1：忽略，其他：不忽略，默认不传为忽略
         /// </summary>
-        [JsonProperty("IgnoreAsset")]
+        [Newtonsoft.Json.JsonProperty("IgnoreAsset")]
         public long? IgnoreAsset{ get; set; }
 
         /// <summary>
         /// 资产标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public AssetTag[] Tags{ get; set; }
 
         /// <summary>
         /// 删除类型，取值： ALL， 删除全部，将直接忽略Content的内容；                                           其他值 ,非全部，则Centent必填，  默认为其他值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

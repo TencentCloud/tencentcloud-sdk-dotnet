@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongTarget : AbstractModel
+    public class KongTarget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Host</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>端口</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>权重</p>
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>CVM实例ID</p>
         /// </summary>
-        [JsonProperty("CvmInstanceId")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceId")]
         public string CvmInstanceId{ get; set; }
 
         /// <summary>
         /// <p>CVM实例名称</p>
         /// </summary>
-        [JsonProperty("CvmInstanceName")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceName")]
         public string CvmInstanceName{ get; set; }
 
         /// <summary>
         /// <p>健康状态</p>
         /// </summary>
-        [JsonProperty("Health")]
+        [Newtonsoft.Json.JsonProperty("Health")]
         public string Health{ get; set; }
 
         /// <summary>
         /// <p>Target ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>Target的来源</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>target标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FrameTagRec : AbstractModel
+    public class FrameTagRec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// "Common": 通用类型
         /// "Game":游戏类型
         /// </summary>
-        [JsonProperty("TagType")]
+        [Newtonsoft.Json.JsonProperty("TagType")]
         public string TagType{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// "PUBG_AnchorViews":和平精英主播视角
         /// "PUBG_GameViews":和平精英比赛视角
         /// </summary>
-        [JsonProperty("GameExtendType")]
+        [Newtonsoft.Json.JsonProperty("GameExtendType")]
         public string GameExtendType{ get; set; }
 
 

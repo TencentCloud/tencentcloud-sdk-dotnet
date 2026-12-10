@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCosRiskScanTaskRequest : AbstractModel
+    public class DescribeCosRiskScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要查看的存储桶详情
         /// </summary>
-        [JsonProperty("BucketInfoSet")]
+        [Newtonsoft.Json.JsonProperty("BucketInfoSet")]
         public CosBucketInfo[] BucketInfoSet{ get; set; }
 
 

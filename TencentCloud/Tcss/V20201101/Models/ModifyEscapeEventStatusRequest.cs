@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEscapeEventStatusRequest : AbstractModel
+    public class ModifyEscapeEventStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 处理事件ids
         /// </summary>
-        [JsonProperty("EventIdSet")]
+        [Newtonsoft.Json.JsonProperty("EventIdSet")]
         public string[] EventIdSet{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// EVENT_DELETE：已删除
         /// EVENT_ADD_WHITE：加白
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 加白镜像ID数组
         /// </summary>
-        [JsonProperty("ImageIDs")]
+        [Newtonsoft.Json.JsonProperty("ImageIDs")]
         public string[] ImageIDs{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         ///    PRIVILEGE_CONTAINER_START：特权容器
         ///    PRIVILEGE：程序提权逃逸
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string[] EventType{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkClusterPodInfo : AbstractModel
+    public class NetworkClusterPodInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// pod名字
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// pod空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// pod标签
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string Labels{ get; set; }
 
         /// <summary>
         /// pod类型
         /// </summary>
-        [JsonProperty("WorkloadKind")]
+        [Newtonsoft.Json.JsonProperty("WorkloadKind")]
         public string WorkloadKind{ get; set; }
 
 

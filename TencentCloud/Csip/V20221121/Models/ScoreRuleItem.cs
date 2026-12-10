@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScoreRuleItem : AbstractModel
+    public class ScoreRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则类型<br>枚举值：<br>dimension：维度级规则<br>category：子项级规则<br>severity：等级级规则</p>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// <p>维度ID</p>
         /// </summary>
-        [JsonProperty("DimensionId")]
+        [Newtonsoft.Json.JsonProperty("DimensionId")]
         public string DimensionId{ get; set; }
 
         /// <summary>
         /// <p>维度名称</p>
         /// </summary>
-        [JsonProperty("DimensionName")]
+        [Newtonsoft.Json.JsonProperty("DimensionName")]
         public string DimensionName{ get; set; }
 
         /// <summary>
         /// <p>子项ID</p>
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// <p>子项扣分规则说明</p>
         /// </summary>
-        [JsonProperty("CategoryDesc")]
+        [Newtonsoft.Json.JsonProperty("CategoryDesc")]
         public string CategoryDesc{ get; set; }
 
         /// <summary>
         /// <p>子项名称</p>
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// <p>等级<br>枚举值：<br>critical：严重<br>high：高危<br>medium：中危<br>low：低危</p>
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
         /// <summary>
         /// <p>扣分上限</p>
         /// </summary>
-        [JsonProperty("MaxDeductScore")]
+        [Newtonsoft.Json.JsonProperty("MaxDeductScore")]
         public long? MaxDeductScore{ get; set; }
 
         /// <summary>
         /// <p>单次扣分</p>
         /// </summary>
-        [JsonProperty("DeductPerItem")]
+        [Newtonsoft.Json.JsonProperty("DeductPerItem")]
         public long? DeductPerItem{ get; set; }
 
         /// <summary>
         /// <p>单项扣分是否不可编辑（防护配置维度子项为 true）</p>
         /// </summary>
-        [JsonProperty("DeductPerItemDisabled")]
+        [Newtonsoft.Json.JsonProperty("DeductPerItemDisabled")]
         public bool? DeductPerItemDisabled{ get; set; }
 
         /// <summary>
         /// <p>排序序号</p>
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public long? SortOrder{ get; set; }
 
 

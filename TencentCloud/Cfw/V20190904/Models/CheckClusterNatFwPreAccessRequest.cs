@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckClusterNatFwPreAccessRequest : AbstractModel
+    public class CheckClusterNatFwPreAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>NAT CCN 开关配置 JSON 字符串，与 OpenClusterNatFwSwitch 的 NatCcnSwitch 完全一致。SwitchMode 必须为 1（自动接入），RoutingMode 必须为 1（策略路由）。</p>
         /// </summary>
-        [JsonProperty("NatCcnSwitch")]
+        [Newtonsoft.Json.JsonProperty("NatCcnSwitch")]
         public NatCcnSwitchConfig NatCcnSwitch{ get; set; }
 
         /// <summary>
         /// <p>预接入模式</p><p>枚举值：</p><ul><li>open： 开启防火墙前预接入检查</li><li>modify： 编辑修改防火墙开关时预接入检查</li></ul>
         /// </summary>
-        [JsonProperty("CheckMode")]
+        [Newtonsoft.Json.JsonProperty("CheckMode")]
         public string CheckMode{ get; set; }
 
 

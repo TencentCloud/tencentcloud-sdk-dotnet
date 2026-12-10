@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SuggestRiskLevelMatrix : AbstractModel
+    public class SuggestRiskLevelMatrix : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 矩阵
         /// </summary>
-        [JsonProperty("RiskLevelMatrix")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelMatrix")]
         public SuggestRiskLevelMatrixItem[] RiskLevelMatrix{ get; set; }
 
 

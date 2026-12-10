@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopologyNodeStats : AbstractModel
+    public class TopologyNodeStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 健康节点数量
         /// </summary>
-        [JsonProperty("Healthy")]
+        [Newtonsoft.Json.JsonProperty("Healthy")]
         public long? Healthy{ get; set; }
 
         /// <summary>
         /// 警告节点数量
         /// </summary>
-        [JsonProperty("Warning")]
+        [Newtonsoft.Json.JsonProperty("Warning")]
         public long? Warning{ get; set; }
 
         /// <summary>
         /// 异常节点数量
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public long? Error{ get; set; }
 
 

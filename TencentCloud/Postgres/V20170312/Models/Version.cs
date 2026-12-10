@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Version : AbstractModel
+    public class Version : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,32 +27,32 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// 1、postgresql（云数据库PostgreSQL）；
         /// 2、mssql_compatible（MSSQL兼容-云数据库PostgreSQL）；
         /// </summary>
-        [JsonProperty("DBEngine")]
+        [Newtonsoft.Json.JsonProperty("DBEngine")]
         public string DBEngine{ get; set; }
 
         /// <summary>
         /// 数据库版本，例如：12.4
         /// </summary>
-        [JsonProperty("DBVersion")]
+        [Newtonsoft.Json.JsonProperty("DBVersion")]
         public string DBVersion{ get; set; }
 
         /// <summary>
         /// 数据库主要版本，例如：12
         /// </summary>
-        [JsonProperty("DBMajorVersion")]
+        [Newtonsoft.Json.JsonProperty("DBMajorVersion")]
         public string DBMajorVersion{ get; set; }
 
         /// <summary>
         /// 数据库内核版本，例如：v12.4_r1.3
         /// </summary>
-        [JsonProperty("DBKernelVersion")]
+        [Newtonsoft.Json.JsonProperty("DBKernelVersion")]
         public string DBKernelVersion{ get; set; }
 
         /// <summary>
         /// 数据库内核支持的特性列表。例如，
         /// TDE：支持数据加密。
         /// </summary>
-        [JsonProperty("SupportedFeatureNames")]
+        [Newtonsoft.Json.JsonProperty("SupportedFeatureNames")]
         public string[] SupportedFeatureNames{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// UPGRADE_ONLY：不可创建，此版本仅可升级至高版本；
         /// DEPRECATED：已弃用。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 该数据库版本（DBKernelVersion）可以升级到的版本号列表。其中包含可升级的小版本号和可升级的大版本号（完整内核版本格式示例：v15.1_v1.6）。
         /// </summary>
-        [JsonProperty("AvailableUpgradeTarget")]
+        [Newtonsoft.Json.JsonProperty("AvailableUpgradeTarget")]
         public string[] AvailableUpgradeTarget{ get; set; }
 
 

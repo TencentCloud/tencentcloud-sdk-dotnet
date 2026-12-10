@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WeComTagDetail : AbstractModel
+    public class WeComTagDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签分组名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 标签分组业务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizGroupId")]
+        [Newtonsoft.Json.JsonProperty("BizGroupId")]
         public string BizGroupId{ get; set; }
 
         /// <summary>
         /// 标签名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 标签ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public string TagId{ get; set; }
 
         /// <summary>
         /// 标签业务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizTagId")]
+        [Newtonsoft.Json.JsonProperty("BizTagId")]
         public string BizTagId{ get; set; }
 
         /// <summary>
         /// 标签分类，1：企业设置、2：用户自定义
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 标签业务ID字符串格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizTagIdStr")]
+        [Newtonsoft.Json.JsonProperty("BizTagIdStr")]
         public string BizTagIdStr{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SuccessTaskInfo : AbstractModel
+    public class SuccessTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 运行脚本的设备ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 黑石异步任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// 黑石自定义脚本运行任务ID
         /// </summary>
-        [JsonProperty("CmdTaskId")]
+        [Newtonsoft.Json.JsonProperty("CmdTaskId")]
         public string CmdTaskId{ get; set; }
 
 

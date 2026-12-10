@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageBeautyConfig : AbstractModel
+    public class ImageBeautyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>美颜效果项。</p>
         /// </summary>
-        [JsonProperty("BeautyEffectItems")]
+        [Newtonsoft.Json.JsonProperty("BeautyEffectItems")]
         public BeautyEffectItem[] BeautyEffectItems{ get; set; }
 
         /// <summary>
         /// <p>美颜滤镜项。</p>
         /// </summary>
-        [JsonProperty("BeautyFilterItems")]
+        [Newtonsoft.Json.JsonProperty("BeautyFilterItems")]
         public BeautyFilterItem[] BeautyFilterItems{ get; set; }
 
 

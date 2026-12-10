@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceType : AbstractModel
+    public class ResourceType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - Integration --- 集成资源组
         /// - DataService -- 数据服务资源组
         /// </summary>
-        [JsonProperty("ResourceGroupType")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupType")]
         public string ResourceGroupType{ get; set; }
 
         /// <summary>
         /// 集成资源组，细分实时资源组和离线资源组(集成、调度、数据服务资源组不可以同时购买)
         /// </summary>
-        [JsonProperty("Integration")]
+        [Newtonsoft.Json.JsonProperty("Integration")]
         public IntegrationResource Integration{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// 
         /// </summary>
-        [JsonProperty("Schedule")]
+        [Newtonsoft.Json.JsonProperty("Schedule")]
         public ResourceGroupSpecification Schedule{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - ds_m(普及规格)
         /// - ds_l(专业规格)
         /// </summary>
-        [JsonProperty("DataService")]
+        [Newtonsoft.Json.JsonProperty("DataService")]
         public ResourceGroupSpecification DataService{ get; set; }
 
 

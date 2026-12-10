@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRabbitMQServerlessBindingsRequest : AbstractModel
+    public class DescribeRabbitMQServerlessBindingsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例Id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Vhost参数</p>
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// <p>分页offset</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>分页limit</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>搜索关键词，根据源exchange名称/目标资源名称进行模糊搜索</p>
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// <p>根据源Exchange精准搜索过滤</p>
         /// </summary>
-        [JsonProperty("SourceExchange")]
+        [Newtonsoft.Json.JsonProperty("SourceExchange")]
         public string SourceExchange{ get; set; }
 
         /// <summary>
         /// <p>根据目标QueueName精准搜索过滤，和DestinationExchange过滤不可同时设置</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>根据目标Exchange精准搜索过滤，和QueueName过滤不可同时设置</p>
         /// </summary>
-        [JsonProperty("DestinationExchange")]
+        [Newtonsoft.Json.JsonProperty("DestinationExchange")]
         public string DestinationExchange{ get; set; }
 
 

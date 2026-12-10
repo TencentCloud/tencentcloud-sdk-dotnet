@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DBItem : AbstractModel
+    public class DBItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要迁移或同步的库名，当ObjectMode为partial时，此项必填</p>
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// <p>迁移或同步后的库名，默认与源库相同</p>
         /// </summary>
-        [JsonProperty("NewDbName")]
+        [Newtonsoft.Json.JsonProperty("NewDbName")]
         public string NewDbName{ get; set; }
 
         /// <summary>
         /// <p>迁移或同步的 schema</p>
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// <p>迁移或同步后的 schema name</p>
         /// </summary>
-        [JsonProperty("NewSchemaName")]
+        [Newtonsoft.Json.JsonProperty("NewSchemaName")]
         public string NewSchemaName{ get; set; }
 
         /// <summary>
         /// <p>DB选择模式: all(为当前对象下的所有对象)，partial(部分对象)，当ObjectMode为partial时，此项必填</p>
         /// </summary>
-        [JsonProperty("DBMode")]
+        [Newtonsoft.Json.JsonProperty("DBMode")]
         public string DBMode{ get; set; }
 
         /// <summary>
         /// <p>schema选择模式: all(为当前对象下的所有对象)，partial(部分对象)</p>
         /// </summary>
-        [JsonProperty("SchemaMode")]
+        [Newtonsoft.Json.JsonProperty("SchemaMode")]
         public string SchemaMode{ get; set; }
 
         /// <summary>
         /// <p>表选择模式: all(为当前对象下的所有对象)，partial(部分对象)，当DBMode为partial时此项必填</p>
         /// </summary>
-        [JsonProperty("TableMode")]
+        [Newtonsoft.Json.JsonProperty("TableMode")]
         public string TableMode{ get; set; }
 
         /// <summary>
         /// <p>表图对象集合，当 TableMode 为 partial 时，此项需要填写</p>
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public TableItem[] Tables{ get; set; }
 
         /// <summary>
         /// <p>视图选择模式: all 为当前对象下的所有视图对象,partial 为部分视图对象</p>
         /// </summary>
-        [JsonProperty("ViewMode")]
+        [Newtonsoft.Json.JsonProperty("ViewMode")]
         public string ViewMode{ get; set; }
 
         /// <summary>
         /// <p>视图对象集合，当 ViewMode 为 partial 时， 此项需要填写</p>
         /// </summary>
-        [JsonProperty("Views")]
+        [Newtonsoft.Json.JsonProperty("Views")]
         public ViewItem[] Views{ get; set; }
 
         /// <summary>
         /// <p>postgresql独有参数，角色选择模式: all 为当前对象下的所有角色对象,partial 为部分角色对象</p>
         /// </summary>
-        [JsonProperty("RoleMode")]
+        [Newtonsoft.Json.JsonProperty("RoleMode")]
         public string RoleMode{ get; set; }
 
         /// <summary>
         /// <p>postgresql独有参数，当 RoleMode 为 partial 时， 此项需要填写</p>
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public RoleItem[] Roles{ get; set; }
 
         /// <summary>
         /// <p>选择要同步的模式，partial为部分，all为整选</p>
         /// </summary>
-        [JsonProperty("FunctionMode")]
+        [Newtonsoft.Json.JsonProperty("FunctionMode")]
         public string FunctionMode{ get; set; }
 
         /// <summary>
         /// <p>选择要同步的模式，partial为部分，all为整选</p>
         /// </summary>
-        [JsonProperty("TriggerMode")]
+        [Newtonsoft.Json.JsonProperty("TriggerMode")]
         public string TriggerMode{ get; set; }
 
         /// <summary>
         /// <p>选择要同步的模式，partial为部分，all为整选</p>
         /// </summary>
-        [JsonProperty("EventMode")]
+        [Newtonsoft.Json.JsonProperty("EventMode")]
         public string EventMode{ get; set; }
 
         /// <summary>
         /// <p>选择要同步的模式，partial为部分，all为整选</p>
         /// </summary>
-        [JsonProperty("ProcedureMode")]
+        [Newtonsoft.Json.JsonProperty("ProcedureMode")]
         public string ProcedureMode{ get; set; }
 
         /// <summary>
         /// <p>FunctionMode取值为partial时需要填写</p>
         /// </summary>
-        [JsonProperty("Functions")]
+        [Newtonsoft.Json.JsonProperty("Functions")]
         public string[] Functions{ get; set; }
 
         /// <summary>
         /// <p>ProcedureMode取值为partial时需要填写</p>
         /// </summary>
-        [JsonProperty("Procedures")]
+        [Newtonsoft.Json.JsonProperty("Procedures")]
         public string[] Procedures{ get; set; }
 
         /// <summary>
         /// <p>EventMode取值为partial时需要填写</p>
         /// </summary>
-        [JsonProperty("Events")]
+        [Newtonsoft.Json.JsonProperty("Events")]
         public string[] Events{ get; set; }
 
         /// <summary>
         /// <p>TriggerMode取值为partial时需要填写</p>
         /// </summary>
-        [JsonProperty("Triggers")]
+        [Newtonsoft.Json.JsonProperty("Triggers")]
         public string[] Triggers{ get; set; }
 
 

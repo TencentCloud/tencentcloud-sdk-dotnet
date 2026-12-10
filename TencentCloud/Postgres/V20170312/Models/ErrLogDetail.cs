@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrLogDetail : AbstractModel
+    public class ErrLogDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>数据库名字</p>
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// <p>错误发生时间</p>
         /// </summary>
-        [JsonProperty("ErrTime")]
+        [Newtonsoft.Json.JsonProperty("ErrTime")]
         public string ErrTime{ get; set; }
 
         /// <summary>
         /// <p>错误消息</p>
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// <p>进程ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public long? ProcessId{ get; set; }
 
         /// <summary>
         /// <p>客户端地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientAddr")]
+        [Newtonsoft.Json.JsonProperty("ClientAddr")]
         public string ClientAddr{ get; set; }
 
         /// <summary>
         /// <p>会话ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>会话开始时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionStartTime")]
+        [Newtonsoft.Json.JsonProperty("SessionStartTime")]
         public string SessionStartTime{ get; set; }
 
         /// <summary>
         /// <p>虚拟事务ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VirtualTransactionId")]
+        [Newtonsoft.Json.JsonProperty("VirtualTransactionId")]
         public string VirtualTransactionId{ get; set; }
 
         /// <summary>
         /// <p>SQLSTATE错误码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlStateCode")]
+        [Newtonsoft.Json.JsonProperty("SqlStateCode")]
         public string SqlStateCode{ get; set; }
 
         /// <summary>
         /// <p>客户端应用名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
 

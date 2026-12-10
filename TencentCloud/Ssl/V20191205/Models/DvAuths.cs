@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DvAuths : AbstractModel
+    public class DvAuths : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书域名验证记录Key
         /// </summary>
-        [JsonProperty("DvAuthKey")]
+        [Newtonsoft.Json.JsonProperty("DvAuthKey")]
         public string DvAuthKey{ get; set; }
 
         /// <summary>
         /// 证书域名验证记录值
         /// </summary>
-        [JsonProperty("DvAuthValue")]
+        [Newtonsoft.Json.JsonProperty("DvAuthValue")]
         public string DvAuthValue{ get; set; }
 
         /// <summary>
         /// 证书域名验证域名值
         /// </summary>
-        [JsonProperty("DvAuthDomain")]
+        [Newtonsoft.Json.JsonProperty("DvAuthDomain")]
         public string DvAuthDomain{ get; set; }
 
         /// <summary>
         /// 证书域名验证文件路径， 仅FILE、FILE_PROXY使用
         /// </summary>
-        [JsonProperty("DvAuthPath")]
+        [Newtonsoft.Json.JsonProperty("DvAuthPath")]
         public string DvAuthPath{ get; set; }
 
         /// <summary>
         /// 证书域名验证子域名
         /// </summary>
-        [JsonProperty("DvAuthSubDomain")]
+        [Newtonsoft.Json.JsonProperty("DvAuthSubDomain")]
         public string DvAuthSubDomain{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// FILE：域名文件验证
         /// CNAME：DNS域名验证添加CNAME记录
         /// </summary>
-        [JsonProperty("DvAuthVerifyType")]
+        [Newtonsoft.Json.JsonProperty("DvAuthVerifyType")]
         public string DvAuthVerifyType{ get; set; }
 
 

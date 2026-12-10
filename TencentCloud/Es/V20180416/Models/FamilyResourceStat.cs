@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FamilyResourceStat : AbstractModel
+    public class FamilyResourceStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>机型族，如 &quot;SA5&quot;</p>
         /// </summary>
-        [JsonProperty("InsFamily")]
+        [Newtonsoft.Json.JsonProperty("InsFamily")]
         public string InsFamily{ get; set; }
 
         /// <summary>
         /// <p>CVM资源是否有货</p>
         /// </summary>
-        [JsonProperty("CvmAvailable")]
+        [Newtonsoft.Json.JsonProperty("CvmAvailable")]
         public bool? CvmAvailable{ get; set; }
 
         /// <summary>
         /// <p>系统盘资源是否有货</p>
         /// </summary>
-        [JsonProperty("SysDiskAvailable")]
+        [Newtonsoft.Json.JsonProperty("SysDiskAvailable")]
         public bool? SysDiskAvailable{ get; set; }
 
         /// <summary>
         /// <p>该盘型数据盘资源是否有货</p>
         /// </summary>
-        [JsonProperty("DiskAvailable")]
+        [Newtonsoft.Json.JsonProperty("DiskAvailable")]
         public bool? DiskAvailable{ get; set; }
 
         /// <summary>
         /// <p>三类资源是否全部有货(可直接购买)</p>
         /// </summary>
-        [JsonProperty("Purchasable")]
+        [Newtonsoft.Json.JsonProperty("Purchasable")]
         public bool? Purchasable{ get; set; }
 
         /// <summary>
         /// <p>缺少的资源，取值 CVM/SYSDISK/DISK；为空表示不缺</p>
         /// </summary>
-        [JsonProperty("MissingResources")]
+        [Newtonsoft.Json.JsonProperty("MissingResources")]
         public string[] MissingResources{ get; set; }
 
 

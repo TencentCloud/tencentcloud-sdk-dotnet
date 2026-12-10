@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLivePullStreamTaskRequest : AbstractModel
+    public class DeleteLivePullStreamTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 Id。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 操作人姓名。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 指定任务 ID。注意：用于删除使用自定义任务 ID 创建的任务。
         /// </summary>
-        [JsonProperty("SpecifyTaskId")]
+        [Newtonsoft.Json.JsonProperty("SpecifyTaskId")]
         public string SpecifyTaskId{ get; set; }
 
 

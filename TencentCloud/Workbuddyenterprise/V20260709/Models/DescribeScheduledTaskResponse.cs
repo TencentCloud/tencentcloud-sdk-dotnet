@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScheduledTaskResponse : AbstractModel
+    public class DescribeScheduledTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务唯一标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskKey")]
+        [Newtonsoft.Json.JsonProperty("TaskKey")]
         public string TaskKey{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>任务描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>关联 Agent ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>Cron 表达式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CronExpr")]
+        [Newtonsoft.Json.JsonProperty("CronExpr")]
         public string CronExpr{ get; set; }
 
         /// <summary>
         /// <p>任务状态：ACTIVE（启用）/ PAUSED（暂停）/ DISABLED（停用）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>最近执行时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastRunTime")]
+        [Newtonsoft.Json.JsonProperty("LastRunTime")]
         public string LastRunTime{ get; set; }
 
         /// <summary>
         /// <p>下次执行时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NextRunTime")]
+        [Newtonsoft.Json.JsonProperty("NextRunTime")]
         public string NextRunTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// <p>任务 Agent 配置（Prompt/Model/AgentId）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentConfig")]
+        [Newtonsoft.Json.JsonProperty("AgentConfig")]
         public AgentConfig AgentConfig{ get; set; }
 
         /// <summary>
         /// <p>生效日期开始时间（YYYY-MM-DD 格式），不传时不限制开始时间</p>
         /// </summary>
-        [JsonProperty("EffectiveStart")]
+        [Newtonsoft.Json.JsonProperty("EffectiveStart")]
         public string EffectiveStart{ get; set; }
 
         /// <summary>
         /// <p>生效日期结束时间（YYYY-MM-DD 格式），不传时不限制结束时间</p>
         /// </summary>
-        [JsonProperty("EffectiveEnd")]
+        [Newtonsoft.Json.JsonProperty("EffectiveEnd")]
         public string EffectiveEnd{ get; set; }
 
         /// <summary>
         /// <p>投递目标集合（BOT_CHANNEL / WEBHOOK 可并存）</p>
         /// </summary>
-        [JsonProperty("DeliveryTargetSet")]
+        [Newtonsoft.Json.JsonProperty("DeliveryTargetSet")]
         public DeliveryTarget[] DeliveryTargetSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

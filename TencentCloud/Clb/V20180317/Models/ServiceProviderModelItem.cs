@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceProviderModelItem : AbstractModel
+    public class ServiceProviderModelItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>关联的模型路由实例列表</p>
         /// </summary>
-        [JsonProperty("AssociatedModelRouters")]
+        [Newtonsoft.Json.JsonProperty("AssociatedModelRouters")]
         public AssociatedModelRouterItem[] AssociatedModelRouters{ get; set; }
 
         /// <summary>
         /// <p>该模型当前支持的输入多模态能力列表</p><p>枚举值：</p><ul><li>text： 支持文本输入</li><li>image： 支持图像输入</li><li>file： 支持文件输入（当前仅支持pdf）</li></ul><p>默认值：text</p>
         /// </summary>
-        [JsonProperty("InputModalities")]
+        [Newtonsoft.Json.JsonProperty("InputModalities")]
         public string[] InputModalities{ get; set; }
 
         /// <summary>
         /// <p>模型别名, 可以用于实际访问</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelAlias")]
+        [Newtonsoft.Json.JsonProperty("ModelAlias")]
         public string ModelAlias{ get; set; }
 
         /// <summary>
         /// <p>模型唯一标识, 原始模型名称</p>
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// <p>该模型经探测最多支持的输入多模态能力列表</p><p>枚举值：</p><ul><li>text： 支持文本输入</li><li>file： 支持文件输入（当前仅支持pdf）</li><li>image： 支持图像输入</li></ul><p>模型不健康时列表为空</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProbedInputModalities")]
+        [Newtonsoft.Json.JsonProperty("ProbedInputModalities")]
         public string[] ProbedInputModalities{ get; set; }
 
 

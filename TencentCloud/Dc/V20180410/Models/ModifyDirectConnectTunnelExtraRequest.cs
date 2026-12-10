@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDirectConnectTunnelExtraRequest : AbstractModel
+    public class ModifyDirectConnectTunnelExtraRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专用通道ID。
         /// </summary>
-        [JsonProperty("DirectConnectTunnelId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectTunnelId")]
         public string DirectConnectTunnelId{ get; set; }
 
         /// <summary>
         /// 专用通道的Vlan。
         /// </summary>
-        [JsonProperty("Vlan")]
+        [Newtonsoft.Json.JsonProperty("Vlan")]
         public long? Vlan{ get; set; }
 
         /// <summary>
         /// Bgp参数，包括Asn，AuthKey
         /// </summary>
-        [JsonProperty("BgpPeer")]
+        [Newtonsoft.Json.JsonProperty("BgpPeer")]
         public BgpPeer BgpPeer{ get; set; }
 
         /// <summary>
         /// 用户侧过滤网段地址。
         /// </summary>
-        [JsonProperty("RouteFilterPrefixes")]
+        [Newtonsoft.Json.JsonProperty("RouteFilterPrefixes")]
         public RouteFilterPrefix RouteFilterPrefixes{ get; set; }
 
         /// <summary>
         /// 腾讯侧互联IP。
         /// </summary>
-        [JsonProperty("TencentAddress")]
+        [Newtonsoft.Json.JsonProperty("TencentAddress")]
         public string TencentAddress{ get; set; }
 
         /// <summary>
         /// 腾讯侧备用互联IP。
         /// </summary>
-        [JsonProperty("TencentBackupAddress")]
+        [Newtonsoft.Json.JsonProperty("TencentBackupAddress")]
         public string TencentBackupAddress{ get; set; }
 
         /// <summary>
         /// 用户侧互联IP。
         /// </summary>
-        [JsonProperty("CustomerAddress")]
+        [Newtonsoft.Json.JsonProperty("CustomerAddress")]
         public string CustomerAddress{ get; set; }
 
         /// <summary>
         /// 专用通道带宽值。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// BGP community开关。
         /// </summary>
-        [JsonProperty("EnableBGPCommunity")]
+        [Newtonsoft.Json.JsonProperty("EnableBGPCommunity")]
         public bool? EnableBGPCommunity{ get; set; }
 
         /// <summary>
         /// 是否开启BFD。
         /// </summary>
-        [JsonProperty("BfdEnable")]
+        [Newtonsoft.Json.JsonProperty("BfdEnable")]
         public long? BfdEnable{ get; set; }
 
         /// <summary>
         /// 是否开启NQA。
         /// </summary>
-        [JsonProperty("NqaEnable")]
+        [Newtonsoft.Json.JsonProperty("NqaEnable")]
         public long? NqaEnable{ get; set; }
 
         /// <summary>
         /// BFD配置信息。
         /// </summary>
-        [JsonProperty("BfdInfo")]
+        [Newtonsoft.Json.JsonProperty("BfdInfo")]
         public BFDInfo BfdInfo{ get; set; }
 
         /// <summary>
         /// NQA配置信息。
         /// </summary>
-        [JsonProperty("NqaInfo")]
+        [Newtonsoft.Json.JsonProperty("NqaInfo")]
         public NQAInfo NqaInfo{ get; set; }
 
         /// <summary>
         /// IPV6使能。0：停用IPv6；1: 启用IPv6。
         /// </summary>
-        [JsonProperty("IPv6Enable")]
+        [Newtonsoft.Json.JsonProperty("IPv6Enable")]
         public long? IPv6Enable{ get; set; }
 
         /// <summary>
         /// 去往用户侧的路由信息。
         /// </summary>
-        [JsonProperty("CustomerIDCRoutes")]
+        [Newtonsoft.Json.JsonProperty("CustomerIDCRoutes")]
         public RouteFilterPrefix[] CustomerIDCRoutes{ get; set; }
 
         /// <summary>
         /// 是否开启巨帧。1：开启；0：不开启。
         /// </summary>
-        [JsonProperty("JumboEnable")]
+        [Newtonsoft.Json.JsonProperty("JumboEnable")]
         public long? JumboEnable{ get; set; }
 
         /// <summary>
         /// 腾讯侧互联IPv6。
         /// </summary>
-        [JsonProperty("TencentIPv6Address")]
+        [Newtonsoft.Json.JsonProperty("TencentIPv6Address")]
         public string TencentIPv6Address{ get; set; }
 
         /// <summary>
         /// 腾讯侧备用互联IPv6。
         /// </summary>
-        [JsonProperty("TencentBackupIPv6Address")]
+        [Newtonsoft.Json.JsonProperty("TencentBackupIPv6Address")]
         public string TencentBackupIPv6Address{ get; set; }
 
         /// <summary>
         /// 用户侧互联IPv6。
         /// </summary>
-        [JsonProperty("CustomerIPv6Address")]
+        [Newtonsoft.Json.JsonProperty("CustomerIPv6Address")]
         public string CustomerIPv6Address{ get; set; }
 
         /// <summary>
         /// 互联IP重分布状态
         /// </summary>
-        [JsonProperty("ImportDirectRoute")]
+        [Newtonsoft.Json.JsonProperty("ImportDirectRoute")]
         public bool? ImportDirectRoute{ get; set; }
 
 

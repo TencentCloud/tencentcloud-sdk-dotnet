@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddMachineGroupInfoRequest : AbstractModel
+    public class AddMachineGroupInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器组Id
         /// - 通过[获取机器组列表](https://cloud.tencent.com/document/product/614/56438)获取机器组Id。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 机器组类型
         /// 目前type支持 ip 和 label
         /// </summary>
-        [JsonProperty("MachineGroupType")]
+        [Newtonsoft.Json.JsonProperty("MachineGroupType")]
         public MachineGroupTypeInfo MachineGroupType{ get; set; }
 
 

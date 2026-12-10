@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNodeDataDisksRequest : AbstractModel
+    public class DescribeNodeDataDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>EMR集群实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>节点CVM实例Id列表</p>
         /// </summary>
-        [JsonProperty("CvmInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceIds")]
         public string[] CvmInstanceIds{ get; set; }
 
         /// <summary>
         /// <p>查询云盘的过滤条件</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// <p>模糊搜索</p>
         /// </summary>
-        [JsonProperty("InnerSearch")]
+        [Newtonsoft.Json.JsonProperty("InnerSearch")]
         public string InnerSearch{ get; set; }
 
         /// <summary>
         /// <p>每页返回数量，默认值为100，最大值为100。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>数据偏移值</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>场景值：<br>ModifyDiskExtraPerformance ：调整数据盘额外性能</p>
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
 

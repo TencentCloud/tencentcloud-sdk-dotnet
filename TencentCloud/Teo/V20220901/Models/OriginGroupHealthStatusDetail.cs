@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginGroupHealthStatusDetail : AbstractModel
+    public class OriginGroupHealthStatusDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源站组 ID。
         /// </summary>
-        [JsonProperty("OriginGroupId")]
+        [Newtonsoft.Json.JsonProperty("OriginGroupId")]
         public string OriginGroupId{ get; set; }
 
         /// <summary>
         /// 根据所有探测区域的结果综合决策出来的源站组下各个源站的健康状态。超过一半的地域判定该源站不健康，则对应状态为不健康，否则为健康。
         /// </summary>
-        [JsonProperty("OriginHealthStatus")]
+        [Newtonsoft.Json.JsonProperty("OriginHealthStatus")]
         public OriginHealthStatus[] OriginHealthStatus{ get; set; }
 
         /// <summary>
         /// 各个健康检查区域下源站的健康状态。
         /// </summary>
-        [JsonProperty("CheckRegionHealthStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckRegionHealthStatus")]
         public CheckRegionHealthStatus[] CheckRegionHealthStatus{ get; set; }
 
 

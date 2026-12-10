@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrganizationInfo : AbstractModel
+    public class OrganizationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户在渠道的机构编号
         /// </summary>
-        [JsonProperty("OrganizationOpenId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationOpenId")]
         public string OrganizationOpenId{ get; set; }
 
         /// <summary>
         /// 机构在平台的编号
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
         /// <summary>
         /// 用户渠道
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// 用户真实的IP
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         [System.Obsolete]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// 机构的代理IP
         /// </summary>
-        [JsonProperty("ProxyIp")]
+        [Newtonsoft.Json.JsonProperty("ProxyIp")]
         [System.Obsolete]
         public string ProxyIp{ get; set; }
 

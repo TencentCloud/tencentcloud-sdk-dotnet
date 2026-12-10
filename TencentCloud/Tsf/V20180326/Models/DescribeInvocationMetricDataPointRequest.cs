@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInvocationMetricDataPointRequest : AbstractModel
+    public class DescribeInvocationMetricDataPointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间，格式yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间，格式yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 查询指标维度, 不能为空
         /// </summary>
-        [JsonProperty("MetricDimensionValues")]
+        [Newtonsoft.Json.JsonProperty("MetricDimensionValues")]
         public MetricDimensionValue[] MetricDimensionValues{ get; set; }
 
         /// <summary>
         /// 指标，不能为空
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public Metric[] Metrics{ get; set; }
 
         /// <summary>
         /// 视图视角。可选值：SERVER：服务端, CLIENT：客户端。默认为SERVER
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
 

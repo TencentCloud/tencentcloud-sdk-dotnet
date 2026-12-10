@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mmps.V20200710.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlySecMiniAppReportUrlResponse : AbstractModel
+    public class DescribeFlySecMiniAppReportUrlResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回值, 0:成功, 其他值请查看“返回值”定义
         /// </summary>
-        [JsonProperty("Ret")]
+        [Newtonsoft.Json.JsonProperty("Ret")]
         public long? Ret{ get; set; }
 
         /// <summary>
         /// 诊断报告下载链接
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

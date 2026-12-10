@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEtcdSnapshotPoliciesRequest : AbstractModel
+    public class DescribeEtcdSnapshotPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// etcd实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

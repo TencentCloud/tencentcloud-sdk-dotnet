@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSQLScriptRequest : AbstractModel
+    public class CreateSQLScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 脚本名称
         /// </summary>
-        [JsonProperty("ScriptName")]
+        [Newtonsoft.Json.JsonProperty("ScriptName")]
         public string ScriptName{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 父文件夹path，/aaa/bbb/ccc，根目录为空字符串或/
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
         /// <summary>
         /// 数据探索脚本配置
         /// </summary>
-        [JsonProperty("ScriptConfig")]
+        [Newtonsoft.Json.JsonProperty("ScriptConfig")]
         public SQLScriptConfig ScriptConfig{ get; set; }
 
         /// <summary>
         /// 脚本内容，如有值，则要将内容进行base64编码
         /// </summary>
-        [JsonProperty("ScriptContent")]
+        [Newtonsoft.Json.JsonProperty("ScriptContent")]
         public string ScriptContent{ get; set; }
 
         /// <summary>
         /// 权限范围：SHARED, PRIVATE
         /// </summary>
-        [JsonProperty("AccessScope")]
+        [Newtonsoft.Json.JsonProperty("AccessScope")]
         public string AccessScope{ get; set; }
 
 

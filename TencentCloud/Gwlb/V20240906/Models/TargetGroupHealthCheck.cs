@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupHealthCheck : AbstractModel
+    public class TargetGroupHealthCheck : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启健康检查。</p>
         /// </summary>
-        [JsonProperty("HealthSwitch")]
+        [Newtonsoft.Json.JsonProperty("HealthSwitch")]
         public bool? HealthSwitch{ get; set; }
 
         /// <summary>
         /// <p>健康检查使用的协议。支持PING和TCP两种方式，默认为PING。</p><ul><li>icmp: 使用PING的方式进行健康检查</li><li>tcp: 使用TCP连接的方式进行健康检查</li></ul>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>健康检查端口，探测协议为tcp时，该参数必填。</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>健康检查超时时间。 默认为2秒。 可配置范围：2 - 30秒。</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// <p>检测间隔时间。 默认为5秒。 可配置范围：2 - 300秒。</p>
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public long? IntervalTime{ get; set; }
 
         /// <summary>
         /// <p>检测健康阈值。 默认为3次。 可配置范围：2 - 10次。</p>
         /// </summary>
-        [JsonProperty("HealthNum")]
+        [Newtonsoft.Json.JsonProperty("HealthNum")]
         public long? HealthNum{ get; set; }
 
         /// <summary>
         /// <p>检测不健康阈值。 默认为3次。 可配置范围：2 - 10次。</p>
         /// </summary>
-        [JsonProperty("UnHealthNum")]
+        [Newtonsoft.Json.JsonProperty("UnHealthNum")]
         public long? UnHealthNum{ get; set; }
 
 

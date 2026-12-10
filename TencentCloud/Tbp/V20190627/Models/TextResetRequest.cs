@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tbp.V20190627.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextResetRequest : AbstractModel
+    public class TextResetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器人标识，用于定义抽象机器人。
         /// </summary>
-        [JsonProperty("BotId")]
+        [Newtonsoft.Json.JsonProperty("BotId")]
         public string BotId{ get; set; }
 
         /// <summary>
         /// 机器人版本，取值"dev"或"release"，{调试版本：dev；线上版本：release}。
         /// </summary>
-        [JsonProperty("BotEnv")]
+        [Newtonsoft.Json.JsonProperty("BotEnv")]
         public string BotEnv{ get; set; }
 
         /// <summary>
         /// 终端标识，每个终端(或线程)对应一个，区分并发多用户。
         /// </summary>
-        [JsonProperty("TerminalId")]
+        [Newtonsoft.Json.JsonProperty("TerminalId")]
         public string TerminalId{ get; set; }
 
         /// <summary>
         /// 平台类型，{小程序：MiniProgram；小微：XiaoWei；公众号：OfficialAccount；企业微信: WXWork}。
         /// </summary>
-        [JsonProperty("PlatformType")]
+        [Newtonsoft.Json.JsonProperty("PlatformType")]
         public string PlatformType{ get; set; }
 
         /// <summary>
         /// 当PlatformType为微信公众号或企业微信时，传递对应微信公众号或企业微信的唯一标识
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

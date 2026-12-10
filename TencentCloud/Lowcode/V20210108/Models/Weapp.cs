@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Weapp : AbstractModel
+    public class Weapp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 应用所属者
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// 标识
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 环境信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
@@ -69,230 +67,230 @@ namespace TencentCloud.Lowcode.V20210108.Models
         /// 3:安装中
         /// 4:安装失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 环境信息
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 环境地域
         /// </summary>
-        [JsonProperty("EnvRegion")]
+        [Newtonsoft.Json.JsonProperty("EnvRegion")]
         public string EnvRegion{ get; set; }
 
         /// <summary>
         /// 资源包
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// 应用信息是否安装到cms
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CmsProject")]
+        [Newtonsoft.Json.JsonProperty("CmsProject")]
         public long? CmsProject{ get; set; }
 
         /// <summary>
         /// 渠道
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// 模板id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 来源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 是否计费应用
         /// </summary>
-        [JsonProperty("IsFree")]
+        [Newtonsoft.Json.JsonProperty("IsFree")]
         public bool? IsFree{ get; set; }
 
         /// <summary>
         /// 应用内容类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// 应用类型，是否为B端应用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public long? AppType{ get; set; }
 
         /// <summary>
         /// 关联B端一样id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttachAppId")]
+        [Newtonsoft.Json.JsonProperty("AttachAppId")]
         public string AttachAppId{ get; set; }
 
         /// <summary>
         /// 应用类型，是否为企业应用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EType")]
+        [Newtonsoft.Json.JsonProperty("EType")]
         public long? EType{ get; set; }
 
         /// <summary>
         /// 企业应用数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EData")]
+        [Newtonsoft.Json.JsonProperty("EData")]
         public string EData{ get; set; }
 
         /// <summary>
         /// 最新一次小程序构建id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastMpCiId")]
+        [Newtonsoft.Json.JsonProperty("LastMpCiId")]
         public string LastMpCiId{ get; set; }
 
         /// <summary>
         /// 最新一次小程序状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastMpCiStatus")]
+        [Newtonsoft.Json.JsonProperty("LastMpCiStatus")]
         public string LastMpCiStatus{ get; set; }
 
         /// <summary>
         /// 最新一次web构建id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastWebCiId")]
+        [Newtonsoft.Json.JsonProperty("LastWebCiId")]
         public string LastWebCiId{ get; set; }
 
         /// <summary>
         /// 最新一次web状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastWebCiStatus")]
+        [Newtonsoft.Json.JsonProperty("LastWebCiStatus")]
         public string LastWebCiStatus{ get; set; }
 
         /// <summary>
         /// 最新部署时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastDeployTime")]
+        [Newtonsoft.Json.JsonProperty("LastDeployTime")]
         public string LastDeployTime{ get; set; }
 
         /// <summary>
         /// 安装任务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
         /// <summary>
         /// 任务详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobInfo")]
+        [Newtonsoft.Json.JsonProperty("JobInfo")]
         public AppJobInfo JobInfo{ get; set; }
 
         /// <summary>
         /// 应用端
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 最新一次web构建模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastWebCiMode")]
+        [Newtonsoft.Json.JsonProperty("LastWebCiMode")]
         public long? LastWebCiMode{ get; set; }
 
         /// <summary>
         /// 最新一次小程序构建模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastMpCiMode")]
+        [Newtonsoft.Json.JsonProperty("LastMpCiMode")]
         public long? LastMpCiMode{ get; set; }
 
         /// <summary>
         /// 应用场景化入口类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
         /// client_Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// 图标地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// 页面图标地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FaviconUrl")]
+        [Newtonsoft.Json.JsonProperty("FaviconUrl")]
         public string FaviconUrl{ get; set; }
 
         /// <summary>
         /// 图标背景色
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackgroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackgroundColor")]
         public string BackgroundColor{ get; set; }
 
         /// <summary>
         /// 应用是否收藏
         /// </summary>
-        [JsonProperty("Favorite")]
+        [Newtonsoft.Json.JsonProperty("Favorite")]
         public bool? Favorite{ get; set; }
 
         /// <summary>
         /// 发布平台：web、mp、pc、adminPortal、xPagePC、cloudAdmin
         /// </summary>
-        [JsonProperty("PublishPlatform")]
+        [Newtonsoft.Json.JsonProperty("PublishPlatform")]
         public string PublishPlatform{ get; set; }
 
 

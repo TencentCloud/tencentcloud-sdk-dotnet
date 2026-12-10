@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MedicalInvoice : AbstractModel
+    public class MedicalInvoice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发票名称
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 发票代码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 发票号码
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// 价税合计（小写）
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// 价税合计（大写）
         /// </summary>
-        [JsonProperty("TotalCn")]
+        [Newtonsoft.Json.JsonProperty("TotalCn")]
         public string TotalCn{ get; set; }
 
         /// <summary>
         /// 开票日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 校验码
         /// </summary>
-        [JsonProperty("CheckCode")]
+        [Newtonsoft.Json.JsonProperty("CheckCode")]
         public string CheckCode{ get; set; }
 
         /// <summary>
         /// 发票属地
         /// </summary>
-        [JsonProperty("Place")]
+        [Newtonsoft.Json.JsonProperty("Place")]
         public string Place{ get; set; }
 
         /// <summary>
         /// 复核人
         /// </summary>
-        [JsonProperty("Reviewer")]
+        [Newtonsoft.Json.JsonProperty("Reviewer")]
         public string Reviewer{ get; set; }
 
 

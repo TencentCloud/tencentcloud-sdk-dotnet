@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThirdPartyAccountInfo : AbstractModel
+    public class ThirdPartyAccountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 第三方账号代码。"2"代表企业微信。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountCode")]
+        [Newtonsoft.Json.JsonProperty("AccountCode")]
         public string AccountCode{ get; set; }
 
         /// <summary>
         /// 账号对应的用户名。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
 

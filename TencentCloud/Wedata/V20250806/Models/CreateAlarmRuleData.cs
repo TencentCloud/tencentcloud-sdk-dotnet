@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAlarmRuleData : AbstractModel
+    public class CreateAlarmRuleData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警规则唯一id
         /// </summary>
-        [JsonProperty("AlarmRuleId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleId")]
         public string AlarmRuleId{ get; set; }
 
 

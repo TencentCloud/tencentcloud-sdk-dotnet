@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityInspectTaskOutput : AbstractModel
+    public class QualityInspectTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>媒体文件是否无音频轨，取值范围：</p><li>0：否，即有音频轨；</li><li>1：是，即无音频轨。</li>
         /// </summary>
-        [JsonProperty("NoAudio")]
+        [Newtonsoft.Json.JsonProperty("NoAudio")]
         public long? NoAudio{ get; set; }
 
         /// <summary>
         /// <p>媒体文件是否无视频轨，取值范围：</p><li>0：否，即有视频轨；</li><li>1：是，即无视频轨。</li>
         /// </summary>
-        [JsonProperty("NoVideo")]
+        [Newtonsoft.Json.JsonProperty("NoVideo")]
         public long? NoVideo{ get; set; }
 
         /// <summary>
         /// <p>视频画面质量评分，取值范围：[0, 100]。</p>
         /// </summary>
-        [JsonProperty("QualityEvaluationScore")]
+        [Newtonsoft.Json.JsonProperty("QualityEvaluationScore")]
         public ulong? QualityEvaluationScore{ get; set; }
 
         /// <summary>
         /// <p>音画质检测出的异常项列表。</p>
         /// </summary>
-        [JsonProperty("QualityInspectResultSet")]
+        [Newtonsoft.Json.JsonProperty("QualityInspectResultSet")]
         public QualityInspectResultItem[] QualityInspectResultSet{ get; set; }
 
         /// <summary>
         /// <p>视频无参考质量评分，MOS分数。</p>
         /// </summary>
-        [JsonProperty("QualityEvaluationMeanOpinionScore")]
+        [Newtonsoft.Json.JsonProperty("QualityEvaluationMeanOpinionScore")]
         public float? QualityEvaluationMeanOpinionScore{ get; set; }
 
         /// <summary>
         /// <p>视频美学评分，范围：[0,100]。</p>
         /// </summary>
-        [JsonProperty("AestheticEvaluationScore")]
+        [Newtonsoft.Json.JsonProperty("AestheticEvaluationScore")]
         public long? AestheticEvaluationScore{ get; set; }
 
         /// <summary>
         /// <p>格式诊断检出异常项。</p>
         /// </summary>
-        [JsonProperty("ContainerDiagnoseResultSet")]
+        [Newtonsoft.Json.JsonProperty("ContainerDiagnoseResultSet")]
         public QualityInspectContainerDiagnoseResultItem[] ContainerDiagnoseResultSet{ get; set; }
 
         /// <summary>
         /// <p>LLM 大模型 AIGC 质量检测结果。</p>
         /// </summary>
-        [JsonProperty("LLMDetectionReport")]
+        [Newtonsoft.Json.JsonProperty("LLMDetectionReport")]
         public QualityInspectLLMDetectionReport LLMDetectionReport{ get; set; }
 
 

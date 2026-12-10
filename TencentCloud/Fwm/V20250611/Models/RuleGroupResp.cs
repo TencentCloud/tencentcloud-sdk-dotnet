@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleGroupResp : AbstractModel
+    public class RuleGroupResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 租户Id
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 规则组Id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 规则组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 规则数量
         /// </summary>
-        [JsonProperty("RuleCount")]
+        [Newtonsoft.Json.JsonProperty("RuleCount")]
         public long? RuleCount{ get; set; }
 
         /// <summary>
         /// 产品类型
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 创建人SubUin
         /// </summary>
-        [JsonProperty("CreateBy")]
+        [Newtonsoft.Json.JsonProperty("CreateBy")]
         public string CreateBy{ get; set; }
 
         /// <summary>
         /// 创建人名称
         /// </summary>
-        [JsonProperty("CreateName")]
+        [Newtonsoft.Json.JsonProperty("CreateName")]
         public string CreateName{ get; set; }
 
         /// <summary>
         /// 更新人SubUin
         /// </summary>
-        [JsonProperty("UpdateBy")]
+        [Newtonsoft.Json.JsonProperty("UpdateBy")]
         public string UpdateBy{ get; set; }
 
         /// <summary>
         /// 更新人名称
         /// </summary>
-        [JsonProperty("UpdateName")]
+        [Newtonsoft.Json.JsonProperty("UpdateName")]
         public string UpdateName{ get; set; }
 
         /// <summary>
         /// 下发关联账号
         /// </summary>
-        [JsonProperty("ReceiveAccount")]
+        [Newtonsoft.Json.JsonProperty("ReceiveAccount")]
         public ReceiveAccount[] ReceiveAccount{ get; set; }
 
         /// <summary>
         ///  所属阶段
         /// </summary>
-        [JsonProperty("ExecAreas")]
+        [Newtonsoft.Json.JsonProperty("ExecAreas")]
         public string[] ExecAreas{ get; set; }
 
         /// <summary>
         /// 规则方向：1-入站规则，0-出站规则，-1 表示无方向
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public long? Direction{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindUsrInfo : AbstractModel
+    public class BindUsrInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IotVideo平台分配给终端用户的用户id
         /// </summary>
-        [JsonProperty("AccessId")]
+        [Newtonsoft.Json.JsonProperty("AccessId")]
         public string AccessId{ get; set; }
 
         /// <summary>
         /// 用户角色，owner：主人，guest：访客
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
 

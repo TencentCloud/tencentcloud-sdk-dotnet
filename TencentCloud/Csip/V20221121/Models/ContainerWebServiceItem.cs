@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerWebServiceItem : AbstractModel
+    public class ContainerWebServiceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Web服务类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 服务版本号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 服务启动用户
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunAs")]
+        [Newtonsoft.Json.JsonProperty("RunAs")]
         public string RunAs{ get; set; }
 
         /// <summary>
         /// 可执行文件路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExePath")]
+        [Newtonsoft.Json.JsonProperty("ExePath")]
         public string ExePath{ get; set; }
 
         /// <summary>
         /// 配置文件路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigPath")]
+        [Newtonsoft.Json.JsonProperty("ConfigPath")]
         public string ConfigPath{ get; set; }
 
 

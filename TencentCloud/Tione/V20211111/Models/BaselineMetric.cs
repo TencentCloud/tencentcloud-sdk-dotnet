@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineMetric : AbstractModel
+    public class BaselineMetric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基线指标名，仅支持中英文、数字、下划线、短横，只能以中英文、数字开头，最大长度256
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 指标值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
         /// <summary>
         /// 上偏差
         /// </summary>
-        [JsonProperty("UpperDeviation")]
+        [Newtonsoft.Json.JsonProperty("UpperDeviation")]
         public float? UpperDeviation{ get; set; }
 
         /// <summary>
         /// 下偏差
         /// </summary>
-        [JsonProperty("LowerDeviation")]
+        [Newtonsoft.Json.JsonProperty("LowerDeviation")]
         public float? LowerDeviation{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProgramFpgaImageRequest : AbstractModel
+    public class ProgramFpgaImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例的ID信息。可通过 [DescribeInstances](https://cloud.tencent.com/document/api/213/15728) 接口返回值中的`InstanceId`获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// FPGA镜像文件的COS URL地址。
         /// </summary>
-        [JsonProperty("FPGAUrl")]
+        [Newtonsoft.Json.JsonProperty("FPGAUrl")]
         public string FPGAUrl{ get; set; }
 
         /// <summary>
         /// 实例上FPGA卡的DBDF号，不填默认烧录FPGA镜像到实例所拥有的所有FPGA卡。
         /// </summary>
-        [JsonProperty("DBDFs")]
+        [Newtonsoft.Json.JsonProperty("DBDFs")]
         public string[] DBDFs{ get; set; }
 
         /// <summary>
         /// 试运行，不会执行实际的烧录动作，默认为False。
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

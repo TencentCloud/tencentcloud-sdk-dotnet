@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvironmentRuntimeConfig : AbstractModel
+    public class EnvironmentRuntimeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cromwell工作流引擎设置
         /// </summary>
-        [JsonProperty("CromwellConfig")]
+        [Newtonsoft.Json.JsonProperty("CromwellConfig")]
         public CromwellConfig CromwellConfig{ get; set; }
 
         /// <summary>
         /// Nextflow工作流引擎设置
         /// </summary>
-        [JsonProperty("NextflowConfig")]
+        [Newtonsoft.Json.JsonProperty("NextflowConfig")]
         public NextflowConfig NextflowConfig{ get; set; }
 
 

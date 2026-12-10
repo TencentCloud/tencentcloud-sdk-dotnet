@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindRuleRealServersRequest : AbstractModel
+    public class BindRuleRealServersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 当不带该字段时，表示解绑该规则上的所有源站。
         /// 如果该规则的源站调度策略是加权轮询，需要填写源站权重 RealServerWeight, 不填或者其他调度类型默认源站权重为1。
         /// </summary>
-        [JsonProperty("RealServerBindSet")]
+        [Newtonsoft.Json.JsonProperty("RealServerBindSet")]
         public RealServerBindSetReq[] RealServerBindSet{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DestroyInstanceByApiRequest : AbstractModel
+    public class DestroyInstanceByApiRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例名称，例如"cdwpg-xxxx"
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChatArchivingMsgTypeVideo : AbstractModel
+    public class ChatArchivingMsgTypeVideo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频时长，单位秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PlayLength")]
+        [Newtonsoft.Json.JsonProperty("PlayLength")]
         public ulong? PlayLength{ get; set; }
 
         /// <summary>
         /// 文件大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// 视频资源对象Cos下载地址
         /// </summary>
-        [JsonProperty("CosKey")]
+        [Newtonsoft.Json.JsonProperty("CosKey")]
         public string CosKey{ get; set; }
 
 

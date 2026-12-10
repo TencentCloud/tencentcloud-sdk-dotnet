@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplaySensitiveInfo : AbstractModel
+    public class DisplaySensitiveInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主键Id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>来源</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>值</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>公共字段</p>
         /// </summary>
-        [JsonProperty("DisplayToolCommon")]
+        [Newtonsoft.Json.JsonProperty("DisplayToolCommon")]
         public DisplayToolCommon DisplayToolCommon{ get; set; }
 
         /// <summary>
         /// <p>是否为云资产：0-非云资产 1-是云资产</p>
         /// </summary>
-        [JsonProperty("IsCloudAsset")]
+        [Newtonsoft.Json.JsonProperty("IsCloudAsset")]
         public long? IsCloudAsset{ get; set; }
 
         /// <summary>
         /// <p>云资产是否下线：-1-已下线 0-正常</p>
         /// </summary>
-        [JsonProperty("CloudAssetStatus")]
+        [Newtonsoft.Json.JsonProperty("CloudAssetStatus")]
         public long? CloudAssetStatus{ get; set; }
 
         /// <summary>
         /// <p>聚合视角下该组真实子项总数；非聚合视角为 0</p>
         /// </summary>
-        [JsonProperty("AggregationCount")]
+        [Newtonsoft.Json.JsonProperty("AggregationCount")]
         public long? AggregationCount{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>最近检测时间</p>
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVsmAttributesRequest : AbstractModel
+    public class DescribeVsmAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源Id</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

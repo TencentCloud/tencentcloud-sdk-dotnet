@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompliancePackRuleForManage : AbstractModel
+    public class CompliancePackRuleForManage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则唯一身份标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
         /// <p>规则名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>风险等级</p><p>1：高风险 2：中风险  3：低风险</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>合规包规则</p>
         /// </summary>
-        [JsonProperty("CompliancePackRules")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackRules")]
         public CompliancePackRules[] CompliancePackRules{ get; set; }
 
         /// <summary>
         /// <p>规则编号信息</p>
         /// </summary>
-        [JsonProperty("Control")]
+        [Newtonsoft.Json.JsonProperty("Control")]
         public Control[] Control{ get; set; }
 
         /// <summary>
         /// <p>资源类型</p>
         /// </summary>
-        [JsonProperty("ResourceTypes")]
+        [Newtonsoft.Json.JsonProperty("ResourceTypes")]
         public string[] ResourceTypes{ get; set; }
 
         /// <summary>
         /// <p>描述英文字段</p>
         /// </summary>
-        [JsonProperty("DescriptionEn")]
+        [Newtonsoft.Json.JsonProperty("DescriptionEn")]
         public string DescriptionEn{ get; set; }
 
         /// <summary>
         /// <p>规则名称英文字段</p>
         /// </summary>
-        [JsonProperty("RuleNameEn")]
+        [Newtonsoft.Json.JsonProperty("RuleNameEn")]
         public string RuleNameEn{ get; set; }
 
 

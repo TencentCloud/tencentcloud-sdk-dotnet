@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeadlockFrame : AbstractModel
+    public class DeadlockFrame : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>帧对应的行号（存储过程内的行号）。</p>
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public long? Line{ get; set; }
 
         /// <summary>
         /// <p>语句在存储过程文本内的起始字节偏移。</p>
         /// </summary>
-        [JsonProperty("StatementStart")]
+        [Newtonsoft.Json.JsonProperty("StatementStart")]
         public long? StatementStart{ get; set; }
 
         /// <summary>
         /// <p>存储过程名。adhoc 表示动态 SQL、非存过。</p>
         /// </summary>
-        [JsonProperty("ProcName")]
+        [Newtonsoft.Json.JsonProperty("ProcName")]
         public string ProcName{ get; set; }
 
         /// <summary>
         /// <p>SQL 句柄（0x 十六进制字节），用于拉取具体语句文本和关联执行计划。</p>
         /// </summary>
-        [JsonProperty("SqlHandle")]
+        [Newtonsoft.Json.JsonProperty("SqlHandle")]
         public string SqlHandle{ get; set; }
 
         /// <summary>
         /// <p>语句在存储过程文本内的结束字节偏移。StatementStart/StatementEnd 组合用于精确切片。</p>
         /// </summary>
-        [JsonProperty("StatementEnd")]
+        [Newtonsoft.Json.JsonProperty("StatementEnd")]
         public long? StatementEnd{ get; set; }
 
 

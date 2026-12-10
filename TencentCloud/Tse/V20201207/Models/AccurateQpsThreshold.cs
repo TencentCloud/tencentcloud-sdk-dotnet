@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccurateQpsThreshold : AbstractModel
+    public class AccurateQpsThreshold : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全局配置ID
         /// </summary>
-        [JsonProperty("GlobalConfigId")]
+        [Newtonsoft.Json.JsonProperty("GlobalConfigId")]
         public string GlobalConfigId{ get; set; }
 
         /// <summary>
         /// qps阈值控制维度,包含:second、minute、hour、day、month、year
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceStorageRequest : AbstractModel
+    public class ModifyInstanceStorageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// <p>目标存储资源地域</p>
         /// </summary>
-        [JsonProperty("TargetRegion")]
+        [Newtonsoft.Json.JsonProperty("TargetRegion")]
         public string TargetRegion{ get; set; }
 
         /// <summary>
         /// <p>目标存储资源名称</p>
         /// </summary>
-        [JsonProperty("TargetStorageName")]
+        [Newtonsoft.Json.JsonProperty("TargetStorageName")]
         public string TargetStorageName{ get; set; }
 
 

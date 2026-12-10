@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemovePayRelationForClientRequest : AbstractModel
+    public class RemovePayRelationForClientRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户账号ID
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public string ClientUin{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecificationDataItem : AbstractModel
+    public class SpecificationDataItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务规格。
         /// </summary>
-        [JsonProperty("Specification")]
+        [Newtonsoft.Json.JsonProperty("Specification")]
         public string Specification{ get; set; }
 
         /// <summary>
         /// 统计数据。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public TaskStatDataItem[] Data{ get; set; }
 
 

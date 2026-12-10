@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListMediaResponse : AbstractModel
+    public class ListMediaResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合条件的媒体记录总数。
         /// </summary>
-        [JsonProperty("MaterialTotalCount")]
+        [Newtonsoft.Json.JsonProperty("MaterialTotalCount")]
         public long? MaterialTotalCount{ get; set; }
 
         /// <summary>
         /// 浏览分类路径下的媒体列表信息。
         /// </summary>
-        [JsonProperty("MaterialInfoSet")]
+        [Newtonsoft.Json.JsonProperty("MaterialInfoSet")]
         public MaterialInfo[] MaterialInfoSet{ get; set; }
 
         /// <summary>
         /// 浏览分类路径下的一级子类。
         /// </summary>
-        [JsonProperty("ClassInfoSet")]
+        [Newtonsoft.Json.JsonProperty("ClassInfoSet")]
         public ClassInfo[] ClassInfoSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

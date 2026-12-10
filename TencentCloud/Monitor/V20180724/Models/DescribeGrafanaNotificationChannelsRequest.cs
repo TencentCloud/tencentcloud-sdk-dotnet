@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGrafanaNotificationChannelsRequest : AbstractModel
+    public class DescribeGrafanaNotificationChannelsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Grafana 实例 ID，例如：grafana-12345678</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>查询数量</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>告警通道名称，例如：test</p>
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// <p>告警通道 ID，例如：nchannel-abcd1234</p>
         /// </summary>
-        [JsonProperty("ChannelIDs")]
+        [Newtonsoft.Json.JsonProperty("ChannelIDs")]
         public string[] ChannelIDs{ get; set; }
 
         /// <summary>
         /// <p>告警通道状态</p>
         /// </summary>
-        [JsonProperty("ChannelState")]
+        [Newtonsoft.Json.JsonProperty("ChannelState")]
         public long? ChannelState{ get; set; }
 
 

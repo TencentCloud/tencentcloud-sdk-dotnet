@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBatchAdminChangeInvitationsRequest : AbstractModel
+    public class CreateBatchAdminChangeInvitationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>关于渠道应用的相关信息，包括渠道应用标识、第三方平台子客企业标识及第三方平台子客企业中的员工标识等内容，您可以参阅开发者中心所提供的 Agent 结构体以获取详细定义。</p><p>此接口下面信息必填。</p><ul><li>渠道应用标识:  Agent.AppId</li></ul>
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// <p>组织机构超管变更信息。 一次最多支持10条超管变更信息。</p>
         /// </summary>
-        [JsonProperty("AdminChangeInvitationInfos")]
+        [Newtonsoft.Json.JsonProperty("AdminChangeInvitationInfos")]
         public AdminChangeInvitationInfo[] AdminChangeInvitationInfos{ get; set; }
 
 

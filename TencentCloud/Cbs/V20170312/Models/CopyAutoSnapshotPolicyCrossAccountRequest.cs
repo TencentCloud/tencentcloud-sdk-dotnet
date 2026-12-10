@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyAutoSnapshotPolicyCrossAccountRequest : AbstractModel
+    public class CopyAutoSnapshotPolicyCrossAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要备份的定期快照策略ID列表
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyIds")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyIds")]
         public string[] AutoSnapshotPolicyIds{ get; set; }
 
         /// <summary>
         /// 目标账户uin
         /// </summary>
-        [JsonProperty("TargetAccountUin")]
+        [Newtonsoft.Json.JsonProperty("TargetAccountUin")]
         public string TargetAccountUin{ get; set; }
 
 

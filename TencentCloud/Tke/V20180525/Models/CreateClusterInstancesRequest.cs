@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterInstancesRequest : AbstractModel
+    public class CreateClusterInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群 ID，请填写 查询集群列表 接口中返回的 clusterId 字段
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// CVM创建透传参数，json化字符串格式，如需要保证扩展集群节点请求幂等性需要在此参数添加ClientToken字段，详见[CVM创建实例](https://cloud.tencent.com/document/product/213/15730)接口。
         /// </summary>
-        [JsonProperty("RunInstancePara")]
+        [Newtonsoft.Json.JsonProperty("RunInstancePara")]
         public string RunInstancePara{ get; set; }
 
         /// <summary>
         /// 实例额外需要设置参数信息
         /// </summary>
-        [JsonProperty("InstanceAdvancedSettings")]
+        [Newtonsoft.Json.JsonProperty("InstanceAdvancedSettings")]
         public InstanceAdvancedSettings InstanceAdvancedSettings{ get; set; }
 
         /// <summary>
         /// 校验规则相关选项，可配置跳过某些校验规则。目前支持GlobalRouteCIDRCheck（跳过GlobalRouter的相关校验），VpcCniCIDRCheck（跳过VpcCni相关校验）
         /// </summary>
-        [JsonProperty("SkipValidateOptions")]
+        [Newtonsoft.Json.JsonProperty("SkipValidateOptions")]
         public string[] SkipValidateOptions{ get; set; }
 
 

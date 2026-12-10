@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFwSyncStatusRequest : AbstractModel
+    public class DescribeFwSyncStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>查询的同步状态类型：Route,同步路由状态</p>
         /// </summary>
-        [JsonProperty("SyncType")]
+        [Newtonsoft.Json.JsonProperty("SyncType")]
         public string SyncType{ get; set; }
 
 

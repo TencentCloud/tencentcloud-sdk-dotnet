@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AICallInteractionRound : AbstractModel
+    public class AICallInteractionRound : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>本轮对话的唯一标识 Id</p>
         /// </summary>
-        [JsonProperty("RoundId")]
+        [Newtonsoft.Json.JsonProperty("RoundId")]
         public string RoundId{ get; set; }
 
         /// <summary>
         /// <p>轮次</p>
         /// </summary>
-        [JsonProperty("RoundIndex")]
+        [Newtonsoft.Json.JsonProperty("RoundIndex")]
         public long? RoundIndex{ get; set; }
 
         /// <summary>
         /// <p>本轮命中的普通标签列表（TagType 为 1），json 序列化后的字符串。数组元素含 TagName（标签名）、TagValue（标签值）、TagType（标签类型，1 表示普通标签）三个字段；无标签时为空字符串。</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
         /// <summary>
         /// <p>本轮涉及到的消息内容</p>
         /// </summary>
-        [JsonProperty("Messages")]
+        [Newtonsoft.Json.JsonProperty("Messages")]
         public AIRoundMessage[] Messages{ get; set; }
 
         /// <summary>
         /// <p>本轮对话在画布中经过的节点路径</p>
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public AIRoundPath[] Paths{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatFwClusterRegionStatus : AbstractModel
+    public class NatFwClusterRegionStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>NAT网关ID</p>
         /// </summary>
-        [JsonProperty("NatInsId")]
+        [Newtonsoft.Json.JsonProperty("NatInsId")]
         public string NatInsId{ get; set; }
 
         /// <summary>
         /// <p>云联网ID</p>
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// <p>地域，如 ap-guangzhou</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>地域集群状态，取值：<br>NotDeployed-未部署集群，<br>Deployed-已部署集群但未创建引流网络，<br>DeployedCustomOnly-已部署集群但内网段被覆盖，无法自动选择引流网段，需自定义设置引流网段<br>Auto-已创建引流网络(自动分配CIDR)，<br>Custom-已创建引流网络(自定义CIDR)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>引流网络 CIDR，仅当 Status 为 Auto 或 Custom 时有值</p>
         /// </summary>
-        [JsonProperty("Cidr")]
+        [Newtonsoft.Json.JsonProperty("Cidr")]
         public string Cidr{ get; set; }
 
         /// <summary>
         /// <p>引流路由方法，0-多路由表模式，1-策略路由模式</p>
         /// </summary>
-        [JsonProperty("RoutingMode")]
+        [Newtonsoft.Json.JsonProperty("RoutingMode")]
         public long? RoutingMode{ get; set; }
 
 

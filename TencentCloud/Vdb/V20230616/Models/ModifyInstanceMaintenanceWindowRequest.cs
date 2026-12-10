@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vdb.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceMaintenanceWindowRequest : AbstractModel
+    public class ModifyInstanceMaintenanceWindowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定需修改维护时间窗的实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 维护时间窗开始时间。取值范围为"00:00-23:00"的任意整点，如01:00。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Vdb.V20230616.Models
         /// - 单位：小时。
         /// - 取值范围：3、6、8、10、12。
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessLogItems : AbstractModel
+    public class AccessLogItems : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分析结果返回的KV数据对
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public AccessLogItem[] Data{ get; set; }
 
 

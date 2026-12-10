@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDeviceTrustStatusRequest : AbstractModel
+    public class ModifyDeviceTrustStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备状态，1表示拉黑，0表示加白</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>设备MID列表</p>
         /// </summary>
-        [JsonProperty("DeviceIDList")]
+        [Newtonsoft.Json.JsonProperty("DeviceIDList")]
         public string[] DeviceIDList{ get; set; }
 
         /// <summary>
         /// <p>设备拉黑有效期，UnixTime, 单位是 ms,0表示永久有效，默认值是0</p>
         /// </summary>
-        [JsonProperty("BlackStatusDeadline")]
+        [Newtonsoft.Json.JsonProperty("BlackStatusDeadline")]
         public long? BlackStatusDeadline{ get; set; }
 
         /// <summary>
         /// <p>DescribeAccuserList返回的Id 列表</p>
         /// </summary>
-        [JsonProperty("IdList")]
+        [Newtonsoft.Json.JsonProperty("IdList")]
         public long?[] IdList{ get; set; }
 
         /// <summary>
         /// <p>默认值：0，根据id更新，1根据DeviceIDList</p>
         /// </summary>
-        [JsonProperty("UpdateFlags")]
+        [Newtonsoft.Json.JsonProperty("UpdateFlags")]
         public long? UpdateFlags{ get; set; }
 
 

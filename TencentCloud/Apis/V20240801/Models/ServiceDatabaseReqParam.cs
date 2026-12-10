@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceDatabaseReqParam : AbstractModel
+    public class ServiceDatabaseReqParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>表字段名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// <p>操作符</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// <p>参数名/常量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Val")]
+        [Newtonsoft.Json.JsonProperty("Val")]
         public string Val{ get; set; }
 
         /// <summary>
         /// <p>参数类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValType")]
+        [Newtonsoft.Json.JsonProperty("ValType")]
         public string ValType{ get; set; }
 
         /// <summary>
         /// <p>内部字段</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InternalField")]
+        [Newtonsoft.Json.JsonProperty("InternalField")]
         public bool? InternalField{ get; set; }
 
 

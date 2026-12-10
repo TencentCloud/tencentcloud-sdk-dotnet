@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTicketStatisticsRequest : AbstractModel
+    public class GetTicketStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 验证码AppId
         /// </summary>
-        [JsonProperty("CaptchaAppId")]
+        [Newtonsoft.Json.JsonProperty("CaptchaAppId")]
         public string CaptchaAppId{ get; set; }
 
         /// <summary>
         /// 开始时间字符串
         /// </summary>
-        [JsonProperty("StartTimeStr")]
+        [Newtonsoft.Json.JsonProperty("StartTimeStr")]
         public string StartTimeStr{ get; set; }
 
         /// <summary>
         /// 结束时间字符串
         /// </summary>
-        [JsonProperty("EndTimeStr")]
+        [Newtonsoft.Json.JsonProperty("EndTimeStr")]
         public string EndTimeStr{ get; set; }
 
         /// <summary>
         /// 查询粒度
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public string Dimension{ get; set; }
 
 

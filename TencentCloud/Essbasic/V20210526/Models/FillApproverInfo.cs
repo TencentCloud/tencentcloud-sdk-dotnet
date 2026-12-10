@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FillApproverInfo : AbstractModel
+    public class FillApproverInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>签署方经办人在模板中配置的参与方ID，与控件绑定，是控件的归属方，ID为32位字符串。</p>
         /// </summary>
-        [JsonProperty("RecipientId")]
+        [Newtonsoft.Json.JsonProperty("RecipientId")]
         public string RecipientId{ get; set; }
 
         /// <summary>
         /// <p>指定企业经办签署人OpenId</p><p>注: <code>签署人OpenId未实名时，需要传入签署人姓名以及手机号码。</code></p>
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         public string OpenId{ get; set; }
 
         /// <summary>
         /// <p>签署人姓名</p>
         /// </summary>
-        [JsonProperty("ApproverName")]
+        [Newtonsoft.Json.JsonProperty("ApproverName")]
         public string ApproverName{ get; set; }
 
         /// <summary>
         /// <p>签署人手机号码</p>
         /// </summary>
-        [JsonProperty("ApproverMobile")]
+        [Newtonsoft.Json.JsonProperty("ApproverMobile")]
         public string ApproverMobile{ get; set; }
 
         /// <summary>
         /// <p>企业名称</p>
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// <p>企业OpenId</p>
         /// </summary>
-        [JsonProperty("OrganizationOpenId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationOpenId")]
         public string OrganizationOpenId{ get; set; }
 
         /// <summary>
         /// <p>签署企业非渠道子客，默认为false，即表示同一渠道下的企业；如果为true，则目前表示接收方企业为SaaS企业, 为渠道子客时，OrganizationOpenId 必传</p>
         /// </summary>
-        [JsonProperty("NotChannelOrganization")]
+        [Newtonsoft.Json.JsonProperty("NotChannelOrganization")]
         public bool? NotChannelOrganization{ get; set; }
 
         /// <summary>
         /// <p>签署方经办人的证件类型，支持以下类型</p><ul><li>ID_CARD 中国大陆居民身份证</li><li>HONGKONG_AND_MACAO 中国港澳居民来往内地通行证</li><li>HONGKONG_MACAO_AND_TAIWAN 中国港澳台居民居住证(格式同中国大陆居民身份证)</li></ul><p>注:补充个人签署方时，若该用户已在电子签完成实名则可通过指定姓名和证件类型、证件号码完成补充。</p>
         /// </summary>
-        [JsonProperty("ApproverIdCardType")]
+        [Newtonsoft.Json.JsonProperty("ApproverIdCardType")]
         public string ApproverIdCardType{ get; set; }
 
         /// <summary>
         /// <p>签署方经办人的证件号码，应符合以下规则</p><ul><li>中国大陆居民身份证号码应为18位字符串，由数字和大写字母X组成（如存在X，请大写）。</li><li>中国港澳居民来往内地通行证号码共11位。第1位为字母，“H”字头签发给中国香港居民，“M”字头签发给中国澳门居民；第2位至第11位为数字。</li><li>中国港澳台居民居住证号码编码规则与中国大陆身份证相同，应为18位字符串。</li></ul><p>注：<code>补充个人签署方时，若该用户已在电子签完成实名则可通过指定姓名和证件类型、证件号码完成补充。</code></p>
         /// </summary>
-        [JsonProperty("ApproverIdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("ApproverIdCardNumber")]
         public string ApproverIdCardNumber{ get; set; }
 
         /// <summary>
         /// <p>合同流程ID</p><ul><li>补充合同组子合同动态签署人时必传。</li><li>补充正常合同，请阅读：<a href="https://qian.tencent.com/developers/partnerApis/flows/ChannelCreateFlowApprovers/" target="_blank">补充签署人接口</a>接口使用说明</li></ul>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// <h2>PinCode计算规则</h2>  <p>当使用 PIN 码授权签进行身份验证时，需要按以下规则生成 <code>PinCode</code>。</p>  <h3 id="计算公式">计算公式</h3>  <pre><code class="language-text">PinCode = HMAC_SHA256(SHA256(PIN 码)，合同名称) </code></pre>  <p>示例： PinCode = HMAC_SHA256(SHA256("v0ZIwH8lRDLsWRHJWJT7PR05FoXdl4S2")，"给张三的入职合同")</p>  <table> <thead> <tr> <th>参数</th> <th>说明</th> </tr> </thead>  <tbody> <tr> <td><strong>PIN 码</strong></td> <td>个人授权的 PIN 码</td> </tr>  <tr> <td><strong>合同名称</strong></td> <td>签署流程名称，即FlowName，<font color="#FF0000">需去除合同名称前后空格后再进行计算</font></td> </tr>   </tbody> </table>
         /// </summary>
-        [JsonProperty("PinCode")]
+        [Newtonsoft.Json.JsonProperty("PinCode")]
         public string PinCode{ get; set; }
 
 

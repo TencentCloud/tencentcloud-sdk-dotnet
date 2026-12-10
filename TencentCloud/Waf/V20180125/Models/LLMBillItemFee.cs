@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMBillItemFee : AbstractModel
+    public class LLMBillItemFee : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 提示词攻击防护费用（元）
         /// </summary>
-        [JsonProperty("PromptAttackFee")]
+        [Newtonsoft.Json.JsonProperty("PromptAttackFee")]
         public string PromptAttackFee{ get; set; }
 
         /// <summary>
         /// 内容合规检测（文本）费用（元）
         /// </summary>
-        [JsonProperty("ContentTextFee")]
+        [Newtonsoft.Json.JsonProperty("ContentTextFee")]
         public string ContentTextFee{ get; set; }
 
         /// <summary>
         /// 内容合规检测（图片）费用（元）
         /// </summary>
-        [JsonProperty("ContentImageFee")]
+        [Newtonsoft.Json.JsonProperty("ContentImageFee")]
         public string ContentImageFee{ get; set; }
 
         /// <summary>
         /// 敏感数据检测费用（元）
         /// </summary>
-        [JsonProperty("SensitiveDataFee")]
+        [Newtonsoft.Json.JsonProperty("SensitiveDataFee")]
         public string SensitiveDataFee{ get; set; }
 
 

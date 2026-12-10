@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopologySpreadConstraint : AbstractModel
+    public class TopologySpreadConstraint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>最大偏差值</p>
         /// </summary>
-        [JsonProperty("MaxSkew")]
+        [Newtonsoft.Json.JsonProperty("MaxSkew")]
         public long? MaxSkew{ get; set; }
 
         /// <summary>
         /// <p>拓扑域键</p>
         /// </summary>
-        [JsonProperty("TopologyKey")]
+        [Newtonsoft.Json.JsonProperty("TopologyKey")]
         public string TopologyKey{ get; set; }
 
         /// <summary>
         /// <p>不满足约束时的处理策略</p>
         /// </summary>
-        [JsonProperty("WhenUnsatisfiable")]
+        [Newtonsoft.Json.JsonProperty("WhenUnsatisfiable")]
         public string WhenUnsatisfiable{ get; set; }
 
         /// <summary>
         /// <p>标签选择器</p>
         /// </summary>
-        [JsonProperty("LabelSelector")]
+        [Newtonsoft.Json.JsonProperty("LabelSelector")]
         public LabelSelector LabelSelector{ get; set; }
 
         /// <summary>
         /// <p>最小拓扑域数量</p>
         /// </summary>
-        [JsonProperty("MinDomains")]
+        [Newtonsoft.Json.JsonProperty("MinDomains")]
         public long? MinDomains{ get; set; }
 
         /// <summary>
         /// <p>节点亲和性策略</p>
         /// </summary>
-        [JsonProperty("NodeAffinityPolicy")]
+        [Newtonsoft.Json.JsonProperty("NodeAffinityPolicy")]
         public string NodeAffinityPolicy{ get; set; }
 
         /// <summary>
         /// <p>节点污点策略</p>
         /// </summary>
-        [JsonProperty("NodeTaintsPolicy")]
+        [Newtonsoft.Json.JsonProperty("NodeTaintsPolicy")]
         public string NodeTaintsPolicy{ get; set; }
 
         /// <summary>
         /// <p>匹配标签键列表</p>
         /// </summary>
-        [JsonProperty("MatchLabelKeys")]
+        [Newtonsoft.Json.JsonProperty("MatchLabelKeys")]
         public string[] MatchLabelKeys{ get; set; }
 
 

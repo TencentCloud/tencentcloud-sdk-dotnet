@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MuskPromptInfo : AbstractModel
+    public class MuskPromptInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// workflow id
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// workgroup id
         /// </summary>
-        [JsonProperty("WorkgroupId")]
+        [Newtonsoft.Json.JsonProperty("WorkgroupId")]
         public string WorkgroupId{ get; set; }
 
         /// <summary>
         /// prompt id
         /// </summary>
-        [JsonProperty("PromptId")]
+        [Newtonsoft.Json.JsonProperty("PromptId")]
         public string PromptId{ get; set; }
 
         /// <summary>
         /// 生成的内容
         /// </summary>
-        [JsonProperty("OutputResource")]
+        [Newtonsoft.Json.JsonProperty("OutputResource")]
         public string[] OutputResource{ get; set; }
 
         /// <summary>
@@ -54,31 +52,31 @@ namespace TencentCloud.Hai.V20230812.Models
         /// 1: 执行成功
         /// 2: 执行失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 任务执行耗时，单位毫秒
         /// </summary>
-        [JsonProperty("Cost")]
+        [Newtonsoft.Json.JsonProperty("Cost")]
         public ulong? Cost{ get; set; }
 
         /// <summary>
         /// 任务执行失败错误信息
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

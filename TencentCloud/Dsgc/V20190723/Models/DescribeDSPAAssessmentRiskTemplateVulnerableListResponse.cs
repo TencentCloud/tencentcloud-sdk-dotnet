@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPAAssessmentRiskTemplateVulnerableListResponse : AbstractModel
+    public class DescribeDSPAAssessmentRiskTemplateVulnerableListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 脆弱项列表
         /// </summary>
-        [JsonProperty("RiskItemList")]
+        [Newtonsoft.Json.JsonProperty("RiskItemList")]
         public AssessmentRiskItem[] RiskItemList{ get; set; }
 
         /// <summary>
         /// 总条数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

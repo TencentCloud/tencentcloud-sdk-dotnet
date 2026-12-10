@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Eis.V20210601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListDeployableRuntimesMCRequest : AbstractModel
+    public class ListDeployableRuntimesMCRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public long? InstanceId{ get; set; }
 
         /// <summary>
         /// 版本类型 0-pro 1-lite
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public long? PlanType{ get; set; }
 
         /// <summary>
         /// 0：应用集成，1：API，2：ETL
         /// </summary>
-        [JsonProperty("RuntimeClass")]
+        [Newtonsoft.Json.JsonProperty("RuntimeClass")]
         public long? RuntimeClass{ get; set; }
 
 

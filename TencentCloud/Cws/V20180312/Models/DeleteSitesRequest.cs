@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSitesRequest : AbstractModel
+    public class DeleteSitesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点ID列表
         /// </summary>
-        [JsonProperty("SiteIds")]
+        [Newtonsoft.Json.JsonProperty("SiteIds")]
         public ulong?[] SiteIds{ get; set; }
 
 

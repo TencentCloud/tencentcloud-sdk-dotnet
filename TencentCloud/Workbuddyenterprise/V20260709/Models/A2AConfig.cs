@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class A2AConfig : AbstractModel
+    public class A2AConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent 级唯一 A2A 开关
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("A2AEnabled")]
+        [Newtonsoft.Json.JsonProperty("A2AEnabled")]
         public bool? A2AEnabled{ get; set; }
 
         /// <summary>
         /// 对外 A2A handle（已注册时；仅 DescribeAgent / ModifyAgentA2AConfig 填充）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("A2APublicRef")]
+        [Newtonsoft.Json.JsonProperty("A2APublicRef")]
         public string A2APublicRef{ get; set; }
 
         /// <summary>
         /// 对外 A2A card 发现地址（已注册时）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("A2AEndpoint")]
+        [Newtonsoft.Json.JsonProperty("A2AEndpoint")]
         public string A2AEndpoint{ get; set; }
 
         /// <summary>
         /// 注册状态：DRAFT / REGISTERED / DISABLED / NONE / UNKNOWN
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("A2AStatus")]
+        [Newtonsoft.Json.JsonProperty("A2AStatus")]
         public string A2AStatus{ get; set; }
 
 

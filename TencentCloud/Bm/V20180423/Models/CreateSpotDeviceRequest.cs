@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSpotDeviceRequest : AbstractModel
+    public class CreateSpotDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区名称。如ap-guangzhou-bls-1, 通过DescribeRegions获取
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 计算单元类型, 如v3.c2.medium，更详细的ComputeType参考[竞价实例产品文档](https://cloud.tencent.com/document/product/386/30256)
         /// </summary>
-        [JsonProperty("ComputeType")]
+        [Newtonsoft.Json.JsonProperty("ComputeType")]
         public string ComputeType{ get; set; }
 
         /// <summary>
         /// 操作系统类型ID
         /// </summary>
-        [JsonProperty("OsTypeId")]
+        [Newtonsoft.Json.JsonProperty("OsTypeId")]
         public ulong? OsTypeId{ get; set; }
 
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 购买的计算单元个数
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public ulong? GoodsNum{ get; set; }
 
         /// <summary>
         /// 出价策略。可取值为SpotWithPriceLimit和SpotAsPriceGo。SpotWithPriceLimit，用户设置价格上限，需要传SpotPriceLimit参数， 如果市场价高于用户的指定价格，则购买不成功;  SpotAsPriceGo 是随市场价的策略。
         /// </summary>
-        [JsonProperty("SpotStrategy")]
+        [Newtonsoft.Json.JsonProperty("SpotStrategy")]
         public string SpotStrategy{ get; set; }
 
         /// <summary>
         /// 用户设置的价格。当为SpotWithPriceLimit竞价策略时有效
         /// </summary>
-        [JsonProperty("SpotPriceLimit")]
+        [Newtonsoft.Json.JsonProperty("SpotPriceLimit")]
         public float? SpotPriceLimit{ get; set; }
 
         /// <summary>
         /// 设置竞价实例密码。可选参数，没有指定会生成随机密码
         /// </summary>
-        [JsonProperty("Passwd")]
+        [Newtonsoft.Json.JsonProperty("Passwd")]
         public string Passwd{ get; set; }
 
 

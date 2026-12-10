@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanBaselineRiskListRequest : AbstractModel
+    public class ScanBaselineRiskListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>基线策略类型。取值：</p><ul><li>SYSTEM：系统策略（CSIP 内置）</li><li>SELF：用户自定义策略</li></ul>
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// <p>目标基线策略 ID，必须大于 0。</p>
         /// </summary>
-        [JsonProperty("PolicyID")]
+        [Newtonsoft.Json.JsonProperty("PolicyID")]
         public ulong? PolicyID{ get; set; }
 
         /// <summary>
         /// <p>基线系统父分类 ID。</p>
         /// </summary>
-        [JsonProperty("ParentCategoryID")]
+        [Newtonsoft.Json.JsonProperty("ParentCategoryID")]
         public ulong? ParentCategoryID{ get; set; }
 
         /// <summary>
         /// <p>待重新扫描的风险记录 RiskID 列表，不可为空且元素不可为空字符串。</p>
         /// </summary>
-        [JsonProperty("RiskIDList")]
+        [Newtonsoft.Json.JsonProperty("RiskIDList")]
         public string[] RiskIDList{ get; set; }
 
         /// <summary>
         /// <p>检测项ID</p>
         /// </summary>
-        [JsonProperty("ItemID")]
+        [Newtonsoft.Json.JsonProperty("ItemID")]
         public ulong? ItemID{ get; set; }
 
         /// <summary>
         /// <p>基线子分类 ID。</p>
         /// </summary>
-        [JsonProperty("CategoryID")]
+        [Newtonsoft.Json.JsonProperty("CategoryID")]
         public ulong? CategoryID{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

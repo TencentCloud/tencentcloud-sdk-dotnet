@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NextOriginACL : AbstractModel
+    public class NextOriginACL : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本号。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 版本生效时间，时间是北京时间 UTC+8， 遵循 ISO 8601 标准的日期和时间格式。
         /// </summary>
-        [JsonProperty("PlannedActiveTime")]
+        [Newtonsoft.Json.JsonProperty("PlannedActiveTime")]
         public string PlannedActiveTime{ get; set; }
 
         /// <summary>
         /// 回源 IP 网段详情。
         /// </summary>
-        [JsonProperty("EntireAddresses")]
+        [Newtonsoft.Json.JsonProperty("EntireAddresses")]
         public Addresses EntireAddresses{ get; set; }
 
         /// <summary>
         /// 最新回源 IP 网段相较于 CurrentOrginACL 中回源 IP 网段新增的部分。
         /// </summary>
-        [JsonProperty("AddedAddresses")]
+        [Newtonsoft.Json.JsonProperty("AddedAddresses")]
         public Addresses AddedAddresses{ get; set; }
 
         /// <summary>
         /// 最新回源 IP 网段相较于 CurrentOrginACL 中回源 IP 网段删减的部分。
         /// </summary>
-        [JsonProperty("RemovedAddresses")]
+        [Newtonsoft.Json.JsonProperty("RemovedAddresses")]
         public Addresses RemovedAddresses{ get; set; }
 
         /// <summary>
         /// 最新回源 IP 网段相较于 CurrentOrginACL 中回源 IP 网段无变化的部分。
         /// </summary>
-        [JsonProperty("NoChangeAddresses")]
+        [Newtonsoft.Json.JsonProperty("NoChangeAddresses")]
         public Addresses NoChangeAddresses{ get; set; }
 
 

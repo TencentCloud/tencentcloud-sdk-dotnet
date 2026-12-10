@@ -17,36 +17,41 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWAuthModelScopeItem : AbstractModel
+    public class AIGWAuthModelScopeItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>授权主体 ID，如消费者组、消费者</p>
         /// </summary>
-        [JsonProperty("PrincipalId")]
+        [Newtonsoft.Json.JsonProperty("PrincipalId")]
         public string PrincipalId{ get; set; }
 
         /// <summary>
         /// <p>授权主体名称，如消费者组、消费者</p>
         /// </summary>
-        [JsonProperty("PrincipalName")]
+        [Newtonsoft.Json.JsonProperty("PrincipalName")]
         public string PrincipalName{ get; set; }
 
         /// <summary>
         /// <p>模型范围原始配置</p>
         /// </summary>
-        [JsonProperty("ModelScope")]
+        [Newtonsoft.Json.JsonProperty("ModelScope")]
         public AIGWModelScope ModelScope{ get; set; }
 
         /// <summary>
         /// <p>MAG 已展开、保序去重后的可用模型名称列表</p>
         /// </summary>
-        [JsonProperty("EffectiveModelNames")]
+        [Newtonsoft.Json.JsonProperty("EffectiveModelNames")]
         public string[] EffectiveModelNames{ get; set; }
+
+        /// <summary>
+        /// <p>最终生效的模型与供应商明细。</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EffectiveAllowedModels")]
+        public AIGWAllowedModel[] EffectiveAllowedModels{ get; set; }
 
 
         /// <summary>
@@ -58,6 +63,7 @@ namespace TencentCloud.Cngw.V20230418.Models
             this.SetParamSimple(map, prefix + "PrincipalName", this.PrincipalName);
             this.SetParamObj(map, prefix + "ModelScope.", this.ModelScope);
             this.SetParamArraySimple(map, prefix + "EffectiveModelNames.", this.EffectiveModelNames);
+            this.SetParamArrayObj(map, prefix + "EffectiveAllowedModels.", this.EffectiveAllowedModels);
         }
     }
 }

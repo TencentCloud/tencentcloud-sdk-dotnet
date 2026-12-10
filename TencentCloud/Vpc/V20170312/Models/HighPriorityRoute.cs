@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HighPriorityRoute : AbstractModel
+    public class HighPriorityRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高优路由表唯一 ID
         /// </summary>
-        [JsonProperty("HighPriorityRouteTableId")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityRouteTableId")]
         public string HighPriorityRouteTableId{ get; set; }
 
         /// <summary>
         /// 高优路由表条目唯一 ID
         /// </summary>
-        [JsonProperty("HighPriorityRouteId")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityRouteId")]
         public string HighPriorityRouteId{ get; set; }
 
         /// <summary>
         /// 目标网段
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
         /// 网关类型
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// 网关唯一ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 高优路由条目描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// ECMP算法，支持的算法有：ECMP_QUINTUPLE_HASH：五元组hash，ECMP_SOURCE_DESTINATION_IP_HASH：源和目的IP hash，ECMP_DESTINATION_IP_HASH：目的IP hash，ECMP_SOURCE_IP_HASH：源IP hash。
         /// </summary>
-        [JsonProperty("SubnetRouteAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("SubnetRouteAlgorithm")]
         public string SubnetRouteAlgorithm{ get; set; }
 
         /// <summary>
         /// 出参展示，是否为CDC属性高优路由
         /// </summary>
-        [JsonProperty("IsCdc")]
+        [Newtonsoft.Json.JsonProperty("IsCdc")]
         public bool? IsCdc{ get; set; }
 
         /// <summary>
         /// 出参展示，CDC 唯一ID
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
 

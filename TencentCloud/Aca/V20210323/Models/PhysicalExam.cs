@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhysicalExam : AbstractModel
+    public class PhysicalExam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 脉搏，单位：次/分
         /// </summary>
-        [JsonProperty("Pulse")]
+        [Newtonsoft.Json.JsonProperty("Pulse")]
         public string Pulse{ get; set; }
 
         /// <summary>
         /// 呼吸，单位：次/分
         /// </summary>
-        [JsonProperty("Breathe")]
+        [Newtonsoft.Json.JsonProperty("Breathe")]
         public string Breathe{ get; set; }
 
         /// <summary>
         /// 体重，单位KG
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public string Weight{ get; set; }
 
         /// <summary>
         /// 体温，单位：℃ 
         /// </summary>
-        [JsonProperty("BodyTemperature")]
+        [Newtonsoft.Json.JsonProperty("BodyTemperature")]
         public string BodyTemperature{ get; set; }
 
         /// <summary>
         /// 舒张压， 单位：mmHg
         /// </summary>
-        [JsonProperty("DiastolicPressure")]
+        [Newtonsoft.Json.JsonProperty("DiastolicPressure")]
         public string DiastolicPressure{ get; set; }
 
         /// <summary>
         /// 收缩压， 单位：mmHg
         /// </summary>
-        [JsonProperty("SystolicPressure")]
+        [Newtonsoft.Json.JsonProperty("SystolicPressure")]
         public string SystolicPressure{ get; set; }
 
 

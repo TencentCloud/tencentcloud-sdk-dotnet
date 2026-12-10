@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiNameOp : AbstractModel
+    public class ApiNameOp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 匹配值列表
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }
 
         /// <summary>
         /// 匹配方式，如属于和正则等
         /// </summary>
-        [JsonProperty("Op")]
+        [Newtonsoft.Json.JsonProperty("Op")]
         public string Op{ get; set; }
 
         /// <summary>
         /// 手动筛选的时候，要传该结构体
         /// </summary>
-        [JsonProperty("ApiNameMethod")]
+        [Newtonsoft.Json.JsonProperty("ApiNameMethod")]
         public ApiNameMethod[] ApiNameMethod{ get; set; }
 
 

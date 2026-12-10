@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoleStatusInfo : AbstractModel
+    public class RoleStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("WorkloadType")]
+        [Newtonsoft.Json.JsonProperty("WorkloadType")]
         public string WorkloadType{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("WorkloadName")]
+        [Newtonsoft.Json.JsonProperty("WorkloadName")]
         public string WorkloadName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RunningReplicas")]
+        [Newtonsoft.Json.JsonProperty("RunningReplicas")]
         public long? RunningReplicas{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("TargetReplicas")]
+        [Newtonsoft.Json.JsonProperty("TargetReplicas")]
         public long? TargetReplicas{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ContainerCount")]
+        [Newtonsoft.Json.JsonProperty("ContainerCount")]
         public long? ContainerCount{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("LastObservedTime")]
+        [Newtonsoft.Json.JsonProperty("LastObservedTime")]
         public string LastObservedTime{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
 

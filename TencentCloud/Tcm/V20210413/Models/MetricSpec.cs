@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricSpec : AbstractModel
+    public class MetricSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标来源类型，支持 Pods/Resource
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 使用自定义指标扩进行自动扩缩容
         /// </summary>
-        [JsonProperty("Pods")]
+        [Newtonsoft.Json.JsonProperty("Pods")]
         public PodsMetricSource Pods{ get; set; }
 
         /// <summary>
         /// 使用资源指标扩进行自动扩缩容
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public ResourceMetricSource Resource{ get; set; }
 
 

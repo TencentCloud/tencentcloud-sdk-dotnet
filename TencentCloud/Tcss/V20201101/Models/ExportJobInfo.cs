@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportJobInfo : AbstractModel
+    public class ExportJobInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("JobID")]
+        [Newtonsoft.Json.JsonProperty("JobID")]
         public string JobID{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// 来源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 导出状态
         /// </summary>
-        [JsonProperty("ExportStatus")]
+        [Newtonsoft.Json.JsonProperty("ExportStatus")]
         public string ExportStatus{ get; set; }
 
         /// <summary>
         /// 导出进度
         /// </summary>
-        [JsonProperty("ExportProgress")]
+        [Newtonsoft.Json.JsonProperty("ExportProgress")]
         public long? ExportProgress{ get; set; }
 
         /// <summary>
         /// 失败原因
         /// </summary>
-        [JsonProperty("FailureMsg")]
+        [Newtonsoft.Json.JsonProperty("FailureMsg")]
         public string FailureMsg{ get; set; }
 
         /// <summary>
         /// 超时时间
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public string Timeout{ get; set; }
 
         /// <summary>
         /// 插入时间
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusJobTargets : AbstractModel
+    public class PrometheusJobTargets : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该Job的targets列表
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public PrometheusTarget[] Targets{ get; set; }
 
         /// <summary>
         /// job的名称
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// targets总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 健康的target总数
         /// </summary>
-        [JsonProperty("Up")]
+        [Newtonsoft.Json.JsonProperty("Up")]
         public ulong? Up{ get; set; }
 
 

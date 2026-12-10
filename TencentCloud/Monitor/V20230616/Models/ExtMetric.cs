@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtMetric : AbstractModel
+    public class ExtMetric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 中文指标名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricCName")]
+        [Newtonsoft.Json.JsonProperty("MetricCName")]
         public string MetricCName{ get; set; }
 
         /// <summary>
         /// 中文含义
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CNMeaning")]
+        [Newtonsoft.Json.JsonProperty("CNMeaning")]
         public string CNMeaning{ get; set; }
 
         /// <summary>
         /// 英文含义
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnMeaning")]
+        [Newtonsoft.Json.JsonProperty("EnMeaning")]
         public string EnMeaning{ get; set; }
 
         /// <summary>
         /// 单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 是否配置对外维度
         /// </summary>
-        [JsonProperty("DimensionFlag")]
+        [Newtonsoft.Json.JsonProperty("DimensionFlag")]
         public bool? DimensionFlag{ get; set; }
 
 

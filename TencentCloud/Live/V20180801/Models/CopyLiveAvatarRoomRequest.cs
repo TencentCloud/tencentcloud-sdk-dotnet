@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyLiveAvatarRoomRequest : AbstractModel
+    public class CopyLiveAvatarRoomRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新直播间名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 源数字人直播间 ID。
         /// </summary>
-        [JsonProperty("SourceRoomId")]
+        [Newtonsoft.Json.JsonProperty("SourceRoomId")]
         public string SourceRoomId{ get; set; }
 
         /// <summary>
         /// 是否复制话术列表。默认：true。
         /// </summary>
-        [JsonProperty("IsCopyScript")]
+        [Newtonsoft.Json.JsonProperty("IsCopyScript")]
         public bool? IsCopyScript{ get; set; }
 
         /// <summary>
         /// 操作者。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

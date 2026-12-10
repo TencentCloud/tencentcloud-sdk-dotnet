@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddDspmAssetManagerRequest : AbstractModel
+    public class AddDspmAssetManagerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 管理员uin
         /// </summary>
-        [JsonProperty("IdentifyIds")]
+        [Newtonsoft.Json.JsonProperty("IdentifyIds")]
         public string[] IdentifyIds{ get; set; }
 
         /// <summary>
         /// 资产id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string[] AssetId{ get; set; }
 
 

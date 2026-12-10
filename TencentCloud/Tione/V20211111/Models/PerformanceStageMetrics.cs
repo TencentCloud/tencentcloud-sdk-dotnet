@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PerformanceStageMetrics : AbstractModel
+    public class PerformanceStageMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>并发数</p>
         /// </summary>
-        [JsonProperty("Concurrency")]
+        [Newtonsoft.Json.JsonProperty("Concurrency")]
         public ulong? Concurrency{ get; set; }
 
         /// <summary>
         /// <p>评测配置并发阶段下标</p>
         /// </summary>
-        [JsonProperty("StageIndex")]
+        [Newtonsoft.Json.JsonProperty("StageIndex")]
         public ulong? StageIndex{ get; set; }
 
         /// <summary>
         /// <p>评测状态</p><p>枚举值：</p><ul><li>FAILED： 失败</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>性能指标列表</p>
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public JudgedMetric[] Metrics{ get; set; }
 
         /// <summary>
         /// <p>时序数据</p>
         /// </summary>
-        [JsonProperty("TimeSeriesMetrics")]
+        [Newtonsoft.Json.JsonProperty("TimeSeriesMetrics")]
         public PerformanceTimeSeriesPoint[] TimeSeriesMetrics{ get; set; }
 
         /// <summary>
         /// <p>负载阶段</p>
         /// </summary>
-        [JsonProperty("Load")]
+        [Newtonsoft.Json.JsonProperty("Load")]
         public float? Load{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p><p>参数格式：2026-04-23 12:23:10</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p><p>参数格式：2026-04-23 12:23:10</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrderDto : AbstractModel
+    public class OrderDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Column")]
+        [Newtonsoft.Json.JsonProperty("Column")]
         public string Column{ get; set; }
 
         /// <summary>
         /// 是否升序
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Asc")]
+        [Newtonsoft.Json.JsonProperty("Asc")]
         public bool? Asc{ get; set; }
 
 

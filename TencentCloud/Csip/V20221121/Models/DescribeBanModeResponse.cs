@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBanModeResponse : AbstractModel
+    public class DescribeBanModeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>阻断模式，STANDARD_MODE：标准阻断，DEEP_MODE：深度阻断</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>标准阻断模式的配置</p>
         /// </summary>
-        [JsonProperty("StandardModeConfig")]
+        [Newtonsoft.Json.JsonProperty("StandardModeConfig")]
         public StandardModeConfig StandardModeConfig{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

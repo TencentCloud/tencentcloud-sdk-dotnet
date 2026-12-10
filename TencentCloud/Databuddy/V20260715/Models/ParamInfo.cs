@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamInfo : AbstractModel
+    public class ParamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数ID，创建时无需传入，由服务端生成
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamId")]
+        [Newtonsoft.Json.JsonProperty("ParamId")]
         public string ParamId{ get; set; }
 
         /// <summary>
         /// 参数名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamKey")]
+        [Newtonsoft.Json.JsonProperty("ParamKey")]
         public string ParamKey{ get; set; }
 
         /// <summary>
         /// 参数值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamValue")]
+        [Newtonsoft.Json.JsonProperty("ParamValue")]
         public string ParamValue{ get; set; }
 
 

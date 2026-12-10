@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEipTaskRequest : AbstractModel
+    public class DescribeEipTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EIP查询任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
 

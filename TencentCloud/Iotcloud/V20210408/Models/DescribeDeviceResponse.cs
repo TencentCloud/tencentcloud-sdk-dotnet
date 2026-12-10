@@ -17,184 +17,182 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceResponse : AbstractModel
+    public class DescribeDeviceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备名
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 设备是否在线，0不在线，1在线，3未激活
         /// </summary>
-        [JsonProperty("Online")]
+        [Newtonsoft.Json.JsonProperty("Online")]
         public ulong? Online{ get; set; }
 
         /// <summary>
         /// 设备登录时间
         /// </summary>
-        [JsonProperty("LoginTime")]
+        [Newtonsoft.Json.JsonProperty("LoginTime")]
         public ulong? LoginTime{ get; set; }
 
         /// <summary>
         /// 设备固件版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 设备最后更新时间
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public ulong? LastUpdateTime{ get; set; }
 
         /// <summary>
         /// 设备证书
         /// </summary>
-        [JsonProperty("DeviceCert")]
+        [Newtonsoft.Json.JsonProperty("DeviceCert")]
         public string DeviceCert{ get; set; }
 
         /// <summary>
         /// 设备密钥
         /// </summary>
-        [JsonProperty("DevicePsk")]
+        [Newtonsoft.Json.JsonProperty("DevicePsk")]
         public string DevicePsk{ get; set; }
 
         /// <summary>
         /// 设备属性
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public DeviceTag[] Tags{ get; set; }
 
         /// <summary>
         /// 设备类型
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public ulong? DeviceType{ get; set; }
 
         /// <summary>
         /// 国际移动设备识别码 IMEI
         /// </summary>
-        [JsonProperty("Imei")]
+        [Newtonsoft.Json.JsonProperty("Imei")]
         public string Imei{ get; set; }
 
         /// <summary>
         /// 运营商类型
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public ulong? Isp{ get; set; }
 
         /// <summary>
         /// IP地址
         /// </summary>
-        [JsonProperty("ConnIP")]
+        [Newtonsoft.Json.JsonProperty("ConnIP")]
         public ulong? ConnIP{ get; set; }
 
         /// <summary>
         /// NB IoT运营商处的DeviceID
         /// </summary>
-        [JsonProperty("NbiotDeviceID")]
+        [Newtonsoft.Json.JsonProperty("NbiotDeviceID")]
         [System.Obsolete]
         public string NbiotDeviceID{ get; set; }
 
         /// <summary>
         /// Lora设备的dev eui
         /// </summary>
-        [JsonProperty("LoraDevEui")]
+        [Newtonsoft.Json.JsonProperty("LoraDevEui")]
         public string LoraDevEui{ get; set; }
 
         /// <summary>
         /// Lora设备的mote type
         /// </summary>
-        [JsonProperty("LoraMoteType")]
+        [Newtonsoft.Json.JsonProperty("LoraMoteType")]
         public ulong? LoraMoteType{ get; set; }
 
         /// <summary>
         /// 设备的sdk日志等级
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogLevel")]
+        [Newtonsoft.Json.JsonProperty("LogLevel")]
         public ulong? LogLevel{ get; set; }
 
         /// <summary>
         /// 首次上线时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("FirstOnlineTime")]
         public ulong? FirstOnlineTime{ get; set; }
 
         /// <summary>
         /// 最近下线时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastOfflineTime")]
+        [Newtonsoft.Json.JsonProperty("LastOfflineTime")]
         public ulong? LastOfflineTime{ get; set; }
 
         /// <summary>
         /// 设备创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 设备证书获取状态，0 未获取过设备密钥, 1 已获取过设备密钥
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CertState")]
+        [Newtonsoft.Json.JsonProperty("CertState")]
         public ulong? CertState{ get; set; }
 
         /// <summary>
         /// 设备启用状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableState")]
+        [Newtonsoft.Json.JsonProperty("EnableState")]
         public ulong? EnableState{ get; set; }
 
         /// <summary>
         /// 设备标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public DeviceLabel[] Labels{ get; set; }
 
         /// <summary>
         /// MQTT客户端IP地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientIP")]
+        [Newtonsoft.Json.JsonProperty("ClientIP")]
         public string ClientIP{ get; set; }
 
         /// <summary>
         /// 设备固件更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirmwareUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("FirmwareUpdateTime")]
         public ulong? FirmwareUpdateTime{ get; set; }
 
         /// <summary>
         /// 创建者账号ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateUserId")]
+        [Newtonsoft.Json.JsonProperty("CreateUserId")]
         public ulong? CreateUserId{ get; set; }
 
         /// <summary>
         /// NB IoT运营商处的DeviceID
         /// </summary>
-        [JsonProperty("NBIoTDeviceID")]
+        [Newtonsoft.Json.JsonProperty("NBIoTDeviceID")]
         public string NBIoTDeviceID{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

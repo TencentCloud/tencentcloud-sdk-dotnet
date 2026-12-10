@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessDetailBaseInfo : AbstractModel
+    public class ProcessDetailBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 进程名称
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// 进程pid
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public ulong? ProcessId{ get; set; }
 
         /// <summary>
         /// 进程启动用户
         /// </summary>
-        [JsonProperty("ProcessStartUser")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartUser")]
         public string ProcessStartUser{ get; set; }
 
         /// <summary>
         /// 进程用户组
         /// </summary>
-        [JsonProperty("ProcessUserGroup")]
+        [Newtonsoft.Json.JsonProperty("ProcessUserGroup")]
         public string ProcessUserGroup{ get; set; }
 
         /// <summary>
         /// 进程路径
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// 进程命令行参数
         /// </summary>
-        [JsonProperty("ProcessParam")]
+        [Newtonsoft.Json.JsonProperty("ProcessParam")]
         public string ProcessParam{ get; set; }
 
 

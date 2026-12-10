@@ -17,239 +17,237 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExposesItem : AbstractModel
+    public class ExposesItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云厂商</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>云账号名称</p>
         /// </summary>
-        [JsonProperty("CloudAccountName")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountName")]
         public string CloudAccountName{ get; set; }
 
         /// <summary>
         /// <p>云账号</p>
         /// </summary>
-        [JsonProperty("CloudAccountId")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountId")]
         public string CloudAccountId{ get; set; }
 
         /// <summary>
         /// <p>域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>IP</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>端口或者端口范围</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
-        /// <p>开放</p>
+        /// <p>开放</p><p>枚举值：</p><ul><li>close： 无法访问</li><li>open： 完全开放</li><li>acl： 受限访问</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>风险类型</p>
+        /// <p>风险类型</p><p>枚举值：</p><ul><li>high_risk_port： 高危端口</li><li>no_standard_port： 非标端口</li><li>no_waf_protection： 未接入WAF防护</li><li>other： 其他</li></ul>
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// <p>acl类型</p>
         /// </summary>
-        [JsonProperty("AclType")]
+        [Newtonsoft.Json.JsonProperty("AclType")]
         public string AclType{ get; set; }
 
         /// <summary>
         /// <p>acl列表</p>
         /// </summary>
-        [JsonProperty("AclList")]
+        [Newtonsoft.Json.JsonProperty("AclList")]
         public string AclList{ get; set; }
 
         /// <summary>
         /// <p>资产ID</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>资产类型</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>端口服务数量</p>
         /// </summary>
-        [JsonProperty("PortServiceCount")]
+        [Newtonsoft.Json.JsonProperty("PortServiceCount")]
         public ulong? PortServiceCount{ get; set; }
 
         /// <summary>
         /// <p>高危端口数量</p>
         /// </summary>
-        [JsonProperty("HighRiskPortServiceCount")]
+        [Newtonsoft.Json.JsonProperty("HighRiskPortServiceCount")]
         public ulong? HighRiskPortServiceCount{ get; set; }
 
         /// <summary>
         /// <p>web应用数量</p>
         /// </summary>
-        [JsonProperty("WebAppCount")]
+        [Newtonsoft.Json.JsonProperty("WebAppCount")]
         public ulong? WebAppCount{ get; set; }
 
         /// <summary>
         /// <p>有风险web应用数量</p>
         /// </summary>
-        [JsonProperty("RiskWebAppCount")]
+        [Newtonsoft.Json.JsonProperty("RiskWebAppCount")]
         public ulong? RiskWebAppCount{ get; set; }
 
         /// <summary>
         /// <p>弱口令数量</p>
         /// </summary>
-        [JsonProperty("WeakPasswordCount")]
+        [Newtonsoft.Json.JsonProperty("WeakPasswordCount")]
         public ulong? WeakPasswordCount{ get; set; }
 
         /// <summary>
         /// <p>漏洞数量</p>
         /// </summary>
-        [JsonProperty("VulCount")]
+        [Newtonsoft.Json.JsonProperty("VulCount")]
         public ulong? VulCount{ get; set; }
 
         /// <summary>
         /// <p>首次发现时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>最近更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>实例类型名称</p>
         /// </summary>
-        [JsonProperty("AssetTypeName")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeName")]
         public string AssetTypeName{ get; set; }
 
         /// <summary>
         /// <p>开放状态</p>
         /// </summary>
-        [JsonProperty("DisplayStatus")]
+        [Newtonsoft.Json.JsonProperty("DisplayStatus")]
         public string DisplayStatus{ get; set; }
 
         /// <summary>
         /// <p>端口状态</p>
         /// </summary>
-        [JsonProperty("DisplayRiskType")]
+        [Newtonsoft.Json.JsonProperty("DisplayRiskType")]
         public string DisplayRiskType{ get; set; }
 
         /// <summary>
-        /// <p>扫描任务状态</p>
+        /// <p>扫描任务状态</p><p>枚举值：</p><ul><li>running： 任务运行中</li><li>finish： 任务已完成</li><li>fail： 任务已失败</li><li>stop： 任务已停止</li><li>unknown： 未知</li></ul>
         /// </summary>
-        [JsonProperty("ScanTaskStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanTaskStatus")]
         public string ScanTaskStatus{ get; set; }
 
         /// <summary>
         /// <p>uuid</p>
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// <p>是否进行过安全体检</p>
         /// </summary>
-        [JsonProperty("HasScan")]
+        [Newtonsoft.Json.JsonProperty("HasScan")]
         public string HasScan{ get; set; }
 
         /// <summary>
         /// <p>租户ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>租户ID字符串</p>
         /// </summary>
-        [JsonProperty("AppIdStr")]
+        [Newtonsoft.Json.JsonProperty("AppIdStr")]
         public string AppIdStr{ get; set; }
 
         /// <summary>
         /// <p>记录ID</p>
         /// </summary>
-        [JsonProperty("ExposureID")]
+        [Newtonsoft.Json.JsonProperty("ExposureID")]
         public ulong? ExposureID{ get; set; }
 
         /// <summary>
         /// <p>端口开放数量</p>
         /// </summary>
-        [JsonProperty("PortDetectCount")]
+        [Newtonsoft.Json.JsonProperty("PortDetectCount")]
         public ulong? PortDetectCount{ get; set; }
 
         /// <summary>
         /// <p>端口开放结果</p>
         /// </summary>
-        [JsonProperty("PortDetectResult")]
+        [Newtonsoft.Json.JsonProperty("PortDetectResult")]
         public string PortDetectResult{ get; set; }
 
         /// <summary>
-        /// <p>标签</p>
+        /// <p>标签</p><p>枚举值：</p><ul><li>legit_business： 合理业务</li><li>to_governance： 需要治理</li><li>temporary_open： 临时开放</li></ul>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>待治理风险数量</p>
         /// </summary>
-        [JsonProperty("ToGovernedRiskCount")]
+        [Newtonsoft.Json.JsonProperty("ToGovernedRiskCount")]
         public ulong? ToGovernedRiskCount{ get; set; }
 
         /// <summary>
         /// <p>待治理风险内容</p>
         /// </summary>
-        [JsonProperty("ToGovernedRiskContent")]
+        [Newtonsoft.Json.JsonProperty("ToGovernedRiskContent")]
         public string ToGovernedRiskContent{ get; set; }
 
         /// <summary>
         /// <p>资产类型图标</p>
         /// </summary>
-        [JsonProperty("AssetTypeIconURL")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeIconURL")]
         public string AssetTypeIconURL{ get; set; }
 
         /// <summary>
         /// <p>资产类型3D图标</p>
         /// </summary>
-        [JsonProperty("AssetTypeIconSolidURL")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeIconSolidURL")]
         public string AssetTypeIconSolidURL{ get; set; }
 
 

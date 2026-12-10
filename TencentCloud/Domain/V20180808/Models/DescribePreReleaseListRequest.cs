@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePreReleaseListRequest : AbstractModel
+    public class DescribePreReleaseListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// Keywords+DomainEnd（true）：使用域名结尾关键词进行搜索
         /// Keywords+DomainStart（true）+DomainEnd（true）：使用域名开头或结尾关键词进行搜索
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string Keywords{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// true：是
         /// false：否
         /// </summary>
-        [JsonProperty("DomainStart")]
+        [Newtonsoft.Json.JsonProperty("DomainStart")]
         public bool? DomainStart{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// true：是
         /// false：否
         /// </summary>
-        [JsonProperty("DomainEnd")]
+        [Newtonsoft.Json.JsonProperty("DomainEnd")]
         public bool? DomainEnd{ get; set; }
 
         /// <summary>
@@ -60,43 +58,43 @@ namespace TencentCloud.Domain.V20180808.Models
         /// 15:  创建时间升序
         /// 其他：结束时间升序
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public long? Sort{ get; set; }
 
         /// <summary>
         /// 起始价格
         /// </summary>
-        [JsonProperty("PriceStart")]
+        [Newtonsoft.Json.JsonProperty("PriceStart")]
         public float? PriceStart{ get; set; }
 
         /// <summary>
         /// 结束价格
         /// </summary>
-        [JsonProperty("PriceEnd")]
+        [Newtonsoft.Json.JsonProperty("PriceEnd")]
         public float? PriceEnd{ get; set; }
 
         /// <summary>
         /// 起始域名长度
         /// </summary>
-        [JsonProperty("LengthStart")]
+        [Newtonsoft.Json.JsonProperty("LengthStart")]
         public long? LengthStart{ get; set; }
 
         /// <summary>
         /// 结束域名长度
         /// </summary>
-        [JsonProperty("LengthEnd")]
+        [Newtonsoft.Json.JsonProperty("LengthEnd")]
         public long? LengthEnd{ get; set; }
 
         /// <summary>
         /// 页码（默认为1）
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页显示数（默认为20）
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
@@ -129,7 +127,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// 30="ren"
         /// 31="icu"
         /// </summary>
-        [JsonProperty("Suffix")]
+        [Newtonsoft.Json.JsonProperty("Suffix")]
         public long?[] Suffix{ get; set; }
 
         /// <summary>
@@ -154,7 +152,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// 19:"三杂"
         /// 20:"四杂"
         /// </summary>
-        [JsonProperty("ClassOne")]
+        [Newtonsoft.Json.JsonProperty("ClassOne")]
         public long? ClassOne{ get; set; }
 
         /// <summary>
@@ -168,7 +166,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// 32:"全声母"
         /// 5010:"CVCV"
         /// </summary>
-        [JsonProperty("ClassTwo")]
+        [Newtonsoft.Json.JsonProperty("ClassTwo")]
         public long?[] ClassTwo{ get; set; }
 
         /// <summary>
@@ -234,7 +232,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// 1122:"AABB"
         /// 1212:"ABAB"
         /// </summary>
-        [JsonProperty("ClassThree")]
+        [Newtonsoft.Json.JsonProperty("ClassThree")]
         public long?[] ClassThree{ get; set; }
 
         /// <summary>
@@ -244,19 +242,19 @@ namespace TencentCloud.Domain.V20180808.Models
         /// 4:"仅含1种字母"
         /// 8:"仅含1种数字"
         /// </summary>
-        [JsonProperty("ClassFour")]
+        [Newtonsoft.Json.JsonProperty("ClassFour")]
         public long?[] ClassFour{ get; set; }
 
         /// <summary>
         /// 是否以域名开头排除关键词进行搜索
         /// </summary>
-        [JsonProperty("FilterStart")]
+        [Newtonsoft.Json.JsonProperty("FilterStart")]
         public bool? FilterStart{ get; set; }
 
         /// <summary>
         /// 是否以域名结尾排除关键词进行搜索
         /// </summary>
-        [JsonProperty("FilterEnd")]
+        [Newtonsoft.Json.JsonProperty("FilterEnd")]
         public bool? FilterEnd{ get; set; }
 
         /// <summary>
@@ -266,32 +264,32 @@ namespace TencentCloud.Domain.V20180808.Models
         /// FilterWords+FilterEnd（true）：使用域名结尾排除关键词进行搜索
         /// FilterWords+FilterStart（true）+FilterEnd（true）：使用域名开头或结尾排除关键词进行搜索
         /// </summary>
-        [JsonProperty("FilterWords")]
+        [Newtonsoft.Json.JsonProperty("FilterWords")]
         public string FilterWords{ get; set; }
 
         /// <summary>
         /// 交易类型（目前只支持10）
         /// 10: 预释放域名
         /// </summary>
-        [JsonProperty("TransType")]
+        [Newtonsoft.Json.JsonProperty("TransType")]
         public long? TransType{ get; set; }
 
         /// <summary>
         /// 是否搜索白金域名（默认值为false）
         /// </summary>
-        [JsonProperty("IsTop")]
+        [Newtonsoft.Json.JsonProperty("IsTop")]
         public bool? IsTop{ get; set; }
 
         /// <summary>
         /// 结束时间排序 desc:倒序 asc:正序
         /// </summary>
-        [JsonProperty("EndTimeSort")]
+        [Newtonsoft.Json.JsonProperty("EndTimeSort")]
         public string EndTimeSort{ get; set; }
 
         /// <summary>
         /// 结束时间（YYYY-MM-DD）
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGlobalDomainDnsRequest : AbstractModel
+    public class CreateGlobalDomainDnsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// 通道ID列表
         /// </summary>
-        [JsonProperty("ProxyIdList")]
+        [Newtonsoft.Json.JsonProperty("ProxyIdList")]
         public string[] ProxyIdList{ get; set; }
 
         /// <summary>
         /// 国家ID列表
         /// </summary>
-        [JsonProperty("NationCountryInnerCodes")]
+        [Newtonsoft.Json.JsonProperty("NationCountryInnerCodes")]
         public string[] NationCountryInnerCodes{ get; set; }
 
 

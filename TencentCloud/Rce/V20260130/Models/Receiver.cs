@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Receiver : AbstractModel
+    public class Receiver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>接收者账号ID</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>接收者账号信息</p>
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public User UserInfo{ get; set; }
 
         /// <summary>
         /// <p>接收者角色信息</p>
         /// </summary>
-        [JsonProperty("RoleInfo")]
+        [Newtonsoft.Json.JsonProperty("RoleInfo")]
         public Role RoleInfo{ get; set; }
 
 

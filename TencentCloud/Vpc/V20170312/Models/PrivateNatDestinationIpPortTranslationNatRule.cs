@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivateNatDestinationIpPortTranslationNatRule : AbstractModel
+    public class PrivateNatDestinationIpPortTranslationNatRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 映射前端口
         /// </summary>
-        [JsonProperty("OriginalPort")]
+        [Newtonsoft.Json.JsonProperty("OriginalPort")]
         public long? OriginalPort{ get; set; }
 
         /// <summary>
         /// 映射前IP
         /// </summary>
-        [JsonProperty("OriginalIp")]
+        [Newtonsoft.Json.JsonProperty("OriginalIp")]
         public string OriginalIp{ get; set; }
 
         /// <summary>
         /// 映射后端口
         /// </summary>
-        [JsonProperty("TranslationPort")]
+        [Newtonsoft.Json.JsonProperty("TranslationPort")]
         public long? TranslationPort{ get; set; }
 
         /// <summary>
         /// 映射后IP
         /// </summary>
-        [JsonProperty("TranslationIp")]
+        [Newtonsoft.Json.JsonProperty("TranslationIp")]
         public string TranslationIp{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

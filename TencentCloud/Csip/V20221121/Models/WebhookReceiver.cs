@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebhookReceiver : AbstractModel
+    public class WebhookReceiver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>机器人 ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>机器人名称<br>入参限制：长度 1-20 个字符</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>机器人类型<br>枚举值：<br>WEBHOOK：webhook 类型<br>SCF：云函数类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Webhook 地址，仅 Type=WEBHOOK 时返回，否则为空串</p>
         /// </summary>
-        [JsonProperty("WebhookAddr")]
+        [Newtonsoft.Json.JsonProperty("WebhookAddr")]
         public string WebhookAddr{ get; set; }
 
         /// <summary>
         /// <p>云函数地域，仅 Type=SCF 时返回</p>
         /// </summary>
-        [JsonProperty("SCFRegion")]
+        [Newtonsoft.Json.JsonProperty("SCFRegion")]
         public string SCFRegion{ get; set; }
 
         /// <summary>
         /// <p>云函数命名空间，仅 Type=SCF 时返回</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>云函数函数名，仅 Type=SCF 时返回</p>
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// <p>云函数函数版本，仅 Type=SCF 时返回</p>
         /// </summary>
-        [JsonProperty("FunctionVersion")]
+        [Newtonsoft.Json.JsonProperty("FunctionVersion")]
         public string FunctionVersion{ get; set; }
 
         /// <summary>
         /// <p>云函数函数别名，仅 Type=SCF 时返回</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
 

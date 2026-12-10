@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudstudio.V20230508.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkspacesRequest : AbstractModel
+    public class DescribeWorkspacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间名称过滤条件</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

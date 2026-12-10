@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBusinessResourcePageRsp : AbstractModel
+    public class DescribeBusinessResourcePageRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页公共对象
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public Paging Page{ get; set; }
 
         /// <summary>
         /// 业务资源列表数据对象集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public DescribeBusinessResourceData[] Items{ get; set; }
 
 

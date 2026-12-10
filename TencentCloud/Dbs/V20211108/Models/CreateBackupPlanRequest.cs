@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackupPlanRequest : AbstractModel
+    public class CreateBackupPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源端数据库类型。当前支持值为: ["mysql","cynosdbmysql","percona","mariadb","tdsqlmysql"]。
         /// </summary>
-        [JsonProperty("DatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DatabaseType")]
         public string DatabaseType{ get; set; }
 
         /// <summary>
         /// 备份方式。当前仅支持"logical"，即逻辑备份。
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// 规格。当前支持值为: ["micro","small","medium","large","xlarge"]。默认为"small"。
         /// </summary>
-        [JsonProperty("InstanceClass")]
+        [Newtonsoft.Json.JsonProperty("InstanceClass")]
         public string InstanceClass{ get; set; }
 
         /// <summary>
         /// 购买时长，单位为月，默认值为1。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 计费模式。当前仅支持"prepay"，即包年包月。
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public string PayType{ get; set; }
 
         /// <summary>
         /// 购买数量。取值范围为[1, 10]，默认值为1。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 自动续费标识。1 - 开启自动续费；0 - 不开启自动续费。
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public long? AutoRenew{ get; set; }
 
         /// <summary>
         /// 标签值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

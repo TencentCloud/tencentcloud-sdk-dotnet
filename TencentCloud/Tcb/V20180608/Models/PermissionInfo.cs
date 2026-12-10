@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PermissionInfo : AbstractModel
+    public class PermissionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,19 +29,19 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// "ADMINONLY",  //仅管理员可操作  
         /// "CUSTOM",     // 安全规则
         /// </summary>
-        [JsonProperty("AclTag")]
+        [Newtonsoft.Json.JsonProperty("AclTag")]
         public string AclTag{ get; set; }
 
         /// <summary>
         /// 云开发环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 自定义规则
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddSignStatus : AbstractModel
+    public class AddSignStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 签名ID。
         /// </summary>
-        [JsonProperty("SignId")]
+        [Newtonsoft.Json.JsonProperty("SignId")]
         public ulong? SignId{ get; set; }
 
 

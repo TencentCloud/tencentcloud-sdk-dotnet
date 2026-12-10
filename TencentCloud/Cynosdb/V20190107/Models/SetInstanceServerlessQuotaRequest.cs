@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetInstanceServerlessQuotaRequest : AbstractModel
+    public class SetInstanceServerlessQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>实例SLS规格配置</p>
         /// </summary>
-        [JsonProperty("ServerlessQuotaConfigs")]
+        [Newtonsoft.Json.JsonProperty("ServerlessQuotaConfigs")]
         public ServerlessQuotaConfig[] ServerlessQuotaConfigs{ get; set; }
 
 

@@ -17,24 +17,28 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RewriteItem : AbstractModel
+    public class RewriteItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>源模型名（重写规则的 key）。</p><p>特殊值 <code>default</code> 表示兜底规则（命中所有未显式列出的源模型）。</p>
         /// </summary>
-        [JsonProperty("SourceModel")]
+        [Newtonsoft.Json.JsonProperty("SourceModel")]
         public string SourceModel{ get; set; }
 
         /// <summary>
         /// <p>目标模型名（重写规则的 value）。</p>
         /// </summary>
-        [JsonProperty("TargetModel")]
+        [Newtonsoft.Json.JsonProperty("TargetModel")]
         public string TargetModel{ get; set; }
+
+        /// <summary>
+        /// <p>模型输出模态。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Capability")]
+        public string Capability{ get; set; }
 
 
         /// <summary>
@@ -44,6 +48,7 @@ namespace TencentCloud.Clb.V20180317.Models
         {
             this.SetParamSimple(map, prefix + "SourceModel", this.SourceModel);
             this.SetParamSimple(map, prefix + "TargetModel", this.TargetModel);
+            this.SetParamSimple(map, prefix + "Capability", this.Capability);
         }
     }
 }

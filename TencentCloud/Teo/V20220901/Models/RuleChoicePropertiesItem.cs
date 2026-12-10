@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleChoicePropertiesItem : AbstractModel
+    public class RuleChoicePropertiesItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -37,38 +35,38 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> CUSTOM_NUM：参数值用户自定义，整型类型；</li>
         /// <li> CUSTOM_STRING：参数值用户自定义，字符串类型。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 参数值的可选值。
         /// 注意：若参数值为用户自定义则该数组为空数组。
         /// </summary>
-        [JsonProperty("ChoicesValue")]
+        [Newtonsoft.Json.JsonProperty("ChoicesValue")]
         public string[] ChoicesValue{ get; set; }
 
         /// <summary>
         /// 数值参数的最小值，非数值参数或 Min 和 Max 值都为 0 则此项无意义。
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public long? Min{ get; set; }
 
         /// <summary>
         /// 数值参数的最大值，非数值参数或 Min 和 Max 值都为 0 则此项无意义。
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public long? Max{ get; set; }
 
         /// <summary>
         /// 参数值是否支持多选或者填写多个。
         /// </summary>
-        [JsonProperty("IsMultiple")]
+        [Newtonsoft.Json.JsonProperty("IsMultiple")]
         public bool? IsMultiple{ get; set; }
 
         /// <summary>
         /// 是否允许为空。
         /// </summary>
-        [JsonProperty("IsAllowEmpty")]
+        [Newtonsoft.Json.JsonProperty("IsAllowEmpty")]
         public bool? IsAllowEmpty{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> 成员参数 Id 为 Action：RuleAction 选择 RewirteAction；</li>
         /// <li> 成员参数 Id 为 StatusCode：RuleAction 选择 CodeAction。</li>
         /// </summary>
-        [JsonProperty("ExtraParameter")]
+        [Newtonsoft.Json.JsonProperty("ExtraParameter")]
         public RuleExtraParameter ExtraParameter{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLogExportRequest : AbstractModel
+    public class DeleteLogExportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志导出ID
         /// </summary>
-        [JsonProperty("ExportId")]
+        [Newtonsoft.Json.JsonProperty("ExportId")]
         public string ExportId{ get; set; }
 
 

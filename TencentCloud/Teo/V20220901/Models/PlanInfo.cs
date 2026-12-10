@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlanInfo : AbstractModel
+    public class PlanInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> CNY ：人民币结算； </li>
         /// <li> USD ：美元结算。</li>
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// 套餐所含流量，该流量数值为安全加速流量，内容加速流量和智能加速流量的总和（单位：字节）。
         /// </summary>
-        [JsonProperty("Flux")]
+        [Newtonsoft.Json.JsonProperty("Flux")]
         public ulong? Flux{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> M ：按分钟结算；</li>
         /// <li> s ：按秒结算。 </li>
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public string Frequency{ get; set; }
 
         /// <summary>
@@ -64,25 +62,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> ent_global ：全球内容分发网络（包括中国大陆）企业版套餐； </li>
         /// <li> ent_global_with_bot ：全球内容分发网络（包括中国大陆）企业版套餐附带bot管理。</li>
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
         /// <summary>
         /// 套餐价格（单位：分）。
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public float? Price{ get; set; }
 
         /// <summary>
         /// 套餐所含请求次数，该请求次数为安全加速请求次数。（单位：次）。
         /// </summary>
-        [JsonProperty("Request")]
+        [Newtonsoft.Json.JsonProperty("Request")]
         public ulong? Request{ get; set; }
 
         /// <summary>
         /// 套餐所能绑定的站点个数。
         /// </summary>
-        [JsonProperty("SiteNumber")]
+        [Newtonsoft.Json.JsonProperty("SiteNumber")]
         public ulong? SiteNumber{ get; set; }
 
         /// <summary>
@@ -91,7 +89,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> overseas ：全球（不包括中国大陆）；</li>
         /// <li> global ：全球（包括中国大陆）。 </li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

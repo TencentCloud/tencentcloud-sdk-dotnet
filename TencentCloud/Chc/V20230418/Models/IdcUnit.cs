@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IdcUnit : AbstractModel
+    public class IdcUnit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机房管理单元 ID
         /// </summary>
-        [JsonProperty("IdcUnitId")]
+        [Newtonsoft.Json.JsonProperty("IdcUnitId")]
         public ulong? IdcUnitId{ get; set; }
 
         /// <summary>
         /// 机房管理单元名称
         /// </summary>
-        [JsonProperty("IdcUnitName")]
+        [Newtonsoft.Json.JsonProperty("IdcUnitName")]
         public string IdcUnitName{ get; set; }
 
         /// <summary>
         /// 围笼列表
         /// </summary>
-        [JsonProperty("CageSet")]
+        [Newtonsoft.Json.JsonProperty("CageSet")]
         public Cage[] CageSet{ get; set; }
 
 

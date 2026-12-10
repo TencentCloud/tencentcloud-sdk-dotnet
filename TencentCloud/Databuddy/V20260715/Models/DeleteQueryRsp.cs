@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteQueryRsp : AbstractModel
+    public class DeleteQueryRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SQL脚本ID
         /// </summary>
-        [JsonProperty("QueryId")]
+        [Newtonsoft.Json.JsonProperty("QueryId")]
         public string QueryId{ get; set; }
 
         /// <summary>
         /// 操作状态：true(成功) 或 false(失败)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

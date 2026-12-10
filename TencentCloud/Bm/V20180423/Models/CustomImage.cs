@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomImage : AbstractModel
+    public class CustomImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像ID
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 镜像别名
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 镜像状态码
         /// </summary>
-        [JsonProperty("ImageStatus")]
+        [Newtonsoft.Json.JsonProperty("ImageStatus")]
         public ulong? ImageStatus{ get; set; }
 
         /// <summary>
         /// 镜像OS名
         /// </summary>
-        [JsonProperty("OsClass")]
+        [Newtonsoft.Json.JsonProperty("OsClass")]
         public string OsClass{ get; set; }
 
         /// <summary>
         /// 镜像OS版本
         /// </summary>
-        [JsonProperty("OsVersion")]
+        [Newtonsoft.Json.JsonProperty("OsVersion")]
         public string OsVersion{ get; set; }
 
         /// <summary>
         /// OS是64还是32位
         /// </summary>
-        [JsonProperty("OsBit")]
+        [Newtonsoft.Json.JsonProperty("OsBit")]
         public ulong? OsBit{ get; set; }
 
         /// <summary>
         /// 镜像大小(M)
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public ulong? ImageSize{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 分区信息
         /// </summary>
-        [JsonProperty("PartitionInfoSet")]
+        [Newtonsoft.Json.JsonProperty("PartitionInfoSet")]
         public PartitionInfo[] PartitionInfoSet{ get; set; }
 
         /// <summary>
         /// 适用机型
         /// </summary>
-        [JsonProperty("DeviceClassCode")]
+        [Newtonsoft.Json.JsonProperty("DeviceClassCode")]
         public string DeviceClassCode{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// 原始镜像id
         /// </summary>
-        [JsonProperty("OsTypeId")]
+        [Newtonsoft.Json.JsonProperty("OsTypeId")]
         public ulong? OsTypeId{ get; set; }
 
 

@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoundPlayRequest : AbstractModel
+    public class ModifyRoundPlayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 轮播播单唯一标识。
         /// </summary>
-        [JsonProperty("RoundPlayId")]
+        [Newtonsoft.Json.JsonProperty("RoundPlayId")]
         public string RoundPlayId{ get; set; }
 
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// 启播时间，格式按照 ISO 8601标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#52)。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 轮播列表。
         /// <li>数组长度限制：100。</li>
         /// </summary>
-        [JsonProperty("RoundPlaylist")]
+        [Newtonsoft.Json.JsonProperty("RoundPlaylist")]
         public RoundPlayListItemInfo[] RoundPlaylist{ get; set; }
 
         /// <summary>
         /// 轮播播单名称，长度限制：64 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 轮播播单描述信息，长度限制：256 个字符。
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 播放状态，可选值：<li>Disabled：停止播放。</li><li>Enabled：启播时长到达后启动播放。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -72,13 +70,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Loop：循环播放播单；</li>
         /// <li>Linear：单次播放，播单播放完停止播放。</li>
         /// </summary>
-        [JsonProperty("PlayBackMode")]
+        [Newtonsoft.Json.JsonProperty("PlayBackMode")]
         public string PlayBackMode{ get; set; }
 
         /// <summary>
         /// 过期时间，格式按照 ISO 8601标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#52)，过期后将停止播放。“9999-12-31T23:59:59+08:00”表示不过期。
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
 

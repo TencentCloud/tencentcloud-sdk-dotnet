@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTagKeysRequest : AbstractModel
+    public class GetTagKeysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>从上一页的响应中获取的下一页的Token值。如果是第一次请求，设置为空。</p>
         /// </summary>
-        [JsonProperty("PaginationToken")]
+        [Newtonsoft.Json.JsonProperty("PaginationToken")]
         public string PaginationToken{ get; set; }
 
         /// <summary>
         /// <p>每一页返回的数据最大条数，最大1000。缺省值：50。</p>
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
         /// <summary>
         /// <p>标签类型。取值： Custom：自定义标签。 System：系统标签。 All：全部标签。 默认值：All。</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
 

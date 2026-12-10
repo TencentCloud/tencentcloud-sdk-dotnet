@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupDownloadTaskStatus : AbstractModel
+    public class BackupDownloadTaskStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分片名。
         /// </summary>
-        [JsonProperty("ReplicaSetId")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSetId")]
         public string ReplicaSetId{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 3：下载失败。
         /// - 4：等待重试。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

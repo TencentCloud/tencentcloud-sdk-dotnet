@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePullStreamConfigsRequest : AbstractModel
+    public class DescribePullStreamConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置 ID。
         /// 获取途径：从 CreatePullStreamConfig 接口返回值获取。
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
 

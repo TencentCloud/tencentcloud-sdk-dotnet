@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterExternalServiceInfo : AbstractModel
+    public class ClusterExternalServiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 依赖关系，0:被其他集群依赖，1:依赖其他集群
         /// </summary>
-        [JsonProperty("DependType")]
+        [Newtonsoft.Json.JsonProperty("DependType")]
         public long? DependType{ get; set; }
 
         /// <summary>
         /// 共用组件
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// 共用集群
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 共用集群状态
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public long? ClusterStatus{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRabbitMQServerlessVirtualHostRequest : AbstractModel
+    public class ModifyRabbitMQServerlessVirtualHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// vhost名
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// vhost描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 消息轨迹开关,true打开,false关闭
         /// </summary>
-        [JsonProperty("TraceFlag")]
+        [Newtonsoft.Json.JsonProperty("TraceFlag")]
         public bool? TraceFlag{ get; set; }
 
 

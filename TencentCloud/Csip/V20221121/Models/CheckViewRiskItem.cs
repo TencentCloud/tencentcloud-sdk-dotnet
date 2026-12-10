@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckViewRiskItem : AbstractModel
+    public class CheckViewRiskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>检查项规则ID</p>
         /// </summary>
-        [JsonProperty("RiskRuleId")]
+        [Newtonsoft.Json.JsonProperty("RiskRuleId")]
         public string RiskRuleId{ get; set; }
 
         /// <summary>
         /// <p>风险名称</p>
         /// </summary>
-        [JsonProperty("RiskTitle")]
+        [Newtonsoft.Json.JsonProperty("RiskTitle")]
         public string RiskTitle{ get; set; }
 
         /// <summary>
-        /// <p>检查类型</p>
+        /// <p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public string CheckType{ get; set; }
 
         /// <summary>
-        /// <p>风险等级</p>
+        /// <p>风险等级</p><p>枚举值：</p><ul><li>critical： 严重</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
         /// <summary>
         /// <p>存在1个风险项</p>
         /// </summary>
-        [JsonProperty("RiskDesc")]
+        [Newtonsoft.Json.JsonProperty("RiskDesc")]
         public string RiskDesc{ get; set; }
 
         /// <summary>
         /// <p>首次发现时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>风险更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>云厂商</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
-        /// <p>风险状态</p>
+        /// <p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public ulong? RiskStatus{ get; set; }
 
         /// <summary>
         /// <p>受影响资产数量</p>
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public ulong? AssetCount{ get; set; }
 
         /// <summary>
         /// <p>风险数量</p>
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public ulong? RiskCount{ get; set; }
 
         /// <summary>
         /// <p>资产类型</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>事件类型</p>
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
-        /// <p>处置分类</p>
+        /// <p>处置分类</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
         /// </summary>
-        [JsonProperty("Classify")]
+        [Newtonsoft.Json.JsonProperty("Classify")]
         public string Classify{ get; set; }
 
         /// <summary>
         /// <p>cspm规范条款</p>
         /// </summary>
-        [JsonProperty("StandardTerms")]
+        [Newtonsoft.Json.JsonProperty("StandardTerms")]
         public StandardTerm[] StandardTerms{ get; set; }
 
         /// <summary>
         /// <p>资产类型图标</p>
         /// </summary>
-        [JsonProperty("AssetTypeIconURL")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeIconURL")]
         public string AssetTypeIconURL{ get; set; }
 
 

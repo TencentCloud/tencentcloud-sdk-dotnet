@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWConsumerGroupAIQuotaAllocationResult : AbstractModel
+    public class AIGWConsumerGroupAIQuotaAllocationResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>下级分支有效组织配额及本组全部直属成员的已启用配额配置合计。自定义和同步组织均不按 IsPrimary 筛选；按各分支第一层有效预算边界累计，中间节点无有效配额时继续向下展开，同一资源规则只计一次。不包含本组自身规则，不是实际用量。</p>
         /// </summary>
-        [JsonProperty("AllocatedQuota")]
+        [Newtonsoft.Json.JsonProperty("AllocatedQuota")]
         public long? AllocatedQuota{ get; set; }
 
         /// <summary>
         /// <p>建议可配置总限额。自定义和同步组织均按全部父路径寻找同类型、同周期的最近有效配额祖先，扣除各祖先其他分支和直属成员的有效分配后，取各路径建议值的最小值。排除当前子树原占用，仍能从其他分支到达的共享资源继续计入并去重。所有父路径均无有效祖先配额时省略，表示无上级限额约束；0 表示建议空间耗尽。不是可追加量，不作为保存校验。</p>
         /// </summary>
-        [JsonProperty("SuggestedQuotaLimit")]
+        [Newtonsoft.Json.JsonProperty("SuggestedQuotaLimit")]
         public long? SuggestedQuotaLimit{ get; set; }
 
 

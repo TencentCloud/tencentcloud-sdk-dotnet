@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJudgedDatumRequest : AbstractModel
+    public class DescribeJudgedDatumRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>评测集索引，从1开始</p>
         /// </summary>
-        [JsonProperty("DatasetIndex")]
+        [Newtonsoft.Json.JsonProperty("DatasetIndex")]
         public ulong? DatasetIndex{ get; set; }
 
         /// <summary>
         /// <p>Name: Status     // - ALL:全部     // - FAILED:失败     // - SUCCEEDED:成功</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>第几条（由于是offset故从0开始）</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>评测指标分数范围筛选条件</p>
         /// </summary>
-        [JsonProperty("MetricScoreRangeFilter")]
+        [Newtonsoft.Json.JsonProperty("MetricScoreRangeFilter")]
         public MetricScoreRange MetricScoreRangeFilter{ get; set; }
 
 

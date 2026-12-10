@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopVulScanTaskRequest : AbstractModel
+    public class StopVulScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本地镜像漏洞扫描任务ID
         /// </summary>
-        [JsonProperty("LocalTaskID")]
+        [Newtonsoft.Json.JsonProperty("LocalTaskID")]
         public long? LocalTaskID{ get; set; }
 
         /// <summary>
         /// 本地镜像ID，无则全部
         /// </summary>
-        [JsonProperty("LocalImageIDs")]
+        [Newtonsoft.Json.JsonProperty("LocalImageIDs")]
         public string[] LocalImageIDs{ get; set; }
 
         /// <summary>
         /// 仓库镜像ID，无则全部
         /// </summary>
-        [JsonProperty("RegistryImageIDs")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageIDs")]
         public ulong?[] RegistryImageIDs{ get; set; }
 
         /// <summary>
         /// 仓库镜像漏洞扫描任务ID
         /// </summary>
-        [JsonProperty("RegistryTaskID")]
+        [Newtonsoft.Json.JsonProperty("RegistryTaskID")]
         public long? RegistryTaskID{ get; set; }
 
 

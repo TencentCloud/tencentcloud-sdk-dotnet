@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEnterpriseSGRuleProgressResponse : AbstractModel
+    public class DescribeEnterpriseSGRuleProgressResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0-100，代表下发进度百分比
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// 是否用户中止 用户中止返回true
         /// </summary>
-        [JsonProperty("UserStopped")]
+        [Newtonsoft.Json.JsonProperty("UserStopped")]
         public bool? UserStopped{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

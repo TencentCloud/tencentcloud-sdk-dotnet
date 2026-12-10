@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageTimePoint : AbstractModel
+    public class UsageTimePoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>时间 YYYY-MM-DD HH:00:00</p>
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// <p>上报量</p>
         /// </summary>
-        [JsonProperty("ReportVolume")]
+        [Newtonsoft.Json.JsonProperty("ReportVolume")]
         public long? ReportVolume{ get; set; }
 
         /// <summary>
         /// <p>聚合桶时间。与旧字段 Time 同源，保留 Time 及其格式；按查询服务运行时区输出。</p><p>参数格式：RFC3339，带数值时区偏移，例如 2026-10-01T00:00:00+08:00。</p>
         /// </summary>
-        [JsonProperty("Datetime")]
+        [Newtonsoft.Json.JsonProperty("Datetime")]
         public string Datetime{ get; set; }
 
 

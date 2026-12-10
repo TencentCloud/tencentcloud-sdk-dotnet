@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBSyncModeRequest : AbstractModel
+    public class ModifyDBSyncModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待修改同步模式的实例ID。形如：dcdbt-ow728lmc。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 同步模式：0 异步，1 强同步， 2 强同步可退化
         /// </summary>
-        [JsonProperty("SyncMode")]
+        [Newtonsoft.Json.JsonProperty("SyncMode")]
         public long? SyncMode{ get; set; }
 
 

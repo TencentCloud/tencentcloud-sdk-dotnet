@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateServerFlowSignResponse : AbstractModel
+    public class CreateServerFlowSignResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 0：失败
         /// 1：成功
         /// </summary>
-        [JsonProperty("SignStatus")]
+        [Newtonsoft.Json.JsonProperty("SignStatus")]
         public long? SignStatus{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

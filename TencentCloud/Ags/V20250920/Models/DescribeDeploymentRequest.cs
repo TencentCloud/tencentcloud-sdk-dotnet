@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeploymentRequest : AbstractModel
+    public class DescribeDeploymentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待查询的 Deployment ID。</p>
         /// </summary>
-        [JsonProperty("DeploymentId")]
+        [Newtonsoft.Json.JsonProperty("DeploymentId")]
         public string DeploymentId{ get; set; }
 
 

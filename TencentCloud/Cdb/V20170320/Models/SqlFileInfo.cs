@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SqlFileInfo : AbstractModel
+    public class SqlFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 上传时间
         /// </summary>
-        [JsonProperty("UploadTime")]
+        [Newtonsoft.Json.JsonProperty("UploadTime")]
         public string UploadTime{ get; set; }
 
         /// <summary>
         /// 上传进度
         /// </summary>
-        [JsonProperty("UploadInfo")]
+        [Newtonsoft.Json.JsonProperty("UploadInfo")]
         public UploadInfo UploadInfo{ get; set; }
 
         /// <summary>
         /// 文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件大小，单位为Bytes
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// 上传是否完成标志，可选值：0 - 未完成，1 - 已完成
         /// </summary>
-        [JsonProperty("IsUploadFinished")]
+        [Newtonsoft.Json.JsonProperty("IsUploadFinished")]
         public long? IsUploadFinished{ get; set; }
 
         /// <summary>
         /// 文件ID
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
 

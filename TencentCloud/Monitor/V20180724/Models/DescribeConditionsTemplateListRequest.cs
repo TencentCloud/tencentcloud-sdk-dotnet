@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConditionsTemplateListRequest : AbstractModel
+    public class DescribeConditionsTemplateListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>固定值，为&quot;monitor&quot;</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>视图名，由 <a href="https://cloud.tencent.com/document/product/248/48683">DescribeAllNamespaces</a> 获得。对于云产品监控，取接口出参的 QceNamespacesNew.N.Id，例如 cvm_device</p>
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// <p>根据触发条件模板名称过滤查询</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>根据触发条件模板ID过滤查询</p>
         /// </summary>
-        [JsonProperty("GroupID")]
+        [Newtonsoft.Json.JsonProperty("GroupID")]
         public string GroupID{ get; set; }
 
         /// <summary>
         /// <p>分页参数，每页返回的数量，取值1~100，默认20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页参数，页偏移量，从0开始计数，默认0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>指定按更新时间的排序方式，asc=升序, desc=降序</p>
         /// </summary>
-        [JsonProperty("UpdateTimeOrder")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimeOrder")]
         public string UpdateTimeOrder{ get; set; }
 
         /// <summary>
         /// <p>指定按绑定策略数目的排序方式，asc=升序, desc=降序</p>
         /// </summary>
-        [JsonProperty("PolicyCountOrder")]
+        [Newtonsoft.Json.JsonProperty("PolicyCountOrder")]
         public string PolicyCountOrder{ get; set; }
 
 

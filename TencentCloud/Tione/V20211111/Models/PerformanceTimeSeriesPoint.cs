@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PerformanceTimeSeriesPoint : AbstractModel
+    public class PerformanceTimeSeriesPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据点时间戳，RFC3339 格式，如 `2026-04-01T10:00:30+08:00`
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// 距离评测开始的秒数
         /// </summary>
-        [JsonProperty("ElapsedSeconds")]
+        [Newtonsoft.Json.JsonProperty("ElapsedSeconds")]
         public ulong? ElapsedSeconds{ get; set; }
 
         /// <summary>
         /// 该时刻的各项指标值
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public JudgedMetric[] Metrics{ get; set; }
 
 

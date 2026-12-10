@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InitializeCloudRunResourceRequest : AbstractModel
+    public class InitializeCloudRunResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>tcbr,run,weda,baas</p>
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// <p>环境ID 云开发平台必填</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>私有网络Id</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网列表</p>
         /// </summary>
-        [JsonProperty("SubNetIds")]
+        [Newtonsoft.Json.JsonProperty("SubNetIds")]
         public string[] SubNetIds{ get; set; }
 
         /// <summary>
         /// <p>来源：wechat | cloud | weda</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>渠道：wechat | cloud | weda</p>
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
 

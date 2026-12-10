@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EipAclMap : AbstractModel
+    public class EipAclMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EIP 实例 ID
         /// </summary>
-        [JsonProperty("EipId")]
+        [Newtonsoft.Json.JsonProperty("EipId")]
         public string EipId{ get; set; }
 
         /// <summary>
         /// ACL 实例 ID
         /// </summary>
-        [JsonProperty("AclId")]
+        [Newtonsoft.Json.JsonProperty("AclId")]
         public string AclId{ get; set; }
 
 

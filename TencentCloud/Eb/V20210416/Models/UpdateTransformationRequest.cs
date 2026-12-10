@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTransformationRequest : AbstractModel
+    public class UpdateTransformationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件集ID
         /// </summary>
-        [JsonProperty("EventBusId")]
+        [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 转换器id
         /// </summary>
-        [JsonProperty("TransformationId")]
+        [Newtonsoft.Json.JsonProperty("TransformationId")]
         public string TransformationId{ get; set; }
 
         /// <summary>
         /// 一个转换规则列表，当前仅限定一个
         /// </summary>
-        [JsonProperty("Transformations")]
+        [Newtonsoft.Json.JsonProperty("Transformations")]
         public Transformation[] Transformations{ get; set; }
 
 

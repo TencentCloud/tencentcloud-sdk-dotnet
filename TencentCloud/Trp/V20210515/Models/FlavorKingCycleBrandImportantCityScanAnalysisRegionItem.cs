@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlavorKingCycleBrandImportantCityScanAnalysisRegionItem : AbstractModel
+    public class FlavorKingCycleBrandImportantCityScanAnalysisRegionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>口味王分布</p>
         /// </summary>
-        [JsonProperty("Ratio")]
+        [Newtonsoft.Json.JsonProperty("Ratio")]
         public float? Ratio{ get; set; }
 
         /// <summary>
         /// <p>口味王市场份额</p>
         /// </summary>
-        [JsonProperty("MarketShare")]
+        [Newtonsoft.Json.JsonProperty("MarketShare")]
         public float? MarketShare{ get; set; }
 
         /// <summary>
         /// <p>其他品牌市场份额</p>
         /// </summary>
-        [JsonProperty("OtherMarketShare")]
+        [Newtonsoft.Json.JsonProperty("OtherMarketShare")]
         public float? OtherMarketShare{ get; set; }
 
         /// <summary>
         /// <p>上周期口味王分布</p>
         /// </summary>
-        [JsonProperty("LastCycleRatio")]
+        [Newtonsoft.Json.JsonProperty("LastCycleRatio")]
         public float? LastCycleRatio{ get; set; }
 
         /// <summary>
         /// <p>上周期口味王市场份额</p>
         /// </summary>
-        [JsonProperty("LastCycleMarketShare")]
+        [Newtonsoft.Json.JsonProperty("LastCycleMarketShare")]
         public float? LastCycleMarketShare{ get; set; }
 
         /// <summary>
         /// <p>上周期其他品牌市场份额</p>
         /// </summary>
-        [JsonProperty("LastCycleOtherMarketShare")]
+        [Newtonsoft.Json.JsonProperty("LastCycleOtherMarketShare")]
         public float? LastCycleOtherMarketShare{ get; set; }
 
         /// <summary>
         /// <p>口味王增长率</p>
         /// </summary>
-        [JsonProperty("GrowRatio")]
+        [Newtonsoft.Json.JsonProperty("GrowRatio")]
         public float? GrowRatio{ get; set; }
 
         /// <summary>
         /// <p>其他品牌增长率</p>
         /// </summary>
-        [JsonProperty("OtherGrowRatio")]
+        [Newtonsoft.Json.JsonProperty("OtherGrowRatio")]
         public float? OtherGrowRatio{ get; set; }
 
         /// <summary>
         /// <p>区</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRouteTableRequest : AbstractModel
+    public class DeleteRouteTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由表实例ID，例如：rtb-azd4dt1c
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
 

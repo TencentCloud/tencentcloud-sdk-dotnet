@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricDistributionItem : AbstractModel
+    public class MetricDistributionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>维度值</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>次数</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// <p>影响用户数</p>
         /// </summary>
-        [JsonProperty("AffectedUser")]
+        [Newtonsoft.Json.JsonProperty("AffectedUser")]
         public long? AffectedUser{ get; set; }
 
         /// <summary>
         /// <p>率，分母为 0 时省略</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public float? Rate{ get; set; }
 
         /// <summary>
         /// <p>影响用户率，缺省省略</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AffectedUserRate")]
+        [Newtonsoft.Json.JsonProperty("AffectedUserRate")]
         public float? AffectedUserRate{ get; set; }
 
         /// <summary>
         /// <p>均值，缺省省略</p>
         /// </summary>
-        [JsonProperty("Avg")]
+        [Newtonsoft.Json.JsonProperty("Avg")]
         public float? Avg{ get; set; }
 
         /// <summary>
         /// <p>P50，缺省省略</p>
         /// </summary>
-        [JsonProperty("P50")]
+        [Newtonsoft.Json.JsonProperty("P50")]
         public float? P50{ get; set; }
 
         /// <summary>
         /// <p>P75，缺省省略</p>
         /// </summary>
-        [JsonProperty("P75")]
+        [Newtonsoft.Json.JsonProperty("P75")]
         public float? P75{ get; set; }
 
         /// <summary>
         /// <p>P95，缺省省略</p>
         /// </summary>
-        [JsonProperty("P95")]
+        [Newtonsoft.Json.JsonProperty("P95")]
         public float? P95{ get; set; }
 
         /// <summary>
         /// <p>P99，缺省省略</p>
         /// </summary>
-        [JsonProperty("P99")]
+        [Newtonsoft.Json.JsonProperty("P99")]
         public float? P99{ get; set; }
 
 

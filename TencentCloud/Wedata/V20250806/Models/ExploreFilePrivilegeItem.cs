@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExploreFilePrivilegeItem : AbstractModel
+    public class ExploreFilePrivilegeItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public string[] Privileges{ get; set; }
 
         /// <summary>
         /// 用户：user 角色： role 组：group
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoleType")]
+        [Newtonsoft.Json.JsonProperty("RoleType")]
         public string RoleType{ get; set; }
 
         /// <summary>
         /// 用户或角色ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public string RoleId{ get; set; }
 
         /// <summary>
         /// 授权资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public ExploreFileResource Resource{ get; set; }
 
         /// <summary>
         /// 是否可以被删除
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeleteAble")]
+        [Newtonsoft.Json.JsonProperty("DeleteAble")]
         public bool? DeleteAble{ get; set; }
 
 

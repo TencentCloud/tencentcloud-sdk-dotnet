@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAutoSnapshotPoliciesRequest : AbstractModel
+    public class DeleteAutoSnapshotPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的定期快照策略ID列表，通过[ DescribeAutoSnapshotPolicies](https://cloud.tencent.com/document/api/362/33556)接口查询。
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyIds")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyIds")]
         public string[] AutoSnapshotPolicyIds{ get; set; }
 
 

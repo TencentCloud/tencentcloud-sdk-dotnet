@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachRolePolicyRequest : AbstractModel
+    public class AttachRolePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略ID，入参PolicyId与PolicyName二选一
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// 角色ID，用于指定角色，入参 AttachRoleId 与 AttachRoleName 二选一
         /// </summary>
-        [JsonProperty("AttachRoleId")]
+        [Newtonsoft.Json.JsonProperty("AttachRoleId")]
         public string AttachRoleId{ get; set; }
 
         /// <summary>
         /// 角色名称，用于指定角色，入参 AttachRoleId 与 AttachRoleName 二选一
         /// </summary>
-        [JsonProperty("AttachRoleName")]
+        [Newtonsoft.Json.JsonProperty("AttachRoleName")]
         public string AttachRoleName{ get; set; }
 
         /// <summary>
         /// 策略名，入参PolicyId与PolicyName二选一
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
 

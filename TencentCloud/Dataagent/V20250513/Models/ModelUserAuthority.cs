@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelUserAuthority : AbstractModel
+    public class ModelUserAuthority : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 模块，分为知识库knowledge、数据源datasource、自定义场景scene
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 对象创建者
         /// </summary>
-        [JsonProperty("CreatorUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUin")]
         public string CreatorUin{ get; set; }
 
         /// <summary>
         /// 对象id,分为知识库id、数据源id、场景id
         /// </summary>
-        [JsonProperty("ObjectId")]
+        [Newtonsoft.Json.JsonProperty("ObjectId")]
         public string ObjectId{ get; set; }
 
         /// <summary>
         /// 作用范围：1仅自己使用，2指定用户，0全员
         /// </summary>
-        [JsonProperty("UseScope")]
+        [Newtonsoft.Json.JsonProperty("UseScope")]
         public long? UseScope{ get; set; }
 
         /// <summary>
         /// 可使用的用户列表
         /// </summary>
-        [JsonProperty("AuthorityUins")]
+        [Newtonsoft.Json.JsonProperty("AuthorityUins")]
         public string[] AuthorityUins{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

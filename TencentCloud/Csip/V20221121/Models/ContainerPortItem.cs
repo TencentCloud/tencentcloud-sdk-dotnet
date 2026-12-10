@@ -17,64 +17,62 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerPortItem : AbstractModel
+    public class ContainerPortItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听进程名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// 容器内监听端口
         /// </summary>
-        [JsonProperty("ContainerPort")]
+        [Newtonsoft.Json.JsonProperty("ContainerPort")]
         public long? ContainerPort{ get; set; }
 
         /// <summary>
         /// 进程运行用户
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunAs")]
+        [Newtonsoft.Json.JsonProperty("RunAs")]
         public string RunAs{ get; set; }
 
         /// <summary>
         /// 容器内进程ID
         /// </summary>
-        [JsonProperty("ContainerPID")]
+        [Newtonsoft.Json.JsonProperty("ContainerPID")]
         public long? ContainerPID{ get; set; }
 
         /// <summary>
         /// 宿主机内网IP地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostInnerIP")]
+        [Newtonsoft.Json.JsonProperty("HostInnerIP")]
         public string HostInnerIP{ get; set; }
 
         /// <summary>
         /// 宿主机外网IP地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostPublicIP")]
+        [Newtonsoft.Json.JsonProperty("HostPublicIP")]
         public string HostPublicIP{ get; set; }
 
         /// <summary>
         /// 宿主机映射端口
         /// </summary>
-        [JsonProperty("PublicPort")]
+        [Newtonsoft.Json.JsonProperty("PublicPort")]
         public long? PublicPort{ get; set; }
 
         /// <summary>
         /// 网络协议类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProtocolType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolType")]
         public string ProtocolType{ get; set; }
 
 

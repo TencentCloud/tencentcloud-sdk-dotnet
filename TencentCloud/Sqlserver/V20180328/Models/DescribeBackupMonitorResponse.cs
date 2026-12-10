@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupMonitorResponse : AbstractModel
+    public class DescribeBackupMonitorResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份趋势图时间轴
         /// </summary>
-        [JsonProperty("TimeStamp")]
+        [Newtonsoft.Json.JsonProperty("TimeStamp")]
         public string[] TimeStamp{ get; set; }
 
         /// <summary>
         /// 免费备份空间
         /// </summary>
-        [JsonProperty("FreeSpace")]
+        [Newtonsoft.Json.JsonProperty("FreeSpace")]
         public float?[] FreeSpace{ get; set; }
 
         /// <summary>
         /// 实际总备份空间
         /// </summary>
-        [JsonProperty("ActualUsedSpace")]
+        [Newtonsoft.Json.JsonProperty("ActualUsedSpace")]
         public float?[] ActualUsedSpace{ get; set; }
 
         /// <summary>
         /// 日志备份空间
         /// </summary>
-        [JsonProperty("LogBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("LogBackupSpace")]
         public float?[] LogBackupSpace{ get; set; }
 
         /// <summary>
         /// 数据备份空间
         /// </summary>
-        [JsonProperty("DataBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("DataBackupSpace")]
         public float?[] DataBackupSpace{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

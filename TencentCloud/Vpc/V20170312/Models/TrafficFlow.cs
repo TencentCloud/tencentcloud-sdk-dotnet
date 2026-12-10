@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficFlow : AbstractModel
+    public class TrafficFlow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实际流量，单位为 字节
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public ulong? Value{ get; set; }
 
         /// <summary>
         /// 格式化后的流量，单位见参数 FormatUnit
         /// </summary>
-        [JsonProperty("FormatValue")]
+        [Newtonsoft.Json.JsonProperty("FormatValue")]
         public float? FormatValue{ get; set; }
 
         /// <summary>
         /// 格式化后流量的单位
         /// </summary>
-        [JsonProperty("FormatUnit")]
+        [Newtonsoft.Json.JsonProperty("FormatUnit")]
         public string FormatUnit{ get; set; }
 
 

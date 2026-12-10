@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOriginStreamInfoRequest : AbstractModel
+    public class DescribeOriginStreamInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>域名。</p>
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
 

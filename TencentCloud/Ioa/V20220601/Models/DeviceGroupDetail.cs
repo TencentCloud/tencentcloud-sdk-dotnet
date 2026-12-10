@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceGroupDetail : AbstractModel
+    public class DeviceGroupDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备组id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>设备组名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>设备组描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>父节点id</p>
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public long? ParentId{ get; set; }
 
         /// <summary>
         /// <p>基于id的节点路径</p>
         /// </summary>
-        [JsonProperty("IdPath")]
+        [Newtonsoft.Json.JsonProperty("IdPath")]
         public string IdPath{ get; set; }
 
         /// <summary>
         /// <p>基于名称的节点路径</p>
         /// </summary>
-        [JsonProperty("NamePath")]
+        [Newtonsoft.Json.JsonProperty("NamePath")]
         public string NamePath{ get; set; }
 
         /// <summary>
         /// <p>分组锁定状态</p>
         /// </summary>
-        [JsonProperty("Locked")]
+        [Newtonsoft.Json.JsonProperty("Locked")]
         public long? Locked{ get; set; }
 
         /// <summary>
         /// <p>系统类型（0: win，1：linux，2: mac，4：android，5：ios   ）</p>
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public long? OsType{ get; set; }
 
         /// <summary>
         /// <p>排序</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public long? Sort{ get; set; }
 
         /// <summary>
         /// <p>是否自动调整</p>
         /// </summary>
-        [JsonProperty("FromAuto")]
+        [Newtonsoft.Json.JsonProperty("FromAuto")]
         public long? FromAuto{ get; set; }
 
         /// <summary>
         /// <p>子节点数量</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// <p>图标</p>
         /// </summary>
-        [JsonProperty("Icon")]
+        [Newtonsoft.Json.JsonProperty("Icon")]
         public string Icon{ get; set; }
 
         /// <summary>
         /// <p>是否有ip</p>
         /// </summary>
-        [JsonProperty("WithIp")]
+        [Newtonsoft.Json.JsonProperty("WithIp")]
         public long? WithIp{ get; set; }
 
         /// <summary>
         /// <p>是否有组ip</p>
         /// </summary>
-        [JsonProperty("HasIp")]
+        [Newtonsoft.Json.JsonProperty("HasIp")]
         public bool? HasIp{ get; set; }
 
         /// <summary>
         /// <p>是否是叶子节点</p>
         /// </summary>
-        [JsonProperty("IsLeaf")]
+        [Newtonsoft.Json.JsonProperty("IsLeaf")]
         public bool? IsLeaf{ get; set; }
 
         /// <summary>
         /// <p>是否只读</p>
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public bool? ReadOnly{ get; set; }
 
         /// <summary>
         /// <p>对应绑定的账号id</p>
         /// </summary>
-        [JsonProperty("BindAccount")]
+        [Newtonsoft.Json.JsonProperty("BindAccount")]
         public long? BindAccount{ get; set; }
 
         /// <summary>
         /// <p>绑定账号的用户名</p>
         /// </summary>
-        [JsonProperty("BindAccountName")]
+        [Newtonsoft.Json.JsonProperty("BindAccountName")]
         public string BindAccountName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySitePairAttributeRequest : AbstractModel
+    public class ModifySitePairAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要修改属性的容灾站点id
         /// </summary>
-        [JsonProperty("SitePairId")]
+        [Newtonsoft.Json.JsonProperty("SitePairId")]
         public string SitePairId{ get; set; }
 
         /// <summary>
         /// 容灾站点名称
         /// </summary>
-        [JsonProperty("SitePairName")]
+        [Newtonsoft.Json.JsonProperty("SitePairName")]
         public string SitePairName{ get; set; }
 
 

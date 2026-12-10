@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePrometheusAgentStatusRequest : AbstractModel
+    public class UpdatePrometheusAgentStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Prometheus 实例 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Agent ID 列表，例如：agent-abcd1234，可在控制台 Agent 管理中获取
         /// </summary>
-        [JsonProperty("AgentIds")]
+        [Newtonsoft.Json.JsonProperty("AgentIds")]
         public string[] AgentIds{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li> 1= 开启 </li>
         /// <li> 2= 关闭 </li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

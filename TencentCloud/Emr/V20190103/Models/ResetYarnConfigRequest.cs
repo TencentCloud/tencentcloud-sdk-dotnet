@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetYarnConfigRequest : AbstractModel
+    public class ResetYarnConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// emr集群的英文id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// - fair：重置公平调度的配置
         /// - capacity：重置容量调度的配置
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cloudapp.V20220530.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayMetadata : AbstractModel
+    public class DisplayMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>展示的名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>展示的值</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

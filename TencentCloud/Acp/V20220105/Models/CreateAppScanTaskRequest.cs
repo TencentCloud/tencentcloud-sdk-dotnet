@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Acp.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAppScanTaskRequest : AbstractModel
+    public class CreateAppScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务类型, 0:基础版, 1:专家版, 2:本地化
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// 任务来源, 0:小程序诊断, 1:预留字段(暂未使用), 2:app诊断(android), 3:app漏洞扫描;
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
         /// <summary>
         /// 应用平台, 0:android, 1:ios, 2:小程序
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public long? Platform{ get; set; }
 
         /// <summary>
         /// App包名
         /// </summary>
-        [JsonProperty("AppPackage")]
+        [Newtonsoft.Json.JsonProperty("AppPackage")]
         public string AppPackage{ get; set; }
 
         /// <summary>
         /// App名称(任务来源为2时必填)
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// App版本
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// 上传的软件文件ID(任务来源为1时必填)
         /// </summary>
-        [JsonProperty("FileID")]
+        [Newtonsoft.Json.JsonProperty("FileID")]
         public string FileID{ get; set; }
 
         /// <summary>
         /// 软件下载链接地址(任务来源为2时必填)
         /// </summary>
-        [JsonProperty("AppDownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("AppDownloadUrl")]
         public string AppDownloadUrl{ get; set; }
 
         /// <summary>
         /// 隐私文本下载地址(任务来源为2时必填)
         /// </summary>
-        [JsonProperty("PrivacyTextUrl")]
+        [Newtonsoft.Json.JsonProperty("PrivacyTextUrl")]
         public string PrivacyTextUrl{ get; set; }
 
         /// <summary>
         /// 联系人信息
         /// </summary>
-        [JsonProperty("ContactName")]
+        [Newtonsoft.Json.JsonProperty("ContactName")]
         public string ContactName{ get; set; }
 
         /// <summary>
         /// 联系电话
         /// </summary>
-        [JsonProperty("TelNumber")]
+        [Newtonsoft.Json.JsonProperty("TelNumber")]
         public string TelNumber{ get; set; }
 
         /// <summary>
         /// 公司邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 公司名称
         /// </summary>
-        [JsonProperty("CorpName")]
+        [Newtonsoft.Json.JsonProperty("CorpName")]
         public string CorpName{ get; set; }
 
         /// <summary>
         /// 商务对接人员
         /// </summary>
-        [JsonProperty("SalesPerson")]
+        [Newtonsoft.Json.JsonProperty("SalesPerson")]
         public string SalesPerson{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否同意隐私条款，0:不同意(默认), 1:同意
         /// </summary>
-        [JsonProperty("IsAgreePrivacy")]
+        [Newtonsoft.Json.JsonProperty("IsAgreePrivacy")]
         public long? IsAgreePrivacy{ get; set; }
 
         /// <summary>
         /// 隐私申明文件名称
         /// </summary>
-        [JsonProperty("PrivacyTextName")]
+        [Newtonsoft.Json.JsonProperty("PrivacyTextName")]
         public string PrivacyTextName{ get; set; }
 
         /// <summary>
         /// 软件Sha1值(PrivacyTextMD5不为空时必填)
         /// </summary>
-        [JsonProperty("AppSha1")]
+        [Newtonsoft.Json.JsonProperty("AppSha1")]
         public string AppSha1{ get; set; }
 
         /// <summary>
         /// 隐私申明文本md5(AppSha1不为空时必填)
         /// </summary>
-        [JsonProperty("PrivacyTextMD5")]
+        [Newtonsoft.Json.JsonProperty("PrivacyTextMD5")]
         public string PrivacyTextMD5{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EBPFCollectRule : AbstractModel
+    public class EBPFCollectRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>采集规则名称</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>采集对象</p><p>枚举值：</p><ul><li>1： 所有进程</li></ul>
         /// </summary>
-        [JsonProperty("TrackTarget")]
+        [Newtonsoft.Json.JsonProperty("TrackTarget")]
         public long? TrackTarget{ get; set; }
 
         /// <summary>
         /// <p>三维过滤器</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public EBPFCollectFilters Filters{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateEKSClusterRequest : AbstractModel
+    public class UpdateEKSClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 弹性集群Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 弹性集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 弹性集群描述信息
         /// </summary>
-        [JsonProperty("ClusterDesc")]
+        [Newtonsoft.Json.JsonProperty("ClusterDesc")]
         public string ClusterDesc{ get; set; }
 
         /// <summary>
         /// 子网Id 列表
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// 弹性容器集群公网访问LB信息
         /// </summary>
-        [JsonProperty("PublicLB")]
+        [Newtonsoft.Json.JsonProperty("PublicLB")]
         public ClusterPublicLB PublicLB{ get; set; }
 
         /// <summary>
         /// 弹性容器集群内网访问LB信息
         /// </summary>
-        [JsonProperty("InternalLB")]
+        [Newtonsoft.Json.JsonProperty("InternalLB")]
         public ClusterInternalLB InternalLB{ get; set; }
 
         /// <summary>
         /// Service 子网Id
         /// </summary>
-        [JsonProperty("ServiceSubnetId")]
+        [Newtonsoft.Json.JsonProperty("ServiceSubnetId")]
         public string ServiceSubnetId{ get; set; }
 
         /// <summary>
         /// 集群自定义的dns 服务器信息
         /// </summary>
-        [JsonProperty("DnsServers")]
+        [Newtonsoft.Json.JsonProperty("DnsServers")]
         public DnsServerConf[] DnsServers{ get; set; }
 
         /// <summary>
         /// 是否清空自定义dns 服务器设置。为1 表示 是。其他表示 否。
         /// </summary>
-        [JsonProperty("ClearDnsServer")]
+        [Newtonsoft.Json.JsonProperty("ClearDnsServer")]
         public string ClearDnsServer{ get; set; }
 
         /// <summary>
         /// 将来删除集群时是否要删除cbs。默认为 FALSE
         /// </summary>
-        [JsonProperty("NeedDeleteCbs")]
+        [Newtonsoft.Json.JsonProperty("NeedDeleteCbs")]
         public bool? NeedDeleteCbs{ get; set; }
 
         /// <summary>
         /// 标记是否是新的内外网。默认为false
         /// </summary>
-        [JsonProperty("ProxyLB")]
+        [Newtonsoft.Json.JsonProperty("ProxyLB")]
         public bool? ProxyLB{ get; set; }
 
         /// <summary>
         /// 扩展参数。须是map[string]string 的json 格式。
         /// </summary>
-        [JsonProperty("ExtraParam")]
+        [Newtonsoft.Json.JsonProperty("ExtraParam")]
         public string ExtraParam{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ic.V20190307.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmsSid : AbstractModel
+    public class SmsSid : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 卡片ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Iccid")]
+        [Newtonsoft.Json.JsonProperty("Iccid")]
         public string Iccid{ get; set; }
 
         /// <summary>
         /// 信息流水ID
         /// </summary>
-        [JsonProperty("Sid")]
+        [Newtonsoft.Json.JsonProperty("Sid")]
         public string Sid{ get; set; }
 
 

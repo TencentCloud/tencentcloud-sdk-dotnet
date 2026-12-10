@@ -17,248 +17,246 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyPair : AbstractModel
+    public class CopyPair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 复制对ID（CVM 类型为 cvmcopypair-xxxxxxxx，DISK/CFS 类型为 copypair-xxxxxxxx）
         /// </summary>
-        [JsonProperty("CopyPairId")]
+        [Newtonsoft.Json.JsonProperty("CopyPairId")]
         public string CopyPairId{ get; set; }
 
         /// <summary>
         /// 复制对名称
         /// </summary>
-        [JsonProperty("CopyPairName")]
+        [Newtonsoft.Json.JsonProperty("CopyPairName")]
         public string CopyPairName{ get; set; }
 
         /// <summary>
         /// 所属容灾站点对ID
         /// </summary>
-        [JsonProperty("SitePairId")]
+        [Newtonsoft.Json.JsonProperty("SitePairId")]
         public string SitePairId{ get; set; }
 
         /// <summary>
         /// 所属容灾站点对名称
         /// </summary>
-        [JsonProperty("SitePairName")]
+        [Newtonsoft.Json.JsonProperty("SitePairName")]
         public string SitePairName{ get; set; }
 
         /// <summary>
         /// 保护组ID
         /// </summary>
-        [JsonProperty("ProtectGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupId")]
         public string ProtectGroupId{ get; set; }
 
         /// <summary>
         /// 保护组名称
         /// </summary>
-        [JsonProperty("ProtectGroupName")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupName")]
         public string ProtectGroupName{ get; set; }
 
         /// <summary>
         /// 复制对状态。可选值：INIT、RUNNING、FULL_COPYING、INC_COPYING、NORMAL、DOWN、DEGRADE 等
         /// </summary>
-        [JsonProperty("CopyPairState")]
+        [Newtonsoft.Json.JsonProperty("CopyPairState")]
         public string CopyPairState{ get; set; }
 
         /// <summary>
         /// 复制对类型。可选值：DISK、INSTANCE、CFS
         /// </summary>
-        [JsonProperty("CopyPairType")]
+        [Newtonsoft.Json.JsonProperty("CopyPairType")]
         public string CopyPairType{ get; set; }
 
         /// <summary>
         /// 生产地域
         /// </summary>
-        [JsonProperty("SourceRegion")]
+        [Newtonsoft.Json.JsonProperty("SourceRegion")]
         public string SourceRegion{ get; set; }
 
         /// <summary>
         /// 生产可用区
         /// </summary>
-        [JsonProperty("SourceZone")]
+        [Newtonsoft.Json.JsonProperty("SourceZone")]
         public string SourceZone{ get; set; }
 
         /// <summary>
         /// 生产端VPC
         /// </summary>
-        [JsonProperty("SourceVpc")]
+        [Newtonsoft.Json.JsonProperty("SourceVpc")]
         public string SourceVpc{ get; set; }
 
         /// <summary>
         /// 容灾地域
         /// </summary>
-        [JsonProperty("TargetRegion")]
+        [Newtonsoft.Json.JsonProperty("TargetRegion")]
         public string TargetRegion{ get; set; }
 
         /// <summary>
         /// 容灾可用区
         /// </summary>
-        [JsonProperty("TargetZone")]
+        [Newtonsoft.Json.JsonProperty("TargetZone")]
         public string TargetZone{ get; set; }
 
         /// <summary>
         /// 容灾端VPC
         /// </summary>
-        [JsonProperty("TargetVpc")]
+        [Newtonsoft.Json.JsonProperty("TargetVpc")]
         public string TargetVpc{ get; set; }
 
         /// <summary>
         /// 生产资源ID。CVM 类型为源 InstanceId（ins-xxx）；DISK 类型为源 DiskId（disk-xxx）；CFS 类型为源 FilesystemId（cfs-xxx）
         /// </summary>
-        [JsonProperty("SourceResourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceResourceId")]
         public string SourceResourceId{ get; set; }
 
         /// <summary>
         /// 容灾资源ID。语义同 SourceResourceId（CVM/DISK/CFS）。延迟创建模式且 CVM 未真实创建时为占位符 drp-xxx，CVM 创建后为真实 ins-xxx
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetResourceId")]
+        [Newtonsoft.Json.JsonProperty("TargetResourceId")]
         public string TargetResourceId{ get; set; }
 
         /// <summary>
         /// 生产站点盘挂载的实例ID（DISK 类型时为挂载的 CVM ins-xxx；INSTANCE 类型时与 SourceResourceId 一致）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 所属CVM复制对ID（仅 DISK 类型且其 CVM 复制对存在时返回）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceCopyPairId")]
+        [Newtonsoft.Json.JsonProperty("InstanceCopyPairId")]
         public string InstanceCopyPairId{ get; set; }
 
         /// <summary>
         /// 复制进度。CVM 类型为所有挂载磁盘进度的平均值；DISK/CFS 类型为本盘进度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public long? Percent{ get; set; }
 
         /// <summary>
         /// 最新保护时间点。当 CopyPairState=FULL_COPYING 时为 null（首次全量未完成）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatestProtectionTime")]
+        [Newtonsoft.Json.JsonProperty("LatestProtectionTime")]
         public string LatestProtectionTime{ get; set; }
 
         /// <summary>
         /// RPO（秒）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecoveryPointObjective")]
+        [Newtonsoft.Json.JsonProperty("RecoveryPointObjective")]
         public long? RecoveryPointObjective{ get; set; }
 
         /// <summary>
         /// 数据方向。可选值：POSITIVE（正向）、REVERSE（反向，failover 后）。后端在 REVERSE 时已自动轮转 src/target 字段
         /// </summary>
-        [JsonProperty("DataDirection")]
+        [Newtonsoft.Json.JsonProperty("DataDirection")]
         public string DataDirection{ get; set; }
 
         /// <summary>
         /// 创建来源。可选值：LOCAL（本地侧创建）、PEER（对端创建）
         /// </summary>
-        [JsonProperty("CreateFrom")]
+        [Newtonsoft.Json.JsonProperty("CreateFrom")]
         public string CreateFrom{ get; set; }
 
         /// <summary>
         /// 容灾类型。可选值：CROSS_ZONE（跨可用区）、CROSS_REGION（跨地域）、CROSS_CLOUD（跨云）
         /// </summary>
-        [JsonProperty("DisasterRecoveryType")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoveryType")]
         public string DisasterRecoveryType{ get; set; }
 
         /// <summary>
         /// 对端云名称（仅跨云场景）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PeerCloudName")]
+        [Newtonsoft.Json.JsonProperty("PeerCloudName")]
         public string PeerCloudName{ get; set; }
 
         /// <summary>
         /// 是否在回滚中（0/1）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Rollbacking")]
+        [Newtonsoft.Json.JsonProperty("Rollbacking")]
         public long? Rollbacking{ get; set; }
 
         /// <summary>
         /// 回滚进度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RollbackPercent")]
+        [Newtonsoft.Json.JsonProperty("RollbackPercent")]
         public long? RollbackPercent{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 创建账户 Uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountUin")]
+        [Newtonsoft.Json.JsonProperty("AccountUin")]
         public string AccountUin{ get; set; }
 
         /// <summary>
         /// 创建协作者 Uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// 演练组ID（用于演练组内过滤存量复制对，无演练时为 null）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DrillGroupId")]
+        [Newtonsoft.Json.JsonProperty("DrillGroupId")]
         public string DrillGroupId{ get; set; }
 
         /// <summary>
         /// 保护时间点列表（仅当 QueryProtectionTime=true 时返回）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProtectionTimeSet")]
+        [Newtonsoft.Json.JsonProperty("ProtectionTimeSet")]
         public string[] ProtectionTimeSet{ get; set; }
 
         /// <summary>
         /// CVM下挂载磁盘的复制对列表（仅 CopyPairType=INSTANCE 时返回）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskCopyPairSet")]
+        [Newtonsoft.Json.JsonProperty("DiskCopyPairSet")]
         public DiskCopyPairForCvm[] DiskCopyPairSet{ get; set; }
 
         /// <summary>
         /// 是否为延迟创建模式（创建后固定不变）。仅 CVM 复制对返回
         /// </summary>
-        [JsonProperty("DeferredCreate")]
+        [Newtonsoft.Json.JsonProperty("DeferredCreate")]
         public bool? DeferredCreate{ get; set; }
 
         /// <summary>
         /// 目标 CVM 是否已真实创建（首次 failover 完成后置 true）。仅 CVM 复制对返回
         /// </summary>
-        [JsonProperty("TargetCvmCreated")]
+        [Newtonsoft.Json.JsonProperty("TargetCvmCreated")]
         public bool? TargetCvmCreated{ get; set; }
 
         /// <summary>
         /// CVM 创建参数（JSON 字符串）。仅当请求传 QueryCvmCreateParams=true 且复制对处于 deferred_create=1 AND target_cvm_created=0 时返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CvmCreateParams")]
+        [Newtonsoft.Json.JsonProperty("CvmCreateParams")]
         public string CvmCreateParams{ get; set; }
 
 

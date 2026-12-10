@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperationInfoDetail : AbstractModel
+    public class OperationInfoDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 不显示的原因
         /// </summary>
-        [JsonProperty("DisabledReason")]
+        [Newtonsoft.Json.JsonProperty("DisabledReason")]
         public string DisabledReason{ get; set; }
 
         /// <summary>
         /// 该按钮是否可点击
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 是否显示该按钮
         /// </summary>
-        [JsonProperty("Supported")]
+        [Newtonsoft.Json.JsonProperty("Supported")]
         public bool? Supported{ get; set; }
 
 

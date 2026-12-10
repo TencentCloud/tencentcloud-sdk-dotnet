@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateThrottleRuleRequest : AbstractModel
+    public class CreateThrottleRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例Id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>限流类型:</p><p>枚举值：</p><ul><li>1： 用户/客户端限流</li><li>2： 消费组维度限流</li><li>3： Topic限流</li></ul>
         /// </summary>
-        [JsonProperty("ThrottleType")]
+        [Newtonsoft.Json.JsonProperty("ThrottleType")]
         public long? ThrottleType{ get; set; }
 
         /// <summary>
         /// <p>消费组名</p>
         /// </summary>
-        [JsonProperty("GroupNameList")]
+        [Newtonsoft.Json.JsonProperty("GroupNameList")]
         public string[] GroupNameList{ get; set; }
 
         /// <summary>
         /// <p>消费限流值,生产消费限流值,必填一个单位MB/s</p>
         /// </summary>
-        [JsonProperty("ConsumeThrottle")]
+        [Newtonsoft.Json.JsonProperty("ConsumeThrottle")]
         public ulong? ConsumeThrottle{ get; set; }
 
         /// <summary>
         /// <p>生产限流值,生产消费限流值,单位MB/s</p>
         /// </summary>
-        [JsonProperty("ProduceThrottle")]
+        [Newtonsoft.Json.JsonProperty("ProduceThrottle")]
         public ulong? ProduceThrottle{ get; set; }
 
         /// <summary>
         /// <p>用户客户端id</p>
         /// </summary>
-        [JsonProperty("ClientIdList")]
+        [Newtonsoft.Json.JsonProperty("ClientIdList")]
         public string[] ClientIdList{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserNameList")]
+        [Newtonsoft.Json.JsonProperty("UserNameList")]
         public string[] UserNameList{ get; set; }
 
         /// <summary>
         /// <p>topic名称</p>
         /// </summary>
-        [JsonProperty("TopicNameList")]
+        [Newtonsoft.Json.JsonProperty("TopicNameList")]
         public string[] TopicNameList{ get; set; }
 
 

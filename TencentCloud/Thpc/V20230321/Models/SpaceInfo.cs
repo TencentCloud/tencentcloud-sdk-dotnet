@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpaceInfo : AbstractModel
+    public class SpaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>工作空间类别</p>
         /// </summary>
-        [JsonProperty("SpaceClass")]
+        [Newtonsoft.Json.JsonProperty("SpaceClass")]
         public string SpaceClass{ get; set; }
 
         /// <summary>
         /// <p>工作空间类型</p>
         /// </summary>
-        [JsonProperty("SpaceFamily")]
+        [Newtonsoft.Json.JsonProperty("SpaceFamily")]
         public string SpaceFamily{ get; set; }
 
         /// <summary>
         /// <p>工作空间规格</p>
         /// </summary>
-        [JsonProperty("SpaceType")]
+        [Newtonsoft.Json.JsonProperty("SpaceType")]
         public string SpaceType{ get; set; }
 
         /// <summary>
         /// <p>工作空间名称</p>
         /// </summary>
-        [JsonProperty("SpaceName")]
+        [Newtonsoft.Json.JsonProperty("SpaceName")]
         public string SpaceName{ get; set; }
 
         /// <summary>
         /// <p>工作空间状态。取值范围：<br><li>PENDING：表示创建中<br></li><li>LAUNCH_FAILED：表示创建失败<br></li><li>ONLINE：表示运行中<br></li><li>ARREARS：表示隔离中<br></li><li>TERMINATING：表示销毁中。<br></li></p>
         /// </summary>
-        [JsonProperty("SpaceState")]
+        [Newtonsoft.Json.JsonProperty("SpaceState")]
         public string SpaceState{ get; set; }
 
         /// <summary>
         /// <p>工作空间计费模式</p>
         /// </summary>
-        [JsonProperty("SpaceChargeType")]
+        [Newtonsoft.Json.JsonProperty("SpaceChargeType")]
         public string SpaceChargeType{ get; set; }
 
         /// <summary>
         /// <p>工作空间对应资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>自动续费标识</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>工作空间关联的工作列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>到期时间</p>
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// <p>工作空间所在位置</p>
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// <p>工作空间的最新操作</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatestOperation")]
+        [Newtonsoft.Json.JsonProperty("LatestOperation")]
         public string LatestOperation{ get; set; }
 
         /// <summary>
         /// <p>工作空间的最新操作状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatestOperationState")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationState")]
         public string LatestOperationState{ get; set; }
 
         /// <summary>
         /// <p>实例的内网IP</p>
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
 

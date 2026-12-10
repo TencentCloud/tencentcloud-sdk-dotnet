@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Favors : AbstractModel
+    public class Favors : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库名字
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// 仓库类型
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public string RepoType{ get; set; }
 
         /// <summary>
         /// Pull总共的次数
         /// </summary>
-        [JsonProperty("PullCount")]
+        [Newtonsoft.Json.JsonProperty("PullCount")]
         public long? PullCount{ get; set; }
 
         /// <summary>
         /// 仓库收藏次数
         /// </summary>
-        [JsonProperty("FavorCount")]
+        [Newtonsoft.Json.JsonProperty("FavorCount")]
         public long? FavorCount{ get; set; }
 
         /// <summary>
         /// 仓库是否公开
         /// </summary>
-        [JsonProperty("Public")]
+        [Newtonsoft.Json.JsonProperty("Public")]
         public long? Public{ get; set; }
 
         /// <summary>
         /// 是否为官方所有
         /// </summary>
-        [JsonProperty("IsQcloudOfficial")]
+        [Newtonsoft.Json.JsonProperty("IsQcloudOfficial")]
         public bool? IsQcloudOfficial{ get; set; }
 
         /// <summary>
         /// 仓库Tag的数量
         /// </summary>
-        [JsonProperty("TagCount")]
+        [Newtonsoft.Json.JsonProperty("TagCount")]
         public long? TagCount{ get; set; }
 
         /// <summary>
         /// Logo
         /// </summary>
-        [JsonProperty("Logo")]
+        [Newtonsoft.Json.JsonProperty("Logo")]
         public string Logo{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 地域的Id
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
 

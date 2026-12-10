@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PortRiskAdvanceCFGParamItem : AbstractModel
+    public class PortRiskAdvanceCFGParamItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 端口集合,以逗号分隔
         /// </summary>
-        [JsonProperty("PortSets")]
+        [Newtonsoft.Json.JsonProperty("PortSets")]
         public string PortSets{ get; set; }
 
         /// <summary>
         /// 检测项类型，0-系统定义，1-用户自定义
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public long? CheckType{ get; set; }
 
         /// <summary>
         /// 检测项描述
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// 是否启用，1-启用，0-禁用
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
 

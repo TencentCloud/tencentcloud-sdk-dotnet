@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetDetectState : AbstractModel
+    public class NetDetectState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络探测实例ID。形如：netd-12345678。
         /// </summary>
-        [JsonProperty("NetDetectId")]
+        [Newtonsoft.Json.JsonProperty("NetDetectId")]
         public string NetDetectId{ get; set; }
 
         /// <summary>
         /// 网络探测目的IP验证结果对象数组。
         /// </summary>
-        [JsonProperty("NetDetectIpStateSet")]
+        [Newtonsoft.Json.JsonProperty("NetDetectIpStateSet")]
         public NetDetectIpState[] NetDetectIpStateSet{ get; set; }
 
 

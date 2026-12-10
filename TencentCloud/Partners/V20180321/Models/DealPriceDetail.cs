@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DealPriceDetail : AbstractModel
+    public class DealPriceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子订单号
         /// </summary>
-        [JsonProperty("DealName")]
+        [Newtonsoft.Json.JsonProperty("DealName")]
         public string DealName{ get; set; }
 
         /// <summary>
         /// 订单归属人uin（代客uin）
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// 子产品价格详情列表
         /// </summary>
-        [JsonProperty("SubProductPriceDetail")]
+        [Newtonsoft.Json.JsonProperty("SubProductPriceDetail")]
         public SubProductPriceDetail[] SubProductPriceDetail{ get; set; }
 
 

@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Subnet : AbstractModel
+    public class Subnet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><code>VPC</code>实例<code>ID</code>。</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网实例<code>ID</code>，例如：subnet-bthucmmy。</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>子网名称。</p>
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// <p>子网的 <code>IPv4</code> <code>CIDR</code>。</p>
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// <p>是否默认子网。</p>
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// <p>是否开启广播。</p>
         /// </summary>
-        [JsonProperty("EnableBroadcast")]
+        [Newtonsoft.Json.JsonProperty("EnableBroadcast")]
         public bool? EnableBroadcast{ get; set; }
 
         /// <summary>
         /// <p>可用区。</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>路由表实例ID，例如：rtb-l2h8d7c2。</p>
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>可用<code>IPv4</code>数。</p>
         /// </summary>
-        [JsonProperty("AvailableIpAddressCount")]
+        [Newtonsoft.Json.JsonProperty("AvailableIpAddressCount")]
         public ulong? AvailableIpAddressCount{ get; set; }
 
         /// <summary>
         /// <p>子网的 <code>IPv6</code> <code>CIDR</code>。</p>
         /// </summary>
-        [JsonProperty("Ipv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrBlock")]
         public string Ipv6CidrBlock{ get; set; }
 
         /// <summary>
         /// <p>关联<code>ACL</code>ID</p>
         /// </summary>
-        [JsonProperty("NetworkAclId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclId")]
         public string NetworkAclId{ get; set; }
 
         /// <summary>
         /// <p>是否为 <code>SNAT</code> 地址池子网。</p>
         /// </summary>
-        [JsonProperty("IsRemoteVpcSnat")]
+        [Newtonsoft.Json.JsonProperty("IsRemoteVpcSnat")]
         public bool? IsRemoteVpcSnat{ get; set; }
 
         /// <summary>
         /// <p>子网<code>IPv4</code>总数。</p>
         /// </summary>
-        [JsonProperty("TotalIpAddressCount")]
+        [Newtonsoft.Json.JsonProperty("TotalIpAddressCount")]
         public ulong? TotalIpAddressCount{ get; set; }
 
         /// <summary>
         /// <p>标签键值对。</p>
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// <p>CDC实例ID。</p>
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// <p>是否是CDC所属子网。0:否 1:是</p>
         /// </summary>
-        [JsonProperty("IsCdcSubnet")]
+        [Newtonsoft.Json.JsonProperty("IsCdcSubnet")]
         public long? IsCdcSubnet{ get; set; }
 
         /// <summary>
         /// <p>协议栈类型</p><p>枚举值：</p><ul><li>DualStack： IPv4和IPv6双栈</li><li>IPv6Only： IPv6单栈</li></ul>
         /// </summary>
-        [JsonProperty("StackType")]
+        [Newtonsoft.Json.JsonProperty("StackType")]
         public string StackType{ get; set; }
 
 

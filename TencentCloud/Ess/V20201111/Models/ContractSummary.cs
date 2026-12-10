@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContractSummary : AbstractModel
+    public class ContractSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// Identity 主体信息
         /// Performance 履约条款
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 详细信息
         /// </summary>
-        [JsonProperty("Infos")]
+        [Newtonsoft.Json.JsonProperty("Infos")]
         public ContractSummaryInfo[] Infos{ get; set; }
 
 

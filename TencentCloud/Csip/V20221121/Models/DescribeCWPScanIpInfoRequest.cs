@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCWPScanIpInfoRequest : AbstractModel
+    public class DescribeCWPScanIpInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>IP地址</p>
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
 

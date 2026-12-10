@@ -17,36 +17,34 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefreshBatchRelatedInstance : AbstractModel
+    public class RefreshBatchRelatedInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 刷新实例状态。如果在刷新时实例被移出或销毁，状态会更新为 NOT_FOUND。取值如下：<li>WAITING：待刷新</li><li>INIT：初始化中</li><li>RUNNING：刷新中</li><li>FAILED：刷新失败</li><li>CANCELLED：已取消</li><li>SUCCESSFUL：刷新成功</li><li>NOT_FOUND：实例不存在</li>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// 实例刷新中最近一次伸缩活动 ID，可通过 DescribeAutoScalingActivities 接口查询。
         /// 需注意伸缩活动与实例刷新活动不同，一次实例刷新活动可能包括多次伸缩活动。
         /// </summary>
-        [JsonProperty("LastActivityId")]
+        [Newtonsoft.Json.JsonProperty("LastActivityId")]
         public string LastActivityId{ get; set; }
 
         /// <summary>
         /// 实例刷新状态信息。
         /// </summary>
-        [JsonProperty("InstanceStatusMessage")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatusMessage")]
         public string InstanceStatusMessage{ get; set; }
 
 

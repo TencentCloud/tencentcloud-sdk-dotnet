@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployServiceBatchDetail : AbstractModel
+    public class DeployServiceBatchDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 旧实例列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OldPodList")]
+        [Newtonsoft.Json.JsonProperty("OldPodList")]
         public DeployServicePodDetail OldPodList{ get; set; }
 
         /// <summary>
         /// 新实例列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NewPodList")]
+        [Newtonsoft.Json.JsonProperty("NewPodList")]
         public DeployServicePodDetail NewPodList{ get; set; }
 
         /// <summary>
         /// 当前批次状态："WaitForTimeExceed", "WaitForResume", "Deploying", "Finish", "NotStart"
         /// </summary>
-        [JsonProperty("BatchStatus")]
+        [Newtonsoft.Json.JsonProperty("BatchStatus")]
         public string BatchStatus{ get; set; }
 
         /// <summary>
         /// 该批次预计旧实例数量
         /// </summary>
-        [JsonProperty("PodNum")]
+        [Newtonsoft.Json.JsonProperty("PodNum")]
         public long? PodNum{ get; set; }
 
         /// <summary>
         /// 批次id
         /// </summary>
-        [JsonProperty("BatchIndex")]
+        [Newtonsoft.Json.JsonProperty("BatchIndex")]
         public long? BatchIndex{ get; set; }
 
         /// <summary>
         /// 旧实例列表
         /// </summary>
-        [JsonProperty("OldPods")]
+        [Newtonsoft.Json.JsonProperty("OldPods")]
         public DeployServicePodDetail[] OldPods{ get; set; }
 
         /// <summary>
         /// 新实例列表
         /// </summary>
-        [JsonProperty("NewPods")]
+        [Newtonsoft.Json.JsonProperty("NewPods")]
         public DeployServicePodDetail[] NewPods{ get; set; }
 
         /// <summary>
         /// =0：手动确认批次；>0：下一批次开始时间戳
         /// </summary>
-        [JsonProperty("NextBatchStartTime")]
+        [Newtonsoft.Json.JsonProperty("NextBatchStartTime")]
         public long? NextBatchStartTime{ get; set; }
 
 

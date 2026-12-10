@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bizlive.V20190313.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkerRegionInfo : AbstractModel
+    public class WorkerRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该区域空闲机器数量
         /// </summary>
-        [JsonProperty("Idle")]
+        [Newtonsoft.Json.JsonProperty("Idle")]
         public ulong? Idle{ get; set; }
 
         /// <summary>
         /// 区域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

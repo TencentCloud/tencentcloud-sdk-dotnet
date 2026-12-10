@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubOrgBillUsage : AbstractModel
+    public class SubOrgBillUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 套餐使用数
         /// </summary>
-        [JsonProperty("Used")]
+        [Newtonsoft.Json.JsonProperty("Used")]
         public long? Used{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li>**AuthService**: 企业工商信息查询</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("QuotaType")]
+        [Newtonsoft.Json.JsonProperty("QuotaType")]
         public string QuotaType{ get; set; }
 
 

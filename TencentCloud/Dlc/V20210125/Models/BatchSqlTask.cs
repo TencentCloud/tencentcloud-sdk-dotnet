@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchSqlTask : AbstractModel
+    public class BatchSqlTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SQL子任务唯一标识
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 运行SQL
         /// </summary>
-        [JsonProperty("ExecuteSQL")]
+        [Newtonsoft.Json.JsonProperty("ExecuteSQL")]
         public string ExecuteSQL{ get; set; }
 
         /// <summary>
         /// 任务信息，成功则返回：Task Success!，失败则返回异常信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

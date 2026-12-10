@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuditConfigResponse : AbstractModel
+    public class DescribeAuditConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// true表示全审计，false表示规则审计
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuditAll")]
+        [Newtonsoft.Json.JsonProperty("AuditAll")]
         public bool? AuditAll{ get; set; }
 
         /// <summary>
         /// 该实例开通数据库审计的时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -56,32 +54,32 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// 单位：天。目前支持的保存时长包括：0、30、180、365，1095、1825。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LogExpireDay")]
         public long? LogExpireDay{ get; set; }
 
         /// <summary>
         /// 审计日志存储类型。目前仅支持storage：存储型。
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// 是否正在关闭审计功能。
         /// <ul><li>true：是。</li><li>false：否。</li></ul>
         /// </summary>
-        [JsonProperty("IsClosing")]
+        [Newtonsoft.Json.JsonProperty("IsClosing")]
         public string IsClosing{ get; set; }
 
         /// <summary>
         /// 是否正在开启审计功能。<ul><li>true：是。</li><li>false：否。</li></ul>
         /// </summary>
-        [JsonProperty("IsOpening")]
+        [Newtonsoft.Json.JsonProperty("IsOpening")]
         public string IsOpening{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

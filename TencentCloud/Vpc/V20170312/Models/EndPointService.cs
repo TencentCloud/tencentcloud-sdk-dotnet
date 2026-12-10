@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndPointService : AbstractModel
+    public class EndPointService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 终端节点服务ID
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
         /// <summary>
         /// VPCID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// APPID。
         /// </summary>
-        [JsonProperty("ServiceOwner")]
+        [Newtonsoft.Json.JsonProperty("ServiceOwner")]
         public string ServiceOwner{ get; set; }
 
         /// <summary>
         /// 终端节点服务名称。
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 后端服务的VIP。
         /// </summary>
-        [JsonProperty("ServiceVip")]
+        [Newtonsoft.Json.JsonProperty("ServiceVip")]
         public string ServiceVip{ get; set; }
 
         /// <summary>
         /// 后端服务的ID，比如lb-lip4e6bp。
         /// </summary>
-        [JsonProperty("ServiceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceInstanceId")]
         public string ServiceInstanceId{ get; set; }
 
         /// <summary>
         /// 是否自动接受。
         /// </summary>
-        [JsonProperty("AutoAcceptFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoAcceptFlag")]
         public bool? AutoAcceptFlag{ get; set; }
 
         /// <summary>
         /// 关联的终端节点个数。
         /// </summary>
-        [JsonProperty("EndPointCount")]
+        [Newtonsoft.Json.JsonProperty("EndPointCount")]
         public ulong? EndPointCount{ get; set; }
 
         /// <summary>
         /// 终端节点对象数组。
         /// </summary>
-        [JsonProperty("EndPointSet")]
+        [Newtonsoft.Json.JsonProperty("EndPointSet")]
         public EndPoint[] EndPointSet{ get; set; }
 
         /// <summary>
         /// 创建时间。格式为YYYY-MM-DD HH:MM:SS字符串。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 挂载的PAAS服务类型，CLB（负载均衡），CDB（云数据库 MySQL），CRS（云数据库 Redis），GWLB（网关负载均衡）。
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// CDC 集群唯一 ID
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// 终端节点服务Uin。
         /// </summary>
-        [JsonProperty("ServiceUin")]
+        [Newtonsoft.Json.JsonProperty("ServiceUin")]
         public string ServiceUin{ get; set; }
 
         /// <summary>
         /// 服务IP类型
         /// </summary>
-        [JsonProperty("BusinessIpType")]
+        [Newtonsoft.Json.JsonProperty("BusinessIpType")]
         public long? BusinessIpType{ get; set; }
 
         /// <summary>
         /// 标签键值对。	
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

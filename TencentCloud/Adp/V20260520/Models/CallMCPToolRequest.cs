@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallMCPToolRequest : AbstractModel
+    public class CallMCPToolRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>能力边界：一次请求只能调该 plugin 上的工具</p>
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// <p>agent-exec 侧 thread</p>
         /// </summary>
-        [JsonProperty("ThreadId")]
+        [Newtonsoft.Json.JsonProperty("ThreadId")]
         public string ThreadId{ get; set; }
 
         /// <summary>
         /// <p>工具名，用于在 plugin 配置的 tool_list 中定位 tool_id</p>
         /// </summary>
-        [JsonProperty("ToolName")]
+        [Newtonsoft.Json.JsonProperty("ToolName")]
         public string ToolName{ get; set; }
 
         /// <summary>
         /// <p>JSON：工具入参原文，原样透传给 MCP Server</p>
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public string Arguments{ get; set; }
 
 

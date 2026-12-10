@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVariableRequest : AbstractModel
+    public class CreateVariableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>变量名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>变量值</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>变量类型  1：显式   2：隐藏</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>描述信息</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// <p>变量值类型</p><p>枚举值：</p><ul><li>0： 自定义变量</li><li>1： 凭据值</li></ul>
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public long? ValueType{ get; set; }
 
         /// <summary>
         /// <p>凭据所在地域</p>
         /// </summary>
-        [JsonProperty("SecretRegion")]
+        [Newtonsoft.Json.JsonProperty("SecretRegion")]
         public string SecretRegion{ get; set; }
 
         /// <summary>
         /// <p>凭据名称</p>
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// <p>凭据版本</p>
         /// </summary>
-        [JsonProperty("SecretVersionId")]
+        [Newtonsoft.Json.JsonProperty("SecretVersionId")]
         public string SecretVersionId{ get; set; }
 
         /// <summary>
         /// <p>凭据值md5</p>
         /// </summary>
-        [JsonProperty("SecretValueMd5")]
+        [Newtonsoft.Json.JsonProperty("SecretValueMd5")]
         public string SecretValueMd5{ get; set; }
 
 

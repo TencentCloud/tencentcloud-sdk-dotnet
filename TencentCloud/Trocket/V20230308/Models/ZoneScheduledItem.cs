@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneScheduledItem : AbstractModel
+    public class ZoneScheduledItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 有剔除的调度任务且没有切回的可用区时，该值为true，反之为false
         /// </summary>
-        [JsonProperty("NodePermWipeFlag")]
+        [Newtonsoft.Json.JsonProperty("NodePermWipeFlag")]
         public bool? NodePermWipeFlag{ get; set; }
 
 

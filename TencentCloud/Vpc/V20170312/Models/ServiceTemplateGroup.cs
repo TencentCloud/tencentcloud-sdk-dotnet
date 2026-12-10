@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceTemplateGroup : AbstractModel
+    public class ServiceTemplateGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协议端口模板集合实例ID，例如：ppmg-2klmrefu。
         /// </summary>
-        [JsonProperty("ServiceTemplateGroupId")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateGroupId")]
         public string ServiceTemplateGroupId{ get; set; }
 
         /// <summary>
         /// 协议端口模板集合名称。
         /// </summary>
-        [JsonProperty("ServiceTemplateGroupName")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateGroupName")]
         public string ServiceTemplateGroupName{ get; set; }
 
         /// <summary>
         /// 协议端口模板实例ID。
         /// </summary>
-        [JsonProperty("ServiceTemplateIdSet")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateIdSet")]
         public string[] ServiceTemplateIdSet{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 最后更新时间。
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// 协议端口模板实例信息。
         /// </summary>
-        [JsonProperty("ServiceTemplateSet")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateSet")]
         public ServiceTemplate[] ServiceTemplateSet{ get; set; }
 
         /// <summary>
         /// 标签键值对。	
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

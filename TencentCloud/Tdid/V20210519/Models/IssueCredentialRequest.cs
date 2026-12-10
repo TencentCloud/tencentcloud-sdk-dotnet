@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IssueCredentialRequest : AbstractModel
+    public class IssueCredentialRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数集合，详见示例
         /// </summary>
-        [JsonProperty("CRDLArg")]
+        [Newtonsoft.Json.JsonProperty("CRDLArg")]
         public CRDLArg CRDLArg{ get; set; }
 
         /// <summary>
         /// 是否未签名
         /// </summary>
-        [JsonProperty("UnSigned")]
+        [Newtonsoft.Json.JsonProperty("UnSigned")]
         public bool? UnSigned{ get; set; }
 
         /// <summary>
         /// DID应用id
         /// </summary>
-        [JsonProperty("DAPId")]
+        [Newtonsoft.Json.JsonProperty("DAPId")]
         public ulong? DAPId{ get; set; }
 
 

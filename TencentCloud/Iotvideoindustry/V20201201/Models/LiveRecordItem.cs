@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveRecordItem : AbstractModel
+    public class LiveRecordItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录制文件自增ID
         /// </summary>
-        [JsonProperty("IntID")]
+        [Newtonsoft.Json.JsonProperty("IntID")]
         public long? IntID{ get; set; }
 
         /// <summary>
         /// 直播频道ID
         /// </summary>
-        [JsonProperty("LiveChannelId")]
+        [Newtonsoft.Json.JsonProperty("LiveChannelId")]
         public string LiveChannelId{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpectDeleteTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectDeleteTime")]
         public long? ExpectDeleteTime{ get; set; }
 
         /// <summary>
         /// 录制时长
         /// </summary>
-        [JsonProperty("RecordTimeLen")]
+        [Newtonsoft.Json.JsonProperty("RecordTimeLen")]
         public long? RecordTimeLen{ get; set; }
 
         /// <summary>
         /// 文件大小
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// 录制文件url
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
         /// 录制计划ID
         /// </summary>
-        [JsonProperty("RecordPlanId")]
+        [Newtonsoft.Json.JsonProperty("RecordPlanId")]
         public string RecordPlanId{ get; set; }
 
         /// <summary>
         /// 录制开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 录制结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

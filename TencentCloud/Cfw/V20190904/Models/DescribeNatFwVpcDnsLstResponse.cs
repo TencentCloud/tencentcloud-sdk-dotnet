@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNatFwVpcDnsLstResponse : AbstractModel
+    public class DescribeNatFwVpcDnsLstResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>nat防火墙vpc dns 信息数组</p>
         /// </summary>
-        [JsonProperty("VpcDnsSwitchLst")]
+        [Newtonsoft.Json.JsonProperty("VpcDnsSwitchLst")]
         public VpcDnsInfo[] VpcDnsSwitchLst{ get; set; }
 
         /// <summary>
         /// <p>返回参数 success成功 failed 失败</p>
         /// </summary>
-        [JsonProperty("ReturnMsg")]
+        [Newtonsoft.Json.JsonProperty("ReturnMsg")]
         public string ReturnMsg{ get; set; }
 
         /// <summary>
         /// <p>开关总条数</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

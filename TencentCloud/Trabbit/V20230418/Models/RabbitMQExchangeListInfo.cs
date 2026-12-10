@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQExchangeListInfo : AbstractModel
+    public class RabbitMQExchangeListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// exchange 名
         /// </summary>
-        [JsonProperty("ExchangeName")]
+        [Newtonsoft.Json.JsonProperty("ExchangeName")]
         public string ExchangeName{ get; set; }
 
         /// <summary>
         /// 备注说明
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// exchange 类型, 支持 "fanout","direct","topic","headers"
         /// </summary>
-        [JsonProperty("ExchangeType")]
+        [Newtonsoft.Json.JsonProperty("ExchangeType")]
         public string ExchangeType{ get; set; }
 
         /// <summary>
         /// VHost参数
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// exchange 创建者, "system":"系统创建", "user":"用户创建"
         /// </summary>
-        [JsonProperty("ExchangeCreator")]
+        [Newtonsoft.Json.JsonProperty("ExchangeCreator")]
         public string ExchangeCreator{ get; set; }
 
         /// <summary>
         /// exchange 创建时间
         /// </summary>
-        [JsonProperty("CreateTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeStamp")]
         public string CreateTimeStamp{ get; set; }
 
         /// <summary>
         /// exchange 修改时间
         /// </summary>
-        [JsonProperty("ModTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("ModTimeStamp")]
         public string ModTimeStamp{ get; set; }
 
         /// <summary>
         /// 输入消息速率
         /// </summary>
-        [JsonProperty("MessageRateIn")]
+        [Newtonsoft.Json.JsonProperty("MessageRateIn")]
         public float? MessageRateIn{ get; set; }
 
         /// <summary>
         /// 输出消息速率
         /// </summary>
-        [JsonProperty("MessageRateOut")]
+        [Newtonsoft.Json.JsonProperty("MessageRateOut")]
         public float? MessageRateOut{ get; set; }
 
         /// <summary>
         /// 是否为持久化交换机，true 为持久化，false 为非持久化
         /// </summary>
-        [JsonProperty("Durable")]
+        [Newtonsoft.Json.JsonProperty("Durable")]
         public bool? Durable{ get; set; }
 
         /// <summary>
         /// 是否为自动删除交换机，true 为自动删除，false 为非自动删除
         /// </summary>
-        [JsonProperty("AutoDelete")]
+        [Newtonsoft.Json.JsonProperty("AutoDelete")]
         public bool? AutoDelete{ get; set; }
 
         /// <summary>
         /// 是否为内部交换机，true 为内部交换机
         /// </summary>
-        [JsonProperty("Internal")]
+        [Newtonsoft.Json.JsonProperty("Internal")]
         public bool? Internal{ get; set; }
 
         /// <summary>
         /// 交换机所属实例 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 生效的策略名称
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// 扩展参数 key-value 对象
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public string Arguments{ get; set; }
 
         /// <summary>
         /// 未调度的延时消息数量
         /// </summary>
-        [JsonProperty("MessagesDelayed")]
+        [Newtonsoft.Json.JsonProperty("MessagesDelayed")]
         public ulong? MessagesDelayed{ get; set; }
 
 

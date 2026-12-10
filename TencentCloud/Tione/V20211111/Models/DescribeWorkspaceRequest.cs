@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkspaceRequest : AbstractModel
+    public class DescribeWorkspaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// <p>是否包含运行中的任务</p>
         /// </summary>
-        [JsonProperty("WithRunningTasks")]
+        [Newtonsoft.Json.JsonProperty("WithRunningTasks")]
         public bool? WithRunningTasks{ get; set; }
 
         /// <summary>
         /// <p>是否包含有管理权限的人员信息</p>
         /// </summary>
-        [JsonProperty("WithMembers")]
+        [Newtonsoft.Json.JsonProperty("WithMembers")]
         public bool? WithMembers{ get; set; }
 
 

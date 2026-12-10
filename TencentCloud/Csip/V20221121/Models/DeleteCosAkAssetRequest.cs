@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCosAkAssetRequest : AbstractModel
+    public class DeleteCosAkAssetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的cos ak集合
         /// </summary>
-        [JsonProperty("CosAkSet")]
+        [Newtonsoft.Json.JsonProperty("CosAkSet")]
         public CosAkSet[] CosAkSet{ get; set; }
 
 

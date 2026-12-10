@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectsRequest : AbstractModel
+    public class DescribeProjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台 Id，指定访问的平台。关于平台概念，请参见文档 [平台](https://cloud.tencent.com/document/product/1156/43767)。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 项目 Id 过滤参数列表，最大支持20个项目 Id 过滤。如果不填不需要项目 Id 进行过滤。
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
         /// 画布宽高比过滤参数列表。如果不填则不用画布宽高比进行过滤。
         /// </summary>
-        [JsonProperty("AspectRatioSet")]
+        [Newtonsoft.Json.JsonProperty("AspectRatioSet")]
         public string[] AspectRatioSet{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 
         /// 注：如果不填则不使用项目类型进行过滤。
         /// </summary>
-        [JsonProperty("CategorySet")]
+        [Newtonsoft.Json.JsonProperty("CategorySet")]
         public string[] CategorySet{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 
         /// 注：不填不使用项目模式进行过滤。
         /// </summary>
-        [JsonProperty("Modes")]
+        [Newtonsoft.Json.JsonProperty("Modes")]
         public string[] Modes{ get; set; }
 
         /// <summary>
@@ -74,31 +72,31 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 
         /// 注：如不填，则使用项目创建时间倒序排列。
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public SortBy Sort{ get; set; }
 
         /// <summary>
         /// 项目所有者，目前仅支持个人项目过滤。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public Entity Owner{ get; set; }
 
         /// <summary>
         /// 分页返回的起始偏移量，默认值：0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页返回的记录条数，默认值：10。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 操作者。如不填，默认为 `cmeid_system`，表示平台管理员操作，可以查询一切用户项目信息。如果指定操作者，则操作者必须为项目所有者。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

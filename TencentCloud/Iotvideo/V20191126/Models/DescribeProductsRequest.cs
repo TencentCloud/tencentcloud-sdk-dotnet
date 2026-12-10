@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProductsRequest : AbstractModel
+    public class DescribeProductsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页大小，当前页面中显示的最大数量，值范围 1-100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移，Offset从0开始
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 产器型号(APP产品,为APP包名)
         /// </summary>
-        [JsonProperty("ProductModel")]
+        [Newtonsoft.Json.JsonProperty("ProductModel")]
         public string ProductModel{ get; set; }
 
         /// <summary>
         /// 开始时间 ，UNIX 时间戳，单位秒
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间 ，UNIX 时间戳，单位秒
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

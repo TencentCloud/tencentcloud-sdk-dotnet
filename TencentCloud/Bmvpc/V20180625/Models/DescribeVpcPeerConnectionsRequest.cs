@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcPeerConnectionsRequest : AbstractModel
+    public class DescribeVpcPeerConnectionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对等连接实例ID
         /// </summary>
-        [JsonProperty("VpcPeerConnectionIds")]
+        [Newtonsoft.Json.JsonProperty("VpcPeerConnectionIds")]
         public string[] VpcPeerConnectionIds{ get; set; }
 
         /// <summary>
@@ -35,25 +33,25 @@ namespace TencentCloud.Bmvpc.V20180625.Models
         /// 过滤条件，参数不支持同时指定VpcPeerConnectionIds和Filters。
         /// <li>peer-name - String - （过滤条件）对等连接名称。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。关于Offset的更进一步介绍请参考 API 简介中的相关小节。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

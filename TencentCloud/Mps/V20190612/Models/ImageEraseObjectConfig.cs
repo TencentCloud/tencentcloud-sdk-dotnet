@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageEraseObjectConfig : AbstractModel
+    public class ImageEraseObjectConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>能力配置开关，可选值：</p><p>ON：开启；<br>OFF：关闭。<br>默认值：ON。</p>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>涂抹擦除的mask文件输入信息</p>
         /// </summary>
-        [JsonProperty("MaskInfo")]
+        [Newtonsoft.Json.JsonProperty("MaskInfo")]
         public MediaInputInfo MaskInfo{ get; set; }
 
         /// <summary>
         /// <p>不同擦除能力的模型档位，可选值：</p><p>枚举值：</p><p>erase-lite： 偏向擦除速度和性价比<br>erase-flash： 偏向擦除效果</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>当需要进行场景化自动擦除，设定需要擦除的对象。</p>
         /// </summary>
-        [JsonProperty("ErasePrompt")]
+        [Newtonsoft.Json.JsonProperty("ErasePrompt")]
         public string ErasePrompt{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class APIKeyInfo : AbstractModel
+    public class APIKeyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API密钥名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// API密钥ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 隐藏部分字符的API密钥，方便用户辨认
         /// </summary>
-        [JsonProperty("MaskedKey")]
+        [Newtonsoft.Json.JsonProperty("MaskedKey")]
         public string MaskedKey{ get; set; }
 
         /// <summary>
         /// API密钥创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
 

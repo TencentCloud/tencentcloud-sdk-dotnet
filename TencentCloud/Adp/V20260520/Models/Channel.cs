@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Channel : AbstractModel
+    public class Channel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>渠道ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// <p>渠道状态（仅B端）：1-未发布，2-运行中，3-已下线（与ConnectStatus互斥）</p>
         /// </summary>
-        [JsonProperty("ChannelStatus")]
+        [Newtonsoft.Json.JsonProperty("ChannelStatus")]
         public long? ChannelStatus{ get; set; }
 
         /// <summary>
         /// <p>连接状态（仅C端）：1-初始，2-连接成功，3-连接失败（与ChannelStatus互斥）</p>
         /// </summary>
-        [JsonProperty("ConnectStatus")]
+        [Newtonsoft.Json.JsonProperty("ConnectStatus")]
         public long? ConnectStatus{ get; set; }
 
         /// <summary>
         /// <p>创建时间（Unix秒）</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>渠道规格</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public ChannelSpec Spec{ get; set; }
 
         /// <summary>
         /// <p>更新时间（Unix秒）</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>最后更新人</p>
         /// </summary>
-        [JsonProperty("Updater")]
+        [Newtonsoft.Json.JsonProperty("Updater")]
         public string Updater{ get; set; }
 
 

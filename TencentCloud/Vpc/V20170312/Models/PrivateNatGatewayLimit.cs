@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivateNatGatewayLimit : AbstractModel
+    public class PrivateNatGatewayLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络唯一`ID`。
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// Vpc下总计可创建私网网关数量。
         /// </summary>
-        [JsonProperty("TotalLimit")]
+        [Newtonsoft.Json.JsonProperty("TotalLimit")]
         public ulong? TotalLimit{ get; set; }
 
         /// <summary>
         /// 可创建私网网关数量。
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public ulong? Available{ get; set; }
 
 

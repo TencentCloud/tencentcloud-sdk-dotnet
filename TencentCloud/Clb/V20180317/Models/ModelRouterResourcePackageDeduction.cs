@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelRouterResourcePackageDeduction : AbstractModel
+    public class ModelRouterResourcePackageDeduction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实际抵扣量</p>
         /// </summary>
-        [JsonProperty("ActualDosage")]
+        [Newtonsoft.Json.JsonProperty("ActualDosage")]
         public string ActualDosage{ get; set; }
 
         /// <summary>
         /// <p>抵扣后包剩余量</p>
         /// </summary>
-        [JsonProperty("AfterDeductionRemain")]
+        [Newtonsoft.Json.JsonProperty("AfterDeductionRemain")]
         public string AfterDeductionRemain{ get; set; }
 
         /// <summary>
         /// <p>抵扣前包剩余量</p>
         /// </summary>
-        [JsonProperty("BeforeDeductionRemain")]
+        [Newtonsoft.Json.JsonProperty("BeforeDeductionRemain")]
         public string BeforeDeductionRemain{ get; set; }
 
         /// <summary>
         /// <p>抵扣时间</p>
         /// </summary>
-        [JsonProperty("DeductionTime")]
+        [Newtonsoft.Json.JsonProperty("DeductionTime")]
         public string DeductionTime{ get; set; }
 
         /// <summary>
         /// <p>原始用量</p>
         /// </summary>
-        [JsonProperty("Dosage")]
+        [Newtonsoft.Json.JsonProperty("Dosage")]
         public string Dosage{ get; set; }
 
         /// <summary>
         /// <p>用量结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>产生用量的模型路由实例Id</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>模型路由资源包Id</p>
         /// </summary>
-        [JsonProperty("ModelRouterResourcePackageId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterResourcePackageId")]
         public string ModelRouterResourcePackageId{ get; set; }
 
         /// <summary>
         /// <p>用量开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
 

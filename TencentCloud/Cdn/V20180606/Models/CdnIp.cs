@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdnIp : AbstractModel
+    public class CdnIp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定查询的 IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
@@ -35,20 +33,20 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// yes：节点归属于腾讯云 CDN
         /// no：节点不属于腾讯云 CDN
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 节点所处的省份/国家
         /// unknown 表示节点位置未知
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// 节点上下线历史记录
         /// </summary>
-        [JsonProperty("History")]
+        [Newtonsoft.Json.JsonProperty("History")]
         public CdnIpHistory[] History{ get; set; }
 
         /// <summary>
@@ -57,14 +55,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// overseas：中国境外加速节点
         /// unknown：服务地域无法获取
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 节点的所在城市
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
 

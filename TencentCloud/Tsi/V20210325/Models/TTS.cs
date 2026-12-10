@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tsi.V20210325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TTS : AbstractModel
+    public class TTS : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回音频格式，可取值：wav，mp3，pcm
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// 音色 ID，只包括标准音色（注，日文只有一个固定音色）。
         /// 完整的音色 ID 列表请参见[音色列表](https://cloud.tencent.com/document/product/1073/92668)。
         /// </summary>
-        [JsonProperty("VoiceType")]
+        [Newtonsoft.Json.JsonProperty("VoiceType")]
         public ulong? VoiceType{ get; set; }
 
         /// <summary>
         /// 音量大小，范围[-10，10]，对应音量大小。默认为0，代表正常音量，值越大音量越高。
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public float? Volume{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Tsi.V20210325.Models
         /// 如果需要更细化的语速，可以保留小数点后 2 位，例如0.5/1.25/2.81等。
         /// 参数值与实际语速转换，可参考[代码示例](https://sdk-1300466766.cos.ap-shanghai.myqcloud.com/sample/speed_sample.tar.gz)
         /// </summary>
-        [JsonProperty("Speed")]
+        [Newtonsoft.Json.JsonProperty("Speed")]
         public float? Speed{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Tsi.V20210325.Models
         /// - 16000：16k（默认）
         /// - 8000：8k
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public ulong? SampleRate{ get; set; }
 
 

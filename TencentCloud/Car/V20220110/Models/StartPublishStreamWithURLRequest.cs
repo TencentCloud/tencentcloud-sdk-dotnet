@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartPublishStreamWithURLRequest : AbstractModel
+    public class StartPublishStreamWithURLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一用户身份标识，由业务方自定义，平台不予理解。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 推流地址，仅支持rtmp协议。
         /// </summary>
-        [JsonProperty("PublishStreamURL")]
+        [Newtonsoft.Json.JsonProperty("PublishStreamURL")]
         public string PublishStreamURL{ get; set; }
 
 

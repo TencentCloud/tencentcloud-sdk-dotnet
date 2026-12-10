@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PURL : AbstractModel
+    public class PURL : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组件名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 组件所属的类型，如：github, gitlab, generic, deb, rpm, maven 等
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 组件名的前缀名，如github和gitlab的用户名，deb的操作系统，maven包的group id等
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 修饰组件的额外属性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Qualifiers")]
+        [Newtonsoft.Json.JsonProperty("Qualifiers")]
         public Qualifier[] Qualifiers{ get; set; }
 
         /// <summary>
         /// 相对于组件包根位置的子目录
         /// </summary>
-        [JsonProperty("Subpath")]
+        [Newtonsoft.Json.JsonProperty("Subpath")]
         public string Subpath{ get; set; }
 
         /// <summary>
         /// 组件版本号
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
 

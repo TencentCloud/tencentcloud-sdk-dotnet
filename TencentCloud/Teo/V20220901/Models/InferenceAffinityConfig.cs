@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceAffinityConfig : AbstractModel
+    public class InferenceAffinityConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>推理服务亲和总开关。</p><p>枚举值：</p><ul><li>On： 开启推理服务亲和；</li><li>Off： 关闭推理服务亲和。</li></ul>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>推理服务亲和方式。</p><p>枚举值：</p><ul><li>SessionId： 根据会话 ID 实现亲和。</li></ul><p>默认值：SessionId。</p>
         /// </summary>
-        [JsonProperty("AffinityMode")]
+        [Newtonsoft.Json.JsonProperty("AffinityMode")]
         public string AffinityMode{ get; set; }
 
         /// <summary>
         /// <p>推理服务亲和性配置。当 AffinityMode 为 SessionId 时必填。</p>
         /// </summary>
-        [JsonProperty("SessionIdAffinityConfig")]
+        [Newtonsoft.Json.JsonProperty("SessionIdAffinityConfig")]
         public SessionIdAffinityConfig SessionIdAffinityConfig{ get; set; }
 
 

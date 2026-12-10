@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Market.V20191010.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowProductRemindRequest : AbstractModel
+    public class FlowProductRemindRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务商uin
         /// </summary>
-        [JsonProperty("ProviderUin")]
+        [Newtonsoft.Json.JsonProperty("ProviderUin")]
         public string ProviderUin{ get; set; }
 
         /// <summary>
         /// 服务商实例ID
         /// </summary>
-        [JsonProperty("SignId")]
+        [Newtonsoft.Json.JsonProperty("SignId")]
         public string SignId{ get; set; }
 
         /// <summary>
         /// 云市场实例ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 实例总流量
         /// </summary>
-        [JsonProperty("TotalFlow")]
+        [Newtonsoft.Json.JsonProperty("TotalFlow")]
         public string TotalFlow{ get; set; }
 
         /// <summary>
         /// 剩余流量
         /// </summary>
-        [JsonProperty("LeftFlow")]
+        [Newtonsoft.Json.JsonProperty("LeftFlow")]
         public string LeftFlow{ get; set; }
 
         /// <summary>
         /// 流量单位
         /// </summary>
-        [JsonProperty("FlowUnit")]
+        [Newtonsoft.Json.JsonProperty("FlowUnit")]
         public string FlowUnit{ get; set; }
 
 

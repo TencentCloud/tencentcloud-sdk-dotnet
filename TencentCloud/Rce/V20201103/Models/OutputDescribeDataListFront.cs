@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputDescribeDataListFront : AbstractModel
+    public class OutputDescribeDataListFront : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名单数据ID
         /// </summary>
-        [JsonProperty("NameListDataId")]
+        [Newtonsoft.Json.JsonProperty("NameListDataId")]
         public long? NameListDataId{ get; set; }
 
         /// <summary>
         /// 名单ID
         /// </summary>
-        [JsonProperty("NameListId")]
+        [Newtonsoft.Json.JsonProperty("NameListId")]
         public long? NameListId{ get; set; }
 
         /// <summary>
         /// 名单数据内容
         /// </summary>
-        [JsonProperty("DataContent")]
+        [Newtonsoft.Json.JsonProperty("DataContent")]
         public string DataContent{ get; set; }
 
         /// <summary>
         /// 数据来源，固定传2（手工录入）
         /// </summary>
-        [JsonProperty("DataSource")]
+        [Newtonsoft.Json.JsonProperty("DataSource")]
         public long? DataSource{ get; set; }
 
         /// <summary>
         /// 名单数据开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 名单数据结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 名单数据状态 [1 启用 2 停用]
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 名单数据描述
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 名单数据创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 名单数据更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 加密名单数据内容
         /// </summary>
-        [JsonProperty("EncryptDataContent")]
+        [Newtonsoft.Json.JsonProperty("EncryptDataContent")]
         public string EncryptDataContent{ get; set; }
 
 

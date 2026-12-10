@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerManualTasksRequest : AbstractModel
+    public class TriggerManualTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 触发运行名称
         /// </summary>
-        [JsonProperty("TriggerName")]
+        [Newtonsoft.Json.JsonProperty("TriggerName")]
         public string TriggerName{ get; set; }
 
         /// <summary>
         /// 运行范围 ENTIRE_WORKFLOW or SPECIFIED_TASK
         /// </summary>
-        [JsonProperty("TriggerScope")]
+        [Newtonsoft.Json.JsonProperty("TriggerScope")]
         public string TriggerScope{ get; set; }
 
         /// <summary>
         /// 运行数据时间列表
         /// </summary>
-        [JsonProperty("DataTimeList")]
+        [Newtonsoft.Json.JsonProperty("DataTimeList")]
         public string[] DataTimeList{ get; set; }
 
         /// <summary>
         /// 手动工作流ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 需要运行的手动工作流任务列表TriggerScope=ENTIRE_WORKFLOW 时无需传此参数，TriggerScope=SPECIFIED_TASK此参数必传
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// 用户提交运行时指定的调度资源组，未指定时使用任务配置的调度资源组
         /// </summary>
-        [JsonProperty("SchedulerResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("SchedulerResourceGroup")]
         public string SchedulerResourceGroup{ get; set; }
 
         /// <summary>
         /// 用户提交运行时指定的集成资源组，未指定时使用任务配置的集成资源组
         /// </summary>
-        [JsonProperty("IntegrationResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroup")]
         public string IntegrationResourceGroup{ get; set; }
 
         /// <summary>
         /// 执行顺序 ASC、RAND、DESC
         /// </summary>
-        [JsonProperty("ExecOrder")]
+        [Newtonsoft.Json.JsonProperty("ExecOrder")]
         public string ExecOrder{ get; set; }
 
         /// <summary>
         /// 自定义参数，最高优先级
         /// </summary>
-        [JsonProperty("CustomParams")]
+        [Newtonsoft.Json.JsonProperty("CustomParams")]
         public KVPair[] CustomParams{ get; set; }
 
         /// <summary>
         /// 页面反显使用，无业务含义
         /// </summary>
-        [JsonProperty("ExtraParams")]
+        [Newtonsoft.Json.JsonProperty("ExtraParams")]
         public string ExtraParams{ get; set; }
 
         /// <summary>
         /// 实例时间的时区
         /// </summary>
-        [JsonProperty("ScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeZone")]
         public string ScheduleTimeZone{ get; set; }
 
         /// <summary>
         /// 时间类型，DATA_TIME：数据时间、SCHEDULE_TIME：计划调度时间, 为空时会被当成DATA_TIME处理
         /// </summary>
-        [JsonProperty("TimeType")]
+        [Newtonsoft.Json.JsonProperty("TimeType")]
         public string TimeType{ get; set; }
 
 

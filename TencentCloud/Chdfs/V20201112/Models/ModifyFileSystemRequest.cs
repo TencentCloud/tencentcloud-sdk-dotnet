@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFileSystemRequest : AbstractModel
+    public class ModifyFileSystemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统ID
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 文件系统名称
         /// </summary>
-        [JsonProperty("FileSystemName")]
+        [Newtonsoft.Json.JsonProperty("FileSystemName")]
         public string FileSystemName{ get; set; }
 
         /// <summary>
         /// 文件系统描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 文件系统容量（byte），下限为1GB，上限为1PB，且必须是1GB的整数倍
         /// 注意：修改的文件系统容量不能小于当前使用量
         /// </summary>
-        [JsonProperty("CapacityQuota")]
+        [Newtonsoft.Json.JsonProperty("CapacityQuota")]
         public ulong? CapacityQuota{ get; set; }
 
         /// <summary>
         /// 超级用户名列表，可以为空数组
         /// </summary>
-        [JsonProperty("SuperUsers")]
+        [Newtonsoft.Json.JsonProperty("SuperUsers")]
         public string[] SuperUsers{ get; set; }
 
         /// <summary>
         /// 是否校验POSIX ACL
         /// </summary>
-        [JsonProperty("PosixAcl")]
+        [Newtonsoft.Json.JsonProperty("PosixAcl")]
         public bool? PosixAcl{ get; set; }
 
         /// <summary>
         /// 是否打开Ranger地址校验
         /// </summary>
-        [JsonProperty("EnableRanger")]
+        [Newtonsoft.Json.JsonProperty("EnableRanger")]
         public bool? EnableRanger{ get; set; }
 
         /// <summary>
         /// Ranger地址列表，可以为空数组
         /// </summary>
-        [JsonProperty("RangerServiceAddresses")]
+        [Newtonsoft.Json.JsonProperty("RangerServiceAddresses")]
         public string[] RangerServiceAddresses{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PriceTag : AbstractModel
+    public class PriceTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,25 +28,25 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// - tps：TPS基础价
         /// - stepTps：TPS步长
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 计价类别
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 计费项标签
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 计费项对应的步长数
         /// </summary>
-        [JsonProperty("Step")]
+        [Newtonsoft.Json.JsonProperty("Step")]
         public long? Step{ get; set; }
 
 

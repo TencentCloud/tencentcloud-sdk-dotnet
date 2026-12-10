@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyServiceRequest : AbstractModel
+    public class ModifyServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待修改服务的唯一 Id。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 修改后的服务名称。
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 修改后的服务描述。
         /// </summary>
-        [JsonProperty("ServiceDesc")]
+        [Newtonsoft.Json.JsonProperty("ServiceDesc")]
         public string ServiceDesc{ get; set; }
 
         /// <summary>
         /// 修改后的服务前端请求类型，如 http、https和 http&https。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 网络类型列表，用于指定支持的访问类型，INNER为内网访问，OUTER为外网访问。默认为OUTER。
         /// </summary>
-        [JsonProperty("NetTypes")]
+        [Newtonsoft.Json.JsonProperty("NetTypes")]
         public string[] NetTypes{ get; set; }
 
         /// <summary>
         /// vpc属性，选择VPC后不可修改。为服务选择VPC后，可对接该VPC下的后端资源
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
 

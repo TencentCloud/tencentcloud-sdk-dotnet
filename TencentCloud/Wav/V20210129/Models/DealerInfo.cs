@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DealerInfo : AbstractModel
+    public class DealerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企微SaaS平台经销商id
         /// </summary>
-        [JsonProperty("DealerId")]
+        [Newtonsoft.Json.JsonProperty("DealerId")]
         public ulong? DealerId{ get; set; }
 
         /// <summary>
         /// 经销商名称
         /// </summary>
-        [JsonProperty("DealerName")]
+        [Newtonsoft.Json.JsonProperty("DealerName")]
         public string DealerName{ get; set; }
 
         /// <summary>
         /// 所属省份编号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProvinceCode")]
+        [Newtonsoft.Json.JsonProperty("ProvinceCode")]
         public string ProvinceCode{ get; set; }
 
         /// <summary>
         /// 所属城市编号列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CityCodeList")]
+        [Newtonsoft.Json.JsonProperty("CityCodeList")]
         public string[] CityCodeList{ get; set; }
 
         /// <summary>
         /// 业务覆盖品牌id列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BrandIdList")]
+        [Newtonsoft.Json.JsonProperty("BrandIdList")]
         public string[] BrandIdList{ get; set; }
 
 

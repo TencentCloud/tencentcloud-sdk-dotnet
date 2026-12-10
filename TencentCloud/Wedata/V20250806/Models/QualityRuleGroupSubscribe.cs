@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityRuleGroupSubscribe : AbstractModel
+    public class QualityRuleGroupSubscribe : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则组Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// 订阅接收人列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public QualitySubscribeReceiver[] Receivers{ get; set; }
 
         /// <summary>
         /// 订阅方式 1.邮件email  2.短信sms
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubscribeType")]
+        [Newtonsoft.Json.JsonProperty("SubscribeType")]
         public ulong?[] SubscribeType{ get; set; }
 
         /// <summary>
         /// 群机器人配置的webhook信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebHooks")]
+        [Newtonsoft.Json.JsonProperty("WebHooks")]
         public QualitySubscribeWebHook[] WebHooks{ get; set; }
 
         /// <summary>
         /// 规则Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 发送对象
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmMessageRule")]
+        [Newtonsoft.Json.JsonProperty("AlarmMessageRule")]
         public string AlarmMessageRule{ get; set; }
 
 

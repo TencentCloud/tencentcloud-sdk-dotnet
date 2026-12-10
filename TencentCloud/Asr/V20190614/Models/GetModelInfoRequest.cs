@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetModelInfoRequest : AbstractModel
+    public class GetModelInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型id
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
 

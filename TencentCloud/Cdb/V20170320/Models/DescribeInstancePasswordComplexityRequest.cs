@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancePasswordComplexityRequest : AbstractModel
+    public class DescribeInstancePasswordComplexityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID 
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

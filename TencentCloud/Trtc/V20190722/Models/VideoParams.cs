@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoParams : AbstractModel
+    public class VideoParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频的宽度值，单位为像素，默认值360。不能超过1920，与height的乘积不能超过1920*1080。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// 视频的高度值，单位为像素，默认值640。不能超过1920，与width的乘积不能超过1920*1080。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// 视频的帧率，范围[1, 60]，默认15。
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public ulong? Fps{ get; set; }
 
         /// <summary>
         /// 视频的码率,单位是bps，范围[64000, 8192000]，默认550000bps。
         /// </summary>
-        [JsonProperty("BitRate")]
+        [Newtonsoft.Json.JsonProperty("BitRate")]
         public ulong? BitRate{ get; set; }
 
         /// <summary>
         /// 视频关键帧时间间隔，单位秒，默认值10秒。
         /// </summary>
-        [JsonProperty("Gop")]
+        [Newtonsoft.Json.JsonProperty("Gop")]
         public ulong? Gop{ get; set; }
 
 

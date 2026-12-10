@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHostDeployRecordDetailResponse : AbstractModel
+    public class DescribeHostDeployRecordDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部署记录总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 证书部署记录列表
         /// </summary>
-        [JsonProperty("DeployRecordDetailList")]
+        [Newtonsoft.Json.JsonProperty("DeployRecordDetailList")]
         public DeployRecordDetail[] DeployRecordDetailList{ get; set; }
 
         /// <summary>
         /// 成功总数
         /// </summary>
-        [JsonProperty("SuccessTotalCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessTotalCount")]
         public long? SuccessTotalCount{ get; set; }
 
         /// <summary>
         /// 失败总数
         /// </summary>
-        [JsonProperty("FailedTotalCount")]
+        [Newtonsoft.Json.JsonProperty("FailedTotalCount")]
         public long? FailedTotalCount{ get; set; }
 
         /// <summary>
         /// 部署中总数
         /// </summary>
-        [JsonProperty("RunningTotalCount")]
+        [Newtonsoft.Json.JsonProperty("RunningTotalCount")]
         public long? RunningTotalCount{ get; set; }
 
         /// <summary>
         /// 待部署总数
         /// </summary>
-        [JsonProperty("PendingTotalCount")]
+        [Newtonsoft.Json.JsonProperty("PendingTotalCount")]
         public long? PendingTotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

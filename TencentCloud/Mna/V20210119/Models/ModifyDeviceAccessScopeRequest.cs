@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDeviceAccessScopeRequest : AbstractModel
+    public class ModifyDeviceAccessScopeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备ID</p>
         /// </summary>
-        [JsonProperty("DeviceIds")]
+        [Newtonsoft.Json.JsonProperty("DeviceIds")]
         public string[] DeviceIds{ get; set; }
 
         /// <summary>
         /// <p>接入网关类型</p><p>枚举值：</p><ul><li>0： 公有云网关</li><li>1： 客户私有网关</li></ul><p>默认值：0</p><p>如果不传，则默认修改为接入公有云网关。</p>
         /// </summary>
-        [JsonProperty("AccessScope")]
+        [Newtonsoft.Json.JsonProperty("AccessScope")]
         public ulong? AccessScope{ get; set; }
 
 

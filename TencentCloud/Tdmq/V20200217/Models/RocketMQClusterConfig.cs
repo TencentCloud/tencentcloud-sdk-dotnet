@@ -17,92 +17,90 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQClusterConfig : AbstractModel
+    public class RocketMQClusterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 单命名空间TPS上限
         /// </summary>
-        [JsonProperty("MaxTpsPerNamespace")]
+        [Newtonsoft.Json.JsonProperty("MaxTpsPerNamespace")]
         [System.Obsolete]
         public ulong? MaxTpsPerNamespace{ get; set; }
 
         /// <summary>
         /// 最大命名空间数量
         /// </summary>
-        [JsonProperty("MaxNamespaceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNamespaceNum")]
         public ulong? MaxNamespaceNum{ get; set; }
 
         /// <summary>
         /// 已使用命名空间数量
         /// </summary>
-        [JsonProperty("UsedNamespaceNum")]
+        [Newtonsoft.Json.JsonProperty("UsedNamespaceNum")]
         public ulong? UsedNamespaceNum{ get; set; }
 
         /// <summary>
         /// 最大Topic数量
         /// </summary>
-        [JsonProperty("MaxTopicNum")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicNum")]
         public ulong? MaxTopicNum{ get; set; }
 
         /// <summary>
         /// 已使用Topic数量
         /// </summary>
-        [JsonProperty("UsedTopicNum")]
+        [Newtonsoft.Json.JsonProperty("UsedTopicNum")]
         public ulong? UsedTopicNum{ get; set; }
 
         /// <summary>
         /// 最大Group数量
         /// </summary>
-        [JsonProperty("MaxGroupNum")]
+        [Newtonsoft.Json.JsonProperty("MaxGroupNum")]
         public ulong? MaxGroupNum{ get; set; }
 
         /// <summary>
         /// 已使用Group数量
         /// </summary>
-        [JsonProperty("UsedGroupNum")]
+        [Newtonsoft.Json.JsonProperty("UsedGroupNum")]
         public ulong? UsedGroupNum{ get; set; }
 
         /// <summary>
         /// 消息最大保留时间，以毫秒为单位
         /// </summary>
-        [JsonProperty("MaxRetentionTime")]
+        [Newtonsoft.Json.JsonProperty("MaxRetentionTime")]
         public ulong? MaxRetentionTime{ get; set; }
 
         /// <summary>
         /// 消息最长延时，以毫秒为单位
         /// </summary>
-        [JsonProperty("MaxLatencyTime")]
+        [Newtonsoft.Json.JsonProperty("MaxLatencyTime")]
         public ulong? MaxLatencyTime{ get; set; }
 
         /// <summary>
         /// 单个主题最大队列数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxQueuesPerTopic")]
+        [Newtonsoft.Json.JsonProperty("MaxQueuesPerTopic")]
         public ulong? MaxQueuesPerTopic{ get; set; }
 
         /// <summary>
         /// topic分布
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicDistribution")]
+        [Newtonsoft.Json.JsonProperty("TopicDistribution")]
         public RocketMQTopicDistribution[] TopicDistribution{ get; set; }
 
         /// <summary>
         /// 最大角色数量
         /// </summary>
-        [JsonProperty("MaxRoleNum")]
+        [Newtonsoft.Json.JsonProperty("MaxRoleNum")]
         public long? MaxRoleNum{ get; set; }
 
         /// <summary>
         /// TPS限额
         /// </summary>
-        [JsonProperty("MaxTpsLimit")]
+        [Newtonsoft.Json.JsonProperty("MaxTpsLimit")]
         public long? MaxTpsLimit{ get; set; }
 
 

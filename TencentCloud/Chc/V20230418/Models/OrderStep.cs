@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrderStep : AbstractModel
+    public class OrderStep : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 步骤名
         /// </summary>
-        [JsonProperty("StepName")]
+        [Newtonsoft.Json.JsonProperty("StepName")]
         public string StepName{ get; set; }
 
         /// <summary>
         /// 处理人
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
         /// <summary>
         /// 处理人手机号
         /// </summary>
-        [JsonProperty("OwnerPhone")]
+        [Newtonsoft.Json.JsonProperty("OwnerPhone")]
         public string OwnerPhone{ get; set; }
 
         /// <summary>
         /// 完成时间
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// 此步骤状态
         /// </summary>
-        [JsonProperty("StepStatus")]
+        [Newtonsoft.Json.JsonProperty("StepStatus")]
         public string StepStatus{ get; set; }
 
 

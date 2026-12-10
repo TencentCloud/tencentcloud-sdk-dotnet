@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShareUnitNode : AbstractModel
+    public class ShareUnitNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>共享部门ID。</p>
         /// </summary>
-        [JsonProperty("ShareNodeId")]
+        [Newtonsoft.Json.JsonProperty("ShareNodeId")]
         public long? ShareNodeId{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateNetworkInterfaceRequest : AbstractModel
+    public class MigrateNetworkInterfaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 弹性网卡实例ID，例如：eni-m6dyj72l。可通过[DescribeNetworkInterfaces](https://cloud.tencent.com/document/product/215/15817)接口获取。
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 弹性网卡当前绑定的CVM实例ID。形如：ins-r8hr2upy。可通过[DescribeInstances](https://cloud.tencent.com/document/product/213/15728)接口获取。
         /// </summary>
-        [JsonProperty("SourceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SourceInstanceId")]
         public string SourceInstanceId{ get; set; }
 
         /// <summary>
         /// 待迁移的目的CVM实例ID。可通过[DescribeInstances](https://cloud.tencent.com/document/product/213/15728)接口获取。
         /// </summary>
-        [JsonProperty("DestinationInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DestinationInstanceId")]
         public string DestinationInstanceId{ get; set; }
 
         /// <summary>
         /// 网卡绑定类型：0 标准型 1 扩展型。默认：0。
         /// </summary>
-        [JsonProperty("AttachType")]
+        [Newtonsoft.Json.JsonProperty("AttachType")]
         public ulong? AttachType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachUserPolicyRequest : AbstractModel
+    public class AttachUserPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略 id
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// 子账号 uin
         /// </summary>
-        [JsonProperty("AttachUin")]
+        [Newtonsoft.Json.JsonProperty("AttachUin")]
         public ulong? AttachUin{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorMetricItem : AbstractModel
+    public class MonitorMetricItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监控指标类型,有三种类型：1. RUN_DURATION（运行时长）2. WAIT_DURATION（等待时长）3. COMPLETION_TIME（完成时间）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricType")]
+        [Newtonsoft.Json.JsonProperty("MetricType")]
         public string MetricType{ get; set; }
 
         /// <summary>
         /// 警告阈值，单位为毫秒级别，对于COMPLETION_TIME:从当日时间点00:00起算
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WarningThreshold")]
+        [Newtonsoft.Json.JsonProperty("WarningThreshold")]
         public string WarningThreshold{ get; set; }
 
         /// <summary>
         /// 超时阈值，单位为毫秒级别，对于COMPLETION_TIME:从当日时间点00:00起算
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeoutThreshold")]
+        [Newtonsoft.Json.JsonProperty("TimeoutThreshold")]
         public string TimeoutThreshold{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyGroupListGroupInstanceGroup : AbstractModel
+    public class DescribePolicyGroupListGroupInstanceGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例分组名称id</p>
         /// </summary>
-        [JsonProperty("InstanceGroupId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupId")]
         public long? InstanceGroupId{ get; set; }
 
         /// <summary>
         /// <p>策略类型视图名称</p>
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// <p>最近编辑的用户uin</p>
         /// </summary>
-        [JsonProperty("LastEditUin")]
+        [Newtonsoft.Json.JsonProperty("LastEditUin")]
         public string LastEditUin{ get; set; }
 
         /// <summary>
         /// <p>实例分组名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>实例数量</p>
         /// </summary>
-        [JsonProperty("InstanceSum")]
+        [Newtonsoft.Json.JsonProperty("InstanceSum")]
         public long? InstanceSum{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public long? InsertTime{ get; set; }
 
 

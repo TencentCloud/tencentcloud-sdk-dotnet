@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperationDuration : AbstractModel
+    public class OperationDuration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 维护周期，表示周一到周日，可取值[0, 6]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Periods")]
+        [Newtonsoft.Json.JsonProperty("Periods")]
         public ulong?[] Periods{ get; set; }
 
         /// <summary>
         /// 维护开始时间
         /// </summary>
-        [JsonProperty("TimeStart")]
+        [Newtonsoft.Json.JsonProperty("TimeStart")]
         public string TimeStart{ get; set; }
 
         /// <summary>
         /// 维护结束时间
         /// </summary>
-        [JsonProperty("TimeEnd")]
+        [Newtonsoft.Json.JsonProperty("TimeEnd")]
         public string TimeEnd{ get; set; }
 
         /// <summary>
         /// 时区，以UTC形式表示
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeValue : AbstractModel
+    public class TimeValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间，unix时间戳（1590065877s)
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public ulong? Time{ get; set; }
 
         /// <summary>
         /// 当前时间返回参数取值，如（bigvCapFps在1590065877取值为0，则Value：0 ）
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
 

@@ -17,124 +17,122 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class License : AbstractModel
+    public class License : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// license类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 老系统迁移备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// license生效时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// license失效时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// license对应的功能Id
         /// </summary>
-        [JsonProperty("FeatureId")]
+        [Newtonsoft.Json.JsonProperty("FeatureId")]
         public ulong? FeatureId{ get; set; }
 
         /// <summary>
         /// license是测试：test还是正式：formal
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
         /// <summary>
         /// 测试license 是否可以续期
         /// </summary>
-        [JsonProperty("Renewal")]
+        [Newtonsoft.Json.JsonProperty("Renewal")]
         public bool? Renewal{ get; set; }
 
         /// <summary>
         /// license索引
         /// </summary>
-        [JsonProperty("LicenseId")]
+        [Newtonsoft.Json.JsonProperty("LicenseId")]
         public ulong? LicenseId{ get; set; }
 
         /// <summary>
         /// license名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 测试license 是否升级
         /// </summary>
-        [JsonProperty("Update")]
+        [Newtonsoft.Json.JsonProperty("Update")]
         public bool? Update{ get; set; }
 
         /// <summary>
         /// 兼容老的licenseUrl
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OldLicenseUrl")]
+        [Newtonsoft.Json.JsonProperty("OldLicenseUrl")]
         public string OldLicenseUrl{ get; set; }
 
         /// <summary>
         /// 视立方url分组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public ulong? Group{ get; set; }
 
         /// <summary>
         /// 过期：true ，未过期：其它
         /// </summary>
-        [JsonProperty("Expired")]
+        [Newtonsoft.Json.JsonProperty("Expired")]
         public bool? Expired{ get; set; }
 
         /// <summary>
         /// 返回还有多少秒过期，过期返回0
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RestTime")]
+        [Newtonsoft.Json.JsonProperty("RestTime")]
         public ulong? RestTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 计费资源相关信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public RenewResource Resource{ get; set; }
 
         /// <summary>
         /// 是否为马甲包
         /// </summary>
-        [JsonProperty("IsVest")]
+        [Newtonsoft.Json.JsonProperty("IsVest")]
         public bool? IsVest{ get; set; }
 
 

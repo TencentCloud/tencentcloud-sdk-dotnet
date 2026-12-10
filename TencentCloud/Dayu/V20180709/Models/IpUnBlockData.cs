@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpUnBlockData : AbstractModel
+    public class IpUnBlockData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 封堵时间
         /// </summary>
-        [JsonProperty("BlockTime")]
+        [Newtonsoft.Json.JsonProperty("BlockTime")]
         public string BlockTime{ get; set; }
 
         /// <summary>
         /// 解封时间（实际解封时间）
         /// </summary>
-        [JsonProperty("UnBlockTime")]
+        [Newtonsoft.Json.JsonProperty("UnBlockTime")]
         public string UnBlockTime{ get; set; }
 
         /// <summary>
         /// 解封类型（user：自助解封；auto：自动解封； update：升级解封；bind：绑定高防包解封）
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
 

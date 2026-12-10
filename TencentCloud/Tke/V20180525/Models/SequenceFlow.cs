@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SequenceFlow : AbstractModel
+    public class SequenceFlow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发布序列步骤标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public SequenceTag[] Tags{ get; set; }
 
         /// <summary>
         /// 等待时间（秒）
         /// </summary>
-        [JsonProperty("SoakTime")]
+        [Newtonsoft.Json.JsonProperty("SoakTime")]
         public long? SoakTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vdb.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePriceRenewInstanceRequest : AbstractModel
+    public class DescribePriceRenewInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 包年包月的时长，单位：月
         /// </summary>
-        [JsonProperty("PayPeriod")]
+        [Newtonsoft.Json.JsonProperty("PayPeriod")]
         public long? PayPeriod{ get; set; }
 
 

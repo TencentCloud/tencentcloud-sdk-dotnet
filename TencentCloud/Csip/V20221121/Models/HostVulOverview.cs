@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostVulOverview : AbstractModel
+    public class HostVulOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需立即修复漏洞数（VPR 评级为 URGENT 的漏洞数量）</p>
         /// </summary>
-        [JsonProperty("UrgentRepairCount")]
+        [Newtonsoft.Json.JsonProperty("UrgentRepairCount")]
         public ulong? UrgentRepairCount{ get; set; }
 
         /// <summary>
         /// <p>已开启漏洞防御的主机数</p>
         /// </summary>
-        [JsonProperty("DefendHostCount")]
+        [Newtonsoft.Json.JsonProperty("DefendHostCount")]
         public ulong? DefendHostCount{ get; set; }
 
         /// <summary>
         /// <p>主机总数</p>
         /// </summary>
-        [JsonProperty("TotalHostCount")]
+        [Newtonsoft.Json.JsonProperty("TotalHostCount")]
         public ulong? TotalHostCount{ get; set; }
 
         /// <summary>
         /// <p>已修复漏洞总次数</p>
         /// </summary>
-        [JsonProperty("FixedVulCount")]
+        [Newtonsoft.Json.JsonProperty("FixedVulCount")]
         public ulong? FixedVulCount{ get; set; }
 
         /// <summary>
         /// <p>Linux 软件漏洞数</p>
         /// </summary>
-        [JsonProperty("LinuxVulCount")]
+        [Newtonsoft.Json.JsonProperty("LinuxVulCount")]
         public ulong? LinuxVulCount{ get; set; }
 
         /// <summary>
         /// <p>Windows 系统补丁数</p>
         /// </summary>
-        [JsonProperty("WindowVulCount")]
+        [Newtonsoft.Json.JsonProperty("WindowVulCount")]
         public ulong? WindowVulCount{ get; set; }
 
         /// <summary>
         /// <p>Web-CMS 漏洞数</p>
         /// </summary>
-        [JsonProperty("WebCMSVulCount")]
+        [Newtonsoft.Json.JsonProperty("WebCMSVulCount")]
         public ulong? WebCMSVulCount{ get; set; }
 
         /// <summary>
         /// <p>应用漏洞数</p>
         /// </summary>
-        [JsonProperty("AppVulCount")]
+        [Newtonsoft.Json.JsonProperty("AppVulCount")]
         public ulong? AppVulCount{ get; set; }
 
         /// <summary>
         /// <p>应急漏洞数</p>
         /// </summary>
-        [JsonProperty("EmergencyCount")]
+        [Newtonsoft.Json.JsonProperty("EmergencyCount")]
         public ulong? EmergencyCount{ get; set; }
 
         /// <summary>
         /// <p>漏洞知识库总数</p>
         /// </summary>
-        [JsonProperty("VulItemCount")]
+        [Newtonsoft.Json.JsonProperty("VulItemCount")]
         public ulong? VulItemCount{ get; set; }
 
         /// <summary>
         /// <p>最近扫描时间</p><p>参数格式：YYYY-MM-DDTHH:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
         /// <p>是否开启周期扫描</p><p>枚举值：</p><ul><li>1： 开启</li><li>0： 未开启</li></ul>
         /// </summary>
-        [JsonProperty("EnableTimingScan")]
+        [Newtonsoft.Json.JsonProperty("EnableTimingScan")]
         public ulong? EnableTimingScan{ get; set; }
 
         /// <summary>
         /// <p>严重修复数</p>
         /// </summary>
-        [JsonProperty("CriticalRepairCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalRepairCount")]
         public ulong? CriticalRepairCount{ get; set; }
 
         /// <summary>
         /// <p>严重修复Linux漏洞数</p>
         /// </summary>
-        [JsonProperty("CriticalRepairLinuxVulCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalRepairLinuxVulCount")]
         public ulong? CriticalRepairLinuxVulCount{ get; set; }
 
         /// <summary>
         /// <p>严重修复应用漏洞数</p>
         /// </summary>
-        [JsonProperty("CriticalRepairAppVulCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalRepairAppVulCount")]
         public ulong? CriticalRepairAppVulCount{ get; set; }
 
         /// <summary>
         /// <p>严重修复Web-CMS漏洞数</p>
         /// </summary>
-        [JsonProperty("CriticalRepairWebCMSVulCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalRepairWebCMSVulCount")]
         public ulong? CriticalRepairWebCMSVulCount{ get; set; }
 
         /// <summary>
         /// <p>严重修复紧急漏洞数</p>
         /// </summary>
-        [JsonProperty("CriticalRepairEmergencyCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalRepairEmergencyCount")]
         public ulong? CriticalRepairEmergencyCount{ get; set; }
 
 

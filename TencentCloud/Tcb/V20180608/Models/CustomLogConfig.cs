@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomLogConfig : AbstractModel
+    public class CustomLogConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否需要请求体
         /// </summary>
-        [JsonProperty("NeedReqBodyLog")]
+        [Newtonsoft.Json.JsonProperty("NeedReqBodyLog")]
         public bool? NeedReqBodyLog{ get; set; }
 
         /// <summary>
         /// 是否需要请求头
         /// </summary>
-        [JsonProperty("NeedReqHeaderLog")]
+        [Newtonsoft.Json.JsonProperty("NeedReqHeaderLog")]
         public bool? NeedReqHeaderLog{ get; set; }
 
         /// <summary>
         /// 是否需要回包体
         /// </summary>
-        [JsonProperty("NeedRspBodyLog")]
+        [Newtonsoft.Json.JsonProperty("NeedRspBodyLog")]
         public bool? NeedRspBodyLog{ get; set; }
 
         /// <summary>
         /// 是否需要回包头部信息
         /// </summary>
-        [JsonProperty("NeedRspHeaderLog")]
+        [Newtonsoft.Json.JsonProperty("NeedRspHeaderLog")]
         public bool? NeedRspHeaderLog{ get; set; }
 
         /// <summary>
         /// cls set信息
         /// </summary>
-        [JsonProperty("LogSetId")]
+        [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
         /// cls topicId
         /// </summary>
-        [JsonProperty("LogTopicId")]
+        [Newtonsoft.Json.JsonProperty("LogTopicId")]
         public string LogTopicId{ get; set; }
 
 

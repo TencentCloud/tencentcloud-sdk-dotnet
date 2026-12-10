@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductSkuItem : AbstractModel
+    public class ProductSkuItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// PRO ：专业版
         /// PLATINUM： 铂金版
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 规格代码
         /// </summary>
-        [JsonProperty("SkuCode")]
+        [Newtonsoft.Json.JsonProperty("SkuCode")]
         public string SkuCode{ get; set; }
 
         /// <summary>
@@ -44,43 +42,43 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// 1: 可售卖
         /// 0: 不可售卖
         /// </summary>
-        [JsonProperty("OnSale")]
+        [Newtonsoft.Json.JsonProperty("OnSale")]
         public bool? OnSale{ get; set; }
 
         /// <summary>
         /// topic num限制
         /// </summary>
-        [JsonProperty("TopicNumLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumLimit")]
         public long? TopicNumLimit{ get; set; }
 
         /// <summary>
         /// MQTT 集群下每秒钟生产消息量和消费消息量之和。详细计算方式参考 [计费概述](https://cloud.tencent.com/document/product/1778/109698)
         /// </summary>
-        [JsonProperty("TpsLimit")]
+        [Newtonsoft.Json.JsonProperty("TpsLimit")]
         public long? TpsLimit{ get; set; }
 
         /// <summary>
         /// 客户端连接数
         /// </summary>
-        [JsonProperty("ClientNumLimit")]
+        [Newtonsoft.Json.JsonProperty("ClientNumLimit")]
         public long? ClientNumLimit{ get; set; }
 
         /// <summary>
         /// 单客户端最大订阅数
         /// </summary>
-        [JsonProperty("MaxSubscriptionPerClient")]
+        [Newtonsoft.Json.JsonProperty("MaxSubscriptionPerClient")]
         public long? MaxSubscriptionPerClient{ get; set; }
 
         /// <summary>
         /// 授权规则条数
         /// </summary>
-        [JsonProperty("AuthorizationPolicyLimit")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationPolicyLimit")]
         public long? AuthorizationPolicyLimit{ get; set; }
 
         /// <summary>
         /// 计费项信息
         /// </summary>
-        [JsonProperty("PriceTags")]
+        [Newtonsoft.Json.JsonProperty("PriceTags")]
         public PriceTag[] PriceTags{ get; set; }
 
 

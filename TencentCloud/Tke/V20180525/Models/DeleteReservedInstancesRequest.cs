@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteReservedInstancesRequest : AbstractModel
+    public class DeleteReservedInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预留券实例ID。可通过 [DescribeReservedInstances](https://cloud.tencent.com/document/product/457/99162) 接口返回值中的ReservedInstanceId获取。
         /// </summary>
-        [JsonProperty("ReservedInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ReservedInstanceIds")]
         public string[] ReservedInstanceIds{ get; set; }
 
 

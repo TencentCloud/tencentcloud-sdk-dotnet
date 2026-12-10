@@ -17,120 +17,118 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudNativeAPIGatewayRouteRequest : AbstractModel
+    public class CreateCloudNativeAPIGatewayRouteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>所属服务的ID</p>
         /// </summary>
-        [JsonProperty("ServiceID")]
+        [Newtonsoft.Json.JsonProperty("ServiceID")]
         public string ServiceID{ get; set; }
 
         /// <summary>
         /// <p>路由的名字，实例级别唯一，可以不提供</p>
         /// </summary>
-        [JsonProperty("RouteName")]
+        [Newtonsoft.Json.JsonProperty("RouteName")]
         public string RouteName{ get; set; }
 
         /// <summary>
         /// <p>路由的方法，其中方法可选值：</p><ul><li>GET</li><li>POST</li><li>DELETE</li><li>PUT</li><li>OPTIONS</li><li>PATCH</li><li>HEAD</li><li>ANY</li><li>TRACE</li><li>COPY</li><li>MOVE</li><li>PROPFIND</li><li>PROPPATCH</li><li>MKCOL</li><li>LOCK</li><li>UNLOCK</li></ul>
         /// </summary>
-        [JsonProperty("Methods")]
+        [Newtonsoft.Json.JsonProperty("Methods")]
         public string[] Methods{ get; set; }
 
         /// <summary>
         /// <p>路由的域名</p>
         /// </summary>
-        [JsonProperty("Hosts")]
+        [Newtonsoft.Json.JsonProperty("Hosts")]
         public string[] Hosts{ get; set; }
 
         /// <summary>
         /// <p>路由的路径</p>
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public string[] Paths{ get; set; }
 
         /// <summary>
         /// <p>路由的协议，可选</p><ul><li>https</li><li>http</li></ul>
         /// </summary>
-        [JsonProperty("Protocols")]
+        [Newtonsoft.Json.JsonProperty("Protocols")]
         public string[] Protocols{ get; set; }
 
         /// <summary>
         /// <p>转发到后端时是否保留Host</p>
         /// </summary>
-        [JsonProperty("PreserveHost")]
+        [Newtonsoft.Json.JsonProperty("PreserveHost")]
         public bool? PreserveHost{ get; set; }
 
         /// <summary>
         /// <p>https重定向状态码</p>
         /// </summary>
-        [JsonProperty("HttpsRedirectStatusCode")]
+        [Newtonsoft.Json.JsonProperty("HttpsRedirectStatusCode")]
         public long? HttpsRedirectStatusCode{ get; set; }
 
         /// <summary>
         /// <p>转发到后端时是否StripPath</p>
         /// </summary>
-        [JsonProperty("StripPath")]
+        [Newtonsoft.Json.JsonProperty("StripPath")]
         public bool? StripPath{ get; set; }
 
         /// <summary>
         /// <p>是否开启强制HTTPS</p>
         /// </summary>
-        [JsonProperty("ForceHttps")]
+        [Newtonsoft.Json.JsonProperty("ForceHttps")]
         [System.Obsolete]
         public bool? ForceHttps{ get; set; }
 
         /// <summary>
         /// <p>四层匹配的目的端口</p>
         /// </summary>
-        [JsonProperty("DestinationPorts")]
+        [Newtonsoft.Json.JsonProperty("DestinationPorts")]
         public ulong?[] DestinationPorts{ get; set; }
 
         /// <summary>
         /// <p>路由的Headers</p>
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public KVMapping[] Headers{ get; set; }
 
         /// <summary>
         /// <p>是否缓存请求body，默认true</p>
         /// </summary>
-        [JsonProperty("RequestBuffering")]
+        [Newtonsoft.Json.JsonProperty("RequestBuffering")]
         public bool? RequestBuffering{ get; set; }
 
         /// <summary>
         /// <p>是否缓存响应body，默认true</p>
         /// </summary>
-        [JsonProperty("ResponseBuffering")]
+        [Newtonsoft.Json.JsonProperty("ResponseBuffering")]
         public bool? ResponseBuffering{ get; set; }
 
         /// <summary>
         /// <p>正则优先级</p>
         /// </summary>
-        [JsonProperty("RegexPriority")]
+        [Newtonsoft.Json.JsonProperty("RegexPriority")]
         public long? RegexPriority{ get; set; }
 
         /// <summary>
         /// <p>queryString参数</p>
         /// </summary>
-        [JsonProperty("QueryStringParameters")]
+        [Newtonsoft.Json.JsonProperty("QueryStringParameters")]
         public KVMapping[] QueryStringParameters{ get; set; }
 
         /// <summary>
         /// <p>路由级超时时间，单位ms</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
 

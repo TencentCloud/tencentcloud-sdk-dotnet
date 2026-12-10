@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GooseFSxOptionOverview : AbstractModel
+    public class GooseFSxOptionOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统master的ip和端口列表。
         /// </summary>
-        [JsonProperty("Masters")]
+        [Newtonsoft.Json.JsonProperty("Masters")]
         public string[] Masters{ get; set; }
 
         /// <summary>
         /// 文件系统的本地挂载路径。GooseFSx目前只支持挂载在/goosefsx/{文件系统ID}_proxy/目录下。
         /// </summary>
-        [JsonProperty("LocalPath")]
+        [Newtonsoft.Json.JsonProperty("LocalPath")]
         public string LocalPath{ get; set; }
 
 

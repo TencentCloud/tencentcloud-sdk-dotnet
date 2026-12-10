@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverrideCfsRulesRequest : AbstractModel
+    public class OverrideCfsRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限组 ID
         /// </summary>
-        [JsonProperty("PermissionGroupId")]
+        [Newtonsoft.Json.JsonProperty("PermissionGroupId")]
         public string PermissionGroupId{ get; set; }
 
         /// <summary>
         /// 权限组规则列表
         /// </summary>
-        [JsonProperty("RuleList")]
+        [Newtonsoft.Json.JsonProperty("RuleList")]
         public InputPermissionGroupRules[] RuleList{ get; set; }
 
 

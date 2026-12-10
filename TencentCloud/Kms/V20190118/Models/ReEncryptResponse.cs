@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReEncryptResponse : AbstractModel
+    public class ReEncryptResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 重新加密后的密文
         /// </summary>
-        [JsonProperty("CiphertextBlob")]
+        [Newtonsoft.Json.JsonProperty("CiphertextBlob")]
         public string CiphertextBlob{ get; set; }
 
         /// <summary>
         /// 重新加密使用的CMK
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 重新加密前密文使用的CMK
         /// </summary>
-        [JsonProperty("SourceKeyId")]
+        [Newtonsoft.Json.JsonProperty("SourceKeyId")]
         public string SourceKeyId{ get; set; }
 
         /// <summary>
         /// true表示密文已经重新加密。同一个CMK进行重加密，在密钥没有发生轮换的情况下不会进行实际重新加密操作，返回原密文
         /// </summary>
-        [JsonProperty("ReEncrypted")]
+        [Newtonsoft.Json.JsonProperty("ReEncrypted")]
         public bool? ReEncrypted{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

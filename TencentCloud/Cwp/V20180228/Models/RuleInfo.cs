@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleInfo : AbstractModel
+    public class RuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全文索引的相关配置
         /// </summary>
-        [JsonProperty("FullText")]
+        [Newtonsoft.Json.JsonProperty("FullText")]
         public FullTextInfo FullText{ get; set; }
 
         /// <summary>
         /// 键值索引的相关配置
         /// </summary>
-        [JsonProperty("KeyValue")]
+        [Newtonsoft.Json.JsonProperty("KeyValue")]
         public KeyValueInfo KeyValue{ get; set; }
 
         /// <summary>
         /// 元字段索引配置
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public KeyValueInfo Tag{ get; set; }
 
 

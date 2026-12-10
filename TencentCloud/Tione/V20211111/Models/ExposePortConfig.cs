@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExposePortConfig : AbstractModel
+    public class ExposePortConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启暴露容器服务端口
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// vpc id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// clb id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClbId")]
+        [Newtonsoft.Json.JsonProperty("ClbId")]
         public string ClbId{ get; set; }
 
         /// <summary>
         /// clb domain
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClbHost")]
+        [Newtonsoft.Json.JsonProperty("ClbHost")]
         public string ClbHost{ get; set; }
 
 

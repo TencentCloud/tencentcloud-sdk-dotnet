@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataEngineImageVersion : AbstractModel
+    public class DataEngineImageVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像大版本ID
         /// </summary>
-        [JsonProperty("ImageVersionId")]
+        [Newtonsoft.Json.JsonProperty("ImageVersionId")]
         public string ImageVersionId{ get; set; }
 
         /// <summary>
         /// 镜像大版本名称
         /// </summary>
-        [JsonProperty("ImageVersion")]
+        [Newtonsoft.Json.JsonProperty("ImageVersion")]
         public string ImageVersion{ get; set; }
 
         /// <summary>
         /// 镜像大版本描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 是否为公共版本：1：公共；2：私有
         /// </summary>
-        [JsonProperty("IsPublic")]
+        [Newtonsoft.Json.JsonProperty("IsPublic")]
         public ulong? IsPublic{ get; set; }
 
         /// <summary>
         /// 集群类型：SparkSQL/PrestoSQL/SparkBatch
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// 版本状态：1：初始化；2：上线；3：下线
         /// </summary>
-        [JsonProperty("IsSharedEngine")]
+        [Newtonsoft.Json.JsonProperty("IsSharedEngine")]
         public ulong? IsSharedEngine{ get; set; }
 
         /// <summary>
         /// 版本状态：1：初始化；2：上线；3：下线
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public ulong? State{ get; set; }
 
         /// <summary>
         /// 插入时间
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

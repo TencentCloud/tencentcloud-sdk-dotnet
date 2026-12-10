@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpanTreeView : AbstractModel
+    public class SpanTreeView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 树结构json串
         /// </summary>
-        [JsonProperty("TreeData")]
+        [Newtonsoft.Json.JsonProperty("TreeData")]
         public string TreeData{ get; set; }
 
         /// <summary>
         /// 列表
         /// </summary>
-        [JsonProperty("ChartData")]
+        [Newtonsoft.Json.JsonProperty("ChartData")]
         public ChartData ChartData{ get; set; }
 
         /// <summary>
         /// Trace概览信息
         /// </summary>
-        [JsonProperty("TraceOverview")]
+        [Newtonsoft.Json.JsonProperty("TraceOverview")]
         public TraceOverview TraceOverview{ get; set; }
 
         /// <summary>
         /// 压缩编码后的树结构json串
         /// </summary>
-        [JsonProperty("CompressedTreeData")]
+        [Newtonsoft.Json.JsonProperty("CompressedTreeData")]
         public string CompressedTreeData{ get; set; }
 
         /// <summary>
         /// 整条链路的 span 数量是否超过限制
         /// </summary>
-        [JsonProperty("CntExceeded")]
+        [Newtonsoft.Json.JsonProperty("CntExceeded")]
         public bool? CntExceeded{ get; set; }
 
         /// <summary>
         /// 是否有内部查询超时
         /// </summary>
-        [JsonProperty("QueryTimeout")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeout")]
         public bool? QueryTimeout{ get; set; }
 
         /// <summary>
         /// 链路中 span 总数量
         /// </summary>
-        [JsonProperty("SpanTotalCnt")]
+        [Newtonsoft.Json.JsonProperty("SpanTotalCnt")]
         public long? SpanTotalCnt{ get; set; }
 
         /// <summary>
         /// 过滤视图的标签值列表
         /// </summary>
-        [JsonProperty("FilterViewTagValues")]
+        [Newtonsoft.Json.JsonProperty("FilterViewTagValues")]
         public TagValues[] FilterViewTagValues{ get; set; }
 
 

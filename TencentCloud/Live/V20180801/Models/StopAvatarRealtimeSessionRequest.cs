@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopAvatarRealtimeSessionRequest : AbstractModel
+    public class StopAvatarRealtimeSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>通道ID，通常是待发起实时会话流的源ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
 

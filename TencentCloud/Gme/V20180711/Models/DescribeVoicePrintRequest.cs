@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVoicePrintRequest : AbstractModel
+    public class DescribeVoicePrintRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询方式，0表示查询特定VoicePrintId，1表示分页查询
         /// </summary>
-        [JsonProperty("DescribeMode")]
+        [Newtonsoft.Json.JsonProperty("DescribeMode")]
         public ulong? DescribeMode{ get; set; }
 
         /// <summary>
         /// 声纹ID
         /// </summary>
-        [JsonProperty("VoicePrintIdList")]
+        [Newtonsoft.Json.JsonProperty("VoicePrintIdList")]
         public string[] VoicePrintIdList{ get; set; }
 
         /// <summary>
         /// 当前页码,从1开始,DescribeMode为1时填写
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public ulong? PageIndex{ get; set; }
 
         /// <summary>
         /// 每页条数 最少20,DescribeMode为1时填写
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

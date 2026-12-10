@@ -17,78 +17,82 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationItem : AbstractModel
+    public class ApplicationItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>应用 Key</p>
         /// </summary>
-        [JsonProperty("ProjectKey")]
+        [Newtonsoft.Json.JsonProperty("ProjectKey")]
         public string ProjectKey{ get; set; }
 
         /// <summary>
         /// <p>业务系统 ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>业务系统名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>应用名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>端类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// <p>是否排除已忽略错误</p>
         /// </summary>
-        [JsonProperty("ExcludeIgnoredErrors")]
+        [Newtonsoft.Json.JsonProperty("ExcludeIgnoredErrors")]
         public bool? ExcludeIgnoredErrors{ get; set; }
 
         /// <summary>
         /// <p>状态：2 运行 / 6 停止 / 7 删除</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>该应用绑定的腾讯云 APM 实例 ID 列表。空数组表示未绑定。</p>
         /// </summary>
-        [JsonProperty("ApmInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ApmInstanceIds")]
         public string[] ApmInstanceIds{ get; set; }
+
+        /// <summary>
+        /// <p>绑定的apm实例列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ApmBindings")]
+        public TDEMApmBinding[] ApmBindings{ get; set; }
 
 
         /// <summary>
@@ -107,6 +111,7 @@ namespace TencentCloud.Rum.V20210622.Models
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "CreatedAt", this.CreatedAt);
             this.SetParamArraySimple(map, prefix + "ApmInstanceIds.", this.ApmInstanceIds);
+            this.SetParamArrayObj(map, prefix + "ApmBindings.", this.ApmBindings);
         }
     }
 }

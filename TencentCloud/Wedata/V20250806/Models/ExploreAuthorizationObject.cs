@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExploreAuthorizationObject : AbstractModel
+    public class ExploreAuthorizationObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 授权资源信息，包含resourceId和resourceType
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public ExploreFileResource Resource{ get; set; }
 
         /// <summary>
         /// 授权详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthorizeSubjects")]
+        [Newtonsoft.Json.JsonProperty("AuthorizeSubjects")]
         public ExploreAuthorizeSubject[] AuthorizeSubjects{ get; set; }
 
 

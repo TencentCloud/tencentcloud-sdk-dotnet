@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserProjectListRequest : AbstractModel
+    public class DescribeUserProjectListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("AllPage")]
+        [Newtonsoft.Json.JsonProperty("AllPage")]
         public bool? AllPage{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>是否过滤掉企业管理员</p>
         /// </summary>
-        [JsonProperty("IsFilterPerAuthUser")]
+        [Newtonsoft.Json.JsonProperty("IsFilterPerAuthUser")]
         public bool? IsFilterPerAuthUser{ get; set; }
 
         /// <summary>
         /// <p>是否过滤掉当前用户</p>
         /// </summary>
-        [JsonProperty("IsFilterCurrentUser")]
+        [Newtonsoft.Json.JsonProperty("IsFilterCurrentUser")]
         public bool? IsFilterCurrentUser{ get; set; }
 
         /// <summary>
         /// <p>关键字</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

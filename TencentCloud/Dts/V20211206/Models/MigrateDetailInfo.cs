@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateDetailInfo : AbstractModel
+    public class MigrateDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总步骤数</p>
         /// </summary>
-        [JsonProperty("StepAll")]
+        [Newtonsoft.Json.JsonProperty("StepAll")]
         public ulong? StepAll{ get; set; }
 
         /// <summary>
         /// <p>当前步骤</p>
         /// </summary>
-        [JsonProperty("StepNow")]
+        [Newtonsoft.Json.JsonProperty("StepNow")]
         public ulong? StepNow{ get; set; }
 
         /// <summary>
         /// <p>主从差距，MB；只在任务正常，迁移或者同步的最后一步（追Binlog的阶段才有校），如果是非法值，返回-1</p>
         /// </summary>
-        [JsonProperty("MasterSlaveDistance")]
+        [Newtonsoft.Json.JsonProperty("MasterSlaveDistance")]
         public long? MasterSlaveDistance{ get; set; }
 
         /// <summary>
         /// <p>主从差距，秒；只在任务正常，迁移或者同步的最后一步（追Binlog的阶段才有校），如果是非法值，返回-1</p>
         /// </summary>
-        [JsonProperty("SecondsBehindMaster")]
+        [Newtonsoft.Json.JsonProperty("SecondsBehindMaster")]
         public long? SecondsBehindMaster{ get; set; }
 
         /// <summary>
         /// <p>步骤信息</p>
         /// </summary>
-        [JsonProperty("StepInfo")]
+        [Newtonsoft.Json.JsonProperty("StepInfo")]
         public StepDetailInfo[] StepInfo{ get; set; }
 
 

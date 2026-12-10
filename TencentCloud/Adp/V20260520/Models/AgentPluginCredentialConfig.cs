@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentPluginCredentialConfig : AbstractModel
+    public class AgentPluginCredentialConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>插件鉴权值来源</p><p>枚举值：</p><ul><li>0： 未指定</li><li>1： 使用插件默认鉴权值，仅 APIKey/AccessKey 支持</li><li>2： 引用凭证</li><li>3： 引用变量</li></ul>
         /// </summary>
-        [JsonProperty("AuthValueSource")]
+        [Newtonsoft.Json.JsonProperty("AuthValueSource")]
         public long? AuthValueSource{ get; set; }
 
         /// <summary>
         /// <p>凭证ID</p><p>入参限制：AuthValueSource=2时必填</p>
         /// </summary>
-        [JsonProperty("CredentialId")]
+        [Newtonsoft.Json.JsonProperty("CredentialId")]
         public string CredentialId{ get; set; }
 
         /// <summary>
         /// <p>参数配置</p>
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public AgentPluginCredentialParam[] ParamList{ get; set; }
 
 

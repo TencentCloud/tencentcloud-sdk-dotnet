@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVirusAutoIsolateSettingRequest : AbstractModel
+    public class ModifyVirusAutoIsolateSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动隔离开关(true:开 false:关)
         /// </summary>
-        [JsonProperty("AutoIsolateSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoIsolateSwitch")]
         public bool? AutoIsolateSwitch{ get; set; }
 
         /// <summary>
         /// 是否中断隔离文件关联的进程(true:是 false:否)
         /// </summary>
-        [JsonProperty("IsKillProgress")]
+        [Newtonsoft.Json.JsonProperty("IsKillProgress")]
         public bool? IsKillProgress{ get; set; }
 
         /// <summary>
         /// 用户用户自定义开关
         /// </summary>
-        [JsonProperty("UserAutoIsolateKillSwitch")]
+        [Newtonsoft.Json.JsonProperty("UserAutoIsolateKillSwitch")]
         public bool? UserAutoIsolateKillSwitch{ get; set; }
 
 

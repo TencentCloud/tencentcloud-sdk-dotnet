@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLicenseOrderRequest : AbstractModel
+    public class CreateLicenseOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签数组, 空则表示不需要绑定标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// 授权类型, 0 专业版-按量计费, 1专业版-包年包月 , 2 旗舰版-包年包月
         /// 默认为0
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public ulong? LicenseType{ get; set; }
 
         /// <summary>
         /// 授权数量 , 需要购买的数量.
         /// 默认为1
         /// </summary>
-        [JsonProperty("LicenseNum")]
+        [Newtonsoft.Json.JsonProperty("LicenseNum")]
         public ulong? LicenseNum{ get; set; }
 
         /// <summary>
         /// 购买订单地域,这里仅支持 1 广州,9 新加坡. 推荐选择广州. 新加坡地域为白名单用户购买.
         /// 默认为1
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// 项目ID .
         /// 默认为0
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 购买时间长度,默认1 , 可选值为1,2,3,4,5,6,7,8,9,10,11,12,24,36
         /// 该参数仅包年包月生效
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         /// 是否自动续费, 默认不自动续费.
         /// 该参数仅包年包月生效
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public bool? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 该字段作废
         /// </summary>
-        [JsonProperty("AutoProtectOpenConfig")]
+        [Newtonsoft.Json.JsonProperty("AutoProtectOpenConfig")]
         public string AutoProtectOpenConfig{ get; set; }
 
         /// <summary>
         /// 变配参数
         /// </summary>
-        [JsonProperty("ModifyConfig")]
+        [Newtonsoft.Json.JsonProperty("ModifyConfig")]
         public OrderModifyObject ModifyConfig{ get; set; }
 
 

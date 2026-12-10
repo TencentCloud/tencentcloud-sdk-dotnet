@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrgNodeRequest : AbstractModel
+    public class DescribeOrgNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机构节点ID，是机构节点全局唯一标识，长度限制：64个字符。如果为空默认读取机构根节点信息。
         /// </summary>
-        [JsonProperty("OrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeId")]
         public string OrgNodeId{ get; set; }
 
         /// <summary>
         /// 是否读取其子节点信息。当其为空或false时，默认仅读取当前机构节点信息。当其为true时，读取本机构节点以及其第一层子节点信息。
         /// </summary>
-        [JsonProperty("IncludeOrgNodeChildInfo")]
+        [Newtonsoft.Json.JsonProperty("IncludeOrgNodeChildInfo")]
         public bool? IncludeOrgNodeChildInfo{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocQuery : AbstractModel
+    public class DocQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>查询关键词（名称模糊搜索）</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>查询范围（query 作用的字段）：1=文件名，2=标签或标签值；支持多选，缺省时无效</p>
         /// </summary>
-        [JsonProperty("QueryScopeList")]
+        [Newtonsoft.Json.JsonProperty("QueryScopeList")]
         public long?[] QueryScopeList{ get; set; }
 
 

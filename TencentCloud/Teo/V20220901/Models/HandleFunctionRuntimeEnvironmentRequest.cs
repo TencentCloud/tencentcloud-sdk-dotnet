@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HandleFunctionRuntimeEnvironmentRequest : AbstractModel
+    public class HandleFunctionRuntimeEnvironmentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 函数 ID。
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>clearEnvironmentVariable：清空环境变量变量；</li>
         /// <li>resetEnvironmentVariable：重置环境变量变量。</li>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 环境变量列表，函数运行环境最多支持 64 个变量。当 Operation 取值为 setEnvironmentVariable、deleteEnvironmentVariable、resetEnvironmentVariable 时必填。
         /// </summary>
-        [JsonProperty("EnvironmentVariables")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentVariables")]
         public FunctionEnvironmentVariable[] EnvironmentVariables{ get; set; }
 
 

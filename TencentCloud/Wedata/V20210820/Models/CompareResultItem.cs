@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareResultItem : AbstractModel
+    public class CompareResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对比结果， 1为真 2为假
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FixResult")]
+        [Newtonsoft.Json.JsonProperty("FixResult")]
         public ulong? FixResult{ get; set; }
 
         /// <summary>
         /// 质量sql执行结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultValue")]
+        [Newtonsoft.Json.JsonProperty("ResultValue")]
         public string ResultValue{ get; set; }
 
         /// <summary>
         /// 阈值列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public ThresholdValue[] Values{ get; set; }
 
         /// <summary>
         /// 比较操作类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 比较类型：1-固定值, 2-波动值, 3-数值范围比较, 4-枚举范围比较, 5-不用比较, 6-字段数据相关性, 7-公平性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompareType")]
+        [Newtonsoft.Json.JsonProperty("CompareType")]
         public ulong? CompareType{ get; set; }
 
         /// <summary>
         /// 值比较类型：1-绝对值, 2-上升, 3-下降, 4-范围内, 5-范围外, 6-公平率, 7-公平差
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValueComputeType")]
+        [Newtonsoft.Json.JsonProperty("ValueComputeType")]
         public ulong? ValueComputeType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricStatisticsInfo : AbstractModel
+    public class MetricStatisticsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标名称
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 指标统计数据
         /// </summary>
-        [JsonProperty("MetricData")]
+        [Newtonsoft.Json.JsonProperty("MetricData")]
         public StatisticsDataInfo[] MetricData{ get; set; }
 
 

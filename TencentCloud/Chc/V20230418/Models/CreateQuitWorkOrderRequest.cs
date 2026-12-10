@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateQuitWorkOrderRequest : AbstractModel
+    public class CreateQuitWorkOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机房id
         /// </summary>
-        [JsonProperty("IdcId")]
+        [Newtonsoft.Json.JsonProperty("IdcId")]
         public ulong? IdcId{ get; set; }
 
         /// <summary>
         /// 设备类型，server, netDevice, otherDevice
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 下架选择 1.自行解决 2.由腾讯IDC负责
         /// </summary>
-        [JsonProperty("StuffOption")]
+        [Newtonsoft.Json.JsonProperty("StuffOption")]
         public string StuffOption{ get; set; }
 
         /// <summary>
         /// 关电确认 1.授权时关电 2.关电前需要确认
         /// </summary>
-        [JsonProperty("IsPowerOffConfirm")]
+        [Newtonsoft.Json.JsonProperty("IsPowerOffConfirm")]
         public string IsPowerOffConfirm{ get; set; }
 
         /// <summary>
         /// 设备sn列表
         /// </summary>
-        [JsonProperty("DeviceSnList")]
+        [Newtonsoft.Json.JsonProperty("DeviceSnList")]
         public string[] DeviceSnList{ get; set; }
 
         /// <summary>
         /// 交接方式 1.物流上门收货 2.客户上门自提
         /// </summary>
-        [JsonProperty("HandoverMethod")]
+        [Newtonsoft.Json.JsonProperty("HandoverMethod")]
         public string HandoverMethod{ get; set; }
 
         /// <summary>
         /// 自行解决必填
         /// </summary>
-        [JsonProperty("SelfOperationInfo")]
+        [Newtonsoft.Json.JsonProperty("SelfOperationInfo")]
         public SelfOperation SelfOperationInfo{ get; set; }
 
         /// <summary>
         /// 关电前需要确认时必填
         /// </summary>
-        [JsonProperty("PowerOffConfirmInfo")]
+        [Newtonsoft.Json.JsonProperty("PowerOffConfirmInfo")]
         public PowerOffConfirm PowerOffConfirmInfo{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 物流上门收货必传
         /// </summary>
-        [JsonProperty("LogisticsReceipt")]
+        [Newtonsoft.Json.JsonProperty("LogisticsReceipt")]
         public LogisticsReceipt LogisticsReceipt{ get; set; }
 
         /// <summary>
         /// 客户上门自提必传
         /// </summary>
-        [JsonProperty("CustomerReceipt")]
+        [Newtonsoft.Json.JsonProperty("CustomerReceipt")]
         public CustomerReceipt CustomerReceipt{ get; set; }
 
         /// <summary>
         /// 楼宇名
         /// </summary>
-        [JsonProperty("Building")]
+        [Newtonsoft.Json.JsonProperty("Building")]
         public string Building{ get; set; }
 
         /// <summary>
         /// 机房管理单元id
         /// </summary>
-        [JsonProperty("IdcUnitId")]
+        [Newtonsoft.Json.JsonProperty("IdcUnitId")]
         public string IdcUnitId{ get; set; }
 
         /// <summary>
         /// 运营商
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public string Isp{ get; set; }
 
         /// <summary>
         /// 放行邮件目的邮箱
         /// </summary>
-        [JsonProperty("EmailSet")]
+        [Newtonsoft.Json.JsonProperty("EmailSet")]
         public string[] EmailSet{ get; set; }
 
         /// <summary>
         /// 到访原因
         /// </summary>
-        [JsonProperty("FactorSet")]
+        [Newtonsoft.Json.JsonProperty("FactorSet")]
         public string[] FactorSet{ get; set; }
 
 

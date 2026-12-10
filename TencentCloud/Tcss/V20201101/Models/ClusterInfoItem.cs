@@ -17,215 +17,213 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterInfoItem : AbstractModel
+    public class ClusterInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群ca证书md5值</p>
         /// </summary>
-        [JsonProperty("ClusterCAMD5")]
+        [Newtonsoft.Json.JsonProperty("ClusterCAMD5")]
         public string ClusterCAMD5{ get; set; }
 
         /// <summary>
         /// <p>集群名字</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>集群版本</p>
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// <p>集群操作系统</p>
         /// </summary>
-        [JsonProperty("ClusterOs")]
+        [Newtonsoft.Json.JsonProperty("ClusterOs")]
         public string ClusterOs{ get; set; }
 
         /// <summary>
         /// <p>集群类型</p>
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// <p>集群节点数</p>
         /// </summary>
-        [JsonProperty("ClusterNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterNodeNum")]
         public ulong? ClusterNodeNum{ get; set; }
 
         /// <summary>
         /// <p>集群区域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>防护状态:<br>已防护: Defended<br>未防护: UnDefended<br>部分防护: PartDefened</p>
         /// </summary>
-        [JsonProperty("DefenderStatus")]
+        [Newtonsoft.Json.JsonProperty("DefenderStatus")]
         public string DefenderStatus{ get; set; }
 
         /// <summary>
         /// <p>集群状态</p>
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// <p>集群运行子状态</p>
         /// </summary>
-        [JsonProperty("ClusterSubStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterSubStatus")]
         public string ClusterSubStatus{ get; set; }
 
         /// <summary>
         /// <p>集群的检测模式，为Cluster_Normal或者Cluster_Actived.</p>
         /// </summary>
-        [JsonProperty("ClusterCheckMode")]
+        [Newtonsoft.Json.JsonProperty("ClusterCheckMode")]
         public string ClusterCheckMode{ get; set; }
 
         /// <summary>
         /// <p>是否自动定期检测</p>
         /// </summary>
-        [JsonProperty("ClusterAutoCheck")]
+        [Newtonsoft.Json.JsonProperty("ClusterAutoCheck")]
         public bool? ClusterAutoCheck{ get; set; }
 
         /// <summary>
         /// <p>防护容器部署失败原因，为UserDaemonSetNotReady时,和UnreadyNodeNum转成&quot;N个节点防御容器为就绪&quot;，其他错误直接展示</p>
         /// </summary>
-        [JsonProperty("DefenderErrorReason")]
+        [Newtonsoft.Json.JsonProperty("DefenderErrorReason")]
         public string DefenderErrorReason{ get; set; }
 
         /// <summary>
         /// <p>防御容器没有ready状态的节点数量</p>
         /// </summary>
-        [JsonProperty("UnreadyNodeNum")]
+        [Newtonsoft.Json.JsonProperty("UnreadyNodeNum")]
         public ulong? UnreadyNodeNum{ get; set; }
 
         /// <summary>
         /// <p>严重风险检查项的数量</p>
         /// </summary>
-        [JsonProperty("SeriousRiskCount")]
+        [Newtonsoft.Json.JsonProperty("SeriousRiskCount")]
         public long? SeriousRiskCount{ get; set; }
 
         /// <summary>
         /// <p>高风险检查项的数量</p>
         /// </summary>
-        [JsonProperty("HighRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HighRiskCount")]
         public long? HighRiskCount{ get; set; }
 
         /// <summary>
         /// <p>中风险检查项的数量</p>
         /// </summary>
-        [JsonProperty("MiddleRiskCount")]
+        [Newtonsoft.Json.JsonProperty("MiddleRiskCount")]
         public long? MiddleRiskCount{ get; set; }
 
         /// <summary>
         /// <p>提示风险检查项的数量</p>
         /// </summary>
-        [JsonProperty("HintRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HintRiskCount")]
         public long? HintRiskCount{ get; set; }
 
         /// <summary>
         /// <p>检查失败原因</p>
         /// </summary>
-        [JsonProperty("CheckFailReason")]
+        [Newtonsoft.Json.JsonProperty("CheckFailReason")]
         public string CheckFailReason{ get; set; }
 
         /// <summary>
         /// <p>检查状态,为Task_Running, NoRisk, HasRisk, Uncheck, Task_Error</p>
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public string CheckStatus{ get; set; }
 
         /// <summary>
         /// <p>任务创建时间,检查时间</p>
         /// </summary>
-        [JsonProperty("TaskCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskCreateTime")]
         public string TaskCreateTime{ get; set; }
 
         /// <summary>
         /// <p>接入状态:<br>未接入: AccessedNone<br>已防护: AccessedDefended<br>未防护: AccessedInstalled<br>部分防护: AccessedPartialDefence<br>接入异常: AccessedException<br>卸载异常: AccessedUninstallException<br>接入中: AccessedInstalling<br>卸载中: AccessedUninstalling</p>
         /// </summary>
-        [JsonProperty("AccessedStatus")]
+        [Newtonsoft.Json.JsonProperty("AccessedStatus")]
         public string AccessedStatus{ get; set; }
 
         /// <summary>
         /// <p>接入失败原因</p>
         /// </summary>
-        [JsonProperty("AccessedSubStatus")]
+        [Newtonsoft.Json.JsonProperty("AccessedSubStatus")]
         public string AccessedSubStatus{ get; set; }
 
         /// <summary>
         /// <p>接入/卸载失败原因</p>
         /// </summary>
-        [JsonProperty("AccessedErrorReason")]
+        [Newtonsoft.Json.JsonProperty("AccessedErrorReason")]
         public string AccessedErrorReason{ get; set; }
 
         /// <summary>
         /// <p>节点总数</p>
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// <p>离线节点数</p>
         /// </summary>
-        [JsonProperty("OffLineNodeCount")]
+        [Newtonsoft.Json.JsonProperty("OffLineNodeCount")]
         public ulong? OffLineNodeCount{ get; set; }
 
         /// <summary>
         /// <p>未安装agent节点数</p>
         /// </summary>
-        [JsonProperty("UnInstallAgentNodeCount")]
+        [Newtonsoft.Json.JsonProperty("UnInstallAgentNodeCount")]
         public ulong? UnInstallAgentNodeCount{ get; set; }
 
         /// <summary>
         /// <p>计费核数(弹性计费核数+普通计费核数)</p>
         /// </summary>
-        [JsonProperty("ChargeCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("ChargeCoresCnt")]
         public ulong? ChargeCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>master 地址列表</p>
         /// </summary>
-        [JsonProperty("MasterAddresses")]
+        [Newtonsoft.Json.JsonProperty("MasterAddresses")]
         public string[] MasterAddresses{ get; set; }
 
         /// <summary>
         /// <p>核数</p>
         /// </summary>
-        [JsonProperty("CoresCnt")]
+        [Newtonsoft.Json.JsonProperty("CoresCnt")]
         public ulong? CoresCnt{ get; set; }
 
         /// <summary>
         /// <p>集群审计开关状态：<br>已关闭Closed/关闭中Closing/关闭失败CloseFailed/已开启Opened/开启中Opening/开启失败OpenFailed</p>
         /// </summary>
-        [JsonProperty("ClusterAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterAuditStatus")]
         public string ClusterAuditStatus{ get; set; }
 
         /// <summary>
         /// <p>集群审计开关失败信息</p>
         /// </summary>
-        [JsonProperty("ClusterAuditFailedInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterAuditFailedInfo")]
         public string ClusterAuditFailedInfo{ get; set; }
 
         /// <summary>
         /// <p>所有者名称</p>
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
 

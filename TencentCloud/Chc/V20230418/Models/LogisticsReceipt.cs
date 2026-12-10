@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogisticsReceipt : AbstractModel
+    public class LogisticsReceipt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 物流预计上门时间
         /// </summary>
-        [JsonProperty("LogisticsArrivalTime")]
+        [Newtonsoft.Json.JsonProperty("LogisticsArrivalTime")]
         public string LogisticsArrivalTime{ get; set; }
 
         /// <summary>
         /// 物流公司名称
         /// </summary>
-        [JsonProperty("LogisticsCompany")]
+        [Newtonsoft.Json.JsonProperty("LogisticsCompany")]
         public string LogisticsCompany{ get; set; }
 
         /// <summary>
         /// 物流联系人
         /// </summary>
-        [JsonProperty("LogisticsStuff")]
+        [Newtonsoft.Json.JsonProperty("LogisticsStuff")]
         public string LogisticsStuff{ get; set; }
 
         /// <summary>
         /// 物流电话
         /// </summary>
-        [JsonProperty("LogisticsStuffContact")]
+        [Newtonsoft.Json.JsonProperty("LogisticsStuffContact")]
         public string LogisticsStuffContact{ get; set; }
 
         /// <summary>
         /// 收货人电话
         /// </summary>
-        [JsonProperty("ReceiverContact")]
+        [Newtonsoft.Json.JsonProperty("ReceiverContact")]
         public string ReceiverContact{ get; set; }
 
         /// <summary>
         /// 收货人姓名
         /// </summary>
-        [JsonProperty("ReceiverName")]
+        [Newtonsoft.Json.JsonProperty("ReceiverName")]
         public string ReceiverName{ get; set; }
 
         /// <summary>
         /// 收货地址
         /// </summary>
-        [JsonProperty("ShippingAddress")]
+        [Newtonsoft.Json.JsonProperty("ShippingAddress")]
         public string ShippingAddress{ get; set; }
 
 

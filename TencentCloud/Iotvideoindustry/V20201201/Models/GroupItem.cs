@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupItem : AbstractModel
+    public class GroupItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 父分组ID
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public string ParentId{ get; set; }
 
         /// <summary>
         /// 分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 分组路径
         /// </summary>
-        [JsonProperty("GroupPath")]
+        [Newtonsoft.Json.JsonProperty("GroupPath")]
         public string GroupPath{ get; set; }
 
         /// <summary>
         /// 分组描述
         /// </summary>
-        [JsonProperty("GroupDescribe")]
+        [Newtonsoft.Json.JsonProperty("GroupDescribe")]
         public string GroupDescribe{ get; set; }
 
         /// <summary>
         /// 分组绑定设备数
         /// </summary>
-        [JsonProperty("DeviceNum")]
+        [Newtonsoft.Json.JsonProperty("DeviceNum")]
         public long? DeviceNum{ get; set; }
 
         /// <summary>
         /// 子分组数量
         /// </summary>
-        [JsonProperty("SubGroupNum")]
+        [Newtonsoft.Json.JsonProperty("SubGroupNum")]
         public long? SubGroupNum{ get; set; }
 
         /// <summary>
         /// 分组附加信息
         /// </summary>
-        [JsonProperty("ExtraInformation")]
+        [Newtonsoft.Json.JsonProperty("ExtraInformation")]
         public string ExtraInformation{ get; set; }
 
         /// <summary>
         /// 分组类型
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 分组状态
         /// </summary>
-        [JsonProperty("GroupStatus")]
+        [Newtonsoft.Json.JsonProperty("GroupStatus")]
         public long? GroupStatus{ get; set; }
 
 

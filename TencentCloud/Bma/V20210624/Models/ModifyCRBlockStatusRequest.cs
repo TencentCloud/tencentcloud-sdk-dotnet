@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCRBlockStatusRequest : AbstractModel
+    public class ModifyCRBlockStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 侵权ID
         /// </summary>
-        [JsonProperty("TortId")]
+        [Newtonsoft.Json.JsonProperty("TortId")]
         public long? TortId{ get; set; }
 
         /// <summary>
         /// 拦截结果回调地址
         /// </summary>
-        [JsonProperty("BlockUrl")]
+        [Newtonsoft.Json.JsonProperty("BlockUrl")]
         public string BlockUrl{ get; set; }
 
 

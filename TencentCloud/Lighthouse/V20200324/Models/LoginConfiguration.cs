@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginConfiguration : AbstractModel
+    public class LoginConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <li>"YES"代表选择自动生成密码，这时不指定Password字段。</li>
         /// <li>"NO"代表选择自定义密码，这时要指定Password字段。</li>
         /// </summary>
-        [JsonProperty("AutoGeneratePassword")]
+        [Newtonsoft.Json.JsonProperty("AutoGeneratePassword")]
         public string AutoGeneratePassword{ get; set; }
 
         /// <summary>
@@ -46,13 +44,13 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>数字：0-9</li>
         /// <li>特殊字符：()\`~!@#$%^&\*-+=\_|{}[]:;' <>,.?/</li> 
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 密钥ID列表，最多同时指定5个密钥。关联密钥后，就可以通过对应的私钥来访问实例。密钥与密码不能同时指定，同时WINDOWS操作系统不支持指定密钥。密钥ID列表可以通过[DescribeKeyPairs](https://cloud.tencent.com/document/product/1207/55540)接口获取。
         /// </summary>
-        [JsonProperty("KeyIds")]
+        [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }
 
 

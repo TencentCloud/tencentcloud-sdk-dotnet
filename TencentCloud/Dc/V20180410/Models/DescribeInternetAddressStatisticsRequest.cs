@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInternetAddressStatisticsRequest : AbstractModel
+    public class DescribeInternetAddressStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
 

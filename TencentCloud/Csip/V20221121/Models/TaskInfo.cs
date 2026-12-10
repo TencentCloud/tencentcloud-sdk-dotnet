@@ -17,36 +17,46 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInfo : AbstractModel
+    public class TaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 检测时间
+        /// <p>检测时间</p>
         /// </summary>
-        [JsonProperty("ScanTime")]
+        [Newtonsoft.Json.JsonProperty("ScanTime")]
         public string ScanTime{ get; set; }
 
         /// <summary>
-        /// 任务ID
+        /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskID")]
+        [Newtonsoft.Json.JsonProperty("TaskID")]
         public string TaskID{ get; set; }
 
         /// <summary>
-        /// 任务状态
+        /// <p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// 任务进度
+        /// <p>任务进度</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
+
+        /// <summary>
+        /// <p>子任务总数量</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SubTaskTotal")]
+        public ulong? SubTaskTotal{ get; set; }
+
+        /// <summary>
+        /// <p>已完成的子任务数量</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SubTaskFinished")]
+        public ulong? SubTaskFinished{ get; set; }
 
 
         /// <summary>
@@ -58,6 +68,8 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "TaskID", this.TaskID);
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "Progress", this.Progress);
+            this.SetParamSimple(map, prefix + "SubTaskTotal", this.SubTaskTotal);
+            this.SetParamSimple(map, prefix + "SubTaskFinished", this.SubTaskFinished);
         }
     }
 }

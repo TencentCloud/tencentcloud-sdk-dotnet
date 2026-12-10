@@ -17,91 +17,89 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionLog : AbstractModel
+    public class FunctionLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 函数的名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 函数执行完成后的返回值
         /// </summary>
-        [JsonProperty("RetMsg")]
+        [Newtonsoft.Json.JsonProperty("RetMsg")]
         public string RetMsg{ get; set; }
 
         /// <summary>
         /// 执行该函数对应的requestId
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// 函数开始执行时的时间点
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 函数执行结果，如果是 0 表示执行成功，2表示函数运行中，3表示函数执行中断，其他值表示失败
         /// </summary>
-        [JsonProperty("RetCode")]
+        [Newtonsoft.Json.JsonProperty("RetCode")]
         public long? RetCode{ get; set; }
 
         /// <summary>
         /// 函数调用是否结束，如果是 1 表示执行结束，其他值表示调用异常
         /// </summary>
-        [JsonProperty("InvokeFinished")]
+        [Newtonsoft.Json.JsonProperty("InvokeFinished")]
         public long? InvokeFinished{ get; set; }
 
         /// <summary>
         /// 函数执行耗时，单位为 ms
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// 函数计费时间，根据 duration 向上取最近的 100ms，单位为ms
         /// </summary>
-        [JsonProperty("BillDuration")]
+        [Newtonsoft.Json.JsonProperty("BillDuration")]
         public long? BillDuration{ get; set; }
 
         /// <summary>
         /// 函数执行时消耗实际内存大小，单位为 Byte
         /// </summary>
-        [JsonProperty("MemUsage")]
+        [Newtonsoft.Json.JsonProperty("MemUsage")]
         public long? MemUsage{ get; set; }
 
         /// <summary>
         /// 函数执行过程中的日志输出
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public string Log{ get; set; }
 
         /// <summary>
         /// 日志等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         [System.Obsolete]
         public string Level{ get; set; }
 
         /// <summary>
         /// 日志来源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         [System.Obsolete]
         public string Source{ get; set; }
 
         /// <summary>
         /// 重试次数
         /// </summary>
-        [JsonProperty("RetryNum")]
+        [Newtonsoft.Json.JsonProperty("RetryNum")]
         public ulong? RetryNum{ get; set; }
 
 

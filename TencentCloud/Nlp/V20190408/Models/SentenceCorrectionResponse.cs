@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Nlp.V20190408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SentenceCorrectionResponse : AbstractModel
+    public class SentenceCorrectionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 纠错结果列表。
         /// （注意仅展示错误句子的纠错结果，若句子无错则不展示，若全部待纠错句子都被认为无错，则可能返回数组为空）
         /// </summary>
-        [JsonProperty("CorrectionList")]
+        [Newtonsoft.Json.JsonProperty("CorrectionList")]
         public CorrectionItem[] CorrectionList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

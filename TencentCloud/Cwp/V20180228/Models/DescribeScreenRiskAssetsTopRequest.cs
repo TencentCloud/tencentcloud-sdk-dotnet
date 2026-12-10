@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScreenRiskAssetsTopRequest : AbstractModel
+    public class DescribeScreenRiskAssetsTopRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 统计类型：0:潜在威胁 1:失陷 2:漏洞 3:基线
         /// </summary>
-        [JsonProperty("BusinessType")]
+        [Newtonsoft.Json.JsonProperty("BusinessType")]
         public ulong? BusinessType{ get; set; }
 
 

@@ -17,233 +17,231 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileTamperEvent : AbstractModel
+    public class FileTamperEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器名称
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 机器IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 发生时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 最近发生时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 事件id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 主机uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// cvm id
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 事件类型/动作  0 -- 告警
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 进程路径
         /// </summary>
-        [JsonProperty("ProcessExe")]
+        [Newtonsoft.Json.JsonProperty("ProcessExe")]
         public string ProcessExe{ get; set; }
 
         /// <summary>
         /// 进程参数
         /// </summary>
-        [JsonProperty("ProcessArgv")]
+        [Newtonsoft.Json.JsonProperty("ProcessArgv")]
         public string ProcessArgv{ get; set; }
 
         /// <summary>
         /// 目标文件路径
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// 处理状态  0 -- 待处理 1 -- 已加白 2 -- 已删除 3 - 已忽略 4-已手动处理
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 事件产生次数
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public ulong? EventCount{ get; set; }
 
         /// <summary>
         /// 规则id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 事件详情: json格式
         /// </summary>
-        [JsonProperty("Pstree")]
+        [Newtonsoft.Json.JsonProperty("Pstree")]
         public string Pstree{ get; set; }
 
         /// <summary>
         /// 规则类型 0系统规则 1自定义规则
         /// </summary>
-        [JsonProperty("RuleCategory")]
+        [Newtonsoft.Json.JsonProperty("RuleCategory")]
         public ulong? RuleCategory{ get; set; }
 
         /// <summary>
         /// 主机在线信息 ONLINE、OFFLINE
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
         /// 危害描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 修护建议
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 内网ip
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 进程权限
         /// </summary>
-        [JsonProperty("ExePermission")]
+        [Newtonsoft.Json.JsonProperty("ExePermission")]
         public string ExePermission{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 用户组
         /// </summary>
-        [JsonProperty("UserGroup")]
+        [Newtonsoft.Json.JsonProperty("UserGroup")]
         public string UserGroup{ get; set; }
 
         /// <summary>
         /// 进程名
         /// </summary>
-        [JsonProperty("ExeMd5")]
+        [Newtonsoft.Json.JsonProperty("ExeMd5")]
         public string ExeMd5{ get; set; }
 
         /// <summary>
         /// 进程文件大小
         /// </summary>
-        [JsonProperty("ExeSize")]
+        [Newtonsoft.Json.JsonProperty("ExeSize")]
         public ulong? ExeSize{ get; set; }
 
         /// <summary>
         /// 进程执行时长
         /// </summary>
-        [JsonProperty("ExeTime")]
+        [Newtonsoft.Json.JsonProperty("ExeTime")]
         public ulong? ExeTime{ get; set; }
 
         /// <summary>
         /// 目标文件大小
         /// </summary>
-        [JsonProperty("TargetSize")]
+        [Newtonsoft.Json.JsonProperty("TargetSize")]
         public ulong? TargetSize{ get; set; }
 
         /// <summary>
         /// 目标文件权限
         /// </summary>
-        [JsonProperty("TargetPermission")]
+        [Newtonsoft.Json.JsonProperty("TargetPermission")]
         public string TargetPermission{ get; set; }
 
         /// <summary>
         /// 目标文件更新时间
         /// </summary>
-        [JsonProperty("TargetModifyTime")]
+        [Newtonsoft.Json.JsonProperty("TargetModifyTime")]
         public string TargetModifyTime{ get; set; }
 
         /// <summary>
         /// 目标文件创建时间
         /// </summary>
-        [JsonProperty("TargetCreatTime")]
+        [Newtonsoft.Json.JsonProperty("TargetCreatTime")]
         public string TargetCreatTime{ get; set; }
 
         /// <summary>
         /// 进程pid
         /// </summary>
-        [JsonProperty("ExePid")]
+        [Newtonsoft.Json.JsonProperty("ExePid")]
         public ulong? ExePid{ get; set; }
 
         /// <summary>
         /// 文件名称
         /// </summary>
-        [JsonProperty("TargetName")]
+        [Newtonsoft.Json.JsonProperty("TargetName")]
         public string TargetName{ get; set; }
 
         /// <summary>
         /// 参考链接
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
         /// <summary>
         /// 风险等级 0：无， 1: 高危， 2:中危， 3: 低危
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 进程名称
         /// </summary>
-        [JsonProperty("ExeName")]
+        [Newtonsoft.Json.JsonProperty("ExeName")]
         public string ExeName{ get; set; }
 
         /// <summary>
         ///  主机额外信息
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
@@ -251,7 +249,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>read 读取文件</li>
         /// <li>write 修改文件</li>
         /// </summary>
-        [JsonProperty("FileAction")]
+        [Newtonsoft.Json.JsonProperty("FileAction")]
         public string FileAction{ get; set; }
 
 

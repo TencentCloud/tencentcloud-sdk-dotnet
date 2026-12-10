@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DenseFaceShape : AbstractModel
+    public class DenseFaceShape : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人脸框左上角横坐标。
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public long? X{ get; set; }
 
         /// <summary>
         /// 人脸框左上角纵坐标。
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public long? Y{ get; set; }
 
         /// <summary>
         /// 人脸框宽度。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 人脸框高度。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// 描述左侧眼睛轮廓的 XX 点。
         /// </summary>
-        [JsonProperty("LeftEye")]
+        [Newtonsoft.Json.JsonProperty("LeftEye")]
         public Point[] LeftEye{ get; set; }
 
         /// <summary>
         /// 描述右侧眼睛轮廓的 XX 点。
         /// </summary>
-        [JsonProperty("RightEye")]
+        [Newtonsoft.Json.JsonProperty("RightEye")]
         public Point[] RightEye{ get; set; }
 
         /// <summary>
         /// 描述左侧眉毛轮廓的 XX 点。
         /// </summary>
-        [JsonProperty("LeftEyeBrow")]
+        [Newtonsoft.Json.JsonProperty("LeftEyeBrow")]
         public Point[] LeftEyeBrow{ get; set; }
 
         /// <summary>
         /// 描述右侧眉毛轮廓的 XX 点。
         /// </summary>
-        [JsonProperty("RightEyeBrow")]
+        [Newtonsoft.Json.JsonProperty("RightEyeBrow")]
         public Point[] RightEyeBrow{ get; set; }
 
         /// <summary>
         /// 描述外嘴巴轮廓的 XX 点， 从左侧开始逆时针返回。
         /// </summary>
-        [JsonProperty("MouthOutside")]
+        [Newtonsoft.Json.JsonProperty("MouthOutside")]
         public Point[] MouthOutside{ get; set; }
 
         /// <summary>
         /// 描述内嘴巴轮廓的 XX 点，从左侧开始逆时针返回。
         /// </summary>
-        [JsonProperty("MouthInside")]
+        [Newtonsoft.Json.JsonProperty("MouthInside")]
         public Point[] MouthInside{ get; set; }
 
         /// <summary>
         /// 描述鼻子轮廓的 XX 点。
         /// </summary>
-        [JsonProperty("Nose")]
+        [Newtonsoft.Json.JsonProperty("Nose")]
         public Point[] Nose{ get; set; }
 
         /// <summary>
         /// 左瞳孔轮廓的 XX 个点。
         /// </summary>
-        [JsonProperty("LeftPupil")]
+        [Newtonsoft.Json.JsonProperty("LeftPupil")]
         public Point[] LeftPupil{ get; set; }
 
         /// <summary>
         /// 右瞳孔轮廓的 XX 个点。
         /// </summary>
-        [JsonProperty("RightPupil")]
+        [Newtonsoft.Json.JsonProperty("RightPupil")]
         public Point[] RightPupil{ get; set; }
 
         /// <summary>
         /// 中轴线轮廓的 XX 个点。
         /// </summary>
-        [JsonProperty("CentralAxis")]
+        [Newtonsoft.Json.JsonProperty("CentralAxis")]
         public Point[] CentralAxis{ get; set; }
 
         /// <summary>
         /// 下巴轮廓的 XX 个点。
         /// </summary>
-        [JsonProperty("Chin")]
+        [Newtonsoft.Json.JsonProperty("Chin")]
         public Point[] Chin{ get; set; }
 
         /// <summary>
         /// 左眼袋的 XX 个点。
         /// </summary>
-        [JsonProperty("LeftEyeBags")]
+        [Newtonsoft.Json.JsonProperty("LeftEyeBags")]
         public Point[] LeftEyeBags{ get; set; }
 
         /// <summary>
         /// 右眼袋的 XX 个点。
         /// </summary>
-        [JsonProperty("RightEyeBags")]
+        [Newtonsoft.Json.JsonProperty("RightEyeBags")]
         public Point[] RightEyeBags{ get; set; }
 
         /// <summary>
         /// 额头的 XX 个点。
         /// </summary>
-        [JsonProperty("Forehead")]
+        [Newtonsoft.Json.JsonProperty("Forehead")]
         public Point[] Forehead{ get; set; }
 
 

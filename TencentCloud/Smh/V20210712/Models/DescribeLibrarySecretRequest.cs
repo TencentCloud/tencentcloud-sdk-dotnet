@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLibrarySecretRequest : AbstractModel
+    public class DescribeLibrarySecretRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体库 ID
         /// </summary>
-        [JsonProperty("LibraryId")]
+        [Newtonsoft.Json.JsonProperty("LibraryId")]
         public string LibraryId{ get; set; }
 
 

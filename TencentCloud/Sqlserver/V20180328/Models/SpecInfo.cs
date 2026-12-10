@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecInfo : AbstractModel
+    public class SpecInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例规格ID，利用DescribeZones返回的SpecId，结合DescribeProductConfig返回的可售卖规格信息，可获悉某个可用区下可购买什么规格的实例</p>
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public long? SpecId{ get; set; }
 
         /// <summary>
         /// <p>机型ID</p>
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// <p>机型中文名称</p>
         /// </summary>
-        [JsonProperty("MachineTypeName")]
+        [Newtonsoft.Json.JsonProperty("MachineTypeName")]
         public string MachineTypeName{ get; set; }
 
         /// <summary>
         /// <p>数据库版本信息。取值为2008R2（表示SQL Server 2008 R2），2012SP3（表示SQL Server 2012），2016SP1（表示SQL Server 2016 SP1）</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>Version字段对应的版本名称</p>
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// <p>内存大小，单位GB</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// <p>CPU核数</p>
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public long? CPU{ get; set; }
 
         /// <summary>
         /// <p>此规格下最小的磁盘大小，单位GB</p>
         /// </summary>
-        [JsonProperty("MinStorage")]
+        [Newtonsoft.Json.JsonProperty("MinStorage")]
         public long? MinStorage{ get; set; }
 
         /// <summary>
         /// <p>此规格下最大的磁盘大小，单位GB</p>
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public long? MaxStorage{ get; set; }
 
         /// <summary>
         /// <p>此规格对应的QPS大小</p>
         /// </summary>
-        [JsonProperty("QPS")]
+        [Newtonsoft.Json.JsonProperty("QPS")]
         public long? QPS{ get; set; }
 
         /// <summary>
         /// <p>此规格的中文描述信息</p>
         /// </summary>
-        [JsonProperty("SuitInfo")]
+        [Newtonsoft.Json.JsonProperty("SuitInfo")]
         public string SuitInfo{ get; set; }
 
         /// <summary>
         /// <p>此规格对应的包年包月Pid</p>
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// <p>此规格对应的按量计费Pid列表</p>
         /// </summary>
-        [JsonProperty("PostPid")]
+        [Newtonsoft.Json.JsonProperty("PostPid")]
         public long?[] PostPid{ get; set; }
 
         /// <summary>
         /// <p>此规格下支持的付费模式，POST-仅支持按量计费 PRE-仅支持包年包月 ALL-支持所有</p>
         /// </summary>
-        [JsonProperty("PayModeStatus")]
+        [Newtonsoft.Json.JsonProperty("PayModeStatus")]
         public string PayModeStatus{ get; set; }
 
         /// <summary>
         /// <p>购买实例的类型 HA-本地盘高可用(包括双机高可用，alwaysOn集群)，RO-本地盘只读副本，SI-云盘版单节点,BI-商业智能服务，cvmHA-云盘版高可用，cvmRO-云盘版只读副本，MultiHA-多节点，cvmMultiHA-云盘多节点<br>示例值：HA</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>跨可用区类型，MultiZones-只支持跨可用区，SameZones-只支持同可用区，ALL-支持所有</p>
         /// </summary>
-        [JsonProperty("MultiZonesStatus")]
+        [Newtonsoft.Json.JsonProperty("MultiZonesStatus")]
         public string MultiZonesStatus{ get; set; }
 
         /// <summary>
         /// <p>最小磁盘容量时的基准</p><p>单位：IOPS</p>
         /// </summary>
-        [JsonProperty("MinBaselineIOPS")]
+        [Newtonsoft.Json.JsonProperty("MinBaselineIOPS")]
         public ulong? MinBaselineIOPS{ get; set; }
 
         /// <summary>
         /// <p>最大磁盘容量时的基准</p><p>单位：IOPS</p>
         /// </summary>
-        [JsonProperty("MaxBaselineIOPS")]
+        [Newtonsoft.Json.JsonProperty("MaxBaselineIOPS")]
         public ulong? MaxBaselineIOPS{ get; set; }
 
         /// <summary>
         /// <p>最小磁盘容量时的基准吞吐量</p><p>单位：MB/s</p>
         /// </summary>
-        [JsonProperty("MinBaselineThroughput")]
+        [Newtonsoft.Json.JsonProperty("MinBaselineThroughput")]
         public ulong? MinBaselineThroughput{ get; set; }
 
         /// <summary>
         /// <p>最大磁盘容量时的基准吞吐量</p><p>单位：MB/s</p>
         /// </summary>
-        [JsonProperty("MaxBaselineThroughput")]
+        [Newtonsoft.Json.JsonProperty("MaxBaselineThroughput")]
         public ulong? MaxBaselineThroughput{ get; set; }
 
         /// <summary>
         /// <p>是否支持额外 IO 性能</p><p>枚举值：</p><ul><li>TRUE： 支持额外 IO 性能</li><li>FALSE： 不支持额外 IO 性能</li></ul>
         /// </summary>
-        [JsonProperty("ExtraIOSupported")]
+        [Newtonsoft.Json.JsonProperty("ExtraIOSupported")]
         public bool? ExtraIOSupported{ get; set; }
 
         /// <summary>
         /// <p>额外 IO 最大吞吐量</p><p>单位：MB/s</p>
         /// </summary>
-        [JsonProperty("MaxExtraThroughput")]
+        [Newtonsoft.Json.JsonProperty("MaxExtraThroughput")]
         public ulong? MaxExtraThroughput{ get; set; }
 
         /// <summary>
         /// <p>支持额外 IO 的最小磁盘容量</p><p>单位： GB</p><p>默认值：460</p>
         /// </summary>
-        [JsonProperty("MinDiskSizeForExtraIO")]
+        [Newtonsoft.Json.JsonProperty("MinDiskSizeForExtraIO")]
         public ulong? MinDiskSizeForExtraIO{ get; set; }
 
 

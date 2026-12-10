@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartStreamLinkFlowRequest : AbstractModel
+    public class StartStreamLinkFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流Id。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
 

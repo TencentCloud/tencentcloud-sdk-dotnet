@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTopicRuleRequest : AbstractModel
+    public class CreateTopicRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则名称</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>规则内容</p>
         /// </summary>
-        [JsonProperty("TopicRulePayload")]
+        [Newtonsoft.Json.JsonProperty("TopicRulePayload")]
         public TopicRulePayload TopicRulePayload{ get; set; }
 
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

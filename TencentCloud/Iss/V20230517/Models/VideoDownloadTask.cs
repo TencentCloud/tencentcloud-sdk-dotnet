@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoDownloadTask : AbstractModel
+    public class VideoDownloadTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>下载任务 ID</p>
         /// </summary>
-        [JsonProperty("DownloadTaskId")]
+        [Newtonsoft.Json.JsonProperty("DownloadTaskId")]
         public string DownloadTaskId{ get; set; }
 
         /// <summary>
         /// <p>通道 ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// <p>通道名称</p>
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// <p>通道编码</p>
         /// </summary>
-        [JsonProperty("ChannelCode")]
+        [Newtonsoft.Json.JsonProperty("ChannelCode")]
         public string ChannelCode{ get; set; }
 
         /// <summary>
         /// <p>设备名称</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>设备编码</p>
         /// </summary>
-        [JsonProperty("DeviceCode")]
+        [Newtonsoft.Json.JsonProperty("DeviceCode")]
         public string DeviceCode{ get; set; }
 
         /// <summary>
         /// <p>任务状态（0：未执行；1：执行中；2 任务完成；<br>3：任务失败）</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>下载录像时间段</p>
         /// </summary>
-        [JsonProperty("VideoTimeSection")]
+        [Newtonsoft.Json.JsonProperty("VideoTimeSection")]
         public string VideoTimeSection{ get; set; }
 
         /// <summary>
         /// <p>倍速</p>
         /// </summary>
-        [JsonProperty("Scale")]
+        [Newtonsoft.Json.JsonProperty("Scale")]
         public long? Scale{ get; set; }
 
         /// <summary>
         /// <p>下载时长</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("DownloadTime")]
+        [Newtonsoft.Json.JsonProperty("DownloadTime")]
         public long? DownloadTime{ get; set; }
 
         /// <summary>
         /// <p>录像大小</p><p>单位：字节（Byte）</p>
         /// </summary>
-        [JsonProperty("VideoSize")]
+        [Newtonsoft.Json.JsonProperty("VideoSize")]
         public long? VideoSize{ get; set; }
 
         /// <summary>
         /// <p>任务开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>任务结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>文件下载地址</p>
         /// </summary>
-        [JsonProperty("FileDownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("FileDownloadUrl")]
         public string FileDownloadUrl{ get; set; }
 
         /// <summary>
         /// <p>失败原因</p>
         /// </summary>
-        [JsonProperty("FailedReason")]
+        [Newtonsoft.Json.JsonProperty("FailedReason")]
         public string FailedReason{ get; set; }
 
         /// <summary>
         /// <p>生命周期规则，热存天数</p>
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public long? Expire{ get; set; }
 
         /// <summary>
         /// <p>mp4预览地址</p>
         /// </summary>
-        [JsonProperty("PreviewUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewUrl")]
         public string PreviewUrl{ get; set; }
 
 

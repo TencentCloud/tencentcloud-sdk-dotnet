@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteHpcClustersRequest : AbstractModel
+    public class DeleteHpcClustersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高性能计算集群ID列表。
         /// </summary>
-        [JsonProperty("HpcClusterIds")]
+        [Newtonsoft.Json.JsonProperty("HpcClusterIds")]
         public string[] HpcClusterIds{ get; set; }
 
 

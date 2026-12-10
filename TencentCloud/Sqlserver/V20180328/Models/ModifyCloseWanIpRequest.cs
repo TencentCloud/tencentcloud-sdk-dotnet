@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloseWanIpRequest : AbstractModel
+    public class ModifyCloseWanIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例资源ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// RO只读组Id
         /// </summary>
-        [JsonProperty("RoGroupId")]
+        [Newtonsoft.Json.JsonProperty("RoGroupId")]
         public string RoGroupId{ get; set; }
 
 

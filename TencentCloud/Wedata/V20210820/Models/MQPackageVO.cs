@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MQPackageVO : AbstractModel
+    public class MQPackageVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ckafka消息队列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 实例Id/集群Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称/集群名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 局域网Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 资源状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 资源状态描述：保存创建失败，运行异常和更新失败的原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusDescription")]
+        [Newtonsoft.Json.JsonProperty("StatusDescription")]
         public string StatusDescription{ get; set; }
 
         /// <summary>
         /// DataProxy规格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataProxySpec")]
+        [Newtonsoft.Json.JsonProperty("DataProxySpec")]
         public string DataProxySpec{ get; set; }
 
         /// <summary>
         /// DataProxy数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataProxyNum")]
+        [Newtonsoft.Json.JsonProperty("DataProxyNum")]
         public long? DataProxyNum{ get; set; }
 
         /// <summary>
         /// DataProxy状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataProxyStatus")]
+        [Newtonsoft.Json.JsonProperty("DataProxyStatus")]
         public long? DataProxyStatus{ get; set; }
 
         /// <summary>
         /// DataProxy状态描述：保存创建失败，运行异常和更新失败的原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataProxyStatusDescription")]
+        [Newtonsoft.Json.JsonProperty("DataProxyStatusDescription")]
         public string DataProxyStatusDescription{ get; set; }
 
         /// <summary>
         /// 计费类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BillingType")]
+        [Newtonsoft.Json.JsonProperty("BillingType")]
         public string BillingType{ get; set; }
 
         /// <summary>
         /// 资源到期时间，时间戳毫秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 资源生命周期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LifeTime")]
+        [Newtonsoft.Json.JsonProperty("LifeTime")]
         public long? LifeTime{ get; set; }
 
 

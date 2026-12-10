@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateServiceResponse : AbstractModel
+    public class CreateServiceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务唯一ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 用户自定义服务名称。
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 用户自定义服务描述。
         /// </summary>
-        [JsonProperty("ServiceDesc")]
+        [Newtonsoft.Json.JsonProperty("ServiceDesc")]
         public string ServiceDesc{ get; set; }
 
         /// <summary>
         /// 外网默认域名。
         /// </summary>
-        [JsonProperty("OuterSubDomain")]
+        [Newtonsoft.Json.JsonProperty("OuterSubDomain")]
         public string OuterSubDomain{ get; set; }
 
         /// <summary>
         /// vpc内网默认域名。
         /// </summary>
-        [JsonProperty("InnerSubDomain")]
+        [Newtonsoft.Json.JsonProperty("InnerSubDomain")]
         public string InnerSubDomain{ get; set; }
 
         /// <summary>
         /// 服务创建时间。按照 ISO8601 标准表示，并且使用 UTC 时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 网络类型列表，INNER为内网访问，OUTER为外网访问。
         /// </summary>
-        [JsonProperty("NetTypes")]
+        [Newtonsoft.Json.JsonProperty("NetTypes")]
         public string[] NetTypes{ get; set; }
 
         /// <summary>
         /// IP版本号。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

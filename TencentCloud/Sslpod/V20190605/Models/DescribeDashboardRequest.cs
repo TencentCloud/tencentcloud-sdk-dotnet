@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Sslpod.V20190605.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDashboardRequest : AbstractModel
+    public class DescribeDashboardRequest : TencentCloud.Common.AbstractModel
     {
         
 

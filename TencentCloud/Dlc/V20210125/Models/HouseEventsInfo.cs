@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HouseEventsInfo : AbstractModel
+    public class HouseEventsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string[] Time{ get; set; }
 
         /// <summary>
         /// 事件类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventsAction")]
+        [Newtonsoft.Json.JsonProperty("EventsAction")]
         public string[] EventsAction{ get; set; }
 
         /// <summary>
         /// 集群信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterInfo")]
         public string[] ClusterInfo{ get; set; }
 
 

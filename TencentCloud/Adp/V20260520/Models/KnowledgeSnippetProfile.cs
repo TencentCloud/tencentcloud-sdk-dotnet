@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeSnippetProfile : AbstractModel
+    public class KnowledgeSnippetProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>关联文档 ID</p>
         /// </summary>
-        [JsonProperty("DocId")]
+        [Newtonsoft.Json.JsonProperty("DocId")]
         public string DocId{ get; set; }
 
         /// <summary>
         /// <p>文档名</p>
         /// </summary>
-        [JsonProperty("DocName")]
+        [Newtonsoft.Json.JsonProperty("DocName")]
         public string DocName{ get; set; }
 
         /// <summary>
         /// <p>知识库 ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>知识 ID</p>
         /// </summary>
-        [JsonProperty("KnowledgeId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeId")]
         public string KnowledgeId{ get; set; }
 
         /// <summary>
         /// <p>问题</p>
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// <p>文档标题</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
 

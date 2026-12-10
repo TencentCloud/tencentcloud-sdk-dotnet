@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagEditingInfo : AbstractModel
+    public class TagEditingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启视频标签识别。0为关闭，1为开启。其他非0非1值默认为0。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public long? Switch{ get; set; }
 
         /// <summary>
         /// 额外定制化服务参数。参数为序列化的Json字符串，例如：{"k1":"v1"}。
         /// </summary>
-        [JsonProperty("CustomInfo")]
+        [Newtonsoft.Json.JsonProperty("CustomInfo")]
         public string CustomInfo{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentSpec : AbstractModel
+    public class AgentSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent基本配置</p>
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public AgentProfile Profile{ get; set; }
 
         /// <summary>
         /// <p>系统提示词</p>
         /// </summary>
-        [JsonProperty("Instructions")]
+        [Newtonsoft.Json.JsonProperty("Instructions")]
         public string Instructions{ get; set; }
 
         /// <summary>
         /// <p>主模型配置</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public AgentModelConfig Model{ get; set; }
 
         /// <summary>
         /// <p>工具信息</p>
         /// </summary>
-        [JsonProperty("ToolList")]
+        [Newtonsoft.Json.JsonProperty("ToolList")]
         public AgentToolConfig[] ToolList{ get; set; }
 
         /// <summary>
         /// <p>插件信息</p>
         /// </summary>
-        [JsonProperty("PluginList")]
+        [Newtonsoft.Json.JsonProperty("PluginList")]
         public AgentPluginConfig[] PluginList{ get; set; }
 
         /// <summary>
         /// <p>技能信息</p>
         /// </summary>
-        [JsonProperty("SkillList")]
+        [Newtonsoft.Json.JsonProperty("SkillList")]
         public AgentSkillConfig[] SkillList{ get; set; }
 
         /// <summary>
         /// <p>高级设置</p>
         /// </summary>
-        [JsonProperty("AdvancedConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvancedConfig")]
         public AgentAdvancedConfig AdvancedConfig{ get; set; }
 
         /// <summary>
         /// <p>调用方执行的 Function Tool 列表</p><p>入参限制：仅在 C 端用户态 Agent 场景可用，B 端配置态 Agent  忽略该字段与</p>
         /// </summary>
-        [JsonProperty("ExternalToolList")]
+        [Newtonsoft.Json.JsonProperty("ExternalToolList")]
         public AgentExternalToolConfig[] ExternalToolList{ get; set; }
 
         /// <summary>
         /// <p>子 Agent执行来源</p><p>枚举值：</p><ul><li>0： 应用内子 Agent</li><li>1： 引用已发布的应用</li></ul>
         /// </summary>
-        [JsonProperty("ProviderType")]
+        [Newtonsoft.Json.JsonProperty("ProviderType")]
         public long? ProviderType{ get; set; }
 
         /// <summary>
         /// <p>引用应用的Id</p>
         /// </summary>
-        [JsonProperty("ReferenceAppId")]
+        [Newtonsoft.Json.JsonProperty("ReferenceAppId")]
         public string ReferenceAppId{ get; set; }
 
         /// <summary>
         /// <p>内置工具信息</p>
         /// </summary>
-        [JsonProperty("BuiltinToolList")]
+        [Newtonsoft.Json.JsonProperty("BuiltinToolList")]
         public AgentBuiltinToolConfig[] BuiltinToolList{ get; set; }
 
 

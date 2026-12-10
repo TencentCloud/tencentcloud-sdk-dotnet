@@ -17,181 +17,179 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParagraphBlock : AbstractModel
+    public class ParagraphBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 切口愈合情况
         /// </summary>
-        [JsonProperty("IncisionHealingText")]
+        [Newtonsoft.Json.JsonProperty("IncisionHealingText")]
         public string IncisionHealingText{ get; set; }
 
         /// <summary>
         /// 辅助检查
         /// </summary>
-        [JsonProperty("AuxiliaryExaminationText")]
+        [Newtonsoft.Json.JsonProperty("AuxiliaryExaminationText")]
         public string AuxiliaryExaminationText{ get; set; }
 
         /// <summary>
         /// 特殊检查
         /// </summary>
-        [JsonProperty("SpecialExamText")]
+        [Newtonsoft.Json.JsonProperty("SpecialExamText")]
         public string SpecialExamText{ get; set; }
 
         /// <summary>
         /// 门诊诊断
         /// </summary>
-        [JsonProperty("OutpatientDiagnosisText")]
+        [Newtonsoft.Json.JsonProperty("OutpatientDiagnosisText")]
         public string OutpatientDiagnosisText{ get; set; }
 
         /// <summary>
         /// 入院情况
         /// </summary>
-        [JsonProperty("AdmissionConditionText")]
+        [Newtonsoft.Json.JsonProperty("AdmissionConditionText")]
         public string AdmissionConditionText{ get; set; }
 
         /// <summary>
         /// 诊疗经过
         /// </summary>
-        [JsonProperty("CheckAndTreatmentProcessText")]
+        [Newtonsoft.Json.JsonProperty("CheckAndTreatmentProcessText")]
         public string CheckAndTreatmentProcessText{ get; set; }
 
         /// <summary>
         /// 体征
         /// </summary>
-        [JsonProperty("SymptomsAndSignsText")]
+        [Newtonsoft.Json.JsonProperty("SymptomsAndSignsText")]
         public string SymptomsAndSignsText{ get; set; }
 
         /// <summary>
         /// 出院医嘱
         /// </summary>
-        [JsonProperty("DischargeInstructionsText")]
+        [Newtonsoft.Json.JsonProperty("DischargeInstructionsText")]
         public string DischargeInstructionsText{ get; set; }
 
         /// <summary>
         /// 入院诊断
         /// </summary>
-        [JsonProperty("AdmissionDiagnosisText")]
+        [Newtonsoft.Json.JsonProperty("AdmissionDiagnosisText")]
         public string AdmissionDiagnosisText{ get; set; }
 
         /// <summary>
         /// 手术情况
         /// </summary>
-        [JsonProperty("SurgeryConditionText")]
+        [Newtonsoft.Json.JsonProperty("SurgeryConditionText")]
         public string SurgeryConditionText{ get; set; }
 
         /// <summary>
         /// 病理诊断
         /// </summary>
-        [JsonProperty("PathologicalDiagnosisText")]
+        [Newtonsoft.Json.JsonProperty("PathologicalDiagnosisText")]
         public string PathologicalDiagnosisText{ get; set; }
 
         /// <summary>
         /// 出院情况
         /// </summary>
-        [JsonProperty("DischargeConditionText")]
+        [Newtonsoft.Json.JsonProperty("DischargeConditionText")]
         public string DischargeConditionText{ get; set; }
 
         /// <summary>
         /// 检查记录
         /// </summary>
-        [JsonProperty("CheckRecordText")]
+        [Newtonsoft.Json.JsonProperty("CheckRecordText")]
         public string CheckRecordText{ get; set; }
 
         /// <summary>
         /// 主诉
         /// </summary>
-        [JsonProperty("ChiefComplaintText")]
+        [Newtonsoft.Json.JsonProperty("ChiefComplaintText")]
         public string ChiefComplaintText{ get; set; }
 
         /// <summary>
         /// 出院诊断
         /// </summary>
-        [JsonProperty("DischargeDiagnosisText")]
+        [Newtonsoft.Json.JsonProperty("DischargeDiagnosisText")]
         public string DischargeDiagnosisText{ get; set; }
 
         /// <summary>
         /// 既往史
         /// </summary>
-        [JsonProperty("MainDiseaseHistoryText")]
+        [Newtonsoft.Json.JsonProperty("MainDiseaseHistoryText")]
         public string MainDiseaseHistoryText{ get; set; }
 
         /// <summary>
         /// 现病史
         /// </summary>
-        [JsonProperty("DiseasePresentText")]
+        [Newtonsoft.Json.JsonProperty("DiseasePresentText")]
         public string DiseasePresentText{ get; set; }
 
         /// <summary>
         /// 个人史
         /// </summary>
-        [JsonProperty("PersonalHistoryText")]
+        [Newtonsoft.Json.JsonProperty("PersonalHistoryText")]
         public string PersonalHistoryText{ get; set; }
 
         /// <summary>
         /// 月经史
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MenstruallHistoryText")]
+        [Newtonsoft.Json.JsonProperty("MenstruallHistoryText")]
         [System.Obsolete]
         public string MenstruallHistoryText{ get; set; }
 
         /// <summary>
         /// 婚育史
         /// </summary>
-        [JsonProperty("ObstericalHistoryText")]
+        [Newtonsoft.Json.JsonProperty("ObstericalHistoryText")]
         public string ObstericalHistoryText{ get; set; }
 
         /// <summary>
         /// 家族史
         /// </summary>
-        [JsonProperty("FamilyHistoryText")]
+        [Newtonsoft.Json.JsonProperty("FamilyHistoryText")]
         public string FamilyHistoryText{ get; set; }
 
         /// <summary>
         /// 过敏史
         /// </summary>
-        [JsonProperty("AllergyHistoryText")]
+        [Newtonsoft.Json.JsonProperty("AllergyHistoryText")]
         public string AllergyHistoryText{ get; set; }
 
         /// <summary>
         /// 病史信息
         /// </summary>
-        [JsonProperty("DiseaseHistoryText")]
+        [Newtonsoft.Json.JsonProperty("DiseaseHistoryText")]
         public string DiseaseHistoryText{ get; set; }
 
         /// <summary>
         /// 其它诊断
         /// </summary>
-        [JsonProperty("OtherDiagnosisText")]
+        [Newtonsoft.Json.JsonProperty("OtherDiagnosisText")]
         public string OtherDiagnosisText{ get; set; }
 
         /// <summary>
         /// 体格检查
         /// </summary>
-        [JsonProperty("BodyExaminationText")]
+        [Newtonsoft.Json.JsonProperty("BodyExaminationText")]
         public string BodyExaminationText{ get; set; }
 
         /// <summary>
         /// 专科检查
         /// </summary>
-        [JsonProperty("SpecialistExaminationText")]
+        [Newtonsoft.Json.JsonProperty("SpecialistExaminationText")]
         public string SpecialistExaminationText{ get; set; }
 
         /// <summary>
         /// 治疗结果
         /// </summary>
-        [JsonProperty("TreatmentResultText")]
+        [Newtonsoft.Json.JsonProperty("TreatmentResultText")]
         public string TreatmentResultText{ get; set; }
 
         /// <summary>
         /// 月经史
         /// </summary>
-        [JsonProperty("MenstrualHistoryText")]
+        [Newtonsoft.Json.JsonProperty("MenstrualHistoryText")]
         public string MenstrualHistoryText{ get; set; }
 
 

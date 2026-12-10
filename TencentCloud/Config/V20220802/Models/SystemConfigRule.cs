@@ -17,126 +17,124 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SystemConfigRule : AbstractModel
+    public class SystemConfigRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
         /// <p>规则名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>规则参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputParameter")]
+        [Newtonsoft.Json.JsonProperty("InputParameter")]
         public InputParameterForManage[] InputParameter{ get; set; }
 
         /// <summary>
         /// <p>规则触发条件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceCondition")]
+        [Newtonsoft.Json.JsonProperty("SourceCondition")]
         public SourceConditionForManage[] SourceCondition{ get; set; }
 
         /// <summary>
         /// <p>支持的资源类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string[] ResourceType{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string[] Label{ get; set; }
 
         /// <summary>
         /// <p>风险等级，1，2，3</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>对应的函数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceFunction")]
+        [Newtonsoft.Json.JsonProperty("ServiceFunction")]
         public string ServiceFunction{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>触发类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string[] TriggerType{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>使用次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReferenceCount")]
+        [Newtonsoft.Json.JsonProperty("ReferenceCount")]
         public ulong? ReferenceCount{ get; set; }
 
         /// <summary>
         /// <p>规则类型</p>
         /// </summary>
-        [JsonProperty("IdentifierType")]
+        [Newtonsoft.Json.JsonProperty("IdentifierType")]
         public string IdentifierType{ get; set; }
 
         /// <summary>
         /// <p>规则名称英文字段</p>
         /// </summary>
-        [JsonProperty("RuleNameEn")]
+        [Newtonsoft.Json.JsonProperty("RuleNameEn")]
         public string RuleNameEn{ get; set; }
 
         /// <summary>
         /// <p>标签英文字段</p>
         /// </summary>
-        [JsonProperty("LabelEn")]
+        [Newtonsoft.Json.JsonProperty("LabelEn")]
         public string[] LabelEn{ get; set; }
 
         /// <summary>
         /// <p>描述英文字段</p>
         /// </summary>
-        [JsonProperty("DescriptionEn")]
+        [Newtonsoft.Json.JsonProperty("DescriptionEn")]
         public string DescriptionEn{ get; set; }
 
 

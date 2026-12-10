@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ds.V20180523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePersonalAccountRequest : AbstractModel
+    public class CreatePersonalAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名AccountMng
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 操作名CreatePersonalAccount
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 个人用户姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 个人用户证件类型，0代表身份证，详情请见常见问题
         /// </summary>
-        [JsonProperty("IdentType")]
+        [Newtonsoft.Json.JsonProperty("IdentType")]
         public long? IdentType{ get; set; }
 
         /// <summary>
         /// 个人用户证件号码
         /// </summary>
-        [JsonProperty("IdentNo")]
+        [Newtonsoft.Json.JsonProperty("IdentNo")]
         public string IdentNo{ get; set; }
 
         /// <summary>
         /// 个人用户手机号
         /// </summary>
-        [JsonProperty("MobilePhone")]
+        [Newtonsoft.Json.JsonProperty("MobilePhone")]
         public string MobilePhone{ get; set; }
 
 

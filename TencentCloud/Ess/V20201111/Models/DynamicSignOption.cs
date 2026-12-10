@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DynamicSignOption : AbstractModel
+    public class DynamicSignOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 多份合同批量签署时，动态签署领取要求：<ul><li><b>0（默认值）</b>: 可以领取部分合同进入签署。</li><li><b>1 </b>: 必须全部领取进入签署，生成链接的所有合同必须相同经办人完成合同的领取签署。</li></ul>
         /// </summary>
-        [JsonProperty("DynamicReceiveType")]
+        [Newtonsoft.Json.JsonProperty("DynamicReceiveType")]
         public ulong? DynamicReceiveType{ get; set; }
 
         /// <summary>
         /// 动态签署方时，预设的企业名称，预设企业名称后，只允许对应的企业员工进行领取签署。
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
 

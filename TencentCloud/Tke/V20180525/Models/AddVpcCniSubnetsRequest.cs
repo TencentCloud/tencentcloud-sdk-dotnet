@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddVpcCniSubnetsRequest : AbstractModel
+    public class AddVpcCniSubnetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群 ID，请[登录控制台](https://console.cloud.tencent.com/tke2/cluster)在集群列表复制ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 为集群容器网络增加的子网列表
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// 集群所属的VPC的ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 是否同步添加 vpc 网段到 ip-masq-agent-config 的 NonMasqueradeCIDRs 字段，默认 false 会同步添加
         /// </summary>
-        [JsonProperty("SkipAddingNonMasqueradeCIDRs")]
+        [Newtonsoft.Json.JsonProperty("SkipAddingNonMasqueradeCIDRs")]
         public bool? SkipAddingNonMasqueradeCIDRs{ get; set; }
 
 

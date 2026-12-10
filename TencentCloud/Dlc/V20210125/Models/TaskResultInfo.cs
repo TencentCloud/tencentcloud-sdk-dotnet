@@ -17,138 +17,136 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskResultInfo : AbstractModel
+    public class TaskResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务唯一ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 数据源名称，当前任务执行时候选中的默认数据源
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// 数据库名称，当前任务执行时候选中的默认数据库
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 当前执行的SQL，一个任务包含一个SQL
         /// </summary>
-        [JsonProperty("SQL")]
+        [Newtonsoft.Json.JsonProperty("SQL")]
         public string SQL{ get; set; }
 
         /// <summary>
         /// 执行任务的类型，现在分为DDL、DML、DQL
         /// </summary>
-        [JsonProperty("SQLType")]
+        [Newtonsoft.Json.JsonProperty("SQLType")]
         public string SQLType{ get; set; }
 
         /// <summary>
         /// 任务当前的状态，0：初始化 1：任务运行中 2：任务执行成功  3：数据写入中 4：排队中 -1：任务执行失败 -3：用户手动终止 。只有任务执行成功的情况下，才会返回任务执行的结果
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// 扫描的数据量，单位byte
         /// </summary>
-        [JsonProperty("DataAmount")]
+        [Newtonsoft.Json.JsonProperty("DataAmount")]
         public long? DataAmount{ get; set; }
 
         /// <summary>
         /// 计算耗时，单位： ms
         /// </summary>
-        [JsonProperty("UsedTime")]
+        [Newtonsoft.Json.JsonProperty("UsedTime")]
         public long? UsedTime{ get; set; }
 
         /// <summary>
         /// 任务结果输出的COS桶地址
         /// </summary>
-        [JsonProperty("OutputPath")]
+        [Newtonsoft.Json.JsonProperty("OutputPath")]
         public string OutputPath{ get; set; }
 
         /// <summary>
         /// 任务创建时间，时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务执行信息，成功时返回success，失败时返回失败原因
         /// </summary>
-        [JsonProperty("OutputMessage")]
+        [Newtonsoft.Json.JsonProperty("OutputMessage")]
         public string OutputMessage{ get; set; }
 
         /// <summary>
         /// 被影响的行数
         /// </summary>
-        [JsonProperty("RowAffectInfo")]
+        [Newtonsoft.Json.JsonProperty("RowAffectInfo")]
         public string RowAffectInfo{ get; set; }
 
         /// <summary>
         /// 结果的schema信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultSchema")]
+        [Newtonsoft.Json.JsonProperty("ResultSchema")]
         public Column[] ResultSchema{ get; set; }
 
         /// <summary>
         /// 结果信息，反转义后，外层数组的每个元素为一行数据
         /// </summary>
-        [JsonProperty("ResultSet")]
+        [Newtonsoft.Json.JsonProperty("ResultSet")]
         public string ResultSet{ get; set; }
 
         /// <summary>
         /// 分页信息，如果没有更多结果数据，nextToken为空
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// 任务执行进度num/100(%)
         /// </summary>
-        [JsonProperty("Percentage")]
+        [Newtonsoft.Json.JsonProperty("Percentage")]
         public long? Percentage{ get; set; }
 
         /// <summary>
         /// 任务进度明细
         /// </summary>
-        [JsonProperty("ProgressDetail")]
+        [Newtonsoft.Json.JsonProperty("ProgressDetail")]
         public string ProgressDetail{ get; set; }
 
         /// <summary>
         /// 控制台展示格式。table：表格展示 text：文本展示
         /// </summary>
-        [JsonProperty("DisplayFormat")]
+        [Newtonsoft.Json.JsonProperty("DisplayFormat")]
         public string DisplayFormat{ get; set; }
 
         /// <summary>
         /// 任务耗时，单位： ms
         /// </summary>
-        [JsonProperty("TotalTime")]
+        [Newtonsoft.Json.JsonProperty("TotalTime")]
         public long? TotalTime{ get; set; }
 
         /// <summary>
         /// 获取结果消耗的时间
         /// </summary>
-        [JsonProperty("QueryResultTime")]
+        [Newtonsoft.Json.JsonProperty("QueryResultTime")]
         public float? QueryResultTime{ get; set; }
 
         /// <summary>
         /// base64 编码结果集
         /// </summary>
-        [JsonProperty("ResultSetEncode")]
+        [Newtonsoft.Json.JsonProperty("ResultSetEncode")]
         public string ResultSetEncode{ get; set; }
 
 

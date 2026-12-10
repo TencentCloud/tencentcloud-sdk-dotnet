@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstallSoftwareRequest : AbstractModel
+    public class InstallSoftwareRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群实例号</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>组件版本号，例如presto-0.161，可根据InstallSoftWareInfo查看当前集群可安装的组件</p>
         /// </summary>
-        [JsonProperty("SoftInfo")]
+        [Newtonsoft.Json.JsonProperty("SoftInfo")]
         public string[] SoftInfo{ get; set; }
 
         /// <summary>
         /// <p>如果需要购买CDB，如果是包年包月集群，是否为这个cdb自动续费，默认AUTO_RENEW,如不自动续费新增的CDB，则填入NOT_AUTO_RENEW</p>
         /// </summary>
-        [JsonProperty("CdbAutoRenew")]
+        [Newtonsoft.Json.JsonProperty("CdbAutoRenew")]
         public string CdbAutoRenew{ get; set; }
 
         /// <summary>
         /// <p>hive共享元数据库类型。取值范围：</p><li>EMR_NEW_META：表示集群默认创建</li><li>EMR_EXIT_METE：表示集群使用指定EMR-MetaDB。</li><li>USER_CUSTOM_META：表示集群使用自定义MetaDB。</li>
         /// </summary>
-        [JsonProperty("MetaType")]
+        [Newtonsoft.Json.JsonProperty("MetaType")]
         public string MetaType{ get; set; }
 
         /// <summary>
         /// <p>EMR-MetaDB实例</p>
         /// </summary>
-        [JsonProperty("UnifyMetaInstanceId")]
+        [Newtonsoft.Json.JsonProperty("UnifyMetaInstanceId")]
         public string UnifyMetaInstanceId{ get; set; }
 
         /// <summary>
         /// <p>自定义MetaDB信息</p>
         /// </summary>
-        [JsonProperty("MetaDBInfo")]
+        [Newtonsoft.Json.JsonProperty("MetaDBInfo")]
         public CustomMetaInfo MetaDBInfo{ get; set; }
 
         /// <summary>
         /// <p>共用组件信息</p>
         /// </summary>
-        [JsonProperty("ExternalService")]
+        [Newtonsoft.Json.JsonProperty("ExternalService")]
         public ExternalService[] ExternalService{ get; set; }
 
         /// <summary>
         /// <p>标签信息</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>角色的Pod规格信息</p>
         /// </summary>
-        [JsonProperty("CloudResources")]
+        [Newtonsoft.Json.JsonProperty("CloudResources")]
         public CloudResource[] CloudResources{ get; set; }
 
         /// <summary>
         /// <p>自定义部署信息</p>
         /// </summary>
-        [JsonProperty("ServiceDeployInfoList")]
+        [Newtonsoft.Json.JsonProperty("ServiceDeployInfoList")]
         public ServiceDeployInfo[] ServiceDeployInfoList{ get; set; }
 
         /// <summary>
         /// <p>数据库版本</p>
         /// </summary>
-        [JsonProperty("DefaultMetaVersion")]
+        [Newtonsoft.Json.JsonProperty("DefaultMetaVersion")]
         public string DefaultMetaVersion{ get; set; }
 
         /// <summary>
         /// <p>是否开通审计</p>
         /// </summary>
-        [JsonProperty("NeedCdbAudit")]
+        [Newtonsoft.Json.JsonProperty("NeedCdbAudit")]
         public long? NeedCdbAudit{ get; set; }
 
         /// <summary>
         /// <p>额外容器相关配置</p>
         /// </summary>
-        [JsonProperty("ContainerExtraConf")]
+        [Newtonsoft.Json.JsonProperty("ContainerExtraConf")]
         public ContainerExtraConf ContainerExtraConf{ get; set; }
 
         /// <summary>
         /// <p>是否强制检查自定义组件的合理性，目前仅提供给tf侧使用</p>
         /// </summary>
-        [JsonProperty("CheckServiceDeployInfo")]
+        [Newtonsoft.Json.JsonProperty("CheckServiceDeployInfo")]
         public bool? CheckServiceDeployInfo{ get; set; }
 
         /// <summary>
         /// <p>自定义metadb信息</p>
         /// </summary>
-        [JsonProperty("MetaDBGroupInfo")]
+        [Newtonsoft.Json.JsonProperty("MetaDBGroupInfo")]
         public CustomMetaDBInfo[] MetaDBGroupInfo{ get; set; }
 
 

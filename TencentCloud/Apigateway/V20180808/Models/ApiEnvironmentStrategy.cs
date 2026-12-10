@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiEnvironmentStrategy : AbstractModel
+    public class ApiEnvironmentStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API唯一ID。
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// 用户自定义API名称。
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// API的路径。如/path。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// API的方法。如GET。
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 环境的限流信息。
         /// </summary>
-        [JsonProperty("EnvironmentStrategySet")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentStrategySet")]
         public EnvironmentStrategy[] EnvironmentStrategySet{ get; set; }
 
 

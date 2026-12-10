@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateResourceConfigRequest : AbstractModel
+    public class UpdateResourceConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源配置模板Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 模板名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Head节点配置
         /// </summary>
-        [JsonProperty("Head")]
+        [Newtonsoft.Json.JsonProperty("Head")]
         public HeadSpecDTO Head{ get; set; }
 
         /// <summary>
         /// Worker节点配置
         /// </summary>
-        [JsonProperty("Worker")]
+        [Newtonsoft.Json.JsonProperty("Worker")]
         public WorkerSpecDTO[] Worker{ get; set; }
 
         /// <summary>
         /// 模板类型(不传默认Ray)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTransactionDetailForUserRequest : AbstractModel
+    public class GetTransactionDetailForUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名，固定字段：transaction
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 操作名，固定字段：transaction_detail_for_user
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 区块链网络ID，可在区块链网络详情或列表中获取
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 参与交易的组织名称，可以在组织管理列表中获取当前组织的名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 业务所属通道名称，可在通道详情或列表中获取
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// 区块ID，通过GetInvokeTx接口可以获取交易所在的区块ID
         /// </summary>
-        [JsonProperty("BlockId")]
+        [Newtonsoft.Json.JsonProperty("BlockId")]
         public ulong? BlockId{ get; set; }
 
         /// <summary>
         /// 交易ID，需要查询的详情的交易ID
         /// </summary>
-        [JsonProperty("TransactionId")]
+        [Newtonsoft.Json.JsonProperty("TransactionId")]
         public string TransactionId{ get; set; }
 
 

@@ -17,145 +17,143 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanLog : AbstractModel
+    public class ScanLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 行ID
         /// </summary>
-        [JsonProperty("LogId")]
+        [Newtonsoft.Json.JsonProperty("LogId")]
         public long? LogId{ get; set; }
 
         /// <summary>
         /// 微信openid
         /// </summary>
-        [JsonProperty("Openid")]
+        [Newtonsoft.Json.JsonProperty("Openid")]
         public string Openid{ get; set; }
 
         /// <summary>
         /// 微信昵称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public long? CorpId{ get; set; }
 
         /// <summary>
         /// 商户ID
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// 商品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// ip地址
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 国家
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// 省份
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// 城市
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 县/区
         /// </summary>
-        [JsonProperty("District")]
+        [Newtonsoft.Json.JsonProperty("District")]
         public string District{ get; set; }
 
         /// <summary>
         /// 微信 unionid
         /// </summary>
-        [JsonProperty("Unionid")]
+        [Newtonsoft.Json.JsonProperty("Unionid")]
         public string Unionid{ get; set; }
 
         /// <summary>
         /// 首次扫码 0:否, 1:是
         /// </summary>
-        [JsonProperty("First")]
+        [Newtonsoft.Json.JsonProperty("First")]
         public long? First{ get; set; }
 
         /// <summary>
         /// 批次ID
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 扫码类型 0:无效扫码 1: 小程序扫码 2: 商家扫码
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 商户名称
         /// </summary>
-        [JsonProperty("MerchantName")]
+        [Newtonsoft.Json.JsonProperty("MerchantName")]
         public string MerchantName{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 产品Logo
         /// </summary>
-        [JsonProperty("ProductLogo")]
+        [Newtonsoft.Json.JsonProperty("ProductLogo")]
         public string ProductLogo{ get; set; }
 
         /// <summary>
         /// 风险状态
         /// 0: 未知, 1:通过, 2:失败/风险, 3:存疑
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 是否开启验证
         /// 0:否, 1:是
         /// </summary>
-        [JsonProperty("Verify")]
+        [Newtonsoft.Json.JsonProperty("Verify")]
         public long? Verify{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserRoleListRequest : AbstractModel
+    public class DescribeUserRoleListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>页码</p>
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// <p>页数</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>全部页码</p>
         /// </summary>
-        [JsonProperty("AllPage")]
+        [Newtonsoft.Json.JsonProperty("AllPage")]
         public bool? AllPage{ get; set; }
 
         /// <summary>
         /// <p>0 企业用户 1 访客 不填表示所有用户</p>
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
         /// <summary>
         /// <p>模糊搜索的关键字</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>项目id</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>是否只获取绑定企微应用的</p>
         /// </summary>
-        [JsonProperty("IsOnlyBindAppUser")]
+        [Newtonsoft.Json.JsonProperty("IsOnlyBindAppUser")]
         public bool? IsOnlyBindAppUser{ get; set; }
 
         /// <summary>
         /// <p>用户类型</p>
         /// </summary>
-        [JsonProperty("IdentityType")]
+        [Newtonsoft.Json.JsonProperty("IdentityType")]
         public string IdentityType{ get; set; }
 
 

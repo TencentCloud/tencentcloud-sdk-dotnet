@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DidAttribute : AbstractModel
+    public class DidAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 键名
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 键值
         /// </summary>
-        [JsonProperty("Val")]
+        [Newtonsoft.Json.JsonProperty("Val")]
         public string Val{ get; set; }
 
 

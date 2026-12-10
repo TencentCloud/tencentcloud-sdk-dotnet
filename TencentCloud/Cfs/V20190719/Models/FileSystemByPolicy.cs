@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileSystemByPolicy : AbstractModel
+    public class FileSystemByPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统名称
         /// </summary>
-        [JsonProperty("CreationToken")]
+        [Newtonsoft.Json.JsonProperty("CreationToken")]
         public string CreationToken{ get; set; }
 
         /// <summary>
         /// 文件系统ID
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 文件系统大小，单位Byte
         /// </summary>
-        [JsonProperty("SizeByte")]
+        [Newtonsoft.Json.JsonProperty("SizeByte")]
         public ulong? SizeByte{ get; set; }
 
         /// <summary>
         /// 存储类型，HP：通用性能型；SD：通用标准型；TP:turbo性能型；TB：turbo标准型；THP：吞吐型
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// 快照总大小，单位GiB
         /// </summary>
-        [JsonProperty("TotalSnapshotSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSnapshotSize")]
         public ulong? TotalSnapshotSize{ get; set; }
 
         /// <summary>
         /// 文件系统创建时间
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 文件系统所在区ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
 

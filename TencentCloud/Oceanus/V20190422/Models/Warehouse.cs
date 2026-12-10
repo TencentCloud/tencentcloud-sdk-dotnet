@@ -17,87 +17,85 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Warehouse : AbstractModel
+    public class Warehouse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 开启中</li><li>2： 已开启</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>location</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// <p>catalog类型</p><p>枚举值：</p><ul><li>hadoop： hadoop catalog</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogType")]
+        [Newtonsoft.Json.JsonProperty("CatalogType")]
         public string CatalogType{ get; set; }
 
         /// <summary>
         /// <p>uri</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
         /// <summary>
         /// <p>warehouse url</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WarehouseUrl")]
+        [Newtonsoft.Json.JsonProperty("WarehouseUrl")]
         public string WarehouseUrl{ get; set; }
 
         /// <summary>
         /// <p>认证方式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Authentication")]
+        [Newtonsoft.Json.JsonProperty("Authentication")]
         public string Authentication{ get; set; }
 
         /// <summary>
         /// <p>资源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceRefs")]
+        [Newtonsoft.Json.JsonProperty("ResourceRefs")]
         public ResourceRefLatest[] ResourceRefs{ get; set; }
 
         /// <summary>
         /// <p>hive warehouse uri</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HiveUri")]
+        [Newtonsoft.Json.JsonProperty("HiveUri")]
         public string HiveUri{ get; set; }
 
         /// <summary>
         /// <p>高级参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
         /// <p>hive cata 类型</p>
         /// </summary>
-        [JsonProperty("HiveCatalogType")]
+        [Newtonsoft.Json.JsonProperty("HiveCatalogType")]
         public ulong? HiveCatalogType{ get; set; }
 
         /// <summary>
         /// <p>流湖托管通serialId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageSerialId")]
+        [Newtonsoft.Json.JsonProperty("StorageSerialId")]
         public string StorageSerialId{ get; set; }
 
 

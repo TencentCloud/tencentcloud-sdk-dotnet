@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersonnelVisitBaseInfo : AbstractModel
+    public class PersonnelVisitBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机房名称
         /// </summary>
-        [JsonProperty("IdcName")]
+        [Newtonsoft.Json.JsonProperty("IdcName")]
         public string IdcName{ get; set; }
 
         /// <summary>
         /// 到访原因。到访原因，映射关系：DEVICE_MAINTENANCE 设备维护 DEVICE_MOVE 设备收货上下架 CHECK 盘点 OTHER 其他
         /// </summary>
-        [JsonProperty("VisitReason")]
+        [Newtonsoft.Json.JsonProperty("VisitReason")]
         public string[] VisitReason{ get; set; }
 
         /// <summary>
         /// 到访原因
         /// </summary>
-        [JsonProperty("VisitRemark")]
+        [Newtonsoft.Json.JsonProperty("VisitRemark")]
         public string VisitRemark{ get; set; }
 
         /// <summary>
         /// 到访结束时间
         /// </summary>
-        [JsonProperty("EnterStartTime")]
+        [Newtonsoft.Json.JsonProperty("EnterStartTime")]
         public string EnterStartTime{ get; set; }
 
         /// <summary>
         /// 到访开始时间
         /// </summary>
-        [JsonProperty("EnterEndTime")]
+        [Newtonsoft.Json.JsonProperty("EnterEndTime")]
         public string EnterEndTime{ get; set; }
 
         /// <summary>
         /// 机房管理单元列表
         /// </summary>
-        [JsonProperty("IdcUnitNameList")]
+        [Newtonsoft.Json.JsonProperty("IdcUnitNameList")]
         public string[] IdcUnitNameList{ get; set; }
 
 

@@ -17,163 +17,161 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetDim : AbstractModel
+    public class AssetDim : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件夹 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public ulong? FolderId{ get; set; }
 
         /// <summary>
         /// 维度编码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DimCode")]
+        [Newtonsoft.Json.JsonProperty("DimCode")]
         public string DimCode{ get; set; }
 
         /// <summary>
         /// 维度名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DimName")]
+        [Newtonsoft.Json.JsonProperty("DimName")]
         public string DimName{ get; set; }
 
         /// <summary>
         /// 维度描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 维度负责人UserId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerAccount")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccount")]
         public ulong? OwnerAccount{ get; set; }
 
         /// <summary>
         /// 维度负责人名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// 变更人ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyUserId")]
+        [Newtonsoft.Json.JsonProperty("ModifyUserId")]
         public long? ModifyUserId{ get; set; }
 
         /// <summary>
         /// 维度最近修改人名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyUser")]
+        [Newtonsoft.Json.JsonProperty("ModifyUser")]
         public string ModifyUser{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 维度录入方式， 取值：manual-手动录入；dict-关联字典表；
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DimType")]
+        [Newtonsoft.Json.JsonProperty("DimType")]
         public string DimType{ get; set; }
 
         /// <summary>
         /// 枚举值数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValuePairCount")]
+        [Newtonsoft.Json.JsonProperty("ValuePairCount")]
         public ulong? ValuePairCount{ get; set; }
 
         /// <summary>
         /// 关联指标数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndicatorPairCount")]
+        [Newtonsoft.Json.JsonProperty("IndicatorPairCount")]
         public ulong? IndicatorPairCount{ get; set; }
 
         /// <summary>
         /// 关联字段数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableColumnCount")]
+        [Newtonsoft.Json.JsonProperty("TableColumnCount")]
         public ulong? TableColumnCount{ get; set; }
 
         /// <summary>
         /// 维度 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DimId")]
+        [Newtonsoft.Json.JsonProperty("DimId")]
         public ulong? DimId{ get; set; }
 
         /// <summary>
         /// 维度关联表字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DimTableLink")]
+        [Newtonsoft.Json.JsonProperty("DimTableLink")]
         public DimTableLink DimTableLink{ get; set; }
 
         /// <summary>
         /// 枚举值列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValuePairs")]
+        [Newtonsoft.Json.JsonProperty("ValuePairs")]
         public Pair[] ValuePairs{ get; set; }
 
         /// <summary>
         /// 维度关联字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableColumns")]
+        [Newtonsoft.Json.JsonProperty("TableColumns")]
         public AssetDimTableColumn[] TableColumns{ get; set; }
 
         /// <summary>
         /// 关联指标列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceIndicatorIds")]
+        [Newtonsoft.Json.JsonProperty("SourceIndicatorIds")]
         public IndicatorBaseSimpleInfo[] SourceIndicatorIds{ get; set; }
 
         /// <summary>
         /// 权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DimPermission")]
+        [Newtonsoft.Json.JsonProperty("DimPermission")]
         public PermissionStatus DimPermission{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 项目名称
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
 

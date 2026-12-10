@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUserGroupMemberRequest : AbstractModel
+    public class DeleteUserGroupMemberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户组id</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// <p>用户id集合</p>
         /// </summary>
-        [JsonProperty("UserIdList")]
+        [Newtonsoft.Json.JsonProperty("UserIdList")]
         public string[] UserIdList{ get; set; }
 
 

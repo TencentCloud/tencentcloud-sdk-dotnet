@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebUrlOption : AbstractModel
+    public class WebUrlOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 禁用链接预览
         /// </summary>
-        [JsonProperty("DisableLinkPreview")]
+        [Newtonsoft.Json.JsonProperty("DisableLinkPreview")]
         public bool? DisableLinkPreview{ get; set; }
 
         /// <summary>
         /// 禁用任务编辑
         /// </summary>
-        [JsonProperty("DisableTaskEditing")]
+        [Newtonsoft.Json.JsonProperty("DisableTaskEditing")]
         public bool? DisableTaskEditing{ get; set; }
 
         /// <summary>
         /// 禁用任务结果编辑
         /// </summary>
-        [JsonProperty("DisableTaskResultEditing")]
+        [Newtonsoft.Json.JsonProperty("DisableTaskResultEditing")]
         public bool? DisableTaskResultEditing{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetUserAppIdRequest : AbstractModel
+    public class GetUserAppIdRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TraceCode : AbstractModel
+    public class TraceCode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 二维码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 码包ID
         /// </summary>
-        [JsonProperty("PackId")]
+        [Newtonsoft.Json.JsonProperty("PackId")]
         public string PackId{ get; set; }
 
         /// <summary>
         /// 批次ID
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 所属商户ID
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 码状态 0: 冻结 1: 激活
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 商户名称
         /// </summary>
-        [JsonProperty("MerchantName")]
+        [Newtonsoft.Json.JsonProperty("MerchantName")]
         public string MerchantName{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 渠道商ID
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public ulong? AgentId{ get; set; }
 
         /// <summary>
         /// 码层级 0: 最小级, 1: 一级, 2: 二级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 码层级详情
         /// </summary>
-        [JsonProperty("PackSpec")]
+        [Newtonsoft.Json.JsonProperty("PackSpec")]
         public PackSpec[] PackSpec{ get; set; }
 
         /// <summary>
         /// 场景码
         /// </summary>
-        [JsonProperty("SceneCode")]
+        [Newtonsoft.Json.JsonProperty("SceneCode")]
         public ulong? SceneCode{ get; set; }
 
         /// <summary>
         /// 流水码
         /// </summary>
-        [JsonProperty("SerialCode")]
+        [Newtonsoft.Json.JsonProperty("SerialCode")]
         public ulong? SerialCode{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetSyncFlagRequest : AbstractModel
+    public class DescribeAssetSyncFlagRequest : TencentCloud.Common.AbstractModel
     {
         
 

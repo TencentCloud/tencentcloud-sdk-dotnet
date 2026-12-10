@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyResult : AbstractModel
+    public class ApplyResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 申请单id
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 申请类型
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public long? ApplicationType{ get; set; }
 
         /// <summary>
         /// 处理状态 0-待审核 1-已经审核并提交任务 2-已驳回
         /// </summary>
-        [JsonProperty("ApplicationStatus")]
+        [Newtonsoft.Json.JsonProperty("ApplicationStatus")]
         public long? ApplicationStatus{ get; set; }
 
         /// <summary>
         /// 已提交的任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public ErrorInfo Error{ get; set; }
 
 

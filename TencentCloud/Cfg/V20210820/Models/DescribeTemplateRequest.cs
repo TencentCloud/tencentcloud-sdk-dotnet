@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTemplateRequest : AbstractModel
+    public class DescribeTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 经验库ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
 

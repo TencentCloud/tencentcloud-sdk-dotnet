@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineComparisonOverviewResponse : AbstractModel
+    public class DescribeBaselineComparisonOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 去重后的模型身份数
         /// </summary>
-        [JsonProperty("ModelCount")]
+        [Newtonsoft.Json.JsonProperty("ModelCount")]
         public long? ModelCount{ get; set; }
 
         /// <summary>
         /// 可对比基线数
         /// </summary>
-        [JsonProperty("BaselineCount")]
+        [Newtonsoft.Json.JsonProperty("BaselineCount")]
         public long? BaselineCount{ get; set; }
 
         /// <summary>
         /// 去重后的评测集键数
         /// </summary>
-        [JsonProperty("EvaluationSetCount")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSetCount")]
         public long? EvaluationSetCount{ get; set; }
 
         /// <summary>
         /// 去重后的评测集键加指标名组合数，同名指标分属不同评测集时分别计数
         /// </summary>
-        [JsonProperty("MetricCount")]
+        [Newtonsoft.Json.JsonProperty("MetricCount")]
         public long? MetricCount{ get; set; }
 
         /// <summary>
         /// 按模型身份聚合的基线摘要，按模型名称、供应商、版本、卡型升序
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Models")]
+        [Newtonsoft.Json.JsonProperty("Models")]
         public BaselineComparisonModelSummary[] Models{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

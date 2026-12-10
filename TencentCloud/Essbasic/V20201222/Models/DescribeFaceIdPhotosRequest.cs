@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFaceIdPhotosRequest : AbstractModel
+    public class DescribeFaceIdPhotosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 慧眼业务ID
         /// </summary>
-        [JsonProperty("WbAppId")]
+        [Newtonsoft.Json.JsonProperty("WbAppId")]
         public string WbAppId{ get; set; }
 
         /// <summary>
         /// 订单号(orderNo); 限制在3个或以内
         /// </summary>
-        [JsonProperty("OrderNumbers")]
+        [Newtonsoft.Json.JsonProperty("OrderNumbers")]
         public string[] OrderNumbers{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommitIntegrationTaskRequest : AbstractModel
+    public class CommitIntegrationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>项目id</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>0.仅提交，1.立即启动，2.停止线上作业，丢弃作业状态数据，重新启动运行，3.暂停线上作业，保留作业状态数据，继续运行，4.保留作业状态数据，继续运行</p>
         /// </summary>
-        [JsonProperty("CommitType")]
+        [Newtonsoft.Json.JsonProperty("CommitType")]
         public long? CommitType{ get; set; }
 
         /// <summary>
         /// <p>实时任务 201   离线任务 202  默认实时任务</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public ulong? TaskType{ get; set; }
 
         /// <summary>
         /// <p>额外参数</p>
         /// </summary>
-        [JsonProperty("ExtConfig")]
+        [Newtonsoft.Json.JsonProperty("ExtConfig")]
         public RecordField[] ExtConfig{ get; set; }
 
         /// <summary>
         /// <p>提交版本描述</p>
         /// </summary>
-        [JsonProperty("VersionDesc")]
+        [Newtonsoft.Json.JsonProperty("VersionDesc")]
         public string VersionDesc{ get; set; }
 
         /// <summary>
         /// <p>提交版本号</p>
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public long? InstanceVersion{ get; set; }
 
         /// <summary>
         /// <p>前端操作类型描述</p>
         /// </summary>
-        [JsonProperty("EventDesc")]
+        [Newtonsoft.Json.JsonProperty("EventDesc")]
         public string EventDesc{ get; set; }
 
         /// <summary>
         /// <p>提交时任务状态</p><p>枚举值：</p><ul><li>3： 运行中</li></ul>
         /// </summary>
-        [JsonProperty("CurrentStatus")]
+        [Newtonsoft.Json.JsonProperty("CurrentStatus")]
         public long? CurrentStatus{ get; set; }
 
 

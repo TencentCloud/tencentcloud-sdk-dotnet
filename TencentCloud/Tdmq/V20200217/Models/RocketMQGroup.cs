@@ -17,134 +17,132 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQGroup : AbstractModel
+    public class RocketMQGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消费组名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 在线消费者数量
         /// </summary>
-        [JsonProperty("ConsumerNum")]
+        [Newtonsoft.Json.JsonProperty("ConsumerNum")]
         public ulong? ConsumerNum{ get; set; }
 
         /// <summary>
         /// 消费TPS
         /// </summary>
-        [JsonProperty("TPS")]
+        [Newtonsoft.Json.JsonProperty("TPS")]
         [System.Obsolete]
         public ulong? TPS{ get; set; }
 
         /// <summary>
         /// 总堆积数量
         /// </summary>
-        [JsonProperty("TotalAccumulative")]
+        [Newtonsoft.Json.JsonProperty("TotalAccumulative")]
         [System.Obsolete]
         public long? TotalAccumulative{ get; set; }
 
         /// <summary>
         /// 0表示集群消费模式，1表示广播消费模式，-1表示未知
         /// </summary>
-        [JsonProperty("ConsumptionMode")]
+        [Newtonsoft.Json.JsonProperty("ConsumptionMode")]
         public long? ConsumptionMode{ get; set; }
 
         /// <summary>
         /// 是否允许消费
         /// </summary>
-        [JsonProperty("ReadEnabled")]
+        [Newtonsoft.Json.JsonProperty("ReadEnabled")]
         public bool? ReadEnabled{ get; set; }
 
         /// <summary>
         /// 重试队列分区数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetryPartitionNum")]
+        [Newtonsoft.Json.JsonProperty("RetryPartitionNum")]
         public ulong? RetryPartitionNum{ get; set; }
 
         /// <summary>
         /// 创建时间，以毫秒为单位
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间，以毫秒为单位
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// 客户端协议
         /// </summary>
-        [JsonProperty("ClientProtocol")]
+        [Newtonsoft.Json.JsonProperty("ClientProtocol")]
         public string ClientProtocol{ get; set; }
 
         /// <summary>
         /// 说明信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 消费者类型，枚举值ACTIVELY, PASSIVELY
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumerType")]
+        [Newtonsoft.Json.JsonProperty("ConsumerType")]
         public string ConsumerType{ get; set; }
 
         /// <summary>
         /// 是否开启广播消费
         /// </summary>
-        [JsonProperty("BroadcastEnabled")]
+        [Newtonsoft.Json.JsonProperty("BroadcastEnabled")]
         public bool? BroadcastEnabled{ get; set; }
 
         /// <summary>
         /// Group类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// 重试次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetryMaxTimes")]
+        [Newtonsoft.Json.JsonProperty("RetryMaxTimes")]
         public ulong? RetryMaxTimes{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 订阅的主题个数
         /// </summary>
-        [JsonProperty("SubscribeTopicNum")]
+        [Newtonsoft.Json.JsonProperty("SubscribeTopicNum")]
         public long? SubscribeTopicNum{ get; set; }
 
         /// <summary>
         /// 绑定的标签列表
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
 

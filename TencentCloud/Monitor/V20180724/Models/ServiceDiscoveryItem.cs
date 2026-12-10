@@ -17,56 +17,54 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceDiscoveryItem : AbstractModel
+    public class ServiceDiscoveryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务发现名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 服务发现属于的 Namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 服务发现类型: ServiceMonitor/PodMonitor
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// Namespace 选取方式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceSelector")]
+        [Newtonsoft.Json.JsonProperty("NamespaceSelector")]
         public string NamespaceSelector{ get; set; }
 
         /// <summary>
         /// Label 选取方式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Selector")]
+        [Newtonsoft.Json.JsonProperty("Selector")]
         public string Selector{ get; set; }
 
         /// <summary>
         /// Endpoints 信息（PodMonitor 不含该参数）
         /// </summary>
-        [JsonProperty("Endpoints")]
+        [Newtonsoft.Json.JsonProperty("Endpoints")]
         public string Endpoints{ get; set; }
 
         /// <summary>
         /// 服务发现对应的配置信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Yaml")]
+        [Newtonsoft.Json.JsonProperty("Yaml")]
         public string Yaml{ get; set; }
 
 

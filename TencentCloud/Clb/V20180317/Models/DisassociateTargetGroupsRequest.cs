@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateTargetGroupsRequest : AbstractModel
+    public class DisassociateTargetGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待解绑的规则关系数组，支持批量解绑多个监听器，单次批量解除最多20个。
         /// </summary>
-        [JsonProperty("Associations")]
+        [Newtonsoft.Json.JsonProperty("Associations")]
         public TargetGroupAssociation[] Associations{ get; set; }
 
 

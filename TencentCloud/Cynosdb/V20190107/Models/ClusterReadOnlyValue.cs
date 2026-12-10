@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterReadOnlyValue : AbstractModel
+    public class ClusterReadOnlyValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 只读开关值
         /// </summary>
-        [JsonProperty("ReadOnlyValue")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyValue")]
         public string ReadOnlyValue{ get; set; }
 
 

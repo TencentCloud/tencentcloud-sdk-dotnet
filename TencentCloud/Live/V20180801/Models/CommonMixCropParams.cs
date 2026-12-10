@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonMixCropParams : AbstractModel
+    public class CommonMixCropParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 裁剪的宽度。取值范围[0，2000]。
         /// </summary>
-        [JsonProperty("CropWidth")]
+        [Newtonsoft.Json.JsonProperty("CropWidth")]
         public float? CropWidth{ get; set; }
 
         /// <summary>
         /// 裁剪的高度。取值范围[0，2000]。
         /// </summary>
-        [JsonProperty("CropHeight")]
+        [Newtonsoft.Json.JsonProperty("CropHeight")]
         public float? CropHeight{ get; set; }
 
         /// <summary>
         /// 裁剪的起始X坐标。取值范围[0，2000]。
         /// </summary>
-        [JsonProperty("CropStartLocationX")]
+        [Newtonsoft.Json.JsonProperty("CropStartLocationX")]
         public float? CropStartLocationX{ get; set; }
 
         /// <summary>
         /// 裁剪的起始Y坐标。取值范围[0，2000]。
         /// </summary>
-        [JsonProperty("CropStartLocationY")]
+        [Newtonsoft.Json.JsonProperty("CropStartLocationY")]
         public float? CropStartLocationY{ get; set; }
 
 

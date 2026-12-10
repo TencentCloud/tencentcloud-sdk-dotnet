@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricAllData : AbstractModel
+    public class MetricAllData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 索引流量
         /// </summary>
-        [JsonProperty("IndexTraffic")]
+        [Newtonsoft.Json.JsonProperty("IndexTraffic")]
         public float? IndexTraffic{ get; set; }
 
         /// <summary>
         /// 存储大小
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public float? Storage{ get; set; }
 
         /// <summary>
         /// 读请求次数
         /// </summary>
-        [JsonProperty("ReadReqTimes")]
+        [Newtonsoft.Json.JsonProperty("ReadReqTimes")]
         public long? ReadReqTimes{ get; set; }
 
         /// <summary>
         /// 写请求次数
         /// </summary>
-        [JsonProperty("WriteReqTimes")]
+        [Newtonsoft.Json.JsonProperty("WriteReqTimes")]
         public long? WriteReqTimes{ get; set; }
 
         /// <summary>
         /// 文档数量
         /// </summary>
-        [JsonProperty("DocCount")]
+        [Newtonsoft.Json.JsonProperty("DocCount")]
         public long? DocCount{ get; set; }
 
 

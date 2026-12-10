@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerlessIndexSettingsField : AbstractModel
+    public class ServerlessIndexSettingsField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 索引主分片数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NumberOfShards")]
+        [Newtonsoft.Json.JsonProperty("NumberOfShards")]
         public string NumberOfShards{ get; set; }
 
         /// <summary>
         /// 索引刷新频率
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RefreshInterval")]
+        [Newtonsoft.Json.JsonProperty("RefreshInterval")]
         public string RefreshInterval{ get; set; }
 
         /// <summary>
         /// 自定义参数
         /// </summary>
-        [JsonProperty("CustomSetting")]
+        [Newtonsoft.Json.JsonProperty("CustomSetting")]
         public string CustomSetting{ get; set; }
 
 

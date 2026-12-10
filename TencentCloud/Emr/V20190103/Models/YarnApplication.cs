@@ -17,305 +17,303 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class YarnApplication : AbstractModel
+    public class YarnApplication : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 用户
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 应用名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 队列
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// 应用类型
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
         /// <summary>
         /// 运行时间
         /// </summary>
-        [JsonProperty("ElapsedTime")]
+        [Newtonsoft.Json.JsonProperty("ElapsedTime")]
         public string ElapsedTime{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 最终状态
         /// </summary>
-        [JsonProperty("FinalStatus")]
+        [Newtonsoft.Json.JsonProperty("FinalStatus")]
         public string FinalStatus{ get; set; }
 
         /// <summary>
         /// 进度
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// 开始时间毫秒
         /// </summary>
-        [JsonProperty("StartedTime")]
+        [Newtonsoft.Json.JsonProperty("StartedTime")]
         public long? StartedTime{ get; set; }
 
         /// <summary>
         /// 结束时间毫秒
         /// </summary>
-        [JsonProperty("FinishedTime")]
+        [Newtonsoft.Json.JsonProperty("FinishedTime")]
         public long? FinishedTime{ get; set; }
 
         /// <summary>
         /// 申请内存MB
         /// </summary>
-        [JsonProperty("AllocatedMB")]
+        [Newtonsoft.Json.JsonProperty("AllocatedMB")]
         public long? AllocatedMB{ get; set; }
 
         /// <summary>
         /// 申请VCores
         /// </summary>
-        [JsonProperty("AllocatedVCores")]
+        [Newtonsoft.Json.JsonProperty("AllocatedVCores")]
         public long? AllocatedVCores{ get; set; }
 
         /// <summary>
         /// 运行的Containers数
         /// </summary>
-        [JsonProperty("RunningContainers")]
+        [Newtonsoft.Json.JsonProperty("RunningContainers")]
         public long? RunningContainers{ get; set; }
 
         /// <summary>
         /// 内存MB*时间秒
         /// </summary>
-        [JsonProperty("MemorySeconds")]
+        [Newtonsoft.Json.JsonProperty("MemorySeconds")]
         public long? MemorySeconds{ get; set; }
 
         /// <summary>
         /// VCores*时间秒
         /// </summary>
-        [JsonProperty("VCoreSeconds")]
+        [Newtonsoft.Json.JsonProperty("VCoreSeconds")]
         public long? VCoreSeconds{ get; set; }
 
         /// <summary>
         /// 队列资源占比
         /// </summary>
-        [JsonProperty("QueueUsagePercentage")]
+        [Newtonsoft.Json.JsonProperty("QueueUsagePercentage")]
         public float? QueueUsagePercentage{ get; set; }
 
         /// <summary>
         /// 集群资源占比
         /// </summary>
-        [JsonProperty("ClusterUsagePercentage")]
+        [Newtonsoft.Json.JsonProperty("ClusterUsagePercentage")]
         public float? ClusterUsagePercentage{ get; set; }
 
         /// <summary>
         /// 预占用的内存
         /// </summary>
-        [JsonProperty("PreemptedResourceMB")]
+        [Newtonsoft.Json.JsonProperty("PreemptedResourceMB")]
         public long? PreemptedResourceMB{ get; set; }
 
         /// <summary>
         /// 预占用的VCore
         /// </summary>
-        [JsonProperty("PreemptedResourceVCores")]
+        [Newtonsoft.Json.JsonProperty("PreemptedResourceVCores")]
         public long? PreemptedResourceVCores{ get; set; }
 
         /// <summary>
         /// 预占的非应用程序主节点容器数量
         /// </summary>
-        [JsonProperty("NumNonAMContainerPreempted")]
+        [Newtonsoft.Json.JsonProperty("NumNonAMContainerPreempted")]
         public long? NumNonAMContainerPreempted{ get; set; }
 
         /// <summary>
         /// AM预占用的容器数量
         /// </summary>
-        [JsonProperty("NumAMContainerPreempted")]
+        [Newtonsoft.Json.JsonProperty("NumAMContainerPreempted")]
         public long? NumAMContainerPreempted{ get; set; }
 
         /// <summary>
         /// Map总数
         /// </summary>
-        [JsonProperty("MapsTotal")]
+        [Newtonsoft.Json.JsonProperty("MapsTotal")]
         public long? MapsTotal{ get; set; }
 
         /// <summary>
         /// 完成的Map数
         /// </summary>
-        [JsonProperty("MapsCompleted")]
+        [Newtonsoft.Json.JsonProperty("MapsCompleted")]
         public long? MapsCompleted{ get; set; }
 
         /// <summary>
         /// Reduce总数
         /// </summary>
-        [JsonProperty("ReducesTotal")]
+        [Newtonsoft.Json.JsonProperty("ReducesTotal")]
         public long? ReducesTotal{ get; set; }
 
         /// <summary>
         /// 完成的Reduce数
         /// </summary>
-        [JsonProperty("ReducesCompleted")]
+        [Newtonsoft.Json.JsonProperty("ReducesCompleted")]
         public long? ReducesCompleted{ get; set; }
 
         /// <summary>
         /// 平均Map时间
         /// </summary>
-        [JsonProperty("AvgMapTime")]
+        [Newtonsoft.Json.JsonProperty("AvgMapTime")]
         public long? AvgMapTime{ get; set; }
 
         /// <summary>
         /// 平均Reduce时间
         /// </summary>
-        [JsonProperty("AvgReduceTime")]
+        [Newtonsoft.Json.JsonProperty("AvgReduceTime")]
         public long? AvgReduceTime{ get; set; }
 
         /// <summary>
         /// 平均Shuffle时间毫秒
         /// </summary>
-        [JsonProperty("AvgShuffleTime")]
+        [Newtonsoft.Json.JsonProperty("AvgShuffleTime")]
         public long? AvgShuffleTime{ get; set; }
 
         /// <summary>
         /// 平均Merge时间毫秒
         /// </summary>
-        [JsonProperty("AvgMergeTime")]
+        [Newtonsoft.Json.JsonProperty("AvgMergeTime")]
         public long? AvgMergeTime{ get; set; }
 
         /// <summary>
         /// 失败的Reduce执行次数
         /// </summary>
-        [JsonProperty("FailedReduceAttempts")]
+        [Newtonsoft.Json.JsonProperty("FailedReduceAttempts")]
         public long? FailedReduceAttempts{ get; set; }
 
         /// <summary>
         /// Kill的Reduce执行次数
         /// </summary>
-        [JsonProperty("KilledReduceAttempts")]
+        [Newtonsoft.Json.JsonProperty("KilledReduceAttempts")]
         public long? KilledReduceAttempts{ get; set; }
 
         /// <summary>
         /// 成功的Reduce执行次数
         /// </summary>
-        [JsonProperty("SuccessfulReduceAttempts")]
+        [Newtonsoft.Json.JsonProperty("SuccessfulReduceAttempts")]
         public long? SuccessfulReduceAttempts{ get; set; }
 
         /// <summary>
         /// 失败的Map执行次数
         /// </summary>
-        [JsonProperty("FailedMapAttempts")]
+        [Newtonsoft.Json.JsonProperty("FailedMapAttempts")]
         public long? FailedMapAttempts{ get; set; }
 
         /// <summary>
         /// Kill的Map执行次数
         /// </summary>
-        [JsonProperty("KilledMapAttempts")]
+        [Newtonsoft.Json.JsonProperty("KilledMapAttempts")]
         public long? KilledMapAttempts{ get; set; }
 
         /// <summary>
         /// 成功的Map执行次数
         /// </summary>
-        [JsonProperty("SuccessfulMapAttempts")]
+        [Newtonsoft.Json.JsonProperty("SuccessfulMapAttempts")]
         public long? SuccessfulMapAttempts{ get; set; }
 
         /// <summary>
         /// GC毫秒
         /// </summary>
-        [JsonProperty("GcTimeMillis")]
+        [Newtonsoft.Json.JsonProperty("GcTimeMillis")]
         public long? GcTimeMillis{ get; set; }
 
         /// <summary>
         /// Map使用的VCore毫秒
         /// </summary>
-        [JsonProperty("VCoreMillisMaps")]
+        [Newtonsoft.Json.JsonProperty("VCoreMillisMaps")]
         public long? VCoreMillisMaps{ get; set; }
 
         /// <summary>
         /// Map使用的内存毫秒
         /// </summary>
-        [JsonProperty("MbMillisMaps")]
+        [Newtonsoft.Json.JsonProperty("MbMillisMaps")]
         public long? MbMillisMaps{ get; set; }
 
         /// <summary>
         /// Reduce使用的VCore毫秒
         /// </summary>
-        [JsonProperty("VCoreMillisReduces")]
+        [Newtonsoft.Json.JsonProperty("VCoreMillisReduces")]
         public long? VCoreMillisReduces{ get; set; }
 
         /// <summary>
         /// Reduce使用的内存毫秒
         /// </summary>
-        [JsonProperty("MbMillisReduces")]
+        [Newtonsoft.Json.JsonProperty("MbMillisReduces")]
         public long? MbMillisReduces{ get; set; }
 
         /// <summary>
         /// 启动Map的总数
         /// </summary>
-        [JsonProperty("TotalLaunchedMaps")]
+        [Newtonsoft.Json.JsonProperty("TotalLaunchedMaps")]
         public long? TotalLaunchedMaps{ get; set; }
 
         /// <summary>
         /// 启动Reduce的总数
         /// </summary>
-        [JsonProperty("TotalLaunchedReduces")]
+        [Newtonsoft.Json.JsonProperty("TotalLaunchedReduces")]
         public long? TotalLaunchedReduces{ get; set; }
 
         /// <summary>
         /// Map输入记录数
         /// </summary>
-        [JsonProperty("MapInputRecords")]
+        [Newtonsoft.Json.JsonProperty("MapInputRecords")]
         public long? MapInputRecords{ get; set; }
 
         /// <summary>
         /// Map输出记录数
         /// </summary>
-        [JsonProperty("MapOutputRecords")]
+        [Newtonsoft.Json.JsonProperty("MapOutputRecords")]
         public long? MapOutputRecords{ get; set; }
 
         /// <summary>
         /// Reduce输入记录数
         /// </summary>
-        [JsonProperty("ReduceInputRecords")]
+        [Newtonsoft.Json.JsonProperty("ReduceInputRecords")]
         public long? ReduceInputRecords{ get; set; }
 
         /// <summary>
         /// Reduce输出记录数
         /// </summary>
-        [JsonProperty("ReduceOutputRecords")]
+        [Newtonsoft.Json.JsonProperty("ReduceOutputRecords")]
         public long? ReduceOutputRecords{ get; set; }
 
         /// <summary>
         /// HDFS写入字节数
         /// </summary>
-        [JsonProperty("HDFSBytesWritten")]
+        [Newtonsoft.Json.JsonProperty("HDFSBytesWritten")]
         public long? HDFSBytesWritten{ get; set; }
 
         /// <summary>
         /// HDFS读取字节数
         /// </summary>
-        [JsonProperty("HDFSBytesRead")]
+        [Newtonsoft.Json.JsonProperty("HDFSBytesRead")]
         public long? HDFSBytesRead{ get; set; }
 
 

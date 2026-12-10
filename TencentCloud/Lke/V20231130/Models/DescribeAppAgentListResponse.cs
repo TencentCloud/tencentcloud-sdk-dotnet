@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppAgentListResponse : AbstractModel
+    public class DescribeAppAgentListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 入口启动AgentID
         /// </summary>
-        [JsonProperty("StaringAgentId")]
+        [Newtonsoft.Json.JsonProperty("StaringAgentId")]
         public string StaringAgentId{ get; set; }
 
         /// <summary>
         /// 应用Agent信息列表
         /// </summary>
-        [JsonProperty("Agents")]
+        [Newtonsoft.Json.JsonProperty("Agents")]
         public Agent[] Agents{ get; set; }
 
         /// <summary>
         /// Agent转交高级设置
         /// </summary>
-        [JsonProperty("HandoffAdvancedSetting")]
+        [Newtonsoft.Json.JsonProperty("HandoffAdvancedSetting")]
         public AgentHandoffAdvancedSetting HandoffAdvancedSetting{ get; set; }
 
         /// <summary>
         /// Agent数量上限
         /// </summary>
-        [JsonProperty("MaxAgentCount")]
+        [Newtonsoft.Json.JsonProperty("MaxAgentCount")]
         public long? MaxAgentCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

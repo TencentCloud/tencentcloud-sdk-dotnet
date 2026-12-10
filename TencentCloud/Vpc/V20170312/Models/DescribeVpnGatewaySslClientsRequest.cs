@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpnGatewaySslClientsRequest : AbstractModel
+    public class DescribeVpnGatewaySslClientsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤条件，参数不支持同时指定SslVpnClientIds和Filters。<li>vpc-id - String - （过滤条件）VPC实例ID形如：vpc-f49l6u0z。</li><li>vpn-gateway-id - String - （过滤条件）VPN实例ID形如：vpngw-5aluhh9t。</li><li>ssl-vpn-server-id - String - （过滤条件）SSL-VPN-SERVER实例ID形如：vpns-1j2w6xpx。</li><li>ssl-vpn-client-id - String - （过滤条件）SSL-VPN-CLIENT实例ID形如：vpnc-3rlxp4nd。</li><li>ssl-vpn-client-name - String - （过滤条件）SSL-VPN-CLIENT实例名称。</li><li>ssl-vpn-client-inner-ip - String - （过滤条件）SSL-VPN-CLIENT私网IP。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认值0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 请求对象个数，默认值20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// SSL-VPN-CLIENT实例ID。形如：	
         /// vpns-1jww3xpx。每次请求的实例的上限为100。参数不支持同时指定SslVpnClientIds和Filters。
         /// </summary>
-        [JsonProperty("SslVpnClientIds")]
+        [Newtonsoft.Json.JsonProperty("SslVpnClientIds")]
         public string[] SslVpnClientIds{ get; set; }
 
         /// <summary>
         /// VPN门户网站使用。默认是False。
         /// </summary>
-        [JsonProperty("IsVpnPortal")]
+        [Newtonsoft.Json.JsonProperty("IsVpnPortal")]
         public bool? IsVpnPortal{ get; set; }
 
 

@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAuditSessionInfo : AbstractModel
+    public class DspmAuditSessionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>审计日志数</p>
         /// </summary>
-        [JsonProperty("SqlCount")]
+        [Newtonsoft.Json.JsonProperty("SqlCount")]
         public long? SqlCount{ get; set; }
 
         /// <summary>
         /// <p>登出时间</p>
         /// </summary>
-        [JsonProperty("LogoutTime")]
+        [Newtonsoft.Json.JsonProperty("LogoutTime")]
         public long? LogoutTime{ get; set; }
 
         /// <summary>
         /// <p>客户端 IP</p>
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// <p>客户端端口</p>
         /// </summary>
-        [JsonProperty("ClientPort")]
+        [Newtonsoft.Json.JsonProperty("ClientPort")]
         public long? ClientPort{ get; set; }
 
         /// <summary>
         /// <p>数据库 IP</p>
         /// </summary>
-        [JsonProperty("DbIp")]
+        [Newtonsoft.Json.JsonProperty("DbIp")]
         public string DbIp{ get; set; }
 
         /// <summary>
         /// <p>数据库名称</p>
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// <p>数据库端口</p>
         /// </summary>
-        [JsonProperty("DbPort")]
+        [Newtonsoft.Json.JsonProperty("DbPort")]
         public long? DbPort{ get; set; }
 
         /// <summary>
         /// <p>数据库用户</p>
         /// </summary>
-        [JsonProperty("DbUser")]
+        [Newtonsoft.Json.JsonProperty("DbUser")]
         public string DbUser{ get; set; }
 
         /// <summary>
         /// <p>审计单元 ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public long? InstanceId{ get; set; }
 
         /// <summary>
         /// <p>操作时间(时间)</p>
         /// </summary>
-        [JsonProperty("OpTime")]
+        [Newtonsoft.Json.JsonProperty("OpTime")]
         public long? OpTime{ get; set; }
 
         /// <summary>
         /// <p>返回码</p>
         /// </summary>
-        [JsonProperty("RetNo")]
+        [Newtonsoft.Json.JsonProperty("RetNo")]
         public long? RetNo{ get; set; }
 
         /// <summary>
         /// <p>会话Id</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>登录时间</p>
         /// </summary>
-        [JsonProperty("LoginTime")]
+        [Newtonsoft.Json.JsonProperty("LoginTime")]
         public long? LoginTime{ get; set; }
 
         /// <summary>
         /// <p>数据资产名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>数据资产名称</p>
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// <p>流量来源</p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// <p>流量来源英文</p>
         /// </summary>
-        [JsonProperty("SourceTypeEn")]
+        [Newtonsoft.Json.JsonProperty("SourceTypeEn")]
         public string SourceTypeEn{ get; set; }
 
         /// <summary>
         /// <p>资产所属账号app id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>流量来源</p>
         /// </summary>
-        [JsonProperty("SourceTypeEnDisplayName")]
+        [Newtonsoft.Json.JsonProperty("SourceTypeEnDisplayName")]
         public string SourceTypeEnDisplayName{ get; set; }
 
         /// <summary>
         /// <p>昵称</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>用户ID</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>数据库类型</p><p>枚举值：</p><ul><li>MongoDB： mongodb</li></ul>
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// <p>资产类型</p><p>枚举值：</p><ul><li>cdb： mysql</li><li>mongodb： mongodb</li></ul>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetRolePermissionBoundaryRequest : AbstractModel
+    public class GetRolePermissionBoundaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色ID
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public string RoleId{ get; set; }
 
 

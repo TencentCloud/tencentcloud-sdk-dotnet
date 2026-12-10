@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskTransTextResultOutput : AbstractModel
+    public class AiRecognitionTaskTransTextResultOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>翻译片段列表。</p>
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public AiRecognitionTaskTransTextSegmentItem[] SegmentSet{ get; set; }
 
         /// <summary>
         /// <p>字幕文件地址。</p>
         /// </summary>
-        [JsonProperty("SubtitlePath")]
+        [Newtonsoft.Json.JsonProperty("SubtitlePath")]
         public string SubtitlePath{ get; set; }
 
 

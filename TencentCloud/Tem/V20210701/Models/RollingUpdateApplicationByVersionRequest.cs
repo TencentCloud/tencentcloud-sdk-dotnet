@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollingUpdateApplicationByVersionRequest : AbstractModel
+    public class RollingUpdateApplicationByVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 更新版本，IMAGE 部署为 tag 值；JAR/WAR 部署 为 Version
         /// </summary>
-        [JsonProperty("DeployVersion")]
+        [Newtonsoft.Json.JsonProperty("DeployVersion")]
         public string DeployVersion{ get; set; }
 
         /// <summary>
         /// JAR/WAR 包名，仅 JAR/WAR 部署时必填
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 请求来源平台，含 IntelliJ，Coding
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// 部署策略，AUTO 为全自动；BETA 为小批量验证后自动；MANUAL 为全手动；
         /// </summary>
-        [JsonProperty("DeployStrategyType")]
+        [Newtonsoft.Json.JsonProperty("DeployStrategyType")]
         public string DeployStrategyType{ get; set; }
 
         /// <summary>
         /// 发布批次数
         /// </summary>
-        [JsonProperty("TotalBatchCount")]
+        [Newtonsoft.Json.JsonProperty("TotalBatchCount")]
         public long? TotalBatchCount{ get; set; }
 
         /// <summary>
         /// 批次间隔时间
         /// </summary>
-        [JsonProperty("BatchInterval")]
+        [Newtonsoft.Json.JsonProperty("BatchInterval")]
         public long? BatchInterval{ get; set; }
 
         /// <summary>
         /// 小批量验证批次的实例数
         /// </summary>
-        [JsonProperty("BetaBatchNum")]
+        [Newtonsoft.Json.JsonProperty("BetaBatchNum")]
         public long? BetaBatchNum{ get; set; }
 
         /// <summary>
         /// 发布过程中保障的最小可用实例数
         /// </summary>
-        [JsonProperty("MinAvailable")]
+        [Newtonsoft.Json.JsonProperty("MinAvailable")]
         public long? MinAvailable{ get; set; }
 
         /// <summary>
         /// 是否强制发布
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
 

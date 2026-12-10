@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallInfo : AbstractModel
+    public class CallInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 服务调用地址
         /// </summary>
-        [JsonProperty("PublicEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicEndpoint")]
         public string PublicEndpoint{ get; set; }
 
         /// <summary>
         /// 服务调用的API_KEY
         /// </summary>
-        [JsonProperty("ApiKey")]
+        [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
 
         /// <summary>
         /// 内网调用地址
         /// </summary>
-        [JsonProperty("VpcEndpoint")]
+        [Newtonsoft.Json.JsonProperty("VpcEndpoint")]
         public string VpcEndpoint{ get; set; }
 
 

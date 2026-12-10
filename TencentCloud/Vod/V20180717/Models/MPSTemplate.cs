@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSTemplate : AbstractModel
+    public class MPSTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MPS 模板的类型。取值：
         /// <li>Transcode: 转码模板。</li>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// MPS 任务模板详情内容。
         /// </summary>
-        [JsonProperty("MPSTemplateInfo")]
+        [Newtonsoft.Json.JsonProperty("MPSTemplateInfo")]
         public string MPSTemplateInfo{ get; set; }
 
 

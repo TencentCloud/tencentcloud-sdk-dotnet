@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchedulableLimit : AbstractModel
+    public class SchedulableLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>四层计费项，与 ResourceQuota[].ResourceSpec.BillingItem 同值</p>
         /// </summary>
-        [JsonProperty("BillingItem")]
+        [Newtonsoft.Json.JsonProperty("BillingItem")]
         public string BillingItem{ get; set; }
 
         /// <summary>
         /// <p>该计费项下单 worker/executor 可申请的最大可调度资源量，单位随计费项资源类型：CPU 计费项为 CU 数，GPU 计费项为 GU（卡）数</p>
         /// </summary>
-        [JsonProperty("MaxSchedulableUnits")]
+        [Newtonsoft.Json.JsonProperty("MaxSchedulableUnits")]
         public long? MaxSchedulableUnits{ get; set; }
 
 

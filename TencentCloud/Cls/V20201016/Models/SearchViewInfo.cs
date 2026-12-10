@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchViewInfo : AbstractModel
+    public class SearchViewInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>视图ID</p>
         /// </summary>
-        [JsonProperty("ViewId")]
+        [Newtonsoft.Json.JsonProperty("ViewId")]
         public string ViewId{ get; set; }
 
         /// <summary>
         /// <p>视图名称</p>
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// <p>视图类型</p><p>枚举值：</p><ul><li>log： 日志主题</li><li>metric： 指标主题</li></ul>
         /// </summary>
-        [JsonProperty("ViewType")]
+        [Newtonsoft.Json.JsonProperty("ViewType")]
         public string ViewType{ get; set; }
 
         /// <summary>
         /// <p>日志集id</p><p>视图所属日志集</p>
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// <p>日志集所属地域</p><p>参数格式：ap-guangzhou</p>
         /// </summary>
-        [JsonProperty("LogsetRegion")]
+        [Newtonsoft.Json.JsonProperty("LogsetRegion")]
         public string LogsetRegion{ get; set; }
 
         /// <summary>
         /// <p>视图日志主题信息</p>
         /// </summary>
-        [JsonProperty("Topics")]
+        [Newtonsoft.Json.JsonProperty("Topics")]
         public ViewSearchTopic[] Topics{ get; set; }
 
         /// <summary>
         /// <p>视图描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p><p>单位：秒级别时间戳</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p><p>单位：秒级别时间戳</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
 

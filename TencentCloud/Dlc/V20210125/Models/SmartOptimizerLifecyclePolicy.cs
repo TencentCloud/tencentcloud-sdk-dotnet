@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartOptimizerLifecyclePolicy : AbstractModel
+    public class SmartOptimizerLifecyclePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生命周期启用
         /// </summary>
-        [JsonProperty("LifecycleEnable")]
+        [Newtonsoft.Json.JsonProperty("LifecycleEnable")]
         public string LifecycleEnable{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("Expiration")]
+        [Newtonsoft.Json.JsonProperty("Expiration")]
         public long? Expiration{ get; set; }
 
         /// <summary>
         /// 是否删表，该字段废弃已使用，用TableExpiration策略替代
         /// </summary>
-        [JsonProperty("DropTable")]
+        [Newtonsoft.Json.JsonProperty("DropTable")]
         [System.Obsolete]
         public bool? DropTable{ get; set; }
 
         /// <summary>
         /// 过期字段
         /// </summary>
-        [JsonProperty("ExpiredField")]
+        [Newtonsoft.Json.JsonProperty("ExpiredField")]
         public string ExpiredField{ get; set; }
 
         /// <summary>
         /// 过期字段格式
         /// </summary>
-        [JsonProperty("ExpiredFieldFormat")]
+        [Newtonsoft.Json.JsonProperty("ExpiredFieldFormat")]
         public string ExpiredFieldFormat{ get; set; }
 
 

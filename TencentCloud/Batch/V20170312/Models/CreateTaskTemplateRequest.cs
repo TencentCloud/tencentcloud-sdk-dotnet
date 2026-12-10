@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTaskTemplateRequest : AbstractModel
+    public class CreateTaskTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务模板名称，最大长度限制60个字符。
         /// </summary>
-        [JsonProperty("TaskTemplateName")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateName")]
         public string TaskTemplateName{ get; set; }
 
         /// <summary>
         /// 任务模板内容，参数要求与任务一致
         /// </summary>
-        [JsonProperty("TaskTemplateInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateInfo")]
         public Task TaskTemplateInfo{ get; set; }
 
         /// <summary>
         /// 任务模板描述，最大长度限制200个字符。
         /// </summary>
-        [JsonProperty("TaskTemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateDescription")]
         public string TaskTemplateDescription{ get; set; }
 
         /// <summary>
         /// 标签列表。通过指定该参数可以支持绑定标签到任务模板。每个任务模板最多绑定10个标签。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageTransformConfig : AbstractModel
+    public class ImageTransformConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片缩放配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageResize")]
+        [Newtonsoft.Json.JsonProperty("ImageResize")]
         public ImageResizeConfig ImageResize{ get; set; }
 
 

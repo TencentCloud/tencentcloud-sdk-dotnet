@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAgentAppMcpServersRequest : AbstractModel
+    public class DeleteAgentAppMcpServersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// mcp server id数组
         /// </summary>
-        [JsonProperty("McpServerIDs")]
+        [Newtonsoft.Json.JsonProperty("McpServerIDs")]
         public string[] McpServerIDs{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWorkspacesAttributeRequest : AbstractModel
+    public class ModifyWorkspacesAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间列表
         /// </summary>
-        [JsonProperty("SpaceIds")]
+        [Newtonsoft.Json.JsonProperty("SpaceIds")]
         public string[] SpaceIds{ get; set; }
 
         /// <summary>
         /// 修改后的工作空间名称。可任意命名，但不得超过60个字符。
         /// </summary>
-        [JsonProperty("SpaceName")]
+        [Newtonsoft.Json.JsonProperty("SpaceName")]
         public string SpaceName{ get; set; }
 
 

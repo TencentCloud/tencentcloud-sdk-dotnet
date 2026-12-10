@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocToVideoBackgroundInfo : AbstractModel
+    public class DocToVideoBackgroundInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用于生成视频的背景图片 URL。</p>
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
 

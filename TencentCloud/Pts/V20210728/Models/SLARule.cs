@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SLARule : AbstractModel
+    public class SLARule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 压测指标
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 压测指标聚合方法
         /// </summary>
-        [JsonProperty("Aggregation")]
+        [Newtonsoft.Json.JsonProperty("Aggregation")]
         public string Aggregation{ get; set; }
 
         /// <summary>
         /// 压测指标条件判断符号
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public string Condition{ get; set; }
 
         /// <summary>
         /// 阈值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
         /// <summary>
         /// 标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelFilter")]
+        [Newtonsoft.Json.JsonProperty("LabelFilter")]
         public SLALabel[] LabelFilter{ get; set; }
 
         /// <summary>
         /// 是否停止压测任务
         /// </summary>
-        [JsonProperty("AbortFlag")]
+        [Newtonsoft.Json.JsonProperty("AbortFlag")]
         public bool? AbortFlag{ get; set; }
 
         /// <summary>
         /// 持续时长
         /// </summary>
-        [JsonProperty("For")]
+        [Newtonsoft.Json.JsonProperty("For")]
         public string For{ get; set; }
 
 

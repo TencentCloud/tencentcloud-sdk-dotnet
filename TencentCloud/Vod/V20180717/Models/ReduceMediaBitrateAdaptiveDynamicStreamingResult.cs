@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReduceMediaBitrateAdaptiveDynamicStreamingResult : AbstractModel
+    public class ReduceMediaBitrateAdaptiveDynamicStreamingResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务状态，有 PROCESSING，SUCCESS 和 FAIL 三种。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 错误码，空字符串表示成功，其他值表示失败，取值请参考 [视频处理类错误码](https://cloud.tencent.com/document/product/266/50368#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81) 列表。
         /// </summary>
-        [JsonProperty("ErrCodeExt")]
+        [Newtonsoft.Json.JsonProperty("ErrCodeExt")]
         public string ErrCodeExt{ get; set; }
 
         /// <summary>
         /// 错误信息。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 对视频转自适应码流任务的输入。
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public AdaptiveDynamicStreamingTaskInput Input{ get; set; }
 
         /// <summary>
         /// 对视频转自适应码流任务的输出。
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public AdaptiveDynamicStreamingInfoItem Output{ get; set; }
 
 

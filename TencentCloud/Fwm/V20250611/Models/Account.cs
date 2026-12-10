@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Account : AbstractModel
+    public class Account : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 租户appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 租户uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 剩余可用额度
         /// </summary>
-        [JsonProperty("RemainQuota")]
+        [Newtonsoft.Json.JsonProperty("RemainQuota")]
         public long? RemainQuota{ get; set; }
 
         /// <summary>
         /// 租户名称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 下发规则数
         /// </summary>
-        [JsonProperty("DispatchRuleNum")]
+        [Newtonsoft.Json.JsonProperty("DispatchRuleNum")]
         public long? DispatchRuleNum{ get; set; }
 
         /// <summary>
         /// 产品已有规则数
         /// </summary>
-        [JsonProperty("OriginRuleNum")]
+        [Newtonsoft.Json.JsonProperty("OriginRuleNum")]
         public long? OriginRuleNum{ get; set; }
 
         /// <summary>
         /// 总额度
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public long? TotalQuota{ get; set; }
 
         /// <summary>
         /// 成员Id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
 

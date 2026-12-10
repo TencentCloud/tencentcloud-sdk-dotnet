@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cmq.V20190304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransactionPolicy : AbstractModel
+    public class TransactionPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最大查询次数。
         /// </summary>
-        [JsonProperty("MaxQueryCount")]
+        [Newtonsoft.Json.JsonProperty("MaxQueryCount")]
         public ulong? MaxQueryCount{ get; set; }
 
         /// <summary>
         /// 第一次回查时间。
         /// </summary>
-        [JsonProperty("FirstQueryInterval")]
+        [Newtonsoft.Json.JsonProperty("FirstQueryInterval")]
         public ulong? FirstQueryInterval{ get; set; }
 
 

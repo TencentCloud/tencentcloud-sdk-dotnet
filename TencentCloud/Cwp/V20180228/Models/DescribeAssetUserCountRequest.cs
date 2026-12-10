@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetUserCountRequest : AbstractModel
+    public class DescribeAssetUserCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 搜索条件：搜索名称中包含name的所有账号列表
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

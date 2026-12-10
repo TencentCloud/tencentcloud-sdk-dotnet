@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWorkflowTaskRunRequest : AbstractModel
+    public class GetWorkflowTaskRunRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID，可通过 ListWorkspaces 获取。必填</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>任务运行ID，可通过 ListWorkflowTaskRuns 获取。必填</p>
         /// </summary>
-        [JsonProperty("WorkflowTaskRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowTaskRunId")]
         public string WorkflowTaskRunId{ get; set; }
 
         /// <summary>
         /// <p>内嵌工作流任务运行列表选项（仅限 FOR_EACH 任务使用）。非必填</p>
         /// </summary>
-        [JsonProperty("InnerWorkflowTaskRunListOption")]
+        [Newtonsoft.Json.JsonProperty("InnerWorkflowTaskRunListOption")]
         public InnerWorkflowTaskRunListOption InnerWorkflowTaskRunListOption{ get; set; }
 
 

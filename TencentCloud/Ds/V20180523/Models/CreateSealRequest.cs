@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ds.V20180523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSealRequest : AbstractModel
+    public class CreateSealRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名SealMng
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 操作名CreateSeal
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 帐号ID
         /// </summary>
-        [JsonProperty("AccountResId")]
+        [Newtonsoft.Json.JsonProperty("AccountResId")]
         public string AccountResId{ get; set; }
 
         /// <summary>
         /// 签章链接，图片必须为png格式
         /// </summary>
-        [JsonProperty("ImgUrl")]
+        [Newtonsoft.Json.JsonProperty("ImgUrl")]
         public string ImgUrl{ get; set; }
 
         /// <summary>
         /// 图片数据，base64编码
         /// </summary>
-        [JsonProperty("ImgData")]
+        [Newtonsoft.Json.JsonProperty("ImgData")]
         public string ImgData{ get; set; }
 
 

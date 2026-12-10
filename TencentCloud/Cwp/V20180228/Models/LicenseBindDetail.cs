@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseBindDetail : AbstractModel
+    public class LicenseBindDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器别名
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 机器公网IP
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// 机器内网IP
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// 云服务器UUID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 主机安全客户端UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 标签信息
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// 主机安全客户端状态,OFFLINE 离线,ONLINE 在线,UNINSTALL 未安装
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// 是否允许解绑,false 不允许解绑
         /// </summary>
-        [JsonProperty("IsUnBind")]
+        [Newtonsoft.Json.JsonProperty("IsUnBind")]
         public bool? IsUnBind{ get; set; }
 
         /// <summary>
         /// 是否允许换绑,false 不允许换绑
         /// </summary>
-        [JsonProperty("IsSwitchBind")]
+        [Newtonsoft.Json.JsonProperty("IsSwitchBind")]
         public bool? IsSwitchBind{ get; set; }
 
         /// <summary>
         /// 主机额外信息
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
@@ -89,7 +87,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li> STOPPED 已关机</li>
         /// <li> EXPIRED 待回收</li>
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
@@ -97,7 +95,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>OFFLINE 防护中</li>
         /// <li>UNINSTALLED 未安装客户端</li>
         /// </summary>
-        [JsonProperty("AgentState")]
+        [Newtonsoft.Json.JsonProperty("AgentState")]
         public string AgentState{ get; set; }
 
 

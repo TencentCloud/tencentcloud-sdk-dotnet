@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDBCustomNodesDisasterRecoverGroupRequest : AbstractModel
+    public class DeleteDBCustomNodesDisasterRecoverGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>节点ID</p><p>入参限制：单次数量上限为100</p>
         /// </summary>
-        [JsonProperty("NodeIds")]
+        [Newtonsoft.Json.JsonProperty("NodeIds")]
         public string[] NodeIds{ get; set; }
 
         /// <summary>
         /// <p>置放群组ID</p><p>入参限制：只支持传一个ID</p>
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupIds")]
         public string[] DisasterRecoverGroupIds{ get; set; }
 
 

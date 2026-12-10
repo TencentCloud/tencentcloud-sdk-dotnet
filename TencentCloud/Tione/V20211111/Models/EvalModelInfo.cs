@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvalModelInfo : AbstractModel
+    public class EvalModelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模型版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 模型部署使用的卡型
         /// </summary>
-        [JsonProperty("GPUType")]
+        [Newtonsoft.Json.JsonProperty("GPUType")]
         public string GPUType{ get; set; }
 
         /// <summary>
         /// 模型描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建响应和查询响应返回；单独修改模型时必填
         /// </summary>
-        [JsonProperty("ModelInfoId")]
+        [Newtonsoft.Json.JsonProperty("ModelInfoId")]
         public string ModelInfoId{ get; set; }
 
         /// <summary>
         /// 查询响应返回；单独修改模型时用于校验所属供应商
         /// </summary>
-        [JsonProperty("SupplierId")]
+        [Newtonsoft.Json.JsonProperty("SupplierId")]
         public string SupplierId{ get; set; }
 
         /// <summary>
         /// 创建者
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public UserBriefInfo Creator{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

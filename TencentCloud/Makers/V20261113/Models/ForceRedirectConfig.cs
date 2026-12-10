@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForceRedirectConfig : AbstractModel
+    public class ForceRedirectConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>on 或 off</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>301、302、307、308</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RedirectStatusCode")]
+        [Newtonsoft.Json.JsonProperty("RedirectStatusCode")]
         public long? RedirectStatusCode{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TcrNamespaceInfo : AbstractModel
+    public class TcrNamespaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 访问级别
         /// </summary>
-        [JsonProperty("Public")]
+        [Newtonsoft.Json.JsonProperty("Public")]
         public bool? Public{ get; set; }
 
         /// <summary>
         /// 命名空间的Id
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public long? NamespaceId{ get; set; }
 
         /// <summary>
         /// 实例云标签
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification TagSpecification{ get; set; }
 
         /// <summary>
         /// 命名空间元数据
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public KeyValueString[] Metadata{ get; set; }
 
         /// <summary>
         /// 漏洞白名单列表
         /// </summary>
-        [JsonProperty("CVEWhitelistItems")]
+        [Newtonsoft.Json.JsonProperty("CVEWhitelistItems")]
         public CVEWhitelistItem[] CVEWhitelistItems{ get; set; }
 
         /// <summary>
         /// 扫描级别，true为自动，false为手动
         /// </summary>
-        [JsonProperty("AutoScan")]
+        [Newtonsoft.Json.JsonProperty("AutoScan")]
         public bool? AutoScan{ get; set; }
 
         /// <summary>
         /// 安全阻断级别，true为开启，false为关闭
         /// </summary>
-        [JsonProperty("PreventVUL")]
+        [Newtonsoft.Json.JsonProperty("PreventVUL")]
         public bool? PreventVUL{ get; set; }
 
         /// <summary>
         /// 阻断漏洞等级，目前仅支持low、medium、high, 为""时表示没有设置
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
 

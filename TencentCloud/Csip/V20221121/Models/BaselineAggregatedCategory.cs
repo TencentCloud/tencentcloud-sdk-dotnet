@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineAggregatedCategory : AbstractModel
+    public class BaselineAggregatedCategory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>基线子分类基础信息（含分类 ID、名称、描述）。</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public BaselineCategory Category{ get; set; }
 
         /// <summary>
         /// <p>该子分类下未通过检测项按风险等级的分布统计。</p>
         /// </summary>
-        [JsonProperty("NotPassItemRiskLevelStatistic")]
+        [Newtonsoft.Json.JsonProperty("NotPassItemRiskLevelStatistic")]
         public BaselineRiskLevelStatistic[] NotPassItemRiskLevelStatistic{ get; set; }
 
         /// <summary>
         /// <p>该子分类下结果为 PASS 的检测项数量。</p>
         /// </summary>
-        [JsonProperty("PassItemCount")]
+        [Newtonsoft.Json.JsonProperty("PassItemCount")]
         public ulong? PassItemCount{ get; set; }
 
         /// <summary>
         /// <p>该子分类下结果为 NOT_PASS 的检测项数量。</p>
         /// </summary>
-        [JsonProperty("NotPassItemCount")]
+        [Newtonsoft.Json.JsonProperty("NotPassItemCount")]
         public ulong? NotPassItemCount{ get; set; }
 
         /// <summary>
         /// <p>该子分类下检测项通过率，单位为百分比（0~100），保留两位小数。</p>
         /// </summary>
-        [JsonProperty("PassRate")]
+        [Newtonsoft.Json.JsonProperty("PassRate")]
         public float? PassRate{ get; set; }
 
         /// <summary>
         /// <p>该基线类别是否被扫描过</p>
         /// </summary>
-        [JsonProperty("Scanned")]
+        [Newtonsoft.Json.JsonProperty("Scanned")]
         public bool? Scanned{ get; set; }
 
 

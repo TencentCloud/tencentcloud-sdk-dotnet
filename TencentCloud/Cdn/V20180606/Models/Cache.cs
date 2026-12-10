@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cache : AbstractModel
+    public class Cache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基础缓存过期时间配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SimpleCache")]
+        [Newtonsoft.Json.JsonProperty("SimpleCache")]
         public SimpleCache SimpleCache{ get; set; }
 
         /// <summary>
         /// 高级缓存过期时间配置（已弃用）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdvancedCache")]
+        [Newtonsoft.Json.JsonProperty("AdvancedCache")]
         public AdvancedCache AdvancedCache{ get; set; }
 
         /// <summary>
         /// 高级路径缓存配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleCache")]
+        [Newtonsoft.Json.JsonProperty("RuleCache")]
         public RuleCache[] RuleCache{ get; set; }
 
 

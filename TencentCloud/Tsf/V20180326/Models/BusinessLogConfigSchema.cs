@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BusinessLogConfigSchema : AbstractModel
+    public class BusinessLogConfigSchema : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解析规则类型。可选值 0（SPRING_BOOT：默认Spring Boot格式），1（NONE：无解析规则），4（NGINX_ACCESS：nginx access日志），5（CUSTOM_LOGBACK：自定义Logback），6（CUSTOM_LOG4J：自定义Log4J），7（CUSTOM_LOG4J2：自定义Log4J2），8（TEXT：单行/多行文本），9（ENVOY_MSGW_ACCESS：envoy access日志）。
         /// </summary>
-        [JsonProperty("SchemaType")]
+        [Newtonsoft.Json.JsonProperty("SchemaType")]
         public long? SchemaType{ get; set; }
 
         /// <summary>
         /// 解析规则内容
         /// </summary>
-        [JsonProperty("SchemaContent")]
+        [Newtonsoft.Json.JsonProperty("SchemaContent")]
         public string SchemaContent{ get; set; }
 
         /// <summary>
         /// 解析规则时间格式
         /// </summary>
-        [JsonProperty("SchemaDateFormat")]
+        [Newtonsoft.Json.JsonProperty("SchemaDateFormat")]
         public string SchemaDateFormat{ get; set; }
 
         /// <summary>
         /// 解析规则对应的多行匹配规则
         /// </summary>
-        [JsonProperty("SchemaMultilinePattern")]
+        [Newtonsoft.Json.JsonProperty("SchemaMultilinePattern")]
         public string SchemaMultilinePattern{ get; set; }
 
         /// <summary>
         /// 解析规则创建时间，格式为yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("SchemaCreateTime")]
+        [Newtonsoft.Json.JsonProperty("SchemaCreateTime")]
         public string SchemaCreateTime{ get; set; }
 
         /// <summary>
         /// 用户填写的解析规则
         /// </summary>
-        [JsonProperty("SchemaPatternLayout")]
+        [Newtonsoft.Json.JsonProperty("SchemaPatternLayout")]
         public string SchemaPatternLayout{ get; set; }
 
 

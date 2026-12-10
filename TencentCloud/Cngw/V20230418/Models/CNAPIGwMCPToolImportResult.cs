@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CNAPIGwMCPToolImportResult : AbstractModel
+    public class CNAPIGwMCPToolImportResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>导入失败的原因信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailedMessage")]
+        [Newtonsoft.Json.JsonProperty("FailedMessage")]
         public string FailedMessage{ get; set; }
 
         /// <summary>
         /// <p>请求方法</p>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// <p>MCP Tool 名字</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>MCP Tool的请求路径</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>导入结果</p><p>枚举值：</p><ul><li>Waiting： 等待导入</li><li>Success： 导入成功</li><li>Failed： 导入失败</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>虚拟MCP Server的Tool的完整后端地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpstreamUrl")]
+        [Newtonsoft.Json.JsonProperty("UpstreamUrl")]
         public string UpstreamUrl{ get; set; }
 
 

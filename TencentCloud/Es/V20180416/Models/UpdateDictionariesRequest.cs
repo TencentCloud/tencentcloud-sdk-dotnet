@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDictionariesRequest : AbstractModel
+    public class UpdateDictionariesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 安装时填IK分词主词典COS地址，删除时填词典名如test.dic
         /// </summary>
-        [JsonProperty("IkMainDicts")]
+        [Newtonsoft.Json.JsonProperty("IkMainDicts")]
         public string[] IkMainDicts{ get; set; }
 
         /// <summary>
         /// 安装时填IK分词停用词词典COS地址，删除时填词典名如test.dic
         /// </summary>
-        [JsonProperty("IkStopwords")]
+        [Newtonsoft.Json.JsonProperty("IkStopwords")]
         public string[] IkStopwords{ get; set; }
 
         /// <summary>
         /// 安装时填同义词词典COS地址，删除时填词典名如test.dic
         /// </summary>
-        [JsonProperty("Synonym")]
+        [Newtonsoft.Json.JsonProperty("Synonym")]
         public string[] Synonym{ get; set; }
 
         /// <summary>
         /// 安装时填QQ分词词典COS地址，删除时填词典名如test.dic
         /// </summary>
-        [JsonProperty("QQDict")]
+        [Newtonsoft.Json.JsonProperty("QQDict")]
         public string[] QQDict{ get; set; }
 
         /// <summary>
         /// 0：安装；1：删除。默认值0
         /// </summary>
-        [JsonProperty("UpdateType")]
+        [Newtonsoft.Json.JsonProperty("UpdateType")]
         public long? UpdateType{ get; set; }
 
         /// <summary>
         /// 是否强制重启集群。默认值false
         /// </summary>
-        [JsonProperty("ForceRestart")]
+        [Newtonsoft.Json.JsonProperty("ForceRestart")]
         public bool? ForceRestart{ get; set; }
 
 

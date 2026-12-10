@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTKEEdgeClusterCredentialResponse : AbstractModel
+    public class DescribeTKEEdgeClusterCredentialResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群的接入地址信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Addresses")]
+        [Newtonsoft.Json.JsonProperty("Addresses")]
         public IPAddress[] Addresses{ get; set; }
 
         /// <summary>
         /// 集群的认证信息
         /// </summary>
-        [JsonProperty("Credential")]
+        [Newtonsoft.Json.JsonProperty("Credential")]
         public ClusterCredential Credential{ get; set; }
 
         /// <summary>
         /// 集群的公网访问信息
         /// </summary>
-        [JsonProperty("PublicLB")]
+        [Newtonsoft.Json.JsonProperty("PublicLB")]
         public EdgeClusterPublicLB PublicLB{ get; set; }
 
         /// <summary>
         /// 集群的内网访问信息
         /// </summary>
-        [JsonProperty("InternalLB")]
+        [Newtonsoft.Json.JsonProperty("InternalLB")]
         public EdgeClusterInternalLB InternalLB{ get; set; }
 
         /// <summary>
         /// 集群的CoreDns部署信息
         /// </summary>
-        [JsonProperty("CoreDns")]
+        [Newtonsoft.Json.JsonProperty("CoreDns")]
         public string CoreDns{ get; set; }
 
         /// <summary>
         /// 集群的健康检查多地域部署信息
         /// </summary>
-        [JsonProperty("HealthRegion")]
+        [Newtonsoft.Json.JsonProperty("HealthRegion")]
         public string HealthRegion{ get; set; }
 
         /// <summary>
         /// 集群的健康检查部署信息
         /// </summary>
-        [JsonProperty("Health")]
+        [Newtonsoft.Json.JsonProperty("Health")]
         public string Health{ get; set; }
 
         /// <summary>
         /// 是否部署GridDaemon以支持headless service
         /// </summary>
-        [JsonProperty("GridDaemon")]
+        [Newtonsoft.Json.JsonProperty("GridDaemon")]
         public string GridDaemon{ get; set; }
 
         /// <summary>
         /// 公网访问kins集群
         /// </summary>
-        [JsonProperty("UnitCluster")]
+        [Newtonsoft.Json.JsonProperty("UnitCluster")]
         public string UnitCluster{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

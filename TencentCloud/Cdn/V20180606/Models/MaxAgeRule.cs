@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaxAgeRule : AbstractModel
+    public class MaxAgeRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// path：指定绝对路径生效
         /// index: 指定主页生效
         /// </summary>
-        [JsonProperty("MaxAgeType")]
+        [Newtonsoft.Json.JsonProperty("MaxAgeType")]
         public string MaxAgeType{ get; set; }
 
         /// <summary>
@@ -44,21 +42,21 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// index 时填充 /
         /// 注意：all规则不可删除，默认遵循源站，可修改。
         /// </summary>
-        [JsonProperty("MaxAgeContents")]
+        [Newtonsoft.Json.JsonProperty("MaxAgeContents")]
         public string[] MaxAgeContents{ get; set; }
 
         /// <summary>
         /// MaxAge 时间设置，单位秒
         /// 注意：时间为0，即不缓存。
         /// </summary>
-        [JsonProperty("MaxAgeTime")]
+        [Newtonsoft.Json.JsonProperty("MaxAgeTime")]
         public long? MaxAgeTime{ get; set; }
 
         /// <summary>
         /// 是否遵循源站，on或off，开启时忽略时间设置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FollowOrigin")]
+        [Newtonsoft.Json.JsonProperty("FollowOrigin")]
         public string FollowOrigin{ get; set; }
 
 

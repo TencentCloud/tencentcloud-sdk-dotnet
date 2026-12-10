@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeliverRule : AbstractModel
+    public class DeliverRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据投递范围。</p><p>枚举值：</p><ul><li>1： 历史+新增数据</li><li>2： 自定义时间范围</li><li>3： 仅新增</li></ul><p>本次仅支持3新增数据。后续支持： 2自定义时间范围和1历史+新增数据</p>
         /// </summary>
-        [JsonProperty("DataScope")]
+        [Newtonsoft.Json.JsonProperty("DataScope")]
         public ulong? DataScope{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OCRItem : AbstractModel
+    public class OCRItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测到的文本坐标信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextPosition")]
+        [Newtonsoft.Json.JsonProperty("TextPosition")]
         public Coordinate TextPosition{ get; set; }
 
         /// <summary>
         /// 文本命中恶意违规类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EvilType")]
+        [Newtonsoft.Json.JsonProperty("EvilType")]
         public long? EvilType{ get; set; }
 
         /// <summary>
         /// 检测到的文本信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextContent")]
+        [Newtonsoft.Json.JsonProperty("TextContent")]
         public string TextContent{ get; set; }
 
         /// <summary>
         /// 文本涉嫌违规分值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public long? Rate{ get; set; }
 
         /// <summary>
         /// 文本命中具体标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EvilLabel")]
+        [Newtonsoft.Json.JsonProperty("EvilLabel")]
         public string EvilLabel{ get; set; }
 
         /// <summary>
         /// 文本命中违规的关键词
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
 

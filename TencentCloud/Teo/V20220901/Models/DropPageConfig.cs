@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DropPageConfig : AbstractModel
+    public class DropPageConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Waf(托管规则)模块的拦截页面配置。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("WafDropPageDetail")]
+        [Newtonsoft.Json.JsonProperty("WafDropPageDetail")]
         public DropPageDetail WafDropPageDetail{ get; set; }
 
         /// <summary>
         /// 自定义页面的拦截页面配置。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("AclDropPageDetail")]
+        [Newtonsoft.Json.JsonProperty("AclDropPageDetail")]
         public DropPageDetail AclDropPageDetail{ get; set; }
 
 

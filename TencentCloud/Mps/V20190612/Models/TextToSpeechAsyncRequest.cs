@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextToSpeechAsyncRequest : AbstractModel
+    public class TextToSpeechAsyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>语音合成文本</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>音色ID</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>文本语言，不填时默认自动探测</p>
         /// </summary>
-        [JsonProperty("TextLang")]
+        [Newtonsoft.Json.JsonProperty("TextLang")]
         public string TextLang{ get; set; }
 
         /// <summary>
         /// <p>扩展参数，json字符串</p><p>synExt Object 语音合成扩展参数<br>  duration Float 合成音频时长，单位秒，示例：5.2<br>  sampleRate Integer 合成音频采样率，默认16000，支持[8000,16000,22050,32000,44100]<br>  pitch Integer 音调，默认0原音色输出，取值[-12, 12]</p><p>transExt Object 翻译扩展参数<br>  transInfo Object<br>   transDst String 目标语言，如en<br>  transRequirement String 翻译要求</p>
         /// </summary>
-        [JsonProperty("ExtParam")]
+        [Newtonsoft.Json.JsonProperty("ExtParam")]
         public string ExtParam{ get; set; }
 
 

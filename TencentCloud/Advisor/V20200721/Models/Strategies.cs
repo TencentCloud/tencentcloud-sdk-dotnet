@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Advisor.V20200721.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Strategies : AbstractModel
+    public class Strategies : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评估项ID
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
         /// 评估项名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 评估项描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 评估项对应产品ID
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 评估项对应产品名称
         /// </summary>
-        [JsonProperty("ProductDesc")]
+        [Newtonsoft.Json.JsonProperty("ProductDesc")]
         public string ProductDesc{ get; set; }
 
         /// <summary>
         /// 评估项优化建议
         /// </summary>
-        [JsonProperty("Repair")]
+        [Newtonsoft.Json.JsonProperty("Repair")]
         public string Repair{ get; set; }
 
         /// <summary>
         /// 评估项类别ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// 评估项类别名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 评估项风险列表
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public Conditions[] Conditions{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusEndpointInfo : AbstractModel
+    public class PrometheusEndpointInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Prometheus开关的状态。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrometheusEndpointStatus")]
+        [Newtonsoft.Json.JsonProperty("PrometheusEndpointStatus")]
         public string PrometheusEndpointStatus{ get; set; }
 
         /// <summary>
         /// prometheus信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcPrometheusEndpoint")]
+        [Newtonsoft.Json.JsonProperty("VpcPrometheusEndpoint")]
         public string[] VpcPrometheusEndpoint{ get; set; }
 
         /// <summary>
         /// 节点信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodePrometheusAddress")]
+        [Newtonsoft.Json.JsonProperty("NodePrometheusAddress")]
         public string[] NodePrometheusAddress{ get; set; }
 
         /// <summary>
         /// vpc信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcEndpointInfo")]
+        [Newtonsoft.Json.JsonProperty("VpcEndpointInfo")]
         public VpcEndpointInfo VpcEndpointInfo{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RelatedEvent : AbstractModel
+    public class RelatedEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件ID
         /// </summary>
-        [JsonProperty("EventID")]
+        [Newtonsoft.Json.JsonProperty("EventID")]
         public string EventID{ get; set; }
 
         /// <summary>
         /// 事件描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 与事件关联的告警数量
         /// </summary>
-        [JsonProperty("RelatedCount")]
+        [Newtonsoft.Json.JsonProperty("RelatedCount")]
         public long? RelatedCount{ get; set; }
 
 

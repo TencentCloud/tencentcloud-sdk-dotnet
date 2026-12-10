@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePublishSubscribeRequest : AbstractModel
+    public class DeletePublishSubscribeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发布订阅ID，可通过DescribePublishSubscribe接口获得
         /// </summary>
-        [JsonProperty("PublishSubscribeId")]
+        [Newtonsoft.Json.JsonProperty("PublishSubscribeId")]
         public ulong? PublishSubscribeId{ get; set; }
 
         /// <summary>
         /// 待删除的数据库的订阅发布关系集合
         /// </summary>
-        [JsonProperty("DatabaseTupleSet")]
+        [Newtonsoft.Json.JsonProperty("DatabaseTupleSet")]
         public DatabaseTuple[] DatabaseTupleSet{ get; set; }
 
 

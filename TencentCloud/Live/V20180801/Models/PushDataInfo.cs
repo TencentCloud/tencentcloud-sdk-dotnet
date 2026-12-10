@@ -17,115 +17,113 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PushDataInfo : AbstractModel
+    public class PushDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// 推流路径。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 推流客户端 IP。
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// 接流服务器 IP。
         /// </summary>
-        [JsonProperty("ServerIp")]
+        [Newtonsoft.Json.JsonProperty("ServerIp")]
         public string ServerIp{ get; set; }
 
         /// <summary>
         /// 推流视频帧率，单位: Hz。
         /// </summary>
-        [JsonProperty("VideoFps")]
+        [Newtonsoft.Json.JsonProperty("VideoFps")]
         public ulong? VideoFps{ get; set; }
 
         /// <summary>
         /// 推流视频码率，单位: bps。
         /// </summary>
-        [JsonProperty("VideoSpeed")]
+        [Newtonsoft.Json.JsonProperty("VideoSpeed")]
         public ulong? VideoSpeed{ get; set; }
 
         /// <summary>
         /// 推流音频帧率，单位: Hz。
         /// </summary>
-        [JsonProperty("AudioFps")]
+        [Newtonsoft.Json.JsonProperty("AudioFps")]
         public ulong? AudioFps{ get; set; }
 
         /// <summary>
         /// 推流音频码率，单位: bps。
         /// </summary>
-        [JsonProperty("AudioSpeed")]
+        [Newtonsoft.Json.JsonProperty("AudioSpeed")]
         public ulong? AudioSpeed{ get; set; }
 
         /// <summary>
         /// 推流域名。
         /// </summary>
-        [JsonProperty("PushDomain")]
+        [Newtonsoft.Json.JsonProperty("PushDomain")]
         public string PushDomain{ get; set; }
 
         /// <summary>
         /// 推流开始时间。
         /// </summary>
-        [JsonProperty("BeginPushTime")]
+        [Newtonsoft.Json.JsonProperty("BeginPushTime")]
         public string BeginPushTime{ get; set; }
 
         /// <summary>
         /// 音频编码格式，
         /// 例："AAC"。
         /// </summary>
-        [JsonProperty("Acodec")]
+        [Newtonsoft.Json.JsonProperty("Acodec")]
         public string Acodec{ get; set; }
 
         /// <summary>
         /// 视频编码格式，
         /// 例："H264"。
         /// </summary>
-        [JsonProperty("Vcodec")]
+        [Newtonsoft.Json.JsonProperty("Vcodec")]
         public string Vcodec{ get; set; }
 
         /// <summary>
         /// 分辨率。
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// 采样率。
         /// </summary>
-        [JsonProperty("AsampleRate")]
+        [Newtonsoft.Json.JsonProperty("AsampleRate")]
         public ulong? AsampleRate{ get; set; }
 
         /// <summary>
         /// metadata 中的音频码率，单位: bps。
         /// </summary>
-        [JsonProperty("MetaAudioSpeed")]
+        [Newtonsoft.Json.JsonProperty("MetaAudioSpeed")]
         public ulong? MetaAudioSpeed{ get; set; }
 
         /// <summary>
         /// metadata 中的视频码率，单位: bps。
         /// </summary>
-        [JsonProperty("MetaVideoSpeed")]
+        [Newtonsoft.Json.JsonProperty("MetaVideoSpeed")]
         public ulong? MetaVideoSpeed{ get; set; }
 
         /// <summary>
         /// metadata 中的帧率。
         /// </summary>
-        [JsonProperty("MetaFps")]
+        [Newtonsoft.Json.JsonProperty("MetaFps")]
         public ulong? MetaFps{ get; set; }
 
 

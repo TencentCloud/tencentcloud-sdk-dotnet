@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Volume : AbstractModel
+    public class Volume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日期</p>
         /// </summary>
-        [JsonProperty("SendDate")]
+        [Newtonsoft.Json.JsonProperty("SendDate")]
         public string SendDate{ get; set; }
 
         /// <summary>
         /// <p>邮件请求数量</p>
         /// </summary>
-        [JsonProperty("RequestCount")]
+        [Newtonsoft.Json.JsonProperty("RequestCount")]
         public ulong? RequestCount{ get; set; }
 
         /// <summary>
         /// <p>腾讯云通过数量</p>
         /// </summary>
-        [JsonProperty("AcceptedCount")]
+        [Newtonsoft.Json.JsonProperty("AcceptedCount")]
         public ulong? AcceptedCount{ get; set; }
 
         /// <summary>
         /// <p>送达数量</p>
         /// </summary>
-        [JsonProperty("DeliveredCount")]
+        [Newtonsoft.Json.JsonProperty("DeliveredCount")]
         public ulong? DeliveredCount{ get; set; }
 
         /// <summary>
         /// <p>打开邮件总次数</p>
         /// </summary>
-        [JsonProperty("OpenedCount")]
+        [Newtonsoft.Json.JsonProperty("OpenedCount")]
         public ulong? OpenedCount{ get; set; }
 
         /// <summary>
         /// <p>点击了邮件中的链接数量用户数量</p>
         /// </summary>
-        [JsonProperty("ClickedCount")]
+        [Newtonsoft.Json.JsonProperty("ClickedCount")]
         public ulong? ClickedCount{ get; set; }
 
         /// <summary>
         /// <p>退信数量</p>
         /// </summary>
-        [JsonProperty("BounceCount")]
+        [Newtonsoft.Json.JsonProperty("BounceCount")]
         public ulong? BounceCount{ get; set; }
 
         /// <summary>
         /// <p>取消订阅的用户数量</p>
         /// </summary>
-        [JsonProperty("UnsubscribeCount")]
+        [Newtonsoft.Json.JsonProperty("UnsubscribeCount")]
         public ulong? UnsubscribeCount{ get; set; }
 
 

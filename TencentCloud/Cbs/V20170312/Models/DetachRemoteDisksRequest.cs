@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetachRemoteDisksRequest : AbstractModel
+    public class DetachRemoteDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定从特定CVM实例上卸载单副本SSD硬盘。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>一个或多个将要卸载的单副本SSD硬盘ID。</p>
         /// </summary>
-        [JsonProperty("RemoteDiskIds")]
+        [Newtonsoft.Json.JsonProperty("RemoteDiskIds")]
         public string[] RemoteDiskIds{ get; set; }
 
         /// <summary>
         /// <p>强制解挂，内部使用。</p>
         /// </summary>
-        [JsonProperty("ForceDetach")]
+        [Newtonsoft.Json.JsonProperty("ForceDetach")]
         public bool? ForceDetach{ get; set; }
 
 

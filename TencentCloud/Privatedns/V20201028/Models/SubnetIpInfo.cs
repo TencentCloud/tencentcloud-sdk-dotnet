@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubnetIpInfo : AbstractModel
+    public class SubnetIpInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// ip
         /// </summary>
-        [JsonProperty("SubnetVip")]
+        [Newtonsoft.Json.JsonProperty("SubnetVip")]
         public string SubnetVip{ get; set; }
 
 

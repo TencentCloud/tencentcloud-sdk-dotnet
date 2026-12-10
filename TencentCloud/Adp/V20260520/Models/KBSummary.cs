@@ -17,105 +17,103 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBSummary : AbstractModel
+    public class KBSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>关联的应用列表，仅共享知识库返回</p>
         /// </summary>
-        [JsonProperty("AppList")]
+        [Newtonsoft.Json.JsonProperty("AppList")]
         public Identity[] AppList{ get; set; }
 
         /// <summary>
         /// <p>创建时间（Unix 秒）</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>创建人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public Operator Creator{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>文档数</p>
         /// </summary>
-        [JsonProperty("DocCount")]
+        [Newtonsoft.Json.JsonProperty("DocCount")]
         public ulong? DocCount{ get; set; }
 
         /// <summary>
         /// <p>是否超量</p>
         /// </summary>
-        [JsonProperty("IsExceeded")]
+        [Newtonsoft.Json.JsonProperty("IsExceeded")]
         public bool? IsExceeded{ get; set; }
 
         /// <summary>
         /// <p>知识库 ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>类型：1=默认知识库，2=共享知识库<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>KB_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>KB_TYPE_DEFAULT</td><td>1</td><td>默认知识库</td></tr><tr><td>KB_TYPE_SHARED</td><td>2</td><td>共享知识库</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("KbType")]
+        [Newtonsoft.Json.JsonProperty("KbType")]
         public long? KbType{ get; set; }
 
         /// <summary>
         /// <p>最后操作人，仅共享知识库返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatestOperator")]
+        [Newtonsoft.Json.JsonProperty("LatestOperator")]
         public Operator LatestOperator{ get; set; }
 
         /// <summary>
         /// <p>知识库名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>操作权限</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public KBPermission Permission{ get; set; }
 
         /// <summary>
         /// <p>处理中状态列表</p>
         /// </summary>
-        [JsonProperty("ProcessingFlagList")]
+        [Newtonsoft.Json.JsonProperty("ProcessingFlagList")]
         public long?[] ProcessingFlagList{ get; set; }
 
         /// <summary>
         /// <p>共享子类型：1=普通，2=公众号<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SHARED_KB_SUB_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SHARED_KB_SUB_TYPE_NORMAL</td><td>1</td><td>普通</td></tr><tr><td>SHARED_KB_SUB_TYPE_PUBLIC_ACCOUNT</td><td>2</td><td>公众号</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("SharedSubType")]
+        [Newtonsoft.Json.JsonProperty("SharedSubType")]
         public long? SharedSubType{ get; set; }
 
         /// <summary>
         /// <p>更新时间（Unix 秒）</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>知识库空间共享信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpaceShare")]
+        [Newtonsoft.Json.JsonProperty("SpaceShare")]
         public KBSpaceShare SpaceShare{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleUpInstanceRequest : AbstractModel
+    public class ScaleUpInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例唯一ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 节点类型，DATA：clickhouse节点，COMMON：为zookeeper节点
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// clickhouse节点规格。
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// 是否滚动重启，false为不滚动重启，true为滚动重启
         /// </summary>
-        [JsonProperty("ScaleUpEnableRolling")]
+        [Newtonsoft.Json.JsonProperty("ScaleUpEnableRolling")]
         public bool? ScaleUpEnableRolling{ get; set; }
 
 

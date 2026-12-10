@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScanStatisticResponse : AbstractModel
+    public class DescribeScanStatisticResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 端口服务数量
         /// </summary>
-        [JsonProperty("PortServiceCount")]
+        [Newtonsoft.Json.JsonProperty("PortServiceCount")]
         public ulong? PortServiceCount{ get; set; }
 
         /// <summary>
         /// Web服务数量
         /// </summary>
-        [JsonProperty("WebAppCount")]
+        [Newtonsoft.Json.JsonProperty("WebAppCount")]
         public ulong? WebAppCount{ get; set; }
 
         /// <summary>
         /// 弱口令风险数量
         /// </summary>
-        [JsonProperty("WeakPasswordCount")]
+        [Newtonsoft.Json.JsonProperty("WeakPasswordCount")]
         public ulong? WeakPasswordCount{ get; set; }
 
         /// <summary>
         /// 漏洞风险数量
         /// </summary>
-        [JsonProperty("VulCount")]
+        [Newtonsoft.Json.JsonProperty("VulCount")]
         public ulong? VulCount{ get; set; }
 
         /// <summary>
         /// 高危端口服务数量
         /// </summary>
-        [JsonProperty("HighRiskPortServiceCount")]
+        [Newtonsoft.Json.JsonProperty("HighRiskPortServiceCount")]
         public ulong? HighRiskPortServiceCount{ get; set; }
 
         /// <summary>
         /// 风险Web服务数量
         /// </summary>
-        [JsonProperty("RiskWebAppCount")]
+        [Newtonsoft.Json.JsonProperty("RiskWebAppCount")]
         public ulong? RiskWebAppCount{ get; set; }
 
         /// <summary>
         /// 端口服务近7天新增数量
         /// </summary>
-        [JsonProperty("PortServiceIncrement")]
+        [Newtonsoft.Json.JsonProperty("PortServiceIncrement")]
         public ulong? PortServiceIncrement{ get; set; }
 
         /// <summary>
         /// Web服务近7天新增数量
         /// </summary>
-        [JsonProperty("WebAppIncrement")]
+        [Newtonsoft.Json.JsonProperty("WebAppIncrement")]
         public ulong? WebAppIncrement{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

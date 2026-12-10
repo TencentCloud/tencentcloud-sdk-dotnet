@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceClassPartitionRequest : AbstractModel
+    public class DescribeDeviceClassPartitionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备类型代号。代号通过接口[查询设备型号(DescribeDeviceClass)](https://cloud.tencent.com/document/api/386/32911)查询。标准机型需要传入此参数。虽是可选参数，但DeviceClassCode和InstanceId参数，必须要填写一个。
         /// </summary>
-        [JsonProperty("DeviceClassCode")]
+        [Newtonsoft.Json.JsonProperty("DeviceClassCode")]
         public string DeviceClassCode{ get; set; }
 
         /// <summary>
         /// 需要查询自定义机型RAID信息时，传入自定义机型实例ID。InstanceId存在时其余参数失效。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// CPU型号ID，查询自定义机型时需要传入
         /// </summary>
-        [JsonProperty("CpuId")]
+        [Newtonsoft.Json.JsonProperty("CpuId")]
         public ulong? CpuId{ get; set; }
 
         /// <summary>
         /// 内存大小，单位为G，查询自定义机型时需要传入
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public ulong? MemSize{ get; set; }
 
         /// <summary>
         /// 是否有RAID卡，取值：1(有) 0(无)。查询自定义机型时需要传入
         /// </summary>
-        [JsonProperty("ContainRaidCard")]
+        [Newtonsoft.Json.JsonProperty("ContainRaidCard")]
         public ulong? ContainRaidCard{ get; set; }
 
         /// <summary>
         /// 系统盘类型ID，查询自定义机型时需要传入
         /// </summary>
-        [JsonProperty("SystemDiskTypeId")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskTypeId")]
         public ulong? SystemDiskTypeId{ get; set; }
 
         /// <summary>
         /// 系统盘数量，查询自定义机型时需要传入
         /// </summary>
-        [JsonProperty("SystemDiskCount")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskCount")]
         public ulong? SystemDiskCount{ get; set; }
 
         /// <summary>
         /// 数据盘类型ID，查询自定义机型时可传入
         /// </summary>
-        [JsonProperty("DataDiskTypeId")]
+        [Newtonsoft.Json.JsonProperty("DataDiskTypeId")]
         public ulong? DataDiskTypeId{ get; set; }
 
         /// <summary>
         /// 数据盘数量，查询自定义机型时可传入
         /// </summary>
-        [JsonProperty("DataDiskCount")]
+        [Newtonsoft.Json.JsonProperty("DataDiskCount")]
         public ulong? DataDiskCount{ get; set; }
 
 

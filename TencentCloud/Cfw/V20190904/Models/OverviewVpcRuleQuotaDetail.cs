@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewVpcRuleQuotaDetail : AbstractModel
+    public class OverviewVpcRuleQuotaDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>允许使用的规则总数。</p>
         /// </summary>
-        [JsonProperty("AllowedNum")]
+        [Newtonsoft.Json.JsonProperty("AllowedNum")]
         public long? AllowedNum{ get; set; }
 
         /// <summary>
         /// <p>已使用规则数量。</p>
         /// </summary>
-        [JsonProperty("UsedNum")]
+        [Newtonsoft.Json.JsonProperty("UsedNum")]
         public long? UsedNum{ get; set; }
 
         /// <summary>
         /// <p>剩余规则配额数量。</p>
         /// </summary>
-        [JsonProperty("RemainQuota")]
+        [Newtonsoft.Json.JsonProperty("RemainQuota")]
         public long? RemainQuota{ get; set; }
 
         /// <summary>
         /// <p>剩余扩容规则数量。</p>
         /// </summary>
-        [JsonProperty("RemainExtensionNum")]
+        [Newtonsoft.Json.JsonProperty("RemainExtensionNum")]
         public long? RemainExtensionNum{ get; set; }
 
         /// <summary>
         /// <p>全局规则总数。</p>
         /// </summary>
-        [JsonProperty("GlobalRuleNum")]
+        [Newtonsoft.Json.JsonProperty("GlobalRuleNum")]
         public long? GlobalRuleNum{ get; set; }
 
         /// <summary>
         /// <p>当前已启用的全局规则条目。</p>
         /// </summary>
-        [JsonProperty("GlobalEnableRuleNum")]
+        [Newtonsoft.Json.JsonProperty("GlobalEnableRuleNum")]
         public long? GlobalEnableRuleNum{ get; set; }
 
         /// <summary>
         /// <p>边界规则总数。</p>
         /// </summary>
-        [JsonProperty("EdgeRuleNum")]
+        [Newtonsoft.Json.JsonProperty("EdgeRuleNum")]
         public long? EdgeRuleNum{ get; set; }
 
         /// <summary>
         /// <p>边界启用规则数。</p>
         /// </summary>
-        [JsonProperty("EdgeEnableRuleNum")]
+        [Newtonsoft.Json.JsonProperty("EdgeEnableRuleNum")]
         public long? EdgeEnableRuleNum{ get; set; }
 
         /// <summary>
         /// <p>IPv4 规则总数。</p>
         /// </summary>
-        [JsonProperty("V4RuleTotal")]
+        [Newtonsoft.Json.JsonProperty("V4RuleTotal")]
         public long? V4RuleTotal{ get; set; }
 
         /// <summary>
         /// <p>当前已启用的 IPv4 规则条目。</p>
         /// </summary>
-        [JsonProperty("V4EnableRuleTotal")]
+        [Newtonsoft.Json.JsonProperty("V4EnableRuleTotal")]
         public long? V4EnableRuleTotal{ get; set; }
 
         /// <summary>
         /// <p>IPv6 规则总数。</p>
         /// </summary>
-        [JsonProperty("V6RuleTotal")]
+        [Newtonsoft.Json.JsonProperty("V6RuleTotal")]
         public long? V6RuleTotal{ get; set; }
 
         /// <summary>
         /// <p>当前已启用的 IPv6 规则条目。</p>
         /// </summary>
-        [JsonProperty("V6EnableRuleTotal")]
+        [Newtonsoft.Json.JsonProperty("V6EnableRuleTotal")]
         public long? V6EnableRuleTotal{ get; set; }
 
         /// <summary>
         /// <p>VPC 防火墙开关状态标识。</p>
         /// </summary>
-        [JsonProperty("IsSwitchEnable")]
+        [Newtonsoft.Json.JsonProperty("IsSwitchEnable")]
         public long? IsSwitchEnable{ get; set; }
 
 

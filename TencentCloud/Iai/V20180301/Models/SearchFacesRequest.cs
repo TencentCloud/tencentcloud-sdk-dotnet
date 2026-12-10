@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchFacesRequest : AbstractModel
+    public class SearchFacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 希望搜索的人员库列表，上限100个。
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
         /// 图片 base64 数据，base64 编码后大小不可超过5M。
         /// 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// 非腾讯云存储的Url速度和稳定性可能受一定影响。
         /// 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -52,13 +50,13 @@ namespace TencentCloud.Iai.V20180301.Models
         /// MaxFaceNum用于，当输入的待识别图片包含多张人脸时，设定要搜索的人脸的数量。 
         /// 例：输入的Image或Url中的图片包含多张人脸，设MaxFaceNum=5，则会识别图片中面积最大的5张人脸。
         /// </summary>
-        [JsonProperty("MaxFaceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxFaceNum")]
         public ulong? MaxFaceNum{ get; set; }
 
         /// <summary>
         /// 人脸长和宽的最小尺寸，单位为像素。默认为34。低于34的人脸图片无法被识别。建议设置为80。
         /// </summary>
-        [JsonProperty("MinFaceSize")]
+        [Newtonsoft.Json.JsonProperty("MinFaceSize")]
         public ulong? MinFaceSize{ get; set; }
 
         /// <summary>
@@ -66,13 +64,13 @@ namespace TencentCloud.Iai.V20180301.Models
         /// 例，设MaxFaceNum为1，MaxPersonNum为8，则返回Top8相似的人员信息。
         /// 值越大，需要处理的时间越长。建议不要超过10。
         /// </summary>
-        [JsonProperty("MaxPersonNum")]
+        [Newtonsoft.Json.JsonProperty("MaxPersonNum")]
         public ulong? MaxPersonNum{ get; set; }
 
         /// <summary>
         /// 是否返回人员具体信息。0 为关闭，1 为开启。默认为 0。其他非0非1值默认为0
         /// </summary>
-        [JsonProperty("NeedPersonInfo")]
+        [Newtonsoft.Json.JsonProperty("NeedPersonInfo")]
         public long? NeedPersonInfo{ get; set; }
 
         /// <summary>
@@ -85,19 +83,19 @@ namespace TencentCloud.Iai.V20180301.Models
         /// 默认 0。 
         /// 若图片质量不满足要求，则返回结果中会提示图片质量检测不符要求。
         /// </summary>
-        [JsonProperty("QualityControl")]
+        [Newtonsoft.Json.JsonProperty("QualityControl")]
         public ulong? QualityControl{ get; set; }
 
         /// <summary>
         /// 出参Score中，只有超过FaceMatchThreshold值的结果才会返回。默认为0。
         /// </summary>
-        [JsonProperty("FaceMatchThreshold")]
+        [Newtonsoft.Json.JsonProperty("FaceMatchThreshold")]
         public float? FaceMatchThreshold{ get; set; }
 
         /// <summary>
         /// 是否开启图片旋转识别支持。0为不开启，1为开启。默认为0。本参数的作用为，当图片中的人脸被旋转且图片没有exif信息时，如果不开启图片旋转识别支持则无法正确检测、识别图片中的人脸。若您确认图片包含exif信息或者您确认输入图中人脸不会出现被旋转情况，请不要开启本参数。开启后，整体耗时将可能增加数百毫秒。
         /// </summary>
-        [JsonProperty("NeedRotateDetection")]
+        [Newtonsoft.Json.JsonProperty("NeedRotateDetection")]
         public ulong? NeedRotateDetection{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceLog : AbstractModel
+    public class InstanceLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 日志级别
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 集群节点ip
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 日志内容
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 集群节点ID
         /// </summary>
-        [JsonProperty("NodeID")]
+        [Newtonsoft.Json.JsonProperty("NodeID")]
         public string NodeID{ get; set; }
 
         /// <summary>
         /// 慢日志索引名
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// 慢日志索引分片
         /// </summary>
-        [JsonProperty("Shard")]
+        [Newtonsoft.Json.JsonProperty("Shard")]
         public string Shard{ get; set; }
 
         /// <summary>
         /// 慢日志索引查询耗时
         /// </summary>
-        [JsonProperty("QueryCost")]
+        [Newtonsoft.Json.JsonProperty("QueryCost")]
         public string QueryCost{ get; set; }
 
 

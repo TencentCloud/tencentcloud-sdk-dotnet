@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAppRequest : AbstractModel
+    public class ModifyAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 低代码互动课堂的SdkAppId。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 回调地址。
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public string Callback{ get; set; }
 
         /// <summary>
         /// 回调key。
         /// </summary>
-        [JsonProperty("CallbackKey")]
+        [Newtonsoft.Json.JsonProperty("CallbackKey")]
         public string CallbackKey{ get; set; }
 
         /// <summary>
         /// 转存id
         /// </summary>
-        [JsonProperty("TransferId")]
+        [Newtonsoft.Json.JsonProperty("TransferId")]
         public string TransferId{ get; set; }
 
         /// <summary>
         /// 转存地址
         /// </summary>
-        [JsonProperty("TransferUrl")]
+        [Newtonsoft.Json.JsonProperty("TransferUrl")]
         public string TransferUrl{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataServicePublishedApiListFilter : AbstractModel
+    public class DataServicePublishedApiListFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求路径关键词筛选
         /// </summary>
-        [JsonProperty("PathUrl")]
+        [Newtonsoft.Json.JsonProperty("PathUrl")]
         public string PathUrl{ get; set; }
 
         /// <summary>
         /// Api名称关键词筛选
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// Api认证方式筛选 0:免认证 1:应用认证
         /// </summary>
-        [JsonProperty("AuthTypes")]
+        [Newtonsoft.Json.JsonProperty("AuthTypes")]
         public ulong?[] AuthTypes{ get; set; }
 
         /// <summary>
         /// 服务Api状态 1:已上线  3:已下线
         /// </summary>
-        [JsonProperty("ApiStatus")]
+        [Newtonsoft.Json.JsonProperty("ApiStatus")]
         public ulong?[] ApiStatus{ get; set; }
 
         /// <summary>
         /// API配置方式 0:向导、1、脚本、2、注册Api
         /// </summary>
-        [JsonProperty("ConfigTypes")]
+        [Newtonsoft.Json.JsonProperty("ConfigTypes")]
         public ulong?[] ConfigTypes{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceIdentityBackupHistoryItem : AbstractModel
+    public class DeviceIdentityBackupHistoryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备id</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>1:ENABLED-可用2:DISABLE-不可用</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>主要签名key（Base64编码）</p>
         /// </summary>
-        [JsonProperty("PrimaryKey")]
+        [Newtonsoft.Json.JsonProperty("PrimaryKey")]
         public string PrimaryKey{ get; set; }
 
         /// <summary>
         /// <p>次要签名key（Base64编码）</p>
         /// </summary>
-        [JsonProperty("SecondaryKey")]
+        [Newtonsoft.Json.JsonProperty("SecondaryKey")]
         public string SecondaryKey{ get; set; }
 
         /// <summary>
         /// <p>传播属性列表</p>
         /// </summary>
-        [JsonProperty("PropagatingProperties")]
+        [Newtonsoft.Json.JsonProperty("PropagatingProperties")]
         public PropagatingProperty[] PropagatingProperties{ get; set; }
 
         /// <summary>
         /// <p>数据来源</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p><p>单位：毫秒级时间戳</p>
         /// </summary>
-        [JsonProperty("ModificationTime")]
+        [Newtonsoft.Json.JsonProperty("ModificationTime")]
         public long? ModificationTime{ get; set; }
 
 

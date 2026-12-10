@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGlossaryEntryRequest : AbstractModel
+    public class DeleteGlossaryEntryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 术语库 ID
         /// </summary>
-        [JsonProperty("GlossaryId")]
+        [Newtonsoft.Json.JsonProperty("GlossaryId")]
         public string GlossaryId{ get; set; }
 
         /// <summary>
         /// 需要更新的术语条目列表，单次请求限制100个
         /// </summary>
-        [JsonProperty("Entries")]
+        [Newtonsoft.Json.JsonProperty("Entries")]
         public GlossaryEntryDeleteItem[] Entries{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaiterItem : AbstractModel
+    public class WaiterItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>该边持有或申请的锁模式。</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>并行执行子线程 ID。0 表示主线程；大于 0 表示并行计划的 worker。SessionId + ExecutionContextId 组合可唯一区分并行执行下的 worker。</p>
         /// </summary>
-        [JsonProperty("ExecutionContextId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionContextId")]
         public long? ExecutionContextId{ get; set; }
 
         /// <summary>
         /// <p>进程内部指针，对应 Transactions[].Processes[].ProcessId。</p>
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public string ProcessId{ get; set; }
 
         /// <summary>
         /// <p>该边对应进程的 SPID，便于前端直接展示无需回查。</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public long? SessionId{ get; set; }
 
         /// <summary>
         /// <p>仅 Waiters 边有值。常见值：wait（普通等待）/ convert（锁转换，如从 S 升级到 X）。owner 边无此字段。</p>
         /// </summary>
-        [JsonProperty("RequestType")]
+        [Newtonsoft.Json.JsonProperty("RequestType")]
         public string RequestType{ get; set; }
 
 

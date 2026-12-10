@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBootScriptRsp : AbstractModel
+    public class DescribeBootScriptRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源初始化结束自定义脚本文件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceAfter")]
+        [Newtonsoft.Json.JsonProperty("ResourceAfter")]
         public PreExecuteFileSetting[] ResourceAfter{ get; set; }
 
         /// <summary>
         /// 集群启动前自定义脚本文件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterBefore")]
+        [Newtonsoft.Json.JsonProperty("ClusterBefore")]
         public PreExecuteFileSetting[] ClusterBefore{ get; set; }
 
         /// <summary>
         /// 集群启动后自定义脚本文件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterAfter")]
+        [Newtonsoft.Json.JsonProperty("ClusterAfter")]
         public PreExecuteFileSetting[] ClusterAfter{ get; set; }
 
         /// <summary>
         /// 服务下线前自定义脚本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceBefore")]
+        [Newtonsoft.Json.JsonProperty("ServiceBefore")]
         public PreExecuteFileSetting[] ServiceBefore{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPluginRequest : AbstractModel
+    public class ModifyPluginRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>插件id</p>
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// <p>插件版本号</p>
         /// </summary>
-        [JsonProperty("PluginVersion")]
+        [Newtonsoft.Json.JsonProperty("PluginVersion")]
         public long? PluginVersion{ get; set; }
 
         /// <summary>
         /// <p>插件基础资料</p>
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public PluginProfile Profile{ get; set; }
 
         /// <summary>
         /// <p>插件类型配置</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public PluginConfig Config{ get; set; }
 
         /// <summary>
         /// <p>指定需要更新的字段，避免全量覆盖</p>
         /// </summary>
-        [JsonProperty("UpdateMask")]
+        [Newtonsoft.Json.JsonProperty("UpdateMask")]
         public FieldMask UpdateMask{ get; set; }
 
         /// <summary>
         /// <p>插件的工具列表，mcp插件不传</p>
         /// </summary>
-        [JsonProperty("ToolList")]
+        [Newtonsoft.Json.JsonProperty("ToolList")]
         public Tool[] ToolList{ get; set; }
 
         /// <summary>
         /// <p>登录用户主账号(集成商模式必填)</p>
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// <p>登录用户子账号(集成商模式必填)</p>
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
 

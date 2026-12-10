@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TWeCallInfo : AbstractModel
+    public class TWeCallInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sn信息，SN格式：产品ID_设备名
         /// </summary>
-        [JsonProperty("Sn")]
+        [Newtonsoft.Json.JsonProperty("Sn")]
         public string Sn{ get; set; }
 
         /// <summary>
         /// 小程序ID，参数已弃用，不用传参
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         [System.Obsolete]
         public string ModelId{ get; set; }
 
@@ -42,7 +40,7 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// 激活数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActiveNum")]
+        [Newtonsoft.Json.JsonProperty("ActiveNum")]
         [System.Obsolete]
         public long? ActiveNum{ get; set; }
 

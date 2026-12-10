@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DestroyAndroidInstancesRequest : AbstractModel
+    public class DestroyAndroidInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>安卓实例 ID 列表</p>
         /// </summary>
-        [JsonProperty("AndroidInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceIds")]
         public string[] AndroidInstanceIds{ get; set; }
 
 

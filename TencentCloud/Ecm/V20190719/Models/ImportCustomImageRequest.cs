@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportCustomImageRequest : AbstractModel
+    public class ImportCustomImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像名称
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 导入镜像的操作系统架构，x86_64 或 i386
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string Architecture{ get; set; }
 
         /// <summary>
         /// 导入镜像的操作系统类型，通过DescribeImportImageOs获取
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public string OsType{ get; set; }
 
         /// <summary>
         /// 导入镜像的操作系统版本，通过DescribeImportImageOs获取
         /// </summary>
-        [JsonProperty("OsVersion")]
+        [Newtonsoft.Json.JsonProperty("OsVersion")]
         public string OsVersion{ get; set; }
 
         /// <summary>
         /// 镜像描述
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// 镜像启动方式，cloudinit或nbd， 默认cloudinit
         /// </summary>
-        [JsonProperty("InitFlag")]
+        [Newtonsoft.Json.JsonProperty("InitFlag")]
         public string InitFlag{ get; set; }
 
         /// <summary>
         /// 镜像文件描述，多层镜像按顺序传入
         /// </summary>
-        [JsonProperty("ImageUrls")]
+        [Newtonsoft.Json.JsonProperty("ImageUrls")]
         public ImageUrl[] ImageUrls{ get; set; }
 
 

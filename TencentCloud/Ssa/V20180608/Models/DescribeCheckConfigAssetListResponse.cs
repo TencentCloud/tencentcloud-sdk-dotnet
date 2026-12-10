@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCheckConfigAssetListResponse : AbstractModel
+    public class DescribeCheckConfigAssetListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产列表总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 资产列表项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckAssetsList")]
+        [Newtonsoft.Json.JsonProperty("CheckAssetsList")]
         public CheckAssetItem[] CheckAssetsList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

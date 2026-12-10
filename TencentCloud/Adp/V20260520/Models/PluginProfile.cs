@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginProfile : AbstractModel
+    public class PluginProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 插件作者
         /// </summary>
-        [JsonProperty("Author")]
+        [Newtonsoft.Json.JsonProperty("Author")]
         public string Author{ get; set; }
 
         /// <summary>
         /// 插件描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 插件图标url
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// 插件名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>插件产品分类</p><p>枚举值：</p><ul><li>0：普通插件</li><li>1：连接器类插件</li></ul>
         /// </summary>
-        [JsonProperty("PluginClass")]
+        [Newtonsoft.Json.JsonProperty("PluginClass")]
         public long? PluginClass{ get; set; }
 
         /// <summary>
         /// <p>插件类型</p><p>枚举值：</p><ul><li>0：API接口</li><li>1：代码</li><li>2：MCP</li><li>3：应用</li></ul>
         /// </summary>
-        [JsonProperty("PluginKind")]
+        [Newtonsoft.Json.JsonProperty("PluginKind")]
         public long? PluginKind{ get; set; }
 
         /// <summary>
         /// <p>插件来源</p><p>枚举值：</p><ul><li>0：自定义插件</li><li>1：官方插件</li><li>2：第三方插件</li></ul>
         /// </summary>
-        [JsonProperty("PluginSource")]
+        [Newtonsoft.Json.JsonProperty("PluginSource")]
         public long? PluginSource{ get; set; }
 
 

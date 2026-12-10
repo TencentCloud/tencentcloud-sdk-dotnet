@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePullStreamConfigRequest : AbstractModel
+    public class CreatePullStreamConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,14 +30,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// 3. 目前不支持https协议。
         /// 4. 支持拉流文件格式：flv，rtmp，hls，mp4。
         /// </summary>
-        [JsonProperty("FromUrl")]
+        [Newtonsoft.Json.JsonProperty("FromUrl")]
         public string FromUrl{ get; set; }
 
         /// <summary>
         /// 目的 Url ，用于推流的地址，目前限制该目标地址为腾讯域名。
         /// 仅支持：rtmp 协议。
         /// </summary>
-        [JsonProperty("ToUrl")]
+        [Newtonsoft.Json.JsonProperty("ToUrl")]
         public string ToUrl{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 3-天津，
         /// 4-中国香港。
         /// </summary>
-        [JsonProperty("AreaId")]
+        [Newtonsoft.Json.JsonProperty("AreaId")]
         public long? AreaId{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 4-其他。
         /// 注：AreaId 为4的时候，IspId 只能为其他。
         /// </summary>
-        [JsonProperty("IspId")]
+        [Newtonsoft.Json.JsonProperty("IspId")]
         public long? IspId{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 例如：2019-01-08T10:00:00Z。
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -81,7 +79,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 例如：2019-01-08T10:00:00Z。
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

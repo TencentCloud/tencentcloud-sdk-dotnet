@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GoodsDetail : AbstractModel
+    public class GoodsDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间间隔
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// 单位，支持m、y、d
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 产品码
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// 二级产品码
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// 计费策略id
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// waf产品码
         /// </summary>
-        [JsonProperty("ProductInfo")]
+        [Newtonsoft.Json.JsonProperty("ProductInfo")]
         public ProductInfo[] ProductInfo{ get; set; }
 
         /// <summary>
         /// waf实例名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// QPS数量
         /// </summary>
-        [JsonProperty("ElasticQps")]
+        [Newtonsoft.Json.JsonProperty("ElasticQps")]
         public long? ElasticQps{ get; set; }
 
         /// <summary>
         /// 弹性账单
         /// </summary>
-        [JsonProperty("FlexBill")]
+        [Newtonsoft.Json.JsonProperty("FlexBill")]
         public long? FlexBill{ get; set; }
 
         /// <summary>
         /// 1:自动续费，0:不自动续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// waf购买的实际地域信息
         /// </summary>
-        [JsonProperty("RealRegion")]
+        [Newtonsoft.Json.JsonProperty("RealRegion")]
         public long? RealRegion{ get; set; }
 
         /// <summary>
         /// Waf实例对应的二级产品码
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 计费细项标签数组
         /// </summary>
-        [JsonProperty("LabelTypes")]
+        [Newtonsoft.Json.JsonProperty("LabelTypes")]
         public string[] LabelTypes{ get; set; }
 
         /// <summary>
         /// 计费细项标签数量，一般和SvLabelType一一对应
         /// </summary>
-        [JsonProperty("LabelCounts")]
+        [Newtonsoft.Json.JsonProperty("LabelCounts")]
         public long?[] LabelCounts{ get; set; }
 
         /// <summary>
         /// 变配使用，实例到期时间
         /// </summary>
-        [JsonProperty("CurDeadline")]
+        [Newtonsoft.Json.JsonProperty("CurDeadline")]
         public string CurDeadline{ get; set; }
 
         /// <summary>
         /// 对存在的实例购买bot 或api 安全
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

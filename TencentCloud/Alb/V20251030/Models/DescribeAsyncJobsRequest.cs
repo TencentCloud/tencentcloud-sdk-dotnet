@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAsyncJobsRequest : AbstractModel
+    public class DescribeAsyncJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分批次查询时每次显示的条目数。取值范围：1~100，默认值：20。
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
         /// <summary>
         /// 是否拥有下一次查询的令牌（Token）。取值：  第一次查询和没有下一次查询时，均无需填写。 如果有下一次查询，取值为上一次 API 调用返回的 NextToken 值。
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// 异步请求返回的RequestId列表
         /// </summary>
-        [JsonProperty("RequestIds")]
+        [Newtonsoft.Json.JsonProperty("RequestIds")]
         public string[] RequestIds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDescribeTWeSeeOrdersEntry : AbstractModel
+    public class BatchDescribeTWeSeeOrdersEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>订单 ID，与 CustomOrderId 二选一</p>
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// <p>自定义订单 ID，与 OrderId 二选一</p>
         /// </summary>
-        [JsonProperty("CustomOrderId")]
+        [Newtonsoft.Json.JsonProperty("CustomOrderId")]
         public string CustomOrderId{ get; set; }
 
 

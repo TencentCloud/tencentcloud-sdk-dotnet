@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PriceDetail : AbstractModel
+    public class PriceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表示折扣，20 表示20%，打2折
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public ulong? Discount{ get; set; }
 
         /// <summary>
         /// 打折后价格，单位分
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public ulong? DiscountPrice{ get; set; }
 
         /// <summary>
         /// 折扣前价格，单位分
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public ulong? OriginalPrice{ get; set; }
 
 

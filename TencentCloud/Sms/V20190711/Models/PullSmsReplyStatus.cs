@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PullSmsReplyStatus : AbstractModel
+    public class PullSmsReplyStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 短信码号扩展号，默认未开通，如需开通请联系 [sms helper](https://cloud.tencent.com/document/product/382/3773)。
         /// </summary>
-        [JsonProperty("ExtendCode")]
+        [Newtonsoft.Json.JsonProperty("ExtendCode")]
         public string ExtendCode{ get; set; }
 
         /// <summary>
         /// 国家（或地区）码。
         /// </summary>
-        [JsonProperty("NationCode")]
+        [Newtonsoft.Json.JsonProperty("NationCode")]
         public string NationCode{ get; set; }
 
         /// <summary>
         /// 手机号码，E.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// 短信签名。
         /// </summary>
-        [JsonProperty("Sign")]
+        [Newtonsoft.Json.JsonProperty("Sign")]
         public string Sign{ get; set; }
 
         /// <summary>
         /// 用户回复的内容。
         /// </summary>
-        [JsonProperty("ReplyContent")]
+        [Newtonsoft.Json.JsonProperty("ReplyContent")]
         public string ReplyContent{ get; set; }
 
         /// <summary>
         /// 回复时间（例如：2019-10-08 17:18:37）。
         /// </summary>
-        [JsonProperty("ReplyTime")]
+        [Newtonsoft.Json.JsonProperty("ReplyTime")]
         public string ReplyTime{ get; set; }
 
         /// <summary>
         /// 回复时间，UNIX 时间戳（单位：秒）。
         /// </summary>
-        [JsonProperty("ReplyUnixTime")]
+        [Newtonsoft.Json.JsonProperty("ReplyUnixTime")]
         public ulong? ReplyUnixTime{ get; set; }
 
 

@@ -17,128 +17,126 @@
 
 namespace TencentCloud.Af.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryAntiFraudRequest : AbstractModel
+    public class QueryAntiFraudRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 电话号码(五选二)
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// Id(五选二) 
         /// </summary>
-        [JsonProperty("IdNumber")]
+        [Newtonsoft.Json.JsonProperty("IdNumber")]
         public string IdNumber{ get; set; }
 
         /// <summary>
         /// 银行卡号(五选二)
         /// </summary>
-        [JsonProperty("BankCardNumber")]
+        [Newtonsoft.Json.JsonProperty("BankCardNumber")]
         public string BankCardNumber{ get; set; }
 
         /// <summary>
         /// 用户请求来源 IP(五选二)
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
         /// 国际移动设备识别码，和Idfa同时传入时，只看作一个关键入参(五选二)
         /// </summary>
-        [JsonProperty("Imei")]
+        [Newtonsoft.Json.JsonProperty("Imei")]
         public string Imei{ get; set; }
 
         /// <summary>
         /// ios 系统广告标示符，和Imei同时传入时，只看作一个关键入参(五选二)
         /// </summary>
-        [JsonProperty("Idfa")]
+        [Newtonsoft.Json.JsonProperty("Idfa")]
         public string Idfa{ get; set; }
 
         /// <summary>
         /// 业务场景 ID，需要找技术对接
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// 姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 用户邮箱地址
         /// </summary>
-        [JsonProperty("EmailAddress")]
+        [Newtonsoft.Json.JsonProperty("EmailAddress")]
         public string EmailAddress{ get; set; }
 
         /// <summary>
         /// 用户住址
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// MAC 地址
         /// </summary>
-        [JsonProperty("Mac")]
+        [Newtonsoft.Json.JsonProperty("Mac")]
         public string Mac{ get; set; }
 
         /// <summary>
         /// 国际移动用户识别码
         /// </summary>
-        [JsonProperty("Imsi")]
+        [Newtonsoft.Json.JsonProperty("Imsi")]
         public string Imsi{ get; set; }
 
         /// <summary>
         /// 关联的腾讯帐号 QQ：1；
         /// 开放帐号微信： 2；
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public string AccountType{ get; set; }
 
         /// <summary>
         /// 可选的 QQ 或微信 openid
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public string Uid{ get; set; }
 
         /// <summary>
         /// qq 或微信分配给网站或应用的 appid，用来
         /// 唯一标识网站或应用
         /// </summary>
-        [JsonProperty("AppIdU")]
+        [Newtonsoft.Json.JsonProperty("AppIdU")]
         public string AppIdU{ get; set; }
 
         /// <summary>
         /// WIFI MAC
         /// </summary>
-        [JsonProperty("WifiMac")]
+        [Newtonsoft.Json.JsonProperty("WifiMac")]
         public string WifiMac{ get; set; }
 
         /// <summary>
         /// WIFI 服务集标识
         /// </summary>
-        [JsonProperty("WifiSSID")]
+        [Newtonsoft.Json.JsonProperty("WifiSSID")]
         public string WifiSSID{ get; set; }
 
         /// <summary>
         /// WIFI-BSSID
         /// </summary>
-        [JsonProperty("WifiBSSID")]
+        [Newtonsoft.Json.JsonProperty("WifiBSSID")]
         public string WifiBSSID{ get; set; }
 
         /// <summary>
         /// 业务 ID，在多个业务中使用此服务，通过此
         /// ID 区分统计数据
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
         /// <summary>
@@ -148,7 +146,7 @@ namespace TencentCloud.Af.V20200226.Models
         /// 2：sha256
         /// 3：SM3
         /// </summary>
-        [JsonProperty("IdCryptoType")]
+        [Newtonsoft.Json.JsonProperty("IdCryptoType")]
         public string IdCryptoType{ get; set; }
 
         /// <summary>
@@ -157,7 +155,7 @@ namespace TencentCloud.Af.V20200226.Models
         /// 1：md5, 2：sha256
         /// 3：SM3
         /// </summary>
-        [JsonProperty("PhoneCryptoType")]
+        [Newtonsoft.Json.JsonProperty("PhoneCryptoType")]
         public string PhoneCryptoType{ get; set; }
 
         /// <summary>
@@ -165,7 +163,7 @@ namespace TencentCloud.Af.V20200226.Models
         /// 0：不加密（默认值）
         /// 1：md5
         /// </summary>
-        [JsonProperty("NameCryptoType")]
+        [Newtonsoft.Json.JsonProperty("NameCryptoType")]
         public string NameCryptoType{ get; set; }
 
 

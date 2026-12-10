@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityGroupRoutesRequest : AbstractModel
+    public class DescribeSecurityGroupRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由信息
         /// </summary>
-        [JsonProperty("InstanceRoute")]
+        [Newtonsoft.Json.JsonProperty("InstanceRoute")]
         public InstanceRoute InstanceRoute{ get; set; }
 
         /// <summary>
         /// 过滤器
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public RouteFilter[] Filters{ get; set; }
 
         /// <summary>
         /// 分页Offset,默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页Limit,默认20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 关键词,可根据实例id/实例名称/vip模糊搜索
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
 

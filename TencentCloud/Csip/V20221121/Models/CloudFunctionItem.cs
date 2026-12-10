@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudFunctionItem : AbstractModel
+    public class CloudFunctionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云函数名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 云函数状态
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// 云函数类型
         /// </summary>
-        [JsonProperty("FunctionType")]
+        [Newtonsoft.Json.JsonProperty("FunctionType")]
         public string FunctionType{ get; set; }
 
         /// <summary>
         /// 资源标签
         /// </summary>
-        [JsonProperty("InstanceTag")]
+        [Newtonsoft.Json.JsonProperty("InstanceTag")]
         public string InstanceTag{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 自定义域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 实例类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 租户ID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// 云函数状态展示内容
         /// </summary>
-        [JsonProperty("InstanceStatusDisplay")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatusDisplay")]
         public string InstanceStatusDisplay{ get; set; }
 
         /// <summary>
         /// 核心资产标签
         /// </summary>
-        [JsonProperty("CoreAssetFlag")]
+        [Newtonsoft.Json.JsonProperty("CoreAssetFlag")]
         public string CoreAssetFlag{ get; set; }
 
         /// <summary>
         /// 公网访问URL
         /// </summary>
-        [JsonProperty("PublicURL")]
+        [Newtonsoft.Json.JsonProperty("PublicURL")]
         public string PublicURL{ get; set; }
 
         /// <summary>
         /// 私网访问URL
         /// </summary>
-        [JsonProperty("PrivateURL")]
+        [Newtonsoft.Json.JsonProperty("PrivateURL")]
         public string PrivateURL{ get; set; }
 
         /// <summary>
         /// 所属账号
         /// </summary>
-        [JsonProperty("AccountInfo")]
+        [Newtonsoft.Json.JsonProperty("AccountInfo")]
         public string AccountInfo{ get; set; }
 
 

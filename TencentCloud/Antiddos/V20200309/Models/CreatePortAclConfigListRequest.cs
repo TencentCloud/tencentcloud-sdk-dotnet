@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePortAclConfigListRequest : AbstractModel
+    public class CreatePortAclConfigListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源实例ID列表
         /// </summary>
-        [JsonProperty("InstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdList")]
         public string[] InstanceIdList{ get; set; }
 
         /// <summary>
         /// 端口acl策略
         /// </summary>
-        [JsonProperty("AclConfig")]
+        [Newtonsoft.Json.JsonProperty("AclConfig")]
         public AclConfig AclConfig{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZookeeperRegionMyIdInfo : AbstractModel
+    public class ZookeeperRegionMyIdInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域信息
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// myid 的起始号段
         /// </summary>
-        [JsonProperty("MyIdStart")]
+        [Newtonsoft.Json.JsonProperty("MyIdStart")]
         public long? MyIdStart{ get; set; }
 
         /// <summary>
         /// myid 的结束号段
         /// </summary>
-        [JsonProperty("MyIdEnd")]
+        [Newtonsoft.Json.JsonProperty("MyIdEnd")]
         public long? MyIdEnd{ get; set; }
 
 

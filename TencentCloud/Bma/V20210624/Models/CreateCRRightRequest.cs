@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCRRightRequest : AbstractModel
+    public class CreateCRRightRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作品ID
         /// </summary>
-        [JsonProperty("WorkId")]
+        [Newtonsoft.Json.JsonProperty("WorkId")]
         public long? WorkId{ get; set; }
 
         /// <summary>
         /// 侵权链接
         /// </summary>
-        [JsonProperty("TortUrl")]
+        [Newtonsoft.Json.JsonProperty("TortUrl")]
         public string TortUrl{ get; set; }
 
         /// <summary>
         /// 侵权标题
         /// </summary>
-        [JsonProperty("TortTitle")]
+        [Newtonsoft.Json.JsonProperty("TortTitle")]
         public string TortTitle{ get; set; }
 
         /// <summary>
         /// 侵权平台
         /// </summary>
-        [JsonProperty("TortPlat")]
+        [Newtonsoft.Json.JsonProperty("TortPlat")]
         public string TortPlat{ get; set; }
 
         /// <summary>
         /// 发函结果回调地址
         /// </summary>
-        [JsonProperty("RightUrl")]
+        [Newtonsoft.Json.JsonProperty("RightUrl")]
         public string RightUrl{ get; set; }
 
         /// <summary>
         /// 授权书下载地址
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// 授权书生效日期
         /// </summary>
-        [JsonProperty("ValidStartDate")]
+        [Newtonsoft.Json.JsonProperty("ValidStartDate")]
         public string ValidStartDate{ get; set; }
 
         /// <summary>
         /// 授权书截止日期
         /// </summary>
-        [JsonProperty("ValidEndDate")]
+        [Newtonsoft.Json.JsonProperty("ValidEndDate")]
         public string ValidEndDate{ get; set; }
 
         /// <summary>
         /// 委托书下载地址
         /// </summary>
-        [JsonProperty("CommFileUrl")]
+        [Newtonsoft.Json.JsonProperty("CommFileUrl")]
         public string CommFileUrl{ get; set; }
 
         /// <summary>
         /// 委托书生效日期
         /// </summary>
-        [JsonProperty("CommValidStartDate")]
+        [Newtonsoft.Json.JsonProperty("CommValidStartDate")]
         public string CommValidStartDate{ get; set; }
 
         /// <summary>
         /// 委托书截止日期
         /// </summary>
-        [JsonProperty("CommValidEndDate")]
+        [Newtonsoft.Json.JsonProperty("CommValidEndDate")]
         public string CommValidEndDate{ get; set; }
 
         /// <summary>
         /// 主页下载地址
         /// </summary>
-        [JsonProperty("HomeFileUrl")]
+        [Newtonsoft.Json.JsonProperty("HomeFileUrl")]
         public string HomeFileUrl{ get; set; }
 
         /// <summary>
         /// 主页生效日期
         /// </summary>
-        [JsonProperty("HomeValidStartDate")]
+        [Newtonsoft.Json.JsonProperty("HomeValidStartDate")]
         public string HomeValidStartDate{ get; set; }
 
         /// <summary>
         /// 主页截止日期
         /// </summary>
-        [JsonProperty("HomeValidEndDate")]
+        [Newtonsoft.Json.JsonProperty("HomeValidEndDate")]
         public string HomeValidEndDate{ get; set; }
 
         /// <summary>
         /// 是否著作权人：0-否 1-是
         /// </summary>
-        [JsonProperty("IsProducer")]
+        [Newtonsoft.Json.JsonProperty("IsProducer")]
         public string IsProducer{ get; set; }
 
         /// <summary>
         /// 存证证书下载地址
         /// </summary>
-        [JsonProperty("EvidenceFileUrl")]
+        [Newtonsoft.Json.JsonProperty("EvidenceFileUrl")]
         public string EvidenceFileUrl{ get; set; }
 
         /// <summary>
         /// 存证证书生效日期
         /// </summary>
-        [JsonProperty("EvidenceValidStartDate")]
+        [Newtonsoft.Json.JsonProperty("EvidenceValidStartDate")]
         public string EvidenceValidStartDate{ get; set; }
 
         /// <summary>
         /// 存证证书截止日期
         /// </summary>
-        [JsonProperty("EvidenceValidEndDate")]
+        [Newtonsoft.Json.JsonProperty("EvidenceValidEndDate")]
         public string EvidenceValidEndDate{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableInfo : AbstractModel
+    public class TableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 单元格内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cells")]
+        [Newtonsoft.Json.JsonProperty("Cells")]
         public TableCellInfo[] Cells{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 无线表格：在表格内部，无横线/竖线纵跨整个表格的宽/高。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 右上角，右下角，左下角）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableCoordPoint")]
+        [Newtonsoft.Json.JsonProperty("TableCoordPoint")]
         public Coord[] TableCoordPoint{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParseNotificationRequest : AbstractModel
+    public class ParseNotificationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 从 CMQ 获取到的事件通知内容。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

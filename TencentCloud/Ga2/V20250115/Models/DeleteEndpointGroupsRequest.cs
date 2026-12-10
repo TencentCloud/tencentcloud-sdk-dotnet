@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteEndpointGroupsRequest : AbstractModel
+    public class DeleteEndpointGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全球加速实例ID。
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// 监听器ID。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 终端节点组ID。
         /// </summary>
-        [JsonProperty("EndpointGroupIds")]
+        [Newtonsoft.Json.JsonProperty("EndpointGroupIds")]
         public string[] EndpointGroupIds{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Eis.V20200715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListEisConnectorsRequest : AbstractModel
+    public class ListEisConnectorsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接器名称,非必输，如输入则按照输入值模糊匹配
         /// </summary>
-        [JsonProperty("ConnectorName")]
+        [Newtonsoft.Json.JsonProperty("ConnectorName")]
         public string ConnectorName{ get; set; }
 
         /// <summary>
         /// 分页参数,数据偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页参数,每页显示的条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

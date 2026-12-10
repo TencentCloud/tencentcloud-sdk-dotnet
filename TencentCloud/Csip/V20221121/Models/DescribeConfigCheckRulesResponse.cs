@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConfigCheckRulesResponse : AbstractModel
+    public class DescribeConfigCheckRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 风险规则数量
+        /// <p>风险规则数量</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// 风险规则列表
+        /// <p>风险规则列表</p>
         /// </summary>
-        [JsonProperty("RuleList")]
+        [Newtonsoft.Json.JsonProperty("RuleList")]
         public RiskRuleInfo[] RuleList{ get; set; }
 
         /// <summary>
-        /// 云厂商类型选项
+        /// <p>云厂商类型选项</p>
         /// </summary>
-        [JsonProperty("ProviderList")]
+        [Newtonsoft.Json.JsonProperty("ProviderList")]
         public AttributeOptionSet[] ProviderList{ get; set; }
 
         /// <summary>
-        /// 风险等级类型选项
+        /// <p>风险等级类型选项</p>
         /// </summary>
-        [JsonProperty("RiskLevelList")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelList")]
         public AttributeOptionSet[] RiskLevelList{ get; set; }
 
         /// <summary>
-        /// 处置分类选项
+        /// <p>处置分类选项</p>
         /// </summary>
-        [JsonProperty("DispositionTypeList")]
+        [Newtonsoft.Json.JsonProperty("DispositionTypeList")]
         public AttributeOptionSet[] DispositionTypeList{ get; set; }
 
         /// <summary>
-        /// 检查类型选项
+        /// <p>检查类型选项</p>
         /// </summary>
-        [JsonProperty("CheckTypeList")]
+        [Newtonsoft.Json.JsonProperty("CheckTypeList")]
         public AttributeOptionSet[] CheckTypeList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

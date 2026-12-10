@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMigrationRequest : AbstractModel
+    public class ModifyMigrationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 迁移任务ID
         /// </summary>
-        [JsonProperty("MigrateId")]
+        [Newtonsoft.Json.JsonProperty("MigrateId")]
         public ulong? MigrateId{ get; set; }
 
         /// <summary>
         /// 新的迁移任务的名称，若不填则不修改
         /// </summary>
-        [JsonProperty("MigrateName")]
+        [Newtonsoft.Json.JsonProperty("MigrateName")]
         public string MigrateName{ get; set; }
 
         /// <summary>
         /// 新的迁移类型（1:结构迁移 2:数据迁移 3:增量同步），若不填则不修改
         /// </summary>
-        [JsonProperty("MigrateType")]
+        [Newtonsoft.Json.JsonProperty("MigrateType")]
         public ulong? MigrateType{ get; set; }
 
         /// <summary>
         /// 迁移源的类型 1:TencentDB for SQLServer 2:云服务器自建SQLServer数据库 4:SQLServer备份还原 5:SQLServer备份还原（COS方式），若不填则不修改
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// 迁移源，若不填则不修改
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public MigrateSource Source{ get; set; }
 
         /// <summary>
         /// 迁移目标，若不填则不修改
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public MigrateTarget Target{ get; set; }
 
         /// <summary>
         /// 迁移DB对象 ，离线迁移（SourceType=4或SourceType=5）不使用，若不填则不修改
         /// </summary>
-        [JsonProperty("MigrateDBSet")]
+        [Newtonsoft.Json.JsonProperty("MigrateDBSet")]
         public MigrateDB[] MigrateDBSet{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricObjectMeaning : AbstractModel
+    public class MetricObjectMeaning : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标英文解释
         /// </summary>
-        [JsonProperty("En")]
+        [Newtonsoft.Json.JsonProperty("En")]
         public string En{ get; set; }
 
         /// <summary>
         /// 指标中文解释
         /// </summary>
-        [JsonProperty("Zh")]
+        [Newtonsoft.Json.JsonProperty("Zh")]
         public string Zh{ get; set; }
 
 

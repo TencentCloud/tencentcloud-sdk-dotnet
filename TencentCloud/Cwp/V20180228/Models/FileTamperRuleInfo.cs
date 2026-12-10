@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileTamperRuleInfo : AbstractModel
+    public class FileTamperRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 规则类型 0 ：系统规则  1：用户规则
         /// </summary>
-        [JsonProperty("RuleCategory")]
+        [Newtonsoft.Json.JsonProperty("RuleCategory")]
         public ulong? RuleCategory{ get; set; }
 
         /// <summary>
         /// 影响主机数
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public ulong? HostCount{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 状态 0: 启用 1: 已关闭
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 规则id，系统的规则时为0。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 是否是全局的 0：否 ，1：是
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// 风险等级 0：无， 1: 高危， 2:中危， 3: 低危
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 子规则写条目数
         /// </summary>
-        [JsonProperty("WriteRuleCount")]
+        [Newtonsoft.Json.JsonProperty("WriteRuleCount")]
         public ulong? WriteRuleCount{ get; set; }
 
         /// <summary>
         /// 子规则读条目数
         /// </summary>
-        [JsonProperty("ReadRuleCount")]
+        [Newtonsoft.Json.JsonProperty("ReadRuleCount")]
         public ulong? ReadRuleCount{ get; set; }
 
         /// <summary>
         /// 子规则读写条目数
         /// </summary>
-        [JsonProperty("ReadWriteRuleCount")]
+        [Newtonsoft.Json.JsonProperty("ReadWriteRuleCount")]
         public ulong? ReadWriteRuleCount{ get; set; }
 
         /// <summary>
@@ -102,7 +100,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>write 修改文件</li>
         /// <li>read-write 读取修改文件</li>
         /// </summary>
-        [JsonProperty("FileAction")]
+        [Newtonsoft.Json.JsonProperty("FileAction")]
         public string FileAction{ get; set; }
 
         /// <summary>
@@ -110,7 +108,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>cur 仅对当前加白</li>
         /// <li>all 所有符合条件加白</li>
         /// </summary>
-        [JsonProperty("AddWhiteType")]
+        [Newtonsoft.Json.JsonProperty("AddWhiteType")]
         public string AddWhiteType{ get; set; }
 
 

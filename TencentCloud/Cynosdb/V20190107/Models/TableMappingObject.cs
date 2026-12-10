@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableMappingObject : AbstractModel
+    public class TableMappingObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源端实例Id
         /// </summary>
-        [JsonProperty("SrcInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceId")]
         public string SrcInstanceId{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 表名
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 映射数据库名称
         /// </summary>
-        [JsonProperty("MapDatabaseName")]
+        [Newtonsoft.Json.JsonProperty("MapDatabaseName")]
         public string MapDatabaseName{ get; set; }
 
         /// <summary>
         /// 映射表名
         /// </summary>
-        [JsonProperty("MapTableName")]
+        [Newtonsoft.Json.JsonProperty("MapTableName")]
         public string MapTableName{ get; set; }
 
         /// <summary>
         /// 同步状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 同步进度
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public float? Process{ get; set; }
 
         /// <summary>
         /// 延迟
         /// </summary>
-        [JsonProperty("Lag")]
+        [Newtonsoft.Json.JsonProperty("Lag")]
         public long? Lag{ get; set; }
 
         /// <summary>
         /// 消息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 是否为主表
         /// </summary>
-        [JsonProperty("IsPrimary")]
+        [Newtonsoft.Json.JsonProperty("IsPrimary")]
         public bool? IsPrimary{ get; set; }
 
         /// <summary>
         /// 虚拟列填充值
         /// </summary>
-        [JsonProperty("VirtualColValue")]
+        [Newtonsoft.Json.JsonProperty("VirtualColValue")]
         public string VirtualColValue{ get; set; }
 
 

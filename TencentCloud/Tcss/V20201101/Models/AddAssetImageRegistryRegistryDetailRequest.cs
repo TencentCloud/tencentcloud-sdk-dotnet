@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddAssetImageRegistryRegistryDetailRequest : AbstractModel
+    public class AddAssetImageRegistryRegistryDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// 密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 仓库url
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 仓库类型，列表：harbor,quay,jfrog,aws,azure,other-tcr
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// 网络类型，列表：public（公网）
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// 仓库版本
         /// </summary>
-        [JsonProperty("RegistryVersion")]
+        [Newtonsoft.Json.JsonProperty("RegistryVersion")]
         public string RegistryVersion{ get; set; }
 
         /// <summary>
         /// 区域，列表：default（默认）
         /// </summary>
-        [JsonProperty("RegistryRegion")]
+        [Newtonsoft.Json.JsonProperty("RegistryRegion")]
         public string RegistryRegion{ get; set; }
 
         /// <summary>
         /// 限速
         /// </summary>
-        [JsonProperty("SpeedLimit")]
+        [Newtonsoft.Json.JsonProperty("SpeedLimit")]
         public long? SpeedLimit{ get; set; }
 
         /// <summary>
         /// 安全模式（证书校验）：0（默认） 非安全模式（跳过证书校验）：1
         /// </summary>
-        [JsonProperty("Insecure")]
+        [Newtonsoft.Json.JsonProperty("Insecure")]
         public ulong? Insecure{ get; set; }
 
         /// <summary>
         /// 联通性检测的记录ID
         /// </summary>
-        [JsonProperty("ConnDetectConfig")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectConfig")]
         public ConnDetectConfig[] ConnDetectConfig{ get; set; }
 
         /// <summary>
         /// 是否自动授权&扫描，选择全量同步时只针对最新版本镜像，增量同步时则包含所有新增镜像
         /// </summary>
-        [JsonProperty("NeedScan")]
+        [Newtonsoft.Json.JsonProperty("NeedScan")]
         public bool? NeedScan{ get; set; }
 
         /// <summary>
         /// 同步方式，0全量同步，1增量同步
         /// </summary>
-        [JsonProperty("SyncMode")]
+        [Newtonsoft.Json.JsonProperty("SyncMode")]
         public ulong? SyncMode{ get; set; }
 
         /// <summary>
         /// webhook接入地址
         /// </summary>
-        [JsonProperty("WebhookUrl")]
+        [Newtonsoft.Json.JsonProperty("WebhookUrl")]
         public string WebhookUrl{ get; set; }
 
         /// <summary>
         /// webhook接入token
         /// </summary>
-        [JsonProperty("WebhookToken")]
+        [Newtonsoft.Json.JsonProperty("WebhookToken")]
         public string WebhookToken{ get; set; }
 
         /// <summary>
         /// tcr实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

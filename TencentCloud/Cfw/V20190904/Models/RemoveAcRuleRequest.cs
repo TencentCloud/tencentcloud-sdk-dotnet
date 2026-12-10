@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveAcRuleRequest : AbstractModel
+    public class RemoveAcRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则的uuid，可通过查询规则列表获取
         /// </summary>
-        [JsonProperty("RuleUuid")]
+        [Newtonsoft.Json.JsonProperty("RuleUuid")]
         public long? RuleUuid{ get; set; }
 
 

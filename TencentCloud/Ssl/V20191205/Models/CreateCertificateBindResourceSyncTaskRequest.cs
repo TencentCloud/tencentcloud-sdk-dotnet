@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCertificateBindResourceSyncTaskRequest : AbstractModel
+    public class CreateCertificateBindResourceSyncTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书ID列表，总数不能超过100
         /// </summary>
-        [JsonProperty("CertificateIds")]
+        [Newtonsoft.Json.JsonProperty("CertificateIds")]
         public string[] CertificateIds{ get; set; }
 
         /// <summary>
         /// 是否使用缓存， 1使用缓存，0不使用缓存； 默认为1使用缓存； 若当前证书ID存在半小时已完成的任务， 则使用缓存的情况下， 会读取半小时内离当前时间最近的查询结果
         /// </summary>
-        [JsonProperty("IsCache")]
+        [Newtonsoft.Json.JsonProperty("IsCache")]
         public ulong? IsCache{ get; set; }
 
 

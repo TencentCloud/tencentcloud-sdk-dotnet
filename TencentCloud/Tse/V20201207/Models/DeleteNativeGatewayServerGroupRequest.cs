@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNativeGatewayServerGroupRequest : AbstractModel
+    public class DeleteNativeGatewayServerGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关实例id。
         /// 只支持后付费实例
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 网关分组id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

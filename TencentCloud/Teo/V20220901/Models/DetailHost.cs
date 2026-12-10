@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailHost : AbstractModel
+    public class DetailHost : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -36,49 +34,49 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> online：已启动；</li>
         /// <li> offline：已关闭。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 域名。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 站点名称。
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 分配的Cname域名
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// 资源ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 锁状态。
         /// </summary>
-        [JsonProperty("Lock")]
+        [Newtonsoft.Json.JsonProperty("Lock")]
         public long? Lock{ get; set; }
 
         /// <summary>
         /// 域名状态类型。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
@@ -87,98 +85,98 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> mainland：中国大陆；</li>
         /// <li> overseas：境外区域。</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 加速类型配置项。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccelerateType")]
+        [Newtonsoft.Json.JsonProperty("AccelerateType")]
         public AccelerateType AccelerateType{ get; set; }
 
         /// <summary>
         /// Https配置项。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Https")]
+        [Newtonsoft.Json.JsonProperty("Https")]
         public Https Https{ get; set; }
 
         /// <summary>
         /// 缓存配置项。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CacheConfig")]
+        [Newtonsoft.Json.JsonProperty("CacheConfig")]
         public CacheConfig CacheConfig{ get; set; }
 
         /// <summary>
         /// 源站配置项。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public Origin Origin{ get; set; }
 
         /// <summary>
         /// 安全类型。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityType")]
+        [Newtonsoft.Json.JsonProperty("SecurityType")]
         public SecurityType SecurityType{ get; set; }
 
         /// <summary>
         /// 缓存键配置项。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CacheKey")]
+        [Newtonsoft.Json.JsonProperty("CacheKey")]
         public CacheKey CacheKey{ get; set; }
 
         /// <summary>
         /// 智能压缩配置项。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public Compression Compression{ get; set; }
 
         /// <summary>
         /// Waf防护配置项。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Waf")]
+        [Newtonsoft.Json.JsonProperty("Waf")]
         public Waf Waf{ get; set; }
 
         /// <summary>
         /// CC防护配置项。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CC")]
+        [Newtonsoft.Json.JsonProperty("CC")]
         public CC CC{ get; set; }
 
         /// <summary>
         /// DDoS防护配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DDoS")]
+        [Newtonsoft.Json.JsonProperty("DDoS")]
         public DDoS DDoS{ get; set; }
 
         /// <summary>
         /// 智能路由配置项。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SmartRouting")]
+        [Newtonsoft.Json.JsonProperty("SmartRouting")]
         public SmartRouting SmartRouting{ get; set; }
 
         /// <summary>
         /// Ipv6访问配置项。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public Ipv6 Ipv6{ get; set; }
 
         /// <summary>
         /// 回源时是否携带客户端IP所属地域信息的配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientIpCountry")]
+        [Newtonsoft.Json.JsonProperty("ClientIpCountry")]
         public ClientIpCountry ClientIpCountry{ get; set; }
 
 

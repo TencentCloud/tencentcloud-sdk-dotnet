@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecLogJoinInfo : AbstractModel
+    public class SecLogJoinInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 已接入普通主机数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 已接入超级节点数量
         /// </summary>
-        [JsonProperty("SuperNodeCount")]
+        [Newtonsoft.Json.JsonProperty("SuperNodeCount")]
         public ulong? SuperNodeCount{ get; set; }
 
         /// <summary>
         /// 是否已接入(true:已接入 false:未接入)
         /// </summary>
-        [JsonProperty("IsJoined")]
+        [Newtonsoft.Json.JsonProperty("IsJoined")]
         public bool? IsJoined{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// k8sApi: "k8s_api"
         /// )
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// 已接入集群数量
         /// </summary>
-        [JsonProperty("ClusterCount")]
+        [Newtonsoft.Json.JsonProperty("ClusterCount")]
         public ulong? ClusterCount{ get; set; }
 
 

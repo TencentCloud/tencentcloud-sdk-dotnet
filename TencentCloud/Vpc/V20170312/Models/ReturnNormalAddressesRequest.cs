@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReturnNormalAddressesRequest : AbstractModel
+    public class ReturnNormalAddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 普通公网IP 的 IP 地址，可以使用[DescribeAddresses](https://cloud.tencent.com/document/product/215/16702)接口获取AddressIps。
         /// </summary>
-        [JsonProperty("AddressIps")]
+        [Newtonsoft.Json.JsonProperty("AddressIps")]
         public string[] AddressIps{ get; set; }
 
 

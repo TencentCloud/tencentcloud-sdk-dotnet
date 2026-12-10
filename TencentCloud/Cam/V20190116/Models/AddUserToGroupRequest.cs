@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddUserToGroupRequest : AbstractModel
+    public class AddUserToGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 添加的子用户 UIN/UID 和用户组 ID 关联关系
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public GroupIdOfUidInfo[] Info{ get; set; }
 
 

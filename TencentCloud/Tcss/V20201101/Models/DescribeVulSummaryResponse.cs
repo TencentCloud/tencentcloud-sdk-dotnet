@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulSummaryResponse : AbstractModel
+    public class DescribeVulSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞总数量
         /// </summary>
-        [JsonProperty("VulTotalCount")]
+        [Newtonsoft.Json.JsonProperty("VulTotalCount")]
         public long? VulTotalCount{ get; set; }
 
         /// <summary>
         /// 严重及高危漏洞数量
         /// </summary>
-        [JsonProperty("SeriousVulCount")]
+        [Newtonsoft.Json.JsonProperty("SeriousVulCount")]
         public long? SeriousVulCount{ get; set; }
 
         /// <summary>
         /// 重点关注漏洞数量
         /// </summary>
-        [JsonProperty("SuggestVulCount")]
+        [Newtonsoft.Json.JsonProperty("SuggestVulCount")]
         public long? SuggestVulCount{ get; set; }
 
         /// <summary>
         /// 有Poc或者Exp的漏洞数量
         /// </summary>
-        [JsonProperty("PocExpLevelVulCount")]
+        [Newtonsoft.Json.JsonProperty("PocExpLevelVulCount")]
         public long? PocExpLevelVulCount{ get; set; }
 
         /// <summary>
         /// 有远程Exp的漏洞数量
         /// </summary>
-        [JsonProperty("RemoteExpLevelVulCount")]
+        [Newtonsoft.Json.JsonProperty("RemoteExpLevelVulCount")]
         public long? RemoteExpLevelVulCount{ get; set; }
 
         /// <summary>
         /// 受严重或高危漏洞影响的最新版本镜像数
         /// </summary>
-        [JsonProperty("SeriousVulNewestImageCount")]
+        [Newtonsoft.Json.JsonProperty("SeriousVulNewestImageCount")]
         public long? SeriousVulNewestImageCount{ get; set; }
 
         /// <summary>
         /// 系统漏洞重点关注数
         /// </summary>
-        [JsonProperty("SystemVulnerabilityFocusCount")]
+        [Newtonsoft.Json.JsonProperty("SystemVulnerabilityFocusCount")]
         public long? SystemVulnerabilityFocusCount{ get; set; }
 
         /// <summary>
         /// web漏洞重点关注数
         /// </summary>
-        [JsonProperty("WebVulnerabilityFocusCount")]
+        [Newtonsoft.Json.JsonProperty("WebVulnerabilityFocusCount")]
         public long? WebVulnerabilityFocusCount{ get; set; }
 
         /// <summary>
         /// 受影响本地镜像数
         /// </summary>
-        [JsonProperty("SeriousVulnerabilityLocalImageCount")]
+        [Newtonsoft.Json.JsonProperty("SeriousVulnerabilityLocalImageCount")]
         public long? SeriousVulnerabilityLocalImageCount{ get; set; }
 
         /// <summary>
         /// 受影响仓库镜像数
         /// </summary>
-        [JsonProperty("SeriousVulnerabilityRegistryImageCount")]
+        [Newtonsoft.Json.JsonProperty("SeriousVulnerabilityRegistryImageCount")]
         public long? SeriousVulnerabilityRegistryImageCount{ get; set; }
 
         /// <summary>
         /// 应急漏洞数量
         /// </summary>
-        [JsonProperty("EmergencyVulnerabilityCount")]
+        [Newtonsoft.Json.JsonProperty("EmergencyVulnerabilityCount")]
         public long? EmergencyVulnerabilityCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

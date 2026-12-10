@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Asw.V20200722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExecutionHistoryRequest : AbstractModel
+    public class DescribeExecutionHistoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行资源名
         /// </summary>
-        [JsonProperty("ExecutionResourceName")]
+        [Newtonsoft.Json.JsonProperty("ExecutionResourceName")]
         public string ExecutionResourceName{ get; set; }
 
 

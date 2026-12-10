@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMaintainPeriodConfigRequest : AbstractModel
+    public class ModifyMaintainPeriodConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 维护开始时间，单位为秒，如3:00为10800
         /// </summary>
-        [JsonProperty("MaintainStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaintainStartTime")]
         public long? MaintainStartTime{ get; set; }
 
         /// <summary>
         /// 维护持续时间，单位为秒，如1小时为3600
         /// </summary>
-        [JsonProperty("MaintainDuration")]
+        [Newtonsoft.Json.JsonProperty("MaintainDuration")]
         public long? MaintainDuration{ get; set; }
 
         /// <summary>
         /// 每周维护日期，日期取值范围[Mon, Tue, Wed, Thu, Fri, Sat, Sun]
         /// </summary>
-        [JsonProperty("MaintainWeekDays")]
+        [Newtonsoft.Json.JsonProperty("MaintainWeekDays")]
         public string[] MaintainWeekDays{ get; set; }
 
 

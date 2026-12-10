@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TraceStatus : AbstractModel
+    public class TraceStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备TID
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
         /// <summary>
         /// 设备追踪状态
         /// </summary>
-        [JsonProperty("IsExist")]
+        [Newtonsoft.Json.JsonProperty("IsExist")]
         public bool? IsExist{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNodePoolsElasticityStrengthRequest : AbstractModel
+    public class DescribeNodePoolsElasticityStrengthRequest : TencentCloud.Common.AbstractModel
     {
         
 

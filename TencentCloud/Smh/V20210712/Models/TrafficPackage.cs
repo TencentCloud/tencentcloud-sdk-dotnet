@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficPackage : AbstractModel
+    public class TrafficPackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量资源包所抵扣的实例 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 专属域名。如果实例无专属域名，则该属性为 null。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 流量资源包来源类型，0 为付费购买，1 为赠送。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 总流量，单位为 Bytes，由于数字类型精度限制，该字段为 String 类型。
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public string Size{ get; set; }
 
         /// <summary>
         /// 总流量，单位为 GB
         /// </summary>
-        [JsonProperty("SizeGB")]
+        [Newtonsoft.Json.JsonProperty("SizeGB")]
         public ulong? SizeGB{ get; set; }
 
         /// <summary>
         /// 剩余流量，单位为 Bytes，由于数字类型精度限制，该字段为 String 类型。
         /// </summary>
-        [JsonProperty("Remain")]
+        [Newtonsoft.Json.JsonProperty("Remain")]
         public string Remain{ get; set; }
 
         /// <summary>
         /// 已使用流量，单位为 Bytes，由于数字类型精度限制，该字段为 String 类型。
         /// </summary>
-        [JsonProperty("Used")]
+        [Newtonsoft.Json.JsonProperty("Used")]
         public string Used{ get; set; }
 
         /// <summary>
         /// 已使用百分比，由于数字类型精度限制，该字段为 String 类型。
         /// </summary>
-        [JsonProperty("UsedPercentage")]
+        [Newtonsoft.Json.JsonProperty("UsedPercentage")]
         public string UsedPercentage{ get; set; }
 
         /// <summary>
         /// 生效时间，即流量资源包的订购时间
         /// </summary>
-        [JsonProperty("EffectiveTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveTime")]
         public string EffectiveTime{ get; set; }
 
         /// <summary>
         /// 过期时间，即所抵扣的实例的过期时间。如果流量资源包所抵扣的实例为按量计费或永久有效实例，该属性为 null。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BootstrapAction : AbstractModel
+    public class BootstrapAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 脚本位置，支持cos上的文件，且只支持https协议。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Emr.V20190103.Models
         /// clusterBefore 表示在集群初始化前执行。
         /// clusterAfter 表示在集群初始化后执行。
         /// </summary>
-        [JsonProperty("WhenRun")]
+        [Newtonsoft.Json.JsonProperty("WhenRun")]
         public string WhenRun{ get; set; }
 
         /// <summary>
         /// 脚本参数
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string[] Args{ get; set; }
 
 

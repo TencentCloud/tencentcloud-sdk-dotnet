@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVodDomainConfigRequest : AbstractModel
+    public class ModifyVodDomainConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>域名。</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p><b>点播<a href="/document/product/266/14574">应用</a> ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p><a href="/document/product/266/14046">Referer 防盗链</a>规则。</p>
         /// </summary>
-        [JsonProperty("RefererAuthPolicy")]
+        [Newtonsoft.Json.JsonProperty("RefererAuthPolicy")]
         public RefererAuthPolicy RefererAuthPolicy{ get; set; }
 
         /// <summary>
         /// <p><a href="/document/product/266/14047">Key 防盗链</a>规则。</p>
         /// </summary>
-        [JsonProperty("UrlSignatureAuthPolicy")]
+        [Newtonsoft.Json.JsonProperty("UrlSignatureAuthPolicy")]
         public UrlSignatureAuthPolicy UrlSignatureAuthPolicy{ get; set; }
 
         /// <summary>
         /// <p>QUIC 配置。</p>
         /// </summary>
-        [JsonProperty("QUICConfig")]
+        [Newtonsoft.Json.JsonProperty("QUICConfig")]
         public DomainQUICConfig QUICConfig{ get; set; }
 
         /// <summary>
         /// <p>IP 访问限制规则。</p>
         /// </summary>
-        [JsonProperty("IPFilterPolicy")]
+        [Newtonsoft.Json.JsonProperty("IPFilterPolicy")]
         public IPFilterPolicy IPFilterPolicy{ get; set; }
 
 

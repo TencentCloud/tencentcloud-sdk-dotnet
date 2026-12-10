@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCasterOutputInfoRequest : AbstractModel
+    public class ModifyCasterOutputInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导播台ID。
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public ulong? CasterId{ get; set; }
 
         /// <summary>
         /// 导播台推流参数信息。
         /// </summary>
-        [JsonProperty("OutputInfo")]
+        [Newtonsoft.Json.JsonProperty("OutputInfo")]
         public CasterOutputInfo OutputInfo{ get; set; }
 
 

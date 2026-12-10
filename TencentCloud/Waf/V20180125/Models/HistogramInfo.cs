@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HistogramInfo : AbstractModel
+    public class HistogramInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 统计周期内的日志条数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 按 period 取整后的 unix timestamp： 单位毫秒
         /// </summary>
-        [JsonProperty("BTime")]
+        [Newtonsoft.Json.JsonProperty("BTime")]
         public long? BTime{ get; set; }
 
 

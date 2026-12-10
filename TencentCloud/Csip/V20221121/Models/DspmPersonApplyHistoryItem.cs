@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmPersonApplyHistoryItem : AbstractModel
+    public class DspmPersonApplyHistoryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 姓名
         /// </summary>
-        [JsonProperty("PersonName")]
+        [Newtonsoft.Json.JsonProperty("PersonName")]
         public string PersonName{ get; set; }
 
         /// <summary>
         /// 手机号
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 访问权限生效时间。
         /// </summary>
-        [JsonProperty("ValidateFrom")]
+        [Newtonsoft.Json.JsonProperty("ValidateFrom")]
         public string ValidateFrom{ get; set; }
 
         /// <summary>
         /// 访问权限失效时间。
         /// </summary>
-        [JsonProperty("ValidateTo")]
+        [Newtonsoft.Json.JsonProperty("ValidateTo")]
         public string ValidateTo{ get; set; }
 
         /// <summary>
         /// 访问权限有效时间。单位毫秒。
         /// </summary>
-        [JsonProperty("ValidatePeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidatePeriod")]
         public long? ValidatePeriod{ get; set; }
 
         /// <summary>
         /// 权限信息。
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public DspmDbAccountPrivilege Privilege{ get; set; }
 
         /// <summary>
         /// 是否有效。0-无效；1-有效。
         /// </summary>
-        [JsonProperty("ValidStatus")]
+        [Newtonsoft.Json.JsonProperty("ValidStatus")]
         public long? ValidStatus{ get; set; }
 
 

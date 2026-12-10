@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostMetricConfig : AbstractModel
+    public class HostMetricConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 采集配置 id
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// 采集配置名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 采集频率,单位ms
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// 采集项.
         /// </summary>
-        [JsonProperty("HostMetricItems")]
+        [Newtonsoft.Json.JsonProperty("HostMetricItems")]
         public HostMetricItem[] HostMetricItems{ get; set; }
 
         /// <summary>
         /// 机器组 id 列表
         /// </summary>
-        [JsonProperty("MachineGroupIds")]
+        [Newtonsoft.Json.JsonProperty("MachineGroupIds")]
         public string[] MachineGroupIds{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
 

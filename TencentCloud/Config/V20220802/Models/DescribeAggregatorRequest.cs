@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAggregatorRequest : AbstractModel
+    public class DescribeAggregatorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账号组ID</p>
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// <p>账号组创建者ID</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public ulong? OwnerUin{ get; set; }
 
 

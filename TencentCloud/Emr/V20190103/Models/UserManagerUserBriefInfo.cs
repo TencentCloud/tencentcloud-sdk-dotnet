@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserManagerUserBriefInfo : AbstractModel
+    public class UserManagerUserBriefInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>用户所属的组</p>
         /// </summary>
-        [JsonProperty("UserGroup")]
+        [Newtonsoft.Json.JsonProperty("UserGroup")]
         public string UserGroup{ get; set; }
 
         /// <summary>
         /// <p>Manager表示管理员、NormalUser表示普通用户</p>
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
         /// <summary>
         /// <p>用户创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>是否可以下载用户对应的keytab文件，对开启kerberos的集群才有意义</p>
         /// </summary>
-        [JsonProperty("SupportDownLoadKeyTab")]
+        [Newtonsoft.Json.JsonProperty("SupportDownLoadKeyTab")]
         public bool? SupportDownLoadKeyTab{ get; set; }
 
         /// <summary>
         /// <p>keytab文件的下载地址</p>
         /// </summary>
-        [JsonProperty("DownLoadKeyTabUrl")]
+        [Newtonsoft.Json.JsonProperty("DownLoadKeyTabUrl")]
         public string DownLoadKeyTabUrl{ get; set; }
 
         /// <summary>
         /// <p>用户组</p>
         /// </summary>
-        [JsonProperty("Groups")]
+        [Newtonsoft.Json.JsonProperty("Groups")]
         public string[] Groups{ get; set; }
 
         /// <summary>
         /// <p>客户UIN</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>用户状态</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// <p>是否展示密码更新时间</p>
         /// </summary>
-        [JsonProperty("DisplayPasswdUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("DisplayPasswdUpdateTime")]
         public bool? DisplayPasswdUpdateTime{ get; set; }
 
         /// <summary>
         /// <p>密码最近更新时间</p>
         /// </summary>
-        [JsonProperty("PasswdUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("PasswdUpdateTime")]
         public string PasswdUpdateTime{ get; set; }
 
         /// <summary>
         /// <p>已经使用的天数</p><p>单位：天</p>
         /// </summary>
-        [JsonProperty("PasswdUsedDay")]
+        [Newtonsoft.Json.JsonProperty("PasswdUsedDay")]
         public long? PasswdUsedDay{ get; set; }
 
         /// <summary>
         /// <p>已经使用的小时数</p><p>单位：时</p>
         /// </summary>
-        [JsonProperty("PasswdUsedHour")]
+        [Newtonsoft.Json.JsonProperty("PasswdUsedHour")]
         public long? PasswdUsedHour{ get; set; }
 
 

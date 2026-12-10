@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchDataEngineRequest : AbstractModel
+    public class SwitchDataEngineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主集群名称
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// 是否开启备集群
         /// </summary>
-        [JsonProperty("StartStandbyCluster")]
+        [Newtonsoft.Json.JsonProperty("StartStandbyCluster")]
         public bool? StartStandbyCluster{ get; set; }
 
 

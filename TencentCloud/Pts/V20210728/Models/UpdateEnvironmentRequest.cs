@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateEnvironmentRequest : AbstractModel
+    public class UpdateEnvironmentRequest : TencentCloud.Common.AbstractModel
     {
         
 

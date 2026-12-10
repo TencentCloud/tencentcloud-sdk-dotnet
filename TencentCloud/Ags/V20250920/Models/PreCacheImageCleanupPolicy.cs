@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreCacheImageCleanupPolicy : AbstractModel
+    public class PreCacheImageCleanupPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自动清理策略ID</p>
         /// </summary>
-        [JsonProperty("CleanupPolicyId")]
+        [Newtonsoft.Json.JsonProperty("CleanupPolicyId")]
         public string CleanupPolicyId{ get; set; }
 
         /// <summary>
         /// <p>自动清理策略名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>策略启用配置</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库地址</p><p>精准匹配，空串表示不限域名</p>
         /// </summary>
-        [JsonProperty("RegistryHost")]
+        [Newtonsoft.Json.JsonProperty("RegistryHost")]
         public string RegistryHost{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库名</p><p>正则匹配，匹配 命名空间/仓库 完整路径，非锚定子串匹配，语法与 TCR 预热触发器一致；空串表示全部 Repo</p>
         /// </summary>
-        [JsonProperty("RepoPattern")]
+        [Newtonsoft.Json.JsonProperty("RepoPattern")]
         public string RepoPattern{ get; set; }
 
         /// <summary>
         /// <p>闲置过期清理时间</p><p>规范化正数时长，例如 7d</p>
         /// </summary>
-        [JsonProperty("IdleTTL")]
+        [Newtonsoft.Json.JsonProperty("IdleTTL")]
         public string IdleTTL{ get; set; }
 
         /// <summary>
         /// <p>策略创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>策略最近更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

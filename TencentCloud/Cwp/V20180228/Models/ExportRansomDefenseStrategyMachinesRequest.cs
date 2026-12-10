@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportRansomDefenseStrategyMachinesRequest : AbstractModel
+    public class ExportRansomDefenseStrategyMachinesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,25 +31,25 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>LastBackupTimeBegin - String - 是否必填：否 - 最近一次备份时间开始</li>
         /// <li>LastBackupTimeEnd - String - 是否必填：否 - 最近一次备份时间结束</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// 排序方法 ASC DESC
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 排序字段支持CreateTime、MachineCount
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

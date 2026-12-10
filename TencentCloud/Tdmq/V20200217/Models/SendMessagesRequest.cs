@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendMessagesRequest : AbstractModel
+    public class SendMessagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息要发送的topic的名字, 这里尽量需要使用topic的全路径，即：tenant/namespace/topic。如果不指定，默认使用的是：public/default
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// 要发送的消息的内容
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// Token 是用来做鉴权使用的，可以不填，系统会自动获取
         /// </summary>
-        [JsonProperty("StringToken")]
+        [Newtonsoft.Json.JsonProperty("StringToken")]
         public string StringToken{ get; set; }
 
         /// <summary>
         /// 设置 producer 的名字，要求全局唯一。该参数建议用户无需手动配置，此时系统会随机生成，如果手动设置有可能会造成创建 Producer 失败进而导致消息发送失败。
         /// 该参数主要用于某些特定场景下，只允许特定的 Producer 生产消息时设置，用户的大部分场景使用不到该特性。
         /// </summary>
-        [JsonProperty("ProducerName")]
+        [Newtonsoft.Json.JsonProperty("ProducerName")]
         public string ProducerName{ get; set; }
 
         /// <summary>
         /// 设置消息发送的超时时间，默认为30s
         /// </summary>
-        [JsonProperty("SendTimeout")]
+        [Newtonsoft.Json.JsonProperty("SendTimeout")]
         public long? SendTimeout{ get; set; }
 
         /// <summary>
         /// 内存中缓存的最大的生产消息的数量，默认为1000条
         /// </summary>
-        [JsonProperty("MaxPendingMessages")]
+        [Newtonsoft.Json.JsonProperty("MaxPendingMessages")]
         public long? MaxPendingMessages{ get; set; }
 
 

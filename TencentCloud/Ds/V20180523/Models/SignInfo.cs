@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ds.V20180523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SignInfo : AbstractModel
+    public class SignInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账户ID
         /// </summary>
-        [JsonProperty("AccountResId")]
+        [Newtonsoft.Json.JsonProperty("AccountResId")]
         public string AccountResId{ get; set; }
 
         /// <summary>
         /// 授权时间（上传合同可不传该参数）
         /// </summary>
-        [JsonProperty("AuthorizationTime")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationTime")]
         public string AuthorizationTime{ get; set; }
 
         /// <summary>
         /// 授权IP地址（上传合同可不传该参数）
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// 签章ID
         /// </summary>
-        [JsonProperty("SealId")]
+        [Newtonsoft.Json.JsonProperty("SealId")]
         public string SealId{ get; set; }
 
         /// <summary>
         /// 签名图片，优先级比SealId高
         /// </summary>
-        [JsonProperty("ImageData")]
+        [Newtonsoft.Json.JsonProperty("ImageData")]
         public string ImageData{ get; set; }
 
         /// <summary>
         /// 默认值：1  表示RSA证书， 2 表示国密证书， 参数不传时默认为1
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public long? CertType{ get; set; }
 
         /// <summary>
         /// 签名域的标签值
         /// </summary>
-        [JsonProperty("SignLocation")]
+        [Newtonsoft.Json.JsonProperty("SignLocation")]
         public string SignLocation{ get; set; }
 
 

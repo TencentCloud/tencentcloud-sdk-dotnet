@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpsTaskCanvasInfoList : AbstractModel
+    public class OpsTaskCanvasInfoList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 画布任务信息
         /// </summary>
-        [JsonProperty("TasksList")]
+        [Newtonsoft.Json.JsonProperty("TasksList")]
         public OpsTaskCanvasDto[] TasksList{ get; set; }
 
         /// <summary>
         /// 画布任务链接信息
         /// </summary>
-        [JsonProperty("LinksList")]
+        [Newtonsoft.Json.JsonProperty("LinksList")]
         public OpsTaskLinkInfoDto[] LinksList{ get; set; }
 
         /// <summary>
         /// 画布循环依赖任务信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CirculateTaskList")]
+        [Newtonsoft.Json.JsonProperty("CirculateTaskList")]
         public OpsTaskCanvasDto[] CirculateTaskList{ get; set; }
 
 

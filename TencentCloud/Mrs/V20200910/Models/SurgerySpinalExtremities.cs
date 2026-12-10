@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SurgerySpinalExtremities : AbstractModel
+    public class SurgerySpinalExtremities : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 脊柱四肢总体描述
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public KeyValueItem Text{ get; set; }
 
         /// <summary>
         /// 脊柱
         /// </summary>
-        [JsonProperty("SpinalColumn")]
+        [Newtonsoft.Json.JsonProperty("SpinalColumn")]
         public KeyValueItem SpinalColumn{ get; set; }
 
         /// <summary>
         /// 四肢和关节
         /// </summary>
-        [JsonProperty("LimbJoint")]
+        [Newtonsoft.Json.JsonProperty("LimbJoint")]
         public KeyValueItem LimbJoint{ get; set; }
 
         /// <summary>
         /// 平跛足
         /// </summary>
-        [JsonProperty("Foot")]
+        [Newtonsoft.Json.JsonProperty("Foot")]
         public KeyValueItem Foot{ get; set; }
 
         /// <summary>
         /// 骨骼
         /// </summary>
-        [JsonProperty("Bone")]
+        [Newtonsoft.Json.JsonProperty("Bone")]
         public KeyValueItem Bone{ get; set; }
 
         /// <summary>
         /// 步态
         /// </summary>
-        [JsonProperty("Gait")]
+        [Newtonsoft.Json.JsonProperty("Gait")]
         public KeyValueItem Gait{ get; set; }
 
         /// <summary>
         /// 残疾或畸形
         /// </summary>
-        [JsonProperty("Deformity")]
+        [Newtonsoft.Json.JsonProperty("Deformity")]
         public KeyValueItem Deformity{ get; set; }
 
 

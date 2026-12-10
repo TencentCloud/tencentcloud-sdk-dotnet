@@ -17,69 +17,67 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentToolBasicConfig : AbstractModel
+    public class AgentToolBasicConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>插件id</p>
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// <p>工具id</p>
         /// </summary>
-        [JsonProperty("ToolId")]
+        [Newtonsoft.Json.JsonProperty("ToolId")]
         public string ToolId{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>工具输入参数列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputList")]
+        [Newtonsoft.Json.JsonProperty("InputList")]
         public AgentToolInputParameter[] InputList{ get; set; }
 
         /// <summary>
         /// <p>工具输出参数列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputList")]
+        [Newtonsoft.Json.JsonProperty("OutputList")]
         public AgentToolOutputParameter[] OutputList{ get; set; }
 
         /// <summary>
         /// <p>工具Header参数列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeaderParameterList")]
+        [Newtonsoft.Json.JsonProperty("HeaderParameterList")]
         public AgentPluginParameter[] HeaderParameterList{ get; set; }
 
         /// <summary>
         /// <p>工具Query参数列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryParameterList")]
+        [Newtonsoft.Json.JsonProperty("QueryParameterList")]
         public AgentPluginParameter[] QueryParameterList{ get; set; }
 
         /// <summary>
         /// <p>工具来源: 0-来自插件，1-来自工作流</p>
         /// </summary>
-        [JsonProperty("ToolSource")]
+        [Newtonsoft.Json.JsonProperty("ToolSource")]
         public ulong? ToolSource{ get; set; }
 
         /// <summary>
         /// <p>是否禁用</p>
         /// </summary>
-        [JsonProperty("IsDisabled")]
+        [Newtonsoft.Json.JsonProperty("IsDisabled")]
         public bool? IsDisabled{ get; set; }
 
 

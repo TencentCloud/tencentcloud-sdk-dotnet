@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableGatewayFlowMonitorRequest : AbstractModel
+    public class EnableGatewayFlowMonitorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// Nat网关实例ID，形如，`nat-ltjahce6`；
         /// VPN网关实例ID，形如，`vpn-ltjahce6`。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
 

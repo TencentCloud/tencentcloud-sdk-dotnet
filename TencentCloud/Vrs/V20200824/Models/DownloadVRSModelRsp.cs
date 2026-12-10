@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Vrs.V20200824.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadVRSModelRsp : AbstractModel
+    public class DownloadVRSModelRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型cos地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// 音色名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VoiceName")]
+        [Newtonsoft.Json.JsonProperty("VoiceName")]
         public string VoiceName{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Vrs.V20200824.Models
         /// 2-female
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VoiceGender")]
+        [Newtonsoft.Json.JsonProperty("VoiceGender")]
         public long? VoiceGender{ get; set; }
 
         /// <summary>
@@ -52,13 +50,13 @@ namespace TencentCloud.Vrs.V20200824.Models
         /// 1-中文
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VoiceLanguage")]
+        [Newtonsoft.Json.JsonProperty("VoiceLanguage")]
         public long? VoiceLanguage{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

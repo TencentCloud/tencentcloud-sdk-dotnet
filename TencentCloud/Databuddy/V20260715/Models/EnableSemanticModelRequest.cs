@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableSemanticModelRequest : AbstractModel
+    public class EnableSemanticModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>YAML</p>
         /// </summary>
-        [JsonProperty("YamlContent")]
+        [Newtonsoft.Json.JsonProperty("YamlContent")]
         public string YamlContent{ get; set; }
 
         /// <summary>
         /// <p>工作空间ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
 

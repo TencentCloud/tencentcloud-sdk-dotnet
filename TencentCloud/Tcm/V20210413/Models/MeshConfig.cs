@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MeshConfig : AbstractModel
+    public class MeshConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Istio配置
         /// </summary>
-        [JsonProperty("Istio")]
+        [Newtonsoft.Json.JsonProperty("Istio")]
         public IstioConfig Istio{ get; set; }
 
         /// <summary>
         /// AccessLog配置
         /// </summary>
-        [JsonProperty("AccessLog")]
+        [Newtonsoft.Json.JsonProperty("AccessLog")]
         public AccessLogConfig AccessLog{ get; set; }
 
         /// <summary>
         /// Prometheus配置
         /// </summary>
-        [JsonProperty("Prometheus")]
+        [Newtonsoft.Json.JsonProperty("Prometheus")]
         public PrometheusConfig Prometheus{ get; set; }
 
         /// <summary>
         /// 自动注入配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Inject")]
+        [Newtonsoft.Json.JsonProperty("Inject")]
         public InjectConfig Inject{ get; set; }
 
         /// <summary>
         /// 调用跟踪配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tracing")]
+        [Newtonsoft.Json.JsonProperty("Tracing")]
         public TracingConfig Tracing{ get; set; }
 
         /// <summary>
         /// Sidecar自定义资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SidecarResources")]
+        [Newtonsoft.Json.JsonProperty("SidecarResources")]
         public ResourceRequirements SidecarResources{ get; set; }
 
 

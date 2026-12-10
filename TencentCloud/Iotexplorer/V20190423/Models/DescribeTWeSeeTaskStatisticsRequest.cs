@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTWeSeeTaskStatisticsRequest : AbstractModel
+    public class DescribeTWeSeeTaskStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `VID_COMP`：视频理解
         /// - `IMG_COMP`：图片理解
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
@@ -39,25 +37,25 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `POSTPAID`：后付费（适用于视频理解、图片理解）
         /// - `BASIC`：包年包月基础版（适用于视频理解）
         /// </summary>
-        [JsonProperty("ServiceTier")]
+        [Newtonsoft.Json.JsonProperty("ServiceTier")]
         public string ServiceTier{ get; set; }
 
         /// <summary>
         /// 起始时间 UNIX 时间戳，单位：秒
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间 UNIX 时间戳，单位：秒
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 数据点间隔，单位：秒；-1 表示汇总，只返回 1 个数据点
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
 

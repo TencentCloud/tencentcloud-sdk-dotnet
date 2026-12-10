@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupInfo : AbstractModel
+    public class GroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分组ID</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>分组名</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>分组创建的时间，单位：ms</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>分组更新的时间，单位：ms</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>分组描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>分组中的设备数量</p>
         /// </summary>
-        [JsonProperty("DeviceNum")]
+        [Newtonsoft.Json.JsonProperty("DeviceNum")]
         public long? DeviceNum{ get; set; }
 
         /// <summary>
         /// <p>分组是否已配置可接入集群。</p><p>枚举值：</p><ul><li>0： 未配置</li><li>1： 已配置</li></ul><p>「未配置」与「已配置为空」两种状态下 AllowedClusterIds 均为空列表，需以本字段区分</p>
         /// </summary>
-        [JsonProperty("AccessClustersConfigured")]
+        [Newtonsoft.Json.JsonProperty("AccessClustersConfigured")]
         public ulong? AccessClustersConfigured{ get; set; }
 
         /// <summary>
         /// <p>分组配置的可接入自有网关集群 ID 列表；未配置或已配置为空均返回空列表</p>
         /// </summary>
-        [JsonProperty("AllowedClusterIds")]
+        [Newtonsoft.Json.JsonProperty("AllowedClusterIds")]
         public string[] AllowedClusterIds{ get; set; }
 
 

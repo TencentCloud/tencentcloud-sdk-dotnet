@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountGroupsData : AbstractModel
+    public class DescribeAccountGroupsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账号分组名全路径，点分格式</p>
         /// </summary>
-        [JsonProperty("NamePath")]
+        [Newtonsoft.Json.JsonProperty("NamePath")]
         public string NamePath{ get; set; }
 
         /// <summary>
         /// <p>账号分组ID全路径，数组格式</p>
         /// </summary>
-        [JsonProperty("IdPathArr")]
+        [Newtonsoft.Json.JsonProperty("IdPathArr")]
         public long?[] IdPathArr{ get; set; }
 
         /// <summary>
         /// <p>扩展信息</p>
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public string ExtraInfo{ get; set; }
 
         /// <summary>
         /// <p>最后更新时间</p>
         /// </summary>
-        [JsonProperty("Utime")]
+        [Newtonsoft.Json.JsonProperty("Utime")]
         public string Utime{ get; set; }
 
         /// <summary>
         /// <p>父分组ID</p>
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public long? ParentId{ get; set; }
 
         /// <summary>
         /// <p>源账号组织ID。使用第三方导入用户源时，记录该分组在源组织架构下的分组ID</p>
         /// </summary>
-        [JsonProperty("OrgId")]
+        [Newtonsoft.Json.JsonProperty("OrgId")]
         public string OrgId{ get; set; }
 
         /// <summary>
         /// <p>分组名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>分组ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>分组描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>同步数据源</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
         /// <summary>
         /// <p>账号分组ID全路径，点分格式</p>
         /// </summary>
-        [JsonProperty("IdPath")]
+        [Newtonsoft.Json.JsonProperty("IdPath")]
         public string IdPath{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("Itime")]
+        [Newtonsoft.Json.JsonProperty("Itime")]
         public string Itime{ get; set; }
 
         /// <summary>
         /// <p>父源账号组织ID。使用第三方导入用户源时，记录该分组在源组织架构下的分组ID</p>
         /// </summary>
-        [JsonProperty("ParentOrgId")]
+        [Newtonsoft.Json.JsonProperty("ParentOrgId")]
         public string ParentOrgId{ get; set; }
 
         /// <summary>
         /// <p>导入类型</p>
         /// </summary>
-        [JsonProperty("ImportType")]
+        [Newtonsoft.Json.JsonProperty("ImportType")]
         public string ImportType{ get; set; }
 
         /// <summary>
         /// <p>miniIAM id</p>
         /// </summary>
-        [JsonProperty("MiniIamId")]
+        [Newtonsoft.Json.JsonProperty("MiniIamId")]
         public string MiniIamId{ get; set; }
 
         /// <summary>
         /// <p>该分组下含子组的所有用户总数</p>
         /// </summary>
-        [JsonProperty("UserTotal")]
+        [Newtonsoft.Json.JsonProperty("UserTotal")]
         public long? UserTotal{ get; set; }
 
         /// <summary>
         /// <p>是否叶子节点</p>
         /// </summary>
-        [JsonProperty("IsLeaf")]
+        [Newtonsoft.Json.JsonProperty("IsLeaf")]
         public bool? IsLeaf{ get; set; }
 
         /// <summary>
         /// <p>是否该账户的直接权限</p>
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public bool? ReadOnly{ get; set; }
 
         /// <summary>
         /// <p>最新一次同步任务的结果</p>
         /// </summary>
-        [JsonProperty("LatestSyncResult")]
+        [Newtonsoft.Json.JsonProperty("LatestSyncResult")]
         public string LatestSyncResult{ get; set; }
 
         /// <summary>
         /// <p>最新一次同步任务的结束时间</p>
         /// </summary>
-        [JsonProperty("LatestSyncTime")]
+        [Newtonsoft.Json.JsonProperty("LatestSyncTime")]
         public string LatestSyncTime{ get; set; }
 
         /// <summary>
         /// <p>分组名称数组</p>
         /// </summary>
-        [JsonProperty("NamePathArr")]
+        [Newtonsoft.Json.JsonProperty("NamePathArr")]
         public string[] NamePathArr{ get; set; }
 
 

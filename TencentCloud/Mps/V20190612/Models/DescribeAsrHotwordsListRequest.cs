@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAsrHotwordsListRequest : AbstractModel
+    public class DescribeAsrHotwordsListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检索参数，根据热词库 id 查询
         /// </summary>
-        [JsonProperty("HotwordsId")]
+        [Newtonsoft.Json.JsonProperty("HotwordsId")]
         public string HotwordsId{ get; set; }
 
         /// <summary>
         /// 检索参数，根据热词库名称查询
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 分页偏移量，默认值：0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回记录条数，默认返回所有热词库
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 0：升序（默认）
         /// 1：降序
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public ulong? OrderType{ get; set; }
 
         /// <summary>
@@ -66,13 +64,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - WordCount：热词数量排序
         /// - HotwordsId：热词库 id 排序
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 0 临时热词 1 文件热词
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public ulong?[] Types{ get; set; }
 
 

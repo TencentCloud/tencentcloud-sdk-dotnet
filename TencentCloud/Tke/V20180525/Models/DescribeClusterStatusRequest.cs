@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterStatusRequest : AbstractModel
+    public class DescribeClusterStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID列表，不传默认拉取所有集群
         /// </summary>
-        [JsonProperty("ClusterIds")]
+        [Newtonsoft.Json.JsonProperty("ClusterIds")]
         public string[] ClusterIds{ get; set; }
 
 

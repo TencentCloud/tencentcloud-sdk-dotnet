@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cds.V20180420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDbauditInstanceTypeRequest : AbstractModel
+    public class DescribeDbauditInstanceTypeRequest : TencentCloud.Common.AbstractModel
     {
         
 

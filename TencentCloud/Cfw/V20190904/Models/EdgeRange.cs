@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgeRange : AbstractModel
+    public class EdgeRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则生效的范围id，是在哪对vpc之间还是针对所有vpc间生效
         /// </summary>
-        [JsonProperty("EdgeId")]
+        [Newtonsoft.Json.JsonProperty("EdgeId")]
         public string EdgeId{ get; set; }
 
         /// <summary>
         /// EdgeId对应的名称
         /// </summary>
-        [JsonProperty("EdgeName")]
+        [Newtonsoft.Json.JsonProperty("EdgeName")]
         public string EdgeName{ get; set; }
 
         /// <summary>
         /// 本端网络实例Id
         /// </summary>
-        [JsonProperty("SrcId")]
+        [Newtonsoft.Json.JsonProperty("SrcId")]
         public string SrcId{ get; set; }
 
         /// <summary>
         /// 本端网络实例所属地域
         /// </summary>
-        [JsonProperty("SrcRegion")]
+        [Newtonsoft.Json.JsonProperty("SrcRegion")]
         public string SrcRegion{ get; set; }
 
         /// <summary>
         /// 本端网络实例名称
         /// </summary>
-        [JsonProperty("SrcName")]
+        [Newtonsoft.Json.JsonProperty("SrcName")]
         public string SrcName{ get; set; }
 
         /// <summary>
         /// 本端网络实例cidr，多个以逗号分隔
         /// </summary>
-        [JsonProperty("SrcCidr")]
+        [Newtonsoft.Json.JsonProperty("SrcCidr")]
         public string SrcCidr{ get; set; }
 
         /// <summary>
         /// 对端网络实例Id
         /// </summary>
-        [JsonProperty("DstId")]
+        [Newtonsoft.Json.JsonProperty("DstId")]
         public string DstId{ get; set; }
 
         /// <summary>
         /// 对端网络实例所属地域
         /// </summary>
-        [JsonProperty("DstRegion")]
+        [Newtonsoft.Json.JsonProperty("DstRegion")]
         public string DstRegion{ get; set; }
 
         /// <summary>
         /// 对端网络实例名称
         /// </summary>
-        [JsonProperty("DstName")]
+        [Newtonsoft.Json.JsonProperty("DstName")]
         public string DstName{ get; set; }
 
         /// <summary>
         /// 对端网络实例cidr，多个以逗号分隔
         /// </summary>
-        [JsonProperty("DstCidr")]
+        [Newtonsoft.Json.JsonProperty("DstCidr")]
         public string DstCidr{ get; set; }
 
 

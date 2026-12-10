@@ -17,186 +17,184 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmittedData : AbstractModel
+    public class SubmittedData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CSR 类型，（online = 在线生成CSR，parse = 粘贴 CSR）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CsrType")]
+        [Newtonsoft.Json.JsonProperty("CsrType")]
         public string CsrType{ get; set; }
 
         /// <summary>
         /// CSR 内容。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CsrContent")]
+        [Newtonsoft.Json.JsonProperty("CsrContent")]
         public string CsrContent{ get; set; }
 
         /// <summary>
         /// 域名信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CertificateDomain")]
+        [Newtonsoft.Json.JsonProperty("CertificateDomain")]
         public string CertificateDomain{ get; set; }
 
         /// <summary>
         /// DNS 信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
         /// <summary>
         /// 私钥密码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KeyPassword")]
+        [Newtonsoft.Json.JsonProperty("KeyPassword")]
         public string KeyPassword{ get; set; }
 
         /// <summary>
         /// 企业或单位名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// 部门。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrganizationDivision")]
+        [Newtonsoft.Json.JsonProperty("OrganizationDivision")]
         public string OrganizationDivision{ get; set; }
 
         /// <summary>
         /// 地址。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrganizationAddress")]
+        [Newtonsoft.Json.JsonProperty("OrganizationAddress")]
         public string OrganizationAddress{ get; set; }
 
         /// <summary>
         /// 国家。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrganizationCountry")]
+        [Newtonsoft.Json.JsonProperty("OrganizationCountry")]
         public string OrganizationCountry{ get; set; }
 
         /// <summary>
         /// 市。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrganizationCity")]
+        [Newtonsoft.Json.JsonProperty("OrganizationCity")]
         public string OrganizationCity{ get; set; }
 
         /// <summary>
         /// 省。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrganizationRegion")]
+        [Newtonsoft.Json.JsonProperty("OrganizationRegion")]
         public string OrganizationRegion{ get; set; }
 
         /// <summary>
         /// 邮政编码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PostalCode")]
+        [Newtonsoft.Json.JsonProperty("PostalCode")]
         public string PostalCode{ get; set; }
 
         /// <summary>
         /// 座机区号。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneAreaCode")]
+        [Newtonsoft.Json.JsonProperty("PhoneAreaCode")]
         public string PhoneAreaCode{ get; set; }
 
         /// <summary>
         /// 座机号码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// 管理员名。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdminFirstName")]
+        [Newtonsoft.Json.JsonProperty("AdminFirstName")]
         public string AdminFirstName{ get; set; }
 
         /// <summary>
         /// 管理员姓。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdminLastName")]
+        [Newtonsoft.Json.JsonProperty("AdminLastName")]
         public string AdminLastName{ get; set; }
 
         /// <summary>
         /// 管理员电话号码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdminPhoneNum")]
+        [Newtonsoft.Json.JsonProperty("AdminPhoneNum")]
         public string AdminPhoneNum{ get; set; }
 
         /// <summary>
         /// 管理员邮箱地址。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdminEmail")]
+        [Newtonsoft.Json.JsonProperty("AdminEmail")]
         public string AdminEmail{ get; set; }
 
         /// <summary>
         /// 管理员职位。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdminPosition")]
+        [Newtonsoft.Json.JsonProperty("AdminPosition")]
         public string AdminPosition{ get; set; }
 
         /// <summary>
         /// 联系人名。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContactFirstName")]
+        [Newtonsoft.Json.JsonProperty("ContactFirstName")]
         public string ContactFirstName{ get; set; }
 
         /// <summary>
         /// 联系人姓。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContactLastName")]
+        [Newtonsoft.Json.JsonProperty("ContactLastName")]
         public string ContactLastName{ get; set; }
 
         /// <summary>
         /// 联系人电话号码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContactNumber")]
+        [Newtonsoft.Json.JsonProperty("ContactNumber")]
         public string ContactNumber{ get; set; }
 
         /// <summary>
         /// 联系人邮箱地址，
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContactEmail")]
+        [Newtonsoft.Json.JsonProperty("ContactEmail")]
         public string ContactEmail{ get; set; }
 
         /// <summary>
         /// 联系人职位。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContactPosition")]
+        [Newtonsoft.Json.JsonProperty("ContactPosition")]
         public string ContactPosition{ get; set; }
 
         /// <summary>
         /// 验证类型。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
 

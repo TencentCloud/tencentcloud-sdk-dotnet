@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmIdentifyInfoResponse : AbstractModel
+    public class DescribeDspmIdentifyInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 身份id
         /// </summary>
-        [JsonProperty("IdentifyId")]
+        [Newtonsoft.Json.JsonProperty("IdentifyId")]
         public string IdentifyId{ get; set; }
 
         /// <summary>
         /// 身份统计信息
         /// </summary>
-        [JsonProperty("IdentifyCount")]
+        [Newtonsoft.Json.JsonProperty("IdentifyCount")]
         public DspmIdentifyCount[] IdentifyCount{ get; set; }
 
         /// <summary>
         /// 申请单个数
         /// </summary>
-        [JsonProperty("ApplyOrderCount")]
+        [Newtonsoft.Json.JsonProperty("ApplyOrderCount")]
         public long? ApplyOrderCount{ get; set; }
 
         /// <summary>
         /// 审批单个数
         /// </summary>
-        [JsonProperty("ApproveOrderCount")]
+        [Newtonsoft.Json.JsonProperty("ApproveOrderCount")]
         public long? ApproveOrderCount{ get; set; }
 
         /// <summary>
         /// 已审批个数
         /// </summary>
-        [JsonProperty("ApproveHistoryCount")]
+        [Newtonsoft.Json.JsonProperty("ApproveHistoryCount")]
         public long? ApproveHistoryCount{ get; set; }
 
         /// <summary>
         /// 资产总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public long? AssetCount{ get; set; }
 
         /// <summary>
         /// 云账号总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UinAccountCount")]
+        [Newtonsoft.Json.JsonProperty("UinAccountCount")]
         public long? UinAccountCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

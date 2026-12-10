@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvInternetAccessSetting : AbstractModel
+    public class EnvInternetAccessSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// true：不能访问公网
         /// </summary>
-        [JsonProperty("DisableExternalAccess")]
+        [Newtonsoft.Json.JsonProperty("DisableExternalAccess")]
         public bool? DisableExternalAccess{ get; set; }
 
         /// <summary>
         /// true：不能创建数据下载权限
         /// </summary>
-        [JsonProperty("DisableDownloadDataAcl")]
+        [Newtonsoft.Json.JsonProperty("DisableDownloadDataAcl")]
         public bool? DisableDownloadDataAcl{ get; set; }
 
 

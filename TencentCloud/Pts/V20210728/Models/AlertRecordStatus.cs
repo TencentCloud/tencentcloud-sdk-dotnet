@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlertRecordStatus : AbstractModel
+    public class AlertRecordStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 停止压测任务成功与否
         /// </summary>
-        [JsonProperty("AbortJob")]
+        [Newtonsoft.Json.JsonProperty("AbortJob")]
         public ulong? AbortJob{ get; set; }
 
         /// <summary>
         /// 发送告警通知成功与否
         /// </summary>
-        [JsonProperty("SendNotice")]
+        [Newtonsoft.Json.JsonProperty("SendNotice")]
         public ulong? SendNotice{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttackStageCount : AbstractModel
+    public class AttackStageCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>攻击阶段</p>
         /// </summary>
-        [JsonProperty("AttackStage")]
+        [Newtonsoft.Json.JsonProperty("AttackStage")]
         public string AttackStage{ get; set; }
 
         /// <summary>
         /// <p>策略数量</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

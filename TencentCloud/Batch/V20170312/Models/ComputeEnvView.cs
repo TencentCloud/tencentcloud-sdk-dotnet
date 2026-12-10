@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComputeEnvView : AbstractModel
+    public class ComputeEnvView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计算环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 计算环境名称
         /// </summary>
-        [JsonProperty("EnvName")]
+        [Newtonsoft.Json.JsonProperty("EnvName")]
         public string EnvName{ get; set; }
 
         /// <summary>
         /// 位置信息
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 计算节点统计指标
         /// </summary>
-        [JsonProperty("ComputeNodeMetrics")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeMetrics")]
         public ComputeNodeMetrics ComputeNodeMetrics{ get; set; }
 
         /// <summary>
         /// 计算环境类型
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// 计算节点期望个数
         /// </summary>
-        [JsonProperty("DesiredComputeNodeCount")]
+        [Newtonsoft.Json.JsonProperty("DesiredComputeNodeCount")]
         public ulong? DesiredComputeNodeCount{ get; set; }
 
         /// <summary>
         /// 计算环境资源类型，当前为CVM和CPM（黑石）
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 下一步动作
         /// </summary>
-        [JsonProperty("NextAction")]
+        [Newtonsoft.Json.JsonProperty("NextAction")]
         public string NextAction{ get; set; }
 
         /// <summary>
         /// 用户添加到计算环境中的计算节点个数
         /// </summary>
-        [JsonProperty("AttachedComputeNodeCount")]
+        [Newtonsoft.Json.JsonProperty("AttachedComputeNodeCount")]
         public ulong? AttachedComputeNodeCount{ get; set; }
 
         /// <summary>
         /// 计算环境绑定的标签列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

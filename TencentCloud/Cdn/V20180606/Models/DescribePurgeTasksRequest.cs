@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePurgeTasksRequest : AbstractModel
+    public class DescribePurgeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,44 +27,44 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// url：url 刷新记录
         /// path：目录刷新记录
         /// </summary>
-        [JsonProperty("PurgeType")]
+        [Newtonsoft.Json.JsonProperty("PurgeType")]
         public string PurgeType{ get; set; }
 
         /// <summary>
         /// 根据时间区间查询时，填充开始时间，如 2018-08-08 00:00:00
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 根据时间区间查询时，填充结束时间，如 2018-08-08 23:59:59
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 根据任务 ID 查询时，填充任务 ID
         /// 查询时任务 ID 与起始时间必须填充一项
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 分页查询偏移量，默认为 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页查询限制数目，默认为 20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 支持域名过滤，或 http(s):// 开头完整 URL 过滤
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// done：刷新成功
         /// process：刷新中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// overseas：境外
         /// global：全球
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

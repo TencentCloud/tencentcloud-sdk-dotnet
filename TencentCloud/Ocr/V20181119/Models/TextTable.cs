@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextTable : AbstractModel
+    public class TextTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 单元格左上角的列索引
         /// </summary>
-        [JsonProperty("ColTl")]
+        [Newtonsoft.Json.JsonProperty("ColTl")]
         public long? ColTl{ get; set; }
 
         /// <summary>
         /// 单元格左上角的行索引
         /// </summary>
-        [JsonProperty("RowTl")]
+        [Newtonsoft.Json.JsonProperty("RowTl")]
         public long? RowTl{ get; set; }
 
         /// <summary>
         /// 单元格右下角的列索引
         /// </summary>
-        [JsonProperty("ColBr")]
+        [Newtonsoft.Json.JsonProperty("ColBr")]
         public long? ColBr{ get; set; }
 
         /// <summary>
         /// 单元格右下角的行索引
         /// </summary>
-        [JsonProperty("RowBr")]
+        [Newtonsoft.Json.JsonProperty("RowBr")]
         public long? RowBr{ get; set; }
 
         /// <summary>
         /// 单元格文字
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 单元格类型，包含body（表格主体）、header（表头）、footer（表尾）三种
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 置信度 0 ~100
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// 文本行坐标，以四个顶点坐标表示
         /// </summary>
-        [JsonProperty("Polygon")]
+        [Newtonsoft.Json.JsonProperty("Polygon")]
         public Coord[] Polygon{ get; set; }
 
         /// <summary>
         /// 此字段为扩展字段
         /// </summary>
-        [JsonProperty("AdvancedInfo")]
+        [Newtonsoft.Json.JsonProperty("AdvancedInfo")]
         public string AdvancedInfo{ get; set; }
 
 

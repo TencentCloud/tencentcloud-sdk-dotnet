@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnlinkClusterRequest : AbstractModel
+    public class UnlinkClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网格Id
         /// </summary>
-        [JsonProperty("MeshId")]
+        [Newtonsoft.Json.JsonProperty("MeshId")]
         public string MeshId{ get; set; }
 
         /// <summary>
         /// 取消关联的集群Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

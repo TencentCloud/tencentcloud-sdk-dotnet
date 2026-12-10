@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTDidByPubKeyRequest : AbstractModel
+    public class CreateTDidByPubKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DID应用id
         /// </summary>
-        [JsonProperty("DAPId")]
+        [Newtonsoft.Json.JsonProperty("DAPId")]
         public ulong? DAPId{ get; set; }
 
         /// <summary>
         /// pem格式的认证公钥
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
         /// 自定义DID初始化属性json字符串
         /// </summary>
-        [JsonProperty("CustomAttribute")]
+        [Newtonsoft.Json.JsonProperty("CustomAttribute")]
         public string CustomAttribute{ get; set; }
 
         /// <summary>
         /// 0:did存在返回错误，1:did存在返回该did，默认:0
         /// </summary>
-        [JsonProperty("IgnoreExisted")]
+        [Newtonsoft.Json.JsonProperty("IgnoreExisted")]
         public ulong? IgnoreExisted{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricMapByIndexId : AbstractModel
+    public class MetricMapByIndexId : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("IndexId")]
+        [Newtonsoft.Json.JsonProperty("IndexId")]
         public string IndexId{ get; set; }
 
         /// <summary>
         /// 指标数据
         /// </summary>
-        [JsonProperty("MetricAllData")]
+        [Newtonsoft.Json.JsonProperty("MetricAllData")]
         public MetricAllData MetricAllData{ get; set; }
 
 

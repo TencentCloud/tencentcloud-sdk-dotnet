@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FilterSelector : AbstractModel
+    public class FilterSelector : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>过滤规则类型，在tag过滤中，可选值为matches（匹配），excludes(排除)，在仓库过滤中，可选值为repoMatches（仓库匹配），repoExcludes（仓库排除）</p>
         /// </summary>
-        [JsonProperty("Decoration")]
+        [Newtonsoft.Json.JsonProperty("Decoration")]
         public string Decoration{ get; set; }
 
         /// <summary>
         /// <p>过滤表达式</p>
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Component : AbstractModel
+    public class Component : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 当GenerateMode=3时，如果传入关键字"^甲方签署^"，则会在PDF文件中有且仅有"甲方签署"关键字的地方进行对应操作。
         /// 如传入的关键字为"甲方签署"，则PDF文件中每个出现关键字的位置都会执行相应操作。
         /// </summary>
-        [JsonProperty("ComponentId")]
+        [Newtonsoft.Json.JsonProperty("ComponentId")]
         public string ComponentId{ get; set; }
 
         /// <summary>
@@ -46,25 +44,25 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// SIGN_DATE- 签署日期控件；
         /// SIGN_SIGNATURE - 用户签名控件；
         /// </summary>
-        [JsonProperty("ComponentType")]
+        [Newtonsoft.Json.JsonProperty("ComponentType")]
         public string ComponentType{ get; set; }
 
         /// <summary>
         /// 控件名称
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
         /// 定义控件是否为必填项，默认为false
         /// </summary>
-        [JsonProperty("ComponentRequired")]
+        [Newtonsoft.Json.JsonProperty("ComponentRequired")]
         public bool? ComponentRequired{ get; set; }
 
         /// <summary>
         /// 控件所属文件的序号 (模板中的resourceId排列序号)
         /// </summary>
-        [JsonProperty("FileIndex")]
+        [Newtonsoft.Json.JsonProperty("FileIndex")]
         public long? FileIndex{ get; set; }
 
         /// <summary>
@@ -74,43 +72,43 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 2 - html 控件
         /// 3 - 关键字
         /// </summary>
-        [JsonProperty("GenerateMode")]
+        [Newtonsoft.Json.JsonProperty("GenerateMode")]
         public long? GenerateMode{ get; set; }
 
         /// <summary>
         /// 参数控件宽度，单位px
         /// </summary>
-        [JsonProperty("ComponentWidth")]
+        [Newtonsoft.Json.JsonProperty("ComponentWidth")]
         public float? ComponentWidth{ get; set; }
 
         /// <summary>
         /// 参数控件高度，单位px
         /// </summary>
-        [JsonProperty("ComponentHeight")]
+        [Newtonsoft.Json.JsonProperty("ComponentHeight")]
         public float? ComponentHeight{ get; set; }
 
         /// <summary>
         /// 参数控件所在页码
         /// </summary>
-        [JsonProperty("ComponentPage")]
+        [Newtonsoft.Json.JsonProperty("ComponentPage")]
         public long? ComponentPage{ get; set; }
 
         /// <summary>
         /// 参数控件X位置，单位px
         /// </summary>
-        [JsonProperty("ComponentPosX")]
+        [Newtonsoft.Json.JsonProperty("ComponentPosX")]
         public float? ComponentPosX{ get; set; }
 
         /// <summary>
         /// 参数控件Y位置，单位px
         /// </summary>
-        [JsonProperty("ComponentPosY")]
+        [Newtonsoft.Json.JsonProperty("ComponentPosY")]
         public float? ComponentPosY{ get; set; }
 
         /// <summary>
         /// 参数控件样式
         /// </summary>
-        [JsonProperty("ComponentExtra")]
+        [Newtonsoft.Json.JsonProperty("ComponentExtra")]
         public string ComponentExtra{ get; set; }
 
         /// <summary>
@@ -120,19 +118,19 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// SIGN_SEAL控件,可以用SUBORG_DEFAULT_SEAL表示子企业的默认印章
         /// SIGN_SEAL控件,可以用USER_DEFAULT_SEAL表示个人默认印章
         /// </summary>
-        [JsonProperty("ComponentValue")]
+        [Newtonsoft.Json.JsonProperty("ComponentValue")]
         public string ComponentValue{ get; set; }
 
         /// <summary>
         /// 如果是SIGN_SEAL类型的签署控件, 参数标识H5签署界面是否在该签署区上进行放置展示, 1为放置,其他为不放置
         /// </summary>
-        [JsonProperty("SealOperate")]
+        [Newtonsoft.Json.JsonProperty("SealOperate")]
         public long? SealOperate{ get; set; }
 
         /// <summary>
         /// 不同GenerateMode对应的额外信息
         /// </summary>
-        [JsonProperty("GenerateExtra")]
+        [Newtonsoft.Json.JsonProperty("GenerateExtra")]
         public string GenerateExtra{ get; set; }
 
 

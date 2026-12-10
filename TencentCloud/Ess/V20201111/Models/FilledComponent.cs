@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FilledComponent : AbstractModel
+    public class FilledComponent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 控件Id
         /// </summary>
-        [JsonProperty("ComponentId")]
+        [Newtonsoft.Json.JsonProperty("ComponentId")]
         public string ComponentId{ get; set; }
 
         /// <summary>
         /// 控件名称
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
         /// 控件填写状态；0-未填写；1-已填写
         /// </summary>
-        [JsonProperty("ComponentFillStatus")]
+        [Newtonsoft.Json.JsonProperty("ComponentFillStatus")]
         public string ComponentFillStatus{ get; set; }
 
         /// <summary>
         /// 控件填写内容
         /// </summary>
-        [JsonProperty("ComponentValue")]
+        [Newtonsoft.Json.JsonProperty("ComponentValue")]
         public string ComponentValue{ get; set; }
 
         /// <summary>
         /// 控件所属参与方Id
         /// </summary>
-        [JsonProperty("ComponentRecipientId")]
+        [Newtonsoft.Json.JsonProperty("ComponentRecipientId")]
         public string ComponentRecipientId{ get; set; }
 
         /// <summary>
         /// 图片填充控件下载链接，如果是图片填充控件时，这里返回图片的下载链接。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
 

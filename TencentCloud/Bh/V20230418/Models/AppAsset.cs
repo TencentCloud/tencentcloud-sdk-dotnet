@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppAsset : AbstractModel
+    public class AppAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用资产id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>资产名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>应用服务器id</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public ulong? DeviceId{ get; set; }
 
         /// <summary>
         /// <p>应用服务器账号id</p>
         /// </summary>
-        [JsonProperty("DeviceAccountId")]
+        [Newtonsoft.Json.JsonProperty("DeviceAccountId")]
         public ulong? DeviceAccountId{ get; set; }
 
         /// <summary>
         /// <p>应用资产类型。1-web应用</p>
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public ulong? Kind{ get; set; }
 
         /// <summary>
         /// <p>客户端工具路径</p>
         /// </summary>
-        [JsonProperty("ClientAppPath")]
+        [Newtonsoft.Json.JsonProperty("ClientAppPath")]
         public string ClientAppPath{ get; set; }
 
         /// <summary>
         /// <p>客户端工具类型</p>
         /// </summary>
-        [JsonProperty("ClientAppKind")]
+        [Newtonsoft.Json.JsonProperty("ClientAppKind")]
         public string ClientAppKind{ get; set; }
 
         /// <summary>
         /// <p>客户端工具启动参数</p>
         /// </summary>
-        [JsonProperty("ClientAppArgs")]
+        [Newtonsoft.Json.JsonProperty("ClientAppArgs")]
         public string[] ClientAppArgs{ get; set; }
 
         /// <summary>
         /// <p>应用资产url</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>托管状态</p><p>枚举值：</p><ul><li>0： 未托管</li><li>1： 已托管</li></ul>
         /// </summary>
-        [JsonProperty("BindStatus")]
+        [Newtonsoft.Json.JsonProperty("BindStatus")]
         public ulong? BindStatus{ get; set; }
 
         /// <summary>
         /// <p>应用服务器实例id</p>
         /// </summary>
-        [JsonProperty("DeviceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceInstanceId")]
         public string DeviceInstanceId{ get; set; }
 
         /// <summary>
         /// <p>应用服务器名称</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>应用服务器账号名称</p>
         /// </summary>
-        [JsonProperty("DeviceAccountName")]
+        [Newtonsoft.Json.JsonProperty("DeviceAccountName")]
         public string DeviceAccountName{ get; set; }
 
         /// <summary>
         /// <p>堡垒机实例id</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>堡垒机实例信息</p>
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public Resource Resource{ get; set; }
 
         /// <summary>
         /// <p>网络域id</p>
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// <p>网络域名称</p>
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// <p>资产组信息</p>
         /// </summary>
-        [JsonProperty("GroupSet")]
+        [Newtonsoft.Json.JsonProperty("GroupSet")]
         public Group[] GroupSet{ get; set; }
 
         /// <summary>
         /// <p>资产所属部门</p>
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public Department Department{ get; set; }
 
         /// <summary>
         /// <p>账号数量</p>
         /// </summary>
-        [JsonProperty("AccountCount")]
+        [Newtonsoft.Json.JsonProperty("AccountCount")]
         public ulong? AccountCount{ get; set; }
 
         /// <summary>
         /// <p>代填类型</p><p>枚举值：</p><ul><li>0： 不支持代填</li><li>1： 元素定位代填</li></ul>
         /// </summary>
-        [JsonProperty("AgentInputType")]
+        [Newtonsoft.Json.JsonProperty("AgentInputType")]
         public ulong? AgentInputType{ get; set; }
 
         /// <summary>
         /// <p>是否自动提交</p><p>枚举值：</p><ul><li>0： 不自动提交</li><li>1： 自动提交</li></ul>
         /// </summary>
-        [JsonProperty("AgentInputSubmit")]
+        [Newtonsoft.Json.JsonProperty("AgentInputSubmit")]
         public ulong? AgentInputSubmit{ get; set; }
 
         /// <summary>
         /// <p>用户名输入框选择器类型</p><p>枚举值：</p><ul><li>id： html标签id属性</li><li>name： html标签name属性</li><li>selector： css选择器</li><li>xpath： xpath</li></ul>
         /// </summary>
-        [JsonProperty("UserNameType")]
+        [Newtonsoft.Json.JsonProperty("UserNameType")]
         public string UserNameType{ get; set; }
 
         /// <summary>
         /// <p>用户名输入框选择器属性</p>
         /// </summary>
-        [JsonProperty("UserNameValue")]
+        [Newtonsoft.Json.JsonProperty("UserNameValue")]
         public string UserNameValue{ get; set; }
 
         /// <summary>
         /// <p>密码输入框选择器类型</p><p>枚举值：</p><ul><li>id： html标签id属性</li><li>name： html标签name属性</li><li>selector： css选择器</li><li>xpath： xpath</li></ul>
         /// </summary>
-        [JsonProperty("PasswordType")]
+        [Newtonsoft.Json.JsonProperty("PasswordType")]
         public string PasswordType{ get; set; }
 
         /// <summary>
         /// <p>密码输入框选择器属性</p>
         /// </summary>
-        [JsonProperty("PasswordValue")]
+        [Newtonsoft.Json.JsonProperty("PasswordValue")]
         public string PasswordValue{ get; set; }
 
         /// <summary>
         /// <p>提交按钮选择器类型，为空表示不支持自动提交</p><p>枚举值：</p><ul><li>id： html标签id属性</li><li>name： html标签name属性</li><li>selector： css选择器</li><li>xpath： xpath</li></ul>
         /// </summary>
-        [JsonProperty("SubmitType")]
+        [Newtonsoft.Json.JsonProperty("SubmitType")]
         public string SubmitType{ get; set; }
 
         /// <summary>
         /// <p>提交按钮选择器属性值</p>
         /// </summary>
-        [JsonProperty("SubmitValue")]
+        [Newtonsoft.Json.JsonProperty("SubmitValue")]
         public string SubmitValue{ get; set; }
 
 

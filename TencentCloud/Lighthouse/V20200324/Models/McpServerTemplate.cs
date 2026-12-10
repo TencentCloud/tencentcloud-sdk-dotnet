@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McpServerTemplate : AbstractModel
+    public class McpServerTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MCP Server名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Base64编码之后的MCP Server启动命令。
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// MCP Server图标地址
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// MCP Server社区地址
         /// </summary>
-        [JsonProperty("CommunityUrl")]
+        [Newtonsoft.Json.JsonProperty("CommunityUrl")]
         public string CommunityUrl{ get; set; }
 
         /// <summary>
         /// MCP Server关联的开发平台地址或开放平台地址
         /// </summary>
-        [JsonProperty("PlatformUrl")]
+        [Newtonsoft.Json.JsonProperty("PlatformUrl")]
         public string PlatformUrl{ get; set; }
 
         /// <summary>
         /// MCP Server环境变量
         /// </summary>
-        [JsonProperty("EnvSet")]
+        [Newtonsoft.Json.JsonProperty("EnvSet")]
         public McpServerTemplateEnv[] EnvSet{ get; set; }
 
 

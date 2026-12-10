@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiopsDLCResourceConfigDto : AbstractModel
+    public class AiopsDLCResourceConfigDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Driver资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DriverSize")]
+        [Newtonsoft.Json.JsonProperty("DriverSize")]
         public string DriverSize{ get; set; }
 
         /// <summary>
         /// Executor资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutorSize")]
+        [Newtonsoft.Json.JsonProperty("ExecutorSize")]
         public string ExecutorSize{ get; set; }
 
         /// <summary>
         /// Executor数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutorNumbers")]
+        [Newtonsoft.Json.JsonProperty("ExecutorNumbers")]
         public string ExecutorNumbers{ get; set; }
 
         /// <summary>
         /// 资源配置方式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsInherit")]
+        [Newtonsoft.Json.JsonProperty("IsInherit")]
         public string IsInherit{ get; set; }
 
 

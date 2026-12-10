@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DelayDistribution : AbstractModel
+    public class DelayDistribution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,19 +31,19 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 200：[50ms,200ms]。
         /// - -1： [200ms,∞]。
         /// </summary>
-        [JsonProperty("Ladder")]
+        [Newtonsoft.Json.JsonProperty("Ladder")]
         public long? Ladder{ get; set; }
 
         /// <summary>
         /// 延时处于当前分布阶梯的命令数量，单位：个。
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 修改时间。
         /// </summary>
-        [JsonProperty("Updatetime")]
+        [Newtonsoft.Json.JsonProperty("Updatetime")]
         public long? Updatetime{ get; set; }
 
 

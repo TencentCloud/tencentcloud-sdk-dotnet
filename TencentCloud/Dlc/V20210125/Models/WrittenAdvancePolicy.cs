@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WrittenAdvancePolicy : AbstractModel
+    public class WrittenAdvancePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用合并
         /// </summary>
-        [JsonProperty("CompactEnable")]
+        [Newtonsoft.Json.JsonProperty("CompactEnable")]
         public string CompactEnable{ get; set; }
 
         /// <summary>
         /// 是否启用历史数据清理
         /// </summary>
-        [JsonProperty("DeleteEnable")]
+        [Newtonsoft.Json.JsonProperty("DeleteEnable")]
         public string DeleteEnable{ get; set; }
 
         /// <summary>
         /// 合并最新文件数量
         /// </summary>
-        [JsonProperty("MinInputFiles")]
+        [Newtonsoft.Json.JsonProperty("MinInputFiles")]
         public long? MinInputFiles{ get; set; }
 
         /// <summary>
         /// 合并文件目录文件大小
         /// </summary>
-        [JsonProperty("TargetFileSizeBytes")]
+        [Newtonsoft.Json.JsonProperty("TargetFileSizeBytes")]
         public long? TargetFileSizeBytes{ get; set; }
 
         /// <summary>
         /// 保留过期时间的快照数量
         /// </summary>
-        [JsonProperty("RetainLast")]
+        [Newtonsoft.Json.JsonProperty("RetainLast")]
         public long? RetainLast{ get; set; }
 
         /// <summary>
         /// 快照过期时间
         /// </summary>
-        [JsonProperty("BeforeDays")]
+        [Newtonsoft.Json.JsonProperty("BeforeDays")]
         public long? BeforeDays{ get; set; }
 
         /// <summary>
         /// 快照过期执行周期
         /// </summary>
-        [JsonProperty("ExpiredSnapshotsIntervalMin")]
+        [Newtonsoft.Json.JsonProperty("ExpiredSnapshotsIntervalMin")]
         public long? ExpiredSnapshotsIntervalMin{ get; set; }
 
         /// <summary>
         /// 移除孤立文件执行周期
         /// </summary>
-        [JsonProperty("RemoveOrphanIntervalMin")]
+        [Newtonsoft.Json.JsonProperty("RemoveOrphanIntervalMin")]
         public long? RemoveOrphanIntervalMin{ get; set; }
 
         /// <summary>
         /// 是否开启COW表合并
         /// </summary>
-        [JsonProperty("CowCompactEnable")]
+        [Newtonsoft.Json.JsonProperty("CowCompactEnable")]
         public string CowCompactEnable{ get; set; }
 
         /// <summary>
         /// 文件合并策略
         /// </summary>
-        [JsonProperty("CompactStrategy")]
+        [Newtonsoft.Json.JsonProperty("CompactStrategy")]
         public string CompactStrategy{ get; set; }
 
         /// <summary>
         /// sort合并策略的规则定义
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SortOrders")]
+        [Newtonsoft.Json.JsonProperty("SortOrders")]
         public SortOrder[] SortOrders{ get; set; }
 
 

@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBCategory : AbstractModel
+    public class KBCategory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否可新增</p>
         /// </summary>
-        [JsonProperty("CanAdd")]
+        [Newtonsoft.Json.JsonProperty("CanAdd")]
         public bool? CanAdd{ get; set; }
 
         /// <summary>
         /// <p>是否可删除</p>
         /// </summary>
-        [JsonProperty("CanDelete")]
+        [Newtonsoft.Json.JsonProperty("CanDelete")]
         public bool? CanDelete{ get; set; }
 
         /// <summary>
         /// <p>是否可编辑</p>
         /// </summary>
-        [JsonProperty("CanEdit")]
+        [Newtonsoft.Json.JsonProperty("CanEdit")]
         public bool? CanEdit{ get; set; }
 
         /// <summary>
         /// <p>分类 ID</p>
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// <p>子分类列表</p>
         /// </summary>
-        [JsonProperty("ChildList")]
+        [Newtonsoft.Json.JsonProperty("ChildList")]
         public KBCategory[] ChildList{ get; set; }
 
         /// <summary>
         /// <p>是否为叶子节点（无子分类）</p>
         /// </summary>
-        [JsonProperty("IsLeaf")]
+        [Newtonsoft.Json.JsonProperty("IsLeaf")]
         public bool? IsLeaf{ get; set; }
 
         /// <summary>
         /// <p>分类对象的数量</p>
         /// </summary>
-        [JsonProperty("ItemCount")]
+        [Newtonsoft.Json.JsonProperty("ItemCount")]
         public ulong? ItemCount{ get; set; }
 
         /// <summary>
         /// <p>元数据配置（该分类被设置为元数据时的配置信息）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaValue")]
+        [Newtonsoft.Json.JsonProperty("MetaValue")]
         public MetaValue MetaValue{ get; set; }
 
         /// <summary>
         /// <p>分类名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

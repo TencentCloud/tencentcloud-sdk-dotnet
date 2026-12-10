@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalysisSpacePermissionInfo : AbstractModel
+    public class AnalysisSpacePermissionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 粗粒度权限，取值：USE=使用权限，EDIT=编辑权限，MANAGE=管理权限
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public string Permission{ get; set; }
 
         /// <summary>
         /// 细粒度权限点列表（当前通常为空数组）
         /// </summary>
-        [JsonProperty("AuthList")]
+        [Newtonsoft.Json.JsonProperty("AuthList")]
         public string[] AuthList{ get; set; }
 
 

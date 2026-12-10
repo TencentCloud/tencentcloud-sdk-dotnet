@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPStrategyApiStatus : AbstractModel
+    public class IPStrategyApiStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境绑定API数量。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 环境绑定API详情。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiIdStatusSet")]
+        [Newtonsoft.Json.JsonProperty("ApiIdStatusSet")]
         public IPStrategyApi[] ApiIdStatusSet{ get; set; }
 
 

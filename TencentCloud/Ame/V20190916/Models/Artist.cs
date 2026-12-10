@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Artist : AbstractModel
+    public class Artist : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌手名
         /// </summary>
-        [JsonProperty("ArtistName")]
+        [Newtonsoft.Json.JsonProperty("ArtistName")]
         public string ArtistName{ get; set; }
 
 

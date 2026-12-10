@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCosRiskScanTaskRequest : AbstractModel
+    public class CreateCosRiskScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// 需要扫描的桶列表
         /// </summary>
-        [JsonProperty("BucketNameSet")]
+        [Newtonsoft.Json.JsonProperty("BucketNameSet")]
         public CosBucketInfo[] BucketNameSet{ get; set; }
 
         /// <summary>
         /// 是否扫描全部的桶
         /// </summary>
-        [JsonProperty("IsScanAllBucket")]
+        [Newtonsoft.Json.JsonProperty("IsScanAllBucket")]
         public bool? IsScanAllBucket{ get; set; }
 
 

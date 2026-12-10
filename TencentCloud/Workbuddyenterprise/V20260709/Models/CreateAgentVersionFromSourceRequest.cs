@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAgentVersionFromSourceRequest : AbstractModel
+    public class CreateAgentVersionFromSourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent 业务 ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>源版本 ID，同 Agent 下未 DISABLED 的任意版本</p>
         /// </summary>
-        [JsonProperty("SourceVersionId")]
+        [Newtonsoft.Json.JsonProperty("SourceVersionId")]
         public string SourceVersionId{ get; set; }
 
         /// <summary>
         /// <p>可选，覆盖源版本的 Model</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>可选，覆盖源版本的 Description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>可选，完整 v2.0 manifest JSON 字符串；传入则整体覆盖源版本 manifest</p>
         /// </summary>
-        [JsonProperty("Manifest")]
+        [Newtonsoft.Json.JsonProperty("Manifest")]
         public string Manifest{ get; set; }
 
         /// <summary>
         /// <p>沙箱模板 ID。可选，patch 语义：null 沿用源版本绑定的模板；空串解绑（恢复系统默认模板）；非空时模板须属于当前企业且可用（未删除、状态正常）。</p>
         /// </summary>
-        [JsonProperty("SandboxTemplateId")]
+        [Newtonsoft.Json.JsonProperty("SandboxTemplateId")]
         public string SandboxTemplateId{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadTaskAttrs : AbstractModel
+    public class LoadTaskAttrs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>预热任务 ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>预热任务类型，枚举值，MetadataLoad｜DistributedLoad</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>任务描述，支持中文</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>任务优先级，数值越高代表优先级越高，边界值 1-9999，默认值为 1</p>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
         /// <p>元数据预热任务参数，用于仅预热元数据时入参。入参数TaskType为MetadataLoad时，该参数不应为空。</p>
         /// </summary>
-        [JsonProperty("MetadataLoadAttrs")]
+        [Newtonsoft.Json.JsonProperty("MetadataLoadAttrs")]
         public MetadataLoadAttrs MetadataLoadAttrs{ get; set; }
 
         /// <summary>
         /// <p>数据预热任务参数。入参数TaskType为DistributedLoad时，该参数不应为空。</p>
         /// </summary>
-        [JsonProperty("DistributedLoadAttrs")]
+        [Newtonsoft.Json.JsonProperty("DistributedLoadAttrs")]
         public DistributedLoadAttrs DistributedLoadAttrs{ get; set; }
 
         /// <summary>
         /// <p>仅预热数据参数。入参数TaskType为LoadData时，该参数不应为空。</p>
         /// </summary>
-        [JsonProperty("LoadDataAttrs")]
+        [Newtonsoft.Json.JsonProperty("LoadDataAttrs")]
         public LoadDataAttrs LoadDataAttrs{ get; set; }
 
         /// <summary>
         /// <p>将任务执行报告写入 COS 的路径，如果不需要报告则入参空</p>
         /// </summary>
-        [JsonProperty("ReportPath")]
+        [Newtonsoft.Json.JsonProperty("ReportPath")]
         public string ReportPath{ get; set; }
 
         /// <summary>
         /// <p>枚举，Completed，Running，Waiting，Cancelled</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>任务执行信息，打印预热文件成功个数，失败个数，预热耗时信息</p>
         /// </summary>
-        [JsonProperty("TaskMessage")]
+        [Newtonsoft.Json.JsonProperty("TaskMessage")]
         public string TaskMessage{ get; set; }
 
         /// <summary>
         /// <p>预热任务创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>预热任务变更时间</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>任务提交账号，子账号或服务角色 ID</p>
         /// </summary>
-        [JsonProperty("Requester")]
+        [Newtonsoft.Json.JsonProperty("Requester")]
         public string Requester{ get; set; }
 
 

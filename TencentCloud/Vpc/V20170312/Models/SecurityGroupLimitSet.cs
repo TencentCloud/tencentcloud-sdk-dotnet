@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupLimitSet : AbstractModel
+    public class SecurityGroupLimitSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每个项目每个地域可创建安全组数
         /// </summary>
-        [JsonProperty("SecurityGroupLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupLimit")]
         public ulong? SecurityGroupLimit{ get; set; }
 
         /// <summary>
         /// 安全组下的最大规则数
         /// </summary>
-        [JsonProperty("SecurityGroupPolicyLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupPolicyLimit")]
         public ulong? SecurityGroupPolicyLimit{ get; set; }
 
         /// <summary>
         /// 安全组下嵌套安全组规则数
         /// </summary>
-        [JsonProperty("ReferedSecurityGroupLimit")]
+        [Newtonsoft.Json.JsonProperty("ReferedSecurityGroupLimit")]
         public ulong? ReferedSecurityGroupLimit{ get; set; }
 
         /// <summary>
         /// 单安全组关联实例数
         /// </summary>
-        [JsonProperty("SecurityGroupInstanceLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupInstanceLimit")]
         public ulong? SecurityGroupInstanceLimit{ get; set; }
 
         /// <summary>
         /// 实例关联安全组数
         /// </summary>
-        [JsonProperty("InstanceSecurityGroupLimit")]
+        [Newtonsoft.Json.JsonProperty("InstanceSecurityGroupLimit")]
         public ulong? InstanceSecurityGroupLimit{ get; set; }
 
         /// <summary>
         /// 安全组展开后的规则数限制
         /// </summary>
-        [JsonProperty("SecurityGroupExtendedPolicyLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupExtendedPolicyLimit")]
         public ulong? SecurityGroupExtendedPolicyLimit{ get; set; }
 
         /// <summary>
         /// 被引用的安全组关联CVM、ENI的实例配额
         /// </summary>
-        [JsonProperty("SecurityGroupReferedCvmAndEniLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupReferedCvmAndEniLimit")]
         public ulong? SecurityGroupReferedCvmAndEniLimit{ get; set; }
 
         /// <summary>
         /// 被引用的安全组关联数据库、LB等服务实例配额
         /// </summary>
-        [JsonProperty("SecurityGroupReferedSvcLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupReferedSvcLimit")]
         public ulong? SecurityGroupReferedSvcLimit{ get; set; }
 
 

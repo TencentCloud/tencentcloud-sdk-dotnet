@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCmqTopicRequest : AbstractModel
+    public class CreateCmqTopicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主题名字，在单个地域同一账号下唯一。主题名称只能包含字母、数字、“-”及“_”，最大64字符，创建后不能修改，不区分大小写。
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 消息最大长度。取值范围 1024-65536 Byte（即1-64K），默认值 65536。
         /// </summary>
-        [JsonProperty("MaxMsgSize")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgSize")]
         public ulong? MaxMsgSize{ get; set; }
 
         /// <summary>
         /// 用于指定主题的消息匹配策略。1：表示标签匹配策略；2：表示路由匹配策略，默认值为标签匹配策略。
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public ulong? FilterType{ get; set; }
 
         /// <summary>
         /// 消息保存时间。取值范围60 - 86400 s（即1分钟 - 1天），默认值86400。
         /// </summary>
-        [JsonProperty("MsgRetentionSeconds")]
+        [Newtonsoft.Json.JsonProperty("MsgRetentionSeconds")]
         public ulong? MsgRetentionSeconds{ get; set; }
 
         /// <summary>
         /// 是否开启消息轨迹标识，true表示开启，false表示不开启，不填表示不开启。
         /// </summary>
-        [JsonProperty("Trace")]
+        [Newtonsoft.Json.JsonProperty("Trace")]
         public bool? Trace{ get; set; }
 
         /// <summary>
         /// 标签数组
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

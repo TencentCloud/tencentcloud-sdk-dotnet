@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVpnGatewaySslClientResponse : AbstractModel
+    public class CreateVpnGatewaySslClientResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>异步任务ID。</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// <p>SSL VPN客户端唯一ID</p>
         /// </summary>
-        [JsonProperty("SslVpnClientId")]
+        [Newtonsoft.Json.JsonProperty("SslVpnClientId")]
         public string SslVpnClientId{ get; set; }
 
         /// <summary>
         /// <p>SSL VPN客户端唯一ID</p><p>仅批量场景返回</p>
         /// </summary>
-        [JsonProperty("SslVpnClientIds")]
+        [Newtonsoft.Json.JsonProperty("SslVpnClientIds")]
         public string[] SslVpnClientIds{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

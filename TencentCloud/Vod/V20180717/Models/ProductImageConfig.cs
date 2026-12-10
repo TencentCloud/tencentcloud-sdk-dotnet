@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductImageConfig : AbstractModel
+    public class ProductImageConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生成图片背景的提示词。如果此字段缺省则内部会自行生成灵感。
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// 要阻止模型生成图片的提示词。
         /// </summary>
-        [JsonProperty("NegativePrompt")]
+        [Newtonsoft.Json.JsonProperty("NegativePrompt")]
         public string NegativePrompt{ get; set; }
 
         /// <summary>
         /// 关于产品的描述，详细的描述，有助于生成更符合要求的图片。
         /// </summary>
-        [JsonProperty("ProductDesc")]
+        [Newtonsoft.Json.JsonProperty("ProductDesc")]
         public string ProductDesc{ get; set; }
 
         /// <summary>
         /// 特殊要求。如有特殊要求，可通过该字段传入。
         /// </summary>
-        [JsonProperty("MoreRequirement")]
+        [Newtonsoft.Json.JsonProperty("MoreRequirement")]
         public string MoreRequirement{ get; set; }
 
         /// <summary>
         /// 期望生成的图片张数。不传默认值为1，最大合法值为10。
         /// </summary>
-        [JsonProperty("OutputImageCount")]
+        [Newtonsoft.Json.JsonProperty("OutputImageCount")]
         public ulong? OutputImageCount{ get; set; }
 
 

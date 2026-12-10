@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWOIDCAuthPluginConfig : AbstractModel
+    public class AIGWOIDCAuthPluginConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目标受众</p>
         /// </summary>
-        [JsonProperty("Audience")]
+        [Newtonsoft.Json.JsonProperty("Audience")]
         public string Audience{ get; set; }
 
         /// <summary>
         /// <p>是否BearerOnly</p><p>目前只能为true</p>
         /// </summary>
-        [JsonProperty("BearerOnly")]
+        [Newtonsoft.Json.JsonProperty("BearerOnly")]
         public bool? BearerOnly{ get; set; }
 
         /// <summary>
         /// <p>授权范围</p>
         /// </summary>
-        [JsonProperty("Scopes")]
+        [Newtonsoft.Json.JsonProperty("Scopes")]
         public string[] Scopes{ get; set; }
 
         /// <summary>
         /// <p>消费者标识</p>
         /// </summary>
-        [JsonProperty("ConsumerClaim")]
+        [Newtonsoft.Json.JsonProperty("ConsumerClaim")]
         public string ConsumerClaim{ get; set; }
 
         /// <summary>
         /// <p>认证域</p>
         /// </summary>
-        [JsonProperty("Realm")]
+        [Newtonsoft.Json.JsonProperty("Realm")]
         public string Realm{ get; set; }
 
         /// <summary>
         /// <p>超时时间</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// <p>令牌端点认证方法</p><p>枚举值：</p><ul><li>client_secret_post： client_secret_post</li><li>client_secret_basic： client_secret_basic</li><li>private_key_jwt： private_key_jwt</li></ul>
         /// </summary>
-        [JsonProperty("TokenEndpointAuthMethod")]
+        [Newtonsoft.Json.JsonProperty("TokenEndpointAuthMethod")]
         public string TokenEndpointAuthMethod{ get; set; }
 
         /// <summary>
         /// <p>令牌内省端点</p>
         /// </summary>
-        [JsonProperty("IntrospectionEndpoint")]
+        [Newtonsoft.Json.JsonProperty("IntrospectionEndpoint")]
         public string IntrospectionEndpoint{ get; set; }
 
         /// <summary>
         /// <p>令牌内省端点认证方法</p><p>枚举值：</p><ul><li>client_secret_basic： client_secret_basic</li><li>client_secret_post： client_secret_post</li></ul>
         /// </summary>
-        [JsonProperty("IntrospectionEndpointAuthMethod")]
+        [Newtonsoft.Json.JsonProperty("IntrospectionEndpointAuthMethod")]
         public string IntrospectionEndpointAuthMethod{ get; set; }
 
         /// <summary>
         /// <p>签发者地址</p>
         /// </summary>
-        [JsonProperty("IssuerURL")]
+        [Newtonsoft.Json.JsonProperty("IssuerURL")]
         public string IssuerURL{ get; set; }
 
         /// <summary>
         /// <p>客户端 ID</p>
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// <p>客户端密钥</p>
         /// </summary>
-        [JsonProperty("ClientSecret")]
+        [Newtonsoft.Json.JsonProperty("ClientSecret")]
         public string ClientSecret{ get; set; }
 
 

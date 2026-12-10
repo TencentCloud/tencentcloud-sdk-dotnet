@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLakeFsTaskResultRequest : AbstractModel
+    public class DescribeLakeFsTaskResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要访问的任务结果路径
         /// </summary>
-        [JsonProperty("FsPath")]
+        [Newtonsoft.Json.JsonProperty("FsPath")]
         public string FsPath{ get; set; }
 
 

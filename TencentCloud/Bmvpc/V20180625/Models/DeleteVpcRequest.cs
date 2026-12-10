@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVpcRequest : AbstractModel
+    public class DeleteVpcRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC实例ID。可通过DescribeVpcs接口返回值中的VpcId获取。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

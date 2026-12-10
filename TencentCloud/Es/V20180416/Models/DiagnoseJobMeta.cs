@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiagnoseJobMeta : AbstractModel
+    public class DiagnoseJobMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 智能运维诊断项英文名
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// 智能运维诊断项中文名
         /// </summary>
-        [JsonProperty("JobZhName")]
+        [Newtonsoft.Json.JsonProperty("JobZhName")]
         public string JobZhName{ get; set; }
 
         /// <summary>
         /// 智能运维诊断项描述
         /// </summary>
-        [JsonProperty("JobDescription")]
+        [Newtonsoft.Json.JsonProperty("JobDescription")]
         public string JobDescription{ get; set; }
 
 

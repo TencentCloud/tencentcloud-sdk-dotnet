@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDatasourceConnectionRequest : AbstractModel
+    public class CreateDatasourceConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据连接名称
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// 数据连接类型
         /// </summary>
-        [JsonProperty("DatasourceConnectionType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionType")]
         public string DatasourceConnectionType{ get; set; }
 
         /// <summary>
         /// 数据连接属性
         /// </summary>
-        [JsonProperty("DatasourceConnectionConfig")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionConfig")]
         public DatasourceConnectionConfig DatasourceConnectionConfig{ get; set; }
 
         /// <summary>
         /// 数据连接所属服务
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 数据连接描述
         /// </summary>
-        [JsonProperty("DatasourceConnectionDesc")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionDesc")]
         public string DatasourceConnectionDesc{ get; set; }
 
         /// <summary>
         /// 数据引擎名称数组
         /// </summary>
-        [JsonProperty("DataEngineNames")]
+        [Newtonsoft.Json.JsonProperty("DataEngineNames")]
         public string[] DataEngineNames{ get; set; }
 
         /// <summary>
         /// 网络连接名称
         /// </summary>
-        [JsonProperty("NetworkConnectionName")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionName")]
         public string NetworkConnectionName{ get; set; }
 
         /// <summary>
         /// 网络连接描述
         /// </summary>
-        [JsonProperty("NetworkConnectionDesc")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionDesc")]
         public string NetworkConnectionDesc{ get; set; }
 
         /// <summary>
         /// 网络连接类型 （2-夸源型，4-增强型）
         /// </summary>
-        [JsonProperty("NetworkConnectionType")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionType")]
         public long? NetworkConnectionType{ get; set; }
 
         /// <summary>
         /// 自定义配置
         /// </summary>
-        [JsonProperty("CustomConfig")]
+        [Newtonsoft.Json.JsonProperty("CustomConfig")]
         public CustomConfig[] CustomConfig{ get; set; }
 
 

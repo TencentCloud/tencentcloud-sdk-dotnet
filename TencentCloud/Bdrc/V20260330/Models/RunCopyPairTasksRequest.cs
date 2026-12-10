@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunCopyPairTasksRequest : AbstractModel
+    public class RunCopyPairTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 复制对ID列表
         /// </summary>
-        [JsonProperty("CopyPairIds")]
+        [Newtonsoft.Json.JsonProperty("CopyPairIds")]
         public string[] CopyPairIds{ get; set; }
 
         /// <summary>
         /// 要启动复制对的类型（DISK/INSTANCE/CFS）
         /// </summary>
-        [JsonProperty("CopyPairType")]
+        [Newtonsoft.Json.JsonProperty("CopyPairType")]
         public string CopyPairType{ get; set; }
 
 

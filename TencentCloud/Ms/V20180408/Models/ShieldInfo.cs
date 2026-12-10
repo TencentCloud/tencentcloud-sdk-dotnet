@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShieldInfo : AbstractModel
+    public class ShieldInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加固结果的返回码
         /// </summary>
-        [JsonProperty("ShieldCode")]
+        [Newtonsoft.Json.JsonProperty("ShieldCode")]
         public ulong? ShieldCode{ get; set; }
 
         /// <summary>
         /// 加固后app的大小
         /// </summary>
-        [JsonProperty("ShieldSize")]
+        [Newtonsoft.Json.JsonProperty("ShieldSize")]
         public ulong? ShieldSize{ get; set; }
 
         /// <summary>
         /// 加固后app的md5
         /// </summary>
-        [JsonProperty("ShieldMd5")]
+        [Newtonsoft.Json.JsonProperty("ShieldMd5")]
         public string ShieldMd5{ get; set; }
 
         /// <summary>
         /// 加固后的APP下载地址，该地址有效期为20分钟，请及时下载
         /// </summary>
-        [JsonProperty("AppUrl")]
+        [Newtonsoft.Json.JsonProperty("AppUrl")]
         public string AppUrl{ get; set; }
 
         /// <summary>
         /// 加固的提交时间
         /// </summary>
-        [JsonProperty("TaskTime")]
+        [Newtonsoft.Json.JsonProperty("TaskTime")]
         public ulong? TaskTime{ get; set; }
 
         /// <summary>
         /// 任务唯一标识
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// 加固版本，basic基础版，professional专业版，enterprise企业版
         /// </summary>
-        [JsonProperty("ServiceEdition")]
+        [Newtonsoft.Json.JsonProperty("ServiceEdition")]
         public string ServiceEdition{ get; set; }
 
 

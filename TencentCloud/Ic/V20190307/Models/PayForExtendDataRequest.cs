@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ic.V20190307.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PayForExtendDataRequest : AbstractModel
+    public class PayForExtendDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 卡片ICCID
         /// </summary>
-        [JsonProperty("Iccid")]
+        [Newtonsoft.Json.JsonProperty("Iccid")]
         public string Iccid{ get; set; }
 
         /// <summary>
         /// 套外流量,单位MB
         /// </summary>
-        [JsonProperty("ExtentData")]
+        [Newtonsoft.Json.JsonProperty("ExtentData")]
         public ulong? ExtentData{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("Sdkappid")]
+        [Newtonsoft.Json.JsonProperty("Sdkappid")]
         public ulong? Sdkappid{ get; set; }
 
 

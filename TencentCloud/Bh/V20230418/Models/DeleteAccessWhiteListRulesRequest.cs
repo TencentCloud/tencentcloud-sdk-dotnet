@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAccessWhiteListRulesRequest : AbstractModel
+    public class DeleteAccessWhiteListRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待删除的ID集合
         /// </summary>
-        [JsonProperty("IdSet")]
+        [Newtonsoft.Json.JsonProperty("IdSet")]
         public ulong?[] IdSet{ get; set; }
 
 

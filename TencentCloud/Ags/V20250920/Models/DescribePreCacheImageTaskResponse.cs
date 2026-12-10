@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePreCacheImageTaskResponse : AbstractModel
+    public class DescribePreCacheImageTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像地址</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>镜像 Digest</p>
         /// </summary>
-        [JsonProperty("ImageDigest")]
+        [Newtonsoft.Json.JsonProperty("ImageDigest")]
         public string ImageDigest{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库类型：<code>enterprise</code>、<code>personal</code>。</p>
         /// </summary>
-        [JsonProperty("ImageRegistryType")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryType")]
         public string ImageRegistryType{ get; set; }
 
         /// <summary>
         /// <p>镜像预热状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>镜像预热状态描述</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>镜像预热创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>镜像预热ID</p>
         /// </summary>
-        [JsonProperty("PreCacheImageId")]
+        [Newtonsoft.Json.JsonProperty("PreCacheImageId")]
         public string PreCacheImageId{ get; set; }
 
         /// <summary>
         /// <p>镜像预热资源的来源类型，取值为 EXPLICIT、AUTO</p><p>枚举值：</p><ul><li>EXPLICIT： 手动创建</li><li>AUTO： 自动创建</li><li>TCR_AUTO： TCR自动预热</li></ul>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// <p>镜像预热存储大小</p><p>单位：Byte</p>
         /// </summary>
-        [JsonProperty("CachedImageSizeBytes")]
+        [Newtonsoft.Json.JsonProperty("CachedImageSizeBytes")]
         public long? CachedImageSizeBytes{ get; set; }
 
         /// <summary>
         /// <p>镜像预热完成时间</p>
         /// </summary>
-        [JsonProperty("ReadyTime")]
+        [Newtonsoft.Json.JsonProperty("ReadyTime")]
         public string ReadyTime{ get; set; }
 
         /// <summary>
         /// <p>该预热镜像最近一次被沙箱实例使用时间</p>
         /// </summary>
-        [JsonProperty("LastUsedTime")]
+        [Newtonsoft.Json.JsonProperty("LastUsedTime")]
         public string LastUsedTime{ get; set; }
 
         /// <summary>
         /// <p>镜像预热闲置清理时间</p><p>枚举值：</p><ul><li>inherit： 继承账号配置的自动清理策略</li><li>0： 永不自动清理</li><li>正整数加 m/h/d： 空闲相应时间后自动清理</li></ul>
         /// </summary>
-        [JsonProperty("IdleTTL")]
+        [Newtonsoft.Json.JsonProperty("IdleTTL")]
         public string IdleTTL{ get; set; }
 
         /// <summary>
         /// <p>预计过期清理时间</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

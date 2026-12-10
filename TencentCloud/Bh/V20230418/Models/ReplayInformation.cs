@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplayInformation : AbstractModel
+    public class ReplayInformation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 令牌
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// 会话开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 回放链接
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 回放类型 ，默认0， 1-rfb 2-mp4 3-ssh
         /// </summary>
-        [JsonProperty("ReplayType")]
+        [Newtonsoft.Json.JsonProperty("ReplayType")]
         public ulong? ReplayType{ get; set; }
 
 

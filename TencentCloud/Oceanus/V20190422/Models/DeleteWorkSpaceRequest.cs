@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWorkSpaceRequest : AbstractModel
+    public class DeleteWorkSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间 SerialId
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
 

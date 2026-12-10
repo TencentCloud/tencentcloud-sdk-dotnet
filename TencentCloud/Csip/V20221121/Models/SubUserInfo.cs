@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubUserInfo : AbstractModel
+    public class SubUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主键ID，无业务意义仅作为唯一键</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>子账号Appid</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public string AppID{ get; set; }
 
         /// <summary>
         /// <p>子账号UIn</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>子账号名称</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>主账号Appid</p>
         /// </summary>
-        [JsonProperty("OwnerAppID")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppID")]
         public string OwnerAppID{ get; set; }
 
         /// <summary>
         /// <p>主账号Uin</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>主账号名称</p>
         /// </summary>
-        [JsonProperty("OwnerNickName")]
+        [Newtonsoft.Json.JsonProperty("OwnerNickName")]
         public string OwnerNickName{ get; set; }
 
         /// <summary>
         /// <p>所属主账号memberId信息</p>
         /// </summary>
-        [JsonProperty("OwnerMemberID")]
+        [Newtonsoft.Json.JsonProperty("OwnerMemberID")]
         public string OwnerMemberID{ get; set; }
 
         /// <summary>
         /// <p>账户类型，0为腾讯云账户，1为AWS账户</p>
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
         /// <p>可访问服务数量</p>
         /// </summary>
-        [JsonProperty("ServiceCount")]
+        [Newtonsoft.Json.JsonProperty("ServiceCount")]
         public long? ServiceCount{ get; set; }
 
         /// <summary>
         /// <p>可访问接口数量</p>
         /// </summary>
-        [JsonProperty("InterfaceCount")]
+        [Newtonsoft.Json.JsonProperty("InterfaceCount")]
         public long? InterfaceCount{ get; set; }
 
         /// <summary>
         /// <p>可访问资源数量</p>
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public long? AssetCount{ get; set; }
 
         /// <summary>
         /// <p>访问/行为日志数量</p>
         /// </summary>
-        [JsonProperty("LogCount")]
+        [Newtonsoft.Json.JsonProperty("LogCount")]
         public long? LogCount{ get; set; }
 
         /// <summary>
         /// <p>权限配置风险</p>
         /// </summary>
-        [JsonProperty("ConfigRiskCount")]
+        [Newtonsoft.Json.JsonProperty("ConfigRiskCount")]
         public long? ConfigRiskCount{ get; set; }
 
         /// <summary>
         /// <p>危险行为告警</p>
         /// </summary>
-        [JsonProperty("ActionRiskCount")]
+        [Newtonsoft.Json.JsonProperty("ActionRiskCount")]
         public long? ActionRiskCount{ get; set; }
 
         /// <summary>
         /// <p>是否接入操作审计日志</p>
         /// </summary>
-        [JsonProperty("IsAccessCloudAudit")]
+        [Newtonsoft.Json.JsonProperty("IsAccessCloudAudit")]
         public bool? IsAccessCloudAudit{ get; set; }
 
         /// <summary>
         /// <p>是否配置风险的安全体检</p>
         /// </summary>
-        [JsonProperty("IsAccessCheck")]
+        [Newtonsoft.Json.JsonProperty("IsAccessCheck")]
         public bool? IsAccessCheck{ get; set; }
 
         /// <summary>
         /// <p>是否配置用户行为管理策略</p>
         /// </summary>
-        [JsonProperty("IsAccessUeba")]
+        [Newtonsoft.Json.JsonProperty("IsAccessUeba")]
         public bool? IsAccessUeba{ get; set; }
 
         /// <summary>
         /// <p>创建时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
 

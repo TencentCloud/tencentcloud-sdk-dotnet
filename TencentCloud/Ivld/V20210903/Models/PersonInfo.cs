@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersonInfo : AbstractModel
+    public class PersonInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公众人物姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 公众人物职务
         /// </summary>
-        [JsonProperty("Job")]
+        [Newtonsoft.Json.JsonProperty("Job")]
         public string Job{ get; set; }
 
         /// <summary>
         /// 首次出现模态，可选值为[1,3]，详细参见AppearIndex定义
         /// </summary>
-        [JsonProperty("FirstAppear")]
+        [Newtonsoft.Json.JsonProperty("FirstAppear")]
         public long? FirstAppear{ get; set; }
 
         /// <summary>
         /// 人物出现信息
         /// </summary>
-        [JsonProperty("AppearInfo")]
+        [Newtonsoft.Json.JsonProperty("AppearInfo")]
         public AppearInfo AppearInfo{ get; set; }
 
         /// <summary>
         /// 人脸在图片中的位置，仅在图片标签任务有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppearRect")]
+        [Newtonsoft.Json.JsonProperty("AppearRect")]
         public Rectf AppearRect{ get; set; }
 
         /// <summary>
         /// 人物的personId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyResourceRequest : AbstractModel
+    public class ModifyResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 计费类型
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// 变配CPU
         /// </summary>
-        [JsonProperty("NewCpu")]
+        [Newtonsoft.Json.JsonProperty("NewCpu")]
         public long? NewCpu{ get; set; }
 
         /// <summary>
         /// 变配内存
         /// </summary>
-        [JsonProperty("NewMem")]
+        [Newtonsoft.Json.JsonProperty("NewMem")]
         public long? NewMem{ get; set; }
 
         /// <summary>
         /// Token
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// 变配机器规格
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 节点ID列表
         /// </summary>
-        [JsonProperty("ResourceIdList")]
+        [Newtonsoft.Json.JsonProperty("ResourceIdList")]
         public string[] ResourceIdList{ get; set; }
 
 

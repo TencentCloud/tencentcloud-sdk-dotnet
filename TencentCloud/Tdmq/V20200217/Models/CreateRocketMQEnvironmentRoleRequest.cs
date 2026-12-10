@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRocketMQEnvironmentRoleRequest : AbstractModel
+    public class CreateRocketMQEnvironmentRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间，4.x 通用集群命名空间固定为: tdmq_default
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 角色名称。
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// 授权项，最多只能包含produce、consume两项的非空字符串数组。
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public string[] Permissions{ get; set; }
 
         /// <summary>
         /// 必填字段，集群的ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Topic&Group维度权限配置
         /// </summary>
-        [JsonProperty("DetailedPerms")]
+        [Newtonsoft.Json.JsonProperty("DetailedPerms")]
         public DetailedRolePerm[] DetailedPerms{ get; set; }
 
 

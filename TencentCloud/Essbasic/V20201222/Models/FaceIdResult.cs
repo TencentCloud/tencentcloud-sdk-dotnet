@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceIdResult : AbstractModel
+    public class FaceIdResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,26 +27,26 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 0 - 通过；
         /// 1 - 未通过
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long? Result{ get; set; }
 
         /// <summary>
         /// 核身失败描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 订单号 (orderNo)
         /// </summary>
-        [JsonProperty("OrderNumber")]
+        [Newtonsoft.Json.JsonProperty("OrderNumber")]
         public string OrderNumber{ get; set; }
 
         /// <summary>
         /// 姓名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -56,49 +54,49 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// ID_CARD - 居民身份证
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdCardType")]
+        [Newtonsoft.Json.JsonProperty("IdCardType")]
         public string IdCardType{ get; set; }
 
         /// <summary>
         /// 身份证件号码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("IdCardNumber")]
         public string IdCardNumber{ get; set; }
 
         /// <summary>
         /// 活体检测得分 (百分制)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LiveRate")]
+        [Newtonsoft.Json.JsonProperty("LiveRate")]
         public long? LiveRate{ get; set; }
 
         /// <summary>
         /// 人脸检测得分 (百分制)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Similarity")]
+        [Newtonsoft.Json.JsonProperty("Similarity")]
         public float? Similarity{ get; set; }
 
         /// <summary>
         /// 刷脸时间 (UNIX时间戳)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OccurredTime")]
+        [Newtonsoft.Json.JsonProperty("OccurredTime")]
         public long? OccurredTime{ get; set; }
 
         /// <summary>
         /// 照片数据 (base64编码, 一般为JPG或PNG)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Photo")]
+        [Newtonsoft.Json.JsonProperty("Photo")]
         public string Photo{ get; set; }
 
         /// <summary>
         /// 视频数据 (base64编码, 一般为MP4)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public string Video{ get; set; }
 
 

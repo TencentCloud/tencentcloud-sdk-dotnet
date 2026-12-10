@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TkeClusterInfo : AbstractModel
+    public class TkeClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群的vpcId
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 版本内网CLB所在子网Id
         /// </summary>
-        [JsonProperty("VersionClbSubnetId")]
+        [Newtonsoft.Json.JsonProperty("VersionClbSubnetId")]
         public string VersionClbSubnetId{ get; set; }
 
 

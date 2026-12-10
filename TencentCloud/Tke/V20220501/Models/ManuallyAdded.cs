@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManuallyAdded : AbstractModel
+    public class ManuallyAdded : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加入中的节点数量
         /// </summary>
-        [JsonProperty("Joining")]
+        [Newtonsoft.Json.JsonProperty("Joining")]
         public long? Joining{ get; set; }
 
         /// <summary>
         /// 初始化中的节点数量
         /// </summary>
-        [JsonProperty("Initializing")]
+        [Newtonsoft.Json.JsonProperty("Initializing")]
         public long? Initializing{ get; set; }
 
         /// <summary>
         /// 正常的节点数量
         /// </summary>
-        [JsonProperty("Normal")]
+        [Newtonsoft.Json.JsonProperty("Normal")]
         public long? Normal{ get; set; }
 
         /// <summary>
         /// 节点总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
 

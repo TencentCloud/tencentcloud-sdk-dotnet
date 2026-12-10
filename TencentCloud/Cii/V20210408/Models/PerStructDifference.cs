@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PerStructDifference : AbstractModel
+    public class PerStructDifference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子任务ID
         /// </summary>
-        [JsonProperty("SubTaskId")]
+        [Newtonsoft.Json.JsonProperty("SubTaskId")]
         public string SubTaskId{ get; set; }
 
         /// <summary>
         /// 任务类型:HealthReport(体检报告); BUltraReport(B超报告);MedCheckReport(检查报告);LaboratoryReport(检验报告); PathologyReport(病理报告);AdmissionReport(入院记录);DischargeReport(出院记录); DischargeSummary(出院小结);DiagnosisReport(诊断证明); MedicalRecordFront(病案首页);OperationReport(手术记录);OutpatientMedicalRecord(门诊病历)
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 修改的项
         /// </summary>
-        [JsonProperty("ModifyItems")]
+        [Newtonsoft.Json.JsonProperty("ModifyItems")]
         public StructureModifyItem[] ModifyItems{ get; set; }
 
         /// <summary>
         /// 新增的项
         /// </summary>
-        [JsonProperty("NewItems")]
+        [Newtonsoft.Json.JsonProperty("NewItems")]
         public StructureOneItem[] NewItems{ get; set; }
 
         /// <summary>
         /// 删除的项
         /// </summary>
-        [JsonProperty("RemoveItems")]
+        [Newtonsoft.Json.JsonProperty("RemoveItems")]
         public StructureOneItem[] RemoveItems{ get; set; }
 
 

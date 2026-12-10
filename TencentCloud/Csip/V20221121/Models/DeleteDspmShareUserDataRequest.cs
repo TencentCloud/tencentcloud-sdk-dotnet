@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDspmShareUserDataRequest : AbstractModel
+    public class DeleteDspmShareUserDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户appid
         /// </summary>
-        [JsonProperty("DeleteDataAppId")]
+        [Newtonsoft.Json.JsonProperty("DeleteDataAppId")]
         public ulong? DeleteDataAppId{ get; set; }
 
 

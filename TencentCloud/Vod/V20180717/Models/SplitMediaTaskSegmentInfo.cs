@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SplitMediaTaskSegmentInfo : AbstractModel
+    public class SplitMediaTaskSegmentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频拆条任务输入信息。
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public SplitMediaTaskInput Input{ get; set; }
 
         /// <summary>
         /// 视频拆条任务输出信息。
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public TaskOutputMediaInfo Output{ get; set; }
 
         /// <summary>
         /// 任务类型为 Procedure 的任务 ID。若发起[视频拆条](https://cloud.tencent.com/document/api/266/51098)任务时，视频拆条任务信息列表指定了任务流模板(ProcedureName)，当该任务流模板指定了 MediaProcessTask、AiAnalysisTask、AiRecognitionTask 中的一个或多个时发起该任务。
         /// </summary>
-        [JsonProperty("ProcedureTaskId")]
+        [Newtonsoft.Json.JsonProperty("ProcedureTaskId")]
         public string ProcedureTaskId{ get; set; }
 
         /// <summary>
         /// 任务类型为 ReviewAudioVideo 的任务 ID。若发起[视频拆条](https://cloud.tencent.com/document/api/266/51098)任务时，视频拆条任务信息列表指定了任务流模板(ProcedureName)，当该任务流模板指定了 ReviewAudioVideoTask 时，发起该任务。
         /// </summary>
-        [JsonProperty("ReviewAudioVideoTaskId")]
+        [Newtonsoft.Json.JsonProperty("ReviewAudioVideoTaskId")]
         public string ReviewAudioVideoTaskId{ get; set; }
 
 

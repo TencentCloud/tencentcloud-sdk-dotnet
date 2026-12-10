@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkflowRunRequest : AbstractModel
+    public class DescribeWorkflowRunRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID, 获取方法参看如何获取   [BotBizId](https://cloud.tencent.com/document/product/1759/109469#4eecb8c1-6ce4-45f5-8fa2-b269449d8efa)。
         /// </summary>
-        [JsonProperty("AppBizId")]
+        [Newtonsoft.Json.JsonProperty("AppBizId")]
         public string AppBizId{ get; set; }
 
         /// <summary>
         /// 工作流运行实例ID
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Lke.V20231130.Models
         /// - "node_id_a" -> 查询由主工作流中工作流节点`node_id_a`对应的子工作流实例
         /// - "node_id_a.node_id_b[1]" -> 查询工作流节点`node_id_a`对应的子工作流的循环节点node_id_b的第1轮循环的子工作流运行状态
         /// </summary>
-        [JsonProperty("SubWorkflowNodePath")]
+        [Newtonsoft.Json.JsonProperty("SubWorkflowNodePath")]
         public string SubWorkflowNodePath{ get; set; }
 
         /// <summary>
         /// 是否需要返回工作流的流程图配置
         /// </summary>
-        [JsonProperty("IncludeWorkflowGraph")]
+        [Newtonsoft.Json.JsonProperty("IncludeWorkflowGraph")]
         public bool? IncludeWorkflowGraph{ get; set; }
 
 

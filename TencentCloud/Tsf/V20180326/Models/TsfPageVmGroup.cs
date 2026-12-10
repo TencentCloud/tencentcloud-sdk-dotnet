@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TsfPageVmGroup : AbstractModel
+    public class TsfPageVmGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 虚拟机部署组总数目
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 虚拟机部署组列表信息
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public VmGroupSimple[] Content{ get; set; }
 
 

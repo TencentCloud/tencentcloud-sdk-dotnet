@@ -17,100 +17,98 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowTask : AbstractModel
+    public class WorkflowTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>媒体处理任务 ID。</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务流状态，取值：</p><li>PROCESSING：处理中；</li><li>FINISH：已完成。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。</p>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// <p>源异常时返回对应异常Message，否则请使用各个具体任务的 Message。</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>媒体处理的目标文件信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public MediaInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// <p>原始视频的元信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public MediaMetaData MetaData{ get; set; }
 
         /// <summary>
         /// <p>媒体处理任务的执行状态与结果。</p>
         /// </summary>
-        [JsonProperty("MediaProcessResultSet")]
+        [Newtonsoft.Json.JsonProperty("MediaProcessResultSet")]
         public MediaProcessTaskResult[] MediaProcessResultSet{ get; set; }
 
         /// <summary>
         /// <p>视频内容审核任务的执行状态与结果。</p>
         /// </summary>
-        [JsonProperty("AiContentReviewResultSet")]
+        [Newtonsoft.Json.JsonProperty("AiContentReviewResultSet")]
         public AiContentReviewResult[] AiContentReviewResultSet{ get; set; }
 
         /// <summary>
         /// <p>视频内容分析任务的执行状态与结果。</p>
         /// </summary>
-        [JsonProperty("AiAnalysisResultSet")]
+        [Newtonsoft.Json.JsonProperty("AiAnalysisResultSet")]
         public AiAnalysisResult[] AiAnalysisResultSet{ get; set; }
 
         /// <summary>
         /// <p>视频内容识别任务的执行状态与结果。</p>
         /// </summary>
-        [JsonProperty("AiRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("AiRecognitionResultSet")]
         public AiRecognitionResult[] AiRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// <p>媒体质检任务的执行状态与结果。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AiQualityControlTaskResult")]
+        [Newtonsoft.Json.JsonProperty("AiQualityControlTaskResult")]
         public ScheduleQualityControlTaskResult AiQualityControlTaskResult{ get; set; }
 
         /// <summary>
         /// <p>智能字幕任务的执行结果</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SmartSubtitlesTaskResult")]
+        [Newtonsoft.Json.JsonProperty("SmartSubtitlesTaskResult")]
         public SmartSubtitlesResult[] SmartSubtitlesTaskResult{ get; set; }
 
         /// <summary>
         /// <p>智能擦除任务的执行结果</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SmartEraseTaskResult")]
+        [Newtonsoft.Json.JsonProperty("SmartEraseTaskResult")]
         public SmartEraseTaskResult SmartEraseTaskResult{ get; set; }
 
         /// <summary>
         /// <p>AI配音任务的执行结果。</p>
         /// </summary>
-        [JsonProperty("AiDubbingTaskResult")]
+        [Newtonsoft.Json.JsonProperty("AiDubbingTaskResult")]
         public AIDubbingTaskResult AiDubbingTaskResult{ get; set; }
 
 

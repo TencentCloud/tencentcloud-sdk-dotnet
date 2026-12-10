@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Conditions : AbstractModel
+    public class Conditions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>只支持6个月和12个月两个值</p>
         /// </summary>
-        [JsonProperty("TimeRange")]
+        [Newtonsoft.Json.JsonProperty("TimeRange")]
         public ulong? TimeRange{ get; set; }
 
         /// <summary>
         /// <p>产品名称代码</p>
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>地域ID</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// <p>付费模式，可选prePay和postPay</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>资源关键字</p>
         /// </summary>
-        [JsonProperty("ResourceKeyword")]
+        [Newtonsoft.Json.JsonProperty("ResourceKeyword")]
         public string ResourceKeyword{ get; set; }
 
         /// <summary>
         /// <p>产品名称代码</p>
         /// </summary>
-        [JsonProperty("BusinessCodes")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodes")]
         public string[] BusinessCodes{ get; set; }
 
         /// <summary>
         /// <p>子产品名称代码</p>
         /// </summary>
-        [JsonProperty("ProductCodes")]
+        [Newtonsoft.Json.JsonProperty("ProductCodes")]
         public string[] ProductCodes{ get; set; }
 
         /// <summary>
         /// <p>地域ID</p>
         /// </summary>
-        [JsonProperty("RegionIds")]
+        [Newtonsoft.Json.JsonProperty("RegionIds")]
         public long?[] RegionIds{ get; set; }
 
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public long?[] ProjectIds{ get; set; }
 
         /// <summary>
         /// <p>付费模式，可选prePay和postPay</p>
         /// </summary>
-        [JsonProperty("PayModes")]
+        [Newtonsoft.Json.JsonProperty("PayModes")]
         public string[] PayModes{ get; set; }
 
         /// <summary>
         /// <p>交易类型</p>
         /// </summary>
-        [JsonProperty("ActionTypes")]
+        [Newtonsoft.Json.JsonProperty("ActionTypes")]
         public string[] ActionTypes{ get; set; }
 
         /// <summary>
         /// <p>是否隐藏0元流水</p>
         /// </summary>
-        [JsonProperty("HideFreeCost")]
+        [Newtonsoft.Json.JsonProperty("HideFreeCost")]
         public long? HideFreeCost{ get; set; }
 
         /// <summary>
         /// <p>排序规则，可选desc和asc</p>
         /// </summary>
-        [JsonProperty("OrderByCost")]
+        [Newtonsoft.Json.JsonProperty("OrderByCost")]
         public string OrderByCost{ get; set; }
 
         /// <summary>
         /// <p>交易ID</p>
         /// </summary>
-        [JsonProperty("BillIds")]
+        [Newtonsoft.Json.JsonProperty("BillIds")]
         public string[] BillIds{ get; set; }
 
         /// <summary>
         /// <p>组件编码</p>
         /// </summary>
-        [JsonProperty("ComponentCodes")]
+        [Newtonsoft.Json.JsonProperty("ComponentCodes")]
         public string[] ComponentCodes{ get; set; }
 
         /// <summary>
         /// <p>文件ID</p>
         /// </summary>
-        [JsonProperty("FileIds")]
+        [Newtonsoft.Json.JsonProperty("FileIds")]
         public string[] FileIds{ get; set; }
 
         /// <summary>
         /// <p>文件类型</p>
         /// </summary>
-        [JsonProperty("FileTypes")]
+        [Newtonsoft.Json.JsonProperty("FileTypes")]
         public string[] FileTypes{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong?[] Status{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sts.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Credentials : AbstractModel
+    public class Credentials : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// token。token长度和绑定的策略有关，最长不超过4096字节。
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// 临时证书密钥ID。最长不超过1024字节。
         /// </summary>
-        [JsonProperty("TmpSecretId")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretId")]
         public string TmpSecretId{ get; set; }
 
         /// <summary>
         /// 临时证书密钥Key。最长不超过1024字节。
         /// </summary>
-        [JsonProperty("TmpSecretKey")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretKey")]
         public string TmpSecretKey{ get; set; }
 
 

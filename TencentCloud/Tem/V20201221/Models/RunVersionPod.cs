@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunVersionPod : AbstractModel
+    public class RunVersionPod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// shell地址
         /// </summary>
-        [JsonProperty("Webshell")]
+        [Newtonsoft.Json.JsonProperty("Webshell")]
         public string Webshell{ get; set; }
 
         /// <summary>
         /// pod的id
         /// </summary>
-        [JsonProperty("PodId")]
+        [Newtonsoft.Json.JsonProperty("PodId")]
         public string PodId{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 实例的ip
         /// </summary>
-        [JsonProperty("PodIp")]
+        [Newtonsoft.Json.JsonProperty("PodIp")]
         public string PodIp{ get; set; }
 
         /// <summary>
         /// 可用区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 部署版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeployVersion")]
+        [Newtonsoft.Json.JsonProperty("DeployVersion")]
         public string DeployVersion{ get; set; }
 
         /// <summary>
         /// 重启次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RestartCount")]
+        [Newtonsoft.Json.JsonProperty("RestartCount")]
         public long? RestartCount{ get; set; }
 
 

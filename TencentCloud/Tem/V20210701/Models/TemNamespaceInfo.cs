@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemNamespaceInfo : AbstractModel
+    public class TemNamespaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境id
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 渠道
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// 环境名称
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// 区域名称
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 环境描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 状态,1:已销毁;0:正常
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// vpc网络
         /// </summary>
-        [JsonProperty("Vpc")]
+        [Newtonsoft.Json.JsonProperty("Vpc")]
         public string Vpc{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateDate")]
+        [Newtonsoft.Json.JsonProperty("CreateDate")]
         public string CreateDate{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyDate")]
+        [Newtonsoft.Json.JsonProperty("ModifyDate")]
         public string ModifyDate{ get; set; }
 
         /// <summary>
         /// 修改人
         /// </summary>
-        [JsonProperty("Modifier")]
+        [Newtonsoft.Json.JsonProperty("Modifier")]
         public string Modifier{ get; set; }
 
         /// <summary>
         /// 创建人
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 应用数
         /// </summary>
-        [JsonProperty("ApplicationNum")]
+        [Newtonsoft.Json.JsonProperty("ApplicationNum")]
         public long? ApplicationNum{ get; set; }
 
         /// <summary>
         /// 运行实例数
         /// </summary>
-        [JsonProperty("RunInstancesNum")]
+        [Newtonsoft.Json.JsonProperty("RunInstancesNum")]
         public long? RunInstancesNum{ get; set; }
 
         /// <summary>
         /// 子网络
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 环境集群 status
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// 是否开启tsw
         /// </summary>
-        [JsonProperty("EnableTswTraceService")]
+        [Newtonsoft.Json.JsonProperty("EnableTswTraceService")]
         public bool? EnableTswTraceService{ get; set; }
 
         /// <summary>
         /// 环境锁，1为上锁，0则为上锁
         /// </summary>
-        [JsonProperty("Locked")]
+        [Newtonsoft.Json.JsonProperty("Locked")]
         public long? Locked{ get; set; }
 
         /// <summary>
         /// 用户AppId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 用户Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 用户SubAccountUin
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 资源是否有权限
         /// </summary>
-        [JsonProperty("HasAuthority")]
+        [Newtonsoft.Json.JsonProperty("HasAuthority")]
         public bool? HasAuthority{ get; set; }
 
         /// <summary>
         /// 环境类型: test、pre、prod
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// 地域码
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
 

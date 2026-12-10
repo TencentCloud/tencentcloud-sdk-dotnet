@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WhiteboxKeyInfo : AbstractModel
+    public class WhiteboxKeyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 白盒密钥的全局唯一标识符
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 作为密钥更容易辨识，更容易被人看懂的别名， 不可为空，1-60个字母数字 - _ 的组合，首字符必须为字母或者数字. 不可重复
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 创建者
         /// </summary>
-        [JsonProperty("CreatorUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUin")]
         public ulong? CreatorUin{ get; set; }
 
         /// <summary>
         /// 密钥的描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 密钥创建时间，Unix时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 白盒密钥的状态， 取值为：Enabled | Disabled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 创建者
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public ulong? OwnerUin{ get; set; }
 
         /// <summary>
         /// 密钥所用的算法类型
         /// </summary>
-        [JsonProperty("Algorithm")]
+        [Newtonsoft.Json.JsonProperty("Algorithm")]
         public string Algorithm{ get; set; }
 
         /// <summary>
         /// 白盒加密密钥，base64编码
         /// </summary>
-        [JsonProperty("EncryptKey")]
+        [Newtonsoft.Json.JsonProperty("EncryptKey")]
         public string EncryptKey{ get; set; }
 
         /// <summary>
         /// 白盒解密密钥，base64编码
         /// </summary>
-        [JsonProperty("DecryptKey")]
+        [Newtonsoft.Json.JsonProperty("DecryptKey")]
         public string DecryptKey{ get; set; }
 
         /// <summary>
         /// 资源ID，格式：creatorUin/$creatorUin/$keyId
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 是否有设备指纹与当前密钥绑定
         /// </summary>
-        [JsonProperty("DeviceFingerprintBind")]
+        [Newtonsoft.Json.JsonProperty("DeviceFingerprintBind")]
         public bool? DeviceFingerprintBind{ get; set; }
 
 

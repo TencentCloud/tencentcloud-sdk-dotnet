@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageVolumeDetail : AbstractModel
+    public class StorageVolumeDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储卷名称
         /// </summary>
-        [JsonProperty("VolumeName")]
+        [Newtonsoft.Json.JsonProperty("VolumeName")]
         public string VolumeName{ get; set; }
 
         /// <summary>
         /// 存储卷类型
         /// </summary>
-        [JsonProperty("VolumeType")]
+        [Newtonsoft.Json.JsonProperty("VolumeType")]
         public string VolumeType{ get; set; }
 
         /// <summary>
         /// 存储卷详情
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
 

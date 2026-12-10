@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentBillElem : AbstractModel
+    public class AgentBillElem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代理商账号ID
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 订单号，仅对预付费账单有意义
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// 代客账号ID
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public string ClientUin{ get; set; }
 
         /// <summary>
         /// 代客备注名称
         /// </summary>
-        [JsonProperty("ClientRemark")]
+        [Newtonsoft.Json.JsonProperty("ClientRemark")]
         public string ClientRemark{ get; set; }
 
         /// <summary>
         /// 支付时间
         /// </summary>
-        [JsonProperty("PayTime")]
+        [Newtonsoft.Json.JsonProperty("PayTime")]
         public string PayTime{ get; set; }
 
         /// <summary>
         /// 云产品名称
         /// </summary>
-        [JsonProperty("GoodsType")]
+        [Newtonsoft.Json.JsonProperty("GoodsType")]
         public string GoodsType{ get; set; }
 
         /// <summary>
         /// 预付费/后付费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 支付月份
         /// </summary>
-        [JsonProperty("SettleMonth")]
+        [Newtonsoft.Json.JsonProperty("SettleMonth")]
         public string SettleMonth{ get; set; }
 
         /// <summary>
         /// 支付金额，单位分
         /// </summary>
-        [JsonProperty("Amt")]
+        [Newtonsoft.Json.JsonProperty("Amt")]
         public long? Amt{ get; set; }
 
         /// <summary>
         /// agentpay：代付；selfpay：自付
         /// </summary>
-        [JsonProperty("PayerMode")]
+        [Newtonsoft.Json.JsonProperty("PayerMode")]
         public string PayerMode{ get; set; }
 
         /// <summary>
         /// 客户类型：可以为new(自拓)/assign(指定)/old(官网)/direct(直销)/direct_newopp(直销(新商机))/空
         /// </summary>
-        [JsonProperty("ClientType")]
+        [Newtonsoft.Json.JsonProperty("ClientType")]
         public string ClientType{ get; set; }
 
         /// <summary>
         /// 项目类型：可以为self(自拓项目)/platform(合作项目)/repeat(复算项目  )/空
         /// </summary>
-        [JsonProperty("ProjectType")]
+        [Newtonsoft.Json.JsonProperty("ProjectType")]
         public string ProjectType{ get; set; }
 
         /// <summary>
         /// 活动ID
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public string ActivityId{ get; set; }
 
 

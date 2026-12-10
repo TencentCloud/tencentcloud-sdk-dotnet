@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePlatformEnvUsageResponse : AbstractModel
+    public class DescribePlatformEnvUsageResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源用量信息</p>
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public PlatformResUsageItem[] Resources{ get; set; }
 
         /// <summary>
         /// <p>资源点</p>
         /// </summary>
-        [JsonProperty("TotalCredits")]
+        [Newtonsoft.Json.JsonProperty("TotalCredits")]
         public ulong? TotalCredits{ get; set; }
 
         /// <summary>
         /// <p>资源点取整倍数</p>
         /// </summary>
-        [JsonProperty("CreditsScale")]
+        [Newtonsoft.Json.JsonProperty("CreditsScale")]
         public ulong? CreditsScale{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

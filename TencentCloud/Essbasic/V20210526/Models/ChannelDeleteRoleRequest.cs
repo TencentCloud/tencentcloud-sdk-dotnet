@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelDeleteRoleRequest : AbstractModel
+    public class ChannelDeleteRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// </ul>
         /// 第三方平台子客企业和员工必须已经经过实名认证
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 角色id，最多20个
         /// </summary>
-        [JsonProperty("RoleIds")]
+        [Newtonsoft.Json.JsonProperty("RoleIds")]
         public string[] RoleIds{ get; set; }
 
 

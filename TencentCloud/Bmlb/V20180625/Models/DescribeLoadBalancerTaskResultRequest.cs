@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoadBalancerTaskResultRequest : AbstractModel
+    public class DescribeLoadBalancerTaskResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID。由具体的异步操作接口提供。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

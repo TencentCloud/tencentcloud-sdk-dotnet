@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LlmResult : AbstractModel
+    public class LlmResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>能力名</p>
         /// </summary>
-        [JsonProperty("Feature")]
+        [Newtonsoft.Json.JsonProperty("Feature")]
         public string Feature{ get; set; }
 
         /// <summary>
         /// <p>结果</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// <p>这个能力是否成功得到结果</p>
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public bool? Success{ get; set; }
 
 

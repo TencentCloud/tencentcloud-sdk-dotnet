@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CostItem : AbstractModel
+    public class CostItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计费项名称
         /// </summary>
-        [JsonProperty("CostName")]
+        [Newtonsoft.Json.JsonProperty("CostName")]
         public string CostName{ get; set; }
 
         /// <summary>
         /// 计费项值
         /// </summary>
-        [JsonProperty("CostValue")]
+        [Newtonsoft.Json.JsonProperty("CostValue")]
         public ulong? CostValue{ get; set; }
 
 

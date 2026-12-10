@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DNSConfig : AbstractModel
+    public class DNSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DNS IP 列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Nameservers")]
+        [Newtonsoft.Json.JsonProperty("Nameservers")]
         public string[] Nameservers{ get; set; }
 
 

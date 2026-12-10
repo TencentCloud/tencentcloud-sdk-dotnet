@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimpleAesEdkPair : AbstractModel
+    public class SimpleAesEdkPair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加密后的数据密钥。
         /// </summary>
-        [JsonProperty("Edk")]
+        [Newtonsoft.Json.JsonProperty("Edk")]
         public string Edk{ get; set; }
 
         /// <summary>
         /// 数据密钥。返回的数据密钥 DK 为 Base64 编码字符串。
         /// </summary>
-        [JsonProperty("Dk")]
+        [Newtonsoft.Json.JsonProperty("Dk")]
         public string Dk{ get; set; }
 
 

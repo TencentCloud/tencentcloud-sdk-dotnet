@@ -17,52 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReverseShellEventsRequest : AbstractModel
+    public class DescribeReverseShellEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 返回数量，最大值为100。
+        /// <p>返回数量，最大值为100。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// 偏移量，默认为0。
+        /// <p>偏移量，默认为0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// 过滤条件。
-        /// <li>ProcName - String - 是否必填：否 - 进程名(模糊匹配进程名或父进程名)</li>
-        /// <li>MachineName - String - 是否必填：否 - 主机名称(模糊匹配)</li>
-        /// <li>InstanceID - String - 是否必填：否 - 实例ID(模糊匹配)</li>
-        /// <li>IP - String - 是否必填：否 - 主机IP(内网IP或公网IP,模糊匹配)</li>
-        /// <li>Quuid - String - 是否必填：否 - 主机QUUID(支持多个)</li>
-        /// <li>Uuid - String - 是否必填：否 - 主机UUID</li>
-        /// <li>Status - String - 是否必填：否 - 处理状态(0:待处理 2:已加入白名单 3:已处理 4:已忽略)</li>
-        /// <li>DetectBy - String - 是否必填：否 - 检测方式(0:行为分析 1:命令特征检测)</li>
-        /// <li>ID - String - 是否必填：否 - 事件ID(支持多个)</li>
-        /// <li>CreateBeginTime - String - 是否必填：否 - 发生开始时间</li>
-        /// <li>CreateEndTime - String - 是否必填：否 - 发生结束时间</li>
+        /// <p>过滤条件。</p><li>ProcName - String - 是否必填：否 - 进程名(模糊匹配进程名或父进程名)</li><li>MachineName - String - 是否必填：否 - 主机名称(模糊匹配)</li><li>InstanceID - String - 是否必填：否 - 实例ID(模糊匹配)</li><li>IP - String - 是否必填：否 - 主机IP(内网IP或公网IP,模糊匹配)</li><li>Quuid - String - 是否必填：否 - 主机QUUID(支持多个)</li><li>Uuid - String - 是否必填：否 - 主机UUID</li><li>Status - String - 是否必填：否 - 处理状态(0:待处理 2:已加入白名单 3:已处理 4:已忽略)</li><li>DetectBy - String - 是否必填：否 - 检测方式(0:行为分析 1:命令特征检测)</li><li>ID - String - 是否必填：否 - 事件ID(支持多个)</li><li>CreateBeginTime - String - 是否必填：否 - 发生开始时间</li><li>CreateEndTime - String - 是否必填：否 - 发生结束时间</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
-        /// 排序方式：根据请求次数排序：asc-升序/desc-降序
+        /// <p>排序方式：根据请求次数排序：asc-升序/desc-降序</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
-        /// 排序字段：CreateTime-发生时间
+        /// <p>排序字段：CreateTime-发生时间</p>
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

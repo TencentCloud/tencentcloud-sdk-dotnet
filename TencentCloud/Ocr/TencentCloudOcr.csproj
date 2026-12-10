@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{B4E416C7-439C-325A-91AD-B0D5C05720A7}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1550</VersionPrefix>
+    <VersionPrefix>3.0.1551</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -78,6 +78,10 @@
     <Compile Include="V20181119\Models\CarInvoiceOCRResponse.cs" />
     <Compile Include="V20181119\Models\CardWarnInfo.cs" />
     <Compile Include="V20181119\Models\CellContent.cs" />
+    <Compile Include="V20181119\Models\ChatMultimodalOCRRequest.cs" />
+    <Compile Include="V20181119\Models\ChatMultimodalOCRResponse.cs" />
+    <Compile Include="V20181119\Models\Choice.cs" />
+    <Compile Include="V20181119\Models\ChoiceMessage.cs" />
     <Compile Include="V20181119\Models\ClassifyDetectInfo.cs" />
     <Compile Include="V20181119\Models\ClassifyDetectOCRRequest.cs" />
     <Compile Include="V20181119\Models\ClassifyDetectOCRResponse.cs" />
@@ -173,6 +177,7 @@
     <Compile Include="V20181119\Models\ImageEnhancementRequest.cs" />
     <Compile Include="V20181119\Models\ImageEnhancementResponse.cs" />
     <Compile Include="V20181119\Models\ImageSize.cs" />
+    <Compile Include="V20181119\Models\InputTokensDetailsObject.cs" />
     <Compile Include="V20181119\Models\InvoiceDetectInfo.cs" />
     <Compile Include="V20181119\Models\InvoiceItem.cs" />
     <Compile Include="V20181119\Models\InvoiceSealInfo.cs" />
@@ -199,6 +204,9 @@
     <Compile Include="V20181119\Models\MedicalInvoice.cs" />
     <Compile Include="V20181119\Models\MedicalInvoiceInfo.cs" />
     <Compile Include="V20181119\Models\MedicalInvoiceItem.cs" />
+    <Compile Include="V20181119\Models\Message.cs" />
+    <Compile Include="V20181119\Models\MessageContent.cs" />
+    <Compile Include="V20181119\Models\MessageImageUrl.cs" />
     <Compile Include="V20181119\Models\MixedInvoiceDetectRequest.cs" />
     <Compile Include="V20181119\Models\MixedInvoiceDetectResponse.cs" />
     <Compile Include="V20181119\Models\MixedInvoiceItem.cs" />
@@ -337,6 +345,7 @@
     <Compile Include="V20181119\Models\TrainTicket.cs" />
     <Compile Include="V20181119\Models\TrainTicketOCRRequest.cs" />
     <Compile Include="V20181119\Models\TrainTicketOCRResponse.cs" />
+    <Compile Include="V20181119\Models\Usage.cs" />
     <Compile Include="V20181119\Models\UsedCarPurchaseInvoice.cs" />
     <Compile Include="V20181119\Models\UsedVehicleInvoiceInfo.cs" />
     <Compile Include="V20181119\Models\Value.cs" />

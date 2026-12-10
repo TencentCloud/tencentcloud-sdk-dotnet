@@ -17,79 +17,77 @@
 
 namespace TencentCloud.Eis.V20210601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbstractRuntimeMC : AbstractModel
+    public class AbstractRuntimeMC : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境id
         /// </summary>
-        [JsonProperty("RuntimeId")]
+        [Newtonsoft.Json.JsonProperty("RuntimeId")]
         public long? RuntimeId{ get; set; }
 
         /// <summary>
         /// 环境名称，用户输入，同一uin内唯一
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 环境类型：0: sandbox, 1:shared, 2:private
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 环境所在地域，tianjin，beijiing，guangzhou等
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 环境所在地域，tianjin，beijiing，guangzhou等（同Zone）
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 环境应用listener地址后缀
         /// </summary>
-        [JsonProperty("Addr")]
+        [Newtonsoft.Json.JsonProperty("Addr")]
         public string Addr{ get; set; }
 
         /// <summary>
         /// 环境状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 环境过期时间
         /// </summary>
-        [JsonProperty("ExpiredAt")]
+        [Newtonsoft.Json.JsonProperty("ExpiredAt")]
         public long? ExpiredAt{ get; set; }
 
         /// <summary>
         /// 环境运行类型：0:运行时类型、1:api类型
         /// </summary>
-        [JsonProperty("RuntimeClass")]
+        [Newtonsoft.Json.JsonProperty("RuntimeClass")]
         public long? RuntimeClass{ get; set; }
 
         /// <summary>
         /// 是否已在当前环境发布
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Deployed")]
+        [Newtonsoft.Json.JsonProperty("Deployed")]
         public bool? Deployed{ get; set; }
 
         /// <summary>
         /// 环境扩展组件是否满足应用要求：0=true, 1=false 表示该应用需要扩展组件0(cdc)以及1(java)，但是独立环境有cdc无java，不满足发布要求
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MatchExtensions")]
+        [Newtonsoft.Json.JsonProperty("MatchExtensions")]
         public string MatchExtensions{ get; set; }
 
 

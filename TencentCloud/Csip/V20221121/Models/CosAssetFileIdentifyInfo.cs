@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAssetFileIdentifyInfo : AbstractModel
+    public class CosAssetFileIdentifyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件名称</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>文件路径</p>
         /// </summary>
-        [JsonProperty("DirName")]
+        [Newtonsoft.Json.JsonProperty("DirName")]
         public string DirName{ get; set; }
 
         /// <summary>
         /// <p>分类数据项详情</p>
         /// </summary>
-        [JsonProperty("CategoryDetails")]
+        [Newtonsoft.Json.JsonProperty("CategoryDetails")]
         public CosIdentifyCategoryDetail[] CategoryDetails{ get; set; }
 
         /// <summary>
         /// <p>存储桶信息</p>
         /// </summary>
-        [JsonProperty("BucketInfo")]
+        [Newtonsoft.Json.JsonProperty("BucketInfo")]
         public CosBucketInfo BucketInfo{ get; set; }
 
         /// <summary>
         /// <p>最后一次扫描时间</p>
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public ulong? LastScanTime{ get; set; }
 
         /// <summary>
         /// <p>处置状态</p>
         /// </summary>
-        [JsonProperty("HandleStatus")]
+        [Newtonsoft.Json.JsonProperty("HandleStatus")]
         public ulong? HandleStatus{ get; set; }
 
         /// <summary>
         /// <p>结果唯一标识</p>
         /// </summary>
-        [JsonProperty("ResultId")]
+        [Newtonsoft.Json.JsonProperty("ResultId")]
         public string ResultId{ get; set; }
 
         /// <summary>
         /// <p>规则详情</p>
         /// </summary>
-        [JsonProperty("RuleDetails")]
+        [Newtonsoft.Json.JsonProperty("RuleDetails")]
         public CosIdentifyRuleDetail[] RuleDetails{ get; set; }
 
         /// <summary>
         /// <p>级别详情</p>
         /// </summary>
-        [JsonProperty("LevelDetails")]
+        [Newtonsoft.Json.JsonProperty("LevelDetails")]
         public CosIdentifyLevelDetail[] LevelDetails{ get; set; }
 
         /// <summary>
         /// <p>模板ID</p>
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public long? ComplianceId{ get; set; }
 
 

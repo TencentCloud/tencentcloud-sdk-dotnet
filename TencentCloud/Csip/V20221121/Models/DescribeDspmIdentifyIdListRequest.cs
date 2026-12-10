@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmIdentifyIdListRequest : AbstractModel
+    public class DescribeDspmIdentifyIdListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 筛选项
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
 

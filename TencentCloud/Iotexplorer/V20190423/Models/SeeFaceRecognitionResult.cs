@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeFaceRecognitionResult : AbstractModel
+    public class SeeFaceRecognitionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别到的人员列表
         /// </summary>
-        [JsonProperty("Persons")]
+        [Newtonsoft.Json.JsonProperty("Persons")]
         public SeeTaskPersonInfo[] Persons{ get; set; }
 
 

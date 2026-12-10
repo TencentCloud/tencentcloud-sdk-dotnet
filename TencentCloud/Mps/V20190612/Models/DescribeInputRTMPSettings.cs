@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInputRTMPSettings : AbstractModel
+    public class DescribeInputRTMPSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RTMP的推流路径。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// RTMP的推流StreamKey。
         /// RTMP的推流地址拼接规则为：rtmp://Ip:1935/AppName/StreamKey
         /// </summary>
-        [JsonProperty("StreamKey")]
+        [Newtonsoft.Json.JsonProperty("StreamKey")]
         public string StreamKey{ get; set; }
 
 

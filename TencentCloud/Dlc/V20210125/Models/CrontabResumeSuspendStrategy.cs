@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CrontabResumeSuspendStrategy : AbstractModel
+    public class CrontabResumeSuspendStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定时拉起时间：如：周一&周三8点
         /// </summary>
-        [JsonProperty("ResumeTime")]
+        [Newtonsoft.Json.JsonProperty("ResumeTime")]
         public string ResumeTime{ get; set; }
 
         /// <summary>
         /// 定时挂起时间：如：周一&周三20点
         /// </summary>
-        [JsonProperty("SuspendTime")]
+        [Newtonsoft.Json.JsonProperty("SuspendTime")]
         public string SuspendTime{ get; set; }
 
         /// <summary>
         /// 挂起配置：0（默认）：等待任务结束后挂起、1：强制挂起
         /// </summary>
-        [JsonProperty("SuspendStrategy")]
+        [Newtonsoft.Json.JsonProperty("SuspendStrategy")]
         public long? SuspendStrategy{ get; set; }
 
 

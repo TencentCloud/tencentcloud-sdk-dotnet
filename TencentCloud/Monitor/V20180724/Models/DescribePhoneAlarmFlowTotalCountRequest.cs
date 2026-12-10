@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePhoneAlarmFlowTotalCountRequest : AbstractModel
+    public class DescribePhoneAlarmFlowTotalCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>默认monitor</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>unix时间戳，单位：s</p>
         /// </summary>
-        [JsonProperty("QueryTime")]
+        [Newtonsoft.Json.JsonProperty("QueryTime")]
         public long? QueryTime{ get; set; }
 
 

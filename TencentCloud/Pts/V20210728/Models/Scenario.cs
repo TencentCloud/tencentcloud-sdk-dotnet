@@ -17,181 +17,179 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Scenario : AbstractModel
+    public class Scenario : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景ID
         /// </summary>
-        [JsonProperty("ScenarioId")]
+        [Newtonsoft.Json.JsonProperty("ScenarioId")]
         public string ScenarioId{ get; set; }
 
         /// <summary>
         /// 场景名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 场景描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 场景类型，如pts-http, pts-js, pts-trpc, pts-jmeter
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 场景状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 施压配置
         /// </summary>
-        [JsonProperty("Load")]
+        [Newtonsoft.Json.JsonProperty("Load")]
         public Load Load{ get; set; }
 
         /// <summary>
         /// deprecated
         /// </summary>
-        [JsonProperty("EncodedScripts")]
+        [Newtonsoft.Json.JsonProperty("EncodedScripts")]
         public string EncodedScripts{ get; set; }
 
         /// <summary>
         /// deprecated
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Configs")]
+        [Newtonsoft.Json.JsonProperty("Configs")]
         public string[] Configs{ get; set; }
 
         /// <summary>
         /// deprecated
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Extensions")]
+        [Newtonsoft.Json.JsonProperty("Extensions")]
         public string[] Extensions{ get; set; }
 
         /// <summary>
         /// 测试数据集
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Datasets")]
+        [Newtonsoft.Json.JsonProperty("Datasets")]
         public TestData[] Datasets{ get; set; }
 
         /// <summary>
         /// SLA规则的ID
         /// </summary>
-        [JsonProperty("SLAId")]
+        [Newtonsoft.Json.JsonProperty("SLAId")]
         public string SLAId{ get; set; }
 
         /// <summary>
         /// Cron Job规则的ID
         /// </summary>
-        [JsonProperty("CronId")]
+        [Newtonsoft.Json.JsonProperty("CronId")]
         public string CronId{ get; set; }
 
         /// <summary>
         /// 场景创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 场景修改时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// App ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 子用户ID
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// 测试脚本信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TestScripts")]
+        [Newtonsoft.Json.JsonProperty("TestScripts")]
         public ScriptInfo[] TestScripts{ get; set; }
 
         /// <summary>
         /// 协议文件信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Protocols")]
+        [Newtonsoft.Json.JsonProperty("Protocols")]
         public ProtocolInfo[] Protocols{ get; set; }
 
         /// <summary>
         /// 请求文件信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestFiles")]
+        [Newtonsoft.Json.JsonProperty("RequestFiles")]
         public FileInfo[] RequestFiles{ get; set; }
 
         /// <summary>
         /// SLA 策略
         /// </summary>
-        [JsonProperty("SLAPolicy")]
+        [Newtonsoft.Json.JsonProperty("SLAPolicy")]
         public SLAPolicy SLAPolicy{ get; set; }
 
         /// <summary>
         /// 扩展包信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Plugins")]
+        [Newtonsoft.Json.JsonProperty("Plugins")]
         public FileInfo[] Plugins{ get; set; }
 
         /// <summary>
         /// 域名解析配置
         /// </summary>
-        [JsonProperty("DomainNameConfig")]
+        [Newtonsoft.Json.JsonProperty("DomainNameConfig")]
         public DomainNameConfig DomainNameConfig{ get; set; }
 
         /// <summary>
         /// 通知事件回调
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotificationHooks")]
+        [Newtonsoft.Json.JsonProperty("NotificationHooks")]
         public NotificationHook[] NotificationHooks{ get; set; }
 
         /// <summary>
         /// 创建人员
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// 场景所在的项目的名字
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAttackOverviewResponse : AbstractModel
+    public class DescribeAttackOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问请求总数
         /// </summary>
-        [JsonProperty("AccessCount")]
+        [Newtonsoft.Json.JsonProperty("AccessCount")]
         public ulong? AccessCount{ get; set; }
 
         /// <summary>
         /// Web攻击总数
         /// </summary>
-        [JsonProperty("AttackCount")]
+        [Newtonsoft.Json.JsonProperty("AttackCount")]
         public ulong? AttackCount{ get; set; }
 
         /// <summary>
         /// 访问控制总数
         /// </summary>
-        [JsonProperty("ACLCount")]
+        [Newtonsoft.Json.JsonProperty("ACLCount")]
         public ulong? ACLCount{ get; set; }
 
         /// <summary>
         /// CC攻击总数
         /// </summary>
-        [JsonProperty("CCCount")]
+        [Newtonsoft.Json.JsonProperty("CCCount")]
         public ulong? CCCount{ get; set; }
 
         /// <summary>
         /// Bot攻击总数
         /// </summary>
-        [JsonProperty("BotCount")]
+        [Newtonsoft.Json.JsonProperty("BotCount")]
         public ulong? BotCount{ get; set; }
 
         /// <summary>
         /// api资产总数
         /// </summary>
-        [JsonProperty("ApiAssetsCount")]
+        [Newtonsoft.Json.JsonProperty("ApiAssetsCount")]
         public ulong? ApiAssetsCount{ get; set; }
 
         /// <summary>
         /// api风险事件数量
         /// </summary>
-        [JsonProperty("ApiRiskEventCount")]
+        [Newtonsoft.Json.JsonProperty("ApiRiskEventCount")]
         public ulong? ApiRiskEventCount{ get; set; }
 
         /// <summary>
         /// 黑名单总数
         /// </summary>
-        [JsonProperty("IPBlackCount")]
+        [Newtonsoft.Json.JsonProperty("IPBlackCount")]
         public ulong? IPBlackCount{ get; set; }
 
         /// <summary>
         /// 防篡改总数
         /// </summary>
-        [JsonProperty("TamperCount")]
+        [Newtonsoft.Json.JsonProperty("TamperCount")]
         public ulong? TamperCount{ get; set; }
 
         /// <summary>
         /// 信息泄露总数
         /// </summary>
-        [JsonProperty("LeakCount")]
+        [Newtonsoft.Json.JsonProperty("LeakCount")]
         public ulong? LeakCount{ get; set; }
 
         /// <summary>
         /// API风险事件周环比
         /// </summary>
-        [JsonProperty("ApiRiskEventCircleCount")]
+        [Newtonsoft.Json.JsonProperty("ApiRiskEventCircleCount")]
         public long? ApiRiskEventCircleCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkSpaceBuildingCountAndAreaRequest : AbstractModel
+    public class DescribeWorkSpaceBuildingCountAndAreaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间ID列表
         /// </summary>
-        [JsonProperty("WorkspaceIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceIdList")]
         public string[] WorkspaceIdList{ get; set; }
 
         /// <summary>
         /// 应用token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
 

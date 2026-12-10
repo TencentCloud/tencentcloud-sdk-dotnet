@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioMetadata : AbstractModel
+    public class AudioMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒资音频文件大小，单位为Byte
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// 媒资音频文件MD5
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MD5")]
+        [Newtonsoft.Json.JsonProperty("MD5")]
         public string MD5{ get; set; }
 
         /// <summary>
         /// 媒资音频时长，单位为秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// 媒资音频采样率，单位为khz
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public float? SampleRate{ get; set; }
 
         /// <summary>
         /// 媒资音频码率，单位为kbps
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BitRate")]
+        [Newtonsoft.Json.JsonProperty("BitRate")]
         public long? BitRate{ get; set; }
 
         /// <summary>
         /// 媒资音频文件格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// Audio Bit Depth: 16/24 bit .etc
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BitDepth")]
+        [Newtonsoft.Json.JsonProperty("BitDepth")]
         public long? BitDepth{ get; set; }
 
         /// <summary>
         /// 封装格式短后缀
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShortFormat")]
+        [Newtonsoft.Json.JsonProperty("ShortFormat")]
         public string ShortFormat{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdjustInfoDetail : AbstractModel
+    public class AdjustInfoDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支付者UIN：支付者的账号 ID，账号 ID 是用户在腾讯云的唯一账号标识
         /// </summary>
-        [JsonProperty("PayerUin")]
+        [Newtonsoft.Json.JsonProperty("PayerUin")]
         public string PayerUin{ get; set; }
 
         /// <summary>
         /// 账单月份，格式：yyyy-MM
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
@@ -42,25 +40,25 @@ namespace TencentCloud.Billing.V20180709.Models
         /// 补结算：supplementarySettlement
         /// 重结算：reSettlement
         /// </summary>
-        [JsonProperty("AdjustType")]
+        [Newtonsoft.Json.JsonProperty("AdjustType")]
         public string AdjustType{ get; set; }
 
         /// <summary>
         /// 调整单号
         /// </summary>
-        [JsonProperty("AdjustNum")]
+        [Newtonsoft.Json.JsonProperty("AdjustNum")]
         public string AdjustNum{ get; set; }
 
         /// <summary>
         /// 异常调整完成时间，格式：yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("AdjustCompletionTime")]
+        [Newtonsoft.Json.JsonProperty("AdjustCompletionTime")]
         public string AdjustCompletionTime{ get; set; }
 
         /// <summary>
         /// 调整金额
         /// </summary>
-        [JsonProperty("AdjustAmount")]
+        [Newtonsoft.Json.JsonProperty("AdjustAmount")]
         public float? AdjustAmount{ get; set; }
 
 

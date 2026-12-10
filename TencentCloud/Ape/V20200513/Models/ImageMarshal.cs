@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ape.V20200513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageMarshal : AbstractModel
+    public class ImageMarshal : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 售卖组合唯一标识
         /// </summary>
-        [JsonProperty("MarshalId")]
+        [Newtonsoft.Json.JsonProperty("MarshalId")]
         public ulong? MarshalId{ get; set; }
 
         /// <summary>
         /// 图片高度
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// 图片宽度
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// 图片大小
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// 图片格式
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// 图片价格(单位:分)
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public ulong? Price{ get; set; }
 
         /// <summary>
         /// 授权范围
         /// </summary>
-        [JsonProperty("LicenseScope")]
+        [Newtonsoft.Json.JsonProperty("LicenseScope")]
         public string LicenseScope{ get; set; }
 
         /// <summary>
         /// 是否支持VIP购买
         /// </summary>
-        [JsonProperty("IsVip")]
+        [Newtonsoft.Json.JsonProperty("IsVip")]
         public bool? IsVip{ get; set; }
 
         /// <summary>
         /// 授权范围id
         /// </summary>
-        [JsonProperty("LicenseScopeId")]
+        [Newtonsoft.Json.JsonProperty("LicenseScopeId")]
         public long? LicenseScopeId{ get; set; }
 
         /// <summary>
         /// 尺寸
         /// </summary>
-        [JsonProperty("DimensionsName")]
+        [Newtonsoft.Json.JsonProperty("DimensionsName")]
         public string DimensionsName{ get; set; }
 
         /// <summary>
         /// 尺寸id
         /// </summary>
-        [JsonProperty("DimensionsNameId")]
+        [Newtonsoft.Json.JsonProperty("DimensionsNameId")]
         public long? DimensionsNameId{ get; set; }
 
 

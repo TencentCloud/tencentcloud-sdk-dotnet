@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportKeyMaterialRequest : AbstractModel
+    public class ImportKeyMaterialRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>使用GetParametersForImport 返回的PublicKey加密后的密钥材料base64编码。对于国密版本region的KMS，导入的密钥材料长度要求为 128 bit，FIPS 140-2版本region的KMS， 导入的密钥材料长度要求为 256 bit。</p>
         /// </summary>
-        [JsonProperty("EncryptedKeyMaterial")]
+        [Newtonsoft.Json.JsonProperty("EncryptedKeyMaterial")]
         public string EncryptedKeyMaterial{ get; set; }
 
         /// <summary>
         /// <p>通过调用GetParametersForImport获得的导入令牌。</p>
         /// </summary>
-        [JsonProperty("ImportToken")]
+        [Newtonsoft.Json.JsonProperty("ImportToken")]
         public string ImportToken{ get; set; }
 
         /// <summary>
         /// <p>指定导入密钥材料的CMK，需要和GetParametersForImport 指定的CMK相同。</p>
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// <p>密钥材料过期时间 unix 时间戳，不指定或者 0 表示密钥材料不会过期，若指定过期时间，需要大于当前时间点，最大支持 2147443200。</p>
         /// </summary>
-        [JsonProperty("ValidTo")]
+        [Newtonsoft.Json.JsonProperty("ValidTo")]
         public ulong? ValidTo{ get; set; }
 
 

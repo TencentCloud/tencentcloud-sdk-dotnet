@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewNDRDetail : AbstractModel
+    public class OverviewNDRDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>NDR 能力或服务状态标识。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>NDR 总带宽，单位为 Mbps。</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("TotalMbps")]
+        [Newtonsoft.Json.JsonProperty("TotalMbps")]
         public long? TotalMbps{ get; set; }
 
         /// <summary>
         /// <p>入方向峰值流量，单位为 bps。</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("InMaxBps")]
+        [Newtonsoft.Json.JsonProperty("InMaxBps")]
         public long? InMaxBps{ get; set; }
 
         /// <summary>
         /// <p>出方向峰值流量，单位为 bps。</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("OutMaxBps")]
+        [Newtonsoft.Json.JsonProperty("OutMaxBps")]
         public long? OutMaxBps{ get; set; }
 
         /// <summary>
         /// <p>总体峰值流量，单位为 bps。</p><p>单位：bps</p>
         /// </summary>
-        [JsonProperty("MaxFlowBps")]
+        [Newtonsoft.Json.JsonProperty("MaxFlowBps")]
         public long? MaxFlowBps{ get; set; }
 
         /// <summary>
         /// <p>当前流量使用率。</p><p>单位：%</p>
         /// </summary>
-        [JsonProperty("FlowPercent")]
+        [Newtonsoft.Json.JsonProperty("FlowPercent")]
         public float? FlowPercent{ get; set; }
 
 

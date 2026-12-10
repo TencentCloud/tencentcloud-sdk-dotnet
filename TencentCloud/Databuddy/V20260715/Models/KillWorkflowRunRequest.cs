@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KillWorkflowRunRequest : AbstractModel
+    public class KillWorkflowRunRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID，可通过 ListWorkspaces 获取。必填</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>工作流ID，可通过 ListWorkflows 获取。必填</p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// <p>待终止的工作流运行ID列表，可通过 ListWorkflowRuns 获取</p>
         /// </summary>
-        [JsonProperty("WorkflowRunIds")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunIds")]
         public string[] WorkflowRunIds{ get; set; }
 
         /// <summary>
         /// <p>是否终止该工作流下所有未进入终态的运行。非必填，默认 false</p>
         /// </summary>
-        [JsonProperty("KillAllRuns")]
+        [Newtonsoft.Json.JsonProperty("KillAllRuns")]
         public bool? KillAllRuns{ get; set; }
 
         /// <summary>
         /// <p>是否只终止处于等待中（Pending）状态的运行。非必填，默认 false</p>
         /// </summary>
-        [JsonProperty("OnlyKillPendingRuns")]
+        [Newtonsoft.Json.JsonProperty("OnlyKillPendingRuns")]
         public bool? OnlyKillPendingRuns{ get; set; }
 
 

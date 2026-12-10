@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMiniProgramReplayPackRequest : AbstractModel
+    public class DeleteMiniProgramReplayPackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>回放包id（前缀mpr_）</p>
         /// </summary>
-        [JsonProperty("PackId")]
+        [Newtonsoft.Json.JsonProperty("PackId")]
         public string PackId{ get; set; }
 
 

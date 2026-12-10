@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Thpc.V20220401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindAutoScalingGroupRequest : AbstractModel
+    public class BindAutoScalingGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 弹性伸缩启动配置ID。
         /// </summary>
-        [JsonProperty("LaunchConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationId")]
         public string LaunchConfigurationId{ get; set; }
 
         /// <summary>
         /// 弹性伸缩组ID。
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// 队列名称。
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// 任务连续等待时间，队列的任务处于连续等待的时间。单位秒。默认值120。
         /// </summary>
-        [JsonProperty("ExpansionBusyTime")]
+        [Newtonsoft.Json.JsonProperty("ExpansionBusyTime")]
         public long? ExpansionBusyTime{ get; set; }
 
         /// <summary>
         /// 节点连续空闲（未运行作业）时间，一个节点连续处于空闲状态时间。单位秒。默认值300。
         /// </summary>
-        [JsonProperty("ShrinkIdleTime")]
+        [Newtonsoft.Json.JsonProperty("ShrinkIdleTime")]
         public long? ShrinkIdleTime{ get; set; }
 
         /// <summary>
         /// 是否开启自动扩容，默认值true。
         /// </summary>
-        [JsonProperty("EnableAutoExpansion")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoExpansion")]
         public bool? EnableAutoExpansion{ get; set; }
 
         /// <summary>
         /// 是否开启自动缩容，默认值true。
         /// </summary>
-        [JsonProperty("EnableAutoShrink")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoShrink")]
         public bool? EnableAutoShrink{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Thpc.V20220401.Models
         /// 如果检查通过，则返回RequestId。
         /// false（默认）：发送正常请求，通过检查后直接绑定弹性伸缩组。
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

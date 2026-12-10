@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceGraphEntityDependencyRequest : AbstractModel
+    public class DescribeResourceGraphEntityDependencyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源图谱id</p>
         /// </summary>
-        [JsonProperty("ResourceGraphId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGraphId")]
         public string ResourceGraphId{ get; set; }
 
         /// <summary>
         /// <p>实体id</p>
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// <p>距离Entity的深度</p>
         /// </summary>
-        [JsonProperty("Depth")]
+        [Newtonsoft.Json.JsonProperty("Depth")]
         public long? Depth{ get; set; }
 
         /// <summary>
         /// <p>返回数量</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>查询范围-开始时间</p><p>单位：毫秒</p>
         /// </summary>
-        [JsonProperty("FromTime")]
+        [Newtonsoft.Json.JsonProperty("FromTime")]
         public ulong? FromTime{ get; set; }
 
         /// <summary>
         /// <p>查询范围-结束时间</p><p>单位：毫秒</p>
         /// </summary>
-        [JsonProperty("ToTime")]
+        [Newtonsoft.Json.JsonProperty("ToTime")]
         public ulong? ToTime{ get; set; }
 
 

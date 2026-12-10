@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainLog : AbstractModel
+    public class DomainLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志包起始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 日志包结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 日志包下载链接
         /// </summary>
-        [JsonProperty("LogPath")]
+        [Newtonsoft.Json.JsonProperty("LogPath")]
         public string LogPath{ get; set; }
 
         /// <summary>
@@ -47,20 +45,20 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// mainland：境内
         /// overseas：境外
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 日志包文件名
         /// </summary>
-        [JsonProperty("LogName")]
+        [Newtonsoft.Json.JsonProperty("LogName")]
         public string LogName{ get; set; }
 
         /// <summary>
         /// 文件大小，单位: Byte
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
 

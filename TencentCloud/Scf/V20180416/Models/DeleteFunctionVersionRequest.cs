@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteFunctionVersionRequest : AbstractModel
+    public class DeleteFunctionVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的函数名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 填写需要删除的版本号
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// 函数所属命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 强制删除标记，传true会直接删除容器，并强制关闭还在执行中的函数
         /// </summary>
-        [JsonProperty("ForceDelete")]
+        [Newtonsoft.Json.JsonProperty("ForceDelete")]
         public string ForceDelete{ get; set; }
 
 

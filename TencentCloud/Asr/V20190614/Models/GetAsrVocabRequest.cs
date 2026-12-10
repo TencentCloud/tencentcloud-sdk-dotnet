@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAsrVocabRequest : AbstractModel
+    public class GetAsrVocabRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 热词表ID
         /// </summary>
-        [JsonProperty("VocabId")]
+        [Newtonsoft.Json.JsonProperty("VocabId")]
         public string VocabId{ get; set; }
 
 

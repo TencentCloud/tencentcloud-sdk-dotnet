@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SMSEvent : AbstractModel
+    public class SMSEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户基础信息</p>
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public User UserInfo{ get; set; }
 
         /// <summary>
         /// <p>本次短信发送标识 ID</p>
         /// </summary>
-        [JsonProperty("SMSId")]
+        [Newtonsoft.Json.JsonProperty("SMSId")]
         public string SMSId{ get; set; }
 
         /// <summary>
         /// <p>用户实际完成验证码时间</p><p>参数格式：符合ISO 8601标准的带UTC时区的毫秒级时间</p>
         /// </summary>
-        [JsonProperty("ReceivedTime")]
+        [Newtonsoft.Json.JsonProperty("ReceivedTime")]
         public string ReceivedTime{ get; set; }
 
         /// <summary>
         /// <p>记录用户收到短信的动作</p><ul><li>no_action：用户无动作</li><li>safe：用户确认本人操作</li><li>compromised：用户反馈为第三方操作</li></ul>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>短信回执结果</p>
         /// </summary>
-        [JsonProperty("SMSResult")]
+        [Newtonsoft.Json.JsonProperty("SMSResult")]
         public Result SMSResult{ get; set; }
 
         /// <summary>
         /// <p>与RCE约定的定制化信息，为K:V 格式的对象数组，示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

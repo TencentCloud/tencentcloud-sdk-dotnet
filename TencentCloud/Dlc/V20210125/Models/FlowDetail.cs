@@ -17,56 +17,54 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowDetail : AbstractModel
+    public class FlowDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>流程ID（数据库主键）</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
         /// <summary>
         /// <p>Temporal Workflow ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkFlowId")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowId")]
         public string WorkFlowId{ get; set; }
 
         /// <summary>
         /// <p>流程编码</p>
         /// </summary>
-        [JsonProperty("WorkFlowCode")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowCode")]
         public string WorkFlowCode{ get; set; }
 
         /// <summary>
         /// <p>流程进度，0~100</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// <p>流程状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>流程活动列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Activities")]
+        [Newtonsoft.Json.JsonProperty("Activities")]
         public FlowActivityDetail[] Activities{ get; set; }
 
 

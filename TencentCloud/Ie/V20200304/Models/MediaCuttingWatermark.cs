@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCuttingWatermark : AbstractModel
+    public class MediaCuttingWatermark : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Ie.V20200304.Models
         /// <li>Image：图像水印；</li>
         /// <li>Text：文字水印。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 图像水印信息，当 Type=Image 时必选。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public MediaCuttingWatermarkImage Image{ get; set; }
 
         /// <summary>
         /// 文字水印信息，当 Type=Text 时必选。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public MediaCuttingWatermarkText Text{ get; set; }
 
 

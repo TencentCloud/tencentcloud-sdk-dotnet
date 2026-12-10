@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MountLimitInfo : AbstractModel
+    public class MountLimitInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据源类型英文名</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>数据源所属存储实例ID</p>
         /// </summary>
-        [JsonProperty("StorageId")]
+        [Newtonsoft.Json.JsonProperty("StorageId")]
         public string StorageId{ get; set; }
 
         /// <summary>
         /// <p>数据源所属存储实例名称</p>
         /// </summary>
-        [JsonProperty("StorageName")]
+        [Newtonsoft.Json.JsonProperty("StorageName")]
         public string StorageName{ get; set; }
 
         /// <summary>
         /// <p>限制开关是否开启，只有开启时才有限制</p>
         /// </summary>
-        [JsonProperty("LimitMount")]
+        [Newtonsoft.Json.JsonProperty("LimitMount")]
         public bool? LimitMount{ get; set; }
 
         /// <summary>
         /// <p>创建者uin</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>创建者名称</p>
         /// </summary>
-        [JsonProperty("CreatorName")]
+        [Newtonsoft.Json.JsonProperty("CreatorName")]
         public string CreatorName{ get; set; }
 
         /// <summary>
         /// <p>创建时间, 格式为yyyy-mm-ddThh:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间, 格式为yyyy-mm-ddThh:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>额外配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraConf")]
+        [Newtonsoft.Json.JsonProperty("ExtraConf")]
         public StorageExtraConf ExtraConf{ get; set; }
 
 

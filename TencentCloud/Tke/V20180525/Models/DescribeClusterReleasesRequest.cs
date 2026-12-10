@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterReleasesRequest : AbstractModel
+    public class DescribeClusterReleasesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 每页数量限制，默认值为20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 页偏移量，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 集群类型，传入 tke(标准集群)，eks(Serverless集群)，external(注册集群）
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// helm Release 安装的namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// helm Release 的名字
         /// </summary>
-        [JsonProperty("ReleaseName")]
+        [Newtonsoft.Json.JsonProperty("ReleaseName")]
         public string ReleaseName{ get; set; }
 
         /// <summary>
         /// helm Chart 的名字
         /// </summary>
-        [JsonProperty("ChartName")]
+        [Newtonsoft.Json.JsonProperty("ChartName")]
         public string ChartName{ get; set; }
 
 

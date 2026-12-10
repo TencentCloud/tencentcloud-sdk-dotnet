@@ -17,89 +17,94 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTopicResponse : AbstractModel
+    public class DescribeTopicResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>主题名称</p>
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// <p>主题类型<br>UNSPECIFIED:未指定,<br>NORMAL:普通消息,<br>FIFO:顺序消息,<br>DELAY:延时消息,<br>TRANSACTION:事务消息</p>
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public string TopicType{ get; set; }
 
         /// <summary>
         /// <p>队列数量</p>
         /// </summary>
-        [JsonProperty("QueueNum")]
+        [Newtonsoft.Json.JsonProperty("QueueNum")]
         public long? QueueNum{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>创建时间，<strong>Unix时间戳（毫秒）</strong></p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public long? CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>最后写入时间，<strong>Unix时间戳（毫秒）</strong></p>
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public long? LastUpdateTime{ get; set; }
 
         /// <summary>
         /// <p>订阅数量</p>
         /// </summary>
-        [JsonProperty("SubscriptionCount")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionCount")]
         public long? SubscriptionCount{ get; set; }
 
         /// <summary>
         /// <p>订阅关系列表</p>
         /// </summary>
-        [JsonProperty("SubscriptionData")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionData")]
         public SubscriptionData[] SubscriptionData{ get; set; }
 
         /// <summary>
         /// <p>消息保留时长，单位：小时</p>
         /// </summary>
-        [JsonProperty("MsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MsgTTL")]
         public long? MsgTTL{ get; set; }
 
         /// <summary>
         /// <p>是否自动删除</p><p>仅适用于轻量主题</p>
         /// </summary>
-        [JsonProperty("AutoExpireDelete")]
+        [Newtonsoft.Json.JsonProperty("AutoExpireDelete")]
         public bool? AutoExpireDelete{ get; set; }
 
         /// <summary>
         /// <p>自动过期时间</p><p>单位：分钟</p><p>仅适用于轻量主题</p>
         /// </summary>
-        [JsonProperty("AutoExpireTime")]
+        [Newtonsoft.Json.JsonProperty("AutoExpireTime")]
         public long? AutoExpireTime{ get; set; }
+
+        /// <summary>
+        /// <p>主题的更新时间</p><p>单位：毫秒</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
+        public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 
@@ -120,6 +125,7 @@ namespace TencentCloud.Trocket.V20230308.Models
             this.SetParamSimple(map, prefix + "MsgTTL", this.MsgTTL);
             this.SetParamSimple(map, prefix + "AutoExpireDelete", this.AutoExpireDelete);
             this.SetParamSimple(map, prefix + "AutoExpireTime", this.AutoExpireTime);
+            this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

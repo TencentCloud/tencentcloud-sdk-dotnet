@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExclusiveHSM : AbstractModel
+    public class ExclusiveHSM : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>独享集群Id</p>
         /// </summary>
-        [JsonProperty("HsmClusterId")]
+        [Newtonsoft.Json.JsonProperty("HsmClusterId")]
         public string HsmClusterId{ get; set; }
 
         /// <summary>
         /// <p>独享集群名称</p>
         /// </summary>
-        [JsonProperty("HsmClusterName")]
+        [Newtonsoft.Json.JsonProperty("HsmClusterName")]
         public string HsmClusterName{ get; set; }
 
         /// <summary>
         /// <p>根密钥的使用量</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("CmkUserCount")]
+        [Newtonsoft.Json.JsonProperty("CmkUserCount")]
         public ulong? CmkUserCount{ get; set; }
 
         /// <summary>
         /// <p>根密钥的额度</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("CmkLimit")]
+        [Newtonsoft.Json.JsonProperty("CmkLimit")]
         public ulong? CmkLimit{ get; set; }
 
 

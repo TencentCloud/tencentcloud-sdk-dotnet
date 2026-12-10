@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosBucketItem : AbstractModel
+    public class CosBucketItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源所处地域。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// COS桶列表。
         /// </summary>
-        [JsonProperty("Buckets")]
+        [Newtonsoft.Json.JsonProperty("Buckets")]
         public string[] Buckets{ get; set; }
 
 

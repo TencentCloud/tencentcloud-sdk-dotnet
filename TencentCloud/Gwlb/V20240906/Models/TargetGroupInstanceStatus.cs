@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupInstanceStatus : AbstractModel
+    public class TargetGroupInstanceStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 后端rs的IP
         /// </summary>
-        [JsonProperty("InstanceIp")]
+        [Newtonsoft.Json.JsonProperty("InstanceIp")]
         public string InstanceIp{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Gwlb.V20240906.Models
         /// ● health：表示健康。
         /// ● unhealth：表示异常。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

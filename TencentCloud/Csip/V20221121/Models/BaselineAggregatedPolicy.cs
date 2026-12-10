@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineAggregatedPolicy : AbstractModel
+    public class BaselineAggregatedPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>系统策略所属父分类 ID（仅 PolicyType=SYSTEM 时聚合使用，自定义策略为 0）。</p>
         /// </summary>
-        [JsonProperty("ParentCategoryID")]
+        [Newtonsoft.Json.JsonProperty("ParentCategoryID")]
         public ulong? ParentCategoryID{ get; set; }
 
         /// <summary>
         /// <p>本次聚合涉及的基线策略 ID 列表。</p>
         /// </summary>
-        [JsonProperty("PolicyID")]
+        [Newtonsoft.Json.JsonProperty("PolicyID")]
         public ulong?[] PolicyID{ get; set; }
 
         /// <summary>
         /// <p>策略名称（自定义策略为用户输入，系统策略为内置分类名）。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>策略描述。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>策略已配置的检测项数量。</p>
         /// </summary>
-        [JsonProperty("ConfItemCount")]
+        [Newtonsoft.Json.JsonProperty("ConfItemCount")]
         public ulong? ConfItemCount{ get; set; }
 
         /// <summary>
         /// <p>本策略下结果为 PASS 的检测项数量。</p>
         /// </summary>
-        [JsonProperty("PassItemCount")]
+        [Newtonsoft.Json.JsonProperty("PassItemCount")]
         public ulong? PassItemCount{ get; set; }
 
         /// <summary>
         /// <p>本策略下结果为 NOT_PASS 的检测项数量。</p>
         /// </summary>
-        [JsonProperty("NotPassItemCount")]
+        [Newtonsoft.Json.JsonProperty("NotPassItemCount")]
         public ulong? NotPassItemCount{ get; set; }
 
         /// <summary>
         /// <p>未通过检测项按风险等级（LOW/MEDIUM/HIGH/CRITICAL）的分布统计。</p>
         /// </summary>
-        [JsonProperty("NotPassItemRiskLevelStatistic")]
+        [Newtonsoft.Json.JsonProperty("NotPassItemRiskLevelStatistic")]
         public BaselineRiskLevelStatistic[] NotPassItemRiskLevelStatistic{ get; set; }
 
         /// <summary>
         /// <p>本策略最近一次扫描的通过率，单位为百分比（0~100），保留两位小数。</p>
         /// </summary>
-        [JsonProperty("PassRate")]
+        [Newtonsoft.Json.JsonProperty("PassRate")]
         public float? PassRate{ get; set; }
 
         /// <summary>
         /// <p>该策略下各子分类的扫描结果统计明细。</p>
         /// </summary>
-        [JsonProperty("CategoryStatistic")]
+        [Newtonsoft.Json.JsonProperty("CategoryStatistic")]
         public BaselineAggregatedCategory[] CategoryStatistic{ get; set; }
 
         /// <summary>
         /// <p>基线策略类型。取值：</p><ul><li>SYSTEM：系统策略（CSIP 内置）</li><li>SELF：用户自定义策略</li></ul>
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// <p>检测资产大类，区分主机基线与容器集群基线。取值：</p><ul><li>HOST：主机</li><li>CLUSTER：容器集群</li></ul>
         /// </summary>
-        [JsonProperty("CheckAssetType")]
+        [Newtonsoft.Json.JsonProperty("CheckAssetType")]
         public string CheckAssetType{ get; set; }
 
         /// <summary>
         /// <p>该基线类别是否被扫描过</p>
         /// </summary>
-        [JsonProperty("Scanned")]
+        [Newtonsoft.Json.JsonProperty("Scanned")]
         public bool? Scanned{ get; set; }
 
         /// <summary>
         /// <p>自定义策略情况下策略的appid</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
 

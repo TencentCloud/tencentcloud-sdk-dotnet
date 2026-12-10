@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMachineTagRequest : AbstractModel
+    public class DeleteMachineTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关联的标签ID
         /// </summary>
-        [JsonProperty("Rid")]
+        [Newtonsoft.Json.JsonProperty("Rid")]
         public ulong? Rid{ get; set; }
 
 

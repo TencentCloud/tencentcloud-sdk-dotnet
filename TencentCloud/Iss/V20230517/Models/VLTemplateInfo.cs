@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VLTemplateInfo : AbstractModel
+    public class VLTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模板ID</p>
         /// </summary>
-        [JsonProperty("VLTemplateId")]
+        [Newtonsoft.Json.JsonProperty("VLTemplateId")]
         public string VLTemplateId{ get; set; }
 
         /// <summary>
         /// <p>AI 模型</p><p>枚举值：</p><ul><li>IVC-G： 视图默认大模型</li></ul>
         /// </summary>
-        [JsonProperty("AIModel")]
+        [Newtonsoft.Json.JsonProperty("AIModel")]
         public string AIModel{ get; set; }
 
         /// <summary>
         /// <p>AI场景名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>AI场景描述</p>
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// <p>提示词</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// <p>分析模式</p><p>枚举值：</p><ul><li>image： 图片模式</li><li>video： 视频模式</li></ul>
         /// </summary>
-        [JsonProperty("AnalysisMode")]
+        [Newtonsoft.Json.JsonProperty("AnalysisMode")]
         public string AnalysisMode{ get; set; }
 
         /// <summary>
         /// <p>图片场景配置</p>
         /// </summary>
-        [JsonProperty("ImageConfig")]
+        [Newtonsoft.Json.JsonProperty("ImageConfig")]
         public ImageSceneInfo ImageConfig{ get; set; }
 
         /// <summary>
         /// <p>生效时段列表</p>
         /// </summary>
-        [JsonProperty("Times")]
+        [Newtonsoft.Json.JsonProperty("Times")]
         public EffectiveTime[] Times{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>最近一次更新时间</p>
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// <p>是否关联到视觉理解计划</p>
         /// </summary>
-        [JsonProperty("IsUsed")]
+        [Newtonsoft.Json.JsonProperty("IsUsed")]
         public bool? IsUsed{ get; set; }
 
         /// <summary>
         /// <p>视频场景配置</p>
         /// </summary>
-        [JsonProperty("VideoConfig")]
+        [Newtonsoft.Json.JsonProperty("VideoConfig")]
         public VideoSceneInfo VideoConfig{ get; set; }
 
 

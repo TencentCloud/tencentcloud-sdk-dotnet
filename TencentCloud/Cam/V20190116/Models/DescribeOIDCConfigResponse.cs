@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOIDCConfigResponse : AbstractModel
+    public class DescribeOIDCConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>身份提供商类型 11角色身份提供商</p>
         /// </summary>
-        [JsonProperty("ProviderType")]
+        [Newtonsoft.Json.JsonProperty("ProviderType")]
         public ulong? ProviderType{ get; set; }
 
         /// <summary>
         /// <p>身份提供商URL</p>
         /// </summary>
-        [JsonProperty("IdentityUrl")]
+        [Newtonsoft.Json.JsonProperty("IdentityUrl")]
         public string IdentityUrl{ get; set; }
 
         /// <summary>
         /// <p>签名公钥</p>
         /// </summary>
-        [JsonProperty("IdentityKey")]
+        [Newtonsoft.Json.JsonProperty("IdentityKey")]
         public string IdentityKey{ get; set; }
 
         /// <summary>
         /// <p>客户端id</p>
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string[] ClientId{ get; set; }
 
         /// <summary>
         /// <p>状态：0:未设置，11:已开启，2:已禁用</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>OIDC公钥自动轮转开关</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("AutoRotateKey")]
+        [Newtonsoft.Json.JsonProperty("AutoRotateKey")]
         public ulong? AutoRotateKey{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

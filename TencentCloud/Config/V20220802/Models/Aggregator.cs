@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Aggregator : AbstractModel
+    public class Aggregator : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号组名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 账号组描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建者用户ID
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public ulong? OwnerUin{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 账号组成员数量
         /// </summary>
-        [JsonProperty("AccountCount")]
+        [Newtonsoft.Json.JsonProperty("AccountCount")]
         public ulong? AccountCount{ get; set; }
 
         /// <summary>
         /// RD:全局账号组
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 账号组ID
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// 账号组状态
         /// </summary>
-        [JsonProperty("AggregatorStatus")]
+        [Newtonsoft.Json.JsonProperty("AggregatorStatus")]
         public ulong? AggregatorStatus{ get; set; }
 
         /// <summary>
         /// 账号组名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemberName")]
+        [Newtonsoft.Json.JsonProperty("MemberName")]
         public string MemberName{ get; set; }
 
 

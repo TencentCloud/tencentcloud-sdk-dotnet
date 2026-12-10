@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDBSBackupSetsResponse : AbstractModel
+    public class DeleteDBSBackupSetsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>本次实际删除的备份数量</p>
         /// </summary>
-        [JsonProperty("Deleted")]
+        [Newtonsoft.Json.JsonProperty("Deleted")]
         public long? Deleted{ get; set; }
 
         /// <summary>
         /// <p>是否全部删除成功</p>
         /// </summary>
-        [JsonProperty("IsSuccess")]
+        [Newtonsoft.Json.JsonProperty("IsSuccess")]
         public bool? IsSuccess{ get; set; }
 
         /// <summary>
         /// <p>需要删除的备份总数</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

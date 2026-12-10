@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlaveConfig : AbstractModel
+    public class SlaveConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 从库复制方式，可能的返回值：aysnc-异步，semisync-半同步
         /// </summary>
-        [JsonProperty("ReplicationMode")]
+        [Newtonsoft.Json.JsonProperty("ReplicationMode")]
         public string ReplicationMode{ get; set; }
 
         /// <summary>
         /// 从库可用区的正式名称，如 ap-shanghai-2
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

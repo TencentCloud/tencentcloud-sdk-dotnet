@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteOrganizationNodesRequest : AbstractModel
+    public class DeleteOrganizationNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点ID列表。可以通过[DescribeOrganizationNodes](https://cloud.tencent.com/document/product/850/82926)获取
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public long?[] NodeId{ get; set; }
 
 

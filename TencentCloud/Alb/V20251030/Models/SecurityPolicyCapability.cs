@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityPolicyCapability : AbstractModel
+    public class SecurityPolicyCapability : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支持的加密套件列表。
         /// </summary>
-        [JsonProperty("Ciphers")]
+        [Newtonsoft.Json.JsonProperty("Ciphers")]
         public string[] Ciphers{ get; set; }
 
         /// <summary>
         /// 支持的 TLS 协议版本。可选值包括：TLSv1.0、TLSv1.1、TLSv1.2、TLSv1.3。
         /// </summary>
-        [JsonProperty("TLSVersion")]
+        [Newtonsoft.Json.JsonProperty("TLSVersion")]
         public string TLSVersion{ get; set; }
 
 

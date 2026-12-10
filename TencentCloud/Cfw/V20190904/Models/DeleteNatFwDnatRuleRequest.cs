@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNatFwDnatRuleRequest : AbstractModel
+    public class DeleteNatFwDnatRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>0：cfw新增模式，1：cfw接入模式。</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
         /// <p>防火墙实例id，该字段必须传递。</p>
         /// </summary>
-        [JsonProperty("CfwInstance")]
+        [Newtonsoft.Json.JsonProperty("CfwInstance")]
         public string CfwInstance{ get; set; }
 
         /// <summary>
         /// <p>添加或删除操作的Dnat规则列表。</p>
         /// </summary>
-        [JsonProperty("DnatRules")]
+        [Newtonsoft.Json.JsonProperty("DnatRules")]
         public CfwNatDnatRule[] DnatRules{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClassifiedPersonInfo : AbstractModel
+    public class ClassifiedPersonInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人物分类名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClassifyName")]
+        [Newtonsoft.Json.JsonProperty("ClassifyName")]
         public string ClassifyName{ get; set; }
 
         /// <summary>
         /// 符合特定分类的人物信息数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PersonInfoSet")]
+        [Newtonsoft.Json.JsonProperty("PersonInfoSet")]
         public PersonInfo[] PersonInfoSet{ get; set; }
 
 

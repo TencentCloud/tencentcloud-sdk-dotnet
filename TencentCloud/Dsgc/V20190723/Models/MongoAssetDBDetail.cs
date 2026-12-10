@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MongoAssetDBDetail : AbstractModel
+    public class MongoAssetDBDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源id
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DdName")]
+        [Newtonsoft.Json.JsonProperty("DdName")]
         public string DdName{ get; set; }
 
         /// <summary>
         /// 数据库类型
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public string DataType{ get; set; }
 
         /// <summary>
         /// 集合的数量
         /// </summary>
-        [JsonProperty("ColNums")]
+        [Newtonsoft.Json.JsonProperty("ColNums")]
         public long? ColNums{ get; set; }
 
         /// <summary>
         /// 敏感集合数量
         /// </summary>
-        [JsonProperty("SensitiveColNums")]
+        [Newtonsoft.Json.JsonProperty("SensitiveColNums")]
         public long? SensitiveColNums{ get; set; }
 
         /// <summary>
         /// 字段的数量
         /// </summary>
-        [JsonProperty("FieldNums")]
+        [Newtonsoft.Json.JsonProperty("FieldNums")]
         public long? FieldNums{ get; set; }
 
         /// <summary>
         /// 敏感字段的数量
         /// </summary>
-        [JsonProperty("SensitiveFieldNums")]
+        [Newtonsoft.Json.JsonProperty("SensitiveFieldNums")]
         public long? SensitiveFieldNums{ get; set; }
 
         /// <summary>
         /// 敏感数据分布
         /// </summary>
-        [JsonProperty("DistributionData")]
+        [Newtonsoft.Json.JsonProperty("DistributionData")]
         public Note[] DistributionData{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabaseTupleStatus : AbstractModel
+    public class DatabaseTupleStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发布数据库名称
         /// </summary>
-        [JsonProperty("PublishDatabase")]
+        [Newtonsoft.Json.JsonProperty("PublishDatabase")]
         public string PublishDatabase{ get; set; }
 
         /// <summary>
         /// 订阅数据库名称
         /// </summary>
-        [JsonProperty("SubscribeDatabase")]
+        [Newtonsoft.Json.JsonProperty("SubscribeDatabase")]
         public string SubscribeDatabase{ get; set; }
 
         /// <summary>
         /// 最近一次同步时间
         /// </summary>
-        [JsonProperty("LastSyncTime")]
+        [Newtonsoft.Json.JsonProperty("LastSyncTime")]
         public string LastSyncTime{ get; set; }
 
         /// <summary>
         /// 数据库之间的发布订阅状态 running，success，fail，unknow
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

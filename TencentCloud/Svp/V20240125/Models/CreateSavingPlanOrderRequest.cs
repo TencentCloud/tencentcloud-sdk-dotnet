@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Svp.V20240125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSavingPlanOrderRequest : AbstractModel
+    public class CreateSavingPlanOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>地域编码</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// <p>区域编码</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>预付费类型</p><p>枚举值：</p><ul><li>1： 全预费</li><li>2： 部分预付</li><li>3： 不预付</li></ul>
         /// </summary>
-        [JsonProperty("PrePayType")]
+        [Newtonsoft.Json.JsonProperty("PrePayType")]
         public string PrePayType{ get; set; }
 
         /// <summary>
         /// <p>时长</p>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// <p>时长单位</p>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// <p>商品唯一标识</p>
         /// </summary>
-        [JsonProperty("CommodityCode")]
+        [Newtonsoft.Json.JsonProperty("CommodityCode")]
         public string CommodityCode{ get; set; }
 
         /// <summary>
         /// <p>承诺时长内的小额金额（单位：元）</p>
         /// </summary>
-        [JsonProperty("PromiseUseAmount")]
+        [Newtonsoft.Json.JsonProperty("PromiseUseAmount")]
         public long? PromiseUseAmount{ get; set; }
 
         /// <summary>
         /// <p>节省计划的指定生效时间，若不传则为当前下单时间。传参数格式:&quot;2023-10-01 00:00:00&quot;，仅支持指定日期的0点时刻</p>
         /// </summary>
-        [JsonProperty("SpecifyEffectTime")]
+        [Newtonsoft.Json.JsonProperty("SpecifyEffectTime")]
         public string SpecifyEffectTime{ get; set; }
 
         /// <summary>
         /// <p>可重入ID</p>
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// <p>节省计划结算类型</p><p>枚举值：</p><ul><li>1： 小时结算包</li><li>2： 日结算包</li><li>3： 月结算包</li></ul><p>默认值：1</p><p>不填写是默认是小时结算包</p>
         /// </summary>
-        [JsonProperty("CommitmentPeriod")]
+        [Newtonsoft.Json.JsonProperty("CommitmentPeriod")]
         public long? CommitmentPeriod{ get; set; }
 
 

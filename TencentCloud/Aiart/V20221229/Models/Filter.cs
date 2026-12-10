@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Aiart.V20221229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Filter : AbstractModel
+    public class Filter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// 1：开启过滤
         /// 0：关闭过滤
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public long? Resolution{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// 1：开启过滤
         /// 0：关闭过滤
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// 1：开启过滤
         /// 0：关闭过滤
         /// </summary>
-        [JsonProperty("Occlusion")]
+        [Newtonsoft.Json.JsonProperty("Occlusion")]
         public long? Occlusion{ get; set; }
 
 

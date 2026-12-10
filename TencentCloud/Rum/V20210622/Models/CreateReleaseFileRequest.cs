@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateReleaseFileRequest : AbstractModel
+    public class CreateReleaseFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目 id
         /// </summary>
-        [JsonProperty("ProjectID")]
+        [Newtonsoft.Json.JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
         /// 文件信息列表
         /// </summary>
-        [JsonProperty("Files")]
+        [Newtonsoft.Json.JsonProperty("Files")]
         public ReleaseFile[] Files{ get; set; }
 
 

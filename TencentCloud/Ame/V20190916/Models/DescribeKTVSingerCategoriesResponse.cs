@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKTVSingerCategoriesResponse : AbstractModel
+    public class DescribeKTVSingerCategoriesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌手性别分类列表
         /// </summary>
-        [JsonProperty("GenderSet")]
+        [Newtonsoft.Json.JsonProperty("GenderSet")]
         public KTVSingerCategoryInfo[] GenderSet{ get; set; }
 
         /// <summary>
         /// 歌手区域分类列表
         /// </summary>
-        [JsonProperty("AreaSet")]
+        [Newtonsoft.Json.JsonProperty("AreaSet")]
         public KTVSingerCategoryInfo[] AreaSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

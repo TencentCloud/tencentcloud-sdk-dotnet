@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementBackup : AbstractModel
+    public class IncrementBackup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份集 ID。
         /// </summary>
-        [JsonProperty("BackupSetId")]
+        [Newtonsoft.Json.JsonProperty("BackupSetId")]
         public string BackupSetId{ get; set; }
 
         /// <summary>
         /// 源实例信息。
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public string SourceInfo{ get; set; }
 
         /// <summary>
@@ -43,31 +41,31 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// "failed" - 已失败;
         /// "stopped" - 已终止。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 开始时间。格式为 YYYY-MM-DD hh:mm:ss。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间。格式为 YYYY-MM-DD hh:mm:ss，备份集尚未结束时返回 0000-00-00 00:00:00。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 过期时间。格式为 YYYY-MM-DD hh:mm:ss，备份集尚未生成过期时间时返回空字符串。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 备份集文件个数。
         /// </summary>
-        [JsonProperty("FileCount")]
+        [Newtonsoft.Json.JsonProperty("FileCount")]
         public long? FileCount{ get; set; }
 
         /// <summary>
@@ -75,31 +73,31 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// "logical" - 逻辑备份；
         /// "physical" - 物理备份。
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// 存储类型。目前仅支持 "DBSStorage"，即 DBS 内置存储。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// 备份池类型。目前仅支持 "DefaultPool"，即默认存储池。
         /// </summary>
-        [JsonProperty("BackupPool")]
+        [Newtonsoft.Json.JsonProperty("BackupPool")]
         public string BackupPool{ get; set; }
 
         /// <summary>
         /// 备份集存储类型。支持的取值范围为："standard" - 标准存储；"tiered" - 分级存储。
         /// </summary>
-        [JsonProperty("RetentionType")]
+        [Newtonsoft.Json.JsonProperty("RetentionType")]
         public string RetentionType{ get; set; }
 
         /// <summary>
         /// 备份集存储状态详情。
         /// </summary>
-        [JsonProperty("ResourceDetail")]
+        [Newtonsoft.Json.JsonProperty("ResourceDetail")]
         public ResourceItemDetail ResourceDetail{ get; set; }
 
 

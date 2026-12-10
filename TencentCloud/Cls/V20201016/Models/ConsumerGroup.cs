@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumerGroup : AbstractModel
+    public class ConsumerGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消费组名称
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - PreparingRebalance：组正在准备重新平衡。有新成员加入或现有成员离开
         /// - CompletingRebalance：组正在准备重新平衡。有新成员加入或现有成员离开
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Cls.V20201016.Models
         ///     - roundrobin:轮询式分配
         ///     - sticky:粘性分配（避免不必要的重平衡）
         /// </summary>
-        [JsonProperty("ProtocolName")]
+        [Newtonsoft.Json.JsonProperty("ProtocolName")]
         public string ProtocolName{ get; set; }
 
 

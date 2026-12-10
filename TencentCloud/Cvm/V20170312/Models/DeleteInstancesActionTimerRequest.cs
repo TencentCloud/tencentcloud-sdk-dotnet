@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteInstancesActionTimerRequest : AbstractModel
+    public class DeleteInstancesActionTimerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定时任务ID列表，可以通过[ DescribeInstancesActionTimer ](https://cloud.tencent.com/document/product/213/103950)接口查询。只能删除未执行的定时任务。
         /// </summary>
-        [JsonProperty("ActionTimerIds")]
+        [Newtonsoft.Json.JsonProperty("ActionTimerIds")]
         public string[] ActionTimerIds{ get; set; }
 
 

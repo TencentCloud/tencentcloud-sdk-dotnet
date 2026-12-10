@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCertificateRequest : AbstractModel
+    public class DeleteCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书 ID。
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// 删除时是否检查证书关联了云资源。默认不检查。如选择检查(需要授权服务角色SSL_QCSLinkedRoleInReplaceLoadCertificate)删除将变成异步,接口会返回异步任务ID。需使用DescribeDeleteCertificatesTaskResult接口查询删除是否成功。
         /// </summary>
-        [JsonProperty("IsCheckResource")]
+        [Newtonsoft.Json.JsonProperty("IsCheckResource")]
         public bool? IsCheckResource{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetFaceIdRiskInfoResponse : AbstractModel
+    public class GetFaceIdRiskInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 06-疑似黑产设备。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeviceInfoTag")]
+        [Newtonsoft.Json.JsonProperty("DeviceInfoTag")]
         public string DeviceInfoTag{ get; set; }
 
         /// <summary>
@@ -48,14 +46,14 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1表示未获取到风险等级。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeviceInfoLevel")]
+        [Newtonsoft.Json.JsonProperty("DeviceInfoLevel")]
         public long? DeviceInfoLevel{ get; set; }
 
         /// <summary>
         /// 设备id标识。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         public string OpenId{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         ///  -1表示未获取到风险等级。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CameraInfoLevel")]
+        [Newtonsoft.Json.JsonProperty("CameraInfoLevel")]
         public long? CameraInfoLevel{ get; set; }
 
         /// <summary>
@@ -84,20 +82,20 @@ namespace TencentCloud.Faceid.V20180301.Models
         ///  空表示没有相机指纹风险。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CameraInfoTag")]
+        [Newtonsoft.Json.JsonProperty("CameraInfoTag")]
         public string CameraInfoTag{ get; set; }
 
         /// <summary>
         /// 获取token时透传的信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Extra")]
+        [Newtonsoft.Json.JsonProperty("Extra")]
         public string Extra{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

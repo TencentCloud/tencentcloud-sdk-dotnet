@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceDetail : AbstractModel
+    public class ServiceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务id</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>服务名称</p>
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>服务状态</p>
         /// </summary>
-        [JsonProperty("ServiceState")]
+        [Newtonsoft.Json.JsonProperty("ServiceState")]
         public string ServiceState{ get; set; }
 
         /// <summary>
         /// <p>运行中的副本数</p>
         /// </summary>
-        [JsonProperty("RunningReplicas")]
+        [Newtonsoft.Json.JsonProperty("RunningReplicas")]
         public ulong? RunningReplicas{ get; set; }
 
         /// <summary>
         /// <p>期望的副本总数</p>
         /// </summary>
-        [JsonProperty("TotalReplicas")]
+        [Newtonsoft.Json.JsonProperty("TotalReplicas")]
         public ulong? TotalReplicas{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>算力套餐详情</p>
         /// </summary>
-        [JsonProperty("ComputeSet")]
+        [Newtonsoft.Json.JsonProperty("ComputeSet")]
         public ComputeDetail[] ComputeSet{ get; set; }
 
         /// <summary>
         /// <p>模型名称</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>服务部署信息</p>
         /// </summary>
-        [JsonProperty("DeploymentConfigs")]
+        [Newtonsoft.Json.JsonProperty("DeploymentConfigs")]
         public DeploymentConfig[] DeploymentConfigs{ get; set; }
 
         /// <summary>
         /// <p>服务超参数配置</p>
         /// </summary>
-        [JsonProperty("HyperParam")]
+        [Newtonsoft.Json.JsonProperty("HyperParam")]
         public HyperParam HyperParam{ get; set; }
 
         /// <summary>
         /// <p>角色状态</p>
         /// </summary>
-        [JsonProperty("RoleStatuses")]
+        [Newtonsoft.Json.JsonProperty("RoleStatuses")]
         public RoleStatusInfo[] RoleStatuses{ get; set; }
 
         /// <summary>
         /// <p>安全类型</p>
         /// </summary>
-        [JsonProperty("SecurityType")]
+        [Newtonsoft.Json.JsonProperty("SecurityType")]
         public string SecurityType{ get; set; }
 
         /// <summary>
         /// <p>角色算力配置列表</p>
         /// </summary>
-        [JsonProperty("RoleComputeSet")]
+        [Newtonsoft.Json.JsonProperty("RoleComputeSet")]
         public ComputeDetail[] RoleComputeSet{ get; set; }
 
         /// <summary>
         /// <p>目标副本数</p>
         /// </summary>
-        [JsonProperty("TargetReplicas")]
+        [Newtonsoft.Json.JsonProperty("TargetReplicas")]
         public ulong? TargetReplicas{ get; set; }
 
         /// <summary>
         /// <p>计费类型：POSTPAID_BY_HOUR(按量)/PREPAID_BY_MONTH(包月)</p>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// <p>到期时间(包月)，按量为空</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>自动续费标识(包月)</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>受限状态(如欠费隔离)</p>
         /// </summary>
-        [JsonProperty("RestrictState")]
+        [Newtonsoft.Json.JsonProperty("RestrictState")]
         public string RestrictState{ get; set; }
 
         /// <summary>
         /// <p>是否自定义部署：1是 0否</p>
         /// </summary>
-        [JsonProperty("IsCustomDeploy")]
+        [Newtonsoft.Json.JsonProperty("IsCustomDeploy")]
         public long? IsCustomDeploy{ get; set; }
 
 

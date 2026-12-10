@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTasksRequest : AbstractModel
+    public class DescribeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页序号，从1开始
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每个分页所包含的元素数量，最大为50
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 任务过滤条件，相关限制参见TaskFilter
         /// </summary>
-        [JsonProperty("TaskFilter")]
+        [Newtonsoft.Json.JsonProperty("TaskFilter")]
         public TaskFilter TaskFilter{ get; set; }
 
         /// <summary>
         /// 返回结果排序信息，By字段只支持CreateTimeStamp
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public SortBy SortBy{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVULRiskDetailResponse : AbstractModel
+    public class DescribeVULRiskDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全产品支持情况
         /// </summary>
-        [JsonProperty("ServiceSupport")]
+        [Newtonsoft.Json.JsonProperty("ServiceSupport")]
         public ServiceSupport[] ServiceSupport{ get; set; }
 
         /// <summary>
         /// 漏洞趋势
         /// </summary>
-        [JsonProperty("VulTrend")]
+        [Newtonsoft.Json.JsonProperty("VulTrend")]
         public VulTrend[] VulTrend{ get; set; }
 
         /// <summary>
         /// 漏洞补充信息
         /// </summary>
-        [JsonProperty("VulData")]
+        [Newtonsoft.Json.JsonProperty("VulData")]
         public VULRiskInfo VulData{ get; set; }
 
         /// <summary>
         /// 小助手问答id
         /// </summary>
-        [JsonProperty("QuestionId")]
+        [Newtonsoft.Json.JsonProperty("QuestionId")]
         public string QuestionId{ get; set; }
 
         /// <summary>
         /// 会话id
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

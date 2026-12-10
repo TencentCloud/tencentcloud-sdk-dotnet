@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedSuperResolutionConfig : AbstractModel
+    public class AdvancedSuperResolutionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>OFF：关闭。</li>
         /// 默认值：ON。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>super：高级超分。</li>
         /// 默认值：standard。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -48,39 +46,39 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li> fixed: 超分至固定宽高，强制缩放。</li>
         /// <li> percent: 超分倍率，可以为小数。</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 超分倍率，可以为小数。
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public float? Percent{ get; set; }
 
         /// <summary>
         /// 目标图片宽度，不能超过4096。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 目标图片高度，不能超过4096。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// 目标图片长边长度，不能超过4096。
         /// 注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
         /// </summary>
-        [JsonProperty("LongSide")]
+        [Newtonsoft.Json.JsonProperty("LongSide")]
         public long? LongSide{ get; set; }
 
         /// <summary>
         /// 目标图片短边长度，不能超过4096。
         /// 注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
         /// </summary>
-        [JsonProperty("ShortSide")]
+        [Newtonsoft.Json.JsonProperty("ShortSide")]
         public long? ShortSide{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTagRequest : AbstractModel
+    public class ModifyTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 标签ID
         /// </summary>
-        [JsonProperty("TagID")]
+        [Newtonsoft.Json.JsonProperty("TagID")]
         public long? TagID{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
 

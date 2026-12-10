@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FastEditMediaFileInfo : AbstractModel
+    public class FastEditMediaFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体的 ID。
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
@@ -36,25 +34,25 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Original：原始音视频。</li>
         /// 注意：操作的音视频，必须为 HLS 格式。
         /// </summary>
-        [JsonProperty("AudioVideoType")]
+        [Newtonsoft.Json.JsonProperty("AudioVideoType")]
         public string AudioVideoType{ get; set; }
 
         /// <summary>
         /// 当 AudioVideoType 为 Transcode 时有效，表示操作媒体的的转码模板 ID。
         /// </summary>
-        [JsonProperty("TranscodeDefinition")]
+        [Newtonsoft.Json.JsonProperty("TranscodeDefinition")]
         public long? TranscodeDefinition{ get; set; }
 
         /// <summary>
         /// 媒体剪辑起始的偏移时间，单位：秒。
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// 媒体剪辑结束的时间偏移，单位：秒。
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
 

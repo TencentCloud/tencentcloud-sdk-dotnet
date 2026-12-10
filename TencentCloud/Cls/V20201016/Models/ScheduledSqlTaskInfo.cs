@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduledSqlTaskInfo : AbstractModel
+    public class ScheduledSqlTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ScheduledSql任务id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>ScheduledSql任务名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>源日志主题id</p>
         /// </summary>
-        [JsonProperty("SrcTopicId")]
+        [Newtonsoft.Json.JsonProperty("SrcTopicId")]
         public string SrcTopicId{ get; set; }
 
         /// <summary>
         /// <p>源日志主题名称</p>
         /// </summary>
-        [JsonProperty("SrcTopicName")]
+        [Newtonsoft.Json.JsonProperty("SrcTopicName")]
         public string SrcTopicName{ get; set; }
 
         /// <summary>
         /// <p>定时SQL分析目标主题</p>
         /// </summary>
-        [JsonProperty("DstResource")]
+        [Newtonsoft.Json.JsonProperty("DstResource")]
         public ScheduledSqlResouceInfo DstResource{ get; set; }
 
         /// <summary>
         /// <p>任务创建时间。格式：yyyy-MM-dd HH:mm:ss</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>任务更新时间，格式：yyyy-MM-dd HH:mm:ss</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>任务状态，1:运行 2:停止 3:异常-找不到源日志主题 4:异常-找不到目标主题</p><p>5: 访问权限问题 6:内部故障 7:其他故障</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>任务启用状态，1开启,  2关闭</p>
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public long? EnableFlag{ get; set; }
 
         /// <summary>
         /// <p>查询语句</p>
         /// </summary>
-        [JsonProperty("ScheduledSqlContent")]
+        [Newtonsoft.Json.JsonProperty("ScheduledSqlContent")]
         public string ScheduledSqlContent{ get; set; }
 
         /// <summary>
         /// <p>调度开始时间，格式：yyyy-MM-dd HH:mm:ss</p>
         /// </summary>
-        [JsonProperty("ProcessStartTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartTime")]
         public string ProcessStartTime{ get; set; }
 
         /// <summary>
         /// <p>调度类型，1:持续运行 2:指定时间范围</p>
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public long? ProcessType{ get; set; }
 
         /// <summary>
         /// <p>调度结束时间，格式：yyyy-MM-dd HH:mm:ss，当process_type=2时为必传字段</p>
         /// </summary>
-        [JsonProperty("ProcessEndTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessEndTime")]
         public string ProcessEndTime{ get; set; }
 
         /// <summary>
         /// <p>调度周期(分钟)，1~1440分钟</p>
         /// </summary>
-        [JsonProperty("ProcessPeriod")]
+        [Newtonsoft.Json.JsonProperty("ProcessPeriod")]
         public long? ProcessPeriod{ get; set; }
 
         /// <summary>
         /// <p>查询的时间窗口. @m-15m, @m，意为近15分钟</p>
         /// </summary>
-        [JsonProperty("ProcessTimeWindow")]
+        [Newtonsoft.Json.JsonProperty("ProcessTimeWindow")]
         public string ProcessTimeWindow{ get; set; }
 
         /// <summary>
         /// <p>执行延迟(秒)，0~120秒，默认60秒</p>
         /// </summary>
-        [JsonProperty("ProcessDelay")]
+        [Newtonsoft.Json.JsonProperty("ProcessDelay")]
         public long? ProcessDelay{ get; set; }
 
         /// <summary>
         /// <p>源topicId的地域信息，支持地域见 <a href="https://cloud.tencent.com/document/api/614/56474#.E5.9C.B0.E5.9F.9F.E5.88.97.E8.A1.A8">地域列表</a> 文档。</p>
         /// </summary>
-        [JsonProperty("SrcTopicRegion")]
+        [Newtonsoft.Json.JsonProperty("SrcTopicRegion")]
         public string SrcTopicRegion{ get; set; }
 
         /// <summary>
         /// <p>语法规则，0：Lucene语法，1：CQL语法</p>
         /// </summary>
-        [JsonProperty("SyntaxRule")]
+        [Newtonsoft.Json.JsonProperty("SyntaxRule")]
         public ulong? SyntaxRule{ get; set; }
 
         /// <summary>
         /// <p>是否开启投递服务日志。1：关闭，2：开启。</p>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// <p>全文检索标记。1：关闭，2：打开。</p>
         /// </summary>
-        [JsonProperty("FullQuery")]
+        [Newtonsoft.Json.JsonProperty("FullQuery")]
         public ulong? FullQuery{ get; set; }
 
         /// <summary>
         /// <p>调度周期时间单位</p><p>取值范围：[1, 2]</p><p>默认值：1</p><p>默认值1（分钟），其他值2（秒）</p>
         /// </summary>
-        [JsonProperty("ProcessPeriodUnit")]
+        [Newtonsoft.Json.JsonProperty("ProcessPeriodUnit")]
         public long? ProcessPeriodUnit{ get; set; }
 
 

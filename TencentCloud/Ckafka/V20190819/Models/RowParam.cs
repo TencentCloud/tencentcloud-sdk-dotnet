@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RowParam : AbstractModel
+    public class RowParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 行内容，KEY_VALUE，VALUE
         /// </summary>
-        [JsonProperty("RowContent")]
+        [Newtonsoft.Json.JsonProperty("RowContent")]
         public string RowContent{ get; set; }
 
         /// <summary>
         /// key和value间的分隔符
         /// </summary>
-        [JsonProperty("KeyValueDelimiter")]
+        [Newtonsoft.Json.JsonProperty("KeyValueDelimiter")]
         public string KeyValueDelimiter{ get; set; }
 
         /// <summary>
         /// 元素建的分隔符
         /// </summary>
-        [JsonProperty("EntryDelimiter")]
+        [Newtonsoft.Json.JsonProperty("EntryDelimiter")]
         public string EntryDelimiter{ get; set; }
 
 

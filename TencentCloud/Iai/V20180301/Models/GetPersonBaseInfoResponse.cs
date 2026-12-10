@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetPersonBaseInfoResponse : AbstractModel
+    public class GetPersonBaseInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人员名称
         /// </summary>
-        [JsonProperty("PersonName")]
+        [Newtonsoft.Json.JsonProperty("PersonName")]
         public string PersonName{ get; set; }
 
         /// <summary>
         /// 人员性别
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public long? Gender{ get; set; }
 
         /// <summary>
         /// 包含的人脸 ID 列表
         /// </summary>
-        [JsonProperty("FaceIds")]
+        [Newtonsoft.Json.JsonProperty("FaceIds")]
         public string[] FaceIds{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

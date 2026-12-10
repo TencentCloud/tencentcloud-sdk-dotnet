@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCodePermissionsRequest : AbstractModel
+    public class DeleteCodePermissionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 回收的权限列表
         /// </summary>
-        [JsonProperty("RecyclePolicySet")]
+        [Newtonsoft.Json.JsonProperty("RecyclePolicySet")]
         public ExploreAuthorizationRecycleObject[] RecyclePolicySet{ get; set; }
 
 

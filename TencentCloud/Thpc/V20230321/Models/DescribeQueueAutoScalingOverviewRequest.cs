@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeQueueAutoScalingOverviewRequest : AbstractModel
+    public class DescribeQueueAutoScalingOverviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群 ID。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 队列名称列表。不传则返回所有队列的弹性伸缩概览信息。
         /// </summary>
-        [JsonProperty("QueueNames")]
+        [Newtonsoft.Json.JsonProperty("QueueNames")]
         public string[] QueueNames{ get; set; }
 
 

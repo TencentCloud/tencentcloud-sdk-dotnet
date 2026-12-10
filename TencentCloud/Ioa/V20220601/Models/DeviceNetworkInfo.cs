@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceNetworkInfo : AbstractModel
+    public class DeviceNetworkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本地地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalAddr")]
+        [Newtonsoft.Json.JsonProperty("LocalAddr")]
         public string LocalAddr{ get; set; }
 
         /// <summary>
         /// 本地端口
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalPort")]
+        [Newtonsoft.Json.JsonProperty("LocalPort")]
         public long? LocalPort{ get; set; }
 
         /// <summary>
         /// 进程id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public long? ProcessId{ get; set; }
 
         /// <summary>
         /// 进程名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// 协议
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 远程地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RemoteAddr")]
+        [Newtonsoft.Json.JsonProperty("RemoteAddr")]
         public string RemoteAddr{ get; set; }
 
         /// <summary>
         /// 远程端口
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RemotePort")]
+        [Newtonsoft.Json.JsonProperty("RemotePort")]
         public long? RemotePort{ get; set; }
 
         /// <summary>
         /// 状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
 

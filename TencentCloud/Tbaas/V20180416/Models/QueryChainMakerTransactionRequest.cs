@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryChainMakerTransactionRequest : AbstractModel
+    public class QueryChainMakerTransactionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络ID，可在区块链网络详情或列表中获取
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 业务链ID，可在网络概览页获取
         /// </summary>
-        [JsonProperty("ChainId")]
+        [Newtonsoft.Json.JsonProperty("ChainId")]
         public string ChainId{ get; set; }
 
         /// <summary>
         /// 交易ID，通过调用合约的返回值获取
         /// </summary>
-        [JsonProperty("TxID")]
+        [Newtonsoft.Json.JsonProperty("TxID")]
         public string TxID{ get; set; }
 
 

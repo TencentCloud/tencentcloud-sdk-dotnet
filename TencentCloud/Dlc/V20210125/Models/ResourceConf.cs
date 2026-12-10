@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceConf : AbstractModel
+    public class ResourceConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当为TCLake优化资源时，优化任务的并行度</p>
         /// </summary>
-        [JsonProperty("Parallelism")]
+        [Newtonsoft.Json.JsonProperty("Parallelism")]
         public long? Parallelism{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImportImageOsResponse : AbstractModel
+    public class DescribeImportImageOsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支持的导入镜像的操作系统类型
         /// </summary>
-        [JsonProperty("ImportImageOsListSupported")]
+        [Newtonsoft.Json.JsonProperty("ImportImageOsListSupported")]
         public ImageOsList ImportImageOsListSupported{ get; set; }
 
         /// <summary>
         /// 支持的导入镜像的操作系统版本
         /// </summary>
-        [JsonProperty("ImportImageOsVersionSet")]
+        [Newtonsoft.Json.JsonProperty("ImportImageOsVersionSet")]
         public OsVersion[] ImportImageOsVersionSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

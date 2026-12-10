@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyReservedInstanceScopeRequest : AbstractModel
+    public class ModifyReservedInstanceScopeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预留券实例ID。可通过 [DescribeReservedInstances](https://cloud.tencent.com/document/product/457/99162) 接口返回值中的ReservedInstanceId获取。
         /// </summary>
-        [JsonProperty("ReservedInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ReservedInstanceIds")]
         public string[] ReservedInstanceIds{ get; set; }
 
         /// <summary>
         /// 预留券抵扣范围信息
         /// </summary>
-        [JsonProperty("ReservedInstanceScope")]
+        [Newtonsoft.Json.JsonProperty("ReservedInstanceScope")]
         public ReservedInstanceScope ReservedInstanceScope{ get; set; }
 
 

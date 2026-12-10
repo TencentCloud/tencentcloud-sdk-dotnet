@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupDetail : AbstractModel
+    public class BackupDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份组ID
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public string BackupId{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 备份策略ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoBackupPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupPolicyId")]
         public string AutoBackupPolicyId{ get; set; }
 
         /// <summary>
         /// 备份和云盘绑定关系
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupBindDisk")]
+        [Newtonsoft.Json.JsonProperty("BackupBindDisk")]
         public ApplyDisk[] BackupBindDisk{ get; set; }
 
 

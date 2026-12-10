@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TCCaptchaOption : AbstractModel
+    public class TCCaptchaOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CaptchaAppId 信息。
         /// </summary>
-        [JsonProperty("CaptchaAppId")]
+        [Newtonsoft.Json.JsonProperty("CaptchaAppId")]
         public string CaptchaAppId{ get; set; }
 
         /// <summary>
         /// AppSecretKey 信息。
         /// </summary>
-        [JsonProperty("AppSecretKey")]
+        [Newtonsoft.Json.JsonProperty("AppSecretKey")]
         public string AppSecretKey{ get; set; }
 
 

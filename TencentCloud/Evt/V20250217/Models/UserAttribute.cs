@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Evt.V20250217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserAttribute : AbstractModel
+    public class UserAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义角色体系中用户属性的ID</p><p>属性键名</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>自定义角色体系中的用户属性值，只支持传入对应用户属性支持的角色ID</p><p>属性值</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long?[] Value{ get; set; }
 
 

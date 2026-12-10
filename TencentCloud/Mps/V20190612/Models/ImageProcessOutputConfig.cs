@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageProcessOutputConfig : AbstractModel
+    public class ImageProcessOutputConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,37 +33,37 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// 支持该参数 ScheduleId: 30010(扩图)
         /// </summary>
-        [JsonProperty("AspectRatio")]
+        [Newtonsoft.Json.JsonProperty("AspectRatio")]
         public string AspectRatio{ get; set; }
 
         /// <summary>
         /// 图片输出高度，单位：像素。
         /// </summary>
-        [JsonProperty("ImageHeight")]
+        [Newtonsoft.Json.JsonProperty("ImageHeight")]
         public long? ImageHeight{ get; set; }
 
         /// <summary>
         /// 图片输出宽度，单位：像素。
         /// </summary>
-        [JsonProperty("ImageWidth")]
+        [Newtonsoft.Json.JsonProperty("ImageWidth")]
         public long? ImageWidth{ get; set; }
 
         /// <summary>
         /// 图片输出分辨率，取值：1K/2K/4K。
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public string ImageSize{ get; set; }
 
         /// <summary>
         /// 图片输出编码格式，可取值：PNG、JPG、WEBP、HEIF、AVIF。
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// 图片质量，对于某些输出格式可用，只有Format 有效的情况下生效，取值范围 0-100。
         /// </summary>
-        [JsonProperty("Quality")]
+        [Newtonsoft.Json.JsonProperty("Quality")]
         public long? Quality{ get; set; }
 
 

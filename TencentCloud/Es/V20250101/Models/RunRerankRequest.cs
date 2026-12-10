@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunRerankRequest : AbstractModel
+    public class RunRerankRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型名称，可选模型列表：bge-reranker-large，bge-reranker-v2-m3。
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 查询文本。
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// 待排序的候选doc列表。
         /// </summary>
-        [JsonProperty("Documents")]
+        [Newtonsoft.Json.JsonProperty("Documents")]
         public string[] Documents{ get; set; }
 
         /// <summary>
         /// 排序返回的top文档数量, 如果没有指定则返回全部候选doc，如果指定的top_n值大于输入的候选doc数量，返回全部doc。
         /// </summary>
-        [JsonProperty("TopN")]
+        [Newtonsoft.Json.JsonProperty("TopN")]
         public long? TopN{ get; set; }
 
         /// <summary>
         /// 返回的排序结果列表里面是否返回每一条document原文，默认值False。
         /// </summary>
-        [JsonProperty("ReturnDocuments")]
+        [Newtonsoft.Json.JsonProperty("ReturnDocuments")]
         public bool? ReturnDocuments{ get; set; }
 
 

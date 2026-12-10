@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateListInfo : AbstractModel
+    public class TemplateListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模板ID</p>
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// <p>模板名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// <p>IP模板</p>
         /// </summary>
-        [JsonProperty("IpString")]
+        [Newtonsoft.Json.JsonProperty("IpString")]
         public string IpString{ get; set; }
 
         /// <summary>
         /// <p>插入时间</p>
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>模板类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>关联规则条数</p>
         /// </summary>
-        [JsonProperty("RulesNum")]
+        [Newtonsoft.Json.JsonProperty("RulesNum")]
         public long? RulesNum{ get; set; }
 
         /// <summary>
         /// <p>模板Id</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>协议端口模板，协议类型，4:4层协议，7:7层协议</p>
         /// </summary>
-        [JsonProperty("ProtocolType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolType")]
         public string ProtocolType{ get; set; }
 
         /// <summary>
         /// <p>模板包含地址数量</p>
         /// </summary>
-        [JsonProperty("IPNum")]
+        [Newtonsoft.Json.JsonProperty("IPNum")]
         public long? IPNum{ get; set; }
 
         /// <summary>
         /// <p>IP版本,0,IPv4;1,IPv6</p>
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public long? IpVersion{ get; set; }
 
 

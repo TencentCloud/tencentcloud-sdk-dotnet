@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddLiveDomainRequest : AbstractModel
+    public class AddLiveDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名名称。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0：推流域名，
         /// 1：播放域名。
         /// </summary>
-        [JsonProperty("DomainType")]
+        [Newtonsoft.Json.JsonProperty("DomainType")]
         public ulong? DomainType{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 3：境外。
         /// 默认值：1。
         /// </summary>
-        [JsonProperty("PlayType")]
+        [Newtonsoft.Json.JsonProperty("PlayType")]
         public ulong? PlayType{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1 ：慢直播 。
         /// 默认值： 0。
         /// </summary>
-        [JsonProperty("IsDelayLive")]
+        [Newtonsoft.Json.JsonProperty("IsDelayLive")]
         public long? IsDelayLive{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1 ：小程序直播 。
         /// 默认值： 0。
         /// </summary>
-        [JsonProperty("IsMiniProgramLive")]
+        [Newtonsoft.Json.JsonProperty("IsMiniProgramLive")]
         public long? IsMiniProgramLive{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// dbCheck :  检查是否已经验证成功过。
         /// 若不传默认为 dbCheck 。
         /// </summary>
-        [JsonProperty("VerifyOwnerType")]
+        [Newtonsoft.Json.JsonProperty("VerifyOwnerType")]
         public string VerifyOwnerType{ get; set; }
 
 

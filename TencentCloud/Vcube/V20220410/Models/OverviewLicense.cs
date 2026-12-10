@@ -17,86 +17,84 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewLicense : AbstractModel
+    public class OverviewLicense : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 所属应用
         /// </summary>
-        [JsonProperty("Application")]
+        [Newtonsoft.Json.JsonProperty("Application")]
         public OverviewAppInfo Application{ get; set; }
 
         /// <summary>
         /// license生效时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// license失效时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// license对应的功能Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FeatureId")]
+        [Newtonsoft.Json.JsonProperty("FeatureId")]
         public ulong? FeatureId{ get; set; }
 
         /// <summary>
         /// license是测试：test还是正式：formal
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
         /// <summary>
         /// license索引
         /// </summary>
-        [JsonProperty("LicenseId")]
+        [Newtonsoft.Json.JsonProperty("LicenseId")]
         public ulong? LicenseId{ get; set; }
 
         /// <summary>
         /// license名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 返回还有多少秒过期，过期返回负值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RestTime")]
+        [Newtonsoft.Json.JsonProperty("RestTime")]
         public ulong? RestTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 优图套餐名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Plan")]
+        [Newtonsoft.Json.JsonProperty("Plan")]
         public string Plan{ get; set; }
 
         /// <summary>
         /// licenseType
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

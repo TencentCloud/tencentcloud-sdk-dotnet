@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Npp.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCallBackResponse : AbstractModel
+    public class CreateCallBackResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 话单id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CallId")]
+        [Newtonsoft.Json.JsonProperty("CallId")]
         public string CallId{ get; set; }
 
         /// <summary>
         /// 主叫显示系统分配的固话号码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SrcDisplayNum")]
+        [Newtonsoft.Json.JsonProperty("SrcDisplayNum")]
         public string SrcDisplayNum{ get; set; }
 
         /// <summary>
         /// 被叫显示系统分配的固话号码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DstDisplayNum")]
+        [Newtonsoft.Json.JsonProperty("DstDisplayNum")]
         public string DstDisplayNum{ get; set; }
 
         /// <summary>
         /// 错误码
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// 错误原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

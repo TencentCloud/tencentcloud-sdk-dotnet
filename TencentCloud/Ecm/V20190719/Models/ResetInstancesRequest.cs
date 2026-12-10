@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetInstancesRequest : AbstractModel
+    public class ResetInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待重装的实例ID列表。
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// 重装使用的镜像ID，若未指定，则使用各个实例当前的镜像进行重装。
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 密码设置，若未指定，则后续将以站内信的形式通知密码。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 是否开启腾讯云可观测平台和主机安全服务，未指定时默认开启。
         /// </summary>
-        [JsonProperty("EnhancedService")]
+        [Newtonsoft.Json.JsonProperty("EnhancedService")]
         public EnhancedService EnhancedService{ get; set; }
 
         /// <summary>
         /// 是否保留数据盘数据，取值"true"/"false"。默认为"true"
         /// </summary>
-        [JsonProperty("KeepData")]
+        [Newtonsoft.Json.JsonProperty("KeepData")]
         public string KeepData{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 默认取值：FALSE。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KeepImageLogin")]
+        [Newtonsoft.Json.JsonProperty("KeepImageLogin")]
         public string KeepImageLogin{ get; set; }
 
 

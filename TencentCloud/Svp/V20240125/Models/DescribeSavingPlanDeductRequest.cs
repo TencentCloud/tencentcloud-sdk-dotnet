@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Svp.V20240125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSavingPlanDeductRequest : AbstractModel
+    public class DescribeSavingPlanDeductRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 每页数量，最大值为200
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 节省计划使用开始的查询结束时间
         /// </summary>
-        [JsonProperty("StartEndDate")]
+        [Newtonsoft.Json.JsonProperty("StartEndDate")]
         public string StartEndDate{ get; set; }
 
         /// <summary>
         /// 节省计划使用开始的查询开始时间
         /// </summary>
-        [JsonProperty("StartStartDate")]
+        [Newtonsoft.Json.JsonProperty("StartStartDate")]
         public string StartStartDate{ get; set; }
 
         /// <summary>
         /// 地域编码
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// 区域编码
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// 节省计划资源id
         /// </summary>
-        [JsonProperty("SpId")]
+        [Newtonsoft.Json.JsonProperty("SpId")]
         public string SpId{ get; set; }
 
         /// <summary>
         /// 抵扣查询结束时间，格式：yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("DeductEndDate")]
+        [Newtonsoft.Json.JsonProperty("DeductEndDate")]
         public string DeductEndDate{ get; set; }
 
         /// <summary>
         /// 抵扣查询开始时间，格式：yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("DeductStartDate")]
+        [Newtonsoft.Json.JsonProperty("DeductStartDate")]
         public string DeductStartDate{ get; set; }
 
         /// <summary>
         /// 节省计划使用结束的查询结束时间
         /// </summary>
-        [JsonProperty("EndEndDate")]
+        [Newtonsoft.Json.JsonProperty("EndEndDate")]
         public string EndEndDate{ get; set; }
 
         /// <summary>
         /// 节省计划使用结束的查询开始时间
         /// </summary>
-        [JsonProperty("EndStartDate")]
+        [Newtonsoft.Json.JsonProperty("EndStartDate")]
         public string EndStartDate{ get; set; }
 
 

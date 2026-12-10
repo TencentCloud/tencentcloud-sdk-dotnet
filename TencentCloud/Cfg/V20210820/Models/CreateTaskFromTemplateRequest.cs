@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTaskFromTemplateRequest : AbstractModel
+    public class CreateTaskFromTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 从经验库中查询到的经验模板ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public ulong? TemplateId{ get; set; }
 
         /// <summary>
         /// 演练的配置参数
         /// </summary>
-        [JsonProperty("TaskConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskConfig")]
         public TaskConfig TaskConfig{ get; set; }
 
 

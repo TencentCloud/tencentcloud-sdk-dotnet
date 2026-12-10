@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleExecConfig : AbstractModel
+    public class RuleExecConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计算队列名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// 执行资源组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
         /// <summary>
         /// 运行的执行引擎，不传时会请求该数据源下默认的执行引擎
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// DLC执行引擎资源组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DlcGroupName")]
+        [Newtonsoft.Json.JsonProperty("DlcGroupName")]
         public string DlcGroupName{ get; set; }
 
         /// <summary>
         /// 引擎参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineParam")]
+        [Newtonsoft.Json.JsonProperty("EngineParam")]
         public string EngineParam{ get; set; }
 
 

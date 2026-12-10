@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecutorResourceGroupInfo : AbstractModel
+    public class ExecutorResourceGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源组唯一标识
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 资源组名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 资源组描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -52,42 +50,42 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - DataService -- 数据服务资源组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupType")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupType")]
         public string ResourceGroupType{ get; set; }
 
         /// <summary>
         /// 项目集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssociateProjects")]
+        [Newtonsoft.Json.JsonProperty("AssociateProjects")]
         public BindProject[] AssociateProjects{ get; set; }
 
         /// <summary>
         /// 区域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// vpcId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubNet")]
+        [Newtonsoft.Json.JsonProperty("SubNet")]
         public string SubNet{ get; set; }
 
         /// <summary>
         /// 是否自动续费
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoRenewEnabled")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewEnabled")]
         public bool? AutoRenewEnabled{ get; set; }
 
 

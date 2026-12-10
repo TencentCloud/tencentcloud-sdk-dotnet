@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceSecurityInfoData : AbstractModel
+    public class DescribeDeviceSecurityInfoData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>防火墙状态</p><p>枚举值：</p><ul><li>0：未开启</li><li>1：已开启</li></ul>
         /// </summary>
-        [JsonProperty("FirewallStatus")]
+        [Newtonsoft.Json.JsonProperty("FirewallStatus")]
         public long? FirewallStatus{ get; set; }
 
         /// <summary>
         /// <p>实时防护状态</p><p>枚举值：</p><ul><li>0：未开启</li><li>1：部分开启</li><li>2：已开启</li><li>-1：未知</li></ul>
         /// </summary>
-        [JsonProperty("RealTimeProtectionStatus")]
+        [Newtonsoft.Json.JsonProperty("RealTimeProtectionStatus")]
         public long? RealTimeProtectionStatus{ get; set; }
 
         /// <summary>
         /// <p>系统修复引擎版本</p>
         /// </summary>
-        [JsonProperty("SysRepVersion")]
+        [Newtonsoft.Json.JsonProperty("SysRepVersion")]
         public string SysRepVersion{ get; set; }
 
         /// <summary>
         /// <p>病毒库版本</p>
         /// </summary>
-        [JsonProperty("VirusVer")]
+        [Newtonsoft.Json.JsonProperty("VirusVer")]
         public string VirusVer{ get; set; }
 
         /// <summary>
         /// <p>漏洞库版本</p>
         /// </summary>
-        [JsonProperty("VulVersion")]
+        [Newtonsoft.Json.JsonProperty("VulVersion")]
         public string VulVersion{ get; set; }
 
 

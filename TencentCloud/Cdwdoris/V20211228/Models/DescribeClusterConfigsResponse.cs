@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterConfigsResponse : AbstractModel
+    public class DescribeClusterConfigsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回实例的配置文件相关的信息
         /// </summary>
-        [JsonProperty("ClusterConfList")]
+        [Newtonsoft.Json.JsonProperty("ClusterConfList")]
         public ClusterConfigsInfoFromEMR[] ClusterConfList{ get; set; }
 
         /// <summary>
         /// 返回当前内核版本 如果不存在则返回空字符串
         /// </summary>
-        [JsonProperty("BuildVersion")]
+        [Newtonsoft.Json.JsonProperty("BuildVersion")]
         public string BuildVersion{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// 是否包含CN节点
         /// </summary>
-        [JsonProperty("HasCN")]
+        [Newtonsoft.Json.JsonProperty("HasCN")]
         public bool? HasCN{ get; set; }
 
         /// <summary>
         /// 实例已经存在的jar包列表
         /// </summary>
-        [JsonProperty("ExistingJarConfList")]
+        [Newtonsoft.Json.JsonProperty("ExistingJarConfList")]
         public ClusterConfigsInfoFromEMR[] ExistingJarConfList{ get; set; }
 
         /// <summary>
         /// ipdb的文件大小 byte
         /// </summary>
-        [JsonProperty("IPDBFileSizeLimit")]
+        [Newtonsoft.Json.JsonProperty("IPDBFileSizeLimit")]
         public string IPDBFileSizeLimit{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

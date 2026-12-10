@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicDetail : AbstractModel
+    public class TopicDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主题名
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 主题Id
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 分区数
         /// </summary>
-        [JsonProperty("PartitionNum")]
+        [Newtonsoft.Json.JsonProperty("PartitionNum")]
         public long? PartitionNum{ get; set; }
 
         /// <summary>
         /// topic副本数  最小值 1,最大值 3
         /// </summary>
-        [JsonProperty("ReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNum")]
         public long? ReplicaNum{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 是否开启ip鉴权白名单，true表示开启，false表示不开启
         /// </summary>
-        [JsonProperty("EnableWhiteList")]
+        [Newtonsoft.Json.JsonProperty("EnableWhiteList")]
         public bool? EnableWhiteList{ get; set; }
 
         /// <summary>
         /// ip白名单中ip个数
         /// </summary>
-        [JsonProperty("IpWhiteListCount")]
+        [Newtonsoft.Json.JsonProperty("IpWhiteListCount")]
         public long? IpWhiteListCount{ get; set; }
 
         /// <summary>
         /// 数据备份cos bucket: 转存到cos 的bucket地址
         /// </summary>
-        [JsonProperty("ForwardCosBucket")]
+        [Newtonsoft.Json.JsonProperty("ForwardCosBucket")]
         public string ForwardCosBucket{ get; set; }
 
         /// <summary>
         /// 数据备份cos 状态： 1 不开启数据备份，0 开启数据备份
         /// </summary>
-        [JsonProperty("ForwardStatus")]
+        [Newtonsoft.Json.JsonProperty("ForwardStatus")]
         public long? ForwardStatus{ get; set; }
 
         /// <summary>
         /// 数据备份到cos的周期频率
         /// </summary>
-        [JsonProperty("ForwardInterval")]
+        [Newtonsoft.Json.JsonProperty("ForwardInterval")]
         public long? ForwardInterval{ get; set; }
 
         /// <summary>
         /// 高级配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public Config Config{ get; set; }
 
         /// <summary>
         /// 消息保留时间配置(用于动态配置变更记录)
         /// </summary>
-        [JsonProperty("RetentionTimeConfig")]
+        [Newtonsoft.Json.JsonProperty("RetentionTimeConfig")]
         public TopicRetentionTimeConfigRsp RetentionTimeConfig{ get; set; }
 
         /// <summary>
         /// 0:正常，1：已删除，2：删除中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

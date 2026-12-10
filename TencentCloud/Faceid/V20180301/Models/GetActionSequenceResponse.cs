@@ -17,24 +17,21 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetActionSequenceResponse : AbstractModel
+    public class GetActionSequenceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 动作顺序，例如：2,1 or 1,2。
-        /// - 1代表张嘴，2代表闭眼。
+        /// <p>动作顺序，例如：2,1 or 1,2。- 1代表张嘴，2代表眨眼。</p>
         /// </summary>
-        [JsonProperty("ActionSequence")]
+        [Newtonsoft.Json.JsonProperty("ActionSequence")]
         public string ActionSequence{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

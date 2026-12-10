@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMuskPromptsRequest : AbstractModel
+    public class DescribeMuskPromptsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// workgroup id
         /// </summary>
-        [JsonProperty("WorkgroupId")]
+        [Newtonsoft.Json.JsonProperty("WorkgroupId")]
         public string WorkgroupId{ get; set; }
 
         /// <summary>
         /// workflow id
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// offset 
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 过滤参数 支持过滤的键值： PromptId，Status
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

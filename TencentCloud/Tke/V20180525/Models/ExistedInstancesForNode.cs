@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExistedInstancesForNode : AbstractModel
+    public class ExistedInstancesForNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点角色，取值:MASTER_ETCD, WORKER。MASTER_ETCD只有在创建 INDEPENDENT_CLUSTER 独立集群时需要指定。MASTER_ETCD节点数量为3～7，建议为奇数。MASTER_ETCD最小配置为4C8G。
         /// </summary>
-        [JsonProperty("NodeRole")]
+        [Newtonsoft.Json.JsonProperty("NodeRole")]
         public string NodeRole{ get; set; }
 
         /// <summary>
         /// 已存在实例的重装参数
         /// </summary>
-        [JsonProperty("ExistedInstancesPara")]
+        [Newtonsoft.Json.JsonProperty("ExistedInstancesPara")]
         public ExistedInstancesPara ExistedInstancesPara{ get; set; }
 
         /// <summary>
         /// 节点高级设置，会覆盖集群级别设置的InstanceAdvancedSettings（当前只对节点自定义参数ExtraArgs生效）
         /// </summary>
-        [JsonProperty("InstanceAdvancedSettingsOverride")]
+        [Newtonsoft.Json.JsonProperty("InstanceAdvancedSettingsOverride")]
         public InstanceAdvancedSettings InstanceAdvancedSettingsOverride{ get; set; }
 
         /// <summary>
         /// 自定义模式集群，可指定每个节点的pod数量
         /// </summary>
-        [JsonProperty("DesiredPodNumbers")]
+        [Newtonsoft.Json.JsonProperty("DesiredPodNumbers")]
         public long?[] DesiredPodNumbers{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFormVersionParamRequest : AbstractModel
+    public class DescribeFormVersionParamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 模版Id
         /// </summary>
-        [JsonProperty("CodeTemplateId")]
+        [Newtonsoft.Json.JsonProperty("CodeTemplateId")]
         public string CodeTemplateId{ get; set; }
 
         /// <summary>
         /// 脚本中的参数
         /// </summary>
-        [JsonProperty("OriginalParams")]
+        [Newtonsoft.Json.JsonProperty("OriginalParams")]
         public string[] OriginalParams{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// 页号
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 来源 studio(Studio脚本)/codeTemplate(代码模版)
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
 

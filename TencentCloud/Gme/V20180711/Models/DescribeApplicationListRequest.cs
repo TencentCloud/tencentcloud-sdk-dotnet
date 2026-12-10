@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationListRequest : AbstractModel
+    public class DescribeApplicationListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目ID，0表示默认项目，-1表示所有项目，如果需要查找具体项目下的应用列表，请填入具体项目ID，项目ID在项目管理中查看 https://console.cloud.tencent.com/project</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>页码ID，0表示第一页，以此后推。默认填0</p>
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public ulong? PageNo{ get; set; }
 
         /// <summary>
         /// <p>每页展示应用数量。默认填200</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// <p>所查找应用名称的关键字，支持模糊匹配查找。空串表示查询所有应用</p>
         /// </summary>
-        [JsonProperty("SearchText")]
+        [Newtonsoft.Json.JsonProperty("SearchText")]
         public string SearchText{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// <p>查找过滤关键字列表</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>是否查询GME3.0应用</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("NewVersion")]
+        [Newtonsoft.Json.JsonProperty("NewVersion")]
         public ulong? NewVersion{ get; set; }
 
 

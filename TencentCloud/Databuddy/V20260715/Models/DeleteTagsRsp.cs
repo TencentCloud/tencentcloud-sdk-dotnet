@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTagsRsp : AbstractModel
+    public class DeleteTagsRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 响应消息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 物理删除成功的标签ID列表（治理标签转换为自定义标签，不在此列表中）
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public string[] TagIds{ get; set; }
 
 

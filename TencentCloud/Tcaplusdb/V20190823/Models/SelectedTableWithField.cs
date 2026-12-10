@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SelectedTableWithField : AbstractModel
+    public class SelectedTableWithField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表所属表格组ID
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// 表格名称
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 表实例ID
         /// </summary>
-        [JsonProperty("TableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TableInstanceId")]
         public string TableInstanceId{ get; set; }
 
         /// <summary>
         /// 表格描述语言类型：`PROTO`或`TDR`
         /// </summary>
-        [JsonProperty("TableIdlType")]
+        [Newtonsoft.Json.JsonProperty("TableIdlType")]
         public string TableIdlType{ get; set; }
 
         /// <summary>
         /// 表格数据结构类型：`GENERIC`或`LIST`
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// 待创建索引、缓写、数据订阅的字段列表
         /// </summary>
-        [JsonProperty("SelectedFields")]
+        [Newtonsoft.Json.JsonProperty("SelectedFields")]
         public FieldInfo[] SelectedFields{ get; set; }
 
         /// <summary>
         /// 索引分片数
         /// </summary>
-        [JsonProperty("ShardNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNum")]
         public ulong? ShardNum{ get; set; }
 
         /// <summary>
         /// ckafka实例信息
         /// </summary>
-        [JsonProperty("KafkaInfo")]
+        [Newtonsoft.Json.JsonProperty("KafkaInfo")]
         public KafkaInfo KafkaInfo{ get; set; }
 
 

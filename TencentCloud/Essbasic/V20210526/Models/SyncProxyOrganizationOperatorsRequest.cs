@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncProxyOrganizationOperatorsRequest : AbstractModel
+    public class SyncProxyOrganizationOperatorsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// </ul>
         /// 第三方平台子客企业必须已经经过实名认证
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li> **UPDATE** :修改员工（仅支持修改未实名员工的信息，如果已经实名并加入企业的员工基础信息修改需要到小程序中进行）</li>
         /// <li> **RESIGN** :离职员工</li></ul>
         /// </summary>
-        [JsonProperty("OperatorType")]
+        [Newtonsoft.Json.JsonProperty("OperatorType")]
         public string OperatorType{ get; set; }
 
         /// <summary>
         /// 员工信息列表，最多支持200个
         /// </summary>
-        [JsonProperty("ProxyOrganizationOperators")]
+        [Newtonsoft.Json.JsonProperty("ProxyOrganizationOperators")]
         public ProxyOrganizationOperator[] ProxyOrganizationOperators{ get; set; }
 
         /// <summary>
         /// 暂未开放
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         [System.Obsolete]
         public UserInfo Operator{ get; set; }
 

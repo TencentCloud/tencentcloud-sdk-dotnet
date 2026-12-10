@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Market.V20191010.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetUsagePlanUsageAmountRequest : AbstractModel
+    public class GetUsagePlanUsageAmountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用于查询实例的Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

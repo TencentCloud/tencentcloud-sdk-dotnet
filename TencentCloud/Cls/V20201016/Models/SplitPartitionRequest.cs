@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SplitPartitionRequest : AbstractModel
+    public class SplitPartitionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志主题Id
         /// - 通过[获取日志主题列表](https://cloud.tencent.com/document/product/614/56454)获取日志主题Id。
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 待分裂分区Id
         /// - 通过[获取分区列表](https://cloud.tencent.com/document/product/614/56470)获取待分裂分区Id。
         /// </summary>
-        [JsonProperty("PartitionId")]
+        [Newtonsoft.Json.JsonProperty("PartitionId")]
         public long? PartitionId{ get; set; }
 
         /// <summary>
         /// 分区切分的哈希key的位置，只在Number=2时有意义
         /// </summary>
-        [JsonProperty("SplitKey")]
+        [Newtonsoft.Json.JsonProperty("SplitKey")]
         public string SplitKey{ get; set; }
 
         /// <summary>
         /// 分区分裂个数(可选)，默认等于2
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public long? Number{ get; set; }
 
 

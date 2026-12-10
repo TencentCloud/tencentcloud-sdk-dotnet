@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateBaselineStrategyRequest : AbstractModel
+    public class UpdateBaselineStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// 检测周期
         /// </summary>
-        [JsonProperty("ScanCycle")]
+        [Newtonsoft.Json.JsonProperty("ScanCycle")]
         public ulong? ScanCycle{ get; set; }
 
         /// <summary>
         /// 定期检测时间，该时间下发扫描
         /// </summary>
-        [JsonProperty("ScanAt")]
+        [Newtonsoft.Json.JsonProperty("ScanAt")]
         public string ScanAt{ get; set; }
 
         /// <summary>
         /// 该策略下选择的基线id数组
         /// </summary>
-        [JsonProperty("CategoryIds")]
+        [Newtonsoft.Json.JsonProperty("CategoryIds")]
         public string[] CategoryIds{ get; set; }
 
         /// <summary>
         /// 扫描范围是否全部服务器, 1:是  0:否, 为1则为全部专业版主机
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
@@ -68,19 +66,19 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// lh:轻量应用服务器
         /// other:混合云机器
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// 主机地域 ap-guangzhou
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// 主机id数组
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
 

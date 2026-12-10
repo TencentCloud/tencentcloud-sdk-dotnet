@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeFaceInfo : AbstractModel
+    public class SeeFaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人脸框坐标，依次为左、上、右、下，取值范围为 0 到 1
         /// </summary>
-        [JsonProperty("BoundingBox")]
+        [Newtonsoft.Json.JsonProperty("BoundingBox")]
         public float?[] BoundingBox{ get; set; }
 
         /// <summary>
         /// 人脸 ID
         /// </summary>
-        [JsonProperty("FaceId")]
+        [Newtonsoft.Json.JsonProperty("FaceId")]
         public string FaceId{ get; set; }
 
         /// <summary>
         /// 人脸裁剪图 URL
         /// </summary>
-        [JsonProperty("CropImageURL")]
+        [Newtonsoft.Json.JsonProperty("CropImageURL")]
         public string CropImageURL{ get; set; }
 
         /// <summary>
         /// 是否为代表人脸
         /// </summary>
-        [JsonProperty("IsPrototype")]
+        [Newtonsoft.Json.JsonProperty("IsPrototype")]
         public bool? IsPrototype{ get; set; }
 
         /// <summary>
         /// 人员 ID
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// 创建来源。0：自动识别；1：图片导入
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
         /// <summary>
         /// 人脸所在画面的毫秒级 UNIX 时间戳
         /// </summary>
-        [JsonProperty("TimestampMs")]
+        [Newtonsoft.Json.JsonProperty("TimestampMs")]
         public long? TimestampMs{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterInspectionResultsOverviewRequest : AbstractModel
+    public class DescribeClusterInspectionResultsOverviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of String	目标集群列表，为空查询用户所有集群
         /// </summary>
-        [JsonProperty("ClusterIds")]
+        [Newtonsoft.Json.JsonProperty("ClusterIds")]
         public string[] ClusterIds{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// catalogue.first：按一级分类聚合
         /// catalogue.second：按二级分类聚合
         /// </summary>
-        [JsonProperty("GroupBy")]
+        [Newtonsoft.Json.JsonProperty("GroupBy")]
         public string[] GroupBy{ get; set; }
 
 

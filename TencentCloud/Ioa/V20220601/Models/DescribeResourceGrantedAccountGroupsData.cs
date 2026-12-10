@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceGrantedAccountGroupsData : AbstractModel
+    public class DescribeResourceGrantedAccountGroupsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>授权信息</p>
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public GrantedAccountGroupItem[] Items{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Switch : AbstractModel
+    public class Switch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审计开关的详细信息
         /// </summary>
-        [JsonProperty("Audit")]
+        [Newtonsoft.Json.JsonProperty("Audit")]
         public SwitchInfo Audit{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 事件开关的详细信息
         /// </summary>
-        [JsonProperty("Event")]
+        [Newtonsoft.Json.JsonProperty("Event")]
         public SwitchInfo Event{ get; set; }
 
         /// <summary>
         /// 普通日志的详细信息
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public SwitchInfo Log{ get; set; }
 
         /// <summary>
         /// master 日志详细信息
         /// </summary>
-        [JsonProperty("MasterLog")]
+        [Newtonsoft.Json.JsonProperty("MasterLog")]
         public SwitchInfo MasterLog{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePreCacheImageTaskRequest : AbstractModel
+    public class DescribePreCacheImageTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像地址</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库类型：<code>enterprise</code>、<code>personal</code>、<code>custom</code> 。</p><p>枚举值：</p><ul><li>enterprise： tcr 企业容器镜像服务</li><li>personal： ccr 个人容器镜像服务</li></ul>
         /// </summary>
-        [JsonProperty("ImageRegistryType")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryType")]
         public string ImageRegistryType{ get; set; }
 
         /// <summary>
         /// <p>镜像 Digest</p>
         /// </summary>
-        [JsonProperty("ImageDigest")]
+        [Newtonsoft.Json.JsonProperty("ImageDigest")]
         public string ImageDigest{ get; set; }
 
         /// <summary>
         /// <p>镜像预热ID，只能ID或三元组（Image、ImageDigest、ImageRegistrytype）二选一查询</p>
         /// </summary>
-        [JsonProperty("PreCacheImageId")]
+        [Newtonsoft.Json.JsonProperty("PreCacheImageId")]
         public string PreCacheImageId{ get; set; }
 
         /// <summary>
         /// <p>镜像预热类型</p><p>枚举值：</p><ul><li>image： 镜像预热</li><li>image_volume： 镜像卷预热</li></ul><p>默认值：image</p>
         /// </summary>
-        [JsonProperty("PreCacheType")]
+        [Newtonsoft.Json.JsonProperty("PreCacheType")]
         public string PreCacheType{ get; set; }
 
 

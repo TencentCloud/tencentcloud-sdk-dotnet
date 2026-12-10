@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEventCasesRequest : AbstractModel
+    public class DescribeEventCasesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -36,44 +34,44 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - 未过期: consuming
         /// - 全部: all
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页数目
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 事件名称
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// 事件类型
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         [System.Obsolete]
         public string EventType{ get; set; }
 
         /// <summary>
         /// 事件分割类型
         /// </summary>
-        [JsonProperty("EventSubType")]
+        [Newtonsoft.Json.JsonProperty("EventSubType")]
         public string EventSubType{ get; set; }
 
         /// <summary>
         /// 事件广播类型
         /// </summary>
-        [JsonProperty("EventBroadcastType")]
+        [Newtonsoft.Json.JsonProperty("EventBroadcastType")]
         [System.Obsolete]
         public string EventBroadcastType{ get; set; }
 
@@ -84,74 +82,74 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - 待消费: ACTIVE
         /// - 消费中: CONSUMING
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         [System.Obsolete]
         public string Status{ get; set; }
 
         /// <summary>
         /// 事件实例最小创建时间
         /// </summary>
-        [JsonProperty("CreationTimeStart")]
+        [Newtonsoft.Json.JsonProperty("CreationTimeStart")]
         public string CreationTimeStart{ get; set; }
 
         /// <summary>
         /// 事件实例最大创建时间
         /// </summary>
-        [JsonProperty("CreationTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("CreationTimeEnd")]
         public string CreationTimeEnd{ get; set; }
 
         /// <summary>
         /// 事件实例最小触发时间
         /// </summary>
-        [JsonProperty("EventTriggeredTimeStart")]
+        [Newtonsoft.Json.JsonProperty("EventTriggeredTimeStart")]
         public string EventTriggeredTimeStart{ get; set; }
 
         /// <summary>
         /// 事件实例最大触发时间
         /// </summary>
-        [JsonProperty("EventTriggeredTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("EventTriggeredTimeEnd")]
         public string EventTriggeredTimeEnd{ get; set; }
 
         /// <summary>
         /// 事件实例最小消费时间
         /// </summary>
-        [JsonProperty("LogTimeStart")]
+        [Newtonsoft.Json.JsonProperty("LogTimeStart")]
         public string LogTimeStart{ get; set; }
 
         /// <summary>
         /// 事件实例最大消费时间
         /// </summary>
-        [JsonProperty("LogTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("LogTimeEnd")]
         public string LogTimeEnd{ get; set; }
 
         /// <summary>
         /// 事件实例数据时间
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public string Dimension{ get; set; }
 
         /// <summary>
         /// 事件实例有效时间
         /// </summary>
-        [JsonProperty("TimeToLive")]
+        [Newtonsoft.Json.JsonProperty("TimeToLive")]
         public string TimeToLive{ get; set; }
 
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("SortItem")]
+        [Newtonsoft.Json.JsonProperty("SortItem")]
         public string SortItem{ get; set; }
 
         /// <summary>
         /// 排序顺序
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
         /// 有效次数
         /// </summary>
-        [JsonProperty("ConsumeCount")]
+        [Newtonsoft.Json.JsonProperty("ConsumeCount")]
         public string ConsumeCount{ get; set; }
 
 

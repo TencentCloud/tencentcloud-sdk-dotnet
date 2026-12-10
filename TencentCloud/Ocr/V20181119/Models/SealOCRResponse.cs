@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SealOCRResponse : AbstractModel
+    public class SealOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 印章内容
         /// </summary>
-        [JsonProperty("SealBody")]
+        [Newtonsoft.Json.JsonProperty("SealBody")]
         public string SealBody{ get; set; }
 
         /// <summary>
         /// 印章坐标
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public Rect Location{ get; set; }
 
         /// <summary>
         /// 其它文本内容
         /// </summary>
-        [JsonProperty("OtherTexts")]
+        [Newtonsoft.Json.JsonProperty("OtherTexts")]
         public string[] OtherTexts{ get; set; }
 
         /// <summary>
         /// 全部印章信息
         /// </summary>
-        [JsonProperty("SealInfos")]
+        [Newtonsoft.Json.JsonProperty("SealInfos")]
         public SealInfo[] SealInfos{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 菱形印章：3
         /// 三角形印章：4
         /// </summary>
-        [JsonProperty("SealShape")]
+        [Newtonsoft.Json.JsonProperty("SealShape")]
         public string SealShape{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

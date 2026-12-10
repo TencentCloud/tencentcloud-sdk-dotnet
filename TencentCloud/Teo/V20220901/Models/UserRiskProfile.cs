@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserRiskProfile : AbstractModel
+    public class UserRiskProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>高风险请求的最低风险分数。分数大于等于该值时，判定为高风险。</p><p>取值范围：[2, 99]</p><p>默认值：50</p>
         /// </summary>
-        [JsonProperty("HighRiskMinScore")]
+        [Newtonsoft.Json.JsonProperty("HighRiskMinScore")]
         public ulong? HighRiskMinScore{ get; set; }
 
         /// <summary>
         /// <p>高风险请求的处置方式。SecurityAction 的 Name 取值支持：<li>Deny：拦截；</li><li>Monitor：观察；</li><li>Redirect：重定向；</li><li>Challenge：挑战。</li>默认值：Monitor</p>
         /// </summary>
-        [JsonProperty("HighRiskRequestAction")]
+        [Newtonsoft.Json.JsonProperty("HighRiskRequestAction")]
         public SecurityAction HighRiskRequestAction{ get; set; }
 
         /// <summary>
         /// <p>中风险请求的最低风险分数。分数大于等于该值且小于 HighRiskMinScore 时，判定为中风险；低于该值时，判定为低风险。</p><p>取值范围：[1, 98]</p><p>默认值：15</p>
         /// </summary>
-        [JsonProperty("MediumRiskMinScore")]
+        [Newtonsoft.Json.JsonProperty("MediumRiskMinScore")]
         public ulong? MediumRiskMinScore{ get; set; }
 
         /// <summary>
         /// <p>中风险请求的处置方式。SecurityAction 的 Name 取值支持：<li>Deny：拦截；</li><li>Monitor：观察；</li><li>Redirect：重定向；</li><li>Challenge：挑战。</li>默认值：Monitor</p>
         /// </summary>
-        [JsonProperty("MediumRiskRequestAction")]
+        [Newtonsoft.Json.JsonProperty("MediumRiskRequestAction")]
         public SecurityAction MediumRiskRequestAction{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextWaybill : AbstractModel
+    public class TextWaybill : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>收件人姓名</p>
         /// </summary>
-        [JsonProperty("RecName")]
+        [Newtonsoft.Json.JsonProperty("RecName")]
         public WaybillObj RecName{ get; set; }
 
         /// <summary>
         /// <p>收件人手机号</p>
         /// </summary>
-        [JsonProperty("RecNum")]
+        [Newtonsoft.Json.JsonProperty("RecNum")]
         public WaybillObj RecNum{ get; set; }
 
         /// <summary>
         /// <p>收件人地址</p>
         /// </summary>
-        [JsonProperty("RecAddr")]
+        [Newtonsoft.Json.JsonProperty("RecAddr")]
         public WaybillObj RecAddr{ get; set; }
 
         /// <summary>
         /// <p>寄件人姓名</p>
         /// </summary>
-        [JsonProperty("SenderName")]
+        [Newtonsoft.Json.JsonProperty("SenderName")]
         public WaybillObj SenderName{ get; set; }
 
         /// <summary>
         /// <p>寄件人手机号</p>
         /// </summary>
-        [JsonProperty("SenderNum")]
+        [Newtonsoft.Json.JsonProperty("SenderNum")]
         public WaybillObj SenderNum{ get; set; }
 
         /// <summary>
         /// <p>寄件人地址</p>
         /// </summary>
-        [JsonProperty("SenderAddr")]
+        [Newtonsoft.Json.JsonProperty("SenderAddr")]
         public WaybillObj SenderAddr{ get; set; }
 
         /// <summary>
         /// <p>运单号, 当同时存在 母 / 子 运单号时， 该字段为子运单号</p>
         /// </summary>
-        [JsonProperty("WaybillNum")]
+        [Newtonsoft.Json.JsonProperty("WaybillNum")]
         public WaybillObj WaybillNum{ get; set; }
 
         /// <summary>
         /// <p>母运单号， 当不存在母运单号时， 该字段为不存在</p>
         /// </summary>
-        [JsonProperty("MainWaybillNum")]
+        [Newtonsoft.Json.JsonProperty("MainWaybillNum")]
         public WaybillObj MainWaybillNum{ get; set; }
 
 

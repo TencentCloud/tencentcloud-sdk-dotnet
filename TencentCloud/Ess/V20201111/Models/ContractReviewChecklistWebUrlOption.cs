@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContractReviewChecklistWebUrlOption : AbstractModel
+    public class ContractReviewChecklistWebUrlOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 禁用新建清单功能。默认 false，设置为 true 会隐藏界面的新建按钮。
         /// </summary>
-        [JsonProperty("DisableCreateChecklist")]
+        [Newtonsoft.Json.JsonProperty("DisableCreateChecklist")]
         public bool? DisableCreateChecklist{ get; set; }
 
 

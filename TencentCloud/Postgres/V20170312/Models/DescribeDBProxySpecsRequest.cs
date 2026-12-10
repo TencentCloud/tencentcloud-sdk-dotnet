@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBProxySpecsRequest : AbstractModel
+    public class DescribeDBProxySpecsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID。传入时返回该实例的 Proxy 支持情况和可用区</p>
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
 

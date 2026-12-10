@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetHardwareInfoResponse : AbstractModel
+    public class GetHardwareInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>license授权有效期<br>0：月度授权<br>1：永久授权<br>-1：未知</p>
         /// </summary>
-        [JsonProperty("LicensePayMode")]
+        [Newtonsoft.Json.JsonProperty("LicensePayMode")]
         public long? LicensePayMode{ get; set; }
 
         /// <summary>
         /// <p>付费方 0：客户付费 1：厂商付费</p>
         /// </summary>
-        [JsonProperty("Payer")]
+        [Newtonsoft.Json.JsonProperty("Payer")]
         public long? Payer{ get; set; }
 
         /// <summary>
         /// <p>硬件序列号</p>
         /// </summary>
-        [JsonProperty("SN")]
+        [Newtonsoft.Json.JsonProperty("SN")]
         public string SN{ get; set; }
 
         /// <summary>
         /// <p>厂商名称</p>
         /// </summary>
-        [JsonProperty("Vendor")]
+        [Newtonsoft.Json.JsonProperty("Vendor")]
         public string Vendor{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

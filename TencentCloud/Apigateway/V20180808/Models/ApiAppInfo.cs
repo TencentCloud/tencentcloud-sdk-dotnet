@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiAppInfo : AbstractModel
+    public class ApiAppInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiAppName")]
+        [Newtonsoft.Json.JsonProperty("ApiAppName")]
         public string ApiAppName{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("ApiAppId")]
+        [Newtonsoft.Json.JsonProperty("ApiAppId")]
         public string ApiAppId{ get; set; }
 
         /// <summary>
@@ -42,28 +40,28 @@ namespace TencentCloud.Apigateway.V20180808.Models
         /// 注意:此字段可能返回null，表示取不到有效值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiAppSecret")]
+        [Newtonsoft.Json.JsonProperty("ApiAppSecret")]
         public string ApiAppSecret{ get; set; }
 
         /// <summary>
         /// 应用描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiAppDesc")]
+        [Newtonsoft.Json.JsonProperty("ApiAppDesc")]
         public string ApiAppDesc{ get; set; }
 
         /// <summary>
         /// 创建时间，按照 ISO8601 标准表示，并且使用 UTC 时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 修改时间，按照 ISO8601 标准表示，并且使用 UTC 时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Apigateway.V20180808.Models
         /// 注意:此字段可能返回null，表示取不到有效值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiAppKey")]
+        [Newtonsoft.Json.JsonProperty("ApiAppKey")]
         public string ApiAppKey{ get; set; }
 
 

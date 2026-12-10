@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindVirtualAccountData : AbstractModel
+    public class UnbindVirtualAccountData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>解绑失败明细（含失败原因）</p>
         /// </summary>
-        [JsonProperty("FailItems")]
+        [Newtonsoft.Json.JsonProperty("FailItems")]
         public BindVirtualAccountResultData[] FailItems{ get; set; }
 
         /// <summary>
         /// <p>解绑成功明细（含幂等场景：本就未绑定的账号也归入成功）</p>
         /// </summary>
-        [JsonProperty("SuccessItems")]
+        [Newtonsoft.Json.JsonProperty("SuccessItems")]
         public BindVirtualAccountResultData[] SuccessItems{ get; set; }
 
 

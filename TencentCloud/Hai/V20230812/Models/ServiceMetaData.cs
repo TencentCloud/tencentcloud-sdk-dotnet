@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceMetaData : AbstractModel
+    public class ServiceMetaData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务名称</p>
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>付费方式</p><p>枚举值：</p><ul><li>POSTPAID_BY_HOUR： 按量后付费</li><li>PREPAID_BY_MONTH： 包年包月</li><li>SPOT： 竞价售卖</li></ul>
         /// </summary>
-        [JsonProperty("ServiceChargeType")]
+        [Newtonsoft.Json.JsonProperty("ServiceChargeType")]
         public string ServiceChargeType{ get; set; }
 
 

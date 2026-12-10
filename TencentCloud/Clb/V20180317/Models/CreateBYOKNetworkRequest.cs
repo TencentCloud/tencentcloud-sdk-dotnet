@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBYOKNetworkRequest : AbstractModel
+    public class CreateBYOKNetworkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>子网 ID</p><p>参数格式：subnet-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>VPC 实例 ID</p><p>参数格式：vpc-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>BYOK 的自定义名字</p><p>入参限制：1～256个字符，可选</p>
         /// </summary>
-        [JsonProperty("ServiceProviderName")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviderName")]
         public string ServiceProviderName{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
 

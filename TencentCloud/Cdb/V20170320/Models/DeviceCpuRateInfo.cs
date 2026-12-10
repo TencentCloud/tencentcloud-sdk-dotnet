@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceCpuRateInfo : AbstractModel
+    public class DeviceCpuRateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cpu核编号
         /// </summary>
-        [JsonProperty("CpuCore")]
+        [Newtonsoft.Json.JsonProperty("CpuCore")]
         public long? CpuCore{ get; set; }
 
         /// <summary>
         /// Cpu使用率
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public long?[] Rate{ get; set; }
 
 

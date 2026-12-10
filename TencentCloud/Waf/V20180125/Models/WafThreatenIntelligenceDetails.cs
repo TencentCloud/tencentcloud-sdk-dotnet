@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WafThreatenIntelligenceDetails : AbstractModel
+    public class WafThreatenIntelligenceDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 封禁属性标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// 封禁模组启用状态
         /// </summary>
-        [JsonProperty("DefenseStatus")]
+        [Newtonsoft.Json.JsonProperty("DefenseStatus")]
         public long? DefenseStatus{ get; set; }
 
         /// <summary>
         /// 最后更新时间
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public string LastUpdateTime{ get; set; }
 
 

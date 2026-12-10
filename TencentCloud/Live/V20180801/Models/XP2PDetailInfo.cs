@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class XP2PDetailInfo : AbstractModel
+    public class XP2PDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CDN流量。
         /// </summary>
-        [JsonProperty("CdnBytes")]
+        [Newtonsoft.Json.JsonProperty("CdnBytes")]
         public long? CdnBytes{ get; set; }
 
         /// <summary>
         /// P2P流量。
         /// </summary>
-        [JsonProperty("P2pBytes")]
+        [Newtonsoft.Json.JsonProperty("P2pBytes")]
         public long? P2pBytes{ get; set; }
 
         /// <summary>
         /// 卡播人数。
         /// </summary>
-        [JsonProperty("StuckPeople")]
+        [Newtonsoft.Json.JsonProperty("StuckPeople")]
         public long? StuckPeople{ get; set; }
 
         /// <summary>
         /// 卡播次数。
         /// </summary>
-        [JsonProperty("StuckTimes")]
+        [Newtonsoft.Json.JsonProperty("StuckTimes")]
         public long? StuckTimes{ get; set; }
 
         /// <summary>
         /// 在线人数。
         /// </summary>
-        [JsonProperty("OnlinePeople")]
+        [Newtonsoft.Json.JsonProperty("OnlinePeople")]
         public long? OnlinePeople{ get; set; }
 
         /// <summary>
         /// 起播请求次数
         /// </summary>
-        [JsonProperty("Request")]
+        [Newtonsoft.Json.JsonProperty("Request")]
         public long? Request{ get; set; }
 
         /// <summary>
         /// 起播成功次数
         /// </summary>
-        [JsonProperty("RequestSuccess")]
+        [Newtonsoft.Json.JsonProperty("RequestSuccess")]
         public long? RequestSuccess{ get; set; }
 
         /// <summary>
         /// 时间，一分钟粒度，utc格式：yyyy-mm-ddTHH:MM:SSZ，参考https://cloud.tencent.com/document/product/266/11732#I。。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 类型，分live和vod两种。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 流ID。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// AppId。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
 

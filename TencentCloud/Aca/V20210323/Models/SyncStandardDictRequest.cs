@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncStandardDictRequest : AbstractModel
+    public class SyncStandardDictRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求头
         /// </summary>
-        [JsonProperty("Header")]
+        [Newtonsoft.Json.JsonProperty("Header")]
         public CommonHeader Header{ get; set; }
 
         /// <summary>
         /// 字典数据
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public SyncDictData Data{ get; set; }
 
 

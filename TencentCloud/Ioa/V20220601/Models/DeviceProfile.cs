@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceProfile : AbstractModel
+    public class DeviceProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>值</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>属性ID(只支持32位)</p>
         /// </summary>
-        [JsonProperty("FieldId")]
+        [Newtonsoft.Json.JsonProperty("FieldId")]
         public long? FieldId{ get; set; }
 
         /// <summary>
         /// <p>设备唯一标识码</p>
         /// </summary>
-        [JsonProperty("Mid")]
+        [Newtonsoft.Json.JsonProperty("Mid")]
         public string Mid{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>类型(只支持32位)</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>可选数据</p>
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public string Options{ get; set; }
 
         /// <summary>
         /// <p>必填数据</p>
         /// </summary>
-        [JsonProperty("IsMust")]
+        [Newtonsoft.Json.JsonProperty("IsMust")]
         public string IsMust{ get; set; }
 
         /// <summary>
         /// <p>必填数据</p>
         /// </summary>
-        [JsonProperty("IsCustom")]
+        [Newtonsoft.Json.JsonProperty("IsCustom")]
         public string IsCustom{ get; set; }
 
 

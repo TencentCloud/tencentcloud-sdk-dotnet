@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteOfflineTaskRequest : AbstractModel
+    public class DeleteOfflineTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作者name
         /// </summary>
-        [JsonProperty("OperatorName")]
+        [Newtonsoft.Json.JsonProperty("OperatorName")]
         public string OperatorName{ get; set; }
 
         /// <summary>
         /// 项目/工作空间id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 虚拟任务标记(跟之前调度接口保持一致默认false)
         /// </summary>
-        [JsonProperty("VirtualFlag")]
+        [Newtonsoft.Json.JsonProperty("VirtualFlag")]
         public bool? VirtualFlag{ get; set; }
 
 

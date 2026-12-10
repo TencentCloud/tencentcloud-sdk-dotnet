@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySnapBackupCrossRegionConfigRequest : AbstractModel
+    public class ModifySnapBackupCrossRegionConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>是否开启跨地域快照备份ON/OFF</p>
         /// </summary>
-        [JsonProperty("CrossRegionsEnable")]
+        [Newtonsoft.Json.JsonProperty("CrossRegionsEnable")]
         public string CrossRegionsEnable{ get; set; }
 
         /// <summary>
         /// <p>快照备份所跨地域</p>
         /// </summary>
-        [JsonProperty("CrossRegions")]
+        [Newtonsoft.Json.JsonProperty("CrossRegions")]
         public string[] CrossRegions{ get; set; }
 
         /// <summary>
         /// <p>跨地域备份保留时间</p><p>单位：天</p>
         /// </summary>
-        [JsonProperty("CrossRegionSaveDays")]
+        [Newtonsoft.Json.JsonProperty("CrossRegionSaveDays")]
         public long? CrossRegionSaveDays{ get; set; }
 
 

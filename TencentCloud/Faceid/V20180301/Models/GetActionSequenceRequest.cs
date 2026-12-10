@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetActionSequenceRequest : AbstractModel
+    public class GetActionSequenceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 默认不需要使用。
+        /// <p>默认不需要使用。</p>
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
 

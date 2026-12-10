@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SongExt : AbstractModel
+    public class SongExt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌曲id
         /// </summary>
-        [JsonProperty("SongId")]
+        [Newtonsoft.Json.JsonProperty("SongId")]
         public long? SongId{ get; set; }
 
         /// <summary>
         /// 歌曲mid
         /// </summary>
-        [JsonProperty("SongMid")]
+        [Newtonsoft.Json.JsonProperty("SongMid")]
         public string SongMid{ get; set; }
 
         /// <summary>
         /// 歌曲是否为vip。1：vip歌曲； 0：普通歌曲。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public long? Vip{ get; set; }
 
 

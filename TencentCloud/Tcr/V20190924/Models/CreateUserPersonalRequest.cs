@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserPersonalRequest : AbstractModel
+    public class CreateUserPersonalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户密码，密码必须为8到16位
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PassportRecognizeInfos : AbstractModel
+    public class PassportRecognizeInfos : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>证件类型（护照信息页识别结果）</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>发行国家（护照信息页识别结果）</p>
         /// </summary>
-        [JsonProperty("IssuingCountry")]
+        [Newtonsoft.Json.JsonProperty("IssuingCountry")]
         public string IssuingCountry{ get; set; }
 
         /// <summary>
         /// <p>护照号码（护照信息页识别结果）</p>
         /// </summary>
-        [JsonProperty("PassportID")]
+        [Newtonsoft.Json.JsonProperty("PassportID")]
         public string PassportID{ get; set; }
 
         /// <summary>
         /// <p>姓（护照信息页识别结果）</p>
         /// </summary>
-        [JsonProperty("Surname")]
+        [Newtonsoft.Json.JsonProperty("Surname")]
         public string Surname{ get; set; }
 
         /// <summary>
         /// <p>名（护照信息页识别结果）</p>
         /// </summary>
-        [JsonProperty("GivenName")]
+        [Newtonsoft.Json.JsonProperty("GivenName")]
         public string GivenName{ get; set; }
 
         /// <summary>
         /// <p>姓名（护照信息页识别结果）</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>国籍信息（护照信息页识别结果）</p>
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// <p>出生日期（护照信息页识别结果）</p>
         /// </summary>
-        [JsonProperty("DateOfBirth")]
+        [Newtonsoft.Json.JsonProperty("DateOfBirth")]
         public string DateOfBirth{ get; set; }
 
         /// <summary>
         /// <p>性别（护照信息页识别结果）</p>
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// <p>发行日期（护照信息页识别结果）</p>
         /// </summary>
-        [JsonProperty("DateOfIssuance")]
+        [Newtonsoft.Json.JsonProperty("DateOfIssuance")]
         public string DateOfIssuance{ get; set; }
 
         /// <summary>
         /// <p>截止日期（护照信息页识别结果）</p>
         /// </summary>
-        [JsonProperty("DateOfExpiration")]
+        [Newtonsoft.Json.JsonProperty("DateOfExpiration")]
         public string DateOfExpiration{ get; set; }
 
         /// <summary>
         /// <p>持证人签名（护照信息页识别结果）</p><p>仅中国大陆护照支持返回此字段，港澳台及境外护照不支持</p>
         /// </summary>
-        [JsonProperty("Signature")]
+        [Newtonsoft.Json.JsonProperty("Signature")]
         public string Signature{ get; set; }
 
         /// <summary>
         /// <p>签发地点（护照信息页识别结果）</p><p>仅中国大陆护照支持返回此字段，港澳台及境外护照不支持</p>
         /// </summary>
-        [JsonProperty("IssuePlace")]
+        [Newtonsoft.Json.JsonProperty("IssuePlace")]
         public string IssuePlace{ get; set; }
 
         /// <summary>
         /// <p>签发机关（护照信息页识别结果）</p><p>仅中国大陆护照支持返回此字段，港澳台及境外护照不支持</p>
         /// </summary>
-        [JsonProperty("IssuingAuthority")]
+        [Newtonsoft.Json.JsonProperty("IssuingAuthority")]
         public string IssuingAuthority{ get; set; }
 
         /// <summary>
         /// <p>出生地（护照信息页识别结果）</p>
         /// </summary>
-        [JsonProperty("BirthPlace")]
+        [Newtonsoft.Json.JsonProperty("BirthPlace")]
         public string BirthPlace{ get; set; }
 
 

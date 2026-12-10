@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskGroup : AbstractModel
+    public class TaskGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务动作ID
         /// </summary>
-        [JsonProperty("TaskGroupId")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupId")]
         public long? TaskGroupId{ get; set; }
 
         /// <summary>
         /// 分组标题
         /// </summary>
-        [JsonProperty("TaskGroupTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupTitle")]
         public string TaskGroupTitle{ get; set; }
 
         /// <summary>
         /// 分组描述
         /// </summary>
-        [JsonProperty("TaskGroupDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupDescription")]
         public string TaskGroupDescription{ get; set; }
 
         /// <summary>
         /// 任务分组顺序
         /// </summary>
-        [JsonProperty("TaskGroupOrder")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupOrder")]
         public long? TaskGroupOrder{ get; set; }
 
         /// <summary>
         /// 对象类型ID
         /// </summary>
-        [JsonProperty("ObjectTypeId")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeId")]
         public long? ObjectTypeId{ get; set; }
 
         /// <summary>
         /// 任务分组创建时间
         /// </summary>
-        [JsonProperty("TaskGroupCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupCreateTime")]
         public string TaskGroupCreateTime{ get; set; }
 
         /// <summary>
         /// 任务分组更新时间
         /// </summary>
-        [JsonProperty("TaskGroupUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupUpdateTime")]
         public string TaskGroupUpdateTime{ get; set; }
 
         /// <summary>
         /// 动作分组动作列表
         /// </summary>
-        [JsonProperty("TaskGroupActions")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActions")]
         public TaskGroupAction[] TaskGroupActions{ get; set; }
 
         /// <summary>
         /// 实例列表
         /// </summary>
-        [JsonProperty("TaskGroupInstanceList")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstanceList")]
         public string[] TaskGroupInstanceList{ get; set; }
 
         /// <summary>
         /// 执行模式。1 --- 顺序执行，2 --- 阶段执行
         /// </summary>
-        [JsonProperty("TaskGroupMode")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupMode")]
         public long? TaskGroupMode{ get; set; }
 
         /// <summary>
         /// 不参演的实例列表
         /// </summary>
-        [JsonProperty("TaskGroupDiscardInstanceList")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupDiscardInstanceList")]
         public string[] TaskGroupDiscardInstanceList{ get; set; }
 
         /// <summary>
         /// 参演实例列表
         /// </summary>
-        [JsonProperty("TaskGroupSelectedInstanceList")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupSelectedInstanceList")]
         public string[] TaskGroupSelectedInstanceList{ get; set; }
 
         /// <summary>
         /// 机器选取规则
         /// </summary>
-        [JsonProperty("TaskGroupInstancesExecuteRule")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstancesExecuteRule")]
         public TaskGroupInstancesExecuteRules[] TaskGroupInstancesExecuteRule{ get; set; }
 
 

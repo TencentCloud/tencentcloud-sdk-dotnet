@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiffDetailItem : AbstractModel
+    public class DiffDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 属性
         /// </summary>
-        [JsonProperty("Attribute")]
+        [Newtonsoft.Json.JsonProperty("Attribute")]
         public string Attribute{ get; set; }
 
         /// <summary>
         /// 当前生效
         /// </summary>
-        [JsonProperty("InEffect")]
+        [Newtonsoft.Json.JsonProperty("InEffect")]
         public string InEffect{ get; set; }
 
         /// <summary>
         /// 待生效
         /// </summary>
-        [JsonProperty("PendingEffectiveness")]
+        [Newtonsoft.Json.JsonProperty("PendingEffectiveness")]
         public string PendingEffectiveness{ get; set; }
 
         /// <summary>
         /// 操作
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 队列
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// 配置集
         /// </summary>
-        [JsonProperty("ConfigSet")]
+        [Newtonsoft.Json.JsonProperty("ConfigSet")]
         public string ConfigSet{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("LabelName")]
+        [Newtonsoft.Json.JsonProperty("LabelName")]
         public string LabelName{ get; set; }
 
         /// <summary>
         /// 当前所在位置
         /// </summary>
-        [JsonProperty("InEffectIndex")]
+        [Newtonsoft.Json.JsonProperty("InEffectIndex")]
         public string InEffectIndex{ get; set; }
 
         /// <summary>
         /// 待生效的位置
         /// </summary>
-        [JsonProperty("PendingEffectIndex")]
+        [Newtonsoft.Json.JsonProperty("PendingEffectIndex")]
         public string PendingEffectIndex{ get; set; }
 
         /// <summary>
         /// 计划模式名称
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 放置规则
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
 

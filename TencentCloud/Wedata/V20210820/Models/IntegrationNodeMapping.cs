@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntegrationNodeMapping : AbstractModel
+    public class IntegrationNodeMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源节点id
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// 目标节点id
         /// </summary>
-        [JsonProperty("SinkId")]
+        [Newtonsoft.Json.JsonProperty("SinkId")]
         public string SinkId{ get; set; }
 
         /// <summary>
         /// 源节点schema
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceSchema")]
+        [Newtonsoft.Json.JsonProperty("SourceSchema")]
         public IntegrationNodeSchema[] SourceSchema{ get; set; }
 
         /// <summary>
         /// 节点schema映射
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchemaMappings")]
+        [Newtonsoft.Json.JsonProperty("SchemaMappings")]
         public IntegrationNodeSchemaMapping[] SchemaMappings{ get; set; }
 
         /// <summary>
         /// 节点映射扩展信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtConfig")]
+        [Newtonsoft.Json.JsonProperty("ExtConfig")]
         public RecordField[] ExtConfig{ get; set; }
 
 

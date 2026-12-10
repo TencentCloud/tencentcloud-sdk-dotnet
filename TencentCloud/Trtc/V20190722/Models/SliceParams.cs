@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SliceParams : AbstractModel
+    public class SliceParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,46 +29,46 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 3:音视切片+视频截帧
         /// 示例值：1 
         /// </summary>
-        [JsonProperty("SliceType")]
+        [Newtonsoft.Json.JsonProperty("SliceType")]
         public ulong? SliceType{ get; set; }
 
         /// <summary>
         /// 房间内持续没有主播的状态超过MaxIdleTime的时长，自动停止录制，单位：秒。默认值为 30 秒，该值需大于等于 5秒，且小于等于 86400秒(24小时)。
         /// 示例值：30
         /// </summary>
-        [JsonProperty("MaxIdleTime")]
+        [Newtonsoft.Json.JsonProperty("MaxIdleTime")]
         public ulong? MaxIdleTime{ get; set; }
 
         /// <summary>
         /// 音频切片时长，默认15s 示例值：15
         /// 取值范围15-60s
         /// </summary>
-        [JsonProperty("SliceAudio")]
+        [Newtonsoft.Json.JsonProperty("SliceAudio")]
         public ulong? SliceAudio{ get; set; }
 
         /// <summary>
         /// 视频截帧间隔时长，默认5s， 示例值：5 取值范围5-60s
         /// </summary>
-        [JsonProperty("SliceVideo")]
+        [Newtonsoft.Json.JsonProperty("SliceVideo")]
         public ulong? SliceVideo{ get; set; }
 
         /// <summary>
         /// 指定订阅流白名单或者黑名单。
         /// </summary>
-        [JsonProperty("SubscribeStreamUserIds")]
+        [Newtonsoft.Json.JsonProperty("SubscribeStreamUserIds")]
         public SubscribeStreamUserIds SubscribeStreamUserIds{ get; set; }
 
         /// <summary>
         /// 知道图片格式类型：
         /// 0 png, 1 jpg默认0
         /// </summary>
-        [JsonProperty("SliceImageType")]
+        [Newtonsoft.Json.JsonProperty("SliceImageType")]
         public ulong? SliceImageType{ get; set; }
 
         /// <summary>
         /// 已废弃，从控制台配置回调url
         /// </summary>
-        [JsonProperty("SliceCallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("SliceCallbackUrl")]
         public string SliceCallbackUrl{ get; set; }
 
 

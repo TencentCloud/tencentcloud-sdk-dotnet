@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClearDeviceActiveCodeRequest : AbstractModel
+    public class ClearDeviceActiveCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备TID列表，0<元素数量<=100
         /// </summary>
-        [JsonProperty("Tids")]
+        [Newtonsoft.Json.JsonProperty("Tids")]
         public string[] Tids{ get; set; }
 
 

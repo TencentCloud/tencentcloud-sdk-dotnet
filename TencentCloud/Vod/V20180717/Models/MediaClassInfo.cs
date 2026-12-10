@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaClassInfo : AbstractModel
+    public class MediaClassInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分类 ID。
         /// </summary>
-        [JsonProperty("ClassId")]
+        [Newtonsoft.Json.JsonProperty("ClassId")]
         public long? ClassId{ get; set; }
 
         /// <summary>
         /// 父类 ID，一级分类的父类 ID 为 -1。
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public long? ParentId{ get; set; }
 
         /// <summary>
         /// 分类名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 分类级别，一级分类为 0，最大值为 3，即最多允许 4 级分类层次。
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 当前分类的第一级子类 ID 集合。
         /// </summary>
-        [JsonProperty("SubClassIdSet")]
+        [Newtonsoft.Json.JsonProperty("SubClassIdSet")]
         public long?[] SubClassIdSet{ get; set; }
 
         /// <summary>
         /// 分类名称（该字段已不推荐使用，建议使用新的分类名称字段 Name）。
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
 

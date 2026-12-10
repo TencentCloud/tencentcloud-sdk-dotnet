@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterMountAttr : AbstractModel
+    public class ClusterMountAttr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 挂载的文件系统Id
         /// </summary>
-        [JsonProperty("StorageFileSystemId")]
+        [Newtonsoft.Json.JsonProperty("StorageFileSystemId")]
         public string StorageFileSystemId{ get; set; }
 
         /// <summary>
         /// 客户端集群挂载点。入参是节点的自定义挂载点，出参是集群的默认挂载点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MountPoint")]
+        [Newtonsoft.Json.JsonProperty("MountPoint")]
         public string MountPoint{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRecordTemplateData : AbstractModel
+    public class UpdateRecordTemplateData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板名称， 不修改名称时，不需要带该字段
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 上云时间段，不修改名称时，不需要带该字段
         /// </summary>
-        [JsonProperty("TimeSections")]
+        [Newtonsoft.Json.JsonProperty("TimeSections")]
         public RecordTemplateTimeSections[] TimeSections{ get; set; }
 
 

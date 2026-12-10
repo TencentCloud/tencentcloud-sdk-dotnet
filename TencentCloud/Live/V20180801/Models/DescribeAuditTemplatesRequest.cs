@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuditTemplatesRequest : AbstractModel
+    public class DescribeAuditTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否过滤出文本审核，false不过滤，true过滤。</p>
         /// </summary>
-        [JsonProperty("WithTextAudit")]
+        [Newtonsoft.Json.JsonProperty("WithTextAudit")]
         public bool? WithTextAudit{ get; set; }
 
         /// <summary>
         /// <p>页码。</p>
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
         /// <summary>
         /// <p>每页数量。</p><p>取值范围：[5, 100]</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

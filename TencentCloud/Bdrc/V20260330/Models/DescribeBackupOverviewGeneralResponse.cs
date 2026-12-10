@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupOverviewGeneralResponse : AbstractModel
+    public class DescribeBackupOverviewGeneralResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>整机备份（CVM 备份组）概览数据</p>
         /// </summary>
-        [JsonProperty("InstanceBackupOverview")]
+        [Newtonsoft.Json.JsonProperty("InstanceBackupOverview")]
         public InstanceBackupOverview InstanceBackupOverview{ get; set; }
 
         /// <summary>
         /// <p>CVM文件备份概览数据</p>
         /// </summary>
-        [JsonProperty("FileBackupOverview")]
+        [Newtonsoft.Json.JsonProperty("FileBackupOverview")]
         public FileBackupOverview FileBackupOverview{ get; set; }
 
         /// <summary>
         /// <p>备份策略概览</p>
         /// </summary>
-        [JsonProperty("BackupPolicyOverview")]
+        [Newtonsoft.Json.JsonProperty("BackupPolicyOverview")]
         public BackupPolicyOverview BackupPolicyOverview{ get; set; }
 
         /// <summary>
         /// <p>备份库概览</p>
         /// </summary>
-        [JsonProperty("BackupVaultOverview")]
+        [Newtonsoft.Json.JsonProperty("BackupVaultOverview")]
         public BackupVaultOverview BackupVaultOverview{ get; set; }
 
         /// <summary>
         /// <p>受保护资源概览</p>
         /// </summary>
-        [JsonProperty("ProtectedResourceOverview")]
+        [Newtonsoft.Json.JsonProperty("ProtectedResourceOverview")]
         public ProtectedResourceOverview ProtectedResourceOverview{ get; set; }
 
         /// <summary>
         /// <p>CFS文件备份概览数据</p>
         /// </summary>
-        [JsonProperty("CFSAgentBackupOverview")]
+        [Newtonsoft.Json.JsonProperty("CFSAgentBackupOverview")]
         public FileBackupOverview CFSAgentBackupOverview{ get; set; }
 
         /// <summary>
         /// <p>COS备份概览数据</p>
         /// </summary>
-        [JsonProperty("COSAgentBackupOverview")]
+        [Newtonsoft.Json.JsonProperty("COSAgentBackupOverview")]
         public FileBackupOverview COSAgentBackupOverview{ get; set; }
 
         /// <summary>
         /// <p>非腾讯云虚拟机备份概览数据</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalCVMAgentBackupOverview")]
+        [Newtonsoft.Json.JsonProperty("LocalCVMAgentBackupOverview")]
         public FileBackupOverview LocalCVMAgentBackupOverview{ get; set; }
 
         /// <summary>
         /// <p>非腾讯云文件存储备份概览数据</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalCFSAgentBackupOverview")]
+        [Newtonsoft.Json.JsonProperty("LocalCFSAgentBackupOverview")]
         public FileBackupOverview LocalCFSAgentBackupOverview{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

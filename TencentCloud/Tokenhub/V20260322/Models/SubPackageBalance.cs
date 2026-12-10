@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubPackageBalance : AbstractModel
+    public class SubPackageBalance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>独占额度。单位说明如下：</p><ul><li>套餐类型为专业套餐，单位取值为积分；</li><li>套餐类型为轻享套餐，单位取值为 token。</li></ul>
         /// </summary>
-        [JsonProperty("ExclusiveQuota")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveQuota")]
         public string ExclusiveQuota{ get; set; }
 
         /// <summary>
         /// <p>独占额度已用量。单位说明如下：</p><ul><li>套餐类型为专业套餐，单位取值为积分；</li><li>套餐类型为轻享套餐，单位取值为 token。</li></ul>
         /// </summary>
-        [JsonProperty("ExclusiveUsed")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveUsed")]
         public string ExclusiveUsed{ get; set; }
 
         /// <summary>
         /// <p>独占额度剩余量。单位说明如下：</p><ul><li>套餐类型为专业套餐，单位取值为积分；</li><li>套餐类型为轻享套餐，单位取值为 token。</li></ul>
         /// </summary>
-        [JsonProperty("ExclusiveRemain")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveRemain")]
         public string ExclusiveRemain{ get; set; }
 
         /// <summary>
         /// <p>共享额度上限，-1 表示不限。单位说明如下：</p><ul><li>套餐类型为专业套餐，单位取值为积分；</li><li>套餐类型为轻享套餐，单位取值为 token。</li></ul>
         /// </summary>
-        [JsonProperty("SharedQuota")]
+        [Newtonsoft.Json.JsonProperty("SharedQuota")]
         public string SharedQuota{ get; set; }
 
         /// <summary>
         /// <p>共享额度已用量。单位说明如下：</p><ul><li>套餐类型为专业套餐，单位取值为积分；</li><li>套餐类型为轻享套餐，单位取值为 token。</li></ul>
         /// </summary>
-        [JsonProperty("SharedUsed")]
+        [Newtonsoft.Json.JsonProperty("SharedUsed")]
         public string SharedUsed{ get; set; }
 
         /// <summary>
         /// <p>共享额度剩余量。单位说明如下：</p><ul><li>套餐类型为专业套餐，单位取值为积分；</li><li>套餐类型为轻享套餐，单位取值为 token。</li></ul>
         /// </summary>
-        [JsonProperty("SharedRemain")]
+        [Newtonsoft.Json.JsonProperty("SharedRemain")]
         public string SharedRemain{ get; set; }
 
         /// <summary>
         /// <p>当前周期已用总量 exclusive_used + shared_used + overflow_used</p>
         /// </summary>
-        [JsonProperty("TotalUsed")]
+        [Newtonsoft.Json.JsonProperty("TotalUsed")]
         public string TotalUsed{ get; set; }
 
         /// <summary>
         /// <p>API Key 额度包状态。取值：0（正常）、1（耗尽）。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

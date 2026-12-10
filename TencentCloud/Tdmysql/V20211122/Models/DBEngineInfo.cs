@@ -17,75 +17,73 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DBEngineInfo : AbstractModel
+    public class DBEngineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>引擎类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>引擎版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>引擎名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>引擎描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>是否最新版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("New")]
+        [Newtonsoft.Json.JsonProperty("New")]
         public bool? New{ get; set; }
 
         /// <summary>
         /// <p>支持的兼容的模式，以,分隔</p>
         /// </summary>
-        [JsonProperty("SQLMode")]
+        [Newtonsoft.Json.JsonProperty("SQLMode")]
         public string[] SQLMode{ get; set; }
 
         /// <summary>
         /// <p>是否支持参数模板</p>
         /// </summary>
-        [JsonProperty("IsSupportParamTemplate")]
+        [Newtonsoft.Json.JsonProperty("IsSupportParamTemplate")]
         public bool? IsSupportParamTemplate{ get; set; }
 
         /// <summary>
         /// <p>是否支持Serverless模式</p>
         /// </summary>
-        [JsonProperty("IsSupportServerless")]
+        [Newtonsoft.Json.JsonProperty("IsSupportServerless")]
         public bool? IsSupportServerless{ get; set; }
 
         /// <summary>
         /// <p>是否支持透明加密</p>
         /// </summary>
-        [JsonProperty("IsSupportTDE")]
+        [Newtonsoft.Json.JsonProperty("IsSupportTDE")]
         public bool? IsSupportTDE{ get; set; }
 
         /// <summary>
         /// <p>是否支持密码复杂度</p>
         /// </summary>
-        [JsonProperty("IsSupportPasswordComplexity")]
+        [Newtonsoft.Json.JsonProperty("IsSupportPasswordComplexity")]
         public bool? IsSupportPasswordComplexity{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppTriggerTAPDWebhookConfig : AbstractModel
+    public class AppTriggerTAPDWebhookConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。</p>
         /// </summary>
-        [JsonProperty("EventList")]
+        [Newtonsoft.Json.JsonProperty("EventList")]
         public string[] EventList{ get; set; }
 
         /// <summary>
         /// <p>TAPD 项目 ID，不能为空。</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>项目名称</p>
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
 

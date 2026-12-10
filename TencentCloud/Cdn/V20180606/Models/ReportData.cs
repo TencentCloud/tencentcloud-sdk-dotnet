@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportData : AbstractModel
+    public class ReportData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID/域名ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 项目名称/域名。
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// 流量总和/带宽最大值，单位分别为bytes，bps。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
         /// <summary>
         /// 单个资源占总体百分比。
         /// </summary>
-        [JsonProperty("Percentage")]
+        [Newtonsoft.Json.JsonProperty("Percentage")]
         public float? Percentage{ get; set; }
 
         /// <summary>
         /// 计费流量总和/计费带宽最大值，单位分别为bytes，bps。
         /// </summary>
-        [JsonProperty("BillingValue")]
+        [Newtonsoft.Json.JsonProperty("BillingValue")]
         public long? BillingValue{ get; set; }
 
         /// <summary>
         /// 计费数值占总体百分比。
         /// </summary>
-        [JsonProperty("BillingPercentage")]
+        [Newtonsoft.Json.JsonProperty("BillingPercentage")]
         public float? BillingPercentage{ get; set; }
 
 

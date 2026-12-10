@@ -17,115 +17,113 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CsipRiskCenterStatistics : AbstractModel
+    public class CsipRiskCenterStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 端口风险总数
         /// </summary>
-        [JsonProperty("PortTotal")]
+        [Newtonsoft.Json.JsonProperty("PortTotal")]
         public ulong? PortTotal{ get; set; }
 
         /// <summary>
         /// 端口风险高危数量
         /// </summary>
-        [JsonProperty("PortHighLevel")]
+        [Newtonsoft.Json.JsonProperty("PortHighLevel")]
         public ulong? PortHighLevel{ get; set; }
 
         /// <summary>
         /// 	弱口令风险总数
         /// </summary>
-        [JsonProperty("WeakPasswordTotal")]
+        [Newtonsoft.Json.JsonProperty("WeakPasswordTotal")]
         public ulong? WeakPasswordTotal{ get; set; }
 
         /// <summary>
         /// 弱口令风险高危数量
         /// </summary>
-        [JsonProperty("WeakPasswordHighLevel")]
+        [Newtonsoft.Json.JsonProperty("WeakPasswordHighLevel")]
         public ulong? WeakPasswordHighLevel{ get; set; }
 
         /// <summary>
         /// 网站风险数量
         /// </summary>
-        [JsonProperty("WebsiteTotal")]
+        [Newtonsoft.Json.JsonProperty("WebsiteTotal")]
         public ulong? WebsiteTotal{ get; set; }
 
         /// <summary>
         /// 网站高危风险数量
         /// </summary>
-        [JsonProperty("WebsiteHighLevel")]
+        [Newtonsoft.Json.JsonProperty("WebsiteHighLevel")]
         public ulong? WebsiteHighLevel{ get; set; }
 
         /// <summary>
         /// 最新的扫描时间
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// 漏洞风险数
         /// </summary>
-        [JsonProperty("VULTotal")]
+        [Newtonsoft.Json.JsonProperty("VULTotal")]
         public long? VULTotal{ get; set; }
 
         /// <summary>
         /// 高危漏洞风险数
         /// </summary>
-        [JsonProperty("VULHighLevel")]
+        [Newtonsoft.Json.JsonProperty("VULHighLevel")]
         public long? VULHighLevel{ get; set; }
 
         /// <summary>
         /// 配置项风险数量
         /// </summary>
-        [JsonProperty("CFGTotal")]
+        [Newtonsoft.Json.JsonProperty("CFGTotal")]
         public long? CFGTotal{ get; set; }
 
         /// <summary>
         /// 高危配置项风险数量
         /// </summary>
-        [JsonProperty("CFGHighLevel")]
+        [Newtonsoft.Json.JsonProperty("CFGHighLevel")]
         public long? CFGHighLevel{ get; set; }
 
         /// <summary>
         /// 测绘服务风险数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServerTotal")]
+        [Newtonsoft.Json.JsonProperty("ServerTotal")]
         public long? ServerTotal{ get; set; }
 
         /// <summary>
         /// 测绘服务高危数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServerHighLevel")]
+        [Newtonsoft.Json.JsonProperty("ServerHighLevel")]
         public long? ServerHighLevel{ get; set; }
 
         /// <summary>
         /// 主机基线风险数量
         /// </summary>
-        [JsonProperty("HostBaseLineRiskTotal")]
+        [Newtonsoft.Json.JsonProperty("HostBaseLineRiskTotal")]
         public long? HostBaseLineRiskTotal{ get; set; }
 
         /// <summary>
         /// 主机基线高危风险数量
         /// </summary>
-        [JsonProperty("HostBaseLineRiskHighLevel")]
+        [Newtonsoft.Json.JsonProperty("HostBaseLineRiskHighLevel")]
         public long? HostBaseLineRiskHighLevel{ get; set; }
 
         /// <summary>
         /// 容器基线风险数量
         /// </summary>
-        [JsonProperty("PodBaseLineRiskTotal")]
+        [Newtonsoft.Json.JsonProperty("PodBaseLineRiskTotal")]
         public long? PodBaseLineRiskTotal{ get; set; }
 
         /// <summary>
         /// 容器基线高危风险数量
         /// </summary>
-        [JsonProperty("PodBaseLineRiskHighLevel")]
+        [Newtonsoft.Json.JsonProperty("PodBaseLineRiskHighLevel")]
         public long? PodBaseLineRiskHighLevel{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchPersonsResponse : AbstractModel
+    public class SearchPersonsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>识别结果。</p>
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public Result[] Results{ get; set; }
 
         /// <summary>
         /// <p>搜索的人员库中包含的人员数。若输入图片中所有人脸均不符合质量要求，则返回0。</p>
         /// </summary>
-        [JsonProperty("PersonNum")]
+        [Newtonsoft.Json.JsonProperty("PersonNum")]
         public ulong? PersonNum{ get; set; }
 
         /// <summary>
         /// <p>人脸识别所用的算法模型版本。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FaceModelVersion")]
         public string FaceModelVersion{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

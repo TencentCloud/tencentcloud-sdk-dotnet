@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyEndPointConfigInfo : AbstractModel
+    public class ProxyEndPointConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 所属VPC网络ID
         /// </summary>
-        [JsonProperty("UniqueVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqueVpcId")]
         public string UniqueVpcId{ get; set; }
 
         /// <summary>
         /// 所属子网ID
         /// </summary>
-        [JsonProperty("UniqueSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqueSubnetId")]
         public string UniqueSubnetId{ get; set; }
 
         /// <summary>
         /// 安全组id数组
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 权重模式： system-系统分配，custom-自定义
         /// </summary>
-        [JsonProperty("WeightMode")]
+        [Newtonsoft.Json.JsonProperty("WeightMode")]
         public string WeightMode{ get; set; }
 
         /// <summary>
         /// 是否自动添加只读实例，yes-是，no-不自动添加
         /// </summary>
-        [JsonProperty("AutoAddRo")]
+        [Newtonsoft.Json.JsonProperty("AutoAddRo")]
         public string AutoAddRo{ get; set; }
 
         /// <summary>
         /// 读写属性： READWRITE,READONLY
         /// </summary>
-        [JsonProperty("RwType")]
+        [Newtonsoft.Json.JsonProperty("RwType")]
         public string RwType{ get; set; }
 
         /// <summary>
         /// 权重信息
         /// </summary>
-        [JsonProperty("InstanceNameWeights")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameWeights")]
         public InstanceNameWeight[] InstanceNameWeights{ get; set; }
 
 

@@ -17,158 +17,156 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimpleMetricVO : AbstractModel
+    public class SimpleMetricVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 指标英文名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 指标标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 指标业务口径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 指标技术口径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CalculateDescription")]
+        [Newtonsoft.Json.JsonProperty("CalculateDescription")]
         public string CalculateDescription{ get; set; }
 
         /// <summary>
         /// 指标备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// 指标等级: 0-未定义 1-T1 2-T2 3-T3
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricLevel")]
+        [Newtonsoft.Json.JsonProperty("MetricLevel")]
         public long? MetricLevel{ get; set; }
 
         /// <summary>
         /// 指标类型: 0-简单指标 1-派生指标 2-转化指标 3-比例指标 4-累积指标等
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 技术负责人ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DevelopOwnerId")]
+        [Newtonsoft.Json.JsonProperty("DevelopOwnerId")]
         public string DevelopOwnerId{ get; set; }
 
         /// <summary>
         /// 技术负责人名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DevelopOwnerName")]
+        [Newtonsoft.Json.JsonProperty("DevelopOwnerName")]
         public string DevelopOwnerName{ get; set; }
 
         /// <summary>
         /// 业务负责人ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BusinessOwnerId")]
+        [Newtonsoft.Json.JsonProperty("BusinessOwnerId")]
         public string BusinessOwnerId{ get; set; }
 
         /// <summary>
         /// 业务负责人名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BusinessOwnerName")]
+        [Newtonsoft.Json.JsonProperty("BusinessOwnerName")]
         public string BusinessOwnerName{ get; set; }
 
         /// <summary>
         /// 元数据状态: 3-草稿 1-已发布 2-已下线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetadataStatus")]
+        [Newtonsoft.Json.JsonProperty("MetadataStatus")]
         public long? MetadataStatus{ get; set; }
 
         /// <summary>
         /// 指标首字母索引
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// 偏移窗口
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OffsetWindow")]
+        [Newtonsoft.Json.JsonProperty("OffsetWindow")]
         public OffsetWindowVO OffsetWindow{ get; set; }
 
         /// <summary>
         /// 指标过滤条件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
         /// <summary>
         /// 来源ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// 依赖指标SourceId列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelatedSourceIdList")]
+        [Newtonsoft.Json.JsonProperty("RelatedSourceIdList")]
         public string[] RelatedSourceIdList{ get; set; }
 
         /// <summary>
         /// <p>逻辑视图 ID（与 SourceId 二选一，SourceCategory=1 时有值）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogicalViewId")]
+        [Newtonsoft.Json.JsonProperty("LogicalViewId")]
         public string LogicalViewId{ get; set; }
 
         /// <summary>
         /// <p>来源类型：0-数据源表 1-逻辑视图</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceCategory")]
+        [Newtonsoft.Json.JsonProperty("SourceCategory")]
         public long? SourceCategory{ get; set; }
 
         /// <summary>
         /// <p>依赖的简单指标的 LogicalViewId 列表（仅衍生指标有值，与 RelatedSourceIdList 互补：衍生指标可同时依赖数据表指标和逻辑视图指标，前端需两个列表都读取才能拿到完整的依赖来源集合）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelatedLogicalViewIdList")]
+        [Newtonsoft.Json.JsonProperty("RelatedLogicalViewIdList")]
         public string[] RelatedLogicalViewIdList{ get; set; }
 
 

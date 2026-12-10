@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicIpDomainListKey : AbstractModel
+    public class PublicIpDomainListKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产值
         /// </summary>
-        [JsonProperty("Asset")]
+        [Newtonsoft.Json.JsonProperty("Asset")]
         public string Asset{ get; set; }
 
 

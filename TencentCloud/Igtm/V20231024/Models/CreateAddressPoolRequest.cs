@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAddressPoolRequest : AbstractModel
+    public class CreateAddressPoolRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地址池名称，不允许重复
         /// </summary>
-        [JsonProperty("PoolName")]
+        [Newtonsoft.Json.JsonProperty("PoolName")]
         public string PoolName{ get; set; }
 
         /// <summary>
         /// 流量策略：WEIGHT负载均衡，ALL解析所有健康地址
         /// </summary>
-        [JsonProperty("TrafficStrategy")]
+        [Newtonsoft.Json.JsonProperty("TrafficStrategy")]
         public string TrafficStrategy{ get; set; }
 
         /// <summary>
         /// 地址列表
         /// </summary>
-        [JsonProperty("AddressSet")]
+        [Newtonsoft.Json.JsonProperty("AddressSet")]
         public Address[] AddressSet{ get; set; }
 
         /// <summary>
         /// 监控器id
         /// </summary>
-        [JsonProperty("MonitorId")]
+        [Newtonsoft.Json.JsonProperty("MonitorId")]
         public ulong? MonitorId{ get; set; }
 
 

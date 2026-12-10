@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HardwareInfo : AbstractModel
+    public class HardwareInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 激活时间
         /// </summary>
-        [JsonProperty("ActiveTime")]
+        [Newtonsoft.Json.JsonProperty("ActiveTime")]
         public string ActiveTime{ get; set; }
 
         /// <summary>
         /// 最后在线时间
         /// </summary>
-        [JsonProperty("LastOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("LastOnlineTime")]
         public string LastOnlineTime{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 厂商备注
         /// </summary>
-        [JsonProperty("VendorDescription")]
+        [Newtonsoft.Json.JsonProperty("VendorDescription")]
         public string VendorDescription{ get; set; }
 
         /// <summary>
         /// license计费模式： 1，租户月付费 2，厂商月付费 3，license永久授权
         /// 注：后续将废弃此参数，新接入请使用LicensePayMode和Payer
         /// </summary>
-        [JsonProperty("LicenseChargingMode")]
+        [Newtonsoft.Json.JsonProperty("LicenseChargingMode")]
         public long? LicenseChargingMode{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 硬件序列号
         /// </summary>
-        [JsonProperty("SN")]
+        [Newtonsoft.Json.JsonProperty("SN")]
         public string SN{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 0：月度授权 
         /// 1：永久授权
         /// </summary>
-        [JsonProperty("LicensePayMode")]
+        [Newtonsoft.Json.JsonProperty("LicensePayMode")]
         public long? LicensePayMode{ get; set; }
 
         /// <summary>
@@ -92,25 +90,25 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 0：客户付费 
         /// 1：厂商付费
         /// </summary>
-        [JsonProperty("Payer")]
+        [Newtonsoft.Json.JsonProperty("Payer")]
         public long? Payer{ get; set; }
 
         /// <summary>
         /// 设备分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 设备分组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 设备无流量包处理方式，0: 按量付费，1: 截断加速	
         /// </summary>
-        [JsonProperty("FlowTrunc")]
+        [Newtonsoft.Json.JsonProperty("FlowTrunc")]
         public long? FlowTrunc{ get; set; }
 
 

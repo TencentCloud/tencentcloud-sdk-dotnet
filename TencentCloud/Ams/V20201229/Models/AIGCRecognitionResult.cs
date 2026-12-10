@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ams.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGCRecognitionResult : AbstractModel
+    public class AIGCRecognitionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>一级标签名</p>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// <p>一级标签码</p>
         /// </summary>
-        [JsonProperty("LabelCode")]
+        [Newtonsoft.Json.JsonProperty("LabelCode")]
         public string LabelCode{ get; set; }
 
         /// <summary>
         /// <p>分数</p>
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// <p>该vad片段在原始音频片段中的起始时间偏移</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public float? StartTime{ get; set; }
 
         /// <summary>
         /// <p>该vad片段在原始音频片段中的结束时间偏移</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public float? EndTime{ get; set; }
 
         /// <summary>
         /// <p>建议值</p>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// <p>二级标签名</p>
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
         /// <summary>
         /// <p>二级标签码</p>
         /// </summary>
-        [JsonProperty("SubLabelCode")]
+        [Newtonsoft.Json.JsonProperty("SubLabelCode")]
         public string SubLabelCode{ get; set; }
 
         /// <summary>
         /// <p>三级标签名</p>
         /// </summary>
-        [JsonProperty("SubTag")]
+        [Newtonsoft.Json.JsonProperty("SubTag")]
         public string SubTag{ get; set; }
 
         /// <summary>
         /// <p>三级标签码</p>
         /// </summary>
-        [JsonProperty("SubTagCode")]
+        [Newtonsoft.Json.JsonProperty("SubTagCode")]
         public string SubTagCode{ get; set; }
 
 

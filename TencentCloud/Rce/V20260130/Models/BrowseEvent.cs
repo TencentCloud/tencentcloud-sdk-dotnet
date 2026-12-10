@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BrowseEvent : AbstractModel
+    public class BrowseEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前浏览网页的类型，例如主页、搜索页等</p>
         /// </summary>
-        [JsonProperty("PageType")]
+        [Newtonsoft.Json.JsonProperty("PageType")]
         public string PageType{ get; set; }
 
         /// <summary>
         /// <p>当前浏览的网页URL</p>
         /// </summary>
-        [JsonProperty("PageUrl")]
+        [Newtonsoft.Json.JsonProperty("PageUrl")]
         public string PageUrl{ get; set; }
 
         /// <summary>
         /// <p>浏览耗时</p><p>单位：毫秒</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// <p>网页内容类型，例如广告、视频、文章等</p>
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// <p>网页内容ID</p>
         /// </summary>
-        [JsonProperty("ContentId")]
+        [Newtonsoft.Json.JsonProperty("ContentId")]
         public string ContentId{ get; set; }
 
         /// <summary>
         /// <p>上一个网页的类型，例如主页、搜索页等</p>
         /// </summary>
-        [JsonProperty("ReferPageType")]
+        [Newtonsoft.Json.JsonProperty("ReferPageType")]
         public string ReferPageType{ get; set; }
 
         /// <summary>
         /// <p>上一个网页URL</p>
         /// </summary>
-        [JsonProperty("ReferPageUrl")]
+        [Newtonsoft.Json.JsonProperty("ReferPageUrl")]
         public string ReferPageUrl{ get; set; }
 
         /// <summary>
         /// <p>游客账号ID</p>
         /// </summary>
-        [JsonProperty("GuestId")]
+        [Newtonsoft.Json.JsonProperty("GuestId")]
         public string GuestId{ get; set; }
 
         /// <summary>
         /// <p>与RCE约定的定制化信息，为K:V 格式的对象数组，示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

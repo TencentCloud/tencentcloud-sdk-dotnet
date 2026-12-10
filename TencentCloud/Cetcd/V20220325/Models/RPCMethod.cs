@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RPCMethod : AbstractModel
+    public class RPCMethod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 方法名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

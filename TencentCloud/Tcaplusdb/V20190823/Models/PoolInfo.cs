@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PoolInfo : AbstractModel
+    public class PoolInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一id
         /// </summary>
-        [JsonProperty("PoolUid")]
+        [Newtonsoft.Json.JsonProperty("PoolUid")]
         public long? PoolUid{ get; set; }
 
         /// <summary>
         /// 是否支持ipv6
         /// </summary>
-        [JsonProperty("Ipv6Enable")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Enable")]
         public long? Ipv6Enable{ get; set; }
 
         /// <summary>
         /// 剩余可用app
         /// </summary>
-        [JsonProperty("AvailableAppCount")]
+        [Newtonsoft.Json.JsonProperty("AvailableAppCount")]
         public long? AvailableAppCount{ get; set; }
 
         /// <summary>
         /// svr机器列表
         /// </summary>
-        [JsonProperty("ServerList")]
+        [Newtonsoft.Json.JsonProperty("ServerList")]
         public ServerMachineInfo[] ServerList{ get; set; }
 
         /// <summary>
         /// proxy机器列表
         /// </summary>
-        [JsonProperty("ProxyList")]
+        [Newtonsoft.Json.JsonProperty("ProxyList")]
         public ProxyMachineInfo[] ProxyList{ get; set; }
 
 

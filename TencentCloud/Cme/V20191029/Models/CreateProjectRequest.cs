@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProjectRequest : AbstractModel
+    public class CreateProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台 Id，指定访问的平台。平台概念，请参见文档 [平台](https://cloud.tencent.com/document/product/1156/43767)。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 项目名称，不可超过30个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 
         /// 注：目前所有项目只能设置归属个人，暂不支持团队项目。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public Entity Owner{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>RECORD_REPLAY：录制回放。</li>
         /// <li>MEDIA_CAST：媒体转推。</li>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
@@ -64,63 +62,63 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 
         /// 注：不填则为默认模式。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 画布宽高比。
         /// 该字段已经废弃，请使用具体项目输入中的 AspectRatio 字段。
         /// </summary>
-        [JsonProperty("AspectRatio")]
+        [Newtonsoft.Json.JsonProperty("AspectRatio")]
         [System.Obsolete]
         public string AspectRatio{ get; set; }
 
         /// <summary>
         /// 项目描述信息。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 导播台项目输入信息，仅当项目类型为 SWITCHER 时必填。
         /// </summary>
-        [JsonProperty("SwitcherProjectInput")]
+        [Newtonsoft.Json.JsonProperty("SwitcherProjectInput")]
         public SwitcherProjectInput SwitcherProjectInput{ get; set; }
 
         /// <summary>
         /// 直播剪辑项目输入信息，暂未开放，请勿使用。
         /// </summary>
-        [JsonProperty("LiveStreamClipProjectInput")]
+        [Newtonsoft.Json.JsonProperty("LiveStreamClipProjectInput")]
         public LiveStreamClipProjectInput LiveStreamClipProjectInput{ get; set; }
 
         /// <summary>
         /// 视频编辑项目输入信息，仅当项目类型为 VIDEO_EDIT 时必填。
         /// </summary>
-        [JsonProperty("VideoEditProjectInput")]
+        [Newtonsoft.Json.JsonProperty("VideoEditProjectInput")]
         public VideoEditProjectInput VideoEditProjectInput{ get; set; }
 
         /// <summary>
         /// 视频拆条项目输入信息，仅当项目类型为 VIDEO_SEGMENTATION  时必填。
         /// </summary>
-        [JsonProperty("VideoSegmentationProjectInput")]
+        [Newtonsoft.Json.JsonProperty("VideoSegmentationProjectInput")]
         public VideoSegmentationProjectInput VideoSegmentationProjectInput{ get; set; }
 
         /// <summary>
         /// 云转推项目输入信息，仅当项目类型为 STREAM_CONNECT 时必填。
         /// </summary>
-        [JsonProperty("StreamConnectProjectInput")]
+        [Newtonsoft.Json.JsonProperty("StreamConnectProjectInput")]
         public StreamConnectProjectInput StreamConnectProjectInput{ get; set; }
 
         /// <summary>
         /// 录制回放项目输入信息，仅当项目类型为 RECORD_REPLAY 时必填。
         /// </summary>
-        [JsonProperty("RecordReplayProjectInput")]
+        [Newtonsoft.Json.JsonProperty("RecordReplayProjectInput")]
         public RecordReplayProjectInput RecordReplayProjectInput{ get; set; }
 
         /// <summary>
         /// 媒体转推项目输入信息，仅当项目类型为 MEDIA_CAST 时必填。
         /// </summary>
-        [JsonProperty("MediaCastProjectInput")]
+        [Newtonsoft.Json.JsonProperty("MediaCastProjectInput")]
         public MediaCastProjectInput MediaCastProjectInput{ get; set; }
 
 

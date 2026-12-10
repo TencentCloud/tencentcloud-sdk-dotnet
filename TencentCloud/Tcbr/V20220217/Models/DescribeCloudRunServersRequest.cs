@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudRunServersRequest : AbstractModel
+    public class DescribeCloudRunServersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境Id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
@@ -35,31 +33,31 @@ namespace TencentCloud.Tcbr.V20220217.Models
         /// 不传或传0时 取默认9
         /// 大于30时取30
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 不传或传0时 会默认为1
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
         /// <summary>
         /// 服务名
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
         /// 服务类型：function | container
         /// </summary>
-        [JsonProperty("ServerType")]
+        [Newtonsoft.Json.JsonProperty("ServerType")]
         public string ServerType{ get; set; }
 
         /// <summary>
         /// vpcId
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

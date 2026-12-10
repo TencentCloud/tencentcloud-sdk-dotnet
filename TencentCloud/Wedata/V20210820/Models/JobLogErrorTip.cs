@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobLogErrorTip : AbstractModel
+    public class JobLogErrorTip : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行日志错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 对应sql的行下标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LineNum")]
+        [Newtonsoft.Json.JsonProperty("LineNum")]
         public ulong? LineNum{ get; set; }
 
         /// <summary>
         /// 对应sql的列下标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColumnNum")]
+        [Newtonsoft.Json.JsonProperty("ColumnNum")]
         public ulong? ColumnNum{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTemplateListStatus : AbstractModel
+    public class DescribeTemplateListStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板Id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public ulong? TemplateId{ get; set; }
 
         /// <summary>
@@ -35,31 +33,31 @@ namespace TencentCloud.Sms.V20190711.Models
         /// 0：表示国内短信。
         /// 1：表示国际/港澳台短信。
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
         /// <summary>
         /// 申请模板状态，其中0表示审核通过且已生效，1表示审核中，2表示审核通过待生效，-1表示审核未通过或审核失败。
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// 审核回复，审核人员审核后给出的回复，通常是审核未通过的原因。
         /// </summary>
-        [JsonProperty("ReviewReply")]
+        [Newtonsoft.Json.JsonProperty("ReviewReply")]
         public string ReviewReply{ get; set; }
 
         /// <summary>
         /// 模板名称。
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 提交审核时间，UNIX 时间戳（单位：秒）。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExceptUserRuleScope : AbstractModel
+    public class ExceptUserRuleScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>complete：完全跳过模式；</li>
         /// <li>partial：部分跳过模式。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -40,19 +38,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>cc：cc攻击防护；</li>
         /// <li>bot：Bot防护。</li>
         /// </summary>
-        [JsonProperty("Modules")]
+        [Newtonsoft.Json.JsonProperty("Modules")]
         public string[] Modules{ get; set; }
 
         /// <summary>
         /// 跳过部分规则ID的例外规则详情。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("PartialModules")]
+        [Newtonsoft.Json.JsonProperty("PartialModules")]
         public PartialModule[] PartialModules{ get; set; }
 
         /// <summary>
         /// 跳过具体字段不去扫描的例外规则详情。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("SkipConditions")]
+        [Newtonsoft.Json.JsonProperty("SkipConditions")]
         public SkipCondition[] SkipConditions{ get; set; }
 
 

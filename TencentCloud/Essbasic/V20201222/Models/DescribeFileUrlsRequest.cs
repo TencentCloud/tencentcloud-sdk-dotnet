@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFileUrlsRequest : AbstractModel
+    public class DescribeFileUrlsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 业务编号数组，如模板编号、文档编号、印章编号、流程编号、目录编号
         /// </summary>
-        [JsonProperty("BusinessIds")]
+        [Newtonsoft.Json.JsonProperty("BusinessIds")]
         public string[] BusinessIds{ get; set; }
 
         /// <summary>
@@ -43,31 +41,31 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 3. FLOW - 流程
         /// 4.CATALOG - 目录
         /// </summary>
-        [JsonProperty("BusinessType")]
+        [Newtonsoft.Json.JsonProperty("BusinessType")]
         public string BusinessType{ get; set; }
 
         /// <summary>
         /// 下载后的文件命名，只有FileType为“ZIP”时生效
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 单个业务ID多个资源情况下，指定资源起始偏移量
         /// </summary>
-        [JsonProperty("ResourceOffset")]
+        [Newtonsoft.Json.JsonProperty("ResourceOffset")]
         public long? ResourceOffset{ get; set; }
 
         /// <summary>
         /// 单个业务ID多个资源情况下，指定资源数量
         /// </summary>
-        [JsonProperty("ResourceLimit")]
+        [Newtonsoft.Json.JsonProperty("ResourceLimit")]
         public long? ResourceLimit{ get; set; }
 
         /// <summary>
         /// 文件类型，支持"JPG", "PDF","ZIP"等，默认为上传的文件类型
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
 

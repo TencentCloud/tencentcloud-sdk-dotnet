@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserCmdTaskInfo : AbstractModel
+    public class UserCmdTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动编号，可忽略
         /// </summary>
-        [JsonProperty("AutoId")]
+        [Newtonsoft.Json.JsonProperty("AutoId")]
         public ulong? AutoId{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务开始时间
         /// </summary>
-        [JsonProperty("RunBeginTime")]
+        [Newtonsoft.Json.JsonProperty("RunBeginTime")]
         public string RunBeginTime{ get; set; }
 
         /// <summary>
         /// 任务结束时间
         /// </summary>
-        [JsonProperty("RunEndTime")]
+        [Newtonsoft.Json.JsonProperty("RunEndTime")]
         public string RunEndTime{ get; set; }
 
         /// <summary>
         /// 任务状态ID，取值为 -1：进行中；0：成功；>0：失败错误码
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 设备别名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 私有网络名
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 私有网络整型ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络Cidr
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// 子网名
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 子网Cidr
         /// </summary>
-        [JsonProperty("SubnetCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("SubnetCidrBlock")]
         public string SubnetCidrBlock{ get; set; }
 
         /// <summary>
         /// 内网IP
         /// </summary>
-        [JsonProperty("LanIp")]
+        [Newtonsoft.Json.JsonProperty("LanIp")]
         public string LanIp{ get; set; }
 
         /// <summary>
         /// 脚本内容，base64编码后的值
         /// </summary>
-        [JsonProperty("CmdContent")]
+        [Newtonsoft.Json.JsonProperty("CmdContent")]
         public string CmdContent{ get; set; }
 
         /// <summary>
         /// 脚本参数，base64编码后的值
         /// </summary>
-        [JsonProperty("CmdParam")]
+        [Newtonsoft.Json.JsonProperty("CmdParam")]
         public string CmdParam{ get; set; }
 
         /// <summary>
         /// 脚本执行结果，base64编码后的值
         /// </summary>
-        [JsonProperty("CmdResult")]
+        [Newtonsoft.Json.JsonProperty("CmdResult")]
         public string CmdResult{ get; set; }
 
         /// <summary>
         /// 用户AppId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 用户执行脚本结束退出的返回值，没有返回值为-1
         /// </summary>
-        [JsonProperty("LastShellExit")]
+        [Newtonsoft.Json.JsonProperty("LastShellExit")]
         public long? LastShellExit{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Price : AbstractModel
+    public class Price : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间价格
         /// </summary>
-        [JsonProperty("SpacePrice")]
+        [Newtonsoft.Json.JsonProperty("SpacePrice")]
         public ItemPrice SpacePrice{ get; set; }
 
         /// <summary>
         /// 网络价格
         /// </summary>
-        [JsonProperty("BandwidthPrice")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPrice")]
         public ItemPrice BandwidthPrice{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BucketPartitioning : AbstractModel
+    public class BucketPartitioning : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分桶字段
         /// </summary>
-        [JsonProperty("FiledNames")]
+        [Newtonsoft.Json.JsonProperty("FiledNames")]
         public string[] FiledNames{ get; set; }
 
         /// <summary>
         /// 分桶数
         /// </summary>
-        [JsonProperty("NumBuckets")]
+        [Newtonsoft.Json.JsonProperty("NumBuckets")]
         public string NumBuckets{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOpenPolicyListRequest : AbstractModel
+    public class ModifyOpenPolicyListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，请从容器服务集群控制台获取（https://console.cloud.tencent.com/tke2/cluster）。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 修改的策略列表，目前仅支持修改EnforcementAction字段
         /// </summary>
-        [JsonProperty("OpenPolicyInfoList")]
+        [Newtonsoft.Json.JsonProperty("OpenPolicyInfoList")]
         public OpenPolicySwitch[] OpenPolicyInfoList{ get; set; }
 
         /// <summary>
         /// 策略分类 基线：baseline 优选：priority 可选：optional
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
 

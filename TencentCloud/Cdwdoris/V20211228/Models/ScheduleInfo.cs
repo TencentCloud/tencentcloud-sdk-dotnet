@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduleInfo : AbstractModel
+    public class ScheduleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生效周期
         /// </summary>
-        [JsonProperty("EffectivePeriod")]
+        [Newtonsoft.Json.JsonProperty("EffectivePeriod")]
         public string EffectivePeriod{ get; set; }
 
         /// <summary>
@@ -39,26 +37,26 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// Year-年
         /// Once-单次
         /// </summary>
-        [JsonProperty("ScheduleType")]
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
         public string ScheduleType{ get; set; }
 
         /// <summary>
         /// 执行调度的日期。调度类型为周和月时以英文逗号分隔；
         /// 调度类型为单次时，该值是个日期
         /// </summary>
-        [JsonProperty("ScheduleData")]
+        [Newtonsoft.Json.JsonProperty("ScheduleData")]
         public string ScheduleData{ get; set; }
 
         /// <summary>
         /// 执行时间：时
         /// </summary>
-        [JsonProperty("ScheduleHour")]
+        [Newtonsoft.Json.JsonProperty("ScheduleHour")]
         public long? ScheduleHour{ get; set; }
 
         /// <summary>
         /// 执行时间：分
         /// </summary>
-        [JsonProperty("ScheduleMin")]
+        [Newtonsoft.Json.JsonProperty("ScheduleMin")]
         public long? ScheduleMin{ get; set; }
 
         /// <summary>
@@ -67,13 +65,13 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// Database-按库
         /// Table-按表
         /// </summary>
-        [JsonProperty("BackupScope")]
+        [Newtonsoft.Json.JsonProperty("BackupScope")]
         public string BackupScope{ get; set; }
 
         /// <summary>
         /// 备份库：如果是按库备份，则需要该字段，库之间用英文逗号分割
         /// </summary>
-        [JsonProperty("BackupDatabase")]
+        [Newtonsoft.Json.JsonProperty("BackupDatabase")]
         public string BackupDatabase{ get; set; }
 
 

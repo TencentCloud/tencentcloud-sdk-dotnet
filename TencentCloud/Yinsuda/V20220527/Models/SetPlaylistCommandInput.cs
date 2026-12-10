@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetPlaylistCommandInput : AbstractModel
+    public class SetPlaylistCommandInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Yinsuda.V20220527.Models
         /// <li>ClearList：清空歌曲列表</li>
         /// <li>Move：移动歌曲</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -40,19 +38,19 @@ namespace TencentCloud.Yinsuda.V20220527.Models
         /// 当 Type 取 Delete 时，表示待删除歌曲的位置；
         /// 当 Type 取 Move 时，表示待调整歌曲的位置。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// 当 Type 取 Move 时，必填，表示移动歌曲的目标位置。
         /// </summary>
-        [JsonProperty("ChangedIndex")]
+        [Newtonsoft.Json.JsonProperty("ChangedIndex")]
         public long? ChangedIndex{ get; set; }
 
         /// <summary>
         /// 歌曲 ID 列表，当 Type 取 Add 时，必填。
         /// </summary>
-        [JsonProperty("MusicIds")]
+        [Newtonsoft.Json.JsonProperty("MusicIds")]
         public string[] MusicIds{ get; set; }
 
 

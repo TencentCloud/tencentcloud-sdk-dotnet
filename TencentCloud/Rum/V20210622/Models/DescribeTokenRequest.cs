@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTokenRequest : AbstractModel
+    public class DescribeTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>筛选条件</p>
         /// </summary>
-        [JsonProperty("FormListString")]
+        [Newtonsoft.Json.JsonProperty("FormListString")]
         public string FormListString{ get; set; }
 
         /// <summary>
         /// <p>仅对比模式下填写，筛选条件A</p>
         /// </summary>
-        [JsonProperty("FormListAString")]
+        [Newtonsoft.Json.JsonProperty("FormListAString")]
         public string FormListAString{ get; set; }
 
         /// <summary>
         /// <p>仅对比模式下填写，筛选条件B</p>
         /// </summary>
-        [JsonProperty("FormListBString")]
+        [Newtonsoft.Json.JsonProperty("FormListBString")]
         public string FormListBString{ get; set; }
 
         /// <summary>
         /// <p>请求头</p>
         /// </summary>
-        [JsonProperty("RequestHeader")]
+        [Newtonsoft.Json.JsonProperty("RequestHeader")]
         public string RequestHeader{ get; set; }
 
         /// <summary>
         /// <p>拓展字段</p>
         /// </summary>
-        [JsonProperty("ExtraData")]
+        [Newtonsoft.Json.JsonProperty("ExtraData")]
         public string ExtraData{ get; set; }
 
 

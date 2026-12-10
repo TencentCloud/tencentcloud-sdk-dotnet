@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmShieldCount : AbstractModel
+    public class AlarmShieldCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合检索条件的告警屏蔽总数量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 告警屏蔽未生效数量
         /// </summary>
-        [JsonProperty("InvalidCount")]
+        [Newtonsoft.Json.JsonProperty("InvalidCount")]
         public ulong? InvalidCount{ get; set; }
 
         /// <summary>
         /// 告警屏蔽生效中数量
         /// </summary>
-        [JsonProperty("ValidCount")]
+        [Newtonsoft.Json.JsonProperty("ValidCount")]
         public ulong? ValidCount{ get; set; }
 
         /// <summary>
         /// 告警屏蔽已过期数量
         /// </summary>
-        [JsonProperty("ExpireCount")]
+        [Newtonsoft.Json.JsonProperty("ExpireCount")]
         public ulong? ExpireCount{ get; set; }
 
 

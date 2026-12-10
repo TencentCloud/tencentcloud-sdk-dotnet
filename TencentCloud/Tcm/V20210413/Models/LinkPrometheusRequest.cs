@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LinkPrometheusRequest : AbstractModel
+    public class LinkPrometheusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网格ID
         /// </summary>
-        [JsonProperty("MeshID")]
+        [Newtonsoft.Json.JsonProperty("MeshID")]
         public string MeshID{ get; set; }
 
         /// <summary>
         /// 配置
         /// </summary>
-        [JsonProperty("Prometheus")]
+        [Newtonsoft.Json.JsonProperty("Prometheus")]
         public PrometheusConfig Prometheus{ get; set; }
 
 

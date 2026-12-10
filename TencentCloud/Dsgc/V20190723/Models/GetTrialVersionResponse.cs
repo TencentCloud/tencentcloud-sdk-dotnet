@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTrialVersionResponse : AbstractModel
+    public class GetTrialVersionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 体验版本名称。
         /// </summary>
-        [JsonProperty("TrialVersion")]
+        [Newtonsoft.Json.JsonProperty("TrialVersion")]
         public string TrialVersion{ get; set; }
 
         /// <summary>
         /// 版本体验结束时间戳。
         /// </summary>
-        [JsonProperty("TrialEndAt")]
+        [Newtonsoft.Json.JsonProperty("TrialEndAt")]
         public ulong? TrialEndAt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

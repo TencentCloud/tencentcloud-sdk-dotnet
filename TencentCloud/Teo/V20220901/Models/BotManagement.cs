@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotManagement : AbstractModel
+    public class BotManagement : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Bot 管理是否开启。取值有：<li>on：开启；</li><li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
         /// <summary>
         /// Bot 管理的自定义规则，组合各类爬虫和请求行为特征，精准定义 Bot 并配置定制化处置方式。
         /// </summary>
-        [JsonProperty("CustomRules")]
+        [Newtonsoft.Json.JsonProperty("CustomRules")]
         public BotManagementCustomRules CustomRules{ get; set; }
 
         /// <summary>
         /// Bot 管理的基础配置，对策略关联的所有域名生效。可以通过 CustomRules 进行精细化定制。
         /// </summary>
-        [JsonProperty("BasicBotSettings")]
+        [Newtonsoft.Json.JsonProperty("BasicBotSettings")]
         public BasicBotSettings BasicBotSettings{ get; set; }
 
         /// <summary>
         /// 客户端认证规则的定义列表。该功能内测中，如需使用，请提工单。
         /// </summary>
-        [JsonProperty("ClientAttestationRules")]
+        [Newtonsoft.Json.JsonProperty("ClientAttestationRules")]
         public ClientAttestationRules ClientAttestationRules{ get; set; }
 
         /// <summary>
         /// 配置浏览器伪造识别规则（原主动特征识别规则）。设置注入 JavaScript 的响应页面范围，浏览器校验选项，以及对非浏览器客户端的处置方式。
         /// </summary>
-        [JsonProperty("BrowserImpersonationDetection")]
+        [Newtonsoft.Json.JsonProperty("BrowserImpersonationDetection")]
         public BrowserImpersonationDetection BrowserImpersonationDetection{ get; set; }
 
 

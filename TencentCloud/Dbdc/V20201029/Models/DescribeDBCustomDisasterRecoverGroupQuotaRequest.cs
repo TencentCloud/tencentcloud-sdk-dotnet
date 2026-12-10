@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBCustomDisasterRecoverGroupQuotaRequest : AbstractModel
+    public class DescribeDBCustomDisasterRecoverGroupQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
 

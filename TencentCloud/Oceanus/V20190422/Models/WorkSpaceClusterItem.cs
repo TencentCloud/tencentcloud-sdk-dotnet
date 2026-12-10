@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkSpaceClusterItem : AbstractModel
+    public class WorkSpaceClusterItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群 ID
         /// </summary>
-        [JsonProperty("ClusterGroupId")]
+        [Newtonsoft.Json.JsonProperty("ClusterGroupId")]
         public long? ClusterGroupId{ get; set; }
 
         /// <summary>
         /// 集群 SerialId
         /// </summary>
-        [JsonProperty("ClusterGroupSerialId")]
+        [Newtonsoft.Json.JsonProperty("ClusterGroupSerialId")]
         public string ClusterGroupSerialId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 工作空间 SerialId
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// 工作空间名称
         /// </summary>
-        [JsonProperty("WorkSpaceName")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceName")]
         public string WorkSpaceName{ get; set; }
 
         /// <summary>
         /// 绑定状态  2 绑定 1  解除绑定
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 项目ID string类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectIdStr")]
+        [Newtonsoft.Json.JsonProperty("ProjectIdStr")]
         public string ProjectIdStr{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceNodeInfoResponse : AbstractModel
+    public class DescribeInstanceNodeInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Proxy 节点数量。
         /// </summary>
-        [JsonProperty("ProxyCount")]
+        [Newtonsoft.Json.JsonProperty("ProxyCount")]
         public long? ProxyCount{ get; set; }
 
         /// <summary>
         /// Proxy 节点信息。
         /// </summary>
-        [JsonProperty("Proxy")]
+        [Newtonsoft.Json.JsonProperty("Proxy")]
         public ProxyNodeInfo[] Proxy{ get; set; }
 
         /// <summary>
         /// Redis 节点数量。该参数仅为产品兼容性而保留，并不具有实际意义，可忽略。
         /// </summary>
-        [JsonProperty("RedisCount")]
+        [Newtonsoft.Json.JsonProperty("RedisCount")]
         public long? RedisCount{ get; set; }
 
         /// <summary>
         /// Redis 节点信息。该参数仅为产品兼容性而保留，并不具有实际意义，可忽略。
         /// </summary>
-        [JsonProperty("Redis")]
+        [Newtonsoft.Json.JsonProperty("Redis")]
         public RedisNodeInfo[] Redis{ get; set; }
 
         /// <summary>
         /// Tendis 节点数量。该参数仅为产品兼容性而保留，并不具有实际意义，可忽略。
         /// </summary>
-        [JsonProperty("TendisCount")]
+        [Newtonsoft.Json.JsonProperty("TendisCount")]
         public long? TendisCount{ get; set; }
 
         /// <summary>
         /// Tendis 节点信息。该参数仅为产品兼容性而保留，并不具有实际意义，可忽略。
         /// </summary>
-        [JsonProperty("Tendis")]
+        [Newtonsoft.Json.JsonProperty("Tendis")]
         public InstanceNodeInfo[] Tendis{ get; set; }
 
         /// <summary>
         /// KeewiDB 节点数量。
         /// </summary>
-        [JsonProperty("KeeWiDBCount")]
+        [Newtonsoft.Json.JsonProperty("KeeWiDBCount")]
         public long? KeeWiDBCount{ get; set; }
 
         /// <summary>
         /// KeewiDB 节点信息。
         /// </summary>
-        [JsonProperty("KeeWiDB")]
+        [Newtonsoft.Json.JsonProperty("KeeWiDB")]
         public InstanceNodeInfo[] KeeWiDB{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

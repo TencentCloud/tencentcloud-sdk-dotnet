@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskInstancesStatusDto : AbstractModel
+    public class DescribeTaskInstancesStatusDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 根据任务信息获取实例状态信息实例
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public ParamGetTaskInstancesStatusInfoResponseInstance[] Instances{ get; set; }
 
 

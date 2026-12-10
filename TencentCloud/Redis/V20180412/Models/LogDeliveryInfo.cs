@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogDeliveryInfo : AbstractModel
+    public class LogDeliveryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志投递开启状态，开启：true，关闭：false
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 日志集ID。
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// 日志主题ID。
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 日志集所在地域
         /// </summary>
-        [JsonProperty("LogRegion")]
+        [Newtonsoft.Json.JsonProperty("LogRegion")]
         public string LogRegion{ get; set; }
 
 

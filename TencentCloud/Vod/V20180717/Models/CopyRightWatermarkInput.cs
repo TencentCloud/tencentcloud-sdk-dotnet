@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyRightWatermarkInput : AbstractModel
+    public class CopyRightWatermarkInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版权信息，最大长度为 200 个字符。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioInfoResultItem : AbstractModel
+    public class AudioInfoResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频流的流id。
         /// </summary>
-        [JsonProperty("Stream")]
+        [Newtonsoft.Json.JsonProperty("Stream")]
         public long? Stream{ get; set; }
 
         /// <summary>
         /// 音频采样率 。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sample")]
+        [Newtonsoft.Json.JsonProperty("Sample")]
         public long? Sample{ get; set; }
 
         /// <summary>
         /// 音频声道数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public long? Channel{ get; set; }
 
         /// <summary>
         /// 编码格式，如aac, mp3等。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// 码率，单位：bps。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// 音频时长，单位：ms。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
 

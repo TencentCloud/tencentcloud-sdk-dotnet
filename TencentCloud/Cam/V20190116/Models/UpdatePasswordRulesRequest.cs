@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePasswordRulesRequest : AbstractModel
+    public class UpdatePasswordRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 密码规则
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public PassWordRule Rules{ get; set; }
 
 

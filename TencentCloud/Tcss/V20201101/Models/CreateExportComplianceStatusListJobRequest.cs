@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateExportComplianceStatusListJobRequest : AbstractModel
+    public class CreateExportComplianceStatusListJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要导出信息的资产类型
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 按照检测项导出，还是按照资产导出。true: 按照资产导出；false: 按照检测项导出。
         /// </summary>
-        [JsonProperty("ExportByAsset")]
+        [Newtonsoft.Json.JsonProperty("ExportByAsset")]
         public bool? ExportByAsset{ get; set; }
 
         /// <summary>
         /// true, 全部导出；false, 根据IdList来导出数据。
         /// </summary>
-        [JsonProperty("ExportAll")]
+        [Newtonsoft.Json.JsonProperty("ExportAll")]
         public bool? ExportAll{ get; set; }
 
         /// <summary>
         /// 要导出的资产ID列表或检测项ID列表，由ExportByAsset的取值决定。
         /// </summary>
-        [JsonProperty("IdList")]
+        [Newtonsoft.Json.JsonProperty("IdList")]
         public ulong?[] IdList{ get; set; }
 
         /// <summary>
         /// 筛选
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public RunTimeFilters[] Filters{ get; set; }
 
 

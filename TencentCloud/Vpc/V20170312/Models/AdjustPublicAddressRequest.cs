@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdjustPublicAddressRequest : AbstractModel
+    public class AdjustPublicAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标识CVM实例的唯一 ID。CVM 唯一 ID 形如：`ins-11112222`。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 标识EIP实例的唯一 ID。EIP 唯一 ID 形如：`eip-11112222`。
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
 

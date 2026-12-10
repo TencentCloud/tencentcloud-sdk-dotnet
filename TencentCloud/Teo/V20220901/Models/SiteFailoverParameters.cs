@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SiteFailoverParameters : AbstractModel
+    public class SiteFailoverParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源站故障转移条件状态码。当源站返回的响应状态码命中本字段返回时，才会按照SiteFailoverParams执行源站转移。该参数取值为 4xx、5xx 之一。
         /// </summary>
-        [JsonProperty("SiteFailoverStatusCodes")]
+        [Newtonsoft.Json.JsonProperty("SiteFailoverStatusCodes")]
         public long?[] SiteFailoverStatusCodes{ get; set; }
 
         /// <summary>
         /// 源站故障转移配置参数列表。最小长度为1，最大长度为2。
         /// </summary>
-        [JsonProperty("SiteFailoverParams")]
+        [Newtonsoft.Json.JsonProperty("SiteFailoverParams")]
         public SiteFailover[] SiteFailoverParams{ get; set; }
 
 

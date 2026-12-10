@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCallRecordRequest : AbstractModel
+    public class DescribeCallRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// 访问密钥的ID
         /// </summary>
-        [JsonProperty("AccessKeyID")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyID")]
         public ulong? AccessKeyID{ get; set; }
 
         /// <summary>
         /// 调用源IP的ID
         /// </summary>
-        [JsonProperty("SourceIPID")]
+        [Newtonsoft.Json.JsonProperty("SourceIPID")]
         public ulong? SourceIPID{ get; set; }
 
         /// <summary>
         /// 访问账号uin
         /// </summary>
-        [JsonProperty("AccUin")]
+        [Newtonsoft.Json.JsonProperty("AccUin")]
         public string AccUin{ get; set; }
 
         /// <summary>
         /// 访问密钥，注意：不支持临时密钥的情况
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// 过滤器
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
 

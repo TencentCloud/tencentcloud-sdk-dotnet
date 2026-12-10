@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddCLSTopicDomainsRequest : AbstractModel
+    public class AddCLSTopicDomainsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志集ID
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// 日志主题ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 域名区域配置
         /// </summary>
-        [JsonProperty("DomainAreaConfigs")]
+        [Newtonsoft.Json.JsonProperty("DomainAreaConfigs")]
         public DomainAreaConfig[] DomainAreaConfigs{ get; set; }
 
         /// <summary>
         /// 接入渠道，cdn或者ecdn，默认值为cdn
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// 是否继承域名标签, 默认保留上一次更改的值
         /// </summary>
-        [JsonProperty("InheritDomainTags")]
+        [Newtonsoft.Json.JsonProperty("InheritDomainTags")]
         public bool? InheritDomainTags{ get; set; }
 
 

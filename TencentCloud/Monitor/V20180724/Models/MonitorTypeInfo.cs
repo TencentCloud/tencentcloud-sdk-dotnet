@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorTypeInfo : AbstractModel
+    public class MonitorTypeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监控类型ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 监控类型
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 排列顺序
         /// </summary>
-        [JsonProperty("SortId")]
+        [Newtonsoft.Json.JsonProperty("SortId")]
         public long? SortId{ get; set; }
 
 

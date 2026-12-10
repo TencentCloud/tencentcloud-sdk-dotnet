@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitCertificateInformationRequest : AbstractModel
+    public class SubmitCertificateInformationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待提交资料的付费证书 ID。
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
@@ -35,158 +33,158 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// online：腾讯云提交的填写的参数信息生成CSR和私钥， 并由腾讯云加密存储
         /// parse：自行生成CSR和私钥， 并通过上传CSR申请证书
         /// </summary>
-        [JsonProperty("CsrType")]
+        [Newtonsoft.Json.JsonProperty("CsrType")]
         public string CsrType{ get; set; }
 
         /// <summary>
         /// 上传的 CSR 内容。
         /// 若CstType为parse， 则此字段必传。
         /// </summary>
-        [JsonProperty("CsrContent")]
+        [Newtonsoft.Json.JsonProperty("CsrContent")]
         public string CsrContent{ get; set; }
 
         /// <summary>
         /// 证书绑定的通用名称， 若是上传的CSR，则该域名需与CSR解析的通用名称一致
         /// </summary>
-        [JsonProperty("CertificateDomain")]
+        [Newtonsoft.Json.JsonProperty("CertificateDomain")]
         public string CertificateDomain{ get; set; }
 
         /// <summary>
         /// 证书绑定的其他域名， 单域名、泛域名证书无需提供。 多域名、多泛域名必填
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
         /// <summary>
         /// 私钥密码， 目前仅使用在生成jks、pfx格式证书时密码； 其他格式私钥证书未加密	
         /// </summary>
-        [JsonProperty("KeyPassword")]
+        [Newtonsoft.Json.JsonProperty("KeyPassword")]
         public string KeyPassword{ get; set; }
 
         /// <summary>
         /// 字段必传， 公司名称。
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// 字段必传， 部门名称。
         /// </summary>
-        [JsonProperty("OrganizationDivision")]
+        [Newtonsoft.Json.JsonProperty("OrganizationDivision")]
         public string OrganizationDivision{ get; set; }
 
         /// <summary>
         /// 字段必传， 公司详细地址。
         /// </summary>
-        [JsonProperty("OrganizationAddress")]
+        [Newtonsoft.Json.JsonProperty("OrganizationAddress")]
         public string OrganizationAddress{ get; set; }
 
         /// <summary>
         /// 字段必传， 国家名称，传CN即可
         /// </summary>
-        [JsonProperty("OrganizationCountry")]
+        [Newtonsoft.Json.JsonProperty("OrganizationCountry")]
         public string OrganizationCountry{ get; set; }
 
         /// <summary>
         /// 字段必传， 公司所在城市。
         /// </summary>
-        [JsonProperty("OrganizationCity")]
+        [Newtonsoft.Json.JsonProperty("OrganizationCity")]
         public string OrganizationCity{ get; set; }
 
         /// <summary>
         /// 字段必传， 公司所在省份。
         /// </summary>
-        [JsonProperty("OrganizationRegion")]
+        [Newtonsoft.Json.JsonProperty("OrganizationRegion")]
         public string OrganizationRegion{ get; set; }
 
         /// <summary>
         /// 公司邮编。
         /// </summary>
-        [JsonProperty("PostalCode")]
+        [Newtonsoft.Json.JsonProperty("PostalCode")]
         public string PostalCode{ get; set; }
 
         /// <summary>
         /// 字段必传， 公司座机区号。
         /// </summary>
-        [JsonProperty("PhoneAreaCode")]
+        [Newtonsoft.Json.JsonProperty("PhoneAreaCode")]
         public string PhoneAreaCode{ get; set; }
 
         /// <summary>
         /// 字段必传， 公司座机号码。
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// 证书验证方式。验证类型：DNS_AUTO = 自动DNS验证（仅支持在腾讯云解析且解析状态正常的域名使用该验证类型），DNS = 手动DNS验证，FILE = 文件验证。
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
         /// <summary>
         /// 字段必传，管理人名。
         /// </summary>
-        [JsonProperty("AdminFirstName")]
+        [Newtonsoft.Json.JsonProperty("AdminFirstName")]
         public string AdminFirstName{ get; set; }
 
         /// <summary>
         /// 字段必传，管理人姓。
         /// </summary>
-        [JsonProperty("AdminLastName")]
+        [Newtonsoft.Json.JsonProperty("AdminLastName")]
         public string AdminLastName{ get; set; }
 
         /// <summary>
         /// 字段必传，管理人手机号码。
         /// </summary>
-        [JsonProperty("AdminPhoneNum")]
+        [Newtonsoft.Json.JsonProperty("AdminPhoneNum")]
         public string AdminPhoneNum{ get; set; }
 
         /// <summary>
         /// 字段必传，管理人邮箱地址。
         /// </summary>
-        [JsonProperty("AdminEmail")]
+        [Newtonsoft.Json.JsonProperty("AdminEmail")]
         public string AdminEmail{ get; set; }
 
         /// <summary>
         /// 字段必传，管理人职位。
         /// </summary>
-        [JsonProperty("AdminPosition")]
+        [Newtonsoft.Json.JsonProperty("AdminPosition")]
         public string AdminPosition{ get; set; }
 
         /// <summary>
         /// 字段必传，联系人名。
         /// </summary>
-        [JsonProperty("ContactFirstName")]
+        [Newtonsoft.Json.JsonProperty("ContactFirstName")]
         public string ContactFirstName{ get; set; }
 
         /// <summary>
         /// 字段必传，联系人姓。
         /// </summary>
-        [JsonProperty("ContactLastName")]
+        [Newtonsoft.Json.JsonProperty("ContactLastName")]
         public string ContactLastName{ get; set; }
 
         /// <summary>
         /// 字段必传，联系人邮箱地址。
         /// </summary>
-        [JsonProperty("ContactEmail")]
+        [Newtonsoft.Json.JsonProperty("ContactEmail")]
         public string ContactEmail{ get; set; }
 
         /// <summary>
         /// 字段必传，联系人手机号码。
         /// </summary>
-        [JsonProperty("ContactNumber")]
+        [Newtonsoft.Json.JsonProperty("ContactNumber")]
         public string ContactNumber{ get; set; }
 
         /// <summary>
         /// 字段必传，联系人职位。
         /// </summary>
-        [JsonProperty("ContactPosition")]
+        [Newtonsoft.Json.JsonProperty("ContactPosition")]
         public string ContactPosition{ get; set; }
 
         /// <summary>
         /// 是否DV证书。默认false
         /// </summary>
-        [JsonProperty("IsDV")]
+        [Newtonsoft.Json.JsonProperty("IsDV")]
         public bool? IsDV{ get; set; }
 
 

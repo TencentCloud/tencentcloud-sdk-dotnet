@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageMaskFlags : AbstractModel
+    public class ImageMaskFlags : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否对医院信息进行脱敏
         /// </summary>
-        [JsonProperty("HospitalFlag")]
+        [Newtonsoft.Json.JsonProperty("HospitalFlag")]
         public bool? HospitalFlag{ get; set; }
 
         /// <summary>
         /// 是否对医生信息进行脱敏
         /// </summary>
-        [JsonProperty("DoctorFlag")]
+        [Newtonsoft.Json.JsonProperty("DoctorFlag")]
         public bool? DoctorFlag{ get; set; }
 
         /// <summary>
         /// 是否对患者信息进行脱敏
         /// </summary>
-        [JsonProperty("PatientFlag")]
+        [Newtonsoft.Json.JsonProperty("PatientFlag")]
         public bool? PatientFlag{ get; set; }
 
         /// <summary>
         /// 是否对二维码信息进行脱敏
         /// </summary>
-        [JsonProperty("BarFlag")]
+        [Newtonsoft.Json.JsonProperty("BarFlag")]
         public bool? BarFlag{ get; set; }
 
 

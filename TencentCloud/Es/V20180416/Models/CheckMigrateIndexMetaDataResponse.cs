@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckMigrateIndexMetaDataResponse : AbstractModel
+    public class CheckMigrateIndexMetaDataResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 不存在于目标索引时间字段相同的字段
         /// </summary>
-        [JsonProperty("MappingTimeFieldCheckFailedIndexArr")]
+        [Newtonsoft.Json.JsonProperty("MappingTimeFieldCheckFailedIndexArr")]
         public string[] MappingTimeFieldCheckFailedIndexArr{ get; set; }
 
         /// <summary>
         /// @timestamp不为date类型，与目标索引时间字段冲突
         /// </summary>
-        [JsonProperty("MappingTimeTypeCheckFailedIndexArr")]
+        [Newtonsoft.Json.JsonProperty("MappingTimeTypeCheckFailedIndexArr")]
         public string[] MappingTimeTypeCheckFailedIndexArr{ get; set; }
 
         /// <summary>
         /// 索引的创建时间不在 serverless的存储周期内
         /// </summary>
-        [JsonProperty("SettingCheckFailedIndexArr")]
+        [Newtonsoft.Json.JsonProperty("SettingCheckFailedIndexArr")]
         public string[] SettingCheckFailedIndexArr{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

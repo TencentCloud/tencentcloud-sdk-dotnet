@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLogSearchRequest : AbstractModel
+    public class DescribeLogSearchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 日志结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 服务id
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 保留字段
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 单次要返回的日志条数，单次返回的最大条数为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 根据上次返回的ConText，获取后续的内容，最多可获取10000条
         /// </summary>
-        [JsonProperty("ConText")]
+        [Newtonsoft.Json.JsonProperty("ConText")]
         public string ConText{ get; set; }
 
         /// <summary>
         /// 按时间排序 asc（升序）或者 desc（降序），默认为 desc
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// 保留字段
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Apigateway.V20180808.Models
         /// 说明：
         /// “:”表示包含，“!=”表示不等于，字段含义见输出参数的LogSet说明
         /// </summary>
-        [JsonProperty("LogQuerys")]
+        [Newtonsoft.Json.JsonProperty("LogQuerys")]
         [System.Obsolete]
         public LogQuery[] LogQuerys{ get; set; }
 

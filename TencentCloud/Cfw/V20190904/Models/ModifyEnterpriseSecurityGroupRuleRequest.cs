@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEnterpriseSecurityGroupRuleRequest : AbstractModel
+    public class ModifyEnterpriseSecurityGroupRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>修改类型，0：修改规则内容；1：修改单条规则开关状态；2：修改所有规则开关状态</p>
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public ulong? ModifyType{ get; set; }
 
         /// <summary>
         /// <p>规则的uuid，可通过查询规则列表获取</p>
         /// </summary>
-        [JsonProperty("RuleUuid")]
+        [Newtonsoft.Json.JsonProperty("RuleUuid")]
         public ulong? RuleUuid{ get; set; }
 
         /// <summary>
         /// <p>AI操作来源</p><p>枚举值：</p><ul><li>console： 控制台来源值</li><li>wechat： 微信</li></ul>。
         /// </summary>
-        [JsonProperty("CfwAiAgentOperationSource")]
+        [Newtonsoft.Json.JsonProperty("CfwAiAgentOperationSource")]
         public string CfwAiAgentOperationSource{ get; set; }
 
         /// <summary>
         /// <p>编辑后的企业安全组规则数据；修改规则状态不用填该字段</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public SecurityGroupRule Data{ get; set; }
 
         /// <summary>
         /// <p>0是关闭,1是开启</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
 

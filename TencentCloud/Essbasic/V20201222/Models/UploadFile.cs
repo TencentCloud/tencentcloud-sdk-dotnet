@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadFile : AbstractModel
+    public class UploadFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base64编码后的文件内容
         /// </summary>
-        [JsonProperty("FileBody")]
+        [Newtonsoft.Json.JsonProperty("FileBody")]
         public string FileBody{ get; set; }
 
         /// <summary>
         /// 文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
 

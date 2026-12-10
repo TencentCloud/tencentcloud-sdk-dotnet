@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamMonitorInputInfo : AbstractModel
+    public class LiveStreamMonitorInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待监播的输入流名称。256字节以内，只允许包含字母、数字、‘-’，‘_’，'.'字符。
         /// </summary>
-        [JsonProperty("InputStreamName")]
+        [Newtonsoft.Json.JsonProperty("InputStreamName")]
         public string InputStreamName{ get; set; }
 
         /// <summary>
         /// 待监播的输入流推流域名。128字节以内，只允许填处于启用状态的推流域名。
         /// </summary>
-        [JsonProperty("InputDomain")]
+        [Newtonsoft.Json.JsonProperty("InputDomain")]
         public string InputDomain{ get; set; }
 
         /// <summary>
         /// 待监播的输入流推流路径。32字节以内，只允许包含字母、数字、‘-’，‘_’，'.'字符。
         /// </summary>
-        [JsonProperty("InputApp")]
+        [Newtonsoft.Json.JsonProperty("InputApp")]
         public string InputApp{ get; set; }
 
         /// <summary>
         /// 待监播的输入流推流url。一般场景下，无需该参数。
         /// </summary>
-        [JsonProperty("InputUrl")]
+        [Newtonsoft.Json.JsonProperty("InputUrl")]
         public string InputUrl{ get; set; }
 
         /// <summary>
         /// 描述。256字节以内。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 导播台输入源索引（10000 pvw， 10001 pgm， 其余代表输入下标）
         /// </summary>
-        [JsonProperty("CasterInputIndex")]
+        [Newtonsoft.Json.JsonProperty("CasterInputIndex")]
         public ulong? CasterInputIndex{ get; set; }
 
         /// <summary>
         /// 该输入源是否正在监播
         /// </summary>
-        [JsonProperty("NeedMonitor")]
+        [Newtonsoft.Json.JsonProperty("NeedMonitor")]
         public bool? NeedMonitor{ get; set; }
 
         /// <summary>
         /// 导播台pvw pgm的cdn流id
         /// </summary>
-        [JsonProperty("CdnStreamId")]
+        [Newtonsoft.Json.JsonProperty("CdnStreamId")]
         public string CdnStreamId{ get; set; }
 
 

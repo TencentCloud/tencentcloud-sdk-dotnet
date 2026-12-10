@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIModelSecret : AbstractModel
+    public class AIModelSecret : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 密钥来源
         /// </summary>
-        [JsonProperty("SecretSource")]
+        [Newtonsoft.Json.JsonProperty("SecretSource")]
         public string SecretSource{ get; set; }
 
         /// <summary>
         /// 密钥ID, 和SecretKey一一对应
         /// </summary>
-        [JsonProperty("SecretId")]
+        [Newtonsoft.Json.JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
         /// 密钥Key, 和SecretId一一对应
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// ApiKey,SecretKey和ApiKey二选一
         /// </summary>
-        [JsonProperty("ApiKey")]
+        [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
 
 

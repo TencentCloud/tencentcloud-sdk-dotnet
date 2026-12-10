@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallDeviceActionSyncRequest : AbstractModel
+    public class CallDeviceActionSyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品Id
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 产品数据模板中行为功能的标识符，由开发者自行根据设备的应用场景定义
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public string ActionId{ get; set; }
 
         /// <summary>
         /// 输入参数
         /// </summary>
-        [JsonProperty("InputParams")]
+        [Newtonsoft.Json.JsonProperty("InputParams")]
         public string InputParams{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonIdOpsDto : AbstractModel
+    public class CommonIdOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回补录计划名称_ok
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 补录计划Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MakeId")]
+        [Newtonsoft.Json.JsonProperty("MakeId")]
         public string MakeId{ get; set; }
 
 

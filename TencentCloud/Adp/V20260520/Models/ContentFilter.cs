@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContentFilter : AbstractModel
+    public class ContentFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片最小高度（像素），小于则过滤；<=0 表示不启用
         /// </summary>
-        [JsonProperty("ImageMinHeight")]
+        [Newtonsoft.Json.JsonProperty("ImageMinHeight")]
         public long? ImageMinHeight{ get; set; }
 
         /// <summary>
         /// 图片最小宽度（像素），小于则过滤；<=0 表示不启用
         /// </summary>
-        [JsonProperty("ImageMinWidth")]
+        [Newtonsoft.Json.JsonProperty("ImageMinWidth")]
         public long? ImageMinWidth{ get; set; }
 
         /// <summary>
         /// 图片名称过滤规则（用分号 ';' 分隔的多条正则，如 'icon;notice;warning;info.*'）
         /// </summary>
-        [JsonProperty("ImageNamePatterns")]
+        [Newtonsoft.Json.JsonProperty("ImageNamePatterns")]
         public string ImageNamePatterns{ get; set; }
 
 

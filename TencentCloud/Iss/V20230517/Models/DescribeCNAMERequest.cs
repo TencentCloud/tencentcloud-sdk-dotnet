@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCNAMERequest : AbstractModel
+    public class DescribeCNAMERequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务节点 ID（从查询域名可绑定服务节点接口DescribeDomainRegion中获取）
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 域名类型，0:拉流域名 1:推流域名
         /// </summary>
-        [JsonProperty("DomainType")]
+        [Newtonsoft.Json.JsonProperty("DomainType")]
         public long? DomainType{ get; set; }
 
 

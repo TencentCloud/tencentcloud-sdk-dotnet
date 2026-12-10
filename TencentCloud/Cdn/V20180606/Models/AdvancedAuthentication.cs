@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedAuthentication : AbstractModel
+    public class AdvancedAuthentication : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,49 +28,49 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// off：关闭
         /// 开启时必须且只配置一种模式，其余模式需要设置为 null
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 时间戳防盗链高级版模式A配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeA")]
+        [Newtonsoft.Json.JsonProperty("TypeA")]
         public AdvancedAuthenticationTypeA TypeA{ get; set; }
 
         /// <summary>
         /// 时间戳防盗链高级版模式B配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeB")]
+        [Newtonsoft.Json.JsonProperty("TypeB")]
         public AdvancedAuthenticationTypeB TypeB{ get; set; }
 
         /// <summary>
         /// 时间戳防盗链高级版模式C配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeC")]
+        [Newtonsoft.Json.JsonProperty("TypeC")]
         public AdvancedAuthenticationTypeC TypeC{ get; set; }
 
         /// <summary>
         /// 时间戳防盗链高级版模式D配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeD")]
+        [Newtonsoft.Json.JsonProperty("TypeD")]
         public AdvancedAuthenticationTypeD TypeD{ get; set; }
 
         /// <summary>
         /// 时间戳防盗链高级版模式E配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeE")]
+        [Newtonsoft.Json.JsonProperty("TypeE")]
         public AdvancedAuthenticationTypeE TypeE{ get; set; }
 
         /// <summary>
         /// 时间戳防盗链高级版模式F配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeF")]
+        [Newtonsoft.Json.JsonProperty("TypeF")]
         public AdvancedAuthenticationTypeF TypeF{ get; set; }
 
 

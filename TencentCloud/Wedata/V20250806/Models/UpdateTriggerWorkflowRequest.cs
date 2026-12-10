@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTriggerWorkflowRequest : AbstractModel
+    public class UpdateTriggerWorkflowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>工作流ID</p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// <p>工作流名称</p>
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// <p>责任人ID</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("WorkflowDesc")]
+        [Newtonsoft.Json.JsonProperty("WorkflowDesc")]
         public string WorkflowDesc{ get; set; }
 
         /// <summary>
         /// <p>工作流参数列表</p>
         /// </summary>
-        [JsonProperty("WorkflowParams")]
+        [Newtonsoft.Json.JsonProperty("WorkflowParams")]
         public ParamInfo[] WorkflowParams{ get; set; }
 
         /// <summary>
         /// <p>统一调度参数</p>
         /// </summary>
-        [JsonProperty("TriggerWorkflowSchedulerConfigurations")]
+        [Newtonsoft.Json.JsonProperty("TriggerWorkflowSchedulerConfigurations")]
         public WorkflowTriggerConfig[] TriggerWorkflowSchedulerConfigurations{ get; set; }
 
         /// <summary>
         /// <p>BundleId项</p>
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// <p>Bundle信息</p>
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
         /// <summary>
         /// <p>通用参数配置</p>
         /// </summary>
-        [JsonProperty("GeneralTaskParams")]
+        [Newtonsoft.Json.JsonProperty("GeneralTaskParams")]
         public WorkflowGeneralTaskParam[] GeneralTaskParams{ get; set; }
 
         /// <summary>
         /// <p>调度运行配置</p>
         /// </summary>
-        [JsonProperty("TriggerWorkflowRunConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TriggerWorkflowRunConfiguration")]
         public WorkflowRunConfig TriggerWorkflowRunConfiguration{ get; set; }
 
         /// <summary>
         /// <p>Trigger 状态 启动ACTIVE，暂停PAUSED。配置完之后，内部的SchedulerStatus可不配置，如果配置，内容会被改值覆盖。</p><p>枚举值：</p><ul><li>ACTIVE： 启动</li><li>PAUSED： 暂停</li></ul>
         /// </summary>
-        [JsonProperty("SchedulerStatus")]
+        [Newtonsoft.Json.JsonProperty("SchedulerStatus")]
         public string SchedulerStatus{ get; set; }
 
         /// <summary>
         /// <p>触发方式：定时触发：TIME_TRIGGER、文件到达触发：FILE_ARRIVAL、表更新触发：TABLE_UPDATE。配置完之后，内部的TriggerMode状态可不配置，如果配置，内容会被该值覆盖。</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li><li>FILE_ARRIVAL： 文件到达</li><li>TABLE_UPDATE： 表更新</li></ul>
         /// </summary>
-        [JsonProperty("TriggerMode")]
+        [Newtonsoft.Json.JsonProperty("TriggerMode")]
         public string TriggerMode{ get; set; }
 
         /// <summary>
         /// <p>运行账号ID</p>
         /// </summary>
-        [JsonProperty("ExecuteUserUin")]
+        [Newtonsoft.Json.JsonProperty("ExecuteUserUin")]
         public string ExecuteUserUin{ get; set; }
 
         /// <summary>
         /// <p>工作流标签列表。不传则不修改；传空数组则清空；传值则整体覆盖。同一标签Key只能选一个Value，标签需在数据资产中已存在</p>
         /// </summary>
-        [JsonProperty("WorkflowLabels")]
+        [Newtonsoft.Json.JsonProperty("WorkflowLabels")]
         public WorkflowLabel[] WorkflowLabels{ get; set; }
 
 

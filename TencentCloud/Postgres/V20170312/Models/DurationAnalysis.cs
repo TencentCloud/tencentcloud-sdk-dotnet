@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DurationAnalysis : AbstractModel
+    public class DurationAnalysis : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 慢SQL耗时，时段
         /// </summary>
-        [JsonProperty("TimeSegment")]
+        [Newtonsoft.Json.JsonProperty("TimeSegment")]
         public string TimeSegment{ get; set; }
 
         /// <summary>
         /// 对应时段区间慢SQL 条数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

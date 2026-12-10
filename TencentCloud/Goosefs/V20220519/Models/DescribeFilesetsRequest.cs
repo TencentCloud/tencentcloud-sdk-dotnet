@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFilesetsRequest : AbstractModel
+    public class DescribeFilesetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统id
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// FsetId列表
         /// </summary>
-        [JsonProperty("FilesetIds")]
+        [Newtonsoft.Json.JsonProperty("FilesetIds")]
         public string[] FilesetIds{ get; set; }
 
         /// <summary>
         /// FsetDir列表
         /// </summary>
-        [JsonProperty("FilesetDirs")]
+        [Newtonsoft.Json.JsonProperty("FilesetDirs")]
         public string[] FilesetDirs{ get; set; }
 
 

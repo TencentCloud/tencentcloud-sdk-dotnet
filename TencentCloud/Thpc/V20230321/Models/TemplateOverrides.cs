@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateOverrides : AbstractModel
+    public class TemplateOverrides : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>候选机型族列表，最多 10 个。MULTI_CARD 模式的明确标志字段。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceFamilies")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamilies")]
         public string[] InstanceFamilies{ get; set; }
 
         /// <summary>
         /// <p>每节点 GPU 卡数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GpuCountPerNode")]
+        [Newtonsoft.Json.JsonProperty("GpuCountPerNode")]
         public long? GpuCountPerNode{ get; set; }
 
         /// <summary>
         /// <p>是否启用混合 GPU 卡数折算，默认 false。未传时保持已持久化的混卡开关。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableMixedGpuCount")]
+        [Newtonsoft.Json.JsonProperty("EnableMixedGpuCount")]
         public bool? EnableMixedGpuCount{ get; set; }
 
         /// <summary>
         /// <p>是否启用多可用区扩容。未传时保持已持久化的分区策略，局部更新不得覆盖。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableMultiZone")]
+        [Newtonsoft.Json.JsonProperty("EnableMultiZone")]
         public bool? EnableMultiZone{ get; set; }
 
         /// <summary>
         /// <p>是否开启按作业负载自动伸缩。开启后扩容数量由队列中排队作业的实际资源需求（节点数 / GPU 卡数）决定；关闭（默认）时按 DesiredCapacity 配额收敛。仅支持 Slurm 集群与同构队列，由服务端校验。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableJobLoadAutoscaling")]
+        [Newtonsoft.Json.JsonProperty("EnableJobLoadAutoscaling")]
         public bool? EnableJobLoadAutoscaling{ get; set; }
 
 

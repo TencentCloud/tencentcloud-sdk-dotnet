@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBackupVaultsRequest : AbstractModel
+    public class DeleteBackupVaultsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份库 ID 列表
         /// </summary>
-        [JsonProperty("VaultIds")]
+        [Newtonsoft.Json.JsonProperty("VaultIds")]
         public string[] VaultIds{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogContextInfo : AbstractModel
+    public class LogContextInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志来源设备
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 采集路径
         /// </summary>
-        [JsonProperty("Filename")]
+        [Newtonsoft.Json.JsonProperty("Filename")]
         public string Filename{ get; set; }
 
         /// <summary>
         /// 日志内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 日志包序号
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// 日志包内一条日志的序号
         /// </summary>
-        [JsonProperty("PkgLogId")]
+        [Newtonsoft.Json.JsonProperty("PkgLogId")]
         public long? PkgLogId{ get; set; }
 
         /// <summary>
         /// 日志时间戳
         /// </summary>
-        [JsonProperty("BTime")]
+        [Newtonsoft.Json.JsonProperty("BTime")]
         public long? BTime{ get; set; }
 
         /// <summary>
         /// 日志来源主机名称
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 原始日志(仅在日志创建索引异常时有值)
         /// </summary>
-        [JsonProperty("RawLog")]
+        [Newtonsoft.Json.JsonProperty("RawLog")]
         public string RawLog{ get; set; }
 
         /// <summary>
         /// 日志创建索引异常原因(仅在日志创建索引异常时有值)
         /// </summary>
-        [JsonProperty("IndexStatus")]
+        [Newtonsoft.Json.JsonProperty("IndexStatus")]
         public string IndexStatus{ get; set; }
 
         /// <summary>
         /// 日志内容的高亮描述信息
         /// </summary>
-        [JsonProperty("HighLights")]
+        [Newtonsoft.Json.JsonProperty("HighLights")]
         public HighLightItem[] HighLights{ get; set; }
 
 

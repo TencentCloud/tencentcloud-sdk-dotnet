@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UltimateAppItem : AbstractModel
+    public class UltimateAppItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户AppID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>是否旗舰版</p>
         /// </summary>
-        [JsonProperty("IsUltimateVersion")]
+        [Newtonsoft.Json.JsonProperty("IsUltimateVersion")]
         public bool? IsUltimateVersion{ get; set; }
 
 

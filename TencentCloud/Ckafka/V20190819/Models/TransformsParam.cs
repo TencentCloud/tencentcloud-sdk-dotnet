@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransformsParam : AbstractModel
+    public class TransformsParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 原始数据
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 处理链
         /// </summary>
-        [JsonProperty("FieldChain")]
+        [Newtonsoft.Json.JsonProperty("FieldChain")]
         public FieldParam[] FieldChain{ get; set; }
 
         /// <summary>
         /// 过滤器
         /// </summary>
-        [JsonProperty("FilterParam")]
+        [Newtonsoft.Json.JsonProperty("FilterParam")]
         public FilterMapParam[] FilterParam{ get; set; }
 
         /// <summary>
         /// 失败处理
         /// </summary>
-        [JsonProperty("FailureParam")]
+        [Newtonsoft.Json.JsonProperty("FailureParam")]
         public FailureParam FailureParam{ get; set; }
 
         /// <summary>
         /// 测试结果
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 数据来源
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// 输出格式，JSON，ROW，默认为JSON
         /// </summary>
-        [JsonProperty("OutputFormat")]
+        [Newtonsoft.Json.JsonProperty("OutputFormat")]
         public string OutputFormat{ get; set; }
 
         /// <summary>
         /// 输出格式为ROW必填
         /// </summary>
-        [JsonProperty("RowParam")]
+        [Newtonsoft.Json.JsonProperty("RowParam")]
         public RowParam RowParam{ get; set; }
 
         /// <summary>
         /// 是否保留数据源Topic元数据信息（源Topic、Partition、Offset），默认为false
         /// </summary>
-        [JsonProperty("KeepMetadata")]
+        [Newtonsoft.Json.JsonProperty("KeepMetadata")]
         public bool? KeepMetadata{ get; set; }
 
         /// <summary>
         /// 数组解析
         /// </summary>
-        [JsonProperty("BatchAnalyse")]
+        [Newtonsoft.Json.JsonProperty("BatchAnalyse")]
         public BatchAnalyseParam BatchAnalyse{ get; set; }
 
 

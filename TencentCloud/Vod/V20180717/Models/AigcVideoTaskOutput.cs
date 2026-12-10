@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcVideoTaskOutput : AbstractModel
+    public class AigcVideoTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AIGC 生视频任务的输出文件信息。</p>
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public AigcVideoTaskOutputFileInfo[] FileInfos{ get; set; }
 
         /// <summary>
         /// <p>任务类型为 Procedure 的任务 ID。若发起<a href="https://cloud.tencent.com/document/product/266/126239">创建 AIGC 生视频任务</a>时指定了任务流模板(Procedure)，当该任务流模板指定了 MediaProcessTask、AiAnalysisTask、AiRecognitionTask 中的一个或多个时发起该任务。</p>
         /// </summary>
-        [JsonProperty("ProcedureTaskIds")]
+        [Newtonsoft.Json.JsonProperty("ProcedureTaskIds")]
         public string[] ProcedureTaskIds{ get; set; }
 
         /// <summary>
         /// <p>输入视频时长。</p>
         /// </summary>
-        [JsonProperty("TotalInputVideoDuration")]
+        [Newtonsoft.Json.JsonProperty("TotalInputVideoDuration")]
         public ulong? TotalInputVideoDuration{ get; set; }
 
         /// <summary>
         /// <p>AIGC 生视频任务的用量信息。</p>
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public AigcVideoTaskUsage Usage{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateClusterOwnerRequest : AbstractModel
+    public class UpdateClusterOwnerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ClusterCaMD5列表</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5List")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5List")]
         public string[] ClusterCaMD5List{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>负责人名称</p>
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
 

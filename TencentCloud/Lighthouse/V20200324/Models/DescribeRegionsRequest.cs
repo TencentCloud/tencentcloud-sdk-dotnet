@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRegionsRequest : AbstractModel
+    public class DescribeRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
 

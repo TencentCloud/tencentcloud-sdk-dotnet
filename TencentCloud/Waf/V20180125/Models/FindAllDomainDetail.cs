@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FindAllDomainDetail : AbstractModel
+    public class FindAllDomainDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户id
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 域名ip
         /// </summary>
-        [JsonProperty("Ips")]
+        [Newtonsoft.Json.JsonProperty("Ips")]
         public string[] Ips{ get; set; }
 
         /// <summary>
         /// 发现时间
         /// </summary>
-        [JsonProperty("FindTime")]
+        [Newtonsoft.Json.JsonProperty("FindTime")]
         public string FindTime{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 域名id
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// waf类型
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// 是否接入waf
         /// </summary>
-        [JsonProperty("IsWafDomain")]
+        [Newtonsoft.Json.JsonProperty("IsWafDomain")]
         public ulong? IsWafDomain{ get; set; }
 
 

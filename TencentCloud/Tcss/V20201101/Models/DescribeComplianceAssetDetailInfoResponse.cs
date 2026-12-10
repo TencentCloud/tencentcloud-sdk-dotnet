@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComplianceAssetDetailInfoResponse : AbstractModel
+    public class DescribeComplianceAssetDetailInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 某资产的详情。
         /// </summary>
-        [JsonProperty("AssetDetailInfo")]
+        [Newtonsoft.Json.JsonProperty("AssetDetailInfo")]
         public ComplianceAssetDetailInfo AssetDetailInfo{ get; set; }
 
         /// <summary>
         /// 当资产为容器时，返回此字段。
         /// </summary>
-        [JsonProperty("ContainerDetailInfo")]
+        [Newtonsoft.Json.JsonProperty("ContainerDetailInfo")]
         public ComplianceContainerDetailInfo ContainerDetailInfo{ get; set; }
 
         /// <summary>
         /// 当资产为镜像时，返回此字段。
         /// </summary>
-        [JsonProperty("ImageDetailInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageDetailInfo")]
         public ComplianceImageDetailInfo ImageDetailInfo{ get; set; }
 
         /// <summary>
         /// 当资产为主机时，返回此字段。
         /// </summary>
-        [JsonProperty("HostDetailInfo")]
+        [Newtonsoft.Json.JsonProperty("HostDetailInfo")]
         public ComplianceHostDetailInfo HostDetailInfo{ get; set; }
 
         /// <summary>
         /// 当资产为K8S时，返回此字段。
         /// </summary>
-        [JsonProperty("K8SDetailInfo")]
+        [Newtonsoft.Json.JsonProperty("K8SDetailInfo")]
         public ComplianceK8SDetailInfo K8SDetailInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

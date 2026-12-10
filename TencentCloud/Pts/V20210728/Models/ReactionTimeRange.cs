@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReactionTimeRange : AbstractModel
+    public class ReactionTimeRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最小响应时间，单位ms
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public string Min{ get; set; }
 
         /// <summary>
         /// 最大响应时间，单位ms
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public string Max{ get; set; }
 
 

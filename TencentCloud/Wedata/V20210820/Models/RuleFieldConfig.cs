@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleFieldConfig : AbstractModel
+    public class RuleFieldConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// where变量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WhereConfig")]
+        [Newtonsoft.Json.JsonProperty("WhereConfig")]
         public FieldConfig[] WhereConfig{ get; set; }
 
         /// <summary>
         /// 库表变量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableConfig")]
+        [Newtonsoft.Json.JsonProperty("TableConfig")]
         public TableConfig[] TableConfig{ get; set; }
 
 

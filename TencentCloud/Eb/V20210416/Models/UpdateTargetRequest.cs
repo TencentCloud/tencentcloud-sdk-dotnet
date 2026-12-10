@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTargetRequest : AbstractModel
+    public class UpdateTargetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件集ID
         /// </summary>
-        [JsonProperty("EventBusId")]
+        [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }
 
         /// <summary>
         /// 事件规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 事件目标ID
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
         /// 开启批量投递使能
         /// </summary>
-        [JsonProperty("EnableBatchDelivery")]
+        [Newtonsoft.Json.JsonProperty("EnableBatchDelivery")]
         public bool? EnableBatchDelivery{ get; set; }
 
         /// <summary>
         /// 批量投递最长等待时间
         /// </summary>
-        [JsonProperty("BatchTimeout")]
+        [Newtonsoft.Json.JsonProperty("BatchTimeout")]
         public long? BatchTimeout{ get; set; }
 
         /// <summary>
         /// 批量投递最大事件条数
         /// </summary>
-        [JsonProperty("BatchEventCount")]
+        [Newtonsoft.Json.JsonProperty("BatchEventCount")]
         public long? BatchEventCount{ get; set; }
 
 

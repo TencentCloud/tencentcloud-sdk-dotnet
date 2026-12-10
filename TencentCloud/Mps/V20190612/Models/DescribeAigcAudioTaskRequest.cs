@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAigcAudioTaskRequest : AbstractModel
+    public class DescribeAigcAudioTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>创建AIGC生视频任务时，返回的任务ID。</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

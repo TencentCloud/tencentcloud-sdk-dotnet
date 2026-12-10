@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MemoryPlusInfo : AbstractModel
+    public class MemoryPlusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>实例状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>计费模式</p><p>枚举值：</p><ul><li>-1： 免费版</li><li>0： 按量付费</li><li>1： 包年包月</li></ul>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// <p>是否自动续费</p><p>枚举值：</p><ul><li>0： 不自动续费</li><li>1： 自动续费</li></ul>
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public long? AutoRenew{ get; set; }
 
         /// <summary>
         /// <p>记忆条数</p>
         /// </summary>
-        [JsonProperty("MemoryUsage")]
+        [Newtonsoft.Json.JsonProperty("MemoryUsage")]
         public long? MemoryUsage{ get; set; }
 
         /// <summary>
         /// <p>当月积分数</p>
         /// </summary>
-        [JsonProperty("CreditUsage")]
+        [Newtonsoft.Json.JsonProperty("CreditUsage")]
         public float? CreditUsage{ get; set; }
 
         /// <summary>
         /// <p>是否开启压缩</p>
         /// </summary>
-        [JsonProperty("Compressed")]
+        [Newtonsoft.Json.JsonProperty("Compressed")]
         public bool? Compressed{ get; set; }
 
         /// <summary>
         /// <p>资源标签</p>
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// <p>版本号</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>隔离时间</p>
         /// </summary>
-        [JsonProperty("IsolatedAt")]
+        [Newtonsoft.Json.JsonProperty("IsolatedAt")]
         public string IsolatedAt{ get; set; }
 
         /// <summary>
         /// <p>到期时间</p>
         /// </summary>
-        [JsonProperty("ExpiredAt")]
+        [Newtonsoft.Json.JsonProperty("ExpiredAt")]
         public string ExpiredAt{ get; set; }
 
         /// <summary>
         /// <p>到期销毁时间</p>
         /// </summary>
-        [JsonProperty("DestroyAt")]
+        [Newtonsoft.Json.JsonProperty("DestroyAt")]
         public string DestroyAt{ get; set; }
 
 

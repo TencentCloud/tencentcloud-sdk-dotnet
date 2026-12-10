@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PathRewriteRule : AbstractModel
+    public class PathRewriteRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要重路由的路径，取值规范：/，/*，/xxx，/xxx/a，/xxx/*
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 匹配规，取值范围： WildcardRules 通配符匹配， ExactRules 精确匹配
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 替换值：比如/, /$
         /// </summary>
-        [JsonProperty("Rewrite")]
+        [Newtonsoft.Json.JsonProperty("Rewrite")]
         public string Rewrite{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBindSceneChannelsRequest : AbstractModel
+    public class ModifyBindSceneChannelsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景ID
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public long? SceneId{ get; set; }
 
         /// <summary>
         /// 1: 绑定 2: 解绑
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 通道列表
         /// </summary>
-        [JsonProperty("Channels")]
+        [Newtonsoft.Json.JsonProperty("Channels")]
         public ChannelItem[] Channels{ get; set; }
 
 

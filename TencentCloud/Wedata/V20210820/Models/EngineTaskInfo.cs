@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EngineTaskInfo : AbstractModel
+    public class EngineTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎提交时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineSubmitTime")]
+        [Newtonsoft.Json.JsonProperty("EngineSubmitTime")]
         public string EngineSubmitTime{ get; set; }
 
         /// <summary>
         /// 引擎执行时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineExeTime")]
+        [Newtonsoft.Json.JsonProperty("EngineExeTime")]
         public string EngineExeTime{ get; set; }
 
         /// <summary>
         /// 引擎执行总时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineExeTimeCost")]
+        [Newtonsoft.Json.JsonProperty("EngineExeTimeCost")]
         public float? EngineExeTimeCost{ get; set; }
 
         /// <summary>
         /// cu消耗
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CuConsume")]
+        [Newtonsoft.Json.JsonProperty("CuConsume")]
         public ulong? CuConsume{ get; set; }
 
         /// <summary>
         /// 该值表示任务预设资源，sql任务不需要预设资源，该值为-1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceUsage")]
+        [Newtonsoft.Json.JsonProperty("ResourceUsage")]
         public long? ResourceUsage{ get; set; }
 
         /// <summary>
@@ -64,35 +62,35 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineName")]
+        [Newtonsoft.Json.JsonProperty("EngineName")]
         public string EngineName{ get; set; }
 
         /// <summary>
         /// 引擎执行状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineExeStatus")]
+        [Newtonsoft.Json.JsonProperty("EngineExeStatus")]
         public string EngineExeStatus{ get; set; }
 
         /// <summary>
         /// 任务种类
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskKind")]
+        [Newtonsoft.Json.JsonProperty("TaskKind")]
         public string TaskKind{ get; set; }
 
         /// <summary>
         /// 任务类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 任务SQL语句
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskContent")]
+        [Newtonsoft.Json.JsonProperty("TaskContent")]
         public string TaskContent{ get; set; }
 
         /// <summary>
@@ -100,7 +98,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputBytesSum")]
+        [Newtonsoft.Json.JsonProperty("InputBytesSum")]
         public ulong? InputBytesSum{ get; set; }
 
         /// <summary>
@@ -108,7 +106,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShuffleReadBytesSum")]
+        [Newtonsoft.Json.JsonProperty("ShuffleReadBytesSum")]
         public ulong? ShuffleReadBytesSum{ get; set; }
 
         /// <summary>
@@ -116,7 +114,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShuffleReadRecordsSum")]
+        [Newtonsoft.Json.JsonProperty("ShuffleReadRecordsSum")]
         public ulong? ShuffleReadRecordsSum{ get; set; }
 
         /// <summary>
@@ -124,7 +122,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputRecordsSum")]
+        [Newtonsoft.Json.JsonProperty("OutputRecordsSum")]
         public ulong? OutputRecordsSum{ get; set; }
 
         /// <summary>
@@ -132,77 +130,77 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputBytesSum")]
+        [Newtonsoft.Json.JsonProperty("OutputBytesSum")]
         public ulong? OutputBytesSum{ get; set; }
 
         /// <summary>
         /// 输出文件数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputFilesNum")]
+        [Newtonsoft.Json.JsonProperty("OutputFilesNum")]
         public ulong? OutputFilesNum{ get; set; }
 
         /// <summary>
         /// 输出小文件数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputSmallFilesNum")]
+        [Newtonsoft.Json.JsonProperty("OutputSmallFilesNum")]
         public ulong? OutputSmallFilesNum{ get; set; }
 
         /// <summary>
         /// 执行等待时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WaitTime")]
+        [Newtonsoft.Json.JsonProperty("WaitTime")]
         public ulong? WaitTime{ get; set; }
 
         /// <summary>
         /// 查询结果时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryResultTime")]
+        [Newtonsoft.Json.JsonProperty("QueryResultTime")]
         public ulong? QueryResultTime{ get; set; }
 
         /// <summary>
         /// 入参
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CmdArgs")]
+        [Newtonsoft.Json.JsonProperty("CmdArgs")]
         public string CmdArgs{ get; set; }
 
         /// <summary>
         /// 使用虚拟核心秒数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VCoreSeconds")]
+        [Newtonsoft.Json.JsonProperty("VCoreSeconds")]
         public ulong? VCoreSeconds{ get; set; }
 
         /// <summary>
         /// 使用的内存秒数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemorySeconds")]
+        [Newtonsoft.Json.JsonProperty("MemorySeconds")]
         public ulong? MemorySeconds{ get; set; }
 
         /// <summary>
         /// EMR用户名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EmrUserName")]
+        [Newtonsoft.Json.JsonProperty("EmrUserName")]
         public string EmrUserName{ get; set; }
 
         /// <summary>
         /// 任务的查询ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryId")]
+        [Newtonsoft.Json.JsonProperty("QueryId")]
         public string QueryId{ get; set; }
 
         /// <summary>
         /// 应用程序ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
 

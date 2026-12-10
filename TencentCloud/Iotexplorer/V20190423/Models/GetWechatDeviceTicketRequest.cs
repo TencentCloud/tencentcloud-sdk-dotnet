@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWechatDeviceTicketRequest : AbstractModel
+    public class GetWechatDeviceTicketRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 是否第三方小程序
         /// </summary>
-        [JsonProperty("IsThirdApp")]
+        [Newtonsoft.Json.JsonProperty("IsThirdApp")]
         public long? IsThirdApp{ get; set; }
 
         /// <summary>
         /// 模板ID
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 小程序APPID
         /// </summary>
-        [JsonProperty("MiniProgramAppId")]
+        [Newtonsoft.Json.JsonProperty("MiniProgramAppId")]
         public string MiniProgramAppId{ get; set; }
 
 

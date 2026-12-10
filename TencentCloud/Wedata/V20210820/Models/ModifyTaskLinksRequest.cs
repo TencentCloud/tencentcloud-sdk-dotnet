@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTaskLinksRequest : AbstractModel
+    public class ModifyTaskLinksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 父任务ID
         /// </summary>
-        [JsonProperty("TaskFrom")]
+        [Newtonsoft.Json.JsonProperty("TaskFrom")]
         public string TaskFrom{ get; set; }
 
         /// <summary>
         /// 子任务ID
         /// </summary>
-        [JsonProperty("TaskTo")]
+        [Newtonsoft.Json.JsonProperty("TaskTo")]
         public string TaskTo{ get; set; }
 
         /// <summary>
         /// 子任务工作流
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 父任务工作流
         /// </summary>
-        [JsonProperty("RealFromWorkflowId")]
+        [Newtonsoft.Json.JsonProperty("RealFromWorkflowId")]
         public string RealFromWorkflowId{ get; set; }
 
         /// <summary>
         /// 父子任务之间的依赖关系
         /// </summary>
-        [JsonProperty("LinkDependencyType")]
+        [Newtonsoft.Json.JsonProperty("LinkDependencyType")]
         public string LinkDependencyType{ get; set; }
 
 

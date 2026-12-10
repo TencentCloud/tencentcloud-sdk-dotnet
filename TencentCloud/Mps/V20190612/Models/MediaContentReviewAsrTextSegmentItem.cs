@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaContentReviewAsrTextSegmentItem : AbstractModel
+    public class MediaContentReviewAsrTextSegmentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 嫌疑片段起始的偏移时间，单位：秒。
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// 嫌疑片段结束的偏移时间，单位：秒。
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// 嫌疑片段置信度。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>review。</li>
         /// <li>block。</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 嫌疑关键词列表。
         /// </summary>
-        [JsonProperty("KeywordSet")]
+        [Newtonsoft.Json.JsonProperty("KeywordSet")]
         public string[] KeywordSet{ get; set; }
 
 

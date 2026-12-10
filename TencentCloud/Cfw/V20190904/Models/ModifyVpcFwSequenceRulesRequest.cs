@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpcFwSequenceRulesRequest : AbstractModel
+    public class ModifyVpcFwSequenceRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则快速排序：OrderIndex，原始序号；NewOrderIndex：新序号
         /// </summary>
-        [JsonProperty("RuleChangeItems")]
+        [Newtonsoft.Json.JsonProperty("RuleChangeItems")]
         public RuleChangeItem[] RuleChangeItems{ get; set; }
 
 

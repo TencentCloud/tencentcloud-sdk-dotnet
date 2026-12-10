@@ -17,17 +17,15 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifecycleCommand : AbstractModel
+    public class LifecycleCommand : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 远程命令ID。若选择执行命令，则此项必填。
         /// </summary>
-        [JsonProperty("CommandId")]
+        [Newtonsoft.Json.JsonProperty("CommandId")]
         public string CommandId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.As.V20180419.Models
         /// 如果未提供该参数取值，将使用 Command 的 DefaultParameters 进行替换。
         /// 自定义参数最多20个。自定义参数名称需符合以下规范：字符数目上限64，可选范围【a-zA-Z0-9-_】。
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public string Parameters{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlanInfo : AbstractModel
+    public class PlanInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>套餐标识</p>
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// <p>套餐中文名称</p>
         /// </summary>
-        [JsonProperty("PackageTitle")]
+        [Newtonsoft.Json.JsonProperty("PackageTitle")]
         public string PackageTitle{ get; set; }
 
         /// <summary>
         /// <p>套餐描述</p>
         /// </summary>
-        [JsonProperty("PackageDescription")]
+        [Newtonsoft.Json.JsonProperty("PackageDescription")]
         public string PackageDescription{ get; set; }
 
         /// <summary>
         /// <p>单位原价</p>
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public string UnitPrice{ get; set; }
 
         /// <summary>
         /// <p>套餐类型</p>
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// <p>json格式化用户资源限制</p>
         /// </summary>
-        [JsonProperty("ResourceLimit")]
+        [Newtonsoft.Json.JsonProperty("ResourceLimit")]
         public string ResourceLimit{ get; set; }
 
 

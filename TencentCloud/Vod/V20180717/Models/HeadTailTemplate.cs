@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HeadTailTemplate : AbstractModel
+    public class HeadTailTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 片头片尾模板号。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// 模板名，最大支持 64 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模板描述，最大支持 256 个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 片头候选列表。使用时会选择跟正片分辨率最贴近的一个使用，当存在相同的候选时，选择第一个使用，最大支持 5 个。
         /// </summary>
-        [JsonProperty("HeadCandidateSet")]
+        [Newtonsoft.Json.JsonProperty("HeadCandidateSet")]
         public string[] HeadCandidateSet{ get; set; }
 
         /// <summary>
         /// 片尾候选列表。使用时会选择跟正片分辨率最贴近的一个使用，当存在相同的候选时，选择第一个使用，最大支持 5 个。
         /// </summary>
-        [JsonProperty("TailCandidateSet")]
+        [Newtonsoft.Json.JsonProperty("TailCandidateSet")]
         public string[] TailCandidateSet{ get; set; }
 
         /// <summary>
@@ -62,19 +60,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li> black：留黑，保持视频宽高比不变，边缘剩余部分使用黑色填充。</li>
         /// 默认值：stretch 。
         /// </summary>
-        [JsonProperty("FillType")]
+        [Newtonsoft.Json.JsonProperty("FillType")]
         public string FillType{ get; set; }
 
         /// <summary>
         /// 模板创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 模板最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

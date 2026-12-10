@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Layer4Rule : AbstractModel
+    public class Layer4Rule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源站端口，取值1~65535
         /// </summary>
-        [JsonProperty("BackendPort")]
+        [Newtonsoft.Json.JsonProperty("BackendPort")]
         public ulong? BackendPort{ get; set; }
 
         /// <summary>
         /// 转发端口，取值1~65535
         /// </summary>
-        [JsonProperty("FrontendPort")]
+        [Newtonsoft.Json.JsonProperty("FrontendPort")]
         public ulong? FrontendPort{ get; set; }
 
         /// <summary>
@@ -42,25 +40,25 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// UDP(UDP协议)
         /// ]
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 源站列表
         /// </summary>
-        [JsonProperty("RealServers")]
+        [Newtonsoft.Json.JsonProperty("RealServers")]
         public SourceServer[] RealServers{ get; set; }
 
         /// <summary>
         /// 资源实例
         /// </summary>
-        [JsonProperty("InstanceDetails")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetails")]
         public InstanceRelation[] InstanceDetails{ get; set; }
 
         /// <summary>
         /// 规则所属的资源实例
         /// </summary>
-        [JsonProperty("InstanceDetailRule")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetailRule")]
         public RuleInstanceRelation[] InstanceDetailRule{ get; set; }
 
 

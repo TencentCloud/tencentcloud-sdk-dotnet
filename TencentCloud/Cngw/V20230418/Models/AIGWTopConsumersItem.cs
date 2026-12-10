@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWTopConsumersItem : AbstractModel
+    public class AIGWTopConsumersItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>消费者Id</p>
         /// </summary>
-        [JsonProperty("ConsumerId")]
+        [Newtonsoft.Json.JsonProperty("ConsumerId")]
         public string ConsumerId{ get; set; }
 
         /// <summary>
         /// <p>消费者名称</p>
         /// </summary>
-        [JsonProperty("ConsumerName")]
+        [Newtonsoft.Json.JsonProperty("ConsumerName")]
         public string ConsumerName{ get; set; }
 
         /// <summary>
         /// <p>该消费者花费的Token数</p>
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public long? TotalTokens{ get; set; }
 
 

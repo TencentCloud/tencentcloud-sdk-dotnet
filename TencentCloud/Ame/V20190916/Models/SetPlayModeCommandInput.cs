@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetPlayModeCommandInput : AbstractModel
+    public class SetPlayModeCommandInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Ame.V20190916.Models
         /// <li>RepeatSingle：单曲循环</li>
         /// <li>Shuffle：随机播放</li>
         /// </summary>
-        [JsonProperty("PlayMode")]
+        [Newtonsoft.Json.JsonProperty("PlayMode")]
         public string PlayMode{ get; set; }
 
 

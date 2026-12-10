@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRollOutSequenceRequest : AbstractModel
+    public class DeleteRollOutSequenceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发布序列ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
 

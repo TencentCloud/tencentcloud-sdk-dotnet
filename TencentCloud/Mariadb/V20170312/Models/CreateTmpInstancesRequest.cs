@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTmpInstancesRequest : AbstractModel
+    public class CreateTmpInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回档实例的ID列表，形如：tdsql-ow728lmc。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 回档时间点
         /// </summary>
-        [JsonProperty("RollbackTime")]
+        [Newtonsoft.Json.JsonProperty("RollbackTime")]
         public string RollbackTime{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RansomDefenseBackup : AbstractModel
+    public class RansomDefenseBackup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份时间
         /// </summary>
-        [JsonProperty("BackupTime")]
+        [Newtonsoft.Json.JsonProperty("BackupTime")]
         public string BackupTime{ get; set; }
 
         /// <summary>
         /// 勒索状态：0无告警, 1有告警
         /// </summary>
-        [JsonProperty("EventStatus")]
+        [Newtonsoft.Json.JsonProperty("EventStatus")]
         public ulong? EventStatus{ get; set; }
 
         /// <summary>
         /// 备份状态：0备份中，1正常，2、3失败，4快照已过期，5快照数量超出限制，9快照已删除
         /// </summary>
-        [JsonProperty("BackupStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupStatus")]
         public ulong? BackupStatus{ get; set; }
 
         /// <summary>
         /// 备份磁盘数量
         /// </summary>
-        [JsonProperty("DiskCount")]
+        [Newtonsoft.Json.JsonProperty("DiskCount")]
         public ulong? DiskCount{ get; set; }
 
         /// <summary>
         /// 硬盘信息，；分隔
         /// </summary>
-        [JsonProperty("Disks")]
+        [Newtonsoft.Json.JsonProperty("Disks")]
         public string Disks{ get; set; }
 
         /// <summary>
         /// 快照列表，；分隔
         /// </summary>
-        [JsonProperty("SnapshotIds")]
+        [Newtonsoft.Json.JsonProperty("SnapshotIds")]
         public string SnapshotIds{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
         /// 策略状态:0关闭，1开启，9已删除
         /// </summary>
-        [JsonProperty("StrategyStatus")]
+        [Newtonsoft.Json.JsonProperty("StrategyStatus")]
         public ulong? StrategyStatus{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
 

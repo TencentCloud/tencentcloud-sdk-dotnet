@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanCSIPTaskAgainRequest : AbstractModel
+    public class ScanCSIPTaskAgainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>扫描任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>限定本次重扫的目标主机列表；为空时取主表对应子表的全量 实例ID；长度上限 1000</p>
         /// </summary>
-        [JsonProperty("InstanceIDList")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDList")]
         public string[] InstanceIDList{ get; set; }
 
         /// <summary>
         /// <p>扫描超时时长（秒），可选。非零时更新一键扫描超时配置并同步更新子表 timeout 字段。上限 7200 秒（2小时），超出返回 InvalidParameter。</p>
         /// </summary>
-        [JsonProperty("TimeoutPeriod")]
+        [Newtonsoft.Json.JsonProperty("TimeoutPeriod")]
         public ulong? TimeoutPeriod{ get; set; }
 
 

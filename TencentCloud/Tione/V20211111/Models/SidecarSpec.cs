@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SidecarSpec : AbstractModel
+    public class SidecarSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像配置
         /// </summary>
-        [JsonProperty("ImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageInfo")]
         public ImageInfo ImageInfo{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMigrationsRequest : AbstractModel
+    public class DescribeMigrationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态集合。只要符合集合中某一状态的迁移任务，就会查出来
         /// </summary>
-        [JsonProperty("StatusSet")]
+        [Newtonsoft.Json.JsonProperty("StatusSet")]
         public long?[] StatusSet{ get; set; }
 
         /// <summary>
         /// 迁移任务的名称，模糊匹配
         /// </summary>
-        [JsonProperty("MigrateName")]
+        [Newtonsoft.Json.JsonProperty("MigrateName")]
         public string MigrateName{ get; set; }
 
         /// <summary>
         /// 分页返回，每页返回的数目，取值为1-100，默认值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页返回，页编号，默认值为第0页
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 查询结果按照关键字排序，可选值为name、createTime、startTime，endTime，status
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 排序方式，可选值为desc、asc
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateSchemaRsp : AbstractModel
+    public class UpdateSchemaRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>更新后的 schema 信息</p>
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public Schema Schema{ get; set; }
 
 

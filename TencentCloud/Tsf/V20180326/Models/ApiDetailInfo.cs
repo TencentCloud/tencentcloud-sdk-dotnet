@@ -17,212 +17,210 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiDetailInfo : AbstractModel
+    public class ApiDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>API ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// <p>命名空间ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// <p>命名空间名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// <p>服务ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MicroserviceId")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceId")]
         public string MicroserviceId{ get; set; }
 
         /// <summary>
         /// <p>服务名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MicroserviceName")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceName")]
         public string MicroserviceName{ get; set; }
 
         /// <summary>
         /// <p>API 请求路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>Api 映射路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PathMapping")]
+        [Newtonsoft.Json.JsonProperty("PathMapping")]
         public string PathMapping{ get; set; }
 
         /// <summary>
         /// <p>请求方法</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// <p>所属分组ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>是否禁用</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsableStatus")]
+        [Newtonsoft.Json.JsonProperty("UsableStatus")]
         public string UsableStatus{ get; set; }
 
         /// <summary>
         /// <p>发布状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReleaseStatus")]
+        [Newtonsoft.Json.JsonProperty("ReleaseStatus")]
         public string ReleaseStatus{ get; set; }
 
         /// <summary>
         /// <p>开启限流</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RateLimitStatus")]
+        [Newtonsoft.Json.JsonProperty("RateLimitStatus")]
         public string RateLimitStatus{ get; set; }
 
         /// <summary>
         /// <p>是否开启mock</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MockStatus")]
+        [Newtonsoft.Json.JsonProperty("MockStatus")]
         public string MockStatus{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// <p>发布时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReleasedTime")]
+        [Newtonsoft.Json.JsonProperty("ReleasedTime")]
         public string ReleasedTime{ get; set; }
 
         /// <summary>
         /// <p>所属分组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>API 超时，单位毫秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// <p>Api所在服务host</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>API类型。 ms ： 微服务API； external :外部服务Api</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public string ApiType{ get; set; }
 
         /// <summary>
         /// <p>Api描述信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>API路径匹配类型。normal：普通API；wildcard：通配API。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiMatchType")]
+        [Newtonsoft.Json.JsonProperty("ApiMatchType")]
         public string ApiMatchType{ get; set; }
 
         /// <summary>
         /// <p>RPC 额外信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RpcExt")]
+        [Newtonsoft.Json.JsonProperty("RpcExt")]
         public string RpcExt{ get; set; }
 
         /// <summary>
         /// <p>部署组id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GatewayDeployGroupId")]
+        [Newtonsoft.Json.JsonProperty("GatewayDeployGroupId")]
         public string GatewayDeployGroupId{ get; set; }
 
         /// <summary>
         /// <p>md5</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
         /// <summary>
         /// <p>RPC 类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RpcType")]
+        [Newtonsoft.Json.JsonProperty("RpcType")]
         public string RpcType{ get; set; }
 
         /// <summary>
         /// <p>是否禁用短路径访问开关</p>
         /// </summary>
-        [JsonProperty("PathMappingUnsupported")]
+        [Newtonsoft.Json.JsonProperty("PathMappingUnsupported")]
         public bool? PathMappingUnsupported{ get; set; }
 
         /// <summary>
         /// <p>禁用短路径访问开关原因</p>
         /// </summary>
-        [JsonProperty("PathMappingUnsupportedMsg")]
+        [Newtonsoft.Json.JsonProperty("PathMappingUnsupportedMsg")]
         public string PathMappingUnsupportedMsg{ get; set; }
 
         /// <summary>
         /// <p>API在线状态</p><p>枚举值：</p><ul><li>ONLINE： 在线</li><li>OFFLINE： 离线</li><li>UNKNOWN： 未知</li><li>DELETED： 查询服务治理API不存在</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiOnlineStatus")]
+        [Newtonsoft.Json.JsonProperty("ApiOnlineStatus")]
         public string ApiOnlineStatus{ get; set; }
 
 

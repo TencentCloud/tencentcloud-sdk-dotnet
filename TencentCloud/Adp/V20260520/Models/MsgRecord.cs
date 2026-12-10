@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MsgRecord : AbstractModel
+    public class MsgRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 答案
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 分类ID
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 意图
         /// </summary>
-        [JsonProperty("Intent")]
+        [Newtonsoft.Json.JsonProperty("Intent")]
         public string Intent{ get; set; }
 
         /// <summary>
         /// 意图分类
         /// </summary>
-        [JsonProperty("IntentCategory")]
+        [Newtonsoft.Json.JsonProperty("IntentCategory")]
         public string IntentCategory{ get; set; }
 
         /// <summary>
         /// 是否是智能分类
         /// </summary>
-        [JsonProperty("IsSmart")]
+        [Newtonsoft.Json.JsonProperty("IsSmart")]
         public bool? IsSmart{ get; set; }
 
         /// <summary>
         /// 问题
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// 记录ID
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// 表示消息的回复方式，枚举 ReplyMethod：0=未指定, 1=大模型直接回复, 2=保守回复, 3=拒答, 4=敏感回复, 5=问答对优先回复, 6=欢迎语, 7=并发超限, 8=全局干预知识, 9=任务流程过程回复, 10=任务流程答案, 11=搜索引擎, 12=知识润色, 13=图片理解, 14=实时文档, 15=澄清确认, 16=工作流回复, 17=工作流结束, 18=智能体回复, 19=多意图, 20=中断, 21=智能体计划预览, 22=智能体计划结果, 23=智能体结构化输出。
         /// </summary>
-        [JsonProperty("ReplyMethod")]
+        [Newtonsoft.Json.JsonProperty("ReplyMethod")]
         public long? ReplyMethod{ get; set; }
 
         /// <summary>
         /// 返回结果
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public MsgRecordResult Result{ get; set; }
 
         /// <summary>
         /// 分数
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
         /// <summary>
         /// 会话ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 来源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public MsgRecordSource Source{ get; set; }
 
         /// <summary>
         /// trace_id
         /// </summary>
-        [JsonProperty("TraceId")]
+        [Newtonsoft.Json.JsonProperty("TraceId")]
         public string TraceId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TSEInstanceDetail : AbstractModel
+    public class TSEInstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 网关名称
         /// </summary>
-        [JsonProperty("GatewayName")]
+        [Newtonsoft.Json.JsonProperty("GatewayName")]
         public string GatewayName{ get; set; }
 
         /// <summary>
         /// 网关证书列表
         /// </summary>
-        [JsonProperty("CertificateList")]
+        [Newtonsoft.Json.JsonProperty("CertificateList")]
         public GatewayCertificate[] CertificateList{ get; set; }
 
 

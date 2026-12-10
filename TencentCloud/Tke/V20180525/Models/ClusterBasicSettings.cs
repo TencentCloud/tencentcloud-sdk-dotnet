@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterBasicSettings : AbstractModel
+    public class ClusterBasicSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群操作系统，支持设置公共镜像(字段传相应镜像Name)和自定义镜像(字段传相应镜像ID)，详情参考：https://cloud.tencent.com/document/product/457/68289
         /// </summary>
-        [JsonProperty("ClusterOs")]
+        [Newtonsoft.Json.JsonProperty("ClusterOs")]
         public string ClusterOs{ get; set; }
 
         /// <summary>
         /// 集群版本,默认值为1.10.5
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群描述
         /// </summary>
-        [JsonProperty("ClusterDescription")]
+        [Newtonsoft.Json.JsonProperty("ClusterDescription")]
         public string ClusterDescription{ get; set; }
 
         /// <summary>
         /// 私有网络ID，形如vpc-e55paxnt。创建托管空集群时必传。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 集群内新增资源所属项目ID。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 标签描述列表。通过指定该参数可以同时绑定标签到相应的资源实例，当前仅支持绑定标签到集群实例。
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
         /// <summary>
         /// 容器的镜像版本，"DOCKER_CUSTOMIZE"(容器定制版),"GENERAL"(普通版本，默认值)
         /// </summary>
-        [JsonProperty("OsCustomizeType")]
+        [Newtonsoft.Json.JsonProperty("OsCustomizeType")]
         public string OsCustomizeType{ get; set; }
 
         /// <summary>
         /// 是否开启节点的默认安全组(默认: 否，Alpha特性)
         /// </summary>
-        [JsonProperty("NeedWorkSecurityGroup")]
+        [Newtonsoft.Json.JsonProperty("NeedWorkSecurityGroup")]
         public bool? NeedWorkSecurityGroup{ get; set; }
 
         /// <summary>
@@ -83,19 +81,19 @@ namespace TencentCloud.Tke.V20180525.Models
         /// - 容器网络插件为CiliumOverlay时，TKE会从该子网获取2个IP用来创建内网负载均衡。
         /// - 创建支持CDC的托管集群，且网络插件为VPC-CNI时，要求预留至少12个IP。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 集群等级，针对托管集群生效
         /// </summary>
-        [JsonProperty("ClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("ClusterLevel")]
         public string ClusterLevel{ get; set; }
 
         /// <summary>
         /// 自动变配集群等级，针对托管集群生效
         /// </summary>
-        [JsonProperty("AutoUpgradeClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("AutoUpgradeClusterLevel")]
         public AutoUpgradeClusterLevel AutoUpgradeClusterLevel{ get; set; }
 
 

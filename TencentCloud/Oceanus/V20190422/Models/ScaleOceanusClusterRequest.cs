@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleOceanusClusterRequest : AbstractModel
+    public class ScaleOceanusClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群的目标CU，需大于12CU，并且集群CU需要满足 12 + 7*n (n&gt;=0)</p>
         /// </summary>
-        [JsonProperty("NewCU")]
+        [Newtonsoft.Json.JsonProperty("NewCU")]
         public long? NewCU{ get; set; }
 
         /// <summary>
         /// <p>扩容集群或者缩容集群</p><p>枚举值：</p><ul><li>ScaleDown： 缩容集群</li><li>ScaleUp： 扩容集群</li></ul><p>默认值：ScaleUp</p>
         /// </summary>
-        [JsonProperty("ScaleMode")]
+        [Newtonsoft.Json.JsonProperty("ScaleMode")]
         public string ScaleMode{ get; set; }
 
 

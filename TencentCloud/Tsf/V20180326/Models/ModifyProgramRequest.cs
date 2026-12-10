@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProgramRequest : AbstractModel
+    public class ModifyProgramRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据集ID，调用[DescribePrograms](https://console.cloud.tencent.com/tsf/privilege?rid=1&tab=program)查询接口会返回数据集信息，包括programId
         /// </summary>
-        [JsonProperty("ProgramId")]
+        [Newtonsoft.Json.JsonProperty("ProgramId")]
         public string ProgramId{ get; set; }
 
         /// <summary>
         /// 数据集名称，不传入时不更新
         /// </summary>
-        [JsonProperty("ProgramName")]
+        [Newtonsoft.Json.JsonProperty("ProgramName")]
         public string ProgramName{ get; set; }
 
         /// <summary>
         /// 数据集描述，不传入时不更新
         /// </summary>
-        [JsonProperty("ProgramDesc")]
+        [Newtonsoft.Json.JsonProperty("ProgramDesc")]
         public string ProgramDesc{ get; set; }
 
         /// <summary>
         /// 数据项列表，传入null不更新，传入空数组全量删除
         /// </summary>
-        [JsonProperty("ProgramItemList")]
+        [Newtonsoft.Json.JsonProperty("ProgramItemList")]
         public ProgramItem[] ProgramItemList{ get; set; }
 
         /// <summary>
         /// ProgramItemList是否是空数组
         /// </summary>
-        [JsonProperty("EmptyProgramItemList")]
+        [Newtonsoft.Json.JsonProperty("EmptyProgramItemList")]
         public bool? EmptyProgramItemList{ get; set; }
 
 

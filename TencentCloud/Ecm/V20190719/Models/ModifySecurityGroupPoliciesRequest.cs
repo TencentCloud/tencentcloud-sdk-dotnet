@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecurityGroupPoliciesRequest : AbstractModel
+    public class ModifySecurityGroupPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全组实例ID，例如esg-33ocnj9n，可通过DescribeSecurityGroups获取。
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// 安全组规则集合。 SecurityGroupPolicySet对象必须同时指定新的出（Egress）入（Ingress）站规则。 SecurityGroupPolicy对象不支持自定义索引（PolicyIndex）。
         /// </summary>
-        [JsonProperty("SecurityGroupPolicySet")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupPolicySet")]
         public SecurityGroupPolicySet SecurityGroupPolicySet{ get; set; }
 
         /// <summary>
         /// 排序安全组标识。值为True时，支持安全组排序；SortPolicys不存在或SortPolicys为False时，为修改安全组规则。
         /// </summary>
-        [JsonProperty("SortPolicys")]
+        [Newtonsoft.Json.JsonProperty("SortPolicys")]
         public bool? SortPolicys{ get; set; }
 
 

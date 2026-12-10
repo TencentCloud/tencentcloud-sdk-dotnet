@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApiKeyRequest : AbstractModel
+    public class DescribeApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台类型。当前支持填值：maas
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// API 密钥 ID，与 ApiKey 至少需传入其一，优先使用 ApiKeyId。
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
         /// API 密钥明文，与 ApiKeyId 至少需传入其一。
         /// </summary>
-        [JsonProperty("ApiKey")]
+        [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
 
 

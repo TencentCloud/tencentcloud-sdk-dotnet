@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatasetMount : AbstractModel
+    public class DatasetMount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据集ID</p>
         /// </summary>
-        [JsonProperty("DatasetId")]
+        [Newtonsoft.Json.JsonProperty("DatasetId")]
         public string DatasetId{ get; set; }
 
         /// <summary>
         /// <p>数据集名称</p>
         /// </summary>
-        [JsonProperty("DatasetName")]
+        [Newtonsoft.Json.JsonProperty("DatasetName")]
         public string DatasetName{ get; set; }
 
         /// <summary>
         /// <p>挂载信息</p>
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// <p>验证集信息</p>
         /// </summary>
-        [JsonProperty("Eval")]
+        [Newtonsoft.Json.JsonProperty("Eval")]
         public EvalDatasetConfig Eval{ get; set; }
 
         /// <summary>
         /// <p>数据集为单个文件时，若需挂载单个文件，需提供文件名</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
 

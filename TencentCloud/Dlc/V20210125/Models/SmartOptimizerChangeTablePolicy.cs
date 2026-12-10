@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartOptimizerChangeTablePolicy : AbstractModel
+    public class SmartOptimizerChangeTablePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// change表的数据保存时间，单位为天
         /// </summary>
-        [JsonProperty("DataRetentionTime")]
+        [Newtonsoft.Json.JsonProperty("DataRetentionTime")]
         public long? DataRetentionTime{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceSpec : AbstractModel
+    public class ResourceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规格简称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpecAlias")]
+        [Newtonsoft.Json.JsonProperty("SpecAlias")]
         public string SpecAlias{ get; set; }
 
         /// <summary>
         /// 规格Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public string SpecId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
 

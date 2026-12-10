@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceBillingData : AbstractModel
+    public class ResourceBillingData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 某一个项目 ID：指定项目查询时，显示为项目 ID
         /// all：账号维度数据明细
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// 计费数据详情
         /// </summary>
-        [JsonProperty("BillingData")]
+        [Newtonsoft.Json.JsonProperty("BillingData")]
         public CdnData[] BillingData{ get; set; }
 
 

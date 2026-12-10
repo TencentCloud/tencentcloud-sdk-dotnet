@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyKnowledgeBaseRequest : AbstractModel
+    public class ModifyKnowledgeBaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>操作类型：Create，Update，Delete</p>
         /// </summary>
-        [JsonProperty("OperateType")]
+        [Newtonsoft.Json.JsonProperty("OperateType")]
         public string OperateType{ get; set; }
 
         /// <summary>
         /// <p>知识库id，update和delete时必填</p>
         /// </summary>
-        [JsonProperty("KnowledgeBaseId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseId")]
         public string KnowledgeBaseId{ get; set; }
 
         /// <summary>
         /// <p>知识库名称，create和update时必填。只允许字母、数字、汉字、下划线</p>
         /// </summary>
-        [JsonProperty("KnowledgeBaseName")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseName")]
         public string KnowledgeBaseName{ get; set; }
 
         /// <summary>
         /// <p>知识库描述，create和update时必填</p>
         /// </summary>
-        [JsonProperty("KnowledgeBaseDesc")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseDesc")]
         public string KnowledgeBaseDesc{ get; set; }
 
         /// <summary>
         /// <p>1仅自己使用，2指定用户，0全员</p>
         /// </summary>
-        [JsonProperty("UseScope")]
+        [Newtonsoft.Json.JsonProperty("UseScope")]
         public long? UseScope{ get; set; }
 
         /// <summary>
         /// <p>可使用用户列表</p>
         /// </summary>
-        [JsonProperty("AuthorityUins")]
+        [Newtonsoft.Json.JsonProperty("AuthorityUins")]
         public string[] AuthorityUins{ get; set; }
 
         /// <summary>
         /// <p>知识库任务配置</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public KnowledgeTaskConfig Config{ get; set; }
 
 

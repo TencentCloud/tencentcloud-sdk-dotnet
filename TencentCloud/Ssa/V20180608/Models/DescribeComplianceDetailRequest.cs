@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComplianceDetailRequest : AbstractModel
+    public class DescribeComplianceDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检查项uuid
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MCPResourceContents : AbstractModel
+    public class MCPResourceContents : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>二进制内容，与 text 二选一</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Blob")]
+        [Newtonsoft.Json.JsonProperty("Blob")]
         public string Blob{ get; set; }
 
         /// <summary>
         /// <p>JSON：单个资源的 _meta 原文</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Meta")]
+        [Newtonsoft.Json.JsonProperty("Meta")]
         public string Meta{ get; set; }
 
         /// <summary>
         /// <p>MIME 类型，MCP App 的 HTML 为 text/html;profile=mcp-app</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MimeType")]
+        [Newtonsoft.Json.JsonProperty("MimeType")]
         public string MimeType{ get; set; }
 
         /// <summary>
         /// <p>文本内容，与 blob 二选一</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>资源 URI</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
 

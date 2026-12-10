@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StandardUserInfo : AbstractModel
+    public class StandardUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户UIN
         /// </summary>
-        [JsonProperty("UserUin")]
+        [Newtonsoft.Json.JsonProperty("UserUin")]
         public string UserUin{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 昵称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 0: 普通用户 1: entraId用户
         /// </summary>
-        [JsonProperty("UserTag")]
+        [Newtonsoft.Json.JsonProperty("UserTag")]
         public string UserTag{ get; set; }
 
 

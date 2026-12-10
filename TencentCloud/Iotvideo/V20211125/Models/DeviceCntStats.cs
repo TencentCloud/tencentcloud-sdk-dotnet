@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceCntStats : AbstractModel
+    public class DeviceCntStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 统计日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 新增注册设备数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NewRegisterCnt")]
+        [Newtonsoft.Json.JsonProperty("NewRegisterCnt")]
         public ulong? NewRegisterCnt{ get; set; }
 
         /// <summary>
         /// 新增激活设备数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NewActivateCnt")]
+        [Newtonsoft.Json.JsonProperty("NewActivateCnt")]
         public ulong? NewActivateCnt{ get; set; }
 
         /// <summary>
         /// 活跃设备数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActiveCnt")]
+        [Newtonsoft.Json.JsonProperty("ActiveCnt")]
         public ulong? ActiveCnt{ get; set; }
 
 

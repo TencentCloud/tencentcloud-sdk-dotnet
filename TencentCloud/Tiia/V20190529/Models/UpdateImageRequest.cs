@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateImageRequest : AbstractModel
+    public class UpdateImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图库ID。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 物品ID，最多支持64个字符。
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// 图片名称，最多支持64个字符。
         /// </summary>
-        [JsonProperty("PicName")]
+        [Newtonsoft.Json.JsonProperty("PicName")]
         public string PicName{ get; set; }
 
         /// <summary>
         /// 新的自定义标签，最多不超过10个，格式为JSON。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
 

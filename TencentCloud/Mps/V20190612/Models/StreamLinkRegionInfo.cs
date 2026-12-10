@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamLinkRegionInfo : AbstractModel
+    public class StreamLinkRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体直传输的地区信息列表。
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public RegionInfo[] Regions{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tia.V20180226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstallAgentResponse : AbstractModel
+    public class InstallAgentResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent版本, 用于私有集群的agent安装
         /// </summary>
-        [JsonProperty("TiaVersion")]
+        [Newtonsoft.Json.JsonProperty("TiaVersion")]
         public string TiaVersion{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

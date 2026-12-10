@@ -17,30 +17,34 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobRuntimeInfoRequest : AbstractModel
+    public class DescribeJobRuntimeInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 作业ID
+        /// <p>作业ID</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
-        /// 工作空间ID
+        /// <p>工作空间ID</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
-        /// 作业运行信息 key
+        /// <p>作业运行信息 key</p>
         /// </summary>
-        [JsonProperty("IncludeInfo")]
+        [Newtonsoft.Json.JsonProperty("IncludeInfo")]
         public string[] IncludeInfo{ get; set; }
+
+        /// <summary>
+        /// <p>实例id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("JobInstanceSerialId")]
+        public string JobInstanceSerialId{ get; set; }
 
 
         /// <summary>
@@ -51,6 +55,7 @@ namespace TencentCloud.Oceanus.V20190422.Models
             this.SetParamSimple(map, prefix + "JobId", this.JobId);
             this.SetParamSimple(map, prefix + "WorkSpaceId", this.WorkSpaceId);
             this.SetParamArraySimple(map, prefix + "IncludeInfo.", this.IncludeInfo);
+            this.SetParamSimple(map, prefix + "JobInstanceSerialId", this.JobInstanceSerialId);
         }
     }
 }

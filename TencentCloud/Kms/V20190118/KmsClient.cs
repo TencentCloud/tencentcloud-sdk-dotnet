@@ -18,25 +18,22 @@
 namespace TencentCloud.Kms.V20190118
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Kms.V20190118.Models;
 
-   public class KmsClient : AbstractClient{
+   public class KmsClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "kms.tencentcloudapi.com";
        private const string version = "2019-01-18";
-       private const string sdkVersion = "SDK_NET_3.0.1545";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public KmsClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public KmsClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Kms.V20190118
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public KmsClient(Credential credential, string region, ClientProfile profile)
+        public KmsClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -1253,7 +1250,7 @@ namespace TencentCloud.Kms.V20190118
         }
 
         /// <summary>
-        /// 使用后量子密码算法签名验签密钥进行签名。
+        /// 基于开源PQC代码实现的Dilithium后量子密码算法签名验签密钥进行签名。基于NIST标准的密码机实现的ML-DSA验签，详见SignByAsymmetricKey接口
         /// </summary>
         /// <param name="req"><see cref="PostQuantumCryptoSignRequest"/></param>
         /// <returns><see cref="PostQuantumCryptoSignResponse"/></returns>
@@ -1263,7 +1260,7 @@ namespace TencentCloud.Kms.V20190118
         }
 
         /// <summary>
-        /// 使用后量子密码算法签名验签密钥进行签名。
+        /// 基于开源PQC代码实现的Dilithium后量子密码算法签名验签密钥进行签名。基于NIST标准的密码机实现的ML-DSA验签，详见SignByAsymmetricKey接口
         /// </summary>
         /// <param name="req"><see cref="PostQuantumCryptoSignRequest"/></param>
         /// <returns><see cref="PostQuantumCryptoSignResponse"/></returns>
@@ -1274,7 +1271,7 @@ namespace TencentCloud.Kms.V20190118
         }
 
         /// <summary>
-        /// 使用后量子密码算法密钥对签名进行验证。
+        /// 基于开源PQC代码实现的Dilithium后量子密码算法签名验签密钥进行验签。基于NIST标准的密码机实现的ML-DSA签名，详见VerifyByAsymmetricKey接口
         /// </summary>
         /// <param name="req"><see cref="PostQuantumCryptoVerifyRequest"/></param>
         /// <returns><see cref="PostQuantumCryptoVerifyResponse"/></returns>
@@ -1284,7 +1281,7 @@ namespace TencentCloud.Kms.V20190118
         }
 
         /// <summary>
-        /// 使用后量子密码算法密钥对签名进行验证。
+        /// 基于开源PQC代码实现的Dilithium后量子密码算法签名验签密钥进行验签。基于NIST标准的密码机实现的ML-DSA签名，详见VerifyByAsymmetricKey接口
         /// </summary>
         /// <param name="req"><see cref="PostQuantumCryptoVerifyRequest"/></param>
         /// <returns><see cref="PostQuantumCryptoVerifyResponse"/></returns>
@@ -1381,6 +1378,7 @@ namespace TencentCloud.Kms.V20190118
         /// <summary>
         /// 非对称密钥签名。
         /// 注意：只有 KeyUsage 为 ASYMMETRIC_SIGN_VERIFY_SM2、ASYMMETRIC_SIGN_VERIFY_ECC 或其他支持的 ASYMMETRIC_SIGN_VERIFY_${ALGORITHM} 的密钥才可以使用签名功能。
+        /// 支持的算法：SM2DSA，ECC_P256_R1，ECDSA384_SHA384，RSA_PSS_SHA_256，RSA_PKCS1_SHA_256，RSA_PSS_SHA_384，RSA_PKCS1_SHA_384，RSA_PSS_SHA_512，RSA_PKCS1_SHA_512 ，ECC_SECG_P256K1，ECC_NIST_P521，ED25519，ML_DSA_SHAKE_256（用于ML-DSA的签名验签算法）等
         /// </summary>
         /// <param name="req"><see cref="SignByAsymmetricKeyRequest"/></param>
         /// <returns><see cref="SignByAsymmetricKeyResponse"/></returns>
@@ -1392,6 +1390,7 @@ namespace TencentCloud.Kms.V20190118
         /// <summary>
         /// 非对称密钥签名。
         /// 注意：只有 KeyUsage 为 ASYMMETRIC_SIGN_VERIFY_SM2、ASYMMETRIC_SIGN_VERIFY_ECC 或其他支持的 ASYMMETRIC_SIGN_VERIFY_${ALGORITHM} 的密钥才可以使用签名功能。
+        /// 支持的算法：SM2DSA，ECC_P256_R1，ECDSA384_SHA384，RSA_PSS_SHA_256，RSA_PKCS1_SHA_256，RSA_PSS_SHA_384，RSA_PKCS1_SHA_384，RSA_PSS_SHA_512，RSA_PKCS1_SHA_512 ，ECC_SECG_P256K1，ECC_NIST_P521，ED25519，ML_DSA_SHAKE_256（用于ML-DSA的签名验签算法）等
         /// </summary>
         /// <param name="req"><see cref="SignByAsymmetricKeyRequest"/></param>
         /// <returns><see cref="SignByAsymmetricKeyResponse"/></returns>
@@ -1508,6 +1507,7 @@ namespace TencentCloud.Kms.V20190118
 
         /// <summary>
         /// 使用非对称密钥验签
+        /// 支持的算法：SM2DSA，ECC_P256_R1，ECDSA384_SHA384，RSA_PSS_SHA_256，RSA_PKCS1_SHA_256，RSA_PSS_SHA_384，RSA_PKCS1_SHA_384，RSA_PSS_SHA_512，RSA_PKCS1_SHA_512 ,ECC_SECG_P256K1，ECC_NIST_P521，ED25519，ML_DSA_SHAKE_256（ML-DSA 签名算法）等
         /// </summary>
         /// <param name="req"><see cref="VerifyByAsymmetricKeyRequest"/></param>
         /// <returns><see cref="VerifyByAsymmetricKeyResponse"/></returns>
@@ -1518,6 +1518,7 @@ namespace TencentCloud.Kms.V20190118
 
         /// <summary>
         /// 使用非对称密钥验签
+        /// 支持的算法：SM2DSA，ECC_P256_R1，ECDSA384_SHA384，RSA_PSS_SHA_256，RSA_PKCS1_SHA_256，RSA_PSS_SHA_384，RSA_PKCS1_SHA_384，RSA_PSS_SHA_512，RSA_PKCS1_SHA_512 ,ECC_SECG_P256K1，ECC_NIST_P521，ED25519，ML_DSA_SHAKE_256（ML-DSA 签名算法）等
         /// </summary>
         /// <param name="req"><see cref="VerifyByAsymmetricKeyRequest"/></param>
         /// <returns><see cref="VerifyByAsymmetricKeyResponse"/></returns>

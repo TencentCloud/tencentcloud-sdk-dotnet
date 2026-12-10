@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskConfig : AbstractModel
+    public class DiskConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>可用区。</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>云硬盘类型。枚举值如下：</p><li>CLOUD_BASIC：普通云硬盘</li><li>CLOUD_PREMIUM：高性能云硬盘</li><li>CLOUD_SSD：SSD云硬盘</li>
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// <p>云硬盘可售卖状态。</p>
         /// </summary>
-        [JsonProperty("DiskSalesState")]
+        [Newtonsoft.Json.JsonProperty("DiskSalesState")]
         public string DiskSalesState{ get; set; }
 
         /// <summary>
         /// <p>最大云硬盘大小。</p><p>单位：GB</p>
         /// </summary>
-        [JsonProperty("MaxDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MaxDiskSize")]
         public long? MaxDiskSize{ get; set; }
 
         /// <summary>
         /// <p>最小云硬盘大小。</p><p>单位：GB</p>
         /// </summary>
-        [JsonProperty("MinDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MinDiskSize")]
         public long? MinDiskSize{ get; set; }
 
         /// <summary>
         /// <p>云硬盘步长。</p><p>单位：GB</p>
         /// </summary>
-        [JsonProperty("DiskStepSize")]
+        [Newtonsoft.Json.JsonProperty("DiskStepSize")]
         public long? DiskStepSize{ get; set; }
 
 

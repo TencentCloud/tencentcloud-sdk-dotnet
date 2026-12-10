@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotRemainPolicy : AbstractModel
+    public class SnapshotRemainPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0-不主动删除；1-超过指定时间周期自动删除；2-保留指定数据快照
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 保留快照的时间
         /// </summary>
-        [JsonProperty("RemainDays")]
+        [Newtonsoft.Json.JsonProperty("RemainDays")]
         public long? RemainDays{ get; set; }
 
         /// <summary>
         /// 保留最新快照的数量
         /// </summary>
-        [JsonProperty("RemainLatestNum")]
+        [Newtonsoft.Json.JsonProperty("RemainLatestNum")]
         public long? RemainLatestNum{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 1：季度
         /// 2：年
         /// </summary>
-        [JsonProperty("RemainDaysUnit")]
+        [Newtonsoft.Json.JsonProperty("RemainDaysUnit")]
         public long? RemainDaysUnit{ get; set; }
 
 

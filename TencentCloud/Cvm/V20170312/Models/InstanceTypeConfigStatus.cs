@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceTypeConfigStatus : AbstractModel
+    public class InstanceTypeConfigStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态描述
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 状态描述信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 配置信息
         /// </summary>
-        [JsonProperty("InstanceTypeConfig")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeConfig")]
         public InstanceTypeConfig InstanceTypeConfig{ get; set; }
 
 

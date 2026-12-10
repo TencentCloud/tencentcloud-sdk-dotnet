@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ic.V20190307.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResOrderIds : AbstractModel
+    public class ResOrderIds : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每一张续费卡片的订单ID数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrderIds")]
+        [Newtonsoft.Json.JsonProperty("OrderIds")]
         public string[] OrderIds{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceRegionDistributionRequest : AbstractModel
+    public class DescribeInstanceRegionDistributionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>查询区域列表</p>
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public string[] Regions{ get; set; }
 
         /// <summary>
         /// <p>查询实例类型列表</p>
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public string[] Types{ get; set; }
 
         /// <summary>
         /// <p>查询用户拥有的云桌面地域分布信息</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

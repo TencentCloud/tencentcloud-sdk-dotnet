@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGroupByPathRequest : AbstractModel
+    public class DescribeGroupByPathRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组路径，格式为/aaa(/bbb/ccc)
         /// </summary>
-        [JsonProperty("GroupPath")]
+        [Newtonsoft.Json.JsonProperty("GroupPath")]
         public string GroupPath{ get; set; }
 
 

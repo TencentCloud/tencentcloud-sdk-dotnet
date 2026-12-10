@@ -17,61 +17,66 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MessageItem : AbstractModel
+    public class MessageItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 消息ID
+        /// <p>消息ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
-        /// 消息tag
+        /// <p>消息tag</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
         /// <summary>
-        /// 消息key
+        /// <p>消息key</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public string Keys{ get; set; }
 
         /// <summary>
-        /// 客户端地址	
+        /// <p>客户端地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProducerAddr")]
+        [Newtonsoft.Json.JsonProperty("ProducerAddr")]
         public string ProducerAddr{ get; set; }
 
         /// <summary>
-        /// 消息发送时间	
+        /// <p>消息发送时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProduceTime")]
+        [Newtonsoft.Json.JsonProperty("ProduceTime")]
         public string ProduceTime{ get; set; }
 
         /// <summary>
-        /// 死信重发次数	
+        /// <p>死信重发次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeadLetterResendTimes")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterResendTimes")]
         public long? DeadLetterResendTimes{ get; set; }
 
         /// <summary>
-        /// 死信重发成功次数
+        /// <p>死信重发成功次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeadLetterResendSuccessTimes")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterResendSuccessTimes")]
         public long? DeadLetterResendSuccessTimes{ get; set; }
+
+        /// <summary>
+        /// <p>消息进入死信队列的时间</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EnterDeadLetterTime")]
+        public string EnterDeadLetterTime{ get; set; }
 
 
         /// <summary>
@@ -86,6 +91,7 @@ namespace TencentCloud.Trocket.V20230308.Models
             this.SetParamSimple(map, prefix + "ProduceTime", this.ProduceTime);
             this.SetParamSimple(map, prefix + "DeadLetterResendTimes", this.DeadLetterResendTimes);
             this.SetParamSimple(map, prefix + "DeadLetterResendSuccessTimes", this.DeadLetterResendSuccessTimes);
+            this.SetParamSimple(map, prefix + "EnterDeadLetterTime", this.EnterDeadLetterTime);
         }
     }
 }

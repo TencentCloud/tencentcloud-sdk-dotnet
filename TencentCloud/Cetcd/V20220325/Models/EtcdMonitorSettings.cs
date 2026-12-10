@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EtcdMonitorSettings : AbstractModel
+    public class EtcdMonitorSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Prometheus创建参数
         /// </summary>
-        [JsonProperty("PrometheusCreationParam")]
+        [Newtonsoft.Json.JsonProperty("PrometheusCreationParam")]
         public PrometheusCreationParam PrometheusCreationParam{ get; set; }
 
         /// <summary>
         /// Prometheus Id
         /// </summary>
-        [JsonProperty("ExistedPrometheusInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ExistedPrometheusInstanceId")]
         public string ExistedPrometheusInstanceId{ get; set; }
 
 

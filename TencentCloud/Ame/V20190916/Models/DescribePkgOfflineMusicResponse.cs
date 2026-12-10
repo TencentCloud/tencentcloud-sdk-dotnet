@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePkgOfflineMusicResponse : AbstractModel
+    public class DescribePkgOfflineMusicResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 曲库包中不可用歌曲信息
         /// </summary>
-        [JsonProperty("OfflineMusicSet")]
+        [Newtonsoft.Json.JsonProperty("OfflineMusicSet")]
         public OfflineMusicDetail[] OfflineMusicSet{ get; set; }
 
         /// <summary>
         /// 返回总量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

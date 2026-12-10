@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGlobalAcceleratorRequest : AbstractModel
+    public class ModifyGlobalAcceleratorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全球加速实例ID。</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>名称。</p><p>参数格式：以字母或中文开头，长度 2–128 个字符，支持字母、数字、中文、. - _</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>描述信息。</p><p>参数格式：最大长度不超过100 个字符。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>跨境类型。</p><p>枚举值：</p><ul><li>HighQuality： 精品跨境。</li><li>Unicom： 联通跨境。</li></ul>
         /// </summary>
-        [JsonProperty("CrossBorderType")]
+        [Newtonsoft.Json.JsonProperty("CrossBorderType")]
         public string CrossBorderType{ get; set; }
 
         /// <summary>
         /// <p>代表是否填写跨境服务承诺书。</p><p>当CrossBorderType传入时，此字段必须填ture，代表填写跨境承诺书。</p>
         /// </summary>
-        [JsonProperty("CrossBorderPromiseFlag")]
+        [Newtonsoft.Json.JsonProperty("CrossBorderPromiseFlag")]
         public bool? CrossBorderPromiseFlag{ get; set; }
 
 

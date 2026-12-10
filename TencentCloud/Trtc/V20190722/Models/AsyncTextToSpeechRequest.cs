@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsyncTextToSpeechRequest : AbstractModel
+    public class AsyncTextToSpeechRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要转语音的文字内容，最大允许50000字符，注意 1汉字=2字符</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>文本转语音的声音配置</p>
         /// </summary>
-        [JsonProperty("Voice")]
+        [Newtonsoft.Json.JsonProperty("Voice")]
         public Voice Voice{ get; set; }
 
         /// <summary>
         /// <p>TRTC的SdkAppId</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>分段文本，优先级高于text，适用于定制长文本分句场景</p><p>入参限制：文本总长度不能超过50000字符，段数不能超过500</p>
         /// </summary>
-        [JsonProperty("TextSegments")]
+        [Newtonsoft.Json.JsonProperty("TextSegments")]
         public AsyncTTSTextSegment[] TextSegments{ get; set; }
 
         /// <summary>
         /// <p>文本转语音的输出音频的格式</p>
         /// </summary>
-        [JsonProperty("AudioFormat")]
+        [Newtonsoft.Json.JsonProperty("AudioFormat")]
         public AudioFormat AudioFormat{ get; set; }
 
         /// <summary>
         /// <p>TTS的模型，当前固定为：flow_02_turbo</p><p>枚举值：</p><ul><li>flow_02_turbo： flow_02_turbo</li></ul>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>多音字/生僻字发音纠正词典条目。指定特定词语在本次请求中使用的发音。</p>
         /// </summary>
-        [JsonProperty("PronunciationDict")]
+        [Newtonsoft.Json.JsonProperty("PronunciationDict")]
         public PronunciationDict[] PronunciationDict{ get; set; }
 
         /// <summary>
         /// <p>默认为0，0表示不生成字幕，1表示生成字幕</p>
         /// </summary>
-        [JsonProperty("AlignmentMode")]
+        [Newtonsoft.Json.JsonProperty("AlignmentMode")]
         public ulong? AlignmentMode{ get; set; }
 
         /// <summary>
         /// <p>需要合成的语言，默认为空，表示自动识别</p><p>枚举值：</p><ul><li>zh： 中文</li><li>en： 英文</li><li>ja： 日语</li><li>ko： 韩语</li><li>yue： 粤语</li><li>ms： 马来语</li><li>ar： 阿拉伯语</li><li>id： 印尼语</li><li>th： 泰语</li><li>vi： 越南语</li></ul>
         /// </summary>
-        [JsonProperty("LanguageCode")]
+        [Newtonsoft.Json.JsonProperty("LanguageCode")]
         public string LanguageCode{ get; set; }
 
 

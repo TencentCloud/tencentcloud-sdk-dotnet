@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StickySessionConfig : AbstractModel
+    public class StickySessionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **false**：不开启。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StickySessionEnabled")]
+        [Newtonsoft.Json.JsonProperty("StickySessionEnabled")]
         public bool? StickySessionEnabled{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 长度为 1~255 个字符，只能包含英文字母和数字字符，且不能为`tgw_l7_tg_route`，该字段为目标组间会话保持Cookie保留字段。
         /// >仅当 **StickySessionEnabled** 为 **true** 时该参数生效。
         /// </summary>
-        [JsonProperty("Cookie")]
+        [Newtonsoft.Json.JsonProperty("Cookie")]
         public string Cookie{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// >仅当 **StickySessionEnabled** 为 **true**时，该参数生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CookieTimeout")]
+        [Newtonsoft.Json.JsonProperty("CookieTimeout")]
         public long? CookieTimeout{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// >仅当 **StickySessionEnabled** 为 **true** 时该参数生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StickySessionType")]
+        [Newtonsoft.Json.JsonProperty("StickySessionType")]
         public string StickySessionType{ get; set; }
 
 

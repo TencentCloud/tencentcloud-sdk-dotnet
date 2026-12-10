@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityControlInfo : AbstractModel
+    public class QualityControlInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对流进行截图的间隔ms，默认1000ms
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// 是否保存截图
         /// </summary>
-        [JsonProperty("VideoShot")]
+        [Newtonsoft.Json.JsonProperty("VideoShot")]
         public bool? VideoShot{ get; set; }
 
         /// <summary>
         /// 是否检测抖动重影
         /// </summary>
-        [JsonProperty("Jitter")]
+        [Newtonsoft.Json.JsonProperty("Jitter")]
         public bool? Jitter{ get; set; }
 
         /// <summary>
         /// 是否检测模糊
         /// </summary>
-        [JsonProperty("Blur")]
+        [Newtonsoft.Json.JsonProperty("Blur")]
         public bool? Blur{ get; set; }
 
         /// <summary>
         /// 是否检测低光照、过曝
         /// </summary>
-        [JsonProperty("AbnormalLighting")]
+        [Newtonsoft.Json.JsonProperty("AbnormalLighting")]
         public bool? AbnormalLighting{ get; set; }
 
         /// <summary>
         /// 是否检测花屏
         /// </summary>
-        [JsonProperty("CrashScreen")]
+        [Newtonsoft.Json.JsonProperty("CrashScreen")]
         public bool? CrashScreen{ get; set; }
 
         /// <summary>
         /// 是否检测黑边、白边、黑屏、白屏、绿屏
         /// </summary>
-        [JsonProperty("BlackWhiteEdge")]
+        [Newtonsoft.Json.JsonProperty("BlackWhiteEdge")]
         public bool? BlackWhiteEdge{ get; set; }
 
         /// <summary>
         /// 是否检测噪点
         /// </summary>
-        [JsonProperty("Noise")]
+        [Newtonsoft.Json.JsonProperty("Noise")]
         public bool? Noise{ get; set; }
 
         /// <summary>
         /// 是否检测马赛克
         /// </summary>
-        [JsonProperty("Mosaic")]
+        [Newtonsoft.Json.JsonProperty("Mosaic")]
         public bool? Mosaic{ get; set; }
 
         /// <summary>
         /// 是否检测二维码，包括小程序码、条形码
         /// </summary>
-        [JsonProperty("QRCode")]
+        [Newtonsoft.Json.JsonProperty("QRCode")]
         public bool? QRCode{ get; set; }
 
         /// <summary>
         /// 是否开启画面质量评价
         /// </summary>
-        [JsonProperty("QualityEvaluation")]
+        [Newtonsoft.Json.JsonProperty("QualityEvaluation")]
         public bool? QualityEvaluation{ get; set; }
 
         /// <summary>
         /// 画面质量评价过滤阈值，结果只返回低于阈值的时间段，默认60
         /// </summary>
-        [JsonProperty("QualityEvalScore")]
+        [Newtonsoft.Json.JsonProperty("QualityEvalScore")]
         public ulong? QualityEvalScore{ get; set; }
 
         /// <summary>
         /// 是否检测视频音频，包含静音、低音、爆音
         /// </summary>
-        [JsonProperty("Voice")]
+        [Newtonsoft.Json.JsonProperty("Voice")]
         public bool? Voice{ get; set; }
 
 

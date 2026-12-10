@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiModalUsage : AbstractModel
+    public class MultiModalUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消耗tokens
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public ulong? TotalTokens{ get; set; }
 
         /// <summary>
         /// 输入图片数量
         /// </summary>
-        [JsonProperty("TotalImages")]
+        [Newtonsoft.Json.JsonProperty("TotalImages")]
         public ulong? TotalImages{ get; set; }
 
 

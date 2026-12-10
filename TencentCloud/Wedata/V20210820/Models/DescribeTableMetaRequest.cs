@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTableMetaRequest : AbstractModel
+    public class DescribeTableMetaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表唯一id
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 按名称查询的条件
         /// </summary>
-        [JsonProperty("TableNameFilter")]
+        [Newtonsoft.Json.JsonProperty("TableNameFilter")]
         public TableNameFilter TableNameFilter{ get; set; }
 
         /// <summary>
         /// 查询条件类型0按id，1按名称，默认为0
         /// </summary>
-        [JsonProperty("TableFilterType")]
+        [Newtonsoft.Json.JsonProperty("TableFilterType")]
         public ulong? TableFilterType{ get; set; }
 
         /// <summary>
         /// 查询字段列表
         /// </summary>
-        [JsonProperty("SearchNames")]
+        [Newtonsoft.Json.JsonProperty("SearchNames")]
         public string[] SearchNames{ get; set; }
 
 

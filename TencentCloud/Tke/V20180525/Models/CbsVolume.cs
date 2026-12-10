@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CbsVolume : AbstractModel
+    public class CbsVolume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云cbs盘Id
         /// </summary>
-        [JsonProperty("CbsDiskId")]
+        [Newtonsoft.Json.JsonProperty("CbsDiskId")]
         public string CbsDiskId{ get; set; }
 
         /// <summary>
         /// cbs volume 数据卷名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

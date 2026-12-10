@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateNetInfo : AbstractModel
+    public class UpdateNetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,31 +27,31 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 0:数据
         /// 1:Wi-Fi
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 启用/禁用
         /// </summary>
-        [JsonProperty("DataEnable")]
+        [Newtonsoft.Json.JsonProperty("DataEnable")]
         public bool? DataEnable{ get; set; }
 
         /// <summary>
         /// 上行限速：bit
         /// </summary>
-        [JsonProperty("UploadLimit")]
+        [Newtonsoft.Json.JsonProperty("UploadLimit")]
         public ulong? UploadLimit{ get; set; }
 
         /// <summary>
         /// 下行限速：bit
         /// </summary>
-        [JsonProperty("DownloadLimit")]
+        [Newtonsoft.Json.JsonProperty("DownloadLimit")]
         public ulong? DownloadLimit{ get; set; }
 
         /// <summary>
         /// 网卡名
         /// </summary>
-        [JsonProperty("NetInfoName")]
+        [Newtonsoft.Json.JsonProperty("NetInfoName")]
         public string NetInfoName{ get; set; }
 
 

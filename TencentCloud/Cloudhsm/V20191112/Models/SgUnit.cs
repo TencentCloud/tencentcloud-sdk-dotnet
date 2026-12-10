@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SgUnit : AbstractModel
+    public class SgUnit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全组Id
         /// </summary>
-        [JsonProperty("SgId")]
+        [Newtonsoft.Json.JsonProperty("SgId")]
         public string SgId{ get; set; }
 
         /// <summary>
         /// 安全组名称
         /// </summary>
-        [JsonProperty("SgName")]
+        [Newtonsoft.Json.JsonProperty("SgName")]
         public string SgName{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("SgRemark")]
+        [Newtonsoft.Json.JsonProperty("SgRemark")]
         public string SgRemark{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

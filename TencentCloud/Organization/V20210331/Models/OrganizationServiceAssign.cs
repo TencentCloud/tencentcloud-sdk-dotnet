@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrganizationServiceAssign : AbstractModel
+    public class OrganizationServiceAssign : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集团服务ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public ulong? ServiceId{ get; set; }
 
         /// <summary>
         /// 集团服务产品名称。
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 是否支持委派。取值: 1-是  2-否
         /// </summary>
-        [JsonProperty("IsAssign")]
+        [Newtonsoft.Json.JsonProperty("IsAssign")]
         public ulong? IsAssign{ get; set; }
 
         /// <summary>
         /// 集团服务描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 当前委派管理员数。
         /// </summary>
-        [JsonProperty("MemberNum")]
+        [Newtonsoft.Json.JsonProperty("MemberNum")]
         public string MemberNum{ get; set; }
 
         /// <summary>
         /// 帮助文档。
         /// </summary>
-        [JsonProperty("Document")]
+        [Newtonsoft.Json.JsonProperty("Document")]
         public string Document{ get; set; }
 
         /// <summary>
         /// 集团服务产品控制台路径。
         /// </summary>
-        [JsonProperty("ConsoleUrl")]
+        [Newtonsoft.Json.JsonProperty("ConsoleUrl")]
         public string ConsoleUrl{ get; set; }
 
         /// <summary>
         /// 是否接入使用状态。取值: 1-是 
         ///  2-否
         /// </summary>
-        [JsonProperty("IsUsageStatus")]
+        [Newtonsoft.Json.JsonProperty("IsUsageStatus")]
         public ulong? IsUsageStatus{ get; set; }
 
         /// <summary>
         /// 委派管理员数量限制。
         /// </summary>
-        [JsonProperty("CanAssignCount")]
+        [Newtonsoft.Json.JsonProperty("CanAssignCount")]
         public ulong? CanAssignCount{ get; set; }
 
         /// <summary>
         /// 集团服务产品标识。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 是否支持集团服务授权。取值 1-是、2-否
         /// </summary>
-        [JsonProperty("ServiceGrant")]
+        [Newtonsoft.Json.JsonProperty("ServiceGrant")]
         public ulong? ServiceGrant{ get; set; }
 
         /// <summary>
         /// 集团服务授权启用状态。ServiceGrant值为1时该字段有效 ，取值：Enabled-开启  Disabled-关闭 
         /// </summary>
-        [JsonProperty("GrantStatus")]
+        [Newtonsoft.Json.JsonProperty("GrantStatus")]
         public string GrantStatus{ get; set; }
 
         /// <summary>
         /// 是否支持设置委派管理范围。取值: 1-是  2-否
         /// </summary>
-        [JsonProperty("IsSetManagementScope")]
+        [Newtonsoft.Json.JsonProperty("IsSetManagementScope")]
         public ulong? IsSetManagementScope{ get; set; }
 
 

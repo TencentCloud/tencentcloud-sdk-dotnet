@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompleteMigrateJobRequest : AbstractModel
+    public class CompleteMigrateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据迁移任务ID，可通过[DescribeMigrationJobs](https://cloud.tencent.com/document/product/571/82084)接口获取。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 完成任务的方式,仅支持旧版MySQL迁移任务。waitForSync-等待主从差距为0才停止,immediately-立即完成，不会等待主从差距一致。默认为waitForSync
         /// </summary>
-        [JsonProperty("CompleteMode")]
+        [Newtonsoft.Json.JsonProperty("CompleteMode")]
         public string CompleteMode{ get; set; }
 
 

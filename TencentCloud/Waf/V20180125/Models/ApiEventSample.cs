@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiEventSample : AbstractModel
+    public class ApiEventSample : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>攻击样本的请求部分</p>
         /// </summary>
-        [JsonProperty("Request")]
+        [Newtonsoft.Json.JsonProperty("Request")]
         public string Request{ get; set; }
 
         /// <summary>
         /// <p>攻击样本的响应</p>
         /// </summary>
-        [JsonProperty("Response")]
+        [Newtonsoft.Json.JsonProperty("Response")]
         public string Response{ get; set; }
 
         /// <summary>
         /// <p>攻击样本状态码</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

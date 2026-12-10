@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PassInvoiceInfo : AbstractModel
+    public class PassInvoiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>通行费车牌号；数电通行费源字段 cph 写入该字段。</p>
         /// </summary>
-        [JsonProperty("NumberPlate")]
+        [Newtonsoft.Json.JsonProperty("NumberPlate")]
         public string NumberPlate{ get; set; }
 
         /// <summary>
         /// <p>通行费类型；数电通行费源字段 cllx 写入该字</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>通行日期起</p>
         /// </summary>
-        [JsonProperty("PassDateBegin")]
+        [Newtonsoft.Json.JsonProperty("PassDateBegin")]
         public string PassDateBegin{ get; set; }
 
         /// <summary>
         /// <p>通行日期止</p>
         /// </summary>
-        [JsonProperty("PassDateEnd")]
+        [Newtonsoft.Json.JsonProperty("PassDateEnd")]
         public string PassDateEnd{ get; set; }
 
         /// <summary>
         /// <p>税收分类编码</p>
         /// </summary>
-        [JsonProperty("TaxClassifyCode")]
+        [Newtonsoft.Json.JsonProperty("TaxClassifyCode")]
         public string TaxClassifyCode{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SelectedTableInfoNew : AbstractModel
+    public class SelectedTableInfoNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表所属表格组ID
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// 表格名称
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 表实例ID
         /// </summary>
-        [JsonProperty("TableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TableInstanceId")]
         public string TableInstanceId{ get; set; }
 
         /// <summary>
         /// 表格描述语言类型：`PROTO`或`TDR`
         /// </summary>
-        [JsonProperty("TableIdlType")]
+        [Newtonsoft.Json.JsonProperty("TableIdlType")]
         public string TableIdlType{ get; set; }
 
         /// <summary>
         /// 表格数据结构类型：`GENERIC`或`LIST`
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// LIST表元素个数
         /// </summary>
-        [JsonProperty("ListElementNum")]
+        [Newtonsoft.Json.JsonProperty("ListElementNum")]
         public long? ListElementNum{ get; set; }
 
         /// <summary>
         /// 表格预留容量（GB）
         /// </summary>
-        [JsonProperty("ReservedVolume")]
+        [Newtonsoft.Json.JsonProperty("ReservedVolume")]
         public long? ReservedVolume{ get; set; }
 
         /// <summary>
         /// 表格预留读CU
         /// </summary>
-        [JsonProperty("ReservedReadQps")]
+        [Newtonsoft.Json.JsonProperty("ReservedReadQps")]
         public long? ReservedReadQps{ get; set; }
 
         /// <summary>
         /// 表格预留写CU
         /// </summary>
-        [JsonProperty("ReservedWriteQps")]
+        [Newtonsoft.Json.JsonProperty("ReservedWriteQps")]
         public long? ReservedWriteQps{ get; set; }
 
         /// <summary>
         /// 表格备注信息
         /// </summary>
-        [JsonProperty("Memo")]
+        [Newtonsoft.Json.JsonProperty("Memo")]
         public string Memo{ get; set; }
 
         /// <summary>
         /// Key回档文件名，回档专用
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Key回档文件扩展名，回档专用
         /// </summary>
-        [JsonProperty("FileExtType")]
+        [Newtonsoft.Json.JsonProperty("FileExtType")]
         public string FileExtType{ get; set; }
 
         /// <summary>
         /// Key回档文件大小，回档专用
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// Key回档文件内容，回档专用
         /// </summary>
-        [JsonProperty("FileContent")]
+        [Newtonsoft.Json.JsonProperty("FileContent")]
         public string FileContent{ get; set; }
 
 

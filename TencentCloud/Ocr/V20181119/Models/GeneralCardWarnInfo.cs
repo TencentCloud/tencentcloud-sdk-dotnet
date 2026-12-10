@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralCardWarnInfo : AbstractModel
+    public class GeneralCardWarnInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否存在该告警
         /// </summary>
-        [JsonProperty("IsWarn")]
+        [Newtonsoft.Json.JsonProperty("IsWarn")]
         public bool? IsWarn{ get; set; }
 
         /// <summary>
         /// 风险程度
         /// </summary>
-        [JsonProperty("RiskConfidence")]
+        [Newtonsoft.Json.JsonProperty("RiskConfidence")]
         public float? RiskConfidence{ get; set; }
 
         /// <summary>
         /// 告警位置四点坐标
         /// </summary>
-        [JsonProperty("Polygon")]
+        [Newtonsoft.Json.JsonProperty("Polygon")]
         public Polygon[] Polygon{ get; set; }
 
 

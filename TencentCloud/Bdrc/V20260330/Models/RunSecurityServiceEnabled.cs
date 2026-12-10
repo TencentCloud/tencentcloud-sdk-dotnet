@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunSecurityServiceEnabled : AbstractModel
+    public class RunSecurityServiceEnabled : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启该服务。取值范围：TRUE（开启）/FALSE（不开启）。默认取值：TRUE。
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

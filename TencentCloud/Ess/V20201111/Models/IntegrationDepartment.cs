@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntegrationDepartment : AbstractModel
+    public class IntegrationDepartment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部门ID。
         /// </summary>
-        [JsonProperty("DeptId")]
+        [Newtonsoft.Json.JsonProperty("DeptId")]
         public string DeptId{ get; set; }
 
         /// <summary>
         /// 部门名。
         /// </summary>
-        [JsonProperty("DeptName")]
+        [Newtonsoft.Json.JsonProperty("DeptName")]
         public string DeptName{ get; set; }
 
         /// <summary>
         /// 父部门ID
         /// </summary>
-        [JsonProperty("ParentDeptId")]
+        [Newtonsoft.Json.JsonProperty("ParentDeptId")]
         public string ParentDeptId{ get; set; }
 
         /// <summary>
         /// 客户系统部门ID
         /// </summary>
-        [JsonProperty("DeptOpenId")]
+        [Newtonsoft.Json.JsonProperty("DeptOpenId")]
         public string DeptOpenId{ get; set; }
 
         /// <summary>
         /// 序列号。
         /// </summary>
-        [JsonProperty("OrderNo")]
+        [Newtonsoft.Json.JsonProperty("OrderNo")]
         public ulong? OrderNo{ get; set; }
 
 

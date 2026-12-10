@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyChcAttributeRequest : AbstractModel
+    public class ModifyChcAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CHC物理服务器ID。
         /// </summary>
-        [JsonProperty("ChcIds")]
+        [Newtonsoft.Json.JsonProperty("ChcIds")]
         public string[] ChcIds{ get; set; }
 
         /// <summary>
         /// CHC物理服务器名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 服务器类型
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 合法字符为字母,数字, 横线和下划线
         /// </summary>
-        [JsonProperty("BmcUser")]
+        [Newtonsoft.Json.JsonProperty("BmcUser")]
         public string BmcUser{ get; set; }
 
         /// <summary>
         /// 密码8-16位字符, 允许数字，字母， 和特殊字符()`~!@#$%^&*-+=_|{}[]:;'<>,.?/
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// bmc网络的安全组列表
         /// </summary>
-        [JsonProperty("BmcSecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("BmcSecurityGroupIds")]
         public string[] BmcSecurityGroupIds{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScaleUpRule : AbstractModel
+    public class AutoScaleUpRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动扩容策略开启，关闭
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 集群用量占比，到达这个值后开始扩容,范围[10-90]
         /// </summary>
-        [JsonProperty("ScaleThreshold")]
+        [Newtonsoft.Json.JsonProperty("ScaleThreshold")]
         public ulong? ScaleThreshold{ get; set; }
 
         /// <summary>
         /// 扩容后使用量跟集群总量比例,范围[10-90]
         /// </summary>
-        [JsonProperty("TargetThreshold")]
+        [Newtonsoft.Json.JsonProperty("TargetThreshold")]
         public ulong? TargetThreshold{ get; set; }
 
 

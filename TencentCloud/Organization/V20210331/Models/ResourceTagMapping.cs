@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceTagMapping : AbstractModel
+    public class ResourceTagMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源六段式。腾讯云使用资源六段式描述一个资源。
         /// 例如：qcs::${ServiceType}:${Region}:${Account}:${ResourcePreifx}/${ResourceId}。
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// 合规详情。
         /// </summary>
-        [JsonProperty("ComplianceDetails")]
+        [Newtonsoft.Json.JsonProperty("ComplianceDetails")]
         public TagComplianceDetails ComplianceDetails{ get; set; }
 
         /// <summary>
         /// 资源标签。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
 

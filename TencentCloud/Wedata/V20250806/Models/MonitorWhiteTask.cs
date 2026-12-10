@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorWhiteTask : AbstractModel
+    public class MonitorWhiteTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置白名单的对应的工作流/项目的id
         /// </summary>
-        [JsonProperty("MonitorObjectId")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectId")]
         public string MonitorObjectId{ get; set; }
 
         /// <summary>
         /// 白名单任务列表
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
 

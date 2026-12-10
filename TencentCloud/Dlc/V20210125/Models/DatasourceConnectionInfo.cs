@@ -17,128 +17,126 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatasourceConnectionInfo : AbstractModel
+    public class DatasourceConnectionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源数字Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 数据源字符串Id
         /// </summary>
-        [JsonProperty("DatasourceConnectionId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionId")]
         public string DatasourceConnectionId{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// 数据源描述
         /// </summary>
-        [JsonProperty("DatasourceConnectionDesc")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionDesc")]
         public string DatasourceConnectionDesc{ get; set; }
 
         /// <summary>
         /// 数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs
         /// </summary>
-        [JsonProperty("DatasourceConnectionType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionType")]
         public string DatasourceConnectionType{ get; set; }
 
         /// <summary>
         /// 数据源属性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceConnectionConfig")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionConfig")]
         public DatasourceConnectionConfig DatasourceConnectionConfig{ get; set; }
 
         /// <summary>
         /// 数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 用户AppId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 数据源创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 数据源最近一次更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 数据源同步失败原因
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 数据源绑定的计算引擎信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataEngines")]
+        [Newtonsoft.Json.JsonProperty("DataEngines")]
         public DataEngineInfo[] DataEngines{ get; set; }
 
         /// <summary>
         /// 创建人
         /// </summary>
-        [JsonProperty("UserAlias")]
+        [Newtonsoft.Json.JsonProperty("UserAlias")]
         public string UserAlias{ get; set; }
 
         /// <summary>
         /// 网络配置列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetworkConnectionSet")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionSet")]
         public NetworkConnection[] NetworkConnectionSet{ get; set; }
 
         /// <summary>
         /// 连通性状态：0（未测试，默认）、1（正常）、2（失败）
         /// </summary>
-        [JsonProperty("ConnectivityState")]
+        [Newtonsoft.Json.JsonProperty("ConnectivityState")]
         public ulong? ConnectivityState{ get; set; }
 
         /// <summary>
         /// 连通性测试提示信息
         /// </summary>
-        [JsonProperty("ConnectivityTips")]
+        [Newtonsoft.Json.JsonProperty("ConnectivityTips")]
         public string ConnectivityTips{ get; set; }
 
         /// <summary>
         /// 自定义参数
         /// </summary>
-        [JsonProperty("CustomConfig")]
+        [Newtonsoft.Json.JsonProperty("CustomConfig")]
         public CustomConfig[] CustomConfig{ get; set; }
 
         /// <summary>
         /// 是否允许回退
         /// </summary>
-        [JsonProperty("AllowRollback")]
+        [Newtonsoft.Json.JsonProperty("AllowRollback")]
         public bool? AllowRollback{ get; set; }
 
 

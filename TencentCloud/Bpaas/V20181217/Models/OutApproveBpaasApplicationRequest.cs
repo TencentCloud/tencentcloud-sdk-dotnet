@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bpaas.V20181217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutApproveBpaasApplicationRequest : AbstractModel
+    public class OutApproveBpaasApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态  1:通过  2:拒绝
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 审批单id
         /// </summary>
-        [JsonProperty("ApproveId")]
+        [Newtonsoft.Json.JsonProperty("ApproveId")]
         public ulong? ApproveId{ get; set; }
 
         /// <summary>
         /// 审批意见
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
 

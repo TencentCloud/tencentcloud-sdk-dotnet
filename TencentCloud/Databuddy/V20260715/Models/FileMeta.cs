@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileMeta : AbstractModel
+    public class FileMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件id</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>文件/文件夹名称</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>文件类型</p>
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// <p>创建时间，毫秒秒级时间戳</p><p>参数格式：时间戳</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p><p>参数格式：时间戳字符串</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>acl权限类型</p>
         /// </summary>
-        [JsonProperty("AllowActions")]
+        [Newtonsoft.Json.JsonProperty("AllowActions")]
         public string[] AllowActions{ get; set; }
 
         /// <summary>
         /// <p>是否收藏</p>
         /// </summary>
-        [JsonProperty("IsFavorite")]
+        [Newtonsoft.Json.JsonProperty("IsFavorite")]
         public bool? IsFavorite{ get; set; }
 
         /// <summary>
         /// <p>文件path</p>
         /// </summary>
-        [JsonProperty("PathName")]
+        [Newtonsoft.Json.JsonProperty("PathName")]
         public string PathName{ get; set; }
 
         /// <summary>
         /// <p>是否系统创建</p>
         /// </summary>
-        [JsonProperty("IsSystemGenerated")]
+        [Newtonsoft.Json.JsonProperty("IsSystemGenerated")]
         public bool? IsSystemGenerated{ get; set; }
 
 

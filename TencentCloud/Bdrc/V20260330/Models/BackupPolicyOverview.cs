@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupPolicyOverview : AbstractModel
+    public class BackupPolicyOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动备份策略总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 已绑定资源的策略数
         /// </summary>
-        [JsonProperty("BoundCount")]
+        [Newtonsoft.Json.JsonProperty("BoundCount")]
         public long? BoundCount{ get; set; }
 
         /// <summary>
         /// 未绑定任何资源的策略数
         /// </summary>
-        [JsonProperty("UnboundCount")]
+        [Newtonsoft.Json.JsonProperty("UnboundCount")]
         public long? UnboundCount{ get; set; }
 
 

@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PermissionComponent : AbstractModel
+    public class PermissionComponent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>权限值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// <p>可用性</p><p>枚举值：</p><ul><li>usable： 可用</li><li>visible： 可见</li><li>disabled： 不可用</li><li>hidden： 隐藏</li></ul><p>默认值：disabled</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IncludeType")]
+        [Newtonsoft.Json.JsonProperty("IncludeType")]
         public string IncludeType{ get; set; }
 
         /// <summary>
         /// <p>目标升级版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpgradeVersionType")]
+        [Newtonsoft.Json.JsonProperty("UpgradeVersionType")]
         public string UpgradeVersionType{ get; set; }
 
         /// <summary>
         /// <p>补充信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tips")]
+        [Newtonsoft.Json.JsonProperty("Tips")]
         public string Tips{ get; set; }
 
         /// <summary>
         /// <p>补充信息的key值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TipsKey")]
+        [Newtonsoft.Json.JsonProperty("TipsKey")]
         public string TipsKey{ get; set; }
 
 

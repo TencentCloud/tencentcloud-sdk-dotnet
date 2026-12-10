@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineItemInfo : AbstractModel
+    public class BaselineItemInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基线检测项ID
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public long? ItemId{ get; set; }
 
         /// <summary>
         /// 检测项名字
         /// </summary>
-        [JsonProperty("ItemName")]
+        [Newtonsoft.Json.JsonProperty("ItemName")]
         public string ItemName{ get; set; }
 
         /// <summary>
         /// 检测项所属规则的ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 检测项描述
         /// </summary>
-        [JsonProperty("ItemDesc")]
+        [Newtonsoft.Json.JsonProperty("ItemDesc")]
         public string ItemDesc{ get; set; }
 
         /// <summary>
         /// 检测项的修复方法
         /// </summary>
-        [JsonProperty("FixMethod")]
+        [Newtonsoft.Json.JsonProperty("FixMethod")]
         public string FixMethod{ get; set; }
 
         /// <summary>
         /// 检测项所属规则名字
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 危险等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 系统规则ID
         /// </summary>
-        [JsonProperty("SysRuleId")]
+        [Newtonsoft.Json.JsonProperty("SysRuleId")]
         public long? SysRuleId{ get; set; }
 
         /// <summary>
         /// 被引自定义规则信息
         /// </summary>
-        [JsonProperty("RelatedCustomRuleInfo")]
+        [Newtonsoft.Json.JsonProperty("RelatedCustomRuleInfo")]
         public BaselineCustomRuleIdName[] RelatedCustomRuleInfo{ get; set; }
 
 

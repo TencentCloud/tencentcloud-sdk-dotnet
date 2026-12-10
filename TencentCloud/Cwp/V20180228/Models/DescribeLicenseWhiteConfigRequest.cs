@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLicenseWhiteConfigRequest : AbstractModel
+    public class DescribeLicenseWhiteConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则名称,例如: cwp</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTokenPlanApiKeyUsageDetailRequest : AbstractModel
+    public class DescribeTokenPlanApiKeyUsageDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 套餐 ID。可通过DescribeTokenPlanList接口获取。
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// 起始时间，RFC3339 格式。不传默认为结束时间前 15 分钟。
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// 结束时间，RFC3339 格式。不传默认为当前时间。
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public string To{ get; set; }
 
         /// <summary>
         /// 排序方式。取值：asc（升序）、desc（降序），默认为 desc。
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// 返回条数，默认为 20，最大值为 100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 翻页上下文，首次查询不传，后续传入上次返回的 Context，直到 ListOver 为 true。
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// 按 API Key ID 精确过滤。最大 128 字符。与 ApiKeyName 至少需传入其一，都传时以 ApiKeyId 为准。可通过 DescribeTokenPlanApiKeyList 接口获取。
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
         /// 按 API Key 名称模糊过滤。最大 64 字符。与 ApiKeyId 至少需传入其一，都传时以 ApiKeyId 为准。
         /// </summary>
-        [JsonProperty("ApiKeyName")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyName")]
         public string ApiKeyName{ get; set; }
 
         /// <summary>
         /// 按模型 ID (Model ID) 精确过滤。需要按模型名称过滤时传入该字段。
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
 

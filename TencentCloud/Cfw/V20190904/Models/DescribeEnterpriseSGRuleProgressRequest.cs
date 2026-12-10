@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEnterpriseSGRuleProgressRequest : AbstractModel
+    public class DescribeEnterpriseSGRuleProgressRequest : TencentCloud.Common.AbstractModel
     {
         
 

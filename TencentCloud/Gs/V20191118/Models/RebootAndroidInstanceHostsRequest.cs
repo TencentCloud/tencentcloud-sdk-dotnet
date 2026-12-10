@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RebootAndroidInstanceHostsRequest : AbstractModel
+    public class RebootAndroidInstanceHostsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 宿主机序列号集合
         /// </summary>
-        [JsonProperty("HostSerialNumbers")]
+        [Newtonsoft.Json.JsonProperty("HostSerialNumbers")]
         public string[] HostSerialNumbers{ get; set; }
 
 

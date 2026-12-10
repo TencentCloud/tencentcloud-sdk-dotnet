@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VersionProvisionedConcurrencyInfo : AbstractModel
+    public class VersionProvisionedConcurrencyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设置的预置并发数。
         /// </summary>
-        [JsonProperty("AllocatedProvisionedConcurrencyNum")]
+        [Newtonsoft.Json.JsonProperty("AllocatedProvisionedConcurrencyNum")]
         public ulong? AllocatedProvisionedConcurrencyNum{ get; set; }
 
         /// <summary>
         /// 当前已完成预置的并发数。
         /// </summary>
-        [JsonProperty("AvailableProvisionedConcurrencyNum")]
+        [Newtonsoft.Json.JsonProperty("AvailableProvisionedConcurrencyNum")]
         public ulong? AvailableProvisionedConcurrencyNum{ get; set; }
 
         /// <summary>
         /// 预置任务状态，Done表示已完成，InProgress表示进行中，Failed表示部分或全部失败。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 对预置任务状态Status的说明。
         /// </summary>
-        [JsonProperty("StatusReason")]
+        [Newtonsoft.Json.JsonProperty("StatusReason")]
         public string StatusReason{ get; set; }
 
         /// <summary>
         /// 函数版本号
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// 预置并发定时任务。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerActions")]
+        [Newtonsoft.Json.JsonProperty("TriggerActions")]
         public TriggerAction[] TriggerActions{ get; set; }
 
 

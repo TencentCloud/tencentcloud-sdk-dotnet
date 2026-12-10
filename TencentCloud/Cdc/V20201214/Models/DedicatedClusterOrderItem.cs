@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DedicatedClusterOrderItem : AbstractModel
+    public class DedicatedClusterOrderItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专用集群类型id
         /// </summary>
-        [JsonProperty("DedicatedClusterTypeId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterTypeId")]
         public string DedicatedClusterTypeId{ get; set; }
 
         /// <summary>
         /// 支持的存储类型列表
         /// </summary>
-        [JsonProperty("SupportedStorageType")]
+        [Newtonsoft.Json.JsonProperty("SupportedStorageType")]
         public string[] SupportedStorageType{ get; set; }
 
         /// <summary>
         /// 支持的上连交换机的链路传输速率(GiB)
         /// </summary>
-        [JsonProperty("SupportedUplinkSpeed")]
+        [Newtonsoft.Json.JsonProperty("SupportedUplinkSpeed")]
         public long?[] SupportedUplinkSpeed{ get; set; }
 
         /// <summary>
         /// 支持的实例族列表
         /// </summary>
-        [JsonProperty("SupportedInstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("SupportedInstanceFamily")]
         public string[] SupportedInstanceFamily{ get; set; }
 
         /// <summary>
         /// 地板承重要求(KG)
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// 功率要求(KW)
         /// </summary>
-        [JsonProperty("PowerDraw")]
+        [Newtonsoft.Json.JsonProperty("PowerDraw")]
         public float? PowerDraw{ get; set; }
 
         /// <summary>
         /// 订单状态
         /// </summary>
-        [JsonProperty("SubOrderStatus")]
+        [Newtonsoft.Json.JsonProperty("SubOrderStatus")]
         public string SubOrderStatus{ get; set; }
 
         /// <summary>
         /// 订单创建的时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 子订单ID
         /// </summary>
-        [JsonProperty("SubOrderId")]
+        [Newtonsoft.Json.JsonProperty("SubOrderId")]
         public string SubOrderId{ get; set; }
 
         /// <summary>
         /// 关联的集群规格数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 规格简单描述
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 规格详细描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// CPU数
         /// </summary>
-        [JsonProperty("TotalCpu")]
+        [Newtonsoft.Json.JsonProperty("TotalCpu")]
         public long? TotalCpu{ get; set; }
 
         /// <summary>
         /// 内存数
         /// </summary>
-        [JsonProperty("TotalMem")]
+        [Newtonsoft.Json.JsonProperty("TotalMem")]
         public long? TotalMem{ get; set; }
 
         /// <summary>
         /// GPU数
         /// </summary>
-        [JsonProperty("TotalGpu")]
+        [Newtonsoft.Json.JsonProperty("TotalGpu")]
         public long? TotalGpu{ get; set; }
 
         /// <summary>
         /// 规格英文名
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// 规格展示
         /// </summary>
-        [JsonProperty("ComputeFormat")]
+        [Newtonsoft.Json.JsonProperty("ComputeFormat")]
         public string ComputeFormat{ get; set; }
 
         /// <summary>
         /// 规格类型
         /// </summary>
-        [JsonProperty("TypeFamily")]
+        [Newtonsoft.Json.JsonProperty("TypeFamily")]
         public string TypeFamily{ get; set; }
 
         /// <summary>
         /// 0未支付，1已支付
         /// </summary>
-        [JsonProperty("SubOrderPayStatus")]
+        [Newtonsoft.Json.JsonProperty("SubOrderPayStatus")]
         public long? SubOrderPayStatus{ get; set; }
 
 

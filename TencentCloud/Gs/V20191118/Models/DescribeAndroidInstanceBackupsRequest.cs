@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAndroidInstanceBackupsRequest : AbstractModel
+    public class DescribeAndroidInstanceBackupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份ID列表
         /// </summary>
-        [JsonProperty("BackupIds")]
+        [Newtonsoft.Json.JsonProperty("BackupIds")]
         public string[] BackupIds{ get; set; }
 
         /// <summary>
         /// 分页偏移
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 每页数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

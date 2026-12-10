@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCmqQueueDetailRequest : AbstractModel
+    public class DescribeCmqQueueDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 精确匹配QueueName
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
 

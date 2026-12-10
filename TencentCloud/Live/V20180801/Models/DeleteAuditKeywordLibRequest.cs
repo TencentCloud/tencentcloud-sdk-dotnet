@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAuditKeywordLibRequest : AbstractModel
+    public class DeleteAuditKeywordLibRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>词库 Id。</p>
         /// </summary>
-        [JsonProperty("LibId")]
+        [Newtonsoft.Json.JsonProperty("LibId")]
         public string LibId{ get; set; }
 
 

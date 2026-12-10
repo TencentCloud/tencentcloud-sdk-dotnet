@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationTokenRequest : AbstractModel
+    public class CreateApplicationTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public ulong? ApplicationId{ get; set; }
 
         /// <summary>
         /// 一个随机数或者时间戳，用于防止重放攻击，每个请求唯一，建议用uuid
         /// </summary>
-        [JsonProperty("Nonce")]
+        [Newtonsoft.Json.JsonProperty("Nonce")]
         public string Nonce{ get; set; }
 
         /// <summary>
         /// 租户id
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public ulong? TenantId{ get; set; }
 
         /// <summary>
         /// 请求时间，当前时间的unix毫秒时间戳
         /// </summary>
-        [JsonProperty("RequestTime")]
+        [Newtonsoft.Json.JsonProperty("RequestTime")]
         public ulong? RequestTime{ get; set; }
 
         /// <summary>
         /// 签名方法见用户使用文档
         /// </summary>
-        [JsonProperty("Signature")]
+        [Newtonsoft.Json.JsonProperty("Signature")]
         public string Signature{ get; set; }
 
 

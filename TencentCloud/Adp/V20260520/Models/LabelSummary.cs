@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelSummary : AbstractModel
+    public class LabelSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标签 ID</p>
         /// </summary>
-        [JsonProperty("LabelId")]
+        [Newtonsoft.Json.JsonProperty("LabelId")]
         public string LabelId{ get; set; }
 
         /// <summary>
         /// <p>元数据配置（该标签被设置为元数据时的配置信息）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaValue")]
+        [Newtonsoft.Json.JsonProperty("MetaValue")]
         public MetaValue MetaValue{ get; set; }
 
         /// <summary>
         /// <p>标签名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>引用该标签的资源数</p>
         /// </summary>
-        [JsonProperty("RefCount")]
+        [Newtonsoft.Json.JsonProperty("RefCount")]
         public ulong? RefCount{ get; set; }
 
         /// <summary>
         /// <p>标签值（标准词 + 同义词列表）</p>
         /// </summary>
-        [JsonProperty("TermList")]
+        [Newtonsoft.Json.JsonProperty("TermList")]
         public LabelTerm[] TermList{ get; set; }
 
         /// <summary>
         /// <p>标签值总数</p>
         /// </summary>
-        [JsonProperty("TermTotalCount")]
+        [Newtonsoft.Json.JsonProperty("TermTotalCount")]
         public ulong? TermTotalCount{ get; set; }
 
 

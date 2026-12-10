@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAuditKeywordsRequest : AbstractModel
+    public class CreateAuditKeywordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>关键词列表。</p>
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public AuditKeyword[] Keywords{ get; set; }
 
         /// <summary>
         /// <p>直播审核词库Id。</p>
         /// </summary>
-        [JsonProperty("LibId")]
+        [Newtonsoft.Json.JsonProperty("LibId")]
         public string LibId{ get; set; }
 
 

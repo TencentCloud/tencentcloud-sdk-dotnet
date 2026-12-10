@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupPlansRequest : AbstractModel
+    public class DescribeBackupPlansRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤条件，备份计划 ID。
         /// </summary>
-        [JsonProperty("BackupPlanId")]
+        [Newtonsoft.Json.JsonProperty("BackupPlanId")]
         public string BackupPlanId{ get; set; }
 
         /// <summary>
         /// 过滤条件，备份计划状态。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
         /// 过滤条件，数据库类型。
         /// </summary>
-        [JsonProperty("DatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DatabaseType")]
         public string[] DatabaseType{ get; set; }
 
         /// <summary>
         /// 过滤条件，接入访问类型。
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string[] AccessType{ get; set; }
 
         /// <summary>
         /// 过滤条件，备份计划名称。
         /// </summary>
-        [JsonProperty("BackupPlanName")]
+        [Newtonsoft.Json.JsonProperty("BackupPlanName")]
         public string BackupPlanName{ get; set; }
 
         /// <summary>
         /// 过滤条件，标签键值。
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
         /// <summary>
         /// 分页参数。取值范围为(0, 100]，默认值为20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页参数。默认值为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

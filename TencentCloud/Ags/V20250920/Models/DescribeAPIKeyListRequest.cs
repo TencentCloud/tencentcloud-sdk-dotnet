@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAPIKeyListRequest : AbstractModel
+    public class DescribeAPIKeyListRequest : TencentCloud.Common.AbstractModel
     {
         
 

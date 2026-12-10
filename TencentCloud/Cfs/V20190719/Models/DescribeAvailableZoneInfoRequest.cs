@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAvailableZoneInfoRequest : AbstractModel
+    public class DescribeAvailableZoneInfoRequest : TencentCloud.Common.AbstractModel
     {
         
 

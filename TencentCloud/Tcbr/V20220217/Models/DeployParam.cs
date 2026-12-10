@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployParam : AbstractModel
+    public class DeployParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部署类型：package/image/repository/pipeline/jar/war
         /// </summary>
-        [JsonProperty("DeployType")]
+        [Newtonsoft.Json.JsonProperty("DeployType")]
         public string DeployType{ get; set; }
 
         /// <summary>
         /// 部署类型为image时传入
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 部署类型为package时传入
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 部署类型为package时传入
         /// </summary>
-        [JsonProperty("PackageVersion")]
+        [Newtonsoft.Json.JsonProperty("PackageVersion")]
         public string PackageVersion{ get; set; }
 
         /// <summary>
         /// 部署备注
         /// </summary>
-        [JsonProperty("DeployRemark")]
+        [Newtonsoft.Json.JsonProperty("DeployRemark")]
         public string DeployRemark{ get; set; }
 
         /// <summary>
         /// 代码仓库信息
         /// </summary>
-        [JsonProperty("RepoInfo")]
+        [Newtonsoft.Json.JsonProperty("RepoInfo")]
         public RepositoryInfo RepoInfo{ get; set; }
 
         /// <summary>
         /// 无Dockerfile时填写
         /// </summary>
-        [JsonProperty("BuildPacks")]
+        [Newtonsoft.Json.JsonProperty("BuildPacks")]
         public BuildPacksInfo BuildPacks{ get; set; }
 
         /// <summary>
         /// 发布类型 GRAY | FULL
         /// </summary>
-        [JsonProperty("ReleaseType")]
+        [Newtonsoft.Json.JsonProperty("ReleaseType")]
         public string ReleaseType{ get; set; }
 
 

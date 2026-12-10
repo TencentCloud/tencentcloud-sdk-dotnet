@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRemediationRequest : AbstractModel
+    public class CreateRemediationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则 ID</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>修正类型取值：   SCF：云函数（自定义修正）。</p>
         /// </summary>
-        [JsonProperty("RemediationType")]
+        [Newtonsoft.Json.JsonProperty("RemediationType")]
         public string RemediationType{ get; set; }
 
         /// <summary>
         /// <p>修正模板 ID</p>
         /// </summary>
-        [JsonProperty("RemediationTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RemediationTemplateId")]
         public string RemediationTemplateId{ get; set; }
 
         /// <summary>
         /// <p>修正执行方式。<br>取值：   MANUAL_EXECUTION：手动执行</p>
         /// </summary>
-        [JsonProperty("InvokeType")]
+        [Newtonsoft.Json.JsonProperty("InvokeType")]
         public string InvokeType{ get; set; }
 
         /// <summary>
         /// <p>执行修正的模板来源<br>CUSTOM：自定义模板。</p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSocAlertListRequest : AbstractModel
+    public class DescribeSocAlertListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
         /// <summary>
         /// 1:急需关注 2.重保监控 3.全量告警
         /// </summary>
-        [JsonProperty("Scenes")]
+        [Newtonsoft.Json.JsonProperty("Scenes")]
         public long? Scenes{ get; set; }
 
         /// <summary>
         /// 查询参数
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public QueryFilter[] Filter{ get; set; }
 
         /// <summary>
         /// 排序参数
         /// </summary>
-        [JsonProperty("Sorter")]
+        [Newtonsoft.Json.JsonProperty("Sorter")]
         public QuerySort[] Sorter{ get; set; }
 
         /// <summary>
         /// 是否导出；默认为否，如量级超过1000，则使用单独的导出接口
         /// </summary>
-        [JsonProperty("ExportFlag")]
+        [Newtonsoft.Json.JsonProperty("ExportFlag")]
         public bool? ExportFlag{ get; set; }
 
 

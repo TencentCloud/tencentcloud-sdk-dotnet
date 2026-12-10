@@ -18,25 +18,22 @@
 namespace TencentCloud.Adp.V20260520
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Adp.V20260520.Models;
 
-   public class AdpClient : AbstractClient{
+   public class AdpClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "adp.tencentcloudapi.com";
        private const string version = "2026-05-20";
-       private const string sdkVersion = "SDK_NET_3.0.1548";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public AdpClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public AdpClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Adp.V20260520
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public AdpClient(Credential credential, string region, ClientProfile profile)
+        public AdpClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -1904,7 +1901,7 @@ namespace TencentCloud.Adp.V20260520
         }
 
         /// <summary>
-        /// 查询 QA 详情
+        /// 查询问答详情
         /// </summary>
         /// <param name="req"><see cref="DescribeQARequest"/></param>
         /// <returns><see cref="DescribeQAResponse"/></returns>
@@ -1914,7 +1911,7 @@ namespace TencentCloud.Adp.V20260520
         }
 
         /// <summary>
-        /// 查询 QA 详情
+        /// 查询问答详情
         /// </summary>
         /// <param name="req"><see cref="DescribeQARequest"/></param>
         /// <returns><see cref="DescribeQAResponse"/></returns>
@@ -1925,7 +1922,7 @@ namespace TencentCloud.Adp.V20260520
         }
 
         /// <summary>
-        /// 查询 QA 列表
+        /// 查询问答列表
         /// </summary>
         /// <param name="req"><see cref="DescribeQASummaryListRequest"/></param>
         /// <returns><see cref="DescribeQASummaryListResponse"/></returns>
@@ -1935,7 +1932,7 @@ namespace TencentCloud.Adp.V20260520
         }
 
         /// <summary>
-        /// 查询 QA 列表
+        /// 查询问答列表
         /// </summary>
         /// <param name="req"><see cref="DescribeQASummaryListRequest"/></param>
         /// <returns><see cref="DescribeQASummaryListResponse"/></returns>

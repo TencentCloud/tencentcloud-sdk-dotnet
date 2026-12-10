@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L7RuleHealth : AbstractModel
+    public class L7RuleHealth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置状态，0： 正常，1：配置中，2：配置失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// =1表示开启；=0表示关闭
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 检查目录的URL，默认为/
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 检测间隔时间，单位秒
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// 健康阈值，单位次
         /// </summary>
-        [JsonProperty("AliveNum")]
+        [Newtonsoft.Json.JsonProperty("AliveNum")]
         public ulong? AliveNum{ get; set; }
 
         /// <summary>
         /// 不健康阈值，单位次
         /// </summary>
-        [JsonProperty("KickNum")]
+        [Newtonsoft.Json.JsonProperty("KickNum")]
         public ulong? KickNum{ get; set; }
 
         /// <summary>
         /// HTTP请求方式，取值[HEAD,GET]
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 健康检查判定正常状态码，1xx =1, 2xx=2, 3xx=4, 4xx=8,5xx=16，多个状态码值加和
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public ulong? StatusCode{ get; set; }
 
         /// <summary>
         /// 是否同时下发http和https规则健康检查配置
         /// </summary>
-        [JsonProperty("ProtocolFlag")]
+        [Newtonsoft.Json.JsonProperty("ProtocolFlag")]
         public ulong? ProtocolFlag{ get; set; }
 
         /// <summary>
         /// 被动探测开关，=1表示开启；=0表示关闭
         /// </summary>
-        [JsonProperty("PassiveEnable")]
+        [Newtonsoft.Json.JsonProperty("PassiveEnable")]
         public ulong? PassiveEnable{ get; set; }
 
         /// <summary>
         /// 被动探测不健康屏蔽时间
         /// </summary>
-        [JsonProperty("BlockInter")]
+        [Newtonsoft.Json.JsonProperty("BlockInter")]
         public ulong? BlockInter{ get; set; }
 
         /// <summary>
         /// 被动探测不健康统计间隔
         /// </summary>
-        [JsonProperty("FailedCountInter")]
+        [Newtonsoft.Json.JsonProperty("FailedCountInter")]
         public ulong? FailedCountInter{ get; set; }
 
         /// <summary>
         /// 被动探测不健康阈值
         /// </summary>
-        [JsonProperty("FailedThreshold")]
+        [Newtonsoft.Json.JsonProperty("FailedThreshold")]
         public ulong? FailedThreshold{ get; set; }
 
         /// <summary>
         /// 被动探测判定正常状态码，1xx =1, 2xx=2, 3xx=4, 4xx=8,5xx=16，多个状态码值加和
         /// </summary>
-        [JsonProperty("PassiveStatusCode")]
+        [Newtonsoft.Json.JsonProperty("PassiveStatusCode")]
         public ulong? PassiveStatusCode{ get; set; }
 
         /// <summary>
         /// 被动探测配置状态，0： 正常，1：配置中，2：配置失败
         /// </summary>
-        [JsonProperty("PassiveStatus")]
+        [Newtonsoft.Json.JsonProperty("PassiveStatus")]
         public ulong? PassiveStatus{ get; set; }
 
 

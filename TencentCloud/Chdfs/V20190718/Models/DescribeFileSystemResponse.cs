@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Chdfs.V20190718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFileSystemResponse : AbstractModel
+    public class DescribeFileSystemResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统
         /// </summary>
-        [JsonProperty("FileSystem")]
+        [Newtonsoft.Json.JsonProperty("FileSystem")]
         public FileSystem FileSystem{ get; set; }
 
         /// <summary>
         /// 文件系统已使用容量（已弃用）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSystemCapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("FileSystemCapacityUsed")]
         public ulong? FileSystemCapacityUsed{ get; set; }
 
         /// <summary>
         /// 已使用容量（byte），包括标准和归档存储
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("CapacityUsed")]
         public ulong? CapacityUsed{ get; set; }
 
         /// <summary>
         /// 已使用归档存储容量（byte）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ArchiveCapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("ArchiveCapacityUsed")]
         public ulong? ArchiveCapacityUsed{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

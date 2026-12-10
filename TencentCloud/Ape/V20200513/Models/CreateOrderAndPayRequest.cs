@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ape.V20200513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrderAndPayRequest : AbstractModel
+    public class CreateOrderAndPayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片ID
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public ulong? ImageId{ get; set; }
 
         /// <summary>
         /// 授权人ID
         /// </summary>
-        [JsonProperty("AuthUserId")]
+        [Newtonsoft.Json.JsonProperty("AuthUserId")]
         public string AuthUserId{ get; set; }
 
         /// <summary>
         /// 售卖组合id
         /// </summary>
-        [JsonProperty("MarshalId")]
+        [Newtonsoft.Json.JsonProperty("MarshalId")]
         public ulong? MarshalId{ get; set; }
 
 

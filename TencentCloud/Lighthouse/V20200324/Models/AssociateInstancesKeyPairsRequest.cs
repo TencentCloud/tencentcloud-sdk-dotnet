@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateInstancesKeyPairsRequest : AbstractModel
+    public class AssociateInstancesKeyPairsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 密钥对 ID 列表，每次请求批量密钥对的上限为 100。可通过[DescribeKeyPairs](https://cloud.tencent.com/document/api/1207/55540)接口返回值中的KeyId获取。
         /// </summary>
-        [JsonProperty("KeyIds")]
+        [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }
 
         /// <summary>
         /// 实例 ID 列表。每次请求批量实例的上限为 100。可通过[DescribeInstances](https://cloud.tencent.com/document/api/1207/47573)接口返回值中的InstanceId获取。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// ONLINE - 在线绑定，不需要关机。
         /// OFFLINE - 离线绑定，会对实例进行关机。
         /// </summary>
-        [JsonProperty("AssociateType")]
+        [Newtonsoft.Json.JsonProperty("AssociateType")]
         public string AssociateType{ get; set; }
 
         /// <summary>
         /// 绑定的用户名。当 AssociateType 为 OFFLINE 时，不支持该参数。
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
 

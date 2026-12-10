@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageStats : AbstractModel
+    public class UsageStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>[tokens / apikey_usage 族] 时间周期内的累计总 token 数。</p>
         /// </summary>
-        [JsonProperty("TotalToken")]
+        [Newtonsoft.Json.JsonProperty("TotalToken")]
         public long? TotalToken{ get; set; }
 
         /// <summary>
         /// <p>[tokens / apikey_usage 族] 时间周期内的累计输入 token 数。</p>
         /// </summary>
-        [JsonProperty("InputTotalToken")]
+        [Newtonsoft.Json.JsonProperty("InputTotalToken")]
         public long? InputTotalToken{ get; set; }
 
         /// <summary>
         /// <p>[tokens / apikey_usage 族] 时间周期内的累计输出 token 数。</p>
         /// </summary>
-        [JsonProperty("OutputTotalToken")]
+        [Newtonsoft.Json.JsonProperty("OutputTotalToken")]
         public long? OutputTotalToken{ get; set; }
 
         /// <summary>
         /// <p>[tokens / apikey_usage 族] 时间周期内的累计读缓存 token 数（命中缓存部分）注意：CacheTotalToken 是 InputTotalToken 的子集（已包含在内）。</p>
         /// </summary>
-        [JsonProperty("CacheTotalToken")]
+        [Newtonsoft.Json.JsonProperty("CacheTotalToken")]
         public long? CacheTotalToken{ get; set; }
 
         /// <summary>
         /// <p>[search 族] 时间周期内的累计联网搜索请求数</p>
         /// </summary>
-        [JsonProperty("SearchRequestCount")]
+        [Newtonsoft.Json.JsonProperty("SearchRequestCount")]
         public long? SearchRequestCount{ get; set; }
 
         /// <summary>
         /// <p>[search 族] 时间周期内的累计搜索引擎调用次数</p>
         /// </summary>
-        [JsonProperty("SearchCount")]
+        [Newtonsoft.Json.JsonProperty("SearchCount")]
         public long? SearchCount{ get; set; }
 
         /// <summary>
         /// <p>[apikey_usage 族] 时间周期内的累计请求次数</p>
         /// </summary>
-        [JsonProperty("RequestCount")]
+        [Newtonsoft.Json.JsonProperty("RequestCount")]
         public long? RequestCount{ get; set; }
 
         /// <summary>
         /// <p>[apikey_usage 族] 时间周期内的累计请求失败次数</p>
         /// </summary>
-        [JsonProperty("RequestFailCount")]
+        [Newtonsoft.Json.JsonProperty("RequestFailCount")]
         public long? RequestFailCount{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateQualityRuleVO : AbstractModel
+    public class CreateQualityRuleVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作结果文案
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
         /// <summary>
         /// 单条数据新增结果对象
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public QualityRuleCreateResult[] Results{ get; set; }
 
         /// <summary>
         /// 总新增条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SumCount")]
+        [Newtonsoft.Json.JsonProperty("SumCount")]
         public ulong? SumCount{ get; set; }
 
         /// <summary>
         /// 新增成功条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public ulong? SuccessCount{ get; set; }
 
         /// <summary>
         /// 新增失败条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCount")]
         public ulong? FailedCount{ get; set; }
 
         /// <summary>
         /// 新增成功的 ruleId集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessRuleIds")]
+        [Newtonsoft.Json.JsonProperty("SuccessRuleIds")]
         public ulong?[] SuccessRuleIds{ get; set; }
 
 

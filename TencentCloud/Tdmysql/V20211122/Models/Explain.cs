@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Explain : AbstractModel
+    public class Explain : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标识符</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>查询类型</p><p>枚举值：</p><ul><li>SIMPLE： 没有子查询和 UNION 的普通查询，单表或普通 JOIN 都是 SIMPLE。</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SelectType")]
+        [Newtonsoft.Json.JsonProperty("SelectType")]
         public string SelectType{ get; set; }
 
         /// <summary>
         /// <p>表名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// <p>分区</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public string Partitions{ get; set; }
 
         /// <summary>
         /// <p>访问类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>可能使用的索引</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PossibleKeys")]
+        [Newtonsoft.Json.JsonProperty("PossibleKeys")]
         public string PossibleKeys{ get; set; }
 
         /// <summary>
         /// <p>实际使用的索引</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>使用的索引长度</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KeyLen")]
+        [Newtonsoft.Json.JsonProperty("KeyLen")]
         public string KeyLen{ get; set; }
 
         /// <summary>
         /// <p>与索引比较的列或常量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ref")]
+        [Newtonsoft.Json.JsonProperty("Ref")]
         public string Ref{ get; set; }
 
         /// <summary>
         /// <p>估算扫描行数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Rows")]
+        [Newtonsoft.Json.JsonProperty("Rows")]
         public string Rows{ get; set; }
 
         /// <summary>
         /// <p>条件过滤后剩余行的估算百分比</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Filtered")]
+        [Newtonsoft.Json.JsonProperty("Filtered")]
         public string Filtered{ get; set; }
 
         /// <summary>
         /// <p>附加信息，如 Using index、Using filesort 等</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Extra")]
+        [Newtonsoft.Json.JsonProperty("Extra")]
         public string Extra{ get; set; }
 
 

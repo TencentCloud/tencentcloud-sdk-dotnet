@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourcePackageInfo : AbstractModel
+    public class ResourcePackageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>套餐类型</p><p>枚举值：</p><ul><li>1： 免费版</li><li>2： 专业版</li><li>3： 企业版</li></ul>
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public ulong? PackageType{ get; set; }
 
         /// <summary>
         /// <p>资源包总量</p>
         /// </summary>
-        [JsonProperty("ResourceTotal")]
+        [Newtonsoft.Json.JsonProperty("ResourceTotal")]
         public long? ResourceTotal{ get; set; }
 
         /// <summary>
         /// <p>资源包用量</p>
         /// </summary>
-        [JsonProperty("ResourceUsage")]
+        [Newtonsoft.Json.JsonProperty("ResourceUsage")]
         public float? ResourceUsage{ get; set; }
 
         /// <summary>
         /// <p>知识库容量</p>
         /// </summary>
-        [JsonProperty("KnowledgeCapacity")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeCapacity")]
         public float? KnowledgeCapacity{ get; set; }
 
         /// <summary>
         /// <p>知识库用量</p>
         /// </summary>
-        [JsonProperty("KnowledgeUsage")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeUsage")]
         public float? KnowledgeUsage{ get; set; }
 
         /// <summary>
         /// <p>资源包状态</p><p>枚举值：</p><ul><li>1： 正常</li><li>3： 已到期</li><li>4： 即将到期</li></ul>
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public ulong? ResourceStatus{ get; set; }
 
         /// <summary>
         /// <p>云盘容量</p><p>单位：GB</p>
         /// </summary>
-        [JsonProperty("CloudDiskCapacity")]
+        [Newtonsoft.Json.JsonProperty("CloudDiskCapacity")]
         public float? CloudDiskCapacity{ get; set; }
 
         /// <summary>
         /// <p>云盘用量</p><p>单位：GB</p>
         /// </summary>
-        [JsonProperty("CloudDiskUsage")]
+        [Newtonsoft.Json.JsonProperty("CloudDiskUsage")]
         public float? CloudDiskUsage{ get; set; }
 
 

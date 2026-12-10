@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupSummaryRequest : AbstractModel
+    public class DescribeBackupSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
 

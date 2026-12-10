@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityContext : AbstractModel
+    public class SecurityContext : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全能力清单
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Capabilities")]
+        [Newtonsoft.Json.JsonProperty("Capabilities")]
         public Capabilities Capabilities{ get; set; }
 
 

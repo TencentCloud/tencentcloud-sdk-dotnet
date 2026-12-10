@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserAgentFilterRule : AbstractModel
+    public class UserAgentFilterRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,28 +30,28 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// path: 根据完整访问路径生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// 访问路径生效内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
         /// <summary>
         /// UserAgent列表，UserAgent 个数不能超过 10个
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserAgents")]
+        [Newtonsoft.Json.JsonProperty("UserAgents")]
         public string[] UserAgents{ get; set; }
 
         /// <summary>
         /// 黑名单或白名单，blacklist或whitelist
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public string FilterType{ get; set; }
 
 

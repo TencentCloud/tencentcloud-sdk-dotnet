@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBgpInstancesRequest : AbstractModel
+    public class DescribeBgpInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("FilterRegion")]
+        [Newtonsoft.Json.JsonProperty("FilterRegion")]
         public string FilterRegion{ get; set; }
 
         /// <summary>
         /// ["bgp-0000041i"]
         /// </summary>
-        [JsonProperty("FilterInstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceIdList")]
         public string[] FilterInstanceIdList{ get; set; }
 
         /// <summary>
         /// [{}]
         /// </summary>
-        [JsonProperty("FilterTag")]
+        [Newtonsoft.Json.JsonProperty("FilterTag")]
         public TagInfo[] FilterTag{ get; set; }
 
         /// <summary>
         /// 分页数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

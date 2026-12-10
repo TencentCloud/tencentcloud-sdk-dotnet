@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CameraExtendInfoRes : AbstractModel
+    public class CameraExtendInfoRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储方式 (nvr或cosmtav)
         /// </summary>
-        [JsonProperty("SaveType")]
+        [Newtonsoft.Json.JsonProperty("SaveType")]
         public string SaveType{ get; set; }
 
         /// <summary>
         /// 云存储天数（save_type是cosmtav时这个参数才有效）
         /// </summary>
-        [JsonProperty("SaveDay")]
+        [Newtonsoft.Json.JsonProperty("SaveDay")]
         public long? SaveDay{ get; set; }
 
         /// <summary>
         /// 实时分辨率
         /// </summary>
-        [JsonProperty("LiveResolution")]
+        [Newtonsoft.Json.JsonProperty("LiveResolution")]
         public long? LiveResolution{ get; set; }
 
         /// <summary>
         /// 历史分辨率
         /// </summary>
-        [JsonProperty("HistoryResolution")]
+        [Newtonsoft.Json.JsonProperty("HistoryResolution")]
         public long? HistoryResolution{ get; set; }
 
 

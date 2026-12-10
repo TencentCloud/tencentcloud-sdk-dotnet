@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConversationMessageListResponse : AbstractModel
+    public class DescribeConversationMessageListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>第一个记录 ID</p>
         /// </summary>
-        [JsonProperty("FirstRecordId")]
+        [Newtonsoft.Json.JsonProperty("FirstRecordId")]
         public string FirstRecordId{ get; set; }
 
         /// <summary>
         /// <p>更新消息方向是否还有更多</p>
         /// </summary>
-        [JsonProperty("HasMoreAfter")]
+        [Newtonsoft.Json.JsonProperty("HasMoreAfter")]
         public bool? HasMoreAfter{ get; set; }
 
         /// <summary>
         /// <p>更早消息方向是否还有更多</p>
         /// </summary>
-        [JsonProperty("HasMoreBefore")]
+        [Newtonsoft.Json.JsonProperty("HasMoreBefore")]
         public bool? HasMoreBefore{ get; set; }
 
         /// <summary>
         /// <p>最后一个记录 ID</p>
         /// </summary>
-        [JsonProperty("LastRecordId")]
+        [Newtonsoft.Json.JsonProperty("LastRecordId")]
         public string LastRecordId{ get; set; }
 
         /// <summary>
         /// <p>消息列表</p>
         /// </summary>
-        [JsonProperty("MessageList")]
+        [Newtonsoft.Json.JsonProperty("MessageList")]
         public ConversationMessage[] MessageList{ get; set; }
 
         /// <summary>
         /// <p>消息列表</p>
         /// </summary>
-        [JsonProperty("Messages")]
+        [Newtonsoft.Json.JsonProperty("Messages")]
         [System.Obsolete]
         public ConversationMessage[] Messages{ get; set; }
 
@@ -65,20 +63,20 @@ namespace TencentCloud.Adp.V20260520.Models
         /// <p>单次对话记录统计列表，与 message_list 通过 record_id / related_record_id 关联</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecordSummaryList")]
+        [Newtonsoft.Json.JsonProperty("RecordSummaryList")]
         public ConversationRecordSummary[] RecordSummaryList{ get; set; }
 
         /// <summary>
         /// <p>最近一次重置信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResetInfo")]
+        [Newtonsoft.Json.JsonProperty("ResetInfo")]
         public ConversationResetInfo ResetInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAttackOverviewRequest : AbstractModel
+    public class DescribeAttackOverviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询开始时间
         /// </summary>
-        [JsonProperty("FromTime")]
+        [Newtonsoft.Json.JsonProperty("FromTime")]
         public string FromTime{ get; set; }
 
         /// <summary>
         /// 查询结束时间
         /// </summary>
-        [JsonProperty("ToTime")]
+        [Newtonsoft.Json.JsonProperty("ToTime")]
         public string ToTime{ get; set; }
 
         /// <summary>
         /// 客户的Appid
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// 被查询的域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 只有两个值有效，sparta-waf，clb-waf，不传则不过滤
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// WAF实例ID，不传则不过滤
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
 

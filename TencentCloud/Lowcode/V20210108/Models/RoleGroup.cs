@@ -17,58 +17,56 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoleGroup : AbstractModel
+    public class RoleGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限组id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 权限组名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 权限组标识
         /// </summary>
-        [JsonProperty("GroupIdentity")]
+        [Newtonsoft.Json.JsonProperty("GroupIdentity")]
         public string GroupIdentity{ get; set; }
 
         /// <summary>
         /// 权限组描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupDesc")]
+        [Newtonsoft.Json.JsonProperty("GroupDesc")]
         public string GroupDesc{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 角色数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoleList")]
+        [Newtonsoft.Json.JsonProperty("RoleList")]
         public WedaRole[] RoleList{ get; set; }
 
 

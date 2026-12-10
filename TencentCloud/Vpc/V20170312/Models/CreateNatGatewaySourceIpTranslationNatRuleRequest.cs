@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNatGatewaySourceIpTranslationNatRuleRequest : AbstractModel
+    public class CreateNatGatewaySourceIpTranslationNatRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT网关的ID，形如："nat-df45454"
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// NAT网关的SNAT转换规则
         /// </summary>
-        [JsonProperty("SourceIpTranslationNatRules")]
+        [Newtonsoft.Json.JsonProperty("SourceIpTranslationNatRules")]
         public SourceIpTranslationNatRule[] SourceIpTranslationNatRules{ get; set; }
 
 

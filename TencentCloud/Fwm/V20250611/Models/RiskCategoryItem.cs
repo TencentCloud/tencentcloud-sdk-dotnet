@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskCategoryItem : AbstractModel
+    public class RiskCategoryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险大类ID
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// 风险大类名称
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// 风险子类ID
         /// </summary>
-        [JsonProperty("SubcategoryId")]
+        [Newtonsoft.Json.JsonProperty("SubcategoryId")]
         public string SubcategoryId{ get; set; }
 
         /// <summary>
         /// 风险子类名称
         /// </summary>
-        [JsonProperty("SubcategoryName")]
+        [Newtonsoft.Json.JsonProperty("SubcategoryName")]
         public string SubcategoryName{ get; set; }
 
         /// <summary>
         /// 风险等级(0-低危,1-中危,2-高危)
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// 风险等级名称(低/中/高)
         /// </summary>
-        [JsonProperty("RiskLevelName")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelName")]
         public string RiskLevelName{ get; set; }
 
         /// <summary>
         /// 风险描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 处置建议
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 该类风险的规则数量
         /// </summary>
-        [JsonProperty("RuleCount")]
+        [Newtonsoft.Json.JsonProperty("RuleCount")]
         public long? RuleCount{ get; set; }
 
         /// <summary>
         /// 已处置数量
         /// </summary>
-        [JsonProperty("TreatedCount")]
+        [Newtonsoft.Json.JsonProperty("TreatedCount")]
         public long? TreatedCount{ get; set; }
 
         /// <summary>
         /// 已忽略数量
         /// </summary>
-        [JsonProperty("IgnoredCount")]
+        [Newtonsoft.Json.JsonProperty("IgnoredCount")]
         public long? IgnoredCount{ get; set; }
 
         /// <summary>
         /// 待整改数量
         /// </summary>
-        [JsonProperty("UntreatedCount")]
+        [Newtonsoft.Json.JsonProperty("UntreatedCount")]
         public long? UntreatedCount{ get; set; }
 
         /// <summary>
         /// 整改率(百分比字符串)
         /// </summary>
-        [JsonProperty("DisposalRate")]
+        [Newtonsoft.Json.JsonProperty("DisposalRate")]
         public ulong? DisposalRate{ get; set; }
 
         /// <summary>
@@ -108,7 +106,7 @@ namespace TencentCloud.Fwm.V20250611.Models
         /// 0: 无风险
         /// 1: 有风险
         /// </summary>
-        [JsonProperty("HasRisk")]
+        [Newtonsoft.Json.JsonProperty("HasRisk")]
         public long? HasRisk{ get; set; }
 
         /// <summary>
@@ -117,7 +115,7 @@ namespace TencentCloud.Fwm.V20250611.Models
         /// Incomplete： 未整改完成（整改率 < 100%）
         /// -：未体检/无数据
         /// </summary>
-        [JsonProperty("RemediationStatus")]
+        [Newtonsoft.Json.JsonProperty("RemediationStatus")]
         public string RemediationStatus{ get; set; }
 
 

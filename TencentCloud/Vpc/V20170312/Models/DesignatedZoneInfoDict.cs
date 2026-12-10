@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DesignatedZoneInfoDict : AbstractModel
+    public class DesignatedZoneInfoDict : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区Id
         /// </summary>
-        [JsonProperty("DesignatedZone")]
+        [Newtonsoft.Json.JsonProperty("DesignatedZone")]
         public string DesignatedZone{ get; set; }
 
         /// <summary>
         /// 可用区名称
         /// </summary>
-        [JsonProperty("DesignatedZoneName")]
+        [Newtonsoft.Json.JsonProperty("DesignatedZoneName")]
         public string DesignatedZoneName{ get; set; }
 
         /// <summary>
         /// 可用区类型
         /// </summary>
-        [JsonProperty("DesignatedZoneType")]
+        [Newtonsoft.Json.JsonProperty("DesignatedZoneType")]
         public string DesignatedZoneType{ get; set; }
 
 

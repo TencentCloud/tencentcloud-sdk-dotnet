@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstancePostResp : AbstractModel
+    public class CreateInstancePostResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回的code，0为正常，非0为错误
         /// </summary>
-        [JsonProperty("ReturnCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public string ReturnCode{ get; set; }
 
         /// <summary>
         /// 接口返回消息，当接口报错时提示错误信息
         /// </summary>
-        [JsonProperty("ReturnMessage")]
+        [Newtonsoft.Json.JsonProperty("ReturnMessage")]
         public string ReturnMessage{ get; set; }
 
         /// <summary>
         /// 返回的Data数据
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public CreateInstancePostData Data{ get; set; }
 
 

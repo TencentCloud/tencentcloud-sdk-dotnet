@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigListItem : AbstractModel
+    public class ConfigListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置ID
         /// </summary>
-        [JsonProperty("UconfigId")]
+        [Newtonsoft.Json.JsonProperty("UconfigId")]
         public string UconfigId{ get; set; }
 
         /// <summary>
         /// 配置类型， 可选值：CLB（实例维度配置）， SERVER（服务维度配置），LOCATION（规则维度配置）
         /// </summary>
-        [JsonProperty("ConfigType")]
+        [Newtonsoft.Json.JsonProperty("ConfigType")]
         public string ConfigType{ get; set; }
 
         /// <summary>
         /// 配置名字
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// 配置内容
         /// </summary>
-        [JsonProperty("ConfigContent")]
+        [Newtonsoft.Json.JsonProperty("ConfigContent")]
         public string ConfigContent{ get; set; }
 
         /// <summary>
         /// 配置的创建时间。
         /// 格式：YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("CreateTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CreateTimestamp")]
         public string CreateTimestamp{ get; set; }
 
         /// <summary>
         /// 配置的修改时间。
         /// 格式：YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("UpdateTimestamp")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimestamp")]
         public string UpdateTimestamp{ get; set; }
 
 

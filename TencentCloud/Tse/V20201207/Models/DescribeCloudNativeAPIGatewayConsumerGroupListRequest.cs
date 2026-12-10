@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudNativeAPIGatewayConsumerGroupListRequest : AbstractModel
+    public class DescribeCloudNativeAPIGatewayConsumerGroupListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例id</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
-        /// <p>每页条数，范围 [1, 100]，默认 10。</p>
+        /// <p>必填，每页条数范围 [1, 100]，作用于整个合并列表。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// <p>起始位置，从 0 开始。</p>
+        /// <p>整个合并列表的起始位置，从 0 开始。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

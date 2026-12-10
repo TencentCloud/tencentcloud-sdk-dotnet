@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrugInstructionObjectResponse : AbstractModel
+    public class DrugInstructionObjectResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 药品说明书消息定义
         /// </summary>
-        [JsonProperty("ChemicalProductInfo")]
+        [Newtonsoft.Json.JsonProperty("ChemicalProductInfo")]
         public ChemicalProductInfo ChemicalProductInfo{ get; set; }
 
         /// <summary>
         /// 预防用生物制品说明书
         /// </summary>
-        [JsonProperty("BiologicalProductInfo")]
+        [Newtonsoft.Json.JsonProperty("BiologicalProductInfo")]
         public BiologicalProductInfo BiologicalProductInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

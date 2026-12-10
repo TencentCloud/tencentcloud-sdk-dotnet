@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeTransitionItem : AbstractModel
+    public class ComposeTransitionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>转场 Duration 必须小于前一个元素的 Duration，同时必须小于后一个元素的 Duration。</li>
         /// <li>进行转场处理的两个元素，第二个元素在轨道上的起始时间会自动调整为前一个元素的结束时间减去转场的 Duration。</li>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认：淡入淡出。
         /// 注意：图像转场操作和音频转场操作各自最多支持一个。
         /// </summary>
-        [JsonProperty("Transitions")]
+        [Newtonsoft.Json.JsonProperty("Transitions")]
         public ComposeTransitionOperation[] Transitions{ get; set; }
 
 

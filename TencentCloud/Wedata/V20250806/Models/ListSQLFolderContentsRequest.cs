@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListSQLFolderContentsRequest : AbstractModel
+    public class ListSQLFolderContentsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 父文件夹path，/aaa/bbb/ccc，路径头需带斜杠，查询根目录传/
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
         /// <summary>
         /// 文件夹名称/脚本名称搜索
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 只查询文件夹
         /// </summary>
-        [JsonProperty("OnlyFolderNode")]
+        [Newtonsoft.Json.JsonProperty("OnlyFolderNode")]
         public bool? OnlyFolderNode{ get; set; }
 
         /// <summary>
         /// 是否只查询用户自己创建的脚本
         /// </summary>
-        [JsonProperty("OnlyUserSelfScript")]
+        [Newtonsoft.Json.JsonProperty("OnlyUserSelfScript")]
         public bool? OnlyUserSelfScript{ get; set; }
 
         /// <summary>
         /// 权限范围：SHARED, PRIVATE
         /// </summary>
-        [JsonProperty("AccessScope")]
+        [Newtonsoft.Json.JsonProperty("AccessScope")]
         public string AccessScope{ get; set; }
 
 

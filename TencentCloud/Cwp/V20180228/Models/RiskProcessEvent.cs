@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskProcessEvent : AbstractModel
+    public class RiskProcessEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>事件ID</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// <p>主机名称</p>
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// <p>主机IP</p>
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// <p>外网IP</p>
         /// </summary>
-        [JsonProperty("WanIp")]
+        [Newtonsoft.Json.JsonProperty("WanIp")]
         public string WanIp{ get; set; }
 
         /// <summary>
         /// <p>进程ID</p>
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public long? ProcessId{ get; set; }
 
         /// <summary>
         /// <p>文件路径</p>
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// <p>执行命令</p>
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
         /// <summary>
         /// <p>进程启动时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>最近检测时间</p>
         /// </summary>
-        [JsonProperty("DetectTime")]
+        [Newtonsoft.Json.JsonProperty("DetectTime")]
         public string DetectTime{ get; set; }
 
         /// <summary>
         /// <p>病毒名称</p>
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string VirusName{ get; set; }
 
         /// <summary>
         /// <p>木马检测平台 [1:云查杀引擎|2:TAV|3:binaryAi|4:异常行为|5:威胁情报]</p>
         /// </summary>
-        [JsonProperty("CheckPlatform")]
+        [Newtonsoft.Json.JsonProperty("CheckPlatform")]
         public string[] CheckPlatform{ get; set; }
 
         /// <summary>
         /// <p>病毒标签</p>
         /// </summary>
-        [JsonProperty("VirusTags")]
+        [Newtonsoft.Json.JsonProperty("VirusTags")]
         public string[] VirusTags{ get; set; }
 
         /// <summary>
         /// <p>威胁描述</p>
         /// </summary>
-        [JsonProperty("ThreatDesc")]
+        [Newtonsoft.Json.JsonProperty("ThreatDesc")]
         public string ThreatDesc{ get; set; }
 
         /// <summary>
         /// <p>建议方案</p>
         /// </summary>
-        [JsonProperty("SuggestSolution")]
+        [Newtonsoft.Json.JsonProperty("SuggestSolution")]
         public string SuggestSolution{ get; set; }
 
         /// <summary>
         /// <p>参考链接</p>
         /// </summary>
-        [JsonProperty("ReferenceLink")]
+        [Newtonsoft.Json.JsonProperty("ReferenceLink")]
         public string ReferenceLink{ get; set; }
 
         /// <summary>
         /// <p>处理状态[0待处理;1已处理;2查杀中;3已查杀;4已退出;5忽略]</p>
         /// </summary>
-        [JsonProperty("HandleStatus")]
+        [Newtonsoft.Json.JsonProperty("HandleStatus")]
         public long? HandleStatus{ get; set; }
 
         /// <summary>
         /// <p>主机在线状态</p>
         /// </summary>
-        [JsonProperty("OnlineStatus")]
+        [Newtonsoft.Json.JsonProperty("OnlineStatus")]
         public long? OnlineStatus{ get; set; }
 
         /// <summary>
         /// <p>附加信息</p>
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// <p>主机uuid</p>
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// <p>首次检出方式 0扫描;1实时监控</p>
         /// </summary>
-        [JsonProperty("FirstDetectionMethod")]
+        [Newtonsoft.Json.JsonProperty("FirstDetectionMethod")]
         public ulong? FirstDetectionMethod{ get; set; }
 
         /// <summary>
         /// <p>quuid</p>
         /// </summary>
-        [JsonProperty("QUUID")]
+        [Newtonsoft.Json.JsonProperty("QUUID")]
         public string QUUID{ get; set; }
 
         /// <summary>
         /// <p>进程md5</p>
         /// </summary>
-        [JsonProperty("ExeMd5")]
+        [Newtonsoft.Json.JsonProperty("ExeMd5")]
         public string ExeMd5{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScalingConfiguration : AbstractModel
+    public class ScalingConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>活跃 Sandbox Instance 下限，必须大于等于 0。</p>
         /// </summary>
-        [JsonProperty("MinInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("MinInstanceCount")]
         public long? MinInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>活跃 Sandbox Instance 上限，必须大于等于 1，并且不小于 MinInstanceCount。</p>
         /// </summary>
-        [JsonProperty("MaxInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("MaxInstanceCount")]
         public long? MaxInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>每个活跃 Sandbox Instance 同时持有的 Deployment 请求或连接 Lease 上限，必须大于等于 1。</p>
         /// </summary>
-        [JsonProperty("MaxInstanceRequestConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxInstanceRequestConcurrency")]
         public long? MaxInstanceRequestConcurrency{ get; set; }
 
 

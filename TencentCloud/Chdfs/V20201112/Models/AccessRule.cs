@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessRule : AbstractModel
+    public class AccessRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限规则ID
         /// </summary>
-        [JsonProperty("AccessRuleId")]
+        [Newtonsoft.Json.JsonProperty("AccessRuleId")]
         public ulong? AccessRuleId{ get; set; }
 
         /// <summary>
         /// 权限规则地址（网段或IP）
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 权限规则访问模式（1：只读；2：读写）
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public ulong? AccessMode{ get; set; }
 
         /// <summary>
         /// 优先级（取值范围1~100，值越小优先级越高）
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

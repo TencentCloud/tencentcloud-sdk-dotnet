@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplaceCertRequest : AbstractModel
+    public class ReplaceCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要被替换的证书ID
         /// </summary>
-        [JsonProperty("OldCertId")]
+        [Newtonsoft.Json.JsonProperty("OldCertId")]
         public string OldCertId{ get; set; }
 
         /// <summary>
         /// 证书内容
         /// </summary>
-        [JsonProperty("NewCert")]
+        [Newtonsoft.Json.JsonProperty("NewCert")]
         public string NewCert{ get; set; }
 
         /// <summary>
         /// 证书名称
         /// </summary>
-        [JsonProperty("NewAlias")]
+        [Newtonsoft.Json.JsonProperty("NewAlias")]
         public string NewAlias{ get; set; }
 
         /// <summary>
         /// 私钥内容，证书类型为SVR时不需要传递
         /// </summary>
-        [JsonProperty("NewKey")]
+        [Newtonsoft.Json.JsonProperty("NewKey")]
         public string NewKey{ get; set; }
 
         /// <summary>
         /// 是否删除旧证书，0 表示不删除，1 表示删除
         /// </summary>
-        [JsonProperty("DeleteOld")]
+        [Newtonsoft.Json.JsonProperty("DeleteOld")]
         public ulong? DeleteOld{ get; set; }
 
 

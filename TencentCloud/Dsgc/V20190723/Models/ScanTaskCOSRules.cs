@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanTaskCOSRules : AbstractModel
+    public class ScanTaskCOSRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// regex规则内容
         /// </summary>
-        [JsonProperty("RegexRule")]
+        [Newtonsoft.Json.JsonProperty("RegexRule")]
         public COSDataRule RegexRule{ get; set; }
 
         /// <summary>
         /// 规则状态；0 不启用, 1 启用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 关键词规则内容组，最大支持5个关键词。
         /// </summary>
-        [JsonProperty("KeywordRule")]
+        [Newtonsoft.Json.JsonProperty("KeywordRule")]
         public COSDataRule KeywordRule{ get; set; }
 
         /// <summary>
         /// 忽略词规则内容组，最大支持5个忽略词。
         /// </summary>
-        [JsonProperty("IgnoreStringRule")]
+        [Newtonsoft.Json.JsonProperty("IgnoreStringRule")]
         public COSDataRule IgnoreStringRule{ get; set; }
 
         /// <summary>
         /// 最大匹配距离，默认值为100。上限为500.
         /// </summary>
-        [JsonProperty("MaxMatch")]
+        [Newtonsoft.Json.JsonProperty("MaxMatch")]
         public long? MaxMatch{ get; set; }
 
 

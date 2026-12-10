@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWebCallbackRequest : AbstractModel
+    public class DeleteWebCallbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警渠道回调配置ID。-通过[获取告警渠道回调配置列表](https://cloud.tencent.com/document/api/614/115229)获取告警渠道回调配置ID
         /// </summary>
-        [JsonProperty("WebCallbackId")]
+        [Newtonsoft.Json.JsonProperty("WebCallbackId")]
         public string WebCallbackId{ get; set; }
 
 

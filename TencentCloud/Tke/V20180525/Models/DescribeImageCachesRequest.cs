@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageCachesRequest : AbstractModel
+    public class DescribeImageCachesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像缓存Id数组
         /// </summary>
-        [JsonProperty("ImageCacheIds")]
+        [Newtonsoft.Json.JsonProperty("ImageCacheIds")]
         public string[] ImageCacheIds{ get; set; }
 
         /// <summary>
         /// 镜像缓存名称数组
         /// </summary>
-        [JsonProperty("ImageCacheNames")]
+        [Newtonsoft.Json.JsonProperty("ImageCacheNames")]
         public string[] ImageCacheNames{ get; set; }
 
         /// <summary>
         /// 限定此次返回资源的数量。如果不设定，默认返回20，最大不能超过50
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量,默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// KeyName: image-cache-name
         /// 类型：String
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

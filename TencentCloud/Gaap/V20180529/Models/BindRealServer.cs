@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindRealServer : AbstractModel
+    public class BindRealServer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源站ID
         /// </summary>
-        [JsonProperty("RealServerId")]
+        [Newtonsoft.Json.JsonProperty("RealServerId")]
         public string RealServerId{ get; set; }
 
         /// <summary>
         /// 源站IP或者域名
         /// </summary>
-        [JsonProperty("RealServerIP")]
+        [Newtonsoft.Json.JsonProperty("RealServerIP")]
         public string RealServerIP{ get; set; }
 
         /// <summary>
         /// 该源站所占权重
         /// </summary>
-        [JsonProperty("RealServerWeight")]
+        [Newtonsoft.Json.JsonProperty("RealServerWeight")]
         public long? RealServerWeight{ get; set; }
 
         /// <summary>
@@ -48,25 +46,25 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1表示异常。
         /// 未开启健康检查状态时，该状态始终为正常。
         /// </summary>
-        [JsonProperty("RealServerStatus")]
+        [Newtonsoft.Json.JsonProperty("RealServerStatus")]
         public long? RealServerStatus{ get; set; }
 
         /// <summary>
         /// 源站的端口号
         /// </summary>
-        [JsonProperty("RealServerPort")]
+        [Newtonsoft.Json.JsonProperty("RealServerPort")]
         public long? RealServerPort{ get; set; }
 
         /// <summary>
         /// 当源站为域名时，域名被解析成一个或者多个IP，该字段表示其中异常的IP列表。状态异常，但该字段为空时，表示域名解析异常。
         /// </summary>
-        [JsonProperty("DownIPList")]
+        [Newtonsoft.Json.JsonProperty("DownIPList")]
         public string[] DownIPList{ get; set; }
 
         /// <summary>
         /// 源站主备角色：master表示主，slave表示备，该参数必须在监听器打开了源站主备模式。
         /// </summary>
-        [JsonProperty("RealServerFailoverRole")]
+        [Newtonsoft.Json.JsonProperty("RealServerFailoverRole")]
         public string RealServerFailoverRole{ get; set; }
 
 

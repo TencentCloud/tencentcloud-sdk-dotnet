@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityEventsCntResponse : AbstractModel
+    public class DescribeSecurityEventsCntResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 木马文件相关风险事件
         /// </summary>
-        [JsonProperty("Malware")]
+        [Newtonsoft.Json.JsonProperty("Malware")]
         public SecurityEventInfo Malware{ get; set; }
 
         /// <summary>
         /// 登录审计相关风险事件
         /// </summary>
-        [JsonProperty("HostLogin")]
+        [Newtonsoft.Json.JsonProperty("HostLogin")]
         public SecurityEventInfo HostLogin{ get; set; }
 
         /// <summary>
         /// 密码破解相关风险事件
         /// </summary>
-        [JsonProperty("BruteAttack")]
+        [Newtonsoft.Json.JsonProperty("BruteAttack")]
         public SecurityEventInfo BruteAttack{ get; set; }
 
         /// <summary>
         /// 恶意请求相关风险事件
         /// </summary>
-        [JsonProperty("RiskDns")]
+        [Newtonsoft.Json.JsonProperty("RiskDns")]
         public SecurityEventInfo RiskDns{ get; set; }
 
         /// <summary>
         /// 高危命令相关风险事件
         /// </summary>
-        [JsonProperty("Bash")]
+        [Newtonsoft.Json.JsonProperty("Bash")]
         public SecurityEventInfo Bash{ get; set; }
 
         /// <summary>
         /// 本地提权相关风险事件
         /// </summary>
-        [JsonProperty("PrivilegeRules")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeRules")]
         public SecurityEventInfo PrivilegeRules{ get; set; }
 
         /// <summary>
         /// 反弹Shell相关风险事件
         /// </summary>
-        [JsonProperty("ReverseShell")]
+        [Newtonsoft.Json.JsonProperty("ReverseShell")]
         public SecurityEventInfo ReverseShell{ get; set; }
 
         /// <summary>
         /// 应用漏洞风险事件
         /// </summary>
-        [JsonProperty("SysVul")]
+        [Newtonsoft.Json.JsonProperty("SysVul")]
         public SecurityEventInfo SysVul{ get; set; }
 
         /// <summary>
         /// Web应用漏洞相关风险事件
         /// </summary>
-        [JsonProperty("WebVul")]
+        [Newtonsoft.Json.JsonProperty("WebVul")]
         public SecurityEventInfo WebVul{ get; set; }
 
         /// <summary>
         /// 应急漏洞相关风险事件
         /// </summary>
-        [JsonProperty("EmergencyVul")]
+        [Newtonsoft.Json.JsonProperty("EmergencyVul")]
         public SecurityEventInfo EmergencyVul{ get; set; }
 
         /// <summary>
         /// 安全基线相关风险事件
         /// </summary>
-        [JsonProperty("BaseLine")]
+        [Newtonsoft.Json.JsonProperty("BaseLine")]
         public SecurityEventInfo BaseLine{ get; set; }
 
         /// <summary>
         /// 攻击检测相关风险事件
         /// </summary>
-        [JsonProperty("AttackLogs")]
+        [Newtonsoft.Json.JsonProperty("AttackLogs")]
         public SecurityEventInfo AttackLogs{ get; set; }
 
         /// <summary>
         /// 受影响机器数
         /// </summary>
-        [JsonProperty("EffectMachineCount")]
+        [Newtonsoft.Json.JsonProperty("EffectMachineCount")]
         public ulong? EffectMachineCount{ get; set; }
 
         /// <summary>
         /// 所有事件总数
         /// </summary>
-        [JsonProperty("EventsCount")]
+        [Newtonsoft.Json.JsonProperty("EventsCount")]
         public ulong? EventsCount{ get; set; }
 
         /// <summary>
         /// window 系统漏洞事件总数
         /// </summary>
-        [JsonProperty("WindowVul")]
+        [Newtonsoft.Json.JsonProperty("WindowVul")]
         public SecurityEventInfo WindowVul{ get; set; }
 
         /// <summary>
         /// linux系统漏洞事件总数
         /// </summary>
-        [JsonProperty("LinuxVul")]
+        [Newtonsoft.Json.JsonProperty("LinuxVul")]
         public SecurityEventInfo LinuxVul{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

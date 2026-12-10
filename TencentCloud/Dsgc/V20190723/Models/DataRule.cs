@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataRule : AbstractModel
+    public class DataRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// keyword 关键字, 
         /// regex 正则
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// 内容
         /// </summary>
-        [JsonProperty("RuleContent")]
+        [Newtonsoft.Json.JsonProperty("RuleContent")]
         public string RuleContent{ get; set; }
 
         /// <summary>
         /// 该字段是针对规则类型RuleType为keyword类型时的一个扩展属性
         /// </summary>
-        [JsonProperty("ExtendParameters")]
+        [Newtonsoft.Json.JsonProperty("ExtendParameters")]
         public DatagovRuleExtendParameter[] ExtendParameters{ get; set; }
 
 

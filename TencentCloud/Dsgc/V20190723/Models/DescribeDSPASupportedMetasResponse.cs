@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPASupportedMetasResponse : AbstractModel
+    public class DescribeDSPASupportedMetasResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支持的元数据类型
         /// </summary>
-        [JsonProperty("Metas")]
+        [Newtonsoft.Json.JsonProperty("Metas")]
         public DSPAMetaType[] Metas{ get; set; }
 
         /// <summary>
         /// 最大支持每批次同步数量
         /// </summary>
-        [JsonProperty("MaxDBInstanceLimit")]
+        [Newtonsoft.Json.JsonProperty("MaxDBInstanceLimit")]
         public long? MaxDBInstanceLimit{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

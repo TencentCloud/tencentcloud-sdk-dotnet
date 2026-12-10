@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceDeployZone : AbstractModel
+    public class ResourceDeployZone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>部署堡垒机的VpcId</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>部署堡垒机vpc的名称</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>部署堡垒机vpc的cidr</p>
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// <p>部署堡垒机的子网Id</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>部署堡垒机的子网名称</p>
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// <p>子网cidr</p>
         /// </summary>
-        [JsonProperty("SubnetCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("SubnetCidrBlock")]
         public string SubnetCidrBlock{ get; set; }
 
         /// <summary>
         /// <p>部署堡垒机的地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>部署堡垒机的可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>子网的作用场景</p><p>枚举值：</p><ul><li>DEPLOY： 部署堡垒机的子网</li><li>INTERNAL： 开通内网访问的子网</li></ul>
         /// </summary>
-        [JsonProperty("SubnetUsageType")]
+        [Newtonsoft.Json.JsonProperty("SubnetUsageType")]
         public string SubnetUsageType{ get; set; }
 
 

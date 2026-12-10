@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDLPEdgeNodesRspItem : AbstractModel
+    public class DescribeDLPEdgeNodesRspItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自增id，数据库中唯一
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 节点分组唯一id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 节点id
         /// </summary>
-        [JsonProperty("EdgeNodeId")]
+        [Newtonsoft.Json.JsonProperty("EdgeNodeId")]
         public string EdgeNodeId{ get; set; }
 
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("EdgeNodeName")]
+        [Newtonsoft.Json.JsonProperty("EdgeNodeName")]
         public string EdgeNodeName{ get; set; }
 
         /// <summary>
         /// 是否活跃/连通
         /// </summary>
-        [JsonProperty("IsActive")]
+        [Newtonsoft.Json.JsonProperty("IsActive")]
         public bool? IsActive{ get; set; }
 
         /// <summary>
         /// 节点分组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 节点IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 节点版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 是否支持升级连接器
         /// </summary>
-        [JsonProperty("IsUpgradeEnable")]
+        [Newtonsoft.Json.JsonProperty("IsUpgradeEnable")]
         public bool? IsUpgradeEnable{ get; set; }
 
         /// <summary>
         /// 升级状态: 0(升级中) , 1(升级失败) 或 2(升级成功)
         /// </summary>
-        [JsonProperty("UpgradeStatus")]
+        [Newtonsoft.Json.JsonProperty("UpgradeStatus")]
         public long? UpgradeStatus{ get; set; }
 
         /// <summary>
         /// 升级状态描述
         /// </summary>
-        [JsonProperty("UpgradeDescription")]
+        [Newtonsoft.Json.JsonProperty("UpgradeDescription")]
         public string UpgradeDescription{ get; set; }
 
         /// <summary>
         /// 规则版本
         /// </summary>
-        [JsonProperty("RuleVersion")]
+        [Newtonsoft.Json.JsonProperty("RuleVersion")]
         public string RuleVersion{ get; set; }
 
 

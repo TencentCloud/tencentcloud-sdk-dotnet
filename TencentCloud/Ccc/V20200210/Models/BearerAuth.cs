@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BearerAuth : AbstractModel
+    public class BearerAuth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("BearerToken")]
+        [Newtonsoft.Json.JsonProperty("BearerToken")]
         public string BearerToken{ get; set; }
 
 

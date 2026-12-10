@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicPartitionOffsetInfo : AbstractModel
+    public class TopicPartitionOffsetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志主题id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicID")]
+        [Newtonsoft.Json.JsonProperty("TopicID")]
         public string TopicID{ get; set; }
 
         /// <summary>
         /// 分区点位信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PartitionOffsets")]
+        [Newtonsoft.Json.JsonProperty("PartitionOffsets")]
         public PartitionOffsetInfo[] PartitionOffsets{ get; set; }
 
 

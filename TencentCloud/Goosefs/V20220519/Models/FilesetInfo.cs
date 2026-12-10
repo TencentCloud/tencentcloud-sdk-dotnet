@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FilesetInfo : AbstractModel
+    public class FilesetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Fileset id
         /// </summary>
-        [JsonProperty("FsetId")]
+        [Newtonsoft.Json.JsonProperty("FsetId")]
         public string FsetId{ get; set; }
 
         /// <summary>
         /// Fileset名称
         /// </summary>
-        [JsonProperty("FsetName")]
+        [Newtonsoft.Json.JsonProperty("FsetName")]
         public string FsetName{ get; set; }
 
         /// <summary>
         /// Fileset目录
         /// </summary>
-        [JsonProperty("FsetDir")]
+        [Newtonsoft.Json.JsonProperty("FsetDir")]
         public string FsetDir{ get; set; }
 
         /// <summary>
         /// Fileset容量配额限定值
         /// </summary>
-        [JsonProperty("QuotaSizeLimit")]
+        [Newtonsoft.Json.JsonProperty("QuotaSizeLimit")]
         public string QuotaSizeLimit{ get; set; }
 
         /// <summary>
         /// 已使用容量配额
         /// </summary>
-        [JsonProperty("QuotaSizeUsed")]
+        [Newtonsoft.Json.JsonProperty("QuotaSizeUsed")]
         public string QuotaSizeUsed{ get; set; }
 
         /// <summary>
         /// 容量配额使用占比
         /// </summary>
-        [JsonProperty("QuotaSizeUsedPercent")]
+        [Newtonsoft.Json.JsonProperty("QuotaSizeUsedPercent")]
         public string QuotaSizeUsedPercent{ get; set; }
 
         /// <summary>
         /// Fileset文件数配额限定值
         /// </summary>
-        [JsonProperty("QuotaFilesLimit")]
+        [Newtonsoft.Json.JsonProperty("QuotaFilesLimit")]
         public string QuotaFilesLimit{ get; set; }
 
         /// <summary>
         /// 已使用文件数配额
         /// </summary>
-        [JsonProperty("QuotaFilesUsed")]
+        [Newtonsoft.Json.JsonProperty("QuotaFilesUsed")]
         public string QuotaFilesUsed{ get; set; }
 
         /// <summary>
         /// 文件数配额使用占比
         /// </summary>
-        [JsonProperty("QuotaFilesUsedPercent")]
+        [Newtonsoft.Json.JsonProperty("QuotaFilesUsedPercent")]
         public string QuotaFilesUsedPercent{ get; set; }
 
         /// <summary>
         /// Fileset审计
         /// </summary>
-        [JsonProperty("AuditState")]
+        [Newtonsoft.Json.JsonProperty("AuditState")]
         public string AuditState{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Fileset状态：creating 配置中 active 已生效 modify 修改中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

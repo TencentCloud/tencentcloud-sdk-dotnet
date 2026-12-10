@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeliverTypeDetails : AbstractModel
+    public class DeliverTypeDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全模块类型 1: 入侵检测 2: 漏洞管理 3: 基线管理 4: 高级防御 5:客户端相关 6: 资产指纹 7 主机列表 8 客户端上报
         /// </summary>
-        [JsonProperty("SecurityType")]
+        [Newtonsoft.Json.JsonProperty("SecurityType")]
         public ulong? SecurityType{ get; set; }
 
         /// <summary>
         /// 安全模块下的日志类型
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public long?[] LogType{ get; set; }
 
         /// <summary>
         /// 主题ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 主题名
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 投递开关 0关闭 1开启
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public ulong? Switch{ get; set; }
 
         /// <summary>
         /// 投递状态，0未开启 1正常 2异常
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("ErrInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrInfo")]
         public string ErrInfo{ get; set; }
 
         /// <summary>
         /// 最近一次状态上报时间戳
         /// </summary>
-        [JsonProperty("StatusTime")]
+        [Newtonsoft.Json.JsonProperty("StatusTime")]
         public long? StatusTime{ get; set; }
 
         /// <summary>
         /// 日志集名
         /// </summary>
-        [JsonProperty("LogName")]
+        [Newtonsoft.Json.JsonProperty("LogName")]
         public string LogName{ get; set; }
 
         /// <summary>
         /// 日志集ID
         /// </summary>
-        [JsonProperty("LogSetId")]
+        [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
         /// 日志集所在地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

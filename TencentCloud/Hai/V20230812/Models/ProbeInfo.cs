@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProbeInfo : AbstractModel
+    public class ProbeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>存活探针</p>
         /// </summary>
-        [JsonProperty("LivenessProbe")]
+        [Newtonsoft.Json.JsonProperty("LivenessProbe")]
         public ProbeConfig LivenessProbe{ get; set; }
 
         /// <summary>
         /// <p>就绪探针</p>
         /// </summary>
-        [JsonProperty("ReadinessProbe")]
+        [Newtonsoft.Json.JsonProperty("ReadinessProbe")]
         public ProbeConfig ReadinessProbe{ get; set; }
 
         /// <summary>
         /// <p>启动探针</p>
         /// </summary>
-        [JsonProperty("StartupProbe")]
+        [Newtonsoft.Json.JsonProperty("StartupProbe")]
         public ProbeConfig StartupProbe{ get; set; }
 
 

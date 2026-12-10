@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreReleaseInfo : AbstractModel
+    public class PreReleaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 预订倒计时(YYYY-MM-DD hh:mm:ss)
         /// </summary>
-        [JsonProperty("ReservationTime")]
+        [Newtonsoft.Json.JsonProperty("ReservationTime")]
         public string ReservationTime{ get; set; }
 
         /// <summary>
         /// 域名注册时间(YYYY-MM-DD hh:mm:ss)
         /// </summary>
-        [JsonProperty("RegTime")]
+        [Newtonsoft.Json.JsonProperty("RegTime")]
         public string RegTime{ get; set; }
 
         /// <summary>
         /// 域名删除时间(YYYY-MM-DD hh:mm:ss)
         /// </summary>
-        [JsonProperty("DelTime")]
+        [Newtonsoft.Json.JsonProperty("DelTime")]
         public string DelTime{ get; set; }
 
         /// <summary>
         /// 当前人数
         /// </summary>
-        [JsonProperty("CurrentPeople")]
+        [Newtonsoft.Json.JsonProperty("CurrentPeople")]
         public long? CurrentPeople{ get; set; }
 
         /// <summary>
         /// 当前价格
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public float? Price{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// true：收藏
         /// false：未收藏
         /// </summary>
-        [JsonProperty("IsFollow")]
+        [Newtonsoft.Json.JsonProperty("IsFollow")]
         public bool? IsFollow{ get; set; }
 
         /// <summary>
@@ -73,13 +71,13 @@ namespace TencentCloud.Domain.V20180808.Models
         /// true：预约
         /// false：未预约
         /// </summary>
-        [JsonProperty("IsAppoint")]
+        [Newtonsoft.Json.JsonProperty("IsAppoint")]
         public bool? IsAppoint{ get; set; }
 
         /// <summary>
         /// 业务ID
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// true：是原持有人
         /// false：非原持有人
         /// </summary>
-        [JsonProperty("IsDomainUser")]
+        [Newtonsoft.Json.JsonProperty("IsDomainUser")]
         public bool? IsDomainUser{ get; set; }
 
 

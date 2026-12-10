@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePrometheusClusterAgentRequest : AbstractModel
+    public class DeletePrometheusClusterAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// agent列表
         /// </summary>
-        [JsonProperty("Agents")]
+        [Newtonsoft.Json.JsonProperty("Agents")]
         public PrometheusAgentInfo[] Agents{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 在7天可回收期间，强制解除绑定
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
 

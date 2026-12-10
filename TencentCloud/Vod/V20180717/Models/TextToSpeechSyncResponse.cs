@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextToSpeechSyncResponse : AbstractModel
+    public class TextToSpeechSyncResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>合成音频的base64编码，wav格式。</p>
         /// </summary>
-        [JsonProperty("AudioData")]
+        [Newtonsoft.Json.JsonProperty("AudioData")]
         public string AudioData{ get; set; }
 
         /// <summary>
         /// <p>合成音频url，有效期24小时</p>
         /// </summary>
-        [JsonProperty("AudioUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioUrl")]
         public string AudioUrl{ get; set; }
 
         /// <summary>
         /// <p>扩展信息，json字符串</p><p>duration: 结果音频时长，单位秒</p>
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

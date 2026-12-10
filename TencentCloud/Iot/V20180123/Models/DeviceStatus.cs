@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceStatus : AbstractModel
+    public class DeviceStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 设备状态（inactive, online, offline）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 首次上线时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstOnline")]
+        [Newtonsoft.Json.JsonProperty("FirstOnline")]
         public string FirstOnline{ get; set; }
 
         /// <summary>
         /// 最后上线时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastOnline")]
+        [Newtonsoft.Json.JsonProperty("LastOnline")]
         public string LastOnline{ get; set; }
 
         /// <summary>
         /// 上线次数
         /// </summary>
-        [JsonProperty("OnlineTimes")]
+        [Newtonsoft.Json.JsonProperty("OnlineTimes")]
         public ulong? OnlineTimes{ get; set; }
 
 

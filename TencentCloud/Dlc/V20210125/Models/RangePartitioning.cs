@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RangePartitioning : AbstractModel
+    public class RangePartitioning : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>字段名</p>
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// <p>分区信息</p>
         /// </summary>
-        [JsonProperty("Assignments")]
+        [Newtonsoft.Json.JsonProperty("Assignments")]
         public RangePartition[] Assignments{ get; set; }
 
 

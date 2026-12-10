@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAssetSyncFlagRequest : AbstractModel
+    public class ModifyAssetSyncFlagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启资产自动同步，false-不开启，true-开启
         /// </summary>
-        [JsonProperty("AutoSync")]
+        [Newtonsoft.Json.JsonProperty("AutoSync")]
         public bool? AutoSync{ get; set; }
 
 

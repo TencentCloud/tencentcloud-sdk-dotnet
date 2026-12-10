@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatahubTaskInfo : AbstractModel
+    public class DatahubTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务Id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>任务类型，SOURCE数据接入，SINK数据流出</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>状态，-1创建失败，0创建中，1运行中，2删除中，3已删除，4删除失败，5暂停中，6已暂停，7暂停失败，8恢复中，9恢复失败</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>数据源</p>
         /// </summary>
-        [JsonProperty("SourceResource")]
+        [Newtonsoft.Json.JsonProperty("SourceResource")]
         public DatahubResource SourceResource{ get; set; }
 
         /// <summary>
         /// <p>数据目标</p>
         /// </summary>
-        [JsonProperty("TargetResource")]
+        [Newtonsoft.Json.JsonProperty("TargetResource")]
         public DatahubResource TargetResource{ get; set; }
 
         /// <summary>
         /// <p>任务创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>异常信息</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>创建进度百分比</p>
         /// </summary>
-        [JsonProperty("TaskProgress")]
+        [Newtonsoft.Json.JsonProperty("TaskProgress")]
         public float? TaskProgress{ get; set; }
 
         /// <summary>
         /// <p>任务当前处于的步骤</p>
         /// </summary>
-        [JsonProperty("TaskCurrentStep")]
+        [Newtonsoft.Json.JsonProperty("TaskCurrentStep")]
         public string TaskCurrentStep{ get; set; }
 
         /// <summary>
         /// <p>Datahub转储Id</p>
         /// </summary>
-        [JsonProperty("DatahubId")]
+        [Newtonsoft.Json.JsonProperty("DatahubId")]
         public string DatahubId{ get; set; }
 
         /// <summary>
         /// <p>步骤列表</p>
         /// </summary>
-        [JsonProperty("StepList")]
+        [Newtonsoft.Json.JsonProperty("StepList")]
         public string[] StepList{ get; set; }
 
         /// <summary>
         /// <p>任务描述信息</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>任务并发数</p><p>默认值：1</p>
         /// </summary>
-        [JsonProperty("TaskMax")]
+        [Newtonsoft.Json.JsonProperty("TaskMax")]
         public long? TaskMax{ get; set; }
 
         /// <summary>
         /// <p>任务同步限流值,单位MB/s</p><p>默认值：20MB/s</p>
         /// </summary>
-        [JsonProperty("SyncThrottleLimit")]
+        [Newtonsoft.Json.JsonProperty("SyncThrottleLimit")]
         public long? SyncThrottleLimit{ get; set; }
 
         /// <summary>
         /// <p>任务是否自动扩容标识</p><p>枚举值：</p><ul><li>true： 自动扩容</li><li>false： 手动扩容</li></ul><p>默认值：true</p>
         /// </summary>
-        [JsonProperty("AutoExpandFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoExpandFlag")]
         public bool? AutoExpandFlag{ get; set; }
 
         /// <summary>
         /// <p>不影响任务执行的警告信息</p>
         /// </summary>
-        [JsonProperty("WarnMessage")]
+        [Newtonsoft.Json.JsonProperty("WarnMessage")]
         public string WarnMessage{ get; set; }
 
 

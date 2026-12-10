@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetLikeDataCountResponse : AbstractModel
+    public class GetLikeDataCountResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可评价消息数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 评价数
         /// </summary>
-        [JsonProperty("AppraisalTotal")]
+        [Newtonsoft.Json.JsonProperty("AppraisalTotal")]
         public ulong? AppraisalTotal{ get; set; }
 
         /// <summary>
         /// 参评率
         /// </summary>
-        [JsonProperty("ParticipationRate")]
+        [Newtonsoft.Json.JsonProperty("ParticipationRate")]
         public float? ParticipationRate{ get; set; }
 
         /// <summary>
         /// 点赞数
         /// </summary>
-        [JsonProperty("LikeTotal")]
+        [Newtonsoft.Json.JsonProperty("LikeTotal")]
         public ulong? LikeTotal{ get; set; }
 
         /// <summary>
         /// 点赞率
         /// </summary>
-        [JsonProperty("LikeRate")]
+        [Newtonsoft.Json.JsonProperty("LikeRate")]
         public float? LikeRate{ get; set; }
 
         /// <summary>
         /// 点踩数
         /// </summary>
-        [JsonProperty("DislikeTotal")]
+        [Newtonsoft.Json.JsonProperty("DislikeTotal")]
         public ulong? DislikeTotal{ get; set; }
 
         /// <summary>
         /// 点踩率
         /// </summary>
-        [JsonProperty("DislikeRate")]
+        [Newtonsoft.Json.JsonProperty("DislikeRate")]
         public float? DislikeRate{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

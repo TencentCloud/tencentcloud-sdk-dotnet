@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyK8sApiAbnormalEventStatusRequest : AbstractModel
+    public class ModifyK8sApiAbnormalEventStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件ID集合
         /// </summary>
-        [JsonProperty("EventIDSet")]
+        [Newtonsoft.Json.JsonProperty("EventIDSet")]
         public ulong?[] EventIDSet{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

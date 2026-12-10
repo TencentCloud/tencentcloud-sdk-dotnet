@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListenerSet : AbstractModel
+    public class ListenerSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全球加速实例ID。</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>监听器ID。</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>监听器名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>监听器描述。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>协议。</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>端口范围。</p>
         /// </summary>
-        [JsonProperty("PortRanges")]
+        [Newtonsoft.Json.JsonProperty("PortRanges")]
         public PortRanges PortRanges{ get; set; }
 
         /// <summary>
         /// <p>是否打开七层获取源IP方式。</p>
         /// </summary>
-        [JsonProperty("XForwardedForRealIp")]
+        [Newtonsoft.Json.JsonProperty("XForwardedForRealIp")]
         public bool? XForwardedForRealIp{ get; set; }
 
         /// <summary>
         /// <p>开启会话保持。</p>
         /// </summary>
-        [JsonProperty("ClientAffinity")]
+        [Newtonsoft.Json.JsonProperty("ClientAffinity")]
         public string ClientAffinity{ get; set; }
 
         /// <summary>
         /// <p>会话保持时间。</p>
         /// </summary>
-        [JsonProperty("ClientAffinityTime")]
+        [Newtonsoft.Json.JsonProperty("ClientAffinityTime")]
         public ulong? ClientAffinityTime{ get; set; }
 
         /// <summary>
         /// <p>SSL解析方式。</p>
         /// </summary>
-        [JsonProperty("CertificationType")]
+        [Newtonsoft.Json.JsonProperty("CertificationType")]
         public string CertificationType{ get; set; }
 
         /// <summary>
         /// <p>服务器证书。</p>
         /// </summary>
-        [JsonProperty("ServerCertificates")]
+        [Newtonsoft.Json.JsonProperty("ServerCertificates")]
         public string[] ServerCertificates{ get; set; }
 
         /// <summary>
         /// <p>客户端证书。</p>
         /// </summary>
-        [JsonProperty("ClientCaCertificates")]
+        [Newtonsoft.Json.JsonProperty("ClientCaCertificates")]
         public string[] ClientCaCertificates{ get; set; }
 
         /// <summary>
         /// <p>TLS密码套件包。</p>
         /// </summary>
-        [JsonProperty("CipherPolicyId")]
+        [Newtonsoft.Json.JsonProperty("CipherPolicyId")]
         public string CipherPolicyId{ get; set; }
 
         /// <summary>
         /// <p>HTTP版本。</p>
         /// </summary>
-        [JsonProperty("HttpVersion")]
+        [Newtonsoft.Json.JsonProperty("HttpVersion")]
         public string HttpVersion{ get; set; }
 
         /// <summary>
         /// <p>请求超时时间。</p>
         /// </summary>
-        [JsonProperty("RequestTimeout")]
+        [Newtonsoft.Json.JsonProperty("RequestTimeout")]
         public ulong? RequestTimeout{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>监听路由类型。</p>
         /// </summary>
-        [JsonProperty("ListenerType")]
+        [Newtonsoft.Json.JsonProperty("ListenerType")]
         public string ListenerType{ get; set; }
 
         /// <summary>
         /// <p>监听器状态。</p><p>枚举值：</p><ul><li>ACTIVE： 可用。</li><li>CREATING： 创建中。</li><li>DELETING： 删除中。</li><li>CONFIGURING： 修改配置中。</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>所属监听器终端节点组个数。</p>
         /// </summary>
-        [JsonProperty("EndpointGroupCounts")]
+        [Newtonsoft.Json.JsonProperty("EndpointGroupCounts")]
         public ulong? EndpointGroupCounts{ get; set; }
 
         /// <summary>
         /// <p>四层获取源IP方式。</p>
         /// </summary>
-        [JsonProperty("GetRealIpType")]
+        [Newtonsoft.Json.JsonProperty("GetRealIpType")]
         public string GetRealIpType{ get; set; }
 
         /// <summary>
         /// <p>连接超时时间。</p>
         /// </summary>
-        [JsonProperty("IdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeout")]
         public ulong? IdleTimeout{ get; set; }
 
 

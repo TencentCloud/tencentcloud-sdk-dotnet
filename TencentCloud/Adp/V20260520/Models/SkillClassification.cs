@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillClassification : AbstractModel
+    public class SkillClassification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 0 | 免费 |
         /// | 1 | 付费 |
         /// </summary>
-        [JsonProperty("BillingType")]
+        [Newtonsoft.Json.JsonProperty("BillingType")]
         public long? BillingType{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 3 | SkillHub |
         /// | 99 | 其他 |
         /// </summary>
-        [JsonProperty("BuiltinSource")]
+        [Newtonsoft.Json.JsonProperty("BuiltinSource")]
         public long? BuiltinSource{ get; set; }
 
         /// <summary>
         /// Skill 分类
         /// </summary>
-        [JsonProperty("CategoryKey")]
+        [Newtonsoft.Json.JsonProperty("CategoryKey")]
         public string CategoryKey{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 3 | AIGC 生成 |
         /// | 99 | 内置 Skill |
         /// </summary>
-        [JsonProperty("CreateType")]
+        [Newtonsoft.Json.JsonProperty("CreateType")]
         public long? CreateType{ get; set; }
 
         /// <summary>
@@ -84,13 +82,13 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 3 | 自定义 |
         /// | 4 | 自定义企业级共享 |
         /// </summary>
-        [JsonProperty("ProviderType")]
+        [Newtonsoft.Json.JsonProperty("ProviderType")]
         public long? ProviderType{ get; set; }
 
         /// <summary>
         /// Skill 来源链接
         /// </summary>
-        [JsonProperty("SourceLink")]
+        [Newtonsoft.Json.JsonProperty("SourceLink")]
         public string SourceLink{ get; set; }
 
 

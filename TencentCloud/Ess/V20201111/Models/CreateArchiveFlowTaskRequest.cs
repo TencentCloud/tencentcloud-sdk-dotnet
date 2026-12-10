@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateArchiveFlowTaskRequest : AbstractModel
+    public class CreateArchiveFlowTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>执行本接口操作的员工信息。注: <code>在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。</code></p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// <p>归档合同列表，一次最多支持50个合同</p>
         /// </summary>
-        [JsonProperty("ArchiveFlows")]
+        [Newtonsoft.Json.JsonProperty("ArchiveFlows")]
         public CreateArchiveFlow[] ArchiveFlows{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstanceSSLConfigResponse : AbstractModel
+    public class DescribeDBInstanceSSLConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>true 代表开通 ，false 代表未开通</p>
         /// </summary>
-        [JsonProperty("SSLEnabled")]
+        [Newtonsoft.Json.JsonProperty("SSLEnabled")]
         public bool? SSLEnabled{ get; set; }
 
         /// <summary>
         /// <p>云端根证书下载链接</p>
         /// </summary>
-        [JsonProperty("CAUrl")]
+        [Newtonsoft.Json.JsonProperty("CAUrl")]
         public string CAUrl{ get; set; }
 
         /// <summary>
         /// <p>服务器证书中配置的内网或外网连接地址</p>
         /// </summary>
-        [JsonProperty("ConnectAddress")]
+        [Newtonsoft.Json.JsonProperty("ConnectAddress")]
         public string ConnectAddress{ get; set; }
 
         /// <summary>
         /// <p>CA证书公钥，仅云盘版</p>
         /// </summary>
-        [JsonProperty("CACert")]
+        [Newtonsoft.Json.JsonProperty("CACert")]
         public string CACert{ get; set; }
 
         /// <summary>
         /// <p>JKS公钥，仅云盘版</p>
         /// </summary>
-        [JsonProperty("CAJKS")]
+        [Newtonsoft.Json.JsonProperty("CAJKS")]
         public string CAJKS{ get; set; }
 
         /// <summary>
         /// <p>CAP7B公钥，仅云盘版</p>
         /// </summary>
-        [JsonProperty("CAP7B")]
+        [Newtonsoft.Json.JsonProperty("CAP7B")]
         public string CAP7B{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

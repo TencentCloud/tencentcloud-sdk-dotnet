@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Btoe.V20210303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDepositInfoRequest : AbstractModel
+    public class GetDepositInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存证编码
         /// </summary>
-        [JsonProperty("EvidenceId")]
+        [Newtonsoft.Json.JsonProperty("EvidenceId")]
         public string EvidenceId{ get; set; }
 
 

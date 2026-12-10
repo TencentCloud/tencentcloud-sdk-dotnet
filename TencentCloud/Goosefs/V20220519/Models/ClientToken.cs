@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClientToken : AbstractModel
+    public class ClientToken : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点 IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeIp")]
+        [Newtonsoft.Json.JsonProperty("NodeIp")]
         public string NodeIp{ get; set; }
 
         /// <summary>
         /// 挂载点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalDirectory")]
+        [Newtonsoft.Json.JsonProperty("LocalDirectory")]
         public string LocalDirectory{ get; set; }
 
         /// <summary>
         /// 可以访问的 GooseFS 目录
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GooseFSDirectory")]
+        [Newtonsoft.Json.JsonProperty("GooseFSDirectory")]
         public string GooseFSDirectory{ get; set; }
 
         /// <summary>
         /// token
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
 

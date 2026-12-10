@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTWeSeeDirectUploadInfoResponse : AbstractModel
+    public class DescribeTWeSeeDirectUploadInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TWeSee 直传目录的 COS URI</p>
         /// </summary>
-        [JsonProperty("COSURI")]
+        [Newtonsoft.Json.JsonProperty("COSURI")]
         public string COSURI{ get; set; }
 
         /// <summary>
         /// <p>TWeSee 直传存储桶</p>
         /// </summary>
-        [JsonProperty("StorageBucket")]
+        [Newtonsoft.Json.JsonProperty("StorageBucket")]
         public string StorageBucket{ get; set; }
 
         /// <summary>
         /// <p>TWeSee 直传目录路径</p>
         /// </summary>
-        [JsonProperty("StoragePath")]
+        [Newtonsoft.Json.JsonProperty("StoragePath")]
         public string StoragePath{ get; set; }
 
         /// <summary>
         /// <p>TWeSee 直传存储地域</p>
         /// </summary>
-        [JsonProperty("StorageRegion")]
+        [Newtonsoft.Json.JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

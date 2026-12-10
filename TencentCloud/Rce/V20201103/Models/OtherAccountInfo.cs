@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtherAccountInfo : AbstractModel
+    public class OtherAccountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Rce.V20201103.Models
         /// MD5手机号加密方式，使用中国大陆11位手机号进行MD5加密，加密后取32位小写值。
         /// SHA256手机号加密方式，使用中国大陆11位手机号进行SHA256加密，加密后取64位小写值。
         /// </summary>
-        [JsonProperty("AccountId")]
+        [Newtonsoft.Json.JsonProperty("AccountId")]
         public string AccountId{ get; set; }
 
         /// <summary>
@@ -40,13 +38,13 @@ namespace TencentCloud.Rce.V20201103.Models
         /// 注释：支持标准中国大陆11位手机号MD5加密后位的32位小写字符串；
         ///      支持标准中国大陆11位手机号SHA256加密后位的64位小写字符串。
         /// </summary>
-        [JsonProperty("MobilePhone")]
+        [Newtonsoft.Json.JsonProperty("MobilePhone")]
         public string MobilePhone{ get; set; }
 
         /// <summary>
         /// 用户设备号（该字段已不推荐使用）。
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
 

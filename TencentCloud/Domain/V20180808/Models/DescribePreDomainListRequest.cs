@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePreDomainListRequest : AbstractModel
+    public class DescribePreDomainListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页码，默认为1
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// 条数，默认为20
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 用于结束时间筛选
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 用户指定上架时间筛选
         /// </summary>
-        [JsonProperty("UpTime")]
+        [Newtonsoft.Json.JsonProperty("UpTime")]
         public string UpTime{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Auth : AbstractModel
+    public class Auth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 3：读写。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mask")]
+        [Newtonsoft.Json.JsonProperty("Mask")]
         public long? Mask{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - db.name：表示特定 name 的数据库。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NameSpace")]
+        [Newtonsoft.Json.JsonProperty("NameSpace")]
         public string NameSpace{ get; set; }
 
 

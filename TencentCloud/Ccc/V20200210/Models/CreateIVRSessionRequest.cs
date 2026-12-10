@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIVRSessionRequest : AbstractModel
+    public class CreateIVRSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 被叫
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// 指定的 IVR Id，目前支持呼入和自动外呼两种类型
         /// </summary>
-        [JsonProperty("IVRId")]
+        [Newtonsoft.Json.JsonProperty("IVRId")]
         public long? IVRId{ get; set; }
 
         /// <summary>
         /// 主叫号码列表
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// 自定义变量
         /// </summary>
-        [JsonProperty("Variables")]
+        [Newtonsoft.Json.JsonProperty("Variables")]
         public Variable[] Variables{ get; set; }
 
         /// <summary>
         /// 用户数据
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
         /// <summary>
         /// 最大振铃时长，达到时长阈值自动挂断。 仅自携号码支持当前参数
         /// </summary>
-        [JsonProperty("MaxRingTimeoutSecond")]
+        [Newtonsoft.Json.JsonProperty("MaxRingTimeoutSecond")]
         public long? MaxRingTimeoutSecond{ get; set; }
 
 

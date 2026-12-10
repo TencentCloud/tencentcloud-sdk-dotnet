@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyServiceEnvironmentStrategyRequest : AbstractModel
+    public class ModifyServiceEnvironmentStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务的唯一ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 限流值。
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public long? Strategy{ get; set; }
 
         /// <summary>
         /// 环境列表。
         /// </summary>
-        [JsonProperty("EnvironmentNames")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentNames")]
         public string[] EnvironmentNames{ get; set; }
 
 

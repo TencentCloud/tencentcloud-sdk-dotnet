@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCFGRiskReportStatisticsResponse : AbstractModel
+    public class DescribeCFGRiskReportStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则数量</p>
         /// </summary>
-        [JsonProperty("TotalRuleCount")]
+        [Newtonsoft.Json.JsonProperty("TotalRuleCount")]
         public ulong? TotalRuleCount{ get; set; }
 
         /// <summary>
         /// <p>资产数量</p>
         /// </summary>
-        [JsonProperty("TotalAssetCount")]
+        [Newtonsoft.Json.JsonProperty("TotalAssetCount")]
         public ulong? TotalAssetCount{ get; set; }
 
         /// <summary>
         /// <p>风险数量</p>
         /// </summary>
-        [JsonProperty("TotalRiskCount")]
+        [Newtonsoft.Json.JsonProperty("TotalRiskCount")]
         public ulong? TotalRiskCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JudgeTemplateHint : AbstractModel
+    public class JudgeTemplateHint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 提示字段
         /// </summary>
-        [JsonProperty("Hint")]
+        [Newtonsoft.Json.JsonProperty("Hint")]
         public string Hint{ get; set; }
 
         /// <summary>
         /// 提示描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

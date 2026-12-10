@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FollowOrigin : AbstractModel
+    public class FollowOrigin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：缓存；</li>
         /// <li>off：不缓存。</li>
         /// </summary>
-        [JsonProperty("DefaultCache")]
+        [Newtonsoft.Json.JsonProperty("DefaultCache")]
         public string DefaultCache{ get; set; }
 
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：使用默认缓存策略；</li>
         /// <li>off：不使用默认缓存策略。</li>
         /// </summary>
-        [JsonProperty("DefaultCacheStrategy")]
+        [Newtonsoft.Json.JsonProperty("DefaultCacheStrategy")]
         public string DefaultCacheStrategy{ get; set; }
 
         /// <summary>
         /// 源站未返回 Cache-Control 头时，表示默认的缓存时间，单位为秒，取值：0-315360000。当 DefaultCache 为 on 时，此字段必填，否则此字段不生效；当 DefaultCacheStrategy 为 on 时， 此字段必须为 0。
         /// </summary>
-        [JsonProperty("DefaultCacheTime")]
+        [Newtonsoft.Json.JsonProperty("DefaultCacheTime")]
         public long? DefaultCacheTime{ get; set; }
 
 

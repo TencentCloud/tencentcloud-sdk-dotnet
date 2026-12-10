@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAssetRequest : AbstractModel
+    public class ModifyAssetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 同步全部普通节点
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         public bool? All{ get; set; }
 
         /// <summary>
         /// 要同步的主机列表uuid 
         /// </summary>
-        [JsonProperty("Hosts")]
+        [Newtonsoft.Json.JsonProperty("Hosts")]
         public string[] Hosts{ get; set; }
 
         /// <summary>
         /// 同步全部超级节点
         /// </summary>
-        [JsonProperty("AllSuperHost")]
+        [Newtonsoft.Json.JsonProperty("AllSuperHost")]
         public bool? AllSuperHost{ get; set; }
 
         /// <summary>
         /// 要同步的超级节点唯一id
         /// </summary>
-        [JsonProperty("NodeUniqueIds")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueIds")]
         public string[] NodeUniqueIds{ get; set; }
 
         /// <summary>
         /// 超时时间(秒) 最低3600s
         /// </summary>
-        [JsonProperty("TimeoutSec")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSec")]
         public ulong? TimeoutSec{ get; set; }
 
 

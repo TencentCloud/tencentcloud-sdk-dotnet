@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetVodCloudStorageEventListResponse : AbstractModel
+    public class GetVodCloudStorageEventListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>事件列表</p>
         /// </summary>
-        [JsonProperty("Events")]
+        [Newtonsoft.Json.JsonProperty("Events")]
         public VodCloudStorageEvent[] Events{ get; set; }
 
         /// <summary>
         /// <p>数据是否已完整</p>
         /// </summary>
-        [JsonProperty("Listover")]
+        [Newtonsoft.Json.JsonProperty("Listover")]
         public bool? Listover{ get; set; }
 
         /// <summary>
         /// <p>下一页游标</p>
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// <p>总数</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// <p>加密播放器使用的 VOD 子应用 ID</p>
         /// </summary>
-        [JsonProperty("VodAppId")]
+        [Newtonsoft.Json.JsonProperty("VodAppId")]
         public string VodAppId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

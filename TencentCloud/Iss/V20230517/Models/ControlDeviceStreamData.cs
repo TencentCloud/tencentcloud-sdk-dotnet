@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlDeviceStreamData : AbstractModel
+    public class ControlDeviceStreamData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>flv 流地址</p>
         /// </summary>
-        [JsonProperty("Flv")]
+        [Newtonsoft.Json.JsonProperty("Flv")]
         public string Flv{ get; set; }
 
         /// <summary>
         /// <p>hls 流地址</p>
         /// </summary>
-        [JsonProperty("Hls")]
+        [Newtonsoft.Json.JsonProperty("Hls")]
         public string Hls{ get; set; }
 
         /// <summary>
         /// <p>rtmp 流地址</p>
         /// </summary>
-        [JsonProperty("Rtmp")]
+        [Newtonsoft.Json.JsonProperty("Rtmp")]
         public string Rtmp{ get; set; }
 
         /// <summary>
         /// <p>fmp4地址</p>
         /// </summary>
-        [JsonProperty("FMp4")]
+        [Newtonsoft.Json.JsonProperty("FMp4")]
         public string FMp4{ get; set; }
 
 

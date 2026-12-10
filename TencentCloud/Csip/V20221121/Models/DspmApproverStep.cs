@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmApproverStep : AbstractModel
+    public class DspmApproverStep : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审批人列表
         /// </summary>
-        [JsonProperty("ApproverUinSet")]
+        [Newtonsoft.Json.JsonProperty("ApproverUinSet")]
         public DspmUinUser[] ApproverUinSet{ get; set; }
 
         /// <summary>
         /// 审批人
         /// </summary>
-        [JsonProperty("ApproverUin")]
+        [Newtonsoft.Json.JsonProperty("ApproverUin")]
         public string ApproverUin{ get; set; }
 
         /// <summary>
         /// 审批状态  0-未审批 1-通过 2-拒绝
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 审批意见
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 审批时间。
         /// </summary>
-        [JsonProperty("ApproveTime")]
+        [Newtonsoft.Json.JsonProperty("ApproveTime")]
         public string ApproveTime{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceUserInfo : AbstractModel
+    public class InstanceUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>认证数据库</p>
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// <p>角色列表（新方式）</p>
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public Role[] Roles{ get; set; }
 
         /// <summary>
         /// <p>权限列表（老方式）</p>
         /// </summary>
-        [JsonProperty("AuthRole")]
+        [Newtonsoft.Json.JsonProperty("AuthRole")]
         public Auth[] AuthRole{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>控制台密码更新时间</p>
         /// </summary>
-        [JsonProperty("ConsolePassUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("ConsolePassUpdateTime")]
         public string ConsolePassUpdateTime{ get; set; }
 
         /// <summary>
         /// <p>是否开启密码轮转</p>
         /// </summary>
-        [JsonProperty("EnablePasswordRotation")]
+        [Newtonsoft.Json.JsonProperty("EnablePasswordRotation")]
         public long? EnablePasswordRotation{ get; set; }
 
         /// <summary>
         /// <p>自定义描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

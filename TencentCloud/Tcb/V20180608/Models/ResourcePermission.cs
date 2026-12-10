@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourcePermission : AbstractModel
+    public class ResourcePermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源类型。
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 资源标识
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// 权限级别。取值：READONLY、PRIVATE、ADMINWRITE、ADMINONLY、CUSTOM。
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public string Permission{ get; set; }
 
         /// <summary>
         /// 自定义安全规则配置，当 Permission 为 CUSTOM 时返回。
         /// </summary>
-        [JsonProperty("SecurityRule")]
+        [Newtonsoft.Json.JsonProperty("SecurityRule")]
         public string SecurityRule{ get; set; }
 
 

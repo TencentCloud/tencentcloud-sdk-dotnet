@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PartitionInfo : AbstractModel
+    public class PartitionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分区ID
         /// </summary>
-        [JsonProperty("PartitionId")]
+        [Newtonsoft.Json.JsonProperty("PartitionId")]
         public long? PartitionId{ get; set; }
 
         /// <summary>
         /// 分区的状态（readwrite或者是readonly）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 分区哈希键起始key
         /// </summary>
-        [JsonProperty("InclusiveBeginKey")]
+        [Newtonsoft.Json.JsonProperty("InclusiveBeginKey")]
         public string InclusiveBeginKey{ get; set; }
 
         /// <summary>
         /// 分区哈希键结束key
         /// </summary>
-        [JsonProperty("ExclusiveEndKey")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveEndKey")]
         public string ExclusiveEndKey{ get; set; }
 
         /// <summary>
         /// 分区创建时间
         /// 时间格式：yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 时间格式：yyyy-MM-dd HH:mm:ss
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastWriteTime")]
+        [Newtonsoft.Json.JsonProperty("LastWriteTime")]
         public string LastWriteTime{ get; set; }
 
 

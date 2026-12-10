@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sts.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetSessionTokenRequest : AbstractModel
+    public class GetSessionTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MFA序列号，与进行调用的CAM用户关联的MFA设备的标识号。格式qcs::cam:uin/${ownerUin}::mfa/${mfaType}。mfaType支持softToken（软token）
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// mfa身份验证码。
         /// </summary>
-        [JsonProperty("TokenCode")]
+        [Newtonsoft.Json.JsonProperty("TokenCode")]
         public string TokenCode{ get; set; }
 
         /// <summary>
         /// 指定临时证书的有效期，单位：秒，默认1800秒，主账号最长可设定有效期为7200秒，子账号最长可设定有效期为129600秒。
         /// </summary>
-        [JsonProperty("DurationSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationSeconds")]
         public long? DurationSeconds{ get; set; }
 
 

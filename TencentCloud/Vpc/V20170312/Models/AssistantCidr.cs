@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssistantCidr : AbstractModel
+    public class AssistantCidr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `VPC`实例`ID`。形如：`vpc-6v2ht8q5`
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 辅助CIDR。形如：`172.16.0.0/16`
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 辅助CIDR类型（0：普通辅助CIDR，1：容器辅助CIDR），默认都是0。
         /// </summary>
-        [JsonProperty("AssistantType")]
+        [Newtonsoft.Json.JsonProperty("AssistantType")]
         public long? AssistantType{ get; set; }
 
         /// <summary>
         /// 辅助CIDR拆分的子网。
         /// </summary>
-        [JsonProperty("SubnetSet")]
+        [Newtonsoft.Json.JsonProperty("SubnetSet")]
         public Subnet[] SubnetSet{ get; set; }
 
 

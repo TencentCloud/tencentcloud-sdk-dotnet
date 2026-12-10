@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourcesRequest : AbstractModel
+    public class DescribeResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>地域码, 如: ap-guangzhou</p>
         /// </summary>
-        [JsonProperty("ApCode")]
+        [Newtonsoft.Json.JsonProperty("ApCode")]
         public string ApCode{ get; set; }
 
         /// <summary>
         /// <p>按照堡垒机开通的 VPC 实例ID查询</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>资源ID集合，当传入ID集合时忽略 ApCode 和 VpcId</p>
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
         /// <summary>
         /// <p>每页条目数量</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页偏移位置</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

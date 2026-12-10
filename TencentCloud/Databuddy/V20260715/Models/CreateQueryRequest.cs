@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateQueryRequest : AbstractModel
+    public class CreateQueryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SQL脚本名称，必填</p>
         /// </summary>
-        [JsonProperty("QueryName")]
+        [Newtonsoft.Json.JsonProperty("QueryName")]
         public string QueryName{ get; set; }
 
         /// <summary>
         /// <p>工作空间ID，必填</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>父文件夹ID，根目录为空字符串。来源：ListFiles 接口返回的 FileId</p>
         /// </summary>
-        [JsonProperty("ParentFolderId")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderId")]
         public string ParentFolderId{ get; set; }
 
 

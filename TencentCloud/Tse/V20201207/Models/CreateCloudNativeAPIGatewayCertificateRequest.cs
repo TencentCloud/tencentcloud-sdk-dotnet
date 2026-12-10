@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudNativeAPIGatewayCertificateRequest : AbstractModel
+    public class CreateCloudNativeAPIGatewayCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>ssl平台证书 Id</p>
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// <p>绑定的域名</p>
         /// </summary>
-        [JsonProperty("BindDomains")]
+        [Newtonsoft.Json.JsonProperty("BindDomains")]
         public string[] BindDomains{ get; set; }
 
         /// <summary>
         /// <p>证书名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>证书类型</p><p>枚举值：</p><ul><li>SVR： 服务证书</li><li>CA： CA证书</li></ul>
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public string CertType{ get; set; }
 
         /// <summary>
         /// <p>证书用途</p><p>枚举值：</p><ul><li>SERVER： 用作服务端证书</li><li>CLIENT： 用作客户端证书</li></ul>
         /// </summary>
-        [JsonProperty("CertUsage")]
+        [Newtonsoft.Json.JsonProperty("CertUsage")]
         public string CertUsage{ get; set; }
 
         /// <summary>
         /// <p>证书私钥</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         [System.Obsolete]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>证书pem格式</p>
         /// </summary>
-        [JsonProperty("Crt")]
+        [Newtonsoft.Json.JsonProperty("Crt")]
         [System.Obsolete]
         public string Crt{ get; set; }
 

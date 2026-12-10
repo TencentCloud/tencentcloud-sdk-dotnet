@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeTargetInfo : AbstractModel
+    public class ComposeTargetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>mp4：视频文件（默认）。</li>
         /// <li>mp3：纯音频文件。</li>
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0：保留（默认）。</li>
         /// <li>1：去除。</li>
         /// </summary>
-        [JsonProperty("RemoveVideo")]
+        [Newtonsoft.Json.JsonProperty("RemoveVideo")]
         public long? RemoveVideo{ get; set; }
 
         /// <summary>
@@ -45,19 +43,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0：保留（默认）。</li>
         /// <li>1：去除。</li>
         /// </summary>
-        [JsonProperty("RemoveAudio")]
+        [Newtonsoft.Json.JsonProperty("RemoveAudio")]
         public long? RemoveAudio{ get; set; }
 
         /// <summary>
         /// 输出视频流信息。
         /// </summary>
-        [JsonProperty("VideoStream")]
+        [Newtonsoft.Json.JsonProperty("VideoStream")]
         public ComposeVideoStream VideoStream{ get; set; }
 
         /// <summary>
         /// 输出音频流信息。
         /// </summary>
-        [JsonProperty("AudioStream")]
+        [Newtonsoft.Json.JsonProperty("AudioStream")]
         public ComposeAudioStream AudioStream{ get; set; }
 
 

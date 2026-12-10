@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cloudapp.V20220530.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyLicenseRequest : AbstractModel
+    public class VerifyLicenseRequest : TencentCloud.Common.AbstractModel
     {
         
 

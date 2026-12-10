@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePlatformCreditsUsageResponse : AbstractModel
+    public class DescribePlatformCreditsUsageResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源点套餐内用量总和</p>
         /// </summary>
-        [JsonProperty("DeductValueCount")]
+        [Newtonsoft.Json.JsonProperty("DeductValueCount")]
         public float? DeductValueCount{ get; set; }
 
         /// <summary>
         /// <p>资源点资源包用量总和</p>
         /// </summary>
-        [JsonProperty("PackageDeductValueCount")]
+        [Newtonsoft.Json.JsonProperty("PackageDeductValueCount")]
         public float? PackageDeductValueCount{ get; set; }
 
         /// <summary>
         /// <p>资源点按量用量总和</p>
         /// </summary>
-        [JsonProperty("ReportValueCount")]
+        [Newtonsoft.Json.JsonProperty("ReportValueCount")]
         public float? ReportValueCount{ get; set; }
 
         /// <summary>
         /// <p>每日消耗具体数据</p>
         /// </summary>
-        [JsonProperty("DailyList")]
+        [Newtonsoft.Json.JsonProperty("DailyList")]
         public PlatformCreditsUsageDaily[] DailyList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

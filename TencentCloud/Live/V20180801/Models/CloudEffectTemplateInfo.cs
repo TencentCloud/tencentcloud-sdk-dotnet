@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudEffectTemplateInfo : AbstractModel
+    public class CloudEffectTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>特效模板ID。</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>特效模板名称。</p>
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// <p>模板预览URL。</p>
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
         /// <p>模板封面图片URL。</p>
         /// </summary>
-        [JsonProperty("CoverImageUrl")]
+        [Newtonsoft.Json.JsonProperty("CoverImageUrl")]
         public string CoverImageUrl{ get; set; }
 
         /// <summary>
         /// <p>模板视频宽高比。</p>
         /// </summary>
-        [JsonProperty("VideoRatio")]
+        [Newtonsoft.Json.JsonProperty("VideoRatio")]
         public string VideoRatio{ get; set; }
 
 

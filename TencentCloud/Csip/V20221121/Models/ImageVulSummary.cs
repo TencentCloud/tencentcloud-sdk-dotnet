@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageVulSummary : AbstractModel
+    public class ImageVulSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>所有者账号名</p>
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
         /// <p>所有者账号uin</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>所有者账号appid</p>
         /// </summary>
-        [JsonProperty("OwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
         /// <p>首次发现时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("FirstFoundTime")]
+        [Newtonsoft.Json.JsonProperty("FirstFoundTime")]
         public string FirstFoundTime{ get; set; }
 
         /// <summary>
         /// <p>最后发现时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("LatestFoundTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFoundTime")]
         public string LatestFoundTime{ get; set; }
 
         /// <summary>
         /// <p>影响镜像数</p>
         /// </summary>
-        [JsonProperty("AffectImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectImageCount")]
         public ulong? AffectImageCount{ get; set; }
 
         /// <summary>
         /// <p>漏洞信息</p>
         /// </summary>
-        [JsonProperty("VulInfo")]
+        [Newtonsoft.Json.JsonProperty("VulInfo")]
         public ImageVulBaseInfo VulInfo{ get; set; }
 
         /// <summary>
         /// <p>记录id</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>影响仓库镜像数</p>
         /// </summary>
-        [JsonProperty("AffectedRegistryImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedRegistryImageCount")]
         public ulong? AffectedRegistryImageCount{ get; set; }
 
         /// <summary>
         /// <p>影响CICD镜像数</p>
         /// </summary>
-        [JsonProperty("AffectedCICDImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedCICDImageCount")]
         public ulong? AffectedCICDImageCount{ get; set; }
 
 

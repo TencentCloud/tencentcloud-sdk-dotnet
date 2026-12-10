@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancerAddress : AbstractModel
+    public class LoadBalancerAddress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IPv4 地址列表
         /// </summary>
-        [JsonProperty("IPv4Address")]
+        [Newtonsoft.Json.JsonProperty("IPv4Address")]
         public IPAddressInfo[] IPv4Address{ get; set; }
 
         /// <summary>
         /// IPv6 地址列表
         /// </summary>
-        [JsonProperty("IPv6Address")]
+        [Newtonsoft.Json.JsonProperty("IPv6Address")]
         public IPAddressInfo[] IPv6Address{ get; set; }
 
 

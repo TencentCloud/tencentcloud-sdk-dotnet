@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoginTypeGlobalConfResponse : AbstractModel
+    public class DescribeLoginTypeGlobalConfResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启扫码登录 <li>0 否</li> <li>1 是</li> <li>9 未设置,和0一样是未开启</li></p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// <p>开启范围 <li>0 自选主机</li> <li>1 全部主机</li></p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// <p>正选主机配置数</p>
         /// </summary>
-        [JsonProperty("IncludeHostCount")]
+        [Newtonsoft.Json.JsonProperty("IncludeHostCount")]
         public ulong? IncludeHostCount{ get; set; }
 
         /// <summary>
         /// <p>反选主机配置数</p>
         /// </summary>
-        [JsonProperty("ExcludeHostCount")]
+        [Newtonsoft.Json.JsonProperty("ExcludeHostCount")]
         public ulong? ExcludeHostCount{ get; set; }
 
         /// <summary>
         /// <p>正选quuid配置列表</p>
         /// </summary>
-        [JsonProperty("IncludeQuuid")]
+        [Newtonsoft.Json.JsonProperty("IncludeQuuid")]
         public string[] IncludeQuuid{ get; set; }
 
         /// <summary>
         /// <p>反选quuid配置列表</p>
         /// </summary>
-        [JsonProperty("ExcludeQuuid")]
+        [Newtonsoft.Json.JsonProperty("ExcludeQuuid")]
         public string[] ExcludeQuuid{ get; set; }
 
         /// <summary>
         /// <p>已开启机器数</p>
         /// </summary>
-        [JsonProperty("EnableCount")]
+        [Newtonsoft.Json.JsonProperty("EnableCount")]
         public ulong? EnableCount{ get; set; }
 
         /// <summary>
         /// <p>未启机器数</p>
         /// </summary>
-        [JsonProperty("DisableCount")]
+        [Newtonsoft.Json.JsonProperty("DisableCount")]
         public ulong? DisableCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

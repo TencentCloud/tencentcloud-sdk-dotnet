@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetClusterListItem : AbstractModel
+    public class AssetClusterListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>集群状态<br>CSR_RUNNING: 运行中<br>CSR_EXCEPTION:异常<br>CSR_DEL:已经删除</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>绑定的集群ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BindRuleID")]
+        [Newtonsoft.Json.JsonProperty("BindRuleID")]
         public string BindRuleID{ get; set; }
 
         /// <summary>
         /// <p>绑定规则名称</p>
         /// </summary>
-        [JsonProperty("BindRuleName")]
+        [Newtonsoft.Json.JsonProperty("BindRuleName")]
         public string BindRuleName{ get; set; }
 
         /// <summary>
         /// <p>集群类型:<br>CT_TKE:TKE集群;<br>CT_USER_CREATE:用户自建集群;<br>CT_TKE_SERVERLESS:TKE Serverless集群;</p>
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// <p>集群版本</p>
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// <p>内存量</p>
         /// </summary>
-        [JsonProperty("MemLimit")]
+        [Newtonsoft.Json.JsonProperty("MemLimit")]
         public long? MemLimit{ get; set; }
 
         /// <summary>
         /// <p>cpu</p>
         /// </summary>
-        [JsonProperty("CpuLimit")]
+        [Newtonsoft.Json.JsonProperty("CpuLimit")]
         public long? CpuLimit{ get; set; }
 
         /// <summary>
         /// <p>集群审计开关状态：<br>已关闭Closed/关闭中Closing/关闭失败CloseFailed/已开启Opened/开启中Opening/开启失败OpenFailed</p>
         /// </summary>
-        [JsonProperty("ClusterAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterAuditStatus")]
         public string ClusterAuditStatus{ get; set; }
 
         /// <summary>
         /// <p>接入状态:<br>未接入: AccessedNone<br>已防护: AccessedDefended<br>未防护: AccessedInstalled<br>部分防护: AccessedPartialDefence<br>接入异常: AccessedException<br>卸载异常: AccessedUninstallException<br>接入中: AccessedInstalling<br>卸载中: AccessedUninstalling</p>
         /// </summary>
-        [JsonProperty("AccessedStatus")]
+        [Newtonsoft.Json.JsonProperty("AccessedStatus")]
         public string AccessedStatus{ get; set; }
 
 

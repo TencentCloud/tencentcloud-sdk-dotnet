@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskSpec : AbstractModel
+    public class DiskSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 磁盘类型，例如“CLOUD_SSD", "LOCAL_SSD"等
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 磁盘类型说明，例如"云SSD", "本地SSD"等
         /// </summary>
-        [JsonProperty("DiskDesc")]
+        [Newtonsoft.Json.JsonProperty("DiskDesc")]
         public string DiskDesc{ get; set; }
 
         /// <summary>
         /// 磁盘最小规格大小，单位G
         /// </summary>
-        [JsonProperty("MinDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MinDiskSize")]
         public long? MinDiskSize{ get; set; }
 
         /// <summary>
         /// 磁盘最大规格大小，单位G
         /// </summary>
-        [JsonProperty("MaxDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MaxDiskSize")]
         public long? MaxDiskSize{ get; set; }
 
         /// <summary>
         /// 磁盘数目
         /// </summary>
-        [JsonProperty("DiskCount")]
+        [Newtonsoft.Json.JsonProperty("DiskCount")]
         public long? DiskCount{ get; set; }
 
 

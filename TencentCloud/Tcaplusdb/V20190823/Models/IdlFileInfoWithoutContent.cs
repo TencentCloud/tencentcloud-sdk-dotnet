@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IdlFileInfoWithoutContent : AbstractModel
+    public class IdlFileInfoWithoutContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件名称，不包含扩展名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 数据描述语言（IDL）类型
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 文件扩展名
         /// </summary>
-        [JsonProperty("FileExtType")]
+        [Newtonsoft.Json.JsonProperty("FileExtType")]
         public string FileExtType{ get; set; }
 
         /// <summary>
         /// 文件大小（Bytes）
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// 文件ID
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public long? FileId{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public ErrorInfo Error{ get; set; }
 
 

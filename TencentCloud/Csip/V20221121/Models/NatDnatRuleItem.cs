@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatDnatRuleItem : AbstractModel
+    public class NatDnatRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>IP协议</p>
         /// </summary>
-        [JsonProperty("IpProtocol")]
+        [Newtonsoft.Json.JsonProperty("IpProtocol")]
         public string IpProtocol{ get; set; }
 
         /// <summary>
         /// <p>公网IP地址</p>
         /// </summary>
-        [JsonProperty("PublicIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddress")]
         public string PublicIpAddress{ get; set; }
 
         /// <summary>
         /// <p>公网端口</p>
         /// </summary>
-        [JsonProperty("PublicPort")]
+        [Newtonsoft.Json.JsonProperty("PublicPort")]
         public ulong? PublicPort{ get; set; }
 
         /// <summary>
         /// <p>内网IP地址</p>
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
         /// <summary>
         /// <p>内网端口</p>
         /// </summary>
-        [JsonProperty("PrivatePort")]
+        [Newtonsoft.Json.JsonProperty("PrivatePort")]
         public ulong? PrivatePort{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

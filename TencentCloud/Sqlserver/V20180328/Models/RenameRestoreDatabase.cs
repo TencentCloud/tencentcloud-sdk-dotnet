@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenameRestoreDatabase : AbstractModel
+    public class RenameRestoreDatabase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 库的名字，如果oldName不存在则返回失败。
         /// 在用于离线迁移任务时可不填。
         /// </summary>
-        [JsonProperty("OldName")]
+        [Newtonsoft.Json.JsonProperty("OldName")]
         public string OldName{ get; set; }
 
         /// <summary>
         /// 库的新名字，在用于离线迁移时，不填则按照OldName命名，OldName和NewName不能同时不填。在用于克隆数据库时，OldName和NewName都必须填写，且不能重复
         /// </summary>
-        [JsonProperty("NewName")]
+        [Newtonsoft.Json.JsonProperty("NewName")]
         public string NewName{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSharedCNAMERequest : AbstractModel
+    public class DescribeSharedCNAMERequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享CNAME所属站点ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>type<br>   按照【<strong>共享canme类型</strong>】进行过滤。<br>   类型：String<br>   必选：否</li>
         /// <li>description<br>   按照【<strong>描述</strong>】进行过滤。<br>   类型：String<br>   必选：否</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AdvancedFilter[] Filters{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>asc：升序排列；</li>
         /// <li>desc：降序排列。</li>默认值为asc。
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>all：返回匹配所有查询条件的共享CNAME；</li>
         /// <li>any：返回匹配任意一个查询条件的共享CNAME。</li>默认值为all。
         /// </summary>
-        [JsonProperty("Match")]
+        [Newtonsoft.Json.JsonProperty("Match")]
         public string Match{ get; set; }
 
         /// <summary>
@@ -60,19 +58,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>create-time：创建时间；</li>
         /// <li>shared-cname：共享CNAME；</li>默认根据shared-cname属性排序。
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 分页查询偏移量，默认为 0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页查询限制数目，默认值：20，上限：200。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

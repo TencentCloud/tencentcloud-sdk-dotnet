@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBudgetAttributesRequest : AbstractModel
+    public class ModifyBudgetAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Budget ID。</p>
         /// </summary>
-        [JsonProperty("BudgetId")]
+        [Newtonsoft.Json.JsonProperty("BudgetId")]
         public string BudgetId{ get; set; }
 
         /// <summary>
         /// <p>预算配置数组。</p><p>数组长度最大为3，最多可同时配置1d、7d、30d三个刷新周期，且每种刷新周期只能出现一次。BudgetResetAt不支持作为入参设置，系统会按配置的刷新周期自动维护刷新时间。</p>
         /// </summary>
-        [JsonProperty("BudgetConfigs")]
+        [Newtonsoft.Json.JsonProperty("BudgetConfigs")]
         public BudgetConfigInput[] BudgetConfigs{ get; set; }
 
         /// <summary>
         /// <p>Budget名称。</p>
         /// </summary>
-        [JsonProperty("BudgetName")]
+        [Newtonsoft.Json.JsonProperty("BudgetName")]
         public string BudgetName{ get; set; }
 
         /// <summary>
         /// <p>Budget限速配置。</p>
         /// </summary>
-        [JsonProperty("RateLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("RateLimitConfig")]
         public RateLimitConfigForBudget RateLimitConfig{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OfflineMusicDetail : AbstractModel
+    public class OfflineMusicDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌曲Id
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// 歌曲名称
         /// </summary>
-        [JsonProperty("MusicName")]
+        [Newtonsoft.Json.JsonProperty("MusicName")]
         public string MusicName{ get; set; }
 
         /// <summary>
         /// 不可用原因
         /// </summary>
-        [JsonProperty("OffRemark")]
+        [Newtonsoft.Json.JsonProperty("OffRemark")]
         public string OffRemark{ get; set; }
 
         /// <summary>
         /// 不可用时间
         /// </summary>
-        [JsonProperty("OffTime")]
+        [Newtonsoft.Json.JsonProperty("OffTime")]
         public string OffTime{ get; set; }
 
 

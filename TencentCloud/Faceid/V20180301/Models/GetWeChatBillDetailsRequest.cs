@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWeChatBillDetailsRequest : AbstractModel
+    public class GetWeChatBillDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 最大可追溯到365天前。
         /// - 当天6点后才能拉取前一天的数据。
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 用于分页。
         /// - 取第一页时传0，取后续页面时，传入本接口响应中返回的NextCursor字段的值。
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public ulong? Cursor{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 不传会返回所有RuleId数据。
         /// - 默认为空字符串。
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
 

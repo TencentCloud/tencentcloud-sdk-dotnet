@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmsPackagesStatisticsRequest : AbstractModel
+    public class SmsPackagesStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 短信SdkAppid在 [短信控制台](https://console.cloud.tencent.com/smsv2) 添加应用后生成的实际SdkAppid，示例如1400006666。
         /// </summary>
-        [JsonProperty("SmsSdkAppid")]
+        [Newtonsoft.Json.JsonProperty("SmsSdkAppid")]
         public string SmsSdkAppid{ get; set; }
 
         /// <summary>
         /// 最大上限(需要拉取的套餐包个数)。
         /// 注：Limit默认最大值为500，可结合Offset实现分页查询。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

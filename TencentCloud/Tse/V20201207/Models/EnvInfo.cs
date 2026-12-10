@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvInfo : AbstractModel
+    public class EnvInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境名称
         /// </summary>
-        [JsonProperty("EnvName")]
+        [Newtonsoft.Json.JsonProperty("EnvName")]
         public string EnvName{ get; set; }
 
         /// <summary>
         /// 环境对应的网络信息
         /// </summary>
-        [JsonProperty("VpcInfos")]
+        [Newtonsoft.Json.JsonProperty("VpcInfos")]
         public VpcInfo[] VpcInfos{ get; set; }
 
         /// <summary>
         /// 云硬盘容量
         /// </summary>
-        [JsonProperty("StorageCapacity")]
+        [Newtonsoft.Json.JsonProperty("StorageCapacity")]
         public long? StorageCapacity{ get; set; }
 
         /// <summary>
         /// 运行状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Admin service 访问地址
         /// </summary>
-        [JsonProperty("AdminServiceIp")]
+        [Newtonsoft.Json.JsonProperty("AdminServiceIp")]
         public string AdminServiceIp{ get; set; }
 
         /// <summary>
         /// Config service访问地址
         /// </summary>
-        [JsonProperty("ConfigServiceIp")]
+        [Newtonsoft.Json.JsonProperty("ConfigServiceIp")]
         public string ConfigServiceIp{ get; set; }
 
         /// <summary>
         /// 是否开启config-server公网
         /// </summary>
-        [JsonProperty("EnableConfigInternet")]
+        [Newtonsoft.Json.JsonProperty("EnableConfigInternet")]
         public bool? EnableConfigInternet{ get; set; }
 
         /// <summary>
         /// config-server公网访问地址
         /// </summary>
-        [JsonProperty("ConfigInternetServiceIp")]
+        [Newtonsoft.Json.JsonProperty("ConfigInternetServiceIp")]
         public string ConfigInternetServiceIp{ get; set; }
 
         /// <summary>
         /// 规格ID
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public string SpecId{ get; set; }
 
         /// <summary>
         /// 环境的节点数
         /// </summary>
-        [JsonProperty("EnvReplica")]
+        [Newtonsoft.Json.JsonProperty("EnvReplica")]
         public long? EnvReplica{ get; set; }
 
         /// <summary>
         /// 环境运行的节点数
         /// </summary>
-        [JsonProperty("RunningCount")]
+        [Newtonsoft.Json.JsonProperty("RunningCount")]
         public long? RunningCount{ get; set; }
 
         /// <summary>
         /// 环境别名
         /// </summary>
-        [JsonProperty("AliasEnvName")]
+        [Newtonsoft.Json.JsonProperty("AliasEnvName")]
         public string AliasEnvName{ get; set; }
 
         /// <summary>
         /// 环境描述
         /// </summary>
-        [JsonProperty("EnvDesc")]
+        [Newtonsoft.Json.JsonProperty("EnvDesc")]
         public string EnvDesc{ get; set; }
 
         /// <summary>
         /// 客户端带宽
         /// </summary>
-        [JsonProperty("ClientBandWidth")]
+        [Newtonsoft.Json.JsonProperty("ClientBandWidth")]
         public ulong? ClientBandWidth{ get; set; }
 
         /// <summary>
         /// 客户端内网开关
         /// </summary>
-        [JsonProperty("EnableConfigIntranet")]
+        [Newtonsoft.Json.JsonProperty("EnableConfigIntranet")]
         public bool? EnableConfigIntranet{ get; set; }
 
 

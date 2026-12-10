@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReservedInstance : AbstractModel
+    public class ReservedInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预留实例ID
         /// </summary>
-        [JsonProperty("ReservedInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ReservedInstanceId")]
         public string ReservedInstanceId{ get; set; }
 
         /// <summary>
         /// 预留实例名称
         /// </summary>
-        [JsonProperty("ReservedInstanceName")]
+        [Newtonsoft.Json.JsonProperty("ReservedInstanceName")]
         public string ReservedInstanceName{ get; set; }
 
         /// <summary>
         /// 预留券状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 有效期，单位：月
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         /// 抵扣资源类型
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 资源核数
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public float? Cpu{ get; set; }
 
         /// <summary>
         /// 资源内存，单位：Gi
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public float? Memory{ get; set; }
 
         /// <summary>
         /// 预留券的范围，默认值region。
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 生效时间
         /// </summary>
-        [JsonProperty("ActiveAt")]
+        [Newtonsoft.Json.JsonProperty("ActiveAt")]
         public string ActiveAt{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpireAt")]
+        [Newtonsoft.Json.JsonProperty("ExpireAt")]
         public string ExpireAt{ get; set; }
 
         /// <summary>
         /// GPU卡数
         /// </summary>
-        [JsonProperty("GpuCount")]
+        [Newtonsoft.Json.JsonProperty("GpuCount")]
         public string GpuCount{ get; set; }
 
         /// <summary>
         /// 自动续费标记
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 集群 ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         ///  上个周期预留券的抵扣状态，Deduct：已抵扣、NotDeduct：未抵扣
         /// </summary>
-        [JsonProperty("DeductStatus")]
+        [Newtonsoft.Json.JsonProperty("DeductStatus")]
         public string DeductStatus{ get; set; }
 
 

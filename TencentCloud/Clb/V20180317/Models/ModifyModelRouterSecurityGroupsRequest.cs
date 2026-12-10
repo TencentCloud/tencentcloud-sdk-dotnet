@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModelRouterSecurityGroupsRequest : AbstractModel
+    public class ModifyModelRouterSecurityGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由实例ID</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>需要绑定的安全组ID列表</p>
         /// </summary>
-        [JsonProperty("SecurityGroups")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroups")]
         public string[] SecurityGroups{ get; set; }
 
 

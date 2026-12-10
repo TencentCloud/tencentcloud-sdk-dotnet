@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvailableModelVersion : AbstractModel
+    public class AvailableModelVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 带有版本号的设备型号
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// 设备高度
         /// </summary>
-        [JsonProperty("DevHeight")]
+        [Newtonsoft.Json.JsonProperty("DevHeight")]
         public string DevHeight{ get; set; }
 
         /// <summary>
         /// 设备类型，server 服务器，netDevice 网络设备
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
 

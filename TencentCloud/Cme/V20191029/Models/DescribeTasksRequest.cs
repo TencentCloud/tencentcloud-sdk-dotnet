@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTasksRequest : AbstractModel
+    public class DescribeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台 Id，指定访问的平台。关于平台概念，请参见文档 [平台](https://cloud.tencent.com/document/product/1156/43767)。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 项目 Id，使用项目 Id 进行过滤。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 
         /// 注：不填不使用任务类型进行过滤。
         /// </summary>
-        [JsonProperty("TaskTypeSet")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeSet")]
         public string[] TaskTypeSet{ get; set; }
 
         /// <summary>
@@ -53,25 +51,25 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 
         /// 注：不填则不使用任务状态进行过滤。
         /// </summary>
-        [JsonProperty("StatusSet")]
+        [Newtonsoft.Json.JsonProperty("StatusSet")]
         public string[] StatusSet{ get; set; }
 
         /// <summary>
         /// 分页返回的起始偏移量，默认值：0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页返回的记录条数，默认值：10。最大值：20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 操作者。如不填，默认为 `cmeid_system`，表示平台管理员操作，可以获取所有任务信息。如果指定操作者，则操作者需要是任务发起者。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

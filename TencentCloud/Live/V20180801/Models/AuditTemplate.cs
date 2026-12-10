@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditTemplate : AbstractModel
+    public class AuditTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模板 ID 。<br>CreateAuditTemplate 时，此参数不传或传 0 。</p><p>ModifyAuditTemplate 时，此参数必传。</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// <p>模板名称。<br>CreateAuditTemplate 必填。</p>
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// <p>描述信息。<br>CreateAuditTemplate 必填。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Cos Bucket名称。<br>CreateAuditTemplate 必填。</p>
         /// </summary>
-        [JsonProperty("CosBucket")]
+        [Newtonsoft.Json.JsonProperty("CosBucket")]
         public string CosBucket{ get; set; }
 
         /// <summary>
         /// <p>Cos 地域。<br>CreateAuditTemplate 必填。</p>
         /// </summary>
-        [JsonProperty("CosRegion")]
+        [Newtonsoft.Json.JsonProperty("CosRegion")]
         public string CosRegion{ get; set; }
 
         /// <summary>
         /// <p>Cos 完整文件名（包括前缀）。CreateAuditTemplate 必填。</p>
         /// </summary>
-        [JsonProperty("CosFilePath")]
+        [Newtonsoft.Json.JsonProperty("CosFilePath")]
         public string CosFilePath{ get; set; }
 
         /// <summary>
         /// <p>是否启用图片审核。<br>CreateAuditTemplate 必填。</p>
         /// </summary>
-        [JsonProperty("AuditImage")]
+        [Newtonsoft.Json.JsonProperty("AuditImage")]
         public bool? AuditImage{ get; set; }
 
         /// <summary>
         /// <p>是否启用音频审核。<br>CreateAuditTemplate 必填。</p>
         /// </summary>
-        [JsonProperty("AuditAudio")]
+        [Newtonsoft.Json.JsonProperty("AuditAudio")]
         public bool? AuditAudio{ get; set; }
 
         /// <summary>
         /// <p>截图间隔，1-60秒。<br>CreateAuditTemplate 必填。</p>
         /// </summary>
-        [JsonProperty("SnapshotInterval")]
+        [Newtonsoft.Json.JsonProperty("SnapshotInterval")]
         public long? SnapshotInterval{ get; set; }
 
         /// <summary>
         /// <p>音频间隔，1-60秒。<br>CreateAuditTemplate 必填。</p>
         /// </summary>
-        [JsonProperty("AudioInterval")]
+        [Newtonsoft.Json.JsonProperty("AudioInterval")]
         public long? AudioInterval{ get; set; }
 
         /// <summary>
         /// <p>是否开启 Cos 容灾。<br>CreateAuditTemplate 必填。</p>
         /// </summary>
-        [JsonProperty("EnableFailoverCos")]
+        [Newtonsoft.Json.JsonProperty("EnableFailoverCos")]
         public bool? EnableFailoverCos{ get; set; }
 
         /// <summary>
         /// <p>容灾 Cos Bucket 。<br>CreateAuditTemplate 必填。</p>
         /// </summary>
-        [JsonProperty("FailoverCosBucket")]
+        [Newtonsoft.Json.JsonProperty("FailoverCosBucket")]
         public string FailoverCosBucket{ get; set; }
 
         /// <summary>
         /// <p>容灾 Cos 地域。<br>CreateAuditTemplate 必填。</p>
         /// </summary>
-        [JsonProperty("FailoverCosRegion")]
+        [Newtonsoft.Json.JsonProperty("FailoverCosRegion")]
         public string FailoverCosRegion{ get; set; }
 
         /// <summary>
         /// <p>场景策略配置信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SceneInfos")]
+        [Newtonsoft.Json.JsonProperty("SceneInfos")]
         public CMSSceneDetail[] SceneInfos{ get; set; }
 
         /// <summary>
         /// <p>1：表示启用音频文本识别。0 ：不启用。默认 0 。</p>
         /// </summary>
-        [JsonProperty("AuditText")]
+        [Newtonsoft.Json.JsonProperty("AuditText")]
         public long? AuditText{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComplianceDetailResponse : AbstractModel
+    public class DescribeComplianceDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合规管理检查项详情
         /// </summary>
-        [JsonProperty("CheckConfigDetail")]
+        [Newtonsoft.Json.JsonProperty("CheckConfigDetail")]
         public ComplianceCheckDetail CheckConfigDetail{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

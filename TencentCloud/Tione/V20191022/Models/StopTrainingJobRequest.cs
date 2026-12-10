@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopTrainingJobRequest : AbstractModel
+    public class StopTrainingJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 训练任务名称
         /// </summary>
-        [JsonProperty("TrainingJobName")]
+        [Newtonsoft.Json.JsonProperty("TrainingJobName")]
         public string TrainingJobName{ get; set; }
 
 

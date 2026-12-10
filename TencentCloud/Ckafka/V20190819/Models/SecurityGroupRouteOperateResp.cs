@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupRouteOperateResp : AbstractModel
+    public class SecurityGroupRouteOperateResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作返回的code，0为正常，非0为错误
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReturnCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public string ReturnCode{ get; set; }
 
         /// <summary>
         /// 操作返回的信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReturnMessage")]
+        [Newtonsoft.Json.JsonProperty("ReturnMessage")]
         public string ReturnMessage{ get; set; }
 
 

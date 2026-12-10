@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaInstance : AbstractModel
+    public class DspaInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID。
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// DSPA实例名称。
         /// </summary>
-        [JsonProperty("DspaName")]
+        [Newtonsoft.Json.JsonProperty("DspaName")]
         public string DspaName{ get; set; }
 
         /// <summary>
         /// DSPA实例描述信息。
         /// </summary>
-        [JsonProperty("DspaDescription")]
+        [Newtonsoft.Json.JsonProperty("DspaDescription")]
         public string DspaDescription{ get; set; }
 
         /// <summary>
         /// DSPA实例已授权的数据库实例数量。
         /// </summary>
-        [JsonProperty("DBAuthCount")]
+        [Newtonsoft.Json.JsonProperty("DBAuthCount")]
         public ulong? DBAuthCount{ get; set; }
 
         /// <summary>
         /// DSPA实例已绑定的cos桶数量。
         /// </summary>
-        [JsonProperty("CosBindCount")]
+        [Newtonsoft.Json.JsonProperty("CosBindCount")]
         public ulong? CosBindCount{ get; set; }
 
         /// <summary>
         /// DSPA实例版本。
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public string InstanceVersion{ get; set; }
 
         /// <summary>
         /// DSPA实例状态。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 实例过期时间戳。
         /// </summary>
-        [JsonProperty("ExpiredAt")]
+        [Newtonsoft.Json.JsonProperty("ExpiredAt")]
         public ulong? ExpiredAt{ get; set; }
 
         /// <summary>
         /// 账户APPID。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 体验版本信息。
         /// </summary>
-        [JsonProperty("TrialVersion")]
+        [Newtonsoft.Json.JsonProperty("TrialVersion")]
         public string TrialVersion{ get; set; }
 
         /// <summary>
         /// 体验版本过期时间戳。
         /// </summary>
-        [JsonProperty("TrialEndAt")]
+        [Newtonsoft.Json.JsonProperty("TrialEndAt")]
         public ulong? TrialEndAt{ get; set; }
 
         /// <summary>
         /// DB已购配额。
         /// </summary>
-        [JsonProperty("DbTotalQuota")]
+        [Newtonsoft.Json.JsonProperty("DbTotalQuota")]
         public long? DbTotalQuota{ get; set; }
 
         /// <summary>
         /// COS已购配额。
         /// </summary>
-        [JsonProperty("CosTotalQuota")]
+        [Newtonsoft.Json.JsonProperty("CosTotalQuota")]
         public long? CosTotalQuota{ get; set; }
 
         /// <summary>
         /// COS配额单位，例如:TB。
         /// </summary>
-        [JsonProperty("CosQuotaUnit")]
+        [Newtonsoft.Json.JsonProperty("CosQuotaUnit")]
         public string CosQuotaUnit{ get; set; }
 
         /// <summary>
@@ -113,31 +111,31 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// 1: 开启自动续费
         /// 2: 明确不自动续费
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public ulong? RenewFlag{ get; set; }
 
         /// <summary>
         /// 实例渠道
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// 已授权的实例数量
         /// </summary>
-        [JsonProperty("InsAuthCount")]
+        [Newtonsoft.Json.JsonProperty("InsAuthCount")]
         public long? InsAuthCount{ get; set; }
 
         /// <summary>
         /// 已购买的实例数量
         /// </summary>
-        [JsonProperty("InsTotalQuota")]
+        [Newtonsoft.Json.JsonProperty("InsTotalQuota")]
         public long? InsTotalQuota{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

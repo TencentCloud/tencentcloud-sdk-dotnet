@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExtensionsRequest : AbstractModel
+    public class DescribeExtensionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 分页页号（从0开始）
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 筛选分机号列表
         /// </summary>
-        [JsonProperty("ExtensionIds")]
+        [Newtonsoft.Json.JsonProperty("ExtensionIds")]
         public string[] ExtensionIds{ get; set; }
 
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 模糊查询字段（模糊查询分机号、分机名称、坐席邮箱、坐席名称）
         /// </summary>
-        [JsonProperty("FuzzingKeyWord")]
+        [Newtonsoft.Json.JsonProperty("FuzzingKeyWord")]
         public string FuzzingKeyWord{ get; set; }
 
         /// <summary>
         /// 是否需要返回话机当前状态
         /// </summary>
-        [JsonProperty("IsNeedStatus")]
+        [Newtonsoft.Json.JsonProperty("IsNeedStatus")]
         public bool? IsNeedStatus{ get; set; }
 
 

@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventRankItem : AbstractModel
+    public class EventRankItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>错误指纹</p>
         /// </summary>
-        [JsonProperty("Fingerprint")]
+        [Newtonsoft.Json.JsonProperty("Fingerprint")]
         public string Fingerprint{ get; set; }
 
         /// <summary>
         /// <p>事件类型</p>
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// <p>崩溃类型</p>
         /// </summary>
-        [JsonProperty("CrashType")]
+        [Newtonsoft.Json.JsonProperty("CrashType")]
         public string CrashType{ get; set; }
 
         /// <summary>
         /// <p>错误类型</p>
         /// </summary>
-        [JsonProperty("ErrorType")]
+        [Newtonsoft.Json.JsonProperty("ErrorType")]
         public string ErrorType{ get; set; }
 
         /// <summary>
         /// <p>错误值</p>
         /// </summary>
-        [JsonProperty("ErrorValue")]
+        [Newtonsoft.Json.JsonProperty("ErrorValue")]
         public string ErrorValue{ get; set; }
 
         /// <summary>
         /// <p>问题单 ID</p>
         /// </summary>
-        [JsonProperty("IssueId")]
+        [Newtonsoft.Json.JsonProperty("IssueId")]
         public string IssueId{ get; set; }
 
         /// <summary>
         /// <p>问题单状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>API 或资源 URL</p>
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// <p>次数</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// <p>影响用户数</p>
         /// </summary>
-        [JsonProperty("AffectedUser")]
+        [Newtonsoft.Json.JsonProperty("AffectedUser")]
         public long? AffectedUser{ get; set; }
 
         /// <summary>
         /// <p>失败次数</p>
         /// </summary>
-        [JsonProperty("Fail")]
+        [Newtonsoft.Json.JsonProperty("Fail")]
         public long? Fail{ get; set; }
 
         /// <summary>
         /// <p>耗时</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// <p>连接时长</p>
         /// </summary>
-        [JsonProperty("ConnectTime")]
+        [Newtonsoft.Json.JsonProperty("ConnectTime")]
         public float? ConnectTime{ get; set; }
 
         /// <summary>
         /// <p>DNS 时长</p>
         /// </summary>
-        [JsonProperty("DomainLookupTime")]
+        [Newtonsoft.Json.JsonProperty("DomainLookupTime")]
         public float? DomainLookupTime{ get; set; }
 
         /// <summary>
         /// <p>时序</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Series")]
+        [Newtonsoft.Json.JsonProperty("Series")]
         public EventRankPoint[] Series{ get; set; }
 
 

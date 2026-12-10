@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableField : AbstractModel
+    public class TableField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名
         /// </summary>
-        [JsonProperty("DB")]
+        [Newtonsoft.Json.JsonProperty("DB")]
         public string DB{ get; set; }
 
         /// <summary>
         /// 数据库视图名
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// 数据库表名
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// 数据库字段名
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// 字段敏感信息
         /// </summary>
-        [JsonProperty("Sensitive")]
+        [Newtonsoft.Json.JsonProperty("Sensitive")]
         public SensitiveDetail Sensitive{ get; set; }
 
 

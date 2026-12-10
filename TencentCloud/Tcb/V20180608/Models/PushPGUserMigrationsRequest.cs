@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PushPGUserMigrationsRequest : AbstractModel
+    public class PushPGUserMigrationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云开发环境ID</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>结构化 SQL migration 列表；每项包含 Query SQL 内容</p>
         /// </summary>
-        [JsonProperty("Migrations")]
+        [Newtonsoft.Json.JsonProperty("Migrations")]
         public MigrationInput[] Migrations{ get; set; }
 
         /// <summary>
         /// <p>等待获取数据库锁的最长时间</p><p>单位：毫秒</p><p>默认值：5000</p>
         /// </summary>
-        [JsonProperty("LockTimeoutMs")]
+        [Newtonsoft.Json.JsonProperty("LockTimeoutMs")]
         public long? LockTimeoutMs{ get; set; }
 
         /// <summary>
         /// <p>单条 SQL 执行最长时间，超过后由 PostgreSQL 取消该语句</p><p>单位：毫秒</p><p>默认值：300000</p>
         /// </summary>
-        [JsonProperty("StatementTimeoutMs")]
+        [Newtonsoft.Json.JsonProperty("StatementTimeoutMs")]
         public long? StatementTimeoutMs{ get; set; }
 
         /// <summary>
         /// <p>标记请求来源</p><p>deprecated</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>为true时允许 out-of-order local migrations</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("IncludeAll")]
+        [Newtonsoft.Json.JsonProperty("IncludeAll")]
         public bool? IncludeAll{ get; set; }
 
 

@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AICallConfig : AbstractModel
+    public class AICallConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数智人配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DigitalHuman")]
+        [Newtonsoft.Json.JsonProperty("DigitalHuman")]
         public DigitalHumanConfig DigitalHuman{ get; set; }
 
         /// <summary>
         /// 启用数智人
         /// </summary>
-        [JsonProperty("EnableDigitalHuman")]
+        [Newtonsoft.Json.JsonProperty("EnableDigitalHuman")]
         public bool? EnableDigitalHuman{ get; set; }
 
         /// <summary>
         /// 启用语音通话
         /// </summary>
-        [JsonProperty("EnableVoiceCall")]
+        [Newtonsoft.Json.JsonProperty("EnableVoiceCall")]
         public bool? EnableVoiceCall{ get; set; }
 
         /// <summary>
         /// 启用语音互动功能
         /// </summary>
-        [JsonProperty("EnableVoiceInteract")]
+        [Newtonsoft.Json.JsonProperty("EnableVoiceInteract")]
         public bool? EnableVoiceInteract{ get; set; }
 
         /// <summary>
         /// 音色配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Voice")]
+        [Newtonsoft.Json.JsonProperty("Voice")]
         public VoiceConfig Voice{ get; set; }
 
 

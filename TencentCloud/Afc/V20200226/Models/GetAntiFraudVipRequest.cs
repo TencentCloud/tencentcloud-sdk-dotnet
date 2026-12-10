@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Afc.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAntiFraudVipRequest : AbstractModel
+    public class GetAntiFraudVipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Afc.V20200226.Models
         /// 入参(二选一BusinessSecurityData 或
         /// BusinessCryptoData)。
         /// </summary>
-        [JsonProperty("BusinessSecurityData")]
+        [Newtonsoft.Json.JsonProperty("BusinessSecurityData")]
         public AntiFraudVipFilter BusinessSecurityData{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Afc.V20200226.Models
         /// BusinessSecurityData 或
         /// BusinessCryptoData)。
         /// </summary>
-        [JsonProperty("BusinessCryptoData")]
+        [Newtonsoft.Json.JsonProperty("BusinessCryptoData")]
         public AntiFraudVipCryptoFilter BusinessCryptoData{ get; set; }
 
 

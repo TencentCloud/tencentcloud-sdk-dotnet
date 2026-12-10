@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectionPolicy : AbstractModel
+    public class ProtectionPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>默认防护配置。</p>
         /// </summary>
-        [JsonProperty("DefaultProtection")]
+        [Newtonsoft.Json.JsonProperty("DefaultProtection")]
         public DefaultProtectionConfig DefaultProtection{ get; set; }
 
         /// <summary>
         /// <p>IP 黑白名单规则列表。</p>
         /// </summary>
-        [JsonProperty("IPACLRules")]
+        [Newtonsoft.Json.JsonProperty("IPACLRules")]
         public IPACLRules IPACLRules{ get; set; }
 
         /// <summary>
         /// <p>端口过滤规则列表。</p>
         /// </summary>
-        [JsonProperty("PortACLRules")]
+        [Newtonsoft.Json.JsonProperty("PortACLRules")]
         public PortACLRules PortACLRules{ get; set; }
 
         /// <summary>
         /// <p>限速规则列表。</p>
         /// </summary>
-        [JsonProperty("SpeedLimitRules")]
+        [Newtonsoft.Json.JsonProperty("SpeedLimitRules")]
         public SpeedLimitRules SpeedLimitRules{ get; set; }
 
         /// <summary>
         /// <p>包特征过滤规则列表。</p>
         /// </summary>
-        [JsonProperty("PacketFilterRules")]
+        [Newtonsoft.Json.JsonProperty("PacketFilterRules")]
         public PacketFilterRules PacketFilterRules{ get; set; }
 
         /// <summary>
         /// <p>区域封禁配置。</p>
         /// </summary>
-        [JsonProperty("GeoBlocking")]
+        [Newtonsoft.Json.JsonProperty("GeoBlocking")]
         public GeoBlockingConfig GeoBlocking{ get; set; }
 
         /// <summary>
         /// <p>协议封禁配置。</p>
         /// </summary>
-        [JsonProperty("ProtocolBlocking")]
+        [Newtonsoft.Json.JsonProperty("ProtocolBlocking")]
         public ProtocolBlockingConfig ProtocolBlocking{ get; set; }
 
         /// <summary>
         /// <p>连接类攻击防护配置。</p>
         /// </summary>
-        [JsonProperty("ConnectionProtection")]
+        [Newtonsoft.Json.JsonProperty("ConnectionProtection")]
         public ConnectionProtectionConfig ConnectionProtection{ get; set; }
 
         /// <summary>
         /// <p>流量签名配置。</p>
         /// </summary>
-        [JsonProperty("TrafficSignature")]
+        [Newtonsoft.Json.JsonProperty("TrafficSignature")]
         public TrafficSignatureConfig TrafficSignature{ get; set; }
 
 

@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvalModel : AbstractModel
+    public class EvalModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型通过CFS路径指定</p>
         /// </summary>
-        [JsonProperty("ModelCFSConfig")]
+        [Newtonsoft.Json.JsonProperty("ModelCFSConfig")]
         public SimpleCFSConfig ModelCFSConfig{ get; set; }
 
         /// <summary>
         /// <p>内置大模型</p>
         /// </summary>
-        [JsonProperty("PublicAlgo")]
+        [Newtonsoft.Json.JsonProperty("PublicAlgo")]
         public PublicAlgo PublicAlgo{ get; set; }
 
         /// <summary>
         /// <p>推理超参</p>
         /// </summary>
-        [JsonProperty("InferParam")]
+        [Newtonsoft.Json.JsonProperty("InferParam")]
         public string InferParam{ get; set; }
 
         /// <summary>
         /// <p>推理服务启动参数</p>
         /// </summary>
-        [JsonProperty("ModelServiceCommand")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceCommand")]
         public string ModelServiceCommand{ get; set; }
 
         /// <summary>
         /// <p>推理服务环境变量</p>
         /// </summary>
-        [JsonProperty("ModelServiceEnvs")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceEnvs")]
         public EvaluationModelServiceEnv[] ModelServiceEnvs{ get; set; }
 
         /// <summary>
         /// <p>评测脚本环境变量</p>
         /// </summary>
-        [JsonProperty("EvaluationFrameworkEnvs")]
+        [Newtonsoft.Json.JsonProperty("EvaluationFrameworkEnvs")]
         public EvaluationFrameworkEnv[] EvaluationFrameworkEnvs{ get; set; }
 
         /// <summary>
         /// <p>评测 system prompt</p>
         /// </summary>
-        [JsonProperty("SystemPrompt")]
+        [Newtonsoft.Json.JsonProperty("SystemPrompt")]
         public string SystemPrompt{ get; set; }
 
         /// <summary>
         /// <p>模型名称（如果有）</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>模型服务调用信息</p>
         /// </summary>
-        [JsonProperty("ModelServiceAPIInfo")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceAPIInfo")]
         public ModelServiceAPIInfo ModelServiceAPIInfo{ get; set; }
 
         /// <summary>
         /// <p>第三方API调用信息</p>
         /// </summary>
-        [JsonProperty("ThirdPartyAPIInfo")]
+        [Newtonsoft.Json.JsonProperty("ThirdPartyAPIInfo")]
         public ThirdPartyAPIInfo ThirdPartyAPIInfo{ get; set; }
 
         /// <summary>
         /// <p>数据源</p>
         /// </summary>
-        [JsonProperty("PublicDataSource")]
+        [Newtonsoft.Json.JsonProperty("PublicDataSource")]
         public PublicDataSourceFS PublicDataSource{ get; set; }
 
         /// <summary>
         /// <p>GooseFSx文件系统配置</p>
         /// </summary>
-        [JsonProperty("GooseFSx")]
+        [Newtonsoft.Json.JsonProperty("GooseFSx")]
         public GooseFSx GooseFSx{ get; set; }
 
         /// <summary>
         /// <p>COS物料</p>
         /// </summary>
-        [JsonProperty("CosPathInfo")]
+        [Newtonsoft.Json.JsonProperty("CosPathInfo")]
         public CosPathInfo CosPathInfo{ get; set; }
 
         /// <summary>
         /// <p>评测集中推理结果作为模型的输出</p>
         /// </summary>
-        [JsonProperty("InferredResultsAsModel")]
+        [Newtonsoft.Json.JsonProperty("InferredResultsAsModel")]
         public InferredResultsAsModel InferredResultsAsModel{ get; set; }
 
         /// <summary>
         /// <p>指标复用的配置</p>
         /// </summary>
-        [JsonProperty("MetricsReuseSpecs")]
+        [Newtonsoft.Json.JsonProperty("MetricsReuseSpecs")]
         public MetricsReuseSpec[] MetricsReuseSpecs{ get; set; }
 
         /// <summary>
         /// <p>推理服务的镜像</p>
         /// </summary>
-        [JsonProperty("ModelServiceImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceImageInfo")]
         public ImageInfo ModelServiceImageInfo{ get; set; }
 
         /// <summary>
         /// <p>GooseFS配置</p>
         /// </summary>
-        [JsonProperty("GooseFSSource")]
+        [Newtonsoft.Json.JsonProperty("GooseFSSource")]
         public GooseFS GooseFSSource{ get; set; }
 
         /// <summary>
         /// 本模型在本次评测中关联的基线标准 ID；填写时校验基线是否存在
         /// </summary>
-        [JsonProperty("BaselineIdList")]
+        [Newtonsoft.Json.JsonProperty("BaselineIdList")]
         public string[] BaselineIdList{ get; set; }
 
         /// <summary>
         /// 供应商名称；MANAGED 模式可不传，由后端从配置覆盖
         /// </summary>
-        [JsonProperty("SupplierName")]
+        [Newtonsoft.Json.JsonProperty("SupplierName")]
         public string SupplierName{ get; set; }
 
         /// <summary>
         /// GooseFSx 客户端集群 ID；PublicDataSource 底层为 GooseFSx 时填写，与训练保持一致
         /// </summary>
-        [JsonProperty("GooseFSxClientClusterId")]
+        [Newtonsoft.Json.JsonProperty("GooseFSxClientClusterId")]
         public string GooseFSxClientClusterId{ get; set; }
 
         /// <summary>
         /// 模型版本；历史数据和非页面调用允许为空
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 模型卡型；历史数据和非页面调用允许为空
         /// </summary>
-        [JsonProperty("GPUType")]
+        [Newtonsoft.Json.JsonProperty("GPUType")]
         public string GPUType{ get; set; }
 
         /// <summary>
         /// 模型信息来源；空字符串兼容历史调用；MANAGED 仅支持效果评测和性能评测
         /// </summary>
-        [JsonProperty("ModelSource")]
+        [Newtonsoft.Json.JsonProperty("ModelSource")]
         public string ModelSource{ get; set; }
 
         /// <summary>
         /// 配置管理中的模型 ID；MANAGED 时与 SupplierId 同时必填
         /// </summary>
-        [JsonProperty("EvaluationModelInfoId")]
+        [Newtonsoft.Json.JsonProperty("EvaluationModelInfoId")]
         public string EvaluationModelInfoId{ get; set; }
 
         /// <summary>
         /// 配置管理中的供应商 ID；MANAGED 时与 EvaluationModelInfoId 同时必填 MANAGED 模式下，后端使用配置覆盖 Name、Version、GPUType、SupplierName 和 ThirdPartyAPIInfo
         /// </summary>
-        [JsonProperty("SupplierId")]
+        [Newtonsoft.Json.JsonProperty("SupplierId")]
         public string SupplierId{ get; set; }
 
 

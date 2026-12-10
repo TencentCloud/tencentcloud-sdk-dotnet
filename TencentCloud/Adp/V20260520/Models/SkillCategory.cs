@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillCategory : AbstractModel
+    public class SkillCategory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分类标识
         /// </summary>
-        [JsonProperty("CategoryKey")]
+        [Newtonsoft.Json.JsonProperty("CategoryKey")]
         public string CategoryKey{ get; set; }
 
         /// <summary>
         /// 分类名称
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
 

@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowRealtimeStatusItem : AbstractModel
+    public class FlowRealtimeStatusItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型，Input|Output。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 输入Id，如果Type为Input，此字段不为空。
         /// </summary>
-        [JsonProperty("InputId")]
+        [Newtonsoft.Json.JsonProperty("InputId")]
         public string InputId{ get; set; }
 
         /// <summary>
         /// 输出Id，如果Type为Output，此字段不为空。
         /// </summary>
-        [JsonProperty("OutputId")]
+        [Newtonsoft.Json.JsonProperty("OutputId")]
         public string OutputId{ get; set; }
 
         /// <summary>
         /// 流Id。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 协议， SRT | RTMP。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 共同状态信息。
         /// </summary>
-        [JsonProperty("CommonStatus")]
+        [Newtonsoft.Json.JsonProperty("CommonStatus")]
         public FlowRealtimeStatusCommon CommonStatus{ get; set; }
 
         /// <summary>
         /// 如果是SRT协议则有此字段。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SRTStatus")]
+        [Newtonsoft.Json.JsonProperty("SRTStatus")]
         public FlowRealtimeStatusSRT SRTStatus{ get; set; }
 
         /// <summary>
         /// 如果是RTMP协议则有此字段。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RTMPStatus")]
+        [Newtonsoft.Json.JsonProperty("RTMPStatus")]
         public FlowRealtimeStatusRTMP RTMPStatus{ get; set; }
 
         /// <summary>
         /// 服务器IP。
         /// </summary>
-        [JsonProperty("ConnectServerIP")]
+        [Newtonsoft.Json.JsonProperty("ConnectServerIP")]
         public string ConnectServerIP{ get; set; }
 
         /// <summary>
         /// 如果是RTP协议则有此字段。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RTPStatus")]
+        [Newtonsoft.Json.JsonProperty("RTPStatus")]
         public FlowRealtimeStatusRTP RTPStatus{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePolicyGroupEventCondition : AbstractModel
+    public class CreatePolicyGroupEventCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警事件的Id</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// <p>告警发送收敛类型。0连续告警，1指数告警</p>
         /// </summary>
-        [JsonProperty("AlarmNotifyType")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyType")]
         public long? AlarmNotifyType{ get; set; }
 
         /// <summary>
         /// <p>告警发送周期单位秒。&lt;0 不触发, 0 只触发一次, &gt;0 每隔triggerTime秒触发一次</p>
         /// </summary>
-        [JsonProperty("AlarmNotifyPeriod")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyPeriod")]
         public long? AlarmNotifyPeriod{ get; set; }
 
         /// <summary>
         /// <p>如果通过模板创建，需要传入模板中该指标的对应RuleId</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownInfo : AbstractModel
+    public class DownInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 0：UrlInfo； 
         /// 1：CosInfo。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Url形式下载信息，当Type等于0时必选。
         /// </summary>
-        [JsonProperty("UrlInfo")]
+        [Newtonsoft.Json.JsonProperty("UrlInfo")]
         public UrlInfo UrlInfo{ get; set; }
 
         /// <summary>
         /// Cos形式下载信息，当Type等于1时必选。
         /// </summary>
-        [JsonProperty("CosInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInfo")]
         public CosInfo CosInfo{ get; set; }
 
 

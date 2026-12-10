@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLLMModelServiceSubRoute : AbstractModel
+    public class AIGWLLMModelServiceSubRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>生效的路由算法类型：权重路由，模型名称路由、参数路由等Weighted/ModelName/Query (预留多个，暂时只能填写一个)</p>
         /// </summary>
-        [JsonProperty("SelectedTypes")]
+        [Newtonsoft.Json.JsonProperty("SelectedTypes")]
         public string[] SelectedTypes{ get; set; }
 
         /// <summary>
         /// <p>权重路由配置，最多10个</p>
         /// </summary>
-        [JsonProperty("WeightedConfig")]
+        [Newtonsoft.Json.JsonProperty("WeightedConfig")]
         public CloudNativeAPIGatewayLLMModelServiceRouteWeightedStrategy[] WeightedConfig{ get; set; }
 
         /// <summary>
         /// <p>延迟路由</p>
         /// </summary>
-        [JsonProperty("LatencyPriorityConfig")]
+        [Newtonsoft.Json.JsonProperty("LatencyPriorityConfig")]
         public AIGWLatencyPriorityConfig LatencyPriorityConfig{ get; set; }
 
         /// <summary>
         /// <p>指定模型路由（暂时只用在Token长度路由时的子路由选择）</p>
         /// </summary>
-        [JsonProperty("ModelServiceConfig")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceConfig")]
         public AIGWRouteModelServiceConfig ModelServiceConfig{ get; set; }
 
 

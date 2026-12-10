@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryLicenseInfoRequest : AbstractModel
+    public class QueryLicenseInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// license编号
         /// </summary>
-        [JsonProperty("License")]
+        [Newtonsoft.Json.JsonProperty("License")]
         public string License{ get; set; }
 
 

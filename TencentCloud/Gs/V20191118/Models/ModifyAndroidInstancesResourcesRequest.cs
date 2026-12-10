@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAndroidInstancesResourcesRequest : AbstractModel
+    public class ModifyAndroidInstancesResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓实例 ID 列表（最大100条数据）
         /// </summary>
-        [JsonProperty("AndroidInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceIds")]
         public string[] AndroidInstanceIds{ get; set; }
 
         /// <summary>
         /// 内存配额（单位 MB）
         /// </summary>
-        [JsonProperty("MemoryQuota")]
+        [Newtonsoft.Json.JsonProperty("MemoryQuota")]
         public long? MemoryQuota{ get; set; }
 
 

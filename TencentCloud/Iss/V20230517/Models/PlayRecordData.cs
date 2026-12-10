@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlayRecordData : AbstractModel
+    public class PlayRecordData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>flv录像播放地址</p>
         /// </summary>
-        [JsonProperty("Flv")]
+        [Newtonsoft.Json.JsonProperty("Flv")]
         public string Flv{ get; set; }
 
         /// <summary>
         /// <p>fmp4录像播放地址</p>
         /// </summary>
-        [JsonProperty("FMp4")]
+        [Newtonsoft.Json.JsonProperty("FMp4")]
         public string FMp4{ get; set; }
 
 

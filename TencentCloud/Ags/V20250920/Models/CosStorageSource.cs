@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosStorageSource : AbstractModel
+    public class CosStorageSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对象存储访问域名
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
         /// 对象存储桶名称
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// 对象存储桶路径，必须为以/起始的绝对路径
         /// </summary>
-        [JsonProperty("BucketPath")]
+        [Newtonsoft.Json.JsonProperty("BucketPath")]
         public string BucketPath{ get; set; }
 
 

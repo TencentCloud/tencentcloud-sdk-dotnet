@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillDetail : AbstractModel
+    public class SkillDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用情况摘要
         /// </summary>
-        [JsonProperty("ReferenceSummaryList")]
+        [Newtonsoft.Json.JsonProperty("ReferenceSummaryList")]
         public SkillReferenceSummary[] ReferenceSummaryList{ get; set; }
 
         /// <summary>
         /// Skill 摘要
         /// </summary>
-        [JsonProperty("SkillSummary")]
+        [Newtonsoft.Json.JsonProperty("SkillSummary")]
         public SkillSummary SkillSummary{ get; set; }
 
         /// <summary>
         /// 版本列表
         /// </summary>
-        [JsonProperty("VersionList")]
+        [Newtonsoft.Json.JsonProperty("VersionList")]
         public SkillVersion[] VersionList{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserCmd : AbstractModel
+    public class UserCmd : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户自定义脚本名
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// AppId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 脚本自增ID
         /// </summary>
-        [JsonProperty("AutoId")]
+        [Newtonsoft.Json.JsonProperty("AutoId")]
         public ulong? AutoId{ get; set; }
 
         /// <summary>
         /// 脚本ID
         /// </summary>
-        [JsonProperty("CmdId")]
+        [Newtonsoft.Json.JsonProperty("CmdId")]
         public string CmdId{ get; set; }
 
         /// <summary>
         /// 脚本内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 命令适用的操作系统类型
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public string OsType{ get; set; }
 
 

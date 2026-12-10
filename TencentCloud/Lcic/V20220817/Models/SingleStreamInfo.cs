@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SingleStreamInfo : AbstractModel
+    public class SingleStreamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("StopTime")]
+        [Newtonsoft.Json.JsonProperty("StopTime")]
         public ulong? StopTime{ get; set; }
 
         /// <summary>
         /// 总时长
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 文件格式
         /// </summary>
-        [JsonProperty("FileFormat")]
+        [Newtonsoft.Json.JsonProperty("FileFormat")]
         public string FileFormat{ get; set; }
 
         /// <summary>
         /// 流url
         /// </summary>
-        [JsonProperty("RecordUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordUrl")]
         public string RecordUrl{ get; set; }
 
         /// <summary>
         /// 流大小
         /// </summary>
-        [JsonProperty("RecordSize")]
+        [Newtonsoft.Json.JsonProperty("RecordSize")]
         public ulong? RecordSize{ get; set; }
 
         /// <summary>
         /// 流ID
         /// </summary>
-        [JsonProperty("VideoId")]
+        [Newtonsoft.Json.JsonProperty("VideoId")]
         public string VideoId{ get; set; }
 
         /// <summary>
         /// 流类型
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
 

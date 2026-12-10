@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficPackage : AbstractModel
+    public class TrafficPackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量包ID。
         /// </summary>
-        [JsonProperty("TrafficPackageId")]
+        [Newtonsoft.Json.JsonProperty("TrafficPackageId")]
         public string TrafficPackageId{ get; set; }
 
         /// <summary>
         /// 流量包生效周期内已使用流量，单位字节。
         /// </summary>
-        [JsonProperty("TrafficUsed")]
+        [Newtonsoft.Json.JsonProperty("TrafficUsed")]
         public long? TrafficUsed{ get; set; }
 
         /// <summary>
         /// 流量包生效周期内的总流量，单位字节。
         /// </summary>
-        [JsonProperty("TrafficPackageTotal")]
+        [Newtonsoft.Json.JsonProperty("TrafficPackageTotal")]
         public long? TrafficPackageTotal{ get; set; }
 
         /// <summary>
         /// 流量包生效周期内的剩余流量，单位字节。
         /// </summary>
-        [JsonProperty("TrafficPackageRemaining")]
+        [Newtonsoft.Json.JsonProperty("TrafficPackageRemaining")]
         public long? TrafficPackageRemaining{ get; set; }
 
         /// <summary>
         /// 流量包生效周期内超出流量包额度的流量，单位字节。
         /// </summary>
-        [JsonProperty("TrafficOverflow")]
+        [Newtonsoft.Json.JsonProperty("TrafficOverflow")]
         public long? TrafficOverflow{ get; set; }
 
         /// <summary>
         /// 流量包生效周期开始时间。按照 ISO8601 标准表示，并且使用 UTC 时间。 
         /// 格式为： YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 流量包生效周期结束时间。按照 ISO8601 标准表示，并且使用 UTC 时间。 
         /// 格式为： YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 流量包到期时间。按照 ISO8601 标准表示，并且使用 UTC 时间。 
         /// 格式为： YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
         /// <summary>
@@ -80,7 +78,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>NETWORK_NORMAL：正常</li>
         /// <li>OVERDUE_NETWORK_DISABLED：欠费断网</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegistryConnDetectResult : AbstractModel
+    public class RegistryConnDetectResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 联通性检测的主机quuid 或者 backend
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 联通性检测的主机uuid 或者 backend
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 检测结果状态
         /// </summary>
-        [JsonProperty("ConnDetectStatus")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectStatus")]
         public string ConnDetectStatus{ get; set; }
 
         /// <summary>
         /// 检测结果信息
         /// </summary>
-        [JsonProperty("ConnDetectMessage")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectMessage")]
         public string ConnDetectMessage{ get; set; }
 
         /// <summary>
         /// 失败的解决方案
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// 失败原因
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
 

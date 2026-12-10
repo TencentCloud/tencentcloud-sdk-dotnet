@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApiKeyRequest : AbstractModel
+    public class CreateApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户自定义密钥名称。
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// 密钥类型，支持 auto 和 manual（自定义密钥），默认为 auto。
         /// </summary>
-        [JsonProperty("AccessKeyType")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyType")]
         public string AccessKeyType{ get; set; }
 
         /// <summary>
         /// 用户自定义密钥 ID，AccessKeyType 为 manual 时必传。长度为5 - 50字符，由字母、数字、英文下划线组成。
         /// </summary>
-        [JsonProperty("AccessKeyId")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyId")]
         public string AccessKeyId{ get; set; }
 
         /// <summary>
         /// 用户自定义密钥 Key，AccessKeyType 为 manual 时必传。长度为10 - 50字符，由字母、数字、英文下划线。
         /// </summary>
-        [JsonProperty("AccessKeySecret")]
+        [Newtonsoft.Json.JsonProperty("AccessKeySecret")]
         public string AccessKeySecret{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

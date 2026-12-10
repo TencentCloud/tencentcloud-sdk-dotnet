@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BillAreaInfo : AbstractModel
+    public class BillAreaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大区名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 国家或地区明细数据。
         /// </summary>
-        [JsonProperty("Countrys")]
+        [Newtonsoft.Json.JsonProperty("Countrys")]
         public BillCountryInfo[] Countrys{ get; set; }
 
 

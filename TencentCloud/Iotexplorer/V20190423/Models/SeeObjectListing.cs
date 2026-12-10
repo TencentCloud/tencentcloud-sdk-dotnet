@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeObjectListing : AbstractModel
+    public class SeeObjectListing : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>对象列表</p>
         /// </summary>
-        [JsonProperty("Contents")]
+        [Newtonsoft.Json.JsonProperty("Contents")]
         public SeeObjectSummary[] Contents{ get; set; }
 
         /// <summary>
         /// <p>子目录路径列表</p>
         /// </summary>
-        [JsonProperty("CommonPrefixes")]
+        [Newtonsoft.Json.JsonProperty("CommonPrefixes")]
         public string[] CommonPrefixes{ get; set; }
 
         /// <summary>
         /// <p>本次列举使用的目录分隔符</p>
         /// </summary>
-        [JsonProperty("Delimiter")]
+        [Newtonsoft.Json.JsonProperty("Delimiter")]
         public string Delimiter{ get; set; }
 
         /// <summary>
         /// <p>是否还有后续分页数据</p>
         /// </summary>
-        [JsonProperty("IsTruncated")]
+        [Newtonsoft.Json.JsonProperty("IsTruncated")]
         public bool? IsTruncated{ get; set; }
 
         /// <summary>
         /// <p>本次列举使用的分页标记</p>
         /// </summary>
-        [JsonProperty("Marker")]
+        [Newtonsoft.Json.JsonProperty("Marker")]
         public string Marker{ get; set; }
 
         /// <summary>
         /// <p>本次列举的最大对象数量</p>
         /// </summary>
-        [JsonProperty("MaxKeys")]
+        [Newtonsoft.Json.JsonProperty("MaxKeys")]
         public long? MaxKeys{ get; set; }
 
         /// <summary>
         /// <p>下一页的分页标记</p>
         /// </summary>
-        [JsonProperty("NextMarker")]
+        [Newtonsoft.Json.JsonProperty("NextMarker")]
         public string NextMarker{ get; set; }
 
         /// <summary>
         /// <p>本次列举的对象路径前缀</p>
         /// </summary>
-        [JsonProperty("Prefix")]
+        [Newtonsoft.Json.JsonProperty("Prefix")]
         public string Prefix{ get; set; }
 
 

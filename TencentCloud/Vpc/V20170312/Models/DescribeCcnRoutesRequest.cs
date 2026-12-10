@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCcnRoutesRequest : AbstractModel
+    public class DescribeCcnRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CCN实例ID，形如：`ccn-gree226l`。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// CCN路由策略唯一ID，形如：`ccnr-f49l6u0z`。
         /// </summary>
-        [JsonProperty("RouteIds")]
+        [Newtonsoft.Json.JsonProperty("RouteIds")]
         public string[] RouteIds{ get; set; }
 
         /// <summary>
@@ -45,19 +43,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>instance-id - String -（过滤条件）下一跳实例ID。</li>
         /// <li>route-table-id - String -（过滤条件）路由表ID列表，形如ccntr-1234edfr，可以根据路由表ID 过滤。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

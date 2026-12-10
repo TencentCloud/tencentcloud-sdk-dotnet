@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCcnPolicyBasedRoutingRulesRequest : AbstractModel
+    public class CreateCcnPolicyBasedRoutingRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云联网ID
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 云联网策略路由匹配规则
         /// </summary>
-        [JsonProperty("CcnPolicyBasedRoutingRuleSet")]
+        [Newtonsoft.Json.JsonProperty("CcnPolicyBasedRoutingRuleSet")]
         public CcnPolicyBasedRoutingRule[] CcnPolicyBasedRoutingRuleSet{ get; set; }
 
 

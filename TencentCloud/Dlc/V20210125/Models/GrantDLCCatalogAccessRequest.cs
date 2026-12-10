@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GrantDLCCatalogAccessRequest : AbstractModel
+    public class GrantDLCCatalogAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 授权VpcId
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 产品(EMR|DLC|Doris|Inlong|Wedata)
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// VPC所属账号UIN
         /// </summary>
-        [JsonProperty("VpcUin")]
+        [Newtonsoft.Json.JsonProperty("VpcUin")]
         public string VpcUin{ get; set; }
 
         /// <summary>
         /// VPC所属账号AppId
         /// </summary>
-        [JsonProperty("VpcAppId")]
+        [Newtonsoft.Json.JsonProperty("VpcAppId")]
         public ulong? VpcAppId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecoverMemoryPlusSpaceRequest : AbstractModel
+    public class RecoverMemoryPlusSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定需要恢复的 Memory 实例 ID 列表。</p>
         /// </summary>
-        [JsonProperty("SpaceIds")]
+        [Newtonsoft.Json.JsonProperty("SpaceIds")]
         public string[] SpaceIds{ get; set; }
 
         /// <summary>
         /// <p>包年包月续费周期</p><p>单位：月</p>
         /// </summary>
-        [JsonProperty("PayPeriod")]
+        [Newtonsoft.Json.JsonProperty("PayPeriod")]
         public long? PayPeriod{ get; set; }
 
 

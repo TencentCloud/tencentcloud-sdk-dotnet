@@ -17,18 +17,28 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WAAConfiguration : AbstractModel
+    public class WAAConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义waa镜像ID</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
+
+        /// <summary>
+        /// <p>WAA 沙箱的桌面分辨率配置，单位为像素。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Resolution")]
+        public Resolution Resolution{ get; set; }
+
+        /// <summary>
+        /// <p>WAA 沙箱实例的一次性初始化脚本，在实例交付前执行。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InitScript")]
+        public InitScript InitScript{ get; set; }
 
 
         /// <summary>
@@ -37,6 +47,8 @@ namespace TencentCloud.Ags.V20250920.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "ImageId", this.ImageId);
+            this.SetParamObj(map, prefix + "Resolution.", this.Resolution);
+            this.SetParamObj(map, prefix + "InitScript.", this.InitScript);
         }
     }
 }

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceTypeConfigDTO : AbstractModel
+    public class SourceTypeConfigDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Apis.V20240801.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReqSourceType")]
+        [Newtonsoft.Json.JsonProperty("ReqSourceType")]
         public string ReqSourceType{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Apis.V20240801.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReqTargetType")]
+        [Newtonsoft.Json.JsonProperty("ReqTargetType")]
         public string ReqTargetType{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Apis.V20240801.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResSourceType")]
+        [Newtonsoft.Json.JsonProperty("ResSourceType")]
         public string ResSourceType{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Apis.V20240801.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResTargetType")]
+        [Newtonsoft.Json.JsonProperty("ResTargetType")]
         public string ResTargetType{ get; set; }
 
 

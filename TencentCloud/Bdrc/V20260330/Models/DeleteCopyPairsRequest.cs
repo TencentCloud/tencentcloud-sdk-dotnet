@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCopyPairsRequest : AbstractModel
+    public class DeleteCopyPairsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的复制对ID列表（长度 1~10）
         /// </summary>
-        [JsonProperty("CopyPairIds")]
+        [Newtonsoft.Json.JsonProperty("CopyPairIds")]
         public string[] CopyPairIds{ get; set; }
 
         /// <summary>
         /// 要删除复制对的类型，可选值：DISK、INSTANCE、CFS
         /// </summary>
-        [JsonProperty("CopyPairType")]
+        [Newtonsoft.Json.JsonProperty("CopyPairType")]
         public string CopyPairType{ get; set; }
 
         /// <summary>
         /// 是否一并删除容灾站点云盘，默认 true（容灾盘数据可能处于中间状态，保留也无法正常使用）
         /// </summary>
-        [JsonProperty("DeleteTargetResource")]
+        [Newtonsoft.Json.JsonProperty("DeleteTargetResource")]
         public bool? DeleteTargetResource{ get; set; }
 
 

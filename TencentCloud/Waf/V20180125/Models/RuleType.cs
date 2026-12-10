@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleType : AbstractModel
+    public class RuleType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("TypeID")]
+        [Newtonsoft.Json.JsonProperty("TypeID")]
         public string TypeID{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 规则类型描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 规则类型状态，即类型生效开关，0：关闭，1：开启
         /// </summary>
-        [JsonProperty("RuleTypeStatus")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeStatus")]
         public long? RuleTypeStatus{ get; set; }
 
         /// <summary>
         /// 类型下生效的规则数量
         /// </summary>
-        [JsonProperty("ActiveRuleCount")]
+        [Newtonsoft.Json.JsonProperty("ActiveRuleCount")]
         public long? ActiveRuleCount{ get; set; }
 
         /// <summary>
         /// 类型下的规则总数量
         /// </summary>
-        [JsonProperty("TotalRuleCount")]
+        [Newtonsoft.Json.JsonProperty("TotalRuleCount")]
         public long? TotalRuleCount{ get; set; }
 
 

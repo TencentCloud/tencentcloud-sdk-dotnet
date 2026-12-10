@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIScheduleListResponse : AbstractModel
+    public class DescribeAIScheduleListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AI 定时任务列表。</p>
         /// </summary>
-        [JsonProperty("ScheduleSet")]
+        [Newtonsoft.Json.JsonProperty("ScheduleSet")]
         public AiScheduleInfo[] ScheduleSet{ get; set; }
 
         /// <summary>
         /// <p>总条数。</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

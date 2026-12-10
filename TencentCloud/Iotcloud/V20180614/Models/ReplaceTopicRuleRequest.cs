@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplaceTopicRuleRequest : AbstractModel
+    public class ReplaceTopicRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 替换的规则包体
         /// </summary>
-        [JsonProperty("TopicRulePayload")]
+        [Newtonsoft.Json.JsonProperty("TopicRulePayload")]
         public TopicRulePayload TopicRulePayload{ get; set; }
 
         /// <summary>
         /// 修改类型，0：其他，1：创建行为，2：更新行为，3：删除行为
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public ulong? ModifyType{ get; set; }
 
         /// <summary>
         /// action增删改变更填对应topicRulePayload里面第几个action
         /// </summary>
-        [JsonProperty("ActionIndex")]
+        [Newtonsoft.Json.JsonProperty("ActionIndex")]
         public ulong? ActionIndex{ get; set; }
 
 

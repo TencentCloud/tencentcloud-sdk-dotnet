@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConfigResponse : AbstractModel
+    public class DescribeConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络带宽硬盘大小的范围信息。
         /// </summary>
-        [JsonProperty("NetworkStorageRange")]
+        [Newtonsoft.Json.JsonProperty("NetworkStorageRange")]
         public NetworkStorageRange NetworkStorageRange{ get; set; }
 
         /// <summary>
         /// 镜像操作系统白名单。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageWhiteSet")]
+        [Newtonsoft.Json.JsonProperty("ImageWhiteSet")]
         public string[] ImageWhiteSet{ get; set; }
 
         /// <summary>
         /// 网络限额信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceNetworkLimitConfigs")]
+        [Newtonsoft.Json.JsonProperty("InstanceNetworkLimitConfigs")]
         public InstanceNetworkLimitConfig[] InstanceNetworkLimitConfigs{ get; set; }
 
         /// <summary>
         /// 镜像限额信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageLimits")]
+        [Newtonsoft.Json.JsonProperty("ImageLimits")]
         public ImageLimitConfig ImageLimits{ get; set; }
 
         /// <summary>
         /// 默认是否IP直通，用于模块创建，虚机购买等具有直通参数场景时的默认参数。
         /// </summary>
-        [JsonProperty("DefaultIPDirect")]
+        [Newtonsoft.Json.JsonProperty("DefaultIPDirect")]
         public bool? DefaultIPDirect{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

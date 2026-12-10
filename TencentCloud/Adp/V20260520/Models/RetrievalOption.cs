@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetrievalOption : AbstractModel
+    public class RetrievalOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时效性检索增强配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpirationAwareness")]
+        [Newtonsoft.Json.JsonProperty("ExpirationAwareness")]
         public ExpirationAwareness ExpirationAwareness{ get; set; }
 
         /// <summary>
         /// GraphRAG配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GraphRag")]
+        [Newtonsoft.Json.JsonProperty("GraphRag")]
         public GraphRAG GraphRag{ get; set; }
 
         /// <summary>
         /// 表格增强配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableEnhancement")]
+        [Newtonsoft.Json.JsonProperty("TableEnhancement")]
         public TableEnhancement TableEnhancement{ get; set; }
 
 

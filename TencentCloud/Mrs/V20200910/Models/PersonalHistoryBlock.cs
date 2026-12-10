@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersonalHistoryBlock : AbstractModel
+    public class PersonalHistoryBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 出生地
         /// </summary>
-        [JsonProperty("BirthPlace")]
+        [Newtonsoft.Json.JsonProperty("BirthPlace")]
         public BirthPlaceBlock BirthPlace{ get; set; }
 
         /// <summary>
         /// 居住地
         /// </summary>
-        [JsonProperty("LivePlace")]
+        [Newtonsoft.Json.JsonProperty("LivePlace")]
         public BirthPlaceBlock LivePlace{ get; set; }
 
         /// <summary>
         /// 职业
         /// </summary>
-        [JsonProperty("Job")]
+        [Newtonsoft.Json.JsonProperty("Job")]
         public BirthPlaceBlock Job{ get; set; }
 
         /// <summary>
         /// 吸烟
         /// </summary>
-        [JsonProperty("SmokeHistory")]
+        [Newtonsoft.Json.JsonProperty("SmokeHistory")]
         public SmokeHistoryBlock SmokeHistory{ get; set; }
 
         /// <summary>
         /// 喝酒
         /// </summary>
-        [JsonProperty("AlcoholicHistory")]
+        [Newtonsoft.Json.JsonProperty("AlcoholicHistory")]
         public SmokeHistoryBlock AlcoholicHistory{ get; set; }
 
         /// <summary>
         /// 月经史
         /// </summary>
-        [JsonProperty("MenstrualHistory")]
+        [Newtonsoft.Json.JsonProperty("MenstrualHistory")]
         public MenstrualHistoryBlock MenstrualHistory{ get; set; }
 
         /// <summary>
         /// 婚姻-生育史
         /// </summary>
-        [JsonProperty("ObstericalHistory")]
+        [Newtonsoft.Json.JsonProperty("ObstericalHistory")]
         public ObstetricalHistoryBlock ObstericalHistory{ get; set; }
 
         /// <summary>
         /// 家族史
         /// </summary>
-        [JsonProperty("FamilyHistory")]
+        [Newtonsoft.Json.JsonProperty("FamilyHistory")]
         public FamilyHistoryBlock FamilyHistory{ get; set; }
 
 

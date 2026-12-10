@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetNFCTokenRequest : AbstractModel
+    public class GetNFCTokenRequest : TencentCloud.Common.AbstractModel
     {
         
 

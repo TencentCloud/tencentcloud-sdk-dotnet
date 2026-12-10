@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityPolicyDatabase : AbstractModel
+    public class SecurityPolicyDatabase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本端网段
         /// </summary>
-        [JsonProperty("LocalCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("LocalCidrBlock")]
         public string LocalCidrBlock{ get; set; }
 
         /// <summary>
         /// 对端网段
         /// </summary>
-        [JsonProperty("RemoteCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("RemoteCidrBlock")]
         public string[] RemoteCidrBlock{ get; set; }
 
 

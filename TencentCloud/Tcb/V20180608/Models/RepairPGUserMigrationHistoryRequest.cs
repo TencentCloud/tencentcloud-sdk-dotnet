@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RepairPGUserMigrationHistoryRequest : AbstractModel
+    public class RepairPGUserMigrationHistoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云开发环境ID</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>migration版本</p><p>参数格式：14位时间格式</p><p>入参限制：纯数字</p>
         /// </summary>
-        [JsonProperty("MigrationVersion")]
+        [Newtonsoft.Json.JsonProperty("MigrationVersion")]
         public string MigrationVersion{ get; set; }
 
         /// <summary>
         /// <p>migration 版本名</p><p>入参限制：限制小写字母和下划线</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>状态</p><p>枚举值：</p><ul><li>applied： 已应用</li><li>reverted： 表示删除 history 记录</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>修复原因</p>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// <p>applied的时候填写，记录应用的sql语句</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
 

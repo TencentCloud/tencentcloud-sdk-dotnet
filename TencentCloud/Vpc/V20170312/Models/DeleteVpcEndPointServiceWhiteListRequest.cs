@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVpcEndPointServiceWhiteListRequest : AbstractModel
+    public class DeleteVpcEndPointServiceWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户UIN数组。登录 腾讯云账号中心控制台
         /// </summary>
-        [JsonProperty("UserUin")]
+        [Newtonsoft.Json.JsonProperty("UserUin")]
         public string[] UserUin{ get; set; }
 
         /// <summary>
         /// 终端节点服务ID。可通过[DescribeVpcEndPointService](https://cloud.tencent.com/document/product/215/54678)接口获取。
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BehaviorInfo : AbstractModel
+    public class BehaviorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 具体数据，用来渲染曲线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeInfo")]
+        [Newtonsoft.Json.JsonProperty("NodeInfo")]
         public NodeInfo[] NodeInfo{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListFilesRequest : AbstractModel
+    public class ListFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间id</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>父目录，不填默认查询根节点</p>
         /// </summary>
-        [JsonProperty("Parent")]
+        [Newtonsoft.Json.JsonProperty("Parent")]
         public FolderLocator Parent{ get; set; }
 
         /// <summary>
         /// <p>按文件类型过滤</p>
         /// </summary>
-        [JsonProperty("FileTypes")]
+        [Newtonsoft.Json.JsonProperty("FileTypes")]
         public string[] FileTypes{ get; set; }
 
         /// <summary>
         /// <p>文件名模糊匹配</p>
         /// </summary>
-        [JsonProperty("NameKeyword")]
+        [Newtonsoft.Json.JsonProperty("NameKeyword")]
         public string NameKeyword{ get; set; }
 
         /// <summary>
         /// <p>按所有者UIN过滤，多值为或关系</p>
         /// </summary>
-        [JsonProperty("OwnerUserUins")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserUins")]
         public string[] OwnerUserUins{ get; set; }
 
         /// <summary>
         /// <p>是否只列出文件夹，默认 false</p>
         /// </summary>
-        [JsonProperty("OnlyFolder")]
+        [Newtonsoft.Json.JsonProperty("OnlyFolder")]
         public bool? OnlyFolder{ get; set; }
 
         /// <summary>
         /// <p>排序字段列表，如创建时间 [{Name: &#39;CreateTime&#39;, Direction: &#39;DESC&#39;}]，文件名称 [{Name: &#39;Name&#39;, Direction: &#39;ASC&#39;}]</p>
         /// </summary>
-        [JsonProperty("OrderBys")]
+        [Newtonsoft.Json.JsonProperty("OrderBys")]
         public OrderBy[] OrderBys{ get; set; }
 
         /// <summary>
         /// <p>页码，默认1，最小值1</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页条数，默认10，最小值10，最大值100</p><p>取值范围：[10, 100]</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

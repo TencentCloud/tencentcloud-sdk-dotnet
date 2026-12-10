@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TalkSTTConfig : AbstractModel
+    public class TalkSTTConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前仅支持 `trtc`（使用 TRTC 内置语音识别）。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// `Type=trtc` 时生效。整体省略表示全部使用 TRTC 默认值。
         /// </summary>
-        [JsonProperty("TRTC")]
+        [Newtonsoft.Json.JsonProperty("TRTC")]
         public TalkSTTTRTC TRTC{ get; set; }
 
 

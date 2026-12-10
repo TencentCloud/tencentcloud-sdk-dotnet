@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBLogFilesResponse : AbstractModel
+    public class DescribeDBLogFilesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，形如：dcdbt-ow728lmc。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 请求日志类型。1-binlog，2-冷备，3-errlog，4-slowlog。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 请求日志总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 日志文件列表
         /// </summary>
-        [JsonProperty("Files")]
+        [Newtonsoft.Json.JsonProperty("Files")]
         public LogFileInfo[] Files{ get; set; }
 
         /// <summary>
         /// 如果是VPC网络的实例，做用本前缀加上URI为下载地址
         /// </summary>
-        [JsonProperty("VpcPrefix")]
+        [Newtonsoft.Json.JsonProperty("VpcPrefix")]
         public string VpcPrefix{ get; set; }
 
         /// <summary>
         /// 如果是普通网络的实例，做用本前缀加上URI为下载地址
         /// </summary>
-        [JsonProperty("NormalPrefix")]
+        [Newtonsoft.Json.JsonProperty("NormalPrefix")]
         public string NormalPrefix{ get; set; }
 
         /// <summary>
         /// 分片 ID，形如：shard-7noic7tv
         /// </summary>
-        [JsonProperty("ShardId")]
+        [Newtonsoft.Json.JsonProperty("ShardId")]
         public string ShardId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

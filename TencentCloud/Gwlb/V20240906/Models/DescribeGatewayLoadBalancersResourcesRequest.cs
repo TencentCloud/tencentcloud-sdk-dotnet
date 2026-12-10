@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGatewayLoadBalancersResourcesRequest : AbstractModel
+    public class DescribeGatewayLoadBalancersResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回可用区资源列表数目，默认20，最大值100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 返回可用区资源列表起始偏移量，默认0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckClusterVpcFwPreAccessRequest : AbstractModel
+    public class CheckClusterVpcFwPreAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CCN 开关配置，长度为 1 的数组 JSON 字符串，结构与 ModifyClusterVpcFwSwitch 的 CcnSwitch 完全一致。SwitchMode 必须为 1（自动接入），RoutingMode 必须为 1（策略路由）。</p>
         /// </summary>
-        [JsonProperty("CcnSwitch")]
+        [Newtonsoft.Json.JsonProperty("CcnSwitch")]
         public CcnSwitchInfo[] CcnSwitch{ get; set; }
 
         /// <summary>
         /// <p>预接入检查模式</p><p>枚举值：</p><ul><li>open： 开启开关时预接入检查</li><li>modify： 编辑变更开关时预接入检查</li></ul>
         /// </summary>
-        [JsonProperty("CheckMode")]
+        [Newtonsoft.Json.JsonProperty("CheckMode")]
         public string CheckMode{ get; set; }
 
 

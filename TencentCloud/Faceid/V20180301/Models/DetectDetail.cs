@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectDetail : AbstractModel
+    public class DetectDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>请求时间戳。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReqTime")]
+        [Newtonsoft.Json.JsonProperty("ReqTime")]
         public string ReqTime{ get; set; }
 
         /// <summary>
         /// <p>本次活体一比一请求的唯一标记。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Seq")]
+        [Newtonsoft.Json.JsonProperty("Seq")]
         public string Seq{ get; set; }
 
         /// <summary>
         /// <p>参与本次活体一比一的身份证号。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Idcard")]
+        [Newtonsoft.Json.JsonProperty("Idcard")]
         public string Idcard{ get; set; }
 
         /// <summary>
         /// <p>参与本次活体一比一的姓名。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>本次活体一比一的相似度。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sim")]
+        [Newtonsoft.Json.JsonProperty("Sim")]
         public string Sim{ get; set; }
 
         /// <summary>
         /// <p>本次活体一比一是否收费</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsNeedCharge")]
+        [Newtonsoft.Json.JsonProperty("IsNeedCharge")]
         public bool? IsNeedCharge{ get; set; }
 
         /// <summary>
         /// <p>本次活体一比一最终结果。0为成功</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Errcode")]
+        [Newtonsoft.Json.JsonProperty("Errcode")]
         public long? Errcode{ get; set; }
 
         /// <summary>
         /// <p>本次活体一比一最终结果描述。（仅描述用，文案更新时不会通知。）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Errmsg")]
+        [Newtonsoft.Json.JsonProperty("Errmsg")]
         public string Errmsg{ get; set; }
 
         /// <summary>
         /// <p>本次活体结果。0为成功</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Livestatus")]
+        [Newtonsoft.Json.JsonProperty("Livestatus")]
         public long? Livestatus{ get; set; }
 
         /// <summary>
         /// <p>本次活体结果描述。（仅描述用，文案更新时不会通知。）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Livemsg")]
+        [Newtonsoft.Json.JsonProperty("Livemsg")]
         public string Livemsg{ get; set; }
 
         /// <summary>
         /// <p>本次一比一结果。0为成功</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Comparestatus")]
+        [Newtonsoft.Json.JsonProperty("Comparestatus")]
         public long? Comparestatus{ get; set; }
 
         /// <summary>
         /// <p>本次一比一结果描述。（仅描述用，文案更新时不会通知。）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Comparemsg")]
+        [Newtonsoft.Json.JsonProperty("Comparemsg")]
         public string Comparemsg{ get; set; }
 
         /// <summary>
         /// <p>比对库源类型。包括：商业库；业务方自有库（用户上传照片、客户的混合库、混合部署库）；二次验证库；人工审核库；</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompareLibType")]
+        [Newtonsoft.Json.JsonProperty("CompareLibType")]
         public string CompareLibType{ get; set; }
 
         /// <summary>
         /// <p>枚举活体检测类型：<br>0：未知<br>1：数字活体<br>2：动作活体<br>3：静默活体<br>4：一闪活体（动作+光线）<br>5: 远近活体</p><p>枚举值：</p><ul><li>0： 未知</li><li>1： 数字活体</li><li>2： 动作活体</li><li>3： 静默活体</li><li>4： 一闪活体（动作+光线）</li><li>5： 远近活体</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LivenessMode")]
+        [Newtonsoft.Json.JsonProperty("LivenessMode")]
         public ulong? LivenessMode{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAgentCruiseDialingCampaignRequest : AbstractModel
+    public class CreateAgentCruiseDialingCampaignRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 座席账号
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public string Agent{ get; set; }
 
         /// <summary>
         /// 单轮并发呼叫量 1-20
         /// </summary>
-        [JsonProperty("ConcurrencyNumber")]
+        [Newtonsoft.Json.JsonProperty("ConcurrencyNumber")]
         public long? ConcurrencyNumber{ get; set; }
 
         /// <summary>
         /// 任务启动时间，Unix 时间戳，到此时间后会自动启动任务
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 任务结束时间，Unix 时间戳，到此时间后会自动终止任务
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 被叫列表，支持 E.164 或不带国家码形式的号码
         /// </summary>
-        [JsonProperty("Callees")]
+        [Newtonsoft.Json.JsonProperty("Callees")]
         public string[] Callees{ get; set; }
 
         /// <summary>
         /// 主叫列表，使用管理端展示的号码格式
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// 被叫呼叫顺序 0 随机 1 顺序
         /// </summary>
-        [JsonProperty("CallOrder")]
+        [Newtonsoft.Json.JsonProperty("CallOrder")]
         public long? CallOrder{ get; set; }
 
         /// <summary>
         /// 调用方自定义数据，最大长度 1024
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
 

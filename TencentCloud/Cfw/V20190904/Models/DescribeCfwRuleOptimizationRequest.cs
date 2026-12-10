@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCfwRuleOptimizationRequest : AbstractModel
+    public class DescribeCfwRuleOptimizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>防火墙规则类型。必填。枚举：border 互联网边界；nat NAT 边界；vpc VPC 间；enterprise_sg 企业安全组。</p>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// <p>要执行的优化维度白名单。可选，例如 D1、D2、D8；不传默认执行全部支持维度。</p>
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string[] Dimensions{ get; set; }
 
         /// <summary>
         /// <p>长期零命中规则阈值天数。可选，默认 180。</p>
         /// </summary>
-        [JsonProperty("IdleDays")]
+        [Newtonsoft.Json.JsonProperty("IdleDays")]
         public long? IdleDays{ get; set; }
 
         /// <summary>
         /// <p>单 IP 离散过多聚合建议的最小数量。可选，默认 10。</p>
         /// </summary>
-        [JsonProperty("IpAggMin")]
+        [Newtonsoft.Json.JsonProperty("IpAggMin")]
         public long? IpAggMin{ get; set; }
 
         /// <summary>
         /// <p>可迁移 IOC 建议中返回的样例 IOC 数量上限。可选，默认 50。</p>
         /// </summary>
-        [JsonProperty("IocSample")]
+        [Newtonsoft.Json.JsonProperty("IocSample")]
         public long? IocSample{ get; set; }
 
 

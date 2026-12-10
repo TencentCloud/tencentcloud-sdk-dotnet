@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataContent : AbstractModel
+    public class DataContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则内容，可以是正则规则，关键词，
         /// 忽略词扥
         /// </summary>
-        [JsonProperty("RuleContent")]
+        [Newtonsoft.Json.JsonProperty("RuleContent")]
         public string RuleContent{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// false: 不区分大小写
         /// true:区分大小写
         /// </summary>
-        [JsonProperty("IsIgnoreCase")]
+        [Newtonsoft.Json.JsonProperty("IsIgnoreCase")]
         public bool? IsIgnoreCase{ get; set; }
 
 

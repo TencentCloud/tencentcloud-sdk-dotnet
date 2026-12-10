@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNotebookSummaryRequest : AbstractModel
+    public class DescribeNotebookSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
 

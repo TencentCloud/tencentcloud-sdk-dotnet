@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectInfoVideoData : AbstractModel
+    public class DetectInfoVideoData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 活体视频的base64编码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LivenessVideo")]
+        [Newtonsoft.Json.JsonProperty("LivenessVideo")]
         public string LivenessVideo{ get; set; }
 
         /// <summary>
         /// 当次token中所有用户活体视频的COS存储路径，仅当您开启数据存储服务且“IsReturnAllVideo”入参取值为true 时返回。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LivenessVideos")]
+        [Newtonsoft.Json.JsonProperty("LivenessVideos")]
         public VideoDetailData[] LivenessVideos{ get; set; }
 
 

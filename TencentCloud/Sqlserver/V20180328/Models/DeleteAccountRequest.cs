@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAccountRequest : AbstractModel
+    public class DeleteAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库实例ID，形如mssql-njj2mtpl
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例用户名数组
         /// </summary>
-        [JsonProperty("UserNames")]
+        [Newtonsoft.Json.JsonProperty("UserNames")]
         public string[] UserNames{ get; set; }
 
 

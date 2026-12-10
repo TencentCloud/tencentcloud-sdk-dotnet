@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOnCallFormRequest : AbstractModel
+    public class CreateOnCallFormRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>固定值，为&quot;monitor&quot;</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>值班表名称</p>
         /// </summary>
-        [JsonProperty("OnCallFormName")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormName")]
         public string OnCallFormName{ get; set; }
 
         /// <summary>
         /// <p>值班人员id组</p>
         /// </summary>
-        [JsonProperty("StaffInfos")]
+        [Newtonsoft.Json.JsonProperty("StaffInfos")]
         public StaffInfo[] StaffInfos{ get; set; }
 
         /// <summary>
         /// <p>轮转类型</p>
         /// </summary>
-        [JsonProperty("RotationType")]
+        [Newtonsoft.Json.JsonProperty("RotationType")]
         public string RotationType{ get; set; }
 
         /// <summary>
         /// <p>换班时间</p>
         /// </summary>
-        [JsonProperty("ShiftTime")]
+        [Newtonsoft.Json.JsonProperty("ShiftTime")]
         public string ShiftTime{ get; set; }
 
         /// <summary>
         /// <p>有效期开始时间，单位s</p>
         /// </summary>
-        [JsonProperty("EffectiveStartTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveStartTime")]
         public long? EffectiveStartTime{ get; set; }
 
         /// <summary>
         /// <p>有效期结束时间，单位s</p>
         /// </summary>
-        [JsonProperty("EffectiveEndTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveEndTime")]
         public long? EffectiveEndTime{ get; set; }
 
         /// <summary>
         /// <p>时区(-12 - 12)</p>
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public float? TimeZone{ get; set; }
 
         /// <summary>
         /// <p>值班表描述</p>
         /// </summary>
-        [JsonProperty("OnCallFormDesc")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormDesc")]
         public string OnCallFormDesc{ get; set; }
 
         /// <summary>
         /// <p>轮班信息</p>
         /// </summary>
-        [JsonProperty("CoverStaffInfos")]
+        [Newtonsoft.Json.JsonProperty("CoverStaffInfos")]
         public CoverStaffInfo[] CoverStaffInfos{ get; set; }
 
         /// <summary>
         /// <p>模板绑定的标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

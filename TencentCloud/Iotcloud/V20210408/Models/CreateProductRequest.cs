@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProductRequest : AbstractModel
+    public class CreateProductRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品名称，名称不能和已经存在的产品名称重复。命名规则：[a-zA-Z0-9:_-]{1,32}
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 产品属性
         /// </summary>
-        [JsonProperty("ProductProperties")]
+        [Newtonsoft.Json.JsonProperty("ProductProperties")]
         public ProductProperties ProductProperties{ get; set; }
 
         /// <summary>
         /// 创建CLAA产品时，需要Skey
         /// </summary>
-        [JsonProperty("Skey")]
+        [Newtonsoft.Json.JsonProperty("Skey")]
         public string Skey{ get; set; }
 
 

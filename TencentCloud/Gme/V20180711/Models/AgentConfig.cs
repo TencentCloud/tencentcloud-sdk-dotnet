@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentConfig : AbstractModel
+    public class AgentConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器人的UserId，用于进房发起任务。【注意】这个UserId不能与当前房间内的主播观众UserId重复。如果一个房间发起多个任务时，机器人的UserId也不能相互重复，否则会中断前一个任务。需要保证机器人UserId在房间内唯一。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 机器人UserId对应的校验签名，即UserId和UserSig相当于机器人进房的登录密码。
         /// </summary>
-        [JsonProperty("UserSig")]
+        [Newtonsoft.Json.JsonProperty("UserSig")]
         public string UserSig{ get; set; }
 
         /// <summary>
         /// 机器人拉流的UserId, 填写后，机器人会拉取该UserId的流进行实时处理
         /// </summary>
-        [JsonProperty("TargetUserId")]
+        [Newtonsoft.Json.JsonProperty("TargetUserId")]
         public string TargetUserId{ get; set; }
 
         /// <summary>
         /// 房间内超过MaxIdleTime 没有推流，后台自动关闭任务，默认值是60s。
         /// </summary>
-        [JsonProperty("MaxIdleTime")]
+        [Newtonsoft.Json.JsonProperty("MaxIdleTime")]
         public ulong? MaxIdleTime{ get; set; }
 
         /// <summary>
         /// 机器人的欢迎语
         /// </summary>
-        [JsonProperty("WelcomeMessage")]
+        [Newtonsoft.Json.JsonProperty("WelcomeMessage")]
         public string WelcomeMessage{ get; set; }
 
         /// <summary>
         /// 智能打断模式，默认为0，0表示服务端自动打断，1表示服务端不打断，由端上发送打断信令进行打断
         /// </summary>
-        [JsonProperty("InterruptMode")]
+        [Newtonsoft.Json.JsonProperty("InterruptMode")]
         public ulong? InterruptMode{ get; set; }
 
         /// <summary>
         /// InterruptMode为0时使用，单位为毫秒，默认为500ms。表示服务端检测到持续InterruptSpeechDuration毫秒的人声则进行打断。
         /// </summary>
-        [JsonProperty("InterruptSpeechDuration")]
+        [Newtonsoft.Json.JsonProperty("InterruptSpeechDuration")]
         public ulong? InterruptSpeechDuration{ get; set; }
 
         /// <summary>
@@ -71,19 +69,19 @@ namespace TencentCloud.Gme.V20180711.Models
         /// - 0表示当服务端语音识别检测出的完整一句话后，自动触发一轮新的对话。
         /// - 1表示客户端在收到字幕消息后，自行决定是否手动发送聊天信令触发一轮新的对话。
         /// </summary>
-        [JsonProperty("TurnDetectionMode")]
+        [Newtonsoft.Json.JsonProperty("TurnDetectionMode")]
         public ulong? TurnDetectionMode{ get; set; }
 
         /// <summary>
         /// 是否过滤掉用户只说了一个字的句子，true表示过滤，false表示不过滤，默认值为true
         /// </summary>
-        [JsonProperty("FilterOneWord")]
+        [Newtonsoft.Json.JsonProperty("FilterOneWord")]
         public bool? FilterOneWord{ get; set; }
 
         /// <summary>
         /// 欢迎消息优先级，0默认，1高优，高优不能被打断。
         /// </summary>
-        [JsonProperty("WelcomeMessagePriority")]
+        [Newtonsoft.Json.JsonProperty("WelcomeMessagePriority")]
         public ulong? WelcomeMessagePriority{ get; set; }
 
         /// <summary>
@@ -95,37 +93,37 @@ namespace TencentCloud.Gme.V20180711.Models
         /// 5：英文花括号{}
         /// 默认值为空，表示不进行过滤。
         /// </summary>
-        [JsonProperty("FilterBracketsContent")]
+        [Newtonsoft.Json.JsonProperty("FilterBracketsContent")]
         public ulong? FilterBracketsContent{ get; set; }
 
         /// <summary>
         /// 环境音设置	
         /// </summary>
-        [JsonProperty("AmbientSound")]
+        [Newtonsoft.Json.JsonProperty("AmbientSound")]
         public AmbientSound AmbientSound{ get; set; }
 
         /// <summary>
         /// 声纹配置	
         /// </summary>
-        [JsonProperty("VoicePrint")]
+        [Newtonsoft.Json.JsonProperty("VoicePrint")]
         public VoicePrint VoicePrint{ get; set; }
 
         /// <summary>
         /// 与WelcomeMessage参数互斥，当该参数有值时，WelcomeMessage将失效。\n在对话开始后把该消息送到大模型来获取欢迎语。	
         /// </summary>
-        [JsonProperty("InitLLMMessage")]
+        [Newtonsoft.Json.JsonProperty("InitLLMMessage")]
         public string InitLLMMessage{ get; set; }
 
         /// <summary>
         /// 语义断句检测	
         /// </summary>
-        [JsonProperty("TurnDetection")]
+        [Newtonsoft.Json.JsonProperty("TurnDetection")]
         public TurnDetection TurnDetection{ get; set; }
 
         /// <summary>
         /// 机器人字幕显示模式。 - 0表示尽快显示，不会和音频播放进行同步。此时字幕全量下发，后面的字幕会包含前面的字幕。 - 1表示句子级别的实时显示，会和音频播放进行同步，只有当前句子对应的音频播放完后，下一条字幕才会下发。此时字幕增量下发，端上需要把前后的字幕进行拼接才是完整字幕。	
         /// </summary>
-        [JsonProperty("SubtitleMode")]
+        [Newtonsoft.Json.JsonProperty("SubtitleMode")]
         public ulong? SubtitleMode{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDataBackfillPlanRequest : AbstractModel
+    public class GetDataBackfillPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 补录计划id
         /// </summary>
-        [JsonProperty("DataBackfillPlanId")]
+        [Newtonsoft.Json.JsonProperty("DataBackfillPlanId")]
         public string DataBackfillPlanId{ get; set; }
 
         /// <summary>
         /// 展示时区，默认UTC+8
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

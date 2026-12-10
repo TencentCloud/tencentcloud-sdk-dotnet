@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthCheckConfig : AbstractModel
+    public class HealthCheckConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**：开启。
         /// - **false**：不开启。
         /// </summary>
-        [JsonProperty("HealthCheckEnabled")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckEnabled")]
         public bool? HealthCheckEnabled{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 	- **"0-99"**
         /// > 仅当**HealthCheckProtocol**设置为**HTTP** 、**HTTPS**、**GRPC** 或者**GRPCS**时，该参数生效。
         /// </summary>
-        [JsonProperty("HealthCheckCodes")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckCodes")]
         public string[] HealthCheckCodes{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 取值范围：**2**-**10**。
         /// 默认值：**2**。
         /// </summary>
-        [JsonProperty("HealthCheckHealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckHealthyThreshold")]
         public ulong? HealthCheckHealthyThreshold{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - 短划线（-）不能出现在开头或结尾。
         /// >仅当 **HealthCheckProtocol** 设置为 **HTTP、HTTPS** 、**GRPC**、**GRPCS** 时，该参数生效。
         /// </summary>
-        [JsonProperty("HealthCheckHost")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckHost")]
         public string HealthCheckHost{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **HTTP1.0** 
         /// > 仅当**HealthCheckProtocol**设置为**HTTP** 或 **HTTPS** 时，该参数生效。
         /// </summary>
-        [JsonProperty("HealthCheckHttpVersion")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckHttpVersion")]
         public string HealthCheckHttpVersion{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 取值范围：**2**-**300**。
         /// 默认值：**5**。
         /// </summary>
-        [JsonProperty("HealthCheckInterval")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckInterval")]
         public ulong? HealthCheckInterval{ get; set; }
 
         /// <summary>
@@ -92,7 +90,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **HEAD**（默认值）
         /// > 仅当**HealthCheckProtocol**设置为**HTTP** 或 **HTTPS** 时，该参数生效。
         /// </summary>
-        [JsonProperty("HealthCheckMethod")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckMethod")]
         public string HealthCheckMethod{ get; set; }
 
         /// <summary>
@@ -100,7 +98,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 长度为 1~80 个字符，只能使用字母、数字、字符`-/.%?#&=`以及扩展字符`_;~!（)*[]@$^:',+`。 URL 必须以正斜线（/）开头。
         /// > 仅当**HealthCheckProtocol**为**HTTP**、**HTTPS** 、**GRPC**、**GRPCS**时，转发规则路径参数生效。
         /// </summary>
-        [JsonProperty("HealthCheckPath")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPath")]
         public string HealthCheckPath{ get; set; }
 
         /// <summary>
@@ -110,7 +108,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// 默认值：**0**，表示后端服务器的端口。
         /// </summary>
-        [JsonProperty("HealthCheckPort")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPort")]
         public ulong? HealthCheckPort{ get; set; }
 
         /// <summary>
@@ -121,7 +119,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **GRPC**：通过发送 POST 请求来检查服务器应用是否健康。
         /// - **GRPCS**：通过发送 POST 请求来检查服务器应用是否健康。
         /// </summary>
-        [JsonProperty("HealthCheckProtocol")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckProtocol")]
         public string HealthCheckProtocol{ get; set; }
 
         /// <summary>
@@ -129,7 +127,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 取值范围：**2**-**60**。
         /// 默认值：**2**。
         /// </summary>
-        [JsonProperty("HealthCheckTimeout")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckTimeout")]
         public ulong? HealthCheckTimeout{ get; set; }
 
         /// <summary>
@@ -137,7 +135,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 取值范围：**2**-**10**。
         /// 默认值：**2**。
         /// </summary>
-        [JsonProperty("HealthCheckUnhealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckUnhealthyThreshold")]
         public ulong? HealthCheckUnhealthyThreshold{ get; set; }
 
 

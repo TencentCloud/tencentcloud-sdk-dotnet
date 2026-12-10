@@ -17,257 +17,255 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLogInfo : AbstractModel
+    public class AuditLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ai分数
         /// </summary>
-        [JsonProperty("AiScore")]
+        [Newtonsoft.Json.JsonProperty("AiScore")]
         public float? AiScore{ get; set; }
 
         /// <summary>
         /// 应用用户
         /// </summary>
-        [JsonProperty("AppUser")]
+        [Newtonsoft.Json.JsonProperty("AppUser")]
         public string AppUser{ get; set; }
 
         /// <summary>
         /// 备份数据包
         /// </summary>
-        [JsonProperty("BackPacket")]
+        [Newtonsoft.Json.JsonProperty("BackPacket")]
         public string BackPacket{ get; set; }
 
         /// <summary>
         /// 客户端 IP
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// 客户端 Mac
         /// </summary>
-        [JsonProperty("ClientMac")]
+        [Newtonsoft.Json.JsonProperty("ClientMac")]
         public string ClientMac{ get; set; }
 
         /// <summary>
         /// 终端名称，取值Proxy时为casb代理流量，其它为Agent流量
         /// </summary>
-        [JsonProperty("ClientName")]
+        [Newtonsoft.Json.JsonProperty("ClientName")]
         public string ClientName{ get; set; }
 
         /// <summary>
         /// 客户端用户
         /// </summary>
-        [JsonProperty("ClientUser")]
+        [Newtonsoft.Json.JsonProperty("ClientUser")]
         public string ClientUser{ get; set; }
 
         /// <summary>
         /// 客户端端口
         /// </summary>
-        [JsonProperty("ClientPort")]
+        [Newtonsoft.Json.JsonProperty("ClientPort")]
         public ulong? ClientPort{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("DangerLevel")]
+        [Newtonsoft.Json.JsonProperty("DangerLevel")]
         public ulong? DangerLevel{ get; set; }
 
         /// <summary>
         /// 数据库 IP
         /// </summary>
-        [JsonProperty("DbIp")]
+        [Newtonsoft.Json.JsonProperty("DbIp")]
         public string DbIp{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 数据库端口
         /// </summary>
-        [JsonProperty("DbPort")]
+        [Newtonsoft.Json.JsonProperty("DbPort")]
         public ulong? DbPort{ get; set; }
 
         /// <summary>
         /// 数据库用户
         /// </summary>
-        [JsonProperty("DbUser")]
+        [Newtonsoft.Json.JsonProperty("DbUser")]
         public string DbUser{ get; set; }
 
         /// <summary>
         /// 影响行数
         /// </summary>
-        [JsonProperty("EffectRow")]
+        [Newtonsoft.Json.JsonProperty("EffectRow")]
         public ulong? EffectRow{ get; set; }
 
         /// <summary>
         /// 执行时间,单位：毫秒
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public ulong? ExecTime{ get; set; }
 
         /// <summary>
         /// 命中规则
         /// </summary>
-        [JsonProperty("HitRule")]
+        [Newtonsoft.Json.JsonProperty("HitRule")]
         public string HitRule{ get; set; }
 
         /// <summary>
         /// 日志 ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 数据资产名称
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public ulong? InstanceId{ get; set; }
 
         /// <summary>
         /// 审计单元名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 操作语句(sql 语句)
         /// </summary>
-        [JsonProperty("OpSql")]
+        [Newtonsoft.Json.JsonProperty("OpSql")]
         public string OpSql{ get; set; }
 
         /// <summary>
         /// 操作时间(时间)
         /// </summary>
-        [JsonProperty("OpTime")]
+        [Newtonsoft.Json.JsonProperty("OpTime")]
         public ulong? OpTime{ get; set; }
 
         /// <summary>
         /// 返回消息
         /// </summary>
-        [JsonProperty("RetMsg")]
+        [Newtonsoft.Json.JsonProperty("RetMsg")]
         public string RetMsg{ get; set; }
 
         /// <summary>
         /// 返回码
         /// </summary>
-        [JsonProperty("RetNo")]
+        [Newtonsoft.Json.JsonProperty("RetNo")]
         public ulong? RetNo{ get; set; }
 
         /// <summary>
         /// 会话ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 操作类型
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// 表名
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 数据资产名称
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// 规则集合
         /// </summary>
-        [JsonProperty("HitRules")]
+        [Newtonsoft.Json.JsonProperty("HitRules")]
         public HitRules[] HitRules{ get; set; }
 
         /// <summary>
         /// 流量来源
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// 单条审计日志id
         /// </summary>
-        [JsonProperty("ReqId")]
+        [Newtonsoft.Json.JsonProperty("ReqId")]
         public string ReqId{ get; set; }
 
         /// <summary>
         /// SQL 主要类型，DML/DDL/DCL/TCL
         /// </summary>
-        [JsonProperty("SqlMainType")]
+        [Newtonsoft.Json.JsonProperty("SqlMainType")]
         public string SqlMainType{ get; set; }
 
         /// <summary>
         /// 表名集合
         /// </summary>
-        [JsonProperty("TableNames")]
+        [Newtonsoft.Json.JsonProperty("TableNames")]
         public string[] TableNames{ get; set; }
 
         /// <summary>
         /// 字段名集合
         /// </summary>
-        [JsonProperty("FieldNames")]
+        [Newtonsoft.Json.JsonProperty("FieldNames")]
         public string[] FieldNames{ get; set; }
 
         /// <summary>
         /// 字段名
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// 数据库类型
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// 客户端工具
         /// </summary>
-        [JsonProperty("ClientDriverName")]
+        [Newtonsoft.Json.JsonProperty("ClientDriverName")]
         public string ClientDriverName{ get; set; }
 
         /// <summary>
         /// 位置信息
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public Location Location{ get; set; }
 
         /// <summary>
         /// 字段信息（包含敏感信息）
         /// </summary>
-        [JsonProperty("FieldDetails")]
+        [Newtonsoft.Json.JsonProperty("FieldDetails")]
         public TableField[] FieldDetails{ get; set; }
 
         /// <summary>
         /// 资产所属账号app id
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 账号昵称
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// 资产所属账号uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
 

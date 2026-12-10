@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComputeEnvCreateInfo : AbstractModel
+    public class ComputeEnvCreateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计算环境 ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 计算环境名称
         /// </summary>
-        [JsonProperty("EnvName")]
+        [Newtonsoft.Json.JsonProperty("EnvName")]
         public string EnvName{ get; set; }
 
         /// <summary>
         /// 计算环境描述
         /// </summary>
-        [JsonProperty("EnvDescription")]
+        [Newtonsoft.Json.JsonProperty("EnvDescription")]
         public string EnvDescription{ get; set; }
 
         /// <summary>
         /// 计算环境类型，仅支持“MANAGED”类型
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// 计算环境参数
         /// </summary>
-        [JsonProperty("EnvData")]
+        [Newtonsoft.Json.JsonProperty("EnvData")]
         public EnvData EnvData{ get; set; }
 
         /// <summary>
         /// 数据盘挂载选项
         /// </summary>
-        [JsonProperty("MountDataDisks")]
+        [Newtonsoft.Json.JsonProperty("MountDataDisks")]
         public MountDataDisk[] MountDataDisks{ get; set; }
 
         /// <summary>
         /// 输入映射
         /// </summary>
-        [JsonProperty("InputMappings")]
+        [Newtonsoft.Json.JsonProperty("InputMappings")]
         public InputMapping[] InputMappings{ get; set; }
 
         /// <summary>
         /// 授权信息
         /// </summary>
-        [JsonProperty("Authentications")]
+        [Newtonsoft.Json.JsonProperty("Authentications")]
         public Authentication[] Authentications{ get; set; }
 
         /// <summary>
         /// 通知信息
         /// </summary>
-        [JsonProperty("Notifications")]
+        [Newtonsoft.Json.JsonProperty("Notifications")]
         public Notification[] Notifications{ get; set; }
 
         /// <summary>
         /// 计算节点期望个数
         /// </summary>
-        [JsonProperty("DesiredComputeNodeCount")]
+        [Newtonsoft.Json.JsonProperty("DesiredComputeNodeCount")]
         public ulong? DesiredComputeNodeCount{ get; set; }
 
         /// <summary>
         /// 计算环境标签列表
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

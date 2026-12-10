@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScalingNotification : AbstractModel
+    public class AutoScalingNotification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 伸缩组ID。
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// 用户组ID列表。
         /// </summary>
-        [JsonProperty("NotificationUserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("NotificationUserGroupIds")]
         public string[] NotificationUserGroupIds{ get; set; }
 
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>REPLACE_UNHEALTHY_INSTANCE_SUCCESSFUL：替换不健康子机成功</li>
         /// <li>REPLACE_UNHEALTHY_INSTANCE_FAILED：替换不健康子机失败</li>
         /// </summary>
-        [JsonProperty("NotificationTypes")]
+        [Newtonsoft.Json.JsonProperty("NotificationTypes")]
         public string[] NotificationTypes{ get; set; }
 
         /// <summary>
         /// 事件通知ID。
         /// </summary>
-        [JsonProperty("AutoScalingNotificationId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingNotificationId")]
         public string AutoScalingNotificationId{ get; set; }
 
         /// <summary>
@@ -62,19 +60,19 @@ namespace TencentCloud.As.V20180419.Models
         /// CMQ_QUEUE：CMQ 队列，[CMQ 接口已下线](https://cloud.tencent.com/document/product/1496/83970)，已无法选用
         /// CMQ_TOPIC：CMQ 主题，[CMQ 接口已下线](https://cloud.tencent.com/document/product/1496/83970)，已无法选用
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// TDMQ CMQ 队列名。
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// TDMQ CMQ 主题名。
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
 

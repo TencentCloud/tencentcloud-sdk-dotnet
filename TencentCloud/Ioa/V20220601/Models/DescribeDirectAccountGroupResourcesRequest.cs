@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDirectAccountGroupResourcesRequest : AbstractModel
+    public class DescribeDirectAccountGroupResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账户组Id(只支持32位)
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public ulong? AccountGroupId{ get; set; }
 
 

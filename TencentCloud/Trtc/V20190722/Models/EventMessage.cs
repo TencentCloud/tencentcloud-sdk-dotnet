@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventMessage : AbstractModel
+    public class EventMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 3：视频为小画面；
         /// 7：视频为旁路画面；
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 事件上报的时间戳，unix时间（1589891188801ms)
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public ulong? Time{ get; set; }
 
         /// <summary>
         /// 事件Id：分为sdk的事件和webrtc的事件，详情见：附录/事件 ID 映射表：https://cloud.tencent.com/document/product/647/44916
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
         /// <summary>
         /// 事件的第一个参数，如视频分辨率宽
         /// </summary>
-        [JsonProperty("ParamOne")]
+        [Newtonsoft.Json.JsonProperty("ParamOne")]
         public long? ParamOne{ get; set; }
 
         /// <summary>
         /// 事件的第二个参数，如视频分辨率高
         /// </summary>
-        [JsonProperty("ParamTwo")]
+        [Newtonsoft.Json.JsonProperty("ParamTwo")]
         public long? ParamTwo{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopSessionRequest : AbstractModel
+    public class StopSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>机器所在区域</p>
         /// </summary>
-        [JsonProperty("InstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
         public string InstanceRegion{ get; set; }
 
         /// <summary>
         /// <p>机器hostname</p>
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// <p>IsDisconnect为true，表示断开当前会话<br>IsDisconnect为false，表示注销当前会话</p>
         /// </summary>
-        [JsonProperty("IsDisconnect")]
+        [Newtonsoft.Json.JsonProperty("IsDisconnect")]
         public bool? IsDisconnect{ get; set; }
 
         /// <summary>
         /// <p>选填，为多会话预留字段</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

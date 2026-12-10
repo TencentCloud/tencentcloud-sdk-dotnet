@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNotebookImageRequest : AbstractModel
+    public class CreateNotebookImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像信息</p>
         /// </summary>
-        [JsonProperty("ImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageInfo")]
         public ImageInfo ImageInfo{ get; set; }
 
         /// <summary>
         /// <p>notebook id</p>
         /// </summary>
-        [JsonProperty("NotebookId")]
+        [Newtonsoft.Json.JsonProperty("NotebookId")]
         public string NotebookId{ get; set; }
 
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// <p>要保存的kernel数组</p>
         /// </summary>
-        [JsonProperty("Kernels")]
+        [Newtonsoft.Json.JsonProperty("Kernels")]
         public string[] Kernels{ get; set; }
 
         /// <summary>
         /// <p>是否保存到镜像中心</p>
         /// </summary>
-        [JsonProperty("RegisterToImageCenter")]
+        [Newtonsoft.Json.JsonProperty("RegisterToImageCenter")]
         public bool? RegisterToImageCenter{ get; set; }
 
         /// <summary>
         /// <p>是否忽略无法被冻结的进程</p>
         /// </summary>
-        [JsonProperty("IgnoreUnfreezableProcesses")]
+        [Newtonsoft.Json.JsonProperty("IgnoreUnfreezableProcesses")]
         public bool? IgnoreUnfreezableProcesses{ get; set; }
 
 

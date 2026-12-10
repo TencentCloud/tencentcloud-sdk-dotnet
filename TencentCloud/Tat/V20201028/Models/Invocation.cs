@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Invocation : AbstractModel
+    public class Invocation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行活动ID。
         /// </summary>
-        [JsonProperty("InvocationId")]
+        [Newtonsoft.Json.JsonProperty("InvocationId")]
         public string InvocationId{ get; set; }
 
         /// <summary>
         /// 命令ID。
         /// </summary>
-        [JsonProperty("CommandId")]
+        [Newtonsoft.Json.JsonProperty("CommandId")]
         public string CommandId{ get; set; }
 
         /// <summary>
         /// 执行的命令的名称
         /// </summary>
-        [JsonProperty("CommandName")]
+        [Newtonsoft.Json.JsonProperty("CommandName")]
         public string CommandName{ get; set; }
 
         /// <summary>
@@ -55,68 +53,68 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - PARTIAL_FAILED：命令部分失败
         /// - PARTIAL_CANCELLED：命令部分取消
         /// </summary>
-        [JsonProperty("InvocationStatus")]
+        [Newtonsoft.Json.JsonProperty("InvocationStatus")]
         public string InvocationStatus{ get; set; }
 
         /// <summary>
         /// 执行任务信息列表。
         /// </summary>
-        [JsonProperty("InvocationTaskBasicInfoSet")]
+        [Newtonsoft.Json.JsonProperty("InvocationTaskBasicInfoSet")]
         public InvocationTaskBasicInfo[] InvocationTaskBasicInfoSet{ get; set; }
 
         /// <summary>
         /// 执行活动描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 执行活动开始时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 执行活动结束时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 执行活动创建时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 执行活动更新时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// 自定义参数取值。
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public string Parameters{ get; set; }
 
         /// <summary>
         /// 自定义参数的默认取值。
         /// </summary>
-        [JsonProperty("DefaultParameters")]
+        [Newtonsoft.Json.JsonProperty("DefaultParameters")]
         public string DefaultParameters{ get; set; }
 
         /// <summary>
         /// 执行命令的实例类型，取值范围：CVM、LIGHTHOUSE。
         /// </summary>
-        [JsonProperty("InstanceKind")]
+        [Newtonsoft.Json.JsonProperty("InstanceKind")]
         public string InstanceKind{ get; set; }
 
         /// <summary>
         /// 在实例上执行命令时使用的用户名。
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
@@ -125,43 +123,43 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - USER：来源于用户调用。
         /// - INVOKER：来源于定时执行。
         /// </summary>
-        [JsonProperty("InvocationSource")]
+        [Newtonsoft.Json.JsonProperty("InvocationSource")]
         public string InvocationSource{ get; set; }
 
         /// <summary>
         /// base64编码的命令内容
         /// </summary>
-        [JsonProperty("CommandContent")]
+        [Newtonsoft.Json.JsonProperty("CommandContent")]
         public string CommandContent{ get; set; }
 
         /// <summary>
         /// 命令类型
         /// </summary>
-        [JsonProperty("CommandType")]
+        [Newtonsoft.Json.JsonProperty("CommandType")]
         public string CommandType{ get; set; }
 
         /// <summary>
         /// 执行命令过期时间， 单位秒
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// 执行命令的工作路径
         /// </summary>
-        [JsonProperty("WorkingDirectory")]
+        [Newtonsoft.Json.JsonProperty("WorkingDirectory")]
         public string WorkingDirectory{ get; set; }
 
         /// <summary>
         /// 日志上传的cos bucket 地址。
         /// </summary>
-        [JsonProperty("OutputCOSBucketUrl")]
+        [Newtonsoft.Json.JsonProperty("OutputCOSBucketUrl")]
         public string OutputCOSBucketUrl{ get; set; }
 
         /// <summary>
         /// 日志在cos bucket中的目录。
         /// </summary>
-        [JsonProperty("OutputCOSKeyPrefix")]
+        [Newtonsoft.Json.JsonProperty("OutputCOSKeyPrefix")]
         public string OutputCOSKeyPrefix{ get; set; }
 
 

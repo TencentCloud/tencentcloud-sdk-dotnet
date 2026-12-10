@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryCrmStatisticsRequest : AbstractModel
+    public class QueryCrmStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询开始时间， 单位秒
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public ulong? BeginTime{ get; set; }
 
         /// <summary>
         /// 查询结束时间， 单位秒
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// 用于分页查询的游标，字符串类型，由上一次调用返回，首次调用可不填
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public string Cursor{ get; set; }
 
         /// <summary>
         /// 返回的最大记录数，整型，最大值100，默认值50，超过最大值时取最大值
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 请求的企业成员id，为空时默认全租户
         /// </summary>
-        [JsonProperty("SalesId")]
+        [Newtonsoft.Json.JsonProperty("SalesId")]
         public string SalesId{ get; set; }
 
         /// <summary>
         /// 请求的部门id，为空时默认全租户
         /// </summary>
-        [JsonProperty("OrgId")]
+        [Newtonsoft.Json.JsonProperty("OrgId")]
         public ulong? OrgId{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUploadInfoRequest : AbstractModel
+    public class DescribeUploadInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID，通过调用DescribeApplications接口[获取应用列表](https://cloud.tencent.com/document/api/649/36090)从而获取应用ID，或登录[控制台](https://console.cloud.tencent.com/tsf/app?rid=1)进行查看，调用CreateApplication接口[创建应用](https://cloud.tencent.com/document/product/649/36094)时的返回值
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 程序包名
         /// </summary>
-        [JsonProperty("PkgName")]
+        [Newtonsoft.Json.JsonProperty("PkgName")]
         public string PkgName{ get; set; }
 
         /// <summary>
         /// 程序包版本
         /// </summary>
-        [JsonProperty("PkgVersion")]
+        [Newtonsoft.Json.JsonProperty("PkgVersion")]
         public string PkgVersion{ get; set; }
 
         /// <summary>
         /// 程序包类型
         /// </summary>
-        [JsonProperty("PkgType")]
+        [Newtonsoft.Json.JsonProperty("PkgType")]
         public string PkgType{ get; set; }
 
         /// <summary>
         /// 程序包介绍
         /// </summary>
-        [JsonProperty("PkgDesc")]
+        [Newtonsoft.Json.JsonProperty("PkgDesc")]
         public string PkgDesc{ get; set; }
 
         /// <summary>
         /// 仓库类型（默认仓库：default，私有仓库：private，公共仓库：public-demo）
         /// </summary>
-        [JsonProperty("RepositoryType")]
+        [Newtonsoft.Json.JsonProperty("RepositoryType")]
         public string RepositoryType{ get; set; }
 
         /// <summary>
         /// 仓库ID，可通过调用[仓库信息查询类](https://cloud.tencent.com/document/api/649/45925)接口时出参中的RepositoryId，或登录[控制台](https://console.cloud.tencent.com/tsf/product?rid=1)进行查看
         /// </summary>
-        [JsonProperty("RepositoryId")]
+        [Newtonsoft.Json.JsonProperty("RepositoryId")]
         public string RepositoryId{ get; set; }
 
 

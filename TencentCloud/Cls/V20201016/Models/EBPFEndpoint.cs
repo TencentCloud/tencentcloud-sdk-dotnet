@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EBPFEndpoint : AbstractModel
+    public class EBPFEndpoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标 IP，支持 IPv4/IPv6
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// 目标端口（1-65535），为空表示仅按 IP 过滤
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
 

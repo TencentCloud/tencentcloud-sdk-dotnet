@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotConfig : AbstractModel
+    public class BotConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,43 +27,43 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 通用详细基础规则。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("BotManagedRule")]
+        [Newtonsoft.Json.JsonProperty("BotManagedRule")]
         public BotManagedRule BotManagedRule{ get; set; }
 
         /// <summary>
         /// 用户画像规则。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("BotPortraitRule")]
+        [Newtonsoft.Json.JsonProperty("BotPortraitRule")]
         public BotPortraitRule BotPortraitRule{ get; set; }
 
         /// <summary>
         /// Bot智能分析。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("IntelligenceRule")]
+        [Newtonsoft.Json.JsonProperty("IntelligenceRule")]
         public IntelligenceRule IntelligenceRule{ get; set; }
 
         /// <summary>
         /// Bot自定义规则。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("BotUserRules")]
+        [Newtonsoft.Json.JsonProperty("BotUserRules")]
         public BotUserRule[] BotUserRules{ get; set; }
 
         /// <summary>
         /// Bot主动特征识别规则。
         /// </summary>
-        [JsonProperty("AlgDetectRule")]
+        [Newtonsoft.Json.JsonProperty("AlgDetectRule")]
         public AlgDetectRule[] AlgDetectRule{ get; set; }
 
         /// <summary>
         /// Bot托管定制策略，入参可不填，仅出参使用。
         /// </summary>
-        [JsonProperty("Customizes")]
+        [Newtonsoft.Json.JsonProperty("Customizes")]
         public BotUserRule[] Customizes{ get; set; }
 
 

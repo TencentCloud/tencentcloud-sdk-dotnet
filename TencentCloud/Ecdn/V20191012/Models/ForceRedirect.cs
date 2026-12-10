@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForceRedirect : AbstractModel
+    public class ForceRedirect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问协议强制跳转配置开关，on或off。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 强制跳转访问协议类型，支持http，https，分别表示请求强制跳转http协议，请求强制跳转https协议。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RedirectType")]
+        [Newtonsoft.Json.JsonProperty("RedirectType")]
         public string RedirectType{ get; set; }
 
         /// <summary>
         /// 强制跳转开启时返回的http状态码，支持301或302。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RedirectStatusCode")]
+        [Newtonsoft.Json.JsonProperty("RedirectStatusCode")]
         public long? RedirectStatusCode{ get; set; }
 
 

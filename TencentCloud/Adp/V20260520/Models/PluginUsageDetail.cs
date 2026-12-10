@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginUsageDetail : AbstractModel
+    public class PluginUsageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>连接器与工具名称</p>
         /// </summary>
-        [JsonProperty("PluginName")]
+        [Newtonsoft.Json.JsonProperty("PluginName")]
         public string PluginName{ get; set; }
 
         /// <summary>
         /// <p>插件单次调用计量：TOKEN 总量用 total_tokens（兼容空 Label），输入/输出用 input/output；其余消耗量按 Unit 区分，PU 的 Label 为 total_pu</p>
         /// </summary>
-        [JsonProperty("ResourceConsumptionList")]
+        [Newtonsoft.Json.JsonProperty("ResourceConsumptionList")]
         public ResourceConsumption[] ResourceConsumptionList{ get; set; }
 
         /// <summary>
         /// <p>工具名称</p>
         /// </summary>
-        [JsonProperty("ToolName")]
+        [Newtonsoft.Json.JsonProperty("ToolName")]
         public string ToolName{ get; set; }
 
 

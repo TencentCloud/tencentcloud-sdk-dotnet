@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelCreateBoundFlowsRequest : AbstractModel
+    public class ChannelCreateBoundFlowsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// </ul>
         /// 第三方平台子客企业和员工必须已经经过实名认证,  合同会领取给对应的Agent.ProxyOperator.OpenId指定的员工来处理
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 需要领取的合同流程的ID列表
         /// </summary>
-        [JsonProperty("FlowIds")]
+        [Newtonsoft.Json.JsonProperty("FlowIds")]
         public string[] FlowIds{ get; set; }
 
         /// <summary>
         /// 暂未开放
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         [System.Obsolete]
         public UserInfo Operator{ get; set; }
 

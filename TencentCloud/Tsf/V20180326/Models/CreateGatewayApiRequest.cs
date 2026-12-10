@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGatewayApiRequest : AbstractModel
+    public class CreateGatewayApiRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API 分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Api信息
         /// </summary>
-        [JsonProperty("ApiList")]
+        [Newtonsoft.Json.JsonProperty("ApiList")]
         public ApiInfo[] ApiList{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("ProgramIdList")]
+        [Newtonsoft.Json.JsonProperty("ProgramIdList")]
         public string[] ProgramIdList{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddOnParameter : AbstractModel
+    public class AddOnParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 附加图片输入。
         /// </summary>
-        [JsonProperty("ImageSet")]
+        [Newtonsoft.Json.JsonProperty("ImageSet")]
         public AddOnImageInput[] ImageSet{ get; set; }
 
         /// <summary>
         /// 图片处理输出配置。
         /// </summary>
-        [JsonProperty("OutputConfig")]
+        [Newtonsoft.Json.JsonProperty("OutputConfig")]
         public ImageProcessOutputConfig OutputConfig{ get; set; }
 
         /// <summary>
         /// 图片处理附加 prompt，只针对某些场景可用。
         /// </summary>
-        [JsonProperty("ExtPrompt")]
+        [Newtonsoft.Json.JsonProperty("ExtPrompt")]
         public ImageProcessPrompt[] ExtPrompt{ get; set; }
 
 

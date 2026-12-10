@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityTemplateBinding : AbstractModel
+    public class SecurityTemplateBinding : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 模板绑定状态。
         /// </summary>
-        [JsonProperty("TemplateScope")]
+        [Newtonsoft.Json.JsonProperty("TemplateScope")]
         public TemplateScope[] TemplateScope{ get; set; }
 
 

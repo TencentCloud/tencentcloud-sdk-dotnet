@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppToolConfig : AbstractModel
+    public class AppToolConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入参数</p>
         /// </summary>
-        [JsonProperty("Inputs")]
+        [Newtonsoft.Json.JsonProperty("Inputs")]
         public RequestParam[] Inputs{ get; set; }
 
         /// <summary>
         /// <p>输出参数</p>
         /// </summary>
-        [JsonProperty("Outputs")]
+        [Newtonsoft.Json.JsonProperty("Outputs")]
         public ResponseParam[] Outputs{ get; set; }
 
 

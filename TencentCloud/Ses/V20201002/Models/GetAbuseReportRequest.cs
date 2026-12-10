@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAbuseReportRequest : AbstractModel
+    public class GetAbuseReportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 起始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 限制数量（默认为1000）
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 发信域名
         /// </summary>
-        [JsonProperty("FromDomain")]
+        [Newtonsoft.Json.JsonProperty("FromDomain")]
         public string FromDomain{ get; set; }
 
         /// <summary>
         /// 发信地址
         /// </summary>
-        [JsonProperty("FromAddress")]
+        [Newtonsoft.Json.JsonProperty("FromAddress")]
         public string FromAddress{ get; set; }
 
         /// <summary>
         /// 收信域名
         /// </summary>
-        [JsonProperty("Mta")]
+        [Newtonsoft.Json.JsonProperty("Mta")]
         public string Mta{ get; set; }
 
         /// <summary>
         /// 收信地址
         /// </summary>
-        [JsonProperty("ToAddress")]
+        [Newtonsoft.Json.JsonProperty("ToAddress")]
         public string ToAddress{ get; set; }
 
         /// <summary>
         /// 模版id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

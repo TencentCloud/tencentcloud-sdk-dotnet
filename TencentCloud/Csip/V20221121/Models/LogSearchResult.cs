@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogSearchResult : AbstractModel
+    public class LogSearchResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>时间</p>
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public long? Time{ get; set; }
 
         /// <summary>
         /// <p>主题</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>主题名</p>
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// <p>源</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>文件名</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>pkgid</p>
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// <p>pkglogid</p>
         /// </summary>
-        [JsonProperty("PkgLogId")]
+        [Newtonsoft.Json.JsonProperty("PkgLogId")]
         public string PkgLogId{ get; set; }
 
         /// <summary>
         /// <p>json数据</p>
         /// </summary>
-        [JsonProperty("LogJson")]
+        [Newtonsoft.Json.JsonProperty("LogJson")]
         public string LogJson{ get; set; }
 
         /// <summary>
         /// <p>主机名</p>
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// <p>log信息</p>
         /// </summary>
-        [JsonProperty("RawLog")]
+        [Newtonsoft.Json.JsonProperty("RawLog")]
         public string RawLog{ get; set; }
 
         /// <summary>
         /// <p>索引状态</p>
         /// </summary>
-        [JsonProperty("IndexStatus")]
+        [Newtonsoft.Json.JsonProperty("IndexStatus")]
         public string IndexStatus{ get; set; }
 
         /// <summary>
         /// <p>高亮信息</p>
         /// </summary>
-        [JsonProperty("HighLights")]
+        [Newtonsoft.Json.JsonProperty("HighLights")]
         public LogHighLightItem[] HighLights{ get; set; }
 
 

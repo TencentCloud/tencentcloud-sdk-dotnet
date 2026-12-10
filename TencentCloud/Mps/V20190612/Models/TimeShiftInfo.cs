@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeShiftInfo : AbstractModel
+    public class TimeShiftInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回看窗口，单位秒。
         /// </summary>
-        [JsonProperty("TimeWindows")]
+        [Newtonsoft.Json.JsonProperty("TimeWindows")]
         public ulong? TimeWindows{ get; set; }
 
 

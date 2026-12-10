@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClientListRequest : AbstractModel
+    public class DescribeClientListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>客户端ID</p>
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// <p>客户端数量限制,最大1024，默认1024</p>
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// <p>0:查询在线和离线客户端（默认值）<br>1:查询在线客户端<br>2:查询离线客户端</p>
         /// </summary>
-        [JsonProperty("OnlineStatus")]
+        [Newtonsoft.Json.JsonProperty("OnlineStatus")]
         public long? OnlineStatus{ get; set; }
 
         /// <summary>
         /// <p>在线连接：表示最后的连接时间<br>离线连接：表示最后的断开连接时间</p>
         /// </summary>
-        [JsonProperty("MaxTimestamp")]
+        [Newtonsoft.Json.JsonProperty("MaxTimestamp")]
         public long? MaxTimestamp{ get; set; }
 
 

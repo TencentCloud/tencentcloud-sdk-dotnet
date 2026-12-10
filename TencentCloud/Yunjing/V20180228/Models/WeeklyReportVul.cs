@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WeeklyReportVul : AbstractModel
+    public class WeeklyReportVul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机内网IP。
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// 漏洞名称。
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li> SYSTEM :系统组件漏洞</li>
         /// <li> BASELINE : 安全基线</li>
         /// </summary>
-        [JsonProperty("VulType")]
+        [Newtonsoft.Json.JsonProperty("VulType")]
         public string VulType{ get; set; }
 
         /// <summary>
         /// 漏洞描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li> SCANING : 扫描中</li>
         /// <li> FIXED : 已修复</li>
         /// </summary>
-        [JsonProperty("VulStatus")]
+        [Newtonsoft.Json.JsonProperty("VulStatus")]
         public string VulStatus{ get; set; }
 
         /// <summary>
         /// 最后扫描时间。
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
 

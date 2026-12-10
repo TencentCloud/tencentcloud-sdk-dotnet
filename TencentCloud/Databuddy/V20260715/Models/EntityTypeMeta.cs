@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EntityTypeMeta : AbstractModel
+    public class EntityTypeMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实体类型，参考 ListEntityTypeMetas 返回值为准
         /// </summary>
-        [JsonProperty("EntityType")]
+        [Newtonsoft.Json.JsonProperty("EntityType")]
         public string EntityType{ get; set; }
 
         /// <summary>
         /// 显示名称
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
 

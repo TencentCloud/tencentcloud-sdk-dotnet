@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class App : AbstractModel
+    public class App : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用程序运行的移动设备的操作系统类型</p>
         /// </summary>
-        [JsonProperty("OS")]
+        [Newtonsoft.Json.JsonProperty("OS")]
         public string OS{ get; set; }
 
         /// <summary>
         /// <p>应用程序运行的移动设备的操作系统版本</p>
         /// </summary>
-        [JsonProperty("OSVersion")]
+        [Newtonsoft.Json.JsonProperty("OSVersion")]
         public string OSVersion{ get; set; }
 
         /// <summary>
         /// <p>应用程序运行的移动设备的生产厂商</p>
         /// </summary>
-        [JsonProperty("DeviceManufacturer")]
+        [Newtonsoft.Json.JsonProperty("DeviceManufacturer")]
         public string DeviceManufacturer{ get; set; }
 
         /// <summary>
         /// <p>应用程序运行的移动设备的型号</p>
         /// </summary>
-        [JsonProperty("DeviceModel")]
+        [Newtonsoft.Json.JsonProperty("DeviceModel")]
         public string DeviceModel{ get; set; }
 
         /// <summary>
         /// <p>应用程序运行的移动设备的唯一ID，对于iOS为IFV标识，对于Android为Android ID</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>应用程序名称</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>应用程序版本</p>
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// <p>应用程序提供的语言</p>
         /// </summary>
-        [JsonProperty("ClientLanguage")]
+        [Newtonsoft.Json.JsonProperty("ClientLanguage")]
         public string ClientLanguage{ get; set; }
 
 

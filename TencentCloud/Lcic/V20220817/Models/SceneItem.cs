@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SceneItem : AbstractModel
+    public class SceneItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景名称
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// logo地址
         /// </summary>
-        [JsonProperty("LogoUrl")]
+        [Newtonsoft.Json.JsonProperty("LogoUrl")]
         public string LogoUrl{ get; set; }
 
         /// <summary>
         /// 主页地址
         /// </summary>
-        [JsonProperty("HomeUrl")]
+        [Newtonsoft.Json.JsonProperty("HomeUrl")]
         public string HomeUrl{ get; set; }
 
         /// <summary>
         /// 自定义的js
         /// </summary>
-        [JsonProperty("JSUrl")]
+        [Newtonsoft.Json.JsonProperty("JSUrl")]
         public string JSUrl{ get; set; }
 
         /// <summary>
         /// 自定义的css
         /// </summary>
-        [JsonProperty("CSSUrl")]
+        [Newtonsoft.Json.JsonProperty("CSSUrl")]
         public string CSSUrl{ get; set; }
 
 

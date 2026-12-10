@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssemblyUsageInfo : AbstractModel
+    public class AssemblyUsageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 频道线性组装用量明细
         /// </summary>
-        [JsonProperty("AssemblyUsageDetails")]
+        [Newtonsoft.Json.JsonProperty("AssemblyUsageDetails")]
         public AssemblyUsageDetail[] AssemblyUsageDetails{ get; set; }
 
         /// <summary>
         /// Basic频道类型总时长
         /// </summary>
-        [JsonProperty("SumBasicChannelDuration")]
+        [Newtonsoft.Json.JsonProperty("SumBasicChannelDuration")]
         public long? SumBasicChannelDuration{ get; set; }
 
         /// <summary>
         /// Standard频道类型总时长
         /// </summary>
-        [JsonProperty("SumStandardChannelDuration")]
+        [Newtonsoft.Json.JsonProperty("SumStandardChannelDuration")]
         public long? SumStandardChannelDuration{ get; set; }
 
 

@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TeleOperatorCard : AbstractModel
+    public class TeleOperatorCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开户时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountTime")]
+        [Newtonsoft.Json.JsonProperty("AccountTime")]
         public string AccountTime{ get; set; }
 
         /// <summary>
         /// 激活时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActiveTime")]
+        [Newtonsoft.Json.JsonProperty("ActiveTime")]
         public string ActiveTime{ get; set; }
 
         /// <summary>
         /// 运营商ICCID
         /// </summary>
-        [JsonProperty("ICCID")]
+        [Newtonsoft.Json.JsonProperty("ICCID")]
         public string ICCID{ get; set; }
 
         /// <summary>
         /// 云兔卡ID
         /// </summary>
-        [JsonProperty("LinkID")]
+        [Newtonsoft.Json.JsonProperty("LinkID")]
         public long? LinkID{ get; set; }
 
         /// <summary>
         /// 电话号码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Msisdn")]
+        [Newtonsoft.Json.JsonProperty("Msisdn")]
         public string Msisdn{ get; set; }
 
         /// <summary>
         /// 移动用户识别码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IMSI")]
+        [Newtonsoft.Json.JsonProperty("IMSI")]
         public string IMSI{ get; set; }
 
         /// <summary>
         /// 运营商: 1 移动 2 联通 3 电信
         /// </summary>
-        [JsonProperty("TeleOperator")]
+        [Newtonsoft.Json.JsonProperty("TeleOperator")]
         public long? TeleOperator{ get; set; }
 
 

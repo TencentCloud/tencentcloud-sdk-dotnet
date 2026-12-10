@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceStateRequest : AbstractModel
+    public class DescribeInstanceStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>集群实例名称列表（批量查询，优先于 InstanceId；上限100，超出截断）</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

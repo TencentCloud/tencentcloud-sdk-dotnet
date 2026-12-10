@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConnectTestResultRequest : AbstractModel
+    public class DescribeConnectTestResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>连通性检测任务 ID。</p>
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public long?[] TaskIds{ get; set; }
 
 

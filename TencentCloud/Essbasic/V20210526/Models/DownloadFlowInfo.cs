@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadFlowInfo : AbstractModel
+    public class DownloadFlowInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件夹名称
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 签署流程的标识数组
         /// </summary>
-        [JsonProperty("FlowIdList")]
+        [Newtonsoft.Json.JsonProperty("FlowIdList")]
         public string[] FlowIdList{ get; set; }
 
 

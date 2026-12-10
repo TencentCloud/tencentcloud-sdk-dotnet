@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBlueprintsRequest : AbstractModel
+    public class DeleteBlueprintsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像ID列表。镜像ID，可通过[DescribeBlueprints](https://cloud.tencent.com/document/product/1207/47689)接口返回值中的BlueprintId获取。
         /// </summary>
-        [JsonProperty("BlueprintIds")]
+        [Newtonsoft.Json.JsonProperty("BlueprintIds")]
         public string[] BlueprintIds{ get; set; }
 
 

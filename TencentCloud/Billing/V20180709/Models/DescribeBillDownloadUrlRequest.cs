@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBillDownloadUrlRequest : AbstractModel
+    public class DescribeBillDownloadUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账单类型，枚举值<br>billOverview=L0-PDF账单<br>billSummary=L1-汇总账单<br>billResource=L2-资源账单<br>billDetail=L3-明细账单<br>billPack=账单包</p>
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// <p>月份，格式为yyyy-mm，不能早于2021-01  示例值：2026-11</p>
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// <p>下载的账号 ID列表，默认查询本账号账单，如集团管理账号需下载成员账号自付的账单，该字段需入参成员账号UIN</p>
         /// </summary>
-        [JsonProperty("ChildUin")]
+        [Newtonsoft.Json.JsonProperty("ChildUin")]
         public string[] ChildUin{ get; set; }
 
 

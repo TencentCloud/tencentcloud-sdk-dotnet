@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDatasourceRequest : AbstractModel
+    public class CreateDatasourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>HOST</p>
         /// </summary>
-        [JsonProperty("DbHost")]
+        [Newtonsoft.Json.JsonProperty("DbHost")]
         public string DbHost{ get; set; }
 
         /// <summary>
         /// <p>端口</p>
         /// </summary>
-        [JsonProperty("DbPort")]
+        [Newtonsoft.Json.JsonProperty("DbPort")]
         public ulong? DbPort{ get; set; }
 
         /// <summary>
         /// <p>后端提供字典：域类型，1、腾讯云，2、本地</p>
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// <p>驱动</p><p>枚举值：</p><ul><li>MYSQL： MySQL数据库</li><li>PRESTO： PRESTO数据库</li><li>POSTGRE： PostgreSQL数据库</li><li>DLC： DLC数据库</li><li>MSSQL： 微软SQL Server数据库</li></ul>
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// <p>数据库编码</p>
         /// </summary>
-        [JsonProperty("Charset")]
+        [Newtonsoft.Json.JsonProperty("Charset")]
         public string Charset{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("DbUser")]
+        [Newtonsoft.Json.JsonProperty("DbUser")]
         public string DbUser{ get; set; }
 
         /// <summary>
         /// <p>密码</p>
         /// </summary>
-        [JsonProperty("DbPwd")]
+        [Newtonsoft.Json.JsonProperty("DbPwd")]
         public string DbPwd{ get; set; }
 
         /// <summary>
         /// <p>数据库名称</p>
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// <p>数据库别名</p>
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// <p>项目id</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>catalog值</p>
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// <p>第三方数据源标识</p>
         /// </summary>
-        [JsonProperty("DataOrigin")]
+        [Newtonsoft.Json.JsonProperty("DataOrigin")]
         public string DataOrigin{ get; set; }
 
         /// <summary>
         /// <p>第三方项目id</p>
         /// </summary>
-        [JsonProperty("DataOriginProjectId")]
+        [Newtonsoft.Json.JsonProperty("DataOriginProjectId")]
         public string DataOriginProjectId{ get; set; }
 
         /// <summary>
         /// <p>第三方数据源id</p>
         /// </summary>
-        [JsonProperty("DataOriginDatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DataOriginDatasourceId")]
         public string DataOriginDatasourceId{ get; set; }
 
         /// <summary>
         /// <p>扩展参数</p>
         /// </summary>
-        [JsonProperty("ExtraParam")]
+        [Newtonsoft.Json.JsonProperty("ExtraParam")]
         public string ExtraParam{ get; set; }
 
         /// <summary>
         /// <p>腾讯云私有网络统一标识</p>
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// <p>私有网络ip</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>私有网络端口</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public string Vport{ get; set; }
 
         /// <summary>
         /// <p>腾讯云私有网络标识</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>操作权限限制</p>
         /// </summary>
-        [JsonProperty("OperationAuthLimit")]
+        [Newtonsoft.Json.JsonProperty("OperationAuthLimit")]
         public string[] OperationAuthLimit{ get; set; }
 
         /// <summary>
         /// <p>开启vpc</p>
         /// </summary>
-        [JsonProperty("UseVPC")]
+        [Newtonsoft.Json.JsonProperty("UseVPC")]
         public bool? UseVPC{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// <p>数据库schema</p>
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// <p>数据库版本</p>
         /// </summary>
-        [JsonProperty("DbVersion")]
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
         public string DbVersion{ get; set; }
 
 

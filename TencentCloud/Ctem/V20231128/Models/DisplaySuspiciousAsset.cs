@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplaySuspiciousAsset : AbstractModel
+    public class DisplaySuspiciousAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主键ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>公共字段</p>
         /// </summary>
-        [JsonProperty("DisplayToolCommon")]
+        [Newtonsoft.Json.JsonProperty("DisplayToolCommon")]
         public DisplayToolCommon DisplayToolCommon{ get; set; }
 
         /// <summary>
         /// <p>Url</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>标题</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>报文长度</p>
         /// </summary>
-        [JsonProperty("ContentLength")]
+        [Newtonsoft.Json.JsonProperty("ContentLength")]
         public long? ContentLength{ get; set; }
 
         /// <summary>
         /// <p>报文内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>截图缩略图URL</p>
         /// </summary>
-        [JsonProperty("ScreenshotThumbUrl")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotThumbUrl")]
         public string ScreenshotThumbUrl{ get; set; }
 
         /// <summary>
         /// <p>截图URL</p>
         /// </summary>
-        [JsonProperty("ScreenshotUrl")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotUrl")]
         public string ScreenshotUrl{ get; set; }
 
         /// <summary>
         /// <p>状态码</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// <p>Api</p>
         /// </summary>
-        [JsonProperty("Api")]
+        [Newtonsoft.Json.JsonProperty("Api")]
         public string Api{ get; set; }
 
         /// <summary>
         /// <p>解析的IP</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>证书信息</p>
         /// </summary>
-        [JsonProperty("Ssl")]
+        [Newtonsoft.Json.JsonProperty("Ssl")]
         public string Ssl{ get; set; }
 
         /// <summary>
         /// <p>ssl证书过期时间</p>
         /// </summary>
-        [JsonProperty("SslExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("SslExpiredTime")]
         public string SslExpiredTime{ get; set; }
 
         /// <summary>
         /// <p>来源类型</p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// <p>来源值</p>
         /// </summary>
-        [JsonProperty("SourceValue")]
+        [Newtonsoft.Json.JsonProperty("SourceValue")]
         public string SourceValue{ get; set; }
 
         /// <summary>
         /// <p>是否信任</p>
         /// </summary>
-        [JsonProperty("Trusted")]
+        [Newtonsoft.Json.JsonProperty("Trusted")]
         public bool? Trusted{ get; set; }
 
         /// <summary>
         /// <p>所属者</p>
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// <p>根域名</p>
         /// </summary>
-        [JsonProperty("RootDomain")]
+        [Newtonsoft.Json.JsonProperty("RootDomain")]
         public string RootDomain{ get; set; }
 
         /// <summary>
         /// <p>聚合视角下该组真实子项总数；非聚合视角为 0</p>
         /// </summary>
-        [JsonProperty("AggregationCount")]
+        [Newtonsoft.Json.JsonProperty("AggregationCount")]
         public long? AggregationCount{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BiddingSuccessfulResult : AbstractModel
+    public class BiddingSuccessfulResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支付结束时间
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("PayEndTime")]
+        [Newtonsoft.Json.JsonProperty("PayEndTime")]
         public string PayEndTime{ get; set; }
 
         /// <summary>
         /// 交割时间
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("ModifyOwnerEndTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyOwnerEndTime")]
         public string ModifyOwnerEndTime{ get; set; }
 
 

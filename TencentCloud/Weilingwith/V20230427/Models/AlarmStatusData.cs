@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmStatusData : AbstractModel
+    public class AlarmStatusData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警状态ID
         /// </summary>
-        [JsonProperty("StatusID")]
+        [Newtonsoft.Json.JsonProperty("StatusID")]
         public string StatusID{ get; set; }
 
         /// <summary>
         /// 告警状态名称
         /// </summary>
-        [JsonProperty("StatusName")]
+        [Newtonsoft.Json.JsonProperty("StatusName")]
         public string StatusName{ get; set; }
 
         /// <summary>
         /// 告警状态类型
         /// </summary>
-        [JsonProperty("StatusType")]
+        [Newtonsoft.Json.JsonProperty("StatusType")]
         public string StatusType{ get; set; }
 
 

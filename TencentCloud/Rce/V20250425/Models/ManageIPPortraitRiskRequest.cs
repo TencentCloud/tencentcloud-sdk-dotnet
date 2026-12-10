@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rce.V20250425.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManageIPPortraitRiskRequest : AbstractModel
+    public class ManageIPPortraitRiskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求秒级时间戳
         /// </summary>
-        [JsonProperty("PostTime")]
+        [Newtonsoft.Json.JsonProperty("PostTime")]
         public long? PostTime{ get; set; }
 
         /// <summary>
         /// 业务入参
         /// </summary>
-        [JsonProperty("BusinessSecurityData")]
+        [Newtonsoft.Json.JsonProperty("BusinessSecurityData")]
         public ManageIPPortraitRiskInput BusinessSecurityData{ get; set; }
 
 

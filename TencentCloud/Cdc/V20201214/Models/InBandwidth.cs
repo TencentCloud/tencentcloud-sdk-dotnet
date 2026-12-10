@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InBandwidth : AbstractModel
+    public class InBandwidth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间戳
         /// </summary>
-        [JsonProperty("Timestamps")]
+        [Newtonsoft.Json.JsonProperty("Timestamps")]
         public float?[] Timestamps{ get; set; }
 
         /// <summary>
         /// 时间对应的值
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public float?[] Values{ get; set; }
 
 

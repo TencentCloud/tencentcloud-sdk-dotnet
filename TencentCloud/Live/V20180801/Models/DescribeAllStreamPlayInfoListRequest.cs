@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllStreamPlayInfoListRequest : AbstractModel
+    public class DescribeAllStreamPlayInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2）YYYY-MM-DD hh:mm:ss：使用此格式时，默认代表北京时间。
         /// 支持最近1个月的数据查询，数据延迟为5分钟左右，如果要查询实时的数据，建议传递5分钟前的整点时间点。
         /// </summary>
-        [JsonProperty("QueryTime")]
+        [Newtonsoft.Json.JsonProperty("QueryTime")]
         public string QueryTime{ get; set; }
 
         /// <summary>
         /// 播放域名列表，若不填，表示总体数据。
         /// </summary>
-        [JsonProperty("PlayDomains")]
+        [Newtonsoft.Json.JsonProperty("PlayDomains")]
         public string[] PlayDomains{ get; set; }
 
 

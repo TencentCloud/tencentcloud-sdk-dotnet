@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateVoiceRequest : AbstractModel
+    public class UpdateVoiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>音色Id</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>更新音色字段</p>
         /// </summary>
-        [JsonProperty("VoiceFields")]
+        [Newtonsoft.Json.JsonProperty("VoiceFields")]
         public VoiceUpdateFields VoiceFields{ get; set; }
 
         /// <summary>
         /// <p>模型名，不填默认为MiniMax模型。</p> 枚举值： <ul><li>MiniMax </li><li>ElevenLabs</li></ul>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>点播应用 ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public string SubAppId{ get; set; }
 
         /// <summary>
         /// <p>扩展参数，json字符串</p>
         /// </summary>
-        [JsonProperty("ExtParam")]
+        [Newtonsoft.Json.JsonProperty("ExtParam")]
         public string ExtParam{ get; set; }
 
 

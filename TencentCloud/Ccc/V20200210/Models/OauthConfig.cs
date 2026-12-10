@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OauthConfig : AbstractModel
+    public class OauthConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("TokenURL")]
+        [Newtonsoft.Json.JsonProperty("TokenURL")]
         public string TokenURL{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ClientSecret")]
+        [Newtonsoft.Json.JsonProperty("ClientSecret")]
         public string ClientSecret{ get; set; }
 
 

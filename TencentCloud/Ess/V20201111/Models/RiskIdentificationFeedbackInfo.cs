@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskIdentificationFeedbackInfo : AbstractModel
+    public class RiskIdentificationFeedbackInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审查结果ID
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// - 2: 审查错误
         /// - 3: 审查正确
         /// </summary>
-        [JsonProperty("FeedbackResult")]
+        [Newtonsoft.Json.JsonProperty("FeedbackResult")]
         public long? FeedbackResult{ get; set; }
 
         /// <summary>
         /// 反馈原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

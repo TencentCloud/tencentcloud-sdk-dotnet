@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PortMapping : AbstractModel
+    public class PortMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 映射端口
         /// </summary>
-        [JsonProperty("TargetPort")]
+        [Newtonsoft.Json.JsonProperty("TargetPort")]
         public long? TargetPort{ get; set; }
 
         /// <summary>
         /// 协议栈 TCP/UDP
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// k8s service名称
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
 

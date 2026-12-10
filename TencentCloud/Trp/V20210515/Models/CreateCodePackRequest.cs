@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCodePackRequest : AbstractModel
+    public class CreateCodePackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 商户ID
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// 码长度
         /// </summary>
-        [JsonProperty("CodeLength")]
+        [Newtonsoft.Json.JsonProperty("CodeLength")]
         public ulong? CodeLength{ get; set; }
 
         /// <summary>
         /// 码类型 alphabet 字母, number 数字, mixin 混合
         /// </summary>
-        [JsonProperty("CodeType")]
+        [Newtonsoft.Json.JsonProperty("CodeType")]
         public string CodeType{ get; set; }
 
         /// <summary>
         /// 生码数量 普通码包时必填
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public long? Amount{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 码包类型 0: 普通码包 1: 层级码包
         /// </summary>
-        [JsonProperty("PackType")]
+        [Newtonsoft.Json.JsonProperty("PackType")]
         public ulong? PackType{ get; set; }
 
         /// <summary>
         /// 码包层级
         /// </summary>
-        [JsonProperty("PackLevel")]
+        [Newtonsoft.Json.JsonProperty("PackLevel")]
         public ulong? PackLevel{ get; set; }
 
         /// <summary>
         /// 码包规格
         /// </summary>
-        [JsonProperty("PackSpec")]
+        [Newtonsoft.Json.JsonProperty("PackSpec")]
         public PackSpec[] PackSpec{ get; set; }
 
         /// <summary>
         /// 批次ID，如果传了生码后会同时绑定批次，并激活码
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 是否有流水码 0:无 1:有
         /// </summary>
-        [JsonProperty("SerialType")]
+        [Newtonsoft.Json.JsonProperty("SerialType")]
         public ulong? SerialType{ get; set; }
 
         /// <summary>
         /// 关联产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 层级码时是否提前生成关联关系，默认为 1
         /// </summary>
-        [JsonProperty("RelateType")]
+        [Newtonsoft.Json.JsonProperty("RelateType")]
         public long? RelateType{ get; set; }
 
         /// <summary>
         /// 场景值
         /// </summary>
-        [JsonProperty("SceneCode")]
+        [Newtonsoft.Json.JsonProperty("SceneCode")]
         public long? SceneCode{ get; set; }
 
 

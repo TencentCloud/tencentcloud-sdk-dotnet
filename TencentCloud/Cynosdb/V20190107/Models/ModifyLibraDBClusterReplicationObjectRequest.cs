@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLibraDBClusterReplicationObjectRequest : AbstractModel
+    public class ModifyLibraDBClusterReplicationObjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分析集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 只读分析引擎实例 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 映射模式
         /// </summary>
-        [JsonProperty("ForceDefaultMapRule")]
+        [Newtonsoft.Json.JsonProperty("ForceDefaultMapRule")]
         public string ForceDefaultMapRule{ get; set; }
 
         /// <summary>
         /// 同步对象
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public ReplicationObject[] Objects{ get; set; }
 
         /// <summary>
         /// 自动映射规则
         /// </summary>
-        [JsonProperty("AutoMapRules")]
+        [Newtonsoft.Json.JsonProperty("AutoMapRules")]
         public AutoMapRule[] AutoMapRules{ get; set; }
 
         /// <summary>
         /// 是否按照最新映射规则刷新存量映射关系
         /// </summary>
-        [JsonProperty("RefreshMapping")]
+        [Newtonsoft.Json.JsonProperty("RefreshMapping")]
         public bool? RefreshMapping{ get; set; }
 
 

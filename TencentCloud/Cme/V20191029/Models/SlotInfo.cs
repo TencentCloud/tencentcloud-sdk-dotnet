@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlotInfo : AbstractModel
+    public class SlotInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 卡槽 Id。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
@@ -37,32 +35,32 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li> IMAGE：图片卡槽，可替换素材类型为 IMAGE 的图片素材;</li>
         /// <li> TEXT：文本卡槽，可替换文本内容。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 默认素材ID。当卡槽类型为 AUDIO，VIDEO，或 IMAGE 中的一种时有效。
         /// </summary>
-        [JsonProperty("DefaultMaterialId")]
+        [Newtonsoft.Json.JsonProperty("DefaultMaterialId")]
         public string DefaultMaterialId{ get; set; }
 
         /// <summary>
         /// 默认文本卡槽信息。当卡槽类型为 TEXT 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultTextSlotInfo")]
+        [Newtonsoft.Json.JsonProperty("DefaultTextSlotInfo")]
         public TextSlotInfo DefaultTextSlotInfo{ get; set; }
 
         /// <summary>
         /// 素材时长，单位秒。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// 卡槽起始时间，单位秒。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public float? StartTime{ get; set; }
 
 

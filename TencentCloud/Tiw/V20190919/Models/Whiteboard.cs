@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Whiteboard : AbstractModel
+    public class Whiteboard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实时录制结果里白板视频宽，取值必须大于等于2，默认为1280
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 实时录制结果里白板视频高，取值必须大于等于2，默认为960
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// 白板初始化参数，透传到白板 SDK
         /// </summary>
-        [JsonProperty("InitParam")]
+        [Newtonsoft.Json.JsonProperty("InitParam")]
         public string InitParam{ get; set; }
 
 

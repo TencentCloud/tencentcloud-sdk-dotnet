@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleInfo : AbstractModel
+    public class RuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全文索引配置, 为空时代表未开启全文索引
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FullText")]
+        [Newtonsoft.Json.JsonProperty("FullText")]
         public FullTextInfo FullText{ get; set; }
 
         /// <summary>
         /// 键值索引配置，为空时代表未开启键值索引
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KeyValue")]
+        [Newtonsoft.Json.JsonProperty("KeyValue")]
         public RuleKeyValueInfo KeyValue{ get; set; }
 
         /// <summary>
         /// 元字段索引配置，为空时代表未开启元字段索引
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public RuleTagInfo Tag{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 启用后自动将日志内的字段添加到键值索引中，包括日志中后续新增的字段。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DynamicIndex")]
+        [Newtonsoft.Json.JsonProperty("DynamicIndex")]
         public DynamicIndex DynamicIndex{ get; set; }
 
 

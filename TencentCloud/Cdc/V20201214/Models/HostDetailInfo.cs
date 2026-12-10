@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostDetailInfo : AbstractModel
+    public class HostDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型族
         /// </summary>
-        [JsonProperty("HostTypeFamily")]
+        [Newtonsoft.Json.JsonProperty("HostTypeFamily")]
         public string HostTypeFamily{ get; set; }
 
         /// <summary>
         /// 总CPU
         /// </summary>
-        [JsonProperty("CpuTotal")]
+        [Newtonsoft.Json.JsonProperty("CpuTotal")]
         public float? CpuTotal{ get; set; }
 
         /// <summary>
         /// 可用CPU
         /// </summary>
-        [JsonProperty("CpuAvailable")]
+        [Newtonsoft.Json.JsonProperty("CpuAvailable")]
         public float? CpuAvailable{ get; set; }
 
         /// <summary>
         /// 总内存
         /// </summary>
-        [JsonProperty("MemTotal")]
+        [Newtonsoft.Json.JsonProperty("MemTotal")]
         public float? MemTotal{ get; set; }
 
         /// <summary>
         /// 可用内存
         /// </summary>
-        [JsonProperty("MemAvailable")]
+        [Newtonsoft.Json.JsonProperty("MemAvailable")]
         public float? MemAvailable{ get; set; }
 
 

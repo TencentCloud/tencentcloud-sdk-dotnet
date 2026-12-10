@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMerchantRequest : AbstractModel
+    public class ModifyMerchantRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 商户名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 商户标识码
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 码包来源 0:自建, 1:第三方码包，暂不支持修改
         /// </summary>
-        [JsonProperty("CodeType")]
+        [Newtonsoft.Json.JsonProperty("CodeType")]
         public long? CodeType{ get; set; }
 
         /// <summary>
         /// 码包前缀地址 第三方码包时必填
         /// </summary>
-        [JsonProperty("CodeUrl")]
+        [Newtonsoft.Json.JsonProperty("CodeUrl")]
         public string CodeUrl{ get; set; }
 
 

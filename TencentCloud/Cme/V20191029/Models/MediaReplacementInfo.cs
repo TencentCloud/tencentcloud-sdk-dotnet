@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaReplacementInfo : AbstractModel
+    public class MediaReplacementInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,14 +29,14 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 
         /// 注：默认为 CMEMaterialId 。
         /// </summary>
-        [JsonProperty("MediaType")]
+        [Newtonsoft.Json.JsonProperty("MediaType")]
         public string MediaType{ get; set; }
 
         /// <summary>
         /// 媒体 ID。
         /// 当媒体类型取值为 CMEMaterialId 时有效。
         /// </summary>
-        [JsonProperty("MaterialId")]
+        [Newtonsoft.Json.JsonProperty("MaterialId")]
         public string MaterialId{ get; set; }
 
         /// <summary>
@@ -46,20 +44,20 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 当媒体类型取值为 ImageUrl 时有效，
         /// 图片仅支持 jpg、png 格式，且大小不超过 2M 。
         /// </summary>
-        [JsonProperty("MediaUrl")]
+        [Newtonsoft.Json.JsonProperty("MediaUrl")]
         public string MediaUrl{ get; set; }
 
         /// <summary>
         /// 替换媒体选取的开始时间，单位为秒，默认为 0。
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// 预处理操作。
         /// 注：目前该功能暂不支持，请勿使用。
         /// </summary>
-        [JsonProperty("PreprocessOperation")]
+        [Newtonsoft.Json.JsonProperty("PreprocessOperation")]
         public MediaPreprocessOperation PreprocessOperation{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 
         /// 注：默认为 OFF，即不对视频媒体的音频做静音处理。
         /// </summary>
-        [JsonProperty("MuteSwitch")]
+        [Newtonsoft.Json.JsonProperty("MuteSwitch")]
         public string MuteSwitch{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeClusterReleaseRequest : AbstractModel
+    public class UpgradeClusterReleaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 自定义的应用名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 应用命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 制品名称或从第三方repo 安装chart时，制品压缩包下载地址, 不支持重定向类型chart 地址，结尾为*.tgz
         /// </summary>
-        [JsonProperty("Chart")]
+        [Newtonsoft.Json.JsonProperty("Chart")]
         public string Chart{ get; set; }
 
         /// <summary>
         /// 自定义参数，覆盖chart 中values.yaml 中的参数
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public ReleaseValues Values{ get; set; }
 
         /// <summary>
         /// 制品来源，范围：tke-market 或 other 默认值：tke-market，示例值：tke-market
         /// </summary>
-        [JsonProperty("ChartFrom")]
+        [Newtonsoft.Json.JsonProperty("ChartFrom")]
         public string ChartFrom{ get; set; }
 
         /// <summary>
         /// 制品版本( 从第三方安装时，不传这个参数）
         /// </summary>
-        [JsonProperty("ChartVersion")]
+        [Newtonsoft.Json.JsonProperty("ChartVersion")]
         public string ChartVersion{ get; set; }
 
         /// <summary>
         /// 制品仓库URL地址
         /// </summary>
-        [JsonProperty("ChartRepoURL")]
+        [Newtonsoft.Json.JsonProperty("ChartRepoURL")]
         public string ChartRepoURL{ get; set; }
 
         /// <summary>
         /// 制品访问用户名
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// 制品访问密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 制品命名空间，ChartFrom为tke-market时ChartNamespace不为空，值为DescribeProducts接口反馈的Namespace
         /// </summary>
-        [JsonProperty("ChartNamespace")]
+        [Newtonsoft.Json.JsonProperty("ChartNamespace")]
         public string ChartNamespace{ get; set; }
 
         /// <summary>
         /// 集群类型，支持传 tke, eks, tkeedge, external(注册集群）
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncDictData : AbstractModel
+    public class SyncDictData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 医院ID
         /// </summary>
-        [JsonProperty("HospitalId")]
+        [Newtonsoft.Json.JsonProperty("HospitalId")]
         public string HospitalId{ get; set; }
 
         /// <summary>
         /// 字典类型 1-给药频次 2-给药途径 3-科室 4-诊断
         /// </summary>
-        [JsonProperty("DictType")]
+        [Newtonsoft.Json.JsonProperty("DictType")]
         public long? DictType{ get; set; }
 
         /// <summary>
         /// 字典数据
         /// </summary>
-        [JsonProperty("Dicts")]
+        [Newtonsoft.Json.JsonProperty("Dicts")]
         public Dict[] Dicts{ get; set; }
 
 

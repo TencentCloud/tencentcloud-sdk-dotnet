@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachinePort : AbstractModel
+    public class MachinePort : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>绑定IP</p>
         /// </summary>
-        [JsonProperty("BindIp")]
+        [Newtonsoft.Json.JsonProperty("BindIp")]
         public string BindIp{ get; set; }
 
         /// <summary>
         /// <p>首次采集时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public long? FirstTime{ get; set; }
 
         /// <summary>
         /// <p>所属分组</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>是否新增</p>
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public long? IsNew{ get; set; }
 
         /// <summary>
         /// <p>主机基本信息</p>
         /// </summary>
-        [JsonProperty("MachineInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineInfo")]
         public MachineBaseInfo MachineInfo{ get; set; }
 
         /// <summary>
         /// <p>进程MD5</p>
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
         /// <summary>
         /// <p>启动参数</p>
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public string Param{ get; set; }
 
         /// <summary>
         /// <p>父进程名</p>
         /// </summary>
-        [JsonProperty("ParentProcessName")]
+        [Newtonsoft.Json.JsonProperty("ParentProcessName")]
         public string ParentProcessName{ get; set; }
 
         /// <summary>
         /// <p>进程ID</p>
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public string Pid{ get; set; }
 
         /// <summary>
         /// <p>端口</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// <p>父进程PID</p>
         /// </summary>
-        [JsonProperty("Ppid")]
+        [Newtonsoft.Json.JsonProperty("Ppid")]
         public string Ppid{ get; set; }
 
         /// <summary>
         /// <p>进程名称</p>
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// <p>进程路径</p>
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// <p>进程版本</p>
         /// </summary>
-        [JsonProperty("ProcessVersion")]
+        [Newtonsoft.Json.JsonProperty("ProcessVersion")]
         public string ProcessVersion{ get; set; }
 
         /// <summary>
         /// <p>协议</p>
         /// </summary>
-        [JsonProperty("Proto")]
+        [Newtonsoft.Json.JsonProperty("Proto")]
         public string Proto{ get; set; }
 
         /// <summary>
         /// <p>启动时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>TTY</p>
         /// </summary>
-        [JsonProperty("Teletype")]
+        [Newtonsoft.Json.JsonProperty("Teletype")]
         public string Teletype{ get; set; }
 
         /// <summary>
         /// <p>数据更新时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>运行用户</p>
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
 

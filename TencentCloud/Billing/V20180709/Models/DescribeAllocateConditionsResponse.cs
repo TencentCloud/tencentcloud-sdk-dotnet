@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllocateConditionsResponse : AbstractModel
+    public class DescribeAllocateConditionsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品筛选列表</p>
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public BillBusinessLink[] Business{ get; set; }
 
         /// <summary>
         /// <p>子产品筛选列表</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public BillProduct[] Product{ get; set; }
 
         /// <summary>
         /// <p>组件名称筛选列表</p>
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public BillItem[] Item{ get; set; }
 
         /// <summary>
         /// <p>地域筛选列表</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public BillRegion[] Region{ get; set; }
 
         /// <summary>
         /// <p>实例类型筛选列表</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public BillInstanceType[] InstanceType{ get; set; }
 
         /// <summary>
         /// <p>计费模式筛选列表</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public BillPayMode[] PayMode{ get; set; }
 
         /// <summary>
         /// <p>项目筛选列表</p>
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public BillProject[] Project{ get; set; }
 
         /// <summary>
         /// <p>标签筛选列表</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public BillTag[] Tag{ get; set; }
 
         /// <summary>
         /// <p>使用者 UIN 筛选列表</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public BillOwnerUin[] OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>操作者 UIN 筛选列表</p>
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public BillOperateUin[] OperateUin{ get; set; }
 
         /// <summary>
         /// <p>交易类型筛选列表</p>
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public BillActionType[] ActionType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

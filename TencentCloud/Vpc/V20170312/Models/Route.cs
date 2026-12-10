@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Route : AbstractModel
+    public class Route : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建IPv4目的网段，取值不能在私有网络网段内，例如：112.20.51.0/24。
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// USER_CCN：云联网（自定义路由）；
         /// GWLB_ENDPOINT：网关负载均衡终端节点。
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
@@ -54,26 +52,26 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// GatewayType为NORMAL_CVM时，GatewayId填写实例的内网IP。
         /// GatewayType为EIP时，GatewayId填写0。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 路由策略ID。IPv4路由策略ID是有意义的值，IPv6路由策略是无意义的值0。后续建议完全使用字符串唯一ID `RouteItemId`操作路由策略。
         /// 该字段在删除时必填，其他字段无需填写。
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public ulong? RouteId{ get; set; }
 
         /// <summary>
         /// 路由策略描述。
         /// </summary>
-        [JsonProperty("RouteDescription")]
+        [Newtonsoft.Json.JsonProperty("RouteDescription")]
         public string RouteDescription{ get; set; }
 
         /// <summary>
         /// 是否启用
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
@@ -83,43 +81,43 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// CCN：云联网路由，系统默认下发，不可编辑与删除。
         /// 用户只能添加和操作 USER 类型的路由。
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public string RouteType{ get; set; }
 
         /// <summary>
         /// 路由表实例ID，例如：rtb-azd4dt1c。
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// 创建IPv6目的网段，取值不能在私有网络网段内，例如：2402:4e00:1000:810b::/64。
         /// </summary>
-        [JsonProperty("DestinationIpv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationIpv6CidrBlock")]
         public string DestinationIpv6CidrBlock{ get; set; }
 
         /// <summary>
         /// 路由唯一策略ID。
         /// </summary>
-        [JsonProperty("RouteItemId")]
+        [Newtonsoft.Json.JsonProperty("RouteItemId")]
         public string RouteItemId{ get; set; }
 
         /// <summary>
         /// 路由策略是否发布到云联网。该字段仅做出参使用，作为入参字段时此参数不生效。
         /// </summary>
-        [JsonProperty("PublishedToVbc")]
+        [Newtonsoft.Json.JsonProperty("PublishedToVbc")]
         public bool? PublishedToVbc{ get; set; }
 
         /// <summary>
         /// 路由策略创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// CDC 集群唯一 ID。
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
 

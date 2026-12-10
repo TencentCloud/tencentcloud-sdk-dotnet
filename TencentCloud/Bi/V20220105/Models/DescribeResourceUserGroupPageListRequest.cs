@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceUserGroupPageListRequest : AbstractModel
+    public class DescribeResourceUserGroupPageListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 页面Id
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public long? PageId{ get; set; }
 
         /// <summary>
         /// 资源类型
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 是否分页
         /// </summary>
-        [JsonProperty("AllPage")]
+        [Newtonsoft.Json.JsonProperty("AllPage")]
         public long? AllPage{ get; set; }
 
         /// <summary>
         /// 模糊搜索关键字
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// 每页条数
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 标签过滤条件
         /// </summary>
-        [JsonProperty("TagValueList")]
+        [Newtonsoft.Json.JsonProperty("TagValueList")]
         public ResourceTagValue[] TagValueList{ get; set; }
 
         /// <summary>
         /// 角色
         /// </summary>
-        [JsonProperty("ModuleCollection")]
+        [Newtonsoft.Json.JsonProperty("ModuleCollection")]
         public string ModuleCollection{ get; set; }
 
         /// <summary>
         /// 是否授权
         /// </summary>
-        [JsonProperty("ResourceValue")]
+        [Newtonsoft.Json.JsonProperty("ResourceValue")]
         public string ResourceValue{ get; set; }
 
         /// <summary>
         /// 权限类型
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 父id
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public long? ParentId{ get; set; }
 
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public long? EntityId{ get; set; }
 
 

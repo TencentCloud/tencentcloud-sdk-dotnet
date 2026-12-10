@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageToClassRequest : AbstractModel
+    public class ImageToClassRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片列表，允许传入多张图片，支持传入图片的base64编码，暂不支持图片url
         /// </summary>
-        [JsonProperty("ImageInfoList")]
+        [Newtonsoft.Json.JsonProperty("ImageInfoList")]
         public ImageInfo[] ImageInfoList{ get; set; }
 
         /// <summary>
         /// 图片处理参数
         /// </summary>
-        [JsonProperty("HandleParam")]
+        [Newtonsoft.Json.JsonProperty("HandleParam")]
         public HandleParam HandleParam{ get; set; }
 
         /// <summary>
         /// 不填，默认为0
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 后付费的用户类型，新客户传1，老客户可不传或传 0。2022 年 12 月 15 新增了计费项，在此时间之前已经通过商务指定优惠价格的大客户，请不传这个字段或传 0，如果传 1 会导致以前获得的折扣价格失效。在 2022 年 12 月 15 日之后，通过商务指定优惠价格的大客户请传 1。
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public ulong? UserType{ get; set; }
 
 

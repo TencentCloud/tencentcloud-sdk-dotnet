@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcViewInfo : AbstractModel
+    public class VpcViewInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 私有网络CIDR
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 私有网络所在可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 外网负载均衡个数
         /// </summary>
-        [JsonProperty("LbNum")]
+        [Newtonsoft.Json.JsonProperty("LbNum")]
         public ulong? LbNum{ get; set; }
 
         /// <summary>
         /// 弹性公网IP个数
         /// </summary>
-        [JsonProperty("EipNum")]
+        [Newtonsoft.Json.JsonProperty("EipNum")]
         public ulong? EipNum{ get; set; }
 
         /// <summary>
         /// NAT网关个数
         /// </summary>
-        [JsonProperty("NatNum")]
+        [Newtonsoft.Json.JsonProperty("NatNum")]
         public ulong? NatNum{ get; set; }
 
         /// <summary>
         /// 子网列表
         /// </summary>
-        [JsonProperty("SubnetSet")]
+        [Newtonsoft.Json.JsonProperty("SubnetSet")]
         public VpcSubnetViewInfo[] SubnetSet{ get; set; }
 
 

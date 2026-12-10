@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiDataSourceTke : AbstractModel
+    public class DiDataSourceTke : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// tke实例id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TkeId")]
+        [Newtonsoft.Json.JsonProperty("TkeId")]
         public string TkeId{ get; set; }
 
         /// <summary>
         /// 采集器id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CollectorId")]
+        [Newtonsoft.Json.JsonProperty("CollectorId")]
         public string CollectorId{ get; set; }
 
         /// <summary>
         /// 采集源名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CollectorName")]
+        [Newtonsoft.Json.JsonProperty("CollectorName")]
         public string CollectorName{ get; set; }
 
         /// <summary>
         /// 采集器类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CollectorType")]
+        [Newtonsoft.Json.JsonProperty("CollectorType")]
         public string CollectorType{ get; set; }
 
         /// <summary>
         /// 采集器版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CollectorVersion")]
+        [Newtonsoft.Json.JsonProperty("CollectorVersion")]
         public string CollectorVersion{ get; set; }
 
         /// <summary>
         /// tke包含的命名空间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IncludeNamespaces")]
+        [Newtonsoft.Json.JsonProperty("IncludeNamespaces")]
         public string[] IncludeNamespaces{ get; set; }
 
         /// <summary>
         /// tke不包含的命名空间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExcludeNamespaces")]
+        [Newtonsoft.Json.JsonProperty("ExcludeNamespaces")]
         public string[] ExcludeNamespaces{ get; set; }
 
         /// <summary>
         /// tke pod标签名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodLabelKeys")]
+        [Newtonsoft.Json.JsonProperty("PodLabelKeys")]
         public string[] PodLabelKeys{ get; set; }
 
         /// <summary>
         /// tke pod标签值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodLabelValues")]
+        [Newtonsoft.Json.JsonProperty("PodLabelValues")]
         public string[] PodLabelValues{ get; set; }
 
         /// <summary>
         /// tke容器名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// tke采集器beat配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigContent")]
+        [Newtonsoft.Json.JsonProperty("ConfigContent")]
         public string ConfigContent{ get; set; }
 
         /// <summary>
         /// /
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
         /// <summary>
         /// TKE 日志采集路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputPath")]
+        [Newtonsoft.Json.JsonProperty("InputPath")]
         public string InputPath{ get; set; }
 
 

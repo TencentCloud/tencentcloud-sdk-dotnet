@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackingQuotaGroup : AbstractModel
+    public class PackingQuotaGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 可用区id
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// ISP id
         /// </summary>
-        [JsonProperty("ISPId")]
+        [Newtonsoft.Json.JsonProperty("ISPId")]
         public string ISPId{ get; set; }
 
         /// <summary>
         /// 一组相互关联的装箱配额
         /// </summary>
-        [JsonProperty("PackingQuotaInfos")]
+        [Newtonsoft.Json.JsonProperty("PackingQuotaInfos")]
         public PackingQuotaInfo[] PackingQuotaInfos{ get; set; }
 
 

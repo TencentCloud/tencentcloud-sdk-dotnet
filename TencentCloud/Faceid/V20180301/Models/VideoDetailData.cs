@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoDetailData : AbstractModel
+    public class VideoDetailData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本次活体一比一请求的唯一标记。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Seq")]
+        [Newtonsoft.Json.JsonProperty("Seq")]
         public string Seq{ get; set; }
 
         /// <summary>
         /// 活体视频的base64编码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public string Video{ get; set; }
 
 

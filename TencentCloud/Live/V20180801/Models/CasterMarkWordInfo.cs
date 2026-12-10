@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CasterMarkWordInfo : AbstractModel
+    public class CasterMarkWordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文字水印Index。
         /// </summary>
-        [JsonProperty("MarkWordIndex")]
+        [Newtonsoft.Json.JsonProperty("MarkWordIndex")]
         public long? MarkWordIndex{ get; set; }
 
         /// <summary>
         /// 文字水印内容。
         /// </summary>
-        [JsonProperty("MarkWordText")]
+        [Newtonsoft.Json.JsonProperty("MarkWordText")]
         public string MarkWordText{ get; set; }
 
         /// <summary>
         /// 文字水印的字号。
         /// 范围[16, 60]
         /// </summary>
-        [JsonProperty("MarkWordFontSize")]
+        [Newtonsoft.Json.JsonProperty("MarkWordFontSize")]
         public ulong? MarkWordFontSize{ get; set; }
 
         /// <summary>
         /// 文字水印的颜色，值为HEX颜色代码
         /// </summary>
-        [JsonProperty("MarkWordFontColor")]
+        [Newtonsoft.Json.JsonProperty("MarkWordFontColor")]
         public string MarkWordFontColor{ get; set; }
 
         /// <summary>
@@ -55,28 +53,28 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1. 宋体
         /// 2. 黑体
         /// </summary>
-        [JsonProperty("MarkWordFontType")]
+        [Newtonsoft.Json.JsonProperty("MarkWordFontType")]
         public ulong? MarkWordFontType{ get; set; }
 
         /// <summary>
         /// 文字水印的x坐标位置，单位百分比。
         /// 范围[0.0, 1.0]
         /// </summary>
-        [JsonProperty("MarkWordLocationX")]
+        [Newtonsoft.Json.JsonProperty("MarkWordLocationX")]
         public float? MarkWordLocationX{ get; set; }
 
         /// <summary>
         /// 文字水印的Y坐标位置，单位百分比。
         /// 范围[0.0, 1.0]
         /// </summary>
-        [JsonProperty("MarkWordLocationY")]
+        [Newtonsoft.Json.JsonProperty("MarkWordLocationY")]
         public float? MarkWordLocationY{ get; set; }
 
         /// <summary>
         /// 是否开启文字跑马灯功能。
         /// 默认为false。
         /// </summary>
-        [JsonProperty("MarkWordRollEnable")]
+        [Newtonsoft.Json.JsonProperty("MarkWordRollEnable")]
         public bool? MarkWordRollEnable{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 默认为5s。
         /// 范围[5, 600]。
         /// </summary>
-        [JsonProperty("MarkWordRollOnceTime")]
+        [Newtonsoft.Json.JsonProperty("MarkWordRollOnceTime")]
         public ulong? MarkWordRollOnceTime{ get; set; }
 
         /// <summary>
@@ -94,21 +92,21 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0 从左到右
         /// 1 从右到左
         /// </summary>
-        [JsonProperty("MarkWordRollDirection")]
+        [Newtonsoft.Json.JsonProperty("MarkWordRollDirection")]
         public long? MarkWordRollDirection{ get; set; }
 
         /// <summary>
         /// 跑马灯文字显示的起始x坐标，单位百分比。
         /// 范围[0.0, 1.0]
         /// </summary>
-        [JsonProperty("MarkWordRollStartLocationX")]
+        [Newtonsoft.Json.JsonProperty("MarkWordRollStartLocationX")]
         public float? MarkWordRollStartLocationX{ get; set; }
 
         /// <summary>
         /// 跑马灯文字显示的截止x坐标，单位百分比。
         /// 范围[0.0, 1.0]
         /// </summary>
-        [JsonProperty("MarkWordRollEndLocationX")]
+        [Newtonsoft.Json.JsonProperty("MarkWordRollEndLocationX")]
         public float? MarkWordRollEndLocationX{ get; set; }
 
 

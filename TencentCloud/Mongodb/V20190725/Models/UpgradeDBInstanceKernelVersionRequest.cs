@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeDBInstanceKernelVersionRequest : AbstractModel
+    public class UpgradeDBInstanceKernelVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID列表，格式如：cmgo-p8vnipr5。与云数据库控制台页面中显示的实例ID相同
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 是否维护时间内升级。0-否，1-是
         /// </summary>
-        [JsonProperty("InMaintenance")]
+        [Newtonsoft.Json.JsonProperty("InMaintenance")]
         public long? InMaintenance{ get; set; }
 
 

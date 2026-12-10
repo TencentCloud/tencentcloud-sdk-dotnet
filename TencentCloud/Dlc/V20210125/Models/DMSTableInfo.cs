@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DMSTableInfo : AbstractModel
+    public class DMSTableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DMS表信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public DMSTable Table{ get; set; }
 
         /// <summary>
         /// 基础对象信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Asset")]
+        [Newtonsoft.Json.JsonProperty("Asset")]
         public Asset Asset{ get; set; }
 
 

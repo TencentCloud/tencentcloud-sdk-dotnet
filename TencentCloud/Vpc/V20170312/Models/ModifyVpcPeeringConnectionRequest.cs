@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpcPeeringConnectionRequest : AbstractModel
+    public class ModifyVpcPeeringConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对等连接ID。
         /// </summary>
-        [JsonProperty("PeeringConnectionId")]
+        [Newtonsoft.Json.JsonProperty("PeeringConnectionId")]
         public string PeeringConnectionId{ get; set; }
 
         /// <summary>
         /// 对等连接名称。
         /// </summary>
-        [JsonProperty("PeeringConnectionName")]
+        [Newtonsoft.Json.JsonProperty("PeeringConnectionName")]
         public string PeeringConnectionName{ get; set; }
 
         /// <summary>
         /// 带宽上限，单位Mbps。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// 计费模式，日峰值POSTPAID_BY_DAY_MAX，月95 POSTPAID_BY_MONTH_95。
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommitTaskDataDto : AbstractModel
+    public class CommitTaskDataDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务审批ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskApproveId")]
+        [Newtonsoft.Json.JsonProperty("TaskApproveId")]
         public string TaskApproveId{ get; set; }
 
 

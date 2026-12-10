@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleInfomation : AbstractModel
+    public class ScaleInfomation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每天开始的时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public ulong? Time{ get; set; }
 
         /// <summary>
         /// 房间人数，用户重复进入同一个房间为1次
         /// </summary>
-        [JsonProperty("UserNumber")]
+        [Newtonsoft.Json.JsonProperty("UserNumber")]
         public ulong? UserNumber{ get; set; }
 
         /// <summary>
         /// 房间人次，用户每次进入房间为一次
         /// </summary>
-        [JsonProperty("UserCount")]
+        [Newtonsoft.Json.JsonProperty("UserCount")]
         public ulong? UserCount{ get; set; }
 
         /// <summary>
         /// sdkappid下一天内的房间数
         /// </summary>
-        [JsonProperty("RoomNumbers")]
+        [Newtonsoft.Json.JsonProperty("RoomNumbers")]
         public ulong? RoomNumbers{ get; set; }
 
 

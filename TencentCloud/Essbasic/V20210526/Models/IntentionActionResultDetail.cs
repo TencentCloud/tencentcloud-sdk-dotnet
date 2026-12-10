@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntentionActionResultDetail : AbstractModel
+    public class IntentionActionResultDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频base64编码（其中包含全程提示文本和点头音频，mp4格式）
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public string Video{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TDEMSSEDimensionRow : AbstractModel
+    public class TDEMSSEDimensionRow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>维度取值。空值保留为空字符串。</p>
         /// </summary>
-        [JsonProperty("DimensionValue")]
+        [Newtonsoft.Json.JsonProperty("DimensionValue")]
         public string DimensionValue{ get; set; }
 
         /// <summary>
         /// <p>该取值的对话次数。</p>
         /// </summary>
-        [JsonProperty("ConversationCount")]
+        [Newtonsoft.Json.JsonProperty("ConversationCount")]
         public long? ConversationCount{ get; set; }
 
         /// <summary>
         /// <p>该取值上当前指标的值。没有可计算样本时为 null。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
 

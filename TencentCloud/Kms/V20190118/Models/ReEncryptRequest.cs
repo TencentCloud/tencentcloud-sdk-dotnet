@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReEncryptRequest : AbstractModel
+    public class ReEncryptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要重新加密的密文
         /// </summary>
-        [JsonProperty("CiphertextBlob")]
+        [Newtonsoft.Json.JsonProperty("CiphertextBlob")]
         public string CiphertextBlob{ get; set; }
 
         /// <summary>
         /// 重新加密使用的CMK，如果为空，则使用密文原有的CMK重新加密（若密钥没有轮换则密文不会刷新）
         /// </summary>
-        [JsonProperty("DestinationKeyId")]
+        [Newtonsoft.Json.JsonProperty("DestinationKeyId")]
         public string DestinationKeyId{ get; set; }
 
         /// <summary>
         /// CiphertextBlob 密文加密时使用的key/value对的json字符串。如果加密时未使用，则为空
         /// </summary>
-        [JsonProperty("SourceEncryptionContext")]
+        [Newtonsoft.Json.JsonProperty("SourceEncryptionContext")]
         public string SourceEncryptionContext{ get; set; }
 
         /// <summary>
         /// 重新加密使用的key/value对的json字符串，如果使用该字段，则返回的新密文在解密时需要填入相同的字符串
         /// </summary>
-        [JsonProperty("DestinationEncryptionContext")]
+        [Newtonsoft.Json.JsonProperty("DestinationEncryptionContext")]
         public string DestinationEncryptionContext{ get; set; }
 
 

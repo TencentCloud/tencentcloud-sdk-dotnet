@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Yunsou.V20191115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchResult : AbstractModel
+    public class SearchResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检索耗时，单位ms
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public ulong? CostTime{ get; set; }
 
         /// <summary>
         /// 搜索最多可以展示的结果数，多页
         /// </summary>
-        [JsonProperty("DisplayNum")]
+        [Newtonsoft.Json.JsonProperty("DisplayNum")]
         public ulong? DisplayNum{ get; set; }
 
         /// <summary>
         /// 和检索请求中的echo相对应
         /// </summary>
-        [JsonProperty("Echo")]
+        [Newtonsoft.Json.JsonProperty("Echo")]
         public string Echo{ get; set; }
 
         /// <summary>
         /// 检索结果的估算篇数，由索引平台估算
         /// </summary>
-        [JsonProperty("EResultNum")]
+        [Newtonsoft.Json.JsonProperty("EResultNum")]
         public ulong? EResultNum{ get; set; }
 
         /// <summary>
         /// 检索返回的当前页码结果数
         /// </summary>
-        [JsonProperty("ResultNum")]
+        [Newtonsoft.Json.JsonProperty("ResultNum")]
         public ulong? ResultNum{ get; set; }
 
         /// <summary>
         /// 检索结果列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultList")]
+        [Newtonsoft.Json.JsonProperty("ResultList")]
         public SearchResultItem[] ResultList{ get; set; }
 
         /// <summary>
         /// 检索的分词结果，array类型，可包含多个
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SegList")]
+        [Newtonsoft.Json.JsonProperty("SegList")]
         public SearchResultSeg[] SegList{ get; set; }
 
 

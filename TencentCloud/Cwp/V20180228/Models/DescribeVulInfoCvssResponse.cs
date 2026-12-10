@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulInfoCvssResponse : AbstractModel
+    public class DescribeVulInfoCvssResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞id
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// 危害等级：1-低危；2-中危；3-高危；4-严重
         /// </summary>
-        [JsonProperty("VulLevel")]
+        [Newtonsoft.Json.JsonProperty("VulLevel")]
         public ulong? VulLevel{ get; set; }
 
         /// <summary>
         /// 漏洞分类 1: web-cms漏洞 2:应用漏洞  4: Linux软件漏洞 5: Windows系统漏洞
         /// </summary>
-        [JsonProperty("VulType")]
+        [Newtonsoft.Json.JsonProperty("VulType")]
         public ulong? VulType{ get; set; }
 
         /// <summary>
         /// 漏洞描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 修复方案
         /// </summary>
-        [JsonProperty("RepairPlan")]
+        [Newtonsoft.Json.JsonProperty("RepairPlan")]
         public string RepairPlan{ get; set; }
 
         /// <summary>
         /// 漏洞CVEID
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// 参考链接
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
         /// <summary>
         /// CVSS信息
         /// </summary>
-        [JsonProperty("CVSS")]
+        [Newtonsoft.Json.JsonProperty("CVSS")]
         public string CVSS{ get; set; }
 
         /// <summary>
         /// 发布时间
         /// </summary>
-        [JsonProperty("PublicDate")]
+        [Newtonsoft.Json.JsonProperty("PublicDate")]
         public string PublicDate{ get; set; }
 
         /// <summary>
         /// Cvss分数
         /// </summary>
-        [JsonProperty("CvssScore")]
+        [Newtonsoft.Json.JsonProperty("CvssScore")]
         public ulong? CvssScore{ get; set; }
 
         /// <summary>
         /// cvss详情
         /// </summary>
-        [JsonProperty("CveInfo")]
+        [Newtonsoft.Json.JsonProperty("CveInfo")]
         public string CveInfo{ get; set; }
 
         /// <summary>
         /// cvss 分数 浮点型
         /// </summary>
-        [JsonProperty("CvssScoreFloat")]
+        [Newtonsoft.Json.JsonProperty("CvssScoreFloat")]
         public float? CvssScoreFloat{ get; set; }
 
         /// <summary>
         /// 漏洞标签 多个逗号分割
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string Labels{ get; set; }
 
         /// <summary>
         /// 已防御的攻击次数
         /// </summary>
-        [JsonProperty("DefenseAttackCount")]
+        [Newtonsoft.Json.JsonProperty("DefenseAttackCount")]
         public ulong? DefenseAttackCount{ get; set; }
 
         /// <summary>
         /// 全网修复成功次数, 不支持自动修复的漏洞默认返回0
         /// </summary>
-        [JsonProperty("SuccessFixCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessFixCount")]
         public ulong? SuccessFixCount{ get; set; }
 
         /// <summary>
         /// 修复是否支持：0-windows/linux均不支持修复 ;1-windows/linux 均支持修复 ;2-仅linux支持修复;3-仅windows支持修复
         /// </summary>
-        [JsonProperty("FixSwitch")]
+        [Newtonsoft.Json.JsonProperty("FixSwitch")]
         public long? FixSwitch{ get; set; }
 
         /// <summary>
         /// 是否支持防御： 0-不支持 1-支持
         /// </summary>
-        [JsonProperty("SupportDefence")]
+        [Newtonsoft.Json.JsonProperty("SupportDefence")]
         public long? SupportDefence{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoadBalancerOverviewResponse : AbstractModel
+    public class DescribeLoadBalancerOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 运行中的负载均衡数目
         /// </summary>
-        [JsonProperty("RunningCount")]
+        [Newtonsoft.Json.JsonProperty("RunningCount")]
         public long? RunningCount{ get; set; }
 
         /// <summary>
         /// 隔离中的负载均衡数目
         /// </summary>
-        [JsonProperty("IsolationCount")]
+        [Newtonsoft.Json.JsonProperty("IsolationCount")]
         public long? IsolationCount{ get; set; }
 
         /// <summary>
         /// 即将到期的负载均衡数目
         /// </summary>
-        [JsonProperty("WillExpireCount")]
+        [Newtonsoft.Json.JsonProperty("WillExpireCount")]
         public long? WillExpireCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

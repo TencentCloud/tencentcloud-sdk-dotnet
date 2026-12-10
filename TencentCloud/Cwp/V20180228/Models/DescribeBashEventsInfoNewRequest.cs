@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBashEventsInfoNewRequest : AbstractModel
+    public class DescribeBashEventsInfoNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

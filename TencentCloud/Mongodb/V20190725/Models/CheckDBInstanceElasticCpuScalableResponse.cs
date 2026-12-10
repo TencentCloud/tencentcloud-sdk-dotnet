@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckDBInstanceElasticCpuScalableResponse : AbstractModel
+    public class CheckDBInstanceElasticCpuScalableResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否可以进行弹性CPU扩容</p>
         /// </summary>
-        [JsonProperty("Scalable")]
+        [Newtonsoft.Json.JsonProperty("Scalable")]
         public bool? Scalable{ get; set; }
 
         /// <summary>
         /// <p>当前是否处于扩容状态</p>
         /// </summary>
-        [JsonProperty("IsScaled")]
+        [Newtonsoft.Json.JsonProperty("IsScaled")]
         public bool? IsScaled{ get; set; }
 
         /// <summary>
         /// <p>实例是否被锁定（有流程在执行）</p>
         /// </summary>
-        [JsonProperty("IsLocked")]
+        [Newtonsoft.Json.JsonProperty("IsLocked")]
         public bool? IsLocked{ get; set; }
 
         /// <summary>
         /// <p>不可扩容的原因</p>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// <p>最大可扩容的CPU核数，MIN(最小分片CPU核数, 24)</p>
         /// </summary>
-        [JsonProperty("MaxExtraCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxExtraCpu")]
         public long? MaxExtraCpu{ get; set; }
 
         /// <summary>
         /// <p>当前扩容的CPU核数（如果处于扩容状态）</p>
         /// </summary>
-        [JsonProperty("ExtraCpu")]
+        [Newtonsoft.Json.JsonProperty("ExtraCpu")]
         public long? ExtraCpu{ get; set; }
 
         /// <summary>
         /// <p>扩容触发类型: 1-手动, 2-周期, 3-一次性时间段, 4-监控</p>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public long? TriggerType{ get; set; }
 
         /// <summary>
         /// <p>扩容时间</p>
         /// </summary>
-        [JsonProperty("ScaleUpTime")]
+        [Newtonsoft.Json.JsonProperty("ScaleUpTime")]
         public string ScaleUpTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

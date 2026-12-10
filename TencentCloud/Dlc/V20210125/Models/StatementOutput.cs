@@ -17,56 +17,54 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatementOutput : AbstractModel
+    public class StatementOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行总数
         /// </summary>
-        [JsonProperty("ExecutionCount")]
+        [Newtonsoft.Json.JsonProperty("ExecutionCount")]
         public long? ExecutionCount{ get; set; }
 
         /// <summary>
         /// Statement数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public KVPair[] Data{ get; set; }
 
         /// <summary>
         /// Statement状态:ok,error
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 错误名称
         /// </summary>
-        [JsonProperty("ErrorName")]
+        [Newtonsoft.Json.JsonProperty("ErrorName")]
         public string ErrorName{ get; set; }
 
         /// <summary>
         /// 错误类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorValue")]
+        [Newtonsoft.Json.JsonProperty("ErrorValue")]
         public string ErrorValue{ get; set; }
 
         /// <summary>
         /// 错误堆栈信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string[] ErrorMessage{ get; set; }
 
         /// <summary>
         /// SQL类型任务结果返回
         /// </summary>
-        [JsonProperty("SQLResult")]
+        [Newtonsoft.Json.JsonProperty("SQLResult")]
         public string SQLResult{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamMonitorInfo : AbstractModel
+    public class LiveStreamMonitorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监播任务ID。
         /// </summary>
-        [JsonProperty("MonitorId")]
+        [Newtonsoft.Json.JsonProperty("MonitorId")]
         public string MonitorId{ get; set; }
 
         /// <summary>
         /// 监播任务名称。128字节以内。
         /// </summary>
-        [JsonProperty("MonitorName")]
+        [Newtonsoft.Json.JsonProperty("MonitorName")]
         public string MonitorName{ get; set; }
 
         /// <summary>
         /// 监播任务输出信息。
         /// </summary>
-        [JsonProperty("OutputInfo")]
+        [Newtonsoft.Json.JsonProperty("OutputInfo")]
         public LiveStreamMonitorOutputInfo OutputInfo{ get; set; }
 
         /// <summary>
         /// 待监播的输入流信息。
         /// </summary>
-        [JsonProperty("InputList")]
+        [Newtonsoft.Json.JsonProperty("InputList")]
         public LiveStreamMonitorInputInfo[] InputList{ get; set; }
 
         /// <summary>
@@ -53,111 +51,111 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0： 代表空闲
         /// 1： 代表监播中。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 上一次的启动时间，unix时间戳。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 上一次的停止时间，unix时间戳。
         /// </summary>
-        [JsonProperty("StopTime")]
+        [Newtonsoft.Json.JsonProperty("StopTime")]
         public ulong? StopTime{ get; set; }
 
         /// <summary>
         /// 监播任务创建时间，unix时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 监播任务更新时间，unix时间戳
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// 监播事件通知策略。
         /// </summary>
-        [JsonProperty("NotifyPolicy")]
+        [Newtonsoft.Json.JsonProperty("NotifyPolicy")]
         public LiveStreamMonitorNotifyPolicy NotifyPolicy{ get; set; }
 
         /// <summary>
         /// 输出音频的输入Index列表。
         /// </summary>
-        [JsonProperty("AudibleInputIndexList")]
+        [Newtonsoft.Json.JsonProperty("AudibleInputIndexList")]
         public ulong?[] AudibleInputIndexList{ get; set; }
 
         /// <summary>
         /// 开启智能语音识别的输入Index列表
         /// </summary>
-        [JsonProperty("AiAsrInputIndexList")]
+        [Newtonsoft.Json.JsonProperty("AiAsrInputIndexList")]
         public ulong?[] AiAsrInputIndexList{ get; set; }
 
         /// <summary>
         /// 是否开启断流检测
         /// </summary>
-        [JsonProperty("CheckStreamBroken")]
+        [Newtonsoft.Json.JsonProperty("CheckStreamBroken")]
         public ulong? CheckStreamBroken{ get; set; }
 
         /// <summary>
         /// 是否开启低帧率检测
         /// </summary>
-        [JsonProperty("CheckStreamLowFrameRate")]
+        [Newtonsoft.Json.JsonProperty("CheckStreamLowFrameRate")]
         public ulong? CheckStreamLowFrameRate{ get; set; }
 
         /// <summary>
         /// 智能语音识别语种：
         /// 0 关闭 1 中文 2 英文 3日文 4 韩文
         /// </summary>
-        [JsonProperty("AsrLanguage")]
+        [Newtonsoft.Json.JsonProperty("AsrLanguage")]
         public ulong? AsrLanguage{ get; set; }
 
         /// <summary>
         /// 智能文字识别语种：
         /// 0 关闭 1 中、英文
         /// </summary>
-        [JsonProperty("OcrLanguage")]
+        [Newtonsoft.Json.JsonProperty("OcrLanguage")]
         public ulong? OcrLanguage{ get; set; }
 
         /// <summary>
         /// 开启智能文字识别的输入Index列表
         /// </summary>
-        [JsonProperty("AiOcrInputIndexList")]
+        [Newtonsoft.Json.JsonProperty("AiOcrInputIndexList")]
         public ulong?[] AiOcrInputIndexList{ get; set; }
 
         /// <summary>
         /// 是否存储监播事件到监播报告，以及是否允许查询监播报告
         /// </summary>
-        [JsonProperty("AllowMonitorReport")]
+        [Newtonsoft.Json.JsonProperty("AllowMonitorReport")]
         public ulong? AllowMonitorReport{ get; set; }
 
         /// <summary>
         /// 是否开启格式诊断
         /// </summary>
-        [JsonProperty("AiFormatDiagnose")]
+        [Newtonsoft.Json.JsonProperty("AiFormatDiagnose")]
         public ulong? AiFormatDiagnose{ get; set; }
 
         /// <summary>
         /// 是否开启内容质检。
         /// </summary>
-        [JsonProperty("AiQualityControl")]
+        [Newtonsoft.Json.JsonProperty("AiQualityControl")]
         public ulong? AiQualityControl{ get; set; }
 
         /// <summary>
         /// 导播台监播对应的导播台场次id
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public string CasterId{ get; set; }
 
         /// <summary>
         /// 拉流转推监播对应的拉流转推任务id
         /// </summary>
-        [JsonProperty("PullPushTaskId")]
+        [Newtonsoft.Json.JsonProperty("PullPushTaskId")]
         public string PullPushTaskId{ get; set; }
 
 

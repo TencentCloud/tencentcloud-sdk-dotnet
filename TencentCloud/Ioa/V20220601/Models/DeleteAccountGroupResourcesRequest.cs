@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAccountGroupResourcesRequest : AbstractModel
+    public class DeleteAccountGroupResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源集
         /// </summary>
-        [JsonProperty("ResourceList")]
+        [Newtonsoft.Json.JsonProperty("ResourceList")]
         public DeleteResourceData[] ResourceList{ get; set; }
 
         /// <summary>
         /// 账户组Id(只支持32位)
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public ulong? AccountGroupId{ get; set; }
 
 

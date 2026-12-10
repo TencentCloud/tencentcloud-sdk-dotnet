@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateConsoleUsersRequest : AbstractModel
+    public class UpdateConsoleUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户 UIN 列表，单次最多100个</p>
         /// </summary>
-        [JsonProperty("UserUins")]
+        [Newtonsoft.Json.JsonProperty("UserUins")]
         public string[] UserUins{ get; set; }
 
         /// <summary>
         /// <p>角色 ID 列表</p><p>枚举值：</p><ul><li>2001： 控制台管理员</li><li>2002： 控制台成员</li></ul><p>可通过 ListConsoleRoles 接口获取</p>
         /// </summary>
-        [JsonProperty("RoleIds")]
+        [Newtonsoft.Json.JsonProperty("RoleIds")]
         public string[] RoleIds{ get; set; }
 
 

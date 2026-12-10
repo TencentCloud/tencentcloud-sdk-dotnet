@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowForwardResult : AbstractModel
+    public class FlowForwardResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同流程ID为32位字符串。您可以登录腾讯电子签控制台，在 "合同" -> "合同中心" 中查看某个合同的FlowId（在页面中展示为合同ID）。[点击查看FlowId在控制台中的位置](https://qcloudimg.tencent-cloud.cn/raw/0a83015166cfe1cb043d14f9ec4bd75e.png)。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 如果失败，返回的错误细节。
         /// </summary>
-        [JsonProperty("ErrorDetail")]
+        [Newtonsoft.Json.JsonProperty("ErrorDetail")]
         public string ErrorDetail{ get; set; }
 
 

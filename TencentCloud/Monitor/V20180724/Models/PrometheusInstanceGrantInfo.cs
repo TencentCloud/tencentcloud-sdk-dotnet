@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusInstanceGrantInfo : AbstractModel
+    public class PrometheusInstanceGrantInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否有计费操作权限(1=有，2=无)
         /// </summary>
-        [JsonProperty("HasChargeOperation")]
+        [Newtonsoft.Json.JsonProperty("HasChargeOperation")]
         public long? HasChargeOperation{ get; set; }
 
         /// <summary>
         /// 是否显示VPC信息的权限(1=有，2=无)
         /// </summary>
-        [JsonProperty("HasVpcDisplay")]
+        [Newtonsoft.Json.JsonProperty("HasVpcDisplay")]
         public long? HasVpcDisplay{ get; set; }
 
         /// <summary>
         /// 是否可修改Grafana的状态(1=有，2=无)
         /// </summary>
-        [JsonProperty("HasGrafanaStatusChange")]
+        [Newtonsoft.Json.JsonProperty("HasGrafanaStatusChange")]
         public long? HasGrafanaStatusChange{ get; set; }
 
         /// <summary>
         /// 是否有管理agent的权限(1=有，2=无)
         /// </summary>
-        [JsonProperty("HasAgentManage")]
+        [Newtonsoft.Json.JsonProperty("HasAgentManage")]
         public long? HasAgentManage{ get; set; }
 
         /// <summary>
         /// 是否有管理TKE集成的权限(1=有，2=无)
         /// </summary>
-        [JsonProperty("HasTkeManage")]
+        [Newtonsoft.Json.JsonProperty("HasTkeManage")]
         public long? HasTkeManage{ get; set; }
 
         /// <summary>
         /// 是否显示API等信息(1=有, 2=无)
         /// </summary>
-        [JsonProperty("HasApiOperation")]
+        [Newtonsoft.Json.JsonProperty("HasApiOperation")]
         public long? HasApiOperation{ get; set; }
 
 

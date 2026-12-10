@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LimitWindow : AbstractModel
+    public class LimitWindow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每秒允许通过的最大请求数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Second")]
+        [Newtonsoft.Json.JsonProperty("Second")]
         public long? Second{ get; set; }
 
         /// <summary>
         /// 每分钟允许通过的最大请求数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Minute")]
+        [Newtonsoft.Json.JsonProperty("Minute")]
         public long? Minute{ get; set; }
 
         /// <summary>
         /// 每小时允许通过的最大请求数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Hour")]
+        [Newtonsoft.Json.JsonProperty("Hour")]
         public long? Hour{ get; set; }
 
         /// <summary>
         /// 是否共享配额，只有当对象为URL时有效，false表示URL独享配额，true表示所有URL共享配额
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QuotaShare")]
+        [Newtonsoft.Json.JsonProperty("QuotaShare")]
         public bool? QuotaShare{ get; set; }
 
 

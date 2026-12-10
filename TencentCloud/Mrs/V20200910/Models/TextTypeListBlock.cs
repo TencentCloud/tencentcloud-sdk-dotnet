@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextTypeListBlock : AbstractModel
+    public class TextTypeListBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本类型列表
         /// </summary>
-        [JsonProperty("TextTypeList")]
+        [Newtonsoft.Json.JsonProperty("TextTypeList")]
         public TextType[] TextTypeList{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

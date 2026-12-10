@@ -17,115 +17,113 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaffStatusMetrics : AbstractModel
+    public class StaffStatusMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 座席邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 座席状态 free 示闲 | busy 忙碌 | rest 小休 | notReady 示忙 | afterCallWork 话后调整 | offline 离线
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 座席状态补充信息
         /// </summary>
-        [JsonProperty("StatusExtra")]
+        [Newtonsoft.Json.JsonProperty("StatusExtra")]
         public StaffStatusExtra StatusExtra{ get; set; }
 
         /// <summary>
         /// 当天在线总时长
         /// </summary>
-        [JsonProperty("OnlineDuration")]
+        [Newtonsoft.Json.JsonProperty("OnlineDuration")]
         public long? OnlineDuration{ get; set; }
 
         /// <summary>
         /// 当天示闲总时长
         /// </summary>
-        [JsonProperty("FreeDuration")]
+        [Newtonsoft.Json.JsonProperty("FreeDuration")]
         public long? FreeDuration{ get; set; }
 
         /// <summary>
         /// 当天忙碌总时长
         /// </summary>
-        [JsonProperty("BusyDuration")]
+        [Newtonsoft.Json.JsonProperty("BusyDuration")]
         public long? BusyDuration{ get; set; }
 
         /// <summary>
         /// 当天示忙总时长
         /// </summary>
-        [JsonProperty("NotReadyDuration")]
+        [Newtonsoft.Json.JsonProperty("NotReadyDuration")]
         public long? NotReadyDuration{ get; set; }
 
         /// <summary>
         /// 当天小休总时长
         /// </summary>
-        [JsonProperty("RestDuration")]
+        [Newtonsoft.Json.JsonProperty("RestDuration")]
         public long? RestDuration{ get; set; }
 
         /// <summary>
         /// 当天话后调整总时长
         /// </summary>
-        [JsonProperty("AfterCallWorkDuration")]
+        [Newtonsoft.Json.JsonProperty("AfterCallWorkDuration")]
         public long? AfterCallWorkDuration{ get; set; }
 
         /// <summary>
         /// 小休原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 是否预约小休
         /// </summary>
-        [JsonProperty("ReserveRest")]
+        [Newtonsoft.Json.JsonProperty("ReserveRest")]
         public bool? ReserveRest{ get; set; }
 
         /// <summary>
         /// 是否预约示忙
         /// </summary>
-        [JsonProperty("ReserveNotReady")]
+        [Newtonsoft.Json.JsonProperty("ReserveNotReady")]
         public bool? ReserveNotReady{ get; set; }
 
         /// <summary>
         /// 手机接听模式： 0 - 关闭 | 1 - 仅离线 | 2- 始终
         /// </summary>
-        [JsonProperty("UseMobileAccept")]
+        [Newtonsoft.Json.JsonProperty("UseMobileAccept")]
         public long? UseMobileAccept{ get; set; }
 
         /// <summary>
         /// 手机外呼开关
         /// </summary>
-        [JsonProperty("UseMobileCallOut")]
+        [Newtonsoft.Json.JsonProperty("UseMobileCallOut")]
         public bool? UseMobileCallOut{ get; set; }
 
         /// <summary>
         /// 最近一次上线时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastOnlineTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastOnlineTimestamp")]
         public long? LastOnlineTimestamp{ get; set; }
 
         /// <summary>
         /// 最近一次状态时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastStatusTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastStatusTimestamp")]
         public long? LastStatusTimestamp{ get; set; }
 
         /// <summary>
         /// 客服登录的端信息
         /// </summary>
-        [JsonProperty("ClientInfo")]
+        [Newtonsoft.Json.JsonProperty("ClientInfo")]
         public ClientInfo[] ClientInfo{ get; set; }
 
 

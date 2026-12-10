@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbuseReport : AbstractModel
+    public class AbuseReport : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>发送时间</p>
         /// </summary>
-        [JsonProperty("DeliverTime")]
+        [Newtonsoft.Json.JsonProperty("DeliverTime")]
         public string DeliverTime{ get; set; }
 
         /// <summary>
         /// <p>发信地址</p>
         /// </summary>
-        [JsonProperty("OriginalMailFrom")]
+        [Newtonsoft.Json.JsonProperty("OriginalMailFrom")]
         public string OriginalMailFrom{ get; set; }
 
         /// <summary>
         /// <p>收信地址</p>
         /// </summary>
-        [JsonProperty("OriginalRcptTo")]
+        [Newtonsoft.Json.JsonProperty("OriginalRcptTo")]
         public string OriginalRcptTo{ get; set; }
 
         /// <summary>
         /// <p>发信域名</p>
         /// </summary>
-        [JsonProperty("FromDomain")]
+        [Newtonsoft.Json.JsonProperty("FromDomain")]
         public string FromDomain{ get; set; }
 
         /// <summary>
         /// <p>投诉时间</p>
         /// </summary>
-        [JsonProperty("ComplainTime")]
+        [Newtonsoft.Json.JsonProperty("ComplainTime")]
         public string ComplainTime{ get; set; }
 
         /// <summary>
         /// <p>收信域名</p>
         /// </summary>
-        [JsonProperty("Mta")]
+        [Newtonsoft.Json.JsonProperty("Mta")]
         public string Mta{ get; set; }
 
         /// <summary>
         /// <p>来源ip</p>
         /// </summary>
-        [JsonProperty("SourceIp")]
+        [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
         /// <p>数据时间</p>
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// <p>模板ID</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>bulkId</p>
         /// </summary>
-        [JsonProperty("BulkId")]
+        [Newtonsoft.Json.JsonProperty("BulkId")]
         public string BulkId{ get; set; }
 
         /// <summary>
         /// <p>邮件Message-Id</p>
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public string MessageId{ get; set; }
 
         /// <summary>
         /// <p>投诉时间</p>
         /// </summary>
-        [JsonProperty("AbuseTime")]
+        [Newtonsoft.Json.JsonProperty("AbuseTime")]
         public string AbuseTime{ get; set; }
 
         /// <summary>
         /// <p>邮件主题</p>
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
 

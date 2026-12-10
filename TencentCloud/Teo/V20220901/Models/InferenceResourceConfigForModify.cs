@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceResourceConfigForModify : AbstractModel
+    public class InferenceResourceConfigForModify : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>扩容缩容的方式。取值有：<li>Auto：根据请求量自动调整实例数量；</li><li>Manual：人工设置固定的实例数量。</li></p>
         /// </summary>
-        [JsonProperty("ScalingMode")]
+        [Newtonsoft.Json.JsonProperty("ScalingMode")]
         public string ScalingMode{ get; set; }
 
         /// <summary>
         /// <p>推理服务自动伸缩配置。当 ScalingMode 为 Auto 时必填。</p>
         /// </summary>
-        [JsonProperty("AutoScalingConfig")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingConfig")]
         public InferenceAutoScalingConfig AutoScalingConfig{ get; set; }
 
         /// <summary>
         /// <p>推理服务人工设置实例配置。当 ScalingMode 为 Manual 时必填。</p>
         /// </summary>
-        [JsonProperty("ManualInstanceConfig")]
+        [Newtonsoft.Json.JsonProperty("ManualInstanceConfig")]
         public InferenceManualInstanceConfig ManualInstanceConfig{ get; set; }
 
         /// <summary>
         /// <p>单实例的并发数。默认值为 1。</p>
         /// </summary>
-        [JsonProperty("Concurrency")]
+        [Newtonsoft.Json.JsonProperty("Concurrency")]
         public long? Concurrency{ get; set; }
 
         /// <summary>
         /// <p>推理服务的硬件资源配置。</p>
         /// </summary>
-        [JsonProperty("HardwareConfig")]
+        [Newtonsoft.Json.JsonProperty("HardwareConfig")]
         public InferenceHardwareConfigForModify HardwareConfig{ get; set; }
 
 

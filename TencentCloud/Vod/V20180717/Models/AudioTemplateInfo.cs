@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioTemplateInfo : AbstractModel
+    public class AudioTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -45,14 +43,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 当外层参数 Container 为 wav 时，可选值为：
         /// <li>pcm16。</li>
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// 音频流的码率，取值范围：0 和 [26, 256]，单位：kbps。
         /// 当取值为 0，表示由云点播自动设置码率。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public ulong? Bitrate{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>48000</li>
         /// 单位：Hz。
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public ulong? SampleRate{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 当媒体的封装格式是音频格式时（flac，ogg，mp3，m4a）时，声道数不允许设为立体声。
         /// 默认值：2。
         /// </summary>
-        [JsonProperty("AudioChannel")]
+        [Newtonsoft.Json.JsonProperty("AudioChannel")]
         public long? AudioChannel{ get; set; }
 
 

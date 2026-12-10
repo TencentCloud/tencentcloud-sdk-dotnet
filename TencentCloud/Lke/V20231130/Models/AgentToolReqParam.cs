@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentToolReqParam : AbstractModel
+    public class AgentToolReqParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 参数描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 参数类型，0:string, 1:int, 2:float，3:bool 4:object 5:array_string, 6:array_int, 7:array_float, 8:array_bool, 9:array_object
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 参数是否必填
         /// </summary>
-        [JsonProperty("IsRequired")]
+        [Newtonsoft.Json.JsonProperty("IsRequired")]
         public bool? IsRequired{ get; set; }
 
         /// <summary>
         /// 参数默认值
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// 子参数,ParamType 是OBJECT 或 ARRAY<>类型有用
         /// </summary>
-        [JsonProperty("SubParams")]
+        [Newtonsoft.Json.JsonProperty("SubParams")]
         public AgentToolReqParam[] SubParams{ get; set; }
 
         /// <summary>
         /// 是否隐藏不可见
         /// </summary>
-        [JsonProperty("GlobalHidden")]
+        [Newtonsoft.Json.JsonProperty("GlobalHidden")]
         public bool? GlobalHidden{ get; set; }
 
         /// <summary>
         /// agent模式下模型是否可见
         /// </summary>
-        [JsonProperty("AgentHidden")]
+        [Newtonsoft.Json.JsonProperty("AgentHidden")]
         public bool? AgentHidden{ get; set; }
 
         /// <summary>
         /// 其中任意
         /// </summary>
-        [JsonProperty("AnyOf")]
+        [Newtonsoft.Json.JsonProperty("AnyOf")]
         public AgentToolReqParam[] AnyOf{ get; set; }
 
         /// <summary>
         /// 其中一个
         /// </summary>
-        [JsonProperty("OneOf")]
+        [Newtonsoft.Json.JsonProperty("OneOf")]
         public AgentToolReqParam[] OneOf{ get; set; }
 
         /// <summary>
         /// 输入
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public AgentInput Input{ get; set; }
 
 

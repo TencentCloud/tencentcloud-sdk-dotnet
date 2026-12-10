@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PriceResource : AbstractModel
+    public class PriceResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要的规格
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// 硬盘类型
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public ulong? StorageType{ get; set; }
 
         /// <summary>
         /// 硬盘类型
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 系统盘大小
         /// </summary>
-        [JsonProperty("RootSize")]
+        [Newtonsoft.Json.JsonProperty("RootSize")]
         public long? RootSize{ get; set; }
 
         /// <summary>
         /// 内存大小
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public long? MemSize{ get; set; }
 
         /// <summary>
         /// 核心数量
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// 硬盘大小
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 云盘列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MultiDisks")]
+        [Newtonsoft.Json.JsonProperty("MultiDisks")]
         public MultiDisk[] MultiDisks{ get; set; }
 
         /// <summary>
         /// 磁盘数量
         /// </summary>
-        [JsonProperty("DiskCnt")]
+        [Newtonsoft.Json.JsonProperty("DiskCnt")]
         public long? DiskCnt{ get; set; }
 
         /// <summary>
         /// 规格
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 磁盘数量
         /// </summary>
-        [JsonProperty("DiskNum")]
+        [Newtonsoft.Json.JsonProperty("DiskNum")]
         public long? DiskNum{ get; set; }
 
         /// <summary>
         /// 本地盘的数量
         /// </summary>
-        [JsonProperty("LocalDiskNum")]
+        [Newtonsoft.Json.JsonProperty("LocalDiskNum")]
         public long? LocalDiskNum{ get; set; }
 
         /// <summary>
         /// GPU信息
         /// </summary>
-        [JsonProperty("GpuDesc")]
+        [Newtonsoft.Json.JsonProperty("GpuDesc")]
         public string GpuDesc{ get; set; }
 
 

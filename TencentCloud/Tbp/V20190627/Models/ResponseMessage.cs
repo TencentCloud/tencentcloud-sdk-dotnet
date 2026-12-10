@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tbp.V20190627.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResponseMessage : AbstractModel
+    public class ResponseMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息组列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupList")]
+        [Newtonsoft.Json.JsonProperty("GroupList")]
         public Group[] GroupList{ get; set; }
 
 

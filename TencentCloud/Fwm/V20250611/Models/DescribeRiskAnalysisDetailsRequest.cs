@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRiskAnalysisDetailsRequest : AbstractModel
+    public class DescribeRiskAnalysisDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 查询类型，analyze实时数据分析，task定时分析结果
         /// </summary>
-        [JsonProperty("SearchType")]
+        [Newtonsoft.Json.JsonProperty("SearchType")]
         public string SearchType{ get; set; }
 
         /// <summary>
         /// 成员Id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
 

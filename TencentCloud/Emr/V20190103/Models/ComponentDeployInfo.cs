@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComponentDeployInfo : AbstractModel
+    public class ComponentDeployInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色名称
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
         /// 待安装的节点uuid列表
         /// </summary>
-        [JsonProperty("DeployHostUuidList")]
+        [Newtonsoft.Json.JsonProperty("DeployHostUuidList")]
         public string[] DeployHostUuidList{ get; set; }
 
 

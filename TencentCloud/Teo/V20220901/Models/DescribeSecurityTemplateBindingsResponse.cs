@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityTemplateBindingsResponse : AbstractModel
+    public class DescribeSecurityTemplateBindingsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,13 +31,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 
         /// 绑定关系中，同一域名可能在 `EntityStatus` 列表中重复出现，并标记为不同 `Status` 。例如，正在被绑定到其他策略模板的域名，会同时标记为 `online` 和 `pending` 。
         /// </summary>
-        [JsonProperty("SecurityTemplate")]
+        [Newtonsoft.Json.JsonProperty("SecurityTemplate")]
         public SecurityTemplateBinding[] SecurityTemplate{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

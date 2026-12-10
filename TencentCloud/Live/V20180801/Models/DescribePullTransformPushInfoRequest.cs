@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePullTransformPushInfoRequest : AbstractModel
+    public class DescribePullTransformPushInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1）YYYY-MM-DDThh:mm:ssZ：UTC时间格式，详见IOS日期格式说明文档: https://cloud.tencent.com/document/product/266/11732#I
         /// 2）YYYY-MM-DD hh:mm:ss：使用此格式时，默认代表北京时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2）YYYY-MM-DD hh:mm:ss：使用此格式时，默认代表北京时间。
         /// 支持最近三年的查询，查询开始和结束时间跨度不支持超过31天。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// Oversea：则查询国外数据，
         /// 默认：查询国内+国外的数据。
         /// </summary>
-        [JsonProperty("MainlandOrOversea")]
+        [Newtonsoft.Json.JsonProperty("MainlandOrOversea")]
         public string MainlandOrOversea{ get; set; }
 
         /// <summary>
         /// 可选值：  PullLivePushLive：拉流源类型为直播  PullVodPushLive：拉流源类型为点播  PullPicPushLive：拉流源类型为图片  默认：查询全部拉流源类型
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
 

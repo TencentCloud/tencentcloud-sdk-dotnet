@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StomatologyBaseItem : AbstractModel
+    public class StomatologyBaseItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 龋齿
         /// </summary>
-        [JsonProperty("ToothDecay")]
+        [Newtonsoft.Json.JsonProperty("ToothDecay")]
         public StomatologyToothDecay ToothDecay{ get; set; }
 
         /// <summary>
         /// 牙龈
         /// </summary>
-        [JsonProperty("Gingiva")]
+        [Newtonsoft.Json.JsonProperty("Gingiva")]
         public StomatologyGingiva Gingiva{ get; set; }
 
         /// <summary>
         /// 牙周
         /// </summary>
-        [JsonProperty("Periodontics")]
+        [Newtonsoft.Json.JsonProperty("Periodontics")]
         public StomatologyPeriodontics Periodontics{ get; set; }
 
         /// <summary>
         /// 口腔其他
         /// </summary>
-        [JsonProperty("Others")]
+        [Newtonsoft.Json.JsonProperty("Others")]
         public KeyValueItem[] Others{ get; set; }
 
         /// <summary>
         /// 小结
         /// </summary>
-        [JsonProperty("BriefSummary")]
+        [Newtonsoft.Json.JsonProperty("BriefSummary")]
         public StomatologyBriefSummary BriefSummary{ get; set; }
 
 

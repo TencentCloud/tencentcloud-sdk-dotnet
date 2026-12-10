@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LastOperateInfo : AbstractModel
+    public class LastOperateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务事件</p>
         /// </summary>
-        [JsonProperty("TaskEvent")]
+        [Newtonsoft.Json.JsonProperty("TaskEvent")]
         public string TaskEvent{ get; set; }
 
         /// <summary>
         /// <p>操作ID</p>
         /// </summary>
-        [JsonProperty("OperateId")]
+        [Newtonsoft.Json.JsonProperty("OperateId")]
         public string OperateId{ get; set; }
 
         /// <summary>
         /// <p>错误信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
 

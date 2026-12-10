@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskTagOutput : AbstractModel
+    public class AiAnalysisTaskTagOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频智能标签列表。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public MediaAiAnalysisTagItem[] TagSet{ get; set; }
 
 

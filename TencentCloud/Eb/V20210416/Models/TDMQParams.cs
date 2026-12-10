@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TDMQParams : AbstractModel
+    public class TDMQParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// <p>集群支撑网接入点</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterEndPoint")]
+        [Newtonsoft.Json.JsonProperty("ClusterEndPoint")]
         public string ClusterEndPoint{ get; set; }
 
 

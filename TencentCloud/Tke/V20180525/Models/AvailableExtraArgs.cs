@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvailableExtraArgs : AbstractModel
+    public class AvailableExtraArgs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// kube-apiserver可用的自定义参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KubeAPIServer")]
+        [Newtonsoft.Json.JsonProperty("KubeAPIServer")]
         public Flag[] KubeAPIServer{ get; set; }
 
         /// <summary>
         /// kube-controller-manager可用的自定义参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KubeControllerManager")]
+        [Newtonsoft.Json.JsonProperty("KubeControllerManager")]
         public Flag[] KubeControllerManager{ get; set; }
 
         /// <summary>
         /// kube-scheduler可用的自定义参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KubeScheduler")]
+        [Newtonsoft.Json.JsonProperty("KubeScheduler")]
         public Flag[] KubeScheduler{ get; set; }
 
         /// <summary>
         /// kubelet可用的自定义参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Kubelet")]
+        [Newtonsoft.Json.JsonProperty("Kubelet")]
         public Flag[] Kubelet{ get; set; }
 
 

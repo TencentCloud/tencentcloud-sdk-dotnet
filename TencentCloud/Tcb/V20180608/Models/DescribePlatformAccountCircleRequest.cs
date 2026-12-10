@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePlatformAccountCircleRequest : AbstractModel
+    public class DescribePlatformAccountCircleRequest : TencentCloud.Common.AbstractModel
     {
         
 

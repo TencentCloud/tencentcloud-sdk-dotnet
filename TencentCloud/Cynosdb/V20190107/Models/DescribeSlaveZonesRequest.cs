@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSlaveZonesRequest : AbstractModel
+    public class DescribeSlaveZonesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 云架集群ID
         /// </summary>
-        [JsonProperty("OssClusterId")]
+        [Newtonsoft.Json.JsonProperty("OssClusterId")]
         public long? OssClusterId{ get; set; }
 
         /// <summary>
         /// 存储架构类型。枚举值：1.0/2.0  默认值：1.0
         /// </summary>
-        [JsonProperty("StorageVersion")]
+        [Newtonsoft.Json.JsonProperty("StorageVersion")]
         public string StorageVersion{ get; set; }
 
 

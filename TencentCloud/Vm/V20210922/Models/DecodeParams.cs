@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DecodeParams : AbstractModel
+    public class DecodeParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>视频截帧参数</p><p>取值范围：[0, 30]</p>
         /// </summary>
-        [JsonProperty("ImageFrequency")]
+        [Newtonsoft.Json.JsonProperty("ImageFrequency")]
         public ulong? ImageFrequency{ get; set; }
 
 

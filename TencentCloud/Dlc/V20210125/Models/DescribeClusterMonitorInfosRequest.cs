@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterMonitorInfosRequest : AbstractModel
+    public class DescribeClusterMonitorInfosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎Id
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// 任务创建时间的起始时间
         /// </summary>
-        [JsonProperty("TimeStart")]
+        [Newtonsoft.Json.JsonProperty("TimeStart")]
         public string TimeStart{ get; set; }
 
         /// <summary>
         /// 任务创建时间的结束时间
         /// </summary>
-        [JsonProperty("TimeEnd")]
+        [Newtonsoft.Json.JsonProperty("TimeEnd")]
         public string TimeEnd{ get; set; }
 
         /// <summary>
         /// 指标名称
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
 

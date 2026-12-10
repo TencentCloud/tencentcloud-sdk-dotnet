@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomMatch : AbstractModel
+    public class CustomMatch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>请求头  匹配条件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeadersMatch")]
+        [Newtonsoft.Json.JsonProperty("HeadersMatch")]
         public CompoundCondition HeadersMatch{ get; set; }
 
         /// <summary>
         /// <p>请求参数 匹配条件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryMatch")]
+        [Newtonsoft.Json.JsonProperty("QueryMatch")]
         public CompoundCondition QueryMatch{ get; set; }
 
 

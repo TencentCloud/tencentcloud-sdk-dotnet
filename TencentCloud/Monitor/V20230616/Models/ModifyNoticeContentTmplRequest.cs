@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNoticeContentTmplRequest : AbstractModel
+    public class ModifyNoticeContentTmplRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板名称
         /// </summary>
-        [JsonProperty("TmplName")]
+        [Newtonsoft.Json.JsonProperty("TmplName")]
         public string TmplName{ get; set; }
 
         /// <summary>
         /// 模板内容
         /// </summary>
-        [JsonProperty("TmplContents")]
+        [Newtonsoft.Json.JsonProperty("TmplContents")]
         public NoticeContentTmplItem TmplContents{ get; set; }
 
         /// <summary>
         /// 需要修改的模板ID
         /// </summary>
-        [JsonProperty("TmplID")]
+        [Newtonsoft.Json.JsonProperty("TmplID")]
         public string TmplID{ get; set; }
 
 

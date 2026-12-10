@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancer : AbstractModel
+    public class LoadBalancer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例 ID。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的名称。
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的网络类型：
         /// OPEN：公网属性， INTERNAL：内网属性；对于内网属性的负载均衡，可通过绑定EIP出公网，具体可参考EIP文档[绑定弹性公网IP](https://cloud.tencent.com/document/product/215/16700)。
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
         /// <summary>
         /// 负载均衡类型标识，1：负载均衡，0：传统型负载均衡。
         /// </summary>
-        [JsonProperty("Forward")]
+        [Newtonsoft.Json.JsonProperty("Forward")]
         public ulong? Forward{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的域名，仅公网传统型和域名型负载均衡实例才提供该字段。逐步下线中，建议用LoadBalancerDomain替代。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的 VIP 列表。
         /// </summary>
-        [JsonProperty("LoadBalancerVips")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerVips")]
         public string[] LoadBalancerVips{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的状态，包括
         /// 0：创建中，1：正常运行。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的创建时间。
         /// 格式：YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的上次状态转换时间。
         /// 格式：YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("StatusTime")]
+        [Newtonsoft.Json.JsonProperty("StatusTime")]
         public string StatusTime{ get; set; }
 
         /// <summary>
         /// 负载均衡实例所属的项目 ID， 0 表示默认项目。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 私有网络的 ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 高防 LB 的标识，1：高防负载均衡 0：非高防负载均衡。
         /// </summary>
-        [JsonProperty("OpenBgp")]
+        [Newtonsoft.Json.JsonProperty("OpenBgp")]
         public ulong? OpenBgp{ get; set; }
 
         /// <summary>
         /// 是否开启 SNAT，在 2016 年 12 月份之前的传统型内网负载均衡都是开启了 SNAT 的。
         /// </summary>
-        [JsonProperty("Snat")]
+        [Newtonsoft.Json.JsonProperty("Snat")]
         public bool? Snat{ get; set; }
 
         /// <summary>
         /// 是否被隔离，0：表示未被隔离，1：表示被隔离。
         /// </summary>
-        [JsonProperty("Isolation")]
+        [Newtonsoft.Json.JsonProperty("Isolation")]
         public ulong? Isolation{ get; set; }
 
         /// <summary>
         /// 用户开启日志的信息，日志只有公网属性创建了 HTTP 、HTTPS 监听器的负载均衡才会有日志。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         [System.Obsolete]
         public string Log{ get; set; }
 
         /// <summary>
         /// 负载均衡实例所在的子网（仅对内网VPC型LB有意义）
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的标签信息
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的安全组
         /// </summary>
-        [JsonProperty("SecureGroups")]
+        [Newtonsoft.Json.JsonProperty("SecureGroups")]
         public string[] SecureGroups{ get; set; }
 
         /// <summary>
         /// 负载均衡实例绑定的后端设备的基本信息
         /// </summary>
-        [JsonProperty("TargetRegionInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetRegionInfo")]
         public TargetRegionInfo TargetRegionInfo{ get; set; }
 
         /// <summary>
         /// anycast负载均衡的发布域，对于非anycast的负载均衡，此字段返回为空字符串
         /// </summary>
-        [JsonProperty("AnycastZone")]
+        [Newtonsoft.Json.JsonProperty("AnycastZone")]
         public string AnycastZone{ get; set; }
 
         /// <summary>
         /// IP版本，ipv4 | ipv6
         /// </summary>
-        [JsonProperty("AddressIPVersion")]
+        [Newtonsoft.Json.JsonProperty("AddressIPVersion")]
         public string AddressIPVersion{ get; set; }
 
         /// <summary>
         /// 数值形式的私有网络 ID，可以通过[DescribeVpcs](https://cloud.tencent.com/document/product/215/15778)接口获取。
         /// </summary>
-        [JsonProperty("NumericalVpcId")]
+        [Newtonsoft.Json.JsonProperty("NumericalVpcId")]
         public ulong? NumericalVpcId{ get; set; }
 
         /// <summary>
@@ -171,21 +169,21 @@ namespace TencentCloud.Clb.V20180317.Models
         /// - CUCC：中国联通单线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VipIsp")]
+        [Newtonsoft.Json.JsonProperty("VipIsp")]
         public string VipIsp{ get; set; }
 
         /// <summary>
         /// 主可用区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MasterZone")]
+        [Newtonsoft.Json.JsonProperty("MasterZone")]
         public ZoneInfo MasterZone{ get; set; }
 
         /// <summary>
         /// 备可用区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupZoneSet")]
+        [Newtonsoft.Json.JsonProperty("BackupZoneSet")]
         public ZoneInfo[] BackupZoneSet{ get; set; }
 
         /// <summary>
@@ -193,7 +191,7 @@ namespace TencentCloud.Clb.V20180317.Models
         /// 格式：YYYY-MM-DD HH:mm:ss
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsolatedTime")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTime")]
         public string IsolatedTime{ get; set; }
 
         /// <summary>
@@ -201,78 +199,78 @@ namespace TencentCloud.Clb.V20180317.Models
         /// 格式：YYYY-MM-DD HH:mm:ss
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的计费类型，PREPAID：包年包月，POSTPAID_BY_HOUR：按量计费
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的网络属性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetworkAttributes")]
+        [Newtonsoft.Json.JsonProperty("NetworkAttributes")]
         public InternetAccessible NetworkAttributes{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的预付费相关属性，仅在 ChargeType=PREPAID 时显示。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrepaidAttributes")]
+        [Newtonsoft.Json.JsonProperty("PrepaidAttributes")]
         public LBChargePrepaid PrepaidAttributes{ get; set; }
 
         /// <summary>
         /// 负载均衡日志服务(CLS)的日志集ID
         /// </summary>
-        [JsonProperty("LogSetId")]
+        [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
         /// 负载均衡日志服务(CLS)的日志主题ID
         /// </summary>
-        [JsonProperty("LogTopicId")]
+        [Newtonsoft.Json.JsonProperty("LogTopicId")]
         public string LogTopicId{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的IPv6地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AddressIPv6")]
+        [Newtonsoft.Json.JsonProperty("AddressIPv6")]
         public string AddressIPv6{ get; set; }
 
         /// <summary>
         /// 暂做保留，一般用户无需关注。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public ExtraInfo ExtraInfo{ get; set; }
 
         /// <summary>
         /// 是否可绑定高防包
         /// </summary>
-        [JsonProperty("IsDDos")]
+        [Newtonsoft.Json.JsonProperty("IsDDos")]
         public bool? IsDDos{ get; set; }
 
         /// <summary>
         /// 负载均衡维度的个性化配置ID
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// 后端服务是否放通来自LB的流量
         /// </summary>
-        [JsonProperty("LoadBalancerPassToTarget")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerPassToTarget")]
         public bool? LoadBalancerPassToTarget{ get; set; }
 
         /// <summary>
         /// 内网独占集群
         /// </summary>
-        [JsonProperty("ExclusiveCluster")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveCluster")]
         public ExclusiveCluster ExclusiveCluster{ get; set; }
 
         /// <summary>
@@ -281,90 +279,90 @@ namespace TencentCloud.Clb.V20180317.Models
         /// IPv6FullChain：基于 IPv6 单栈技术实现的负载均衡。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IPv6Mode")]
+        [Newtonsoft.Json.JsonProperty("IPv6Mode")]
         public string IPv6Mode{ get; set; }
 
         /// <summary>
         /// 是否开启SnatPro。
         /// </summary>
-        [JsonProperty("SnatPro")]
+        [Newtonsoft.Json.JsonProperty("SnatPro")]
         public bool? SnatPro{ get; set; }
 
         /// <summary>
         /// 开启SnatPro负载均衡后，SnatIp列表。
         /// </summary>
-        [JsonProperty("SnatIps")]
+        [Newtonsoft.Json.JsonProperty("SnatIps")]
         public SnatIp[] SnatIps{ get; set; }
 
         /// <summary>
         /// 性能容量型规格。<ul><li> clb.c1.small：简约型规格 </li><li> clb.c2.medium：标准型规格 </li><li> clb.c3.small：高阶型1规格 </li><li> clb.c3.medium：高阶型2规格 </li><li> clb.c4.small：超强型1规格 </li><li> clb.c4.medium：超强型2规格 </li><li> clb.c4.large：超强型3规格 </li><li> clb.c4.xlarge：超强型4规格 </li><li>""：非性能容量型实例</li></ul>
         /// </summary>
-        [JsonProperty("SlaType")]
+        [Newtonsoft.Json.JsonProperty("SlaType")]
         public string SlaType{ get; set; }
 
         /// <summary>
         /// vip是否被封堵
         /// </summary>
-        [JsonProperty("IsBlock")]
+        [Newtonsoft.Json.JsonProperty("IsBlock")]
         public bool? IsBlock{ get; set; }
 
         /// <summary>
         /// 封堵或解封时间。
         /// 格式：YYYY-MM-DD HH:mm:ss。
         /// </summary>
-        [JsonProperty("IsBlockTime")]
+        [Newtonsoft.Json.JsonProperty("IsBlockTime")]
         public string IsBlockTime{ get; set; }
 
         /// <summary>
         /// IP类型是否是本地BGP
         /// </summary>
-        [JsonProperty("LocalBgp")]
+        [Newtonsoft.Json.JsonProperty("LocalBgp")]
         public bool? LocalBgp{ get; set; }
 
         /// <summary>
         /// 7层独占标签。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterTag")]
+        [Newtonsoft.Json.JsonProperty("ClusterTag")]
         public string ClusterTag{ get; set; }
 
         /// <summary>
         /// 开启IPv6FullChain负载均衡7层监听器支持混绑IPv4/IPv6目标功能。
         /// </summary>
-        [JsonProperty("MixIpTarget")]
+        [Newtonsoft.Json.JsonProperty("MixIpTarget")]
         public bool? MixIpTarget{ get; set; }
 
         /// <summary>
         /// 私有网络内网负载均衡，就近接入模式下规则所落在的可用区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// CLB是否为NFV，空：不是，l7nfv：七层是NFV。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NfvInfo")]
+        [Newtonsoft.Json.JsonProperty("NfvInfo")]
         public string NfvInfo{ get; set; }
 
         /// <summary>
         /// 负载均衡日志服务(CLS)的健康检查日志集ID
         /// </summary>
-        [JsonProperty("HealthLogSetId")]
+        [Newtonsoft.Json.JsonProperty("HealthLogSetId")]
         public string HealthLogSetId{ get; set; }
 
         /// <summary>
         /// 负载均衡日志服务(CLS)的健康检查日志主题ID
         /// </summary>
-        [JsonProperty("HealthLogTopicId")]
+        [Newtonsoft.Json.JsonProperty("HealthLogTopicId")]
         public string HealthLogTopicId{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterIds")]
+        [Newtonsoft.Json.JsonProperty("ClusterIds")]
         public string[] ClusterIds{ get; set; }
 
         /// <summary>
@@ -391,44 +389,44 @@ namespace TencentCloud.Clb.V20180317.Models
         /// BgpPro: BGP Pro 支持。 
         /// ToaClean: TOA（TCP Option Address）清理，清除TCP选项中的地址信息。 
         /// </summary>
-        [JsonProperty("AttributeFlags")]
+        [Newtonsoft.Json.JsonProperty("AttributeFlags")]
         public string[] AttributeFlags{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的域名。
         /// </summary>
-        [JsonProperty("LoadBalancerDomain")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerDomain")]
         public string LoadBalancerDomain{ get; set; }
 
         /// <summary>
         /// 网络出口
         /// </summary>
-        [JsonProperty("Egress")]
+        [Newtonsoft.Json.JsonProperty("Egress")]
         public string Egress{ get; set; }
 
         /// <summary>
         /// 实例类型是否为独占型。1：独占型实例。0：非独占型实例。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Exclusive")]
+        [Newtonsoft.Json.JsonProperty("Exclusive")]
         public ulong? Exclusive{ get; set; }
 
         /// <summary>
         /// 已绑定的后端服务数量。
         /// </summary>
-        [JsonProperty("TargetCount")]
+        [Newtonsoft.Json.JsonProperty("TargetCount")]
         public ulong? TargetCount{ get; set; }
 
         /// <summary>
         /// 负载均衡实例关联的Endpoint id。
         /// </summary>
-        [JsonProperty("AssociateEndpoint")]
+        [Newtonsoft.Json.JsonProperty("AssociateEndpoint")]
         public string AssociateEndpoint{ get; set; }
 
         /// <summary>
         /// 可用区转发亲和信息
         /// </summary>
-        [JsonProperty("AvailableZoneAffinityInfo")]
+        [Newtonsoft.Json.JsonProperty("AvailableZoneAffinityInfo")]
         public AvailableZoneAffinityInfo AvailableZoneAffinityInfo{ get; set; }
 
 

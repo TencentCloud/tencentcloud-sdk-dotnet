@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuWaterMarkText : AbstractModel
+    public class McuWaterMarkText : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文字水印内容。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 水印在输出时的宽。单位为像素值。
         /// </summary>
-        [JsonProperty("WaterMarkWidth")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkWidth")]
         public ulong? WaterMarkWidth{ get; set; }
 
         /// <summary>
         /// 水印在输出时的高。单位为像素值。
         /// </summary>
-        [JsonProperty("WaterMarkHeight")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkHeight")]
         public ulong? WaterMarkHeight{ get; set; }
 
         /// <summary>
         /// 水印在输出时的X偏移。单位为像素值。
         /// </summary>
-        [JsonProperty("LocationX")]
+        [Newtonsoft.Json.JsonProperty("LocationX")]
         public ulong? LocationX{ get; set; }
 
         /// <summary>
         /// 水印在输出时的Y偏移。单位为像素值。
         /// </summary>
-        [JsonProperty("LocationY")]
+        [Newtonsoft.Json.JsonProperty("LocationY")]
         public ulong? LocationY{ get; set; }
 
         /// <summary>
         /// 字体大小
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public ulong? FontSize{ get; set; }
 
         /// <summary>
         /// 字体颜色，默认为白色。常用的颜色有： 红色：0xcc0033。 黄色：0xcc9900。 绿色：0xcccc33。 蓝色：0x99CCFF。 黑色：0x000000。 白色：0xFFFFFF。 灰色：0x999999。	
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
         /// 字体背景色，不配置默认为透明。常用的颜色有： 红色：0xcc0033。 黄色：0xcc9900。 绿色：0xcccc33。 蓝色：0x99CCFF。 黑色：0x000000。 白色：0xFFFFFF。 灰色：0x999999。	
         /// </summary>
-        [JsonProperty("BackGroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackGroundColor")]
         public string BackGroundColor{ get; set; }
 
         /// <summary>
         /// 动态水印类型，默认为0。0:关闭；1:随机位置，每秒变动一次；2:边界扫描反弹，每帧变动一次。
         /// </summary>
-        [JsonProperty("DynamicPosType")]
+        [Newtonsoft.Json.JsonProperty("DynamicPosType")]
         public ulong? DynamicPosType{ get; set; }
 
         /// <summary>
         /// 水印在输出时的层级，不填默认为0。
         /// </summary>
-        [JsonProperty("ZOrder")]
+        [Newtonsoft.Json.JsonProperty("ZOrder")]
         public ulong? ZOrder{ get; set; }
 
         /// <summary>
         /// 水印字体，不填默认为Tencent。支持设置以下值： Tencent （默认） SourceHanSans
         /// </summary>
-        [JsonProperty("Font")]
+        [Newtonsoft.Json.JsonProperty("Font")]
         public string Font{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMetaDatabaseRequest : AbstractModel
+    public class CreateMetaDatabaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源名称，默认DataLakeCatalog
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// 元数据库基本信息
         /// </summary>
-        [JsonProperty("MetaDatabaseInfo")]
+        [Newtonsoft.Json.JsonProperty("MetaDatabaseInfo")]
         public MetaDatabaseInfo MetaDatabaseInfo{ get; set; }
 
         /// <summary>
         /// 数据治理配置项
         /// </summary>
-        [JsonProperty("GovernPolicy")]
+        [Newtonsoft.Json.JsonProperty("GovernPolicy")]
         public DataGovernPolicy GovernPolicy{ get; set; }
 
         /// <summary>
         /// 智能数据治理配置
         /// </summary>
-        [JsonProperty("SmartPolicy")]
+        [Newtonsoft.Json.JsonProperty("SmartPolicy")]
         public SmartPolicy SmartPolicy{ get; set; }
 
 

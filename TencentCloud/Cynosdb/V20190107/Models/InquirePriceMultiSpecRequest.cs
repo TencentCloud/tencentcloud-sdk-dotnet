@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceMultiSpecRequest : AbstractModel
+    public class InquirePriceMultiSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>可用区,每个地域提供最佳实践</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>实例购买类型，可选值为：PREPAID, POSTPAID, SERVERLESS</p>
         /// </summary>
-        [JsonProperty("InstancePayMode")]
+        [Newtonsoft.Json.JsonProperty("InstancePayMode")]
         public string InstancePayMode{ get; set; }
 
         /// <summary>
         /// <p>存储购买类型，可选值为：PREPAID, POSTPAID</p>
         /// </summary>
-        [JsonProperty("StoragePayMode")]
+        [Newtonsoft.Json.JsonProperty("StoragePayMode")]
         public string StoragePayMode{ get; set; }
 
         /// <summary>
         /// <p>商品规格</p>
         /// </summary>
-        [JsonProperty("GoodsSpecs")]
+        [Newtonsoft.Json.JsonProperty("GoodsSpecs")]
         public GoodsSpec[] GoodsSpecs{ get; set; }
 
 

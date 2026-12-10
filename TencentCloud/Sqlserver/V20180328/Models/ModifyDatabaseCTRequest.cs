@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDatabaseCTRequest : AbstractModel
+    public class ModifyDatabaseCTRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名数组
         /// </summary>
-        [JsonProperty("DBNames")]
+        [Newtonsoft.Json.JsonProperty("DBNames")]
         public string[] DBNames{ get; set; }
 
         /// <summary>
         /// 启用、禁用数据库CT功能 enable；启用，disable：禁用
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public string ModifyType{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 启用CT时额外保留天数，默认保留3天，最小3天，最大30天
         /// </summary>
-        [JsonProperty("ChangeRetentionDay")]
+        [Newtonsoft.Json.JsonProperty("ChangeRetentionDay")]
         public long? ChangeRetentionDay{ get; set; }
 
 

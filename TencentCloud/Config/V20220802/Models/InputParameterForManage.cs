@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputParameterForManage : AbstractModel
+    public class InputParameterForManage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 值类型。数值：Integer， 字符串：String
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public string ValueType{ get; set; }
 
         /// <summary>
         /// 参数Key
         /// </summary>
-        [JsonProperty("ParameterKey")]
+        [Newtonsoft.Json.JsonProperty("ParameterKey")]
         public string ParameterKey{ get; set; }
 
         /// <summary>
         /// 参数类型。必填类型：Require，可选类型：Optional。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 默认值
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

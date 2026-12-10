@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAutoClassifyStructureTaskRequest : AbstractModel
+    public class CreateAutoClassifyStructureTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Cii.V20210408.Models
         /// Structured 仅结构化
         /// Underwrite 结构化+核保
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 创建任务时可以上传多个报告，后台生成多个识别子任务，子任务的详细信息
         /// </summary>
-        [JsonProperty("TaskInfos")]
+        [Newtonsoft.Json.JsonProperty("TaskInfos")]
         public CreateAutoClassifyStructureTaskInfo[] TaskInfos{ get; set; }
 
         /// <summary>
         /// 保单号
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Cii.V20210408.Models
         /// Auto 自动
         /// Manual 手动
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
@@ -58,13 +56,13 @@ namespace TencentCloud.Cii.V20210408.Models
         /// LifeInsurance：寿险
         /// AccidentInsurance：意外险
         /// </summary>
-        [JsonProperty("InsuranceTypes")]
+        [Newtonsoft.Json.JsonProperty("InsuranceTypes")]
         public string[] InsuranceTypes{ get; set; }
 
         /// <summary>
         /// 回调地址，接收Post请求传送结果
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
 

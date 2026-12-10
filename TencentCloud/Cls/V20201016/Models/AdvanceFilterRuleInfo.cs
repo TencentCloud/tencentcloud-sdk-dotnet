@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvanceFilterRuleInfo : AbstractModel
+    public class AdvanceFilterRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤字段
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 过滤规则，0:等于，1:字段存在，2:字段不存在
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public ulong? Rule{ get; set; }
 
         /// <summary>
         /// 过滤值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

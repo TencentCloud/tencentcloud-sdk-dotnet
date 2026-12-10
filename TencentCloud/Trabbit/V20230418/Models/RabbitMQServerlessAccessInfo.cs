@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQServerlessAccessInfo : AbstractModel
+    public class RabbitMQServerlessAccessInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>公网域名</p>
         /// </summary>
-        [JsonProperty("PublicAccessEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicAccessEndpoint")]
         public string PublicAccessEndpoint{ get; set; }
 
         /// <summary>
         /// <p>公网状态</p>
         /// </summary>
-        [JsonProperty("PublicDataStreamStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicDataStreamStatus")]
         public string PublicDataStreamStatus{ get; set; }
 
         /// <summary>
         /// <p>公网CLB实例ID</p>
         /// </summary>
-        [JsonProperty("PublicClbId")]
+        [Newtonsoft.Json.JsonProperty("PublicClbId")]
         public string PublicClbId{ get; set; }
 
         /// <summary>
         /// <p>tls端口绑定的clb</p>
         /// </summary>
-        [JsonProperty("TlsPublicClbId")]
+        [Newtonsoft.Json.JsonProperty("TlsPublicClbId")]
         public string TlsPublicClbId{ get; set; }
 
         /// <summary>
         /// <p>tls公网接入点</p>
         /// </summary>
-        [JsonProperty("TlsPublicAccessEndpoint")]
+        [Newtonsoft.Json.JsonProperty("TlsPublicAccessEndpoint")]
         public string TlsPublicAccessEndpoint{ get; set; }
 
         /// <summary>
         /// <p>tls公网接入点状态</p>
         /// </summary>
-        [JsonProperty("TlsPublicDataStreamStatus")]
+        [Newtonsoft.Json.JsonProperty("TlsPublicDataStreamStatus")]
         public string TlsPublicDataStreamStatus{ get; set; }
 
 

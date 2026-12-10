@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTDidByHostRequest : AbstractModel
+    public class CreateTDidByHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DID应用ID
         /// </summary>
-        [JsonProperty("DAPId")]
+        [Newtonsoft.Json.JsonProperty("DAPId")]
         public ulong? DAPId{ get; set; }
 
         /// <summary>
         /// 自定义DID文档json属性
         /// </summary>
-        [JsonProperty("CustomAttribute")]
+        [Newtonsoft.Json.JsonProperty("CustomAttribute")]
         public string CustomAttribute{ get; set; }
 
 

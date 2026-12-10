@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputMapping : AbstractModel
+    public class OutputMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源端路径
         /// </summary>
-        [JsonProperty("SourcePath")]
+        [Newtonsoft.Json.JsonProperty("SourcePath")]
         public string SourcePath{ get; set; }
 
         /// <summary>
         /// 目的端路径
         /// </summary>
-        [JsonProperty("DestinationPath")]
+        [Newtonsoft.Json.JsonProperty("DestinationPath")]
         public string DestinationPath{ get; set; }
 
         /// <summary>
         /// 输出映射选项
         /// </summary>
-        [JsonProperty("OutputMappingOption")]
+        [Newtonsoft.Json.JsonProperty("OutputMappingOption")]
         public OutputMappingOption OutputMappingOption{ get; set; }
 
 

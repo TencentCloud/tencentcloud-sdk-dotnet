@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteScheduledTaskRequest : AbstractModel
+    public class DeleteScheduledTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间 ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>定时任务唯一标识；由创建接口返回的 Task.ScheduledTaskId 获取</p>
         /// </summary>
-        [JsonProperty("ScheduledTaskId")]
+        [Newtonsoft.Json.JsonProperty("ScheduledTaskId")]
         public string ScheduledTaskId{ get; set; }
 
 

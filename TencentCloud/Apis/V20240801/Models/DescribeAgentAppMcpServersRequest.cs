@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentAppMcpServersRequest : AbstractModel
+    public class DescribeAgentAppMcpServersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("AgentAppIDs")]
+        [Newtonsoft.Json.JsonProperty("AgentAppIDs")]
         public string[] AgentAppIDs{ get; set; }
 
         /// <summary>
         /// 关联的mcp
         /// </summary>
-        [JsonProperty("McpServerIDs")]
+        [Newtonsoft.Json.JsonProperty("McpServerIDs")]
         public string[] McpServerIDs{ get; set; }
 
         /// <summary>
         /// 凭据ID
         /// </summary>
-        [JsonProperty("AgentCredentialIDs")]
+        [Newtonsoft.Json.JsonProperty("AgentCredentialIDs")]
         public string[] AgentCredentialIDs{ get; set; }
 
         /// <summary>
         /// 关键词
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

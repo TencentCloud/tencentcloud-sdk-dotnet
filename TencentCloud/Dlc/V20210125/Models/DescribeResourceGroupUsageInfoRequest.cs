@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceGroupUsageInfoRequest : AbstractModel
+    public class DescribeResourceGroupUsageInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源组ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDnsRecordsRequest : AbstractModel
+    public class ModifyDnsRecordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID 。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// DNS 记录修改数据列表，一次最多修改100条。
         /// </summary>
-        [JsonProperty("DnsRecords")]
+        [Newtonsoft.Json.JsonProperty("DnsRecords")]
         public DnsRecord[] DnsRecords{ get; set; }
 
 

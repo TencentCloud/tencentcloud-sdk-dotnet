@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessConfiguration : AbstractModel
+    public class AccessConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加速地域。
         /// </summary>
-        [JsonProperty("AccessRegion")]
+        [Newtonsoft.Json.JsonProperty("AccessRegion")]
         public string AccessRegion{ get; set; }
 
         /// <summary>
         /// 通道带宽上限，单位：Mbps。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// 通道并发量上限，表示同时在线的连接数，单位：万。
         /// </summary>
-        [JsonProperty("Concurrent")]
+        [Newtonsoft.Json.JsonProperty("Concurrent")]
         public ulong? Concurrent{ get; set; }
 
         /// <summary>
         /// 网络类型，可取值：normal、cn2，默认值为normal
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
 

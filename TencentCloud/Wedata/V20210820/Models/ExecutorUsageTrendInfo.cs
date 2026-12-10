@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecutorUsageTrendInfo : AbstractModel
+    public class ExecutorUsageTrendInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间戳，单位：毫秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// CPU占用百分比
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuUsagePercent")]
+        [Newtonsoft.Json.JsonProperty("CpuUsagePercent")]
         public float? CpuUsagePercent{ get; set; }
 
         /// <summary>
         /// 内存占用百分比
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemUsagePercent")]
+        [Newtonsoft.Json.JsonProperty("MemUsagePercent")]
         public float? MemUsagePercent{ get; set; }
 
         /// <summary>
         /// 当前并发度使用百分比
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConcurrencyUsage")]
+        [Newtonsoft.Json.JsonProperty("ConcurrencyUsage")]
         public float? ConcurrencyUsage{ get; set; }
 
         /// <summary>
         /// oceanus CU使用百分比
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OceanusCuUsage")]
+        [Newtonsoft.Json.JsonProperty("OceanusCuUsage")]
         public float? OceanusCuUsage{ get; set; }
 
 

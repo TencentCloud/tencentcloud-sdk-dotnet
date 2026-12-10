@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifeCycleHook : AbstractModel
+    public class LifeCycleHook : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生命周期函数类型：PostStart|PreStop
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HookType")]
+        [Newtonsoft.Json.JsonProperty("HookType")]
         public string HookType{ get; set; }
 
         /// <summary>
         /// 函数执行方式：execCommand|httpGet|none
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecMode")]
+        [Newtonsoft.Json.JsonProperty("ExecMode")]
         public string ExecMode{ get; set; }
 
         /// <summary>
         /// execCommand函数执行内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecCommandContent")]
+        [Newtonsoft.Json.JsonProperty("ExecCommandContent")]
         public string ExecCommandContent{ get; set; }
 
         /// <summary>
         /// HttpGet执行内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HttpGetOption")]
+        [Newtonsoft.Json.JsonProperty("HttpGetOption")]
         public HttpGetOption HttpGetOption{ get; set; }
 
 

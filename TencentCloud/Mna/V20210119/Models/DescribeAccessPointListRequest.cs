@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccessPointListRequest : AbstractModel
+    public class DescribeAccessPointListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>地域列表</p>
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public string[] Regions{ get; set; }
 
 

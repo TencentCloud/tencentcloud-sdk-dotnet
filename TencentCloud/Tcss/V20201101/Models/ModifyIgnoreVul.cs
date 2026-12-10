@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIgnoreVul : AbstractModel
+    public class ModifyIgnoreVul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞PocID
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
         /// <summary>
         /// 忽略的镜像ID，空表示全部
         /// </summary>
-        [JsonProperty("ImageIDs")]
+        [Newtonsoft.Json.JsonProperty("ImageIDs")]
         public string[] ImageIDs{ get; set; }
 
         /// <summary>
         /// 当有镜像时
         /// 镜像类型: LOCAL 本地镜像 REGISTRY 仓库镜像
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
 

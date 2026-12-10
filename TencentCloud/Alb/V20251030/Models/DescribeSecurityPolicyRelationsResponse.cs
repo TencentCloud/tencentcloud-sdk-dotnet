@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityPolicyRelationsResponse : AbstractModel
+    public class DescribeSecurityPolicyRelationsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全策略关联的监听器列表。返回每个安全策略所关联的 HTTPS 监听器信息。
         /// </summary>
-        [JsonProperty("SecurityPolicyRelations")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyRelations")]
         public SecurityPolicyRelations[] SecurityPolicyRelations{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProVersionStatusRequest : AbstractModel
+    public class DescribeProVersionStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主机安全客户端UUID、填写&quot;all&quot;表示所有主机。</p>
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
 

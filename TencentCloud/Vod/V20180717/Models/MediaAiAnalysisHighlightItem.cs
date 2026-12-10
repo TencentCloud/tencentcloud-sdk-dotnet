@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAiAnalysisHighlightItem : AbstractModel
+    public class MediaAiAnalysisHighlightItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>智能精彩集锦地址。</p>
         /// </summary>
-        [JsonProperty("HighlightUrl")]
+        [Newtonsoft.Json.JsonProperty("HighlightUrl")]
         public string HighlightUrl{ get; set; }
 
         /// <summary>
         /// <p>智能精彩集锦封面地址。</p>
         /// </summary>
-        [JsonProperty("CovImgUrl")]
+        [Newtonsoft.Json.JsonProperty("CovImgUrl")]
         public string CovImgUrl{ get; set; }
 
         /// <summary>
         /// <p>智能精彩集锦的可信度，取值范围是 0 到 100。</p>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// <p>智能精彩集锦持续时间。</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// <p>智能精彩集锦子片段列表，精彩集锦片段由这些子片段拼接生成。</p>
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public HighlightSegmentItem[] SegmentSet{ get; set; }
 
 

@@ -17,215 +17,213 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyServiceRequest : AbstractModel
+    public class ModifyServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>里约应用ID</p>
         /// </summary>
-        [JsonProperty("PaasID")]
+        [Newtonsoft.Json.JsonProperty("PaasID")]
         [System.Obsolete]
         public string PaasID{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("LabelIDs")]
+        [Newtonsoft.Json.JsonProperty("LabelIDs")]
         public string[] LabelIDs{ get; set; }
 
         /// <summary>
         /// <p>目录</p>
         /// </summary>
-        [JsonProperty("CategoryIDs")]
+        [Newtonsoft.Json.JsonProperty("CategoryIDs")]
         public string[] CategoryIDs{ get; set; }
 
         /// <summary>
         /// <p>鉴权方式</p>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         [System.Obsolete]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// <p>签名</p>
         /// </summary>
-        [JsonProperty("SignType")]
+        [Newtonsoft.Json.JsonProperty("SignType")]
         [System.Obsolete]
         public string SignType{ get; set; }
 
         /// <summary>
         /// <p>登录方式</p>
         /// </summary>
-        [JsonProperty("LoginTypes")]
+        [Newtonsoft.Json.JsonProperty("LoginTypes")]
         [System.Obsolete]
         public string[] LoginTypes{ get; set; }
 
         /// <summary>
         /// <p>负载方式</p>
         /// </summary>
-        [JsonProperty("TargetSelect")]
+        [Newtonsoft.Json.JsonProperty("TargetSelect")]
         public string TargetSelect{ get; set; }
 
         /// <summary>
         /// <p>公开路径</p>
         /// </summary>
-        [JsonProperty("PubPath")]
+        [Newtonsoft.Json.JsonProperty("PubPath")]
         public string PubPath{ get; set; }
 
         /// <summary>
         /// <p>请求方法</p>
         /// </summary>
-        [JsonProperty("RequestMethod")]
+        [Newtonsoft.Json.JsonProperty("RequestMethod")]
         public string RequestMethod{ get; set; }
 
         /// <summary>
         /// <p>是否https</p>
         /// </summary>
-        [JsonProperty("HttpProtocolType")]
+        [Newtonsoft.Json.JsonProperty("HttpProtocolType")]
         public string HttpProtocolType{ get; set; }
 
         /// <summary>
         /// <p>证书检查</p>
         /// </summary>
-        [JsonProperty("CheckTargetCertsError")]
+        [Newtonsoft.Json.JsonProperty("CheckTargetCertsError")]
         public bool? CheckTargetCertsError{ get; set; }
 
         /// <summary>
         /// <p>http协议类型</p>
         /// </summary>
-        [JsonProperty("HttpProtocolVersion")]
+        [Newtonsoft.Json.JsonProperty("HttpProtocolVersion")]
         public string HttpProtocolVersion{ get; set; }
 
         /// <summary>
         /// <p>版本号</p>
         /// </summary>
-        [JsonProperty("Versions")]
+        [Newtonsoft.Json.JsonProperty("Versions")]
         public VersionDTO[] Versions{ get; set; }
 
         /// <summary>
         /// <p>目标路径</p>
         /// </summary>
-        [JsonProperty("TargetPath")]
+        [Newtonsoft.Json.JsonProperty("TargetPath")]
         public string TargetPath{ get; set; }
 
         /// <summary>
         /// <p>入参</p>
         /// </summary>
-        [JsonProperty("RequestParamsValidatorStatus")]
+        [Newtonsoft.Json.JsonProperty("RequestParamsValidatorStatus")]
         public bool? RequestParamsValidatorStatus{ get; set; }
 
         /// <summary>
         /// <p>入参</p>
         /// </summary>
-        [JsonProperty("RequestParamsValidatorJsonInfoT")]
+        [Newtonsoft.Json.JsonProperty("RequestParamsValidatorJsonInfoT")]
         public string RequestParamsValidatorJsonInfoT{ get; set; }
 
         /// <summary>
         /// <p>出参</p>
         /// </summary>
-        [JsonProperty("ResponseParamsValidatorStatus")]
+        [Newtonsoft.Json.JsonProperty("ResponseParamsValidatorStatus")]
         public bool? ResponseParamsValidatorStatus{ get; set; }
 
         /// <summary>
         /// <p>出参</p>
         /// </summary>
-        [JsonProperty("ResponseParamsValidatorJsonInfoT")]
+        [Newtonsoft.Json.JsonProperty("ResponseParamsValidatorJsonInfoT")]
         public string ResponseParamsValidatorJsonInfoT{ get; set; }
 
         /// <summary>
         /// <p>流量控制</p>
         /// </summary>
-        [JsonProperty("InvokeLimitConfigStatus")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfigStatus")]
         [System.Obsolete]
         public bool? InvokeLimitConfigStatus{ get; set; }
 
         /// <summary>
         /// <p>流量控制</p>
         /// </summary>
-        [JsonProperty("InvokeLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfig")]
         [System.Obsolete]
         public InvokeLimitConfigDTO InvokeLimitConfig{ get; set; }
 
         /// <summary>
         /// <p>健康检查</p>
         /// </summary>
-        [JsonProperty("HealthCheckStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckStatus")]
         public bool? HealthCheckStatus{ get; set; }
 
         /// <summary>
         /// <p>健康检查</p>
         /// </summary>
-        [JsonProperty("HealthCheckConfig")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckConfig")]
         public HealthCheckConfigDTO HealthCheckConfig{ get; set; }
 
         /// <summary>
         /// <p>格式转换</p>
         /// </summary>
-        [JsonProperty("SourceTypeStatus")]
+        [Newtonsoft.Json.JsonProperty("SourceTypeStatus")]
         public bool? SourceTypeStatus{ get; set; }
 
         /// <summary>
         /// <p>格式转换</p>
         /// </summary>
-        [JsonProperty("SourceTypeConfig")]
+        [Newtonsoft.Json.JsonProperty("SourceTypeConfig")]
         public SourceTypeConfigDTO SourceTypeConfig{ get; set; }
 
         /// <summary>
         /// <p>IP白名单</p>
         /// </summary>
-        [JsonProperty("IpWhiteStatus")]
+        [Newtonsoft.Json.JsonProperty("IpWhiteStatus")]
         public bool? IpWhiteStatus{ get; set; }
 
         /// <summary>
         /// <p>IP白名单</p>
         /// </summary>
-        [JsonProperty("IpWhiteList")]
+        [Newtonsoft.Json.JsonProperty("IpWhiteList")]
         public string[] IpWhiteList{ get; set; }
 
         /// <summary>
         /// <p>IP黑名单</p>
         /// </summary>
-        [JsonProperty("IpBlackStatus")]
+        [Newtonsoft.Json.JsonProperty("IpBlackStatus")]
         public bool? IpBlackStatus{ get; set; }
 
         /// <summary>
         /// <p>IP黑名单</p>
         /// </summary>
-        [JsonProperty("IpBlackList")]
+        [Newtonsoft.Json.JsonProperty("IpBlackList")]
         public string[] IpBlackList{ get; set; }
 
         /// <summary>
         /// <p>插件</p>
         /// </summary>
-        [JsonProperty("PluginConfigs")]
+        [Newtonsoft.Json.JsonProperty("PluginConfigs")]
         public PluginConfigDTO[] PluginConfigs{ get; set; }
 
         /// <summary>
         /// <p>服务ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
 

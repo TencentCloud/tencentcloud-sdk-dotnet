@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ft.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryFaceMorphJobRequest : AbstractModel
+    public class QueryFaceMorphJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人像渐变任务Job id
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

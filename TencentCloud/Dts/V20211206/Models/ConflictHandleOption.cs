@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConflictHandleOption : AbstractModel
+    public class ConflictHandleOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 条件覆盖的列
         /// </summary>
-        [JsonProperty("ConditionColumn")]
+        [Newtonsoft.Json.JsonProperty("ConditionColumn")]
         public string ConditionColumn{ get; set; }
 
         /// <summary>
         /// 条件覆盖操作，目前仅支持>
         /// </summary>
-        [JsonProperty("ConditionOperator")]
+        [Newtonsoft.Json.JsonProperty("ConditionOperator")]
         public string ConditionOperator{ get; set; }
 
         /// <summary>
         /// 条件覆盖优先级处理，支持类型有>,<,=
         /// </summary>
-        [JsonProperty("ConditionOrderInSrcAndDst")]
+        [Newtonsoft.Json.JsonProperty("ConditionOrderInSrcAndDst")]
         public string ConditionOrderInSrcAndDst{ get; set; }
 
 

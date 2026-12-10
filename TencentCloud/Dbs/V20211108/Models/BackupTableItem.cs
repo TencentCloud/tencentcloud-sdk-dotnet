@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupTableItem : AbstractModel
+    public class BackupTableItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表名。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 重命名后的表名。
         /// </summary>
-        [JsonProperty("NewTableName")]
+        [Newtonsoft.Json.JsonProperty("NewTableName")]
         public string NewTableName{ get; set; }
 
         /// <summary>
         /// 列对象。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public BackupColumnItem[] Columns{ get; set; }
 
 

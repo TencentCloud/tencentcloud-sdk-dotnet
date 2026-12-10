@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Service : AbstractModel
+    public class Service : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ClusterIP/NodePort/LoadBalancer
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 是否开启LB直通Pod
         /// </summary>
-        [JsonProperty("CLBDirectAccess")]
+        [Newtonsoft.Json.JsonProperty("CLBDirectAccess")]
         public bool? CLBDirectAccess{ get; set; }
 
         /// <summary>
         /// 服务是否希望将外部流量路由到节点本地或集群范围的端点。 有两个可用选项：Cluster（默认）和 Local。Cluster 隐藏了客户端源 IP，可能导致第二跳到另一个节点；Local 保留客户端源 IP 并避免 LoadBalancer 和 NodePort 类型服务的第二跳。
         /// </summary>
-        [JsonProperty("ExternalTrafficPolicy")]
+        [Newtonsoft.Json.JsonProperty("ExternalTrafficPolicy")]
         public string ExternalTrafficPolicy{ get; set; }
 
 

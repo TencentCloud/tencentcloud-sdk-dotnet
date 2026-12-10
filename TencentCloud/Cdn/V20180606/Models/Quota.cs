@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Quota : AbstractModel
+    public class Quota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 单次批量提交配额上限。
         /// </summary>
-        [JsonProperty("Batch")]
+        [Newtonsoft.Json.JsonProperty("Batch")]
         public long? Batch{ get; set; }
 
         /// <summary>
         /// 每日提交配额上限。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 每日剩余的可提交配额。
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public long? Available{ get; set; }
 
         /// <summary>
         /// 配额的区域。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

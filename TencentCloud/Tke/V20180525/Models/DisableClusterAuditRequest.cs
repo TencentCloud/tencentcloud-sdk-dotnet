@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableClusterAuditRequest : AbstractModel
+    public class DisableClusterAuditRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>取值为true代表关闭集群审计时删除默认创建的日志集和主题，false代表不删除</p>
         /// </summary>
-        [JsonProperty("DeleteLogSetAndTopic")]
+        [Newtonsoft.Json.JsonProperty("DeleteLogSetAndTopic")]
         public bool? DeleteLogSetAndTopic{ get; set; }
 
 

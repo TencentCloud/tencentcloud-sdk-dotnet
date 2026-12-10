@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetDimTableColumn : AbstractModel
+    public class AssetDimTableColumn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表字段名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
         /// <summary>
         /// 表字段中文名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColumnNameCn")]
+        [Newtonsoft.Json.JsonProperty("ColumnNameCn")]
         public string ColumnNameCn{ get; set; }
 
         /// <summary>
         /// 表字段类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColumnType")]
+        [Newtonsoft.Json.JsonProperty("ColumnType")]
         public string ColumnType{ get; set; }
 
         /// <summary>
         /// 表字段描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColumnDescription")]
+        [Newtonsoft.Json.JsonProperty("ColumnDescription")]
         public string ColumnDescription{ get; set; }
 
         /// <summary>
         /// 表名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 表GUID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableGuid")]
+        [Newtonsoft.Json.JsonProperty("TableGuid")]
         public string TableGuid{ get; set; }
 
         /// <summary>
         /// 表归属的数据库名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 表归属的Schema名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
 

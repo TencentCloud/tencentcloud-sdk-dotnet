@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateUserFlowType : AbstractModel
+    public class TemplateUserFlowType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同类型id
         /// </summary>
-        [JsonProperty("UserFlowTypeId")]
+        [Newtonsoft.Json.JsonProperty("UserFlowTypeId")]
         public string UserFlowTypeId{ get; set; }
 
         /// <summary>
         /// 用户合同类型名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 每个合同类型绑定的模板数量	
         /// </summary>
-        [JsonProperty("TemplateNum")]
+        [Newtonsoft.Json.JsonProperty("TemplateNum")]
         public long? TemplateNum{ get; set; }
 
         /// <summary>
         /// 合同类型的具体描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelCreatePrepareFlowResponse : AbstractModel
+    public class ChannelCreatePrepareFlowResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>发起的合同嵌入链接， 可以直接点击进入进行合同发起， 有效期为5分钟</p>
         /// </summary>
-        [JsonProperty("PrepareFlowUrl")]
+        [Newtonsoft.Json.JsonProperty("PrepareFlowUrl")]
         public string PrepareFlowUrl{ get; set; }
 
         /// <summary>
         /// <p>合同发起后预览链接， 注意此时合同并未发起，仅只是展示效果， 有效期为5分钟</p>
         /// </summary>
-        [JsonProperty("PreviewFlowUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewFlowUrl")]
         public string PreviewFlowUrl{ get; set; }
 
         /// <summary>
         /// <p>发起的合同临时Id， 只有当点击进入链接，成功发起合同后， 此Id才有效</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// <p>临时的草稿id（还未实际保存草稿），用户可以记录此字段对应后续页面保存的草稿，若在页面上未保存草稿，则此字段无效。</p>
         /// </summary>
-        [JsonProperty("DraftId")]
+        [Newtonsoft.Json.JsonProperty("DraftId")]
         public string DraftId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

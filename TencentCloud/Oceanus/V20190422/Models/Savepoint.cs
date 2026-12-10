@@ -17,129 +17,127 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Savepoint : AbstractModel
+    public class Savepoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主键</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>版本号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public long? VersionId{ get; set; }
 
         /// <summary>
         /// <p>状态 1: Active; 2: Expired; 3: InProgress; 4: Failed; 5: Timeout</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>大小</p><p>单位：Byte</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// <p>快照类型 1: savepoint；2: checkpoint；3: cancelWithSavepoint</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public long? RecordType{ get; set; }
 
         /// <summary>
         /// <p>运行作业实例的顺序 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobRuntimeId")]
+        [Newtonsoft.Json.JsonProperty("JobRuntimeId")]
         public long? JobRuntimeId{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>固定超时时间</p><p>单位：毫秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// <p>快照 serialId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SerialId")]
+        [Newtonsoft.Json.JsonProperty("SerialId")]
         public string SerialId{ get; set; }
 
         /// <summary>
         /// <p>耗时</p><p>单位：毫秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeConsuming")]
+        [Newtonsoft.Json.JsonProperty("TimeConsuming")]
         public long? TimeConsuming{ get; set; }
 
         /// <summary>
         /// <p>快照路径状态 1：可用；2：不可用；</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PathStatus")]
+        [Newtonsoft.Json.JsonProperty("PathStatus")]
         public long? PathStatus{ get; set; }
 
         /// <summary>
         /// <p>Flink版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlinkVersion")]
+        [Newtonsoft.Json.JsonProperty("FlinkVersion")]
         public string FlinkVersion{ get; set; }
 
         /// <summary>
         /// <p>CheckPoint是否增量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsIncremental")]
+        [Newtonsoft.Json.JsonProperty("IsIncremental")]
         public string IsIncremental{ get; set; }
 
         /// <summary>
         /// <p>checkpoint 大小</p><p>单位：Byte</p>
         /// </summary>
-        [JsonProperty("CheckpointSize")]
+        [Newtonsoft.Json.JsonProperty("CheckpointSize")]
         public long? CheckpointSize{ get; set; }
 
 

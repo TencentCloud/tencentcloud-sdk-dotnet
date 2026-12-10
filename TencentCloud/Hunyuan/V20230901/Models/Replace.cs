@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Replace : AbstractModel
+    public class Replace : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 占位符序号
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 多媒体详情
         /// </summary>
-        [JsonProperty("Multimedia")]
+        [Newtonsoft.Json.JsonProperty("Multimedia")]
         public Multimedia[] Multimedia{ get; set; }
 
 

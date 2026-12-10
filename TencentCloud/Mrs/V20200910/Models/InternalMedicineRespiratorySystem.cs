@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternalMedicineRespiratorySystem : AbstractModel
+    public class InternalMedicineRespiratorySystem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 呼吸系统总体描述
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public KeyValueItem Text{ get; set; }
 
         /// <summary>
         /// 胸廓
         /// </summary>
-        [JsonProperty("Thoracic")]
+        [Newtonsoft.Json.JsonProperty("Thoracic")]
         public KeyValueItem Thoracic{ get; set; }
 
         /// <summary>
         /// 痰量
         /// </summary>
-        [JsonProperty("Sputum")]
+        [Newtonsoft.Json.JsonProperty("Sputum")]
         public KeyValueItem Sputum{ get; set; }
 
         /// <summary>
         /// 肺部叩诊
         /// </summary>
-        [JsonProperty("LungPercussion")]
+        [Newtonsoft.Json.JsonProperty("LungPercussion")]
         public KeyValueItem LungPercussion{ get; set; }
 
         /// <summary>
         /// 肺部听诊其他
         /// </summary>
-        [JsonProperty("LungAuscultation")]
+        [Newtonsoft.Json.JsonProperty("LungAuscultation")]
         public KeyValueItem[] LungAuscultation{ get; set; }
 
 

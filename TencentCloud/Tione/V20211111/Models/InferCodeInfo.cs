@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferCodeInfo : AbstractModel
+    public class InferCodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推理代码所在的cos详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosPathInfo")]
+        [Newtonsoft.Json.JsonProperty("CosPathInfo")]
         public CosPathInfo CosPathInfo{ get; set; }
 
 

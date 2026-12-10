@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CaptchaOperDataTryTimesDistributeUnit : AbstractModel
+    public class CaptchaOperDataTryTimesDistributeUnit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 尝试次数
         /// </summary>
-        [JsonProperty("TryCount")]
+        [Newtonsoft.Json.JsonProperty("TryCount")]
         public long? TryCount{ get; set; }
 
         /// <summary>
         /// 用户请求数量
         /// </summary>
-        [JsonProperty("UserCount")]
+        [Newtonsoft.Json.JsonProperty("UserCount")]
         public long? UserCount{ get; set; }
 
 

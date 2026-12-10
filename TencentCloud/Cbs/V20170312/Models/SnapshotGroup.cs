@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotGroup : AbstractModel
+    public class SnapshotGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 快照组ID。
         /// </summary>
-        [JsonProperty("SnapshotGroupId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupId")]
         public string SnapshotGroupId{ get; set; }
 
         /// <summary>
         /// 快照组类型。NORMAL: 普通快照组，非一致性快照。
         /// </summary>
-        [JsonProperty("SnapshotGroupType")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupType")]
         public string SnapshotGroupType{ get; set; }
 
         /// <summary>
         /// 快照组是否包含系统盘快照。
         /// </summary>
-        [JsonProperty("ContainRootSnapshot")]
+        [Newtonsoft.Json.JsonProperty("ContainRootSnapshot")]
         public bool? ContainRootSnapshot{ get; set; }
 
         /// <summary>
         /// 快照组包含的快照ID列表。
         /// </summary>
-        [JsonProperty("SnapshotIdSet")]
+        [Newtonsoft.Json.JsonProperty("SnapshotIdSet")]
         public string[] SnapshotIdSet{ get; set; }
 
         /// <summary>
@@ -55,63 +53,63 @@ namespace TencentCloud.Cbs.V20170312.Models
         ///     <li>ROLLBACKING: 回滚中</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("SnapshotGroupState")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupState")]
         public string SnapshotGroupState{ get; set; }
 
         /// <summary>
         /// 快照组创建进度。
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public ulong? Percent{ get; set; }
 
         /// <summary>
         /// 快照组创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 快照组最新修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 快照组关联的镜像列表。
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public Image[] Images{ get; set; }
 
         /// <summary>
         /// 快照组名称。
         /// </summary>
-        [JsonProperty("SnapshotGroupName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupName")]
         public string SnapshotGroupName{ get; set; }
 
         /// <summary>
         /// 快照组关联的镜像数量。
         /// </summary>
-        [JsonProperty("ImageCount")]
+        [Newtonsoft.Json.JsonProperty("ImageCount")]
         public ulong? ImageCount{ get; set; }
 
         /// <summary>
         /// 快照组是否永久保留
         /// </summary>
-        [JsonProperty("IsPermanent")]
+        [Newtonsoft.Json.JsonProperty("IsPermanent")]
         public bool? IsPermanent{ get; set; }
 
         /// <summary>
         /// 快照组到期时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeadlineTime")]
+        [Newtonsoft.Json.JsonProperty("DeadlineTime")]
         public string DeadlineTime{ get; set; }
 
         /// <summary>
         /// 来源自动快照策略ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyId")]
         public string AutoSnapshotPolicyId{ get; set; }
 
 

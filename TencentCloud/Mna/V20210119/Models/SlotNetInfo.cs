@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlotNetInfo : AbstractModel
+    public class SlotNetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网卡名</p>
         /// </summary>
-        [JsonProperty("NetInfoName")]
+        [Newtonsoft.Json.JsonProperty("NetInfoName")]
         public string NetInfoName{ get; set; }
 
         /// <summary>
         /// <p>公网IP</p>
         /// </summary>
-        [JsonProperty("PublicIP")]
+        [Newtonsoft.Json.JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
         /// <p>指标数据</p>
         /// </summary>
-        [JsonProperty("Current")]
+        [Newtonsoft.Json.JsonProperty("Current")]
         public float? Current{ get; set; }
 
 

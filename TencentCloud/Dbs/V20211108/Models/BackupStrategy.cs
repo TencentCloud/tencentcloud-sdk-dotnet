@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupStrategy : AbstractModel
+    public class BackupStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全量备份开始时间。周期性的全量备份将在当天该时间开始。
         /// </summary>
-        [JsonProperty("BackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("BackupStartTime")]
         public string BackupStartTime{ get; set; }
 
         /// <summary>
         /// 存储策略。
         /// </summary>
-        [JsonProperty("StorageStrategy")]
+        [Newtonsoft.Json.JsonProperty("StorageStrategy")]
         public StorageStrategy StorageStrategy{ get; set; }
 
         /// <summary>
         /// 备份周期。
         /// </summary>
-        [JsonProperty("BackupPeriod")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriod")]
         public BackupPeriod BackupPeriod{ get; set; }
 
         /// <summary>
         /// 备份方法。目前仅支持 "logical" - 逻辑备份。
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// "single" - 单次备份。
         /// 默认值为"period"。
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public string StrategyType{ get; set; }
 
         /// <summary>
         /// 是否开启增量备份。可能的取值为["true", "false"]。默认值为"true"。
         /// </summary>
-        [JsonProperty("EnableIncrement")]
+        [Newtonsoft.Json.JsonProperty("EnableIncrement")]
         public bool? EnableIncrement{ get; set; }
 
 

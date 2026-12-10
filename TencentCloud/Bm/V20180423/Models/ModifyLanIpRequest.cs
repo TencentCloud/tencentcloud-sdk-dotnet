@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLanIpRequest : AbstractModel
+    public class ModifyLanIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 物理机ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 指定新VPC
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 指定新子网
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 指定新内网IP
         /// </summary>
-        [JsonProperty("LanIp")]
+        [Newtonsoft.Json.JsonProperty("LanIp")]
         public string LanIp{ get; set; }
 
         /// <summary>
         /// 是否需要重启机器，取值 1(需要) 0(不需要)，默认取值0
         /// </summary>
-        [JsonProperty("RebootDevice")]
+        [Newtonsoft.Json.JsonProperty("RebootDevice")]
         public ulong? RebootDevice{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McpServer : AbstractModel
+    public class McpServer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MCP Server ID
         /// </summary>
-        [JsonProperty("McpServerId")]
+        [Newtonsoft.Json.JsonProperty("McpServerId")]
         public string McpServerId{ get; set; }
 
         /// <summary>
         /// MCP Server名称。最大长度：64
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -42,19 +40,19 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>PUBLIC_PACKAGE：公共包安装</li>
         /// <li>AGENT_GENERATED：AI生成</li>
         /// </summary>
-        [JsonProperty("McpServerType")]
+        [Newtonsoft.Json.JsonProperty("McpServerType")]
         public string McpServerType{ get; set; }
 
         /// <summary>
         /// MCP Server图标地址
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// Base64编码后的MCP Server启动命令。最大长度：2048
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
@@ -71,45 +69,45 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>UNKNOWN：表示未知</li>
         /// <li>ENV_ERROR：表示环境错误</li>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// MCP Server访问地址。传输类型 TransportType 为 STREAMABLE_HTTP 时以 /mcp结尾，为 SSE 时以 /sse结尾。
         /// </summary>
-        [JsonProperty("ServerUrl")]
+        [Newtonsoft.Json.JsonProperty("ServerUrl")]
         public string ServerUrl{ get; set; }
 
         /// <summary>
         /// MCP Server配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// MCP Server备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// MCP Server创建时间。按照 ISO8601 标准表示，并且使用 UTC 时间。 
         /// 格式为： YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// MCP Server修改时间。按照 ISO8601 标准表示，并且使用 UTC 时间。 
         /// 格式为： YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// MCP Server环境变量
         /// </summary>
-        [JsonProperty("EnvSet")]
+        [Newtonsoft.Json.JsonProperty("EnvSet")]
         public McpServerEnv[] EnvSet{ get; set; }
 
         /// <summary>
@@ -118,7 +116,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>STREAMABLE_HTTP：HTTP协议的流式传输方式</li>
         /// <li>SSE：Server-Sent Events，服务器发送事件</li>
         /// </summary>
-        [JsonProperty("TransportType")]
+        [Newtonsoft.Json.JsonProperty("TransportType")]
         public string TransportType{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWeeklyReportInfoResponse : AbstractModel
+    public class DescribeWeeklyReportInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号所属公司或个人名称。
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// 机器总数。
         /// </summary>
-        [JsonProperty("MachineNum")]
+        [Newtonsoft.Json.JsonProperty("MachineNum")]
         public ulong? MachineNum{ get; set; }
 
         /// <summary>
         /// 云镜客户端在线数。
         /// </summary>
-        [JsonProperty("OnlineMachineNum")]
+        [Newtonsoft.Json.JsonProperty("OnlineMachineNum")]
         public ulong? OnlineMachineNum{ get; set; }
 
         /// <summary>
         /// 云镜客户端离线数。
         /// </summary>
-        [JsonProperty("OfflineMachineNum")]
+        [Newtonsoft.Json.JsonProperty("OfflineMachineNum")]
         public ulong? OfflineMachineNum{ get; set; }
 
         /// <summary>
         /// 开通云镜专业版数量。
         /// </summary>
-        [JsonProperty("ProVersionMachineNum")]
+        [Newtonsoft.Json.JsonProperty("ProVersionMachineNum")]
         public ulong? ProVersionMachineNum{ get; set; }
 
         /// <summary>
         /// 周报开始时间。
         /// </summary>
-        [JsonProperty("BeginDate")]
+        [Newtonsoft.Json.JsonProperty("BeginDate")]
         public string BeginDate{ get; set; }
 
         /// <summary>
         /// 周报结束时间。
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
@@ -72,43 +70,43 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>MIDDLE：中</li>
         /// <li>LOW：低</li>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 木马记录数。
         /// </summary>
-        [JsonProperty("MalwareNum")]
+        [Newtonsoft.Json.JsonProperty("MalwareNum")]
         public ulong? MalwareNum{ get; set; }
 
         /// <summary>
         /// 异地登录数。
         /// </summary>
-        [JsonProperty("NonlocalLoginNum")]
+        [Newtonsoft.Json.JsonProperty("NonlocalLoginNum")]
         public ulong? NonlocalLoginNum{ get; set; }
 
         /// <summary>
         /// 密码破解成功数。
         /// </summary>
-        [JsonProperty("BruteAttackSuccessNum")]
+        [Newtonsoft.Json.JsonProperty("BruteAttackSuccessNum")]
         public ulong? BruteAttackSuccessNum{ get; set; }
 
         /// <summary>
         /// 漏洞数。
         /// </summary>
-        [JsonProperty("VulNum")]
+        [Newtonsoft.Json.JsonProperty("VulNum")]
         public ulong? VulNum{ get; set; }
 
         /// <summary>
         /// 导出文件下载地址。
         /// </summary>
-        [JsonProperty("DownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("DownloadUrl")]
         public string DownloadUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

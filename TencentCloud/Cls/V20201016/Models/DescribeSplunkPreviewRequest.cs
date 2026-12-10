@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSplunkPreviewRequest : AbstractModel
+    public class DescribeSplunkPreviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志主题id。- 通过<a href="https://cloud.tencent.com/document/product/614/56454">获取日志主题列表</a>获取日志主题Id。</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>splunk投递任务-元信息</p>
         /// </summary>
-        [JsonProperty("MetadataInfo")]
+        [Newtonsoft.Json.JsonProperty("MetadataInfo")]
         public MetadataInfo MetadataInfo{ get; set; }
 
         /// <summary>
         /// <p>splunk投递任务-投递 splunk过滤原始日志语句</p>
         /// </summary>
-        [JsonProperty("DSLFilter")]
+        [Newtonsoft.Json.JsonProperty("DSLFilter")]
         public string DSLFilter{ get; set; }
 
 

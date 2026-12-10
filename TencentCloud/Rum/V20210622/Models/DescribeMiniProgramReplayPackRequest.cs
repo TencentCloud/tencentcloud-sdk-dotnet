@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMiniProgramReplayPackRequest : AbstractModel
+    public class DescribeMiniProgramReplayPackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>回放包hash（sha256前16位hex）</p>
         /// </summary>
-        [JsonProperty("BundleHash")]
+        [Newtonsoft.Json.JsonProperty("BundleHash")]
         public string BundleHash{ get; set; }
 
 

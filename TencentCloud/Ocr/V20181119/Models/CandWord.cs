@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CandWord : AbstractModel
+    public class CandWord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 候选字符集的单词信息（包括单词Character和单词置信度confidence）
         /// </summary>
-        [JsonProperty("CandWords")]
+        [Newtonsoft.Json.JsonProperty("CandWords")]
         public Words[] CandWords{ get; set; }
 
 

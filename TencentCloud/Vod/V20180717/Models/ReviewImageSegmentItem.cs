@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReviewImageSegmentItem : AbstractModel
+    public class ReviewImageSegmentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 嫌疑片段涉及令人反感的信息的分数。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>review：疑似违规，建议复审；</li>
         /// <li>block：确认违规，建议封禁。</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Illegal：违法；</li>
         /// <li>Abuse：谩骂。</li>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 违规子标签。
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
         /// <summary>
@@ -61,25 +59,25 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Image：画面上的人物或图标；</li>
         /// <li>OCR：画面上的文字。</li>
         /// </summary>
-        [JsonProperty("Form")]
+        [Newtonsoft.Json.JsonProperty("Form")]
         public string Form{ get; set; }
 
         /// <summary>
         /// 嫌疑人物、图标或文字出现的区域坐标 (像素级)，[x1, y1, x2, y2]，即左上角坐标、右下角坐标。
         /// </summary>
-        [JsonProperty("AreaCoordSet")]
+        [Newtonsoft.Json.JsonProperty("AreaCoordSet")]
         public long?[] AreaCoordSet{ get; set; }
 
         /// <summary>
         /// 当 Form 为 OCR 时有效，表示识别出来的 OCR 文本内容。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 当 Form 为 OCR 时有效，表示嫌疑片段命中的违规关键词列表。
         /// </summary>
-        [JsonProperty("KeywordSet")]
+        [Newtonsoft.Json.JsonProperty("KeywordSet")]
         public string[] KeywordSet{ get; set; }
 
 

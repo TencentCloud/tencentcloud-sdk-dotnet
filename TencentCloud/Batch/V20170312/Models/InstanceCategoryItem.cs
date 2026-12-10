@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceCategoryItem : AbstractModel
+    public class InstanceCategoryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例类型名
         /// </summary>
-        [JsonProperty("InstanceCategory")]
+        [Newtonsoft.Json.JsonProperty("InstanceCategory")]
         public string InstanceCategory{ get; set; }
 
         /// <summary>
         /// 实例族列表
         /// </summary>
-        [JsonProperty("InstanceFamilySet")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamilySet")]
         public string[] InstanceFamilySet{ get; set; }
 
 

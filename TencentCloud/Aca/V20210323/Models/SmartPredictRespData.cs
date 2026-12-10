@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartPredictRespData : AbstractModel
+    public class SmartPredictRespData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 诊断辅助内容
         /// </summary>
-        [JsonProperty("DiagnosisInfo")]
+        [Newtonsoft.Json.JsonProperty("DiagnosisInfo")]
         public DiagnosisInfo DiagnosisInfo{ get; set; }
 
         /// <summary>
         /// 用药风险信息
         /// </summary>
-        [JsonProperty("RationalDrugInfo")]
+        [Newtonsoft.Json.JsonProperty("RationalDrugInfo")]
         public RationalDrugInfo RationalDrugInfo{ get; set; }
 
 

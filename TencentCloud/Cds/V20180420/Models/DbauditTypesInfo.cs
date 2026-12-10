@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cds.V20180420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DbauditTypesInfo : AbstractModel
+    public class DbauditTypesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规格描述
         /// </summary>
-        [JsonProperty("InstanceVersionName")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersionName")]
         public string InstanceVersionName{ get; set; }
 
         /// <summary>
         /// 规格名称
         /// </summary>
-        [JsonProperty("InstanceVersionKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersionKey")]
         public string InstanceVersionKey{ get; set; }
 
         /// <summary>
         /// 最大吞吐量
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public ulong? Qps{ get; set; }
 
         /// <summary>
         /// 最大实例数
         /// </summary>
-        [JsonProperty("MaxInstances")]
+        [Newtonsoft.Json.JsonProperty("MaxInstances")]
         public ulong? MaxInstances{ get; set; }
 
         /// <summary>
         /// 入库速率（每小时）
         /// </summary>
-        [JsonProperty("InsertSpeed")]
+        [Newtonsoft.Json.JsonProperty("InsertSpeed")]
         public ulong? InsertSpeed{ get; set; }
 
         /// <summary>
         /// 最大在线存储量，单位：条
         /// </summary>
-        [JsonProperty("OnlineStorageCapacity")]
+        [Newtonsoft.Json.JsonProperty("OnlineStorageCapacity")]
         public ulong? OnlineStorageCapacity{ get; set; }
 
         /// <summary>
         /// 最大归档存储量，单位：条
         /// </summary>
-        [JsonProperty("ArchivingStorageCapacity")]
+        [Newtonsoft.Json.JsonProperty("ArchivingStorageCapacity")]
         public ulong? ArchivingStorageCapacity{ get; set; }
 
 

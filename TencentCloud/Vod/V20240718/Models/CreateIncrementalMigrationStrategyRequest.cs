@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIncrementalMigrationStrategyRequest : AbstractModel
+    public class CreateIncrementalMigrationStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>点播[专业版](/document/product/266/115396)[应用](/document/product/266/14574) ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// 策略生效的存储桶 ID。
         /// </summary>
-        [JsonProperty("BucketId")]
+        [Newtonsoft.Json.JsonProperty("BucketId")]
         public string BucketId{ get; set; }
 
         /// <summary>
         /// 增量迁移策略名称，名称长度不超过100个字符，允许的字符为：`中文、英文、0-9、_、-`。
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// 源站类型。取值有：
         /// <li>HTTP：HTTP 源。</li>
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
         /// 增量迁移 HTTP 回源源站配置，当 OriginType 取值 `HTTP` 时必填。
         /// </summary>
-        [JsonProperty("HttpOriginConfig")]
+        [Newtonsoft.Json.JsonProperty("HttpOriginConfig")]
         public IncrementalMigrationHttpOriginConfig HttpOriginConfig{ get; set; }
 
 

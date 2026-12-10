@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTWeTalkActiveStatusRequest : AbstractModel
+    public class GetTWeTalkActiveStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备列表， 产品ID_设备名称
         /// </summary>
-        [JsonProperty("DeviceIds")]
+        [Newtonsoft.Json.JsonProperty("DeviceIds")]
         public string[] DeviceIds{ get; set; }
 
 

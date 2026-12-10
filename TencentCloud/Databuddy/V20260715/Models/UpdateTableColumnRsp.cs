@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTableColumnRsp : AbstractModel
+    public class UpdateTableColumnRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 整体结果，true表示全部成功
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
         /// <summary>
         /// 失败的字段列表（部分成功场景），全部成功时为空
         /// </summary>
-        [JsonProperty("FailedColumns")]
+        [Newtonsoft.Json.JsonProperty("FailedColumns")]
         public ColumnErrorMessages[] FailedColumns{ get; set; }
 
 

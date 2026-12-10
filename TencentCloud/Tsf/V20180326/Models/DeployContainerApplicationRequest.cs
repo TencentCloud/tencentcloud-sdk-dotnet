@@ -17,401 +17,399 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployContainerApplicationRequest : AbstractModel
+    public class DeployContainerApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用ID</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// <p>可观测配置</p>
         /// </summary>
-        [JsonProperty("ObservabilityConfig")]
+        [Newtonsoft.Json.JsonProperty("ObservabilityConfig")]
         public ContainerGroupObservabilityConfig ObservabilityConfig{ get; set; }
 
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>部署组ID，分组唯一标识</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>业务容器的环境变量参数</p>
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public Env[] Envs{ get; set; }
 
         /// <summary>
         /// <p>业务容器的挂载信息</p>
         /// </summary>
-        [JsonProperty("VolumeMountInfoList")]
+        [Newtonsoft.Json.JsonProperty("VolumeMountInfoList")]
         public VolumeMountInfo[] VolumeMountInfoList{ get; set; }
 
         /// <summary>
         /// <p>业务主容器生命周期钩子列表</p>
         /// </summary>
-        [JsonProperty("LifeCycleHookList")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleHookList")]
         public LifeCycleHook[] LifeCycleHookList{ get; set; }
 
         /// <summary>
         /// <p>附属容器列表</p>
         /// </summary>
-        [JsonProperty("AdditionalContainerList")]
+        [Newtonsoft.Json.JsonProperty("AdditionalContainerList")]
         public ContainerInfo[] AdditionalContainerList{ get; set; }
 
         /// <summary>
         /// <p>容器卷信息</p>
         /// </summary>
-        [JsonProperty("VolumeInfoList")]
+        [Newtonsoft.Json.JsonProperty("VolumeInfoList")]
         public VolumeInfo[] VolumeInfoList{ get; set; }
 
         /// <summary>
         /// <p>Service访问配置列表</p>
         /// </summary>
-        [JsonProperty("ServiceSettingList")]
+        [Newtonsoft.Json.JsonProperty("ServiceSettingList")]
         public ServiceSetting[] ServiceSettingList{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>部署组名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>容器类型</p>
         /// </summary>
-        [JsonProperty("ContainerKind")]
+        [Newtonsoft.Json.JsonProperty("ContainerKind")]
         public string ContainerKind{ get; set; }
 
         /// <summary>
         /// <p>业务容器的 镜像Server ccr.ccs.tencentyun.com</p>
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string Server{ get; set; }
 
         /// <summary>
         /// <p>业务容器的镜像名</p>
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// <p>仓库类型</p>
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public string RepoType{ get; set; }
 
         /// <summary>
         /// <p>TCR仓库信息</p>
         /// </summary>
-        [JsonProperty("TcrRepoInfo")]
+        [Newtonsoft.Json.JsonProperty("TcrRepoInfo")]
         public TcrRepoInfo TcrRepoInfo{ get; set; }
 
         /// <summary>
         /// <p>容器访问凭证名称</p>
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// <p>业务容器的镜像版本号</p>
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// <p>健康检查</p>
         /// </summary>
-        [JsonProperty("HealthCheckSettings")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckSettings")]
         public HealthCheckSettings HealthCheckSettings{ get; set; }
 
         /// <summary>
         /// <p>业务容器的 cpu  request</p>
         /// </summary>
-        [JsonProperty("CpuRequest")]
+        [Newtonsoft.Json.JsonProperty("CpuRequest")]
         public string CpuRequest{ get; set; }
 
         /// <summary>
         /// <p>业务容器的 cpu limit</p>
         /// </summary>
-        [JsonProperty("CpuLimit")]
+        [Newtonsoft.Json.JsonProperty("CpuLimit")]
         public string CpuLimit{ get; set; }
 
         /// <summary>
         /// <p>业务容器的 mem request</p>
         /// </summary>
-        [JsonProperty("MemRequest")]
+        [Newtonsoft.Json.JsonProperty("MemRequest")]
         public string MemRequest{ get; set; }
 
         /// <summary>
         /// <p>业务容器的 mem limit</p>
         /// </summary>
-        [JsonProperty("MemLimit")]
+        [Newtonsoft.Json.JsonProperty("MemLimit")]
         public string MemLimit{ get; set; }
 
         /// <summary>
         /// <p>业务容器的 jvm 参数</p>
         /// </summary>
-        [JsonProperty("JvmOpts")]
+        [Newtonsoft.Json.JsonProperty("JvmOpts")]
         public string JvmOpts{ get; set; }
 
         /// <summary>
         /// <p>是否为初始化容器 业务主容器不能为初始化容</p>
         /// </summary>
-        [JsonProperty("InitContainerEnable")]
+        [Newtonsoft.Json.JsonProperty("InitContainerEnable")]
         public bool? InitContainerEnable{ get; set; }
 
         /// <summary>
         /// <p>业务主容器是否为特权容器</p>
         /// </summary>
-        [JsonProperty("PrivilegeContainerEnable")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeContainerEnable")]
         public bool? PrivilegeContainerEnable{ get; set; }
 
         /// <summary>
         /// <p>业务主容器运行命令(转base64)</p>
         /// </summary>
-        [JsonProperty("RunCommand")]
+        [Newtonsoft.Json.JsonProperty("RunCommand")]
         public string RunCommand{ get; set; }
 
         /// <summary>
         /// <p>业务主容器运行参数(转base64)</p>
         /// </summary>
-        [JsonProperty("RunArg")]
+        [Newtonsoft.Json.JsonProperty("RunArg")]
         public string RunArg{ get; set; }
 
         /// <summary>
         /// <p>实例数量</p>
         /// </summary>
-        [JsonProperty("InstanceNum")]
+        [Newtonsoft.Json.JsonProperty("InstanceNum")]
         public long? InstanceNum{ get; set; }
 
         /// <summary>
         /// <p>调度策略</p>
         /// </summary>
-        [JsonProperty("SchedulingStrategy")]
+        [Newtonsoft.Json.JsonProperty("SchedulingStrategy")]
         public SchedulingStrategy SchedulingStrategy{ get; set; }
 
         /// <summary>
         /// <p>重启策略</p>
         /// </summary>
-        [JsonProperty("RestartPolicy")]
+        [Newtonsoft.Json.JsonProperty("RestartPolicy")]
         public string RestartPolicy{ get; set; }
 
         /// <summary>
         /// <p>服务治理配置</p>
         /// </summary>
-        [JsonProperty("ServiceSpecEncode")]
+        [Newtonsoft.Json.JsonProperty("ServiceSpecEncode")]
         public string ServiceSpecEncode{ get; set; }
 
         /// <summary>
         /// <p>istio容器的 mem Request</p>
         /// </summary>
-        [JsonProperty("IstioMemRequest")]
+        [Newtonsoft.Json.JsonProperty("IstioMemRequest")]
         public string IstioMemRequest{ get; set; }
 
         /// <summary>
         /// <p>istio容器的 cpu Request</p>
         /// </summary>
-        [JsonProperty("IstioCpuRequest")]
+        [Newtonsoft.Json.JsonProperty("IstioCpuRequest")]
         public string IstioCpuRequest{ get; set; }
 
         /// <summary>
         /// <p>istio容器的 mem Limit</p>
         /// </summary>
-        [JsonProperty("IstioMemLimit")]
+        [Newtonsoft.Json.JsonProperty("IstioMemLimit")]
         public string IstioMemLimit{ get; set; }
 
         /// <summary>
         /// <p>istio容器的 cpu Limit</p>
         /// </summary>
-        [JsonProperty("IstioCpuLimit")]
+        [Newtonsoft.Json.JsonProperty("IstioCpuLimit")]
         public string IstioCpuLimit{ get; set; }
 
         /// <summary>
         /// <p>服务治理配置</p>
         /// </summary>
-        [JsonProperty("ServiceGovernanceConfig")]
+        [Newtonsoft.Json.JsonProperty("ServiceGovernanceConfig")]
         public ContainerGroupServiceGovernanceConfig ServiceGovernanceConfig{ get; set; }
 
         /// <summary>
         /// <p>agent容器的 mem Request</p>
         /// </summary>
-        [JsonProperty("AgentMemRequest")]
+        [Newtonsoft.Json.JsonProperty("AgentMemRequest")]
         public string AgentMemRequest{ get; set; }
 
         /// <summary>
         /// <p>agent容器的 cpu Request</p>
         /// </summary>
-        [JsonProperty("AgentCpuRequest")]
+        [Newtonsoft.Json.JsonProperty("AgentCpuRequest")]
         public string AgentCpuRequest{ get; set; }
 
         /// <summary>
         /// <p>agent容器的 mem Limit</p>
         /// </summary>
-        [JsonProperty("AgentMemLimit")]
+        [Newtonsoft.Json.JsonProperty("AgentMemLimit")]
         public string AgentMemLimit{ get; set; }
 
         /// <summary>
         /// <p>agent容器的 cpu Limit</p>
         /// </summary>
-        [JsonProperty("AgentCpuLimit")]
+        [Newtonsoft.Json.JsonProperty("AgentCpuLimit")]
         public string AgentCpuLimit{ get; set; }
 
         /// <summary>
         /// <p>发布策略(0表示快速更新，1表示滚动更新。默认值为0)</p>
         /// </summary>
-        [JsonProperty("UpdateType")]
+        [Newtonsoft.Json.JsonProperty("UpdateType")]
         public long? UpdateType{ get; set; }
 
         /// <summary>
         /// <p>更新间隔,单位秒</p>
         /// </summary>
-        [JsonProperty("UpdateIvl")]
+        [Newtonsoft.Json.JsonProperty("UpdateIvl")]
         public long? UpdateIvl{ get; set; }
 
         /// <summary>
         /// <p>对应更新策略和策略配置参数</p>
         /// </summary>
-        [JsonProperty("MaxSurge")]
+        [Newtonsoft.Json.JsonProperty("MaxSurge")]
         public string MaxSurge{ get; set; }
 
         /// <summary>
         /// <p>对应更新策略和策略配置参数</p>
         /// </summary>
-        [JsonProperty("MaxUnavailable")]
+        [Newtonsoft.Json.JsonProperty("MaxUnavailable")]
         public string MaxUnavailable{ get; set; }
 
         /// <summary>
         /// <p>预热参数配置</p>
         /// </summary>
-        [JsonProperty("WarmupSetting")]
+        [Newtonsoft.Json.JsonProperty("WarmupSetting")]
         public WarmupSetting WarmupSetting{ get; set; }
 
         /// <summary>
         /// <p>配置模版ID</p>
         /// </summary>
-        [JsonProperty("ConfigTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ConfigTemplateId")]
         public string ConfigTemplateId{ get; set; }
 
         /// <summary>
         /// <p>配置模版Version</p>
         /// </summary>
-        [JsonProperty("ConfigTemplateVersion")]
+        [Newtonsoft.Json.JsonProperty("ConfigTemplateVersion")]
         public long? ConfigTemplateVersion{ get; set; }
 
         /// <summary>
         /// <p>是否清除数据卷信息</p>
         /// </summary>
-        [JsonProperty("VolumeClean")]
+        [Newtonsoft.Json.JsonProperty("VolumeClean")]
         public bool? VolumeClean{ get; set; }
 
         /// <summary>
         /// <p>命名空间Id</p>
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// <p>是否部署agent容器</p>
         /// </summary>
-        [JsonProperty("DeployAgent")]
+        [Newtonsoft.Json.JsonProperty("DeployAgent")]
         public bool? DeployAgent{ get; set; }
 
         /// <summary>
         /// <p>javaagent信息: SERVICE_AGENT/OT_AGENT</p>
         /// </summary>
-        [JsonProperty("AgentProfileList")]
+        [Newtonsoft.Json.JsonProperty("AgentProfileList")]
         public AgentProfile[] AgentProfileList{ get; set; }
 
         /// <summary>
         /// <p>是否清除Service信息</p>
         /// </summary>
-        [JsonProperty("ServiceClean")]
+        [Newtonsoft.Json.JsonProperty("ServiceClean")]
         public bool? ServiceClean{ get; set; }
 
         /// <summary>
         /// <p>是否清除Env信息</p>
         /// </summary>
-        [JsonProperty("EnvClean")]
+        [Newtonsoft.Json.JsonProperty("EnvClean")]
         public bool? EnvClean{ get; set; }
 
         /// <summary>
         /// <p>本次部署的描述信息</p>
         /// </summary>
-        [JsonProperty("DeployDesc")]
+        [Newtonsoft.Json.JsonProperty("DeployDesc")]
         public string DeployDesc{ get; set; }
 
         /// <summary>
         /// <p>k8s命名空间名称</p>
         /// </summary>
-        [JsonProperty("K8sNamespaceName")]
+        [Newtonsoft.Json.JsonProperty("K8sNamespaceName")]
         public string K8sNamespaceName{ get; set; }
 
         /// <summary>
         /// <p>是否启用静态IP</p>
         /// </summary>
-        [JsonProperty("StaticIpEnabled")]
+        [Newtonsoft.Json.JsonProperty("StaticIpEnabled")]
         public bool? StaticIpEnabled{ get; set; }
 
         /// <summary>
         /// <p>启动策略[OrderedReady/Parallel]</p>
         /// </summary>
-        [JsonProperty("PodManagementPolicyType")]
+        [Newtonsoft.Json.JsonProperty("PodManagementPolicyType")]
         public string PodManagementPolicyType{ get; set; }
 
         /// <summary>
         /// <p>滚动更新分区序号</p>
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public long? Partition{ get; set; }
 
         /// <summary>
         /// <p>是否是增量部署，增量部署只运行增量覆盖一级参数，不支持对一级参数中的子参数进行增量更新，例如更新VolumeMountInfoList时必须传入VolumeMountInfoList更新后的全量参数</p>
         /// </summary>
-        [JsonProperty("IncrementalDeployment")]
+        [Newtonsoft.Json.JsonProperty("IncrementalDeployment")]
         public bool? IncrementalDeployment{ get; set; }
 
         /// <summary>
         /// <p>是否不立即启动</p>
         /// </summary>
-        [JsonProperty("DoNotStart")]
+        [Newtonsoft.Json.JsonProperty("DoNotStart")]
         public bool? DoNotStart{ get; set; }
 
         /// <summary>
         /// <p>镜像Secret列表</p>
         /// </summary>
-        [JsonProperty("ImagePullSecretList")]
+        [Newtonsoft.Json.JsonProperty("ImagePullSecretList")]
         public string[] ImagePullSecretList{ get; set; }
 
         /// <summary>
         /// <p>用于区分使用sidecar的版本是稳定版还是发行版</p><p>枚举值：</p><ul><li>stable： sidecar稳定版</li><li>release： sidecar发行版</li></ul>
         /// </summary>
-        [JsonProperty("MeshSidecarVersion")]
+        [Newtonsoft.Json.JsonProperty("MeshSidecarVersion")]
         public string MeshSidecarVersion{ get; set; }
 
 

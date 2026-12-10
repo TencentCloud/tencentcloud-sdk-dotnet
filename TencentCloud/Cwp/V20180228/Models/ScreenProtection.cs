@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScreenProtection : AbstractModel
+    public class ScreenProtection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型值：文件查杀，暴力破解，漏洞扫描，基线检测
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 漏洞扫描: 0:从未检测过，或0资产付费情况, 1:存在漏洞风险, 2:无风险；
         /// 基线检测: 0:从未检测过，或0资产付费情况, 1:存在基线风险,2:无风险；
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

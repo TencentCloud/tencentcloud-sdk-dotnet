@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralSKU : AbstractModel
+    public class GeneralSKU : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规格标识
         /// </summary>
-        [JsonProperty("SkuCode")]
+        [Newtonsoft.Json.JsonProperty("SkuCode")]
         public string SkuCode{ get; set; }
 
         /// <summary>
         /// 是否可售卖
         /// </summary>
-        [JsonProperty("OnSale")]
+        [Newtonsoft.Json.JsonProperty("OnSale")]
         public bool? OnSale{ get; set; }
 
         /// <summary>
         /// TPS上限
         /// </summary>
-        [JsonProperty("TpsLimit")]
+        [Newtonsoft.Json.JsonProperty("TpsLimit")]
         public long? TpsLimit{ get; set; }
 
         /// <summary>
         /// 主题数免费额度
         /// </summary>
-        [JsonProperty("TopicNumLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumLimit")]
         public long? TopicNumLimit{ get; set; }
 
         /// <summary>
         /// 主题数上限
         /// </summary>
-        [JsonProperty("TopicNumUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumUpperLimit")]
         public long? TopicNumUpperLimit{ get; set; }
 
         /// <summary>
         /// 计费项信息
         /// </summary>
-        [JsonProperty("PriceTags")]
+        [Newtonsoft.Json.JsonProperty("PriceTags")]
         public PriceTag[] PriceTags{ get; set; }
 
         /// <summary>
         /// 存储节点个数
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
 

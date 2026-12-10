@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayFakeWechatOfficial : AbstractModel
+    public class DisplayFakeWechatOfficial : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主键ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 公共字段
         /// </summary>
-        [JsonProperty("DisplayToolCommon")]
+        [Newtonsoft.Json.JsonProperty("DisplayToolCommon")]
         public DisplayToolCommon DisplayToolCommon{ get; set; }
 
         /// <summary>
         /// 仿冒公众号名称
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// 公众号ID
         /// </summary>
-        [JsonProperty("WechatId")]
+        [Newtonsoft.Json.JsonProperty("WechatId")]
         public string WechatId{ get; set; }
 
         /// <summary>
         /// 头像
         /// </summary>
-        [JsonProperty("Avatar")]
+        [Newtonsoft.Json.JsonProperty("Avatar")]
         public string Avatar{ get; set; }
 
         /// <summary>
         /// 二维码
         /// </summary>
-        [JsonProperty("QrCode")]
+        [Newtonsoft.Json.JsonProperty("QrCode")]
         public string QrCode{ get; set; }
 
         /// <summary>
         /// 处置状态：0-待处理 1-处理中 2-已处理
         /// </summary>
-        [JsonProperty("HandlingStatus")]
+        [Newtonsoft.Json.JsonProperty("HandlingStatus")]
         public long? HandlingStatus{ get; set; }
 
         /// <summary>
         /// 关停状态：0-(默认状态) 1-关停审核中 2-已拦截 3-已拒绝 4-下线流程中 5-已下线 6-下线失败
         /// </summary>
-        [JsonProperty("ShutdownStatus")]
+        [Newtonsoft.Json.JsonProperty("ShutdownStatus")]
         public long? ShutdownStatus{ get; set; }
 
         /// <summary>
         /// 关停时间
         /// </summary>
-        [JsonProperty("ShutdownTime")]
+        [Newtonsoft.Json.JsonProperty("ShutdownTime")]
         public string ShutdownTime{ get; set; }
 
 

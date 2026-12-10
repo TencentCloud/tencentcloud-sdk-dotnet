@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClientJoinIncreaseListRequest : AbstractModel
+    public class DescribeClientJoinIncreaseListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户UIN列表
         /// </summary>
-        [JsonProperty("ClientUins")]
+        [Newtonsoft.Json.JsonProperty("ClientUins")]
         public string[] ClientUins{ get; set; }
 
 

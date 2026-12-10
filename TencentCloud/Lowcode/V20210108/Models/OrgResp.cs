@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrgResp : AbstractModel
+    public class OrgResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部门id
         /// </summary>
-        [JsonProperty("OrgId")]
+        [Newtonsoft.Json.JsonProperty("OrgId")]
         public string OrgId{ get; set; }
 
         /// <summary>
         /// 部门名称
         /// </summary>
-        [JsonProperty("OrgName")]
+        [Newtonsoft.Json.JsonProperty("OrgName")]
         public string OrgName{ get; set; }
 
         /// <summary>
         /// 部门标识
         /// </summary>
-        [JsonProperty("OrgIdentity")]
+        [Newtonsoft.Json.JsonProperty("OrgIdentity")]
         public string OrgIdentity{ get; set; }
 
         /// <summary>
         /// 部门层级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 主键字段
         /// </summary>
-        [JsonProperty("PrimaryColumn")]
+        [Newtonsoft.Json.JsonProperty("PrimaryColumn")]
         public string PrimaryColumn{ get; set; }
 
 

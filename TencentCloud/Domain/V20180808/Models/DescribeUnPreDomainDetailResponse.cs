@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUnPreDomainDetailResponse : AbstractModel
+    public class DescribeUnPreDomainDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 预约人数
         /// </summary>
-        [JsonProperty("PreCount")]
+        [Newtonsoft.Json.JsonProperty("PreCount")]
         public long? PreCount{ get; set; }
 
         /// <summary>
         /// 域名注册时间 
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("RegTime")]
+        [Newtonsoft.Json.JsonProperty("RegTime")]
         public string RegTime{ get; set; }
 
         /// <summary>
         /// 域名删除时间 
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("DeleteTime")]
+        [Newtonsoft.Json.JsonProperty("DeleteTime")]
         public string DeleteTime{ get; set; }
 
         /// <summary>
         /// 到期时间 
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
@@ -62,43 +60,43 @@ namespace TencentCloud.Domain.V20180808.Models
         ///  bid：出价
         /// noAction：无法操作
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 域名价格 单位元
         /// </summary>
-        [JsonProperty("CurrentPrice")]
+        [Newtonsoft.Json.JsonProperty("CurrentPrice")]
         public float? CurrentPrice{ get; set; }
 
         /// <summary>
         /// 域名保证金 单位元
         /// </summary>
-        [JsonProperty("AppointBondPrice")]
+        [Newtonsoft.Json.JsonProperty("AppointBondPrice")]
         public float? AppointBondPrice{ get; set; }
 
         /// <summary>
         /// 是否已经预约
         /// </summary>
-        [JsonProperty("IsAppoint")]
+        [Newtonsoft.Json.JsonProperty("IsAppoint")]
         public bool? IsAppoint{ get; set; }
 
         /// <summary>
         /// 业务ID
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
         /// <summary>
         /// 是否为原持有者域名
         /// </summary>
-        [JsonProperty("IsDomainUser")]
+        [Newtonsoft.Json.JsonProperty("IsDomainUser")]
         public bool? IsDomainUser{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

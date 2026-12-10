@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddAlarmProcessRecordRequest : AbstractModel
+    public class AddAlarmProcessRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 处理记录项
         /// </summary>
-        [JsonProperty("RecordSet")]
+        [Newtonsoft.Json.JsonProperty("RecordSet")]
         public ProcessRecordInfo[] RecordSet{ get; set; }
 
         /// <summary>
         /// 工作空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 应用token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
         /// <summary>
         /// 非孪生平台外部应用appid
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public long? ApplicationId{ get; set; }
 
         /// <summary>
         /// 此字段填写的是非孪生中台的用户id（多个用逗号分隔），如果是非孪生中台用户必填该字段
         /// </summary>
-        [JsonProperty("ExtendOne")]
+        [Newtonsoft.Json.JsonProperty("ExtendOne")]
         public string ExtendOne{ get; set; }
 
 

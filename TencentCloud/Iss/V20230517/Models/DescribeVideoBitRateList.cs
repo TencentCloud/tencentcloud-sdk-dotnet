@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVideoBitRateList : AbstractModel
+    public class DescribeVideoBitRateList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道码率列表
         /// </summary>
-        [JsonProperty("BitRates")]
+        [Newtonsoft.Json.JsonProperty("BitRates")]
         public BitRateInfo[] BitRates{ get; set; }
 
 

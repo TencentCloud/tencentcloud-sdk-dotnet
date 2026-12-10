@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Package : AbstractModel
+    public class Package : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AppID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 资源包唯一ID
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// 资源包名称
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 资源包类型
         /// CCU-计算资源包，DISK-存储资源包
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// 资源包套餐版本
         /// base-基础，common-通用，enterprise-企业
         /// </summary>
-        [JsonProperty("PackageVersion")]
+        [Newtonsoft.Json.JsonProperty("PackageVersion")]
         public string PackageVersion{ get; set; }
 
         /// <summary>
         /// 资源包使用地域
         /// china-中国内地通用，overseas-港澳台及海外通用
         /// </summary>
-        [JsonProperty("PackageRegion")]
+        [Newtonsoft.Json.JsonProperty("PackageRegion")]
         public string PackageRegion{ get; set; }
 
         /// <summary>
@@ -72,49 +70,49 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// apply_refund-申请退费中；
         /// refund-已退费。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 资源包总量
         /// </summary>
-        [JsonProperty("PackageTotalSpec")]
+        [Newtonsoft.Json.JsonProperty("PackageTotalSpec")]
         public float? PackageTotalSpec{ get; set; }
 
         /// <summary>
         /// 资源包已使用量
         /// </summary>
-        [JsonProperty("PackageUsedSpec")]
+        [Newtonsoft.Json.JsonProperty("PackageUsedSpec")]
         public float? PackageUsedSpec{ get; set; }
 
         /// <summary>
         /// 是否还有库存余量
         /// </summary>
-        [JsonProperty("HasQuota")]
+        [Newtonsoft.Json.JsonProperty("HasQuota")]
         public bool? HasQuota{ get; set; }
 
         /// <summary>
         /// 绑定实例信息
         /// </summary>
-        [JsonProperty("BindInstanceInfos")]
+        [Newtonsoft.Json.JsonProperty("BindInstanceInfos")]
         public BindInstanceInfo[] BindInstanceInfos{ get; set; }
 
         /// <summary>
         /// 生效时间：2022-07-01 00:00:00
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 失效时间：2022-08-01 00:00:00
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 资源包历史绑定（已解绑）实例信息
         /// </summary>
-        [JsonProperty("HistoryBindResourceInfos")]
+        [Newtonsoft.Json.JsonProperty("HistoryBindResourceInfos")]
         public BindInstanceInfo[] HistoryBindResourceInfos{ get; set; }
 
 

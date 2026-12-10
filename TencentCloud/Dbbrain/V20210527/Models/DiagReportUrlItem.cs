@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiagReportUrlItem : AbstractModel
+    public class DiagReportUrlItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异步任务ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AsyncRequestId")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestId")]
         public long? AsyncRequestId{ get; set; }
 
         /// <summary>
         /// 报告下载地址。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReportUrl")]
+        [Newtonsoft.Json.JsonProperty("ReportUrl")]
         public string ReportUrl{ get; set; }
 
         /// <summary>
         /// 链接过期时间，Unix时间戳（秒），-1表示永不过期。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
 

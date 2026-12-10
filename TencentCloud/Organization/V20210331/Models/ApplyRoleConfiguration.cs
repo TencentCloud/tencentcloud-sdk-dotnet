@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyRoleConfiguration : AbstractModel
+    public class ApplyRoleConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>权限配置 ID</p>
         /// </summary>
-        [JsonProperty("RoleConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationId")]
         public string RoleConfigurationId{ get; set; }
 
         /// <summary>
         /// <p>权限配置名称</p>
         /// </summary>
-        [JsonProperty("RoleConfigurationName")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationName")]
         public string RoleConfigurationName{ get; set; }
 
         /// <summary>
         /// <p>说明</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMRisks : AbstractModel
+    public class LLMRisks : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分数
         /// </summary>
-        [JsonProperty("Risks")]
+        [Newtonsoft.Json.JsonProperty("Risks")]
         public ClawRiskItem[] Risks{ get; set; }
 
 

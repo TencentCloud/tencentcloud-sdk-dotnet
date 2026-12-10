@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamAuthRequest : AbstractModel
+    public class DescribeStreamAuthRequest : TencentCloud.Common.AbstractModel
     {
         
 

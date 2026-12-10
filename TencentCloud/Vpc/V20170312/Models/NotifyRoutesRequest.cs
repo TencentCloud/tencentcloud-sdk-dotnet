@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotifyRoutesRequest : AbstractModel
+    public class NotifyRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由表唯一ID。
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// 路由策略唯一ID。
         /// </summary>
-        [JsonProperty("RouteItemIds")]
+        [Newtonsoft.Json.JsonProperty("RouteItemIds")]
         public string[] RouteItemIds{ get; set; }
 
 

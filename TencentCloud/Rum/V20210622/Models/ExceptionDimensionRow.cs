@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExceptionDimensionRow : AbstractModel
+    public class ExceptionDimensionRow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>由目录域、维度或TagKey及归一化值确定的稳定、不透明唯一标识。</p>
         /// </summary>
-        [JsonProperty("RowKey")]
+        [Newtonsoft.Json.JsonProperty("RowKey")]
         public string RowKey{ get; set; }
 
         /// <summary>
         /// <p>维度显示值；标签保留原始值，普通province/platform/network_type按既有显示别名归一化。</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>本行全部 IncludedInTotal=true 主项的 Count 之和，安全非负整数。</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>完整固定分类向量，含0计数及适用包含项；不按数量裁剪。</p>
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public ExceptionBucket[] Items{ get; set; }
 
 

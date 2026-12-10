@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAudioStreamItem : AbstractModel
+    public class MediaAudioStreamItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频流的码率，单位：bps。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// 音频流的采样率，单位：hz。
         /// </summary>
-        [JsonProperty("SamplingRate")]
+        [Newtonsoft.Json.JsonProperty("SamplingRate")]
         public long? SamplingRate{ get; set; }
 
         /// <summary>
         /// 音频流的编码格式，例如 aac。
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// 音频声道数，例如 2。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public long? Channel{ get; set; }
 
         /// <summary>
         /// 音频Codecs。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Codecs")]
+        [Newtonsoft.Json.JsonProperty("Codecs")]
         public string Codecs{ get; set; }
 
         /// <summary>
         /// 音频响度。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Loudness")]
+        [Newtonsoft.Json.JsonProperty("Loudness")]
         public float? Loudness{ get; set; }
 
 

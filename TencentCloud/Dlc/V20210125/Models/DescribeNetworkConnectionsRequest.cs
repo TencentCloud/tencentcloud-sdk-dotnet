@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNetworkConnectionsRequest : AbstractModel
+    public class DescribeNetworkConnectionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络配置类型
         /// </summary>
-        [JsonProperty("NetworkConnectionType")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionType")]
         public long? NetworkConnectionType{ get; set; }
 
         /// <summary>
         /// 计算引擎名称
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// 数据源vpcid
         /// </summary>
-        [JsonProperty("DatasourceConnectionVpcId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionVpcId")]
         public string DatasourceConnectionVpcId{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为10，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 网络配置名称
         /// </summary>
-        [JsonProperty("NetworkConnectionName")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionName")]
         public string NetworkConnectionName{ get; set; }
 
 

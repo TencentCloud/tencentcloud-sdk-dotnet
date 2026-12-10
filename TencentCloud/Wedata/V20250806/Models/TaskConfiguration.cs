@@ -17,123 +17,121 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskConfiguration : AbstractModel
+    public class TaskConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代码内容的Base64编码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeContent")]
+        [Newtonsoft.Json.JsonProperty("CodeContent")]
         public string CodeContent{ get; set; }
 
         /// <summary>
         /// 任务扩展属性配置列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskExtConfigurationList")]
+        [Newtonsoft.Json.JsonProperty("TaskExtConfigurationList")]
         public TaskExtParameter[] TaskExtConfigurationList{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataCluster")]
+        [Newtonsoft.Json.JsonProperty("DataCluster")]
         public string DataCluster{ get; set; }
 
         /// <summary>
         /// 指定的运行节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
         /// 资源池队列名称，需要通过 DescribeProjectClusterQueues 获取
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("YarnQueue")]
+        [Newtonsoft.Json.JsonProperty("YarnQueue")]
         public string YarnQueue{ get; set; }
 
         /// <summary>
         /// 来源数据源ID,  需要通过 DescribeDataSourceWithoutInfo 获取
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceServiceId")]
+        [Newtonsoft.Json.JsonProperty("SourceServiceId")]
         public string SourceServiceId{ get; set; }
 
         /// <summary>
         /// 来源数据源类型,  需要通过 DescribeDataSourceWithoutInfo 获取
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceServiceType")]
+        [Newtonsoft.Json.JsonProperty("SourceServiceType")]
         public string SourceServiceType{ get; set; }
 
         /// <summary>
         /// 来源数据源名称, 需要通过 DescribeDataSourceWithoutInfo 获取
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceServiceName")]
+        [Newtonsoft.Json.JsonProperty("SourceServiceName")]
         public string SourceServiceName{ get; set; }
 
         /// <summary>
         /// 目标数据源ID, 需要通过 DescribeDataSourceWithoutInfo 获取
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetServiceId")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceId")]
         public string TargetServiceId{ get; set; }
 
         /// <summary>
         /// 目标数据源类型,  需要通过 DescribeDataSourceWithoutInfo 获取
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetServiceType")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceType")]
         public string TargetServiceType{ get; set; }
 
         /// <summary>
         /// 目标数据源名称, 需要通过 DescribeDataSourceWithoutInfo 获取
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetServiceName")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceName")]
         public string TargetServiceName{ get; set; }
 
         /// <summary>
         /// 资源组ID： 需要通过 DescribeNormalSchedulerExecutorGroups 获取 ExecutorGroupId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroup")]
         public string ResourceGroup{ get; set; }
 
         /// <summary>
         /// 资源组名称： 需要通过 DescribeNormalSchedulerExecutorGroups 获取 ExecutorGroupName
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// 调度参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskSchedulingParameterList")]
+        [Newtonsoft.Json.JsonProperty("TaskSchedulingParameterList")]
         public TaskSchedulingParameter[] TaskSchedulingParameterList{ get; set; }
 
         /// <summary>
         /// Bundle使用的ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// Bundle信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
 

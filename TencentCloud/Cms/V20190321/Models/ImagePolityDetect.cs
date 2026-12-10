@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImagePolityDetect : AbstractModel
+    public class ImagePolityDetect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,45 +27,45 @@ namespace TencentCloud.Cms.V20190321.Models
         /// 100：正常 
         /// 20001：政治
         /// </summary>
-        [JsonProperty("EvilType")]
+        [Newtonsoft.Json.JsonProperty("EvilType")]
         public long? EvilType{ get; set; }
 
         /// <summary>
         /// 处置判定  0：正常 1：可疑
         /// </summary>
-        [JsonProperty("HitFlag")]
+        [Newtonsoft.Json.JsonProperty("HitFlag")]
         public long? HitFlag{ get; set; }
 
         /// <summary>
         /// 命中的人脸名称
         /// </summary>
-        [JsonProperty("FaceNames")]
+        [Newtonsoft.Json.JsonProperty("FaceNames")]
         public string[] FaceNames{ get; set; }
 
         /// <summary>
         /// 命中的logo标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolityLogoDetail")]
+        [Newtonsoft.Json.JsonProperty("PolityLogoDetail")]
         public Logo[] PolityLogoDetail{ get; set; }
 
         /// <summary>
         /// 命中的政治物品名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolityItems")]
+        [Newtonsoft.Json.JsonProperty("PolityItems")]
         public string[] PolityItems{ get; set; }
 
         /// <summary>
         /// 政治（人脸）分：分值范围 0-100，分数越高可疑程度越高
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 关键词明细
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
 

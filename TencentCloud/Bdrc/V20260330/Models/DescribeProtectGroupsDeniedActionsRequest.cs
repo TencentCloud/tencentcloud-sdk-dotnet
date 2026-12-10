@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProtectGroupsDeniedActionsRequest : AbstractModel
+    public class DescribeProtectGroupsDeniedActionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 保护组ID列表
         /// </summary>
-        [JsonProperty("ProtectGroupIds")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupIds")]
         public string[] ProtectGroupIds{ get; set; }
 
 

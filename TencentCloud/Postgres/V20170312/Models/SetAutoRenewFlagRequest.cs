@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetAutoRenewFlagRequest : AbstractModel
+    public class SetAutoRenewFlagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID集合。可通过[DescribeDBInstances](https://cloud.tencent.com/document/api/409/16773)接口获取。仅支持预付费（包年包月）的实例。支持同时操作多个实例。
         /// </summary>
-        [JsonProperty("DBInstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceIdSet")]
         public string[] DBInstanceIdSet{ get; set; }
 
         /// <summary>
         /// 续费标记。0-正常续费；1-自动续费；2-到期不续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
 

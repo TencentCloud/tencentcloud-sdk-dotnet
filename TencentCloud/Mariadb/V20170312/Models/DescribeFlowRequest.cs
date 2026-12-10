@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlowRequest : AbstractModel
+    public class DescribeFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异步请求接口返回的任务流程号。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
 

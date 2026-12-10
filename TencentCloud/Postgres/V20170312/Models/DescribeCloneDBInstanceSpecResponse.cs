@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloneDBInstanceSpecResponse : AbstractModel
+    public class DescribeCloneDBInstanceSpecResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>可购买的最小规格码。</p>
         /// </summary>
-        [JsonProperty("MinSpecCode")]
+        [Newtonsoft.Json.JsonProperty("MinSpecCode")]
         public string MinSpecCode{ get; set; }
 
         /// <summary>
         /// <p>可购买的最小磁盘容量，单位GB。</p>
         /// </summary>
-        [JsonProperty("MinStorage")]
+        [Newtonsoft.Json.JsonProperty("MinStorage")]
         public long? MinStorage{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

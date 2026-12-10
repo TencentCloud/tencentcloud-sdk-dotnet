@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Eyebrow : AbstractModel
+    public class Eyebrow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 眉毛浓密。
         /// - AttributeItem对应的Type为 —— 0：淡眉，1：浓眉。
         /// </summary>
-        [JsonProperty("EyebrowDensity")]
+        [Newtonsoft.Json.JsonProperty("EyebrowDensity")]
         public AttributeItem EyebrowDensity{ get; set; }
 
         /// <summary>
         /// 眉毛弯曲。
         /// - AttributeItem对应的Type为 —— 0：不弯，1：弯眉。
         /// </summary>
-        [JsonProperty("EyebrowCurve")]
+        [Newtonsoft.Json.JsonProperty("EyebrowCurve")]
         public AttributeItem EyebrowCurve{ get; set; }
 
         /// <summary>
         /// 眉毛长短。
         /// - AttributeItem对应的Type为 —— 0：短眉毛，1：长眉毛。
         /// </summary>
-        [JsonProperty("EyebrowLength")]
+        [Newtonsoft.Json.JsonProperty("EyebrowLength")]
         public AttributeItem EyebrowLength{ get; set; }
 
 

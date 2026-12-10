@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DNSPodDetail : AbstractModel
+    public class DNSPodDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> 0：非伪站点；</li>
         /// <li> 1：伪站点。</li>
         /// </summary>
-        [JsonProperty("IsFake")]
+        [Newtonsoft.Json.JsonProperty("IsFake")]
         public long? IsFake{ get; set; }
 
 

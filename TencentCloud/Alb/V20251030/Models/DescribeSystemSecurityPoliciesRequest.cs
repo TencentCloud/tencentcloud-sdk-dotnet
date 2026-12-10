@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSystemSecurityPoliciesRequest : AbstractModel
+    public class DescribeSystemSecurityPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
 

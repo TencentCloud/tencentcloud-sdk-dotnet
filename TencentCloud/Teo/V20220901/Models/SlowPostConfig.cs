@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowPostConfig : AbstractModel
+    public class SlowPostConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 首包配置。
         /// </summary>
-        [JsonProperty("FirstPartConfig")]
+        [Newtonsoft.Json.JsonProperty("FirstPartConfig")]
         public FirstPartConfig FirstPartConfig{ get; set; }
 
         /// <summary>
         /// 基础配置。
         /// </summary>
-        [JsonProperty("SlowRateConfig")]
+        [Newtonsoft.Json.JsonProperty("SlowRateConfig")]
         public SlowRateConfig SlowRateConfig{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>monitor：观察；</li>
         /// <li>drop：拦截。</li>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 本规则的Id。
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
 

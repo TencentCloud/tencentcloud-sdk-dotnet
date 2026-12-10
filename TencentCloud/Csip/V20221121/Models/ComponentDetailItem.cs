@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComponentDetailItem : AbstractModel
+    public class ComponentDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组件名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 命中版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 关联路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 修复命令
         /// </summary>
-        [JsonProperty("FixCommand")]
+        [Newtonsoft.Json.JsonProperty("FixCommand")]
         public string FixCommand{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUsagePlanRequest : AbstractModel
+    public class CreateUsagePlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户自定义的使用计划名称。
         /// </summary>
-        [JsonProperty("UsagePlanName")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanName")]
         public string UsagePlanName{ get; set; }
 
         /// <summary>
         /// 用户自定义的使用计划描述。
         /// </summary>
-        [JsonProperty("UsagePlanDesc")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanDesc")]
         public string UsagePlanDesc{ get; set; }
 
         /// <summary>
         /// 请求配额总数，取值范围为-1或者[1, 99999999]，默认为-1，表示不开启。
         /// </summary>
-        [JsonProperty("MaxRequestNum")]
+        [Newtonsoft.Json.JsonProperty("MaxRequestNum")]
         public long? MaxRequestNum{ get; set; }
 
         /// <summary>
         /// 每秒请求限制数，取值范围为-1或者[1, 2000]，默认-1，表示不开启。
         /// </summary>
-        [JsonProperty("MaxRequestNumPreSec")]
+        [Newtonsoft.Json.JsonProperty("MaxRequestNumPreSec")]
         public long? MaxRequestNumPreSec{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

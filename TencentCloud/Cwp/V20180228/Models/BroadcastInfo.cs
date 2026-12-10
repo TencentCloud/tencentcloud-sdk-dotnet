@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BroadcastInfo : AbstractModel
+    public class BroadcastInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文章名字
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 跳转位置：0=不跳转，1=文件查杀，2=漏洞扫描，3=安全基线
         /// </summary>
-        [JsonProperty("GotoType")]
+        [Newtonsoft.Json.JsonProperty("GotoType")]
         public ulong? GotoType{ get; set; }
 
         /// <summary>
         /// 副标题
         /// </summary>
-        [JsonProperty("Subtitle")]
+        [Newtonsoft.Json.JsonProperty("Subtitle")]
         public string Subtitle{ get; set; }
 
         /// <summary>
         /// 发布时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 富文本内容信息
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 文章唯一Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 类型：0=紧急通知，1=功能更新，2=行业荣誉，3=版本发布
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

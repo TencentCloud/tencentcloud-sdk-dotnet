@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBotSceneUCBRuleRequest : AbstractModel
+    public class DescribeBotSceneUCBRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 翻页组件的起始页
         /// </summary>
-        [JsonProperty("Skip")]
+        [Newtonsoft.Json.JsonProperty("Skip")]
         public ulong? Skip{ get; set; }
 
         /// <summary>
         /// 翻页组件的页数据条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 排序参数
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// 1.BOT全局白名单处调用时，传"global";2.BOT场景配置处调用时，传具体的场景ID
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
         /// <summary>
         /// 需要过滤的动作
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public string Operate{ get; set; }
 
         /// <summary>
         /// 需要过滤的规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 兼容老数据和新旧版前端
         /// </summary>
-        [JsonProperty("VersionFlag")]
+        [Newtonsoft.Json.JsonProperty("VersionFlag")]
         public string VersionFlag{ get; set; }
 
         /// <summary>
         /// 生效方式：0-全部 1-永久生效 2-定时生效 3-周粒度生效 4-月粒度生效
         /// </summary>
-        [JsonProperty("TimerType")]
+        [Newtonsoft.Json.JsonProperty("TimerType")]
         public ulong? TimerType{ get; set; }
 
         /// <summary>
         /// 0-全部 1-生效中 2-已过期
         /// </summary>
-        [JsonProperty("ValidStatus")]
+        [Newtonsoft.Json.JsonProperty("ValidStatus")]
         public ulong? ValidStatus{ get; set; }
 
         /// <summary>
         /// 规则id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// batch表示批量规则、scene表示场景规则，不传表示全部
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
 

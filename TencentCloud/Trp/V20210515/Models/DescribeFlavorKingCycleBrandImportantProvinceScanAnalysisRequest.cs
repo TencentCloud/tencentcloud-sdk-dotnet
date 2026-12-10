@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlavorKingCycleBrandImportantProvinceScanAnalysisRequest : AbstractModel
+    public class DescribeFlavorKingCycleBrandImportantProvinceScanAnalysisRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业ID</p>
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// <p>日期类型</p>
         /// </summary>
-        [JsonProperty("TypeDate")]
+        [Newtonsoft.Json.JsonProperty("TypeDate")]
         public string TypeDate{ get; set; }
 
         /// <summary>
         /// <p>溯源ID</p>
         /// </summary>
-        [JsonProperty("QueryDate")]
+        [Newtonsoft.Json.JsonProperty("QueryDate")]
         public string QueryDate{ get; set; }
 
         /// <summary>
         /// <p>省份</p>
         /// </summary>
-        [JsonProperty("ProvinceList")]
+        [Newtonsoft.Json.JsonProperty("ProvinceList")]
         public string[] ProvinceList{ get; set; }
 
 

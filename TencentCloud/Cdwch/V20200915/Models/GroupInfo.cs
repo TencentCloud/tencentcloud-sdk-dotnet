@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupInfo : AbstractModel
+    public class GroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 分片变量名称
         /// </summary>
-        [JsonProperty("ShardName")]
+        [Newtonsoft.Json.JsonProperty("ShardName")]
         public string ShardName{ get; set; }
 
         /// <summary>
         /// 副本变量名称
         /// </summary>
-        [JsonProperty("ReplicaName")]
+        [Newtonsoft.Json.JsonProperty("ReplicaName")]
         public string ReplicaName{ get; set; }
 
 

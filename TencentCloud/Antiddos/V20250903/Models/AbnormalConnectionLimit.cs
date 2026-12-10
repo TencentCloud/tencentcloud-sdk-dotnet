@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalConnectionLimit : AbstractModel
+    public class AbnormalConnectionLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>异常连接数限制，限制同一时间单个源 IP 异常连接数量， 0为不启用, 范围: 0-4294967295。</p><p>取值范围：[0, 4294967295]</p>
         /// </summary>
-        [JsonProperty("AbnormalConnectThreshold")]
+        [Newtonsoft.Json.JsonProperty("AbnormalConnectThreshold")]
         public ulong? AbnormalConnectThreshold{ get; set; }
 
         /// <summary>
         /// <p>异常连接判定条件。满足任意条件则计为一次异常统计。</p>
         /// </summary>
-        [JsonProperty("AbnormalConnectCondition")]
+        [Newtonsoft.Json.JsonProperty("AbnormalConnectCondition")]
         public AbnormalConnectCondition AbnormalConnectCondition{ get; set; }
 
 

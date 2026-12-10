@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntranetConfigOut : AbstractModel
+    public class IntranetConfigOut : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Scf.V20180416.Models
         /// ENABLE 为启用
         /// DISABLE 为不启用
         /// </summary>
-        [JsonProperty("IpFixed")]
+        [Newtonsoft.Json.JsonProperty("IpFixed")]
         public string IpFixed{ get; set; }
 
         /// <summary>
         /// 若已启用固定内网IP，则该字段返回使用的IP列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string[] IpAddress{ get; set; }
 
 

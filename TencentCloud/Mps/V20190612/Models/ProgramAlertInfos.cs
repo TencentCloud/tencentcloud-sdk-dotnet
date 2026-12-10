@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProgramAlertInfos : AbstractModel
+    public class ProgramAlertInfos : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>频道ID。</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// <p>频道名称。</p>
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// <p>ProgramName。</p>
         /// </summary>
-        [JsonProperty("ProgramId")]
+        [Newtonsoft.Json.JsonProperty("ProgramId")]
         public string ProgramId{ get; set; }
 
         /// <summary>
         /// <p>ProgramName。</p>
         /// </summary>
-        [JsonProperty("ProgramName")]
+        [Newtonsoft.Json.JsonProperty("ProgramName")]
         public string ProgramName{ get; set; }
 
         /// <summary>
         /// <p>告警事件码。</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public ulong? Code{ get; set; }
 
         /// <summary>
         /// <p>告警分类。</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>告警消息。</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>更新时间。</p>
         /// </summary>
-        [JsonProperty("LastModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedTime")]
         public ulong? LastModifiedTime{ get; set; }
 
 

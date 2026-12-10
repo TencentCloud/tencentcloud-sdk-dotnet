@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataBackupOverviewResponse : AbstractModel
+    public class DescribeDataBackupOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前地域的数据备份总容量（包含自动备份和手动备份，单位为字节）。
         /// </summary>
-        [JsonProperty("DataBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("DataBackupVolume")]
         public long? DataBackupVolume{ get; set; }
 
         /// <summary>
         /// 当前地域的数据备份总个数。
         /// </summary>
-        [JsonProperty("DataBackupCount")]
+        [Newtonsoft.Json.JsonProperty("DataBackupCount")]
         public long? DataBackupCount{ get; set; }
 
         /// <summary>
         /// 当前地域的自动备份总容量。
         /// </summary>
-        [JsonProperty("AutoBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupVolume")]
         public long? AutoBackupVolume{ get; set; }
 
         /// <summary>
         /// 当前地域的自动备份总个数。
         /// </summary>
-        [JsonProperty("AutoBackupCount")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupCount")]
         public long? AutoBackupCount{ get; set; }
 
         /// <summary>
         /// 当前地域的手动备份总容量。
         /// </summary>
-        [JsonProperty("ManualBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupVolume")]
         public long? ManualBackupVolume{ get; set; }
 
         /// <summary>
         /// 当前地域的手动备份总个数。
         /// </summary>
-        [JsonProperty("ManualBackupCount")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupCount")]
         public long? ManualBackupCount{ get; set; }
 
         /// <summary>
         /// 异地备份总容量。
         /// </summary>
-        [JsonProperty("RemoteBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("RemoteBackupVolume")]
         public long? RemoteBackupVolume{ get; set; }
 
         /// <summary>
         /// 异地备份总个数。
         /// </summary>
-        [JsonProperty("RemoteBackupCount")]
+        [Newtonsoft.Json.JsonProperty("RemoteBackupCount")]
         public long? RemoteBackupCount{ get; set; }
 
         /// <summary>
         /// 当前地域归档备份总容量。
         /// </summary>
-        [JsonProperty("DataBackupArchiveVolume")]
+        [Newtonsoft.Json.JsonProperty("DataBackupArchiveVolume")]
         public long? DataBackupArchiveVolume{ get; set; }
 
         /// <summary>
         /// 当前地域归档备份总个数。
         /// </summary>
-        [JsonProperty("DataBackupArchiveCount")]
+        [Newtonsoft.Json.JsonProperty("DataBackupArchiveCount")]
         public long? DataBackupArchiveCount{ get; set; }
 
         /// <summary>
         /// 当前地域标准存储备份总容量。
         /// </summary>
-        [JsonProperty("DataBackupStandbyVolume")]
+        [Newtonsoft.Json.JsonProperty("DataBackupStandbyVolume")]
         public long? DataBackupStandbyVolume{ get; set; }
 
         /// <summary>
         /// 当前地域标准存储备份总个数。
         /// </summary>
-        [JsonProperty("DataBackupStandbyCount")]
+        [Newtonsoft.Json.JsonProperty("DataBackupStandbyCount")]
         public long? DataBackupStandbyCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

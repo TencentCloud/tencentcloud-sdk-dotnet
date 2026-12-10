@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eis.V20200715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEisConnectorConfigRequest : AbstractModel
+    public class DescribeEisConnectorConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接器名称
         /// </summary>
-        [JsonProperty("ConnectorName")]
+        [Newtonsoft.Json.JsonProperty("ConnectorName")]
         public string ConnectorName{ get; set; }
 
         /// <summary>
         /// 连接器版本
         /// </summary>
-        [JsonProperty("ConnectorVersion")]
+        [Newtonsoft.Json.JsonProperty("ConnectorVersion")]
         public string ConnectorVersion{ get; set; }
 
 

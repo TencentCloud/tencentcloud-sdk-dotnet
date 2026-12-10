@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLogInstanceListRequest : AbstractModel
+    public class DescribeLogInstanceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志类型：auditLog,slowLog,errorLog</p>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// <p>单页条数限制，取值[0, 100)</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移量，大于0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>业务侧实例过滤参数</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>日志开关,不传查询所有日志实例： on-开启，off-未开启。</p>
         /// </summary>
-        [JsonProperty("LogSwitch")]
+        [Newtonsoft.Json.JsonProperty("LogSwitch")]
         public string LogSwitch{ get; set; }
 
 

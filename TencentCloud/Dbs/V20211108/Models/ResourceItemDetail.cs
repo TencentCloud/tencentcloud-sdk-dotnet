@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceItemDetail : AbstractModel
+    public class ResourceItemDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前存储状态。可能的取值为："standard" - 标准存储；"lowFrequency" - 低频存储；"archive" - 归档存储；"deepArchive" - 深度归档存储；</p>
         /// </summary>
-        [JsonProperty("TieredType")]
+        [Newtonsoft.Json.JsonProperty("TieredType")]
         public string TieredType{ get; set; }
 
         /// <summary>
         /// <p>存储时长。备份集已保留的时长，单位为小时。</p>
         /// </summary>
-        [JsonProperty("StayTime")]
+        [Newtonsoft.Json.JsonProperty("StayTime")]
         public float? StayTime{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPServiceCacheAction : AbstractModel
+    public class HTTPServiceCacheAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>HTTPService 缓存动作类型</p><p>枚举值：</p><ul><li>Cache： 节点缓存 + 浏览器缓存统一动作（节点秒数 CacheTime、浏览器秒数 MaxAgeTime）</li><li>CacheKey： 仅开启EO边缘加速通道下发</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>节点缓存配置。Type=Cache 时必填</p>
         /// </summary>
-        [JsonProperty("Cache")]
+        [Newtonsoft.Json.JsonProperty("Cache")]
         public HTTPServiceCacheParams Cache{ get; set; }
 
         /// <summary>
         /// <p>自定义缓存键。Type=CacheKey 时必填</p>
         /// </summary>
-        [JsonProperty("CacheKey")]
+        [Newtonsoft.Json.JsonProperty("CacheKey")]
         public HTTPServiceCacheKeyParams CacheKey{ get; set; }
 
 

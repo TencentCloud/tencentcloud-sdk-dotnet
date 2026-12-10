@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentSelfPayDealsV2Request : AbstractModel
+    public class DescribeAgentSelfPayDealsV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>下单人账号ID</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>限制数目 最大100</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>下单时间范围起始点(不传时会默认查最近15天内订单，传值时需要传最近15天内的起始时间)</p>
         /// </summary>
-        [JsonProperty("CreatTimeRangeStart")]
+        [Newtonsoft.Json.JsonProperty("CreatTimeRangeStart")]
         public string CreatTimeRangeStart{ get; set; }
 
         /// <summary>
         /// <p>下单时间范围终止点</p>
         /// </summary>
-        [JsonProperty("CreatTimeRangeEnd")]
+        [Newtonsoft.Json.JsonProperty("CreatTimeRangeEnd")]
         public string CreatTimeRangeEnd{ get; set; }
 
         /// <summary>
         /// <p>0:下单时间降序；其他：下单时间升序</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public ulong? Order{ get; set; }
 
         /// <summary>
         /// <p>订单的状态(1：未支付;2：已支付;3：发货中;4：已发货;5：发货失败;6：已退款;7：已关单;8：订单过期;9：订单已失效;10：产品已失效;11：代付拒绝;12：支付中)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>子订单号列表</p>
         /// </summary>
-        [JsonProperty("DealNames")]
+        [Newtonsoft.Json.JsonProperty("DealNames")]
         public string[] DealNames{ get; set; }
 
         /// <summary>
         /// <p>大订单号列表</p>
         /// </summary>
-        [JsonProperty("BigDealIds")]
+        [Newtonsoft.Json.JsonProperty("BigDealIds")]
         public string[] BigDealIds{ get; set; }
 
 

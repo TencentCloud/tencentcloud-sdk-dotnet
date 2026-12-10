@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityDynamic : AbstractModel
+    public class SecurityDynamic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云镜客户端UUID。
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 安全事件发生事件。
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public string EventTime{ get; set; }
 
         /// <summary>
@@ -44,13 +42,13 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>VUL：漏洞</li>
         /// <li>BASELINE：安全基线</li>
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// 安全事件消息。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>NORMAL: 中危</li>
         /// <li>LOW: 低危</li>
         /// </summary>
-        [JsonProperty("SecurityLevel")]
+        [Newtonsoft.Json.JsonProperty("SecurityLevel")]
         public string SecurityLevel{ get; set; }
 
 

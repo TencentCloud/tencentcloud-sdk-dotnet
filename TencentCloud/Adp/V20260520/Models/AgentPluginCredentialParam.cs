@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentPluginCredentialParam : AbstractModel
+    public class AgentPluginCredentialParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>参数位置</p><p>枚举值：</p><ul><li>0： Header 鉴权</li><li>1： Query 鉴权</li></ul>
         /// </summary>
-        [JsonProperty("KeyLocation")]
+        [Newtonsoft.Json.JsonProperty("KeyLocation")]
         public long? KeyLocation{ get; set; }
 
         /// <summary>
         /// <p>参数名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>参数取值来源</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public AgentInput Input{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordsInfoResult : AbstractModel
+    public class RecordsInfoResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有域ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 私有域域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 私有域解析记录创建结果
         /// </summary>
-        [JsonProperty("RecordsStatus")]
+        [Newtonsoft.Json.JsonProperty("RecordsStatus")]
         public RecordsInfoStatus[] RecordsStatus{ get; set; }
 
         /// <summary>
         /// 备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTWeSeePostPaidServiceRequest : AbstractModel
+    public class DescribeTWeSeePostPaidServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `VID_COMP`：视频理解
         /// - `IMG_COMP`：图片理解
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
 

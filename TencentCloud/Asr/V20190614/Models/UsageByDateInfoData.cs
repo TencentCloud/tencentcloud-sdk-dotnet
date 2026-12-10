@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageByDateInfoData : AbstractModel
+    public class UsageByDateInfoData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用量信息列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsageByDateInfoList")]
+        [Newtonsoft.Json.JsonProperty("UsageByDateInfoList")]
         public UsageByDateInfo[] UsageByDateInfoList{ get; set; }
 
 

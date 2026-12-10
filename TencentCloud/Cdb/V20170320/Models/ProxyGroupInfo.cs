@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyGroupInfo : AbstractModel
+    public class ProxyGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代理组ID
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// 代理版本
         /// </summary>
-        [JsonProperty("ProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("ProxyVersion")]
         public string ProxyVersion{ get; set; }
 
         /// <summary>
         /// 代理支持升级版本
         /// </summary>
-        [JsonProperty("SupportUpgradeProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("SupportUpgradeProxyVersion")]
         public string SupportUpgradeProxyVersion{ get; set; }
 
         /// <summary>
         /// 代理状态。0 - 初始化中，1 - 在线中，2 - 在线中-读写分离中，3 - 下线，4 - 销毁。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 代理任务状态，Upgrading - 升级中，UpgradeTo - 升级待切换，UpgradeSwitching - 升级切换中，ProxyCreateAddress - 配置地址中，ProxyModifyAddress - 修改地址中，ProxyCloseAddress - 关闭地址中。
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// 代理组节点信息
         /// </summary>
-        [JsonProperty("ProxyNode")]
+        [Newtonsoft.Json.JsonProperty("ProxyNode")]
         public ProxyNode[] ProxyNode{ get; set; }
 
         /// <summary>
         /// 代理组地址信息
         /// </summary>
-        [JsonProperty("ProxyAddress")]
+        [Newtonsoft.Json.JsonProperty("ProxyAddress")]
         public ProxyAddress[] ProxyAddress{ get; set; }
 
         /// <summary>
         /// 连接池阈值
         /// </summary>
-        [JsonProperty("ConnectionPoolLimit")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolLimit")]
         public ulong? ConnectionPoolLimit{ get; set; }
 
         /// <summary>
         /// 支持创建地址
         /// </summary>
-        [JsonProperty("SupportCreateProxyAddress")]
+        [Newtonsoft.Json.JsonProperty("SupportCreateProxyAddress")]
         public bool? SupportCreateProxyAddress{ get; set; }
 
         /// <summary>
         /// 支持升级代理版本所需的cdb版本
         /// </summary>
-        [JsonProperty("SupportUpgradeProxyMysqlVersion")]
+        [Newtonsoft.Json.JsonProperty("SupportUpgradeProxyMysqlVersion")]
         public string SupportUpgradeProxyMysqlVersion{ get; set; }
 
 

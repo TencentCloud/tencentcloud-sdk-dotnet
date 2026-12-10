@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WeiboPublishInfo : AbstractModel
+    public class WeiboPublishInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频发布标题。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 视频发布描述信息。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 
         /// 默认为 Public，所有人可见。
         /// </summary>
-        [JsonProperty("Visible")]
+        [Newtonsoft.Json.JsonProperty("Visible")]
         public string Visible{ get; set; }
 
 

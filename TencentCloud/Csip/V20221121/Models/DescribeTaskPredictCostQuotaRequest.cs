@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskPredictCostQuotaRequest : AbstractModel
+    public class DescribeTaskPredictCostQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务模式</p>
         /// </summary>
-        [JsonProperty("TaskMode")]
+        [Newtonsoft.Json.JsonProperty("TaskMode")]
         public ulong? TaskMode{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>自定义规则列表</p>
         /// </summary>
-        [JsonProperty("RuleIDs")]
+        [Newtonsoft.Json.JsonProperty("RuleIDs")]
         public string[] RuleIDs{ get; set; }
 
         /// <summary>
         /// <p>规范ID</p>
         /// </summary>
-        [JsonProperty("StandardIDs")]
+        [Newtonsoft.Json.JsonProperty("StandardIDs")]
         public ulong?[] StandardIDs{ get; set; }
 
 

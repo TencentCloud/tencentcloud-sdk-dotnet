@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduleBizEnumBrief : AbstractModel
+    public class ScheduleBizEnumBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 枚举标签键
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelKey")]
+        [Newtonsoft.Json.JsonProperty("LabelKey")]
         public string LabelKey{ get; set; }
 
         /// <summary>
         /// 枚举标签值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelValue")]
+        [Newtonsoft.Json.JsonProperty("LabelValue")]
         public string LabelValue{ get; set; }
 
         /// <summary>
         /// 枚举项统计数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

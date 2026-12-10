@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PictureInfo : AbstractModel
+    public class PictureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片长度
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// 图片宽度
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// 显示位置x轴方向
         /// </summary>
-        [JsonProperty("XPosition")]
+        [Newtonsoft.Json.JsonProperty("XPosition")]
         public ulong? XPosition{ get; set; }
 
         /// <summary>
         /// 显示位置y轴方向
         /// </summary>
-        [JsonProperty("YPosition")]
+        [Newtonsoft.Json.JsonProperty("YPosition")]
         public ulong? YPosition{ get; set; }
 
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 图片id
         /// </summary>
-        [JsonProperty("PictureId")]
+        [Newtonsoft.Json.JsonProperty("PictureId")]
         public ulong? PictureId{ get; set; }
 
 

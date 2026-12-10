@@ -17,92 +17,90 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableResponseInfo : AbstractModel
+    public class TableResponseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据表基本信息。</p>
         /// </summary>
-        [JsonProperty("TableBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("TableBaseInfo")]
         public TableBaseInfo TableBaseInfo{ get; set; }
 
         /// <summary>
         /// <p>数据表列信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public Column[] Columns{ get; set; }
 
         /// <summary>
         /// <p>数据表分块信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public Partition[] Partitions{ get; set; }
 
         /// <summary>
         /// <p>数据存储路径。</p>
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// <p>数据表属性信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
         /// <p>数据表更新时间, 单位: ms。</p>
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// <p>数据表创建时间,单位: ms。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>数据格式。</p>
         /// </summary>
-        [JsonProperty("InputFormat")]
+        [Newtonsoft.Json.JsonProperty("InputFormat")]
         public string InputFormat{ get; set; }
 
         /// <summary>
         /// <p>数据表存储大小（单位：Byte）</p>
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public long? StorageSize{ get; set; }
 
         /// <summary>
         /// <p>数据表行数</p>
         /// </summary>
-        [JsonProperty("RecordCount")]
+        [Newtonsoft.Json.JsonProperty("RecordCount")]
         public long? RecordCount{ get; set; }
 
         /// <summary>
         /// <p>xxxx</p>
         /// </summary>
-        [JsonProperty("MapMaterializedViewName")]
+        [Newtonsoft.Json.JsonProperty("MapMaterializedViewName")]
         public string MapMaterializedViewName{ get; set; }
 
         /// <summary>
         /// <p>访问热点</p>
         /// </summary>
-        [JsonProperty("HeatValue")]
+        [Newtonsoft.Json.JsonProperty("HeatValue")]
         public long? HeatValue{ get; set; }
 
         /// <summary>
         /// <p>InputFormat的缩写</p>
         /// </summary>
-        [JsonProperty("InputFormatShort")]
+        [Newtonsoft.Json.JsonProperty("InputFormatShort")]
         public string InputFormatShort{ get; set; }
 
 

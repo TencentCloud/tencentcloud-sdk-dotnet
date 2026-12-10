@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineWebService : AbstractModel
+    public class MachineWebService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>二进制路径</p>
         /// </summary>
-        [JsonProperty("BinPath")]
+        [Newtonsoft.Json.JsonProperty("BinPath")]
         public string BinPath{ get; set; }
 
         /// <summary>
         /// <p>配置路径</p>
         /// </summary>
-        [JsonProperty("ConfigPath")]
+        [Newtonsoft.Json.JsonProperty("ConfigPath")]
         public string ConfigPath{ get; set; }
 
         /// <summary>
         /// <p>首次采集时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public long? FirstTime{ get; set; }
 
         /// <summary>
         /// <p>Web服务ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>安装路径</p>
         /// </summary>
-        [JsonProperty("InstallPath")]
+        [Newtonsoft.Json.JsonProperty("InstallPath")]
         public string InstallPath{ get; set; }
 
         /// <summary>
         /// <p>是否新增</p>
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public long? IsNew{ get; set; }
 
         /// <summary>
         /// <p>主机基本信息</p>
         /// </summary>
-        [JsonProperty("MachineInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineInfo")]
         public MachineBaseInfo MachineInfo{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>关联进程数</p>
         /// </summary>
-        [JsonProperty("ProcessCount")]
+        [Newtonsoft.Json.JsonProperty("ProcessCount")]
         public long? ProcessCount{ get; set; }
 
         /// <summary>
         /// <p>数据更新时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>用户</p>
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// <p>版本</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnswerInfo : AbstractModel
+    public class AnswerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 手写答案内容，比如选择题的手写的选项、填空题的手写内容
         /// </summary>
-        [JsonProperty("HandwriteInfo")]
+        [Newtonsoft.Json.JsonProperty("HandwriteInfo")]
         public string HandwriteInfo{ get; set; }
 
         /// <summary>
         /// 答案是否正确
         /// </summary>
-        [JsonProperty("IsCorrect")]
+        [Newtonsoft.Json.JsonProperty("IsCorrect")]
         public bool? IsCorrect{ get; set; }
 
         /// <summary>
         /// 答案分析结果
         /// </summary>
-        [JsonProperty("AnswerAnalysis")]
+        [Newtonsoft.Json.JsonProperty("AnswerAnalysis")]
         public string AnswerAnalysis{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// (6,7) 左下角坐标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HandwriteInfoPositions")]
+        [Newtonsoft.Json.JsonProperty("HandwriteInfoPositions")]
         public long?[] HandwriteInfoPositions{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 
         /// QuestionConfigMap配置了（“TrueAnswer”：1）才生效返回
         /// </summary>
-        [JsonProperty("RightAnswer")]
+        [Newtonsoft.Json.JsonProperty("RightAnswer")]
         public string RightAnswer{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// QuestionConfigMap配置了（“KnowledgePoints”：1）才生效返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgePoints")]
+        [Newtonsoft.Json.JsonProperty("KnowledgePoints")]
         public string[] KnowledgePoints{ get; set; }
 
 

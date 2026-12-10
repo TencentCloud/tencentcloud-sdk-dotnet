@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateAction : AbstractModel
+    public class MigrateAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务的所有操作列表
         /// </summary>
-        [JsonProperty("AllAction")]
+        [Newtonsoft.Json.JsonProperty("AllAction")]
         public string[] AllAction{ get; set; }
 
         /// <summary>
         /// 任务在当前状态下允许的操作列表
         /// </summary>
-        [JsonProperty("AllowedAction")]
+        [Newtonsoft.Json.JsonProperty("AllowedAction")]
         public string[] AllowedAction{ get; set; }
 
 

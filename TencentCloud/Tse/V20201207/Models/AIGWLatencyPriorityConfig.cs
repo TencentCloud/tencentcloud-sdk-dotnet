@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLatencyPriorityConfig : AbstractModel
+    public class AIGWLatencyPriorityConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>路由规则列表</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public AIGWLatencyPriorityRouteRule[] Rules{ get; set; }
 
         /// <summary>
         /// <p>延迟指标</p><p>枚举值：</p><ul><li>LLMLatency： LLM 延迟</li><li>NetworkLatency： 网络延迟</li></ul>
         /// </summary>
-        [JsonProperty("LatencyMetric")]
+        [Newtonsoft.Json.JsonProperty("LatencyMetric")]
         public string LatencyMetric{ get; set; }
 
         /// <summary>
         /// <p>路由策略</p><p>枚举值：</p><ul><li>FastMode： 快速模式</li><li>BalanceMode： 均衡模式</li></ul>
         /// </summary>
-        [JsonProperty("RouteMode")]
+        [Newtonsoft.Json.JsonProperty("RouteMode")]
         public string RouteMode{ get; set; }
 
         /// <summary>
         /// <p>网络延迟探测间隔</p><p>单位：毫秒</p>
         /// </summary>
-        [JsonProperty("ProbeIntervalMs")]
+        [Newtonsoft.Json.JsonProperty("ProbeIntervalMs")]
         public long? ProbeIntervalMs{ get; set; }
 
         /// <summary>
         /// <p>网络延迟探测超时时间</p><p>单位：毫秒</p>
         /// </summary>
-        [JsonProperty("ProbeTimeoutMs")]
+        [Newtonsoft.Json.JsonProperty("ProbeTimeoutMs")]
         public long? ProbeTimeoutMs{ get; set; }
 
 

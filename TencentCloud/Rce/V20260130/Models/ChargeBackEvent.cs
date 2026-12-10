@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChargeBackEvent : AbstractModel
+    public class ChargeBackEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>交易ID</p>
         /// </summary>
-        [JsonProperty("TransactionId")]
+        [Newtonsoft.Json.JsonProperty("TransactionId")]
         public string TransactionId{ get; set; }
 
         /// <summary>
         /// <p>订单 ID，当一笔交易关联多个订单（合并支付）时请输入所有订单ID</p>
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string[] OrderId{ get; set; }
 
         /// <summary>
         /// <p>拒付理由码，参考各卡组织定义的拒付码，例如：10.1、13.1、 4870、4871等</p>
         /// </summary>
-        [JsonProperty("ChargeBackCode")]
+        [Newtonsoft.Json.JsonProperty("ChargeBackCode")]
         public string ChargeBackCode{ get; set; }
 
         /// <summary>
         /// <p>拒付原因，参考各卡组织定义的拒付原因，例如：未收到商品、欺诈等</p>
         /// </summary>
-        [JsonProperty("ChargeBackReason")]
+        [Newtonsoft.Json.JsonProperty("ChargeBackReason")]
         public string ChargeBackReason{ get; set; }
 
         /// <summary>
         /// <p>拒付申诉阶段</p><p>枚举值：</p><ul><li>need_response： 需要商家回应</li><li>information_supplied： 商家已提供信息</li><li>chargeback_reversed： 拒付已撤销</li><li>chargeback_sustained： 拒付已成立</li></ul>
         /// </summary>
-        [JsonProperty("ChargeBackProcess")]
+        [Newtonsoft.Json.JsonProperty("ChargeBackProcess")]
         public string ChargeBackProcess{ get; set; }
 
         /// <summary>
         /// <p>拒付金额</p>
         /// </summary>
-        [JsonProperty("ChargeBackAmount")]
+        [Newtonsoft.Json.JsonProperty("ChargeBackAmount")]
         public Amount ChargeBackAmount{ get; set; }
 
         /// <summary>
         /// <p>与RCE约定的定制化信息，为K:V 格式的对象数组，示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

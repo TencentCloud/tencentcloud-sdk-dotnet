@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Position : AbstractModel
+    public class Position : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点位置横坐标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public float? X{ get; set; }
 
         /// <summary>
         /// 节点位置纵坐标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public float? Y{ get; set; }
 
 

@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClientIncreaseInfoList : AbstractModel
+    public class ClientIncreaseInfoList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户UIN
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public string ClientUin{ get; set; }
 
         /// <summary>
         /// 是否参与增量政策，
         /// Y：是，N：否
         /// </summary>
-        [JsonProperty("IsJoinIncrease")]
+        [Newtonsoft.Json.JsonProperty("IsJoinIncrease")]
         public string IsJoinIncrease{ get; set; }
 
         /// <summary>
         /// 增量考核关联时间
         /// </summary>
-        [JsonProperty("IncreaseUseAssociateDate")]
+        [Newtonsoft.Json.JsonProperty("IncreaseUseAssociateDate")]
         public string IncreaseUseAssociateDate{ get; set; }
 
         /// <summary>
         /// 参与增量考核的原始客户等级
         /// </summary>
-        [JsonProperty("TLevel")]
+        [Newtonsoft.Json.JsonProperty("TLevel")]
         public string TLevel{ get; set; }
 
         /// <summary>
         /// 增量考核目标,分
         /// </summary>
-        [JsonProperty("IncreaseGoal")]
+        [Newtonsoft.Json.JsonProperty("IncreaseGoal")]
         public string IncreaseGoal{ get; set; }
 
         /// <summary>
         /// 完成订单金额,分
         /// </summary>
-        [JsonProperty("TotalBaseAmt")]
+        [Newtonsoft.Json.JsonProperty("TotalBaseAmt")]
         public string TotalBaseAmt{ get; set; }
 
 

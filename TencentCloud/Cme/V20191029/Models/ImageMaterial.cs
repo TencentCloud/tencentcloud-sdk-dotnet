@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageMaterial : AbstractModel
+    public class ImageMaterial : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片高度，单位：px。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// 图片宽度，单位：px。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 素材媒体文件的展示 URL 地址。
         /// </summary>
-        [JsonProperty("MaterialUrl")]
+        [Newtonsoft.Json.JsonProperty("MaterialUrl")]
         public string MaterialUrl{ get; set; }
 
         /// <summary>
         /// 图片大小，单位：字节。
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 素材媒体文件的原始 URL 地址。
         /// </summary>
-        [JsonProperty("OriginalUrl")]
+        [Newtonsoft.Json.JsonProperty("OriginalUrl")]
         public string OriginalUrl{ get; set; }
 
         /// <summary>
         /// 云点播媒资 FileId。
         /// </summary>
-        [JsonProperty("VodFileId")]
+        [Newtonsoft.Json.JsonProperty("VodFileId")]
         public string VodFileId{ get; set; }
 
 

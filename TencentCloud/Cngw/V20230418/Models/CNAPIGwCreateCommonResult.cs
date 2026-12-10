@@ -17,24 +17,28 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CNAPIGwCreateCommonResult : AbstractModel
+    public class CNAPIGwCreateCommonResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>对应的id 值</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>是否成功</p>
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public bool? Success{ get; set; }
+
+        /// <summary>
+        /// <p>数据库来源创建/修改时的连通性复测结果</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Probe")]
+        public AIGWAISourceProbeInfo Probe{ get; set; }
 
 
         /// <summary>
@@ -44,6 +48,7 @@ namespace TencentCloud.Cngw.V20230418.Models
         {
             this.SetParamSimple(map, prefix + "ID", this.ID);
             this.SetParamSimple(map, prefix + "Success", this.Success);
+            this.SetParamObj(map, prefix + "Probe.", this.Probe);
         }
     }
 }

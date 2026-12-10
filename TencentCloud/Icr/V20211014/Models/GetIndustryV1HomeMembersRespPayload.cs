@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Icr.V20211014.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetIndustryV1HomeMembersRespPayload : AbstractModel
+    public class GetIndustryV1HomeMembersRespPayload : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户级别
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountLevel")]
+        [Newtonsoft.Json.JsonProperty("AccountLevel")]
         public string AccountLevel{ get; set; }
 
         /// <summary>
         /// 用户列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public GetIndustryV1HomeMembersRespData[] DataList{ get; set; }
 
         /// <summary>
         /// 每页数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移量，从0开始
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 用户总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIgnoreDiagRecordRequest : AbstractModel
+    public class CreateIgnoreDiagRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>服务产品类型，取值：mysql（云数据库 MySQL）、cynosdb（TDSQL-C MySQL 版）、dcdb（TDSQL MySQL 版）、mariadb（TDSQL MariaDB 版）、redis（云数据库 Redis）、mongodb（云数据库 MongoDB）、postgres（云数据库 PostgreSQL）。</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>诊断项名称，用于指定需要忽略或取消忽略的诊断事件类型。</p>
         /// </summary>
-        [JsonProperty("DiagItem")]
+        [Newtonsoft.Json.JsonProperty("DiagItem")]
         public string DiagItem{ get; set; }
 
         /// <summary>
         /// <p>忽略状态，取值：1（取消忽略），2（忽略）。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

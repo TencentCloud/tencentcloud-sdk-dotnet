@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SceneItem : AbstractModel
+    public class SceneItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景ID
         /// </summary>
-        [JsonProperty("IntId")]
+        [Newtonsoft.Json.JsonProperty("IntId")]
         public long? IntId{ get; set; }
 
         /// <summary>
         /// 用户UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 场景名称
         /// </summary>
-        [JsonProperty("SceneName")]
+        [Newtonsoft.Json.JsonProperty("SceneName")]
         public string SceneName{ get; set; }
 
         /// <summary>
         /// 触发规则
         /// </summary>
-        [JsonProperty("SceneTrigger")]
+        [Newtonsoft.Json.JsonProperty("SceneTrigger")]
         public string SceneTrigger{ get; set; }
 
         /// <summary>
         /// 录制时长 秒
         /// </summary>
-        [JsonProperty("RecordDuration")]
+        [Newtonsoft.Json.JsonProperty("RecordDuration")]
         public long? RecordDuration{ get; set; }
 
         /// <summary>
         /// 存储时长 天
         /// </summary>
-        [JsonProperty("StoreDuration")]
+        [Newtonsoft.Json.JsonProperty("StoreDuration")]
         public long? StoreDuration{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

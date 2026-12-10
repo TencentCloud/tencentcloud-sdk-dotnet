@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLoginWhiteLearnEDRRequest : AbstractModel
+    public class DeleteLoginWhiteLearnEDRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>显式勾选的规则ID列表，最多 1000 个；与 SelectAll 二选一</p>
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// <p>是否跨页全选：true-删除符合 Filters 的全部规则（此时 Filters 必填） false-仅删除 Ids</p>
         /// </summary>
-        [JsonProperty("SelectAll")]
+        [Newtonsoft.Json.JsonProperty("SelectAll")]
         public bool? SelectAll{ get; set; }
 
         /// <summary>
         /// <p>多账号目标账号 AppId 列表，最多 1000 个；为空表示仅当前账号；传入但全部无权限时返回 InvalidParameter</p>
         /// </summary>
-        [JsonProperty("TargetAppIDs")]
+        [Newtonsoft.Json.JsonProperty("TargetAppIDs")]
         public ulong?[] TargetAppIDs{ get; set; }
 
         /// <summary>
         /// <p>排除的规则ID列表</p>
         /// </summary>
-        [JsonProperty("ExcludeIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeIds")]
         public long?[] ExcludeIds{ get; set; }
 
         /// <summary>
         /// <p>全选条件下的筛选条件</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public EDRFilter[] Filters{ get; set; }
 
 

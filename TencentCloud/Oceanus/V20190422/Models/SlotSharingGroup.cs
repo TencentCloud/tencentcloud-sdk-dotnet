@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlotSharingGroup : AbstractModel
+    public class SlotSharingGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SlotSharingGroup的名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// SlotSharingGroup的规格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public SlotSharingGroupSpec Spec{ get; set; }
 
         /// <summary>
         /// SlotSharingGroup的描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// SlotSharingGroup的配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Configuration")]
+        [Newtonsoft.Json.JsonProperty("Configuration")]
         public Property[] Configuration{ get; set; }
 
 

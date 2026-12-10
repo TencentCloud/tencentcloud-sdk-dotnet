@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserPrivilegesRequest : AbstractModel
+    public class ModifyUserPrivilegesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，形如：tdsql3-5baee8df。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 登录用户名和主机信息
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public User[] Users{ get; set; }
 
         /// <summary>
         /// 全局权限
         /// </summary>
-        [JsonProperty("GlobalPrivileges")]
+        [Newtonsoft.Json.JsonProperty("GlobalPrivileges")]
         public string[] GlobalPrivileges{ get; set; }
 
         /// <summary>
         /// Database级别权限
         /// </summary>
-        [JsonProperty("DatabasePrivileges")]
+        [Newtonsoft.Json.JsonProperty("DatabasePrivileges")]
         public DatabasePrivileges[] DatabasePrivileges{ get; set; }
 
         /// <summary>
         /// Table级别权限
         /// </summary>
-        [JsonProperty("TablePrivileges")]
+        [Newtonsoft.Json.JsonProperty("TablePrivileges")]
         public TablePrivileges[] TablePrivileges{ get; set; }
 
 

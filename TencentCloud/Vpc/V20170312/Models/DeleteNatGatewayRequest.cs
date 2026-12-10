@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNatGatewayRequest : AbstractModel
+    public class DeleteNatGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT网关的ID，形如：`nat-df45454`。
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// 忽略操作风险
         /// </summary>
-        [JsonProperty("IgnoreOperationRisk")]
+        [Newtonsoft.Json.JsonProperty("IgnoreOperationRisk")]
         public bool? IgnoreOperationRisk{ get; set; }
 
 

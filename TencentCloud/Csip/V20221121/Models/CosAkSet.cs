@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAkSet : AbstractModel
+    public class CosAkSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ak所属appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// ak名称集合
         /// </summary>
-        [JsonProperty("AkNameSet")]
+        [Newtonsoft.Json.JsonProperty("AkNameSet")]
         public string[] AkNameSet{ get; set; }
 
 

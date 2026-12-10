@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McpUrlObj : AbstractModel
+    public class McpUrlObj : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// sse访问URL
         /// </summary>
-        [JsonProperty("SSEUrl")]
+        [Newtonsoft.Json.JsonProperty("SSEUrl")]
         public string SSEUrl{ get; set; }
 
         /// <summary>
         /// streamable访问URL
         /// </summary>
-        [JsonProperty("StreamAbleUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamAbleUrl")]
         public string StreamAbleUrl{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiFissionInput : AbstractModel
+    public class AiFissionInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>视频裂变参考图url</p>
         /// </summary>
-        [JsonProperty("ImageUrls")]
+        [Newtonsoft.Json.JsonProperty("ImageUrls")]
         public string[] ImageUrls{ get; set; }
 
         /// <summary>
         /// <p>视频裂变商品信息参考文案</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

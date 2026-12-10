@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosCertificate : AbstractModel
+    public class CosCertificate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cos存储桶
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageBucket")]
+        [Newtonsoft.Json.JsonProperty("StorageBucket")]
         public string StorageBucket{ get; set; }
 
         /// <summary>
         /// cos存储园区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageRegion")]
+        [Newtonsoft.Json.JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
         /// 存储路径，录制场景下该值为存储目录
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StoragePath")]
+        [Newtonsoft.Json.JsonProperty("StoragePath")]
         public string StoragePath{ get; set; }
 
         /// <summary>
         /// 证书信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TempCertificate")]
+        [Newtonsoft.Json.JsonProperty("TempCertificate")]
         public CertificateInfo TempCertificate{ get; set; }
 
         /// <summary>
         /// SessionKey
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionKey")]
+        [Newtonsoft.Json.JsonProperty("SessionKey")]
         public string SessionKey{ get; set; }
 
 

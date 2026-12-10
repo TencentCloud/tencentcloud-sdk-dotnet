@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulLevelImageSummaryResponse : AbstractModel
+    public class DescribeVulLevelImageSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高危漏洞最新本地镜像占比
         /// </summary>
-        [JsonProperty("HighLevelVulLocalImagePercent")]
+        [Newtonsoft.Json.JsonProperty("HighLevelVulLocalImagePercent")]
         public float? HighLevelVulLocalImagePercent{ get; set; }
 
         /// <summary>
         /// 中危漏洞最新本地镜像占比
         /// </summary>
-        [JsonProperty("MediumLevelVulLocalImagePercent")]
+        [Newtonsoft.Json.JsonProperty("MediumLevelVulLocalImagePercent")]
         public float? MediumLevelVulLocalImagePercent{ get; set; }
 
         /// <summary>
         /// 低危漏洞最新本地镜像占比
         /// </summary>
-        [JsonProperty("LowLevelVulLocalImagePercent")]
+        [Newtonsoft.Json.JsonProperty("LowLevelVulLocalImagePercent")]
         public float? LowLevelVulLocalImagePercent{ get; set; }
 
         /// <summary>
         /// 严重漏洞最新本地镜像占比
         /// </summary>
-        [JsonProperty("CriticalLevelVulLocalImagePercent")]
+        [Newtonsoft.Json.JsonProperty("CriticalLevelVulLocalImagePercent")]
         public float? CriticalLevelVulLocalImagePercent{ get; set; }
 
         /// <summary>
         /// 影响的最新版本本地镜像数
         /// </summary>
-        [JsonProperty("LocalNewestImageCount")]
+        [Newtonsoft.Json.JsonProperty("LocalNewestImageCount")]
         public long? LocalNewestImageCount{ get; set; }
 
         /// <summary>
         /// 影响的最新版本仓库镜像数
         /// </summary>
-        [JsonProperty("RegistryNewestImageCount")]
+        [Newtonsoft.Json.JsonProperty("RegistryNewestImageCount")]
         public long? RegistryNewestImageCount{ get; set; }
 
         /// <summary>
         /// 高危漏洞最新仓库镜像占比
         /// </summary>
-        [JsonProperty("HighLevelVulRegistryImagePercent")]
+        [Newtonsoft.Json.JsonProperty("HighLevelVulRegistryImagePercent")]
         public float? HighLevelVulRegistryImagePercent{ get; set; }
 
         /// <summary>
         /// 中危漏洞最新仓库镜像占比
         /// </summary>
-        [JsonProperty("MediumLevelVulRegistryImagePercent")]
+        [Newtonsoft.Json.JsonProperty("MediumLevelVulRegistryImagePercent")]
         public float? MediumLevelVulRegistryImagePercent{ get; set; }
 
         /// <summary>
         /// 低危漏洞最新仓库镜像占比
         /// </summary>
-        [JsonProperty("LowLevelVulRegistryImagePercent")]
+        [Newtonsoft.Json.JsonProperty("LowLevelVulRegistryImagePercent")]
         public float? LowLevelVulRegistryImagePercent{ get; set; }
 
         /// <summary>
         /// 严重漏洞最新仓库镜像占比
         /// </summary>
-        [JsonProperty("CriticalLevelVulRegistryImagePercent")]
+        [Newtonsoft.Json.JsonProperty("CriticalLevelVulRegistryImagePercent")]
         public float? CriticalLevelVulRegistryImagePercent{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

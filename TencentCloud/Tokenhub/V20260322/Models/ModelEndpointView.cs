@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelEndpointView : AbstractModel
+    public class ModelEndpointView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>推理服务 ID。网关默认创建的 id 与模型 id 相同；控制台自定义推理服务以 ep- 开头。</p>
         /// </summary>
-        [JsonProperty("EndpointId")]
+        [Newtonsoft.Json.JsonProperty("EndpointId")]
         public string EndpointId{ get; set; }
 
         /// <summary>
         /// <p>推理服务名称。未激活时与 ModelId 相同。</p>
         /// </summary>
-        [JsonProperty("EndpointName")]
+        [Newtonsoft.Json.JsonProperty("EndpointName")]
         public string EndpointName{ get; set; }
 
         /// <summary>
         /// <p>模型 ID。</p>
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// <p>模型id别名列表</p>
         /// </summary>
-        [JsonProperty("ExtraModelIds")]
+        [Newtonsoft.Json.JsonProperty("ExtraModelIds")]
         public string[] ExtraModelIds{ get; set; }
 
         /// <summary>
         /// <p>模型名称。</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>状态。取值：ACTIVE（运行中）、INACTIVE（已停止）。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>模型状态</p><p>枚举值：</p><ul><li>online： 在线</li><li>pre-offline： 预下线</li><li>discontinued： 停止新购</li><li>maintenance： 维护中</li><li>offline： 下线</li></ul>
         /// </summary>
-        [JsonProperty("ModelStatus")]
+        [Newtonsoft.Json.JsonProperty("ModelStatus")]
         public string ModelStatus{ get; set; }
 
         /// <summary>
         /// <p>模型计费单位（模型维度属性，区别于计费方式 ChargeType）。取值：TOKEN（词元）、COUNT（次）、CREDIT（积分）、PICTURE（张）。未激活时为空。</p>
         /// </summary>
-        [JsonProperty("ModelChargeUnit")]
+        [Newtonsoft.Json.JsonProperty("ModelChargeUnit")]
         public string ModelChargeUnit{ get; set; }
 
         /// <summary>
         /// <p>服务类型。固定为 TEXT_GENERATION（文本生成）。</p>
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// <p>计费方式。取值：FREE（免费体验）、TOKEN（按 Token 计费）。未激活时为空。</p>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// <p>是否已开启后付费。true 表示已开启，false 表示未开启。未激活时为 false。</p>
         /// </summary>
-        [JsonProperty("PaymentEnabled")]
+        [Newtonsoft.Json.JsonProperty("PaymentEnabled")]
         public bool? PaymentEnabled{ get; set; }
 
         /// <summary>
         /// <p>计费详情信息，JSON 格式字符串，包含免费额度用量等信息。未激活时为空。</p>
         /// </summary>
-        [JsonProperty("ChargeDetail")]
+        [Newtonsoft.Json.JsonProperty("ChargeDetail")]
         public string ChargeDetail{ get; set; }
 
         /// <summary>
         /// <p>停止原因。当状态为 INACTIVE 时返回。取值：FREE_QUOTA_EXHAUSTED（免费额度已用尽）、NO_FREE_PACKAGE（无可用免费包）、INSUFFICIENT_BALANCE（余额不足）、BILLING_ISOLATED（账户欠费隔离）、INTERNAL_ERROR（内部错误）。</p>
         /// </summary>
-        [JsonProperty("StopReason")]
+        [Newtonsoft.Json.JsonProperty("StopReason")]
         public string StopReason{ get; set; }
 
         /// <summary>
         /// <p>推理服务的 rpm 限制，没设置就按模型维度 rpm 限制展示</p>
         /// </summary>
-        [JsonProperty("RPM")]
+        [Newtonsoft.Json.JsonProperty("RPM")]
         public long? RPM{ get; set; }
 
         /// <summary>
         /// <p>推理服务的tpm 限制，没设置就按模型维度 tpm 限制展示</p>
         /// </summary>
-        [JsonProperty("TPM")]
+        [Newtonsoft.Json.JsonProperty("TPM")]
         public long? TPM{ get; set; }
 
         /// <summary>
         /// <p>模型图标。</p>
         /// </summary>
-        [JsonProperty("ModelImage")]
+        [Newtonsoft.Json.JsonProperty("ModelImage")]
         public ModelImage ModelImage{ get; set; }
 
         /// <summary>
         /// <p>模型下线时间，Status=pre-offline 时，会配置模型下线时间</p>
         /// </summary>
-        [JsonProperty("OfflineAt")]
+        [Newtonsoft.Json.JsonProperty("OfflineAt")]
         public string OfflineAt{ get; set; }
 
         /// <summary>
         /// <p>停止新购时间</p>
         /// </summary>
-        [JsonProperty("DiscontinuedAt")]
+        [Newtonsoft.Json.JsonProperty("DiscontinuedAt")]
         public string DiscontinuedAt{ get; set; }
 
         /// <summary>
         /// <p>是否参与夜间折扣。true 表示该接入点参与夜间时段折扣计费，false 表示不参与。</p>
         /// </summary>
-        [JsonProperty("NightDiscountEnabled")]
+        [Newtonsoft.Json.JsonProperty("NightDiscountEnabled")]
         public bool? NightDiscountEnabled{ get; set; }
 
 

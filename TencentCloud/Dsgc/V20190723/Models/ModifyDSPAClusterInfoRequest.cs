@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDSPAClusterInfoRequest : AbstractModel
+    public class ModifyDSPAClusterInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID。
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// DSPA实例名。1-60个字符，仅允许输入中文、英文字母、数字、'_'、'-'，并且开头和结尾需为中文、英文字母或者数字。
         /// </summary>
-        [JsonProperty("DspaName")]
+        [Newtonsoft.Json.JsonProperty("DspaName")]
         public string DspaName{ get; set; }
 
         /// <summary>
         /// DSPA实例描述信息。最长1024个字符。
         /// </summary>
-        [JsonProperty("DspaDescription")]
+        [Newtonsoft.Json.JsonProperty("DspaDescription")]
         public string DspaDescription{ get; set; }
 
 

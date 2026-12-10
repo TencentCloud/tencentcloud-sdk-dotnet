@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllByFolderNewRequest : AbstractModel
+    public class DescribeAllByFolderNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件夹属性
         /// </summary>
-        [JsonProperty("Folder")]
+        [Newtonsoft.Json.JsonProperty("Folder")]
         public FolderOpsDto Folder{ get; set; }
 
         /// <summary>
         /// 工作流列表
         /// </summary>
-        [JsonProperty("Workflows")]
+        [Newtonsoft.Json.JsonProperty("Workflows")]
         public WorkflowCanvasOpsDto[] Workflows{ get; set; }
 
         /// <summary>
         /// 目标文件id
         /// </summary>
-        [JsonProperty("TargetFolderId")]
+        [Newtonsoft.Json.JsonProperty("TargetFolderId")]
         public string TargetFolderId{ get; set; }
 
         /// <summary>
         /// 关键字
         /// </summary>
-        [JsonProperty("KeyWords")]
+        [Newtonsoft.Json.JsonProperty("KeyWords")]
         public string KeyWords{ get; set; }
 
         /// <summary>
         /// 父文件id
         /// </summary>
-        [JsonProperty("ParentsFolderId")]
+        [Newtonsoft.Json.JsonProperty("ParentsFolderId")]
         public string ParentsFolderId{ get; set; }
 
         /// <summary>
         /// 拉取文件夹列表
         /// </summary>
-        [JsonProperty("IsAddWorkflow")]
+        [Newtonsoft.Json.JsonProperty("IsAddWorkflow")]
         public string IsAddWorkflow{ get; set; }
 
         /// <summary>
         /// 任务状态
         /// </summary>
-        [JsonProperty("TaskStates")]
+        [Newtonsoft.Json.JsonProperty("TaskStates")]
         public string[] TaskStates{ get; set; }
 
         /// <summary>
         /// 搜索类型
         /// </summary>
-        [JsonProperty("FindType")]
+        [Newtonsoft.Json.JsonProperty("FindType")]
         public string FindType{ get; set; }
 
         /// <summary>
         /// 访问类型
         /// </summary>
-        [JsonProperty("OptType")]
+        [Newtonsoft.Json.JsonProperty("OptType")]
         public string OptType{ get; set; }
 
         /// <summary>
         /// 操作者名称
         /// </summary>
-        [JsonProperty("OperatorName")]
+        [Newtonsoft.Json.JsonProperty("OperatorName")]
         public string OperatorName{ get; set; }
 
         /// <summary>
         /// 操作者id
         /// </summary>
-        [JsonProperty("OperatorId")]
+        [Newtonsoft.Json.JsonProperty("OperatorId")]
         public string OperatorId{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 项目标志
         /// </summary>
-        [JsonProperty("ProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("ProjectIdent")]
         public string ProjectIdent{ get; set; }
 
         /// <summary>
         /// 项目名称
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 索引页码
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
         /// <summary>
         /// 页面大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 数据总数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 基础请求信息
         /// </summary>
-        [JsonProperty("RequestBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("RequestBaseInfo")]
         public ProjectBaseInfoOpsRequest RequestBaseInfo{ get; set; }
 
         /// <summary>
         /// 是否计算总数
         /// </summary>
-        [JsonProperty("IsCount")]
+        [Newtonsoft.Json.JsonProperty("IsCount")]
         public bool? IsCount{ get; set; }
 
 

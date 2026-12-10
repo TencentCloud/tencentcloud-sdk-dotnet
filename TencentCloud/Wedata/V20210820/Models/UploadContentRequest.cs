@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadContentRequest : AbstractModel
+    public class UploadContentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 脚本上传信息
         /// </summary>
-        [JsonProperty("ScriptRequestInfo")]
+        [Newtonsoft.Json.JsonProperty("ScriptRequestInfo")]
         public ScriptRequestInfo ScriptRequestInfo{ get; set; }
 
         /// <summary>
         /// 请求来源，WEB 前端；CLIENT 客户端
         /// </summary>
-        [JsonProperty("RequestFromSource")]
+        [Newtonsoft.Json.JsonProperty("RequestFromSource")]
         public string RequestFromSource{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

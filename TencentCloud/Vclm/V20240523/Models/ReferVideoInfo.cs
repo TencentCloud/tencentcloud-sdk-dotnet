@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReferVideoInfo : AbstractModel
+    public class ReferVideoInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频地址
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
@@ -35,14 +33,14 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// feature为特征参考视频
         /// base为待编辑视频
         /// </summary>
-        [JsonProperty("ReferType")]
+        [Newtonsoft.Json.JsonProperty("ReferType")]
         public string ReferType{ get; set; }
 
         /// <summary>
         /// 否保留视频原声，yes为保留，no为不保留；
         /// 当前参数对特征参考视频（feature）也生效。
         /// </summary>
-        [JsonProperty("KeepOriginalSound")]
+        [Newtonsoft.Json.JsonProperty("KeepOriginalSound")]
         public string KeepOriginalSound{ get; set; }
 
 

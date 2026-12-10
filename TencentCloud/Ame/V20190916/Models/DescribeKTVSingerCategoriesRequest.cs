@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKTVSingerCategoriesRequest : AbstractModel
+    public class DescribeKTVSingerCategoriesRequest : TencentCloud.Common.AbstractModel
     {
         
 

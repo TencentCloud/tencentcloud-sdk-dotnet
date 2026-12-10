@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeXP2PDataRequest : AbstractModel
+    public class DescribeXP2PDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// P2P应用ID
         /// </summary>
-        [JsonProperty("P2PAppId")]
+        [Newtonsoft.Json.JsonProperty("P2PAppId")]
         public string P2PAppId{ get; set; }
 
         /// <summary>
         /// 查询开始时间，时间戳秒
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public long? From{ get; set; }
 
         /// <summary>
         /// 查询结束时间，时间戳秒
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public long? To{ get; set; }
 
         /// <summary>
         /// P2P通路ID
         /// </summary>
-        [JsonProperty("P2PChannelId")]
+        [Newtonsoft.Json.JsonProperty("P2PChannelId")]
         public string P2PChannelId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiSecCustomSensitiveRule : AbstractModel
+    public class ApiSecCustomSensitiveRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数位置
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public string[] Position{ get; set; }
 
         /// <summary>
         /// 匹配条件
         /// </summary>
-        [JsonProperty("MatchKey")]
+        [Newtonsoft.Json.JsonProperty("MatchKey")]
         public string MatchKey{ get; set; }
 
         /// <summary>
         /// 匹配值
         /// </summary>
-        [JsonProperty("MatchValue")]
+        [Newtonsoft.Json.JsonProperty("MatchValue")]
         public string[] MatchValue{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 匹配符号，当匹配条件为关键字匹配和字符匹配的时候传该值,可传多个
         /// </summary>
-        [JsonProperty("MatchCond")]
+        [Newtonsoft.Json.JsonProperty("MatchCond")]
         public string[] MatchCond{ get; set; }
 
         /// <summary>
         /// 规则是否泛化，默认0表示不泛化
         /// </summary>
-        [JsonProperty("IsPan")]
+        [Newtonsoft.Json.JsonProperty("IsPan")]
         public long? IsPan{ get; set; }
 
 

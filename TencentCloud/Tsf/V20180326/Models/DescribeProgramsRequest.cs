@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProgramsRequest : AbstractModel
+    public class DescribeProgramsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模糊查询数据集ID，数据集名称，不传入时查询全量</p>
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// <p>每页数量，默认值20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>起始偏移量，默认值0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>模糊查询，传递模糊查询字段和对应的值</p>
         /// </summary>
-        [JsonProperty("SearchFilters")]
+        [Newtonsoft.Json.JsonProperty("SearchFilters")]
         public SearchFiltersProgram SearchFilters{ get; set; }
 
 

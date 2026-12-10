@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDocToVideoTaskRequest : AbstractModel
+    public class CreateDocToVideoTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AIGC文档生成视频的输入信息</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public DocToVideoInput Input{ get; set; }
 
         /// <summary>
         /// <p>用户cos信息，用于保存生成结果</p>
         /// </summary>
-        [JsonProperty("CosInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInfo")]
         public DocToVideoCosInfo CosInfo{ get; set; }
 
         /// <summary>
         /// <p>资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

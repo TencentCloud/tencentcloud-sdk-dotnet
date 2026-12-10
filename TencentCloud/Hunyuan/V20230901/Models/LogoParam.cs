@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogoParam : AbstractModel
+    public class LogoParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印url
         /// </summary>
-        [JsonProperty("LogoUrl")]
+        [Newtonsoft.Json.JsonProperty("LogoUrl")]
         public string LogoUrl{ get; set; }
 
         /// <summary>
         /// 水印base64，url和base64二选一传入
         /// </summary>
-        [JsonProperty("LogoImage")]
+        [Newtonsoft.Json.JsonProperty("LogoImage")]
         public string LogoImage{ get; set; }
 
         /// <summary>
         /// 水印图片位于融合结果图中的坐标，将按照坐标对标识图片进行位置和大小的拉伸匹配
         /// </summary>
-        [JsonProperty("LogoRect")]
+        [Newtonsoft.Json.JsonProperty("LogoRect")]
         public LogoRect LogoRect{ get; set; }
 
 

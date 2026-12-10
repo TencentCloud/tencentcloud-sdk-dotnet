@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVasAutoRenewStatusRequest : AbstractModel
+    public class ModifyVasAutoRenewStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源ID。可以从控制台查看所有的资源
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// enable 开启自动续费；disable 关闭自动续费
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RealTimeTaskSpeed : AbstractModel
+    public class RealTimeTaskSpeed : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 同步速度条/s列表
         /// </summary>
-        [JsonProperty("RecordsSpeedList")]
+        [Newtonsoft.Json.JsonProperty("RecordsSpeedList")]
         public RecordsSpeed[] RecordsSpeedList{ get; set; }
 
         /// <summary>
         /// 同步速度字节/s列表
         /// </summary>
-        [JsonProperty("BytesSpeedList")]
+        [Newtonsoft.Json.JsonProperty("BytesSpeedList")]
         public BytesSpeed[] BytesSpeedList{ get; set; }
 
         /// <summary>
         /// 日志条数速度
         /// </summary>
-        [JsonProperty("RecordsLogSpeed")]
+        [Newtonsoft.Json.JsonProperty("RecordsLogSpeed")]
         public RecordsSpeed[] RecordsLogSpeed{ get; set; }
 
         /// <summary>
         /// 日志大小速度
         /// </summary>
-        [JsonProperty("BytesLogSpeed")]
+        [Newtonsoft.Json.JsonProperty("BytesLogSpeed")]
         public BytesSpeed[] BytesLogSpeed{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportOrderRequest : AbstractModel
+    public class ReportOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>订单编号唯一标识符</p>
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// <p>项目id</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>用量类型</p>
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// <p>上报月份，默认当前月</p>
         /// </summary>
-        [JsonProperty("ReportMonth")]
+        [Newtonsoft.Json.JsonProperty("ReportMonth")]
         public string ReportMonth{ get; set; }
 
 

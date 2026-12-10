@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutboundEndpoint : AbstractModel
+    public class OutboundEndpoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 出站终端节点ID
         /// </summary>
-        [JsonProperty("EndpointId")]
+        [Newtonsoft.Json.JsonProperty("EndpointId")]
         public string EndpointId{ get; set; }
 
         /// <summary>
         /// 出站终端节点名
         /// </summary>
-        [JsonProperty("EndpointName")]
+        [Newtonsoft.Json.JsonProperty("EndpointName")]
         public string EndpointName{ get; set; }
 
         /// <summary>
         /// 出站终端节点所属地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// tag标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 出站终端节点信息
         /// 仅在转发架构为 V2R的情况下返回
         /// </summary>
-        [JsonProperty("EndpointServiceSet")]
+        [Newtonsoft.Json.JsonProperty("EndpointServiceSet")]
         public EndpointService[] EndpointServiceSet{ get; set; }
 
         /// <summary>
@@ -60,21 +58,21 @@ namespace TencentCloud.Privatedns.V20201028.Models
         /// V2V: privatelink
         /// V2R: jnsgw
         /// </summary>
-        [JsonProperty("ForwardLinkArch")]
+        [Newtonsoft.Json.JsonProperty("ForwardLinkArch")]
         public string ForwardLinkArch{ get; set; }
 
         /// <summary>
         /// 终端节点服务ID
         /// 仅在转发架构为 V2V的情况下返回
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
         /// <summary>
         /// 终端节点VIP列表
         /// 仅在转发架构为 V2V的情况下返回
         /// </summary>
-        [JsonProperty("EndPointVipSet")]
+        [Newtonsoft.Json.JsonProperty("EndPointVipSet")]
         public string[] EndPointVipSet{ get; set; }
 
 

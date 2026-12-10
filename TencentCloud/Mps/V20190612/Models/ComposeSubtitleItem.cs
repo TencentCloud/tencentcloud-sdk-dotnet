@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeSubtitleItem : AbstractModel
+    public class ComposeSubtitleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字幕样式，Styles 列表中对应的 Subtitle样式的 ID。
         /// </summary>
-        [JsonProperty("StyleId")]
+        [Newtonsoft.Json.JsonProperty("StyleId")]
         public string StyleId{ get; set; }
 
         /// <summary>
         /// 字幕文本。<br/>注：长文本可能超出画面范围，建议使用 \n 进行换行。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 元素在轨道时间轴上的时间信息，不填则紧跟上一个元素。	
         /// </summary>
-        [JsonProperty("TrackTime")]
+        [Newtonsoft.Json.JsonProperty("TrackTime")]
         public ComposeTrackTime TrackTime{ get; set; }
 
 

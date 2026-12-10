@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListenerHealthStatusResponse : AbstractModel
+    public class DescribeListenerHealthStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器 ID，格式为 lst- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 监听器端口。
         /// </summary>
-        [JsonProperty("ListenerPort")]
+        [Newtonsoft.Json.JsonProperty("ListenerPort")]
         public string ListenerPort{ get; set; }
 
         /// <summary>
         /// 监听器协议。
         /// </summary>
-        [JsonProperty("ListenerProtocol")]
+        [Newtonsoft.Json.JsonProperty("ListenerProtocol")]
         public string ListenerProtocol{ get; set; }
 
         /// <summary>
         /// 下一次查询的令牌（Token）。为空时表示这是最后一页。
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// 转发规则健康状态。
         /// </summary>
-        [JsonProperty("RuleHealthStatusInfos")]
+        [Newtonsoft.Json.JsonProperty("RuleHealthStatusInfos")]
         public RuleHealthStatusInfo[] RuleHealthStatusInfos{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

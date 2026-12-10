@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTargetPortRequest : AbstractModel
+    public class ModifyTargetPortRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例 ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 负载均衡监听器 ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 要修改端口的后端服务列表
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public Target[] Targets{ get; set; }
 
         /// <summary>
         /// 后端服务绑定到监听器或转发规则的新端口
         /// </summary>
-        [JsonProperty("NewPort")]
+        [Newtonsoft.Json.JsonProperty("NewPort")]
         public long? NewPort{ get; set; }
 
 

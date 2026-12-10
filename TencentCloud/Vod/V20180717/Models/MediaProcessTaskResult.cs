@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaProcessTaskResult : AbstractModel
+    public class MediaProcessTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,56 +32,56 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>CoverBySnapshot：截图做封面</li>
         /// <li>AdaptiveDynamicStreaming：自适应码流</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 视频转码任务的查询结果，当任务类型为 Transcode 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TranscodeTask")]
+        [Newtonsoft.Json.JsonProperty("TranscodeTask")]
         public MediaProcessTaskTranscodeResult TranscodeTask{ get; set; }
 
         /// <summary>
         /// 视频转动图任务的查询结果，当任务类型为 AnimatedGraphics 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnimatedGraphicTask")]
+        [Newtonsoft.Json.JsonProperty("AnimatedGraphicTask")]
         public MediaProcessTaskAnimatedGraphicResult AnimatedGraphicTask{ get; set; }
 
         /// <summary>
         /// 对视频按时间点截图任务的查询结果，当任务类型为 SnapshotByTimeOffset 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SnapshotByTimeOffsetTask")]
+        [Newtonsoft.Json.JsonProperty("SnapshotByTimeOffsetTask")]
         public MediaProcessTaskSnapshotByTimeOffsetResult SnapshotByTimeOffsetTask{ get; set; }
 
         /// <summary>
         /// 对视频采样截图任务的查询结果，当任务类型为 SampleSnapshot 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SampleSnapshotTask")]
+        [Newtonsoft.Json.JsonProperty("SampleSnapshotTask")]
         public MediaProcessTaskSampleSnapshotResult SampleSnapshotTask{ get; set; }
 
         /// <summary>
         /// 对视频截雪碧图任务的查询结果，当任务类型为 ImageSprite 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageSpriteTask")]
+        [Newtonsoft.Json.JsonProperty("ImageSpriteTask")]
         public MediaProcessTaskImageSpriteResult ImageSpriteTask{ get; set; }
 
         /// <summary>
         /// 对视频截图做封面任务的查询结果，当任务类型为 CoverBySnapshot 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CoverBySnapshotTask")]
+        [Newtonsoft.Json.JsonProperty("CoverBySnapshotTask")]
         public MediaProcessTaskCoverBySnapshotResult CoverBySnapshotTask{ get; set; }
 
         /// <summary>
         /// 对视频转自适应码流任务的查询结果，当任务类型为 AdaptiveDynamicStreaming 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingTask")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingTask")]
         public MediaProcessTaskAdaptiveDynamicStreamingResult AdaptiveDynamicStreamingTask{ get; set; }
 
 

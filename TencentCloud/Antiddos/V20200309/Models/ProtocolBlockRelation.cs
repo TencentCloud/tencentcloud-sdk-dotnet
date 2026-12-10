@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtocolBlockRelation : AbstractModel
+    public class ProtocolBlockRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协议封禁配置
         /// </summary>
-        [JsonProperty("ProtocolBlockConfig")]
+        [Newtonsoft.Json.JsonProperty("ProtocolBlockConfig")]
         public ProtocolBlockConfig ProtocolBlockConfig{ get; set; }
 
         /// <summary>
         /// 协议封禁配置所属的实例
         /// </summary>
-        [JsonProperty("InstanceDetailList")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetailList")]
         public InstanceRelation[] InstanceDetailList{ get; set; }
 
 

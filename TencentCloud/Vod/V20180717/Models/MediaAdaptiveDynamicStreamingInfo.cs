@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAdaptiveDynamicStreamingInfo : AbstractModel
+    public class MediaAdaptiveDynamicStreamingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转自适应码流信息数组。
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingSet")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingSet")]
         public AdaptiveDynamicStreamingInfoItem[] AdaptiveDynamicStreamingSet{ get; set; }
 
 

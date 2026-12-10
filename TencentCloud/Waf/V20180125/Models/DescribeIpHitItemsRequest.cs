@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIpHitItemsRequest : AbstractModel
+    public class DescribeIpHitItemsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 计数标识
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 类别，ip封禁传值auto_deny
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 有效时间最小时间戳
         /// </summary>
-        [JsonProperty("VtsMin")]
+        [Newtonsoft.Json.JsonProperty("VtsMin")]
         [System.Obsolete]
         public ulong? VtsMin{ get; set; }
 
         /// <summary>
         /// 有效时间最大时间戳
         /// </summary>
-        [JsonProperty("VtsMax")]
+        [Newtonsoft.Json.JsonProperty("VtsMax")]
         [System.Obsolete]
         public ulong? VtsMax{ get; set; }
 
         /// <summary>
         /// 创建时间最小时间戳
         /// </summary>
-        [JsonProperty("CtsMin")]
+        [Newtonsoft.Json.JsonProperty("CtsMin")]
         public ulong? CtsMin{ get; set; }
 
         /// <summary>
         /// 创建时间最大时间戳
         /// </summary>
-        [JsonProperty("CtsMax")]
+        [Newtonsoft.Json.JsonProperty("CtsMax")]
         public ulong? CtsMax{ get; set; }
 
         /// <summary>
         /// 偏移参数
         /// </summary>
-        [JsonProperty("Skip")]
+        [Newtonsoft.Json.JsonProperty("Skip")]
         public ulong? Skip{ get; set; }
 
         /// <summary>
         /// 限制数目，category不等于threat_intelligence时，该值需要必传
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 排序参数
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// IP,category传threat_intelligence的时候，该值必传
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 有效时间最小时间戳
         /// </summary>
-        [JsonProperty("ValidTimeStampMin")]
+        [Newtonsoft.Json.JsonProperty("ValidTimeStampMin")]
         public ulong? ValidTimeStampMin{ get; set; }
 
         /// <summary>
         /// 有效时间最大时间戳
         /// </summary>
-        [JsonProperty("ValidTimeStampMax")]
+        [Newtonsoft.Json.JsonProperty("ValidTimeStampMax")]
         public ulong? ValidTimeStampMax{ get; set; }
 
 

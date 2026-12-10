@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDisasterRecoverySitePairsDeniedActionsRequest : AbstractModel
+    public class DescribeDisasterRecoverySitePairsDeniedActionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要查询的容灾策略ID列表，单个ID格式为 sitepair-xxxxxxxx
         /// </summary>
-        [JsonProperty("SitePairIds")]
+        [Newtonsoft.Json.JsonProperty("SitePairIds")]
         public string[] SitePairIds{ get; set; }
 
 

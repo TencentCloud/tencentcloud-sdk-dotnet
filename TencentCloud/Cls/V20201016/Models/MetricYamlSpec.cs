@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricYamlSpec : AbstractModel
+    public class MetricYamlSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// `ScrapeConfig-prometheus` 属于prometheus
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// ```
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
 

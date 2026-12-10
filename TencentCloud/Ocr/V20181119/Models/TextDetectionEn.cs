@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextDetectionEn : AbstractModel
+    public class TextDetectionEn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别出的文本行内容。
         /// </summary>
-        [JsonProperty("DetectedText")]
+        [Newtonsoft.Json.JsonProperty("DetectedText")]
         public string DetectedText{ get; set; }
 
         /// <summary>
         /// 置信度 0 ~100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// 文本行在原图中的四点坐标。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Polygon")]
+        [Newtonsoft.Json.JsonProperty("Polygon")]
         public Coord[] Polygon{ get; set; }
 
         /// <summary>
         /// 此字段为扩展字段。目前EnglishOCR接口返回内容为空。
         /// </summary>
-        [JsonProperty("AdvancedInfo")]
+        [Newtonsoft.Json.JsonProperty("AdvancedInfo")]
         public string AdvancedInfo{ get; set; }
 
         /// <summary>
         /// 英文单词在原图中的四点坐标。
         /// </summary>
-        [JsonProperty("WordCoordPoint")]
+        [Newtonsoft.Json.JsonProperty("WordCoordPoint")]
         public WordCoordPoint[] WordCoordPoint{ get; set; }
 
         /// <summary>
         /// 候选字符集(包含候选字Character以及置信度Confidence)。
         /// </summary>
-        [JsonProperty("CandWord")]
+        [Newtonsoft.Json.JsonProperty("CandWord")]
         public CandWord[] CandWord{ get; set; }
 
         /// <summary>
         /// 识别出来的单词信息（包括单词Character和单词置信度confidence）
         /// </summary>
-        [JsonProperty("Words")]
+        [Newtonsoft.Json.JsonProperty("Words")]
         public Words[] Words{ get; set; }
 
 

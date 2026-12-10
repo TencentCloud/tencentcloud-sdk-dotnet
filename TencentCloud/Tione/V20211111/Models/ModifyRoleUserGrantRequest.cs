@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoleUserGrantRequest : AbstractModel
+    public class ModifyRoleUserGrantRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// <p>角色ID列表</p>
         /// </summary>
-        [JsonProperty("RoleIds")]
+        [Newtonsoft.Json.JsonProperty("RoleIds")]
         public string[] RoleIds{ get; set; }
 
         /// <summary>
         /// <p>用户UIN列表</p>
         /// </summary>
-        [JsonProperty("SubUins")]
+        [Newtonsoft.Json.JsonProperty("SubUins")]
         public string[] SubUins{ get; set; }
 
         /// <summary>
         /// <p>授权方式</p>
         /// </summary>
-        [JsonProperty("Grant")]
+        [Newtonsoft.Json.JsonProperty("Grant")]
         public string Grant{ get; set; }
 
 

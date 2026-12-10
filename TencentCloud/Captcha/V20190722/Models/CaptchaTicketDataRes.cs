@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CaptchaTicketDataRes : AbstractModel
+    public class CaptchaTicketDataRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 票据验证总量返回
         /// </summary>
-        [JsonProperty("TicketAmountArray")]
+        [Newtonsoft.Json.JsonProperty("TicketAmountArray")]
         public TicketAmountUnit[] TicketAmountArray{ get; set; }
 
         /// <summary>
         /// 票据验证通过量返回
         /// </summary>
-        [JsonProperty("TicketThroughArray")]
+        [Newtonsoft.Json.JsonProperty("TicketThroughArray")]
         public TicketThroughUnit[] TicketThroughArray{ get; set; }
 
         /// <summary>
         /// 票据验证拦截量返回
         /// </summary>
-        [JsonProperty("TicketInterceptArray")]
+        [Newtonsoft.Json.JsonProperty("TicketInterceptArray")]
         public TicketInterceptUnit[] TicketInterceptArray{ get; set; }
 
 

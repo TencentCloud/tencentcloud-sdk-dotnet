@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEventsRequest : AbstractModel
+    public class DescribeEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>会话所属空间 ID。</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>用户 ID。可通过调用方业务系统接口获取。</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>会话 ID。可通过 CreateSession 或 DescribeSessions 接口获取。</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Agent ID。可选。</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         [System.Obsolete]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>事件作者。取值示例：user、assistant、tool。</p>
         /// </summary>
-        [JsonProperty("Author")]
+        [Newtonsoft.Json.JsonProperty("Author")]
         public string Author{ get; set; }
 
         /// <summary>
         /// <p>起始时间，仅返回该时间之后的事件，使用 RFC3339 格式，最大长度 64 字符。</p>
         /// </summary>
-        [JsonProperty("AfterTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AfterTimestamp")]
         public string AfterTimestamp{ get; set; }
 
         /// <summary>
         /// <p>分页偏移量，默认为 0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>返回数量，默认为 50，最大值为 200。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

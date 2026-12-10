@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobResultRequest : AbstractModel
+    public class DescribeJobResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业唯一标识符（ID）。必填。</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>页码，从1开始，默认为1.</p>
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// <p>每页返回数量，默认为10.</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>Statement 序号（1-based），多语句作业时指定；缺省为 0，取整作业第一个结果集.</p>
         /// </summary>
-        [JsonProperty("StatementIndex")]
+        [Newtonsoft.Json.JsonProperty("StatementIndex")]
         public long? StatementIndex{ get; set; }
 
 

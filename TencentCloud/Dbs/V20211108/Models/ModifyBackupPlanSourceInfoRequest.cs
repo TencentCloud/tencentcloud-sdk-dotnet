@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBackupPlanSourceInfoRequest : AbstractModel
+    public class ModifyBackupPlanSourceInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份计划 ID。
         /// </summary>
-        [JsonProperty("BackupPlanId")]
+        [Newtonsoft.Json.JsonProperty("BackupPlanId")]
         public string BackupPlanId{ get; set; }
 
         /// <summary>
         /// 新的备份源实例信息。
         /// </summary>
-        [JsonProperty("SourceEndPoint")]
+        [Newtonsoft.Json.JsonProperty("SourceEndPoint")]
         public BackupEndpoint SourceEndPoint{ get; set; }
 
         /// <summary>
         /// 新的备份名称。
         /// </summary>
-        [JsonProperty("BackupPlanName")]
+        [Newtonsoft.Json.JsonProperty("BackupPlanName")]
         public string BackupPlanName{ get; set; }
 
         /// <summary>
         /// 新的备份对象信息。
         /// </summary>
-        [JsonProperty("BackupObject")]
+        [Newtonsoft.Json.JsonProperty("BackupObject")]
         public BackupObject BackupObject{ get; set; }
 
         /// <summary>
         /// 是否立即启动新的备份任务。支持的取值为：1 - 立即启动；0 - 按备份策略配置的时间启动。
         /// </summary>
-        [JsonProperty("BackupNow")]
+        [Newtonsoft.Json.JsonProperty("BackupNow")]
         public long? BackupNow{ get; set; }
 
 

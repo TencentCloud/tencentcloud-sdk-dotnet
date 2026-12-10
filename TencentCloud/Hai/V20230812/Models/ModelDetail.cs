@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelDetail : AbstractModel
+    public class ModelDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型名称</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>模型ID</p>
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// <p>应用描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>官方社区链接</p>
         /// </summary>
-        [JsonProperty("CommunityUrl")]
+        [Newtonsoft.Json.JsonProperty("CommunityUrl")]
         public string CommunityUrl{ get; set; }
 
         /// <summary>
         /// <p>最佳实践链接</p>
         /// </summary>
-        [JsonProperty("GuideUrl")]
+        [Newtonsoft.Json.JsonProperty("GuideUrl")]
         public string GuideUrl{ get; set; }
 
         /// <summary>
         /// <p>模型状态</p>
         /// </summary>
-        [JsonProperty("ModelState")]
+        [Newtonsoft.Json.JsonProperty("ModelState")]
         public string ModelState{ get; set; }
 
         /// <summary>
         /// <p>应用对应的标签，如机器学习</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>配置环境</p>
         /// </summary>
-        [JsonProperty("ConfigEnvironment")]
+        [Newtonsoft.Json.JsonProperty("ConfigEnvironment")]
         public string ConfigEnvironment{ get; set; }
 
 

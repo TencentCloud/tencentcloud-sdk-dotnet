@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VirusAutoIsolateSampleInfo : AbstractModel
+    public class VirusAutoIsolateSampleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件MD5值
         /// </summary>
-        [JsonProperty("MD5")]
+        [Newtonsoft.Json.JsonProperty("MD5")]
         public string MD5{ get; set; }
 
         /// <summary>
         /// 病毒名
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string VirusName{ get; set; }
 
         /// <summary>
         /// 最近编辑时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 自动隔离开关(true:开 false:关)
         /// </summary>
-        [JsonProperty("AutoIsolateSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoIsolateSwitch")]
         public bool? AutoIsolateSwitch{ get; set; }
 
 

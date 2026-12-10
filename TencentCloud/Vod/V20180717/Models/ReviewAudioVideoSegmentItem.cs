@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReviewAudioVideoSegmentItem : AbstractModel
+    public class ReviewAudioVideoSegmentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 嫌疑片段起始的偏移时间，单位：秒。
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// 嫌疑片段结束的偏移时间，单位：秒。
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// 嫌疑片段涉及令人反感的信息的分数。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>review：疑似违规，建议复审；</li>
         /// <li>block：确认违规，建议封禁。</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
@@ -60,13 +58,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Abuse：谩骂；</li>
         /// <li>Moan：娇喘。</li>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 违规子标签。
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
         /// <summary>
@@ -76,38 +74,38 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ASR：语音中的文字；</li>
         /// <li>Voice：声音。</li>
         /// </summary>
-        [JsonProperty("Form")]
+        [Newtonsoft.Json.JsonProperty("Form")]
         public string Form{ get; set; }
 
         /// <summary>
         /// 当 Form 为 Image 或 OCR 时有效，表示嫌疑人物、图标或文字出现的区域坐标 (像素级)，[x1, y1, x2, y2]，即左上角坐标、右下角坐标。
         /// </summary>
-        [JsonProperty("AreaCoordSet")]
+        [Newtonsoft.Json.JsonProperty("AreaCoordSet")]
         public long?[] AreaCoordSet{ get; set; }
 
         /// <summary>
         /// 当 Form 为 OCR 或 ASR 时有效，表示识别出来的 OCR 或 ASR 文本内容。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 当 Form 为 OCR 或 ASR 时有效，表示嫌疑片段命中的违规关键词列表。
         /// </summary>
-        [JsonProperty("KeywordSet")]
+        [Newtonsoft.Json.JsonProperty("KeywordSet")]
         public string[] KeywordSet{ get; set; }
 
         /// <summary>
         /// 嫌疑图片 URL （图片不会永久存储，到达
         ///  PicUrlExpireTime 时间点后图片将被删除）。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 嫌疑图片 URL 失效时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("PicUrlExpireTime")]
+        [Newtonsoft.Json.JsonProperty("PicUrlExpireTime")]
         public string PicUrlExpireTime{ get; set; }
 
 

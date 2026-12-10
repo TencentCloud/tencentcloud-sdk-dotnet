@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComplianceTaskAssetSummaryRequest : AbstractModel
+    public class DescribeComplianceTaskAssetSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// ASSET_HOST, 主机
         /// ASSET_K8S, K8S资产
         /// </summary>
-        [JsonProperty("AssetTypeSet")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeSet")]
         public string[] AssetTypeSet{ get; set; }
 
 

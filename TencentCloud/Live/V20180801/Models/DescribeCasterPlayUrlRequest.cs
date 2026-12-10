@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCasterPlayUrlRequest : AbstractModel
+    public class DescribeCasterPlayUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导播台ID
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public ulong? CasterId{ get; set; }
 
         /// <summary>
@@ -37,14 +35,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2：获取pvw的播放url
         /// 3：获取pgm的播放url
         /// </summary>
-        [JsonProperty("PlayUrlType")]
+        [Newtonsoft.Json.JsonProperty("PlayUrlType")]
         public long? PlayUrlType{ get; set; }
 
         /// <summary>
         /// 仅在PlayUrlType为1时生效，此时该参数表示请求的输入源Index。
         /// 注：对应的输入源必须存在。
         /// </summary>
-        [JsonProperty("PlayUrlIndex")]
+        [Newtonsoft.Json.JsonProperty("PlayUrlIndex")]
         public long? PlayUrlIndex{ get; set; }
 
 

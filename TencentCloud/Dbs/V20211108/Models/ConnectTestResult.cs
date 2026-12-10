@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConnectTestResult : AbstractModel
+    public class ConnectTestResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务 ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>是否通过。0 表示未通过，1 表示通过。</p>
         /// </summary>
-        [JsonProperty("IsPass")]
+        [Newtonsoft.Json.JsonProperty("IsPass")]
         public long? IsPass{ get; set; }
 
         /// <summary>
         /// <p>源端地址</p>
         /// </summary>
-        [JsonProperty("Addr")]
+        [Newtonsoft.Json.JsonProperty("Addr")]
         public string Addr{ get; set; }
 
         /// <summary>
         /// <p>源地址转换IP</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SNatIp")]
+        [Newtonsoft.Json.JsonProperty("SNatIp")]
         public string SNatIp{ get; set; }
 
         /// <summary>
         /// <p>检测结果集</p>
         /// </summary>
-        [JsonProperty("TestItems")]
+        [Newtonsoft.Json.JsonProperty("TestItems")]
         public TestItem[] TestItems{ get; set; }
 
 

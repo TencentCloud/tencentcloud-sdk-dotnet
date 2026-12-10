@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScratchRepairInfo : AbstractModel
+    public class ScratchRepairInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON：开启去划痕；</li>
         /// <li>OFF：关闭去划痕。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 去划痕强度，仅当去划痕控制开关为 ON 时有效，取值范围：0.0~1.0。
         /// 默认：0.0。
         /// </summary>
-        [JsonProperty("Intensity")]
+        [Newtonsoft.Json.JsonProperty("Intensity")]
         public float? Intensity{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>normal：正常去划痕；</li>
         /// 默认值：normal。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

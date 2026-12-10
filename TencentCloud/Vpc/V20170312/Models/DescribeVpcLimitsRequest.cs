@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcLimitsRequest : AbstractModel
+    public class DescribeVpcLimitsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配额名称。每次最大查询100个配额类型。
         /// </summary>
-        [JsonProperty("LimitTypes")]
+        [Newtonsoft.Json.JsonProperty("LimitTypes")]
         public string[] LimitTypes{ get; set; }
 
 

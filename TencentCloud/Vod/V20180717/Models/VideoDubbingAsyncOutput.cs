@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoDubbingAsyncOutput : AbstractModel
+    public class VideoDubbingAsyncOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配音结果Url</p>
         /// </summary>
-        [JsonProperty("ResultUrl")]
+        [Newtonsoft.Json.JsonProperty("ResultUrl")]
         public string ResultUrl{ get; set; }
 
         /// <summary>
         /// <p>配音结果FileId</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
 

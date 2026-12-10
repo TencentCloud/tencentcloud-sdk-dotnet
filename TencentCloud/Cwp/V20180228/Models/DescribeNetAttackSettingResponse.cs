@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNetAttackSettingResponse : AbstractModel
+    public class DescribeNetAttackSettingResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>0 关闭网络攻击检测，1开启网络攻击检测</p>
         /// </summary>
-        [JsonProperty("NetAttackEnable")]
+        [Newtonsoft.Json.JsonProperty("NetAttackEnable")]
         public ulong? NetAttackEnable{ get; set; }
 
         /// <summary>
         /// <p>0 新增告警事件默认待处理，1新增告警事件默认已处理，3新增告警事件默认忽略</p>
         /// </summary>
-        [JsonProperty("NetAttackAlarmStatus")]
+        [Newtonsoft.Json.JsonProperty("NetAttackAlarmStatus")]
         public ulong? NetAttackAlarmStatus{ get; set; }
 
         /// <summary>
         /// <p>1 全部旗舰版主机，0 InstanceIds列表主机</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// <p>自选主机</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>自选排除主机</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIds")]
         public string[] ExcludeInstanceIds{ get; set; }
 
         /// <summary>
         /// <p>新增资产自动包含 0 不包含 1包含</p>
         /// </summary>
-        [JsonProperty("AutoInclude")]
+        [Newtonsoft.Json.JsonProperty("AutoInclude")]
         public ulong? AutoInclude{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

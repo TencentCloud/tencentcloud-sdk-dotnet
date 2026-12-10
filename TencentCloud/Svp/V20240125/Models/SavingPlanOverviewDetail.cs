@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Svp.V20240125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SavingPlanOverviewDetail : AbstractModel
+    public class SavingPlanOverviewDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节省计划资源id
         /// </summary>
-        [JsonProperty("SpId")]
+        [Newtonsoft.Json.JsonProperty("SpId")]
         public string SpId{ get; set; }
 
         /// <summary>
         /// 节省计划类型
         /// </summary>
-        [JsonProperty("SpType")]
+        [Newtonsoft.Json.JsonProperty("SpType")]
         public string SpType{ get; set; }
 
         /// <summary>
         /// 支付金额（单位：元）
         /// </summary>
-        [JsonProperty("PayAmount")]
+        [Newtonsoft.Json.JsonProperty("PayAmount")]
         public string PayAmount{ get; set; }
 
         /// <summary>
         /// 开始时间 yyyy-mm-dd HH:mm:ss格式
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间 yyyy-mm-dd HH:mm:ss格式
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 1 生效 2 失效 3 作废
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 累计节省金额（单位：元）
         /// </summary>
-        [JsonProperty("SavingAmount")]
+        [Newtonsoft.Json.JsonProperty("SavingAmount")]
         public string SavingAmount{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string[] Region{ get; set; }
 
         /// <summary>
         /// 1 全预付 2 部分预付 3 全不预付
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public ulong? PayType{ get; set; }
 
         /// <summary>
         /// 购买时间 yyyy-mm-dd HH:mm:ss格式
         /// </summary>
-        [JsonProperty("BuyTime")]
+        [Newtonsoft.Json.JsonProperty("BuyTime")]
         public string BuyTime{ get; set; }
 
         /// <summary>
         /// 承诺金额
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PromiseAmount")]
+        [Newtonsoft.Json.JsonProperty("PromiseAmount")]
         public string PromiseAmount{ get; set; }
 
 

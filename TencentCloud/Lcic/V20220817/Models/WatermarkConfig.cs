@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WatermarkConfig : AbstractModel
+    public class WatermarkConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印图片的url
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 水印宽。为比例值
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public float? Width{ get; set; }
 
         /// <summary>
         /// 水印高。为比例值
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public float? Height{ get; set; }
 
         /// <summary>
         /// 水印X偏移, 取值:0-100, 表示区域X方向的百分比。比如50，则表示位于X轴中间。
         /// </summary>
-        [JsonProperty("LocationX")]
+        [Newtonsoft.Json.JsonProperty("LocationX")]
         public float? LocationX{ get; set; }
 
         /// <summary>
         /// 水印Y偏移, 取值:0-100, 表示区域Y方向的百分比。比如50，则表示位于Y轴中间。
         /// </summary>
-        [JsonProperty("LocationY")]
+        [Newtonsoft.Json.JsonProperty("LocationY")]
         public float? LocationY{ get; set; }
 
 

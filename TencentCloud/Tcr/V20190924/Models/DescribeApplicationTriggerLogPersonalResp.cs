@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationTriggerLogPersonalResp : AbstractModel
+    public class DescribeApplicationTriggerLogPersonalResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 触发日志列表
         /// </summary>
-        [JsonProperty("LogInfo")]
+        [Newtonsoft.Json.JsonProperty("LogInfo")]
         public TriggerLogResp[] LogInfo{ get; set; }
 
 

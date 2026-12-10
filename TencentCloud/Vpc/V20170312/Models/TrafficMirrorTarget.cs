@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficMirrorTarget : AbstractModel
+    public class TrafficMirrorTarget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量镜像的接收IP
         /// </summary>
-        [JsonProperty("TargetIps")]
+        [Newtonsoft.Json.JsonProperty("TargetIps")]
         public string[] TargetIps{ get; set; }
 
         /// <summary>
         /// 流量镜像接收IP组，均衡规则，支持ENI/FIVE_TUPLE_FLOW（vpc），FIVE_TUPLE_FLOW（公网IP）
         /// </summary>
-        [JsonProperty("AlgHash")]
+        [Newtonsoft.Json.JsonProperty("AlgHash")]
         public string AlgHash{ get; set; }
 
         /// <summary>
         /// 流量镜像的接收endpoint（公网IP）
         /// </summary>
-        [JsonProperty("TargetEndPoints")]
+        [Newtonsoft.Json.JsonProperty("TargetEndPoints")]
         public string[] TargetEndPoints{ get; set; }
 
         /// <summary>
         /// 流量镜像的接收类型，分别为：IP/ENI/CLB
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
 

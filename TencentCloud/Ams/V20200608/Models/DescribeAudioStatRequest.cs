@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ams.V20200608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAudioStatRequest : AbstractModel
+    public class DescribeAudioStatRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审核类型 1: 机器审核; 2: 人工审核
         /// </summary>
-        [JsonProperty("AuditType")]
+        [Newtonsoft.Json.JsonProperty("AuditType")]
         public long? AuditType{ get; set; }
 
         /// <summary>
         /// 查询条件
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

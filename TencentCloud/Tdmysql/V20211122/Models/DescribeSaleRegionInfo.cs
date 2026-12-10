@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSaleRegionInfo : AbstractModel
+    public class DescribeSaleRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Region英文字符串</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>售卖Zone列表</p>
         /// </summary>
-        [JsonProperty("ZoneList")]
+        [Newtonsoft.Json.JsonProperty("ZoneList")]
         public DescribeSaleZonesInfo[] ZoneList{ get; set; }
 
         /// <summary>
         /// <p>Region中文字符串</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>是否售卖。1:售卖，0不售卖</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>多可用可选数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AvailableZoneNum")]
+        [Newtonsoft.Json.JsonProperty("AvailableZoneNum")]
         public long? AvailableZoneNum{ get; set; }
 
         /// <summary>
         /// <p>是否允许使用日志副本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsSupportedLogReplica")]
+        [Newtonsoft.Json.JsonProperty("IsSupportedLogReplica")]
         public bool? IsSupportedLogReplica{ get; set; }
 
         /// <summary>
         /// <p>可用区组合</p>
         /// </summary>
-        [JsonProperty("ZoneGroup")]
+        [Newtonsoft.Json.JsonProperty("ZoneGroup")]
         public DescribeSaleZonesGroup[] ZoneGroup{ get; set; }
 
         /// <summary>
         /// <p>是否支持serverless</p>
         /// </summary>
-        [JsonProperty("IsSupportServerless")]
+        [Newtonsoft.Json.JsonProperty("IsSupportServerless")]
         public bool? IsSupportServerless{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoundPlayFilePlayInfo : AbstractModel
+    public class RoundPlayFilePlayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 播单节目的 ID，由系统分配。
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// 媒体文件标识。
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 启播时间，格式按照 ISO 8601标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#52)。
         /// </summary>
-        [JsonProperty("StartPlayTime")]
+        [Newtonsoft.Json.JsonProperty("StartPlayTime")]
         public string StartPlayTime{ get; set; }
 
         /// <summary>
         /// 播放时长，单位为秒。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// 播放进度，单位为秒。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
 

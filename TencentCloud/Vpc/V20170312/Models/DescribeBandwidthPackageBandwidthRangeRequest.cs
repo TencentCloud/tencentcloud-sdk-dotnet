@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBandwidthPackageBandwidthRangeRequest : AbstractModel
+    public class DescribeBandwidthPackageBandwidthRangeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 带宽包资源ID列表，单次查询上限20。可以使用[DescribeBandwidthPackages](https://cloud.tencent.com/document/product/215/19209)接口查询BandwidthPackageId。
         /// </summary>
-        [JsonProperty("BandwidthPackageIds")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageIds")]
         public string[] BandwidthPackageIds{ get; set; }
 
 

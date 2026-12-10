@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceKeyValConfigsResponse : AbstractModel
+    public class DescribeInstanceKeyValConfigsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数列表
         /// </summary>
-        [JsonProperty("ConfigItems")]
+        [Newtonsoft.Json.JsonProperty("ConfigItems")]
         public InstanceConfigInfo[] ConfigItems{ get; set; }
 
         /// <summary>
         /// 未配置的参数列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnConfigItems")]
+        [Newtonsoft.Json.JsonProperty("UnConfigItems")]
         public InstanceConfigInfo[] UnConfigItems{ get; set; }
 
         /// <summary>
         /// 配置的多层级参数列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MapConfigItems")]
+        [Newtonsoft.Json.JsonProperty("MapConfigItems")]
         public MapConfigItem[] MapConfigItems{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

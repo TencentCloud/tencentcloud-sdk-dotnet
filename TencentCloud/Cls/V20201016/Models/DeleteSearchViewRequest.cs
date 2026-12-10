@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSearchViewRequest : AbstractModel
+    public class DeleteSearchViewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>视图ID</p>
         /// </summary>
-        [JsonProperty("ViewId")]
+        [Newtonsoft.Json.JsonProperty("ViewId")]
         public string ViewId{ get; set; }
 
 

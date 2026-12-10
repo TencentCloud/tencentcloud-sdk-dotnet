@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchCasterToEmergencyRequest : AbstractModel
+    public class SwitchCasterToEmergencyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>导播台ID。</p>
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public ulong? CasterId{ get; set; }
 
         /// <summary>
         /// <p>是否启用从头开始播放功能，仅对单点播输入源生效</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("FromBeginning")]
+        [Newtonsoft.Json.JsonProperty("FromBeginning")]
         public bool? FromBeginning{ get; set; }
 
 

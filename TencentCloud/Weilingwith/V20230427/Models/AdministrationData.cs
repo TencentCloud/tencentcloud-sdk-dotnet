@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdministrationData : AbstractModel
+    public class AdministrationData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 行政区划编码
         /// </summary>
-        [JsonProperty("AdministrationCode")]
+        [Newtonsoft.Json.JsonProperty("AdministrationCode")]
         public string AdministrationCode{ get; set; }
 
         /// <summary>
         /// 行政区划名称
         /// </summary>
-        [JsonProperty("AdministrationName")]
+        [Newtonsoft.Json.JsonProperty("AdministrationName")]
         public string AdministrationName{ get; set; }
 
 

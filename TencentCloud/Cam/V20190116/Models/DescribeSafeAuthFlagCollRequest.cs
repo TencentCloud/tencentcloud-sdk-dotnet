@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSafeAuthFlagCollRequest : AbstractModel
+    public class DescribeSafeAuthFlagCollRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子账号
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public ulong? SubUin{ get; set; }
 
 

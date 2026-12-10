@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBillUsageResponse : AbstractModel
+    public class DescribeBillUsageResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业套餐余额及使用情况</p>
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public OrgBillSummary[] Summary{ get; set; }
 
         /// <summary>
         /// <p>集团子企业套餐使用情况</p>
         /// </summary>
-        [JsonProperty("SubOrgSummary")]
+        [Newtonsoft.Json.JsonProperty("SubOrgSummary")]
         public SubOrgBillSummary[] SubOrgSummary{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

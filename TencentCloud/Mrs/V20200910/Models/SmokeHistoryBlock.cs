@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmokeHistoryBlock : AbstractModel
+    public class SmokeHistoryBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 原文
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public string Src{ get; set; }
 
         /// <summary>
         /// 时间单位
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 时间归一化
         /// </summary>
-        [JsonProperty("TimeNorm")]
+        [Newtonsoft.Json.JsonProperty("TimeNorm")]
         public string TimeNorm{ get; set; }
 
         /// <summary>
         /// 吸烟量
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public string Amount{ get; set; }
 
         /// <summary>
         /// 戒烟状态
         /// </summary>
-        [JsonProperty("QuitState")]
+        [Newtonsoft.Json.JsonProperty("QuitState")]
         public bool? QuitState{ get; set; }
 
         /// <summary>
         /// 是否吸烟
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public bool? State{ get; set; }
 
         /// <summary>
         /// 对外输出值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

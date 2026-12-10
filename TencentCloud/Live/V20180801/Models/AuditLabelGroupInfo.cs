@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLabelGroupInfo : AbstractModel
+    public class AuditLabelGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标签组中文名。</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>标签组英文名。</p>
         /// </summary>
-        [JsonProperty("GroupEname")]
+        [Newtonsoft.Json.JsonProperty("GroupEname")]
         public string GroupEname{ get; set; }
 
         /// <summary>
         /// <p>标签组描述。</p>
         /// </summary>
-        [JsonProperty("GroupMsg")]
+        [Newtonsoft.Json.JsonProperty("GroupMsg")]
         public string GroupMsg{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtraInfo : AbstractModel
+    public class ExtraInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开通VIP直通
         /// </summary>
-        [JsonProperty("ZhiTong")]
+        [Newtonsoft.Json.JsonProperty("ZhiTong")]
         public bool? ZhiTong{ get; set; }
 
         /// <summary>
         /// TgwGroup名称
         /// </summary>
-        [JsonProperty("TgwGroupName")]
+        [Newtonsoft.Json.JsonProperty("TgwGroupName")]
         public string TgwGroupName{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppWorkflowConfig : AbstractModel
+    public class AppWorkflowConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否使用PDL
         /// </summary>
-        [JsonProperty("EnablePDL")]
+        [Newtonsoft.Json.JsonProperty("EnablePDL")]
         public bool? EnablePDL{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineExtraInfo : AbstractModel
+    public class MachineExtraInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公网IP
         /// </summary>
-        [JsonProperty("WanIP")]
+        [Newtonsoft.Json.JsonProperty("WanIP")]
         public string WanIP{ get; set; }
 
         /// <summary>
         /// 内网IP
         /// </summary>
-        [JsonProperty("PrivateIP")]
+        [Newtonsoft.Json.JsonProperty("PrivateIP")]
         public string PrivateIP{ get; set; }
 
         /// <summary>
         /// 网络类型，1:vpc网络 2:基础网络 3:非腾讯云网络
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public long? NetworkType{ get; set; }
 
         /// <summary>
         /// 网络名，vpc网络情况下会返回vpc_id
         /// </summary>
-        [JsonProperty("NetworkName")]
+        [Newtonsoft.Json.JsonProperty("NetworkName")]
         public string NetworkName{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 主机名
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
 

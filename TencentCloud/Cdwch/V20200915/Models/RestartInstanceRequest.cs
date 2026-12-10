@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartInstanceRequest : AbstractModel
+    public class RestartInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 节点类型，可选值：CK / ZK / CHPROXY
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 符合节点类型的要重启的节点ip列表
         /// </summary>
-        [JsonProperty("NodeIpList")]
+        [Newtonsoft.Json.JsonProperty("NodeIpList")]
         public string[] NodeIpList{ get; set; }
 
         /// <summary>
         /// 是否滚动重启，默认为true
         /// </summary>
-        [JsonProperty("RollingRestart")]
+        [Newtonsoft.Json.JsonProperty("RollingRestart")]
         public bool? RollingRestart{ get; set; }
 
 

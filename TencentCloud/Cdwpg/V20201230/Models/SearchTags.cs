@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchTags : AbstractModel
+    public class SearchTags : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签的键
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// 标签的值
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// 1表示只输入标签的键，没有输入值；0表示输入键时且输入值
         /// </summary>
-        [JsonProperty("AllValue")]
+        [Newtonsoft.Json.JsonProperty("AllValue")]
         public long? AllValue{ get; set; }
 
 

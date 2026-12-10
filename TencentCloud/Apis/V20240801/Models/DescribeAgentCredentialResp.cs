@@ -17,98 +17,96 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentCredentialResp : AbstractModel
+    public class DescribeAgentCredentialResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>租户应用ID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>租户ID</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>凭据ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>凭据名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>关联应用数</p>
         /// </summary>
-        [JsonProperty("RelateAgentAppNum")]
+        [Newtonsoft.Json.JsonProperty("RelateAgentAppNum")]
         [System.Obsolete]
         public long? RelateAgentAppNum{ get; set; }
 
         /// <summary>
         /// <p>关联mcp数</p>
         /// </summary>
-        [JsonProperty("RelateMcpServerNum")]
+        [Newtonsoft.Json.JsonProperty("RelateMcpServerNum")]
         public long? RelateMcpServerNum{ get; set; }
 
         /// <summary>
         /// <p>关联模型数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelateModelNum")]
+        [Newtonsoft.Json.JsonProperty("RelateModelNum")]
         public long? RelateModelNum{ get; set; }
 
         /// <summary>
         /// <p>关联服务数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelateServiceNum")]
+        [Newtonsoft.Json.JsonProperty("RelateServiceNum")]
         public long? RelateServiceNum{ get; set; }
 
         /// <summary>
         /// <p>凭据内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public AgentCredentialContentDTO Content{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public string LastUpdateTime{ get; set; }
 
         /// <summary>
         /// <p>类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

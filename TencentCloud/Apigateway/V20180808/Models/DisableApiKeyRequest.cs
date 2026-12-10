@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableApiKeyRequest : AbstractModel
+    public class DisableApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待禁用的密钥 ID。
         /// </summary>
-        [JsonProperty("AccessKeyId")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyId")]
         public string AccessKeyId{ get; set; }
 
 

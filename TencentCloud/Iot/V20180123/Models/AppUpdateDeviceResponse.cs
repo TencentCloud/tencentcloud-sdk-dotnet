@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppUpdateDeviceResponse : AbstractModel
+    public class AppUpdateDeviceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备信息
         /// </summary>
-        [JsonProperty("AppDevice")]
+        [Newtonsoft.Json.JsonProperty("AppDevice")]
         public AppDevice AppDevice{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

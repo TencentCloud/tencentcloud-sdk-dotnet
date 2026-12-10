@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuestionInfo : AbstractModel
+    public class QuestionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 问题ID
         /// </summary>
-        [JsonProperty("QuestionId")]
+        [Newtonsoft.Json.JsonProperty("QuestionId")]
         public string QuestionId{ get; set; }
 
         /// <summary>
         /// 问题内容
         /// </summary>
-        [JsonProperty("QuestionContent")]
+        [Newtonsoft.Json.JsonProperty("QuestionContent")]
         public string QuestionContent{ get; set; }
 
         /// <summary>
         /// 倒计时答题设置的秒数（0 表示不计时）
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 正确答案（按照位表示是否选择，如0x1表示选择A，0x11表示选择AB）
         /// </summary>
-        [JsonProperty("CorrectAnswer")]
+        [Newtonsoft.Json.JsonProperty("CorrectAnswer")]
         public long? CorrectAnswer{ get; set; }
 
         /// <summary>
         /// 每个选项答题人数统计
         /// </summary>
-        [JsonProperty("AnswerStats")]
+        [Newtonsoft.Json.JsonProperty("AnswerStats")]
         public AnswerStat[] AnswerStats{ get; set; }
 
 

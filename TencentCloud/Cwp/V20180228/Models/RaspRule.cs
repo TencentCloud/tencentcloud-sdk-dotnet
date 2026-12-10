@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RaspRule : AbstractModel
+    public class RaspRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 自定义请求url范围正则表达式，为空则保存不成功
         /// </summary>
-        [JsonProperty("URLRegexp")]
+        [Newtonsoft.Json.JsonProperty("URLRegexp")]
         public string URLRegexp{ get; set; }
 
         /// <summary>
         /// 漏洞id
         /// </summary>
-        [JsonProperty("VulVulsID")]
+        [Newtonsoft.Json.JsonProperty("VulVulsID")]
         public ulong? VulVulsID{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulVulsName")]
+        [Newtonsoft.Json.JsonProperty("VulVulsName")]
         public string VulVulsName{ get; set; }
 
         /// <summary>
         /// cve_id
         /// </summary>
-        [JsonProperty("CveID")]
+        [Newtonsoft.Json.JsonProperty("CveID")]
         public string CveID{ get; set; }
 
         /// <summary>
         /// 漏洞防御类型，从漏洞表富化， 1:支持组件漏洞防御，组件漏洞没有正则加白。2:支持正则防御
         /// </summary>
-        [JsonProperty("SupportDefense")]
+        [Newtonsoft.Json.JsonProperty("SupportDefense")]
         public ulong? SupportDefense{ get; set; }
 
         /// <summary>
         /// 加白范围，0:全部请求加白，1:自定义请求范围加白
         /// </summary>
-        [JsonProperty("WhiteType")]
+        [Newtonsoft.Json.JsonProperty("WhiteType")]
         public ulong? WhiteType{ get; set; }
 
         /// <summary>
         /// 状态 0: 有效
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

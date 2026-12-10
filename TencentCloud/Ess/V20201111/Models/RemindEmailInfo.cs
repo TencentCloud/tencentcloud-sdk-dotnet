@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemindEmailInfo : AbstractModel
+    public class RemindEmailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>签署编号</p>
         /// </summary>
-        [JsonProperty("SignId")]
+        [Newtonsoft.Json.JsonProperty("SignId")]
         public string SignId{ get; set; }
 
         /// <summary>
         /// <p>指定邮箱地址，催办时使用此邮箱替代 DB 中存储的邮箱</p>
         /// </summary>
-        [JsonProperty("ApproverEmail")]
+        [Newtonsoft.Json.JsonProperty("ApproverEmail")]
         public string ApproverEmail{ get; set; }
 
 

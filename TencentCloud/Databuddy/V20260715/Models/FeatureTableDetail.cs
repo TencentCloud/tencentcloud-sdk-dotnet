@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FeatureTableDetail : AbstractModel
+    public class FeatureTableDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>特征表主键字段列表</p>
         /// </summary>
-        [JsonProperty("PrimaryKeys")]
+        [Newtonsoft.Json.JsonProperty("PrimaryKeys")]
         public string[] PrimaryKeys{ get; set; }
 
         /// <summary>
         /// <p>特征表时间戳字段名称</p>
         /// </summary>
-        [JsonProperty("TimestampField")]
+        [Newtonsoft.Json.JsonProperty("TimestampField")]
         public string TimestampField{ get; set; }
 
         /// <summary>
         /// <p>在线特征表对应的来源表名称（离线表）</p>
         /// </summary>
-        [JsonProperty("SourceTableName")]
+        [Newtonsoft.Json.JsonProperty("SourceTableName")]
         public string SourceTableName{ get; set; }
 
         /// <summary>
         /// <p>在线特征表关联的工作流ID</p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// <p>离线特征表对应生成的在线特征表名称</p>
         /// </summary>
-        [JsonProperty("OnlineTableName")]
+        [Newtonsoft.Json.JsonProperty("OnlineTableName")]
         public string OnlineTableName{ get; set; }
 
         /// <summary>
         /// <p>离线特征表对应生成的在线特征表类型，取值：TENCENT_POSTGRESQL | REDIS），缺省 TENCENT_POSTGRESQL</p>
         /// </summary>
-        [JsonProperty("OnlineTableType")]
+        [Newtonsoft.Json.JsonProperty("OnlineTableType")]
         public string OnlineTableType{ get; set; }
 
         /// <summary>
         /// <p>离线特征表对应生成的在线特征表ConnectionId</p>
         /// </summary>
-        [JsonProperty("ConnectionId")]
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
         public string ConnectionId{ get; set; }
 
 

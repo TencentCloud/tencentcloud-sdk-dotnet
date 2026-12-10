@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetworkInterfaceQosRequest : AbstractModel
+    public class ModifyNetworkInterfaceQosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 弹性网卡ID，支持批量修改。可通过[DescribeNetworkInterfaces](https://cloud.tencent.com/document/product/215/15817)接口获取。
         /// </summary>
-        [JsonProperty("NetworkInterfaceIds")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceIds")]
         public string[] NetworkInterfaceIds{ get; set; }
 
         /// <summary>
         /// 服务质量，可选值：PT（云金）、AU（云银）、AG(云铜）、DEFAULT（默认）。
         /// </summary>
-        [JsonProperty("QosLevel")]
+        [Newtonsoft.Json.JsonProperty("QosLevel")]
         public string QosLevel{ get; set; }
 
         /// <summary>
         /// DirectSend端口范围最大值。最大值: 65535。
         /// </summary>
-        [JsonProperty("DirectSendMaxPort")]
+        [Newtonsoft.Json.JsonProperty("DirectSendMaxPort")]
         public ulong? DirectSendMaxPort{ get; set; }
 
 

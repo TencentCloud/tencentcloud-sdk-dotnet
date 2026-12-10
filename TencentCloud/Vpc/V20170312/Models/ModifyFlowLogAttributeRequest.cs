@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFlowLogAttributeRequest : AbstractModel
+    public class ModifyFlowLogAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流日志唯一ID。可通过[CreateFlowLog](https://cloud.tencent.com/document/product/215/35015)接口创建；可通过[DescribeFlowLogs](https://cloud.tencent.com/document/product/215/35012)接口获取。
         /// </summary>
-        [JsonProperty("FlowLogId")]
+        [Newtonsoft.Json.JsonProperty("FlowLogId")]
         public string FlowLogId{ get; set; }
 
         /// <summary>
         /// 私用网络唯一ID。修改云联网流日志属性时可不填，其他流日志类型必填。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 流日志实例名称。长度为不超过60字符。
         /// </summary>
-        [JsonProperty("FlowLogName")]
+        [Newtonsoft.Json.JsonProperty("FlowLogName")]
         public string FlowLogName{ get; set; }
 
         /// <summary>
         /// 流日志实例描述。长度为不超过512个字符。
         /// </summary>
-        [JsonProperty("FlowLogDescription")]
+        [Newtonsoft.Json.JsonProperty("FlowLogDescription")]
         public string FlowLogDescription{ get; set; }
 
         /// <summary>
         /// 流日志采集周期，只支持CCN类型流日志。 取值范围（单位s）：60， 300， 600。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
 

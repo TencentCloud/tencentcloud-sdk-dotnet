@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductTaskInfo : AbstractModel
+    public class ProductTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 任务类型 0-批量创建设备类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 任务状态 0-创建中 1-待执行 2-执行中 3-执行失败 4-子任务部分失败 5-执行成功
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public ulong? State{ get; set; }
 
         /// <summary>
         /// 任务参数类型 cosfile-文件输入 random-随机生成
         /// </summary>
-        [JsonProperty("ParametersType")]
+        [Newtonsoft.Json.JsonProperty("ParametersType")]
         public string ParametersType{ get; set; }
 
         /// <summary>
         /// 任务参数
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public string Parameters{ get; set; }
 
         /// <summary>
         /// 任务执行结果类型 cosfile-文件输出 errmsg-错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultType")]
+        [Newtonsoft.Json.JsonProperty("ResultType")]
         public string ResultType{ get; set; }
 
         /// <summary>
         /// 任务执行结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 子任务总个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BatchCount")]
+        [Newtonsoft.Json.JsonProperty("BatchCount")]
         public ulong? BatchCount{ get; set; }
 
         /// <summary>
         /// 子任务已执行个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BatchOffset")]
+        [Newtonsoft.Json.JsonProperty("BatchOffset")]
         public ulong? BatchOffset{ get; set; }
 
         /// <summary>
         /// 任务创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 任务更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// 任务完成时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompleteTime")]
+        [Newtonsoft.Json.JsonProperty("CompleteTime")]
         public ulong? CompleteTime{ get; set; }
 
 

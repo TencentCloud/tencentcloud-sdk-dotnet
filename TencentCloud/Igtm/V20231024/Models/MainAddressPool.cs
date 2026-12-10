@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MainAddressPool : AbstractModel
+    public class MainAddressPool : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集合中的地址池id与权重，数组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AddressPools")]
+        [Newtonsoft.Json.JsonProperty("AddressPools")]
         public MainPoolWeight[] AddressPools{ get; set; }
 
         /// <summary>
         /// <p>地址池集合id</p>
         /// </summary>
-        [JsonProperty("MainAddressPoolId")]
+        [Newtonsoft.Json.JsonProperty("MainAddressPoolId")]
         public ulong? MainAddressPoolId{ get; set; }
 
         /// <summary>
         /// <p>切换阈值，不能大于主力集合内地址总数</p>
         /// </summary>
-        [JsonProperty("MinSurviveNum")]
+        [Newtonsoft.Json.JsonProperty("MinSurviveNum")]
         public ulong? MinSurviveNum{ get; set; }
 
         /// <summary>
         /// <p>切换策略:ALL解析所有地址；WEIGHT：负载均衡。当为ALL时，解析地址的权重值为1；当为WEIGHT时；权重为地址池权重*地址权重</p>
         /// </summary>
-        [JsonProperty("TrafficStrategy")]
+        [Newtonsoft.Json.JsonProperty("TrafficStrategy")]
         public string TrafficStrategy{ get; set; }
 
 

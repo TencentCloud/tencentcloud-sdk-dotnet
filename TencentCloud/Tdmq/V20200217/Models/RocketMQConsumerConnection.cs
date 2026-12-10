@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQConsumerConnection : AbstractModel
+    public class RocketMQConsumerConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消费者实例ID
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// 消费者实例的地址和端口
         /// </summary>
-        [JsonProperty("ClientAddr")]
+        [Newtonsoft.Json.JsonProperty("ClientAddr")]
         public string ClientAddr{ get; set; }
 
         /// <summary>
         /// 消费者应用的语言版本
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// 消息堆积量
         /// </summary>
-        [JsonProperty("Accumulative")]
+        [Newtonsoft.Json.JsonProperty("Accumulative")]
         public long? Accumulative{ get; set; }
 
         /// <summary>
         /// 消费端版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
 

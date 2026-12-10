@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FeedbackInfoReason : AbstractModel
+    public class FeedbackInfoReason : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// - 1: 提取错误(提取不精准、提取为空等)
         /// - 2: 其他错误
         /// </summary>
-        [JsonProperty("ReasonType")]
+        [Newtonsoft.Json.JsonProperty("ReasonType")]
         public long? ReasonType{ get; set; }
 
         /// <summary>
         /// 反馈提取错误详细错误原因，不能超过500个字符
         /// </summary>
-        [JsonProperty("ReasonContent")]
+        [Newtonsoft.Json.JsonProperty("ReasonContent")]
         public string ReasonContent{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolumeRef : AbstractModel
+    public class VolumeRef : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Volume 名称；服务端在当前认证 AppId 下解析为稳定 VolumeId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeName")]
+        [Newtonsoft.Json.JsonProperty("VolumeName")]
         public string VolumeName{ get; set; }
 
         /// <summary>
         /// <p>稳定 Volume ID，格式 vol-xxxxxxxx</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeId")]
+        [Newtonsoft.Json.JsonProperty("VolumeId")]
         public string VolumeId{ get; set; }
 
 

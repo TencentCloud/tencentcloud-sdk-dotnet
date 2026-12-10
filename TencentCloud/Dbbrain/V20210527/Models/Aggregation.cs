@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Aggregation : AbstractModel
+    public class Aggregation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平均执行时间（ms）。
         /// </summary>
-        [JsonProperty("AvgExecTime")]
+        [Newtonsoft.Json.JsonProperty("AvgExecTime")]
         public long? AvgExecTime{ get; set; }
 
         /// <summary>
         /// 平均扫描行数。
         /// </summary>
-        [JsonProperty("AvgDocsExamined")]
+        [Newtonsoft.Json.JsonProperty("AvgDocsExamined")]
         public long? AvgDocsExamined{ get; set; }
 
         /// <summary>
         /// 产生慢查次数（/天）。
         /// </summary>
-        [JsonProperty("SlowLogCount")]
+        [Newtonsoft.Json.JsonProperty("SlowLogCount")]
         public long? SlowLogCount{ get; set; }
 
         /// <summary>
         /// 内存排序次数。
         /// </summary>
-        [JsonProperty("SortCount")]
+        [Newtonsoft.Json.JsonProperty("SortCount")]
         public long? SortCount{ get; set; }
 
         /// <summary>
         /// 慢查模板概览。
         /// </summary>
-        [JsonProperty("SlowLogs")]
+        [Newtonsoft.Json.JsonProperty("SlowLogs")]
         public string[] SlowLogs{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StructureModifyItem : AbstractModel
+    public class StructureModifyItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 修改的字段的路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 机器结果的值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Machine")]
+        [Newtonsoft.Json.JsonProperty("Machine")]
         public string Machine{ get; set; }
 
         /// <summary>
         /// 人工结果的值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Manual")]
+        [Newtonsoft.Json.JsonProperty("Manual")]
         public string Manual{ get; set; }
 
 

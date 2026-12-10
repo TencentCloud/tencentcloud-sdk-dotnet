@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterEventLogSwitchRequest : AbstractModel
+    public class DescribeClusterEventLogSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TKE 集群 ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

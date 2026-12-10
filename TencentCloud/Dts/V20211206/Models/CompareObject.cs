@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareObject : AbstractModel
+    public class CompareObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对象模式 整实例-all,部分对象-partial
         /// </summary>
-        [JsonProperty("ObjectMode")]
+        [Newtonsoft.Json.JsonProperty("ObjectMode")]
         public string ObjectMode{ get; set; }
 
         /// <summary>
         /// 对象列表
         /// </summary>
-        [JsonProperty("ObjectItems")]
+        [Newtonsoft.Json.JsonProperty("ObjectItems")]
         public CompareObjectItem[] ObjectItems{ get; set; }
 
         /// <summary>
         /// 高级对象类型，目前只支持mongodb链路。如index(索引),shardkey(片键),schema(库表)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdvancedObjects")]
+        [Newtonsoft.Json.JsonProperty("AdvancedObjects")]
         public string[] AdvancedObjects{ get; set; }
 
 

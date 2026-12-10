@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DevicesBindInfoLoadBalancer : AbstractModel
+    public class DevicesBindInfoLoadBalancer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 开发商AppId。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 负载均衡所属的项目ID。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 黑石私有网络唯一ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 负载均衡的IP地址。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 负载均衡对应的TGW集群类别，取值为tunnel或fullnat。tunnel表示隧道集群，fullnat表示FULLNAT集群。
         /// </summary>
-        [JsonProperty("TgwSetType")]
+        [Newtonsoft.Json.JsonProperty("TgwSetType")]
         public string TgwSetType{ get; set; }
 
         /// <summary>
         /// 是否独占TGW集群。
         /// </summary>
-        [JsonProperty("Exclusive")]
+        [Newtonsoft.Json.JsonProperty("Exclusive")]
         public long? Exclusive{ get; set; }
 
         /// <summary>
         /// 具有该绑定关系的四层监听器列表。
         /// </summary>
-        [JsonProperty("L4ListenerSet")]
+        [Newtonsoft.Json.JsonProperty("L4ListenerSet")]
         public DevicesBindInfoL4Listener[] L4ListenerSet{ get; set; }
 
         /// <summary>
         /// 具有该绑定关系的七层监听器列表。
         /// </summary>
-        [JsonProperty("L7ListenerSet")]
+        [Newtonsoft.Json.JsonProperty("L7ListenerSet")]
         public DevicesBindInfoL7Listener[] L7ListenerSet{ get; set; }
 
 

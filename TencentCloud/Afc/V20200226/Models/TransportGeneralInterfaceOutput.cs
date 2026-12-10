@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Afc.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransportGeneralInterfaceOutput : AbstractModel
+    public class TransportGeneralInterfaceOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 错误码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 回包信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 公证处业务回包
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotarizationData")]
+        [Newtonsoft.Json.JsonProperty("NotarizationData")]
         public string NotarizationData{ get; set; }
 
 

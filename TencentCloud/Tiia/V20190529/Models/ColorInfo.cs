@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ColorInfo : AbstractModel
+    public class ColorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RGB颜色值（16进制），例如：291A18。
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// 当前颜色标签所占比例。
         /// </summary>
-        [JsonProperty("Percentage")]
+        [Newtonsoft.Json.JsonProperty("Percentage")]
         public float? Percentage{ get; set; }
 
         /// <summary>
         /// 颜色标签。蜜柚色，米驼色等。
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
 

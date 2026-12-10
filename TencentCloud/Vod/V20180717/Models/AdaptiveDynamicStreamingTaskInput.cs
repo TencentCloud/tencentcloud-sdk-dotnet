@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdaptiveDynamicStreamingTaskInput : AbstractModel
+    public class AdaptiveDynamicStreamingTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>转自适应码流模板 ID。</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// <p>水印列表，支持多张图片或文字水印，最大可支持 10 张。</p>
         /// </summary>
-        [JsonProperty("WatermarkSet")]
+        [Newtonsoft.Json.JsonProperty("WatermarkSet")]
         public WatermarkInput[] WatermarkSet{ get; set; }
 
         /// <summary>
         /// <p>溯源水印。</p>
         /// </summary>
-        [JsonProperty("TraceWatermark")]
+        [Newtonsoft.Json.JsonProperty("TraceWatermark")]
         public TraceWatermarkInput TraceWatermark{ get; set; }
 
         /// <summary>
         /// <p>版权水印。</p>
         /// </summary>
-        [JsonProperty("CopyRightWatermark")]
+        [Newtonsoft.Json.JsonProperty("CopyRightWatermark")]
         public CopyRightWatermarkInput CopyRightWatermark{ get; set; }
 
         /// <summary>
         /// <p>数字水印。</p>
         /// </summary>
-        [JsonProperty("BlindWatermark")]
+        [Newtonsoft.Json.JsonProperty("BlindWatermark")]
         public BlindWatermarkInput BlindWatermark{ get; set; }
 
         /// <summary>
         /// <p>外挂字幕列表，元素为字幕 ID，支持多个字幕，最大可支持16个。</p>
         /// </summary>
-        [JsonProperty("SubtitleSet")]
+        [Newtonsoft.Json.JsonProperty("SubtitleSet")]
         public string[] SubtitleSet{ get; set; }
 
         /// <summary>
         /// <p>字幕压制信息列表。最大可支持 2 个。</p>
         /// </summary>
-        [JsonProperty("SubtitleInfoSet")]
+        [Newtonsoft.Json.JsonProperty("SubtitleInfoSet")]
         public SubtitleInfoInput[] SubtitleInfoSet{ get; set; }
 
         /// <summary>
         /// <p>第三方DRM加密信息。暂不支持任务流的方式使用第三方DRM信息发起任务。</p>
         /// </summary>
-        [JsonProperty("DrmInfo")]
+        [Newtonsoft.Json.JsonProperty("DrmInfo")]
         public ThirdPartyDrmInfo DrmInfo{ get; set; }
 
 

@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjectiveMetric : AbstractModel
+    public class ObjectiveMetric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据集文件路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetFilepath")]
+        [Newtonsoft.Json.JsonProperty("DatasetFilepath")]
         public string DatasetFilepath{ get; set; }
 
         /// <summary>
         /// 指标名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 指标值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
         /// <summary>
         /// 客观评测集
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EvaluationSuite")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSuite")]
         public string EvaluationSuite{ get; set; }
 
         /// <summary>
         /// 指标单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
 

@@ -17,72 +17,57 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListFunctionsRequest : AbstractModel
+    public class ListFunctionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 以升序还是降序的方式返回结果，可选值 ASC 和 DESC
+        /// <p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
-        /// 根据哪个字段进行返回结果排序,支持以下字段：AddTime, ModTime, FunctionName
+        /// <p>根据哪个字段进行返回结果排序,支持以下字段：AddTime, ModTime, FunctionName</p>
         /// </summary>
-        [JsonProperty("Orderby")]
+        [Newtonsoft.Json.JsonProperty("Orderby")]
         public string Orderby{ get; set; }
 
         /// <summary>
-        /// 数据偏移量，默认值为 0
+        /// <p>数据偏移量，取值为非负整数，默认值为 0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// 返回数据长度，默认值为 20
+        /// <p>返回数据长度，默认值为 20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// 支持FunctionName模糊匹配
+        /// <p>支持FunctionName模糊匹配</p>
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
-        /// 命名空间
+        /// <p>命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
-        /// 函数描述，支持模糊搜索
+        /// <p>函数描述，支持模糊搜索</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// `过滤特定属性或者有特定标签的函数。`
-        /// - 传值方式 
-        ///    key-value 进行传值
-        ///     例如："Filters": [{ "Name": "Status", "Values": ["CreateFailed","Creating"]}, {"Name": "Type","Values": ["HTTP"]}]上述条件的函数是，函数状态为创建失败或者创建中，且函数类型为 HTTP 函数
-        /// - `如果通过标签进行过滤：`Filter 中  Name 字段需要以 `tag-` 起始，`-` 后跟着标签名称，`Values` 指定对应的标签值
-        ///    示例值："Filters": [{"Name":"tag-dmtest","Values":["dmtest"]}]
-        /// - `入参限制：`
-        /// `Filter`:对应的`Name`支持的字段有：
-        /// `单 Value Filter`支持的 `Name` 字段入参：['VpcId', 'SubnetId', 'ClsTopicId', 'ClsLogsetId', 'Role', 'CfsId', 'CfsMountInsId', 'Eip'] 
-        /// `多 Value Filter`支持的 `Name` 字段入参：['Status', 'Runtime', 'Type', 'PublicNetStatus', 'AsyncRunEnable', 'TraceEnable', 'Stamp']
-        /// 
-        /// 单次 API 请求的`Filters` 的上限为`10`, 即Filters 最多有 10个 {"Name":"","Values":[]} `Name -Values` 的键值对。`Filter.Values`的上限，由 `Filter` 的 `Name` 决定。
-        /// 1.[ VpcId', 'SubnetId', 'ClsTopicId', 'ClsLogsetId', 'Role', 'CfsId', 'CfsMountInsId', 'Eip' ] 过滤的 Name 为这些属性时， Values `只能传一个值`
-        ///  2.['Status', 'Runtime', 'Type', 'PublicNetStatus', 'AsyncRunEnable', 'TraceEnable', 'Stamp'] 过滤的Name 为这些属性时 ，Values `至多可以传20个值`
+        /// <p><code>过滤特定属性或者有特定标签的函数。</code></p><ul><li>传值方式<br> key-value 进行传值<br>  例如：&quot;Filters&quot;: [{ &quot;Name&quot;: &quot;Status&quot;, &quot;Values&quot;: [&quot;CreateFailed&quot;,&quot;Creating&quot;]}, {&quot;Name&quot;: &quot;Type&quot;,&quot;Values&quot;: [&quot;HTTP&quot;]}]上述条件的函数是，函数状态为创建失败或者创建中，且函数类型为 HTTP 函数</li><li><code>如果通过标签进行过滤：</code>Filter 中  Name 字段需要以 <code>tag-</code> 起始，<code>-</code> 后跟着标签名称，<code>Values</code> 指定对应的标签值<br> 示例值：&quot;Filters&quot;: [{&quot;Name&quot;:&quot;tag-dmtest&quot;,&quot;Values&quot;:[&quot;dmtest&quot;]}]</li><li><code>入参限制：</code><br><code>Filter</code>:对应的<code>Name</code>支持的字段有：<br><code>单 Value Filter</code>支持的 <code>Name</code> 字段入参：[&#39;VpcId&#39;, &#39;SubnetId&#39;, &#39;ClsTopicId&#39;, &#39;ClsLogsetId&#39;, &#39;Role&#39;, &#39;CfsId&#39;, &#39;CfsMountInsId&#39;, &#39;Eip&#39;]<br><code>多 Value Filter</code>支持的 <code>Name</code> 字段入参：[&#39;Status&#39;, &#39;Runtime&#39;, &#39;Type&#39;, &#39;PublicNetStatus&#39;, &#39;AsyncRunEnable&#39;, &#39;TraceEnable&#39;, &#39;Stamp&#39;]</li></ul><p>单次 API 请求的<code>Filters</code> 的上限为<code>10</code>, 即Filters 最多有 10个 {&quot;Name&quot;:&quot;&quot;,&quot;Values&quot;:[]} <code>Name -Values</code> 的键值对。<code>Filter.Values</code>的上限，由 <code>Filter</code> 的 <code>Name</code> 决定。<br>1.[ VpcId&#39;, &#39;SubnetId&#39;, &#39;ClsTopicId&#39;, &#39;ClsLogsetId&#39;, &#39;Role&#39;, &#39;CfsId&#39;, &#39;CfsMountInsId&#39;, &#39;Eip&#39; ] 过滤的 Name 为这些属性时， Values <code>只能传一个值</code><br> 2.[&#39;Status&#39;, &#39;Runtime&#39;, &#39;Type&#39;, &#39;PublicNetStatus&#39;, &#39;AsyncRunEnable&#39;, &#39;TraceEnable&#39;, &#39;Stamp&#39;] 过滤的Name 为这些属性时 ，Values <code>至多可以传20个值</code></p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

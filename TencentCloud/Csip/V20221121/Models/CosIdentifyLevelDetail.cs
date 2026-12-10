@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosIdentifyLevelDetail : AbstractModel
+    public class CosIdentifyLevelDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>级别id</p>
         /// </summary>
-        [JsonProperty("LevelId")]
+        [Newtonsoft.Json.JsonProperty("LevelId")]
         public ulong? LevelId{ get; set; }
 
         /// <summary>
         /// <p>级别名称</p>
         /// </summary>
-        [JsonProperty("LevelName")]
+        [Newtonsoft.Json.JsonProperty("LevelName")]
         public string LevelName{ get; set; }
 
         /// <summary>
         /// <p>级别敏感程度</p>
         /// </summary>
-        [JsonProperty("LevelScore")]
+        [Newtonsoft.Json.JsonProperty("LevelScore")]
         public ulong? LevelScore{ get; set; }
 
 

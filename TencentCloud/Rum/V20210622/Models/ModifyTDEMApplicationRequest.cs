@@ -17,42 +17,46 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTDEMApplicationRequest : AbstractModel
+    public class ModifyTDEMApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID（必填）</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>应用名称（可选）</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>应用描述（可选）</p>
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// <p>是否排除已忽略错误</p>
         /// </summary>
-        [JsonProperty("ExcludeIgnoredErrors")]
+        [Newtonsoft.Json.JsonProperty("ExcludeIgnoredErrors")]
         public bool? ExcludeIgnoredErrors{ get; set; }
 
         /// <summary>
         /// <p>APM 实例 ID 列表</p>
         /// </summary>
-        [JsonProperty("ApmInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ApmInstanceIds")]
         public string[] ApmInstanceIds{ get; set; }
+
+        /// <summary>
+        /// <p>apm实例绑定，传空数组则认为解绑</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ApmBindings")]
+        public TDEMApmBinding[] ApmBindings{ get; set; }
 
 
         /// <summary>
@@ -65,6 +69,7 @@ namespace TencentCloud.Rum.V20210622.Models
             this.SetParamSimple(map, prefix + "Desc", this.Desc);
             this.SetParamSimple(map, prefix + "ExcludeIgnoredErrors", this.ExcludeIgnoredErrors);
             this.SetParamArraySimple(map, prefix + "ApmInstanceIds.", this.ApmInstanceIds);
+            this.SetParamArrayObj(map, prefix + "ApmBindings.", this.ApmBindings);
         }
     }
 }

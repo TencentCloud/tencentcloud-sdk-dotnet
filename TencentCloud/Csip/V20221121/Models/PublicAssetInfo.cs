@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicAssetInfo : AbstractModel
+    public class PublicAssetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>租户ID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>云厂商</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>云厂商名称</p>
         /// </summary>
-        [JsonProperty("ProviderName")]
+        [Newtonsoft.Json.JsonProperty("ProviderName")]
         public string ProviderName{ get; set; }
 
         /// <summary>
         /// <p>云账号ID</p>
         /// </summary>
-        [JsonProperty("CloudAccountID")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountID")]
         public string CloudAccountID{ get; set; }
 
         /// <summary>
         /// <p>云账号名称</p>
         /// </summary>
-        [JsonProperty("CloudAccountName")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountName")]
         public string CloudAccountName{ get; set; }
 
         /// <summary>
         /// <p>资产ID</p>
         /// </summary>
-        [JsonProperty("AssetID")]
+        [Newtonsoft.Json.JsonProperty("AssetID")]
         public string AssetID{ get; set; }
 
         /// <summary>
         /// <p>资产名称</p>
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// <p>资产类型</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>资产类型名称</p>
         /// </summary>
-        [JsonProperty("AssetTypeName")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeName")]
         public string AssetTypeName{ get; set; }
 
         /// <summary>
         /// <p>资产标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public AssetTag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>公网地址</p>
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// <p>公网地址类型</p>
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
         /// <summary>
         /// <p>解析地址</p>
         /// </summary>
-        [JsonProperty("ResolvedAddress")]
+        [Newtonsoft.Json.JsonProperty("ResolvedAddress")]
         public string[] ResolvedAddress{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>防护状态</p>
         /// </summary>
-        [JsonProperty("ProtectStatus")]
+        [Newtonsoft.Json.JsonProperty("ProtectStatus")]
         public ulong? ProtectStatus{ get; set; }
 
         /// <summary>
         /// <p>风险数量</p>
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public ulong? RiskCount{ get; set; }
 
         /// <summary>
         /// <p>告警数量</p>
         /// </summary>
-        [JsonProperty("AlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmCount")]
         public ulong? AlarmCount{ get; set; }
 
         /// <summary>
         /// <p>实例创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>首次同步时间</p>
         /// </summary>
-        [JsonProperty("FirstSyncTime")]
+        [Newtonsoft.Json.JsonProperty("FirstSyncTime")]
         public string FirstSyncTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>严重风险总数</p>
         /// </summary>
-        [JsonProperty("CriticalRiskCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalRiskCount")]
         public ulong? CriticalRiskCount{ get; set; }
 
         /// <summary>
         /// <p>高风险总数</p>
         /// </summary>
-        [JsonProperty("HighRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HighRiskCount")]
         public ulong? HighRiskCount{ get; set; }
 
         /// <summary>
         /// <p>中风险总数</p>
         /// </summary>
-        [JsonProperty("MediumRiskCount")]
+        [Newtonsoft.Json.JsonProperty("MediumRiskCount")]
         public ulong? MediumRiskCount{ get; set; }
 
         /// <summary>
         /// <p>低风险总数</p>
         /// </summary>
-        [JsonProperty("LowRiskCount")]
+        [Newtonsoft.Json.JsonProperty("LowRiskCount")]
         public ulong? LowRiskCount{ get; set; }
 
         /// <summary>
         /// <p>资产唯一ID</p>
         /// </summary>
-        [JsonProperty("AssetRID")]
+        [Newtonsoft.Json.JsonProperty("AssetRID")]
         public string AssetRID{ get; set; }
 
         /// <summary>
         /// <p>云安全中心标签</p>
         /// </summary>
-        [JsonProperty("CustomTags")]
+        [Newtonsoft.Json.JsonProperty("CustomTags")]
         public CustomTag[] CustomTags{ get; set; }
 
         /// <summary>
         /// <p>资产类型图标</p>
         /// </summary>
-        [JsonProperty("AssetTypeIconURL")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeIconURL")]
         public string AssetTypeIconURL{ get; set; }
 
 

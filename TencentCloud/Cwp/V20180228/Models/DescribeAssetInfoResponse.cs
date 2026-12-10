@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetInfoResponse : AbstractModel
+    public class DescribeAssetInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机数
         /// </summary>
-        [JsonProperty("MachineCount")]
+        [Newtonsoft.Json.JsonProperty("MachineCount")]
         public ulong? MachineCount{ get; set; }
 
         /// <summary>
         /// 账号数
         /// </summary>
-        [JsonProperty("AccountCount")]
+        [Newtonsoft.Json.JsonProperty("AccountCount")]
         public ulong? AccountCount{ get; set; }
 
         /// <summary>
         /// 端口数
         /// </summary>
-        [JsonProperty("PortCount")]
+        [Newtonsoft.Json.JsonProperty("PortCount")]
         public ulong? PortCount{ get; set; }
 
         /// <summary>
         /// 进程数
         /// </summary>
-        [JsonProperty("ProcessCount")]
+        [Newtonsoft.Json.JsonProperty("ProcessCount")]
         public ulong? ProcessCount{ get; set; }
 
         /// <summary>
         /// 软件数
         /// </summary>
-        [JsonProperty("SoftwareCount")]
+        [Newtonsoft.Json.JsonProperty("SoftwareCount")]
         public ulong? SoftwareCount{ get; set; }
 
         /// <summary>
         /// 数据库数
         /// </summary>
-        [JsonProperty("DatabaseCount")]
+        [Newtonsoft.Json.JsonProperty("DatabaseCount")]
         public ulong? DatabaseCount{ get; set; }
 
         /// <summary>
         /// Web应用数
         /// </summary>
-        [JsonProperty("WebAppCount")]
+        [Newtonsoft.Json.JsonProperty("WebAppCount")]
         public ulong? WebAppCount{ get; set; }
 
         /// <summary>
         /// Web框架数
         /// </summary>
-        [JsonProperty("WebFrameCount")]
+        [Newtonsoft.Json.JsonProperty("WebFrameCount")]
         public ulong? WebFrameCount{ get; set; }
 
         /// <summary>
         /// Web服务数
         /// </summary>
-        [JsonProperty("WebServiceCount")]
+        [Newtonsoft.Json.JsonProperty("WebServiceCount")]
         public ulong? WebServiceCount{ get; set; }
 
         /// <summary>
         /// Web站点数
         /// </summary>
-        [JsonProperty("WebLocationCount")]
+        [Newtonsoft.Json.JsonProperty("WebLocationCount")]
         public ulong? WebLocationCount{ get; set; }
 
         /// <summary>
         /// 账号今日新增
         /// </summary>
-        [JsonProperty("AccountNewCount")]
+        [Newtonsoft.Json.JsonProperty("AccountNewCount")]
         public long? AccountNewCount{ get; set; }
 
         /// <summary>
         /// 端口今日新增
         /// </summary>
-        [JsonProperty("PortNewCount")]
+        [Newtonsoft.Json.JsonProperty("PortNewCount")]
         public long? PortNewCount{ get; set; }
 
         /// <summary>
         /// 进程今日新增
         /// </summary>
-        [JsonProperty("ProcessNewCount")]
+        [Newtonsoft.Json.JsonProperty("ProcessNewCount")]
         public long? ProcessNewCount{ get; set; }
 
         /// <summary>
         /// 软件今日新增
         /// </summary>
-        [JsonProperty("SoftwareNewCount")]
+        [Newtonsoft.Json.JsonProperty("SoftwareNewCount")]
         public long? SoftwareNewCount{ get; set; }
 
         /// <summary>
         /// 数据库今日新增
         /// </summary>
-        [JsonProperty("DatabaseNewCount")]
+        [Newtonsoft.Json.JsonProperty("DatabaseNewCount")]
         public long? DatabaseNewCount{ get; set; }
 
         /// <summary>
         /// Web应用今日新增
         /// </summary>
-        [JsonProperty("WebAppNewCount")]
+        [Newtonsoft.Json.JsonProperty("WebAppNewCount")]
         public long? WebAppNewCount{ get; set; }
 
         /// <summary>
         /// Web框架今日新增
         /// </summary>
-        [JsonProperty("WebFrameNewCount")]
+        [Newtonsoft.Json.JsonProperty("WebFrameNewCount")]
         public long? WebFrameNewCount{ get; set; }
 
         /// <summary>
         /// Web服务今日新增
         /// </summary>
-        [JsonProperty("WebServiceNewCount")]
+        [Newtonsoft.Json.JsonProperty("WebServiceNewCount")]
         public long? WebServiceNewCount{ get; set; }
 
         /// <summary>
         /// Web站点今日新增
         /// </summary>
-        [JsonProperty("WebLocationNewCount")]
+        [Newtonsoft.Json.JsonProperty("WebLocationNewCount")]
         public long? WebLocationNewCount{ get; set; }
 
         /// <summary>
         /// 主机今日新增
         /// </summary>
-        [JsonProperty("MachineNewCount")]
+        [Newtonsoft.Json.JsonProperty("MachineNewCount")]
         public long? MachineNewCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

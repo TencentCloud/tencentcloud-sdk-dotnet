@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompliancePeriodTaskRule : AbstractModel
+    public class CompliancePeriodTaskRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行的频率（几天一次），取值为：1,3,7。
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public ulong? Frequency{ get; set; }
 
         /// <summary>
         /// 在这天的什么时间执行，格式为：HH:mm:SS。
         /// </summary>
-        [JsonProperty("ExecutionTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionTime")]
         public string ExecutionTime{ get; set; }
 
         /// <summary>
         /// 是否开启
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
 

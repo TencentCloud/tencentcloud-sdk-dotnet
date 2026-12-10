@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Yunsou.V20191115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataManipulationResultItem : AbstractModel
+    public class DataManipulationResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结果
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 文档ID
         /// </summary>
-        [JsonProperty("DocId")]
+        [Newtonsoft.Json.JsonProperty("DocId")]
         public string DocId{ get; set; }
 
         /// <summary>
         /// 错误码
         /// </summary>
-        [JsonProperty("Errno")]
+        [Newtonsoft.Json.JsonProperty("Errno")]
         public long? Errno{ get; set; }
 
 

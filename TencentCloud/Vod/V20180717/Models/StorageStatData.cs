@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageStatData : AbstractModel
+    public class StorageStatData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,37 +27,37 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Chinese Mainland：中国境内（不包含港澳台）。</li>
         /// <li>Outside Chinese Mainland：中国境外。</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 当前总存储量，单位是字节。
         /// </summary>
-        [JsonProperty("TotalStorage")]
+        [Newtonsoft.Json.JsonProperty("TotalStorage")]
         public ulong? TotalStorage{ get; set; }
 
         /// <summary>
         /// 当前低频存储量，单位是字节。
         /// </summary>
-        [JsonProperty("InfrequentStorage")]
+        [Newtonsoft.Json.JsonProperty("InfrequentStorage")]
         public ulong? InfrequentStorage{ get; set; }
 
         /// <summary>
         /// 当前标准存储量，单位是字节。
         /// </summary>
-        [JsonProperty("StandardStorage")]
+        [Newtonsoft.Json.JsonProperty("StandardStorage")]
         public ulong? StandardStorage{ get; set; }
 
         /// <summary>
         /// 当前归档存储量，单位是字节。
         /// </summary>
-        [JsonProperty("ArchiveStorage")]
+        [Newtonsoft.Json.JsonProperty("ArchiveStorage")]
         public ulong? ArchiveStorage{ get; set; }
 
         /// <summary>
         /// 当前深度归档存储量，单位是字节。
         /// </summary>
-        [JsonProperty("DeepArchiveStorage")]
+        [Newtonsoft.Json.JsonProperty("DeepArchiveStorage")]
         public ulong? DeepArchiveStorage{ get; set; }
 
 

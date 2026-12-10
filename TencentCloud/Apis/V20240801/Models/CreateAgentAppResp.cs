@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAgentAppResp : AbstractModel
+    public class CreateAgentAppResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// app id 
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 如果authType为apiKey时，返回该字段
         /// </summary>
-        [JsonProperty("ApiKey")]
+        [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
 
         /// <summary>
         /// 如果authType为secretKey时，返回该字段
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// 如果authType为secretKey时，返回该字段
         /// </summary>
-        [JsonProperty("SecretID")]
+        [Newtonsoft.Json.JsonProperty("SecretID")]
         public string SecretID{ get; set; }
 
 

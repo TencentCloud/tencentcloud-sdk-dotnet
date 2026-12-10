@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocToVideoInput : AbstractModel
+    public class DocToVideoInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用于生成视频的文档链接。</p><p>支持的文档类型：pdf、pptx、docx、png、jpg<br>文档数量限制：3个<br>文档大小限制：10MB<br>文档页数限制：100页</p>
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string[] FileUrl{ get; set; }
 
         /// <summary>
         /// <p>用于生成视频的prompt信息。</p><p>prompt长度限制：2000字符。</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// <p>文档生成视频模型版本号</p><p>枚举值：</p><ul><li>1.0： 1.0</li><li>1.0-lite： 1.0-lite</li></ul><p>默认值：1.0</p>
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// <p>文档生成视频模型名称</p><p>枚举值：</p><ul><li>WAND： WAND</li></ul><p>默认值：WAND</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>生成视频的宽高比。</p><p>枚举值：</p><ul><li>16:9： 16:9</li><li>9:16： 9:16</li><li>1:1： 1:1</li></ul><p>默认值：16:9</p>
         /// </summary>
-        [JsonProperty("Ratio")]
+        [Newtonsoft.Json.JsonProperty("Ratio")]
         public string Ratio{ get; set; }
 
         /// <summary>
         /// <p>生成视频的语言。</p><p>枚举值：</p><ul><li>zh： 中文</li><li>en： 英文</li><li>ja： 日语</li><li>ko： 韩语</li><li>ru： 俄语</li><li>fr： 法语</li><li>es： 西班牙语</li><li>de： 德语</li></ul><p>默认值：zh</p>
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// <p>生成视频的时长参考。</p><p>非准确的视频时长，仅供大模型参考生成。</p><p>取值范围：[15, 1200]</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("ReferenceDuration")]
+        [Newtonsoft.Json.JsonProperty("ReferenceDuration")]
         public long? ReferenceDuration{ get; set; }
 
         /// <summary>
         /// <p>是否开启AI配音功能。</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("EnableTTS")]
+        [Newtonsoft.Json.JsonProperty("EnableTTS")]
         public bool? EnableTTS{ get; set; }
 
         /// <summary>
         /// <p>音色ID。仅开启AI配音功能时有效。</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>是否开启 PPTX 保真复刻模式。</p><p>开启状态下，会尽可能复刻输入 PPTX 文档的内容，无法完美复刻。<br>暂时无法复刻动画效果，</p><p>开启状态下，需保证输入文档中至少有一个 PPTX 文档。<br>如果有多个 PPTX 文档，则只会对首个文档进行保真复刻。</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("PPTXFidelity")]
+        [Newtonsoft.Json.JsonProperty("PPTXFidelity")]
         public bool? PPTXFidelity{ get; set; }
 
         /// <summary>
         /// <p>生成视频的模式。</p><p>枚举值：</p><ul><li>stage： 确认后生成模式</li><li>auto： 端到端直接生成模式</li></ul>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>用于生成视频的背景图片信息。</p><p>仅在 PreserveLayout 为 false 时起作用。</p>
         /// </summary>
-        [JsonProperty("Background")]
+        [Newtonsoft.Json.JsonProperty("Background")]
         public DocToVideoBackgroundInfo Background{ get; set; }
 
         /// <summary>
         /// <p>用于生成视频的水印图片信息。</p><p>仅在 PreserveLayout 为 false 时起作用。</p>
         /// </summary>
-        [JsonProperty("Watermark")]
+        [Newtonsoft.Json.JsonProperty("Watermark")]
         public DocToVideoWatermarkInfo Watermark{ get; set; }
 
         /// <summary>
         /// <p>是否开启字幕生成。</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("EnableCaption")]
+        [Newtonsoft.Json.JsonProperty("EnableCaption")]
         public bool? EnableCaption{ get; set; }
 
 

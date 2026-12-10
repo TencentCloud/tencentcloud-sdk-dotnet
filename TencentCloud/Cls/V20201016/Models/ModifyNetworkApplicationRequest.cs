@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetworkApplicationRequest : AbstractModel
+    public class ModifyNetworkApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网络应用id</p>
         /// </summary>
-        [JsonProperty("NetworkAppId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAppId")]
         public string NetworkAppId{ get; set; }
 
         /// <summary>
         /// <p>网络应用名称：长度不超过64字符，名称不能重复。</p><ul><li>只能包含以下字符：<ul><li>英文字母（大小写）</li><li>数字</li><li>下划线</li><li>连字符（减号）</li><li>汉字</li></ul></li><li>至少包含一个字符</li><li>不能包含空格</li><li>不能包含其他特殊字符（如 @、#、$、% 等）</li></ul>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteApplicationRequest : AbstractModel
+    public class DeleteApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID，可通过调用[DescribeApplications](https://cloud.tencent.com/document/api/649/36090)查询已创建的应用列表或登录控制台进行查看；也可以调用[CreateApplication](https://cloud.tencent.com/document/api/649/36094)创建新的应用。
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 是否删除镜像仓库
         /// </summary>
-        [JsonProperty("SyncDeleteImageRepository")]
+        [Newtonsoft.Json.JsonProperty("SyncDeleteImageRepository")]
         public bool? SyncDeleteImageRepository{ get; set; }
 
 

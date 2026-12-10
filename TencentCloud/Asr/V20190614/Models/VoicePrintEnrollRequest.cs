@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoicePrintEnrollRequest : AbstractModel
+    public class VoicePrintEnrollRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>音频格式 0: pcm, 1: wav</p>
         /// </summary>
-        [JsonProperty("VoiceFormat")]
+        [Newtonsoft.Json.JsonProperty("VoiceFormat")]
         public long? VoiceFormat{ get; set; }
 
         /// <summary>
         /// <p>音频采样率，目前支持16000，单位：Hz，必填</p>
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
         /// <p>音频数据, base64 编码, 音频时长不能超过30s，数据大小不超过2M</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// <p>说话人昵称  不超过32字节</p>
         /// </summary>
-        [JsonProperty("SpeakerNick")]
+        [Newtonsoft.Json.JsonProperty("SpeakerNick")]
         public string SpeakerNick{ get; set; }
 
         /// <summary>
         /// <p>分组id, 仅支持大小写字母和下划线的组合，不超过128个字符</p><p><strong>注意：</strong></p><ul><li><p>一个group最多可容纳20个说话人ID</p></li><li><p>group主要用在声纹1：N比对场景</p></li></ul>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>声纹cos url 注意:仅支持腾讯云cos url 地址</p>
         /// </summary>
-        [JsonProperty("AudioUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioUrl")]
         public string AudioUrl{ get; set; }
 
         /// <summary>
         /// <p>是否对注册/更新的音频做质量检测。开启后使用质检专用引擎提取特征，对音频进行多说话人、信噪比、截幅等检查，不合格返回对应错误码；关闭时不做这些检查，沿用常规注册流。默认false</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("QualityCheck")]
+        [Newtonsoft.Json.JsonProperty("QualityCheck")]
         public bool? QualityCheck{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoadBalancerDetailRequest : AbstractModel
+    public class DescribeLoadBalancerDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
+        /// <p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
 

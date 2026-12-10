@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLLMIPRestrictionResult : AbstractModel
+    public class AIGWLLMIPRestrictionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>限制类型</p><p>枚举值：</p><ul><li>whiteList： 白名单</li><li>blackList： 黑名单</li></ul>
         /// </summary>
-        [JsonProperty("RestrictionType")]
+        [Newtonsoft.Json.JsonProperty("RestrictionType")]
         public string RestrictionType{ get; set; }
 
         /// <summary>
         /// <p>IP 或 CIDR 列表，每项须为合法 IP/CIDR（支持 IPv4/IPv6）</p>
         /// </summary>
-        [JsonProperty("AddressList")]
+        [Newtonsoft.Json.JsonProperty("AddressList")]
         public string[] AddressList{ get; set; }
 
 

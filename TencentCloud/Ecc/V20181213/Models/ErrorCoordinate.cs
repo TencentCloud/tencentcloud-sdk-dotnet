@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecc.V20181213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrorCoordinate : AbstractModel
+    public class ErrorCoordinate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 维度单词坐标
         /// </summary>
-        [JsonProperty("Coordinate")]
+        [Newtonsoft.Json.JsonProperty("Coordinate")]
         public long?[] Coordinate{ get; set; }
 
 

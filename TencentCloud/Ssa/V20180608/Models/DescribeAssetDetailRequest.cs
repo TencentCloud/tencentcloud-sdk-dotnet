@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetDetailRequest : AbstractModel
+    public class DescribeAssetDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询过滤参数
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
 

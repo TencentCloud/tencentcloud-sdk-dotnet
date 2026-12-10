@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerAppItem : AbstractModel
+    public class ContainerAppItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用综合类型如web或app或db
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MainType")]
+        [Newtonsoft.Json.JsonProperty("MainType")]
         public string MainType{ get; set; }
 
         /// <summary>
         /// 具体应用类型如nginx或redis
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 应用版本号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 运行用户名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunAs")]
+        [Newtonsoft.Json.JsonProperty("RunAs")]
         public string RunAs{ get; set; }
 
         /// <summary>
         /// 可执行文件路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExePath")]
+        [Newtonsoft.Json.JsonProperty("ExePath")]
         public string ExePath{ get; set; }
 
         /// <summary>
         /// 配置文件路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigPath")]
+        [Newtonsoft.Json.JsonProperty("ConfigPath")]
         public string ConfigPath{ get; set; }
 
         /// <summary>
         /// 关联进程数量
         /// </summary>
-        [JsonProperty("ProcessCnt")]
+        [Newtonsoft.Json.JsonProperty("ProcessCnt")]
         public long? ProcessCnt{ get; set; }
 
 

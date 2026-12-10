@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tms.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FinancialLLMViolationDetail : AbstractModel
+    public class FinancialLLMViolationDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 违规点
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 处置建议
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 违规原因列表
         /// </summary>
-        [JsonProperty("Reasons")]
+        [Newtonsoft.Json.JsonProperty("Reasons")]
         public FinancialLLMViolationReason[] Reasons{ get; set; }
 
 

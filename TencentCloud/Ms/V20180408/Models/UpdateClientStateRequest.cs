@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateClientStateRequest : AbstractModel
+    public class UpdateClientStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client Id
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// Ip addr
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 内部分组
         /// </summary>
-        [JsonProperty("Internal")]
+        [Newtonsoft.Json.JsonProperty("Internal")]
         public long? Internal{ get; set; }
 
         /// <summary>
         /// Client  Version
         /// </summary>
-        [JsonProperty("ServerVersion")]
+        [Newtonsoft.Json.JsonProperty("ServerVersion")]
         public string ServerVersion{ get; set; }
 
         /// <summary>
         /// 主机
         /// </summary>
-        [JsonProperty("Hostname")]
+        [Newtonsoft.Json.JsonProperty("Hostname")]
         public string Hostname{ get; set; }
 
         /// <summary>
         /// 系统
         /// </summary>
-        [JsonProperty("Os")]
+        [Newtonsoft.Json.JsonProperty("Os")]
         public string Os{ get; set; }
 
 

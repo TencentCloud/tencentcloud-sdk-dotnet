@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomLineInfo : AbstractModel
+    public class CustomLineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public ulong? DomainId{ get; set; }
 
         /// <summary>
         /// 自定义线路名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 自定义线路IP段
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 已使用IP段个数
         /// </summary>
-        [JsonProperty("UseCount")]
+        [Newtonsoft.Json.JsonProperty("UseCount")]
         public ulong? UseCount{ get; set; }
 
         /// <summary>
         /// 允许使用IP段最大个数
         /// </summary>
-        [JsonProperty("MaxCount")]
+        [Newtonsoft.Json.JsonProperty("MaxCount")]
         public ulong? MaxCount{ get; set; }
 
 

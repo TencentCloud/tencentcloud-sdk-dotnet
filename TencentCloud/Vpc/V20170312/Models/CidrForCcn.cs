@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CidrForCcn : AbstractModel
+    public class CidrForCcn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// local cidr值。
         /// </summary>
-        [JsonProperty("Cidr")]
+        [Newtonsoft.Json.JsonProperty("Cidr")]
         public string Cidr{ get; set; }
 
         /// <summary>
         /// 是否发布到了云联网。
         /// </summary>
-        [JsonProperty("PublishedToVbc")]
+        [Newtonsoft.Json.JsonProperty("PublishedToVbc")]
         public bool? PublishedToVbc{ get; set; }
 
 

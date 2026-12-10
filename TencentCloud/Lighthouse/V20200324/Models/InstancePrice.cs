@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstancePrice : AbstractModel
+    public class InstancePrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>套餐单价原价。</p><p>单位：元</p>
         /// </summary>
-        [JsonProperty("OriginalBundlePrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalBundlePrice")]
         public float? OriginalBundlePrice{ get; set; }
 
         /// <summary>
         /// <p>原价。</p><p>单位：元</p>
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// <p>折扣。</p>
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public float? Discount{ get; set; }
 
         /// <summary>
         /// <p>折后价。</p><p>单位：元</p>
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
         /// <summary>
         /// <p>价格货币单位。取值范围CNY:人民币。USD:美元。</p>
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// <p>计费项目明细。</p>
         /// </summary>
-        [JsonProperty("DetailPrices")]
+        [Newtonsoft.Json.JsonProperty("DetailPrices")]
         public DetailPrice[] DetailPrices{ get; set; }
 
 

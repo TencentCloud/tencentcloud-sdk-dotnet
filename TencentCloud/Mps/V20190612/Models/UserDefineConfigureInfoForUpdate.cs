@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserDefineConfigureInfoForUpdate : AbstractModel
+    public class UserDefineConfigureInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户自定义人物审核控制参数。
         /// </summary>
-        [JsonProperty("FaceReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("FaceReviewInfo")]
         public UserDefineFaceReviewTemplateInfoForUpdate FaceReviewInfo{ get; set; }
 
         /// <summary>
         /// 用户自定义语音审核控制参数。
         /// </summary>
-        [JsonProperty("AsrReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("AsrReviewInfo")]
         public UserDefineAsrTextReviewTemplateInfoForUpdate AsrReviewInfo{ get; set; }
 
         /// <summary>
         /// 用户自定义文本审核控制参数。
         /// </summary>
-        [JsonProperty("OcrReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("OcrReviewInfo")]
         public UserDefineOcrTextReviewTemplateInfoForUpdate OcrReviewInfo{ get; set; }
 
 

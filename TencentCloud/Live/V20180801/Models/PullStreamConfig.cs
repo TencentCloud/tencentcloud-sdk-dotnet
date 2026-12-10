@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PullStreamConfig : AbstractModel
+    public class PullStreamConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 拉流配置 ID。
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// 源 URL。
         /// </summary>
-        [JsonProperty("FromUrl")]
+        [Newtonsoft.Json.JsonProperty("FromUrl")]
         public string FromUrl{ get; set; }
 
         /// <summary>
         /// 目的 URL。
         /// </summary>
-        [JsonProperty("ToUrl")]
+        [Newtonsoft.Json.JsonProperty("ToUrl")]
         public string ToUrl{ get; set; }
 
         /// <summary>
         /// 区域名。
         /// </summary>
-        [JsonProperty("AreaName")]
+        [Newtonsoft.Json.JsonProperty("AreaName")]
         public string AreaName{ get; set; }
 
         /// <summary>
         /// 运营商名。
         /// </summary>
-        [JsonProperty("IspName")]
+        [Newtonsoft.Json.JsonProperty("IspName")]
         public string IspName{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// UTC格式时间，例如: 2019-01-08T10:00:00Z。
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// UTC格式时间，例如：2019-01-08T10:00:00Z。
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 3: 拉起失败。
         /// 4: 暂停。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

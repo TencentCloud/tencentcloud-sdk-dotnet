@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmListRes : AbstractModel
+    public class DescribeAlarmListRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 第几页
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页条数
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 总页数
         /// </summary>
-        [JsonProperty("TotalPage")]
+        [Newtonsoft.Json.JsonProperty("TotalPage")]
         public long? TotalPage{ get; set; }
 
         /// <summary>
         /// 总条数
         /// </summary>
-        [JsonProperty("TotalRow")]
+        [Newtonsoft.Json.JsonProperty("TotalRow")]
         public long? TotalRow{ get; set; }
 
         /// <summary>
         /// 告警列表集合
         /// </summary>
-        [JsonProperty("AlarmInfoSet")]
+        [Newtonsoft.Json.JsonProperty("AlarmInfoSet")]
         public AlarmInfo[] AlarmInfoSet{ get; set; }
 
 

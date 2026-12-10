@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareQualityResultItem : AbstractModel
+    public class CompareQualityResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对比结果， 1为真 2为假
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FixResult")]
+        [Newtonsoft.Json.JsonProperty("FixResult")]
         public ulong? FixResult{ get; set; }
 
         /// <summary>
         /// 质量sql执行结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultValue")]
+        [Newtonsoft.Json.JsonProperty("ResultValue")]
         public string ResultValue{ get; set; }
 
         /// <summary>
         /// 阈值列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public QualityThresholdValue[] Values{ get; set; }
 
         /// <summary>
         /// 比较操作类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 比较类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompareType")]
+        [Newtonsoft.Json.JsonProperty("CompareType")]
         public ulong? CompareType{ get; set; }
 
         /// <summary>
         /// 值比较类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValueComputeType")]
+        [Newtonsoft.Json.JsonProperty("ValueComputeType")]
         public ulong? ValueComputeType{ get; set; }
 
 

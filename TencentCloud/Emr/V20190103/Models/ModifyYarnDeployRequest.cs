@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyYarnDeployRequest : AbstractModel
+    public class ModifyYarnDeployRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 切换后的调度器，可选值为fair、capacity
         /// </summary>
-        [JsonProperty("NewScheduler")]
+        [Newtonsoft.Json.JsonProperty("NewScheduler")]
         public string NewScheduler{ get; set; }
 
         /// <summary>
         /// 现在使用的调度器，可选值为fair、capacity
         /// </summary>
-        [JsonProperty("OldScheduler")]
+        [Newtonsoft.Json.JsonProperty("OldScheduler")]
         public string OldScheduler{ get; set; }
 
 

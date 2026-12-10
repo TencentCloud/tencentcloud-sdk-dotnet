@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVirusManualScanEstimateTimeoutResponse : AbstractModel
+    public class DescribeVirusManualScanEstimateTimeoutResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预估超时时间(h)
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public float? Timeout{ get; set; }
 
         /// <summary>
         /// 单台主机并行扫描容器数
         /// </summary>
-        [JsonProperty("ContainerScanConcurrencyCount")]
+        [Newtonsoft.Json.JsonProperty("ContainerScanConcurrencyCount")]
         public ulong? ContainerScanConcurrencyCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRiskDnsEventStatusRequest : AbstractModel
+    public class ModifyRiskDnsEventStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 恶意请求事件ID数组。加白时必需，否则Filters和EventIDSet二者选其一。
         /// </summary>
-        [JsonProperty("EventIDSet")]
+        [Newtonsoft.Json.JsonProperty("EventIDSet")]
         public ulong?[] EventIDSet{ get; set; }
 
         /// <summary>
@@ -40,31 +38,31 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// EVENT_ISOLATE_CONTAINER：隔离容器
         /// EVENT_RESOTRE_CONTAINER：恢复容器
         /// </summary>
-        [JsonProperty("EventStatus")]
+        [Newtonsoft.Json.JsonProperty("EventStatus")]
         public string EventStatus{ get; set; }
 
         /// <summary>
         /// 白名单域名/IP
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 相同的请求域名/IP事件加白处理
         /// </summary>
-        [JsonProperty("AllSameEventAddWhite")]
+        [Newtonsoft.Json.JsonProperty("AllSameEventAddWhite")]
         public bool? AllSameEventAddWhite{ get; set; }
 
         /// <summary>
         /// 加白的事件类型，恶意域名请求：DOMAIN，恶意IP请求：IP
         /// </summary>
-        [JsonProperty("AddWhiteEventType")]
+        [Newtonsoft.Json.JsonProperty("AddWhiteEventType")]
         public string AddWhiteEventType{ get; set; }
 
 

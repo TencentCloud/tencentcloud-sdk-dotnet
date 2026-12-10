@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMultiPathGatewayRequest : AbstractModel
+    public class ModifyMultiPathGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 网关 ID。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 网关名称，16 个字符以内，可用字符（a-z,A-Z,0-9,-,_）。
         /// </summary>
-        [JsonProperty("GatewayName")]
+        [Newtonsoft.Json.JsonProperty("GatewayName")]
         public string GatewayName{ get; set; }
 
         /// <summary>
         /// 网关地址，GatewayType 取值为 private（自有网关）可填入进行修改，使用该地址时，请确保该地址已录入腾讯云多通道安全加速网关系统。如未录入，需要在本接口调用前通过工单或者联系架构师把网关 IP 地址提前录入腾讯云多通道安全加速网关系统。
         /// </summary>
-        [JsonProperty("GatewayIP")]
+        [Newtonsoft.Json.JsonProperty("GatewayIP")]
         public string GatewayIP{ get; set; }
 
         /// <summary>
         /// 网关端口，范围 1～65535（除去 8888 ），只支持修改 GatewayType 取值为 private 的自有网关。
         /// </summary>
-        [JsonProperty("GatewayPort")]
+        [Newtonsoft.Json.JsonProperty("GatewayPort")]
         public long? GatewayPort{ get; set; }
 
 

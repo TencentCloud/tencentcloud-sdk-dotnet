@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCCUrlAllowResponse : AbstractModel
+    public class DescribeCCUrlAllowResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该字段被RecordList字段替代了，请不要使用
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public KeyValue[] Data{ get; set; }
 
         /// <summary>
         /// 记录总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// "Key":"type"时，"Value":值表示黑白名单类型(white为白名单，block为黑名单);
         /// "Key":"protocol"时，"Value":值表示CC的防护类型(HTTP防护或HTTPS域名防护);
         /// </summary>
-        [JsonProperty("RecordList")]
+        [Newtonsoft.Json.JsonProperty("RecordList")]
         public KeyValueRecord[] RecordList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

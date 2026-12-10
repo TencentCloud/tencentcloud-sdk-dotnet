@@ -17,11 +17,9 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostNameSettings : AbstractModel
+    public class HostNameSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li> 其他类型（Linux 等）实例：字符长度为[2, 42]，允许支持多个点号，点之间为一段，每段允许字母（不限制大小写）、数字和短横线（-）组成。不允许为纯数字。</li> 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li> UNIQUE，入参所填的 HostName 相当于主机名前缀，AS 和 CVM 会对其进行拓展，伸缩组中实例的 HostName 可以保证唯一。</li> 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostNameStyle")]
+        [Newtonsoft.Json.JsonProperty("HostNameStyle")]
         public string HostNameStyle{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>其他类型（Linux 等）实例：字符长度为[1, 39]，且与 HostName 的长度和不能超过 41，允许支持多个点号，点之间为一段，每段允许字母（不限制大小写）、数字和短横线（-）组成。</li> 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostNameSuffix")]
+        [Newtonsoft.Json.JsonProperty("HostNameSuffix")]
         public string HostNameSuffix{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.As.V20180419.Models
         /// - 分隔符为短横线（-），最终拼接为 testGpu4090-007-server
         /// - 分隔符为空字符串，最终拼接为 testGpu4090007server
         /// </summary>
-        [JsonProperty("HostNameDelimiter")]
+        [Newtonsoft.Json.JsonProperty("HostNameDelimiter")]
         public string HostNameDelimiter{ get; set; }
 
 

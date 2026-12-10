@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrgServiceAssignRequest : AbstractModel
+    public class CreateOrgServiceAssignRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 委派管理员Uin列表。 最大长度20个
         /// </summary>
-        [JsonProperty("MemberUins")]
+        [Newtonsoft.Json.JsonProperty("MemberUins")]
         public long?[] MemberUins{ get; set; }
 
         /// <summary>
         /// 集团服务ID。和集团服务产品标识二选一必填，可以通过[ListOrganizationService](https://cloud.tencent.com/document/product/850/109561)获取
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public ulong? ServiceId{ get; set; }
 
         /// <summary>
         /// 集团服务产品标识。和集团服务ID二选一必填，可以通过[ListOrganizationService](https://cloud.tencent.com/document/product/850/109561)获取
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 委派管理员管理范围。 取值：1-全部成员 2-部分成员，默认值1
         /// </summary>
-        [JsonProperty("ManagementScope")]
+        [Newtonsoft.Json.JsonProperty("ManagementScope")]
         public ulong? ManagementScope{ get; set; }
 
         /// <summary>
         /// 管理的成员Uin列表。ManagementScope为2时该参数有效
         /// </summary>
-        [JsonProperty("ManagementScopeUins")]
+        [Newtonsoft.Json.JsonProperty("ManagementScopeUins")]
         public long?[] ManagementScopeUins{ get; set; }
 
         /// <summary>
         /// 管理的部门ID列表。ManagementScope为2时该参数有效
         /// </summary>
-        [JsonProperty("ManagementScopeNodeIds")]
+        [Newtonsoft.Json.JsonProperty("ManagementScopeNodeIds")]
         public long?[] ManagementScopeNodeIds{ get; set; }
 
 

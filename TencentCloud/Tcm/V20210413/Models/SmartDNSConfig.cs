@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartDNSConfig : AbstractModel
+    public class SmartDNSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开启DNS代理
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IstioMetaDNSCapture")]
+        [Newtonsoft.Json.JsonProperty("IstioMetaDNSCapture")]
         public bool? IstioMetaDNSCapture{ get; set; }
 
         /// <summary>
         /// 开启自动地址分配
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IstioMetaDNSAutoAllocate")]
+        [Newtonsoft.Json.JsonProperty("IstioMetaDNSAutoAllocate")]
         public bool? IstioMetaDNSAutoAllocate{ get; set; }
 
 

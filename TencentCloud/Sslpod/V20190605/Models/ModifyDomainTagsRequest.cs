@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sslpod.V20190605.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDomainTagsRequest : AbstractModel
+    public class ModifyDomainTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号下域名ID
         /// </summary>
-        [JsonProperty("AccountDomainId")]
+        [Newtonsoft.Json.JsonProperty("AccountDomainId")]
         public long? AccountDomainId{ get; set; }
 
         /// <summary>
         /// 更新后的tag，多个以逗号隔开
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
 

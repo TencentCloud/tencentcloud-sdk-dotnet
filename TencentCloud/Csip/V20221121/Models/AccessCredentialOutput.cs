@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessCredentialOutput : AbstractModel
+    public class AccessCredentialOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 凭据键名（原文），如SecretId、SecretKey、Token等
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 凭据键值（打码后）
         /// 补充说明：保留前3后4位，中间用***替代；长度不足7位时全部替换为***
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

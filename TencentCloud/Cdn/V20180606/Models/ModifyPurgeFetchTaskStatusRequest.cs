@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPurgeFetchTaskStatusRequest : AbstractModel
+    public class ModifyPurgeFetchTaskStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行时间
         /// </summary>
-        [JsonProperty("ExecutionTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionTime")]
         public string ExecutionTime{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// success: 成功
         /// failed: 失败
         /// </summary>
-        [JsonProperty("ExecutionStatus")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStatus")]
         public string ExecutionStatus{ get; set; }
 
         /// <summary>
         /// 任务 ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 执行状态详情
         /// </summary>
-        [JsonProperty("ExecutionStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStatusDesc")]
         public string ExecutionStatusDesc{ get; set; }
 
 

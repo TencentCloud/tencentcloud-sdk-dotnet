@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkSetting : AbstractModel
+    public class NetworkSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公网访问
         /// </summary>
-        [JsonProperty("PublicEndpointEnable")]
+        [Newtonsoft.Json.JsonProperty("PublicEndpointEnable")]
         public bool? PublicEndpointEnable{ get; set; }
 
         /// <summary>
         /// 内网访问
         /// </summary>
-        [JsonProperty("VpcEndpointEnable")]
+        [Newtonsoft.Json.JsonProperty("VpcEndpointEnable")]
         public bool? VpcEndpointEnable{ get; set; }
 
         /// <summary>
         /// vpc内网ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
 

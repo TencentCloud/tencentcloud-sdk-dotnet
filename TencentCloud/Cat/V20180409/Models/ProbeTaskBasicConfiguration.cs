@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cat.V20180409.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProbeTaskBasicConfiguration : AbstractModel
+    public class ProbeTaskBasicConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 拨测任务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 拨测目标地址
         /// </summary>
-        [JsonProperty("TargetAddress")]
+        [Newtonsoft.Json.JsonProperty("TargetAddress")]
         public string TargetAddress{ get; set; }
 
 

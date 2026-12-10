@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteEipAclRequest : AbstractModel
+    public class DeleteEipAclRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待删除的 ACL 实例 ID
         /// </summary>
-        [JsonProperty("AclId")]
+        [Newtonsoft.Json.JsonProperty("AclId")]
         public string AclId{ get; set; }
 
 

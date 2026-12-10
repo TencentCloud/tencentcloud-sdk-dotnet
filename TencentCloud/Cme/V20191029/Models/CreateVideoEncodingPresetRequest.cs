@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVideoEncodingPresetRequest : AbstractModel
+    public class CreateVideoEncodingPresetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台名称，指定访问的平台。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 配置名，可用来简单描述该配置的作用。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>mov 。</li>
         /// 默认值：mp4。
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>1：去除。</li>
         /// 默认值：0。
         /// </summary>
-        [JsonProperty("RemoveVideo")]
+        [Newtonsoft.Json.JsonProperty("RemoveVideo")]
         public long? RemoveVideo{ get; set; }
 
         /// <summary>
@@ -60,19 +58,19 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>1：去除。</li>
         /// 默认值：0。
         /// </summary>
-        [JsonProperty("RemoveAudio")]
+        [Newtonsoft.Json.JsonProperty("RemoveAudio")]
         public long? RemoveAudio{ get; set; }
 
         /// <summary>
         /// 编码配置的视频设置。默认值参考VideoEncodingPresetVideoSetting 定义。
         /// </summary>
-        [JsonProperty("VideoSetting")]
+        [Newtonsoft.Json.JsonProperty("VideoSetting")]
         public VideoEncodingPresetVideoSetting VideoSetting{ get; set; }
 
         /// <summary>
         /// 编码配置的音频设置。默认值参考VideoEncodingPresetAudioSetting 定义。
         /// </summary>
-        [JsonProperty("AudioSetting")]
+        [Newtonsoft.Json.JsonProperty("AudioSetting")]
         public VideoEncodingPresetAudioSetting AudioSetting{ get; set; }
 
 

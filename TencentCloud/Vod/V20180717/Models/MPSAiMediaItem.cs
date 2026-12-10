@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSAiMediaItem : AbstractModel
+    public class MPSAiMediaItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>SmartSubtitle.PureSubtitleTransTask：返回纯字幕文件翻译结果。</li>
         /// <li>SmartSubtitle.OcrFullTextTask：智能文字提取字幕任务。</li>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// MPS 智能处理任务结果集合
         /// </summary>
-        [JsonProperty("AiMediaTasks")]
+        [Newtonsoft.Json.JsonProperty("AiMediaTasks")]
         public MPSAiMediaTask[] AiMediaTasks{ get; set; }
 
 

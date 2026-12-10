@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTableContentPreviewRequest : AbstractModel
+    public class DescribeTableContentPreviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>表ID</p>
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// <p>组件类型枚举值，支持的值有 HDFS/HBASE/HIVE/KAFKA</p>
         /// </summary>
-        [JsonProperty("TechnologyType")]
+        [Newtonsoft.Json.JsonProperty("TechnologyType")]
         public string TechnologyType{ get; set; }
 
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>资源类型枚举值，支持的值有TOPIC/PATH/TABLE/DATABASE</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>表名</p>
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>项目id</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>预览的行数，默认10行</p>
         /// </summary>
-        [JsonProperty("RowNum")]
+        [Newtonsoft.Json.JsonProperty("RowNum")]
         public long? RowNum{ get; set; }
 
         /// <summary>
         /// <p>数据库名，kafka或其他无数据库概念的不填</p>
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// <p>异步查询预览结果时填写</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>分区信息</p>
         /// </summary>
-        [JsonProperty("PartitionName")]
+        [Newtonsoft.Json.JsonProperty("PartitionName")]
         public string PartitionName{ get; set; }
 
         /// <summary>
         /// <p>资源组ID</p>
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// <p>执行SQL</p>
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// <p>引擎名</p>
         /// </summary>
-        [JsonProperty("EngineId")]
+        [Newtonsoft.Json.JsonProperty("EngineId")]
         public string EngineId{ get; set; }
 
         /// <summary>
         /// <p>引擎类型详情</p><ul><li>SparkSQL：SparkSQL</li><li>PrestoSQL：Presto</li><li>SparkBatch：Spark作业</li><li>StandardPresto：Presto</li><li>StandardSpark：Spark</li></ul>
         /// </summary>
-        [JsonProperty("EngineTypeDetail")]
+        [Newtonsoft.Json.JsonProperty("EngineTypeDetail")]
         public string EngineTypeDetail{ get; set; }
 
         /// <summary>
         /// <p>数据源ID</p>
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public ulong? DatasourceId{ get; set; }
 
 

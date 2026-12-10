@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGovernanceServicesRequest : AbstractModel
+    public class DescribeGovernanceServicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>按照服务名过滤，精确匹配。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>按照命名空间过滤，精确匹配。</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>使用元数据过滤，目前只支持一组元组数，若传了多条，只会使用第一条元数据过滤。</p>
         /// </summary>
-        [JsonProperty("Metadatas")]
+        [Newtonsoft.Json.JsonProperty("Metadatas")]
         public Metadata[] Metadatas{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认为0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>返回数量，默认为20，最大值为100。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>tse 实例 id。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>服务所属部门。</p>
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public string Department{ get; set; }
 
         /// <summary>
         /// <p>服务所属业务。</p>
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// <p>服务中实例的ip，用来过滤服务。</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>是否只查询存在健康实例的服务</p>
         /// </summary>
-        [JsonProperty("OnlyExistHealthyInstance")]
+        [Newtonsoft.Json.JsonProperty("OnlyExistHealthyInstance")]
         public bool? OnlyExistHealthyInstance{ get; set; }
 
         /// <summary>
         /// <p>是否开启同步到全局注册中心</p>
         /// </summary>
-        [JsonProperty("SyncToGlobalRegistry")]
+        [Newtonsoft.Json.JsonProperty("SyncToGlobalRegistry")]
         public string SyncToGlobalRegistry{ get; set; }
 
         /// <summary>
         /// <p>过滤筛选条件</p>
         /// </summary>
-        [JsonProperty("StatusFilter")]
+        [Newtonsoft.Json.JsonProperty("StatusFilter")]
         public Filter[] StatusFilter{ get; set; }
 
         /// <summary>
         /// <p>服务类型</p><p>枚举值：</p><ul><li>0： 微服务（默认）</li><li>1： MCP Server</li><li>2： AI Agent</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

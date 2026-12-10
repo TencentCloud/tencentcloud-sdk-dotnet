@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CasterBriefInfo : AbstractModel
+    public class CasterBriefInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导播台ID
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public ulong? CasterId{ get; set; }
 
         /// <summary>
         /// 导播台名称
         /// </summary>
-        [JsonProperty("CasterName")]
+        [Newtonsoft.Json.JsonProperty("CasterName")]
         public string CasterName{ get; set; }
 
         /// <summary>
         /// 导播台的描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 开始计费时间，值为unix时间戳
         /// </summary>
-        [JsonProperty("StartBillingTime")]
+        [Newtonsoft.Json.JsonProperty("StartBillingTime")]
         public ulong? StartBillingTime{ get; set; }
 
         /// <summary>
         /// 结束计费时间，值为unix时间戳
         /// </summary>
-        [JsonProperty("StopBillingTime")]
+        [Newtonsoft.Json.JsonProperty("StopBillingTime")]
         public ulong? StopBillingTime{ get; set; }
 
         /// <summary>
         /// 创建时间，值为unix时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2：有预监，无主监
         /// 3：有预监，有主监
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
@@ -75,13 +73,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 当值为-1时，代表永不过期。
         /// 当值为特定unix时间戳时，代表过期时间为对应的时间，导播台在该时间自动停止。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 计费字段，该字段暂无作用
         /// </summary>
-        [JsonProperty("FeeType")]
+        [Newtonsoft.Json.JsonProperty("FeeType")]
         public long? FeeType{ get; set; }
 
 

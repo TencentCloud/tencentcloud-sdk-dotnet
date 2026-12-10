@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvanceHttps : AbstractModel
+    public class AdvanceHttps : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义Tls数据开关
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomTlsStatus")]
+        [Newtonsoft.Json.JsonProperty("CustomTlsStatus")]
         public string CustomTlsStatus{ get; set; }
 
         /// <summary>
         /// Tls版本列表，支持设置 TLSv1, TLSV1.1, TLSV1.2, TLSv1.3，修改时必须开启连续的版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TlsVersion")]
+        [Newtonsoft.Json.JsonProperty("TlsVersion")]
         public string[] TlsVersion{ get; set; }
 
         /// <summary>
         /// 自定义加密套件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cipher")]
+        [Newtonsoft.Json.JsonProperty("Cipher")]
         public string Cipher{ get; set; }
 
         /// <summary>
@@ -52,21 +50,21 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// twoWay - 双向校验
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VerifyOriginType")]
+        [Newtonsoft.Json.JsonProperty("VerifyOriginType")]
         public string VerifyOriginType{ get; set; }
 
         /// <summary>
         /// 回源层证书配置信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CertInfo")]
+        [Newtonsoft.Json.JsonProperty("CertInfo")]
         public ServerCert CertInfo{ get; set; }
 
         /// <summary>
         /// 源站证书配置信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginCertInfo")]
+        [Newtonsoft.Json.JsonProperty("OriginCertInfo")]
         public ClientCert OriginCertInfo{ get; set; }
 
 

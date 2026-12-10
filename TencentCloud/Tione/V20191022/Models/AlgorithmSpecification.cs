@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlgorithmSpecification : AbstractModel
+    public class AlgorithmSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainingImageName")]
+        [Newtonsoft.Json.JsonProperty("TrainingImageName")]
         public string TrainingImageName{ get; set; }
 
         /// <summary>
         /// 输入模式File|Pipe
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainingInputMode")]
+        [Newtonsoft.Json.JsonProperty("TrainingInputMode")]
         public string TrainingInputMode{ get; set; }
 
         /// <summary>
         /// 算法名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlgorithmName")]
+        [Newtonsoft.Json.JsonProperty("AlgorithmName")]
         public string AlgorithmName{ get; set; }
 
 

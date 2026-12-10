@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployAppRequest : AbstractModel
+    public class DeployAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 发布体验preview/正式upload
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 构建类型：mp、pc、web、adminPortal
         /// </summary>
-        [JsonProperty("BuildType")]
+        [Newtonsoft.Json.JsonProperty("BuildType")]
         public string BuildType{ get; set; }
 
         /// <summary>
         /// 子包数组
         /// </summary>
-        [JsonProperty("SubAppIds")]
+        [Newtonsoft.Json.JsonProperty("SubAppIds")]
         public string[] SubAppIds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideo.V20201215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateSignedVideoURLRequest : AbstractModel
+    public class GenerateSignedVideoURLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频播放原始URL地址
         /// </summary>
-        [JsonProperty("VideoURL")]
+        [Newtonsoft.Json.JsonProperty("VideoURL")]
         public string VideoURL{ get; set; }
 
         /// <summary>
         /// 播放链接过期时间（时间戳，单位秒）
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
 

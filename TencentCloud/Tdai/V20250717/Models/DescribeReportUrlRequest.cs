@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReportUrlRequest : AbstractModel
+    public class DescribeReportUrlRequest : TencentCloud.Common.AbstractModel
     {
         
 

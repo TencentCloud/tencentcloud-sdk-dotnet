@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerlessIndexOptionsField : AbstractModel
+    public class ServerlessIndexOptionsField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireMaxAge")]
+        [Newtonsoft.Json.JsonProperty("ExpireMaxAge")]
         public string ExpireMaxAge{ get; set; }
 
         /// <summary>
         /// 时间分区字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimestampField")]
+        [Newtonsoft.Json.JsonProperty("TimestampField")]
         public string TimestampField{ get; set; }
 
         /// <summary>
         /// 标准存储时长
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SinkCycleAge")]
+        [Newtonsoft.Json.JsonProperty("SinkCycleAge")]
         public string SinkCycleAge{ get; set; }
 
         /// <summary>
         /// 标准存储时长
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StandardStorageAge")]
+        [Newtonsoft.Json.JsonProperty("StandardStorageAge")]
         public string StandardStorageAge{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyDetail : AbstractModel
+    public class PolicyDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户折扣。
         /// </summary>
-        [JsonProperty("UserDiscount")]
+        [Newtonsoft.Json.JsonProperty("UserDiscount")]
         public float? UserDiscount{ get; set; }
 
         /// <summary>
         /// 公共折扣。
         /// </summary>
-        [JsonProperty("CommonDiscount")]
+        [Newtonsoft.Json.JsonProperty("CommonDiscount")]
         public float? CommonDiscount{ get; set; }
 
         /// <summary>
         /// 最终折扣。
         /// </summary>
-        [JsonProperty("FinalDiscount")]
+        [Newtonsoft.Json.JsonProperty("FinalDiscount")]
         public float? FinalDiscount{ get; set; }
 
         /// <summary>
         /// 活动折扣。取值为null，表示无有效值，即没有折扣。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActivityDiscount")]
+        [Newtonsoft.Json.JsonProperty("ActivityDiscount")]
         public float? ActivityDiscount{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// user：用户折扣; common：官网折扣; activity：活动折扣。 取值为null，表示无有效值，即没有折扣。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiscountType")]
+        [Newtonsoft.Json.JsonProperty("DiscountType")]
         public string DiscountType{ get; set; }
 
 

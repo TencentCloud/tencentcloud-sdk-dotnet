@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkCardInfo : AbstractModel
+    public class NetworkCardInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DNS服务器</p>
         /// </summary>
-        [JsonProperty("DnsServer")]
+        [Newtonsoft.Json.JsonProperty("DnsServer")]
         public string DnsServer{ get; set; }
 
         /// <summary>
         /// <p>网关</p>
         /// </summary>
-        [JsonProperty("Gateway")]
+        [Newtonsoft.Json.JsonProperty("Gateway")]
         public string Gateway{ get; set; }
 
         /// <summary>
         /// <p>IP地址</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>IPv6地址</p>
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public string Ipv6{ get; set; }
 
         /// <summary>
         /// <p>MAC地址</p>
         /// </summary>
-        [JsonProperty("Mac")]
+        [Newtonsoft.Json.JsonProperty("Mac")]
         public string Mac{ get; set; }
 
         /// <summary>
         /// <p>网卡名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

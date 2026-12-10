@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTaskInstancesRequest : AbstractModel
+    public class ListTaskInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// **项目ID**
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// **页码，整型**
         /// 配合pageSize使用且不能小于1， 默认值1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// **每页显示的条数，默认为10，最小值为1、最大值为100
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// **任务名称 或 任务ID**
         /// 支持模糊搜索过滤, 多个用 英文逗号, 分割
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// **时区**timeZone, 传入的时间字符串的所在时区，默认UTC+8
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
@@ -62,94 +60,94 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - 1 表示周期实例 
         /// - 2 表示非周期实例
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
         /// **实例状态** - WAIT_EVENT: 等待事件 - WAIT_UPSTREAM: 等待上游 - WAIT_RUN: 等待运行 - RUNNING: 运行中 - SKIP_RUNNING: 跳过运行 - FAILED_RETRY: 失败重试 - EXPIRED: 失败 - COMPLETED: 成功
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// **任务类型Id**
         /// </summary>
-        [JsonProperty("TaskTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeId")]
         public ulong? TaskTypeId{ get; set; }
 
         /// <summary>
         /// **任务周期类型** * ONEOFF_CYCLE: 一次性 * YEAR_CYCLE: 年 * MONTH_CYCLE: 月 * WEEK_CYCLE: 周 * DAY_CYCLE: 天 * HOUR_CYCLE: 小时 * MINUTE_CYCLE: 分钟 * CRONTAB_CYCLE: crontab表达式类型
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// **任务负责人id**
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// **任务所属文件id**
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// **任务所属工作流id**
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// **执行资源组Id**
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
         /// <summary>
         /// **实例计划调度时间过滤条件**过滤起始时间，时间格式为 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("ScheduleTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeFrom")]
         public string ScheduleTimeFrom{ get; set; }
 
         /// <summary>
         /// **实例计划调度时间过滤条件**过滤截止时间，时间格式为 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("ScheduleTimeTo")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeTo")]
         public string ScheduleTimeTo{ get; set; }
 
         /// <summary>
         /// **实例执行开始时间过滤条件**过滤起始时间，时间格式为 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("StartTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("StartTimeFrom")]
         public string StartTimeFrom{ get; set; }
 
         /// <summary>
         /// **实例执行开始时间过滤条件**
         /// 过滤截止时间，时间格式为 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("StartTimeTo")]
+        [Newtonsoft.Json.JsonProperty("StartTimeTo")]
         public string StartTimeTo{ get; set; }
 
         /// <summary>
         /// **实例最近更新时间过滤条件**
         /// 过滤截止时间，时间格式为 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("LastUpdateTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTimeFrom")]
         public string LastUpdateTimeFrom{ get; set; }
 
         /// <summary>
         /// **实例最近更新时间过滤条件**
         /// 过滤截止时间，时间格式为 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("LastUpdateTimeTo")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTimeTo")]
         public string LastUpdateTimeTo{ get; set; }
 
         /// <summary>
         /// **查询结果排序字段**- SCHEDULE_DATE 表示 根据计划调度时间排序- START_TIME 表示 根据实例开始执行时间排序- END_TIME 表示 根据实例结束执行时间排序- COST_TIME 表示 根据实例执行时长排序
         /// </summary>
-        [JsonProperty("SortColumn")]
+        [Newtonsoft.Json.JsonProperty("SortColumn")]
         public string SortColumn{ get; set; }
 
         /// <summary>
@@ -158,7 +156,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - ASC 
         /// - DESC
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DepartmentManagerUser : AbstractModel
+    public class DepartmentManagerUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 管理员Id
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public string ManagerId{ get; set; }
 
         /// <summary>
         /// 管理员姓名
         /// </summary>
-        [JsonProperty("ManagerName")]
+        [Newtonsoft.Json.JsonProperty("ManagerName")]
         public string ManagerName{ get; set; }
 
 

@@ -17,214 +17,212 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlockInfo : AbstractModel
+    public class BlockInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源IP
         /// </summary>
-        [JsonProperty("SrcIP")]
+        [Newtonsoft.Json.JsonProperty("SrcIP")]
         public string SrcIP{ get; set; }
 
         /// <summary>
         /// 目的ip
         /// </summary>
-        [JsonProperty("DstIP")]
+        [Newtonsoft.Json.JsonProperty("DstIP")]
         public string DstIP{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public string DstPort{ get; set; }
 
         /// <summary>
         /// appid信息
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public string AppID{ get; set; }
 
         /// <summary>
         /// 资产id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 资产名称
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 最晚时间
         /// </summary>
-        [JsonProperty("MaxDate")]
+        [Newtonsoft.Json.JsonProperty("MaxDate")]
         public string MaxDate{ get; set; }
 
         /// <summary>
         /// 最近时间
         /// </summary>
-        [JsonProperty("MinDate")]
+        [Newtonsoft.Json.JsonProperty("MinDate")]
         public string MinDate{ get; set; }
 
         /// <summary>
         /// 方向  1入站 0出战
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public long? Direction{ get; set; }
 
         /// <summary>
         /// 来源  1拦截列表，2虚拟补丁，3威胁情报，4基础防御
         /// </summary>
-        [JsonProperty("BlockSource")]
+        [Newtonsoft.Json.JsonProperty("BlockSource")]
         public long? BlockSource{ get; set; }
 
         /// <summary>
         /// 国加
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// 次数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 拦截频率
         /// </summary>
-        [JsonProperty("AvgCount")]
+        [Newtonsoft.Json.JsonProperty("AvgCount")]
         public float? AvgCount{ get; set; }
 
         /// <summary>
         /// 置顶位
         /// </summary>
-        [JsonProperty("IsTop")]
+        [Newtonsoft.Json.JsonProperty("IsTop")]
         public long? IsTop{ get; set; }
 
         /// <summary>
         /// 记录唯一标识
         /// </summary>
-        [JsonProperty("UniqueId")]
+        [Newtonsoft.Json.JsonProperty("UniqueId")]
         public string UniqueId{ get; set; }
 
         /// <summary>
         /// 1是 0不是
         /// </summary>
-        [JsonProperty("ByPass")]
+        [Newtonsoft.Json.JsonProperty("ByPass")]
         public long? ByPass{ get; set; }
 
         /// <summary>
         /// 1是 0不是
         /// </summary>
-        [JsonProperty("Block")]
+        [Newtonsoft.Json.JsonProperty("Block")]
         public long? Block{ get; set; }
 
         /// <summary>
         /// 1是 0不是
         /// </summary>
-        [JsonProperty("Ignore")]
+        [Newtonsoft.Json.JsonProperty("Ignore")]
         public long? Ignore{ get; set; }
 
         /// <summary>
         /// WhiteTag信息
         /// </summary>
-        [JsonProperty("WhiteTag")]
+        [Newtonsoft.Json.JsonProperty("WhiteTag")]
         public string WhiteTag{ get; set; }
 
         /// <summary>
         /// vpc间防火墙日志，目的资产id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DstAssetId")]
+        [Newtonsoft.Json.JsonProperty("DstAssetId")]
         public string DstAssetId{ get; set; }
 
         /// <summary>
         /// vpc间防火墙日志，目的资产名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DstAssetName")]
+        [Newtonsoft.Json.JsonProperty("DstAssetName")]
         public string DstAssetName{ get; set; }
 
         /// <summary>
         /// vpc间防火墙日志，源VPC id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SrcVpc")]
+        [Newtonsoft.Json.JsonProperty("SrcVpc")]
         public string SrcVpc{ get; set; }
 
         /// <summary>
         /// vpc间防火墙日志，源VPC名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SrcVpcName")]
+        [Newtonsoft.Json.JsonProperty("SrcVpcName")]
         public string SrcVpcName{ get; set; }
 
         /// <summary>
         /// vpc间防火墙日志，目的VPC id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DstVpc")]
+        [Newtonsoft.Json.JsonProperty("DstVpc")]
         public string DstVpc{ get; set; }
 
         /// <summary>
         /// vpc间防火墙日志，目的VPC名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DstVpcName")]
+        [Newtonsoft.Json.JsonProperty("DstVpcName")]
         public string DstVpcName{ get; set; }
 
         /// <summary>
         /// vpc间防火墙开关边id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EdgeId")]
+        [Newtonsoft.Json.JsonProperty("EdgeId")]
         public string EdgeId{ get; set; }
 
         /// <summary>
         /// vpc间防火墙开关边名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EdgeName")]
+        [Newtonsoft.Json.JsonProperty("EdgeName")]
         public string EdgeName{ get; set; }
 
         /// <summary>
         /// 日志来源 move：vpc间防火墙
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogSource")]
+        [Newtonsoft.Json.JsonProperty("LogSource")]
         public string LogSource{ get; set; }
 
         /// <summary>
         /// 是否加入隔离列表，1是 0不是
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Isolate")]
+        [Newtonsoft.Json.JsonProperty("Isolate")]
         public long? Isolate{ get; set; }
 
         /// <summary>
         /// 是否加入隔离列表，1是 0不是
         /// </summary>
-        [JsonProperty("Hide")]
+        [Newtonsoft.Json.JsonProperty("Hide")]
         public long? Hide{ get; set; }
 
         /// <summary>
         /// 域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGroupRequest : AbstractModel
+    public class CreateGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人员库名称，[1,60]个字符，可修改，不可重复。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 人员库 ID，不可修改，不可重复。支持英文、数字、-%@#&_，长度限制64B。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Iai.V20180301.Models
         /// 则该人员库下所有人员将拥有名为“学号”、“工号”、“手机号”的描述字段， 
         /// 可在对应人员描述字段中填写内容，登记该人员的学号、工号、手机号等信息。
         /// </summary>
-        [JsonProperty("GroupExDescriptions")]
+        [Newtonsoft.Json.JsonProperty("GroupExDescriptions")]
         public string[] GroupExDescriptions{ get; set; }
 
         /// <summary>
         /// 人员库信息备注，[0，40]个字符。
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// 2020年11月26日后开通服务的账号仅支持输入“3.0”。
         /// 不同算法模型版本对应的人脸识别算法不同，新版本的整体效果会优于旧版本，建议使用“3.0”版本。
         /// </summary>
-        [JsonProperty("FaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FaceModelVersion")]
         public string FaceModelVersion{ get; set; }
 
 

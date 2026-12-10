@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChecklistCategory : AbstractModel
+    public class ChecklistCategory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>合同风险审查清单分组名称，每个分组下可以包含多个检查点</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>合同风险审查清单检查点列表，每个检查点定义了一个具体的风险项</p>
         /// </summary>
-        [JsonProperty("Points")]
+        [Newtonsoft.Json.JsonProperty("Points")]
         public ChecklistPoint[] Points{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostingConfig : AbstractModel
+    public class HostingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 托管资源替换时间， 默认为证书过期前30天存在续费证书则替换
         /// </summary>
-        [JsonProperty("ReplaceTime")]
+        [Newtonsoft.Json.JsonProperty("ReplaceTime")]
         public long? ReplaceTime{ get; set; }
 
         /// <summary>
         /// 托管发送消息类型：0，托管开始前消息提醒（没有续费证书也会收到该提示消息）； 1， 托管开始消息提醒（存在续费证书才会收到消息提醒）； 2， 托管资源替换失败消息提醒； 3 托管资源替换成功消息提醒
         /// </summary>
-        [JsonProperty("MessageTypes")]
+        [Newtonsoft.Json.JsonProperty("MessageTypes")]
         public long?[] MessageTypes{ get; set; }
 
         /// <summary>
         /// 资源替换开始时间
         /// </summary>
-        [JsonProperty("ReplaceStartTime")]
+        [Newtonsoft.Json.JsonProperty("ReplaceStartTime")]
         public string ReplaceStartTime{ get; set; }
 
         /// <summary>
         /// 资源替换结束时间
         /// </summary>
-        [JsonProperty("ReplaceEndTime")]
+        [Newtonsoft.Json.JsonProperty("ReplaceEndTime")]
         public string ReplaceEndTime{ get; set; }
 
 

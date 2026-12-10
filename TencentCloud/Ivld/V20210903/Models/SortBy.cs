@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SortBy : AbstractModel
+    public class SortBy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 排序字段，默认为CreateTime
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// true表示降序，false表示升序
         /// </summary>
-        [JsonProperty("Descend")]
+        [Newtonsoft.Json.JsonProperty("Descend")]
         public bool? Descend{ get; set; }
 
 

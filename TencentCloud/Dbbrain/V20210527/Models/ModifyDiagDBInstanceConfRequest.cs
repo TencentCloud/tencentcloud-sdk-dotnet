@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDiagDBInstanceConfRequest : AbstractModel
+    public class ModifyDiagDBInstanceConfRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例配置，包括巡检、概览开关等。
         /// </summary>
-        [JsonProperty("InstanceConfs")]
+        [Newtonsoft.Json.JsonProperty("InstanceConfs")]
         public InstanceConfs InstanceConfs{ get; set; }
 
         /// <summary>
         /// 生效实例地域，固定为"All"，代表全地域。
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public string Regions{ get; set; }
 
         /// <summary>
         /// 服务产品类型，支持值包括： "mysql" - 云数据库 MySQL， "cynosdb" - 云数据库 CynosDB  for MySQL，"redis" - 云数据库 Redis。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 指定更改巡检状态的实例ID。
         /// 可通过 [DescribeDiagDBInstances](https://cloud.tencent.com/document/api/1130/57798) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

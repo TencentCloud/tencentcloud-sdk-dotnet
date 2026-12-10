@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertInfo : AbstractModel
+    public class CertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书 ID，如果不填写此项则必须上传证书内容，包括CertName, CertContent，若为服务端证书必须包含CertKey。
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// 上传证书的名称，如果没有 CertId，则此项必传。
         /// </summary>
-        [JsonProperty("CertName")]
+        [Newtonsoft.Json.JsonProperty("CertName")]
         public string CertName{ get; set; }
 
         /// <summary>
         /// 上传证书的公钥；如果没有 CertId，则此项必传。
         /// </summary>
-        [JsonProperty("CertContent")]
+        [Newtonsoft.Json.JsonProperty("CertContent")]
         public string CertContent{ get; set; }
 
         /// <summary>
         /// 上传服务端证书的私钥；如果没有 CertId，则此项必传。
         /// </summary>
-        [JsonProperty("CertKey")]
+        [Newtonsoft.Json.JsonProperty("CertKey")]
         public string CertKey{ get; set; }
 
 

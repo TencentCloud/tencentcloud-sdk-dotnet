@@ -17,252 +17,250 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BuyDevicesRequest : AbstractModel
+    public class BuyDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区ID。通过接口[查询地域以及可用区(DescribeRegions)](https://cloud.tencent.com/document/api/386/33564)获取可用区信息
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 部署服务器的操作系统ID。通过接口[查询操作系统信息(DescribeOsInfo)](https://cloud.tencent.com/document/product/386/32902)获取操作系统信息
         /// </summary>
-        [JsonProperty("OsTypeId")]
+        [Newtonsoft.Json.JsonProperty("OsTypeId")]
         public ulong? OsTypeId{ get; set; }
 
         /// <summary>
         /// RAID类型ID。通过接口[查询机型RAID方式以及系统盘大小(DescribeDeviceClassPartition)](https://cloud.tencent.com/document/api/386/32910)获取RAID信息
         /// </summary>
-        [JsonProperty("RaidId")]
+        [Newtonsoft.Json.JsonProperty("RaidId")]
         public ulong? RaidId{ get; set; }
 
         /// <summary>
         /// 购买数量
         /// </summary>
-        [JsonProperty("GoodsCount")]
+        [Newtonsoft.Json.JsonProperty("GoodsCount")]
         public ulong? GoodsCount{ get; set; }
 
         /// <summary>
         /// 购买至私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 购买至子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 购买的机型ID。通过接口[查询设备型号(DescribeDeviceClass)](https://cloud.tencent.com/document/api/386/32911)获取机型信息
         /// </summary>
-        [JsonProperty("DeviceClassCode")]
+        [Newtonsoft.Json.JsonProperty("DeviceClassCode")]
         public string DeviceClassCode{ get; set; }
 
         /// <summary>
         /// 购买时长单位，取值：M(月) D(天)
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 购买时长
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         /// 是否安装安全Agent，取值：1(安装) 0(不安装)，默认取值0
         /// </summary>
-        [JsonProperty("NeedSecurityAgent")]
+        [Newtonsoft.Json.JsonProperty("NeedSecurityAgent")]
         public ulong? NeedSecurityAgent{ get; set; }
 
         /// <summary>
         /// 是否安装监控Agent，取值：1(安装) 0(不安装)，默认取值0
         /// </summary>
-        [JsonProperty("NeedMonitorAgent")]
+        [Newtonsoft.Json.JsonProperty("NeedMonitorAgent")]
         public ulong? NeedMonitorAgent{ get; set; }
 
         /// <summary>
         /// 是否安装EMR Agent，取值：1(安装) 0(不安装)，默认取值0
         /// </summary>
-        [JsonProperty("NeedEMRAgent")]
+        [Newtonsoft.Json.JsonProperty("NeedEMRAgent")]
         public ulong? NeedEMRAgent{ get; set; }
 
         /// <summary>
         /// 是否安装EMR软件包，取值：1(安装) 0(不安装)，默认取值0
         /// </summary>
-        [JsonProperty("NeedEMRSoftware")]
+        [Newtonsoft.Json.JsonProperty("NeedEMRSoftware")]
         public ulong? NeedEMRSoftware{ get; set; }
 
         /// <summary>
         /// 是否分配弹性公网IP，取值：1(分配) 0(不分配)，默认取值0
         /// </summary>
-        [JsonProperty("ApplyEip")]
+        [Newtonsoft.Json.JsonProperty("ApplyEip")]
         public ulong? ApplyEip{ get; set; }
 
         /// <summary>
         /// 弹性公网IP计费模式，取值：Flow(按流量计费) Bandwidth(按带宽计费)，默认取值Flow
         /// </summary>
-        [JsonProperty("EipPayMode")]
+        [Newtonsoft.Json.JsonProperty("EipPayMode")]
         public string EipPayMode{ get; set; }
 
         /// <summary>
         /// 弹性公网IP带宽限制，单位Mb
         /// </summary>
-        [JsonProperty("EipBandwidth")]
+        [Newtonsoft.Json.JsonProperty("EipBandwidth")]
         public ulong? EipBandwidth{ get; set; }
 
         /// <summary>
         /// 数据盘是否格式化，取值：1(格式化) 0(不格式化)，默认取值为1
         /// </summary>
-        [JsonProperty("IsZoning")]
+        [Newtonsoft.Json.JsonProperty("IsZoning")]
         public ulong? IsZoning{ get; set; }
 
         /// <summary>
         /// 物理机计费模式，取值：1(预付费) 2(后付费)，默认取值为1
         /// </summary>
-        [JsonProperty("CpmPayMode")]
+        [Newtonsoft.Json.JsonProperty("CpmPayMode")]
         public ulong? CpmPayMode{ get; set; }
 
         /// <summary>
         /// 自定义镜像ID，取值生效时用自定义镜像部署物理机
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 设置Linux root或Windows Administrator的密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 自动续费标志位，取值：1(自动续费) 0(不自动续费)，默认取值0
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 系统盘根分区大小，单位为G，默认取值10G。通过接口[查询机型RAID方式以及系统盘大小(DescribeDeviceClassPartition)](https://cloud.tencent.com/document/api/386/32910)获取根分区信息
         /// </summary>
-        [JsonProperty("SysRootSpace")]
+        [Newtonsoft.Json.JsonProperty("SysRootSpace")]
         public ulong? SysRootSpace{ get; set; }
 
         /// <summary>
         /// 系统盘swap分区或/boot/efi分区的大小，单位为G。若是uefi启动的机器，分区为/boot/efi，且此值是默认是2G。 普通机器为swap分区，可以不指定此分区。 机型是否是uefi启动，参见接口[查询设备型号(DescribeDeviceClass)](https://cloud.tencent.com/document/api/386/32911)
         /// </summary>
-        [JsonProperty("SysSwaporuefiSpace")]
+        [Newtonsoft.Json.JsonProperty("SysSwaporuefiSpace")]
         public ulong? SysSwaporuefiSpace{ get; set; }
 
         /// <summary>
         /// /usr/local分区大小，单位为G
         /// </summary>
-        [JsonProperty("SysUsrlocalSpace")]
+        [Newtonsoft.Json.JsonProperty("SysUsrlocalSpace")]
         public ulong? SysUsrlocalSpace{ get; set; }
 
         /// <summary>
         /// /data分区大小，单位为G。如果系统盘还有剩余大小，会分配给/data分区。（特殊情况：如果剩余空间不足10G，并且没有指定/data分区，则剩余空间会分配给Root分区）
         /// </summary>
-        [JsonProperty("SysDataSpace")]
+        [Newtonsoft.Json.JsonProperty("SysDataSpace")]
         public ulong? SysDataSpace{ get; set; }
 
         /// <summary>
         /// 是否开启超线程，取值：1(开启) 0(关闭)，默认取值1
         /// </summary>
-        [JsonProperty("HyperThreading")]
+        [Newtonsoft.Json.JsonProperty("HyperThreading")]
         public ulong? HyperThreading{ get; set; }
 
         /// <summary>
         /// 指定的内网IP列表，不指定时自动分配
         /// </summary>
-        [JsonProperty("LanIps")]
+        [Newtonsoft.Json.JsonProperty("LanIps")]
         public string[] LanIps{ get; set; }
 
         /// <summary>
         /// 设备名称列表
         /// </summary>
-        [JsonProperty("Aliases")]
+        [Newtonsoft.Json.JsonProperty("Aliases")]
         public string[] Aliases{ get; set; }
 
         /// <summary>
         /// CPU型号ID，自定义机型需要传入，取值：
         /// <br/><li>1: E5-2620v3 (6核) &#42; 2</li><li>2: E5-2680v4 (14核) &#42; 2</li><li>3: E5-2670v3 (12核) &#42; 2</li><li>4: E5-2620v4 (8核) &#42; 2</li><li>5: 4110 (8核) &#42; 2</li><li>6: 6133 (20核) &#42; 2</li><br/>
         /// </summary>
-        [JsonProperty("CpuId")]
+        [Newtonsoft.Json.JsonProperty("CpuId")]
         public ulong? CpuId{ get; set; }
 
         /// <summary>
         /// 是否有RAID卡，取值：1(有) 0(无)，自定义机型需要传入
         /// </summary>
-        [JsonProperty("ContainRaidCard")]
+        [Newtonsoft.Json.JsonProperty("ContainRaidCard")]
         public ulong? ContainRaidCard{ get; set; }
 
         /// <summary>
         /// 内存大小，单位为G，自定义机型需要传入。取值参考接口[查询自定义机型部件信息(DescribeHardwareSpecification)](https://cloud.tencent.com/document/api/386/33565)返回值
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public ulong? MemSize{ get; set; }
 
         /// <summary>
         /// 系统盘ID，自定义机型需要传入。取值参考接口[查询自定义机型部件信息(DescribeHardwareSpecification)](https://cloud.tencent.com/document/api/386/33565)返回值
         /// </summary>
-        [JsonProperty("SystemDiskTypeId")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskTypeId")]
         public ulong? SystemDiskTypeId{ get; set; }
 
         /// <summary>
         /// 系统盘数量，自定义机型需要传入。取值参考接口[查询自定义机型部件信息(DescribeHardwareSpecification)](https://cloud.tencent.com/document/api/386/33565)返回值
         /// </summary>
-        [JsonProperty("SystemDiskCount")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskCount")]
         public ulong? SystemDiskCount{ get; set; }
 
         /// <summary>
         /// 数据盘ID，自定义机型需要传入。取值参考接口[查询自定义机型部件信息(DescribeHardwareSpecification)](https://cloud.tencent.com/document/api/386/33565)返回值
         /// </summary>
-        [JsonProperty("DataDiskTypeId")]
+        [Newtonsoft.Json.JsonProperty("DataDiskTypeId")]
         public ulong? DataDiskTypeId{ get; set; }
 
         /// <summary>
         /// 数据盘数量，自定义机型需要传入。取值参考接口[查询自定义机型部件信息(DescribeHardwareSpecification)](https://cloud.tencent.com/document/api/386/33565)返回值
         /// </summary>
-        [JsonProperty("DataDiskCount")]
+        [Newtonsoft.Json.JsonProperty("DataDiskCount")]
         public ulong? DataDiskCount{ get; set; }
 
         /// <summary>
         /// 绑定的标签列表
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 指定数据盘的文件系统格式，当前支持 EXT4和XFS选项， 默认为EXT4。 参数适用于数据盘和Linux， 且在IsZoning为1时生效
         /// </summary>
-        [JsonProperty("FileSystem")]
+        [Newtonsoft.Json.JsonProperty("FileSystem")]
         public string FileSystem{ get; set; }
 
         /// <summary>
         /// 此参数是为了防止重复发货。如果两次调用传入相同的BuySession，只会发货一次。 不要以设备别名作为BuySession，这样只会第一次购买成功。参数长度为128位，合法字符为大小字母，数字，下划线，横线。
         /// </summary>
-        [JsonProperty("BuySession")]
+        [Newtonsoft.Json.JsonProperty("BuySession")]
         public string BuySession{ get; set; }
 
         /// <summary>
         /// 绑定已有的安全组ID。仅在NeedSecurityAgent为1时生效
         /// </summary>
-        [JsonProperty("SgId")]
+        [Newtonsoft.Json.JsonProperty("SgId")]
         public string SgId{ get; set; }
 
         /// <summary>
         /// 安全组模板ID，由模板创建新安全组并绑定。TemplateId和SgId不能同时传入
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

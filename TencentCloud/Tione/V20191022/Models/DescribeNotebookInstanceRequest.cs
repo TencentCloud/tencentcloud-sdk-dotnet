@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNotebookInstanceRequest : AbstractModel
+    public class DescribeNotebookInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Notebook实例名称
         /// 规则：“^\[a-zA-Z0-9\](-\*\[a-zA-Z0-9\])\*$”
         /// </summary>
-        [JsonProperty("NotebookInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NotebookInstanceName")]
         public string NotebookInstanceName{ get; set; }
 
 

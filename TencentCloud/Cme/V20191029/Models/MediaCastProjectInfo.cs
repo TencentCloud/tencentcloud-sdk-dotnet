@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCastProjectInfo : AbstractModel
+    public class MediaCastProjectInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,49 +27,49 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>Working ：运行中；</li>
         /// <li>Idle ：空闲。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 输入源列表。
         /// </summary>
-        [JsonProperty("SourceInfos")]
+        [Newtonsoft.Json.JsonProperty("SourceInfos")]
         public MediaCastSourceInfo[] SourceInfos{ get; set; }
 
         /// <summary>
         /// 输出源列表。
         /// </summary>
-        [JsonProperty("DestinationInfos")]
+        [Newtonsoft.Json.JsonProperty("DestinationInfos")]
         public MediaCastDestinationInfo[] DestinationInfos{ get; set; }
 
         /// <summary>
         /// 输出媒体配置。
         /// </summary>
-        [JsonProperty("OutputMediaSetting")]
+        [Newtonsoft.Json.JsonProperty("OutputMediaSetting")]
         public MediaCastOutputMediaSetting OutputMediaSetting{ get; set; }
 
         /// <summary>
         /// 播放参数。
         /// </summary>
-        [JsonProperty("PlaySetting")]
+        [Newtonsoft.Json.JsonProperty("PlaySetting")]
         public MediaCastPlaySetting PlaySetting{ get; set; }
 
         /// <summary>
         /// 项目启动时间。采用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 项目结束时间。采用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。如果项目还在运行中，该字段为空。
         /// </summary>
-        [JsonProperty("StopTime")]
+        [Newtonsoft.Json.JsonProperty("StopTime")]
         public string StopTime{ get; set; }
 
         /// <summary>
         /// 推流时长，单位：秒。项目结束后，返回上次项目运行时的推流时长。如果项目是 Working 状态，返回的时长是0。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
 

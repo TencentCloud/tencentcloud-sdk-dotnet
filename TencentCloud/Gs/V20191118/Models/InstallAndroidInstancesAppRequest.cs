@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstallAndroidInstancesAppRequest : AbstractModel
+    public class InstallAndroidInstancesAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("AndroidInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceIds")]
         public string[] AndroidInstanceIds{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("AndroidAppId")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppId")]
         public string AndroidAppId{ get; set; }
 
         /// <summary>
         /// 应用版本
         /// </summary>
-        [JsonProperty("AndroidAppVersion")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppVersion")]
         public string AndroidAppVersion{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Gs.V20191118.Models
         /// CLEAR_DATA 默认，清理数据
         /// KEEP_DATA 保留数据
         /// </summary>
-        [JsonProperty("InstallationMethod")]
+        [Newtonsoft.Json.JsonProperty("InstallationMethod")]
         public string InstallationMethod{ get; set; }
 
 

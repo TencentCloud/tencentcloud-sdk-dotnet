@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SamplePair : AbstractModel
+    public class SamplePair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// is the number of milliseconds since the epoch (1970-01-01 00:00 UTC) excluding leap seconds.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// is a representation of a value for a given sample at a given time.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
 

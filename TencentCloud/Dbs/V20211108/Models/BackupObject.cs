@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupObject : AbstractModel
+    public class BackupObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// "all" - 整实例;
         /// "partial" - 部分对象。
         /// </summary>
-        [JsonProperty("ObjectMode")]
+        [Newtonsoft.Json.JsonProperty("ObjectMode")]
         public string ObjectMode{ get; set; }
 
         /// <summary>
         /// 备份对象详情，当 ObjectMode 为 partial, 即选择部分对象备份时，该字段不能为空。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ObjectItems")]
+        [Newtonsoft.Json.JsonProperty("ObjectItems")]
         public BackupObjectItem[] ObjectItems{ get; set; }
 
 

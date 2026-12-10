@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsymmetricSm2DecryptRequest : AbstractModel
+    public class AsymmetricSm2DecryptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CMK的唯一标识
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 使用PublicKey加密的密文，Base64编码，原始密文格式需要为C1C3C2_ASN1。原始密文长度不能超过256字节。
         /// </summary>
-        [JsonProperty("Ciphertext")]
+        [Newtonsoft.Json.JsonProperty("Ciphertext")]
         public string Ciphertext{ get; set; }
 
 

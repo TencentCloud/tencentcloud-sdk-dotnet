@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterResource : AbstractModel
+    public class ClusterResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群唯一ID，如tgw-12345678。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// ip地址。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 负载均衡唯一ID，如lb-12345678。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 资源是否闲置。
         /// </summary>
-        [JsonProperty("Idle")]
+        [Newtonsoft.Json.JsonProperty("Idle")]
         public string Idle{ get; set; }
 
         /// <summary>
         /// 集群名称。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群的Isp属性，如："BGP","CMCC","CUCC","CTCC","INTERNAL"。
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public string Isp{ get; set; }
 
         /// <summary>
         /// 集群所在的可用区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClustersZone")]
+        [Newtonsoft.Json.JsonProperty("ClustersZone")]
         public ClustersZone ClustersZone{ get; set; }
 
 

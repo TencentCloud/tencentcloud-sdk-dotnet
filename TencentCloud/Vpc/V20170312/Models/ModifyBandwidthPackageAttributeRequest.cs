@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBandwidthPackageAttributeRequest : AbstractModel
+    public class ModifyBandwidthPackageAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 带宽包唯一标识ID
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
         /// <summary>
         /// 带宽包名称
         /// </summary>
-        [JsonProperty("BandwidthPackageName")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageName")]
         public string BandwidthPackageName{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>PEAK_BANDWIDTH_POSTPAID_BY_DAY: 静态单线-后付费-按日结算</li>
         /// <li>TOP5_POSTPAID_BY_MONTH: 后付费-TOP5计费，如需使用，请提交工单申请</li>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
 

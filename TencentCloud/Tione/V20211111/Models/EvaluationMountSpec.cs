@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationMountSpec : AbstractModel
+    public class EvaluationMountSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>挂载路径</p>
         /// </summary>
-        [JsonProperty("MappingPath")]
+        [Newtonsoft.Json.JsonProperty("MappingPath")]
         public string MappingPath{ get; set; }
 
         /// <summary>
         /// <p>类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>数据源</p>
         /// </summary>
-        [JsonProperty("PublicDataSource")]
+        [Newtonsoft.Json.JsonProperty("PublicDataSource")]
         public PublicDataSourceFS PublicDataSource{ get; set; }
 
         /// <summary>
         /// <p>GooseFSx配置</p>
         /// </summary>
-        [JsonProperty("GooseFSx")]
+        [Newtonsoft.Json.JsonProperty("GooseFSx")]
         public GooseFSx GooseFSx{ get; set; }
 
         /// <summary>
         /// <p>数据集配置</p>
         /// </summary>
-        [JsonProperty("PublicDataset")]
+        [Newtonsoft.Json.JsonProperty("PublicDataset")]
         public DataSetConfig PublicDataset{ get; set; }
 
         /// <summary>
         /// <p>COS配置</p>
         /// </summary>
-        [JsonProperty("CosPathInfo")]
+        [Newtonsoft.Json.JsonProperty("CosPathInfo")]
         public CosPathInfo CosPathInfo{ get; set; }
 
         /// <summary>
         /// <p>GooseFS配置</p>
         /// </summary>
-        [JsonProperty("GooseFSSource")]
+        [Newtonsoft.Json.JsonProperty("GooseFSSource")]
         public GooseFS GooseFSSource{ get; set; }
 
         /// <summary>
         /// <p>用于 PublicDataset 和 PublicDataSource 中底层为 GooseFSx 的情况</p>
         /// </summary>
-        [JsonProperty("GooseFSxClientClusterId")]
+        [Newtonsoft.Json.JsonProperty("GooseFSxClientClusterId")]
         public string GooseFSxClientClusterId{ get; set; }
 
         /// <summary>
         /// <p>是否只读</p>
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public bool? ReadOnly{ get; set; }
 
 

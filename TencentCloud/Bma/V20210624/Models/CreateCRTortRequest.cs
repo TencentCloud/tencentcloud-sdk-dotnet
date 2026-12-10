@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCRTortRequest : AbstractModel
+    public class CreateCRTortRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作品ID
         /// </summary>
-        [JsonProperty("WorkId")]
+        [Newtonsoft.Json.JsonProperty("WorkId")]
         public long? WorkId{ get; set; }
 
         /// <summary>
         /// 侵权网址
         /// </summary>
-        [JsonProperty("TortURL")]
+        [Newtonsoft.Json.JsonProperty("TortURL")]
         public string TortURL{ get; set; }
 
         /// <summary>
         /// 侵权平台
         /// </summary>
-        [JsonProperty("TortPlat")]
+        [Newtonsoft.Json.JsonProperty("TortPlat")]
         public string TortPlat{ get; set; }
 
         /// <summary>
         /// 侵权标题
         /// </summary>
-        [JsonProperty("TortTitle")]
+        [Newtonsoft.Json.JsonProperty("TortTitle")]
         public string TortTitle{ get; set; }
 
 

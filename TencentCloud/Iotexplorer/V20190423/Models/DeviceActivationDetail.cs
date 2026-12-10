@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceActivationDetail : AbstractModel
+    public class DeviceActivationDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可注册设备数
         /// </summary>
-        [JsonProperty("TotalDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("TotalDeviceNum")]
         public long? TotalDeviceNum{ get; set; }
 
         /// <summary>
         /// 已注册设备数
         /// </summary>
-        [JsonProperty("UsedDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("UsedDeviceNum")]
         public long? UsedDeviceNum{ get; set; }
 
         /// <summary>
         /// 设备授权数
         /// </summary>
-        [JsonProperty("TotalNormalLicense")]
+        [Newtonsoft.Json.JsonProperty("TotalNormalLicense")]
         public long? TotalNormalLicense{ get; set; }
 
         /// <summary>
         /// 已使用设备授权数
         /// </summary>
-        [JsonProperty("UsedNormalLicense")]
+        [Newtonsoft.Json.JsonProperty("UsedNormalLicense")]
         public long? UsedNormalLicense{ get; set; }
 
         /// <summary>
         /// 蓝牙授权数
         /// </summary>
-        [JsonProperty("TotalBluetoothLicense")]
+        [Newtonsoft.Json.JsonProperty("TotalBluetoothLicense")]
         public long? TotalBluetoothLicense{ get; set; }
 
         /// <summary>
         /// 已使用蓝牙授权数
         /// </summary>
-        [JsonProperty("UsedBluetoothLicense")]
+        [Newtonsoft.Json.JsonProperty("UsedBluetoothLicense")]
         public long? UsedBluetoothLicense{ get; set; }
 
         /// <summary>
         /// 可免费注册设备数
         /// </summary>
-        [JsonProperty("TotalFreeLicense")]
+        [Newtonsoft.Json.JsonProperty("TotalFreeLicense")]
         public long? TotalFreeLicense{ get; set; }
 
         /// <summary>
         /// 已使用注册设备数
         /// </summary>
-        [JsonProperty("UsedFreeLicense")]
+        [Newtonsoft.Json.JsonProperty("UsedFreeLicense")]
         public long? UsedFreeLicense{ get; set; }
 
 

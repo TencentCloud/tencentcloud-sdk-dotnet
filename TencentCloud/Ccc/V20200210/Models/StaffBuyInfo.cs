@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaffBuyInfo : AbstractModel
+    public class StaffBuyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 购买座席数量
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public long? Num{ get; set; }
 
         /// <summary>
         /// 购买时间戳
         /// </summary>
-        [JsonProperty("BuyTime")]
+        [Newtonsoft.Json.JsonProperty("BuyTime")]
         public long? BuyTime{ get; set; }
 
         /// <summary>
         /// 截止时间戳
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 购买办公电话数量
         /// </summary>
-        [JsonProperty("SipNum")]
+        [Newtonsoft.Json.JsonProperty("SipNum")]
         public long? SipNum{ get; set; }
 
 

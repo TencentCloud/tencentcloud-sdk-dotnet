@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AclConfig : AbstractModel
+    public class AclConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> on：开启；</li>
         /// <li> off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 用户自定义规则。
         /// </summary>
-        [JsonProperty("AclUserRules")]
+        [Newtonsoft.Json.JsonProperty("AclUserRules")]
         public AclUserRule[] AclUserRules{ get; set; }
 
         /// <summary>
         /// 托管定制规则
         /// </summary>
-        [JsonProperty("Customizes")]
+        [Newtonsoft.Json.JsonProperty("Customizes")]
         public AclUserRule[] Customizes{ get; set; }
 
 

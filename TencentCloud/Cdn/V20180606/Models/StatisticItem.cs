@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatisticItem : AbstractModel
+    public class StatisticItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 封顶类型，累计用量total，瞬时用量moment
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 自动解封时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnBlockTime")]
+        [Newtonsoft.Json.JsonProperty("UnBlockTime")]
         public ulong? UnBlockTime{ get; set; }
 
         /// <summary>
         /// 带宽、流量阈值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BpsThreshold")]
+        [Newtonsoft.Json.JsonProperty("BpsThreshold")]
         public ulong? BpsThreshold{ get; set; }
 
         /// <summary>
         /// 关闭方式 返回404:RETURN_404
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CounterMeasure")]
+        [Newtonsoft.Json.JsonProperty("CounterMeasure")]
         public string CounterMeasure{ get; set; }
 
         /// <summary>
         /// 触发提醒阈值百分比
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlertPercentage")]
+        [Newtonsoft.Json.JsonProperty("AlertPercentage")]
         public ulong? AlertPercentage{ get; set; }
 
         /// <summary>
@@ -65,21 +63,21 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// off：关闭
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlertSwitch")]
+        [Newtonsoft.Json.JsonProperty("AlertSwitch")]
         public string AlertSwitch{ get; set; }
 
         /// <summary>
         /// 指标类型，流量flux或带宽bandwidth
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 检测周期，单位分钟，60或1440
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cycle")]
+        [Newtonsoft.Json.JsonProperty("Cycle")]
         public ulong? Cycle{ get; set; }
 
         /// <summary>
@@ -88,7 +86,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// off：关闭
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
 

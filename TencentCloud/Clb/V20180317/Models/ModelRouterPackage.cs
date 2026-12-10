@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelRouterPackage : AbstractModel
+    public class ModelRouterPackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由资源包总容量</p>
         /// </summary>
-        [JsonProperty("CapacitySize")]
+        [Newtonsoft.Json.JsonProperty("CapacitySize")]
         public string CapacitySize{ get; set; }
 
         /// <summary>
         /// <p>模型路由资源包总余量</p>
         /// </summary>
-        [JsonProperty("CapacityRemain")]
+        [Newtonsoft.Json.JsonProperty("CapacityRemain")]
         public string CapacityRemain{ get; set; }
 
         /// <summary>
         /// <p>模型路由资源包容量精确值</p>
         /// </summary>
-        [JsonProperty("CapacitySizePrecise")]
+        [Newtonsoft.Json.JsonProperty("CapacitySizePrecise")]
         public string CapacitySizePrecise{ get; set; }
 
         /// <summary>
         /// <p>模型路由资源包总余量精确值</p>
         /// </summary>
-        [JsonProperty("CapacityRemainPrecise")]
+        [Newtonsoft.Json.JsonProperty("CapacityRemainPrecise")]
         public string CapacityRemainPrecise{ get; set; }
 
         /// <summary>
         /// <p>模型路由资源包设置用尽续购标志位 0:未设置 1:用尽到期新购</p><p>取值范围：[0, 1]</p>
         /// </summary>
-        [JsonProperty("AutoPurchaseFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoPurchaseFlag")]
         public ulong? AutoPurchaseFlag{ get; set; }
 
         /// <summary>
         /// <p>模型路由资源包Id</p>
         /// </summary>
-        [JsonProperty("ModelRouterResourcePackageId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterResourcePackageId")]
         public string ModelRouterResourcePackageId{ get; set; }
 
         /// <summary>
         /// <p>模型路由资源包创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>模型路由资源包抵扣开始时间</p>
         /// </summary>
-        [JsonProperty("DeductionStartTime")]
+        [Newtonsoft.Json.JsonProperty("DeductionStartTime")]
         public string DeductionStartTime{ get; set; }
 
         /// <summary>
         /// <p>模型路由资源包抵扣截止时间</p>
         /// </summary>
-        [JsonProperty("DeductionEndTime")]
+        [Newtonsoft.Json.JsonProperty("DeductionEndTime")]
         public string DeductionEndTime{ get; set; }
 
         /// <summary>
         /// <p>模型路由资源包失效时间</p>
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// <p>模型路由资源包状态</p><p>枚举值：</p><ul><li>0： 有效</li><li>1： 已退款</li><li>2： 已过期</li><li>3： 已用完</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

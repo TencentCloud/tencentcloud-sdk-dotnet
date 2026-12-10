@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Chat : AbstractModel
+    public class Chat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>聊天文本内容，不含HTML、不含昵称，限2000字符</p>
         /// </summary>
-        [JsonProperty("ChatText")]
+        [Newtonsoft.Json.JsonProperty("ChatText")]
         public string ChatText{ get; set; }
 
         /// <summary>
         /// <p>频道类型，枚举值：world-世界 / guild-公会 / single-单聊 / other-其他</p>
         /// </summary>
-        [JsonProperty("ChannelType")]
+        [Newtonsoft.Json.JsonProperty("ChannelType")]
         public string ChannelType{ get; set; }
 
         /// <summary>
         /// <p>群/频道唯一ID（单聊时为空）</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>群/频道名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>群主/管理员ID</p>
         /// </summary>
-        [JsonProperty("GroupAdministrator")]
+        [Newtonsoft.Json.JsonProperty("GroupAdministrator")]
         public string GroupAdministrator{ get; set; }
 
 

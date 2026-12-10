@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeQaOutput : AbstractModel
+    public class KnowledgeQaOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输出方式 1：流式 2：非流式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public ulong? Method{ get; set; }
 
         /// <summary>
         /// 通用模型回复
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UseGeneralKnowledge")]
+        [Newtonsoft.Json.JsonProperty("UseGeneralKnowledge")]
         public bool? UseGeneralKnowledge{ get; set; }
 
         /// <summary>
         /// 未知回复语，300字符以内
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BareAnswer")]
+        [Newtonsoft.Json.JsonProperty("BareAnswer")]
         public string BareAnswer{ get; set; }
 
         /// <summary>
         /// 是否展示问题澄清开关
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShowQuestionClarify")]
+        [Newtonsoft.Json.JsonProperty("ShowQuestionClarify")]
         public bool? ShowQuestionClarify{ get; set; }
 
         /// <summary>
         /// 是否打开问题澄清
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UseQuestionClarify")]
+        [Newtonsoft.Json.JsonProperty("UseQuestionClarify")]
         public bool? UseQuestionClarify{ get; set; }
 
         /// <summary>
         /// 问题澄清关键词列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QuestionClarifyKeywords")]
+        [Newtonsoft.Json.JsonProperty("QuestionClarifyKeywords")]
         public string[] QuestionClarifyKeywords{ get; set; }
 
         /// <summary>
         /// 是否打开推荐问题开关
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UseRecommended")]
+        [Newtonsoft.Json.JsonProperty("UseRecommended")]
         public bool? UseRecommended{ get; set; }
 
         /// <summary>
         /// 推荐问模式，0.结合知识库&对话历史推荐问题Prompt(默认) 1.仅结合知识库输出推荐问的prompt
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecommendedPromptMode")]
+        [Newtonsoft.Json.JsonProperty("RecommendedPromptMode")]
         public ulong? RecommendedPromptMode{ get; set; }
 
         /// <summary>
         /// 输入框按钮配置
         /// </summary>
-        [JsonProperty("InputBoxConfig")]
+        [Newtonsoft.Json.JsonProperty("InputBoxConfig")]
         public InputBoxConfig InputBoxConfig{ get; set; }
 
 

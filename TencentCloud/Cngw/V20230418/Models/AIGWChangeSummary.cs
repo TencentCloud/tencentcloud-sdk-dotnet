@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWChangeSummary : AbstractModel
+    public class AIGWChangeSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>破坏性变更数</p>
         /// </summary>
-        [JsonProperty("Breaking")]
+        [Newtonsoft.Json.JsonProperty("Breaking")]
         public ulong? Breaking{ get; set; }
 
         /// <summary>
         /// <p>兼容性变更数</p>
         /// </summary>
-        [JsonProperty("Compatible")]
+        [Newtonsoft.Json.JsonProperty("Compatible")]
         public ulong? Compatible{ get; set; }
 
 

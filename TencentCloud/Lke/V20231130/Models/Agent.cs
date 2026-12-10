@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Agent : AbstractModel
+    public class Agent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AgentID
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// WorkflowID，非空则当前Agent从workflow转换而来
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Agent名称，同一个应用内，Agent名称不能重复
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Agent图标url
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// Agent指令；当该Agent被调用时，将作为“系统提示词”使用，描述Agent应执行的操作和响应方式
         /// </summary>
-        [JsonProperty("Instructions")]
+        [Newtonsoft.Json.JsonProperty("Instructions")]
         public string Instructions{ get; set; }
 
         /// <summary>
         /// 当Agent作为转交目标时的描述，用于让其他Agent的LLM理解其功能和转交时机
         /// </summary>
-        [JsonProperty("HandoffDescription")]
+        [Newtonsoft.Json.JsonProperty("HandoffDescription")]
         public string HandoffDescription{ get; set; }
 
         /// <summary>
         /// Agent可转交的子AgentId列表
         /// </summary>
-        [JsonProperty("Handoffs")]
+        [Newtonsoft.Json.JsonProperty("Handoffs")]
         public string[] Handoffs{ get; set; }
 
         /// <summary>
         /// Agent调用LLM时使用的模型配置
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public AgentModelInfo Model{ get; set; }
 
         /// <summary>
         /// Agent可使用的工具列表
         /// </summary>
-        [JsonProperty("Tools")]
+        [Newtonsoft.Json.JsonProperty("Tools")]
         public AgentToolInfo[] Tools{ get; set; }
 
         /// <summary>
         /// Agent可使用的插件列表
         /// </summary>
-        [JsonProperty("Plugins")]
+        [Newtonsoft.Json.JsonProperty("Plugins")]
         public AgentPluginInfo[] Plugins{ get; set; }
 
         /// <summary>
         /// 当前Agent是否是启动Agent
         /// </summary>
-        [JsonProperty("IsStartingAgent")]
+        [Newtonsoft.Json.JsonProperty("IsStartingAgent")]
         public bool? IsStartingAgent{ get; set; }
 
         /// <summary>
         /// Agent类型; 0: 未指定类型; 1: 知识库检索Agent
         /// </summary>
-        [JsonProperty("AgentType")]
+        [Newtonsoft.Json.JsonProperty("AgentType")]
         public ulong? AgentType{ get; set; }
 
         /// <summary>
         /// 0 自由转交，1 计划与执行
         /// </summary>
-        [JsonProperty("AgentMode")]
+        [Newtonsoft.Json.JsonProperty("AgentMode")]
         public long? AgentMode{ get; set; }
 
         /// <summary>
         /// 高级设置
         /// </summary>
-        [JsonProperty("AdvancedConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvancedConfig")]
         public AgentAdvancedConfig AdvancedConfig{ get; set; }
 
         /// <summary>
         /// 工具数量上限
         /// </summary>
-        [JsonProperty("MaxToolCount")]
+        [Newtonsoft.Json.JsonProperty("MaxToolCount")]
         public long? MaxToolCount{ get; set; }
 
 

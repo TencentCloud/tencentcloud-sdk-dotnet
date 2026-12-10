@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectGroupDomainInfo : AbstractModel
+    public class ProtectGroupDomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 防护对象组中绑定的域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 防护对象组中绑定的域名对应所属的实例信息，一个域名可能存在多个实例中
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public InstanceBriefInfo[] Instances{ get; set; }
 
 

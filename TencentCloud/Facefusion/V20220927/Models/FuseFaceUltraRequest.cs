@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FuseFaceUltraRequest : AbstractModel
+    public class FuseFaceUltraRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回融合结果图片方式（url 或 base64) ，二选一。url有效期为1天。
         /// </summary>
-        [JsonProperty("RspImgType")]
+        [Newtonsoft.Json.JsonProperty("RspImgType")]
         public string RspImgType{ get; set; }
 
         /// <summary>
         /// 用户人脸图片、素材模板图的人脸位置信息。主要用于素材模版中人脸以及用作融合的用户人脸相关信息，两种人脸都需要提供人脸图片，可选择提供人脸框位置，具体见MergeInfo说明 
         /// 目前最多支持融合模板图片中的6张人脸。
         /// </summary>
-        [JsonProperty("MergeInfos")]
+        [Newtonsoft.Json.JsonProperty("MergeInfos")]
         public MergeInfo[] MergeInfos{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// ●图片大小限制：base64 编码后大小不可超过10M， url不超过20M。
         /// ●图片格式：支持jpg或png
         /// </summary>
-        [JsonProperty("ModelUrl")]
+        [Newtonsoft.Json.JsonProperty("ModelUrl")]
         public string ModelUrl{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// ●图片大小限制：base64 编码后大小不可超过10M， url不超过20M。
         /// ●支持图片格式：支持jpg或png
         /// </summary>
-        [JsonProperty("ModelImage")]
+        [Newtonsoft.Json.JsonProperty("ModelImage")]
         public string ModelImage{ get; set; }
 
         /// <summary>
         /// 图片人脸融合（专业版）效果参数。可用于设置拉脸、人脸增强、磨皮、牙齿增强、妆容迁移等融合效果参数，生成理想的融合效果。不传默认使用接口推荐值。具体见FusionUltraParam说明
         /// </summary>
-        [JsonProperty("FusionUltraParam")]
+        [Newtonsoft.Json.JsonProperty("FusionUltraParam")]
         public FusionUltraParam FusionUltraParam{ get; set; }
 
         /// <summary>
@@ -70,14 +68,14 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// 其他数值：默认按1处理。
         /// 建议您使用显著标识来提示结果图使用了人脸融合技术，是AI合成的图片。
         /// </summary>
-        [JsonProperty("LogoAdd")]
+        [Newtonsoft.Json.JsonProperty("LogoAdd")]
         public long? LogoAdd{ get; set; }
 
         /// <summary>
         /// 标识内容设置。
         /// 默认在融合结果图右下角添加“本图片为AI合成图片”字样，您可根据自身需要替换为其他的Logo图片。
         /// </summary>
-        [JsonProperty("LogoParam")]
+        [Newtonsoft.Json.JsonProperty("LogoParam")]
         public LogoParam LogoParam{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// 5：影视级场景，高分辨率，对闭眼和遮挡更友好。
         /// 6：影视级场景，高分辨率，极高人脸相似度，可用于电商照片、证件照、文旅照片等场景。
         /// </summary>
-        [JsonProperty("SwapModelType")]
+        [Newtonsoft.Json.JsonProperty("SwapModelType")]
         public long? SwapModelType{ get; set; }
 
 

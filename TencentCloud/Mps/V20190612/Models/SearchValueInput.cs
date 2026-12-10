@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchValueInput : AbstractModel
+    public class SearchValueInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检索输入的类型，目前支持：
         /// Text：文本检索
         /// </summary>
-        [JsonProperty("SearchValueType")]
+        [Newtonsoft.Json.JsonProperty("SearchValueType")]
         public string SearchValueType{ get; set; }
 
         /// <summary>
         /// 当SearchValueType为Text时有效且必填，用于检索视频的文本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextInput")]
+        [Newtonsoft.Json.JsonProperty("TextInput")]
         public string TextInput{ get; set; }
 
 

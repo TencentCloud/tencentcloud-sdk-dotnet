@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TestData : AbstractModel
+    public class TestData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 测试数据集所在的文件名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 测试数据集是否分片
         /// </summary>
-        [JsonProperty("Split")]
+        [Newtonsoft.Json.JsonProperty("Split")]
         public bool? Split{ get; set; }
 
         /// <summary>
         /// 首行是否为参数名
         /// </summary>
-        [JsonProperty("HeaderInFile")]
+        [Newtonsoft.Json.JsonProperty("HeaderInFile")]
         public bool? HeaderInFile{ get; set; }
 
         /// <summary>
         /// 参数名数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeaderColumns")]
+        [Newtonsoft.Json.JsonProperty("HeaderColumns")]
         public string[] HeaderColumns{ get; set; }
 
         /// <summary>
         /// 文件行数
         /// </summary>
-        [JsonProperty("LineCount")]
+        [Newtonsoft.Json.JsonProperty("LineCount")]
         public long? LineCount{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 文件字节数
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 头部数据行
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeadLines")]
+        [Newtonsoft.Json.JsonProperty("HeadLines")]
         public string[] HeadLines{ get; set; }
 
         /// <summary>
         /// 尾部数据行
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TailLines")]
+        [Newtonsoft.Json.JsonProperty("TailLines")]
         public string[] TailLines{ get; set; }
 
         /// <summary>
         /// 文件类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 文件 ID
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
 

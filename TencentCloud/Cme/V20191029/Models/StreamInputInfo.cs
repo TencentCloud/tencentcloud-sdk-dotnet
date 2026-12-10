@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamInputInfo : AbstractModel
+    public class StreamInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,28 +28,28 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>LivePull ：直播拉流；</li>
         /// <li>RtmpPush ： 直播推流。</li>
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
         /// <summary>
         /// 点播拉流信息，当 InputType = VodPull 时必填。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VodPullInputInfo")]
+        [Newtonsoft.Json.JsonProperty("VodPullInputInfo")]
         public VodPullInputInfo VodPullInputInfo{ get; set; }
 
         /// <summary>
         /// 直播拉流信息，当 InputType = LivePull  时必填。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LivePullInputInfo")]
+        [Newtonsoft.Json.JsonProperty("LivePullInputInfo")]
         public LivePullInputInfo LivePullInputInfo{ get; set; }
 
         /// <summary>
         /// 直播推流信息，当 InputType = RtmpPush 时必填。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RtmpPushInputInfo")]
+        [Newtonsoft.Json.JsonProperty("RtmpPushInputInfo")]
         public RtmpPushInputInfo RtmpPushInputInfo{ get; set; }
 
 

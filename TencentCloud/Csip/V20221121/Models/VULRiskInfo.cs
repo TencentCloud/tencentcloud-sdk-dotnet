@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VULRiskInfo : AbstractModel
+    public class VULRiskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 修复建议
         /// </summary>
-        [JsonProperty("Fix")]
+        [Newtonsoft.Json.JsonProperty("Fix")]
         public string Fix{ get; set; }
 
         /// <summary>
         /// 技术参考/参考链接
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public string References{ get; set; }
 
         /// <summary>
         /// 漏洞描述
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// 受影响组件
         /// </summary>
-        [JsonProperty("ImpactComponent")]
+        [Newtonsoft.Json.JsonProperty("ImpactComponent")]
         public VulImpactComponentInfo[] ImpactComponent{ get; set; }
 
 

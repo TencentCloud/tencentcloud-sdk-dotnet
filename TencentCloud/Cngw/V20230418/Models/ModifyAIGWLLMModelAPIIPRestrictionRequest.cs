@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAIGWLLMModelAPIIPRestrictionRequest : AbstractModel
+    public class ModifyAIGWLLMModelAPIIPRestrictionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例id</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>模型 API ID</p>
         /// </summary>
-        [JsonProperty("ModelAPIId")]
+        [Newtonsoft.Json.JsonProperty("ModelAPIId")]
         public string ModelAPIId{ get; set; }
 
         /// <summary>
         /// <p>是否启用 IP 黑白名单。省略时默认启用；传 false 表示关闭。启用时须同时传入 RestrictionType 和 AddressList。</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>限制类型</p><p>枚举值：</p><ul><li>whiteList： 白名单</li><li>blackList： 黑名单</li></ul>
         /// </summary>
-        [JsonProperty("RestrictionType")]
+        [Newtonsoft.Json.JsonProperty("RestrictionType")]
         public string RestrictionType{ get; set; }
 
         /// <summary>
         /// <p>IP 或 CIDR 列表，每项须为合法 IP/CIDR（支持 IPv4/IPv6），长度 [1,400]</p>
         /// </summary>
-        [JsonProperty("AddressList")]
+        [Newtonsoft.Json.JsonProperty("AddressList")]
         public string[] AddressList{ get; set; }
 
 

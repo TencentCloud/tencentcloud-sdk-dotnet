@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetDetectIpState : AbstractModel
+    public class NetDetectIpState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 探测目的IPv4地址。
         /// </summary>
-        [JsonProperty("DetectDestinationIp")]
+        [Newtonsoft.Json.JsonProperty("DetectDestinationIp")]
         public string DetectDestinationIp{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// -3：IN ACL丢包；
         /// -4：其他错误；
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// 时延，单位毫秒
         /// </summary>
-        [JsonProperty("Delay")]
+        [Newtonsoft.Json.JsonProperty("Delay")]
         public ulong? Delay{ get; set; }
 
         /// <summary>
         /// 丢包率
         /// </summary>
-        [JsonProperty("PacketLossRate")]
+        [Newtonsoft.Json.JsonProperty("PacketLossRate")]
         public ulong? PacketLossRate{ get; set; }
 
 

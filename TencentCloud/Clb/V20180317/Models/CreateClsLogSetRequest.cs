@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClsLogSetRequest : AbstractModel
+    public class CreateClsLogSetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志集的名字，不能和cls其他日志集重名。不填默认为clb_logset。
         /// </summary>
-        [JsonProperty("LogsetName")]
+        [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
         /// <summary>
         /// 日志集的保存周期，单位：天。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         [System.Obsolete]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// 日志集类型，ACCESS：访问日志，HEALTH：健康检查日志，默认ACCESS。
         /// </summary>
-        [JsonProperty("LogsetType")]
+        [Newtonsoft.Json.JsonProperty("LogsetType")]
         public string LogsetType{ get; set; }
 
 

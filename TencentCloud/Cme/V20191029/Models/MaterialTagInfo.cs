@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaterialTagInfo : AbstractModel
+    public class MaterialTagInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签类型，取值为：
         /// <li>PRESET：预置标签。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 标签 Id 。当标签类型为 PRESET 时，标签 Id 为预置标签 Id 。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 标签名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

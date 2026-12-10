@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDocToVideoTaskStatusInput : AbstractModel
+    public class ModifyDocToVideoTaskStatusInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>修改动作类型。</p><p>枚举值：</p><ul><li>confirm： 确认已完成阶段并推进下一阶段</li><li>regenerate： 重新生成指定阶段</li></ul>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>修改目标阶段。</p><p>枚举值：</p><ul><li>STAGE_1：<br>Action=confirm 时：确认大纲、继续生成后续配音、动画效果、字幕；<br>Action=regenerate 时：重新生成大纲。</li></ul><ul><li>STAGE_2：<br>Action=confirm 时：确认生成的配音、动画效果、字幕，生成最终成片；<br>Action=regenerate 时：重新生成配音、动画效果、字幕。</li></ul>
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public string Stage{ get; set; }
 
         /// <summary>
         /// <p>需要进行修改的目标任务 ID。</p>
         /// </summary>
-        [JsonProperty("SourceTaskId")]
+        [Newtonsoft.Json.JsonProperty("SourceTaskId")]
         public string SourceTaskId{ get; set; }
 
         /// <summary>
         /// <p>重新生成参数。</p><p>仅 Action=regenerate 时必填。</p>
         /// </summary>
-        [JsonProperty("Regenerate")]
+        [Newtonsoft.Json.JsonProperty("Regenerate")]
         public DocToVideoRegenerateInput Regenerate{ get; set; }
 
 

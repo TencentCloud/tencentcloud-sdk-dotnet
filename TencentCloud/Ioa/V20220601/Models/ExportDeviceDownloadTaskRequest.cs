@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportDeviceDownloadTaskRequest : AbstractModel
+    public class ExportDeviceDownloadTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 系统类型（0: win，1：linux，2: mac，4：android，5：ios，-1：全系统（SaaS一体化版本） ； 不传默认为0）(只支持32位)
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public long? OsType{ get; set; }
 
         /// <summary>
         /// 管理域实例ID，用于CAM管理域权限分配。若企业未进行管理域的划分，可直接传入根域"1"，此时表示针对当前企业的全部设备和账号进行接口CRUD，具体CRUD的影响范围限制于相应接口的入参。
         /// </summary>
-        [JsonProperty("DomainInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DomainInstanceId")]
         public string DomainInstanceId{ get; set; }
 
         /// <summary>
         /// 分组id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         ///  在线状态 2 在线 0，1 离线
         /// </summary>
-        [JsonProperty("OnlineStatus")]
+        [Newtonsoft.Json.JsonProperty("OnlineStatus")]
         public long? OnlineStatus{ get; set; }
 
         /// <summary>
         /// 导出顺序，接口返回的数据字段
         /// </summary>
-        [JsonProperty("ExportOrder")]
+        [Newtonsoft.Json.JsonProperty("ExportOrder")]
         public string ExportOrder{ get; set; }
 
         /// <summary>
         ///  导出类型， 0：终端树；7:硬件信息列表导出；
         /// </summary>
-        [JsonProperty("ExportType")]
+        [Newtonsoft.Json.JsonProperty("ExportType")]
         public long? ExportType{ get; set; }
 
         /// <summary>
         /// 过滤条件。同DescribeDevices接口
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public Condition Condition{ get; set; }
 
 

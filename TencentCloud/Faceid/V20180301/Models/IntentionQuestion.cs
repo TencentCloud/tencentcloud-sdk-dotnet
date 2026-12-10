@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntentionQuestion : AbstractModel
+    public class IntentionQuestion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当选择语音问答模式时，系统自动播报的问题文本。
         /// - 最大长度为250个字符。
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 传入后可自动判断用户回答文本是否在标准文本列表中。
         /// - 列表长度最大为50，单个答案长度限制10个字符。
         /// </summary>
-        [JsonProperty("Answers")]
+        [Newtonsoft.Json.JsonProperty("Answers")]
         public string[] Answers{ get; set; }
 
 

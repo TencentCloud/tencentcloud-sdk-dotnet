@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneResource : AbstractModel
+    public class ZoneResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主可用区
         /// </summary>
-        [JsonProperty("MasterZone")]
+        [Newtonsoft.Json.JsonProperty("MasterZone")]
         public string MasterZone{ get; set; }
 
 

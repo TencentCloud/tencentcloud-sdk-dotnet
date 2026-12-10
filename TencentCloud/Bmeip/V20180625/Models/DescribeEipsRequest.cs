@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEipsRequest : AbstractModel
+    public class DescribeEipsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EIP实例ID列表
         /// </summary>
-        [JsonProperty("EipIds")]
+        [Newtonsoft.Json.JsonProperty("EipIds")]
         public string[] EipIds{ get; set; }
 
         /// <summary>
         /// EIP IP 列表
         /// </summary>
-        [JsonProperty("Eips")]
+        [Newtonsoft.Json.JsonProperty("Eips")]
         public string[] Eips{ get; set; }
 
         /// <summary>
         /// 主机实例ID 列表
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// EIP名称,模糊匹配
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// 状态列表, 默认所有
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long?[] Status{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回EIP数量，默认 20, 最大值 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 排序字段，支持： EipId,Eip,Status, InstanceId,CreatedAt
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序方式 0:递增 1:递减(默认)
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// 计费模式,流量：flow，带宽：bandwidth
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// EIP归属VpcId，例如vpc-k7j1t2x1
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 绑定类型，-1：未绑定，0：物理机，1：nat网关，2：虚拟IP, 3:托管机器
         /// </summary>
-        [JsonProperty("BindTypes")]
+        [Newtonsoft.Json.JsonProperty("BindTypes")]
         public long?[] BindTypes{ get; set; }
 
         /// <summary>
         /// 独占标志，0：共享，1：独占
         /// </summary>
-        [JsonProperty("ExclusiveTag")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveTag")]
         public long? ExclusiveTag{ get; set; }
 
         /// <summary>
         /// EIP ACL实例ID
         /// </summary>
-        [JsonProperty("AclId")]
+        [Newtonsoft.Json.JsonProperty("AclId")]
         public string AclId{ get; set; }
 
         /// <summary>
         /// 搜索条件，是否绑定了EIP ACL， 0：未绑定，1：绑定
         /// </summary>
-        [JsonProperty("BindAcl")]
+        [Newtonsoft.Json.JsonProperty("BindAcl")]
         public long? BindAcl{ get; set; }
 
 

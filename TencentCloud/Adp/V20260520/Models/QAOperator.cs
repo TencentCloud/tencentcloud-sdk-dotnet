@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QAOperator : AbstractModel
+    public class QAOperator : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>修改人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Modifier")]
+        [Newtonsoft.Json.JsonProperty("Modifier")]
         public Operator Modifier{ get; set; }
 
         /// <summary>
         /// <p>操作权限</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public QAPermission Permission{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindRsRequest : AbstractModel
+    public class UnbindRsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Eip实例ID
         /// </summary>
-        [JsonProperty("EipId")]
+        [Newtonsoft.Json.JsonProperty("EipId")]
         public string EipId{ get; set; }
 
         /// <summary>
         /// 物理服务器实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

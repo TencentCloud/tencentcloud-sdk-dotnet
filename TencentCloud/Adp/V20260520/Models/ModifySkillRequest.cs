@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySkillRequest : AbstractModel
+    public class ModifySkillRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SkillId</p>
         /// </summary>
-        [JsonProperty("SkillId")]
+        [Newtonsoft.Json.JsonProperty("SkillId")]
         public string SkillId{ get; set; }
 
         /// <summary>
         /// <p>空间ID</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>skill描述</p>
         /// </summary>
-        [JsonProperty("DisplayDescription")]
+        [Newtonsoft.Json.JsonProperty("DisplayDescription")]
         public string DisplayDescription{ get; set; }
 
         /// <summary>
         /// <p>skill名称</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>skill包文件地址（zip）；传入则触发新版本生成，需与SkillVersion、UpdateDescription配套传入</p>
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// <p>图标地址</p>
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// <p>skill版本号（与FileUrl配套传入）</p>
         /// </summary>
-        [JsonProperty("SkillVersion")]
+        [Newtonsoft.Json.JsonProperty("SkillVersion")]
         public string SkillVersion{ get; set; }
 
         /// <summary>
         /// <p>版本变更说明（与FileUrl配套传入）</p>
         /// </summary>
-        [JsonProperty("UpdateDescription")]
+        [Newtonsoft.Json.JsonProperty("UpdateDescription")]
         public string UpdateDescription{ get; set; }
 
 

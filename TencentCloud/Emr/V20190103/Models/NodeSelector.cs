@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeSelector : AbstractModel
+    public class NodeSelector : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pod强制调度节点选择条件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeSelectorTerms")]
+        [Newtonsoft.Json.JsonProperty("NodeSelectorTerms")]
         public NodeSelectorTerm[] NodeSelectorTerms{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthCheckConfig : AbstractModel
+    public class HealthCheckConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 探测模式，默认值NQA，不可修改。
         /// </summary>
-        [JsonProperty("ProbeType")]
+        [Newtonsoft.Json.JsonProperty("ProbeType")]
         public string ProbeType{ get; set; }
 
         /// <summary>
         /// 探测间隔，腾讯云两次健康检查间隔时间，范围【1000-5000】，单位ms。
         /// </summary>
-        [JsonProperty("ProbeInterval")]
+        [Newtonsoft.Json.JsonProperty("ProbeInterval")]
         public long? ProbeInterval{ get; set; }
 
         /// <summary>
         /// 探测次数，连续N次健康检查失败后执行路由切换，范围【3-8】，单位次。
         /// </summary>
-        [JsonProperty("ProbeThreshold")]
+        [Newtonsoft.Json.JsonProperty("ProbeThreshold")]
         public long? ProbeThreshold{ get; set; }
 
         /// <summary>
         /// 探测超时时间，范围【10-5000】，单位ms。
         /// </summary>
-        [JsonProperty("ProbeTimeout")]
+        [Newtonsoft.Json.JsonProperty("ProbeTimeout")]
         public long? ProbeTimeout{ get; set; }
 
 

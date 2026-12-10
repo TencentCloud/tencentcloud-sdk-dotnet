@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyZone : AbstractModel
+    public class ProxyZone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// proxy节点可用区
         /// </summary>
-        [JsonProperty("ProxyNodeZone")]
+        [Newtonsoft.Json.JsonProperty("ProxyNodeZone")]
         public string ProxyNodeZone{ get; set; }
 
         /// <summary>
         /// proxy节点数量
         /// </summary>
-        [JsonProperty("ProxyNodeCount")]
+        [Newtonsoft.Json.JsonProperty("ProxyNodeCount")]
         public long? ProxyNodeCount{ get; set; }
 
 

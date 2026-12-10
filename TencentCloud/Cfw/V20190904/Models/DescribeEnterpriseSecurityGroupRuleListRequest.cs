@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEnterpriseSecurityGroupRuleListRequest : AbstractModel
+    public class DescribeEnterpriseSecurityGroupRuleListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页每页数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页当前页
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 启用状态 1启用 0 未启用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 规则下发方式筛选  1 新规则和延迟下发  2  仅看新规则  
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public long? Filter{ get; set; }
 
         /// <summary>
         /// 查询条件
         /// </summary>
-        [JsonProperty("SearchValue")]
+        [Newtonsoft.Json.JsonProperty("SearchValue")]
         public string SearchValue{ get; set; }
 
         /// <summary>
         /// 查询条件新
         /// </summary>
-        [JsonProperty("SearchFilters")]
+        [Newtonsoft.Json.JsonProperty("SearchFilters")]
         public CommonFilter[] SearchFilters{ get; set; }
 
 

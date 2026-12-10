@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageConfigResponse : AbstractModel
+    public class DescribeImageConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// WebpAdapter配置
         /// </summary>
-        [JsonProperty("WebpAdapter")]
+        [Newtonsoft.Json.JsonProperty("WebpAdapter")]
         public WebpAdapter WebpAdapter{ get; set; }
 
         /// <summary>
         /// TpgAdapter配置
         /// </summary>
-        [JsonProperty("TpgAdapter")]
+        [Newtonsoft.Json.JsonProperty("TpgAdapter")]
         public TpgAdapter TpgAdapter{ get; set; }
 
         /// <summary>
         /// GuetzliAdapter配置
         /// </summary>
-        [JsonProperty("GuetzliAdapter")]
+        [Newtonsoft.Json.JsonProperty("GuetzliAdapter")]
         public GuetzliAdapter GuetzliAdapter{ get; set; }
 
         /// <summary>
         /// AvifAdapter配置项
         /// </summary>
-        [JsonProperty("AvifAdapter")]
+        [Newtonsoft.Json.JsonProperty("AvifAdapter")]
         public AvifAdapter AvifAdapter{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

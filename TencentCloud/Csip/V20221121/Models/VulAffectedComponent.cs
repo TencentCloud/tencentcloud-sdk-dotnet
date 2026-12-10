@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulAffectedComponent : AbstractModel
+    public class VulAffectedComponent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>组件id</p>
         /// </summary>
-        [JsonProperty("ComponentId")]
+        [Newtonsoft.Json.JsonProperty("ComponentId")]
         public ulong? ComponentId{ get; set; }
 
         /// <summary>
         /// <p>镜像层id</p>
         /// </summary>
-        [JsonProperty("LayerId")]
+        [Newtonsoft.Json.JsonProperty("LayerId")]
         public string LayerId{ get; set; }
 
         /// <summary>
         /// <p>组件名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>组件版本号</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>修复漏洞的版本号</p>
         /// </summary>
-        [JsonProperty("FixedVersion")]
+        [Newtonsoft.Json.JsonProperty("FixedVersion")]
         public string FixedVersion{ get; set; }
 
 

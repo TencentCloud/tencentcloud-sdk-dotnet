@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HttpsPackage : AbstractModel
+    public class HttpsPackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HTTPS请求包 Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// HTTPS请求包类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// HTTPS请求包大小（单位为：次）
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 已消耗HTTPS请求包（单位为：次）
         /// </summary>
-        [JsonProperty("SizeUsed")]
+        [Newtonsoft.Json.JsonProperty("SizeUsed")]
         public long? SizeUsed{ get; set; }
 
         /// <summary>
@@ -54,80 +52,80 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// expired：已过期
         /// disabled：未启用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// HTTPS请求包发放时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// HTTPS请求包生效时间
         /// </summary>
-        [JsonProperty("EnableTime")]
+        [Newtonsoft.Json.JsonProperty("EnableTime")]
         public string EnableTime{ get; set; }
 
         /// <summary>
         /// HTTPS请求包过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// HTTPS请求包来源
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// HTTPS请求包生命周期月数
         /// </summary>
-        [JsonProperty("LifeTimeMonth")]
+        [Newtonsoft.Json.JsonProperty("LifeTimeMonth")]
         public long? LifeTimeMonth{ get; set; }
 
         /// <summary>
         /// HTTPS请求包是否支持退费
         /// </summary>
-        [JsonProperty("RefundAvailable")]
+        [Newtonsoft.Json.JsonProperty("RefundAvailable")]
         public bool? RefundAvailable{ get; set; }
 
         /// <summary>
         /// HTTPS请求包类型id
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public long? ConfigId{ get; set; }
 
         /// <summary>
         /// HTTPS请求包实际生效时间
         /// </summary>
-        [JsonProperty("TrueEnableTime")]
+        [Newtonsoft.Json.JsonProperty("TrueEnableTime")]
         public string TrueEnableTime{ get; set; }
 
         /// <summary>
         /// HTTPS请求包实际过期时间
         /// </summary>
-        [JsonProperty("TrueExpireTime")]
+        [Newtonsoft.Json.JsonProperty("TrueExpireTime")]
         public string TrueExpireTime{ get; set; }
 
         /// <summary>
         /// HTTPS请求包生效区域 
         /// global：全球
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// HTTPS请求包是否续订
         /// </summary>
-        [JsonProperty("ContractExtension")]
+        [Newtonsoft.Json.JsonProperty("ContractExtension")]
         public bool? ContractExtension{ get; set; }
 
         /// <summary>
         /// HTTPS请求包是否支持续订
         /// </summary>
-        [JsonProperty("ExtensionAvailable")]
+        [Newtonsoft.Json.JsonProperty("ExtensionAvailable")]
         public bool? ExtensionAvailable{ get; set; }
 
         /// <summary>
@@ -137,14 +135,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 2：用完续订
         /// 3：到期或用完续订
         /// </summary>
-        [JsonProperty("ExtensionMode")]
+        [Newtonsoft.Json.JsonProperty("ExtensionMode")]
         public ulong? ExtensionMode{ get; set; }
 
         /// <summary>
         /// HTTPS请求包是否自动续订
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoExtension")]
+        [Newtonsoft.Json.JsonProperty("AutoExtension")]
         public bool? AutoExtension{ get; set; }
 
 

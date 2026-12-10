@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTDEMDialTaskRequest : AbstractModel
+    public class CreateTDEMDialTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>任务名称，最长 128 个字符</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>探测类型。取值说明：icmp、tcp。</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>执行时机。取值说明：realtime、after_request、after_error、after_slow、after_dns_slow。tcp 不能使用 after_dns_slow。</p>
         /// </summary>
-        [JsonProperty("ExecutionTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionTime")]
         public string ExecutionTime{ get; set; }
 
         /// <summary>
         /// <p>单次探测超时，单位毫秒。范围 1000 到 20000。</p>
         /// </summary>
-        [JsonProperty("TimeoutMs")]
+        [Newtonsoft.Json.JsonProperty("TimeoutMs")]
         public long? TimeoutMs{ get; set; }
 
         /// <summary>
         /// <p>探测周期，单位毫秒，必须大于 0。</p>
         /// </summary>
-        [JsonProperty("PeriodMs")]
+        [Newtonsoft.Json.JsonProperty("PeriodMs")]
         public long? PeriodMs{ get; set; }
 
         /// <summary>
         /// <p>发包次数。范围 3 到 40。</p>
         /// </summary>
-        [JsonProperty("PackageCount")]
+        [Newtonsoft.Json.JsonProperty("PackageCount")]
         public long? PackageCount{ get; set; }
 
         /// <summary>
         /// <p>任务状态。取值说明：active、paused。不传时默认为 active。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>监听域名。ExecutionTime 不是 realtime 时必填。</p>
         /// </summary>
-        [JsonProperty("WatchDomain")]
+        [Newtonsoft.Json.JsonProperty("WatchDomain")]
         public string WatchDomain{ get; set; }
 
         /// <summary>
         /// <p>拨测目标。域名、IP 或 ldns。after_dns_slow 固定为 ldns，其它时机必填。</p>
         /// </summary>
-        [JsonProperty("DialDomain")]
+        [Newtonsoft.Json.JsonProperty("DialDomain")]
         public string DialDomain{ get; set; }
 
         /// <summary>
         /// <p>TCP 端口，1 到 65535。Type 为 tcp 时必填。</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>实时拨测间隔，单位毫秒。ExecutionTime 为 realtime 时必填。取值说明：60000、300000、600000、900000、1800000、3600000。</p>
         /// </summary>
-        [JsonProperty("FrequencyMs")]
+        [Newtonsoft.Json.JsonProperty("FrequencyMs")]
         public long? FrequencyMs{ get; set; }
 
         /// <summary>
         /// <p>ICMP 包大小，单位字节。范围 32 到 1024。不传时默认 64。</p>
         /// </summary>
-        [JsonProperty("PackageSize")]
+        [Newtonsoft.Json.JsonProperty("PackageSize")]
         public long? PackageSize{ get; set; }
 
         /// <summary>
         /// <p>是否做路由追踪。取值说明：0 否，1 是。不传时为 0。</p>
         /// </summary>
-        [JsonProperty("NeedMTR")]
+        [Newtonsoft.Json.JsonProperty("NeedMTR")]
         public long? NeedMTR{ get; set; }
 
         /// <summary>
         /// <p>路由追踪超时，单位毫秒。NeedMTR 为 1 时必填。</p>
         /// </summary>
-        [JsonProperty("MTRTimeoutMs")]
+        [Newtonsoft.Json.JsonProperty("MTRTimeoutMs")]
         public long? MTRTimeoutMs{ get; set; }
 
         /// <summary>
         /// <p>路由追踪最大跳数。NeedMTR 为 1 时填写。</p>
         /// </summary>
-        [JsonProperty("MTRMaxHop")]
+        [Newtonsoft.Json.JsonProperty("MTRMaxHop")]
         public long? MTRMaxHop{ get; set; }
 
         /// <summary>
         /// <p>每一跳发包次数。范围 3 到 40。</p>
         /// </summary>
-        [JsonProperty("MTRPingCount")]
+        [Newtonsoft.Json.JsonProperty("MTRPingCount")]
         public long? MTRPingCount{ get; set; }
 
         /// <summary>
         /// <p>慢请求阈值，单位毫秒。after_slow、after_dns_slow 不传时默认 2000。</p>
         /// </summary>
-        [JsonProperty("SlowThresholdMs")]
+        [Newtonsoft.Json.JsonProperty("SlowThresholdMs")]
         public long? SlowThresholdMs{ get; set; }
 
         /// <summary>
         /// <p>错误类型过滤。after_error 时使用。</p>
         /// </summary>
-        [JsonProperty("ErrorType")]
+        [Newtonsoft.Json.JsonProperty("ErrorType")]
         public string ErrorType{ get; set; }
 
         /// <summary>
         /// <p>允许启动的客户端地区，逗号分隔，名称必须与分析页客户端地区完全一致。不传或空字符串表示不限制。</p>
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public string Regions{ get; set; }
 
         /// <summary>
         /// <p>允许启动的客户端运营商，逗号分隔，名称必须与分析页客户端运营商完全一致。不传或空字符串表示不限制。</p>
         /// </summary>
-        [JsonProperty("Operators")]
+        [Newtonsoft.Json.JsonProperty("Operators")]
         public string Operators{ get; set; }
 
         /// <summary>
         /// <p>允许启动的用户 ID，逗号分隔。不传或空字符串表示不限制。</p>
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string UserIds{ get; set; }
 
         /// <summary>
         /// <p>允许启动的设备 ID，逗号分隔。不传或空字符串表示不限制。</p>
         /// </summary>
-        [JsonProperty("DeviceIds")]
+        [Newtonsoft.Json.JsonProperty("DeviceIds")]
         public string DeviceIds{ get; set; }
 
 

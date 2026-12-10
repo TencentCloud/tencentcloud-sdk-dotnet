@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotPortraitRule : AbstractModel
+    public class BotPortraitRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,37 +27,37 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 本规则的ID。仅出参使用。
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// JS挑战的规则ID。默认所有规则不配置JS挑战。
         /// </summary>
-        [JsonProperty("AlgManagedIds")]
+        [Newtonsoft.Json.JsonProperty("AlgManagedIds")]
         public long?[] AlgManagedIds{ get; set; }
 
         /// <summary>
         /// 数字验证码的规则ID。默认所有规则不配置数字验证码。
         /// </summary>
-        [JsonProperty("CapManagedIds")]
+        [Newtonsoft.Json.JsonProperty("CapManagedIds")]
         public long?[] CapManagedIds{ get; set; }
 
         /// <summary>
         /// 观察的规则ID。默认所有规则不配置观察。
         /// </summary>
-        [JsonProperty("MonManagedIds")]
+        [Newtonsoft.Json.JsonProperty("MonManagedIds")]
         public long?[] MonManagedIds{ get; set; }
 
         /// <summary>
         /// 拦截的规则ID。默认所有规则不配置拦截。
         /// </summary>
-        [JsonProperty("DropManagedIds")]
+        [Newtonsoft.Json.JsonProperty("DropManagedIds")]
         public long?[] DropManagedIds{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineCalculatingStatisticsPolicyIDListResponse : AbstractModel
+    public class DescribeBaselineCalculatingStatisticsPolicyIDListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前统计计算中的系统父分类 ID 列表。</p>
         /// </summary>
-        [JsonProperty("SystemCategoryIDList")]
+        [Newtonsoft.Json.JsonProperty("SystemCategoryIDList")]
         public ulong?[] SystemCategoryIDList{ get; set; }
 
         /// <summary>
         /// <p>当前统计计算中的自定义策略 ID 列表。</p>
         /// </summary>
-        [JsonProperty("SelfDefinedPolicyIDList")]
+        [Newtonsoft.Json.JsonProperty("SelfDefinedPolicyIDList")]
         public ulong?[] SelfDefinedPolicyIDList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

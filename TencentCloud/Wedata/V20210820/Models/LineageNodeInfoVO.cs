@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineageNodeInfoVO : AbstractModel
+    public class LineageNodeInfoVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurrentResource")]
+        [Newtonsoft.Json.JsonProperty("CurrentResource")]
         public LineageResouce CurrentResource{ get; set; }
 
         /// <summary>
         /// 关系
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Relation")]
+        [Newtonsoft.Json.JsonProperty("Relation")]
         public LineageRelationVO Relation{ get; set; }
 
         /// <summary>
         /// 上游数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DownStreamCount")]
+        [Newtonsoft.Json.JsonProperty("DownStreamCount")]
         public long? DownStreamCount{ get; set; }
 
         /// <summary>
         /// 下游数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpStreamCount")]
+        [Newtonsoft.Json.JsonProperty("UpStreamCount")]
         public long? UpStreamCount{ get; set; }
 
         /// <summary>
         /// 上游节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentSet")]
+        [Newtonsoft.Json.JsonProperty("ParentSet")]
         public LineageNodeInfoVO[] ParentSet{ get; set; }
 
         /// <summary>
         /// 下游节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChildSet")]
+        [Newtonsoft.Json.JsonProperty("ChildSet")]
         public LineageNodeInfoVO[] ChildSet{ get; set; }
 
         /// <summary>
         /// 父/子节点是否展示上下游数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StreamCountFlag")]
+        [Newtonsoft.Json.JsonProperty("StreamCountFlag")]
         public bool? StreamCountFlag{ get; set; }
 
 

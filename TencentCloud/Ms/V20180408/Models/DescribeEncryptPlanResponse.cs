@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEncryptPlanResponse : AbstractModel
+    public class DescribeEncryptPlanResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台类型整型值  
         /// </summary>
-        [JsonProperty("PlatformType")]
+        [Newtonsoft.Json.JsonProperty("PlatformType")]
         public long? PlatformType{ get; set; }
 
         /// <summary>
         /// 平台类型描述 1.android加固   2.ios源码混淆  3.sdk加固  4.applet小程序加固
         /// </summary>
-        [JsonProperty("PlatformTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("PlatformTypeDesc")]
         public string PlatformTypeDesc{ get; set; }
 
         /// <summary>
         /// 1- 在线加固 2-输出工具加固
         /// </summary>
-        [JsonProperty("EncryptOpType")]
+        [Newtonsoft.Json.JsonProperty("EncryptOpType")]
         public long? EncryptOpType{ get; set; }
 
         /// <summary>
         /// 1- 在线加固 2-输出工具加固
         /// </summary>
-        [JsonProperty("EncryptOpTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("EncryptOpTypeDesc")]
         public string EncryptOpTypeDesc{ get; set; }
 
         /// <summary>
         /// 订单收费类型枚举值
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public long? OrderType{ get; set; }
 
         /// <summary>
         /// 订单收费类型描述
         /// </summary>
-        [JsonProperty("OrderTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("OrderTypeDesc")]
         public string OrderTypeDesc{ get; set; }
 
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 上次加固策略
         /// </summary>
-        [JsonProperty("AndroidPlan")]
+        [Newtonsoft.Json.JsonProperty("AndroidPlan")]
         public AndroidPlan AndroidPlan{ get; set; }
 
         /// <summary>
         /// 上次小程序加固策略
         /// </summary>
-        [JsonProperty("AppletPlan")]
+        [Newtonsoft.Json.JsonProperty("AppletPlan")]
         public AppletPlan AppletPlan{ get; set; }
 
         /// <summary>
         /// 上次ios源码混淆加固配置
         /// </summary>
-        [JsonProperty("IOSPlan")]
+        [Newtonsoft.Json.JsonProperty("IOSPlan")]
         public IOSPlan IOSPlan{ get; set; }
 
         /// <summary>
         /// 上次sdk加固配置
         /// </summary>
-        [JsonProperty("SDKPlan")]
+        [Newtonsoft.Json.JsonProperty("SDKPlan")]
         public SDKPlan SDKPlan{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

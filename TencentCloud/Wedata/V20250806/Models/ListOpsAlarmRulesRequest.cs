@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListOpsAlarmRulesRequest : AbstractModel
+    public class ListOpsAlarmRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 分页的页数，默认为1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页显示的条数，默认为20，最小值为1、最大值为200
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 监控对象类型, 任务维度监控： 可按照任务/工作流/项目来配置：1.任务、2.工作流、3.项目（默认为1.任务） 项目维度监控： 项目整体任务波动告警， 7：项目波动监控告警
         /// </summary>
-        [JsonProperty("MonitorObjectType")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectType")]
         public long? MonitorObjectType{ get; set; }
 
         /// <summary>
         /// 根据任务id查询告警规则
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -61,56 +59,56 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// projectFailureInstanceUpwardFluctuationAlarm： 当天失败实例数向上波动率超过阀值告警； projectSuccessInstanceDownwardFluctuationAlarm：当天成功实例数向下波动率超过阀值告警；
         /// 离线集成任务对账告警： reconciliationFailure： 离线对账任务失败告警 reconciliationOvertime： 离线对账任务运行超时告警 reconciliationMismatch： 数据对账任务不一致条数超过阀值告警
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public string AlarmType{ get; set; }
 
         /// <summary>
         /// 查询配置了对应告警级别的告警规则
         /// 告警级别 1.普通、2.重要、3.紧急
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public long? AlarmLevel{ get; set; }
 
         /// <summary>
         /// 查询配置对应告警接收人的告警规则
         /// </summary>
-        [JsonProperty("AlarmRecipientId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientId")]
         public string AlarmRecipientId{ get; set; }
 
         /// <summary>
         /// 根据告警规则id/规则名称查询对应的告警规则
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 告警规则创建人过滤
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// 告警规则创建时间范围起始时间, 格式如2025-08-17 00:00:00
         /// </summary>
-        [JsonProperty("CreateTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeFrom")]
         public string CreateTimeFrom{ get; set; }
 
         /// <summary>
         /// 告警规则创建时间范围结束时间，格式如"2025-08-26 23:59:59"
         /// </summary>
-        [JsonProperty("CreateTimeTo")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeTo")]
         public string CreateTimeTo{ get; set; }
 
         /// <summary>
         /// 最后更新时间过滤告警规则， 格式如"2025-08-26 00:00:00"
         /// </summary>
-        [JsonProperty("UpdateTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimeFrom")]
         public string UpdateTimeFrom{ get; set; }
 
         /// <summary>
         /// 最后更新时间过滤告警规则 格式如： "2025-08-26 23:59:59"
         /// </summary>
-        [JsonProperty("UpdateTimeTo")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimeTo")]
         public string UpdateTimeTo{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainCertInfo : AbstractModel
+    public class DomainCertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>证书Id。</p>
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public long? CertId{ get; set; }
 
         /// <summary>
         /// <p>证书名称。</p>
         /// </summary>
-        [JsonProperty("CertName")]
+        [Newtonsoft.Json.JsonProperty("CertName")]
         public string CertName{ get; set; }
 
         /// <summary>
         /// <p>描述信息。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>创建时间，UTC格式。<br>注：此字段为北京时间（UTC+8时区）。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>证书内容。</p>
         /// </summary>
-        [JsonProperty("HttpsCrt")]
+        [Newtonsoft.Json.JsonProperty("HttpsCrt")]
         public string HttpsCrt{ get; set; }
 
         /// <summary>
         /// <p>证书类型。<br>0：用户添加证书，<br>1：腾讯云托管证书。</p>
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public long? CertType{ get; set; }
 
         /// <summary>
         /// <p>证书过期时间，UTC格式。<br>注：此字段为北京时间（UTC+8时区）。</p>
         /// </summary>
-        [JsonProperty("CertExpireTime")]
+        [Newtonsoft.Json.JsonProperty("CertExpireTime")]
         public string CertExpireTime{ get; set; }
 
         /// <summary>
         /// <p>使用此证书的域名名称。</p>
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// <p>证书状态。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>证书本身标识的域名列表。<br>比如: [&quot;*.x.com&quot;]</p>
         /// </summary>
-        [JsonProperty("CertDomains")]
+        [Newtonsoft.Json.JsonProperty("CertDomains")]
         public string[] CertDomains{ get; set; }
 
         /// <summary>
         /// <p>腾讯云ssl的证书Id</p>
         /// </summary>
-        [JsonProperty("CloudCertId")]
+        [Newtonsoft.Json.JsonProperty("CloudCertId")]
         public string CloudCertId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCosIdentifyFileListRequest : AbstractModel
+    public class DescribeCosIdentifyFileListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>存储桶名</p>
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>筛选项</p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
         /// <summary>
         /// <p>0：没有识别结果 1：有识别结果</p>
         /// </summary>
-        [JsonProperty("ResultStatus")]
+        [Newtonsoft.Json.JsonProperty("ResultStatus")]
         public long? ResultStatus{ get; set; }
 
 

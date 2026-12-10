@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupApiUseStatistics : AbstractModel
+    public class GroupApiUseStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总调用数
         /// </summary>
-        [JsonProperty("TopStatusCode")]
+        [Newtonsoft.Json.JsonProperty("TopStatusCode")]
         public ApiUseStatisticsEntity[] TopStatusCode{ get; set; }
 
         /// <summary>
         /// 平均错误率
         /// </summary>
-        [JsonProperty("TopTimeCost")]
+        [Newtonsoft.Json.JsonProperty("TopTimeCost")]
         public ApiUseStatisticsEntity[] TopTimeCost{ get; set; }
 
         /// <summary>
         /// 分位值对象
         /// </summary>
-        [JsonProperty("Quantile")]
+        [Newtonsoft.Json.JsonProperty("Quantile")]
         public QuantileEntity Quantile{ get; set; }
 
 

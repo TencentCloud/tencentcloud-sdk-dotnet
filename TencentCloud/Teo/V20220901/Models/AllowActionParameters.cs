@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllowActionParameters : AbstractModel
+    public class AllowActionParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最小延迟响应时间，当配置为 0s 时，表示不延迟直接响应。支持的单位有：<li>s：秒，取值范围 0～5。</li>
         /// </summary>
-        [JsonProperty("MinDelayTime")]
+        [Newtonsoft.Json.JsonProperty("MinDelayTime")]
         public string MinDelayTime{ get; set; }
 
         /// <summary>
         /// 最大延迟响应时间，支持的单位有：<li>s：秒，取值范围 5～10。</li>
         /// </summary>
-        [JsonProperty("MaxDelayTime")]
+        [Newtonsoft.Json.JsonProperty("MaxDelayTime")]
         public string MaxDelayTime{ get; set; }
 
 

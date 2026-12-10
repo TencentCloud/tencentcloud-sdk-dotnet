@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckDefaultSubnetRequest : AbstractModel
+    public class CheckDefaultSubnetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子网所在的可用区ID，不同子网选择不同可用区可以做跨可用区灾备。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

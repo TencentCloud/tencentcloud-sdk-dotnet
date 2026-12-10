@@ -17,35 +17,33 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForwardLoadBalancerIdentification : AbstractModel
+    public class ForwardLoadBalancerIdentification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>负载均衡器ID</p>
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// <p>应用型负载均衡监听器 ID</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>转发规则ID，注意：针对七层监听器此参数必填</p>
         /// </summary>
-        [JsonProperty("LocationId")]
+        [Newtonsoft.Json.JsonProperty("LocationId")]
         public string LocationId{ get; set; }
 
         /// <summary>
         /// <p>监听器或转发路径需解绑的端口号列表。</p><p>取值范围：[1, 65535]</p><p>不传递该参数时，默认解绑指定监听器或转发路径关联的所有端口。</p>
         /// </summary>
-        [JsonProperty("PortList")]
+        [Newtonsoft.Json.JsonProperty("PortList")]
         public ulong?[] PortList{ get; set; }
 
 

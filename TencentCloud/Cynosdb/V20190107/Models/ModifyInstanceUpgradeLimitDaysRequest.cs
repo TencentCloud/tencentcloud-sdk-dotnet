@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceUpgradeLimitDaysRequest : AbstractModel
+    public class ModifyInstanceUpgradeLimitDaysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 升级限制时间
         /// </summary>
-        [JsonProperty("UpgradeLimitDays")]
+        [Newtonsoft.Json.JsonProperty("UpgradeLimitDays")]
         public long? UpgradeLimitDays{ get; set; }
 
 

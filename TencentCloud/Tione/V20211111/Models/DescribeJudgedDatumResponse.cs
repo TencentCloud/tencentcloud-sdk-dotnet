@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJudgedDatumResponse : AbstractModel
+    public class DescribeJudgedDatumResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据类型</p><ul><li>BUILT_IN_OBJDS: 内置客观评测集：返回BuiltInEvaluationDatasetItem字段</li><li>USER: 用户评测集：返回Data字段</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>在框1的“数据预览”里，按需求展示成：role为user的列表元素<br><pre><code>    [role:user] 1+1=?    [role:user] 1+2=?</code></pre></p><p>在框2里，展示每个字段，并且messages不做过滤，格式类似框1</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// <p>内置评测集数据</p>
         /// </summary>
-        [JsonProperty("BuiltInEvaluationDatasetItem")]
+        [Newtonsoft.Json.JsonProperty("BuiltInEvaluationDatasetItem")]
         public BuiltInEvaluationDatasetItem BuiltInEvaluationDatasetItem{ get; set; }
 
         /// <summary>
         /// <p>本数据集最多包含多少条数据（后续传入的 DatumIndex 需要小于等于该值）</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>失败条数</p>
         /// </summary>
-        [JsonProperty("FailedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCount")]
         public ulong? FailedCount{ get; set; }
 
         /// <summary>
         /// <p>该条数据实际为第几条数据，用于进一步请求打分详情</p>
         /// </summary>
-        [JsonProperty("DatumIndex")]
+        [Newtonsoft.Json.JsonProperty("DatumIndex")]
         public ulong? DatumIndex{ get; set; }
 
         /// <summary>
         /// <p>评测指标分数范围筛选条件</p>
         /// </summary>
-        [JsonProperty("MetricScoreRangeList")]
+        [Newtonsoft.Json.JsonProperty("MetricScoreRangeList")]
         public MetricScoreRange[] MetricScoreRangeList{ get; set; }
 
         /// <summary>
         /// <p>分数范围过滤后的数据总数</p>
         /// </summary>
-        [JsonProperty("FilteredTotalCount")]
+        [Newtonsoft.Json.JsonProperty("FilteredTotalCount")]
         public ulong? FilteredTotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

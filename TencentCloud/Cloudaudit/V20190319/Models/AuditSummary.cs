@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditSummary : AbstractModel
+    public class AuditSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 跟踪集状态，1：开启，0：关闭
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public long? AuditStatus{ get; set; }
 
         /// <summary>
         /// COS存储桶名称
         /// </summary>
-        [JsonProperty("CosBucketName")]
+        [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
         /// 跟踪集名称
         /// </summary>
-        [JsonProperty("AuditName")]
+        [Newtonsoft.Json.JsonProperty("AuditName")]
         public string AuditName{ get; set; }
 
         /// <summary>
         /// 日志前缀
         /// </summary>
-        [JsonProperty("LogFilePrefix")]
+        [Newtonsoft.Json.JsonProperty("LogFilePrefix")]
         public string LogFilePrefix{ get; set; }
 
 

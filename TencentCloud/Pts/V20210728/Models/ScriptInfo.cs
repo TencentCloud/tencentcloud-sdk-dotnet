@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScriptInfo : AbstractModel
+    public class ScriptInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 文件大小
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 文件类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// base64编码后的文件内容
         /// </summary>
-        [JsonProperty("EncodedContent")]
+        [Newtonsoft.Json.JsonProperty("EncodedContent")]
         public string EncodedContent{ get; set; }
 
         /// <summary>
         /// base64编码后的har结构体
         /// </summary>
-        [JsonProperty("EncodedHttpArchive")]
+        [Newtonsoft.Json.JsonProperty("EncodedHttpArchive")]
         public string EncodedHttpArchive{ get; set; }
 
         /// <summary>
         /// 脚本权重，范围 1-100
         /// </summary>
-        [JsonProperty("LoadWeight")]
+        [Newtonsoft.Json.JsonProperty("LoadWeight")]
         public long? LoadWeight{ get; set; }
 
         /// <summary>
         /// 文件 ID
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 文件是否已上传，如果已上传，则可以不必填写 EncodedContent,EncodedHar 等内容。
         /// 主要用于较大长度脚本上传。
         /// </summary>
-        [JsonProperty("Uploaded")]
+        [Newtonsoft.Json.JsonProperty("Uploaded")]
         public bool? Uploaded{ get; set; }
 
 

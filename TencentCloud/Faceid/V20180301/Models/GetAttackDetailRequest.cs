@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAttackDetailRequest : AbstractModel
+    public class GetAttackDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待查询的检测请求 ID，来自上游检测接口（如 <code>DetectAIFakeFaces</code>）返回的 <code>RequestId</code>。长度 32 ~ 64，仅支持数字、字母及短横线 <code>-</code>。检测结果保留期为 3 天，超期后将返回 <code>ResourceUnavailable.ResultExpired</code>。</p>
         /// </summary>
-        [JsonProperty("SeqId")]
+        [Newtonsoft.Json.JsonProperty("SeqId")]
         public string SeqId{ get; set; }
 
 

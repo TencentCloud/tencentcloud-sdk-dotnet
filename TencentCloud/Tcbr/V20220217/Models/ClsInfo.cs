@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClsInfo : AbstractModel
+    public class ClsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cls所属地域
         /// </summary>
-        [JsonProperty("ClsRegion")]
+        [Newtonsoft.Json.JsonProperty("ClsRegion")]
         public string ClsRegion{ get; set; }
 
         /// <summary>
         /// cls日志集ID
         /// </summary>
-        [JsonProperty("ClsLogsetId")]
+        [Newtonsoft.Json.JsonProperty("ClsLogsetId")]
         public string ClsLogsetId{ get; set; }
 
         /// <summary>
         /// cls日志主题ID
         /// </summary>
-        [JsonProperty("ClsTopicId")]
+        [Newtonsoft.Json.JsonProperty("ClsTopicId")]
         public string ClsTopicId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

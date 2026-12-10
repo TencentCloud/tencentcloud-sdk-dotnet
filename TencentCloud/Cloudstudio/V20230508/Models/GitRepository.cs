@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cloudstudio.V20230508.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GitRepository : AbstractModel
+    public class GitRepository : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Git 仓库地址
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Git 仓库分支名或 Tag 名
         /// </summary>
-        [JsonProperty("Branch")]
+        [Newtonsoft.Json.JsonProperty("Branch")]
         public string Branch{ get; set; }
 
 

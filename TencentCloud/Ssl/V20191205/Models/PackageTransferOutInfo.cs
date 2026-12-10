@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackageTransferOutInfo : AbstractModel
+    public class PackageTransferOutInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权益包ID。
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// 转移码。
         /// </summary>
-        [JsonProperty("TransferCode")]
+        [Newtonsoft.Json.JsonProperty("TransferCode")]
         public string TransferCode{ get; set; }
 
         /// <summary>
         /// 本次转移点数。
         /// </summary>
-        [JsonProperty("TransferCount")]
+        [Newtonsoft.Json.JsonProperty("TransferCount")]
         public ulong? TransferCount{ get; set; }
 
         /// <summary>
         /// 转入的PackageID。
         /// </summary>
-        [JsonProperty("ReceivePackageId")]
+        [Newtonsoft.Json.JsonProperty("ReceivePackageId")]
         public string ReceivePackageId{ get; set; }
 
         /// <summary>
         /// 本次转移过期时间。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 本次转移生成时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 本次转移更新时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 转移状态。
         /// </summary>
-        [JsonProperty("TransferStatus")]
+        [Newtonsoft.Json.JsonProperty("TransferStatus")]
         public string TransferStatus{ get; set; }
 
         /// <summary>
         /// 接收者uin。
         /// </summary>
-        [JsonProperty("ReceiverUin")]
+        [Newtonsoft.Json.JsonProperty("ReceiverUin")]
         public ulong? ReceiverUin{ get; set; }
 
         /// <summary>
         /// 接收时间。
         /// </summary>
-        [JsonProperty("ReceiveTime")]
+        [Newtonsoft.Json.JsonProperty("ReceiveTime")]
         public string ReceiveTime{ get; set; }
 
 

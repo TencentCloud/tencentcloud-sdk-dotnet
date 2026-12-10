@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryRunExecution : AbstractModel
+    public class QueryRunExecution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>子查询执行内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>结束执行时间(秒)</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>执行失败的错误信息</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>子查询执行ID</p>
         /// </summary>
-        [JsonProperty("ExecutionId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionId")]
         public string ExecutionId{ get; set; }
 
         /// <summary>
         /// <p>子查询名称</p>
         /// </summary>
-        [JsonProperty("ExecutionName")]
+        [Newtonsoft.Json.JsonProperty("ExecutionName")]
         public string ExecutionName{ get; set; }
 
         /// <summary>
         /// <p>开始执行时间(秒)</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>子查询状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>执行耗时(毫秒)</p>
         /// </summary>
-        [JsonProperty("TimeCost")]
+        [Newtonsoft.Json.JsonProperty("TimeCost")]
         public string TimeCost{ get; set; }
 
 

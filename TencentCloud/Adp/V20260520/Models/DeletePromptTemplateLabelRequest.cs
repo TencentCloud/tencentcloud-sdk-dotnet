@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePromptTemplateLabelRequest : AbstractModel
+    public class DeletePromptTemplateLabelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签ID
         /// </summary>
-        [JsonProperty("PromptTemplateLabelId")]
+        [Newtonsoft.Json.JsonProperty("PromptTemplateLabelId")]
         public string PromptTemplateLabelId{ get; set; }
 
 

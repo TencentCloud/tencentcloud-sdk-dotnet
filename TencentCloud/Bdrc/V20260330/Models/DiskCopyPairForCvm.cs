@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskCopyPairForCvm : AbstractModel
+    public class DiskCopyPairForCvm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘复制对ID
         /// </summary>
-        [JsonProperty("CopyPairId")]
+        [Newtonsoft.Json.JsonProperty("CopyPairId")]
         public string CopyPairId{ get; set; }
 
         /// <summary>
         /// 云硬盘复制对名称
         /// </summary>
-        [JsonProperty("CopyPairName")]
+        [Newtonsoft.Json.JsonProperty("CopyPairName")]
         public string CopyPairName{ get; set; }
 
         /// <summary>
         /// 生产端云硬盘ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceResourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceResourceId")]
         public string SourceResourceId{ get; set; }
 
         /// <summary>
         /// 容灾端云硬盘ID（延迟创建模式且 CVM 未真实创建时被脱敏为空字符串）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetResourceId")]
+        [Newtonsoft.Json.JsonProperty("TargetResourceId")]
         public string TargetResourceId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

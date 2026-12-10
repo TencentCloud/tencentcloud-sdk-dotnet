@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNatSubnetsRequest : AbstractModel
+    public class DescribeNatSubnetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT网关ID，例如：nat-kdm476mp
         /// </summary>
-        [JsonProperty("NatId")]
+        [Newtonsoft.Json.JsonProperty("NatId")]
         public string NatId{ get; set; }
 
         /// <summary>
         /// 私有网络ID，例如：vpc-kd7d06of
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

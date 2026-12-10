@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputStorage : AbstractModel
+    public class OutputStorage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>存储桶名称</p>
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// <p>存储服务地址</p>
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
         /// <p>存储区域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>访问凭证，需对该桶有写权限</p>
         /// </summary>
-        [JsonProperty("Secret")]
+        [Newtonsoft.Json.JsonProperty("Secret")]
         public SecretInfo Secret{ get; set; }
 
         /// <summary>
         /// <p>输出目录前缀，不传写入桶根目录</p>
         /// </summary>
-        [JsonProperty("Prefix")]
+        [Newtonsoft.Json.JsonProperty("Prefix")]
         public string Prefix{ get; set; }
 
         /// <summary>
         /// <p>输出文件名规则，支持变量 $FileName、$FileType、$TaskId、$YYYY、$mm、$dd、$HH、$MM、$SS，须至少含一个变量，默认 $FileName_$TaskId.json</p>
         /// </summary>
-        [JsonProperty("NameRule")]
+        [Newtonsoft.Json.JsonProperty("NameRule")]
         public string NameRule{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddEditWarningRulesRequest : AbstractModel
+    public class AddEditWarningRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警开关策略
         /// </summary>
-        [JsonProperty("WarningRules")]
+        [Newtonsoft.Json.JsonProperty("WarningRules")]
         public WarningRule[] WarningRules{ get; set; }
 
 

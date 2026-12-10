@@ -17,172 +17,170 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskTypeDsVO : AbstractModel
+    public class TaskTypeDsVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务类型id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeId")]
+        [Newtonsoft.Json.JsonProperty("TypeId")]
         public long? TypeId{ get; set; }
 
         /// <summary>
         /// TypeDesc描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeDesc")]
+        [Newtonsoft.Json.JsonProperty("TypeDesc")]
         public string TypeDesc{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 服务器类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceServerType")]
+        [Newtonsoft.Json.JsonProperty("SourceServerType")]
         public string SourceServerType{ get; set; }
 
         /// <summary>
         /// 目标服务器类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetServerType")]
+        [Newtonsoft.Json.JsonProperty("TargetServerType")]
         public string TargetServerType{ get; set; }
 
         /// <summary>
         /// RunJarName名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunJarName")]
+        [Newtonsoft.Json.JsonProperty("RunJarName")]
         public string RunJarName{ get; set; }
 
         /// <summary>
         /// Killable参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KillAble")]
+        [Newtonsoft.Json.JsonProperty("KillAble")]
         public long? KillAble{ get; set; }
 
         /// <summary>
         /// TypeSort类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeSort")]
+        [Newtonsoft.Json.JsonProperty("TypeSort")]
         public string TypeSort{ get; set; }
 
         /// <summary>
         /// InCharge参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InCharge")]
+        [Newtonsoft.Json.JsonProperty("InCharge")]
         public string InCharge{ get; set; }
 
         /// <summary>
         /// 节点对应任务类型运行上限（暂时不考虑）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BrokerParallelism")]
+        [Newtonsoft.Json.JsonProperty("BrokerParallelism")]
         public long? BrokerParallelism{ get; set; }
 
         /// <summary>
         /// 每个任务运行上限（暂时不考虑
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskParallelism")]
+        [Newtonsoft.Json.JsonProperty("TaskParallelism")]
         public long? TaskParallelism{ get; set; }
 
         /// <summary>
         /// 补录和重跑上限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DoRedoParallelism")]
+        [Newtonsoft.Json.JsonProperty("DoRedoParallelism")]
         public long? DoRedoParallelism{ get; set; }
 
         /// <summary>
         /// 0 为不可创建任务; >0 可创建任务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DowngradePriorityTries")]
+        [Newtonsoft.Json.JsonProperty("DowngradePriorityTries")]
         public long? DowngradePriorityTries{ get; set; }
 
         /// <summary>
         /// 重试等待时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetryWait")]
+        [Newtonsoft.Json.JsonProperty("RetryWait")]
         public long? RetryWait{ get; set; }
 
         /// <summary>
         /// 重试次数（在任务属性配置中设置）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetryLimit")]
+        [Newtonsoft.Json.JsonProperty("RetryLimit")]
         public long? RetryLimit{ get; set; }
 
         /// <summary>
         /// DefaultAliveWait参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultAliveWait")]
+        [Newtonsoft.Json.JsonProperty("DefaultAliveWait")]
         public long? DefaultAliveWait{ get; set; }
 
         /// <summary>
         /// PollingSeconds秒数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PollingSeconds")]
+        [Newtonsoft.Json.JsonProperty("PollingSeconds")]
         public long? PollingSeconds{ get; set; }
 
         /// <summary>
         /// 参数列表xml
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public string ParamList{ get; set; }
 
         /// <summary>
         /// TaskTypeExts参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskTypeExtension")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeExtension")]
         public TaskTypeExtParamDsVO[] TaskTypeExtension{ get; set; }
 
         /// <summary>
         /// 对应文件类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 是否选择脚本路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SelectFilePath")]
+        [Newtonsoft.Json.JsonProperty("SelectFilePath")]
         public bool? SelectFilePath{ get; set; }
 
         /// <summary>
         /// classpath是否要排除掉common-lib，默认是0不排除
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExcludeCommonLib")]
+        [Newtonsoft.Json.JsonProperty("ExcludeCommonLib")]
         public bool? ExcludeCommonLib{ get; set; }
 
         /// <summary>
         /// runner任务完成后需要触发的hook
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PostHooks")]
+        [Newtonsoft.Json.JsonProperty("PostHooks")]
         public string PostHooks{ get; set; }
 
 

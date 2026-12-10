@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyOfdVatInvoiceOCRResponse : AbstractModel
+    public class VerifyOfdVatInvoiceOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,127 +31,127 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 030:电子发票（铁路电子客票）
         /// 040:电子发票（航空运输电子客票行程单）
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 发票代码
         /// </summary>
-        [JsonProperty("InvoiceCode")]
+        [Newtonsoft.Json.JsonProperty("InvoiceCode")]
         public string InvoiceCode{ get; set; }
 
         /// <summary>
         /// 发票号码
         /// </summary>
-        [JsonProperty("InvoiceNumber")]
+        [Newtonsoft.Json.JsonProperty("InvoiceNumber")]
         public string InvoiceNumber{ get; set; }
 
         /// <summary>
         /// 开票日期
         /// </summary>
-        [JsonProperty("IssueDate")]
+        [Newtonsoft.Json.JsonProperty("IssueDate")]
         public string IssueDate{ get; set; }
 
         /// <summary>
         /// 验证码
         /// </summary>
-        [JsonProperty("InvoiceCheckCode")]
+        [Newtonsoft.Json.JsonProperty("InvoiceCheckCode")]
         public string InvoiceCheckCode{ get; set; }
 
         /// <summary>
         /// 机器编号
         /// </summary>
-        [JsonProperty("MachineNumber")]
+        [Newtonsoft.Json.JsonProperty("MachineNumber")]
         public string MachineNumber{ get; set; }
 
         /// <summary>
         /// 密码区
         /// </summary>
-        [JsonProperty("TaxControlCode")]
+        [Newtonsoft.Json.JsonProperty("TaxControlCode")]
         public string TaxControlCode{ get; set; }
 
         /// <summary>
         /// 购买方
         /// </summary>
-        [JsonProperty("Buyer")]
+        [Newtonsoft.Json.JsonProperty("Buyer")]
         public VatInvoiceUserInfo Buyer{ get; set; }
 
         /// <summary>
         /// 销售方
         /// </summary>
-        [JsonProperty("Seller")]
+        [Newtonsoft.Json.JsonProperty("Seller")]
         public VatInvoiceUserInfo Seller{ get; set; }
 
         /// <summary>
         /// 价税合计
         /// </summary>
-        [JsonProperty("TaxInclusiveTotalAmount")]
+        [Newtonsoft.Json.JsonProperty("TaxInclusiveTotalAmount")]
         public string TaxInclusiveTotalAmount{ get; set; }
 
         /// <summary>
         /// 开票人
         /// </summary>
-        [JsonProperty("InvoiceClerk")]
+        [Newtonsoft.Json.JsonProperty("InvoiceClerk")]
         public string InvoiceClerk{ get; set; }
 
         /// <summary>
         /// 收款人
         /// </summary>
-        [JsonProperty("Payee")]
+        [Newtonsoft.Json.JsonProperty("Payee")]
         public string Payee{ get; set; }
 
         /// <summary>
         /// 复核人
         /// </summary>
-        [JsonProperty("Checker")]
+        [Newtonsoft.Json.JsonProperty("Checker")]
         public string Checker{ get; set; }
 
         /// <summary>
         /// 税额
         /// </summary>
-        [JsonProperty("TaxTotalAmount")]
+        [Newtonsoft.Json.JsonProperty("TaxTotalAmount")]
         public string TaxTotalAmount{ get; set; }
 
         /// <summary>
         /// 不含税金额
         /// </summary>
-        [JsonProperty("TaxExclusiveTotalAmount")]
+        [Newtonsoft.Json.JsonProperty("TaxExclusiveTotalAmount")]
         public string TaxExclusiveTotalAmount{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// 货物或服务清单
         /// </summary>
-        [JsonProperty("GoodsInfos")]
+        [Newtonsoft.Json.JsonProperty("GoodsInfos")]
         public VatInvoiceGoodsInfo[] GoodsInfos{ get; set; }
 
         /// <summary>
         /// 航空运输电子客票行程单信息
         /// </summary>
-        [JsonProperty("AirTicketInfo")]
+        [Newtonsoft.Json.JsonProperty("AirTicketInfo")]
         public AirTicketInfo AirTicketInfo{ get; set; }
 
         /// <summary>
         /// 铁路电子客票
         /// </summary>
-        [JsonProperty("RailwayTicketInfo")]
+        [Newtonsoft.Json.JsonProperty("RailwayTicketInfo")]
         public RailwayTicketInfo RailwayTicketInfo{ get; set; }
 
         /// <summary>
         /// 发票标题
         /// </summary>
-        [JsonProperty("InvoiceTitle")]
+        [Newtonsoft.Json.JsonProperty("InvoiceTitle")]
         public string InvoiceTitle{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

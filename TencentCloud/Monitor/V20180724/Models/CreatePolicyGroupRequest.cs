@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePolicyGroupRequest : AbstractModel
+    public class CreatePolicyGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组策略名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 固定值，为"monitor"
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 策略组所属视图的名称，若通过模板创建，可不传入
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// 策略组所属项目Id，会进行鉴权操作
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 模板策略组Id, 通过模板创建时才需要传
         /// </summary>
-        [JsonProperty("ConditionTempGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConditionTempGroupId")]
         public long? ConditionTempGroupId{ get; set; }
 
         /// <summary>
         /// 是否屏蔽策略组，0表示不屏蔽，1表示屏蔽。不填默认为0
         /// </summary>
-        [JsonProperty("IsShielded")]
+        [Newtonsoft.Json.JsonProperty("IsShielded")]
         public long? IsShielded{ get; set; }
 
         /// <summary>
         /// 策略组的备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 插入时间，戳格式为Unix时间戳，不填则按后台处理时间填充
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public long? InsertTime{ get; set; }
 
         /// <summary>
         /// 策略组中的阈值告警规则
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public CreatePolicyGroupCondition[] Conditions{ get; set; }
 
         /// <summary>
         /// 策略组中的事件告警规则
         /// </summary>
-        [JsonProperty("EventConditions")]
+        [Newtonsoft.Json.JsonProperty("EventConditions")]
         public CreatePolicyGroupEventCondition[] EventConditions{ get; set; }
 
         /// <summary>
         /// 是否为后端调用。当且仅当值为1时，后台拉取策略模板中的规则填充入Conditions以及EventConditions字段
         /// </summary>
-        [JsonProperty("BackEndCall")]
+        [Newtonsoft.Json.JsonProperty("BackEndCall")]
         public long? BackEndCall{ get; set; }
 
         /// <summary>
         /// 指标告警规则的且或关系，0表示或规则(满足任意规则就告警)，1表示且规则(满足所有规则才告警)
         /// </summary>
-        [JsonProperty("IsUnionRule")]
+        [Newtonsoft.Json.JsonProperty("IsUnionRule")]
         public long? IsUnionRule{ get; set; }
 
 

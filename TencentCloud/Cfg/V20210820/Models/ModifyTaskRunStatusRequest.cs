@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTaskRunStatusRequest : AbstractModel
+    public class ModifyTaskRunStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 任务状态, 1001--未开始 1002--进行中（执行）1003--进行中（暂停）1004--执行结束
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 执行结果是否符合预期（当前扭转状态为执行结束时，需要必传此字段）
         /// </summary>
-        [JsonProperty("IsExpect")]
+        [Newtonsoft.Json.JsonProperty("IsExpect")]
         public bool? IsExpect{ get; set; }
 
         /// <summary>
         /// 演习结论（当演习状态转变为执行结束时，需要填写此字段）
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// 问题以及改进
         /// </summary>
-        [JsonProperty("Issue")]
+        [Newtonsoft.Json.JsonProperty("Issue")]
         public string Issue{ get; set; }
 
         /// <summary>
         /// 演练记录
         /// </summary>
-        [JsonProperty("Record")]
+        [Newtonsoft.Json.JsonProperty("Record")]
         public string Record{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("IncludeRecordInReport")]
+        [Newtonsoft.Json.JsonProperty("IncludeRecordInReport")]
         public long? IncludeRecordInReport{ get; set; }
 
 

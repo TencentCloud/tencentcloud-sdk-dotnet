@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MeshStatus : AbstractModel
+    public class MeshStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务数量
         /// </summary>
-        [JsonProperty("ServiceCount")]
+        [Newtonsoft.Json.JsonProperty("ServiceCount")]
         public long? ServiceCount{ get; set; }
 
         /// <summary>
         /// 灰度升级的版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CanaryVersion")]
+        [Newtonsoft.Json.JsonProperty("CanaryVersion")]
         public string CanaryVersion{ get; set; }
 
         /// <summary>
         /// 已废弃
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Prometheus")]
+        [Newtonsoft.Json.JsonProperty("Prometheus")]
         public PrometheusStatus[] Prometheus{ get; set; }
 
         /// <summary>
         /// 状态附带信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StateMessage")]
+        [Newtonsoft.Json.JsonProperty("StateMessage")]
         public string StateMessage{ get; set; }
 
         /// <summary>
         /// 正在执行的异步操作
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActiveOperationList")]
+        [Newtonsoft.Json.JsonProperty("ActiveOperationList")]
         public ActiveOperation[] ActiveOperationList{ get; set; }
 
         /// <summary>
         /// 获取TPS信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TPS")]
+        [Newtonsoft.Json.JsonProperty("TPS")]
         public PrometheusStatus TPS{ get; set; }
 
 

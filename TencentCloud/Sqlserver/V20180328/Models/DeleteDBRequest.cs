@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDBRequest : AbstractModel
+    public class DeleteDBRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID，形如mssql-rljoi3bf</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>数据库名数组</p>
         /// </summary>
-        [JsonProperty("Names")]
+        [Newtonsoft.Json.JsonProperty("Names")]
         public string[] Names{ get; set; }
 
         /// <summary>
         /// <p>删除数据库前是否创建备份。</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("NoDoBackup")]
+        [Newtonsoft.Json.JsonProperty("NoDoBackup")]
         public ulong? NoDoBackup{ get; set; }
 
 

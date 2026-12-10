@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WanServiceNodeList : AbstractModel
+    public class WanServiceNodeList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例节点的vip及端口信息。
         /// </summary>
-        [JsonProperty("VipVport")]
+        [Newtonsoft.Json.JsonProperty("VipVport")]
         public string VipVport{ get; set; }
 
         /// <summary>
         /// CLB监听器监听端口，取值范围1~65535。
         /// </summary>
-        [JsonProperty("ListenerPort")]
+        [Newtonsoft.Json.JsonProperty("ListenerPort")]
         public string ListenerPort{ get; set; }
 
 

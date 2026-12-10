@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvailableRegion : AbstractModel
+    public class AvailableRegion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 可用区信息
         /// </summary>
-        [JsonProperty("AvailableZones")]
+        [Newtonsoft.Json.JsonProperty("AvailableZones")]
         public string[] AvailableZones{ get; set; }
 
 

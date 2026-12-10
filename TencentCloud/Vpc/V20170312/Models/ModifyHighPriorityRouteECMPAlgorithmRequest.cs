@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyHighPriorityRouteECMPAlgorithmRequest : AbstractModel
+    public class ModifyHighPriorityRouteECMPAlgorithmRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高优路由表实例唯一ID。
         /// </summary>
-        [JsonProperty("HighPriorityRouteTableId")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityRouteTableId")]
         public string HighPriorityRouteTableId{ get; set; }
 
         /// <summary>
         /// 高优路由表HASH策略。
         /// </summary>
-        [JsonProperty("RouteECMPAlgorithms")]
+        [Newtonsoft.Json.JsonProperty("RouteECMPAlgorithms")]
         public RouteECMPAlgorithm[] RouteECMPAlgorithms{ get; set; }
 
 

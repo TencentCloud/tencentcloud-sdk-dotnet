@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPServiceHeadersHandler : AbstractModel
+    public class HTTPServiceHeadersHandler : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 添加请求头列表
         /// </summary>
-        [JsonProperty("RequestHeadersToAdd")]
+        [Newtonsoft.Json.JsonProperty("RequestHeadersToAdd")]
         public HTTPServiceHeaderToAdd[] RequestHeadersToAdd{ get; set; }
 
         /// <summary>
         /// 删除请求头列表
         /// </summary>
-        [JsonProperty("RequestHeadersToRemove")]
+        [Newtonsoft.Json.JsonProperty("RequestHeadersToRemove")]
         public string[] RequestHeadersToRemove{ get; set; }
 
         /// <summary>
         /// 添加返回头列表
         /// </summary>
-        [JsonProperty("ResponseHeadersToAdd")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeadersToAdd")]
         public HTTPServiceHeaderToAdd[] ResponseHeadersToAdd{ get; set; }
 
         /// <summary>
         /// 删除返回头列表
         /// </summary>
-        [JsonProperty("ResponseHeadersToRemove")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeadersToRemove")]
         public string[] ResponseHeadersToRemove{ get; set; }
 
 

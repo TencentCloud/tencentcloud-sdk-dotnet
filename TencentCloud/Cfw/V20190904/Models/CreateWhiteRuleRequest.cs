@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWhiteRuleRequest : AbstractModel
+    public class CreateWhiteRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,19 +32,19 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// - 8 IP 扩展：在 Rules[].Info 中填写 CIDR、端口或源/目的组合。
         /// - 9 NDR 扩展：FwType=16，Rules[].Info 至少填写一个 UserAgent、Url、XForwardedFor、HostName、FileName、FileMd5；可组合 SrcIP、DstIP，搭配 IdsRuleId 时同时填写 SrcIP 或 DstIP。
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// JSON object 数组，至少一项；每项填写 1–50 个字符的 RuleName，且同一请求内名称唯一。列表内共用一个 RuleType，不同类型分次调用。Rules[].Info 多值字段按笛卡尔积展开，一次请求展开后最多 100 条。WhiteId 由服务端生成，Id 和 IdsRuleName 由服务端管理。
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public IdsWhiteRule[] Rules{ get; set; }
 
         /// <summary>
         /// 使用 JSON integer。仅 RuleType=2 使用：0 或省略表示保留冲突封禁并跳过冲突项；1 表示删除同 IP、同方向冲突封禁后创建白名单，选择 1 前先确认该删除操作。其它 RuleType 省略本参数。
         /// </summary>
-        [JsonProperty("CoverDuplicate")]
+        [Newtonsoft.Json.JsonProperty("CoverDuplicate")]
         public long? CoverDuplicate{ get; set; }
 
 

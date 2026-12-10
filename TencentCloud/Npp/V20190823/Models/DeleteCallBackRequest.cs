@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Npp.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCallBackRequest : AbstractModel
+    public class DeleteCallBackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务appid
         /// </summary>
-        [JsonProperty("BizAppId")]
+        [Newtonsoft.Json.JsonProperty("BizAppId")]
         public string BizAppId{ get; set; }
 
         /// <summary>
         /// 回拨请求响应中返回的 callId
         /// </summary>
-        [JsonProperty("CallId")]
+        [Newtonsoft.Json.JsonProperty("CallId")]
         public string CallId{ get; set; }
 
         /// <summary>
         /// 0：不管通话状态直接拆线（默认) 1：主叫响铃以后状态不拆线 2：主叫接听以后状态不拆线 3：被叫响铃以后状态不拆线 4：被叫接听以后状态不拆线
         /// </summary>
-        [JsonProperty("CancelFlag")]
+        [Newtonsoft.Json.JsonProperty("CancelFlag")]
         public string CancelFlag{ get; set; }
 
 

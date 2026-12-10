@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EngineResourceGroupConfigPair : AbstractModel
+    public class EngineResourceGroupConfigPair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigItem")]
+        [Newtonsoft.Json.JsonProperty("ConfigItem")]
         public string ConfigItem{ get; set; }
 
         /// <summary>
         /// 配置项的值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigValue")]
+        [Newtonsoft.Json.JsonProperty("ConfigValue")]
         public string ConfigValue{ get; set; }
 
 

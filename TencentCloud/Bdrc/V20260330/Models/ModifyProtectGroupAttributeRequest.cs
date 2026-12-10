@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProtectGroupAttributeRequest : AbstractModel
+    public class ModifyProtectGroupAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要修改属性的保护组id
         /// </summary>
-        [JsonProperty("ProtectGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupId")]
         public string ProtectGroupId{ get; set; }
 
         /// <summary>
         /// 保护组名称
         /// </summary>
-        [JsonProperty("ProtectGroupName")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupName")]
         public string ProtectGroupName{ get; set; }
 
 

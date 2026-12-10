@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSkillScanPayInfoResponse : AbstractModel
+    public class DescribeSkillScanPayInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>订单所属租户 AppID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>订单状态<br>枚举值：<br>0：未购买<br>1：正常<br>2：隔离<br>6：试用中<br>7：已过期<br>8：试用到期</p>
         /// </summary>
-        [JsonProperty("OrderStatus")]
+        [Newtonsoft.Json.JsonProperty("OrderStatus")]
         public long? OrderStatus{ get; set; }
 
         /// <summary>
         /// <p>总配额</p>
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public long? TotalQuota{ get; set; }
 
         /// <summary>
         /// <p>已消耗配额</p>
         /// </summary>
-        [JsonProperty("UsedCount")]
+        [Newtonsoft.Json.JsonProperty("UsedCount")]
         public long? UsedCount{ get; set; }
 
         /// <summary>
         /// <p>支付模式<br>枚举值：<br>0：后付费<br>1：预付费</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// <p>自动续费标志<br>枚举值：<br>0：未设置<br>1：自动续费<br>2：不自动续费</p>
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public ulong? AutoRenew{ get; set; }
 
         /// <summary>
         /// <p>资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>购买时长</p>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// <p>时长单位</p>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// <p>订单开始时间</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// <p>订单到期时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>公测结束时间，固定为 2026-06-30 23:59:59</p>
         /// </summary>
-        [JsonProperty("BetaEndTime")]
+        [Newtonsoft.Json.JsonProperty("BetaEndTime")]
         public string BetaEndTime{ get; set; }
 
         /// <summary>
         /// <p>服务器当前时间</p>
         /// </summary>
-        [JsonProperty("TimeNow")]
+        [Newtonsoft.Json.JsonProperty("TimeNow")]
         public string TimeNow{ get; set; }
 
         /// <summary>
         /// <p>租户 Uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>租户昵称</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>后付费资源状态<br>枚举值：<br>0：未开通<br>1：正常<br>2：隔离</p>
         /// </summary>
-        [JsonProperty("PostPayStatus")]
+        [Newtonsoft.Json.JsonProperty("PostPayStatus")]
         public long? PostPayStatus{ get; set; }
 
         /// <summary>
         /// <p>后付费资源ID，未开通后付费时为空</p>
         /// </summary>
-        [JsonProperty("PostPayResourceId")]
+        [Newtonsoft.Json.JsonProperty("PostPayResourceId")]
         public string PostPayResourceId{ get; set; }
 
         /// <summary>
         /// <p>后付费资源开通时间，未开通后付费时为空。格式 YYYY-MM-DD HH:mm:ss</p>
         /// </summary>
-        [JsonProperty("PostPayBeginTime")]
+        [Newtonsoft.Json.JsonProperty("PostPayBeginTime")]
         public string PostPayBeginTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

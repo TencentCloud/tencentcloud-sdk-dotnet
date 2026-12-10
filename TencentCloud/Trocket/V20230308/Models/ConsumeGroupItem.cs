@@ -17,113 +17,132 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumeGroupItem : AbstractModel
+    public class ConsumeGroupItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>消费组名称</p>
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// <p>是否开启消费</p>
         /// </summary>
-        [JsonProperty("ConsumeEnable")]
+        [Newtonsoft.Json.JsonProperty("ConsumeEnable")]
         public bool? ConsumeEnable{ get; set; }
 
         /// <summary>
         /// <p>顺序投递：true<br>并发投递：false</p>
         /// </summary>
-        [JsonProperty("ConsumeMessageOrderly")]
+        [Newtonsoft.Json.JsonProperty("ConsumeMessageOrderly")]
         public bool? ConsumeMessageOrderly{ get; set; }
 
         /// <summary>
         /// <p>最大重试次数</p>
         /// </summary>
-        [JsonProperty("MaxRetryTimes")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryTimes")]
         public long? MaxRetryTimes{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>4.x的集群ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterIdV4")]
+        [Newtonsoft.Json.JsonProperty("ClusterIdV4")]
         public string ClusterIdV4{ get; set; }
 
         /// <summary>
         /// <p>4.x的命名空间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceV4")]
+        [Newtonsoft.Json.JsonProperty("NamespaceV4")]
         public string NamespaceV4{ get; set; }
 
         /// <summary>
         /// <p>4.x的消费组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumerGroupV4")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupV4")]
         public string ConsumerGroupV4{ get; set; }
 
         /// <summary>
         /// <p>4.x的完整命名空间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FullNamespaceV4")]
+        [Newtonsoft.Json.JsonProperty("FullNamespaceV4")]
         public string FullNamespaceV4{ get; set; }
 
         /// <summary>
         /// <p>订阅的主题个数</p>
         /// </summary>
-        [JsonProperty("SubscribeTopicNum")]
+        [Newtonsoft.Json.JsonProperty("SubscribeTopicNum")]
         public long? SubscribeTopicNum{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>绑定的标签列表</p>
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
         /// <summary>
         /// <p>重试策略</p>
         /// </summary>
-        [JsonProperty("RetryPolicy")]
+        [Newtonsoft.Json.JsonProperty("RetryPolicy")]
         public RetryPolicy RetryPolicy{ get; set; }
 
         /// <summary>
         /// <p>消费模式，枚举值如下：</p><ul><li>CLUSTERING：集群/广播消费</li><li>LITE：LiteTopic 消费</li></ul>
         /// </summary>
-        [JsonProperty("ConsumeModel")]
+        [Newtonsoft.Json.JsonProperty("ConsumeModel")]
         public string ConsumeModel{ get; set; }
 
         /// <summary>
         /// <p>自定义的死信Topic名称</p>
         /// </summary>
-        [JsonProperty("DeadLetterTargetTopic")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterTargetTopic")]
         public string DeadLetterTargetTopic{ get; set; }
+
+        /// <summary>
+        /// <p>资源更新时间</p><p>单位：毫秒</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
+        public long? UpdateTime{ get; set; }
+
+        /// <summary>
+        /// <p>Lite 订阅模式</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LiteSubModel")]
+        public string LiteSubModel{ get; set; }
+
+        /// <summary>
+        /// <p>Lite 是否通配订阅</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LiteSubWildcard")]
+        public bool? LiteSubWildcard{ get; set; }
 
 
         /// <summary>
@@ -147,6 +166,9 @@ namespace TencentCloud.Trocket.V20230308.Models
             this.SetParamObj(map, prefix + "RetryPolicy.", this.RetryPolicy);
             this.SetParamSimple(map, prefix + "ConsumeModel", this.ConsumeModel);
             this.SetParamSimple(map, prefix + "DeadLetterTargetTopic", this.DeadLetterTargetTopic);
+            this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
+            this.SetParamSimple(map, prefix + "LiteSubModel", this.LiteSubModel);
+            this.SetParamSimple(map, prefix + "LiteSubWildcard", this.LiteSubWildcard);
         }
     }
 }

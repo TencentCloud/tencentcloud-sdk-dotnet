@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOutputInfo : AbstractModel
+    public class ModifyOutputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要修改的Output的Id。
         /// </summary>
-        [JsonProperty("OutputId")]
+        [Newtonsoft.Json.JsonProperty("OutputId")]
         public string OutputId{ get; set; }
 
         /// <summary>
         /// 输出的名称。
         /// </summary>
-        [JsonProperty("OutputName")]
+        [Newtonsoft.Json.JsonProperty("OutputName")]
         public string OutputName{ get; set; }
 
         /// <summary>
         /// 输出的描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 输出的转推协议，支持SRT|RTP|RTMP|RTMP_PULL|RTSP_PULL|RIST。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 输出模块类型，包括Pinpoint（单点输出，最多支持四路并发输出）；MultiMesh（多路输出，支持大于四路的并发输出，目前可以达到200路）。默认类型为 Pinpoint 输出。对于单个 Flow 一个区域最多只能有一个 MultiMesh 输出。
         /// </summary>
-        [JsonProperty("OutputKind")]
+        [Newtonsoft.Json.JsonProperty("OutputKind")]
         public string OutputKind{ get; set; }
 
         /// <summary>
         /// 转推SRT的配置。
         /// </summary>
-        [JsonProperty("SRTSettings")]
+        [Newtonsoft.Json.JsonProperty("SRTSettings")]
         public CreateOutputSRTSettings SRTSettings{ get; set; }
 
         /// <summary>
         /// 转推RTP的配置。
         /// </summary>
-        [JsonProperty("RTPSettings")]
+        [Newtonsoft.Json.JsonProperty("RTPSettings")]
         public CreateOutputInfoRTPSettings RTPSettings{ get; set; }
 
         /// <summary>
         /// 转推RTMP的配置。
         /// </summary>
-        [JsonProperty("RTMPSettings")]
+        [Newtonsoft.Json.JsonProperty("RTMPSettings")]
         public CreateOutputRTMPSettings RTMPSettings{ get; set; }
 
         /// <summary>
         /// IP白名单列表，格式为CIDR，如0.0.0.0/0。
         /// 当Protocol为RTMP_PULL有效，为空代表不限制客户端IP。
         /// </summary>
-        [JsonProperty("AllowIpList")]
+        [Newtonsoft.Json.JsonProperty("AllowIpList")]
         public string[] AllowIpList{ get; set; }
 
         /// <summary>
         /// 最大拉流并发数，最大4，默认4。
         /// </summary>
-        [JsonProperty("MaxConcurrent")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrent")]
         public ulong? MaxConcurrent{ get; set; }
 
         /// <summary>
         /// 绑定的安全组 ID。 仅支持关联一组安全组。	
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// 转推RIST的配置。
         /// </summary>
-        [JsonProperty("RISTSettings")]
+        [Newtonsoft.Json.JsonProperty("RISTSettings")]
         public CreateOutputRistSettings RISTSettings{ get; set; }
 
         /// <summary>
         /// 输出类型：Internet/TencentCSS/StreamLive
         /// </summary>
-        [JsonProperty("OutputType")]
+        [Newtonsoft.Json.JsonProperty("OutputType")]
         public string OutputType{ get; set; }
 
         /// <summary>
         /// 对于含有多个音/视频轨的流，可以指定需要使用的轨道
         /// </summary>
-        [JsonProperty("PidSelector")]
+        [Newtonsoft.Json.JsonProperty("PidSelector")]
         [System.Obsolete]
         public PidSelector PidSelector{ get; set; }
 
         /// <summary>
         /// 对于含有多个音/视频轨的流，可以指定需要使用的轨道
         /// </summary>
-        [JsonProperty("StreamSelector")]
+        [Newtonsoft.Json.JsonProperty("StreamSelector")]
         public StreamSelector StreamSelector{ get; set; }
 
 

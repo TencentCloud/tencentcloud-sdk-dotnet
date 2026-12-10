@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterNodePoolRequest : AbstractModel
+    public class CreateClusterNodePoolRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>cluster id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>AutoScalingGroupPara AS组参数，参考 https://cloud.tencent.com/document/product/377/20440</p>
         /// </summary>
-        [JsonProperty("AutoScalingGroupPara")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupPara")]
         public string AutoScalingGroupPara{ get; set; }
 
         /// <summary>
         /// <p>LaunchConfigurePara 运行参数，参考 https://cloud.tencent.com/document/product/377/20447</p>
         /// </summary>
-        [JsonProperty("LaunchConfigurePara")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurePara")]
         public string LaunchConfigurePara{ get; set; }
 
         /// <summary>
         /// <p>InstanceAdvancedSettings</p>
         /// </summary>
-        [JsonProperty("InstanceAdvancedSettings")]
+        [Newtonsoft.Json.JsonProperty("InstanceAdvancedSettings")]
         public InstanceAdvancedSettings InstanceAdvancedSettings{ get; set; }
 
         /// <summary>
         /// <p>是否启用自动伸缩</p>
         /// </summary>
-        [JsonProperty("EnableAutoscale")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoscale")]
         public bool? EnableAutoscale{ get; set; }
 
         /// <summary>
         /// <p>节点池名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Labels标签</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// <p>Taints互斥</p>
         /// </summary>
-        [JsonProperty("Taints")]
+        [Newtonsoft.Json.JsonProperty("Taints")]
         public Taint[] Taints{ get; set; }
 
         /// <summary>
         /// <p>节点Annotation 列表</p>
         /// </summary>
-        [JsonProperty("Annotations")]
+        [Newtonsoft.Json.JsonProperty("Annotations")]
         public AnnotationValue[] Annotations{ get; set; }
 
         /// <summary>
         /// <p>节点池纬度运行时类型及版本</p>
         /// </summary>
-        [JsonProperty("ContainerRuntime")]
+        [Newtonsoft.Json.JsonProperty("ContainerRuntime")]
         public string ContainerRuntime{ get; set; }
 
         /// <summary>
         /// <p>运行时版本</p>
         /// </summary>
-        [JsonProperty("RuntimeVersion")]
+        [Newtonsoft.Json.JsonProperty("RuntimeVersion")]
         public string RuntimeVersion{ get; set; }
 
         /// <summary>
         /// <p>节点池os，当为自定义镜像时，传镜像id；否则为公共镜像的osName</p>
         /// </summary>
-        [JsonProperty("NodePoolOs")]
+        [Newtonsoft.Json.JsonProperty("NodePoolOs")]
         public string NodePoolOs{ get; set; }
 
         /// <summary>
         /// <p>容器的镜像版本，&quot;DOCKER_CUSTOMIZE&quot;(容器定制版),&quot;GENERAL&quot;(普通版本，默认值)</p>
         /// </summary>
-        [JsonProperty("OsCustomizeType")]
+        [Newtonsoft.Json.JsonProperty("OsCustomizeType")]
         public string OsCustomizeType{ get; set; }
 
         /// <summary>
         /// <p>资源标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>删除保护开关</p>
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
         /// <summary>
         /// <p>跳过校验选项，目前支持 &quot;VpcDnsCheck&quot;</p>
         /// </summary>
-        [JsonProperty("SkipValidateOptions")]
+        [Newtonsoft.Json.JsonProperty("SkipValidateOptions")]
         public string[] SkipValidateOptions{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EscapeRuleEnabled : AbstractModel
+    public class EscapeRuleEnabled : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,13 +32,13 @@ namespace TencentCloud.Tcss.V20201101.Models
         ///    PRIVILEGE_CONTAINER_START：特权容器
         ///    PRIVILEGE：程序提权逃逸
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 是否打开：false否 ，true是
         /// </summary>
-        [JsonProperty("IsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsEnable")]
         public bool? IsEnable{ get; set; }
 
 

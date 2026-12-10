@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplayInstanceAuditLogRequest : AbstractModel
+    public class ReplayInstanceAuditLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源集群id
         /// </summary>
-        [JsonProperty("SourceClusterId")]
+        [Newtonsoft.Json.JsonProperty("SourceClusterId")]
         public string SourceClusterId{ get; set; }
 
         /// <summary>
         /// 源实例id
         /// </summary>
-        [JsonProperty("SourceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SourceInstanceId")]
         public string SourceInstanceId{ get; set; }
 
         /// <summary>
         /// 目标集群id
         /// 目标集群必须为原始集群三天内克隆出的集群。
         /// </summary>
-        [JsonProperty("TargetClusterId")]
+        [Newtonsoft.Json.JsonProperty("TargetClusterId")]
         public string TargetClusterId{ get; set; }
 
         /// <summary>
         /// 目标实例id
         /// </summary>
-        [JsonProperty("TargetInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceId")]
         public string TargetInstanceId{ get; set; }
 
         /// <summary>
         /// 用户名.需要host为%的用户名
         /// </summary>
-        [JsonProperty("TargetUserName")]
+        [Newtonsoft.Json.JsonProperty("TargetUserName")]
         public string TargetUserName{ get; set; }
 
         /// <summary>
         /// 密码
         /// </summary>
-        [JsonProperty("TargetPassword")]
+        [Newtonsoft.Json.JsonProperty("TargetPassword")]
         public string TargetPassword{ get; set; }
 
         /// <summary>
         /// 开始时间。时间格式为：yyyy-DD-mm hh:mm:ss
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间。时间格式为：yyyy-DD-mm hh:mm:ss
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

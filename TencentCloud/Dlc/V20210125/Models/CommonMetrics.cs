@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonMetrics : AbstractModel
+    public class CommonMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建任务时长，单位：ms
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTaskTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTaskTime")]
         public float? CreateTaskTime{ get; set; }
 
         /// <summary>
         /// 预处理总时长，单位：ms
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessTime")]
         public float? ProcessTime{ get; set; }
 
         /// <summary>
         /// 排队时长，单位：ms
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueueTime")]
+        [Newtonsoft.Json.JsonProperty("QueueTime")]
         public float? QueueTime{ get; set; }
 
         /// <summary>
         /// 执行时长，单位：ms
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionTime")]
         public float? ExecutionTime{ get; set; }
 
         /// <summary>
         /// 是否命中结果缓存
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsResultCacheHit")]
+        [Newtonsoft.Json.JsonProperty("IsResultCacheHit")]
         public bool? IsResultCacheHit{ get; set; }
 
         /// <summary>
         /// 匹配物化视图数据量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MatchedMVBytes")]
+        [Newtonsoft.Json.JsonProperty("MatchedMVBytes")]
         public long? MatchedMVBytes{ get; set; }
 
         /// <summary>
         /// 匹配物化视图列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MatchedMVs")]
+        [Newtonsoft.Json.JsonProperty("MatchedMVs")]
         public string MatchedMVs{ get; set; }
 
         /// <summary>
         /// 结果数据量，单位：byte
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AffectedBytes")]
+        [Newtonsoft.Json.JsonProperty("AffectedBytes")]
         public string AffectedBytes{ get; set; }
 
         /// <summary>
         /// 	结果行数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AffectedRows")]
+        [Newtonsoft.Json.JsonProperty("AffectedRows")]
         public long? AffectedRows{ get; set; }
 
         /// <summary>
         /// 扫描数据量，单位：byte
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessedBytes")]
+        [Newtonsoft.Json.JsonProperty("ProcessedBytes")]
         public long? ProcessedBytes{ get; set; }
 
         /// <summary>
         /// 	扫描行数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessedRows")]
+        [Newtonsoft.Json.JsonProperty("ProcessedRows")]
         public long? ProcessedRows{ get; set; }
 
 

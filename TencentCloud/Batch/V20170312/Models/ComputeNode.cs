@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComputeNode : AbstractModel
+    public class ComputeNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计算节点ID
         /// </summary>
-        [JsonProperty("ComputeNodeId")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeId")]
         public string ComputeNodeId{ get; set; }
 
         /// <summary>
         /// 计算节点实例ID，对于CVM场景，即为CVM的InstanceId
         /// </summary>
-        [JsonProperty("ComputeNodeInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeInstanceId")]
         public string ComputeNodeInstanceId{ get; set; }
 
         /// <summary>
         /// 计算节点状态。取值范围：<br><li>PENDING：表示创建中</li><li>SUBMITTED：表示已提交创建</li><li>CREATING：表示创建中</li><li>CREATED：表示创建完成</li><li>CREATION_FAILED：表示创建失败。</li><li>RUNNING：表示运行中。</li><li>ABNORMAL：表示节点异常。</li><li>DELETING：表示删除中。</li>
         /// </summary>
-        [JsonProperty("ComputeNodeState")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeState")]
         public string ComputeNodeState{ get; set; }
 
         /// <summary>
         /// CPU核数
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// 内存容量，单位GiB
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public ulong? Mem{ get; set; }
 
         /// <summary>
         /// 资源创建完成时间
         /// </summary>
-        [JsonProperty("ResourceCreatedTime")]
+        [Newtonsoft.Json.JsonProperty("ResourceCreatedTime")]
         public string ResourceCreatedTime{ get; set; }
 
         /// <summary>
         /// 计算节点运行  TaskInstance 可用容量。0表示计算节点忙碌。
         /// </summary>
-        [JsonProperty("TaskInstanceNumAvailable")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceNumAvailable")]
         public ulong? TaskInstanceNumAvailable{ get; set; }
 
         /// <summary>
         /// Batch Agent 版本
         /// </summary>
-        [JsonProperty("AgentVersion")]
+        [Newtonsoft.Json.JsonProperty("AgentVersion")]
         public string AgentVersion{ get; set; }
 
         /// <summary>
         /// 实例内网IP
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
         /// <summary>
         /// 实例公网IP
         /// </summary>
-        [JsonProperty("PublicIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddresses")]
         public string[] PublicIpAddresses{ get; set; }
 
         /// <summary>
         /// 计算环境资源类型，当前为CVM和CPM（黑石）
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 计算环境资源来源。<br>BATCH_CREATED：由批量计算创建的实例资源。<br>
         /// USER_ATTACHED：用户添加到计算环境中的实例资源。
         /// </summary>
-        [JsonProperty("ResourceOrigin")]
+        [Newtonsoft.Json.JsonProperty("ResourceOrigin")]
         public string ResourceOrigin{ get; set; }
 
 

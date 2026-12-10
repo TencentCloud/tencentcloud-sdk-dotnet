@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrderModifyObject : AbstractModel
+    public class OrderModifyObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 新产品标识,这里支持PRO_VERSION 专业版,FLAGSHIP 旗舰版
         /// </summary>
-        [JsonProperty("NewSubProductCode")]
+        [Newtonsoft.Json.JsonProperty("NewSubProductCode")]
         public string NewSubProductCode{ get; set; }
 
         /// <summary>
         /// 扩容/缩容数,变配子产品忽略该参数
         /// </summary>
-        [JsonProperty("InquireNum")]
+        [Newtonsoft.Json.JsonProperty("InquireNum")]
         public long? InquireNum{ get; set; }
 
 

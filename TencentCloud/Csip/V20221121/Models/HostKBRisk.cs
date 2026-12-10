@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostKBRisk : AbstractModel
+    public class HostKBRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>风险记录 ID（kb_risk.id）</p>
         /// </summary>
-        [JsonProperty("RiskID")]
+        [Newtonsoft.Json.JsonProperty("RiskID")]
         public ulong? RiskID{ get; set; }
 
         /// <summary>
         /// <p>Windows KB 补丁详细信息</p>
         /// </summary>
-        [JsonProperty("KBDetail")]
+        [Newtonsoft.Json.JsonProperty("KBDetail")]
         public KBDetail KBDetail{ get; set; }
 
         /// <summary>
         /// <p>受影响主机数</p>
         /// </summary>
-        [JsonProperty("EffectHostCount")]
+        [Newtonsoft.Json.JsonProperty("EffectHostCount")]
         public ulong? EffectHostCount{ get; set; }
 
         /// <summary>
         /// <p>最近扫描时间<br>参数格式：YYYY-MM-DD HH:mm:ss</p>
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
         /// <p>所属账号列表</p>
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public AccountBriefInfo[] Account{ get; set; }
 
         /// <summary>
         /// <p>修复状态<br>枚举值：<br>PENDING：待修复<br>SCANNING：扫描中<br>FIXED：已修复<br>IGNORED：已加白<br>FIXING：修复中<br>FIX_FAILED：修复失败</p>
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public string RiskStatus{ get; set; }
 
         /// <summary>
         /// <p>是否最新补丁</p><p>枚举值：</p><ul><li>true： 是</li><li>false： 否</li></ul>
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public bool? IsNew{ get; set; }
 
         /// <summary>
         /// <p>修复任务id</p>
         /// </summary>
-        [JsonProperty("FixTaskId")]
+        [Newtonsoft.Json.JsonProperty("FixTaskId")]
         public string FixTaskId{ get; set; }
 
 

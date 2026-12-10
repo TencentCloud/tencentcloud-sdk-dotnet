@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateK8sApiAbnormalRuleInfoRequest : AbstractModel
+    public class CreateK8sApiAbnormalRuleInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则详情
         /// </summary>
-        [JsonProperty("RuleInfo")]
+        [Newtonsoft.Json.JsonProperty("RuleInfo")]
         public K8sApiAbnormalRuleInfo RuleInfo{ get; set; }
 
         /// <summary>
         /// 拷贝规则ID(适用于复制规则场景)
         /// </summary>
-        [JsonProperty("CopySrcRuleID")]
+        [Newtonsoft.Json.JsonProperty("CopySrcRuleID")]
         public string CopySrcRuleID{ get; set; }
 
         /// <summary>
         /// 事件ID(已废弃，保留兼容性。事件加白请使用白名单接口 ModifyK8sApiAbnormalWhitelist)
         /// </summary>
-        [JsonProperty("EventID")]
+        [Newtonsoft.Json.JsonProperty("EventID")]
         public ulong? EventID{ get; set; }
 
 

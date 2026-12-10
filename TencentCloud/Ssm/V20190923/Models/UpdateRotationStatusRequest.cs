@@ -17,39 +17,40 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRotationStatusRequest : AbstractModel
+    public class UpdateRotationStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 云产品凭据名称。
+        /// <p>云产品凭据名称。</p>
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// 是否开启轮转。
-        /// true -- 开启轮转；
-        /// false -- 禁止轮转。
+        /// <p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
         /// </summary>
-        [JsonProperty("EnableRotation")]
+        [Newtonsoft.Json.JsonProperty("EnableRotation")]
         public bool? EnableRotation{ get; set; }
 
         /// <summary>
-        /// 轮转周期，以天为单位，最小为30天，最大为365天。
+        /// <p>轮转周期，以天为单位。开启轮转时需传入符合该凭据类型要求的周期。</p>
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public long? Frequency{ get; set; }
 
         /// <summary>
-        /// 用户设置的期望开始轮转时间，格式为：2006-01-02 15:04:05。
-        /// 当EnableRotation为true时，如果不填RotationBeginTime，则默认填充为当前时间。
+        /// <p>用户设置的期望开始轮转时间。开启轮转时，不填则使用当前时间。</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p><p>入参限制：传入时须晚于当前时间。</p>
         /// </summary>
-        [JsonProperty("RotationBeginTime")]
+        [Newtonsoft.Json.JsonProperty("RotationBeginTime")]
         public string RotationBeginTime{ get; set; }
+
+        /// <summary>
+        /// <p>凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，操作当前账号的凭据；操作其他账号的凭据时，需满足相应的账号关系、角色和权限要求。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
+        public string OwnerUin{ get; set; }
 
 
         /// <summary>
@@ -61,6 +62,7 @@ namespace TencentCloud.Ssm.V20190923.Models
             this.SetParamSimple(map, prefix + "EnableRotation", this.EnableRotation);
             this.SetParamSimple(map, prefix + "Frequency", this.Frequency);
             this.SetParamSimple(map, prefix + "RotationBeginTime", this.RotationBeginTime);
+            this.SetParamSimple(map, prefix + "OwnerUin", this.OwnerUin);
         }
     }
 }

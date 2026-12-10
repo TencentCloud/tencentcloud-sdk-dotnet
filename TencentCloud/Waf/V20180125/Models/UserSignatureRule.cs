@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserSignatureRule : AbstractModel
+    public class UserSignatureRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 特征ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 规则开关
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 主类ID
         /// </summary>
-        [JsonProperty("MainClassID")]
+        [Newtonsoft.Json.JsonProperty("MainClassID")]
         public string MainClassID{ get; set; }
 
         /// <summary>
         /// 子类ID
         /// </summary>
-        [JsonProperty("SubClassID")]
+        [Newtonsoft.Json.JsonProperty("SubClassID")]
         public string SubClassID{ get; set; }
 
         /// <summary>
         /// CVE ID
         /// </summary>
-        [JsonProperty("CveID")]
+        [Newtonsoft.Json.JsonProperty("CveID")]
         public string CveID{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 主类名字，根据Language字段输出中文/英文
         /// </summary>
-        [JsonProperty("MainClassName")]
+        [Newtonsoft.Json.JsonProperty("MainClassName")]
         public string MainClassName{ get; set; }
 
         /// <summary>
         /// 子类名字，根据Language字段输出中文/英文，若子类id为00000000，此字段为空
         /// </summary>
-        [JsonProperty("SubClassName")]
+        [Newtonsoft.Json.JsonProperty("SubClassName")]
         public string SubClassName{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 0/1
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public long? Reason{ get; set; }
 
         /// <summary>
         /// 1: 高危 2:中危 3:低危
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
 

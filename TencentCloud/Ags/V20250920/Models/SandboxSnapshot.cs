@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SandboxSnapshot : AbstractModel
+    public class SandboxSnapshot : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>沙箱快照 ID</p>
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// <p>沙箱快照名称</p>
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
         /// <p>源沙箱实例 ID，沙箱快照由其派生</p>
         /// </summary>
-        [JsonProperty("SourceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SourceInstanceId")]
         public string SourceInstanceId{ get; set; }
 
         /// <summary>
         /// <p>制作快照时是否包含内存状态</p>
         /// </summary>
-        [JsonProperty("MemoryIncluded")]
+        [Newtonsoft.Json.JsonProperty("MemoryIncluded")]
         public bool? MemoryIncluded{ get; set; }
 
         /// <summary>
         /// <p>沙箱快照状态</p><p>枚举值：</p><ul><li>ACTIVE： 可用</li><li>DELETING： 删除中</li><li>DELETED： 已删除</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>用于说明沙箱快照处于该状态的原因</p>
         /// </summary>
-        [JsonProperty("StatusReason")]
+        [Newtonsoft.Json.JsonProperty("StatusReason")]
         public string StatusReason{ get; set; }
 
         /// <summary>
         /// <p>云资源标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p><p>参数格式：ISO8601</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p><p>参数格式：ISO8601</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

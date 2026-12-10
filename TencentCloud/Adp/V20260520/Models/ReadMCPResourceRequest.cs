@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReadMCPResourceRequest : AbstractModel
+    public class ReadMCPResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>能力边界：一次请求只能读该 plugin 的资源</p>
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// <p>agent-exec 侧 thread</p>
         /// </summary>
-        [JsonProperty("ThreadId")]
+        [Newtonsoft.Json.JsonProperty("ThreadId")]
         public string ThreadId{ get; set; }
 
         /// <summary>
         /// <p>资源 URI，来源 tool 的 _meta.ui.resourceUri</p>
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
 

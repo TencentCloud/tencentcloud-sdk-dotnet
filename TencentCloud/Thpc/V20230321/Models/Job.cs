@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Job : AbstractModel
+    public class Job : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务配置信息。
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public Task[] Tasks{ get; set; }
 
         /// <summary>
         /// 作业名称。
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// 作业描述。
         /// </summary>
-        [JsonProperty("JobDescription")]
+        [Newtonsoft.Json.JsonProperty("JobDescription")]
         public string JobDescription{ get; set; }
 
         /// <summary>
         /// 作业优先级，数值越大，优先级越高，数值范围1～100。
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
         /// 描述任务的依赖关系，DAG有向无环图。
         /// </summary>
-        [JsonProperty("TaskDependencies")]
+        [Newtonsoft.Json.JsonProperty("TaskDependencies")]
         public TaskDependence[] TaskDependencies{ get; set; }
 
 

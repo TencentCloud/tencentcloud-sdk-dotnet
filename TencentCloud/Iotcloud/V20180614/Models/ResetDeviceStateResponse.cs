@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetDeviceStateResponse : AbstractModel
+    public class ResetDeviceStateResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量重置设备成功数
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public ulong? SuccessCount{ get; set; }
 
         /// <summary>
         /// 批量重置设备结果
         /// </summary>
-        [JsonProperty("ResetDeviceResults")]
+        [Newtonsoft.Json.JsonProperty("ResetDeviceResults")]
         public ResetDeviceResult[] ResetDeviceResults{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

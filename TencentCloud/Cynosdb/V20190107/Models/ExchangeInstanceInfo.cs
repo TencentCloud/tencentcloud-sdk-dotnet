@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExchangeInstanceInfo : AbstractModel
+    public class ExchangeInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源实例信息
         /// </summary>
-        [JsonProperty("SrcInstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceInfo")]
         public RollbackInstanceInfo SrcInstanceInfo{ get; set; }
 
         /// <summary>
         /// 目标实例信息
         /// </summary>
-        [JsonProperty("DstInstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("DstInstanceInfo")]
         public RollbackInstanceInfo DstInstanceInfo{ get; set; }
 
 

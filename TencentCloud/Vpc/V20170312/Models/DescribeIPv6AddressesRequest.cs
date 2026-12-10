@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIPv6AddressesRequest : AbstractModel
+    public class DescribeIPv6AddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 
         /// 注意：参数不支持同时指定`IPv6AddressIds`和`Filters`。
         /// </summary>
-        [JsonProperty("IPv6AddressIds")]
+        [Newtonsoft.Json.JsonProperty("IPv6AddressIds")]
         public string[] IPv6AddressIds{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// - tag-value - String - 是否必填：否 - （过滤条件）按照标签值进行过滤。
         /// - tag:tag-key - String - 是否必填：否 - （过滤条件）按照标签键值对进行过滤。tag-key使用具体的标签键进行替换。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
@@ -62,19 +60,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>False：不查询传统型IPv6地址信息</li>
         /// 默认值：False
         /// </summary>
-        [JsonProperty("Traditional")]
+        [Newtonsoft.Json.JsonProperty("Traditional")]
         public bool? Traditional{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。关于Offset的更进一步介绍请参考 API [简介](https://cloud.tencent.com/document/api/213/11646)中的相关小节。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。关于Limit的更进一步介绍请参考 API [简介](https://cloud.tencent.com/document/api/213/11646)中的相关小节。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

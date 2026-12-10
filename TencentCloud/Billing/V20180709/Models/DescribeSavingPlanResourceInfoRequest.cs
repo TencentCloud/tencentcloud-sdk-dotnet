@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSavingPlanResourceInfoRequest : AbstractModel
+    public class DescribeSavingPlanResourceInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数量，最大值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 购买开始时间，格式yyyy-MM-dd
         /// </summary>
-        [JsonProperty("CreateStartDate")]
+        [Newtonsoft.Json.JsonProperty("CreateStartDate")]
         public string CreateStartDate{ get; set; }
 
         /// <summary>
         /// 购买结束时间，格式yyyy-MM-dd
         /// </summary>
-        [JsonProperty("CreateEndDate")]
+        [Newtonsoft.Json.JsonProperty("CreateEndDate")]
         public string CreateEndDate{ get; set; }
 
 

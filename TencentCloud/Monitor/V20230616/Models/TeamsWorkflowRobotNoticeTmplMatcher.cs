@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TeamsWorkflowRobotNoticeTmplMatcher : AbstractModel
+    public class TeamsWorkflowRobotNoticeTmplMatcher : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>匹配状态 Invalid; Trigger 告警触发; Recovery 告警恢复</p><p>枚举值：</p><ul><li>Trigger： 告警触发</li><li>Recovery： 告警恢复</li></ul>
         /// </summary>
-        [JsonProperty("MatchingStatus")]
+        [Newtonsoft.Json.JsonProperty("MatchingStatus")]
         public string[] MatchingStatus{ get; set; }
 
         /// <summary>
         /// <p>模板配置</p>
         /// </summary>
-        [JsonProperty("Template")]
+        [Newtonsoft.Json.JsonProperty("Template")]
         public TeamsWorkflowRobotNoticeTmpl Template{ get; set; }
 
 

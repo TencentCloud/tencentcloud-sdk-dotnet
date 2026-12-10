@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateLiveAvatarScriptBroadcastRequest : AbstractModel
+    public class GenerateLiveAvatarScriptBroadcastRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数字人直播间 ID。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 话术 ID。
         /// </summary>
-        [JsonProperty("ScriptId")]
+        [Newtonsoft.Json.JsonProperty("ScriptId")]
         public string ScriptId{ get; set; }
 
         /// <summary>
         /// 音色 Key。如果不填，则默认使用数字人直播已经保存的音色。
         /// </summary>
-        [JsonProperty("TimbreKey")]
+        [Newtonsoft.Json.JsonProperty("TimbreKey")]
         public string TimbreKey{ get; set; }
 
         /// <summary>
         /// 语速（1.0为正常语速，范围[0.6-2.5]，值为0.6时播报语速最慢，值为2.5时播报语速最快。不传默认使用数字人直播间已设置的语速。
         /// </summary>
-        [JsonProperty("SpeechSpeed")]
+        [Newtonsoft.Json.JsonProperty("SpeechSpeed")]
         public float? SpeechSpeed{ get; set; }
 
         /// <summary>
         /// 音量大小，范围[0，10]，对应音量大小。默认为5，代表正常音量，值越大音量越高。不传使用数字人直播已设置的音量。
         /// </summary>
-        [JsonProperty("SpeechVolume")]
+        [Newtonsoft.Json.JsonProperty("SpeechVolume")]
         public long? SpeechVolume{ get; set; }
 
 

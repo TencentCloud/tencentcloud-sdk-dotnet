@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodePoolRuntime : AbstractModel
+    public class NodePoolRuntime : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点池ID
         /// </summary>
-        [JsonProperty("NodePoolId")]
+        [Newtonsoft.Json.JsonProperty("NodePoolId")]
         public string NodePoolId{ get; set; }
 
         /// <summary>
         /// 运行时类型，参考：https://cloud.tencent.com/document/api/457/105241
         /// </summary>
-        [JsonProperty("RuntimeType")]
+        [Newtonsoft.Json.JsonProperty("RuntimeType")]
         public string RuntimeType{ get; set; }
 
         /// <summary>
         /// 运行时版本，参考：https://cloud.tencent.com/document/api/457/105241
         /// </summary>
-        [JsonProperty("RuntimeVersion")]
+        [Newtonsoft.Json.JsonProperty("RuntimeVersion")]
         public string RuntimeVersion{ get; set; }
 
         /// <summary>
         /// 节点池名称，限制 255 字符
         /// </summary>
-        [JsonProperty("NodePoolName")]
+        [Newtonsoft.Json.JsonProperty("NodePoolName")]
         public string NodePoolName{ get; set; }
 
 

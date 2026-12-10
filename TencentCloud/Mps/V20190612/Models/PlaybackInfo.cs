@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlaybackInfo : AbstractModel
+    public class PlaybackInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>program持续时间，单位毫秒，直播有效。</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// <p>program启动方式，直播只支持Absolute，点播还支持Relative。</p>
         /// </summary>
-        [JsonProperty("TransitionType")]
+        [Newtonsoft.Json.JsonProperty("TransitionType")]
         public string TransitionType{ get; set; }
 
         /// <summary>
         /// <p>unix时间戳，Absolute场景下program的开始执行时间。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// <p>和所选program的插入顺序关系，分After和Before。</p>
         /// </summary>
-        [JsonProperty("RelativePosition")]
+        [Newtonsoft.Json.JsonProperty("RelativePosition")]
         public string RelativePosition{ get; set; }
 
         /// <summary>
         /// <p>所选的插入参考program id。</p>
         /// </summary>
-        [JsonProperty("RelativeProgramId")]
+        [Newtonsoft.Json.JsonProperty("RelativeProgramId")]
         public string RelativeProgramId{ get; set; }
 
         /// <summary>
         /// <p>垫片配置。</p>
         /// </summary>
-        [JsonProperty("ClipRangeConf")]
+        [Newtonsoft.Json.JsonProperty("ClipRangeConf")]
         public ClipRangeInfo ClipRangeConf{ get; set; }
 
         /// <summary>
         /// <p>RelativeProgramName。</p>
         /// </summary>
-        [JsonProperty("RelativeProgramName")]
+        [Newtonsoft.Json.JsonProperty("RelativeProgramName")]
         public string RelativeProgramName{ get; set; }
 
 

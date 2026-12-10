@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntelligenceRule : AbstractModel
+    public class IntelligenceRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 规则详情。
         /// </summary>
-        [JsonProperty("IntelligenceRuleItems")]
+        [Newtonsoft.Json.JsonProperty("IntelligenceRuleItems")]
         public IntelligenceRuleItem[] IntelligenceRuleItems{ get; set; }
 
 

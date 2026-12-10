@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlayAuthKeyInfo : AbstractModel
+    public class PlayAuthKeyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
@@ -35,25 +33,25 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0: 关闭。
         /// 1: 启用。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// 鉴权 Key。
         /// </summary>
-        [JsonProperty("AuthKey")]
+        [Newtonsoft.Json.JsonProperty("AuthKey")]
         public string AuthKey{ get; set; }
 
         /// <summary>
         /// 有效时间，单位：秒。
         /// </summary>
-        [JsonProperty("AuthDelta")]
+        [Newtonsoft.Json.JsonProperty("AuthDelta")]
         public ulong? AuthDelta{ get; set; }
 
         /// <summary>
         /// 鉴权 BackKey。
         /// </summary>
-        [JsonProperty("AuthBackKey")]
+        [Newtonsoft.Json.JsonProperty("AuthBackKey")]
         public string AuthBackKey{ get; set; }
 
 

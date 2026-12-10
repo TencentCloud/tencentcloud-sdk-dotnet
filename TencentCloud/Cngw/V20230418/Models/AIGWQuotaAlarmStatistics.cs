@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWQuotaAlarmStatistics : AbstractModel
+    public class AIGWQuotaAlarmStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>超限个数</p>
         /// </summary>
-        [JsonProperty("ExceededCount")]
+        [Newtonsoft.Json.JsonProperty("ExceededCount")]
         public long? ExceededCount{ get; set; }
 
         /// <summary>
         /// <p>临近限制个数</p>
         /// </summary>
-        [JsonProperty("NearLimitCount")]
+        [Newtonsoft.Json.JsonProperty("NearLimitCount")]
         public long? NearLimitCount{ get; set; }
 
         /// <summary>
         /// <p>预警个数</p>
         /// </summary>
-        [JsonProperty("WarningCount")]
+        [Newtonsoft.Json.JsonProperty("WarningCount")]
         public long? WarningCount{ get; set; }
 
         /// <summary>
         /// <p>预警总数</p>
         /// </summary>
-        [JsonProperty("TotalAlarmCount")]
+        [Newtonsoft.Json.JsonProperty("TotalAlarmCount")]
         public long? TotalAlarmCount{ get; set; }
 
 

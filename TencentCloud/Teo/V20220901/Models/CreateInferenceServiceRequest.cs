@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInferenceServiceRequest : AbstractModel
+    public class CreateInferenceServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>站点 ID。</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>推理服务的名称。长度限制不超过 30 个字符，仅支持小写字母、数字、连字符，以字母开头，数字或字母结尾，不支持重复。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
         /// </summary>
-        [JsonProperty("ListenPort")]
+        [Newtonsoft.Json.JsonProperty("ListenPort")]
         public long? ListenPort{ get; set; }
 
         /// <summary>
         /// <p>推理服务的容器配置。当前仅支持设置 1 个容器。</p>
         /// </summary>
-        [JsonProperty("Containers")]
+        [Newtonsoft.Json.JsonProperty("Containers")]
         public InferenceContainerConfig[] Containers{ get; set; }
 
         /// <summary>
         /// <p>推理服务的资源配置。</p>
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public InferenceResourceConfig ResourceConfig{ get; set; }
 
         /// <summary>
         /// <p>推理服务亲和性配置。</p>
         /// </summary>
-        [JsonProperty("AffinityConfig")]
+        [Newtonsoft.Json.JsonProperty("AffinityConfig")]
         public InferenceAffinityConfig AffinityConfig{ get; set; }
 
         /// <summary>
         /// <p>推理服务的请求路径列表。最多支持 20 个路径。</p>
         /// </summary>
-        [JsonProperty("RequestPaths")]
+        [Newtonsoft.Json.JsonProperty("RequestPaths")]
         public string[] RequestPaths{ get; set; }
 
         /// <summary>
         /// <p>描述信息。长度限制不超过 60 个字符。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutonomyActionVo : AbstractModel
+    public class AutonomyActionVo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自治任务ID。
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public long? ActionId{ get; set; }
 
         /// <summary>
         /// 自治事件ID。
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// 类型：支持RedisAutoScaleUp
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 自治任务触发时间。格式: "yyyy-MM-dd HH:mm:ss"
         /// </summary>
-        [JsonProperty("TriggerTime")]
+        [Newtonsoft.Json.JsonProperty("TriggerTime")]
         public string TriggerTime{ get; set; }
 
         /// <summary>
         /// 自治任务创建时间。格式: "yyyy-MM-dd HH:mm:ss"
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 自治任务更新时间，格式: "yyyy-MM-dd HH:mm:ss"
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 自治任务完成时间。格式: "yyyy-MM-dd HH:mm:ss"
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// 剩余时间，单位：秒。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 触发原因。
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
@@ -86,7 +84,7 @@ namespace TencentCloud.Dbbrain.V20210527.Models
         /// TERMINATED - 已终止  
         /// CANCELLED  - 已取消  
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

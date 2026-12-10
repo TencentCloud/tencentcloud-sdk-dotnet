@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePersonSampleRequest : AbstractModel
+    public class DeletePersonSampleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 素材 ID。
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
 

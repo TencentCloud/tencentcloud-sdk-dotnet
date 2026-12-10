@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RaspEventOverview : AbstractModel
+    public class RaspEventOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可防御漏洞数
         /// </summary>
-        [JsonProperty("DefenceVuls")]
+        [Newtonsoft.Json.JsonProperty("DefenceVuls")]
         public long? DefenceVuls{ get; set; }
 
         /// <summary>
         /// 可精准防御漏洞数
         /// </summary>
-        [JsonProperty("PreciseDefenseVuls")]
+        [Newtonsoft.Json.JsonProperty("PreciseDefenseVuls")]
         public long? PreciseDefenseVuls{ get; set; }
 
         /// <summary>
         /// 未处理的应用防御事件数
         /// </summary>
-        [JsonProperty("UnhandledRaspEvents")]
+        [Newtonsoft.Json.JsonProperty("UnhandledRaspEvents")]
         public long? UnhandledRaspEvents{ get; set; }
 
         /// <summary>
         /// 未处理的内存马扫描事件数
         /// </summary>
-        [JsonProperty("UnhandledMemShellScanEvents")]
+        [Newtonsoft.Json.JsonProperty("UnhandledMemShellScanEvents")]
         public long? UnhandledMemShellScanEvents{ get; set; }
 
         /// <summary>
         /// 未处理的内存马注入事件数
         /// </summary>
-        [JsonProperty("UnhandledMemShellInjectEvents")]
+        [Newtonsoft.Json.JsonProperty("UnhandledMemShellInjectEvents")]
         public long? UnhandledMemShellInjectEvents{ get; set; }
 
         /// <summary>
         /// 每日未处理事件趋势
         /// </summary>
-        [JsonProperty("UnHandledEvents")]
+        [Newtonsoft.Json.JsonProperty("UnHandledEvents")]
         public long?[] UnHandledEvents{ get; set; }
 
         /// <summary>
         /// 每日漏洞检测事件趋势
         /// </summary>
-        [JsonProperty("RaspAttackCounts")]
+        [Newtonsoft.Json.JsonProperty("RaspAttackCounts")]
         public long?[] RaspAttackCounts{ get; set; }
 
         /// <summary>
         /// 每日漏洞防御事件趋势
         /// </summary>
-        [JsonProperty("RaspDefendCounts")]
+        [Newtonsoft.Json.JsonProperty("RaspDefendCounts")]
         public long?[] RaspDefendCounts{ get; set; }
 
         /// <summary>
         /// 每日内存马检测事件趋势
         /// </summary>
-        [JsonProperty("MemShellAttackCounts")]
+        [Newtonsoft.Json.JsonProperty("MemShellAttackCounts")]
         public long?[] MemShellAttackCounts{ get; set; }
 
         /// <summary>
         /// 每日内存马防御事件趋势
         /// </summary>
-        [JsonProperty("MemShellDefendCounts")]
+        [Newtonsoft.Json.JsonProperty("MemShellDefendCounts")]
         public long?[] MemShellDefendCounts{ get; set; }
 
         /// <summary>
         /// 日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string[] Date{ get; set; }
 
         /// <summary>
         /// 开通RASP防护开关资产数
         /// </summary>
-        [JsonProperty("ProtectAssetOpenCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectAssetOpenCount")]
         public ulong? ProtectAssetOpenCount{ get; set; }
 
         /// <summary>
         /// 全部资产数
         /// </summary>
-        [JsonProperty("ProtectAssetCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectAssetCount")]
         public ulong? ProtectAssetCount{ get; set; }
 
         /// <summary>
         /// 绑定了旗舰版的资产防护数
         /// </summary>
-        [JsonProperty("UltimateAssetCount")]
+        [Newtonsoft.Json.JsonProperty("UltimateAssetCount")]
         public ulong? UltimateAssetCount{ get; set; }
 
         /// <summary>
         /// 绑定了重保防护包的资产数
         /// </summary>
-        [JsonProperty("RaspAssetCount")]
+        [Newtonsoft.Json.JsonProperty("RaspAssetCount")]
         public ulong? RaspAssetCount{ get; set; }
 
         /// <summary>
         /// 未授权的资产数
         /// </summary>
-        [JsonProperty("NotProtectAssetCount")]
+        [Newtonsoft.Json.JsonProperty("NotProtectAssetCount")]
         public ulong? NotProtectAssetCount{ get; set; }
 
         /// <summary>
         /// 近7天未处理事件数
         /// </summary>
-        [JsonProperty("RecentUnhandledEvents")]
+        [Newtonsoft.Json.JsonProperty("RecentUnhandledEvents")]
         public long? RecentUnhandledEvents{ get; set; }
 
         /// <summary>
         /// 防御成功的总次数
         /// </summary>
-        [JsonProperty("RaspDefendCount")]
+        [Newtonsoft.Json.JsonProperty("RaspDefendCount")]
         public long? RaspDefendCount{ get; set; }
 
 

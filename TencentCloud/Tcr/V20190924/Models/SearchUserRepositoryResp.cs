@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchUserRepositoryResp : AbstractModel
+    public class SearchUserRepositoryResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总个数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 仓库列表
         /// </summary>
-        [JsonProperty("RepoInfo")]
+        [Newtonsoft.Json.JsonProperty("RepoInfo")]
         public RepoInfo[] RepoInfo{ get; set; }
 
         /// <summary>
         /// Server
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string Server{ get; set; }
 
         /// <summary>
         /// PrivilegeFiltered
         /// </summary>
-        [JsonProperty("PrivilegeFiltered")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeFiltered")]
         public bool? PrivilegeFiltered{ get; set; }
 
 

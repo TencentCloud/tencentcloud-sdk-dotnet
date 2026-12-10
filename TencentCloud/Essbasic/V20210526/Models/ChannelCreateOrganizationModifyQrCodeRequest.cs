@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelCreateOrganizationModifyQrCodeRequest : AbstractModel
+    public class ChannelCreateOrganizationModifyQrCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 第三方平台子客企业中的员工标识: Agent. ProxyOperator.OpenId
         /// 第三方平台子客企业和员工必须已经经过实名认证
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
 

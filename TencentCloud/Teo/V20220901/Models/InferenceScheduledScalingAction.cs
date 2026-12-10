@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceScheduledScalingAction : AbstractModel
+    public class InferenceScheduledScalingAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cron 表达式，用于描述定时伸缩动作的触发时间。采用 5 字段标准 Cron 格式：分钟 小时 日期 月份 星期。不支持秒字段和年份字段。
         /// </summary>
-        [JsonProperty("CronExpression")]
+        [Newtonsoft.Json.JsonProperty("CronExpression")]
         public string CronExpression{ get; set; }
 
         /// <summary>
         /// 命中该定时伸缩动作后，推理服务需要调整到的最小实例数。若同一评估窗口内多个定时伸缩动作同时命中，则使用其中最大的 MinInstanceCount。
         /// </summary>
-        [JsonProperty("MinInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("MinInstanceCount")]
         public long? MinInstanceCount{ get; set; }
 
 

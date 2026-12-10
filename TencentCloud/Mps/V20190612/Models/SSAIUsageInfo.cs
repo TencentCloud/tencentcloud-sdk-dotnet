@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SSAIUsageInfo : AbstractModel
+    public class SSAIUsageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 广告请求成功次数
         /// </summary>
-        [JsonProperty("AdRequestSuccess")]
+        [Newtonsoft.Json.JsonProperty("AdRequestSuccess")]
         public ulong? AdRequestSuccess{ get; set; }
 
         /// <summary>
         /// 广告请求失败次数
         /// </summary>
-        [JsonProperty("AdRequestFail")]
+        [Newtonsoft.Json.JsonProperty("AdRequestFail")]
         public ulong? AdRequestFail{ get; set; }
 
         /// <summary>
         /// 曝光次数
         /// </summary>
-        [JsonProperty("Impression")]
+        [Newtonsoft.Json.JsonProperty("Impression")]
         public ulong? Impression{ get; set; }
 
         /// <summary>
         /// 中贴个性化广告填充率
         /// </summary>
-        [JsonProperty("MidFillRate")]
+        [Newtonsoft.Json.JsonProperty("MidFillRate")]
         public float? MidFillRate{ get; set; }
 
         /// <summary>
         /// 中贴广告标记时间
         /// </summary>
-        [JsonProperty("AdMarkerTime")]
+        [Newtonsoft.Json.JsonProperty("AdMarkerTime")]
         public float? AdMarkerTime{ get; set; }
 
         /// <summary>
         /// 中贴个性化替换时间
         /// </summary>
-        [JsonProperty("ReplacedTime")]
+        [Newtonsoft.Json.JsonProperty("ReplacedTime")]
         public float? ReplacedTime{ get; set; }
 
         /// <summary>
         /// 前贴广告替换率
         /// </summary>
-        [JsonProperty("PreReplaceRate")]
+        [Newtonsoft.Json.JsonProperty("PreReplaceRate")]
         public float? PreReplaceRate{ get; set; }
 
         /// <summary>
         /// 前贴广告请求数
         /// </summary>
-        [JsonProperty("PreReqNum")]
+        [Newtonsoft.Json.JsonProperty("PreReqNum")]
         public ulong? PreReqNum{ get; set; }
 
         /// <summary>
         /// 前贴广告替换数
         /// </summary>
-        [JsonProperty("PreReplacedNum")]
+        [Newtonsoft.Json.JsonProperty("PreReplacedNum")]
         public ulong? PreReplacedNum{ get; set; }
 
         /// <summary>
         /// 各广告配置用量详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsageDetails")]
+        [Newtonsoft.Json.JsonProperty("UsageDetails")]
         public UsageDetail[] UsageDetails{ get; set; }
 
 

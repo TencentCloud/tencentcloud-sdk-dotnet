@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IDCardResult : AbstractModel
+    public class IDCardResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 正面结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Front")]
+        [Newtonsoft.Json.JsonProperty("Front")]
         public IDCardInfoResult Front{ get; set; }
 
         /// <summary>
         /// 反面结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Back")]
+        [Newtonsoft.Json.JsonProperty("Back")]
         public IDCardInfoResult Back{ get; set; }
 
 

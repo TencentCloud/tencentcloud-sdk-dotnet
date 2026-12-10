@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DMSColumnOrder : AbstractModel
+    public class DMSColumnOrder : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Col")]
+        [Newtonsoft.Json.JsonProperty("Col")]
         public string Col{ get; set; }
 
         /// <summary>
         /// 排序
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
 

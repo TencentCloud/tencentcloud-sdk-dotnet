@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSResult : AbstractModel
+    public class MPSResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 智能语音识别结果。
         /// </summary>
-        [JsonProperty("AiAsrResults")]
+        [Newtonsoft.Json.JsonProperty("AiAsrResults")]
         public string[] AiAsrResults{ get; set; }
 
         /// <summary>
         /// 智能文字识别结果。
         /// </summary>
-        [JsonProperty("AiOcrResults")]
+        [Newtonsoft.Json.JsonProperty("AiOcrResults")]
         public string[] AiOcrResults{ get; set; }
 
         /// <summary>
         /// 内容质检结果。
         /// </summary>
-        [JsonProperty("StreamQuaCtrlResults")]
+        [Newtonsoft.Json.JsonProperty("StreamQuaCtrlResults")]
         public string[] StreamQuaCtrlResults{ get; set; }
 
 

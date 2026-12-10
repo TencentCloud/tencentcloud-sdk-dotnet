@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RespLimit : AbstractModel
+    public class RespLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配额信息
         /// </summary>
-        [JsonProperty("LimitInfo")]
+        [Newtonsoft.Json.JsonProperty("LimitInfo")]
         public Limit[] LimitInfo{ get; set; }
 
 

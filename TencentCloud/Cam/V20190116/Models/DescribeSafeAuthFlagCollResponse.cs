@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSafeAuthFlagCollResponse : AbstractModel
+    public class DescribeSafeAuthFlagCollResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 登录保护设置
         /// </summary>
-        [JsonProperty("LoginFlag")]
+        [Newtonsoft.Json.JsonProperty("LoginFlag")]
         public LoginActionFlag LoginFlag{ get; set; }
 
         /// <summary>
         /// 敏感操作保护设置
         /// </summary>
-        [JsonProperty("ActionFlag")]
+        [Newtonsoft.Json.JsonProperty("ActionFlag")]
         public LoginActionFlag ActionFlag{ get; set; }
 
         /// <summary>
         /// 异地登录保护设置
         /// </summary>
-        [JsonProperty("OffsiteFlag")]
+        [Newtonsoft.Json.JsonProperty("OffsiteFlag")]
         public OffsiteFlag OffsiteFlag{ get; set; }
 
         /// <summary>
         /// 是否提示信任设备1 ：提示 0: 不提示
         /// </summary>
-        [JsonProperty("PromptTrust")]
+        [Newtonsoft.Json.JsonProperty("PromptTrust")]
         public long? PromptTrust{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

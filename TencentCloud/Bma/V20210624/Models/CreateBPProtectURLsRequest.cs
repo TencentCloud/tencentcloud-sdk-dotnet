@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBPProtectURLsRequest : AbstractModel
+    public class CreateBPProtectURLsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业名称
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// 电话号码
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 营业执照
         /// </summary>
-        [JsonProperty("LicenseName")]
+        [Newtonsoft.Json.JsonProperty("LicenseName")]
         public string LicenseName{ get; set; }
 
         /// <summary>
         /// 保护网站
         /// </summary>
-        [JsonProperty("ProtectURLs")]
+        [Newtonsoft.Json.JsonProperty("ProtectURLs")]
         public string[] ProtectURLs{ get; set; }
 
         /// <summary>
         /// 网站名称
         /// </summary>
-        [JsonProperty("ProtectWebs")]
+        [Newtonsoft.Json.JsonProperty("ProtectWebs")]
         public string[] ProtectWebs{ get; set; }
 
 

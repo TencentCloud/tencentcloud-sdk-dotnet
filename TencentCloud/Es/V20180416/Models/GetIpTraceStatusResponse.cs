@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetIpTraceStatusResponse : AbstractModel
+    public class GetIpTraceStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启IP溯源</p>
         /// </summary>
-        [JsonProperty("OpenIpTrace")]
+        [Newtonsoft.Json.JsonProperty("OpenIpTrace")]
         public bool? OpenIpTrace{ get; set; }
 
         /// <summary>
         /// <p>IP溯源开启持续时间，单位：秒</p>
         /// </summary>
-        [JsonProperty("DurationTime")]
+        [Newtonsoft.Json.JsonProperty("DurationTime")]
         public long? DurationTime{ get; set; }
 
         /// <summary>
         /// <p>IP溯源配置</p>
         /// </summary>
-        [JsonProperty("IpTraceConfig")]
+        [Newtonsoft.Json.JsonProperty("IpTraceConfig")]
         public IpTraceConfig IpTraceConfig{ get; set; }
 
         /// <summary>
         /// <p>上次执行时间</p>
         /// </summary>
-        [JsonProperty("LastStartTime")]
+        [Newtonsoft.Json.JsonProperty("LastStartTime")]
         public string LastStartTime{ get; set; }
 
         /// <summary>
         /// <p>上次关闭时间</p>
         /// </summary>
-        [JsonProperty("LastEndTime")]
+        [Newtonsoft.Json.JsonProperty("LastEndTime")]
         public string LastEndTime{ get; set; }
 
         /// <summary>
         /// <p>是否过滤Kibana节点IP</p>
         /// </summary>
-        [JsonProperty("FilterKibanaIp")]
+        [Newtonsoft.Json.JsonProperty("FilterKibanaIp")]
         public bool? FilterKibanaIp{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

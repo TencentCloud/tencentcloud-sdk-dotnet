@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProxyEndPointsRequest : AbstractModel
+    public class CreateProxyEndPointsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群 ID。</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>proxyEndPoint的参数配置</p>
         /// </summary>
-        [JsonProperty("ProxyEndPointItems")]
+        [Newtonsoft.Json.JsonProperty("ProxyEndPointItems")]
         public ProxyEndPointItem[] ProxyEndPointItems{ get; set; }
 
 

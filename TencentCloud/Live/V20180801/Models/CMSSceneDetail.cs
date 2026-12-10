@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CMSSceneDetail : AbstractModel
+    public class CMSSceneDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略信息</p>
         /// </summary>
-        [JsonProperty("BizInfos")]
+        [Newtonsoft.Json.JsonProperty("BizInfos")]
         public CMSBizInfo[] BizInfos{ get; set; }
 
         /// <summary>
         /// <p>SceneID 。</p>
         /// </summary>
-        [JsonProperty("SceneID")]
+        [Newtonsoft.Json.JsonProperty("SceneID")]
         public string SceneID{ get; set; }
 
 

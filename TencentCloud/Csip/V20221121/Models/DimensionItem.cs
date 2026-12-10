@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DimensionItem : AbstractModel
+    public class DimensionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Csip.V20221121.Models
         /// threat_detection：威胁检测
         /// protection_config：防护配置
         /// </summary>
-        [JsonProperty("DimensionId")]
+        [Newtonsoft.Json.JsonProperty("DimensionId")]
         public string DimensionId{ get; set; }
 
         /// <summary>
         /// 维度名称
         /// </summary>
-        [JsonProperty("DimensionName")]
+        [Newtonsoft.Json.JsonProperty("DimensionName")]
         public string DimensionName{ get; set; }
 
         /// <summary>
         /// 维度扣分上限
         /// </summary>
-        [JsonProperty("MaxDeductScore")]
+        [Newtonsoft.Json.JsonProperty("MaxDeductScore")]
         public long? MaxDeductScore{ get; set; }
 
         /// <summary>
         /// 维度实际扣分
         /// </summary>
-        [JsonProperty("DeductScore")]
+        [Newtonsoft.Json.JsonProperty("DeductScore")]
         public long? DeductScore{ get; set; }
 
         /// <summary>
         /// 子项列表
         /// </summary>
-        [JsonProperty("Categories")]
+        [Newtonsoft.Json.JsonProperty("Categories")]
         public CategoryItem[] Categories{ get; set; }
 
 

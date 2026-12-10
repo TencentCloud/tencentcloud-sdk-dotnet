@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListEventMetric : AbstractModel
+    public class DescribePolicyConditionListEventMetric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>事件id</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// <p>事件名称</p>
         /// </summary>
-        [JsonProperty("EventShowName")]
+        [Newtonsoft.Json.JsonProperty("EventShowName")]
         public string EventShowName{ get; set; }
 
         /// <summary>
         /// <p>是否需要恢复</p>
         /// </summary>
-        [JsonProperty("NeedRecovered")]
+        [Newtonsoft.Json.JsonProperty("NeedRecovered")]
         public bool? NeedRecovered{ get; set; }
 
         /// <summary>
         /// <p>事件类型，预留字段，当前固定取值为2</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
 

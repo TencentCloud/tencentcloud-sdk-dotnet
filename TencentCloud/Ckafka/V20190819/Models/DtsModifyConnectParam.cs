@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DtsModifyConnectParam : AbstractModel
+    public class DtsModifyConnectParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dts实例Id【不支持修改】
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// Dts的连接port【不支持修改】
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Dts消费分组的Id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Dts消费分组的账号
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Dts消费分组的密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 是否更新到关联的Datahub任务，默认为true
         /// </summary>
-        [JsonProperty("IsUpdate")]
+        [Newtonsoft.Json.JsonProperty("IsUpdate")]
         public bool? IsUpdate{ get; set; }
 
         /// <summary>
         /// Dts订阅的topic【不支持修改】
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
 

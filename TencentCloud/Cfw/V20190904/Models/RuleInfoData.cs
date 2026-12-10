@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleInfoData : AbstractModel
+    public class RuleInfoData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行顺序
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public ulong? OrderIndex{ get; set; }
 
         /// <summary>
         /// 访问源
         /// </summary>
-        [JsonProperty("SourceIp")]
+        [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
         /// 访问目的
         /// </summary>
-        [JsonProperty("TargetIp")]
+        [Newtonsoft.Json.JsonProperty("TargetIp")]
         public string TargetIp{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 策略, 0：观察，1：阻断，2：放行
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public string Strategy{ get; set; }
 
         /// <summary>
         /// 访问源类型，1是IP，3是域名，4是IP地址模板，5是域名地址模板
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// 方向，0：出站，1：入站
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// 访问目的类型，1是IP，3是域名，4是IP地址模板，5是域名地址模板
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public ulong? TargetType{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// id值
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 日志id，从告警处创建必传，其它为空
         /// </summary>
-        [JsonProperty("LogId")]
+        [Newtonsoft.Json.JsonProperty("LogId")]
         public string LogId{ get; set; }
 
         /// <summary>
         /// 城市Code
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public ulong? City{ get; set; }
 
         /// <summary>
         /// 国家Code
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public ulong? Country{ get; set; }
 
         /// <summary>
         /// 云厂商，支持多个，以逗号分隔， 1:腾讯云（仅中国香港及海外）,2:阿里云,3:亚马逊云,4:华为云,5:微软云
         /// </summary>
-        [JsonProperty("CloudCode")]
+        [Newtonsoft.Json.JsonProperty("CloudCode")]
         public string CloudCode{ get; set; }
 
         /// <summary>
         /// 是否为地域
         /// </summary>
-        [JsonProperty("IsRegion")]
+        [Newtonsoft.Json.JsonProperty("IsRegion")]
         public ulong? IsRegion{ get; set; }
 
         /// <summary>
         /// 城市名
         /// </summary>
-        [JsonProperty("CityName")]
+        [Newtonsoft.Json.JsonProperty("CityName")]
         public string CityName{ get; set; }
 
         /// <summary>
         /// 国家名
         /// </summary>
-        [JsonProperty("CountryName")]
+        [Newtonsoft.Json.JsonProperty("CountryName")]
         public string CountryName{ get; set; }
 
         /// <summary>
         /// 国家二位iso代码或者省份缩写代码
         /// </summary>
-        [JsonProperty("RegionIso")]
+        [Newtonsoft.Json.JsonProperty("RegionIso")]
         public string RegionIso{ get; set; }
 
 

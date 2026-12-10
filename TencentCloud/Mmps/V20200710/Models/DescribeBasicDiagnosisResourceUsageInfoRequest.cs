@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mmps.V20200710.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBasicDiagnosisResourceUsageInfoRequest : AbstractModel
+    public class DescribeBasicDiagnosisResourceUsageInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 诊断模式 1:基础诊断，2:深度诊断
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
 

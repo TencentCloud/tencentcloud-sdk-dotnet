@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRabbitMQServerlessBindingRequest : AbstractModel
+    public class DeleteRabbitMQServerlessBindingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Vhost参数
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// 路由关系Id
         /// </summary>
-        [JsonProperty("BindingId")]
+        [Newtonsoft.Json.JsonProperty("BindingId")]
         public long? BindingId{ get; set; }
 
 

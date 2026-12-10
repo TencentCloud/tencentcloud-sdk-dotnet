@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPasswordComplexityRequest : AbstractModel
+    public class ModifyPasswordComplexityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例名</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>是否开启密码复杂度</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>大写和小写字符最小个数</p><p>取值范围：[1, 16]</p>
         /// </summary>
-        [JsonProperty("MixedCaseCount")]
+        [Newtonsoft.Json.JsonProperty("MixedCaseCount")]
         public ulong? MixedCaseCount{ get; set; }
 
         /// <summary>
         /// <p>数字字符最小长度</p><p>取值范围：[1, 16]</p>
         /// </summary>
-        [JsonProperty("NumberCount")]
+        [Newtonsoft.Json.JsonProperty("NumberCount")]
         public ulong? NumberCount{ get; set; }
 
         /// <summary>
         /// <p>特殊字符最小长度</p><p>取值范围：[1, 16]</p>
         /// </summary>
-        [JsonProperty("SpecialCharCount")]
+        [Newtonsoft.Json.JsonProperty("SpecialCharCount")]
         public ulong? SpecialCharCount{ get; set; }
 
         /// <summary>
         /// <p>密码最小长度</p><p>取值范围：[8, 64]</p>
         /// </summary>
-        [JsonProperty("Length")]
+        [Newtonsoft.Json.JsonProperty("Length")]
         public ulong? Length{ get; set; }
 
 

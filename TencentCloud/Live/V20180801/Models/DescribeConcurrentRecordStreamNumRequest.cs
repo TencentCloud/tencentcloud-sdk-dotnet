@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConcurrentRecordStreamNumRequest : AbstractModel
+    public class DescribeConcurrentRecordStreamNumRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 直播类型，SlowLive：慢直播。
         /// NormalLive：普通直播。
         /// </summary>
-        [JsonProperty("LiveType")]
+        [Newtonsoft.Json.JsonProperty("LiveType")]
         public string LiveType{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2）YYYY-MM-DD hh:mm:ss：使用此格式时，默认代表北京时间。
         /// 可以查询最近180天的数据。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -46,19 +44,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2）YYYY-MM-DD hh:mm:ss：使用此格式时，默认代表北京时间。
         /// 时间跨度最大支持31天。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 如果为空，查询所有地区数据；如果为“Mainland”，查询国内数据；如果为“Oversea”，则查询国外数据。
         /// </summary>
-        [JsonProperty("MainlandOrOversea")]
+        [Newtonsoft.Json.JsonProperty("MainlandOrOversea")]
         public string MainlandOrOversea{ get; set; }
 
         /// <summary>
         /// 推流域名列表，不填表示总体数据。
         /// </summary>
-        [JsonProperty("PushDomains")]
+        [Newtonsoft.Json.JsonProperty("PushDomains")]
         public string[] PushDomains{ get; set; }
 
 

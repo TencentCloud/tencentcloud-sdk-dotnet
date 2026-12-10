@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSmartEraseTemplateRequest : AbstractModel
+    public class CreateSmartEraseTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>智能擦除模板名称长度限制：64 个字符。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>擦除类型</p><ul><li>subtitle 去字幕</li><li>watermark 去水印</li><li>privacy 隐私保护</li></ul>
         /// </summary>
-        [JsonProperty("EraseType")]
+        [Newtonsoft.Json.JsonProperty("EraseType")]
         public string EraseType{ get; set; }
 
         /// <summary>
         /// <p>智能擦除模板描述信息长度限制：256 个字符。</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>字幕擦除配置，EraseType取subtitle时必填且仅此时生效。</p>
         /// </summary>
-        [JsonProperty("EraseSubtitleConfig")]
+        [Newtonsoft.Json.JsonProperty("EraseSubtitleConfig")]
         public SmartEraseSubtitleConfig EraseSubtitleConfig{ get; set; }
 
         /// <summary>
         /// <p>水印擦除配置，EraseType取watermark时必填且仅此时生效。</p>
         /// </summary>
-        [JsonProperty("EraseWatermarkConfig")]
+        [Newtonsoft.Json.JsonProperty("EraseWatermarkConfig")]
         public SmartEraseWatermarkConfig EraseWatermarkConfig{ get; set; }
 
         /// <summary>
         /// <p>隐私保护配置，EraseType取privacy时必填且仅此时生效。</p>
         /// </summary>
-        [JsonProperty("ErasePrivacyConfig")]
+        [Newtonsoft.Json.JsonProperty("ErasePrivacyConfig")]
         public SmartErasePrivacyConfig ErasePrivacyConfig{ get; set; }
 
 

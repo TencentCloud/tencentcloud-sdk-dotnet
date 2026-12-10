@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sslpod.V20190605.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NoticeInfoResult : AbstractModel
+    public class NoticeInfoResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通知ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 通知开关信息；0：关闭；15开启
         /// </summary>
-        [JsonProperty("NoticeType")]
+        [Newtonsoft.Json.JsonProperty("NoticeType")]
         public long? NoticeType{ get; set; }
 
         /// <summary>
         /// 额度信息
         /// </summary>
-        [JsonProperty("LimitInfos")]
+        [Newtonsoft.Json.JsonProperty("LimitInfos")]
         public LimitInfo[] LimitInfos{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceBasicRequest : AbstractModel
+    public class ModifyInstanceBasicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 用来标注修改计算资源
         /// </summary>
-        [JsonProperty("ResourceBaseType")]
+        [Newtonsoft.Json.JsonProperty("ResourceBaseType")]
         public string ResourceBaseType{ get; set; }
 
         /// <summary>
         /// 需要修改的计算资源id，与ResourceBaseType 配合使用
         /// </summary>
-        [JsonProperty("ComputeResourceId")]
+        [Newtonsoft.Json.JsonProperty("ComputeResourceId")]
         public string ComputeResourceId{ get; set; }
 
 

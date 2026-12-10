@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Iap.V20240713.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIAPUserOIDCConfigResponse : AbstractModel
+    public class DescribeIAPUserOIDCConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 身份提供商类型。 13：IAP用户OIDC身份提供商
         /// </summary>
-        [JsonProperty("ProviderType")]
+        [Newtonsoft.Json.JsonProperty("ProviderType")]
         public ulong? ProviderType{ get; set; }
 
         /// <summary>
         /// 身份提供商URL
         /// </summary>
-        [JsonProperty("IdentityUrl")]
+        [Newtonsoft.Json.JsonProperty("IdentityUrl")]
         public string IdentityUrl{ get; set; }
 
         /// <summary>
         /// 签名公钥
         /// </summary>
-        [JsonProperty("IdentityKey")]
+        [Newtonsoft.Json.JsonProperty("IdentityKey")]
         public string IdentityKey{ get; set; }
 
         /// <summary>
         /// 客户端id
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// 状态：0:未设置，11:已开启，2:已禁用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// HTTPS CA证书的验证指纹，允许英文字母和数字，每个指纹长度为40个字符，最多5个指纹。
         /// </summary>
-        [JsonProperty("Fingerprints")]
+        [Newtonsoft.Json.JsonProperty("Fingerprints")]
         public string[] Fingerprints{ get; set; }
 
         /// <summary>
         /// 是否需要开启自动使用OIDC签名公钥，1:需要，2:不需要，默认不需要
         /// </summary>
-        [JsonProperty("EnableAutoPublicKey")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoPublicKey")]
         public ulong? EnableAutoPublicKey{ get; set; }
 
         /// <summary>
         /// 授权请求Endpoint
         /// </summary>
-        [JsonProperty("AuthorizationEndpoint")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationEndpoint")]
         public string AuthorizationEndpoint{ get; set; }
 
         /// <summary>
         /// 授权请求Scope
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string[] Scope{ get; set; }
 
         /// <summary>
         /// 授权请求Response type
         /// </summary>
-        [JsonProperty("ResponseType")]
+        [Newtonsoft.Json.JsonProperty("ResponseType")]
         public string ResponseType{ get; set; }
 
         /// <summary>
         /// 授权请求Response mode
         /// </summary>
-        [JsonProperty("ResponseMode")]
+        [Newtonsoft.Json.JsonProperty("ResponseMode")]
         public string ResponseMode{ get; set; }
 
         /// <summary>
         /// 映射字段名称
         /// </summary>
-        [JsonProperty("MappingFiled")]
+        [Newtonsoft.Json.JsonProperty("MappingFiled")]
         public string MappingFiled{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

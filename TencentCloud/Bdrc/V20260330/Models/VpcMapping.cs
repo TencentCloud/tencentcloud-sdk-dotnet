@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcMapping : AbstractModel
+    public class VpcMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 映射规则主键ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 所属容灾策略ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SitePairId")]
+        [Newtonsoft.Json.JsonProperty("SitePairId")]
         public string SitePairId{ get; set; }
 
         /// <summary>
         /// 源端VPC ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceVpc")]
+        [Newtonsoft.Json.JsonProperty("SourceVpc")]
         public string SourceVpc{ get; set; }
 
         /// <summary>
         /// 源端子网ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceSubnet")]
+        [Newtonsoft.Json.JsonProperty("SourceSubnet")]
         public string SourceSubnet{ get; set; }
 
         /// <summary>
         /// 目标端VPC ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetVpc")]
+        [Newtonsoft.Json.JsonProperty("TargetVpc")]
         public string TargetVpc{ get; set; }
 
         /// <summary>
         /// 目标端子网ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetSubnet")]
+        [Newtonsoft.Json.JsonProperty("TargetSubnet")]
         public string TargetSubnet{ get; set; }
 
         /// <summary>
         /// 映射状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 生命周期状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LifeState")]
+        [Newtonsoft.Json.JsonProperty("LifeState")]
         public string LifeState{ get; set; }
 
 

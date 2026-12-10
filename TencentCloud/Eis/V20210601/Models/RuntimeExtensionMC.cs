@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Eis.V20210601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuntimeExtensionMC : AbstractModel
+    public class RuntimeExtensionMC : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 扩展组件类型：0:cdc 1:dataway-java
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 部署规格vcore数
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public float? Size{ get; set; }
 
         /// <summary>
         /// 副本数
         /// </summary>
-        [JsonProperty("Replica")]
+        [Newtonsoft.Json.JsonProperty("Replica")]
         public long? Replica{ get; set; }
 
         /// <summary>
         /// 扩展组件名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 状态 1:未启用 2:已启用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public long? CreatedAt{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public long? UpdatedAt{ get; set; }
 
 

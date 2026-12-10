@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckBankCard2EVerificationRequest : AbstractModel
+    public class CheckBankCard2EVerificationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息; 必选
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 银行卡号
         /// </summary>
-        [JsonProperty("BankCard")]
+        [Newtonsoft.Json.JsonProperty("BankCard")]
         public string BankCard{ get; set; }
 
         /// <summary>
         /// 姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

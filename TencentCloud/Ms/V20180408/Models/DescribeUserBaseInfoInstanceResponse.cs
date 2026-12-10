@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserBaseInfoInstanceResponse : AbstractModel
+    public class DescribeUserBaseInfoInstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户uin信息
         /// </summary>
-        [JsonProperty("UserUin")]
+        [Newtonsoft.Json.JsonProperty("UserUin")]
         public ulong? UserUin{ get; set; }
 
         /// <summary>
         /// 用户APPID信息
         /// </summary>
-        [JsonProperty("UserAppid")]
+        [Newtonsoft.Json.JsonProperty("UserAppid")]
         public ulong? UserAppid{ get; set; }
 
         /// <summary>
         /// 系统时间戳
         /// </summary>
-        [JsonProperty("TimeStamp")]
+        [Newtonsoft.Json.JsonProperty("TimeStamp")]
         public ulong? TimeStamp{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FirstPage : AbstractModel
+    public class FirstPage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 出入院诊断
         /// </summary>
-        [JsonProperty("DischargeDiagnosis")]
+        [Newtonsoft.Json.JsonProperty("DischargeDiagnosis")]
         public DischargeDiagnosis[] DischargeDiagnosis{ get; set; }
 
         /// <summary>
         /// 病理诊断
         /// </summary>
-        [JsonProperty("PathologicalDiagnosis")]
+        [Newtonsoft.Json.JsonProperty("PathologicalDiagnosis")]
         public BlockInfo PathologicalDiagnosis{ get; set; }
 
         /// <summary>
         /// 临床诊断
         /// </summary>
-        [JsonProperty("ClinicalDiagnosis")]
+        [Newtonsoft.Json.JsonProperty("ClinicalDiagnosis")]
         public BlockInfo ClinicalDiagnosis{ get; set; }
 
         /// <summary>
         /// 受伤中毒的外部原因
         /// </summary>
-        [JsonProperty("DamagePoi")]
+        [Newtonsoft.Json.JsonProperty("DamagePoi")]
         public BlockInfoV2 DamagePoi{ get; set; }
 
         /// <summary>
         /// 病案首页第二页
         /// </summary>
-        [JsonProperty("Fp2NdItems")]
+        [Newtonsoft.Json.JsonProperty("Fp2NdItems")]
         public Fp2NdItem[] Fp2NdItems{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

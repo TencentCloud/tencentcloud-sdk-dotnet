@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWsTokenRequest : AbstractModel
+    public class GetWsTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接入类型， 5-API 访客，目前仅支持传5
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         ///   应用AppKey </br>   获取方式:</br>   1、应用发布后在应用页面[发布管理]-[调用信息]-[API管理]处获取</br>   2、参考 https://cloud.tencent.com/document/product/1759/109469 第二项
         /// </summary>
-        [JsonProperty("BotAppKey")]
+        [Newtonsoft.Json.JsonProperty("BotAppKey")]
         public string BotAppKey{ get; set; }
 
         /// <summary>
         /// 访客ID（外部输入，建议唯一，标识当前接入会话的用户）
         /// 长度限制： string(64)，即最长不超过64个字符
         /// </summary>
-        [JsonProperty("VisitorBizId")]
+        [Newtonsoft.Json.JsonProperty("VisitorBizId")]
         public string VisitorBizId{ get; set; }
 
         /// <summary>
         /// 知识标签，用于知识库中知识的检索过滤。该字段即将下线，请使用对话端接口中的 custom_variables 字段替代该字段。
         /// </summary>
-        [JsonProperty("VisitorLabels")]
+        [Newtonsoft.Json.JsonProperty("VisitorLabels")]
         [System.Obsolete]
         public GetWsTokenReq_Label[] VisitorLabels{ get; set; }
 

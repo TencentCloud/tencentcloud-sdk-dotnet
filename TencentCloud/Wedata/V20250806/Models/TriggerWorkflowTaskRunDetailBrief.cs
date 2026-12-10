@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerWorkflowTaskRunDetailBrief : AbstractModel
+    public class TriggerWorkflowTaskRunDetailBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作流运行信息
         /// </summary>
-        [JsonProperty("TriggerWorkflowRun")]
+        [Newtonsoft.Json.JsonProperty("TriggerWorkflowRun")]
         public TriggerWorkflowRunBrief TriggerWorkflowRun{ get; set; }
 
         /// <summary>
         /// 任务运行信息
         /// </summary>
-        [JsonProperty("TriggerTaskRuns")]
+        [Newtonsoft.Json.JsonProperty("TriggerTaskRuns")]
         public TriggerTaskRunBrief[] TriggerTaskRuns{ get; set; }
 
         /// <summary>
         /// 业务状态枚举信息
         /// </summary>
-        [JsonProperty("BizStateEnumInfos")]
+        [Newtonsoft.Json.JsonProperty("BizStateEnumInfos")]
         public BizStateEnumInfoBrief[] BizStateEnumInfos{ get; set; }
 
 

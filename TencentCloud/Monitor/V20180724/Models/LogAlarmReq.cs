@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogAlarmReq : AbstractModel
+    public class LogAlarmReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// apm实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 检索条件信息
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public LogFilterInfo[] Filter{ get; set; }
 
         /// <summary>
         /// 告警合并开启/暂停
         /// </summary>
-        [JsonProperty("AlarmMerge")]
+        [Newtonsoft.Json.JsonProperty("AlarmMerge")]
         public string AlarmMerge{ get; set; }
 
         /// <summary>
         /// 告警合并时间
         /// </summary>
-        [JsonProperty("AlarmMergeTime")]
+        [Newtonsoft.Json.JsonProperty("AlarmMergeTime")]
         public string AlarmMergeTime{ get; set; }
 
 

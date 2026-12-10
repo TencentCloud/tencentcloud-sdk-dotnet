@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBCustomDisasterRecoverGroupTagsRequest : AbstractModel
+    public class ModifyDBCustomDisasterRecoverGroupTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>置放群组ID</p>
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupId")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupId")]
         public string DisasterRecoverGroupId{ get; set; }
 
         /// <summary>
         /// <p>为 DB Custom 置放群组绑定的标签信息</p><p>入参限制：参考标签侧的限制</p><p>如果置放群组未关联输入的标签键，则增加关联；若已关联，则将该置放群组关联的键对应的标签值修改为输入值。本接口中 AddTags 和 DeleteTagKeys 二者必须存在其一，且二者不能包含相同的标签键。</p>
         /// </summary>
-        [JsonProperty("AddTags")]
+        [Newtonsoft.Json.JsonProperty("AddTags")]
         public Tag[] AddTags{ get; set; }
 
         /// <summary>
         /// <p>需要解关联的标签Key</p><p>本接口中 AddTags 和 DeleteTagKeys 二者必须存在其一，且二者不能包含相同的标签键。</p>
         /// </summary>
-        [JsonProperty("DeleteTagKeys")]
+        [Newtonsoft.Json.JsonProperty("DeleteTagKeys")]
         public string[] DeleteTagKeys{ get; set; }
 
 

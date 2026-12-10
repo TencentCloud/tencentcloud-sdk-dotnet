@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Yunsou.V20191115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchResultItem : AbstractModel
+    public class SearchResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动态摘要信息
         /// </summary>
-        [JsonProperty("DocAbs")]
+        [Newtonsoft.Json.JsonProperty("DocAbs")]
         public string DocAbs{ get; set; }
 
         /// <summary>
         /// 检索文档id
         /// </summary>
-        [JsonProperty("DocId")]
+        [Newtonsoft.Json.JsonProperty("DocId")]
         public string DocId{ get; set; }
 
         /// <summary>
         /// 原始文档信息
         /// </summary>
-        [JsonProperty("DocMeta")]
+        [Newtonsoft.Json.JsonProperty("DocMeta")]
         public string DocMeta{ get; set; }
 
         /// <summary>
         /// 精计算得分
         /// </summary>
-        [JsonProperty("L2Score")]
+        [Newtonsoft.Json.JsonProperty("L2Score")]
         public float? L2Score{ get; set; }
 
         /// <summary>
         /// 文档级回传信息
         /// </summary>
-        [JsonProperty("SearchDebuginfo")]
+        [Newtonsoft.Json.JsonProperty("SearchDebuginfo")]
         public string SearchDebuginfo{ get; set; }
 
 

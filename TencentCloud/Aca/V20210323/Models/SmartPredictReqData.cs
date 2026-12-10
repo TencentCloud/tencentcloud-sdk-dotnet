@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartPredictReqData : AbstractModel
+    public class SmartPredictReqData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 病历和处方信息
         /// </summary>
-        [JsonProperty("RequestCase")]
+        [Newtonsoft.Json.JsonProperty("RequestCase")]
         public RequestCase RequestCase{ get; set; }
 
         /// <summary>
         /// 0--默认值，同时返回**疾病预测**和**用药审查**结果<br>1--仅返回**疾病预测**结果<br>2--仅返回**用药审查**结果<br>已同时激活两个模块时，可按需使用 
         /// </summary>
-        [JsonProperty("RequestType")]
+        [Newtonsoft.Json.JsonProperty("RequestType")]
         public long? RequestType{ get; set; }
 
 

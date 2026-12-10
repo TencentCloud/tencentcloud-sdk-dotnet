@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstancePackage : AbstractModel
+    public class InstancePackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例套餐资源id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
@@ -49,25 +47,25 @@ namespace TencentCloud.Igtm.V20231024.Models
         /// STANDARD：标准版
         /// ULTIMATE：旗舰版
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// 套餐过期时间
         /// </summary>
-        [JsonProperty("CurrentDeadline")]
+        [Newtonsoft.Json.JsonProperty("CurrentDeadline")]
         public string CurrentDeadline{ get; set; }
 
         /// <summary>
         /// 套餐创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 是否过期0否1是
         /// </summary>
-        [JsonProperty("IsExpire")]
+        [Newtonsoft.Json.JsonProperty("IsExpire")]
         public ulong? IsExpire{ get; set; }
 
         /// <summary>
@@ -75,49 +73,49 @@ namespace TencentCloud.Igtm.V20231024.Models
         /// ENABLED: 正常
         /// DISABLED: 禁用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 是否自动续费0不1是
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 计费项
         /// </summary>
-        [JsonProperty("CostItemList")]
+        [Newtonsoft.Json.JsonProperty("CostItemList")]
         public CostItem[] CostItemList{ get; set; }
 
         /// <summary>
         /// 最小检查间隔时间s
         /// </summary>
-        [JsonProperty("MinCheckInterval")]
+        [Newtonsoft.Json.JsonProperty("MinCheckInterval")]
         public ulong? MinCheckInterval{ get; set; }
 
         /// <summary>
         /// 最小TTL s
         /// </summary>
-        [JsonProperty("MinGlobalTtl")]
+        [Newtonsoft.Json.JsonProperty("MinGlobalTtl")]
         public ulong? MinGlobalTtl{ get; set; }
 
         /// <summary>
         /// 流量策略类型：ALL返回全部，WEIGHT权重
         /// </summary>
-        [JsonProperty("TrafficStrategy")]
+        [Newtonsoft.Json.JsonProperty("TrafficStrategy")]
         public string[] TrafficStrategy{ get; set; }
 
         /// <summary>
         /// 策略类型：LOCATION按地理位置调度，DELAY按延迟调度
         /// </summary>
-        [JsonProperty("ScheduleStrategy")]
+        [Newtonsoft.Json.JsonProperty("ScheduleStrategy")]
         public string[] ScheduleStrategy{ get; set; }
 
 

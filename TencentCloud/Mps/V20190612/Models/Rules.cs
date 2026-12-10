@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Rules : AbstractModel
+    public class Rules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 判断条件id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 判断条件配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public RuleConditionItem[] Conditions{ get; set; }
 
         /// <summary>
@@ -44,14 +42,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - &&：逻辑与
         /// - ||：逻辑或
         /// </summary>
-        [JsonProperty("Linker")]
+        [Newtonsoft.Json.JsonProperty("Linker")]
         public string Linker{ get; set; }
 
         /// <summary>
         /// 满足判断条件执行节点索引；
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RearDriveIndexs")]
+        [Newtonsoft.Json.JsonProperty("RearDriveIndexs")]
         public long?[] RearDriveIndexs{ get; set; }
 
 

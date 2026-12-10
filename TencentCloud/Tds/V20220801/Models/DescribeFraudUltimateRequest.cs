@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tds.V20220801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFraudUltimateRequest : AbstractModel
+    public class DescribeFraudUltimateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>客户端通过SDK获取的设备Token</p>
         /// </summary>
-        [JsonProperty("DeviceToken")]
+        [Newtonsoft.Json.JsonProperty("DeviceToken")]
         public string DeviceToken{ get; set; }
 
         /// <summary>
         /// <p>使用场景。目前仅支持login-登录场景、register-注册场景</p>
         /// </summary>
-        [JsonProperty("SceneCode")]
+        [Newtonsoft.Json.JsonProperty("SceneCode")]
         public string SceneCode{ get; set; }
 
         /// <summary>
         /// <p>用户唯一标识</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>事件时间戳（毫秒）</p>
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public ulong? EventTime{ get; set; }
 
         /// <summary>
         /// <p>事件耗时（毫秒），例如进入登录界面到点击登录按钮耗时</p>
         /// </summary>
-        [JsonProperty("ElapsedTime")]
+        [Newtonsoft.Json.JsonProperty("ElapsedTime")]
         public ulong? ElapsedTime{ get; set; }
 
         /// <summary>
         /// <p>微信的OpenId</p>
         /// </summary>
-        [JsonProperty("WeChatOpenId")]
+        [Newtonsoft.Json.JsonProperty("WeChatOpenId")]
         public string WeChatOpenId{ get; set; }
 
         /// <summary>
         /// <p>手机号码（注：不需要带国家代码 例如：15xxxxxxxxx）。可以传入原文、MD5或SHA256</p>
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// <p>客户端IP</p>
         /// </summary>
-        [JsonProperty("ClientIP")]
+        [Newtonsoft.Json.JsonProperty("ClientIP")]
         public string ClientIP{ get; set; }
 
         /// <summary>
         /// <p>QQ的OpenId</p>
         /// </summary>
-        [JsonProperty("QQOpenId")]
+        [Newtonsoft.Json.JsonProperty("QQOpenId")]
         public string QQOpenId{ get; set; }
 
         /// <summary>
         /// <p>数据授权信息</p>
         /// </summary>
-        [JsonProperty("DataAuthorization")]
+        [Newtonsoft.Json.JsonProperty("DataAuthorization")]
         public DataAuthorizationInfo DataAuthorization{ get; set; }
 
 

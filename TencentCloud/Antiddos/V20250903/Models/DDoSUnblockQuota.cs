@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSUnblockQuota : AbstractModel
+    public class DDoSUnblockQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>解封次数配额总数。</p>
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public ulong? TotalQuota{ get; set; }
 
         /// <summary>
         /// <p>已使用的配额总数。</p>
         /// </summary>
-        [JsonProperty("UsedQuota")]
+        [Newtonsoft.Json.JsonProperty("UsedQuota")]
         public ulong? UsedQuota{ get; set; }
 
         /// <summary>
         /// <p>配额生效的起始时间。</p>
         /// </summary>
-        [JsonProperty("QuotaStartTime")]
+        [Newtonsoft.Json.JsonProperty("QuotaStartTime")]
         public string QuotaStartTime{ get; set; }
 
         /// <summary>
         /// <p>配额生效的结束时间。</p>
         /// </summary>
-        [JsonProperty("QuotaEndTime")]
+        [Newtonsoft.Json.JsonProperty("QuotaEndTime")]
         public string QuotaEndTime{ get; set; }
 
 

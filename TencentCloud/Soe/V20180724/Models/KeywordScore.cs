@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Soe.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeywordScore : AbstractModel
+    public class KeywordScore : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关键词
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 发音精准度，取值范围[-1, 100]，当取-1时指完全不匹配，当为句子模式时，是所有已识别单词准确度的加权平均值，在reftext中但未识别出来的词不计入分数中。当为流式模式且请求中IsEnd未置1时，取值无意义。
         /// </summary>
-        [JsonProperty("PronAccuracy")]
+        [Newtonsoft.Json.JsonProperty("PronAccuracy")]
         public float? PronAccuracy{ get; set; }
 
         /// <summary>
         /// 发音流利度，取值范围[0, 1]，当为词模式时，取值无意义；当为流式模式且请求中IsEnd未置1时，取值无意义
         /// </summary>
-        [JsonProperty("PronFluency")]
+        [Newtonsoft.Json.JsonProperty("PronFluency")]
         public float? PronFluency{ get; set; }
 
         /// <summary>
         /// 发音完整度，取值范围[0, 1]，当为词模式时，取值无意义；当为流式模式且请求中IsEnd未置1时，取值无意义
         /// </summary>
-        [JsonProperty("PronCompletion")]
+        [Newtonsoft.Json.JsonProperty("PronCompletion")]
         public float? PronCompletion{ get; set; }
 
         /// <summary>
         /// 详细发音评估结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Words")]
+        [Newtonsoft.Json.JsonProperty("Words")]
         public WordRsp[] Words{ get; set; }
 
         /// <summary>
         /// 建议评分，取值范围[0,100]，评分方式为建议评分 = 准确度（PronAccuracy）× 完整度（PronCompletion）×（2 - 完整度（PronCompletion）），如若评分策略不符合请参考Words数组中的详细分数自定义评分逻辑。
         /// </summary>
-        [JsonProperty("SuggestedScore")]
+        [Newtonsoft.Json.JsonProperty("SuggestedScore")]
         public float? SuggestedScore{ get; set; }
 
 

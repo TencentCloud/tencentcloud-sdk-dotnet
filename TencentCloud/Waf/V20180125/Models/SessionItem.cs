@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionItem : AbstractModel
+    public class SessionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 匹配类型
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 起始模式
         /// </summary>
-        [JsonProperty("KeyOrStartMat")]
+        [Newtonsoft.Json.JsonProperty("KeyOrStartMat")]
         public string KeyOrStartMat{ get; set; }
 
         /// <summary>
         /// 结束模式
         /// </summary>
-        [JsonProperty("EndMat")]
+        [Newtonsoft.Json.JsonProperty("EndMat")]
         public string EndMat{ get; set; }
 
         /// <summary>
         /// 起始偏移
         /// </summary>
-        [JsonProperty("StartOffset")]
+        [Newtonsoft.Json.JsonProperty("StartOffset")]
         public string StartOffset{ get; set; }
 
         /// <summary>
         /// 结束偏移
         /// </summary>
-        [JsonProperty("EndOffset")]
+        [Newtonsoft.Json.JsonProperty("EndOffset")]
         public string EndOffset{ get; set; }
 
         /// <summary>
         /// 数据源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 更新时间戳
         /// </summary>
-        [JsonProperty("TsVersion")]
+        [Newtonsoft.Json.JsonProperty("TsVersion")]
         public string TsVersion{ get; set; }
 
         /// <summary>
         /// SessionID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public long? SessionId{ get; set; }
 
         /// <summary>
         /// Session名
         /// </summary>
-        [JsonProperty("SessionName")]
+        [Newtonsoft.Json.JsonProperty("SessionName")]
         public string SessionName{ get; set; }
 
         /// <summary>
         /// Session是否正在被启用
         /// </summary>
-        [JsonProperty("SessionInUsed")]
+        [Newtonsoft.Json.JsonProperty("SessionInUsed")]
         public bool? SessionInUsed{ get; set; }
 
         /// <summary>
         /// Session关联的CC规则ID
         /// </summary>
-        [JsonProperty("RelatedRuleID")]
+        [Newtonsoft.Json.JsonProperty("RelatedRuleID")]
         public long?[] RelatedRuleID{ get; set; }
 
         /// <summary>
         /// 精准匹配时，配置的key
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
 

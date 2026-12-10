@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBanWhiteListRequest : AbstractModel
+    public class CreateBanWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 阻断规则
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public BanWhiteList Rules{ get; set; }
 
         /// <summary>
         /// 事件ID，事件列表加白名单时传递，白名单添加成功后，会将事件变成已加白状态
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrganSummaryRequest : AbstractModel
+    public class DescribeOrganSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
 

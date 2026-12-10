@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTKEEdgeScriptRequest : AbstractModel
+    public class DescribeTKEEdgeScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 网卡名,指定边缘节点上kubelet向apiserver注册使用的网卡
         /// </summary>
-        [JsonProperty("Interface")]
+        [Newtonsoft.Json.JsonProperty("Interface")]
         public string Interface{ get; set; }
 
         /// <summary>
         /// 节点名字
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// json格式的节点配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// 可以下载某个历史版本的edgectl脚本，默认下载最新版本，edgectl版本信息可以在脚本里查看
         /// </summary>
-        [JsonProperty("ScriptVersion")]
+        [Newtonsoft.Json.JsonProperty("ScriptVersion")]
         public string ScriptVersion{ get; set; }
 
 

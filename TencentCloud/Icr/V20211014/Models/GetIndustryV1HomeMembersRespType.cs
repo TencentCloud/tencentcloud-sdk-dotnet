@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Icr.V20211014.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetIndustryV1HomeMembersRespType : AbstractModel
+    public class GetIndustryV1HomeMembersRespType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 类型名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
 

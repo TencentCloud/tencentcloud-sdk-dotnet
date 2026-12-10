@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvertiseTextDetection : AbstractModel
+    public class AdvertiseTextDetection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别出的文本行内容
         /// </summary>
-        [JsonProperty("DetectedText")]
+        [Newtonsoft.Json.JsonProperty("DetectedText")]
         public string DetectedText{ get; set; }
 
         /// <summary>
         /// 置信度 0 ~100
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// 文本行坐标，以四个顶点坐标表示
         /// </summary>
-        [JsonProperty("Polygon")]
+        [Newtonsoft.Json.JsonProperty("Polygon")]
         public Coord[] Polygon{ get; set; }
 
         /// <summary>
         /// 此字段为扩展字段。
         /// GeneralBasicOcr接口返回段落信息Parag，包含ParagNo。
         /// </summary>
-        [JsonProperty("AdvancedInfo")]
+        [Newtonsoft.Json.JsonProperty("AdvancedInfo")]
         public string AdvancedInfo{ get; set; }
 
 

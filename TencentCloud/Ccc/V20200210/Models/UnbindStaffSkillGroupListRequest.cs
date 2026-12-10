@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindStaffSkillGroupListRequest : AbstractModel
+    public class UnbindStaffSkillGroupListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 客服邮箱
         /// </summary>
-        [JsonProperty("StaffEmail")]
+        [Newtonsoft.Json.JsonProperty("StaffEmail")]
         public string StaffEmail{ get; set; }
 
         /// <summary>
         /// 解绑技能组列表
         /// </summary>
-        [JsonProperty("SkillGroupList")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupList")]
         public long?[] SkillGroupList{ get; set; }
 
 

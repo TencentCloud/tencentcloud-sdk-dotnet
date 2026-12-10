@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewProVersionRequest : AbstractModel
+    public class RenewProVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 购买相关参数。
         /// </summary>
-        [JsonProperty("ChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("ChargePrepaid")]
         public ChargePrepaid ChargePrepaid{ get; set; }
 
         /// <summary>
         /// 主机唯一ID，对应CVM的uuid、BM的InstanceId。
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
 

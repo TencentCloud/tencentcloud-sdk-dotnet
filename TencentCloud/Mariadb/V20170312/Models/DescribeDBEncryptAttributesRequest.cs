@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBEncryptAttributesRequest : AbstractModel
+    public class DescribeDBEncryptAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id，形如：tdsql-ow728lmc。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextOutputRes : AbstractModel
+    public class TextOutputRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作人,信安处理人企业微信ID
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 恶意类型，广告（10001）， 政治（20001）， 色情（20002）， 社会事件（20004）， 暴力（20011）， 低俗（20012）， 违法犯罪（20006）， 欺诈（20008）， 版权（20013）， 谣言（20104）， 其他（21000）
         /// </summary>
-        [JsonProperty("ResultType")]
+        [Newtonsoft.Json.JsonProperty("ResultType")]
         public long? ResultType{ get; set; }
 
         /// <summary>
         /// 恶意操作码，
         /// 删除（1）， 通过（2）， 先审后发（100012）
         /// </summary>
-        [JsonProperty("ResultCode")]
+        [Newtonsoft.Json.JsonProperty("ResultCode")]
         public long? ResultCode{ get; set; }
 
         /// <summary>
         /// 操作结果备注说明
         /// </summary>
-        [JsonProperty("ResultMsg")]
+        [Newtonsoft.Json.JsonProperty("ResultMsg")]
         public string ResultMsg{ get; set; }
 
 

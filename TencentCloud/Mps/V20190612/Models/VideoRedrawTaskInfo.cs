@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoRedrawTaskInfo : AbstractModel
+    public class VideoRedrawTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>转绘视频风格，如动漫、赛博朋克、水墨等</p><p>默认值：动漫风</p>
         /// </summary>
-        [JsonProperty("Style")]
+        [Newtonsoft.Json.JsonProperty("Style")]
         public string Style{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddDeviceResponse : AbstractModel
+    public class AddDeviceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>经过加密算法加密后的base64格式密钥</p>
         /// </summary>
-        [JsonProperty("DataKey")]
+        [Newtonsoft.Json.JsonProperty("DataKey")]
         public string DataKey{ get; set; }
 
         /// <summary>
         /// <p>设备ID</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>签名字符串</p>
         /// </summary>
-        [JsonProperty("Signature")]
+        [Newtonsoft.Json.JsonProperty("Signature")]
         public string Signature{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

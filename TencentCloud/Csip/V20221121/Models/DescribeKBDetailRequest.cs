@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKBDetailRequest : AbstractModel
+    public class DescribeKBDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// KB 补丁内部 ID（kb_info.id）
         /// </summary>
-        [JsonProperty("KBID")]
+        [Newtonsoft.Json.JsonProperty("KBID")]
         public ulong? KBID{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppGetDevicesRequest : AbstractModel
+    public class AppGetDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问Token
         /// </summary>
-        [JsonProperty("AccessToken")]
+        [Newtonsoft.Json.JsonProperty("AccessToken")]
         public string AccessToken{ get; set; }
 
 

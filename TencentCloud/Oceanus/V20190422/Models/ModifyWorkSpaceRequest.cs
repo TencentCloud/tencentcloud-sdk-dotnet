@@ -17,30 +17,40 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWorkSpaceRequest : AbstractModel
+    public class ModifyWorkSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 工作空间 SerialId
+        /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
-        /// 待修改的工作空间名称
+        /// <p>待修改的工作空间名称</p>
         /// </summary>
-        [JsonProperty("WorkSpaceName")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceName")]
         public string WorkSpaceName{ get; set; }
 
         /// <summary>
-        /// 待修改的工作空间备注
+        /// <p>待修改的工作空间备注</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
+
+        /// <summary>
+        /// <p>可替换标签</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ReplaceTags")]
+        public Tag[] ReplaceTags{ get; set; }
+
+        /// <summary>
+        /// <p>需删除标签</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DeleteTags")]
+        public DeletedTag[] DeleteTags{ get; set; }
 
 
         /// <summary>
@@ -51,6 +61,8 @@ namespace TencentCloud.Oceanus.V20190422.Models
             this.SetParamSimple(map, prefix + "WorkSpaceId", this.WorkSpaceId);
             this.SetParamSimple(map, prefix + "WorkSpaceName", this.WorkSpaceName);
             this.SetParamSimple(map, prefix + "Description", this.Description);
+            this.SetParamArrayObj(map, prefix + "ReplaceTags.", this.ReplaceTags);
+            this.SetParamArrayObj(map, prefix + "DeleteTags.", this.DeleteTags);
         }
     }
 }

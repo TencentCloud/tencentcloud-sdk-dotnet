@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextData : AbstractModel
+    public class TextData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本内容信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 文本概要信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// 文本标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextTagSet")]
+        [Newtonsoft.Json.JsonProperty("TextTagSet")]
         public MultiLevelTag TextTagSet{ get; set; }
 
         /// <summary>
         /// 文档下载地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebMediaURL")]
+        [Newtonsoft.Json.JsonProperty("WebMediaURL")]
         public string WebMediaURL{ get; set; }
 
 

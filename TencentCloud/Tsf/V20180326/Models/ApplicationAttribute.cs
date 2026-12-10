@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationAttribute : AbstractModel
+    public class ApplicationAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总实例个数</p>
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// <p>运行实例个数</p>
         /// </summary>
-        [JsonProperty("RunInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("RunInstanceCount")]
         public long? RunInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>应用下部署组个数</p>
         /// </summary>
-        [JsonProperty("GroupCount")]
+        [Newtonsoft.Json.JsonProperty("GroupCount")]
         public long? GroupCount{ get; set; }
 
         /// <summary>
         /// <p>运行中部署组个数</p>
         /// </summary>
-        [JsonProperty("RunningGroupCount")]
+        [Newtonsoft.Json.JsonProperty("RunningGroupCount")]
         public string RunningGroupCount{ get; set; }
 
         /// <summary>
         /// <p>异常部署组个数</p>
         /// </summary>
-        [JsonProperty("AbnormalCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalCount")]
         public string AbnormalCount{ get; set; }
 
         /// <summary>
         /// <p>镜像tag数量</p>
         /// </summary>
-        [JsonProperty("ImageTagCount")]
+        [Newtonsoft.Json.JsonProperty("ImageTagCount")]
         public long? ImageTagCount{ get; set; }
 
 

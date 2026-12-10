@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetSessionStatusRsp : AbstractModel
+    public class GetSessionStatusRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结果列表，与请求 Items 顺序一致
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public SessionStatusItem[] Items{ get; set; }
 
 

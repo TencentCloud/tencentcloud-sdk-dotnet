@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelListInfo : AbstractModel
+    public class ChannelListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 渠道类型 10000 微信订阅号 10001 微信服务号 10002 企微应用
         /// </summary>
-        [JsonProperty("ChannelType")]
+        [Newtonsoft.Json.JsonProperty("ChannelType")]
         public ulong? ChannelType{ get; set; }
 
         /// <summary>
         /// 渠道状态 1未发布 2运行中 3已下线
         /// </summary>
-        [JsonProperty("ChannelStatus")]
+        [Newtonsoft.Json.JsonProperty("ChannelStatus")]
         public ulong? ChannelStatus{ get; set; }
 
         /// <summary>
         /// 渠道名称
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// 渠道id 数据库主键
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 最后更新人
         /// </summary>
-        [JsonProperty("UpdatedUser")]
+        [Newtonsoft.Json.JsonProperty("UpdatedUser")]
         public string UpdatedUser{ get; set; }
 
         /// <summary>
         /// 智能体应用可见范围，public-所有人可见 private-仅自己可见 share-通过分享可见
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("YuanQiInfo")]
+        [Newtonsoft.Json.JsonProperty("YuanQiInfo")]
         public YuanQi YuanQiInfo{ get; set; }
 
 

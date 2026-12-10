@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDatahubTasksRes : AbstractModel
+    public class DescribeDatahubTasksRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Datahub任务信息列表
         /// </summary>
-        [JsonProperty("TaskList")]
+        [Newtonsoft.Json.JsonProperty("TaskList")]
         public DatahubTaskInfo[] TaskList{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LimitRange : AbstractModel
+    public class LimitRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最大CPU设置
         /// </summary>
-        [JsonProperty("MaxCPU")]
+        [Newtonsoft.Json.JsonProperty("MaxCPU")]
         public string MaxCPU{ get; set; }
 
         /// <summary>
         /// 最大内存设置（单位：Mi，Gi，Ti，M，G，T）
         /// </summary>
-        [JsonProperty("MaxMemory")]
+        [Newtonsoft.Json.JsonProperty("MaxMemory")]
         public string MaxMemory{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanTaskInfo : AbstractModel
+    public class ScanTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 任务状态码：1等待开始  2正在扫描  3扫描出错 4扫描完成
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 任务进度
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// 任务完成时间
         /// </summary>
-        [JsonProperty("TaskTime")]
+        [Newtonsoft.Json.JsonProperty("TaskTime")]
         public string TaskTime{ get; set; }
 
         /// <summary>
         /// 报告ID
         /// </summary>
-        [JsonProperty("ReportId")]
+        [Newtonsoft.Json.JsonProperty("ReportId")]
         public string ReportId{ get; set; }
 
         /// <summary>
         /// 报告名称
         /// </summary>
-        [JsonProperty("ReportName")]
+        [Newtonsoft.Json.JsonProperty("ReportName")]
         public string ReportName{ get; set; }
 
         /// <summary>
         /// 扫描计划，0-周期任务,1-立即扫描,2-定时扫描,3-自定义
         /// </summary>
-        [JsonProperty("ScanPlan")]
+        [Newtonsoft.Json.JsonProperty("ScanPlan")]
         public long? ScanPlan{ get; set; }
 
         /// <summary>
         /// 关联的资产数
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public long? AssetCount{ get; set; }
 
         /// <summary>
         /// APP ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 用户主账户ID
         /// </summary>
-        [JsonProperty("UIN")]
+        [Newtonsoft.Json.JsonProperty("UIN")]
         public string UIN{ get; set; }
 
         /// <summary>
         /// 用户名称
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PositionFenceItem : AbstractModel
+    public class PositionFenceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 围栏Id
         /// </summary>
-        [JsonProperty("FenceId")]
+        [Newtonsoft.Json.JsonProperty("FenceId")]
         public long? FenceId{ get; set; }
 
         /// <summary>
         /// 位置空间Id
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// 围栏名称
         /// </summary>
-        [JsonProperty("FenceName")]
+        [Newtonsoft.Json.JsonProperty("FenceName")]
         public string FenceName{ get; set; }
 
         /// <summary>
         /// 围栏描述
         /// </summary>
-        [JsonProperty("FenceDesc")]
+        [Newtonsoft.Json.JsonProperty("FenceDesc")]
         public string FenceDesc{ get; set; }
 
         /// <summary>
         /// 围栏区域信息，采用 GeoJSON 格式
         /// </summary>
-        [JsonProperty("FenceArea")]
+        [Newtonsoft.Json.JsonProperty("FenceArea")]
         public string FenceArea{ get; set; }
 
 

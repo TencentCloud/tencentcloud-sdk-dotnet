@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterMeta : AbstractModel
+    public class RegisterMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Checkpoint 子路径不能为空</p>
         /// </summary>
-        [JsonProperty("CheckpointSubPath")]
+        [Newtonsoft.Json.JsonProperty("CheckpointSubPath")]
         public string CheckpointSubPath{ get; set; }
 
         /// <summary>
         /// <p>来源训练实例标识（接入方自定义语义，可选）</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>接入方扩展键值列表（原样落库，平台不解释）</p>
         /// </summary>
-        [JsonProperty("Extras")]
+        [Newtonsoft.Json.JsonProperty("Extras")]
         public KVPair[] Extras{ get; set; }
 
 

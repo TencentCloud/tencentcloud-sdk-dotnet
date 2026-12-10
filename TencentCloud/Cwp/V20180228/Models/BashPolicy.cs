@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BashPolicy : AbstractModel
+    public class BashPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>1:有效 0:无效</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>0:黑名单 1:白名单</p>
         /// </summary>
-        [JsonProperty("White")]
+        [Newtonsoft.Json.JsonProperty("White")]
         public long? White{ get; set; }
 
         /// <summary>
         /// <p>0:告警 1:白名单 2:拦截</p>
         /// </summary>
-        [JsonProperty("BashAction")]
+        [Newtonsoft.Json.JsonProperty("BashAction")]
         public long? BashAction{ get; set; }
 
         /// <summary>
         /// <p>正则表达式 base64 加密,该字段废弃,如果写入则自动替换为Rules.Process.CmdLine</p>
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
         /// <p>危险等级(0:无，1: 高危 2:中危 3: 低危)</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// <p>生效范围（0:一组quuid 1:所有专业版(包含旗舰版) 2:所有旗舰版 3:所有主机）</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// <p>策略ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>策略描述</p>
         /// </summary>
-        [JsonProperty("Descript")]
+        [Newtonsoft.Json.JsonProperty("Descript")]
         public string Descript{ get; set; }
 
         /// <summary>
         /// <p>事件列表点击“加入白名单”时,需要传EventId 事件的id</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// <p>是否处理旧事件为白名单 0=不处理 1=处理</p>
         /// </summary>
-        [JsonProperty("DealOldEvents")]
+        [Newtonsoft.Json.JsonProperty("DealOldEvents")]
         public long? DealOldEvents{ get; set; }
 
         /// <summary>
         /// <p>生效主机的QUUID集合</p>
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
         /// <summary>
         /// <p>策略类型，0:系统  1:用户</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public long? Category{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>老版本兼容可能会用到</p>
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
         /// <p>规则表达式</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public PolicyRules Rules{ get; set; }
 
         /// <summary>
         /// <p>匹配类型：0-命令行（默认） 1-文件操作</p>
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public ulong? MatchType{ get; set; }
 
 

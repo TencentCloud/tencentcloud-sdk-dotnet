@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvInfo : AbstractModel
+    public class EnvInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账户下该环境唯一标识
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
@@ -35,25 +33,25 @@ namespace TencentCloud.Tcbr.V20220217.Models
         /// <li>miniapp：微信小程序</li>
         /// <li>qcloud ：腾讯云</li>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 环境别名，要以a-z开头，不能包含 a-zA-z0-9- 以外的字符
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 最后修改时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -61,19 +59,19 @@ namespace TencentCloud.Tcbr.V20220217.Models
         /// <li>NORMAL：正常可用</li>
         /// <li>UNAVAILABLE：服务不可用，可能是尚未初始化或者初始化过程中</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 是否到期自动降为免费版
         /// </summary>
-        [JsonProperty("IsAutoDegrade")]
+        [Newtonsoft.Json.JsonProperty("IsAutoDegrade")]
         public bool? IsAutoDegrade{ get; set; }
 
         /// <summary>
         /// 环境渠道
         /// </summary>
-        [JsonProperty("EnvChannel")]
+        [Newtonsoft.Json.JsonProperty("EnvChannel")]
         public string EnvChannel{ get; set; }
 
         /// <summary>
@@ -81,79 +79,79 @@ namespace TencentCloud.Tcbr.V20220217.Models
         /// <li> prepayment：预付费</li>
         /// <li> postpaid：后付费</li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 是否为默认环境
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// 环境所属地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 环境类型：baas, run, hosting, weda,tcbr
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// 数据库列表
         /// </summary>
-        [JsonProperty("Databases")]
+        [Newtonsoft.Json.JsonProperty("Databases")]
         public DatabasesInfo[] Databases{ get; set; }
 
         /// <summary>
         /// 存储列表
         /// </summary>
-        [JsonProperty("Storages")]
+        [Newtonsoft.Json.JsonProperty("Storages")]
         public StorageInfo[] Storages{ get; set; }
 
         /// <summary>
         /// 函数列表
         /// </summary>
-        [JsonProperty("Functions")]
+        [Newtonsoft.Json.JsonProperty("Functions")]
         public FunctionInfo[] Functions{ get; set; }
 
         /// <summary>
         /// 云日志服务列表
         /// </summary>
-        [JsonProperty("LogServices")]
+        [Newtonsoft.Json.JsonProperty("LogServices")]
         public LogServiceInfo[] LogServices{ get; set; }
 
         /// <summary>
         /// 静态资源信息
         /// </summary>
-        [JsonProperty("StaticStorages")]
+        [Newtonsoft.Json.JsonProperty("StaticStorages")]
         public StaticStorageInfo[] StaticStorages{ get; set; }
 
         /// <summary>
         /// 环境标签列表
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 自定义日志服务
         /// </summary>
-        [JsonProperty("CustomLogServices")]
+        [Newtonsoft.Json.JsonProperty("CustomLogServices")]
         public ClsInfo[] CustomLogServices{ get; set; }
 
         /// <summary>
         /// tcb产品套餐ID，参考DescribePackages接口的返回值。
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// 套餐中文名称，参考DescribePackages接口的返回值。
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
 

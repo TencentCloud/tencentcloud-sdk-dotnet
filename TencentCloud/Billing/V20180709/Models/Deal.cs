@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Deal : AbstractModel
+    public class Deal : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单号
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// 订单的状态 1：未支付 2：已支付3：发货中 4：已发货 5：发货失败 6：已退款 7：已关单 8：订单过期 9：订单已失效 10：产品已失效 11：代付拒绝 12：支付中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 支付者
         /// </summary>
-        [JsonProperty("Payer")]
+        [Newtonsoft.Json.JsonProperty("Payer")]
         public string Payer{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 创建人
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 实际支付金额（分）
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public long? RealTotalCost{ get; set; }
 
         /// <summary>
         /// 代金券抵扣金额（分）
         /// </summary>
-        [JsonProperty("VoucherDecline")]
+        [Newtonsoft.Json.JsonProperty("VoucherDecline")]
         public long? VoucherDecline{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 产品分类ID
         /// </summary>
-        [JsonProperty("GoodsCategoryId")]
+        [Newtonsoft.Json.JsonProperty("GoodsCategoryId")]
         public long? GoodsCategoryId{ get; set; }
 
         /// <summary>
         /// 产品详情
         /// </summary>
-        [JsonProperty("ProductInfo")]
+        [Newtonsoft.Json.JsonProperty("ProductInfo")]
         public ProductInfo[] ProductInfo{ get; set; }
 
         /// <summary>
         /// 时长
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public float? TimeSpan{ get; set; }
 
         /// <summary>
         /// 时间单位
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 货币单位
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// 折扣率
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public float? Policy{ get; set; }
 
         /// <summary>
         /// 单价（分）
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public float? Price{ get; set; }
 
         /// <summary>
         /// 原价（分）
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public float? TotalCost{ get; set; }
 
         /// <summary>
         /// 产品编码
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// 子产品编码
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// 大订单号
         /// </summary>
-        [JsonProperty("BigDealId")]
+        [Newtonsoft.Json.JsonProperty("BigDealId")]
         public string BigDealId{ get; set; }
 
         /// <summary>
         /// 退费公式
         /// </summary>
-        [JsonProperty("Formula")]
+        [Newtonsoft.Json.JsonProperty("Formula")]
         public string Formula{ get; set; }
 
         /// <summary>
         /// 退费涉及订单信息
         /// </summary>
-        [JsonProperty("RefReturnDeals")]
+        [Newtonsoft.Json.JsonProperty("RefReturnDeals")]
         public string RefReturnDeals{ get; set; }
 
         /// <summary>
         /// 付费模式：prePay 预付费 postPay后付费 riPay预留实例
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
@@ -171,32 +169,32 @@ namespace TencentCloud.Billing.V20180709.Models
         /// postMoveOut 按量计费迁出资源
         /// postMoveIn 按量计费迁入资源
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 产品编码中文名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 子产品编码中文名称
         /// </summary>
-        [JsonProperty("SubProductName")]
+        [Newtonsoft.Json.JsonProperty("SubProductName")]
         public string SubProductName{ get; set; }
 
         /// <summary>
         /// 订单对应的资源id, 查询参数Limit超过200，将返回null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string[] ResourceId{ get; set; }
 
         /// <summary>
         /// 订单对应的可用区Id
         /// </summary>
-        [JsonProperty("ZoneCode")]
+        [Newtonsoft.Json.JsonProperty("ZoneCode")]
         public string ZoneCode{ get; set; }
 
 

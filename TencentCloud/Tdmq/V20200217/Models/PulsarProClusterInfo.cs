@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PulsarProClusterInfo : AbstractModel
+    public class PulsarProClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群Id。</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群名称。</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>说明信息。</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>集群状态，0:创建中，1:正常，2:隔离</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>集群版本</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>节点分布情况</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeDistribution")]
+        [Newtonsoft.Json.JsonProperty("NodeDistribution")]
         public InstanceNodeDistribution[] NodeDistribution{ get; set; }
 
         /// <summary>
         /// <p>最大储存容量，单位：MB</p>
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public ulong? MaxStorage{ get; set; }
 
         /// <summary>
         /// <p>是否可以修改路由</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CanEditRoute")]
+        [Newtonsoft.Json.JsonProperty("CanEditRoute")]
         public bool? CanEditRoute{ get; set; }
 
         /// <summary>
         /// <p>代表是专业版和标准版的不同计费规格<br>PULSAR.P1固定存储<br>PULSAR.P2弹性存储<br>PULSAR.S2标准版</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BillingLabelVersion")]
+        [Newtonsoft.Json.JsonProperty("BillingLabelVersion")]
         public string BillingLabelVersion{ get; set; }
 
         /// <summary>
         /// <p>实例到期时间戳，毫秒级精度。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>是否开启自动创建主题<br>true就是开启了，false是关闭</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoCreateTopicStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoCreateTopicStatus")]
         public bool? AutoCreateTopicStatus{ get; set; }
 
         /// <summary>
         /// <p>自动创建主题的默认分区数，如果没开启就是0</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultPartitionNumber")]
+        [Newtonsoft.Json.JsonProperty("DefaultPartitionNumber")]
         public long? DefaultPartitionNumber{ get; set; }
 
         /// <summary>
         /// <p>用户自定义的租户别名，如果没有，会复用集群 ID</p>
         /// </summary>
-        [JsonProperty("Tenant")]
+        [Newtonsoft.Json.JsonProperty("Tenant")]
         public string Tenant{ get; set; }
 
         /// <summary>
         /// <p>删除保护开关标识</p>
         /// </summary>
-        [JsonProperty("DeleteProtection")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtection")]
         public long? DeleteProtection{ get; set; }
 
         /// <summary>
         /// <p>是否开启弹性tps</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul>
         /// </summary>
-        [JsonProperty("ElasticTpsEnabled")]
+        [Newtonsoft.Json.JsonProperty("ElasticTpsEnabled")]
         public long? ElasticTpsEnabled{ get; set; }
 
         /// <summary>
         /// <p>是否开启数据加密</p><p>枚举值：</p><ul><li>0： 关闭数据加密</li><li>1： 开启数据加密</li></ul>
         /// </summary>
-        [JsonProperty("EncryptionStatus")]
+        [Newtonsoft.Json.JsonProperty("EncryptionStatus")]
         public long? EncryptionStatus{ get; set; }
 
         /// <summary>
         /// <p>是否开启磁盘自动扩容。枚举值：0-关闭，1-开启</p>
         /// </summary>
-        [JsonProperty("AutoExpansionEnabled")]
+        [Newtonsoft.Json.JsonProperty("AutoExpansionEnabled")]
         public long? AutoExpansionEnabled{ get; set; }
 
 

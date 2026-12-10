@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageRankItem : AbstractModel
+    public class UsageRankItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全局排名（从 1 起）。分页场景下仍为全量排序中的位次，非页内序号
         /// </summary>
-        [JsonProperty("Rank")]
+        [Newtonsoft.Json.JsonProperty("Rank")]
         public long? Rank{ get; set; }
 
         /// <summary>
         /// 对象标识。apikey 维度为 APIKey ID；endpoint 维度为接入点；model 维度为模型名。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 对象展示名。apikey 维度返回 APIKey 名称（已删除的 APIKey 仍保留原名）；
         /// endpoint / model 维度等于 Key。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 时间周期内的统计值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Stats")]
+        [Newtonsoft.Json.JsonProperty("Stats")]
         public UsageStats Stats{ get; set; }
 
         /// <summary>
         /// 时间周期内的时序点列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Series")]
+        [Newtonsoft.Json.JsonProperty("Series")]
         public UsageSeries Series{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindResourceResult : AbstractModel
+    public class BindResourceResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源类型：clb、cdn、waf、live、vod、ddos、tke、apigateway、tcb、teo（edgeOne）
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 绑定资源地域结果
         /// </summary>
-        [JsonProperty("BindResourceRegionResult")]
+        [Newtonsoft.Json.JsonProperty("BindResourceRegionResult")]
         public BindResourceRegionResult[] BindResourceRegionResult{ get; set; }
 
 

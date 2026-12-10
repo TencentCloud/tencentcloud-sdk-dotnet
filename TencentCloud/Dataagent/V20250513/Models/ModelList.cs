@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelList : AbstractModel
+    public class ModelList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型版本名称</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>模型厂商</p>
         /// </summary>
-        [JsonProperty("Vendor")]
+        [Newtonsoft.Json.JsonProperty("Vendor")]
         public string Vendor{ get; set; }
 
         /// <summary>
         /// <p>展示名称</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>模型描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>上下文窗口大小，单位 token</p>
         /// </summary>
-        [JsonProperty("ContextWindow")]
+        [Newtonsoft.Json.JsonProperty("ContextWindow")]
         public long? ContextWindow{ get; set; }
 
         /// <summary>
         /// <p>模型图标 URL</p>
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// <p>计费倍率</p>
         /// </summary>
-        [JsonProperty("CreditMultiplier")]
+        [Newtonsoft.Json.JsonProperty("CreditMultiplier")]
         public float? CreditMultiplier{ get; set; }
 
         /// <summary>
         /// <p>思考配置</p>
         /// </summary>
-        [JsonProperty("Thinking")]
+        [Newtonsoft.Json.JsonProperty("Thinking")]
         public Thinking Thinking{ get; set; }
 
 

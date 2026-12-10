@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTraceCodeByIdResponse : AbstractModel
+    public class DescribeTraceCodeByIdResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("TraceCode")]
+        [Newtonsoft.Json.JsonProperty("TraceCode")]
         public TraceCode TraceCode{ get; set; }
 
         /// <summary>
         /// 码路径，如level是2，则为 [1级, 2级]
         /// </summary>
-        [JsonProperty("CodePath")]
+        [Newtonsoft.Json.JsonProperty("CodePath")]
         public string[] CodePath{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

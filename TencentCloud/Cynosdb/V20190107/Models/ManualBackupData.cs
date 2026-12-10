@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManualBackupData : AbstractModel
+    public class ManualBackupData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份类型。snapshot-快照备份
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// 备份方式。auto-自动备份，manual-手动
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// 备份时间
         /// </summary>
-        [JsonProperty("SnapshotTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotTime")]
         public string SnapshotTime{ get; set; }
 
         /// <summary>
         /// 跨地域备份项详细信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CrossRegionBackupInfos")]
+        [Newtonsoft.Json.JsonProperty("CrossRegionBackupInfos")]
         public CrossRegionBackupItem[] CrossRegionBackupInfos{ get; set; }
 
 

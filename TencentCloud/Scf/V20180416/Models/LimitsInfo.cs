@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LimitsInfo : AbstractModel
+    public class LimitsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间个数限制
         /// </summary>
-        [JsonProperty("NamespacesCount")]
+        [Newtonsoft.Json.JsonProperty("NamespacesCount")]
         public long? NamespacesCount{ get; set; }
 
         /// <summary>
         /// 命名空间限制信息
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public NamespaceLimit[] Namespace{ get; set; }
 
 

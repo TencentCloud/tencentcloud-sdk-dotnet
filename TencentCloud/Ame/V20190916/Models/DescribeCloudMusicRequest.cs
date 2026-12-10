@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudMusicRequest : AbstractModel
+    public class DescribeCloudMusicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌曲Id
         /// </summary>
-        [JsonProperty("MusicId")]
+        [Newtonsoft.Json.JsonProperty("MusicId")]
         public string MusicId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Ame.V20190916.Models
         /// <li>MP3-320K-FTD：320kbps已核验歌曲完整资源。</li>
         /// 默认为：MP3-128K-FTW
         /// </summary>
-        [JsonProperty("MusicType")]
+        [Newtonsoft.Json.JsonProperty("MusicType")]
         public string MusicType{ get; set; }
 
 

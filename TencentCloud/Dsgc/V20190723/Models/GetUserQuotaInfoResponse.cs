@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetUserQuotaInfoResponse : AbstractModel
+    public class GetUserQuotaInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID。
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 用户购买的DB配额。
         /// </summary>
-        [JsonProperty("DbTotalQuota")]
+        [Newtonsoft.Json.JsonProperty("DbTotalQuota")]
         public long? DbTotalQuota{ get; set; }
 
         /// <summary>
         /// 用户购买的COS存储量配额。
         /// </summary>
-        [JsonProperty("CosTotalQuota")]
+        [Newtonsoft.Json.JsonProperty("CosTotalQuota")]
         public long? CosTotalQuota{ get; set; }
 
         /// <summary>
         /// 用户可用的DB配额。
         /// </summary>
-        [JsonProperty("DbRemainQuota")]
+        [Newtonsoft.Json.JsonProperty("DbRemainQuota")]
         public long? DbRemainQuota{ get; set; }
 
         /// <summary>
         /// 用户可用的COS存储量配额。
         /// </summary>
-        [JsonProperty("CosRemainQuota")]
+        [Newtonsoft.Json.JsonProperty("CosRemainQuota")]
         public float? CosRemainQuota{ get; set; }
 
         /// <summary>
         /// COS存储量单位，例如TB。
         /// </summary>
-        [JsonProperty("CosQuotaUnit")]
+        [Newtonsoft.Json.JsonProperty("CosQuotaUnit")]
         public string CosQuotaUnit{ get; set; }
 
         /// <summary>
         /// db月解绑次数
         /// </summary>
-        [JsonProperty("DBUnbindNum")]
+        [Newtonsoft.Json.JsonProperty("DBUnbindNum")]
         public long? DBUnbindNum{ get; set; }
 
         /// <summary>
         /// cos月解绑次数
         /// </summary>
-        [JsonProperty("COSUnbindNum")]
+        [Newtonsoft.Json.JsonProperty("COSUnbindNum")]
         public long? COSUnbindNum{ get; set; }
 
         /// <summary>
         /// 用户购买的实例配额。
         /// </summary>
-        [JsonProperty("InsTotalQuota")]
+        [Newtonsoft.Json.JsonProperty("InsTotalQuota")]
         public long? InsTotalQuota{ get; set; }
 
         /// <summary>
         /// 用户可用的实例配额。
         /// </summary>
-        [JsonProperty("InsRemainQuota")]
+        [Newtonsoft.Json.JsonProperty("InsRemainQuota")]
         public long? InsRemainQuota{ get; set; }
 
         /// <summary>
         /// 用户购买的版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

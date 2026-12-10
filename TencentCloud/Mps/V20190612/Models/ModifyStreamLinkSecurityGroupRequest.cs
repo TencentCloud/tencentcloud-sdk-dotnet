@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStreamLinkSecurityGroupRequest : AbstractModel
+    public class ModifyStreamLinkSecurityGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全组Id。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 安全组名称，限制大小写、数字和下划线，长度[1, 32]，Region下唯一。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 白名单列表，最多10个。
         /// </summary>
-        [JsonProperty("Whitelist")]
+        [Newtonsoft.Json.JsonProperty("Whitelist")]
         public string[] Whitelist{ get; set; }
 
 

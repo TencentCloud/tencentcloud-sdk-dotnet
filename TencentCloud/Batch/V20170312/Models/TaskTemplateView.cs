@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskTemplateView : AbstractModel
+    public class TaskTemplateView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务模板ID
         /// </summary>
-        [JsonProperty("TaskTemplateId")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateId")]
         public string TaskTemplateId{ get; set; }
 
         /// <summary>
         /// 任务模板名称
         /// </summary>
-        [JsonProperty("TaskTemplateName")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateName")]
         public string TaskTemplateName{ get; set; }
 
         /// <summary>
         /// 任务模板描述
         /// </summary>
-        [JsonProperty("TaskTemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateDescription")]
         public string TaskTemplateDescription{ get; set; }
 
         /// <summary>
         /// 任务模板信息
         /// </summary>
-        [JsonProperty("TaskTemplateInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateInfo")]
         public Task TaskTemplateInfo{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务模板绑定的标签列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

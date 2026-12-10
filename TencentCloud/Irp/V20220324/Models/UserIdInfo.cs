@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Irp.V20220324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserIdInfo : AbstractModel
+    public class UserIdInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Irp.V20220324.Models
         /// 15 - phone_sm3：国密SM3加密的手机号
         /// 1000 - 客户自定义id
         /// </summary>
-        [JsonProperty("UserIdType")]
+        [Newtonsoft.Json.JsonProperty("UserIdType")]
         public long? UserIdType{ get; set; }
 
         /// <summary>
         /// 用户id
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

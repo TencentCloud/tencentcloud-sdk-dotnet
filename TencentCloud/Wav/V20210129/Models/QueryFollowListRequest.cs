@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryFollowListRequest : AbstractModel
+    public class QueryFollowListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页，预期请求的数据量，取值范围 1 ~ 1000
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 查询开始时间， 单位秒
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public ulong? BeginTime{ get; set; }
 
         /// <summary>
         /// 查询结束时间， 单位秒
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// 用于分页查询的游标，字符串类型，由上一次调用返回，首次调用可不填
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public string Cursor{ get; set; }
 
 

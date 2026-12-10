@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeK8sApiAbnormalTendencyResponse : AbstractModel
+    public class DescribeK8sApiAbnormalTendencyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>趋势列表</p>
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public K8sApiAbnormalTendencyItem[] List{ get; set; }
 
         /// <summary>
         /// <p>规则类型对应中文</p>
         /// </summary>
-        [JsonProperty("RuleTypeZhSet")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeZhSet")]
         public K8SAPIRuleTypeZhItem[] RuleTypeZhSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

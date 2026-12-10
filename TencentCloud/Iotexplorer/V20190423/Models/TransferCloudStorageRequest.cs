@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransferCloudStorageRequest : AbstractModel
+    public class TransferCloudStorageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品ID</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>已开通云存的设备名称</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>未开通云存的设备名称</p>
         /// </summary>
-        [JsonProperty("ToDeviceName")]
+        [Newtonsoft.Json.JsonProperty("ToDeviceName")]
         public string ToDeviceName{ get; set; }
 
         /// <summary>
         /// <p>未开通云存的设备产品ID</p>
         /// </summary>
-        [JsonProperty("ToProductId")]
+        [Newtonsoft.Json.JsonProperty("ToProductId")]
         public string ToProductId{ get; set; }
 
         /// <summary>
         /// <p>已开通云存的通道id</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
         /// <summary>
         /// <p>未开通云存的通道id</p>
         /// </summary>
-        [JsonProperty("ToChannelId")]
+        [Newtonsoft.Json.JsonProperty("ToChannelId")]
         public ulong? ToChannelId{ get; set; }
 
 

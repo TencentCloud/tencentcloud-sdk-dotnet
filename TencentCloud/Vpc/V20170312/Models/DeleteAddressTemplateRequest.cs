@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAddressTemplateRequest : AbstractModel
+    public class DeleteAddressTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP地址模板实例ID，例如：ipm-09o5m8kc。
         /// </summary>
-        [JsonProperty("AddressTemplateId")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateId")]
         public string AddressTemplateId{ get; set; }
 
 

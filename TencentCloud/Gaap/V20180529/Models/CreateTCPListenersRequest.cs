@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTCPListenersRequest : AbstractModel
+    public class CreateTCPListenersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器名称。
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// 监听器端口列表。
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public ulong?[] Ports{ get; set; }
 
         /// <summary>
         /// 监听器源站访问策略，其中：rr表示轮询；wrr表示加权轮询；lc表示最小连接数；lrtt表示最小时延。
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// 源站是否开启健康检查：1开启，0关闭，UDP监听器不支持健康检查
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public ulong? HealthCheck{ get; set; }
 
         /// <summary>
         /// 监听器绑定源站类型。IP表示IP地址，DOMAIN表示域名。
         /// </summary>
-        [JsonProperty("RealServerType")]
+        [Newtonsoft.Json.JsonProperty("RealServerType")]
         public string RealServerType{ get; set; }
 
         /// <summary>
         /// 通道ID，ProxyId和GroupId必须设置一个，但不能同时设置。
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// 通道组ID，ProxyId和GroupId必须设置一个，但不能同时设置。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 源站健康检查时间间隔，单位：秒。时间间隔取值在[5，300]之间。
         /// </summary>
-        [JsonProperty("DelayLoop")]
+        [Newtonsoft.Json.JsonProperty("DelayLoop")]
         public ulong? DelayLoop{ get; set; }
 
         /// <summary>
         /// 源站健康检查响应超时时间，单位：秒。超时时间取值在[2，60]之间。超时时间应小于健康检查时间间隔DelayLoop。
         /// </summary>
-        [JsonProperty("ConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnectTimeout")]
         public ulong? ConnectTimeout{ get; set; }
 
         /// <summary>
         /// 源站端口列表，该参数仅支持v1版本监听器和通道组监听器。
         /// </summary>
-        [JsonProperty("RealServerPorts")]
+        [Newtonsoft.Json.JsonProperty("RealServerPorts")]
         public ulong?[] RealServerPorts{ get; set; }
 
         /// <summary>
         /// 监听器获取客户端 IP 的方式，0表示 TOA, 1表示Proxy Protocol
         /// </summary>
-        [JsonProperty("ClientIPMethod")]
+        [Newtonsoft.Json.JsonProperty("ClientIPMethod")]
         public long? ClientIPMethod{ get; set; }
 
         /// <summary>
         /// 源站是否开启主备模式：1开启，0关闭，DOMAIN类型源站不支持开启
         /// </summary>
-        [JsonProperty("FailoverSwitch")]
+        [Newtonsoft.Json.JsonProperty("FailoverSwitch")]
         public long? FailoverSwitch{ get; set; }
 
         /// <summary>
         /// 健康阈值，表示连续检查成功多少次后认定源站健康。范围为1到10
         /// </summary>
-        [JsonProperty("HealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthyThreshold")]
         public ulong? HealthyThreshold{ get; set; }
 
         /// <summary>
         /// 不健康阈值，表示连续检查失败多少次数后认为源站不健康。范围为1到10
         /// </summary>
-        [JsonProperty("UnhealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("UnhealthyThreshold")]
         public ulong? UnhealthyThreshold{ get; set; }
 
 

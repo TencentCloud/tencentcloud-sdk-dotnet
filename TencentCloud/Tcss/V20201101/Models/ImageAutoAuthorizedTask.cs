@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageAutoAuthorizedTask : AbstractModel
+    public class ImageAutoAuthorizedTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 授权方式，AUTO:自动授权，MANUAL:手动授权
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 任务日期
         /// </summary>
-        [JsonProperty("AuthorizedDate")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedDate")]
         public string AuthorizedDate{ get; set; }
 
         /// <summary>
         /// 镜像来源，LOCAL:本地镜像，REGISTRY:仓库镜像
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 最近授权时间
         /// </summary>
-        [JsonProperty("LastAuthorizedTime")]
+        [Newtonsoft.Json.JsonProperty("LastAuthorizedTime")]
         public string LastAuthorizedTime{ get; set; }
 
         /// <summary>
         /// 自动授权成功数
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// 自动授权失败数
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public long? FailCount{ get; set; }
 
         /// <summary>
         /// 最近任务失败码，REACH_LIMIT:达到授权上限，LICENSE_INSUFFICIENT:授权数不足
         /// </summary>
-        [JsonProperty("LatestFailCode")]
+        [Newtonsoft.Json.JsonProperty("LatestFailCode")]
         public string LatestFailCode{ get; set; }
 
 

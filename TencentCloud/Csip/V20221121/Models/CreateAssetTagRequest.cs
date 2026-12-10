@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAssetTagRequest : AbstractModel
+    public class CreateAssetTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标签键</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>标签值</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>颜色</p>
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>打标策略</p>
         /// </summary>
-        [JsonProperty("TaggingRule")]
+        [Newtonsoft.Json.JsonProperty("TaggingRule")]
         public string TaggingRule{ get; set; }
 
         /// <summary>
         /// <p>是否立即执行资产打标</p>
         /// </summary>
-        [JsonProperty("ApplyNow")]
+        [Newtonsoft.Json.JsonProperty("ApplyNow")]
         public bool? ApplyNow{ get; set; }
 
 

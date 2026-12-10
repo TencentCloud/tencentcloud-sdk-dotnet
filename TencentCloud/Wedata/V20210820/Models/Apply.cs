@@ -17,154 +17,152 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Apply : AbstractModel
+    public class Apply : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>申请人id</p>
         /// </summary>
-        [JsonProperty("ApplicantId")]
+        [Newtonsoft.Json.JsonProperty("ApplicantId")]
         public string ApplicantId{ get; set; }
 
         /// <summary>
         /// <p>申请人名称</p>
         /// </summary>
-        [JsonProperty("ApplicantName")]
+        [Newtonsoft.Json.JsonProperty("ApplicantName")]
         public string ApplicantName{ get; set; }
 
         /// <summary>
         /// <p>审批备注</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>审批分类key</p>
         /// </summary>
-        [JsonProperty("ApproveClassification")]
+        [Newtonsoft.Json.JsonProperty("ApproveClassification")]
         public string ApproveClassification{ get; set; }
 
         /// <summary>
         /// <p>审批单id</p>
         /// </summary>
-        [JsonProperty("ApproveId")]
+        [Newtonsoft.Json.JsonProperty("ApproveId")]
         public string ApproveId{ get; set; }
 
         /// <summary>
         /// <p>审批类型key</p>
         /// </summary>
-        [JsonProperty("ApproveType")]
+        [Newtonsoft.Json.JsonProperty("ApproveType")]
         public string ApproveType{ get; set; }
 
         /// <summary>
         /// <p>申请原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>审批时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveTime")]
+        [Newtonsoft.Json.JsonProperty("ApproveTime")]
         public string ApproveTime{ get; set; }
 
         /// <summary>
         /// <p>审批分类名称</p>
         /// </summary>
-        [JsonProperty("ApproveClassificationName")]
+        [Newtonsoft.Json.JsonProperty("ApproveClassificationName")]
         public string ApproveClassificationName{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>审批类型名称</p>
         /// </summary>
-        [JsonProperty("ApproveTypeName")]
+        [Newtonsoft.Json.JsonProperty("ApproveTypeName")]
         public string ApproveTypeName{ get; set; }
 
         /// <summary>
         /// <p>审批异常或者失败信息</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>申请名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplyName")]
+        [Newtonsoft.Json.JsonProperty("ApplyName")]
         public string ApplyName{ get; set; }
 
         /// <summary>
         /// <p>审批人id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproverId")]
+        [Newtonsoft.Json.JsonProperty("ApproverId")]
         public string ApproverId{ get; set; }
 
         /// <summary>
         /// <p>审批人名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproverName")]
+        [Newtonsoft.Json.JsonProperty("ApproverName")]
         public string ApproverName{ get; set; }
 
         /// <summary>
         /// <p>审批所属项目</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveProjectName")]
+        [Newtonsoft.Json.JsonProperty("ApproveProjectName")]
         public string ApproveProjectName{ get; set; }
 
         /// <summary>
         /// <p>审批id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplyId")]
+        [Newtonsoft.Json.JsonProperty("ApplyId")]
         public string ApplyId{ get; set; }
 
         /// <summary>
         /// <p>扩展字段</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public string Metadata{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CreateTimestamp")]
         public ulong? CreateTimestamp{ get; set; }
 
         /// <summary>
         /// <p>审批时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ApproveTimestamp")]
         public ulong? ApproveTimestamp{ get; set; }
 
         /// <summary>
         /// <p>审批扩展码</p>
         /// </summary>
-        [JsonProperty("ApproveCode")]
+        [Newtonsoft.Json.JsonProperty("ApproveCode")]
         public string ApproveCode{ get; set; }
 
 

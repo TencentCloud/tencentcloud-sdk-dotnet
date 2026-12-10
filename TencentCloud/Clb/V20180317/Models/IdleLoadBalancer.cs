@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IdleLoadBalancer : AbstractModel
+    public class IdleLoadBalancer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 负载均衡名字
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// 负载均衡所在地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 负载均衡的vip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 闲置原因。NO_RULES：没有规则，NO_RS：有规则没有绑定子机。
         /// </summary>
-        [JsonProperty("IdleReason")]
+        [Newtonsoft.Json.JsonProperty("IdleReason")]
         public string IdleReason{ get; set; }
 
         /// <summary>
         /// 负载均衡实例的状态，包括
         /// 0：创建中，1：正常运行。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 负载均衡类型标识，1：负载均衡，0：传统型负载均衡。
         /// </summary>
-        [JsonProperty("Forward")]
+        [Newtonsoft.Json.JsonProperty("Forward")]
         public ulong? Forward{ get; set; }
 
         /// <summary>
         /// 负载均衡域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

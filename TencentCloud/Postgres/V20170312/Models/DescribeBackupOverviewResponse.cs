@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupOverviewResponse : AbstractModel
+    public class DescribeBackupOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总免费空间大小，单位byte。
         /// </summary>
-        [JsonProperty("TotalFreeSize")]
+        [Newtonsoft.Json.JsonProperty("TotalFreeSize")]
         public ulong? TotalFreeSize{ get; set; }
 
         /// <summary>
         /// 已使用免费空间大小，单位byte。
         /// </summary>
-        [JsonProperty("UsedFreeSize")]
+        [Newtonsoft.Json.JsonProperty("UsedFreeSize")]
         public ulong? UsedFreeSize{ get; set; }
 
         /// <summary>
         /// 已使用收费空间大小，单位byte。
         /// </summary>
-        [JsonProperty("UsedBillingSize")]
+        [Newtonsoft.Json.JsonProperty("UsedBillingSize")]
         public ulong? UsedBillingSize{ get; set; }
 
         /// <summary>
         /// 日志备份数量。
         /// </summary>
-        [JsonProperty("LogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("LogBackupCount")]
         public ulong? LogBackupCount{ get; set; }
 
         /// <summary>
         /// 日志备份大小，单位byte。
         /// </summary>
-        [JsonProperty("LogBackupSize")]
+        [Newtonsoft.Json.JsonProperty("LogBackupSize")]
         public ulong? LogBackupSize{ get; set; }
 
         /// <summary>
         /// 手动创建的基础备份数量。
         /// </summary>
-        [JsonProperty("ManualBaseBackupCount")]
+        [Newtonsoft.Json.JsonProperty("ManualBaseBackupCount")]
         public ulong? ManualBaseBackupCount{ get; set; }
 
         /// <summary>
         /// 手动创建的基础备份大小，单位byte。
         /// </summary>
-        [JsonProperty("ManualBaseBackupSize")]
+        [Newtonsoft.Json.JsonProperty("ManualBaseBackupSize")]
         public ulong? ManualBaseBackupSize{ get; set; }
 
         /// <summary>
         /// 自动创建的基础备份数量。
         /// </summary>
-        [JsonProperty("AutoBaseBackupCount")]
+        [Newtonsoft.Json.JsonProperty("AutoBaseBackupCount")]
         public ulong? AutoBaseBackupCount{ get; set; }
 
         /// <summary>
         /// 自动创建的基础备份大小，单位byte。
         /// </summary>
-        [JsonProperty("AutoBaseBackupSize")]
+        [Newtonsoft.Json.JsonProperty("AutoBaseBackupSize")]
         public ulong? AutoBaseBackupSize{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

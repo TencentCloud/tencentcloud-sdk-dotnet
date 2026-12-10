@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCosAuditObjectSampleRateResponse : AbstractModel
+    public class ModifyCosAuditObjectSampleRateResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>本次是否实际提交了默认采样率</p>
         /// </summary>
-        [JsonProperty("DefaultSampleRateUpdated")]
+        [Newtonsoft.Json.JsonProperty("DefaultSampleRateUpdated")]
         public bool? DefaultSampleRateUpdated{ get; set; }
 
         /// <summary>
         /// <p>DefaultSampleRateUpdated=true 时返回修改后的值</p>
         /// </summary>
-        [JsonProperty("DefaultSampleRate")]
+        [Newtonsoft.Json.JsonProperty("DefaultSampleRate")]
         public float? DefaultSampleRate{ get; set; }
 
         /// <summary>
         /// <p>本次成功提交的已有桶数量</p>
         /// </summary>
-        [JsonProperty("UpdatedBucketCount")]
+        [Newtonsoft.Json.JsonProperty("UpdatedBucketCount")]
         public ulong? UpdatedBucketCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenConstraintInfo : AbstractModel
+    public class OpenConstraintInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略实例关联事件数
         /// </summary>
-        [JsonProperty("EventNums")]
+        [Newtonsoft.Json.JsonProperty("EventNums")]
         public ulong? EventNums{ get; set; }
 
         /// <summary>
         /// 策略实例名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 实例yaml详情base64编码
         /// </summary>
-        [JsonProperty("YamlDetail")]
+        [Newtonsoft.Json.JsonProperty("YamlDetail")]
         public string YamlDetail{ get; set; }
 
 

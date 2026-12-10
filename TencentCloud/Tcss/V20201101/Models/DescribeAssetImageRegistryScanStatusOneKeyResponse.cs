@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetImageRegistryScanStatusOneKeyResponse : AbstractModel
+    public class DescribeAssetImageRegistryScanStatusOneKeyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像个数
         /// </summary>
-        [JsonProperty("ImageTotal")]
+        [Newtonsoft.Json.JsonProperty("ImageTotal")]
         public ulong? ImageTotal{ get; set; }
 
         /// <summary>
         /// 扫描镜像个数
         /// </summary>
-        [JsonProperty("ImageScanCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageScanCnt")]
         public ulong? ImageScanCnt{ get; set; }
 
         /// <summary>
         /// 扫描进度列表
         /// </summary>
-        [JsonProperty("ImageStatus")]
+        [Newtonsoft.Json.JsonProperty("ImageStatus")]
         public ImageProgress[] ImageStatus{ get; set; }
 
         /// <summary>
         /// 安全个数
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public ulong? SuccessCount{ get; set; }
 
         /// <summary>
         /// 风险个数
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public ulong? RiskCount{ get; set; }
 
         /// <summary>
         /// 总的扫描进度
         /// </summary>
-        [JsonProperty("Schedule")]
+        [Newtonsoft.Json.JsonProperty("Schedule")]
         public ulong? Schedule{ get; set; }
 
         /// <summary>
         /// 总的扫描状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 扫描剩余时间
         /// </summary>
-        [JsonProperty("ScanRemainTime")]
+        [Newtonsoft.Json.JsonProperty("ScanRemainTime")]
         public ulong? ScanRemainTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

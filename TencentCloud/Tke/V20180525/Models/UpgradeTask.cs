@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeTask : AbstractModel
+    public class UpgradeTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 组件名称
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
         /// <summary>
         /// 关联资源
         /// </summary>
-        [JsonProperty("RelatedResources")]
+        [Newtonsoft.Json.JsonProperty("RelatedResources")]
         public string[] RelatedResources{ get; set; }
 
         /// <summary>
         /// 升级影响
         /// </summary>
-        [JsonProperty("UpgradeImpact")]
+        [Newtonsoft.Json.JsonProperty("UpgradeImpact")]
         public string UpgradeImpact{ get; set; }
 
         /// <summary>
         /// 预计开始时间
         /// </summary>
-        [JsonProperty("PlanedStartAt")]
+        [Newtonsoft.Json.JsonProperty("PlanedStartAt")]
         public string PlanedStartAt{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
 

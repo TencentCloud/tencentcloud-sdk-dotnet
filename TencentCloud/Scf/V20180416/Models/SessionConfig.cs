@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionConfig : AbstractModel
+    public class SessionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// session 来源，三选一：'HEADER', 'COOKIE', 'QUERY_STRING' 
         /// </summary>
-        [JsonProperty("SessionSource")]
+        [Newtonsoft.Json.JsonProperty("SessionSource")]
         public string SessionSource{ get; set; }
 
         /// <summary>
         /// session 名称，以字母开头，非首字母可包含数字、字母、下划线、中划线，长度5-40个字符
         /// </summary>
-        [JsonProperty("SessionName")]
+        [Newtonsoft.Json.JsonProperty("SessionName")]
         public string SessionName{ get; set; }
 
         /// <summary>
         /// 最大并发会话数
         /// </summary>
-        [JsonProperty("MaximumConcurrencySessionPerInstance")]
+        [Newtonsoft.Json.JsonProperty("MaximumConcurrencySessionPerInstance")]
         public ulong? MaximumConcurrencySessionPerInstance{ get; set; }
 
         /// <summary>
         /// 生命周期
         /// </summary>
-        [JsonProperty("MaximumTTLInSeconds")]
+        [Newtonsoft.Json.JsonProperty("MaximumTTLInSeconds")]
         public ulong? MaximumTTLInSeconds{ get; set; }
 
         /// <summary>
         /// 空闲时长
         /// </summary>
-        [JsonProperty("MaximumIdleTimeInSeconds")]
+        [Newtonsoft.Json.JsonProperty("MaximumIdleTimeInSeconds")]
         public ulong? MaximumIdleTimeInSeconds{ get; set; }
 
         /// <summary>
         /// session 对应的路径信息
         /// </summary>
-        [JsonProperty("SessionPath")]
+        [Newtonsoft.Json.JsonProperty("SessionPath")]
         public string SessionPath{ get; set; }
 
         /// <summary>
         /// 自动销毁 FATAL、自动暂停PAUSE， 只有启动安全隔离的时候才会有
         /// </summary>
-        [JsonProperty("IdleTimeoutStrategy")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeoutStrategy")]
         public string IdleTimeoutStrategy{ get; set; }
 
 

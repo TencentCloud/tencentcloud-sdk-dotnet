@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileCosInfo : AbstractModel
+    public class FileCosInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件 Id
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAMQPClustersRequest : AbstractModel
+    public class DescribeAMQPClustersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 限制数目
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 按照集群ID关键字搜索
         /// </summary>
-        [JsonProperty("IdKeyword")]
+        [Newtonsoft.Json.JsonProperty("IdKeyword")]
         public string IdKeyword{ get; set; }
 
         /// <summary>
         /// 按照集群名称关键字搜索
         /// </summary>
-        [JsonProperty("NameKeyword")]
+        [Newtonsoft.Json.JsonProperty("NameKeyword")]
         public string NameKeyword{ get; set; }
 
         /// <summary>
         /// 集群ID列表过滤
         /// </summary>
-        [JsonProperty("ClusterIdList")]
+        [Newtonsoft.Json.JsonProperty("ClusterIdList")]
         public string[] ClusterIdList{ get; set; }
 
         /// <summary>
         /// 标签过滤查找时，需要设置为true
         /// </summary>
-        [JsonProperty("IsTagFilter")]
+        [Newtonsoft.Json.JsonProperty("IsTagFilter")]
         public bool? IsTagFilter{ get; set; }
 
         /// <summary>
         /// 过滤器。目前支持按标签过滤。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

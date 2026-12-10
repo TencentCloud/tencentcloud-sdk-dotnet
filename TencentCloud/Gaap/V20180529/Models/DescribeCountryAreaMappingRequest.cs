@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCountryAreaMappingRequest : AbstractModel
+    public class DescribeCountryAreaMappingRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEventTasksRequest : AbstractModel
+    public class DescribeEventTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 过滤的事件任务id
         /// </summary>
-        [JsonProperty("EventTaskId")]
+        [Newtonsoft.Json.JsonProperty("EventTaskId")]
         public long? EventTaskId{ get; set; }
 
         /// <summary>
         /// 页码，默认为1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页数量（支持10、20、30、50、100、200），默认为100
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 事件名称过滤
         /// </summary>
-        [JsonProperty("EventCode")]
+        [Newtonsoft.Json.JsonProperty("EventCode")]
         public string EventCode{ get; set; }
 
         /// <summary>
         /// (1-待处理;2-已预约;3-处理中;4-已结束;5-处理中;-1-已忽略;-2-已删除)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long?[] Status{ get; set; }
 
         /// <summary>
         /// 创建时间范围开始 (格式: YYYY-MM-DD HH:MM:SS)，最大支持查询180天信息
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 创建时间范围结束 (格式: YYYY-MM-DD HH:MM:SS)
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 排序字段（事件类型：event_code；触发时间：create_time；完成时间：end_time）
         /// </summary>
-        [JsonProperty("SortField")]
+        [Newtonsoft.Json.JsonProperty("SortField")]
         public string SortField{ get; set; }
 
         /// <summary>
         /// 排序顺序 (asc/desc)
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
 

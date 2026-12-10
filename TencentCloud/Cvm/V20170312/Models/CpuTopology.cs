@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CpuTopology : AbstractModel
+    public class CpuTopology : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 决定启用的CPU物理核心数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CoreCount")]
+        [Newtonsoft.Json.JsonProperty("CoreCount")]
         public long? CoreCount{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Cvm.V20170312.Models
         ///  不设置时，实例使用默认的超线程策略。开关超线程请参考文档：[开启与关闭超线程](https://cloud.tencent.com/document/product/213/103798)。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThreadPerCore")]
+        [Newtonsoft.Json.JsonProperty("ThreadPerCore")]
         public long? ThreadPerCore{ get; set; }
 
 

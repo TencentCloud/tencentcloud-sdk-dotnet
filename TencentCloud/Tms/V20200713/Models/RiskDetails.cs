@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tms.V20200713.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskDetails : AbstractModel
+    public class RiskDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险类别，RiskAccount，RiskIP, RiskIMEI
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 风险等级，1:疑似，2：恶意
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
 

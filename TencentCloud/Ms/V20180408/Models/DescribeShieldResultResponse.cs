@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeShieldResultResponse : AbstractModel
+    public class DescribeShieldResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务状态: 0-请返回,1-已完成,2-处理中,3-处理出错,4-处理超时
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public ulong? TaskStatus{ get; set; }
 
         /// <summary>
         /// app加固前的详细信息
         /// </summary>
-        [JsonProperty("AppDetailInfo")]
+        [Newtonsoft.Json.JsonProperty("AppDetailInfo")]
         public AppDetailInfo AppDetailInfo{ get; set; }
 
         /// <summary>
         /// app加固后的详细信息
         /// </summary>
-        [JsonProperty("ShieldInfo")]
+        [Newtonsoft.Json.JsonProperty("ShieldInfo")]
         public ShieldInfo ShieldInfo{ get; set; }
 
         /// <summary>
         /// 状态描述
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 状态指引
         /// </summary>
-        [JsonProperty("StatusRef")]
+        [Newtonsoft.Json.JsonProperty("StatusRef")]
         public string StatusRef{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Disk : AbstractModel
+    public class Disk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘ID。
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 可用区。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 云硬盘名称。
         /// </summary>
-        [JsonProperty("DiskName")]
+        [Newtonsoft.Json.JsonProperty("DiskName")]
         public string DiskName{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li> SYSTEM_DISK: 系统盘 </li>
         /// <li> DATA_DISK: 数据盘 </li>
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li> CLOUD_PREMIUM: 高性能云硬盘 </li>
         /// <li> CLOUD_SSD: SSD云硬盘 </li>
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
@@ -72,19 +70,19 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li> PREPAID: 预付费 </li>
         /// <li> POSTPAID_BY_HOUR: 按小时后付费 </li>
         /// </summary>
-        [JsonProperty("DiskChargeType")]
+        [Newtonsoft.Json.JsonProperty("DiskChargeType")]
         public string DiskChargeType{ get; set; }
 
         /// <summary>
         /// 云硬盘大小, 单位GB。
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 续费标识。
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
@@ -100,37 +98,37 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li> DELETING：删除中。</li>
         /// <li> FREEZING：冻结中。</li>
         /// </summary>
-        [JsonProperty("DiskState")]
+        [Newtonsoft.Json.JsonProperty("DiskState")]
         public string DiskState{ get; set; }
 
         /// <summary>
         /// 云硬盘挂载状态。
         /// </summary>
-        [JsonProperty("Attached")]
+        [Newtonsoft.Json.JsonProperty("Attached")]
         public bool? Attached{ get; set; }
 
         /// <summary>
         /// 是否随实例释放。
         /// </summary>
-        [JsonProperty("DeleteWithInstance")]
+        [Newtonsoft.Json.JsonProperty("DeleteWithInstance")]
         public bool? DeleteWithInstance{ get; set; }
 
         /// <summary>
         /// 上一次操作。
         /// </summary>
-        [JsonProperty("LatestOperation")]
+        [Newtonsoft.Json.JsonProperty("LatestOperation")]
         public string LatestOperation{ get; set; }
 
         /// <summary>
         /// 上一次操作状态。
         /// </summary>
-        [JsonProperty("LatestOperationState")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationState")]
         public string LatestOperationState{ get; set; }
 
         /// <summary>
         /// 上一次请求ID。
         /// </summary>
-        [JsonProperty("LatestOperationRequestId")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationRequestId")]
         public string LatestOperationRequestId{ get; set; }
 
         /// <summary>
@@ -138,7 +136,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 格式为： YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
@@ -146,7 +144,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 格式为： YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
@@ -154,25 +152,25 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 格式为： YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsolatedTime")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTime")]
         public string IsolatedTime{ get; set; }
 
         /// <summary>
         /// 云硬盘的已有备份点数量。
         /// </summary>
-        [JsonProperty("DiskBackupCount")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupCount")]
         public long? DiskBackupCount{ get; set; }
 
         /// <summary>
         /// 云硬盘的备份点配额数量。
         /// </summary>
-        [JsonProperty("DiskBackupQuota")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupQuota")]
         public long? DiskBackupQuota{ get; set; }
 
         /// <summary>
         /// 云硬盘绑定的标签列表。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

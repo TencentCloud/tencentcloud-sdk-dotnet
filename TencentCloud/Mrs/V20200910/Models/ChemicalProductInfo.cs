@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChemicalProductInfo : AbstractModel
+    public class ChemicalProductInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 药品名称，包括通用名和商品名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public ChemicalProductInfoName Name{ get; set; }
 
         /// <summary>
         /// 活性成份消息定义，如果是复方制剂，可以不列出每个活性成份的详细信息
         /// </summary>
-        [JsonProperty("ActiveIngredient")]
+        [Newtonsoft.Json.JsonProperty("ActiveIngredient")]
         public ChemicalProductInfoActiveIngredient ActiveIngredient{ get; set; }
 
         /// <summary>
         /// 性状
         /// </summary>
-        [JsonProperty("Appearance")]
+        [Newtonsoft.Json.JsonProperty("Appearance")]
         public ChemicalProductInfoAppearance Appearance{ get; set; }
 
         /// <summary>
         /// 适应症描述
         /// </summary>
-        [JsonProperty("Indications")]
+        [Newtonsoft.Json.JsonProperty("Indications")]
         public ChemicalProductInfoIndications Indications{ get; set; }
 
         /// <summary>
         /// 规格
         /// </summary>
-        [JsonProperty("Brochure")]
+        [Newtonsoft.Json.JsonProperty("Brochure")]
         public ChemicalProductInfoBrochure Brochure{ get; set; }
 
         /// <summary>
         /// 用法用量
         /// </summary>
-        [JsonProperty("Dosage")]
+        [Newtonsoft.Json.JsonProperty("Dosage")]
         public ChemicalProductInfoDosage Dosage{ get; set; }
 
         /// <summary>
         /// 不良反应
         /// </summary>
-        [JsonProperty("AdverseReaction")]
+        [Newtonsoft.Json.JsonProperty("AdverseReaction")]
         public ChemicalProductInfoAdverseReaction AdverseReaction{ get; set; }
 
         /// <summary>
         /// 禁忌情况
         /// </summary>
-        [JsonProperty("Contraindications")]
+        [Newtonsoft.Json.JsonProperty("Contraindications")]
         public ChemicalProductInfoContraindications Contraindications{ get; set; }
 
         /// <summary>
         /// 注意事项
         /// </summary>
-        [JsonProperty("Precautions")]
+        [Newtonsoft.Json.JsonProperty("Precautions")]
         public ChemicalProductInfoPrecautions Precautions{ get; set; }
 
         /// <summary>
         /// 孕妇及哺乳期妇女用药
         /// </summary>
-        [JsonProperty("PregnancyLactationUse")]
+        [Newtonsoft.Json.JsonProperty("PregnancyLactationUse")]
         public ChemicalProductInfoPregnancyLactationUse PregnancyLactationUse{ get; set; }
 
         /// <summary>
         /// 儿童用药
         /// </summary>
-        [JsonProperty("PediatricUse")]
+        [Newtonsoft.Json.JsonProperty("PediatricUse")]
         public ChemicalProductInfoPediatricUse PediatricUse{ get; set; }
 
         /// <summary>
         /// 老年用药
         /// </summary>
-        [JsonProperty("GeriatricUse")]
+        [Newtonsoft.Json.JsonProperty("GeriatricUse")]
         public ChemicalProductInfoGeriatricUse GeriatricUse{ get; set; }
 
         /// <summary>
         /// 药品的药物相互作用
         /// </summary>
-        [JsonProperty("Interactions")]
+        [Newtonsoft.Json.JsonProperty("Interactions")]
         public ChemicalProductInfoInteractions Interactions{ get; set; }
 
         /// <summary>
         /// 药物过量
         /// </summary>
-        [JsonProperty("Overdose")]
+        [Newtonsoft.Json.JsonProperty("Overdose")]
         public ChemicalProductInfoOverdose Overdose{ get; set; }
 
         /// <summary>
         /// 临床试验
         /// </summary>
-        [JsonProperty("ClinicalTrial")]
+        [Newtonsoft.Json.JsonProperty("ClinicalTrial")]
         public ChemicalProductInfoClinicalTrial ClinicalTrial{ get; set; }
 
         /// <summary>
         /// 药理毒理
         /// </summary>
-        [JsonProperty("PharmacologyToxicology")]
+        [Newtonsoft.Json.JsonProperty("PharmacologyToxicology")]
         public ChemicalProductInfoPharmacologyToxicology PharmacologyToxicology{ get; set; }
 
         /// <summary>
         /// 药代动力学
         /// </summary>
-        [JsonProperty("Pharmacokinetics")]
+        [Newtonsoft.Json.JsonProperty("Pharmacokinetics")]
         public ChemicalProductInfoPharmacokinetics Pharmacokinetics{ get; set; }
 
         /// <summary>
         /// 储存条件
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public ChemicalProductInfoStorage Storage{ get; set; }
 
         /// <summary>
         /// 包装信息
         /// </summary>
-        [JsonProperty("Packaging")]
+        [Newtonsoft.Json.JsonProperty("Packaging")]
         public ChemicalProductInfoPackaging Packaging{ get; set; }
 
         /// <summary>
         /// 有效期
         /// </summary>
-        [JsonProperty("ValidityPeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidityPeriod")]
         public ChemicalProductInfoValidityPeriod ValidityPeriod{ get; set; }
 
         /// <summary>
         /// 执行标准
         /// </summary>
-        [JsonProperty("ExecutiveStandards")]
+        [Newtonsoft.Json.JsonProperty("ExecutiveStandards")]
         public ChemicalProductInfoExecutiveStandards ExecutiveStandards{ get; set; }
 
         /// <summary>
         /// 批准文号
         /// </summary>
-        [JsonProperty("Approval")]
+        [Newtonsoft.Json.JsonProperty("Approval")]
         public ChemicalProductInfoApproval Approval{ get; set; }
 
         /// <summary>
         /// 生产企业名称和地址
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public ChemicalProductInfoManufacturer Manufacturer{ get; set; }
 
 

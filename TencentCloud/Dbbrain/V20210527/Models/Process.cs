@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Process : AbstractModel
+    public class Process : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话 ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 访问来源，IP 地址和端口号。
         /// 格式：IP:Port
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 文件描述符。
         /// </summary>
-        [JsonProperty("FileDescriptor")]
+        [Newtonsoft.Json.JsonProperty("FileDescriptor")]
         public long? FileDescriptor{ get; set; }
 
         /// <summary>
         /// 会话名称，使用 CLIENT SETNAME 命令设置。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 最后一次执行的命令。
         /// </summary>
-        [JsonProperty("LastCommand")]
+        [Newtonsoft.Json.JsonProperty("LastCommand")]
         public string LastCommand{ get; set; }
 
         /// <summary>
         /// 会话存活时间，单位：秒。
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public long? Age{ get; set; }
 
         /// <summary>
         /// 最后一次执行命令后空闲的时间，单位：秒。
         /// </summary>
-        [JsonProperty("Idle")]
+        [Newtonsoft.Json.JsonProperty("Idle")]
         public long? Idle{ get; set; }
 
         /// <summary>
         /// 会话所属的 Proxy节点 ID。
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
 

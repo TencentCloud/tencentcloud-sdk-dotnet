@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDeviceShadowRequest : AbstractModel
+    public class UpdateDeviceShadowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 虚拟设备的状态，JSON字符串格式，由desired结构组成
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 当前版本号，需要和后台的version保持一致，才能更新成功
         /// </summary>
-        [JsonProperty("ShadowVersion")]
+        [Newtonsoft.Json.JsonProperty("ShadowVersion")]
         public ulong? ShadowVersion{ get; set; }
 
 

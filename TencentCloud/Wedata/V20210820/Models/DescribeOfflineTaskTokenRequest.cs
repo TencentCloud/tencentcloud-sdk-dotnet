@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOfflineTaskTokenRequest : AbstractModel
+    public class DescribeOfflineTaskTokenRequest : TencentCloud.Common.AbstractModel
     {
         
 

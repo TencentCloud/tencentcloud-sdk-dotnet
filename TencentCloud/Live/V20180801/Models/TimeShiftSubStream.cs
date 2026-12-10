@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeShiftSubStream : AbstractModel
+    public class TimeShiftSubStream : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时移自适应码率子流转码模板ID。
         /// </summary>
-        [JsonProperty("TransCodeId")]
+        [Newtonsoft.Json.JsonProperty("TransCodeId")]
         public ulong? TransCodeId{ get; set; }
 
 

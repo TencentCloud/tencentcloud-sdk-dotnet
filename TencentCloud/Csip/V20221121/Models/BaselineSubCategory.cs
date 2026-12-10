@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineSubCategory : AbstractModel
+    public class BaselineSubCategory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>子分类基础信息。</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public BaselineCategory Category{ get; set; }
 
 

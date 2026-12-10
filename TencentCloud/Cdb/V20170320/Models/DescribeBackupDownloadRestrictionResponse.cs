@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupDownloadRestrictionResponse : AbstractModel
+    public class DescribeBackupDownloadRestrictionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NoLimit 不限制,内外网都可以下载； LimitOnlyIntranet 仅内网可下载； Customize 用户自定义vpc:ip可下载。 只有该值为 Customize 时， LimitVpc 和 LimitIp 才有意义。
         /// </summary>
-        [JsonProperty("LimitType")]
+        [Newtonsoft.Json.JsonProperty("LimitType")]
         public string LimitType{ get; set; }
 
         /// <summary>
         /// 该参数仅支持 In， 表示 LimitVpc 指定的vpc可以下载。
         /// </summary>
-        [JsonProperty("VpcComparisonSymbol")]
+        [Newtonsoft.Json.JsonProperty("VpcComparisonSymbol")]
         public string VpcComparisonSymbol{ get; set; }
 
         /// <summary>
         /// In: 指定的ip可以下载； NotIn: 指定的ip不可以下载。
         /// </summary>
-        [JsonProperty("IpComparisonSymbol")]
+        [Newtonsoft.Json.JsonProperty("IpComparisonSymbol")]
         public string IpComparisonSymbol{ get; set; }
 
         /// <summary>
         /// 限制下载的vpc设置。
         /// </summary>
-        [JsonProperty("LimitVpc")]
+        [Newtonsoft.Json.JsonProperty("LimitVpc")]
         public BackupLimitVpcItem[] LimitVpc{ get; set; }
 
         /// <summary>
         /// 限制下载的ip设置。
         /// </summary>
-        [JsonProperty("LimitIp")]
+        [Newtonsoft.Json.JsonProperty("LimitIp")]
         public string[] LimitIp{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

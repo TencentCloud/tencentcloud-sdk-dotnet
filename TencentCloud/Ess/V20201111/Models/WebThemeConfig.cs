@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebThemeConfig : AbstractModel
+    public class WebThemeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <ul><li> **true**：页面底部显示电子签logo</li>
         /// <li> **false**：页面底部不显示电子签logo（默认）</li></ul>
         /// </summary>
-        [JsonProperty("DisplaySignBrandLogo")]
+        [Newtonsoft.Json.JsonProperty("DisplaySignBrandLogo")]
         public bool? DisplaySignBrandLogo{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 支持十六进制颜色值以及RGB格式颜色值，例如：#D54941，rgb(213, 73, 65)
         /// <br/>
         /// </summary>
-        [JsonProperty("WebEmbedThemeColor")]
+        [Newtonsoft.Json.JsonProperty("WebEmbedThemeColor")]
         public string WebEmbedThemeColor{ get; set; }
 
 

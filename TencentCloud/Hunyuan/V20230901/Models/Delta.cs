@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Delta : AbstractModel
+    public class Delta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色名称。
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 内容详情。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ToolCalls")]
+        [Newtonsoft.Json.JsonProperty("ToolCalls")]
         public ToolCall[] ToolCalls{ get; set; }
 
         /// <summary>
         /// 思维链内容。用于展示模型思考过程，仅 Hunyuan-T1 系列模型可用。注意：在进行多轮对话时，请不要将此字段拼接到 messages 中。请求 messages 的请求参数中包含 reasoning_content，接口将报错。
         /// </summary>
-        [JsonProperty("ReasoningContent")]
+        [Newtonsoft.Json.JsonProperty("ReasoningContent")]
         public string ReasoningContent{ get; set; }
 
 

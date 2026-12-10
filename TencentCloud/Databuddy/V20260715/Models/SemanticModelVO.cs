@@ -17,277 +17,275 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SemanticModelVO : AbstractModel
+    public class SemanticModelVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 元数据状态: 3-草稿 1-已发布 2-已下线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetadataStatus")]
+        [Newtonsoft.Json.JsonProperty("MetadataStatus")]
         public long? MetadataStatus{ get; set; }
 
         /// <summary>
         /// 负责人ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerId")]
+        [Newtonsoft.Json.JsonProperty("OwnerId")]
         public string OwnerId{ get; set; }
 
         /// <summary>
         /// 负责人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
         /// <summary>
         /// 关联指标ID列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelatedMetricIdList")]
+        [Newtonsoft.Json.JsonProperty("RelatedMetricIdList")]
         public string[] RelatedMetricIdList{ get; set; }
 
         /// <summary>
         /// 关联指标列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelatedMetricList")]
+        [Newtonsoft.Json.JsonProperty("RelatedMetricList")]
         public SimpleMetricVO[] RelatedMetricList{ get; set; }
 
         /// <summary>
         /// 主节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MainNode")]
+        [Newtonsoft.Json.JsonProperty("MainNode")]
         public SourceVO MainNode{ get; set; }
 
         /// <summary>
         /// 节点树
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeTree")]
+        [Newtonsoft.Json.JsonProperty("NodeTree")]
         public NodeTreeVO NodeTree{ get; set; }
 
         /// <summary>
         /// 发布人ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishUserId")]
+        [Newtonsoft.Json.JsonProperty("PublishUserId")]
         public string PublishUserId{ get; set; }
 
         /// <summary>
         /// 发布人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishUserName")]
+        [Newtonsoft.Json.JsonProperty("PublishUserName")]
         public string PublishUserName{ get; set; }
 
         /// <summary>
         /// 发布时间（毫秒时间戳）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// 主账号ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerUserId")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserId")]
         public string OwnerUserId{ get; set; }
 
         /// <summary>
         /// 子账号ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 唯一ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UniqueId")]
+        [Newtonsoft.Json.JsonProperty("UniqueId")]
         public string UniqueId{ get; set; }
 
         /// <summary>
         /// 读写权限: 0-只读 1-可读写
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PermissionStatus")]
+        [Newtonsoft.Json.JsonProperty("PermissionStatus")]
         public long? PermissionStatus{ get; set; }
 
         /// <summary>
         /// 表列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableList")]
+        [Newtonsoft.Json.JsonProperty("TableList")]
         public SourceVO[] TableList{ get; set; }
 
         /// <summary>
         /// YAML ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("YamlId")]
+        [Newtonsoft.Json.JsonProperty("YamlId")]
         public string YamlId{ get; set; }
 
         /// <summary>
         /// 创建来源类型: 0-表单创建 1-YAML创建
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateSourceType")]
+        [Newtonsoft.Json.JsonProperty("CreateSourceType")]
         public long? CreateSourceType{ get; set; }
 
         /// <summary>
         /// 创建人ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateUserId")]
+        [Newtonsoft.Json.JsonProperty("CreateUserId")]
         public string CreateUserId{ get; set; }
 
         /// <summary>
         /// 创建人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateUserName")]
+        [Newtonsoft.Json.JsonProperty("CreateUserName")]
         public string CreateUserName{ get; set; }
 
         /// <summary>
         /// 创建时间（毫秒时间戳）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新人ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateUserId")]
+        [Newtonsoft.Json.JsonProperty("UpdateUserId")]
         public string UpdateUserId{ get; set; }
 
         /// <summary>
         /// 更新人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateUserName")]
+        [Newtonsoft.Json.JsonProperty("UpdateUserName")]
         public string UpdateUserName{ get; set; }
 
         /// <summary>
         /// 更新时间（毫秒时间戳）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 工作空间ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// 工作空间名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkspaceName")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceName")]
         public string WorkspaceName{ get; set; }
 
         /// <summary>
         /// 目录ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogId")]
+        [Newtonsoft.Json.JsonProperty("CatalogId")]
         public string CatalogId{ get; set; }
 
         /// <summary>
         /// 目录名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// 权限点列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PermissionPoints")]
+        [Newtonsoft.Json.JsonProperty("PermissionPoints")]
         public long?[] PermissionPoints{ get; set; }
 
         /// <summary>
         /// 关联维度列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelatedDimensionList")]
+        [Newtonsoft.Json.JsonProperty("RelatedDimensionList")]
         public SimpleDimensionVO[] RelatedDimensionList{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagRefVO[] Tags{ get; set; }
 
         /// <summary>
         /// 逻辑视图列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogicalViewList")]
+        [Newtonsoft.Json.JsonProperty("LogicalViewList")]
         public SimpleLogicalViewVO[] LogicalViewList{ get; set; }
 
         /// <summary>
         /// <p>目录来源：TCC / SETATS；直连场景为空串</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogSource")]
+        [Newtonsoft.Json.JsonProperty("CatalogSource")]
         public string CatalogSource{ get; set; }
 
         /// <summary>
         /// 主表数据源类型：主表直连时为主表数据源类型（如 MYSQL / DORIS）；主表为逻辑视图时取主逻辑视图的数据源类型；平台接入（METALAKE / SETATS）或无主表时为空串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceType")]
         public string DatasourceType{ get; set; }
 
 

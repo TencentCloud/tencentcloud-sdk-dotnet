@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaDivulgeScanRuleMutateRequest : AbstractModel
+    public class SaDivulgeScanRuleMutateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// DivulgeSoure
         /// </summary>
-        [JsonProperty("DivulgeSoure")]
+        [Newtonsoft.Json.JsonProperty("DivulgeSoure")]
         public string DivulgeSoure{ get; set; }
 
         /// <summary>
         /// DivulgeSoureUrl
         /// </summary>
-        [JsonProperty("DivulgeSoureUrl")]
+        [Newtonsoft.Json.JsonProperty("DivulgeSoureUrl")]
         public string DivulgeSoureUrl{ get; set; }
 
         /// <summary>
         /// RuleName
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// RuleWord
         /// </summary>
-        [JsonProperty("RuleWord")]
+        [Newtonsoft.Json.JsonProperty("RuleWord")]
         public string RuleWord{ get; set; }
 
         /// <summary>
         /// ScanStatus
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public string ScanStatus{ get; set; }
 
         /// <summary>
         /// DivulgeType
         /// </summary>
-        [JsonProperty("DivulgeType")]
+        [Newtonsoft.Json.JsonProperty("DivulgeType")]
         public string DivulgeType{ get; set; }
 
         /// <summary>
         /// RepairAdvice
         /// </summary>
-        [JsonProperty("RepairAdvice")]
+        [Newtonsoft.Json.JsonProperty("RepairAdvice")]
         public string RepairAdvice{ get; set; }
 
 

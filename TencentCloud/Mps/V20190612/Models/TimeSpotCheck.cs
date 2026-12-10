@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeSpotCheck : AbstractModel
+    public class TimeSpotCheck : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - 最小值：10
         /// - 最大值：86400
         /// </summary>
-        [JsonProperty("CheckDuration")]
+        [Newtonsoft.Json.JsonProperty("CheckDuration")]
         public ulong? CheckDuration{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - 最小值：10
         /// - 最大值：3600
         /// </summary>
-        [JsonProperty("CheckInterval")]
+        [Newtonsoft.Json.JsonProperty("CheckInterval")]
         public ulong? CheckInterval{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - 最小值：1
         /// - 最大值：1800
         /// </summary>
-        [JsonProperty("SkipDuration")]
+        [Newtonsoft.Json.JsonProperty("SkipDuration")]
         public ulong? SkipDuration{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// 取值为 0 或为空时，表示循环至视频结束。
         /// </summary>
-        [JsonProperty("CirclesNumber")]
+        [Newtonsoft.Json.JsonProperty("CirclesNumber")]
         public ulong? CirclesNumber{ get; set; }
 
 

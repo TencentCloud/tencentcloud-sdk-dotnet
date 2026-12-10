@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoutePolicy : AbstractModel
+    public class RoutePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目的网段
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
@@ -40,25 +38,25 @@ namespace TencentCloud.Bmvpc.V20180625.Models
         /// TGW：公网默认路由；
         /// SSLVPN : SSH SSL VPN网关。
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// 下一跳地址，这里只需要指定不同下一跳类型的网关ID，系统会自动匹配到下一跳地址。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 路由策略描述。
         /// </summary>
-        [JsonProperty("RouteDescription")]
+        [Newtonsoft.Json.JsonProperty("RouteDescription")]
         public string RouteDescription{ get; set; }
 
         /// <summary>
         /// 路由策略ID
         /// </summary>
-        [JsonProperty("RoutePolicyId")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyId")]
         public string RoutePolicyId{ get; set; }
 
         /// <summary>
@@ -68,13 +66,13 @@ namespace TencentCloud.Bmvpc.V20180625.Models
         /// CCN：云联网路由，系统默认下发，不可编辑与删除。
         /// 用户只能添加和编辑USER 类型的路由。
         /// </summary>
-        [JsonProperty("RoutePolicyType")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyType")]
         public string RoutePolicyType{ get; set; }
 
         /// <summary>
         /// 是否启用
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

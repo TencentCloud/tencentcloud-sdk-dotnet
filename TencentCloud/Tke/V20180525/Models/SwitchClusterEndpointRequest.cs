@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchClusterEndpointRequest : AbstractModel
+    public class SwitchClusterEndpointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 是否为外网访问（TRUE 外网访问 FALSE 内网访问，默认值： FALSE）
         /// </summary>
-        [JsonProperty("IsExtranet")]
+        [Newtonsoft.Json.JsonProperty("IsExtranet")]
         public bool? IsExtranet{ get; set; }
 
         /// <summary>
         /// 切换回滚至非直连
         /// </summary>
-        [JsonProperty("Rollback")]
+        [Newtonsoft.Json.JsonProperty("Rollback")]
         public bool? Rollback{ get; set; }
 
 

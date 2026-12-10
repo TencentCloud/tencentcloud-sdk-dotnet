@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceIPVpcInfo : AbstractModel
+    public class SourceIPVpcInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// vpc所属appid
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// vpc id
         /// </summary>
-        [JsonProperty("VpcID")]
+        [Newtonsoft.Json.JsonProperty("VpcID")]
         public string VpcID{ get; set; }
 
         /// <summary>
         /// vpc 名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVolumeTemplateRequest : AbstractModel
+    public class DeleteVolumeTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>稳定 VolumeTemplate ID，格式 volt-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("VolumeTemplateId")]
+        [Newtonsoft.Json.JsonProperty("VolumeTemplateId")]
         public string VolumeTemplateId{ get; set; }
 
         /// <summary>
         /// <p>Template 名称 </p><p>和 VolumeTemplateId 二选一</p>
         /// </summary>
-        [JsonProperty("VolumeTemplateName")]
+        [Newtonsoft.Json.JsonProperty("VolumeTemplateName")]
         public string VolumeTemplateName{ get; set; }
 
 

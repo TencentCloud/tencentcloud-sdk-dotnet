@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckInstancesUpgradeAbleResponse : AbstractModel
+    public class CheckInstancesUpgradeAbleResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群master当前小版本
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// 集群master对应的大版本目前最新小版本
         /// </summary>
-        [JsonProperty("LatestVersion")]
+        [Newtonsoft.Json.JsonProperty("LatestVersion")]
         public string LatestVersion{ get; set; }
 
         /// <summary>
         /// 可升级节点列表
         /// </summary>
-        [JsonProperty("UpgradeAbleInstances")]
+        [Newtonsoft.Json.JsonProperty("UpgradeAbleInstances")]
         public UpgradeAbleInstancesItem[] UpgradeAbleInstances{ get; set; }
 
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 不可升级原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnavailableVersionReason")]
+        [Newtonsoft.Json.JsonProperty("UnavailableVersionReason")]
         public UnavailableReason[] UnavailableVersionReason{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

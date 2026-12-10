@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserMicStatus : AbstractModel
+    public class UserMicStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开麦状态。1表示关闭麦克风，2表示打开麦克风。
         /// </summary>
-        [JsonProperty("EnableMic")]
+        [Newtonsoft.Json.JsonProperty("EnableMic")]
         public long? EnableMic{ get; set; }
 
         /// <summary>
         /// 客户端用于标识用户的Openid。（Uid、StrUid必须填一个，优先处理StrUid。）
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public long? Uid{ get; set; }
 
         /// <summary>
         /// 客户端用于标识字符串型用户的Openid。（Uid、StrUid必须填一个，优先处理StrUid。）
         /// </summary>
-        [JsonProperty("StrUid")]
+        [Newtonsoft.Json.JsonProperty("StrUid")]
         public string StrUid{ get; set; }
 
 

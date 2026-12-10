@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerScheduledTaskRequest : AbstractModel
+    public class TriggerScheduledTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务 ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>覆盖 Prompt，为空则使用任务原 Prompt</p>
         /// </summary>
-        [JsonProperty("OverridePrompt")]
+        [Newtonsoft.Json.JsonProperty("OverridePrompt")]
         public string OverridePrompt{ get; set; }
 
 

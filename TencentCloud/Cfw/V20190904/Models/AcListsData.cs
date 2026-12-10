@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AcListsData : AbstractModel
+    public class AcListsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 访问源
         /// </summary>
-        [JsonProperty("SourceIp")]
+        [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
         /// 访问目的
         /// </summary>
-        [JsonProperty("TargetIp")]
+        [Newtonsoft.Json.JsonProperty("TargetIp")]
         public string TargetIp{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 策略
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public ulong? Strategy{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// 命中次数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 执行顺序
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public ulong? OrderIndex{ get; set; }
 
         /// <summary>
         /// 告警规则id
         /// </summary>
-        [JsonProperty("LogId")]
+        [Newtonsoft.Json.JsonProperty("LogId")]
         public string LogId{ get; set; }
 
         /// <summary>
         /// 规则开关状态 1打开 0关闭
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 规则源类型
         /// </summary>
-        [JsonProperty("SrcType")]
+        [Newtonsoft.Json.JsonProperty("SrcType")]
         public long? SrcType{ get; set; }
 
         /// <summary>
         /// 规则目的类型
         /// </summary>
-        [JsonProperty("DstType")]
+        [Newtonsoft.Json.JsonProperty("DstType")]
         public long? DstType{ get; set; }
 
         /// <summary>
         /// 规则唯一ID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
@@ -113,61 +111,61 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 1 有效
         /// 0 无效
         /// </summary>
-        [JsonProperty("Invalid")]
+        [Newtonsoft.Json.JsonProperty("Invalid")]
         public long? Invalid{ get; set; }
 
         /// <summary>
         /// 是否地域规则
         /// </summary>
-        [JsonProperty("IsRegion")]
+        [Newtonsoft.Json.JsonProperty("IsRegion")]
         public long? IsRegion{ get; set; }
 
         /// <summary>
         /// 云厂商代码
         /// </summary>
-        [JsonProperty("CloudCode")]
+        [Newtonsoft.Json.JsonProperty("CloudCode")]
         public string CloudCode{ get; set; }
 
         /// <summary>
         /// 自动化助手信息
         /// </summary>
-        [JsonProperty("AutoTask")]
+        [Newtonsoft.Json.JsonProperty("AutoTask")]
         public string AutoTask{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 地域码信息
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// 国家代码
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public long? Country{ get; set; }
 
         /// <summary>
         /// 城市代码
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public long? City{ get; set; }
 
         /// <summary>
         /// 国家名称
         /// </summary>
-        [JsonProperty("RegName1")]
+        [Newtonsoft.Json.JsonProperty("RegName1")]
         public string RegName1{ get; set; }
 
         /// <summary>
         /// 城市名称
         /// </summary>
-        [JsonProperty("RegName2")]
+        [Newtonsoft.Json.JsonProperty("RegName2")]
         public string RegName2{ get; set; }
 
 

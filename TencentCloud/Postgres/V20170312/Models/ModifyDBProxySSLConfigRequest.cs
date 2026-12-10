@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBProxySSLConfigRequest : AbstractModel
+    public class ModifyDBProxySSLConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，指定要修改 SSL 配置的数据库代理所属的目标实例
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// 代理组 ID，指定要修改 SSL 配置的代理组
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// 代理地址 ID，指定要修改 SSL 配置的代理连接地址
         /// </summary>
-        [JsonProperty("ProxyAddressId")]
+        [Newtonsoft.Json.JsonProperty("ProxyAddressId")]
         public string ProxyAddressId{ get; set; }
 
         /// <summary>
         /// SSL 开关。true：开启 SSL；false：关闭 SSL
         /// </summary>
-        [JsonProperty("SSLEnabled")]
+        [Newtonsoft.Json.JsonProperty("SSLEnabled")]
         public bool? SSLEnabled{ get; set; }
 
         /// <summary>
         /// 连接地址。SSLEnabled 为 true 时必填，需与代理地址的 Vip 保持一致，用于 SSL 证书校验
         /// </summary>
-        [JsonProperty("ConnectAddress")]
+        [Newtonsoft.Json.JsonProperty("ConnectAddress")]
         public string ConnectAddress{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePromptTemplateRequest : AbstractModel
+    public class DescribePromptTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>提示词模板ID</p>
         /// </summary>
-        [JsonProperty("PromptTemplateId")]
+        [Newtonsoft.Json.JsonProperty("PromptTemplateId")]
         public string PromptTemplateId{ get; set; }
 
         /// <summary>
         /// <p>空间ID</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessInfo : AbstractModel
+    public class AccessInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问引擎的方法
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// 访问引擎的url，内部的部分参数需要根据实际情况替换
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccessConnectionInfos")]
+        [Newtonsoft.Json.JsonProperty("AccessConnectionInfos")]
         public string[] AccessConnectionInfos{ get; set; }
 
 

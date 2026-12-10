@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupSummaryItem : AbstractModel
+    public class BackupSummaryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 该实例自动数据备份的个数。
         /// </summary>
-        [JsonProperty("AutoBackupCount")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupCount")]
         public long? AutoBackupCount{ get; set; }
 
         /// <summary>
         /// 该实例自动数据备份的容量。
         /// </summary>
-        [JsonProperty("AutoBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupVolume")]
         public long? AutoBackupVolume{ get; set; }
 
         /// <summary>
         /// 该实例手动数据备份的个数。
         /// </summary>
-        [JsonProperty("ManualBackupCount")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupCount")]
         public long? ManualBackupCount{ get; set; }
 
         /// <summary>
         /// 该实例手动数据备份的容量。
         /// </summary>
-        [JsonProperty("ManualBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupVolume")]
         public long? ManualBackupVolume{ get; set; }
 
         /// <summary>
         /// 该实例总的数据备份（包含自动备份和手动备份）个数。
         /// </summary>
-        [JsonProperty("DataBackupCount")]
+        [Newtonsoft.Json.JsonProperty("DataBackupCount")]
         public long? DataBackupCount{ get; set; }
 
         /// <summary>
         /// 该实例总的数据备份容量。
         /// </summary>
-        [JsonProperty("DataBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("DataBackupVolume")]
         public long? DataBackupVolume{ get; set; }
 
         /// <summary>
         /// 该实例日志备份的个数。
         /// </summary>
-        [JsonProperty("BinlogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("BinlogBackupCount")]
         public long? BinlogBackupCount{ get; set; }
 
         /// <summary>
         /// 该实例日志备份的容量。
         /// </summary>
-        [JsonProperty("BinlogBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("BinlogBackupVolume")]
         public long? BinlogBackupVolume{ get; set; }
 
         /// <summary>
         /// 该实例的总备份（包含数据备份和日志备份）占用容量。
         /// </summary>
-        [JsonProperty("BackupVolume")]
+        [Newtonsoft.Json.JsonProperty("BackupVolume")]
         public long? BackupVolume{ get; set; }
 
 

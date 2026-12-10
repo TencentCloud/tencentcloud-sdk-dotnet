@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConcurrencyUsageGraphResponse : AbstractModel
+    public class DescribeConcurrencyUsageGraphResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// X轴: 时间区域；根据查询条件的粒度返回“分/小时/日”两种区间范围
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public string[] X{ get; set; }
 
         /// <summary>
         /// 可用并发y轴坐标
         /// </summary>
-        [JsonProperty("AvailableY")]
+        [Newtonsoft.Json.JsonProperty("AvailableY")]
         public long?[] AvailableY{ get; set; }
 
         /// <summary>
         /// 成功调用并发y轴坐标
         /// </summary>
-        [JsonProperty("SuccessCallY")]
+        [Newtonsoft.Json.JsonProperty("SuccessCallY")]
         public long?[] SuccessCallY{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

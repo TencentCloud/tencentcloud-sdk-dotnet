@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instance : AbstractModel
+    public class Instance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称，如ens-34241f3s。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
@@ -49,70 +47,70 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// SHUTDOWN：表示停止待销毁
         /// TERMINATING：表示销毁中。
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// 实例当前使用的镜像的信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public Image Image{ get; set; }
 
         /// <summary>
         /// 实例当前所属的模块简要信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SimpleModule")]
+        [Newtonsoft.Json.JsonProperty("SimpleModule")]
         public SimpleModule SimpleModule{ get; set; }
 
         /// <summary>
         /// 实例所在的位置相关信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public Position Position{ get; set; }
 
         /// <summary>
         /// 实例的网络相关信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Internet")]
+        [Newtonsoft.Json.JsonProperty("Internet")]
         public Internet Internet{ get; set; }
 
         /// <summary>
         /// 实例的配置相关信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceTypeConfig")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeConfig")]
         public InstanceTypeConfig InstanceTypeConfig{ get; set; }
 
         /// <summary>
         /// 实例的创建时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 实例的标签信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// 实例最后一次操作。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatestOperation")]
+        [Newtonsoft.Json.JsonProperty("LatestOperation")]
         public string LatestOperation{ get; set; }
 
         /// <summary>
         /// 实例最后一次操作结果。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatestOperationState")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationState")]
         public string LatestOperationState{ get; set; }
 
         /// <summary>
@@ -122,28 +120,28 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// PROTECTIVELY_ISOLATED：表示被安全隔离的实例。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RestrictState")]
+        [Newtonsoft.Json.JsonProperty("RestrictState")]
         public string RestrictState{ get; set; }
 
         /// <summary>
         /// 系统盘大小，单位GB。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskSize")]
         public long? SystemDiskSize{ get; set; }
 
         /// <summary>
         /// 数据盘大小，单位GB。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DataDiskSize")]
         public long? DataDiskSize{ get; set; }
 
         /// <summary>
         /// 实例UUID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
@@ -152,21 +150,21 @@ namespace TencentCloud.Ecm.V20190719.Models
         ///     1为预付费。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 过期时间。格式为yyyy-mm-dd HH:mm:ss。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 隔离时间。格式为yyyy-mm-dd HH:mm:ss。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsolatedTime")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTime")]
         public string IsolatedTime{ get; set; }
 
         /// <summary>
@@ -175,7 +173,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         ///       1为自动续费。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
@@ -185,56 +183,56 @@ namespace TencentCloud.Ecm.V20190719.Models
         ///     EXPIRED 表示已过期。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireState")]
+        [Newtonsoft.Json.JsonProperty("ExpireState")]
         public string ExpireState{ get; set; }
 
         /// <summary>
         /// 系统盘信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public DiskInfo SystemDisk{ get; set; }
 
         /// <summary>
         /// 数据盘信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DiskInfo[] DataDisks{ get; set; }
 
         /// <summary>
         /// 新实例标志
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NewFlag")]
+        [Newtonsoft.Json.JsonProperty("NewFlag")]
         public long? NewFlag{ get; set; }
 
         /// <summary>
         /// 实例所属安全组。该参数可以通过调用 DescribeSecurityGroups 的返回值中的sgId字段来获取。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// VPC属性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VirtualPrivateCloud")]
+        [Newtonsoft.Json.JsonProperty("VirtualPrivateCloud")]
         public VirtualPrivateCloud VirtualPrivateCloud{ get; set; }
 
         /// <summary>
         /// 实例运营商字段。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ISP")]
+        [Newtonsoft.Json.JsonProperty("ISP")]
         public string ISP{ get; set; }
 
         /// <summary>
         /// 物理位置信息。注意该字段目前为保留字段，均为空值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhysicalPosition")]
+        [Newtonsoft.Json.JsonProperty("PhysicalPosition")]
         public PhysicalPosition PhysicalPosition{ get; set; }
 
 

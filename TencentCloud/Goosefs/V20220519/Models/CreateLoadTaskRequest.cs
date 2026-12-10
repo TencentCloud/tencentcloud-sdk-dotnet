@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLoadTaskRequest : AbstractModel
+    public class CreateLoadTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群 ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>创建预热任务参数</p>
         /// </summary>
-        [JsonProperty("LoadTaskCreationAttrs")]
+        [Newtonsoft.Json.JsonProperty("LoadTaskCreationAttrs")]
         public LoadTaskCreationAttrs LoadTaskCreationAttrs{ get; set; }
 
 

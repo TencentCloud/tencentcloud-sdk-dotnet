@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupPlan : AbstractModel
+    public class BackupPlan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份周期</p>
         /// </summary>
-        [JsonProperty("BackupPeriod")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriod")]
         public string BackupPeriod{ get; set; }
 
         /// <summary>
         /// <p>数据备份保留时长。单位：天</p>
         /// </summary>
-        [JsonProperty("BaseBackupRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("BaseBackupRetentionPeriod")]
         public ulong? BaseBackupRetentionPeriod{ get; set; }
 
         /// <summary>
         /// <p>开始备份的最早时间</p>
         /// </summary>
-        [JsonProperty("MinBackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("MinBackupStartTime")]
         public string MinBackupStartTime{ get; set; }
 
         /// <summary>
         /// <p>开始备份的最晚时间</p>
         /// </summary>
-        [JsonProperty("MaxBackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaxBackupStartTime")]
         public string MaxBackupStartTime{ get; set; }
 
         /// <summary>
         /// <p>备份类型</p><p>枚举值：</p><ul><li>physical： 物理备份</li><li>logical： 逻辑备份</li><li>snapshot： 快照备份</li></ul>
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// <p>备份计划ID</p>
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// <p>备份计划自定义名称。</p>
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// <p>日志备份保留时长。单位：天</p>
         /// </summary>
-        [JsonProperty("LogBackupRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("LogBackupRetentionPeriod")]
         public ulong? LogBackupRetentionPeriod{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>最近一次的修改时间。</p>
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// <p>备份计划类型。系统默认创建的为default，自定义的为custom。</p>
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
         /// <summary>
         /// <p>备份周期类型。当前支持week、month。</p>
         /// </summary>
-        [JsonProperty("BackupPeriodType")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriodType")]
         public string BackupPeriodType{ get; set; }
 
 

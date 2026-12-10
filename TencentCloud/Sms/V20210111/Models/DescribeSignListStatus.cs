@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSignListStatus : AbstractModel
+    public class DescribeSignListStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 签名ID。
         /// </summary>
-        [JsonProperty("SignId")]
+        [Newtonsoft.Json.JsonProperty("SignId")]
         public ulong? SignId{ get; set; }
 
         /// <summary>
         /// 是否国际/港澳台短信，其中0表示国内短信，1表示国际/港澳台短信。
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
         /// <summary>
@@ -41,46 +39,46 @@ namespace TencentCloud.Sms.V20210111.Models
         /// 国内短信0表示签名可用，1表示审核中，2表示审核通过待生效，-1表示审核未通过、审核失败或未完成首次报备等原因导致签名不可用。具体可参考 [国内短信签名状态值说明](https://cloud.tencent.com/document/product/382/39022#ea7b2b63-ee71-404f-a525-c5a572d12ccd)。
         /// 国际短信0表示审核通过且已生效，1表示审核中，2表示审核通过待生效，-1表示审核未通过或审核失败。
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// 审核回复，审核人员审核后给出的回复，通常是审核未通过的原因。
         /// </summary>
-        [JsonProperty("ReviewReply")]
+        [Newtonsoft.Json.JsonProperty("ReviewReply")]
         public string ReviewReply{ get; set; }
 
         /// <summary>
         /// 签名名称。
         /// </summary>
-        [JsonProperty("SignName")]
+        [Newtonsoft.Json.JsonProperty("SignName")]
         public string SignName{ get; set; }
 
         /// <summary>
         /// 提交审核时间，UNIX 时间戳（单位：秒）。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 国内短信的资质 ID。资质 ID 信息可前往国内短信的 [实名资质管理](https://console.cloud.tencent.com/smsv2/enterprise) 页查看。
         /// 注：国际短信不涉及，默认为0。
         /// </summary>
-        [JsonProperty("QualificationId")]
+        [Newtonsoft.Json.JsonProperty("QualificationId")]
         public ulong? QualificationId{ get; set; }
 
         /// <summary>
         /// 国内短信的资质名称。
         /// 注：国际短信不涉及，默认为空。
         /// </summary>
-        [JsonProperty("QualificationName")]
+        [Newtonsoft.Json.JsonProperty("QualificationName")]
         public string QualificationName{ get; set; }
 
         /// <summary>
         /// 国内短信的资质状态。其中0表示待审核，1表示已通过，2表示已拒绝，3表示待补充后提交，4表示变更后待审核，5表示变更后被驳回。可参考 [实名资质审核状态说明](https://cloud.tencent.com/document/product/382/13444#.E5.AE.A1.E6.A0.B8.E7.8A.B6.E6.80.81.E8.AF.B4.E6.98.8E) 。
         /// 注：国际短信不涉及，默认为0。
         /// </summary>
-        [JsonProperty("QualificationStatusCode")]
+        [Newtonsoft.Json.JsonProperty("QualificationStatusCode")]
         public long? QualificationStatusCode{ get; set; }
 
 

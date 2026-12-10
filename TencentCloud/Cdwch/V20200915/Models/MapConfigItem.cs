@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MapConfigItem : AbstractModel
+    public class MapConfigItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// key
         /// </summary>
-        [JsonProperty("ConfKey")]
+        [Newtonsoft.Json.JsonProperty("ConfKey")]
         public string ConfKey{ get; set; }
 
         /// <summary>
         /// 列表
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public InstanceConfigInfo[] Items{ get; set; }
 
 

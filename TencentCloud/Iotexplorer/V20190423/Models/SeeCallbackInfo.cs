@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeCallbackInfo : AbstractModel
+    public class SeeCallbackInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>回调目标 ID</p>
         /// </summary>
-        [JsonProperty("CallbackId")]
+        [Newtonsoft.Json.JsonProperty("CallbackId")]
         public string CallbackId{ get; set; }
 
         /// <summary>
         /// <p>回调类型</p><p>枚举值：</p><ul><li>none： 不回调</li><li>http： HTTP 回调</li><li>ckafka： 投递 CKafka Topic</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>回调 URL</p>
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// <p>回调签名 token</p>
         /// </summary>
-        [JsonProperty("CallbackToken")]
+        [Newtonsoft.Json.JsonProperty("CallbackToken")]
         public string CallbackToken{ get; set; }
 
         /// <summary>
         /// <p>回调 CKafka 配置</p>
         /// </summary>
-        [JsonProperty("CallbackCKafka")]
+        [Newtonsoft.Json.JsonProperty("CallbackCKafka")]
         public SeeCallbackCKafkaConfig CallbackCKafka{ get; set; }
 
         /// <summary>
         /// <p>创建时间（秒级时间戳）</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间（秒级时间戳）</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

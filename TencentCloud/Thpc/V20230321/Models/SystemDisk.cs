@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SystemDisk : AbstractModel
+    public class SystemDisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,14 +31,14 @@ namespace TencentCloud.Thpc.V20230321.Models
         /// 默认取值：当前有库存的硬盘类型。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 系统盘大小，单位：GB。默认值为 50
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
 

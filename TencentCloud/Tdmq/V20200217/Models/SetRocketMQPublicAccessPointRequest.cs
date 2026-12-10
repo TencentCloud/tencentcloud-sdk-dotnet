@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetRocketMQPublicAccessPointRequest : AbstractModel
+    public class SetRocketMQPublicAccessPointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，当前只支持专享集群
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 开启或关闭访问
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 带宽大小，开启或者调整公网时必须指定，Mbps为单位
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// 付费模式，开启公网时必须指定，0为按小时计费，1为包年包月，当前只支持按小时计费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// 公网访问安全规则列表，Enabled为true时必须传入
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public PublicAccessRule[] Rules{ get; set; }
 
         /// <summary>
         /// 公网是否按流量计费
         /// </summary>
-        [JsonProperty("BillingFlow")]
+        [Newtonsoft.Json.JsonProperty("BillingFlow")]
         public bool? BillingFlow{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFwGroupIdNamesRequest : AbstractModel
+    public class DescribeFwGroupIdNamesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Ip版本，0：IPv4，1：IPv6，默认为IPv4</p>
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public long? IpVersion{ get; set; }
 
 

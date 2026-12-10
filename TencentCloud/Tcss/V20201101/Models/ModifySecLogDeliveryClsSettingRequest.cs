@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecLogDeliveryClsSettingRequest : AbstractModel
+    public class ModifySecLogDeliveryClsSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志信息
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public SecLogDeliveryClsSettingInfo[] List{ get; set; }
 
 

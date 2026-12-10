@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExpertListResponse : AbstractModel
+    public class DescribeExpertListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>符合条件的专家总数（按 ID 批量时为实际命中数）</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>专家列表</p>
         /// </summary>
-        [JsonProperty("ExpertSet")]
+        [Newtonsoft.Json.JsonProperty("ExpertSet")]
         public ExpertItem[] ExpertSet{ get; set; }
 
         /// <summary>
         /// <p>全局计数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Counts")]
+        [Newtonsoft.Json.JsonProperty("Counts")]
         public ExpertCounts Counts{ get; set; }
 
         /// <summary>
         /// <p>Agent 可绑定的专家数量上限，当前默认值为 5。</p>
         /// </summary>
-        [JsonProperty("MaxBindings")]
+        [Newtonsoft.Json.JsonProperty("MaxBindings")]
         public long? MaxBindings{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogFileInfo : AbstractModel
+    public class LogFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log最后修改时间
         /// </summary>
-        [JsonProperty("Mtime")]
+        [Newtonsoft.Json.JsonProperty("Mtime")]
         public ulong? Mtime{ get; set; }
 
         /// <summary>
         /// 文件长度
         /// </summary>
-        [JsonProperty("Length")]
+        [Newtonsoft.Json.JsonProperty("Length")]
         public ulong? Length{ get; set; }
 
         /// <summary>
         /// 下载Log时用到的统一资源标识符
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
         /// <summary>
         /// 文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
 

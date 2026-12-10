@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupLimitVpcItem : AbstractModel
+    public class BackupLimitVpcItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 限制下载来源的地域。目前仅支持当前地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 限制下载的vpc列表
         /// </summary>
-        [JsonProperty("VpcList")]
+        [Newtonsoft.Json.JsonProperty("VpcList")]
         public string[] VpcList{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReasoningResult : AbstractModel
+    public class ReasoningResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实际使用的推理输出模式：enum 或 string。</p>
         /// </summary>
-        [JsonProperty("OutputMode")]
+        [Newtonsoft.Json.JsonProperty("OutputMode")]
         public string OutputMode{ get; set; }
 
         /// <summary>
         /// <p>枚举模式下的推理结果值。当 OutputMode=enum 时返回，取值对应请求中配置的 EnumValues。</p>
         /// </summary>
-        [JsonProperty("EnumValue")]
+        [Newtonsoft.Json.JsonProperty("EnumValue")]
         public string EnumValue{ get; set; }
 
         /// <summary>
         /// <p>文本模式下的推理结果值。当 OutputMode=string 时返回，以文本形式描述推理结论。</p>
         /// </summary>
-        [JsonProperty("TextValue")]
+        [Newtonsoft.Json.JsonProperty("TextValue")]
         public string TextValue{ get; set; }
 
         /// <summary>
         /// <p>VLM 原始输出文本（未经过结构化校验）。该字段仅用于调试，生产环境可忽略。</p>
         /// </summary>
-        [JsonProperty("RawOutput")]
+        [Newtonsoft.Json.JsonProperty("RawOutput")]
         public string RawOutput{ get; set; }
 
         /// <summary>
         /// <p>变量替换后的用户 Prompt 文本。该字段仅用于调试，生产环境可忽略。</p>
         /// </summary>
-        [JsonProperty("RenderedPrompt")]
+        [Newtonsoft.Json.JsonProperty("RenderedPrompt")]
         public string RenderedPrompt{ get; set; }
 
 

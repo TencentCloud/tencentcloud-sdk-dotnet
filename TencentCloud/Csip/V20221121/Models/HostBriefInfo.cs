@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostBriefInfo : AbstractModel
+    public class HostBriefInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云主机实例 ID
         /// 参数格式：形如 ins-instance
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 主机 QUUID（CWP 内部唯一标识）
         /// </summary>
-        [JsonProperty("QUUID")]
+        [Newtonsoft.Json.JsonProperty("QUUID")]
         public string QUUID{ get; set; }
 
         /// <summary>
         /// 主机 UUID
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
         /// 公网 IP 地址
         /// </summary>
-        [JsonProperty("PublicIP")]
+        [Newtonsoft.Json.JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
         /// 内网 IP 地址
         /// </summary>
-        [JsonProperty("PrivateIP")]
+        [Newtonsoft.Json.JsonProperty("PrivateIP")]
         public string PrivateIP{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// OFFLINE：离线
         /// UNINSTALLED：未安装
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
@@ -72,31 +70,31 @@ namespace TencentCloud.Csip.V20221121.Models
         /// STOPPED：已停止
         /// UNKNOWN：未知
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// 主机名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 所属账号信息
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public AccountBriefInfo Account{ get; set; }
 
         /// <summary>
         /// 资产标签列表（CSIP 内部资产标签）
         /// </summary>
-        [JsonProperty("TagItem")]
+        [Newtonsoft.Json.JsonProperty("TagItem")]
         public MiniTagItem[] TagItem{ get; set; }
 
         /// <summary>
         /// 云上标签列表（云资产侧 Tag）
         /// </summary>
-        [JsonProperty("CloudTag")]
+        [Newtonsoft.Json.JsonProperty("CloudTag")]
         public Tag[] CloudTag{ get; set; }
 
 

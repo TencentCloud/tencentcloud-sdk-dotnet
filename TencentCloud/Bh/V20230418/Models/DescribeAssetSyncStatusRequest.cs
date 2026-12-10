@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetSyncStatusRequest : AbstractModel
+    public class DescribeAssetSyncStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询的资产同步类型。1 -主机资产， 2 - 数据库资产
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public ulong? Category{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginActionFlag : AbstractModel
+    public class LoginActionFlag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>0: 非安全手机校验 1: 安全手机校验。</p>
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public ulong? Phone{ get; set; }
 
         /// <summary>
         /// <p>0: 非硬token校验 1: 硬token校验。</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public ulong? Token{ get; set; }
 
         /// <summary>
         /// <p>0: 非软token校验 1: 软token校验</p>
         /// </summary>
-        [JsonProperty("Stoken")]
+        [Newtonsoft.Json.JsonProperty("Stoken")]
         public ulong? Stoken{ get; set; }
 
         /// <summary>
         /// <p>0: 非微信校验 1: 微信校验</p>
         /// </summary>
-        [JsonProperty("Wechat")]
+        [Newtonsoft.Json.JsonProperty("Wechat")]
         public ulong? Wechat{ get; set; }
 
         /// <summary>
         /// <p>0: 非自定义校验 1: 自定义校验</p>
         /// </summary>
-        [JsonProperty("Custom")]
+        [Newtonsoft.Json.JsonProperty("Custom")]
         public ulong? Custom{ get; set; }
 
         /// <summary>
         /// <p>0: 非邮箱校验 1: 邮箱校验</p>
         /// </summary>
-        [JsonProperty("Mail")]
+        [Newtonsoft.Json.JsonProperty("Mail")]
         public ulong? Mail{ get; set; }
 
         /// <summary>
         /// <p>0: 非u2f硬件token 1: u2f硬件token</p>
         /// </summary>
-        [JsonProperty("U2FToken")]
+        [Newtonsoft.Json.JsonProperty("U2FToken")]
         public ulong? U2FToken{ get; set; }
 
         /// <summary>
         /// <p>0: 非passkey 校验 1: passkey校验</p>
         /// </summary>
-        [JsonProperty("Passkey")]
+        [Newtonsoft.Json.JsonProperty("Passkey")]
         public ulong? Passkey{ get; set; }
 
 

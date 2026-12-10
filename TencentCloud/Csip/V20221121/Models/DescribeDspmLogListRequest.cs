@@ -17,221 +17,219 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmLogListRequest : AbstractModel
+    public class DescribeDspmLogListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>限制数目</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>排序方式(desc=倒叙,asc=升序)</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// <p>排序字段(opTime=时间,dangerLvl=风险等级)</p>
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// <p>风险等级(0-安全,1-低风险,2-中风险,3-高风险,不传全部)</p>
         /// </summary>
-        [JsonProperty("DangerLevel")]
+        [Newtonsoft.Json.JsonProperty("DangerLevel")]
         public string DangerLevel{ get; set; }
 
         /// <summary>
         /// <p>数据库名称</p>
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// <p>数据库端口</p>
         /// </summary>
-        [JsonProperty("DbPort")]
+        [Newtonsoft.Json.JsonProperty("DbPort")]
         public long? DbPort{ get; set; }
 
         /// <summary>
         /// <p>数据库 IP</p>
         /// </summary>
-        [JsonProperty("DbIp")]
+        [Newtonsoft.Json.JsonProperty("DbIp")]
         public string DbIp{ get; set; }
 
         /// <summary>
         /// <p>资产 ID</p>
         /// </summary>
-        [JsonProperty("AssetsId")]
+        [Newtonsoft.Json.JsonProperty("AssetsId")]
         public long? AssetsId{ get; set; }
 
         /// <summary>
         /// <p>会话 ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>客户端 IP</p>
         /// </summary>
-        [JsonProperty("ClientSideIp")]
+        [Newtonsoft.Json.JsonProperty("ClientSideIp")]
         public string ClientSideIp{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>命中规则</p>
         /// </summary>
-        [JsonProperty("HitRule")]
+        [Newtonsoft.Json.JsonProperty("HitRule")]
         public long? HitRule{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>模糊查询</p>
         /// </summary>
-        [JsonProperty("FuzzySearch")]
+        [Newtonsoft.Json.JsonProperty("FuzzySearch")]
         public string FuzzySearch{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>恢复日志id</p>
         /// </summary>
-        [JsonProperty("RestoreLogId")]
+        [Newtonsoft.Json.JsonProperty("RestoreLogId")]
         public long? RestoreLogId{ get; set; }
 
         /// <summary>
         /// <p>客户端</p>
         /// </summary>
-        [JsonProperty("ClientName")]
+        [Newtonsoft.Json.JsonProperty("ClientName")]
         public string ClientName{ get; set; }
 
         /// <summary>
         /// <p>流量来源，取值 Agent/Proxy/空；传Agent会返回Agent的日志，传Proxy会返回Proxy日志，两者都传或不传则返回所有</p>
         /// </summary>
-        [JsonProperty("SourceTypes")]
+        [Newtonsoft.Json.JsonProperty("SourceTypes")]
         public string[] SourceTypes{ get; set; }
 
         /// <summary>
         /// <p>表名，长度限制64，多个表名查询的话可以用空格连接</p>
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>字段名，长度限制64，多个字段名查询的话可以用空格连接</p>
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// <p>SQL 主要类型，DDL, DML, DCL, TCL</p>
         /// </summary>
-        [JsonProperty("SqlMainTypes")]
+        [Newtonsoft.Json.JsonProperty("SqlMainTypes")]
         public string[] SqlMainTypes{ get; set; }
 
         /// <summary>
         /// <p>操作类型</p>
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// <p>影响行数最小值</p>
         /// </summary>
-        [JsonProperty("RowNumMin")]
+        [Newtonsoft.Json.JsonProperty("RowNumMin")]
         public long? RowNumMin{ get; set; }
 
         /// <summary>
         /// <p>影响行数最大值</p>
         /// </summary>
-        [JsonProperty("RowNumMax")]
+        [Newtonsoft.Json.JsonProperty("RowNumMax")]
         public long? RowNumMax{ get; set; }
 
         /// <summary>
         /// <p>数据库类型, 支持的值：cdb，mariadb</p>
         /// </summary>
-        [JsonProperty("DbTypes")]
+        [Newtonsoft.Json.JsonProperty("DbTypes")]
         public string[] DbTypes{ get; set; }
 
         /// <summary>
         /// <p>返回码</p>
         /// </summary>
-        [JsonProperty("RetNo")]
+        [Newtonsoft.Json.JsonProperty("RetNo")]
         public long? RetNo{ get; set; }
 
         /// <summary>
         /// <p>客户端工具</p>
         /// </summary>
-        [JsonProperty("ClientDriverName")]
+        [Newtonsoft.Json.JsonProperty("ClientDriverName")]
         public string ClientDriverName{ get; set; }
 
         /// <summary>
         /// <p>客户端端口</p>
         /// </summary>
-        [JsonProperty("ClientPort")]
+        [Newtonsoft.Json.JsonProperty("ClientPort")]
         public long? ClientPort{ get; set; }
 
         /// <summary>
         /// <p>审计日志 ID</p>
         /// </summary>
-        [JsonProperty("LogId")]
+        [Newtonsoft.Json.JsonProperty("LogId")]
         public string LogId{ get; set; }
 
         /// <summary>
         /// <p>风险等级数组(0-安全,1-低风险,2-中风险,3-高风险)</p>
         /// </summary>
-        [JsonProperty("DangerLevels")]
+        [Newtonsoft.Json.JsonProperty("DangerLevels")]
         public long?[] DangerLevels{ get; set; }
 
         /// <summary>
         /// <p>字段分类</p>
         /// </summary>
-        [JsonProperty("SensitiveCategoryRule")]
+        [Newtonsoft.Json.JsonProperty("SensitiveCategoryRule")]
         public string SensitiveCategoryRule{ get; set; }
 
         /// <summary>
         /// <p>字段分级</p>
         /// </summary>
-        [JsonProperty("SensitiveLevelRisk")]
+        [Newtonsoft.Json.JsonProperty("SensitiveLevelRisk")]
         public string SensitiveLevelRisk{ get; set; }
 
         /// <summary>
         /// <p>客户端MAC</p>
         /// </summary>
-        [JsonProperty("ClientMac")]
+        [Newtonsoft.Json.JsonProperty("ClientMac")]
         public string ClientMac{ get; set; }
 
 

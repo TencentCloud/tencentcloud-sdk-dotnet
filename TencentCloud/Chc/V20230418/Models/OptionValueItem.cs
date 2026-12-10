@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OptionValueItem : AbstractModel
+    public class OptionValueItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 选项的值
         /// </summary>
-        [JsonProperty("OptionValue")]
+        [Newtonsoft.Json.JsonProperty("OptionValue")]
         public string OptionValue{ get; set; }
 
         /// <summary>
         /// 是否默认选中
         /// </summary>
-        [JsonProperty("Selected")]
+        [Newtonsoft.Json.JsonProperty("Selected")]
         public bool? Selected{ get; set; }
 
 

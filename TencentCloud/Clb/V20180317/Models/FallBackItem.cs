@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FallBackItem : AbstractModel
+    public class FallBackItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>默认回退模型列表</p>
         /// </summary>
-        [JsonProperty("DefaultFallBackModels")]
+        [Newtonsoft.Json.JsonProperty("DefaultFallBackModels")]
         public string[] DefaultFallBackModels{ get; set; }
 
 

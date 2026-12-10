@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cdc : AbstractModel
+    public class Cdc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 独享集群围笼ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CageId")]
+        [Newtonsoft.Json.JsonProperty("CageId")]
         public string CageId{ get; set; }
 
         /// <summary>
         /// 独享集群状态。取值范围：<br><li>NORMAL：正常；</li><br><li>CLOSED：关闭，此时将不可使用该独享集群创建新的云硬盘；</li><br><li>FAULT：独享集群状态异常，此时独享集群将不可操作，腾讯云运维团队将会及时修复该集群；</li><br><li>ISOLATED：因未及时续费导致独享集群被隔离，此时将不可使用该独享集群创建新的云硬盘，对应的云硬盘也将不可操作。</li>
         /// </summary>
-        [JsonProperty("CdcState")]
+        [Newtonsoft.Json.JsonProperty("CdcState")]
         public string CdcState{ get; set; }
 
         /// <summary>
         /// 独享集群所属的[可用区](/document/product/213/15753#ZoneInfo)ID。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 独享集群实例名称。
         /// </summary>
-        [JsonProperty("CdcName")]
+        [Newtonsoft.Json.JsonProperty("CdcName")]
         public string CdcName{ get; set; }
 
         /// <summary>
         /// 独享集群的资源容量大小。
         /// </summary>
-        [JsonProperty("CdcResource")]
+        [Newtonsoft.Json.JsonProperty("CdcResource")]
         public CdcSize CdcResource{ get; set; }
 
         /// <summary>
         /// 独享集群实例id。
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// 独享集群类型。取值范围：<br><li>CLOUD_BASIC：表示普通云硬盘集群</li><br><li>CLOUD_PREMIUM：表示高性能云硬盘集群</li><br><li>CLOUD_SSD：SSD表示SSD云硬盘集群。</li>
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 独享集群到期时间。
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// 存储池创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 当前集群中已创建的云盘数量。
         /// </summary>
-        [JsonProperty("DiskNumber")]
+        [Newtonsoft.Json.JsonProperty("DiskNumber")]
         public ulong? DiskNumber{ get; set; }
 
 

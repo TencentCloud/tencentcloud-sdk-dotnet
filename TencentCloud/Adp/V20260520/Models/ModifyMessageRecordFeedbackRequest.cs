@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMessageRecordFeedbackRequest : AbstractModel
+    public class ModifyMessageRecordFeedbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要反馈的消息记录ID</p>
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// <p>消息记录所属应用的授权AppKey</p>
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// <p>反馈分值</p><p>枚举值：</p><ul><li>0： 取消点赞或点踩</li><li>1： 点赞</li><li>2： 点踩</li></ul>
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
         /// <summary>
         /// <p>反馈的原因列表</p>
         /// </summary>
-        [JsonProperty("ReasonList")]
+        [Newtonsoft.Json.JsonProperty("ReasonList")]
         public string[] ReasonList{ get; set; }
 
         /// <summary>
         /// <p>反馈的补充内容</p>
         /// </summary>
-        [JsonProperty("FeedbackContent")]
+        [Newtonsoft.Json.JsonProperty("FeedbackContent")]
         public string FeedbackContent{ get; set; }
 
         /// <summary>
         /// <p>消息记录所属的应用ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
 

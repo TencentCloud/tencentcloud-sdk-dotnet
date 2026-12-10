@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficMirror : AbstractModel
+    public class TrafficMirror : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量镜像ID。
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// 流量镜像名称。
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 流量镜像所在的私有网络ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 接收机负载均衡方式。wrr，ip_hash，wlc。
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
         /// <summary>
         /// 是否开始对接收机的健康检查。0：关闭，非0：开启。
         /// </summary>
-        [JsonProperty("HealthSwitch")]
+        [Newtonsoft.Json.JsonProperty("HealthSwitch")]
         public long? HealthSwitch{ get; set; }
 
         /// <summary>
         /// 健康阈值。
         /// </summary>
-        [JsonProperty("HealthNum")]
+        [Newtonsoft.Json.JsonProperty("HealthNum")]
         public long? HealthNum{ get; set; }
 
         /// <summary>
         /// 不健康阈值。
         /// </summary>
-        [JsonProperty("UnhealthNum")]
+        [Newtonsoft.Json.JsonProperty("UnhealthNum")]
         public long? UnhealthNum{ get; set; }
 
         /// <summary>
         /// 检查间隔。
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public long? IntervalTime{ get; set; }
 
         /// <summary>
         /// 检查域名。
         /// </summary>
-        [JsonProperty("HttpCheckDomain")]
+        [Newtonsoft.Json.JsonProperty("HttpCheckDomain")]
         public string HttpCheckDomain{ get; set; }
 
         /// <summary>
         /// 检查目录。
         /// </summary>
-        [JsonProperty("HttpCheckPath")]
+        [Newtonsoft.Json.JsonProperty("HttpCheckPath")]
         public string HttpCheckPath{ get; set; }
 
         /// <summary>
         /// 健康检查返回码。 1：1xx，2：2xx，3：3xx，4：4xx，5：5xx。
         /// </summary>
-        [JsonProperty("HttpCodes")]
+        [Newtonsoft.Json.JsonProperty("HttpCodes")]
         public long?[] HttpCodes{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 流量镜像所在私有网络的Cidr。
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// 流量镜像所在私有网络的名称。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
 

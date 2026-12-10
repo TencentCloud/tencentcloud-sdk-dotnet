@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrainingJobResponse : AbstractModel
+    public class DescribeTrainingJobResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 算法镜像配置
         /// </summary>
-        [JsonProperty("AlgorithmSpecification")]
+        [Newtonsoft.Json.JsonProperty("AlgorithmSpecification")]
         public AlgorithmSpecification AlgorithmSpecification{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TrainingJobName")]
+        [Newtonsoft.Json.JsonProperty("TrainingJobName")]
         public string TrainingJobName{ get; set; }
 
         /// <summary>
         /// 算法超级参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HyperParameters")]
+        [Newtonsoft.Json.JsonProperty("HyperParameters")]
         public string HyperParameters{ get; set; }
 
         /// <summary>
         /// 输入数据配置
         /// </summary>
-        [JsonProperty("InputDataConfig")]
+        [Newtonsoft.Json.JsonProperty("InputDataConfig")]
         public InputDataConfig[] InputDataConfig{ get; set; }
 
         /// <summary>
         /// 输出数据配置
         /// </summary>
-        [JsonProperty("OutputDataConfig")]
+        [Newtonsoft.Json.JsonProperty("OutputDataConfig")]
         public OutputDataConfig OutputDataConfig{ get; set; }
 
         /// <summary>
         /// 中止条件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StoppingCondition")]
+        [Newtonsoft.Json.JsonProperty("StoppingCondition")]
         public StoppingCondition StoppingCondition{ get; set; }
 
         /// <summary>
         /// 计算实例配置
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public ResourceConfig ResourceConfig{ get; set; }
 
         /// <summary>
         /// 私有网络配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcConfig")]
+        [Newtonsoft.Json.JsonProperty("VpcConfig")]
         public VpcConfig VpcConfig{ get; set; }
 
         /// <summary>
         /// 失败原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
         /// <summary>
         /// 最近修改时间
         /// </summary>
-        [JsonProperty("LastModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedTime")]
         public string LastModifiedTime{ get; set; }
 
         /// <summary>
         /// 任务开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainingStartTime")]
+        [Newtonsoft.Json.JsonProperty("TrainingStartTime")]
         public string TrainingStartTime{ get; set; }
 
         /// <summary>
         /// 任务完成时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainingEndTime")]
+        [Newtonsoft.Json.JsonProperty("TrainingEndTime")]
         public string TrainingEndTime{ get; set; }
 
         /// <summary>
         /// 模型输出配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelArtifacts")]
+        [Newtonsoft.Json.JsonProperty("ModelArtifacts")]
         public ModelArtifacts ModelArtifacts{ get; set; }
 
         /// <summary>
@@ -121,21 +119,21 @@ namespace TencentCloud.Tione.V20191022.Models
         /// Stopping: 停止中
         /// Stopped：已停止
         /// </summary>
-        [JsonProperty("SecondaryStatus")]
+        [Newtonsoft.Json.JsonProperty("SecondaryStatus")]
         public string SecondaryStatus{ get; set; }
 
         /// <summary>
         /// 详细状态事件记录
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecondaryStatusTransitions")]
+        [Newtonsoft.Json.JsonProperty("SecondaryStatusTransitions")]
         public SecondaryStatusTransition[] SecondaryStatusTransitions{ get; set; }
 
         /// <summary>
         /// 角色名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
@@ -146,26 +144,26 @@ namespace TencentCloud.Tione.V20191022.Models
         /// Stopping: 停止中
         /// Stopped：已停止
         /// </summary>
-        [JsonProperty("TrainingJobStatus")]
+        [Newtonsoft.Json.JsonProperty("TrainingJobStatus")]
         public string TrainingJobStatus{ get; set; }
 
         /// <summary>
         /// 训练任务日志链接
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogUrl")]
+        [Newtonsoft.Json.JsonProperty("LogUrl")]
         public string LogUrl{ get; set; }
 
         /// <summary>
         /// 训练任务实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

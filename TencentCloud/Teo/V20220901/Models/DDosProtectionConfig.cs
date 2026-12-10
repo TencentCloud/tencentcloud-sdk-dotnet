@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDosProtectionConfig : AbstractModel
+    public class DDosProtectionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>BASE30_MAX300：开启独立 DDoS 防护，提供 30 Gbps 保底防护带宽以及 300 Gbps 弹性防护带宽；</li>
         /// <li>BASE60_MAX600：开启独立 DDoS 防护，提供 60 Gbps 保底防护带宽以及 600 Gbps 弹性防护带宽。</li>不填写参数时，取默认值 PLATFORM。
         /// </summary>
-        [JsonProperty("LevelMainland")]
+        [Newtonsoft.Json.JsonProperty("LevelMainland")]
         public string LevelMainland{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>开启中国大陆地区独立 DDoS 防护，使用 60 Gbps 保底防护带宽规格时（ LevelMainland 参数值为 BASE60_MAX600 ）：有效取值范围为 60 至 600，单位为 Gbps；</li>
         /// <li>使用平台默认防护（ LevelMainland 参数值为 PLATFORM ）：不支持配置，本参数值无效。</li>
         /// </summary>
-        [JsonProperty("MaxBandwidthMainland")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidthMainland")]
         public ulong? MaxBandwidthMainland{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>ANYCAST300：开启独立 DDoS 防护，提供 300 Gbps 防护带宽；</li>
         /// <li>ANYCAST_ALLIN：开启独立 DDoS 防护，使用全部可用防护资源进行防护。</li>不填写参数时，取默认值 PLATFORM。
         /// </summary>
-        [JsonProperty("LevelOverseas")]
+        [Newtonsoft.Json.JsonProperty("LevelOverseas")]
         public string LevelOverseas{ get; set; }
 
 

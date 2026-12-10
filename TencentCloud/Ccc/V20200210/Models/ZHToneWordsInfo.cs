@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZHToneWordsInfo : AbstractModel
+    public class ZHToneWordsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 中性词列表
         /// </summary>
-        [JsonProperty("Neutral")]
+        [Newtonsoft.Json.JsonProperty("Neutral")]
         public string[] Neutral{ get; set; }
 
         /// <summary>
         /// 正面词列表
         /// </summary>
-        [JsonProperty("Positive")]
+        [Newtonsoft.Json.JsonProperty("Positive")]
         public string[] Positive{ get; set; }
 
         /// <summary>
         /// 负面词列表
         /// </summary>
-        [JsonProperty("Negative")]
+        [Newtonsoft.Json.JsonProperty("Negative")]
         public string[] Negative{ get; set; }
 
 

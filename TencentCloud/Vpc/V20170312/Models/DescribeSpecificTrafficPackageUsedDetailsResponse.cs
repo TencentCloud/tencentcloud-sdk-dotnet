@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpecificTrafficPackageUsedDetailsResponse : AbstractModel
+    public class DescribeSpecificTrafficPackageUsedDetailsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合查询条件的共享流量包用量明细的总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 共享流量包用量明细列表
         /// </summary>
-        [JsonProperty("UsedDetailSet")]
+        [Newtonsoft.Json.JsonProperty("UsedDetailSet")]
         public UsedDetail[] UsedDetailSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

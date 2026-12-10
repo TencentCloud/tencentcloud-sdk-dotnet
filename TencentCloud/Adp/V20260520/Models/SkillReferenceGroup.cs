@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillReferenceGroup : AbstractModel
+    public class SkillReferenceGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>该类型下的引用详情列表</p>
         /// </summary>
-        [JsonProperty("ReferenceSummaryList")]
+        [Newtonsoft.Json.JsonProperty("ReferenceSummaryList")]
         public SkillReferenceSummary[] ReferenceSummaryList{ get; set; }
 
         /// <summary>
         /// <table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SKILL_REF_UNKNOWN</td><td>0</td><td>占位</td></tr><tr><td>SKILL_REF_OPENCLAW</td><td>1</td><td>openclaw</td></tr><tr><td>SKILL_REF_AGENT</td><td>2</td><td>agent</td></tr><tr><td>SKILL_REF_CORP_ASSISTANT</td><td>3</td><td>企业助手</td></tr></tbody></table>
         /// </summary>
-        [JsonProperty("ReferenceType")]
+        [Newtonsoft.Json.JsonProperty("ReferenceType")]
         public long? ReferenceType{ get; set; }
 
         /// <summary>
         /// <p>该类型下的引用总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

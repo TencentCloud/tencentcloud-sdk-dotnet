@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScanResult : AbstractModel
+    public class DescribeScanResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务返回码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// 数据唯一 ID
         /// </summary>
-        [JsonProperty("DataId")]
+        [Newtonsoft.Json.JsonProperty("DataId")]
         public string DataId{ get; set; }
 
         /// <summary>
         /// 检测完成的时间戳
         /// </summary>
-        [JsonProperty("ScanFinishTime")]
+        [Newtonsoft.Json.JsonProperty("ScanFinishTime")]
         public ulong? ScanFinishTime{ get; set; }
 
         /// <summary>
         /// 是否违规
         /// </summary>
-        [JsonProperty("HitFlag")]
+        [Newtonsoft.Json.JsonProperty("HitFlag")]
         public bool? HitFlag{ get; set; }
 
         /// <summary>
         /// 是否为流
         /// </summary>
-        [JsonProperty("Live")]
+        [Newtonsoft.Json.JsonProperty("Live")]
         public bool? Live{ get; set; }
 
         /// <summary>
         /// 业务返回描述
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
         /// <summary>
         /// 检测结果，Code 为 0 时返回
         /// </summary>
-        [JsonProperty("ScanPiece")]
+        [Newtonsoft.Json.JsonProperty("ScanPiece")]
         public ScanPiece[] ScanPiece{ get; set; }
 
         /// <summary>
         /// 提交检测的时间戳
         /// </summary>
-        [JsonProperty("ScanStartTime")]
+        [Newtonsoft.Json.JsonProperty("ScanStartTime")]
         public ulong? ScanStartTime{ get; set; }
 
         /// <summary>
         /// 语音检测场景，对应请求时的 Scene
         /// </summary>
-        [JsonProperty("Scenes")]
+        [Newtonsoft.Json.JsonProperty("Scenes")]
         public string[] Scenes{ get; set; }
 
         /// <summary>
         /// 语音检测任务 ID，由后台分配
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 文件或接流地址
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -96,13 +94,13 @@ namespace TencentCloud.Gme.V20180711.Models
         /// <li>Success: 成功结束</li>
         /// <li>Error: 异常</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 提交检测的应用 ID
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public ulong? BizId{ get; set; }
 
 

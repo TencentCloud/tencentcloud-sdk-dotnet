@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Character : AbstractModel
+    public class Character : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人物名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 人物对应SystemPrompt
         /// </summary>
-        [JsonProperty("SystemPrompt")]
+        [Newtonsoft.Json.JsonProperty("SystemPrompt")]
         public string SystemPrompt{ get; set; }
 
 

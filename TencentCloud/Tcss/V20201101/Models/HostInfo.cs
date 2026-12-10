@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostInfo : AbstractModel
+    public class HostInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主机id</p>
         /// </summary>
-        [JsonProperty("HostID")]
+        [Newtonsoft.Json.JsonProperty("HostID")]
         public string HostID{ get; set; }
 
         /// <summary>
         /// <p>主机ip即内网ip</p>
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// <p>主机名称</p>
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// <p>业务组</p>
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// <p>docker 版本</p>
         /// </summary>
-        [JsonProperty("DockerVersion")]
+        [Newtonsoft.Json.JsonProperty("DockerVersion")]
         public string DockerVersion{ get; set; }
 
         /// <summary>
         /// <p>docker 文件系统类型</p>
         /// </summary>
-        [JsonProperty("DockerFileSystemDriver")]
+        [Newtonsoft.Json.JsonProperty("DockerFileSystemDriver")]
         public string DockerFileSystemDriver{ get; set; }
 
         /// <summary>
         /// <p>镜像个数</p>
         /// </summary>
-        [JsonProperty("ImageCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageCnt")]
         public ulong? ImageCnt{ get; set; }
 
         /// <summary>
         /// <p>容器个数</p>
         /// </summary>
-        [JsonProperty("ContainerCnt")]
+        [Newtonsoft.Json.JsonProperty("ContainerCnt")]
         public ulong? ContainerCnt{ get; set; }
 
         /// <summary>
         /// <p>agent运行状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>是否是Containerd</p>
         /// </summary>
-        [JsonProperty("IsContainerd")]
+        [Newtonsoft.Json.JsonProperty("IsContainerd")]
         public bool? IsContainerd{ get; set; }
 
         /// <summary>
         /// <p>主机来源：[&quot;CVM&quot;, &quot;ECM&quot;, &quot;LH&quot;, &quot;BM&quot;]  中的之一为腾讯云服务器；[&quot;Other&quot;]之一非腾讯云服务器；</p>
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// <p>外网ip</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>主机uuid</p>
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// <p>主机实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>地域ID</p>
         /// </summary>
-        [JsonProperty("RegionID")]
+        [Newtonsoft.Json.JsonProperty("RegionID")]
         public long? RegionID{ get; set; }
 
         /// <summary>
         /// <p>所属项目</p>
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public ProjectInfo Project{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>集群接入状态</p>
         /// </summary>
-        [JsonProperty("ClusterAccessedStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterAccessedStatus")]
         public string ClusterAccessedStatus{ get; set; }
 
         /// <summary>
         /// <p>集群接入子状态</p><p>枚举值：</p><ul><li>AccessedSubNone： 无</li><li>AccessedSubUninstallException： 卸载异常</li><li>AccessedSubTimeout： 接入超时</li><li>AccessedSubUninstallTimeout： 卸载超时</li><li>AccessedSubResourceException： 集群组件检查异常-Deployment/DaemonSet等异常</li><li>AccessedSubCAMPermissionDenied： CAM权限不够</li></ul>
         /// </summary>
-        [JsonProperty("ClusterAccessedSubStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterAccessedSubStatus")]
         public string ClusterAccessedSubStatus{ get; set; }
 
         /// <summary>
         /// <p>失败具体原因描述</p>
         /// </summary>
-        [JsonProperty("ClusterAccessedErrorReason")]
+        [Newtonsoft.Json.JsonProperty("ClusterAccessedErrorReason")]
         public string ClusterAccessedErrorReason{ get; set; }
 
         /// <summary>
         /// <p>计费核数</p>
         /// </summary>
-        [JsonProperty("ChargeCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("ChargeCoresCnt")]
         public ulong? ChargeCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>防护状态:<br>已防护: Defended<br>未防护: UnDefended</p>
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public string DefendStatus{ get; set; }
 
         /// <summary>
         /// <p>核数</p>
         /// </summary>
-        [JsonProperty("CoresCnt")]
+        [Newtonsoft.Json.JsonProperty("CoresCnt")]
         public ulong? CoresCnt{ get; set; }
 
         /// <summary>
         /// <p>最近在线时间</p>
         /// </summary>
-        [JsonProperty("LastOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("LastOnlineTime")]
         public string LastOnlineTime{ get; set; }
 
 

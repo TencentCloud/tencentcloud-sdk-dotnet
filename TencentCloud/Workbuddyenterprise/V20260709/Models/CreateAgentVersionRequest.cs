@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAgentVersionRequest : AbstractModel
+    public class CreateAgentVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent 业务 ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>Manifest v2.0 精简 manifest 原文（JSON 对象序列化后的字符串）</p>
         /// </summary>
-        [JsonProperty("Manifest")]
+        [Newtonsoft.Json.JsonProperty("Manifest")]
         public string Manifest{ get; set; }
 
         /// <summary>
         /// <p>模型标识</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>版本变更说明</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>沙箱模板 ID。可选；传入时模板须属于当前企业且可用（未删除、状态正常），绑定到新建的 test/prod 版本。</p>
         /// </summary>
-        [JsonProperty("SandboxTemplateId")]
+        [Newtonsoft.Json.JsonProperty("SandboxTemplateId")]
         public string SandboxTemplateId{ get; set; }
 
 

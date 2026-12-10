@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAttributeKeyRequest : AbstractModel
+    public class GetAttributeKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网站类型，取值范围是zh和en。如果不传值默认zh
         /// </summary>
-        [JsonProperty("WebsiteType")]
+        [Newtonsoft.Json.JsonProperty("WebsiteType")]
         public string WebsiteType{ get; set; }
 
 

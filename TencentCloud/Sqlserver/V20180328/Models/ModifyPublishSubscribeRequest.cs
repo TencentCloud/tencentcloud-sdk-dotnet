@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPublishSubscribeRequest : AbstractModel
+    public class ModifyPublishSubscribeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，例如：mssql-dg32dcv
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 发布订阅ID
         /// </summary>
-        [JsonProperty("PublishSubscribeId")]
+        [Newtonsoft.Json.JsonProperty("PublishSubscribeId")]
         public long? PublishSubscribeId{ get; set; }
 
         /// <summary>
         /// 修改的数据库订阅发布关系集合
         /// </summary>
-        [JsonProperty("DatabaseTupleSet")]
+        [Newtonsoft.Json.JsonProperty("DatabaseTupleSet")]
         public ModifyDataBaseTuple[] DatabaseTupleSet{ get; set; }
 
 

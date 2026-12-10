@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDefaultAlarmThresholdRequest : AbstractModel
+    public class DescribeDefaultAlarmThresholdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// bgpip(表示高防IP产品)
         /// ]
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 2(攻击清洗流量告警阈值)
         /// ]
         /// </summary>
-        [JsonProperty("FilterAlarmType")]
+        [Newtonsoft.Json.JsonProperty("FilterAlarmType")]
         public long? FilterAlarmType{ get; set; }
 
 

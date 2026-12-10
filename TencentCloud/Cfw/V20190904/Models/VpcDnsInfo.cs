@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcDnsInfo : AbstractModel
+    public class VpcDnsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// vpc 名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// nat 防火墙模式 0：新增模式， 1: 接入模式
         /// </summary>
-        [JsonProperty("FwMode")]
+        [Newtonsoft.Json.JsonProperty("FwMode")]
         public long? FwMode{ get; set; }
 
         /// <summary>
         /// vpc ipv4网段范围 CIDR（Classless Inter-Domain Routing，无类域间路由选择）
         /// </summary>
-        [JsonProperty("VpcIpv4Cidr")]
+        [Newtonsoft.Json.JsonProperty("VpcIpv4Cidr")]
         public string VpcIpv4Cidr{ get; set; }
 
         /// <summary>
         /// 外网弹性ip，防火墙 dns解析地址
         /// </summary>
-        [JsonProperty("DNSEip")]
+        [Newtonsoft.Json.JsonProperty("DNSEip")]
         public string DNSEip{ get; set; }
 
         /// <summary>
         /// nat网关id
         /// </summary>
-        [JsonProperty("NatInsId")]
+        [Newtonsoft.Json.JsonProperty("NatInsId")]
         public string NatInsId{ get; set; }
 
         /// <summary>
         /// nat网关名称
         /// </summary>
-        [JsonProperty("NatInsName")]
+        [Newtonsoft.Json.JsonProperty("NatInsName")]
         public string NatInsName{ get; set; }
 
         /// <summary>
         /// 0：开关关闭 ， 1: 开关打开
         /// </summary>
-        [JsonProperty("SwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("SwitchStatus")]
         public long? SwitchStatus{ get; set; }
 
         /// <summary>
         /// 0：未防护， 1: 已防护，2：忽略此字段
         /// </summary>
-        [JsonProperty("ProtectedStatus")]
+        [Newtonsoft.Json.JsonProperty("ProtectedStatus")]
         public ulong? ProtectedStatus{ get; set; }
 
         /// <summary>
         /// 是否支持DNS FW，0-不支持、1-支持
         /// </summary>
-        [JsonProperty("SupportDNSFW")]
+        [Newtonsoft.Json.JsonProperty("SupportDNSFW")]
         public ulong? SupportDNSFW{ get; set; }
 
 

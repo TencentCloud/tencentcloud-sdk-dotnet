@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVpcPeeringConnectionRequest : AbstractModel
+    public class CreateVpcPeeringConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本端VPC唯一ID。
         /// </summary>
-        [JsonProperty("SourceVpcId")]
+        [Newtonsoft.Json.JsonProperty("SourceVpcId")]
         public string SourceVpcId{ get; set; }
 
         /// <summary>
         /// 对等连接名称。
         /// </summary>
-        [JsonProperty("PeeringConnectionName")]
+        [Newtonsoft.Json.JsonProperty("PeeringConnectionName")]
         public string PeeringConnectionName{ get; set; }
 
         /// <summary>
         /// 对端VPC唯一ID。
         /// </summary>
-        [JsonProperty("DestinationVpcId")]
+        [Newtonsoft.Json.JsonProperty("DestinationVpcId")]
         public string DestinationVpcId{ get; set; }
 
         /// <summary>
         /// 对端用户UIN。
         /// </summary>
-        [JsonProperty("DestinationUin")]
+        [Newtonsoft.Json.JsonProperty("DestinationUin")]
         public string DestinationUin{ get; set; }
 
         /// <summary>
         /// 对端地域。
         /// </summary>
-        [JsonProperty("DestinationRegion")]
+        [Newtonsoft.Json.JsonProperty("DestinationRegion")]
         public string DestinationRegion{ get; set; }
 
         /// <summary>
         /// 带宽上限，单位Mbps。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// 互通类型，VPC_PEER：VPC间互通；VPC_BM_PEER：VPC与黑石网络互通。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 计费模式，日峰值POSTPAID_BY_DAY_MAX，月95POSTPAID_BY_MONTH_95。
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 服务分级：PT、AU、AG。
         /// </summary>
-        [JsonProperty("QosLevel")]
+        [Newtonsoft.Json.JsonProperty("QosLevel")]
         public string QosLevel{ get; set; }
 
         /// <summary>
         /// 标签键值对
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
 

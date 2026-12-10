@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SslClientConfig : AbstractModel
+    public class SslClientConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户端配置
         /// </summary>
-        [JsonProperty("SslVpnClientConfiguration")]
+        [Newtonsoft.Json.JsonProperty("SslVpnClientConfiguration")]
         public string SslVpnClientConfiguration{ get; set; }
 
         /// <summary>
         /// 更证书
         /// </summary>
-        [JsonProperty("SslVpnRootCert")]
+        [Newtonsoft.Json.JsonProperty("SslVpnRootCert")]
         public string SslVpnRootCert{ get; set; }
 
         /// <summary>
         /// 客户端密钥
         /// </summary>
-        [JsonProperty("SslVpnKey")]
+        [Newtonsoft.Json.JsonProperty("SslVpnKey")]
         public string SslVpnKey{ get; set; }
 
         /// <summary>
         /// 客户端证书
         /// </summary>
-        [JsonProperty("SslVpnCert")]
+        [Newtonsoft.Json.JsonProperty("SslVpnCert")]
         public string SslVpnCert{ get; set; }
 
         /// <summary>
         /// SSL-VPN-CLIENT 实例ID。
         /// </summary>
-        [JsonProperty("SslVpnClientId")]
+        [Newtonsoft.Json.JsonProperty("SslVpnClientId")]
         public string SslVpnClientId{ get; set; }
 
 

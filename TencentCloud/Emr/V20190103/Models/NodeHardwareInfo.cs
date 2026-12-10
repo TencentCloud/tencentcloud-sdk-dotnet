@@ -17,441 +17,439 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeHardwareInfo : AbstractModel
+    public class NodeHardwareInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户APPID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>序列号</p>
         /// </summary>
-        [JsonProperty("SerialNo")]
+        [Newtonsoft.Json.JsonProperty("SerialNo")]
         public string SerialNo{ get; set; }
 
         /// <summary>
         /// <p>机器实例ID</p>
         /// </summary>
-        [JsonProperty("OrderNo")]
+        [Newtonsoft.Json.JsonProperty("OrderNo")]
         public string OrderNo{ get; set; }
 
         /// <summary>
         /// <p>master节点绑定外网IP</p>
         /// </summary>
-        [JsonProperty("WanIp")]
+        [Newtonsoft.Json.JsonProperty("WanIp")]
         public string WanIp{ get; set; }
 
         /// <summary>
         /// <p>节点类型。0:common节点；1:master节点<br>；2:core节点；3:task节点</p>
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public long? Flag{ get; set; }
 
         /// <summary>
         /// <p>节点规格</p>
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// <p>节点核数</p>
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public long? CpuNum{ get; set; }
 
         /// <summary>
         /// <p>节点内存,单位b</p>
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public long? MemSize{ get; set; }
 
         /// <summary>
         /// <p>节点内存描述，单位GB</p>
         /// </summary>
-        [JsonProperty("MemDesc")]
+        [Newtonsoft.Json.JsonProperty("MemDesc")]
         public string MemDesc{ get; set; }
 
         /// <summary>
         /// <p>节点所在region</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// <p>节点所在Zone</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>申请时间</p>
         /// </summary>
-        [JsonProperty("ApplyTime")]
+        [Newtonsoft.Json.JsonProperty("ApplyTime")]
         public string ApplyTime{ get; set; }
 
         /// <summary>
         /// <p>释放时间</p>
         /// </summary>
-        [JsonProperty("FreeTime")]
+        [Newtonsoft.Json.JsonProperty("FreeTime")]
         public string FreeTime{ get; set; }
 
         /// <summary>
         /// <p>硬盘大小</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public string DiskSize{ get; set; }
 
         /// <summary>
         /// <p>节点描述</p>
         /// </summary>
-        [JsonProperty("NameTag")]
+        [Newtonsoft.Json.JsonProperty("NameTag")]
         public string NameTag{ get; set; }
 
         /// <summary>
         /// <p>节点部署服务</p>
         /// </summary>
-        [JsonProperty("Services")]
+        [Newtonsoft.Json.JsonProperty("Services")]
         public string Services{ get; set; }
 
         /// <summary>
         /// <p>磁盘类型，1 :本地盘 2 :云硬盘 3 : 本地SSD 4 : 云SSD 5 : 高效云盘 6 : 增强型SSD云硬盘 11 : 吞吐型云硬盘 12 : 极速型SSD云硬盘 13 : 通用型SSD云硬盘 14 : 大数据型云硬盘 15 : 高IO型云硬盘 16 : 远端SSD盘</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public long? StorageType{ get; set; }
 
         /// <summary>
         /// <p>系统盘大小，单位GB</p>
         /// </summary>
-        [JsonProperty("RootSize")]
+        [Newtonsoft.Json.JsonProperty("RootSize")]
         public long? RootSize{ get; set; }
 
         /// <summary>
         /// <p>付费类型，0：按量计费；1：包年包月</p>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public long? ChargeType{ get; set; }
 
         /// <summary>
         /// <p>数据库IP</p>
         /// </summary>
-        [JsonProperty("CdbIp")]
+        [Newtonsoft.Json.JsonProperty("CdbIp")]
         public string CdbIp{ get; set; }
 
         /// <summary>
         /// <p>数据库端口</p>
         /// </summary>
-        [JsonProperty("CdbPort")]
+        [Newtonsoft.Json.JsonProperty("CdbPort")]
         public long? CdbPort{ get; set; }
 
         /// <summary>
         /// <p>硬盘容量,单位b</p>
         /// </summary>
-        [JsonProperty("HwDiskSize")]
+        [Newtonsoft.Json.JsonProperty("HwDiskSize")]
         public long? HwDiskSize{ get; set; }
 
         /// <summary>
         /// <p>硬盘容量描述</p>
         /// </summary>
-        [JsonProperty("HwDiskSizeDesc")]
+        [Newtonsoft.Json.JsonProperty("HwDiskSizeDesc")]
         public string HwDiskSizeDesc{ get; set; }
 
         /// <summary>
         /// <p>内存容量，单位b</p>
         /// </summary>
-        [JsonProperty("HwMemSize")]
+        [Newtonsoft.Json.JsonProperty("HwMemSize")]
         public long? HwMemSize{ get; set; }
 
         /// <summary>
         /// <p>内存容量描述</p>
         /// </summary>
-        [JsonProperty("HwMemSizeDesc")]
+        [Newtonsoft.Json.JsonProperty("HwMemSizeDesc")]
         public string HwMemSizeDesc{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>节点资源ID</p>
         /// </summary>
-        [JsonProperty("EmrResourceId")]
+        [Newtonsoft.Json.JsonProperty("EmrResourceId")]
         public string EmrResourceId{ get; set; }
 
         /// <summary>
         /// <p>续费标志</p>
         /// </summary>
-        [JsonProperty("IsAutoRenew")]
+        [Newtonsoft.Json.JsonProperty("IsAutoRenew")]
         public long? IsAutoRenew{ get; set; }
 
         /// <summary>
         /// <p>设备标识</p>
         /// </summary>
-        [JsonProperty("DeviceClass")]
+        [Newtonsoft.Json.JsonProperty("DeviceClass")]
         public string DeviceClass{ get; set; }
 
         /// <summary>
         /// <p>支持变配</p>
         /// </summary>
-        [JsonProperty("Mutable")]
+        [Newtonsoft.Json.JsonProperty("Mutable")]
         public long? Mutable{ get; set; }
 
         /// <summary>
         /// <p>多云盘</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MCMultiDisk")]
+        [Newtonsoft.Json.JsonProperty("MCMultiDisk")]
         public MultiDiskMC[] MCMultiDisk{ get; set; }
 
         /// <summary>
         /// <p>数据库信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CdbNodeInfo")]
+        [Newtonsoft.Json.JsonProperty("CdbNodeInfo")]
         public CdbInfo CdbNodeInfo{ get; set; }
 
         /// <summary>
         /// <p>内网IP</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>此节点是否可销毁，1可销毁，0不可销毁</p>
         /// </summary>
-        [JsonProperty("Destroyable")]
+        [Newtonsoft.Json.JsonProperty("Destroyable")]
         public long? Destroyable{ get; set; }
 
         /// <summary>
         /// <p>节点绑定的标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>是否是自动扩缩容节点，0为普通节点，1为自动扩缩容节点。</p>
         /// </summary>
-        [JsonProperty("AutoFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoFlag")]
         public long? AutoFlag{ get; set; }
 
         /// <summary>
         /// <p>资源类型, host/pod</p>
         /// </summary>
-        [JsonProperty("HardwareResourceType")]
+        [Newtonsoft.Json.JsonProperty("HardwareResourceType")]
         public string HardwareResourceType{ get; set; }
 
         /// <summary>
         /// <p>是否浮动规格，1是，0否</p>
         /// </summary>
-        [JsonProperty("IsDynamicSpec")]
+        [Newtonsoft.Json.JsonProperty("IsDynamicSpec")]
         public long? IsDynamicSpec{ get; set; }
 
         /// <summary>
         /// <p>浮动规格值json字符串</p>
         /// </summary>
-        [JsonProperty("DynamicPodSpec")]
+        [Newtonsoft.Json.JsonProperty("DynamicPodSpec")]
         public string DynamicPodSpec{ get; set; }
 
         /// <summary>
         /// <p>是否支持变更计费类型 1是，0否</p>
         /// </summary>
-        [JsonProperty("SupportModifyPayMode")]
+        [Newtonsoft.Json.JsonProperty("SupportModifyPayMode")]
         public long? SupportModifyPayMode{ get; set; }
 
         /// <summary>
         /// <p>系统盘类型，1 :本地盘 2 :云硬盘 3 : 本地SSD 4 : 云SSD 5 : 高效云盘 6 : 增强型SSD云硬盘 11 : 吞吐型云硬盘 12 : 极速型SSD云硬盘 13 : 通用型SSD云硬盘 14 : 大数据型云硬盘 15 : 高IO型云硬盘 16 : 远端SSD盘</p>
         /// </summary>
-        [JsonProperty("RootStorageType")]
+        [Newtonsoft.Json.JsonProperty("RootStorageType")]
         public long? RootStorageType{ get; set; }
 
         /// <summary>
         /// <p>可用区信息</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>子网</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetInfo")]
+        [Newtonsoft.Json.JsonProperty("SubnetInfo")]
         public SubnetInfo SubnetInfo{ get; set; }
 
         /// <summary>
         /// <p>客户端</p>
         /// </summary>
-        [JsonProperty("Clients")]
+        [Newtonsoft.Json.JsonProperty("Clients")]
         public string Clients{ get; set; }
 
         /// <summary>
         /// <p>系统当前时间</p>
         /// </summary>
-        [JsonProperty("CurrentTime")]
+        [Newtonsoft.Json.JsonProperty("CurrentTime")]
         public string CurrentTime{ get; set; }
 
         /// <summary>
         /// <p>是否用于联邦 ,1是，0否</p>
         /// </summary>
-        [JsonProperty("IsFederation")]
+        [Newtonsoft.Json.JsonProperty("IsFederation")]
         public long? IsFederation{ get; set; }
 
         /// <summary>
         /// <p>设备名称</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>服务</p>
         /// </summary>
-        [JsonProperty("ServiceClient")]
+        [Newtonsoft.Json.JsonProperty("ServiceClient")]
         public string ServiceClient{ get; set; }
 
         /// <summary>
         /// <p>该实例是否开启实例保护，true为开启 false为关闭</p>
         /// </summary>
-        [JsonProperty("DisableApiTermination")]
+        [Newtonsoft.Json.JsonProperty("DisableApiTermination")]
         public bool? DisableApiTermination{ get; set; }
 
         /// <summary>
         /// <p>0表示老计费，1表示新计费</p>
         /// </summary>
-        [JsonProperty("TradeVersion")]
+        [Newtonsoft.Json.JsonProperty("TradeVersion")]
         public long? TradeVersion{ get; set; }
 
         /// <summary>
         /// <p>各组件状态，Zookeeper:STARTED,ResourceManager:STARTED，STARTED已启动，STOPED已停止</p>
         /// </summary>
-        [JsonProperty("ServicesStatus")]
+        [Newtonsoft.Json.JsonProperty("ServicesStatus")]
         public string ServicesStatus{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>共享集群id</p>
         /// </summary>
-        [JsonProperty("SharedClusterId")]
+        [Newtonsoft.Json.JsonProperty("SharedClusterId")]
         public string SharedClusterId{ get; set; }
 
         /// <summary>
         /// <p>共享集群id描述</p>
         /// </summary>
-        [JsonProperty("SharedClusterIdDesc")]
+        [Newtonsoft.Json.JsonProperty("SharedClusterIdDesc")]
         public string SharedClusterIdDesc{ get; set; }
 
         /// <summary>
         /// <p>是否是定时销毁资源</p>
         /// </summary>
-        [JsonProperty("TimingResource")]
+        [Newtonsoft.Json.JsonProperty("TimingResource")]
         public bool? TimingResource{ get; set; }
 
         /// <summary>
         /// <p>资源类型（HardwareResourceType）为pod时，对应的TKE集群id</p>
         /// </summary>
-        [JsonProperty("TkeClusterId")]
+        [Newtonsoft.Json.JsonProperty("TkeClusterId")]
         public string TkeClusterId{ get; set; }
 
         /// <summary>
         /// <p>新挂磁盘时可支持配置的服务名称列表</p>
         /// </summary>
-        [JsonProperty("ConfigurableServices")]
+        [Newtonsoft.Json.JsonProperty("ConfigurableServices")]
         public string[] ConfigurableServices{ get; set; }
 
         /// <summary>
         /// <p>节点标注信息，目前只提供给tf平台使用</p>
         /// </summary>
-        [JsonProperty("NodeMark")]
+        [Newtonsoft.Json.JsonProperty("NodeMark")]
         public string NodeMark{ get; set; }
 
         /// <summary>
         /// <p>包销资源是否支持设置自动续费</p>
         /// </summary>
-        [JsonProperty("UnderwriteSetAutoRenew")]
+        [Newtonsoft.Json.JsonProperty("UnderwriteSetAutoRenew")]
         public bool? UnderwriteSetAutoRenew{ get; set; }
 
         /// <summary>
         /// <p>Gpu信息</p>
         /// </summary>
-        [JsonProperty("GpuDesc")]
+        [Newtonsoft.Json.JsonProperty("GpuDesc")]
         public string GpuDesc{ get; set; }
 
         /// <summary>
         /// <p>磁盘问题描述</p>
         /// </summary>
-        [JsonProperty("DiskHealthIssues")]
+        [Newtonsoft.Json.JsonProperty("DiskHealthIssues")]
         public DiskHealthIssue[] DiskHealthIssues{ get; set; }
 
         /// <summary>
         /// <p>所在节点组ID</p>
         /// </summary>
-        [JsonProperty("NodeGroupId")]
+        [Newtonsoft.Json.JsonProperty("NodeGroupId")]
         public string NodeGroupId{ get; set; }
 
         /// <summary>
         /// <p>所在节点组名称</p>
         /// </summary>
-        [JsonProperty("NodeGroupName")]
+        [Newtonsoft.Json.JsonProperty("NodeGroupName")]
         public string NodeGroupName{ get; set; }
 
         /// <summary>
         /// <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>镜像ID</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>镜像名称</p>
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// <p>驱动版本</p>
         /// </summary>
-        [JsonProperty("GpuDriverVersion")]
+        [Newtonsoft.Json.JsonProperty("GpuDriverVersion")]
         public string GpuDriverVersion{ get; set; }
 
         /// <summary>
         /// <p>CUDA版本</p>
         /// </summary>
-        [JsonProperty("CUDAVersion")]
+        [Newtonsoft.Json.JsonProperty("CUDAVersion")]
         public string CUDAVersion{ get; set; }
 
         /// <summary>
         /// <p>CUDNN版本</p>
         /// </summary>
-        [JsonProperty("CUDNNVersion")]
+        [Newtonsoft.Json.JsonProperty("CUDNNVersion")]
         public string CUDNNVersion{ get; set; }
 
         /// <summary>
         /// <p>实例规格</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>是否已安装EMR Agent</p>
         /// </summary>
-        [JsonProperty("AgentInstalled")]
+        [Newtonsoft.Json.JsonProperty("AgentInstalled")]
         public bool? AgentInstalled{ get; set; }
 
 

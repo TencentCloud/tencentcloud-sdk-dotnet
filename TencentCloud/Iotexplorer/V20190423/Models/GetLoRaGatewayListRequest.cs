@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetLoRaGatewayListRequest : AbstractModel
+    public class GetLoRaGatewayListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否是社区网关
         /// </summary>
-        [JsonProperty("IsCommunity")]
+        [Newtonsoft.Json.JsonProperty("IsCommunity")]
         public bool? IsCommunity{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 限制个数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

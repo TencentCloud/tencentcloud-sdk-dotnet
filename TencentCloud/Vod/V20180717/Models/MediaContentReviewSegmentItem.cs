@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaContentReviewSegmentItem : AbstractModel
+    public class MediaContentReviewSegmentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 嫌疑片段起始的偏移时间，单位：秒。
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// 嫌疑片段结束的偏移时间，单位：秒。
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// 嫌疑片段涉及令人反感的信息的分数。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// 嫌疑片段涉及令人反感的信息的结果标签。
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
@@ -54,27 +52,27 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>review。</li>
         /// <li>block。</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 嫌疑图片 URL （图片不会永久存储，到达
         ///  PicUrlExpireTime 时间点后图片将被删除）。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 该字段已废弃，请使用 PicUrlExpireTime。
         /// </summary>
-        [JsonProperty("PicUrlExpireTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("PicUrlExpireTimeStamp")]
         [System.Obsolete]
         public long? PicUrlExpireTimeStamp{ get; set; }
 
         /// <summary>
         /// 嫌疑图片 URL 失效时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("PicUrlExpireTime")]
+        [Newtonsoft.Json.JsonProperty("PicUrlExpireTime")]
         public string PicUrlExpireTime{ get; set; }
 
 

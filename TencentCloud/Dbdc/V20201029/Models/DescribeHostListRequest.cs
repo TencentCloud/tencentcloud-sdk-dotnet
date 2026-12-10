@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHostListRequest : AbstractModel
+    public class DescribeHostListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 独享集群实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 分页返回数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分配状态过滤，0-可分配，1-禁止分配
         /// </summary>
-        [JsonProperty("AssignStatus")]
+        [Newtonsoft.Json.JsonProperty("AssignStatus")]
         public long?[] AssignStatus{ get; set; }
 
 

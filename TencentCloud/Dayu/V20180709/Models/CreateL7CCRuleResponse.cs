@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateL7CCRuleResponse : AbstractModel
+    public class CreateL7CCRuleResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 7层CC自定义规则参数，当没有开启CC自定义规则时，返回空数组
         /// </summary>
-        [JsonProperty("RuleConfig")]
+        [Newtonsoft.Json.JsonProperty("RuleConfig")]
         public CCRuleConfig[] RuleConfig{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

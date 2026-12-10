@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectInfoIdCardData : AbstractModel
+    public class DetectInfoIdCardData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// OCR正面照片的base64编码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OcrFront")]
+        [Newtonsoft.Json.JsonProperty("OcrFront")]
         public string OcrFront{ get; set; }
 
         /// <summary>
         /// OCR反面照片的base64编码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OcrBack")]
+        [Newtonsoft.Json.JsonProperty("OcrBack")]
         public string OcrBack{ get; set; }
 
         /// <summary>
         /// 旋转裁边后的正面照片base64编码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessedFrontImage")]
+        [Newtonsoft.Json.JsonProperty("ProcessedFrontImage")]
         public string ProcessedFrontImage{ get; set; }
 
         /// <summary>
         /// 旋转裁边后的背面照片base64编码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessedBackImage")]
+        [Newtonsoft.Json.JsonProperty("ProcessedBackImage")]
         public string ProcessedBackImage{ get; set; }
 
         /// <summary>
         /// 身份证正面人像图base64编码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Avatar")]
+        [Newtonsoft.Json.JsonProperty("Avatar")]
         public string Avatar{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         ///     - -9107 身份证反光告警。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WarnInfos")]
+        [Newtonsoft.Json.JsonProperty("WarnInfos")]
         public long?[] WarnInfos{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         ///     -     -9107 身份证反光告警。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackWarnInfos")]
+        [Newtonsoft.Json.JsonProperty("BackWarnInfos")]
         public long?[] BackWarnInfos{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cii.V20201210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStructureTaskResultResponse : AbstractModel
+    public class DescribeStructureTaskResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,20 +28,20 @@ namespace TencentCloud.Cii.V20201210.Models
         /// 1：结果未生成
         /// 2：结果生成失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 结构化识别结果数组，每个数组元素对应一个图片的结构化结果，顺序和输入参数的ImageList或FileList对应。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public ResultObject[] Results{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateModelRequest : AbstractModel
+    public class CreateModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>接入类型：PublicBYOK/PublicCustom/PrivateCustom</p>
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// <p>模型提供商</p>
         /// </summary>
-        [JsonProperty("ModelProvider")]
+        [Newtonsoft.Json.JsonProperty("ModelProvider")]
         public string ModelProvider{ get; set; }
 
         /// <summary>
         /// <p>通用模型标识列表</p>
         /// </summary>
-        [JsonProperty("ModelIds")]
+        [Newtonsoft.Json.JsonProperty("ModelIds")]
         public ModelItem[] ModelIds{ get; set; }
 
         /// <summary>
         /// <p>Key 列表</p>
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public KeyItem[] Keys{ get; set; }
 
         /// <summary>
         /// <p>BYOK ID(在自定义模型时在部署网络后必须填写)</p>
         /// </summary>
-        [JsonProperty("ServiceProviderId")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviderId")]
         public string ServiceProviderId{ get; set; }
 
         /// <summary>
         /// <p>服务供应商(创建BYOK自定义名称)。</p>
         /// </summary>
-        [JsonProperty("ServiceProviderName")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviderName")]
         public string ServiceProviderName{ get; set; }
 
         /// <summary>
         /// <p>模型协议</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>API Base URL</p>
         /// </summary>
-        [JsonProperty("ApiBase")]
+        [Newtonsoft.Json.JsonProperty("ApiBase")]
         public string ApiBase{ get; set; }
 
         /// <summary>
         /// <p>多协议 Api Base URL</p>
         /// </summary>
-        [JsonProperty("ApiBases")]
+        [Newtonsoft.Json.JsonProperty("ApiBases")]
         public ApiBaseItem[] ApiBases{ get; set; }
 
         /// <summary>
         /// <p>VPC ID</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网 ID</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>转发请求时添加的Host请求头</p>
         /// </summary>
-        [JsonProperty("HostHeader")]
+        [Newtonsoft.Json.JsonProperty("HostHeader")]
         public string HostHeader{ get; set; }
 
         /// <summary>
         /// <p>标签信息</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>是否校验服务提供商的SSL证书</p>
         /// </summary>
-        [JsonProperty("VerifySSL")]
+        [Newtonsoft.Json.JsonProperty("VerifySSL")]
         public bool? VerifySSL{ get; set; }
 
         /// <summary>
         /// <p>健康检查配置</p>
         /// </summary>
-        [JsonProperty("HealthCheckConfig")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckConfig")]
         public ServiceProviderHealthCheckConfigInput HealthCheckConfig{ get; set; }
 
         /// <summary>
         /// <p>私网管道 ID</p>
         /// </summary>
-        [JsonProperty("CMRPrivateNetworkTunnelId")]
+        [Newtonsoft.Json.JsonProperty("CMRPrivateNetworkTunnelId")]
         public string CMRPrivateNetworkTunnelId{ get; set; }
 
         /// <summary>
         /// <p>健康检查配置</p>
         /// </summary>
-        [JsonProperty("HealthCheckConfigs")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckConfigs")]
         public ServiceProviderHealthCheckConfigItemInput[] HealthCheckConfigs{ get; set; }
 
         /// <summary>
         /// <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li><li>realtime： 实时语音</li></ul><p>realtime 使用单端点接入，必须提供 ApiBase 和 EndpointPath；EndpointPath 以 / 开头且不超过 64 字符。不支持 ApiBases、InputModalities、HealthCheckMaxTokens 或 HealthCheckProtocol。</p>
         /// </summary>
-        [JsonProperty("Capability")]
+        [Newtonsoft.Json.JsonProperty("Capability")]
         public string Capability{ get; set; }
 
         /// <summary>
         /// <p>请求后缀</p>
         /// </summary>
-        [JsonProperty("EndpointPath")]
+        [Newtonsoft.Json.JsonProperty("EndpointPath")]
         public string EndpointPath{ get; set; }
 
         /// <summary>
         /// <p>连接方式。可选值：Public（沿用原有接入方式）、IntranetAccess（内网接入 / Intranet Access）。内网接入当前仅适用于TokenHub按量服务，不支持Token Plan。内网地址及文本请求路径由平台确定，不传ApiBase、HostHeader、VerifySSL或私网管道参数。</p><p>不传默认Public。AccessType继续按原接入类型填写，内网接入使用PublicCustom；内网文本不传ApiBases或EndpointPath。IntranetAccess时必须同时传IntranetSite。</p>
         /// </summary>
-        [JsonProperty("ConnectionType")]
+        [Newtonsoft.Json.JsonProperty("ConnectionType")]
         public string ConnectionType{ get; set; }
 
         /// <summary>
         /// <p>内网接入站点，用于标识用户选择的账号站点及地域。仅ConnectionType=IntranetAccess时必填；ConnectionType=Public时不允许传入。</p><p>支持中英文输入，取值须与下列文案之一完全一致（英文 / 中文等价）：</p><ul><li>Mainland Account (Guangzhou) - Pay-as-you-go / 国内站（广州）· 按量计费：国内站账号，广州地域</li><li>Mainland Account (Singapore) - Pay-as-you-go / 国内站（新加坡）· 按量计费：国内站账号，新加坡地域</li><li>International Account (Guangzhou) - Pay-as-you-go / 国际站（广州）· 按量计费：国际站账号，广州地域</li><li>International Account (Singapore) - Pay-as-you-go / 国际站（新加坡）· 按量计费：国际站账号，新加坡地域</li></ul><p>服务端将中英文输入统一映射为同一站点及地域，并据此确定内网目标；不再按主账号站点或模型路由实例地域推断。取值不在上述范围内，或该站点地域未配置内网目标时，返回InvalidParameter。</p>
         /// </summary>
-        [JsonProperty("IntranetSite")]
+        [Newtonsoft.Json.JsonProperty("IntranetSite")]
         public string IntranetSite{ get; set; }
 
 

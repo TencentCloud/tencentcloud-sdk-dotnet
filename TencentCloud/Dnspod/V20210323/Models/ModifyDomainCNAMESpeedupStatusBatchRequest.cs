@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDomainCNAMESpeedupStatusBatchRequest : AbstractModel
+    public class ModifyDomainCNAMESpeedupStatusBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名列表
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
         /// <summary>
         /// 状态。ENABLE-开启；DISABLE-关闭。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

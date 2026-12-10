@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthCheckSettings : AbstractModel
+    public class HealthCheckSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存活健康检查
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LivenessProbe")]
+        [Newtonsoft.Json.JsonProperty("LivenessProbe")]
         public HealthCheckSetting LivenessProbe{ get; set; }
 
         /// <summary>
         /// 就绪健康检查
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReadinessProbe")]
+        [Newtonsoft.Json.JsonProperty("ReadinessProbe")]
         public HealthCheckSetting ReadinessProbe{ get; set; }
 
 

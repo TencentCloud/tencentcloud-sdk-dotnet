@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Task : AbstractModel
+    public class Task : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用程序信息
         /// </summary>
-        [JsonProperty("Application")]
+        [Newtonsoft.Json.JsonProperty("Application")]
         public Application Application{ get; set; }
 
         /// <summary>
         /// 任务名称，在一个作业内部唯一
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 任务实例运行个数，默认为1
         /// </summary>
-        [JsonProperty("TaskInstanceNum")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceNum")]
         public ulong? TaskInstanceNum{ get; set; }
 
         /// <summary>
         /// 运行环境信息，ComputeEnv 和 EnvId 必须指定一个（且只有一个）参数。
         /// </summary>
-        [JsonProperty("ComputeEnv")]
+        [Newtonsoft.Json.JsonProperty("ComputeEnv")]
         public AnonymousComputeEnv ComputeEnv{ get; set; }
 
         /// <summary>
         /// 计算环境ID，ComputeEnv 和 EnvId 必须指定一个（且只有一个）参数。
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 重定向信息
         /// </summary>
-        [JsonProperty("RedirectInfo")]
+        [Newtonsoft.Json.JsonProperty("RedirectInfo")]
         public RedirectInfo RedirectInfo{ get; set; }
 
         /// <summary>
         /// 重定向本地信息
         /// </summary>
-        [JsonProperty("RedirectLocalInfo")]
+        [Newtonsoft.Json.JsonProperty("RedirectLocalInfo")]
         public RedirectLocalInfo RedirectLocalInfo{ get; set; }
 
         /// <summary>
         /// 输入映射
         /// </summary>
-        [JsonProperty("InputMappings")]
+        [Newtonsoft.Json.JsonProperty("InputMappings")]
         public InputMapping[] InputMappings{ get; set; }
 
         /// <summary>
         /// 输出映射
         /// </summary>
-        [JsonProperty("OutputMappings")]
+        [Newtonsoft.Json.JsonProperty("OutputMappings")]
         public OutputMapping[] OutputMappings{ get; set; }
 
         /// <summary>
         /// 输出映射配置
         /// </summary>
-        [JsonProperty("OutputMappingConfigs")]
+        [Newtonsoft.Json.JsonProperty("OutputMappingConfigs")]
         public OutputMappingConfig[] OutputMappingConfigs{ get; set; }
 
         /// <summary>
         /// 自定义环境变量
         /// </summary>
-        [JsonProperty("EnvVars")]
+        [Newtonsoft.Json.JsonProperty("EnvVars")]
         public EnvVar[] EnvVars{ get; set; }
 
         /// <summary>
         /// 授权信息
         /// </summary>
-        [JsonProperty("Authentications")]
+        [Newtonsoft.Json.JsonProperty("Authentications")]
         public Authentication[] Authentications{ get; set; }
 
         /// <summary>
@@ -103,31 +101,31 @@ namespace TencentCloud.Batch.V20170312.Models
         /// - INTERRUPT：中断任务，保留计算实例、
         /// - FAST_INTERRUPT： 快速中断任务， 保留计算实例。
         /// </summary>
-        [JsonProperty("FailedAction")]
+        [Newtonsoft.Json.JsonProperty("FailedAction")]
         public string FailedAction{ get; set; }
 
         /// <summary>
         /// 任务失败后的最大重试次数，默认为0
         /// </summary>
-        [JsonProperty("MaxRetryCount")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryCount")]
         public ulong? MaxRetryCount{ get; set; }
 
         /// <summary>
         /// 任务启动后的超时时间，单位秒，默认为86400秒
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// 任务最大并发数限制，默认没有限制。
         /// </summary>
-        [JsonProperty("MaxConcurrentNum")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrentNum")]
         public ulong? MaxConcurrentNum{ get; set; }
 
         /// <summary>
         /// 任务完成后，重启计算节点。适用于指定计算环境执行任务。
         /// </summary>
-        [JsonProperty("RestartComputeNode")]
+        [Newtonsoft.Json.JsonProperty("RestartComputeNode")]
         public bool? RestartComputeNode{ get; set; }
 
         /// <summary>
@@ -140,7 +138,7 @@ namespace TencentCloud.Batch.V20170312.Models
         /// [a, b]表示重试次数区间，每次重试的等待时间随着重试次数的增加而递增。
         /// 例如，计算资源创建重试8次的耗时为：3*600 + 5*900 = 6300 s
         /// </summary>
-        [JsonProperty("ResourceMaxRetryCount")]
+        [Newtonsoft.Json.JsonProperty("ResourceMaxRetryCount")]
         public ulong? ResourceMaxRetryCount{ get; set; }
 
 

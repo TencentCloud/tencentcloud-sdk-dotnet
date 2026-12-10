@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartBackupCheckJobRequest : AbstractModel
+    public class StartBackupCheckJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份计划 ID。
         /// </summary>
-        [JsonProperty("BackupPlanId")]
+        [Newtonsoft.Json.JsonProperty("BackupPlanId")]
         public string BackupPlanId{ get; set; }
 
 

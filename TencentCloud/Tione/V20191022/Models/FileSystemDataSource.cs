@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileSystemDataSource : AbstractModel
+    public class FileSystemDataSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统目录
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DirectoryPath")]
+        [Newtonsoft.Json.JsonProperty("DirectoryPath")]
         public string DirectoryPath{ get; set; }
 
         /// <summary>
         /// 文件系统类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSystemType")]
+        [Newtonsoft.Json.JsonProperty("FileSystemType")]
         public string FileSystemType{ get; set; }
 
         /// <summary>
         /// 文件系统访问模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSystemAccessMode")]
+        [Newtonsoft.Json.JsonProperty("FileSystemAccessMode")]
         public string FileSystemAccessMode{ get; set; }
 
         /// <summary>
         /// 文件系统ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
 

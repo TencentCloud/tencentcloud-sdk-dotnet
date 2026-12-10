@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SLAInfo : AbstractModel
+    public class SLAInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SLA 状态</p><p>枚举值：</p><ul><li>InSLA： SLA 内</li><li>Overdue： 已超时</li><li>Completed： 已完成</li></ul>
         /// </summary>
-        [JsonProperty("SLAStatus")]
+        [Newtonsoft.Json.JsonProperty("SLAStatus")]
         public string SLAStatus{ get; set; }
 
         /// <summary>
         /// <p>到期时间</p>
         /// </summary>
-        [JsonProperty("DueTime")]
+        [Newtonsoft.Json.JsonProperty("DueTime")]
         public string DueTime{ get; set; }
 
         /// <summary>
         /// <p>剩余时长</p><p>单位：小时</p>
         /// </summary>
-        [JsonProperty("RemainingHours")]
+        [Newtonsoft.Json.JsonProperty("RemainingHours")]
         public float? RemainingHours{ get; set; }
 
         /// <summary>
         /// <p>超时时长</p><p>单位：小时</p>
         /// </summary>
-        [JsonProperty("OverdueHours")]
+        [Newtonsoft.Json.JsonProperty("OverdueHours")]
         public float? OverdueHours{ get; set; }
 
         /// <summary>
         /// <p>SLA 工作日天数</p><p>单位：天</p>
         /// </summary>
-        [JsonProperty("SLADays")]
+        [Newtonsoft.Json.JsonProperty("SLADays")]
         public ulong? SLADays{ get; set; }
 
 

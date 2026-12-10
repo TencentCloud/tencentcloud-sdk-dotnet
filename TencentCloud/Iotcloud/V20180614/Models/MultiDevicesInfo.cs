@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiDevicesInfo : AbstractModel
+    public class MultiDevicesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备名
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 对称加密密钥，base64 编码，采用对称加密时返回该参数
         /// </summary>
-        [JsonProperty("DevicePsk")]
+        [Newtonsoft.Json.JsonProperty("DevicePsk")]
         public string DevicePsk{ get; set; }
 
         /// <summary>
         /// 设备证书，采用非对称加密时返回该参数
         /// </summary>
-        [JsonProperty("DeviceCert")]
+        [Newtonsoft.Json.JsonProperty("DeviceCert")]
         public string DeviceCert{ get; set; }
 
         /// <summary>
         /// 设备私钥，采用非对称加密时返回该参数，腾讯云为用户缓存起来，其生命周期与任务生命周期一致
         /// </summary>
-        [JsonProperty("DevicePrivateKey")]
+        [Newtonsoft.Json.JsonProperty("DevicePrivateKey")]
         public string DevicePrivateKey{ get; set; }
 
         /// <summary>
         /// 错误码
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public ulong? Result{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
 

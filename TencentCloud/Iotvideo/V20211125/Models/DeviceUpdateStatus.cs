@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceUpdateStatus : AbstractModel
+    public class DeviceUpdateStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备名
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 最后处理时间
         /// </summary>
-        [JsonProperty("LastProcessTime")]
+        [Newtonsoft.Json.JsonProperty("LastProcessTime")]
         public ulong? LastProcessTime{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 错误消息
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// 返回码
         /// </summary>
-        [JsonProperty("Retcode")]
+        [Newtonsoft.Json.JsonProperty("Retcode")]
         public long? Retcode{ get; set; }
 
         /// <summary>
         /// 目标更新版本
         /// </summary>
-        [JsonProperty("DstVersion")]
+        [Newtonsoft.Json.JsonProperty("DstVersion")]
         public string DstVersion{ get; set; }
 
         /// <summary>
         /// 下载中状态时的下载进度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public ulong? Percent{ get; set; }
 
         /// <summary>
         /// 原版本号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriVersion")]
+        [Newtonsoft.Json.JsonProperty("OriVersion")]
         public string OriVersion{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
 

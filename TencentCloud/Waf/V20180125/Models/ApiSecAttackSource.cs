@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiSecAttackSource : AbstractModel
+    public class ApiSecAttackSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>攻击来源ip</p>
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string SrcIp{ get; set; }
 
         /// <summary>
         /// <p>威胁等级</p>
         /// </summary>
-        [JsonProperty("EventLevel")]
+        [Newtonsoft.Json.JsonProperty("EventLevel")]
         public string EventLevel{ get; set; }
 
         /// <summary>
         /// <p>BOT标签</p>
         /// </summary>
-        [JsonProperty("BotLabel")]
+        [Newtonsoft.Json.JsonProperty("BotLabel")]
         public string BotLabel{ get; set; }
 
         /// <summary>
         /// <p>变更时间</p>
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong? Timestamp{ get; set; }
 
         /// <summary>
         /// <p>地理位置</p>
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// <p>关联事件数量</p>
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public long? EventCount{ get; set; }
 
         /// <summary>
         /// <p>攻击数量</p>
         /// </summary>
-        [JsonProperty("AttackCount")]
+        [Newtonsoft.Json.JsonProperty("AttackCount")]
         public long? AttackCount{ get; set; }
 
         /// <summary>
         /// <p>缺失参数名，当事件类型是缺失参数名，缺失参数名和密码时，返回此字段</p>
         /// </summary>
-        [JsonProperty("MissUserName")]
+        [Newtonsoft.Json.JsonProperty("MissUserName")]
         public string MissUserName{ get; set; }
 
         /// <summary>
         /// <p>当是水平越权和垂直越权时，返回此字段</p>
         /// </summary>
-        [JsonProperty("AttackDetail")]
+        [Newtonsoft.Json.JsonProperty("AttackDetail")]
         public string[] AttackDetail{ get; set; }
 
         /// <summary>
         /// <p>缺失密码参数，当事件类型是缺失参数名，缺失参数名和密码时，返回此字段</p>
         /// </summary>
-        [JsonProperty("MissPassword")]
+        [Newtonsoft.Json.JsonProperty("MissPassword")]
         public string MissPassword{ get; set; }
 
         /// <summary>
         /// <p>事件描述</p>
         /// </summary>
-        [JsonProperty("EventDescription")]
+        [Newtonsoft.Json.JsonProperty("EventDescription")]
         public string EventDescription{ get; set; }
 
         /// <summary>
         /// <p>事件描述(英文)</p>
         /// </summary>
-        [JsonProperty("EventDescriptionEng")]
+        [Newtonsoft.Json.JsonProperty("EventDescriptionEng")]
         public string EventDescriptionEng{ get; set; }
 
         /// <summary>
         /// <p>攻击样本</p>
         /// </summary>
-        [JsonProperty("Sample")]
+        [Newtonsoft.Json.JsonProperty("Sample")]
         public ApiEventSample Sample{ get; set; }
 
 

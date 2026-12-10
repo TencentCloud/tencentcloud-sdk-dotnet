@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrganizationAuthStatusRequest : AbstractModel
+    public class DescribeOrganizationAuthStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息。使用此接口时，必须填写userId。 支持填入集团子公司经办人 userId 代发合同。  注: `在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 组织机构名称。 请确认该名称与企业营业执照中注册的名称一致。 如果名称中包含英文括号()，请使用中文括号（）代替。
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// 企业统一社会信用代码
         /// 注意：OrganizationName和UniformSocialCreditCode不能同时为空
         /// </summary>
-        [JsonProperty("UniformSocialCreditCode")]
+        [Newtonsoft.Json.JsonProperty("UniformSocialCreditCode")]
         public string UniformSocialCreditCode{ get; set; }
 
         /// <summary>
         /// 法人姓名
         /// </summary>
-        [JsonProperty("LegalName")]
+        [Newtonsoft.Json.JsonProperty("LegalName")]
         public string LegalName{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 如果传递了认证流Id，则下面的参数 超管二要素不会生效
         /// 示例值：yDCHHUUckpbdaiqbUxJVsHWy99WG6kTY
         /// </summary>
-        [JsonProperty("AuthorizationInfoId")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationInfoId")]
         public string AuthorizationInfoId{ get; set; }
 
 

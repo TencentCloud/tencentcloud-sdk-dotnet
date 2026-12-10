@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TDEMSSETrendSeries : AbstractModel
+    public class TDEMSSETrendSeries : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>维度取值。空值保留为空字符串。</p>
         /// </summary>
-        [JsonProperty("DimensionValue")]
+        [Newtonsoft.Json.JsonProperty("DimensionValue")]
         public string DimensionValue{ get; set; }
 
         /// <summary>
         /// <p>该取值在各个时间桶上的点。</p>
         /// </summary>
-        [JsonProperty("Points")]
+        [Newtonsoft.Json.JsonProperty("Points")]
         public TDEMSSETrendPoint[] Points{ get; set; }
 
 

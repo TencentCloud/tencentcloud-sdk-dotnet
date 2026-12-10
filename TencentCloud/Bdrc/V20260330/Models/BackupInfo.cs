@@ -17,232 +17,230 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupInfo : AbstractModel
+    public class BackupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份点ID</p>
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public string BackupId{ get; set; }
 
         /// <summary>
         /// <p>备份名称</p>
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
         /// <summary>
         /// <p>所属计划ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// <p>策略ID</p>
         /// </summary>
-        [JsonProperty("AspInstanceId")]
+        [Newtonsoft.Json.JsonProperty("AspInstanceId")]
         public string AspInstanceId{ get; set; }
 
         /// <summary>
         /// <p>资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>备份状态，取值如下：<br>0 备份完成<br>1 创建中（备份进行中）<br>2 部分成功（指定的备份路径中部分目录不存在）<br>3 恢复中（该备份点正在被恢复任务使用）<br>92  已取消<br>98 创建失败<br>99 已删除<br>100 删除中</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>备份路径</p>
         /// </summary>
-        [JsonProperty("BackupPaths")]
+        [Newtonsoft.Json.JsonProperty("BackupPaths")]
         public string[] BackupPaths{ get; set; }
 
         /// <summary>
         /// <p>包含文件类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IncludeFileTypes")]
+        [Newtonsoft.Json.JsonProperty("IncludeFileTypes")]
         public string[] IncludeFileTypes{ get; set; }
 
         /// <summary>
         /// <p>排除路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExcludePatterns")]
+        [Newtonsoft.Json.JsonProperty("ExcludePatterns")]
         public string[] ExcludePatterns{ get; set; }
 
         /// <summary>
         /// <p>是否排除系统目录</p>
         /// </summary>
-        [JsonProperty("ExcludeSystemDirectories")]
+        [Newtonsoft.Json.JsonProperty("ExcludeSystemDirectories")]
         public bool? ExcludeSystemDirectories{ get; set; }
 
         /// <summary>
         /// <p>备份库ID</p>
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
         /// <summary>
         /// <p>扫描文件数</p>
         /// </summary>
-        [JsonProperty("ScannedFileCount")]
+        [Newtonsoft.Json.JsonProperty("ScannedFileCount")]
         public long? ScannedFileCount{ get; set; }
 
         /// <summary>
         /// <p>扫描大小(字节)</p>
         /// </summary>
-        [JsonProperty("ScannedSize")]
+        [Newtonsoft.Json.JsonProperty("ScannedSize")]
         public long? ScannedSize{ get; set; }
 
         /// <summary>
         /// <p>扫描大小(格式化)</p>
         /// </summary>
-        [JsonProperty("ScannedSizeFormatted")]
+        [Newtonsoft.Json.JsonProperty("ScannedSizeFormatted")]
         public string ScannedSizeFormatted{ get; set; }
 
         /// <summary>
         /// <p>已备份文件数量</p>
         /// </summary>
-        [JsonProperty("BackupFileCount")]
+        [Newtonsoft.Json.JsonProperty("BackupFileCount")]
         public long? BackupFileCount{ get; set; }
 
         /// <summary>
         /// <p>已备份大小(字节)</p>
         /// </summary>
-        [JsonProperty("BackupSize")]
+        [Newtonsoft.Json.JsonProperty("BackupSize")]
         public long? BackupSize{ get; set; }
 
         /// <summary>
         /// <p>已备份大小(格式化)</p>
         /// </summary>
-        [JsonProperty("BackupSizeFormatted")]
+        [Newtonsoft.Json.JsonProperty("BackupSizeFormatted")]
         public string BackupSizeFormatted{ get; set; }
 
         /// <summary>
         /// <p>备份进度(0-100)</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>是否为永久保留</p>
         /// </summary>
-        [JsonProperty("IsPermanent")]
+        [Newtonsoft.Json.JsonProperty("IsPermanent")]
         public bool? IsPermanent{ get; set; }
 
         /// <summary>
         /// <p>到期时间</p>
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
         /// <summary>
         /// <p>不存在的路径信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NonExistSourcePaths")]
+        [Newtonsoft.Json.JsonProperty("NonExistSourcePaths")]
         public string[] NonExistSourcePaths{ get; set; }
 
         /// <summary>
         /// <p>备份失败原因</p>
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
         /// <p>备份所属AppId</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>备份类型</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>cos备份场景使用，标识是否清单生成中</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsInventoryPending")]
+        [Newtonsoft.Json.JsonProperty("IsInventoryPending")]
         public bool? IsInventoryPending{ get; set; }
 
         /// <summary>
         /// <p>是否备份对象ACL（仅COS备份支持）</p><p>枚举值：</p><ul><li>true： 是</li><li>false： 否</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableObjectAcl")]
+        [Newtonsoft.Json.JsonProperty("EnableObjectAcl")]
         public bool? EnableObjectAcl{ get; set; }
 
         /// <summary>
         /// <p>是否备份对象标签（仅COS备份支持）</p><p>枚举值：</p><ul><li>true： 是</li><li>false： 否</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableObjectTags")]
+        [Newtonsoft.Json.JsonProperty("EnableObjectTags")]
         public bool? EnableObjectTags{ get; set; }
 
         /// <summary>
         /// <p>云上资源ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CloudResourceId")]
+        [Newtonsoft.Json.JsonProperty("CloudResourceId")]
         public string CloudResourceId{ get; set; }
 
         /// <summary>
         /// <p>产品存储类型。CFS 资源返回文件系统存储类型；非 CFS 资源无存储类型，返回资源类型标识。</p><p>枚举值：</p><ul><li>SD： 文件系统通用标准型存储</li><li>HP： 文件系统通用性能性存储</li><li>TB： 文件系统Turbo标准型存储</li><li>TP： 文件系统Turbo性能型存储</li><li>THP： 文件系统Turbo吞吐型存储</li><li>CVM_AGENT： CVM 资源（非 CFS 资源时返回）</li><li>COS_AGENT： COS 资源（非 CFS 资源时返回）</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
         /// <summary>
         /// <p>备份完成量</p><p>单位：MB</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupCompletedSize")]
+        [Newtonsoft.Json.JsonProperty("BackupCompletedSize")]
         public long? BackupCompletedSize{ get; set; }
 
         /// <summary>
         /// <p>备份完成量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupCompletedSizeFormatted")]
+        [Newtonsoft.Json.JsonProperty("BackupCompletedSizeFormatted")]
         public string BackupCompletedSizeFormatted{ get; set; }
 
 

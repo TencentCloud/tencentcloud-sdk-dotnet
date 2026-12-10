@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateChainBatchRequest : AbstractModel
+    public class CreateChainBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 溯源ID
         /// </summary>
-        [JsonProperty("ChainList")]
+        [Newtonsoft.Json.JsonProperty("ChainList")]
         public Chain[] ChainList{ get; set; }
 
 

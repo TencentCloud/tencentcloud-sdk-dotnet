@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndexInfo : AbstractModel
+    public class IndexInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>索引名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>索引类型</p><p>枚举值：</p><ul><li>primary_key： 主键</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>索引字段</p>
         /// </summary>
-        [JsonProperty("FieldNames")]
+        [Newtonsoft.Json.JsonProperty("FieldNames")]
         public string[] FieldNames{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TCBAccessInstance : AbstractModel
+    public class TCBAccessInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 统一域名状态
         /// </summary>
-        [JsonProperty("UnionStatus")]
+        [Newtonsoft.Json.JsonProperty("UnionStatus")]
         public long? UnionStatus{ get; set; }
 
         /// <summary>
         /// 是否被抢占, 被抢占表示域名被其他环境绑定了，需要解绑或者重新绑定。
         /// </summary>
-        [JsonProperty("IsPreempted")]
+        [Newtonsoft.Json.JsonProperty("IsPreempted")]
         public bool? IsPreempted{ get; set; }
 
         /// <summary>
         /// icp黑名单封禁状态，0-未封禁，1-封禁
         /// </summary>
-        [JsonProperty("ICPStatus")]
+        [Newtonsoft.Json.JsonProperty("ICPStatus")]
         public long? ICPStatus{ get; set; }
 
         /// <summary>
         /// 已绑定证书ID
         /// </summary>
-        [JsonProperty("OldCertificateId")]
+        [Newtonsoft.Json.JsonProperty("OldCertificateId")]
         public string OldCertificateId{ get; set; }
 
 

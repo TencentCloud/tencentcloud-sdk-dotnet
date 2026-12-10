@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProjectSwitcherStatusChangedEvent : AbstractModel
+    public class ProjectSwitcherStatusChangedEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导播台项目 Id。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>PvwStopped：导播台 PVW 停止；</li>
         /// <li>PgmStopped：导播台 PGM 停止，输出推流结束。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

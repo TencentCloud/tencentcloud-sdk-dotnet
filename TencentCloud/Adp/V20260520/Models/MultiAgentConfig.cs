@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiAgentConfig : AbstractModel
+    public class MultiAgentConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent协同配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentCollaboration")]
+        [Newtonsoft.Json.JsonProperty("AgentCollaboration")]
         public AgentCollaborationConfig AgentCollaboration{ get; set; }
 
 

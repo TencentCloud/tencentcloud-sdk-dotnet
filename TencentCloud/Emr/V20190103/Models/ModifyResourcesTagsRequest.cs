@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyResourcesTagsRequest : AbstractModel
+    public class ModifyResourcesTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签类型，取值Cluster或者Node
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public string ModifyType{ get; set; }
 
         /// <summary>
         /// 标签信息
         /// </summary>
-        [JsonProperty("ModifyResourceTagsInfoList")]
+        [Newtonsoft.Json.JsonProperty("ModifyResourceTagsInfoList")]
         public ModifyResourceTags[] ModifyResourceTagsInfoList{ get; set; }
 
 

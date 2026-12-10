@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDedicatedClusterInfoRequest : AbstractModel
+    public class ModifyDedicatedClusterInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本地专用集群ID
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
         /// <summary>
         /// 集群的新名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 集群的新可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 集群的新描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 集群所在站点
         /// </summary>
-        [JsonProperty("SiteId")]
+        [Newtonsoft.Json.JsonProperty("SiteId")]
         public string SiteId{ get; set; }
 
 

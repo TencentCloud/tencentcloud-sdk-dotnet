@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SortBy : AbstractModel
+    public class SortBy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 排序字段。
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>Asc: 升序；</li>
         /// <li>Desc: 降序。</li>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
 

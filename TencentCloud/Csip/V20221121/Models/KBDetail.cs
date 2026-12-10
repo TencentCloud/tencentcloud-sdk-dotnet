@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBDetail : AbstractModel
+    public class KBDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>KB 补丁内部 ID（kb_info.id）</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>KB 编号<br>参数格式：形如 KB5001234</p>
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// <p>KB 补丁名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>参考链接（微软官方文档地址）</p>
         /// </summary>
-        [JsonProperty("ReferUrl")]
+        [Newtonsoft.Json.JsonProperty("ReferUrl")]
         public string ReferUrl{ get; set; }
 
         /// <summary>
         /// <p>发布时间<br>参数格式：YYYY-MM-DD HH:mm:ss</p>
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// <p>安装该 KB 后是否需要重启<br>枚举值：<br>true：需要<br>false：不需要</p>
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public bool? NeedRestart{ get; set; }
 
         /// <summary>
         /// <p>关联漏洞列表</p>
         /// </summary>
-        [JsonProperty("RelateVulList")]
+        [Newtonsoft.Json.JsonProperty("RelateVulList")]
         public VulBriefInfo[] RelateVulList{ get; set; }
 
         /// <summary>
         /// <p>关联漏洞总数</p>
         /// </summary>
-        [JsonProperty("RelateVulCount")]
+        [Newtonsoft.Json.JsonProperty("RelateVulCount")]
         public long? RelateVulCount{ get; set; }
 
         /// <summary>
         /// <p>关联os版本</p>
         /// </summary>
-        [JsonProperty("RelateProduct")]
+        [Newtonsoft.Json.JsonProperty("RelateProduct")]
         public string RelateProduct{ get; set; }
 
 

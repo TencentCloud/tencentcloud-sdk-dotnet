@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteComputeRsp : AbstractModel
+    public class DeleteComputeRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否存在运行中的任务（强制删除场景下返回）
         /// </summary>
-        [JsonProperty("HasRunningTasks")]
+        [Newtonsoft.Json.JsonProperty("HasRunningTasks")]
         public bool? HasRunningTasks{ get; set; }
 
         /// <summary>
         /// 操作是否成功
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

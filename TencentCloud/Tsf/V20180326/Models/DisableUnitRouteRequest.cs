@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableUnitRouteRequest : AbstractModel
+    public class DisableUnitRouteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关实体ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

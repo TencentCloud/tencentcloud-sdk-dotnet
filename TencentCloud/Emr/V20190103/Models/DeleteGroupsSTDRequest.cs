@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGroupsSTDRequest : AbstractModel
+    public class DeleteGroupsSTDRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>用户组名称数组</p>
         /// </summary>
-        [JsonProperty("GroupNames")]
+        [Newtonsoft.Json.JsonProperty("GroupNames")]
         public string[] GroupNames{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCSRRequest : AbstractModel
+    public class DescribeCSRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CSR ID标识</p>
         /// </summary>
-        [JsonProperty("CSRId")]
+        [Newtonsoft.Json.JsonProperty("CSRId")]
         public long? CSRId{ get; set; }
 
 

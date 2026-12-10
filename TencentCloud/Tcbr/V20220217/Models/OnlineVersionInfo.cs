@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OnlineVersionInfo : AbstractModel
+    public class OnlineVersionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本名
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// 镜像url
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 流量
         /// </summary>
-        [JsonProperty("FlowRatio")]
+        [Newtonsoft.Json.JsonProperty("FlowRatio")]
         public string FlowRatio{ get; set; }
 
 

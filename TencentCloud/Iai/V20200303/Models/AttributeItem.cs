@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttributeItem : AbstractModel
+    public class AttributeItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 属性值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Type识别概率值。
         /// - 取值范围：[0,1]，代表判断正确的概率。
         /// </summary>
-        [JsonProperty("Probability")]
+        [Newtonsoft.Json.JsonProperty("Probability")]
         public float? Probability{ get; set; }
 
 

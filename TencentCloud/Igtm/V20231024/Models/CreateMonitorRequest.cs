@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMonitorRequest : AbstractModel
+    public class CreateMonitorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监控器名称
         /// </summary>
-        [JsonProperty("MonitorName")]
+        [Newtonsoft.Json.JsonProperty("MonitorName")]
         public string MonitorName{ get; set; }
 
         /// <summary>
         /// 探测协议，可选值 PING TCP HTTP HTTPS
         /// </summary>
-        [JsonProperty("CheckProtocol")]
+        [Newtonsoft.Json.JsonProperty("CheckProtocol")]
         public string CheckProtocol{ get; set; }
 
         /// <summary>
         /// 检查间隔（秒），可选值有15 60 120 300
         /// </summary>
-        [JsonProperty("CheckInterval")]
+        [Newtonsoft.Json.JsonProperty("CheckInterval")]
         public ulong? CheckInterval{ get; set; }
 
         /// <summary>
         /// 超时时间，单位秒，可选值为2 3 5 10
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// 重试次数，可选值为 0，1，2
         /// </summary>
-        [JsonProperty("FailTimes")]
+        [Newtonsoft.Json.JsonProperty("FailTimes")]
         public ulong? FailTimes{ get; set; }
 
         /// <summary>
         /// 失败比例，取值为 20 30 40 50 60 70 80 100，默认值50
         /// </summary>
-        [JsonProperty("FailRate")]
+        [Newtonsoft.Json.JsonProperty("FailRate")]
         public ulong? FailRate{ get; set; }
 
         /// <summary>
         /// 监控节点类型，可选值有AUTO INTERNAL OVERSEAS IPV6 ALL
         /// </summary>
-        [JsonProperty("DetectorStyle")]
+        [Newtonsoft.Json.JsonProperty("DetectorStyle")]
         public string DetectorStyle{ get; set; }
 
         /// <summary>
         /// 探测器组id列表以,分隔
         /// </summary>
-        [JsonProperty("DetectorGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DetectorGroupIds")]
         public ulong?[] DetectorGroupIds{ get; set; }
 
         /// <summary>
         /// PING 包数目，当CheckProtocol=ping时必填，可选值有20 50 100
         /// </summary>
-        [JsonProperty("PingNum")]
+        [Newtonsoft.Json.JsonProperty("PingNum")]
         public ulong? PingNum{ get; set; }
 
         /// <summary>
         /// 检查端口，可选值在1-65535之间
         /// </summary>
-        [JsonProperty("TcpPort")]
+        [Newtonsoft.Json.JsonProperty("TcpPort")]
         public ulong? TcpPort{ get; set; }
 
         /// <summary>
         /// Host 设置，默认为业务域名
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// URL 路径，默认为“/”
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 返回错误码阈值, 可选值为 400 和 500, 默认值500
         /// </summary>
-        [JsonProperty("ReturnCodeThreshold")]
+        [Newtonsoft.Json.JsonProperty("ReturnCodeThreshold")]
         public ulong? ReturnCodeThreshold{ get; set; }
 
         /// <summary>
         /// 跟随 3XX 重定向 ，不开启为 DISABLED， 开启为 ENABLED，默认不开启
         /// </summary>
-        [JsonProperty("EnableRedirect")]
+        [Newtonsoft.Json.JsonProperty("EnableRedirect")]
         public string EnableRedirect{ get; set; }
 
         /// <summary>
         /// 启用 SNI，不开启为 DISABLED， 开启为 ENABLED，默认不开启
         /// </summary>
-        [JsonProperty("EnableSni")]
+        [Newtonsoft.Json.JsonProperty("EnableSni")]
         public string EnableSni{ get; set; }
 
         /// <summary>
         /// 丢包率告警阈值，当CheckProtocol=ping时必填取值为10 30 50 80 90 100
         /// </summary>
-        [JsonProperty("PacketLossRate")]
+        [Newtonsoft.Json.JsonProperty("PacketLossRate")]
         public ulong? PacketLossRate{ get; set; }
 
         /// <summary>
         /// 持续周期数，可选值1-5
         /// </summary>
-        [JsonProperty("ContinuePeriod")]
+        [Newtonsoft.Json.JsonProperty("ContinuePeriod")]
         public ulong? ContinuePeriod{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoundPlayListItemInfo : AbstractModel
+    public class RoundPlayListItemInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体文件标识。
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Original：原始音视频。</li>
         /// Type 对应的格式必须为 HLS 格式。
         /// </summary>
-        [JsonProperty("AudioVideoType")]
+        [Newtonsoft.Json.JsonProperty("AudioVideoType")]
         public string AudioVideoType{ get; set; }
 
         /// <summary>
         /// 播放节目的 ID，由系统分配。
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// 指定播放的转码模板，当 AudioVideoType 为 Transcode 时必须指定。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
 

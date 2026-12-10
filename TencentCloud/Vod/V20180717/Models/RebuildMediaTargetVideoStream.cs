@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RebuildMediaTargetVideoStream : AbstractModel
+    public class RebuildMediaTargetVideoStream : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,20 +29,20 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>av1：AOMedia Video 1 编码。</li>
         /// 默认视频流的编码格式为 H.264 编码。
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// 视频流的码率，取值范围：0 和 [128, 35000]，单位：kbps。
         /// 当取值为 0，表示由云点播自动设置码率。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// 视频帧率，取值范围：[0, 100]，单位：Hz。 当取值为 0，表示帧率和原始视频保持一致。
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 
         /// 默认值：open。
         /// </summary>
-        [JsonProperty("ResolutionAdaptive")]
+        [Newtonsoft.Json.JsonProperty("ResolutionAdaptive")]
         public string ResolutionAdaptive{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 
         /// 默认值：0。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 
         /// 默认值：0。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
@@ -88,14 +86,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 
         /// 默认值：stretch 。
         /// </summary>
-        [JsonProperty("FillType")]
+        [Newtonsoft.Json.JsonProperty("FillType")]
         public string FillType{ get; set; }
 
         /// <summary>
         /// 关键帧 I 帧之间的间隔，取值范围：0 和 [1, 100000]，单位：帧数。
         /// 当填 0 或不填时，系统将自动设置 gop 长度。
         /// </summary>
-        [JsonProperty("Gop")]
+        [Newtonsoft.Json.JsonProperty("Gop")]
         public long? Gop{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudStorageAIServiceRequest : AbstractModel
+    public class ModifyCloudStorageAIServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品 ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
@@ -42,31 +40,31 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `Highlight`：视频浓缩
         /// - `SimpleHighlight`：TrueX SimpleHighlight
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 视频分析启用状态
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 视频分析识别区域
         /// </summary>
-        [JsonProperty("ROI")]
+        [Newtonsoft.Json.JsonProperty("ROI")]
         public string ROI{ get; set; }
 
         /// <summary>
         /// 视频分析配置参数
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// SimpleHighlight 算法配置参数
         /// </summary>
-        [JsonProperty("SHLConfig")]
+        [Newtonsoft.Json.JsonProperty("SHLConfig")]
         public DiarySHLConfig SHLConfig{ get; set; }
 
 

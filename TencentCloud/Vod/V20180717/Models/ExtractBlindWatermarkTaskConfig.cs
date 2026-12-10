@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractBlindWatermarkTaskConfig : AbstractModel
+    public class ExtractBlindWatermarkTaskConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当提取数字水印类型为blind-abseq时有效，用于指定输入视频的切片时长，单位：毫秒。
         /// 如果不填默认切片时长为5秒。
         /// </summary>
-        [JsonProperty("SegmentDuration")]
+        [Newtonsoft.Json.JsonProperty("SegmentDuration")]
         public long? SegmentDuration{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceOperation : AbstractModel
+    public class InstanceOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作名称，例如“create_instance"、“scaleout_instance”等
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 操作结果，“Success"表示成功，”Fail"表示失败
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 操作名称描述，例如“创建”，“修改集群名称”等
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 操作级别，例如“Critical", "Normal"等
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 操作级别描述，例如“高危”，“一般”等
         /// </summary>
-        [JsonProperty("LevelDesc")]
+        [Newtonsoft.Json.JsonProperty("LevelDesc")]
         public string LevelDesc{ get; set; }
 
         /// <summary>
         /// 操作开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 操作结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 操作结果描述，例如“成功”，“失败”
         /// </summary>
-        [JsonProperty("ResultDesc")]
+        [Newtonsoft.Json.JsonProperty("ResultDesc")]
         public string ResultDesc{ get; set; }
 
         /// <summary>
         /// 操作用户ID
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string OperateUin{ get; set; }
 
         /// <summary>
         /// 操作对应的jobid
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// 操作明细
         /// </summary>
-        [JsonProperty("OperationDetail")]
+        [Newtonsoft.Json.JsonProperty("OperationDetail")]
         public string OperationDetail{ get; set; }
 
         /// <summary>
         /// 计算组id
         /// </summary>
-        [JsonProperty("ComputerGroupId")]
+        [Newtonsoft.Json.JsonProperty("ComputerGroupId")]
         public string ComputerGroupId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KillSessionRequest : AbstractModel
+    public class KillSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 会话ID列表
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public long?[] SessionId{ get; set; }
 
         /// <summary>
         /// 分片ID，与ShardSerialId设置一个
         /// </summary>
-        [JsonProperty("ShardId")]
+        [Newtonsoft.Json.JsonProperty("ShardId")]
         public string ShardId{ get; set; }
 
         /// <summary>
         /// 分片序列ID，与ShardId设置一个
         /// </summary>
-        [JsonProperty("ShardSerialId")]
+        [Newtonsoft.Json.JsonProperty("ShardSerialId")]
         public string ShardSerialId{ get; set; }
 
         /// <summary>
         /// 节点ID，可指定主节点或者备节点进行kill。可选参数，不传默认为主节点。
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
 

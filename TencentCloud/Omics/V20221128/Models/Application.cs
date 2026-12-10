@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Application : AbstractModel
+    public class Application : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用ID</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>类型</p><p>枚举值：</p><ul><li>WDL： WDL</li><li>NEXTFLOW： NEXTFLOW</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>代码入口</p>
         /// </summary>
-        [JsonProperty("Entrypoint")]
+        [Newtonsoft.Json.JsonProperty("Entrypoint")]
         public string Entrypoint{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>创建人</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>创建人ID</p>
         /// </summary>
-        [JsonProperty("CreatorId")]
+        [Newtonsoft.Json.JsonProperty("CreatorId")]
         public string CreatorId{ get; set; }
 
         /// <summary>
         /// <p>版本数量</p>
         /// </summary>
-        [JsonProperty("VersionCount")]
+        [Newtonsoft.Json.JsonProperty("VersionCount")]
         public long? VersionCount{ get; set; }
 
         /// <summary>
         /// <p>版本列表</p>
         /// </summary>
-        [JsonProperty("Versions")]
+        [Newtonsoft.Json.JsonProperty("Versions")]
         public ApplicationVersion[] Versions{ get; set; }
 
         /// <summary>
         /// <p>GIT信息</p>
         /// </summary>
-        [JsonProperty("GitSource")]
+        [Newtonsoft.Json.JsonProperty("GitSource")]
         public GitInfo GitSource{ get; set; }
 
         /// <summary>
         /// <p>运行限制</p>
         /// </summary>
-        [JsonProperty("RunConstraints")]
+        [Newtonsoft.Json.JsonProperty("RunConstraints")]
         public RunConstraints RunConstraints{ get; set; }
 
         /// <summary>
         /// <p>应用COS文件信息</p>
         /// </summary>
-        [JsonProperty("CosSource")]
+        [Newtonsoft.Json.JsonProperty("CosSource")]
         public CosFileInfo CosSource{ get; set; }
 
         /// <summary>
         /// <p>排序顺序</p>
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public long? SortOrder{ get; set; }
 
 

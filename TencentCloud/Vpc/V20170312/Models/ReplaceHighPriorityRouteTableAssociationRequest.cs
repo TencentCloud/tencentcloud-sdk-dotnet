@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplaceHighPriorityRouteTableAssociationRequest : AbstractModel
+    public class ReplaceHighPriorityRouteTableAssociationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高优路由表唯一 ID。
         /// </summary>
-        [JsonProperty("HighPriorityRouteTableId")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityRouteTableId")]
         public string HighPriorityRouteTableId{ get; set; }
 
         /// <summary>
         /// 子网唯一 ID。对于存在子网唯一ID的场景，该参数为必选。对于不存在子网ID的特殊场景，SubnetId和CidrBlock参数至少提供一个，二选一。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
 

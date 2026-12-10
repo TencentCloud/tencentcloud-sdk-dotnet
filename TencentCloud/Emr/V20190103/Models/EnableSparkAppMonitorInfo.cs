@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableSparkAppMonitorInfo : AbstractModel
+    public class EnableSparkAppMonitorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrometheusInstanceId")]
+        [Newtonsoft.Json.JsonProperty("PrometheusInstanceId")]
         public string PrometheusInstanceId{ get; set; }
 
         /// <summary>
         /// <p>grafana实例id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GrafanaInstanceId")]
+        [Newtonsoft.Json.JsonProperty("GrafanaInstanceId")]
         public string GrafanaInstanceId{ get; set; }
 
         /// <summary>
         /// <p>开启关闭状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableMonitor")]
+        [Newtonsoft.Json.JsonProperty("EnableMonitor")]
         public bool? EnableMonitor{ get; set; }
 
         /// <summary>
         /// <p>grafana访问地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GrafanaURL")]
+        [Newtonsoft.Json.JsonProperty("GrafanaURL")]
         public string GrafanaURL{ get; set; }
 
 

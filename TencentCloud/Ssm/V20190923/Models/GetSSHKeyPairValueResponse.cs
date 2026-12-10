@@ -17,55 +17,51 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetSSHKeyPairValueResponse : AbstractModel
+    public class GetSSHKeyPairValueResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// SSH密钥对ID。
+        /// <p>SSH密钥对ID。</p>
         /// </summary>
-        [JsonProperty("SSHKeyID")]
+        [Newtonsoft.Json.JsonProperty("SSHKeyID")]
         public string SSHKeyID{ get; set; }
 
         /// <summary>
-        /// 公钥明文，使用base64编码。
+        /// <p>公钥明文，使用base64编码。</p>
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
-        /// 私钥明文，使用base64编码
+        /// <p>私钥明文，使用base64编码</p>
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
-        /// 此密钥对所属的项目ID。
+        /// <p>此密钥对所属的项目ID。</p>
         /// </summary>
-        [JsonProperty("ProjectID")]
+        [Newtonsoft.Json.JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
-        /// SSH密钥对的描述信息。
-        /// 用户可以在CVM侧控制台对密钥对的描述信息进行修改。
+        /// <p>SSH密钥对的描述信息。<br>用户可以在CVM侧控制台对密钥对的描述信息进行修改。</p>
         /// </summary>
-        [JsonProperty("SSHKeyDescription")]
+        [Newtonsoft.Json.JsonProperty("SSHKeyDescription")]
         public string SSHKeyDescription{ get; set; }
 
         /// <summary>
-        /// SSH密钥对的名称。
-        /// 用户可以在CVM侧控制台对密钥对的名称进行修改。
+        /// <p>SSH密钥对的名称。<br>用户可以在CVM侧控制台对密钥对的名称进行修改。</p>
         /// </summary>
-        [JsonProperty("SSHKeyName")]
+        [Newtonsoft.Json.JsonProperty("SSHKeyName")]
         public string SSHKeyName{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

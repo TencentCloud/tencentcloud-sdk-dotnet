@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewImageAuthorizeStateRequest : AbstractModel
+    public class RenewImageAuthorizeStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否全部未授权镜像
         /// </summary>
-        [JsonProperty("AllImages")]
+        [Newtonsoft.Json.JsonProperty("AllImages")]
         public bool? AllImages{ get; set; }
 
         /// <summary>
         /// 镜像ids
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
         /// <summary>
         /// 是否授权后自动扫描
         /// </summary>
-        [JsonProperty("NeedScan")]
+        [Newtonsoft.Json.JsonProperty("NeedScan")]
         public bool? NeedScan{ get; set; }
 
         /// <summary>
         /// 扫描类型
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string[] ScanType{ get; set; }
 
 

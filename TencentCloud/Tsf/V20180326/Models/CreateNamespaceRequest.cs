@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNamespaceRequest : AbstractModel
+    public class CreateNamespaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// 集群ID，按照【集群ID】进行过滤，可通过调用[DescribeClusters](https://cloud.tencent.com/document/product/649/85857)查询已创建的集群列表或登录控制台进行查看；也可以调用[CreateCluster](https://cloud.tencent.com/document/product/649/36049)创建新的集群。仅在集群下无部署组、命名空间、云主机时可以删除。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 命名空间描述
         /// </summary>
-        [JsonProperty("NamespaceDesc")]
+        [Newtonsoft.Json.JsonProperty("NamespaceDesc")]
         public string NamespaceDesc{ get; set; }
 
         /// <summary>
         /// 命名空间资源类型；DEF：表示默认资源类型；GW：表示网关资源类型
         /// </summary>
-        [JsonProperty("NamespaceResourceType")]
+        [Newtonsoft.Json.JsonProperty("NamespaceResourceType")]
         public string NamespaceResourceType{ get; set; }
 
         /// <summary>
         /// 命名空间类型；DEF 表示默认普通命名空间；GLOBAL 表示全局命名空间
         /// </summary>
-        [JsonProperty("NamespaceType")]
+        [Newtonsoft.Json.JsonProperty("NamespaceType")]
         public string NamespaceType{ get; set; }
 
         /// <summary>
         /// 命名空间ID，按照【命名空间ID】进行过滤，可通过调用[DescribeNamespaces](https://cloud.tencent.com/document/product/649/36096)查询已创建的命名空间列表或登录控制台进行查看；也可以调用[CreateNamespace](https://cloud.tencent.com/document/product/649/36098)创建新命名空间。
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 是否开启高可用，1 表示开启，0 表示不开启
         /// </summary>
-        [JsonProperty("IsHaEnable")]
+        [Newtonsoft.Json.JsonProperty("IsHaEnable")]
         public string IsHaEnable{ get; set; }
 
         /// <summary>
         /// 需要绑定的数据集ID，可通过调用[DescribePrograms](https://cloud.tencent.com/document/api/649/73477)查询已创建的数据集列表或登录控制台进行查看；也可以调用[CreateProgram](https://cloud.tencent.com/document/api/649/108544)创建新的数据集。
         /// </summary>
-        [JsonProperty("ProgramId")]
+        [Newtonsoft.Json.JsonProperty("ProgramId")]
         public string ProgramId{ get; set; }
 
         /// <summary>
         /// 需要绑定的数据集ID列表，可通过调用[DescribePrograms](https://cloud.tencent.com/document/api/649/73477)查询已创建的数据集列表或登录控制台进行查看；也可以调用[CreateProgram](https://cloud.tencent.com/document/api/649/108544)创建新的数据集。
         /// </summary>
-        [JsonProperty("ProgramIdList")]
+        [Newtonsoft.Json.JsonProperty("ProgramIdList")]
         public string[] ProgramIdList{ get; set; }
 
         /// <summary>
         /// 是否创建k8s命名空间标识
         /// </summary>
-        [JsonProperty("CreateK8sNamespaceFlag")]
+        [Newtonsoft.Json.JsonProperty("CreateK8sNamespaceFlag")]
         public bool? CreateK8sNamespaceFlag{ get; set; }
 
 

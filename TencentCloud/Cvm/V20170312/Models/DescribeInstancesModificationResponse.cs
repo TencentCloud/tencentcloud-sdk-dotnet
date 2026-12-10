@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancesModificationResponse : AbstractModel
+    public class DescribeInstancesModificationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例调整的机型配置的数量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 实例支持调整的机型配置列表。
         /// </summary>
-        [JsonProperty("InstanceTypeConfigStatusSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeConfigStatusSet")]
         public InstanceTypeConfigStatus[] InstanceTypeConfigStatusSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

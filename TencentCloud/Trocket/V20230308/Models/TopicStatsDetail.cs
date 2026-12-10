@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicStatsDetail : AbstractModel
+    public class TopicStatsDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Broker节点名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BrokerName")]
+        [Newtonsoft.Json.JsonProperty("BrokerName")]
         public string BrokerName{ get; set; }
 
         /// <summary>
         /// <p>队列编号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueueId")]
+        [Newtonsoft.Json.JsonProperty("QueueId")]
         public long? QueueId{ get; set; }
 
         /// <summary>
         /// <p>生产消息位点</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BrokerOffset")]
+        [Newtonsoft.Json.JsonProperty("BrokerOffset")]
         public long? BrokerOffset{ get; set; }
 
         /// <summary>
         /// <p>最新消费位点</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CommitOffset")]
+        [Newtonsoft.Json.JsonProperty("CommitOffset")]
         public long? CommitOffset{ get; set; }
 
         /// <summary>
         /// <p>堆积总数</p><p>单位：条</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MessageCount")]
+        [Newtonsoft.Json.JsonProperty("MessageCount")]
         public long? MessageCount{ get; set; }
 
         /// <summary>
         /// <p>最后消费时间</p><p>单位：毫秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastUpdateTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTimestamp")]
         public long? LastUpdateTimestamp{ get; set; }
 
 

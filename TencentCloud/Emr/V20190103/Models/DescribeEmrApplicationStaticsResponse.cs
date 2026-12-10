@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEmrApplicationStaticsResponse : AbstractModel
+    public class DescribeEmrApplicationStaticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作业统计信息
         /// </summary>
-        [JsonProperty("Statics")]
+        [Newtonsoft.Json.JsonProperty("Statics")]
         public ApplicationStatics[] Statics{ get; set; }
 
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 可选择的队列名
         /// </summary>
-        [JsonProperty("Queues")]
+        [Newtonsoft.Json.JsonProperty("Queues")]
         public string[] Queues{ get; set; }
 
         /// <summary>
         /// 可选择的用户名
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public string[] Users{ get; set; }
 
         /// <summary>
         /// 可选择的作业类型
         /// </summary>
-        [JsonProperty("ApplicationTypes")]
+        [Newtonsoft.Json.JsonProperty("ApplicationTypes")]
         public string[] ApplicationTypes{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

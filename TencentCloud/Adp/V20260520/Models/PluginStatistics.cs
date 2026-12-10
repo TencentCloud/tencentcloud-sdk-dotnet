@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginStatistics : AbstractModel
+    public class PluginStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 插件调用量
         /// </summary>
-        [JsonProperty("CallCount")]
+        [Newtonsoft.Json.JsonProperty("CallCount")]
         public ulong? CallCount{ get; set; }
 
         /// <summary>
         /// 工具数量
         /// </summary>
-        [JsonProperty("ToolCount")]
+        [Newtonsoft.Json.JsonProperty("ToolCount")]
         public long? ToolCount{ get; set; }
 
 

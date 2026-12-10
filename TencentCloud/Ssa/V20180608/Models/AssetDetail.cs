@@ -17,356 +17,354 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetDetail : AbstractModel
+    public class AssetDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产类型
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 区域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 所属网络
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 主机类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 主机状态
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// 主机IP-公网
         /// </summary>
-        [JsonProperty("PublicIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddresses")]
         public string[] PublicIpAddresses{ get; set; }
 
         /// <summary>
         /// 引擎版本
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
         /// 标识
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag[] Tag{ get; set; }
 
         /// <summary>
         /// 内网IP地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 负载均衡示例的vip列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancerVips")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerVips")]
         public string[] LoadBalancerVips{ get; set; }
 
         /// <summary>
         /// 账号ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public long? Uin{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreationDate")]
+        [Newtonsoft.Json.JsonProperty("CreationDate")]
         public string CreationDate{ get; set; }
 
         /// <summary>
         /// 访问域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 资产唯一id
         /// </summary>
-        [JsonProperty("AssetUniqid")]
+        [Newtonsoft.Json.JsonProperty("AssetUniqid")]
         public string AssetUniqid{ get; set; }
 
         /// <summary>
         /// 关联实例
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 配置硬盘类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 配置硬盘大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 云硬盘/证书状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetStatus")]
+        [Newtonsoft.Json.JsonProperty("AssetStatus")]
         public string AssetStatus{ get; set; }
 
         /// <summary>
         /// 证书类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public string CertType{ get; set; }
 
         /// <summary>
         /// 所属项目
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CertEndTime")]
+        [Newtonsoft.Json.JsonProperty("CertEndTime")]
         public string CertEndTime{ get; set; }
 
         /// <summary>
         /// nosql引擎/版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public long? ProductType{ get; set; }
 
         /// <summary>
         /// 主机IP-内网
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
         /// <summary>
         /// 证书有效期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValidityPeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidityPeriod")]
         public string ValidityPeriod{ get; set; }
 
         /// <summary>
         /// 分组名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 端口服务数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string[] Port{ get; set; }
 
         /// <summary>
         /// 配置风险数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskConfig")]
+        [Newtonsoft.Json.JsonProperty("RiskConfig")]
         public string[] RiskConfig{ get; set; }
 
         /// <summary>
         /// 相关待处理事件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Event")]
+        [Newtonsoft.Json.JsonProperty("Event")]
         public string Event{ get; set; }
 
         /// <summary>
         /// 相关待处理漏洞
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Vul")]
+        [Newtonsoft.Json.JsonProperty("Vul")]
         public string Vul{ get; set; }
 
         /// <summary>
         /// 资产发现时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SsaAssetDiscoverTime")]
+        [Newtonsoft.Json.JsonProperty("SsaAssetDiscoverTime")]
         public string SsaAssetDiscoverTime{ get; set; }
 
         /// <summary>
         /// 所属子网
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetSubnetId")]
+        [Newtonsoft.Json.JsonProperty("AssetSubnetId")]
         public string AssetSubnetId{ get; set; }
 
         /// <summary>
         /// 子网名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetSubnetName")]
+        [Newtonsoft.Json.JsonProperty("AssetSubnetName")]
         public string AssetSubnetName{ get; set; }
 
         /// <summary>
         /// vpc名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetVpcName")]
+        [Newtonsoft.Json.JsonProperty("AssetVpcName")]
         public string AssetVpcName{ get; set; }
 
         /// <summary>
         /// 集群类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public long? ClusterType{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NameSpace")]
+        [Newtonsoft.Json.JsonProperty("NameSpace")]
         public string NameSpace{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetCreateTime")]
+        [Newtonsoft.Json.JsonProperty("AssetCreateTime")]
         public string AssetCreateTime{ get; set; }
 
         /// <summary>
         /// 负载均衡网络类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
         /// <summary>
         /// ipv6信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetIpv6")]
+        [Newtonsoft.Json.JsonProperty("AssetIpv6")]
         public string[] AssetIpv6{ get; set; }
 
         /// <summary>
         /// ssh风险
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SSHRisk")]
+        [Newtonsoft.Json.JsonProperty("SSHRisk")]
         public string SSHRisk{ get; set; }
 
         /// <summary>
         /// rdp风险
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RDPRisk")]
+        [Newtonsoft.Json.JsonProperty("RDPRisk")]
         public string RDPRisk{ get; set; }
 
         /// <summary>
         /// 安全事件风险
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventRisk")]
+        [Newtonsoft.Json.JsonProperty("EventRisk")]
         public string EventRisk{ get; set; }
 
         /// <summary>
         /// 漏洞数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetVulNum")]
+        [Newtonsoft.Json.JsonProperty("AssetVulNum")]
         public long? AssetVulNum{ get; set; }
 
         /// <summary>
         /// 资产事件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetEventNum")]
+        [Newtonsoft.Json.JsonProperty("AssetEventNum")]
         public long? AssetEventNum{ get; set; }
 
         /// <summary>
         /// cspm风险
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetCspmRiskNum")]
+        [Newtonsoft.Json.JsonProperty("AssetCspmRiskNum")]
         public long? AssetCspmRiskNum{ get; set; }
 
         /// <summary>
         /// 资产删除时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SsaAssetDeleteTime")]
+        [Newtonsoft.Json.JsonProperty("SsaAssetDeleteTime")]
         public string SsaAssetDeleteTime{ get; set; }
 
         /// <summary>
         /// 费用类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 地域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetRegionName")]
+        [Newtonsoft.Json.JsonProperty("AssetRegionName")]
         public string AssetRegionName{ get; set; }
 
         /// <summary>
         /// vpc信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetVpcid")]
+        [Newtonsoft.Json.JsonProperty("AssetVpcid")]
         public string AssetVpcid{ get; set; }
 
 

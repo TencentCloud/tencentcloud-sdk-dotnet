@@ -17,29 +17,27 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScalingPoliciesResponse : AbstractModel
+    public class DescribeScalingPoliciesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 弹性伸缩告警触发策略详细信息列表。
         /// </summary>
-        [JsonProperty("ScalingPolicySet")]
+        [Newtonsoft.Json.JsonProperty("ScalingPolicySet")]
         public ScalingPolicy[] ScalingPolicySet{ get; set; }
 
         /// <summary>
         /// 符合条件的通知数量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAggrSoftDeviceListData : AbstractModel
+    public class DescribeAggrSoftDeviceListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页公共对象
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public Paging Page{ get; set; }
 
         /// <summary>
         /// 总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AggrSoftDeviceList")]
+        [Newtonsoft.Json.JsonProperty("AggrSoftDeviceList")]
         public AggrSoftDeviceRow[] AggrSoftDeviceList{ get; set; }
 
 

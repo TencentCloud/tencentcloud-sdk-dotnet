@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAsrHotwordsResponse : AbstractModel
+    public class DescribeAsrHotwordsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要查询的热词库 id
         /// </summary>
-        [JsonProperty("HotwordsId")]
+        [Newtonsoft.Json.JsonProperty("HotwordsId")]
         public string HotwordsId{ get; set; }
 
         /// <summary>
         /// 当前热词库 id 状态，为 0 表示查询的时刻，没有模板绑定这个热词库，可以删除
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 热词库的名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 文件热词库为 1，返回创建是上传的文件内容
         /// 
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 热词文件上传时的文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 查询返回的热词库列表
         /// </summary>
-        [JsonProperty("HotWords")]
+        [Newtonsoft.Json.JsonProperty("HotWords")]
         public AsrHotwordsSetItem[] HotWords{ get; set; }
 
         /// <summary>
@@ -67,43 +65,43 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 如果 Type 为 0，是热词库字符串
         /// 如果 Type 是 1，是热词库文本文件的文件内容 base64 编码
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 当前热词库包含的词语数量
         /// </summary>
-        [JsonProperty("WordCount")]
+        [Newtonsoft.Json.JsonProperty("WordCount")]
         public ulong? WordCount{ get; set; }
 
         /// <summary>
         /// 分页偏移量，默认值：0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回记录条数，默认值：10，最大值：100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 热词库创建时间 ISOUTC 格式 "2006-01-02T15:04:05Z"
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 热词库修改时间 ISOUTC 格式 "2006-01-02T15:04:05Z"
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

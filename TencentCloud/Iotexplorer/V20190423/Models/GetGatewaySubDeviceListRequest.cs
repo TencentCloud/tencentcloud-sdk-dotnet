@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetGatewaySubDeviceListRequest : AbstractModel
+    public class GetGatewaySubDeviceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关产品ID
         /// </summary>
-        [JsonProperty("GatewayProductId")]
+        [Newtonsoft.Json.JsonProperty("GatewayProductId")]
         public string GatewayProductId{ get; set; }
 
         /// <summary>
         /// 网关设备名称
         /// </summary>
-        [JsonProperty("GatewayDeviceName")]
+        [Newtonsoft.Json.JsonProperty("GatewayDeviceName")]
         public string GatewayDeviceName{ get; set; }
 
         /// <summary>
         /// 分页偏移
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页的大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

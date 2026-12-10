@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DuplicateImagePersonalRequest : AbstractModel
+    public class DuplicateImagePersonalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源镜像名称，不包含domain。例如： tencentyun/foo:v1
         /// </summary>
-        [JsonProperty("SrcImage")]
+        [Newtonsoft.Json.JsonProperty("SrcImage")]
         public string SrcImage{ get; set; }
 
         /// <summary>
         /// 目的镜像名称，不包含domain。例如： tencentyun/foo:latest
         /// </summary>
-        [JsonProperty("DestImage")]
+        [Newtonsoft.Json.JsonProperty("DestImage")]
         public string DestImage{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityPoliciesRequest : AbstractModel
+    public class DescribeSecurityPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// **说明：** 每个过滤条件最多支持 10 个取值。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// **默认值：** 20。
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public long? MaxResults{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - 如果上一次查询返回了 NextToken，表示还有更多数据，请将该值传入此参数以获取下一页。
         /// - 若上一次查询未返回 NextToken 或返回为空，表示已是最后一页。
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// 安全策略 ID 列表，ID 格式为 tls- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("SecurityPolicyIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyIds")]
         public string[] SecurityPolicyIds{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricDataPointMap : AbstractModel
+    public class MetricDataPointMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总调用次数监控数据点集合
         /// </summary>
-        [JsonProperty("SumReqAmount")]
+        [Newtonsoft.Json.JsonProperty("SumReqAmount")]
         public MetricDataPoint[] SumReqAmount{ get; set; }
 
         /// <summary>
         /// 平均错误率监控数据点集合
         /// </summary>
-        [JsonProperty("AvgFailureRate")]
+        [Newtonsoft.Json.JsonProperty("AvgFailureRate")]
         public MetricDataPoint[] AvgFailureRate{ get; set; }
 
         /// <summary>
         /// 平均响应时间监控数据点集合
         /// </summary>
-        [JsonProperty("AvgTimeCost")]
+        [Newtonsoft.Json.JsonProperty("AvgTimeCost")]
         public MetricDataPoint[] AvgTimeCost{ get; set; }
 
 

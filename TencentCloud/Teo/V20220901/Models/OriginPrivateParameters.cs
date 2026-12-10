@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginPrivateParameters : AbstractModel
+    public class OriginPrivateParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 鉴权参数 Access Key ID。
         /// </summary>
-        [JsonProperty("AccessKeyId")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyId")]
         public string AccessKeyId{ get; set; }
 
         /// <summary>
         /// 鉴权参数 Secret Access Key。
         /// </summary>
-        [JsonProperty("SecretAccessKey")]
+        [Newtonsoft.Json.JsonProperty("SecretAccessKey")]
         public string SecretAccessKey{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>v2：v2版本；</li>
         /// <li>v4：v4版本。</li>
         /// </summary>
-        [JsonProperty("SignatureVersion")]
+        [Newtonsoft.Json.JsonProperty("SignatureVersion")]
         public string SignatureVersion{ get; set; }
 
         /// <summary>
         /// 存储桶地域。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

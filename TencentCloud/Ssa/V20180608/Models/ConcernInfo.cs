@@ -17,256 +17,254 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConcernInfo : AbstractModel
+    public class ConcernInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关注点类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConcernType")]
+        [Newtonsoft.Json.JsonProperty("ConcernType")]
         public long? ConcernType{ get; set; }
 
         /// <summary>
         /// 实体类型 1: 非云上IP，2: 云上IP，3: 域名，4: IP，5: 文件，6: 进程
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EntityType")]
+        [Newtonsoft.Json.JsonProperty("EntityType")]
         public long? EntityType{ get; set; }
 
         /// <summary>
         /// 关注点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Concern")]
+        [Newtonsoft.Json.JsonProperty("Concern")]
         public string Concern{ get; set; }
 
         /// <summary>
         /// 最近数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatisticsCount")]
+        [Newtonsoft.Json.JsonProperty("StatisticsCount")]
         public long? StatisticsCount{ get; set; }
 
         /// <summary>
         /// IP国家
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpCountry")]
+        [Newtonsoft.Json.JsonProperty("IpCountry")]
         public string IpCountry{ get; set; }
 
         /// <summary>
         /// IP省份
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpProvince")]
+        [Newtonsoft.Json.JsonProperty("IpProvince")]
         public string IpProvince{ get; set; }
 
         /// <summary>
         /// 结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 置信度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// 服务商
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpIsp")]
+        [Newtonsoft.Json.JsonProperty("IpIsp")]
         public string IpIsp{ get; set; }
 
         /// <summary>
         /// 是否基础设施
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpInfrastructure")]
+        [Newtonsoft.Json.JsonProperty("IpInfrastructure")]
         public string IpInfrastructure{ get; set; }
 
         /// <summary>
         /// 威胁类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThreatType")]
+        [Newtonsoft.Json.JsonProperty("ThreatType")]
         public string[] ThreatType{ get; set; }
 
         /// <summary>
         /// 威胁团伙
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Groups")]
+        [Newtonsoft.Json.JsonProperty("Groups")]
         public string[] Groups{ get; set; }
 
         /// <summary>
         /// 状态威胁情报接口
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 恶意标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// 资产类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VictimAssetType")]
+        [Newtonsoft.Json.JsonProperty("VictimAssetType")]
         public string VictimAssetType{ get; set; }
 
         /// <summary>
         /// 资产名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VictimAssetName")]
+        [Newtonsoft.Json.JsonProperty("VictimAssetName")]
         public string VictimAssetName{ get; set; }
 
         /// <summary>
         /// 注册者
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DomainRegistrant")]
+        [Newtonsoft.Json.JsonProperty("DomainRegistrant")]
         public string DomainRegistrant{ get; set; }
 
         /// <summary>
         /// 注册机构
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DomainRegisteredInstitution")]
+        [Newtonsoft.Json.JsonProperty("DomainRegisteredInstitution")]
         public string DomainRegisteredInstitution{ get; set; }
 
         /// <summary>
         /// 注册时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DomainRegistrationTime")]
+        [Newtonsoft.Json.JsonProperty("DomainRegistrationTime")]
         public string DomainRegistrationTime{ get; set; }
 
         /// <summary>
         /// 文件名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// MD5
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// 病毒名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string VirusName{ get; set; }
 
         /// <summary>
         /// 文件路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// 文件大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public string FileSize{ get; set; }
 
         /// <summary>
         /// 进程名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcName")]
+        [Newtonsoft.Json.JsonProperty("ProcName")]
         public string ProcName{ get; set; }
 
         /// <summary>
         /// 进程ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public string Pid{ get; set; }
 
         /// <summary>
         /// 进程路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcPath")]
+        [Newtonsoft.Json.JsonProperty("ProcPath")]
         public string ProcPath{ get; set; }
 
         /// <summary>
         /// 用户名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcUser")]
+        [Newtonsoft.Json.JsonProperty("ProcUser")]
         public string ProcUser{ get; set; }
 
         /// <summary>
         /// 已防御
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefendedCount")]
+        [Newtonsoft.Json.JsonProperty("DefendedCount")]
         public ulong? DefendedCount{ get; set; }
 
         /// <summary>
         /// 仅检测
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DetectedCount")]
+        [Newtonsoft.Json.JsonProperty("DetectedCount")]
         public ulong? DetectedCount{ get; set; }
 
         /// <summary>
         /// 可疑关注点字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SearchData")]
+        [Newtonsoft.Json.JsonProperty("SearchData")]
         public string SearchData{ get; set; }
 
         /// <summary>
         /// 可疑关注点字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpCountryIso")]
+        [Newtonsoft.Json.JsonProperty("IpCountryIso")]
         public string IpCountryIso{ get; set; }
 
         /// <summary>
         /// 可疑关注点字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpProvinceIso")]
+        [Newtonsoft.Json.JsonProperty("IpProvinceIso")]
         public string IpProvinceIso{ get; set; }
 
         /// <summary>
         /// 可疑关注点字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpCity")]
+        [Newtonsoft.Json.JsonProperty("IpCity")]
         public string IpCity{ get; set; }
 
         /// <summary>
         /// 可疑关注点字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventSubType")]
+        [Newtonsoft.Json.JsonProperty("EventSubType")]
         public string EventSubType{ get; set; }
 
 

@@ -17,56 +17,54 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIntegrationDepartmentRequest : AbstractModel
+    public class CreateIntegrationDepartmentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息。
         /// 注: `在调用此接口时，请确保指定的员工已获得组织架构管理权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 部门名称，最大长度为50个字符。
         /// </summary>
-        [JsonProperty("DeptName")]
+        [Newtonsoft.Json.JsonProperty("DeptName")]
         public string DeptName{ get; set; }
 
         /// <summary>
         /// 代理企业和员工的信息。 在集团企业代理子企业操作的场景中，需设置此参数。在此情境下，ProxyOrganizationId（子企业的组织ID）为必填项。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 电子签父部门ID。
         /// 注：`如果同时指定了ParentDeptId与ParentDeptOpenId参数，系统将优先使用ParentDeptId。当二者都未指定时，创建的新部门将自动填充至根节点部门下。`
         /// </summary>
-        [JsonProperty("ParentDeptId")]
+        [Newtonsoft.Json.JsonProperty("ParentDeptId")]
         public string ParentDeptId{ get; set; }
 
         /// <summary>
         /// 第三方平台中父部门ID。
         /// 注：`如果同时指定了ParentDeptId与ParentDeptOpenId参数，系统将优先使用ParentDeptId。当二者都未指定时，创建的新部门将自动填充至根节点部门下。`
         /// </summary>
-        [JsonProperty("ParentDeptOpenId")]
+        [Newtonsoft.Json.JsonProperty("ParentDeptOpenId")]
         public string ParentDeptOpenId{ get; set; }
 
         /// <summary>
         /// 客户系统部门ID，最大长度为64个字符。
         /// </summary>
-        [JsonProperty("DeptOpenId")]
+        [Newtonsoft.Json.JsonProperty("DeptOpenId")]
         public string DeptOpenId{ get; set; }
 
         /// <summary>
         /// 排序号，支持设置的数值范围为1~30000。同一父部门下，排序号越大，部门顺序越靠前。
         /// </summary>
-        [JsonProperty("OrderNo")]
+        [Newtonsoft.Json.JsonProperty("OrderNo")]
         public ulong? OrderNo{ get; set; }
 
 

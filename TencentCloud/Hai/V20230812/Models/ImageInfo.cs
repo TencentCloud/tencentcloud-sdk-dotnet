@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageInfo : AbstractModel
+    public class ImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>tcr仓库地址</p>
         /// </summary>
-        [JsonProperty("ImageRegistryUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryUrl")]
         public string ImageRegistryUrl{ get; set; }
 
         /// <summary>
         /// <p>仓库用户名</p>
         /// </summary>
-        [JsonProperty("ImageRegistryUsername")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryUsername")]
         public string ImageRegistryUsername{ get; set; }
 
         /// <summary>
         /// <p>仓库密码</p>
         /// </summary>
-        [JsonProperty("ImageRegistryPassword")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryPassword")]
         public string ImageRegistryPassword{ get; set; }
 
 

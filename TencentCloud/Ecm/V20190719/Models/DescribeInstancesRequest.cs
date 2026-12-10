@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancesRequest : AbstractModel
+    public class DescribeInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -46,19 +44,19 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 若不传Filters参数则表示查询所有相关的实例信息。
         /// 单次请求的Filter.Values的上限为5。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20(如果查询结果数目大于等于20)，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -67,13 +65,13 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 注意：目前仅支持按创建时间排序，后续可能会有扩展。
         /// 如果不传，默认按实例创建时间排序
         /// </summary>
-        [JsonProperty("OrderByField")]
+        [Newtonsoft.Json.JsonProperty("OrderByField")]
         public string OrderByField{ get; set; }
 
         /// <summary>
         /// 指定排序是降序还是升序。0表示降序； 1表示升序。如果不传默认为降序
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public long? OrderDirection{ get; set; }
 
 

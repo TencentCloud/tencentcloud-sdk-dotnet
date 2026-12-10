@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LimitRule : AbstractModel
+    public class LimitRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 精确限流阈值
         /// </summary>
-        [JsonProperty("AccurateQpsThresholds")]
+        [Newtonsoft.Json.JsonProperty("AccurateQpsThresholds")]
         public AccurateQpsThreshold[] AccurateQpsThresholds{ get; set; }
 
         /// <summary>
         /// 请求匹配条件
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public RuleFilter[] Filters{ get; set; }
 
         /// <summary>
         /// 参数限流依据组合
         /// </summary>
-        [JsonProperty("LimitBy")]
+        [Newtonsoft.Json.JsonProperty("LimitBy")]
         public KeyValue[] LimitBy{ get; set; }
 
         /// <summary>
         /// 限流阈值
         /// </summary>
-        [JsonProperty("QpsThresholds")]
+        [Newtonsoft.Json.JsonProperty("QpsThresholds")]
         public QpsThreshold[] QpsThresholds{ get; set; }
 
         /// <summary>
         /// 是否启用该条参数限流规则。不传或 true 表示启用；false 表示禁用，配置保留但不对流量生效。与 LimitDetail.Enabled（整个限流插件开关）相互独立。
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

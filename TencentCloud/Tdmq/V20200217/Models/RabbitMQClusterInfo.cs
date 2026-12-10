@@ -17,216 +17,214 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQClusterInfo : AbstractModel
+    public class RabbitMQClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群 ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>地域信息</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>创建时间，毫秒为单位。unix 时间戳</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>集群说明信息</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>VPC及网络信息</p>
         /// </summary>
-        [JsonProperty("Vpcs")]
+        [Newtonsoft.Json.JsonProperty("Vpcs")]
         public VpcEndpointInfo[] Vpcs{ get; set; }
 
         /// <summary>
         /// <p>可用区信息</p>
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public long?[] ZoneIds{ get; set; }
 
         /// <summary>
         /// <p>虚拟主机数量</p>
         /// </summary>
-        [JsonProperty("VirtualHostNumber")]
+        [Newtonsoft.Json.JsonProperty("VirtualHostNumber")]
         public long? VirtualHostNumber{ get; set; }
 
         /// <summary>
         /// <p>队列数量</p>
         /// </summary>
-        [JsonProperty("QueueNumber")]
+        [Newtonsoft.Json.JsonProperty("QueueNumber")]
         public long? QueueNumber{ get; set; }
 
         /// <summary>
         /// <p>每秒生产消息数 单位：条/秒</p>
         /// </summary>
-        [JsonProperty("MessagePublishRate")]
+        [Newtonsoft.Json.JsonProperty("MessagePublishRate")]
         public float? MessagePublishRate{ get; set; }
 
         /// <summary>
         /// <p>堆积消息数 单位：条</p>
         /// </summary>
-        [JsonProperty("MessageStackNumber")]
+        [Newtonsoft.Json.JsonProperty("MessageStackNumber")]
         public long? MessageStackNumber{ get; set; }
 
         /// <summary>
         /// <p>实例到期时间，按量付费的资源该值为 0，毫秒为单位。unix 时间戳</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>Channel数量</p>
         /// </summary>
-        [JsonProperty("ChannelNumber")]
+        [Newtonsoft.Json.JsonProperty("ChannelNumber")]
         public long? ChannelNumber{ get; set; }
 
         /// <summary>
         /// <p>Connection数量</p>
         /// </summary>
-        [JsonProperty("ConnectionNumber")]
+        [Newtonsoft.Json.JsonProperty("ConnectionNumber")]
         public long? ConnectionNumber{ get; set; }
 
         /// <summary>
         /// <p>Consumer数量</p>
         /// </summary>
-        [JsonProperty("ConsumerNumber")]
+        [Newtonsoft.Json.JsonProperty("ConsumerNumber")]
         public long? ConsumerNumber{ get; set; }
 
         /// <summary>
         /// <p>Exchang数量</p>
         /// </summary>
-        [JsonProperty("ExchangeNumber")]
+        [Newtonsoft.Json.JsonProperty("ExchangeNumber")]
         public long? ExchangeNumber{ get; set; }
 
         /// <summary>
         /// <p>集群异常信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExceptionInformation")]
+        [Newtonsoft.Json.JsonProperty("ExceptionInformation")]
         public string ExceptionInformation{ get; set; }
 
         /// <summary>
         /// <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public long? ClusterStatus{ get; set; }
 
         /// <summary>
         /// <p>自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>是否开启镜像队列策略。1表示开启，0表示没开启。</p>
         /// </summary>
-        [JsonProperty("MirrorQueuePolicyFlag")]
+        [Newtonsoft.Json.JsonProperty("MirrorQueuePolicyFlag")]
         public long? MirrorQueuePolicyFlag{ get; set; }
 
         /// <summary>
         /// <p>每秒消费消息数 单位：条/秒</p>
         /// </summary>
-        [JsonProperty("MessageConsumeRate")]
+        [Newtonsoft.Json.JsonProperty("MessageConsumeRate")]
         public float? MessageConsumeRate{ get; set; }
 
         /// <summary>
         /// <p>集群版本信息</p>
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// <p>计费模式，0-后付费，1-预付费</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// <p>实例类型，0 专享版、1 Serverless 版</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
         /// <p>开始隔离时间。unix 时间戳</p>
         /// </summary>
-        [JsonProperty("IsolatedTime")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTime")]
         public long? IsolatedTime{ get; set; }
 
         /// <summary>
         /// <p>是否为容器实例，默认 true</p>
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public bool? Container{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>是否已开启删除保护</p>
         /// </summary>
-        [JsonProperty("EnableDeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("EnableDeletionProtection")]
         public bool? EnableDeletionProtection{ get; set; }
 
         /// <summary>
         /// <p>是否有vhost未开启镜像队列风险</p>
         /// </summary>
-        [JsonProperty("MirroredQueueRisk")]
+        [Newtonsoft.Json.JsonProperty("MirroredQueueRisk")]
         public bool? MirroredQueueRisk{ get; set; }
 
         /// <summary>
         /// <p>是否提示风险</p>
         /// </summary>
-        [JsonProperty("EnableRiskWarning")]
+        [Newtonsoft.Json.JsonProperty("EnableRiskWarning")]
         public bool? EnableRiskWarning{ get; set; }
 
         /// <summary>
         /// <p>消费超时时间</p>
         /// </summary>
-        [JsonProperty("ConsumeTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConsumeTimeout")]
         public ulong? ConsumeTimeout{ get; set; }
 
         /// <summary>
         /// <p>最大Channel数</p>
         /// </summary>
-        [JsonProperty("ChannelMax")]
+        [Newtonsoft.Json.JsonProperty("ChannelMax")]
         public ulong? ChannelMax{ get; set; }
 
         /// <summary>
         /// <p>集群类型</p><p>枚举值：</p><ul><li>NORMAL： 公有云</li><li>CDC： 本地专用集群</li></ul>
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// <p>CDC集群ID</p>
         /// </summary>
-        [JsonProperty("CdcClusterId")]
+        [Newtonsoft.Json.JsonProperty("CdcClusterId")]
         public string CdcClusterId{ get; set; }
 
 

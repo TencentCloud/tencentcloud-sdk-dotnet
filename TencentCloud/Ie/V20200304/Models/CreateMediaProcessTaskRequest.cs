@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMediaProcessTaskRequest : AbstractModel
+    public class CreateMediaProcessTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 编辑处理任务参数。
         /// </summary>
-        [JsonProperty("MediaProcessInfo")]
+        [Newtonsoft.Json.JsonProperty("MediaProcessInfo")]
         public MediaProcessInfo MediaProcessInfo{ get; set; }
 
         /// <summary>
         /// 编辑处理任务输入源列表。
         /// </summary>
-        [JsonProperty("SourceInfoSet")]
+        [Newtonsoft.Json.JsonProperty("SourceInfoSet")]
         public MediaSourceInfo[] SourceInfoSet{ get; set; }
 
         /// <summary>
         /// 结果存储信息，对于涉及存储的请求必选。部子任务支持数组备份写，具体以对应任务文档为准。
         /// </summary>
-        [JsonProperty("SaveInfoSet")]
+        [Newtonsoft.Json.JsonProperty("SaveInfoSet")]
         public SaveInfo[] SaveInfoSet{ get; set; }
 
         /// <summary>
         /// 任务结果回调地址信息。部子任务支持数组备份回调，具体以对应任务文档为准。
         /// </summary>
-        [JsonProperty("CallbackInfoSet")]
+        [Newtonsoft.Json.JsonProperty("CallbackInfoSet")]
         public CallbackInfo[] CallbackInfoSet{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AirflowGitSource : AbstractModel
+    public class AirflowGitSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>git仓库URL</p>
         /// </summary>
-        [JsonProperty("RepositoryUrl")]
+        [Newtonsoft.Json.JsonProperty("RepositoryUrl")]
         public string RepositoryUrl{ get; set; }
 
         /// <summary>
         /// <p>DAG跟踪分支/TAG</p>
         /// </summary>
-        [JsonProperty("Ref")]
+        [Newtonsoft.Json.JsonProperty("Ref")]
         public string Ref{ get; set; }
 
         /// <summary>
         /// <p>DAG挂载目录</p>
         /// </summary>
-        [JsonProperty("Directory")]
+        [Newtonsoft.Json.JsonProperty("Directory")]
         public string Directory{ get; set; }
 
 

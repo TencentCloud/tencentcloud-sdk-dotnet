@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePurchaseStateInfoResponse : AbstractModel
+    public class DescribePurchaseStateInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>0：可申请试用可购买；1：只可购买(含试用审核不通过和试用过期)；2：试用生效中；3：专业版生效中；4：专业版过期</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// <p>总资源核数 = 总防护核数 + 未防护核数</p>
         /// </summary>
-        [JsonProperty("AllCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("AllCoresCnt")]
         public ulong? AllCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>总防护核数 =已购核数+ 试用赠送核数 +弹性计费核数</p>
         /// </summary>
-        [JsonProperty("CoresCnt")]
+        [Newtonsoft.Json.JsonProperty("CoresCnt")]
         public ulong? CoresCnt{ get; set; }
 
         /// <summary>
         /// <p>未防护核数(未开启防护资源核数)</p>
         /// </summary>
-        [JsonProperty("UndefendCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("UndefendCoresCnt")]
         public ulong? UndefendCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>已购买核数</p>
         /// </summary>
-        [JsonProperty("AuthorizedCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedCoresCnt")]
         public ulong? AuthorizedCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>试用赠送专业版核心数</p>
         /// </summary>
-        [JsonProperty("GivenAuthorizedCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("GivenAuthorizedCoresCnt")]
         public long? GivenAuthorizedCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>当前弹性计费核数数量</p>
         /// </summary>
-        [JsonProperty("CurrentFlexibleCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("CurrentFlexibleCoresCnt")]
         public ulong? CurrentFlexibleCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>镜像数</p>
         /// </summary>
-        [JsonProperty("ImageCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageCnt")]
         public ulong? ImageCnt{ get; set; }
 
         /// <summary>
         /// <p>已授权镜像数</p>
         /// </summary>
-        [JsonProperty("AuthorizedImageCnt")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedImageCnt")]
         public ulong? AuthorizedImageCnt{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p>
         /// </summary>
-        [JsonProperty("ExpirationTime")]
+        [Newtonsoft.Json.JsonProperty("ExpirationTime")]
         public string ExpirationTime{ get; set; }
 
         /// <summary>
         /// <p>已购买镜像授权数</p>
         /// </summary>
-        [JsonProperty("PurchasedAuthorizedCnt")]
+        [Newtonsoft.Json.JsonProperty("PurchasedAuthorizedCnt")]
         public ulong? PurchasedAuthorizedCnt{ get; set; }
 
         /// <summary>
         /// <p>0表示默认状态(用户未设置，即初始状态)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
         /// </summary>
-        [JsonProperty("AutomaticRenewal")]
+        [Newtonsoft.Json.JsonProperty("AutomaticRenewal")]
         public long? AutomaticRenewal{ get; set; }
 
         /// <summary>
         /// <p>试用期间赠送镜像授权数，可能会过期</p>
         /// </summary>
-        [JsonProperty("GivenAuthorizedCnt")]
+        [Newtonsoft.Json.JsonProperty("GivenAuthorizedCnt")]
         public ulong? GivenAuthorizedCnt{ get; set; }
 
         /// <summary>
         /// <p>起始时间</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// <p>子状态(具体意义依据State字段而定)<br>State为4时，有效值为: ISOLATE(隔离) DESTROED(已销毁)</p>
         /// </summary>
-        [JsonProperty("SubState")]
+        [Newtonsoft.Json.JsonProperty("SubState")]
         public string SubState{ get; set; }
 
         /// <summary>
         /// <p>计费key</p>
         /// </summary>
-        [JsonProperty("InquireKey")]
+        [Newtonsoft.Json.JsonProperty("InquireKey")]
         public string InquireKey{ get; set; }
 
         /// <summary>
         /// <p>防护策略</p>
         /// </summary>
-        [JsonProperty("DefendPolicy")]
+        [Newtonsoft.Json.JsonProperty("DefendPolicy")]
         public string DefendPolicy{ get; set; }
 
         /// <summary>
         /// <p>弹性计费核数上限</p>
         /// </summary>
-        [JsonProperty("FlexibleCoresLimit")]
+        [Newtonsoft.Json.JsonProperty("FlexibleCoresLimit")]
         public ulong? FlexibleCoresLimit{ get; set; }
 
         /// <summary>
         /// <p>已防护集群核数</p>
         /// </summary>
-        [JsonProperty("DefendClusterCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("DefendClusterCoresCnt")]
         public ulong? DefendClusterCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>已防护主机核数</p>
         /// </summary>
-        [JsonProperty("DefendHostCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("DefendHostCoresCnt")]
         public ulong? DefendHostCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>试用的专业版核数</p>
         /// </summary>
-        [JsonProperty("TrialCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("TrialCoresCnt")]
         public ulong? TrialCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>无容器核数</p>
         /// </summary>
-        [JsonProperty("NoContainerCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("NoContainerCoresCnt")]
         public ulong? NoContainerCoresCnt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

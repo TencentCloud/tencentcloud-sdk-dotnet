@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndicatorItem : AbstractModel
+    public class IndicatorItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>英文缩写</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// <p>标准缩写</p>
         /// </summary>
-        [JsonProperty("Scode")]
+        [Newtonsoft.Json.JsonProperty("Scode")]
         public string Scode{ get; set; }
 
         /// <summary>
         /// <p>项目名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>标准名</p>
         /// </summary>
-        [JsonProperty("Sname")]
+        [Newtonsoft.Json.JsonProperty("Sname")]
         public string Sname{ get; set; }
 
         /// <summary>
         /// <p>结果</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// <p>单位</p>
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// <p>参考范围</p>
         /// </summary>
-        [JsonProperty("Range")]
+        [Newtonsoft.Json.JsonProperty("Range")]
         public string Range{ get; set; }
 
         /// <summary>
         /// <p>上下箭头</p>
         /// </summary>
-        [JsonProperty("Arrow")]
+        [Newtonsoft.Json.JsonProperty("Arrow")]
         public string Arrow{ get; set; }
 
         /// <summary>
         /// <p>是否正常</p>
         /// </summary>
-        [JsonProperty("Normal")]
+        [Newtonsoft.Json.JsonProperty("Normal")]
         public bool? Normal{ get; set; }
 
         /// <summary>
         /// <p>项目原文</p>
         /// </summary>
-        [JsonProperty("ItemString")]
+        [Newtonsoft.Json.JsonProperty("ItemString")]
         public string ItemString{ get; set; }
 
         /// <summary>
         /// <p>指标项ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>指标项坐标位置</p>
         /// </summary>
-        [JsonProperty("Coords")]
+        [Newtonsoft.Json.JsonProperty("Coords")]
         [System.Obsolete]
         public Coordinate Coords{ get; set; }
 
         /// <summary>
         /// <p>推测结果是否异常</p>
         /// </summary>
-        [JsonProperty("InferNormal")]
+        [Newtonsoft.Json.JsonProperty("InferNormal")]
         public string InferNormal{ get; set; }
 
         /// <summary>
         /// <p>标本</p>
         /// </summary>
-        [JsonProperty("Sample")]
+        [Newtonsoft.Json.JsonProperty("Sample")]
         public string Sample{ get; set; }
 
         /// <summary>
         /// <p>检测方法</p>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// <p>检验指标项坐标信息</p>
         /// </summary>
-        [JsonProperty("ItemCoords")]
+        [Newtonsoft.Json.JsonProperty("ItemCoords")]
         public ItemCoordinate ItemCoords{ get; set; }
 
 

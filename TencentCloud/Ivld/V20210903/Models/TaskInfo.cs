@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInfo : AbstractModel
+    public class TaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>描述任务名称，指定后可根据名称筛选</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>媒资文件ID</p>
         /// </summary>
-        [JsonProperty("MediaId")]
+        [Newtonsoft.Json.JsonProperty("MediaId")]
         public string MediaId{ get; set; }
 
         /// <summary>
         /// <p>任务执行状态</p>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>任务进度，范围为[0，100]</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskProgress")]
+        [Newtonsoft.Json.JsonProperty("TaskProgress")]
         public float? TaskProgress{ get; set; }
 
         /// <summary>
         /// <p>任务执行时间</p><p>单位：秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskTimeCost")]
+        [Newtonsoft.Json.JsonProperty("TaskTimeCost")]
         public long? TaskTimeCost{ get; set; }
 
         /// <summary>
         /// <p>任务创建时间</p>
         /// </summary>
-        [JsonProperty("TaskCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskCreateTime")]
         public string TaskCreateTime{ get; set; }
 
         /// <summary>
         /// <p>任务开始执行时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskStartTime")]
+        [Newtonsoft.Json.JsonProperty("TaskStartTime")]
         public string TaskStartTime{ get; set; }
 
         /// <summary>
         /// <p>任务失败原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailedReason")]
+        [Newtonsoft.Json.JsonProperty("FailedReason")]
         public string FailedReason{ get; set; }
 
         /// <summary>
         /// <p>任务执行时指定的先验知识</p>
         /// </summary>
-        [JsonProperty("MediaPreknownInfo")]
+        [Newtonsoft.Json.JsonProperty("MediaPreknownInfo")]
         public MediaPreknownInfo MediaPreknownInfo{ get; set; }
 
         /// <summary>
         /// <p>媒资文件名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MediaName")]
+        [Newtonsoft.Json.JsonProperty("MediaName")]
         public string MediaName{ get; set; }
 
         /// <summary>
         /// <p>媒资自定义标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// <p>任务分析完成后的后调地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CallbackURL")]
+        [Newtonsoft.Json.JsonProperty("CallbackURL")]
         public string CallbackURL{ get; set; }
 
         /// <summary>
         /// <p>任务对应的媒资文件元信息，仅在MediaType为Audio时有效</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioMetadata")]
+        [Newtonsoft.Json.JsonProperty("AudioMetadata")]
         public AudioMetadata AudioMetadata{ get; set; }
 
         /// <summary>
         /// <p>任务对应的媒资文件元信息，仅在MediaType为Audio时有效</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageMetadata")]
+        [Newtonsoft.Json.JsonProperty("ImageMetadata")]
         public ImageMetadata ImageMetadata{ get; set; }
 
         /// <summary>
         /// <p>任务对应的媒资文件元信息，仅在MediaType为Text时有效</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextMetadata")]
+        [Newtonsoft.Json.JsonProperty("TextMetadata")]
         public TextMetadata TextMetadata{ get; set; }
 
         /// <summary>
         /// <p>任务对应的媒资文件元信息，仅在MediaType为Video时有效</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public MediaMetadata Metadata{ get; set; }
 
 

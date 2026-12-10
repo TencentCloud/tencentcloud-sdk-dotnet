@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEdrExcludeNetworkSegmentsRequest : AbstractModel
+    public class ModifyEdrExcludeNetworkSegmentsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>例外网段列表，支持IP/IP段/CIDR格式，最多可添加100条</p>
         /// </summary>
-        [JsonProperty("NetworkSegments")]
+        [Newtonsoft.Json.JsonProperty("NetworkSegments")]
         public string[] NetworkSegments{ get; set; }
 
 

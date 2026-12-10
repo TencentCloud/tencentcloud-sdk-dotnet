@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndoscopyOrgan : AbstractModel
+    public class EndoscopyOrgan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部位
         /// </summary>
-        [JsonProperty("Part")]
+        [Newtonsoft.Json.JsonProperty("Part")]
         public Part Part{ get; set; }
 
         /// <summary>
         /// 原文位置
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long?[] Index{ get; set; }
 
         /// <summary>
         /// 原文
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public string Src{ get; set; }
 
         /// <summary>
         /// 部位别名
         /// </summary>
-        [JsonProperty("PartAlias")]
+        [Newtonsoft.Json.JsonProperty("PartAlias")]
         public string PartAlias{ get; set; }
 
         /// <summary>
         /// 症状描述
         /// </summary>
-        [JsonProperty("SymDescList")]
+        [Newtonsoft.Json.JsonProperty("SymDescList")]
         public BlockInfo[] SymDescList{ get; set; }
 
         /// <summary>
         /// 坐标
         /// </summary>
-        [JsonProperty("Coords")]
+        [Newtonsoft.Json.JsonProperty("Coords")]
         public Coord[] Coords{ get; set; }
 
 

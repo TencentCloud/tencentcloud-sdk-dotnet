@@ -17,150 +17,148 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongUpstreamInfo : AbstractModel
+    public class KongUpstreamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP或域名
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 服务来源ID
         /// </summary>
-        [JsonProperty("SourceID")]
+        [Newtonsoft.Json.JsonProperty("SourceID")]
         public string SourceID{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 服务（注册中心或Kubernetes中的服务）名字
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 服务后端类型是IPList时提供
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public KongTarget[] Targets{ get; set; }
 
         /// <summary>
         /// 服务来源类型
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// SCF函数类型
         /// </summary>
-        [JsonProperty("ScfType")]
+        [Newtonsoft.Json.JsonProperty("ScfType")]
         public string ScfType{ get; set; }
 
         /// <summary>
         /// SCF函数命名空间
         /// </summary>
-        [JsonProperty("ScfNamespace")]
+        [Newtonsoft.Json.JsonProperty("ScfNamespace")]
         public string ScfNamespace{ get; set; }
 
         /// <summary>
         /// SCF函数名
         /// </summary>
-        [JsonProperty("ScfLambdaName")]
+        [Newtonsoft.Json.JsonProperty("ScfLambdaName")]
         public string ScfLambdaName{ get; set; }
 
         /// <summary>
         /// SCF函数版本
         /// </summary>
-        [JsonProperty("ScfLambdaQualifier")]
+        [Newtonsoft.Json.JsonProperty("ScfLambdaQualifier")]
         public string ScfLambdaQualifier{ get; set; }
 
         /// <summary>
         /// 冷启动时间，单位秒
         /// </summary>
-        [JsonProperty("SlowStart")]
+        [Newtonsoft.Json.JsonProperty("SlowStart")]
         public long? SlowStart{ get; set; }
 
         /// <summary>
         /// 负载均衡算法，默认为 round-robin，还支持 least-connections，consisten_hashing
         /// </summary>
-        [JsonProperty("Algorithm")]
+        [Newtonsoft.Json.JsonProperty("Algorithm")]
         public string Algorithm{ get; set; }
 
         /// <summary>
         /// CVM弹性伸缩组ID
         /// </summary>
-        [JsonProperty("AutoScalingGroupID")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupID")]
         public string AutoScalingGroupID{ get; set; }
 
         /// <summary>
         /// CVM弹性伸缩组端口
         /// </summary>
-        [JsonProperty("AutoScalingCvmPort")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingCvmPort")]
         public ulong? AutoScalingCvmPort{ get; set; }
 
         /// <summary>
         /// CVM弹性伸缩组使用的CVM TAT命令状态
         /// </summary>
-        [JsonProperty("AutoScalingTatCmdStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingTatCmdStatus")]
         public string AutoScalingTatCmdStatus{ get; set; }
 
         /// <summary>
         /// CVM弹性伸缩组生命周期挂钩状态
         /// </summary>
-        [JsonProperty("AutoScalingHookStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingHookStatus")]
         public string AutoScalingHookStatus{ get; set; }
 
         /// <summary>
         /// 服务来源的名字
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// 精确的服务来源类型，新建服务来源时候传入的类型
         /// </summary>
-        [JsonProperty("RealSourceType")]
+        [Newtonsoft.Json.JsonProperty("RealSourceType")]
         public string RealSourceType{ get; set; }
 
         /// <summary>
         /// upstream健康状态HEALTHY（健康）, UNHEALTHY（异常）, HEALTHCHECKS_OFF（未开启）和NONE（不支持健康检查）
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public string HealthStatus{ get; set; }
 
         /// <summary>
         /// 云函数是否开启CAM鉴权，不填时默认为开启(true)
         /// </summary>
-        [JsonProperty("ScfCamAuthEnable")]
+        [Newtonsoft.Json.JsonProperty("ScfCamAuthEnable")]
         public bool? ScfCamAuthEnable{ get; set; }
 
         /// <summary>
         /// 云函数是否开启Base64编码，默认为false
         /// </summary>
-        [JsonProperty("ScfIsBase64Encoded")]
+        [Newtonsoft.Json.JsonProperty("ScfIsBase64Encoded")]
         public bool? ScfIsBase64Encoded{ get; set; }
 
         /// <summary>
         /// 云函数是否开启响应集成，默认为false
         /// </summary>
-        [JsonProperty("ScfIsIntegratedResponse")]
+        [Newtonsoft.Json.JsonProperty("ScfIsIntegratedResponse")]
         public bool? ScfIsIntegratedResponse{ get; set; }
 
 

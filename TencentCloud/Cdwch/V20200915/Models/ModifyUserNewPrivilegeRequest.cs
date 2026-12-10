@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserNewPrivilegeRequest : AbstractModel
+    public class ModifyUserNewPrivilegeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>clickhouse逻辑集群名称，可通过连接集群执行 <code>SHOW CLUSTERS</code> 查询获得</p>
         /// </summary>
-        [JsonProperty("Cluster")]
+        [Newtonsoft.Json.JsonProperty("Cluster")]
         public string Cluster{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>是否所有数据库表</p>
         /// </summary>
-        [JsonProperty("AllDatabase")]
+        [Newtonsoft.Json.JsonProperty("AllDatabase")]
         public bool? AllDatabase{ get; set; }
 
         /// <summary>
         /// <p>全局权限</p>
         /// </summary>
-        [JsonProperty("GlobalPrivileges")]
+        [Newtonsoft.Json.JsonProperty("GlobalPrivileges")]
         public string[] GlobalPrivileges{ get; set; }
 
         /// <summary>
         /// <p>数据库表权限</p>
         /// </summary>
-        [JsonProperty("DatabasePrivilegeList")]
+        [Newtonsoft.Json.JsonProperty("DatabasePrivilegeList")]
         public DatabasePrivilegeInfo[] DatabasePrivilegeList{ get; set; }
 
         /// <summary>
         /// <p>实例类型</p><p>枚举值：</p><ul><li>SSC： 弹性版实例</li><li>Standard： 标准版实例</li></ul>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
 

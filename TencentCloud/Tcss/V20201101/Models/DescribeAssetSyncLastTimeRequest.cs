@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetSyncLastTimeRequest : AbstractModel
+    public class DescribeAssetSyncLastTimeRequest : TencentCloud.Common.AbstractModel
     {
         
 

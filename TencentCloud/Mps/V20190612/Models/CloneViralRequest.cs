@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneViralRequest : AbstractModel
+    public class CloneViralRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>爆款视频Url</p>
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
         /// <p>处理类型</p><p>枚举值：</p><ul><li>script ： 脚本级爆款复刻</li><li>motion： 动作级爆款复刻</li><li>depth： 深度估计</li></ul>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>产品信息。除深度提取外，其他模式必填</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public CloneViralProduct Product{ get; set; }
 
         /// <summary>
         /// <p>AIGC生视频相关参数</p>
         /// </summary>
-        [JsonProperty("AIGCParam")]
+        [Newtonsoft.Json.JsonProperty("AIGCParam")]
         public CloneViralAIGC AIGCParam{ get; set; }
 
         /// <summary>
         /// <p>内容/风格相关参数</p>
         /// </summary>
-        [JsonProperty("ContentParam")]
+        [Newtonsoft.Json.JsonProperty("ContentParam")]
         public CloneViralContent ContentParam{ get; set; }
 
         /// <summary>
         /// <p>模特形象</p>
         /// </summary>
-        [JsonProperty("Persona")]
+        [Newtonsoft.Json.JsonProperty("Persona")]
         public CloneViralPersona Persona{ get; set; }
 
         /// <summary>
         /// <p>输出相关参数</p>
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public CloneViralOutputOption Output{ get; set; }
 
         /// <summary>
         /// <p>其他参考素材（如背景、服装）</p>
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public CloneViralReference Reference{ get; set; }
 
 

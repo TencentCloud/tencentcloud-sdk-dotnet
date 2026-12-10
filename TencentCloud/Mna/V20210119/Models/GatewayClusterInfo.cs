@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GatewayClusterInfo : AbstractModel
+    public class GatewayClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群 ID。</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群名称。</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>公网访问 IP。</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>集群下网关实例数量。</p>
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
         /// <p>网关列表。</p>
         /// </summary>
-        [JsonProperty("GatewayList")]
+        [Newtonsoft.Json.JsonProperty("GatewayList")]
         public GatewayInfo[] GatewayList{ get; set; }
 
         /// <summary>
         /// <p>集群是否被禁用0：正常，1:禁用</p>
         /// </summary>
-        [JsonProperty("ManualIsolated")]
+        [Newtonsoft.Json.JsonProperty("ManualIsolated")]
         public ulong? ManualIsolated{ get; set; }
 
         /// <summary>
         /// <p>集群是否可用</p><p>枚举值：</p><ul><li>0： 可用</li><li>1： 不可用</li></ul>
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public ulong? Available{ get; set; }
 
 

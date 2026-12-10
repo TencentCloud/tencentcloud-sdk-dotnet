@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicRule : AbstractModel
+    public class TopicRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// topic名。单topic时，所有的TopicName必须相同
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// topic分区策略，自定义topic时支持：Random（随机投递），集中投递到单Topic时支持：AllInPartitionZero（全部投递至partition0）、PartitionByTable(按表名分区)、PartitionByTableAndKey(按表名加主键分区)、PartitionByCols(按列分区)
         /// </summary>
-        [JsonProperty("PartitionType")]
+        [Newtonsoft.Json.JsonProperty("PartitionType")]
         public string PartitionType{ get; set; }
 
         /// <summary>
         /// 库名匹配规则，如Regular（正则匹配）, Default(不符合匹配规则的剩余库)，数组中最后一项必须为‘Default’
         /// </summary>
-        [JsonProperty("DbMatchMode")]
+        [Newtonsoft.Json.JsonProperty("DbMatchMode")]
         public string DbMatchMode{ get; set; }
 
         /// <summary>
         /// 库名，DbMatchMode=Regular时生效
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 表名匹配规则，如Regular（正则匹配）, Default(不符合匹配规则的剩余表)，数组中最后一项必须为‘Default’
         /// </summary>
-        [JsonProperty("TableMatchMode")]
+        [Newtonsoft.Json.JsonProperty("TableMatchMode")]
         public string TableMatchMode{ get; set; }
 
         /// <summary>
         /// 表名，仅TableMatchMode=Regular时生效
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 按列分区时需要选择配置列名，可以选择多列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public string[] Columns{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TurnPushInfo : AbstractModel
+    public class TurnPushInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频帧率，单位fps。
         /// </summary>
-        [JsonProperty("VideoFps")]
+        [Newtonsoft.Json.JsonProperty("VideoFps")]
         public long? VideoFps{ get; set; }
 
         /// <summary>
         /// 音频帧率，单位fps。
         /// </summary>
-        [JsonProperty("AudioFps")]
+        [Newtonsoft.Json.JsonProperty("AudioFps")]
         public long? AudioFps{ get; set; }
 
         /// <summary>
         /// 视频码率，单位bps。
         /// </summary>
-        [JsonProperty("VideoRate")]
+        [Newtonsoft.Json.JsonProperty("VideoRate")]
         public long? VideoRate{ get; set; }
 
         /// <summary>
         /// 音频码率，单位bps。
         /// </summary>
-        [JsonProperty("AudioRate")]
+        [Newtonsoft.Json.JsonProperty("AudioRate")]
         public long? AudioRate{ get; set; }
 
         /// <summary>
         /// 流标识。
         /// </summary>
-        [JsonProperty("StreamFlag")]
+        [Newtonsoft.Json.JsonProperty("StreamFlag")]
         public string StreamFlag{ get; set; }
 
         /// <summary>
         /// 时间，utc格式：yyyy-mm-ddTHH:MM:SSZ，参考https://cloud.tencent.com/document/product/266/11732#I。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
 

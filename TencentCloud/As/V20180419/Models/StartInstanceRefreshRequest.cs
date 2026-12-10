@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartInstanceRefreshRequest : AbstractModel
+    public class StartInstanceRefreshRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 伸缩组ID。可通过登录 [控制台](https://console.cloud.tencent.com/autoscaling/group) 或调用接口 [DescribeAutoScalingGroups](https://cloud.tencent.com/document/api/377/20438) ，取返回信息中的 AutoScalingGroupId 获取伸缩组ID。
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// 刷新设置。
         /// </summary>
-        [JsonProperty("RefreshSettings")]
+        [Newtonsoft.Json.JsonProperty("RefreshSettings")]
         public RefreshSettings RefreshSettings{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>ROLLING_UPDATE_RESET：重装系统进行滚动更新</li>
         /// <li>ROLLING_UPDATE_REPLACE：新建实例替换进行滚动更新，该模式暂不支持回滚接口</li>
         /// </summary>
-        [JsonProperty("RefreshMode")]
+        [Newtonsoft.Json.JsonProperty("RefreshMode")]
         public string RefreshMode{ get; set; }
 
 

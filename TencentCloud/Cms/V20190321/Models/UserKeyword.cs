@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserKeyword : AbstractModel
+    public class UserKeyword : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关键词内容：最多40个字符，并且符合词类型的规则
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 关键词类型，取值范围为："Normal","Polity","Porn","Ad","Illegal","Abuse","Terror","Spam"
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 关键词备注：最多100个字符。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 词类型：Default,Pinyin,English,CompoundWord,ExclusionWord,AffixWord
         /// </summary>
-        [JsonProperty("WordType")]
+        [Newtonsoft.Json.JsonProperty("WordType")]
         public string WordType{ get; set; }
 
 

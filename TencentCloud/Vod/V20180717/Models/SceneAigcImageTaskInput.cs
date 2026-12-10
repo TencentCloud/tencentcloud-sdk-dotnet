@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SceneAigcImageTaskInput : AbstractModel
+    public class SceneAigcImageTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景化生图参数配置。
         /// </summary>
-        [JsonProperty("SceneInfo")]
+        [Newtonsoft.Json.JsonProperty("SceneInfo")]
         public AigcImageSceneInfo SceneInfo{ get; set; }
 
         /// <summary>
         /// 输入图片列表。
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public SceneAigcImageTaskInputFileInfo[] FileInfos{ get; set; }
 
         /// <summary>
         /// 场景化生图任务的输出媒体文件配置。
         /// </summary>
-        [JsonProperty("OutputConfig")]
+        [Newtonsoft.Json.JsonProperty("OutputConfig")]
         public SceneAigcImageOutputConfig OutputConfig{ get; set; }
 
 

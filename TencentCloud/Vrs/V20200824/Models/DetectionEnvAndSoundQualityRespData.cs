@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Vrs.V20200824.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectionEnvAndSoundQualityRespData : AbstractModel
+    public class DetectionEnvAndSoundQualityRespData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频ID （用于创建任务接口AudioIds）,环境检测该值为空，仅在音质检测情况下返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioId")]
+        [Newtonsoft.Json.JsonProperty("AudioId")]
         public string AudioId{ get; set; }
 
         /// <summary>
@@ -40,21 +38,21 @@ namespace TencentCloud.Vrs.V20200824.Models
         /// -3 表示语音中噪声较大，不通过
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DetectionCode")]
+        [Newtonsoft.Json.JsonProperty("DetectionCode")]
         public long? DetectionCode{ get; set; }
 
         /// <summary>
         /// 检测提示信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DetectionMsg")]
+        [Newtonsoft.Json.JsonProperty("DetectionMsg")]
         public string DetectionMsg{ get; set; }
 
         /// <summary>
         /// 检测提示信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DetectionTip")]
+        [Newtonsoft.Json.JsonProperty("DetectionTip")]
         public Words[] DetectionTip{ get; set; }
 
 

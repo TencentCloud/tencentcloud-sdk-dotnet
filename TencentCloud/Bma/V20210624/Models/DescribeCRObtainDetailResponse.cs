@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCRObtainDetailResponse : AbstractModel
+    public class DescribeCRObtainDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作品名称
         /// </summary>
-        [JsonProperty("WorkName")]
+        [Newtonsoft.Json.JsonProperty("WorkName")]
         public string WorkName{ get; set; }
 
         /// <summary>
         /// 侵权链接
         /// </summary>
-        [JsonProperty("TortURL")]
+        [Newtonsoft.Json.JsonProperty("TortURL")]
         public string TortURL{ get; set; }
 
         /// <summary>
         /// 取证时间
         /// </summary>
-        [JsonProperty("ObtainTime")]
+        [Newtonsoft.Json.JsonProperty("ObtainTime")]
         public string ObtainTime{ get; set; }
 
         /// <summary>
         /// 取证类型
         /// </summary>
-        [JsonProperty("ObtainType")]
+        [Newtonsoft.Json.JsonProperty("ObtainType")]
         public string ObtainType{ get; set; }
 
         /// <summary>
         /// 取证号
         /// </summary>
-        [JsonProperty("ObtainNum")]
+        [Newtonsoft.Json.JsonProperty("ObtainNum")]
         public string ObtainNum{ get; set; }
 
         /// <summary>
         /// 证据地址
         /// </summary>
-        [JsonProperty("DepositFile")]
+        [Newtonsoft.Json.JsonProperty("DepositFile")]
         public string DepositFile{ get; set; }
 
         /// <summary>
         /// 公证信息地址
         /// </summary>
-        [JsonProperty("DepositCert")]
+        [Newtonsoft.Json.JsonProperty("DepositCert")]
         public string DepositCert{ get; set; }
 
         /// <summary>
         /// 内容类型
         /// </summary>
-        [JsonProperty("WorkType")]
+        [Newtonsoft.Json.JsonProperty("WorkType")]
         public string WorkType{ get; set; }
 
         /// <summary>
         /// 作品类型
         /// </summary>
-        [JsonProperty("WorkCategory")]
+        [Newtonsoft.Json.JsonProperty("WorkCategory")]
         public string WorkCategory{ get; set; }
 
         /// <summary>
         /// 侵权ID
         /// </summary>
-        [JsonProperty("TortId")]
+        [Newtonsoft.Json.JsonProperty("TortId")]
         public long? TortId{ get; set; }
 
         /// <summary>
         /// 侵权编号
         /// </summary>
-        [JsonProperty("TortNum")]
+        [Newtonsoft.Json.JsonProperty("TortNum")]
         public string TortNum{ get; set; }
 
         /// <summary>
         /// 取证状态
         /// </summary>
-        [JsonProperty("ObtainStatus")]
+        [Newtonsoft.Json.JsonProperty("ObtainStatus")]
         public long? ObtainStatus{ get; set; }
 
         /// <summary>
         /// 取证状态说明
         /// </summary>
-        [JsonProperty("ObtainNote")]
+        [Newtonsoft.Json.JsonProperty("ObtainNote")]
         public string ObtainNote{ get; set; }
 
         /// <summary>
         /// 取证时长
         /// </summary>
-        [JsonProperty("ObtainDuration")]
+        [Newtonsoft.Json.JsonProperty("ObtainDuration")]
         public string ObtainDuration{ get; set; }
 
         /// <summary>
         /// 取证名称
         /// </summary>
-        [JsonProperty("ObtainName")]
+        [Newtonsoft.Json.JsonProperty("ObtainName")]
         public string ObtainName{ get; set; }
 
         /// <summary>
         /// 取证公证信息
         /// </summary>
-        [JsonProperty("DepositPdfCert")]
+        [Newtonsoft.Json.JsonProperty("DepositPdfCert")]
         public string DepositPdfCert{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

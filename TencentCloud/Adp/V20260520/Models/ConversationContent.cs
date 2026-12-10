@@ -17,160 +17,158 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationContent : AbstractModel
+    public class ConversationContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文本内容</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>内容类型, text：文本,image：图片,file：文件,custom_variables：自定义输入参数信息,widget_action：widget动作信息</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>自定义参数数据</p>
         /// </summary>
-        [JsonProperty("CustomParamList")]
+        [Newtonsoft.Json.JsonProperty("CustomParamList")]
         public string[] CustomParamList{ get; set; }
 
         /// <summary>
         /// <p>自定义参数数据</p>
         /// </summary>
-        [JsonProperty("CustomParams")]
+        [Newtonsoft.Json.JsonProperty("CustomParams")]
         public string[] CustomParams{ get; set; }
 
         /// <summary>
         /// <p>自定义变量数据</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomVariablesData")]
+        [Newtonsoft.Json.JsonProperty("CustomVariablesData")]
         public string CustomVariablesData{ get; set; }
 
         /// <summary>
         /// <p>企业表单</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnterpriseCharts")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseCharts")]
         public string EnterpriseCharts{ get; set; }
 
         /// <summary>
         /// <p>文件信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("File")]
+        [Newtonsoft.Json.JsonProperty("File")]
         public ConversationFileInfo File{ get; set; }
 
         /// <summary>
         /// <p>MCP-APP调用信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("McpApp")]
+        [Newtonsoft.Json.JsonProperty("McpApp")]
         public ConversationMcpApp McpApp{ get; set; }
 
         /// <summary>
         /// <p>选项卡列表</p>
         /// </summary>
-        [JsonProperty("OptionCardList")]
+        [Newtonsoft.Json.JsonProperty("OptionCardList")]
         public string[] OptionCardList{ get; set; }
 
         /// <summary>
         /// <p>选项卡列表</p>
         /// </summary>
-        [JsonProperty("OptionCards")]
+        [Newtonsoft.Json.JsonProperty("OptionCards")]
         public string[] OptionCards{ get; set; }
 
         /// <summary>
         /// <p>选项卡模式 枚举值: 0-OPTION_MODE_SINGLE(单选), 1-OPTION_MODE_MULTI(多选)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OptionMode")]
+        [Newtonsoft.Json.JsonProperty("OptionMode")]
         public long? OptionMode{ get; set; }
 
         /// <summary>
         /// <p>问卷信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Questionnaire")]
+        [Newtonsoft.Json.JsonProperty("Questionnaire")]
         public ConversationQuestionnaire Questionnaire{ get; set; }
 
         /// <summary>
         /// <p>引用角标信息列表</p>
         /// </summary>
-        [JsonProperty("QuoteInfoList")]
+        [Newtonsoft.Json.JsonProperty("QuoteInfoList")]
         public ConversationQuoteInfo[] QuoteInfoList{ get; set; }
 
         /// <summary>
         /// <p>引用角标信息列表</p>
         /// </summary>
-        [JsonProperty("QuoteInfos")]
+        [Newtonsoft.Json.JsonProperty("QuoteInfos")]
         public ConversationQuoteInfo[] QuoteInfos{ get; set; }
 
         /// <summary>
         /// <p>参考来源列表</p>
         /// </summary>
-        [JsonProperty("ReferenceList")]
+        [Newtonsoft.Json.JsonProperty("ReferenceList")]
         public ConversationReference[] ReferenceList{ get; set; }
 
         /// <summary>
         /// <p>参考来源列表</p>
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public ConversationReference[] References{ get; set; }
 
         /// <summary>
         /// <p>关联记录 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelatedRecordId")]
+        [Newtonsoft.Json.JsonProperty("RelatedRecordId")]
         public string RelatedRecordId{ get; set; }
 
         /// <summary>
         /// <p>智能体任务列表</p>
         /// </summary>
-        [JsonProperty("TaskList")]
+        [Newtonsoft.Json.JsonProperty("TaskList")]
         public ConversationAgentTask[] TaskList{ get; set; }
 
         /// <summary>
         /// <p>智能体任务列表</p>
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public ConversationAgentTask[] Tasks{ get; set; }
 
         /// <summary>
         /// <p>Widget 信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Widget")]
+        [Newtonsoft.Json.JsonProperty("Widget")]
         public ConversationWidget Widget{ get; set; }
 
         /// <summary>
         /// <p>Widget 动作信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WidgetAction")]
+        [Newtonsoft.Json.JsonProperty("WidgetAction")]
         public ConversationWidgetAction WidgetAction{ get; set; }
 
         /// <summary>
         /// <p>工作流输入参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowInput")]
+        [Newtonsoft.Json.JsonProperty("WorkflowInput")]
         public string WorkflowInput{ get; set; }
 
         /// <summary>
         /// <p>安全输入组件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecureInput")]
+        [Newtonsoft.Json.JsonProperty("SecureInput")]
         public ConversationSecureInput SecureInput{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Label : AbstractModel
+    public class Label : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列名
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
         /// <summary>
         /// 缺失值填充
         /// </summary>
-        [JsonProperty("MissingValueImputation")]
+        [Newtonsoft.Json.JsonProperty("MissingValueImputation")]
         public string MissingValueImputation{ get; set; }
 
         /// <summary>
         /// 数据格式
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
 

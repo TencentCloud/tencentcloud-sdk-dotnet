@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePartitionsRequest : AbstractModel
+    public class DescribePartitionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页码，从1开始，默认为1
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// 每页返回数量，默认为10
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 排序字段列表，按数组顺序依次应用，可选
         /// </summary>
-        [JsonProperty("SortFields")]
+        [Newtonsoft.Json.JsonProperty("SortFields")]
         public SortField[] SortFields{ get; set; }
 
         /// <summary>
         /// 筛选条件列表，多个条件之间为AND关系，可选
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

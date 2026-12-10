@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DupImageTagResp : AbstractModel
+    public class DupImageTagResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像Digest值
         /// </summary>
-        [JsonProperty("Digest")]
+        [Newtonsoft.Json.JsonProperty("Digest")]
         public string Digest{ get; set; }
 
 

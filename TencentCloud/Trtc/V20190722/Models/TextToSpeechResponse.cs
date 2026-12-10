@@ -17,35 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextToSpeechResponse : AbstractModel
+    public class TextToSpeechResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Base64编码的音频数据</p>
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public string Audio{ get; set; }
 
         /// <summary>
         /// <p>字幕对齐数据</p>
         /// </summary>
-        [JsonProperty("Alignments")]
+        [Newtonsoft.Json.JsonProperty("Alignments")]
         public AlignmentItem[] Alignments{ get; set; }
 
         /// <summary>
         /// <p>音频时长</p>
         /// </summary>
-        [JsonProperty("TotalDurationMs")]
+        [Newtonsoft.Json.JsonProperty("TotalDurationMs")]
         public ulong? TotalDurationMs{ get; set; }
+
+        /// <summary>
+        /// <p>&lt;p&gt;扩展信息&lt;p&gt;</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
+        public string ExtraInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 
@@ -57,6 +61,7 @@ namespace TencentCloud.Trtc.V20190722.Models
             this.SetParamSimple(map, prefix + "Audio", this.Audio);
             this.SetParamArrayObj(map, prefix + "Alignments.", this.Alignments);
             this.SetParamSimple(map, prefix + "TotalDurationMs", this.TotalDurationMs);
+            this.SetParamSimple(map, prefix + "ExtraInfo", this.ExtraInfo);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

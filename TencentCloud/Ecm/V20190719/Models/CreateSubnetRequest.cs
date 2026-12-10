@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSubnetRequest : AbstractModel
+    public class CreateSubnetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待操作的VPC实例ID。可通过DescribeVpcs接口返回值中的VpcId获取。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网名称，最大长度不能超过60个字节。
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// 子网网段，子网网段必须在VPC网段内，相同VPC内子网网段不能重叠。
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 子网所在的可用区ID，不同子网选择不同可用区可以做跨可用区灾备。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// ECM 地域
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// 指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// IPv6 CIDR
         /// </summary>
-        [JsonProperty("IPv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("IPv6CidrBlock")]
         public string IPv6CidrBlock{ get; set; }
 
 

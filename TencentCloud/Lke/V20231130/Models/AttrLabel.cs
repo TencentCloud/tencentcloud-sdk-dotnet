@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttrLabel : AbstractModel
+    public class AttrLabel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签来源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
         /// <summary>
         /// 标签ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttrBizId")]
+        [Newtonsoft.Json.JsonProperty("AttrBizId")]
         public string AttrBizId{ get; set; }
 
         /// <summary>
         /// 标签标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttrKey")]
+        [Newtonsoft.Json.JsonProperty("AttrKey")]
         public string AttrKey{ get; set; }
 
         /// <summary>
         /// 标签名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttrName")]
+        [Newtonsoft.Json.JsonProperty("AttrName")]
         public string AttrName{ get; set; }
 
         /// <summary>
         /// 标签值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
 

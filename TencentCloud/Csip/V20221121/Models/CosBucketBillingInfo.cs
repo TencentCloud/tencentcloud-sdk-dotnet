@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosBucketBillingInfo : AbstractModel
+    public class CosBucketBillingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>uin</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>昵称</p>
         /// </summary>
-        [JsonProperty("OwnerNickName")]
+        [Newtonsoft.Json.JsonProperty("OwnerNickName")]
         public string OwnerNickName{ get; set; }
 
         /// <summary>
         /// <p>存储桶数量</p>
         /// </summary>
-        [JsonProperty("BucketCount")]
+        [Newtonsoft.Json.JsonProperty("BucketCount")]
         public ulong? BucketCount{ get; set; }
 
         /// <summary>
         /// <p>0 未购买 1  已单独购买 2 已被共享</p>
         /// </summary>
-        [JsonProperty("BuyStatus")]
+        [Newtonsoft.Json.JsonProperty("BuyStatus")]
         public ulong? BuyStatus{ get; set; }
 
         /// <summary>
         /// <p>共享账号appid</p>
         /// </summary>
-        [JsonProperty("ShareFromAppId")]
+        [Newtonsoft.Json.JsonProperty("ShareFromAppId")]
         public ulong? ShareFromAppId{ get; set; }
 
         /// <summary>
         /// <p>共享账号uin</p>
         /// </summary>
-        [JsonProperty("ShareFromUin")]
+        [Newtonsoft.Json.JsonProperty("ShareFromUin")]
         public string ShareFromUin{ get; set; }
 
         /// <summary>
         /// <p>共享账号昵称</p>
         /// </summary>
-        [JsonProperty("ShareFromNickName")]
+        [Newtonsoft.Json.JsonProperty("ShareFromNickName")]
         public string ShareFromNickName{ get; set; }
 
         /// <summary>
         /// <p>监控的存储桶数</p>
         /// </summary>
-        [JsonProperty("MonitorBucketCount")]
+        [Newtonsoft.Json.JsonProperty("MonitorBucketCount")]
         public ulong? MonitorBucketCount{ get; set; }
 
         /// <summary>
         /// <p>0 关闭 1 开启</p>
         /// </summary>
-        [JsonProperty("IsAutoMonitor")]
+        [Newtonsoft.Json.JsonProperty("IsAutoMonitor")]
         public ulong? IsAutoMonitor{ get; set; }
 
         /// <summary>
         /// <p>是否启用白名单日志功能</p>
         /// </summary>
-        [JsonProperty("LogFeatureWhitelist")]
+        [Newtonsoft.Json.JsonProperty("LogFeatureWhitelist")]
         public bool? LogFeatureWhitelist{ get; set; }
 
         /// <summary>
         /// <p>是否存在新的后付费订单</p>
         /// </summary>
-        [JsonProperty("IsHaveNewPostOrder")]
+        [Newtonsoft.Json.JsonProperty("IsHaveNewPostOrder")]
         public bool? IsHaveNewPostOrder{ get; set; }
 
         /// <summary>
         /// <p>是否存在旧后付费订单</p>
         /// </summary>
-        [JsonProperty("IsHaveOldPostOrder")]
+        [Newtonsoft.Json.JsonProperty("IsHaveOldPostOrder")]
         public bool? IsHaveOldPostOrder{ get; set; }
 
         /// <summary>
         /// <p>后付费产品列表</p>
         /// </summary>
-        [JsonProperty("PostProductList")]
+        [Newtonsoft.Json.JsonProperty("PostProductList")]
         public long?[] PostProductList{ get; set; }
 
         /// <summary>
         /// <p>该 AppId 新增桶默认采样率，单位为 0～1 比率</p><p>取值范围：[0.001, 1]</p>
         /// </summary>
-        [JsonProperty("DefaultSampleRate")]
+        [Newtonsoft.Json.JsonProperty("DefaultSampleRate")]
         public float? DefaultSampleRate{ get; set; }
 
         /// <summary>
         /// <p>是否白名单，仅用于控制前端范围和精度</p>
         /// </summary>
-        [JsonProperty("BucketSamplingRateWhitelist")]
+        [Newtonsoft.Json.JsonProperty("BucketSamplingRateWhitelist")]
         public bool? BucketSamplingRateWhitelist{ get; set; }
 
 

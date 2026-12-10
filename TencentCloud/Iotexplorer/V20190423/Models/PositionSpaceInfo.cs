@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PositionSpaceInfo : AbstractModel
+    public class PositionSpaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 位置空间Id
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// 位置空间名称
         /// </summary>
-        [JsonProperty("SpaceName")]
+        [Newtonsoft.Json.JsonProperty("SpaceName")]
         public string SpaceName{ get; set; }
 
         /// <summary>
         /// 授权类型
         /// </summary>
-        [JsonProperty("AuthorizeType")]
+        [Newtonsoft.Json.JsonProperty("AuthorizeType")]
         public long? AuthorizeType{ get; set; }
 
         /// <summary>
         /// 描述备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 产品列表
         /// </summary>
-        [JsonProperty("ProductIdList")]
+        [Newtonsoft.Json.JsonProperty("ProductIdList")]
         public string[] ProductIdList{ get; set; }
 
         /// <summary>
         /// 缩略图
         /// </summary>
-        [JsonProperty("Icon")]
+        [Newtonsoft.Json.JsonProperty("Icon")]
         public string Icon{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// 用户自定义地图缩放
         /// </summary>
-        [JsonProperty("Zoom")]
+        [Newtonsoft.Json.JsonProperty("Zoom")]
         public ulong? Zoom{ get; set; }
 
 

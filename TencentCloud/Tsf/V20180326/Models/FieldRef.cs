@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FieldRef : AbstractModel
+    public class FieldRef : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// k8s 的 FieldPath
         /// </summary>
-        [JsonProperty("FieldPath")]
+        [Newtonsoft.Json.JsonProperty("FieldPath")]
         public string FieldPath{ get; set; }
 
 

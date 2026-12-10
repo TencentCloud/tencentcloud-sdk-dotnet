@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcQuotaRequest : AbstractModel
+    public class DescribeVpcQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("TypeIds")]
+        [Newtonsoft.Json.JsonProperty("TypeIds")]
         public ulong?[] TypeIds{ get; set; }
 
 

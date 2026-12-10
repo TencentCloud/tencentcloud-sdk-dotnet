@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDatabaseRequest : AbstractModel
+    public class CreateDatabaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库基础信息
         /// </summary>
-        [JsonProperty("DatabaseInfo")]
+        [Newtonsoft.Json.JsonProperty("DatabaseInfo")]
         public DatabaseInfo DatabaseInfo{ get; set; }
 
         /// <summary>
         /// 数据源名称，默认为DataLakeCatalog
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
 

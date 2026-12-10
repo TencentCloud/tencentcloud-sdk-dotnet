@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaJoiningInfo : AbstractModel
+    public class MediaJoiningInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输出目标信息，拼接只采用FileName和Format，用于指定目标文件名和格式。
         /// 其中Format只支持mp4.
         /// </summary>
-        [JsonProperty("TargetInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetInfo")]
         public MediaTargetInfo TargetInfo{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// Fast：快速；
         /// Normal：正常；
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
 

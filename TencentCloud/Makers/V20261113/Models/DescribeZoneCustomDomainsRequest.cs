@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeZoneCustomDomainsRequest : AbstractModel
+    public class DescribeZoneCustomDomainsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Makers 站点 ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>项目 ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>只查询这些域名。不传则返回项目下的域名</p>
         /// </summary>
-        [JsonProperty("CustomDomains")]
+        [Newtonsoft.Json.JsonProperty("CustomDomains")]
         public CustomDomainInput[] CustomDomains{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSendRecordListResponse : AbstractModel
+    public class DescribeSendRecordListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>短信下发记录集合。</p>
         /// </summary>
-        [JsonProperty("SendRecordSet")]
+        [Newtonsoft.Json.JsonProperty("SendRecordSet")]
         public SendRecord[] SendRecordSet{ get; set; }
 
         /// <summary>
         /// <p>查询时间范围内的下发记录总数，注：最大支持查询单个下发手机号码 72 小时内的 1000 条记录。</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

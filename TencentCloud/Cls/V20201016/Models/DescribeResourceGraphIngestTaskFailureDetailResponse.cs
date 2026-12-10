@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceGraphIngestTaskFailureDetailResponse : AbstractModel
+    public class DescribeResourceGraphIngestTaskFailureDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>接入任务报错信息详情</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>最近一次失败时间</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("LastFailedTime")]
+        [Newtonsoft.Json.JsonProperty("LastFailedTime")]
         public long? LastFailedTime{ get; set; }
 
         /// <summary>
         /// <p>重试次数</p>
         /// </summary>
-        [JsonProperty("RetryCount")]
+        [Newtonsoft.Json.JsonProperty("RetryCount")]
         public long? RetryCount{ get; set; }
 
         /// <summary>
         /// <p>第一次失败时间</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("FirstFailedAt")]
+        [Newtonsoft.Json.JsonProperty("FirstFailedAt")]
         public long? FirstFailedAt{ get; set; }
 
         /// <summary>
         /// <p>引起失败的操作</p>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

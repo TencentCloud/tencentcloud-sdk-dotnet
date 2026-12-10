@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIpGeolocationDatabaseUrlRequest : AbstractModel
+    public class DescribeIpGeolocationDatabaseUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP地理位置库协议类型，目前仅支持"ipv4"。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

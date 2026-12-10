@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWebPageProtectSettingRequest : AbstractModel
+    public class ModifyWebPageProtectSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要操作的类型1 目录名称 2 防护文件类型
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public ulong? ModifyType{ get; set; }
 
         /// <summary>
         /// 提交值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 配置对应的protect_path
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

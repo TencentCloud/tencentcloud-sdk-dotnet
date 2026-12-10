@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFunctionRequest : AbstractModel
+    public class CreateFunctionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>创建的函数名称</p>
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// <p>环境ID</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>函数处理方法名称</p>
         /// </summary>
-        [JsonProperty("Handler")]
+        [Newtonsoft.Json.JsonProperty("Handler")]
         public string Handler{ get; set; }
 
         /// <summary>
         /// <p>函数运行时内存大小</p>
         /// </summary>
-        [JsonProperty("MemorySize")]
+        [Newtonsoft.Json.JsonProperty("MemorySize")]
         public long? MemorySize{ get; set; }
 
         /// <summary>
         /// <p>函数最长执行时间</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// <p>此参数公司内部展示。是否使用GPU进行计算</p>
         /// </summary>
-        [JsonProperty("UseGpu")]
+        [Newtonsoft.Json.JsonProperty("UseGpu")]
         public string UseGpu{ get; set; }
 
         /// <summary>
         /// <p>在线依赖安装</p>
         /// </summary>
-        [JsonProperty("InstallDependency")]
+        [Newtonsoft.Json.JsonProperty("InstallDependency")]
         public string InstallDependency{ get; set; }
 
         /// <summary>
         /// <p>此参数公司内部展示。用于小程序，GPU集群，不对外</p>
         /// </summary>
-        [JsonProperty("Stamp")]
+        [Newtonsoft.Json.JsonProperty("Stamp")]
         public string Stamp{ get; set; }
 
         /// <summary>
         /// <p>函数绑定的角色</p>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// <p>函数描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>函数运行环境</p>
         /// </summary>
-        [JsonProperty("Runtime")]
+        [Newtonsoft.Json.JsonProperty("Runtime")]
         public string Runtime{ get; set; }
 
         /// <summary>
         /// <p>函数日志投递到的CLS TopicID</p>
         /// </summary>
-        [JsonProperty("ClsTopicId")]
+        [Newtonsoft.Json.JsonProperty("ClsTopicId")]
         public string ClsTopicId{ get; set; }
 
         /// <summary>
         /// <p>函数日志投递到的CLS LogsetID</p>
         /// </summary>
-        [JsonProperty("ClsLogsetId")]
+        [Newtonsoft.Json.JsonProperty("ClsLogsetId")]
         public string ClsLogsetId{ get; set; }
 
         /// <summary>
         /// <p>包含函数代码文件的zip格式文件</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public CodeReq Code{ get; set; }
 
         /// <summary>
         /// <p>云函数配置项</p>
         /// </summary>
-        [JsonProperty("PrivateConfig")]
+        [Newtonsoft.Json.JsonProperty("PrivateConfig")]
         public PrivateConfig PrivateConfig{ get; set; }
 
         /// <summary>
         /// <p>函数类型，默认值为Event，创建触发器函数请填写Event，创建HTTP函数级服务请填写HTTP</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>HTTP函数支持的访问协议。当前支持WebSockets协议，值为WS</p>
         /// </summary>
-        [JsonProperty("ProtocolType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolType")]
         public string ProtocolType{ get; set; }
 
         /// <summary>
         /// <p>环境变量</p>
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public FunctionEnvironment Environment{ get; set; }
 
         /// <summary>
         /// <p>函数初始化超时时间，默认 65s，镜像部署函数默认 90s。</p>
         /// </summary>
-        [JsonProperty("InitTimeout")]
+        [Newtonsoft.Json.JsonProperty("InitTimeout")]
         public long? InitTimeout{ get; set; }
 
         /// <summary>
         /// <p>代码来源，支持ZipFile, Cos, Demo 其中之一</p>
         /// </summary>
-        [JsonProperty("CodeSource")]
+        [Newtonsoft.Json.JsonProperty("CodeSource")]
         public string CodeSource{ get; set; }
 
         /// <summary>
         /// <p>函数的私有网络配置</p>
         /// </summary>
-        [JsonProperty("VpcConfig")]
+        [Newtonsoft.Json.JsonProperty("VpcConfig")]
         public FunctionVpcConfig VpcConfig{ get; set; }
 
         /// <summary>
         /// <p>函数要关联的Layer版本列表，Layer会按照在列表中顺序依次覆盖。</p>
         /// </summary>
-        [JsonProperty("Layers")]
+        [Newtonsoft.Json.JsonProperty("Layers")]
         public FunctionLayer[] Layers{ get; set; }
 
         /// <summary>
         /// <p>公网访问配置</p>
         /// </summary>
-        [JsonProperty("PublicNetConfig")]
+        [Newtonsoft.Json.JsonProperty("PublicNetConfig")]
         public FunctionPublicNetConfig PublicNetConfig{ get; set; }
 
         /// <summary>
         /// <p>是否开启异步属性，TRUE 为开启，FALSE为关闭</p>
         /// </summary>
-        [JsonProperty("AsyncRunEnable")]
+        [Newtonsoft.Json.JsonProperty("AsyncRunEnable")]
         public string AsyncRunEnable{ get; set; }
 
         /// <summary>
         /// <p>是否开启事件追踪，TRUE 为开启，FALSE为关闭</p>
         /// </summary>
-        [JsonProperty("TraceEnable")]
+        [Newtonsoft.Json.JsonProperty("TraceEnable")]
         public string TraceEnable{ get; set; }
 
         /// <summary>
         /// <p>是否自动创建cls主题，TRUE 为开启，FALSE为关闭</p>
         /// </summary>
-        [JsonProperty("AutoCreateClsTopic")]
+        [Newtonsoft.Json.JsonProperty("AutoCreateClsTopic")]
         public string AutoCreateClsTopic{ get; set; }
 
         /// <summary>
         /// <p>是否自动创建cls索引，TRUE 为开启，FALSE为关闭</p>
         /// </summary>
-        [JsonProperty("AutoDeployClsTopicIndex")]
+        [Newtonsoft.Json.JsonProperty("AutoDeployClsTopicIndex")]
         public string AutoDeployClsTopicIndex{ get; set; }
 
         /// <summary>
         /// <p>是否开启Dns缓存能力。只支持EVENT函数。默认为FALSE，TRUE 为开启，FALSE为关闭</p>
         /// </summary>
-        [JsonProperty("DnsCache")]
+        [Newtonsoft.Json.JsonProperty("DnsCache")]
         public string DnsCache{ get; set; }
 
         /// <summary>
         /// <p>EipConfig固定ip配置</p>
         /// </summary>
-        [JsonProperty("EipConfig")]
+        [Newtonsoft.Json.JsonProperty("EipConfig")]
         public FunctionEipConfigFixed EipConfig{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCampusListRequest : AbstractModel
+    public class DescribeCampusListRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTaskRequest : AbstractModel
+    public class CreateTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>任务基本属性</p>
         /// </summary>
-        [JsonProperty("TaskBaseAttribute")]
+        [Newtonsoft.Json.JsonProperty("TaskBaseAttribute")]
         public CreateTaskBaseAttribute TaskBaseAttribute{ get; set; }
 
         /// <summary>
         /// <p>任务配置</p>
         /// </summary>
-        [JsonProperty("TaskConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskConfiguration")]
         public CreateTaskConfiguration TaskConfiguration{ get; set; }
 
         /// <summary>
         /// <p>任务调度配置</p>
         /// </summary>
-        [JsonProperty("TaskSchedulerConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskSchedulerConfiguration")]
         public CreateTaskSchedulerConfiguration TaskSchedulerConfiguration{ get; set; }
 
 

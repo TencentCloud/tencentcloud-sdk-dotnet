@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCosPolicyRequest : AbstractModel
+    public class CreateCosPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略信息
         /// </summary>
-        [JsonProperty("CosPolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("CosPolicyInfo")]
         public CosPolicyInfo CosPolicyInfo{ get; set; }
 
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

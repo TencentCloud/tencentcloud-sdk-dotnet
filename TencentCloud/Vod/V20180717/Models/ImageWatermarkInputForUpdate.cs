@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageWatermarkInputForUpdate : AbstractModel
+    public class ImageWatermarkInputForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印图片 [Base64](https://tools.ietf.org/html/rfc4648) 编码后的字符串。支持 jpeg、png 图片格式。
         /// </summary>
-        [JsonProperty("ImageContent")]
+        [Newtonsoft.Json.JsonProperty("ImageContent")]
         public string ImageContent{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当字符串以 % 结尾，表示水印 Width 为视频宽度的百分比大小，如 10% 表示 Width 为视频宽度的 10%；</li>
         /// <li>当字符串以 px 结尾，表示水印 Width 单位为像素，如 100px 表示 Width 为 100 像素。取值范围为[8, 4096]。</li>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public string Width{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当字符串以 % 结尾，表示水印 Height 为视频高度的百分比大小，如 10% 表示 Height 为视频高度的 10%；</li>
         /// <li>当字符串以 px 结尾，表示水印 Height 单位为像素，如 100px 表示 Height 为 100 像素。取值范围为0或[8, 4096]。</li>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>repeat_last_frame：水印播放完后，停留在最后一帧；</li>
         /// <li>repeat：水印循环播放，直到视频结束。</li>
         /// </summary>
-        [JsonProperty("RepeatType")]
+        [Newtonsoft.Json.JsonProperty("RepeatType")]
         public string RepeatType{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>0：完全不透明</li>
         /// <li>100：完全透明。</li>
         /// </summary>
-        [JsonProperty("Transparency")]
+        [Newtonsoft.Json.JsonProperty("Transparency")]
         public long? Transparency{ get; set; }
 
 

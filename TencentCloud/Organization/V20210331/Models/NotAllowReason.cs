@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotAllowReason : AbstractModel
+    public class NotAllowReason : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否创建的成员。true-是、false-否；成员不是创建的成员不允许删除</p>
         /// </summary>
-        [JsonProperty("IsCreateMember")]
+        [Newtonsoft.Json.JsonProperty("IsCreateMember")]
         public bool? IsCreateMember{ get; set; }
 
         /// <summary>
         /// <p>成员删除许可。true-开启、false-关闭；成员删除许可关闭时不允许删除</p>
         /// </summary>
-        [JsonProperty("DeletionPermission")]
+        [Newtonsoft.Json.JsonProperty("DeletionPermission")]
         public bool? DeletionPermission{ get; set; }
 
         /// <summary>
         /// <p>是否可信服务委派管理员。true-是、false-否；成员是可信服务委派管理员不允许删除</p>
         /// </summary>
-        [JsonProperty("IsAssignManager")]
+        [Newtonsoft.Json.JsonProperty("IsAssignManager")]
         public bool? IsAssignManager{ get; set; }
 
         /// <summary>
         /// <p>是否主体管理员。true-是、false-否；成员是主体管理员不允许删除</p>
         /// </summary>
-        [JsonProperty("IsAuthManager")]
+        [Newtonsoft.Json.JsonProperty("IsAuthManager")]
         public bool? IsAuthManager{ get; set; }
 
         /// <summary>
         /// <p>是否共享资源管理员。true-是、false-否；成员是共享资源管理员不允许删除</p>
         /// </summary>
-        [JsonProperty("IsShareManager")]
+        [Newtonsoft.Json.JsonProperty("IsShareManager")]
         public bool? IsShareManager{ get; set; }
 
         /// <summary>
         /// <p>成员是否设置了操作审批。true-是、false-否；成员设置了操作审批时不允许删除</p>
         /// </summary>
-        [JsonProperty("OperateProcess")]
+        [Newtonsoft.Json.JsonProperty("OperateProcess")]
         public bool? OperateProcess{ get; set; }
 
         /// <summary>
         /// <p>是否允许解除成员财务权限。true-是、false-否；成员不能解除财务权限时不允许删除</p>
         /// </summary>
-        [JsonProperty("BillingPermission")]
+        [Newtonsoft.Json.JsonProperty("BillingPermission")]
         public bool? BillingPermission{ get; set; }
 
         /// <summary>
         /// <p>存在的资源列表。账号存在资源时不允许删除</p>
         /// </summary>
-        [JsonProperty("ExistResources")]
+        [Newtonsoft.Json.JsonProperty("ExistResources")]
         public string[] ExistResources{ get; set; }
 
         /// <summary>
         /// <p>检测失败的资源列表。账号有资源检测失败时不允许删除。</p>
         /// </summary>
-        [JsonProperty("DetectFailedResources")]
+        [Newtonsoft.Json.JsonProperty("DetectFailedResources")]
         public string[] DetectFailedResources{ get; set; }
 
         /// <summary>
         /// <p>是否部署身份中心权限。部署权限不允许删除</p><p>枚举值：</p><ul><li>true： 是</li><li>false： 否</li></ul>
         /// </summary>
-        [JsonProperty("CICRoleConfig")]
+        [Newtonsoft.Json.JsonProperty("CICRoleConfig")]
         public bool? CICRoleConfig{ get; set; }
 
         /// <summary>
         /// <p>是否同步身份中心用户。同步用户不允许删除</p><p>枚举值：</p><ul><li>true： 是</li><li>false： 否</li></ul>
         /// </summary>
-        [JsonProperty("CICUserConfig")]
+        [Newtonsoft.Json.JsonProperty("CICUserConfig")]
         public bool? CICUserConfig{ get; set; }
 
 

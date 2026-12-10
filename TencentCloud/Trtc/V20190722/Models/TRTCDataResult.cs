@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TRTCDataResult : AbstractModel
+    public class TRTCDataResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// StatementID值，监控仪表盘下固定为0。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatementID")]
+        [Newtonsoft.Json.JsonProperty("StatementID")]
         public long? StatementID{ get; set; }
 
         /// <summary>
         /// 查询结果数据，以Columns-Values形式返回。	
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Series")]
+        [Newtonsoft.Json.JsonProperty("Series")]
         public SeriesInfos[] Series{ get; set; }
 
         /// <summary>
         /// Total值，监控仪表盘功能下固定为1。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditApplyClientRequest : AbstractModel
+    public class AuditApplyClientRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待审核客户账号ID
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public string ClientUin{ get; set; }
 
         /// <summary>
         /// 审核结果，可能的取值：accept/reject
         /// </summary>
-        [JsonProperty("AuditResult")]
+        [Newtonsoft.Json.JsonProperty("AuditResult")]
         public string AuditResult{ get; set; }
 
         /// <summary>
         /// 申请理由，B类客户审核通过时必须填写申请理由
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
 

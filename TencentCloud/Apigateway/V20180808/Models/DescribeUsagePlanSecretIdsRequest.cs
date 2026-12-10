@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUsagePlanSecretIdsRequest : AbstractModel
+    public class DescribeUsagePlanSecretIdsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 绑定的使用计划唯一 ID。
         /// </summary>
-        [JsonProperty("UsagePlanId")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanId")]
         public string UsagePlanId{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为 20，最大值为 100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为 0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

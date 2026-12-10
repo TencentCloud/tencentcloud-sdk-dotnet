@@ -17,103 +17,101 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLLMContentSecCheckRequest : AbstractModel
+    public class DescribeLLMContentSecCheckRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务id，使用哪一套防护策略，就需要传哪一套服务id，模型会检测该服务id下的所有规则</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>流量类型，是入向流量还是出向流量，入向：1，出向：2；入向和出向必填</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// <p>实例id，必传</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>要审核的内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>一问一答的对话的id</p>
         /// </summary>
-        [JsonProperty("ChatId")]
+        [Newtonsoft.Json.JsonProperty("ChatId")]
         public string ChatId{ get; set; }
 
         /// <summary>
         /// <p>标识用户的id，限速使用，不填，则限速会不生效</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>token使用量，不填，会采用默认的token计算方法，计算的是模型的消耗，因为该值时在出向方向上添加，即Type=2</p>
         /// </summary>
-        [JsonProperty("TokenUsage")]
+        [Newtonsoft.Json.JsonProperty("TokenUsage")]
         public ulong? TokenUsage{ get; set; }
 
         /// <summary>
         /// <p>图片base64编码后的数据,body大小最大支持10M</p>
         /// </summary>
-        [JsonProperty("ImageEncode")]
+        [Newtonsoft.Json.JsonProperty("ImageEncode")]
         public string ImageEncode{ get; set; }
 
         /// <summary>
         /// <p>tool_call 场景工具名称</p>
         /// </summary>
-        [JsonProperty("ToolName")]
+        [Newtonsoft.Json.JsonProperty("ToolName")]
         public string ToolName{ get; set; }
 
         /// <summary>
         /// <p>tool_call 场景工具参数</p>
         /// </summary>
-        [JsonProperty("ToolArgs")]
+        [Newtonsoft.Json.JsonProperty("ToolArgs")]
         public string ToolArgs{ get; set; }
 
         /// <summary>
         /// <p>多轮对话的id</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>意图检测请求内容</p>
         /// </summary>
-        [JsonProperty("IntentContent")]
+        [Newtonsoft.Json.JsonProperty("IntentContent")]
         public IntentContent IntentContent{ get; set; }
 
         /// <summary>
         /// <p>客户端来源IP地址，用于白名单匹配等场景，支持IPv4和IPv6格式</p>
         /// </summary>
-        [JsonProperty("ClientIP")]
+        [Newtonsoft.Json.JsonProperty("ClientIP")]
         public string ClientIP{ get; set; }
 
         /// <summary>
         /// 多轮历史用户输入，按时间旧到新排列，仅用于提示词注入检测
         /// 入参限制：最多10条，超出保留最新10条；History + Content 拼接后不超过6K字符，超限从最早History开始丢弃
         /// </summary>
-        [JsonProperty("History")]
+        [Newtonsoft.Json.JsonProperty("History")]
         public string[] History{ get; set; }
 
         /// <summary>
         /// 待检测的URL列表，用于恶意URL检测
         /// 入参限制：最多50个，单个URL长度不超过2048字符，超出截断
         /// </summary>
-        [JsonProperty("Urls")]
+        [Newtonsoft.Json.JsonProperty("Urls")]
         public string[] Urls{ get; set; }
 
 

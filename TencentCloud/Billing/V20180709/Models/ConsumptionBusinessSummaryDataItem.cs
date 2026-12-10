@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumptionBusinessSummaryDataItem : AbstractModel
+    public class ConsumptionBusinessSummaryDataItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品名称代码</p>
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// <p>产品名称</p>
         /// </summary>
-        [JsonProperty("BusinessCodeName")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodeName")]
         public string BusinessCodeName{ get; set; }
 
         /// <summary>
         /// <p>折后总价</p>
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
 
         /// <summary>
         /// <p>费用趋势</p>
         /// </summary>
-        [JsonProperty("Trend")]
+        [Newtonsoft.Json.JsonProperty("Trend")]
         public ConsumptionSummaryTrend Trend{ get; set; }
 
         /// <summary>
         /// <p>现金</p>
         /// </summary>
-        [JsonProperty("CashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
         /// <p>赠送金</p>
         /// </summary>
-        [JsonProperty("IncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
         /// <p>代金券</p>
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// <p>分成金</p>
         /// </summary>
-        [JsonProperty("TransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TransferPayAmount")]
         public string TransferPayAmount{ get; set; }
 
         /// <summary>
         /// <p>地域名称（仅在地域汇总中展示）</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>待分摊金额</p><p>剩余待分摊的折后总金额</p>
         /// </summary>
-        [JsonProperty("LeftRealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("LeftRealTotalCost")]
         public string LeftRealTotalCost{ get; set; }
 
 

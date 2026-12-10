@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLivePackageInfoResponse : AbstractModel
+    public class DescribeLivePackageInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>套餐包信息。</p>
         /// </summary>
-        [JsonProperty("LivePackageInfoList")]
+        [Newtonsoft.Json.JsonProperty("LivePackageInfoList")]
         public LivePackageInfo[] LivePackageInfoList{ get; set; }
 
         /// <summary>
         /// <p>套餐包当前计费方式:<br>-1: 无计费方式或获取失败<br>0: 无计费方式<br>201: 月结带宽<br>202: 月结流量<br>203: 日结带宽<br>204: 日结流量<br>205: 日结时长<br>206: 月结时长<br>304: 日结流量。</p>
         /// </summary>
-        [JsonProperty("PackageBillMode")]
+        [Newtonsoft.Json.JsonProperty("PackageBillMode")]
         public long? PackageBillMode{ get; set; }
 
         /// <summary>
         /// <p>总页数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalPage")]
+        [Newtonsoft.Json.JsonProperty("TotalPage")]
         public long? TotalPage{ get; set; }
 
         /// <summary>
         /// <p>数据总条数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public long? TotalNum{ get; set; }
 
         /// <summary>
         /// <p>当前页数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
         /// <summary>
         /// <p>当前每页数量。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>当请求参数 PackageType = 0 时生效，逗号分隔，从第一个到最后一个分别表示：<br>标准直播，中国大陆（境内全地区）计费方式。<br>标准直播，国际/港澳台（境外多地区）计费方式。<br>快直播，中国大陆（境内全地区）计费方式。<br>快直播，国际/港澳台（境外多地区）计费方式。</p>
         /// </summary>
-        [JsonProperty("FluxPackageBillMode")]
+        [Newtonsoft.Json.JsonProperty("FluxPackageBillMode")]
         public string FluxPackageBillMode{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

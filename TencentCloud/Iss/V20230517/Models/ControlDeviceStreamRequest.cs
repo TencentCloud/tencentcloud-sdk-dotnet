@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlDeviceStreamRequest : AbstractModel
+    public class ControlDeviceStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>通道 ID（从通道查询接口DescribeDeviceChannel中获取）</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// <p>流类型（1:主码流；<br>2:子码流（不可以和 Resolution 同时下发））</p>
         /// </summary>
-        [JsonProperty("StreamType")]
+        [Newtonsoft.Json.JsonProperty("StreamType")]
         public string StreamType{ get; set; }
 
         /// <summary>
         /// <p>分辨率（1:QCIF；<br>2:CIF；<br>3:4CIF；<br>4:D1；<br>5:720P；<br>6:1080P/I；<br>自定义的19201080等等（需设备支持）（不可以和 StreamType 同时下发））</p>
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// <p>是否内网</p>
         /// </summary>
-        [JsonProperty("IsInternal")]
+        [Newtonsoft.Json.JsonProperty("IsInternal")]
         public bool? IsInternal{ get; set; }
 
 

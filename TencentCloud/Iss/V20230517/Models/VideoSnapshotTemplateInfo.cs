@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoSnapshotTemplateInfo : AbstractModel
+    public class VideoSnapshotTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>截图模板Id</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>截图模板名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>截图类型</p><p>枚举值：</p><ul><li>1： 实时截帧</li><li>2： 低频截帧</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>截帧频率</p>
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
         /// <p>多张模式</p>
         /// </summary>
-        [JsonProperty("MultiMode")]
+        [Newtonsoft.Json.JsonProperty("MultiMode")]
         public MultiVideoSnapshotMode MultiMode{ get; set; }
 
         /// <summary>
         /// <p>生效时段</p>
         /// </summary>
-        [JsonProperty("Times")]
+        [Newtonsoft.Json.JsonProperty("Times")]
         public EffectiveTime[] Times{ get; set; }
 
         /// <summary>
         /// <p>模板关联的配置数</p>
         /// </summary>
-        [JsonProperty("RelatedConfigCount")]
+        [Newtonsoft.Json.JsonProperty("RelatedConfigCount")]
         public long? RelatedConfigCount{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>最近一次更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

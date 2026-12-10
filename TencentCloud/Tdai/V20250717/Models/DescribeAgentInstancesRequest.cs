@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentInstancesRequest : AbstractModel
+    public class DescribeAgentInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询开始位置
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 列表查询数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>实例ID，为空时查询所有，如果填写则会根据InstanceId筛选</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名，为空时查询所有，如果填写则会根据InstanceName筛选</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>智能体ID，为空时查询所有，如果填写则会根据AgentId筛选</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>智能体名称，为空时查询所有，如果填写则会根据AgentName筛选</p>
         /// </summary>
-        [JsonProperty("AgentName")]
+        [Newtonsoft.Json.JsonProperty("AgentName")]
         public string AgentName{ get; set; }
 
         /// <summary>
         /// <p>智能体类型，为空时查询所有，如果填写则会根据AgentName筛选</p>
         /// </summary>
-        [JsonProperty("AgentInternalName")]
+        [Newtonsoft.Json.JsonProperty("AgentInternalName")]
         public string AgentInternalName{ get; set; }
 
         /// <summary>
         /// <p>智能体实例状态，为空时查询所有，如果填写则会根据Status筛选</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>标签过滤信息</p>
         /// </summary>
-        [JsonProperty("TagFilter")]
+        [Newtonsoft.Json.JsonProperty("TagFilter")]
         public TagFilter[] TagFilter{ get; set; }
 
         /// <summary>
         /// <p>实例类型</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
 

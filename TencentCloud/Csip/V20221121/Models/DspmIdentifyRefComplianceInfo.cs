@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIdentifyRefComplianceInfo : AbstractModel
+    public class DspmIdentifyRefComplianceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>识别模板ID</p>
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public ulong? ComplianceId{ get; set; }
 
         /// <summary>
         /// <p>识别模板名称</p>
         /// </summary>
-        [JsonProperty("ComplianceName")]
+        [Newtonsoft.Json.JsonProperty("ComplianceName")]
         public string ComplianceName{ get; set; }
 
         /// <summary>
         /// <p>识别模板类型</p><p>枚举值：</p><ul><li>0： 内置</li><li>1： 自定义</li></ul>
         /// </summary>
-        [JsonProperty("ComplianceType")]
+        [Newtonsoft.Json.JsonProperty("ComplianceType")]
         public ulong? ComplianceType{ get; set; }
 
 

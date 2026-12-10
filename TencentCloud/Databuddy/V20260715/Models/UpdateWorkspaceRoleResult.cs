@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateWorkspaceRoleResult : AbstractModel
+    public class UpdateWorkspaceRoleResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 更新工作空间角色是否成功
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

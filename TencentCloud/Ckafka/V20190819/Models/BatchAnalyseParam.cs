@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchAnalyseParam : AbstractModel
+    public class BatchAnalyseParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ONE_BY_ONE单条输出，MERGE合并输出
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomGroupsRequest : AbstractModel
+    public class DescribeCustomGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>站点 ID。</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>自定义组类型列表。不传则查询所有类型的列表。</p>
         /// </summary>
-        [JsonProperty("GroupTypes")]
+        [Newtonsoft.Json.JsonProperty("GroupTypes")]
         public string[] GroupTypes{ get; set; }
 
         /// <summary>
         /// <p>分页查询限制数目。</p><p>取值范围：[1, 100]</p><p>默认值：10</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页查询偏移量。</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

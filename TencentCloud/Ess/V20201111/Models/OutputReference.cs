@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputReference : AbstractModel
+    public class OutputReference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同审查风险结果ID
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
         /// <summary>
         /// 风险名称
         /// </summary>
-        [JsonProperty("RiskName")]
+        [Newtonsoft.Json.JsonProperty("RiskName")]
         public string RiskName{ get; set; }
 
         /// <summary>
         /// 风险描述
         /// </summary>
-        [JsonProperty("RiskDescription")]
+        [Newtonsoft.Json.JsonProperty("RiskDescription")]
         public string RiskDescription{ get; set; }
 
         /// <summary>
         /// 风险要点分类名称
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// 审查依据
         /// </summary>
-        [JsonProperty("RiskBasis")]
+        [Newtonsoft.Json.JsonProperty("RiskBasis")]
         public string RiskBasis{ get; set; }
 
         /// <summary>
         /// 引文内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Excerpts")]
+        [Newtonsoft.Json.JsonProperty("Excerpts")]
         public ReferenceExcerpt[] Excerpts{ get; set; }
 
 

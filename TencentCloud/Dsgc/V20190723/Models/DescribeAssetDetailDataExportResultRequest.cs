@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetDetailDataExportResultRequest : AbstractModel
+    public class DescribeAssetDetailDataExportResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导出任务id
         /// </summary>
-        [JsonProperty("ExportTaskId")]
+        [Newtonsoft.Json.JsonProperty("ExportTaskId")]
         public ulong? ExportTaskId{ get; set; }
 
         /// <summary>
         /// DSPA实例Id，格式“dspa-xxxxxxxx”
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
 

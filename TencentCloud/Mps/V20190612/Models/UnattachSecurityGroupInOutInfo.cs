@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnattachSecurityGroupInOutInfo : AbstractModel
+    public class UnattachSecurityGroupInOutInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该安全组关联的FlowId。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 要解绑的输入/输出ID。
         /// </summary>
-        [JsonProperty("InOutId")]
+        [Newtonsoft.Json.JsonProperty("InOutId")]
         public string InOutId{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Input：输入
         /// Output：输出。
         /// </summary>
-        [JsonProperty("InOutType")]
+        [Newtonsoft.Json.JsonProperty("InOutType")]
         public string InOutType{ get; set; }
 
         /// <summary>
         /// Flow所在的Region，和input共用。
         /// </summary>
-        [JsonProperty("FlowRegion")]
+        [Newtonsoft.Json.JsonProperty("FlowRegion")]
         public string FlowRegion{ get; set; }
 
 

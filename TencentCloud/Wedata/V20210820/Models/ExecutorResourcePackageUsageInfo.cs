@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecutorResourcePackageUsageInfo : AbstractModel
+    public class ExecutorResourcePackageUsageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CPU占用百分比
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuUsagePercent")]
+        [Newtonsoft.Json.JsonProperty("CpuUsagePercent")]
         public float? CpuUsagePercent{ get; set; }
 
         /// <summary>
         /// 内存占用百分比
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemUsagePercent")]
+        [Newtonsoft.Json.JsonProperty("MemUsagePercent")]
         public float? MemUsagePercent{ get; set; }
 
         /// <summary>
@@ -81,7 +79,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         ///     EXPIRED(9);
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public float? Status{ get; set; }
 
         /// <summary>
@@ -127,35 +125,35 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 运行中的任务数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunningTaskNum")]
+        [Newtonsoft.Json.JsonProperty("RunningTaskNum")]
         public long? RunningTaskNum{ get; set; }
 
         /// <summary>
         /// 等待中的任务数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WaitingTaskNum")]
+        [Newtonsoft.Json.JsonProperty("WaitingTaskNum")]
         public long? WaitingTaskNum{ get; set; }
 
         /// <summary>
         /// 资源使用趋势: 开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsageTrendStartTime")]
+        [Newtonsoft.Json.JsonProperty("UsageTrendStartTime")]
         public string UsageTrendStartTime{ get; set; }
 
         /// <summary>
         /// 资源使用趋势: 结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsageTrendEndTime")]
+        [Newtonsoft.Json.JsonProperty("UsageTrendEndTime")]
         public string UsageTrendEndTime{ get; set; }
 
         /// <summary>
         /// 资源使用趋势列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsageTrendList")]
+        [Newtonsoft.Json.JsonProperty("UsageTrendList")]
         public ExecutorUsageTrendInfo[] UsageTrendList{ get; set; }
 
 

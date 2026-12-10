@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Item : AbstractModel
+    public class Item : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Song ID
         /// </summary>
-        [JsonProperty("ItemID")]
+        [Newtonsoft.Json.JsonProperty("ItemID")]
         public string ItemID{ get; set; }
 
         /// <summary>
         /// Song info
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataInfo")]
+        [Newtonsoft.Json.JsonProperty("DataInfo")]
         public DataInfo DataInfo{ get; set; }
 
         /// <summary>
         /// 专辑信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Album")]
+        [Newtonsoft.Json.JsonProperty("Album")]
         public Album Album{ get; set; }
 
         /// <summary>
         /// 多个歌手集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Artists")]
+        [Newtonsoft.Json.JsonProperty("Artists")]
         public Artist[] Artists{ get; set; }
 
         /// <summary>
         /// 歌曲状态，1:添加进购物车；2:核销进曲库包
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

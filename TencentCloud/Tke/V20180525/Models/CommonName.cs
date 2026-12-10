@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonName : AbstractModel
+    public class CommonName : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子账户UIN
         /// </summary>
-        [JsonProperty("SubaccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubaccountUin")]
         public string SubaccountUin{ get; set; }
 
         /// <summary>
         /// 子账户客户端证书中的CommonName字段
         /// </summary>
-        [JsonProperty("CN")]
+        [Newtonsoft.Json.JsonProperty("CN")]
         public string CN{ get; set; }
 
 

@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Autoscaler : AbstractModel
+    public class Autoscaler : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 弹性伸缩最小实例数
         /// </summary>
-        [JsonProperty("MinReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinReplicas")]
         public long? MinReplicas{ get; set; }
 
         /// <summary>
         /// 弹性伸缩最大实例数
         /// </summary>
-        [JsonProperty("MaxReplicas")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicas")]
         public long? MaxReplicas{ get; set; }
 
         /// <summary>
         /// 指标弹性伸缩策略(指标策略和定时策略必须填写一个)
         /// </summary>
-        [JsonProperty("HorizontalAutoscaler")]
+        [Newtonsoft.Json.JsonProperty("HorizontalAutoscaler")]
         public HorizontalAutoscaler[] HorizontalAutoscaler{ get; set; }
 
         /// <summary>
         /// 定时弹性伸缩策略(指标策略和定时策略必须填写一个)
         /// </summary>
-        [JsonProperty("CronHorizontalAutoscaler")]
+        [Newtonsoft.Json.JsonProperty("CronHorizontalAutoscaler")]
         public CronHorizontalAutoscaler[] CronHorizontalAutoscaler{ get; set; }
 
         /// <summary>
         /// 弹性伸缩ID
         /// </summary>
-        [JsonProperty("AutoscalerId")]
+        [Newtonsoft.Json.JsonProperty("AutoscalerId")]
         public string AutoscalerId{ get; set; }
 
         /// <summary>
         /// 弹性伸缩名称
         /// </summary>
-        [JsonProperty("AutoscalerName")]
+        [Newtonsoft.Json.JsonProperty("AutoscalerName")]
         public string AutoscalerName{ get; set; }
 
         /// <summary>
         /// 弹性伸缩描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建日期
         /// </summary>
-        [JsonProperty("CreateDate")]
+        [Newtonsoft.Json.JsonProperty("CreateDate")]
         public string CreateDate{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyDate")]
+        [Newtonsoft.Json.JsonProperty("ModifyDate")]
         public string ModifyDate{ get; set; }
 
         /// <summary>
         /// 启用时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableDate")]
+        [Newtonsoft.Json.JsonProperty("EnableDate")]
         public string EnableDate{ get; set; }
 
         /// <summary>
         /// 是否启用
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

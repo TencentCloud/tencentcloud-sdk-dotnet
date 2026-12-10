@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateServerlessInstanceRequest : AbstractModel
+    public class UpdateServerlessInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Serveless实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 更新的索引元数据JSON，如mappings、settings
         /// </summary>
-        [JsonProperty("UpdateMetaJson")]
+        [Newtonsoft.Json.JsonProperty("UpdateMetaJson")]
         public string UpdateMetaJson{ get; set; }
 
         /// <summary>
         /// 实例访问密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 开启kibana内网访问，如OPEN、CLOSE
         /// </summary>
-        [JsonProperty("KibanaPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("KibanaPrivateAccess")]
         public string KibanaPrivateAccess{ get; set; }
 
         /// <summary>
         /// 开启kibana外网访问，如OPEN、CLOSE
         /// </summary>
-        [JsonProperty("KibanaPublicAccess")]
+        [Newtonsoft.Json.JsonProperty("KibanaPublicAccess")]
         public string KibanaPublicAccess{ get; set; }
 
         /// <summary>
         /// 访问控制列表
         /// </summary>
-        [JsonProperty("KibanaPublicAcl")]
+        [Newtonsoft.Json.JsonProperty("KibanaPublicAcl")]
         public KibanaPublicAcl KibanaPublicAcl{ get; set; }
 
 

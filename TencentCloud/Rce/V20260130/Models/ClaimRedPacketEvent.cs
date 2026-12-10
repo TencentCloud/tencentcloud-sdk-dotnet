@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClaimRedPacketEvent : AbstractModel
+    public class ClaimRedPacketEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>营销活动ID</p>
         /// </summary>
-        [JsonProperty("PromotionId")]
+        [Newtonsoft.Json.JsonProperty("PromotionId")]
         public string PromotionId{ get; set; }
 
         /// <summary>
         /// <p>营销活动名称</p>
         /// </summary>
-        [JsonProperty("PromotionName")]
+        [Newtonsoft.Json.JsonProperty("PromotionName")]
         public string PromotionName{ get; set; }
 
         /// <summary>
         /// <p>营销活动描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>邀请人ID</p>
         /// </summary>
-        [JsonProperty("InviterUserId")]
+        [Newtonsoft.Json.JsonProperty("InviterUserId")]
         public string InviterUserId{ get; set; }
 
         /// <summary>
         /// <p>红包ID</p>
         /// </summary>
-        [JsonProperty("RedPacketId")]
+        [Newtonsoft.Json.JsonProperty("RedPacketId")]
         public string RedPacketId{ get; set; }
 
         /// <summary>
         /// <p>红包类型，如手气红包、口令红包、均分红包等</p>
         /// </summary>
-        [JsonProperty("RedPacketType")]
+        [Newtonsoft.Json.JsonProperty("RedPacketType")]
         public string RedPacketType{ get; set; }
 
         /// <summary>
         /// <p>红包金额</p>
         /// </summary>
-        [JsonProperty("RedPacketAmount")]
+        [Newtonsoft.Json.JsonProperty("RedPacketAmount")]
         public Amount RedPacketAmount{ get; set; }
 
         /// <summary>
         /// <p>与RCE约定的定制化信息，为K:V 格式的对象数组，示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

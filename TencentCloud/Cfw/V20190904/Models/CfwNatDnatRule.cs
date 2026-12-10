@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CfwNatDnatRule : AbstractModel
+    public class CfwNatDnatRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络协议，可选值：TCP、UDP。
         /// </summary>
-        [JsonProperty("IpProtocol")]
+        [Newtonsoft.Json.JsonProperty("IpProtocol")]
         public string IpProtocol{ get; set; }
 
         /// <summary>
         /// 弹性IP。
         /// </summary>
-        [JsonProperty("PublicIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddress")]
         public string PublicIpAddress{ get; set; }
 
         /// <summary>
         /// 公网端口。
         /// </summary>
-        [JsonProperty("PublicPort")]
+        [Newtonsoft.Json.JsonProperty("PublicPort")]
         public long? PublicPort{ get; set; }
 
         /// <summary>
         /// 内网地址。
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
         /// <summary>
         /// 内网端口。
         /// </summary>
-        [JsonProperty("PrivatePort")]
+        [Newtonsoft.Json.JsonProperty("PrivatePort")]
         public long? PrivatePort{ get; set; }
 
         /// <summary>
         /// NAT防火墙转发规则描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

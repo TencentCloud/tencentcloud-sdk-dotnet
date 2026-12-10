@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloneViralTaskRequest : AbstractModel
+    public class DescribeCloneViralTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>创建爆款复刻任务返回的任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

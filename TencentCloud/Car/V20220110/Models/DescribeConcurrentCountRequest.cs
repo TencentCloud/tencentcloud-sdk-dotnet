@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConcurrentCountRequest : AbstractModel
+    public class DescribeConcurrentCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 应用类别（DESKTOP: 桌面端，MOBILE：移动端）
         /// </summary>
-        [JsonProperty("ApplicationCategory")]
+        [Newtonsoft.Json.JsonProperty("ApplicationCategory")]
         public string ApplicationCategory{ get; set; }
 
 

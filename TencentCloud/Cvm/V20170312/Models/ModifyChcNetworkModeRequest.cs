@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyChcNetworkModeRequest : AbstractModel
+    public class ModifyChcNetworkModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CHC物理服务器id列表，如[&quot;chc-1a2b3c4d&quot;]</p>
         /// </summary>
-        [JsonProperty("ChcIds")]
+        [Newtonsoft.Json.JsonProperty("ChcIds")]
         public string[] ChcIds{ get; set; }
 
         /// <summary>
         /// <p>所要切换的网络模式</p><p>枚举值：</p><ul><li>DEPLOY： 部署网络模式</li><li>BUSINESS： 业务网络模式</li></ul>
         /// </summary>
-        [JsonProperty("NetworkMode")]
+        [Newtonsoft.Json.JsonProperty("NetworkMode")]
         public string NetworkMode{ get; set; }
 
 

@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTDEMMetricSummaryResponse : AbstractModel
+    public class DescribeTDEMMetricSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>单查指标。缺测指标不出现，禁止 null</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public FloatNameValue[] Metrics{ get; set; }
 
         /// <summary>
         /// <p>批量结果，Queries 非空时返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public MetricSummaryBatchItem[] Results{ get; set; }
 
         /// <summary>
         /// <p>是否可能尚未采集该子类型的指标。单项查询中已知可能未接入采集的子类型计数为 0 时返回 true，其余情况省略。</p>
         /// </summary>
-        [JsonProperty("MaybeUncollected")]
+        [Newtonsoft.Json.JsonProperty("MaybeUncollected")]
         public bool? MaybeUncollected{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

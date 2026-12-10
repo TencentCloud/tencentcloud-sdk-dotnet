@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetInferenceServiceRequest : AbstractModel
+    public class GetInferenceServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ServiceId</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
 

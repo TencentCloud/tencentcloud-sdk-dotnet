@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineUserOtherConf : AbstractModel
+    public class BaselineUserOtherConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否允许集团管理员将基线配置同步到本账号。true 允许，false 不允许。</p>
         /// </summary>
-        [JsonProperty("AllowSync")]
+        [Newtonsoft.Json.JsonProperty("AllowSync")]
         public bool? AllowSync{ get; set; }
 
         /// <summary>
         /// <p>资产离线时是否自动清除其历史风险结果。true 清除，false 保留。</p>
         /// </summary>
-        [JsonProperty("CleanRiskWhenOffline")]
+        [Newtonsoft.Json.JsonProperty("CleanRiskWhenOffline")]
         public bool? CleanRiskWhenOffline{ get; set; }
 
         /// <summary>
         /// <p>Agent 单次扫描的超时时间，单位秒。取值范围 [60, 86400]，默认 1800。</p>
         /// </summary>
-        [JsonProperty("AgentScanTimeout")]
+        [Newtonsoft.Json.JsonProperty("AgentScanTimeout")]
         public ulong? AgentScanTimeout{ get; set; }
 
 

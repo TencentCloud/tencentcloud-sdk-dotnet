@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRaspLicenseBindsRequest : AbstractModel
+    public class ModifyRaspLicenseBindsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// - TCSS_HOST 容器主机节点
         /// - TCSS_EKS 容器超级节点
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceID")]
+        [Newtonsoft.Json.JsonProperty("ResourceID")]
         public string ResourceID{ get; set; }
 
         /// <summary>
@@ -46,25 +44,25 @@ namespace TencentCloud.Csip.V20221121.Models
         /// - sv_yunjing_vas_large 大型包
         /// - sv_yunjing_vas_expansion 扩展包
         /// </summary>
-        [JsonProperty("InquireKey")]
+        [Newtonsoft.Json.JsonProperty("InquireKey")]
         public string InquireKey{ get; set; }
 
         /// <summary>
         /// 实例ID数组
         /// </summary>
-        [JsonProperty("QUUID")]
+        [Newtonsoft.Json.JsonProperty("QUUID")]
         public string[] QUUID{ get; set; }
 
         /// <summary>
         /// 是否全部机器实例
         /// </summary>
-        [JsonProperty("IsALL")]
+        [Newtonsoft.Json.JsonProperty("IsALL")]
         public bool? IsALL{ get; set; }
 
         /// <summary>
         /// 过滤参数,该参数需要IsALL=true时生效,表示筛选的结果作用到QUUID里
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

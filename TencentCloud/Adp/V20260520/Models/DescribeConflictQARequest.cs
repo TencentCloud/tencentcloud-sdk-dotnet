@@ -17,24 +17,28 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConflictQARequest : AbstractModel
+    public class DescribeConflictQARequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>冲突组 ID</p>
         /// </summary>
-        [JsonProperty("ConflictGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConflictGroupId")]
         public string ConflictGroupId{ get; set; }
 
         /// <summary>
         /// <p>所属知识库 ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
+
+        /// <summary>
+        /// <p>空间ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
+        public string SpaceId{ get; set; }
 
 
         /// <summary>
@@ -44,6 +48,7 @@ namespace TencentCloud.Adp.V20260520.Models
         {
             this.SetParamSimple(map, prefix + "ConflictGroupId", this.ConflictGroupId);
             this.SetParamSimple(map, prefix + "KbId", this.KbId);
+            this.SetParamSimple(map, prefix + "SpaceId", this.SpaceId);
         }
     }
 }

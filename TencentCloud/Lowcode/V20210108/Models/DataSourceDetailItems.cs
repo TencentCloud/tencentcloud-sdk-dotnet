@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSourceDetailItems : AbstractModel
+    public class DataSourceDetailItems : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据详情列表
         /// </summary>
-        [JsonProperty("Rows")]
+        [Newtonsoft.Json.JsonProperty("Rows")]
         public DataSourceDetail[] Rows{ get; set; }
 
         /// <summary>
         /// 数据源列表总个数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

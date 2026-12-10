@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ams.V20200608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBizConfigRequest : AbstractModel
+    public class CreateBizConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务类型，仅限英文字母、数字和下划线（_）组成，长度不超过8位
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public string BizType{ get; set; }
 
         /// <summary>
         /// 配置信息，
         /// </summary>
-        [JsonProperty("MediaModeration")]
+        [Newtonsoft.Json.JsonProperty("MediaModeration")]
         public MediaModerationConfig MediaModeration{ get; set; }
 
         /// <summary>
         /// 业务名称，用于标识业务场景，长度不超过32位
         /// </summary>
-        [JsonProperty("BizName")]
+        [Newtonsoft.Json.JsonProperty("BizName")]
         public string BizName{ get; set; }
 
         /// <summary>
         /// 审核内容，可选：Polity (政治); Porn (色情); Illegal(违法);Abuse (谩骂); Terror (暴恐); Ad (广告);
         /// </summary>
-        [JsonProperty("ModerationCategories")]
+        [Newtonsoft.Json.JsonProperty("ModerationCategories")]
         public string[] ModerationCategories{ get; set; }
 
 

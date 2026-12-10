@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmRuleData : AbstractModel
+    public class AlarmRuleData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警规则id
         /// </summary>
-        [JsonProperty("AlarmRuleId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleId")]
         public string AlarmRuleId{ get; set; }
 
         /// <summary>
         /// 告警规则名称
         /// </summary>
-        [JsonProperty("AlarmRuleName")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleName")]
         public string AlarmRuleName{ get; set; }
 
         /// <summary>
         /// 告警规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 任务维度监控： 可按照任务/工作流/项目来配置：1.任务、2.工作流、3.项目（默认为1.任务） 
         /// 项目维度监控： 项目整体任务波动告警， 7：项目波动监控告警
         /// </summary>
-        [JsonProperty("MonitorObjectType")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectType")]
         public long? MonitorObjectType{ get; set; }
 
         /// <summary>
         /// 根据MonitorType 的设置传入不同的业务id，如下1（任务）： MonitorObjectIds为任务id列表2（工作流）： MonitorObjectIds 为工作流id列表(工作流id可从接口ListWorkflows获取)3（项目）： MonitorObjectIds为项目id列表
         /// </summary>
-        [JsonProperty("MonitorObjectIds")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectIds")]
         public string[] MonitorObjectIds{ get; set; }
 
         /// <summary>
@@ -68,52 +66,52 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// reconciliationOvertime： 离线对账任务运行超时告警
         /// reconciliationMismatch： 数据对账任务不一致条数超过阀值告警
         /// </summary>
-        [JsonProperty("AlarmTypes")]
+        [Newtonsoft.Json.JsonProperty("AlarmTypes")]
         public string[] AlarmTypes{ get; set; }
 
         /// <summary>
         /// 告警规则是否启用
         /// 0-- 禁用 1--启用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 告警规则配置信息 成功告警无需配置；失败告警可以配置首次失败告警或者所有重试失败告警；超时配置需要配置超时类型及超时阀值；项目波动告警需要配置波动率及防抖周期配置
         /// </summary>
-        [JsonProperty("AlarmRuleDetail")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleDetail")]
         public AlarmRuleDetail AlarmRuleDetail{ get; set; }
 
         /// <summary>
         /// 告警级别 1.普通、2.重要、3.紧急
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public long? AlarmLevel{ get; set; }
 
         /// <summary>
         /// 告警规则创建人uid
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// bundle 客户端绑定的告警规则:  为空是正常的告警规则，不为空则是对应bundle客户端绑定的规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// bundleId不为空 则表示绑定的bundle客户端名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
         /// <summary>
         /// 告警接收人配置列表
         /// </summary>
-        [JsonProperty("AlarmGroups")]
+        [Newtonsoft.Json.JsonProperty("AlarmGroups")]
         public AlarmGroup[] AlarmGroups{ get; set; }
 
 

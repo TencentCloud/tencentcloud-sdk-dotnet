@@ -17,135 +17,133 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInput : AbstractModel
+    public class DescribeInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入Id。</p>
         /// </summary>
-        [JsonProperty("InputId")]
+        [Newtonsoft.Json.JsonProperty("InputId")]
         public string InputId{ get; set; }
 
         /// <summary>
         /// <p>输入名称。</p>
         /// </summary>
-        [JsonProperty("InputName")]
+        [Newtonsoft.Json.JsonProperty("InputName")]
         public string InputName{ get; set; }
 
         /// <summary>
         /// <p>输入描述。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>输入协议。</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>输入地址列表。</p>
         /// </summary>
-        [JsonProperty("InputAddressList")]
+        [Newtonsoft.Json.JsonProperty("InputAddressList")]
         public InputAddress[] InputAddressList{ get; set; }
 
         /// <summary>
         /// <p>输入IP白名单列表。</p>
         /// </summary>
-        [JsonProperty("AllowIpList")]
+        [Newtonsoft.Json.JsonProperty("AllowIpList")]
         public string[] AllowIpList{ get; set; }
 
         /// <summary>
         /// <p>输入的SRT配置信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SRTSettings")]
+        [Newtonsoft.Json.JsonProperty("SRTSettings")]
         public DescribeInputSRTSettings SRTSettings{ get; set; }
 
         /// <summary>
         /// <p>输入的RTP配置信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RTPSettings")]
+        [Newtonsoft.Json.JsonProperty("RTPSettings")]
         public DescribeInputRTPSettings RTPSettings{ get; set; }
 
         /// <summary>
         /// <p>输入的地区。</p>
         /// </summary>
-        [JsonProperty("InputRegion")]
+        [Newtonsoft.Json.JsonProperty("InputRegion")]
         public string InputRegion{ get; set; }
 
         /// <summary>
         /// <p>输入的RTMP配置信息。</p>
         /// </summary>
-        [JsonProperty("RTMPSettings")]
+        [Newtonsoft.Json.JsonProperty("RTMPSettings")]
         public DescribeInputRTMPSettings RTMPSettings{ get; set; }
 
         /// <summary>
         /// <p>输入的主备开关。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailOver")]
+        [Newtonsoft.Json.JsonProperty("FailOver")]
         public string FailOver{ get; set; }
 
         /// <summary>
         /// <p>输入的RTMP_PULL配置信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RTMPPullSettings")]
+        [Newtonsoft.Json.JsonProperty("RTMPPullSettings")]
         public DescribeInputRTMPPullSettings RTMPPullSettings{ get; set; }
 
         /// <summary>
         /// <p>输入的RTSP_PULL配置信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RTSPPullSettings")]
+        [Newtonsoft.Json.JsonProperty("RTSPPullSettings")]
         public DescribeInputRTSPPullSettings RTSPPullSettings{ get; set; }
 
         /// <summary>
         /// <p>输入的HLS_PULL配置信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HLSPullSettings")]
+        [Newtonsoft.Json.JsonProperty("HLSPullSettings")]
         public DescribeInputHLSPullSettings HLSPullSettings{ get; set; }
 
         /// <summary>
         /// <p>延播平滑吐流配置信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResilientStream")]
+        [Newtonsoft.Json.JsonProperty("ResilientStream")]
         public ResilientStreamConf ResilientStream{ get; set; }
 
         /// <summary>
         /// <p>绑定的输入安全组 ID。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// <p>可用区配置，开启容灾情况下最多有两个，顺序和pipeline 0、1对应，否则最多只有一个可用区。</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// <p>输入的RIST配置信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RISTSettings")]
+        [Newtonsoft.Json.JsonProperty("RISTSettings")]
         public DescribeInputRISTSettings RISTSettings{ get; set; }
 
         /// <summary>
         /// <p>输入模块配置相关的URL信息，包含提供的推流地址，或者配置的第三方源流地址</p>
         /// </summary>
-        [JsonProperty("StreamUrls")]
+        [Newtonsoft.Json.JsonProperty("StreamUrls")]
         public StreamUrlDetail[] StreamUrls{ get; set; }
 
 

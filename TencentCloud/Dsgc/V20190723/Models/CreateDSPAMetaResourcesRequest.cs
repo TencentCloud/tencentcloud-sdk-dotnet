@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDSPAMetaResourcesRequest : AbstractModel
+    public class CreateDSPAMetaResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源类型，支持：cdb（云数据库 MySQL）、dcdb（TDSQL MySQL版）、mariadb（云数据库 MariaDB）、postgres（云数据库 PostgreSQL）、cynosdbpg（TDSQL-C PostgreSQL版）、cynosdbmysql（TDSQL-C MySQL版）
         /// </summary>
-        [JsonProperty("MetaType")]
+        [Newtonsoft.Json.JsonProperty("MetaType")]
         public string MetaType{ get; set; }
 
         /// <summary>
         /// 资源所处地域。
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// DSPA实例ID。
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 用来标记本次更新是否已经是最后一次，可选值：continue（后续还需要更新）、finished（本次是最后一次更新）。
         /// </summary>
-        [JsonProperty("UpdateStatus")]
+        [Newtonsoft.Json.JsonProperty("UpdateStatus")]
         public string UpdateStatus{ get; set; }
 
         /// <summary>
         /// 本次更新的ID号，用来标记一次完整的更新过程。
         /// </summary>
-        [JsonProperty("UpdateId")]
+        [Newtonsoft.Json.JsonProperty("UpdateId")]
         public string UpdateId{ get; set; }
 
         /// <summary>
         /// 资源列表。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public DspaUserResourceMeta[] Items{ get; set; }
 
 

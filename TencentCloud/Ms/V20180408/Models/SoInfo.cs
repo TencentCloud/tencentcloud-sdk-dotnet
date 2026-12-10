@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SoInfo : AbstractModel
+    public class SoInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// so文件列表
         /// </summary>
-        [JsonProperty("SoFileNames")]
+        [Newtonsoft.Json.JsonProperty("SoFileNames")]
         public string[] SoFileNames{ get; set; }
 
 

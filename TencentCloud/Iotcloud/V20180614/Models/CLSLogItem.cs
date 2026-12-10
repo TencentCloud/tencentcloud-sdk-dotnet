@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CLSLogItem : AbstractModel
+    public class CLSLogItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("Devicename")]
+        [Newtonsoft.Json.JsonProperty("Devicename")]
         public string Devicename{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("Productid")]
+        [Newtonsoft.Json.JsonProperty("Productid")]
         public string Productid{ get; set; }
 
         /// <summary>
         /// 请求ID
         /// </summary>
-        [JsonProperty("Requestid")]
+        [Newtonsoft.Json.JsonProperty("Requestid")]
         public string Requestid{ get; set; }
 
         /// <summary>
         /// 结果
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 模块
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// 日志时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 腾讯云账号
         /// </summary>
-        [JsonProperty("Userid")]
+        [Newtonsoft.Json.JsonProperty("Userid")]
         public string Userid{ get; set; }
 
 

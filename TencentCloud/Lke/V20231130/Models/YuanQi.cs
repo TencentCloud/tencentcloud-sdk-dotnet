@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class YuanQi : AbstractModel
+    public class YuanQi : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// public-所有人可见
         /// </summary>
-        [JsonProperty("VisibleRange")]
+        [Newtonsoft.Json.JsonProperty("VisibleRange")]
         public string VisibleRange{ get; set; }
 
 

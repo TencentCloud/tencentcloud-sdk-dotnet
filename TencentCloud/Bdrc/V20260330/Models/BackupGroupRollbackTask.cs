@@ -17,86 +17,84 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupGroupRollbackTask : AbstractModel
+    public class BackupGroupRollbackTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份组回滚任务
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 源实例ID
         /// </summary>
-        [JsonProperty("SourceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SourceInstanceId")]
         public string SourceInstanceId{ get; set; }
 
         /// <summary>
         /// 目标实例ID
         /// </summary>
-        [JsonProperty("TargetInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceId")]
         public string TargetInstanceId{ get; set; }
 
         /// <summary>
         /// 备份组ID
         /// </summary>
-        [JsonProperty("BackupGroupId")]
+        [Newtonsoft.Json.JsonProperty("BackupGroupId")]
         public string BackupGroupId{ get; set; }
 
         /// <summary>
         /// 恢复类型：ORIGINAL-原实例恢复，NEW-新实例恢复
         /// </summary>
-        [JsonProperty("RollbackType")]
+        [Newtonsoft.Json.JsonProperty("RollbackType")]
         public string RollbackType{ get; set; }
 
         /// <summary>
         /// 任务状态。取值包括"init"、"migrating"、"done"、"failed"。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 进度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public ulong? Percent{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// APP ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 备份点名称
         /// </summary>
-        [JsonProperty("BackupGroupName")]
+        [Newtonsoft.Json.JsonProperty("BackupGroupName")]
         public string BackupGroupName{ get; set; }
 
         /// <summary>
         /// 恢复失败原因
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
 

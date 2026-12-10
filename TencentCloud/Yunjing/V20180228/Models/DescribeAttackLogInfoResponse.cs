@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAttackLogInfoResponse : AbstractModel
+    public class DescribeAttackLogInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 主机ID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 攻击来源端口
         /// </summary>
-        [JsonProperty("SrcPort")]
+        [Newtonsoft.Json.JsonProperty("SrcPort")]
         public ulong? SrcPort{ get; set; }
 
         /// <summary>
         /// 攻击来源IP
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string SrcIp{ get; set; }
 
         /// <summary>
         /// 攻击目标端口
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public ulong? DstPort{ get; set; }
 
         /// <summary>
         /// 攻击目标IP
         /// </summary>
-        [JsonProperty("DstIp")]
+        [Newtonsoft.Json.JsonProperty("DstIp")]
         public string DstIp{ get; set; }
 
         /// <summary>
         /// 攻击方法
         /// </summary>
-        [JsonProperty("HttpMethod")]
+        [Newtonsoft.Json.JsonProperty("HttpMethod")]
         public string HttpMethod{ get; set; }
 
         /// <summary>
         /// 攻击目标主机
         /// </summary>
-        [JsonProperty("HttpHost")]
+        [Newtonsoft.Json.JsonProperty("HttpHost")]
         public string HttpHost{ get; set; }
 
         /// <summary>
         /// 攻击头信息
         /// </summary>
-        [JsonProperty("HttpHead")]
+        [Newtonsoft.Json.JsonProperty("HttpHead")]
         public string HttpHead{ get; set; }
 
         /// <summary>
         /// 攻击者浏览器标识
         /// </summary>
-        [JsonProperty("HttpUserAgent")]
+        [Newtonsoft.Json.JsonProperty("HttpUserAgent")]
         public string HttpUserAgent{ get; set; }
 
         /// <summary>
         /// 请求源
         /// </summary>
-        [JsonProperty("HttpReferer")]
+        [Newtonsoft.Json.JsonProperty("HttpReferer")]
         public string HttpReferer{ get; set; }
 
         /// <summary>
         /// 威胁类型
         /// </summary>
-        [JsonProperty("VulType")]
+        [Newtonsoft.Json.JsonProperty("VulType")]
         public string VulType{ get; set; }
 
         /// <summary>
         /// 攻击路径
         /// </summary>
-        [JsonProperty("HttpCgi")]
+        [Newtonsoft.Json.JsonProperty("HttpCgi")]
         public string HttpCgi{ get; set; }
 
         /// <summary>
         /// 攻击参数
         /// </summary>
-        [JsonProperty("HttpParam")]
+        [Newtonsoft.Json.JsonProperty("HttpParam")]
         public string HttpParam{ get; set; }
 
         /// <summary>
         /// 攻击时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 攻击内容
         /// </summary>
-        [JsonProperty("HttpContent")]
+        [Newtonsoft.Json.JsonProperty("HttpContent")]
         public string HttpContent{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

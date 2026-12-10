@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyAsset : AbstractModel
+    public class AccessKeyAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AK 的id
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// AK名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 账号所属APPID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// 所属主账号Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 主账号昵称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 所属子账号Uin
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// 所属子账号昵称
         /// </summary>
-        [JsonProperty("SubNickname")]
+        [Newtonsoft.Json.JsonProperty("SubNickname")]
         public string SubNickname{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 1 子账号AK
         /// 2 临时密钥
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
@@ -86,37 +84,37 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 1 立即处理
         /// 2 建议加固
         /// </summary>
-        [JsonProperty("Advice")]
+        [Newtonsoft.Json.JsonProperty("Advice")]
         public long? Advice{ get; set; }
 
         /// <summary>
         /// 告警信息列表
         /// </summary>
-        [JsonProperty("AccessKeyAlarmList")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyAlarmList")]
         public AccessKeyAlarmInfo[] AccessKeyAlarmList{ get; set; }
 
         /// <summary>
         /// 风险信息列表
         /// </summary>
-        [JsonProperty("AccessKeyRiskList")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyRiskList")]
         public AccessKeyAlarmInfo[] AccessKeyRiskList{ get; set; }
 
         /// <summary>
         /// 源IP数量
         /// </summary>
-        [JsonProperty("IPCount")]
+        [Newtonsoft.Json.JsonProperty("IPCount")]
         public long? IPCount{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 最近访问时间
         /// </summary>
-        [JsonProperty("LastAccessTime")]
+        [Newtonsoft.Json.JsonProperty("LastAccessTime")]
         public string LastAccessTime{ get; set; }
 
         /// <summary>
@@ -125,20 +123,20 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 1:已启用
         /// 2:已删除(已在cam侧删除，安全中心仍然存留之前的记录)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 0 表示已检测
         /// 1 表示检测中
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public long? CheckStatus{ get; set; }
 
         /// <summary>
         /// 云厂商类型 0:腾讯云 1:亚马逊云 2:微软云 3:谷歌云 4:阿里云 5:华为云
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
 

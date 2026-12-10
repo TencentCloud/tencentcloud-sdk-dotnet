@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigureChcAssistVpcRequest : AbstractModel
+    public class ConfigureChcAssistVpcRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CHC物理服务器ID。</p>
         /// </summary>
-        [JsonProperty("ChcIds")]
+        [Newtonsoft.Json.JsonProperty("ChcIds")]
         public string[] ChcIds{ get; set; }
 
         /// <summary>
         /// <p>带外网络信息。</p>
         /// </summary>
-        [JsonProperty("BmcVirtualPrivateCloud")]
+        [Newtonsoft.Json.JsonProperty("BmcVirtualPrivateCloud")]
         public VirtualPrivateCloud BmcVirtualPrivateCloud{ get; set; }
 
         /// <summary>
         /// <p>带外网络的安全组列表。</p>
         /// </summary>
-        [JsonProperty("BmcSecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("BmcSecurityGroupIds")]
         public string[] BmcSecurityGroupIds{ get; set; }
 
         /// <summary>
         /// <p>部署网络信息。</p>
         /// </summary>
-        [JsonProperty("DeployVirtualPrivateCloud")]
+        [Newtonsoft.Json.JsonProperty("DeployVirtualPrivateCloud")]
         public VirtualPrivateCloud DeployVirtualPrivateCloud{ get; set; }
 
         /// <summary>
         /// <p>部署网络的安全组列表。</p>
         /// </summary>
-        [JsonProperty("DeploySecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DeploySecurityGroupIds")]
         public string[] DeploySecurityGroupIds{ get; set; }
 
         /// <summary>
         /// <p>部署网络的附加参数，用于指定DHCP选项、bios引导模式等配置。</p>
         /// </summary>
-        [JsonProperty("ChcDeployExtraConfig")]
+        [Newtonsoft.Json.JsonProperty("ChcDeployExtraConfig")]
         public ChcDeployExtraConfig ChcDeployExtraConfig{ get; set; }
 
         /// <summary>
         /// <p>是否跳过带外检查。</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("SkipBmcCheck")]
+        [Newtonsoft.Json.JsonProperty("SkipBmcCheck")]
         public bool? SkipBmcCheck{ get; set; }
 
 

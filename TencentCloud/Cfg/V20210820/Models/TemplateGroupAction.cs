@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateGroupAction : AbstractModel
+    public class TemplateGroupAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 经验库分组动作ID
         /// </summary>
-        [JsonProperty("TemplateGroupActionId")]
+        [Newtonsoft.Json.JsonProperty("TemplateGroupActionId")]
         public long? TemplateGroupActionId{ get; set; }
 
         /// <summary>
         /// 动作ID
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public long? ActionId{ get; set; }
 
         /// <summary>
         /// 分组动作顺序
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// 分组动作通用配置
         /// </summary>
-        [JsonProperty("GeneralConfiguration")]
+        [Newtonsoft.Json.JsonProperty("GeneralConfiguration")]
         public string GeneralConfiguration{ get; set; }
 
         /// <summary>
         /// 分组动作自定义配置
         /// </summary>
-        [JsonProperty("CustomConfiguration")]
+        [Newtonsoft.Json.JsonProperty("CustomConfiguration")]
         public string CustomConfiguration{ get; set; }
 
         /// <summary>
         /// 动作分组创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 动作分组更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 动作名称
         /// </summary>
-        [JsonProperty("ActionTitle")]
+        [Newtonsoft.Json.JsonProperty("ActionTitle")]
         public string ActionTitle{ get; set; }
 
         /// <summary>
         /// 自身随机id
         /// </summary>
-        [JsonProperty("RandomId")]
+        [Newtonsoft.Json.JsonProperty("RandomId")]
         public long? RandomId{ get; set; }
 
         /// <summary>
         /// 恢复动作id
         /// </summary>
-        [JsonProperty("RecoverId")]
+        [Newtonsoft.Json.JsonProperty("RecoverId")]
         public long? RecoverId{ get; set; }
 
         /// <summary>
         /// 执行动作id
         /// </summary>
-        [JsonProperty("ExecuteId")]
+        [Newtonsoft.Json.JsonProperty("ExecuteId")]
         public long? ExecuteId{ get; set; }
 
         /// <summary>
         /// 调用api类型，0:tat, 1:云api
         /// </summary>
-        [JsonProperty("ActionApiType")]
+        [Newtonsoft.Json.JsonProperty("ActionApiType")]
         public long? ActionApiType{ get; set; }
 
         /// <summary>
         /// 1:故障，2:恢复
         /// </summary>
-        [JsonProperty("ActionAttribute")]
+        [Newtonsoft.Json.JsonProperty("ActionAttribute")]
         public long? ActionAttribute{ get; set; }
 
         /// <summary>
         /// 动作类型：平台和自定义
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// 动作风险等级，1:低风险 2:中风险 3:高风险
         /// </summary>
-        [JsonProperty("ActionRisk")]
+        [Newtonsoft.Json.JsonProperty("ActionRisk")]
         public string ActionRisk{ get; set; }
 
         /// <summary>
         /// 故障表现
         /// </summary>
-        [JsonProperty("FailurePerformance")]
+        [Newtonsoft.Json.JsonProperty("FailurePerformance")]
         public string FailurePerformance{ get; set; }
 
 

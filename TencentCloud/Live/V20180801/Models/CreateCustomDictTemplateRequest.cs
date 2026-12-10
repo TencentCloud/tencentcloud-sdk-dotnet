@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomDictTemplateRequest : AbstractModel
+    public class CreateCustomDictTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>字幕热词模板。</p>
         /// </summary>
-        [JsonProperty("CustomDictTemplate")]
+        [Newtonsoft.Json.JsonProperty("CustomDictTemplate")]
         public HotWordsTemplate CustomDictTemplate{ get; set; }
 
 

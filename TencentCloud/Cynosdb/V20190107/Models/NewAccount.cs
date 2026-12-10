@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NewAccount : AbstractModel
+    public class NewAccount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账户名，包含字母数字_,以字母开头，字母或数字结尾，长度1-30</p>
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// <p>主机(%或ipv4地址)</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>密码，密码长度范围为8到64个字符</p>
         /// </summary>
-        [JsonProperty("AccountPassword")]
+        [Newtonsoft.Json.JsonProperty("AccountPassword")]
         public string AccountPassword{ get; set; }
 
         /// <summary>
         /// <p>是否开启密码轮转(0:关闭;1:开启)</p>
         /// </summary>
-        [JsonProperty("PasswordRotation")]
+        [Newtonsoft.Json.JsonProperty("PasswordRotation")]
         public long? PasswordRotation{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>用户最大连接数，不能大于10240</p>
         /// </summary>
-        [JsonProperty("MaxUserConnections")]
+        [Newtonsoft.Json.JsonProperty("MaxUserConnections")]
         public long? MaxUserConnections{ get; set; }
 
 

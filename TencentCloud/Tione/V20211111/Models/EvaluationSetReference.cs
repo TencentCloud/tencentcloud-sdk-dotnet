@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationSetReference : AbstractModel
+    public class EvaluationSetReference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评测项ID
         /// </summary>
-        [JsonProperty("EvaluationSetId")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSetId")]
         public string EvaluationSetId{ get; set; }
 
         /// <summary>
         /// 针对评测项进行了修改的部分
         /// </summary>
-        [JsonProperty("Dataset")]
+        [Newtonsoft.Json.JsonProperty("Dataset")]
         public SimpleCFSConfig Dataset{ get; set; }
 
         /// <summary>
         /// 评测项来源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
 

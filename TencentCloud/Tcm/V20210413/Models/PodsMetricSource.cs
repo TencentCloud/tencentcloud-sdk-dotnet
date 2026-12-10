@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodsMetricSource : AbstractModel
+    public class PodsMetricSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标名
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 目标值
         /// </summary>
-        [JsonProperty("TargetAverageValue")]
+        [Newtonsoft.Json.JsonProperty("TargetAverageValue")]
         public string TargetAverageValue{ get; set; }
 
 

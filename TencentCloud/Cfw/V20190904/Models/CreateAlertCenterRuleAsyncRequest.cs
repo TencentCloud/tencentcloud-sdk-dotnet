@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAlertCenterRuleAsyncRequest : AbstractModel
+    public class CreateAlertCenterRuleAsyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前日志方向： 0 出向 1 入向</p>
         /// </summary>
-        [JsonProperty("AlertDirection")]
+        [Newtonsoft.Json.JsonProperty("AlertDirection")]
         public long? AlertDirection{ get; set; }
 
         /// <summary>
         /// <p>处置方向： 0出向 1入向 0,1出入向 3内网</p>
         /// </summary>
-        [JsonProperty("HandleDirection")]
+        [Newtonsoft.Json.JsonProperty("HandleDirection")]
         public string HandleDirection{ get; set; }
 
         /// <summary>
         /// <p>处置时间<br>1  1天<br>7   7天<br>-2 永久</p>
         /// </summary>
-        [JsonProperty("HandleTime")]
+        [Newtonsoft.Json.JsonProperty("HandleTime")]
         public long? HandleTime{ get; set; }
 
         /// <summary>
         /// <p>处置类型<br>当HandleIdList 不为空时：1封禁 2放通<br>当HandleIpList 不为空时：3放通 4封禁</p>
         /// </summary>
-        [JsonProperty("HandleType")]
+        [Newtonsoft.Json.JsonProperty("HandleType")]
         public long? HandleType{ get; set; }
 
         /// <summary>
         /// <p>隔离资产列表</p>
         /// </summary>
-        [JsonProperty("AssetIdList")]
+        [Newtonsoft.Json.JsonProperty("AssetIdList")]
         public string[] AssetIdList{ get; set; }
 
         /// <summary>
         /// <p>封禁域名-保留字段</p>
         /// </summary>
-        [JsonProperty("BlockDomain")]
+        [Newtonsoft.Json.JsonProperty("BlockDomain")]
         public string BlockDomain{ get; set; }
 
         /// <summary>
         /// <p>AI操作来源</p><p>枚举值：</p><ul><li>console： 控制台来源值</li><li>wechat： 微信</li></ul>。
         /// </summary>
-        [JsonProperty("CfwAiAgentOperationSource")]
+        [Newtonsoft.Json.JsonProperty("CfwAiAgentOperationSource")]
         public string CfwAiAgentOperationSource{ get; set; }
 
         /// <summary>
         /// <p>处置描述</p>
         /// </summary>
-        [JsonProperty("HandleComment")]
+        [Newtonsoft.Json.JsonProperty("HandleComment")]
         public string HandleComment{ get; set; }
 
         /// <summary>
         /// <p>处置对象,事件ID列表，  IdLists,IpList,EventIdList三选一</p>
         /// </summary>
-        [JsonProperty("HandleEventIdList")]
+        [Newtonsoft.Json.JsonProperty("HandleEventIdList")]
         public string[] HandleEventIdList{ get; set; }
 
         /// <summary>
         /// <p>处置对象,ID列表，  IdLists,IpList,EventIdList三选一</p>
         /// </summary>
-        [JsonProperty("HandleIdList")]
+        [Newtonsoft.Json.JsonProperty("HandleIdList")]
         public string[] HandleIdList{ get; set; }
 
         /// <summary>
         /// <p>处置对象,IP列表，  IdLists,IpList,EventIdList三选一</p>
         /// </summary>
-        [JsonProperty("HandleIpList")]
+        [Newtonsoft.Json.JsonProperty("HandleIpList")]
         public string[] HandleIpList{ get; set; }
 
         /// <summary>
         /// <p>放通原因:<br>0默认 1重复 2误报 3紧急放通</p>
         /// </summary>
-        [JsonProperty("IgnoreReason")]
+        [Newtonsoft.Json.JsonProperty("IgnoreReason")]
         public long? IgnoreReason{ get; set; }
 
         /// <summary>
         /// <p>隔离类型 1 互联网入站 2 互联网出站 4 内网访问</p>
         /// </summary>
-        [JsonProperty("IsolateType")]
+        [Newtonsoft.Json.JsonProperty("IsolateType")]
         public long?[] IsolateType{ get; set; }
 
         /// <summary>
         /// <p>处置HandleIpList，属于的告警事件ID</p>
         /// </summary>
-        [JsonProperty("TargetEventIdList")]
+        [Newtonsoft.Json.JsonProperty("TargetEventIdList")]
         public string[] TargetEventIdList{ get; set; }
 
         /// <summary>
         /// <p>加白IP列表 隔离时放通的ip列表</p>
         /// </summary>
-        [JsonProperty("WhiteIpList")]
+        [Newtonsoft.Json.JsonProperty("WhiteIpList")]
         public string[] WhiteIpList{ get; set; }
 
         /// <summary>
         /// <p>排除列表</p>
         /// </summary>
-        [JsonProperty("ExcludeIdList")]
+        [Newtonsoft.Json.JsonProperty("ExcludeIdList")]
         public string[] ExcludeIdList{ get; set; }
 
 

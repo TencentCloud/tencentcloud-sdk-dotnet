@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLogFilter : AbstractModel
+    public class AuditLogFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户端地址。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string[] Host{ get; set; }
 
         /// <summary>
         /// 用户名。
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string[] User{ get; set; }
 
         /// <summary>
         /// 执行时间。单位为：ms。表示筛选执行时间大于该值的审计日志。
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public ulong? ExecTime{ get; set; }
 
         /// <summary>
         /// 影响行数。表示筛选影响行数大于该值的审计日志。
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public ulong? AffectRows{ get; set; }
 
         /// <summary>
         /// 操作类型。
         /// </summary>
-        [JsonProperty("Atype")]
+        [Newtonsoft.Json.JsonProperty("Atype")]
         public string[] Atype{ get; set; }
 
         /// <summary>
         /// 执行结果。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string[] Result{ get; set; }
 
         /// <summary>
         /// 根据此关键字过滤日志
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public string[] Param{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductConf : AbstractModel
+    public class ProductConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -37,25 +35,25 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 15：Redis 6.2内存版（标准架构）。
         /// - 16：Redis 6.2内存版（集群架构）。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 产品名称。包括：Redis 主从版、CKV 主从版、CKV 集群版、Redis 单机版、Redis 集群版。
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// 购买时的最小数量。
         /// </summary>
-        [JsonProperty("MinBuyNum")]
+        [Newtonsoft.Json.JsonProperty("MinBuyNum")]
         public long? MinBuyNum{ get; set; }
 
         /// <summary>
         /// 购买时的最大数量。
         /// </summary>
-        [JsonProperty("MaxBuyNum")]
+        [Newtonsoft.Json.JsonProperty("MaxBuyNum")]
         public long? MaxBuyNum{ get; set; }
 
         /// <summary>
@@ -63,43 +61,43 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - true：售罄。
         /// - false：未售罄。
         /// </summary>
-        [JsonProperty("Saleout")]
+        [Newtonsoft.Json.JsonProperty("Saleout")]
         public bool? Saleout{ get; set; }
 
         /// <summary>
         /// 产品引擎。Redis 或者 CKV。
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// 兼容版本。包括：Redis-2.8、Redis-3.2、Redis-4.0、Redis-5.0、Redis-6.2。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 规格总大小，单位GB。
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public string[] TotalSize{ get; set; }
 
         /// <summary>
         /// 每个分片大小，单位GB。
         /// </summary>
-        [JsonProperty("ShardSize")]
+        [Newtonsoft.Json.JsonProperty("ShardSize")]
         public string[] ShardSize{ get; set; }
 
         /// <summary>
         /// 副本数量。
         /// </summary>
-        [JsonProperty("ReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNum")]
         public string[] ReplicaNum{ get; set; }
 
         /// <summary>
         /// 分片数量。
         /// </summary>
-        [JsonProperty("ShardNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNum")]
         public string[] ShardNum{ get; set; }
 
         /// <summary>
@@ -107,7 +105,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 1：包年包月。
         /// - 0：按量计费。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
@@ -115,7 +113,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - true：支持副本只读。
         /// - false：不支持。
         /// </summary>
-        [JsonProperty("EnableRepicaReadOnly")]
+        [Newtonsoft.Json.JsonProperty("EnableRepicaReadOnly")]
         [System.Obsolete]
         public bool? EnableRepicaReadOnly{ get; set; }
 
@@ -124,7 +122,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - true：支持副本只读。
         /// - false：不支持。
         /// </summary>
-        [JsonProperty("EnableReplicaReadOnly")]
+        [Newtonsoft.Json.JsonProperty("EnableReplicaReadOnly")]
         public bool? EnableReplicaReadOnly{ get; set; }
 
 

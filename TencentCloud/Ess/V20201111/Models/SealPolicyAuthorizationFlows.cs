@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SealPolicyAuthorizationFlows : AbstractModel
+    public class SealPolicyAuthorizationFlows : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>合同id列表，最大支持50个</p>
         /// </summary>
-        [JsonProperty("FlowIds")]
+        [Newtonsoft.Json.JsonProperty("FlowIds")]
         public string[] FlowIds{ get; set; }
 
         /// <summary>
         /// <p>合同组id列表， 最大支持10个<br>FlowGroupIds(合同组)与FlowIds(合同列表) 两个参数只能选择其中一个，两者同时传会提示参数错误。</p>
         /// </summary>
-        [JsonProperty("FlowGroupIds")]
+        [Newtonsoft.Json.JsonProperty("FlowGroupIds")]
         public string[] FlowGroupIds{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BankCardOCRRequest : AbstractModel
+    public class BankCardOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片的 Base64 值。要求图片经Base64编码后不超过 10M，分辨率建议500*800以上，支持PNG、JPG、JPEG、BMP格式。建议卡片部分占据图片2/3以上。图片的 ImageUrl、ImageBase64 必须提供一个，如果都提供，只使用 ImageUrl。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// 图片的 Url 地址。要求图片经Base64编码后不超过 10M，分辨率建议500*800以上，支持PNG、JPG、JPEG、BMP格式。建议卡片部分占据图片2/3以上。建议图片存储于腾讯云，可保障更高的下载速度和稳定性。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 是否返回预处理（精确剪裁对齐）后的银行卡图片数据，默认false。
         /// </summary>
-        [JsonProperty("RetBorderCutImage")]
+        [Newtonsoft.Json.JsonProperty("RetBorderCutImage")]
         public bool? RetBorderCutImage{ get; set; }
 
         /// <summary>
         /// 是否返回卡号的切图图片数据，默认false。
         /// </summary>
-        [JsonProperty("RetCardNoImage")]
+        [Newtonsoft.Json.JsonProperty("RetCardNoImage")]
         public bool? RetCardNoImage{ get; set; }
 
         /// <summary>
         /// 复印件检测开关，如果输入的图片是银行卡复印件图片则返回告警，默认false。
         /// </summary>
-        [JsonProperty("EnableCopyCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableCopyCheck")]
         public bool? EnableCopyCheck{ get; set; }
 
         /// <summary>
         /// 翻拍检测开关，如果输入的图片是银行卡翻拍图片则返回告警，默认false。
         /// </summary>
-        [JsonProperty("EnableReshootCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableReshootCheck")]
         public bool? EnableReshootCheck{ get; set; }
 
         /// <summary>
         /// 边框遮挡检测开关，如果输入的图片是银行卡边框被遮挡则返回告警，默认false。
         /// </summary>
-        [JsonProperty("EnableBorderCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableBorderCheck")]
         public bool? EnableBorderCheck{ get; set; }
 
         /// <summary>
         /// 是否返回图片质量分数（图片质量分数是评价一个图片的模糊程度的标准），默认false。
         /// </summary>
-        [JsonProperty("EnableQualityValue")]
+        [Newtonsoft.Json.JsonProperty("EnableQualityValue")]
         public bool? EnableQualityValue{ get; set; }
 
 

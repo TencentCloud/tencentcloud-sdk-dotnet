@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChunkConfigAsync : AbstractModel
+    public class ChunkConfigAsync : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最大分片长度
         /// </summary>
-        [JsonProperty("MaxChunkSize")]
+        [Newtonsoft.Json.JsonProperty("MaxChunkSize")]
         public long? MaxChunkSize{ get; set; }
 
 

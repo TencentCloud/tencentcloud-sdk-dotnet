@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyGroupInfo : AbstractModel
+    public class ProxyGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库代理组
         /// </summary>
-        [JsonProperty("ProxyGroup")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroup")]
         public ProxyGroup ProxyGroup{ get; set; }
 
         /// <summary>
         /// 数据库代理组读写分离信息
         /// </summary>
-        [JsonProperty("ProxyGroupRwInfo")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupRwInfo")]
         public ProxyGroupRwInfo ProxyGroupRwInfo{ get; set; }
 
         /// <summary>
         /// 数据库代理节点信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProxyNodes")]
+        [Newtonsoft.Json.JsonProperty("ProxyNodes")]
         public ProxyNodeInfo[] ProxyNodes{ get; set; }
 
         /// <summary>
         /// 数据库代理连接池信息
         /// </summary>
-        [JsonProperty("ConnectionPool")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPool")]
         public ProxyConnectionPoolInfo ConnectionPool{ get; set; }
 
         /// <summary>
         /// 数据库代理网络信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetAddrInfos")]
+        [Newtonsoft.Json.JsonProperty("NetAddrInfos")]
         public NetAddr[] NetAddrInfos{ get; set; }
 
         /// <summary>
         /// 数据库代理任务集
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public ObjectTask[] Tasks{ get; set; }
 
 

@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListConfigManualCalcValue : AbstractModel
+    public class DescribePolicyConditionListConfigManualCalcValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>默认值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
         /// <summary>
         /// <p>固定值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Fixed")]
+        [Newtonsoft.Json.JsonProperty("Fixed")]
         public string Fixed{ get; set; }
 
         /// <summary>
         /// <p>最大值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public string Max{ get; set; }
 
         /// <summary>
         /// <p>最小值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public string Min{ get; set; }
 
         /// <summary>
         /// <p>是否必须</p>
         /// </summary>
-        [JsonProperty("Need")]
+        [Newtonsoft.Json.JsonProperty("Need")]
         public bool? Need{ get; set; }
 
 

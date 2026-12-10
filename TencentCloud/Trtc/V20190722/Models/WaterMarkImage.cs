@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterMarkImage : AbstractModel
+    public class WaterMarkImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 下载的url地址， 只支持jpg, png, jpeg，大小限制不超过5M。注意，url必须携带格式后缀，url内只支持特定的字符串, 范围是a-z A-Z 0-9 '-', '.', '_', '~', ':', '/', '?', '#', '[', ']' '@', '!', '&', '(', ')', '*', '+', ',', '%', '='
         /// </summary>
-        [JsonProperty("WaterMarkUrl")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkUrl")]
         public string WaterMarkUrl{ get; set; }
 
         /// <summary>
         /// 画布上该画面左上角的 y 轴坐标，取值范围 [0, 2560]，不能超过画布的高。
         /// </summary>
-        [JsonProperty("Top")]
+        [Newtonsoft.Json.JsonProperty("Top")]
         public ulong? Top{ get; set; }
 
         /// <summary>
         /// 画布上该画面左上角的 x 轴坐标，取值范围 [0, 2560]，不能超过画布的宽。
         /// </summary>
-        [JsonProperty("Left")]
+        [Newtonsoft.Json.JsonProperty("Left")]
         public ulong? Left{ get; set; }
 
         /// <summary>
         /// 画布上该画面宽度的相对值，取值范围 [0, 2560]，与Left相加不应超过画布的宽。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// 画布上该画面高度的相对值，取值范围 [0, 2560]，与Top相加不应超过画布的高。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
 

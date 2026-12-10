@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Card : AbstractModel
+    public class Card : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>发卡行识别码卡号前6位</p><p>参数格式：符合ISO 13616-1标准</p>
         /// </summary>
-        [JsonProperty("CardBin")]
+        [Newtonsoft.Json.JsonProperty("CardBin")]
         public string CardBin{ get; set; }
 
         /// <summary>
         /// <p>发卡行识别码卡号后4位</p><p>参数格式：符合ISO 13616-1标准</p>
         /// </summary>
-        [JsonProperty("LastFourDigits")]
+        [Newtonsoft.Json.JsonProperty("LastFourDigits")]
         public string LastFourDigits{ get; set; }
 
         /// <summary>
         /// <p>发行国家</p>
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// <p>发行银行</p>
         /// </summary>
-        [JsonProperty("Bank")]
+        [Newtonsoft.Json.JsonProperty("Bank")]
         public string Bank{ get; set; }
 
         /// <summary>
         /// <p>支付卡类型</p><p>枚举值：</p><ul><li>credit： 信用卡</li><li>debit： 借记卡</li><li>charge： 签账卡</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>支付卡品牌</p>
         /// </summary>
-        [JsonProperty("Brand")]
+        [Newtonsoft.Json.JsonProperty("Brand")]
         public string Brand{ get; set; }
 
         /// <summary>
         /// <p>支付卡等级</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>持有者姓名</p>
         /// </summary>
-        [JsonProperty("HolderName")]
+        [Newtonsoft.Json.JsonProperty("HolderName")]
         public string HolderName{ get; set; }
 
         /// <summary>
         /// <p>过期日期</p><p>参数格式：YYYY-MM-DD</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
 

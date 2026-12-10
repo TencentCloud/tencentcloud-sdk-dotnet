@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBlockRuleRequest : AbstractModel
+    public class DeleteBlockRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 封禁规则名
         /// </summary>
-        [JsonProperty("BlockRuleName")]
+        [Newtonsoft.Json.JsonProperty("BlockRuleName")]
         public string BlockRuleName{ get; set; }
 
 

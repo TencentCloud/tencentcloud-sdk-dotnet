@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvoiceSealInfo : AbstractModel
+    public class InvoiceSealInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否有公司印章（0：没有，1：有）
         /// </summary>
-        [JsonProperty("CompanySealMark")]
+        [Newtonsoft.Json.JsonProperty("CompanySealMark")]
         public string CompanySealMark{ get; set; }
 
         /// <summary>
         /// 是否有监制印章（0：没有，1：有）
         /// </summary>
-        [JsonProperty("SupervisionSealMark")]
+        [Newtonsoft.Json.JsonProperty("SupervisionSealMark")]
         public string SupervisionSealMark{ get; set; }
 
         /// <summary>
         /// 公司印章信息
         /// </summary>
-        [JsonProperty("CompanySealMarkInfo")]
+        [Newtonsoft.Json.JsonProperty("CompanySealMarkInfo")]
         public string[] CompanySealMarkInfo{ get; set; }
 
         /// <summary>
         /// 监制印章信息
         /// </summary>
-        [JsonProperty("SupervisionSealMarkInfo")]
+        [Newtonsoft.Json.JsonProperty("SupervisionSealMarkInfo")]
         public string[] SupervisionSealMarkInfo{ get; set; }
 
 

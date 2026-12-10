@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tia.V20180226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstallAgentRequest : AbstractModel
+    public class InstallAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("Cluster")]
+        [Newtonsoft.Json.JsonProperty("Cluster")]
         public string Cluster{ get; set; }
 
         /// <summary>
         /// Agent版本, 用于私有集群的agent安装，默认为“private-training”
         /// </summary>
-        [JsonProperty("TiaVersion")]
+        [Newtonsoft.Json.JsonProperty("TiaVersion")]
         public string TiaVersion{ get; set; }
 
         /// <summary>
         /// 是否允许更新Agent
         /// </summary>
-        [JsonProperty("Update")]
+        [Newtonsoft.Json.JsonProperty("Update")]
         public bool? Update{ get; set; }
 
 

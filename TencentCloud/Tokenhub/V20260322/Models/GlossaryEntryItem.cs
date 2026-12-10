@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlossaryEntryItem : AbstractModel
+    public class GlossaryEntryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 术语条目 ID。
         /// </summary>
-        [JsonProperty("EntryId")]
+        [Newtonsoft.Json.JsonProperty("EntryId")]
         public string EntryId{ get; set; }
 
         /// <summary>
         /// 源语言术语。
         /// </summary>
-        [JsonProperty("SourceTerm")]
+        [Newtonsoft.Json.JsonProperty("SourceTerm")]
         public string SourceTerm{ get; set; }
 
         /// <summary>
         /// 目标语言术语。
         /// </summary>
-        [JsonProperty("TargetTerm")]
+        [Newtonsoft.Json.JsonProperty("TargetTerm")]
         public string TargetTerm{ get; set; }
 
         /// <summary>
         /// 更新时间。Unix 时间戳（毫秒）。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public long? UpdatedAt{ get; set; }
 
 

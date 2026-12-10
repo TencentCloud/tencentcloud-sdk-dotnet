@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailInformation : AbstractModel
+    public class DetailInformation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部位
         /// </summary>
-        [JsonProperty("Part")]
+        [Newtonsoft.Json.JsonProperty("Part")]
         public Part Part{ get; set; }
 
         /// <summary>
         /// 组织大小
         /// </summary>
-        [JsonProperty("TissueSizes")]
+        [Newtonsoft.Json.JsonProperty("TissueSizes")]
         public Size[] TissueSizes{ get; set; }
 
         /// <summary>
         /// 结节大小
         /// </summary>
-        [JsonProperty("TuberSizes")]
+        [Newtonsoft.Json.JsonProperty("TuberSizes")]
         public Size[] TuberSizes{ get; set; }
 
         /// <summary>
         /// 肿瘤大小
         /// </summary>
-        [JsonProperty("CancerSizes")]
+        [Newtonsoft.Json.JsonProperty("CancerSizes")]
         public Size[] CancerSizes{ get; set; }
 
         /// <summary>
         /// 组织学等级
         /// </summary>
-        [JsonProperty("HistologyLevel")]
+        [Newtonsoft.Json.JsonProperty("HistologyLevel")]
         public BaseInfo HistologyLevel{ get; set; }
 
         /// <summary>
         /// 组织学类型
         /// </summary>
-        [JsonProperty("HistologyType")]
+        [Newtonsoft.Json.JsonProperty("HistologyType")]
         public HistologyTypeV2 HistologyType{ get; set; }
 
         /// <summary>
         /// 侵犯
         /// </summary>
-        [JsonProperty("Invasive")]
+        [Newtonsoft.Json.JsonProperty("Invasive")]
         public InvasiveV2[] Invasive{ get; set; }
 
         /// <summary>
         /// pTNM
         /// </summary>
-        [JsonProperty("PTNM")]
+        [Newtonsoft.Json.JsonProperty("PTNM")]
         public PTNM PTNM{ get; set; }
 
         /// <summary>
         /// 浸润深度
         /// </summary>
-        [JsonProperty("InfiltrationDepth")]
+        [Newtonsoft.Json.JsonProperty("InfiltrationDepth")]
         public BaseInfo InfiltrationDepth{ get; set; }
 
         /// <summary>
         /// 结节数量
         /// </summary>
-        [JsonProperty("TuberNum")]
+        [Newtonsoft.Json.JsonProperty("TuberNum")]
         public BaseInfo TuberNum{ get; set; }
 
         /// <summary>
         /// 钙化
         /// </summary>
-        [JsonProperty("Calcification")]
+        [Newtonsoft.Json.JsonProperty("Calcification")]
         public BaseInfo Calcification{ get; set; }
 
         /// <summary>
         /// 坏死
         /// </summary>
-        [JsonProperty("Necrosis")]
+        [Newtonsoft.Json.JsonProperty("Necrosis")]
         public BaseInfo Necrosis{ get; set; }
 
         /// <summary>
         /// 异形
         /// </summary>
-        [JsonProperty("Abnormity")]
+        [Newtonsoft.Json.JsonProperty("Abnormity")]
         public BaseInfo Abnormity{ get; set; }
 
         /// <summary>
         /// 断链
         /// </summary>
-        [JsonProperty("Breaked")]
+        [Newtonsoft.Json.JsonProperty("Breaked")]
         public BaseInfo Breaked{ get; set; }
 
 

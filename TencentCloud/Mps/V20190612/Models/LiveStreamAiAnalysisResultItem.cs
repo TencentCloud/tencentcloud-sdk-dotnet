@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamAiAnalysisResultItem : AbstractModel
+    public class LiveStreamAiAnalysisResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Highlight ：集锦。</li>
         /// <li> Description：摘要。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -38,20 +36,20 @@ namespace TencentCloud.Mps.V20190612.Models
         /// SegmentRecognition 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SegmentResultSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentResultSet")]
         public SegmentRecognitionItem[] SegmentResultSet{ get; set; }
 
         /// <summary>
         /// 集锦结果，当Type 为 Highlight 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HighlightResultSet")]
+        [Newtonsoft.Json.JsonProperty("HighlightResultSet")]
         public MediaAiAnalysisHighlightItem[] HighlightResultSet{ get; set; }
 
         /// <summary>
         /// 摘要结果，当Type 为 Description 时有效。
         /// </summary>
-        [JsonProperty("DescriptionResult")]
+        [Newtonsoft.Json.JsonProperty("DescriptionResult")]
         public LiveAiAnalysisDescriptionItem DescriptionResult{ get; set; }
 
 

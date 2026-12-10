@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillType : AbstractModel
+    public class SkillType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("SkillName")]
+        [Newtonsoft.Json.JsonProperty("SkillName")]
         public string SkillName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("SkillVersion")]
+        [Newtonsoft.Json.JsonProperty("SkillVersion")]
         public string SkillVersion{ get; set; }
 
 

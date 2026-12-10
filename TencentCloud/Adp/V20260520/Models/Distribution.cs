@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Distribution : AbstractModel
+    public class Distribution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>该回复方式的调用次数</p>
         /// </summary>
-        [JsonProperty("CallCount")]
+        [Newtonsoft.Json.JsonProperty("CallCount")]
         public string CallCount{ get; set; }
 
         /// <summary>
         /// <p>该回复方式在总调用次数中的占比（百分比，0~100，保留两位小数；无数据时全为 0，有数据时各项之和为 100）</p>
         /// </summary>
-        [JsonProperty("Percentage")]
+        [Newtonsoft.Json.JsonProperty("Percentage")]
         public float? Percentage{ get; set; }
 
         /// <summary>
         /// <p>回复方式名称（已按请求语言国际化；i18n 缺失时兜底为 reply_method 的枚举名）</p>
         /// </summary>
-        [JsonProperty("ReplyName")]
+        [Newtonsoft.Json.JsonProperty("ReplyName")]
         public string ReplyName{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Btoe.V20210514.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAudioDepositRequest : AbstractModel
+    public class CreateAudioDepositRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存证名称(长度最大30)
         /// </summary>
-        [JsonProperty("EvidenceName")]
+        [Newtonsoft.Json.JsonProperty("EvidenceName")]
         public string EvidenceName{ get; set; }
 
         /// <summary>
         /// 数据Base64编码，大小不超过5M
         /// </summary>
-        [JsonProperty("FileContent")]
+        [Newtonsoft.Json.JsonProperty("FileContent")]
         public string FileContent{ get; set; }
 
         /// <summary>
         /// 带后缀的文件名称，如music.mp3
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件hash
         /// </summary>
-        [JsonProperty("EvidenceHash")]
+        [Newtonsoft.Json.JsonProperty("EvidenceHash")]
         public string EvidenceHash{ get; set; }
 
         /// <summary>
         /// 业务ID 透传 长度最大不超过64
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
         /// <summary>
         /// 算法类型 0 SM3, 1 SHA256, 2 SHA384 默认0
         /// </summary>
-        [JsonProperty("HashType")]
+        [Newtonsoft.Json.JsonProperty("HashType")]
         public ulong? HashType{ get; set; }
 
         /// <summary>
         /// 存证描述
         /// </summary>
-        [JsonProperty("EvidenceDescription")]
+        [Newtonsoft.Json.JsonProperty("EvidenceDescription")]
         public string EvidenceDescription{ get; set; }
 
 

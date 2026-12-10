@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginSummary : AbstractModel
+    public class PluginSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 插件个数。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 插件详情。
         /// </summary>
-        [JsonProperty("PluginSet")]
+        [Newtonsoft.Json.JsonProperty("PluginSet")]
         public Plugin[] PluginSet{ get; set; }
 
 

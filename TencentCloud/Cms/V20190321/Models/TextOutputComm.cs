@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextOutputComm : AbstractModel
+    public class TextOutputComm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接口唯一ID，旁路调用接口返回有该字段，标识唯一接口
         /// </summary>
-        [JsonProperty("BUCtrlID")]
+        [Newtonsoft.Json.JsonProperty("BUCtrlID")]
         public long? BUCtrlID{ get; set; }
 
         /// <summary>
         /// 消息发送时间
         /// </summary>
-        [JsonProperty("SendTime")]
+        [Newtonsoft.Json.JsonProperty("SendTime")]
         public long? SendTime{ get; set; }
 
         /// <summary>
         /// 接入业务的唯一ID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// 请求字段里的Common.Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public long? Uin{ get; set; }
 
 

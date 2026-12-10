@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranslateConfigureInfo : AbstractModel
+    public class TranslateConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>ON：开启智能语音翻译任务；</li>
         /// <li>OFF：关闭智能语音翻译任务。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 视频源语言。
         /// </summary>
-        [JsonProperty("SourceLanguage")]
+        [Newtonsoft.Json.JsonProperty("SourceLanguage")]
         public string SourceLanguage{ get; set; }
 
         /// <summary>
         /// 翻译目标语言。
         /// </summary>
-        [JsonProperty("DestinationLanguage")]
+        [Newtonsoft.Json.JsonProperty("DestinationLanguage")]
         public string DestinationLanguage{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>vtt：生成 WebVTT 字幕文件。</li>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubtitleFormat")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormat")]
         public string SubtitleFormat{ get; set; }
 
 

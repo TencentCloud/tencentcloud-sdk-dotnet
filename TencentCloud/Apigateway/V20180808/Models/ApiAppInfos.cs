@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiAppInfos : AbstractModel
+    public class ApiAppInfos : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用数量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 应用信息数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiAppSet")]
+        [Newtonsoft.Json.JsonProperty("ApiAppSet")]
         public ApiAppInfo[] ApiAppSet{ get; set; }
 
 

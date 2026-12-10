@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveDomainsRequest : AbstractModel
+    public class DescribeLiveDomainsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名状态过滤。0-停用，1-启用。
         /// </summary>
-        [JsonProperty("DomainStatus")]
+        [Newtonsoft.Json.JsonProperty("DomainStatus")]
         public ulong? DomainStatus{ get; set; }
 
         /// <summary>
         /// 域名类型过滤。0-推流，1-播放。
         /// </summary>
-        [JsonProperty("DomainType")]
+        [Newtonsoft.Json.JsonProperty("DomainType")]
         public ulong? DomainType{ get; set; }
 
         /// <summary>
         /// 分页大小，范围：10~100。默认10。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 取第几页，范围：1~100000。默认1。
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// 0 普通直播 1慢直播 默认0。
         /// </summary>
-        [JsonProperty("IsDelayLive")]
+        [Newtonsoft.Json.JsonProperty("IsDelayLive")]
         public ulong? IsDelayLive{ get; set; }
 
         /// <summary>
         /// 域名前缀。
         /// </summary>
-        [JsonProperty("DomainPrefix")]
+        [Newtonsoft.Json.JsonProperty("DomainPrefix")]
         public string DomainPrefix{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2: 全球。
         /// 3: 海外。
         /// </summary>
-        [JsonProperty("PlayType")]
+        [Newtonsoft.Json.JsonProperty("PlayType")]
         public ulong? PlayType{ get; set; }
 
 

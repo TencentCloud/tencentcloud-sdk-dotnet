@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentAppSecretKeyVO : AbstractModel
+    public class AgentAppSecretKeyVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// secret id
         /// </summary>
-        [JsonProperty("SecretID")]
+        [Newtonsoft.Json.JsonProperty("SecretID")]
         public string SecretID{ get; set; }
 
         /// <summary>
         /// secret key
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
 

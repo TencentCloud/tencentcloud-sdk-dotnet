@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCancelFlowsTaskResponse : AbstractModel
+    public class DescribeCancelFlowsTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>批量撤销任务编号，为32位字符串。</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务状态，需要关注的状态<ul><li><strong>PROCESSING</strong>  - 任务执行中</li><li><strong>END</strong> - 任务处理完成</li><li><strong>TIMEOUT</strong> 任务超时未处理完成，用户未在批量撤销链接有效期内操作</li></ul></p>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>批量撤销成功的签署流程编号</p>
         /// </summary>
-        [JsonProperty("SuccessFlowIds")]
+        [Newtonsoft.Json.JsonProperty("SuccessFlowIds")]
         public string[] SuccessFlowIds{ get; set; }
 
         /// <summary>
         /// <p>批量撤销失败的签署流程信息</p>
         /// </summary>
-        [JsonProperty("FailureFlows")]
+        [Newtonsoft.Json.JsonProperty("FailureFlows")]
         public CancelFailureFlow[] FailureFlows{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

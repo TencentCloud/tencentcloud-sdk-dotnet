@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodAffinityTerm : AbstractModel
+    public class PodAffinityTerm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标签选择器</p>
         /// </summary>
-        [JsonProperty("LabelSelector")]
+        [Newtonsoft.Json.JsonProperty("LabelSelector")]
         public LabelSelector LabelSelector{ get; set; }
 
         /// <summary>
         /// <p>命名空间列表</p>
         /// </summary>
-        [JsonProperty("Namespaces")]
+        [Newtonsoft.Json.JsonProperty("Namespaces")]
         public string[] Namespaces{ get; set; }
 
         /// <summary>
         /// <p>拓扑域键</p>
         /// </summary>
-        [JsonProperty("TopologyKey")]
+        [Newtonsoft.Json.JsonProperty("TopologyKey")]
         public string TopologyKey{ get; set; }
 
         /// <summary>
         /// <p>命名空间选择器</p>
         /// </summary>
-        [JsonProperty("NamespaceSelector")]
+        [Newtonsoft.Json.JsonProperty("NamespaceSelector")]
         public LabelSelector NamespaceSelector{ get; set; }
 
 

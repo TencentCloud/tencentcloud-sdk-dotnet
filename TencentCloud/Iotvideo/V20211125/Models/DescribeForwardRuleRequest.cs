@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeForwardRuleRequest : AbstractModel
+    public class DescribeForwardRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductID")]
+        [Newtonsoft.Json.JsonProperty("ProductID")]
         public string ProductID{ get; set; }
 
         /// <summary>
         /// 控制台Skey
         /// </summary>
-        [JsonProperty("Skey")]
+        [Newtonsoft.Json.JsonProperty("Skey")]
         public string Skey{ get; set; }
 
         /// <summary>
         /// 队列类型，0：CMQ，1：Ckafka
         /// </summary>
-        [JsonProperty("QueueType")]
+        [Newtonsoft.Json.JsonProperty("QueueType")]
         public ulong? QueueType{ get; set; }
 
         /// <summary>
         /// 临时密钥
         /// </summary>
-        [JsonProperty("Consecretid")]
+        [Newtonsoft.Json.JsonProperty("Consecretid")]
         public string Consecretid{ get; set; }
 
 

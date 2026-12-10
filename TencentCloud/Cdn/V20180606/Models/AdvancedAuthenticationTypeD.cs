@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedAuthenticationTypeD : AbstractModel
+    public class AdvancedAuthenticationTypeD : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用于计算签名的密钥，只允许字母和数字，长度6-32字节。
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// 备份密钥，当使用SecretKey鉴权失败时会使用该密钥重新鉴权。
         /// </summary>
-        [JsonProperty("BackupSecretKey")]
+        [Newtonsoft.Json.JsonProperty("BackupSecretKey")]
         public string BackupSecretKey{ get; set; }
 
         /// <summary>
         /// uri串中签名的字段名，字母，数字或下划线构成，同时必须以字母开头。
         /// </summary>
-        [JsonProperty("SignParam")]
+        [Newtonsoft.Json.JsonProperty("SignParam")]
         public string SignParam{ get; set; }
 
         /// <summary>
         /// uri串中时间的字段名，字母，数字或下划线构成，同时必须以字母开头。
         /// </summary>
-        [JsonProperty("TimeParam")]
+        [Newtonsoft.Json.JsonProperty("TimeParam")]
         public string TimeParam{ get; set; }
 
         /// <summary>
         /// 过期时间，单位秒。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 时间格式，dec，hex分别表示十进制，十六进制。
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
 

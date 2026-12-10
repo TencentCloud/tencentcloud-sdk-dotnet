@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sts.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryApiKeyRequest : AbstractModel
+    public class QueryApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待查询的账号uin(不填默认查当前账号uin)
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public ulong? TargetUin{ get; set; }
 
 

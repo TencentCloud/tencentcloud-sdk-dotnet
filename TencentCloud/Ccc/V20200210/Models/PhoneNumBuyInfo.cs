@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhoneNumBuyInfo : AbstractModel
+    public class PhoneNumBuyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 电话号码
         /// </summary>
-        [JsonProperty("PhoneNum")]
+        [Newtonsoft.Json.JsonProperty("PhoneNum")]
         public string PhoneNum{ get; set; }
 
         /// <summary>
         /// 号码类型，0-固话|1-虚商号码|2-运营商号码|3-400号码
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 号码呼叫类型，1-呼入|2-呼出|3-呼入呼出
         /// </summary>
-        [JsonProperty("CallType")]
+        [Newtonsoft.Json.JsonProperty("CallType")]
         public long? CallType{ get; set; }
 
         /// <summary>
         /// 购买时间戳
         /// </summary>
-        [JsonProperty("BuyTime")]
+        [Newtonsoft.Json.JsonProperty("BuyTime")]
         public long? BuyTime{ get; set; }
 
         /// <summary>
         /// 截止时间戳
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 号码状态，1正常|2欠费停用|4管理员停用|5违规停用
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
 

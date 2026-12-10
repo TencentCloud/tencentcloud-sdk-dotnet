@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTableGroupRequest : AbstractModel
+    public class CreateTableGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表格组所属集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 表格组名称，可以采用中文、英文或数字字符，最大长度32个字符
         /// </summary>
-        [JsonProperty("TableGroupName")]
+        [Newtonsoft.Json.JsonProperty("TableGroupName")]
         public string TableGroupName{ get; set; }
 
         /// <summary>
         /// 表格组ID，可以由用户指定，但在同一个集群内不能重复，如果不指定则采用自增的模式
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// 表格组标签列表
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public TagInfoUnit[] ResourceTags{ get; set; }
 
 

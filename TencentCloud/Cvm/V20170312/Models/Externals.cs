@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Externals : AbstractModel
+    public class Externals : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 释放地址
         /// </summary>
-        [JsonProperty("ReleaseAddress")]
+        [Newtonsoft.Json.JsonProperty("ReleaseAddress")]
         public bool? ReleaseAddress{ get; set; }
 
         /// <summary>
         /// 不支持的网络类型，取值范围：<br><li>BASIC：基础网络</li><li>VPC1.0：私有网络VPC1.0</li>
         /// </summary>
-        [JsonProperty("UnsupportNetworks")]
+        [Newtonsoft.Json.JsonProperty("UnsupportNetworks")]
         public string[] UnsupportNetworks{ get; set; }
 
         /// <summary>
         /// HDD本地存储属性
         /// </summary>
-        [JsonProperty("StorageBlockAttr")]
+        [Newtonsoft.Json.JsonProperty("StorageBlockAttr")]
         public StorageBlock StorageBlockAttr{ get; set; }
 
 

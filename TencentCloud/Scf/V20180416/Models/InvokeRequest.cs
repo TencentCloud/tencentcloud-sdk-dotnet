@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvokeRequest : AbstractModel
+    public class InvokeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 函数名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 同步调用请使用[同步 Invoke 调用接口](https://cloud.tencent.com/document/product/583/58400) 或填写同步调用参数 RequestResponse ，建议使用同步调用接口以获取最佳性能；异步调用填写 Event；默认为同步。接口超时时间为 300s，更长超时时间请使用异步调用。
         /// </summary>
-        [JsonProperty("InvocationType")]
+        [Newtonsoft.Json.JsonProperty("InvocationType")]
         public string InvocationType{ get; set; }
 
         /// <summary>
         /// 触发函数的版本号或别名，默认值为 $LATEST
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// 运行函数时的参数，以json格式传入，同步调用最大支持 6MB，异步调用最大支持 128 KB。该字段信息对应函数 [event 入参](https://cloud.tencent.com/document/product/583/9210#.E5.87.BD.E6.95.B0.E5.85.A5.E5.8F.82.3Ca-id.3D.22input.22.3E.3C.2Fa.3E)。
         /// </summary>
-        [JsonProperty("ClientContext")]
+        [Newtonsoft.Json.JsonProperty("ClientContext")]
         public string ClientContext{ get; set; }
 
         /// <summary>
         /// 异步调用该字段返回为空。
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 函数灰度流量控制调用，以json格式传入，例如{"k":"v"}，注意kv都需要是字符串类型，最大支持的参数长度是1024字节
         /// </summary>
-        [JsonProperty("RoutingKey")]
+        [Newtonsoft.Json.JsonProperty("RoutingKey")]
         public string RoutingKey{ get; set; }
 
 

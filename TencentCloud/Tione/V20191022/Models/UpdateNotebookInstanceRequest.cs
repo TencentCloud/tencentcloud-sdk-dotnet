@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateNotebookInstanceRequest : AbstractModel
+    public class UpdateNotebookInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Notebook实例名称
         /// 规则：“^\[a-zA-Z0-9\](-\*\[a-zA-Z0-9\])\*$”
         /// </summary>
-        [JsonProperty("NotebookInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NotebookInstanceName")]
         public string NotebookInstanceName{ get; set; }
 
         /// <summary>
         /// 角色的资源描述
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
         /// Root访问权限
         /// </summary>
-        [JsonProperty("RootAccess")]
+        [Newtonsoft.Json.JsonProperty("RootAccess")]
         public string RootAccess{ get; set; }
 
         /// <summary>
         /// 数据卷大小(GB)
         /// </summary>
-        [JsonProperty("VolumeSizeInGB")]
+        [Newtonsoft.Json.JsonProperty("VolumeSizeInGB")]
         public ulong? VolumeSizeInGB{ get; set; }
 
         /// <summary>
         /// 算力资源类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// notebook生命周期脚本名称
         /// </summary>
-        [JsonProperty("LifecycleScriptsName")]
+        [Newtonsoft.Json.JsonProperty("LifecycleScriptsName")]
         public string LifecycleScriptsName{ get; set; }
 
         /// <summary>
         /// 是否解绑生命周期脚本，默认 false。
         /// 该值为true时，LifecycleScriptsName将被忽略
         /// </summary>
-        [JsonProperty("DisassociateLifecycleScript")]
+        [Newtonsoft.Json.JsonProperty("DisassociateLifecycleScript")]
         public bool? DisassociateLifecycleScript{ get; set; }
 
         /// <summary>
         /// 默认存储库名称
         /// 可以是已创建的存储库名称或者已https://开头的公共git库
         /// </summary>
-        [JsonProperty("DefaultCodeRepository")]
+        [Newtonsoft.Json.JsonProperty("DefaultCodeRepository")]
         public string DefaultCodeRepository{ get; set; }
 
         /// <summary>
         /// 其他存储库列表
         /// 每个元素可以是已创建的存储库名称或者已https://开头的公共git库
         /// </summary>
-        [JsonProperty("AdditionalCodeRepositories")]
+        [Newtonsoft.Json.JsonProperty("AdditionalCodeRepositories")]
         public string[] AdditionalCodeRepositories{ get; set; }
 
         /// <summary>
         /// 是否取消关联默认存储库，默认false
         /// 该值为true时，DefaultCodeRepository将被忽略
         /// </summary>
-        [JsonProperty("DisassociateDefaultCodeRepository")]
+        [Newtonsoft.Json.JsonProperty("DisassociateDefaultCodeRepository")]
         public bool? DisassociateDefaultCodeRepository{ get; set; }
 
         /// <summary>
         /// 是否取消关联其他存储库，默认false
         /// 该值为true时，AdditionalCodeRepositories将被忽略
         /// </summary>
-        [JsonProperty("DisassociateAdditionalCodeRepositories")]
+        [Newtonsoft.Json.JsonProperty("DisassociateAdditionalCodeRepositories")]
         public bool? DisassociateAdditionalCodeRepositories{ get; set; }
 
         /// <summary>
         /// 已弃用，请使用ClsConfig配置。是否开启CLS日志服务，可取值Enabled/Disabled
         /// </summary>
-        [JsonProperty("ClsAccess")]
+        [Newtonsoft.Json.JsonProperty("ClsAccess")]
         public string ClsAccess{ get; set; }
 
         /// <summary>
@@ -107,19 +105,19 @@ namespace TencentCloud.Tione.V20191022.Models
         /// 取值为Disabled的时候StoppingCondition将被忽略
         /// 取值为Enabled的时候读取StoppingCondition作为自动停止的配置
         /// </summary>
-        [JsonProperty("AutoStopping")]
+        [Newtonsoft.Json.JsonProperty("AutoStopping")]
         public string AutoStopping{ get; set; }
 
         /// <summary>
         /// 自动停止配置，只在AutoStopping为Enabled的时候生效
         /// </summary>
-        [JsonProperty("StoppingCondition")]
+        [Newtonsoft.Json.JsonProperty("StoppingCondition")]
         public StoppingCondition StoppingCondition{ get; set; }
 
         /// <summary>
         /// 接入日志的配置，默认使用免费日志服务。
         /// </summary>
-        [JsonProperty("ClsConfig")]
+        [Newtonsoft.Json.JsonProperty("ClsConfig")]
         public ClsConfig ClsConfig{ get; set; }
 
 

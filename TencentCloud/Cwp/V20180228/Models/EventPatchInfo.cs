@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventPatchInfo : AbstractModel
+    public class EventPatchInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 补丁名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 补丁编号
         /// </summary>
-        [JsonProperty("KbNo")]
+        [Newtonsoft.Json.JsonProperty("KbNo")]
         public string KbNo{ get; set; }
 
         /// <summary>
         /// 披露时间
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// 影响主机数量
         /// </summary>
-        [JsonProperty("EffectHostCount")]
+        [Newtonsoft.Json.JsonProperty("EffectHostCount")]
         public ulong? EffectHostCount{ get; set; }
 
         /// <summary>
         /// 关联的漏洞数
         /// </summary>
-        [JsonProperty("RelateVulCount")]
+        [Newtonsoft.Json.JsonProperty("RelateVulCount")]
         public ulong? RelateVulCount{ get; set; }
 
         /// <summary>
         /// 关联的漏洞编号数组
         /// </summary>
-        [JsonProperty("RelateVulList")]
+        [Newtonsoft.Json.JsonProperty("RelateVulList")]
         public string[] RelateVulList{ get; set; }
 
         /// <summary>
         /// 是否为最新披露，0否，1是，默认为否
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public long? IsNew{ get; set; }
 
         /// <summary>
         /// 最后扫描时间
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// 0待处理,1忽略,3修复
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 安装该kb的前置条件，一般为其他kb，且可能有多个，kb之间用", "分隔
         /// </summary>
-        [JsonProperty("KbPreCondition")]
+        [Newtonsoft.Json.JsonProperty("KbPreCondition")]
         public string KbPreCondition{ get; set; }
 
         /// <summary>
         /// 该kb关联的windows product名称
         /// </summary>
-        [JsonProperty("RelatedProduct")]
+        [Newtonsoft.Json.JsonProperty("RelatedProduct")]
         public string RelatedProduct{ get; set; }
 
         /// <summary>
         /// 补丁id
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public ulong? KbId{ get; set; }
 
         /// <summary>
         /// 相关kb事件的id集合
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string Ids{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationSecureInput : AbstractModel
+    public class ConversationSecureInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>安全输入组件标题</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>安全输入项</p>
         /// </summary>
-        [JsonProperty("ItemList")]
+        [Newtonsoft.Json.JsonProperty("ItemList")]
         public ConversationSecureInputItem[] ItemList{ get; set; }
 
 

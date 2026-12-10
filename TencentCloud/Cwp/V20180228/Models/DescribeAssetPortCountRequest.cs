@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetPortCountRequest : AbstractModel
+    public class DescribeAssetPortCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 搜索条件：返回指定端口号数据
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
 

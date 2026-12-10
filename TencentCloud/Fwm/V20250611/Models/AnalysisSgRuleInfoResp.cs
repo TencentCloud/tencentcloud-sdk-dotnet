@@ -17,216 +17,214 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalysisSgRuleInfoResp : AbstractModel
+    public class AnalysisSgRuleInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则id  等同RuleUuid</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>规则Id</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>排序</p>
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public long? OrderIndex{ get; set; }
 
         /// <summary>
         /// <p>云防排序</p>
         /// </summary>
-        [JsonProperty("CfwOrderIndex")]
+        [Newtonsoft.Json.JsonProperty("CfwOrderIndex")]
         public long? CfwOrderIndex{ get; set; }
 
         /// <summary>
         /// <p>源规则内容</p>
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// <p>源规则类型<br>取值范围 0/1/2/3/4/5/6/7/8/9<br>0表示ip(net),<br>1表示VPC实例(instance)<br>2表示子网实例(instance)<br>3表示CVM实例(instance)<br>4表示CLB实例(instance)<br>5表示ENI实例(instance)<br>6表示数据库实例(instance)<br>7表示模板(template)<br>8表示标签(tag)<br>9表示地域(region)</p><p>枚举值：</p><ul><li>0： IP / CIDR</li><li>1： VPC 实例</li><li>2： 子网 </li><li>3： CVM 实例</li><li>4： CLB 实例</li><li>5： ENI（弹性网卡）实例</li><li>6： CDB（云数据库）实例</li><li>7： 参数模板</li><li>8： 标签</li><li>9： 地域</li></ul>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }
 
         /// <summary>
         /// <p>目的规则内容</p>
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
         /// <p>目的规则类型<br>取值范围 0/1/2/3/4/5/6/7/8/9/100<br>0表示ip(net),<br>1表示VPC实例(instance)<br>2表示子网实例(instance)<br>3表示CVM实例(instance)<br>4表示CLB实例(instance)<br>5表示ENI实例(instance)<br>6表示数据库实例(instance)<br>7表示模板(template)<br>8表示标签(tag)<br>9表示地域(region)<br>100表示资产分组(resourcegroup)</p><p>枚举值：</p><ul><li>0： IP / CIDR</li><li>1： VPC 实例</li><li>2： 子网 </li><li>3： CVM 实例</li><li>4： CLB 实例</li><li>5： ENI（弹性网卡）实例</li><li>6： CDB（云数据库）实例</li><li>7： 参数模板</li><li>8： 标签</li><li>9： 地域</li></ul>
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public long? TargetType{ get; set; }
 
         /// <summary>
         /// <p>协议名称<br>取值范围:TCP/ANY/ICMP/UDP<br>ANY:表示所有</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>端口</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// <p>规则策略<br>取值范围:1/2<br>1:阻断<br>2:放行</p>
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public long? Strategy{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>服务模板id</p>
         /// </summary>
-        [JsonProperty("ServiceTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateId")]
         public string ServiceTemplateId{ get; set; }
 
         /// <summary>
         /// <p>源资产名称</p>
         /// </summary>
-        [JsonProperty("SouInstanceName")]
+        [Newtonsoft.Json.JsonProperty("SouInstanceName")]
         public string SouInstanceName{ get; set; }
 
         /// <summary>
         /// <p>源资产公网ip</p>
         /// </summary>
-        [JsonProperty("SouPublicIp")]
+        [Newtonsoft.Json.JsonProperty("SouPublicIp")]
         public string SouPublicIp{ get; set; }
 
         /// <summary>
         /// <p>源资产内网ip</p>
         /// </summary>
-        [JsonProperty("SouPrivateIp")]
+        [Newtonsoft.Json.JsonProperty("SouPrivateIp")]
         public string SouPrivateIp{ get; set; }
 
         /// <summary>
         /// <p>源资产网段信息</p>
         /// </summary>
-        [JsonProperty("SouCidr")]
+        [Newtonsoft.Json.JsonProperty("SouCidr")]
         public string SouCidr{ get; set; }
 
         /// <summary>
         /// <p>源模板名称</p>
         /// </summary>
-        [JsonProperty("SouParameterName")]
+        [Newtonsoft.Json.JsonProperty("SouParameterName")]
         public string SouParameterName{ get; set; }
 
         /// <summary>
         /// <p>目的资产名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>目的资产公网ip</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>目的资产内网ip</p>
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// <p>目的资产网段信息</p>
         /// </summary>
-        [JsonProperty("Cidr")]
+        [Newtonsoft.Json.JsonProperty("Cidr")]
         public string Cidr{ get; set; }
 
         /// <summary>
         /// <p>目的模板名称</p>
         /// </summary>
-        [JsonProperty("ParameterName")]
+        [Newtonsoft.Json.JsonProperty("ParameterName")]
         public string ParameterName{ get; set; }
 
         /// <summary>
         /// <p>端口模板名称</p>
         /// </summary>
-        [JsonProperty("ProtocolPortName")]
+        [Newtonsoft.Json.JsonProperty("ProtocolPortName")]
         public string ProtocolPortName{ get; set; }
 
         /// <summary>
         /// <p>域名解析的IP统计</p>
         /// </summary>
-        [JsonProperty("DnsParseCount")]
+        [Newtonsoft.Json.JsonProperty("DnsParseCount")]
         public SgDnsParseCount DnsParseCount{ get; set; }
 
         /// <summary>
         /// <p>规则生效范围</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// <p>分区：<br>1防火墙管理最前分区<br>2是云防规则<br>3防火墙管理最后分区</p>
         /// </summary>
-        [JsonProperty("RulePartition")]
+        [Newtonsoft.Json.JsonProperty("RulePartition")]
         public long? RulePartition{ get; set; }
 
         /// <summary>
         /// <p>规则组Id</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>规则组名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>规则组内规则id</p>
         /// </summary>
-        [JsonProperty("GroupRuleId")]
+        [Newtonsoft.Json.JsonProperty("GroupRuleId")]
         public string GroupRuleId{ get; set; }
 
         /// <summary>
         /// <p>策略Id</p>
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }
 
         /// <summary>
         /// <p>ip类型</p>
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
         /// <summary>
         /// <p>成员信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BelongMember")]
+        [Newtonsoft.Json.JsonProperty("BelongMember")]
         public MemberInfo BelongMember{ get; set; }
 
 

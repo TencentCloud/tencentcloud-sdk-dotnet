@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteKnowledgeDocumentSetRsp : AbstractModel
+    public class DeleteKnowledgeDocumentSetRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除文档数量。
         /// </summary>
-        [JsonProperty("AffectedCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedCount")]
         public long? AffectedCount{ get; set; }
 
 

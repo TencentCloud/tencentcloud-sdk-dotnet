@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectDirRelatedServer : AbstractModel
+    public class ProtectDirRelatedServer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 服务器名称
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 服务器IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 服务器系统
         /// </summary>
-        [JsonProperty("MachineOs")]
+        [Newtonsoft.Json.JsonProperty("MachineOs")]
         public string MachineOs{ get; set; }
 
         /// <summary>
         /// 关联目录数
         /// </summary>
-        [JsonProperty("RelateDirNum")]
+        [Newtonsoft.Json.JsonProperty("RelateDirNum")]
         public ulong? RelateDirNum{ get; set; }
 
         /// <summary>
         /// 防护状态
         /// </summary>
-        [JsonProperty("ProtectStatus")]
+        [Newtonsoft.Json.JsonProperty("ProtectStatus")]
         public ulong? ProtectStatus{ get; set; }
 
         /// <summary>
         /// 防护开关
         /// </summary>
-        [JsonProperty("ProtectSwitch")]
+        [Newtonsoft.Json.JsonProperty("ProtectSwitch")]
         public ulong? ProtectSwitch{ get; set; }
 
         /// <summary>
         /// 自动恢复开关
         /// </summary>
-        [JsonProperty("AutoRestoreSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoRestoreSwitchStatus")]
         public ulong? AutoRestoreSwitchStatus{ get; set; }
 
         /// <summary>
         /// 服务器唯一ID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 是否已经授权
         /// </summary>
-        [JsonProperty("Authorization")]
+        [Newtonsoft.Json.JsonProperty("Authorization")]
         public bool? Authorization{ get; set; }
 
         /// <summary>
         /// 异常状态
         /// </summary>
-        [JsonProperty("Exception")]
+        [Newtonsoft.Json.JsonProperty("Exception")]
         public ulong? Exception{ get; set; }
 
         /// <summary>
         /// 过渡进度
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// 异常信息
         /// </summary>
-        [JsonProperty("ExceptionMessage")]
+        [Newtonsoft.Json.JsonProperty("ExceptionMessage")]
         public string ExceptionMessage{ get; set; }
 
         /// <summary>
         /// 主机额外信息
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
 

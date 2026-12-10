@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WhiteListRegexpExpressionInfo : AbstractModel
+    public class WhiteListRegexpExpressionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 或 (OR)
         /// 非 (NOT)
         /// </summary>
-        [JsonProperty("LogicSymbol")]
+        [Newtonsoft.Json.JsonProperty("LogicSymbol")]
         public string LogicSymbol{ get; set; }
 
         /// <summary>
         /// 匹配字段
         /// </summary>
-        [JsonProperty("MatchField")]
+        [Newtonsoft.Json.JsonProperty("MatchField")]
         public string MatchField{ get; set; }
 
         /// <summary>
         /// 匹配内容
         /// </summary>
-        [JsonProperty("MatchContent")]
+        [Newtonsoft.Json.JsonProperty("MatchContent")]
         public string MatchContent{ get; set; }
 
 

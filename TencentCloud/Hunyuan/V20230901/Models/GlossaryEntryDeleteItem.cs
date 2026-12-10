@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlossaryEntryDeleteItem : AbstractModel
+    public class GlossaryEntryDeleteItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 术语条目 ID
         /// </summary>
-        [JsonProperty("EntryId")]
+        [Newtonsoft.Json.JsonProperty("EntryId")]
         public string EntryId{ get; set; }
 
 

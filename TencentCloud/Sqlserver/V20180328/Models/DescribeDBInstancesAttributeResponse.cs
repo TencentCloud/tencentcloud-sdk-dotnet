@@ -17,126 +17,124 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstancesAttributeResponse : AbstractModel
+    public class DescribeDBInstancesAttributeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 定期备份状态 enable-开启，disable-关闭
         /// </summary>
-        [JsonProperty("RegularBackupEnable")]
+        [Newtonsoft.Json.JsonProperty("RegularBackupEnable")]
         public string RegularBackupEnable{ get; set; }
 
         /// <summary>
         /// 定期备份保留天数 [90 - 3650]天
         /// </summary>
-        [JsonProperty("RegularBackupSaveDays")]
+        [Newtonsoft.Json.JsonProperty("RegularBackupSaveDays")]
         public ulong? RegularBackupSaveDays{ get; set; }
 
         /// <summary>
         /// 定期备份策略 years-每年，quarters-每季度，months-每月
         /// </summary>
-        [JsonProperty("RegularBackupStrategy")]
+        [Newtonsoft.Json.JsonProperty("RegularBackupStrategy")]
         public string RegularBackupStrategy{ get; set; }
 
         /// <summary>
         /// 定期备份保留个数
         /// </summary>
-        [JsonProperty("RegularBackupCounts")]
+        [Newtonsoft.Json.JsonProperty("RegularBackupCounts")]
         public ulong? RegularBackupCounts{ get; set; }
 
         /// <summary>
         /// 定期备份开始日期，格式-YYYY-MM-DD 默认当前日期
         /// </summary>
-        [JsonProperty("RegularBackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("RegularBackupStartTime")]
         public string RegularBackupStartTime{ get; set; }
 
         /// <summary>
         /// 阻塞进程阈值，单位毫秒
         /// </summary>
-        [JsonProperty("BlockedThreshold")]
+        [Newtonsoft.Json.JsonProperty("BlockedThreshold")]
         public long? BlockedThreshold{ get; set; }
 
         /// <summary>
         /// 慢SQL、阻塞、死锁扩展事件文件保留时长
         /// </summary>
-        [JsonProperty("EventSaveDays")]
+        [Newtonsoft.Json.JsonProperty("EventSaveDays")]
         public long? EventSaveDays{ get; set; }
 
         /// <summary>
         /// TDE透明数据加密配置
         /// </summary>
-        [JsonProperty("TDEConfig")]
+        [Newtonsoft.Json.JsonProperty("TDEConfig")]
         public TDEConfigAttribute TDEConfig{ get; set; }
 
         /// <summary>
         /// SSL加密
         /// </summary>
-        [JsonProperty("SSLConfig")]
+        [Newtonsoft.Json.JsonProperty("SSLConfig")]
         public SSLConfig SSLConfig{ get; set; }
 
         /// <summary>
         /// 双节点备机只读信息
         /// </summary>
-        [JsonProperty("DrReadableInfo")]
+        [Newtonsoft.Json.JsonProperty("DrReadableInfo")]
         public DrReadableInfo DrReadableInfo{ get; set; }
 
         /// <summary>
         /// 等待回收的IP列表
         /// </summary>
-        [JsonProperty("OldVipList")]
+        [Newtonsoft.Json.JsonProperty("OldVipList")]
         public OldVip[] OldVipList{ get; set; }
 
         /// <summary>
         /// 操作日志采集状态，enable-采集中，disable-不可用，renew_doing-配置开启或关闭中
         /// </summary>
-        [JsonProperty("XEventStatus")]
+        [Newtonsoft.Json.JsonProperty("XEventStatus")]
         public string XEventStatus{ get; set; }
 
         /// <summary>
         /// 多节点备机只读信息
         /// </summary>
-        [JsonProperty("MultiDrReadableInfo")]
+        [Newtonsoft.Json.JsonProperty("MultiDrReadableInfo")]
         public DrReadableInfo[] MultiDrReadableInfo{ get; set; }
 
         /// <summary>
         /// 是否开启磁盘加密，1-开启，0-未开启
         /// </summary>
-        [JsonProperty("IsDiskEncryptFlag")]
+        [Newtonsoft.Json.JsonProperty("IsDiskEncryptFlag")]
         public long? IsDiskEncryptFlag{ get; set; }
 
         /// <summary>
         /// 是否安全限制部分功能，0-没有限制，1-有限制。限制的功能有：修改可用区、迁移变配、DTS数据迁移等
         /// </summary>
-        [JsonProperty("IsSafetyLimited")]
+        [Newtonsoft.Json.JsonProperty("IsSafetyLimited")]
         public ulong? IsSafetyLimited{ get; set; }
 
         /// <summary>
         /// 是否支持创建SA权限账号，0-不支持，1-支持
         /// </summary>
-        [JsonProperty("IsSupportSA")]
+        [Newtonsoft.Json.JsonProperty("IsSupportSA")]
         public ulong? IsSupportSA{ get; set; }
 
         /// <summary>
         /// 慢SQL阈值，单位毫秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SlowLogThreshold")]
+        [Newtonsoft.Json.JsonProperty("SlowLogThreshold")]
         public long? SlowLogThreshold{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

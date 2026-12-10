@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionTypeOrKind : AbstractModel
+    public class FunctionTypeOrKind : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 函数分类英文名
         /// </summary>
-        [JsonProperty("ZhName")]
+        [Newtonsoft.Json.JsonProperty("ZhName")]
         public string ZhName{ get; set; }
 
         /// <summary>
         /// 函数分类中文名
         /// </summary>
-        [JsonProperty("EnName")]
+        [Newtonsoft.Json.JsonProperty("EnName")]
         public string EnName{ get; set; }
 
 

@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAlarmPolicyRequest : AbstractModel
+    public class ModifyAlarmPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略类型，固定值：instance， instance-代表实例类型策略
         /// </summary>
-        [JsonProperty("ApplyType")]
+        [Newtonsoft.Json.JsonProperty("ApplyType")]
         public string ApplyType{ get; set; }
 
         /// <summary>
         /// 策略是否开启，0-代表开启，1-代表关闭
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// 实例id列表，可通过 [DescribeDiagDBInstances](https://cloud.tencent.com/document/api/1130/57798) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public InstanceID[] InstanceIds{ get; set; }
 
         /// <summary>
         /// User-动态关联该用户所有实例
         /// Instance-关联实例列表的实例
         /// </summary>
-        [JsonProperty("NewProfileLevel")]
+        [Newtonsoft.Json.JsonProperty("NewProfileLevel")]
         public string NewProfileLevel{ get; set; }
 
         /// <summary>
         /// 新策略名，包含中文英文数字，长度在60个字符以内，不能以“_”开头。
         /// </summary>
-        [JsonProperty("NewProfileName")]
+        [Newtonsoft.Json.JsonProperty("NewProfileName")]
         public string NewProfileName{ get; set; }
 
         /// <summary>
         /// 旧策略名，包含中文英文数字，长度在60个字符以内，不能以“_”开头。
         /// </summary>
-        [JsonProperty("ProfileName")]
+        [Newtonsoft.Json.JsonProperty("ProfileName")]
         public string ProfileName{ get; set; }
 
         /// <summary>
         /// 策略类型，固定值：alarm_policy
         /// </summary>
-        [JsonProperty("ProfileType")]
+        [Newtonsoft.Json.JsonProperty("ProfileType")]
         public string ProfileType{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 规则类型 0-快速，1-自定义 若值为0，则QuickRule不能为空，若值为1，则Rules 不能为空
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// 接受模板
         /// </summary>
-        [JsonProperty("TemplateInfo")]
+        [Newtonsoft.Json.JsonProperty("TemplateInfo")]
         public TemplateInfo[] TemplateInfo{ get; set; }
 
         /// <summary>
@@ -90,13 +88,13 @@ namespace TencentCloud.Dbbrain.V20210527.Models
         /// warning-告警,
         /// information-通知，与Rules互斥
         /// </summary>
-        [JsonProperty("QuickRule")]
+        [Newtonsoft.Json.JsonProperty("QuickRule")]
         public string QuickRule{ get; set; }
 
         /// <summary>
         /// 自定义规则，与QuickRule互斥。
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public AlarmsRules[] Rules{ get; set; }
 
 

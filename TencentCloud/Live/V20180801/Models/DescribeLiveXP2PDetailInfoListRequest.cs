@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveXP2PDetailInfoListRequest : AbstractModel
+    public class DescribeLiveXP2PDetailInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,25 +28,25 @@ namespace TencentCloud.Live.V20180801.Models
         /// 
         /// 支持最近六个月的查询。
         /// </summary>
-        [JsonProperty("QueryTime")]
+        [Newtonsoft.Json.JsonProperty("QueryTime")]
         public string QueryTime{ get; set; }
 
         /// <summary>
         /// 类型数组，分直播live和点播vod，不传默认查全部。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
         /// <summary>
         /// 查询流数组，不传默认查所有流。
         /// </summary>
-        [JsonProperty("StreamNames")]
+        [Newtonsoft.Json.JsonProperty("StreamNames")]
         public string[] StreamNames{ get; set; }
 
         /// <summary>
         /// 查询维度，不传该参数则默认查询流维度的数据，传递该参数则只查对应维度的数据，和返回值的字段相关，目前支持AppId维度查询。
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public string[] Dimension{ get; set; }
 
 

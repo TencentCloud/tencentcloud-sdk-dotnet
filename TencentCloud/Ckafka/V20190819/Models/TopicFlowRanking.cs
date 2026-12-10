@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicFlowRanking : AbstractModel
+    public class TopicFlowRanking : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主题Id
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 主题名称
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 分区数
         /// </summary>
-        [JsonProperty("PartitionNum")]
+        [Newtonsoft.Json.JsonProperty("PartitionNum")]
         public ulong? PartitionNum{ get; set; }
 
         /// <summary>
         /// 副本数
         /// </summary>
-        [JsonProperty("ReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNum")]
         public ulong? ReplicaNum{ get; set; }
 
         /// <summary>
         /// Topic 流量,单位MB(设置date时以sum方式聚合)
         /// </summary>
-        [JsonProperty("TopicTraffic")]
+        [Newtonsoft.Json.JsonProperty("TopicTraffic")]
         public string TopicTraffic{ get; set; }
 
         /// <summary>
         /// Topic 消息堆积
         /// </summary>
-        [JsonProperty("MessageHeap")]
+        [Newtonsoft.Json.JsonProperty("MessageHeap")]
         public ulong? MessageHeap{ get; set; }
 
 

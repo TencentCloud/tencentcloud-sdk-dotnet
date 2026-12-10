@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelInputInfo : AbstractModel
+    public class ModelInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Tione.V20211111.Models
         /// RANGE：浮动
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelInputType")]
+        [Newtonsoft.Json.JsonProperty("ModelInputType")]
         public string ModelInputType{ get; set; }
 
         /// <summary>
         /// input数据尺寸
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelInputDimension")]
+        [Newtonsoft.Json.JsonProperty("ModelInputDimension")]
         public string[] ModelInputDimension{ get; set; }
 
 

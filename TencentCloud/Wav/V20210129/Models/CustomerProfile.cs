@@ -17,337 +17,335 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomerProfile : AbstractModel
+    public class CustomerProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户档案id，客户唯一识别编码
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public ulong? CustomerId{ get; set; }
 
         /// <summary>
         /// 所属经销商id
         /// </summary>
-        [JsonProperty("DealerCode")]
+        [Newtonsoft.Json.JsonProperty("DealerCode")]
         public string DealerCode{ get; set; }
 
         /// <summary>
         /// 客户在微信生态中唯一识别码
         /// </summary>
-        [JsonProperty("UnionId")]
+        [Newtonsoft.Json.JsonProperty("UnionId")]
         public string UnionId{ get; set; }
 
         /// <summary>
         /// 档案创建时间戳，单位：秒
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 客户姓名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 0未知，1：男，2：女
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public long? Gender{ get; set; }
 
         /// <summary>
         /// 客户联系手机号
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 客户年龄段名称
         /// </summary>
-        [JsonProperty("AgeRangeName")]
+        [Newtonsoft.Json.JsonProperty("AgeRangeName")]
         public string AgeRangeName{ get; set; }
 
         /// <summary>
         /// 客户行业类型名称信息，如教师、医生
         /// </summary>
-        [JsonProperty("JobTypeName")]
+        [Newtonsoft.Json.JsonProperty("JobTypeName")]
         public string JobTypeName{ get; set; }
 
         /// <summary>
         /// 客户居住地址
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 客户所处状态
         ///  0:已分配 1:未分配 1 待建档, 2 已建档， 3 已到店 4 已经试驾 5 战败申请中 6 已战败 7 已成交 
         /// </summary>
-        [JsonProperty("LeadsProcessStatus")]
+        [Newtonsoft.Json.JsonProperty("LeadsProcessStatus")]
         public long? LeadsProcessStatus{ get; set; }
 
         /// <summary>
         /// 客户来源类型，1：线上，2：线下
         /// </summary>
-        [JsonProperty("LeadType")]
+        [Newtonsoft.Json.JsonProperty("LeadType")]
         public long? LeadType{ get; set; }
 
         /// <summary>
         /// 与客户来源类型对应的渠道名称
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// 客户购车的意向等级
         /// </summary>
-        [JsonProperty("LeadsLevelCode")]
+        [Newtonsoft.Json.JsonProperty("LeadsLevelCode")]
         public string LeadsLevelCode{ get; set; }
 
         /// <summary>
         /// 客户意向品牌编号
         /// </summary>
-        [JsonProperty("VehicleBrandCode")]
+        [Newtonsoft.Json.JsonProperty("VehicleBrandCode")]
         public string VehicleBrandCode{ get; set; }
 
         /// <summary>
         /// 客户意向车系编号
         /// </summary>
-        [JsonProperty("VehicleSeriesCode")]
+        [Newtonsoft.Json.JsonProperty("VehicleSeriesCode")]
         public string VehicleSeriesCode{ get; set; }
 
         /// <summary>
         /// 客户意向车型编号
         /// </summary>
-        [JsonProperty("VehicleTypeCode")]
+        [Newtonsoft.Json.JsonProperty("VehicleTypeCode")]
         public string VehicleTypeCode{ get; set; }
 
         /// <summary>
         /// 购车用途信息
         /// </summary>
-        [JsonProperty("VehiclePurpose")]
+        [Newtonsoft.Json.JsonProperty("VehiclePurpose")]
         public VehiclePurpose VehiclePurpose{ get; set; }
 
         /// <summary>
         /// 购车关注点信息
         /// </summary>
-        [JsonProperty("PurchaseConcern")]
+        [Newtonsoft.Json.JsonProperty("PurchaseConcern")]
         public PurchaseConcern[] PurchaseConcern{ get; set; }
 
         /// <summary>
         /// 客户所属顾问姓名
         /// </summary>
-        [JsonProperty("SalesName")]
+        [Newtonsoft.Json.JsonProperty("SalesName")]
         public string SalesName{ get; set; }
 
         /// <summary>
         /// 客户所属顾问手机号
         /// </summary>
-        [JsonProperty("SalesPhone")]
+        [Newtonsoft.Json.JsonProperty("SalesPhone")]
         public string SalesPhone{ get; set; }
 
         /// <summary>
         /// 客户实际到店时间戳，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RealArrivalTime")]
+        [Newtonsoft.Json.JsonProperty("RealArrivalTime")]
         public ulong? RealArrivalTime{ get; set; }
 
         /// <summary>
         /// 客户到店完成试乘试驾时间戳，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompleteTestDriveTime")]
+        [Newtonsoft.Json.JsonProperty("CompleteTestDriveTime")]
         public string CompleteTestDriveTime{ get; set; }
 
         /// <summary>
         /// 客户完成下订的时间戳，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrderTime")]
+        [Newtonsoft.Json.JsonProperty("OrderTime")]
         public ulong? OrderTime{ get; set; }
 
         /// <summary>
         /// 客户成交的时间戳，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeliveryTime")]
+        [Newtonsoft.Json.JsonProperty("DeliveryTime")]
         public ulong? DeliveryTime{ get; set; }
 
         /// <summary>
         /// 开票时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InvoiceTime")]
+        [Newtonsoft.Json.JsonProperty("InvoiceTime")]
         public ulong? InvoiceTime{ get; set; }
 
         /// <summary>
         /// 完成对此客户战败审批的时间戳，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoseTime")]
+        [Newtonsoft.Json.JsonProperty("LoseTime")]
         public ulong? LoseTime{ get; set; }
 
         /// <summary>
         /// 线索成功获取的时间戳，单位：秒
         /// </summary>
-        [JsonProperty("CreatedAtTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedAtTime")]
         public ulong? CreatedAtTime{ get; set; }
 
         /// <summary>
         /// 线索成功导入的时间戳，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImportAtTime")]
+        [Newtonsoft.Json.JsonProperty("ImportAtTime")]
         public ulong? ImportAtTime{ get; set; }
 
         /// <summary>
         /// 完成线索分配的时间戳，单位：秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DistributeTime")]
+        [Newtonsoft.Json.JsonProperty("DistributeTime")]
         public ulong? DistributeTime{ get; set; }
 
         /// <summary>
         /// 线索成功创建的时间戳，单位：秒
         /// </summary>
-        [JsonProperty("LeadCreateTime")]
+        [Newtonsoft.Json.JsonProperty("LeadCreateTime")]
         public ulong? LeadCreateTime{ get; set; }
 
         /// <summary>
         /// 线索关联微信昵称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 线索归属部门节点
         /// </summary>
-        [JsonProperty("OrgIdList")]
+        [Newtonsoft.Json.JsonProperty("OrgIdList")]
         public string[] OrgIdList{ get; set; }
 
         /// <summary>
         /// 客户的介绍人姓名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Introducer")]
+        [Newtonsoft.Json.JsonProperty("Introducer")]
         public string Introducer{ get; set; }
 
         /// <summary>
         /// 客户的介绍人手机号码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntroducerPhone")]
+        [Newtonsoft.Json.JsonProperty("IntroducerPhone")]
         public string IntroducerPhone{ get; set; }
 
         /// <summary>
         /// 最近一次完成跟进的时间戳，单位：秒
         /// </summary>
-        [JsonProperty("FollowTime")]
+        [Newtonsoft.Json.JsonProperty("FollowTime")]
         public ulong? FollowTime{ get; set; }
 
         /// <summary>
         /// 最近一次计划跟进的时间戳，单位：秒
         /// </summary>
-        [JsonProperty("NextFollowTime")]
+        [Newtonsoft.Json.JsonProperty("NextFollowTime")]
         public ulong? NextFollowTime{ get; set; }
 
         /// <summary>
         /// 已为该客户添加的企业标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnterpriseTags")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseTags")]
         public EnterpriseTag[] EnterpriseTags{ get; set; }
 
         /// <summary>
         /// 已为该客户添加的渠道标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChannelTags")]
+        [Newtonsoft.Json.JsonProperty("ChannelTags")]
         public ChannelTag[] ChannelTags{ get; set; }
 
         /// <summary>
         /// 关联线索id
         /// </summary>
-        [JsonProperty("LeadId")]
+        [Newtonsoft.Json.JsonProperty("LeadId")]
         public ulong? LeadId{ get; set; }
 
         /// <summary>
         /// 客户微信id
         /// </summary>
-        [JsonProperty("WxId")]
+        [Newtonsoft.Json.JsonProperty("WxId")]
         public string WxId{ get; set; }
 
         /// <summary>
         /// 顾问职位
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public string Position{ get; set; }
 
         /// <summary>
         /// 是否关联微信 1 是 0 否
         /// </summary>
-        [JsonProperty("IsBindWx")]
+        [Newtonsoft.Json.JsonProperty("IsBindWx")]
         public long? IsBindWx{ get; set; }
 
         /// <summary>
         /// 是否无效
         /// </summary>
-        [JsonProperty("IsInvalid")]
+        [Newtonsoft.Json.JsonProperty("IsInvalid")]
         public long? IsInvalid{ get; set; }
 
         /// <summary>
         /// 无效类型
         /// </summary>
-        [JsonProperty("InvalidType")]
+        [Newtonsoft.Json.JsonProperty("InvalidType")]
         public string InvalidType{ get; set; }
 
         /// <summary>
         /// 无效类型名称
         /// </summary>
-        [JsonProperty("InvalidTypeName")]
+        [Newtonsoft.Json.JsonProperty("InvalidTypeName")]
         public string InvalidTypeName{ get; set; }
 
         /// <summary>
         /// 无效时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InvalidTime")]
+        [Newtonsoft.Json.JsonProperty("InvalidTime")]
         public ulong? InvalidTime{ get; set; }
 
         /// <summary>
         /// 由顾问手动输入的无效原因文字
         /// </summary>
-        [JsonProperty("InvalidRemark")]
+        [Newtonsoft.Json.JsonProperty("InvalidRemark")]
         public string InvalidRemark{ get; set; }
 
         /// <summary>
         /// 线索是否战败
         /// </summary>
-        [JsonProperty("IsLose")]
+        [Newtonsoft.Json.JsonProperty("IsLose")]
         public long? IsLose{ get; set; }
 
         /// <summary>
         /// 战败类型
         /// </summary>
-        [JsonProperty("LoseType")]
+        [Newtonsoft.Json.JsonProperty("LoseType")]
         public string LoseType{ get; set; }
 
         /// <summary>
         /// 战败类型名称
         /// </summary>
-        [JsonProperty("LoseTypeName")]
+        [Newtonsoft.Json.JsonProperty("LoseTypeName")]
         public string LoseTypeName{ get; set; }
 
         /// <summary>
         /// 战败申请原因
         /// </summary>
-        [JsonProperty("LoseRemark")]
+        [Newtonsoft.Json.JsonProperty("LoseRemark")]
         public string LoseRemark{ get; set; }
 
 

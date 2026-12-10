@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordInfo : AbstractModel
+    public class RecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本录像片段开始时间（s）
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 本录像片段结束时间（s）
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 录像片段文件url
         /// </summary>
-        [JsonProperty("VideoURL")]
+        [Newtonsoft.Json.JsonProperty("VideoURL")]
         public string VideoURL{ get; set; }
 
 

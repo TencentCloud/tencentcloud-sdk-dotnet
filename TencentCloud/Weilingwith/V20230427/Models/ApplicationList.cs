@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationList : AbstractModel
+    public class ApplicationList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用列表
         /// </summary>
-        [JsonProperty("ApplicationInfoList")]
+        [Newtonsoft.Json.JsonProperty("ApplicationInfoList")]
         public ApplicationInfo[] ApplicationInfoList{ get; set; }
 
         /// <summary>
         /// 当前查询条件命中的数据总条数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public string TotalCount{ get; set; }
 
 

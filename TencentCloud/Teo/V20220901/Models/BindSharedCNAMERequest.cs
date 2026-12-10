@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindSharedCNAMERequest : AbstractModel
+    public class BindSharedCNAMERequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加速域名所属站点 ID。	
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>bind：绑定；</li>
         /// <li>unbind：解绑。</li>
         /// </summary>
-        [JsonProperty("BindType")]
+        [Newtonsoft.Json.JsonProperty("BindType")]
         public string BindType{ get; set; }
 
         /// <summary>
         /// 接入域名与共享 CNAME 的绑定关系。
         /// </summary>
-        [JsonProperty("BindSharedCNAMEMaps")]
+        [Newtonsoft.Json.JsonProperty("BindSharedCNAMEMaps")]
         public BindSharedCNAMEMap[] BindSharedCNAMEMaps{ get; set; }
 
 

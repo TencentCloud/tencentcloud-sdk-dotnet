@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventBatchCaseDTO : AbstractModel
+    public class EventBatchCaseDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件实例id
         /// </summary>
-        [JsonProperty("CaseId")]
+        [Newtonsoft.Json.JsonProperty("CaseId")]
         public string CaseId{ get; set; }
 
         /// <summary>
         /// 事件名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 事件触发起始时间
         /// </summary>
-        [JsonProperty("StartDimension")]
+        [Newtonsoft.Json.JsonProperty("StartDimension")]
         public string StartDimension{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreationTs")]
+        [Newtonsoft.Json.JsonProperty("CreationTs")]
         public string CreationTs{ get; set; }
 
         /// <summary>
         /// 消费者id
         /// </summary>
-        [JsonProperty("ConsumerId")]
+        [Newtonsoft.Json.JsonProperty("ConsumerId")]
         public string ConsumerId{ get; set; }
 
         /// <summary>
         /// 描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 事件触发结束时间
         /// </summary>
-        [JsonProperty("EndDimension")]
+        [Newtonsoft.Json.JsonProperty("EndDimension")]
         public string EndDimension{ get; set; }
 
         /// <summary>
         /// 事件周期
         /// </summary>
-        [JsonProperty("EventSubType")]
+        [Newtonsoft.Json.JsonProperty("EventSubType")]
         public string EventSubType{ get; set; }
 
 

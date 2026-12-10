@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SRTFECSimpleOptions : AbstractModel
+    public class SRTFECSimpleOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启 FEC
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
 

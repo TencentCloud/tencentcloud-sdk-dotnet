@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRoutePolicyEntriesRequest : AbstractModel
+    public class DescribeRoutePolicyEntriesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -36,25 +34,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>description - String - （过滤条件）描述，形如：TEST。</li>
         /// <li>route-policy-item-id - String - （过滤条件）路由接收策略条目唯一ID，形如：rrpi-dq782kw7。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 请求对象个数。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 排序字段。当前只支持优先级Prioriry字段。
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
@@ -62,13 +60,13 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// ASC：升序。
         /// DESC：降序。
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// 路由策略条目ID。
         /// </summary>
-        [JsonProperty("RoutePolicyEntryIds")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyEntryIds")]
         public string[] RoutePolicyEntryIds{ get; set; }
 
 

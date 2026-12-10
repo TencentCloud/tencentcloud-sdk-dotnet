@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpField : AbstractModel
+    public class IpField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 国家字段信息
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public bool? Country{ get; set; }
 
         /// <summary>
         /// 省、州、郡一级行政区域字段信息
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public bool? Province{ get; set; }
 
         /// <summary>
         /// 市一级行政区域字段信息
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public bool? City{ get; set; }
 
         /// <summary>
         /// 市内区域字段信息
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public bool? Region{ get; set; }
 
         /// <summary>
         /// 接入运营商字段信息
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public bool? Isp{ get; set; }
 
         /// <summary>
         /// 骨干运营商字段信息
         /// </summary>
-        [JsonProperty("AsName")]
+        [Newtonsoft.Json.JsonProperty("AsName")]
         public bool? AsName{ get; set; }
 
         /// <summary>
         /// 骨干As号
         /// </summary>
-        [JsonProperty("AsId")]
+        [Newtonsoft.Json.JsonProperty("AsId")]
         public bool? AsId{ get; set; }
 
         /// <summary>
         /// 注释字段
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public bool? Comment{ get; set; }
 
 

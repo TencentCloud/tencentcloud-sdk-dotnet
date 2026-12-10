@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Tms.V20200713.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrendCount : AbstractModel
+    public class TrendCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总调用量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 总调用时长
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalHour")]
+        [Newtonsoft.Json.JsonProperty("TotalHour")]
         public long? TotalHour{ get; set; }
 
         /// <summary>
         /// 通过量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PassCount")]
+        [Newtonsoft.Json.JsonProperty("PassCount")]
         public long? PassCount{ get; set; }
 
         /// <summary>
         /// 通过时长
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PassHour")]
+        [Newtonsoft.Json.JsonProperty("PassHour")]
         public long? PassHour{ get; set; }
 
         /// <summary>
         /// 违规量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EvilCount")]
+        [Newtonsoft.Json.JsonProperty("EvilCount")]
         public long? EvilCount{ get; set; }
 
         /// <summary>
         /// 违规时长
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EvilHour")]
+        [Newtonsoft.Json.JsonProperty("EvilHour")]
         public long? EvilHour{ get; set; }
 
         /// <summary>
         /// 疑似违规量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuspectCount")]
+        [Newtonsoft.Json.JsonProperty("SuspectCount")]
         public long? SuspectCount{ get; set; }
 
         /// <summary>
         /// 疑似违规时长
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuspectHour")]
+        [Newtonsoft.Json.JsonProperty("SuspectHour")]
         public long? SuspectHour{ get; set; }
 
         /// <summary>
         /// 日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
 

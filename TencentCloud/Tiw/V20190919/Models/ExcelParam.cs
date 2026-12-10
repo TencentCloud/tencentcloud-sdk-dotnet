@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExcelParam : AbstractModel
+    public class ExcelParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 注：当设置的值超出合法取值范围时，将采用默认值。
         /// </summary>
-        [JsonProperty("PaperSize")]
+        [Newtonsoft.Json.JsonProperty("PaperSize")]
         public long? PaperSize{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 0 -- 代表垂直方向
         /// 非0 -- 代表水平方向
         /// </summary>
-        [JsonProperty("PaperDirection")]
+        [Newtonsoft.Json.JsonProperty("PaperDirection")]
         public long? PaperDirection{ get; set; }
 
 

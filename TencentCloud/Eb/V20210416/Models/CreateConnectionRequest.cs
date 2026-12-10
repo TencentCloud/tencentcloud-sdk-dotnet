@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateConnectionRequest : AbstractModel
+    public class CreateConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接器描述
         /// </summary>
-        [JsonProperty("ConnectionDescription")]
+        [Newtonsoft.Json.JsonProperty("ConnectionDescription")]
         public ConnectionDescription ConnectionDescription{ get; set; }
 
         /// <summary>
         /// 事件集ID
         /// </summary>
-        [JsonProperty("EventBusId")]
+        [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }
 
         /// <summary>
         /// 连接器名称
         /// </summary>
-        [JsonProperty("ConnectionName")]
+        [Newtonsoft.Json.JsonProperty("ConnectionName")]
         public string ConnectionName{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 使能开关
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// 连接器类型，目前支持以下类型:apigw/ckafka/dts/tdmq
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

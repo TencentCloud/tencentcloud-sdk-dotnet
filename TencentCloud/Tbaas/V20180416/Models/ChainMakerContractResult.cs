@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChainMakerContractResult : AbstractModel
+    public class ChainMakerContractResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 交易结果码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// 交易结果码含义
         /// </summary>
-        [JsonProperty("CodeMessage")]
+        [Newtonsoft.Json.JsonProperty("CodeMessage")]
         public string CodeMessage{ get; set; }
 
         /// <summary>
         /// 交易ID
         /// </summary>
-        [JsonProperty("TxId")]
+        [Newtonsoft.Json.JsonProperty("TxId")]
         public string TxId{ get; set; }
 
         /// <summary>
         /// Gas使用量
         /// </summary>
-        [JsonProperty("GasUsed")]
+        [Newtonsoft.Json.JsonProperty("GasUsed")]
         public long? GasUsed{ get; set; }
 
         /// <summary>
         /// 合约返回消息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 合约函数返回，base64编码
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
 

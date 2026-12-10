@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaInfo : AbstractModel
+    public class MediaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒资ID
         /// </summary>
-        [JsonProperty("MediaId")]
+        [Newtonsoft.Json.JsonProperty("MediaId")]
         public string MediaId{ get; set; }
 
         /// <summary>
         /// 媒资名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 媒资下载地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DownLoadURL")]
+        [Newtonsoft.Json.JsonProperty("DownLoadURL")]
         public string DownLoadURL{ get; set; }
 
         /// <summary>
         /// 媒资状态，取值参看上方表格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 若状态为失败，表示失败原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailedReason")]
+        [Newtonsoft.Json.JsonProperty("FailedReason")]
         public string FailedReason{ get; set; }
 
         /// <summary>
         /// 媒资视频元信息，仅在MediaType=VIDEO时有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public MediaMetadata Metadata{ get; set; }
 
         /// <summary>
         /// 导入视频进度，取值范围为[0,100]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// 媒资自定义标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 媒资导入完成后的回调地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CallbackURL")]
+        [Newtonsoft.Json.JsonProperty("CallbackURL")]
         public string CallbackURL{ get; set; }
 
         /// <summary>
         /// 媒资文件类型，具体参看[MediaPreknownInfo](https://cloud.tencent.com/document/product/1509/65063#MediaPreknownInfo)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MediaType")]
+        [Newtonsoft.Json.JsonProperty("MediaType")]
         public long? MediaType{ get; set; }
 
         /// <summary>
         /// 媒资音频元信息，仅在MediaType=Audio时有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioMetadata")]
+        [Newtonsoft.Json.JsonProperty("AudioMetadata")]
         public AudioMetadata AudioMetadata{ get; set; }
 
         /// <summary>
         /// 媒资图片文件元信息，仅在MediaType=Image时有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageMetadata")]
+        [Newtonsoft.Json.JsonProperty("ImageMetadata")]
         public ImageMetadata ImageMetadata{ get; set; }
 
         /// <summary>
         /// 媒资文本文件元信息，仅在MediaType=Text时有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextMetadata")]
+        [Newtonsoft.Json.JsonProperty("TextMetadata")]
         public TextMetadata TextMetadata{ get; set; }
 
 

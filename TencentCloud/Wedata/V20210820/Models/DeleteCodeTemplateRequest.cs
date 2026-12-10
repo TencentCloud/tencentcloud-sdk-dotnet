@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCodeTemplateRequest : AbstractModel
+    public class DeleteCodeTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 模版ID
         /// </summary>
-        [JsonProperty("CodeTemplateId")]
+        [Newtonsoft.Json.JsonProperty("CodeTemplateId")]
         public string CodeTemplateId{ get; set; }
 
 

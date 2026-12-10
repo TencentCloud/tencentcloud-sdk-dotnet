@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListGrantServiceAccessNode : AbstractModel
+    public class ListGrantServiceAccessNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public ListGrantServiceAccessService Service{ get; set; }
 
         /// <summary>
         /// 接口信息
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public ListGrantServiceAccessActionNode[] Action{ get; set; }
 
         /// <summary>
         /// 授权的策略
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public ListGrantServiceAccessPolicy[] Policy{ get; set; }
 
 

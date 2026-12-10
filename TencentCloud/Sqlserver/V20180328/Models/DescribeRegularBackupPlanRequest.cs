@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRegularBackupPlanRequest : AbstractModel
+    public class DescribeRegularBackupPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 定期备份保留天数 [90 - 3650]天，默认365天
         /// </summary>
-        [JsonProperty("RegularBackupSaveDays")]
+        [Newtonsoft.Json.JsonProperty("RegularBackupSaveDays")]
         public ulong? RegularBackupSaveDays{ get; set; }
 
         /// <summary>
         /// 定期备份策略 years-每年，quarters-每季度，months-每月，默认months
         /// </summary>
-        [JsonProperty("RegularBackupStrategy")]
+        [Newtonsoft.Json.JsonProperty("RegularBackupStrategy")]
         public string RegularBackupStrategy{ get; set; }
 
         /// <summary>
         /// 定期备份保留个数，默认1个
         /// </summary>
-        [JsonProperty("RegularBackupCounts")]
+        [Newtonsoft.Json.JsonProperty("RegularBackupCounts")]
         public ulong? RegularBackupCounts{ get; set; }
 
         /// <summary>
         /// 定期备份开始日期，格式-YYYY-MM-DD 默认当前日期
         /// </summary>
-        [JsonProperty("RegularBackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("RegularBackupStartTime")]
         public string RegularBackupStartTime{ get; set; }
 
         /// <summary>
         /// 常规备份周期
         /// </summary>
-        [JsonProperty("BackupCycle")]
+        [Newtonsoft.Json.JsonProperty("BackupCycle")]
         public ulong?[] BackupCycle{ get; set; }
 
 

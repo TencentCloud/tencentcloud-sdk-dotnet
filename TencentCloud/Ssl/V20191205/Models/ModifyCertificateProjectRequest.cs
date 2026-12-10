@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCertificateProjectRequest : AbstractModel
+    public class ModifyCertificateProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要修改所属项目的证书 ID 集合，最多100个证书。
         /// </summary>
-        [JsonProperty("CertificateIdList")]
+        [Newtonsoft.Json.JsonProperty("CertificateIdList")]
         public string[] CertificateIdList{ get; set; }
 
         /// <summary>
         /// 项目 ID。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
 

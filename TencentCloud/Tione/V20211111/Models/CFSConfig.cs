@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CFSConfig : AbstractModel
+    public class CFSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>cfs的实例的ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>存储的路径</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>cfs的挂载类型，可选值为：STORAGE、SOURCE 分别表示存储拓展模式和数据源模式，默认为 STORAGE</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MountType")]
+        [Newtonsoft.Json.JsonProperty("MountType")]
         public string MountType{ get; set; }
 
         /// <summary>
         /// <p>协议 1: NFS, 2: TURBO</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>是否平台预置存储</p>
         /// </summary>
-        [JsonProperty("IsPresetStorage")]
+        [Newtonsoft.Json.JsonProperty("IsPresetStorage")]
         public bool? IsPresetStorage{ get; set; }
 
 

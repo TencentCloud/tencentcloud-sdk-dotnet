@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FullBackupSetDetail : AbstractModel
+    public class FullBackupSetDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份集 ID。</p>
         /// </summary>
-        [JsonProperty("BackupSetId")]
+        [Newtonsoft.Json.JsonProperty("BackupSetId")]
         public string BackupSetId{ get; set; }
 
         /// <summary>
         /// <p>源实例信息。</p>
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public string SourceInfo{ get; set; }
 
         /// <summary>
         /// <p>备份集状态。可能的取值为："running" - 运行中;"finished" - 已完成;"failed" - 已失败;"stopped" - 已终止。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>创建时间。格式为 YYYY-MM-DD hh:mm:ss。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间。格式为 YYYY-MM-DD hh:mm:ss，备份集尚未结束时返回 0000-00-00 00:00:00。</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>过期时间。格式为 YYYY-MM-DD hh:mm:ss。</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>备份集大小，单位为 Bytes。</p>
         /// </summary>
-        [JsonProperty("BackupSize")]
+        [Newtonsoft.Json.JsonProperty("BackupSize")]
         public long? BackupSize{ get; set; }
 
         /// <summary>
         /// <p>备份方式。可能的取值为："logical" - 逻辑备份；"physical" - 物理备份。</p>
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// <p>存储类型。目前仅支持 "DBSStorage"，即 DBS 内置存储。</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>备份池类型。目前仅支持 "DefaultPool"，即默认存储池。</p>
         /// </summary>
-        [JsonProperty("BackupPool")]
+        [Newtonsoft.Json.JsonProperty("BackupPool")]
         public string BackupPool{ get; set; }
 
         /// <summary>
         /// <p>备份集存储类型。支持的取值范围为："standard" - 标准存储；"tiered" - 分级存储。</p>
         /// </summary>
-        [JsonProperty("RetentionType")]
+        [Newtonsoft.Json.JsonProperty("RetentionType")]
         public string RetentionType{ get; set; }
 
         /// <summary>
         /// <p>备份集存储状态详情。</p>
         /// </summary>
-        [JsonProperty("ResourceDetail")]
+        [Newtonsoft.Json.JsonProperty("ResourceDetail")]
         public ResourceDetail ResourceDetail{ get; set; }
 
         /// <summary>
         /// 备份源实例信息。
         /// </summary>
-        [JsonProperty("SourceEndpoint")]
+        [Newtonsoft.Json.JsonProperty("SourceEndpoint")]
         public Endpoint SourceEndpoint{ get; set; }
 
         /// <summary>
         /// 备份对象。
         /// </summary>
-        [JsonProperty("BackupObject")]
+        [Newtonsoft.Json.JsonProperty("BackupObject")]
         public BackupObject BackupObject{ get; set; }
 
         /// <summary>
         /// 备份进度。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public FullBackupProgress Progress{ get; set; }
 
         /// <summary>
         /// 备份错误信息。备份失败时有值。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public FullBackupErrorMessage ErrorMessage{ get; set; }
 
         /// <summary>
         /// 备份集加密信息。
         /// </summary>
-        [JsonProperty("BackupSetOption")]
+        [Newtonsoft.Json.JsonProperty("BackupSetOption")]
         public BackupSetOption BackupSetOption{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelListRequest : AbstractModel
+    public class DescribeModelListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型 ID 列表。最多支持 10 个，不支持重复。</p>
         /// </summary>
-        [JsonProperty("ModelIds")]
+        [Newtonsoft.Json.JsonProperty("ModelIds")]
         public string[] ModelIds{ get; set; }
 
         /// <summary>
         /// <p>模型名称列表。最多支持 10 个，不支持重复。</p>
         /// </summary>
-        [JsonProperty("ModelNames")]
+        [Newtonsoft.Json.JsonProperty("ModelNames")]
         public string[] ModelNames{ get; set; }
 
         /// <summary>
         /// <p>模型类型列表，筛选指定类型的模型。最多支持 10 个，不支持重复。取值：Text（文本）、Vision（视觉）、Multimodal（多模态）、Speech（语音）、Embedding（向量）。</p>
         /// </summary>
-        [JsonProperty("ModelTypes")]
+        [Newtonsoft.Json.JsonProperty("ModelTypes")]
         public string[] ModelTypes{ get; set; }
 
         /// <summary>
         /// <p>模型标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>返回数量，默认为 20，最大值为 100。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认为 0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

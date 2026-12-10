@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConnectionConfig : AbstractModel
+    public class ConnectionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>mysql数据源连接信息</p>
         /// </summary>
-        [JsonProperty("MysqlConnection")]
+        [Newtonsoft.Json.JsonProperty("MysqlConnection")]
         public MysqlConnection MysqlConnection{ get; set; }
 
         /// <summary>
         /// <p>hive数据源连接信息</p>
         /// </summary>
-        [JsonProperty("EmrHiveConnection")]
+        [Newtonsoft.Json.JsonProperty("EmrHiveConnection")]
         public HiveConnection EmrHiveConnection{ get; set; }
 
         /// <summary>
         /// <p>doris数据源连接信息</p>
         /// </summary>
-        [JsonProperty("TCHouseDConnection")]
+        [Newtonsoft.Json.JsonProperty("TCHouseDConnection")]
         public DorisConnection TCHouseDConnection{ get; set; }
 
         /// <summary>
         /// <p>数据卷连接信息</p>
         /// </summary>
-        [JsonProperty("VolumeConnection")]
+        [Newtonsoft.Json.JsonProperty("VolumeConnection")]
         public VolumeConnection VolumeConnection{ get; set; }
 
         /// <summary>
         /// <p>lakehouse连接信息</p>
         /// </summary>
-        [JsonProperty("LakeHouseConnection")]
+        [Newtonsoft.Json.JsonProperty("LakeHouseConnection")]
         public LakeHouseConnection LakeHouseConnection{ get; set; }
 
         /// <summary>
         /// <p>PostgreSQL数据源连接信息</p>
         /// </summary>
-        [JsonProperty("PostgreSQLConnection")]
+        [Newtonsoft.Json.JsonProperty("PostgreSQLConnection")]
         public PostgreSQLConnection PostgreSQLConnection{ get; set; }
 
         /// <summary>
         /// <p>dlc数据源连接信息</p>
         /// </summary>
-        [JsonProperty("DlcConnection")]
+        [Newtonsoft.Json.JsonProperty("DlcConnection")]
         public DlcConnection DlcConnection{ get; set; }
 
 

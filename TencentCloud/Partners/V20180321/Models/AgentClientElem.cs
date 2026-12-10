@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentClientElem : AbstractModel
+    public class AgentClientElem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代理商账号ID
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 代客账号ID
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public string ClientUin{ get; set; }
 
         /// <summary>
         /// 代客申请时间戳
         /// </summary>
-        [JsonProperty("ApplyTime")]
+        [Newtonsoft.Json.JsonProperty("ApplyTime")]
         public ulong? ApplyTime{ get; set; }
 
         /// <summary>
         /// 代客类型，可能值为a/b/c/other
         /// </summary>
-        [JsonProperty("ClientFlag")]
+        [Newtonsoft.Json.JsonProperty("ClientFlag")]
         public string ClientFlag{ get; set; }
 
         /// <summary>
         /// 代客邮箱，打码显示
         /// </summary>
-        [JsonProperty("Mail")]
+        [Newtonsoft.Json.JsonProperty("Mail")]
         public string Mail{ get; set; }
 
         /// <summary>
         /// 代客手机，打码显示
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 0表示不欠费，1表示欠费
         /// </summary>
-        [JsonProperty("HasOverdueBill")]
+        [Newtonsoft.Json.JsonProperty("HasOverdueBill")]
         public ulong? HasOverdueBill{ get; set; }
 
         /// <summary>
         /// 1:待代理商审核;2:待腾讯云审核4:待腾讯云渠道审批
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 业务员ID
         /// </summary>
-        [JsonProperty("SalesUin")]
+        [Newtonsoft.Json.JsonProperty("SalesUin")]
         public string SalesUin{ get; set; }
 
         /// <summary>
         /// 业务员姓名
         /// </summary>
-        [JsonProperty("SalesName")]
+        [Newtonsoft.Json.JsonProperty("SalesName")]
         public string SalesName{ get; set; }
 
         /// <summary>
         /// 客户名称，此字段和控制台返回一致。
         /// </summary>
-        [JsonProperty("ClientName")]
+        [Newtonsoft.Json.JsonProperty("ClientName")]
         public string ClientName{ get; set; }
 
         /// <summary>
         /// 增量目标金额(分)
         /// </summary>
-        [JsonProperty("IncreaseGoal")]
+        [Newtonsoft.Json.JsonProperty("IncreaseGoal")]
         public string IncreaseGoal{ get; set; }
 
 

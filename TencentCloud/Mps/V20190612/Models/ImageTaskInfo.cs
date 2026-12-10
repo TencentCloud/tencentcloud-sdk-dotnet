@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageTaskInfo : AbstractModel
+    public class ImageTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>图片处理任务TaskId。</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务状态。</p><p>枚举值：</p><ul><li>FINISH： 任务结束</li><li>PROCESSING： 任务处理中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>输入文件。</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p><p>参数格式：YYYY-MM-DDThh:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>开始处理时间。</p><p>参数格式：YYYY-MM-DDThh:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("BeginProcessTime")]
+        [Newtonsoft.Json.JsonProperty("BeginProcessTime")]
         public string BeginProcessTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间。</p><p>参数格式：YYYY-MM-DDThh:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>子任务失败标识。</p>
         /// </summary>
-        [JsonProperty("SubTaskHasFailed")]
+        [Newtonsoft.Json.JsonProperty("SubTaskHasFailed")]
         public bool? SubTaskHasFailed{ get; set; }
 
 

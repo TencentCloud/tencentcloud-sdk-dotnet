@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Namespace : AbstractModel
+    public class Namespace : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间ID
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 命名空间编码
         /// </summary>
-        [JsonProperty("NamespaceCode")]
+        [Newtonsoft.Json.JsonProperty("NamespaceCode")]
         public string NamespaceCode{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// 命名空间描述
         /// </summary>
-        [JsonProperty("NamespaceDesc")]
+        [Newtonsoft.Json.JsonProperty("NamespaceDesc")]
         public string NamespaceDesc{ get; set; }
 
         /// <summary>
         /// 默认命名空间
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public string IsDefault{ get; set; }
 
         /// <summary>
         /// 命名空间状态
         /// </summary>
-        [JsonProperty("NamespaceStatus")]
+        [Newtonsoft.Json.JsonProperty("NamespaceStatus")]
         public string NamespaceStatus{ get; set; }
 
         /// <summary>
         /// 删除标识
         /// </summary>
-        [JsonProperty("DeleteFlag")]
+        [Newtonsoft.Json.JsonProperty("DeleteFlag")]
         public bool? DeleteFlag{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 集群数组，仅携带集群ID，集群名称，集群类型等基础信息。
         /// </summary>
-        [JsonProperty("ClusterList")]
+        [Newtonsoft.Json.JsonProperty("ClusterList")]
         public Cluster[] ClusterList{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群资源类型
         /// </summary>
-        [JsonProperty("NamespaceResourceType")]
+        [Newtonsoft.Json.JsonProperty("NamespaceResourceType")]
         public string NamespaceResourceType{ get; set; }
 
         /// <summary>
         /// 命名空间类型
         /// </summary>
-        [JsonProperty("NamespaceType")]
+        [Newtonsoft.Json.JsonProperty("NamespaceType")]
         public string NamespaceType{ get; set; }
 
         /// <summary>
         /// 是否开启高可用
         /// </summary>
-        [JsonProperty("IsHaEnable")]
+        [Newtonsoft.Json.JsonProperty("IsHaEnable")]
         public string IsHaEnable{ get; set; }
 
         /// <summary>
         /// KubeInjectEnable值
         /// </summary>
-        [JsonProperty("KubeInjectEnable")]
+        [Newtonsoft.Json.JsonProperty("KubeInjectEnable")]
         public bool? KubeInjectEnable{ get; set; }
 
 

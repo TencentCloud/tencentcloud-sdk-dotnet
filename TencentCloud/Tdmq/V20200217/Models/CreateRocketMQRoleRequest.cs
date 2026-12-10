@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRocketMQRoleRequest : AbstractModel
+    public class CreateRocketMQRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>角色名称，不支持中字以及除了短线和下划线外的特殊字符且长度必须大于0且小等于32。</p>
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// <p>必填字段，集群Id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>备注说明，长度必须大等于0且小等于128。</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>角色授权类型（集群：Cluster; 主题或消费组：TopicAndGroup）</p>
         /// </summary>
-        [JsonProperty("PermType")]
+        [Newtonsoft.Json.JsonProperty("PermType")]
         public string PermType{ get; set; }
 
         /// <summary>
         /// <p>AK、SK的生成方式，AUTO：后端自动生成，MANUAL：用户手动输入</p>
         /// </summary>
-        [JsonProperty("RoleGenerateMode")]
+        [Newtonsoft.Json.JsonProperty("RoleGenerateMode")]
         public string RoleGenerateMode{ get; set; }
 
         /// <summary>
         /// <p>选择MANUAL模式下，需要手动输入AK值</p>
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// <p>选择MANUAL模式下，需要手动输入SK值</p>
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
 

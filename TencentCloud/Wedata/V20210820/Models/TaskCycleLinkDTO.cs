@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskCycleLinkDTO : AbstractModel
+    public class TaskCycleLinkDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 依赖关系唯一标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 上游任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskFrom")]
+        [Newtonsoft.Json.JsonProperty("TaskFrom")]
         public string TaskFrom{ get; set; }
 
         /// <summary>
         /// 上游任务项目ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskFromProjectId")]
+        [Newtonsoft.Json.JsonProperty("TaskFromProjectId")]
         public string TaskFromProjectId{ get; set; }
 
         /// <summary>
         /// 上游任务工作流ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskFromWorkflowId")]
+        [Newtonsoft.Json.JsonProperty("TaskFromWorkflowId")]
         public string TaskFromWorkflowId{ get; set; }
 
         /// <summary>
         /// 下游任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskTo")]
+        [Newtonsoft.Json.JsonProperty("TaskTo")]
         public string TaskTo{ get; set; }
 
         /// <summary>
         /// 下游任务项目ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskToProjectId")]
+        [Newtonsoft.Json.JsonProperty("TaskToProjectId")]
         public string TaskToProjectId{ get; set; }
 
         /// <summary>
         /// 下游任务工作流ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskToWorkflowId")]
+        [Newtonsoft.Json.JsonProperty("TaskToWorkflowId")]
         public string TaskToWorkflowId{ get; set; }
 
         /// <summary>
         /// 下游任务基本信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskToInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskToInfo")]
         public TaskDsDTO TaskToInfo{ get; set; }
 
         /// <summary>
         /// 依赖类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MainCyclicConfig")]
+        [Newtonsoft.Json.JsonProperty("MainCyclicConfig")]
         public string MainCyclicConfig{ get; set; }
 
         /// <summary>
         /// 依赖偏移类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubordinateCyclicConfig")]
+        [Newtonsoft.Json.JsonProperty("SubordinateCyclicConfig")]
         public string SubordinateCyclicConfig{ get; set; }
 
         /// <summary>
         /// 依赖策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DependencyStrategy")]
+        [Newtonsoft.Json.JsonProperty("DependencyStrategy")]
         public string DependencyStrategy{ get; set; }
 
         /// <summary>
         /// 自定义依赖偏移量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public string Offset{ get; set; }
 
         /// <summary>
         /// 更新人用户ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateUserId")]
+        [Newtonsoft.Json.JsonProperty("UpdateUserId")]
         public string UpdateUserId{ get; set; }
 
         /// <summary>
         /// 创建人用户ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateUserId")]
+        [Newtonsoft.Json.JsonProperty("CreateUserId")]
         public string CreateUserId{ get; set; }
 
         /// <summary>
         /// 租户ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 主账号ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerUserId")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserId")]
         public string OwnerUserId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

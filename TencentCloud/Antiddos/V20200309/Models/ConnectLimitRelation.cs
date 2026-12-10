@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConnectLimitRelation : AbstractModel
+    public class ConnectLimitRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接抑制配置
         /// </summary>
-        [JsonProperty("ConnectLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("ConnectLimitConfig")]
         public ConnectLimitConfig ConnectLimitConfig{ get; set; }
 
         /// <summary>
         /// 连接抑制关联的实例信息
         /// </summary>
-        [JsonProperty("InstanceDetailList")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetailList")]
         public InstanceRelation[] InstanceDetailList{ get; set; }
 
 

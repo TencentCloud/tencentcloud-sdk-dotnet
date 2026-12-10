@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStatisticSummaryResponse : AbstractModel
+    public class DescribeStatisticSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录制设备总数
         /// </summary>
-        [JsonProperty("RecordingDevice")]
+        [Newtonsoft.Json.JsonProperty("RecordingDevice")]
         public ulong? RecordingDevice{ get; set; }
 
         /// <summary>
         /// 非录制设备总数
         /// </summary>
-        [JsonProperty("NonRecordingDevice")]
+        [Newtonsoft.Json.JsonProperty("NonRecordingDevice")]
         public ulong? NonRecordingDevice{ get; set; }
 
         /// <summary>
         /// 观看流量总数。为直播观看流量与点播观看流量之和。单位：GB
         /// </summary>
-        [JsonProperty("WatchFlux")]
+        [Newtonsoft.Json.JsonProperty("WatchFlux")]
         public float? WatchFlux{ get; set; }
 
         /// <summary>
         /// 累计有效存储容量总数。单位：GB
         /// </summary>
-        [JsonProperty("StorageUsage")]
+        [Newtonsoft.Json.JsonProperty("StorageUsage")]
         public float? StorageUsage{ get; set; }
 
         /// <summary>
         /// X-P2P分享流量。单位 Byte
         /// </summary>
-        [JsonProperty("P2PFluxTotal")]
+        [Newtonsoft.Json.JsonProperty("P2PFluxTotal")]
         public float? P2PFluxTotal{ get; set; }
 
         /// <summary>
         /// X-P2P峰值带宽。 单位bps
         /// </summary>
-        [JsonProperty("P2PPeakValue")]
+        [Newtonsoft.Json.JsonProperty("P2PPeakValue")]
         public float? P2PPeakValue{ get; set; }
 
         /// <summary>
         /// RTMP推流路数 ( 直播推流)
         /// </summary>
-        [JsonProperty("LivePushTotal")]
+        [Newtonsoft.Json.JsonProperty("LivePushTotal")]
         public long? LivePushTotal{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

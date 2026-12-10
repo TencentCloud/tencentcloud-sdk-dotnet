@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchUpdateShadow : AbstractModel
+    public class BatchUpdateShadow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备影子的期望状态，格式为 Json 对象序列化之后的字符串
         /// </summary>
-        [JsonProperty("Desired")]
+        [Newtonsoft.Json.JsonProperty("Desired")]
         public string Desired{ get; set; }
 
 

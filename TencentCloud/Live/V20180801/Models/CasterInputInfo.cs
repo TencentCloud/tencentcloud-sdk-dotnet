@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CasterInputInfo : AbstractModel
+    public class CasterInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入源Index。范围[1, 24]</p>
         /// </summary>
-        [JsonProperty("InputIndex")]
+        [Newtonsoft.Json.JsonProperty("InputIndex")]
         public long? InputIndex{ get; set; }
 
         /// <summary>
         /// <p>输入源类型。范围[0,1,2,3,4]。0：推流地址。1：点播文件地址。2：直播拉流地址。3：图片地址。4：webrtc协议推流地址。</p>
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public long? InputType{ get; set; }
 
         /// <summary>
         /// <p>输入源的源地址。最大允许长度512。当InputType为0（推流地址），2（直播拉流地址），3（图片地址）,4（webrtc推流地址）这几种类型时，URL需填入该字段。</p>
         /// </summary>
-        [JsonProperty("InputUrl")]
+        [Newtonsoft.Json.JsonProperty("InputUrl")]
         public string InputUrl{ get; set; }
 
         /// <summary>
         /// <p>输入源描述。最大允许长度256字符。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>点播地址列表。仅当input type为1（点播地址）时，将一个或多个点播地址，填入该字段。单个地址最大允许长度512字符。最多允许同时填入5个地址。注：此时需保持InputUrl字段为空。</p>
         /// </summary>
-        [JsonProperty("InputUrls")]
+        [Newtonsoft.Json.JsonProperty("InputUrls")]
         public string[] InputUrls{ get; set; }
 
         /// <summary>
         /// <p>是否启用点播无限循环播放。注：当前该字段未生效，默认为True。</p>
         /// </summary>
-        [JsonProperty("LoopEnable")]
+        [Newtonsoft.Json.JsonProperty("LoopEnable")]
         public bool? LoopEnable{ get; set; }
 
         /// <summary>
         /// <p>点播循环次数。允许值-1或正整数。当值为-1时，表示无限循环。当值为其他正整数时，表示循环对应次数。注：该字段暂未生效。</p>
         /// </summary>
-        [JsonProperty("LoopNumber")]
+        [Newtonsoft.Json.JsonProperty("LoopNumber")]
         public long? LoopNumber{ get; set; }
 
         /// <summary>
         /// <p>是否启用拉取到导播台。注：该字段默认强制为true。</p>
         /// </summary>
-        [JsonProperty("PullPushEnable")]
+        [Newtonsoft.Json.JsonProperty("PullPushEnable")]
         public bool? PullPushEnable{ get; set; }
 
         /// <summary>
         /// <p>输入源音量百分比。默认为100。表示音量为原始大小。允许值[0,200]。</p>
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public ulong? Volume{ get; set; }
 
 

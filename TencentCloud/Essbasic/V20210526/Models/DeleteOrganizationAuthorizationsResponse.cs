@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteOrganizationAuthorizationsResponse : AbstractModel
+    public class DeleteOrganizationAuthorizationsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 清理认证流的详细信息，包括企业名称、认证流唯一 ID 以及清理认证流过程中产生的错误信息。
         /// </summary>
-        [JsonProperty("DeleteOrganizationAuthorizationInfos")]
+        [Newtonsoft.Json.JsonProperty("DeleteOrganizationAuthorizationInfos")]
         public DeleteOrganizationAuthorizationInfo[] DeleteOrganizationAuthorizationInfos{ get; set; }
 
         /// <summary>
         /// 批量清理认证流返回的状态值其中包括- 1 全部成功- 2 部分成功- 3 全部失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyImageAttributeRequest : AbstractModel
+    public class ModifyImageAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像ID，形如img-gvbnzy6f
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
@@ -35,14 +33,14 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 不得超过20个字符。
         /// - 镜像名称不能与已有镜像重复。
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 设置新的镜像描述；必须满足下列限制：
         /// - 不得超过60个字符。
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCmdTemplateRequest : AbstractModel
+    public class CreateCmdTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板名，最大长度32字符，不能包含空白字符
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 命令列表，\n分隔，最大长度32768字节
         /// </summary>
-        [JsonProperty("CmdList")]
+        [Newtonsoft.Json.JsonProperty("CmdList")]
         public string CmdList{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Dasb.V20191018.Models
         /// 0:表示非base64加密
         /// 1:表示是base64加密
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public ulong? Encoding{ get; set; }
 
 

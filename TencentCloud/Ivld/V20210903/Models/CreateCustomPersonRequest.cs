@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomPersonRequest : AbstractModel
+    public class CreateCustomPersonRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义人物姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 自定义人物简要信息(仅用于标记，不支持检索)
         /// </summary>
-        [JsonProperty("BasicInfo")]
+        [Newtonsoft.Json.JsonProperty("BasicInfo")]
         public string BasicInfo{ get; set; }
 
         /// <summary>
         /// 自定义分类ID，如不存在接口会报错
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// 自定义人物图片URL，可支持任意地址，推荐使用COS
         /// </summary>
-        [JsonProperty("ImageURL")]
+        [Newtonsoft.Json.JsonProperty("ImageURL")]
         public string ImageURL{ get; set; }
 
         /// <summary>
         /// 原始图片base64编码后的数据
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentCollaborationConfig : AbstractModel
+    public class AgentCollaborationConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协同方式。枚举值: 1:自由转交：Agent之间可自由传递任务, 2:工作流编排：基于预定义流程的协同, 3:Plan-and-Execute：规划与执行分离的协同模式
         /// </summary>
-        [JsonProperty("AgentCollaborationMode")]
+        [Newtonsoft.Json.JsonProperty("AgentCollaborationMode")]
         public long? AgentCollaborationMode{ get; set; }
 
         /// <summary>
         /// 工作流Id
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 工作流名称
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
 

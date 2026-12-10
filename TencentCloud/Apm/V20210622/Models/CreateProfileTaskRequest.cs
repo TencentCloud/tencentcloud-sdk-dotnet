@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProfileTaskRequest : AbstractModel
+    public class CreateProfileTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// APM业务系统ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 应用实例（在线）
         /// </summary>
-        [JsonProperty("ServiceInstance")]
+        [Newtonsoft.Json.JsonProperty("ServiceInstance")]
         public string ServiceInstance{ get; set; }
 
         /// <summary>
         /// 事件类型（cpu、alloc）
         /// </summary>
-        [JsonProperty("Event")]
+        [Newtonsoft.Json.JsonProperty("Event")]
         public string Event{ get; set; }
 
         /// <summary>
         /// 任务持续时长(单位：毫秒)，范围限制在5~180秒
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// 执行次数，范围限制在1~100次
         /// </summary>
-        [JsonProperty("AllTimes")]
+        [Newtonsoft.Json.JsonProperty("AllTimes")]
         public long? AllTimes{ get; set; }
 
         /// <summary>
         /// 开始时间戳，0代表从当前开始(单位：秒)
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 任务执行间隔(单位：毫秒)，范围限制在10~600秒，不可小于1.5倍的Duration
         /// </summary>
-        [JsonProperty("TaskInterval")]
+        [Newtonsoft.Json.JsonProperty("TaskInterval")]
         public long? TaskInterval{ get; set; }
 
 

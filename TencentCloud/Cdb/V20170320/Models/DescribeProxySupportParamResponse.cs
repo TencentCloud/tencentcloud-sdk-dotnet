@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProxySupportParamResponse : AbstractModel
+    public class DescribeProxySupportParamResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支持最大代理版本
         /// </summary>
-        [JsonProperty("ProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("ProxyVersion")]
         public string ProxyVersion{ get; set; }
 
         /// <summary>
         /// 是否支持连接池
         /// </summary>
-        [JsonProperty("SupportPool")]
+        [Newtonsoft.Json.JsonProperty("SupportPool")]
         public bool? SupportPool{ get; set; }
 
         /// <summary>
         /// 连接池最小值
         /// </summary>
-        [JsonProperty("PoolMin")]
+        [Newtonsoft.Json.JsonProperty("PoolMin")]
         public ulong? PoolMin{ get; set; }
 
         /// <summary>
         /// 连接池最大值
         /// </summary>
-        [JsonProperty("PoolMax")]
+        [Newtonsoft.Json.JsonProperty("PoolMax")]
         public ulong? PoolMax{ get; set; }
 
         /// <summary>
         /// 是否支持事务拆分
         /// </summary>
-        [JsonProperty("SupportTransSplit")]
+        [Newtonsoft.Json.JsonProperty("SupportTransSplit")]
         public bool? SupportTransSplit{ get; set; }
 
         /// <summary>
         /// 支持连接池的最小代理版本
         /// </summary>
-        [JsonProperty("SupportPoolMinVersion")]
+        [Newtonsoft.Json.JsonProperty("SupportPoolMinVersion")]
         public string SupportPoolMinVersion{ get; set; }
 
         /// <summary>
         /// 支持事务拆分的最小代理版本
         /// </summary>
-        [JsonProperty("SupportTransSplitMinVersion")]
+        [Newtonsoft.Json.JsonProperty("SupportTransSplitMinVersion")]
         public string SupportTransSplitMinVersion{ get; set; }
 
         /// <summary>
         /// 是否支持设置只读
         /// </summary>
-        [JsonProperty("SupportReadOnly")]
+        [Newtonsoft.Json.JsonProperty("SupportReadOnly")]
         public bool? SupportReadOnly{ get; set; }
 
         /// <summary>
         /// 是否自动均衡负载
         /// </summary>
-        [JsonProperty("SupportAutoLoadBalance")]
+        [Newtonsoft.Json.JsonProperty("SupportAutoLoadBalance")]
         public bool? SupportAutoLoadBalance{ get; set; }
 
         /// <summary>
         /// 是否支持接入模式
         /// </summary>
-        [JsonProperty("SupportAccessMode")]
+        [Newtonsoft.Json.JsonProperty("SupportAccessMode")]
         public bool? SupportAccessMode{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

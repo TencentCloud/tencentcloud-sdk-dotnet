@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeStyles : AbstractModel
+    public class ComposeStyles : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 样式 Id，用于和轨道元素中的样式关联。
         /// 注意：允许字母、数字、-、_ 组合，最长 32 字符。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 样式类型，取值有：
         /// <li>Subtitle：字幕样式。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 字幕样式信息，当 Type = Subtitle 时有效。
         /// </summary>
-        [JsonProperty("Subtitle")]
+        [Newtonsoft.Json.JsonProperty("Subtitle")]
         public ComposeSubtitleStyle Subtitle{ get; set; }
 
 

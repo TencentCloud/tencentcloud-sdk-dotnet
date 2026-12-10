@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyFreeCertificateResponse : AbstractModel
+    public class ApplyFreeCertificateResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当 VerificationMethod 为 dns_challenge 时，域名申请免费证书的相关验证信息。
         /// </summary>
-        [JsonProperty("DnsVerification")]
+        [Newtonsoft.Json.JsonProperty("DnsVerification")]
         public DnsVerification DnsVerification{ get; set; }
 
         /// <summary>
         /// 当 VerificationMethod 为 http_challenge 时，域名申请免费证书的相关验证信息。
         /// </summary>
-        [JsonProperty("FileVerification")]
+        [Newtonsoft.Json.JsonProperty("FileVerification")]
         public FileVerification FileVerification{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

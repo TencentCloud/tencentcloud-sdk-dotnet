@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoadBalancerListByCertIdRequest : AbstractModel
+    public class DescribeLoadBalancerListByCertIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务端证书的ID，或客户端证书的ID。可以通过 [DescribeCertificate](https://cloud.tencent.com/document/api/400/41674) 接口查询。
         /// 数组最大长度为20。
         /// </summary>
-        [JsonProperty("CertIds")]
+        [Newtonsoft.Json.JsonProperty("CertIds")]
         public string[] CertIds{ get; set; }
 
 

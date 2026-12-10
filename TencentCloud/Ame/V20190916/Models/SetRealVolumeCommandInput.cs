@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetRealVolumeCommandInput : AbstractModel
+    public class SetRealVolumeCommandInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 真实音量大小，取值范围为 0~100，默认值为 50。
         /// </summary>
-        [JsonProperty("RealVolume")]
+        [Newtonsoft.Json.JsonProperty("RealVolume")]
         public long? RealVolume{ get; set; }
 
 

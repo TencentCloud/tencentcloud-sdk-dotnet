@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntentionActionResult : AbstractModel
+    public class IntentionActionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -49,21 +47,21 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 若在人脸核身过程失败、未进入意愿确认过程，则该参数返回为空，请参考人脸核身错误码结果（DetectInfoText.ErrCode)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FinalResultDetailCode")]
+        [Newtonsoft.Json.JsonProperty("FinalResultDetailCode")]
         public long? FinalResultDetailCode{ get; set; }
 
         /// <summary>
         /// 意愿核身错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FinalResultMessage")]
+        [Newtonsoft.Json.JsonProperty("FinalResultMessage")]
         public string FinalResultMessage{ get; set; }
 
         /// <summary>
         /// 意愿核身结果详细数据，与每段点头确认过程一一对应
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public IntentionActionResultDetail[] Details{ get; set; }
 
 

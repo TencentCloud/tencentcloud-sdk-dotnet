@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{423CA746-9292-4983-8EFD-3A0B2F167221}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1550</VersionPrefix>
+    <VersionPrefix>3.0.1551</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -214,6 +214,7 @@
     <Compile Include="Mrs\**\*.cs" />
     <Compile Include="Ms\**\*.cs" />
     <Compile Include="Msp\**\*.cs" />
+    <Compile Include="Nexa\**\*.cs" />
     <Compile Include="Nlp\**\*.cs" />
     <Compile Include="Npp\**\*.cs" />
     <Compile Include="Oceanus\**\*.cs" />

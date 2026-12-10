@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GynaecologyBaseItem : AbstractModel
+    public class GynaecologyBaseItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 外阴
         /// </summary>
-        [JsonProperty("Vulva")]
+        [Newtonsoft.Json.JsonProperty("Vulva")]
         public GynaecologyVulva Vulva{ get; set; }
 
         /// <summary>
         /// 阴道
         /// </summary>
-        [JsonProperty("Vagina")]
+        [Newtonsoft.Json.JsonProperty("Vagina")]
         public GynaecologyVagina Vagina{ get; set; }
 
         /// <summary>
         /// 子宫颈
         /// </summary>
-        [JsonProperty("Cervix")]
+        [Newtonsoft.Json.JsonProperty("Cervix")]
         public GynaecologyCervix Cervix{ get; set; }
 
         /// <summary>
         /// 子宫
         /// </summary>
-        [JsonProperty("Uterus")]
+        [Newtonsoft.Json.JsonProperty("Uterus")]
         public GynaecologyUterus Uterus{ get; set; }
 
         /// <summary>
         /// 子宫附件
         /// </summary>
-        [JsonProperty("Adnexal")]
+        [Newtonsoft.Json.JsonProperty("Adnexal")]
         public GynaecologyAdnexal Adnexal{ get; set; }
 
         /// <summary>
         /// 盆腔
         /// </summary>
-        [JsonProperty("PelvicCavity")]
+        [Newtonsoft.Json.JsonProperty("PelvicCavity")]
         public GynaecologyPelvicCavity PelvicCavity{ get; set; }
 
         /// <summary>
         /// 妇科其他
         /// </summary>
-        [JsonProperty("Others")]
+        [Newtonsoft.Json.JsonProperty("Others")]
         public KeyValueItem[] Others{ get; set; }
 
         /// <summary>
         /// 月经史
         /// </summary>
-        [JsonProperty("MenstrualHistory")]
+        [Newtonsoft.Json.JsonProperty("MenstrualHistory")]
         public GynaecologyMenstrualHistory MenstrualHistory{ get; set; }
 
         /// <summary>
         /// 小结
         /// </summary>
-        [JsonProperty("BriefSummary")]
+        [Newtonsoft.Json.JsonProperty("BriefSummary")]
         public GynaecologyBriefSummary BriefSummary{ get; set; }
 
 

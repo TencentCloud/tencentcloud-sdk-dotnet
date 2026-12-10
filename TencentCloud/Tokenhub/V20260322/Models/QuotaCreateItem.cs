@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuotaCreateItem : AbstractModel
+    public class QuotaCreateItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>限额周期。取值：d（按日）、m（按月）、lifetime（总额度，不重置）。</p>
         /// </summary>
-        [JsonProperty("CycleUnit")]
+        [Newtonsoft.Json.JsonProperty("CycleUnit")]
         public string CycleUnit{ get; set; }
 
         /// <summary>
         /// <p>维度当期限额总量（Token 数），不能大于10万亿。使用字符串避免大数精度丢失。</p>
         /// </summary>
-        [JsonProperty("CycleCredits")]
+        [Newtonsoft.Json.JsonProperty("CycleCredits")]
         public string CycleCredits{ get; set; }
 
         /// <summary>
         /// <p>月度限额起始日。CycleUnit 为 m 时可选，1~31，默认 1。小月（如 2 月）由下游自动取该月最后一天。</p>
         /// </summary>
-        [JsonProperty("MonthStartDay")]
+        [Newtonsoft.Json.JsonProperty("MonthStartDay")]
         public long? MonthStartDay{ get; set; }
 
 

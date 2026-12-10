@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HandleParam : AbstractModel
+    public class HandleParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ocr引擎
         /// </summary>
-        [JsonProperty("OcrEngineType")]
+        [Newtonsoft.Json.JsonProperty("OcrEngineType")]
         public long? OcrEngineType{ get; set; }
 
         /// <summary>
         /// 是否返回分行文本内容
         /// </summary>
-        [JsonProperty("IsReturnText")]
+        [Newtonsoft.Json.JsonProperty("IsReturnText")]
         public bool? IsReturnText{ get; set; }
 
         /// <summary>
         /// 顺时针旋转角度
         /// </summary>
-        [JsonProperty("RotateTheAngle")]
+        [Newtonsoft.Json.JsonProperty("RotateTheAngle")]
         public float? RotateTheAngle{ get; set; }
 
         /// <summary>
         /// 自动适配方向,仅支持优图引擎
         /// </summary>
-        [JsonProperty("AutoFitDirection")]
+        [Newtonsoft.Json.JsonProperty("AutoFitDirection")]
         public bool? AutoFitDirection{ get; set; }
 
         /// <summary>
         /// 坐标优化
         /// </summary>
-        [JsonProperty("AutoOptimizeCoordinate")]
+        [Newtonsoft.Json.JsonProperty("AutoOptimizeCoordinate")]
         public bool? AutoOptimizeCoordinate{ get; set; }
 
         /// <summary>
         /// 是否开启图片压缩，开启时imageOriginalSize必须正确填写
         /// </summary>
-        [JsonProperty("IsScale")]
+        [Newtonsoft.Json.JsonProperty("IsScale")]
         public bool? IsScale{ get; set; }
 
         /// <summary>
         /// 原始图片大小(单位byes),用来判断该图片是否需要压缩
         /// </summary>
-        [JsonProperty("ImageOriginalSize")]
+        [Newtonsoft.Json.JsonProperty("ImageOriginalSize")]
         public ulong? ImageOriginalSize{ get; set; }
 
         /// <summary>
         /// 采用后台默认值(2048Kb)
         /// </summary>
-        [JsonProperty("ScaleTargetSize")]
+        [Newtonsoft.Json.JsonProperty("ScaleTargetSize")]
         public ulong? ScaleTargetSize{ get; set; }
 
 

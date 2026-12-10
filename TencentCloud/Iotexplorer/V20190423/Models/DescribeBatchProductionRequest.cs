@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBatchProductionRequest : AbstractModel
+    public class DescribeBatchProductionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 量产ID
         /// </summary>
-        [JsonProperty("BatchProductionId")]
+        [Newtonsoft.Json.JsonProperty("BatchProductionId")]
         public string BatchProductionId{ get; set; }
 
 

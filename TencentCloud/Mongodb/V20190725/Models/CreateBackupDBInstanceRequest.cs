@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackupDBInstanceRequest : AbstractModel
+    public class CreateBackupDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例 ID。例如：cmgo-p8vn****。请登录 <a href="https://console.cloud.tencent.com/mongodb">MongoDB 控制台</a>在实例列表复制实例 ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>设置备份方式。</p><ul><li>0：逻辑备份。</li><li>1：物理备份。</li><li>3：快照备份。<br><strong>说明</strong>:</li><li>通用版实例支持逻辑备份与物理备份。云盘版实例支持物理备份与快照备份，暂不支持逻辑备份。</li><li>实例开通存储加密，则备份方式不能为物理备份。</li></ul>
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public long? BackupMethod{ get; set; }
 
         /// <summary>
         /// <p>备份备注信息。</p>
         /// </summary>
-        [JsonProperty("BackupRemark")]
+        [Newtonsoft.Json.JsonProperty("BackupRemark")]
         public string BackupRemark{ get; set; }
 
         /// <summary>
         /// <p>保存天数，-2-永久保留（不定期保留），-1-跟随长期保留时长，0-按配置天数，1~7300-自定义天数（最长20年）</p><p>单位：天</p>
         /// </summary>
-        [JsonProperty("BackupRetentionDays")]
+        [Newtonsoft.Json.JsonProperty("BackupRetentionDays")]
         public long? BackupRetentionDays{ get; set; }
 
 

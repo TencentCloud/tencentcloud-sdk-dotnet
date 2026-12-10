@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteJobsRequest : AbstractModel
+    public class DeleteJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作业Id列表
         /// </summary>
-        [JsonProperty("JobIds")]
+        [Newtonsoft.Json.JsonProperty("JobIds")]
         public string[] JobIds{ get; set; }
 
         /// <summary>
         /// 工作空间Id
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// 作业名称列表
         /// </summary>
-        [JsonProperty("JobNames")]
+        [Newtonsoft.Json.JsonProperty("JobNames")]
         public string[] JobNames{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTargetsForPolicyNode : AbstractModel
+    public class ListTargetsForPolicyNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>scp账号uin或节点Id</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// <p>关联类型 1-节点关联 2-用户关联</p>
         /// </summary>
-        [JsonProperty("RelatedType")]
+        [Newtonsoft.Json.JsonProperty("RelatedType")]
         public ulong? RelatedType{ get; set; }
 
         /// <summary>
         /// <p>账号或者节点名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>绑定时间</p>
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// <p>目标对象所属的组织层级名称路径</p>
         /// </summary>
-        [JsonProperty("NodePath")]
+        [Newtonsoft.Json.JsonProperty("NodePath")]
         public string[] NodePath{ get; set; }
 
         /// <summary>
         /// <p>对应的组织层级 ID 路径</p>
         /// </summary>
-        [JsonProperty("NodePathIds")]
+        [Newtonsoft.Json.JsonProperty("NodePathIds")]
         public long?[] NodePathIds{ get; set; }
 
 

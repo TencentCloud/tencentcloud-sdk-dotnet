@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tccatalog.V20241024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTccCatalogsRequest : AbstractModel
+    public class DescribeTccCatalogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据目录Id
         /// </summary>
-        [JsonProperty("CatalogId")]
+        [Newtonsoft.Json.JsonProperty("CatalogId")]
         public string CatalogId{ get; set; }
 
         /// <summary>
         /// 数据目录名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 数据目录类型,当前支持：TCC-HIVE
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 状态信息：注册中0，待测试1，连接成功2，连接失败3，删除中4，已删除5
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 操作人uin
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

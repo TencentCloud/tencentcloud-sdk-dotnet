@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RayCluster : AbstractModel
+    public class RayCluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>RayCluster 集群名</p>
         /// </summary>
-        [JsonProperty("RayClusterName")]
+        [Newtonsoft.Json.JsonProperty("RayClusterName")]
         public string RayClusterName{ get; set; }
 
         /// <summary>
         /// <p>RayCluster 集群 id</p>
         /// </summary>
-        [JsonProperty("RayClusterId")]
+        [Newtonsoft.Json.JsonProperty("RayClusterId")]
         public long? RayClusterId{ get; set; }
 
         /// <summary>
         /// <p>pod 数量</p>
         /// </summary>
-        [JsonProperty("PodCount")]
+        [Newtonsoft.Json.JsonProperty("PodCount")]
         public long? PodCount{ get; set; }
 
         /// <summary>
         /// <p>集群创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>redis 实例数量</p>
         /// </summary>
-        [JsonProperty("RedisCount")]
+        [Newtonsoft.Json.JsonProperty("RedisCount")]
         public long? RedisCount{ get; set; }
 
         /// <summary>
         /// <p>创建类型</p><p>枚举值：</p><ul><li>1： 表单创建</li><li>2： yaml创建</li></ul>
         /// </summary>
-        [JsonProperty("SubmitType")]
+        [Newtonsoft.Json.JsonProperty("SubmitType")]
         public long? SubmitType{ get; set; }
 
         /// <summary>
         /// <p>head访问地址,也是dashboard地址</p>
         /// </summary>
-        [JsonProperty("DashboardUrl")]
+        [Newtonsoft.Json.JsonProperty("DashboardUrl")]
         public string DashboardUrl{ get; set; }
 
         /// <summary>
         /// <p>命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>raycluster挂载的volume数量</p>
         /// </summary>
-        [JsonProperty("StorageCount")]
+        [Newtonsoft.Json.JsonProperty("StorageCount")]
         public long? StorageCount{ get; set; }
 
 

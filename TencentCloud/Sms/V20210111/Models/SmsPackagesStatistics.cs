@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmsPackagesStatistics : AbstractModel
+    public class SmsPackagesStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>套餐包创建时间，UNIX 时间戳。</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("PackageCreateTime")]
+        [Newtonsoft.Json.JsonProperty("PackageCreateTime")]
         public ulong? PackageCreateTime{ get; set; }
 
         /// <summary>
         /// <p>套餐包生效时间，UNIX 时间戳。</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("PackageEffectiveTime")]
+        [Newtonsoft.Json.JsonProperty("PackageEffectiveTime")]
         public ulong? PackageEffectiveTime{ get; set; }
 
         /// <summary>
         /// <p>套餐包过期时间，UNIX 时间戳。</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("PackageExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("PackageExpiredTime")]
         public ulong? PackageExpiredTime{ get; set; }
 
         /// <summary>
         /// <p>套餐包条数。</p><p>单位：条</p>
         /// </summary>
-        [JsonProperty("PackageAmount")]
+        [Newtonsoft.Json.JsonProperty("PackageAmount")]
         public ulong? PackageAmount{ get; set; }
 
         /// <summary>
         /// <p>套餐包类别。</p><p>枚举值：</p><ul><li>0： 赠送套餐</li><li>1： 购买套餐包</li></ul>
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public ulong? PackageType{ get; set; }
 
         /// <summary>
         /// <p>套餐包 ID。</p>
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public ulong? PackageId{ get; set; }
 
         /// <summary>
         /// <p>当前使用套餐包条数。</p><p>单位：条</p>
         /// </summary>
-        [JsonProperty("CurrentUsage")]
+        [Newtonsoft.Json.JsonProperty("CurrentUsage")]
         public ulong? CurrentUsage{ get; set; }
 
 

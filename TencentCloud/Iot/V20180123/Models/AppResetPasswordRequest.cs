@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppResetPasswordRequest : AbstractModel
+    public class AppResetPasswordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问Token
         /// </summary>
-        [JsonProperty("AccessToken")]
+        [Newtonsoft.Json.JsonProperty("AccessToken")]
         public string AccessToken{ get; set; }
 
         /// <summary>
         /// 旧密码
         /// </summary>
-        [JsonProperty("OldPassword")]
+        [Newtonsoft.Json.JsonProperty("OldPassword")]
         public string OldPassword{ get; set; }
 
         /// <summary>
         /// 新密码
         /// </summary>
-        [JsonProperty("NewPassword")]
+        [Newtonsoft.Json.JsonProperty("NewPassword")]
         public string NewPassword{ get; set; }
 
 

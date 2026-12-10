@@ -17,99 +17,97 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatasourceConnectionConfig : AbstractModel
+    public class DatasourceConnectionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Mysql数据源连接的属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mysql")]
+        [Newtonsoft.Json.JsonProperty("Mysql")]
         public MysqlInfo Mysql{ get; set; }
 
         /// <summary>
         /// <p>Hive数据源连接的属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Hive")]
+        [Newtonsoft.Json.JsonProperty("Hive")]
         public HiveInfo Hive{ get; set; }
 
         /// <summary>
         /// <p>Kafka数据源连接的属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Kafka")]
+        [Newtonsoft.Json.JsonProperty("Kafka")]
         public KafkaInfo Kafka{ get; set; }
 
         /// <summary>
         /// <p>其他数据源连接的属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OtherDatasourceConnection")]
+        [Newtonsoft.Json.JsonProperty("OtherDatasourceConnection")]
         public OtherDatasourceConnection OtherDatasourceConnection{ get; set; }
 
         /// <summary>
         /// <p>PostgreSQL数据源连接的属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PostgreSql")]
+        [Newtonsoft.Json.JsonProperty("PostgreSql")]
         public DataSourceInfo PostgreSql{ get; set; }
 
         /// <summary>
         /// <p>SQLServer数据源连接的属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlServer")]
+        [Newtonsoft.Json.JsonProperty("SqlServer")]
         public DataSourceInfo SqlServer{ get; set; }
 
         /// <summary>
         /// <p>ClickHouse数据源连接的属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClickHouse")]
+        [Newtonsoft.Json.JsonProperty("ClickHouse")]
         public DataSourceInfo ClickHouse{ get; set; }
 
         /// <summary>
         /// <p>Elasticsearch数据源连接的属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Elasticsearch")]
+        [Newtonsoft.Json.JsonProperty("Elasticsearch")]
         public ElasticsearchInfo Elasticsearch{ get; set; }
 
         /// <summary>
         /// <p>TDSQL-PostgreSQL数据源连接的属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TDSQLPostgreSql")]
+        [Newtonsoft.Json.JsonProperty("TDSQLPostgreSql")]
         public DataSourceInfo TDSQLPostgreSql{ get; set; }
 
         /// <summary>
         /// <p>Doris数据源连接的属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TCHouseD")]
+        [Newtonsoft.Json.JsonProperty("TCHouseD")]
         public TCHouseD TCHouseD{ get; set; }
 
         /// <summary>
         /// <p>TccHive数据目录连接信息</p>
         /// </summary>
-        [JsonProperty("TccHive")]
+        [Newtonsoft.Json.JsonProperty("TccHive")]
         public TccHive TccHive{ get; set; }
 
         /// <summary>
         /// <p>MongoDB 数据源</p>
         /// </summary>
-        [JsonProperty("MongoDB")]
+        [Newtonsoft.Json.JsonProperty("MongoDB")]
         public DataSourceInfo MongoDB{ get; set; }
 
         /// <summary>
         /// <p>TCHouseP数据源</p>
         /// </summary>
-        [JsonProperty("TCHouseP")]
+        [Newtonsoft.Json.JsonProperty("TCHouseP")]
         public TCHousePInfo TCHouseP{ get; set; }
 
 

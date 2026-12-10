@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusAlertmanagerConfigInhibitRule : AbstractModel
+    public class PrometheusAlertmanagerConfigInhibitRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source 告警的标签匹配规则，比如 "a=b"、"a!=c" 等
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceMatchers")]
+        [Newtonsoft.Json.JsonProperty("SourceMatchers")]
         public string[] SourceMatchers{ get; set; }
 
         /// <summary>
         /// Target 告警的标签匹配规则，比如 "a=b"、"a!=c" 等
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetMatchers")]
+        [Newtonsoft.Json.JsonProperty("TargetMatchers")]
         public string[] TargetMatchers{ get; set; }
 
         /// <summary>
         /// Source 和 Target 告警都必须有的一组标签名，比如 alertname、cluster 等
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Equal")]
+        [Newtonsoft.Json.JsonProperty("Equal")]
         public string[] Equal{ get; set; }
 
 

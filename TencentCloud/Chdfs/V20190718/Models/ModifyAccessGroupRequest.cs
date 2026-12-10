@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Chdfs.V20190718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccessGroupRequest : AbstractModel
+    public class ModifyAccessGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限组ID
         /// </summary>
-        [JsonProperty("AccessGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccessGroupId")]
         public string AccessGroupId{ get; set; }
 
         /// <summary>
         /// 权限组名称
         /// </summary>
-        [JsonProperty("AccessGroupName")]
+        [Newtonsoft.Json.JsonProperty("AccessGroupName")]
         public string AccessGroupName{ get; set; }
 
         /// <summary>
         /// 权限组描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

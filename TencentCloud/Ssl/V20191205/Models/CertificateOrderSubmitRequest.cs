@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertificateOrderSubmitRequest : AbstractModel
+    public class CertificateOrderSubmitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待提交资料的付费证书 ID。	
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// 是否删除自动DNS验证值：0，不删除； 1，删除； 默认不删除
         /// </summary>
-        [JsonProperty("DeleteDnsAutoRecord")]
+        [Newtonsoft.Json.JsonProperty("DeleteDnsAutoRecord")]
         public ulong? DeleteDnsAutoRecord{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// DNS：手动添加域名DNS验证，需用户手动去域名解析服务商添加验证值
         /// FILE：手动添加域名文件验证。 需要用户手动在域名站点根目录添加指定路径文件进行文件验证， http&https任一通过即可；且域名站点需海外CA机构能访问， 具体访问白名单见控制台页面
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
 

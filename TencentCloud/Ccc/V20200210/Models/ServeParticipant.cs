@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServeParticipant : AbstractModel
+    public class ServeParticipant : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 座席邮箱
         /// </summary>
-        [JsonProperty("Mail")]
+        [Newtonsoft.Json.JsonProperty("Mail")]
         public string Mail{ get; set; }
 
         /// <summary>
         /// 座席电话
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 振铃时间戳，Unix 秒级时间戳
         /// </summary>
-        [JsonProperty("RingTimestamp")]
+        [Newtonsoft.Json.JsonProperty("RingTimestamp")]
         public long? RingTimestamp{ get; set; }
 
         /// <summary>
         /// 接听时间戳，Unix 秒级时间戳
         /// </summary>
-        [JsonProperty("AcceptTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AcceptTimestamp")]
         public long? AcceptTimestamp{ get; set; }
 
         /// <summary>
         /// 结束时间戳，Unix 秒级时间戳
         /// </summary>
-        [JsonProperty("EndedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("EndedTimestamp")]
         public long? EndedTimestamp{ get; set; }
 
         /// <summary>
         /// 录音 ID，能够索引到座席侧的录音
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// 参与者类型，"staffSeat", "outboundSeat", "staffPhoneSeat"
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 转接来源座席信息
         /// </summary>
-        [JsonProperty("TransferFrom")]
+        [Newtonsoft.Json.JsonProperty("TransferFrom")]
         public string TransferFrom{ get; set; }
 
         /// <summary>
         /// 转接来源参与者类型，取值与 Type 一致
         /// </summary>
-        [JsonProperty("TransferFromType")]
+        [Newtonsoft.Json.JsonProperty("TransferFromType")]
         public string TransferFromType{ get; set; }
 
         /// <summary>
         /// 转接去向座席信息
         /// </summary>
-        [JsonProperty("TransferTo")]
+        [Newtonsoft.Json.JsonProperty("TransferTo")]
         public string TransferTo{ get; set; }
 
         /// <summary>
         /// 转接去向参与者类型，取值与 Type 一致
         /// </summary>
-        [JsonProperty("TransferToType")]
+        [Newtonsoft.Json.JsonProperty("TransferToType")]
         public string TransferToType{ get; set; }
 
         /// <summary>
         /// 技能组 ID
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
         /// <summary>
@@ -103,37 +101,37 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// 
         /// 英文详情[参考](https://www.tencentcloud.com/document/product/1229/71847?lang=en)
         /// </summary>
-        [JsonProperty("EndStatusString")]
+        [Newtonsoft.Json.JsonProperty("EndStatusString")]
         public string EndStatusString{ get; set; }
 
         /// <summary>
         /// 录音 URL
         /// </summary>
-        [JsonProperty("RecordURL")]
+        [Newtonsoft.Json.JsonProperty("RecordURL")]
         public string RecordURL{ get; set; }
 
         /// <summary>
         /// 参与者序号，从 0 开始
         /// </summary>
-        [JsonProperty("Sequence")]
+        [Newtonsoft.Json.JsonProperty("Sequence")]
         public long? Sequence{ get; set; }
 
         /// <summary>
         /// 开始时间戳，Unix 秒级时间戳
         /// </summary>
-        [JsonProperty("StartTimestamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimestamp")]
         public long? StartTimestamp{ get; set; }
 
         /// <summary>
         /// 技能组名称
         /// </summary>
-        [JsonProperty("SkillGroupName")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupName")]
         public string SkillGroupName{ get; set; }
 
         /// <summary>
         /// 录音转存第三方COS地址
         /// </summary>
-        [JsonProperty("CustomRecordURL")]
+        [Newtonsoft.Json.JsonProperty("CustomRecordURL")]
         public string CustomRecordURL{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DimensionScore : AbstractModel
+    public class DimensionScore : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 维度评分列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DimensionScoreList")]
+        [Newtonsoft.Json.JsonProperty("DimensionScoreList")]
         public DimensionScoreInfo[] DimensionScoreList{ get; set; }
 
 

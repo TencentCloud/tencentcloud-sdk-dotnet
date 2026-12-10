@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VariableValueFrom : AbstractModel
+    public class VariableValueFrom : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>引用的字段路径配置对象，用于指定引用的环境级 Secret 路径与是否可选。</p>
         /// </summary>
-        [JsonProperty("FieldRef")]
+        [Newtonsoft.Json.JsonProperty("FieldRef")]
         public VariableFieldRef FieldRef{ get; set; }
 
 

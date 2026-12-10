@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSSpeedLimitConfig : AbstractModel
+    public class DDoSSpeedLimitConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,25 +28,25 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 2(基于目的端口限速)
         /// ]
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
         /// 限速值，每种类型的限速值最多支持1个；该字段数组至少有一种限速值
         /// </summary>
-        [JsonProperty("SpeedValues")]
+        [Newtonsoft.Json.JsonProperty("SpeedValues")]
         public SpeedValue[] SpeedValues{ get; set; }
 
         /// <summary>
         /// 此字段已弃用，请填写新字段DstPortList。
         /// </summary>
-        [JsonProperty("DstPortScopes")]
+        [Newtonsoft.Json.JsonProperty("DstPortScopes")]
         public PortSegment[] DstPortScopes{ get; set; }
 
         /// <summary>
         /// 配置ID，配置添加成功后生成；添加新限制配置时不用填写此字段，修改或删除限速配置时需要填写配置ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -61,13 +59,13 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// ]
         /// 注意：当自定义协议号范围时，只能填写协议号，多个范围;分隔；当填写ALL时不能再填写其他协议或协议号。
         /// </summary>
-        [JsonProperty("ProtocolList")]
+        [Newtonsoft.Json.JsonProperty("ProtocolList")]
         public string ProtocolList{ get; set; }
 
         /// <summary>
         /// 端口范围列表，最多8个，多个;分隔，范围表示用-；此端口范围必须填写；填写样式1:0-65535，样式2:80;443;1000-2000
         /// </summary>
-        [JsonProperty("DstPortList")]
+        [Newtonsoft.Json.JsonProperty("DstPortList")]
         public string DstPortList{ get; set; }
 
 

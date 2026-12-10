@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Afc.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransportGeneralInterfaceInput : AbstractModel
+    public class TransportGeneralInterfaceInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公证处请求接口名
         /// </summary>
-        [JsonProperty("InterfaceName")]
+        [Newtonsoft.Json.JsonProperty("InterfaceName")]
         public string InterfaceName{ get; set; }
 
         /// <summary>
         /// 公证处业务详情二层入参
         /// </summary>
-        [JsonProperty("NotarizationInput")]
+        [Newtonsoft.Json.JsonProperty("NotarizationInput")]
         public string NotarizationInput{ get; set; }
 
         /// <summary>
         /// 业务二层详情入参的哈希签名
         /// </summary>
-        [JsonProperty("NotarizationSign")]
+        [Newtonsoft.Json.JsonProperty("NotarizationSign")]
         public string NotarizationSign{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetworkAclEntriesRequest : AbstractModel
+    public class ModifyNetworkAclEntriesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络ACL实例ID。例如：acl-12345678。
         /// </summary>
-        [JsonProperty("NetworkAclId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclId")]
         public string NetworkAclId{ get; set; }
 
         /// <summary>
         /// 网络ACL规则集。NetworkAclEntrySet和NetworkAclQuintupleSet只能输入一个。
         /// </summary>
-        [JsonProperty("NetworkAclEntrySet")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclEntrySet")]
         public NetworkAclEntrySet NetworkAclEntrySet{ get; set; }
 
         /// <summary>
         /// 网络ACL五元组规则集。NetworkAclEntrySet和NetworkAclQuintupleSet只能输入一个。
         /// </summary>
-        [JsonProperty("NetworkAclQuintupleSet")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclQuintupleSet")]
         public NetworkAclQuintupleEntries NetworkAclQuintupleSet{ get; set; }
 
         /// <summary>
         /// 三元组的增量更新。该接口的默认语义为全量覆盖。当需要实现增量更新语义时，设置该参数为True。
         /// </summary>
-        [JsonProperty("EnableUpdateAclEntries")]
+        [Newtonsoft.Json.JsonProperty("EnableUpdateAclEntries")]
         public bool? EnableUpdateAclEntries{ get; set; }
 
 

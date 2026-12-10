@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetServicesReq : AbstractModel
+    public class TargetServicesReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vm ip
         /// </summary>
-        [JsonProperty("VmIp")]
+        [Newtonsoft.Json.JsonProperty("VmIp")]
         public string VmIp{ get; set; }
 
         /// <summary>
         /// vpc id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// vm port
         /// </summary>
-        [JsonProperty("VmPort")]
+        [Newtonsoft.Json.JsonProperty("VmPort")]
         public long? VmPort{ get; set; }
 
         /// <summary>
         /// cvm所在宿主机ip
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// docker ip
         /// </summary>
-        [JsonProperty("DockerIp")]
+        [Newtonsoft.Json.JsonProperty("DockerIp")]
         public string DockerIp{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelQuotaRequest : AbstractModel
+    public class DescribeModelQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型 ID。可通过 DescribeModelList 获取。</p>
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
 

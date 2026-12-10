@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverrideAIDubbingParameter : AbstractModel
+    public class OverrideAIDubbingParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>翻译配置信息。</p>
         /// </summary>
-        [JsonProperty("TranslateConfig")]
+        [Newtonsoft.Json.JsonProperty("TranslateConfig")]
         public DubbingTranslateConfig TranslateConfig{ get; set; }
 
         /// <summary>
         /// <p>字幕配置信息。</p>
         /// </summary>
-        [JsonProperty("SubtitleConfig")]
+        [Newtonsoft.Json.JsonProperty("SubtitleConfig")]
         public DubbingSubtitleConfig SubtitleConfig{ get; set; }
 
         /// <summary>
         /// <p>配音配置信息。</p>
         /// </summary>
-        [JsonProperty("DubbingConfig")]
+        [Newtonsoft.Json.JsonProperty("DubbingConfig")]
         public DubbingConfig DubbingConfig{ get; set; }
 
         /// <summary>
         /// <p>输出配置信息。</p>
         /// </summary>
-        [JsonProperty("OutputConfig")]
+        [Newtonsoft.Json.JsonProperty("OutputConfig")]
         public DubbingOutputConfig OutputConfig{ get; set; }
 
 

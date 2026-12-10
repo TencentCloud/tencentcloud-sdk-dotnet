@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAliasDomainStatusRequest : AbstractModel
+    public class ModifyAliasDomainStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> false：开启别称域名；</li>
         /// <li> true：关闭别称域名。</li>
         /// </summary>
-        [JsonProperty("Paused")]
+        [Newtonsoft.Json.JsonProperty("Paused")]
         public bool? Paused{ get; set; }
 
         /// <summary>
         /// 待修改状态的别称域名名称。如果为空，则不执行修改状态操作。
         /// </summary>
-        [JsonProperty("AliasNames")]
+        [Newtonsoft.Json.JsonProperty("AliasNames")]
         public string[] AliasNames{ get; set; }
 
 

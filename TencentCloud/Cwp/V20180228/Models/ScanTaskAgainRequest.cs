@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanTaskAgainRequest : AbstractModel
+    public class ScanTaskAgainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块类型 当前提供 Malware 木马 , Vul 漏洞 , Baseline 基线
         /// </summary>
-        [JsonProperty("ModuleType")]
+        [Newtonsoft.Json.JsonProperty("ModuleType")]
         public string ModuleType{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// 自选服务器时生效，主机quuid的string数组
         /// </summary>
-        [JsonProperty("QuuidList")]
+        [Newtonsoft.Json.JsonProperty("QuuidList")]
         public string[] QuuidList{ get; set; }
 
         /// <summary>
         /// 扫描超时时长
         /// </summary>
-        [JsonProperty("TimeoutPeriod")]
+        [Newtonsoft.Json.JsonProperty("TimeoutPeriod")]
         public ulong? TimeoutPeriod{ get; set; }
 
 

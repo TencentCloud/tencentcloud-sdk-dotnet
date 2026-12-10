@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBUpdateMachineItem : AbstractModel
+    public class KBUpdateMachineItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// KB补丁ID
         /// </summary>
-        [JsonProperty("KBId")]
+        [Newtonsoft.Json.JsonProperty("KBId")]
         public long? KBId{ get; set; }
 
         /// <summary>
         /// 主机实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 主机名称
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 主机IP
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// 公网IP
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 操作系统名称
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// ONLINE：在线
         /// OFFLINE：离线
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// STOPPED：已停止
         /// EXPIRED：待回收
         /// </summary>
-        [JsonProperty("HostStatus")]
+        [Newtonsoft.Json.JsonProperty("HostStatus")]
         public string HostStatus{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0：不支持
         /// 1：支持
         /// </summary>
-        [JsonProperty("SupportAutoFix")]
+        [Newtonsoft.Json.JsonProperty("SupportAutoFix")]
         public long? SupportAutoFix{ get; set; }
 
         /// <summary>
@@ -97,38 +95,38 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 3：修复成功
         /// 4：修复超时
         /// </summary>
-        [JsonProperty("FixStatus")]
+        [Newtonsoft.Json.JsonProperty("FixStatus")]
         public long? FixStatus{ get; set; }
 
         /// <summary>
         /// 最近一次修复时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("LatestFixTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFixTime")]
         public string LatestFixTime{ get; set; }
 
         /// <summary>
         /// 不可修复原因，SupportAutoFix为0时返回
         /// </summary>
-        [JsonProperty("NotFixableReason")]
+        [Newtonsoft.Json.JsonProperty("NotFixableReason")]
         public string NotFixableReason{ get; set; }
 
         /// <summary>
         /// 不可修复原因关联动作，SupportAutoFix为0且存在可引导动作时返回
         /// </summary>
-        [JsonProperty("NotFixableAction")]
+        [Newtonsoft.Json.JsonProperty("NotFixableAction")]
         public VulFixableMachineAction NotFixableAction{ get; set; }
 
         /// <summary>
         /// 资产标签列表
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public MiniTagItem[] TagItems{ get; set; }
 
         /// <summary>
         /// 所属账号AppId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
@@ -139,7 +137,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// ULTIMATE：旗舰版
         /// PRO_LH：轻量版
         /// </summary>
-        [JsonProperty("PayVersion")]
+        [Newtonsoft.Json.JsonProperty("PayVersion")]
         public string PayVersion{ get; set; }
 
 

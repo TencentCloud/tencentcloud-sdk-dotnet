@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBCustomTaskStatusResponse : AbstractModel
+    public class DescribeDBCustomTaskStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务 ID</p><p>枚举值：</p><ul><li>Running： 运行中</li><li>Succeeded： 成功</li><li>Failed： 失败</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>任务所操作的每个资源的执行结果</p>
         /// </summary>
-        [JsonProperty("ResourceStatusSet")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatusSet")]
         public TaskResourceStatus[] ResourceStatusSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

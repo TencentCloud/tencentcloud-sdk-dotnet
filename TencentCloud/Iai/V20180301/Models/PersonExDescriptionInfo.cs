@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersonExDescriptionInfo : AbstractModel
+    public class PersonExDescriptionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人员描述字段Index，从0开始
         /// </summary>
-        [JsonProperty("PersonExDescriptionIndex")]
+        [Newtonsoft.Json.JsonProperty("PersonExDescriptionIndex")]
         public ulong? PersonExDescriptionIndex{ get; set; }
 
         /// <summary>
         /// 需要更新的人员描述字段内容
         /// </summary>
-        [JsonProperty("PersonExDescription")]
+        [Newtonsoft.Json.JsonProperty("PersonExDescription")]
         public string PersonExDescription{ get; set; }
 
 

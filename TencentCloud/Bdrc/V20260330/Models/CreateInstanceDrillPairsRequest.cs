@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstanceDrillPairsRequest : AbstractModel
+    public class CreateInstanceDrillPairsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 所属容灾保护组
         /// </summary>
-        [JsonProperty("ProtectGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupId")]
         public string ProtectGroupId{ get; set; }
 
         /// <summary>
         /// 演练组vpc
         /// </summary>
-        [JsonProperty("DrillPairGroupVpc")]
+        [Newtonsoft.Json.JsonProperty("DrillPairGroupVpc")]
         public string DrillPairGroupVpc{ get; set; }
 
         /// <summary>
         /// 文件系统复制对名称,不传则新名称为“未命名”
         /// </summary>
-        [JsonProperty("DrillPairGroupName")]
+        [Newtonsoft.Json.JsonProperty("DrillPairGroupName")]
         public string DrillPairGroupName{ get; set; }
 
         /// <summary>
         /// 用于保证请求幂等性的字符串。该字符串由客户生成，需保证不同请求之间唯一，最大值不超过64个ASCII字符。若不指定该参数，则无法保证请求的幂等性
         /// </summary>
-        [JsonProperty("CreationToken")]
+        [Newtonsoft.Json.JsonProperty("CreationToken")]
         public string CreationToken{ get; set; }
 
         /// <summary>
         /// 指定创建入哪个演练组
         /// </summary>
-        [JsonProperty("DrillPairGroupId")]
+        [Newtonsoft.Json.JsonProperty("DrillPairGroupId")]
         public string DrillPairGroupId{ get; set; }
 
         /// <summary>
         /// 创建目标演练实例的参数列表
         /// </summary>
-        [JsonProperty("CreateTargetInstanceParameters")]
+        [Newtonsoft.Json.JsonProperty("CreateTargetInstanceParameters")]
         public CreateInstanceModel[] CreateTargetInstanceParameters{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Advisor.V20200721.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Conditions : AbstractModel
+    public class Conditions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 警告条件ID
         /// </summary>
-        [JsonProperty("ConditionId")]
+        [Newtonsoft.Json.JsonProperty("ConditionId")]
         public ulong? ConditionId{ get; set; }
 
         /// <summary>
         /// 警告级别，2:中风险，3:高风险
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 警告级别描述
         /// </summary>
-        [JsonProperty("LevelDesc")]
+        [Newtonsoft.Json.JsonProperty("LevelDesc")]
         public string LevelDesc{ get; set; }
 
         /// <summary>
         /// 警告条件描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
 

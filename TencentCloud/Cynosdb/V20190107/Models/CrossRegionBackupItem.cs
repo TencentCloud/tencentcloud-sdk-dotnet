@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CrossRegionBackupItem : AbstractModel
+    public class CrossRegionBackupItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份的目标地域
         /// </summary>
-        [JsonProperty("CrossRegion")]
+        [Newtonsoft.Json.JsonProperty("CrossRegion")]
         public string CrossRegion{ get; set; }
 
         /// <summary>
         /// 目标地域的备份任务ID
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public long? BackupId{ get; set; }
 
         /// <summary>
         /// 目标地域的备份状态
         /// </summary>
-        [JsonProperty("BackupStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupStatus")]
         public string BackupStatus{ get; set; }
 
 

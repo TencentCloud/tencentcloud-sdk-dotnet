@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteShieldInstancesRequest : AbstractModel
+    public class DeleteShieldInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务唯一标识ItemId的列表
         /// </summary>
-        [JsonProperty("ItemIds")]
+        [Newtonsoft.Json.JsonProperty("ItemIds")]
         public string[] ItemIds{ get; set; }
 
 

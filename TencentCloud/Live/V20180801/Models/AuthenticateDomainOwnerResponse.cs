@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthenticateDomainOwnerResponse : AbstractModel
+    public class AuthenticateDomainOwnerResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// VerifyType 传 dnsCheck 时，为要配的 TXT 记录值。
         /// VerifyType 传 fileCheck 时，为文件内容。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
@@ -37,20 +35,20 @@ namespace TencentCloud.Live.V20180801.Models
         /// >=0 为已验证归属。
         /// <0 未验证归属权。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// DomainName 对应的主域名。
         /// 同一主域名下的所有域名只需成功验证一次，后续均无需再验证。
         /// </summary>
-        [JsonProperty("MainDomain")]
+        [Newtonsoft.Json.JsonProperty("MainDomain")]
         public string MainDomain{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

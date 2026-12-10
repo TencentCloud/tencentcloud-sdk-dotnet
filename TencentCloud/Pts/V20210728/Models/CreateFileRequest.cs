@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFileRequest : AbstractModel
+    public class CreateFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件 ID。其值应为前序步骤上传该文件到 cos 桶后，文件在 cos 桶中的相应目录
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 项目 ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 文件种类，参数文件-1，协议文件-2，请求文件-3
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public long? Kind{ get; set; }
 
         /// <summary>
         /// 文件名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 文件大小
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 文件类型，文件夹-folder
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 行数
         /// </summary>
-        [JsonProperty("LineCount")]
+        [Newtonsoft.Json.JsonProperty("LineCount")]
         public long? LineCount{ get; set; }
 
         /// <summary>
         /// 前几行数据
         /// </summary>
-        [JsonProperty("HeadLines")]
+        [Newtonsoft.Json.JsonProperty("HeadLines")]
         public string[] HeadLines{ get; set; }
 
         /// <summary>
         /// 后几行数据
         /// </summary>
-        [JsonProperty("TailLines")]
+        [Newtonsoft.Json.JsonProperty("TailLines")]
         public string[] TailLines{ get; set; }
 
         /// <summary>
         /// 表头是否在文件内
         /// </summary>
-        [JsonProperty("HeaderInFile")]
+        [Newtonsoft.Json.JsonProperty("HeaderInFile")]
         public bool? HeaderInFile{ get; set; }
 
         /// <summary>
         /// 表头
         /// </summary>
-        [JsonProperty("HeaderColumns")]
+        [Newtonsoft.Json.JsonProperty("HeaderColumns")]
         public string[] HeaderColumns{ get; set; }
 
         /// <summary>
         /// 文件夹中的文件
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public FileInfo[] FileInfos{ get; set; }
 
 

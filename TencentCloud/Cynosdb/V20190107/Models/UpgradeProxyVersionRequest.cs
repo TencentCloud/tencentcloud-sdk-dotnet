@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeProxyVersionRequest : AbstractModel
+    public class UpgradeProxyVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 数据库代理当前版本
         /// </summary>
-        [JsonProperty("SrcProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("SrcProxyVersion")]
         public string SrcProxyVersion{ get; set; }
 
         /// <summary>
         /// 数据库代理升级版本
         /// </summary>
-        [JsonProperty("DstProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("DstProxyVersion")]
         public string DstProxyVersion{ get; set; }
 
         /// <summary>
         /// 数据库代理组ID
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// 升级时间 ：no（升级完成时）yes（实例维护时间）
         /// </summary>
-        [JsonProperty("IsInMaintainPeriod")]
+        [Newtonsoft.Json.JsonProperty("IsInMaintainPeriod")]
         public string IsInMaintainPeriod{ get; set; }
 
 

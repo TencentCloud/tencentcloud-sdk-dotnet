@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShipperInfo : AbstractModel
+    public class ShipperInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>投递规则ID</p>
         /// </summary>
-        [JsonProperty("ShipperId")]
+        [Newtonsoft.Json.JsonProperty("ShipperId")]
         public string ShipperId{ get; set; }
 
         /// <summary>
         /// <p>日志主题ID</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>投递的bucket地址</p>
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// <p>投递的前缀目录</p>
         /// </summary>
-        [JsonProperty("Prefix")]
+        [Newtonsoft.Json.JsonProperty("Prefix")]
         public string Prefix{ get; set; }
 
         /// <summary>
         /// <p>投递规则的名字</p>
         /// </summary>
-        [JsonProperty("ShipperName")]
+        [Newtonsoft.Json.JsonProperty("ShipperName")]
         public string ShipperName{ get; set; }
 
         /// <summary>
         /// <p>投递的时间间隔，单位 秒</p>
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// <p>投递的文件的最大值，单位 MB</p>
         /// </summary>
-        [JsonProperty("MaxSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSize")]
         public ulong? MaxSize{ get; set; }
 
         /// <summary>
         /// <p>是否生效</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// <p>投递日志的过滤规则</p>
         /// </summary>
-        [JsonProperty("FilterRules")]
+        [Newtonsoft.Json.JsonProperty("FilterRules")]
         public FilterRuleInfo[] FilterRules{ get; set; }
 
         /// <summary>
         /// <p>投递日志的分区规则，支持strftime的时间格式表示</p>
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public string Partition{ get; set; }
 
         /// <summary>
         /// <p>投递日志的压缩配置</p>
         /// </summary>
-        [JsonProperty("Compress")]
+        [Newtonsoft.Json.JsonProperty("Compress")]
         public CompressInfo Compress{ get; set; }
 
         /// <summary>
         /// <p>投递日志的内容格式配置</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public ContentInfo Content{ get; set; }
 
         /// <summary>
         /// <p>投递日志的创建时间。格式：YYYY-MM-DD HH:MM:SS</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>投递文件命名配置，0：随机数命名，1：投递时间命名，默认0（随机数命名）</p>
         /// </summary>
-        [JsonProperty("FilenameMode")]
+        [Newtonsoft.Json.JsonProperty("FilenameMode")]
         public ulong? FilenameMode{ get; set; }
 
         /// <summary>
         /// <p>投递数据范围的开始时间点</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>投递数据范围的结束时间点</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>历史数据投递的进度（仅当用户选择的数据内中历史数据时才有效）</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// <p>历史数据全部投递完成剩余的时间（仅当用户选择的数据中有历史数据时才有效）</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("RemainTime")]
+        [Newtonsoft.Json.JsonProperty("RemainTime")]
         public long? RemainTime{ get; set; }
 
         /// <summary>
         /// <p>历史任务状态：<br>0：实时任务<br>1：任务准备中<br>2：任务运行中<br>3：任务运行异常<br>4：任务运行结束</p>
         /// </summary>
-        [JsonProperty("HistoryStatus")]
+        [Newtonsoft.Json.JsonProperty("HistoryStatus")]
         public long? HistoryStatus{ get; set; }
 
         /// <summary>
         /// <p>对象存储类型，默认值为 STANDARD。枚举值请参见<a href="https://cloud.tencent.com/document/product/436/33417"> 存储类型概述</a> 文档。<br>参考值有：<br>STANDARD：标准存储<br>STANDARD_IA：低频存储<br>ARCHIVE：归档存储<br>DEEP_ARCHIVE：深度归档存储<br>MAZ_STANDARD：标准存储（多 AZ）<br>MAZ_STANDARD_IA：低频存储（多 AZ）<br>INTELLIGENT_TIERING：智能分层存储<br>MAZ_INTELLIGENT_TIERING：智能分层存储（多 AZ）</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>角色访问描述名 <a href="https://cloud.tencent.com/document/product/598/19381">创建角色</a></p>
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
         /// <p>外部ID</p>
         /// </summary>
-        [JsonProperty("ExternalId")]
+        [Newtonsoft.Json.JsonProperty("ExternalId")]
         public string ExternalId{ get; set; }
 
         /// <summary>
         /// <p>任务运行状态。支持<code>0</code>,<code>1</code>,<code>2</code></p><ul><li><code>0</code>: 停止</li><li><code>1</code>: 运行中</li><li><code>2</code>: 异常</li></ul>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public ulong? TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>用于生成投递到COS 的文件路径中的时间变量</p>
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// <p>预过滤处理-对写入COS原始数据进行预过滤处理</p>
         /// </summary>
-        [JsonProperty("DSLFilter")]
+        [Newtonsoft.Json.JsonProperty("DSLFilter")]
         public string DSLFilter{ get; set; }
 
 

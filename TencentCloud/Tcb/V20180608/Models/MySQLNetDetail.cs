@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MySQLNetDetail : AbstractModel
+    public class MySQLNetDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内网地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateNetAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateNetAddress")]
         public string PrivateNetAddress{ get; set; }
 
         /// <summary>
         /// 外网地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PubNetAddress")]
+        [Newtonsoft.Json.JsonProperty("PubNetAddress")]
         public string PubNetAddress{ get; set; }
 
         /// <summary>
         /// 网络信息（VPCID/SubnetID）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Net")]
+        [Newtonsoft.Json.JsonProperty("Net")]
         public string Net{ get; set; }
 
         /// <summary>
         /// 是否开通公网
         /// </summary>
-        [JsonProperty("PubNetAccessEnabled")]
+        [Newtonsoft.Json.JsonProperty("PubNetAccessEnabled")]
         public bool? PubNetAccessEnabled{ get; set; }
 
         /// <summary>
         /// vpc id 
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// vpc name
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 子网名
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
 

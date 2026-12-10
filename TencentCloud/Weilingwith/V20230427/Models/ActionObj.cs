@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActionObj : AbstractModel
+    public class ActionObj : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动作id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 动作名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 动作类型。（app/推送消息至应用-携带空间设备：无,appWithNearbyDevices/推送至应用-携带空间设备：携带,device/推送消息至设备-指定设备,nearbyDevices/推送消息至设备-事件所在范围内的设备,toAlarm/转换为告警,toNotification/转换为通知）
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 动作说明
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 消息类型，orgin/custom/model
         /// </summary>
-        [JsonProperty("MsgType")]
+        [Newtonsoft.Json.JsonProperty("MsgType")]
         public string MsgType{ get; set; }
 
         /// <summary>
         /// 消息内容
         /// </summary>
-        [JsonProperty("MsgContent")]
+        [Newtonsoft.Json.JsonProperty("MsgContent")]
         public string MsgContent{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 动作下沉配置
         /// </summary>
-        [JsonProperty("SinkConfig")]
+        [Newtonsoft.Json.JsonProperty("SinkConfig")]
         public string SinkConfig{ get; set; }
 
         /// <summary>
         ///  具体应用（appid）/具体设备（DIN/subID）
         /// </summary>
-        [JsonProperty("ApplyDevice")]
+        [Newtonsoft.Json.JsonProperty("ApplyDevice")]
         public string ApplyDevice{ get; set; }
 
 

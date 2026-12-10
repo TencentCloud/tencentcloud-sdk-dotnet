@@ -17,171 +17,169 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnnotationTaskInfo : AbstractModel
+    public class AnnotationTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标注任务id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>标注任务名称</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>数据集id</p>
         /// </summary>
-        [JsonProperty("DatasetId")]
+        [Newtonsoft.Json.JsonProperty("DatasetId")]
         public string DatasetId{ get; set; }
 
         /// <summary>
         /// <p>数据集名称</p>
         /// </summary>
-        [JsonProperty("DatasetName")]
+        [Newtonsoft.Json.JsonProperty("DatasetName")]
         public string DatasetName{ get; set; }
 
         /// <summary>
         /// <p>标注场景名称</p>
         /// </summary>
-        [JsonProperty("SceneName")]
+        [Newtonsoft.Json.JsonProperty("SceneName")]
         public string SceneName{ get; set; }
 
         /// <summary>
         /// <p>标注任务的label信息数组</p>
         /// </summary>
-        [JsonProperty("LabelValueList")]
+        [Newtonsoft.Json.JsonProperty("LabelValueList")]
         public LabelValue[] LabelValueList{ get; set; }
 
         /// <summary>
         /// <p>tag详情数组</p>
         /// </summary>
-        [JsonProperty("CamTagList")]
+        [Newtonsoft.Json.JsonProperty("CamTagList")]
         public CamTag[] CamTagList{ get; set; }
 
         /// <summary>
         /// <p>任务状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>创建任务失败原因说明</p>
         /// </summary>
-        [JsonProperty("AbnormalMsg")]
+        [Newtonsoft.Json.JsonProperty("AbnormalMsg")]
         public string AbnormalMsg{ get; set; }
 
         /// <summary>
         /// <p>标注任务是否正在提交</p>
         /// </summary>
-        [JsonProperty("IsSubmitting")]
+        [Newtonsoft.Json.JsonProperty("IsSubmitting")]
         public bool? IsSubmitting{ get; set; }
 
         /// <summary>
         /// <p>任务详情描述</p>
         /// </summary>
-        [JsonProperty("TaskNote")]
+        [Newtonsoft.Json.JsonProperty("TaskNote")]
         public string TaskNote{ get; set; }
 
         /// <summary>
         /// <p>数据集版本</p>
         /// </summary>
-        [JsonProperty("DataSetVersion")]
+        [Newtonsoft.Json.JsonProperty("DataSetVersion")]
         public string DataSetVersion{ get; set; }
 
         /// <summary>
         /// <p>已经标注的图片数量</p>
         /// </summary>
-        [JsonProperty("NumAnnotated")]
+        [Newtonsoft.Json.JsonProperty("NumAnnotated")]
         public ulong? NumAnnotated{ get; set; }
 
         /// <summary>
         /// <p>标注的总图片数量</p>
         /// </summary>
-        [JsonProperty("NumTotal")]
+        [Newtonsoft.Json.JsonProperty("NumTotal")]
         public ulong? NumTotal{ get; set; }
 
         /// <summary>
         /// <p>创建任务的时间戳</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Ocr Tool Type</p>
         /// </summary>
-        [JsonProperty("OcrToolType")]
+        [Newtonsoft.Json.JsonProperty("OcrToolType")]
         public ulong? OcrToolType{ get; set; }
 
         /// <summary>
         /// <p>Ocr Text Attribute Annotate Enable</p>
         /// </summary>
-        [JsonProperty("OcrTextAttributeAnnotateEnable")]
+        [Newtonsoft.Json.JsonProperty("OcrTextAttributeAnnotateEnable")]
         public bool? OcrTextAttributeAnnotateEnable{ get; set; }
 
         /// <summary>
         /// <p>导出格式</p>
         /// </summary>
-        [JsonProperty("ExportFormat")]
+        [Newtonsoft.Json.JsonProperty("ExportFormat")]
         public string ExportFormat{ get; set; }
 
         /// <summary>
         /// <p>提交错误说明</p>
         /// </summary>
-        [JsonProperty("SubmittingErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("SubmittingErrorMsg")]
         public string SubmittingErrorMsg{ get; set; }
 
         /// <summary>
         /// <p>ocr任务类型：1-识别。2-智能结构化</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OcrAnnotationContentType")]
+        [Newtonsoft.Json.JsonProperty("OcrAnnotationContentType")]
         public ulong? OcrAnnotationContentType{ get; set; }
 
         /// <summary>
         /// <p>OCR任务：是否启用辅助标注</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableAuxiliaryAnnotation")]
+        [Newtonsoft.Json.JsonProperty("EnableAuxiliaryAnnotation")]
         public bool? EnableAuxiliaryAnnotation{ get; set; }
 
         /// <summary>
         /// <p>数据集创建者UIN</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetCreator")]
+        [Newtonsoft.Json.JsonProperty("DatasetCreator")]
         public string DatasetCreator{ get; set; }
 
         /// <summary>
         /// <p>任务创建者UIN</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>数据集创建者名称</p>
         /// </summary>
-        [JsonProperty("DatasetCreatorName")]
+        [Newtonsoft.Json.JsonProperty("DatasetCreatorName")]
         public string DatasetCreatorName{ get; set; }
 
         /// <summary>
         /// <p>任务创建者名称</p>
         /// </summary>
-        [JsonProperty("CreatorName")]
+        [Newtonsoft.Json.JsonProperty("CreatorName")]
         public string CreatorName{ get; set; }
 
         /// <summary>
         /// <p>标注任务状态枚举</p><p>枚举值：</p><ul><li>CREATING： 创建中</li><li>CREATE_SUCCESS： 创建成功，可标注</li><li>CREATE_FAILED： 创建失败</li><li>SUBMITTING： 提交中</li><li>SUBMIT_SUCCESS： 提交成功，需重启才可标注</li><li>SUBMIT_FAILED： 提交失败</li><li>ABNORMAL： 数据版本异常，需删除重建（大模型场景）</li></ul>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
 

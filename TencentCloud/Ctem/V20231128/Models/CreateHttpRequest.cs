@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHttpRequest : AbstractModel
+    public class CreateHttpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业Id
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public long? CustomerId{ get; set; }
 
         /// <summary>
         /// Url
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 子公司
         /// </summary>
-        [JsonProperty("EnterpriseUid")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseUid")]
         public string EnterpriseUid{ get; set; }
 
         /// <summary>
         /// 标题
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 报文长度
         /// </summary>
-        [JsonProperty("ContentLength")]
+        [Newtonsoft.Json.JsonProperty("ContentLength")]
         public long? ContentLength{ get; set; }
 
         /// <summary>
         /// 报文内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 缩略图Url
         /// </summary>
-        [JsonProperty("ScreenshotUrl")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotUrl")]
         public string ScreenshotUrl{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
         /// <summary>
         /// 状态码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// 解析的IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 证书信息
         /// </summary>
-        [JsonProperty("Ssl")]
+        [Newtonsoft.Json.JsonProperty("Ssl")]
         public string Ssl{ get; set; }
 
         /// <summary>
         /// ssl证书过期时间
         /// </summary>
-        [JsonProperty("SslExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("SslExpiredTime")]
         public string SslExpiredTime{ get; set; }
 
 

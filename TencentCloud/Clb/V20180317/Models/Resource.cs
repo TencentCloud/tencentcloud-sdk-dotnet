@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Resource : AbstractModel
+    public class Resource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 运营商内具体资源信息，如"CMCC", "CUCC", "CTCC", "BGP", "INTERNAL"。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
         /// <summary>
         /// 运营商信息，如"CMCC", "CUCC", "CTCC", "BGP", "INTERNAL"。
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public string Isp{ get; set; }
 
         /// <summary>
         /// 可用资源。
         /// </summary>
-        [JsonProperty("AvailabilitySet")]
+        [Newtonsoft.Json.JsonProperty("AvailabilitySet")]
         public ResourceAvailability[] AvailabilitySet{ get; set; }
 
         /// <summary>
         /// 运营商类型信息
         /// </summary>
-        [JsonProperty("TypeSet")]
+        [Newtonsoft.Json.JsonProperty("TypeSet")]
         public TypeInfo[] TypeSet{ get; set; }
 
 

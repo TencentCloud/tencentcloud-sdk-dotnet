@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIdentifyAssetStatistic : AbstractModel
+    public class DspmIdentifyAssetStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关联资产管理员数。
         /// </summary>
-        [JsonProperty("ManagerCount")]
+        [Newtonsoft.Json.JsonProperty("ManagerCount")]
         public long? ManagerCount{ get; set; }
 
         /// <summary>
         /// 关联资产普通成员数。
         /// </summary>
-        [JsonProperty("MemberCount")]
+        [Newtonsoft.Json.JsonProperty("MemberCount")]
         public long? MemberCount{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDeviceStatusRequest : AbstractModel
+    public class UpdateDeviceStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备 ID（从获取设备列表接口ListDevices中获取）
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 禁用启用状态码（2：启用，3:禁用）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

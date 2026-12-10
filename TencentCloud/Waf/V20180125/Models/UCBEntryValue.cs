@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UCBEntryValue : AbstractModel
+    public class UCBEntryValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// string类型值
         /// </summary>
-        [JsonProperty("BasicValue")]
+        [Newtonsoft.Json.JsonProperty("BasicValue")]
         public string BasicValue{ get; set; }
 
         /// <summary>
         /// 布尔类型值
         /// </summary>
-        [JsonProperty("LogicValue")]
+        [Newtonsoft.Json.JsonProperty("LogicValue")]
         public bool? LogicValue{ get; set; }
 
         /// <summary>
         /// string数组类型值
         /// </summary>
-        [JsonProperty("BelongValue")]
+        [Newtonsoft.Json.JsonProperty("BelongValue")]
         public string[] BelongValue{ get; set; }
 
         /// <summary>
         /// 指示有效的字段
         /// </summary>
-        [JsonProperty("ValidKey")]
+        [Newtonsoft.Json.JsonProperty("ValidKey")]
         public string ValidKey{ get; set; }
 
         /// <summary>
         /// string数组类型值
         /// </summary>
-        [JsonProperty("MultiValue")]
+        [Newtonsoft.Json.JsonProperty("MultiValue")]
         public string[] MultiValue{ get; set; }
 
 

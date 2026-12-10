@@ -17,179 +17,177 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenHiveTableDDLSqlRequest : AbstractModel
+    public class GenHiveTableDDLSqlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 目标数据库
         /// </summary>
-        [JsonProperty("SinkDatabase")]
+        [Newtonsoft.Json.JsonProperty("SinkDatabase")]
         public string SinkDatabase{ get; set; }
 
         /// <summary>
         /// 节点id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 元数据类型(MYSQL、ORACLE)
         /// </summary>
-        [JsonProperty("MsType")]
+        [Newtonsoft.Json.JsonProperty("MsType")]
         public string MsType{ get; set; }
 
         /// <summary>
         /// 数据源id
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// 来源库名
         /// </summary>
-        [JsonProperty("SourceDatabase")]
+        [Newtonsoft.Json.JsonProperty("SourceDatabase")]
         public string SourceDatabase{ get; set; }
 
         /// <summary>
         /// 来源表名
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 目标表元数据类型(HIVE、GBASE)
         /// </summary>
-        [JsonProperty("SinkType")]
+        [Newtonsoft.Json.JsonProperty("SinkType")]
         public string SinkType{ get; set; }
 
         /// <summary>
         /// 源端schema名称
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// 上游节点的字段信息
         /// </summary>
-        [JsonProperty("SourceFieldInfoList")]
+        [Newtonsoft.Json.JsonProperty("SourceFieldInfoList")]
         public SourceFieldInfo[] SourceFieldInfoList{ get; set; }
 
         /// <summary>
         /// 分区字段
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public Partition[] Partitions{ get; set; }
 
         /// <summary>
         /// 建表属性
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
         /// 建表模式，0:向导模式，1:ddl
         /// </summary>
-        [JsonProperty("TableMode")]
+        [Newtonsoft.Json.JsonProperty("TableMode")]
         public long? TableMode{ get; set; }
 
         /// <summary>
         /// DLC表版本，v1/v2
         /// </summary>
-        [JsonProperty("TableVersion")]
+        [Newtonsoft.Json.JsonProperty("TableVersion")]
         public string TableVersion{ get; set; }
 
         /// <summary>
         /// 是否upsert写入
         /// </summary>
-        [JsonProperty("UpsertFlag")]
+        [Newtonsoft.Json.JsonProperty("UpsertFlag")]
         public bool? UpsertFlag{ get; set; }
 
         /// <summary>
         /// 表描述信息
         /// </summary>
-        [JsonProperty("TableComment")]
+        [Newtonsoft.Json.JsonProperty("TableComment")]
         public string TableComment{ get; set; }
 
         /// <summary>
         /// 增加的文件数量阈值, 超过值将触发小文件合并
         /// </summary>
-        [JsonProperty("AddDataFiles")]
+        [Newtonsoft.Json.JsonProperty("AddDataFiles")]
         public long? AddDataFiles{ get; set; }
 
         /// <summary>
         /// 增加的Equality delete数量阈值, 超过值将触发小文件合并
         /// </summary>
-        [JsonProperty("AddEqualityDeletes")]
+        [Newtonsoft.Json.JsonProperty("AddEqualityDeletes")]
         public long? AddEqualityDeletes{ get; set; }
 
         /// <summary>
         /// 增加的Position delete数量阈值, 超过值将触发小文件合并
         /// </summary>
-        [JsonProperty("AddPositionDeletes")]
+        [Newtonsoft.Json.JsonProperty("AddPositionDeletes")]
         public long? AddPositionDeletes{ get; set; }
 
         /// <summary>
         /// 增加的delete file数量阈值
         /// </summary>
-        [JsonProperty("AddDeleteFiles")]
+        [Newtonsoft.Json.JsonProperty("AddDeleteFiles")]
         public long? AddDeleteFiles{ get; set; }
 
         /// <summary>
         /// 下游节点数据源ID
         /// </summary>
-        [JsonProperty("TargetDatasourceId")]
+        [Newtonsoft.Json.JsonProperty("TargetDatasourceId")]
         public string TargetDatasourceId{ get; set; }
 
         /// <summary>
         /// dlc upsert主键
         /// </summary>
-        [JsonProperty("UpsertKeys")]
+        [Newtonsoft.Json.JsonProperty("UpsertKeys")]
         public string[] UpsertKeys{ get; set; }
 
         /// <summary>
         /// dlc表治理信息
         /// </summary>
-        [JsonProperty("TableBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("TableBaseInfo")]
         public TableBaseInfo TableBaseInfo{ get; set; }
 
         /// <summary>
         /// 目标端schema名称
         /// </summary>
-        [JsonProperty("SinkSchemaName")]
+        [Newtonsoft.Json.JsonProperty("SinkSchemaName")]
         public string SinkSchemaName{ get; set; }
 
         /// <summary>
         /// 获取源信息的环境
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
         /// doris写入模式配置
         /// </summary>
-        [JsonProperty("WriteMode")]
+        [Newtonsoft.Json.JsonProperty("WriteMode")]
         public string WriteMode{ get; set; }
 
         /// <summary>
         /// 任务类型 201（实时）， 202（离线） 
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// 目标端table名称
         /// </summary>
-        [JsonProperty("SinkTableName")]
+        [Newtonsoft.Json.JsonProperty("SinkTableName")]
         public string SinkTableName{ get; set; }
 
 

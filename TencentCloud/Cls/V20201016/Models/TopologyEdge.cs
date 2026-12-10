@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopologyEdge : AbstractModel
+    public class TopologyEdge : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>源实体 ID</p>
         /// </summary>
-        [JsonProperty("SrcEntityId")]
+        [Newtonsoft.Json.JsonProperty("SrcEntityId")]
         public string SrcEntityId{ get; set; }
 
         /// <summary>
         /// <p>目的实体 ID</p>
         /// </summary>
-        [JsonProperty("DstEntityId")]
+        [Newtonsoft.Json.JsonProperty("DstEntityId")]
         public string DstEntityId{ get; set; }
 
         /// <summary>
         /// <p>关系类型：contains / same_as / calls</p><p>枚举值：</p><ul><li>contains： 包含关系，A 包含 B</li><li>same_as： 等价关系，A 等价 B</li><li>calls： 调用关系， A 调用 B</li></ul><p>默认值：-</p>
         /// </summary>
-        [JsonProperty("RelationType")]
+        [Newtonsoft.Json.JsonProperty("RelationType")]
         public string RelationType{ get; set; }
 
 

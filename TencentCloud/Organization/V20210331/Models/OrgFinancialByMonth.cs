@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrgFinancialByMonth : AbstractModel
+    public class OrgFinancialByMonth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 记录ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 月份，格式：yyyy-mm，示例：2021-01。
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// 消耗金额，单元：元。
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public float? TotalCost{ get; set; }
 
         /// <summary>
         /// 比上月增长率%。正数增长，负数下降，空值无法统计。
         /// </summary>
-        [JsonProperty("GrowthRate")]
+        [Newtonsoft.Json.JsonProperty("GrowthRate")]
         public string GrowthRate{ get; set; }
 
 

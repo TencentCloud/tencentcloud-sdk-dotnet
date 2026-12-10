@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Monitor : AbstractModel
+    public class Monitor : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作品ID
         /// </summary>
-        [JsonProperty("WorkId")]
+        [Newtonsoft.Json.JsonProperty("WorkId")]
         public long? WorkId{ get; set; }
 
         /// <summary>
         /// 作品名称
         /// </summary>
-        [JsonProperty("WorkName")]
+        [Newtonsoft.Json.JsonProperty("WorkName")]
         public string WorkName{ get; set; }
 
         /// <summary>
         /// 作品内容类型 01-视频 02-音频 03-文本 04-图片
         /// </summary>
-        [JsonProperty("WorkType")]
+        [Newtonsoft.Json.JsonProperty("WorkType")]
         public string WorkType{ get; set; }
 
         /// <summary>
         /// 侵权平台数量
         /// </summary>
-        [JsonProperty("TortPlatNum")]
+        [Newtonsoft.Json.JsonProperty("TortPlatNum")]
         public long? TortPlatNum{ get; set; }
 
         /// <summary>
         /// 侵权链接数量
         /// </summary>
-        [JsonProperty("TortURLNum")]
+        [Newtonsoft.Json.JsonProperty("TortURLNum")]
         public long? TortURLNum{ get; set; }
 
         /// <summary>
         /// 监测时间
         /// </summary>
-        [JsonProperty("MonitorTime")]
+        [Newtonsoft.Json.JsonProperty("MonitorTime")]
         public string MonitorTime{ get; set; }
 
         /// <summary>
         /// 0-待监测 1-监测中 2-不监测 3-暂停监测
         /// </summary>
-        [JsonProperty("MonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("MonitorStatus")]
         public long? MonitorStatus{ get; set; }
 
         /// <summary>
         /// 作品类型
         /// </summary>
-        [JsonProperty("WorkCategory")]
+        [Newtonsoft.Json.JsonProperty("WorkCategory")]
         public string WorkCategory{ get; set; }
 
         /// <summary>
         /// 新增时间
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// 监测状态说明
         /// </summary>
-        [JsonProperty("MonitorNote")]
+        [Newtonsoft.Json.JsonProperty("MonitorNote")]
         public string MonitorNote{ get; set; }
 
         /// <summary>
         /// 作品类型全部展示
         /// </summary>
-        [JsonProperty("WorkCategoryAll")]
+        [Newtonsoft.Json.JsonProperty("WorkCategoryAll")]
         public string WorkCategoryAll{ get; set; }
 
         /// <summary>
         /// 存证状态
         /// </summary>
-        [JsonProperty("EvidenceStatus")]
+        [Newtonsoft.Json.JsonProperty("EvidenceStatus")]
         public long? EvidenceStatus{ get; set; }
 
         /// <summary>
         /// 存证状态说明
         /// </summary>
-        [JsonProperty("EvidenceNote")]
+        [Newtonsoft.Json.JsonProperty("EvidenceNote")]
         public string EvidenceNote{ get; set; }
 
         /// <summary>
         /// 侵权站点数量
         /// </summary>
-        [JsonProperty("TortSiteNum")]
+        [Newtonsoft.Json.JsonProperty("TortSiteNum")]
         public long? TortSiteNum{ get; set; }
 
         /// <summary>
         /// 监测截止时间
         /// </summary>
-        [JsonProperty("MonitorEndTime")]
+        [Newtonsoft.Json.JsonProperty("MonitorEndTime")]
         public string MonitorEndTime{ get; set; }
 
         /// <summary>
         /// 是否自动续费
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public long? AutoRenew{ get; set; }
 
 

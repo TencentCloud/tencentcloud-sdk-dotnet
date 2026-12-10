@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuditConfigResponse : AbstractModel
+    public class DescribeAuditConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审计日志保存时长。目前支持的值包括：[0，7，30，180，365，1095，1825]。
         /// </summary>
-        [JsonProperty("LogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LogExpireDay")]
         public long? LogExpireDay{ get; set; }
 
         /// <summary>
         /// 审计日志存储类型。目前支持的值包括："storage" - 存储型。
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// 是否正在关闭审计。目前支持的值包括："false"-否，"true"-是
         /// </summary>
-        [JsonProperty("IsClosing")]
+        [Newtonsoft.Json.JsonProperty("IsClosing")]
         public string IsClosing{ get; set; }
 
         /// <summary>
         /// 是否正在开启审计。目前支持的值包括："false"-否，"true"-是
         /// </summary>
-        [JsonProperty("IsOpening")]
+        [Newtonsoft.Json.JsonProperty("IsOpening")]
         public string IsOpening{ get; set; }
 
         /// <summary>
         /// 审计服务开通时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

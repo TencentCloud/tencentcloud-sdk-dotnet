@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcCniPodLimitsRequest : AbstractModel
+    public class DescribeVpcCniPodLimitsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询的机型所在可用区，如：ap-guangzhou-3，默认为空，即不按可用区过滤信息
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 查询的实例机型系列信息，如：S5，默认为空，即不按机型系列过滤信息
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// 查询的实例机型信息，如：S5.LARGE8，默认为空，即不按机型过滤信息
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
 

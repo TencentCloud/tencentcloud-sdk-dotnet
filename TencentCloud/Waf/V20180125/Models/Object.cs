@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Object : AbstractModel
+    public class Object : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对象id
         /// </summary>
-        [JsonProperty("ObjectId")]
+        [Newtonsoft.Json.JsonProperty("ObjectId")]
         public string ObjectId{ get; set; }
 
         /// <summary>
         /// 成员appid
         /// </summary>
-        [JsonProperty("MemberAppId")]
+        [Newtonsoft.Json.JsonProperty("MemberAppId")]
         public ulong? MemberAppId{ get; set; }
 
         /// <summary>
         /// 成员uin
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public string MemberUin{ get; set; }
 
         /// <summary>
         /// 成员昵称
         /// </summary>
-        [JsonProperty("MemberNickName")]
+        [Newtonsoft.Json.JsonProperty("MemberNickName")]
         public string MemberNickName{ get; set; }
 
 

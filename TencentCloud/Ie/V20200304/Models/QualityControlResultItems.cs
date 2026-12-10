@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityControlResultItems : AbstractModel
+    public class QualityControlResultItems : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异常类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 质检结果项
         /// </summary>
-        [JsonProperty("QualityControlItems")]
+        [Newtonsoft.Json.JsonProperty("QualityControlItems")]
         public QualityControlItem[] QualityControlItems{ get; set; }
 
 

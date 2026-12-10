@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenDisplaySetting : AbstractModel
+    public class TokenDisplaySetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否使用payload字段作为显示token
         /// </summary>
-        [JsonProperty("DisplayWithPayloadEnable")]
+        [Newtonsoft.Json.JsonProperty("DisplayWithPayloadEnable")]
         public bool? DisplayWithPayloadEnable{ get; set; }
 
         /// <summary>
         /// 用于显示的payload字段名
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
 

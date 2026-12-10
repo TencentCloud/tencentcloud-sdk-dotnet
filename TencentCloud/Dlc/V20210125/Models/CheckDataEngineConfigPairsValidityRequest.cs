@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckDataEngineConfigPairsValidityRequest : AbstractModel
+    public class CheckDataEngineConfigPairsValidityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎小版本ID
         /// </summary>
-        [JsonProperty("ChildImageVersionId")]
+        [Newtonsoft.Json.JsonProperty("ChildImageVersionId")]
         public string ChildImageVersionId{ get; set; }
 
         /// <summary>
         /// 用户自定义参数
         /// </summary>
-        [JsonProperty("DataEngineConfigPairs")]
+        [Newtonsoft.Json.JsonProperty("DataEngineConfigPairs")]
         public DataEngineConfigPair[] DataEngineConfigPairs{ get; set; }
 
         /// <summary>
         /// 引擎大版本ID，存在小版本ID时仅需传入小版本ID，不存在时会获取当前大版本下最新的小版本ID。
         /// </summary>
-        [JsonProperty("ImageVersionId")]
+        [Newtonsoft.Json.JsonProperty("ImageVersionId")]
         public string ImageVersionId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Nlp.V20190408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParseWordsRequest : AbstractModel
+    public class ParseWordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待分析的文本（支持中英文文本，不超过500字符）
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

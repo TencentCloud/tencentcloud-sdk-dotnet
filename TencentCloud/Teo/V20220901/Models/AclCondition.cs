@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AclCondition : AbstractModel
+    public class AclCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>header_seq：请求头顺序，仅bot自定义规则可用；</li>
         /// <li>hdr：请求正文，仅Web防护自定义规则可用。</li>
         /// </summary>
-        [JsonProperty("MatchFrom")]
+        [Newtonsoft.Json.JsonProperty("MatchFrom")]
         public string MatchFrom{ get; set; }
 
         /// <summary>
         /// 匹配字符串。当 MatchFrom 为 header 时，可以填入 header 的 key 作为参数。
         /// </summary>
-        [JsonProperty("MatchParam")]
+        [Newtonsoft.Json.JsonProperty("MatchParam")]
         public string MatchParam{ get; set; }
 
         /// <summary>
@@ -73,13 +71,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>match_suffix：后缀匹配；</li>
         /// <li>wildcard：通配符。</li>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 匹配内容。
         /// </summary>
-        [JsonProperty("MatchContent")]
+        [Newtonsoft.Json.JsonProperty("MatchContent")]
         public string MatchContent{ get; set; }
 
 

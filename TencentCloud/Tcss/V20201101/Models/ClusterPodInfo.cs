@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterPodInfo : AbstractModel
+    public class ClusterPodInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pod名称.
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// Pod状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Pod IP
         /// </summary>
-        [JsonProperty("PodIP")]
+        [Newtonsoft.Json.JsonProperty("PodIP")]
         public string PodIP{ get; set; }
 
         /// <summary>
         /// 节点内网Ip
         /// </summary>
-        [JsonProperty("NodeLanIP")]
+        [Newtonsoft.Json.JsonProperty("NodeLanIP")]
         public string NodeLanIP{ get; set; }
 
         /// <summary>
         /// 所属的工作负载名字
         /// </summary>
-        [JsonProperty("WorkloadName")]
+        [Newtonsoft.Json.JsonProperty("WorkloadName")]
         public string WorkloadName{ get; set; }
 
         /// <summary>
         /// 所属工作负载类型
         /// </summary>
-        [JsonProperty("WorkloadKind")]
+        [Newtonsoft.Json.JsonProperty("WorkloadKind")]
         public string WorkloadKind{ get; set; }
 
         /// <summary>
         /// 所属集群名字
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 所属集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 所属命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 所属地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 运行时间
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public string Age{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 重启次数
         /// </summary>
-        [JsonProperty("Restarts")]
+        [Newtonsoft.Json.JsonProperty("Restarts")]
         public ulong? Restarts{ get; set; }
 
         /// <summary>
         /// 关联的service名字
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 关联的service数量
         /// </summary>
-        [JsonProperty("ServiceCount")]
+        [Newtonsoft.Json.JsonProperty("ServiceCount")]
         public ulong? ServiceCount{ get; set; }
 
         /// <summary>
         /// 关联的容器名字
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// 关联的容器数量
         /// </summary>
-        [JsonProperty("ContainerCount")]
+        [Newtonsoft.Json.JsonProperty("ContainerCount")]
         public ulong? ContainerCount{ get; set; }
 
         /// <summary>
         /// CPU占用率
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public ulong? CPU{ get; set; }
 
         /// <summary>
         /// 内存占用量
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// Pod标签
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string Labels{ get; set; }
 
         /// <summary>
         /// 集群状态
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// 工作负载标签
         /// </summary>
-        [JsonProperty("WorkloadLabels")]
+        [Newtonsoft.Json.JsonProperty("WorkloadLabels")]
         public string WorkloadLabels{ get; set; }
 
         /// <summary>
         /// 容器Id
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// 主机名称
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 主机Id
         /// </summary>
-        [JsonProperty("HostId")]
+        [Newtonsoft.Json.JsonProperty("HostId")]
         public string HostId{ get; set; }
 
         /// <summary>
         /// 集群类型
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// NORMAL：普通节点 SUPER：超级节点
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 计费核数
         /// </summary>
-        [JsonProperty("ChargeCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("ChargeCoresCnt")]
         public ulong? ChargeCoresCnt{ get; set; }
 
 

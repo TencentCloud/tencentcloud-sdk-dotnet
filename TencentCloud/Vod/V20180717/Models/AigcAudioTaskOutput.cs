@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcAudioTaskOutput : AbstractModel
+    public class AigcAudioTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输出音频信息</p>
         /// </summary>
-        [JsonProperty("AudioInfos")]
+        [Newtonsoft.Json.JsonProperty("AudioInfos")]
         public AigcAudioTaskOutputFileInfo[] AudioInfos{ get; set; }
 
         /// <summary>
         /// <p>输出视频信息</p>
         /// </summary>
-        [JsonProperty("VideoInfos")]
+        [Newtonsoft.Json.JsonProperty("VideoInfos")]
         public AigcAudioTaskOutputFileInfo[] VideoInfos{ get; set; }
 
 

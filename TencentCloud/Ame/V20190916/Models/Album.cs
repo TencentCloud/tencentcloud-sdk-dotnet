@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Album : AbstractModel
+    public class Album : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专辑名
         /// </summary>
-        [JsonProperty("AlbumName")]
+        [Newtonsoft.Json.JsonProperty("AlbumName")]
         public string AlbumName{ get; set; }
 
         /// <summary>
         /// 专辑图片大小及类别
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImagePathMap")]
+        [Newtonsoft.Json.JsonProperty("ImagePathMap")]
         public ImagePath[] ImagePathMap{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListFeatureTableResp : AbstractModel
+    public class ListFeatureTableResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public string TotalCount{ get; set; }
 
         /// <summary>
         /// 返回列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public FeatureTable[] Items{ get; set; }
 
         /// <summary>
         /// 下一页token，为空表示没有更多数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NextPageToken")]
+        [Newtonsoft.Json.JsonProperty("NextPageToken")]
         public string NextPageToken{ get; set; }
 
 

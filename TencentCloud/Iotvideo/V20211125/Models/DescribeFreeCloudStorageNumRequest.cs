@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFreeCloudStorageNumRequest : AbstractModel
+    public class DescribeFreeCloudStorageNumRequest : TencentCloud.Common.AbstractModel
     {
         
 

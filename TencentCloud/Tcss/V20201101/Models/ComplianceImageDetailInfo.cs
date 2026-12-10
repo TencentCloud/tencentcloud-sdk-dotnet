@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceImageDetailInfo : AbstractModel
+    public class ComplianceImageDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像在主机上的ID。
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 镜像的名称。
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 镜像的Tag。
         /// </summary>
-        [JsonProperty("ImageTag")]
+        [Newtonsoft.Json.JsonProperty("ImageTag")]
         public string ImageTag{ get; set; }
 
         /// <summary>
         /// 镜像所在远程仓库的路径。
         /// </summary>
-        [JsonProperty("Repository")]
+        [Newtonsoft.Json.JsonProperty("Repository")]
         public string Repository{ get; set; }
 
 

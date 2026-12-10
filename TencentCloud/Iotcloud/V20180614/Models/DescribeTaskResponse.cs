@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskResponse : AbstractModel
+    public class DescribeTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务类型，目前取值为 “UpdateShadow” 或者 “PublishMessage”
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 任务 ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 产品 ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 状态。1表示等待处理，2表示调度处理中，3表示已完成，4表示失败，5表示已取消
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 任务创建时间，Unix 时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 最后任务更新时间，Unix 时间戳
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// 任务完成时间，Unix 时间戳
         /// </summary>
-        [JsonProperty("DoneTime")]
+        [Newtonsoft.Json.JsonProperty("DoneTime")]
         public ulong? DoneTime{ get; set; }
 
         /// <summary>
         /// 被调度时间，Unix 时间戳
         /// </summary>
-        [JsonProperty("ScheduleTime")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTime")]
         public ulong? ScheduleTime{ get; set; }
 
         /// <summary>
         /// 返回的错误码
         /// </summary>
-        [JsonProperty("RetCode")]
+        [Newtonsoft.Json.JsonProperty("RetCode")]
         public ulong? RetCode{ get; set; }
 
         /// <summary>
         /// 返回的错误信息
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// 完成任务的设备比例
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public ulong? Percent{ get; set; }
 
         /// <summary>
         /// 匹配到的需执行任务的设备数目
         /// </summary>
-        [JsonProperty("AllDeviceCnt")]
+        [Newtonsoft.Json.JsonProperty("AllDeviceCnt")]
         public ulong? AllDeviceCnt{ get; set; }
 
         /// <summary>
         /// 已完成任务的设备数目
         /// </summary>
-        [JsonProperty("DoneDeviceCnt")]
+        [Newtonsoft.Json.JsonProperty("DoneDeviceCnt")]
         public ulong? DoneDeviceCnt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

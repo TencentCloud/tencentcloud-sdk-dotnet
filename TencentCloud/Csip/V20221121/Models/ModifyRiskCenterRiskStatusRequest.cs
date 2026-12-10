@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRiskCenterRiskStatusRequest : AbstractModel
+    public class ModifyRiskCenterRiskStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险资产相关数据
         /// </summary>
-        [JsonProperty("RiskStatusKeys")]
+        [Newtonsoft.Json.JsonProperty("RiskStatusKeys")]
         public RiskCenterStatusKey[] RiskStatusKeys{ get; set; }
 
         /// <summary>
         /// 处置状态，1为已处置、2为已忽略，3为取消已处置，4为取消已忽略
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 风险类型，0-端口风险， 1-漏洞风险，2-弱口令风险， 3-网站内容风险，4-配置风险，5-风险服务暴露
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

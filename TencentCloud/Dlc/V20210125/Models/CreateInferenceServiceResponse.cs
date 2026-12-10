@@ -17,224 +17,222 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInferenceServiceResponse : AbstractModel
+    public class CreateInferenceServiceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>服务名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>关联的模型ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public ulong? ModelId{ get; set; }
 
         /// <summary>
         /// <p>关联的模型UID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelUid")]
+        [Newtonsoft.Json.JsonProperty("ModelUid")]
         public string ModelUid{ get; set; }
 
         /// <summary>
         /// <p>关联的模型名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>关联的模型版本号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// <p>模型标识符（OpenAI 兼容 API 中的 model 字段）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelIdentifier")]
+        [Newtonsoft.Json.JsonProperty("ModelIdentifier")]
         public string ModelIdentifier{ get; set; }
 
         /// <summary>
         /// <p>关联模型的类型（LLM / VLM / Embedding / Reranker / TTS / ASR / CV / NLP / ML）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelType")]
+        [Newtonsoft.Json.JsonProperty("ModelType")]
         public string ModelType{ get; set; }
 
         /// <summary>
         /// <p>服务状态（Running/Stopped/Deploying/Failed）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>服务端点URL</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndpointUrl")]
+        [Newtonsoft.Json.JsonProperty("EndpointUrl")]
         public string EndpointUrl{ get; set; }
 
         /// <summary>
         /// <p>OpenAI 兼容统一入口 URL（通过 API-Key 路由，适用于 LLM/Embedding/Reranker）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnifiedEndpointUrl")]
+        [Newtonsoft.Json.JsonProperty("UnifiedEndpointUrl")]
         public string UnifiedEndpointUrl{ get; set; }
 
         /// <summary>
         /// <p>KServe V2 协议统一入口 URL（通过 API-Key + model name 路由，适用于 XGBoost 等传统 ML 模型）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnifiedV2EndpointUrl")]
+        [Newtonsoft.Json.JsonProperty("UnifiedV2EndpointUrl")]
         public string UnifiedV2EndpointUrl{ get; set; }
 
         /// <summary>
         /// <p>ray head 是否开启高可用</p>
         /// </summary>
-        [JsonProperty("HeadHighAvailabilityEnabled")]
+        [Newtonsoft.Json.JsonProperty("HeadHighAvailabilityEnabled")]
         public bool? HeadHighAvailabilityEnabled{ get; set; }
 
         /// <summary>
         /// <p>应用ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>主账号UIN</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>创建时间（Unix 时间戳，毫秒）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间（Unix 时间戳，毫秒）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>部署数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeploymentCount")]
+        [Newtonsoft.Json.JsonProperty("DeploymentCount")]
         public long? DeploymentCount{ get; set; }
 
         /// <summary>
         /// <p>是否存在至少一个运行中的部署</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasRunningDeployment")]
+        [Newtonsoft.Json.JsonProperty("HasRunningDeployment")]
         public bool? HasRunningDeployment{ get; set; }
 
         /// <summary>
         /// <p>是否启用 API-Key 鉴权</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiKeyAuthEnabled")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyAuthEnabled")]
         public bool? ApiKeyAuthEnabled{ get; set; }
 
         /// <summary>
         /// <p>是否强制开启 API-Key 鉴权（生产环境为 true，不允许关闭）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiKeyAuthForceEnabled")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyAuthForceEnabled")]
         public bool? ApiKeyAuthForceEnabled{ get; set; }
 
         /// <summary>
         /// <p>是否跳过 TLS 证书验证（自签证书场景，前端 curl 命令需加 -k 参数）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SkipTlsVerify")]
+        [Newtonsoft.Json.JsonProperty("SkipTlsVerify")]
         public bool? SkipTlsVerify{ get; set; }
 
         /// <summary>
         /// <p>API Key 绑定结果（success 表示成功，其他为错误信息）</p>
         /// </summary>
-        [JsonProperty("ApiKeyBindMessage")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyBindMessage")]
         public string ApiKeyBindMessage{ get; set; }
 
         /// <summary>
         /// <p>子账号UIN（实际操作者）</p>
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// <p>运行中部署的 CPU 资源汇总</p>
         /// </summary>
-        [JsonProperty("CpuResourceSummary")]
+        [Newtonsoft.Json.JsonProperty("CpuResourceSummary")]
         public CpuSummaryItem CpuResourceSummary{ get; set; }
 
         /// <summary>
         /// <p>资源配置（JSON 字符串，取自第一个部署）</p>
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public string ResourceConfig{ get; set; }
 
         /// <summary>
         /// <p>AdvancedOptions 高级参数 JSON 字符串（扁平 KV 结构，取自第一个部署）</p>
         /// </summary>
-        [JsonProperty("AdvancedOptions")]
+        [Newtonsoft.Json.JsonProperty("AdvancedOptions")]
         public string AdvancedOptions{ get; set; }
 
         /// <summary>
         /// <p>系统标签列表（TagKey-TagValue）</p>
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public Tag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// <p>部署模式</p>
         /// </summary>
-        [JsonProperty("DeploymentMode")]
+        [Newtonsoft.Json.JsonProperty("DeploymentMode")]
         public string DeploymentMode{ get; set; }
 
         /// <summary>
         /// <p>是否是自定义 RayServe 创建</p>
         /// </summary>
-        [JsonProperty("IsCustom")]
+        [Newtonsoft.Json.JsonProperty("IsCustom")]
         public bool? IsCustom{ get; set; }
 
         /// <summary>
         /// <p>用户网络配置 JSON 字符串（跨租户 ENI 注入）</p>
         /// </summary>
-        [JsonProperty("NetworkConfig")]
+        [Newtonsoft.Json.JsonProperty("NetworkConfig")]
         public string NetworkConfig{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

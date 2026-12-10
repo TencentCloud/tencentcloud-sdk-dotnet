@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Mongodb.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDBInstanceHourRequest : AbstractModel
+    public class CreateDBInstanceHourRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例内存大小，单位：GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// 实例硬盘大小，单位：GB
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public ulong? Volume{ get; set; }
 
         /// <summary>
         /// 副本集个数，1为单副本集实例，大于1为分片集群实例，最大不超过10
         /// </summary>
-        [JsonProperty("ReplicateSetNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicateSetNum")]
         public ulong? ReplicateSetNum{ get; set; }
 
         /// <summary>
         /// 每个副本集内从节点个数，目前只支持从节点数为2
         /// </summary>
-        [JsonProperty("SecondaryNum")]
+        [Newtonsoft.Json.JsonProperty("SecondaryNum")]
         public ulong? SecondaryNum{ get; set; }
 
         /// <summary>
         /// MongoDB引擎版本，值包括MONGO_3_WT 、MONGO_3_ROCKS和MONGO_36_WT
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
         /// 实例类型，HIO10G：高IO万兆。
         /// </summary>
-        [JsonProperty("Machine")]
+        [Newtonsoft.Json.JsonProperty("Machine")]
         public string Machine{ get; set; }
 
         /// <summary>
         /// 实例数量，默认值为1, 最小值1，最大值为10
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public ulong? GoodsNum{ get; set; }
 
         /// <summary>
         /// 可用区信息，格式如：ap-guangzhou-2
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 实例角色，默认传MASTER即可
         /// </summary>
-        [JsonProperty("InstanceRole")]
+        [Newtonsoft.Json.JsonProperty("InstanceRole")]
         public string InstanceRole{ get; set; }
 
         /// <summary>
         /// 实例类型，REPLSET-副本集，SHARD-分片集群
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 数据是否加密，当且仅当引擎版本为MONGO_3_ROCKS，可以选择加密
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public ulong? Encrypt{ get; set; }
 
         /// <summary>
         /// 私有网络ID，如果不传则默认选择基础网络
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络下的子网ID，如果设置了 VpcId，则 SubnetId必填
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 项目ID，不填为默认项目
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 安全组参数
         /// </summary>
-        [JsonProperty("SecurityGroup")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroup")]
         public string[] SecurityGroup{ get; set; }
 
         /// <summary>
         /// 私有网络ID，如果不传则默认选择基础网络
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 私有网络下的子网ID，如果设置了 VpcId，则 SubnetId必填
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
 

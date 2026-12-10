@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Bri.V20190328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BRIRequest : AbstractModel
+    public class BRIRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务名, 必须是以下六个业务名之一(bri_num,bri_dev,bri_ip_bri_apk,bri_url,bri_social)
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// QQ号 (业务名为bri_social时必填, 除非已填Wechat)
         /// </summary>
-        [JsonProperty("QQ")]
+        [Newtonsoft.Json.JsonProperty("QQ")]
         public string QQ{ get; set; }
 
         /// <summary>
         /// QQ号的可疑标签
         /// </summary>
-        [JsonProperty("QQTag")]
+        [Newtonsoft.Json.JsonProperty("QQTag")]
         public string QQTag{ get; set; }
 
         /// <summary>
         /// 网址 (业务名为bri_url时必填)
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Apk证书Md5  (业务名为bri_apk时必填，除非已填FileMd5)
         /// </summary>
-        [JsonProperty("CertMd5")]
+        [Newtonsoft.Json.JsonProperty("CertMd5")]
         public string CertMd5{ get; set; }
 
         /// <summary>
         /// Apk安装包名 (业务名为bri_apk时必填，除非已填FileMd5)
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// Apk文件Md5 (业务名为bri_apk时必填，除非已填PackageName,CertMd5,FileSize)
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// 业务场景 (1-注册, 2-登录, 3-发消息)
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// 电话号码 (业务名为bri_num时必填)
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// Apk文件大小  (业务名为bri_apk时必填，除非已填FileMd5)
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// 点分格式的IP (业务名为bri_ip时必填)
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 安卓设备的Imei (业务名为bri_dev时必填)
         /// </summary>
-        [JsonProperty("Imei")]
+        [Newtonsoft.Json.JsonProperty("Imei")]
         public string Imei{ get; set; }
 
         /// <summary>
         /// 微信号 (业务名为bri_social时必填, 除非已填QQ)
         /// </summary>
-        [JsonProperty("Wechat")]
+        [Newtonsoft.Json.JsonProperty("Wechat")]
         public string Wechat{ get; set; }
 
         /// <summary>
         /// 微信号的可疑标签
         /// </summary>
-        [JsonProperty("WechatTag")]
+        [Newtonsoft.Json.JsonProperty("WechatTag")]
         public string WechatTag{ get; set; }
 
         /// <summary>
         /// 子客户ID
         /// </summary>
-        [JsonProperty("SubAppid")]
+        [Newtonsoft.Json.JsonProperty("SubAppid")]
         public string SubAppid{ get; set; }
 
 

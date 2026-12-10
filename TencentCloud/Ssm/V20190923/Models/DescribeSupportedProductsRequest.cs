@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSupportedProductsRequest : AbstractModel
+    public class DescribeSupportedProductsRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GPUResourceSpec : AbstractModel
+    public class GPUResourceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>GPU 类型标识，例如 5090d。</p>
         /// </summary>
-        [JsonProperty("GPUType")]
+        [Newtonsoft.Json.JsonProperty("GPUType")]
         public string GPUType{ get; set; }
 
         /// <summary>
         /// <p>GPU 类型展示名称；为空时使用 GPUType 展示。</p>
         /// </summary>
-        [JsonProperty("GPUTypeAlias")]
+        [Newtonsoft.Json.JsonProperty("GPUTypeAlias")]
         public string GPUTypeAlias{ get; set; }
 
         /// <summary>
         /// <p>单台实例全部 GPU 的总显存，单位 GiB；不需要再乘 GPUNum。0 表示展示元数据未维护。</p>
         /// </summary>
-        [JsonProperty("GPUMemoryGiB")]
+        [Newtonsoft.Json.JsonProperty("GPUMemoryGiB")]
         public ulong? GPUMemoryGiB{ get; set; }
 
         /// <summary>
         /// <p>单台实例 CPU 核数。</p>
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public ulong? CPU{ get; set; }
 
         /// <summary>
         /// <p>单台实例主机内存，单位 GiB；不是 GPU 显存。</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// <p>单台实例的 GPU 卡数。</p>
         /// </summary>
-        [JsonProperty("GPUNum")]
+        [Newtonsoft.Json.JsonProperty("GPUNum")]
         public ulong? GPUNum{ get; set; }
 
         /// <summary>
         /// <p>当前可购买数量，单位台，不是卡数；0 表示确认无额度，null 表示额度未知。实际购买时仍会重新校验。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AvailableCount")]
+        [Newtonsoft.Json.JsonProperty("AvailableCount")]
         public ulong? AvailableCount{ get; set; }
 
 

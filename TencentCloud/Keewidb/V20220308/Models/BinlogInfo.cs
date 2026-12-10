@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BinlogInfo : AbstractModel
+    public class BinlogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份开始时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 备份结束时间。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 备份 ID。
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public string BackupId{ get; set; }
 
         /// <summary>
         /// 备份文件名。
         /// </summary>
-        [JsonProperty("Filename")]
+        [Newtonsoft.Json.JsonProperty("Filename")]
         public string Filename{ get; set; }
 
         /// <summary>
         /// 备份文件大小，单位：Byte。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
 

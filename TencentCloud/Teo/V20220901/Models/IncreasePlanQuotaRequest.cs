@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncreasePlanQuotaRequest : AbstractModel
+    public class IncreasePlanQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 套餐 ID, 形如 edgeone-2unuvzjmmn2q。
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// 新增的套餐配额类型，取值有：<li> site：站点数；</li><li> precise_access_control_rule：Web 防护 - 自定义规则 - 精准匹配策略的规则配额；</li><li> rate_limiting_rule：Web 防护 - 速率限制 - 精准速率限制模块的规则配额。</li>
         /// </summary>
-        [JsonProperty("QuotaType")]
+        [Newtonsoft.Json.JsonProperty("QuotaType")]
         public string QuotaType{ get; set; }
 
         /// <summary>
         /// 新增的配额个数。单次新增的配额个数上限为 100。
         /// </summary>
-        [JsonProperty("QuotaNumber")]
+        [Newtonsoft.Json.JsonProperty("QuotaNumber")]
         public long? QuotaNumber{ get; set; }
 
 

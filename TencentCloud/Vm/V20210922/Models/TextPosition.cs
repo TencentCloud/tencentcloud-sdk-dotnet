@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextPosition : AbstractModel
+    public class TextPosition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命中关键词在文本中的起始位置
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public long? Start{ get; set; }
 
         /// <summary>
         /// 命中关键词在文本中的结束位置
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public long? End{ get; set; }
 
 

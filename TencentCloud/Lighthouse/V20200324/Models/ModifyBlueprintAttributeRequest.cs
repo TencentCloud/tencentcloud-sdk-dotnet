@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBlueprintAttributeRequest : AbstractModel
+    public class ModifyBlueprintAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像 ID。可通过[DescribeBlueprints](https://cloud.tencent.com/document/product/1207/47689)接口返回值中的BlueprintId获取。
         /// </summary>
-        [JsonProperty("BlueprintId")]
+        [Newtonsoft.Json.JsonProperty("BlueprintId")]
         public string BlueprintId{ get; set; }
 
         /// <summary>
         /// 设置新的镜像名称。最大长度60。
         /// </summary>
-        [JsonProperty("BlueprintName")]
+        [Newtonsoft.Json.JsonProperty("BlueprintName")]
         public string BlueprintName{ get; set; }
 
         /// <summary>
         /// 设置新的镜像描述。最大长度60。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

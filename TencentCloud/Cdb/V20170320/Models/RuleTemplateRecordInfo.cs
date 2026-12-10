@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleTemplateRecordInfo : AbstractModel
+    public class RuleTemplateRecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 修改前规则模板的详情。
         /// </summary>
-        [JsonProperty("ModifyBeforeInfo")]
+        [Newtonsoft.Json.JsonProperty("ModifyBeforeInfo")]
         public RuleTemplateInfo ModifyBeforeInfo{ get; set; }
 
         /// <summary>
         /// 修改后规则模板的详情。
         /// </summary>
-        [JsonProperty("ModifyAfterInfo")]
+        [Newtonsoft.Json.JsonProperty("ModifyAfterInfo")]
         public RuleTemplateInfo ModifyAfterInfo{ get; set; }
 
         /// <summary>
         /// 影响的实例。
         /// </summary>
-        [JsonProperty("AffectedInstances")]
+        [Newtonsoft.Json.JsonProperty("AffectedInstances")]
         public string[] AffectedInstances{ get; set; }
 
         /// <summary>
         /// 操作人，账号uin。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 变更的时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssessmentRiskItem : AbstractModel
+    public class AssessmentRiskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 脆弱项id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("RiskName")]
+        [Newtonsoft.Json.JsonProperty("RiskName")]
         public string RiskName{ get; set; }
 
         /// <summary>
         /// 脆弱性级别
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 说明
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 风险类型
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// 关联模板个数
         /// </summary>
-        [JsonProperty("ReferTemplateCount")]
+        [Newtonsoft.Json.JsonProperty("ReferTemplateCount")]
         public long? ReferTemplateCount{ get; set; }
 
         /// <summary>
         /// 支持的数据源
         /// </summary>
-        [JsonProperty("SupportDataSource")]
+        [Newtonsoft.Json.JsonProperty("SupportDataSource")]
         public string[] SupportDataSource{ get; set; }
 
         /// <summary>
         /// 风险面
         /// </summary>
-        [JsonProperty("RiskSide")]
+        [Newtonsoft.Json.JsonProperty("RiskSide")]
         public string RiskSide{ get; set; }
 
         /// <summary>
         /// 关联模板列表
         /// </summary>
-        [JsonProperty("ReferTemplateList")]
+        [Newtonsoft.Json.JsonProperty("ReferTemplateList")]
         public TemplateInfo[] ReferTemplateList{ get; set; }
 
 

@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OsInfo : AbstractModel
+    public class OsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作系统ID
         /// </summary>
-        [JsonProperty("OsTypeId")]
+        [Newtonsoft.Json.JsonProperty("OsTypeId")]
         public ulong? OsTypeId{ get; set; }
 
         /// <summary>
         /// 操作系统名称
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// 操作系统名称描述
         /// </summary>
-        [JsonProperty("OsDescription")]
+        [Newtonsoft.Json.JsonProperty("OsDescription")]
         public string OsDescription{ get; set; }
 
         /// <summary>
         /// 操作系统英文名称
         /// </summary>
-        [JsonProperty("OsEnglishDescription")]
+        [Newtonsoft.Json.JsonProperty("OsEnglishDescription")]
         public string OsEnglishDescription{ get; set; }
 
         /// <summary>
         /// 操作系统的分类，如CentOs Debian
         /// </summary>
-        [JsonProperty("OsClass")]
+        [Newtonsoft.Json.JsonProperty("OsClass")]
         public string OsClass{ get; set; }
 
         /// <summary>
         /// 标识镜像分类。public:公共镜像; private: 专属镜像
         /// </summary>
-        [JsonProperty("ImageTag")]
+        [Newtonsoft.Json.JsonProperty("ImageTag")]
         public string ImageTag{ get; set; }
 
         /// <summary>
         /// 操作系统，ext4文件下所支持的最大的磁盘大小。单位为T
         /// </summary>
-        [JsonProperty("MaxPartitionSize")]
+        [Newtonsoft.Json.JsonProperty("MaxPartitionSize")]
         public ulong? MaxPartitionSize{ get; set; }
 
         /// <summary>
         /// 黑石版本号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OsMinorVersion")]
+        [Newtonsoft.Json.JsonProperty("OsMinorVersion")]
         public string OsMinorVersion{ get; set; }
 
         /// <summary>
         /// 黑石版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OsMinorClass")]
+        [Newtonsoft.Json.JsonProperty("OsMinorClass")]
         public string OsMinorClass{ get; set; }
 
 

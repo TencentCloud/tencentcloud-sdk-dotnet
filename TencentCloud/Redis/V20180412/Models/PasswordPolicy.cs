@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PasswordPolicy : AbstractModel
+    public class PasswordPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否启用实例级密码复杂度策略。</p><ul><li>true：开启。所有密码变动（创建/重置）必须通过下方定义的复杂度校验。</li><li>false：关闭。不进行复杂度过滤。</li></ul><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>大小写字母最小字符数。</p><ul><li>取值范围：[1,16]。</li><li>默认值：1。</li></ul>
         /// </summary>
-        [JsonProperty("MinLetterCount")]
+        [Newtonsoft.Json.JsonProperty("MinLetterCount")]
         public long? MinLetterCount{ get; set; }
 
         /// <summary>
         /// <p>数字字符的最小字符数。</p><ul><li>取值范围：[1,16]。</li><li>默认值：1。</li></ul>
         /// </summary>
-        [JsonProperty("MinDigitCount")]
+        [Newtonsoft.Json.JsonProperty("MinDigitCount")]
         public long? MinDigitCount{ get; set; }
 
         /// <summary>
         /// <p>特殊字符最小字符数。</p><ul><li>取值范围：[1,16]。</li><li>默认值：1。</li></ul>
         /// </summary>
-        [JsonProperty("MinSpecialCount")]
+        [Newtonsoft.Json.JsonProperty("MinSpecialCount")]
         public long? MinSpecialCount{ get; set; }
 
         /// <summary>
         /// <p>密码的最小总长度（字符数）。</p><ul><li>取值范围：[8, 64]。</li><li>默认值：8。</li><li>约束限制：密码的最小总长度必须大于或等于 MinLetterCount 、MinDigitCount 与 MinSpecialCount 三个参数之和。</li></ul>
         /// </summary>
-        [JsonProperty("MinLength")]
+        [Newtonsoft.Json.JsonProperty("MinLength")]
         public long? MinLength{ get; set; }
 
 

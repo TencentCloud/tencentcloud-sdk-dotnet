@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MySQLClusterDetail : AbstractModel
+    public class MySQLClusterDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("DbClusterId")]
+        [Newtonsoft.Json.JsonProperty("DbClusterId")]
         public string DbClusterId{ get; set; }
 
         /// <summary>
         /// 网络详情
         /// </summary>
-        [JsonProperty("NetInfo")]
+        [Newtonsoft.Json.JsonProperty("NetInfo")]
         public MySQLNetDetail NetInfo{ get; set; }
 
         /// <summary>
         /// 数据库详情
         /// </summary>
-        [JsonProperty("DbInfo")]
+        [Newtonsoft.Json.JsonProperty("DbInfo")]
         public ClusterDetail DbInfo{ get; set; }
 
 

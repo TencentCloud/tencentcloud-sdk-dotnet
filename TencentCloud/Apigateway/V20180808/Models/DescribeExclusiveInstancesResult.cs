@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExclusiveInstancesResult : AbstractModel
+    public class DescribeExclusiveInstancesResult : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DefaultInnerCallInfo : AbstractModel
+    public class DefaultInnerCallInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可以进行调用的VPC-ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcIds")]
+        [Newtonsoft.Json.JsonProperty("VpcIds")]
         public string[] VpcIds{ get; set; }
 
         /// <summary>
         /// 默认内网调用地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InnerHttpAddr")]
+        [Newtonsoft.Json.JsonProperty("InnerHttpAddr")]
         public string InnerHttpAddr{ get; set; }
 
 

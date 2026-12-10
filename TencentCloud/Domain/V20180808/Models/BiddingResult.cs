@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BiddingResult : AbstractModel
+    public class BiddingResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预约ID
         /// </summary>
-        [JsonProperty("BusinessID")]
+        [Newtonsoft.Json.JsonProperty("BusinessID")]
         public string BusinessID{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 当前价格 单位元
         /// </summary>
-        [JsonProperty("CurrentPrice")]
+        [Newtonsoft.Json.JsonProperty("CurrentPrice")]
         public ulong? CurrentPrice{ get; set; }
 
         /// <summary>
         /// 当前用户昵称
         /// </summary>
-        [JsonProperty("CurrentNickname")]
+        [Newtonsoft.Json.JsonProperty("CurrentNickname")]
         public string CurrentNickname{ get; set; }
 
         /// <summary>
         /// 我的出价 单位元
         /// </summary>
-        [JsonProperty("BiddingPrice")]
+        [Newtonsoft.Json.JsonProperty("BiddingPrice")]
         public ulong? BiddingPrice{ get; set; }
 
         /// <summary>
         /// 竞价保证金 单位元
         /// </summary>
-        [JsonProperty("BiddingBondPrice")]
+        [Newtonsoft.Json.JsonProperty("BiddingBondPrice")]
         public ulong? BiddingBondPrice{ get; set; }
 
         /// <summary>
         /// 竞价结束时间
         /// </summary>
-        [JsonProperty("BiddingEndTime")]
+        [Newtonsoft.Json.JsonProperty("BiddingEndTime")]
         public string BiddingEndTime{ get; set; }
 
         /// <summary>
         /// 竞价标识，1 领先，2 落后
         /// </summary>
-        [JsonProperty("BiddingFlag")]
+        [Newtonsoft.Json.JsonProperty("BiddingFlag")]
         public ulong? BiddingFlag{ get; set; }
 
         /// <summary>
         /// 出价次数
         /// </summary>
-        [JsonProperty("BiddingNum")]
+        [Newtonsoft.Json.JsonProperty("BiddingNum")]
         public ulong? BiddingNum{ get; set; }
 
         /// <summary>
         /// 2 竞价中  3 等待出价 4 竞价失败 10 竞价持有者赎回
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

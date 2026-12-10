@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoicePrintCompareRequest : AbstractModel
+    public class VoicePrintCompareRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频格式 0: pcm, 1: wav；pcm和wav音频无损压缩，识别准确度更高
         /// </summary>
-        [JsonProperty("VoiceFormat")]
+        [Newtonsoft.Json.JsonProperty("VoiceFormat")]
         public long? VoiceFormat{ get; set; }
 
         /// <summary>
         /// 音频采样率，目前仅支持16k，请填写16000
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
         /// 对比源音频数据, 音频要求：base64 编码,16k采样率， 16bit位深，pcm或者wav格式， 单声道，音频时长不超过30秒的音频，base64编码数据大小不超过2M
         /// </summary>
-        [JsonProperty("SrcAudioData")]
+        [Newtonsoft.Json.JsonProperty("SrcAudioData")]
         public string SrcAudioData{ get; set; }
 
         /// <summary>
         /// 对比目标音频数据, 音频要求：base64 编码,16k采样率， 16bit位深，pcm或者wav格式， 单声道，音频时长不超过30秒的音频，base64编码数据大小不超过2M
         /// </summary>
-        [JsonProperty("DestAudioData")]
+        [Newtonsoft.Json.JsonProperty("DestAudioData")]
         public string DestAudioData{ get; set; }
 
 

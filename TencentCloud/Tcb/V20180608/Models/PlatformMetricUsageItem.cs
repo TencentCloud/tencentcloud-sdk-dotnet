@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlatformMetricUsageItem : AbstractModel
+    public class PlatformMetricUsageItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指标名称</p>
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// <p>原始资源类型</p><p>枚举值：</p><ul><li>COS： 对象存储</li></ul>
         /// </summary>
-        [JsonProperty("OriginalResourceType")]
+        [Newtonsoft.Json.JsonProperty("OriginalResourceType")]
         public string OriginalResourceType{ get; set; }
 
         /// <summary>
         /// <p>原始指标</p>
         /// </summary>
-        [JsonProperty("OriginalMetricName")]
+        [Newtonsoft.Json.JsonProperty("OriginalMetricName")]
         public string OriginalMetricName{ get; set; }
 
         /// <summary>
         /// <p>资源用量</p>
         /// </summary>
-        [JsonProperty("UsageValue")]
+        [Newtonsoft.Json.JsonProperty("UsageValue")]
         public ulong? UsageValue{ get; set; }
 
         /// <summary>
         /// <p>资源用量单位</p>
         /// </summary>
-        [JsonProperty("UsageUnit")]
+        [Newtonsoft.Json.JsonProperty("UsageUnit")]
         public string UsageUnit{ get; set; }
 
         /// <summary>
         /// <p>资源点</p>
         /// </summary>
-        [JsonProperty("Credits")]
+        [Newtonsoft.Json.JsonProperty("Credits")]
         public ulong? Credits{ get; set; }
 
         /// <summary>
         /// <p>用量按日明细列表</p>
         /// </summary>
-        [JsonProperty("DailyUsageList")]
+        [Newtonsoft.Json.JsonProperty("DailyUsageList")]
         public DailyUsageList[] DailyUsageList{ get; set; }
 
 

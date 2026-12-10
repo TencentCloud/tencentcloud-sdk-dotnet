@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelHealthCheckResults : AbstractModel
+    public class ModelHealthCheckResults : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>BYOK的KeyID</p>
         /// </summary>
-        [JsonProperty("ProviderKeyId")]
+        [Newtonsoft.Json.JsonProperty("ProviderKeyId")]
         public string ProviderKeyId{ get; set; }
 
         /// <summary>
         /// <p>模型</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>健康检查状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

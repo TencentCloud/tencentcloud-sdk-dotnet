@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInternetAddressQuotaResponse : AbstractModel
+    public class DescribeInternetAddressQuotaResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IPv6互联网公网允许的最小前缀长度
         /// </summary>
-        [JsonProperty("Ipv6PrefixLen")]
+        [Newtonsoft.Json.JsonProperty("Ipv6PrefixLen")]
         public long? Ipv6PrefixLen{ get; set; }
 
         /// <summary>
         /// BGP类型IPv4互联网地址配额
         /// </summary>
-        [JsonProperty("Ipv4BgpQuota")]
+        [Newtonsoft.Json.JsonProperty("Ipv4BgpQuota")]
         public long? Ipv4BgpQuota{ get; set; }
 
         /// <summary>
         /// 非BGP类型IPv4互联网地址配额
         /// </summary>
-        [JsonProperty("Ipv4OtherQuota")]
+        [Newtonsoft.Json.JsonProperty("Ipv4OtherQuota")]
         public long? Ipv4OtherQuota{ get; set; }
 
         /// <summary>
         /// BGP类型IPv4互联网地址已使用数量
         /// </summary>
-        [JsonProperty("Ipv4BgpNum")]
+        [Newtonsoft.Json.JsonProperty("Ipv4BgpNum")]
         public long? Ipv4BgpNum{ get; set; }
 
         /// <summary>
         /// 非BGP类型互联网地址已使用数量
         /// </summary>
-        [JsonProperty("Ipv4OtherNum")]
+        [Newtonsoft.Json.JsonProperty("Ipv4OtherNum")]
         public long? Ipv4OtherNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

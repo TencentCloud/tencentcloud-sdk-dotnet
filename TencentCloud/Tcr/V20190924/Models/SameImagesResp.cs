@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SameImagesResp : AbstractModel
+    public class SameImagesResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// tag列表
         /// </summary>
-        [JsonProperty("SameImages")]
+        [Newtonsoft.Json.JsonProperty("SameImages")]
         public string[] SameImages{ get; set; }
 
 

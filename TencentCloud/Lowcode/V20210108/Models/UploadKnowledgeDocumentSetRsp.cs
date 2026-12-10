@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadKnowledgeDocumentSetRsp : AbstractModel
+    public class UploadKnowledgeDocumentSetRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 给文件分配的 ID 信息。
         /// </summary>
-        [JsonProperty("DocumentSetId")]
+        [Newtonsoft.Json.JsonProperty("DocumentSetId")]
         [System.Obsolete]
         public string DocumentSetId{ get; set; }
 
         /// <summary>
         /// 文件名
         /// </summary>
-        [JsonProperty("DocumentSetName")]
+        [Newtonsoft.Json.JsonProperty("DocumentSetName")]
         public string DocumentSetName{ get; set; }
 
         /// <summary>
         /// 文件标题
         /// </summary>
-        [JsonProperty("FileTitle")]
+        [Newtonsoft.Json.JsonProperty("FileTitle")]
         public string FileTitle{ get; set; }
 
         /// <summary>
         /// 文件元信息，为jsonstring
         /// </summary>
-        [JsonProperty("FileMetaData")]
+        [Newtonsoft.Json.JsonProperty("FileMetaData")]
         public string FileMetaData{ get; set; }
 
         /// <summary>
         /// Cos存储文件ID
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
 

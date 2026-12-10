@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAggregateConfigRuleEvaluationResultsRequest : AbstractModel
+    public class ListAggregateConfigRuleEvaluationResultsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则ID</p>
         /// </summary>
-        [JsonProperty("ConfigRuleId")]
+        [Newtonsoft.Json.JsonProperty("ConfigRuleId")]
         public string ConfigRuleId{ get; set; }
 
         /// <summary>
         /// <p>偏移量</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>当前页</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>账号组ID</p>
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// <p>类型</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string[] ResourceType{ get; set; }
 
         /// <summary>
         /// <p>评估结果 COMPLIANT：合规   NON_COMPLIANT：不合规</p>
         /// </summary>
-        [JsonProperty("ComplianceType")]
+        [Newtonsoft.Json.JsonProperty("ComplianceType")]
         public string[] ComplianceType{ get; set; }
 
         /// <summary>
         /// <p>资源所属用户ID</p>
         /// </summary>
-        [JsonProperty("ResourceOwnerId")]
+        [Newtonsoft.Json.JsonProperty("ResourceOwnerId")]
         public ulong? ResourceOwnerId{ get; set; }
 
         /// <summary>
         /// <p>筛选的资源拥有者uin集合</p>
         /// </summary>
-        [JsonProperty("ResourceOwnerIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceOwnerIds")]
         public ulong?[] ResourceOwnerIds{ get; set; }
 
 

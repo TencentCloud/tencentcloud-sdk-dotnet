@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeTaskPersonInfo : AbstractModel
+    public class SeeTaskPersonInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该人员在任务中的人脸列表
         /// </summary>
-        [JsonProperty("Faces")]
+        [Newtonsoft.Json.JsonProperty("Faces")]
         public SeeTaskFaceInfo[] Faces{ get; set; }
 
         /// <summary>
         /// 是否已标记为持久记忆
         /// </summary>
-        [JsonProperty("IsRemembered")]
+        [Newtonsoft.Json.JsonProperty("IsRemembered")]
         public bool? IsRemembered{ get; set; }
 
         /// <summary>
         /// 人员名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 人员 ID
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// 创建来源。0：自动识别；1：用户创建
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiKeyAuthConfig : AbstractModel
+    public class ApiKeyAuthConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>密钥位置 HEADER/QUERY</p><p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 | Header鉴权 |<br>| 1 | Query鉴权 |</p>
         /// </summary>
-        [JsonProperty("KeyLocation")]
+        [Newtonsoft.Json.JsonProperty("KeyLocation")]
         public long? KeyLocation{ get; set; }
 
         /// <summary>
         /// <p>密钥参数名</p>
         /// </summary>
-        [JsonProperty("KeyParamName")]
+        [Newtonsoft.Json.JsonProperty("KeyParamName")]
         public string KeyParamName{ get; set; }
 
         /// <summary>
         /// <p>密钥参数值</p>
         /// </summary>
-        [JsonProperty("KeyParamValue")]
+        [Newtonsoft.Json.JsonProperty("KeyParamValue")]
         public string KeyParamValue{ get; set; }
 
         /// <summary>
         /// <p>密钥值用途，未指定按允许工具调用处理</p><p>枚举值：</p><ul><li>1： 允许用于工具调用</li><li>2： 仅用于连接测试和获取工具列表</li></ul>
         /// </summary>
-        [JsonProperty("KeyValueUsage")]
+        [Newtonsoft.Json.JsonProperty("KeyValueUsage")]
         public long? KeyValueUsage{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotScoreRuleEntry : AbstractModel
+    public class BotScoreRuleEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分数区间上限
         /// </summary>
-        [JsonProperty("Upper")]
+        [Newtonsoft.Json.JsonProperty("Upper")]
         public string Upper{ get; set; }
 
         /// <summary>
         /// 分数区间下限
         /// </summary>
-        [JsonProperty("Lower")]
+        [Newtonsoft.Json.JsonProperty("Lower")]
         public string Lower{ get; set; }
 
         /// <summary>
         /// 处置动作
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 流量标签
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 重定向
         /// </summary>
-        [JsonProperty("Redirect")]
+        [Newtonsoft.Json.JsonProperty("Redirect")]
         public string Redirect{ get; set; }
 
 

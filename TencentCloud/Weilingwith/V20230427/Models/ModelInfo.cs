@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelInfo : AbstractModel
+    public class ModelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 模型名称
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 物模型id
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 关联产品信息
         /// </summary>
-        [JsonProperty("RelatedProduct")]
+        [Newtonsoft.Json.JsonProperty("RelatedProduct")]
         public RelatedProduct[] RelatedProduct{ get; set; }
 
         /// <summary>
         /// 设备类型名
         /// </summary>
-        [JsonProperty("DeviceTypeName")]
+        [Newtonsoft.Json.JsonProperty("DeviceTypeName")]
         public string DeviceTypeName{ get; set; }
 
         /// <summary>
         /// 设备类型id
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 物模型类型，产品模型/标准模型
         /// </summary>
-        [JsonProperty("ModelType")]
+        [Newtonsoft.Json.JsonProperty("ModelType")]
         public long? ModelType{ get; set; }
 
         /// <summary>
         /// 模型参数内容,有效字段为"x-json:"后的字段
         /// </summary>
-        [JsonProperty("ModelParams")]
+        [Newtonsoft.Json.JsonProperty("ModelParams")]
         public string ModelParams{ get; set; }
 
 

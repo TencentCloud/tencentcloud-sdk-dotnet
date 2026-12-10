@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DashboardInfo : AbstractModel
+    public class DashboardInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仪表盘id
         /// </summary>
-        [JsonProperty("DashboardId")]
+        [Newtonsoft.Json.JsonProperty("DashboardId")]
         public string DashboardId{ get; set; }
 
         /// <summary>
         /// 仪表盘名字
         /// </summary>
-        [JsonProperty("DashboardName")]
+        [Newtonsoft.Json.JsonProperty("DashboardName")]
         public string DashboardName{ get; set; }
 
         /// <summary>
         /// 仪表盘数据
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// 创建仪表盘的时间。格式：YYYY-MM-DD HH:MM:SS
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// AssumerUin非空则表示创建该日志主题的服务方Uin
         /// </summary>
-        [JsonProperty("AssumerUin")]
+        [Newtonsoft.Json.JsonProperty("AssumerUin")]
         public ulong? AssumerUin{ get; set; }
 
         /// <summary>
         /// RoleName非空则表示创建该日志主题的服务方使用的角色
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// AssumerName非空则表示创建该日志主题的服务方名称
         /// </summary>
-        [JsonProperty("AssumerName")]
+        [Newtonsoft.Json.JsonProperty("AssumerName")]
         public string AssumerName{ get; set; }
 
         /// <summary>
         /// 日志主题绑定的标签信息
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 仪表盘所在地域： 为了兼容老的地域。
         /// </summary>
-        [JsonProperty("DashboardRegion")]
+        [Newtonsoft.Json.JsonProperty("DashboardRegion")]
         public string DashboardRegion{ get; set; }
 
         /// <summary>
         /// 修改仪表盘的时间。格式：YYYY-MM-DD HH:MM:SS
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 仪表盘对应的topic相关信息
         /// </summary>
-        [JsonProperty("DashboardTopicInfos")]
+        [Newtonsoft.Json.JsonProperty("DashboardTopicInfos")]
         public DashboardTopicInfo[] DashboardTopicInfos{ get; set; }
 
 

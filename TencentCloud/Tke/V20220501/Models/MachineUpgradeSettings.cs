@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineUpgradeSettings : AbstractModel
+    public class MachineUpgradeSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启自动升级
         /// </summary>
-        [JsonProperty("AutoUpgrade")]
+        [Newtonsoft.Json.JsonProperty("AutoUpgrade")]
         public bool? AutoUpgrade{ get; set; }
 
         /// <summary>
         /// 运维窗口
         /// </summary>
-        [JsonProperty("UpgradeOptions")]
+        [Newtonsoft.Json.JsonProperty("UpgradeOptions")]
         public AutoUpgradeOptions UpgradeOptions{ get; set; }
 
         /// <summary>
         /// 升级项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Components")]
+        [Newtonsoft.Json.JsonProperty("Components")]
         public string[] Components{ get; set; }
 
         /// <summary>
         /// 升级时，最大不可升级的节点数
         /// </summary>
-        [JsonProperty("MaxUnavailable")]
+        [Newtonsoft.Json.JsonProperty("MaxUnavailable")]
         public IntOrString MaxUnavailable{ get; set; }
 
 

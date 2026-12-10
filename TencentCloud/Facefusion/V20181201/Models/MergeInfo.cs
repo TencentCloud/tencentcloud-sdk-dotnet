@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Facefusion.V20181201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MergeInfo : AbstractModel
+    public class MergeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Facefusion.V20181201.Models
         /// ●素材图片限制：图片中面部尺寸大于34 * 34；图片尺寸大于64 * 64。（图片编码之后可能会大30%左右，建议合理控制图片大小）。
         /// ●支持图片格式：支持jpg或png。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -39,20 +37,20 @@ namespace TencentCloud.Facefusion.V20181201.Models
         /// ●素材图片限制：图片中面部尺寸大于34 * 34；图片尺寸大于64 * 64。（图片编码之后可能会大30%左右，建议合理控制图片大小）。
         /// ●支持图片格式：支持jpg或png。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 输入图片人脸位置信息（人脸框）。不填默认取输入图中最大人脸。
         /// Width、Height >= 30。
         /// </summary>
-        [JsonProperty("InputImageFaceRect")]
+        [Newtonsoft.Json.JsonProperty("InputImageFaceRect")]
         public FaceRect InputImageFaceRect{ get; set; }
 
         /// <summary>
         /// 素材人脸ID，不填默认取素材中最大人脸。
         /// </summary>
-        [JsonProperty("TemplateFaceID")]
+        [Newtonsoft.Json.JsonProperty("TemplateFaceID")]
         public string TemplateFaceID{ get; set; }
 
 

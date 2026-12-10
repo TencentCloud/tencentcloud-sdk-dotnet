@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Bma.V20221115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WhiteListData : AbstractModel
+    public class WhiteListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 白名单id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WhiteListId")]
+        [Newtonsoft.Json.JsonProperty("WhiteListId")]
         public long? WhiteListId{ get; set; }
 
         /// <summary>
         /// 企业id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompanyId")]
+        [Newtonsoft.Json.JsonProperty("CompanyId")]
         public long? CompanyId{ get; set; }
 
         /// <summary>
         /// 品牌名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BrandName")]
+        [Newtonsoft.Json.JsonProperty("BrandName")]
         public string BrandName{ get; set; }
 
         /// <summary>
         /// 资产类型：0-网站 1-app 2-公众号 3-小程序
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetsType")]
+        [Newtonsoft.Json.JsonProperty("AssetsType")]
         public long? AssetsType{ get; set; }
 
         /// <summary>
         /// 白名单
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WhiteList")]
+        [Newtonsoft.Json.JsonProperty("WhiteList")]
         public string WhiteList{ get; set; }
 
         /// <summary>
         /// 白名单备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 新增时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
 

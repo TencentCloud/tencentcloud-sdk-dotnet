@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuStorageParams : AbstractModel
+    public class McuStorageParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 第三方云存储的账号信息（特别说明：若您选择存储至对象存储COS将会收取录制文件投递至COS的费用，详见云端录制收费说明，存储至VOD将不收取此项费用。）。
         /// </summary>
-        [JsonProperty("CloudStorage")]
+        [Newtonsoft.Json.JsonProperty("CloudStorage")]
         public CloudStorage CloudStorage{ get; set; }
 
         /// <summary>
         /// 腾讯云云点播的账号信息。
         /// </summary>
-        [JsonProperty("McuCloudVod")]
+        [Newtonsoft.Json.JsonProperty("McuCloudVod")]
         public McuCloudVod McuCloudVod{ get; set; }
 
 

@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuestionInfo : AbstractModel
+    public class QuestionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>旋转角度</p>
         /// </summary>
-        [JsonProperty("Angle")]
+        [Newtonsoft.Json.JsonProperty("Angle")]
         public float? Angle{ get; set; }
 
         /// <summary>
         /// <p>预处理后图片高度</p><p>单位：px</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// <p>预处理后图片宽度</p><p>单位：px</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>文档元素</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultList")]
+        [Newtonsoft.Json.JsonProperty("ResultList")]
         public ResultList[] ResultList{ get; set; }
 
         /// <summary>
         /// <p>输入图片高度</p><p>单位：px</p>
         /// </summary>
-        [JsonProperty("OrgHeight")]
+        [Newtonsoft.Json.JsonProperty("OrgHeight")]
         public long? OrgHeight{ get; set; }
 
         /// <summary>
         /// <p>输入图片宽度</p><p>单位：px</p>
         /// </summary>
-        [JsonProperty("OrgWidth")]
+        [Newtonsoft.Json.JsonProperty("OrgWidth")]
         public long? OrgWidth{ get; set; }
 
         /// <summary>
         /// <p>废弃字段</p>
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// <p>预处理后的图片URL,如果开启了图像切边矫正，后续的坐标都是基于当前图片返回的坐标</p>
         /// </summary>
-        [JsonProperty("ReturnImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ReturnImageUrl")]
         public string ReturnImageUrl{ get; set; }
 
         /// <summary>
         /// <p>【批改 API 专属特性】图片类型预判别（常规作业 / 非作业图片 / 无作答痕迹），仅 ModelType = yuanbao_correction_model 且快速模式下生效。其他模型类型不支持该能力。</p>
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
         /// <summary>
         /// <p>文档所在页</p>
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
 

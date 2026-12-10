@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePublicNetworkInstanceRequest : AbstractModel
+    public class CreatePublicNetworkInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>可用区</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>公网实例名称</p>
         /// </summary>
-        [JsonProperty("NetworkInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceName")]
         public string NetworkInstanceName{ get; set; }
 
         /// <summary>
         /// <p>网络线路</p>
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public string Line{ get; set; }
 
         /// <summary>
         /// <p>路由模式</p>
         /// </summary>
-        [JsonProperty("RouteMode")]
+        [Newtonsoft.Json.JsonProperty("RouteMode")]
         public string RouteMode{ get; set; }
 
         /// <summary>
         /// <p>公网带宽（Mbps）</p>
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// <p>BGP AS号</p>
         /// </summary>
-        [JsonProperty("BgpAsNumber")]
+        [Newtonsoft.Json.JsonProperty("BgpAsNumber")]
         public long? BgpAsNumber{ get; set; }
 
         /// <summary>
         /// <p>BGP认证密码</p>
         /// </summary>
-        [JsonProperty("BgpPassword")]
+        [Newtonsoft.Json.JsonProperty("BgpPassword")]
         public string BgpPassword{ get; set; }
 
         /// <summary>
         /// <p>公网实例类型</p><p>枚举值：</p><ul><li>standard： 标准型(默认)</li><li>custom： 自定义型(暂不支持创建)</li></ul>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
 

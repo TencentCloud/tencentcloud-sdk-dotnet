@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAddressTemplateRequest : AbstractModel
+    public class ModifyAddressTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地址模板唯一Id
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 模板名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模板描述
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// Type为1，ip模板eg：1.1.1.1,2.2.2.2；
         /// Type为5，域名模板eg：www.qq.com,www.tencent.com
         /// </summary>
-        [JsonProperty("IpString")]
+        [Newtonsoft.Json.JsonProperty("IpString")]
         public string IpString{ get; set; }
 
         /// <summary>
         /// 1 ip模板  5 域名模板
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 协议端口模板，协议类型，4:4层协议，7:7层协议。Type=6时必填。
         /// </summary>
-        [JsonProperty("ProtocolType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolType")]
         public string ProtocolType{ get; set; }
 
 

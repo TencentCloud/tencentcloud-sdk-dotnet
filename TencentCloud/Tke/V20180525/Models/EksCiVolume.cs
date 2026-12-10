@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EksCiVolume : AbstractModel
+    public class EksCiVolume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cbs Volume
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CbsVolumes")]
+        [Newtonsoft.Json.JsonProperty("CbsVolumes")]
         public CbsVolume[] CbsVolumes{ get; set; }
 
         /// <summary>
         /// Nfs Volume
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NfsVolumes")]
+        [Newtonsoft.Json.JsonProperty("NfsVolumes")]
         public NfsVolume[] NfsVolumes{ get; set; }
 
 

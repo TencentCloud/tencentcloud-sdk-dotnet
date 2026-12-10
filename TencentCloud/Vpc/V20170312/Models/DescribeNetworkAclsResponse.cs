@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNetworkAclsResponse : AbstractModel
+    public class DescribeNetworkAclsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例详细信息列表。</p>
         /// </summary>
-        [JsonProperty("NetworkAclSet")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclSet")]
         public NetworkAcl[] NetworkAclSet{ get; set; }
 
         /// <summary>
         /// <p>符合条件的实例数量。</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

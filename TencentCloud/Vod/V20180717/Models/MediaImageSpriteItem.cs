@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaImageSpriteItem : AbstractModel
+    public class MediaImageSpriteItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>雪碧图规格，参见<a href="https://cloud.tencent.com/document/product/266/33480#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">雪碧图参数模板</a>。</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>雪碧图小图的高度。</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// <p>雪碧图小图的宽度。</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>每一张雪碧图大图里小图的数量。</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>每一张雪碧图大图的地址。</p>
         /// </summary>
-        [JsonProperty("ImageUrlSet")]
+        [Newtonsoft.Json.JsonProperty("ImageUrlSet")]
         public string[] ImageUrlSet{ get; set; }
 
         /// <summary>
         /// <p>雪碧图子图位置与时间关系的 WebVtt 文件地址。WebVtt 文件表明了各个雪碧图小图对应的时间点，以及在雪碧大图里的坐标位置，一般被播放器用于实现预览。</p>
         /// </summary>
-        [JsonProperty("WebVttUrl")]
+        [Newtonsoft.Json.JsonProperty("WebVttUrl")]
         public string WebVttUrl{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpstreamRequestParameters : AbstractModel
+    public class UpstreamRequestParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询字符串配置。可选配置项，不填表示不配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryString")]
+        [Newtonsoft.Json.JsonProperty("QueryString")]
         public UpstreamRequestQueryString QueryString{ get; set; }
 
         /// <summary>
         /// Cookie 配置。可选配置项，不填表示不配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cookie")]
+        [Newtonsoft.Json.JsonProperty("Cookie")]
         public UpstreamRequestCookie Cookie{ get; set; }
 
 

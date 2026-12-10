@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvokeLLM : AbstractModel
+    public class InvokeLLM : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求LLM的内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 是否允许该文本打断机器人说话
         /// </summary>
-        [JsonProperty("Interrupt")]
+        [Newtonsoft.Json.JsonProperty("Interrupt")]
         public bool? Interrupt{ get; set; }
 
         /// <summary>
         /// 实验性参数,联系后台使用
         /// </summary>
-        [JsonProperty("ExperimentalParams")]
+        [Newtonsoft.Json.JsonProperty("ExperimentalParams")]
         public string ExperimentalParams{ get; set; }
 
 

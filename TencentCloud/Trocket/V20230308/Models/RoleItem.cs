@@ -17,73 +17,85 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoleItem : AbstractModel
+    public class RoleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 角色名称
+        /// <p>角色名称</p>
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
-        /// 是否开启消费
+        /// <p>是否开启消费</p>
         /// </summary>
-        [JsonProperty("PermRead")]
+        [Newtonsoft.Json.JsonProperty("PermRead")]
         public bool? PermRead{ get; set; }
 
         /// <summary>
-        /// 是否开启生产
+        /// <p>是否开启生产</p>
         /// </summary>
-        [JsonProperty("PermWrite")]
+        [Newtonsoft.Json.JsonProperty("PermWrite")]
         public bool? PermWrite{ get; set; }
 
         /// <summary>
-        /// Access Key
+        /// <p>Access Key</p>
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
-        /// Secret Key
+        /// <p>Secret Key</p>
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
-        /// 备注信息
+        /// <p>备注信息</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// 角色的创建时间，**Unix时间戳（毫秒）**
+        /// <p>角色的创建时间，<strong>Unix时间戳（毫秒）</strong></p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public long? CreatedTime{ get; set; }
 
         /// <summary>
-        /// 角色的更新时间，**Unix时间戳（毫秒）**
+        /// <p>角色的更新时间，<strong>Unix时间戳（毫秒）</strong></p>
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public long? ModifiedTime{ get; set; }
 
         /// <summary>
-        /// 权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&消费组级别）
+        /// <p>权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&amp;消费组级别）</p>
         /// </summary>
-        [JsonProperty("PermType")]
+        [Newtonsoft.Json.JsonProperty("PermType")]
         public string PermType{ get; set; }
 
         /// <summary>
-        /// Topic和Group维度权限配置
+        /// <p>Topic和Group维度权限配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DetailedRolePerms")]
+        [Newtonsoft.Json.JsonProperty("DetailedRolePerms")]
         public DetailedRolePerm[] DetailedRolePerms{ get; set; }
+
+        /// <summary>
+        /// <p>此角色对相关Topic的权限明细</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TopicPerm")]
+        public ResourcePermVo TopicPerm{ get; set; }
+
+        /// <summary>
+        /// <p>此角色对相关ConsumeGroup的权限明细</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GroupPerm")]
+        public ResourcePermVo GroupPerm{ get; set; }
 
 
         /// <summary>
@@ -101,6 +113,8 @@ namespace TencentCloud.Trocket.V20230308.Models
             this.SetParamSimple(map, prefix + "ModifiedTime", this.ModifiedTime);
             this.SetParamSimple(map, prefix + "PermType", this.PermType);
             this.SetParamArrayObj(map, prefix + "DetailedRolePerms.", this.DetailedRolePerms);
+            this.SetParamObj(map, prefix + "TopicPerm.", this.TopicPerm);
+            this.SetParamObj(map, prefix + "GroupPerm.", this.GroupPerm);
         }
     }
 }

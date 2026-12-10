@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQGroupConfig : AbstractModel
+    public class RocketMQGroupConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 消费组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 是否开启广播消费
         /// </summary>
-        [JsonProperty("ConsumeBroadcastEnable")]
+        [Newtonsoft.Json.JsonProperty("ConsumeBroadcastEnable")]
         public bool? ConsumeBroadcastEnable{ get; set; }
 
         /// <summary>
         /// 是否开启消费
         /// </summary>
-        [JsonProperty("ConsumeEnable")]
+        [Newtonsoft.Json.JsonProperty("ConsumeEnable")]
         public bool? ConsumeEnable{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// TCP;
         /// HTTP;
         /// </summary>
-        [JsonProperty("ConsumerGroupType")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupType")]
         public string ConsumerGroupType{ get; set; }
 
 

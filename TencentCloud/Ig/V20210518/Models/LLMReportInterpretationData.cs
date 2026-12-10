@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ig.V20210518.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMReportInterpretationData : AbstractModel
+    public class LLMReportInterpretationData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>大模型返回问答内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>大模型返回思考内容</p>
         /// </summary>
-        [JsonProperty("Think")]
+        [Newtonsoft.Json.JsonProperty("Think")]
         public string Think{ get; set; }
 
         /// <summary>
         /// <p>序号，无业务含义，标识流式结果的序号</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public long? Sort{ get; set; }
 
         /// <summary>
         /// <p>流式输出结束标识，false:未结束，true:结束</p>
         /// </summary>
-        [JsonProperty("IsFinish")]
+        [Newtonsoft.Json.JsonProperty("IsFinish")]
         public bool? IsFinish{ get; set; }
 
         /// <summary>
         /// <p>是否命中敏感词，false:否，true:是；</p>
         /// </summary>
-        [JsonProperty("IsSensitive")]
+        [Newtonsoft.Json.JsonProperty("IsSensitive")]
         public bool? IsSensitive{ get; set; }
 
         /// <summary>
         /// <p>是否支持报告类型，false:否，true:是； 默认返回true，不支持的报告类型返回false</p>
         /// </summary>
-        [JsonProperty("IsSupportFile")]
+        [Newtonsoft.Json.JsonProperty("IsSupportFile")]
         public bool? IsSupportFile{ get; set; }
 
         /// <summary>
         /// <p>返回的报告列表，和传入报告文件顺序一致</p>
         /// </summary>
-        [JsonProperty("ReportInfos")]
+        [Newtonsoft.Json.JsonProperty("ReportInfos")]
         public ReportFileInfoRsp[] ReportInfos{ get; set; }
 
         /// <summary>
         /// <p>引用资料列表，流式输出方式，只在流式输出第一次返回；</p>
         /// </summary>
-        [JsonProperty("ReferResourceItems")]
+        [Newtonsoft.Json.JsonProperty("ReferResourceItems")]
         public ReferResourceInfo[] ReferResourceItems{ get; set; }
 
         /// <summary>
         /// <p>猜你想问列表，流式输出方式，只在流式结束输出结果；</p>
         /// </summary>
-        [JsonProperty("GuessQuestions")]
+        [Newtonsoft.Json.JsonProperty("GuessQuestions")]
         public GuessQuestion[] GuessQuestions{ get; set; }
 
         /// <summary>
         /// <p>高亮词列表，流式输出方式在流式过程中输出结果。</p>
         /// </summary>
-        [JsonProperty("HighlightWords")]
+        [Newtonsoft.Json.JsonProperty("HighlightWords")]
         public HighlightWordInfo[] HighlightWords{ get; set; }
 
 

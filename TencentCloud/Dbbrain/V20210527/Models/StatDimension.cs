@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatDimension : AbstractModel
+    public class StatDimension : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 维度名称，目前仅支持：SqlTag。
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public string Dimension{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Dbbrain.V20210527.Models
         /// 示例 2：[p] 统计包含 p 标签的 SQL 会话。
         /// 示例 3：[p=position, c=idCard] 统计同时包含 p=position 标签和 c=idCard 标签的 SQL 会话。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string[] Data{ get; set; }
 
 

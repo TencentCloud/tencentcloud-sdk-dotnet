@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginSet : AbstractModel
+    public class PluginSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定需要额外启用的插件列表
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public SchedulerPolicyPriority[] Enabled{ get; set; }
 
         /// <summary>
         /// 指定需要禁用的默认插件列表
         /// </summary>
-        [JsonProperty("Disabled")]
+        [Newtonsoft.Json.JsonProperty("Disabled")]
         public SchedulerPolicyPriority[] Disabled{ get; set; }
 
 

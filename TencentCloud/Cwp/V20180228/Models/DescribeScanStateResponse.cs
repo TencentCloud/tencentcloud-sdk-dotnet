@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScanStateResponse : AbstractModel
+    public class DescribeScanStateResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0 从未扫描过、 1 扫描中、 2扫描完成、 3停止中、 4停止完成
         /// </summary>
-        [JsonProperty("ScanState")]
+        [Newtonsoft.Json.JsonProperty("ScanState")]
         public ulong? ScanState{ get; set; }
 
         /// <summary>
         /// 扫描进度
         /// </summary>
-        [JsonProperty("Schedule")]
+        [Newtonsoft.Json.JsonProperty("Schedule")]
         public ulong? Schedule{ get; set; }
 
         /// <summary>
         /// 任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// 任务扫描的漏洞id
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong?[] VulId{ get; set; }
 
         /// <summary>
         /// 0一键检测 1定时检测
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 开始扫描时间
         /// </summary>
-        [JsonProperty("ScanBeginTime")]
+        [Newtonsoft.Json.JsonProperty("ScanBeginTime")]
         public string ScanBeginTime{ get; set; }
 
         /// <summary>
         /// 扫描漏洞数
         /// </summary>
-        [JsonProperty("RiskEventCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventCount")]
         public ulong? RiskEventCount{ get; set; }
 
         /// <summary>
         /// 扫描结束时间
         /// </summary>
-        [JsonProperty("ScanEndTime")]
+        [Newtonsoft.Json.JsonProperty("ScanEndTime")]
         public string ScanEndTime{ get; set; }
 
         /// <summary>
         /// 任务扫描的KB编号
         /// </summary>
-        [JsonProperty("KBNumber")]
+        [Newtonsoft.Json.JsonProperty("KBNumber")]
         public string[] KBNumber{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

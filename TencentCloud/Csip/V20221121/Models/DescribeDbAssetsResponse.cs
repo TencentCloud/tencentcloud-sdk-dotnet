@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDbAssetsResponse : AbstractModel
+    public class DescribeDbAssetsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 资产总数
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public DBAssetVO[] Data{ get; set; }
 
         /// <summary>
         /// 地域枚举
         /// </summary>
-        [JsonProperty("RegionList")]
+        [Newtonsoft.Json.JsonProperty("RegionList")]
         public FilterDataObject[] RegionList{ get; set; }
 
         /// <summary>
         /// 资产类型枚举
         /// </summary>
-        [JsonProperty("AssetTypeList")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeList")]
         public FilterDataObject[] AssetTypeList{ get; set; }
 
         /// <summary>
         /// Vpc枚举
         /// </summary>
-        [JsonProperty("VpcList")]
+        [Newtonsoft.Json.JsonProperty("VpcList")]
         public FilterDataObject[] VpcList{ get; set; }
 
         /// <summary>
         /// Appid枚举
         /// </summary>
-        [JsonProperty("AppIdList")]
+        [Newtonsoft.Json.JsonProperty("AppIdList")]
         public FilterDataObject[] AppIdList{ get; set; }
 
         /// <summary>
         /// 公网内网枚举
         /// </summary>
-        [JsonProperty("PublicPrivateAttr")]
+        [Newtonsoft.Json.JsonProperty("PublicPrivateAttr")]
         public FilterDataObject[] PublicPrivateAttr{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtherCHDFSBinding : AbstractModel
+    public class OtherCHDFSBinding : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 用户名称（该字段已废弃）
         /// </summary>
-        [JsonProperty("SuperUser")]
+        [Newtonsoft.Json.JsonProperty("SuperUser")]
         public string[] SuperUser{ get; set; }
 
         /// <summary>
         /// vpc配置信息
         /// </summary>
-        [JsonProperty("VpcInfo")]
+        [Newtonsoft.Json.JsonProperty("VpcInfo")]
         public CHDFSProductVpcInfo[] VpcInfo{ get; set; }
 
         /// <summary>
         /// 是否与该桶绑定（该字段已废弃）
         /// </summary>
-        [JsonProperty("IsBind")]
+        [Newtonsoft.Json.JsonProperty("IsBind")]
         public bool? IsBind{ get; set; }
 
 

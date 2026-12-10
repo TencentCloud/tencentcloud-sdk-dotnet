@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallDeviceRRPCSyncResponse : AbstractModel
+    public class CallDeviceRRPCSyncResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>平台为本次调用分配的关联 token（v2{instanceId}::{reqId} 形式）</p>
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// <p>调用状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>平台分配的 messageID</p>
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public ulong? MessageId{ get; set; }
 
         /// <summary>
         /// <p>设备回包原始字节的 base64 编码（仅 Status=Replied 有值）</p>
         /// </summary>
-        [JsonProperty("PayloadBase64")]
+        [Newtonsoft.Json.JsonProperty("PayloadBase64")]
         public string PayloadBase64{ get; set; }
 
         /// <summary>
         /// <p>实际生效的 reply topic 模板（默认模式由平台生成，自定义模式为入参原值）</p>
         /// </summary>
-        [JsonProperty("ReplyTopic")]
+        [Newtonsoft.Json.JsonProperty("ReplyTopic")]
         public string ReplyTopic{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDatabaseACLRequest : AbstractModel
+    public class DescribeDatabaseACLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 集合名称
         /// </summary>
-        [JsonProperty("CollectionName")]
+        [Newtonsoft.Json.JsonProperty("CollectionName")]
         public string CollectionName{ get; set; }
 
 

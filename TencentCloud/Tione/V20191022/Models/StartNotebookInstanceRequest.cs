@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartNotebookInstanceRequest : AbstractModel
+    public class StartNotebookInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Notebook实例名称
         /// </summary>
-        [JsonProperty("NotebookInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NotebookInstanceName")]
         public string NotebookInstanceName{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Tione.V20191022.Models
         /// 取值为Disabled的时候StoppingCondition将被忽略
         /// 取值为Enabled的时候读取StoppingCondition作为自动停止的配置
         /// </summary>
-        [JsonProperty("AutoStopping")]
+        [Newtonsoft.Json.JsonProperty("AutoStopping")]
         public string AutoStopping{ get; set; }
 
         /// <summary>
         /// 自动停止配置，只在AutoStopping为Enabled的时候生效
         /// </summary>
-        [JsonProperty("StoppingCondition")]
+        [Newtonsoft.Json.JsonProperty("StoppingCondition")]
         public StoppingCondition StoppingCondition{ get; set; }
 
 

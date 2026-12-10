@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetImageDetailRequest : AbstractModel
+    public class DescribeAssetImageDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像id</p>
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
 

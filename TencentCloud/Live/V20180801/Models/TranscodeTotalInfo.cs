@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranscodeTotalInfo : AbstractModel
+    public class TranscodeTotalInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 例如：2019-01-08T10:00:00Z。
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 转码时长，单位：分钟。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
@@ -47,14 +45,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// topspeed_H264 =》极速高清-H264，
         /// topspeed_H265 =》极速高清-H265。
         /// </summary>
-        [JsonProperty("ModuleCodec")]
+        [Newtonsoft.Json.JsonProperty("ModuleCodec")]
         public string ModuleCodec{ get; set; }
 
         /// <summary>
         /// 分辨率，
         /// 示例：540*480。
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
 

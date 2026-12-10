@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VPCInfo : AbstractModel
+    public class VPCInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>VPC 唯一 ID</p><p>参数格式：vpc-xxxxx</p>
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// <p>VPC 所在地域</p><p>参数格式：ap-xxxx</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

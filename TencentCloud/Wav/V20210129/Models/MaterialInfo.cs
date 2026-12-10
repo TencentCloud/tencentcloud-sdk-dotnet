@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaterialInfo : AbstractModel
+    public class MaterialInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 素材id
         /// </summary>
-        [JsonProperty("MaterialId")]
+        [Newtonsoft.Json.JsonProperty("MaterialId")]
         public ulong? MaterialId{ get; set; }
 
         /// <summary>
         /// 素材名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaterialName")]
+        [Newtonsoft.Json.JsonProperty("MaterialName")]
         public string MaterialName{ get; set; }
 
         /// <summary>
         /// 素材状态, -1: 删除 0: 启用 1: 禁用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

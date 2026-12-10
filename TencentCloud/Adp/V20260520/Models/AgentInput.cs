@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentInput : AbstractModel
+    public class AgentInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入来源类型</p><p>枚举值：</p><ul><li>1： 用户输入</li><li>2： 系统变量</li><li>3： 自定义变量（API参数）</li><li>4： 环境变量</li><li>5： 应用变量</li><li>6： 工具参数</li></ul>
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public long? InputType{ get; set; }
 
         /// <summary>
         /// <p>用户手写输入</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserInputValue")]
+        [Newtonsoft.Json.JsonProperty("UserInputValue")]
         public AgentUserInputValue UserInputValue{ get; set; }
 
         /// <summary>
         /// <p>系统参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SystemVariable")]
+        [Newtonsoft.Json.JsonProperty("SystemVariable")]
         public AgentSystemVariable SystemVariable{ get; set; }
 
         /// <summary>
         /// <p>自定义变量（API参数）</p>
         /// </summary>
-        [JsonProperty("CustomVariableId")]
+        [Newtonsoft.Json.JsonProperty("CustomVariableId")]
         public string CustomVariableId{ get; set; }
 
         /// <summary>
         /// <p>环境变量参数</p>
         /// </summary>
-        [JsonProperty("EnvVariableId")]
+        [Newtonsoft.Json.JsonProperty("EnvVariableId")]
         public string EnvVariableId{ get; set; }
 
         /// <summary>
         /// <p>应用变量参数</p>
         /// </summary>
-        [JsonProperty("AppVariableId")]
+        [Newtonsoft.Json.JsonProperty("AppVariableId")]
         public string AppVariableId{ get; set; }
 
 

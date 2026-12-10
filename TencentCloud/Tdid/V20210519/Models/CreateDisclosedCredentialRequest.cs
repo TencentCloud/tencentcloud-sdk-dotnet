@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDisclosedCredentialRequest : AbstractModel
+    public class CreateDisclosedCredentialRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 披露策略id，PolicyJson和PolicyId任选其一
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// 凭证文本内容，FunctionArg和CredentialText任选其一
         /// </summary>
-        [JsonProperty("CredentialData")]
+        [Newtonsoft.Json.JsonProperty("CredentialData")]
         public string CredentialData{ get; set; }
 
         /// <summary>
         /// 披露策略文本
         /// </summary>
-        [JsonProperty("PolicyJson")]
+        [Newtonsoft.Json.JsonProperty("PolicyJson")]
         public string PolicyJson{ get; set; }
 
         /// <summary>
         /// DID应用ID
         /// </summary>
-        [JsonProperty("DAPId")]
+        [Newtonsoft.Json.JsonProperty("DAPId")]
         public ulong? DAPId{ get; set; }
 
         /// <summary>
         /// 用户应用ID
         /// </summary>
-        [JsonProperty("UAPId")]
+        [Newtonsoft.Json.JsonProperty("UAPId")]
         public ulong? UAPId{ get; set; }
 
 

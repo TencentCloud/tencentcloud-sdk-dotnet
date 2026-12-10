@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAndroidInstanceLabelsResponse : AbstractModel
+    public class DescribeAndroidInstanceLabelsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓实例标签总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 安卓实例标签列表
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         [System.Obsolete]
         public AndroidInstanceLabel[] Labels{ get; set; }
 
         /// <summary>
         /// 安卓实例标签详情列表
         /// </summary>
-        [JsonProperty("AndroidInstanceLabels")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceLabels")]
         public AndroidInstanceLabelDetail[] AndroidInstanceLabels{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

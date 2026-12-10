@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceProtect : AbstractModel
+    public class FaceProtect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人脸区域增强强度，可选项：0.0-1.0。小于0.0的默认为0.0，大于1.0的默认为1.0。
         /// </summary>
-        [JsonProperty("FaceUsmRatio")]
+        [Newtonsoft.Json.JsonProperty("FaceUsmRatio")]
         public float? FaceUsmRatio{ get; set; }
 
 

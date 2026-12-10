@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DispenseRegion : AbstractModel
+    public class DispenseRegion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域缩写
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 地域中文名
         /// </summary>
-        [JsonProperty("RegionCnName")]
+        [Newtonsoft.Json.JsonProperty("RegionCnName")]
         public string RegionCnName{ get; set; }
 
         /// <summary>
         /// 地域英文名
         /// </summary>
-        [JsonProperty("RegionEnName")]
+        [Newtonsoft.Json.JsonProperty("RegionEnName")]
         public string RegionEnName{ get; set; }
 
         /// <summary>
         /// 规则数量
         /// </summary>
-        [JsonProperty("RuleNumber")]
+        [Newtonsoft.Json.JsonProperty("RuleNumber")]
         public long? RuleNumber{ get; set; }
 
 

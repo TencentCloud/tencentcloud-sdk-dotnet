@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportSemanticModelRequest : AbstractModel
+    public class ExportSemanticModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>语义模型 ID，可通过 ListSemanticModels 接口获取</p>
         /// </summary>
-        [JsonProperty("SemanticModelId")]
+        [Newtonsoft.Json.JsonProperty("SemanticModelId")]
         public string SemanticModelId{ get; set; }
 
         /// <summary>
         /// <p>指标 ID，可通过 ListMetrics 接口获取</p>
         /// </summary>
-        [JsonProperty("MetricId")]
+        [Newtonsoft.Json.JsonProperty("MetricId")]
         public string MetricId{ get; set; }
 
         /// <summary>
         /// <p>维度 ID，可通过 ListDimensions 接口获取</p>
         /// </summary>
-        [JsonProperty("DimensionId")]
+        [Newtonsoft.Json.JsonProperty("DimensionId")]
         public string DimensionId{ get; set; }
 
         /// <summary>
         /// <p>语义模型名称</p>
         /// </summary>
-        [JsonProperty("SemanticModelName")]
+        [Newtonsoft.Json.JsonProperty("SemanticModelName")]
         public string SemanticModelName{ get; set; }
 
         /// <summary>
         /// <p>指标名称</p>
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// <p>维度名称</p>
         /// </summary>
-        [JsonProperty("DimensionName")]
+        [Newtonsoft.Json.JsonProperty("DimensionName")]
         public string DimensionName{ get; set; }
 
         /// <summary>
         /// <p>实体 ID，可通过 wedata 云 API 的 ListEntities 接口获取，也可改传 EntityName（实体英文名称）</p>
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// <p>实体名称</p>
         /// </summary>
-        [JsonProperty("EntityName")]
+        [Newtonsoft.Json.JsonProperty("EntityName")]
         public string EntityName{ get; set; }
 
 

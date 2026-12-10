@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlatformCreditsUsageDaily : AbstractModel
+    public class PlatformCreditsUsageDaily : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据日期</p><p>参数格式：YYYY-MM-DD</p>
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// <p>资源点套餐内用量</p>
         /// </summary>
-        [JsonProperty("DeductValue")]
+        [Newtonsoft.Json.JsonProperty("DeductValue")]
         public float? DeductValue{ get; set; }
 
         /// <summary>
         /// <p>资源点资源包用量</p>
         /// </summary>
-        [JsonProperty("PackageDeductValue")]
+        [Newtonsoft.Json.JsonProperty("PackageDeductValue")]
         public float? PackageDeductValue{ get; set; }
 
         /// <summary>
         /// <p>资源点按量用量</p>
         /// </summary>
-        [JsonProperty("ReportValue")]
+        [Newtonsoft.Json.JsonProperty("ReportValue")]
         public float? ReportValue{ get; set; }
 
         /// <summary>
         /// <p>资源点原价消耗</p>
         /// </summary>
-        [JsonProperty("OriginCredits")]
+        [Newtonsoft.Json.JsonProperty("OriginCredits")]
         public float? OriginCredits{ get; set; }
 
 

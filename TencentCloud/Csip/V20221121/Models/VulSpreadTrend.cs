@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulSpreadTrend : AbstractModel
+    public class VulSpreadTrend : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日期<br>参数格式：YYYY-MM-DD</p>
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// <p>该日期的传播趋势数值</p>
         /// </summary>
-        [JsonProperty("Trend")]
+        [Newtonsoft.Json.JsonProperty("Trend")]
         public float? Trend{ get; set; }
 
 

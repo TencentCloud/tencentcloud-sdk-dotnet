@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyPersonRequest : AbstractModel
+    public class CopyPersonRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人员ID，取值为创建人员接口中的PersonId。
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// 待加入的人员库列表，数组元素取值为创建人员库接口中的GroupId。
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
 

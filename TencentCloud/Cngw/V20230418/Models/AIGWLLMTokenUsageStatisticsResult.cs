@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLLMTokenUsageStatisticsResult : AbstractModel
+    public class AIGWLLMTokenUsageStatisticsResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>查询时间范围内请求总数</p>
         /// </summary>
-        [JsonProperty("TotalRequestCount")]
+        [Newtonsoft.Json.JsonProperty("TotalRequestCount")]
         public long? TotalRequestCount{ get; set; }
 
         /// <summary>
         /// <p>查询时间范围内总输入Token数（包含命中缓存的Token数）</p>
         /// </summary>
-        [JsonProperty("TotalInputTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalInputTokens")]
         public long? TotalInputTokens{ get; set; }
 
         /// <summary>
         /// <p>查询时间范围内总输出Token数</p>
         /// </summary>
-        [JsonProperty("TotalOutputTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalOutputTokens")]
         public long? TotalOutputTokens{ get; set; }
 
         /// <summary>
         /// <p>查询时间范围内总命中缓存输入Token数</p>
         /// </summary>
-        [JsonProperty("TotalCachedReadInputTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalCachedReadInputTokens")]
         public long? TotalCachedReadInputTokens{ get; set; }
 
         /// <summary>
         /// <p>查询时间范围内总成本</p>
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public string TotalCost{ get; set; }
 
         /// <summary>
         /// <p>成本货币单位</p>
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// <p>未传 Dimension 时返回原消费者排行；传入 Dimension 时为 []。ConsumerGroup 汇总不逐组拆分。</p>
         /// </summary>
-        [JsonProperty("TopConsumers")]
+        [Newtonsoft.Json.JsonProperty("TopConsumers")]
         public AIGWTopConsumersItem[] TopConsumers{ get; set; }
 
         /// <summary>
         /// <p>查询时间范围内原始 total_tokens 累计</p>
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public long? TotalTokens{ get; set; }
 
         /// <summary>
         /// <p>组织归属是否不完整。网关版本不低于 3.9.8，使用 ConsumerGroup 维度或 ConsumerGroupId / ConsumerGroupName 筛选时返回，其余请求省略。true 表示时间及业务筛选范围内存在组归属未知的日志；检查不受组筛选条件遮蔽，空结果也执行检查。组范围统计仅计入可归因日志。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrgAttributionIncomplete")]
+        [Newtonsoft.Json.JsonProperty("OrgAttributionIncomplete")]
         public bool? OrgAttributionIncomplete{ get; set; }
 
 

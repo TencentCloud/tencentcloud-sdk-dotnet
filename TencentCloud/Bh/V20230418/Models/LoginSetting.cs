@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginSetting : AbstractModel
+    public class LoginSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>登录会话超时，10分钟，20分钟，30分钟，默认20分钟</p>
         /// </summary>
-        [JsonProperty("TimeOut")]
+        [Newtonsoft.Json.JsonProperty("TimeOut")]
         public ulong? TimeOut{ get; set; }
 
         /// <summary>
         /// <p>连续密码错误次数，超过锁定账号，3-5</p>
         /// </summary>
-        [JsonProperty("LockThreshold")]
+        [Newtonsoft.Json.JsonProperty("LockThreshold")]
         public ulong? LockThreshold{ get; set; }
 
         /// <summary>
         /// <p>账号锁定时长，10分钟，20分钟，30分钟</p>
         /// </summary>
-        [JsonProperty("LockTime")]
+        [Newtonsoft.Json.JsonProperty("LockTime")]
         public ulong? LockTime{ get; set; }
 
         /// <summary>
         /// <p>用户多少天不活跃，账号自动锁定</p>
         /// </summary>
-        [JsonProperty("InactiveUserLock")]
+        [Newtonsoft.Json.JsonProperty("InactiveUserLock")]
         public ulong? InactiveUserLock{ get; set; }
 
         /// <summary>
         /// <p>运维账号单点登录开关：0-关闭，1-开启</p>
         /// </summary>
-        [JsonProperty("EnableSingleLogin")]
+        [Newtonsoft.Json.JsonProperty("EnableSingleLogin")]
         public ulong? EnableSingleLogin{ get; set; }
 
         /// <summary>
         /// <p>主机指纹校验开关</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul>
         /// </summary>
-        [JsonProperty("EnableDeviceFingerprintVerify")]
+        [Newtonsoft.Json.JsonProperty("EnableDeviceFingerprintVerify")]
         public ulong? EnableDeviceFingerprintVerify{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Asw.V20200722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExecutionsRequest : AbstractModel
+    public class DescribeExecutionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态机资源名
         /// </summary>
-        [JsonProperty("StateMachineResourceName")]
+        [Newtonsoft.Json.JsonProperty("StateMachineResourceName")]
         public string StateMachineResourceName{ get; set; }
 
         /// <summary>
         /// 页大小，最大100
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 页序号，从1开始
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
         /// <summary>
         /// 按状态过滤条件，INIT，RUNNING，SUCCEED，FAILED，TERMINATED
         /// </summary>
-        [JsonProperty("FilterExecutionStatus")]
+        [Newtonsoft.Json.JsonProperty("FilterExecutionStatus")]
         public string FilterExecutionStatus{ get; set; }
 
         /// <summary>
         /// 按执行名过滤条件
         /// </summary>
-        [JsonProperty("FilterExecutionResourceName")]
+        [Newtonsoft.Json.JsonProperty("FilterExecutionResourceName")]
         public string FilterExecutionResourceName{ get; set; }
 
 

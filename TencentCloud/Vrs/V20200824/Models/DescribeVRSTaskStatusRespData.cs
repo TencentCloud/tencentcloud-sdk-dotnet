@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Vrs.V20200824.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVRSTaskStatusRespData : AbstractModel
+    public class DescribeVRSTaskStatusRespData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务状态码，0：任务等待，1：任务执行中，2：任务成功，3：任务失败。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 任务状态，waiting：任务等待，doing：任务执行中，success：任务成功，failed：任务失败。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusStr")]
+        [Newtonsoft.Json.JsonProperty("StatusStr")]
         public string StatusStr{ get; set; }
 
         /// <summary>
         /// 音色id。（若为一句话复刻时，该值为固定值“200000000”）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VoiceType")]
+        [Newtonsoft.Json.JsonProperty("VoiceType")]
         public long? VoiceType{ get; set; }
 
         /// <summary>
         /// 失败原因说明。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// 任务过期时间。（当复刻类型为一句话复刻时展示）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 快速复刻音色ID。（当复刻类型为一句话复刻时展示）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FastVoiceType")]
+        [Newtonsoft.Json.JsonProperty("FastVoiceType")]
         public string FastVoiceType{ get; set; }
 
 

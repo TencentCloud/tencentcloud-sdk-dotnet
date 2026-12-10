@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVpcFwGroupRequest : AbstractModel
+    public class DeleteVpcFwGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>防火墙(组)Id</p>
         /// </summary>
-        [JsonProperty("FwGroupId")]
+        [Newtonsoft.Json.JsonProperty("FwGroupId")]
         public string FwGroupId{ get; set; }
 
         /// <summary>
         /// <p>是否删除整个防火墙(组)<br>0：不删除防火墙(组)，只删除单独实例<br>1：删除整个防火墙(组)</p>
         /// </summary>
-        [JsonProperty("DeleteFwGroup")]
+        [Newtonsoft.Json.JsonProperty("DeleteFwGroup")]
         public long? DeleteFwGroup{ get; set; }
 
         /// <summary>
         /// <p>待删除的防火墙实例数组</p>
         /// </summary>
-        [JsonProperty("VpcFwInsList")]
+        [Newtonsoft.Json.JsonProperty("VpcFwInsList")]
         public string[] VpcFwInsList{ get; set; }
 
 

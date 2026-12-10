@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClarificationConfig : AbstractModel
+    public class ClarificationConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输出类型，1-文本 3-widget
         /// </summary>
-        [JsonProperty("OutputType")]
+        [Newtonsoft.Json.JsonProperty("OutputType")]
         public long? OutputType{ get; set; }
 
         /// <summary>
         /// 澄清widget配置
         /// </summary>
-        [JsonProperty("WidgetConfigs")]
+        [Newtonsoft.Json.JsonProperty("WidgetConfigs")]
         public ClarificationWidgetConfig[] WidgetConfigs{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBlockIgnoreListRequest : AbstractModel
+    public class ModifyBlockIgnoreListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>1封禁列表 2 放通列表</p>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// <p>IP、Domain二选一（注：封禁列表，只能填写IP），不能同时为空</p>
         /// </summary>
-        [JsonProperty("IOC")]
+        [Newtonsoft.Json.JsonProperty("IOC")]
         public IocListData[] IOC{ get; set; }
 
         /// <summary>
         /// <p>可选值：delete（删除）、edit（编辑）、add（添加）  其他值无效</p>
         /// </summary>
-        [JsonProperty("IocAction")]
+        [Newtonsoft.Json.JsonProperty("IocAction")]
         public string IocAction{ get; set; }
 
         /// <summary>
         /// <p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填，必须大于当前时间且大于StartTime</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>是否来自微信</p><p>取值范围：[0, 1]</p>
         /// </summary>
-        [JsonProperty("IsFromWeChat")]
+        [Newtonsoft.Json.JsonProperty("IsFromWeChat")]
         public long? IsFromWeChat{ get; set; }
 
 

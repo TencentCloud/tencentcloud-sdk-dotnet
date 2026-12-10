@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelCreateSealPolicyRequest : AbstractModel
+    public class ChannelCreateSealPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 第三方平台子客企业中的员工标识: Agent. ProxyOperator.OpenId
         /// 第三方平台子客企业和员工必须已经经过实名认证。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 建议开发者保留此印章ID，后续指定签署区印章或者操作印章需此印章ID。
         /// 可登录腾讯电子签控制台，在 "印章"->"印章中心"选择查看的印章，在"印章详情" 中查看某个印章的SealId(在页面中展示为印章ID)。
         /// </summary>
-        [JsonProperty("SealId")]
+        [Newtonsoft.Json.JsonProperty("SealId")]
         public string SealId{ get; set; }
 
         /// <summary>
@@ -54,27 +52,27 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 指定待授权的用户ID数组,电子签的用户ID
         /// 可以填写OpenId，系统会通过组织+渠道+OpenId查询得到UserId进行授权。
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// 操作人（用户）信息，不用传
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         [System.Obsolete]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 企业机构信息，不用传
         /// </summary>
-        [JsonProperty("Organization")]
+        [Newtonsoft.Json.JsonProperty("Organization")]
         [System.Obsolete]
         public OrganizationInfo Organization{ get; set; }
 
         /// <summary>
         /// 个性化配置字段，默认不传。
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public Option[] Options{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogsetInfo : AbstractModel
+    public class LogsetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志集ID
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// 日志集名称
         /// </summary>
-        [JsonProperty("LogsetName")]
+        [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
         /// <summary>
         /// 创建时间。格式 `YYYY-MM-DD HH:MM:SS`
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 若AssumerUin非空，则表示创建该日志集的服务方Uin
         /// </summary>
-        [JsonProperty("AssumerUin")]
+        [Newtonsoft.Json.JsonProperty("AssumerUin")]
         public ulong? AssumerUin{ get; set; }
 
         /// <summary>
         /// 云产品标识，日志集由其它云产品创建时，该字段会显示云产品名称，例如CDN、TKE
         /// </summary>
-        [JsonProperty("AssumerName")]
+        [Newtonsoft.Json.JsonProperty("AssumerName")]
         public string AssumerName{ get; set; }
 
         /// <summary>
         /// 日志集绑定的标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 日志集下日志主题的数目
         /// </summary>
-        [JsonProperty("TopicCount")]
+        [Newtonsoft.Json.JsonProperty("TopicCount")]
         public long? TopicCount{ get; set; }
 
         /// <summary>
         /// 若AssumerName非空，则表示创建该日志集的服务方角色
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// 日志集下指标主题的数目
         /// </summary>
-        [JsonProperty("MetricTopicCount")]
+        [Newtonsoft.Json.JsonProperty("MetricTopicCount")]
         public long? MetricTopicCount{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentAppsRequest : AbstractModel
+    public class DescribeAgentAppsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 服务ID数组
         /// </summary>
-        [JsonProperty("IDs")]
+        [Newtonsoft.Json.JsonProperty("IDs")]
         public string[] IDs{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// notID列表
         /// </summary>
-        [JsonProperty("NotIDs")]
+        [Newtonsoft.Json.JsonProperty("NotIDs")]
         public string[] NotIDs{ get; set; }
 
         /// <summary>
         /// 状态：normal正常状态，disabled下线状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 关键词
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 认证类型：apiKey，secretKey
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// 排序
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public DescribeAgentAppsSortDTO Sort{ get; set; }
 
         /// <summary>
         /// 凭据ID
         /// </summary>
-        [JsonProperty("AgentCredentialID")]
+        [Newtonsoft.Json.JsonProperty("AgentCredentialID")]
         public string AgentCredentialID{ get; set; }
 
 

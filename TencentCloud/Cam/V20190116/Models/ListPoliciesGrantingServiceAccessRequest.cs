@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListPoliciesGrantingServiceAccessRequest : AbstractModel
+    public class ListPoliciesGrantingServiceAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子账号uin，与RoleId、GroupId三选一必传
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public ulong? TargetUin{ get; set; }
 
         /// <summary>
         /// 角色ID，与TargetUin、GroupId三选一必传
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public ulong? RoleId{ get; set; }
 
         /// <summary>
         /// 用户组ID，与TargetUin、RoleId三选一必传
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// 服务名，查看服务授权接口详情时需传该字段
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportDataRequest : AbstractModel
+    public class ReportDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Ame.V20190916.Models
         /// 详细说明请参考文档reportdata.docx：
         /// https://github.com/tencentyun/ame-documents
         /// </summary>
-        [JsonProperty("ReportData")]
+        [Newtonsoft.Json.JsonProperty("ReportData")]
         public string ReportData{ get; set; }
 
 

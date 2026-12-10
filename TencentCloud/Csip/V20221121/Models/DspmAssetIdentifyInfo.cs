@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAssetIdentifyInfo : AbstractModel
+    public class DspmAssetIdentifyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产实例id</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>资产名称</p>
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// <p>资产类型</p><p>枚举值：</p><ul><li>cdb： MySQL</li><li>mariadb： MariaDB</li><li>mongodb： MongoDB</li></ul>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>已检出数据库数量</p>
         /// </summary>
-        [JsonProperty("DetectedDbCount")]
+        [Newtonsoft.Json.JsonProperty("DetectedDbCount")]
         public ulong? DetectedDbCount{ get; set; }
 
         /// <summary>
         /// <p>已检出表数量</p>
         /// </summary>
-        [JsonProperty("DetectedTableCount")]
+        [Newtonsoft.Json.JsonProperty("DetectedTableCount")]
         public ulong? DetectedTableCount{ get; set; }
 
         /// <summary>
         /// <p>数据项id集合</p>
         /// </summary>
-        [JsonProperty("RuleIds")]
+        [Newtonsoft.Json.JsonProperty("RuleIds")]
         public ulong?[] RuleIds{ get; set; }
 
         /// <summary>
         /// <p>数据项名称集合</p>
         /// </summary>
-        [JsonProperty("RuleNames")]
+        [Newtonsoft.Json.JsonProperty("RuleNames")]
         public string[] RuleNames{ get; set; }
 
         /// <summary>
         /// <p>分类id集合</p>
         /// </summary>
-        [JsonProperty("CategoryIds")]
+        [Newtonsoft.Json.JsonProperty("CategoryIds")]
         public ulong?[] CategoryIds{ get; set; }
 
         /// <summary>
         /// <p>分类名称集合</p>
         /// </summary>
-        [JsonProperty("CategoryNames")]
+        [Newtonsoft.Json.JsonProperty("CategoryNames")]
         public string[] CategoryNames{ get; set; }
 
         /// <summary>
         /// <p>最高级别ID</p>
         /// </summary>
-        [JsonProperty("LevelId")]
+        [Newtonsoft.Json.JsonProperty("LevelId")]
         public ulong? LevelId{ get; set; }
 
         /// <summary>
         /// <p>最高级别名称</p>
         /// </summary>
-        [JsonProperty("LevelName")]
+        [Newtonsoft.Json.JsonProperty("LevelName")]
         public string LevelName{ get; set; }
 
         /// <summary>
         /// <p>级别敏感程度</p>
         /// </summary>
-        [JsonProperty("LevelScore")]
+        [Newtonsoft.Json.JsonProperty("LevelScore")]
         public ulong? LevelScore{ get; set; }
 
         /// <summary>
         /// <p>检出时间</p>
         /// </summary>
-        [JsonProperty("DetectedTime")]
+        [Newtonsoft.Json.JsonProperty("DetectedTime")]
         public string DetectedTime{ get; set; }
 
         /// <summary>
         /// <p>分类详情</p>
         /// </summary>
-        [JsonProperty("CategoryDetails")]
+        [Newtonsoft.Json.JsonProperty("CategoryDetails")]
         public DspmIdentifyCategoryDetail[] CategoryDetails{ get; set; }
 
         /// <summary>
         /// <p>APPID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>账号名称</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>账号ID</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
 

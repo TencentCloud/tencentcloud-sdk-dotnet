@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SvgWatermarkInputForUpdate : AbstractModel
+    public class SvgWatermarkInputForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当字符串以 % 结尾时，含义同 W%。</li>
         /// 默认值为 10W%。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public string Width{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当字符串以 % 结尾时，含义同 H%。</li>
         /// 默认值为 0px。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 此配置项即用来描述单个水印的周期配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CycleConfig")]
+        [Newtonsoft.Json.JsonProperty("CycleConfig")]
         [System.Obsolete]
         public WatermarkCycleConfigForUpdate CycleConfig{ get; set; }
 

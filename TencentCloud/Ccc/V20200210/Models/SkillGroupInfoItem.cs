@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillGroupInfoItem : AbstractModel
+    public class SkillGroupInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 技能组ID
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
         /// <summary>
         /// 技能组名称
         /// </summary>
-        [JsonProperty("SkillGroupName")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupName")]
         public string SkillGroupName{ get; set; }
 
         /// <summary>
         /// （废弃）类型：IM、TEL、ALL（全媒体）
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 会话分配策略
         /// </summary>
-        [JsonProperty("RoutePolicy")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicy")]
         public string RoutePolicy{ get; set; }
 
         /// <summary>
         /// 会话分配是否优先上次服务座席
         /// </summary>
-        [JsonProperty("UsingLastSeat")]
+        [Newtonsoft.Json.JsonProperty("UsingLastSeat")]
         public long? UsingLastSeat{ get; set; }
 
         /// <summary>
         /// 单客服最大并发数（电话类型默认1）
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public long? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// 最后修改时间
         /// </summary>
-        [JsonProperty("LastModifyTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTimestamp")]
         public long? LastModifyTimestamp{ get; set; }
 
         /// <summary>
         /// 技能组类型0-电话，1-在线，3-音频，4-视频	
         /// </summary>
-        [JsonProperty("SkillGroupType")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupType")]
         public long? SkillGroupType{ get; set; }
 
         /// <summary>
         /// 技能组内线号码
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 是否同振
         /// </summary>
-        [JsonProperty("RingAll")]
+        [Newtonsoft.Json.JsonProperty("RingAll")]
         public bool? RingAll{ get; set; }
 
 

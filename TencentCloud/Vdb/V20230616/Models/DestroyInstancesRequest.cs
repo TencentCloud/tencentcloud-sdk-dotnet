@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vdb.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DestroyInstancesRequest : AbstractModel
+    public class DestroyInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 以数组形式指定待销毁下线的实例 ID。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

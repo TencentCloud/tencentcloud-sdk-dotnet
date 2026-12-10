@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubevalCompMetric : AbstractModel
+    public class SubevalCompMetric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前数据是哪个任务评出来的（ID）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 当前数据是哪个任务评出来的（任务名）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 当前数据是任务的哪个模型评出来的：行名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public EvalModel Model{ get; set; }
 
         /// <summary>
         /// 当前数据是任务的哪个CFS的数据集评出来的：列名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Dataset")]
+        [Newtonsoft.Json.JsonProperty("Dataset")]
         public SimpleCFSConfig Dataset{ get; set; }
 
         /// <summary>
         /// 当前数据的值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordFilterListRequest : AbstractModel
+    public class DescribeRecordFilterListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要获取的解析记录所属的域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 要获取的解析记录所属的域名 Id，如果传了 DomainId，系统将会忽略 Domain 参数。 
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public ulong? DomainId{ get; set; }
 
         /// <summary>
         /// 根据解析记录的主机头获取解析记录。默认模糊匹配。可以通过设置 IsExactSubdomain 参数为 true 进行精确查找。
         /// </summary>
-        [JsonProperty("SubDomain")]
+        [Newtonsoft.Json.JsonProperty("SubDomain")]
         public string SubDomain{ get; set; }
 
         /// <summary>
         /// 获取某些类型的解析记录，如 A，CNAME，NS，AAAA，显性URL，隐性URL，CAA，SPF等。
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string[] RecordType{ get; set; }
 
         /// <summary>
         /// 获取某些线路ID的解析记录。
         /// </summary>
-        [JsonProperty("RecordLine")]
+        [Newtonsoft.Json.JsonProperty("RecordLine")]
         public string[] RecordLine{ get; set; }
 
         /// <summary>
         /// 获取某些分组下的解析记录时，传这个分组 Id。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong?[] GroupId{ get; set; }
 
         /// <summary>
         /// 通过关键字搜索解析记录，当前支持搜索主机头和记录值
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
@@ -77,31 +75,31 @@ namespace TencentCloud.Dnspod.V20210323.Models
         /// TTL：解析记录缓存时间
         /// UPDATED_ON：解析记录更新时间
         /// </summary>
-        [JsonProperty("SortField")]
+        [Newtonsoft.Json.JsonProperty("SortField")]
         public string SortField{ get; set; }
 
         /// <summary>
         /// 排序方式，升序：ASC，降序：DESC。默认值为ASC。
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
         /// 偏移量，默认值为0。如果入参携带"Domain","offset","Limit" 这3个以外的参数，记录结果限制最大3000条
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 限制数量，当前Limit最大支持3000。默认值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 根据解析记录的值获取解析记录
         /// </summary>
-        [JsonProperty("RecordValue")]
+        [Newtonsoft.Json.JsonProperty("RecordValue")]
         public string RecordValue{ get; set; }
 
         /// <summary>
@@ -109,73 +107,73 @@ namespace TencentCloud.Dnspod.V20210323.Models
         /// ENABLE：正常 
         /// DISABLE：暂停 
         /// </summary>
-        [JsonProperty("RecordStatus")]
+        [Newtonsoft.Json.JsonProperty("RecordStatus")]
         public string[] RecordStatus{ get; set; }
 
         /// <summary>
         /// 要获取解析记录权重查询区间起点。
         /// </summary>
-        [JsonProperty("WeightBegin")]
+        [Newtonsoft.Json.JsonProperty("WeightBegin")]
         public ulong? WeightBegin{ get; set; }
 
         /// <summary>
         /// 要获取解析记录权重查询区间终点。
         /// </summary>
-        [JsonProperty("WeightEnd")]
+        [Newtonsoft.Json.JsonProperty("WeightEnd")]
         public ulong? WeightEnd{ get; set; }
 
         /// <summary>
         /// 要获取解析记录 MX 优先级查询区间起点。
         /// </summary>
-        [JsonProperty("MXBegin")]
+        [Newtonsoft.Json.JsonProperty("MXBegin")]
         public ulong? MXBegin{ get; set; }
 
         /// <summary>
         /// 要获取解析记录 MX 优先级查询区间终点。
         /// </summary>
-        [JsonProperty("MXEnd")]
+        [Newtonsoft.Json.JsonProperty("MXEnd")]
         public ulong? MXEnd{ get; set; }
 
         /// <summary>
         /// 要获取解析记录 TTL 查询区间起点。
         /// </summary>
-        [JsonProperty("TTLBegin")]
+        [Newtonsoft.Json.JsonProperty("TTLBegin")]
         public ulong? TTLBegin{ get; set; }
 
         /// <summary>
         /// 要获取解析记录 TTL 查询区间终点。
         /// </summary>
-        [JsonProperty("TTLEnd")]
+        [Newtonsoft.Json.JsonProperty("TTLEnd")]
         public ulong? TTLEnd{ get; set; }
 
         /// <summary>
         /// 要获取解析记录更新时间查询区间起点。
         /// </summary>
-        [JsonProperty("UpdatedAtBegin")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAtBegin")]
         public string UpdatedAtBegin{ get; set; }
 
         /// <summary>
         /// 要获取解析记录更新时间查询区间终点。
         /// </summary>
-        [JsonProperty("UpdatedAtEnd")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAtEnd")]
         public string UpdatedAtEnd{ get; set; }
 
         /// <summary>
         /// 根据解析记录的备注获取解析记录。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否根据 Subdomain 参数进行精确查找。
         /// </summary>
-        [JsonProperty("IsExactSubDomain")]
+        [Newtonsoft.Json.JsonProperty("IsExactSubDomain")]
         public bool? IsExactSubDomain{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
 

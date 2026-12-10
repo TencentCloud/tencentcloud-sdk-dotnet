@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateMsgRecordRequest : AbstractModel
+    public class RateMsgRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用appKey
         /// </summary>
-        [JsonProperty("BotAppKey")]
+        [Newtonsoft.Json.JsonProperty("BotAppKey")]
         public string BotAppKey{ get; set; }
 
         /// <summary>
         /// 消息ID 【大模型回复答案的RecordID】可以通过[GetMsgRecord](https://cloud.tencent.com/document/product/1759/105090)接口获取
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Lke.V20231130.Models
         /// (2) 消息回复类型为欢迎语、并发超限、实时文档，不支持点赞、点踩
         /// (3) 点赞或者点踩之后，如果想要取消状态，传值为0即可
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
         /// <summary>
         /// 支持通过API自定义，字符上限值为20字符；通过API 自定义标签，可以支持平台端用户在不满意问题错误类型中筛选、查看
         /// </summary>
-        [JsonProperty("Reasons")]
+        [Newtonsoft.Json.JsonProperty("Reasons")]
         public string[] Reasons{ get; set; }
 
         /// <summary>
         /// 用户自定义反馈内容
         /// </summary>
-        [JsonProperty("FeedbackContent")]
+        [Newtonsoft.Json.JsonProperty("FeedbackContent")]
         public string FeedbackContent{ get; set; }
 
 

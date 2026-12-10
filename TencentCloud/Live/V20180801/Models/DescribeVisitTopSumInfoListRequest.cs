@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVisitTopSumInfoListRequest : AbstractModel
+    public class DescribeVisitTopSumInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 起始时间点，格式为yyyy-mm-dd HH:MM:SS。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间点，格式为yyyy-mm-dd HH:MM:SS
         /// 时间跨度在(0,4小时]，支持最近1天数据查询。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 峰值指标，可选值包括”Domain”，”StreamId”。
         /// </summary>
-        [JsonProperty("TopIndex")]
+        [Newtonsoft.Json.JsonProperty("TopIndex")]
         public string TopIndex{ get; set; }
 
         /// <summary>
         /// 播放域名，默认为不填，表示求总体数据。
         /// </summary>
-        [JsonProperty("PlayDomains")]
+        [Newtonsoft.Json.JsonProperty("PlayDomains")]
         public string[] PlayDomains{ get; set; }
 
         /// <summary>
@@ -54,20 +52,20 @@ namespace TencentCloud.Live.V20180801.Models
         /// 范围是[1,1000]，
         /// 默认值是1。
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// 每页个数，范围是[1,1000]，
         /// 默认值是20。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 排序指标，可选值包括” AvgFluxPerSecond”，”TotalRequest”（默认）,“TotalFlux”。
         /// </summary>
-        [JsonProperty("OrderParam")]
+        [Newtonsoft.Json.JsonProperty("OrderParam")]
         public string OrderParam{ get; set; }
 
 

@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JvmMonitorData : AbstractModel
+    public class JvmMonitorData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 堆内存监控图,三条线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeapMemory")]
+        [Newtonsoft.Json.JsonProperty("HeapMemory")]
         public MemoryPicture HeapMemory{ get; set; }
 
         /// <summary>
         /// 非堆内存监控图,三条线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NonHeapMemory")]
+        [Newtonsoft.Json.JsonProperty("NonHeapMemory")]
         public MemoryPicture NonHeapMemory{ get; set; }
 
         /// <summary>
         /// 伊甸园区监控图,三条线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EdenSpace")]
+        [Newtonsoft.Json.JsonProperty("EdenSpace")]
         public MemoryPicture EdenSpace{ get; set; }
 
         /// <summary>
         /// 幸存者区监控图,三条线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SurvivorSpace")]
+        [Newtonsoft.Json.JsonProperty("SurvivorSpace")]
         public MemoryPicture SurvivorSpace{ get; set; }
 
         /// <summary>
         /// 老年代监控图,三条线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OldSpace")]
+        [Newtonsoft.Json.JsonProperty("OldSpace")]
         public MemoryPicture OldSpace{ get; set; }
 
         /// <summary>
         /// 元空间监控图,三条线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaSpace")]
+        [Newtonsoft.Json.JsonProperty("MetaSpace")]
         public MemoryPicture MetaSpace{ get; set; }
 
         /// <summary>
         /// 线程监控图,三条线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThreadPicture")]
+        [Newtonsoft.Json.JsonProperty("ThreadPicture")]
         public ThreadPicture ThreadPicture{ get; set; }
 
         /// <summary>
         /// youngGC增量监控图,一条线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("YoungGC")]
+        [Newtonsoft.Json.JsonProperty("YoungGC")]
         public CurvePoint[] YoungGC{ get; set; }
 
         /// <summary>
         /// fullGC增量监控图,一条线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FullGC")]
+        [Newtonsoft.Json.JsonProperty("FullGC")]
         public CurvePoint[] FullGC{ get; set; }
 
         /// <summary>
         /// cpu使用率,一条线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuUsage")]
+        [Newtonsoft.Json.JsonProperty("CpuUsage")]
         public CurvePoint[] CpuUsage{ get; set; }
 
         /// <summary>
         /// 加载类数,一条线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClassCount")]
+        [Newtonsoft.Json.JsonProperty("ClassCount")]
         public CurvePoint[] ClassCount{ get; set; }
 
 

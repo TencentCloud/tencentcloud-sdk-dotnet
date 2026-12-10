@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRabbitMQServerlessExchangesRequest : AbstractModel
+    public class DescribeRabbitMQServerlessExchangesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// vhost 参数
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// 分页 offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页 limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 搜索关键词, 支持模糊匹配 
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// 筛选 exchange 类型, 数组中每个元素为选中的过滤类型
         /// </summary>
-        [JsonProperty("ExchangeTypeFilters")]
+        [Newtonsoft.Json.JsonProperty("ExchangeTypeFilters")]
         public string[] ExchangeTypeFilters{ get; set; }
 
         /// <summary>
         /// 筛选 exchange 创建来源,  "system":"系统创建", "user":"用户创建"
         /// </summary>
-        [JsonProperty("ExchangeCreatorFilters")]
+        [Newtonsoft.Json.JsonProperty("ExchangeCreatorFilters")]
         public string[] ExchangeCreatorFilters{ get; set; }
 
         /// <summary>
         /// exchange 名称，用于精确匹配
         /// </summary>
-        [JsonProperty("ExchangeName")]
+        [Newtonsoft.Json.JsonProperty("ExchangeName")]
         public string ExchangeName{ get; set; }
 
         /// <summary>
@@ -78,13 +76,13 @@ namespace TencentCloud.Trabbit.V20230418.Models
         /// MessageRateIn - 生产速率；
         /// MessageRateOut - 消费速率；
         /// </summary>
-        [JsonProperty("SortElement")]
+        [Newtonsoft.Json.JsonProperty("SortElement")]
         public string SortElement{ get; set; }
 
         /// <summary>
         /// 排序顺序，ascend 或 descend
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
 

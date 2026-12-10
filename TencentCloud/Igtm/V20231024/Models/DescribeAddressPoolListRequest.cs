@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAddressPoolListRequest : AbstractModel
+    public class DescribeAddressPoolListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警过滤条件：PoolName：地址池名称；MonitorId：监控器id</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ResourceFilter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>页数</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>每页数</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

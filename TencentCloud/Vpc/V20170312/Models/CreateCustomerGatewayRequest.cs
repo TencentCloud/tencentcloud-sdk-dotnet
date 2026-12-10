@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomerGatewayRequest : AbstractModel
+    public class CreateCustomerGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对端网关名称，可任意命名，但不得超过60个字符。
         /// </summary>
-        [JsonProperty("CustomerGatewayName")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayName")]
         public string CustomerGatewayName{ get; set; }
 
         /// <summary>
         /// 对端网关公网IP。
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
 
         /// <summary>
         /// 指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// BGP ASN。ASN取值范围为1- 4294967295，其中139341、45090和58835不可用。
         /// </summary>
-        [JsonProperty("BgpAsn")]
+        [Newtonsoft.Json.JsonProperty("BgpAsn")]
         public long? BgpAsn{ get; set; }
 
 

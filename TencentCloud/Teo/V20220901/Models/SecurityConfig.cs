@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityConfig : AbstractModel
+    public class SecurityConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 托管规则。如果入参为空或不填，默认使用历史配置。
         /// </summary>
-        [JsonProperty("WafConfig")]
+        [Newtonsoft.Json.JsonProperty("WafConfig")]
         public WafConfig WafConfig{ get; set; }
 
         /// <summary>
         /// 速率限制。如果入参为空或不填，默认使用历史配置。
         /// </summary>
-        [JsonProperty("RateLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("RateLimitConfig")]
         public RateLimitConfig RateLimitConfig{ get; set; }
 
         /// <summary>
         /// 自定义规则。如果入参为空或不填，默认使用历史配置。
         /// </summary>
-        [JsonProperty("AclConfig")]
+        [Newtonsoft.Json.JsonProperty("AclConfig")]
         public AclConfig AclConfig{ get; set; }
 
         /// <summary>
         /// Bot配置。如果入参为空或不填，默认使用历史配置。
         /// </summary>
-        [JsonProperty("BotConfig")]
+        [Newtonsoft.Json.JsonProperty("BotConfig")]
         public BotConfig BotConfig{ get; set; }
 
         /// <summary>
         /// 七层防护总开关。如果入参为空或不填，默认使用历史配置。
         /// </summary>
-        [JsonProperty("SwitchConfig")]
+        [Newtonsoft.Json.JsonProperty("SwitchConfig")]
         public SwitchConfig SwitchConfig{ get; set; }
 
         /// <summary>
         /// 基础访问管控。如果入参为空或不填，默认使用历史配置。
         /// </summary>
-        [JsonProperty("IpTableConfig")]
+        [Newtonsoft.Json.JsonProperty("IpTableConfig")]
         public IpTableConfig IpTableConfig{ get; set; }
 
         /// <summary>
         /// 例外规则配置。如果入参为空或不填，默认使用历史配置。
         /// </summary>
-        [JsonProperty("ExceptConfig")]
+        [Newtonsoft.Json.JsonProperty("ExceptConfig")]
         public ExceptConfig ExceptConfig{ get; set; }
 
         /// <summary>
         /// 自定义拦截页面配置。如果入参为空或不填，默认使用历史配置。
         /// </summary>
-        [JsonProperty("DropPageConfig")]
+        [Newtonsoft.Json.JsonProperty("DropPageConfig")]
         public DropPageConfig DropPageConfig{ get; set; }
 
         /// <summary>
         /// 模板配置。此处仅出参数使用。
         /// </summary>
-        [JsonProperty("TemplateConfig")]
+        [Newtonsoft.Json.JsonProperty("TemplateConfig")]
         public TemplateConfig TemplateConfig{ get; set; }
 
         /// <summary>
         /// 慢速攻击配置。如果入参为空或不填，默认使用历史配置。
         /// </summary>
-        [JsonProperty("SlowPostConfig")]
+        [Newtonsoft.Json.JsonProperty("SlowPostConfig")]
         public SlowPostConfig SlowPostConfig{ get; set; }
 
         /// <summary>
         /// 检测长度限制配置。仅出参使用。
         /// </summary>
-        [JsonProperty("DetectLengthLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("DetectLengthLimitConfig")]
         public DetectLengthLimitConfig DetectLengthLimitConfig{ get; set; }
 
 

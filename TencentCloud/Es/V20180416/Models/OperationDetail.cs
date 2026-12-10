@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperationDetail : AbstractModel
+    public class OperationDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例原始配置信息
         /// </summary>
-        [JsonProperty("OldInfo")]
+        [Newtonsoft.Json.JsonProperty("OldInfo")]
         public KeyValue[] OldInfo{ get; set; }
 
         /// <summary>
         /// 实例更新后配置信息
         /// </summary>
-        [JsonProperty("NewInfo")]
+        [Newtonsoft.Json.JsonProperty("NewInfo")]
         public KeyValue[] NewInfo{ get; set; }
 
 

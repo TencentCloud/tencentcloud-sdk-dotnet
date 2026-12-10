@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountCreateInfo : AbstractModel
+    public class AccountCreateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 实例密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// DB权限列表
         /// </summary>
-        [JsonProperty("DBPrivileges")]
+        [Newtonsoft.Json.JsonProperty("DBPrivileges")]
         public DBPrivilege[] DBPrivileges{ get; set; }
 
         /// <summary>
         /// 账号备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否为管理员账户，当值为true 等价于单节点AccountType=L0，双节点AccountType=L1，当值为false，等价于AccountType=L3
         /// </summary>
-        [JsonProperty("IsAdmin")]
+        [Newtonsoft.Json.JsonProperty("IsAdmin")]
         public bool? IsAdmin{ get; set; }
 
         /// <summary>
         /// win-windows鉴权,sql-sqlserver鉴权，不填默认值为sql-sqlserver鉴权
         /// </summary>
-        [JsonProperty("Authentication")]
+        [Newtonsoft.Json.JsonProperty("Authentication")]
         public string Authentication{ get; set; }
 
         /// <summary>
         /// 账号类型，IsAdmin的扩展字段。 L0-超级权限(基础版独有),L1-高级权限,L2-特殊权限,L3-普通权限，默认L3
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public string AccountType{ get; set; }
 
         /// <summary>
         /// 是否开启CAM验证
         /// </summary>
-        [JsonProperty("IsCam")]
+        [Newtonsoft.Json.JsonProperty("IsCam")]
         public bool? IsCam{ get; set; }
 
         /// <summary>
         /// 加密密钥版本号，0表示不使用加密
         /// </summary>
-        [JsonProperty("EncryptedVersion")]
+        [Newtonsoft.Json.JsonProperty("EncryptedVersion")]
         public long? EncryptedVersion{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManageReplicationRequest : AbstractModel
+    public class ManageReplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 复制源实例ID
         /// </summary>
-        [JsonProperty("SourceRegistryId")]
+        [Newtonsoft.Json.JsonProperty("SourceRegistryId")]
         public string SourceRegistryId{ get; set; }
 
         /// <summary>
         /// 复制目标实例ID
         /// </summary>
-        [JsonProperty("DestinationRegistryId")]
+        [Newtonsoft.Json.JsonProperty("DestinationRegistryId")]
         public string DestinationRegistryId{ get; set; }
 
         /// <summary>
         /// 同步规则
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public ReplicationRule Rule{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 目标实例的地域ID，如广州是1
         /// </summary>
-        [JsonProperty("DestinationRegionId")]
+        [Newtonsoft.Json.JsonProperty("DestinationRegionId")]
         public ulong? DestinationRegionId{ get; set; }
 
         /// <summary>
         /// 开启跨主账号实例同步配置项
         /// </summary>
-        [JsonProperty("PeerReplicationOption")]
+        [Newtonsoft.Json.JsonProperty("PeerReplicationOption")]
         public PeerReplicationOption PeerReplicationOption{ get; set; }
 
 

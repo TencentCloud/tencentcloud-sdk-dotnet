@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ft.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MorphFaceRequest : AbstractModel
+    public class MorphFaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>图片 base64 数据，base64 编码后大小不可超过5M。<br>jpg格式长边像素不可超过4000，其他格式图片长边像素不可超2000。<br>人员人脸总数量至少2张，不可超过5张。<br>若图片中包含多张人脸，只选取其中人脸面积最大的人脸。<br>支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。</p>
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public string[] Images{ get; set; }
 
         /// <summary>
         /// <p>图片的 Url 。对应图片 base64 编码后大小不可超过5M。jpg格式长边像素不可超过4000，其他格式图片长边像素不可超2000。<br>Url、Image必须提供一个，如果都提供，只使用 Url。图片存储于腾讯云的Url可保障更高下载速度和稳定性，建议图片存储于腾讯云。<br>非腾讯云存储的Url速度和稳定性可能受一定影响。<br>支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。<br>人员人脸总数量不可超过5张。<br>若图片中包含多张人脸，只选取其中人脸面积最大的人脸。</p>
         /// </summary>
-        [JsonProperty("Urls")]
+        [Newtonsoft.Json.JsonProperty("Urls")]
         public string[] Urls{ get; set; }
 
         /// <summary>
         /// <p>人脸渐变参数。可调整每张图片的展示时长、人像渐变的最长时间</p>
         /// </summary>
-        [JsonProperty("GradientInfos")]
+        [Newtonsoft.Json.JsonProperty("GradientInfos")]
         public GradientInfo[] GradientInfos{ get; set; }
 
         /// <summary>
         /// <p>视频帧率，取值[1,25]。默认10</p>
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
         /// <p>视频类型，取值0。目前仅支持MP4格式，默认为MP4格式</p>
         /// </summary>
-        [JsonProperty("OutputType")]
+        [Newtonsoft.Json.JsonProperty("OutputType")]
         public long? OutputType{ get; set; }
 
         /// <summary>
         /// <p>视频宽度，取值[128,1280]。<br>单位：px<br>默认值：720</p>
         /// </summary>
-        [JsonProperty("OutputWidth")]
+        [Newtonsoft.Json.JsonProperty("OutputWidth")]
         public long? OutputWidth{ get; set; }
 
         /// <summary>
         /// <p>视频高度，取值[128,1280]。<br>单位：px<br>默认值：1280</p>
         /// </summary>
-        [JsonProperty("OutputHeight")]
+        [Newtonsoft.Json.JsonProperty("OutputHeight")]
         public long? OutputHeight{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScoreInfo : AbstractModel
+    public class ScoreInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评测集的提示
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// 评测集的标准响应
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StandardResponse")]
+        [Newtonsoft.Json.JsonProperty("StandardResponse")]
         public string StandardResponse{ get; set; }
 
         /// <summary>
         /// 打分
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseScores")]
+        [Newtonsoft.Json.JsonProperty("ResponseScores")]
         public ResponseScore[] ResponseScores{ get; set; }
 
 

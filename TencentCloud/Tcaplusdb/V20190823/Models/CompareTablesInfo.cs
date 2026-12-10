@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareTablesInfo : AbstractModel
+    public class CompareTablesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源表格的集群id
         /// </summary>
-        [JsonProperty("SrcTableClusterId")]
+        [Newtonsoft.Json.JsonProperty("SrcTableClusterId")]
         public string SrcTableClusterId{ get; set; }
 
         /// <summary>
         /// 源表格的表格组id
         /// </summary>
-        [JsonProperty("SrcTableGroupId")]
+        [Newtonsoft.Json.JsonProperty("SrcTableGroupId")]
         public string SrcTableGroupId{ get; set; }
 
         /// <summary>
         /// 源表格的表名
         /// </summary>
-        [JsonProperty("SrcTableName")]
+        [Newtonsoft.Json.JsonProperty("SrcTableName")]
         public string SrcTableName{ get; set; }
 
         /// <summary>
         /// 目标表格的集群id
         /// </summary>
-        [JsonProperty("DstTableClusterId")]
+        [Newtonsoft.Json.JsonProperty("DstTableClusterId")]
         public string DstTableClusterId{ get; set; }
 
         /// <summary>
         /// 目标表格的表格组id
         /// </summary>
-        [JsonProperty("DstTableGroupId")]
+        [Newtonsoft.Json.JsonProperty("DstTableGroupId")]
         public string DstTableGroupId{ get; set; }
 
         /// <summary>
         /// 目标表格的表名
         /// </summary>
-        [JsonProperty("DstTableName")]
+        [Newtonsoft.Json.JsonProperty("DstTableName")]
         public string DstTableName{ get; set; }
 
         /// <summary>
         /// 源表格的实例id
         /// </summary>
-        [JsonProperty("SrcTableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcTableInstanceId")]
         public string SrcTableInstanceId{ get; set; }
 
         /// <summary>
         /// 目标表格的实例id
         /// </summary>
-        [JsonProperty("DstTableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DstTableInstanceId")]
         public string DstTableInstanceId{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EncryptResults : AbstractModel
+    public class EncryptResults : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台类型枚举值  1-android加固   2-ios源码混淆  3-sdk加固  4-applet小程序加固
         /// </summary>
-        [JsonProperty("PlatformType")]
+        [Newtonsoft.Json.JsonProperty("PlatformType")]
         public long? PlatformType{ get; set; }
 
         /// <summary>
         /// 平台类型描述  1-android加固   2-ios源码混淆  3-sdk加固  4-applet小程序加固
         /// </summary>
-        [JsonProperty("PlatformDesc")]
+        [Newtonsoft.Json.JsonProperty("PlatformDesc")]
         public string PlatformDesc{ get; set; }
 
         /// <summary>
         /// 订单采购类型枚举值， 1-免费试用 2-按年收费 3-按次收费
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public long? OrderType{ get; set; }
 
         /// <summary>
         /// 订单采购类型 描述：1-免费试用 2-按年收费 3-按次收费
         /// </summary>
-        [JsonProperty("OrderTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("OrderTypeDesc")]
         public string OrderTypeDesc{ get; set; }
 
         /// <summary>
         /// 枚举值：1-在线加固 或 2-输出工具加固
         /// </summary>
-        [JsonProperty("EncryptOpType")]
+        [Newtonsoft.Json.JsonProperty("EncryptOpType")]
         public long? EncryptOpType{ get; set; }
 
         /// <summary>
         /// 描述：1-在线加固 或 2-输出工具加固
         /// </summary>
-        [JsonProperty("EncryptOpTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("EncryptOpTypeDesc")]
         public string EncryptOpTypeDesc{ get; set; }
 
         /// <summary>
         /// 与当前任务关联的资源Id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 与当前任务关联的订单Id
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// 对应PlatformType平台类型值   1-android加固结果
         /// </summary>
-        [JsonProperty("AndroidResult")]
+        [Newtonsoft.Json.JsonProperty("AndroidResult")]
         public AndroidResult AndroidResult{ get; set; }
 
         /// <summary>
         /// 对应PlatformType平台类型值   2-ios源码混淆加固结果
         /// </summary>
-        [JsonProperty("IOSResult")]
+        [Newtonsoft.Json.JsonProperty("IOSResult")]
         public IOSResult IOSResult{ get; set; }
 
         /// <summary>
         /// 对应PlatformType平台类型值   3-sdk加固结果
         /// </summary>
-        [JsonProperty("SDKResult")]
+        [Newtonsoft.Json.JsonProperty("SDKResult")]
         public SDKResult SDKResult{ get; set; }
 
         /// <summary>
         /// 对应PlatformType平台类型值   4-applet小程序加固结果
         /// </summary>
-        [JsonProperty("AppletResult")]
+        [Newtonsoft.Json.JsonProperty("AppletResult")]
         public AppletResult AppletResult{ get; set; }
 
 

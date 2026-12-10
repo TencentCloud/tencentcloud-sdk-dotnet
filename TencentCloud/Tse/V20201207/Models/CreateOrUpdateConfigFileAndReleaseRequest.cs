@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrUpdateConfigFileAndReleaseRequest : AbstractModel
+    public class CreateOrUpdateConfigFileAndReleaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 配置文件列表详情	
         /// </summary>
-        [JsonProperty("ConfigFilePublishInfo")]
+        [Newtonsoft.Json.JsonProperty("ConfigFilePublishInfo")]
         public ConfigFilePublishInfo ConfigFilePublishInfo{ get; set; }
 
         /// <summary>
         /// 控制开启校验配置版本是否已经存在
         /// </summary>
-        [JsonProperty("StrictEnable")]
+        [Newtonsoft.Json.JsonProperty("StrictEnable")]
         public bool? StrictEnable{ get; set; }
 
 

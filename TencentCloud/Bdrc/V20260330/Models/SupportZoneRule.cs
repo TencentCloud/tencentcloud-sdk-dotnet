@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SupportZoneRule : AbstractModel
+    public class SupportZoneRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生产可用区。
         /// </summary>
-        [JsonProperty("SourceZone")]
+        [Newtonsoft.Json.JsonProperty("SourceZone")]
         public string SourceZone{ get; set; }
 
         /// <summary>
         /// 是否支持容灾到生产地域内的全部可用区。true 时 TargetZones 可忽略。
         /// </summary>
-        [JsonProperty("IsAllZoneSupport")]
+        [Newtonsoft.Json.JsonProperty("IsAllZoneSupport")]
         public bool? IsAllZoneSupport{ get; set; }
 
         /// <summary>
         /// 目标可用区列表。当 IsAllZoneSupport=false 时枚举具体可容灾到的可用区。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetZones")]
+        [Newtonsoft.Json.JsonProperty("TargetZones")]
         public string[] TargetZones{ get; set; }
 
 

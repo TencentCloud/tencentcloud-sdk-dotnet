@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkipCondition : AbstractModel
+    public class SkipCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>body_raw：HTTP请求Body；</li>
         /// <li>body_json： JSON格式的HTTP Body。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>values：匹配Key对应的值；</li>
         /// <li>key_value：匹配Key及匹配Value。</li>
         /// </summary>
-        [JsonProperty("Selector")]
+        [Newtonsoft.Json.JsonProperty("Selector")]
         public string Selector{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>equal：精准匹配，等于；</li>
         /// <li>wildcard：通配符匹配，支持 * 通配。</li>
         /// </summary>
-        [JsonProperty("MatchFromType")]
+        [Newtonsoft.Json.JsonProperty("MatchFromType")]
         public string MatchFromType{ get; set; }
 
         /// <summary>
         /// 匹配Key的值。
         /// </summary>
-        [JsonProperty("MatchFrom")]
+        [Newtonsoft.Json.JsonProperty("MatchFrom")]
         public string[] MatchFrom{ get; set; }
 
         /// <summary>
@@ -68,13 +66,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>equal：精准匹配，等于；</li>
         /// <li>wildcard：通配符匹配，支持 * 通配。</li>
         /// </summary>
-        [JsonProperty("MatchContentType")]
+        [Newtonsoft.Json.JsonProperty("MatchContentType")]
         public string MatchContentType{ get; set; }
 
         /// <summary>
         /// 匹配Value的值。
         /// </summary>
-        [JsonProperty("MatchContent")]
+        [Newtonsoft.Json.JsonProperty("MatchContent")]
         public string[] MatchContent{ get; set; }
 
 

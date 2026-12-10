@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EffectivePolicy : AbstractModel
+    public class EffectivePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标ID。
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public ulong? TargetId{ get; set; }
 
         /// <summary>
         /// 有效策略内容。
         /// </summary>
-        [JsonProperty("PolicyContent")]
+        [Newtonsoft.Json.JsonProperty("PolicyContent")]
         public string PolicyContent{ get; set; }
 
         /// <summary>
         /// 有效策略更新时间。
         /// </summary>
-        [JsonProperty("LastUpdatedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastUpdatedTimestamp")]
         public ulong? LastUpdatedTimestamp{ get; set; }
 
 

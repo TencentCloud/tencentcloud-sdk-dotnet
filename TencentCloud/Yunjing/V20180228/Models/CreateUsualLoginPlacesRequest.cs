@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUsualLoginPlacesRequest : AbstractModel
+    public class CreateUsualLoginPlacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云镜客户端UUID数组。
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
         /// 登录地域信息数组。
         /// </summary>
-        [JsonProperty("Places")]
+        [Newtonsoft.Json.JsonProperty("Places")]
         public Place[] Places{ get; set; }
 
 

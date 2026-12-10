@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DuplicateImageRequest : AbstractModel
+    public class DuplicateImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// 源命名空间名称
         /// </summary>
-        [JsonProperty("SourceNamespace")]
+        [Newtonsoft.Json.JsonProperty("SourceNamespace")]
         public string SourceNamespace{ get; set; }
 
         /// <summary>
         /// 源镜像仓库名称
         /// </summary>
-        [JsonProperty("SourceRepo")]
+        [Newtonsoft.Json.JsonProperty("SourceRepo")]
         public string SourceRepo{ get; set; }
 
         /// <summary>
         /// 源镜像tag或digest值，目前仅支持tag
         /// </summary>
-        [JsonProperty("SourceReference")]
+        [Newtonsoft.Json.JsonProperty("SourceReference")]
         public string SourceReference{ get; set; }
 
         /// <summary>
         /// 目标镜像版本
         /// </summary>
-        [JsonProperty("DestinationTag")]
+        [Newtonsoft.Json.JsonProperty("DestinationTag")]
         public string DestinationTag{ get; set; }
 
         /// <summary>
         /// 目标命名空间，不填默认与源一致
         /// </summary>
-        [JsonProperty("DestinationNamespace")]
+        [Newtonsoft.Json.JsonProperty("DestinationNamespace")]
         public string DestinationNamespace{ get; set; }
 
         /// <summary>
         /// 目标镜像仓库，不填默认与源一致
         /// </summary>
-        [JsonProperty("DestinationRepo")]
+        [Newtonsoft.Json.JsonProperty("DestinationRepo")]
         public string DestinationRepo{ get; set; }
 
         /// <summary>
         /// 是否覆盖
         /// </summary>
-        [JsonProperty("Override")]
+        [Newtonsoft.Json.JsonProperty("Override")]
         public bool? Override{ get; set; }
 
 

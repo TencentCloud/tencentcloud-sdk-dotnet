@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCSRSetRequest : AbstractModel
+    public class DescribeCSRSetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每页数量，默认10。最大100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移量，从0开始。	
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 使用域名过滤。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 使用加密算法过滤
         /// </summary>
-        [JsonProperty("EncryptAlgo")]
+        [Newtonsoft.Json.JsonProperty("EncryptAlgo")]
         public string EncryptAlgo{ get; set; }
 
 

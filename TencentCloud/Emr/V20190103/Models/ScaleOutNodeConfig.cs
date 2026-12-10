@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleOutNodeConfig : AbstractModel
+    public class ScaleOutNodeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Emr.V20190103.Models
         ///   <li>CORE</li>
         ///   <li>ROUTER</li>
         /// </summary>
-        [JsonProperty("NodeFlag")]
+        [Newtonsoft.Json.JsonProperty("NodeFlag")]
         public string NodeFlag{ get; set; }
 
         /// <summary>
         /// 扩容节点数量
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
 

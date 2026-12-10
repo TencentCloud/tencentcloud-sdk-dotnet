@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageLinearAssemblyChannelsRequest : AbstractModel
+    public class DescribeStreamPackageLinearAssemblyChannelsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页数，取值范围为[1, 1000]。
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// 每页大小，取值范围为[1, 1000]。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

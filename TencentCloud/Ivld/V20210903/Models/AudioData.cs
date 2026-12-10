@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioData : AbstractModel
+    public class AudioData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频识别文本结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioInfoSet")]
+        [Newtonsoft.Json.JsonProperty("AudioInfoSet")]
         public AudioInfo[] AudioInfoSet{ get; set; }
 
         /// <summary>
         /// 音频识别标签数据
         /// </summary>
-        [JsonProperty("TextTagSet")]
+        [Newtonsoft.Json.JsonProperty("TextTagSet")]
         public MultiLevelTag TextTagSet{ get; set; }
 
         /// <summary>
         /// 音频下载地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebMediaURL")]
+        [Newtonsoft.Json.JsonProperty("WebMediaURL")]
         public string WebMediaURL{ get; set; }
 
 

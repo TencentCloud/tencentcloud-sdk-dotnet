@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTDEMMetricTrendRequest : AbstractModel
+    public class DescribeTDEMMetricTrendRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID（必填）</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>开始时间 Unix 毫秒（必填）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间 Unix 毫秒（必填）</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>粒度：5m（默认）/ 1h / 1d；跨度大时服务端可加粗</p>
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public string Granularity{ get; set; }
 
         /// <summary>
         /// <p>顶层事件类型；单查必填，批量用 Queries 时可不填</p>
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// <p>子类型；未知返回 0</p>
         /// </summary>
-        [JsonProperty("SubType")]
+        [Newtonsoft.Json.JsonProperty("SubType")]
         public string SubType{ get; set; }
 
         /// <summary>
         /// <p>筛选条件 JSON 字符串：[{Key,Op,Values}]，走分析立方白名单</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public string Filters{ get; set; }
 
         /// <summary>
         /// <p>指标名列表，如 count / rate；单查必填</p>
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public string[] Metrics{ get; set; }
 
         /// <summary>
         /// <p>分位/均值必填，如 lcp / duration</p>
         /// </summary>
-        [JsonProperty("MeasurementKey")]
+        [Newtonsoft.Json.JsonProperty("MeasurementKey")]
         public string MeasurementKey{ get; set; }
 
         /// <summary>
         /// <p>批量查询，上限 32</p>
         /// </summary>
-        [JsonProperty("Queries")]
+        [Newtonsoft.Json.JsonProperty("Queries")]
         public MetricQueryItem[] Queries{ get; set; }
 
         /// <summary>
         /// <p>对比窗开始 Unix 毫秒（仅 Trend 批量，须与 CompareEndTime 成对）</p>
         /// </summary>
-        [JsonProperty("CompareStartTime")]
+        [Newtonsoft.Json.JsonProperty("CompareStartTime")]
         public long? CompareStartTime{ get; set; }
 
         /// <summary>
         /// <p>对比窗结束 Unix 毫秒（仅 Trend 批量）</p>
         /// </summary>
-        [JsonProperty("CompareEndTime")]
+        [Newtonsoft.Json.JsonProperty("CompareEndTime")]
         public long? CompareEndTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVpcEndPointRequest : AbstractModel
+    public class DeleteVpcEndPointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 终端节点ID。可通过[DescribeVpcEndPoint](https://cloud.tencent.com/document/product/215/54679) 获取。
         /// </summary>
-        [JsonProperty("EndPointId")]
+        [Newtonsoft.Json.JsonProperty("EndPointId")]
         public string EndPointId{ get; set; }
 
         /// <summary>
         /// 协议类型，支持 Ipv4，Ipv6，默认 Ipv4。
         /// </summary>
-        [JsonProperty("IpAddressType")]
+        [Newtonsoft.Json.JsonProperty("IpAddressType")]
         public string IpAddressType{ get; set; }
 
 

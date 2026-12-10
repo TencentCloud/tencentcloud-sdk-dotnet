@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigGroupWorkModeInfo : AbstractModel
+    public class ConfigGroupWorkModeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置组类型，可选项如下：<li>l7_acceleration: 七层加速配置组；</li><li>edge_functions: 边缘函数配置组。</li><li>web_security: Web 防护配置组。</li>
         /// </summary>
-        [JsonProperty("ConfigGroupType")]
+        [Newtonsoft.Json.JsonProperty("ConfigGroupType")]
         public string ConfigGroupType{ get; set; }
 
         /// <summary>
         /// 工作模式，可选项如下：<li>immediate_effect: 即时生效模式；</li><li>version_control: 版本管理模式。</li>
         /// </summary>
-        [JsonProperty("WorkMode")]
+        [Newtonsoft.Json.JsonProperty("WorkMode")]
         public string WorkMode{ get; set; }
 
 

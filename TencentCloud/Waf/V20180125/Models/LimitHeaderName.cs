@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LimitHeaderName : AbstractModel
+    public class LimitHeaderName : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamsName")]
+        [Newtonsoft.Json.JsonProperty("ParamsName")]
         public string ParamsName{ get; set; }
 
         /// <summary>
         /// 操作符号,支持REGEX(正则),IN(属于),NOT_IN(不属于), EACH(每个参数值)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

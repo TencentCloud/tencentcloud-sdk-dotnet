@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareRuleItem : AbstractModel
+    public class CompareRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 比较类型 1.固定值  2.波动值  3.数值范围比较  4.枚举范围比较  5.不用比较
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompareType")]
+        [Newtonsoft.Json.JsonProperty("CompareType")]
         public ulong? CompareType{ get; set; }
 
         /// <summary>
@@ -44,21 +42,21 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// NRLORO:不在区间内(左开右开)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 质量统计值类型 1.绝对值  2.上升 3. 下降  4._C包含   5. N_C不包含
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValueComputeType")]
+        [Newtonsoft.Json.JsonProperty("ValueComputeType")]
         public ulong? ValueComputeType{ get; set; }
 
         /// <summary>
         /// 比较阈值列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValueList")]
+        [Newtonsoft.Json.JsonProperty("ValueList")]
         public ThresholdValue[] ValueList{ get; set; }
 
 

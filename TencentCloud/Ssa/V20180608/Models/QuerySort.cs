@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuerySort : AbstractModel
+    public class QuerySort : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("SortKey")]
+        [Newtonsoft.Json.JsonProperty("SortKey")]
         public string SortKey{ get; set; }
 
         /// <summary>
         /// 顺序，1升序2降序
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public long? SortType{ get; set; }
 
 

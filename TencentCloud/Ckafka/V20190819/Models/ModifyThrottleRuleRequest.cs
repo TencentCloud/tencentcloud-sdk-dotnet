@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyThrottleRuleRequest : AbstractModel
+    public class ModifyThrottleRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则标识
         /// </summary>
-        [JsonProperty("ThrottleRuleId")]
+        [Newtonsoft.Json.JsonProperty("ThrottleRuleId")]
         public ulong? ThrottleRuleId{ get; set; }
 
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 消费限流值单位MB/s
         /// </summary>
-        [JsonProperty("ConsumeThrottle")]
+        [Newtonsoft.Json.JsonProperty("ConsumeThrottle")]
         public ulong? ConsumeThrottle{ get; set; }
 
 

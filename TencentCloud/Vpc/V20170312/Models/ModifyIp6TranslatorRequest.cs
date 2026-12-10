@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIp6TranslatorRequest : AbstractModel
+    public class ModifyIp6TranslatorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IPV6转换实例唯一ID，形如ip6-xxxxxxxxx
         /// </summary>
-        [JsonProperty("Ip6TranslatorId")]
+        [Newtonsoft.Json.JsonProperty("Ip6TranslatorId")]
         public string Ip6TranslatorId{ get; set; }
 
         /// <summary>
         /// IPV6转换实例修改名称
         /// </summary>
-        [JsonProperty("Ip6TranslatorName")]
+        [Newtonsoft.Json.JsonProperty("Ip6TranslatorName")]
         public string Ip6TranslatorName{ get; set; }
 
 

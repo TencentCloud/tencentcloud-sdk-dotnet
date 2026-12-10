@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineInfo : AbstractModel
+    public class LineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每行的一个元素
         /// </summary>
-        [JsonProperty("Lines")]
+        [Newtonsoft.Json.JsonProperty("Lines")]
         public ItemInfo[] Lines{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNotifyAssetConfigRequest : AbstractModel
+    public class DescribeNotifyAssetConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模块名</p>
         /// </summary>
-        [JsonProperty("Modules")]
+        [Newtonsoft.Json.JsonProperty("Modules")]
         public string[] Modules{ get; set; }
 
 

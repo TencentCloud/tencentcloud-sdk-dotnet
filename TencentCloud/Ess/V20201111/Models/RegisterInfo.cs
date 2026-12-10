@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterInfo : AbstractModel
+    public class RegisterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 法人姓名
         /// </summary>
-        [JsonProperty("LegalName")]
+        [Newtonsoft.Json.JsonProperty("LegalName")]
         public string LegalName{ get; set; }
 
         /// <summary>
         /// 社会统一信用代码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uscc")]
+        [Newtonsoft.Json.JsonProperty("Uscc")]
         [System.Obsolete]
         public string Uscc{ get; set; }
 
         /// <summary>
         /// 社会统一信用代码
         /// </summary>
-        [JsonProperty("UnifiedSocialCreditCode")]
+        [Newtonsoft.Json.JsonProperty("UnifiedSocialCreditCode")]
         public string UnifiedSocialCreditCode{ get; set; }
 
         /// <summary>
         /// 组织机构企业注册地址。 请确认该企业注册地址与企业营业执照中注册的地址一致。
         /// </summary>
-        [JsonProperty("OrganizationAddress")]
+        [Newtonsoft.Json.JsonProperty("OrganizationAddress")]
         public string OrganizationAddress{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li><strong>5</strong>: 授权书+对公打款方式</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("AuthorizationTypes")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationTypes")]
         public ulong?[] AuthorizationTypes{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li><strong>5</strong>: 授权书+对公打款方式</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("AuthorizationType")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationType")]
         [System.Obsolete]
         public long? AuthorizationType{ get; set; }
 
@@ -82,7 +80,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li><strong>3</strong>: 腾讯商户号授权<font color="red">（仅支持小程序端）</font></li>
         /// </ul>
         /// </summary>
-        [JsonProperty("AuthorizationMethods")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationMethods")]
         public ulong?[] AuthorizationMethods{ get; set; }
 
         /// <summary>
@@ -92,7 +90,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// PRACTICELICENSEOFMEDICALINSTITUTION :医疗机构执业许可证
         /// CLINICFILLINGCERTIFICATE:诊所备案证
         /// </summary>
-        [JsonProperty("OrganizationIdCardType")]
+        [Newtonsoft.Json.JsonProperty("OrganizationIdCardType")]
         public string OrganizationIdCardType{ get; set; }
 
         /// <summary>
@@ -102,7 +100,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// UnifiedSocialCreditCodeSame  是否可以编辑证件号码。
         /// OrganizationIdCardTypeSame  是否可以更改证照类型。
         /// </summary>
-        [JsonProperty("RegisterInfoOption")]
+        [Newtonsoft.Json.JsonProperty("RegisterInfoOption")]
         public RegisterInfoOption RegisterInfoOption{ get; set; }
 
 

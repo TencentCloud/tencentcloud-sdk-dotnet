@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrepareFlowsRequest : AbstractModel
+    public class PrepareFlowsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用相关信息。 此接口Agent.ProxyOrganizationOpenId、Agent. ProxyOperator.OpenId、Agent.AppId 必填。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 多个合同（签署流程）信息，最大支持20个签署流程。
         /// </summary>
-        [JsonProperty("FlowInfos")]
+        [Newtonsoft.Json.JsonProperty("FlowInfos")]
         public FlowInfo[] FlowInfos{ get; set; }
 
         /// <summary>
         /// 操作完成后的跳转地址，最大长度200
         /// </summary>
-        [JsonProperty("JumpUrl")]
+        [Newtonsoft.Json.JsonProperty("JumpUrl")]
         public string JumpUrl{ get; set; }
 
         /// <summary>
         /// 暂未开放
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         [System.Obsolete]
         public UserInfo Operator{ get; set; }
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProbeAction : AbstractModel
+    public class ProbeAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// http get 行为
         /// </summary>
-        [JsonProperty("HTTPGet")]
+        [Newtonsoft.Json.JsonProperty("HTTPGet")]
         public HTTPGetAction HTTPGet{ get; set; }
 
         /// <summary>
         /// 执行命令检查 行为
         /// </summary>
-        [JsonProperty("Exec")]
+        [Newtonsoft.Json.JsonProperty("Exec")]
         public ExecAction Exec{ get; set; }
 
         /// <summary>
         /// tcp socket 检查行为
         /// </summary>
-        [JsonProperty("TCPSocket")]
+        [Newtonsoft.Json.JsonProperty("TCPSocket")]
         public TCPSocketAction TCPSocket{ get; set; }
 
         /// <summary>
         /// 探针类型，默认 HTTPGet，可选值：HTTPGet、Exec、TCPSocket
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
 

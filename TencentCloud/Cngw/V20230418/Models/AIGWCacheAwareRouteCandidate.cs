@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWCacheAwareRouteCandidate : AbstractModel
+    public class AIGWCacheAwareRouteCandidate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型服务ID</p>
         /// </summary>
-        [JsonProperty("ModelServiceId")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceId")]
         public string ModelServiceId{ get; set; }
 
         /// <summary>
         /// <p>模型服务名称</p>
         /// </summary>
-        [JsonProperty("ModelServiceName")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceName")]
         public string ModelServiceName{ get; set; }
 
 

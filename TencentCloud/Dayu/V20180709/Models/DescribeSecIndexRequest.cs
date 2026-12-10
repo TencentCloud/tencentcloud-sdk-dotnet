@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecIndexRequest : AbstractModel
+    public class DescribeSecIndexRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceIdentityBackupHistoryRequest : AbstractModel
+    public class DescribeDeviceIdentityBackupHistoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>灾备集群的集群ID</p>
         /// </summary>
-        [JsonProperty("Destination")]
+        [Newtonsoft.Json.JsonProperty("Destination")]
         public string Destination{ get; set; }
 
         /// <summary>
         /// <p>设备ID</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>同步发生的开始时间</p>
         /// </summary>
-        [JsonProperty("ModificationTimeStart")]
+        [Newtonsoft.Json.JsonProperty("ModificationTimeStart")]
         public long? ModificationTimeStart{ get; set; }
 
         /// <summary>
         /// <p>同步发生的结束时间</p>
         /// </summary>
-        [JsonProperty("ModificationTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("ModificationTimeEnd")]
         public long? ModificationTimeEnd{ get; set; }
 
         /// <summary>
         /// <p>查询条数</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

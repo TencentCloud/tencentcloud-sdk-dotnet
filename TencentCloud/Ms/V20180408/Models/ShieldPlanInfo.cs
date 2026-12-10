@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShieldPlanInfo : AbstractModel
+    public class ShieldPlanInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加固策略数量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 加固策略具体信息数组
         /// </summary>
-        [JsonProperty("PlanSet")]
+        [Newtonsoft.Json.JsonProperty("PlanSet")]
         public PlanDetailInfo[] PlanSet{ get; set; }
 
 

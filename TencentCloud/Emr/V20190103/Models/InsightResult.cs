@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InsightResult : AbstractModel
+    public class InsightResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当Type为HIVE时，是Hive查询ID，当Type为MAPREDUCE，SPARK，TEZ时则是YarnAppID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 洞察应用的类型，HIVE,SPARK,MAPREDUCE,TEZ
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -67,68 +65,68 @@ namespace TencentCloud.Emr.V20190103.Models
         /// TEZ-TezSlowTask:慢Task
         /// TEZ-TezTaskGC:TasksGC
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// 洞察规则名字，可参考RuleID的说明
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 洞察规则解释
         /// </summary>
-        [JsonProperty("RuleExplain")]
+        [Newtonsoft.Json.JsonProperty("RuleExplain")]
         public string RuleExplain{ get; set; }
 
         /// <summary>
         /// 详情
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// 建议信息
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 洞察异常衡量值，同类型的洞察项越大越严重，不同类型的洞察项无对比意义
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
         /// <summary>
         /// 调度任务执行ID
         /// </summary>
-        [JsonProperty("ScheduleTaskExecID")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTaskExecID")]
         public string ScheduleTaskExecID{ get; set; }
 
         /// <summary>
         /// 调度流，DAG
         /// </summary>
-        [JsonProperty("ScheduleFlowName")]
+        [Newtonsoft.Json.JsonProperty("ScheduleFlowName")]
         public string ScheduleFlowName{ get; set; }
 
         /// <summary>
         /// 调度flow中的某个task节点
         /// </summary>
-        [JsonProperty("ScheduleTaskName")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTaskName")]
         public string ScheduleTaskName{ get; set; }
 
         /// <summary>
         /// Yarn任务的部分核心配置
         /// </summary>
-        [JsonProperty("JobConf")]
+        [Newtonsoft.Json.JsonProperty("JobConf")]
         public string JobConf{ get; set; }
 
         /// <summary>
         /// 洞察结构化信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
 

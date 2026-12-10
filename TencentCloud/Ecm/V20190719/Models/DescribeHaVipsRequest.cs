@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHaVipsRequest : AbstractModel
+    public class DescribeHaVipsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HAVIP数组，HAVIP唯一ID，形如：havip-9o233uri。
         /// </summary>
-        [JsonProperty("HaVipIds")]
+        [Newtonsoft.Json.JsonProperty("HaVipIds")]
         public string[] HaVipIds{ get; set; }
 
         /// <summary>
@@ -37,25 +35,25 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// vpc-id - String - HAVIP所在私有网络ID。
         /// subnet-id - String - HAVIP所在子网ID。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量，默认值是0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认值是20，最大是100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Ecm 区域，不填代表全部区域。
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
 

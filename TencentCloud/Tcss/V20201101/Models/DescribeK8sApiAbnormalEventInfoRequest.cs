@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeK8sApiAbnormalEventInfoRequest : AbstractModel
+    public class DescribeK8sApiAbnormalEventInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
 

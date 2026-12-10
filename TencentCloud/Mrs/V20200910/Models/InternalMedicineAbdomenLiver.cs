@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternalMedicineAbdomenLiver : AbstractModel
+    public class InternalMedicineAbdomenLiver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 肝脏总体描述
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public KeyValueItem Src{ get; set; }
 
         /// <summary>
         /// 肝脏大小
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public KeyValueItem Size{ get; set; }
 
         /// <summary>
         /// 肝脏触诊
         /// </summary>
-        [JsonProperty("Palpation")]
+        [Newtonsoft.Json.JsonProperty("Palpation")]
         public KeyValueItem Palpation{ get; set; }
 
         /// <summary>
         /// 肝脏叩诊
         /// </summary>
-        [JsonProperty("Percussion")]
+        [Newtonsoft.Json.JsonProperty("Percussion")]
         public KeyValueItem Percussion{ get; set; }
 
         /// <summary>
         /// 肝脏压痛
         /// </summary>
-        [JsonProperty("Tenderness")]
+        [Newtonsoft.Json.JsonProperty("Tenderness")]
         public KeyValueItem Tenderness{ get; set; }
 
         /// <summary>
         /// 肝脏质地
         /// </summary>
-        [JsonProperty("Consistency")]
+        [Newtonsoft.Json.JsonProperty("Consistency")]
         public KeyValueItem Consistency{ get; set; }
 
 

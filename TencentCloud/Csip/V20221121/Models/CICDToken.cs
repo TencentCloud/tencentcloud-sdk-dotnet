@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CICDToken : AbstractModel
+    public class CICDToken : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>CI/CD名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>用于接入的Token</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// <p>扫描结果存储时长</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// <p>已扫描文件</p>
         /// </summary>
-        [JsonProperty("FileCnt")]
+        [Newtonsoft.Json.JsonProperty("FileCnt")]
         public ulong? FileCnt{ get; set; }
 
         /// <summary>
         /// <p>最近扫描状态</p>
         /// </summary>
-        [JsonProperty("LastScanStatus")]
+        [Newtonsoft.Json.JsonProperty("LastScanStatus")]
         public string LastScanStatus{ get; set; }
 
         /// <summary>
         /// <p>最近扫描时间</p>
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
 

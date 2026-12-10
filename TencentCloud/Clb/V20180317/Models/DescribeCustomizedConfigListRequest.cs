@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomizedConfigListRequest : AbstractModel
+    public class DescribeCustomizedConfigListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置类型:CLB 负载均衡维度。 SERVER 域名维度。 LOCATION 规则维度。
         /// </summary>
-        [JsonProperty("ConfigType")]
+        [Newtonsoft.Json.JsonProperty("ConfigType")]
         public string ConfigType{ get; set; }
 
         /// <summary>
         /// 拉取页偏移，默认值0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 拉取数目，默认值20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 拉取指定配置名字，模糊匹配。
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// 配置ID，可以通过 [DescribeCustomizedConfigList](https://cloud.tencent.com/document/api/214/60009) 接口查询。
         /// </summary>
-        [JsonProperty("UconfigIds")]
+        [Newtonsoft.Json.JsonProperty("UconfigIds")]
         public string[] UconfigIds{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Clb.V20180317.Models
         /// 必选：否
         /// 获取方式：[DescribeLoadBalancers](https://cloud.tencent.com/document/product/1108/48459)
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

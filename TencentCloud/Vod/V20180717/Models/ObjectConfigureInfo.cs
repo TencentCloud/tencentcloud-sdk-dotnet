@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjectConfigureInfo : AbstractModel
+    public class ObjectConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON：开启智能物体识别任务；</li>
         /// <li>OFF：关闭智能物体识别任务。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>All：同时使用默认物体库和用户自定义物体库。</li>
         /// 默认值： All，同时使用默认物体库和用户自定义物体库。
         /// </summary>
-        [JsonProperty("ObjectLibrary")]
+        [Newtonsoft.Json.JsonProperty("ObjectLibrary")]
         public string ObjectLibrary{ get; set; }
 
 

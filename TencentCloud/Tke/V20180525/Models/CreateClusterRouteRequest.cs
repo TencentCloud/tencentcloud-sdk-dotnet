@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterRouteRequest : AbstractModel
+    public class CreateClusterRouteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由表名称。
         /// </summary>
-        [JsonProperty("RouteTableName")]
+        [Newtonsoft.Json.JsonProperty("RouteTableName")]
         public string RouteTableName{ get; set; }
 
         /// <summary>
         /// 目的节点的 PodCIDR
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
         /// 下一跳地址，即目的节点的内网 IP 地址
         /// </summary>
-        [JsonProperty("GatewayIp")]
+        [Newtonsoft.Json.JsonProperty("GatewayIp")]
         public string GatewayIp{ get; set; }
 
 

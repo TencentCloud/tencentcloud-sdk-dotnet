@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Vaccination : AbstractModel
+    public class Vaccination : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 序号
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 疫苗名称
         /// </summary>
-        [JsonProperty("Vaccine")]
+        [Newtonsoft.Json.JsonProperty("Vaccine")]
         public string Vaccine{ get; set; }
 
         /// <summary>
         /// 剂次
         /// </summary>
-        [JsonProperty("Dose")]
+        [Newtonsoft.Json.JsonProperty("Dose")]
         public string Dose{ get; set; }
 
         /// <summary>
         /// 接种日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 疫苗批号
         /// </summary>
-        [JsonProperty("LotNumber")]
+        [Newtonsoft.Json.JsonProperty("LotNumber")]
         public string LotNumber{ get; set; }
 
         /// <summary>
         /// 生产企业
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// 接种单位
         /// </summary>
-        [JsonProperty("Clinic")]
+        [Newtonsoft.Json.JsonProperty("Clinic")]
         public string Clinic{ get; set; }
 
         /// <summary>
         /// 接种部位
         /// </summary>
-        [JsonProperty("Site")]
+        [Newtonsoft.Json.JsonProperty("Site")]
         public string Site{ get; set; }
 
         /// <summary>
         /// 接种者
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// 疫苗批号
         /// </summary>
-        [JsonProperty("Lot")]
+        [Newtonsoft.Json.JsonProperty("Lot")]
         public string Lot{ get; set; }
 
 

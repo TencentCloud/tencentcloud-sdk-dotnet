@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Sslpod.V20190605.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDomainRequest : AbstractModel
+    public class CreateDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监控的服务器类型（0：web，1：smtp，2：imap，3：pops）
         /// </summary>
-        [JsonProperty("ServerType")]
+        [Newtonsoft.Json.JsonProperty("ServerType")]
         public long? ServerType{ get; set; }
 
         /// <summary>
         /// 添加的域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 添加的端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 指定域名的IP
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// 是否开启通知告警；true：开启通知告警，false：关闭通知告警
         /// </summary>
-        [JsonProperty("Notice")]
+        [Newtonsoft.Json.JsonProperty("Notice")]
         public bool? Notice{ get; set; }
 
         /// <summary>
         /// 给域名添加标签，多个以逗号隔开
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
 

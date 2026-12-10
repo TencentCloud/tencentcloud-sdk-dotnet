@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Aai.V20180522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimultaneousInterpretingRequest : AbstractModel
+    public class SimultaneousInterpretingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云项目 ID，可填 0，总长度不超过 1024 字节。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 子服务类型。0：离线语音识别。1：实时流式识别，2，一句话识别。3：同传。
         /// </summary>
-        [JsonProperty("SubServiceType")]
+        [Newtonsoft.Json.JsonProperty("SubServiceType")]
         public ulong? SubServiceType{ get; set; }
 
         /// <summary>
         /// 识别引擎类型。8k_zh： 8k 中文会场模型；16k_zh：16k 中文会场模型，8k_en： 8k 英文会场模型；16k_en：16k 英文会场模型。当前仅支持16K。
         /// </summary>
-        [JsonProperty("RecEngineModelType")]
+        [Newtonsoft.Json.JsonProperty("RecEngineModelType")]
         public string RecEngineModelType{ get; set; }
 
         /// <summary>
         /// 语音数据，要base64编码。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// 数据长度。
         /// </summary>
-        [JsonProperty("DataLen")]
+        [Newtonsoft.Json.JsonProperty("DataLen")]
         public ulong? DataLen{ get; set; }
 
         /// <summary>
         /// 声音id，标识一句话。
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// 是否是一句话的结束。
         /// </summary>
-        [JsonProperty("IsEnd")]
+        [Newtonsoft.Json.JsonProperty("IsEnd")]
         public ulong? IsEnd{ get; set; }
 
         /// <summary>
         /// 声音编码的格式1:pcm，4:speex，6:silk，默认为1。
         /// </summary>
-        [JsonProperty("VoiceFormat")]
+        [Newtonsoft.Json.JsonProperty("VoiceFormat")]
         public ulong? VoiceFormat{ get; set; }
 
         /// <summary>
         /// 是否需要翻译结果，1表示需要翻译，0是不需要。
         /// </summary>
-        [JsonProperty("OpenTranslate")]
+        [Newtonsoft.Json.JsonProperty("OpenTranslate")]
         public ulong? OpenTranslate{ get; set; }
 
         /// <summary>
         /// 如果需要翻译，表示源语言类型，可取值：zh，en。
         /// </summary>
-        [JsonProperty("SourceLanguage")]
+        [Newtonsoft.Json.JsonProperty("SourceLanguage")]
         public string SourceLanguage{ get; set; }
 
         /// <summary>
         /// 如果需要翻译，表示目标语言类型，可取值：zh，en。
         /// </summary>
-        [JsonProperty("TargetLanguage")]
+        [Newtonsoft.Json.JsonProperty("TargetLanguage")]
         public string TargetLanguage{ get; set; }
 
         /// <summary>
         /// 表明当前语音分片的索引，从0开始
         /// </summary>
-        [JsonProperty("Seq")]
+        [Newtonsoft.Json.JsonProperty("Seq")]
         public ulong? Seq{ get; set; }
 
 

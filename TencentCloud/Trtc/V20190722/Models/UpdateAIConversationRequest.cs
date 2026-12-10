@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAIConversationRequest : AbstractModel
+    public class UpdateAIConversationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一标识一个任务
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 不填写则不进行更新，机器人的欢迎语
         /// </summary>
-        [JsonProperty("WelcomeMessage")]
+        [Newtonsoft.Json.JsonProperty("WelcomeMessage")]
         public string WelcomeMessage{ get; set; }
 
         /// <summary>
         /// 不填写则不进行更新。智能打断模式，0表示服务端自动打断，1表示服务端不打断，由端上发送打断信令进行打断
         /// </summary>
-        [JsonProperty("InterruptMode")]
+        [Newtonsoft.Json.JsonProperty("InterruptMode")]
         public ulong? InterruptMode{ get; set; }
 
         /// <summary>
         /// 不填写则不进行更新。InterruptMode为0时使用，单位为毫秒，默认为500ms。表示服务端检测到持续InterruptSpeechDuration毫秒的人声则进行打断
         /// </summary>
-        [JsonProperty("InterruptSpeechDuration")]
+        [Newtonsoft.Json.JsonProperty("InterruptSpeechDuration")]
         public ulong? InterruptSpeechDuration{ get; set; }
 
         /// <summary>
         /// 不填写则不进行更新，LLM配置，详情见StartAIConversation接口
         /// </summary>
-        [JsonProperty("LLMConfig")]
+        [Newtonsoft.Json.JsonProperty("LLMConfig")]
         public string LLMConfig{ get; set; }
 
         /// <summary>
         /// 不填写则不进行更新，TTS配置，详情见StartAIConversation接口
         /// </summary>
-        [JsonProperty("TTSConfig")]
+        [Newtonsoft.Json.JsonProperty("TTSConfig")]
         public string TTSConfig{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeRunContent : AbstractModel
+    public class NodeRunContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入变量信息
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// 输出变量信息
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// 原始输出信息。部分节点才有值，如工具节点、代码节点
         /// </summary>
-        [JsonProperty("OriginalOutput")]
+        [Newtonsoft.Json.JsonProperty("OriginalOutput")]
         public string OriginalOutput{ get; set; }
 
         /// <summary>
         /// 节点输入的完整内容的链接。（当Input内容超过限制的时候此字段才有值）
         /// </summary>
-        [JsonProperty("InputRef")]
+        [Newtonsoft.Json.JsonProperty("InputRef")]
         public string InputRef{ get; set; }
 
         /// <summary>
         /// 节点输出的完整内容的链接。（当Output内容超过限制的时候此字段才有值）
         /// </summary>
-        [JsonProperty("OutputRef")]
+        [Newtonsoft.Json.JsonProperty("OutputRef")]
         public string OutputRef{ get; set; }
 
         /// <summary>
         /// 任务的原始输出的完整内容的链接。（当TaskOutput内容超过限制的时候此字段才有值）
         /// </summary>
-        [JsonProperty("OriginalOutputRef")]
+        [Newtonsoft.Json.JsonProperty("OriginalOutputRef")]
         public string OriginalOutputRef{ get; set; }
 
 

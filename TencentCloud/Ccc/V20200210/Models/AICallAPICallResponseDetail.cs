@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AICallAPICallResponseDetail : AbstractModel
+    public class AICallAPICallResponseDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>HTTP 状态码。</p>
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// <p>响应头，json 序列化后的字符串，键升序排列。敏感值已脱敏，无响应头时为空字符串。</p>
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public string Headers{ get; set; }
 
         /// <summary>
         /// <p>响应体，超长时被截断，是否截断见 Truncated。</p>
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
         /// <summary>
         /// <p>响应体 Body 是否被截断。</p>
         /// </summary>
-        [JsonProperty("Truncated")]
+        [Newtonsoft.Json.JsonProperty("Truncated")]
         public bool? Truncated{ get; set; }
 
 

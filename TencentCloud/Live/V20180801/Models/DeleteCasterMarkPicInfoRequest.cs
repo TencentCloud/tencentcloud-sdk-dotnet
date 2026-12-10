@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCasterMarkPicInfoRequest : AbstractModel
+    public class DeleteCasterMarkPicInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导播台ID。
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public ulong? CasterId{ get; set; }
 
         /// <summary>
         /// 需要删除的水印Index。
         /// </summary>
-        [JsonProperty("MarkPicIndex")]
+        [Newtonsoft.Json.JsonProperty("MarkPicIndex")]
         public long? MarkPicIndex{ get; set; }
 
 

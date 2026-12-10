@@ -17,36 +17,40 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddCloudNativeAPIGatewayConsumerGroupAuthRequest : AbstractModel
+    public class AddCloudNativeAPIGatewayConsumerGroupAuthRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例id</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>授权资源类型。</p><p>枚举值：</p><ul><li>ModelAPI：模型 API</li><li>MCPServer：MCP Server</li></ul>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>对应资源的 ID。</p><ul><li>ResourceType=ModelAPI 时是模型 API ID</li><li>ResourceType=MCPServer 时是 MCP Server ID</li></ul>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>消费者组 ID 列表（每个 ID 以 cg- 开头），长度 1-10。</p>
         /// </summary>
-        [JsonProperty("ConsumerGroupIds")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupIds")]
         public string[] ConsumerGroupIds{ get; set; }
+
+        /// <summary>
+        /// <p>AI网关模型可用范围</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ModelScopes")]
+        public AIGWModelScope[] ModelScopes{ get; set; }
 
 
         /// <summary>
@@ -58,6 +62,7 @@ namespace TencentCloud.Tse.V20201207.Models
             this.SetParamSimple(map, prefix + "ResourceType", this.ResourceType);
             this.SetParamSimple(map, prefix + "ResourceId", this.ResourceId);
             this.SetParamArraySimple(map, prefix + "ConsumerGroupIds.", this.ConsumerGroupIds);
+            this.SetParamArrayObj(map, prefix + "ModelScopes.", this.ModelScopes);
         }
     }
 }

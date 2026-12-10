@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportDataKeyResponse : AbstractModel
+    public class ImportDataKeyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// CMK的全局唯一标识
+        /// <p>CMK的全局唯一标识</p>
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// DataKey的全局唯一标识  否  官网/国内&国际站展示
+        /// <p>DataKey的全局唯一标识</p>
         /// </summary>
-        [JsonProperty("DataKeyId")]
+        [Newtonsoft.Json.JsonProperty("DataKeyId")]
         public string DataKeyId{ get; set; }
 
         /// <summary>
-        /// 标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误
+        /// <p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
         /// </summary>
-        [JsonProperty("TagCode")]
+        [Newtonsoft.Json.JsonProperty("TagCode")]
         public ulong? TagCode{ get; set; }
 
         /// <summary>
-        /// 标签操作的返回信息
+        /// <p>标签操作的返回信息</p>
         /// </summary>
-        [JsonProperty("TagMsg")]
+        [Newtonsoft.Json.JsonProperty("TagMsg")]
         public string TagMsg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

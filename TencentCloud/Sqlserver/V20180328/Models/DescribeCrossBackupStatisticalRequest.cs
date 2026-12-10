@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCrossBackupStatisticalRequest : AbstractModel
+    public class DescribeCrossBackupStatisticalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页,页数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页，页大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 实例ID列表
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// 实例名称列表
         /// </summary>
-        [JsonProperty("InstanceNameSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameSet")]
         public string[] InstanceNameSet{ get; set; }
 
         /// <summary>
         /// 跨地域备份状态，enable-开启，disable-关闭
         /// </summary>
-        [JsonProperty("CrossBackupStatus")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupStatus")]
         public string CrossBackupStatus{ get; set; }
 
         /// <summary>
         /// 跨地域备份目标地域
         /// </summary>
-        [JsonProperty("CrossRegion")]
+        [Newtonsoft.Json.JsonProperty("CrossRegion")]
         public string CrossRegion{ get; set; }
 
         /// <summary>
         /// 排序字段，默认default-按照备份空间降序排序，data-按照数据备份排序，log-按照日志备份
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 排序规则（desc-降序，asc-升序），默认desc
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

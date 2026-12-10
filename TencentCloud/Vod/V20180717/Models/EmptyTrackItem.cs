@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmptyTrackItem : AbstractModel
+    public class EmptyTrackItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 持续时间，单位为秒。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
 

@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionResult : AbstractModel
+    public class SessionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 姓名
         /// </summary>
-        [JsonProperty("RealName")]
+        [Newtonsoft.Json.JsonProperty("RealName")]
         public string RealName{ get; set; }
 
         /// <summary>
         /// 主机账号
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 会话大小
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 设备名
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 内部Ip
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 外部Ip
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 来源Ip
         /// </summary>
-        [JsonProperty("FromIp")]
+        [Newtonsoft.Json.JsonProperty("FromIp")]
         public string FromIp{ get; set; }
 
         /// <summary>
         /// 会话持续时长
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// 该会话内命令数量 ，搜索图形会话时该字段无意义
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 该会话内高危命令数，搜索图形时该字段无意义
         /// </summary>
-        [JsonProperty("DangerCount")]
+        [Newtonsoft.Json.JsonProperty("DangerCount")]
         public ulong? DangerCount{ get; set; }
 
         /// <summary>
         /// 会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 会话Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 设备所属的地域
         /// </summary>
-        [JsonProperty("ApCode")]
+        [Newtonsoft.Json.JsonProperty("ApCode")]
         public string ApCode{ get; set; }
 
         /// <summary>
         /// 会话协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 应用资产类型：1-web
         /// </summary>
-        [JsonProperty("AppAssetKind")]
+        [Newtonsoft.Json.JsonProperty("AppAssetKind")]
         public ulong? AppAssetKind{ get; set; }
 
         /// <summary>
         /// 应用资产url
         /// </summary>
-        [JsonProperty("AppAssetUrl")]
+        [Newtonsoft.Json.JsonProperty("AppAssetUrl")]
         public string AppAssetUrl{ get; set; }
 
         /// <summary>
         /// 回放类型 默认0, 1-rfb 2-mp4 3-ssh
         /// </summary>
-        [JsonProperty("ReplayType")]
+        [Newtonsoft.Json.JsonProperty("ReplayType")]
         public ulong? ReplayType{ get; set; }
 
         /// <summary>
         /// 会话资产类型
         /// </summary>
-        [JsonProperty("DeviceKind")]
+        [Newtonsoft.Json.JsonProperty("DeviceKind")]
         public string DeviceKind{ get; set; }
 
         /// <summary>
         /// K8S集群命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// K8S集群工作负载
         /// </summary>
-        [JsonProperty("Workload")]
+        [Newtonsoft.Json.JsonProperty("Workload")]
         public string Workload{ get; set; }
 
         /// <summary>
         /// K8S集群容器名称
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// 访问方式 1-直链 2-客户端 3-web 大部分情况下是2
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
         /// 是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断
         /// </summary>
-        [JsonProperty("DisableMonitor")]
+        [Newtonsoft.Json.JsonProperty("DisableMonitor")]
         public long? DisableMonitor{ get; set; }
 
         /// <summary>
         /// 实时入带宽，单位Mbps
         /// </summary>
-        [JsonProperty("RealTimeBandwidthIn")]
+        [Newtonsoft.Json.JsonProperty("RealTimeBandwidthIn")]
         public float? RealTimeBandwidthIn{ get; set; }
 
         /// <summary>
         /// 实时出带宽，单位Mbps
         /// </summary>
-        [JsonProperty("RealTimeBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("RealTimeBandwidthOut")]
         public float? RealTimeBandwidthOut{ get; set; }
 
 

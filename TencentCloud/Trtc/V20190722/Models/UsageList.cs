@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageList : AbstractModel
+    public class UsageList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("TimeKey")]
+        [Newtonsoft.Json.JsonProperty("TimeKey")]
         public string TimeKey{ get; set; }
 
         /// <summary>
         /// 用量数值
         /// </summary>
-        [JsonProperty("UsageValue")]
+        [Newtonsoft.Json.JsonProperty("UsageValue")]
         public float?[] UsageValue{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LocationInfo : AbstractModel
+    public class LocationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 桶名称
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// location路径
         /// </summary>
-        [JsonProperty("DataLocation")]
+        [Newtonsoft.Json.JsonProperty("DataLocation")]
         public string DataLocation{ get; set; }
 
 

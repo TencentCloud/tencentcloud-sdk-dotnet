@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrganizationCommonInfo : AbstractModel
+    public class OrganizationCommonInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>组织机构名称。<br>请确认该名称与企业营业执照中注册的名称一致。<br>如果名称中包含英文括号()，请使用中文括号（）代替。</p>
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// <p>组织机构企业统一社会信用代码。<br>请确认该企业统一社会信用代码与企业营业执照中注册的统一社会信用代码一致。</p>
         /// </summary>
-        [JsonProperty("UniformSocialCreditCode")]
+        [Newtonsoft.Json.JsonProperty("UniformSocialCreditCode")]
         public string UniformSocialCreditCode{ get; set; }
 
         /// <summary>
         /// <p>组织机构法人的姓名。<br>请确认该企业统一社会信用代码与企业营业执照中注册的法人姓名一致。</p>
         /// </summary>
-        [JsonProperty("LegalName")]
+        [Newtonsoft.Json.JsonProperty("LegalName")]
         public string LegalName{ get; set; }
 
         /// <summary>
         /// <p>组织机构法人的证件类型</p><p>枚举值：</p><ul><li>居民身份证： 中国大陆居民身份证</li></ul>
         /// </summary>
-        [JsonProperty("LegalIdCardType")]
+        [Newtonsoft.Json.JsonProperty("LegalIdCardType")]
         public string LegalIdCardType{ get; set; }
 
         /// <summary>
         /// <p>组织机构法人的证件号码</p>
         /// </summary>
-        [JsonProperty("LegalIdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("LegalIdCardNumber")]
         public string LegalIdCardNumber{ get; set; }
 
         /// <summary>
         /// <p>组织机构超管姓名。</p>
         /// </summary>
-        [JsonProperty("AdminName")]
+        [Newtonsoft.Json.JsonProperty("AdminName")]
         public string AdminName{ get; set; }
 
         /// <summary>
         /// <p>组织机构超管手机号。</p>
         /// </summary>
-        [JsonProperty("AdminMobile")]
+        [Newtonsoft.Json.JsonProperty("AdminMobile")]
         public string AdminMobile{ get; set; }
 
         /// <summary>
         /// <p>组织机构超管证件类型</p><p>枚举值：</p><ul><li>居民身份证： 中国大陆居民身份证</li></ul>
         /// </summary>
-        [JsonProperty("AdminIdCardType")]
+        [Newtonsoft.Json.JsonProperty("AdminIdCardType")]
         public string AdminIdCardType{ get; set; }
 
         /// <summary>
         /// <p>组织机构超管证件号码</p>
         /// </summary>
-        [JsonProperty("AdminIdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("AdminIdCardNumber")]
         public string AdminIdCardNumber{ get; set; }
 
         /// <summary>
         /// <p>原超管姓名</p>
         /// </summary>
-        [JsonProperty("OldAdminName")]
+        [Newtonsoft.Json.JsonProperty("OldAdminName")]
         public string OldAdminName{ get; set; }
 
         /// <summary>
         /// <p>原超管手机号</p>
         /// </summary>
-        [JsonProperty("OldAdminMobile")]
+        [Newtonsoft.Json.JsonProperty("OldAdminMobile")]
         public string OldAdminMobile{ get; set; }
 
         /// <summary>
         /// <p>原超管证件类型</p><p>枚举值：</p><ul><li>居民身份证： 中国大陆居民身份证</li></ul>
         /// </summary>
-        [JsonProperty("OldAdminIdCardType")]
+        [Newtonsoft.Json.JsonProperty("OldAdminIdCardType")]
         public string OldAdminIdCardType{ get; set; }
 
         /// <summary>
         /// <p>原超管证件号码</p>
         /// </summary>
-        [JsonProperty("OldAdminIdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("OldAdminIdCardNumber")]
         public string OldAdminIdCardNumber{ get; set; }
 
 

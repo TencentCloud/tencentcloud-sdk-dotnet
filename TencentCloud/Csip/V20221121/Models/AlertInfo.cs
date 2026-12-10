@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlertInfo : AbstractModel
+    public class AlertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 告警名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// CWP:主机安全
         /// CSIP:云安全中心
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
@@ -54,159 +52,165 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 4:高危
         /// 5:严重
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 攻击者
         /// </summary>
-        [JsonProperty("Attacker")]
+        [Newtonsoft.Json.JsonProperty("Attacker")]
         public RoleInfo Attacker{ get; set; }
 
         /// <summary>
         /// 受害者
         /// </summary>
-        [JsonProperty("Victim")]
+        [Newtonsoft.Json.JsonProperty("Victim")]
         public RoleInfo Victim{ get; set; }
 
         /// <summary>
         /// 证据数据(例如攻击内容等，base64编码)
         /// </summary>
-        [JsonProperty("EvidenceData")]
+        [Newtonsoft.Json.JsonProperty("EvidenceData")]
         public string EvidenceData{ get; set; }
 
         /// <summary>
         /// 证据位置(例如协议端口)
         /// </summary>
-        [JsonProperty("EvidenceLocation")]
+        [Newtonsoft.Json.JsonProperty("EvidenceLocation")]
         public string EvidenceLocation{ get; set; }
 
         /// <summary>
         /// 证据路径
         /// </summary>
-        [JsonProperty("EvidencePath")]
+        [Newtonsoft.Json.JsonProperty("EvidencePath")]
         public string EvidencePath{ get; set; }
 
         /// <summary>
         /// 首次告警时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 最近告警时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 告警次数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 紧急缓解建议
         /// </summary>
-        [JsonProperty("UrgentSuggestion")]
+        [Newtonsoft.Json.JsonProperty("UrgentSuggestion")]
         public string UrgentSuggestion{ get; set; }
 
         /// <summary>
         /// 根治建议
         /// </summary>
-        [JsonProperty("RemediationSuggestion")]
+        [Newtonsoft.Json.JsonProperty("RemediationSuggestion")]
         public string RemediationSuggestion{ get; set; }
 
         /// <summary>
         /// 处理状态
         /// 0：未处置，1：已忽略，2：已处置
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 告警处理类型
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public string ProcessType{ get; set; }
 
         /// <summary>
         /// 告警大类
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 告警小类
         /// </summary>
-        [JsonProperty("SubType")]
+        [Newtonsoft.Json.JsonProperty("SubType")]
         public string SubType{ get; set; }
 
         /// <summary>
         /// 下拉字段
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public AlertExtraInfo ExtraInfo{ get; set; }
 
         /// <summary>
         /// 聚合字段
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 告警日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public string AppID{ get; set; }
 
         /// <summary>
         /// 账户名称
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// 账户ID
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 行为
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public ulong? Action{ get; set; }
 
         /// <summary>
         /// 风险排查
         /// </summary>
-        [JsonProperty("RiskInvestigation")]
+        [Newtonsoft.Json.JsonProperty("RiskInvestigation")]
         public string RiskInvestigation{ get; set; }
 
         /// <summary>
         /// 风险处置
         /// </summary>
-        [JsonProperty("RiskTreatment")]
+        [Newtonsoft.Json.JsonProperty("RiskTreatment")]
         public string RiskTreatment{ get; set; }
 
         /// <summary>
         /// 日志类型
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// 语句检索
         /// </summary>
-        [JsonProperty("LogSearch")]
+        [Newtonsoft.Json.JsonProperty("LogSearch")]
         public string LogSearch{ get; set; }
+
+        /// <summary>
+        /// 告警名称英文（临时支持中国站英文版）
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("NameEn")]
+        public string NameEn{ get; set; }
 
 
         /// <summary>
@@ -243,6 +247,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "RiskTreatment", this.RiskTreatment);
             this.SetParamSimple(map, prefix + "LogType", this.LogType);
             this.SetParamSimple(map, prefix + "LogSearch", this.LogSearch);
+            this.SetParamSimple(map, prefix + "NameEn", this.NameEn);
         }
     }
 }

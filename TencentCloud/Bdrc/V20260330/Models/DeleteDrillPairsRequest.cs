@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDrillPairsRequest : AbstractModel
+    public class DeleteDrillPairsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除演练对的类型，其类型枚举跟复制对保持一致。枚举值：DISK / INSTANCE / CFS。
         /// </summary>
-        [JsonProperty("DrillPairType")]
+        [Newtonsoft.Json.JsonProperty("DrillPairType")]
         public string DrillPairType{ get; set; }
 
         /// <summary>
         /// 要删除的演练对列表。长度范围 [1, 10]。
         /// </summary>
-        [JsonProperty("DrillPairIds")]
+        [Newtonsoft.Json.JsonProperty("DrillPairIds")]
         public string[] DrillPairIds{ get; set; }
 
         /// <summary>
         /// 要删除的演练组id列表。
         /// </summary>
-        [JsonProperty("DrillGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DrillGroupIds")]
         public string[] DrillGroupIds{ get; set; }
 
         /// <summary>
         /// 是否一并删除演练CFS/CVM/DISK演练资源。
         /// </summary>
-        [JsonProperty("DeleteDrillResource")]
+        [Newtonsoft.Json.JsonProperty("DeleteDrillResource")]
         public bool? DeleteDrillResource{ get; set; }
 
 

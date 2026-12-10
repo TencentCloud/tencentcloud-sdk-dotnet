@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordPlanDetail : AbstractModel
+    public class RecordPlanDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计划ID
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// 计划名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 时间模板ID
         /// </summary>
-        [JsonProperty("TimeTemplateId")]
+        [Newtonsoft.Json.JsonProperty("TimeTemplateId")]
         public string TimeTemplateId{ get; set; }
 
         /// <summary>
         /// 时间模板名称
         /// </summary>
-        [JsonProperty("TimeTemplateName")]
+        [Newtonsoft.Json.JsonProperty("TimeTemplateName")]
         public string TimeTemplateName{ get; set; }
 
         /// <summary>
         /// 绑定的通道列表
         /// </summary>
-        [JsonProperty("Channels")]
+        [Newtonsoft.Json.JsonProperty("Channels")]
         public ChannelItem[] Channels{ get; set; }
 
         /// <summary>
         /// 存储周期（天）
         /// </summary>
-        [JsonProperty("RecordStorageTime")]
+        [Newtonsoft.Json.JsonProperty("RecordStorageTime")]
         public long? RecordStorageTime{ get; set; }
 
 

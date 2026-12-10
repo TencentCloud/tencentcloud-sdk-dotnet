@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWafDomainsResult : AbstractModel
+    public class DescribeWafDomainsResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// WAF防护域名列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
 

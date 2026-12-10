@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PatternConfig : AbstractModel
+    public class PatternConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>透明度阈值</p><p>取值范围：[0, 255]</p><p>默认值：30</p>
         /// </summary>
-        [JsonProperty("TransparencyThreshold")]
+        [Newtonsoft.Json.JsonProperty("TransparencyThreshold")]
         public long? TransparencyThreshold{ get; set; }
 
         /// <summary>
         /// <p>不透明阈值，必须大于TransparencyThreshold</p><p>取值范围：[0, 255]</p><p>默认值：127</p>
         /// </summary>
-        [JsonProperty("OpaqueThreshold")]
+        [Newtonsoft.Json.JsonProperty("OpaqueThreshold")]
         public long? OpaqueThreshold{ get; set; }
 
         /// <summary>
         /// <p>边缘采样步数，默认5</p><p>取值范围：[1, 10]</p>
         /// </summary>
-        [JsonProperty("EdgeSamplingStep")]
+        [Newtonsoft.Json.JsonProperty("EdgeSamplingStep")]
         public long? EdgeSamplingStep{ get; set; }
 
         /// <summary>
         /// <p>边缘扩展步数，默认5</p>
         /// </summary>
-        [JsonProperty("EdgeExpansionStep")]
+        [Newtonsoft.Json.JsonProperty("EdgeExpansionStep")]
         public long? EdgeExpansionStep{ get; set; }
 
         /// <summary>
         /// <p>边缘融合强度，默认0.5</p><p>取值范围：[0, 1.0]</p>
         /// </summary>
-        [JsonProperty("EdgeBlendingIntensity")]
+        [Newtonsoft.Json.JsonProperty("EdgeBlendingIntensity")]
         public float? EdgeBlendingIntensity{ get; set; }
 
 

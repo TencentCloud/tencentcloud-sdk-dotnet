@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeleteCSRRequest : AbstractModel
+    public class BatchDeleteCSRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的CSR Id标识。最多100个
         /// </summary>
-        [JsonProperty("CSRIds")]
+        [Newtonsoft.Json.JsonProperty("CSRIds")]
         public long?[] CSRIds{ get; set; }
 
 

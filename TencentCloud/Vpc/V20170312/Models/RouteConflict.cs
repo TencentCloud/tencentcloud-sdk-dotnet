@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RouteConflict : AbstractModel
+    public class RouteConflict : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由表实例ID，例如：rtb-azd4dt1c。
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// 要检查的与之冲突的目的端
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
         /// 冲突的路由策略列表
         /// </summary>
-        [JsonProperty("ConflictSet")]
+        [Newtonsoft.Json.JsonProperty("ConflictSet")]
         public Route[] ConflictSet{ get; set; }
 
 

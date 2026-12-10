@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWOAuthCredentialConfig : AbstractModel
+    public class AIGWOAuthCredentialConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>OAuth2 client_id</p>
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// <p>OAuth2 client_secret</p>
         /// </summary>
-        [JsonProperty("ClientSecret")]
+        [Newtonsoft.Json.JsonProperty("ClientSecret")]
         public string ClientSecret{ get; set; }
 
         /// <summary>
         /// <p>OAuth2 授权回调地址</p>
         /// </summary>
-        [JsonProperty("RedirectURIs")]
+        [Newtonsoft.Json.JsonProperty("RedirectURIs")]
         public string RedirectURIs{ get; set; }
 
 

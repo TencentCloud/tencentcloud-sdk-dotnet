@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNonlocalLoginPlacesRequest : AbstractModel
+    public class DeleteNonlocalLoginPlacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除异地登录事件的方式，可选值："Ids"、"Ip"、"All"，默认为Ids
         /// </summary>
-        [JsonProperty("DelType")]
+        [Newtonsoft.Json.JsonProperty("DelType")]
         public string DelType{ get; set; }
 
         /// <summary>
         /// 异地登录事件ID数组。DelType为Ids或DelType未填时此项必填
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// 异地登录事件的Ip。DelType为Ip时必填
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string[] Ip{ get; set; }
 
         /// <summary>
         /// 主机Uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
 

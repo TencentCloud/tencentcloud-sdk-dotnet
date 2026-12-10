@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyBackupGroupRequest : AbstractModel
+    public class ApplyBackupGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回滚的备份组ID。
         /// </summary>
-        [JsonProperty("BackupGroupId")]
+        [Newtonsoft.Json.JsonProperty("BackupGroupId")]
         public string BackupGroupId{ get; set; }
 
         /// <summary>
         /// 回滚的备份ID、云硬盘ID列表。
         /// </summary>
-        [JsonProperty("ApplyDisks")]
+        [Newtonsoft.Json.JsonProperty("ApplyDisks")]
         public ApplyDisk[] ApplyDisks{ get; set; }
 
         /// <summary>
         /// 回滚备份前是否执行自动关机，如果回滚的盘挂载在实例上且实例处于运行状态，可传入该参数。
         /// </summary>
-        [JsonProperty("AutoStopInstance")]
+        [Newtonsoft.Json.JsonProperty("AutoStopInstance")]
         public bool? AutoStopInstance{ get; set; }
 
         /// <summary>
         /// 回滚备份完成后是否执行自动开机。
         /// </summary>
-        [JsonProperty("AutoStartInstance")]
+        [Newtonsoft.Json.JsonProperty("AutoStartInstance")]
         public bool? AutoStartInstance{ get; set; }
 
 

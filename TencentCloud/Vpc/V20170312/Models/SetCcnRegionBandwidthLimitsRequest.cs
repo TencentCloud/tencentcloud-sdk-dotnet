@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetCcnRegionBandwidthLimitsRequest : AbstractModel
+    public class SetCcnRegionBandwidthLimitsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CCN实例ID，形如：ccn-f49l6u0z。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 云联网（CCN）各地域出带宽上限。
         /// </summary>
-        [JsonProperty("CcnRegionBandwidthLimits")]
+        [Newtonsoft.Json.JsonProperty("CcnRegionBandwidthLimits")]
         public CcnRegionBandwidthLimit[] CcnRegionBandwidthLimits{ get; set; }
 
         /// <summary>
         /// 是否恢复云联网地域出口/地域间带宽限速为默认值（1Gbps）。false表示不恢复；true表示恢复。恢复默认值后，限速实例将不在控制台展示。该参数默认为 false，不恢复。
         /// </summary>
-        [JsonProperty("SetDefaultLimitFlag")]
+        [Newtonsoft.Json.JsonProperty("SetDefaultLimitFlag")]
         public bool? SetDefaultLimitFlag{ get; set; }
 
         /// <summary>
         /// 是否设置默认QOS带宽；
         /// </summary>
-        [JsonProperty("SetQosDefaultLimitFlag")]
+        [Newtonsoft.Json.JsonProperty("SetQosDefaultLimitFlag")]
         public bool? SetQosDefaultLimitFlag{ get; set; }
 
 

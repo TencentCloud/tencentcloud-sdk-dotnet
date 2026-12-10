@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceTagInfo : AbstractModel
+    public class DeviceTagInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签Id
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public long? TagId{ get; set; }
 
         /// <summary>
         /// 标签名字
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
 

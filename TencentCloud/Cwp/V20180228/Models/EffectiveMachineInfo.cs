@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EffectiveMachineInfo : AbstractModel
+    public class EffectiveMachineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器名称
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 机器公网ip
         /// </summary>
-        [JsonProperty("MachinePublicIp")]
+        [Newtonsoft.Json.JsonProperty("MachinePublicIp")]
         public string MachinePublicIp{ get; set; }
 
         /// <summary>
         /// 机器内网ip
         /// </summary>
-        [JsonProperty("MachinePrivateIp")]
+        [Newtonsoft.Json.JsonProperty("MachinePrivateIp")]
         public string MachinePrivateIp{ get; set; }
 
         /// <summary>
         /// 机器标签
         /// </summary>
-        [JsonProperty("MachineTag")]
+        [Newtonsoft.Json.JsonProperty("MachineTag")]
         public MachineTag[] MachineTag{ get; set; }
 
         /// <summary>
         /// 机器Quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 主机Uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 内核版本号
         /// </summary>
-        [JsonProperty("KernelVersion")]
+        [Newtonsoft.Json.JsonProperty("KernelVersion")]
         public string KernelVersion{ get; set; }
 
         /// <summary>
         /// 在线状态 OFFLINE，ONLINE
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
         /// 授权订单对象
         /// </summary>
-        [JsonProperty("LicenseOrder")]
+        [Newtonsoft.Json.JsonProperty("LicenseOrder")]
         public LicenseOrder LicenseOrder{ get; set; }
 
         /// <summary>
         /// 漏洞数量
         /// </summary>
-        [JsonProperty("VulNum")]
+        [Newtonsoft.Json.JsonProperty("VulNum")]
         public ulong? VulNum{ get; set; }
 
         /// <summary>
         /// 云标签信息
         /// </summary>
-        [JsonProperty("CloudTags")]
+        [Newtonsoft.Json.JsonProperty("CloudTags")]
         public Tags[] CloudTags{ get; set; }
 
         /// <summary>
         /// 机器instance ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
 

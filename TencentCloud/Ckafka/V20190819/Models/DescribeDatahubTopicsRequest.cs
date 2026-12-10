@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDatahubTopicsRequest : AbstractModel
+    public class DescribeDatahubTopicsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>搜索词</p><p>对Name或TopicName或TopicId字段进行模糊匹配</p>
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// <p>本次查询的偏移位置，默认为0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>本次返回结果的最大个数</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>是否从连接查询topic列表</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("QueryFromConnectResource")]
+        [Newtonsoft.Json.JsonProperty("QueryFromConnectResource")]
         public bool? QueryFromConnectResource{ get; set; }
 
         /// <summary>
         /// <p>连接的ID</p>
         /// </summary>
-        [JsonProperty("ConnectResourceId")]
+        [Newtonsoft.Json.JsonProperty("ConnectResourceId")]
         public string ConnectResourceId{ get; set; }
 
         /// <summary>
         /// <p>topic资源表达式</p>
         /// </summary>
-        [JsonProperty("TopicRegularExpression")]
+        [Newtonsoft.Json.JsonProperty("TopicRegularExpression")]
         public string TopicRegularExpression{ get; set; }
 
 

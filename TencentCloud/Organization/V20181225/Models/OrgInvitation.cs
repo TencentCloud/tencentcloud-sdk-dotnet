@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Organization.V20181225.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrgInvitation : AbstractModel
+    public class OrgInvitation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 邀请ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 被邀请UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// 创建者UIN
         /// </summary>
-        [JsonProperty("HostUin")]
+        [Newtonsoft.Json.JsonProperty("HostUin")]
         public ulong? HostUin{ get; set; }
 
         /// <summary>
         /// 创建者名称
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 创建者邮箱
         /// </summary>
-        [JsonProperty("HostMail")]
+        [Newtonsoft.Json.JsonProperty("HostMail")]
         public string HostMail{ get; set; }
 
         /// <summary>
         /// 邀请状态。-1：已过期，0：正常，1：已接受，2：已失效，3：已取消
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 企业组织类型
         /// </summary>
-        [JsonProperty("OrgType")]
+        [Newtonsoft.Json.JsonProperty("OrgType")]
         public ulong? OrgType{ get; set; }
 
         /// <summary>
         /// 邀请时间
         /// </summary>
-        [JsonProperty("InviteTime")]
+        [Newtonsoft.Json.JsonProperty("InviteTime")]
         public string InviteTime{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
 

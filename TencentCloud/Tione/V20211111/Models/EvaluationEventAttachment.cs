@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationEventAttachment : AbstractModel
+    public class EvaluationEventAttachment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 附属信息类别
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 客观评测指标
         /// </summary>
-        [JsonProperty("ObjectiveMetrics")]
+        [Newtonsoft.Json.JsonProperty("ObjectiveMetrics")]
         public ObjectiveMetric[] ObjectiveMetrics{ get; set; }
 
         /// <summary>
         /// 如果 Type == `JudgedMetrics`，则返回自动评测指标数组
         /// </summary>
-        [JsonProperty("JudgedMetrics")]
+        [Newtonsoft.Json.JsonProperty("JudgedMetrics")]
         public JudgedMetric[] JudgedMetrics{ get; set; }
 
 

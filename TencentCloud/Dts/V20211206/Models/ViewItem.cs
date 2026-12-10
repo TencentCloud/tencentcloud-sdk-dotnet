@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ViewItem : AbstractModel
+    public class ViewItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视图名称
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// 迁移后的视图名称
         /// </summary>
-        [JsonProperty("NewViewName")]
+        [Newtonsoft.Json.JsonProperty("NewViewName")]
         public string NewViewName{ get; set; }
 
 

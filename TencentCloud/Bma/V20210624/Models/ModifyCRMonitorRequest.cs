@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCRMonitorRequest : AbstractModel
+    public class ModifyCRMonitorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作品ID
         /// </summary>
-        [JsonProperty("WorkId")]
+        [Newtonsoft.Json.JsonProperty("WorkId")]
         public long? WorkId{ get; set; }
 
         /// <summary>
         /// 监测状态：1-开启监测 2-关闭监测
         /// </summary>
-        [JsonProperty("MonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("MonitorStatus")]
         public string MonitorStatus{ get; set; }
 
         /// <summary>
         /// 监测截止时间
         /// </summary>
-        [JsonProperty("MonitorEnd")]
+        [Newtonsoft.Json.JsonProperty("MonitorEnd")]
         public string MonitorEnd{ get; set; }
 
 

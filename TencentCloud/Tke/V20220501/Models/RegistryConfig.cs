@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegistryConfig : AbstractModel
+    public class RegistryConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像加速站点列表，按 registry 维度渲染独立的 hosts.toml</p>
         /// </summary>
-        [JsonProperty("Mirrors")]
+        [Newtonsoft.Json.JsonProperty("Mirrors")]
         public RegistryMirror[] Mirrors{ get; set; }
 
         /// <summary>
         /// <p>不安全镜像仓库（跳过证书校验）</p>
         /// </summary>
-        [JsonProperty("InsecureRegistries")]
+        [Newtonsoft.Json.JsonProperty("InsecureRegistries")]
         public string[] InsecureRegistries{ get; set; }
 
 

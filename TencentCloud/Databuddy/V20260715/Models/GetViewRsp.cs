@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetViewRsp : AbstractModel
+    public class GetViewRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// view详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("View")]
+        [Newtonsoft.Json.JsonProperty("View")]
         public ViewInfo View{ get; set; }
 
 

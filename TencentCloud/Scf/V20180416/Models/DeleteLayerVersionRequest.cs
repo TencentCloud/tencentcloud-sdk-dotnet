@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLayerVersionRequest : AbstractModel
+    public class DeleteLayerVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 层名称
         /// </summary>
-        [JsonProperty("LayerName")]
+        [Newtonsoft.Json.JsonProperty("LayerName")]
         public string LayerName{ get; set; }
 
         /// <summary>
         /// 版本号
         /// </summary>
-        [JsonProperty("LayerVersion")]
+        [Newtonsoft.Json.JsonProperty("LayerVersion")]
         public long? LayerVersion{ get; set; }
 
 

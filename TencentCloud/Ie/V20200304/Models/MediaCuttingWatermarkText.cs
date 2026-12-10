@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCuttingWatermarkText : AbstractModel
+    public class MediaCuttingWatermarkText : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印文字。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 文字大小
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public ulong? FontSize{ get; set; }
 
         /// <summary>
         /// 水印水平坐标，单位像素，默认：0。
         /// </summary>
-        [JsonProperty("PosX")]
+        [Newtonsoft.Json.JsonProperty("PosX")]
         public ulong? PosX{ get; set; }
 
         /// <summary>
         /// 水印垂直坐标，单位像素，默认：0。
         /// </summary>
-        [JsonProperty("PosY")]
+        [Newtonsoft.Json.JsonProperty("PosY")]
         public ulong? PosY{ get; set; }
 
         /// <summary>
         /// 文字颜色，格式为：#RRGGBBAA，默认值：#000000。
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
         /// 文字透明度，范围：0~100，默认值：100。
         /// </summary>
-        [JsonProperty("FontAlpha")]
+        [Newtonsoft.Json.JsonProperty("FontAlpha")]
         public ulong? FontAlpha{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// <li>Center：PosXY 表示水印中心点到图片中心点的相对位置</li>
         /// 默认：LeftTop。
         /// </summary>
-        [JsonProperty("PosOriginType")]
+        [Newtonsoft.Json.JsonProperty("PosOriginType")]
         public string PosOriginType{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// <li>Arial</li>
         /// 默认 SimHei。
         /// </summary>
-        [JsonProperty("Font")]
+        [Newtonsoft.Json.JsonProperty("Font")]
         public string Font{ get; set; }
 
 

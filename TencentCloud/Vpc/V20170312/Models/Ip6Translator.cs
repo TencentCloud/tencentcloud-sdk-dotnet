@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Ip6Translator : AbstractModel
+    public class Ip6Translator : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IPV6转换实例唯一ID，形如ip6-xxxxxxxx
         /// </summary>
-        [JsonProperty("Ip6TranslatorId")]
+        [Newtonsoft.Json.JsonProperty("Ip6TranslatorId")]
         public string Ip6TranslatorId{ get; set; }
 
         /// <summary>
         /// IPV6转换实例名称
         /// </summary>
-        [JsonProperty("Ip6TranslatorName")]
+        [Newtonsoft.Json.JsonProperty("Ip6TranslatorName")]
         public string Ip6TranslatorName{ get; set; }
 
         /// <summary>
         /// IPV6地址
         /// </summary>
-        [JsonProperty("Vip6")]
+        [Newtonsoft.Json.JsonProperty("Vip6")]
         public string Vip6{ get; set; }
 
         /// <summary>
         /// IPV6转换地址所属运营商
         /// </summary>
-        [JsonProperty("IspName")]
+        [Newtonsoft.Json.JsonProperty("IspName")]
         public string IspName{ get; set; }
 
         /// <summary>
         /// 转换实例状态，限于CREATING,RUNNING,DELETING,MODIFYING
         /// </summary>
-        [JsonProperty("TranslatorStatus")]
+        [Newtonsoft.Json.JsonProperty("TranslatorStatus")]
         public string TranslatorStatus{ get; set; }
 
         /// <summary>
         /// IPV6转换实例创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 绑定的IPV6转换规则数量
         /// </summary>
-        [JsonProperty("Ip6RuleCount")]
+        [Newtonsoft.Json.JsonProperty("Ip6RuleCount")]
         public long? Ip6RuleCount{ get; set; }
 
         /// <summary>
         /// IPV6转换规则信息
         /// </summary>
-        [JsonProperty("IP6RuleSet")]
+        [Newtonsoft.Json.JsonProperty("IP6RuleSet")]
         public Ip6Rule[] IP6RuleSet{ get; set; }
 
 

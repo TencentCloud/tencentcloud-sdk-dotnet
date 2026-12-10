@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Chdfs.V20190718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMountPointsRequest : AbstractModel
+    public class DescribeMountPointsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统ID
         /// 注意：若根据AccessGroupId查看挂载点列表，则无需设置FileSystemId
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 权限组ID
         /// 注意：若根据FileSystemId查看挂载点列表，则无需设置AccessGroupId
         /// </summary>
-        [JsonProperty("AccessGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccessGroupId")]
         public string AccessGroupId{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为所有
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

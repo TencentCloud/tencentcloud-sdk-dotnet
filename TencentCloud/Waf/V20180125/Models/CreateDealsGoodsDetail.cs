@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDealsGoodsDetail : AbstractModel
+    public class CreateDealsGoodsDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间间隔
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// 单位，支持购买d、m、y 即（日、月、年）
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Waf.V20180125.Models
         ///  业务扩展包-CLB：sp_wsm_waf_qpsep_clb
         /// 域名扩展包-CLB：sp_wsm_waf_domain_clb
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
@@ -67,25 +65,25 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 域名包-CLB: 1001156
         /// 业务扩展包-CLB : 1001160
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// waf实例名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 1:自动续费，0:不自动续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// waf购买的实际地域信息
         /// </summary>
-        [JsonProperty("RealRegion")]
+        [Newtonsoft.Json.JsonProperty("RealRegion")]
         public long? RealRegion{ get; set; }
 
         /// <summary>
@@ -108,31 +106,31 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 业务扩展包CLB sv_wsm_waf_qps_ep_clb
         /// 域名扩展包CLB  sv_wsm_waf_domain_clb
         /// </summary>
-        [JsonProperty("LabelTypes")]
+        [Newtonsoft.Json.JsonProperty("LabelTypes")]
         public string[] LabelTypes{ get; set; }
 
         /// <summary>
         /// 计费细项标签数量，一般和SvLabelType一一对应
         /// </summary>
-        [JsonProperty("LabelCounts")]
+        [Newtonsoft.Json.JsonProperty("LabelCounts")]
         public long?[] LabelCounts{ get; set; }
 
         /// <summary>
         /// 变配使用，实例到期时间
         /// </summary>
-        [JsonProperty("CurDeadline")]
+        [Newtonsoft.Json.JsonProperty("CurDeadline")]
         public string CurDeadline{ get; set; }
 
         /// <summary>
         /// 对存在的实例购买bot 或api 安全
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

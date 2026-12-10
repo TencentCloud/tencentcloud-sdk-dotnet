@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagedAIModelChargingInfo : AbstractModel
+    public class ManagedAIModelChargingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>计费类型</p><p>枚举值：</p><ul><li>Uniform： 固定计费</li><li>Tiered： 分段计费</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>分组名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>输入 Token 价格</p>
         /// </summary>
-        [JsonProperty("InputPrice")]
+        [Newtonsoft.Json.JsonProperty("InputPrice")]
         public string InputPrice{ get; set; }
 
         /// <summary>
         /// <p>输出 Token 价格</p>
         /// </summary>
-        [JsonProperty("OutputPrice")]
+        [Newtonsoft.Json.JsonProperty("OutputPrice")]
         public string OutputPrice{ get; set; }
 
         /// <summary>
         /// <p>命中缓存价格</p>
         /// </summary>
-        [JsonProperty("CachePrice")]
+        [Newtonsoft.Json.JsonProperty("CachePrice")]
         public string CachePrice{ get; set; }
 
         /// <summary>
         /// <p>计费单位</p>
         /// </summary>
-        [JsonProperty("InputOutputUnit")]
+        [Newtonsoft.Json.JsonProperty("InputOutputUnit")]
         public string InputOutputUnit{ get; set; }
 
 

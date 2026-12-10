@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoRewriteRequest : AbstractModel
+    public class AutoRewriteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>负载均衡实例ID。</p>
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// <p>HTTPS:443监听器的ID。</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>HTTPS:443监听器下需要重定向的域名，若不填，则对HTTPS:443监听器下的所有域名都设置重定向。</p>
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// <p>重定向状态码，可取值301,302,307。</p><p>默认值：302</p>
         /// </summary>
-        [JsonProperty("RewriteCodes")]
+        [Newtonsoft.Json.JsonProperty("RewriteCodes")]
         public long?[] RewriteCodes{ get; set; }
 
         /// <summary>
         /// <p>重定向是否携带匹配的URL。</p>
         /// </summary>
-        [JsonProperty("TakeUrls")]
+        [Newtonsoft.Json.JsonProperty("TakeUrls")]
         public bool?[] TakeUrls{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrgMemberFinancial : AbstractModel
+    public class OrgMemberFinancial : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成员Uin。
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public long? MemberUin{ get; set; }
 
         /// <summary>
         /// 成员名称。
         /// </summary>
-        [JsonProperty("MemberName")]
+        [Newtonsoft.Json.JsonProperty("MemberName")]
         public string MemberName{ get; set; }
 
         /// <summary>
         /// 消耗金额，单位：元。
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public float? TotalCost{ get; set; }
 
         /// <summary>
         /// 占比%。
         /// </summary>
-        [JsonProperty("Ratio")]
+        [Newtonsoft.Json.JsonProperty("Ratio")]
         public string Ratio{ get; set; }
 
 

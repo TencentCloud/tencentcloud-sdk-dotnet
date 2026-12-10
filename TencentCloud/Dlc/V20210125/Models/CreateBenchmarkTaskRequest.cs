@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBenchmarkTaskRequest : AbstractModel
+    public class CreateBenchmarkTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>推理服务Id</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>任务名称（可选，不填则自动生成）</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>每个 Prompt 的平均输入 Token 数</p>
         /// </summary>
-        [JsonProperty("InputTokens")]
+        [Newtonsoft.Json.JsonProperty("InputTokens")]
         public ulong? InputTokens{ get; set; }
 
         /// <summary>
         /// <p>模型输出的最大 Token 数</p>
         /// </summary>
-        [JsonProperty("OutputTokens")]
+        [Newtonsoft.Json.JsonProperty("OutputTokens")]
         public ulong? OutputTokens{ get; set; }
 
         /// <summary>
         /// <p>每秒发送的请求数 (QPS)</p>
         /// </summary>
-        [JsonProperty("RequestsPerSecond")]
+        [Newtonsoft.Json.JsonProperty("RequestsPerSecond")]
         public float? RequestsPerSecond{ get; set; }
 
         /// <summary>
         /// <p>最大同时并发请求数</p>
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public ulong? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// <p>评测使用的 Prompt 总数</p>
         /// </summary>
-        [JsonProperty("TotalPrompts")]
+        [Newtonsoft.Json.JsonProperty("TotalPrompts")]
         public ulong? TotalPrompts{ get; set; }
 
         /// <summary>
         /// <p>是否经 Ingress 网关访问推理服务（默认 true；false 则集群内直连 SVC）</p>
         /// </summary>
-        [JsonProperty("UseGateway")]
+        [Newtonsoft.Json.JsonProperty("UseGateway")]
         public bool? UseGateway{ get; set; }
 
         /// <summary>
         /// <p>ray部署集群Id</p>
         /// </summary>
-        [JsonProperty("DeploymentId")]
+        [Newtonsoft.Json.JsonProperty("DeploymentId")]
         public string DeploymentId{ get; set; }
 
         /// <summary>
         /// <p>apiKey的Id</p>
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
         /// <p>评测容器所在资源包 ID</p>
         /// </summary>
-        [JsonProperty("ResourcePartitionId")]
+        [Newtonsoft.Json.JsonProperty("ResourcePartitionId")]
         public string ResourcePartitionId{ get; set; }
 
         /// <summary>
         /// <p>评测容器所在资源包下的资源组名称</p>
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// <p>评测容器计费项（规格）。仅允许 CPU 计费项。</p>
         /// </summary>
-        [JsonProperty("BillingItem")]
+        [Newtonsoft.Json.JsonProperty("BillingItem")]
         public string BillingItem{ get; set; }
 
         /// <summary>
         /// <p>评测容器计费项规格倍数</p>
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public long? Spec{ get; set; }
 
         /// <summary>
         /// <p>评测路由模型（可选）：基座或 &quot;&lt;基座&gt;:&lt;LoRA Adapter 别名&gt;&quot;，不传默认压测基座</p>
         /// </summary>
-        [JsonProperty("ModelIdentifier")]
+        [Newtonsoft.Json.JsonProperty("ModelIdentifier")]
         public string ModelIdentifier{ get; set; }
 
 

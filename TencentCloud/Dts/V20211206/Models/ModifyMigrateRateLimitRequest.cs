@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMigrateRateLimitRequest : AbstractModel
+    public class ModifyMigrateRateLimitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>迁移任务 Id，可通过<a href="https://cloud.tencent.com/document/product/571/82084">DescribeMigrationJobs</a>接口获取。</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>迁移任务全量导出线程数、有效值为 1-16</p>
         /// </summary>
-        [JsonProperty("DumpThread")]
+        [Newtonsoft.Json.JsonProperty("DumpThread")]
         public long? DumpThread{ get; set; }
 
         /// <summary>
         /// <p>迁移全量导出的 Rps 限制、需要大于 0</p>
         /// </summary>
-        [JsonProperty("DumpRps")]
+        [Newtonsoft.Json.JsonProperty("DumpRps")]
         public long? DumpRps{ get; set; }
 
         /// <summary>
         /// <p>全量导出Bps，单位MB/s，MongoDB专用，上限80</p>
         /// </summary>
-        [JsonProperty("DumpBps")]
+        [Newtonsoft.Json.JsonProperty("DumpBps")]
         public long? DumpBps{ get; set; }
 
         /// <summary>
         /// <p>迁移任务全量导入线程数、有效值为 1-16</p>
         /// </summary>
-        [JsonProperty("LoadThread")]
+        [Newtonsoft.Json.JsonProperty("LoadThread")]
         public long? LoadThread{ get; set; }
 
         /// <summary>
         /// <p>迁移任务增量导入线程数、有效值为 1-128</p>
         /// </summary>
-        [JsonProperty("SinkerThread")]
+        [Newtonsoft.Json.JsonProperty("SinkerThread")]
         public long? SinkerThread{ get; set; }
 
         /// <summary>
         /// <p>全量导入Rps限制</p>
         /// </summary>
-        [JsonProperty("LoadRps")]
+        [Newtonsoft.Json.JsonProperty("LoadRps")]
         public long? LoadRps{ get; set; }
 
         /// <summary>
         /// <p>导入BPS，单位MB/s。目前仅对redis生效，表示目标库单分片流量限制大小</p>
         /// </summary>
-        [JsonProperty("LoadBps")]
+        [Newtonsoft.Json.JsonProperty("LoadBps")]
         public long? LoadBps{ get; set; }
 
         /// <summary>
         /// <p>目标库分片数，目前仅对redis生效</p>
         /// </summary>
-        [JsonProperty("DstShardCount")]
+        [Newtonsoft.Json.JsonProperty("DstShardCount")]
         public long? DstShardCount{ get; set; }
 
         /// <summary>
         /// <p>增量导入Rps，MongoDB专用，上限30000</p>
         /// </summary>
-        [JsonProperty("SinkerRps")]
+        [Newtonsoft.Json.JsonProperty("SinkerRps")]
         public long? SinkerRps{ get; set; }
 
         /// <summary>
         /// <p>增量导入Bps，单位MB/s，MongoDB专用，上限120</p>
         /// </summary>
-        [JsonProperty("SinkerBps")]
+        [Newtonsoft.Json.JsonProperty("SinkerBps")]
         public long? SinkerBps{ get; set; }
 
 

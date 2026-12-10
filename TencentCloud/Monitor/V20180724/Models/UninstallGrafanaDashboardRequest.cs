@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UninstallGrafanaDashboardRequest : AbstractModel
+    public class UninstallGrafanaDashboardRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li>istio</li>
         /// <li>etcd</li>
         /// </summary>
-        [JsonProperty("IntegrationCodes")]
+        [Newtonsoft.Json.JsonProperty("IntegrationCodes")]
         public string[] IntegrationCodes{ get; set; }
 
 

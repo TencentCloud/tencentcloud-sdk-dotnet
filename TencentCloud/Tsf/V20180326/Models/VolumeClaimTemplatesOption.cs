@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolumeClaimTemplatesOption : AbstractModel
+    public class VolumeClaimTemplatesOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// StorageClass名称
         /// </summary>
-        [JsonProperty("StorageClass")]
+        [Newtonsoft.Json.JsonProperty("StorageClass")]
         public string StorageClass{ get; set; }
 
         /// <summary>
         /// 访问模式
         /// </summary>
-        [JsonProperty("AccessModes")]
+        [Newtonsoft.Json.JsonProperty("AccessModes")]
         public string[] AccessModes{ get; set; }
 
         /// <summary>
         /// 卷空间的预占声明
         /// </summary>
-        [JsonProperty("StorageRequest")]
+        [Newtonsoft.Json.JsonProperty("StorageRequest")]
         public long? StorageRequest{ get; set; }
 
 

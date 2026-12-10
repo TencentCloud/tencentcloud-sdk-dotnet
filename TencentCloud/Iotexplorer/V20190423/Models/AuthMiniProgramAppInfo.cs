@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthMiniProgramAppInfo : AbstractModel
+    public class AuthMiniProgramAppInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 小程序APPID
         /// </summary>
-        [JsonProperty("MiniProgramAppId")]
+        [Newtonsoft.Json.JsonProperty("MiniProgramAppId")]
         public string MiniProgramAppId{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 小程序名称
         /// </summary>
-        [JsonProperty("MiniProgramName")]
+        [Newtonsoft.Json.JsonProperty("MiniProgramName")]
         public string MiniProgramName{ get; set; }
 
         /// <summary>
         /// 激活码数
         /// </summary>
-        [JsonProperty("LicenseNum")]
+        [Newtonsoft.Json.JsonProperty("LicenseNum")]
         public long? LicenseNum{ get; set; }
 
         /// <summary>
         /// 应用ID 
         /// </summary>
-        [JsonProperty("IotAppId")]
+        [Newtonsoft.Json.JsonProperty("IotAppId")]
         public string IotAppId{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("IotAppName")]
+        [Newtonsoft.Json.JsonProperty("IotAppName")]
         public string IotAppName{ get; set; }
 
 

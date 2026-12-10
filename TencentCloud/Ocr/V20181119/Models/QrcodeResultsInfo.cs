@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QrcodeResultsInfo : AbstractModel
+    public class QrcodeResultsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,19 +30,19 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// DataMatrix：DATA_MATRIX
         /// 小程序码：WX_CODE
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// 二维码/条形码包含的地址
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 二维码/条形码坐标
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public QrcodePositionObj Position{ get; set; }
 
 

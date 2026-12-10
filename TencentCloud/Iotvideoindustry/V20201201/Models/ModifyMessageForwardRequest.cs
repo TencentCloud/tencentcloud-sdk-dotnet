@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMessageForwardRequest : AbstractModel
+    public class ModifyMessageForwardRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置ID
         /// </summary>
-        [JsonProperty("IntId")]
+        [Newtonsoft.Json.JsonProperty("IntId")]
         public long? IntId{ get; set; }
 
         /// <summary>
         /// json数组， 转发类型 1: 告警 2:GPS
         /// </summary>
-        [JsonProperty("MessageType")]
+        [Newtonsoft.Json.JsonProperty("MessageType")]
         public string MessageType{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Chdfs.V20190718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifeCycleRule : AbstractModel
+    public class LifeCycleRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生命周期规则ID
         /// </summary>
-        [JsonProperty("LifeCycleRuleId")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleRuleId")]
         public ulong? LifeCycleRuleId{ get; set; }
 
         /// <summary>
         /// 生命周期规则名称
         /// </summary>
-        [JsonProperty("LifeCycleRuleName")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleRuleName")]
         public string LifeCycleRuleName{ get; set; }
 
         /// <summary>
         /// 生命周期规则路径（目录或文件）
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 生命周期规则转换列表
         /// </summary>
-        [JsonProperty("Transitions")]
+        [Newtonsoft.Json.JsonProperty("Transitions")]
         public Transition[] Transitions{ get; set; }
 
         /// <summary>
         /// 生命周期规则状态（1：打开；2：关闭）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

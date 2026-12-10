@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlgDetectRule : AbstractModel
+    public class AlgDetectRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则id。
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// 规则名。
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 规则开关。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 自定义规则。
         /// </summary>
-        [JsonProperty("AlgConditions")]
+        [Newtonsoft.Json.JsonProperty("AlgConditions")]
         public AclCondition[] AlgConditions{ get; set; }
 
         /// <summary>
         /// Cookie校验和会话行为分析。
         /// </summary>
-        [JsonProperty("AlgDetectSession")]
+        [Newtonsoft.Json.JsonProperty("AlgDetectSession")]
         public AlgDetectSession AlgDetectSession{ get; set; }
 
         /// <summary>
         /// 客户端行为校验。
         /// </summary>
-        [JsonProperty("AlgDetectJS")]
+        [Newtonsoft.Json.JsonProperty("AlgDetectJS")]
         public AlgDetectJS[] AlgDetectJS{ get; set; }
 
         /// <summary>
         /// 更新时间。仅出参使用。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

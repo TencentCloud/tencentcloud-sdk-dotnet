@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IDCardConfig : AbstractModel
+    public class IDCardConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 复印件告警，默认为false
         /// </summary>
-        [JsonProperty("CopyWarn")]
+        [Newtonsoft.Json.JsonProperty("CopyWarn")]
         public bool? CopyWarn{ get; set; }
 
         /// <summary>
         /// 边框和框内遮挡告警，默认为false
         /// </summary>
-        [JsonProperty("BorderCheckWarn")]
+        [Newtonsoft.Json.JsonProperty("BorderCheckWarn")]
         public bool? BorderCheckWarn{ get; set; }
 
         /// <summary>
         /// 翻拍告警，默认为false
         /// </summary>
-        [JsonProperty("ReshootWarn")]
+        [Newtonsoft.Json.JsonProperty("ReshootWarn")]
         public bool? ReshootWarn{ get; set; }
 
         /// <summary>
         /// 疑似存在PS痕迹告警，默认为false
         /// </summary>
-        [JsonProperty("DetectPsWarn")]
+        [Newtonsoft.Json.JsonProperty("DetectPsWarn")]
         public bool? DetectPsWarn{ get; set; }
 
         /// <summary>
         /// 临时身份证告警，默认为false
         /// </summary>
-        [JsonProperty("TempIdWarn")]
+        [Newtonsoft.Json.JsonProperty("TempIdWarn")]
         public bool? TempIdWarn{ get; set; }
 
         /// <summary>
         /// 身份证有效日期不合法告警，默认为false
         /// </summary>
-        [JsonProperty("InvalidDateWarn")]
+        [Newtonsoft.Json.JsonProperty("InvalidDateWarn")]
         public bool? InvalidDateWarn{ get; set; }
 
         /// <summary>
         /// 是否开启反光检测，默认为false
         /// </summary>
-        [JsonProperty("ReflectWarn")]
+        [Newtonsoft.Json.JsonProperty("ReflectWarn")]
         public bool? ReflectWarn{ get; set; }
 
         /// <summary>
         /// 是否开启头像剪切
         /// </summary>
-        [JsonProperty("CropPortrait")]
+        [Newtonsoft.Json.JsonProperty("CropPortrait")]
         public bool? CropPortrait{ get; set; }
 
 

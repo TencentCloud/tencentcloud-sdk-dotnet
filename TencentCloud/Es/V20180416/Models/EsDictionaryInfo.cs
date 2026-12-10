@@ -17,69 +17,67 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EsDictionaryInfo : AbstractModel
+    public class EsDictionaryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 启用词词典列表
         /// </summary>
-        [JsonProperty("MainDict")]
+        [Newtonsoft.Json.JsonProperty("MainDict")]
         public DictInfo[] MainDict{ get; set; }
 
         /// <summary>
         /// 停用词词典列表
         /// </summary>
-        [JsonProperty("Stopwords")]
+        [Newtonsoft.Json.JsonProperty("Stopwords")]
         public DictInfo[] Stopwords{ get; set; }
 
         /// <summary>
         /// QQ分词词典列表
         /// </summary>
-        [JsonProperty("QQDict")]
+        [Newtonsoft.Json.JsonProperty("QQDict")]
         public DictInfo[] QQDict{ get; set; }
 
         /// <summary>
         /// 同义词词典列表
         /// </summary>
-        [JsonProperty("Synonym")]
+        [Newtonsoft.Json.JsonProperty("Synonym")]
         public DictInfo[] Synonym{ get; set; }
 
         /// <summary>
         /// 更新词典类型
         /// </summary>
-        [JsonProperty("UpdateType")]
+        [Newtonsoft.Json.JsonProperty("UpdateType")]
         public string UpdateType{ get; set; }
 
         /// <summary>
         /// ansj启用词词典列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnsjMain")]
+        [Newtonsoft.Json.JsonProperty("AnsjMain")]
         public DictInfo[] AnsjMain{ get; set; }
 
         /// <summary>
         /// ansj停用词词典列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnsjStop")]
+        [Newtonsoft.Json.JsonProperty("AnsjStop")]
         public DictInfo[] AnsjStop{ get; set; }
 
         /// <summary>
         /// ansj歧义词库列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnsjAmbiguity")]
+        [Newtonsoft.Json.JsonProperty("AnsjAmbiguity")]
         public DictInfo[] AnsjAmbiguity{ get; set; }
 
         /// <summary>
         /// ansj同义词词典列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnsjSynonyms")]
+        [Newtonsoft.Json.JsonProperty("AnsjSynonyms")]
         public DictInfo[] AnsjSynonyms{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveDomainPlayInfoListResponse : AbstractModel
+    public class DescribeLiveDomainPlayInfoListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据时间，格式为yyyy-mm-dd HH:MM:SS。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 实时总带宽。
         /// </summary>
-        [JsonProperty("TotalBandwidth")]
+        [Newtonsoft.Json.JsonProperty("TotalBandwidth")]
         public float? TotalBandwidth{ get; set; }
 
         /// <summary>
         /// 实时总流量。
         /// </summary>
-        [JsonProperty("TotalFlux")]
+        [Newtonsoft.Json.JsonProperty("TotalFlux")]
         public float? TotalFlux{ get; set; }
 
         /// <summary>
         /// 总请求数。
         /// </summary>
-        [JsonProperty("TotalRequest")]
+        [Newtonsoft.Json.JsonProperty("TotalRequest")]
         public ulong? TotalRequest{ get; set; }
 
         /// <summary>
         /// 实时总连接数。
         /// </summary>
-        [JsonProperty("TotalOnline")]
+        [Newtonsoft.Json.JsonProperty("TotalOnline")]
         public ulong? TotalOnline{ get; set; }
 
         /// <summary>
         /// 分域名的数据情况。
         /// </summary>
-        [JsonProperty("DomainInfoList")]
+        [Newtonsoft.Json.JsonProperty("DomainInfoList")]
         public DomainInfoList[] DomainInfoList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

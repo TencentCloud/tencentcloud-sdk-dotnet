@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckpointMountInfo : AbstractModel
+    public class CheckpointMountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>存储类型：COS / CFS / CFS_TURBO / GOOSEFS</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>容器内挂载路径</p>
         /// </summary>
-        [JsonProperty("MountPath")]
+        [Newtonsoft.Json.JsonProperty("MountPath")]
         public string MountPath{ get; set; }
 
         /// <summary>
         /// <p>COS key 前缀 或 CFS/GooseFS 子路径</p>
         /// </summary>
-        [JsonProperty("VolumeSubPath")]
+        [Newtonsoft.Json.JsonProperty("VolumeSubPath")]
         public string VolumeSubPath{ get; set; }
 
         /// <summary>
         /// <p>实际访问的 COS bucket</p>
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// <p>COS region</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>是否平台托管桶（影响凭证选择）</p>
         /// </summary>
-        [JsonProperty("PlatformManaged")]
+        [Newtonsoft.Json.JsonProperty("PlatformManaged")]
         public bool? PlatformManaged{ get; set; }
 
         /// <summary>
         /// <p>快照在平台 COS 桶中的 key（仅 CFS/GooseFS 有值）</p>
         /// </summary>
-        [JsonProperty("SnapshotKey")]
+        [Newtonsoft.Json.JsonProperty("SnapshotKey")]
         public string SnapshotKey{ get; set; }
 
 

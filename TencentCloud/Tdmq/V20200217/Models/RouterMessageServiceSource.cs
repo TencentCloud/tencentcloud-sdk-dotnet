@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RouterMessageServiceSource : AbstractModel
+    public class RouterMessageServiceSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>access key</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// <p>mns接入点。<br>需要和router内网联通，一般是公网接入点</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
         /// <p>mns queue名字。<br>可以在https://mns.console.aliyun.com/region/cn-shenzhen/queues 看到</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// <p>secret key</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// <p>是否自动解码mns body。<br>ON：自动解码，复制后的消息内容为解码后的明文。<br>OFF：不用解码，保持Mns消息体原始状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableDecodeBody")]
+        [Newtonsoft.Json.JsonProperty("EnableDecodeBody")]
         public string EnableDecodeBody{ get; set; }
 
         /// <summary>
         /// <p>mns消费并发数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceConsumeConcurrentThreadCount")]
+        [Newtonsoft.Json.JsonProperty("SourceConsumeConcurrentThreadCount")]
         public long? SourceConsumeConcurrentThreadCount{ get; set; }
 
         /// <summary>
         /// <p>过滤时间戳，毫秒级时间戳</p>
         /// </summary>
-        [JsonProperty("FilterFromTimestampMs")]
+        [Newtonsoft.Json.JsonProperty("FilterFromTimestampMs")]
         public long? FilterFromTimestampMs{ get; set; }
 
 

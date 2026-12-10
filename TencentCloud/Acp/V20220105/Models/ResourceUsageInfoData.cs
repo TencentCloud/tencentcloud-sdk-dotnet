@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Acp.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceUsageInfoData : AbstractModel
+    public class ResourceUsageInfoData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源计费项名称
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 资源总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 未使用资源数
         /// </summary>
-        [JsonProperty("UnusedCount")]
+        [Newtonsoft.Json.JsonProperty("UnusedCount")]
         public long? UnusedCount{ get; set; }
 
 

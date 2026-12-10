@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaticStoreInfo : AbstractModel
+    public class StaticStoreInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 静态域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CdnDomain")]
+        [Newtonsoft.Json.JsonProperty("CdnDomain")]
         public string CdnDomain{ get; set; }
 
         /// <summary>
         /// COS桶
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// cos区域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Regoin")]
+        [Newtonsoft.Json.JsonProperty("Regoin")]
         [System.Obsolete]
         public string Regoin{ get; set; }
 
@@ -57,14 +55,14 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// 资源状态:init(初始化)/process(处理中)/online(上线)/destroying(销毁中)/offline(下线))
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 地域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

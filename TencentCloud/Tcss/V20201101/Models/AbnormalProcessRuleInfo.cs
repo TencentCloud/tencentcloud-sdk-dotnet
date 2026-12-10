@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalProcessRuleInfo : AbstractModel
+    public class AbnormalProcessRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户策略的子策略数组
         /// </summary>
-        [JsonProperty("ChildRules")]
+        [Newtonsoft.Json.JsonProperty("ChildRules")]
         public AbnormalProcessChildRuleInfo[] ChildRules{ get; set; }
 
         /// <summary>
         /// 生效镜像id，空数组代表全部镜像
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
         /// <summary>
         /// true:策略启用，false:策略禁用
         /// </summary>
-        [JsonProperty("IsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsEnable")]
         public bool? IsEnable{ get; set; }
 
         /// <summary>
         /// 策略名字
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 是否是系统默认策略
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// 是否为全部镜像规则。true表示对所有镜像生效
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public bool? IsGlobal{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 系统策略的子策略数组
         /// </summary>
-        [JsonProperty("SystemChildRules")]
+        [Newtonsoft.Json.JsonProperty("SystemChildRules")]
         public AbnormalProcessSystemChildRuleInfo[] SystemChildRules{ get; set; }
 
 

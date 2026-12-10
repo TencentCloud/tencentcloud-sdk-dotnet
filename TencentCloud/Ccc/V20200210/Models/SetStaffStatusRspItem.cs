@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetStaffStatusRspItem : AbstractModel
+    public class SetStaffStatusRspItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 座席账号
         /// </summary>
-        [JsonProperty("StaffUserId")]
+        [Newtonsoft.Json.JsonProperty("StaffUserId")]
         public string StaffUserId{ get; set; }
 
         /// <summary>
         /// 错误码，参考协议整体错误码
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 当前状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 当前状态如果是小休，这里是原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 之前状态
         /// </summary>
-        [JsonProperty("PreviousStatus")]
+        [Newtonsoft.Json.JsonProperty("PreviousStatus")]
         public string PreviousStatus{ get; set; }
 
         /// <summary>
         /// 之前状态如果是小休，这里是原因
         /// </summary>
-        [JsonProperty("PreviousReason")]
+        [Newtonsoft.Json.JsonProperty("PreviousReason")]
         public string PreviousReason{ get; set; }
 
 

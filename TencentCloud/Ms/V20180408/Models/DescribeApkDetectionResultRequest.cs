@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApkDetectionResultRequest : AbstractModel
+    public class DescribeApkDetectionResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 软件包的下载链接
         /// </summary>
-        [JsonProperty("ApkUrl")]
+        [Newtonsoft.Json.JsonProperty("ApkUrl")]
         public string ApkUrl{ get; set; }
 
         /// <summary>
         /// 软件包的md5值，具有唯一性。腾讯APK云检测服务会根据md5值来判断该包是否为库中已收集的样本，已存在，则返回检测结果，反之，需要一定时间检测该样本。
         /// </summary>
-        [JsonProperty("ApkMd5")]
+        [Newtonsoft.Json.JsonProperty("ApkMd5")]
         public string ApkMd5{ get; set; }
 
 

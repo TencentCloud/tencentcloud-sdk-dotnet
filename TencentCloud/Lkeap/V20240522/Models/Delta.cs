@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Delta : AbstractModel
+    public class Delta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色名称。
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 内容详情。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 思维链内容。 ReasoningConent参数仅支持出参，且只有deepseek-r1模型会返回。
         /// </summary>
-        [JsonProperty("ReasoningContent")]
+        [Newtonsoft.Json.JsonProperty("ReasoningContent")]
         public string ReasoningContent{ get; set; }
 
 

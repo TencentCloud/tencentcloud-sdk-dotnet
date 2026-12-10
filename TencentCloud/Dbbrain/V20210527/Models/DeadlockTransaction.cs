@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeadlockTransaction : AbstractModel
+    public class DeadlockTransaction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>事务最终状态。Rollback（被回滚，对应 IsVictim=true）/ Normal（正常，对应 IsVictim=false）/ Unknown（无 victim 信息）。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>SQL Server 引擎内的事务 ID。同实例短期内唯一。与 Auxiliary 记录里的 transaction_id 对齐。</p>
         /// </summary>
-        [JsonProperty("TransactionId")]
+        [Newtonsoft.Json.JsonProperty("TransactionId")]
         public string TransactionId{ get; set; }
 
         /// <summary>
         /// <p>本事务是否为牺牲事务。true 表示 SQL Server 已回滚该事务；false 表示正常提交；null 表示 XML 缺 VictimProcessIds 无法判定。</p>
         /// </summary>
-        [JsonProperty("IsVictim")]
+        [Newtonsoft.Json.JsonProperty("IsVictim")]
         public bool? IsVictim{ get; set; }
 
         /// <summary>
         /// <p>该事务下的进程/会话列表。并行计划下同一事务可能包含多个 worker（SessionId 相同 ExecutionContextId 不同）。</p>
         /// </summary>
-        [JsonProperty("Sessions")]
+        [Newtonsoft.Json.JsonProperty("Sessions")]
         public DeadlockSession[] Sessions{ get; set; }
 
 

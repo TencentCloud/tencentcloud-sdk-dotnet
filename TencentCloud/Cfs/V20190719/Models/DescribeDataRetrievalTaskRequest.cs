@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataRetrievalTaskRequest : AbstractModel
+    public class DescribeDataRetrievalTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>开始时间。须早于 EndTime ，仅支持查询最近3个月内的任务数据</p><p>参数格式：2024-11-19 10:15:37</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间。须晚于 StartTime ，仅支持查询最近3个月内的任务数据。</p><p>参数格式：2024-10-  19 10:15:37</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>数据检索ID示例值：dataretrieval-123456</p>
         /// </summary>
-        [JsonProperty("DataRetrievalId")]
+        [Newtonsoft.Json.JsonProperty("DataRetrievalId")]
         public string DataRetrievalId{ get; set; }
 
         /// <summary>
         /// <p>分页的偏移量，默认值为0。 示例值：0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>分页单页限制数目，默认值为20，最大值100。 示例值：20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>DataRetrievalTaskID按照【数据检索任务id】进行过滤。类型：String</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

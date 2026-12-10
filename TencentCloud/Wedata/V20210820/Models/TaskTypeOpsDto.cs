@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskTypeOpsDto : AbstractModel
+    public class TaskTypeOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务类型描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeDesc")]
+        [Newtonsoft.Json.JsonProperty("TypeDesc")]
         public string TypeDesc{ get; set; }
 
         /// <summary>
         /// 任务类型id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeId")]
+        [Newtonsoft.Json.JsonProperty("TypeId")]
         public long? TypeId{ get; set; }
 
         /// <summary>
         /// 任务类型归类
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeSort")]
+        [Newtonsoft.Json.JsonProperty("TypeSort")]
         public string TypeSort{ get; set; }
 
 

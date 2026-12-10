@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskFLowVar : AbstractModel
+    public class TaskFLowVar : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 变量ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VarId")]
+        [Newtonsoft.Json.JsonProperty("VarId")]
         public string VarId{ get; set; }
 
         /// <summary>
         /// 变量名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VarName")]
+        [Newtonsoft.Json.JsonProperty("VarName")]
         public string VarName{ get; set; }
 
         /// <summary>
         /// 变量描述（默认为"-"）
         /// </summary>
-        [JsonProperty("VarDesc")]
+        [Newtonsoft.Json.JsonProperty("VarDesc")]
         public string VarDesc{ get; set; }
 
         /// <summary>
         /// 变量类型 (STRING,INT,FLOAT,BOOL,OBJECT,ARRAY_STRING,ARRAY_INT,ARRAY_FLOAT,ARRAY_BOOL,ARRAY_OBJECT,FILE,DOCUMENT,IMAGE,AUDIO)
         /// </summary>
-        [JsonProperty("VarType")]
+        [Newtonsoft.Json.JsonProperty("VarType")]
         public string VarType{ get; set; }
 
         /// <summary>
         /// 自定义变量默认值
         /// </summary>
-        [JsonProperty("VarDefaultValue")]
+        [Newtonsoft.Json.JsonProperty("VarDefaultValue")]
         public string VarDefaultValue{ get; set; }
 
         /// <summary>
         /// 自定义变量文件默认名称
         /// </summary>
-        [JsonProperty("VarDefaultFileName")]
+        [Newtonsoft.Json.JsonProperty("VarDefaultFileName")]
         public string VarDefaultFileName{ get; set; }
 
         /// <summary>
         /// 变量类型
         /// </summary>
-        [JsonProperty("VarModuleType")]
+        [Newtonsoft.Json.JsonProperty("VarModuleType")]
         public ulong? VarModuleType{ get; set; }
 
 

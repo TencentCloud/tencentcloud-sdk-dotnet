@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyGroupListRequest : AbstractModel
+    public class DescribePolicyGroupListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>固定值，为&quot;monitor&quot;</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>分页参数，每页返回的数量，取值1~100</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页参数，页偏移量，从0开始计数</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>按策略名搜索</p>
         /// </summary>
-        [JsonProperty("Like")]
+        [Newtonsoft.Json.JsonProperty("Like")]
         public string Like{ get; set; }
 
         /// <summary>
         /// <p>实例分组id</p>
         /// </summary>
-        [JsonProperty("InstanceGroupId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupId")]
         public long? InstanceGroupId{ get; set; }
 
         /// <summary>
         /// <p>按更新时间排序, asc 或者 desc</p>
         /// </summary>
-        [JsonProperty("UpdateTimeOrder")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimeOrder")]
         public string UpdateTimeOrder{ get; set; }
 
         /// <summary>
         /// <p>项目id列表</p>
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public long?[] ProjectIds{ get; set; }
 
         /// <summary>
         /// <p>告警策略类型列表</p>
         /// </summary>
-        [JsonProperty("ViewNames")]
+        [Newtonsoft.Json.JsonProperty("ViewNames")]
         public string[] ViewNames{ get; set; }
 
         /// <summary>
         /// <p>是否过滤无接收人策略组, 1表示过滤, 0表示不过滤</p>
         /// </summary>
-        [JsonProperty("FilterUnuseReceiver")]
+        [Newtonsoft.Json.JsonProperty("FilterUnuseReceiver")]
         public long? FilterUnuseReceiver{ get; set; }
 
         /// <summary>
         /// <p>过滤条件, 接收组列表</p>
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public string[] Receivers{ get; set; }
 
         /// <summary>
         /// <p>过滤条件, 接收人列表</p>
         /// </summary>
-        [JsonProperty("ReceiverUserList")]
+        [Newtonsoft.Json.JsonProperty("ReceiverUserList")]
         public string[] ReceiverUserList{ get; set; }
 
         /// <summary>
         /// <p>维度组合字段(json字符串), 例如[[{&quot;name&quot;:&quot;unInstanceId&quot;,&quot;value&quot;:&quot;ins-6e4b2aaa&quot;}]]</p>
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string Dimensions{ get; set; }
 
         /// <summary>
         /// <p>模板策略组id, 多个id用逗号分隔</p>
         /// </summary>
-        [JsonProperty("ConditionTempGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConditionTempGroupId")]
         public string ConditionTempGroupId{ get; set; }
 
         /// <summary>
         /// <p>过滤条件, 接收人或者接收组, user表示接收人, group表示接收组</p>
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
         /// <p>过滤条件，告警策略是否已启动或停止</p>
         /// </summary>
-        [JsonProperty("IsOpen")]
+        [Newtonsoft.Json.JsonProperty("IsOpen")]
         public bool? IsOpen{ get; set; }
 
 

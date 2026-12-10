@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiffConfigItem : AbstractModel
+    public class DiffConfigItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配置项 Key<br>MinNum 最小副本数<br>MaxNum 最大副本数<br>PolicyDetails 扩缩容策略<br>AccessTypes 访问类型<br>TimerScale 定时扩缩容<br>InternalAccess 内网访问<br>OperationMode 运行模式 noScale | condScale | alwaysScale | custom ｜ manualScale<br>SessionAffinity 会话亲和性 open | close<br>CpuSpecs cpu 规格<br>MemSpecs mem规格<br>EnvParam 环境变量<br>LogPath 日志采集路径<br>Port 端口<br>Dockerfile dockerfile 文件名<br>BuildDir 目标目录<br>Tag 服务标签<br>LogType 日志类型 none | default | custom<br>LogSetId 日志集Id<br>LogTopicId 日志主题ID<br>LogParseType 日志解析类型 json ｜ line<br>EntryPoint entrypoint 命令<br>Cmd cmd命令<br>VpcConf 网络信息</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>字符串类型配置项值<br>InternalAccess、OperationMode、SessionAffinity、EnvParam、LogPath、Dockerfile、BuildDir、Tag、LogType、LogSetId、LogTopicId、LogParseType</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>int 类型配置项值<br>MinNum、MaxNum、Port</p>
         /// </summary>
-        [JsonProperty("IntValue")]
+        [Newtonsoft.Json.JsonProperty("IntValue")]
         public long? IntValue{ get; set; }
 
         /// <summary>
         /// <p>bool 类型配置项值</p>
         /// </summary>
-        [JsonProperty("BoolValue")]
+        [Newtonsoft.Json.JsonProperty("BoolValue")]
         public bool? BoolValue{ get; set; }
 
         /// <summary>
         /// <p>浮点型配置项值<br>CpuSpecs、MemSpecs</p>
         /// </summary>
-        [JsonProperty("FloatValue")]
+        [Newtonsoft.Json.JsonProperty("FloatValue")]
         public float? FloatValue{ get; set; }
 
         /// <summary>
         /// <p>字符串数组配置项值<br>AccessTypes，EntryPoint，Cmd</p>
         /// </summary>
-        [JsonProperty("ArrayValue")]
+        [Newtonsoft.Json.JsonProperty("ArrayValue")]
         public string[] ArrayValue{ get; set; }
 
         /// <summary>
         /// <p>扩缩容策略配置项值</p>
         /// </summary>
-        [JsonProperty("PolicyDetails")]
+        [Newtonsoft.Json.JsonProperty("PolicyDetails")]
         public HpaPolicy[] PolicyDetails{ get; set; }
 
         /// <summary>
         /// <p>定时扩缩容配置项值</p>
         /// </summary>
-        [JsonProperty("TimerScale")]
+        [Newtonsoft.Json.JsonProperty("TimerScale")]
         public TimerScale[] TimerScale{ get; set; }
 
         /// <summary>
         /// <p>配置内网访问时网络信息</p>
         /// </summary>
-        [JsonProperty("VpcConf")]
+        [Newtonsoft.Json.JsonProperty("VpcConf")]
         public VpcConf VpcConf{ get; set; }
 
         /// <summary>
         /// <p>存储配置信息</p>
         /// </summary>
-        [JsonProperty("VolumesConf")]
+        [Newtonsoft.Json.JsonProperty("VolumesConf")]
         public VolumeConf[] VolumesConf{ get; set; }
 
         /// <summary>
         /// <p>公网访问配置</p>
         /// </summary>
-        [JsonProperty("PublicNetConf")]
+        [Newtonsoft.Json.JsonProperty("PublicNetConf")]
         public PublicNetConf PublicNetConf{ get; set; }
 
 

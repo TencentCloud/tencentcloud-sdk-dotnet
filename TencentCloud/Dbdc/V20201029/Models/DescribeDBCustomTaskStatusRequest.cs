@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBCustomTaskStatusRequest : AbstractModel
+    public class DescribeDBCustomTaskStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DB Custom 任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
 

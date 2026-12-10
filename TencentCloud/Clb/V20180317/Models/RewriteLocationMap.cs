@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RewriteLocationMap : AbstractModel
+    public class RewriteLocationMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源转发规则ID
         /// </summary>
-        [JsonProperty("SourceLocationId")]
+        [Newtonsoft.Json.JsonProperty("SourceLocationId")]
         public string SourceLocationId{ get; set; }
 
         /// <summary>
         /// 重定向目标转发规则的ID
         /// </summary>
-        [JsonProperty("TargetLocationId")]
+        [Newtonsoft.Json.JsonProperty("TargetLocationId")]
         public string TargetLocationId{ get; set; }
 
         /// <summary>
         /// 重定向状态码，可取值301,302,307
         /// </summary>
-        [JsonProperty("RewriteCode")]
+        [Newtonsoft.Json.JsonProperty("RewriteCode")]
         public long? RewriteCode{ get; set; }
 
         /// <summary>
         /// 重定向是否携带匹配的url，配置RewriteCode时必填
         /// </summary>
-        [JsonProperty("TakeUrl")]
+        [Newtonsoft.Json.JsonProperty("TakeUrl")]
         public bool? TakeUrl{ get; set; }
 
         /// <summary>
         /// 源转发的域名，必须是SourceLocationId对应的域名，配置RewriteCode时必填
         /// </summary>
-        [JsonProperty("SourceDomain")]
+        [Newtonsoft.Json.JsonProperty("SourceDomain")]
         public string SourceDomain{ get; set; }
 
 

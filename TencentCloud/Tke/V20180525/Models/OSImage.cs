@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OSImage : AbstractModel
+    public class OSImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>os聚合名称</p>
         /// </summary>
-        [JsonProperty("SeriesName")]
+        [Newtonsoft.Json.JsonProperty("SeriesName")]
         public string SeriesName{ get; set; }
 
         /// <summary>
         /// <p>os别名</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>os名称</p>
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// <p>操作系统类型(分为定制和非定制，取值分别为:DOCKER_CUSTOMIZE、GENERAL)</p>
         /// </summary>
-        [JsonProperty("OsCustomizeType")]
+        [Newtonsoft.Json.JsonProperty("OsCustomizeType")]
         public string OsCustomizeType{ get; set; }
 
         /// <summary>
         /// <p>os是否下线(online表示在线,offline表示下线)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>镜像id</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>架构</p>
         /// </summary>
-        [JsonProperty("Arch")]
+        [Newtonsoft.Json.JsonProperty("Arch")]
         public string Arch{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListDataSaEventPub : AbstractModel
+    public class ListDataSaEventPub : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 安全事件1级分类
         /// </summary>
-        [JsonProperty("EventType1")]
+        [Newtonsoft.Json.JsonProperty("EventType1")]
         public long? EventType1{ get; set; }
 
         /// <summary>
         /// 安全事件2级分类
         /// </summary>
-        [JsonProperty("EventType2")]
+        [Newtonsoft.Json.JsonProperty("EventType2")]
         public long? EventType2{ get; set; }
 
         /// <summary>
         /// 安全事件名称
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 安全事件状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 攻击源ip
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string SrcIp{ get; set; }
 
         /// <summary>
         /// 攻击目标ip
         /// </summary>
-        [JsonProperty("DstIp")]
+        [Newtonsoft.Json.JsonProperty("DstIp")]
         public string DstIp{ get; set; }
 
         /// <summary>
         /// 攻击目标端口
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public long? DstPort{ get; set; }
 
         /// <summary>
         /// 受影响资产
         /// </summary>
-        [JsonProperty("Asset")]
+        [Newtonsoft.Json.JsonProperty("Asset")]
         public string Asset{ get; set; }
 
         /// <summary>
         /// 私有字段和公有字段映射的原始采集数据唯一标识的MD5值
         /// </summary>
-        [JsonProperty("OldIdMd5")]
+        [Newtonsoft.Json.JsonProperty("OldIdMd5")]
         public string OldIdMd5{ get; set; }
 
 

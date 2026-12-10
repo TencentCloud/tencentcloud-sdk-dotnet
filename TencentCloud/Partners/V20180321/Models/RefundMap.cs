@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefundMap : AbstractModel
+    public class RefundMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 退款单关联的原始子订单号
         /// </summary>
-        [JsonProperty("DealName")]
+        [Newtonsoft.Json.JsonProperty("DealName")]
         public string DealName{ get; set; }
 
         /// <summary>
         /// 退款金额，单位分
         /// </summary>
-        [JsonProperty("RefundAmount")]
+        [Newtonsoft.Json.JsonProperty("RefundAmount")]
         public long? RefundAmount{ get; set; }
 
 

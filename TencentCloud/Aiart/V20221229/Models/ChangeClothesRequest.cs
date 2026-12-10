@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Aiart.V20221229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChangeClothesRequest : AbstractModel
+    public class ChangeClothesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// 2、建议上传3:4比例的图片，生成效果更佳。
         /// 3、建议模特图片中的原始服装和更换后的服装类别一致，或原始服装在身体上的覆盖范围小于等于更换后的服装（例如需要给模特换上短裤，则原始模特图片中也建议穿短裤，不建议穿长裤），否则会影响人像生成效果。
         /// </summary>
-        [JsonProperty("ModelUrl")]
+        [Newtonsoft.Json.JsonProperty("ModelUrl")]
         public string ModelUrl{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// 输入要求：
         /// 建议上传服装完整的正面平铺图片，仅包含1个服装主体，服装类型支持上衣、下装、连衣裙，三选一。算法将根据输入的图片，结合服装图片给模特换装。
         /// </summary>
-        [JsonProperty("ClothesUrl")]
+        [Newtonsoft.Json.JsonProperty("ClothesUrl")]
         public string ClothesUrl{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// Lower-body：下装
         /// Dress：连衣裙
         /// </summary>
-        [JsonProperty("ClothesType")]
+        [Newtonsoft.Json.JsonProperty("ClothesType")]
         public string ClothesType{ get; set; }
 
         /// <summary>
@@ -61,21 +59,21 @@ namespace TencentCloud.Aiart.V20221229.Models
         /// 其他数值：默认按1处理。
         /// 建议您使用显著标识来提示结果图使用了 AI 绘画技术，是 AI 生成的图片。
         /// </summary>
-        [JsonProperty("LogoAdd")]
+        [Newtonsoft.Json.JsonProperty("LogoAdd")]
         public long? LogoAdd{ get; set; }
 
         /// <summary>
         /// 标识内容设置。
         /// 默认在生成结果图右下角添加“图片由 AI 生成”字样，您可根据自身需要替换为其他的标识图片。
         /// </summary>
-        [JsonProperty("LogoParam")]
+        [Newtonsoft.Json.JsonProperty("LogoParam")]
         public LogoParam LogoParam{ get; set; }
 
         /// <summary>
         /// 返回图像方式（base64 或 url) ，二选一，默认为 base64。url 有效期为1小时。
         /// 生成图分辨率较大时建议选择 url，使用 base64 可能因图片过大导致返回失败。
         /// </summary>
-        [JsonProperty("RspImgType")]
+        [Newtonsoft.Json.JsonProperty("RspImgType")]
         public string RspImgType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Soe.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeywordEvaluateResponse : AbstractModel
+    public class KeywordEvaluateResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关键词得分
         /// </summary>
-        [JsonProperty("KeywordScores")]
+        [Newtonsoft.Json.JsonProperty("KeywordScores")]
         public KeywordScore[] KeywordScores{ get; set; }
 
         /// <summary>
         /// 语音段唯一标识，一段完整语音使用一个SessionId，不同语音段的评测需要使用不同的SessionId。一般使用uuid(通用唯一识别码)来作为它的值，要尽量保证SessionId的唯一性。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

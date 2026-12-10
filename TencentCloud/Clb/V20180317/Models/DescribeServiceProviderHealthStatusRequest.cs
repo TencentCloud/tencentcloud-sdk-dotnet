@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServiceProviderHealthStatusRequest : AbstractModel
+    public class DescribeServiceProviderHealthStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>BYOK的ID</p>
         /// </summary>
-        [JsonProperty("ServiceProviderId")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviderId")]
         public string ServiceProviderId{ get; set; }
 
         /// <summary>
         /// <p>本次查询的限制数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>本次查询翻页的偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

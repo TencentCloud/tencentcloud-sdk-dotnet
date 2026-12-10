@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOnlineDDLJobResponse : AbstractModel
+    public class DescribeOnlineDDLJobResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务状态。0：成功；1：失败；大于1：进行中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 任务进度百分比
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public long? Process{ get; set; }
 
         /// <summary>
         /// 错误信息或提示信息
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 各分片DDL执行详情
         /// </summary>
-        [JsonProperty("DDLDetails")]
+        [Newtonsoft.Json.JsonProperty("DDLDetails")]
         public DDLDetail[] DDLDetails{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

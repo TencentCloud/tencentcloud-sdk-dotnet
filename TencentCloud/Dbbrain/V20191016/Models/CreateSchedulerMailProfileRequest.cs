@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSchedulerMailProfileRequest : AbstractModel
+    public class CreateSchedulerMailProfileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 取值范围1-7，分别代表周一至周日。
         /// </summary>
-        [JsonProperty("WeekConfiguration")]
+        [Newtonsoft.Json.JsonProperty("WeekConfiguration")]
         public long?[] WeekConfiguration{ get; set; }
 
         /// <summary>
         /// 邮件配置内容。
         /// </summary>
-        [JsonProperty("ProfileInfo")]
+        [Newtonsoft.Json.JsonProperty("ProfileInfo")]
         public ProfileInfo ProfileInfo{ get; set; }
 
         /// <summary>
         /// 配置名称，需要保持唯一性，定期生成邮件配置命名格式："scheduler_" + {instanceId}，如"scheduler_cdb-test"。
         /// </summary>
-        [JsonProperty("ProfileName")]
+        [Newtonsoft.Json.JsonProperty("ProfileName")]
         public string ProfileName{ get; set; }
 
         /// <summary>
         /// 配置订阅的实例ID。可通过 [DescribeDiagDBInstances](https://cloud.tencent.com/document/api/1130/57798) 接口获取。
         /// </summary>
-        [JsonProperty("BindInstanceId")]
+        [Newtonsoft.Json.JsonProperty("BindInstanceId")]
         public string BindInstanceId{ get; set; }
 
         /// <summary>
         /// 服务产品类型，支持值："mysql" - 云数据库 MySQL；"cynosdb" - 云数据库 TDSQL-C for MySQL，"redis" - 云数据库 Redis，"mongodb" - 云数据库 MongoDB，"mariadb" - 云数据库 MariaDB，"dcdb" - 云数据库 TDSQL MySQL，默认为"mysql"。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

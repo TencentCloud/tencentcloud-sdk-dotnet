@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedirectConfig : AbstractModel
+    public class RedirectConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>重定向状态码</p><p>枚举值：</p><ul><li>301： 永久重定向</li><li>302： 临时重定向</li><li>303： 查看其他位置</li><li>307： 临时重定向（保留请求方法）</li><li>308： 永久重定向（保留请求方法）</li></ul>
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public ulong? StatusCode{ get; set; }
 
         /// <summary>
         /// <p>目标地址，填写为空表示关闭重定向。不支持路径填写。</p>
         /// </summary>
-        [JsonProperty("TargetUrl")]
+        [Newtonsoft.Json.JsonProperty("TargetUrl")]
         public string TargetUrl{ get; set; }
 
 

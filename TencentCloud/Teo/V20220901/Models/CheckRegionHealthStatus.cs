@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckRegionHealthStatus : AbstractModel
+    public class CheckRegionHealthStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 健康检查区域，ISO-3166-1 两位字母代码。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>Unhealthy：不健康；</li>
         /// <li> Undetected：未探测到数据。</li>说明：单健康检查区域下所有源站为健康，则状态为健康，否则为不健康。
         /// </summary>
-        [JsonProperty("Healthy")]
+        [Newtonsoft.Json.JsonProperty("Healthy")]
         public string Healthy{ get; set; }
 
         /// <summary>
         /// 源站健康状态。
         /// </summary>
-        [JsonProperty("OriginHealthStatus")]
+        [Newtonsoft.Json.JsonProperty("OriginHealthStatus")]
         public OriginHealthStatus[] OriginHealthStatus{ get; set; }
 
 

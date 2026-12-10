@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanBaselineRequest : AbstractModel
+    public class ScanBaselineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略id数组(StrategyIdList与CategoryIdList和RuleIdList三选一)
         /// </summary>
-        [JsonProperty("StrategyIdList")]
+        [Newtonsoft.Json.JsonProperty("StrategyIdList")]
         public ulong?[] StrategyIdList{ get; set; }
 
         /// <summary>
         /// 基线id数组(StrategyIdList与CategoryIdList和RuleIdList三选一)
         /// </summary>
-        [JsonProperty("CategoryIdList")]
+        [Newtonsoft.Json.JsonProperty("CategoryIdList")]
         public ulong?[] CategoryIdList{ get; set; }
 
         /// <summary>
         /// 检测项id数组(StrategyIdList与CategoryIdList和RuleIdList三选一)
         /// </summary>
-        [JsonProperty("RuleIdList")]
+        [Newtonsoft.Json.JsonProperty("RuleIdList")]
         public ulong?[] RuleIdList{ get; set; }
 
         /// <summary>
         /// 选择StrategyIdList时，不需要填写，其他情况必填
         /// </summary>
-        [JsonProperty("QuuidList")]
+        [Newtonsoft.Json.JsonProperty("QuuidList")]
         public string[] QuuidList{ get; set; }
 
         /// <summary>
         /// 主机Uuid数组
         /// </summary>
-        [JsonProperty("UuidList")]
+        [Newtonsoft.Json.JsonProperty("UuidList")]
         public string[] UuidList{ get; set; }
 
 

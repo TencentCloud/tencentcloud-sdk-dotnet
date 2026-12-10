@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskLevelMatrix : AbstractModel
+    public class RiskLevelMatrix : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 分类分级levelID
         /// </summary>
-        [JsonProperty("SensitiveLevelId")]
+        [Newtonsoft.Json.JsonProperty("SensitiveLevelId")]
         public long? SensitiveLevelId{ get; set; }
 
         /// <summary>
         /// 分类分级名称
         /// </summary>
-        [JsonProperty("SensitiveLevelName")]
+        [Newtonsoft.Json.JsonProperty("SensitiveLevelName")]
         public string SensitiveLevelName{ get; set; }
 
         /// <summary>
         /// 漏洞级别
         /// </summary>
-        [JsonProperty("VulnerabilityLevel")]
+        [Newtonsoft.Json.JsonProperty("VulnerabilityLevel")]
         public string VulnerabilityLevel{ get; set; }
 
         /// <summary>
         /// 风险级别
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
 

@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PartitionsTopic : AbstractModel
+    public class PartitionsTopic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最后一次间隔内发布消息的平均byte大小。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AverageMsgSize")]
+        [Newtonsoft.Json.JsonProperty("AverageMsgSize")]
         public string AverageMsgSize{ get; set; }
 
         /// <summary>
         /// 消费者数量。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumerCount")]
+        [Newtonsoft.Json.JsonProperty("ConsumerCount")]
         public string ConsumerCount{ get; set; }
 
         /// <summary>
         /// 被记录下来的消息总数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastConfirmedEntry")]
+        [Newtonsoft.Json.JsonProperty("LastConfirmedEntry")]
         public string LastConfirmedEntry{ get; set; }
 
         /// <summary>
         /// 最后一个ledger创建的时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastLedgerCreatedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastLedgerCreatedTimestamp")]
         public string LastLedgerCreatedTimestamp{ get; set; }
 
         /// <summary>
         /// 本地和复制的发布者每秒发布消息的速率。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgRateIn")]
+        [Newtonsoft.Json.JsonProperty("MsgRateIn")]
         public string MsgRateIn{ get; set; }
 
         /// <summary>
         /// 本地和复制的消费者每秒分发消息的数量之和。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgRateOut")]
+        [Newtonsoft.Json.JsonProperty("MsgRateOut")]
         public string MsgRateOut{ get; set; }
 
         /// <summary>
         /// 本地和复制的发布者每秒发布消息的byte。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgThroughputIn")]
+        [Newtonsoft.Json.JsonProperty("MsgThroughputIn")]
         public string MsgThroughputIn{ get; set; }
 
         /// <summary>
         /// 本地和复制的消费者每秒分发消息的byte。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgThroughputOut")]
+        [Newtonsoft.Json.JsonProperty("MsgThroughputOut")]
         public string MsgThroughputOut{ get; set; }
 
         /// <summary>
         /// 被记录下来的消息总数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NumberOfEntries")]
+        [Newtonsoft.Json.JsonProperty("NumberOfEntries")]
         public string NumberOfEntries{ get; set; }
 
         /// <summary>
         /// 子分区id。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public long? Partitions{ get; set; }
 
         /// <summary>
         /// 生产者数量。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProducerCount")]
+        [Newtonsoft.Json.JsonProperty("ProducerCount")]
         public string ProducerCount{ get; set; }
 
         /// <summary>
         /// 以byte计算的所有消息存储总量。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public string TotalSize{ get; set; }
 
         /// <summary>
         /// topic类型描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public ulong? TopicType{ get; set; }
 
 

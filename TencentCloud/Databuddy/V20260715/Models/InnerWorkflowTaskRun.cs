@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InnerWorkflowTaskRun : AbstractModel
+    public class InnerWorkflowTaskRun : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前页码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 总记录数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 总页数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalPageNumber")]
+        [Newtonsoft.Json.JsonProperty("TotalPageNumber")]
         public long? TotalPageNumber{ get; set; }
 
         /// <summary>
         /// 迭代运行列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public InnerWorkflowTaskRunIteration[] Items{ get; set; }
 
         /// <summary>
         /// 迭代次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IterationCount")]
+        [Newtonsoft.Json.JsonProperty("IterationCount")]
         public long? IterationCount{ get; set; }
 
         /// <summary>
         /// 失败次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailureCount")]
+        [Newtonsoft.Json.JsonProperty("FailureCount")]
         public long? FailureCount{ get; set; }
 
         /// <summary>
         /// 成功次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// 内嵌工作流ID，可通过 ListWorkflows 获取
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InnerWorkflowId")]
+        [Newtonsoft.Json.JsonProperty("InnerWorkflowId")]
         public string InnerWorkflowId{ get; set; }
 
         /// <summary>
         /// 内嵌任务ID，可通过 ListWorkflowTasks 获取
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InnerTaskId")]
+        [Newtonsoft.Json.JsonProperty("InnerTaskId")]
         public string InnerTaskId{ get; set; }
 
         /// <summary>
         /// 内嵌任务运行状态数量统计（实例业务枚举键值对列表）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InnerTaskRunBizEnumInfos")]
+        [Newtonsoft.Json.JsonProperty("InnerTaskRunBizEnumInfos")]
         public ScheduleBizEnumBrief[] InnerTaskRunBizEnumInfos{ get; set; }
 
 

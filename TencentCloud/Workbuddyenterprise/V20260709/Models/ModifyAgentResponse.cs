@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentResponse : AbstractModel
+    public class ModifyAgentResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent 业务 ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>Agent 名称</p>
         /// </summary>
-        [JsonProperty("AgentName")]
+        [Newtonsoft.Json.JsonProperty("AgentName")]
         public string AgentName{ get; set; }
 
         /// <summary>
         /// <p>Agent 描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>头像 URL</p>
         /// </summary>
-        [JsonProperty("AvatarUrl")]
+        [Newtonsoft.Json.JsonProperty("AvatarUrl")]
         public string AvatarUrl{ get; set; }
 
         /// <summary>
         /// <p>是否调试 Agent</p>
         /// </summary>
-        [JsonProperty("IsDebug")]
+        [Newtonsoft.Json.JsonProperty("IsDebug")]
         public bool? IsDebug{ get; set; }
 
         /// <summary>
         /// <p>创建时间（RFC3339）</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间（RFC3339）</p>
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// <p>流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）</p>
         /// </summary>
-        [JsonProperty("RoutingSet")]
+        [Newtonsoft.Json.JsonProperty("RoutingSet")]
         public RoutingItem[] RoutingSet{ get; set; }
 
         /// <summary>
         /// <p>A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）</p>
         /// </summary>
-        [JsonProperty("A2AConfig")]
+        [Newtonsoft.Json.JsonProperty("A2AConfig")]
         public A2AConfig A2AConfig{ get; set; }
 
         /// <summary>
         /// <p>绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值</p>
         /// </summary>
-        [JsonProperty("AccountId")]
+        [Newtonsoft.Json.JsonProperty("AccountId")]
         public string AccountId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

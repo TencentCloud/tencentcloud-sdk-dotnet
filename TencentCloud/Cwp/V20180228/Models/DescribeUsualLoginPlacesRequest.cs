@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUsualLoginPlacesRequest : AbstractModel
+    public class DescribeUsualLoginPlacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机安全客户端UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
 

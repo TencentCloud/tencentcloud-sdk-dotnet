@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActionLibraryListResult : AbstractModel
+    public class ActionLibraryListResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动作名称
         /// </summary>
-        [JsonProperty("ActionName")]
+        [Newtonsoft.Json.JsonProperty("ActionName")]
         public string ActionName{ get; set; }
 
         /// <summary>
         /// 动作描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 动作类型。范围：["平台","自定义"]
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 创建人
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 动作风险描述
         /// </summary>
-        [JsonProperty("RiskDesc")]
+        [Newtonsoft.Json.JsonProperty("RiskDesc")]
         public string RiskDesc{ get; set; }
 
         /// <summary>
         /// 动作ID
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public ulong? ActionId{ get; set; }
 
         /// <summary>
         /// 动作属性（ 1：故障  2：恢复）
         /// </summary>
-        [JsonProperty("AttributeId")]
+        [Newtonsoft.Json.JsonProperty("AttributeId")]
         public ulong? AttributeId{ get; set; }
 
         /// <summary>
         /// 关联的动作ID
         /// </summary>
-        [JsonProperty("RelationActionId")]
+        [Newtonsoft.Json.JsonProperty("RelationActionId")]
         public ulong? RelationActionId{ get; set; }
 
         /// <summary>
         /// 操作命令
         /// </summary>
-        [JsonProperty("ActionCommand")]
+        [Newtonsoft.Json.JsonProperty("ActionCommand")]
         public string ActionCommand{ get; set; }
 
         /// <summary>
         /// 动作类型（0 -- tat   1 -- 云API）
         /// </summary>
-        [JsonProperty("ActionCommandType")]
+        [Newtonsoft.Json.JsonProperty("ActionCommandType")]
         public ulong? ActionCommandType{ get; set; }
 
         /// <summary>
         /// 自定义动作的参数，json string
         /// </summary>
-        [JsonProperty("ActionContent")]
+        [Newtonsoft.Json.JsonProperty("ActionContent")]
         public string ActionContent{ get; set; }
 
         /// <summary>
         /// 二级分类
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 动作描述
         /// </summary>
-        [JsonProperty("ActionDetail")]
+        [Newtonsoft.Json.JsonProperty("ActionDetail")]
         public string ActionDetail{ get; set; }
 
         /// <summary>
         /// 是否允许当前账号使用
         /// </summary>
-        [JsonProperty("IsAllowed")]
+        [Newtonsoft.Json.JsonProperty("IsAllowed")]
         public bool? IsAllowed{ get; set; }
 
         /// <summary>
         /// 最佳实践案例的链接地址
         /// </summary>
-        [JsonProperty("ActionBestCase")]
+        [Newtonsoft.Json.JsonProperty("ActionBestCase")]
         public string ActionBestCase{ get; set; }
 
         /// <summary>
         /// 对象类型
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public string ObjectType{ get; set; }
 
         /// <summary>
         /// 监控指标ID列表
         /// </summary>
-        [JsonProperty("MetricIdList")]
+        [Newtonsoft.Json.JsonProperty("MetricIdList")]
         public ulong?[] MetricIdList{ get; set; }
 
         /// <summary>
         /// 是否是新动作
         /// </summary>
-        [JsonProperty("IsNewAction")]
+        [Newtonsoft.Json.JsonProperty("IsNewAction")]
         public bool? IsNewAction{ get; set; }
 
         /// <summary>
         /// 对象类型ID
         /// </summary>
-        [JsonProperty("ObjectTypeId")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeId")]
         public long? ObjectTypeId{ get; set; }
 
 

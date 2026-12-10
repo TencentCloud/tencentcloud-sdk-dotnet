@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateEmailIdentityRequest : AbstractModel
+    public class UpdateEmailIdentityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>请求验证的域名</p>
         /// </summary>
-        [JsonProperty("EmailIdentity")]
+        [Newtonsoft.Json.JsonProperty("EmailIdentity")]
         public string EmailIdentity{ get; set; }
 
         /// <summary>
         /// <p>匹分控制台新老API</p>
         /// </summary>
-        [JsonProperty("NewAPI")]
+        [Newtonsoft.Json.JsonProperty("NewAPI")]
         public bool? NewAPI{ get; set; }
 
         /// <summary>
         /// <p>dkim位数</p><p>枚举值：</p><ul><li>0： 1024</li><li>1： 2048</li><li>2： 双签</li></ul>
         /// </summary>
-        [JsonProperty("DKIMOption")]
+        [Newtonsoft.Json.JsonProperty("DKIMOption")]
         public ulong? DKIMOption{ get; set; }
 
 

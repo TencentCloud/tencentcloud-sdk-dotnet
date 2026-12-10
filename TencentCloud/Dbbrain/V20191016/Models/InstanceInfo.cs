@@ -17,209 +17,207 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceInfo : AbstractModel
+    public class InstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例所属地域。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 健康得分。
         /// </summary>
-        [JsonProperty("HealthScore")]
+        [Newtonsoft.Json.JsonProperty("HealthScore")]
         public long? HealthScore{ get; set; }
 
         /// <summary>
         /// 所属产品。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 异常事件数量。
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public long? EventCount{ get; set; }
 
         /// <summary>
         /// 实例类型：1:MASTER；2:DR，3：RO，4:SDR。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
         /// <summary>
         /// 核心数。
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// 内存，单位MB。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 硬盘存储，单位GB。
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public long? Volume{ get; set; }
 
         /// <summary>
         /// 数据库版本。
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
         /// 内网地址。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 内网端口。
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// 接入来源。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 分组ID。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 分组组名。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 实例状态：0：发货中；1：运行正常；4：销毁中；5：隔离中。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 子网统一ID。
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// cdb类型。
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
         /// <summary>
         /// cdb实例初始化标志：0：未初始化；1：已初始化。
         /// </summary>
-        [JsonProperty("InitFlag")]
+        [Newtonsoft.Json.JsonProperty("InitFlag")]
         public long? InitFlag{ get; set; }
 
         /// <summary>
         /// 任务状态。
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }
 
         /// <summary>
         /// 私有网络统一ID。
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 实例巡检/概览的状态。
         /// </summary>
-        [JsonProperty("InstanceConf")]
+        [Newtonsoft.Json.JsonProperty("InstanceConf")]
         public InstanceConfs InstanceConf{ get; set; }
 
         /// <summary>
         /// 资源到期时间。
         /// </summary>
-        [JsonProperty("DeadlineTime")]
+        [Newtonsoft.Json.JsonProperty("DeadlineTime")]
         public string DeadlineTime{ get; set; }
 
         /// <summary>
         /// 是否是DBbrain支持的实例。
         /// </summary>
-        [JsonProperty("IsSupported")]
+        [Newtonsoft.Json.JsonProperty("IsSupported")]
         public bool? IsSupported{ get; set; }
 
         /// <summary>
         /// 实例安全审计日志开启状态：ON： 安全审计开启；OFF： 未开启安全审计。
         /// </summary>
-        [JsonProperty("SecAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("SecAuditStatus")]
         public string SecAuditStatus{ get; set; }
 
         /// <summary>
         /// 实例审计日志开启状态，ALL_AUDIT： 开启全审计；RULE_AUDIT： 开启规则审计；UNBOUND： 未开启审计。
         /// </summary>
-        [JsonProperty("AuditPolicyStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditPolicyStatus")]
         public string AuditPolicyStatus{ get; set; }
 
         /// <summary>
         /// 实例审计日志运行状态：normal： 运行中； paused： 欠费暂停。
         /// </summary>
-        [JsonProperty("AuditRunningStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditRunningStatus")]
         public string AuditRunningStatus{ get; set; }
 
         /// <summary>
         /// 内网vip。
         /// </summary>
-        [JsonProperty("InternalVip")]
+        [Newtonsoft.Json.JsonProperty("InternalVip")]
         public string InternalVip{ get; set; }
 
         /// <summary>
         /// 内网port。
         /// </summary>
-        [JsonProperty("InternalVport")]
+        [Newtonsoft.Json.JsonProperty("InternalVport")]
         public long? InternalVport{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 所属集群ID（仅对集群数据库产品该字段非空，如TDSQL-C）。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 所属集群名称（仅对集群数据库产品该字段非空，如TDSQL-C）。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
 

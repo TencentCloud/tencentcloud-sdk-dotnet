@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckAlarmRegularNameExistRequest : AbstractModel
+    public class CheckAlarmRegularNameExistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目名称
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("AlarmRegularName")]
+        [Newtonsoft.Json.JsonProperty("AlarmRegularName")]
         public string AlarmRegularName{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         [System.Obsolete]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 主键ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 任务类型:201.实时,202.离线
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// 监控对象类型(1:所有任务,2:指定任务,3:指定责任人,4:指定资源组)
         /// </summary>
-        [JsonProperty("MonitorType")]
+        [Newtonsoft.Json.JsonProperty("MonitorType")]
         public ulong? MonitorType{ get; set; }
 
 

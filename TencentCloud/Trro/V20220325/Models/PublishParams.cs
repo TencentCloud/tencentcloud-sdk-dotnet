@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublishParams : AbstractModel
+    public class PublishParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云直播推流地址url
         /// </summary>
-        [JsonProperty("PublishUrl")]
+        [Newtonsoft.Json.JsonProperty("PublishUrl")]
         public string PublishUrl{ get; set; }
 
         /// <summary>
         /// 是否是腾讯云CDN，0为转推非腾讯云CDN，1为转推腾讯CDN，不携带该参数默认为1。
         /// </summary>
-        [JsonProperty("IsTencentUrl")]
+        [Newtonsoft.Json.JsonProperty("IsTencentUrl")]
         public long? IsTencentUrl{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmNoticeCallbacksRequest : AbstractModel
+    public class DescribeAlarmNoticeCallbacksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名，这里填“monitor”
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
 

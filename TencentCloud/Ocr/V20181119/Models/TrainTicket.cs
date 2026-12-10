@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrainTicket : AbstractModel
+    public class TrainTicket : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发票名称
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 发票号码
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// 乘车日期
         /// </summary>
-        [JsonProperty("DateGetOn")]
+        [Newtonsoft.Json.JsonProperty("DateGetOn")]
         public string DateGetOn{ get; set; }
 
         /// <summary>
         /// 乘车时间
         /// </summary>
-        [JsonProperty("TimeGetOn")]
+        [Newtonsoft.Json.JsonProperty("TimeGetOn")]
         public string TimeGetOn{ get; set; }
 
         /// <summary>
         /// 乘车人姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 出发车站
         /// </summary>
-        [JsonProperty("StationGetOn")]
+        [Newtonsoft.Json.JsonProperty("StationGetOn")]
         public string StationGetOn{ get; set; }
 
         /// <summary>
         /// 到达车站
         /// </summary>
-        [JsonProperty("StationGetOff")]
+        [Newtonsoft.Json.JsonProperty("StationGetOff")]
         public string StationGetOff{ get; set; }
 
         /// <summary>
         /// 座位类型
         /// </summary>
-        [JsonProperty("Seat")]
+        [Newtonsoft.Json.JsonProperty("Seat")]
         public string Seat{ get; set; }
 
         /// <summary>
         /// 总金额
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// 发票消费类型
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// 序列号
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// 身份证号
         /// </summary>
-        [JsonProperty("UserID")]
+        [Newtonsoft.Json.JsonProperty("UserID")]
         public string UserID{ get; set; }
 
         /// <summary>
         /// 检票口
         /// </summary>
-        [JsonProperty("GateNumber")]
+        [Newtonsoft.Json.JsonProperty("GateNumber")]
         public string GateNumber{ get; set; }
 
         /// <summary>
         /// 车次
         /// </summary>
-        [JsonProperty("TrainNumber")]
+        [Newtonsoft.Json.JsonProperty("TrainNumber")]
         public string TrainNumber{ get; set; }
 
         /// <summary>
         /// 手续费
         /// </summary>
-        [JsonProperty("HandlingFee")]
+        [Newtonsoft.Json.JsonProperty("HandlingFee")]
         public string HandlingFee{ get; set; }
 
         /// <summary>
         /// 原票价
         /// </summary>
-        [JsonProperty("OriginalFare")]
+        [Newtonsoft.Json.JsonProperty("OriginalFare")]
         public string OriginalFare{ get; set; }
 
         /// <summary>
         /// 大写金额
         /// </summary>
-        [JsonProperty("TotalCn")]
+        [Newtonsoft.Json.JsonProperty("TotalCn")]
         public string TotalCn{ get; set; }
 
         /// <summary>
         /// 座位号
         /// </summary>
-        [JsonProperty("SeatNumber")]
+        [Newtonsoft.Json.JsonProperty("SeatNumber")]
         public string SeatNumber{ get; set; }
 
         /// <summary>
         /// 取票地址
         /// </summary>
-        [JsonProperty("PickUpAddress")]
+        [Newtonsoft.Json.JsonProperty("PickUpAddress")]
         public string PickUpAddress{ get; set; }
 
         /// <summary>
         /// 是否始发改签
         /// </summary>
-        [JsonProperty("TicketChange")]
+        [Newtonsoft.Json.JsonProperty("TicketChange")]
         public string TicketChange{ get; set; }
 
         /// <summary>
         /// 加收票价
         /// </summary>
-        [JsonProperty("AdditionalFare")]
+        [Newtonsoft.Json.JsonProperty("AdditionalFare")]
         public string AdditionalFare{ get; set; }
 
         /// <summary>
         /// 收据号码
         /// </summary>
-        [JsonProperty("ReceiptNumber")]
+        [Newtonsoft.Json.JsonProperty("ReceiptNumber")]
         public string ReceiptNumber{ get; set; }
 
         /// <summary>
         /// 是否存在二维码（1：有，0：无）
         /// </summary>
-        [JsonProperty("QRCodeMark")]
+        [Newtonsoft.Json.JsonProperty("QRCodeMark")]
         public long? QRCodeMark{ get; set; }
 
         /// <summary>
         /// 是否仅供报销使用（0：没有，1：有）
         /// </summary>
-        [JsonProperty("ReimburseOnlyMark")]
+        [Newtonsoft.Json.JsonProperty("ReimburseOnlyMark")]
         public long? ReimburseOnlyMark{ get; set; }
 
         /// <summary>
         /// 是否有退票费标识（0：没有，1：有）
         /// </summary>
-        [JsonProperty("RefundMark")]
+        [Newtonsoft.Json.JsonProperty("RefundMark")]
         public long? RefundMark{ get; set; }
 
         /// <summary>
         /// 是否有改签费标识（0：没有，1：有）
         /// </summary>
-        [JsonProperty("TicketChangeMark")]
+        [Newtonsoft.Json.JsonProperty("TicketChangeMark")]
         public long? TicketChangeMark{ get; set; }
 
 

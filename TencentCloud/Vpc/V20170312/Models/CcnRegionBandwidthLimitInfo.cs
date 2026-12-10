@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnRegionBandwidthLimitInfo : AbstractModel
+    public class CcnRegionBandwidthLimitInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源地域，例如：ap-shanghai
         /// </summary>
-        [JsonProperty("SourceRegion")]
+        [Newtonsoft.Json.JsonProperty("SourceRegion")]
         public string SourceRegion{ get; set; }
 
         /// <summary>
         /// 目的地域， 例如：ap-shanghai
         /// </summary>
-        [JsonProperty("DestinationRegion")]
+        [Newtonsoft.Json.JsonProperty("DestinationRegion")]
         public string DestinationRegion{ get; set; }
 
         /// <summary>
         /// 出带宽上限，单位：Mbps。
         /// </summary>
-        [JsonProperty("BandwidthLimit")]
+        [Newtonsoft.Json.JsonProperty("BandwidthLimit")]
         public ulong? BandwidthLimit{ get; set; }
 
 

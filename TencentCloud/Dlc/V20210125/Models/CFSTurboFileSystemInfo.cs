@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CFSTurboFileSystemInfo : AbstractModel
+    public class CFSTurboFileSystemInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CFS Turbo ID</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
 

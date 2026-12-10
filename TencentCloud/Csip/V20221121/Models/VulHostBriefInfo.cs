@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulHostBriefInfo : AbstractModel
+    public class VulHostBriefInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云主机实例 ID<br>参数格式：形如 ins-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>主机名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>公网 IP 地址</p>
         /// </summary>
-        [JsonProperty("PublicIP")]
+        [Newtonsoft.Json.JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
         /// <p>内网 IP 地址</p>
         /// </summary>
-        [JsonProperty("PrivateIP")]
+        [Newtonsoft.Json.JsonProperty("PrivateIP")]
         public string PrivateIP{ get; set; }
 
         /// <summary>
         /// <p>防护版本枚举值 BASIC：基础版PRO：专业版ULTIMATE：旗舰版PRO_LH：轻量版</p>
         /// </summary>
-        [JsonProperty("DefendVersion")]
+        [Newtonsoft.Json.JsonProperty("DefendVersion")]
         public string DefendVersion{ get; set; }
 
         /// <summary>
         /// <p>漏洞防御状态<br>枚举值：<br>ENABLED：已开启<br>NOT_SUPPORTED：不支持<br>NOT_ENABLED：未开启</p>
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public string DefendStatus{ get; set; }
 
         /// <summary>
         /// <p>所属账号信息</p>
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public AccountBriefInfo Account{ get; set; }
 
         /// <summary>
         /// <p>云主机实例状态</p><p>枚举值：</p><ul><li>RUNNING： 运行中</li><li>STOPPED： 已停止</li><li>EXPIRED： 待回收</li></ul>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>修复状态枚举值</p><p>枚举值：</p><ul><li>PENDING： 待修复</li><li>SCANNING： 扫描中</li><li>FIXED： 已修复</li><li>IGNORED： 已忽略</li><li>FIXING： 修复中</li><li>FIX_FAILED： 修复失败</li><li>NEED_REBOOT： 修复待重启</li></ul>
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public string RiskStatus{ get; set; }
 
         /// <summary>
         /// <p>VPR 评级信息（含评级结果与各维度详情）</p>
         /// </summary>
-        [JsonProperty("VPRRating")]
+        [Newtonsoft.Json.JsonProperty("VPRRating")]
         public VPRRatingInfo VPRRating{ get; set; }
 
         /// <summary>
         /// <p>CWP Agent 状态<br>枚举值：<br>ONLINE：在线<br>OFFLINE：离线<br>UNINSTALLED：未安装</p>
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// <p>资产标签列表（CSIP 内部资产标签）</p>
         /// </summary>
-        [JsonProperty("TagItem")]
+        [Newtonsoft.Json.JsonProperty("TagItem")]
         public MiniTagItem[] TagItem{ get; set; }
 
         /// <summary>
         /// <p>云上标签列表（云资产侧 Tag）</p>
         /// </summary>
-        [JsonProperty("CloudTag")]
+        [Newtonsoft.Json.JsonProperty("CloudTag")]
         public Tag[] CloudTag{ get; set; }
 
         /// <summary>
         /// <p>VPR评级解释卡片</p>
         /// </summary>
-        [JsonProperty("VPRExplainInfo")]
+        [Newtonsoft.Json.JsonProperty("VPRExplainInfo")]
         public VPRExplainInfo VPRExplainInfo{ get; set; }
 
 

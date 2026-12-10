@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceSupplyAttribute : AbstractModel
+    public class ResourceSupplyAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源供应类型。TIDE:潮汐;SPOT:竞价;空:常规按量后付费</p>
         /// </summary>
-        [JsonProperty("SupplyType")]
+        [Newtonsoft.Json.JsonProperty("SupplyType")]
         public string SupplyType{ get; set; }
 
         /// <summary>
         /// <p>集群类型</p><p>枚举值：</p><ul><li>DEFAULT： 默认集群</li><li>THIRD： 第三方集群</li></ul><p>默认值：DEFAULT</p>
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeCDBProxyVersionRequest : AbstractModel
+    public class UpgradeCDBProxyVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例 ID。可通过 <a href="https://cloud.tencent.com/document/product/236/15872">DescribeDBInstances</a> 接口获取。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>数据库代理 ID。可通过 <a href="https://cloud.tencent.com/document/api/236/90585">DescribeCdbProxyInfo</a> 接口获取。</p>
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// <p>数据库代理当前版本</p>
         /// </summary>
-        [JsonProperty("SrcProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("SrcProxyVersion")]
         public string SrcProxyVersion{ get; set; }
 
         /// <summary>
         /// <p>数据库代理升级版本</p>
         /// </summary>
-        [JsonProperty("DstProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("DstProxyVersion")]
         public string DstProxyVersion{ get; set; }
 
         /// <summary>
         /// <p>升级切换时间</p><p>枚举值：</p><ul><li>nowTime： 升级完成时</li><li>timeWindow： 实例维护时间</li><li>rollUpgrade： 滚动升级</li></ul>
         /// </summary>
-        [JsonProperty("UpgradeTime")]
+        [Newtonsoft.Json.JsonProperty("UpgradeTime")]
         public string UpgradeTime{ get; set; }
 
         /// <summary>
         /// <p>滚动升级等待时间</p><p>取值范围：[10, 3600]</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("RollUpgradeWaitingTime")]
+        [Newtonsoft.Json.JsonProperty("RollUpgradeWaitingTime")]
         public long? RollUpgradeWaitingTime{ get; set; }
 
 

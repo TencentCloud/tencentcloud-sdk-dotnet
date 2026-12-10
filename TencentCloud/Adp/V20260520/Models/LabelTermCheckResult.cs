@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelTermCheckResult : AbstractModel
+    public class LabelTermCheckResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 校验结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckResult")]
+        [Newtonsoft.Json.JsonProperty("CheckResult")]
         public CheckResult CheckResult{ get; set; }
 
         /// <summary>
         /// 待校验的标准词
         /// </summary>
-        [JsonProperty("Term")]
+        [Newtonsoft.Json.JsonProperty("Term")]
         public string Term{ get; set; }
 
         /// <summary>
         /// 已存在时返回对应标准词 ID
         /// </summary>
-        [JsonProperty("TermId")]
+        [Newtonsoft.Json.JsonProperty("TermId")]
         public string TermId{ get; set; }
 
 

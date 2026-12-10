@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUnderwriteTaskByIdRequest : AbstractModel
+    public class CreateUnderwriteTaskByIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主任务ID数组，
         /// </summary>
-        [JsonProperty("MainTaskIds")]
+        [Newtonsoft.Json.JsonProperty("MainTaskIds")]
         public string[] MainTaskIds{ get; set; }
 
         /// <summary>
         /// 回调地址，可不传（提供轮询机制）。
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
 

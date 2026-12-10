@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessRuleKeyValueInfo : AbstractModel
+    public class AccessRuleKeyValueInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否大小写敏感
         /// </summary>
-        [JsonProperty("CaseSensitive")]
+        [Newtonsoft.Json.JsonProperty("CaseSensitive")]
         public bool? CaseSensitive{ get; set; }
 
         /// <summary>
         /// 需要建立索引的键值对信息；最大只能配置100个键值对
         /// </summary>
-        [JsonProperty("KeyValues")]
+        [Newtonsoft.Json.JsonProperty("KeyValues")]
         public AccessKeyValueInfo[] KeyValues{ get; set; }
 
 

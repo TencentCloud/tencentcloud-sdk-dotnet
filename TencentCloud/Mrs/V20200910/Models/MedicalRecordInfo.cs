@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MedicalRecordInfo : AbstractModel
+    public class MedicalRecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 就诊日期
         /// </summary>
-        [JsonProperty("DiagnosisTime")]
+        [Newtonsoft.Json.JsonProperty("DiagnosisTime")]
         public string DiagnosisTime{ get; set; }
 
         /// <summary>
         /// 就诊科室
         /// </summary>
-        [JsonProperty("DiagnosisDepartmentName")]
+        [Newtonsoft.Json.JsonProperty("DiagnosisDepartmentName")]
         public string DiagnosisDepartmentName{ get; set; }
 
         /// <summary>
         /// 就诊医生
         /// </summary>
-        [JsonProperty("DiagnosisDoctorName")]
+        [Newtonsoft.Json.JsonProperty("DiagnosisDoctorName")]
         public string DiagnosisDoctorName{ get; set; }
 
         /// <summary>
         /// 临床诊断
         /// </summary>
-        [JsonProperty("ClinicalDiagnosis")]
+        [Newtonsoft.Json.JsonProperty("ClinicalDiagnosis")]
         public string ClinicalDiagnosis{ get; set; }
 
         /// <summary>
         /// 主述
         /// </summary>
-        [JsonProperty("MainNarration")]
+        [Newtonsoft.Json.JsonProperty("MainNarration")]
         public string MainNarration{ get; set; }
 
         /// <summary>
         /// 体格检查
         /// </summary>
-        [JsonProperty("PhysicalExamination")]
+        [Newtonsoft.Json.JsonProperty("PhysicalExamination")]
         public string PhysicalExamination{ get; set; }
 
         /// <summary>
         /// 检查结论
         /// </summary>
-        [JsonProperty("InspectionFindings")]
+        [Newtonsoft.Json.JsonProperty("InspectionFindings")]
         public string InspectionFindings{ get; set; }
 
         /// <summary>
         /// 治疗意见
         /// </summary>
-        [JsonProperty("TreatmentOpinion")]
+        [Newtonsoft.Json.JsonProperty("TreatmentOpinion")]
         public string TreatmentOpinion{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

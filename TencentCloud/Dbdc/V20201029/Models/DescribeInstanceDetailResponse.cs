@@ -17,191 +17,189 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceDetailResponse : AbstractModel
+    public class DescribeInstanceDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 独享集群实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 独享集群实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 产品ID, 0:CDB, 1:TDSQL
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public long? ProductId{ get; set; }
 
         /// <summary>
         /// 集群类型, 0:公有云, 1:金融围笼
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 主机类型, 0:物理机, 1:cvm本地盘, 2:cvm云盘
         /// </summary>
-        [JsonProperty("HostType")]
+        [Newtonsoft.Json.JsonProperty("HostType")]
         public long? HostType{ get; set; }
 
         /// <summary>
         /// 自动续费标志, 0:未设置, 1:自动续费, 2:到期不续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 集群状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 集群状态描述
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// </summary>
-        [JsonProperty("PeriodEndTime")]
+        [Newtonsoft.Json.JsonProperty("PeriodEndTime")]
         public string PeriodEndTime{ get; set; }
 
         /// <summary>
         /// 主机数
         /// </summary>
-        [JsonProperty("HostNum")]
+        [Newtonsoft.Json.JsonProperty("HostNum")]
         public long? HostNum{ get; set; }
 
         /// <summary>
         /// Db实例数
         /// </summary>
-        [JsonProperty("DbNum")]
+        [Newtonsoft.Json.JsonProperty("DbNum")]
         public long? DbNum{ get; set; }
 
         /// <summary>
         /// 分配策略, 0:紧凑, 1:均匀
         /// </summary>
-        [JsonProperty("AssignStrategy")]
+        [Newtonsoft.Json.JsonProperty("AssignStrategy")]
         public long? AssignStrategy{ get; set; }
 
         /// <summary>
         /// 总主机CPU(单位:核)
         /// </summary>
-        [JsonProperty("CpuSpec")]
+        [Newtonsoft.Json.JsonProperty("CpuSpec")]
         public long? CpuSpec{ get; set; }
 
         /// <summary>
         /// 总已分配CPU(单位:核)
         /// </summary>
-        [JsonProperty("CpuAssigned")]
+        [Newtonsoft.Json.JsonProperty("CpuAssigned")]
         public long? CpuAssigned{ get; set; }
 
         /// <summary>
         /// 总可分配CPU(单位:核)
         /// </summary>
-        [JsonProperty("CpuAssignable")]
+        [Newtonsoft.Json.JsonProperty("CpuAssignable")]
         public long? CpuAssignable{ get; set; }
 
         /// <summary>
         /// 总主机内存(单位:GB)
         /// </summary>
-        [JsonProperty("MemorySpec")]
+        [Newtonsoft.Json.JsonProperty("MemorySpec")]
         public long? MemorySpec{ get; set; }
 
         /// <summary>
         /// 总已分配内存(单位:GB)
         /// </summary>
-        [JsonProperty("MemoryAssigned")]
+        [Newtonsoft.Json.JsonProperty("MemoryAssigned")]
         public long? MemoryAssigned{ get; set; }
 
         /// <summary>
         /// 总可分配内存(单位:GB)
         /// </summary>
-        [JsonProperty("MemoryAssignable")]
+        [Newtonsoft.Json.JsonProperty("MemoryAssignable")]
         public long? MemoryAssignable{ get; set; }
 
         /// <summary>
         /// 总机器磁盘(单位:GB)
         /// </summary>
-        [JsonProperty("DiskSpec")]
+        [Newtonsoft.Json.JsonProperty("DiskSpec")]
         public long? DiskSpec{ get; set; }
 
         /// <summary>
         /// 总已分配磁盘(单位:GB)
         /// </summary>
-        [JsonProperty("DiskAssigned")]
+        [Newtonsoft.Json.JsonProperty("DiskAssigned")]
         public long? DiskAssigned{ get; set; }
 
         /// <summary>
         /// 总可分配磁盘(单位:GB)
         /// </summary>
-        [JsonProperty("DiskAssignable")]
+        [Newtonsoft.Json.JsonProperty("DiskAssignable")]
         public long? DiskAssignable{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 金融围笼ID
         /// </summary>
-        [JsonProperty("FenceId")]
+        [Newtonsoft.Json.JsonProperty("FenceId")]
         public string FenceId{ get; set; }
 
         /// <summary>
         /// 所属集群ID(默认集群为空)
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 独享集群的标签信息
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// CPU类型，Intel/AMD,Hygon
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
         /// <summary>
         /// 可用区列表
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

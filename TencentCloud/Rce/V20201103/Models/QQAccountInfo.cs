@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QQAccountInfo : AbstractModel
+    public class QQAccountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// QQ的OpenId。
         /// </summary>
-        [JsonProperty("QQOpenId")]
+        [Newtonsoft.Json.JsonProperty("QQOpenId")]
         public string QQOpenId{ get; set; }
 
         /// <summary>
         /// QQ分配给网站或应用的AppId，用来唯一标识网站或应用。
         /// </summary>
-        [JsonProperty("AppIdUser")]
+        [Newtonsoft.Json.JsonProperty("AppIdUser")]
         public string AppIdUser{ get; set; }
 
         /// <summary>
         /// 用于标识QQ用户登录后所关联业务自身的账号ID。
         /// </summary>
-        [JsonProperty("AssociateAccount")]
+        [Newtonsoft.Json.JsonProperty("AssociateAccount")]
         public string AssociateAccount{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Rce.V20201103.Models
         /// 注释：支持标准中国大陆11位手机号MD5加密后位的32位小写字符串；
         ///      支持标准中国大陆11位手机号SHA256加密后位的64位小写字符串。
         /// </summary>
-        [JsonProperty("MobilePhone")]
+        [Newtonsoft.Json.JsonProperty("MobilePhone")]
         public string MobilePhone{ get; set; }
 
         /// <summary>
         /// 用户设备号（已不推荐使用）。
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
 

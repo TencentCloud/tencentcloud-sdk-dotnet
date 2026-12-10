@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateUserQuotaRequest : AbstractModel
+    public class UpdateUserQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统id
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 配额id
         /// </summary>
-        [JsonProperty("QuotaId")]
+        [Newtonsoft.Json.JsonProperty("QuotaId")]
         public string QuotaId{ get; set; }
 
         /// <summary>
         /// 容量配额限定值
         /// </summary>
-        [JsonProperty("QuotaSizeLimit")]
+        [Newtonsoft.Json.JsonProperty("QuotaSizeLimit")]
         public string QuotaSizeLimit{ get; set; }
 
         /// <summary>
         /// 文件数配额限定值
         /// </summary>
-        [JsonProperty("QuotaFilesLimit")]
+        [Newtonsoft.Json.JsonProperty("QuotaFilesLimit")]
         public string QuotaFilesLimit{ get; set; }
 
 

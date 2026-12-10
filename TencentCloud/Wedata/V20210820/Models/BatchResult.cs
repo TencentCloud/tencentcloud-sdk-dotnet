@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchResult : AbstractModel
+    public class BatchResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 正在运行的任务数
         /// </summary>
-        [JsonProperty("Running")]
+        [Newtonsoft.Json.JsonProperty("Running")]
         public long? Running{ get; set; }
 
         /// <summary>
         /// 执行成功的任务数
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public long? Success{ get; set; }
 
         /// <summary>
         /// 执行失败的任务数
         /// </summary>
-        [JsonProperty("Failed")]
+        [Newtonsoft.Json.JsonProperty("Failed")]
         public long? Failed{ get; set; }
 
         /// <summary>
         /// 总任务数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
 

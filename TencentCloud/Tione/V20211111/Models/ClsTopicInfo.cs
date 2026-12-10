@@ -17,180 +17,178 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClsTopicInfo : AbstractModel
+    public class ClsTopicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志集 ID
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// 主题 ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 主题名称
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 主题分区个数
         /// </summary>
-        [JsonProperty("PartitionCount")]
+        [Newtonsoft.Json.JsonProperty("PartitionCount")]
         public long? PartitionCount{ get; set; }
 
         /// <summary>
         /// 主题是否开启索引
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public bool? Index{ get; set; }
 
         /// <summary>
         /// 非空则表示创建该日志主题的服务方 Uin
         /// </summary>
-        [JsonProperty("AssumerUin")]
+        [Newtonsoft.Json.JsonProperty("AssumerUin")]
         public ulong? AssumerUin{ get; set; }
 
         /// <summary>
         /// 云产品标识
         /// </summary>
-        [JsonProperty("AssumerName")]
+        [Newtonsoft.Json.JsonProperty("AssumerName")]
         public string AssumerName{ get; set; }
 
         /// <summary>
         /// 创建时间，格式 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 主题是否开启采集
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// 主题绑定的标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ClsTag[] Tags{ get; set; }
 
         /// <summary>
         /// 非空则表示创建该日志主题的服务方使用的角色
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// 该主题是否开启自动分裂
         /// </summary>
-        [JsonProperty("AutoSplit")]
+        [Newtonsoft.Json.JsonProperty("AutoSplit")]
         public bool? AutoSplit{ get; set; }
 
         /// <summary>
         /// 开启自动分裂时允许的最大分区数
         /// </summary>
-        [JsonProperty("MaxSplitPartitions")]
+        [Newtonsoft.Json.JsonProperty("MaxSplitPartitions")]
         public long? MaxSplitPartitions{ get; set; }
 
         /// <summary>
         /// 主题的存储类型，hot/cold
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// 生命周期，单位天
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 云产品二级标识
         /// </summary>
-        [JsonProperty("SubAssumerName")]
+        [Newtonsoft.Json.JsonProperty("SubAssumerName")]
         public string SubAssumerName{ get; set; }
 
         /// <summary>
         /// 主题描述
         /// </summary>
-        [JsonProperty("Describes")]
+        [Newtonsoft.Json.JsonProperty("Describes")]
         public string Describes{ get; set; }
 
         /// <summary>
         /// 日志沉降标准存储生命周期，0 为未开启
         /// </summary>
-        [JsonProperty("HotPeriod")]
+        [Newtonsoft.Json.JsonProperty("HotPeriod")]
         public ulong? HotPeriod{ get; set; }
 
         /// <summary>
         /// kms-cls 服务秘钥 id
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 主题类型，0:日志主题，1:指标主题
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public ulong? BizType{ get; set; }
 
         /// <summary>
         /// 免鉴权开关
         /// </summary>
-        [JsonProperty("IsWebTracking")]
+        [Newtonsoft.Json.JsonProperty("IsWebTracking")]
         public bool? IsWebTracking{ get; set; }
 
         /// <summary>
         /// 日志主题扩展信息
         /// </summary>
-        [JsonProperty("Extends")]
+        [Newtonsoft.Json.JsonProperty("Extends")]
         public ClsTopicExtendInfo Extends{ get; set; }
 
         /// <summary>
         /// 异步迁移任务 ID
         /// </summary>
-        [JsonProperty("TopicAsyncTaskID")]
+        [Newtonsoft.Json.JsonProperty("TopicAsyncTaskID")]
         public string TopicAsyncTaskID{ get; set; }
 
         /// <summary>
         /// 异步迁移状态
         /// </summary>
-        [JsonProperty("MigrationStatus")]
+        [Newtonsoft.Json.JsonProperty("MigrationStatus")]
         public ulong? MigrationStatus{ get; set; }
 
         /// <summary>
         /// 异步迁移完成后预计生效日期
         /// </summary>
-        [JsonProperty("EffectiveDate")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDate")]
         public string EffectiveDate{ get; set; }
 
         /// <summary>
         /// 是否开启记录公网来源 ip 和服务端接收时间
         /// </summary>
-        [JsonProperty("IsSourceFrom")]
+        [Newtonsoft.Json.JsonProperty("IsSourceFrom")]
         public bool? IsSourceFrom{ get; set; }
 
         /// <summary>
         /// 当前计费模式
         /// </summary>
-        [JsonProperty("BillingMode")]
+        [Newtonsoft.Json.JsonProperty("BillingMode")]
         public ulong? BillingMode{ get; set; }
 
         /// <summary>
         /// 异步任务成功后的新计费模式
         /// </summary>
-        [JsonProperty("NewBillingMode")]
+        [Newtonsoft.Json.JsonProperty("NewBillingMode")]
         public ulong? NewBillingMode{ get; set; }
 
 

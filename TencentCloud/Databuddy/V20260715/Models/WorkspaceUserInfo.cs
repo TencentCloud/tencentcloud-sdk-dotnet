@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkspaceUserInfo : AbstractModel
+    public class WorkspaceUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户UIN</p>
         /// </summary>
-        [JsonProperty("UserUin")]
+        [Newtonsoft.Json.JsonProperty("UserUin")]
         public string UserUin{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>昵称</p>
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// <p>角色列表</p>
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public RoleBasicInfo[] Roles{ get; set; }
 
         /// <summary>
         /// <p>用户来源，group：用户组、user：用户</p>
         /// </summary>
-        [JsonProperty("UserSource")]
+        [Newtonsoft.Json.JsonProperty("UserSource")]
         public string UserSource{ get; set; }
 
         /// <summary>
         /// <p>创建时间，毫秒时间戳</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间，毫秒时间戳</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>是否主账号</p>
         /// </summary>
-        [JsonProperty("IsOwner")]
+        [Newtonsoft.Json.JsonProperty("IsOwner")]
         public bool? IsOwner{ get; set; }
 
         /// <summary>
         /// <p>0: 普通用户 1: entraId用户</p>
         /// </summary>
-        [JsonProperty("UserTag")]
+        [Newtonsoft.Json.JsonProperty("UserTag")]
         public long? UserTag{ get; set; }
 
         /// <summary>
         /// <p>是否具有 admin 权限的子账号</p>
         /// </summary>
-        [JsonProperty("IsAdmin")]
+        [Newtonsoft.Json.JsonProperty("IsAdmin")]
         public bool? IsAdmin{ get; set; }
 
         /// <summary>
         /// <p>合并后标签（用户直绑 + 用户组继承）</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public UserTagInfo[] Tags{ get; set; }
 
 

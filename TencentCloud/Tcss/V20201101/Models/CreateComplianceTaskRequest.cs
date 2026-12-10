@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateComplianceTaskRequest : AbstractModel
+    public class CreateComplianceTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,19 +30,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// ASSET_K8S, K8S资产
         /// AssetTypeSet, PolicySetId, PeriodTaskId三个参数，必须要给其中一个参数填写有效的值。
         /// </summary>
-        [JsonProperty("AssetTypeSet")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeSet")]
         public string[] AssetTypeSet{ get; set; }
 
         /// <summary>
         /// 按照策略集ID指定的策略执行合规检查。
         /// </summary>
-        [JsonProperty("PolicySetId")]
+        [Newtonsoft.Json.JsonProperty("PolicySetId")]
         public ulong? PolicySetId{ get; set; }
 
         /// <summary>
         /// 按照定时任务ID指定的策略执行合规检查。
         /// </summary>
-        [JsonProperty("PeriodTaskId")]
+        [Newtonsoft.Json.JsonProperty("PeriodTaskId")]
         public ulong? PeriodTaskId{ get; set; }
 
 

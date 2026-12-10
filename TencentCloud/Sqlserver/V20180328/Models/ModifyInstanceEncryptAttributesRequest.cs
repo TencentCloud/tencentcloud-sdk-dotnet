@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceEncryptAttributesRequest : AbstractModel
+    public class ModifyInstanceEncryptAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 证书归属。self-表示使用该账号自身的证书，others-表示引用其他账号的证书，kms-表示使用kms的CMK证书，默认取值self。
         /// </summary>
-        [JsonProperty("CertificateAttribution")]
+        [Newtonsoft.Json.JsonProperty("CertificateAttribution")]
         public string CertificateAttribution{ get; set; }
 
         /// <summary>
         /// 引用的其他主账号ID，当CertificateAttribution 为others时必填。
         /// </summary>
-        [JsonProperty("QuoteUin")]
+        [Newtonsoft.Json.JsonProperty("QuoteUin")]
         public string QuoteUin{ get; set; }
 
         /// <summary>
         /// CertificateAttribution为kms时必填
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// CertificateAttribution为kms时必填
         /// </summary>
-        [JsonProperty("KeyRegion")]
+        [Newtonsoft.Json.JsonProperty("KeyRegion")]
         public string KeyRegion{ get; set; }
 
 

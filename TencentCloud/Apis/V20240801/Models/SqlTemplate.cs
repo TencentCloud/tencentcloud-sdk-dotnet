@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SqlTemplate : AbstractModel
+    public class SqlTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配置方式  script  脚本 wizard 向导</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbConfigMode")]
+        [Newtonsoft.Json.JsonProperty("DbConfigMode")]
         public string DbConfigMode{ get; set; }
 
         /// <summary>
         /// <p>数据源ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataSourceID")]
+        [Newtonsoft.Json.JsonProperty("DataSourceID")]
         public string DataSourceID{ get; set; }
 
         /// <summary>
         /// <p>Sql代码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// <p>向导模式配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WizardConfig")]
+        [Newtonsoft.Json.JsonProperty("WizardConfig")]
         public WizardConfig WizardConfig{ get; set; }
 
 

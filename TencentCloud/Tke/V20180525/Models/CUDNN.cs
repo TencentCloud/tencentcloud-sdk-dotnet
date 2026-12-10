@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CUDNN : AbstractModel
+    public class CUDNN : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cuDNN的名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// cuDNN的版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// cuDNN的Dev名字
         /// </summary>
-        [JsonProperty("DevName")]
+        [Newtonsoft.Json.JsonProperty("DevName")]
         public string DevName{ get; set; }
 
         /// <summary>
         /// cuDNN的Doc名字
         /// </summary>
-        [JsonProperty("DocName")]
+        [Newtonsoft.Json.JsonProperty("DocName")]
         public string DocName{ get; set; }
 
 

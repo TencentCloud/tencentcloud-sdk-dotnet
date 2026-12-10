@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDSPADiscoveryTaskRequest : AbstractModel
+    public class CreateDSPADiscoveryTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 任务名称，1-60个字符，仅允许输入中文、英文字母、数字、'_'、'-'，并且开头和结尾需为中文、英文字母或者数字，Name不可重复
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 数据源ID
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// 任务开关，0 关闭，1 启用
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// 执行计划， 0立即 1定时，选择“立即”时，扫描周期只能选择单次
         /// </summary>
-        [JsonProperty("Plan")]
+        [Newtonsoft.Json.JsonProperty("Plan")]
         public long? Plan{ get; set; }
 
         /// <summary>
         /// 扫描周期，0单次 1每天 2每周 3每月
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 资源所在地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
@@ -76,63 +74,63 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// cynosdbmysql 表示TDSQL-C MySQL版,
         /// selfbuilt-db 表示自建数据库
         /// </summary>
-        [JsonProperty("DataSourceType")]
+        [Newtonsoft.Json.JsonProperty("DataSourceType")]
         public string DataSourceType{ get; set; }
 
         /// <summary>
         /// 通用规则集开关，0 关闭，1 启用
         /// </summary>
-        [JsonProperty("GeneralRuleSetEnable")]
+        [Newtonsoft.Json.JsonProperty("GeneralRuleSetEnable")]
         [System.Obsolete]
         public long? GeneralRuleSetEnable{ get; set; }
 
         /// <summary>
         /// 任务描述，最大长度为1024个字符
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 用于传入的数据源的条件，目前只支持数据库，所以目前表示数据库的名称，选择多个数据库，之间通过逗号分隔，若不选，则默认选择全部数据库
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public string Condition{ get; set; }
 
         /// <summary>
         /// 此参数必选。合规组ID列表，最多支持添加5个
         /// </summary>
-        [JsonProperty("ComplianceGroupIds")]
+        [Newtonsoft.Json.JsonProperty("ComplianceGroupIds")]
         public long?[] ComplianceGroupIds{ get; set; }
 
         /// <summary>
         /// 任务定时启动时间，格式如：2006-01-02 15:04:05
         /// 当执行计划（Plan字段）为”立即“时，定时启动时间不会生效，此场景下给该字段传值不会被保存。
         /// </summary>
-        [JsonProperty("TimingStartTime")]
+        [Newtonsoft.Json.JsonProperty("TimingStartTime")]
         public string TimingStartTime{ get; set; }
 
         /// <summary>
         /// random-随机，asc生序，desc降序
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 抽样的条数，范围30-1000
         /// </summary>
-        [JsonProperty("Rows")]
+        [Newtonsoft.Json.JsonProperty("Rows")]
         public long? Rows{ get; set; }
 
         /// <summary>
         /// 抽样的排序字段
         /// </summary>
-        [JsonProperty("GlobalOrderField")]
+        [Newtonsoft.Json.JsonProperty("GlobalOrderField")]
         public string GlobalOrderField{ get; set; }
 
         /// <summary>
         /// full:全量扫描 incre:变更扫描
         /// </summary>
-        [JsonProperty("ScanRange")]
+        [Newtonsoft.Json.JsonProperty("ScanRange")]
         public string ScanRange{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyPassThroughConfig : AbstractModel
+    public class AccessKeyPassThroughConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Access Key 字段统一注入位置，0:Header，1:Query</p>
         /// </summary>
-        [JsonProperty("KeyLocation")]
+        [Newtonsoft.Json.JsonProperty("KeyLocation")]
         public long? KeyLocation{ get; set; }
 
 

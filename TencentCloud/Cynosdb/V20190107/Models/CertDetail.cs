@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertDetail : AbstractModel
+    public class CertDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>证书ID</p>
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// <p>证书备注名</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>证书绑定的主域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>证书来源</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>有效期结束（秒级时间戳）</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>证书到期剩余天数</p>
         /// </summary>
-        [JsonProperty("RemainDays")]
+        [Newtonsoft.Json.JsonProperty("RemainDays")]
         public long? RemainDays{ get; set; }
 
         /// <summary>
         /// <p>证书状态，1为已通过</p>
         /// </summary>
-        [JsonProperty("CertStatus")]
+        [Newtonsoft.Json.JsonProperty("CertStatus")]
         public long? CertStatus{ get; set; }
 
 

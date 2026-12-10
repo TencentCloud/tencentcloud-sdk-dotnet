@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExpirationAwareness : AbstractModel
+    public class ExpirationAwareness : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceNetworkRequest : AbstractModel
+    public class ModifyInstanceNetworkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 希望转到的VPC网络的VpcId
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 希望转到的VPC网络的子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 如果需要指定VIP，填上该字段
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 如果需要指定VIPv6，填上该字段
         /// </summary>
-        [JsonProperty("Vipv6")]
+        [Newtonsoft.Json.JsonProperty("Vipv6")]
         public string Vipv6{ get; set; }
 
         /// <summary>
         /// VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。
         /// </summary>
-        [JsonProperty("VipReleaseDelay")]
+        [Newtonsoft.Json.JsonProperty("VipReleaseDelay")]
         public ulong? VipReleaseDelay{ get; set; }
 
 

@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePushResourceTaskStatisticsResponse : AbstractModel
+    public class DescribePushResourceTaskStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推送成功的设备总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessTotal")]
+        [Newtonsoft.Json.JsonProperty("SuccessTotal")]
         public ulong? SuccessTotal{ get; set; }
 
         /// <summary>
         /// 推送失败的设备总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailureTotal")]
+        [Newtonsoft.Json.JsonProperty("FailureTotal")]
         public ulong? FailureTotal{ get; set; }
 
         /// <summary>
         /// 正在推送的设备总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpgradingTotal")]
+        [Newtonsoft.Json.JsonProperty("UpgradingTotal")]
         public ulong? UpgradingTotal{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

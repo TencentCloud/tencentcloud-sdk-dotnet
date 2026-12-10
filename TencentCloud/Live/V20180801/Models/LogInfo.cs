@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogInfo : AbstractModel
+    public class LogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志名称。</p>
         /// </summary>
-        [JsonProperty("LogName")]
+        [Newtonsoft.Json.JsonProperty("LogName")]
         public string LogName{ get; set; }
 
         /// <summary>
         /// <p>日志 URL。</p>
         /// </summary>
-        [JsonProperty("LogUrl")]
+        [Newtonsoft.Json.JsonProperty("LogUrl")]
         public string LogUrl{ get; set; }
 
         /// <summary>
         /// <p>日志生成时间。<br>注：此字段为北京时间（UTC+8时区）。</p>
         /// </summary>
-        [JsonProperty("LogTime")]
+        [Newtonsoft.Json.JsonProperty("LogTime")]
         public string LogTime{ get; set; }
 
         /// <summary>
         /// <p>文件大小，单位字节。</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
 

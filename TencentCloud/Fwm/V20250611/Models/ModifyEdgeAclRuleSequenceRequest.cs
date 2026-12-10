@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEdgeAclRuleSequenceRequest : AbstractModel
+    public class ModifyEdgeAclRuleSequenceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 出入站方向 0=出向，1=入向
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public long? Direction{ get; set; }
 
         /// <summary>
         /// 规则组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 规则序号调整列表，必须包含所有受影响的规则
         /// </summary>
-        [JsonProperty("Sequences")]
+        [Newtonsoft.Json.JsonProperty("Sequences")]
         public SequenceIndex[] Sequences{ get; set; }
 
 

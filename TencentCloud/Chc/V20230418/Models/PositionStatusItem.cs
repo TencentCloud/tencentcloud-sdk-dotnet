@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PositionStatusItem : AbstractModel
+    public class PositionStatusItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态值
         /// </summary>
-        [JsonProperty("PositionStatus")]
+        [Newtonsoft.Json.JsonProperty("PositionStatus")]
         public ulong? PositionStatus{ get; set; }
 
         /// <summary>
         /// 对应的机位数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
 

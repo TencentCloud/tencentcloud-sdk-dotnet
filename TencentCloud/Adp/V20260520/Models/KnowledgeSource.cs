@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeSource : AbstractModel
+    public class KnowledgeSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否为大数据</p>
         /// </summary>
-        [JsonProperty("IsBigData")]
+        [Newtonsoft.Json.JsonProperty("IsBigData")]
         public bool? IsBigData{ get; set; }
 
         /// <summary>
         /// <p>是否为共享知识库</p>
         /// </summary>
-        [JsonProperty("IsShared")]
+        [Newtonsoft.Json.JsonProperty("IsShared")]
         public bool? IsShared{ get; set; }
 
         /// <summary>
         /// <p>知识库名</p>
         /// </summary>
-        [JsonProperty("KbName")]
+        [Newtonsoft.Json.JsonProperty("KbName")]
         public string KbName{ get; set; }
 
 

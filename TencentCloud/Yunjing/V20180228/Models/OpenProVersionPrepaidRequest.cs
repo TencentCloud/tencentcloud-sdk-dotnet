@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenProVersionPrepaidRequest : AbstractModel
+    public class OpenProVersionPrepaidRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 购买相关参数。
         /// </summary>
-        [JsonProperty("ChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("ChargePrepaid")]
         public ChargePrepaid ChargePrepaid{ get; set; }
 
         /// <summary>
         /// 需要开通专业版主机信息数组。
         /// </summary>
-        [JsonProperty("Machines")]
+        [Newtonsoft.Json.JsonProperty("Machines")]
         public ProVersionMachine[] Machines{ get; set; }
 
 

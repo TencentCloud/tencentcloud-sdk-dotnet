@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RewindCmqQueueRequest : AbstractModel
+    public class RewindCmqQueueRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 队列名字，在单个地域同一账号下唯一。队列名称是一个不超过64个字符的字符串，必须以字母为首字符，剩余部分可以包含字母、数字和横划线(-)。
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// 设定该时间，则（Batch）receiveMessage接口，会按照生产消息的先后顺序消费该时间戳以后的消息。
         /// </summary>
-        [JsonProperty("StartConsumeTime")]
+        [Newtonsoft.Json.JsonProperty("StartConsumeTime")]
         public ulong? StartConsumeTime{ get; set; }
 
 

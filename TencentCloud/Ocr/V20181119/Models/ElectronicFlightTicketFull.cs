@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElectronicFlightTicketFull : AbstractModel
+    public class ElectronicFlightTicketFull : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 旅客姓名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 有效身份证件号码
         /// </summary>
-        [JsonProperty("UserID")]
+        [Newtonsoft.Json.JsonProperty("UserID")]
         public string UserID{ get; set; }
 
         /// <summary>
         /// 签注
         /// </summary>
-        [JsonProperty("Endorsement")]
+        [Newtonsoft.Json.JsonProperty("Endorsement")]
         public string Endorsement{ get; set; }
 
         /// <summary>
         /// GP单号
         /// </summary>
-        [JsonProperty("GPOrder")]
+        [Newtonsoft.Json.JsonProperty("GPOrder")]
         public string GPOrder{ get; set; }
 
         /// <summary>
         /// 发票号码
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// 票价
         /// </summary>
-        [JsonProperty("Fare")]
+        [Newtonsoft.Json.JsonProperty("Fare")]
         public string Fare{ get; set; }
 
         /// <summary>
         /// 燃油附加费
         /// </summary>
-        [JsonProperty("FuelSurcharge")]
+        [Newtonsoft.Json.JsonProperty("FuelSurcharge")]
         public string FuelSurcharge{ get; set; }
 
         /// <summary>
         /// 增值税税率
         /// </summary>
-        [JsonProperty("TaxRate")]
+        [Newtonsoft.Json.JsonProperty("TaxRate")]
         public string TaxRate{ get; set; }
 
         /// <summary>
         /// 增值税税额
         /// </summary>
-        [JsonProperty("Tax")]
+        [Newtonsoft.Json.JsonProperty("Tax")]
         public string Tax{ get; set; }
 
         /// <summary>
         /// 民航发展基金
         /// </summary>
-        [JsonProperty("DevelopmentFund")]
+        [Newtonsoft.Json.JsonProperty("DevelopmentFund")]
         public string DevelopmentFund{ get; set; }
 
         /// <summary>
         /// 其他税费
         /// </summary>
-        [JsonProperty("OtherTax")]
+        [Newtonsoft.Json.JsonProperty("OtherTax")]
         public string OtherTax{ get; set; }
 
         /// <summary>
         /// 合计
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// 电子客票号码
         /// </summary>
-        [JsonProperty("ElectronicTicketNum")]
+        [Newtonsoft.Json.JsonProperty("ElectronicTicketNum")]
         public string ElectronicTicketNum{ get; set; }
 
         /// <summary>
         /// 验证码
         /// </summary>
-        [JsonProperty("VerificationCode")]
+        [Newtonsoft.Json.JsonProperty("VerificationCode")]
         public string VerificationCode{ get; set; }
 
         /// <summary>
         /// 提示信息
         /// </summary>
-        [JsonProperty("PromptInformation")]
+        [Newtonsoft.Json.JsonProperty("PromptInformation")]
         public string PromptInformation{ get; set; }
 
         /// <summary>
         /// 保险费
         /// </summary>
-        [JsonProperty("Insurance")]
+        [Newtonsoft.Json.JsonProperty("Insurance")]
         public string Insurance{ get; set; }
 
         /// <summary>
         /// 填开单位
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// 填开时间
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 国内国际标识
         /// </summary>
-        [JsonProperty("DomesticInternationalTag")]
+        [Newtonsoft.Json.JsonProperty("DomesticInternationalTag")]
         public string DomesticInternationalTag{ get; set; }
 
         /// <summary>
         /// 购买方名称
         /// </summary>
-        [JsonProperty("Buyer")]
+        [Newtonsoft.Json.JsonProperty("Buyer")]
         public string Buyer{ get; set; }
 
         /// <summary>
         /// 销售方名称
         /// </summary>
-        [JsonProperty("Seller")]
+        [Newtonsoft.Json.JsonProperty("Seller")]
         public string Seller{ get; set; }
 
         /// <summary>
         /// 统一社会信用代码
         /// </summary>
-        [JsonProperty("BuyerTaxID")]
+        [Newtonsoft.Json.JsonProperty("BuyerTaxID")]
         public string BuyerTaxID{ get; set; }
 
         /// <summary>
         /// 机票详细信息元组
         /// </summary>
-        [JsonProperty("FlightItems")]
+        [Newtonsoft.Json.JsonProperty("FlightItems")]
         public FlightItemInfo[] FlightItems{ get; set; }
 
         /// <summary>
         /// 机票开具状态
         /// </summary>
-        [JsonProperty("InvoiceStatus")]
+        [Newtonsoft.Json.JsonProperty("InvoiceStatus")]
         public string InvoiceStatus{ get; set; }
 
 

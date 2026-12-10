@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchemaDifference : AbstractModel
+    public class SchemaDifference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结构不一致的表所在库
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// 结构不一致的表所在schema
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// 结构不一致的表
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// 源库表结构
         /// </summary>
-        [JsonProperty("SrcSchema")]
+        [Newtonsoft.Json.JsonProperty("SrcSchema")]
         public string SrcSchema{ get; set; }
 
         /// <summary>
         /// 目标库表结构
         /// </summary>
-        [JsonProperty("DstSchema")]
+        [Newtonsoft.Json.JsonProperty("DstSchema")]
         public string DstSchema{ get; set; }
 
 

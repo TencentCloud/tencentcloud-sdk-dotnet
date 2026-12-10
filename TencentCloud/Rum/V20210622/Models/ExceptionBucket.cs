@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExceptionBucket : AbstractModel
+    public class ExceptionBucket : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>固定目录分类 key，与请求平台、CategoryKeys 或 EventTypes 派生目录一致。</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>精确事件行数，0至9007199254740991的整数，0必须保留。</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// <p>是否为计入 TotalCount 的互斥主项。包含项为false，不重复计总。</p>
         /// </summary>
-        [JsonProperty("IncludedInTotal")]
+        [Newtonsoft.Json.JsonProperty("IncludedInTotal")]
         public bool? IncludedInTotal{ get; set; }
 
         /// <summary>
         /// <p>包含项所属主项的 Key；主项不返回该字段。</p>
         /// </summary>
-        [JsonProperty("ParentKey")]
+        [Newtonsoft.Json.JsonProperty("ParentKey")]
         public string ParentKey{ get; set; }
 
 

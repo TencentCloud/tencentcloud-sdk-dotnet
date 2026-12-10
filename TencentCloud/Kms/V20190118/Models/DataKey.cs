@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataKey : AbstractModel
+    public class DataKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DataKey的全局唯一标识。
         /// </summary>
-        [JsonProperty("DataKeyId")]
+        [Newtonsoft.Json.JsonProperty("DataKeyId")]
         public string DataKeyId{ get; set; }
 
 

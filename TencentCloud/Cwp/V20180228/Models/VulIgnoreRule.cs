@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulIgnoreRule : AbstractModel
+    public class VulIgnoreRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞规则ID
         /// </summary>
-        [JsonProperty("VulID")]
+        [Newtonsoft.Json.JsonProperty("VulID")]
         public ulong? VulID{ get; set; }
 
         /// <summary>
         /// <li>0:全部主机</li>
         /// <li>1:自选主机</li>
         /// </summary>
-        [JsonProperty("AssetScopeType")]
+        [Newtonsoft.Json.JsonProperty("AssetScopeType")]
         public ulong? AssetScopeType{ get; set; }
 
         /// <summary>
         /// 自选主机情况下自选主机quuid列表
         /// </summary>
-        [JsonProperty("IncludeQuuidList")]
+        [Newtonsoft.Json.JsonProperty("IncludeQuuidList")]
         public string[] IncludeQuuidList{ get; set; }
 
         /// <summary>
         /// 全部主机情况下排出的主机
         /// </summary>
-        [JsonProperty("ExcludeQuuidList")]
+        [Newtonsoft.Json.JsonProperty("ExcludeQuuidList")]
         public string[] ExcludeQuuidList{ get; set; }
 
         /// <summary>
         /// 忽略的原因
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 配置主机数
         /// </summary>
-        [JsonProperty("ConfigHostCount")]
+        [Newtonsoft.Json.JsonProperty("ConfigHostCount")]
         public ulong? ConfigHostCount{ get; set; }
 
         /// <summary>
         /// 实际受影响主机数
         /// </summary>
-        [JsonProperty("AffectedHostCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedHostCount")]
         public ulong? AffectedHostCount{ get; set; }
 
         /// <summary>
         /// 漏洞名字
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// 忽略规则ID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public ulong? RuleID{ get; set; }
 
         /// <summary>
         /// 最近更新时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

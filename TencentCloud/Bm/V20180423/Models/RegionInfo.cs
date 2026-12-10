@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionInfo : AbstractModel
+    public class RegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域ID
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 地域整型ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// 地域描述
         /// </summary>
-        [JsonProperty("RegionDescription")]
+        [Newtonsoft.Json.JsonProperty("RegionDescription")]
         public string RegionDescription{ get; set; }
 
         /// <summary>
         /// 该地域下的可用区信息
         /// </summary>
-        [JsonProperty("ZoneInfoSet")]
+        [Newtonsoft.Json.JsonProperty("ZoneInfoSet")]
         public ZoneInfo[] ZoneInfoSet{ get; set; }
 
 

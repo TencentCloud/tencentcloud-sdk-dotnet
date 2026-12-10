@@ -17,138 +17,136 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLog : AbstractModel
+    public class AuditLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 影响行数。
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public long? AffectRows{ get; set; }
 
         /// <summary>
         /// 错误码。
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// SQL 类型。
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// 审计策略名称，逐步下线。
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 数据库名称。
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string DBName{ get; set; }
 
         /// <summary>
         /// SQL 语句。
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// 客户端地址。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 用户名。
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 执行时间，微秒。
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public long? ExecTime{ get; set; }
 
         /// <summary>
         /// 时间。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// 返回行数。
         /// </summary>
-        [JsonProperty("SentRows")]
+        [Newtonsoft.Json.JsonProperty("SentRows")]
         public long? SentRows{ get; set; }
 
         /// <summary>
         /// 线程ID。
         /// </summary>
-        [JsonProperty("ThreadId")]
+        [Newtonsoft.Json.JsonProperty("ThreadId")]
         public long? ThreadId{ get; set; }
 
         /// <summary>
         /// 扫描行数。
         /// </summary>
-        [JsonProperty("CheckRows")]
+        [Newtonsoft.Json.JsonProperty("CheckRows")]
         public long? CheckRows{ get; set; }
 
         /// <summary>
         /// cpu执行时间，微秒。
         /// </summary>
-        [JsonProperty("CpuTime")]
+        [Newtonsoft.Json.JsonProperty("CpuTime")]
         public float? CpuTime{ get; set; }
 
         /// <summary>
         /// IO等待时间，微秒。
         /// </summary>
-        [JsonProperty("IoWaitTime")]
+        [Newtonsoft.Json.JsonProperty("IoWaitTime")]
         public ulong? IoWaitTime{ get; set; }
 
         /// <summary>
         /// 锁等待时间，微秒。
         /// </summary>
-        [JsonProperty("LockWaitTime")]
+        [Newtonsoft.Json.JsonProperty("LockWaitTime")]
         public ulong? LockWaitTime{ get; set; }
 
         /// <summary>
         /// 开始时间，与timestamp构成一个精确到纳秒的时间。
         /// </summary>
-        [JsonProperty("NsTime")]
+        [Newtonsoft.Json.JsonProperty("NsTime")]
         public ulong? NsTime{ get; set; }
 
         /// <summary>
         /// 事物持续时间，微秒。
         /// </summary>
-        [JsonProperty("TrxLivingTime")]
+        [Newtonsoft.Json.JsonProperty("TrxLivingTime")]
         public ulong? TrxLivingTime{ get; set; }
 
         /// <summary>
         /// 日志命中规则模板的基本信息
         /// </summary>
-        [JsonProperty("TemplateInfo")]
+        [Newtonsoft.Json.JsonProperty("TemplateInfo")]
         public LogRuleTemplateInfo[] TemplateInfo{ get; set; }
 
         /// <summary>
         ///  事务ID
         /// </summary>
-        [JsonProperty("TrxId")]
+        [Newtonsoft.Json.JsonProperty("TrxId")]
         public long? TrxId{ get; set; }
 
         /// <summary>
         /// 端口
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientPort")]
+        [Newtonsoft.Json.JsonProperty("ClientPort")]
         public long? ClientPort{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Bma.V20221115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBPBrandRequest : AbstractModel
+    public class CreateBPBrandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 品牌名称
         /// </summary>
-        [JsonProperty("BrandName")]
+        [Newtonsoft.Json.JsonProperty("BrandName")]
         public string BrandName{ get; set; }
 
         /// <summary>
         /// 企业名称
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// 品牌logo
         /// </summary>
-        [JsonProperty("BrandLogo")]
+        [Newtonsoft.Json.JsonProperty("BrandLogo")]
         public string BrandLogo{ get; set; }
 
         /// <summary>
         /// 联系电话
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 营业执照
         /// </summary>
-        [JsonProperty("License")]
+        [Newtonsoft.Json.JsonProperty("License")]
         public string License{ get; set; }
 
         /// <summary>
         /// 授权书
         /// </summary>
-        [JsonProperty("Authorization")]
+        [Newtonsoft.Json.JsonProperty("Authorization")]
         public string Authorization{ get; set; }
 
         /// <summary>
         /// 商标名称
         /// </summary>
-        [JsonProperty("TrademarkNames")]
+        [Newtonsoft.Json.JsonProperty("TrademarkNames")]
         public string[] TrademarkNames{ get; set; }
 
         /// <summary>
         /// 商标证明
         /// </summary>
-        [JsonProperty("Trademarks")]
+        [Newtonsoft.Json.JsonProperty("Trademarks")]
         public string[] Trademarks{ get; set; }
 
         /// <summary>
         /// 是否涉及转让: 0-不转让 1-转让
         /// </summary>
-        [JsonProperty("IsTransfers")]
+        [Newtonsoft.Json.JsonProperty("IsTransfers")]
         public string[] IsTransfers{ get; set; }
 
         /// <summary>
         /// 转让证明
         /// </summary>
-        [JsonProperty("Transfers")]
+        [Newtonsoft.Json.JsonProperty("Transfers")]
         public string[] Transfers{ get; set; }
 
         /// <summary>
         /// 保护网址
         /// </summary>
-        [JsonProperty("ProtectURLs")]
+        [Newtonsoft.Json.JsonProperty("ProtectURLs")]
         public string[] ProtectURLs{ get; set; }
 
         /// <summary>
         /// 保护应用
         /// </summary>
-        [JsonProperty("ProtectAPPs")]
+        [Newtonsoft.Json.JsonProperty("ProtectAPPs")]
         public string[] ProtectAPPs{ get; set; }
 
         /// <summary>
         /// 保护公众号
         /// </summary>
-        [JsonProperty("ProtectOfficialAccounts")]
+        [Newtonsoft.Json.JsonProperty("ProtectOfficialAccounts")]
         public string[] ProtectOfficialAccounts{ get; set; }
 
         /// <summary>
         /// 保护小程序
         /// </summary>
-        [JsonProperty("ProtectMiniPrograms")]
+        [Newtonsoft.Json.JsonProperty("ProtectMiniPrograms")]
         public string[] ProtectMiniPrograms{ get; set; }
 
         /// <summary>
         /// 请求来源：0-反钓鱼 2-反假冒
         /// </summary>
-        [JsonProperty("APISource")]
+        [Newtonsoft.Json.JsonProperty("APISource")]
         public long? APISource{ get; set; }
 
 

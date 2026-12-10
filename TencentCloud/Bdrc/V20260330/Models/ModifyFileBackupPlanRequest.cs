@@ -17,79 +17,77 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFileBackupPlanRequest : AbstractModel
+    public class ModifyFileBackupPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份计划ID，此参数必填。</p>
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// <p>备份策略ID</p>
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         [System.Obsolete]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// <p>计划名称</p>
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// <p>备份路径列表，1~20 个</p>
         /// </summary>
-        [JsonProperty("BackupPaths")]
+        [Newtonsoft.Json.JsonProperty("BackupPaths")]
         public string[] BackupPaths{ get; set; }
 
         /// <summary>
         /// <p>包含文件类型，0~20 个</p>
         /// </summary>
-        [JsonProperty("IncludeFileTypes")]
+        [Newtonsoft.Json.JsonProperty("IncludeFileTypes")]
         public string[] IncludeFileTypes{ get; set; }
 
         /// <summary>
         /// <p>排除文件路径列表，0~20 个</p>
         /// </summary>
-        [JsonProperty("ExcludePatterns")]
+        [Newtonsoft.Json.JsonProperty("ExcludePatterns")]
         public string[] ExcludePatterns{ get; set; }
 
         /// <summary>
         /// <p>是否排除系统目录</p>
         /// </summary>
-        [JsonProperty("ExcludeSystemDirectories")]
+        [Newtonsoft.Json.JsonProperty("ExcludeSystemDirectories")]
         public bool? ExcludeSystemDirectories{ get; set; }
 
         /// <summary>
         /// <p>备份库ID</p>
         /// </summary>
-        [JsonProperty("BackupStorageId")]
+        [Newtonsoft.Json.JsonProperty("BackupStorageId")]
         [System.Obsolete]
         public string BackupStorageId{ get; set; }
 
         /// <summary>
         /// <p>计划状态，可选值：normal（正常）、paused（暂停）</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>是否备份对象ACL（仅COS备份支持）</p><p>枚举值：</p><ul><li>true： 是</li><li>false： 否</li></ul>
         /// </summary>
-        [JsonProperty("EnableObjectAcl")]
+        [Newtonsoft.Json.JsonProperty("EnableObjectAcl")]
         public bool? EnableObjectAcl{ get; set; }
 
         /// <summary>
         /// <p>是否备份对象标签（仅COS备份支持）</p><p>枚举值：</p><ul><li>true： 是</li><li>false： 否</li></ul>
         /// </summary>
-        [JsonProperty("EnableObjectTags")]
+        [Newtonsoft.Json.JsonProperty("EnableObjectTags")]
         public bool? EnableObjectTags{ get; set; }
 
 

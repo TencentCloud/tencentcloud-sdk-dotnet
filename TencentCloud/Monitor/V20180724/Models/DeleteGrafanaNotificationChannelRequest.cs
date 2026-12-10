@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGrafanaNotificationChannelRequest : AbstractModel
+    public class DeleteGrafanaNotificationChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>通道 ID 数组。例如：nchannel-abcd1234，通过 DescribeGrafanaChannels 获取</p>
         /// </summary>
-        [JsonProperty("ChannelIDs")]
+        [Newtonsoft.Json.JsonProperty("ChannelIDs")]
         public string[] ChannelIDs{ get; set; }
 
         /// <summary>
         /// <p>Grafana 实例 ID，例如：grafana-abcdefgh</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

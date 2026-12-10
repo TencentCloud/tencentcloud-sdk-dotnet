@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFenceBindRequest : AbstractModel
+    public class ModifyFenceBindRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 围栏Id
         /// </summary>
-        [JsonProperty("FenceId")]
+        [Newtonsoft.Json.JsonProperty("FenceId")]
         public long? FenceId{ get; set; }
 
         /// <summary>
         /// 围栏绑定的产品列表
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public FenceBindProductItem[] Items{ get; set; }
 
 

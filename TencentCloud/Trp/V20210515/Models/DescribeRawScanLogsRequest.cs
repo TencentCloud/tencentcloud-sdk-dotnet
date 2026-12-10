@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRawScanLogsRequest : AbstractModel
+    public class DescribeRawScanLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业ID, 默认为当前企业
         /// 如果有渠道权限，可以传 0 会查渠道下所有的企业
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 分页数量，默认为 20，最大为 1000
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 当前分页，默认为 1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 从哪个日志后查询
         /// 即: LogId > $AfterLogId
         /// </summary>
-        [JsonProperty("AfterLogId")]
+        [Newtonsoft.Json.JsonProperty("AfterLogId")]
         public ulong? AfterLogId{ get; set; }
 
         /// <summary>
         /// 开始时间 >= StartTime
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间 < EndTime
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomRecordInfo : AbstractModel
+    public class CustomRecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("StopTime")]
+        [Newtonsoft.Json.JsonProperty("StopTime")]
         public ulong? StopTime{ get; set; }
 
         /// <summary>
         /// 总时长
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 文件格式
         /// </summary>
-        [JsonProperty("FileFormat")]
+        [Newtonsoft.Json.JsonProperty("FileFormat")]
         public string FileFormat{ get; set; }
 
         /// <summary>
         /// 流url
         /// </summary>
-        [JsonProperty("RecordUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordUrl")]
         public string RecordUrl{ get; set; }
 
         /// <summary>
         /// 流大小
         /// </summary>
-        [JsonProperty("RecordSize")]
+        [Newtonsoft.Json.JsonProperty("RecordSize")]
         public ulong? RecordSize{ get; set; }
 
         /// <summary>
         /// 流ID
         /// </summary>
-        [JsonProperty("VideoId")]
+        [Newtonsoft.Json.JsonProperty("VideoId")]
         public string VideoId{ get; set; }
 
         /// <summary>
         /// 任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

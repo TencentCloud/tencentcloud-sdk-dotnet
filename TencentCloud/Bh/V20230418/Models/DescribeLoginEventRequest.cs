@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoginEventRequest : AbstractModel
+    public class DescribeLoginEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户名，如果不包含其他条件时对user_name or real_name两个字段模糊查询
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 姓名，模糊查询
         /// </summary>
-        [JsonProperty("RealName")]
+        [Newtonsoft.Json.JsonProperty("RealName")]
         public string RealName{ get; set; }
 
         /// <summary>
         /// 查询时间范围，起始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 查询时间范围，结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 来源IP，模糊查询
         /// </summary>
-        [JsonProperty("SourceIp")]
+        [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
         /// 登录入口：1-字符界面,2-图形界面，3-web页面, 4-API
         /// </summary>
-        [JsonProperty("Entry")]
+        [Newtonsoft.Json.JsonProperty("Entry")]
         public ulong? Entry{ get; set; }
 
         /// <summary>
         /// 登录入口：1-字符界面,2-图形界面，3-web页面, 4-API
         /// </summary>
-        [JsonProperty("EntrySet")]
+        [Newtonsoft.Json.JsonProperty("EntrySet")]
         public ulong?[] EntrySet{ get; set; }
 
         /// <summary>
         /// 操作结果，1-成功，2-失败
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public ulong? Result{ get; set; }
 
         /// <summary>
         /// 操作结果，1-成功，2-失败
         /// </summary>
-        [JsonProperty("ResultSet")]
+        [Newtonsoft.Json.JsonProperty("ResultSet")]
         public ulong?[] ResultSet{ get; set; }
 
         /// <summary>
         /// 分页偏移位置，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页每页记录数，默认20，最大200
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

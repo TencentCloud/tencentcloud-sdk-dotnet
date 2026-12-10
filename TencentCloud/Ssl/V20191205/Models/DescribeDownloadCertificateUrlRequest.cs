@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDownloadCertificateUrlRequest : AbstractModel
+    public class DescribeDownloadCertificateUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书ID
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// 下载的服务类型: nginx tomcat apache iis jks other root， 不传则默认下载nginx格式
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
 

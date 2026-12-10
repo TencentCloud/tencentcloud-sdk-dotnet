@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpnConnectionAttributeRequest : AbstractModel
+    public class ModifyVpnConnectionAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPN通道实例ID。形如：bmvpnx-f49l6u0z。
         /// </summary>
-        [JsonProperty("VpnConnectionId")]
+        [Newtonsoft.Json.JsonProperty("VpnConnectionId")]
         public string VpnConnectionId{ get; set; }
 
         /// <summary>
         /// VPC实例ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPN通道名称，可任意命名，但不得超过60个字符。
         /// </summary>
-        [JsonProperty("VpnConnectionName")]
+        [Newtonsoft.Json.JsonProperty("VpnConnectionName")]
         public string VpnConnectionName{ get; set; }
 
         /// <summary>
         /// 预共享密钥。
         /// </summary>
-        [JsonProperty("PreShareKey")]
+        [Newtonsoft.Json.JsonProperty("PreShareKey")]
         public string PreShareKey{ get; set; }
 
         /// <summary>
         /// SPD策略组，例如：{"10.0.0.5/24":["172.123.10.5/16"]}，10.0.0.5/24是vpc内网段172.123.10.5/16是IDC网段。用户指定VPC内哪些网段可以和您IDC中哪些网段通信。
         /// </summary>
-        [JsonProperty("SecurityPolicyDatabases")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyDatabases")]
         public SecurityPolicyDatabase[] SecurityPolicyDatabases{ get; set; }
 
         /// <summary>
         /// IKE配置（Internet Key Exchange，因特网密钥交换），IKE具有一套自我保护机制，用户配置网络安全协议。
         /// </summary>
-        [JsonProperty("IKEOptionsSpecification")]
+        [Newtonsoft.Json.JsonProperty("IKEOptionsSpecification")]
         public IKEOptionsSpecification IKEOptionsSpecification{ get; set; }
 
         /// <summary>
         /// IPSec配置，腾讯云提供IPSec安全会话设置。
         /// </summary>
-        [JsonProperty("IPSECOptionsSpecification")]
+        [Newtonsoft.Json.JsonProperty("IPSECOptionsSpecification")]
         public IPSECOptionsSpecification IPSECOptionsSpecification{ get; set; }
 
 

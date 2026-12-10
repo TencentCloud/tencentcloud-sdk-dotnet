@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrderEvent : AbstractModel
+    public class CreateOrderEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>订单ID</p>
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// <p>订单金额</p>
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public Amount Amount{ get; set; }
 
         /// <summary>
         /// <p>商家信息</p>
         /// </summary>
-        [JsonProperty("Merchant")]
+        [Newtonsoft.Json.JsonProperty("Merchant")]
         public Merchant Merchant{ get; set; }
 
         /// <summary>
         /// <p>账单信息</p>
         /// </summary>
-        [JsonProperty("Billing")]
+        [Newtonsoft.Json.JsonProperty("Billing")]
         public Billing Billing{ get; set; }
 
         /// <summary>
         /// <p>商品信息</p>
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public Item[] Items{ get; set; }
 
         /// <summary>
         /// <p>物流信息</p>
         /// </summary>
-        [JsonProperty("Delivery")]
+        [Newtonsoft.Json.JsonProperty("Delivery")]
         public Delivery Delivery{ get; set; }
 
         /// <summary>
         /// <p>营销活动信息</p>
         /// </summary>
-        [JsonProperty("Promotions")]
+        [Newtonsoft.Json.JsonProperty("Promotions")]
         public Promotion[] Promotions{ get; set; }
 
         /// <summary>
         /// <p>与RCE约定的定制化信息，为K:V 格式的对象数组，示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

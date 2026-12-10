@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AICallExtractConfigElement : AbstractModel
+    public class AICallExtractConfigElement : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// Boolean 布尔值
         /// Number 数字
         /// </summary>
-        [JsonProperty("InfoType")]
+        [Newtonsoft.Json.JsonProperty("InfoType")]
         public string InfoType{ get; set; }
 
         /// <summary>
         /// 配置项名称，不可重复
         /// </summary>
-        [JsonProperty("InfoName")]
+        [Newtonsoft.Json.JsonProperty("InfoName")]
         public string InfoName{ get; set; }
 
         /// <summary>
         /// 配置项具体内容
         /// </summary>
-        [JsonProperty("InfoContent")]
+        [Newtonsoft.Json.JsonProperty("InfoContent")]
         public string InfoContent{ get; set; }
 
         /// <summary>
         /// 配置项提取内容示例
         /// </summary>
-        [JsonProperty("Examples")]
+        [Newtonsoft.Json.JsonProperty("Examples")]
         public string[] Examples{ get; set; }
 
         /// <summary>
         /// InfoType 为 Selector，需要配置此字段
         /// </summary>
-        [JsonProperty("Choices")]
+        [Newtonsoft.Json.JsonProperty("Choices")]
         public string[] Choices{ get; set; }
 
 

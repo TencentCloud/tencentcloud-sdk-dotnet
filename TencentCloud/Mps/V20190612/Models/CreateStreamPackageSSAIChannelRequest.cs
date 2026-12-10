@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStreamPackageSSAIChannelRequest : AbstractModel
+    public class CreateStreamPackageSSAIChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 广告插入配置名称，全局唯一，不能与其他频道重复。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 源流地址前缀
         /// </summary>
-        [JsonProperty("ContentSource")]
+        [Newtonsoft.Json.JsonProperty("ContentSource")]
         public string ContentSource{ get; set; }
 
         /// <summary>
         /// 广告插入配置
         /// </summary>
-        [JsonProperty("SSAIInfo")]
+        [Newtonsoft.Json.JsonProperty("SSAIInfo")]
         public SSAIConf SSAIInfo{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Item : AbstractModel
+    public class Item : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>商品ID</p>
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// <p>商品名称</p>
         /// </summary>
-        [JsonProperty("ItemName")]
+        [Newtonsoft.Json.JsonProperty("ItemName")]
         public string ItemName{ get; set; }
 
         /// <summary>
         /// <p>商品类别</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>商品单价</p>
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public Amount Price{ get; set; }
 
         /// <summary>
         /// <p>如果商品有UPC码（Universal Product Code），请提供</p>
         /// </summary>
-        [JsonProperty("UPC")]
+        [Newtonsoft.Json.JsonProperty("UPC")]
         public string UPC{ get; set; }
 
         /// <summary>
         /// <p>如果商品有EAN码（European Article Number），请提供</p>
         /// </summary>
-        [JsonProperty("EAN")]
+        [Newtonsoft.Json.JsonProperty("EAN")]
         public string EAN{ get; set; }
 
         /// <summary>
         /// <p>如果商品有SKU码（Stock Keeping Unit），请提供</p>
         /// </summary>
-        [JsonProperty("SKU")]
+        [Newtonsoft.Json.JsonProperty("SKU")]
         public string SKU{ get; set; }
 
         /// <summary>
         /// <p>如果商品有ISBN码（International Standard Book Number ），请提供</p>
         /// </summary>
-        [JsonProperty("ISBN")]
+        [Newtonsoft.Json.JsonProperty("ISBN")]
         public string ISBN{ get; set; }
 
         /// <summary>
         /// <p>商品品牌</p>
         /// </summary>
-        [JsonProperty("Brand")]
+        [Newtonsoft.Json.JsonProperty("Brand")]
         public string Brand{ get; set; }
 
         /// <summary>
         /// <p>商品数量</p>
         /// </summary>
-        [JsonProperty("Quantity")]
+        [Newtonsoft.Json.JsonProperty("Quantity")]
         public long? Quantity{ get; set; }
 
         /// <summary>
         /// <p>生产厂商</p>
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// <p>商品标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VirtualPrivateCloud : AbstractModel
+    public class VirtualPrivateCloud : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络ID，形如vpc-xxx。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络子网ID，形如subnet-xxx。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
@@ -43,26 +41,26 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 
         /// 默认取值：FALSE。
         /// </summary>
-        [JsonProperty("AsVpcGateway")]
+        [Newtonsoft.Json.JsonProperty("AsVpcGateway")]
         public bool? AsVpcGateway{ get; set; }
 
         /// <summary>
         /// 私有网络子网 IP 数组，在创建实例、修改实例vpc属性操作中可使用此参数。
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
         /// <summary>
         /// 为弹性网卡指定随机生成的 IPv6 地址数量。
         /// </summary>
-        [JsonProperty("Ipv6AddressCount")]
+        [Newtonsoft.Json.JsonProperty("Ipv6AddressCount")]
         public long? Ipv6AddressCount{ get; set; }
 
         /// <summary>
         /// runInstances接口创建三网ipv6地址使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ipv6SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("Ipv6SubnetIds")]
         public string[] Ipv6SubnetIds{ get; set; }
 
 

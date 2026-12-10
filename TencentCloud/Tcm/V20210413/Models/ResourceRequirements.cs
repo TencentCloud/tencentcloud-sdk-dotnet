@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceRequirements : AbstractModel
+    public class ResourceRequirements : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Limits 描述了允许的最大计算资源量。
         /// </summary>
-        [JsonProperty("Limits")]
+        [Newtonsoft.Json.JsonProperty("Limits")]
         public Resource[] Limits{ get; set; }
 
         /// <summary>
         /// Requests 描述所需的最小计算资源量。
         /// </summary>
-        [JsonProperty("Requests")]
+        [Newtonsoft.Json.JsonProperty("Requests")]
         public Resource[] Requests{ get; set; }
 
 

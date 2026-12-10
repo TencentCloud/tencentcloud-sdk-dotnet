@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClsConditionInfo : AbstractModel
+    public class ClsConditionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 条件属性，目前只支持 VpcID
         /// </summary>
-        [JsonProperty("Attributes")]
+        [Newtonsoft.Json.JsonProperty("Attributes")]
         public string Attributes{ get; set; }
 
         /// <summary>
         /// 条件规则，1:等于，2:不等于
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public ulong? Rule{ get; set; }
 
         /// <summary>
         /// 对应条件属性的值
         /// </summary>
-        [JsonProperty("ConditionValue")]
+        [Newtonsoft.Json.JsonProperty("ConditionValue")]
         public string ConditionValue{ get; set; }
 
 

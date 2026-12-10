@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTKEEdgeClusterRequest : AbstractModel
+    public class UpdateTKEEdgeClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 边缘计算集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 边缘计算集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 边缘计算集群描述信息
         /// </summary>
-        [JsonProperty("ClusterDesc")]
+        [Newtonsoft.Json.JsonProperty("ClusterDesc")]
         public string ClusterDesc{ get; set; }
 
         /// <summary>
         /// 边缘计算集群的pod cidr
         /// </summary>
-        [JsonProperty("PodCIDR")]
+        [Newtonsoft.Json.JsonProperty("PodCIDR")]
         public string PodCIDR{ get; set; }
 
         /// <summary>
         /// 边缘计算集群的service cidr
         /// </summary>
-        [JsonProperty("ServiceCIDR")]
+        [Newtonsoft.Json.JsonProperty("ServiceCIDR")]
         public string ServiceCIDR{ get; set; }
 
         /// <summary>
         /// 边缘计算集群公网访问LB信息
         /// </summary>
-        [JsonProperty("PublicLB")]
+        [Newtonsoft.Json.JsonProperty("PublicLB")]
         public EdgeClusterPublicLB PublicLB{ get; set; }
 
         /// <summary>
         /// 边缘计算集群内网访问LB信息
         /// </summary>
-        [JsonProperty("InternalLB")]
+        [Newtonsoft.Json.JsonProperty("InternalLB")]
         public EdgeClusterInternalLB InternalLB{ get; set; }
 
         /// <summary>
         /// 边缘计算集群的CoreDns部署信息
         /// </summary>
-        [JsonProperty("CoreDns")]
+        [Newtonsoft.Json.JsonProperty("CoreDns")]
         public string CoreDns{ get; set; }
 
         /// <summary>
         /// 边缘计算集群的健康检查多地域部署信息
         /// </summary>
-        [JsonProperty("HealthRegion")]
+        [Newtonsoft.Json.JsonProperty("HealthRegion")]
         public string HealthRegion{ get; set; }
 
         /// <summary>
         /// 边缘计算集群的健康检查部署信息
         /// </summary>
-        [JsonProperty("Health")]
+        [Newtonsoft.Json.JsonProperty("Health")]
         public string Health{ get; set; }
 
         /// <summary>
         /// 边缘计算集群的GridDaemon部署信息
         /// </summary>
-        [JsonProperty("GridDaemon")]
+        [Newtonsoft.Json.JsonProperty("GridDaemon")]
         public string GridDaemon{ get; set; }
 
         /// <summary>
         /// 边缘集群开启自动升配
         /// </summary>
-        [JsonProperty("AutoUpgradeClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("AutoUpgradeClusterLevel")]
         public bool? AutoUpgradeClusterLevel{ get; set; }
 
         /// <summary>
         /// 边缘集群的集群规模
         /// </summary>
-        [JsonProperty("ClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("ClusterLevel")]
         public string ClusterLevel{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Annotation : AbstractModel
+    public class Annotation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源当前实际配置。长度为0~256位字符，即资源不合规配置
         /// </summary>
-        [JsonProperty("Configuration")]
+        [Newtonsoft.Json.JsonProperty("Configuration")]
         public string Configuration{ get; set; }
 
         /// <summary>
         /// 资源期望配置。长度为0~256位字符，即资源合规配置
         /// </summary>
-        [JsonProperty("DesiredValue")]
+        [Newtonsoft.Json.JsonProperty("DesiredValue")]
         public string DesiredValue{ get; set; }
 
         /// <summary>
         /// 资源当前配置和期望配置之间的比较运算符。长度为0~16位字符，自定义规则上报评估结果此字段可能为空
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 当前配置在资源属性结构体中的JSON路径。长度为0~256位字符，自定义规则上报评估结果此字段可能为空
         /// </summary>
-        [JsonProperty("Property")]
+        [Newtonsoft.Json.JsonProperty("Property")]
         public string Property{ get; set; }
 
 

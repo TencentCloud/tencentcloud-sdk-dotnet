@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaterialModifiedEvent : AbstractModel
+    public class MaterialModifiedEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体 Id。
         /// </summary>
-        [JsonProperty("MaterialId")]
+        [Newtonsoft.Json.JsonProperty("MaterialId")]
         public string MaterialId{ get; set; }
 
         /// <summary>
         /// 更新后的媒体名称。如未更新则为空。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 更新后的媒体预置标签列表。如未更新媒体预置标签，则该字段为空数组。
         /// </summary>
-        [JsonProperty("PresetTagIdSet")]
+        [Newtonsoft.Json.JsonProperty("PresetTagIdSet")]
         public string[] PresetTagIdSet{ get; set; }
 
         /// <summary>
         /// 更新后的媒体自定义标签列表。如未更新媒体自定义标签，则该字段为空数组。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public string[] TagSet{ get; set; }
 
 

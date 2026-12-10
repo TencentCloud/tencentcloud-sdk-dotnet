@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Overview : AbstractModel
+    public class Overview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过期license数量
         /// </summary>
-        [JsonProperty("Expired")]
+        [Newtonsoft.Json.JsonProperty("Expired")]
         public ulong? Expired{ get; set; }
 
         /// <summary>
         /// 有效license数量
         /// </summary>
-        [JsonProperty("Valid")]
+        [Newtonsoft.Json.JsonProperty("Valid")]
         public ulong? Valid{ get; set; }
 
         /// <summary>
         /// 临期license数量
         /// </summary>
-        [JsonProperty("Near")]
+        [Newtonsoft.Json.JsonProperty("Near")]
         public ulong? Near{ get; set; }
 
 

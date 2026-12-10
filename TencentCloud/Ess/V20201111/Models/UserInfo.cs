@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserInfo : AbstractModel
+    public class UserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户在平台中的编号（UserId）</p><p>UserId 获取方式：<a href="https://qcloudimg.tencent-cloud.cn/raw/6b054d6161b04c24855de15cb243f6bf.png" target="_blank">点击查看</a></p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>用户的来源渠道，一般不用传，特定场景根据接口说明传值</p>
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         [System.Obsolete]
         public string Channel{ get; set; }
 
         /// <summary>
         /// <p>用户在渠道的编号，一般不用传，特定场景根据接口说明传值</p>
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         [System.Obsolete]
         public string OpenId{ get; set; }
 
         /// <summary>
         /// <p>用户真实IP，内部字段，暂未开放</p>
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         [System.Obsolete]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// <p>用户代理IP，内部字段，暂未开放</p>
         /// </summary>
-        [JsonProperty("ProxyIp")]
+        [Newtonsoft.Json.JsonProperty("ProxyIp")]
         [System.Obsolete]
         public string ProxyIp{ get; set; }
 

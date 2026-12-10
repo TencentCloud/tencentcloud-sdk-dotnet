@@ -17,11 +17,9 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginSettings : AbstractModel
+    public class LoginSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.As.V20180419.Models
         /// - 若不指定该参数，则由系统随机生成密码，并通过站内信方式通知到用户。
         /// 特殊符号的取值范围： [( ) ` ~ ! @ # $ % ^ & * - + = | { } [ ] : ; ' , . ? / ]
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 密钥ID列表。关联密钥后，就可以通过对应的私钥来访问实例；KeyId可通过接口[DescribeKeyPairs](https://cloud.tencent.com/document/api/213/15699)获取，密钥与密码不能同时指定，同时Windows操作系统不支持指定密钥。当前仅支持购买的时候指定一个密钥。
         /// </summary>
-        [JsonProperty("KeyIds")]
+        [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>TRUE：表示保持镜像的登录设置</li>
         /// <li>FALSE：表示不保持镜像的登录设置</li>默认取值：FALSE。
         /// </summary>
-        [JsonProperty("KeepImageLogin")]
+        [Newtonsoft.Json.JsonProperty("KeepImageLogin")]
         public bool? KeepImageLogin{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineItemDetect : AbstractModel
+    public class BaselineItemDetect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项Id
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public long? ItemId{ get; set; }
 
         /// <summary>
         /// 项名称
         /// </summary>
-        [JsonProperty("ItemName")]
+        [Newtonsoft.Json.JsonProperty("ItemName")]
         public string ItemName{ get; set; }
 
         /// <summary>
         /// 项描述
         /// </summary>
-        [JsonProperty("ItemDesc")]
+        [Newtonsoft.Json.JsonProperty("ItemDesc")]
         public string ItemDesc{ get; set; }
 
         /// <summary>
         /// 修复方法
         /// </summary>
-        [JsonProperty("FixMethod")]
+        [Newtonsoft.Json.JsonProperty("FixMethod")]
         public string FixMethod{ get; set; }
 
         /// <summary>
         /// 所属规则
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 0:未通过 1:忽略 3:通过 5:检测中
         /// </summary>
-        [JsonProperty("DetectStatus")]
+        [Newtonsoft.Json.JsonProperty("DetectStatus")]
         public long? DetectStatus{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 影响服务器数
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// 首次检测时间
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// 最后检测时间
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
         /// <summary>
         /// 检测结果,Json字符串
         /// </summary>
-        [JsonProperty("DetectResult")]
+        [Newtonsoft.Json.JsonProperty("DetectResult")]
         public string DetectResult{ get; set; }
 
         /// <summary>
         /// 所属规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// 通过的服务器数
         /// </summary>
-        [JsonProperty("PassedHostCount")]
+        [Newtonsoft.Json.JsonProperty("PassedHostCount")]
         public long? PassedHostCount{ get; set; }
 
         /// <summary>
         /// 未通过的服务器数
         /// </summary>
-        [JsonProperty("NotPassedHostCount")]
+        [Newtonsoft.Json.JsonProperty("NotPassedHostCount")]
         public long? NotPassedHostCount{ get; set; }
 
 

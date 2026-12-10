@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstanceRequest : AbstractModel
+    public class CreateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ClientToken是一个由客户端生成的唯一的、区分大小写、不超过64个ASCII字符的字符串。例如，ClientToken=123e4567-e89b-12d3-a456-42665544****。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// 产品一层code
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// 产品二层code
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// 地域code
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// 可用区code
         /// </summary>
-        [JsonProperty("ZoneCode")]
+        [Newtonsoft.Json.JsonProperty("ZoneCode")]
         public string ZoneCode{ get; set; }
 
         /// <summary>
         /// 付费类型，取值：  PrePay：预付费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 商品详情信息
         /// </summary>
-        [JsonProperty("Parameter")]
+        [Newtonsoft.Json.JsonProperty("Parameter")]
         public string Parameter{ get; set; }
 
         /// <summary>
         /// 商品数量，默认取值1
         /// </summary>
-        [JsonProperty("Quantity")]
+        [Newtonsoft.Json.JsonProperty("Quantity")]
         public long? Quantity{ get; set; }
 
         /// <summary>
         /// 项目id，默认取0
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 新购时长，取值上限：36，默认取值1
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 新购时长单位，取值：m：按月购买，y：按年购买，默认取值m
         /// </summary>
-        [JsonProperty("PeriodUnit")]
+        [Newtonsoft.Json.JsonProperty("PeriodUnit")]
         public string PeriodUnit{ get; set; }
 
         /// <summary>
         /// 自动续费标识，取值：NOTIFY_AND_MANUAL_RENEW：手动续费，NOTIFY_AND_AUTO_RENEW：自动续费，DISABLE_NOTIFY_AND_MANUAL_RENEW：到期不续，默认取值NOTIFY_AND_MANUAL_RENEW
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
 

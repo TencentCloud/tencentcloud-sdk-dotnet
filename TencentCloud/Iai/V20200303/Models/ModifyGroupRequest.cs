@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGroupRequest : AbstractModel
+    public class ModifyGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人员库ID，取值为创建人员库接口中的GroupId。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 人员库名称。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 需要修改的人员库自定义描述字段，key-value。
         /// </summary>
-        [JsonProperty("GroupExDescriptionInfos")]
+        [Newtonsoft.Json.JsonProperty("GroupExDescriptionInfos")]
         public GroupExDescriptionInfo[] GroupExDescriptionInfos{ get; set; }
 
         /// <summary>
         /// 人员库信息备注。
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
 

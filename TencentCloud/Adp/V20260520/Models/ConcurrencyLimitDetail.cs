@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConcurrencyLimitDetail : AbstractModel
+    public class ConcurrencyLimitDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>调用来源（subject_type 决定 subject_id/subject_name 的含义，如 APP 时 subject_id=app_id、subject_name=app_name）</p>
         /// </summary>
-        [JsonProperty("CallSource")]
+        [Newtonsoft.Json.JsonProperty("CallSource")]
         public CallSource CallSource{ get; set; }
 
         /// <summary>
         /// <p>超限发生时间（Unix秒）</p>
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public string EventTime{ get; set; }
 
         /// <summary>
         /// <p>模型名称</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>请求内容（用户请求的原始查询文本）</p>
         /// </summary>
-        [JsonProperty("RequestQuery")]
+        [Newtonsoft.Json.JsonProperty("RequestQuery")]
         public string RequestQuery{ get; set; }
 
         /// <summary>
         /// <p>空间 ID</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
 

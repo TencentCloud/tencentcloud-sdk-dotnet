@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecretInfo : AbstractModel
+    public class SecretInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 密钥上传方式，可选值：manual、upload
         /// </summary>
-        [JsonProperty("SecretSource")]
+        [Newtonsoft.Json.JsonProperty("SecretSource")]
         public string SecretSource{ get; set; }
 
         /// <summary>
         /// 密钥内容（用户手动输入/前端从密钥文件提取出的密钥内容）
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// 上传的密钥文件文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceListInfo : AbstractModel
+    public class ResourceListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源类型
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 资源名称
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// 资源状态
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public string ResourceStatus{ get; set; }
 
         /// <summary>
         /// 1 :已删除 2：未删除
         /// </summary>
-        [JsonProperty("ResourceDelete")]
+        [Newtonsoft.Json.JsonProperty("ResourceDelete")]
         public ulong? ResourceDelete{ get; set; }
 
         /// <summary>
         /// 资源创建时间
         /// </summary>
-        [JsonProperty("ResourceCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ResourceCreateTime")]
         public string ResourceCreateTime{ get; set; }
 
         /// <summary>
         /// 标签信息
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("ResourceZone")]
+        [Newtonsoft.Json.JsonProperty("ResourceZone")]
         public string ResourceZone{ get; set; }
 
         /// <summary>
         /// 合规状态
         /// </summary>
-        [JsonProperty("ComplianceResult")]
+        [Newtonsoft.Json.JsonProperty("ComplianceResult")]
         public string ComplianceResult{ get; set; }
 
 

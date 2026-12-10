@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableProjectRequest : AbstractModel
+    public class DisableProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 模块名称
         /// </summary>
-        [JsonProperty("ModuleKey")]
+        [Newtonsoft.Json.JsonProperty("ModuleKey")]
         public string ModuleKey{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDevicesRequest : AbstractModel
+    public class CreateDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 创建设备的数量，数量范围1-100
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public ulong? Number{ get; set; }
 
         /// <summary>
         /// 设备名称前缀，支持英文、数字，不超过10字符
         /// </summary>
-        [JsonProperty("NamePrefix")]
+        [Newtonsoft.Json.JsonProperty("NamePrefix")]
         public string NamePrefix{ get; set; }
 
         /// <summary>
         /// 操作人
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

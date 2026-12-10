@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateResourcePackageRequest : AbstractModel
+    public class CreateResourcePackageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例类型，目前固定传cynosdb-serverless
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 资源包使用地域chineseMainland-中国内地通用，overseas-港澳台及海外通用
         /// </summary>
-        [JsonProperty("PackageRegion")]
+        [Newtonsoft.Json.JsonProperty("PackageRegion")]
         public string PackageRegion{ get; set; }
 
         /// <summary>
         /// 资源包类型：CCU-计算资源包，DISK-存储资源包
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// 资源包版本
         /// base-基础版本，common-通用版本，enterprise-企业版本
         /// </summary>
-        [JsonProperty("PackageVersion")]
+        [Newtonsoft.Json.JsonProperty("PackageVersion")]
         public string PackageVersion{ get; set; }
 
         /// <summary>
         /// 资源包大小，计算资源单位：个；存储资源：GB
         /// </summary>
-        [JsonProperty("PackageSpec")]
+        [Newtonsoft.Json.JsonProperty("PackageSpec")]
         public float? PackageSpec{ get; set; }
 
         /// <summary>
         /// 资源包有效期，单位:天
         /// </summary>
-        [JsonProperty("ExpireDay")]
+        [Newtonsoft.Json.JsonProperty("ExpireDay")]
         public long? ExpireDay{ get; set; }
 
         /// <summary>
         /// 购买资源包个数
         /// </summary>
-        [JsonProperty("PackageCount")]
+        [Newtonsoft.Json.JsonProperty("PackageCount")]
         public long? PackageCount{ get; set; }
 
         /// <summary>
         /// 资源包名称
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
 

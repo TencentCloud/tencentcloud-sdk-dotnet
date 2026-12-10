@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SequenceIndex : AbstractModel
+    public class SequenceIndex : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 原规则序号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public long? OrderIndex{ get; set; }
 
         /// <summary>
         /// 新规则序号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NewOrderIndex")]
+        [Newtonsoft.Json.JsonProperty("NewOrderIndex")]
         public long? NewOrderIndex{ get; set; }
 
 

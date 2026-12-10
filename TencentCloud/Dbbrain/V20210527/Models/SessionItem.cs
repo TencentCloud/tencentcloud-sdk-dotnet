@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionItem : AbstractModel
+    public class SessionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>访问来源。</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>当前访问来源活跃连接数</p>
         /// </summary>
-        [JsonProperty("ActiveConn")]
+        [Newtonsoft.Json.JsonProperty("ActiveConn")]
         public string ActiveConn{ get; set; }
 
         /// <summary>
         /// <p>当前访问来源总连接数</p>
         /// </summary>
-        [JsonProperty("AllConn")]
+        [Newtonsoft.Json.JsonProperty("AllConn")]
         public long? AllConn{ get; set; }
 
         /// <summary>
         /// <p>是否为内网ip</p>
         /// </summary>
-        [JsonProperty("IsInternalIp")]
+        [Newtonsoft.Json.JsonProperty("IsInternalIp")]
         public bool? IsInternalIp{ get; set; }
 
 

@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class APIDocInfo : AbstractModel
+    public class APIDocInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API文档ID
         /// </summary>
-        [JsonProperty("ApiDocId")]
+        [Newtonsoft.Json.JsonProperty("ApiDocId")]
         public string ApiDocId{ get; set; }
 
         /// <summary>
         /// API文档名称
         /// </summary>
-        [JsonProperty("ApiDocName")]
+        [Newtonsoft.Json.JsonProperty("ApiDocName")]
         public string ApiDocName{ get; set; }
 
         /// <summary>
         /// API文档构建状态
         /// </summary>
-        [JsonProperty("ApiDocStatus")]
+        [Newtonsoft.Json.JsonProperty("ApiDocStatus")]
         public string ApiDocStatus{ get; set; }
 
         /// <summary>
         /// API文档API数量
         /// </summary>
-        [JsonProperty("ApiCount")]
+        [Newtonsoft.Json.JsonProperty("ApiCount")]
         public long? ApiCount{ get; set; }
 
         /// <summary>
         /// API文档查看次数
         /// </summary>
-        [JsonProperty("ViewCount")]
+        [Newtonsoft.Json.JsonProperty("ViewCount")]
         public long? ViewCount{ get; set; }
 
         /// <summary>
         /// API文档发布次数
         /// </summary>
-        [JsonProperty("ReleaseCount")]
+        [Newtonsoft.Json.JsonProperty("ReleaseCount")]
         public long? ReleaseCount{ get; set; }
 
         /// <summary>
         /// API文档访问URI
         /// </summary>
-        [JsonProperty("ApiDocUri")]
+        [Newtonsoft.Json.JsonProperty("ApiDocUri")]
         public string ApiDocUri{ get; set; }
 
         /// <summary>
         /// API文档分享密码
         /// </summary>
-        [JsonProperty("SharePassword")]
+        [Newtonsoft.Json.JsonProperty("SharePassword")]
         public string SharePassword{ get; set; }
 
         /// <summary>
         /// API文档更新时间
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// 服务ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 环境信息
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
         /// 生成API文档的API ID
         /// </summary>
-        [JsonProperty("ApiIds")]
+        [Newtonsoft.Json.JsonProperty("ApiIds")]
         public string[] ApiIds{ get; set; }
 
         /// <summary>
         /// 服务名称
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 生成API文档的API名称
         /// </summary>
-        [JsonProperty("ApiNames")]
+        [Newtonsoft.Json.JsonProperty("ApiNames")]
         public string[] ApiNames{ get; set; }
 
         /// <summary>
         /// 标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

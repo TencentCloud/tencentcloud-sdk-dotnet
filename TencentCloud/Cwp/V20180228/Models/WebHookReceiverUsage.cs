@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebHookReceiverUsage : AbstractModel
+    public class WebHookReceiverUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接收人id
         /// </summary>
-        [JsonProperty("ReceiverId")]
+        [Newtonsoft.Json.JsonProperty("ReceiverId")]
         public long? ReceiverId{ get; set; }
 
         /// <summary>
         /// 接收人名称
         /// </summary>
-        [JsonProperty("ReceiverName")]
+        [Newtonsoft.Json.JsonProperty("ReceiverName")]
         public string ReceiverName{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
 

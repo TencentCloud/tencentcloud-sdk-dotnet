@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupDeviceItem : AbstractModel
+    public class GroupDeviceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备唯一标识
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// 设备状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 扩展信息
         /// </summary>
-        [JsonProperty("ExtraInformation")]
+        [Newtonsoft.Json.JsonProperty("ExtraInformation")]
         public string ExtraInformation{ get; set; }
 
         /// <summary>
         /// 设备类型
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public long? DeviceType{ get; set; }
 
         /// <summary>
         /// rtsp地址
         /// </summary>
-        [JsonProperty("RTSPUrl")]
+        [Newtonsoft.Json.JsonProperty("RTSPUrl")]
         public string RTSPUrl{ get; set; }
 
         /// <summary>
         /// 设备编码
         /// </summary>
-        [JsonProperty("DeviceCode")]
+        [Newtonsoft.Json.JsonProperty("DeviceCode")]
         public string DeviceCode{ get; set; }
 
         /// <summary>
         /// 是否存在录像
         /// </summary>
-        [JsonProperty("IsRecord")]
+        [Newtonsoft.Json.JsonProperty("IsRecord")]
         public long? IsRecord{ get; set; }
 
         /// <summary>
         /// 该设备是否可录制
         /// </summary>
-        [JsonProperty("Recordable")]
+        [Newtonsoft.Json.JsonProperty("Recordable")]
         public long? Recordable{ get; set; }
 
         /// <summary>
         /// 设备接入协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 设备创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 设备通道总数
         /// </summary>
-        [JsonProperty("ChannelNum")]
+        [Newtonsoft.Json.JsonProperty("ChannelNum")]
         public long? ChannelNum{ get; set; }
 
         /// <summary>
         /// 设备视频通道总数
         /// </summary>
-        [JsonProperty("VideoChannelNum")]
+        [Newtonsoft.Json.JsonProperty("VideoChannelNum")]
         public long? VideoChannelNum{ get; set; }
 
 

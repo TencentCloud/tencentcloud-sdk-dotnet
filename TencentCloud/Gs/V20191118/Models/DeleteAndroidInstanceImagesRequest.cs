@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAndroidInstanceImagesRequest : AbstractModel
+    public class DeleteAndroidInstanceImagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像 ID 列表</p>
         /// </summary>
-        [JsonProperty("AndroidInstanceImageIds")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceImageIds")]
         public string[] AndroidInstanceImageIds{ get; set; }
 
 

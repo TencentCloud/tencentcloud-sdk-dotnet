@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddLoginWhiteListsRequest : AbstractModel
+    public class AddLoginWhiteListsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>异地登录白名单实体</p>
         /// </summary>
-        [JsonProperty("HostLoginWhiteObj")]
+        [Newtonsoft.Json.JsonProperty("HostLoginWhiteObj")]
         public HostLoginWhiteObj HostLoginWhiteObj{ get; set; }
 
         /// <summary>
         /// <p>事件同步处理方式：<br>  &quot;&quot; -- 不操作<br>  &quot;All&quot; -- 将符合此配置的所有事件记录加白<br>  &quot;Id&quot; -- 将EventId对应的事件记录加白</p>
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public string ProcessType{ get; set; }
 
         /// <summary>
         /// <p>异地登录事件ID，当ProcessType为Id时此项必填</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
 

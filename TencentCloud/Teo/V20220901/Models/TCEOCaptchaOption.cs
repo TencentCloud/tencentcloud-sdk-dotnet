@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TCEOCaptchaOption : AbstractModel
+    public class TCEOCaptchaOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>浏览器端 WebView 人机校验交互模式。</p><p>枚举值：</p><ul><li>Invisible： 无感验证</li><li>Adaptive： 自适应交互验证</li></ul><p>默认值：Invisible</p>
         /// </summary>
-        [JsonProperty("CaptchaMode")]
+        [Newtonsoft.Json.JsonProperty("CaptchaMode")]
         public string CaptchaMode{ get; set; }
 
         /// <summary>
         /// <p>移动端原生 App 人机校验交互模式。</p><p>枚举值：</p><ul><li>Invisible： 无感验证</li><li>Visible： 交互验证</li></ul><p>默认值：Invisible</p>
         /// </summary>
-        [JsonProperty("MobileCaptchaMode")]
+        [Newtonsoft.Json.JsonProperty("MobileCaptchaMode")]
         public string MobileCaptchaMode{ get; set; }
 
 

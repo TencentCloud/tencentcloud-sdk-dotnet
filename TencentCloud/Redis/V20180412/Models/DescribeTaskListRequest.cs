@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskListRequest : AbstractModel
+    public class DescribeTaskListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定实例 ID。例如：crs-xjhsdj****。请登录[Redis控制台](https://console.cloud.tencent.com/redis)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称。请登录 [Redis 控制台](https://console.cloud.tencent.com/redis/instance/list)在实例列表复制实例名称。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 每页输出的任务列表大小。默认为 20，最多输出100条。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移量。取值需为 Limit 的整数倍：offset=limit*(页码-1)，默认值为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 该字段已废弃, 请忽略, 项目 ID
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         [System.Obsolete]
         public long?[] ProjectIds{ get; set; }
 
@@ -114,25 +112,25 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - FLOW_MODIFY_PROXY_NUM："069"，加（减）Proxy 节点。
         /// - FLOW_MODIFYBACKUPMOD："070"，变更实例备份模式。
         /// </summary>
-        [JsonProperty("TaskTypes")]
+        [Newtonsoft.Json.JsonProperty("TaskTypes")]
         public string[] TaskTypes{ get; set; }
 
         /// <summary>
         /// 任务执行的起始时间，格式如：2021-12-30 00:00:00，支持查询近30天内数据。
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// 任务运行的终止时间。格式如：2021-12-30 20:59:35，支持查询近30天内数据。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 该参数为内部使用，请忽略。
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long?[] TaskStatus{ get; set; }
 
         /// <summary>
@@ -142,20 +140,20 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 2：完成。
         /// - 4：失败。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long?[] Result{ get; set; }
 
         /// <summary>
         /// 该字段已废弃，使用OperateUin代替，请忽略。
         /// </summary>
-        [JsonProperty("OperatorUin")]
+        [Newtonsoft.Json.JsonProperty("OperatorUin")]
         [System.Obsolete]
         public long?[] OperatorUin{ get; set; }
 
         /// <summary>
         /// 操作者账号 ID，UIN。
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string[] OperateUin{ get; set; }
 
 

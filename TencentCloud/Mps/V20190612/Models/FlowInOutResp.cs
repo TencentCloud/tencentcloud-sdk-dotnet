@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowInOutResp : AbstractModel
+    public class FlowInOutResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流Id。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// 该Flow关联的媒体传输事件EventId。
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// 媒体传输输入流所属的区域，取值和InputRegion相同。
         /// </summary>
-        [JsonProperty("FlowRegion")]
+        [Newtonsoft.Json.JsonProperty("FlowRegion")]
         public string FlowRegion{ get; set; }
 
         /// <summary>
         /// 当返回是输出类型时非空，output所在Region。
         /// </summary>
-        [JsonProperty("OutputRegion")]
+        [Newtonsoft.Json.JsonProperty("OutputRegion")]
         public string OutputRegion{ get; set; }
 
         /// <summary>
         /// EventName。
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// InOutType为Input有效。
         /// </summary>
-        [JsonProperty("InputName")]
+        [Newtonsoft.Json.JsonProperty("InputName")]
         public string InputName{ get; set; }
 
         /// <summary>
         /// InOutType为Output有效。
         /// </summary>
-        [JsonProperty("OutputName")]
+        [Newtonsoft.Json.JsonProperty("OutputName")]
         public string OutputName{ get; set; }
 
         /// <summary>
         /// Input或者Output的Id。
         /// </summary>
-        [JsonProperty("InOutId")]
+        [Newtonsoft.Json.JsonProperty("InOutId")]
         public string InOutId{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Input：输入
         /// Outpu：输出。
         /// </summary>
-        [JsonProperty("InOutType")]
+        [Newtonsoft.Json.JsonProperty("InOutType")]
         public string InOutType{ get; set; }
 
 

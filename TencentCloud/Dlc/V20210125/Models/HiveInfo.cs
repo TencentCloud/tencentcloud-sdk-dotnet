@@ -17,94 +17,92 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HiveInfo : AbstractModel
+    public class HiveInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// hive metastore的地址
         /// </summary>
-        [JsonProperty("MetaStoreUrl")]
+        [Newtonsoft.Json.JsonProperty("MetaStoreUrl")]
         public string MetaStoreUrl{ get; set; }
 
         /// <summary>
         /// hive数据源类型，代表数据储存的位置，COS或者HDFS
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 数据源所在的私有网络信息
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public DatasourceConnectionLocation Location{ get; set; }
 
         /// <summary>
         /// 如果类型为HDFS，需要传一个用户名
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 如果类型为HDFS，需要选择是否高可用
         /// </summary>
-        [JsonProperty("HighAvailability")]
+        [Newtonsoft.Json.JsonProperty("HighAvailability")]
         public bool? HighAvailability{ get; set; }
 
         /// <summary>
         /// 如果类型为COS，需要填写COS桶连接
         /// </summary>
-        [JsonProperty("BucketUrl")]
+        [Newtonsoft.Json.JsonProperty("BucketUrl")]
         public string BucketUrl{ get; set; }
 
         /// <summary>
         /// json字符串。如果类型为HDFS，需要填写该字段
         /// </summary>
-        [JsonProperty("HdfsProperties")]
+        [Newtonsoft.Json.JsonProperty("HdfsProperties")]
         public string HdfsProperties{ get; set; }
 
         /// <summary>
         /// Hive的元数据库信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mysql")]
+        [Newtonsoft.Json.JsonProperty("Mysql")]
         public MysqlInfo Mysql{ get; set; }
 
         /// <summary>
         /// emr集群Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// emr集群名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// EMR集群中hive组件的版本号
         /// </summary>
-        [JsonProperty("HiveVersion")]
+        [Newtonsoft.Json.JsonProperty("HiveVersion")]
         public string HiveVersion{ get; set; }
 
         /// <summary>
         /// Kerberos详细信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KerberosInfo")]
+        [Newtonsoft.Json.JsonProperty("KerberosInfo")]
         public KerberosInfo KerberosInfo{ get; set; }
 
         /// <summary>
         /// 是否开启Kerberos
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KerberosEnable")]
+        [Newtonsoft.Json.JsonProperty("KerberosEnable")]
         public bool? KerberosEnable{ get; set; }
 
 

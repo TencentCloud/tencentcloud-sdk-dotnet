@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGatewayApisRequest : AbstractModel
+    public class DescribeGatewayApisRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分组ID</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>翻页偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>每页的记录数</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>搜索关键字，支持 API path</p>
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// <p>部署组ID</p>
         /// </summary>
-        [JsonProperty("GatewayDeployGroupId")]
+        [Newtonsoft.Json.JsonProperty("GatewayDeployGroupId")]
         public string GatewayDeployGroupId{ get; set; }
 
         /// <summary>
         /// <p>发布状态, drafted(未发布)/released(已发布)/releasing(发布中)/failed(发布失败)</p>
         /// </summary>
-        [JsonProperty("ReleaseStatus")]
+        [Newtonsoft.Json.JsonProperty("ReleaseStatus")]
         public string ReleaseStatus{ get; set; }
 
         /// <summary>
         /// <p>返回扩展出参字段名</p>
         /// </summary>
-        [JsonProperty("ExtendFieldList")]
+        [Newtonsoft.Json.JsonProperty("ExtendFieldList")]
         public string[] ExtendFieldList{ get; set; }
 
         /// <summary>
         /// <p>服务接口状态</p><p>枚举值：</p><ul><li>ONLINE： 在线状态</li><li>OFFLINE： 离线状态</li><li>UNKNOWN： 未知</li><li>DELETED： 查询MS API不存在</li></ul>
         /// </summary>
-        [JsonProperty("ApiOnlineStatus")]
+        [Newtonsoft.Json.JsonProperty("ApiOnlineStatus")]
         public string ApiOnlineStatus{ get; set; }
 
 

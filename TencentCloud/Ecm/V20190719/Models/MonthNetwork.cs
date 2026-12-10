@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonthNetwork : AbstractModel
+    public class MonthNetwork : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点zone信息
         /// </summary>
-        [JsonProperty("ZoneInfo")]
+        [Newtonsoft.Json.JsonProperty("ZoneInfo")]
         public ZoneInfo ZoneInfo{ get; set; }
 
         /// <summary>
         /// 带宽月份 示例"202103"
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// 带宽包id 格式如"bwp-xxxxxxxx"
         /// </summary>
-        [JsonProperty("BandwidthPkgId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPkgId")]
         public string BandwidthPkgId{ get; set; }
 
         /// <summary>
         /// 运营商简称 取值范围"CUCC;CTCC;CMCC"
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public string Isp{ get; set; }
 
         /// <summary>
         /// 入网带宽包峰值,取值范围0.0-xxx.xxx
         /// </summary>
-        [JsonProperty("TrafficMaxIn")]
+        [Newtonsoft.Json.JsonProperty("TrafficMaxIn")]
         public float? TrafficMaxIn{ get; set; }
 
         /// <summary>
         /// 出网带宽包峰值,取值范围0.0-xxx.xxx
         /// </summary>
-        [JsonProperty("TrafficMaxOut")]
+        [Newtonsoft.Json.JsonProperty("TrafficMaxOut")]
         public float? TrafficMaxOut{ get; set; }
 
         /// <summary>
         /// 计费带宽,取值范围0.0-xxx.xxx
         /// </summary>
-        [JsonProperty("FeeTraffic")]
+        [Newtonsoft.Json.JsonProperty("FeeTraffic")]
         public float? FeeTraffic{ get; set; }
 
         /// <summary>
         /// 月计费带宽起始时间 格式"yyyy-mm-dd HH:mm:ss"
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 月计费带宽结束时间 格式"yyyy-mm-dd HH:mm:ss"
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 月计费带宽实际有效天数 整形必须大于等于0
         /// </summary>
-        [JsonProperty("EffectiveDays")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDays")]
         public long? EffectiveDays{ get; set; }
 
         /// <summary>
         /// 指定月份的实际天数 实例 30
         /// </summary>
-        [JsonProperty("MonthDays")]
+        [Newtonsoft.Json.JsonProperty("MonthDays")]
         public long? MonthDays{ get; set; }
 
         /// <summary>
         /// 有效天占比 保留小数点后四位0.2134
         /// </summary>
-        [JsonProperty("EffectiveDaysRate")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDaysRate")]
         public float? EffectiveDaysRate{ get; set; }
 
         /// <summary>
         /// 计费带宽包类型 实例"Address","LoadBalance","AddressIpv6"
         /// </summary>
-        [JsonProperty("BandwidthPkgType")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPkgType")]
         public string BandwidthPkgType{ get; set; }
 
 

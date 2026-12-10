@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobsOverviewResponse : AbstractModel
+    public class DescribeJobsOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业任务数量</p>
         /// </summary>
-        [JsonProperty("JobTotal")]
+        [Newtonsoft.Json.JsonProperty("JobTotal")]
         public ulong? JobTotal{ get; set; }
 
         /// <summary>
         /// <p>排队中的作业任务数量</p>
         /// </summary>
-        [JsonProperty("QueuingJobTotal")]
+        [Newtonsoft.Json.JsonProperty("QueuingJobTotal")]
         public ulong? QueuingJobTotal{ get; set; }
 
         /// <summary>
         /// <p>运行中的作业数量</p>
         /// </summary>
-        [JsonProperty("RunningJobTotal")]
+        [Newtonsoft.Json.JsonProperty("RunningJobTotal")]
         public ulong? RunningJobTotal{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

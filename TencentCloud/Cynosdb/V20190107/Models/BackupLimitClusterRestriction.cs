@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupLimitClusterRestriction : AbstractModel
+    public class BackupLimitClusterRestriction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 下载限制配置
         /// </summary>
-        [JsonProperty("BackupLimitRestriction")]
+        [Newtonsoft.Json.JsonProperty("BackupLimitRestriction")]
         public BackupLimitRestriction BackupLimitRestriction{ get; set; }
 
 

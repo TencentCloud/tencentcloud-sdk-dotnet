@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIWorkbenchSREDigitalTwinWorkLogDetail : AbstractModel
+    public class AIWorkbenchSREDigitalTwinWorkLogDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作日志详细内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 工作日志任务类型
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 工作日志相关对话ID
         /// </summary>
-        [JsonProperty("DialogID")]
+        [Newtonsoft.Json.JsonProperty("DialogID")]
         public long? DialogID{ get; set; }
 
 

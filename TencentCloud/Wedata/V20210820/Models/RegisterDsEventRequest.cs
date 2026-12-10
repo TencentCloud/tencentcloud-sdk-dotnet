@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterDsEventRequest : AbstractModel
+    public class RegisterDsEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 事件名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 事件周期类型 1、分钟：MIN    2、小时 ：HOUR    3、天：DAY	
         /// </summary>
-        [JsonProperty("EventSubType")]
+        [Newtonsoft.Json.JsonProperty("EventSubType")]
         public string EventSubType{ get; set; }
 
         /// <summary>
         /// 事件存活时间，值为大于0的整数
         /// </summary>
-        [JsonProperty("TimeToLive")]
+        [Newtonsoft.Json.JsonProperty("TimeToLive")]
         public string TimeToLive{ get; set; }
 
         /// <summary>
         /// 事件存活时间单位	1、天：DAYS    2、分钟：MINUTES
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 事件所属人，账号昵称	
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// 事件描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 事件类型GENERAL、TIME_SERIES
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         [System.Obsolete]
         public string EventType{ get; set; }
 
         /// <summary>
         /// 事件广播类型SINGLE、BROADCAST	
         /// </summary>
-        [JsonProperty("EventBroadcastType")]
+        [Newtonsoft.Json.JsonProperty("EventBroadcastType")]
         [System.Obsolete]
         public string EventBroadcastType{ get; set; }
 
         /// <summary>
         /// 时间格式	
         /// </summary>
-        [JsonProperty("DimensionFormat")]
+        [Newtonsoft.Json.JsonProperty("DimensionFormat")]
         [System.Obsolete]
         public string DimensionFormat{ get; set; }
 
         /// <summary>
         /// 事件消费有效次数
         /// </summary>
-        [JsonProperty("ValidConsumeCount")]
+        [Newtonsoft.Json.JsonProperty("ValidConsumeCount")]
         public long? ValidConsumeCount{ get; set; }
 
 

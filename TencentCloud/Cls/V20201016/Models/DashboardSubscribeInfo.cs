@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DashboardSubscribeInfo : AbstractModel
+    public class DashboardSubscribeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仪表盘订阅id。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 仪表盘订阅名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 仪表盘id。
         /// </summary>
-        [JsonProperty("DashboardId")]
+        [Newtonsoft.Json.JsonProperty("DashboardId")]
         public string DashboardId{ get; set; }
 
         /// <summary>
         /// 仪表盘订阅时间。
         /// </summary>
-        [JsonProperty("Cron")]
+        [Newtonsoft.Json.JsonProperty("Cron")]
         public string Cron{ get; set; }
 
         /// <summary>
         /// 仪表盘订阅数据。
         /// </summary>
-        [JsonProperty("SubscribeData")]
+        [Newtonsoft.Json.JsonProperty("SubscribeData")]
         public DashboardSubscribeData SubscribeData{ get; set; }
 
         /// <summary>
         /// 仪表盘订阅记录创建时间。格式：`YYYY-MM-DD HH:MM:SS`
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 仪表盘订阅记录更新时间。格式：`YYYY-MM-DD HH:MM:SS`
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 仪表盘订阅记录最后一次发送成功时间。格式：`YYYY-MM-DD HH:MM:SS`
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
         /// <summary>
         /// 腾讯云主账号Id。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// 腾讯云主账号下的子账号Id。
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public ulong? SubUin{ get; set; }
 
         /// <summary>
         /// 仪表盘订阅记录最后一次发送的状态。success：全部发送成功，fail：未发送， partialSuccess：部分发送成功。
         /// </summary>
-        [JsonProperty("LastStatus")]
+        [Newtonsoft.Json.JsonProperty("LastStatus")]
         public string LastStatus{ get; set; }
 
 

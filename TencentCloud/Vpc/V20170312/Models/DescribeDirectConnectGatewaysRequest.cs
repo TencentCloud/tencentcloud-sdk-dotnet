@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDirectConnectGatewaysRequest : AbstractModel
+    public class DescribeDirectConnectGatewaysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专线网关唯一`ID`，形如：`dcg-9o233uri`。
         /// </summary>
-        [JsonProperty("DirectConnectGatewayIds")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayIds")]
         public string[] DirectConnectGatewayIds{ get; set; }
 
         /// <summary>
@@ -40,19 +38,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>ccn-id - String - 专线网关所在云联网`ID`。</li>
         /// <li>vpc-id - String - 专线网关所在私有网络`ID`。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

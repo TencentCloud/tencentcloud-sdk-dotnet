@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MixedInvoiceOCRRequest : AbstractModel
+    public class MixedInvoiceOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片的 Base64 值。支持的图片格式：PNG、JPG、JPEG、PDF，暂不支持 GIF 格式。支持的图片大小：所下载图片经Base64编码后不超过 10M。图片下载时间不超过 3 秒。图片的 ImageUrl、ImageBase64 必须提供一个，如果都提供，只使用 ImageUrl。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// 图片的 Url 地址。支持的图片格式：PNG、JPG、JPEG、PDF，暂不支持 GIF 格式。支持的图片大小：所下载图片经 Base64 编码后不超过 10M。图片下载时间不超过 3 秒。图片存储于腾讯云的 Url 可保障更高的下载速度和稳定性，建议图片存储于腾讯云。非腾讯云存储的 Url 速度和稳定性可能受一定影响。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// ----------------------
         /// -1：其他发票,（只传入此类型时，图片均采用其他票类型进行识别）
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public long?[] Types{ get; set; }
 
         /// <summary>
@@ -62,25 +60,25 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// Yes：识别其他类型发票
         /// No：不识别其他类型发票
         /// </summary>
-        [JsonProperty("ReturnOther")]
+        [Newtonsoft.Json.JsonProperty("ReturnOther")]
         public string ReturnOther{ get; set; }
 
         /// <summary>
         /// 是否开启PDF识别，默认值为true，开启后可同时支持图片和PDF的识别。
         /// </summary>
-        [JsonProperty("IsPdf")]
+        [Newtonsoft.Json.JsonProperty("IsPdf")]
         public bool? IsPdf{ get; set; }
 
         /// <summary>
         /// 需要识别的PDF页面的对应页码，仅支持PDF单页识别，当上传文件为PDF且IsPdf参数值为true时有效，默认值为1。
         /// </summary>
-        [JsonProperty("PdfPageNumber")]
+        [Newtonsoft.Json.JsonProperty("PdfPageNumber")]
         public long? PdfPageNumber{ get; set; }
 
         /// <summary>
         /// 是否开启PDF多页识别，默认值为false，开启后可同时支持多页PDF的识别返回，仅支持返回文件前30页。开启后IsPDF和PdfPageNumber入参不进行控制。
         /// </summary>
-        [JsonProperty("ReturnMultiplePage")]
+        [Newtonsoft.Json.JsonProperty("ReturnMultiplePage")]
         public bool? ReturnMultiplePage{ get; set; }
 
 

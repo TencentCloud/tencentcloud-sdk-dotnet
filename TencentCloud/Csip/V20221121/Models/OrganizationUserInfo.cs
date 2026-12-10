@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrganizationUserInfo : AbstractModel
+    public class OrganizationUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>成员账号Uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>成员账号名称</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>部门节点名称，账号所属部门</p>
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// <p>资产数量</p>
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public long? AssetCount{ get; set; }
 
         /// <summary>
         /// <p>风险数量</p>
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public long? RiskCount{ get; set; }
 
         /// <summary>
         /// <p>攻击数量</p>
         /// </summary>
-        [JsonProperty("AttackCount")]
+        [Newtonsoft.Json.JsonProperty("AttackCount")]
         public long? AttackCount{ get; set; }
 
         /// <summary>
         /// <p>Member/Admin/;成员或者管理员</p>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// <p>成员账号id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
         /// <summary>
         /// <p>成员账号Appid</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>账号加入方式,create/invite</p>
         /// </summary>
-        [JsonProperty("JoinType")]
+        [Newtonsoft.Json.JsonProperty("JoinType")]
         public string JoinType{ get; set; }
 
         /// <summary>
         /// <p>空则未开启，否则不同字符串对应不同版本，common为通用，不区分版本</p>
         /// </summary>
-        [JsonProperty("CFWProtect")]
+        [Newtonsoft.Json.JsonProperty("CFWProtect")]
         public string CFWProtect{ get; set; }
 
         /// <summary>
         /// <p>空则未开启，否则不同字符串对应不同版本，common为通用，不区分版本</p>
         /// </summary>
-        [JsonProperty("WAFProtect")]
+        [Newtonsoft.Json.JsonProperty("WAFProtect")]
         public string WAFProtect{ get; set; }
 
         /// <summary>
         /// <p>空则未开启，否则不同字符串对应不同版本，common为通用，不区分版本</p>
         /// </summary>
-        [JsonProperty("CWPProtect")]
+        [Newtonsoft.Json.JsonProperty("CWPProtect")]
         public string CWPProtect{ get; set; }
 
         /// <summary>
         /// <p>1启用，0未启用</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>&quot;Free&quot;       //免费版  &quot;Advanced&quot;   //高级版 &quot;Enterprise&quot; //企业版 &quot;Ultimate&quot;   //旗舰版</p>
         /// </summary>
-        [JsonProperty("CSIPProtect")]
+        [Newtonsoft.Json.JsonProperty("CSIPProtect")]
         public string CSIPProtect{ get; set; }
 
         /// <summary>
         /// <p>1为配额消耗者</p>
         /// </summary>
-        [JsonProperty("QuotaConsumer")]
+        [Newtonsoft.Json.JsonProperty("QuotaConsumer")]
         public long? QuotaConsumer{ get; set; }
 
         /// <summary>
         /// <p>账户类型，0为腾讯云账户，1为AWS账户</p>
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
         /// <p>0为缺省值，1为10分钟，2为1小时，3为24小时</p>
         /// </summary>
-        [JsonProperty("SyncFrequency")]
+        [Newtonsoft.Json.JsonProperty("SyncFrequency")]
         public long? SyncFrequency{ get; set; }
 
         /// <summary>
         /// <p>多云账户是否过期</p>
         /// </summary>
-        [JsonProperty("IsExpired")]
+        [Newtonsoft.Json.JsonProperty("IsExpired")]
         public bool? IsExpired{ get; set; }
 
         /// <summary>
         /// <p>多云账户 权限列表</p>
         /// </summary>
-        [JsonProperty("PermissionList")]
+        [Newtonsoft.Json.JsonProperty("PermissionList")]
         public string[] PermissionList{ get; set; }
 
         /// <summary>
         /// <p>账户权限类型</p><p>枚举值：</p><ul><li>1： 认证类型-Root账号AKSK</li><li>2： 认证类型-子账号AKSK</li><li>3： 认证类型-角色</li></ul>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public long? AuthType{ get; set; }
 
         /// <summary>
         /// <p>0 腾讯云集团账户<br>1 腾讯云接入账户<br>2 非腾讯云</p>
         /// </summary>
-        [JsonProperty("TcMemberType")]
+        [Newtonsoft.Json.JsonProperty("TcMemberType")]
         public long? TcMemberType{ get; set; }
 
         /// <summary>
         /// <p>子账号数量</p>
         /// </summary>
-        [JsonProperty("SubUserCount")]
+        [Newtonsoft.Json.JsonProperty("SubUserCount")]
         public long? SubUserCount{ get; set; }
 
         /// <summary>
         /// <p>加入方式详细信息</p>
         /// </summary>
-        [JsonProperty("JoinTypeInfo")]
+        [Newtonsoft.Json.JsonProperty("JoinTypeInfo")]
         public string JoinTypeInfo{ get; set; }
 
         /// <summary>
         /// <p>被共享模块列表</p><p>枚举值：</p><ul><li>AKSK： 云API异常监测</li><li>SDL： 日志分析</li><li>CSPM： 云安全态势管理</li><li>CWP： 主机安全</li><li>COS_AUDIT： COS审计</li><li>IMAGE_SCAN： 容器镜像扫描</li><li>SKILL_SCAN： Skill安全检测</li><li>SKILL_SCAN_POST： Skill安全检测(后付费)</li><li>DSPM： 数据安全态势管理</li></ul><p>默认值：[]</p>
         /// </summary>
-        [JsonProperty("SharedModules")]
+        [Newtonsoft.Json.JsonProperty("SharedModules")]
         public string[] SharedModules{ get; set; }
 
         /// <summary>
         /// <p>安全分</p>
         /// </summary>
-        [JsonProperty("SecurityScore")]
+        [Newtonsoft.Json.JsonProperty("SecurityScore")]
         public long? SecurityScore{ get; set; }
 
 

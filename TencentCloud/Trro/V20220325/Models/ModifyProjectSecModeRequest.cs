@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProjectSecModeRequest : AbstractModel
+    public class ModifyProjectSecModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Trro.V20220325.Models
         /// 0：关闭项目共享密钥 
         /// 1：开启项目共享密钥
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// 项目密钥 32位 小写英文+数字；  项目密钥模式必填
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Trro.V20220325.Models
         /// 2：仅允许远端设备自动注册
         /// 3：允许现场和远端设备均自动注册
         /// </summary>
-        [JsonProperty("AutoRegister")]
+        [Newtonsoft.Json.JsonProperty("AutoRegister")]
         public long? AutoRegister{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Trro.V20220325.Models
         /// 0：不允许
         /// 1：允许
         /// </summary>
-        [JsonProperty("FieldListEnable")]
+        [Newtonsoft.Json.JsonProperty("FieldListEnable")]
         public long? FieldListEnable{ get; set; }
 
 

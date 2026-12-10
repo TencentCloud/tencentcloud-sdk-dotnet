@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRollbackRangeTimeRequest : AbstractModel
+    public class DescribeRollbackRangeTimeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID 列表，单个实例 ID 的格式如：cdb-c1nl9rpv。与云数据库控制台页面中显示的实例 ID 相同。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 克隆实例与源实例是否在异地可用区，是:"true"，否:"false"
         /// </summary>
-        [JsonProperty("IsRemoteZone")]
+        [Newtonsoft.Json.JsonProperty("IsRemoteZone")]
         public string IsRemoteZone{ get; set; }
 
         /// <summary>
         /// 克隆实例与源实例不在同一地域时需填写克隆实例所在地域，例："ap-guangzhou"
         /// </summary>
-        [JsonProperty("BackupRegion")]
+        [Newtonsoft.Json.JsonProperty("BackupRegion")]
         public string BackupRegion{ get; set; }
 
 

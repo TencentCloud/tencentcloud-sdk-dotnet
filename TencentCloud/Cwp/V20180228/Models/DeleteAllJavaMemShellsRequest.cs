@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAllJavaMemShellsRequest : AbstractModel
+    public class DeleteAllJavaMemShellsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务器quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
 

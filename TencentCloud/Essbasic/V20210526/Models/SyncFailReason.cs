@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncFailReason : AbstractModel
+    public class SyncFailReason : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业员工标识(即OpenId)
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 新增员工或者员工离职失败原因, 可能存证ID不符合规范、证件号码不合法等原因
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

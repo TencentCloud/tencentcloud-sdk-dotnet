@@ -17,163 +17,161 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterGroupSetItem : AbstractModel
+    public class ClusterGroupSetItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// clusterGroup 的 SerialId
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 账号 APPID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 主账号 UIN
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// 创建账号 UIN
         /// </summary>
-        [JsonProperty("CreatorUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUin")]
         public string CreatorUin{ get; set; }
 
         /// <summary>
         /// CU 数量
         /// </summary>
-        [JsonProperty("CuNum")]
+        [Newtonsoft.Json.JsonProperty("CuNum")]
         public long? CuNum{ get; set; }
 
         /// <summary>
         /// CU 内存规格
         /// </summary>
-        [JsonProperty("CuMem")]
+        [Newtonsoft.Json.JsonProperty("CuMem")]
         public long? CuMem{ get; set; }
 
         /// <summary>
         /// 集群状态, 1 未初始化,，3 初始化中，2 运行中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 状态描述
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 集群创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 最后一次操作集群的时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 网络
         /// </summary>
-        [JsonProperty("NetEnvironmentType")]
+        [Newtonsoft.Json.JsonProperty("NetEnvironmentType")]
         public long? NetEnvironmentType{ get; set; }
 
         /// <summary>
         /// 空闲 CU
         /// </summary>
-        [JsonProperty("FreeCuNum")]
+        [Newtonsoft.Json.JsonProperty("FreeCuNum")]
         public long? FreeCuNum{ get; set; }
 
         /// <summary>
         /// 细粒度资源下的空闲CU
         /// </summary>
-        [JsonProperty("FreeCu")]
+        [Newtonsoft.Json.JsonProperty("FreeCu")]
         public float? FreeCu{ get; set; }
 
         /// <summary>
         /// 运行中CU
         /// </summary>
-        [JsonProperty("RunningCu")]
+        [Newtonsoft.Json.JsonProperty("RunningCu")]
         public float? RunningCu{ get; set; }
 
         /// <summary>
         /// 付费模式
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 弹性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubEks")]
+        [Newtonsoft.Json.JsonProperty("SubEks")]
         public SubEks SubEks{ get; set; }
 
         /// <summary>
         /// 默认 "" 包销模式 "exclusiveSale"
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BillingResourceMode")]
+        [Newtonsoft.Json.JsonProperty("BillingResourceMode")]
         public string BillingResourceMode{ get; set; }
 
         /// <summary>
         /// TotalCpu
         /// </summary>
-        [JsonProperty("TotalCpu")]
+        [Newtonsoft.Json.JsonProperty("TotalCpu")]
         public float? TotalCpu{ get; set; }
 
         /// <summary>
         /// TotalMem
         /// </summary>
-        [JsonProperty("TotalMem")]
+        [Newtonsoft.Json.JsonProperty("TotalMem")]
         public float? TotalMem{ get; set; }
 
         /// <summary>
         /// RunningCpu
         /// </summary>
-        [JsonProperty("RunningCpu")]
+        [Newtonsoft.Json.JsonProperty("RunningCpu")]
         public float? RunningCpu{ get; set; }
 
         /// <summary>
         /// RunningMem
         /// </summary>
-        [JsonProperty("RunningMem")]
+        [Newtonsoft.Json.JsonProperty("RunningMem")]
         public float? RunningMem{ get; set; }
 
 

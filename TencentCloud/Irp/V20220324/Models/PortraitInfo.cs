@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Irp.V20220324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PortraitInfo : AbstractModel
+    public class PortraitInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户id列表
         /// </summary>
-        [JsonProperty("UserIdList")]
+        [Newtonsoft.Json.JsonProperty("UserIdList")]
         public UserIdInfo[] UserIdList{ get; set; }
 
         /// <summary>
         /// 如果"userIdType"是10则必传，在微信开放平台上查看appId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 用户年龄，值域在 0-200
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public long? Age{ get; set; }
 
         /// <summary>
         /// 用户性别：0-未知，1-男， 2-女
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public long? Gender{ get; set; }
 
         /// <summary>
         /// 用户学历 ：小学，初中，高中，大专，本科，硕士，博士
         /// </summary>
-        [JsonProperty("Degree")]
+        [Newtonsoft.Json.JsonProperty("Degree")]
         public string Degree{ get; set; }
 
         /// <summary>
         /// 用户毕业学校全称
         /// </summary>
-        [JsonProperty("School")]
+        [Newtonsoft.Json.JsonProperty("School")]
         public string School{ get; set; }
 
         /// <summary>
         /// 用户职业，保证业务的唯一性
         /// </summary>
-        [JsonProperty("Occupation")]
+        [Newtonsoft.Json.JsonProperty("Occupation")]
         public string Occupation{ get; set; }
 
         /// <summary>
         /// 用户所属行业，保证业务的唯一性
         /// </summary>
-        [JsonProperty("Industry")]
+        [Newtonsoft.Json.JsonProperty("Industry")]
         public string Industry{ get; set; }
 
         /// <summary>
         /// 用户常驻国家，统一用简写，比如中国则填写CN
         /// </summary>
-        [JsonProperty("ResidentCountry")]
+        [Newtonsoft.Json.JsonProperty("ResidentCountry")]
         public string ResidentCountry{ get; set; }
 
         /// <summary>
         /// 用户常驻省份
         /// </summary>
-        [JsonProperty("ResidentProvince")]
+        [Newtonsoft.Json.JsonProperty("ResidentProvince")]
         public string ResidentProvince{ get; set; }
 
         /// <summary>
         /// 用户常驻城市
         /// </summary>
-        [JsonProperty("ResidentCity")]
+        [Newtonsoft.Json.JsonProperty("ResidentCity")]
         public string ResidentCity{ get; set; }
 
         /// <summary>
         /// 用户常驻区县
         /// </summary>
-        [JsonProperty("ResidentDistrict")]
+        [Newtonsoft.Json.JsonProperty("ResidentDistrict")]
         public string ResidentDistrict{ get; set; }
 
         /// <summary>
         /// 用户手机的MD5值
         /// </summary>
-        [JsonProperty("PhoneMd5")]
+        [Newtonsoft.Json.JsonProperty("PhoneMd5")]
         public string PhoneMd5{ get; set; }
 
         /// <summary>
         /// 用户手机的IMEI号
         /// </summary>
-        [JsonProperty("PhoneImei")]
+        [Newtonsoft.Json.JsonProperty("PhoneImei")]
         public string PhoneImei{ get; set; }
 
         /// <summary>
         /// 设备idfa信息
         /// </summary>
-        [JsonProperty("Idfa")]
+        [Newtonsoft.Json.JsonProperty("Idfa")]
         public string Idfa{ get; set; }
 
         /// <summary>
         /// 用户注册时间，秒级时间戳（1639624786）
         /// </summary>
-        [JsonProperty("RegisterTimestamp")]
+        [Newtonsoft.Json.JsonProperty("RegisterTimestamp")]
         public long? RegisterTimestamp{ get; set; }
 
         /// <summary>
         /// 用户会员等级
         /// </summary>
-        [JsonProperty("MembershipLevel")]
+        [Newtonsoft.Json.JsonProperty("MembershipLevel")]
         public string MembershipLevel{ get; set; }
 
         /// <summary>
         /// 用户上一次登录时间，秒级时间戳（1639624786）
         /// </summary>
-        [JsonProperty("LastLoginTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastLoginTimestamp")]
         public long? LastLoginTimestamp{ get; set; }
 
         /// <summary>
         /// 用户上一次登录的ip
         /// </summary>
-        [JsonProperty("LastLoginIp")]
+        [Newtonsoft.Json.JsonProperty("LastLoginIp")]
         public string LastLoginIp{ get; set; }
 
         /// <summary>
         /// 用户信息的最后修改时间戳，秒级时间戳（1639624786）
         /// </summary>
-        [JsonProperty("LastModifyTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTimestamp")]
         public long? LastModifyTimestamp{ get; set; }
 
         /// <summary>
         /// 用户标签
         /// </summary>
-        [JsonProperty("TagInfoList")]
+        [Newtonsoft.Json.JsonProperty("TagInfoList")]
         public TagInfo[] TagInfoList{ get; set; }
 
         /// <summary>
         /// 用户关注作者列表
         /// </summary>
-        [JsonProperty("AuthorInfoList")]
+        [Newtonsoft.Json.JsonProperty("AuthorInfoList")]
         public AuthorInfo[] AuthorInfoList{ get; set; }
 
         /// <summary>
         /// 用户不喜欢列表
         /// </summary>
-        [JsonProperty("DislikeInfoList")]
+        [Newtonsoft.Json.JsonProperty("DislikeInfoList")]
         public DislikeInfo[] DislikeInfoList{ get; set; }
 
         /// <summary>
         /// json字符串，用于画像数据的扩展
         /// </summary>
-        [JsonProperty("Extension")]
+        [Newtonsoft.Json.JsonProperty("Extension")]
         public string Extension{ get; set; }
 
         /// <summary>
         /// 设备oaid信息
         /// </summary>
-        [JsonProperty("Oaid")]
+        [Newtonsoft.Json.JsonProperty("Oaid")]
         public string Oaid{ get; set; }
 
         /// <summary>
         /// 设备AndroidId信息
         /// </summary>
-        [JsonProperty("AndroidId")]
+        [Newtonsoft.Json.JsonProperty("AndroidId")]
         public string AndroidId{ get; set; }
 
 

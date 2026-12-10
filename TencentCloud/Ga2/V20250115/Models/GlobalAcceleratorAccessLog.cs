@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlobalAcceleratorAccessLog : AbstractModel
+    public class GlobalAcceleratorAccessLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志唯一Id</p>
         /// </summary>
-        [JsonProperty("LogPushTaskId")]
+        [Newtonsoft.Json.JsonProperty("LogPushTaskId")]
         public string LogPushTaskId{ get; set; }
 
         /// <summary>
         /// <p>GA实例唯一Id</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>监听器唯一Id</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>终端节点组唯一Id</p>
         /// </summary>
-        [JsonProperty("EndpointGroupId")]
+        [Newtonsoft.Json.JsonProperty("EndpointGroupId")]
         public string EndpointGroupId{ get; set; }
 
         /// <summary>
         /// <p>日志任务描述</p>
         /// </summary>
-        [JsonProperty("FlowLogDescription")]
+        [Newtonsoft.Json.JsonProperty("FlowLogDescription")]
         public string FlowLogDescription{ get; set; }
 
         /// <summary>
         /// <p>日志所在地域</p>
         /// </summary>
-        [JsonProperty("CloudRegion")]
+        [Newtonsoft.Json.JsonProperty("CloudRegion")]
         public string CloudRegion{ get; set; }
 
         /// <summary>
         /// <p>日志主题Id</p>
         /// </summary>
-        [JsonProperty("CloudLogId")]
+        [Newtonsoft.Json.JsonProperty("CloudLogId")]
         public string CloudLogId{ get; set; }
 
         /// <summary>
         /// <p>日志集Id</p>
         /// </summary>
-        [JsonProperty("CloudLogSetId")]
+        [Newtonsoft.Json.JsonProperty("CloudLogSetId")]
         public string CloudLogSetId{ get; set; }
 
         /// <summary>
         /// <p>选择日志采集字段</p>
         /// </summary>
-        [JsonProperty("FieldKeys")]
+        [Newtonsoft.Json.JsonProperty("FieldKeys")]
         public string[] FieldKeys{ get; set; }
 
         /// <summary>
         /// <p>日志任务状态</p><p>枚举值：</p><ul><li>active： 运行中</li><li>stopped： 已暂停</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

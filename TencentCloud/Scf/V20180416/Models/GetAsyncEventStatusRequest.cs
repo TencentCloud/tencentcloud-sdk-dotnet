@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAsyncEventStatusRequest : AbstractModel
+    public class GetAsyncEventStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异步执行请求 id
         /// </summary>
-        [JsonProperty("InvokeRequestId")]
+        [Newtonsoft.Json.JsonProperty("InvokeRequestId")]
         public string InvokeRequestId{ get; set; }
 
 

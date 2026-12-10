@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotSessionValidation : AbstractModel
+    public class BotSessionValidation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否更新 Cookie 并校验。取值有：<li>on：更新 Cookie 并校验；</li><li>off：仅校验。</li>
         /// </summary>
-        [JsonProperty("IssueNewBotSessionCookie")]
+        [Newtonsoft.Json.JsonProperty("IssueNewBotSessionCookie")]
         public string IssueNewBotSessionCookie{ get; set; }
 
         /// <summary>
         /// 更新 Cookie 并校验时的触发阈值，仅当 IssueNewBotSessionCookie 为 on 时有效。
         /// </summary>
-        [JsonProperty("MaxNewSessionTriggerConfig")]
+        [Newtonsoft.Json.JsonProperty("MaxNewSessionTriggerConfig")]
         public MaxNewSessionTriggerConfig MaxNewSessionTriggerConfig{ get; set; }
 
         /// <summary>
         /// 未携带 Cookie 或 Cookie 已过期的执行动作。 SecurityAction 的 Name 取值支持：<li>Deny：拦截，其中 DenyActionParameters 中支持 Stall 配置；</li><li>Monitor：观察；</li><li>Allow：等待后响应，其中 AllowActionParameters 需要 MinDelayTime 和 MaxDelayTime 配置。</li>
         /// </summary>
-        [JsonProperty("SessionExpiredAction")]
+        [Newtonsoft.Json.JsonProperty("SessionExpiredAction")]
         public SecurityAction SessionExpiredAction{ get; set; }
 
         /// <summary>
         /// 不合法 Cookie 的执行动作。 SecurityAction 的 Name 取值支持：<li>Deny：拦截，其中 DenyActionParameters 中支持 Stall 配置；</li><li>Monitor：观察；</li><li>Allow：等待后响应，其中 AllowActionParameters 需要 MinDelayTime 和 MaxDelayTime 配置。</li>
         /// </summary>
-        [JsonProperty("SessionInvalidAction")]
+        [Newtonsoft.Json.JsonProperty("SessionInvalidAction")]
         public SecurityAction SessionInvalidAction{ get; set; }
 
         /// <summary>
         /// 会话速率和周期特征校验的具体配置。
         /// </summary>
-        [JsonProperty("SessionRateControl")]
+        [Newtonsoft.Json.JsonProperty("SessionRateControl")]
         public SessionRateControl SessionRateControl{ get; set; }
 
 

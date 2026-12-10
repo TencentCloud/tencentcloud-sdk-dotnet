@@ -17,151 +17,149 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TestRunningSubRecord : AbstractModel
+    public class TestRunningSubRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>开发时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>执行平台执行id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionJobId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionJobId")]
         public string ExecutionJobId{ get; set; }
 
         /// <summary>
         /// <p>执行平台子执行jobid</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionSubJobId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionSubJobId")]
         public string ExecutionSubJobId{ get; set; }
 
         /// <summary>
         /// <p>开发侧提交的jobid</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>子记录id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DetailId")]
+        [Newtonsoft.Json.JsonProperty("DetailId")]
         public long? DetailId{ get; set; }
 
         /// <summary>
         /// <p>试运行记录id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public long? RecordId{ get; set; }
 
         /// <summary>
         /// <p>脚本内容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScriptContent")]
+        [Newtonsoft.Json.JsonProperty("ScriptContent")]
         public string ScriptContent{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>耗时</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeCost")]
+        [Newtonsoft.Json.JsonProperty("TimeCost")]
         public long? TimeCost{ get; set; }
 
         /// <summary>
         /// <p>结果总行数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultTotalCount")]
+        [Newtonsoft.Json.JsonProperty("ResultTotalCount")]
         public long? ResultTotalCount{ get; set; }
 
         /// <summary>
         /// <p>预览结果行数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultPreviewCount")]
+        [Newtonsoft.Json.JsonProperty("ResultPreviewCount")]
         public long? ResultPreviewCount{ get; set; }
 
         /// <summary>
         /// <p>结果文件路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultFilePath")]
+        [Newtonsoft.Json.JsonProperty("ResultFilePath")]
         public string ResultFilePath{ get; set; }
 
         /// <summary>
         /// <p>预览结果文件路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultPreviewFilePath")]
+        [Newtonsoft.Json.JsonProperty("ResultPreviewFilePath")]
         public string ResultPreviewFilePath{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>序号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sequence")]
+        [Newtonsoft.Json.JsonProperty("Sequence")]
         public string Sequence{ get; set; }
 
         /// <summary>
         /// <p>日志路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogFilePath")]
+        [Newtonsoft.Json.JsonProperty("LogFilePath")]
         public string LogFilePath{ get; set; }
 
         /// <summary>
         /// <p>是否包含子结果</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasSubResultSet")]
+        [Newtonsoft.Json.JsonProperty("HasSubResultSet")]
         public bool? HasSubResultSet{ get; set; }
 
         /// <summary>
         /// <p>脚本内容是否被截断</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScriptContentTruncated")]
+        [Newtonsoft.Json.JsonProperty("ScriptContentTruncated")]
         public bool? ScriptContentTruncated{ get; set; }
 
         /// <summary>
         /// <p>结果集表字符信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchemaInfoFilePath")]
+        [Newtonsoft.Json.JsonProperty("SchemaInfoFilePath")]
         public string SchemaInfoFilePath{ get; set; }
 
 

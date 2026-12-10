@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Sts.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCallerIdentityRequest : AbstractModel
+    public class GetCallerIdentityRequest : TencentCloud.Common.AbstractModel
     {
         
 

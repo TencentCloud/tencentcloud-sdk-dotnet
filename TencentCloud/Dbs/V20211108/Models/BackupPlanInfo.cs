@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupPlanInfo : AbstractModel
+    public class BackupPlanInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域信息。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 备份计划 ID。
         /// </summary>
-        [JsonProperty("BackupPlanId")]
+        [Newtonsoft.Json.JsonProperty("BackupPlanId")]
         public string BackupPlanId{ get; set; }
 
         /// <summary>
         /// 备份计划名称。
         /// </summary>
-        [JsonProperty("BackupPlanName")]
+        [Newtonsoft.Json.JsonProperty("BackupPlanName")]
         public string BackupPlanName{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// "offlined" - 已下线;
         /// "paused" - 已暂停。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 数据库类型。
         /// </summary>
-        [JsonProperty("DatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DatabaseType")]
         public string DatabaseType{ get; set; }
 
         /// <summary>
@@ -74,37 +72,37 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// "cdb" - 腾讯云数据库实例;
         /// "ccn" - 云联网。
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// 源实例信息。
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public string[] SourceInfo{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 到期时间。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 下线时间。
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// 实例规格类型。可能的取值为：["micro", "small", "medium", "large", "xlarge"]。
         /// </summary>
-        [JsonProperty("InstanceClass")]
+        [Newtonsoft.Json.JsonProperty("InstanceClass")]
         public string InstanceClass{ get; set; }
 
         /// <summary>
@@ -112,14 +110,14 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// "logical" - 逻辑备份;
         /// "physical" - 物理备份。
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// 标签信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
@@ -128,13 +126,13 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// 1 - 已开启自动续费;
         /// 2 - 已关闭自动续费。
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 是否开启增量备份标记。
         /// </summary>
-        [JsonProperty("EnableIncrement")]
+        [Newtonsoft.Json.JsonProperty("EnableIncrement")]
         public bool? EnableIncrement{ get; set; }
 
         /// <summary>
@@ -142,14 +140,14 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// "prePay" - 预付费类型;
         /// "postPay" - 后付费类型。
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public string PayType{ get; set; }
 
         /// <summary>
         /// 源端信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SetSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SetSourceInfo")]
         public string[] SetSourceInfo{ get; set; }
 
 

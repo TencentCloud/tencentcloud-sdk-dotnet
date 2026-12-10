@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstancePreResp : AbstractModel
+    public class CreateInstancePreResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回的code，0为正常，非0为错误
         /// </summary>
-        [JsonProperty("ReturnCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public string ReturnCode{ get; set; }
 
         /// <summary>
         /// 成功消息
         /// </summary>
-        [JsonProperty("ReturnMessage")]
+        [Newtonsoft.Json.JsonProperty("ReturnMessage")]
         public string ReturnMessage{ get; set; }
 
         /// <summary>
         /// 操作型返回的Data数据
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public CreateInstancePreData Data{ get; set; }
 
         /// <summary>
         /// 删除时间。目前该参数字段已废弃，将会在未来被删除
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeleteRouteTimestamp")]
+        [Newtonsoft.Json.JsonProperty("DeleteRouteTimestamp")]
         [System.Obsolete]
         public string DeleteRouteTimestamp{ get; set; }
 

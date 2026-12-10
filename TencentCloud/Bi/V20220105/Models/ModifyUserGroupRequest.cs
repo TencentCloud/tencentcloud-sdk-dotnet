@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserGroupRequest : AbstractModel
+    public class ModifyUserGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户组更新list</p>
         /// </summary>
-        [JsonProperty("UpdateList")]
+        [Newtonsoft.Json.JsonProperty("UpdateList")]
         public UserGroupUpdateDTO[] UpdateList{ get; set; }
 
 

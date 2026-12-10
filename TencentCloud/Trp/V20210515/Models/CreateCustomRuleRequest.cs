@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomRuleRequest : AbstractModel
+    public class CreateCustomRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 商户ID
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// 码长度
         /// </summary>
-        [JsonProperty("CodeLength")]
+        [Newtonsoft.Json.JsonProperty("CodeLength")]
         public ulong? CodeLength{ get; set; }
 
         /// <summary>
         /// 码段配置
         /// </summary>
-        [JsonProperty("CodeParts")]
+        [Newtonsoft.Json.JsonProperty("CodeParts")]
         public CodePart[] CodeParts{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
 

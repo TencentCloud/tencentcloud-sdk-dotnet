@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindSecretIdsRequest : AbstractModel
+    public class BindSecretIdsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待绑定的使用计划唯一 ID。
         /// </summary>
-        [JsonProperty("UsagePlanId")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanId")]
         public string UsagePlanId{ get; set; }
 
         /// <summary>
         /// 待绑定的密钥 ID 数组。
         /// </summary>
-        [JsonProperty("AccessKeyIds")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyIds")]
         public string[] AccessKeyIds{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallbackStatusStatistics : AbstractModel
+    public class CallbackStatusStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>短信回执量统计。</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("CallbackCount")]
+        [Newtonsoft.Json.JsonProperty("CallbackCount")]
         public ulong? CallbackCount{ get; set; }
 
         /// <summary>
         /// <p>短信提交成功量统计。</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("RequestSuccessCount")]
+        [Newtonsoft.Json.JsonProperty("RequestSuccessCount")]
         public ulong? RequestSuccessCount{ get; set; }
 
         /// <summary>
         /// <p>短信回执失败量统计。</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("CallbackFailCount")]
+        [Newtonsoft.Json.JsonProperty("CallbackFailCount")]
         public ulong? CallbackFailCount{ get; set; }
 
         /// <summary>
         /// <p>短信回执成功量统计。</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("CallbackSuccessCount")]
+        [Newtonsoft.Json.JsonProperty("CallbackSuccessCount")]
         public ulong? CallbackSuccessCount{ get; set; }
 
         /// <summary>
         /// <p>运营商内部错误统计。</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("InternalErrorCount")]
+        [Newtonsoft.Json.JsonProperty("InternalErrorCount")]
         public ulong? InternalErrorCount{ get; set; }
 
         /// <summary>
         /// <p>号码无效或空号统计。</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("InvalidNumberCount")]
+        [Newtonsoft.Json.JsonProperty("InvalidNumberCount")]
         public ulong? InvalidNumberCount{ get; set; }
 
         /// <summary>
         /// <p>停机、关机等错误统计。</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("ShutdownErrorCount")]
+        [Newtonsoft.Json.JsonProperty("ShutdownErrorCount")]
         public ulong? ShutdownErrorCount{ get; set; }
 
         /// <summary>
         /// <p>号码拉入黑名单统计。</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("BlackListCount")]
+        [Newtonsoft.Json.JsonProperty("BlackListCount")]
         public ulong? BlackListCount{ get; set; }
 
         /// <summary>
         /// <p>运营商频率限制数</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("FrequencyLimitCount")]
+        [Newtonsoft.Json.JsonProperty("FrequencyLimitCount")]
         public ulong? FrequencyLimitCount{ get; set; }
 
 

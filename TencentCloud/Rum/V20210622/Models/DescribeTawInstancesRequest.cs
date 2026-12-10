@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTawInstancesRequest : AbstractModel
+    public class DescribeTawInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计费状态
         /// </summary>
-        [JsonProperty("ChargeStatuses")]
+        [Newtonsoft.Json.JsonProperty("ChargeStatuses")]
         public long?[] ChargeStatuses{ get; set; }
 
         /// <summary>
         /// 计费类型
         /// </summary>
-        [JsonProperty("ChargeTypes")]
+        [Newtonsoft.Json.JsonProperty("ChargeTypes")]
         public long?[] ChargeTypes{ get; set; }
 
         /// <summary>
         /// 分页Limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 片区Id
         /// </summary>
-        [JsonProperty("AreaIds")]
+        [Newtonsoft.Json.JsonProperty("AreaIds")]
         public long?[] AreaIds{ get; set; }
 
         /// <summary>
         /// 实例状态(1=创建中，2=运行中，3=异常，4=重启中，5=停止中，6=已停止，7=销毁中，8=已销毁), 该参数已废弃，请在Filters内注明
         /// </summary>
-        [JsonProperty("InstanceStatuses")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatuses")]
         [System.Obsolete]
         public long?[] InstanceStatuses{ get; set; }
 
         /// <summary>
         /// 实例Id, 该参数已废弃，请在Filters内注明
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         [System.Obsolete]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 过滤参数；demo模式传{"Name": "IsDemo", "Values":["1"]}
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 该参数已废弃，demo模式请在Filters内注明
         /// </summary>
-        [JsonProperty("IsDemo")]
+        [Newtonsoft.Json.JsonProperty("IsDemo")]
         [System.Obsolete]
         public long? IsDemo{ get; set; }
 

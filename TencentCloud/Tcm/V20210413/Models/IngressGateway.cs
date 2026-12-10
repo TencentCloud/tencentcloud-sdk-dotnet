@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IngressGateway : AbstractModel
+    public class IngressGateway : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IngressGateway 实例名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 集群 ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Service 配置
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public Service Service{ get; set; }
 
         /// <summary>
         /// Workload 配置
         /// </summary>
-        [JsonProperty("Workload")]
+        [Newtonsoft.Json.JsonProperty("Workload")]
         public WorkloadConfig Workload{ get; set; }
 
         /// <summary>
         /// 负载均衡配置，自动创建 CLB 时返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancer")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancer")]
         public LoadBalancer LoadBalancer{ get; set; }
 
         /// <summary>
         /// IngressGateway 状态信息，只读
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public IngressGatewayStatus Status{ get; set; }
 
         /// <summary>
         /// 负载均衡实例ID，使用已有 CLB 时返回
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
 

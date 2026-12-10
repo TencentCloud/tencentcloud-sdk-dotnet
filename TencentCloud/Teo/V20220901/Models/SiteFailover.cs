@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SiteFailover : AbstractModel
+    public class SiteFailover : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> FailoverRedirectToURL :重定向至指定 URL；</li>
         /// <li> FailoverCustomResponsePage:使用自定义响应页面。</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>当 Mode = FailoverToCOS 时，该参数请填写 COS 桶的访问域名；</li>
         /// <li>当 Mode = FailoverToS3CompatibleObjectStorage，该参数请填写 S3 桶的访问域名。</li>
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public string Origin{ get; set; }
 
         /// <summary>
@@ -50,43 +48,43 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>https：使用 HTTPS 协议；</li>
         /// <li>follow：协议跟随。</li>
         /// </summary>
-        [JsonProperty("OriginProtocol")]
+        [Newtonsoft.Json.JsonProperty("OriginProtocol")]
         public string OriginProtocol{ get; set; }
 
         /// <summary>
         /// HTTP 回源端口，取值范围 1～65535。当回源协议 OriginProtocol 为 http 或者 follow 时该参数必填。
         /// </summary>
-        [JsonProperty("HTTPOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HTTPOriginPort")]
         public long? HTTPOriginPort{ get; set; }
 
         /// <summary>
         /// HTTPS 回源端口，取值范围 1～65535。当回源协议 OriginProtocol 为 https 或者 follow 时该参数必填。
         /// </summary>
-        [JsonProperty("HTTPSOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HTTPSOriginPort")]
         public long? HTTPSOriginPort{ get; set; }
 
         /// <summary>
         /// 回源Host Header 重写配置，
         /// </summary>
-        [JsonProperty("UpstreamHostHeader")]
+        [Newtonsoft.Json.JsonProperty("UpstreamHostHeader")]
         public HostHeaderParameters UpstreamHostHeader{ get; set; }
 
         /// <summary>
         /// 回源 URL 重写配置。
         /// </summary>
-        [JsonProperty("UpstreamURLRewrite")]
+        [Newtonsoft.Json.JsonProperty("UpstreamURLRewrite")]
         public UpstreamURLRewriteParameters UpstreamURLRewrite{ get; set; }
 
         /// <summary>
         /// 回源请求参数配置。
         /// </summary>
-        [JsonProperty("UpstreamRequestParameters")]
+        [Newtonsoft.Json.JsonProperty("UpstreamRequestParameters")]
         public UpstreamRequestParameters UpstreamRequestParameters{ get; set; }
 
         /// <summary>
         /// HTTP2 回源配置参数。
         /// </summary>
-        [JsonProperty("UpstreamHTTP2Parameters")]
+        [Newtonsoft.Json.JsonProperty("UpstreamHTTP2Parameters")]
         public UpstreamHTTP2Parameters UpstreamHTTP2Parameters{ get; set; }
 
         /// <summary>
@@ -94,25 +92,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：使用私有鉴权；</li>
         /// <li>off：不使用私有鉴权。</li>
         /// </summary>
-        [JsonProperty("PrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("PrivateAccess")]
         public string PrivateAccess{ get; set; }
 
         /// <summary>
         /// 私有鉴权使用参数，该参数仅当 Mode = FailoverToS3CompatibleObjectStorage 且 PrivateAccess = on 时会生效。
         /// </summary>
-        [JsonProperty("PrivateParameters")]
+        [Newtonsoft.Json.JsonProperty("PrivateParameters")]
         public OriginPrivateParameters PrivateParameters{ get; set; }
 
         /// <summary>
         /// 重定向目标 URL。当 Mode 取值为 FailoverRedirectToURL 时该参数必填。
         /// </summary>
-        [JsonProperty("RedirectURL")]
+        [Newtonsoft.Json.JsonProperty("RedirectURL")]
         public string RedirectURL{ get; set; }
 
         /// <summary>
         /// 响应页面 ID。当 Mode 取值为 FailoverCustomResponsePage 时该参数必填。
         /// </summary>
-        [JsonProperty("ResponsePageId")]
+        [Newtonsoft.Json.JsonProperty("ResponsePageId")]
         public string ResponsePageId{ get; set; }
 
         /// <summary>
@@ -120,7 +118,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>当 Mode = FailoverRedirectToURL 时，该参数取值为 301、302、303、307、308 之一；</li>
         /// <li>当 Mode = FailoverCustomResponsePage 时，该参数取值为 400、403、404、405、414、416、451、500、501、502、503、504 之一。</li>
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetworkAclAttributeRequest : AbstractModel
+    public class ModifyNetworkAclAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络ACL实例ID。例如：acl-12345678。
         /// </summary>
-        [JsonProperty("NetworkAclId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclId")]
         public string NetworkAclId{ get; set; }
 
         /// <summary>
         /// 网络ACL名称，最大长度不能超过60个字节。
         /// </summary>
-        [JsonProperty("NetworkAclName")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclName")]
         public string NetworkAclName{ get; set; }
 
 

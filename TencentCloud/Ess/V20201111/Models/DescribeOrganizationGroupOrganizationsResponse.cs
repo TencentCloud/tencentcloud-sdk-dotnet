@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrganizationGroupOrganizationsResponse : AbstractModel
+    public class DescribeOrganizationGroupOrganizationsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合查询条件的资源实例总数量。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 已授权待激活的子企业总数量
         /// </summary>
-        [JsonProperty("JoinedTotal")]
+        [Newtonsoft.Json.JsonProperty("JoinedTotal")]
         public ulong? JoinedTotal{ get; set; }
 
         /// <summary>
         /// 已加入的企业数量(废弃,请使用ActivatedTotal)
         /// </summary>
-        [JsonProperty("ActivedTotal")]
+        [Newtonsoft.Json.JsonProperty("ActivedTotal")]
         [System.Obsolete]
         public ulong? ActivedTotal{ get; set; }
 
         /// <summary>
         /// 如果入参Export为 true 时使用，表示导出Excel的url
         /// </summary>
-        [JsonProperty("ExportUrl")]
+        [Newtonsoft.Json.JsonProperty("ExportUrl")]
         public string ExportUrl{ get; set; }
 
         /// <summary>
         /// 成员企业信息列表
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public GroupOrganization[] List{ get; set; }
 
         /// <summary>
         /// 已加入的子企业总数量
         /// </summary>
-        [JsonProperty("ActivatedTotal")]
+        [Newtonsoft.Json.JsonProperty("ActivatedTotal")]
         public ulong? ActivatedTotal{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyObjectsRequest : AbstractModel
+    public class ModifyObjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 修改对象标识
         /// </summary>
-        [JsonProperty("ObjectId")]
+        [Newtonsoft.Json.JsonProperty("ObjectId")]
         public string[] ObjectId{ get; set; }
 
         /// <summary>
         /// 改动作类型:InstanceId绑定实例；UnbindInstance解绑实例。
         /// </summary>
-        [JsonProperty("OpType")]
+        [Newtonsoft.Json.JsonProperty("OpType")]
         public string OpType{ get; set; }
 
         /// <summary>
         /// 新的实例ID，如果和已绑定的实例相同认为修改成功
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 对象列表，仅跨账号接入使用
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public Object[] Objects{ get; set; }
 
 

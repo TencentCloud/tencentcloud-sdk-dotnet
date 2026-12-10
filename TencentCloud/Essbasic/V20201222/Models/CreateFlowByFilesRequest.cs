@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFlowByFilesRequest : AbstractModel
+    public class CreateFlowByFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 流程创建信息
         /// </summary>
-        [JsonProperty("FlowInfo")]
+        [Newtonsoft.Json.JsonProperty("FlowInfo")]
         public FlowInfo FlowInfo{ get; set; }
 
         /// <summary>
         /// 文件资源列表 (支持多文件)
         /// </summary>
-        [JsonProperty("FileIds")]
+        [Newtonsoft.Json.JsonProperty("FileIds")]
         public string[] FileIds{ get; set; }
 
         /// <summary>
         /// 自定义流程id
         /// </summary>
-        [JsonProperty("CustomId")]
+        [Newtonsoft.Json.JsonProperty("CustomId")]
         public string CustomId{ get; set; }
 
 

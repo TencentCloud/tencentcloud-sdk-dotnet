@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReviewInfo : AbstractModel
+    public class ReviewInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审核模板 ID。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>review：建议复审；</li>
         /// <li>block：建议封禁。</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Abuse：谩骂；</li>
         /// <li>Moan：娇喘。</li>
         /// </summary>
-        [JsonProperty("TypeSet")]
+        [Newtonsoft.Json.JsonProperty("TypeSet")]
         public string[] TypeSet{ get; set; }
 
         /// <summary>
         /// 审核时间，使用  [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("ReviewTime")]
+        [Newtonsoft.Json.JsonProperty("ReviewTime")]
         public string ReviewTime{ get; set; }
 
 

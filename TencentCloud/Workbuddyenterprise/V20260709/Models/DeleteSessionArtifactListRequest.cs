@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSessionArtifactListRequest : AbstractModel
+    public class DeleteSessionArtifactListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>会话ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>需要删除的物料ID集合</p>
         /// </summary>
-        [JsonProperty("ArtifactIds")]
+        [Newtonsoft.Json.JsonProperty("ArtifactIds")]
         public string[] ArtifactIds{ get; set; }
 
 

@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileParseModel : AbstractModel
+    public class FileParseModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型别名
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 模型描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 增强模式
         /// </summary>
-        [JsonProperty("EnhancementMode")]
+        [Newtonsoft.Json.JsonProperty("EnhancementMode")]
         public string EnhancementMode{ get; set; }
 
         /// <summary>
         /// 模型唯一ID
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 模型类型
         /// </summary>
-        [JsonProperty("ModelProviderType")]
+        [Newtonsoft.Json.JsonProperty("ModelProviderType")]
         public string ModelProviderType{ get; set; }
 
         /// <summary>
         /// 是否启用公式增强
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableFormulaEnhancement")]
+        [Newtonsoft.Json.JsonProperty("EnableFormulaEnhancement")]
         public bool? EnableFormulaEnhancement{ get; set; }
 
         /// <summary>
         /// 是否启用 LLM 增强
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableLLMEnhancement")]
+        [Newtonsoft.Json.JsonProperty("EnableLLMEnhancement")]
         public bool? EnableLLMEnhancement{ get; set; }
 
         /// <summary>
         /// 是否输出 HTML 表格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputHtmlTable")]
+        [Newtonsoft.Json.JsonProperty("OutputHtmlTable")]
         public bool? OutputHtmlTable{ get; set; }
 
         /// <summary>
         /// 支持的文件类型列表
         /// </summary>
-        [JsonProperty("SupportedFileList")]
+        [Newtonsoft.Json.JsonProperty("SupportedFileList")]
         public SupportedFileType[] SupportedFileList{ get; set; }
 
 

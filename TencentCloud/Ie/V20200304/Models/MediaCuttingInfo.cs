@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCuttingInfo : AbstractModel
+    public class MediaCuttingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 截取时间信息。
         /// </summary>
-        [JsonProperty("TimeInfo")]
+        [Newtonsoft.Json.JsonProperty("TimeInfo")]
         public MediaCuttingTimeInfo TimeInfo{ get; set; }
 
         /// <summary>
         /// 输出结果信息。
         /// </summary>
-        [JsonProperty("TargetInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetInfo")]
         public MediaTargetInfo TargetInfo{ get; set; }
 
         /// <summary>
         /// 截取结果形式信息。
         /// </summary>
-        [JsonProperty("OutForm")]
+        [Newtonsoft.Json.JsonProperty("OutForm")]
         public MediaCuttingOutForm OutForm{ get; set; }
 
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Ie.V20200304.Models
         /// <li>UseSaveInfo：默认，结果列表和结果存储同一位置（即SaveInfoSet 的第一个存储位置）；</li>
         /// <li>SaveInfoSet 存储的Id：存储在指定的存储位置。</li>
         /// </summary>
-        [JsonProperty("ResultListSaveType")]
+        [Newtonsoft.Json.JsonProperty("ResultListSaveType")]
         public string ResultListSaveType{ get; set; }
 
         /// <summary>
         /// 水印信息，最多支持 10 个水印。
         /// </summary>
-        [JsonProperty("WatermarkInfoSet")]
+        [Newtonsoft.Json.JsonProperty("WatermarkInfoSet")]
         public MediaCuttingWatermark[] WatermarkInfoSet{ get; set; }
 
         /// <summary>
         /// 是否去除纯色截图，如果值为 True ，对应时间点的截图如果是纯色，将略过。
         /// </summary>
-        [JsonProperty("DropPureColor")]
+        [Newtonsoft.Json.JsonProperty("DropPureColor")]
         public string DropPureColor{ get; set; }
 
 

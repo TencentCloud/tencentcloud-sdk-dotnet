@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPrivateZoneRequest : AbstractModel
+    public class ModifyPrivateZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有域ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否开启子域名递归, ENABLED， DISABLED
         /// </summary>
-        [JsonProperty("DnsForwardStatus")]
+        [Newtonsoft.Json.JsonProperty("DnsForwardStatus")]
         public string DnsForwardStatus{ get; set; }
 
         /// <summary>
         /// 是否开启CNAME加速：ENABLED， DISABLED
         /// </summary>
-        [JsonProperty("CnameSpeedupStatus")]
+        [Newtonsoft.Json.JsonProperty("CnameSpeedupStatus")]
         public string CnameSpeedupStatus{ get; set; }
 
 

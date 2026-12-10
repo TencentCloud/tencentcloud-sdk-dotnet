@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDataAgentSessionRequest : AbstractModel
+    public class DeleteDataAgentSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>会话ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>批量删除 会话id 列表</p>
         /// </summary>
-        [JsonProperty("SessionIds")]
+        [Newtonsoft.Json.JsonProperty("SessionIds")]
         public string[] SessionIds{ get; set; }
 
         /// <summary>
         /// <p>上下文</p>
         /// </summary>
-        [JsonProperty("SurfaceContext")]
+        [Newtonsoft.Json.JsonProperty("SurfaceContext")]
         public SurfaceContext SurfaceContext{ get; set; }
 
 

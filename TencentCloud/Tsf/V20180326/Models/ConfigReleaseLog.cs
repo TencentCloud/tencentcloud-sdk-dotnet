@@ -17,130 +17,128 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigReleaseLog : AbstractModel
+    public class ConfigReleaseLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置项发布日志ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigReleaseLogId")]
+        [Newtonsoft.Json.JsonProperty("ConfigReleaseLogId")]
         public string ConfigReleaseLogId{ get; set; }
 
         /// <summary>
         /// 配置项ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// 配置项名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// 配置项版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigVersion")]
+        [Newtonsoft.Json.JsonProperty("ConfigVersion")]
         public string ConfigVersion{ get; set; }
 
         /// <summary>
         /// 部署组ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 部署组名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 命名空间ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 发布时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReleaseTime")]
+        [Newtonsoft.Json.JsonProperty("ReleaseTime")]
         public string ReleaseTime{ get; set; }
 
         /// <summary>
         /// 发布描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReleaseDesc")]
+        [Newtonsoft.Json.JsonProperty("ReleaseDesc")]
         public string ReleaseDesc{ get; set; }
 
         /// <summary>
         /// 发布状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReleaseStatus")]
+        [Newtonsoft.Json.JsonProperty("ReleaseStatus")]
         public string ReleaseStatus{ get; set; }
 
         /// <summary>
         /// 上次发布的配置项ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastConfigId")]
+        [Newtonsoft.Json.JsonProperty("LastConfigId")]
         public string LastConfigId{ get; set; }
 
         /// <summary>
         /// 上次发布的配置项名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastConfigName")]
+        [Newtonsoft.Json.JsonProperty("LastConfigName")]
         public string LastConfigName{ get; set; }
 
         /// <summary>
         /// 上次发布的配置项版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastConfigVersion")]
+        [Newtonsoft.Json.JsonProperty("LastConfigVersion")]
         public string LastConfigVersion{ get; set; }
 
         /// <summary>
         /// 回滚标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RollbackFlag")]
+        [Newtonsoft.Json.JsonProperty("RollbackFlag")]
         public bool? RollbackFlag{ get; set; }
 
         /// <summary>
@@ -150,7 +148,7 @@ namespace TencentCloud.Tsf.V20180326.Models
         /// 全部发布成功，独占发布成功，共享发布成功，全部发布失败
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReleasedConfigCenter")]
+        [Newtonsoft.Json.JsonProperty("ReleasedConfigCenter")]
         public string ReleasedConfigCenter{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindApiAppRequest : AbstractModel
+    public class UnbindApiAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待绑定的应用唯一 ID 。
         /// </summary>
-        [JsonProperty("ApiAppId")]
+        [Newtonsoft.Json.JsonProperty("ApiAppId")]
         public string ApiAppId{ get; set; }
 
         /// <summary>
         /// 待绑定的环境。
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
         /// 待绑定的服务唯一 ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 待绑定的API唯一ID。
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
 

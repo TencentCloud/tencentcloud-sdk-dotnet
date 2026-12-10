@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WhoisContact : AbstractModel
+    public class WhoisContact : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 无
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Admin")]
+        [Newtonsoft.Json.JsonProperty("Admin")]
         public WhoisContactAddress Admin{ get; set; }
 
         /// <summary>
         /// 无
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Billing")]
+        [Newtonsoft.Json.JsonProperty("Billing")]
         public WhoisContactAddress Billing{ get; set; }
 
         /// <summary>
         /// 无
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Registrant")]
+        [Newtonsoft.Json.JsonProperty("Registrant")]
         public WhoisContactAddress Registrant{ get; set; }
 
         /// <summary>
         /// 无
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tech")]
+        [Newtonsoft.Json.JsonProperty("Tech")]
         public WhoisContactAddress Tech{ get; set; }
 
 

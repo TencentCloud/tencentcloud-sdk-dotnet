@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MessageCntStats : AbstractModel
+    public class MessageCntStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 统计日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 物模型上行消息数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpMsgCnt")]
+        [Newtonsoft.Json.JsonProperty("UpMsgCnt")]
         public ulong? UpMsgCnt{ get; set; }
 
         /// <summary>
         /// 物模型下行消息数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DownMsgCnt")]
+        [Newtonsoft.Json.JsonProperty("DownMsgCnt")]
         public ulong? DownMsgCnt{ get; set; }
 
         /// <summary>
         /// ntp消息数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NtpMsgCnt")]
+        [Newtonsoft.Json.JsonProperty("NtpMsgCnt")]
         public ulong? NtpMsgCnt{ get; set; }
 
 

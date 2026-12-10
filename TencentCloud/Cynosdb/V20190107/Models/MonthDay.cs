@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonthDay : AbstractModel
+    public class MonthDay : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 月份信息
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public long? Month{ get; set; }
 
         /// <summary>
         /// 日期信息
         /// </summary>
-        [JsonProperty("Day")]
+        [Newtonsoft.Json.JsonProperty("Day")]
         public long? Day{ get; set; }
 
 

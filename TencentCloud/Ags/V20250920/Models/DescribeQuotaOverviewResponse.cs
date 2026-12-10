@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeQuotaOverviewResponse : AbstractModel
+    public class DescribeQuotaOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主账号配额上限及全账号当前用量</p>
         /// </summary>
-        [JsonProperty("AccountQuotaOverview")]
+        [Newtonsoft.Json.JsonProperty("AccountQuotaOverview")]
         public AccountQuotaOverview AccountQuotaOverview{ get; set; }
 
         /// <summary>
         /// <p>当前分页下的配额组配额与用量列表。没有数据时返回空数组。</p>
         /// </summary>
-        [JsonProperty("QuotaGroupSet")]
+        [Newtonsoft.Json.JsonProperty("QuotaGroupSet")]
         public QuotaGroupOverview[] QuotaGroupSet{ get; set; }
 
         /// <summary>
         /// <p>满足过滤条件的配额组总数，不受当前分页大小影响。</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>本次查询完成时间，格式为 RFC3339</p>
         /// </summary>
-        [JsonProperty("DataTime")]
+        [Newtonsoft.Json.JsonProperty("DataTime")]
         public string DataTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

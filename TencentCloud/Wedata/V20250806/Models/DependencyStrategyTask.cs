@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DependencyStrategyTask : AbstractModel
+    public class DependencyStrategyTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PollingNullStrategy")]
+        [Newtonsoft.Json.JsonProperty("PollingNullStrategy")]
         public string PollingNullStrategy{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskDependencyExecutingStrategies")]
+        [Newtonsoft.Json.JsonProperty("TaskDependencyExecutingStrategies")]
         public string[] TaskDependencyExecutingStrategies{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskDependencyExecutingTimeoutValue")]
+        [Newtonsoft.Json.JsonProperty("TaskDependencyExecutingTimeoutValue")]
         public long? TaskDependencyExecutingTimeoutValue{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskDataRegistry : AbstractModel
+    public class TaskDataRegistry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 表名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 分区名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PartitionName")]
+        [Newtonsoft.Json.JsonProperty("PartitionName")]
         public string PartitionName{ get; set; }
 
         /// <summary>
@@ -60,49 +58,49 @@ namespace TencentCloud.Wedata.V20250806.Models
         ///   DOWNSTREAM;
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataFlowType")]
+        [Newtonsoft.Json.JsonProperty("DataFlowType")]
         public string DataFlowType{ get; set; }
 
         /// <summary>
         /// 表物理唯一ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TablePhysicalId")]
+        [Newtonsoft.Json.JsonProperty("TablePhysicalId")]
         public string TablePhysicalId{ get; set; }
 
         /// <summary>
         /// 库唯一标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbGuid")]
+        [Newtonsoft.Json.JsonProperty("DbGuid")]
         public string DbGuid{ get; set; }
 
         /// <summary>
         /// 表唯一标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableGuid")]
+        [Newtonsoft.Json.JsonProperty("TableGuid")]
         public string TableGuid{ get; set; }
 
         /// <summary>
         /// Catalog名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceName")]
         public string DatasourceName{ get; set; }
 
         /// <summary>
         /// Catalog(如有).数据库(如有).表名名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QualifiedName")]
+        [Newtonsoft.Json.JsonProperty("QualifiedName")]
         public string QualifiedName{ get; set; }
 
 

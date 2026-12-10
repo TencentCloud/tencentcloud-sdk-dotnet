@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GrantedAccountItem : AbstractModel
+    public class GrantedAccountItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账户Id
         /// </summary>
-        [JsonProperty("AccountId")]
+        [Newtonsoft.Json.JsonProperty("AccountId")]
         public ulong? AccountId{ get; set; }
 
         /// <summary>
         /// 用户UserId
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户名称
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 所属分组Id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// 分组路劲GroupIdPathArray
         /// </summary>
-        [JsonProperty("GroupIdPathArray")]
+        [Newtonsoft.Json.JsonProperty("GroupIdPathArray")]
         public ulong?[] GroupIdPathArray{ get; set; }
 
         /// <summary>
         /// 所属分组NamePathArray
         /// </summary>
-        [JsonProperty("GroupNamePathArray")]
+        [Newtonsoft.Json.JsonProperty("GroupNamePathArray")]
         public string[] GroupNamePathArray{ get; set; }
 
         /// <summary>
         /// 目录id
         /// </summary>
-        [JsonProperty("MenuId")]
+        [Newtonsoft.Json.JsonProperty("MenuId")]
         public ulong? MenuId{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// 关联id
         /// </summary>
-        [JsonProperty("RelationId")]
+        [Newtonsoft.Json.JsonProperty("RelationId")]
         public ulong? RelationId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetEidResultRequest : AbstractModel
+    public class GetEidResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// E证通流程的唯一标识，调用[GetEidToken](https://cloud.tencent.com/document/product/1007/54089)接口时生成。
         /// </summary>
-        [JsonProperty("EidToken")]
+        [Newtonsoft.Json.JsonProperty("EidToken")]
         public string EidToken{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 例如 13表示拉取文本类、最佳截图信息。
         /// - 默认值：0
         /// </summary>
-        [JsonProperty("InfoType")]
+        [Newtonsoft.Json.JsonProperty("InfoType")]
         public string InfoType{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 默认为0，最大为3，超出3的最多只给3张。
         /// - InfoType需要包含3。
         /// </summary>
-        [JsonProperty("BestFramesCount")]
+        [Newtonsoft.Json.JsonProperty("BestFramesCount")]
         public ulong? BestFramesCount{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 默认为false。
         /// - InfoType需要包含2。
         /// </summary>
-        [JsonProperty("IsCutIdCardImage")]
+        [Newtonsoft.Json.JsonProperty("IsCutIdCardImage")]
         public bool? IsCutIdCardImage{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 默认为false。
         /// - InfoType需要包含2。
         /// </summary>
-        [JsonProperty("IsNeedIdCardAvatar")]
+        [Newtonsoft.Json.JsonProperty("IsNeedIdCardAvatar")]
         public bool? IsNeedIdCardAvatar{ get; set; }
 
 

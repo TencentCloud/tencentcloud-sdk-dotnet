@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SignCertificate : AbstractModel
+    public class SignCertificate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书序列号
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// 证书持有者名称
         /// </summary>
-        [JsonProperty("CommonName")]
+        [Newtonsoft.Json.JsonProperty("CommonName")]
         public string CommonName{ get; set; }
 
         /// <summary>
         /// 证书生效时间
         /// </summary>
-        [JsonProperty("NotBefore")]
+        [Newtonsoft.Json.JsonProperty("NotBefore")]
         public long? NotBefore{ get; set; }
 
         /// <summary>
         /// 证书失效时间
         /// </summary>
-        [JsonProperty("NotAfter")]
+        [Newtonsoft.Json.JsonProperty("NotAfter")]
         public long? NotAfter{ get; set; }
 
         /// <summary>
         /// 证书颁发者名称
         /// </summary>
-        [JsonProperty("IssuerCommonName")]
+        [Newtonsoft.Json.JsonProperty("IssuerCommonName")]
         public string IssuerCommonName{ get; set; }
 
 

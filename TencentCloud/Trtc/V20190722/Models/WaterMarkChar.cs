@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterMarkChar : AbstractModel
+    public class WaterMarkChar : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文字水印的起始坐标Y值，从左上角开始
         /// </summary>
-        [JsonProperty("Top")]
+        [Newtonsoft.Json.JsonProperty("Top")]
         public ulong? Top{ get; set; }
 
         /// <summary>
         /// 文字水印的起始坐标X值，从左上角开始
         /// </summary>
-        [JsonProperty("Left")]
+        [Newtonsoft.Json.JsonProperty("Left")]
         public ulong? Left{ get; set; }
 
         /// <summary>
         /// 文字水印的宽度，单位像素值
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// 文字水印的高度，单位像素值
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// 水印文字的内容
         /// </summary>
-        [JsonProperty("Chars")]
+        [Newtonsoft.Json.JsonProperty("Chars")]
         public string Chars{ get; set; }
 
         /// <summary>
         /// 水印文字的大小，单位像素，默认14
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public ulong? FontSize{ get; set; }
 
         /// <summary>
         /// 水印文字的颜色，默认白色
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
         /// 水印文字的背景色，为空代表背景透明，默认为空
         /// </summary>
-        [JsonProperty("BackGroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackGroundColor")]
         public string BackGroundColor{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 1. Tencent （默认）
         /// 2. SourceHanSans
         /// </summary>
-        [JsonProperty("Font")]
+        [Newtonsoft.Json.JsonProperty("Font")]
         public string Font{ get; set; }
 
 

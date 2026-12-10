@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BeautyEffectItemConfig : AbstractModel
+    public class BeautyEffectItemConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>FaceFeatureSoftlight：柔光</li>
         /// <li>Makeup：美妆</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -56,25 +54,25 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>OFF：关闭。</li>
         /// 默认值：ON。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 效果强度，值范围：[0, 100]。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
         /// <summary>
         /// 附加资源路径。
         /// </summary>
-        [JsonProperty("ResourcePath")]
+        [Newtonsoft.Json.JsonProperty("ResourcePath")]
         public string ResourcePath{ get; set; }
 
         /// <summary>
         /// 自定义参数。
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
 

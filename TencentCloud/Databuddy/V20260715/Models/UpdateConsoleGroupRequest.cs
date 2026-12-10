@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateConsoleGroupRequest : AbstractModel
+    public class UpdateConsoleGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户组 ID，可通过 ListConsoleGroups 接口获取</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>修改标识：USER_GROUP_OPER_TYPE_ADD_USER(1)=添加成员、USER_GROUP_OPER_TYPE_DELETE_USER(2)=删除成员、USER_GROUP_OPER_TYPE_BASIC_INFO(3)=基础信息（别名和描述）</p>
         /// </summary>
-        [JsonProperty("OperType")]
+        [Newtonsoft.Json.JsonProperty("OperType")]
         public long? OperType{ get; set; }
 
         /// <summary>
         /// <p>用户组名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>用户组别名</p>
         /// </summary>
-        [JsonProperty("GroupNickname")]
+        [Newtonsoft.Json.JsonProperty("GroupNickname")]
         public string GroupNickname{ get; set; }
 
         /// <summary>
         /// <p>用户组描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>成员 UIN 列表（OperType 为添加/删除成员时使用），单次最多100个</p>
         /// </summary>
-        [JsonProperty("UserUins")]
+        [Newtonsoft.Json.JsonProperty("UserUins")]
         public string[] UserUins{ get; set; }
 
 

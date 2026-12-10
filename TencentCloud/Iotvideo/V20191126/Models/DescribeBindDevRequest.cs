@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBindDevRequest : AbstractModel
+    public class DescribeBindDevRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 终端用户在IoT Video上的唯一标识ID
         /// </summary>
-        [JsonProperty("AccessId")]
+        [Newtonsoft.Json.JsonProperty("AccessId")]
         public string AccessId{ get; set; }
 
 

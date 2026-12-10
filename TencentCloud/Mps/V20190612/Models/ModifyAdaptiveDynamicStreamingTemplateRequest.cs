@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAdaptiveDynamicStreamingTemplateRequest : AbstractModel
+    public class ModifyAdaptiveDynamicStreamingTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转自适应码流模板唯一标识。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// 模板名称，长度限制：64 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>HLS，</li>
         /// <li>MPEG-DASH。</li>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0：否，</li>
         /// <li>1：是。</li>
         /// </summary>
-        [JsonProperty("DisableHigherVideoBitrate")]
+        [Newtonsoft.Json.JsonProperty("DisableHigherVideoBitrate")]
         public ulong? DisableHigherVideoBitrate{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0：否，</li>
         /// <li>1：是。</li>
         /// </summary>
-        [JsonProperty("DisableHigherVideoResolution")]
+        [Newtonsoft.Json.JsonProperty("DisableHigherVideoResolution")]
         public ulong? DisableHigherVideoResolution{ get; set; }
 
         /// <summary>
@@ -66,13 +64,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 1、各个流的帧率必须保持一致；如果不一致，采用第一个流的帧率作为输出帧率。
         /// 2、修改子流信息时需要全量修改添加所有字段值，否则没填字段会使用默认值。
         /// </summary>
-        [JsonProperty("StreamInfos")]
+        [Newtonsoft.Json.JsonProperty("StreamInfos")]
         public AdaptiveStreamTemplate[] StreamInfos{ get; set; }
 
         /// <summary>
         /// 模板描述信息，长度限制：256 个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -87,13 +85,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：
         /// 此值只是区分模板类型，任务使用RemoveAudio和RemoveVideo的值
         /// </summary>
-        [JsonProperty("PureAudio")]
+        [Newtonsoft.Json.JsonProperty("PureAudio")]
         public ulong? PureAudio{ get; set; }
 
         /// <summary>
         /// 分片类型，可选值： <li>ts-segment：HLS+TS 切片</li> <li>ts-byterange：HLS+TS byte range</li> <li>mp4-segment：HLS+MP4 切片</li> <li>mp4-byterange：HLS/DASH+MP4 byte range</li> <li>ts-packed-audio：HLS+TS+Packed Audio 切片</li> <li>mp4-packed-audio：HLS+MP4+Packed Audio 切片</li> <li>ts-ts-segment：HLS+TS+TS 切片</li> <li>ts-ts-byterange：HLS+TS+TS byte range</li> <li>mp4-mp4-segment：HLS+MP4+MP4 切片</li> <li>mp4-mp4-byterange：HLS/DASH+MP4+MP4 byte range</li> <li>ts-packed-audio-byterange：HLS+TS+Packed Audio byte range</li> <li>mp4-packed-audio-byterange：HLS+MP4+Packed Audio byte range</li> 默认值：ts-segment 注：自适应码流的分片格式以此字段为准。DASH格式下SegmentType只能为mp4-byterange或mp4-mp4-byterange。
         /// </summary>
-        [JsonProperty("SegmentType")]
+        [Newtonsoft.Json.JsonProperty("SegmentType")]
         public string SegmentType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePrometheusGlobalNotificationRequest : AbstractModel
+    public class CreatePrometheusGlobalNotificationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID(可通过 DescribePrometheusInstances 接口获取)
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 告警通知渠道
         /// </summary>
-        [JsonProperty("Notification")]
+        [Newtonsoft.Json.JsonProperty("Notification")]
         public PrometheusNotificationItem Notification{ get; set; }
 
 

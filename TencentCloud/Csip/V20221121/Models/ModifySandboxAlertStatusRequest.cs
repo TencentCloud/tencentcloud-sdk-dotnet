@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySandboxAlertStatusRequest : AbstractModel
+    public class ModifySandboxAlertStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// DLP：数据泄露防护
         /// LLM_AUDIT：LLM 审计
         /// </summary>
-        [JsonProperty("AlertType")]
+        [Newtonsoft.Json.JsonProperty("AlertType")]
         public string AlertType{ get; set; }
 
         /// <summary>
@@ -40,14 +38,14 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HOST：主机
         /// CONTAINER：容器
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// 告警记录 ID 列表
         /// 入参限制：非空，长度 1-100，去重后生效
         /// </summary>
-        [JsonProperty("IDList")]
+        [Newtonsoft.Json.JsonProperty("IDList")]
         public long?[] IDList{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// PASS：已加白
         /// DELETE：删除（不可恢复）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

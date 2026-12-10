@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OwnerItem : AbstractModel
+    public class OwnerItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>锁模式。常见值：X（排他）/ U（更新）/ S（共享）/ IX / IU / RangeS-U / RangeX-X 等。</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>该边对应进程的并行执行子线程 ID。</p>
         /// </summary>
-        [JsonProperty("ExecutionContextId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionContextId")]
         public long? ExecutionContextId{ get; set; }
 
         /// <summary>
         /// <p>SQL Server 引擎内的进程指针，例如 process260256c7468。与 Resources.Owners/Waiters.ProcessId 拼接死锁环。partial 事件为 null。</p>
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public string ProcessId{ get; set; }
 
         /// <summary>
         /// <p>SQL Server 会话 ID。日志排查主键。</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public long? SessionId{ get; set; }
 
 

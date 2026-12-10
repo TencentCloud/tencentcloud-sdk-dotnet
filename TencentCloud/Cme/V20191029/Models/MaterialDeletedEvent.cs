@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaterialDeletedEvent : AbstractModel
+    public class MaterialDeletedEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除的媒体 Id 列表。
         /// </summary>
-        [JsonProperty("MaterialIdSet")]
+        [Newtonsoft.Json.JsonProperty("MaterialIdSet")]
         public string[] MaterialIdSet{ get; set; }
 
 

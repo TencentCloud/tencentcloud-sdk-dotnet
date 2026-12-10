@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizeMediaForZhiXueRequest : AbstractModel
+    public class RecognizeMediaForZhiXueRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入媒体文件存储信息。
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public MediaInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// 表情识别参数配置。默认开启。
         /// </summary>
-        [JsonProperty("ExpressionConfig")]
+        [Newtonsoft.Json.JsonProperty("ExpressionConfig")]
         public ExpressionConfigInfo ExpressionConfig{ get; set; }
 
         /// <summary>
         /// 动作识别参数配置。默认开启。
         /// </summary>
-        [JsonProperty("ActionConfig")]
+        [Newtonsoft.Json.JsonProperty("ActionConfig")]
         public ActionConfigInfo ActionConfig{ get; set; }
 
 

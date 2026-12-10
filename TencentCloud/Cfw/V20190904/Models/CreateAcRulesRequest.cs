@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAcRulesRequest : AbstractModel
+    public class CreateAcRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建规则数据
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public RuleInfoData[] Data{ get; set; }
 
         /// <summary>
         /// 0：添加（默认），1：插入
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 边id
         /// </summary>
-        [JsonProperty("EdgeId")]
+        [Newtonsoft.Json.JsonProperty("EdgeId")]
         public string EdgeId{ get; set; }
 
         /// <summary>
         /// 访问控制规则状态
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// 0：添加，1：覆盖
         /// </summary>
-        [JsonProperty("Overwrite")]
+        [Newtonsoft.Json.JsonProperty("Overwrite")]
         public ulong? Overwrite{ get; set; }
 
         /// <summary>
         /// NAT实例ID, 参数Area存在的时候这个必传
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// portScan: 来自于端口扫描, patchImport: 来自于批量导入
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// NAT地域
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

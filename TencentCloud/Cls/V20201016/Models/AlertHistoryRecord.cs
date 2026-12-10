@@ -17,114 +17,112 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlertHistoryRecord : AbstractModel
+    public class AlertHistoryRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警历史ID
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// 告警策略ID
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public string AlarmId{ get; set; }
 
         /// <summary>
         /// 告警策略名称
         /// </summary>
-        [JsonProperty("AlarmName")]
+        [Newtonsoft.Json.JsonProperty("AlarmName")]
         public string AlarmName{ get; set; }
 
         /// <summary>
         /// 监控对象ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 监控对象名称
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 监控对象所属地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 触发条件
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public string Trigger{ get; set; }
 
         /// <summary>
         /// 持续周期，持续满足触发条件TriggerCount个周期后，再进行告警
         /// </summary>
-        [JsonProperty("TriggerCount")]
+        [Newtonsoft.Json.JsonProperty("TriggerCount")]
         public long? TriggerCount{ get; set; }
 
         /// <summary>
         /// 告警通知发送频率，单位为分钟(min)
         /// </summary>
-        [JsonProperty("AlarmPeriod")]
+        [Newtonsoft.Json.JsonProperty("AlarmPeriod")]
         public long? AlarmPeriod{ get; set; }
 
         /// <summary>
         /// 通知渠道组
         /// </summary>
-        [JsonProperty("Notices")]
+        [Newtonsoft.Json.JsonProperty("Notices")]
         public AlertHistoryNotice[] Notices{ get; set; }
 
         /// <summary>
         /// 告警持续时间，单位为分钟(min)
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// 告警状态，0代表未恢复，1代表已恢复，2代表已失效
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 告警发生时间，毫秒级Unix时间戳(ms)
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 告警分组触发时对应的分组信息
         /// </summary>
-        [JsonProperty("GroupTriggerCondition")]
+        [Newtonsoft.Json.JsonProperty("GroupTriggerCondition")]
         public GroupTriggerConditionInfo[] GroupTriggerCondition{ get; set; }
 
         /// <summary>
         /// 告警级别，0代表警告(Warn)，1代表提醒(Info)，2代表紧急 (Critical)
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// 监控对象类型。
         /// 0:执行语句共用监控对象; 1:每个执行语句单独选择监控对象。 
         /// </summary>
-        [JsonProperty("MonitorObjectType")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectType")]
         public ulong? MonitorObjectType{ get; set; }
 
         /// <summary>
         /// 通知渠道类型，0默认代表cls内部通知渠道，1代表腾讯云可观测平台通知渠道
         /// </summary>
-        [JsonProperty("SendType")]
+        [Newtonsoft.Json.JsonProperty("SendType")]
         public ulong? SendType{ get; set; }
 
 

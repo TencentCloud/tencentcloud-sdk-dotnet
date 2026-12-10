@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterConfigsRequest : AbstractModel
+    public class DescribeClusterConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         ///  0 公有云查询；1青鹅查询，青鹅查询显示所有需要展示的
         /// </summary>
-        [JsonProperty("ConfigType")]
+        [Newtonsoft.Json.JsonProperty("ConfigType")]
         public long? ConfigType{ get; set; }
 
         /// <summary>
         /// 模糊搜索关键字文件
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 0集群维度 1节点维度 2启动脚本 3计算组维度
         /// </summary>
-        [JsonProperty("ClusterConfigType")]
+        [Newtonsoft.Json.JsonProperty("ClusterConfigType")]
         public long? ClusterConfigType{ get; set; }
 
         /// <summary>
         /// eth0的ip地址
         /// </summary>
-        [JsonProperty("IPAddress")]
+        [Newtonsoft.Json.JsonProperty("IPAddress")]
         public string IPAddress{ get; set; }
 
         /// <summary>
         /// 计算组id
         /// </summary>
-        [JsonProperty("ComputeGroupId")]
+        [Newtonsoft.Json.JsonProperty("ComputeGroupId")]
         public string ComputeGroupId{ get; set; }
 
 

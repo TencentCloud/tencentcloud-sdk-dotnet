@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChemicalProductInfoActiveIngredient : AbstractModel
+    public class ChemicalProductInfoActiveIngredient : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本内容
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 活性成份的化学名称
         /// </summary>
-        [JsonProperty("ChemicalName")]
+        [Newtonsoft.Json.JsonProperty("ChemicalName")]
         public string ChemicalName{ get; set; }
 
         /// <summary>
         /// 活性成份的化学结构式
         /// </summary>
-        [JsonProperty("ChemicalFormula")]
+        [Newtonsoft.Json.JsonProperty("ChemicalFormula")]
         public string ChemicalFormula{ get; set; }
 
         /// <summary>
         /// 活性成份的分子式
         /// </summary>
-        [JsonProperty("MolecularFormula")]
+        [Newtonsoft.Json.JsonProperty("MolecularFormula")]
         public string MolecularFormula{ get; set; }
 
         /// <summary>
         /// 活性成份的分子量
         /// </summary>
-        [JsonProperty("MolecularWeight")]
+        [Newtonsoft.Json.JsonProperty("MolecularWeight")]
         public string MolecularWeight{ get; set; }
 
 

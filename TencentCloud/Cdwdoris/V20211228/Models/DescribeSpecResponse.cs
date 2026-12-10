@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpecResponse : AbstractModel
+    public class DescribeSpecResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// fe节点规格描述
         /// </summary>
-        [JsonProperty("MasterSpec")]
+        [Newtonsoft.Json.JsonProperty("MasterSpec")]
         public ResourceSpec[] MasterSpec{ get; set; }
 
         /// <summary>
         /// be节点规格描述
         /// </summary>
-        [JsonProperty("CoreSpec")]
+        [Newtonsoft.Json.JsonProperty("CoreSpec")]
         public ResourceSpec[] CoreSpec{ get; set; }
 
         /// <summary>
         /// 云盘列表
         /// </summary>
-        [JsonProperty("AttachCBSSpec")]
+        [Newtonsoft.Json.JsonProperty("AttachCBSSpec")]
         public DiskSpec[] AttachCBSSpec{ get; set; }
 
         /// <summary>
         /// cn节点列表
         /// </summary>
-        [JsonProperty("CNSpec")]
+        [Newtonsoft.Json.JsonProperty("CNSpec")]
         public ResourceSpec[] CNSpec{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

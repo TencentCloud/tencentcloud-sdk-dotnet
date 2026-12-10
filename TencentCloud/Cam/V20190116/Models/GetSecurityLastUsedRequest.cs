@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetSecurityLastUsedRequest : AbstractModel
+    public class GetSecurityLastUsedRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询密钥ID列表。最多支持10个。
         /// </summary>
-        [JsonProperty("SecretIdList")]
+        [Newtonsoft.Json.JsonProperty("SecretIdList")]
         public string[] SecretIdList{ get; set; }
 
 

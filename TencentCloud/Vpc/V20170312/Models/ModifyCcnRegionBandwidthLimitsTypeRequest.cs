@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCcnRegionBandwidthLimitsTypeRequest : AbstractModel
+    public class ModifyCcnRegionBandwidthLimitsTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云联网实例ID。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 云联网限速类型，INTER_REGION_LIMIT：地域间限速，OUTER_REGION_LIMIT：地域出口限速。默认值：OUTER_REGION_LIMIT。
         /// </summary>
-        [JsonProperty("BandwidthLimitType")]
+        [Newtonsoft.Json.JsonProperty("BandwidthLimitType")]
         public string BandwidthLimitType{ get; set; }
 
 

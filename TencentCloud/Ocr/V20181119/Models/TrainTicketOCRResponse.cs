@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrainTicketOCRResponse : AbstractModel
+    public class TrainTicketOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 编号
         /// </summary>
-        [JsonProperty("TicketNum")]
+        [Newtonsoft.Json.JsonProperty("TicketNum")]
         public string TicketNum{ get; set; }
 
         /// <summary>
         /// 出发站
         /// </summary>
-        [JsonProperty("StartStation")]
+        [Newtonsoft.Json.JsonProperty("StartStation")]
         public string StartStation{ get; set; }
 
         /// <summary>
         /// 到达站
         /// </summary>
-        [JsonProperty("DestinationStation")]
+        [Newtonsoft.Json.JsonProperty("DestinationStation")]
         public string DestinationStation{ get; set; }
 
         /// <summary>
         /// 出发时间
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 车次
         /// </summary>
-        [JsonProperty("TrainNum")]
+        [Newtonsoft.Json.JsonProperty("TrainNum")]
         public string TrainNum{ get; set; }
 
         /// <summary>
         /// 座位号
         /// </summary>
-        [JsonProperty("Seat")]
+        [Newtonsoft.Json.JsonProperty("Seat")]
         public string Seat{ get; set; }
 
         /// <summary>
         /// 姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 票价
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public string Price{ get; set; }
 
         /// <summary>
         /// 席别
         /// </summary>
-        [JsonProperty("SeatCategory")]
+        [Newtonsoft.Json.JsonProperty("SeatCategory")]
         public string SeatCategory{ get; set; }
 
         /// <summary>
         /// 身份证号
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 发票消费类型：交通
         /// </summary>
-        [JsonProperty("InvoiceType")]
+        [Newtonsoft.Json.JsonProperty("InvoiceType")]
         public string InvoiceType{ get; set; }
 
         /// <summary>
         /// 序列号
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// 加收票价
         /// </summary>
-        [JsonProperty("AdditionalCost")]
+        [Newtonsoft.Json.JsonProperty("AdditionalCost")]
         public string AdditionalCost{ get; set; }
 
         /// <summary>
         /// 手续费
         /// </summary>
-        [JsonProperty("HandlingFee")]
+        [Newtonsoft.Json.JsonProperty("HandlingFee")]
         public string HandlingFee{ get; set; }
 
         /// <summary>
         /// 大写金额（票面有大写金额该字段才有值）
         /// </summary>
-        [JsonProperty("LegalAmount")]
+        [Newtonsoft.Json.JsonProperty("LegalAmount")]
         public string LegalAmount{ get; set; }
 
         /// <summary>
         /// 售票站
         /// </summary>
-        [JsonProperty("TicketStation")]
+        [Newtonsoft.Json.JsonProperty("TicketStation")]
         public string TicketStation{ get; set; }
 
         /// <summary>
         /// 原票价（一般有手续费的才有原始票价字段）
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public string OriginalPrice{ get; set; }
 
         /// <summary>
         /// 发票类型：火车票、火车票补票、火车票退票凭证
         /// </summary>
-        [JsonProperty("InvoiceStyle")]
+        [Newtonsoft.Json.JsonProperty("InvoiceStyle")]
         public string InvoiceStyle{ get; set; }
 
         /// <summary>
         /// 收据号码
         /// </summary>
-        [JsonProperty("ReceiptNumber")]
+        [Newtonsoft.Json.JsonProperty("ReceiptNumber")]
         public string ReceiptNumber{ get; set; }
 
         /// <summary>
         /// 仅供报销使用：1为是，0为否
         /// </summary>
-        [JsonProperty("IsReceipt")]
+        [Newtonsoft.Json.JsonProperty("IsReceipt")]
         public string IsReceipt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

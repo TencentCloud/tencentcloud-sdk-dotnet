@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAIWorkbenchSessionsRequest : AbstractModel
+    public class ListAIWorkbenchSessionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>每页数量</p>
         /// </summary>
-        [JsonProperty("PerPage")]
+        [Newtonsoft.Json.JsonProperty("PerPage")]
         public long? PerPage{ get; set; }
 
         /// <summary>
         /// <p>页码</p>
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// <p>按 Agent 筛选</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>搜索关键词</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>会话 ID 列表筛选</p>
         /// </summary>
-        [JsonProperty("SessionIds")]
+        [Newtonsoft.Json.JsonProperty("SessionIds")]
         public string[] SessionIds{ get; set; }
 
 

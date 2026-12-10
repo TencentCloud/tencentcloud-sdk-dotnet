@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tsw.V20210412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComponentAlertObjectRequest : AbstractModel
+    public class DescribeComponentAlertObjectRequest : TencentCloud.Common.AbstractModel
     {
         
 

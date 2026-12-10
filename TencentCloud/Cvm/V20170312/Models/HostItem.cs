@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostItem : AbstractModel
+    public class HostItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专用宿主机实例所在的位置。通过该参数可以指定实例所属可用区，所属项目等属性。
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例ID
         /// </summary>
-        [JsonProperty("HostId")]
+        [Newtonsoft.Json.JsonProperty("HostId")]
         public string HostId{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例类型
         /// </summary>
-        [JsonProperty("HostType")]
+        [Newtonsoft.Json.JsonProperty("HostType")]
         public string HostType{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例名称
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例付费模式
         /// </summary>
-        [JsonProperty("HostChargeType")]
+        [Newtonsoft.Json.JsonProperty("HostChargeType")]
         public string HostChargeType{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例自动续费标记
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例过期时间
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例上已创建云子机的实例id列表
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例状态
         /// </summary>
-        [JsonProperty("HostState")]
+        [Newtonsoft.Json.JsonProperty("HostState")]
         public string HostState{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例资源信息
         /// </summary>
-        [JsonProperty("HostResource")]
+        [Newtonsoft.Json.JsonProperty("HostResource")]
         public HostResource HostResource{ get; set; }
 
         /// <summary>
         /// 专用宿主机所属的围笼ID。该字段仅对金融专区围笼内的专用宿主机有效。
         /// </summary>
-        [JsonProperty("CageId")]
+        [Newtonsoft.Json.JsonProperty("CageId")]
         public string CageId{ get; set; }
 
         /// <summary>
         /// 专用宿主机关联的标签列表。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

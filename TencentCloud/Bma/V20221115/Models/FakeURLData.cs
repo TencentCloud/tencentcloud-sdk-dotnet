@@ -17,179 +17,177 @@
 
 namespace TencentCloud.Bma.V20221115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FakeURLData : AbstractModel
+    public class FakeURLData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仿冒网址id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FakeURLId")]
+        [Newtonsoft.Json.JsonProperty("FakeURLId")]
         public long? FakeURLId{ get; set; }
 
         /// <summary>
         /// 品牌名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BrandName")]
+        [Newtonsoft.Json.JsonProperty("BrandName")]
         public string BrandName{ get; set; }
 
         /// <summary>
         /// 仿冒来源：0-系统检测 1-人工举报
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public long? Origin{ get; set; }
 
         /// <summary>
         /// 仿冒网址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FakeURL")]
+        [Newtonsoft.Json.JsonProperty("FakeURL")]
         public string FakeURL{ get; set; }
 
         /// <summary>
         /// 仿冒域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FakeDomain")]
+        [Newtonsoft.Json.JsonProperty("FakeDomain")]
         public string FakeDomain{ get; set; }
 
         /// <summary>
         /// 热度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Heat")]
+        [Newtonsoft.Json.JsonProperty("Heat")]
         public long? Heat{ get; set; }
 
         /// <summary>
         /// 拦截处置状态：0-未处置 1-处置中 2-处置成功 3-处置失败
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BlockStatus")]
+        [Newtonsoft.Json.JsonProperty("BlockStatus")]
         public long? BlockStatus{ get; set; }
 
         /// <summary>
         /// 拦截处置状态说明
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BlockNote")]
+        [Newtonsoft.Json.JsonProperty("BlockNote")]
         public string BlockNote{ get; set; }
 
         /// <summary>
         /// 关停状态：0-未关停 1-关停中 2-关停成功 3-关停失败 4-重复上架
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OfflineStatus")]
+        [Newtonsoft.Json.JsonProperty("OfflineStatus")]
         public long? OfflineStatus{ get; set; }
 
         /// <summary>
         /// 关停状态说明
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OfflineNote")]
+        [Newtonsoft.Json.JsonProperty("OfflineNote")]
         public string OfflineNote{ get; set; }
 
         /// <summary>
         /// ip地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// ip地理位置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IPLocation")]
+        [Newtonsoft.Json.JsonProperty("IPLocation")]
         public string IPLocation{ get; set; }
 
         /// <summary>
         /// 网站所属单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebCompany")]
+        [Newtonsoft.Json.JsonProperty("WebCompany")]
         public string WebCompany{ get; set; }
 
         /// <summary>
         /// 网站性质
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebAttribute")]
+        [Newtonsoft.Json.JsonProperty("WebAttribute")]
         public string WebAttribute{ get; set; }
 
         /// <summary>
         /// 网站名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebName")]
+        [Newtonsoft.Json.JsonProperty("WebName")]
         public string WebName{ get; set; }
 
         /// <summary>
         /// 备案号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebICP")]
+        [Newtonsoft.Json.JsonProperty("WebICP")]
         public string WebICP{ get; set; }
 
         /// <summary>
         /// 网站创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebCreateTime")]
+        [Newtonsoft.Json.JsonProperty("WebCreateTime")]
         public string WebCreateTime{ get; set; }
 
         /// <summary>
         /// 网站过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebExpireTime")]
+        [Newtonsoft.Json.JsonProperty("WebExpireTime")]
         public string WebExpireTime{ get; set; }
 
         /// <summary>
         /// 新增时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// 资质证明状态：0-不可用 1-可用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CertificationStatus")]
+        [Newtonsoft.Json.JsonProperty("CertificationStatus")]
         public long? CertificationStatus{ get; set; }
 
         /// <summary>
         /// 网址截图
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Snapshot")]
+        [Newtonsoft.Json.JsonProperty("Snapshot")]
         public string Snapshot{ get; set; }
 
         /// <summary>
         /// 账户资源状态：0-不可用 1-可用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountStatus")]
+        [Newtonsoft.Json.JsonProperty("AccountStatus")]
         public long? AccountStatus{ get; set; }
 
         /// <summary>
         /// 审核状态：0-未审核 1-审核中 2-审核成功 3-审核失败
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public long? AuditStatus{ get; set; }
 
         /// <summary>
         /// 下线时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
 

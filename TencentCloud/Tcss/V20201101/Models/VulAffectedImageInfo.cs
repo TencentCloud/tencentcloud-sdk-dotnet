@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulAffectedImageInfo : AbstractModel
+    public class VulAffectedImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像ID
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// 镜像名称
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 关联的主机数(包含普通节点数和超级节点数)
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// 关联的超级节点数
         /// </summary>
-        [JsonProperty("SuperNodeCount")]
+        [Newtonsoft.Json.JsonProperty("SuperNodeCount")]
         public long? SuperNodeCount{ get; set; }
 
         /// <summary>
         /// 关联的容器数
         /// </summary>
-        [JsonProperty("ContainerCount")]
+        [Newtonsoft.Json.JsonProperty("ContainerCount")]
         public long? ContainerCount{ get; set; }
 
         /// <summary>
         /// 组件列表
         /// </summary>
-        [JsonProperty("ComponentList")]
+        [Newtonsoft.Json.JsonProperty("ComponentList")]
         public VulAffectedImageComponentInfo[] ComponentList{ get; set; }
 
 

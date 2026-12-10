@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyIdlFilesRequest : AbstractModel
+    public class VerifyIdlFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待创建表格的集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 待创建表格的表格组ID
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// 曾经上传过的IDL文件信息列表，与NewIdlFiles至少有一者
         /// </summary>
-        [JsonProperty("ExistingIdlFiles")]
+        [Newtonsoft.Json.JsonProperty("ExistingIdlFiles")]
         public IdlFileInfo[] ExistingIdlFiles{ get; set; }
 
         /// <summary>
         /// 待上传的IDL文件信息列表，与ExistingIdlFiles至少有一者
         /// </summary>
-        [JsonProperty("NewIdlFiles")]
+        [Newtonsoft.Json.JsonProperty("NewIdlFiles")]
         public IdlFileInfo[] NewIdlFiles{ get; set; }
 
 

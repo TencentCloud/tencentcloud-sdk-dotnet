@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNatFwClusterRegionStatusRequest : AbstractModel
+    public class DescribeNatFwClusterRegionStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>NAT集群防火墙地域状态查询列表</p>
         /// </summary>
-        [JsonProperty("NatClusterRegionStatusQueryList")]
+        [Newtonsoft.Json.JsonProperty("NatClusterRegionStatusQueryList")]
         public NatClusterRegionStatusQuery[] NatClusterRegionStatusQueryList{ get; set; }
 
 

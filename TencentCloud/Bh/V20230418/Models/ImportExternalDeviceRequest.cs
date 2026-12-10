@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportExternalDeviceRequest : AbstractModel
+    public class ImportExternalDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产参数列表
         /// </summary>
-        [JsonProperty("DeviceSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceSet")]
         public ExternalDevice[] DeviceSet{ get; set; }
 
         /// <summary>
         ///  资产所属云账号id
         /// </summary>
-        [JsonProperty("AccountId")]
+        [Newtonsoft.Json.JsonProperty("AccountId")]
         public ulong? AccountId{ get; set; }
 
 

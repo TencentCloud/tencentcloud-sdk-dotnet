@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkSpaceUsersRequest : AbstractModel
+    public class DescribeWorkSpaceUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间 SerialId
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// 子用户
         /// </summary>
-        [JsonProperty("AuthSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("AuthSubAccountUin")]
         public string AuthSubAccountUin{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewAndroidInstancesAccessTokenRequest : AbstractModel
+    public class RenewAndroidInstancesAccessTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// token
         /// </summary>
-        [JsonProperty("AccessToken")]
+        [Newtonsoft.Json.JsonProperty("AccessToken")]
         public string AccessToken{ get; set; }
 
         /// <summary>
         /// 有效期，默认为 12 小时，最大为 24 小时。支持 s（秒）、m（分）、h（小时）等单位，比如 12h 表示 12 小时，1h2m3s 表示一小时两分三秒
         /// </summary>
-        [JsonProperty("ExpirationDuration")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDuration")]
         public string ExpirationDuration{ get; set; }
 
 

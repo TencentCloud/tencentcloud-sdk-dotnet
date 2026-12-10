@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RouteResponse : AbstractModel
+    public class RouteResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由信息列表
         /// </summary>
-        [JsonProperty("Routers")]
+        [Newtonsoft.Json.JsonProperty("Routers")]
         public Route[] Routers{ get; set; }
 
 

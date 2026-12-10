@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Partition : AbstractModel
+    public class Partition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分区转换策略
         /// </summary>
-        [JsonProperty("Transform")]
+        [Newtonsoft.Json.JsonProperty("Transform")]
         public string Transform{ get; set; }
 
         /// <summary>
         /// 分区字段名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 策略参数
         /// </summary>
-        [JsonProperty("TransformArgs")]
+        [Newtonsoft.Json.JsonProperty("TransformArgs")]
         public string[] TransformArgs{ get; set; }
 
 

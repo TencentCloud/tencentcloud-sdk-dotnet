@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMultiDevicesTaskRequest : AbstractModel
+    public class CreateMultiDevicesTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 参数类型 cosfile-文件上传 random-随机创建
         /// </summary>
-        [JsonProperty("ParametersType")]
+        [Newtonsoft.Json.JsonProperty("ParametersType")]
         public string ParametersType{ get; set; }
 
         /// <summary>
         /// 文件上传类型时文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件上传类型时文件大小
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// 随机创建时设备创建个数
         /// </summary>
-        [JsonProperty("BatchCount")]
+        [Newtonsoft.Json.JsonProperty("BatchCount")]
         public ulong? BatchCount{ get; set; }
 
         /// <summary>
         /// 文件上传类型时文件md5值
         /// </summary>
-        [JsonProperty("Hash")]
+        [Newtonsoft.Json.JsonProperty("Hash")]
         public string Hash{ get; set; }
 
 

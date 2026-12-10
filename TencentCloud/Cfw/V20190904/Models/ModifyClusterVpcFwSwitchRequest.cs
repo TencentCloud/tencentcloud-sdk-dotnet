@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterVpcFwSwitchRequest : AbstractModel
+    public class ModifyClusterVpcFwSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>开关，0：关闭，1：开启</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>集群模式vpc间防火墙ccn开关信息</p>
         /// </summary>
-        [JsonProperty("CcnSwitch")]
+        [Newtonsoft.Json.JsonProperty("CcnSwitch")]
         public CcnSwitchInfo[] CcnSwitch{ get; set; }
 
 

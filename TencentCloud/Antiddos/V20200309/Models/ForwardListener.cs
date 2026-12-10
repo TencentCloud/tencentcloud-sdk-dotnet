@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForwardListener : AbstractModel
+    public class ForwardListener : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发监听端口下限，取值1~65535
         /// </summary>
-        [JsonProperty("FrontendPort")]
+        [Newtonsoft.Json.JsonProperty("FrontendPort")]
         public long? FrontendPort{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// UDP
         /// ]
         /// </summary>
-        [JsonProperty("ForwardProtocol")]
+        [Newtonsoft.Json.JsonProperty("ForwardProtocol")]
         public string ForwardProtocol{ get; set; }
 
         /// <summary>
         /// 转发监听端口上限，取值1~65535
         /// </summary>
-        [JsonProperty("FrontendPortEnd")]
+        [Newtonsoft.Json.JsonProperty("FrontendPortEnd")]
         public long? FrontendPortEnd{ get; set; }
 
 

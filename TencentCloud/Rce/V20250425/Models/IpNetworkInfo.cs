@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Rce.V20250425.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpNetworkInfo : AbstractModel
+    public class IpNetworkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>互联网服务提供商</p>
         /// </summary>
-        [JsonProperty("ISP")]
+        [Newtonsoft.Json.JsonProperty("ISP")]
         public string ISP{ get; set; }
 
         /// <summary>
         /// <p>自治系统号</p>
         /// </summary>
-        [JsonProperty("ASN")]
+        [Newtonsoft.Json.JsonProperty("ASN")]
         public string ASN{ get; set; }
 
         /// <summary>
         /// <p>IP注册组织名称</p>
         /// </summary>
-        [JsonProperty("Organization")]
+        [Newtonsoft.Json.JsonProperty("Organization")]
         public string Organization{ get; set; }
 
         /// <summary>
         /// <p>是否保留IP</p>
         /// </summary>
-        [JsonProperty("IsReserved")]
+        [Newtonsoft.Json.JsonProperty("IsReserved")]
         public bool? IsReserved{ get; set; }
 
         /// <summary>
         /// <p>是否网关IP</p>
         /// </summary>
-        [JsonProperty("IsGateway")]
+        [Newtonsoft.Json.JsonProperty("IsGateway")]
         public bool? IsGateway{ get; set; }
 
         /// <summary>
         /// <p>是否任播网络</p>
         /// </summary>
-        [JsonProperty("IsAnycast")]
+        [Newtonsoft.Json.JsonProperty("IsAnycast")]
         public bool? IsAnycast{ get; set; }
 
         /// <summary>
         /// <p>是否移动网络</p>
         /// </summary>
-        [JsonProperty("IsMobile")]
+        [Newtonsoft.Json.JsonProperty("IsMobile")]
         public bool? IsMobile{ get; set; }
 
         /// <summary>
         /// <p>是否动态IP</p>
         /// </summary>
-        [JsonProperty("IsDynamic")]
+        [Newtonsoft.Json.JsonProperty("IsDynamic")]
         public bool? IsDynamic{ get; set; }
 
         /// <summary>
         /// <p>是否网络出口</p>
         /// </summary>
-        [JsonProperty("IsEgress")]
+        [Newtonsoft.Json.JsonProperty("IsEgress")]
         public bool? IsEgress{ get; set; }
 
         /// <summary>
         /// <p>是否域名解析</p>
         /// </summary>
-        [JsonProperty("IsDNS")]
+        [Newtonsoft.Json.JsonProperty("IsDNS")]
         public bool? IsDNS{ get; set; }
 
         /// <summary>
         /// <p>是否教育机构</p>
         /// </summary>
-        [JsonProperty("IsEducation")]
+        [Newtonsoft.Json.JsonProperty("IsEducation")]
         public bool? IsEducation{ get; set; }
 
         /// <summary>
         /// <p>是否组织机构</p>
         /// </summary>
-        [JsonProperty("IsInstitution")]
+        [Newtonsoft.Json.JsonProperty("IsInstitution")]
         public bool? IsInstitution{ get; set; }
 
         /// <summary>
         /// <p>是否企业专线</p>
         /// </summary>
-        [JsonProperty("IsCompany")]
+        [Newtonsoft.Json.JsonProperty("IsCompany")]
         public bool? IsCompany{ get; set; }
 
         /// <summary>
         /// <p>是否家用宽带</p>
         /// </summary>
-        [JsonProperty("IsResidence")]
+        [Newtonsoft.Json.JsonProperty("IsResidence")]
         public bool? IsResidence{ get; set; }
 
         /// <summary>
         /// <p>是否云服务</p>
         /// </summary>
-        [JsonProperty("IsCloudService")]
+        [Newtonsoft.Json.JsonProperty("IsCloudService")]
         public bool? IsCloudService{ get; set; }
 
         /// <summary>
         /// <p>是否基础设施</p>
         /// </summary>
-        [JsonProperty("IsInfrastructure")]
+        [Newtonsoft.Json.JsonProperty("IsInfrastructure")]
         public bool? IsInfrastructure{ get; set; }
 
         /// <summary>
         /// <p>是否邮箱服务</p>
         /// </summary>
-        [JsonProperty("IsMXServer")]
+        [Newtonsoft.Json.JsonProperty("IsMXServer")]
         public bool? IsMXServer{ get; set; }
 
 

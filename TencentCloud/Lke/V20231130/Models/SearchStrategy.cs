@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchStrategy : AbstractModel
+    public class SearchStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检索策略类型 0:混合检索，1：语义检索
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public ulong? StrategyType{ get; set; }
 
         /// <summary>
         /// Excel检索增强开关, false关闭，true打开
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableEnhancement")]
+        [Newtonsoft.Json.JsonProperty("TableEnhancement")]
         public bool? TableEnhancement{ get; set; }
 
         /// <summary>
         /// 向量模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EmbeddingModel")]
+        [Newtonsoft.Json.JsonProperty("EmbeddingModel")]
         public string EmbeddingModel{ get; set; }
 
         /// <summary>
         /// 结果重排序开关， on打开，off关闭
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RerankModelSwitch")]
+        [Newtonsoft.Json.JsonProperty("RerankModelSwitch")]
         public string RerankModelSwitch{ get; set; }
 
         /// <summary>
         /// 结果重排序模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RerankModel")]
+        [Newtonsoft.Json.JsonProperty("RerankModel")]
         public string RerankModel{ get; set; }
 
         /// <summary>
         /// NL2SQL模型配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NatureLanguageToSqlModelConfig")]
+        [Newtonsoft.Json.JsonProperty("NatureLanguageToSqlModelConfig")]
         public NL2SQLModelConfig NatureLanguageToSqlModelConfig{ get; set; }
 
         /// <summary>
         /// 是否开启图谱检索
         /// </summary>
-        [JsonProperty("GraphRetrieval")]
+        [Newtonsoft.Json.JsonProperty("GraphRetrieval")]
         public bool? GraphRetrieval{ get; set; }
 
 

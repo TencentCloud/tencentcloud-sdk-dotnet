@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionDetail : AbstractModel
+    public class RegionDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 区域ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 区域英文名或中文名
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 机房所属大区
         /// </summary>
-        [JsonProperty("RegionArea")]
+        [Newtonsoft.Json.JsonProperty("RegionArea")]
         public string RegionArea{ get; set; }
 
         /// <summary>
         /// 机房所属大区名
         /// </summary>
-        [JsonProperty("RegionAreaName")]
+        [Newtonsoft.Json.JsonProperty("RegionAreaName")]
         public string RegionAreaName{ get; set; }
 
         /// <summary>
         /// 机房类型, dc表示DataCenter数据中心, ec表示EdgeComputing边缘节点
         /// </summary>
-        [JsonProperty("IDCType")]
+        [Newtonsoft.Json.JsonProperty("IDCType")]
         public string IDCType{ get; set; }
 
         /// <summary>
@@ -67,14 +65,14 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 第6个bit，支持三网接入；
         /// 第7个bit，支持接入段Qos加速。
         /// </summary>
-        [JsonProperty("FeatureBitmap")]
+        [Newtonsoft.Json.JsonProperty("FeatureBitmap")]
         public ulong? FeatureBitmap{ get; set; }
 
         /// <summary>
         /// 接入区域支持的能力
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportFeature")]
+        [Newtonsoft.Json.JsonProperty("SupportFeature")]
         public SupportFeature SupportFeature{ get; set; }
 
 

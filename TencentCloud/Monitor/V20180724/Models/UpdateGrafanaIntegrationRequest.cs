@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateGrafanaIntegrationRequest : AbstractModel
+    public class UpdateGrafanaIntegrationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集成 ID，可在实例详情-云产品集成-集成列表查看。例如：integration-abcd1234
         /// </summary>
-        [JsonProperty("IntegrationId")]
+        [Newtonsoft.Json.JsonProperty("IntegrationId")]
         public string IntegrationId{ get; set; }
 
         /// <summary>
         /// Grafana 实例 ID，例如：grafana-12345678
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 集成类型，可在实例详情-云产品集成-集成列表查看。例如：tencent-cloud-prometheus
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// 集成内容，请查看示例
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

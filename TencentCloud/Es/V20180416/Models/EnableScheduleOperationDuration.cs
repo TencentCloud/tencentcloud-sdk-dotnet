@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableScheduleOperationDuration : AbstractModel
+    public class EnableScheduleOperationDuration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支持开启异步任务的日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Periods")]
+        [Newtonsoft.Json.JsonProperty("Periods")]
         public string[] Periods{ get; set; }
 
         /// <summary>
         /// 支持开启异步的开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeStart")]
+        [Newtonsoft.Json.JsonProperty("TimeStart")]
         public string TimeStart{ get; set; }
 
         /// <summary>
         /// 支持开启异步的结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeEnd")]
+        [Newtonsoft.Json.JsonProperty("TimeEnd")]
         public string TimeEnd{ get; set; }
 
         /// <summary>
         /// 支持开启异步的时区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

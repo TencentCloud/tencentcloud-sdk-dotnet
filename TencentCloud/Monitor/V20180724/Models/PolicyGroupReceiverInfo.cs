@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyGroupReceiverInfo : AbstractModel
+    public class PolicyGroupReceiverInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>有效时段结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>是否需要发送通知</p>
         /// </summary>
-        [JsonProperty("NeedSendNotice")]
+        [Newtonsoft.Json.JsonProperty("NeedSendNotice")]
         public long? NeedSendNotice{ get; set; }
 
         /// <summary>
         /// <p>告警接收渠道</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotifyWay")]
+        [Newtonsoft.Json.JsonProperty("NotifyWay")]
         public string[] NotifyWay{ get; set; }
 
         /// <summary>
         /// <p>电话告警对个人间隔（秒）</p>
         /// </summary>
-        [JsonProperty("PersonInterval")]
+        [Newtonsoft.Json.JsonProperty("PersonInterval")]
         public long? PersonInterval{ get; set; }
 
         /// <summary>
         /// <p>消息接收组列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiverGroupList")]
+        [Newtonsoft.Json.JsonProperty("ReceiverGroupList")]
         public long?[] ReceiverGroupList{ get; set; }
 
         /// <summary>
         /// <p>接受者类型</p>
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
         /// <p>接收人列表。通过平台接口查询到的接收人id列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiverUserList")]
+        [Newtonsoft.Json.JsonProperty("ReceiverUserList")]
         public long?[] ReceiverUserList{ get; set; }
 
         /// <summary>
         /// <p>告警恢复通知方式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecoverNotify")]
+        [Newtonsoft.Json.JsonProperty("RecoverNotify")]
         public string[] RecoverNotify{ get; set; }
 
         /// <summary>
         /// <p>电话告警每轮间隔（秒）</p>
         /// </summary>
-        [JsonProperty("RoundInterval")]
+        [Newtonsoft.Json.JsonProperty("RoundInterval")]
         public long? RoundInterval{ get; set; }
 
         /// <summary>
         /// <p>电话告警轮数</p>
         /// </summary>
-        [JsonProperty("RoundNumber")]
+        [Newtonsoft.Json.JsonProperty("RoundNumber")]
         public long? RoundNumber{ get; set; }
 
         /// <summary>
         /// <p>电话告警通知时机。可选&quot;OCCUR&quot;(告警时通知),&quot;RECOVER&quot;(恢复时通知)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SendFor")]
+        [Newtonsoft.Json.JsonProperty("SendFor")]
         public string[] SendFor{ get; set; }
 
         /// <summary>
         /// <p>有效时段开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>电话告警接收者uid</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UIDList")]
+        [Newtonsoft.Json.JsonProperty("UIDList")]
         public long?[] UIDList{ get; set; }
 
 

@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Music : AbstractModel
+    public class Music : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音乐播放链接相对路径，必须通过在正版曲库直通车控制台上登记的域名进行拼接。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 音频文件大小
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// 音频文件类型
         /// </summary>
-        [JsonProperty("FileExtension")]
+        [Newtonsoft.Json.JsonProperty("FileExtension")]
         public string FileExtension{ get; set; }
 
         /// <summary>
         /// Song fragment start.试听片段开始时间，试听时长为auditionEnd-auditionBegin
         /// Unit :ms
         /// </summary>
-        [JsonProperty("AuditionBegin")]
+        [Newtonsoft.Json.JsonProperty("AuditionBegin")]
         public ulong? AuditionBegin{ get; set; }
 
         /// <summary>
         /// Song fragment end.试听片段结束时间, 试听时长为auditionEnd-auditionBegin
         /// Unit :ms
         /// </summary>
-        [JsonProperty("AuditionEnd")]
+        [Newtonsoft.Json.JsonProperty("AuditionEnd")]
         public ulong? AuditionEnd{ get; set; }
 
         /// <summary>
         /// 音乐播放链接全路径，前提是在正版曲库直通车控制台添加过域名，否则返回空字符。
         /// 如果添加过多个域名只返回第一个添加域名的播放全路径。
         /// </summary>
-        [JsonProperty("FullUrl")]
+        [Newtonsoft.Json.JsonProperty("FullUrl")]
         public string FullUrl{ get; set; }
 
 

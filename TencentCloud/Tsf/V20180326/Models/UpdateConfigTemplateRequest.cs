@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateConfigTemplateRequest : AbstractModel
+    public class UpdateConfigTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置模板ID。该参数可以通过调用 [DescribeConfigTemplate](https://cloud.tencent.com/document/product/649/85856) 的返回值中的 ConfigTemplateId 字段来获取或通过登录[控制台](https://console.cloud.tencent.com/tse/tsf-consul?subTab=template)查看；也可以调用[CreateConfigTemplate](https://cloud.tencent.com/document/product/649/85861)创建新的配置模板。
         /// </summary>
-        [JsonProperty("ConfigTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ConfigTemplateId")]
         public string ConfigTemplateId{ get; set; }
 
         /// <summary>
         /// 配置模板名称，最多支持60个字符，只能包含字母、数字及分隔符（“-”），且不能以分隔符开头或结尾。
         /// </summary>
-        [JsonProperty("ConfigTemplateName")]
+        [Newtonsoft.Json.JsonProperty("ConfigTemplateName")]
         public string ConfigTemplateName{ get; set; }
 
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Tsf.V20180326.Models
         /// - Zuul：Zuul类型配置模板
         /// - customize：自定义类型配置模板
         /// </summary>
-        [JsonProperty("ConfigTemplateType")]
+        [Newtonsoft.Json.JsonProperty("ConfigTemplateType")]
         public string ConfigTemplateType{ get; set; }
 
         /// <summary>
         /// 配置模板数据。
         /// </summary>
-        [JsonProperty("ConfigTemplateValue")]
+        [Newtonsoft.Json.JsonProperty("ConfigTemplateValue")]
         public string ConfigTemplateValue{ get; set; }
 
         /// <summary>
         /// 配置模板描述，最多支持200个字符。
         /// </summary>
-        [JsonProperty("ConfigTemplateDesc")]
+        [Newtonsoft.Json.JsonProperty("ConfigTemplateDesc")]
         public string ConfigTemplateDesc{ get; set; }
 
 

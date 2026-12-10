@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bri.V20190328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBRIRequest : AbstractModel
+    public class DescribeBRIRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务风险情报请求体
         /// </summary>
-        [JsonProperty("RequestData")]
+        [Newtonsoft.Json.JsonProperty("RequestData")]
         public BRIRequest RequestData{ get; set; }
 
         /// <summary>
         /// 客户用于计费的资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

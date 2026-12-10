@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssessDeviceRiskRsp : AbstractModel
+    public class AssessDeviceRiskRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备风险分信息</p>
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public DataScore Score{ get; set; }
 
         /// <summary>
         /// <p>设备基础信息</p>
         /// </summary>
-        [JsonProperty("Device")]
+        [Newtonsoft.Json.JsonProperty("Device")]
         public Device Device{ get; set; }
 
         /// <summary>
         /// <p>IP环境基础信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public Environment Environment{ get; set; }
 
 

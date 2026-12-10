@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Quota : AbstractModel
+    public class Quota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,20 +33,20 @@ namespace TencentCloud.Clb.V20180317.Models
         /// <li>TOTAL_ISP_CLB_QUOTA：用户当前地域下的三网CLB配额 </li>
         /// <li>TOTAL_FULL_PORT_RANGE_LISTENER_QUOTA：一个CLB实例下的单个协议全端口段监听器配额</li>
         /// </summary>
-        [JsonProperty("QuotaId")]
+        [Newtonsoft.Json.JsonProperty("QuotaId")]
         public string QuotaId{ get; set; }
 
         /// <summary>
         /// 当前使用数量，为 null 时表示无意义。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QuotaCurrent")]
+        [Newtonsoft.Json.JsonProperty("QuotaCurrent")]
         public long? QuotaCurrent{ get; set; }
 
         /// <summary>
         /// 配额数量。
         /// </summary>
-        [JsonProperty("QuotaLimit")]
+        [Newtonsoft.Json.JsonProperty("QuotaLimit")]
         public long? QuotaLimit{ get; set; }
 
 

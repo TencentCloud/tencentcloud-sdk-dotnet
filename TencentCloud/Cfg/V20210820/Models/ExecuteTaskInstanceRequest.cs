@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecuteTaskInstanceRequest : AbstractModel
+    public class ExecuteTaskInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// 任务动作ID
         /// </summary>
-        [JsonProperty("TaskActionId")]
+        [Newtonsoft.Json.JsonProperty("TaskActionId")]
         public ulong? TaskActionId{ get; set; }
 
         /// <summary>
         /// 任务动作实例ID
         /// </summary>
-        [JsonProperty("TaskInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceIds")]
         public ulong?[] TaskInstanceIds{ get; set; }
 
         /// <summary>
         /// 是否操作整个任务
         /// </summary>
-        [JsonProperty("IsOperateAll")]
+        [Newtonsoft.Json.JsonProperty("IsOperateAll")]
         public bool? IsOperateAll{ get; set; }
 
         /// <summary>
         /// 操作类型：（1--启动   2--执行  3--跳过   5--重试）
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public ulong? ActionType{ get; set; }
 
         /// <summary>
         /// 动作组ID
         /// </summary>
-        [JsonProperty("TaskGroupId")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupId")]
         public ulong? TaskGroupId{ get; set; }
 
 

@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitRayJobRequest : AbstractModel
+    public class SubmitRayJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>入口命令</p>
         /// </summary>
-        [JsonProperty("Entrypoint")]
+        [Newtonsoft.Json.JsonProperty("Entrypoint")]
         public string Entrypoint{ get; set; }
 
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>资源分区ID</p>
         /// </summary>
-        [JsonProperty("ResourcePartitionId")]
+        [Newtonsoft.Json.JsonProperty("ResourcePartitionId")]
         public string ResourcePartitionId{ get; set; }
 
         /// <summary>
         /// <p>队列名称</p>
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// <p>运行时环境</p>
         /// </summary>
-        [JsonProperty("RuntimeEnv")]
+        [Newtonsoft.Json.JsonProperty("RuntimeEnv")]
         public string RuntimeEnv{ get; set; }
 
         /// <summary>
         /// <p>镜像名称</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>镜像拉取策略（Always, IfNotPresent, Never）</p>
         /// </summary>
-        [JsonProperty("ImagePullPolicy")]
+        [Newtonsoft.Json.JsonProperty("ImagePullPolicy")]
         public string ImagePullPolicy{ get; set; }
 
         /// <summary>
         /// <p>镜像拉取类型（BuiltIn: 内置, Custom: 自定义-TCR, CustomCcr: 自定义-CCR）</p>
         /// </summary>
-        [JsonProperty("ImagePullType")]
+        [Newtonsoft.Json.JsonProperty("ImagePullType")]
         public string ImagePullType{ get; set; }
 
         /// <summary>
         /// <p>资源配置</p>
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public string ResourceConfig{ get; set; }
 
         /// <summary>
         /// <p>目录</p>
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// <p>弹性伸缩配置</p>
         /// </summary>
-        [JsonProperty("AutoscalerOptions")]
+        [Newtonsoft.Json.JsonProperty("AutoscalerOptions")]
         public string AutoscalerOptions{ get; set; }
 
         /// <summary>
         /// <p>高级参数，JSON 字符串（透传到 Neutrino）</p>
         /// </summary>
-        [JsonProperty("AdvancedOptions")]
+        [Newtonsoft.Json.JsonProperty("AdvancedOptions")]
         public string AdvancedOptions{ get; set; }
 
         /// <summary>
         /// <p>计算组ID；与 ClusterId 互斥。组成员展开为候选集群后由 neutrino 侧路由</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>集群分派策略，本期仅支持 RANDOM；大小写不敏感</p>
         /// </summary>
-        [JsonProperty("DispatchStrategy")]
+        [Newtonsoft.Json.JsonProperty("DispatchStrategy")]
         public string DispatchStrategy{ get; set; }
 
         /// <summary>
         /// <p>作业优先级（1-9，数字越大优先级越高）</p>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// <p>标签列表（TagKey-TagValue），用于将资源与腾讯云标签系统中的标签绑定</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>作业包 URL</p>
         /// </summary>
-        [JsonProperty("JobPackage")]
+        [Newtonsoft.Json.JsonProperty("JobPackage")]
         public string JobPackage{ get; set; }
 
         /// <summary>
         /// <p>作业包名称</p>
         /// </summary>
-        [JsonProperty("JobPackageName")]
+        [Newtonsoft.Json.JsonProperty("JobPackageName")]
         public string JobPackageName{ get; set; }
 
         /// <summary>
         /// <p>作业包来源类型（Local: 本地上传, Cos: 用户自有 COS 桶地址）；缺省时按 Local 处理</p>
         /// </summary>
-        [JsonProperty("JobPackageSource")]
+        [Newtonsoft.Json.JsonProperty("JobPackageSource")]
         public string JobPackageSource{ get; set; }
 
         /// <summary>
         /// <p>业务来源标识，只为调用上下文，不落盘 JobSpec</p>
         /// </summary>
-        [JsonProperty("JobSource")]
+        [Newtonsoft.Json.JsonProperty("JobSource")]
         public string JobSource{ get; set; }
 
         /// <summary>
         /// <p>外部工作流引擎业务键 flowId</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// <p>外部工作流引擎业务键 executionId</p>
         /// </summary>
-        [JsonProperty("ExecutionId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionId")]
         public string ExecutionId{ get; set; }
 
         /// <summary>
         /// <p>用户网络配置 JSON 字符串</p>
         /// </summary>
-        [JsonProperty("NetworkConfig")]
+        [Newtonsoft.Json.JsonProperty("NetworkConfig")]
         public string NetworkConfig{ get; set; }
 
 

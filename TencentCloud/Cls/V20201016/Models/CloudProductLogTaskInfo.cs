@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudProductLogTaskInfo : AbstractModel
+    public class CloudProductLogTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志服务地域</p>
         /// </summary>
-        [JsonProperty("ClsRegion")]
+        [Newtonsoft.Json.JsonProperty("ClsRegion")]
         public string ClsRegion{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>日志集ID</p>
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// <p>日志主题ID</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>日志配置拓展信息， 一般用于存储额外的日志投递配置</p>
         /// </summary>
-        [JsonProperty("Extend")]
+        [Newtonsoft.Json.JsonProperty("Extend")]
         public string Extend{ get; set; }
 
         /// <summary>
         /// <p>日志类型，支持枚举：CDS-AUDIT、CDS-RISK、CDB-AUDIT、TDSQL-C-AUDIT、MongoDB-AUDIT、MongoDB-SlowLog、MongoDB-ErrorLog、TDMYSQL-SLOW、DCDB-AUDIT、DCDB-SLOW、DCDB-ERROR、MariaDB-AUDIT、MariaDB-SLOW、MariaDB-ERROR、PostgreSQL-SLOW、PostgreSQL-ERROR、PostgreSQL-AUDIT、BH-FILELOG、BH-COMMANDLOG、APIS-ACCESS</p>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// <p>任务状态， 0创建中 1创建完成 2 删除中</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>投递任务关联topic的标签信息</p>
         /// </summary>
-        [JsonProperty("TopicTags")]
+        [Newtonsoft.Json.JsonProperty("TopicTags")]
         public Tag[] TopicTags{ get; set; }
 
         /// <summary>
         /// <p>投递任务关联logset的标签信息</p>
         /// </summary>
-        [JsonProperty("LogsetTags")]
+        [Newtonsoft.Json.JsonProperty("LogsetTags")]
         public Tag[] LogsetTags{ get; set; }
 
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
 

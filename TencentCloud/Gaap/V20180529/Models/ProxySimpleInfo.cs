@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxySimpleInfo : AbstractModel
+    public class ProxySimpleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道ID
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// 通道名称
         /// </summary>
-        [JsonProperty("ProxyName")]
+        [Newtonsoft.Json.JsonProperty("ProxyName")]
         public string ProxyName{ get; set; }
 
         /// <summary>
         /// 监听器列表
         /// </summary>
-        [JsonProperty("ListenerList")]
+        [Newtonsoft.Json.JsonProperty("ListenerList")]
         public ListenerInfo[] ListenerList{ get; set; }
 
 

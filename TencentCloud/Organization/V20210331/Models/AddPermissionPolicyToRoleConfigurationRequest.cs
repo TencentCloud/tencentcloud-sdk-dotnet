@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddPermissionPolicyToRoleConfigurationRequest : AbstractModel
+    public class AddPermissionPolicyToRoleConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>空间 ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>权限配置 ID</p>
         /// </summary>
-        [JsonProperty("RoleConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationId")]
         public string RoleConfigurationId{ get; set; }
 
         /// <summary>
         /// <p>权限策略类型。取值：  System：系统策略。复用 CAM 的系统策略。 Custom: 自定义策略。按照 CAM 权限策略语法和结构编写的自定义策略。</p>
         /// </summary>
-        [JsonProperty("RolePolicyType")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyType")]
         public string RolePolicyType{ get; set; }
 
         /// <summary>
         /// <p>权限策略名称，长度最大为 20策略，每个策略长度最大32个字符。如果要添加系统策略，建议使用RolePolicies参数。自定义策略时，数组长度最大为1。</p>
         /// </summary>
-        [JsonProperty("RolePolicyNames")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyNames")]
         public string[] RolePolicyNames{ get; set; }
 
         /// <summary>
         /// <p>添加的系统策略详情。</p>
         /// </summary>
-        [JsonProperty("RolePolicies")]
+        [Newtonsoft.Json.JsonProperty("RolePolicies")]
         public PolicyDetail[] RolePolicies{ get; set; }
 
         /// <summary>
         /// <p>自定义策略内容。长度：最大 4096 个字符。当RolePolicyType为Inline时，该参数必须配置。关于权限策略的语法和结构，请参见权限策略语法和结构。</p>
         /// </summary>
-        [JsonProperty("CustomPolicyDocument")]
+        [Newtonsoft.Json.JsonProperty("CustomPolicyDocument")]
         public string CustomPolicyDocument{ get; set; }
 
         /// <summary>
         /// <p>自定义策略内容列表（跟RolePolicyNames一一对应）</p>
         /// </summary>
-        [JsonProperty("CustomPolicyDocuments")]
+        [Newtonsoft.Json.JsonProperty("CustomPolicyDocuments")]
         public string[] CustomPolicyDocuments{ get; set; }
 
         /// <summary>
         /// <p>是否公共策略</p><p>枚举值：</p><ul><li>1： 是</li><li>0： 不是</li></ul><p>默认值：1</p>
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public long? PolicyType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstanceLogToCLSRequest : AbstractModel
+    public class DescribeDBInstanceLogToCLSRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。可通过 [DescribeDBInstances](https://cloud.tencent.com/document/product/236/15872) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// CLS服务所在地域
         /// </summary>
-        [JsonProperty("ClsRegion")]
+        [Newtonsoft.Json.JsonProperty("ClsRegion")]
         public string ClsRegion{ get; set; }
 
 

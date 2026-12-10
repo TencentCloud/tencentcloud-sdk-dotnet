@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DealData : AbstractModel
+    public class DealData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单号列表，元素个数与请求包的goods数组的元素个数一致，商品详情与订单按顺序对应
         /// </summary>
-        [JsonProperty("DealNames")]
+        [Newtonsoft.Json.JsonProperty("DealNames")]
         public string[] DealNames{ get; set; }
 
         /// <summary>
         /// 大订单号，一个大订单号下可以有多个子订单，说明是同一次下单[{},{}]
         /// </summary>
-        [JsonProperty("BigDealId")]
+        [Newtonsoft.Json.JsonProperty("BigDealId")]
         public string BigDealId{ get; set; }
 
 

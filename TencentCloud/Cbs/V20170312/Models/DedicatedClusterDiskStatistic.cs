@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DedicatedClusterDiskStatistic : AbstractModel
+    public class DedicatedClusterDiskStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>硬盘介质类型。取值范围：<br>&lt;li&gt;CLOUD_BASIC：表示普通云硬盘<br>&lt;li&gt;CLOUD_PREMIUM：表示高性能云硬盘<br>&lt;li&gt;CLOUD_SSD：表示SSD云硬盘<br>&lt;li&gt;CLOUD_HSSD：表示增强型SSD云硬盘<br>&lt;li&gt;CLOUD_TSSD：表示极速型SSD云硬盘。</p>
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// <p>云硬盘总容量。</p><p>单位：GiB</p>
         /// </summary>
-        [JsonProperty("TotalDiskSize")]
+        [Newtonsoft.Json.JsonProperty("TotalDiskSize")]
         public ulong? TotalDiskSize{ get; set; }
 
         /// <summary>
         /// <p>已使用的云硬盘容量。</p><p>单位：GiB</p>
         /// </summary>
-        [JsonProperty("UsedDiskSize")]
+        [Newtonsoft.Json.JsonProperty("UsedDiskSize")]
         public ulong? UsedDiskSize{ get; set; }
 
         /// <summary>
         /// <p>可用的云硬盘容量。</p><p>单位：GiB</p>
         /// </summary>
-        [JsonProperty("AvailableDiskSize")]
+        [Newtonsoft.Json.JsonProperty("AvailableDiskSize")]
         public ulong? AvailableDiskSize{ get; set; }
 
 

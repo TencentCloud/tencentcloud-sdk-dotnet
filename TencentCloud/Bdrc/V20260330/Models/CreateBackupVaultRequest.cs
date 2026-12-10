@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackupVaultRequest : AbstractModel
+    public class CreateBackupVaultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份库名称
         /// </summary>
-        [JsonProperty("VaultName")]
+        [Newtonsoft.Json.JsonProperty("VaultName")]
         public string VaultName{ get; set; }
 
         /// <summary>
         /// 备份库描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 加密方式: NONE/SSE-COS/SSE-KMS
         /// </summary>
-        [JsonProperty("EncryptType")]
+        [Newtonsoft.Json.JsonProperty("EncryptType")]
         public string EncryptType{ get; set; }
 
         /// <summary>
         /// KMS密钥ID（SSE-KMS时使用）
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
 

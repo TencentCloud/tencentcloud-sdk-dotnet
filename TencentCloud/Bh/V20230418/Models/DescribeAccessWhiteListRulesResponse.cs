@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccessWhiteListRulesResponse : AbstractModel
+    public class DescribeAccessWhiteListRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 记录总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 访问白名单规则列表
         /// </summary>
-        [JsonProperty("AccessWhiteListRuleSet")]
+        [Newtonsoft.Json.JsonProperty("AccessWhiteListRuleSet")]
         public AccessWhiteListRule[] AccessWhiteListRuleSet{ get; set; }
 
         /// <summary>
         /// 是否放开全部来源IP，如果为true，TotalCount为0，AccessWhiteListRuleSet为空
         /// </summary>
-        [JsonProperty("AllowAny")]
+        [Newtonsoft.Json.JsonProperty("AllowAny")]
         public bool? AllowAny{ get; set; }
 
         /// <summary>
         /// 是否开启自动添加来源IP, 如果为true, 在开启访问白名单的情况下将自动添加来源IP
         /// </summary>
-        [JsonProperty("AllowAuto")]
+        [Newtonsoft.Json.JsonProperty("AllowAuto")]
         public bool? AllowAuto{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

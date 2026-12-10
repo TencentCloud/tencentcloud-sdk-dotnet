@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceTCRRepositoryConfig : AbstractModel
+    public class InferenceTCRRepositoryConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TCR 服务类型。取值有：<li>Personal：个人版；</li><li>Enterprise：企业版。</li></p>
         /// </summary>
-        [JsonProperty("TCRType")]
+        [Newtonsoft.Json.JsonProperty("TCRType")]
         public string TCRType{ get; set; }
 
         /// <summary>
         /// <p>镜像地址。</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库实例 ID。当 TCRType = Enterprise 时必填。</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// <p>地域名称。</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
 

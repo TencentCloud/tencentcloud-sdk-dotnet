@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SocComplianceItem : AbstractModel
+    public class SocComplianceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public string Item{ get; set; }
 
         /// <summary>
         /// 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 分类
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StandardItem")]
+        [Newtonsoft.Json.JsonProperty("StandardItem")]
         public string StandardItem{ get; set; }
 
         /// <summary>
         /// 结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long? Result{ get; set; }
 
         /// <summary>
         /// 建议
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 产品字符
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProStr")]
+        [Newtonsoft.Json.JsonProperty("ProStr")]
         public string ProStr{ get; set; }
 
         /// <summary>
         /// 产品数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Production")]
+        [Newtonsoft.Json.JsonProperty("Production")]
         public SocProductionItem[] Production{ get; set; }
 
         /// <summary>
         /// 配置项数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckItems")]
+        [Newtonsoft.Json.JsonProperty("CheckItems")]
         public SocCheckItem[] CheckItems{ get; set; }
 
 

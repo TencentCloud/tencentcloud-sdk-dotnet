@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAIAgentCallRequest : AbstractModel
+    public class CreateAIAgentCallRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>AI智能体ID</p>
         /// </summary>
-        [JsonProperty("AIAgentId")]
+        [Newtonsoft.Json.JsonProperty("AIAgentId")]
         public ulong? AIAgentId{ get; set; }
 
         /// <summary>
         /// <p>被叫号码</p>
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// <p>主叫号码列表</p>
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// <p>提示词变量</p>
         /// </summary>
-        [JsonProperty("PromptVariables")]
+        [Newtonsoft.Json.JsonProperty("PromptVariables")]
         [System.Obsolete]
         public Variable[] PromptVariables{ get; set; }
 
         /// <summary>
         /// <p>通用变量： <p>提示词变量</p> <p>欢迎语变量</p> <p> 欢迎语延迟播放(秒级)：welcome-message-delay</p>  <p> dify变量</p>  </p><ol><li>dify-inputs-xxx 为dify的inputs变量</li><li>dify-inputs-user 为dify的user值</li><li>dify-inputs-conversation_id 为dify的conversation_id值</li></ol>
         /// </summary>
-        [JsonProperty("Variables")]
+        [Newtonsoft.Json.JsonProperty("Variables")]
         public Variable[] Variables{ get; set; }
 
         /// <summary>
         /// <p>最大振铃时长，达到时长阈值自动挂断。 仅自携号码支持当前参数</p>
         /// </summary>
-        [JsonProperty("MaxRingTimeoutSecond")]
+        [Newtonsoft.Json.JsonProperty("MaxRingTimeoutSecond")]
         public long? MaxRingTimeoutSecond{ get; set; }
 
         /// <summary>
         /// <p>智能体并发不足时，排队等待超时时间，单位秒</p><p>取值范围：[0, 5]</p><p>默认值：5</p>
         /// </summary>
-        [JsonProperty("AcquireTimeoutSecond")]
+        [Newtonsoft.Json.JsonProperty("AcquireTimeoutSecond")]
         public ulong? AcquireTimeoutSecond{ get; set; }
 
 

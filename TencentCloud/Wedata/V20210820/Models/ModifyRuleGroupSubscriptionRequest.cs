@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRuleGroupSubscriptionRequest : AbstractModel
+    public class ModifyRuleGroupSubscriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则组ID
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// 订阅人信息
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public SubscribeReceiver[] Receivers{ get; set; }
 
         /// <summary>
         /// 订阅方式：1-邮件，2-短信，3-微信，4-语音，5-企微，6-HTTP连接，7-飞书群，8-钉钉群
         /// </summary>
-        [JsonProperty("SubscribeType")]
+        [Newtonsoft.Json.JsonProperty("SubscribeType")]
         public ulong?[] SubscribeType{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 数据库Id
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// 数据源Id
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// 数据表Id
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 群机器人webhook信息
         /// </summary>
-        [JsonProperty("WebHooks")]
+        [Newtonsoft.Json.JsonProperty("WebHooks")]
         public SubscribeWebHook[] WebHooks{ get; set; }
 
 

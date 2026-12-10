@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tbp.V20190627.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlotInfo : AbstractModel
+    public class SlotInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 槽位名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SlotName")]
+        [Newtonsoft.Json.JsonProperty("SlotName")]
         public string SlotName{ get; set; }
 
         /// <summary>
         /// 槽位值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SlotValue")]
+        [Newtonsoft.Json.JsonProperty("SlotValue")]
         public string SlotValue{ get; set; }
 
 

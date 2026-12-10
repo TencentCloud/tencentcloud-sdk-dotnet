@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyL7AccSettingRequest : AbstractModel
+    public class ModifyL7AccSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 站点加速全局配置，该参数中的配置会对站点下的所有域名生效。您只需直接修改所需的配置，未传入的其他配置将保持原有状态。
         /// 
         /// </summary>
-        [JsonProperty("ZoneConfig")]
+        [Newtonsoft.Json.JsonProperty("ZoneConfig")]
         public ZoneConfig ZoneConfig{ get; set; }
 
 

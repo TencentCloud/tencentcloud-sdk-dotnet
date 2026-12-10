@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryMonitorOverviewRequest : AbstractModel
+    public class QueryMonitorOverviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>图表类型列表（批量查询多个指标的当前值）</p>
         /// </summary>
-        [JsonProperty("ChartTypes")]
+        [Newtonsoft.Json.JsonProperty("ChartTypes")]
         public string[] ChartTypes{ get; set; }
 
         /// <summary>
         /// <p>推理服务 ID（业务唯一标识）</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
 

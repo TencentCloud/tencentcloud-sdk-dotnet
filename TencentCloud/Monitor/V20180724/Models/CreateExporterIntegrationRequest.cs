@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateExporterIntegrationRequest : AbstractModel
+    public class CreateExporterIntegrationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 类型(可通过 DescribePrometheusIntegrations 接口获取，取每一项中的 ExporterType 字段)
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// 集成配置
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li> 2=弹性集群(EKS) </li>
         /// <li> 3= Prometheus管理的弹性集群(MEKS) </li>
         /// </summary>
-        [JsonProperty("KubeType")]
+        [Newtonsoft.Json.JsonProperty("KubeType")]
         public long? KubeType{ get; set; }
 
         /// <summary>
         /// 集群 ID，可不填
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

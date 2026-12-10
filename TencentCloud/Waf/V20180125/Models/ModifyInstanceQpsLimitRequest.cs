@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceQpsLimitRequest : AbstractModel
+    public class ModifyInstanceQpsLimitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 套餐实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// qps上限
         /// </summary>
-        [JsonProperty("QpsLimit")]
+        [Newtonsoft.Json.JsonProperty("QpsLimit")]
         public long? QpsLimit{ get; set; }
 
 

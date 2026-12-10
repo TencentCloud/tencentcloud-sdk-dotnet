@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkGroups : AbstractModel
+    public class WorkGroups : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作组信息集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkGroupSet")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupSet")]
         public WorkGroupMessage[] WorkGroupSet{ get; set; }
 
         /// <summary>
         /// 工作组总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

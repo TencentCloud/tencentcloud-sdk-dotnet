@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmServiceInfo : AbstractModel
+    public class ApmServiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("ServiceNameList")]
+        [Newtonsoft.Json.JsonProperty("ServiceNameList")]
         public string[] ServiceNameList{ get; set; }
 
         /// <summary>
         /// 地域ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpnGatewayQuota : AbstractModel
+    public class VpnGatewayQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>带宽配额，单位：Mbps。</p>
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// <p>配额中文名称</p>
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// <p>配额英文名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>SSL 连接数可选配额</p>
         /// </summary>
-        [JsonProperty("MaxConnection")]
+        [Newtonsoft.Json.JsonProperty("MaxConnection")]
         public ulong?[] MaxConnection{ get; set; }
 
 

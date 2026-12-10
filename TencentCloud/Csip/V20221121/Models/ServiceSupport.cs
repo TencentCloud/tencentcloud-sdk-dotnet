@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceSupport : AbstractModel
+    public class ServiceSupport : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品名称:
         /// "cfw_waf_virtual", "cwp_detect", "cwp_defense", "cwp_fix"
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 已处理的资产总数
         /// </summary>
-        [JsonProperty("SupportHandledCount")]
+        [Newtonsoft.Json.JsonProperty("SupportHandledCount")]
         public long? SupportHandledCount{ get; set; }
 
         /// <summary>
         /// 支持的资产总数
         /// </summary>
-        [JsonProperty("SupportTotalCount")]
+        [Newtonsoft.Json.JsonProperty("SupportTotalCount")]
         public long? SupportTotalCount{ get; set; }
 
         /// <summary>
         /// 是否支持该产品1支持；0不支持
         /// </summary>
-        [JsonProperty("IsSupport")]
+        [Newtonsoft.Json.JsonProperty("IsSupport")]
         public bool? IsSupport{ get; set; }
 
 

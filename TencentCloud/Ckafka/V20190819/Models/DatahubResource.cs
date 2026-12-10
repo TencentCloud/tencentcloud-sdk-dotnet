@@ -17,142 +17,140 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatahubResource : AbstractModel
+    public class DatahubResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源类型  type类型如下:<br>KAFKA,<br>EB_ES,<br>EB_COS,<br>EB_CLS,<br>EB_,<br>MONGODB,<br>HTTP,<br>TDW,<br>ES,<br>CLICKHOUSE,<br>DTS,<br>CLS,<br>COS,<br>TOPIC,<br>MYSQL,<br>MQTT,<br>MYSQL_DATA,<br>DORIS,<br>POSTGRESQL,<br>TDSQL_C_POSTGRESQL,<br>TDSQL_POSTGRESQL,<br>WAREHOUSE_POSTGRESQL,<br>TDSQL_C_MYSQL,<br>MARIADB,<br>SQLSERVER,<br>CTSDB,<br>SCF</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>ckafka配置，Type为KAFKA时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KafkaParam")]
+        [Newtonsoft.Json.JsonProperty("KafkaParam")]
         public KafkaParam KafkaParam{ get; set; }
 
         /// <summary>
         /// <p>EB配置，Type为EB时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventBusParam")]
+        [Newtonsoft.Json.JsonProperty("EventBusParam")]
         public EventBusParam EventBusParam{ get; set; }
 
         /// <summary>
         /// <p>MongoDB配置，Type为MONGODB时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MongoDBParam")]
+        [Newtonsoft.Json.JsonProperty("MongoDBParam")]
         public MongoDBParam MongoDBParam{ get; set; }
 
         /// <summary>
         /// <p>Es配置，Type为ES时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EsParam")]
+        [Newtonsoft.Json.JsonProperty("EsParam")]
         public EsParam EsParam{ get; set; }
 
         /// <summary>
         /// <p>Tdw配置，Type为TDW时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TdwParam")]
+        [Newtonsoft.Json.JsonProperty("TdwParam")]
         public TdwParam TdwParam{ get; set; }
 
         /// <summary>
         /// <p>Dts配置，Type为DTS时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DtsParam")]
+        [Newtonsoft.Json.JsonProperty("DtsParam")]
         public DtsParam DtsParam{ get; set; }
 
         /// <summary>
         /// <p>ClickHouse配置，Type为CLICKHOUSE时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClickHouseParam")]
+        [Newtonsoft.Json.JsonProperty("ClickHouseParam")]
         public ClickHouseParam ClickHouseParam{ get; set; }
 
         /// <summary>
         /// <p>Cls配置，Type为CLS时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClsParam")]
+        [Newtonsoft.Json.JsonProperty("ClsParam")]
         public ClsParam ClsParam{ get; set; }
 
         /// <summary>
         /// <p>Cos配置，Type为COS时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosParam")]
+        [Newtonsoft.Json.JsonProperty("CosParam")]
         public CosParam CosParam{ get; set; }
 
         /// <summary>
         /// <p>MySQL配置，Type为MYSQL时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MySQLParam")]
+        [Newtonsoft.Json.JsonProperty("MySQLParam")]
         public MySQLParam MySQLParam{ get; set; }
 
         /// <summary>
         /// <p>PostgreSQL配置，Type为POSTGRESQL或TDSQL_C_POSTGRESQL时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PostgreSQLParam")]
+        [Newtonsoft.Json.JsonProperty("PostgreSQLParam")]
         public PostgreSQLParam PostgreSQLParam{ get; set; }
 
         /// <summary>
         /// <p>Topic配置，Type为Topic时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicParam")]
+        [Newtonsoft.Json.JsonProperty("TopicParam")]
         public TopicParam TopicParam{ get; set; }
 
         /// <summary>
         /// <p>MariaDB配置，Type为MARIADB时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MariaDBParam")]
+        [Newtonsoft.Json.JsonProperty("MariaDBParam")]
         public MariaDBParam MariaDBParam{ get; set; }
 
         /// <summary>
         /// <p>SQLServer配置，Type为SQLSERVER时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SQLServerParam")]
+        [Newtonsoft.Json.JsonProperty("SQLServerParam")]
         public SQLServerParam SQLServerParam{ get; set; }
 
         /// <summary>
         /// <p>Ctsdb配置，Type为CTSDB时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CtsdbParam")]
+        [Newtonsoft.Json.JsonProperty("CtsdbParam")]
         public CtsdbParam CtsdbParam{ get; set; }
 
         /// <summary>
         /// <p>Scf配置，Type为SCF时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScfParam")]
+        [Newtonsoft.Json.JsonProperty("ScfParam")]
         public ScfParam ScfParam{ get; set; }
 
         /// <summary>
         /// <p>MQTT配置，Type为 MQTT 时必填</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MqttParam")]
+        [Newtonsoft.Json.JsonProperty("MqttParam")]
         public MqttParam MqttParam{ get; set; }
 
         /// <summary>
         /// <p>IceBerg配置</p>
         /// </summary>
-        [JsonProperty("IcebergParam")]
+        [Newtonsoft.Json.JsonProperty("IcebergParam")]
         public IcebergParam IcebergParam{ get; set; }
 
 

@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetUserDetail : AbstractModel
+    public class AssetUserDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机内网IP
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// 主机名称
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 主机Uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 主机Quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 账号UID
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public string Uid{ get; set; }
 
         /// <summary>
         /// 账号GID
         /// </summary>
-        [JsonProperty("Gid")]
+        [Newtonsoft.Json.JsonProperty("Gid")]
         public string Gid{ get; set; }
 
         /// <summary>
         /// 账号状态：0-禁用；1-启用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 是否有root权限：0-否；1是，999为空: 仅linux
         /// </summary>
-        [JsonProperty("IsRoot")]
+        [Newtonsoft.Json.JsonProperty("IsRoot")]
         public ulong? IsRoot{ get; set; }
 
         /// <summary>
         /// 上次登录时间
         /// </summary>
-        [JsonProperty("LastLoginTime")]
+        [Newtonsoft.Json.JsonProperty("LastLoginTime")]
         public string LastLoginTime{ get; set; }
 
         /// <summary>
         /// 账号名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 账号类型：0访客用户，1标准用户，2管理员用户 ,999为空,仅Windows
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public ulong? UserType{ get; set; }
 
         /// <summary>
         /// 是否域账号：0否， 1是, 999为空  仅Windows
         /// </summary>
-        [JsonProperty("IsDomain")]
+        [Newtonsoft.Json.JsonProperty("IsDomain")]
         public ulong? IsDomain{ get; set; }
 
         /// <summary>
         /// 是否允许ssh登录，1是，0否, 999为空, 仅linux
         /// </summary>
-        [JsonProperty("IsSshLogin")]
+        [Newtonsoft.Json.JsonProperty("IsSshLogin")]
         public ulong? IsSshLogin{ get; set; }
 
         /// <summary>
         /// Home目录
         /// </summary>
-        [JsonProperty("HomePath")]
+        [Newtonsoft.Json.JsonProperty("HomePath")]
         public string HomePath{ get; set; }
 
         /// <summary>
         /// Shell路径  仅linux
         /// </summary>
-        [JsonProperty("Shell")]
+        [Newtonsoft.Json.JsonProperty("Shell")]
         public string Shell{ get; set; }
 
         /// <summary>
         /// 是否shell登录性，0不是；1是 仅linux
         /// </summary>
-        [JsonProperty("ShellLoginStatus")]
+        [Newtonsoft.Json.JsonProperty("ShellLoginStatus")]
         public ulong? ShellLoginStatus{ get; set; }
 
         /// <summary>
         /// 密码修改时间
         /// </summary>
-        [JsonProperty("PasswordChangeTime")]
+        [Newtonsoft.Json.JsonProperty("PasswordChangeTime")]
         public string PasswordChangeTime{ get; set; }
 
         /// <summary>
         /// 密码过期时间  仅linux
         /// </summary>
-        [JsonProperty("PasswordDueTime")]
+        [Newtonsoft.Json.JsonProperty("PasswordDueTime")]
         public string PasswordDueTime{ get; set; }
 
         /// <summary>
         /// 密码锁定时间：单位天, -1为永不锁定 999为空，仅linux
         /// </summary>
-        [JsonProperty("PasswordLockDays")]
+        [Newtonsoft.Json.JsonProperty("PasswordLockDays")]
         public long? PasswordLockDays{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 用户组名
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 账号到期时间
         /// </summary>
-        [JsonProperty("DisableTime")]
+        [Newtonsoft.Json.JsonProperty("DisableTime")]
         public string DisableTime{ get; set; }
 
         /// <summary>
         /// 最近登录终端
         /// </summary>
-        [JsonProperty("LastLoginTerminal")]
+        [Newtonsoft.Json.JsonProperty("LastLoginTerminal")]
         public string LastLoginTerminal{ get; set; }
 
         /// <summary>
         /// 最近登录位置
         /// </summary>
-        [JsonProperty("LastLoginLoc")]
+        [Newtonsoft.Json.JsonProperty("LastLoginLoc")]
         public string LastLoginLoc{ get; set; }
 
         /// <summary>
         /// 最近登录IP
         /// </summary>
-        [JsonProperty("LastLoginIp")]
+        [Newtonsoft.Json.JsonProperty("LastLoginIp")]
         public string LastLoginIp{ get; set; }
 
         /// <summary>
         /// 密码过期提醒：单位天
         /// </summary>
-        [JsonProperty("PasswordWarnDays")]
+        [Newtonsoft.Json.JsonProperty("PasswordWarnDays")]
         public ulong? PasswordWarnDays{ get; set; }
 
         /// <summary>
         /// 密码修改设置：0-不可修改，1-可修改
         /// </summary>
-        [JsonProperty("PasswordChangeType")]
+        [Newtonsoft.Json.JsonProperty("PasswordChangeType")]
         public ulong? PasswordChangeType{ get; set; }
 
         /// <summary>
         /// 用户公钥列表
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public AssetUserKeyInfo[] Keys{ get; set; }
 
         /// <summary>
         /// 数据更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

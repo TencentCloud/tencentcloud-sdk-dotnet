@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainBatchLogSet : AbstractModel
+    public class DomainBatchLogSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志ID
         /// </summary>
-        [JsonProperty("LogId")]
+        [Newtonsoft.Json.JsonProperty("LogId")]
         public long? LogId{ get; set; }
 
         /// <summary>
         /// 数量
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public long? Number{ get; set; }
 
         /// <summary>
@@ -41,43 +39,43 @@ namespace TencentCloud.Domain.V20180808.Models
         /// doing 执行中。
         /// done 执行完成。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 提交时间
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// 批量操作成功个数
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public long? Success{ get; set; }
 
         /// <summary>
         /// 批量操作处理中个数
         /// </summary>
-        [JsonProperty("Doing")]
+        [Newtonsoft.Json.JsonProperty("Doing")]
         public long? Doing{ get; set; }
 
         /// <summary>
         /// 批量操作失败个数
         /// </summary>
-        [JsonProperty("Failed")]
+        [Newtonsoft.Json.JsonProperty("Failed")]
         public long? Failed{ get; set; }
 
         /// <summary>
         /// 是否付费
         /// </summary>
-        [JsonProperty("PayStatus")]
+        [Newtonsoft.Json.JsonProperty("PayStatus")]
         public bool? PayStatus{ get; set; }
 
         /// <summary>
         /// 大订单ID
         /// </summary>
-        [JsonProperty("BigDealId")]
+        [Newtonsoft.Json.JsonProperty("BigDealId")]
         public string BigDealId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instance : AbstractModel
+    public class Instance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 资源 id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 业务域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
@@ -53,25 +51,25 @@ namespace TencentCloud.Igtm.V20231024.Models
         /// CUSTOM: 自定义接入域名
         /// SYSTEM: 系统接入域名
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// 接入域名
         /// </summary>
-        [JsonProperty("AccessDomain")]
+        [Newtonsoft.Json.JsonProperty("AccessDomain")]
         public string AccessDomain{ get; set; }
 
         /// <summary>
         /// 接入子域名
         /// </summary>
-        [JsonProperty("AccessSubDomain")]
+        [Newtonsoft.Json.JsonProperty("AccessSubDomain")]
         public string AccessSubDomain{ get; set; }
 
         /// <summary>
         /// 全局记录过期时间
         /// </summary>
-        [JsonProperty("GlobalTtl")]
+        [Newtonsoft.Json.JsonProperty("GlobalTtl")]
         public long? GlobalTtl{ get; set; }
 
         /// <summary>
@@ -80,7 +78,7 @@ namespace TencentCloud.Igtm.V20231024.Models
         /// STANDARD：标准版
         /// ULTIMATE：旗舰版
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
@@ -90,67 +88,67 @@ namespace TencentCloud.Igtm.V20231024.Models
         /// DOWN: 宕机
         /// UNKNOWN: 未知
         /// </summary>
-        [JsonProperty("WorkingStatus")]
+        [Newtonsoft.Json.JsonProperty("WorkingStatus")]
         public string WorkingStatus{ get; set; }
 
         /// <summary>
         /// 实例状态，ENABLED: 正常，DISABLED: 禁用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 是否cname接入：true已接入；false未接入
         /// </summary>
-        [JsonProperty("IsCnameConfigured")]
+        [Newtonsoft.Json.JsonProperty("IsCnameConfigured")]
         public bool? IsCnameConfigured{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 策略数量
         /// </summary>
-        [JsonProperty("StrategyNum")]
+        [Newtonsoft.Json.JsonProperty("StrategyNum")]
         public long? StrategyNum{ get; set; }
 
         /// <summary>
         /// 绑定地址池个数
         /// </summary>
-        [JsonProperty("AddressPoolNum")]
+        [Newtonsoft.Json.JsonProperty("AddressPoolNum")]
         public long? AddressPoolNum{ get; set; }
 
         /// <summary>
         /// 绑定监控器数量
         /// </summary>
-        [JsonProperty("MonitorNum")]
+        [Newtonsoft.Json.JsonProperty("MonitorNum")]
         public long? MonitorNum{ get; set; }
 
         /// <summary>
         /// 地址池id
         /// </summary>
-        [JsonProperty("PoolId")]
+        [Newtonsoft.Json.JsonProperty("PoolId")]
         public ulong? PoolId{ get; set; }
 
         /// <summary>
         /// 地址池名称
         /// </summary>
-        [JsonProperty("PoolName")]
+        [Newtonsoft.Json.JsonProperty("PoolName")]
         public string PoolName{ get; set; }
 
         /// <summary>
         /// 实例创建时间
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// 实例更新时间
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public string UpdatedOn{ get; set; }
 
 

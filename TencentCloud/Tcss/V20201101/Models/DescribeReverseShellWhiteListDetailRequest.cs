@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReverseShellWhiteListDetailRequest : AbstractModel
+    public class DescribeReverseShellWhiteListDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 白名单id
         /// </summary>
-        [JsonProperty("WhiteListId")]
+        [Newtonsoft.Json.JsonProperty("WhiteListId")]
         public string WhiteListId{ get; set; }
 
 

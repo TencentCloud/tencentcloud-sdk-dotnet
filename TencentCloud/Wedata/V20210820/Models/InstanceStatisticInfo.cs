@@ -17,58 +17,56 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceStatisticInfo : AbstractModel
+    public class InstanceStatisticInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例状态趋势状态统计
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CountList")]
+        [Newtonsoft.Json.JsonProperty("CountList")]
         public ulong?[] CountList{ get; set; }
 
         /// <summary>
         /// 实例状态趋势时间分割
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeList")]
+        [Newtonsoft.Json.JsonProperty("TimeList")]
         public string[] TimeList{ get; set; }
 
         /// <summary>
         /// 实例状态标识：WAITING_RUNNING、KILLING、FAILED、FAILED_TRYING、SUCCEED 分别表示等待执行、正在终止、失败、失败重试、成功，用于实例状态分布和实例状态趋势
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// 用于实例状态分布计数
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
         /// 当前展示时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShowTime")]
+        [Newtonsoft.Json.JsonProperty("ShowTime")]
         public string ShowTime{ get; set; }
 
         /// <summary>
         /// 1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReportTime")]
+        [Newtonsoft.Json.JsonProperty("ReportTime")]
         public string ReportTime{ get; set; }
 
         /// <summary>
         /// 1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

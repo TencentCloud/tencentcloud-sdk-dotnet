@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Ports : AbstractModel
+    public class Ports : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务端口
         /// </summary>
-        [JsonProperty("TargetPort")]
+        [Newtonsoft.Json.JsonProperty("TargetPort")]
         public ulong? TargetPort{ get; set; }
 
         /// <summary>
         /// 端口协议，TCP或者UDP
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
 

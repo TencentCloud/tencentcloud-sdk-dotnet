@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecuteAgentApiV1Request : AbstractModel
+    public class ExecuteAgentApiV1Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>参数路径</p>
         /// </summary>
-        [JsonProperty("RequestPath")]
+        [Newtonsoft.Json.JsonProperty("RequestPath")]
         public string RequestPath{ get; set; }
 
         /// <summary>
         /// <p>post还是get</p><p>枚举值：</p><ul><li>post： post请求</li><li>get： get请求</li></ul>
         /// </summary>
-        [JsonProperty("RequestType")]
+        [Newtonsoft.Json.JsonProperty("RequestType")]
         public string RequestType{ get; set; }
 
 

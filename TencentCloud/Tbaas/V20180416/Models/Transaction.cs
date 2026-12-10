@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Transaction : AbstractModel
+    public class Transaction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 交易ID
         /// </summary>
-        [JsonProperty("TxId")]
+        [Newtonsoft.Json.JsonProperty("TxId")]
         public string TxId{ get; set; }
 
         /// <summary>
         /// 合约名称
         /// </summary>
-        [JsonProperty("ChaincodeName")]
+        [Newtonsoft.Json.JsonProperty("ChaincodeName")]
         public string ChaincodeName{ get; set; }
 
         /// <summary>
         /// 交易发送者
         /// </summary>
-        [JsonProperty("Sender")]
+        [Newtonsoft.Json.JsonProperty("Sender")]
         public string Sender{ get; set; }
 
         /// <summary>
         /// 交易创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 交易所在区块高度
         /// </summary>
-        [JsonProperty("BlockHeight")]
+        [Newtonsoft.Json.JsonProperty("BlockHeight")]
         public long? BlockHeight{ get; set; }
 
         /// <summary>
         /// 交易在区块中的序号
         /// </summary>
-        [JsonProperty("TxIndex")]
+        [Newtonsoft.Json.JsonProperty("TxIndex")]
         public long? TxIndex{ get; set; }
 
 

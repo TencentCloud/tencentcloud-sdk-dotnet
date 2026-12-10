@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomizationConfigs : AbstractModel
+    public class CustomizationConfigs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID，登录控制台创建应用得到的AppID
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public long? BizId{ get; set; }
 
         /// <summary>
         /// 模型ID
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 模型状态，-1下线状态，1上线状态, 0训练中, -2训练失败, 3上线中, 4下线中
         /// </summary>
-        [JsonProperty("ModelState")]
+        [Newtonsoft.Json.JsonProperty("ModelState")]
         public long? ModelState{ get; set; }
 
         /// <summary>
         /// 模型名称
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 文本文件的下载地址，服务会从该地址下载文件，目前仅支持腾讯云cos
         /// </summary>
-        [JsonProperty("TextUrl")]
+        [Newtonsoft.Json.JsonProperty("TextUrl")]
         public string TextUrl{ get; set; }
 
         /// <summary>
         /// 更新时间，11位时间戳
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

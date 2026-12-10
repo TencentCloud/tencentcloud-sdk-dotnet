@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Btoe.V20210514.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyEvidenceBlockChainTxHashRequest : AbstractModel
+    public class VerifyEvidenceBlockChainTxHashRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 区块链交易 hash，在“存证基本信息查询（GetDepositInfo）”接口中可以获取。
         /// </summary>
-        [JsonProperty("EvidenceTxHash")]
+        [Newtonsoft.Json.JsonProperty("EvidenceTxHash")]
         public string EvidenceTxHash{ get; set; }
 
 

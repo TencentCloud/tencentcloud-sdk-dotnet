@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePathProtectionRuleRequest : AbstractModel
+    public class DeletePathProtectionRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路径保护规则ID
         /// </summary>
-        [JsonProperty("PathProtectionRuleId")]
+        [Newtonsoft.Json.JsonProperty("PathProtectionRuleId")]
         public ulong? PathProtectionRuleId{ get; set; }
 
 

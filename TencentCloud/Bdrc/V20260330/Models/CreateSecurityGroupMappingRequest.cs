@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSecurityGroupMappingRequest : AbstractModel
+    public class CreateSecurityGroupMappingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生产端实例绑定的安全组ID
         /// </summary>
-        [JsonProperty("SrcSecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SrcSecurityGroupId")]
         public string SrcSecurityGroupId{ get; set; }
 
         /// <summary>
         /// 容灾端实例绑定的安全组ID
         /// </summary>
-        [JsonProperty("TargetSecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetSecurityGroupId")]
         public string TargetSecurityGroupId{ get; set; }
 
         /// <summary>
         /// 安全组映射所属的站点对ID。
         /// </summary>
-        [JsonProperty("SitePairId")]
+        [Newtonsoft.Json.JsonProperty("SitePairId")]
         public string SitePairId{ get; set; }
 
 

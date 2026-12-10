@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindDeviceAccountKubeconfigRequest : AbstractModel
+    public class BindDeviceAccountKubeconfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 容器账号Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 容器账号凭据
         /// </summary>
-        [JsonProperty("Kubeconfig")]
+        [Newtonsoft.Json.JsonProperty("Kubeconfig")]
         public string Kubeconfig{ get; set; }
 
         /// <summary>
         /// 托管维度。1-集群
         /// </summary>
-        [JsonProperty("ManageDimension")]
+        [Newtonsoft.Json.JsonProperty("ManageDimension")]
         public ulong? ManageDimension{ get; set; }
 
 

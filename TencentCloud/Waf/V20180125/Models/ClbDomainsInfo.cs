@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClbDomainsInfo : AbstractModel
+    public class ClbDomainsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>域名唯一ID</p>
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// <p>域名所属实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>域名所属实例名</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>域名所属实例类型</p>
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// <p>waf前是否部署有七层代理服务。 0：没有部署代理服务 1：有部署代理服务，waf将使用XFF获取客户端IP 2：有部署代理服务，waf将使用remote_addr获取客户端IP 3：有部署代理服务，waf将使用ip_headers中的自定义header获取客户端IP</p>
         /// </summary>
-        [JsonProperty("IsCdn")]
+        [Newtonsoft.Json.JsonProperty("IsCdn")]
         public ulong? IsCdn{ get; set; }
 
         /// <summary>
         /// <p>负载均衡类型为clb时，对应的负载均衡器信息</p>
         /// </summary>
-        [JsonProperty("LoadBalancerSet")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerSet")]
         public LoadBalancerPackageNew[] LoadBalancerSet{ get; set; }
 
         /// <summary>
         /// <p>负载均衡型WAF的流量模式，1：清洗模式，0：镜像模式</p>
         /// </summary>
-        [JsonProperty("FlowMode")]
+        [Newtonsoft.Json.JsonProperty("FlowMode")]
         public ulong? FlowMode{ get; set; }
 
         /// <summary>
         /// <p>域名绑定负载均衡器状态</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// <p>负载均衡类型，clb或者apisix</p>
         /// </summary>
-        [JsonProperty("AlbType")]
+        [Newtonsoft.Json.JsonProperty("AlbType")]
         public string AlbType{ get; set; }
 
         /// <summary>
         /// <p>IsCdn=3时，表示自定义header</p>
         /// </summary>
-        [JsonProperty("IpHeaders")]
+        [Newtonsoft.Json.JsonProperty("IpHeaders")]
         public string[] IpHeaders{ get; set; }
 
         /// <summary>
         /// <p>cdc-clb-waf类型WAF的CDC集群信息</p>
         /// </summary>
-        [JsonProperty("CdcClusters")]
+        [Newtonsoft.Json.JsonProperty("CdcClusters")]
         public string CdcClusters{ get; set; }
 
         /// <summary>
         /// <p>云类型:public:公有云；private:私有云;hybrid:混合云</p>
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public string CloudType{ get; set; }
 
         /// <summary>
         /// <p>域名备注信息</p>
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// <p>域名标签</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string[] Labels{ get; set; }
 
         /// <summary>
         /// <p>clbwaf接入状态，0代表“尚无流量接入”，1代表“流量接入”，2代表“CLB监听器已注销”，3代表“配置生效中”，4代表“配置下发失败中”</p>
         /// </summary>
-        [JsonProperty("AccessStatus")]
+        [Newtonsoft.Json.JsonProperty("AccessStatus")]
         public long? AccessStatus{ get; set; }
 
         /// <summary>
         /// <p>标签信息</p>
         /// </summary>
-        [JsonProperty("TagInfos")]
+        [Newtonsoft.Json.JsonProperty("TagInfos")]
         public TagInfo[] TagInfos{ get; set; }
 
 

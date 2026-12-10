@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNotebookSessionRequest : AbstractModel
+    public class DeleteNotebookSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Session唯一标识
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
 

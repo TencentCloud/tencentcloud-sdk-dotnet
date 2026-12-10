@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocLink : AbstractModel
+    public class DocLink : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>COS 链接地址，可用作预览和下载</p>
         /// </summary>
-        [JsonProperty("CosUrl")]
+        [Newtonsoft.Json.JsonProperty("CosUrl")]
         public string CosUrl{ get; set; }
 
         /// <summary>
         /// <p>外部链接</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExternalLink")]
+        [Newtonsoft.Json.JsonProperty("ExternalLink")]
         public DocExternalLink ExternalLink{ get; set; }
 
 

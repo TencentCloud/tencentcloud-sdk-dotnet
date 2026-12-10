@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageSSAIUsageRequest : AbstractModel
+    public class DescribeStreamPackageSSAIUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 起始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 需要查询的channel_id
         /// </summary>
-        [JsonProperty("ChannelIds")]
+        [Newtonsoft.Json.JsonProperty("ChannelIds")]
         public string[] ChannelIds{ get; set; }
 
         /// <summary>
         /// 需要查询的广告类型。可选Pre-roll/Mid-roll/VOD；若为空，默认查询所有类型
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public string[] Types{ get; set; }
 
         /// <summary>
         /// 维度，可选值：summary对应false；detail 对应true
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public bool? Dimension{ get; set; }
 
 

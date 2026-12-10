@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterLevelAttribute : AbstractModel
+    public class ClusterLevelAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群等级
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 等级名称
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 节点数量
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// Pod数量
         /// </summary>
-        [JsonProperty("PodCount")]
+        [Newtonsoft.Json.JsonProperty("PodCount")]
         public ulong? PodCount{ get; set; }
 
         /// <summary>
         /// Configmap数量
         /// </summary>
-        [JsonProperty("ConfigMapCount")]
+        [Newtonsoft.Json.JsonProperty("ConfigMapCount")]
         public ulong? ConfigMapCount{ get; set; }
 
         /// <summary>
         /// ReplicaSets数量
         /// </summary>
-        [JsonProperty("RSCount")]
+        [Newtonsoft.Json.JsonProperty("RSCount")]
         public ulong? RSCount{ get; set; }
 
         /// <summary>
         /// CRD数量
         /// </summary>
-        [JsonProperty("CRDCount")]
+        [Newtonsoft.Json.JsonProperty("CRDCount")]
         public ulong? CRDCount{ get; set; }
 
         /// <summary>
         /// 是否启用
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// 其他资源数量
         /// </summary>
-        [JsonProperty("OtherCount")]
+        [Newtonsoft.Json.JsonProperty("OtherCount")]
         public ulong? OtherCount{ get; set; }
 
 

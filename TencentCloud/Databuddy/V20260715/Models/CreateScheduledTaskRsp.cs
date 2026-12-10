@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateScheduledTaskRsp : AbstractModel
+    public class CreateScheduledTaskRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建的任务详情
         /// </summary>
-        [JsonProperty("Task")]
+        [Newtonsoft.Json.JsonProperty("Task")]
         public ScheduledTaskDetail Task{ get; set; }
 
 

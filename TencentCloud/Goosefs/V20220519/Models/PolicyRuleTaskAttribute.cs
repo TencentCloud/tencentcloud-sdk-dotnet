@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyRuleTaskAttribute : AbstractModel
+    public class PolicyRuleTaskAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则id</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>规则名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>扫描目录</p>
         /// </summary>
-        [JsonProperty("ScanDir")]
+        [Newtonsoft.Json.JsonProperty("ScanDir")]
         public string ScanDir{ get; set; }
 
         /// <summary>
         /// <p>执行计划</p>
         /// </summary>
-        [JsonProperty("Execution")]
+        [Newtonsoft.Json.JsonProperty("Execution")]
         public ExecutionPlan Execution{ get; set; }
 
         /// <summary>
         /// <p>扫描规则</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicyRuleSet")]
+        [Newtonsoft.Json.JsonProperty("PolicyRuleSet")]
         public PolicyRuleOperator[] PolicyRuleSet{ get; set; }
 
         /// <summary>
         /// <p>是否输出清单</p>
         /// </summary>
-        [JsonProperty("EnableManifest")]
+        [Newtonsoft.Json.JsonProperty("EnableManifest")]
         public bool? EnableManifest{ get; set; }
 
         /// <summary>
         /// <p>输出清单配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Manifest")]
+        [Newtonsoft.Json.JsonProperty("Manifest")]
         public ManifestAttr Manifest{ get; set; }
 
         /// <summary>
         /// <p>任务状态</p><p>枚举值：</p><ul><li>0： 启用（enable）</li><li>1： 禁用（disable）</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

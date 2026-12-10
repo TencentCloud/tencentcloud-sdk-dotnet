@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageLinearAssemblyProgramSchedulesRequest : AbstractModel
+    public class DescribeStreamPackageLinearAssemblyProgramSchedulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询某个Channel下面的所有Program。
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// 窗口时长信息，单位秒。最大7776000s
         /// </summary>
-        [JsonProperty("TimeWindow")]
+        [Newtonsoft.Json.JsonProperty("TimeWindow")]
         public ulong? TimeWindow{ get; set; }
 
         /// <summary>
         /// 页数，取值范围为[1, 10000]。
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// 每页大小，取值范围为[1, 1000]。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

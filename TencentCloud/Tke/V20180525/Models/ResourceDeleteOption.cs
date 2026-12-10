@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceDeleteOption : AbstractModel
+    public class ResourceDeleteOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源类型，例如CBS、CLB、CVM
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 集群删除时CBS资源的删除模式：terminate（销毁），retain （保留）。其他资源默认为销毁。
         /// </summary>
-        [JsonProperty("DeleteMode")]
+        [Newtonsoft.Json.JsonProperty("DeleteMode")]
         public string DeleteMode{ get; set; }
 
         /// <summary>
         /// 是否跳过开启删除保护的资源，默认false，设置为true时不清理开启了删除保护的资源，clb有终端节点的情况也属于开了删除保护。
         /// </summary>
-        [JsonProperty("SkipDeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("SkipDeletionProtection")]
         public bool? SkipDeletionProtection{ get; set; }
 
 

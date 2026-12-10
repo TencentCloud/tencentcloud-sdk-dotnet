@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjectTypeConfig : AbstractModel
+    public class ObjectTypeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主键
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 对象类型配置字段列表
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public ObjectTypeConfigFields[] Fields{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Acp.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppInfoItem : AbstractModel
+    public class AppInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// App包名
         /// </summary>
-        [JsonProperty("AppPackage")]
+        [Newtonsoft.Json.JsonProperty("AppPackage")]
         public string AppPackage{ get; set; }
 
         /// <summary>
         /// App名称
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// App版本
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// 应用平台, 0:android, 1:ios, 2:小程序
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public long? Platform{ get; set; }
 
         /// <summary>
         /// App隐私诊断报告下载链接
         /// </summary>
-        [JsonProperty("ReportUrl")]
+        [Newtonsoft.Json.JsonProperty("ReportUrl")]
         public string ReportUrl{ get; set; }
 
         /// <summary>
         /// App隐私诊断报告名称
         /// </summary>
-        [JsonProperty("ReportTitle")]
+        [Newtonsoft.Json.JsonProperty("ReportTitle")]
         public string ReportTitle{ get; set; }
 
         /// <summary>
         /// App诊断堆栈报告下载链接
         /// </summary>
-        [JsonProperty("BehaviorUrl")]
+        [Newtonsoft.Json.JsonProperty("BehaviorUrl")]
         public string BehaviorUrl{ get; set; }
 
         /// <summary>
         /// App诊断堆栈报告名称
         /// </summary>
-        [JsonProperty("BehaviorTitle")]
+        [Newtonsoft.Json.JsonProperty("BehaviorTitle")]
         public string BehaviorTitle{ get; set; }
 
         /// <summary>
         /// 诊断高风险项数量
         /// </summary>
-        [JsonProperty("HighRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HighRiskCount")]
         public long? HighRiskCount{ get; set; }
 
         /// <summary>
         /// 隐私申明文件名称
         /// </summary>
-        [JsonProperty("PrivacyTextName")]
+        [Newtonsoft.Json.JsonProperty("PrivacyTextName")]
         public string PrivacyTextName{ get; set; }
 
         /// <summary>
         /// 软件MD5
         /// </summary>
-        [JsonProperty("SoftwareMD5")]
+        [Newtonsoft.Json.JsonProperty("SoftwareMD5")]
         public string SoftwareMD5{ get; set; }
 
         /// <summary>
         /// 隐私文本MD5
         /// </summary>
-        [JsonProperty("PrivacyTextMD5")]
+        [Newtonsoft.Json.JsonProperty("PrivacyTextMD5")]
         public string PrivacyTextMD5{ get; set; }
 
 

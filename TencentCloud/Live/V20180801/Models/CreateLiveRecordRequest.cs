@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveRecordRequest : AbstractModel
+    public class CreateLiveRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// 推流路径，与推流和播放地址中的 AppName保持一致，默认为 live。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 推流域名。多域名推流必须设置。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 录制开始时间。中国标准时间，需要 URLEncode(rfc3986)。如 2017-01-01 10:10:01，编码为：2017-01-01+10%3a10%3a01。
         /// 定时录制模式，必须设置该字段；实时视频录制模式，忽略该字段。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 录制结束时间。中国标准时间，需要 URLEncode(rfc3986)。如 2017-01-01 10:30:01，编码为：2017-01-01+10%3a30%3a01。
         /// 定时录制模式，必须设置该字段；实时录制模式，为可选字段。如果通过Highlight参数，设置录制为实时视频录制模式，其设置的结束时间不应超过当前时间+30分钟，如果设置的结束时间超过当前时间+30分钟或者小于当前时间或者不设置该参数，则实际结束时间为当前时间+30分钟。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// “audio” : 纯音频录制。
         /// 在定时录制模式或实时视频录制模式下，该参数均有效，不区分大小写。
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// “flv”【默认】,“hls”,”mp4”,“aac”,”mp3”。
         /// 在定时录制模式或实时视频录制模式下，该参数均有效，不区分大小写。
         /// </summary>
-        [JsonProperty("FileFormat")]
+        [Newtonsoft.Json.JsonProperty("FileFormat")]
         public string FileFormat{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0：不开启实时视频录制模式，即定时录制模式【默认】。见[示例一](#.E7.A4.BA.E4.BE.8B1-.E5.88.9B.E5.BB.BA.E5.AE.9A.E6.97.B6.E5.BD.95.E5.88.B6.E4.BB.BB.E5.8A.A1)。
         /// 1：开启实时视频录制模式。见[示例二](#.E7.A4.BA.E4.BE.8B2-.E5.88.9B.E5.BB.BA.E5.AE.9E.E6.97.B6.E5.BD.95.E5.88.B6.E4.BB.BB.E5.8A.A1)。
         /// </summary>
-        [JsonProperty("Highlight")]
+        [Newtonsoft.Json.JsonProperty("Highlight")]
         public long? Highlight{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1：开启 A+B=C混流C流录制。
         /// 在定时录制模式或实时视频录制模式下，该参数均有效。
         /// </summary>
-        [JsonProperty("MixStream")]
+        [Newtonsoft.Json.JsonProperty("MixStream")]
         public long? MixStream{ get; set; }
 
         /// <summary>
@@ -98,7 +96,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 注：参数需要url encode。
         /// 在定时录制模式或实时视频录制模式下，该参数均有效。
         /// </summary>
-        [JsonProperty("StreamParam")]
+        [Newtonsoft.Json.JsonProperty("StreamParam")]
         public string StreamParam{ get; set; }
 
 

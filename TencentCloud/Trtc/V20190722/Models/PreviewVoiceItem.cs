@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreviewVoiceItem : AbstractModel
+    public class PreviewVoiceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>音色id</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>试听音频url</p>
         /// </summary>
-        [JsonProperty("PreviewAudio")]
+        [Newtonsoft.Json.JsonProperty("PreviewAudio")]
         public string PreviewAudio{ get; set; }
 
 

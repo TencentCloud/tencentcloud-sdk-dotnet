@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatisticDataInfo : AbstractModel
+    public class StatisticDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 统计维度的值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 平均时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeAvg")]
+        [Newtonsoft.Json.JsonProperty("TimeAvg")]
         public float? TimeAvg{ get; set; }
 
         /// <summary>
         /// 总时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeSum")]
+        [Newtonsoft.Json.JsonProperty("TimeSum")]
         public float? TimeSum{ get; set; }
 
         /// <summary>
         /// 数量。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

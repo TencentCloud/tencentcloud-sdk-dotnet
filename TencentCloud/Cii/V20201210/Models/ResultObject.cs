@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cii.V20201210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResultObject : AbstractModel
+    public class ResultObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片质量分
         /// </summary>
-        [JsonProperty("Quality")]
+        [Newtonsoft.Json.JsonProperty("Quality")]
         public float? Quality{ get; set; }
 
         /// <summary>
         /// 由结构化算法结构化json转换的字符串，具体协议参见算法结构化结果协议
         /// </summary>
-        [JsonProperty("StructureResult")]
+        [Newtonsoft.Json.JsonProperty("StructureResult")]
         public string StructureResult{ get; set; }
 
 

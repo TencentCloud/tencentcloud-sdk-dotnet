@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetReconstructDocumentResultRequest : AbstractModel
+    public class GetReconstructDocumentResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>说明：解析任务ID<br>备注：仅支持单个任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

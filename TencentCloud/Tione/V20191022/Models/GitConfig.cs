@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GitConfig : AbstractModel
+    public class GitConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// git地址
         /// </summary>
-        [JsonProperty("RepositoryUrl")]
+        [Newtonsoft.Json.JsonProperty("RepositoryUrl")]
         public string RepositoryUrl{ get; set; }
 
         /// <summary>
         /// 代码分支
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Branch")]
+        [Newtonsoft.Json.JsonProperty("Branch")]
         public string Branch{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendOrgMemberAccountBindEmailRequest : AbstractModel
+    public class SendOrgMemberAccountBindEmailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成员Uin。
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public long? MemberUin{ get; set; }
 
         /// <summary>
         /// 绑定ID。可以通过[DescribeOrganizationMemberEmailBind](https://cloud.tencent.com/document/product/850/93332)获取
         /// </summary>
-        [JsonProperty("BindId")]
+        [Newtonsoft.Json.JsonProperty("BindId")]
         public long? BindId{ get; set; }
 
 

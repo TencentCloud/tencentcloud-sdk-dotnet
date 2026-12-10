@@ -17,87 +17,85 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserStore : AbstractModel
+    public class UserStore : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 租户ID
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// 用户池logo
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserStoreLogo")]
+        [Newtonsoft.Json.JsonProperty("UserStoreLogo")]
         public string UserStoreLogo{ get; set; }
 
         /// <summary>
         /// 用户池描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserStoreDesc")]
+        [Newtonsoft.Json.JsonProperty("UserStoreDesc")]
         public string UserStoreDesc{ get; set; }
 
         /// <summary>
         /// 用户池名称
         /// </summary>
-        [JsonProperty("UserStoreName")]
+        [Newtonsoft.Json.JsonProperty("UserStoreName")]
         public string UserStoreName{ get; set; }
 
         /// <summary>
         /// 用户数量
         /// </summary>
-        [JsonProperty("UserNum")]
+        [Newtonsoft.Json.JsonProperty("UserNum")]
         public long? UserNum{ get; set; }
 
         /// <summary>
         /// 用户池ID
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
         /// 应用数量
         /// </summary>
-        [JsonProperty("AppNum")]
+        [Newtonsoft.Json.JsonProperty("AppNum")]
         public long? AppNum{ get; set; }
 
         /// <summary>
         /// 上次切换的用户池
         /// </summary>
-        [JsonProperty("LastStatus")]
+        [Newtonsoft.Json.JsonProperty("LastStatus")]
         public bool? LastStatus{ get; set; }
 
         /// <summary>
         /// 默认用户池
         /// </summary>
-        [JsonProperty("DefaultStatus")]
+        [Newtonsoft.Json.JsonProperty("DefaultStatus")]
         public bool? DefaultStatus{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateDate")]
+        [Newtonsoft.Json.JsonProperty("CreateDate")]
         public long? CreateDate{ get; set; }
 
         /// <summary>
         /// 上次切换时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastStatusTime")]
+        [Newtonsoft.Json.JsonProperty("LastStatusTime")]
         public long? LastStatusTime{ get; set; }
 
         /// <summary>
         /// 用户目录域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserStoreProtocolHost")]
+        [Newtonsoft.Json.JsonProperty("UserStoreProtocolHost")]
         public string UserStoreProtocolHost{ get; set; }
 
 

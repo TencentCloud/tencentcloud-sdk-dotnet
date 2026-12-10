@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPolicyStatusRequest : AbstractModel
+    public class ModifyPolicyStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略id集合
         /// </summary>
-        [JsonProperty("PolicyIdSet")]
+        [Newtonsoft.Json.JsonProperty("PolicyIdSet")]
         public long?[] PolicyIdSet{ get; set; }
 
         /// <summary>
         /// 状态值
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

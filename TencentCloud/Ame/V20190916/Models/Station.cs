@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Station : AbstractModel
+    public class Station : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// StationID
         /// </summary>
-        [JsonProperty("CategoryID")]
+        [Newtonsoft.Json.JsonProperty("CategoryID")]
         public string CategoryID{ get; set; }
 
         /// <summary>
         /// Station MCCode
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CategoryCode")]
+        [Newtonsoft.Json.JsonProperty("CategoryCode")]
         public string CategoryCode{ get; set; }
 
         /// <summary>
         /// Category Name
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Station的排序值，供参考（返回结果已按其升序）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Rank")]
+        [Newtonsoft.Json.JsonProperty("Rank")]
         public long? Rank{ get; set; }
 
         /// <summary>
         /// station图片集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImagePathMap")]
+        [Newtonsoft.Json.JsonProperty("ImagePathMap")]
         public ImagePath[] ImagePathMap{ get; set; }
 
 

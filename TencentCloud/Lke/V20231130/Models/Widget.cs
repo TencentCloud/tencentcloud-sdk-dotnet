@@ -17,58 +17,56 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Widget : AbstractModel
+    public class Widget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Widget配置ID
         /// </summary>
-        [JsonProperty("WidgetId")]
+        [Newtonsoft.Json.JsonProperty("WidgetId")]
         public string WidgetId{ get; set; }
 
         /// <summary>
         /// Widget实例ID
         /// </summary>
-        [JsonProperty("WidgetRunId")]
+        [Newtonsoft.Json.JsonProperty("WidgetRunId")]
         public string WidgetRunId{ get; set; }
 
         /// <summary>
         /// Widget显示数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("View")]
+        [Newtonsoft.Json.JsonProperty("View")]
         public string View{ get; set; }
 
         /// <summary>
         /// Widget状态数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Widget位置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public long? Position{ get; set; }
 
         /// <summary>
         /// Base64编码的Widget信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EncodedWidget")]
+        [Newtonsoft.Json.JsonProperty("EncodedWidget")]
         public string EncodedWidget{ get; set; }
 
         /// <summary>
         /// 用户最近一次提交的payload
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
 

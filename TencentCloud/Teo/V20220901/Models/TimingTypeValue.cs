@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimingTypeValue : AbstractModel
+    public class TimingTypeValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据和。
         /// </summary>
-        [JsonProperty("Sum")]
+        [Newtonsoft.Json.JsonProperty("Sum")]
         public long? Sum{ get; set; }
 
         /// <summary>
         /// 最大值。
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public long? Max{ get; set; }
 
         /// <summary>
         /// 平均值。
         /// </summary>
-        [JsonProperty("Avg")]
+        [Newtonsoft.Json.JsonProperty("Avg")]
         public long? Avg{ get; set; }
 
         /// <summary>
         /// 指标名。
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 详细数据。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public TimingDataItem[] Detail{ get; set; }
 
 

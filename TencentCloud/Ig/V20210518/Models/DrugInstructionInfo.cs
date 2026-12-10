@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ig.V20210518.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrugInstructionInfo : AbstractModel
+    public class DrugInstructionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 药品id
         /// </summary>
-        [JsonProperty("DrugId")]
+        [Newtonsoft.Json.JsonProperty("DrugId")]
         public string DrugId{ get; set; }
 
         /// <summary>
         /// 药品名称
         /// </summary>
-        [JsonProperty("DrugName")]
+        [Newtonsoft.Json.JsonProperty("DrugName")]
         public string DrugName{ get; set; }
 
         /// <summary>
         /// 商品名称
         /// </summary>
-        [JsonProperty("TradeName")]
+        [Newtonsoft.Json.JsonProperty("TradeName")]
         public string TradeName{ get; set; }
 
         /// <summary>
         /// 规格
         /// </summary>
-        [JsonProperty("Specification")]
+        [Newtonsoft.Json.JsonProperty("Specification")]
         public string Specification{ get; set; }
 
         /// <summary>
         /// 生产企业
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// 用法用量
         /// </summary>
-        [JsonProperty("DrugUsage")]
+        [Newtonsoft.Json.JsonProperty("DrugUsage")]
         public string DrugUsage{ get; set; }
 
         /// <summary>
         /// 适应症
         /// </summary>
-        [JsonProperty("Indication")]
+        [Newtonsoft.Json.JsonProperty("Indication")]
         public string Indication{ get; set; }
 
         /// <summary>
         /// 不良反应
         /// </summary>
-        [JsonProperty("AdverseReaction")]
+        [Newtonsoft.Json.JsonProperty("AdverseReaction")]
         public string AdverseReaction{ get; set; }
 
         /// <summary>
         /// 是否处方药，0:非处方药，1:处方药
         /// </summary>
-        [JsonProperty("DrugRxType")]
+        [Newtonsoft.Json.JsonProperty("DrugRxType")]
         public long? DrugRxType{ get; set; }
 
         /// <summary>
         /// 药品说明书URL
         /// </summary>
-        [JsonProperty("DocUrl")]
+        [Newtonsoft.Json.JsonProperty("DocUrl")]
         public string DocUrl{ get; set; }
 
 

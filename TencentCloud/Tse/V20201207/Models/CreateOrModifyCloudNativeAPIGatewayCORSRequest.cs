@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrModifyCloudNativeAPIGatewayCORSRequest : AbstractModel
+    public class CreateOrModifyCloudNativeAPIGatewayCORSRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 跨域插件绑定的资源类型：route|service
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// 路由或服务的id
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// 是否启用插件
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 跨域 Access-Control-Allow-Origin
         /// </summary>
-        [JsonProperty("Origins")]
+        [Newtonsoft.Json.JsonProperty("Origins")]
         public string[] Origins{ get; set; }
 
         /// <summary>
         /// 跨域 Access-Control-Allow-Headers header
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public string[] Headers{ get; set; }
 
         /// <summary>
         /// 跨域 Access-Control-Allow-Methods
         /// </summary>
-        [JsonProperty("Methods")]
+        [Newtonsoft.Json.JsonProperty("Methods")]
         public string[] Methods{ get; set; }
 
         /// <summary>
         /// 跨域 Access-Control-Expose-Headers
         /// </summary>
-        [JsonProperty("ExposedHeaders")]
+        [Newtonsoft.Json.JsonProperty("ExposedHeaders")]
         public string[] ExposedHeaders{ get; set; }
 
         /// <summary>
         /// preflight 请求缓存时间
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public long? MaxAge{ get; set; }
 
         /// <summary>
         /// 跨域 Access-Control-Allow-Credentials
         /// </summary>
-        [JsonProperty("Credentials")]
+        [Newtonsoft.Json.JsonProperty("Credentials")]
         public bool? Credentials{ get; set; }
 
         /// <summary>
         /// 是否把OPTIONS请求透传后端
         /// </summary>
-        [JsonProperty("PreFlightContinue")]
+        [Newtonsoft.Json.JsonProperty("PreFlightContinue")]
         public bool? PreFlightContinue{ get; set; }
 
 

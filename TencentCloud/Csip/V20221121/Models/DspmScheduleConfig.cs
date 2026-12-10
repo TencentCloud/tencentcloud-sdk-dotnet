@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmScheduleConfig : AbstractModel
+    public class DspmScheduleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调度类型: daily(按天), weekly(按周), monthly(按月)
         /// </summary>
-        [JsonProperty("ScheduleType")]
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
         public string ScheduleType{ get; set; }
 
         /// <summary>
         /// 按天不传，按周调度配置（星期几 (1=周一, ..., 7=周日)），按月调度配置（每月第几天 (1-31)）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Day")]
+        [Newtonsoft.Json.JsonProperty("Day")]
         public ulong? Day{ get; set; }
 
         /// <summary>
         /// 调度时间配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 时区,默认东八区（Asia/Shanghai）
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

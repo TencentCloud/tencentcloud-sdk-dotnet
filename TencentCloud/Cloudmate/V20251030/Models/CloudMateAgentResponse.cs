@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cloudmate.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudMateAgentResponse : AbstractSSEModel
+    public class CloudMateAgentResponse : TencentCloud.Common.AbstractSSEModel
     {
         
         /// <summary>
         /// 会话ID，用于后续继续对话
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Unix 时间戳
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong? Timestamp{ get; set; }
 
         /// <summary>
         /// 诊断内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public ChatContent Content{ get; set; }
 
         /// <summary>
         /// 是否为部分内容（流式场景）
         /// </summary>
-        [JsonProperty("Partial")]
+        [Newtonsoft.Json.JsonProperty("Partial")]
         public bool? Partial{ get; set; }
 
         /// <summary>
         /// 本轮对话是否完成
         /// </summary>
-        [JsonProperty("TurnComplete")]
+        [Newtonsoft.Json.JsonProperty("TurnComplete")]
         public bool? TurnComplete{ get; set; }
 
         /// <summary>
         /// 错误代码，无错误时无该字段
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// 错误详细信息，无错误时无该字段
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。本接口为流式响应接口，当请求成功时，RequestId 会被放在 HTTP 响应的 Header "X-TC-RequestId" 中。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlavorKingCycleBrandProvinceCityScanAnalysisCityItem : AbstractModel
+    public class FlavorKingCycleBrandProvinceCityScanAnalysisCityItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>口味王分布</p>
         /// </summary>
-        [JsonProperty("Ratio")]
+        [Newtonsoft.Json.JsonProperty("Ratio")]
         public float?[] Ratio{ get; set; }
 
         /// <summary>
         /// <p>分区域数据</p>
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public FlavorKingCycleBrandProvinceCityScanAnalysisRegionItem[] Regions{ get; set; }
 
         /// <summary>
         /// <p>城市</p>
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
 

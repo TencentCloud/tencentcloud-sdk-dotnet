@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioTrackChannelInfo : AbstractModel
+    public class AudioTrackChannelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认值：0
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChannelsRemix")]
+        [Newtonsoft.Json.JsonProperty("ChannelsRemix")]
         public long? ChannelsRemix{ get; set; }
 
         /// <summary>
@@ -42,14 +40,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 注意：如果原视频是多声道，建议使用track_channel。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SelectType")]
+        [Newtonsoft.Json.JsonProperty("SelectType")]
         public string SelectType{ get; set; }
 
         /// <summary>
         /// 音轨信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputTrackInfo")]
+        [Newtonsoft.Json.JsonProperty("InputTrackInfo")]
         public TrackInfo[] InputTrackInfo{ get; set; }
 
 

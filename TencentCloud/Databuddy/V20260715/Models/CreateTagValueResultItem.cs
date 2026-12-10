@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTagValueResultItem : AbstractModel
+    public class CreateTagValueResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签值内容（回填请求入参 TagValues[].TagValue）
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// 标签值 ID；Result=1 时非 0，Result=2 时为 0
         /// </summary>
-        [JsonProperty("TagValueId")]
+        [Newtonsoft.Json.JsonProperty("TagValueId")]
         public string TagValueId{ get; set; }
 
         /// <summary>
         /// 处理结果状态码；1-成功，2-失败
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long? Result{ get; set; }
 
         /// <summary>
         /// 是否本次新增；true-本次新建，false-已存在复用
         /// </summary>
-        [JsonProperty("IsNewAdd")]
+        [Newtonsoft.Json.JsonProperty("IsNewAdd")]
         public bool? IsNewAdd{ get; set; }
 
         /// <summary>
         /// 失败错误码（Result=2 时非空）
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// 失败错误文案（Result=2 时非空）
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

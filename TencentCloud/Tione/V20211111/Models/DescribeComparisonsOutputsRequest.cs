@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComparisonsOutputsRequest : AbstractModel
+    public class DescribeComparisonsOutputsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// 指定用户选了哪些客观评测任务
         /// </summary>
-        [JsonProperty("ObjectiveEvaluationIds")]
+        [Newtonsoft.Json.JsonProperty("ObjectiveEvaluationIds")]
         public string[] ObjectiveEvaluationIds{ get; set; }
 
         /// <summary>
         /// 指定用户选了哪些主观评测任务
         /// </summary>
-        [JsonProperty("SubjectiveEvaluationIds")]
+        [Newtonsoft.Json.JsonProperty("SubjectiveEvaluationIds")]
         public string[] SubjectiveEvaluationIds{ get; set; }
 
         /// <summary>
         /// 指定客观评测选了哪些开源数据集
         /// </summary>
-        [JsonProperty("EvaluationSuites")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSuites")]
         public string[] EvaluationSuites{ get; set; }
 
         /// <summary>
         /// 指定主观评测选了哪些评测集
         /// </summary>
-        [JsonProperty("SubjectiveDatasets")]
+        [Newtonsoft.Json.JsonProperty("SubjectiveDatasets")]
         public SimpleCFSConfig[] SubjectiveDatasets{ get; set; }
 
         /// <summary>
         /// 指定客观评测选了哪些模型
         /// </summary>
-        [JsonProperty("ModelsForObjevals")]
+        [Newtonsoft.Json.JsonProperty("ModelsForObjevals")]
         public WhichModel[] ModelsForObjevals{ get; set; }
 
         /// <summary>
         /// 指定主观评测选了哪些模型
         /// </summary>
-        [JsonProperty("ModelsForSubevals")]
+        [Newtonsoft.Json.JsonProperty("ModelsForSubevals")]
         public WhichModel[] ModelsForSubevals{ get; set; }
 
 

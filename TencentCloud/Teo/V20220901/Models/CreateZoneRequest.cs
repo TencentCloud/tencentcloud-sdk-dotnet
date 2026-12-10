@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateZoneRequest : AbstractModel
+    public class CreateZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,13 +30,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>dnsPodAccess：DNSPod 托管接入，该接入模式要求您的域名已托管在 DNSPod 内；</li>
         /// <li>ai：边缘推理接入。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 站点名称。CNAME/NS 接入的时，请传入二级域名（example.com）作为站点名称；无域名接入时，该值请保留为空。
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> mainland: 中国大陆可用区；</li>
         /// <li> overseas: 全球可用区（不含中国大陆）。</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -55,19 +53,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 注意：如果不填写此参数，将创建一个处于“init”状态的站点，该站点为未激活状态，并不会显示在控制台上。您可以通过访问 [BindZoneToPlan](https://cloud.tencent.com/document/product/1552/83042) 来绑定套餐并激活站点，激活后站点可以正常提供服务。
         /// 
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// 同名站点标识。限制输入数字、英文、"." 、"-" 和 "_"，长度 200 个字符以内。详情参考 [同名站点标识](https://cloud.tencent.com/document/product/1552/70202)，无此使用场景时，该字段保留为空即可。
         /// </summary>
-        [JsonProperty("AliasZoneName")]
+        [Newtonsoft.Json.JsonProperty("AliasZoneName")]
         public string AliasZoneName{ get; set; }
 
         /// <summary>
         /// 标签。该参数用于对站点进行分权限管控、分账。需要先前往 [标签控制台](https://console.cloud.tencent.com/tag/taglist) 创建对应的标签才可以在此处传入对应的标签键和标签值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
@@ -75,14 +73,14 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> true：允许重复接入；</li>
         /// <li> false：不允许重复接入。</li>不填写使用默认值false。
         /// </summary>
-        [JsonProperty("AllowDuplicates")]
+        [Newtonsoft.Json.JsonProperty("AllowDuplicates")]
         [System.Obsolete]
         public bool? AllowDuplicates{ get; set; }
 
         /// <summary>
         /// 是否跳过站点现有的DNS记录扫描。默认值：false。
         /// </summary>
-        [JsonProperty("JumpStart")]
+        [Newtonsoft.Json.JsonProperty("JumpStart")]
         [System.Obsolete]
         public bool? JumpStart{ get; set; }
 

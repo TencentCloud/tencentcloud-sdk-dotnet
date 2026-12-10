@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPLocation : AbstractModel
+    public class IPLocation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>IP地址所属国家</p>
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// <p>IP地址所属省份</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>IP地址所属城市</p>
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// <p>IP地址所属地区</p>
         /// </summary>
-        [JsonProperty("District")]
+        [Newtonsoft.Json.JsonProperty("District")]
         public string District{ get; set; }
 
         /// <summary>
         /// <p>IP地址的经度</p>
         /// </summary>
-        [JsonProperty("Longitude")]
+        [Newtonsoft.Json.JsonProperty("Longitude")]
         public string Longitude{ get; set; }
 
         /// <summary>
         /// <p>IP地址的纬度</p>
         /// </summary>
-        [JsonProperty("Latitude")]
+        [Newtonsoft.Json.JsonProperty("Latitude")]
         public string Latitude{ get; set; }
 
         /// <summary>
         /// <p>IP地址所属时区</p>
         /// </summary>
-        [JsonProperty("Timezone")]
+        [Newtonsoft.Json.JsonProperty("Timezone")]
         public string Timezone{ get; set; }
 
         /// <summary>
         /// <p>IP地址的邮政编码</p>
         /// </summary>
-        [JsonProperty("ZipCode")]
+        [Newtonsoft.Json.JsonProperty("ZipCode")]
         public string ZipCode{ get; set; }
 
 

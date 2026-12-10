@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPIntelInfo : AbstractModel
+    public class IPIntelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>情报标签（如常规木马、漏洞软件、窃密木马）</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>研判依据</p>
         /// </summary>
-        [JsonProperty("Basis")]
+        [Newtonsoft.Json.JsonProperty("Basis")]
         public string Basis{ get; set; }
 
         /// <summary>
         /// <p>所属运营商</p>
         /// </summary>
-        [JsonProperty("ISP")]
+        [Newtonsoft.Json.JsonProperty("ISP")]
         public string ISP{ get; set; }
 
         /// <summary>
         /// <p>地理位置</p>
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// <p>家族团伙</p>
         /// </summary>
-        [JsonProperty("Characteristic")]
+        [Newtonsoft.Json.JsonProperty("Characteristic")]
         public string Characteristic{ get; set; }
 
         /// <summary>
         /// <p>IP画像</p>
         /// </summary>
-        [JsonProperty("Purpose")]
+        [Newtonsoft.Json.JsonProperty("Purpose")]
         public string Purpose{ get; set; }
 
         /// <summary>
         /// <p>反查域名列表</p>
         /// </summary>
-        [JsonProperty("Referer")]
+        [Newtonsoft.Json.JsonProperty("Referer")]
         public DomainInfo[] Referer{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateLimitTemplateDetail : AbstractModel
+    public class RateLimitTemplateDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,13 +31,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>strict：严格；</li>
         /// <li>close：关闭，仅精准速率限制生效。</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 唯一id。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
@@ -47,25 +45,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>alg：JavaScript挑战；</li>
         /// <li>monitor：观察。</li>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 惩罚时间，取值范围0-2天，单位秒。
         /// </summary>
-        [JsonProperty("PunishTime")]
+        [Newtonsoft.Json.JsonProperty("PunishTime")]
         public long? PunishTime{ get; set; }
 
         /// <summary>
         /// 统计阈值，单位是次，取值范围0-4294967294。
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public long? Threshold{ get; set; }
 
         /// <summary>
         /// 统计周期，取值范围0-120秒。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
 

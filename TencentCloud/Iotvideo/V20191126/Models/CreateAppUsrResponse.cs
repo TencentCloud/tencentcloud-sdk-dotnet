@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAppUsrResponse : AbstractModel
+    public class CreateAppUsrResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 厂商云标识用户的唯一ID
         /// </summary>
-        [JsonProperty("CunionId")]
+        [Newtonsoft.Json.JsonProperty("CunionId")]
         public string CunionId{ get; set; }
 
         /// <summary>
         /// 客户的终端用户在IoT Video上的唯一标识ID
         /// </summary>
-        [JsonProperty("AccessId")]
+        [Newtonsoft.Json.JsonProperty("AccessId")]
         public string AccessId{ get; set; }
 
         /// <summary>
         /// 用户是否为新创建
         /// </summary>
-        [JsonProperty("NewRegist")]
+        [Newtonsoft.Json.JsonProperty("NewRegist")]
         public bool? NewRegist{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

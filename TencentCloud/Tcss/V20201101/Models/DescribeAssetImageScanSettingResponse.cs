@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetImageScanSettingResponse : AbstractModel
+    public class DescribeAssetImageScanSettingResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>开关</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>扫描时刻(完整时间;后端按0时区解析时分秒)</p>
         /// </summary>
-        [JsonProperty("ScanTime")]
+        [Newtonsoft.Json.JsonProperty("ScanTime")]
         public string ScanTime{ get; set; }
 
         /// <summary>
         /// <p>扫描间隔</p>
         /// </summary>
-        [JsonProperty("ScanPeriod")]
+        [Newtonsoft.Json.JsonProperty("ScanPeriod")]
         public ulong? ScanPeriod{ get; set; }
 
         /// <summary>
         /// <p>扫描木马</p>
         /// </summary>
-        [JsonProperty("ScanVirus")]
+        [Newtonsoft.Json.JsonProperty("ScanVirus")]
         public bool? ScanVirus{ get; set; }
 
         /// <summary>
         /// <p>扫描敏感信息</p>
         /// </summary>
-        [JsonProperty("ScanRisk")]
+        [Newtonsoft.Json.JsonProperty("ScanRisk")]
         public bool? ScanRisk{ get; set; }
 
         /// <summary>
         /// <p>扫描漏洞</p>
         /// </summary>
-        [JsonProperty("ScanVul")]
+        [Newtonsoft.Json.JsonProperty("ScanVul")]
         public bool? ScanVul{ get; set; }
 
         /// <summary>
         /// <p>扫描全部镜像</p>
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         [System.Obsolete]
         public bool? All{ get; set; }
 
         /// <summary>
         /// <p>自定义扫描镜像</p>
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public string[] Images{ get; set; }
 
         /// <summary>
         /// <p>镜像是否存在运行中的容器</p>
         /// </summary>
-        [JsonProperty("ContainerRunning")]
+        [Newtonsoft.Json.JsonProperty("ContainerRunning")]
         public bool? ContainerRunning{ get; set; }
 
         /// <summary>
         /// <p>扫描范围 0 全部授权镜像，1自选镜像，2 推荐扫描 3:集群筛选扫描</p>
         /// </summary>
-        [JsonProperty("ScanScope")]
+        [Newtonsoft.Json.JsonProperty("ScanScope")]
         public ulong? ScanScope{ get; set; }
 
         /// <summary>
         /// <p>扫描结束时间 02:00 时分</p>
         /// </summary>
-        [JsonProperty("ScanEndTime")]
+        [Newtonsoft.Json.JsonProperty("ScanEndTime")]
         public string ScanEndTime{ get; set; }
 
         /// <summary>
         /// <p>排除的扫描镜像</p>
         /// </summary>
-        [JsonProperty("ExcludeImages")]
+        [Newtonsoft.Json.JsonProperty("ExcludeImages")]
         public string[] ExcludeImages{ get; set; }
 
         /// <summary>
         /// <p>最后一次扫描时间</p>
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// <p>扫描结果(Success|InsufficientLicense|ImageNeedIsEmpty|InternalError)</p>
         /// </summary>
-        [JsonProperty("ScanResult")]
+        [Newtonsoft.Json.JsonProperty("ScanResult")]
         public string ScanResult{ get; set; }
 
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("ClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("ClusterIDs")]
         public string[] ClusterIDs{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

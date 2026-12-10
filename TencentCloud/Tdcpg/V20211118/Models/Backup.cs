@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdcpg.V20211118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Backup : AbstractModel
+    public class Backup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份集ID，集群内唯一
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public long? BackupId{ get; set; }
 
         /// <summary>
         /// 备份集类型，目前只支持 SNAPSHOT：快照
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// 备份集产生的方案，目前只支持 AUTO：自动
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// 备份集对应的数据时间。按照RFC3339标准表示，并且使用东八区时区时间，格式为：YYYY-MM-DDThh:mm:ss+08:00。
         /// </summary>
-        [JsonProperty("BackupDataTime")]
+        [Newtonsoft.Json.JsonProperty("BackupDataTime")]
         public string BackupDataTime{ get; set; }
 
         /// <summary>
         /// 备份集数据大小，单位GiB
         /// </summary>
-        [JsonProperty("BackupDataSize")]
+        [Newtonsoft.Json.JsonProperty("BackupDataSize")]
         public long? BackupDataSize{ get; set; }
 
         /// <summary>
         /// 备份集对应的任务开始时间。按照RFC3339标准表示，并且使用东八区时区时间，格式为：YYYY-MM-DDThh:mm:ss+08:00。
         /// </summary>
-        [JsonProperty("BackupTaskStartTime")]
+        [Newtonsoft.Json.JsonProperty("BackupTaskStartTime")]
         public string BackupTaskStartTime{ get; set; }
 
         /// <summary>
         /// 备份集对应的任务结束时间。按照RFC3339标准表示，并且使用东八区时区时间，格式为：YYYY-MM-DDThh:mm:ss+08:00。
         /// </summary>
-        [JsonProperty("BackupTaskEndTime")]
+        [Newtonsoft.Json.JsonProperty("BackupTaskEndTime")]
         public string BackupTaskEndTime{ get; set; }
 
         /// <summary>
         /// 备份集对应的任务状态  SUCCESS：成功
         /// </summary>
-        [JsonProperty("BackupTaskStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupTaskStatus")]
         public string BackupTaskStatus{ get; set; }
 
 

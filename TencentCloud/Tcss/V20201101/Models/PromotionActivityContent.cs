@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PromotionActivityContent : AbstractModel
+    public class PromotionActivityContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 月数
         /// </summary>
-        [JsonProperty("MonthNum")]
+        [Newtonsoft.Json.JsonProperty("MonthNum")]
         public ulong? MonthNum{ get; set; }
 
         /// <summary>
         /// 核数最低限量
         /// </summary>
-        [JsonProperty("CoresCountLimit")]
+        [Newtonsoft.Json.JsonProperty("CoresCountLimit")]
         public ulong? CoresCountLimit{ get; set; }
 
         /// <summary>
         /// 专业版折扣
         /// </summary>
-        [JsonProperty("ProfessionalDiscount")]
+        [Newtonsoft.Json.JsonProperty("ProfessionalDiscount")]
         public ulong? ProfessionalDiscount{ get; set; }
 
         /// <summary>
         /// 附赠镜像数
         /// </summary>
-        [JsonProperty("ImageAuthorizationNum")]
+        [Newtonsoft.Json.JsonProperty("ImageAuthorizationNum")]
         public ulong? ImageAuthorizationNum{ get; set; }
 
 

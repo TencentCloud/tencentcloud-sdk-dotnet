@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDiskConfigurationRequest : AbstractModel
+    public class ModifyDiskConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>新系统盘配置</p>
         /// </summary>
-        [JsonProperty("NewSystemDisk")]
+        [Newtonsoft.Json.JsonProperty("NewSystemDisk")]
         public Disk NewSystemDisk{ get; set; }
 
         /// <summary>
         /// <p>新数据盘配置</p>
         /// </summary>
-        [JsonProperty("NewDataDisks")]
+        [Newtonsoft.Json.JsonProperty("NewDataDisks")]
         public Disk[] NewDataDisks{ get; set; }
 
 

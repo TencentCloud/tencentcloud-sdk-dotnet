@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePublicNetworkInstanceRequest : AbstractModel
+    public class DeletePublicNetworkInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公网实例 ID
         /// </summary>
-        [JsonProperty("NetworkInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceId")]
         public string NetworkInstanceId{ get; set; }
 
 

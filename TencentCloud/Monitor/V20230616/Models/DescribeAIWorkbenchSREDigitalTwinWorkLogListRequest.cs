@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIWorkbenchSREDigitalTwinWorkLogListRequest : AbstractModel
+    public class DescribeAIWorkbenchSREDigitalTwinWorkLogListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数字分身ID
         /// </summary>
-        [JsonProperty("TwinID")]
+        [Newtonsoft.Json.JsonProperty("TwinID")]
         public ulong? TwinID{ get; set; }
 
         /// <summary>
         /// 分页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页限制条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

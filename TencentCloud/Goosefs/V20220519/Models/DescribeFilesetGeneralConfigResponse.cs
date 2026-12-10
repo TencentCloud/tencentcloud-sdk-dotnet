@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFilesetGeneralConfigResponse : AbstractModel
+    public class DescribeFilesetGeneralConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配额对root用户生效
         /// </summary>
-        [JsonProperty("EnforceQuotaOnRoot")]
+        [Newtonsoft.Json.JsonProperty("EnforceQuotaOnRoot")]
         public string EnforceQuotaOnRoot{ get; set; }
 
         /// <summary>
         /// 配置状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCosAlarmTrendDataRequest : AbstractModel
+    public class DescribeCosAlarmTrendDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// 需要查看多久的时间
         /// </summary>
-        [JsonProperty("LastDays")]
+        [Newtonsoft.Json.JsonProperty("LastDays")]
         public long? LastDays{ get; set; }
 
 

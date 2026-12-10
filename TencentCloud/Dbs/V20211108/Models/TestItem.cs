@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TestItem : AbstractModel
+    public class TestItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>检测步骤名称</p>
         /// </summary>
-        [JsonProperty("TestName")]
+        [Newtonsoft.Json.JsonProperty("TestName")]
         public string TestName{ get; set; }
 
         /// <summary>
         /// <p>错误码</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// <p>错误信息</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActivateServiceRequest : AbstractModel
+    public class ActivateServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开通之后，是否关闭后付费；默认为0，不关闭；1为关闭
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
 

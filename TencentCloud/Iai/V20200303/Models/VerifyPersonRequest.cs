@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyPersonRequest : AbstractModel
+    public class VerifyPersonRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待验证的人员ID。人员ID具体信息请参考人员库管理相关接口。
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 若图片中包含多张人脸，只选取其中人脸面积最大的人脸。
         /// - 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 若图片中包含多张人脸，只选取其中人脸面积最大的人脸。
         /// - 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 默认 0。 
         /// - 若图片质量不满足要求，则返回结果中会提示图片质量检测不符要求。
         /// </summary>
-        [JsonProperty("QualityControl")]
+        [Newtonsoft.Json.JsonProperty("QualityControl")]
         public ulong? QualityControl{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 本参数的作用为，当图片中的人脸被旋转且图片没有exif信息时，如果不开启图片旋转识别支持则无法正确检测、识别图片中的人脸。
         /// - 若您确认图片包含exif信息或者您确认输入图中人脸不会出现被旋转情况，请不要开启本参数。开启后，整体耗时将可能增加数百毫秒。
         /// </summary>
-        [JsonProperty("NeedRotateDetection")]
+        [Newtonsoft.Json.JsonProperty("NeedRotateDetection")]
         public ulong? NeedRotateDetection{ get; set; }
 
 

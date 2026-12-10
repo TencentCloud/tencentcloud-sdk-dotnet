@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessDetailInfo : AbstractModel
+    public class ProcessDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 进程名称
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// 进程权限
         /// </summary>
-        [JsonProperty("ProcessAuthority")]
+        [Newtonsoft.Json.JsonProperty("ProcessAuthority")]
         public string ProcessAuthority{ get; set; }
 
         /// <summary>
         /// 进程pid
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public ulong? ProcessId{ get; set; }
 
         /// <summary>
         /// 进程启动用户
         /// </summary>
-        [JsonProperty("ProcessStartUser")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartUser")]
         public string ProcessStartUser{ get; set; }
 
         /// <summary>
         /// 进程用户组
         /// </summary>
-        [JsonProperty("ProcessUserGroup")]
+        [Newtonsoft.Json.JsonProperty("ProcessUserGroup")]
         public string ProcessUserGroup{ get; set; }
 
         /// <summary>
         /// 进程路径
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// 进程树
         /// </summary>
-        [JsonProperty("ProcessTree")]
+        [Newtonsoft.Json.JsonProperty("ProcessTree")]
         public string ProcessTree{ get; set; }
 
         /// <summary>
         /// 进程md5
         /// </summary>
-        [JsonProperty("ProcessMd5")]
+        [Newtonsoft.Json.JsonProperty("ProcessMd5")]
         public string ProcessMd5{ get; set; }
 
         /// <summary>
         /// 进程命令行参数
         /// </summary>
-        [JsonProperty("ProcessParam")]
+        [Newtonsoft.Json.JsonProperty("ProcessParam")]
         public string ProcessParam{ get; set; }
 
 

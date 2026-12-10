@@ -17,30 +17,40 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersonnelVisitCar : AbstractModel
+    public class PersonnelVisitCar : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 车牌号
         /// </summary>
-        [JsonProperty("CarNumber")]
+        [Newtonsoft.Json.JsonProperty("CarNumber")]
         public string CarNumber{ get; set; }
 
         /// <summary>
         /// 驾驶人姓名
         /// </summary>
-        [JsonProperty("DriverName")]
+        [Newtonsoft.Json.JsonProperty("DriverName")]
         public string DriverName{ get; set; }
 
         /// <summary>
         /// 驾驶人身份证号
         /// </summary>
-        [JsonProperty("DriverNumber")]
+        [Newtonsoft.Json.JsonProperty("DriverNumber")]
         public string DriverNumber{ get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Id")]
+        public ulong? Id{ get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
+        public string CreateTime{ get; set; }
 
 
         /// <summary>
@@ -51,6 +61,8 @@ namespace TencentCloud.Chc.V20230418.Models
             this.SetParamSimple(map, prefix + "CarNumber", this.CarNumber);
             this.SetParamSimple(map, prefix + "DriverName", this.DriverName);
             this.SetParamSimple(map, prefix + "DriverNumber", this.DriverNumber);
+            this.SetParamSimple(map, prefix + "Id", this.Id);
+            this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
         }
     }
 }

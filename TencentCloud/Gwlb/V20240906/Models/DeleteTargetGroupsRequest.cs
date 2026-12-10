@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTargetGroupsRequest : AbstractModel
+    public class DeleteTargetGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标组ID列表。 可以通过接口[DescribeTargetGroups](https://cloud.tencent.com/document/product/214/40554)获取。
         /// </summary>
-        [JsonProperty("TargetGroupIds")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupIds")]
         public string[] TargetGroupIds{ get; set; }
 
 

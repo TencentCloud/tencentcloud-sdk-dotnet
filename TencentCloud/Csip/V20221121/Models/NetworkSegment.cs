@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkSegment : AbstractModel
+    public class NetworkSegment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网段</p>
         /// </summary>
-        [JsonProperty("Segment")]
+        [Newtonsoft.Json.JsonProperty("Segment")]
         public string Segment{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
 

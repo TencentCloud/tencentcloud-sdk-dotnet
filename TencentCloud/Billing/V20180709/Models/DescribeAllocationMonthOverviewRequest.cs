@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllocationMonthOverviewRequest : AbstractModel
+    public class DescribeAllocationMonthOverviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账单月份，格式为2024-02，不传默认当前月</p>
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
 

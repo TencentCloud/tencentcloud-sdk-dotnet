@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateComplexAdaptiveDynamicStreamingTaskRequest : AbstractModel
+    public class CreateComplexAdaptiveDynamicStreamingTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// 主媒体文件的媒体 ID。
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 自适应码流参数，最大支持8个。
         /// </summary>
-        [JsonProperty("StreamParaSet")]
+        [Newtonsoft.Json.JsonProperty("StreamParaSet")]
         public ComplexAdaptiveDynamicStreamingTaskStreamPara[] StreamParaSet{ get; set; }
 
         /// <summary>
         /// 片头片尾列表，支持多片头片尾，最大可支持 4 个。
         /// 如果填写了该字段，AudioSet 和 SubtitleSet 中指定的媒体的起始时间将会自动调整，和主媒体保持同步。
         /// </summary>
-        [JsonProperty("HeadTailSet")]
+        [Newtonsoft.Json.JsonProperty("HeadTailSet")]
         public HeadTailTaskInput[] HeadTailSet{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 数组中元素的顺序将决定自适应码流中的音频流顺序。
         /// 如果输入的媒体文件同时带有视频流和音频流，那么视频流将被忽略。
         /// </summary>
-        [JsonProperty("AudioSet")]
+        [Newtonsoft.Json.JsonProperty("AudioSet")]
         public ComplexAdaptiveDynamicStreamingTaskAudioInput[] AudioSet{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 每个数组元素对应自适应码流中的一条字幕流。
         /// 数组中元素的顺序将决定自适应码流中的字幕流顺序。
         /// </summary>
-        [JsonProperty("SubtitleSet")]
+        [Newtonsoft.Json.JsonProperty("SubtitleSet")]
         public ComplexAdaptiveDynamicStreamingTaskSubtitleInput[] SubtitleSet{ get; set; }
 
 

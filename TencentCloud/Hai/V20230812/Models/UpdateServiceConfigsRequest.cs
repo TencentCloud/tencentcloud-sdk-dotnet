@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateServiceConfigsRequest : AbstractModel
+    public class UpdateServiceConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务ID</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>期望副本数</p>
         /// </summary>
-        [JsonProperty("TargetReplicas")]
+        [Newtonsoft.Json.JsonProperty("TargetReplicas")]
         public long? TargetReplicas{ get; set; }
 
         /// <summary>
         /// <p>启动参数、环境变量等参数</p>
         /// </summary>
-        [JsonProperty("DeploymentConfigs")]
+        [Newtonsoft.Json.JsonProperty("DeploymentConfigs")]
         public DeploymentConfig[] DeploymentConfigs{ get; set; }
 
 

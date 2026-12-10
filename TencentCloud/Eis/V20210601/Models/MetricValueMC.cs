@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Eis.V20210601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricValueMC : AbstractModel
+    public class MetricValueMC : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public long? Time{ get; set; }
 
         /// <summary>
         /// 对应的value值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Val")]
+        [Newtonsoft.Json.JsonProperty("Val")]
         public string Val{ get; set; }
 
 

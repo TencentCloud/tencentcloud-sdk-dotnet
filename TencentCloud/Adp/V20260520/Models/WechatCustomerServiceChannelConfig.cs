@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WechatCustomerServiceChannelConfig : AbstractModel
+    public class WechatCustomerServiceChannelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业微信应用Secret</p>
         /// </summary>
-        [JsonProperty("AgentSecret")]
+        [Newtonsoft.Json.JsonProperty("AgentSecret")]
         public string AgentSecret{ get; set; }
 
         /// <summary>
         /// <p>头像URL</p>
         /// </summary>
-        [JsonProperty("Avatar")]
+        [Newtonsoft.Json.JsonProperty("Avatar")]
         public string Avatar{ get; set; }
 
         /// <summary>
         /// <p>回调配置</p>
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public CallbackConfig Callback{ get; set; }
 
         /// <summary>
         /// <p>客服账号ID</p>
         /// </summary>
-        [JsonProperty("CustomerServiceId")]
+        [Newtonsoft.Json.JsonProperty("CustomerServiceId")]
         public string CustomerServiceId{ get; set; }
 
         /// <summary>
         /// <p>客服账号名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>客服形象二维码URL</p>
         /// </summary>
-        [JsonProperty("ShareCodeUrl")]
+        [Newtonsoft.Json.JsonProperty("ShareCodeUrl")]
         public string ShareCodeUrl{ get; set; }
 
         /// <summary>
         /// <p>企业微信企业ID</p>
         /// </summary>
-        [JsonProperty("WecomCorpId")]
+        [Newtonsoft.Json.JsonProperty("WecomCorpId")]
         public string WecomCorpId{ get; set; }
 
 

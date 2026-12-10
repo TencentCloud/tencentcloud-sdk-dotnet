@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTargetGroupInstancesWeightRequest : AbstractModel
+    public class ModifyTargetGroupInstancesWeightRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标组ID。
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// 待修改权重的服务器数组，在这个接口 Port 为必填项。
         /// </summary>
-        [JsonProperty("TargetGroupInstances")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupInstances")]
         public TargetGroupInstance[] TargetGroupInstances{ get; set; }
 
 

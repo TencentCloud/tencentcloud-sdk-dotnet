@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionRateControl : AbstractModel
+    public class SessionRateControl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话速率和周期特征校验配置是否开启。取值有：<li>on：启用</li><li>off：关闭</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
         /// <summary>
         /// 会话速率和周期特征校验高风险的执行动作。 SecurityAction 的 Name 取值支持：<li>Deny：拦截，其中 DenyActionParameters 中支持 Stall 配置；</li><li>Monitor：观察；</li><li>Allow：等待后响应，其中 AllowActionParameters 需要 MinDelayTime 和 MaxDelayTime 配置。</li>
         /// </summary>
-        [JsonProperty("HighRateSessionAction")]
+        [Newtonsoft.Json.JsonProperty("HighRateSessionAction")]
         public SecurityAction HighRateSessionAction{ get; set; }
 
         /// <summary>
         /// 会话速率和周期特征校验中风险的执行动作。 SecurityAction 的 Name 取值支持：<li>Deny：拦截，其中 DenyActionParameters 中支持 Stall 配置；</li><li>Monitor：观察；</li><li>Allow：等待后响应，其中 AllowActionParameters 需要 MinDelayTime 和 MaxDelayTime 配置。</li>
         /// </summary>
-        [JsonProperty("MidRateSessionAction")]
+        [Newtonsoft.Json.JsonProperty("MidRateSessionAction")]
         public SecurityAction MidRateSessionAction{ get; set; }
 
         /// <summary>
         /// 会话速率和周期特征校验低风险的执行动作。 SecurityAction 的 Name 取值支持：<li>Deny：拦截，其中 DenyActionParameters 中支持 Stall 配置；</li><li>Monitor：观察；</li><li>Allow：等待后响应，其中 AllowActionParameters 需要 MinDelayTime 和 MaxDelayTime 配置。</li>
         /// </summary>
-        [JsonProperty("LowRateSessionAction")]
+        [Newtonsoft.Json.JsonProperty("LowRateSessionAction")]
         public SecurityAction LowRateSessionAction{ get; set; }
 
 

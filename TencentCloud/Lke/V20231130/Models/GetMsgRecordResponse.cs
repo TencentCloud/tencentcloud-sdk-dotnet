@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetMsgRecordResponse : AbstractModel
+    public class GetMsgRecordResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话记录
         /// </summary>
-        [JsonProperty("Records")]
+        [Newtonsoft.Json.JsonProperty("Records")]
         public MsgRecord[] Records{ get; set; }
 
         /// <summary>
         /// session 清除关联上下文时间, 单位 ms
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionDisassociatedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("SessionDisassociatedTimestamp")]
         public string SessionDisassociatedTimestamp{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

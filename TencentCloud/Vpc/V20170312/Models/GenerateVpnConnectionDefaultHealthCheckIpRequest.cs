@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateVpnConnectionDefaultHealthCheckIpRequest : AbstractModel
+    public class GenerateVpnConnectionDefaultHealthCheckIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPN网关id， 例如：vpngw-1w9tue3d
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
 

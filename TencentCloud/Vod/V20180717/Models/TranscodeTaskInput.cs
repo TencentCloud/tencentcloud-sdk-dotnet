@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranscodeTaskInput : AbstractModel
+    public class TranscodeTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>视频转码模板 ID。</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// <p>水印列表，支持多张图片或文字水印，最大可支持 10 张。</p>
         /// </summary>
-        [JsonProperty("WatermarkSet")]
+        [Newtonsoft.Json.JsonProperty("WatermarkSet")]
         public WatermarkInput[] WatermarkSet{ get; set; }
 
         /// <summary>
         /// <p>溯源水印。</p>
         /// </summary>
-        [JsonProperty("TraceWatermark")]
+        [Newtonsoft.Json.JsonProperty("TraceWatermark")]
         public TraceWatermarkInput TraceWatermark{ get; set; }
 
         /// <summary>
         /// <p>版权水印。</p>
         /// </summary>
-        [JsonProperty("CopyRightWatermark")]
+        [Newtonsoft.Json.JsonProperty("CopyRightWatermark")]
         public CopyRightWatermarkInput CopyRightWatermark{ get; set; }
 
         /// <summary>
         /// <p>数字水印。</p>
         /// </summary>
-        [JsonProperty("BlindWatermark")]
+        [Newtonsoft.Json.JsonProperty("BlindWatermark")]
         public BlindWatermarkInput BlindWatermark{ get; set; }
 
         /// <summary>
         /// <p>马赛克列表，最大可支持 10 张。</p>
         /// </summary>
-        [JsonProperty("MosaicSet")]
+        [Newtonsoft.Json.JsonProperty("MosaicSet")]
         public MosaicInput[] MosaicSet{ get; set; }
 
         /// <summary>
         /// <p>片头片尾列表，支持多片头片尾，最大可支持 10 个。</p>
         /// </summary>
-        [JsonProperty("HeadTailSet")]
+        [Newtonsoft.Json.JsonProperty("HeadTailSet")]
         public HeadTailTaskInput[] HeadTailSet{ get; set; }
 
         /// <summary>
         /// <p>转码后的视频的起始时间偏移，单位：秒。</p><li>不填或填0，表示转码后的视频从原始视频的起始位置开始；</li><li>当数值大于0时（假设为 n），表示转码后的视频从原始视频的第 n 秒位置开始；</li><li>当数值小于0时（假设为 -n），表示转码后的视频从原始视频结束 n 秒前的位置开始。</li>
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// <p>转码后视频的终止时间偏移，单位：秒。</p><li>不填或填0，表示转码后的视频持续到原始视频的末尾终止；</li><li>当数值大于0时（假设为 n），表示转码后的视频持续到原始视频第 n 秒时终止；</li><li>当数值小于0时（假设为 -n），表示转码后的视频持续到原始视频结束 n 秒前终止。</li>
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// <p>自定义视频转码参数。</p>
         /// </summary>
-        [JsonProperty("OverrideParameter")]
+        [Newtonsoft.Json.JsonProperty("OverrideParameter")]
         public OverrideTranscodeParameter OverrideParameter{ get; set; }
 
         /// <summary>
         /// <p>字幕压制信息列表。最大可支持 2 个。</p>
         /// </summary>
-        [JsonProperty("SubtitleInfoSet")]
+        [Newtonsoft.Json.JsonProperty("SubtitleInfoSet")]
         public SubtitleInfoInput[] SubtitleInfoSet{ get; set; }
 
 

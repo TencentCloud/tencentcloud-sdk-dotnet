@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaDiscoveryTask : AbstractModel
+    public class DspaDiscoveryTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 任务描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 执行周期，0单次 1每天 2每周 3每月
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 执行计划，0立即 1定时
         /// </summary>
-        [JsonProperty("Plan")]
+        [Newtonsoft.Json.JsonProperty("Plan")]
         public long? Plan{ get; set; }
 
         /// <summary>
         /// 任务开关；1 打开，0 关闭
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// 元数据对象信息
         /// </summary>
-        [JsonProperty("DataSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("DataSourceInfo")]
         public DspaDiscoveryTaskDataSource DataSourceInfo{ get; set; }
 
         /// <summary>
         /// 通用规则集开关，0 关闭，1 启用
         /// </summary>
-        [JsonProperty("GeneralRuleSetEnable")]
+        [Newtonsoft.Json.JsonProperty("GeneralRuleSetEnable")]
         public long? GeneralRuleSetEnable{ get; set; }
 
         /// <summary>
         /// 任务最新的一次执行结果信息，该字段用于查询任务列表接口
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public ScanTaskResult Result{ get; set; }
 
         /// <summary>
         /// 定时开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimingStartTime")]
+        [Newtonsoft.Json.JsonProperty("TimingStartTime")]
         public string TimingStartTime{ get; set; }
 
         /// <summary>
         /// 关联模板是否更新
         /// </summary>
-        [JsonProperty("ComplianceUpdate")]
+        [Newtonsoft.Json.JsonProperty("ComplianceUpdate")]
         public bool? ComplianceUpdate{ get; set; }
 
         /// <summary>
         /// 	full:全量扫描 incre:变更扫描
         /// </summary>
-        [JsonProperty("ScanRange")]
+        [Newtonsoft.Json.JsonProperty("ScanRange")]
         public string ScanRange{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagFilterGroup : AbstractModel
+    public class TagFilterGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>过滤条件-标签组</p>
         /// </summary>
-        [JsonProperty("TagPairs")]
+        [Newtonsoft.Json.JsonProperty("TagPairs")]
         public TagPair[] TagPairs{ get; set; }
 
 

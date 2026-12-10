@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElectronicTollSummaryList : AbstractModel
+    public class ElectronicTollSummaryList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列表
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public ElectronicTollSummaryItem[] Items{ get; set; }
 
 

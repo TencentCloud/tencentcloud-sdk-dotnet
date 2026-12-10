@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricsReuseSpec : AbstractModel
+    public class MetricsReuseSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评测ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 评测名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 被复用的模型名称
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 被复用的数据集名称
         /// </summary>
-        [JsonProperty("DatasetName")]
+        [Newtonsoft.Json.JsonProperty("DatasetName")]
         public string DatasetName{ get; set; }
 
         /// <summary>
         /// 用户复用的指标
         /// </summary>
-        [JsonProperty("Attachments")]
+        [Newtonsoft.Json.JsonProperty("Attachments")]
         public EvaluationEventAttachment[] Attachments{ get; set; }
 
         /// <summary>
         /// 性能评测复用：复用该任务下该模型的哪个压测配置（PerformanceEvaluationConfig.Name）的全部结果
         /// </summary>
-        [JsonProperty("PerformanceEvaluationConfigName")]
+        [Newtonsoft.Json.JsonProperty("PerformanceEvaluationConfigName")]
         public string PerformanceEvaluationConfigName{ get; set; }
 
 

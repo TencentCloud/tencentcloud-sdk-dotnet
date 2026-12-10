@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrReadableInfo : AbstractModel
+    public class DrReadableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备机资源ID
         /// </summary>
-        [JsonProperty("DrInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DrInstanceId")]
         public string DrInstanceId{ get; set; }
 
         /// <summary>
         /// 备机可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
@@ -48,49 +46,49 @@ namespace TencentCloud.Sqlserver.V20180328.Models
         /// DR_OFFLINE-备机已下线
         /// DR_FAIL_OVER-备机只读故障转移中
         /// </summary>
-        [JsonProperty("SlaveStatus")]
+        [Newtonsoft.Json.JsonProperty("SlaveStatus")]
         public string SlaveStatus{ get; set; }
 
         /// <summary>
         /// 备机可读状态，enable-已开启，disable-已关闭
         /// </summary>
-        [JsonProperty("ReadableStatus")]
+        [Newtonsoft.Json.JsonProperty("ReadableStatus")]
         public string ReadableStatus{ get; set; }
 
         /// <summary>
         /// 备机只读vip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 备机只读端口
         /// </summary>
-        [JsonProperty("VPort")]
+        [Newtonsoft.Json.JsonProperty("VPort")]
         public long? VPort{ get; set; }
 
         /// <summary>
         /// 备机所在私有网络ID
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 备机所在私有网络子网ID
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// 备机只读权重
         /// </summary>
-        [JsonProperty("RoWeight")]
+        [Newtonsoft.Json.JsonProperty("RoWeight")]
         public ulong? RoWeight{ get; set; }
 
         /// <summary>
         /// 备机只读模式，BalancedReadOnly-多备一读模式，SingleReadOnly-一备一读模式
         /// </summary>
-        [JsonProperty("ReadMode")]
+        [Newtonsoft.Json.JsonProperty("ReadMode")]
         public string ReadMode{ get; set; }
 
 

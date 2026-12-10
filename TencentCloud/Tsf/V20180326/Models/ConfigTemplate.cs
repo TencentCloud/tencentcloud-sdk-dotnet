@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigTemplate : AbstractModel
+    public class ConfigTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置模板Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ConfigTemplateId")]
         public string ConfigTemplateId{ get; set; }
 
         /// <summary>
         /// 配置模板名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigTemplateName")]
+        [Newtonsoft.Json.JsonProperty("ConfigTemplateName")]
         public string ConfigTemplateName{ get; set; }
 
         /// <summary>
         /// 配置模板描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigTemplateDesc")]
+        [Newtonsoft.Json.JsonProperty("ConfigTemplateDesc")]
         public string ConfigTemplateDesc{ get; set; }
 
         /// <summary>
         /// 配置模板对应的微服务框架
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigTemplateType")]
+        [Newtonsoft.Json.JsonProperty("ConfigTemplateType")]
         public string ConfigTemplateType{ get; set; }
 
         /// <summary>
         /// 配置模板数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigTemplateValue")]
+        [Newtonsoft.Json.JsonProperty("ConfigTemplateValue")]
         public string ConfigTemplateValue{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

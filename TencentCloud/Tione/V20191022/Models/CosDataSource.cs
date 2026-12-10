@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosDataSource : AbstractModel
+    public class CosDataSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cos桶
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// cos文件key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KeyPrefix")]
+        [Newtonsoft.Json.JsonProperty("KeyPrefix")]
         public string KeyPrefix{ get; set; }
 
         /// <summary>
         /// 分布式数据下载方式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataDistributionType")]
+        [Newtonsoft.Json.JsonProperty("DataDistributionType")]
         public string DataDistributionType{ get; set; }
 
         /// <summary>
         /// 数据类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public string DataType{ get; set; }
 
 

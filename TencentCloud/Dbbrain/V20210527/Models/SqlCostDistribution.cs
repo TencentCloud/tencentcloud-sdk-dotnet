@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SqlCostDistribution : AbstractModel
+    public class SqlCostDistribution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// sql条数。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 分段耗时下边界，单位是秒。
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public float? From{ get; set; }
 
         /// <summary>
         /// 分段耗时上边界，单位是秒。
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public float? To{ get; set; }
 
         /// <summary>
         /// 耗时占比。单位（%）
         /// </summary>
-        [JsonProperty("Ratio")]
+        [Newtonsoft.Json.JsonProperty("Ratio")]
         public float? Ratio{ get; set; }
 
 

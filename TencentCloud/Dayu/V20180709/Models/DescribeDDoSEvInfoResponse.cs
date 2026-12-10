@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDDoSEvInfoResponse : AbstractModel
+    public class DescribeDDoSEvInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大禹子产品代号（bgpip表示高防IP；bgp表示独享包；bgp-multip表示共享包；net表示高防IP专业版）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 资源的IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 攻击开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 攻击结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// TCP报文攻击包数
         /// </summary>
-        [JsonProperty("TcpPacketSum")]
+        [Newtonsoft.Json.JsonProperty("TcpPacketSum")]
         public ulong? TcpPacketSum{ get; set; }
 
         /// <summary>
         /// TCP报文攻击流量，单位KB
         /// </summary>
-        [JsonProperty("TcpKBSum")]
+        [Newtonsoft.Json.JsonProperty("TcpKBSum")]
         public ulong? TcpKBSum{ get; set; }
 
         /// <summary>
         /// UDP报文攻击包数
         /// </summary>
-        [JsonProperty("UdpPacketSum")]
+        [Newtonsoft.Json.JsonProperty("UdpPacketSum")]
         public ulong? UdpPacketSum{ get; set; }
 
         /// <summary>
         /// UDP报文攻击流量，单位KB
         /// </summary>
-        [JsonProperty("UdpKBSum")]
+        [Newtonsoft.Json.JsonProperty("UdpKBSum")]
         public ulong? UdpKBSum{ get; set; }
 
         /// <summary>
         /// ICMP报文攻击包数
         /// </summary>
-        [JsonProperty("IcmpPacketSum")]
+        [Newtonsoft.Json.JsonProperty("IcmpPacketSum")]
         public ulong? IcmpPacketSum{ get; set; }
 
         /// <summary>
         /// ICMP报文攻击流量，单位KB
         /// </summary>
-        [JsonProperty("IcmpKBSum")]
+        [Newtonsoft.Json.JsonProperty("IcmpKBSum")]
         public ulong? IcmpKBSum{ get; set; }
 
         /// <summary>
         /// 其他报文攻击包数
         /// </summary>
-        [JsonProperty("OtherPacketSum")]
+        [Newtonsoft.Json.JsonProperty("OtherPacketSum")]
         public ulong? OtherPacketSum{ get; set; }
 
         /// <summary>
         /// 其他报文攻击流量，单位KB
         /// </summary>
-        [JsonProperty("OtherKBSum")]
+        [Newtonsoft.Json.JsonProperty("OtherKBSum")]
         public ulong? OtherKBSum{ get; set; }
 
         /// <summary>
         /// 累计攻击流量，单位KB
         /// </summary>
-        [JsonProperty("TotalTraffic")]
+        [Newtonsoft.Json.JsonProperty("TotalTraffic")]
         public ulong? TotalTraffic{ get; set; }
 
         /// <summary>
         /// 攻击流量带宽峰值
         /// </summary>
-        [JsonProperty("Mbps")]
+        [Newtonsoft.Json.JsonProperty("Mbps")]
         public ulong? Mbps{ get; set; }
 
         /// <summary>
         /// 攻击包速率峰值
         /// </summary>
-        [JsonProperty("Pps")]
+        [Newtonsoft.Json.JsonProperty("Pps")]
         public ulong? Pps{ get; set; }
 
         /// <summary>
         /// PCAP文件下载链接
         /// </summary>
-        [JsonProperty("PcapUrl")]
+        [Newtonsoft.Json.JsonProperty("PcapUrl")]
         public string[] PcapUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

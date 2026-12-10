@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEKSClusterCredentialResponse : AbstractModel
+    public class DescribeEKSClusterCredentialResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群的接入地址信息
         /// </summary>
-        [JsonProperty("Addresses")]
+        [Newtonsoft.Json.JsonProperty("Addresses")]
         public IPAddress[] Addresses{ get; set; }
 
         /// <summary>
         /// 集群的认证信息（token只有请求是主账号才返回，子账户请使用返回的kubeconfig）
         /// </summary>
-        [JsonProperty("Credential")]
+        [Newtonsoft.Json.JsonProperty("Credential")]
         public ClusterCredential Credential{ get; set; }
 
         /// <summary>
         /// 集群的公网访问信息
         /// </summary>
-        [JsonProperty("PublicLB")]
+        [Newtonsoft.Json.JsonProperty("PublicLB")]
         public ClusterPublicLB PublicLB{ get; set; }
 
         /// <summary>
         /// 集群的内网访问信息
         /// </summary>
-        [JsonProperty("InternalLB")]
+        [Newtonsoft.Json.JsonProperty("InternalLB")]
         public ClusterInternalLB InternalLB{ get; set; }
 
         /// <summary>
         /// 标记是否新的内外网功能
         /// </summary>
-        [JsonProperty("ProxyLB")]
+        [Newtonsoft.Json.JsonProperty("ProxyLB")]
         public bool? ProxyLB{ get; set; }
 
         /// <summary>
         /// 连接用户集群k8s 的Config
         /// </summary>
-        [JsonProperty("Kubeconfig")]
+        [Newtonsoft.Json.JsonProperty("Kubeconfig")]
         public string Kubeconfig{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

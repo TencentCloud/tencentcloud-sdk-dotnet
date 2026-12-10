@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsyncTTSTextSegment : AbstractModel
+    public class AsyncTTSTextSegment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分段文本</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyL4ListenerRequest : AbstractModel
+    public class ModifyL4ListenerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID，可通过接口DescribeLoadBalancers查询。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 四层监听器ID。可通过接口DescribeL4Listeners查询。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 四层监听器名称。
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// 会话保持时间，单位：秒。可选值：900~3600。
         /// </summary>
-        [JsonProperty("SessionExpire")]
+        [Newtonsoft.Json.JsonProperty("SessionExpire")]
         public long? SessionExpire{ get; set; }
 
         /// <summary>
         /// 是否开启健康检查：1（开启）、0（关闭）。默认值0，表示关闭。
         /// </summary>
-        [JsonProperty("HealthSwitch")]
+        [Newtonsoft.Json.JsonProperty("HealthSwitch")]
         public long? HealthSwitch{ get; set; }
 
         /// <summary>
         /// 健康检查的响应超时时间，可选值：2-60，默认值：2，单位:秒。<br><font color="red">响应超时时间要小于检查间隔时间。</font>
         /// </summary>
-        [JsonProperty("TimeOut")]
+        [Newtonsoft.Json.JsonProperty("TimeOut")]
         public long? TimeOut{ get; set; }
 
         /// <summary>
         /// 健康检查间隔，默认值：5，可选值：5-300，单位：秒。
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public long? IntervalTime{ get; set; }
 
         /// <summary>
         /// 健康阈值，默认值：3，表示当连续探测三次健康则表示该转发正常，可选值：2-10，单位：次。
         /// </summary>
-        [JsonProperty("HealthNum")]
+        [Newtonsoft.Json.JsonProperty("HealthNum")]
         public long? HealthNum{ get; set; }
 
         /// <summary>
         /// 不健康阈值，默认值：3，表示当连续探测三次不健康则表示该转发不正常，可选值：2-10，单位：次。
         /// </summary>
-        [JsonProperty("UnhealthNum")]
+        [Newtonsoft.Json.JsonProperty("UnhealthNum")]
         public long? UnhealthNum{ get; set; }
 
         /// <summary>
         /// 监听器最大带宽值，用于计费模式为固定带宽计费。可选值：0-1000，单位：Mbps。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// 是否开启自定义健康检查：1（开启）、0（关闭）。默认值0，表示关闭。（该字段在健康检查开启的情况下才生效）
         /// </summary>
-        [JsonProperty("CustomHealthSwitch")]
+        [Newtonsoft.Json.JsonProperty("CustomHealthSwitch")]
         public long? CustomHealthSwitch{ get; set; }
 
         /// <summary>
         /// 自定义健康探测内容类型，可选值：text（文本）、hexadecimal（十六进制）。
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
         /// <summary>
         /// 探测内容类型为文本方式时，针对请求文本中换行替换方式。可选值：1（替换为LF）、2（替换为CR）、3（替换为LF+CR）。
         /// </summary>
-        [JsonProperty("LineSeparatorType")]
+        [Newtonsoft.Json.JsonProperty("LineSeparatorType")]
         public long? LineSeparatorType{ get; set; }
 
         /// <summary>
         /// 自定义探测请求内容。
         /// </summary>
-        [JsonProperty("HealthRequest")]
+        [Newtonsoft.Json.JsonProperty("HealthRequest")]
         public string HealthRequest{ get; set; }
 
         /// <summary>
         /// 自定义探测返回内容。
         /// </summary>
-        [JsonProperty("HealthResponse")]
+        [Newtonsoft.Json.JsonProperty("HealthResponse")]
         public string HealthResponse{ get; set; }
 
         /// <summary>
         /// 是否开启toa。可选值：0（关闭）、1（开启），默认关闭。（该字段在负载均衡为fullnat类型下才生效）
         /// </summary>
-        [JsonProperty("ToaFlag")]
+        [Newtonsoft.Json.JsonProperty("ToaFlag")]
         public long? ToaFlag{ get; set; }
 
         /// <summary>
         /// 四层调度方式。wrr，wlc。
         /// </summary>
-        [JsonProperty("BalanceMode")]
+        [Newtonsoft.Json.JsonProperty("BalanceMode")]
         public string BalanceMode{ get; set; }
 
 

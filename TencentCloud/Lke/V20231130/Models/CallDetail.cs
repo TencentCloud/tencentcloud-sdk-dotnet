@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallDetail : AbstractModel
+    public class CallDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关联ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 调用时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CallTime")]
+        [Newtonsoft.Json.JsonProperty("CallTime")]
         public string CallTime{ get; set; }
 
         /// <summary>
         /// 总token消耗
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalTokenUsage")]
+        [Newtonsoft.Json.JsonProperty("TotalTokenUsage")]
         public float? TotalTokenUsage{ get; set; }
 
         /// <summary>
         /// 输入token消耗
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputTokenUsage")]
+        [Newtonsoft.Json.JsonProperty("InputTokenUsage")]
         public float? InputTokenUsage{ get; set; }
 
         /// <summary>
         /// 输出token消耗
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputTokenUsage")]
+        [Newtonsoft.Json.JsonProperty("OutputTokenUsage")]
         public float? OutputTokenUsage{ get; set; }
 
         /// <summary>
         /// 搜索服务调用次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SearchUsage")]
+        [Newtonsoft.Json.JsonProperty("SearchUsage")]
         public ulong? SearchUsage{ get; set; }
 
         /// <summary>
         /// 模型名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 调用类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CallType")]
+        [Newtonsoft.Json.JsonProperty("CallType")]
         public string CallType{ get; set; }
 
         /// <summary>
         /// 账号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UinAccount")]
+        [Newtonsoft.Json.JsonProperty("UinAccount")]
         public string UinAccount{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 总消耗页数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageUsage")]
+        [Newtonsoft.Json.JsonProperty("PageUsage")]
         public ulong? PageUsage{ get; set; }
 
         /// <summary>
         /// 筛选子场景
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubScene")]
+        [Newtonsoft.Json.JsonProperty("SubScene")]
         public string SubScene{ get; set; }
 
         /// <summary>
         /// 账单明细对应的自定义tag
         /// </summary>
-        [JsonProperty("BillingTag")]
+        [Newtonsoft.Json.JsonProperty("BillingTag")]
         public string BillingTag{ get; set; }
 
 

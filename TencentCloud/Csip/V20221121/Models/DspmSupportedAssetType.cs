@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmSupportedAssetType : AbstractModel
+    public class DspmSupportedAssetType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品名（用于查询）</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>地域列表</p>
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public RegionConfig[] Regions{ get; set; }
 
         /// <summary>
         /// <p>产品名-用于展示</p>
         /// </summary>
-        [JsonProperty("ProductDisplayName")]
+        [Newtonsoft.Json.JsonProperty("ProductDisplayName")]
         public string ProductDisplayName{ get; set; }
 
         /// <summary>
         /// <p>产品组名</p>
         /// </summary>
-        [JsonProperty("ProductGroup")]
+        [Newtonsoft.Json.JsonProperty("ProductGroup")]
         public string ProductGroup{ get; set; }
 
         /// <summary>
         /// <p>给定资产类型的资产实例总数</p>
         /// </summary>
-        [JsonProperty("AssetTotal")]
+        [Newtonsoft.Json.JsonProperty("AssetTotal")]
         public long? AssetTotal{ get; set; }
 
 

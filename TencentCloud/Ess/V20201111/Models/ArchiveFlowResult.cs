@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ArchiveFlowResult : AbstractModel
+    public class ArchiveFlowResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>归档合同id</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// <p>合同处理结果</p><p>枚举值：</p><ul><li>0： 成功</li><li>1： 失败</li></ul>
         /// </summary>
-        [JsonProperty("ArchiveFlowStatus")]
+        [Newtonsoft.Json.JsonProperty("ArchiveFlowStatus")]
         public long? ArchiveFlowStatus{ get; set; }
 
         /// <summary>
         /// <p>业务自定义id</p>
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
         /// <summary>
         /// <p>资源ID列表</p>
         /// </summary>
-        [JsonProperty("ResourceIdList")]
+        [Newtonsoft.Json.JsonProperty("ResourceIdList")]
         public string[] ResourceIdList{ get; set; }
 
         /// <summary>
         /// <p>错误信息</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

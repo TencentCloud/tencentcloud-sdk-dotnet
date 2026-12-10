@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpcPeerConnectionRequest : AbstractModel
+    public class ModifyVpcPeerConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 黑石对等连接唯一ID
         /// </summary>
-        [JsonProperty("VpcPeerConnectionId")]
+        [Newtonsoft.Json.JsonProperty("VpcPeerConnectionId")]
         public string VpcPeerConnectionId{ get; set; }
 
         /// <summary>
         /// 对等连接带宽
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// 对等连接名称
         /// </summary>
-        [JsonProperty("VpcPeerConnectionName")]
+        [Newtonsoft.Json.JsonProperty("VpcPeerConnectionName")]
         public string VpcPeerConnectionName{ get; set; }
 
 

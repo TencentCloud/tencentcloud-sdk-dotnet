@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchModifyOpsOwnersRequest : AbstractModel
+    public class BatchModifyOpsOwnersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要更新责任人的TaskId数组
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string[] TaskIdList{ get; set; }
 
         /// <summary>
         /// 需要更新的责任人userId信息，多个责任人用;连接
         /// </summary>
-        [JsonProperty("Owners")]
+        [Newtonsoft.Json.JsonProperty("Owners")]
         public string Owners{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

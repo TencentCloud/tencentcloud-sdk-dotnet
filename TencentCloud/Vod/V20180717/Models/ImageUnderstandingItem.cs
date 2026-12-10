@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageUnderstandingItem : AbstractModel
+    public class ImageUnderstandingItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板id。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// 任务输出文件。
         /// </summary>
-        [JsonProperty("OutputFile")]
+        [Newtonsoft.Json.JsonProperty("OutputFile")]
         public MPSOutputFileInfo[] OutputFile{ get; set; }
 
 

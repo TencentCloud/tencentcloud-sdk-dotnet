@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateGroup : AbstractModel
+    public class TemplateGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 经验库动作ID
         /// </summary>
-        [JsonProperty("TemplateGroupId")]
+        [Newtonsoft.Json.JsonProperty("TemplateGroupId")]
         public long? TemplateGroupId{ get; set; }
 
         /// <summary>
         /// 经验库动作分组动作列表
         /// </summary>
-        [JsonProperty("TemplateGroupActions")]
+        [Newtonsoft.Json.JsonProperty("TemplateGroupActions")]
         public TemplateGroupAction[] TemplateGroupActions{ get; set; }
 
         /// <summary>
         /// 分组标题
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 分组描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 分组顺序
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// 执行模式。1 --- 顺序执行，2 --- 阶段执行
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// 对象类型ID
         /// </summary>
-        [JsonProperty("ObjectTypeId")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeId")]
         public long? ObjectTypeId{ get; set; }
 
         /// <summary>
         /// 分组创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 分组更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

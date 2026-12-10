@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTransparentDataEncryptionStatusResponse : AbstractModel
+    public class DescribeTransparentDataEncryptionStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,20 +27,20 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - close：未开启。
         /// - open：已开启。
         /// </summary>
-        [JsonProperty("TransparentDataEncryptionStatus")]
+        [Newtonsoft.Json.JsonProperty("TransparentDataEncryptionStatus")]
         public string TransparentDataEncryptionStatus{ get; set; }
 
         /// <summary>
         /// 已绑定的密钥列表，如未绑定，返回null。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KeyInfoList")]
+        [Newtonsoft.Json.JsonProperty("KeyInfoList")]
         public KMSInfoDetail[] KeyInfoList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

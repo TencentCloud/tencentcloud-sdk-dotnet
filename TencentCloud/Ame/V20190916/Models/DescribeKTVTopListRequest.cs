@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKTVTopListRequest : AbstractModel
+    public class DescribeKTVTopListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 榜单类型。默认Hot
         /// <li> Hot, 热歌榜。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Ame.V20190916.Models
         /// <li> Week, 周榜。</li>
         /// <li> Month, 月榜。</li>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public string Period{ get; set; }
 
 

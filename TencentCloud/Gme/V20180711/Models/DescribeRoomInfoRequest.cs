@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRoomInfoRequest : AbstractModel
+    public class DescribeRoomInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用ID，登录<a href="https://console.cloud.tencent.com/gamegme">控制台 - 服务管理</a>创建应用得到的AppID</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>房间号列表，最大不能超过10个（RoomIds、StrRoomIds必须填一个）</p>
         /// </summary>
-        [JsonProperty("RoomIds")]
+        [Newtonsoft.Json.JsonProperty("RoomIds")]
         public ulong?[] RoomIds{ get; set; }
 
         /// <summary>
         /// <p>字符串类型房间号列表，最大不能超过10个（RoomIds、StrRoomIds必须填一个）</p>
         /// </summary>
-        [JsonProperty("StrRoomIds")]
+        [Newtonsoft.Json.JsonProperty("StrRoomIds")]
         public string[] StrRoomIds{ get; set; }
 
 

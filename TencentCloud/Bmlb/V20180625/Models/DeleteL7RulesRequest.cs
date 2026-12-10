@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteL7RulesRequest : AbstractModel
+    public class DeleteL7RulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID，可通过接口DescribeLoadBalancers查询。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 七层监听器实例ID，可通过接口DescribeL7Listeners查询。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 转发域名实例ID，可通过接口DescribeL7Rules查询。
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// 转发路径实例ID列表，可通过接口DescribeL7Rules查询。
         /// </summary>
-        [JsonProperty("LocationIds")]
+        [Newtonsoft.Json.JsonProperty("LocationIds")]
         public string[] LocationIds{ get; set; }
 
 

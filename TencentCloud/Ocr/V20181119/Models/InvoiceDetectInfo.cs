@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvoiceDetectInfo : AbstractModel
+    public class InvoiceDetectInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别出的图片在混贴票据图片中的旋转角度。
         /// </summary>
-        [JsonProperty("Angle")]
+        [Newtonsoft.Json.JsonProperty("Angle")]
         public float? Angle{ get; set; }
 
         /// <summary>
@@ -49,20 +47,20 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 13：过路过桥费发票
         /// 14：购物小票
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 识别出的图片在混贴票据图片中的位置信息。与Angel结合可以得出原图位置，组成RotatedRect((X+0.5\*Width,Y+0.5\*Height), (Width, Height), Angle)，详情可参考OpenCV文档。
         /// </summary>
-        [JsonProperty("Rect")]
+        [Newtonsoft.Json.JsonProperty("Rect")]
         public Rect Rect{ get; set; }
 
         /// <summary>
         /// 入参 ReturnImage 为 True 时返回 Base64 编码后的图片。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
 

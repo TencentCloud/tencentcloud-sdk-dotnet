@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePluginRequest : AbstractModel
+    public class DescribePluginRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>插件id</p>
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// <p>当前空间id</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>获取指定字段</p>
         /// </summary>
-        [JsonProperty("FieldMask")]
+        [Newtonsoft.Json.JsonProperty("FieldMask")]
         public FieldMask FieldMask{ get; set; }
 
         /// <summary>
         /// <p>插件展示场景。不传或取 0 时不限定场景。</p><p>枚举值：</p><ul><li>0：不限定场景</li><li>1：Agent 模式</li><li>2：工作流</li><li>3：智能工作台</li></ul>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public long? Module{ get; set; }
 
 

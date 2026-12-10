@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EipOutConfig : AbstractModel
+    public class EipOutConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否固定 EIP</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EipFixed")]
+        [Newtonsoft.Json.JsonProperty("EipFixed")]
         public string EipFixed{ get; set; }
 
         /// <summary>
         /// <p>EIP 列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Eips")]
+        [Newtonsoft.Json.JsonProperty("Eips")]
         public string[] Eips{ get; set; }
 
 

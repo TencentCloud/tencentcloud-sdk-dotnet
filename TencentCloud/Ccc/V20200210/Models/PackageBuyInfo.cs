@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackageBuyInfo : AbstractModel
+    public class PackageBuyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 套餐包Id
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// 套餐包类型，0-外呼套餐包|1-400呼入套餐包
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 套餐包总量
         /// </summary>
-        [JsonProperty("CapacitySize")]
+        [Newtonsoft.Json.JsonProperty("CapacitySize")]
         public long? CapacitySize{ get; set; }
 
         /// <summary>
         /// 套餐包剩余量
         /// </summary>
-        [JsonProperty("CapacityRemain")]
+        [Newtonsoft.Json.JsonProperty("CapacityRemain")]
         public long? CapacityRemain{ get; set; }
 
         /// <summary>
         /// 购买时间戳
         /// </summary>
-        [JsonProperty("BuyTime")]
+        [Newtonsoft.Json.JsonProperty("BuyTime")]
         public long? BuyTime{ get; set; }
 
         /// <summary>
         /// 截止时间戳
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

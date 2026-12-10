@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogResObject : AbstractModel
+    public class LogResObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 获取更多检索结果的游标
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// 搜索结果是否已经全部返回
         /// </summary>
-        [JsonProperty("ListOver")]
+        [Newtonsoft.Json.JsonProperty("ListOver")]
         public bool? ListOver{ get; set; }
 
         /// <summary>
         /// 日志内容信息
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public LogObject[] Results{ get; set; }
 
         /// <summary>
         /// 日志聚合结果
         /// </summary>
-        [JsonProperty("AnalysisRecords")]
+        [Newtonsoft.Json.JsonProperty("AnalysisRecords")]
         public string[] AnalysisRecords{ get; set; }
 
 

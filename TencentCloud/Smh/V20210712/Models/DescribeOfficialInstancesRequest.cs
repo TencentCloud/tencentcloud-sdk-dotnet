@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOfficialInstancesRequest : AbstractModel
+    public class DescribeOfficialInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否查询实例绑定的超级管理员账号，默认值为 false。
         /// </summary>
-        [JsonProperty("SuperAdminAccount")]
+        [Newtonsoft.Json.JsonProperty("SuperAdminAccount")]
         public bool? SuperAdminAccount{ get; set; }
 
         /// <summary>
         /// 按照一个或者多个实例 ID 查询，每次请求的上限为 100 个。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 页码，整型，配合 PageSize 使用，默认值为 1。
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页数目，整型，配合 PageNumber 使用，默认值为 20，最大值为 100。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 对指定列进行排序
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 排序方式
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
         /// <summary>
         /// 续费管理筛选类型
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public ulong? AutoRenew{ get; set; }
 
         /// <summary>
         /// 超级管理管理员账号是否绑定了手机号
         /// </summary>
-        [JsonProperty("BindPhone")]
+        [Newtonsoft.Json.JsonProperty("BindPhone")]
         public bool? BindPhone{ get; set; }
 
 

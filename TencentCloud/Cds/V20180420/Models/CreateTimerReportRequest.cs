@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cds.V20180420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTimerReportRequest : AbstractModel
+    public class CreateTimerReportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务名称 不变更为&quot;&quot;</p>
         /// </summary>
-        [JsonProperty("TplName")]
+        [Newtonsoft.Json.JsonProperty("TplName")]
         public string TplName{ get; set; }
 
         /// <summary>
         /// <p>执行日期 重复周期为天：无意义周：星期几1-7月每月几号 1-31</p>
         /// </summary>
-        [JsonProperty("CntTime")]
+        [Newtonsoft.Json.JsonProperty("CntTime")]
         public long? CntTime{ get; set; }
 
         /// <summary>
         /// <p>重复周期</p>
         /// </summary>
-        [JsonProperty("CntCycle")]
+        [Newtonsoft.Json.JsonProperty("CntCycle")]
         public long? CntCycle{ get; set; }
 
         /// <summary>
         /// <p>发送目标</p>
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public string Receivers{ get; set; }
 
         /// <summary>
         /// <p>时间范围 1:24小时 7:近一周 30:近30天 90:近90天 180:近180天 不变更为0</p>
         /// </summary>
-        [JsonProperty("CntDay")]
+        [Newtonsoft.Json.JsonProperty("CntDay")]
         public long? CntDay{ get; set; }
 
         /// <summary>
         /// <p>执行时间 格式15:04 到分钟</p>
         /// </summary>
-        [JsonProperty("CntDate")]
+        [Newtonsoft.Json.JsonProperty("CntDate")]
         public string CntDate{ get; set; }
 
         /// <summary>
         /// <p>报告说明</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>模板Id</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// <p>报表类型</p>
         /// </summary>
-        [JsonProperty("ReportType")]
+        [Newtonsoft.Json.JsonProperty("ReportType")]
         public long? ReportType{ get; set; }
 
         /// <summary>
         /// <p>关联的资产数组</p>
         /// </summary>
-        [JsonProperty("AssetsId")]
+        [Newtonsoft.Json.JsonProperty("AssetsId")]
         public long?[] AssetsId{ get; set; }
 
         /// <summary>
         /// <p>报表通知 1关闭 2开启 不变更为0</p>
         /// </summary>
-        [JsonProperty("Notification")]
+        [Newtonsoft.Json.JsonProperty("Notification")]
         public long? Notification{ get; set; }
 
         /// <summary>
         /// <p>任务起停 1:关闭 2:开启 单次报表默认为2</p>
         /// </summary>
-        [JsonProperty("MissionStart")]
+        [Newtonsoft.Json.JsonProperty("MissionStart")]
         public long? MissionStart{ get; set; }
 
 

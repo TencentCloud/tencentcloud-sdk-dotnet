@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTableRequest : AbstractModel
+    public class DescribeTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表名
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// FlecDB实例ID
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// 云开发环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// MongoDB连接器配置
         /// </summary>
-        [JsonProperty("MongoConnector")]
+        [Newtonsoft.Json.JsonProperty("MongoConnector")]
         public MongoConnector MongoConnector{ get; set; }
 
 

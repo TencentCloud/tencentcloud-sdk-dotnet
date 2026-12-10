@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedDependencyConfig : AbstractModel
+    public class AdvancedDependencyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 逻辑运算符号OR / AND
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 任务运行条件规则列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public TaskRunConditionRule[] Conditions{ get; set; }
 
 

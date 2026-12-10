@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLocalBinlogConfigRequest : AbstractModel
+    public class ModifyLocalBinlogConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，格式如：cdb-c1nl9rpv。与云数据库控制台页面中显示的实例 ID 相同。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// 3. 单节点云盘实例的本地 binlog 保留时长（小时）默认为120，范围：0 - 168。
         /// 4. 若双节点实例、三节点实例下无灾备实例，则该主实例的本地 binlog 保留时长（小时）范围是：6 - 168；若双节点实例、三节点实例下有灾备实例，或者要为双节点实例、三节点实例添加灾备实例，为避免同步异常，该主实例的本地 binlog 保留时长（小时）不能设置低于120小时，范围是：120 - 168。
         /// </summary>
-        [JsonProperty("SaveHours")]
+        [Newtonsoft.Json.JsonProperty("SaveHours")]
         public long? SaveHours{ get; set; }
 
         /// <summary>
         /// 本地 binlog 空间使用率，可取值范围：[30,50]。
         /// </summary>
-        [JsonProperty("MaxUsage")]
+        [Newtonsoft.Json.JsonProperty("MaxUsage")]
         public long? MaxUsage{ get; set; }
 
 

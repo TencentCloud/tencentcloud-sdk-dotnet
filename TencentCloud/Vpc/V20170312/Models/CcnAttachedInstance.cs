@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnAttachedInstance : AbstractModel
+    public class CcnAttachedInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云联网实例ID。</p>
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// <p>关联实例类型：</p><li><code>VPC</code>：私有网络</li><li><code>DIRECTCONNECT</code>：专线网关</li><li><code>BMVPC</code>：黑石私有网络</li>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>关联实例ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>关联实例名称。</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>关联实例所属大区，例如：ap-guangzhou。</p>
         /// </summary>
-        [JsonProperty("InstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
         public string InstanceRegion{ get; set; }
 
         /// <summary>
         /// <p>关联实例所属UIN（根账号）。</p>
         /// </summary>
-        [JsonProperty("InstanceUin")]
+        [Newtonsoft.Json.JsonProperty("InstanceUin")]
         public string InstanceUin{ get; set; }
 
         /// <summary>
         /// <p>关联实例CIDR。</p>
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string[] CidrBlock{ get; set; }
 
         /// <summary>
         /// <p>关联实例状态：</p><li><code>PENDING</code>：申请中</li><li><code>ACTIVE</code>：已连接</li><li><code>EXPIRED</code>：已过期</li><li><code>REJECTED</code>：已拒绝</li><li><code>DELETED</code>：已删除</li><li><code>FAILED</code>：失败的（2小时后将异步强制解关联）</li><li><code>ATTACHING</code>：关联中</li><li><code>DETACHING</code>：解关联中</li><li><code>DETACHFAILED</code>：解关联失败（2小时后将异步强制解关联）</li>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>关联时间。</p>
         /// </summary>
-        [JsonProperty("AttachedTime")]
+        [Newtonsoft.Json.JsonProperty("AttachedTime")]
         public string AttachedTime{ get; set; }
 
         /// <summary>
         /// <p>云联网所属UIN（根账号）。</p>
         /// </summary>
-        [JsonProperty("CcnUin")]
+        [Newtonsoft.Json.JsonProperty("CcnUin")]
         public string CcnUin{ get; set; }
 
         /// <summary>
         /// <p>关联实例所属的大地域，如: CHINA_MAINLAND</p>
         /// </summary>
-        [JsonProperty("InstanceArea")]
+        [Newtonsoft.Json.JsonProperty("InstanceArea")]
         public string InstanceArea{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>路由表ID</p>
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// <p>路由表名称</p>
         /// </summary>
-        [JsonProperty("RouteTableName")]
+        [Newtonsoft.Json.JsonProperty("RouteTableName")]
         public string RouteTableName{ get; set; }
 
         /// <summary>
         /// <p>别名类型</p>
         /// </summary>
-        [JsonProperty("AliasType")]
+        [Newtonsoft.Json.JsonProperty("AliasType")]
         public string AliasType{ get; set; }
 
         /// <summary>
         /// <p>别名ID</p>
         /// </summary>
-        [JsonProperty("AliasInstanceId")]
+        [Newtonsoft.Json.JsonProperty("AliasInstanceId")]
         public string AliasInstanceId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAttackDownloadRecordRequest : AbstractModel
+    public class DeleteAttackDownloadRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 下载任务记录唯一标记
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

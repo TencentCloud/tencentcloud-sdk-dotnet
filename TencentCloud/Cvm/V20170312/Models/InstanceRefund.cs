@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceRefund : AbstractModel
+    public class InstanceRefund : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 退款数额。
         /// </summary>
-        [JsonProperty("Refunds")]
+        [Newtonsoft.Json.JsonProperty("Refunds")]
         public float? Refunds{ get; set; }
 
         /// <summary>
         /// 退款详情。
         /// </summary>
-        [JsonProperty("PriceDetail")]
+        [Newtonsoft.Json.JsonProperty("PriceDetail")]
         public string PriceDetail{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIncrementalMigrationRequest : AbstractModel
+    public class ModifyIncrementalMigrationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导入目标实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 备份导入任务ID，由CreateBackupMigration接口返回
         /// </summary>
-        [JsonProperty("BackupMigrationId")]
+        [Newtonsoft.Json.JsonProperty("BackupMigrationId")]
         public string BackupMigrationId{ get; set; }
 
         /// <summary>
         /// 增量导入任务ID，由CreateIncrementalMigration接口返回
         /// </summary>
-        [JsonProperty("IncrementalMigrationId")]
+        [Newtonsoft.Json.JsonProperty("IncrementalMigrationId")]
         public string IncrementalMigrationId{ get; set; }
 
         /// <summary>
         /// 是否需要恢复，NO-不需要，YES-需要，默认不修改增量备份导入任务是否需要恢复的属性。
         /// </summary>
-        [JsonProperty("IsRecovery")]
+        [Newtonsoft.Json.JsonProperty("IsRecovery")]
         public string IsRecovery{ get; set; }
 
         /// <summary>
         /// UploadType是COS_URL时这里时URL，COS_UPLOAD这里填备份文件的名字；只支持1个备份文件，但1个备份文件内可包含多个库
         /// </summary>
-        [JsonProperty("BackupFiles")]
+        [Newtonsoft.Json.JsonProperty("BackupFiles")]
         public string[] BackupFiles{ get; set; }
 
 

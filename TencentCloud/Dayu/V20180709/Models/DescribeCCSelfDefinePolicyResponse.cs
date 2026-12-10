@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCCSelfDefinePolicyResponse : AbstractModel
+    public class DescribeCCSelfDefinePolicyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义规则总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 策略列表
         /// </summary>
-        [JsonProperty("Policys")]
+        [Newtonsoft.Json.JsonProperty("Policys")]
         public CCPolicy[] Policys{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

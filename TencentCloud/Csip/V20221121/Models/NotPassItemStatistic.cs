@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotPassItemStatistic : AbstractModel
+    public class NotPassItemStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略类型。取值：SYSTEM（系统策略）、SELF（自定义策略）。
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// 策略 ID。SYSTEM 策略为 0。
         /// </summary>
-        [JsonProperty("PolicyID")]
+        [Newtonsoft.Json.JsonProperty("PolicyID")]
         public ulong? PolicyID{ get; set; }
 
         /// <summary>
         /// 父分类 ID。SELF 策略为 0。
         /// </summary>
-        [JsonProperty("ParentCategoryID")]
+        [Newtonsoft.Json.JsonProperty("ParentCategoryID")]
         public ulong? ParentCategoryID{ get; set; }
 
         /// <summary>
         /// 该策略下未通过的检测项数。
         /// </summary>
-        [JsonProperty("NotPassCount")]
+        [Newtonsoft.Json.JsonProperty("NotPassCount")]
         public ulong? NotPassCount{ get; set; }
 
         /// <summary>
         /// 策略或分类名称。SYSTEM 取父分类名称，SELF 取策略名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

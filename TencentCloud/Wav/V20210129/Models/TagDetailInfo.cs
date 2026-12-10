@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagDetailInfo : AbstractModel
+    public class TagDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签名称
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 标签业务ID
         /// </summary>
-        [JsonProperty("BizTagId")]
+        [Newtonsoft.Json.JsonProperty("BizTagId")]
         public string BizTagId{ get; set; }
 
         /// <summary>
         /// 企微标签ID
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public string TagId{ get; set; }
 
         /// <summary>
         /// 标签排序的次序值，sort值大的排序靠前。有效的值范围是[0, 2^32)
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public ulong? Sort{ get; set; }
 
         /// <summary>
         /// 标签创建时间,单位为秒
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
 

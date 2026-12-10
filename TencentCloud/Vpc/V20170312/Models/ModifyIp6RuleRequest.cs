@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIp6RuleRequest : AbstractModel
+    public class ModifyIp6RuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IPV6转换实例唯一ID，形如ip6-xxxxxxxx
         /// </summary>
-        [JsonProperty("Ip6TranslatorId")]
+        [Newtonsoft.Json.JsonProperty("Ip6TranslatorId")]
         public string Ip6TranslatorId{ get; set; }
 
         /// <summary>
         /// IPV6转换规则唯一ID，形如rule6-xxxxxxxx
         /// </summary>
-        [JsonProperty("Ip6RuleId")]
+        [Newtonsoft.Json.JsonProperty("Ip6RuleId")]
         public string Ip6RuleId{ get; set; }
 
         /// <summary>
         /// IPV6转换规则修改后的名称
         /// </summary>
-        [JsonProperty("Ip6RuleName")]
+        [Newtonsoft.Json.JsonProperty("Ip6RuleName")]
         public string Ip6RuleName{ get; set; }
 
         /// <summary>
         /// IPV6转换规则修改后的IPV4地址
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// IPV6转换规则修改后的IPV4端口号
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
 

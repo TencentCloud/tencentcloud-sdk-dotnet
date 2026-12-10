@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateServiceDiscoveryRequest : AbstractModel
+    public class UpdateServiceDiscoveryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Prometheus 实例 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <li>类型是 TKE，为对应的腾讯云容器服务集群 ID</li>
         /// </summary>
-        [JsonProperty("KubeClusterId")]
+        [Newtonsoft.Json.JsonProperty("KubeClusterId")]
         public string KubeClusterId{ get; set; }
 
         /// <summary>
         /// 用户 Kubernetes 集群类型：
         /// <li> 1 = 容器服务集群(TKE) </li>
         /// </summary>
-        [JsonProperty("KubeType")]
+        [Newtonsoft.Json.JsonProperty("KubeType")]
         public long? KubeType{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li> 2 = PodMonitor</li>
         /// <li> 3 = JobMonitor</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 服务发现配置信息，YAML 格式，[具体YAML参数内容请参考](https://cloud.tencent.com/document/product/1416/55995#service-monitor)
         /// </summary>
-        [JsonProperty("Yaml")]
+        [Newtonsoft.Json.JsonProperty("Yaml")]
         public string Yaml{ get; set; }
 
 

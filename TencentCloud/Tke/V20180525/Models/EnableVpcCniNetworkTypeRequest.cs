@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableVpcCniNetworkTypeRequest : AbstractModel
+    public class EnableVpcCniNetworkTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 开启vpc-cni的模式，tke-route-eni开启的是策略路由模式，tke-direct-eni开启的是独立网卡模式
         /// </summary>
-        [JsonProperty("VpcCniType")]
+        [Newtonsoft.Json.JsonProperty("VpcCniType")]
         public string VpcCniType{ get; set; }
 
         /// <summary>
         /// 是否开启固定IP模式
         /// </summary>
-        [JsonProperty("EnableStaticIp")]
+        [Newtonsoft.Json.JsonProperty("EnableStaticIp")]
         public bool? EnableStaticIp{ get; set; }
 
         /// <summary>
         /// 使用的容器子网
         /// </summary>
-        [JsonProperty("Subnets")]
+        [Newtonsoft.Json.JsonProperty("Subnets")]
         public string[] Subnets{ get; set; }
 
         /// <summary>
         /// 在固定IP模式下，Pod销毁后退还IP的时间，传参必须大于300；不传默认IP永不销毁。
         /// </summary>
-        [JsonProperty("ExpiredSeconds")]
+        [Newtonsoft.Json.JsonProperty("ExpiredSeconds")]
         public ulong? ExpiredSeconds{ get; set; }
 
         /// <summary>
         /// 是否同步添加 vpc 网段到 ip-masq-agent-config 的 NonMasqueradeCIDRs 字段，默认 false 会同步添加
         /// </summary>
-        [JsonProperty("SkipAddingNonMasqueradeCIDRs")]
+        [Newtonsoft.Json.JsonProperty("SkipAddingNonMasqueradeCIDRs")]
         public bool? SkipAddingNonMasqueradeCIDRs{ get; set; }
 
 

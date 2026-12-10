@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClbObject : AbstractModel
+    public class ClbObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>对象ID</p>
         /// </summary>
-        [JsonProperty("ObjectId")]
+        [Newtonsoft.Json.JsonProperty("ObjectId")]
         public string ObjectId{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>精准域名列表</p>
         /// </summary>
-        [JsonProperty("PreciseDomains")]
+        [Newtonsoft.Json.JsonProperty("PreciseDomains")]
         public string[] PreciseDomains{ get; set; }
 
         /// <summary>
         /// <p>WAF功能开关状态，0关闭1开启</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>WAF日志开关状态，0关闭1开启</p>
         /// </summary>
-        [JsonProperty("ClsStatus")]
+        [Newtonsoft.Json.JsonProperty("ClsStatus")]
         public long? ClsStatus{ get; set; }
 
         /// <summary>
         /// <p>CLB对象对应的虚拟域名</p>
         /// </summary>
-        [JsonProperty("VirtualDomain")]
+        [Newtonsoft.Json.JsonProperty("VirtualDomain")]
         public string VirtualDomain{ get; set; }
 
         /// <summary>
         /// <p>对象名称</p>
         /// </summary>
-        [JsonProperty("ObjectName")]
+        [Newtonsoft.Json.JsonProperty("ObjectName")]
         public string ObjectName{ get; set; }
 
         /// <summary>
         /// <p>公网地址</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string[] PublicIp{ get; set; }
 
         /// <summary>
         /// <p>内网地址</p>
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string[] PrivateIp{ get; set; }
 
         /// <summary>
         /// <p>VPC名称</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>VPC ID</p>
         /// </summary>
-        [JsonProperty("Vpc")]
+        [Newtonsoft.Json.JsonProperty("Vpc")]
         public string Vpc{ get; set; }
 
         /// <summary>
         /// <p>waf实例等级，如果未绑定实例为0</p>
         /// </summary>
-        [JsonProperty("InstanceLevel")]
+        [Newtonsoft.Json.JsonProperty("InstanceLevel")]
         public long? InstanceLevel{ get; set; }
 
         /// <summary>
         /// <p>clb投递开关</p>
         /// </summary>
-        [JsonProperty("PostCLSStatus")]
+        [Newtonsoft.Json.JsonProperty("PostCLSStatus")]
         public long? PostCLSStatus{ get; set; }
 
         /// <summary>
         /// <p>kafka投递开关</p>
         /// </summary>
-        [JsonProperty("PostCKafkaStatus")]
+        [Newtonsoft.Json.JsonProperty("PostCKafkaStatus")]
         public long? PostCKafkaStatus{ get; set; }
 
         /// <summary>
         /// <p>对象类型：CLB:负载均衡器，TSE:云原生网关</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>对象地域<br>对象地域，地域缩写，例如 gz。与 ApRegion 表达同一含义、格式不同</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
@@ -177,103 +175,103 @@ namespace TencentCloud.Waf.V20180125.Models
         /// sa-saopaulo：圣保罗
         /// me-saudi-arabia：沙特阿拉伯
         /// </summary>
-        [JsonProperty("ApRegion")]
+        [Newtonsoft.Json.JsonProperty("ApRegion")]
         public string[] ApRegion{ get; set; }
 
         /// <summary>
         /// <p>代理状态: 0:不开启,1:以XFF的第一个IP地址作为客户端IP,2:以remote_addr作为客户端IP,3:从指定的头部字段获取客户端IP，字段通过IpHeaders字段给出</p>
         /// </summary>
-        [JsonProperty("Proxy")]
+        [Newtonsoft.Json.JsonProperty("Proxy")]
         public ulong? Proxy{ get; set; }
 
         /// <summary>
         /// <p>指定获取客户端IP的头部字段列表。IsCdn为3时有效</p>
         /// </summary>
-        [JsonProperty("IpHeaders")]
+        [Newtonsoft.Json.JsonProperty("IpHeaders")]
         public string[] IpHeaders{ get; set; }
 
         /// <summary>
         /// <p>bot防护开关</p>
         /// </summary>
-        [JsonProperty("BotStatus")]
+        [Newtonsoft.Json.JsonProperty("BotStatus")]
         public long? BotStatus{ get; set; }
 
         /// <summary>
         /// <p>api防护开关</p>
         /// </summary>
-        [JsonProperty("ApiStatus")]
+        [Newtonsoft.Json.JsonProperty("ApiStatus")]
         public long? ApiStatus{ get; set; }
 
         /// <summary>
         /// <p>LLMWAF开关</p>
         /// </summary>
-        [JsonProperty("LLMStatus")]
+        [Newtonsoft.Json.JsonProperty("LLMStatus")]
         public long? LLMStatus{ get; set; }
 
         /// <summary>
         /// <p>对象接入模式，0表示镜像模式，1表示清洗模式，2表示体检模式，默认为清洗模式</p>
         /// </summary>
-        [JsonProperty("ObjectFlowMode")]
+        [Newtonsoft.Json.JsonProperty("ObjectFlowMode")]
         public long? ObjectFlowMode{ get; set; }
 
         /// <summary>
         /// <p>数值形式的私有网络 ID</p>
         /// </summary>
-        [JsonProperty("NumericalVpcId")]
+        [Newtonsoft.Json.JsonProperty("NumericalVpcId")]
         public long? NumericalVpcId{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// <p>跨账号时，表示成员账号的appid</p>
         /// </summary>
-        [JsonProperty("MemberAppId")]
+        [Newtonsoft.Json.JsonProperty("MemberAppId")]
         public ulong? MemberAppId{ get; set; }
 
         /// <summary>
         /// <p>跨账号时，表示成员账号的uin</p>
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public string MemberUin{ get; set; }
 
         /// <summary>
         /// <p>跨账号时，表示成员账号的昵称</p>
         /// </summary>
-        [JsonProperty("MemberNickName")]
+        [Newtonsoft.Json.JsonProperty("MemberNickName")]
         public string MemberNickName{ get; set; }
 
         /// <summary>
         /// <p>标签信息</p>
         /// </summary>
-        [JsonProperty("TagInfos")]
+        [Newtonsoft.Json.JsonProperty("TagInfos")]
         public TagInfo[] TagInfos{ get; set; }
 
         /// <summary>
         /// <p>精准域名信息</p>
         /// </summary>
-        [JsonProperty("PreciseDomainDetails")]
+        [Newtonsoft.Json.JsonProperty("PreciseDomainDetails")]
         public DomainInfo[] PreciseDomainDetails{ get; set; }
 
         /// <summary>
         /// <p>waf接入状态</p>
         /// </summary>
-        [JsonProperty("WafAccessStatus")]
+        [Newtonsoft.Json.JsonProperty("WafAccessStatus")]
         public long? WafAccessStatus{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
 

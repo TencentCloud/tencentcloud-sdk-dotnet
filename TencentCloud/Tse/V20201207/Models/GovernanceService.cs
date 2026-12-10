@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GovernanceService : AbstractModel
+    public class GovernanceService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>命名空间名称。</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>元数据信息数组。</p>
         /// </summary>
-        [JsonProperty("Metadatas")]
+        [Newtonsoft.Json.JsonProperty("Metadatas")]
         public Metadata[] Metadatas{ get; set; }
 
         /// <summary>
         /// <p>描述信息。</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间。</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>服务所属部门。</p>
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public string Department{ get; set; }
 
         /// <summary>
         /// <p>服务所属业务。</p>
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// <p>健康服务实例数</p>
         /// </summary>
-        [JsonProperty("HealthyInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("HealthyInstanceCount")]
         public ulong? HealthyInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>服务实例总数</p>
         /// </summary>
-        [JsonProperty("TotalInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("TotalInstanceCount")]
         public ulong? TotalInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>服务ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>是否可以编辑</p>
         /// </summary>
-        [JsonProperty("Editable")]
+        [Newtonsoft.Json.JsonProperty("Editable")]
         public bool? Editable{ get; set; }
 
         /// <summary>
         /// <p>可以编辑该资源的用户ID</p>
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// <p>可以编辑该资源的用户组ID</p>
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
         /// <p>移除可以编辑该资源的用户ID</p>
         /// </summary>
-        [JsonProperty("RemoveUserIds")]
+        [Newtonsoft.Json.JsonProperty("RemoveUserIds")]
         public string[] RemoveUserIds{ get; set; }
 
         /// <summary>
         /// <p>移除可以编辑该资源的用户组ID</p>
         /// </summary>
-        [JsonProperty("RemoveGroupIds")]
+        [Newtonsoft.Json.JsonProperty("RemoveGroupIds")]
         public string[] RemoveGroupIds{ get; set; }
 
         /// <summary>
         /// <p>该服务对哪些命名空间可见</p>
         /// </summary>
-        [JsonProperty("ExportTo")]
+        [Newtonsoft.Json.JsonProperty("ExportTo")]
         public string[] ExportTo{ get; set; }
 
         /// <summary>
         /// <p>该服务信息摘要签名</p>
         /// </summary>
-        [JsonProperty("Revision")]
+        [Newtonsoft.Json.JsonProperty("Revision")]
         public string Revision{ get; set; }
 
         /// <summary>
         /// <p>是否开启同步到全局注册中心</p>
         /// </summary>
-        [JsonProperty("SyncToGlobalRegistry")]
+        [Newtonsoft.Json.JsonProperty("SyncToGlobalRegistry")]
         public bool? SyncToGlobalRegistry{ get; set; }
 
         /// <summary>
         /// <p>隔离实例数</p>
         /// </summary>
-        [JsonProperty("IsolateInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("IsolateInstanceCount")]
         public ulong? IsolateInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>服务健康状态</p>
         /// </summary>
-        [JsonProperty("ServiceStatus")]
+        [Newtonsoft.Json.JsonProperty("ServiceStatus")]
         public long? ServiceStatus{ get; set; }
 
         /// <summary>
         /// <p>服务类型</p><p>枚举值：</p><ul><li>0： 微服务（默认）</li><li>1： MCP Server</li><li>2： AI Agent</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// <p>服务元数据</p>
         /// </summary>
-        [JsonProperty("ExtendedMetadata")]
+        [Newtonsoft.Json.JsonProperty("ExtendedMetadata")]
         public ExtendedMetadata[] ExtendedMetadata{ get; set; }
 
 

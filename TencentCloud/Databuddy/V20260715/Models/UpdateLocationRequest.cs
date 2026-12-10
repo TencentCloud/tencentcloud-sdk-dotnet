@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateLocationRequest : AbstractModel
+    public class UpdateLocationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储位置名，必填
         /// </summary>
-        [JsonProperty("LocationName")]
+        [Newtonsoft.Json.JsonProperty("LocationName")]
         public string LocationName{ get; set; }
 
         /// <summary>
         /// 更新location的操作列表，必填。通过 UpdateType 指定操作类型，支持的 UpdateType：modify_location_name（修改名称）、modify_location_comment（修改描述）、modify_location_properties（修改属性）、modify_file_event_subscription（操作COS文件事件订阅开关）
         /// </summary>
-        [JsonProperty("Updates")]
+        [Newtonsoft.Json.JsonProperty("Updates")]
         public LocationUpdate[] Updates{ get; set; }
 
         /// <summary>
         /// 调用时所在workspace唯一id，必填
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// COS 文件事件订阅配置，可选；不设置时不改动现有订阅（仅 COS 类型 Location 生效）。设置时：先按新配置重新订阅（同桶覆盖写，幂等），再修改 Location 元数据。与 Updates 中的 modify_file_event_subscription 配合表达开关操作：Updates 含该类型且本字段有值=开启/编辑订阅；Updates 含该类型且本字段未设置=关闭订阅；Updates 不含该类型时维持默认语义（不设置不动、设置覆盖）
         /// </summary>
-        [JsonProperty("FileEventSubscription")]
+        [Newtonsoft.Json.JsonProperty("FileEventSubscription")]
         public CosEventSubscription FileEventSubscription{ get; set; }
 
 

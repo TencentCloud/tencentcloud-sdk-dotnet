@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssemblyUsageDetail : AbstractModel
+    public class AssemblyUsageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>频道id</p>
         /// </summary>
-        [JsonProperty("ChannelID")]
+        [Newtonsoft.Json.JsonProperty("ChannelID")]
         public string ChannelID{ get; set; }
 
         /// <summary>
         /// <p>日期</p>
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// <p>查询开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>查询结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>持续时间</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// <p>频道类型</p>
         /// </summary>
-        [JsonProperty("ChannelTier")]
+        [Newtonsoft.Json.JsonProperty("ChannelTier")]
         public string ChannelTier{ get; set; }
 
         /// <summary>
         /// <p>频道名称</p>
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
 

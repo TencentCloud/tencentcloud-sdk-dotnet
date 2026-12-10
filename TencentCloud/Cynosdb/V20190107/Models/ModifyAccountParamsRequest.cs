@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccountParamsRequest : AbstractModel
+    public class ModifyAccountParamsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id，不超过32个字符
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 账号信息
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public InputAccount Account{ get; set; }
 
         /// <summary>
         /// 数据库表权限数组,当前仅支持参数：max_user_connections，max_user_connections不能大于10240
         /// </summary>
-        [JsonProperty("AccountParams")]
+        [Newtonsoft.Json.JsonProperty("AccountParams")]
         public AccountParam[] AccountParams{ get; set; }
 
 

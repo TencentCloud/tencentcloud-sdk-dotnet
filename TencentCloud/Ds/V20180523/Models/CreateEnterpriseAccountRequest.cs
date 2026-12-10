@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ds.V20180523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEnterpriseAccountRequest : AbstractModel
+    public class CreateEnterpriseAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名AccountMng
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 操作名CreateEnterpriseAccount
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 企业用户名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 企业用户证件类型，8代表营业执照，详情请见常见问题
         /// </summary>
-        [JsonProperty("IdentType")]
+        [Newtonsoft.Json.JsonProperty("IdentType")]
         public long? IdentType{ get; set; }
 
         /// <summary>
         /// 企业用户营业执照号码
         /// </summary>
-        [JsonProperty("IdentNo")]
+        [Newtonsoft.Json.JsonProperty("IdentNo")]
         public string IdentNo{ get; set; }
 
         /// <summary>
         /// 企业联系人手机号
         /// </summary>
-        [JsonProperty("MobilePhone")]
+        [Newtonsoft.Json.JsonProperty("MobilePhone")]
         public string MobilePhone{ get; set; }
 
         /// <summary>
         /// 经办人姓名
         /// </summary>
-        [JsonProperty("TransactorName")]
+        [Newtonsoft.Json.JsonProperty("TransactorName")]
         public string TransactorName{ get; set; }
 
         /// <summary>
         /// 经办人证件类型，0代表身份证
         /// </summary>
-        [JsonProperty("TransactorIdentType")]
+        [Newtonsoft.Json.JsonProperty("TransactorIdentType")]
         public long? TransactorIdentType{ get; set; }
 
         /// <summary>
         /// 经办人证件号码
         /// </summary>
-        [JsonProperty("TransactorIdentNo")]
+        [Newtonsoft.Json.JsonProperty("TransactorIdentNo")]
         public string TransactorIdentNo{ get; set; }
 
         /// <summary>
         /// 经办人手机号
         /// </summary>
-        [JsonProperty("TransactorPhone")]
+        [Newtonsoft.Json.JsonProperty("TransactorPhone")]
         public string TransactorPhone{ get; set; }
 
         /// <summary>
         /// 企业联系人邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
 

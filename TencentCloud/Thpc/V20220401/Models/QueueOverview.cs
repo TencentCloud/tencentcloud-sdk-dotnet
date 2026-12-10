@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Thpc.V20220401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueueOverview : AbstractModel
+    public class QueueOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 队列名称。
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
 

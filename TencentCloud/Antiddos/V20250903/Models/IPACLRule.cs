@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPACLRule : AbstractModel
+    public class IPACLRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>处置方式。</p><p>枚举值：</p><ul><li>drop： 黑名单（拦截）。</li><li>allow： 白名单（放行）。</li></ul>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>IP 列表。</p><p>参数格式：支持 IPv4、IPv6 和 CIDR 格式。</p>
         /// </summary>
-        [JsonProperty("IPs")]
+        [Newtonsoft.Json.JsonProperty("IPs")]
         public string[] IPs{ get; set; }
 
 

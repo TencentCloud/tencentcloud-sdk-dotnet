@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterConfigsInfoFromEMR : AbstractModel
+    public class ClusterConfigsInfoFromEMR : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计算组id
         /// </summary>
-        [JsonProperty("ComputeGroupId")]
+        [Newtonsoft.Json.JsonProperty("ComputeGroupId")]
         public string ComputeGroupId{ get; set; }
 
         /// <summary>
         /// 配置文件名称
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 配置文件对应的相关属性信息
         /// </summary>
-        [JsonProperty("FileConf")]
+        [Newtonsoft.Json.JsonProperty("FileConf")]
         public string FileConf{ get; set; }
 
         /// <summary>
         /// 配置文件对应的其他属性信息
         /// </summary>
-        [JsonProperty("KeyConf")]
+        [Newtonsoft.Json.JsonProperty("KeyConf")]
         public string KeyConf{ get; set; }
 
         /// <summary>
         /// 配置文件的内容，base64编码
         /// </summary>
-        [JsonProperty("OriParam")]
+        [Newtonsoft.Json.JsonProperty("OriParam")]
         public string OriParam{ get; set; }
 
         /// <summary>
         /// 用于表示当前配置文件是不是有过修改后没有重启，提醒用户需要重启
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public long? NeedRestart{ get; set; }
 
         /// <summary>
         /// 配置文件路径
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// 配置文件kv值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileKeyValues")]
+        [Newtonsoft.Json.JsonProperty("FileKeyValues")]
         [System.Obsolete]
         public string FileKeyValues{ get; set; }
 
         /// <summary>
         /// 配置文件kv值
         /// </summary>
-        [JsonProperty("FileKeyValuesNew")]
+        [Newtonsoft.Json.JsonProperty("FileKeyValuesNew")]
         public ConfigKeyValue[] FileKeyValuesNew{ get; set; }
 
 

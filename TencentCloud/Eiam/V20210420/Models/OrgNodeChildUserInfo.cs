@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrgNodeChildUserInfo : AbstractModel
+    public class OrgNodeChildUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机构ID，是机构节点全局唯一标识，长度限制：64个字符。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeId")]
         public string OrgNodeId{ get; set; }
 
         /// <summary>
         /// 用户信息列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public UserInfo[] UserInfo{ get; set; }
 
         /// <summary>
         /// 当前机构节点下的用户总数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalUserNum")]
+        [Newtonsoft.Json.JsonProperty("TotalUserNum")]
         public long? TotalUserNum{ get; set; }
 
         /// <summary>
         /// 组织机构ID路径。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrgNodeIdPath")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeIdPath")]
         public string OrgNodeIdPath{ get; set; }
 
         /// <summary>
         /// 组织机构名称路径。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrgNodeNamePath")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeNamePath")]
         public string OrgNodeNamePath{ get; set; }
 
 

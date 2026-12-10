@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateEngineInternetAccessRequest : AbstractModel
+    public class UpdateEngineInternetAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 引擎类型
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// 是否开启客户端公网访问，true开 false关
         /// </summary>
-        [JsonProperty("EnableClientInternetAccess")]
+        [Newtonsoft.Json.JsonProperty("EnableClientInternetAccess")]
         public bool? EnableClientInternetAccess{ get; set; }
 
 

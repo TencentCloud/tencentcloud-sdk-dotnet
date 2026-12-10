@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCRuleItems : AbstractModel
+    public class CCRuleItems : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 模式
         /// </summary>
-        [JsonProperty("Advance")]
+        [Newtonsoft.Json.JsonProperty("Advance")]
         public ulong? Advance{ get; set; }
 
         /// <summary>
         /// 限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 范围
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// 网址
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 匹配类型
         /// </summary>
-        [JsonProperty("MatchFunc")]
+        [Newtonsoft.Json.JsonProperty("MatchFunc")]
         public ulong? MatchFunc{ get; set; }
 
         /// <summary>
         /// 动作，20表示观察，21表示人机识别，22表示拦截，23表示精准拦截，24表示JS校验
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public ulong? ActionType{ get; set; }
 
         /// <summary>
         /// 优先级
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
         /// 有效时间
         /// </summary>
-        [JsonProperty("ValidTime")]
+        [Newtonsoft.Json.JsonProperty("ValidTime")]
         public ulong? ValidTime{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("TsVersion")]
+        [Newtonsoft.Json.JsonProperty("TsVersion")]
         public ulong? TsVersion{ get; set; }
 
         /// <summary>
         /// key为匹配字段；args为base64编码后的参数，等于号前为匹配参数，等于号后为匹配内容；match为逻辑符号；encodeflag为参数内容是否编码
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public string Options{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 事件id
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// 关联的Session规则
         /// </summary>
-        [JsonProperty("SessionApplied")]
+        [Newtonsoft.Json.JsonProperty("SessionApplied")]
         public long?[] SessionApplied{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 限频方式
         /// </summary>
-        [JsonProperty("LimitMethod")]
+        [Newtonsoft.Json.JsonProperty("LimitMethod")]
         public string LimitMethod{ get; set; }
 
         /// <summary>
         /// cel表达式
         /// </summary>
-        [JsonProperty("CelRule")]
+        [Newtonsoft.Json.JsonProperty("CelRule")]
         public string CelRule{ get; set; }
 
         /// <summary>
         /// 逻辑操作符
         /// </summary>
-        [JsonProperty("LogicalOp")]
+        [Newtonsoft.Json.JsonProperty("LogicalOp")]
         public string LogicalOp{ get; set; }
 
         /// <summary>
         /// 页面ID
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public string PageId{ get; set; }
 
         /// <summary>
         /// 动作灰度比例，默认值100
         /// </summary>
-        [JsonProperty("ActionRatio")]
+        [Newtonsoft.Json.JsonProperty("ActionRatio")]
         public ulong? ActionRatio{ get; set; }
 
         /// <summary>
         /// 批量cc规则配置的批量域名
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// 批量cc规则使用的批量防护组
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public ulong?[] GroupIds{ get; set; }
 
         /// <summary>
         /// 定时任务类型
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public string JobType{ get; set; }
 
         /// <summary>
         /// 定时任务配置
         /// </summary>
-        [JsonProperty("JobDateTime")]
+        [Newtonsoft.Json.JsonProperty("JobDateTime")]
         public JobDateTime JobDateTime{ get; set; }
 
         /// <summary>
         /// 定时任务类型：month or week
         /// </summary>
-        [JsonProperty("CronType")]
+        [Newtonsoft.Json.JsonProperty("CronType")]
         public string CronType{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// 是否生效
         /// </summary>
-        [JsonProperty("ValidStatus")]
+        [Newtonsoft.Json.JsonProperty("ValidStatus")]
         public long? ValidStatus{ get; set; }
 
         /// <summary>
         /// 来源：批量还是单个规则
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
 

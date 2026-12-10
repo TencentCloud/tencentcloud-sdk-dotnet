@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompanyInfo : AbstractModel
+    public class CompanyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公司名称
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// 公司ID
         /// </summary>
-        [JsonProperty("CompanyId")]
+        [Newtonsoft.Json.JsonProperty("CompanyId")]
         public long? CompanyId{ get; set; }
 
         /// <summary>
         /// 公司所在国家
         /// </summary>
-        [JsonProperty("CompanyCountry")]
+        [Newtonsoft.Json.JsonProperty("CompanyCountry")]
         public string CompanyCountry{ get; set; }
 
         /// <summary>
         /// 公司所在省份
         /// </summary>
-        [JsonProperty("CompanyProvince")]
+        [Newtonsoft.Json.JsonProperty("CompanyProvince")]
         public string CompanyProvince{ get; set; }
 
         /// <summary>
         /// 公司所在城市
         /// </summary>
-        [JsonProperty("CompanyCity")]
+        [Newtonsoft.Json.JsonProperty("CompanyCity")]
         public string CompanyCity{ get; set; }
 
         /// <summary>
         /// 公司所在详细地址
         /// </summary>
-        [JsonProperty("CompanyAddress")]
+        [Newtonsoft.Json.JsonProperty("CompanyAddress")]
         public string CompanyAddress{ get; set; }
 
         /// <summary>
         /// 公司电话
         /// </summary>
-        [JsonProperty("CompanyPhone")]
+        [Newtonsoft.Json.JsonProperty("CompanyPhone")]
         public string CompanyPhone{ get; set; }
 
         /// <summary>
@@ -71,20 +69,20 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// TYDMZ（统一社会信用代码 ）：仅CFCA类型证书需要使用本字段， 其他类型证书不需要使用本字段
         /// OTHERS（其他）
         /// </summary>
-        [JsonProperty("IdType")]
+        [Newtonsoft.Json.JsonProperty("IdType")]
         public string IdType{ get; set; }
 
         /// <summary>
         /// 公司证件号码，取值范围：
         /// TYDMZ（统一社会信用代码 ）：11532xxxxxxxx24820
         /// </summary>
-        [JsonProperty("IdNumber")]
+        [Newtonsoft.Json.JsonProperty("IdNumber")]
         public string IdNumber{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
 

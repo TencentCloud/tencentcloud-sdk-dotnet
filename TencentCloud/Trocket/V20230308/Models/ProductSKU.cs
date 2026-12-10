@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductSKU : AbstractModel
+    public class ProductSKU : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,79 +29,79 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// PRO，专业版
         /// PLATINUM，铂金版
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 规格代码
         /// </summary>
-        [JsonProperty("SkuCode")]
+        [Newtonsoft.Json.JsonProperty("SkuCode")]
         public string SkuCode{ get; set; }
 
         /// <summary>
         /// TPS上限
         /// </summary>
-        [JsonProperty("TpsLimit")]
+        [Newtonsoft.Json.JsonProperty("TpsLimit")]
         public long? TpsLimit{ get; set; }
 
         /// <summary>
         /// 弹性TPS上限
         /// </summary>
-        [JsonProperty("ScaledTpsLimit")]
+        [Newtonsoft.Json.JsonProperty("ScaledTpsLimit")]
         public long? ScaledTpsLimit{ get; set; }
 
         /// <summary>
         /// 主题数量上限默认值
         /// </summary>
-        [JsonProperty("TopicNumLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumLimit")]
         public long? TopicNumLimit{ get; set; }
 
         /// <summary>
         /// 消费组数量上限
         /// </summary>
-        [JsonProperty("GroupNumLimit")]
+        [Newtonsoft.Json.JsonProperty("GroupNumLimit")]
         public long? GroupNumLimit{ get; set; }
 
         /// <summary>
         /// 默认消息保留时间，小时为单位
         /// </summary>
-        [JsonProperty("DefaultRetention")]
+        [Newtonsoft.Json.JsonProperty("DefaultRetention")]
         public long? DefaultRetention{ get; set; }
 
         /// <summary>
         /// 可调整消息保留时间上限，小时为单位
         /// </summary>
-        [JsonProperty("RetentionUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("RetentionUpperLimit")]
         public long? RetentionUpperLimit{ get; set; }
 
         /// <summary>
         /// 可调整消息保留时间下限，小时为单位
         /// </summary>
-        [JsonProperty("RetentionLowerLimit")]
+        [Newtonsoft.Json.JsonProperty("RetentionLowerLimit")]
         public long? RetentionLowerLimit{ get; set; }
 
         /// <summary>
         /// 延时消息最大时长，小时为单位
         /// </summary>
-        [JsonProperty("MaxMessageDelay")]
+        [Newtonsoft.Json.JsonProperty("MaxMessageDelay")]
         public long? MaxMessageDelay{ get; set; }
 
         /// <summary>
         /// 是否可购买
         /// </summary>
-        [JsonProperty("OnSale")]
+        [Newtonsoft.Json.JsonProperty("OnSale")]
         public bool? OnSale{ get; set; }
 
         /// <summary>
         /// 计费项信息
         /// </summary>
-        [JsonProperty("PriceTags")]
+        [Newtonsoft.Json.JsonProperty("PriceTags")]
         public PriceTag[] PriceTags{ get; set; }
 
         /// <summary>
         /// 主题数量上限默认最大值
         /// </summary>
-        [JsonProperty("TopicNumUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumUpperLimit")]
         public long? TopicNumUpperLimit{ get; set; }
 
 

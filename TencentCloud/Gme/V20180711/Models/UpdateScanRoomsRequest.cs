@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateScanRoomsRequest : AbstractModel
+    public class UpdateScanRoomsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public ulong? BizId{ get; set; }
 
         /// <summary>
         /// 需要送检的所有房间号。多个房间号之间用","分隔，长度不超过1024字符。示例："0001,0002,0003"
         /// </summary>
-        [JsonProperty("RoomIdString")]
+        [Newtonsoft.Json.JsonProperty("RoomIdString")]
         public string RoomIdString{ get; set; }
 
         /// <summary>
         /// 符合此正则表达式规则的房间号将被送检，最大不能超过10个。示例：^6.*（表示所有以6开头的房间号将被送检）
         /// </summary>
-        [JsonProperty("RoomIdRegex")]
+        [Newtonsoft.Json.JsonProperty("RoomIdRegex")]
         public string[] RoomIdRegex{ get; set; }
 
 

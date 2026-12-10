@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQBindingListInfo : AbstractModel
+    public class RabbitMQBindingListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>路由关系id</p>
         /// </summary>
-        [JsonProperty("BindingId")]
+        [Newtonsoft.Json.JsonProperty("BindingId")]
         public long? BindingId{ get; set; }
 
         /// <summary>
         /// <p>Vhost参数</p>
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// <p>源exchange名称</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>目标类型,queue或exchange</p>
         /// </summary>
-        [JsonProperty("DestinationType")]
+        [Newtonsoft.Json.JsonProperty("DestinationType")]
         public string DestinationType{ get; set; }
 
         /// <summary>
         /// <p>目标资源名称</p>
         /// </summary>
-        [JsonProperty("Destination")]
+        [Newtonsoft.Json.JsonProperty("Destination")]
         public string Destination{ get; set; }
 
         /// <summary>
         /// <p>绑定key</p>
         /// </summary>
-        [JsonProperty("RoutingKey")]
+        [Newtonsoft.Json.JsonProperty("RoutingKey")]
         public string RoutingKey{ get; set; }
 
         /// <summary>
         /// <p>源exchange类型</p>
         /// </summary>
-        [JsonProperty("SourceExchangeType")]
+        [Newtonsoft.Json.JsonProperty("SourceExchangeType")]
         public string SourceExchangeType{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>绑定参数，header类型的Exchange绑定时，可以传入参数。其它类型 Exchange 无需传入</p>
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public RabbitMQServerlessKeyValuePair[] Arguments{ get; set; }
 
 

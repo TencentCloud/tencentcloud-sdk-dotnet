@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateListenerRequest : AbstractModel
+    public class CreateListenerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全球加速实例ID。</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>名称。</p><p>参数格式：以字母或中文开头，长度 2–128 个字符，支持字母、数字、中文、. - _</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>端口范围。</p>
         /// </summary>
-        [JsonProperty("PortRanges")]
+        [Newtonsoft.Json.JsonProperty("PortRanges")]
         public PortRanges PortRanges{ get; set; }
 
         /// <summary>
         /// <p>描述信息，最大长度不能超过100个字符。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>监听类型，默认为智能路由。</p><p>枚举值：</p><ul><li>Standard： 智能路由。</li></ul>
         /// </summary>
-        [JsonProperty("ListenerType")]
+        [Newtonsoft.Json.JsonProperty("ListenerType")]
         public string ListenerType{ get; set; }
 
         /// <summary>
         /// <p>协议，默认为TCP。支持配置&#39;TCP&#39;, &#39;UDP&#39;, &#39;HTTP&#39;, &#39;HTTPS&#39;。</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>连接空闲等待时间。</p><p>1、HTTP/HTTPS监听器，默认值为15，支持范围为1-60；<br>2、TCP监听器，默认值为900，支持范围为10-900；<br>3、UDP监听器，默认值为20，支持范围为10-20；</p>
         /// </summary>
-        [JsonProperty("IdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeout")]
         public ulong? IdleTimeout{ get; set; }
 
         /// <summary>
         /// <p>四层获取源IP方式。</p><p>枚举值：</p><ul><li>TOA： TOA</li><li>ProxyProtocol： ProxyProtocol</li><li>ProxyProtocolV2： ProxyProtocolV2</li></ul><p>需要开启四层获取源IP方式，才填写此参数。</p>
         /// </summary>
-        [JsonProperty("GetRealIpType")]
+        [Newtonsoft.Json.JsonProperty("GetRealIpType")]
         public string GetRealIpType{ get; set; }
 
         /// <summary>
         /// <p>是否开启会话保持。支持配置&#39;Open&#39;, &#39;Close&#39;。</p><p>枚举值：</p><ul><li>Open： 开启。</li><li>Close： 关闭。</li></ul><p>仅支持4层监听器 ，7层不支持修改</p>
         /// </summary>
-        [JsonProperty("ClientAffinity")]
+        [Newtonsoft.Json.JsonProperty("ClientAffinity")]
         public string ClientAffinity{ get; set; }
 
         /// <summary>
         /// <p>请求超时时间。</p><p>取值范围：[1, 180]</p><p>默认值：60</p><p>当HTTPS监听器时才可配置此参数。</p>
         /// </summary>
-        [JsonProperty("RequestTimeout")]
+        [Newtonsoft.Json.JsonProperty("RequestTimeout")]
         public ulong? RequestTimeout{ get; set; }
 
         /// <summary>
         /// <p>是否打开七层获取源IP方式。</p>
         /// </summary>
-        [JsonProperty("XForwardedForRealIp")]
+        [Newtonsoft.Json.JsonProperty("XForwardedForRealIp")]
         public bool? XForwardedForRealIp{ get; set; }
 
         /// <summary>
         /// <p>解析方式。</p><p>枚举值：</p><ul><li>UNIDIRECTIONAL： 单向。</li><li>MUTUAL： 双向。</li></ul><p>HTTPS监听器，此字段必传。</p>
         /// </summary>
-        [JsonProperty("CertificationType")]
+        [Newtonsoft.Json.JsonProperty("CertificationType")]
         public string CertificationType{ get; set; }
 
         /// <summary>
         /// <p>加密算法套件。支持配置&#39;tls_policy_1.0-2&#39;, &#39;tls_policy_1.1-2&#39;, &#39;tls_policy_1.2&#39;, &#39;tls_policy_1.2_strict&#39;, &#39;tls_policy_1.2_strict-1.3&#39;。</p>
         /// </summary>
-        [JsonProperty("CipherPolicyId")]
+        [Newtonsoft.Json.JsonProperty("CipherPolicyId")]
         public string CipherPolicyId{ get; set; }
 
         /// <summary>
         /// <p>服务器证书。</p><p>入参限制：当前仅支持传入一本证书；如果要使用多本证书，使用证书接口CreateListenerAdditionalCert来加其他证书。</p><p>当是HTTPS监听器时，此字段必传。</p>
         /// </summary>
-        [JsonProperty("ServerCertificates")]
+        [Newtonsoft.Json.JsonProperty("ServerCertificates")]
         public string[] ServerCertificates{ get; set; }
 
         /// <summary>
         /// <p>客户端证书。</p><p>入参限制：1、当前仅支持传入一本证书；如果要使用多本证书，使用证书接口CreateListenerAdditionalCert来加其他证书。2、证书必须为CA证书。</p><p>当时HTTPS监听器且开启双向认证时，此字段必传。</p>
         /// </summary>
-        [JsonProperty("ClientCaCertificates")]
+        [Newtonsoft.Json.JsonProperty("ClientCaCertificates")]
         public string[] ClientCaCertificates{ get; set; }
 
         /// <summary>
         /// <p>HTTPS监听器支持选择版本</p><p>枚举值：</p><ul><li>HTTP/1.1： HTTP/1.1</li><li>HTTP/2： HTTP/2</li></ul>
         /// </summary>
-        [JsonProperty("HttpVersion")]
+        [Newtonsoft.Json.JsonProperty("HttpVersion")]
         public string HttpVersion{ get; set; }
 
 

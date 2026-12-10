@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWorkflowRunRequest : AbstractModel
+    public class CreateWorkflowRunRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID, 获取方法参看如何获取 [BotBizId](https://cloud.tencent.com/document/product/1759/109469#4eecb8c1-6ce4-45f5-8fa2-b269449d8efa)
         /// </summary>
-        [JsonProperty("AppBizId")]
+        [Newtonsoft.Json.JsonProperty("AppBizId")]
         public string AppBizId{ get; set; }
 
         /// <summary>
         /// 运行环境。0: 测试环境； 1: 正式环境
         /// </summary>
-        [JsonProperty("RunEnv")]
+        [Newtonsoft.Json.JsonProperty("RunEnv")]
         public ulong? RunEnv{ get; set; }
 
         /// <summary>
         /// 用户输入的内容
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// API参数配置
         /// </summary>
-        [JsonProperty("CustomVariables")]
+        [Newtonsoft.Json.JsonProperty("CustomVariables")]
         public CustomVariable[] CustomVariables{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("VisitorId")]
+        [Newtonsoft.Json.JsonProperty("VisitorId")]
         public string VisitorId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentA2AConfigRequest : AbstractModel
+    public class ModifyAgentA2AConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent 业务 ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>Agent 级唯一 A2A 开关</p>
         /// </summary>
-        [JsonProperty("A2AEnabled")]
+        [Newtonsoft.Json.JsonProperty("A2AEnabled")]
         public bool? A2AEnabled{ get; set; }
 
         /// <summary>
         /// <p>A2A 技能集合（原 A2ASkills）</p>
         /// </summary>
-        [JsonProperty("A2ASkillSet")]
+        [Newtonsoft.Json.JsonProperty("A2ASkillSet")]
         public A2ASkillInput[] A2ASkillSet{ get; set; }
 
 

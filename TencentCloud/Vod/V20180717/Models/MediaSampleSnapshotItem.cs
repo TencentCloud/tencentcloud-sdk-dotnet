@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSampleSnapshotItem : AbstractModel
+    public class MediaSampleSnapshotItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 采样截图规格 ID，参见[采样截图参数模板](https://cloud.tencent.com/document/product/266/33480#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF)。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Percent：根据百分比间隔采样。</li>
         /// <li>Time：根据时间间隔采样。</li>
         /// </summary>
-        [JsonProperty("SampleType")]
+        [Newtonsoft.Json.JsonProperty("SampleType")]
         public string SampleType{ get; set; }
 
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当 SampleType 为 Percent 时，该值表示多少百分比一张图。</li>
         /// <li>当 SampleType 为 Time 时，该值表示多少时间间隔一张图，单位秒， 第一张图均为视频首帧。</li>
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
         /// 生成的截图 url 列表。
         /// </summary>
-        [JsonProperty("ImageUrlSet")]
+        [Newtonsoft.Json.JsonProperty("ImageUrlSet")]
         public string[] ImageUrlSet{ get; set; }
 
         /// <summary>
         /// 截图如果被打上了水印，被打水印的模板 ID 列表。
         /// </summary>
-        [JsonProperty("WaterMarkDefinition")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkDefinition")]
         public long?[] WaterMarkDefinition{ get; set; }
 
 

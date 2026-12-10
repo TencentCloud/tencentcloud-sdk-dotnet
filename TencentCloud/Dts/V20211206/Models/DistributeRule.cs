@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DistributeRule : AbstractModel
+    public class DistributeRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则类型。非mongo产品的枚举值为: table-按表名分区，pk-按表名+主键分区，cols-按列名分区。mongo的枚举值为：collection-按集合名分区、collectionAndObjectId-按集合+主键分区。
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// 库名匹配规则，请填写正则表达式
         /// </summary>
-        [JsonProperty("DbPattern")]
+        [Newtonsoft.Json.JsonProperty("DbPattern")]
         public string DbPattern{ get; set; }
 
         /// <summary>
         /// 表名匹配规则，如果 DatabaseType 为 mongodb，则匹配集合名
         /// </summary>
-        [JsonProperty("TablePattern")]
+        [Newtonsoft.Json.JsonProperty("TablePattern")]
         public string TablePattern{ get; set; }
 
         /// <summary>
         /// 列名。如果 RuleType 为 cols，此项必填。订阅任务会用该列的值计算分区。mongo没有按列分区，因此也不用传这个字段。
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public string[] Columns{ get; set; }
 
 

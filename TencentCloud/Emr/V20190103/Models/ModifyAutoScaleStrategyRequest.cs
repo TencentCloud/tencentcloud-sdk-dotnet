@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAutoScaleStrategyRequest : AbstractModel
+    public class ModifyAutoScaleStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 自动扩缩容规则类型，1表示按负载指标扩缩容，2表示按时间扩缩容。
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public long? StrategyType{ get; set; }
 
         /// <summary>
         /// 按负载扩缩容的指标。
         /// </summary>
-        [JsonProperty("LoadAutoScaleStrategies")]
+        [Newtonsoft.Json.JsonProperty("LoadAutoScaleStrategies")]
         public LoadAutoScaleStrategy[] LoadAutoScaleStrategies{ get; set; }
 
         /// <summary>
         /// 按时间扩缩容的规则。
         /// </summary>
-        [JsonProperty("TimeAutoScaleStrategies")]
+        [Newtonsoft.Json.JsonProperty("TimeAutoScaleStrategies")]
         public TimeAutoScaleStrategy[] TimeAutoScaleStrategies{ get; set; }
 
         /// <summary>
         /// 伸缩组Id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
 

@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigFileReleaseHistory : AbstractModel
+    public class ConfigFileReleaseHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配置文件发布历史记录id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布历史名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布历史命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布历史组</p>
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布历史名称</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布历史内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布历史格式</p>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布历史注释</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布历史Md5</p>
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布历史类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布历史状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布历史标签组</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ConfigFileTag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布创建者</p>
         /// </summary>
-        [JsonProperty("CreateBy")]
+        [Newtonsoft.Json.JsonProperty("CreateBy")]
         public string CreateBy{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布修改时间</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>配置文件发布修改者</p>
         /// </summary>
-        [JsonProperty("ModifyBy")]
+        [Newtonsoft.Json.JsonProperty("ModifyBy")]
         public string ModifyBy{ get; set; }
 
         /// <summary>
         /// <p>发布描述</p>
         /// </summary>
-        [JsonProperty("ReleaseDescription")]
+        [Newtonsoft.Json.JsonProperty("ReleaseDescription")]
         public string ReleaseDescription{ get; set; }
 
         /// <summary>
         /// <p>原因，用于失败时原因展示</p>
         /// </summary>
-        [JsonProperty("ReleaseReason")]
+        [Newtonsoft.Json.JsonProperty("ReleaseReason")]
         public string ReleaseReason{ get; set; }
 
         /// <summary>
         /// <p>配置文件类型</p>
         /// </summary>
-        [JsonProperty("ConfigFileSupportedClient")]
+        [Newtonsoft.Json.JsonProperty("ConfigFileSupportedClient")]
         public long? ConfigFileSupportedClient{ get; set; }
 
         /// <summary>
         /// <p>配置文件持久化</p>
         /// </summary>
-        [JsonProperty("ConfigFilePersistent")]
+        [Newtonsoft.Json.JsonProperty("ConfigFilePersistent")]
         public ConfigFilePersistent ConfigFilePersistent{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTableQuotasRequest : AbstractModel
+    public class ModifyTableQuotasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 带扩缩容表所属集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 已选中待修改的表配额列表
         /// </summary>
-        [JsonProperty("TableQuotas")]
+        [Newtonsoft.Json.JsonProperty("TableQuotas")]
         public SelectedTableInfoNew[] TableQuotas{ get; set; }
 
 

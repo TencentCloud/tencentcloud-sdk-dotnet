@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssignIpv6SubnetCidrBlockRequest : AbstractModel
+    public class AssignIpv6SubnetCidrBlockRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子网所在私有网络`ID`。形如：`vpc-f49l6u0z`。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 分配 `IPv6` 子网段列表。
         /// </summary>
-        [JsonProperty("Ipv6SubnetCidrBlocks")]
+        [Newtonsoft.Json.JsonProperty("Ipv6SubnetCidrBlocks")]
         public Ipv6SubnetCidrBlock[] Ipv6SubnetCidrBlocks{ get; set; }
 
         /// <summary>
         /// 用于保证请求幂等性的字符串。该字符串由客户生成，需保证不同请求之间唯一，最大值不超过64个ASCII字符。若不指定该参数，则无法保证请求的幂等性。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
 

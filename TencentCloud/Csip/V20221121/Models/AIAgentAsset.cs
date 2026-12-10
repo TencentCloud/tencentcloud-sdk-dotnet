@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIAgentAsset : AbstractModel
+    public class AIAgentAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID 标识</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>agent 名称</p>
         /// </summary>
-        [JsonProperty("AgentName")]
+        [Newtonsoft.Json.JsonProperty("AgentName")]
         public string AgentName{ get; set; }
 
         /// <summary>
         /// <p>agent 使用模型名称</p>
         /// </summary>
-        [JsonProperty("AgentModel")]
+        [Newtonsoft.Json.JsonProperty("AgentModel")]
         public string[] AgentModel{ get; set; }
 
         /// <summary>
         /// <p>实例 ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>metadata 风险列表。有如下枚举值: 1. AK_TMP  2. USER_DATA</p>
         /// </summary>
-        [JsonProperty("MetadataRiskList")]
+        [Newtonsoft.Json.JsonProperty("MetadataRiskList")]
         public string[] MetadataRiskList{ get; set; }
 
         /// <summary>
         /// <p>首次检出时间</p>
         /// </summary>
-        [JsonProperty("IdentityTimeFirst")]
+        [Newtonsoft.Json.JsonProperty("IdentityTimeFirst")]
         public string IdentityTimeFirst{ get; set; }
 
         /// <summary>
         /// <p>最近检出时间</p>
         /// </summary>
-        [JsonProperty("IdentityTimeLast")]
+        [Newtonsoft.Json.JsonProperty("IdentityTimeLast")]
         public string IdentityTimeLast{ get; set; }
 
         /// <summary>
         /// <p>检出方式。有如下枚举值 1. FINGER 资产指纹方式检出 2. NETWORK 网络访问方式检出</p>
         /// </summary>
-        [JsonProperty("IdentityMethod")]
+        [Newtonsoft.Json.JsonProperty("IdentityMethod")]
         public string IdentityMethod{ get; set; }
 
         /// <summary>
         /// <p>暴露状态。有如下枚举值。1. EXPOSED；2.UNEXPOSED；</p><ol start="3"><li>UNKNOWN;</li></ol>
         /// </summary>
-        [JsonProperty("ExposureStatus")]
+        [Newtonsoft.Json.JsonProperty("ExposureStatus")]
         public string ExposureStatus{ get; set; }
 
         /// <summary>
         /// <p>metadata 有风险时对应路径</p>
         /// </summary>
-        [JsonProperty("MetadataRiskURL")]
+        [Newtonsoft.Json.JsonProperty("MetadataRiskURL")]
         public string MetadataRiskURL{ get; set; }
 
         /// <summary>
         /// <p>凭据 Skill 安装状态</p>
         /// </summary>
-        [JsonProperty("SkillState")]
+        [Newtonsoft.Json.JsonProperty("SkillState")]
         public SkillState SkillState{ get; set; }
 
         /// <summary>
         /// <p>流量沙箱插件状态</p>
         /// </summary>
-        [JsonProperty("TrafficPluginState")]
+        [Newtonsoft.Json.JsonProperty("TrafficPluginState")]
         public TrafficPluginState TrafficPluginState{ get; set; }
 
         /// <summary>
         /// <p>流量沙箱规则状态</p>
         /// </summary>
-        [JsonProperty("TrafficRuleState")]
+        [Newtonsoft.Json.JsonProperty("TrafficRuleState")]
         public TrafficRuleState[] TrafficRuleState{ get; set; }
 
         /// <summary>
         /// <p>命令沙箱插件状态</p>
         /// </summary>
-        [JsonProperty("CommandPluginState")]
+        [Newtonsoft.Json.JsonProperty("CommandPluginState")]
         public CommandPluginState CommandPluginState{ get; set; }
 
 

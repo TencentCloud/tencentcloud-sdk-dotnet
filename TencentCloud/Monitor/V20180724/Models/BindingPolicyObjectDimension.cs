@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindingPolicyObjectDimension : AbstractModel
+    public class BindingPolicyObjectDimension : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域名
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 地域ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// {"unInstanceId":"ins-00jvv9mo"}。不同云产品的维度信息不同，详见
         /// [指标维度信息Dimensions列表](https://cloud.tencent.com/document/product/248/50397)
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string Dimensions{ get; set; }
 
         /// <summary>
         /// 事件维度信息
         /// </summary>
-        [JsonProperty("EventDimensions")]
+        [Newtonsoft.Json.JsonProperty("EventDimensions")]
         public string EventDimensions{ get; set; }
 
 

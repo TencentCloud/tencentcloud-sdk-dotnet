@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCWPSummaryResponse : AbstractModel
+    public class DescribeCWPSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>暴露机器数量</p>
         /// </summary>
-        [JsonProperty("ExposedMachineCount")]
+        [Newtonsoft.Json.JsonProperty("ExposedMachineCount")]
         public long? ExposedMachineCount{ get; set; }
 
         /// <summary>
         /// <p>未安装主机安全Agent的机器数量</p>
         /// </summary>
-        [JsonProperty("UninstalledAgentCount")]
+        [Newtonsoft.Json.JsonProperty("UninstalledAgentCount")]
         public long? UninstalledAgentCount{ get; set; }
 
         /// <summary>
         /// <p>Agent已离线的机器数量</p>
         /// </summary>
-        [JsonProperty("OfflineAgentCount")]
+        [Newtonsoft.Json.JsonProperty("OfflineAgentCount")]
         public long? OfflineAgentCount{ get; set; }
 
         /// <summary>
         /// <p>基础版的机器数量</p>
         /// </summary>
-        [JsonProperty("UnauthorizedAgentCount")]
+        [Newtonsoft.Json.JsonProperty("UnauthorizedAgentCount")]
         public long? UnauthorizedAgentCount{ get; set; }
 
         /// <summary>
         /// <p>新机器数量（最近15天）</p>
         /// </summary>
-        [JsonProperty("NewMachineCount")]
+        [Newtonsoft.Json.JsonProperty("NewMachineCount")]
         public long? NewMachineCount{ get; set; }
 
         /// <summary>
         /// <p>未防护机器数量</p>
         /// </summary>
-        [JsonProperty("NotProtectedCount")]
+        [Newtonsoft.Json.JsonProperty("NotProtectedCount")]
         public long? NotProtectedCount{ get; set; }
 
         /// <summary>
         /// <p>多云主机统计</p>
         /// </summary>
-        [JsonProperty("CloudMachineInfo")]
+        [Newtonsoft.Json.JsonProperty("CloudMachineInfo")]
         public CloudMachineInfo[] CloudMachineInfo{ get; set; }
 
         /// <summary>
         /// <p>剩余配额</p>
         /// </summary>
-        [JsonProperty("LeftQuota")]
+        [Newtonsoft.Json.JsonProperty("LeftQuota")]
         public ulong? LeftQuota{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

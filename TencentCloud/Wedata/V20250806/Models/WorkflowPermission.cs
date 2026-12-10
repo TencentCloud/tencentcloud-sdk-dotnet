@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowPermission : AbstractModel
+    public class WorkflowPermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 授权目标类型（用户：user，角色：role）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PermissionTargetType")]
+        [Newtonsoft.Json.JsonProperty("PermissionTargetType")]
         public string PermissionTargetType{ get; set; }
 
         /// <summary>
         /// 授权目标id数组(userId/roleId)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PermissionTargetId")]
+        [Newtonsoft.Json.JsonProperty("PermissionTargetId")]
         public string PermissionTargetId{ get; set; }
 
         /// <summary>
         /// 授权权限类型数组(CAN_VIEW/CAN_RUN/CAN_EDIT/CAN_MANAGE，当前仅支持CAN_MANAGE)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PermissionTypeList")]
+        [Newtonsoft.Json.JsonProperty("PermissionTypeList")]
         public string[] PermissionTypeList{ get; set; }
 
 

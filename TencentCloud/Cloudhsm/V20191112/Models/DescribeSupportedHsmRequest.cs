@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSupportedHsmRequest : AbstractModel
+    public class DescribeSupportedHsmRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hsm类型，可选值all、virtulization、GHSM、EHSM、SHSM
         /// </summary>
-        [JsonProperty("HsmType")]
+        [Newtonsoft.Json.JsonProperty("HsmType")]
         public string HsmType{ get; set; }
 
 

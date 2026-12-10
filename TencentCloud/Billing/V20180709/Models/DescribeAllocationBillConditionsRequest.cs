@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllocationBillConditionsRequest : AbstractModel
+    public class DescribeAllocationBillConditionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账单月份，格式为2024-02，不传默认当前月</p>
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// <p>分账单元唯一标识，用作筛选</p>
         /// </summary>
-        [JsonProperty("TreeNodeUniqKeys")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKeys")]
         public string[] TreeNodeUniqKeys{ get; set; }
 
         /// <summary>
         /// <p>日期</p>
         /// </summary>
-        [JsonProperty("BillDates")]
+        [Newtonsoft.Json.JsonProperty("BillDates")]
         public string[] BillDates{ get; set; }
 
         /// <summary>
         /// <p>产品编码</p>
         /// </summary>
-        [JsonProperty("BusinessCodes")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodes")]
         public string[] BusinessCodes{ get; set; }
 
         /// <summary>
         /// <p>使用者UIN</p>
         /// </summary>
-        [JsonProperty("OwnerUins")]
+        [Newtonsoft.Json.JsonProperty("OwnerUins")]
         public string[] OwnerUins{ get; set; }
 
         /// <summary>
         /// <p>操作者UIN</p>
         /// </summary>
-        [JsonProperty("OperateUins")]
+        [Newtonsoft.Json.JsonProperty("OperateUins")]
         public string[] OperateUins{ get; set; }
 
         /// <summary>
         /// <p>计费模式编码</p>
         /// </summary>
-        [JsonProperty("PayModes")]
+        [Newtonsoft.Json.JsonProperty("PayModes")]
         public string[] PayModes{ get; set; }
 
         /// <summary>
         /// <p>交易类型编码</p>
         /// </summary>
-        [JsonProperty("ActionTypes")]
+        [Newtonsoft.Json.JsonProperty("ActionTypes")]
         public string[] ActionTypes{ get; set; }
 
         /// <summary>
         /// <p>子产品编码</p>
         /// </summary>
-        [JsonProperty("ProductCodes")]
+        [Newtonsoft.Json.JsonProperty("ProductCodes")]
         public string[] ProductCodes{ get; set; }
 
         /// <summary>
         /// <p>地域ID</p>
         /// </summary>
-        [JsonProperty("RegionIds")]
+        [Newtonsoft.Json.JsonProperty("RegionIds")]
         public string[] RegionIds{ get; set; }
 
         /// <summary>
         /// <p>可用区ID</p>
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
         /// <summary>
         /// <p>实例类型编码</p>
         /// </summary>
-        [JsonProperty("InstanceTypes")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypes")]
         public string[] InstanceTypes{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string[] Tag{ get; set; }
 
         /// <summary>
         /// <p>组件类型编码</p>
         /// </summary>
-        [JsonProperty("ComponentCodes")]
+        [Newtonsoft.Json.JsonProperty("ComponentCodes")]
         public string[] ComponentCodes{ get; set; }
 
         /// <summary>
         /// <p>组件名称编码</p>
         /// </summary>
-        [JsonProperty("ItemCodes")]
+        [Newtonsoft.Json.JsonProperty("ItemCodes")]
         public string[] ItemCodes{ get; set; }
 
         /// <summary>
         /// <p>模糊搜索条件</p>
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// <p>项目id</p>
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public ulong?[] ProjectIds{ get; set; }
 
         /// <summary>
         /// <p>费用归集类型</p><p>枚举值：</p><ul><li>0： 分摊</li><li>1： 归集</li><li>-1： 未分配</li></ul>
         /// </summary>
-        [JsonProperty("AllocationType")]
+        [Newtonsoft.Json.JsonProperty("AllocationType")]
         public long?[] AllocationType{ get; set; }
 
 

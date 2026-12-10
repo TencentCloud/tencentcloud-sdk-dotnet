@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResumeTrainingJobInstanceRequest : AbstractModel
+    public class ResumeTrainingJobInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>训练实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>续训指定的源 checkpoint 子目录（相对源实例 checkpoint 根；空 = 自动选最新）</p>
         /// </summary>
-        [JsonProperty("ResumeCheckpointSubDir")]
+        [Newtonsoft.Json.JsonProperty("ResumeCheckpointSubDir")]
         public string ResumeCheckpointSubDir{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddTimeWindowRequest : AbstractModel
+    public class AddTimeWindowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。可通过 [DescribeDBInstances](https://cloud.tencent.com/document/product/236/15872) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 星期一的可维护时间段，其中每一个时间段的格式形如：10:00-12:00；起始时间按半个小时对齐；最短半个小时，最长三个小时；可设置多个时间段。 一周中应至少设置一天的时间窗。下同。
         /// </summary>
-        [JsonProperty("Monday")]
+        [Newtonsoft.Json.JsonProperty("Monday")]
         public string[] Monday{ get; set; }
 
         /// <summary>
         /// 星期二的可维护时间窗口。 一周中应至少设置一天的时间窗。
         /// </summary>
-        [JsonProperty("Tuesday")]
+        [Newtonsoft.Json.JsonProperty("Tuesday")]
         public string[] Tuesday{ get; set; }
 
         /// <summary>
         /// 星期三的可维护时间窗口。 一周中应至少设置一天的时间窗。
         /// </summary>
-        [JsonProperty("Wednesday")]
+        [Newtonsoft.Json.JsonProperty("Wednesday")]
         public string[] Wednesday{ get; set; }
 
         /// <summary>
         /// 星期四的可维护时间窗口。 一周中应至少设置一天的时间窗。
         /// </summary>
-        [JsonProperty("Thursday")]
+        [Newtonsoft.Json.JsonProperty("Thursday")]
         public string[] Thursday{ get; set; }
 
         /// <summary>
         /// 星期五的可维护时间窗口。 一周中应至少设置一天的时间窗。
         /// </summary>
-        [JsonProperty("Friday")]
+        [Newtonsoft.Json.JsonProperty("Friday")]
         public string[] Friday{ get; set; }
 
         /// <summary>
         /// 星期六的可维护时间窗口。 一周中应至少设置一天的时间窗。
         /// </summary>
-        [JsonProperty("Saturday")]
+        [Newtonsoft.Json.JsonProperty("Saturday")]
         public string[] Saturday{ get; set; }
 
         /// <summary>
         /// 星期日的可维护时间窗口。 一周中应至少设置一天的时间窗。
         /// </summary>
-        [JsonProperty("Sunday")]
+        [Newtonsoft.Json.JsonProperty("Sunday")]
         public string[] Sunday{ get; set; }
 
         /// <summary>
         /// 最大延迟阈值（秒），仅对主实例和灾备实例有效。默认值：10，取值范围：1-10的整数。
         /// </summary>
-        [JsonProperty("MaxDelayTime")]
+        [Newtonsoft.Json.JsonProperty("MaxDelayTime")]
         public ulong? MaxDelayTime{ get; set; }
 
 

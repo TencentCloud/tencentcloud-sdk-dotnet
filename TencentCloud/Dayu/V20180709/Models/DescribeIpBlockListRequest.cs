@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIpBlockListRequest : AbstractModel
+    public class DescribeIpBlockListRequest : TencentCloud.Common.AbstractModel
     {
         
 

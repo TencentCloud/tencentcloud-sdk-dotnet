@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tms.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetFinancialLLMTaskResultResponse : AbstractModel
+    public class GetFinancialLLMTaskResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,43 +28,43 @@ namespace TencentCloud.Tms.V20201229.Models
         /// - Processing: 任务进行中，建议10秒后再查询
         /// - Failed: 任务失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 该字段标识服务检测到的违规点，具体内容参阅数据结构[FinancialLLMViolationDetail](https://cloud.tencent.com/document/api/1124/51861#FinancialLLMViolationDetail)
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public FinancialLLMViolationDetail[] Details{ get; set; }
 
         /// <summary>
         /// 本次检测的违规点列表
         /// </summary>
-        [JsonProperty("ReviewedLabels")]
+        [Newtonsoft.Json.JsonProperty("ReviewedLabels")]
         public string[] ReviewedLabels{ get; set; }
 
         /// <summary>
         /// 审校任务的开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 若审校任务失败（Status="Failed"），该字段返回失败的具体原因。
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
         /// <summary>
         /// 该字段为历史结构字段，不再推荐使用。
         /// </summary>
-        [JsonProperty("ModerationResult")]
+        [Newtonsoft.Json.JsonProperty("ModerationResult")]
         public string ModerationResult{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

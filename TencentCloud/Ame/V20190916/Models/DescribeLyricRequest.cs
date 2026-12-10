@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLyricRequest : AbstractModel
+    public class DescribeLyricRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌曲ID
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Ame.V20190916.Models
         /// <li>LRC-LRC：歌词；</li>
         /// <li>JSON-ST：波形图。</li>
         /// </summary>
-        [JsonProperty("SubItemType")]
+        [Newtonsoft.Json.JsonProperty("SubItemType")]
         public string SubItemType{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetOverSummaryRequest : AbstractModel
+    public class GetOverSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
 

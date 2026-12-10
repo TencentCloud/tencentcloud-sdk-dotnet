@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostFileInfo : AbstractModel
+    public class HostFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志文件夹
         /// </summary>
-        [JsonProperty("LogPath")]
+        [Newtonsoft.Json.JsonProperty("LogPath")]
         public string LogPath{ get; set; }
 
         /// <summary>
         /// 日志文件名
         /// </summary>
-        [JsonProperty("FilePattern")]
+        [Newtonsoft.Json.JsonProperty("FilePattern")]
         public string FilePattern{ get; set; }
 
         /// <summary>
         /// metadata信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomLabels")]
+        [Newtonsoft.Json.JsonProperty("CustomLabels")]
         public string[] CustomLabels{ get; set; }
 
 

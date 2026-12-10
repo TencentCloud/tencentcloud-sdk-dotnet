@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchLogResponse : AbstractModel
+    public class SearchLogResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>匹配检索条件的原始日志的数量</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// <p>透传本次接口返回的Context值，可获取后续更多日志，过期时间1小时</p>
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// <p>符合检索条件的日志是否已全部返回，如未全部返回可使用Context参数获取后续更多日志</p>
         /// </summary>
-        [JsonProperty("ListOver")]
+        [Newtonsoft.Json.JsonProperty("ListOver")]
         public bool? ListOver{ get; set; }
 
         /// <summary>
         /// <p>返回的是否为统计分析（即SQL）结果</p>
         /// </summary>
-        [JsonProperty("Analysis")]
+        [Newtonsoft.Json.JsonProperty("Analysis")]
         public bool? Analysis{ get; set; }
 
         /// <summary>
         /// <p>匹配检索条件的原始日志</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public LogInfo[] Data{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

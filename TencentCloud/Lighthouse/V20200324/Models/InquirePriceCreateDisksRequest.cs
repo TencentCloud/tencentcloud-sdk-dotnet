@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceCreateDisksRequest : AbstractModel
+    public class InquirePriceCreateDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘大小, 单位: GB。
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 云硬盘介质类型。取值: "CLOUD_PREMIUM"(高性能云盘), "CLOUD_SSD"(SSD云硬盘)。
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 新购云硬盘包年包月相关参数设置。
         /// </summary>
-        [JsonProperty("DiskChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("DiskChargePrepaid")]
         public DiskChargePrepaid DiskChargePrepaid{ get; set; }
 
         /// <summary>
         /// 云硬盘个数, 默认值: 1。
         /// </summary>
-        [JsonProperty("DiskCount")]
+        [Newtonsoft.Json.JsonProperty("DiskCount")]
         public long? DiskCount{ get; set; }
 
         /// <summary>
         /// 指定云硬盘备份点配额，不传时默认为不带备份点配额。
         /// 取值范围：0 到 500
         /// </summary>
-        [JsonProperty("DiskBackupQuota")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupQuota")]
         public long? DiskBackupQuota{ get; set; }
 
 

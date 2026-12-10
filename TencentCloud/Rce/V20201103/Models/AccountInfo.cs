@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountInfo : AbstractModel
+    public class AccountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,25 +29,25 @@ namespace TencentCloud.Rce.V20201103.Models
         /// 10004：手机号MD5，中国大陆11位手机号进行MD5加密，取32位小写值
         /// 10005：手机号SHA256，中国大陆11位手机号进行SHA256加密，取64位小写值
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public ulong? AccountType{ get; set; }
 
         /// <summary>
         /// QQ账号信息，AccountType是"1"时，该字段必填。
         /// </summary>
-        [JsonProperty("QQAccount")]
+        [Newtonsoft.Json.JsonProperty("QQAccount")]
         public QQAccountInfo QQAccount{ get; set; }
 
         /// <summary>
         /// 微信账号信息，AccountType是"2"时，该字段必填。
         /// </summary>
-        [JsonProperty("WeChatAccount")]
+        [Newtonsoft.Json.JsonProperty("WeChatAccount")]
         public WeChatAccountInfo WeChatAccount{ get; set; }
 
         /// <summary>
         /// 其它账号信息，AccountType是10004或10005时，该字段必填。
         /// </summary>
-        [JsonProperty("OtherAccount")]
+        [Newtonsoft.Json.JsonProperty("OtherAccount")]
         public OtherAccountInfo OtherAccount{ get; set; }
 
 

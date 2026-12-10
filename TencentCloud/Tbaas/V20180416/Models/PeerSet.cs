@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PeerSet : AbstractModel
+    public class PeerSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("PeerName")]
+        [Newtonsoft.Json.JsonProperty("PeerName")]
         public string PeerName{ get; set; }
 
         /// <summary>
         /// 组织名称
         /// </summary>
-        [JsonProperty("OrgName")]
+        [Newtonsoft.Json.JsonProperty("OrgName")]
         public string OrgName{ get; set; }
 
 

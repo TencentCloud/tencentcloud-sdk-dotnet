@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageFromFamilyRequest : AbstractModel
+    public class DescribeImageFromFamilyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像族
         /// </summary>
-        [JsonProperty("ImageFamily")]
+        [Newtonsoft.Json.JsonProperty("ImageFamily")]
         public string ImageFamily{ get; set; }
 
 

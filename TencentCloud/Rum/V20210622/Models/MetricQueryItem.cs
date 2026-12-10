@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricQueryItem : AbstractModel
+    public class MetricQueryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>事件类型</p>
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// <p>指标名列表，如 count / rate</p>
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public string[] Metrics{ get; set; }
 
         /// <summary>
         /// <p>条目 Key，缺省为 EventType/SubType/MeasurementKey</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>子类型</p>
         /// </summary>
-        [JsonProperty("SubType")]
+        [Newtonsoft.Json.JsonProperty("SubType")]
         public string SubType{ get; set; }
 
         /// <summary>
         /// <p>分位/均值测量键</p>
         /// </summary>
-        [JsonProperty("MeasurementKey")]
+        [Newtonsoft.Json.JsonProperty("MeasurementKey")]
         public string MeasurementKey{ get; set; }
 
 

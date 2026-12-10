@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWordSamplesRequest : AbstractModel
+    public class CreateWordSamplesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 6. Review：通过光学字符识别技术、音频识别技术，进行不适宜内容识别，等价于 3+4；
         /// 7. All：通过光学字符识别技术、音频识别技术，进行内容识别、不适宜内容识别，等价于 1+2+3+4。
         /// </summary>
-        [JsonProperty("Usages")]
+        [Newtonsoft.Json.JsonProperty("Usages")]
         public string[] Usages{ get; set; }
 
         /// <summary>
         /// 关键词，数组长度限制：100。
         /// </summary>
-        [JsonProperty("Words")]
+        [Newtonsoft.Json.JsonProperty("Words")]
         public AiSampleWordInfo[] Words{ get; set; }
 
 

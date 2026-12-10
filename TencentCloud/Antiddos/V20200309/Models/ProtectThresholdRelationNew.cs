@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectThresholdRelationNew : AbstractModel
+    public class ProtectThresholdRelationNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// high(严格)
         /// ]
         /// </summary>
-        [JsonProperty("DDoSLevel")]
+        [Newtonsoft.Json.JsonProperty("DDoSLevel")]
         public string DDoSLevel{ get; set; }
 
         /// <summary>
         /// DDoS清洗阈值，单位Mbps
         /// </summary>
-        [JsonProperty("DDoSThreshold")]
+        [Newtonsoft.Json.JsonProperty("DDoSThreshold")]
         public ulong? DDoSThreshold{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// off(关闭)
         /// ]
         /// </summary>
-        [JsonProperty("DDoSAI")]
+        [Newtonsoft.Json.JsonProperty("DDoSAI")]
         public string DDoSAI{ get; set; }
 
         /// <summary>
@@ -55,95 +53,95 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 1(开启)
         /// ]
         /// </summary>
-        [JsonProperty("CCEnable")]
+        [Newtonsoft.Json.JsonProperty("CCEnable")]
         public ulong? CCEnable{ get; set; }
 
         /// <summary>
         /// CC清洗阈值，单位QPS
         /// </summary>
-        [JsonProperty("CCThreshold")]
+        [Newtonsoft.Json.JsonProperty("CCThreshold")]
         public ulong? CCThreshold{ get; set; }
 
         /// <summary>
         /// 所属的资源实例
         /// </summary>
-        [JsonProperty("InstanceDetailList")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetailList")]
         public InstanceRelation[] InstanceDetailList{ get; set; }
 
         /// <summary>
         /// 域名与协议纬度的防护阈值
         /// </summary>
-        [JsonProperty("ListenerCcThresholdList")]
+        [Newtonsoft.Json.JsonProperty("ListenerCcThresholdList")]
         public ListenerCcThresholdConfig[] ListenerCcThresholdList{ get; set; }
 
         /// <summary>
         /// SYN FLOOD流量阈值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SynFloodThreshold")]
+        [Newtonsoft.Json.JsonProperty("SynFloodThreshold")]
         public ulong? SynFloodThreshold{ get; set; }
 
         /// <summary>
         /// SYN FLOOD包量阈值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SynFloodPktThreshold")]
+        [Newtonsoft.Json.JsonProperty("SynFloodPktThreshold")]
         public ulong? SynFloodPktThreshold{ get; set; }
 
         /// <summary>
         /// UDP FLOOD流量阈值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UdpFloodThreshold")]
+        [Newtonsoft.Json.JsonProperty("UdpFloodThreshold")]
         public ulong? UdpFloodThreshold{ get; set; }
 
         /// <summary>
         /// UDP FLOOD包量阈值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UdpFloodPktThreshold")]
+        [Newtonsoft.Json.JsonProperty("UdpFloodPktThreshold")]
         public ulong? UdpFloodPktThreshold{ get; set; }
 
         /// <summary>
         /// ACK FLOOD流量阈值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AckFloodThreshold")]
+        [Newtonsoft.Json.JsonProperty("AckFloodThreshold")]
         public ulong? AckFloodThreshold{ get; set; }
 
         /// <summary>
         /// ACK FLOOD包量阈值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AckFloodPktThreshold")]
+        [Newtonsoft.Json.JsonProperty("AckFloodPktThreshold")]
         public ulong? AckFloodPktThreshold{ get; set; }
 
         /// <summary>
         /// SYNACK FLOOD流量阈值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SynAckFloodThreshold")]
+        [Newtonsoft.Json.JsonProperty("SynAckFloodThreshold")]
         public ulong? SynAckFloodThreshold{ get; set; }
 
         /// <summary>
         /// SYNACK FLOOD包量阈值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SynAckFloodPktThreshold")]
+        [Newtonsoft.Json.JsonProperty("SynAckFloodPktThreshold")]
         public ulong? SynAckFloodPktThreshold{ get; set; }
 
         /// <summary>
         /// RST FLOOD流量阈值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RstFloodThreshold")]
+        [Newtonsoft.Json.JsonProperty("RstFloodThreshold")]
         public ulong? RstFloodThreshold{ get; set; }
 
         /// <summary>
         /// RST FLOOD包量阈值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RstFloodPktThreshold")]
+        [Newtonsoft.Json.JsonProperty("RstFloodPktThreshold")]
         public ulong? RstFloodPktThreshold{ get; set; }
 
 

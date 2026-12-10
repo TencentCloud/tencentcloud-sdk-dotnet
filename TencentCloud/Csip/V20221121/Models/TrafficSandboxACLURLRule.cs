@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxACLURLRule : AbstractModel
+    public class TrafficSandboxACLURLRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// URL 列表
         /// 入参限制：每项支持域名通配符，如 *.example.com、api.*.example.com、example.com/api/*
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string[] URL{ get; set; }
 
         /// <summary>
         /// 排除的 URL 列表
         /// 入参限制：格式同 URL
         /// </summary>
-        [JsonProperty("URLExcept")]
+        [Newtonsoft.Json.JsonProperty("URLExcept")]
         public string[] URLExcept{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// http：HTTP 协议
         /// https：HTTPS 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string[] Protocol{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// OPTIONS
         /// PATCH
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string[] Method{ get; set; }
 
 

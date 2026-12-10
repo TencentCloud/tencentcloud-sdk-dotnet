@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcResourceDashboardRequest : AbstractModel
+    public class DescribeVpcResourceDashboardRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Vpc实例ID，例如：vpc-f1xjkw1b。</p>
         /// </summary>
-        [JsonProperty("VpcIds")]
+        [Newtonsoft.Json.JsonProperty("VpcIds")]
         public string[] VpcIds{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportIgnoreRuleEffectHostListRequest : AbstractModel
+    public class ExportIgnoreRuleEffectHostListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测项id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 过滤条件。
         /// <li>AliasName- String- 主机别名</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

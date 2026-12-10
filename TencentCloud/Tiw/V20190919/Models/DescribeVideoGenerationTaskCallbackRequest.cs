@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVideoGenerationTaskCallbackRequest : AbstractModel
+    public class DescribeVideoGenerationTaskCallbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用的SdkAppId
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
 

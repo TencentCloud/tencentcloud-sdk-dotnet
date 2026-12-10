@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cim.V20190318.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSdkAppidRequest : AbstractModel
+    public class DescribeSdkAppidRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobLogResponse : AbstractModel
+    public class DescribeJobLogResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志行数据。</p>
         /// </summary>
-        [JsonProperty("Lines")]
+        [Newtonsoft.Json.JsonProperty("Lines")]
         public string[] Lines{ get; set; }
 
         /// <summary>
         /// <p>下一页游标（不透明令牌，原样透传回请求即可；无更多日志时不返回）。</p>
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public string Cursor{ get; set; }
 
         /// <summary>
         /// <p>是否还有更多日志。</p>
         /// </summary>
-        [JsonProperty("HasMore")]
+        [Newtonsoft.Json.JsonProperty("HasMore")]
         public bool? HasMore{ get; set; }
 
         /// <summary>
         /// <p>日志条目列表。</p>
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public ClsLogEntry[] Results{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

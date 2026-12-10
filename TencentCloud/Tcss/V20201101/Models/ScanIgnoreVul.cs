@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanIgnoreVul : AbstractModel
+    public class ScanIgnoreVul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// 漏洞CVEID
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
         /// 漏洞PocID
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
         /// <summary>
         /// 忽略的仓库镜像数
         /// </summary>
-        [JsonProperty("RegistryImageCount")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageCount")]
         public long? RegistryImageCount{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 是否忽略所有镜像：0：否/1：是
         /// </summary>
-        [JsonProperty("IsIgnoreAll")]
+        [Newtonsoft.Json.JsonProperty("IsIgnoreAll")]
         public long? IsIgnoreAll{ get; set; }
 
         /// <summary>
         /// 忽略的本地镜像数
         /// </summary>
-        [JsonProperty("LocalImageCount")]
+        [Newtonsoft.Json.JsonProperty("LocalImageCount")]
         public long? LocalImageCount{ get; set; }
 
 

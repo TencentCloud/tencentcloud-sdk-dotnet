@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddEditAccessControlRuleRequest : AbstractModel
+    public class AddEditAccessControlRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 增加策略信息，策略id为空，编辑策略是id不能为空
         /// </summary>
-        [JsonProperty("RuleInfo")]
+        [Newtonsoft.Json.JsonProperty("RuleInfo")]
         public AccessControlRuleInfo RuleInfo{ get; set; }
 
         /// <summary>
         /// 仅在白名单时候使用
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
 

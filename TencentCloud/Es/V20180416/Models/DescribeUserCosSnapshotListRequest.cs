@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserCosSnapshotListRequest : AbstractModel
+    public class DescribeUserCosSnapshotListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>cos桶名</p>
         /// </summary>
-        [JsonProperty("CosBucket")]
+        [Newtonsoft.Json.JsonProperty("CosBucket")]
         public string CosBucket{ get; set; }
 
         /// <summary>
         /// <p>bucket 桶下的备份路径</p>
         /// </summary>
-        [JsonProperty("BasePath")]
+        [Newtonsoft.Json.JsonProperty("BasePath")]
         public string BasePath{ get; set; }
 
         /// <summary>
         /// <p>云上集群迁移集群名</p>
         /// </summary>
-        [JsonProperty("ClusterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ClusterInstanceId")]
         public string ClusterInstanceId{ get; set; }
 
         /// <summary>
         /// <p>es 集群仓库</p>
         /// </summary>
-        [JsonProperty("PaasEsRepository")]
+        [Newtonsoft.Json.JsonProperty("PaasEsRepository")]
         public string PaasEsRepository{ get; set; }
 
 

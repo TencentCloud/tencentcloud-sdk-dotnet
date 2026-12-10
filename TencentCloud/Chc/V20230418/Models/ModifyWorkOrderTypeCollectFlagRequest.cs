@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWorkOrderTypeCollectFlagRequest : AbstractModel
+    public class ModifyWorkOrderTypeCollectFlagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工单类型的唯一英文标识
         /// </summary>
-        [JsonProperty("WorkOrderType")]
+        [Newtonsoft.Json.JsonProperty("WorkOrderType")]
         public string WorkOrderType{ get; set; }
 
 

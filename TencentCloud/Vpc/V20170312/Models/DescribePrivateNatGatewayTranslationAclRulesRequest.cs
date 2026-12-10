@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrivateNatGatewayTranslationAclRulesRequest : AbstractModel
+    public class DescribePrivateNatGatewayTranslationAclRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私网网关唯一`ID`，形如：`intranat-xxxxxxxx`。
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// 转换规则目标，可选值LOCAL。
         /// </summary>
-        [JsonProperty("TranslationDirection")]
+        [Newtonsoft.Json.JsonProperty("TranslationDirection")]
         public string TranslationDirection{ get; set; }
 
         /// <summary>
         /// 转换规则类型，可选值NETWORK_LAYER、TRANSPORT_LAYER。分别对应三层、四层。
         /// </summary>
-        [JsonProperty("TranslationType")]
+        [Newtonsoft.Json.JsonProperty("TranslationType")]
         public string TranslationType{ get; set; }
 
         /// <summary>
         /// 映射后`IP`,当转换规则类型为四层时为`IP`池。
         /// </summary>
-        [JsonProperty("TranslationIp")]
+        [Newtonsoft.Json.JsonProperty("TranslationIp")]
         public string TranslationIp{ get; set; }
 
         /// <summary>
         /// 映射前`IP`,当转换规则类型为三层时有效。
         /// </summary>
-        [JsonProperty("OriginalIp")]
+        [Newtonsoft.Json.JsonProperty("OriginalIp")]
         public string OriginalIp{ get; set; }
 
         /// <summary>
         /// 偏移量。默认值为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数目，默认值为20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// ACL规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 过滤条件。<li>AclRuleId - Integer - ACL规则ID。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

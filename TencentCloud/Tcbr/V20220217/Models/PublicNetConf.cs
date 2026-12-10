@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicNetConf : AbstractModel
+    public class PublicNetConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启公网访问</p><p>枚举值：</p><ul><li>ENABLE： 开启公网访问</li><li>DISABLE： 关闭公网访问</li></ul>
         /// </summary>
-        [JsonProperty("PublicNetStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicNetStatus")]
         public string PublicNetStatus{ get; set; }
 
 

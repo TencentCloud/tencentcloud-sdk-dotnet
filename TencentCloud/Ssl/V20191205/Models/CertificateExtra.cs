@@ -17,69 +17,67 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertificateExtra : AbstractModel
+    public class CertificateExtra : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>证书可配置域名数量。</p>
         /// </summary>
-        [JsonProperty("DomainNumber")]
+        [Newtonsoft.Json.JsonProperty("DomainNumber")]
         public string DomainNumber{ get; set; }
 
         /// <summary>
         /// <p>续费原证书 ID。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginCertificateId")]
+        [Newtonsoft.Json.JsonProperty("OriginCertificateId")]
         public string OriginCertificateId{ get; set; }
 
         /// <summary>
         /// <p>重颁发证书原始 ID。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReplacedBy")]
+        [Newtonsoft.Json.JsonProperty("ReplacedBy")]
         public string ReplacedBy{ get; set; }
 
         /// <summary>
         /// <p>重颁发证书ID。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReplacedFor")]
+        [Newtonsoft.Json.JsonProperty("ReplacedFor")]
         public string ReplacedFor{ get; set; }
 
         /// <summary>
         /// <p>续费证书 ID。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RenewOrder")]
+        [Newtonsoft.Json.JsonProperty("RenewOrder")]
         public string RenewOrder{ get; set; }
 
         /// <summary>
         /// <p>是否是国密证书</p>
         /// </summary>
-        [JsonProperty("SMCert")]
+        [Newtonsoft.Json.JsonProperty("SMCert")]
         public long? SMCert{ get; set; }
 
         /// <summary>
         /// <p>公司类型，取值：1（个人）；2（公司）</p>
         /// </summary>
-        [JsonProperty("CompanyType")]
+        [Newtonsoft.Json.JsonProperty("CompanyType")]
         public long? CompanyType{ get; set; }
 
         /// <summary>
         /// <p>下一张订阅服务续期证书ID</p>
         /// </summary>
-        [JsonProperty("ServiceRenewCertificateId")]
+        [Newtonsoft.Json.JsonProperty("ServiceRenewCertificateId")]
         public string ServiceRenewCertificateId{ get; set; }
 
         /// <summary>
         /// <p>上一张订阅服务来源证书ID</p>
         /// </summary>
-        [JsonProperty("ServiceOriginCertificateId")]
+        [Newtonsoft.Json.JsonProperty("ServiceOriginCertificateId")]
         public string ServiceOriginCertificateId{ get; set; }
 
 

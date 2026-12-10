@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetResourcePrivilegeDetailRsp : AbstractModel
+    public class GetResourcePrivilegeDetailRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限详情列表
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public ResourcePrivilegeDetail[] Details{ get; set; }
 
         /// <summary>
         /// 总计
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AKSKLeak : AbstractModel
+    public class AKSKLeak : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AK编码
         /// </summary>
-        [JsonProperty("AK")]
+        [Newtonsoft.Json.JsonProperty("AK")]
         public string AK{ get; set; }
 
         /// <summary>
         /// SK编码
         /// </summary>
-        [JsonProperty("SK")]
+        [Newtonsoft.Json.JsonProperty("SK")]
         public string SK{ get; set; }
 
         /// <summary>
         /// URL编码
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
 

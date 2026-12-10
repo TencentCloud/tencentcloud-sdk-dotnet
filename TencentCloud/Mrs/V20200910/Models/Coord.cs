@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Coord : AbstractModel
+    public class Coord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 坐标
         /// </summary>
-        [JsonProperty("Points")]
+        [Newtonsoft.Json.JsonProperty("Points")]
         public Point[] Points{ get; set; }
 
 

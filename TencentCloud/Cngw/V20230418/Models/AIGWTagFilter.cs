@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWTagFilter : AbstractModel
+    public class AIGWTagFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>匹配策略</p><p>枚举值：</p><ul><li>AND： 并</li><li>OR： 或</li></ul>
         /// </summary>
-        [JsonProperty("MatchStrategy")]
+        [Newtonsoft.Json.JsonProperty("MatchStrategy")]
         public string MatchStrategy{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
 

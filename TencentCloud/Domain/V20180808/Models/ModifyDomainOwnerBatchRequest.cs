@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDomainOwnerBatchRequest : AbstractModel
+    public class ModifyDomainOwnerBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要过户的域名。
         /// 一次提交不大于4000个
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// 转入账户的主uin。
         /// </summary>
-        [JsonProperty("NewOwnerUin")]
+        [Newtonsoft.Json.JsonProperty("NewOwnerUin")]
         public string NewOwnerUin{ get; set; }
 
         /// <summary>
         /// 是否同时转移对应的 DNS 解析域名，默认false
         /// </summary>
-        [JsonProperty("TransferDns")]
+        [Newtonsoft.Json.JsonProperty("TransferDns")]
         public bool? TransferDns{ get; set; }
 
         /// <summary>
         /// 转入账户的appid。
         /// </summary>
-        [JsonProperty("NewOwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("NewOwnerAppId")]
         public string NewOwnerAppId{ get; set; }
 
 

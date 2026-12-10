@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SocCheckResult : AbstractModel
+    public class SocCheckResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检查项的uuid
         /// </summary>
-        [JsonProperty("CheckId")]
+        [Newtonsoft.Json.JsonProperty("CheckId")]
         public string CheckId{ get; set; }
 
         /// <summary>
         /// 配置要求
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 检查项的类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 检查对象
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 策略名
         /// </summary>
-        [JsonProperty("PloyName")]
+        [Newtonsoft.Json.JsonProperty("PloyName")]
         public string PloyName{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("PloyId")]
+        [Newtonsoft.Json.JsonProperty("PloyId")]
         public long? PloyId{ get; set; }
 
         /// <summary>
         /// 正常,低危,中危,高危
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 不符合数
         /// </summary>
-        [JsonProperty("FailAssetNum")]
+        [Newtonsoft.Json.JsonProperty("FailAssetNum")]
         public long? FailAssetNum{ get; set; }
 
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("TotalAssetNum")]
+        [Newtonsoft.Json.JsonProperty("TotalAssetNum")]
         public long? TotalAssetNum{ get; set; }
 
         /// <summary>
         /// 处置建议url链接
         /// </summary>
-        [JsonProperty("DealUrl")]
+        [Newtonsoft.Json.JsonProperty("DealUrl")]
         public string DealUrl{ get; set; }
 
 

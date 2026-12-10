@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AffectedComponent : AbstractModel
+    public class AffectedComponent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 受漏洞影响的组件名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 受漏洞影响的版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AffectedVersionList")]
+        [Newtonsoft.Json.JsonProperty("AffectedVersionList")]
         public string[] AffectedVersionList{ get; set; }
 
         /// <summary>
         /// 修复此漏洞的版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FixedVersionList")]
+        [Newtonsoft.Json.JsonProperty("FixedVersionList")]
         public string[] FixedVersionList{ get; set; }
 
 

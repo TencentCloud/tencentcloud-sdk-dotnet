@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SharedSubscriptionGroupWithSubscriptions : AbstractModel
+    public class SharedSubscriptionGroupWithSubscriptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>共享组名</p>
         /// </summary>
-        [JsonProperty("SharedName")]
+        [Newtonsoft.Json.JsonProperty("SharedName")]
         public string SharedName{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p><p>单位：毫秒级时间戳</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p><p>单位：毫秒级时间戳</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>订阅表达式</p>
         /// </summary>
-        [JsonProperty("TopicFilters")]
+        [Newtonsoft.Json.JsonProperty("TopicFilters")]
         public string[] TopicFilters{ get; set; }
 
 

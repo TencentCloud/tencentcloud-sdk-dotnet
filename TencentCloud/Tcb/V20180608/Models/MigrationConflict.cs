@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrationConflict : AbstractModel
+    public class MigrationConflict : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>migration 版本号</p><p>参数格式：纯数字，14位时间格式</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>migration 版本名</p><p>参数格式：仅允许小写字母和下划线</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>数据库已应用migration的版本名</p><p>参数格式：仅允许小写字母和下划线</p>
         /// </summary>
-        [JsonProperty("RemoteName")]
+        [Newtonsoft.Json.JsonProperty("RemoteName")]
         public string RemoteName{ get; set; }
 
         /// <summary>
         /// <p>本次sql计算出来的checksum</p>
         /// </summary>
-        [JsonProperty("LocalChecksum")]
+        [Newtonsoft.Json.JsonProperty("LocalChecksum")]
         public string LocalChecksum{ get; set; }
 
         /// <summary>
         /// <p>已应用的migration，数据库存储的checksum</p>
         /// </summary>
-        [JsonProperty("RemoteChecksum")]
+        [Newtonsoft.Json.JsonProperty("RemoteChecksum")]
         public string RemoteChecksum{ get; set; }
 
         /// <summary>
         /// <p>归入该分组的原因</p>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// <p>冲突信息</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

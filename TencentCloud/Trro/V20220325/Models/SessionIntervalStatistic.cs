@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionIntervalStatistic : AbstractModel
+    public class SessionIntervalStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 活跃现场设备数
         /// </summary>
-        [JsonProperty("ActiveFieldDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("ActiveFieldDeviceNum")]
         public ulong? ActiveFieldDeviceNum{ get; set; }
 
         /// <summary>
         /// 活跃远端设备数
         /// </summary>
-        [JsonProperty("ActiveRemoteDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("ActiveRemoteDeviceNum")]
         public ulong? ActiveRemoteDeviceNum{ get; set; }
 
         /// <summary>
         /// 会话数量
         /// </summary>
-        [JsonProperty("SessionNum")]
+        [Newtonsoft.Json.JsonProperty("SessionNum")]
         public ulong? SessionNum{ get; set; }
 
         /// <summary>
         /// 会话时长，单位：分钟
         /// </summary>
-        [JsonProperty("TotalDuration")]
+        [Newtonsoft.Json.JsonProperty("TotalDuration")]
         public ulong? TotalDuration{ get; set; }
 
         /// <summary>
         /// 时间戳，单位：秒
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 时间戳，单位：秒
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// 优良会话占比，单位：%
         /// </summary>
-        [JsonProperty("NotBadSessionRatio")]
+        [Newtonsoft.Json.JsonProperty("NotBadSessionRatio")]
         public ulong? NotBadSessionRatio{ get; set; }
 
 

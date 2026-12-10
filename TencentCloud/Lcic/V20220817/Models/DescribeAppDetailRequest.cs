@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppDetailRequest : AbstractModel
+    public class DescribeAppDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID。低代码互动课堂的SdkAppId。
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 开发商ID
         /// </summary>
-        [JsonProperty("DeveloperId")]
+        [Newtonsoft.Json.JsonProperty("DeveloperId")]
         public string DeveloperId{ get; set; }
 
 

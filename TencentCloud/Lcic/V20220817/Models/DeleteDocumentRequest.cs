@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDocumentRequest : AbstractModel
+    public class DeleteDocumentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文档ID。
         /// </summary>
-        [JsonProperty("DocumentId")]
+        [Newtonsoft.Json.JsonProperty("DocumentId")]
         public string DocumentId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBasicCCThresholdRequest : AbstractModel
+    public class DescribeBasicCCThresholdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询的IP地址，取值如：1.1.1.1
         /// </summary>
-        [JsonProperty("BasicIp")]
+        [Newtonsoft.Json.JsonProperty("BasicIp")]
         public string BasicIp{ get; set; }
 
         /// <summary>
         /// 查询IP所属地域，取值如：gz、bj、sh、hk等地域缩写
         /// </summary>
-        [JsonProperty("BasicRegion")]
+        [Newtonsoft.Json.JsonProperty("BasicRegion")]
         public string BasicRegion{ get; set; }
 
         /// <summary>
         /// 专区类型，取值如：公有云专区：public，黑石专区：bm, NAT服务器专区：nat，互联网通道：channel。
         /// </summary>
-        [JsonProperty("BasicBizType")]
+        [Newtonsoft.Json.JsonProperty("BasicBizType")]
         public string BasicBizType{ get; set; }
 
         /// <summary>
         /// 设备类型，取值如：服务器：cvm，公有云负载均衡：clb，黑石负载均衡：lb，NAT服务器：nat，互联网通道：channel.
         /// </summary>
-        [JsonProperty("BasicDeviceType")]
+        [Newtonsoft.Json.JsonProperty("BasicDeviceType")]
         public string BasicDeviceType{ get; set; }
 
         /// <summary>
         /// 可选，IPInstance Nat 网关（如果查询的设备类型是NAT服务器，需要传此参数，通过nat资源查询接口获取）
         /// </summary>
-        [JsonProperty("BasicIpInstance")]
+        [Newtonsoft.Json.JsonProperty("BasicIpInstance")]
         public string BasicIpInstance{ get; set; }
 
         /// <summary>
         /// 可选，运营商线路（如果查询的设备类型是NAT服务器，需要传此参数为5）
         /// </summary>
-        [JsonProperty("BasicIspCode")]
+        [Newtonsoft.Json.JsonProperty("BasicIspCode")]
         public ulong? BasicIspCode{ get; set; }
 
 

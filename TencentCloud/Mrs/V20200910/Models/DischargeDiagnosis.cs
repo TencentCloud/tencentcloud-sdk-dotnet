@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DischargeDiagnosis : AbstractModel
+    public class DischargeDiagnosis : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表格位置
         /// </summary>
-        [JsonProperty("TableIndex")]
+        [Newtonsoft.Json.JsonProperty("TableIndex")]
         public long? TableIndex{ get; set; }
 
         /// <summary>
         /// 出院诊断
         /// </summary>
-        [JsonProperty("OutDiagnosis")]
+        [Newtonsoft.Json.JsonProperty("OutDiagnosis")]
         public BlockInfo OutDiagnosis{ get; set; }
 
         /// <summary>
         /// 疾病编码
         /// </summary>
-        [JsonProperty("DiseaseCode")]
+        [Newtonsoft.Json.JsonProperty("DiseaseCode")]
         public BlockInfo DiseaseCode{ get; set; }
 
         /// <summary>
         /// 入院情况
         /// </summary>
-        [JsonProperty("InStatus")]
+        [Newtonsoft.Json.JsonProperty("InStatus")]
         public BlockInfo InStatus{ get; set; }
 
         /// <summary>
         /// 出院情况
         /// </summary>
-        [JsonProperty("OutStatus")]
+        [Newtonsoft.Json.JsonProperty("OutStatus")]
         public BlockInfo OutStatus{ get; set; }
 
 

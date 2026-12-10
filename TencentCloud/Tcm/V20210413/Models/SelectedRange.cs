@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SelectedRange : AbstractModel
+    public class SelectedRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 选中的项目详细内容
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public SelectedItems[] Items{ get; set; }
 
         /// <summary>
         /// 是否全选
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         public bool? All{ get; set; }
 
 

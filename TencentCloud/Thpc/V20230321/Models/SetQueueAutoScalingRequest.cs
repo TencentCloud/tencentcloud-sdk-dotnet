@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetQueueAutoScalingRequest : AbstractModel
+    public class SetQueueAutoScalingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群 ID。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 队列名称。
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>伸缩容量策略，用于设置目标容量及容量单位。单独传入时仅更新容量相关配置，未传字段保持原值。</p>
         /// </summary>
-        [JsonProperty("ScalingPolicy")]
+        [Newtonsoft.Json.JsonProperty("ScalingPolicy")]
         public ScalingPolicy ScalingPolicy{ get; set; }
 
         /// <summary>
         /// <p>扩容策略，用于配置启动模板、机型族、GPU 卡数、规格优先级和多可用区等扩容方式。单独传入时仅更新扩容相关配置，未传字段保持原值。</p>
         /// </summary>
-        [JsonProperty("ExpansionPolicy")]
+        [Newtonsoft.Json.JsonProperty("ExpansionPolicy")]
         public ExpansionPolicy ExpansionPolicy{ get; set; }
 
 

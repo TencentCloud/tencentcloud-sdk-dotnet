@@ -17,35 +17,39 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAvatarEditingLiveResponse : AbstractModel
+    public class CreateAvatarEditingLiveResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实时编辑会话ID</p>
         /// </summary>
-        [JsonProperty("LiveId")]
+        [Newtonsoft.Json.JsonProperty("LiveId")]
         public string LiveId{ get; set; }
 
         /// <summary>
         /// <p>实时编辑会话的状态</p><p>枚举值：</p><ul><li>waiting： 等待中</li><li>on_live： 直播中</li><li>ending： 结束中</li><li>ended： 已结束</li><li>prepared： 准备中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>通道ID，这里是待编辑的直播流的源ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
+
+        /// <summary>
+        /// <p>转推任务ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RelayTaskId")]
+        public string RelayTaskId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 
@@ -57,6 +61,7 @@ namespace TencentCloud.Live.V20180801.Models
             this.SetParamSimple(map, prefix + "LiveId", this.LiveId);
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "ChannelId", this.ChannelId);
+            this.SetParamSimple(map, prefix + "RelayTaskId", this.RelayTaskId);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

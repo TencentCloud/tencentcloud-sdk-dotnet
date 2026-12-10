@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupTotalSize : AbstractModel
+    public class BackupTotalSize : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全量备份总大小，单位字节
         /// </summary>
-        [JsonProperty("SnapshotSize")]
+        [Newtonsoft.Json.JsonProperty("SnapshotSize")]
         public long? SnapshotSize{ get; set; }
 
         /// <summary>
         /// 增量备份总大小
         /// </summary>
-        [JsonProperty("OplogSize")]
+        [Newtonsoft.Json.JsonProperty("OplogSize")]
         public long? OplogSize{ get; set; }
 
         /// <summary>
         /// 免费额度
         /// </summary>
-        [JsonProperty("FreeQuota")]
+        [Newtonsoft.Json.JsonProperty("FreeQuota")]
         public long? FreeQuota{ get; set; }
 
 

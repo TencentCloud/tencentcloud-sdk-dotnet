@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelTaskOptionsRequest : AbstractModel
+    public class DescribeModelTaskOptionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型类型（如 LLM、Embedding、ML），不传返回全部类型的 Tasks</p>
         /// </summary>
-        [JsonProperty("ModelType")]
+        [Newtonsoft.Json.JsonProperty("ModelType")]
         public string ModelType{ get; set; }
 
 

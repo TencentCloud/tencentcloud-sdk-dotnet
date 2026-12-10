@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L7Backend : AbstractModel
+    public class L7Backend : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 绑定类别（0代表黑石物理机，1代表虚拟机IP）。
         /// </summary>
-        [JsonProperty("BindType")]
+        [Newtonsoft.Json.JsonProperty("BindType")]
         public long? BindType{ get; set; }
 
         /// <summary>
         /// 主机端口。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 权重。
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// 当前绑定关系的健康检查状态（Dead代表不健康，Alive代表健康）。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 黑石物理机的主机ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 黑石物理机的别名。
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 主机IP。
         /// </summary>
-        [JsonProperty("LanIp")]
+        [Newtonsoft.Json.JsonProperty("LanIp")]
         public string LanIp{ get; set; }
 
         /// <summary>
         /// 黑石物理机的管理IP。
         /// </summary>
-        [JsonProperty("MgtIp")]
+        [Newtonsoft.Json.JsonProperty("MgtIp")]
         public string MgtIp{ get; set; }
 
         /// <summary>
         /// 黑石物理机当前可以执行的操作。
         /// </summary>
-        [JsonProperty("Operates")]
+        [Newtonsoft.Json.JsonProperty("Operates")]
         public string[] Operates{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudNativeAPIGatewaysRequest : AbstractModel
+    public class DescribeCloudNativeAPIGatewaysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>返回数量，默认为 20，最大值为 100。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认为 0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>请求过滤参数，支持按照实例名称、ID和标签键值（Name、GatewayId、Tag）筛选</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>是否按照地域进行过滤</p>
         /// </summary>
-        [JsonProperty("EnableRegionFilter")]
+        [Newtonsoft.Json.JsonProperty("EnableRegionFilter")]
         public bool? EnableRegionFilter{ get; set; }
 
 

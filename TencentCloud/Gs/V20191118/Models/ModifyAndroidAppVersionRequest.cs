@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAndroidAppVersionRequest : AbstractModel
+    public class ModifyAndroidAppVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓应用 Id
         /// </summary>
-        [JsonProperty("AndroidAppId")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppId")]
         public string AndroidAppId{ get; set; }
 
         /// <summary>
         /// 安卓应用版本 Id
         /// </summary>
-        [JsonProperty("AndroidAppVersion")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppVersion")]
         public string AndroidAppVersion{ get; set; }
 
         /// <summary>
         /// 安卓应用版本名称
         /// </summary>
-        [JsonProperty("AndroidAppVersionName")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppVersionName")]
         public string AndroidAppVersionName{ get; set; }
 
         /// <summary>
         /// 应用 shell 安装命令（支持多条命令执行，通过 && 组合；只在应用 AppMode 为 ADVANCED 高级模式下 才会生效）
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 应用 shell 卸载命令（支持多条命令执行，通过 && 组合；只在应用 AppMode 为 ADVANCED 高级模式下 才会生效）
         /// </summary>
-        [JsonProperty("UninstallCommand")]
+        [Newtonsoft.Json.JsonProperty("UninstallCommand")]
         public string UninstallCommand{ get; set; }
 
 

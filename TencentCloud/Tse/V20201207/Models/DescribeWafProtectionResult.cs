@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWafProtectionResult : AbstractModel
+    public class DescribeWafProtectionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全局防护状态
         /// </summary>
-        [JsonProperty("GlobalStatus")]
+        [Newtonsoft.Json.JsonProperty("GlobalStatus")]
         public string GlobalStatus{ get; set; }
 
         /// <summary>
         /// 服务防护状态
         /// </summary>
-        [JsonProperty("ServicesStatus")]
+        [Newtonsoft.Json.JsonProperty("ServicesStatus")]
         public ServiceWafStatus[] ServicesStatus{ get; set; }
 
         /// <summary>
         /// 路由防护状态
         /// </summary>
-        [JsonProperty("RouteStatus")]
+        [Newtonsoft.Json.JsonProperty("RouteStatus")]
         public RouteWafStatus[] RouteStatus{ get; set; }
 
         /// <summary>
         /// 对象防护状态
         /// </summary>
-        [JsonProperty("ObjectStatus")]
+        [Newtonsoft.Json.JsonProperty("ObjectStatus")]
         public string ObjectStatus{ get; set; }
 
 

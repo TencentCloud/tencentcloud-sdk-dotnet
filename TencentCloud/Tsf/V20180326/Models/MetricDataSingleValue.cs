@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricDataSingleValue : AbstractModel
+    public class MetricDataSingleValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 统计方式
         /// </summary>
-        [JsonProperty("MetricFunction")]
+        [Newtonsoft.Json.JsonProperty("MetricFunction")]
         public string MetricFunction{ get; set; }
 
         /// <summary>
         /// 指标值
         /// </summary>
-        [JsonProperty("MetricDataValue")]
+        [Newtonsoft.Json.JsonProperty("MetricDataValue")]
         public string MetricDataValue{ get; set; }
 
         /// <summary>
         /// 日环比
         /// </summary>
-        [JsonProperty("DailyPercent")]
+        [Newtonsoft.Json.JsonProperty("DailyPercent")]
         public float? DailyPercent{ get; set; }
 
 

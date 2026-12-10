@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemuxStatisticsDataInfo : AbstractModel
+    public class RemuxStatisticsDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>转封装用量</p>
         /// </summary>
-        [JsonProperty("Remux")]
+        [Newtonsoft.Json.JsonProperty("Remux")]
         public long? Remux{ get; set; }
 
         /// <summary>
         /// <p>时间</p>
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// <p>频道Id</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
 

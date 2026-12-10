@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceNetworkCardBrief : AbstractModel
+    public class DeviceNetworkCardBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>MAC地址</p>
         /// </summary>
-        [JsonProperty("MacAddress")]
+        [Newtonsoft.Json.JsonProperty("MacAddress")]
         public string MacAddress{ get; set; }
 
         /// <summary>
         /// <p>网卡名称</p>
         /// </summary>
-        [JsonProperty("NetworkCardName")]
+        [Newtonsoft.Json.JsonProperty("NetworkCardName")]
         public string NetworkCardName{ get; set; }
 
         /// <summary>
         /// <p>网卡类型</p><p>枚举值：</p><ul><li>1： 物理网卡</li><li>2： 虚拟网卡</li></ul>
         /// </summary>
-        [JsonProperty("NetworkCardType")]
+        [Newtonsoft.Json.JsonProperty("NetworkCardType")]
         public long? NetworkCardType{ get; set; }
 
         /// <summary>
         /// <p>网卡状态</p><p>枚举值：</p><ul><li>1： 启用中</li><li>2： 未启用</li></ul>
         /// </summary>
-        [JsonProperty("NetworkCardStatus")]
+        [Newtonsoft.Json.JsonProperty("NetworkCardStatus")]
         public long? NetworkCardStatus{ get; set; }
 
         /// <summary>
         /// <p>IPv4地址</p>
         /// </summary>
-        [JsonProperty("Ipv4Address")]
+        [Newtonsoft.Json.JsonProperty("Ipv4Address")]
         public string Ipv4Address{ get; set; }
 
         /// <summary>
         /// <p>IPv6地址</p>
         /// </summary>
-        [JsonProperty("Ipv6Address")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Address")]
         public string Ipv6Address{ get; set; }
 
 

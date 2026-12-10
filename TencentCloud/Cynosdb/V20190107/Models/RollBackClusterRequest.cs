@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollBackClusterRequest : AbstractModel
+    public class RollBackClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档</p>
         /// </summary>
-        [JsonProperty("RollbackStrategy")]
+        [Newtonsoft.Json.JsonProperty("RollbackStrategy")]
         public string RollbackStrategy{ get; set; }
 
         /// <summary>
         /// <p>备份文件ID。<br>回档策略为按备份文件回档时必填。</p>
         /// </summary>
-        [JsonProperty("RollbackId")]
+        [Newtonsoft.Json.JsonProperty("RollbackId")]
         public ulong? RollbackId{ get; set; }
 
         /// <summary>
         /// <p>期望回档时间。<br>回档策略为timeRollback按时间点回档时必填。</p>
         /// </summary>
-        [JsonProperty("ExpectTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectTime")]
         public string ExpectTime{ get; set; }
 
         /// <summary>
         /// <p>期望阈值（已废弃）</p>
         /// </summary>
-        [JsonProperty("ExpectTimeThresh")]
+        [Newtonsoft.Json.JsonProperty("ExpectTimeThresh")]
         public ulong? ExpectTimeThresh{ get; set; }
 
         /// <summary>
         /// <p>回档数据库列表</p>
         /// </summary>
-        [JsonProperty("RollbackDatabases")]
+        [Newtonsoft.Json.JsonProperty("RollbackDatabases")]
         public RollbackDatabase[] RollbackDatabases{ get; set; }
 
         /// <summary>
         /// <p>回档数据库表列表</p>
         /// </summary>
-        [JsonProperty("RollbackTables")]
+        [Newtonsoft.Json.JsonProperty("RollbackTables")]
         public RollbackTable[] RollbackTables{ get; set; }
 
         /// <summary>
         /// <p>按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）</p>
         /// </summary>
-        [JsonProperty("RollbackMode")]
+        [Newtonsoft.Json.JsonProperty("RollbackMode")]
         public string RollbackMode{ get; set; }
 
         /// <summary>
         /// <p>保险箱id</p>
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
 

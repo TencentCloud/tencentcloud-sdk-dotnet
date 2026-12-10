@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaUserResourceMeta : AbstractModel
+    public class DspaUserResourceMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户资源ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源名称。
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 资源VIP。
         /// </summary>
-        [JsonProperty("ResourceVip")]
+        [Newtonsoft.Json.JsonProperty("ResourceVip")]
         public string ResourceVip{ get; set; }
 
         /// <summary>
         /// 资源端口。
         /// </summary>
-        [JsonProperty("ResourceVPort")]
+        [Newtonsoft.Json.JsonProperty("ResourceVPort")]
         public ulong? ResourceVPort{ get; set; }
 
         /// <summary>
         /// 资源被创建时间。
         /// </summary>
-        [JsonProperty("ResourceCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ResourceCreateTime")]
         public string ResourceCreateTime{ get; set; }
 
         /// <summary>
         /// 用户资源VPC ID 字符串。
         /// </summary>
-        [JsonProperty("ResourceUniqueVpcId")]
+        [Newtonsoft.Json.JsonProperty("ResourceUniqueVpcId")]
         public string ResourceUniqueVpcId{ get; set; }
 
         /// <summary>
         /// 用户资源Subnet ID 字符串。
         /// </summary>
-        [JsonProperty("ResourceUniqueSubnetId")]
+        [Newtonsoft.Json.JsonProperty("ResourceUniqueSubnetId")]
         public string ResourceUniqueSubnetId{ get; set; }
 
         /// <summary>
         /// 用户资源类型信息。
         /// </summary>
-        [JsonProperty("MetaType")]
+        [Newtonsoft.Json.JsonProperty("MetaType")]
         public string MetaType{ get; set; }
 
         /// <summary>
         /// 资源所处地域。
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// 资源被同步时间。
         /// </summary>
-        [JsonProperty("ResourceSyncTime")]
+        [Newtonsoft.Json.JsonProperty("ResourceSyncTime")]
         public string ResourceSyncTime{ get; set; }
 
         /// <summary>
         /// 资源被授权状态。
         /// </summary>
-        [JsonProperty("AuthStatus")]
+        [Newtonsoft.Json.JsonProperty("AuthStatus")]
         public string AuthStatus{ get; set; }
 
         /// <summary>
         /// 资源创建类型，cloud-云原生资源，build-用户自建资源。
         /// </summary>
-        [JsonProperty("BuildType")]
+        [Newtonsoft.Json.JsonProperty("BuildType")]
         public string BuildType{ get; set; }
 
         /// <summary>
         /// 主实例ID。
         /// </summary>
-        [JsonProperty("MasterInsId")]
+        [Newtonsoft.Json.JsonProperty("MasterInsId")]
         public string MasterInsId{ get; set; }
 
         /// <summary>
         /// 用户资源VPC ID 整数。
         /// </summary>
-        [JsonProperty("ResourceVpcId")]
+        [Newtonsoft.Json.JsonProperty("ResourceVpcId")]
         public ulong? ResourceVpcId{ get; set; }
 
         /// <summary>
         /// 用户资源Subnet ID 整数。
         /// </summary>
-        [JsonProperty("ResourceSubnetId")]
+        [Newtonsoft.Json.JsonProperty("ResourceSubnetId")]
         public ulong? ResourceSubnetId{ get; set; }
 
         /// <summary>
         /// 协议类型。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 资源版本号。
         /// </summary>
-        [JsonProperty("ResourceVersion")]
+        [Newtonsoft.Json.JsonProperty("ResourceVersion")]
         public string ResourceVersion{ get; set; }
 
         /// <summary>
         /// 授权方式
         /// </summary>
-        [JsonProperty("ResourceAuthType")]
+        [Newtonsoft.Json.JsonProperty("ResourceAuthType")]
         public string ResourceAuthType{ get; set; }
 
         /// <summary>
         /// 授权账号名
         /// </summary>
-        [JsonProperty("ResourceAuthAccount")]
+        [Newtonsoft.Json.JsonProperty("ResourceAuthAccount")]
         public string ResourceAuthAccount{ get; set; }
 
         /// <summary>
         /// 实例类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 实例值
         /// </summary>
-        [JsonProperty("InstanceValue")]
+        [Newtonsoft.Json.JsonProperty("InstanceValue")]
         public string InstanceValue{ get; set; }
 
         /// <summary>
         /// //治理授权状态（0：关闭 1：开启）
         /// </summary>
-        [JsonProperty("GovernAuthStatus")]
+        [Newtonsoft.Json.JsonProperty("GovernAuthStatus")]
         public long? GovernAuthStatus{ get; set; }
 
         /// <summary>
         /// 授权范围：all - 授权整个数据源 manual:手动指定数据源
         /// </summary>
-        [JsonProperty("AuthRange")]
+        [Newtonsoft.Json.JsonProperty("AuthRange")]
         public string AuthRange{ get; set; }
 
 

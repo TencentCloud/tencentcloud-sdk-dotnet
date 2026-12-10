@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskVersionInstance : AbstractModel
+    public class TaskVersionInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例版本号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public long? InstanceVersion{ get; set; }
 
         /// <summary>
         /// 实例描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionDesc")]
+        [Newtonsoft.Json.JsonProperty("VersionDesc")]
         public string VersionDesc{ get; set; }
 
         /// <summary>
         /// 0, "新增"，1, "修改"
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChangeType")]
+        [Newtonsoft.Json.JsonProperty("ChangeType")]
         public long? ChangeType{ get; set; }
 
         /// <summary>
         /// 版本提交人UIN
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubmitterUin")]
+        [Newtonsoft.Json.JsonProperty("SubmitterUin")]
         public string SubmitterUin{ get; set; }
 
         /// <summary>
         /// 提交日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceDate")]
+        [Newtonsoft.Json.JsonProperty("InstanceDate")]
         public string InstanceDate{ get; set; }
 
         /// <summary>
         /// 0, "未启用"，1, "启用(生产态)"
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public long? InstanceStatus{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DestroyStaticStoreRequest : AbstractModel
+    public class DestroyStaticStoreRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// cdn域名
         /// </summary>
-        [JsonProperty("CdnDomain")]
+        [Newtonsoft.Json.JsonProperty("CdnDomain")]
         public string CdnDomain{ get; set; }
 
 

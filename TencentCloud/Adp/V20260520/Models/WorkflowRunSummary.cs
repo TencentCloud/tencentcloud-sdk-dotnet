@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowRunSummary : AbstractModel
+    public class WorkflowRunSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>运行环境。1:开发域，2:生产域</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public ulong? Domain{ get; set; }
 
         /// <summary>
         /// <p>工作流运行实例基本信息</p>
         /// </summary>
-        [JsonProperty("WorkflowRunProfile")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunProfile")]
         public WorkflowRunProfile WorkflowRunProfile{ get; set; }
 
         /// <summary>
         /// <p>工作流运行实例结果</p>
         /// </summary>
-        [JsonProperty("WorkflowRunResult")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunResult")]
         public WorkflowRunResult WorkflowRunResult{ get; set; }
 
         /// <summary>
         /// <p>工作流运行实例时间信息</p>
         /// </summary>
-        [JsonProperty("WorkflowRunTime")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunTime")]
         public WorkflowRunTime WorkflowRunTime{ get; set; }
 
 

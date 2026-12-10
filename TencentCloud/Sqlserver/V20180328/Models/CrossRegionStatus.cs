@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CrossRegionStatus : AbstractModel
+    public class CrossRegionStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 跨地域备份目标地域
         /// </summary>
-        [JsonProperty("CrossRegion")]
+        [Newtonsoft.Json.JsonProperty("CrossRegion")]
         public string CrossRegion{ get; set; }
 
         /// <summary>
         /// 备份跨地域的同步状态 0-创建中；1-成功；2-失败；4-同步中
         /// </summary>
-        [JsonProperty("CrossStatus")]
+        [Newtonsoft.Json.JsonProperty("CrossStatus")]
         public long? CrossStatus{ get; set; }
 
 

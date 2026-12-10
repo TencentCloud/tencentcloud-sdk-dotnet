@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReverseShellSystemPolicyConfigResponse : AbstractModel
+    public class DescribeReverseShellSystemPolicyConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内网告警展示</p>
         /// </summary>
-        [JsonProperty("InnerNetAlarmShow")]
+        [Newtonsoft.Json.JsonProperty("InnerNetAlarmShow")]
         public bool? InnerNetAlarmShow{ get; set; }
 
         /// <summary>
         /// <p>内网ip展示</p>
         /// </summary>
-        [JsonProperty("InnerIPShow")]
+        [Newtonsoft.Json.JsonProperty("InnerIPShow")]
         public bool? InnerIPShow{ get; set; }
 
         /// <summary>
         /// <p>主机范围</p>
         /// </summary>
-        [JsonProperty("CWPScope")]
+        [Newtonsoft.Json.JsonProperty("CWPScope")]
         public long? CWPScope{ get; set; }
 
         /// <summary>
         /// <p>指定主机instance_id列表</p>
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>排除主机instance_id列表</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDs")]
         public string[] ExcludeInstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>标签ID列表</p>
         /// </summary>
-        [JsonProperty("TagIDs")]
+        [Newtonsoft.Json.JsonProperty("TagIDs")]
         public string[] TagIDs{ get; set; }
 
         /// <summary>
         /// <p>容器范围</p>
         /// </summary>
-        [JsonProperty("TCSSScope")]
+        [Newtonsoft.Json.JsonProperty("TCSSScope")]
         public long? TCSSScope{ get; set; }
 
         /// <summary>
         /// <p>指定集群ID列表</p>
         /// </summary>
-        [JsonProperty("ClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("ClusterIDs")]
         public string[] ClusterIDs{ get; set; }
 
         /// <summary>
         /// <p>排除集群ID列表</p>
         /// </summary>
-        [JsonProperty("ExcludeClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeClusterIDs")]
         public string[] ExcludeClusterIDs{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

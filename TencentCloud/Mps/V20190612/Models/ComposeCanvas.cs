@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeCanvas : AbstractModel
+    public class ComposeCanvas : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 背景颜色对应的 RGB 参考值，取值格式： #RRGGBB，如 #F0F0F0 。 
         /// 默认值：#000000（黑色）。
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// 画布宽度，即输出视频的宽度，取值范围：0~ 3840，单位：px。  
         /// 默认值：0，表示和第一个视频宽度一致。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 画布高度，即输出视频的高度，取值范围：0~ 3840，单位：px。  
         /// 默认值：0，表示和第一个视频高度一致。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

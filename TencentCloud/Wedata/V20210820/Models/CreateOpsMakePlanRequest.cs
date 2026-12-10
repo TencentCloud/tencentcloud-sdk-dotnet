@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOpsMakePlanRequest : AbstractModel
+    public class CreateOpsMakePlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 补录计划名称
         /// </summary>
-        [JsonProperty("MakeName")]
+        [Newtonsoft.Json.JsonProperty("MakeName")]
         public string MakeName{ get; set; }
 
         /// <summary>
         /// 补录任务集合
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string[] TaskIdList{ get; set; }
 
         /// <summary>
         /// 补录计划日期范围
         /// </summary>
-        [JsonProperty("MakeDatetimeList")]
+        [Newtonsoft.Json.JsonProperty("MakeDatetimeList")]
         public CreateMakeDatetimeInfo[] MakeDatetimeList{ get; set; }
 
         /// <summary>
         /// 项目标识
         /// </summary>
-        [JsonProperty("ProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("ProjectIdent")]
         public string ProjectIdent{ get; set; }
 
         /// <summary>
         /// 补录是否检查父任务状态，默认不检查。不推荐使用，后续会废弃，推荐使用 CheckParentType。
         /// </summary>
-        [JsonProperty("CheckParent")]
+        [Newtonsoft.Json.JsonProperty("CheckParent")]
         public bool? CheckParent{ get; set; }
 
         /// <summary>
@@ -66,139 +64,139 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// <li> ALL: 检查全部上游父任务 </li>
         /// <li> MAKE_SCOPE: 只在（当前补录计划）选中任务中检查 </li>
         /// </summary>
-        [JsonProperty("CheckParentType")]
+        [Newtonsoft.Json.JsonProperty("CheckParentType")]
         public string CheckParentType{ get; set; }
 
         /// <summary>
         /// 项目名称
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 已弃用。任务自依赖类型：parallel（并行），serial（无序串行），orderly（有序串行）
         /// </summary>
-        [JsonProperty("SelfDependence")]
+        [Newtonsoft.Json.JsonProperty("SelfDependence")]
         public string SelfDependence{ get; set; }
 
         /// <summary>
         /// 并行度
         /// </summary>
-        [JsonProperty("ParallelNum")]
+        [Newtonsoft.Json.JsonProperty("ParallelNum")]
         public long? ParallelNum{ get; set; }
 
         /// <summary>
         /// 补录实例生成周期是否和原周期相同，默认为true
         /// </summary>
-        [JsonProperty("SameCycle")]
+        [Newtonsoft.Json.JsonProperty("SameCycle")]
         public bool? SameCycle{ get; set; }
 
         /// <summary>
         /// 补录实例目标周期类型
         /// </summary>
-        [JsonProperty("TargetTaskCycle")]
+        [Newtonsoft.Json.JsonProperty("TargetTaskCycle")]
         public string TargetTaskCycle{ get; set; }
 
         /// <summary>
         /// 补录实例目标周期类型指定时间
         /// </summary>
-        [JsonProperty("TargetTaskAction")]
+        [Newtonsoft.Json.JsonProperty("TargetTaskAction")]
         public long? TargetTaskAction{ get; set; }
 
         /// <summary>
         /// 补录实例自定义参数
         /// </summary>
-        [JsonProperty("MapParamList")]
+        [Newtonsoft.Json.JsonProperty("MapParamList")]
         public StrToStrMap[] MapParamList{ get; set; }
 
         /// <summary>
         /// 创建人id
         /// </summary>
-        [JsonProperty("CreatorId")]
+        [Newtonsoft.Json.JsonProperty("CreatorId")]
         public string CreatorId{ get; set; }
 
         /// <summary>
         /// 创建人
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 补录计划说明
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否使用任务原有自依赖配置，默认为true
         /// </summary>
-        [JsonProperty("SameSelfDependType")]
+        [Newtonsoft.Json.JsonProperty("SameSelfDependType")]
         public bool? SameSelfDependType{ get; set; }
 
         /// <summary>
         /// 补录实例原始周期类型
         /// </summary>
-        [JsonProperty("SourceTaskCycle")]
+        [Newtonsoft.Json.JsonProperty("SourceTaskCycle")]
         public string SourceTaskCycle{ get; set; }
 
         /// <summary>
         /// 补录指定的调度资源组（ID） 为空则表示使用任务原有调度执行资源组
         /// </summary>
-        [JsonProperty("SchedulerResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("SchedulerResourceGroup")]
         public string SchedulerResourceGroup{ get; set; }
 
         /// <summary>
         /// 补录指定的集成资源组（ID） 为空则表示使用任务原有集成执行资源组
         /// </summary>
-        [JsonProperty("IntegrationResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroup")]
         public string IntegrationResourceGroup{ get; set; }
 
         /// <summary>
         /// 补录指定的调度资源组名称 为空则表示使用任务原有调度执行资源组
         /// </summary>
-        [JsonProperty("SchedulerResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("SchedulerResourceGroupName")]
         public string SchedulerResourceGroupName{ get; set; }
 
         /// <summary>
         /// 补录指定的集成资源组名称 为空则表示使用任务原有集成执行资源组
         /// </summary>
-        [JsonProperty("IntegrationResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroupName")]
         public string IntegrationResourceGroupName{ get; set; }
 
         /// <summary>
         /// 补录扩展属性
         /// </summary>
-        [JsonProperty("MakeExtList")]
+        [Newtonsoft.Json.JsonProperty("MakeExtList")]
         public StrToStrMap[] MakeExtList{ get; set; }
 
         /// <summary>
         /// 补录扩展属性
         /// </summary>
-        [JsonProperty("SameSelfWorkflowDependType")]
+        [Newtonsoft.Json.JsonProperty("SameSelfWorkflowDependType")]
         public bool? SameSelfWorkflowDependType{ get; set; }
 
         /// <summary>
         /// 补录扩展属性
         /// </summary>
-        [JsonProperty("SelfWorkflowDependency")]
+        [Newtonsoft.Json.JsonProperty("SelfWorkflowDependency")]
         public string SelfWorkflowDependency{ get; set; }
 
         /// <summary>
         /// 任务 TASK； 项目： PROJECT
         /// </summary>
-        [JsonProperty("MakeType")]
+        [Newtonsoft.Json.JsonProperty("MakeType")]
         public string MakeType{ get; set; }
 
         /// <summary>
         /// 任务状态
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public string StatusList{ get; set; }
 
         /// <summary>
         /// 补录是否跳过事件检查
         /// </summary>
-        [JsonProperty("MakeCheckEventType")]
+        [Newtonsoft.Json.JsonProperty("MakeCheckEventType")]
         public string MakeCheckEventType{ get; set; }
 
 

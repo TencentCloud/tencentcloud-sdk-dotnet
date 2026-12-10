@@ -17,122 +17,120 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataCompliance : AbstractModel
+    public class DataCompliance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 等保唯一标识符
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 检查项唯一标识符
         /// </summary>
-        [JsonProperty("CheckItemId")]
+        [Newtonsoft.Json.JsonProperty("CheckItemId")]
         public string CheckItemId{ get; set; }
 
         /// <summary>
         /// 检查项名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 检查项资产类型
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 检查项类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 检查项类别
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 检查项标准项
         /// </summary>
-        [JsonProperty("StandardItem")]
+        [Newtonsoft.Json.JsonProperty("StandardItem")]
         public string StandardItem{ get; set; }
 
         /// <summary>
         /// 检查项章节号
         /// </summary>
-        [JsonProperty("Chapter")]
+        [Newtonsoft.Json.JsonProperty("Chapter")]
         public string Chapter{ get; set; }
 
         /// <summary>
         /// 最近一次检查时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
         /// <summary>
         /// 初始未检测状态0, 已通过为1，未通过为2
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 有风险的资源总数，未通过数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public ulong? RiskCount{ get; set; }
 
         /// <summary>
         /// 0-检测中,1-结束检测
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsChecked")]
+        [Newtonsoft.Json.JsonProperty("IsChecked")]
         public ulong? IsChecked{ get; set; }
 
         /// <summary>
         /// 检查项风险项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskItem")]
+        [Newtonsoft.Json.JsonProperty("RiskItem")]
         public string RiskItem{ get; set; }
 
         /// <summary>
         /// 0-未忽略,1-已忽略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsIgnored")]
+        [Newtonsoft.Json.JsonProperty("IsIgnored")]
         public ulong? IsIgnored{ get; set; }
 
         /// <summary>
         /// 等保检查项完整名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 资产总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetTotal")]
+        [Newtonsoft.Json.JsonProperty("AssetTotal")]
         public long? AssetTotal{ get; set; }
 
         /// <summary>
         /// 忽略内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remarks")]
+        [Newtonsoft.Json.JsonProperty("Remarks")]
         public string Remarks{ get; set; }
 
 

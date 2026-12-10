@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScoreInfoV2 : AbstractModel
+    public class ScoreInfoV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目id</p>
         /// </summary>
-        [JsonProperty("ProjectID")]
+        [Newtonsoft.Json.JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
         /// <p>项目总分</p>
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// <p>API性能评分</p>
         /// </summary>
-        [JsonProperty("ApiPerformanceScore")]
+        [Newtonsoft.Json.JsonProperty("ApiPerformanceScore")]
         public float? ApiPerformanceScore{ get; set; }
 
         /// <summary>
         /// <p>API可用性评分</p>
         /// </summary>
-        [JsonProperty("ApiAvailableScore")]
+        [Newtonsoft.Json.JsonProperty("ApiAvailableScore")]
         public float? ApiAvailableScore{ get; set; }
 
         /// <summary>
         /// <p>API调用总数</p>
         /// </summary>
-        [JsonProperty("ApiNum")]
+        [Newtonsoft.Json.JsonProperty("ApiNum")]
         public long? ApiNum{ get; set; }
 
         /// <summary>
         /// <p>API失败次数</p>
         /// </summary>
-        [JsonProperty("ApiFail")]
+        [Newtonsoft.Json.JsonProperty("ApiFail")]
         public long? ApiFail{ get; set; }
 
         /// <summary>
         /// <p>API平均持续时间</p>
         /// </summary>
-        [JsonProperty("ApiDuration")]
+        [Newtonsoft.Json.JsonProperty("ApiDuration")]
         public float? ApiDuration{ get; set; }
 
         /// <summary>
         /// <p>页面性能评分</p>
         /// </summary>
-        [JsonProperty("PagePerformanceScore")]
+        [Newtonsoft.Json.JsonProperty("PagePerformanceScore")]
         public float? PagePerformanceScore{ get; set; }
 
         /// <summary>
         /// <p>页面浏览量</p>
         /// </summary>
-        [JsonProperty("PagePv")]
+        [Newtonsoft.Json.JsonProperty("PagePv")]
         public long? PagePv{ get; set; }
 
         /// <summary>
         /// <p>独立访客数</p>
         /// </summary>
-        [JsonProperty("PageUv")]
+        [Newtonsoft.Json.JsonProperty("PageUv")]
         public long? PageUv{ get; set; }
 
         /// <summary>
         /// <p>页面错误数</p>
         /// </summary>
-        [JsonProperty("PageError")]
+        [Newtonsoft.Json.JsonProperty("PageError")]
         public long? PageError{ get; set; }
 
         /// <summary>
         /// <p>首屏时间</p>
         /// </summary>
-        [JsonProperty("PageDuration")]
+        [Newtonsoft.Json.JsonProperty("PageDuration")]
         public float? PageDuration{ get; set; }
 
         /// <summary>
         /// <p>平均 LCP</p>
         /// </summary>
-        [JsonProperty("PageLCP")]
+        [Newtonsoft.Json.JsonProperty("PageLCP")]
         public float? PageLCP{ get; set; }
 
         /// <summary>
         /// <p>平均 FID</p>
         /// </summary>
-        [JsonProperty("PageFID")]
+        [Newtonsoft.Json.JsonProperty("PageFID")]
         public float? PageFID{ get; set; }
 
         /// <summary>
         /// <p>平均 CLS</p>
         /// </summary>
-        [JsonProperty("PageCLS")]
+        [Newtonsoft.Json.JsonProperty("PageCLS")]
         public float? PageCLS{ get; set; }
 
         /// <summary>
         /// <p>平均 FCP</p>
         /// </summary>
-        [JsonProperty("PageFCP")]
+        [Newtonsoft.Json.JsonProperty("PageFCP")]
         public float? PageFCP{ get; set; }
 
         /// <summary>
         /// <p>平均 INP</p>
         /// </summary>
-        [JsonProperty("PageINP")]
+        [Newtonsoft.Json.JsonProperty("PageINP")]
         public float? PageINP{ get; set; }
 
         /// <summary>
         /// <p>JavaScript错误评分</p>
         /// </summary>
-        [JsonProperty("JsErrorScore")]
+        [Newtonsoft.Json.JsonProperty("JsErrorScore")]
         public float? JsErrorScore{ get; set; }
 
         /// <summary>
         /// <p>静态资源可用性评分</p>
         /// </summary>
-        [JsonProperty("StaticAvailableScore")]
+        [Newtonsoft.Json.JsonProperty("StaticAvailableScore")]
         public float? StaticAvailableScore{ get; set; }
 
         /// <summary>
         /// <p>静态资源性能评分</p>
         /// </summary>
-        [JsonProperty("StaticPerformanceScore")]
+        [Newtonsoft.Json.JsonProperty("StaticPerformanceScore")]
         public float? StaticPerformanceScore{ get; set; }
 
         /// <summary>
         /// <p>静态资源请求总数</p>
         /// </summary>
-        [JsonProperty("StaticNum")]
+        [Newtonsoft.Json.JsonProperty("StaticNum")]
         public long? StaticNum{ get; set; }
 
         /// <summary>
         /// <p>静态资源加载失败数</p>
         /// </summary>
-        [JsonProperty("StaticFail")]
+        [Newtonsoft.Json.JsonProperty("StaticFail")]
         public long? StaticFail{ get; set; }
 
         /// <summary>
         /// <p>静态资源加载时间</p>
         /// </summary>
-        [JsonProperty("StaticDuration")]
+        [Newtonsoft.Json.JsonProperty("StaticDuration")]
         public float? StaticDuration{ get; set; }
 
         /// <summary>
         /// <p>忽略的配置项</p>
         /// </summary>
-        [JsonProperty("Exclusion")]
+        [Newtonsoft.Json.JsonProperty("Exclusion")]
         public string Exclusion{ get; set; }
 
 

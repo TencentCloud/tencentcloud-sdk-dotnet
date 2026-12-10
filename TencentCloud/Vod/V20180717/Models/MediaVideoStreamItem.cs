@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaVideoStreamItem : AbstractModel
+    public class MediaVideoStreamItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频流的码率，单位：bps。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// 视频流的高度，单位：px。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// 视频流的宽度，单位：px。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 视频流的编码格式，例如 h264。
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// 帧率，单位：hz。
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
         /// 编码标签，仅当 Codec 为 hevc 时有效。
         /// </summary>
-        [JsonProperty("CodecTag")]
+        [Newtonsoft.Json.JsonProperty("CodecTag")]
         public string CodecTag{ get; set; }
 
         /// <summary>
         /// 画面动态范围信息。
         /// <li><font color=red>注意</font>：在 2023-01-10T00:00:00Z 后处理的转码文件，此字段有效。</li>
         /// </summary>
-        [JsonProperty("DynamicRangeInfo")]
+        [Newtonsoft.Json.JsonProperty("DynamicRangeInfo")]
         public DynamicRangeInfo DynamicRangeInfo{ get; set; }
 
 

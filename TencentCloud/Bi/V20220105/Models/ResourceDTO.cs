@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceDTO : AbstractModel
+    public class ResourceDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 是否启用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceValue")]
+        [Newtonsoft.Json.JsonProperty("ResourceValue")]
         public bool? ResourceValue{ get; set; }
 
         /// <summary>
         /// 能否变更
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CanChange")]
+        [Newtonsoft.Json.JsonProperty("CanChange")]
         public bool? CanChange{ get; set; }
 
         /// <summary>
         /// 提示
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tips")]
+        [Newtonsoft.Json.JsonProperty("Tips")]
         public string Tips{ get; set; }
 
 

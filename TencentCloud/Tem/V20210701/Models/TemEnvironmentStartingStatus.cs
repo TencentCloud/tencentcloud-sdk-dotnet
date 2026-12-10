@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemEnvironmentStartingStatus : AbstractModel
+    public class TemEnvironmentStartingStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要启动的应用数量
         /// </summary>
-        [JsonProperty("ApplicationNumNeedToStart")]
+        [Newtonsoft.Json.JsonProperty("ApplicationNumNeedToStart")]
         public long? ApplicationNumNeedToStart{ get; set; }
 
         /// <summary>
         /// 已经启动的应用数量
         /// </summary>
-        [JsonProperty("StartedApplicationNum")]
+        [Newtonsoft.Json.JsonProperty("StartedApplicationNum")]
         public long? StartedApplicationNum{ get; set; }
 
         /// <summary>
         /// 启动失败的应用数量
         /// </summary>
-        [JsonProperty("StartFailedApplicationNum")]
+        [Newtonsoft.Json.JsonProperty("StartFailedApplicationNum")]
         public long? StartFailedApplicationNum{ get; set; }
 
 

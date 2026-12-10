@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntentRoutersRequest : AbstractModel
+    public class DescribeIntentRoutersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由实例ID。</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>意图路由ID列表</p>
         /// </summary>
-        [JsonProperty("IntentRouterIds")]
+        [Newtonsoft.Json.JsonProperty("IntentRouterIds")]
         public string[] IntentRouterIds{ get; set; }
 
 

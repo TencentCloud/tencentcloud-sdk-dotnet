@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchFileBySidRequest : AbstractModel
+    public class SearchFileBySidRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话</p>
         /// </summary>
-        [JsonProperty("Sid")]
+        [Newtonsoft.Json.JsonProperty("Sid")]
         public string Sid{ get; set; }
 
         /// <summary>
         /// <p>是否创建审计日志,通过查看按钮调用时为true,其他为false</p>
         /// </summary>
-        [JsonProperty("AuditLog")]
+        [Newtonsoft.Json.JsonProperty("AuditLog")]
         public bool? AuditLog{ get; set; }
 
         /// <summary>
         /// <p>分页的页内记录数，默认为20，最大200</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>可填写路径名或文件名</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>分页用偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>1-已放行，  2-已阻断</p>
         /// </summary>
-        [JsonProperty("AuditAction")]
+        [Newtonsoft.Json.JsonProperty("AuditAction")]
         public long? AuditAction{ get; set; }
 
         /// <summary>
         /// <p>1-已放行，  2-已阻断</p>
         /// </summary>
-        [JsonProperty("AuditActionSet")]
+        [Newtonsoft.Json.JsonProperty("AuditActionSet")]
         public long?[] AuditActionSet{ get; set; }
 
         /// <summary>
         /// <p>以Protocol和Method为条件查询</p>
         /// </summary>
-        [JsonProperty("TypeFilters")]
+        [Newtonsoft.Json.JsonProperty("TypeFilters")]
         public SearchFileTypeFilter[] TypeFilters{ get; set; }
 
 

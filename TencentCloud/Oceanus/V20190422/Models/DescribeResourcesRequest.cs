@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourcesRequest : AbstractModel
+    public class DescribeResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要查询的资源ID数组，数量不超过100个。如果填写了该参数则忽略Filters参数。
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
         /// <summary>
         /// 偏移量，仅当设置 Limit 参数时有效
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 条数限制。如果不填，默认返回 20 条
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <li><strong>ResourceName</strong></li>
         /// <p style="padding-left: 30px;">按照资源名字过滤，支持模糊过滤。传入的过滤名字不超过5个</p><p style="padding-left: 30px;">类型: String</p><p style="padding-left: 30px;">必选: 否</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 工作空间 SerialId
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// 资源类型，0=用户，1系统connector，2=用户自定义connector
         /// </summary>
-        [JsonProperty("SystemResource")]
+        [Newtonsoft.Json.JsonProperty("SystemResource")]
         public ulong? SystemResource{ get; set; }
 
 

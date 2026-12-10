@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HandleRecordInfo : AbstractModel
+    public class HandleRecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警处理记录id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 操作类型
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// 处理时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 文件列表
         /// </summary>
-        [JsonProperty("FileSet")]
+        [Newtonsoft.Json.JsonProperty("FileSet")]
         public FileInfo[] FileSet{ get; set; }
 
         /// <summary>
         /// 应用appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 扩展字段1，存非孪生中台用户id
         /// </summary>
-        [JsonProperty("ExtendOne")]
+        [Newtonsoft.Json.JsonProperty("ExtendOne")]
         public string ExtendOne{ get; set; }
 
 

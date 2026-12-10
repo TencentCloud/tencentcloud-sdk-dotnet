@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HyperParam : AbstractModel
+    public class HyperParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>HiCache缓存</p>
         /// </summary>
-        [JsonProperty("HiCache")]
+        [Newtonsoft.Json.JsonProperty("HiCache")]
         public HiCacheInfo HiCache{ get; set; }
 
 

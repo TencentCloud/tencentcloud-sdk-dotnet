@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUserCmdsRequest : AbstractModel
+    public class DeleteUserCmdsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要删除的脚本ID
         /// </summary>
-        [JsonProperty("CmdIds")]
+        [Newtonsoft.Json.JsonProperty("CmdIds")]
         public string[] CmdIds{ get; set; }
 
 

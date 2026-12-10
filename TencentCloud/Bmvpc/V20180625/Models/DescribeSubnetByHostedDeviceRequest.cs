@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSubnetByHostedDeviceRequest : AbstractModel
+    public class DescribeSubnetByHostedDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 托管机器ID, 如chm-xasdfx2j
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 子网类型。0: 物理机子网; 7: DOCKER子网 8: 虚拟子网
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public ulong?[] Types{ get; set; }
 
         /// <summary>
         /// 查询的起始位置。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 查询的个数。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

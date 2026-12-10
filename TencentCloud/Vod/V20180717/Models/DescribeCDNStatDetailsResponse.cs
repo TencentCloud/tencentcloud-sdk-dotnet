@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCDNStatDetailsResponse : AbstractModel
+    public class DescribeCDNStatDetailsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每条数据的时间粒度，单位：分钟。
         /// </summary>
-        [JsonProperty("DataInterval")]
+        [Newtonsoft.Json.JsonProperty("DataInterval")]
         public ulong? DataInterval{ get; set; }
 
         /// <summary>
         /// CDN 用量数据。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public StatDataItem[] Data{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

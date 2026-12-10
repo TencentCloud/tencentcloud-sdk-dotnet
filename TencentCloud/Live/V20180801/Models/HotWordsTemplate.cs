@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HotWordsTemplate : AbstractModel
+    public class HotWordsTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模板 ID 。 CreateHotWordsTemplate 时，此参数不传。<br>ModifyHotWordsTemplate 时，此参数必传。</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// <p>模板名称。 CreateHotWordsTemplate 必填。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>热词|权重， 逗号分隔。</p>
         /// </summary>
-        [JsonProperty("WordList")]
+        [Newtonsoft.Json.JsonProperty("WordList")]
         public string WordList{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间。</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>词库类型. hotword:热词; term:术语词库。</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>术语库id,仅当type为term时有效。</p>
         /// </summary>
-        [JsonProperty("TermBase")]
+        [Newtonsoft.Json.JsonProperty("TermBase")]
         public string TermBase{ get; set; }
 
         /// <summary>
         /// <p>术语时有效，源语言。</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>术语时有效，目标语言。</p>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// <p>术语时有效，是否双向。</p>
         /// </summary>
-        [JsonProperty("Reversible")]
+        [Newtonsoft.Json.JsonProperty("Reversible")]
         public bool? Reversible{ get; set; }
 
         /// <summary>
         /// <p>术语时有效，术语对。</p>
         /// </summary>
-        [JsonProperty("TermPhrase")]
+        [Newtonsoft.Json.JsonProperty("TermPhrase")]
         public TermPhrase[] TermPhrase{ get; set; }
 
 

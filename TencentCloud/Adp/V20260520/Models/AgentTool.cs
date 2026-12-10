@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentTool : AbstractModel
+    public class AgentTool : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工具配置字段</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public AgentToolBasicConfig Config{ get; set; }
 
         /// <summary>
         /// <p>工具名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>工具状态</p><p>枚举值：</p><ul><li>1： 可用</li><li>2： 不可用</li><li>3： 已失效</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>调用方式</p><p>枚举值：</p><ul><li>0： 非流式</li><li>1： 流式</li></ul>
         /// </summary>
-        [JsonProperty("StreamMode")]
+        [Newtonsoft.Json.JsonProperty("StreamMode")]
         public long? StreamMode{ get; set; }
 
         /// <summary>
         /// <p>工具访问模式</p><p>枚举值：</p><ul><li>0： 未指定</li><li>1： 只读</li><li>2： 写/删除</li></ul>
         /// </summary>
-        [JsonProperty("ToolAccessMode")]
+        [Newtonsoft.Json.JsonProperty("ToolAccessMode")]
         public long? ToolAccessMode{ get; set; }
 
 

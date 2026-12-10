@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetHeaderItem : AbstractModel
+    public class AssetHeaderItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>类型</p>
         /// </summary>
-        [JsonProperty("ItemType")]
+        [Newtonsoft.Json.JsonProperty("ItemType")]
         public string ItemType{ get; set; }
 
         /// <summary>
         /// <p>展示</p>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// <p>是否支持复制</p>
         /// </summary>
-        [JsonProperty("Copy")]
+        [Newtonsoft.Json.JsonProperty("Copy")]
         public ulong? Copy{ get; set; }
 
         /// <summary>
         /// <p>值对应字段键</p>
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
         /// <p>跳转URL</p>
         /// </summary>
-        [JsonProperty("LinkURL")]
+        [Newtonsoft.Json.JsonProperty("LinkURL")]
         public string LinkURL{ get; set; }
 
         /// <summary>
         /// <p>过滤器</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AssetFilterConfig[] Filters{ get; set; }
 
         /// <summary>
         /// <p>是否支持排序</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public ulong? Sort{ get; set; }
 
         /// <summary>
         /// <p>字段展示样式</p>
         /// </summary>
-        [JsonProperty("ValueStyle")]
+        [Newtonsoft.Json.JsonProperty("ValueStyle")]
         public string ValueStyle{ get; set; }
 
 

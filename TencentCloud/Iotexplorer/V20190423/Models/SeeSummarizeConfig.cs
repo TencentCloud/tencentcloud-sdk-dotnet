@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeSummarizeConfig : AbstractModel
+    public class SeeSummarizeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启每日总结
         /// </summary>
-        [JsonProperty("EnableDailySummary")]
+        [Newtonsoft.Json.JsonProperty("EnableDailySummary")]
         public bool? EnableDailySummary{ get; set; }
 
         /// <summary>
         /// 是否开启每周总结
         /// </summary>
-        [JsonProperty("EnableWeeklySummary")]
+        [Newtonsoft.Json.JsonProperty("EnableWeeklySummary")]
         public bool? EnableWeeklySummary{ get; set; }
 
         /// <summary>
         /// <p>生成总结的详细程度</p><p>枚举值：</p><ul><li>low： 精简</li><li>medium： 概要（默认值）</li></ul>
         /// </summary>
-        [JsonProperty("SummaryVerbosity")]
+        [Newtonsoft.Json.JsonProperty("SummaryVerbosity")]
         public string SummaryVerbosity{ get; set; }
 
 

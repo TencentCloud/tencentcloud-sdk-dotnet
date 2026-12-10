@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaTargetInfo : AbstractModel
+    public class MediaTargetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,25 +29,25 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 预设parameter有：
         /// index：序号；
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 媒体封装格式，最长5字符，具体格式支持根据子任务确定。
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// 视频流信息。
         /// </summary>
-        [JsonProperty("TargetVideoInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetVideoInfo")]
         public TargetVideoInfo TargetVideoInfo{ get; set; }
 
         /// <summary>
         /// 【不再使用】
         /// </summary>
-        [JsonProperty("ResultListSaveType")]
+        [Newtonsoft.Json.JsonProperty("ResultListSaveType")]
         public string ResultListSaveType{ get; set; }
 
 

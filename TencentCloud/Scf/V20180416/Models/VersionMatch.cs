@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VersionMatch : AbstractModel
+    public class VersionMatch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 函数版本名称
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// header方式：
         /// key填写"invoke.headers.User"，并在 invoke 调用函数时传参 RoutingKey：{"User":"value"}规则匹配调用
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// range：范围匹配
         /// exact：字符串精确匹配
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// exact 匹配规则要求：
         /// 字符串精确匹配
         /// </summary>
-        [JsonProperty("Expression")]
+        [Newtonsoft.Json.JsonProperty("Expression")]
         public string Expression{ get; set; }
 
 

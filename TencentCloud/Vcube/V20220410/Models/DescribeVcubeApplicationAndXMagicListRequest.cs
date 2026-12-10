@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVcubeApplicationAndXMagicListRequest : AbstractModel
+    public class DescribeVcubeApplicationAndXMagicListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询对应业务方的license，直播:live 点播：vod
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public string BizType{ get; set; }
 
         /// <summary>
         /// 应用类型测试：test，正式：formal
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// 应用名称，模糊查询
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// Ios包名，模糊查询
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// Android 包名，模糊查询
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 平台信息，pc 或者 mobile
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// Mac 进程名
         /// </summary>
-        [JsonProperty("MacBundleId")]
+        [Newtonsoft.Json.JsonProperty("MacBundleId")]
         public string MacBundleId{ get; set; }
 
         /// <summary>
         /// Windows 进程名
         /// </summary>
-        [JsonProperty("WinProcessName")]
+        [Newtonsoft.Json.JsonProperty("WinProcessName")]
         public string WinProcessName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserTypeRequest : AbstractModel
+    public class DescribeUserTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户ID（UIN），如果不填默认为调用方的子UIN
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户来源类型TencentAccount（普通腾讯云用户） / EntraAccount（微软用户）
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public string AccountType{ get; set; }
 
 

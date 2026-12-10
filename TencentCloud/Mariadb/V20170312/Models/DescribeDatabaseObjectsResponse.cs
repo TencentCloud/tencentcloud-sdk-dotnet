@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDatabaseObjectsResponse : AbstractModel
+    public class DescribeDatabaseObjectsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 透传入参。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 数据库名称。
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 表列表。
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public DatabaseTable[] Tables{ get; set; }
 
         /// <summary>
         /// 视图列表。
         /// </summary>
-        [JsonProperty("Views")]
+        [Newtonsoft.Json.JsonProperty("Views")]
         public DatabaseView[] Views{ get; set; }
 
         /// <summary>
         /// 存储过程列表。
         /// </summary>
-        [JsonProperty("Procs")]
+        [Newtonsoft.Json.JsonProperty("Procs")]
         public DatabaseProcedure[] Procs{ get; set; }
 
         /// <summary>
         /// 函数列表。
         /// </summary>
-        [JsonProperty("Funcs")]
+        [Newtonsoft.Json.JsonProperty("Funcs")]
         public DatabaseFunction[] Funcs{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

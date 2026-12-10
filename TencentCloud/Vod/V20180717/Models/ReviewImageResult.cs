@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReviewImageResult : AbstractModel
+    public class ReviewImageResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>review：建议复审；</li>
         /// <li>block：建议封禁。</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Illegal：违法；</li>
         /// <li>Abuse：谩骂。</li>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
@@ -50,26 +48,26 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Image：画面上的人物或图标；</li>
         /// <li>OCR：画面上的文字。</li>
         /// </summary>
-        [JsonProperty("Form")]
+        [Newtonsoft.Json.JsonProperty("Form")]
         public string Form{ get; set; }
 
         /// <summary>
         /// 有违规信息的嫌疑的视频片段列表。
         /// <font color=red>注意</font> ：该列表最多仅展示前 10个 元素。如希望获得完整结果，请从 SegmentSetFileUrl 对应的文件中获取。
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public ReviewImageSegmentItem[] SegmentSet{ get; set; }
 
         /// <summary>
         /// 涉及违规信息的嫌疑的视频片段列表文件 URL。文件的内容为 JSON，数据结构与 SegmentSet 字段一致。 （文件不会永久存储，到达SegmentSetFileUrlExpireTime 时间点后文件将被删除）。
         /// </summary>
-        [JsonProperty("SegmentSetFileUrl")]
+        [Newtonsoft.Json.JsonProperty("SegmentSetFileUrl")]
         public string SegmentSetFileUrl{ get; set; }
 
         /// <summary>
         /// 涉及违规信息的嫌疑的视频片段列表文件 URL 失效时间，使用  [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("SegmentSetFileUrlExpireTime")]
+        [Newtonsoft.Json.JsonProperty("SegmentSetFileUrlExpireTime")]
         public string SegmentSetFileUrlExpireTime{ get; set; }
 
 

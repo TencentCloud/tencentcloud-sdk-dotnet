@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTimeWindowRequest : AbstractModel
+    public class ModifyTimeWindowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。可通过 [DescribeDBInstances](https://cloud.tencent.com/document/product/236/15872) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Cdb.V20170320.Models
         ///     "02:00-02:30"
         ///   ]
         /// </summary>
-        [JsonProperty("TimeRanges")]
+        [Newtonsoft.Json.JsonProperty("TimeRanges")]
         public string[] TimeRanges{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Cdb.V20170320.Models
         ///     "tuesday"
         ///   ]
         /// </summary>
-        [JsonProperty("Weekdays")]
+        [Newtonsoft.Json.JsonProperty("Weekdays")]
         public string[] Weekdays{ get; set; }
 
         /// <summary>
         /// 数据延迟阈值（秒），仅对主实例和灾备实例有效。不传默认不修改，保持原来的阈值，取值范围：1-10的整数。
         /// </summary>
-        [JsonProperty("MaxDelayTime")]
+        [Newtonsoft.Json.JsonProperty("MaxDelayTime")]
         public ulong? MaxDelayTime{ get; set; }
 
 

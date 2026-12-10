@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetActiveDeviceCountResponse : AbstractModel
+    public class GetActiveDeviceCountResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>激活设备统计</p>
         /// </summary>
-        [JsonProperty("ActiveDeviceList")]
+        [Newtonsoft.Json.JsonProperty("ActiveDeviceList")]
         public ActiveDeviceList[] ActiveDeviceList{ get; set; }
 
         /// <summary>
         /// <p>查询粒度，0:day, 1:week, 2:month, 不传默认为day</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>设备组</p>
         /// </summary>
-        [JsonProperty("DevGroup")]
+        [Newtonsoft.Json.JsonProperty("DevGroup")]
         public string DevGroup{ get; set; }
 
         /// <summary>
         /// <p>license类型, 不传查询全部, 1: 租户月付，2：厂商月付，3：永久授权</p>
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
         /// <summary>
         /// <p>租户ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

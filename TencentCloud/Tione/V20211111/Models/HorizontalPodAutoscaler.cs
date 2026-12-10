@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HorizontalPodAutoscaler : AbstractModel
+    public class HorizontalPodAutoscaler : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最小实例数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinReplicas")]
         public long? MinReplicas{ get; set; }
 
         /// <summary>
         /// 最大实例数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxReplicas")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicas")]
         public long? MaxReplicas{ get; set; }
 
         /// <summary>
@@ -44,19 +42,19 @@ namespace TencentCloud.Tione.V20211111.Models
         /// "concurrency-util":单个实例请求数量值。范围{1,100000}
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HpaMetrics")]
+        [Newtonsoft.Json.JsonProperty("HpaMetrics")]
         public Option[] HpaMetrics{ get; set; }
 
         /// <summary>
         /// 扩容观察期，单位秒
         /// </summary>
-        [JsonProperty("ScaleUpStabilizationWindowSeconds")]
+        [Newtonsoft.Json.JsonProperty("ScaleUpStabilizationWindowSeconds")]
         public long? ScaleUpStabilizationWindowSeconds{ get; set; }
 
         /// <summary>
         /// 缩容观察期，单位秒
         /// </summary>
-        [JsonProperty("ScaleDownStabilizationWindowSeconds")]
+        [Newtonsoft.Json.JsonProperty("ScaleDownStabilizationWindowSeconds")]
         public long? ScaleDownStabilizationWindowSeconds{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckBatchStatusRequest : AbstractModel
+    public class CheckBatchStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// [TransferProhibitionBatch](https://cloud.tencent.com/document/api/242/49194)
         /// [TransferInDomainBatch](https://cloud.tencent.com/document/api/242/49195)
         /// </summary>
-        [JsonProperty("LogIds")]
+        [Newtonsoft.Json.JsonProperty("LogIds")]
         public ulong?[] LogIds{ get; set; }
 
 

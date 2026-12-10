@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vm.V20200709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvilCount : AbstractModel
+    public class EvilCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Vm.V20200709.Models
         /// Spam	25001	
         /// Moan	26001
         /// </summary>
-        [JsonProperty("EvilType")]
+        [Newtonsoft.Json.JsonProperty("EvilType")]
         public string EvilType{ get; set; }
 
         /// <summary>
         /// 分布类型总量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowApproverUrlInfo : AbstractModel
+    public class FlowApproverUrlInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,26 +29,26 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 2. 该链接不支持小程序嵌入，仅支持<b>移动端浏览器</b>打开。
         /// 3. <font color="red">生成的链路后面不能再增加参数</font>（会出现覆盖链接中已有参数导致错误）
         /// </summary>
-        [JsonProperty("SignUrl")]
+        [Newtonsoft.Json.JsonProperty("SignUrl")]
         public string SignUrl{ get; set; }
 
         /// <summary>
         /// 签署人类型。
         /// - **1**: 个人
         /// </summary>
-        [JsonProperty("ApproverType")]
+        [Newtonsoft.Json.JsonProperty("ApproverType")]
         public long? ApproverType{ get; set; }
 
         /// <summary>
         /// 签署人姓名。
         /// </summary>
-        [JsonProperty("ApproverName")]
+        [Newtonsoft.Json.JsonProperty("ApproverName")]
         public string ApproverName{ get; set; }
 
         /// <summary>
         /// 签署人手机号。
         /// </summary>
-        [JsonProperty("ApproverMobile")]
+        [Newtonsoft.Json.JsonProperty("ApproverMobile")]
         public string ApproverMobile{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 2. 该链接不支持小程序嵌入，仅支持**移动端浏览器**打开。
         /// 3. <font color="red">生成的链路后面不能再增加参数</font>（会出现覆盖链接中已有参数导致错误）
         /// </summary>
-        [JsonProperty("LongUrl")]
+        [Newtonsoft.Json.JsonProperty("LongUrl")]
         public string LongUrl{ get; set; }
 
 

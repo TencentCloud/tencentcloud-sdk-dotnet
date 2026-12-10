@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NewBackupConfig : AbstractModel
+    public class NewBackupConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份策略是否启用。
         /// </summary>
-        [JsonProperty("EnableBackupPolicy")]
+        [Newtonsoft.Json.JsonProperty("EnableBackupPolicy")]
         public bool? EnableBackupPolicy{ get; set; }
 
         /// <summary>
         /// 超期保留开始日期，早于开始日期的超期备份不保留，格式：yyyy-mm-dd。
         /// </summary>
-        [JsonProperty("BeginDate")]
+        [Newtonsoft.Json.JsonProperty("BeginDate")]
         public string BeginDate{ get; set; }
 
         /// <summary>
         /// 超期备份保留时长，超出保留时间的超期备份将被删除，可填写1-3650整数。
         /// </summary>
-        [JsonProperty("MaxRetentionDays")]
+        [Newtonsoft.Json.JsonProperty("MaxRetentionDays")]
         public long? MaxRetentionDays{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Dcdb.V20180411.Models
         /// * 按月：monthly
         /// * 按周：weekly
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public string Frequency{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Dcdb.V20180411.Models
         /// * 星期六：Saturday
         /// * 星期日：Sunday
         /// </summary>
-        [JsonProperty("WeekDays")]
+        [Newtonsoft.Json.JsonProperty("WeekDays")]
         public string[] WeekDays{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Dcdb.V20180411.Models
         /// 备份模式选择按月时，可填写1-28整数；
         /// 备份模式选择年时，可填写1-336整数。
         /// </summary>
-        [JsonProperty("BackupCount")]
+        [Newtonsoft.Json.JsonProperty("BackupCount")]
         public long? BackupCount{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdjustmentInferenceResult : AbstractModel
+    public class AdjustmentInferenceResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推理状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 推理错误信息
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
         /// <summary>
         /// 待评测模型的回答，JSON字符串列表
         /// </summary>
-        [JsonProperty("Responses")]
+        [Newtonsoft.Json.JsonProperty("Responses")]
         public string[] Responses{ get; set; }
 
 

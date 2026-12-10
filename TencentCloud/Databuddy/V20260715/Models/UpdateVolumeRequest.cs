@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateVolumeRequest : AbstractModel
+    public class UpdateVolumeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目录名称，必填
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// 模式名称，必填
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// 数据卷名称，必填
         /// </summary>
-        [JsonProperty("VolumeName")]
+        [Newtonsoft.Json.JsonProperty("VolumeName")]
         public string VolumeName{ get; set; }
 
         /// <summary>
         /// 调用时所在workspace唯一id，必填
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// 新名称，可选，为空表示不修改名称
         /// </summary>
-        [JsonProperty("NewName")]
+        [Newtonsoft.Json.JsonProperty("NewName")]
         public string NewName{ get; set; }
 
         /// <summary>
         /// 新注释，可选，为空表示不修改注释
         /// </summary>
-        [JsonProperty("NewComment")]
+        [Newtonsoft.Json.JsonProperty("NewComment")]
         public string NewComment{ get; set; }
 
 

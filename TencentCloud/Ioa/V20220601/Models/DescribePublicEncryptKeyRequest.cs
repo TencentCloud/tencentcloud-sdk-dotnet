@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePublicEncryptKeyRequest : AbstractModel
+    public class DescribePublicEncryptKeyRequest : TencentCloud.Common.AbstractModel
     {
         
 

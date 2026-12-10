@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateImageRegistryTimingScanTaskRequest : AbstractModel
+    public class UpdateImageRegistryTimingScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定时扫描周期
         /// </summary>
-        [JsonProperty("ScanPeriod")]
+        [Newtonsoft.Json.JsonProperty("ScanPeriod")]
         public ulong? ScanPeriod{ get; set; }
 
         /// <summary>
         /// 定时扫描开关
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// 定时扫描的时间
         /// </summary>
-        [JsonProperty("ScanTime")]
+        [Newtonsoft.Json.JsonProperty("ScanTime")]
         public string ScanTime{ get; set; }
 
         /// <summary>
         /// 扫描木马类型数组
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string[] ScanType{ get; set; }
 
         /// <summary>
         /// 扫描镜像
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public ImageInfo[] Images{ get; set; }
 
         /// <summary>
         /// 是否扫描所有
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         [System.Obsolete]
         public bool? All{ get; set; }
 
         /// <summary>
         /// 扫描镜像Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong?[] Id{ get; set; }
 
         /// <summary>
         /// 是否扫描最新版本
         /// </summary>
-        [JsonProperty("Latest")]
+        [Newtonsoft.Json.JsonProperty("Latest")]
         public bool? Latest{ get; set; }
 
         /// <summary>
         /// 是否存在运行中的容器
         /// </summary>
-        [JsonProperty("ContainerRunning")]
+        [Newtonsoft.Json.JsonProperty("ContainerRunning")]
         public bool? ContainerRunning{ get; set; }
 
         /// <summary>
         /// 扫描结束时间
         /// </summary>
-        [JsonProperty("ScanEndTime")]
+        [Newtonsoft.Json.JsonProperty("ScanEndTime")]
         public string ScanEndTime{ get; set; }
 
         /// <summary>
         /// 扫描范围 0全部镜像，1自选镜像，2推荐扫描镜像
         /// </summary>
-        [JsonProperty("ScanScope")]
+        [Newtonsoft.Json.JsonProperty("ScanScope")]
         public ulong? ScanScope{ get; set; }
 
         /// <summary>
         /// 仓库类型 tcr,ccr,harbor
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string[] RegistryType{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string[] Namespace{ get; set; }
 
         /// <summary>
         /// 排除的镜像资产id
         /// </summary>
-        [JsonProperty("ExcludeImageAssetIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeImageAssetIds")]
         public ulong?[] ExcludeImageAssetIds{ get; set; }
 
 

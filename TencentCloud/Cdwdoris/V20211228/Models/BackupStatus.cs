@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupStatus : AbstractModel
+    public class BackupStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份任务id
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// 快照名称
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
         /// 库名
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 备份对象
         /// </summary>
-        [JsonProperty("BackupObjects")]
+        [Newtonsoft.Json.JsonProperty("BackupObjects")]
         public string BackupObjects{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 快照结束时间
         /// </summary>
-        [JsonProperty("SnapshotFinishedTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotFinishedTime")]
         public string SnapshotFinishedTime{ get; set; }
 
         /// <summary>
         /// 上传结束时间
         /// </summary>
-        [JsonProperty("UploadFinishedTime")]
+        [Newtonsoft.Json.JsonProperty("UploadFinishedTime")]
         public string UploadFinishedTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("FinishedTime")]
+        [Newtonsoft.Json.JsonProperty("FinishedTime")]
         public string FinishedTime{ get; set; }
 
         /// <summary>
         /// 未完成任务
         /// </summary>
-        [JsonProperty("UnfinishedTasks")]
+        [Newtonsoft.Json.JsonProperty("UnfinishedTasks")]
         public string UnfinishedTasks{ get; set; }
 
         /// <summary>
         /// 进度
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public string Progress{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("TaskErrMsg")]
+        [Newtonsoft.Json.JsonProperty("TaskErrMsg")]
         public string TaskErrMsg{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 超时信息
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// 备份实例id
         /// </summary>
-        [JsonProperty("BackupJobId")]
+        [Newtonsoft.Json.JsonProperty("BackupJobId")]
         public long? BackupJobId{ get; set; }
 
         /// <summary>
         /// 实例对应Snapshot的id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 上传大小
         /// </summary>
-        [JsonProperty("UploadBytes")]
+        [Newtonsoft.Json.JsonProperty("UploadBytes")]
         public long? UploadBytes{ get; set; }
 
 

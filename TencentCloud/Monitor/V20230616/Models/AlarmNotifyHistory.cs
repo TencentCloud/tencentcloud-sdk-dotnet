@@ -17,146 +17,150 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmNotifyHistory : AbstractModel
+    public class AlarmNotifyHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>通知的唯一ID</p>
         /// </summary>
-        [JsonProperty("NotifyId")]
+        [Newtonsoft.Json.JsonProperty("NotifyId")]
         public string NotifyId{ get; set; }
 
         /// <summary>
         /// <p>告警策略ID</p>
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// <p>告警周期iD</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>通知时间 unix秒级时间戳</p>
         /// </summary>
-        [JsonProperty("NotifyTime")]
+        [Newtonsoft.Json.JsonProperty("NotifyTime")]
         public long? NotifyTime{ get; set; }
 
         /// <summary>
         /// <p>触发时间 unix秒级时间戳</p>
         /// </summary>
-        [JsonProperty("TriggerTime")]
+        [Newtonsoft.Json.JsonProperty("TriggerTime")]
         public long? TriggerTime{ get; set; }
 
         /// <summary>
         /// <p>告警级别 None 非分级告警级别; Note 提示级别; Warn 严重级别; Serious 紧急级别</p>
         /// </summary>
-        [JsonProperty("TriggerLevel")]
+        [Newtonsoft.Json.JsonProperty("TriggerLevel")]
         public string TriggerLevel{ get; set; }
 
         /// <summary>
         /// <p>告警内容</p>
         /// </summary>
-        [JsonProperty("AlarmContent")]
+        [Newtonsoft.Json.JsonProperty("AlarmContent")]
         public string AlarmContent{ get; set; }
 
         /// <summary>
         /// <p>告警对象</p>
         /// </summary>
-        [JsonProperty("AlarmObject")]
+        [Newtonsoft.Json.JsonProperty("AlarmObject")]
         public string AlarmObject{ get; set; }
 
         /// <summary>
         /// <p>本次告警通知涉及到的渠道合集</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChannelSet")]
+        [Newtonsoft.Json.JsonProperty("ChannelSet")]
         public string[] ChannelSet{ get; set; }
 
         /// <summary>
         /// <p>渠道的接收人信息</p>
         /// </summary>
-        [JsonProperty("ChannelsReceivers")]
+        [Newtonsoft.Json.JsonProperty("ChannelsReceivers")]
         public ChannelsReceivers[] ChannelsReceivers{ get; set; }
 
         /// <summary>
         /// <p>告警策略名称</p>
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// <p>Prometheus实例ID, 仅当 MT_PROME 时有效</p>
         /// </summary>
-        [JsonProperty("PromeInstanceID")]
+        [Newtonsoft.Json.JsonProperty("PromeInstanceID")]
         public string PromeInstanceID{ get; set; }
 
         /// <summary>
         /// <p>Prometheus实例所在的地域, 仅当 MT_PROME 时有效</p>
         /// </summary>
-        [JsonProperty("PromeInstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("PromeInstanceRegion")]
         public string PromeInstanceRegion{ get; set; }
 
         /// <summary>
         /// <p>通知模板相关的配置信息</p>
         /// </summary>
-        [JsonProperty("Notices")]
+        [Newtonsoft.Json.JsonProperty("Notices")]
         public NotifyRelatedNotice[] Notices{ get; set; }
 
         /// <summary>
         /// <p>告警触发状态  Trigger 告警状态触发; Recovery 告警状态恢复</p>
         /// </summary>
-        [JsonProperty("TriggerStatus")]
+        [Newtonsoft.Json.JsonProperty("TriggerStatus")]
         public string TriggerStatus{ get; set; }
 
         /// <summary>
         /// <p>与当前Prometheus通知历史相关控制台页面地址，仅当 MR_PROME 时有效</p>
         /// </summary>
-        [JsonProperty("PromeConsoleURL")]
+        [Newtonsoft.Json.JsonProperty("PromeConsoleURL")]
         public string PromeConsoleURL{ get; set; }
 
         /// <summary>
         /// <p>告警的lable</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public AlarmLable[] Labels{ get; set; }
 
         /// <summary>
         /// <p>该条通知实际执行的接收人/组明细。一条元素对应通知模板里的一条渠道发送规则</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiverGroups")]
+        [Newtonsoft.Json.JsonProperty("ReceiverGroups")]
         public ReceiverGroup[] ReceiverGroups{ get; set; }
 
         /// <summary>
         /// <p>发送时的告警历史 ID，用于从通知历史跳到对应告警历史。非分级告警与告警 ID 相同；分级告警为“告警 ID_发生时间的 32 进制_告警级别”。</p>
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public string AlarmId{ get; set; }
 
         /// <summary>
         /// <p>发送时的告警内容，不含产品名前缀，按请求语言返回。用于列表「告警历史」的展示文案。</p>
         /// </summary>
-        [JsonProperty("AlarmName")]
+        [Newtonsoft.Json.JsonProperty("AlarmName")]
         public string AlarmName{ get; set; }
 
         /// <summary>
         /// <p>发送时的告警状态。控制台「告警状态」请使用 TriggerStatus。无数据、失效通知不返回该字段。</p><p>枚举值：</p><ul><li>ALARM： 未恢复</li><li>OK： 已恢复</li></ul>
         /// </summary>
-        [JsonProperty("AlarmStatus")]
+        [Newtonsoft.Json.JsonProperty("AlarmStatus")]
         public string AlarmStatus{ get; set; }
 
         /// <summary>
         /// <p>通知类型，无数据、失效通知不返回该字段。</p><p>枚举值：</p><ul><li>Recovery： 恢复</li><li>FirstTrigger： 首次触发</li><li>ContinueTrigger： 持续触发</li></ul>
         /// </summary>
-        [JsonProperty("NotifyType")]
+        [Newtonsoft.Json.JsonProperty("NotifyType")]
         public string NotifyType{ get; set; }
+
+        /// <summary>
+        /// <p>1=存在或无法判定，0=按策略库查不到</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PolicyExists")]
+        public long? PolicyExists{ get; set; }
 
 
         /// <summary>
@@ -186,6 +190,7 @@ namespace TencentCloud.Monitor.V20230616.Models
             this.SetParamSimple(map, prefix + "AlarmName", this.AlarmName);
             this.SetParamSimple(map, prefix + "AlarmStatus", this.AlarmStatus);
             this.SetParamSimple(map, prefix + "NotifyType", this.NotifyType);
+            this.SetParamSimple(map, prefix + "PolicyExists", this.PolicyExists);
         }
     }
 }

@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Icr.V20211014.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetIndustryV1HomeMembersRespData : AbstractModel
+    public class GetIndustryV1HomeMembersRespData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EditTime")]
+        [Newtonsoft.Json.JsonProperty("EditTime")]
         public long? EditTime{ get; set; }
 
         /// <summary>
         /// 功能列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FeatureList")]
+        [Newtonsoft.Json.JsonProperty("FeatureList")]
         public GetIndustryV1HomeMembersRespFeature FeatureList{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 用户行业分类
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndustryType")]
+        [Newtonsoft.Json.JsonProperty("IndustryType")]
         public string IndustryType{ get; set; }
 
         /// <summary>
         /// 子用户数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemberNum")]
+        [Newtonsoft.Json.JsonProperty("MemberNum")]
         public long? MemberNum{ get; set; }
 
         /// <summary>
         /// 机器人列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductList")]
+        [Newtonsoft.Json.JsonProperty("ProductList")]
         public GetIndustryV1HomeMembersRespProduct ProductList{ get; set; }
 
         /// <summary>
         /// 备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 功能列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeList")]
+        [Newtonsoft.Json.JsonProperty("TypeList")]
         public GetIndustryV1HomeMembersRespType TypeList{ get; set; }
 
         /// <summary>
         /// 用户账号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserAccount")]
+        [Newtonsoft.Json.JsonProperty("UserAccount")]
         public string UserAccount{ get; set; }
 
 

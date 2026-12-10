@@ -17,207 +17,205 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MainlandConfig : AbstractModel
+    public class MainlandConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间戳防盗链配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Authentication")]
+        [Newtonsoft.Json.JsonProperty("Authentication")]
         public Authentication Authentication{ get; set; }
 
         /// <summary>
         /// 带宽封顶配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BandwidthAlert")]
+        [Newtonsoft.Json.JsonProperty("BandwidthAlert")]
         public BandwidthAlert BandwidthAlert{ get; set; }
 
         /// <summary>
         /// 缓存规则配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cache")]
+        [Newtonsoft.Json.JsonProperty("Cache")]
         public Cache Cache{ get; set; }
 
         /// <summary>
         /// 缓存相关配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CacheKey")]
+        [Newtonsoft.Json.JsonProperty("CacheKey")]
         public CacheKey CacheKey{ get; set; }
 
         /// <summary>
         /// 智能压缩配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public Compression Compression{ get; set; }
 
         /// <summary>
         /// 下载限速配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DownstreamCapping")]
+        [Newtonsoft.Json.JsonProperty("DownstreamCapping")]
         public DownstreamCapping DownstreamCapping{ get; set; }
 
         /// <summary>
         /// 错误码重定向配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorPage")]
+        [Newtonsoft.Json.JsonProperty("ErrorPage")]
         public ErrorPage ErrorPage{ get; set; }
 
         /// <summary>
         /// 301和302自动回源跟随配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FollowRedirect")]
+        [Newtonsoft.Json.JsonProperty("FollowRedirect")]
         public FollowRedirect FollowRedirect{ get; set; }
 
         /// <summary>
         /// 访问协议强制跳转配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ForceRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForceRedirect")]
         public ForceRedirect ForceRedirect{ get; set; }
 
         /// <summary>
         /// Https配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Https")]
+        [Newtonsoft.Json.JsonProperty("Https")]
         public Https Https{ get; set; }
 
         /// <summary>
         /// IP黑白名单配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpFilter")]
+        [Newtonsoft.Json.JsonProperty("IpFilter")]
         public IpFilter IpFilter{ get; set; }
 
         /// <summary>
         /// IP限频配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpFreqLimit")]
+        [Newtonsoft.Json.JsonProperty("IpFreqLimit")]
         public IpFreqLimit IpFreqLimit{ get; set; }
 
         /// <summary>
         /// 浏览器缓存规则配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public MaxAge MaxAge{ get; set; }
 
         /// <summary>
         /// 源站配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public Origin Origin{ get; set; }
 
         /// <summary>
         /// 跨国优化配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginPullOptimization")]
+        [Newtonsoft.Json.JsonProperty("OriginPullOptimization")]
         public OriginPullOptimization OriginPullOptimization{ get; set; }
 
         /// <summary>
         /// Range回源配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RangeOriginPull")]
+        [Newtonsoft.Json.JsonProperty("RangeOriginPull")]
         public RangeOriginPull RangeOriginPull{ get; set; }
 
         /// <summary>
         /// 防盗链配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Referer")]
+        [Newtonsoft.Json.JsonProperty("Referer")]
         public Referer Referer{ get; set; }
 
         /// <summary>
         /// 回源请求头部配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestHeader")]
+        [Newtonsoft.Json.JsonProperty("RequestHeader")]
         public RequestHeader RequestHeader{ get; set; }
 
         /// <summary>
         /// 源站响应头部配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseHeader")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeader")]
         public ResponseHeader ResponseHeader{ get; set; }
 
         /// <summary>
         /// 遵循源站缓存头部配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseHeaderCache")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeaderCache")]
         public ResponseHeaderCache ResponseHeaderCache{ get; set; }
 
         /// <summary>
         /// seo优化配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Seo")]
+        [Newtonsoft.Json.JsonProperty("Seo")]
         public Seo Seo{ get; set; }
 
         /// <summary>
         /// 域名业务类型，web，download，media分别表示静态加速，下载加速和流媒体加速。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 状态码缓存配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusCodeCache")]
+        [Newtonsoft.Json.JsonProperty("StatusCodeCache")]
         public StatusCodeCache StatusCodeCache{ get; set; }
 
         /// <summary>
         /// 视频拖拽配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoSeek")]
+        [Newtonsoft.Json.JsonProperty("VideoSeek")]
         public VideoSeek VideoSeek{ get; set; }
 
         /// <summary>
         /// 回源S3私有鉴权。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AwsPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("AwsPrivateAccess")]
         public AwsPrivateAccess AwsPrivateAccess{ get; set; }
 
         /// <summary>
         /// 回源OSS私有鉴权。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OssPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("OssPrivateAccess")]
         public OssPrivateAccess OssPrivateAccess{ get; set; }
 
         /// <summary>
         /// 华为云对象存储回源鉴权
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HwPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("HwPrivateAccess")]
         public HwPrivateAccess HwPrivateAccess{ get; set; }
 
         /// <summary>
         /// 七牛云对象存储回源鉴权
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QnPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("QnPrivateAccess")]
         public QnPrivateAccess QnPrivateAccess{ get; set; }
 
 

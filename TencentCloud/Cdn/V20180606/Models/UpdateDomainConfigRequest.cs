@@ -17,168 +17,166 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDomainConfigRequest : AbstractModel
+    public class UpdateDomainConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 项目 ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 源站配置
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public Origin Origin{ get; set; }
 
         /// <summary>
         /// IP 黑白名单配置
         /// </summary>
-        [JsonProperty("IpFilter")]
+        [Newtonsoft.Json.JsonProperty("IpFilter")]
         public IpFilter IpFilter{ get; set; }
 
         /// <summary>
         /// IP 限频配置
         /// </summary>
-        [JsonProperty("IpFreqLimit")]
+        [Newtonsoft.Json.JsonProperty("IpFreqLimit")]
         public IpFreqLimit IpFreqLimit{ get; set; }
 
         /// <summary>
         /// 状态码缓存配置
         /// </summary>
-        [JsonProperty("StatusCodeCache")]
+        [Newtonsoft.Json.JsonProperty("StatusCodeCache")]
         public StatusCodeCache StatusCodeCache{ get; set; }
 
         /// <summary>
         /// 智能压缩配置
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public Compression Compression{ get; set; }
 
         /// <summary>
         /// 带宽封顶配置
         /// </summary>
-        [JsonProperty("BandwidthAlert")]
+        [Newtonsoft.Json.JsonProperty("BandwidthAlert")]
         public BandwidthAlert BandwidthAlert{ get; set; }
 
         /// <summary>
         /// Range 回源配置
         /// </summary>
-        [JsonProperty("RangeOriginPull")]
+        [Newtonsoft.Json.JsonProperty("RangeOriginPull")]
         public RangeOriginPull RangeOriginPull{ get; set; }
 
         /// <summary>
         /// 301/302 回源跟随配置
         /// </summary>
-        [JsonProperty("FollowRedirect")]
+        [Newtonsoft.Json.JsonProperty("FollowRedirect")]
         public FollowRedirect FollowRedirect{ get; set; }
 
         /// <summary>
         /// 错误码重定向配置（功能灰度中，尚未全量）
         /// </summary>
-        [JsonProperty("ErrorPage")]
+        [Newtonsoft.Json.JsonProperty("ErrorPage")]
         public ErrorPage ErrorPage{ get; set; }
 
         /// <summary>
         /// 回源请求头部配置
         /// </summary>
-        [JsonProperty("RequestHeader")]
+        [Newtonsoft.Json.JsonProperty("RequestHeader")]
         public RequestHeader RequestHeader{ get; set; }
 
         /// <summary>
         /// 响应头部配置
         /// </summary>
-        [JsonProperty("ResponseHeader")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeader")]
         public ResponseHeader ResponseHeader{ get; set; }
 
         /// <summary>
         /// 下载速度配置
         /// </summary>
-        [JsonProperty("DownstreamCapping")]
+        [Newtonsoft.Json.JsonProperty("DownstreamCapping")]
         public DownstreamCapping DownstreamCapping{ get; set; }
 
         /// <summary>
         /// 节点缓存键配置
         /// </summary>
-        [JsonProperty("CacheKey")]
+        [Newtonsoft.Json.JsonProperty("CacheKey")]
         public CacheKey CacheKey{ get; set; }
 
         /// <summary>
         /// 头部缓存配置
         /// </summary>
-        [JsonProperty("ResponseHeaderCache")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeaderCache")]
         public ResponseHeaderCache ResponseHeaderCache{ get; set; }
 
         /// <summary>
         /// 视频拖拽配置
         /// </summary>
-        [JsonProperty("VideoSeek")]
+        [Newtonsoft.Json.JsonProperty("VideoSeek")]
         public VideoSeek VideoSeek{ get; set; }
 
         /// <summary>
         /// 缓存过期时间配置
         /// </summary>
-        [JsonProperty("Cache")]
+        [Newtonsoft.Json.JsonProperty("Cache")]
         public Cache Cache{ get; set; }
 
         /// <summary>
         /// 跨国链路优化配置（已下线）
         /// </summary>
-        [JsonProperty("OriginPullOptimization")]
+        [Newtonsoft.Json.JsonProperty("OriginPullOptimization")]
         public OriginPullOptimization OriginPullOptimization{ get; set; }
 
         /// <summary>
         /// Https 加速配置
         /// </summary>
-        [JsonProperty("Https")]
+        [Newtonsoft.Json.JsonProperty("Https")]
         public Https Https{ get; set; }
 
         /// <summary>
         /// 时间戳防盗链配置
         /// </summary>
-        [JsonProperty("Authentication")]
+        [Newtonsoft.Json.JsonProperty("Authentication")]
         public Authentication Authentication{ get; set; }
 
         /// <summary>
         /// SEO 优化配置
         /// </summary>
-        [JsonProperty("Seo")]
+        [Newtonsoft.Json.JsonProperty("Seo")]
         public Seo Seo{ get; set; }
 
         /// <summary>
         /// 访问协议强制跳转配置
         /// </summary>
-        [JsonProperty("ForceRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForceRedirect")]
         public ForceRedirect ForceRedirect{ get; set; }
 
         /// <summary>
         /// Referer 防盗链配置
         /// </summary>
-        [JsonProperty("Referer")]
+        [Newtonsoft.Json.JsonProperty("Referer")]
         public Referer Referer{ get; set; }
 
         /// <summary>
         /// 浏览器缓存配置（功能灰度中，尚未全量）
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public MaxAge MaxAge{ get; set; }
 
         /// <summary>
         /// 地域属性特殊配置
         /// 适用于域名境内加速、境外加速配置不一致场景
         /// </summary>
-        [JsonProperty("SpecificConfig")]
+        [Newtonsoft.Json.JsonProperty("SpecificConfig")]
         public SpecificConfig SpecificConfig{ get; set; }
 
         /// <summary>
@@ -187,7 +185,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// download：下载加速
         /// media：流媒体点播加速
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
@@ -197,151 +195,151 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// global：全球加速
         /// 从mainland/overseas修改至global时，域名的配置将被同步至overseas/mainland。若域名含有后端特殊配置，此类配置的同步过程有一定延时，请耐心等待
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 回源超时配置
         /// </summary>
-        [JsonProperty("OriginPullTimeout")]
+        [Newtonsoft.Json.JsonProperty("OriginPullTimeout")]
         public OriginPullTimeout OriginPullTimeout{ get; set; }
 
         /// <summary>
         /// 回源S3私有鉴权
         /// </summary>
-        [JsonProperty("AwsPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("AwsPrivateAccess")]
         public AwsPrivateAccess AwsPrivateAccess{ get; set; }
 
         /// <summary>
         /// UA黑白名单配置
         /// </summary>
-        [JsonProperty("UserAgentFilter")]
+        [Newtonsoft.Json.JsonProperty("UserAgentFilter")]
         public UserAgentFilter UserAgentFilter{ get; set; }
 
         /// <summary>
         /// 访问控制
         /// </summary>
-        [JsonProperty("AccessControl")]
+        [Newtonsoft.Json.JsonProperty("AccessControl")]
         public AccessControl AccessControl{ get; set; }
 
         /// <summary>
         /// 访问URL重写配置
         /// </summary>
-        [JsonProperty("UrlRedirect")]
+        [Newtonsoft.Json.JsonProperty("UrlRedirect")]
         public UrlRedirect UrlRedirect{ get; set; }
 
         /// <summary>
         /// 访问端口配置
         /// </summary>
-        [JsonProperty("AccessPort")]
+        [Newtonsoft.Json.JsonProperty("AccessPort")]
         public long?[] AccessPort{ get; set; }
 
         /// <summary>
         /// 时间戳防盗链高级版配置，白名单功能
         /// </summary>
-        [JsonProperty("AdvancedAuthentication")]
+        [Newtonsoft.Json.JsonProperty("AdvancedAuthentication")]
         public AdvancedAuthentication AdvancedAuthentication{ get; set; }
 
         /// <summary>
         /// 回源鉴权高级版配置，白名单功能
         /// </summary>
-        [JsonProperty("OriginAuthentication")]
+        [Newtonsoft.Json.JsonProperty("OriginAuthentication")]
         public OriginAuthentication OriginAuthentication{ get; set; }
 
         /// <summary>
         /// Ipv6 访问配置
         /// </summary>
-        [JsonProperty("Ipv6Access")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Access")]
         public Ipv6Access Ipv6Access{ get; set; }
 
         /// <summary>
         /// 离线缓存
         /// </summary>
-        [JsonProperty("OfflineCache")]
+        [Newtonsoft.Json.JsonProperty("OfflineCache")]
         public OfflineCache OfflineCache{ get; set; }
 
         /// <summary>
         /// 合并回源
         /// </summary>
-        [JsonProperty("OriginCombine")]
+        [Newtonsoft.Json.JsonProperty("OriginCombine")]
         public OriginCombine OriginCombine{ get; set; }
 
         /// <summary>
         /// POST请求传输配置
         /// </summary>
-        [JsonProperty("PostMaxSize")]
+        [Newtonsoft.Json.JsonProperty("PostMaxSize")]
         public PostSize PostMaxSize{ get; set; }
 
         /// <summary>
         /// Quic访问（收费服务，详见计费说明和产品文档）
         /// </summary>
-        [JsonProperty("Quic")]
+        [Newtonsoft.Json.JsonProperty("Quic")]
         public Quic Quic{ get; set; }
 
         /// <summary>
         /// 回源OSS私有鉴权
         /// </summary>
-        [JsonProperty("OssPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("OssPrivateAccess")]
         public OssPrivateAccess OssPrivateAccess{ get; set; }
 
         /// <summary>
         /// WebSocket配置
         /// </summary>
-        [JsonProperty("WebSocket")]
+        [Newtonsoft.Json.JsonProperty("WebSocket")]
         public WebSocket WebSocket{ get; set; }
 
         /// <summary>
         /// 远程鉴权配置
         /// </summary>
-        [JsonProperty("RemoteAuthentication")]
+        [Newtonsoft.Json.JsonProperty("RemoteAuthentication")]
         public RemoteAuthentication RemoteAuthentication{ get; set; }
 
         /// <summary>
         /// 共享CNAME配置，白名单功能
         /// </summary>
-        [JsonProperty("ShareCname")]
+        [Newtonsoft.Json.JsonProperty("ShareCname")]
         public ShareCname ShareCname{ get; set; }
 
         /// <summary>
         /// 华为云对象存储回源鉴权
         /// </summary>
-        [JsonProperty("HwPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("HwPrivateAccess")]
         public HwPrivateAccess HwPrivateAccess{ get; set; }
 
         /// <summary>
         /// 七牛云对象存储回源鉴权
         /// </summary>
-        [JsonProperty("QnPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("QnPrivateAccess")]
         public QnPrivateAccess QnPrivateAccess{ get; set; }
 
         /// <summary>
         /// 其他厂商对象存储回源鉴权
         /// </summary>
-        [JsonProperty("OthersPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("OthersPrivateAccess")]
         public OthersPrivateAccess OthersPrivateAccess{ get; set; }
 
         /// <summary>
         /// HTTPS服务（收费服务，详见计费说明和产品文档）
         /// </summary>
-        [JsonProperty("HttpsBilling")]
+        [Newtonsoft.Json.JsonProperty("HttpsBilling")]
         public HttpsBilling HttpsBilling{ get; set; }
 
         /// <summary>
         /// 参数黑名单
         /// </summary>
-        [JsonProperty("ParamFilter")]
+        [Newtonsoft.Json.JsonProperty("ParamFilter")]
         public ParamFilter ParamFilter{ get; set; }
 
         /// <summary>
         /// 流量防盗刷配置
         /// </summary>
-        [JsonProperty("AutoGuard")]
+        [Newtonsoft.Json.JsonProperty("AutoGuard")]
         public AutoGuard AutoGuard{ get; set; }
 
         /// <summary>
         /// 区域访问控制配置
         /// </summary>
-        [JsonProperty("GeoBlocker")]
+        [Newtonsoft.Json.JsonProperty("GeoBlocker")]
         public GeoBlocker GeoBlocker{ get; set; }
 
 

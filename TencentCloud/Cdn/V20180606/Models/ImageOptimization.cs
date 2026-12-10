@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageOptimization : AbstractModel
+    public class ImageOptimization : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// WebpAdapter配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebpAdapter")]
+        [Newtonsoft.Json.JsonProperty("WebpAdapter")]
         public WebpAdapter WebpAdapter{ get; set; }
 
         /// <summary>
         /// TpgAdapter配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TpgAdapter")]
+        [Newtonsoft.Json.JsonProperty("TpgAdapter")]
         public TpgAdapter TpgAdapter{ get; set; }
 
         /// <summary>
         /// GuetzliAdapter配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GuetzliAdapter")]
+        [Newtonsoft.Json.JsonProperty("GuetzliAdapter")]
         public GuetzliAdapter GuetzliAdapter{ get; set; }
 
         /// <summary>
         /// AvifAdapter配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AvifAdapter")]
+        [Newtonsoft.Json.JsonProperty("AvifAdapter")]
         public AvifAdapter AvifAdapter{ get; set; }
 
 

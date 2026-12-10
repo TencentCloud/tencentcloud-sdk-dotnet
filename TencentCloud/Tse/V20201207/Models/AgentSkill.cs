@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentSkill : AbstractModel
+    public class AgentSkill : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>agentID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>skill名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>样例</p>
         /// </summary>
-        [JsonProperty("Examples")]
+        [Newtonsoft.Json.JsonProperty("Examples")]
         public string[] Examples{ get; set; }
 
         /// <summary>
         /// <p>输入模式</p>
         /// </summary>
-        [JsonProperty("InputModes")]
+        [Newtonsoft.Json.JsonProperty("InputModes")]
         public string[] InputModes{ get; set; }
 
         /// <summary>
         /// <p>输出模式</p>
         /// </summary>
-        [JsonProperty("OutputModes")]
+        [Newtonsoft.Json.JsonProperty("OutputModes")]
         public string[] OutputModes{ get; set; }
 
         /// <summary>
         /// <p>版本</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
 

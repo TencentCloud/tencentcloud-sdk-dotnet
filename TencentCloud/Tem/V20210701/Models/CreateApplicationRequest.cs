@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationRequest : AbstractModel
+    public class CreateApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 是否使用默认镜像服务 1-是，0-否
         /// </summary>
-        [JsonProperty("UseDefaultImageService")]
+        [Newtonsoft.Json.JsonProperty("UseDefaultImageService")]
         public long? UseDefaultImageService{ get; set; }
 
         /// <summary>
         /// 如果是绑定仓库，绑定的仓库类型，0-个人版，1-企业版
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public long? RepoType{ get; set; }
 
         /// <summary>
         /// 企业版镜像服务的实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 绑定镜像服务器地址
         /// </summary>
-        [JsonProperty("RepoServer")]
+        [Newtonsoft.Json.JsonProperty("RepoServer")]
         public string RepoServer{ get; set; }
 
         /// <summary>
         /// 绑定镜像仓库名
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// 来源渠道
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// 应用所在子网
         /// </summary>
-        [JsonProperty("SubnetList")]
+        [Newtonsoft.Json.JsonProperty("SubnetList")]
         public string[] SubnetList{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Tem.V20210701.Models
         /// - JAVA
         /// - OTHER
         /// </summary>
-        [JsonProperty("CodingLanguage")]
+        [Newtonsoft.Json.JsonProperty("CodingLanguage")]
         public string CodingLanguage{ get; set; }
 
         /// <summary>
@@ -92,25 +90,25 @@ namespace TencentCloud.Tem.V20210701.Models
         /// - JAR
         /// - WAR
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
         /// <summary>
         /// 是否开启 Java 应用的 APM 自动上报功能，1 表示启用；0 表示关闭
         /// </summary>
-        [JsonProperty("EnableTracing")]
+        [Newtonsoft.Json.JsonProperty("EnableTracing")]
         public long? EnableTracing{ get; set; }
 
         /// <summary>
         /// 使用默认镜像服务额外参数
         /// </summary>
-        [JsonProperty("UseDefaultImageServiceParameters")]
+        [Newtonsoft.Json.JsonProperty("UseDefaultImageServiceParameters")]
         public UseDefaultRepoParameters UseDefaultImageServiceParameters{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

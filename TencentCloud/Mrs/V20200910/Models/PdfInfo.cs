@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PdfInfo : AbstractModel
+    public class PdfInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// pdf文件url链接(暂不支持)
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// pdf文件base64编码字符串
         /// </summary>
-        [JsonProperty("Base64")]
+        [Newtonsoft.Json.JsonProperty("Base64")]
         public string Base64{ get; set; }
 
 

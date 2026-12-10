@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClientConnectionsResponse : AbstractModel
+    public class DescribeClientConnectionsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户端连接信息，包括客户端 IP 和对应 IP 的连接数量。
         /// </summary>
-        [JsonProperty("Clients")]
+        [Newtonsoft.Json.JsonProperty("Clients")]
         public ClientConnection[] Clients{ get; set; }
 
         /// <summary>
         /// 满足条件的记录总条数，可用于分页查询。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

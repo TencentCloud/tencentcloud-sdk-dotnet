@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceSpec : AbstractModel
+    public class ResourceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规格名称，例如“SCH1&quot;</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>cpu核数</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>内存大小，单位G</p>
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
         /// <summary>
         /// <p>分类标记，STANDARD/BIGDATA/HIGHIO分别表示标准型/大数据型/高IO</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>系统盘描述信息</p>
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public DiskSpec SystemDisk{ get; set; }
 
         /// <summary>
         /// <p>数据盘描述信息</p>
         /// </summary>
-        [JsonProperty("DataDisk")]
+        [Newtonsoft.Json.JsonProperty("DataDisk")]
         public DiskSpec DataDisk{ get; set; }
 
         /// <summary>
         /// <p>最大节点数目限制</p>
         /// </summary>
-        [JsonProperty("MaxNodeSize")]
+        [Newtonsoft.Json.JsonProperty("MaxNodeSize")]
         public long? MaxNodeSize{ get; set; }
 
         /// <summary>
         /// <p>是否可用，false代表售罄</p>
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public bool? Available{ get; set; }
 
         /// <summary>
         /// <p>规格描述信息</p>
         /// </summary>
-        [JsonProperty("ComputeSpecDesc")]
+        [Newtonsoft.Json.JsonProperty("ComputeSpecDesc")]
         public string ComputeSpecDesc{ get; set; }
 
         /// <summary>
         /// <p>cvm库存</p>
         /// </summary>
-        [JsonProperty("InstanceQuota")]
+        [Newtonsoft.Json.JsonProperty("InstanceQuota")]
         public long? InstanceQuota{ get; set; }
 
         /// <summary>
         /// <p>计算组ID自定义后缀。1到8位小写字母、数字或连字符，首尾须为字母或数字；不传则随机生成8位后缀。最终计算组ID格式为实例ID-后缀，同时作为内核计算组名</p>
         /// </summary>
-        [JsonProperty("ComputeGroupSuffix")]
+        [Newtonsoft.Json.JsonProperty("ComputeGroupSuffix")]
         public string ComputeGroupSuffix{ get; set; }
 
 

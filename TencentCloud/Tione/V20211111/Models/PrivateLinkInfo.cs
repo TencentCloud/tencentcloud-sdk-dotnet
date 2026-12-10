@@ -17,70 +17,68 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivateLinkInfo : AbstractModel
+    public class PrivateLinkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>私有连接所在的VPCID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>私有连接所在的子网ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>HTTP内网调用地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InnerHttpAddr")]
+        [Newtonsoft.Json.JsonProperty("InnerHttpAddr")]
         public string[] InnerHttpAddr{ get; set; }
 
         /// <summary>
         /// <p>HTTPS内网调用地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InnerHttpsAddr")]
+        [Newtonsoft.Json.JsonProperty("InnerHttpsAddr")]
         public string[] InnerHttpsAddr{ get; set; }
 
         /// <summary>
         /// <p>私有连接状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>grpc内网调用地址</p>
         /// </summary>
-        [JsonProperty("InnerGrpcAddr")]
+        [Newtonsoft.Json.JsonProperty("InnerGrpcAddr")]
         public string[] InnerGrpcAddr{ get; set; }
 
         /// <summary>
         /// <p>创建者 UIN</p>
         /// </summary>
-        [JsonProperty("CreatedBy")]
+        [Newtonsoft.Json.JsonProperty("CreatedBy")]
         public string CreatedBy{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>子用户名称</p>
         /// </summary>
-        [JsonProperty("SubUinName")]
+        [Newtonsoft.Json.JsonProperty("SubUinName")]
         public string SubUinName{ get; set; }
 
 

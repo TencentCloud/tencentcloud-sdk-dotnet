@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Message : AbstractModel
+    public class Message : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>角色</p><p>枚举值：</p><ul><li>user： 用户</li><li>assistant： AI助手</li></ul>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// <p>文本内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>思维链内容。<br>用于展示模型思考过程，仅深度思考模式可用。仅作为输出参数返回，在进行多轮对话时，无需传入输入参数中。</p>
         /// </summary>
-        [JsonProperty("ReasoningContent")]
+        [Newtonsoft.Json.JsonProperty("ReasoningContent")]
         public string ReasoningContent{ get; set; }
 
         /// <summary>
         /// <p>模型生成的工具调用。仅支持输出参数返回。</p>
         /// </summary>
-        [JsonProperty("ToolCalls")]
+        [Newtonsoft.Json.JsonProperty("ToolCalls")]
         public ToolCall[] ToolCalls{ get; set; }
 
 

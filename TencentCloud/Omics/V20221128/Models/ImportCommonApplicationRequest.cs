@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportCommonApplicationRequest : AbstractModel
+    public class ImportCommonApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>公共应用ID</p>
         /// </summary>
-        [JsonProperty("CommonAppUuid")]
+        [Newtonsoft.Json.JsonProperty("CommonAppUuid")]
         public string CommonAppUuid{ get; set; }
 
         /// <summary>
         /// <p>公共应用重命名</p>
         /// </summary>
-        [JsonProperty("CommonAppNewName")]
+        [Newtonsoft.Json.JsonProperty("CommonAppNewName")]
         public string CommonAppNewName{ get; set; }
 
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>公共应用类型</p><p>枚举值：</p><ul><li>WDL： WDL</li><li>NEXTFLOW： NEXTFLOW</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>NEXTFLOW版本</p>
         /// </summary>
-        [JsonProperty("NextflowVersion")]
+        [Newtonsoft.Json.JsonProperty("NextflowVersion")]
         public string NextflowVersion{ get; set; }
 
         /// <summary>
         /// <p>是否内部应用</p>
         /// </summary>
-        [JsonProperty("Internal")]
+        [Newtonsoft.Json.JsonProperty("Internal")]
         public bool? Internal{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkConfig : AbstractModel
+    public class NetworkConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高防EIP地址
         /// </summary>
-        [JsonProperty("AntiDDosEip")]
+        [Newtonsoft.Json.JsonProperty("AntiDDosEip")]
         public string AntiDDosEip{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0：解绑
         /// 1：绑定
         /// </summary>
-        [JsonProperty("AntiDDosEipStatus")]
+        [Newtonsoft.Json.JsonProperty("AntiDDosEipStatus")]
         public ulong? AntiDDosEipStatus{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0：解绑
         /// 1：绑定
         /// </summary>
-        [JsonProperty("VipStatus")]
+        [Newtonsoft.Json.JsonProperty("VipStatus")]
         public ulong? VipStatus{ get; set; }
 
 

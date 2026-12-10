@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAttackTrendsRequest : AbstractModel
+    public class DescribeAttackTrendsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         ///  过滤条件。
         /// <li>BeginTime - String 起始时间,默认近7天- 是否必填: 否</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

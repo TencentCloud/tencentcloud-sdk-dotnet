@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRuleTemplateRequest : AbstractModel
+    public class CreateRuleTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模版类型：1-系统模版，2-用户自定义模版
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 模板名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 质量维度：1-准确性，2-唯一性，3-完整性，4-一致性，5-及时性，6-有效性
         /// </summary>
-        [JsonProperty("QualityDim")]
+        [Newtonsoft.Json.JsonProperty("QualityDim")]
         public ulong? QualityDim{ get; set; }
 
         /// <summary>
         /// 源数据对象类型：1-常量，2-离线表级，3-离线字段级别
         /// </summary>
-        [JsonProperty("SourceObjectType")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectType")]
         public ulong? SourceObjectType{ get; set; }
 
         /// <summary>
         /// 模板描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 执行引擎多选（位运算数组）：2-HIVE，4-SPARK，8-LIVY，16-DLC，64-TCHouse-P，128-DORIS，256-TCHouse-D，512-EMR-StarRocks，1024-TCHouse-X
         /// </summary>
-        [JsonProperty("SourceEngineTypes")]
+        [Newtonsoft.Json.JsonProperty("SourceEngineTypes")]
         public ulong?[] SourceEngineTypes{ get; set; }
 
         /// <summary>
         /// 是否关联其它库表
         /// </summary>
-        [JsonProperty("MultiSourceFlag")]
+        [Newtonsoft.Json.JsonProperty("MultiSourceFlag")]
         public bool? MultiSourceFlag{ get; set; }
 
         /// <summary>
         /// SQL 表达式
         /// </summary>
-        [JsonProperty("SqlExpression")]
+        [Newtonsoft.Json.JsonProperty("SqlExpression")]
         public string SqlExpression{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 是否添加where参数
         /// </summary>
-        [JsonProperty("WhereFlag")]
+        [Newtonsoft.Json.JsonProperty("WhereFlag")]
         public bool? WhereFlag{ get; set; }
 
 

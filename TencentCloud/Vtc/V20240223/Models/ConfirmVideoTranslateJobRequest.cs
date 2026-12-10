@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vtc.V20240223.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfirmVideoTranslateJobRequest : AbstractModel
+    public class ConfirmVideoTranslateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频翻译任务 ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 待确认文本
         /// </summary>
-        [JsonProperty("TranslateResults")]
+        [Newtonsoft.Json.JsonProperty("TranslateResults")]
         public AudioTranslateResult[] TranslateResults{ get; set; }
 
 

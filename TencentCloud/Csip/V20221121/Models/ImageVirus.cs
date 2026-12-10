@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageVirus : AbstractModel
+    public class ImageVirus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>木马路径</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>风险级别</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>类别</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>木马名</p>
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string VirusName{ get; set; }
 
         /// <summary>
         /// <p>木马Tag</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
         /// <summary>
         /// <p>文件类型</p>
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// <p>文件名</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>文件md5</p>
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// <p>文件大小</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// <p>首次检测时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("FirstDetectedTime")]
+        [Newtonsoft.Json.JsonProperty("FirstDetectedTime")]
         public string FirstDetectedTime{ get; set; }
 
         /// <summary>
         /// <p>最后检测时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("LatestDetectedTime")]
+        [Newtonsoft.Json.JsonProperty("LatestDetectedTime")]
         public string LatestDetectedTime{ get; set; }
 
         /// <summary>
         /// <p>镜像id</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>所属账号名</p>
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
         /// <p>所属账号uin</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>所属账号appid</p>
         /// </summary>
-        [JsonProperty("OwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
         /// <p>检出平台</p>
         /// </summary>
-        [JsonProperty("CheckPlatform")]
+        [Newtonsoft.Json.JsonProperty("CheckPlatform")]
         public string CheckPlatform{ get; set; }
 
         /// <summary>
         /// <p>影响镜像数</p>
         /// </summary>
-        [JsonProperty("AffectImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectImageCount")]
         public ulong? AffectImageCount{ get; set; }
 
         /// <summary>
         /// <p>镜像层id</p>
         /// </summary>
-        [JsonProperty("LayerId")]
+        [Newtonsoft.Json.JsonProperty("LayerId")]
         public string LayerId{ get; set; }
 
         /// <summary>
         /// <p>木马记录id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>木马处置建议</p>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// <p>木马描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>木马类型</p>
         /// </summary>
-        [JsonProperty("VirusType")]
+        [Newtonsoft.Json.JsonProperty("VirusType")]
         public string VirusType{ get; set; }
 
         /// <summary>
         /// <p>影响镜像数</p>
         /// </summary>
-        [JsonProperty("AffectedImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedImageCount")]
         public ulong? AffectedImageCount{ get; set; }
 
         /// <summary>
         /// <p>影响仓库镜像数</p>
         /// </summary>
-        [JsonProperty("AffectedRegistryImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedRegistryImageCount")]
         public ulong? AffectedRegistryImageCount{ get; set; }
 
         /// <summary>
         /// <p>影响CICD镜像数</p>
         /// </summary>
-        [JsonProperty("AffectedCICDImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedCICDImageCount")]
         public ulong? AffectedCICDImageCount{ get; set; }
 
 

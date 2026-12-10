@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDomainConfigRequest : AbstractModel
+    public class ModifyDomainConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 配置路径
         /// </summary>
-        [JsonProperty("Route")]
+        [Newtonsoft.Json.JsonProperty("Route")]
         public string Route{ get; set; }
 
         /// <summary>
         /// 配置路径值，使用 json 进行序列化，其中固定 update 作为 key
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

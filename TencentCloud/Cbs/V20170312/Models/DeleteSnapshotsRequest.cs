@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSnapshotsRequest : AbstractModel
+    public class DeleteSnapshotsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的快照ID列表，可通过[DescribeSnapshots](/document/product/362/15647)查询。
         /// </summary>
-        [JsonProperty("SnapshotIds")]
+        [Newtonsoft.Json.JsonProperty("SnapshotIds")]
         public string[] SnapshotIds{ get; set; }
 
         /// <summary>
         /// 是否强制删除快照关联的镜像
         /// </summary>
-        [JsonProperty("DeleteBindImages")]
+        [Newtonsoft.Json.JsonProperty("DeleteBindImages")]
         public bool? DeleteBindImages{ get; set; }
 
 

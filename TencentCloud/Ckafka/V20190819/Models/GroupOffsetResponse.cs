@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupOffsetResponse : AbstractModel
+    public class GroupOffsetResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合调节的总结果数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 该主题分区数组，其中每个元素为一个 json object
         /// </summary>
-        [JsonProperty("TopicList")]
+        [Newtonsoft.Json.JsonProperty("TopicList")]
         public GroupOffsetTopic[] TopicList{ get; set; }
 
 

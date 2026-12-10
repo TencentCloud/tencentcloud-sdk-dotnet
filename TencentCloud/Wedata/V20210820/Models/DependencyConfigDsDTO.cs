@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DependencyConfigDsDTO : AbstractModel
+    public class DependencyConfigDsDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ParentTask任务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentTask")]
+        [Newtonsoft.Json.JsonProperty("ParentTask")]
         public TaskDsDTO ParentTask{ get; set; }
 
         /// <summary>
         /// SonTask任务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SonTask")]
+        [Newtonsoft.Json.JsonProperty("SonTask")]
         public TaskDsDTO SonTask{ get; set; }
 
         /// <summary>
         /// the dependency config
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MainCyclicConfig")]
+        [Newtonsoft.Json.JsonProperty("MainCyclicConfig")]
         public string MainCyclicConfig{ get; set; }
 
         /// <summary>
         /// SubordinateCyclicConfig配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubordinateCyclicConfig")]
+        [Newtonsoft.Json.JsonProperty("SubordinateCyclicConfig")]
         public string SubordinateCyclicConfig{ get; set; }
 
         /// <summary>
         /// DependencyStrategy策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DependencyStrategy")]
+        [Newtonsoft.Json.JsonProperty("DependencyStrategy")]
         public DependencyStrategyDs DependencyStrategy{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public string Offset{ get; set; }
 
 

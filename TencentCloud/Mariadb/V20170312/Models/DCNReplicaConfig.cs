@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DCNReplicaConfig : AbstractModel
+    public class DCNReplicaConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DCN 运行状态，START为正常运行，STOP为暂停
         /// </summary>
-        [JsonProperty("RoReplicationMode")]
+        [Newtonsoft.Json.JsonProperty("RoReplicationMode")]
         public string RoReplicationMode{ get; set; }
 
         /// <summary>
         /// 延迟复制的类型，DEFAULT为正常，DUE_TIME为指定时间
         /// </summary>
-        [JsonProperty("DelayReplicationType")]
+        [Newtonsoft.Json.JsonProperty("DelayReplicationType")]
         public string DelayReplicationType{ get; set; }
 
         /// <summary>
         /// 延迟复制的指定时间
         /// </summary>
-        [JsonProperty("DueTime")]
+        [Newtonsoft.Json.JsonProperty("DueTime")]
         public string DueTime{ get; set; }
 
         /// <summary>
         /// 延迟复制时的延迟秒数
         /// </summary>
-        [JsonProperty("ReplicationDelay")]
+        [Newtonsoft.Json.JsonProperty("ReplicationDelay")]
         public long? ReplicationDelay{ get; set; }
 
 

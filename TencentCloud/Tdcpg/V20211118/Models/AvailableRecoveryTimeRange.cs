@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdcpg.V20211118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvailableRecoveryTimeRange : AbstractModel
+    public class AvailableRecoveryTimeRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可回档起始时间。按照RFC3339标准表示，并且使用东八区时区时间，格式为：YYYY-MM-DDThh:mm:ss+08:00。
         /// </summary>
-        [JsonProperty("AvailableBeginTime")]
+        [Newtonsoft.Json.JsonProperty("AvailableBeginTime")]
         public string AvailableBeginTime{ get; set; }
 
         /// <summary>
         /// 可回档结束时间。按照RFC3339标准表示，并且使用东八区时区时间，格式为：YYYY-MM-DDThh:mm:ss+08:00。
         /// </summary>
-        [JsonProperty("AvailableEndTime")]
+        [Newtonsoft.Json.JsonProperty("AvailableEndTime")]
         public string AvailableEndTime{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskClassificationOutput : AbstractModel
+    public class AiAnalysisTaskClassificationOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频智能分类列表。
         /// </summary>
-        [JsonProperty("ClassificationSet")]
+        [Newtonsoft.Json.JsonProperty("ClassificationSet")]
         public MediaAiAnalysisClassificationItem[] ClassificationSet{ get; set; }
 
 

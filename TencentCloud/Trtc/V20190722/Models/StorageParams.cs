@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageParams : AbstractModel
+    public class StorageParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云对象存储COS以及第三方云存储的账号信息
         /// </summary>
-        [JsonProperty("CloudStorage")]
+        [Newtonsoft.Json.JsonProperty("CloudStorage")]
         public CloudStorage CloudStorage{ get; set; }
 
         /// <summary>
         /// 腾讯云云点播Vod的存储信息
         /// </summary>
-        [JsonProperty("CloudVod")]
+        [Newtonsoft.Json.JsonProperty("CloudVod")]
         public CloudVod CloudVod{ get; set; }
 
 

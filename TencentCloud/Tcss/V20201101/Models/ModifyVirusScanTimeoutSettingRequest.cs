@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVirusScanTimeoutSettingRequest : AbstractModel
+    public class ModifyVirusScanTimeoutSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 超时时长单位小时(5~24h)
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// 设置类型0一键检测，1定时检测
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public ulong? ScanType{ get; set; }
 
 

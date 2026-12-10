@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlDeviceRequest : AbstractModel
+    public class ControlDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 设备wid，最大100个
         /// </summary>
-        [JsonProperty("WIDSet")]
+        [Newtonsoft.Json.JsonProperty("WIDSet")]
         public string[] WIDSet{ get; set; }
 
         /// <summary>
         /// 控制内容
         /// </summary>
-        [JsonProperty("ControlData")]
+        [Newtonsoft.Json.JsonProperty("ControlData")]
         public string ControlData{ get; set; }
 
         /// <summary>
         /// 应用token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
         /// <summary>
         /// 是否同步返回设备下控ack结果
         /// </summary>
-        [JsonProperty("IsSynchronized")]
+        [Newtonsoft.Json.JsonProperty("IsSynchronized")]
         public bool? IsSynchronized{ get; set; }
 
 

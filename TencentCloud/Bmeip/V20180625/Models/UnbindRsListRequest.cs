@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindRsListRequest : AbstractModel
+    public class UnbindRsListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 物理机绑定的EIP列表
         /// </summary>
-        [JsonProperty("EipRsList")]
+        [Newtonsoft.Json.JsonProperty("EipRsList")]
         public EipRsMap[] EipRsList{ get; set; }
 
 

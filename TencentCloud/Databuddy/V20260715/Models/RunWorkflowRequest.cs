@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunWorkflowRequest : AbstractModel
+    public class RunWorkflowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID，可通过 ListWorkspaces 获取。必填</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>工作流ID，可通过 ListWorkflows 获取。必填</p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// <p>运行类型。必填。取值：1 普通运行，2 高级运行</p>
         /// </summary>
-        [JsonProperty("RunType")]
+        [Newtonsoft.Json.JsonProperty("RunType")]
         public long? RunType{ get; set; }
 
         /// <summary>
         /// <p>运行类型为高级运行时填写的自定义运行参数</p>
         /// </summary>
-        [JsonProperty("AdvancedParams")]
+        [Newtonsoft.Json.JsonProperty("AdvancedParams")]
         public TaskSchedulingParameterBrief[] AdvancedParams{ get; set; }
 
         /// <summary>
         /// <p>本次需要运行指定的任务ID集合，可通过 ListWorkflowTasks 获取，不传默认运行该工作流下所有任务</p>
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// <p>幂等令牌。非必填，相同令牌的重复请求只会触发一次运行</p>
         /// </summary>
-        [JsonProperty("IdempotencyToken")]
+        [Newtonsoft.Json.JsonProperty("IdempotencyToken")]
         public string IdempotencyToken{ get; set; }
 
         /// <summary>
         /// <p>计划调度时间列表配置</p>
         /// </summary>
-        [JsonProperty("ScheduledTimeConfig")]
+        [Newtonsoft.Json.JsonProperty("ScheduledTimeConfig")]
         public ScheduledTimeConfig ScheduledTimeConfig{ get; set; }
 
 

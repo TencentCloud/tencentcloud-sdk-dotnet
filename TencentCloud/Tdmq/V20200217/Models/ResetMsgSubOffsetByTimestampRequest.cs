@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetMsgSubOffsetByTimestampRequest : AbstractModel
+    public class ResetMsgSubOffsetByTimestampRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间名称。
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 主题名称。
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 订阅者名称。
         /// </summary>
-        [JsonProperty("Subscription")]
+        [Newtonsoft.Json.JsonProperty("Subscription")]
         public string Subscription{ get; set; }
 
         /// <summary>
         /// 时间戳，精确到毫秒。
         /// </summary>
-        [JsonProperty("ToTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ToTimestamp")]
         public ulong? ToTimestamp{ get; set; }
 
         /// <summary>
         /// Pulsar 集群的ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

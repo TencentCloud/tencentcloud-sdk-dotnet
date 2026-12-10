@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditBashRulesRequest : AbstractModel
+    public class EditBashRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID（新增时不填）
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 客户端ID数组
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
         /// 主机IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 规则名称，编辑时不可修改规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 危险等级(0:无，1: 高危 2:中危 3: 低危)
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 正则表达式 ，编辑时不可修改正则表达式，需要对内容QueryEscape后再base64
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
         /// 是否全局规则(默认否)：1-全局，0-非全局
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// 0=黑名单， 1=白名单
         /// </summary>
-        [JsonProperty("White")]
+        [Newtonsoft.Json.JsonProperty("White")]
         public ulong? White{ get; set; }
 
         /// <summary>
         /// 事件列表点击“加入白名单”时,需要传EventId 事件的id
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
         /// <summary>
         /// 是否处理旧事件为白名单 0=不处理 1=处理
         /// </summary>
-        [JsonProperty("DealOldEvents")]
+        [Newtonsoft.Json.JsonProperty("DealOldEvents")]
         public ulong? DealOldEvents{ get; set; }
 
         /// <summary>
         /// 策略描述
         /// </summary>
-        [JsonProperty("Descript")]
+        [Newtonsoft.Json.JsonProperty("Descript")]
         public string Descript{ get; set; }
 
         /// <summary>
         /// 生效与否  0:不生效 1:生效
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 0:告警  1:白名单  2:拦截
         /// </summary>
-        [JsonProperty("BashAction")]
+        [Newtonsoft.Json.JsonProperty("BashAction")]
         public long? BashAction{ get; set; }
 
         /// <summary>
         /// 生效范围（0:一组quuid 1:所有专业版 2:所有专业版+旗舰版 3:所有主机）
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// 生效主机的QUUID集合
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
 

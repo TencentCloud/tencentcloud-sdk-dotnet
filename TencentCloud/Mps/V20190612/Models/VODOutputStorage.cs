@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VODOutputStorage : AbstractModel
+    public class VODOutputStorage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>媒体处理生成的文件输出的目标 <em>Bucket ID</em></p>
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// <p>媒体处理生成的文件输出的目标 Bucket 的园区</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>点播应用Id</p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>任务输出是否使用VOD标准版。<br>注意：不填表示使用VOD专业版。</p><p>枚举值：</p><ul><li>0： 不使用VOD标准版</li><li>1： 使用VOD标准版</li></ul>
         /// </summary>
-        [JsonProperty("VodBasic")]
+        [Newtonsoft.Json.JsonProperty("VodBasic")]
         public long? VodBasic{ get; set; }
 
 

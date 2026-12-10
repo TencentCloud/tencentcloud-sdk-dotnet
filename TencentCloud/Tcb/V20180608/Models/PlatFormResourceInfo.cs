@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlatFormResourceInfo : AbstractModel
+    public class PlatFormResourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源类系</p><p>枚举值：</p><ul><li>log： 日志</li><li>storage： 云存储</li><li>hosting： 静态托管</li></ul>
         /// </summary>
-        [JsonProperty("ResType")]
+        [Newtonsoft.Json.JsonProperty("ResType")]
         public string ResType{ get; set; }
 
         /// <summary>
         /// <p>资源唯一标识</p>
         /// </summary>
-        [JsonProperty("ResName")]
+        [Newtonsoft.Json.JsonProperty("ResName")]
         public string ResName{ get; set; }
 
         /// <summary>
         /// <p>资源详细信息</p>
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// <p>资源状态</p><p>枚举值：</p><ul><li>0： 正常</li><li>5： 初始化中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>资源id</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public ulong? PlatformId{ get; set; }
 
         /// <summary>
         /// <p>对用平台资源id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

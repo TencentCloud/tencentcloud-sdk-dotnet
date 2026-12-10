@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccessControlRuleStatusRequest : AbstractModel
+    public class ModifyAccessControlRuleStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略的ids
         /// </summary>
-        [JsonProperty("RuleIdSet")]
+        [Newtonsoft.Json.JsonProperty("RuleIdSet")]
         public string[] RuleIdSet{ get; set; }
 
         /// <summary>
         /// 策略开关，true:代表开启， false代表关闭
         /// </summary>
-        [JsonProperty("IsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsEnable")]
         public bool? IsEnable{ get; set; }
 
 

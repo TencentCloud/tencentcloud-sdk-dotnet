@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class XMagicInfo : AbstractModel
+    public class XMagicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 优图Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 用户公司名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// https://cos.xxx
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompanyPermit")]
+        [Newtonsoft.Json.JsonProperty("CompanyPermit")]
         public string CompanyPermit{ get; set; }
 
         /// <summary>
         /// 用户公司行业类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompanyType")]
+        [Newtonsoft.Json.JsonProperty("CompanyType")]
         public string CompanyType{ get; set; }
 
         /// <summary>
         /// 优图套餐类型
         /// </summary>
-        [JsonProperty("Plan")]
+        [Newtonsoft.Json.JsonProperty("Plan")]
         public string Plan{ get; set; }
 
         /// <summary>
         /// 测试版还是正式版 test | formal
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
         /// <summary>
@@ -71,98 +69,98 @@ namespace TencentCloud.Vcube.V20220410.Models
         ///     4: 应用包名被修改后触发xmagic审批，当前xmagic已暂停生效
         ///     5: 应用修改包名后，审批未通过状态，可以重新修改应用PB，状态会回到4
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 测试license是否已经升级
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Update")]
+        [Newtonsoft.Json.JsonProperty("Update")]
         public bool? Update{ get; set; }
 
         /// <summary>
         /// 优图生效开始时间 Status为1的时候
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 优图生效结束时间 Status为1的时候
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 续期次数， LicenseType=test时有此字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RenewalCount")]
+        [Newtonsoft.Json.JsonProperty("RenewalCount")]
         public ulong? RenewalCount{ get; set; }
 
         /// <summary>
         /// 历次审批的回复
         /// </summary>
-        [JsonProperty("Reply")]
+        [Newtonsoft.Json.JsonProperty("Reply")]
         public string[] Reply{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 用户更新信息的时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 是否过期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Expired")]
+        [Newtonsoft.Json.JsonProperty("Expired")]
         public bool? Expired{ get; set; }
 
         /// <summary>
         /// 返回还剩多少秒过期，过期后返回0
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RestTime")]
+        [Newtonsoft.Json.JsonProperty("RestTime")]
         public ulong? RestTime{ get; set; }
 
         /// <summary>
         /// single: 原子能力,combined:套餐
         /// </summary>
-        [JsonProperty("XMagicType")]
+        [Newtonsoft.Json.JsonProperty("XMagicType")]
         public string XMagicType{ get; set; }
 
         /// <summary>
         /// 优图模块名称，自动中英文
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 优图资源信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public RenewResource Resource{ get; set; }
 
         /// <summary>
         /// 是否是马甲包
         /// </summary>
-        [JsonProperty("IsVest")]
+        [Newtonsoft.Json.JsonProperty("IsVest")]
         public bool? IsVest{ get; set; }
 
 

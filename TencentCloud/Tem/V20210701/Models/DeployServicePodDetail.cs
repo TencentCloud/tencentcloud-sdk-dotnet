@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployServicePodDetail : AbstractModel
+    public class DeployServicePodDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// pod Id
         /// </summary>
-        [JsonProperty("PodId")]
+        [Newtonsoft.Json.JsonProperty("PodId")]
         public string PodId{ get; set; }
 
         /// <summary>
         /// pod状态
         /// </summary>
-        [JsonProperty("PodStatus")]
+        [Newtonsoft.Json.JsonProperty("PodStatus")]
         public string[] PodStatus{ get; set; }
 
         /// <summary>
         /// pod版本
         /// </summary>
-        [JsonProperty("PodVersion")]
+        [Newtonsoft.Json.JsonProperty("PodVersion")]
         public string PodVersion{ get; set; }
 
         /// <summary>
         /// pod创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// pod所在可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// webshell地址
         /// </summary>
-        [JsonProperty("Webshell")]
+        [Newtonsoft.Json.JsonProperty("Webshell")]
         public string Webshell{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

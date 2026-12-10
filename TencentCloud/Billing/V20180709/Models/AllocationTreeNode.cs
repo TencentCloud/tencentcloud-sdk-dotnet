@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationTreeNode : AbstractModel
+    public class AllocationTreeNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分账单元唯一标识
         /// </summary>
-        [JsonProperty("TreeNodeUniqKey")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKey")]
         public string TreeNodeUniqKey{ get; set; }
 
         /// <summary>
         /// 分账单元名称
         /// </summary>
-        [JsonProperty("TreeNodeUniqKeyName")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKeyName")]
         public string TreeNodeUniqKeyName{ get; set; }
 
 

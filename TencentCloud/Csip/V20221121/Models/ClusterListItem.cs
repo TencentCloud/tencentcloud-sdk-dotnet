@@ -17,281 +17,279 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterListItem : AbstractModel
+    public class ClusterListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>资产id</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         [System.Obsolete]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>集群类型<br>MANAGED_CLUSTER: 托管集群</p>
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// <p>严重告警事件数</p>
         /// </summary>
-        [JsonProperty("AlarmEventCriticalCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventCriticalCount")]
         [System.Obsolete]
         public ulong? AlarmEventCriticalCount{ get; set; }
 
         /// <summary>
         /// <p>高危告警事件数</p>
         /// </summary>
-        [JsonProperty("AlarmEventHighCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventHighCount")]
         [System.Obsolete]
         public ulong? AlarmEventHighCount{ get; set; }
 
         /// <summary>
         /// <p>中危告警事件数</p>
         /// </summary>
-        [JsonProperty("AlarmEventMiddleCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventMiddleCount")]
         [System.Obsolete]
         public ulong? AlarmEventMiddleCount{ get; set; }
 
         /// <summary>
         /// <p>低危告警事件数</p>
         /// </summary>
-        [JsonProperty("AlarmEventLowCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventLowCount")]
         [System.Obsolete]
         public ulong? AlarmEventLowCount{ get; set; }
 
         /// <summary>
         /// <p>严重风险事件数</p>
         /// </summary>
-        [JsonProperty("RiskEventCriticalCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventCriticalCount")]
         [System.Obsolete]
         public ulong? RiskEventCriticalCount{ get; set; }
 
         /// <summary>
         /// <p>高危风险事件数</p>
         /// </summary>
-        [JsonProperty("RiskEventHighCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventHighCount")]
         [System.Obsolete]
         public ulong? RiskEventHighCount{ get; set; }
 
         /// <summary>
         /// <p>中危风险事件数</p>
         /// </summary>
-        [JsonProperty("RiskEventMiddleCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventMiddleCount")]
         [System.Obsolete]
         public ulong? RiskEventMiddleCount{ get; set; }
 
         /// <summary>
         /// <p>低危风险事件数</p>
         /// </summary>
-        [JsonProperty("RiskEventLowCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventLowCount")]
         [System.Obsolete]
         public ulong? RiskEventLowCount{ get; set; }
 
         /// <summary>
         /// <p>节点总数</p>
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// <p>离线节点总数</p>
         /// </summary>
-        [JsonProperty("OfflineNodeCount")]
+        [Newtonsoft.Json.JsonProperty("OfflineNodeCount")]
         public ulong? OfflineNodeCount{ get; set; }
 
         /// <summary>
         /// <p>未安装节点总数</p>
         /// </summary>
-        [JsonProperty("UninstallNodeCount")]
+        [Newtonsoft.Json.JsonProperty("UninstallNodeCount")]
         public ulong? UninstallNodeCount{ get; set; }
 
         /// <summary>
         /// <p>总核数</p>
         /// </summary>
-        [JsonProperty("TotalCoresCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCoresCount")]
         public long? TotalCoresCount{ get; set; }
 
         /// <summary>
         /// <p>已防护核数</p>
         /// </summary>
-        [JsonProperty("DefendCoresCount")]
+        [Newtonsoft.Json.JsonProperty("DefendCoresCount")]
         [System.Obsolete]
         public long? DefendCoresCount{ get; set; }
 
         /// <summary>
         /// <p>审计日志状态<br>0：已关闭<br>1：已开启<br>2：开启失败（失败原因见 AuditLogFailedInfo）<br>3：关闭失败（失败原因见 AuditLogFailedInfo）<br>4：开启中<br>5：关闭中<br>6：不支持（当前集群类型不支持读取审计状态，如边缘集群）<br>7：未知（集群未接入或接入异常，无法判断审计状态）</p><p>枚举值：</p><ul><li>0： 已关闭</li><li>1： 已开启</li><li>2： 开启失败</li><li>3： 关闭失败</li><li>4： 开启中</li><li>5： 关闭中</li><li>6： 不支持</li><li>7： 未知</li></ul>
         /// </summary>
-        [JsonProperty("AuditLogSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditLogSwitchStatus")]
         public long? AuditLogSwitchStatus{ get; set; }
 
         /// <summary>
         /// <p>防护状态<br>已防护: Defended</p>
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public string DefendStatus{ get; set; }
 
         /// <summary>
         /// <p>集群状态</p>
         /// </summary>
-        [JsonProperty("RunStatus")]
+        [Newtonsoft.Json.JsonProperty("RunStatus")]
         public string RunStatus{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>k8s版本</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>最近资产同步时间</p>
         /// </summary>
-        [JsonProperty("LastAssetSyncTime")]
+        [Newtonsoft.Json.JsonProperty("LastAssetSyncTime")]
         public string LastAssetSyncTime{ get; set; }
 
         /// <summary>
         /// <p>最近风险检查时间</p>
         /// </summary>
-        [JsonProperty("LastRiskCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastRiskCheckTime")]
         public string LastRiskCheckTime{ get; set; }
 
         /// <summary>
         /// <p>风险状态</p>
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public string RiskStatus{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public AssetTag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>负责人名称</p>
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
         /// <summary>
         /// <p>失败原因</p>
         /// </summary>
-        [JsonProperty("FailMessage")]
+        [Newtonsoft.Json.JsonProperty("FailMessage")]
         public string FailMessage{ get; set; }
 
         /// <summary>
         /// <p>运行子状态</p>
         /// </summary>
-        [JsonProperty("RunSubStatus")]
+        [Newtonsoft.Json.JsonProperty("RunSubStatus")]
         public string RunSubStatus{ get; set; }
 
         /// <summary>
         /// <p>集群接入状态</p><p>枚举值：</p><ul><li>AccessedNone： 未接入</li><li>AccessedInstalling： 接入中</li><li>AccessedInstalled： 已接入-未防护</li><li>AccessedUninstalling： 卸载中</li><li>AccessedUninstallException： 卸载异常</li><li>AccessedDefended： 已接入-已防护</li><li>AccessedPartialDefence： 已接入-部分防护</li><li>AccessedException： 接入异常</li></ul>
         /// </summary>
-        [JsonProperty("AccessedStatus")]
+        [Newtonsoft.Json.JsonProperty("AccessedStatus")]
         public string AccessedStatus{ get; set; }
 
         /// <summary>
         /// <p>接入子状态</p>
         /// </summary>
-        [JsonProperty("AccessedSubStatus")]
+        [Newtonsoft.Json.JsonProperty("AccessedSubStatus")]
         public string AccessedSubStatus{ get; set; }
 
         /// <summary>
         /// <p>集群ca证书md5值，集群唯一标识</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5")]
         public string ClusterCaMD5{ get; set; }
 
         /// <summary>
         /// <p>资产同步状态</p><p>枚举值：</p><ul><li>AssetCheckNone： 初始状态</li><li>AssetCheckSync： 同步中</li><li>AssetCheckFinished： 同步完成</li><li>AssetCheckFailed： 同步失败</li></ul>
         /// </summary>
-        [JsonProperty("AssetSyncStatus")]
+        [Newtonsoft.Json.JsonProperty("AssetSyncStatus")]
         public string AssetSyncStatus{ get; set; }
 
         /// <summary>
         /// <p>集群配置风险数量</p>
         /// </summary>
-        [JsonProperty("RiskConfigCount")]
+        [Newtonsoft.Json.JsonProperty("RiskConfigCount")]
         [System.Obsolete]
         public ulong? RiskConfigCount{ get; set; }
 
         /// <summary>
         /// <p>集群接入失败原因</p>
         /// </summary>
-        [JsonProperty("AccessFailedMessage")]
+        [Newtonsoft.Json.JsonProperty("AccessFailedMessage")]
         [System.Obsolete]
         public string AccessFailedMessage{ get; set; }
 
         /// <summary>
         /// <p>地域中文名</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>地域英文名</p>
         /// </summary>
-        [JsonProperty("RegionNameEn")]
+        [Newtonsoft.Json.JsonProperty("RegionNameEn")]
         public string RegionNameEn{ get; set; }
 
         /// <summary>
         /// <p>未绑定旗舰版的节点数量</p>
         /// </summary>
-        [JsonProperty("UnboundUltimateNodeCount")]
+        [Newtonsoft.Json.JsonProperty("UnboundUltimateNodeCount")]
         public ulong? UnboundUltimateNodeCount{ get; set; }
 
         /// <summary>
         /// <p>资产标签列表</p>
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public MiniTagItem[] TagItems{ get; set; }
 
         /// <summary>
         /// <p>标签修改信息</p>
         /// </summary>
-        [JsonProperty("TagModifyInfo")]
+        [Newtonsoft.Json.JsonProperty("TagModifyInfo")]
         public AssetTagModifyAssetItem TagModifyInfo{ get; set; }
 
         /// <summary>
         /// <p>集群普通节点数</p>
         /// </summary>
-        [JsonProperty("NormalNodeCount")]
+        [Newtonsoft.Json.JsonProperty("NormalNodeCount")]
         public ulong? NormalNodeCount{ get; set; }
 
         /// <summary>
         /// <p>审计日志开关失败信息，只在 AuditLogSwitchStatus 为 2（开启失败）或 3（关闭失败）时非空。</p>
         /// </summary>
-        [JsonProperty("AuditLogFailedInfo")]
+        [Newtonsoft.Json.JsonProperty("AuditLogFailedInfo")]
         public string AuditLogFailedInfo{ get; set; }
 
 

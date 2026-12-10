@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTranscodeTemplateRequest : AbstractModel
+    public class DeleteTranscodeTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转码模板唯一标识。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
 

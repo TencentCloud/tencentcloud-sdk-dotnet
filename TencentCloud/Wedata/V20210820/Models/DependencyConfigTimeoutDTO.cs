@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DependencyConfigTimeoutDTO : AbstractModel
+    public class DependencyConfigTimeoutDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,21 +31,21 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// WAIT_TIME_POINT_TIMEOUT 等待超过配置时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeoutType")]
+        [Newtonsoft.Json.JsonProperty("TimeoutType")]
         public string TimeoutType{ get; set; }
 
         /// <summary>
         /// 超时时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeoutValue")]
+        [Newtonsoft.Json.JsonProperty("TimeoutValue")]
         public long? TimeoutValue{ get; set; }
 
         /// <summary>
         /// 固定时间点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeoutPoint")]
+        [Newtonsoft.Json.JsonProperty("TimeoutPoint")]
         public string TimeoutPoint{ get; set; }
 
 

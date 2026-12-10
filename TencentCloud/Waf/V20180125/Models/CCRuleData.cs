@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCRuleData : AbstractModel
+    public class CCRuleData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cc规则
         /// </summary>
-        [JsonProperty("Res")]
+        [Newtonsoft.Json.JsonProperty("Res")]
         public CCRuleItem[] Res{ get; set; }
 
         /// <summary>
         /// 规则数目
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

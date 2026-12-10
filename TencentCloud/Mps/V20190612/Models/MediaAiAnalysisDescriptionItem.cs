@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAiAnalysisDescriptionItem : AbstractModel
+    public class MediaAiAnalysisDescriptionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 智能描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 智能描述的可信度，取值范围是 0 到 100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// 智能描述标题
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 智能描述关键词
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
         /// <summary>
         /// 分段结果。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Paragraphs")]
+        [Newtonsoft.Json.JsonProperty("Paragraphs")]
         public AiParagraphInfo[] Paragraphs{ get; set; }
 
         /// <summary>
         /// 摘要思维导图地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MindMapUrl")]
+        [Newtonsoft.Json.JsonProperty("MindMapUrl")]
         public string MindMapUrl{ get; set; }
 
         /// <summary>
         /// 摘要思维导图路径。
         /// </summary>
-        [JsonProperty("MindMapPath")]
+        [Newtonsoft.Json.JsonProperty("MindMapPath")]
         public string MindMapPath{ get; set; }
 
         /// <summary>
         /// 视频字幕文件路径。
         /// </summary>
-        [JsonProperty("SubtitlePath")]
+        [Newtonsoft.Json.JsonProperty("SubtitlePath")]
         public string SubtitlePath{ get; set; }
 
         /// <summary>
         /// 摘要文件存储位置。
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
 

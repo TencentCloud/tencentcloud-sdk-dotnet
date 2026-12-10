@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePartitionDetailRequest : AbstractModel
+    public class DescribePartitionDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分区编码</p>
         /// </summary>
-        [JsonProperty("PartitionCode")]
+        [Newtonsoft.Json.JsonProperty("PartitionCode")]
         public string PartitionCode{ get; set; }
 
 

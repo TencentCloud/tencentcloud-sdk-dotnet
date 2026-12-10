@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCWPMachineVersionStatisticsResponse : AbstractModel
+    public class DescribeCWPMachineVersionStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>基础版主机数</p>
         /// </summary>
-        [JsonProperty("BasicVersionNum")]
+        [Newtonsoft.Json.JsonProperty("BasicVersionNum")]
         public ulong? BasicVersionNum{ get; set; }
 
         /// <summary>
         /// <p>专业版主机数</p>
         /// </summary>
-        [JsonProperty("ProVersionNum")]
+        [Newtonsoft.Json.JsonProperty("ProVersionNum")]
         public ulong? ProVersionNum{ get; set; }
 
         /// <summary>
         /// <p>旗舰版主机数</p>
         /// </summary>
-        [JsonProperty("FlagshipNum")]
+        [Newtonsoft.Json.JsonProperty("FlagshipNum")]
         public ulong? FlagshipNum{ get; set; }
 
         /// <summary>
         /// <p>普惠版主机数</p>
         /// </summary>
-        [JsonProperty("GeneralNum")]
+        [Newtonsoft.Json.JsonProperty("GeneralNum")]
         public ulong? GeneralNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

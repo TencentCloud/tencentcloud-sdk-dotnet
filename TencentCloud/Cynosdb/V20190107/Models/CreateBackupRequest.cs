@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackupRequest : AbstractModel
+    public class CreateBackupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 备份类型, 可选值：logic，逻辑备份；snapshot，物理备份
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// 备份的库, 只在 BackupType 为 logic 时有效
         /// </summary>
-        [JsonProperty("BackupDatabases")]
+        [Newtonsoft.Json.JsonProperty("BackupDatabases")]
         public string[] BackupDatabases{ get; set; }
 
         /// <summary>
         /// 备份的表, 只在 BackupType 为 logic 时有效
         /// </summary>
-        [JsonProperty("BackupTables")]
+        [Newtonsoft.Json.JsonProperty("BackupTables")]
         public DatabaseTables[] BackupTables{ get; set; }
 
         /// <summary>
         /// 备注名
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
         /// <summary>
         /// 	投递到保险箱的信息
         /// </summary>
-        [JsonProperty("Vaults")]
+        [Newtonsoft.Json.JsonProperty("Vaults")]
         public CreateBackupVaultItem[] Vaults{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Sslpod.V20190605.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DashboardResult : AbstractModel
+    public class DashboardResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全等级图表
         /// </summary>
-        [JsonProperty("SecurityLevelPie")]
+        [Newtonsoft.Json.JsonProperty("SecurityLevelPie")]
         public ChartNameValue[] SecurityLevelPie{ get; set; }
 
         /// <summary>
         /// 证书品牌图表
         /// </summary>
-        [JsonProperty("CertBrandsPie")]
+        [Newtonsoft.Json.JsonProperty("CertBrandsPie")]
         public ChartNameValue[] CertBrandsPie{ get; set; }
 
         /// <summary>
         /// 证书有效时间图表
         /// </summary>
-        [JsonProperty("CertValidTimePie")]
+        [Newtonsoft.Json.JsonProperty("CertValidTimePie")]
         public ChartNameValue[] CertValidTimePie{ get; set; }
 
         /// <summary>
         /// 证书类型图表
         /// </summary>
-        [JsonProperty("CertTypePie")]
+        [Newtonsoft.Json.JsonProperty("CertTypePie")]
         public ChartNameValue[] CertTypePie{ get; set; }
 
         /// <summary>
         /// ssl bugs图表
         /// </summary>
-        [JsonProperty("SSLBugsLoopholeHistogram")]
+        [Newtonsoft.Json.JsonProperty("SSLBugsLoopholeHistogram")]
         public ChartHistogram[] SSLBugsLoopholeHistogram{ get; set; }
 
         /// <summary>
         /// 合规图表
         /// </summary>
-        [JsonProperty("ComplianceHistogram")]
+        [Newtonsoft.Json.JsonProperty("ComplianceHistogram")]
         public ChartHistogram[] ComplianceHistogram{ get; set; }
 
 

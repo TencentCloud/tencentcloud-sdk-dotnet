@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMusicOnShelvesRequest : AbstractModel
+    public class ModifyMusicOnShelvesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌曲变更信息
         /// </summary>
-        [JsonProperty("MusicDetailInfos")]
+        [Newtonsoft.Json.JsonProperty("MusicDetailInfos")]
         public MusicDetailInfo MusicDetailInfos{ get; set; }
 
         /// <summary>
         /// ame对接资源方密钥
         /// </summary>
-        [JsonProperty("AmeKey")]
+        [Newtonsoft.Json.JsonProperty("AmeKey")]
         public string AmeKey{ get; set; }
 
 

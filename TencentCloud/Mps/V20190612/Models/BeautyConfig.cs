@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BeautyConfig : AbstractModel
+    public class BeautyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>美颜效果</p>
         /// </summary>
-        [JsonProperty("BeautyEffectItems")]
+        [Newtonsoft.Json.JsonProperty("BeautyEffectItems")]
         public BeautyEffectItemConfig[] BeautyEffectItems{ get; set; }
 
         /// <summary>
         /// <p>美颜滤镜</p>
         /// </summary>
-        [JsonProperty("BeautyFilterItems")]
+        [Newtonsoft.Json.JsonProperty("BeautyFilterItems")]
         public BeautyFilterItemConfig[] BeautyFilterItems{ get; set; }
 
         /// <summary>
         /// <p>美颜类型</p><p>枚举值：</p><ul><li>auto： 智能自动美颜</li></ul><p>传入美颜参数时，忽略该参数。</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopDataMore : AbstractModel
+    public class TopDataMore : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源名称，根据查询条件不同分为以下几类：
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// 排序结果详情
         /// </summary>
-        [JsonProperty("DetailData")]
+        [Newtonsoft.Json.JsonProperty("DetailData")]
         public TopDetailDataMore[] DetailData{ get; set; }
 
 

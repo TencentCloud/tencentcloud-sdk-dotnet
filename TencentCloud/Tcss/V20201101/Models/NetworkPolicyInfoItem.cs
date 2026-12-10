@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkPolicyInfoItem : AbstractModel
+    public class NetworkPolicyInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络策略名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 网络策略描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 
         /// 待开启：unPublishEdit
         /// </summary>
-        [JsonProperty("PublishStatus")]
+        [Newtonsoft.Json.JsonProperty("PublishStatus")]
         public string PublishStatus{ get; set; }
 
         /// <summary>
@@ -59,19 +57,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 
         /// 手动添加：Manual
         /// </summary>
-        [JsonProperty("PolicySourceType")]
+        [Newtonsoft.Json.JsonProperty("PolicySourceType")]
         public string PolicySourceType{ get; set; }
 
         /// <summary>
         /// 策略空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 策略创建日期
         /// </summary>
-        [JsonProperty("PolicyCreateTime")]
+        [Newtonsoft.Json.JsonProperty("PolicyCreateTime")]
         public string PolicyCreateTime{ get; set; }
 
         /// <summary>
@@ -81,13 +79,13 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 
         /// cilium：Cilium
         /// </summary>
-        [JsonProperty("NetworkPolicyPlugin")]
+        [Newtonsoft.Json.JsonProperty("NetworkPolicyPlugin")]
         public string NetworkPolicyPlugin{ get; set; }
 
         /// <summary>
         /// 策略发布结果
         /// </summary>
-        [JsonProperty("PublishResult")]
+        [Newtonsoft.Json.JsonProperty("PublishResult")]
         public string PublishResult{ get; set; }
 
         /// <summary>
@@ -99,7 +97,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 
         /// 自定义：3
         /// </summary>
-        [JsonProperty("FromPolicyRule")]
+        [Newtonsoft.Json.JsonProperty("FromPolicyRule")]
         public long? FromPolicyRule{ get; set; }
 
         /// <summary>
@@ -111,19 +109,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 
         /// 自定义：3
         /// </summary>
-        [JsonProperty("ToPolicyRule")]
+        [Newtonsoft.Json.JsonProperty("ToPolicyRule")]
         public long? ToPolicyRule{ get; set; }
 
         /// <summary>
         /// 作用对象
         /// </summary>
-        [JsonProperty("PodSelector")]
+        [Newtonsoft.Json.JsonProperty("PodSelector")]
         public string PodSelector{ get; set; }
 
         /// <summary>
         /// 网络策略Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

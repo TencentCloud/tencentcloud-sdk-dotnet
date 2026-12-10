@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBackupConfigRequest : AbstractModel
+    public class ModifyBackupConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>表示全备开始时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200</p>
         /// </summary>
-        [JsonProperty("BackupTimeBeg")]
+        [Newtonsoft.Json.JsonProperty("BackupTimeBeg")]
         public ulong? BackupTimeBeg{ get; set; }
 
         /// <summary>
         /// <p>表示全备结束时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200</p>
         /// </summary>
-        [JsonProperty("BackupTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("BackupTimeEnd")]
         public ulong? BackupTimeEnd{ get; set; }
 
         /// <summary>
         /// <p>表示保留备份时长, 单位秒，超过该时间将被清理, 七天表示为3600<em>24</em>7=604800，最大为158112000</p>
         /// </summary>
-        [JsonProperty("ReserveDuration")]
+        [Newtonsoft.Json.JsonProperty("ReserveDuration")]
         public ulong? ReserveDuration{ get; set; }
 
         /// <summary>
         /// <p>该参数目前不支持修改，无需填写。备份频率，长度为7的数组，分别对应周一到周日的备份方式，full-全量备份，increment-增量备份</p>
         /// </summary>
-        [JsonProperty("BackupFreq")]
+        [Newtonsoft.Json.JsonProperty("BackupFreq")]
         public string[] BackupFreq{ get; set; }
 
         /// <summary>
         /// <p>该参数目前不支持修改，无需填写。</p>
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// <p>逻辑备份配置</p>
         /// </summary>
-        [JsonProperty("LogicBackupConfig")]
+        [Newtonsoft.Json.JsonProperty("LogicBackupConfig")]
         public LogicBackupConfigInfo LogicBackupConfig{ get; set; }
 
         /// <summary>
         /// <p>是否删除自动逻辑备份</p>
         /// </summary>
-        [JsonProperty("DeleteAutoLogicBackup")]
+        [Newtonsoft.Json.JsonProperty("DeleteAutoLogicBackup")]
         public bool? DeleteAutoLogicBackup{ get; set; }
 
         /// <summary>
         /// <p>二级快照备份参数</p>
         /// </summary>
-        [JsonProperty("SnapshotSecondaryBackupConfig")]
+        [Newtonsoft.Json.JsonProperty("SnapshotSecondaryBackupConfig")]
         public SnapshotBackupConfig SnapshotSecondaryBackupConfig{ get; set; }
 
         /// <summary>
         /// <p>稀疏备份配置</p>
         /// </summary>
-        [JsonProperty("SparseBackupConfig")]
+        [Newtonsoft.Json.JsonProperty("SparseBackupConfig")]
         public SparseBackupConfig SparseBackupConfig{ get; set; }
 
 

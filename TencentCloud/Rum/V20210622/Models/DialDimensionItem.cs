@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DialDimensionItem : AbstractModel
+    public class DialDimensionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>维度值。空值在控制台展示为未知。</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>执行次数。target_ip 按探测条数，其它维度按批次。</p>
         /// </summary>
-        [JsonProperty("ExecutionCount")]
+        [Newtonsoft.Json.JsonProperty("ExecutionCount")]
         public long? ExecutionCount{ get; set; }
 
         /// <summary>
         /// <p>成功次数</p>
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// <p>失败次数</p>
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public long? FailCount{ get; set; }
 
         /// <summary>
         /// <p>平均时延，单位毫秒</p>
         /// </summary>
-        [JsonProperty("AvgDuration")]
+        [Newtonsoft.Json.JsonProperty("AvgDuration")]
         public float? AvgDuration{ get; set; }
 
         /// <summary>
         /// <p>平均丢包率，0 到 100</p>
         /// </summary>
-        [JsonProperty("AvgLoss")]
+        [Newtonsoft.Json.JsonProperty("AvgLoss")]
         public float? AvgLoss{ get; set; }
 
 

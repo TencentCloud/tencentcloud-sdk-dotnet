@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FavorResp : AbstractModel
+    public class FavorResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 收藏仓库的总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 仓库信息数组
         /// </summary>
-        [JsonProperty("RepoInfo")]
+        [Newtonsoft.Json.JsonProperty("RepoInfo")]
         public Favors[] RepoInfo{ get; set; }
 
 

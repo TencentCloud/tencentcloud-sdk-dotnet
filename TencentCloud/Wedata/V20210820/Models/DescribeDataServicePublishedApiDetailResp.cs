@@ -17,136 +17,134 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataServicePublishedApiDetailResp : AbstractModel
+    public class DescribeDataServicePublishedApiDetailResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务Api名称</p>
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// <p>服务请求Path</p>
         /// </summary>
-        [JsonProperty("PathUrl")]
+        [Newtonsoft.Json.JsonProperty("PathUrl")]
         public string PathUrl{ get; set; }
 
         /// <summary>
         /// <p>服务责任人名称</p>
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
         /// <summary>
         /// <p>服务请求方式</p>
         /// </summary>
-        [JsonProperty("RequestType")]
+        [Newtonsoft.Json.JsonProperty("RequestType")]
         public string RequestType{ get; set; }
 
         /// <summary>
         /// <p>服务标签名称集合</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiTagNames")]
+        [Newtonsoft.Json.JsonProperty("ApiTagNames")]
         public string ApiTagNames{ get; set; }
 
         /// <summary>
         /// <p>服务描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiDescription")]
+        [Newtonsoft.Json.JsonProperty("ApiDescription")]
         public string ApiDescription{ get; set; }
 
         /// <summary>
         /// <p>服务请求返回示例</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestExample")]
+        [Newtonsoft.Json.JsonProperty("RequestExample")]
         public string RequestExample{ get; set; }
 
         /// <summary>
         /// <p>服务请求成功返回示例</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestSuccess")]
+        [Newtonsoft.Json.JsonProperty("RequestSuccess")]
         public string RequestSuccess{ get; set; }
 
         /// <summary>
         /// <p>服务请求失败返回示例</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestError")]
+        [Newtonsoft.Json.JsonProperty("RequestError")]
         public string RequestError{ get; set; }
 
         /// <summary>
         /// <p>服务请求参数列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestParam")]
+        [Newtonsoft.Json.JsonProperty("RequestParam")]
         public DataServiceRequestParam[] RequestParam{ get; set; }
 
         /// <summary>
         /// <p>服务响应参数列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseParam")]
+        [Newtonsoft.Json.JsonProperty("ResponseParam")]
         public DataServiceResponseParam[] ResponseParam{ get; set; }
 
         /// <summary>
         /// <p>最大qps</p>
         /// </summary>
-        [JsonProperty("MaxAllowQps")]
+        [Newtonsoft.Json.JsonProperty("MaxAllowQps")]
         public long? MaxAllowQps{ get; set; }
 
         /// <summary>
         /// <p>最大记录数</p>
         /// </summary>
-        [JsonProperty("MaxAllowPageSize")]
+        [Newtonsoft.Json.JsonProperty("MaxAllowPageSize")]
         public long? MaxAllowPageSize{ get; set; }
 
         /// <summary>
         /// <p>超时时间，单位ms</p>
         /// </summary>
-        [JsonProperty("TimeoutPeriod")]
+        [Newtonsoft.Json.JsonProperty("TimeoutPeriod")]
         public ulong? TimeoutPeriod{ get; set; }
 
         /// <summary>
         /// <p>ApiId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// <p>认证方式</p><p>枚举值：</p><ul><li>0： 免认证</li><li>1： 应用认证</li><li>2： OAuth2.0认证</li></ul>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public ulong? AuthType{ get; set; }
 
         /// <summary>
         /// <p>请求地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GatewayApiUrl")]
+        [Newtonsoft.Json.JsonProperty("GatewayApiUrl")]
         public string GatewayApiUrl{ get; set; }
 
         /// <summary>
         /// <p>服务Api状态 1:已上线  3:已下线</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiStatus")]
+        [Newtonsoft.Json.JsonProperty("ApiStatus")]
         public ulong? ApiStatus{ get; set; }
 
         /// <summary>
         /// <p>是否开启分页</p><p>枚举值：</p><ul><li>0： 开启分页</li><li>1： 未开启</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnablePage")]
+        [Newtonsoft.Json.JsonProperty("EnablePage")]
         public long? EnablePage{ get; set; }
 
 

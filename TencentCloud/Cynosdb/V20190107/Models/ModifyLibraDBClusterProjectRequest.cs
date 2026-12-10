@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLibraDBClusterProjectRequest : AbstractModel
+    public class ModifyLibraDBClusterProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分析集群 ID 列表
         /// </summary>
-        [JsonProperty("ClusterIdSet")]
+        [Newtonsoft.Json.JsonProperty("ClusterIdSet")]
         public string[] ClusterIdSet{ get; set; }
 
         /// <summary>
         /// 项目 ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeBaseDetail : AbstractModel
+    public class KnowledgeBaseDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>知识库ID</p>
         /// </summary>
-        [JsonProperty("KnowledgeBaseId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseId")]
         public string KnowledgeBaseId{ get; set; }
 
         /// <summary>
         /// <p>关联的大模型解析模板</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// <p>入库时间</p>
         /// </summary>
-        [JsonProperty("ImportTime")]
+        [Newtonsoft.Json.JsonProperty("ImportTime")]
         public string ImportTime{ get; set; }
 
 

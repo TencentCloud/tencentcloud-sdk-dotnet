@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MountInstanceInfo : AbstractModel
+    public class MountInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>类型英文名</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>存储实例ID</p>
         /// </summary>
-        [JsonProperty("StorageId")]
+        [Newtonsoft.Json.JsonProperty("StorageId")]
         public string StorageId{ get; set; }
 
         /// <summary>
         /// <p>存储实例名称</p>
         /// </summary>
-        [JsonProperty("StorageName")]
+        [Newtonsoft.Json.JsonProperty("StorageName")]
         public string StorageName{ get; set; }
 
         /// <summary>
         /// <p>状态</p><p>枚举值：</p><ul><li>0： 可挂载（正常）</li><li>1： 不可挂载（挂载限制）</li><li>2： 不可挂载（存储配置关闭）</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>额外配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraConf")]
+        [Newtonsoft.Json.JsonProperty("ExtraConf")]
         public StorageExtraConf ExtraConf{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrgMemberAccountBalanceData : AbstractModel
+    public class DescribeOrgMemberAccountBalanceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>成员账号Uin</p>
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public string MemberUin{ get; set; }
 
         /// <summary>
         /// <p>成员名称</p>
         /// </summary>
-        [JsonProperty("MemberName")]
+        [Newtonsoft.Json.JsonProperty("MemberName")]
         public string MemberName{ get; set; }
 
         /// <summary>
         /// <p>是否为信用账户</p>
         /// </summary>
-        [JsonProperty("IsCreditAccount")]
+        [Newtonsoft.Json.JsonProperty("IsCreditAccount")]
         public bool? IsCreditAccount{ get; set; }
 
         /// <summary>
         /// <p>当前真实可用余额</p><p>单位：分</p>
         /// </summary>
-        [JsonProperty("RealBalance")]
+        [Newtonsoft.Json.JsonProperty("RealBalance")]
         public float? RealBalance{ get; set; }
 
         /// <summary>
         /// <p>现金账户余额</p><p>单位：分</p>
         /// </summary>
-        [JsonProperty("CashAccountBalance")]
+        [Newtonsoft.Json.JsonProperty("CashAccountBalance")]
         public float? CashAccountBalance{ get; set; }
 
         /// <summary>
         /// <p>信用额度</p><p>单位：分</p><p>信用额度 = 基础信用额度 + 临时信用额度</p>
         /// </summary>
-        [JsonProperty("CreditAmount")]
+        [Newtonsoft.Json.JsonProperty("CreditAmount")]
         public float? CreditAmount{ get; set; }
 
         /// <summary>
         /// <p>临时信用额度</p><p>单位：分</p>
         /// </summary>
-        [JsonProperty("TempCredit")]
+        [Newtonsoft.Json.JsonProperty("TempCredit")]
         public float? TempCredit{ get; set; }
 
         /// <summary>
         /// <p>基础信用额度</p><p>单位：分</p>
         /// </summary>
-        [JsonProperty("BasicCreditAmount")]
+        [Newtonsoft.Json.JsonProperty("BasicCreditAmount")]
         public float? BasicCreditAmount{ get; set; }
 
         /// <summary>
         /// <p>欠费金额</p><p>单位：分</p>
         /// </summary>
-        [JsonProperty("OweAmount")]
+        [Newtonsoft.Json.JsonProperty("OweAmount")]
         public float? OweAmount{ get; set; }
 
 

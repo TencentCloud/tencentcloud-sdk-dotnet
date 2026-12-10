@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWhiteBoxKeyDetailsRequest : AbstractModel
+    public class DescribeWhiteBoxKeyDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤条件：密钥的状态，0：disabled，1：enabled
         /// </summary>
-        [JsonProperty("KeyStatus")]
+        [Newtonsoft.Json.JsonProperty("KeyStatus")]
         public long? KeyStatus{ get; set; }
 
         /// <summary>
         /// 含义跟 SQL 查询的 Offset 一致，表示本次获取从按一定顺序排列数组的第 Offset 个元素开始，缺省为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 含义跟 SQL 查询的 Limit 一致，表示本次最多获取 Limit 个元素。缺省值为0, 表示不分页
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 标签过滤条件
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
 

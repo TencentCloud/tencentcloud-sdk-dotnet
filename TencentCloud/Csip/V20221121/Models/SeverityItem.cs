@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeverityItem : AbstractModel
+    public class SeverityItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,37 +30,37 @@ namespace TencentCloud.Csip.V20221121.Models
         /// medium：中危
         /// low：低危
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
         /// <summary>
         /// 等级中文名
         /// </summary>
-        [JsonProperty("SeverityName")]
+        [Newtonsoft.Json.JsonProperty("SeverityName")]
         public string SeverityName{ get; set; }
 
         /// <summary>
         /// 该等级风险数量
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public long? RiskCount{ get; set; }
 
         /// <summary>
         /// 单次扣分
         /// </summary>
-        [JsonProperty("DeductPerItem")]
+        [Newtonsoft.Json.JsonProperty("DeductPerItem")]
         public long? DeductPerItem{ get; set; }
 
         /// <summary>
         /// 等级扣分上限
         /// </summary>
-        [JsonProperty("MaxDeductScore")]
+        [Newtonsoft.Json.JsonProperty("MaxDeductScore")]
         public long? MaxDeductScore{ get; set; }
 
         /// <summary>
         /// 实际扣分
         /// </summary>
-        [JsonProperty("DeductScore")]
+        [Newtonsoft.Json.JsonProperty("DeductScore")]
         public long? DeductScore{ get; set; }
 
 

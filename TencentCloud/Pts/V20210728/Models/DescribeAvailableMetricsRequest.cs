@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAvailableMetricsRequest : AbstractModel
+    public class DescribeAvailableMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
 

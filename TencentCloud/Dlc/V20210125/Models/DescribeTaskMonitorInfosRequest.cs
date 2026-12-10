@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskMonitorInfosRequest : AbstractModel
+    public class DescribeTaskMonitorInfosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID列表，上限50个
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string[] TaskIdList{ get; set; }
 
         /// <summary>
         /// 引擎名称
         /// </summary>
-        [JsonProperty("HouseName")]
+        [Newtonsoft.Json.JsonProperty("HouseName")]
         public string HouseName{ get; set; }
 
         /// <summary>
         /// 任务创建时间的起始时间
         /// </summary>
-        [JsonProperty("CreateTimeStart")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeStart")]
         public string CreateTimeStart{ get; set; }
 
         /// <summary>
         /// 任务创建时间的结束时间
         /// </summary>
-        [JsonProperty("CreateTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeEnd")]
         public string CreateTimeEnd{ get; set; }
 
         /// <summary>
         /// 每一页条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

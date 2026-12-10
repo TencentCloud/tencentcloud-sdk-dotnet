@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanCompliancePolicyItemsRequest : AbstractModel
+    public class ScanCompliancePolicyItemsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要重新扫描的客户检测项的列表。
         /// </summary>
-        [JsonProperty("CustomerPolicyItemIdSet")]
+        [Newtonsoft.Json.JsonProperty("CustomerPolicyItemIdSet")]
         public ulong?[] CustomerPolicyItemIdSet{ get; set; }
 
 

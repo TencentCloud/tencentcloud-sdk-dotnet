@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachEntityOfPolicy : AbstractModel
+    public class AttachEntityOfPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实体ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 实体名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 实体Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// 关联类型。1 用户关联 ； 2 用户组关联 3 角色关联
         /// </summary>
-        [JsonProperty("RelatedType")]
+        [Newtonsoft.Json.JsonProperty("RelatedType")]
         public ulong? RelatedType{ get; set; }
 
         /// <summary>
         /// 策略关联时间
         /// </summary>
-        [JsonProperty("AttachmentTime")]
+        [Newtonsoft.Json.JsonProperty("AttachmentTime")]
         public string AttachmentTime{ get; set; }
 
 

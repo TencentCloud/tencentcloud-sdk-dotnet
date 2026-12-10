@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBaselineUserOtherConfRequest : AbstractModel
+    public class ModifyBaselineUserOtherConfRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待更新的用户其他配置；AgentScanTimeout 必须在 [60, 86400] 秒范围内。</p>
         /// </summary>
-        [JsonProperty("UserConf")]
+        [Newtonsoft.Json.JsonProperty("UserConf")]
         public BaselineUserOtherConf UserConf{ get; set; }
 
         /// <summary>
         /// 集团账号场景下的成员账号 Appid 列表。非集团账号或仅查询当前账号时传空。
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

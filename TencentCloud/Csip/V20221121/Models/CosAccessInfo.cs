@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAccessInfo : AbstractModel
+    public class CosAccessInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可访问账号uin
         /// </summary>
-        [JsonProperty("AccessUin")]
+        [Newtonsoft.Json.JsonProperty("AccessUin")]
         public string AccessUin{ get; set; }
 
         /// <summary>
         /// 可访问账号uid
         /// </summary>
-        [JsonProperty("AccessUid")]
+        [Newtonsoft.Json.JsonProperty("AccessUid")]
         public string AccessUid{ get; set; }
 
         /// <summary>
         /// 昵称
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
@@ -47,31 +45,31 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 1 主账号
         /// 2 子账号
         /// </summary>
-        [JsonProperty("Identity")]
+        [Newtonsoft.Json.JsonProperty("Identity")]
         public long? Identity{ get; set; }
 
         /// <summary>
         /// 所属主账号名称
         /// </summary>
-        [JsonProperty("MainNickName")]
+        [Newtonsoft.Json.JsonProperty("MainNickName")]
         public string MainNickName{ get; set; }
 
         /// <summary>
         /// 可访问ak列表
         /// </summary>
-        [JsonProperty("AkList")]
+        [Newtonsoft.Json.JsonProperty("AkList")]
         public string[] AkList{ get; set; }
 
         /// <summary>
         /// 可访问权限数
         /// </summary>
-        [JsonProperty("CamPolicyCount")]
+        [Newtonsoft.Json.JsonProperty("CamPolicyCount")]
         public long? CamPolicyCount{ get; set; }
 
         /// <summary>
         /// 修改时间Unix时间单位毫秒
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

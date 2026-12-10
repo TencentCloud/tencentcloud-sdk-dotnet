@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLocalAccountsRequest : AbstractModel
+    public class DescribeLocalAccountsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 管理域实例ID，用于CAM管理域权限分配。若企业未进行管理域的划分，可直接传入根域"1"，此时表示针对当前企业的全部设备和账号进行接口CRUD，具体CRUD的影响范围限制于相应接口的入参。
         /// </summary>
-        [JsonProperty("DomainInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DomainInstanceId")]
         public string DomainInstanceId{ get; set; }
 
         /// <summary>
@@ -49,19 +47,19 @@ namespace TencentCloud.Ioa.V20220601.Models
         /// 过滤支持：是，支持eq、like、ilike
         /// 排序支持：否
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public Condition Condition{ get; set; }
 
         /// <summary>
         /// 获取账号的分组ID，不传默认获取全网根账号组
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public long? AccountGroupId{ get; set; }
 
         /// <summary>
         /// 是否仅展示当前目录下用户 1： 递归显示 2：仅显示当前目录下用户
         /// </summary>
-        [JsonProperty("ShowFlag")]
+        [Newtonsoft.Json.JsonProperty("ShowFlag")]
         public long? ShowFlag{ get; set; }
 
 

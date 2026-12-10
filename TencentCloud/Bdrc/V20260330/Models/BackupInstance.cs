@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupInstance : AbstractModel
+    public class BackupInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例绑定的定期备份策略列表。</p>
         /// </summary>
-        [JsonProperty("AutoBackupPolicyIdSet")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupPolicyIdSet")]
         public string[] AutoBackupPolicyIdSet{ get; set; }
 
         /// <summary>
         /// <p>实例ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>用户AppId。</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>实例最新备份时间。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatestBackupTime")]
+        [Newtonsoft.Json.JsonProperty("LatestBackupTime")]
         public string LatestBackupTime{ get; set; }
 
         /// <summary>
         /// <p>实例的备份组ID列表。</p>
         /// </summary>
-        [JsonProperty("BackupGroupIdSet")]
+        [Newtonsoft.Json.JsonProperty("BackupGroupIdSet")]
         public string[] BackupGroupIdSet{ get; set; }
 
         /// <summary>
         /// <p>修改时间。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>备份数据量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupSizeMb")]
+        [Newtonsoft.Json.JsonProperty("BackupSizeMb")]
         public long? BackupSizeMb{ get; set; }
 
 

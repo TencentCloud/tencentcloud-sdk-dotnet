@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopAsset : AbstractModel
+    public class TopAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分级名称
         /// </summary>
-        [JsonProperty("LevelName")]
+        [Newtonsoft.Json.JsonProperty("LevelName")]
         public string LevelName{ get; set; }
 
         /// <summary>
         /// top数据信息
         /// </summary>
-        [JsonProperty("TopStat")]
+        [Newtonsoft.Json.JsonProperty("TopStat")]
         public TopAssetStat[] TopStat{ get; set; }
 
 

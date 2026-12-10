@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PutProvisionedConcurrencyConfigRequest : AbstractModel
+    public class PutProvisionedConcurrencyConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要设置预置并发的函数的名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 函数的版本号，注：$LATEST版本不支持预置并发
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// 预置并发数量，注：所有版本的预置并发数总和存在上限限制，当前的上限是：函数最大并发配额 - 100
         /// </summary>
-        [JsonProperty("VersionProvisionedConcurrencyNum")]
+        [Newtonsoft.Json.JsonProperty("VersionProvisionedConcurrencyNum")]
         public ulong? VersionProvisionedConcurrencyNum{ get; set; }
 
         /// <summary>
         /// 函数所属命名空间，默认为default
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 定时预置任务
         /// </summary>
-        [JsonProperty("TriggerActions")]
+        [Newtonsoft.Json.JsonProperty("TriggerActions")]
         public TriggerAction[] TriggerActions{ get; set; }
 
         /// <summary>
@@ -62,25 +60,25 @@ namespace TencentCloud.Scf.V20180416.Models
         /// 
         /// 动态利用率预置可以设置TrackingTarget，MinCapacity，MaxCapacity，保持向后兼容性此时VersionProvisionedConcurrencyNum设置为0.
         /// </summary>
-        [JsonProperty("ProvisionedType")]
+        [Newtonsoft.Json.JsonProperty("ProvisionedType")]
         public string ProvisionedType{ get; set; }
 
         /// <summary>
         /// 指标追踪的并发利用率。设置范围(0,1)
         /// </summary>
-        [JsonProperty("TrackingTarget")]
+        [Newtonsoft.Json.JsonProperty("TrackingTarget")]
         public float? TrackingTarget{ get; set; }
 
         /// <summary>
         /// 缩容时的最小值, 最小值为1
         /// </summary>
-        [JsonProperty("MinCapacity")]
+        [Newtonsoft.Json.JsonProperty("MinCapacity")]
         public ulong? MinCapacity{ get; set; }
 
         /// <summary>
         /// 扩容时的最大值
         /// </summary>
-        [JsonProperty("MaxCapacity")]
+        [Newtonsoft.Json.JsonProperty("MaxCapacity")]
         public ulong? MaxCapacity{ get; set; }
 
 

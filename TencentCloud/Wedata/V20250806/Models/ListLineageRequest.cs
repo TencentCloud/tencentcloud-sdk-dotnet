@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListLineageRequest : AbstractModel
+    public class ListLineageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实体唯一ID</p>
         /// </summary>
-        [JsonProperty("ResourceUniqueId")]
+        [Newtonsoft.Json.JsonProperty("ResourceUniqueId")]
         public string ResourceUniqueId{ get; set; }
 
         /// <summary>
         /// <p>实体类型 TABLE|METRIC|MODEL|SERVICE|COLUMN</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>血缘方向 INPUT｜OUTPUT</p>
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// <p>页码</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>分页大小</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>来源：WEDATA|THIRD 默认WEDATA</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
 

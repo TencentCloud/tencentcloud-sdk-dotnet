@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeObjectListOptions : AbstractModel
+    public class SeeObjectListOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目录分隔符
         /// </summary>
-        [JsonProperty("Delimiter")]
+        [Newtonsoft.Json.JsonProperty("Delimiter")]
         public string Delimiter{ get; set; }
 
         /// <summary>
         /// 分页标记
         /// </summary>
-        [JsonProperty("Marker")]
+        [Newtonsoft.Json.JsonProperty("Marker")]
         public string Marker{ get; set; }
 
         /// <summary>
         /// 单页返回的最大对象数量
         /// </summary>
-        [JsonProperty("MaxKeys")]
+        [Newtonsoft.Json.JsonProperty("MaxKeys")]
         public long? MaxKeys{ get; set; }
 
 

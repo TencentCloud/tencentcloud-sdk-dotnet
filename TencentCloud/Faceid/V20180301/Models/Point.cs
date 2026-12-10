@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Point : AbstractModel
+    public class Point : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>横坐标，单位像素，取值范围 [0, 图像宽度]</p>
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public long? X{ get; set; }
 
         /// <summary>
         /// <p>纵坐标，单位像素，取值范围 [0, 图像高度]</p>
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public long? Y{ get; set; }
 
 

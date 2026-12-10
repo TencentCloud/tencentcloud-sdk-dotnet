@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewAndroidInstanceMCPTokenRequest : AbstractModel
+    public class RenewAndroidInstanceMCPTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内部 ID，格式 k_ + 16 位 hex</p>
         /// </summary>
-        [JsonProperty("TokenId")]
+        [Newtonsoft.Json.JsonProperty("TokenId")]
         public string TokenId{ get; set; }
 
         /// <summary>
         /// <p>有效期（秒），必须大于 0</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("ExpireSeconds")]
+        [Newtonsoft.Json.JsonProperty("ExpireSeconds")]
         public long? ExpireSeconds{ get; set; }
 
 

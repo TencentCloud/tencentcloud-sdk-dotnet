@@ -17,263 +17,261 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BizTaskInfo : AbstractModel
+    public class BizTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务id</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>用户appid</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>任务创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>延迟执行时间</p>
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public string DelayTime{ get; set; }
 
         /// <summary>
         /// <p>任务失败信息</p>
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// <p>异步任务流id</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
         /// <summary>
         /// <p>任务输入信息</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// <p>实例组id</p>
         /// </summary>
-        [JsonProperty("InstanceGrpId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGrpId")]
         [System.Obsolete]
         public string InstanceGrpId{ get; set; }
 
         /// <summary>
         /// <p>实例组id</p>
         /// </summary>
-        [JsonProperty("InstanceGroupId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupId")]
         public string InstanceGroupId{ get; set; }
 
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>任务操作对象id</p>
         /// </summary>
-        [JsonProperty("ObjectId")]
+        [Newtonsoft.Json.JsonProperty("ObjectId")]
         public string ObjectId{ get; set; }
 
         /// <summary>
         /// <p>任务操作对象类型</p>
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public string ObjectType{ get; set; }
 
         /// <summary>
         /// <p>操作者uin</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// <p>任务输出信息</p>
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// <p>任务状态</p><p>枚举值：</p><ul><li>waiting： 等待执行</li><li>processing： 执行中</li><li>success： 执行成功</li><li>fail： 任务失败</li><li>paused： 任务暂停（存量任务状态）</li><li>undoing： 回滚中</li><li>undoed： 任务已回滚</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>任务类型</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>触发本任务的父任务ID</p>
         /// </summary>
-        [JsonProperty("TriggerTaskId")]
+        [Newtonsoft.Json.JsonProperty("TriggerTaskId")]
         public long? TriggerTaskId{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>任务开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>任务结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>任务进度</p>
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public long? Process{ get; set; }
 
         /// <summary>
         /// <p>修改参数任务信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyParamsData")]
+        [Newtonsoft.Json.JsonProperty("ModifyParamsData")]
         [System.Obsolete]
         public ModifyParamsData[] ModifyParamsData{ get; set; }
 
         /// <summary>
         /// <p>创建集群任务信息</p>
         /// </summary>
-        [JsonProperty("CreateClustersData")]
+        [Newtonsoft.Json.JsonProperty("CreateClustersData")]
         public CreateClustersData CreateClustersData{ get; set; }
 
         /// <summary>
         /// <p>集群回档任务信息</p>
         /// </summary>
-        [JsonProperty("RollbackData")]
+        [Newtonsoft.Json.JsonProperty("RollbackData")]
         public RollbackData RollbackData{ get; set; }
 
         /// <summary>
         /// <p>实例变配任务信息</p>
         /// </summary>
-        [JsonProperty("ModifyInstanceData")]
+        [Newtonsoft.Json.JsonProperty("ModifyInstanceData")]
         public ModifyInstanceData ModifyInstanceData{ get; set; }
 
         /// <summary>
         /// <p>手动备份任务信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ManualBackupData")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupData")]
         public ManualBackupData ManualBackupData{ get; set; }
 
         /// <summary>
         /// <p>修改内核版本任务信息</p>
         /// </summary>
-        [JsonProperty("ModifyDbVersionData")]
+        [Newtonsoft.Json.JsonProperty("ModifyDbVersionData")]
         public ModifyDbVersionData ModifyDbVersionData{ get; set; }
 
         /// <summary>
         /// <p>集群可用区信息</p>
         /// </summary>
-        [JsonProperty("ClusterSlaveData")]
+        [Newtonsoft.Json.JsonProperty("ClusterSlaveData")]
         public ClusterSlaveData ClusterSlaveData{ get; set; }
 
         /// <summary>
         /// <p>转换集群日志</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SwitchClusterLogBin")]
+        [Newtonsoft.Json.JsonProperty("SwitchClusterLogBin")]
         public SwitchClusterLogBin SwitchClusterLogBin{ get; set; }
 
         /// <summary>
         /// <p>修改实例参数数据</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyInstanceParamsData")]
+        [Newtonsoft.Json.JsonProperty("ModifyInstanceParamsData")]
         public BizTaskModifyParamsData ModifyInstanceParamsData{ get; set; }
 
         /// <summary>
         /// <p>维护时间</p>
         /// </summary>
-        [JsonProperty("TaskMaintainInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskMaintainInfo")]
         public TaskMaintainInfo TaskMaintainInfo{ get; set; }
 
         /// <summary>
         /// <p>实例日志投递信息</p>
         /// </summary>
-        [JsonProperty("InstanceCLSDeliveryInfos")]
+        [Newtonsoft.Json.JsonProperty("InstanceCLSDeliveryInfos")]
         public InstanceCLSDeliveryInfo[] InstanceCLSDeliveryInfos{ get; set; }
 
         /// <summary>
         /// <p>任务进度信息</p>
         /// </summary>
-        [JsonProperty("TaskProgressInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskProgressInfo")]
         public TaskProgressInfo TaskProgressInfo{ get; set; }
 
         /// <summary>
         /// <p>全球数据库网络任务</p>
         /// </summary>
-        [JsonProperty("GdnTaskInfo")]
+        [Newtonsoft.Json.JsonProperty("GdnTaskInfo")]
         public GdnTaskInfo GdnTaskInfo{ get; set; }
 
         /// <summary>
         /// <p>保险箱id</p>
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
         /// <summary>
         /// <p>保险箱名称</p>
         /// </summary>
-        [JsonProperty("VaultName")]
+        [Newtonsoft.Json.JsonProperty("VaultName")]
         public string VaultName{ get; set; }
 
         /// <summary>
         /// <p>AI优化器任务信息</p>
         /// </summary>
-        [JsonProperty("AIOptimizerTaskData")]
+        [Newtonsoft.Json.JsonProperty("AIOptimizerTaskData")]
         public AIOptimizerTaskData AIOptimizerTaskData{ get; set; }
 
 

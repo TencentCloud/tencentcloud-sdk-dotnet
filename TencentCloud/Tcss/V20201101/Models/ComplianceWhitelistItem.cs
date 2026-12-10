@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceWhitelistItem : AbstractModel
+    public class ComplianceWhitelistItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 白名单项的ID。
         /// </summary>
-        [JsonProperty("WhitelistItemId")]
+        [Newtonsoft.Json.JsonProperty("WhitelistItemId")]
         public ulong? WhitelistItemId{ get; set; }
 
         /// <summary>
         /// 客户检测项的ID。
         /// </summary>
-        [JsonProperty("CustomerPolicyItemId")]
+        [Newtonsoft.Json.JsonProperty("CustomerPolicyItemId")]
         public ulong? CustomerPolicyItemId{ get; set; }
 
         /// <summary>
         /// 检测项的名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 合规标准的名称。
         /// </summary>
-        [JsonProperty("StandardName")]
+        [Newtonsoft.Json.JsonProperty("StandardName")]
         public string StandardName{ get; set; }
 
         /// <summary>
         /// 合规标准的ID。
         /// </summary>
-        [JsonProperty("StandardId")]
+        [Newtonsoft.Json.JsonProperty("StandardId")]
         public ulong? StandardId{ get; set; }
 
         /// <summary>
         /// 检测项影响的资产的数目。
         /// </summary>
-        [JsonProperty("AffectedAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedAssetCount")]
         public ulong? AffectedAssetCount{ get; set; }
 
         /// <summary>
         /// 最后更新的时间
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public string LastUpdateTime{ get; set; }
 
         /// <summary>
         /// 加入到白名单的时间
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
 

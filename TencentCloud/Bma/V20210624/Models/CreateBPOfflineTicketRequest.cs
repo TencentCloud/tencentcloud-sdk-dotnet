@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBPOfflineTicketRequest : AbstractModel
+    public class CreateBPOfflineTicketRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仿冒网址ID
         /// </summary>
-        [JsonProperty("FakeURLId")]
+        [Newtonsoft.Json.JsonProperty("FakeURLId")]
         public long? FakeURLId{ get; set; }
 
 

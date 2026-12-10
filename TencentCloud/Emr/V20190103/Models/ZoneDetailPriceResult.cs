@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneDetailPriceResult : AbstractModel
+    public class ZoneDetailPriceResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区Id
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 不同节点的价格详情
         /// </summary>
-        [JsonProperty("NodeDetailPrice")]
+        [Newtonsoft.Json.JsonProperty("NodeDetailPrice")]
         public NodeDetailPriceResult[] NodeDetailPrice{ get; set; }
 
 

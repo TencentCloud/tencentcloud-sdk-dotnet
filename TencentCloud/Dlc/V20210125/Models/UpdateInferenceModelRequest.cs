@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateInferenceModelRequest : AbstractModel
+    public class UpdateInferenceModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>推理模型UID</p>
         /// </summary>
-        [JsonProperty("ModelUid")]
+        [Newtonsoft.Json.JsonProperty("ModelUid")]
         public string ModelUid{ get; set; }
 
         /// <summary>
         /// <p>模型名称（可选，不传则不修改）</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>模型描述（可选）</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>模型参数量（可选，如 7B、1.5B）</p>
         /// </summary>
-        [JsonProperty("ParameterSize")]
+        [Newtonsoft.Json.JsonProperty("ParameterSize")]
         public string ParameterSize{ get; set; }
 
         /// <summary>
         /// <p>模型标签列表（可选）</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>系统标签列表（TagKey-TagValue）</p>
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public Tag[] ResourceTags{ get; set; }
 
 

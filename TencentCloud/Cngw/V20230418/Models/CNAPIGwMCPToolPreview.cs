@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CNAPIGwMCPToolPreview : AbstractModel
+    public class CNAPIGwMCPToolPreview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>MCP Tool入参的ContentType</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>application/x-www-form-urlencoded： 表单格式</li></ul>
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// <p>MCP Tool的描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>MCP Tool的参数</p>
         /// </summary>
-        [JsonProperty("InputParams")]
+        [Newtonsoft.Json.JsonProperty("InputParams")]
         public CNAPIGwMCPToolParam[] InputParams{ get; set; }
 
         /// <summary>
         /// <p>MCP Tool的请求方法</p>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// <p>MCP Tool名字</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>MCP Tool的请求路径</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>MCP Tool的状态</p><p>枚举值：</p><ul><li>Valid： 可导入</li><li>Invalid： 不可导入</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>不可导入的原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusMessage")]
+        [Newtonsoft.Json.JsonProperty("StatusMessage")]
         public string StatusMessage{ get; set; }
 
         /// <summary>
         /// <p>虚拟MCP Server的tools的完整url路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpstreamUrl")]
+        [Newtonsoft.Json.JsonProperty("UpstreamUrl")]
         public string UpstreamUrl{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWMCPServerParamRewriteConfig : AbstractModel
+    public class AIGWMCPServerParamRewriteConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启服务级参数重写</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>服务级请求参数重写配置</p>
         /// </summary>
-        [JsonProperty("Request")]
+        [Newtonsoft.Json.JsonProperty("Request")]
         public AIGWMCPServerRequestRewriteConfig Request{ get; set; }
 
 

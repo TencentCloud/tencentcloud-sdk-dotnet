@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCFGRiskReportStatisticsRequest : AbstractModel
+    public class DescribeCFGRiskReportStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>规范ID</p>
         /// </summary>
-        [JsonProperty("StandardIDs")]
+        [Newtonsoft.Json.JsonProperty("StandardIDs")]
         public ulong?[] StandardIDs{ get; set; }
 
         /// <summary>
         /// <p>资产标签ID</p>
         /// </summary>
-        [JsonProperty("AssetTagIDs")]
+        [Newtonsoft.Json.JsonProperty("AssetTagIDs")]
         public ulong?[] AssetTagIDs{ get; set; }
 
 

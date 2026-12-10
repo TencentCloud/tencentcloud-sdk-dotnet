@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAuthDomainRequest : AbstractModel
+    public class DeleteAuthDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开发者的环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 域名ID列表，支持批量传递
         /// </summary>
-        [JsonProperty("DomainIds")]
+        [Newtonsoft.Json.JsonProperty("DomainIds")]
         public string[] DomainIds{ get; set; }
 
 

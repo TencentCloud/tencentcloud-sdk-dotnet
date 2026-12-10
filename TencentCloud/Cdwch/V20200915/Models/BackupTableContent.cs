@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupTableContent : AbstractModel
+    public class BackupTableContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// 表
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// 表总字节数
         /// </summary>
-        [JsonProperty("TotalBytes")]
+        [Newtonsoft.Json.JsonProperty("TotalBytes")]
         public long? TotalBytes{ get; set; }
 
         /// <summary>
         /// 虚拟cluster
         /// </summary>
-        [JsonProperty("VCluster")]
+        [Newtonsoft.Json.JsonProperty("VCluster")]
         public string VCluster{ get; set; }
 
         /// <summary>
         /// 表ip
         /// </summary>
-        [JsonProperty("Ips")]
+        [Newtonsoft.Json.JsonProperty("Ips")]
         public string Ips{ get; set; }
 
         /// <summary>
         /// zk路径
         /// </summary>
-        [JsonProperty("ZooPath")]
+        [Newtonsoft.Json.JsonProperty("ZooPath")]
         public string ZooPath{ get; set; }
 
         /// <summary>
         /// cvm的ip地址
         /// </summary>
-        [JsonProperty("Rip")]
+        [Newtonsoft.Json.JsonProperty("Rip")]
         public string Rip{ get; set; }
 
 

@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CrossBorderCompliance : AbstractModel
+    public class CrossBorderCompliance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务商，可选值：`UNICOM`。
         /// </summary>
-        [JsonProperty("ServiceProvider")]
+        [Newtonsoft.Json.JsonProperty("ServiceProvider")]
         public string ServiceProvider{ get; set; }
 
         /// <summary>
         /// 合规化审批单`ID`。
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public ulong? ComplianceId{ get; set; }
 
         /// <summary>
         /// 公司全称。
         /// </summary>
-        [JsonProperty("Company")]
+        [Newtonsoft.Json.JsonProperty("Company")]
         public string Company{ get; set; }
 
         /// <summary>
         /// 统一社会信用代码。
         /// </summary>
-        [JsonProperty("UniformSocialCreditCode")]
+        [Newtonsoft.Json.JsonProperty("UniformSocialCreditCode")]
         public string UniformSocialCreditCode{ get; set; }
 
         /// <summary>
         /// 法定代表人。
         /// </summary>
-        [JsonProperty("LegalPerson")]
+        [Newtonsoft.Json.JsonProperty("LegalPerson")]
         public string LegalPerson{ get; set; }
 
         /// <summary>
         /// 发证机关。
         /// </summary>
-        [JsonProperty("IssuingAuthority")]
+        [Newtonsoft.Json.JsonProperty("IssuingAuthority")]
         public string IssuingAuthority{ get; set; }
 
         /// <summary>
         /// 营业执照。
         /// </summary>
-        [JsonProperty("BusinessLicense")]
+        [Newtonsoft.Json.JsonProperty("BusinessLicense")]
         public string BusinessLicense{ get; set; }
 
         /// <summary>
         /// 营业执照住所。
         /// </summary>
-        [JsonProperty("BusinessAddress")]
+        [Newtonsoft.Json.JsonProperty("BusinessAddress")]
         public string BusinessAddress{ get; set; }
 
         /// <summary>
         /// 邮编。
         /// </summary>
-        [JsonProperty("PostCode")]
+        [Newtonsoft.Json.JsonProperty("PostCode")]
         public ulong? PostCode{ get; set; }
 
         /// <summary>
         /// 经办人。
         /// </summary>
-        [JsonProperty("Manager")]
+        [Newtonsoft.Json.JsonProperty("Manager")]
         public string Manager{ get; set; }
 
         /// <summary>
         /// 经办人身份证号。
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public string ManagerId{ get; set; }
 
         /// <summary>
         /// 经办人身份证。
         /// </summary>
-        [JsonProperty("ManagerIdCard")]
+        [Newtonsoft.Json.JsonProperty("ManagerIdCard")]
         public string ManagerIdCard{ get; set; }
 
         /// <summary>
         /// 经办人身份证地址。
         /// </summary>
-        [JsonProperty("ManagerAddress")]
+        [Newtonsoft.Json.JsonProperty("ManagerAddress")]
         public string ManagerAddress{ get; set; }
 
         /// <summary>
         /// 经办人联系电话。
         /// </summary>
-        [JsonProperty("ManagerTelephone")]
+        [Newtonsoft.Json.JsonProperty("ManagerTelephone")]
         public string ManagerTelephone{ get; set; }
 
         /// <summary>
         /// 电子邮箱。
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 服务受理单。
         /// </summary>
-        [JsonProperty("ServiceHandlingForm")]
+        [Newtonsoft.Json.JsonProperty("ServiceHandlingForm")]
         public string ServiceHandlingForm{ get; set; }
 
         /// <summary>
         /// 授权函。
         /// </summary>
-        [JsonProperty("AuthorizationLetter")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationLetter")]
         public string AuthorizationLetter{ get; set; }
 
         /// <summary>
         /// 信息安全承诺书。
         /// </summary>
-        [JsonProperty("SafetyCommitment")]
+        [Newtonsoft.Json.JsonProperty("SafetyCommitment")]
         public string SafetyCommitment{ get; set; }
 
         /// <summary>
         /// 服务开始时间。
         /// </summary>
-        [JsonProperty("ServiceStartDate")]
+        [Newtonsoft.Json.JsonProperty("ServiceStartDate")]
         public string ServiceStartDate{ get; set; }
 
         /// <summary>
         /// 服务截止时间。
         /// </summary>
-        [JsonProperty("ServiceEndDate")]
+        [Newtonsoft.Json.JsonProperty("ServiceEndDate")]
         public string ServiceEndDate{ get; set; }
 
         /// <summary>
         /// 状态。待审批：`PENDING`，已通过：`APPROVED`，已拒绝：`DENY`。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 审批单创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 法定代表人身份证号。
         /// </summary>
-        [JsonProperty("LegalPersonId")]
+        [Newtonsoft.Json.JsonProperty("LegalPersonId")]
         public string LegalPersonId{ get; set; }
 
         /// <summary>
         /// 法定代表人身份证。
         /// </summary>
-        [JsonProperty("LegalPersonIdCard")]
+        [Newtonsoft.Json.JsonProperty("LegalPersonIdCard")]
         public string LegalPersonIdCard{ get; set; }
 
         /// <summary>
         /// 白名单开关是否开启
         /// </summary>
-        [JsonProperty("WhiteListFlag")]
+        [Newtonsoft.Json.JsonProperty("WhiteListFlag")]
         public bool? WhiteListFlag{ get; set; }
 
 

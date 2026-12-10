@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupUseStatisticsEntity : AbstractModel
+    public class GroupUseStatisticsEntity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API 路径
         /// </summary>
-        [JsonProperty("ApiPath")]
+        [Newtonsoft.Json.JsonProperty("ApiPath")]
         public string ApiPath{ get; set; }
 
         /// <summary>
         /// 服务名
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 统计值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// API ID
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
 

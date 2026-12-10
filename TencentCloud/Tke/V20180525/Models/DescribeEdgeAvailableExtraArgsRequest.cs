@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEdgeAvailableExtraArgsRequest : AbstractModel
+    public class DescribeEdgeAvailableExtraArgsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群版本
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
 

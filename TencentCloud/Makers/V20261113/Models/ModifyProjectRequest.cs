@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProjectRequest : AbstractModel
+    public class ModifyProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Makers 站点 ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>项目 ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>项目名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>项目根目录</p>
         /// </summary>
-        [JsonProperty("RootDir")]
+        [Newtonsoft.Json.JsonProperty("RootDir")]
         public string RootDir{ get; set; }
 
         /// <summary>
         /// <p>构建产物目录</p>
         /// </summary>
-        [JsonProperty("OutputDir")]
+        [Newtonsoft.Json.JsonProperty("OutputDir")]
         public string OutputDir{ get; set; }
 
         /// <summary>
         /// <p>构建命令</p>
         /// </summary>
-        [JsonProperty("BuildCmd")]
+        [Newtonsoft.Json.JsonProperty("BuildCmd")]
         public string BuildCmd{ get; set; }
 
         /// <summary>
         /// <p>安装命令</p>
         /// </summary>
-        [JsonProperty("InstallCmd")]
+        [Newtonsoft.Json.JsonProperty("InstallCmd")]
         public string InstallCmd{ get; set; }
 
         /// <summary>
         /// <p>框架</p>
         /// </summary>
-        [JsonProperty("Framework")]
+        [Newtonsoft.Json.JsonProperty("Framework")]
         public string Framework{ get; set; }
 
         /// <summary>
         /// <p>封面地址</p>
         /// </summary>
-        [JsonProperty("CoverUrl")]
+        [Newtonsoft.Json.JsonProperty("CoverUrl")]
         public string CoverUrl{ get; set; }
 
         /// <summary>
         /// <p>Node.js 版本</p>
         /// </summary>
-        [JsonProperty("NodeJsVersion")]
+        [Newtonsoft.Json.JsonProperty("NodeJsVersion")]
         public string NodeJsVersion{ get; set; }
 
         /// <summary>
         /// <p>构建规格</p><p>枚举值：</p><ul><li>standard： 4C6G，默认档，所有套餐可用</li><li>enhanced： 8C14G，专业版及以上可用；低配套餐声明时按 standard 处理并提示升级</li></ul>
         /// </summary>
-        [JsonProperty("BuildMachine")]
+        [Newtonsoft.Json.JsonProperty("BuildMachine")]
         public string BuildMachine{ get; set; }
 
 

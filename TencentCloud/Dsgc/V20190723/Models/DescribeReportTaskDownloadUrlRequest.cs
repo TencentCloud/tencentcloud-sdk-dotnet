@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReportTaskDownloadUrlRequest : AbstractModel
+    public class DescribeReportTaskDownloadUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("ReportTaskId")]
+        [Newtonsoft.Json.JsonProperty("ReportTaskId")]
         public ulong? ReportTaskId{ get; set; }
 
         /// <summary>
         /// dspa实例id
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 是否同时下载敏感资产详情报告
         /// </summary>
-        [JsonProperty("IsWithSensitiveDetailReport")]
+        [Newtonsoft.Json.JsonProperty("IsWithSensitiveDetailReport")]
         public bool? IsWithSensitiveDetailReport{ get; set; }
 
 

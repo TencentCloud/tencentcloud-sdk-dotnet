@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveTimeShiftWriteSizeInfoListRequest : AbstractModel
+    public class DescribeLiveTimeShiftWriteSizeInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 例如：2019-01-08T10:00:00Z。
         /// 支持最近六个月的查询，查询开始和结束时间跨度不支持超过31天。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -39,40 +37,40 @@ namespace TencentCloud.Live.V20180801.Models
         /// 例如：2019-01-08T10:00:00Z。
         /// 支持最近六个月的查询，查询开始和结束时间跨度不支持超过31天。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 域名。
         /// </summary>
-        [JsonProperty("DomainNames")]
+        [Newtonsoft.Json.JsonProperty("DomainNames")]
         public string[] DomainNames{ get; set; }
 
         /// <summary>
         /// 维度
         /// Area地区、Domain 域名、StorageDays 时移天数
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string[] Dimensions{ get; set; }
 
         /// <summary>
         /// 时移天数。
         /// </summary>
-        [JsonProperty("StorageDays")]
+        [Newtonsoft.Json.JsonProperty("StorageDays")]
         public long?[] StorageDays{ get; set; }
 
         /// <summary>
         /// 时间跨度（分钟）
         /// 默认5，可选 5、60或者1440。
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public long? Granularity{ get; set; }
 
         /// <summary>
         /// 区域
         /// 可选Mainland、Oversea。
         /// </summary>
-        [JsonProperty("MainlandOrOversea")]
+        [Newtonsoft.Json.JsonProperty("MainlandOrOversea")]
         public string MainlandOrOversea{ get; set; }
 
 

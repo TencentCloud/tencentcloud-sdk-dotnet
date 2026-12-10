@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmRiskDetailResponse : AbstractModel
+    public class DescribeDspmRiskDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// 风险检出时间
         /// </summary>
-        [JsonProperty("DetectTime")]
+        [Newtonsoft.Json.JsonProperty("DetectTime")]
         public string DetectTime{ get; set; }
 
         /// <summary>
         /// 资产实例Id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 资产名
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// 资产类型
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 公网访问地址
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 内网访问地址
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 账号
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// 主机地址
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 身份id
         /// </summary>
-        [JsonProperty("IdentifyId")]
+        [Newtonsoft.Json.JsonProperty("IdentifyId")]
         public string IdentifyId{ get; set; }
 
         /// <summary>
         /// 所属云账号uin用户
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public DspmUinUser OwnerUin{ get; set; }
 
         /// <summary>
         /// 所属个人用户信息
         /// </summary>
-        [JsonProperty("Person")]
+        [Newtonsoft.Json.JsonProperty("Person")]
         public DspmPersonUser Person{ get; set; }
 
         /// <summary>
         /// 风险名称
         /// </summary>
-        [JsonProperty("RiskName")]
+        [Newtonsoft.Json.JsonProperty("RiskName")]
         public string RiskName{ get; set; }
 
         /// <summary>
         /// 风险英文名称
         /// </summary>
-        [JsonProperty("RiskNameEn")]
+        [Newtonsoft.Json.JsonProperty("RiskNameEn")]
         public string RiskNameEn{ get; set; }
 
         /// <summary>
         /// 风险数据
         /// </summary>
-        [JsonProperty("RiskData")]
+        [Newtonsoft.Json.JsonProperty("RiskData")]
         public string RiskData{ get; set; }
 
         /// <summary>
         /// 基线数据
         /// </summary>
-        [JsonProperty("BaselineData")]
+        [Newtonsoft.Json.JsonProperty("BaselineData")]
         public string BaselineData{ get; set; }
 
         /// <summary>
         /// 风险id
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
         /// <summary>
         /// 策略类型
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public string StrategyType{ get; set; }
 
         /// <summary>
         /// 策略类别
         /// </summary>
-        [JsonProperty("StrategyCategory")]
+        [Newtonsoft.Json.JsonProperty("StrategyCategory")]
         public string StrategyCategory{ get; set; }
 
         /// <summary>
         /// 账号类型
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public long? AccountType{ get; set; }
 
         /// <summary>
         /// 风险状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 是否资产管理员
         /// </summary>
-        [JsonProperty("IsAssetManager")]
+        [Newtonsoft.Json.JsonProperty("IsAssetManager")]
         public long? IsAssetManager{ get; set; }
 
         /// <summary>
         /// 数据起始时间
         /// </summary>
-        [JsonProperty("DataBeginTime")]
+        [Newtonsoft.Json.JsonProperty("DataBeginTime")]
         public string DataBeginTime{ get; set; }
 
         /// <summary>
         /// 数据结束时间
         /// </summary>
-        [JsonProperty("DataEndTime")]
+        [Newtonsoft.Json.JsonProperty("DataEndTime")]
         public string DataEndTime{ get; set; }
 
         /// <summary>
         /// 风险类型。risk-风险；alarm-告警。
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

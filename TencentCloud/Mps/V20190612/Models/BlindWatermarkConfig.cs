@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlindWatermarkConfig : AbstractModel
+    public class BlindWatermarkConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 增加盲水印
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AddBlindWatermark")]
+        [Newtonsoft.Json.JsonProperty("AddBlindWatermark")]
         public AddBlindWatermarkConfig AddBlindWatermark{ get; set; }
 
         /// <summary>
         /// 提取盲水印
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtractBlindWatermark")]
+        [Newtonsoft.Json.JsonProperty("ExtractBlindWatermark")]
         public ExtractBlindWatermarkConfig ExtractBlindWatermark{ get; set; }
 
         /// <summary>
         /// 移除盲水印
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RemoveBlindWatermark")]
+        [Newtonsoft.Json.JsonProperty("RemoveBlindWatermark")]
         public RemoveBlindWatermarkConfig RemoveBlindWatermark{ get; set; }
 
 

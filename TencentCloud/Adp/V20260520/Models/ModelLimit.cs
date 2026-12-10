@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelLimit : AbstractModel
+    public class ModelLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型上下文长度展示文案（如 128K、1000K）</p>
         /// </summary>
-        [JsonProperty("ContextLengthDescription")]
+        [Newtonsoft.Json.JsonProperty("ContextLengthDescription")]
         public string ContextLengthDescription{ get; set; }
 
         /// <summary>
         /// <p>模型对话框输入长度字符数限制</p>
         /// </summary>
-        [JsonProperty("InputLengthLimit")]
+        [Newtonsoft.Json.JsonProperty("InputLengthLimit")]
         public long? InputLengthLimit{ get; set; }
 
         /// <summary>
         /// <p>最大输入 Tokens 展示文案（如 960k，服务端格式化，未配置为空串）</p>
         /// </summary>
-        [JsonProperty("MaxInputTokensDescription")]
+        [Newtonsoft.Json.JsonProperty("MaxInputTokensDescription")]
         public string MaxInputTokensDescription{ get; set; }
 
         /// <summary>
         /// <p>最大输出 Tokens 展示文案（如 64k，服务端格式化，未配置为空串）</p>
         /// </summary>
-        [JsonProperty("MaxOutputTokensDescription")]
+        [Newtonsoft.Json.JsonProperty("MaxOutputTokensDescription")]
         public string MaxOutputTokensDescription{ get; set; }
 
         /// <summary>
         /// <p>模型提示词长度字符数限制</p>
         /// </summary>
-        [JsonProperty("PromptLengthLimit")]
+        [Newtonsoft.Json.JsonProperty("PromptLengthLimit")]
         public long? PromptLengthLimit{ get; set; }
 
 

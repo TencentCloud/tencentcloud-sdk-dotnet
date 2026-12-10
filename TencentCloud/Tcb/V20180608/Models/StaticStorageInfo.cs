@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaticStorageInfo : AbstractModel
+    public class StaticStorageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>静态CDN域名</p>
         /// </summary>
-        [JsonProperty("StaticDomain")]
+        [Newtonsoft.Json.JsonProperty("StaticDomain")]
         public string StaticDomain{ get; set; }
 
         /// <summary>
         /// <p>静态CDN默认文件夹，当前为根目录</p>
         /// </summary>
-        [JsonProperty("DefaultDirName")]
+        [Newtonsoft.Json.JsonProperty("DefaultDirName")]
         public string DefaultDirName{ get; set; }
 
         /// <summary>
         /// <p>资源状态(process/online/offline/init)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>cos所属区域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>bucket信息</p>
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// <p>到期时间（秒级时间戳）</p>
         /// </summary>
-        [JsonProperty("AccessExpire")]
+        [Newtonsoft.Json.JsonProperty("AccessExpire")]
         public long? AccessExpire{ get; set; }
 
         /// <summary>
         /// <p>外部存储。</p>
         /// </summary>
-        [JsonProperty("ExternalStorage")]
+        [Newtonsoft.Json.JsonProperty("ExternalStorage")]
         public ExternalStorage ExternalStorage{ get; set; }
 
 

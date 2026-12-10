@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScaleRecord : AbstractModel
+    public class AutoScaleRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>扩缩容规则名。</p>
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// <p>&quot;SCALE_OUT&quot;和&quot;SCALE_IN&quot;，分别表示扩容和缩容。</p>
         /// </summary>
-        [JsonProperty("ScaleAction")]
+        [Newtonsoft.Json.JsonProperty("ScaleAction")]
         public string ScaleAction{ get; set; }
 
         /// <summary>
         /// <p>取值为&quot;SUCCESS&quot;,&quot;FAILED&quot;,&quot;PART_SUCCESS&quot;,&quot;IN_PROCESS&quot;，分别表示成功、失败、部分成功和流程中。</p>
         /// </summary>
-        [JsonProperty("ActionStatus")]
+        [Newtonsoft.Json.JsonProperty("ActionStatus")]
         public string ActionStatus{ get; set; }
 
         /// <summary>
         /// <p>流程触发时间。</p>
         /// </summary>
-        [JsonProperty("ActionTime")]
+        [Newtonsoft.Json.JsonProperty("ActionTime")]
         public string ActionTime{ get; set; }
 
         /// <summary>
         /// <p>扩缩容相关描述信息。</p>
         /// </summary>
-        [JsonProperty("ScaleInfo")]
+        [Newtonsoft.Json.JsonProperty("ScaleInfo")]
         public string ScaleInfo{ get; set; }
 
         /// <summary>
         /// <p>只在ScaleAction为SCALE_OUT时有效。</p>
         /// </summary>
-        [JsonProperty("ExpectScaleNum")]
+        [Newtonsoft.Json.JsonProperty("ExpectScaleNum")]
         public long? ExpectScaleNum{ get; set; }
 
         /// <summary>
         /// <p>流程结束时间。</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>策略类型，按负载或者按时间，1表示负载伸缩，2表示时间伸缩</p>
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public long? StrategyType{ get; set; }
 
         /// <summary>
         /// <p>扩容时所使用规格信息。</p>
         /// </summary>
-        [JsonProperty("SpecInfo")]
+        [Newtonsoft.Json.JsonProperty("SpecInfo")]
         public string SpecInfo{ get; set; }
 
         /// <summary>
         /// <p>补偿扩容，0表示不开启，1表示开启</p>
         /// </summary>
-        [JsonProperty("CompensateFlag")]
+        [Newtonsoft.Json.JsonProperty("CompensateFlag")]
         public long? CompensateFlag{ get; set; }
 
         /// <summary>
         /// <p>补偿次数</p>
         /// </summary>
-        [JsonProperty("CompensateCount")]
+        [Newtonsoft.Json.JsonProperty("CompensateCount")]
         public long? CompensateCount{ get; set; }
 
         /// <summary>
         /// <p>重试次数</p>
         /// </summary>
-        [JsonProperty("RetryCount")]
+        [Newtonsoft.Json.JsonProperty("RetryCount")]
         public ulong? RetryCount{ get; set; }
 
         /// <summary>
         /// <p>重试信息</p>
         /// </summary>
-        [JsonProperty("RetryInfo")]
+        [Newtonsoft.Json.JsonProperty("RetryInfo")]
         public string RetryInfo{ get; set; }
 
         /// <summary>
         /// <p>重试英文描述</p>
         /// </summary>
-        [JsonProperty("RetryEnReason")]
+        [Newtonsoft.Json.JsonProperty("RetryEnReason")]
         public string RetryEnReason{ get; set; }
 
         /// <summary>
         /// <p>重试描述</p>
         /// </summary>
-        [JsonProperty("RetryReason")]
+        [Newtonsoft.Json.JsonProperty("RetryReason")]
         public string RetryReason{ get; set; }
 
         /// <summary>
         /// <p>缺失分类</p>
         /// </summary>
-        [JsonProperty("ShortageClass")]
+        [Newtonsoft.Json.JsonProperty("ShortageClass")]
         public long? ShortageClass{ get; set; }
 
 

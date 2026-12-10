@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResumeWeCallDeviceRequest : AbstractModel
+    public class ResumeWeCallDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备列表
         /// </summary>
-        [JsonProperty("DeviceList")]
+        [Newtonsoft.Json.JsonProperty("DeviceList")]
         public TWeCallInfo[] DeviceList{ get; set; }
 
 

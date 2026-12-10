@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiSecSensitiveRule : AbstractModel
+    public class ApiSecSensitiveRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 身份证号，唯一主键
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 表示OS系统内置，"custom"表示客户自定义
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 开关状态，0：表示关，1表示开
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 风险等级，100，200,300表示低中高三个等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 修改时间，默认0，表示没有进行修改
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong? Timestamp{ get; set; }
 
         /// <summary>
         /// 自定义规则部分
         /// </summary>
-        [JsonProperty("CustomRule")]
+        [Newtonsoft.Json.JsonProperty("CustomRule")]
         public ApiSecCustomSensitiveRule CustomRule{ get; set; }
 
         /// <summary>
         /// 是否泛化 0:不泛化，1:泛化
         /// </summary>
-        [JsonProperty("IsPan")]
+        [Newtonsoft.Json.JsonProperty("IsPan")]
         public long? IsPan{ get; set; }
 
 

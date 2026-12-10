@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportPrometheusReadOnlyDynamicAPIRequest : AbstractModel
+    public class ExportPrometheusReadOnlyDynamicAPIRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Prometheus 实例 ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>HTTP 方法名 GET/POST/PUT/DELETE 等</p>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// <p>HTTP 路径（包括 query string）</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>HTTP 请求体，任何数据</p>
         /// </summary>
-        [JsonProperty("RequestBody")]
+        [Newtonsoft.Json.JsonProperty("RequestBody")]
         public string RequestBody{ get; set; }
 
         /// <summary>
         /// <p>HTTP 请求头</p>
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public PrometheusStringKeyValuePair[] Headers{ get; set; }
 
         /// <summary>
         /// <p>是否请求自监控数据。自监控仅支持 /api/v1/query 与 /api/v1/query_range 接口。</p>
         /// </summary>
-        [JsonProperty("SelfMonitor")]
+        [Newtonsoft.Json.JsonProperty("SelfMonitor")]
         public bool? SelfMonitor{ get; set; }
 
 

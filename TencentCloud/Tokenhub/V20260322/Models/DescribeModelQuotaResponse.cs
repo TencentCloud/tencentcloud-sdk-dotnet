@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelQuotaResponse : AbstractModel
+    public class DescribeModelQuotaResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型 ID。</p>
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// <p>TPM 限制（Tokens Per Minute）。模型无配额配置时不返回此字段。</p>
         /// </summary>
-        [JsonProperty("TPMLimit")]
+        [Newtonsoft.Json.JsonProperty("TPMLimit")]
         public long? TPMLimit{ get; set; }
 
         /// <summary>
         /// <p>RPM 限制（Request Per Minute）。模型无配额配置时不返回此字段。</p>
         /// </summary>
-        [JsonProperty("RPMLimit")]
+        [Newtonsoft.Json.JsonProperty("RPMLimit")]
         public long? RPMLimit{ get; set; }
 
         /// <summary>
         /// <p>TPM 保障包 input 配额</p>
         /// </summary>
-        [JsonProperty("TPMInputQuotaLimit")]
+        [Newtonsoft.Json.JsonProperty("TPMInputQuotaLimit")]
         public long? TPMInputQuotaLimit{ get; set; }
 
         /// <summary>
         /// <p>TPM 保障包 output 配额</p>
         /// </summary>
-        [JsonProperty("TPMOutputQuotaLimit")]
+        [Newtonsoft.Json.JsonProperty("TPMOutputQuotaLimit")]
         public long? TPMOutputQuotaLimit{ get; set; }
 
         /// <summary>
         /// <p>TPM 预留 input 配额</p>
         /// </summary>
-        [JsonProperty("TPMInputReserveLimit")]
+        [Newtonsoft.Json.JsonProperty("TPMInputReserveLimit")]
         public long? TPMInputReserveLimit{ get; set; }
 
         /// <summary>
         /// <p>TPM 预留 output 配额</p>
         /// </summary>
-        [JsonProperty("TPMOutputReserveLimit")]
+        [Newtonsoft.Json.JsonProperty("TPMOutputReserveLimit")]
         public long? TPMOutputReserveLimit{ get; set; }
 
         /// <summary>
         /// <p>TPM 预留后付费 input 配额</p>
         /// </summary>
-        [JsonProperty("TPMInputReservePostPaidLimit")]
+        [Newtonsoft.Json.JsonProperty("TPMInputReservePostPaidLimit")]
         public long? TPMInputReservePostPaidLimit{ get; set; }
 
         /// <summary>
         /// <p>TPM 预留后付费 output 配额</p>
         /// </summary>
-        [JsonProperty("TPMOutputReservePostPaidLimit")]
+        [Newtonsoft.Json.JsonProperty("TPMOutputReservePostPaidLimit")]
         public long? TPMOutputReservePostPaidLimit{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

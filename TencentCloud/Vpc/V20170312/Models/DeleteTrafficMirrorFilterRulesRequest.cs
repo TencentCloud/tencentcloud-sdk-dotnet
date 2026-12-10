@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTrafficMirrorFilterRulesRequest : AbstractModel
+    public class DeleteTrafficMirrorFilterRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量镜像实例唯一ID。
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// 流量镜像入站过滤唯一ID列表。
         /// </summary>
-        [JsonProperty("IngressFilterRuleIds")]
+        [Newtonsoft.Json.JsonProperty("IngressFilterRuleIds")]
         public string[] IngressFilterRuleIds{ get; set; }
 
         /// <summary>
         /// 流量镜像出站过滤唯一ID列表。
         /// </summary>
-        [JsonProperty("EgressFilterRuleIds")]
+        [Newtonsoft.Json.JsonProperty("EgressFilterRuleIds")]
         public string[] EgressFilterRuleIds{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulFixStatusRequest : AbstractModel
+    public class DescribeVulFixStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id 传VulId可以不用传FixId
         /// </summary>
-        [JsonProperty("FixId")]
+        [Newtonsoft.Json.JsonProperty("FixId")]
         public ulong? FixId{ get; set; }
 
         /// <summary>
         /// 漏洞id 传FixId可以不用传VulId
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// 主机quuid 和VulId 组合可查 某主机最近一次修复任务详情
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 补丁 id
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public ulong? KbId{ get; set; }
 
 

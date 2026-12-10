@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RationalDrugInfo : AbstractModel
+    public class RationalDrugInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否有风险
         /// </summary>
-        [JsonProperty("Hit")]
+        [Newtonsoft.Json.JsonProperty("Hit")]
         public bool? Hit{ get; set; }
 
         /// <summary>
         /// 药品用量风险
         /// </summary>
-        [JsonProperty("DrugUsages")]
+        [Newtonsoft.Json.JsonProperty("DrugUsages")]
         public RiskInfo[] DrugUsages{ get; set; }
 
         /// <summary>
         /// 重复用药风险
         /// </summary>
-        [JsonProperty("DrugRepeats")]
+        [Newtonsoft.Json.JsonProperty("DrugRepeats")]
         public RiskInfo[] DrugRepeats{ get; set; }
 
         /// <summary>
         /// 用药途径风险
         /// </summary>
-        [JsonProperty("DrugRoutes")]
+        [Newtonsoft.Json.JsonProperty("DrugRoutes")]
         public RiskInfo[] DrugRoutes{ get; set; }
 
         /// <summary>
         /// 特殊人群风险
         /// </summary>
-        [JsonProperty("SpecialPopulations")]
+        [Newtonsoft.Json.JsonProperty("SpecialPopulations")]
         public RiskInfo[] SpecialPopulations{ get; set; }
 
         /// <summary>
         /// 禁忌症风险
         /// </summary>
-        [JsonProperty("DrugTaboos")]
+        [Newtonsoft.Json.JsonProperty("DrugTaboos")]
         public RiskInfo[] DrugTaboos{ get; set; }
 
         /// <summary>
         /// 相互作用风险
         /// </summary>
-        [JsonProperty("DrugInteractions")]
+        [Newtonsoft.Json.JsonProperty("DrugInteractions")]
         public RiskInfo[] DrugInteractions{ get; set; }
 
         /// <summary>
         /// 配伍禁忌风险
         /// </summary>
-        [JsonProperty("DrugIncompatibility")]
+        [Newtonsoft.Json.JsonProperty("DrugIncompatibility")]
         public RiskInfo[] DrugIncompatibility{ get; set; }
 
         /// <summary>
         /// 过敏风险
         /// </summary>
-        [JsonProperty("DrugAllergys")]
+        [Newtonsoft.Json.JsonProperty("DrugAllergys")]
         public RiskInfo[] DrugAllergys{ get; set; }
 
         /// <summary>
         /// 适应症风险
         /// </summary>
-        [JsonProperty("DrugIndications")]
+        [Newtonsoft.Json.JsonProperty("DrugIndications")]
         public RiskInfo[] DrugIndications{ get; set; }
 
         /// <summary>
         /// 异常提醒
         /// </summary>
-        [JsonProperty("Abnormals")]
+        [Newtonsoft.Json.JsonProperty("Abnormals")]
         public Abnormals[] Abnormals{ get; set; }
 
         /// <summary>
         /// 药品列表
         /// </summary>
-        [JsonProperty("DrugList")]
+        [Newtonsoft.Json.JsonProperty("DrugList")]
         public DrugList[] DrugList{ get; set; }
 
 

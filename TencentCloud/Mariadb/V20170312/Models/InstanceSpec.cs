@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceSpec : AbstractModel
+    public class InstanceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备型号
         /// </summary>
-        [JsonProperty("Machine")]
+        [Newtonsoft.Json.JsonProperty("Machine")]
         public string Machine{ get; set; }
 
         /// <summary>
         /// 该机型对应的可售卖规格列表
         /// </summary>
-        [JsonProperty("SpecInfos")]
+        [Newtonsoft.Json.JsonProperty("SpecInfos")]
         public SpecConfigInfo[] SpecInfos{ get; set; }
 
 

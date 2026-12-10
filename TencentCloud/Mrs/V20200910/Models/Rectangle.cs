@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Rectangle : AbstractModel
+    public class Rectangle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// x坐标
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public long? X{ get; set; }
 
         /// <summary>
         /// y坐标
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public long? Y{ get; set; }
 
         /// <summary>
         /// 宽
         /// </summary>
-        [JsonProperty("W")]
+        [Newtonsoft.Json.JsonProperty("W")]
         public long? W{ get; set; }
 
         /// <summary>
         /// 高
         /// </summary>
-        [JsonProperty("H")]
+        [Newtonsoft.Json.JsonProperty("H")]
         public long? H{ get; set; }
 
 

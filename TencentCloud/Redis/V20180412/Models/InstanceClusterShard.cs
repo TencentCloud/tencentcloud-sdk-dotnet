@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceClusterShard : AbstractModel
+    public class InstanceClusterShard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分片节点名称。
         /// </summary>
-        [JsonProperty("ShardName")]
+        [Newtonsoft.Json.JsonProperty("ShardName")]
         public string ShardName{ get; set; }
 
         /// <summary>
         /// 分片节点序号。
         /// </summary>
-        [JsonProperty("ShardId")]
+        [Newtonsoft.Json.JsonProperty("ShardId")]
         public string ShardId{ get; set; }
 
         /// <summary>
@@ -41,43 +39,43 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 0：主节点。
         /// - 1：副本节点。
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public long? Role{ get; set; }
 
         /// <summary>
         /// Key数量。
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public long? Keys{ get; set; }
 
         /// <summary>
         /// Slot信息。
         /// </summary>
-        [JsonProperty("Slots")]
+        [Newtonsoft.Json.JsonProperty("Slots")]
         public string Slots{ get; set; }
 
         /// <summary>
         /// 已使用容量。
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// 容量倾斜率。
         /// </summary>
-        [JsonProperty("StorageSlope")]
+        [Newtonsoft.Json.JsonProperty("StorageSlope")]
         public float? StorageSlope{ get; set; }
 
         /// <summary>
         /// 该字段因拼写不规范问题，建议使用RunId取代。含义：实例运行时节点 ID。
         /// </summary>
-        [JsonProperty("Runid")]
+        [Newtonsoft.Json.JsonProperty("Runid")]
         public string Runid{ get; set; }
 
         /// <summary>
         /// 实例运行时节点 ID。
         /// </summary>
-        [JsonProperty("RunId")]
+        [Newtonsoft.Json.JsonProperty("RunId")]
         public string RunId{ get; set; }
 
         /// <summary>
@@ -85,19 +83,19 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 0：down。
         /// - 1：on。
         /// </summary>
-        [JsonProperty("Connected")]
+        [Newtonsoft.Json.JsonProperty("Connected")]
         public long? Connected{ get; set; }
 
         /// <summary>
         /// 可用区信息。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 节点组 ID。
         /// </summary>
-        [JsonProperty("ReplicasNodeId")]
+        [Newtonsoft.Json.JsonProperty("ReplicasNodeId")]
         public long? ReplicasNodeId{ get; set; }
 
 

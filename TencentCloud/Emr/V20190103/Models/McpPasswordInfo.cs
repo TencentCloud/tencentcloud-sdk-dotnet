@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McpPasswordInfo : AbstractModel
+    public class McpPasswordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>hive是否需要密码</p>
         /// </summary>
-        [JsonProperty("HivePasswordRequired")]
+        [Newtonsoft.Json.JsonProperty("HivePasswordRequired")]
         public bool? HivePasswordRequired{ get; set; }
 
         /// <summary>
         /// <p>trino是否需要密码</p>
         /// </summary>
-        [JsonProperty("TrinoPasswordRequired")]
+        [Newtonsoft.Json.JsonProperty("TrinoPasswordRequired")]
         public bool? TrinoPasswordRequired{ get; set; }
 
 

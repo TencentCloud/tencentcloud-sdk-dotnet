@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationWidgetAction : AbstractModel
+    public class ConversationWidgetAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>动作类型，非枚举类型，用户自定义</p>
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// <p>动作载荷</p>
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// <p>组件 ID</p>
         /// </summary>
-        [JsonProperty("WidgetId")]
+        [Newtonsoft.Json.JsonProperty("WidgetId")]
         public string WidgetId{ get; set; }
 
         /// <summary>
         /// <p>组件运行 ID</p>
         /// </summary>
-        [JsonProperty("WidgetRunId")]
+        [Newtonsoft.Json.JsonProperty("WidgetRunId")]
         public string WidgetRunId{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleEngineSubRule : AbstractModel
+    public class RuleEngineSubRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子规则分支
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Branches")]
+        [Newtonsoft.Json.JsonProperty("Branches")]
         public RuleBranch[] Branches{ get; set; }
 
         /// <summary>
         /// 规则注释。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string[] Description{ get; set; }
 
 

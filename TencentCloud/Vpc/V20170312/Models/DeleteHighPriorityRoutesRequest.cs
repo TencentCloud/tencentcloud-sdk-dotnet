@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteHighPriorityRoutesRequest : AbstractModel
+    public class DeleteHighPriorityRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高优路由表唯一 ID。
         /// </summary>
-        [JsonProperty("HighPriorityRouteTableId")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityRouteTableId")]
         public string HighPriorityRouteTableId{ get; set; }
 
         /// <summary>
         /// 高优路由表条目唯一 ID 列表。
         /// </summary>
-        [JsonProperty("HighPriorityRouteIds")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityRouteIds")]
         public string[] HighPriorityRouteIds{ get; set; }
 
 

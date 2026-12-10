@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserGroupTreeListRequest : AbstractModel
+    public class DescribeUserGroupTreeListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 是否分页
         /// </summary>
-        [JsonProperty("AllPage")]
+        [Newtonsoft.Json.JsonProperty("AllPage")]
         public long? AllPage{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// 每页条数
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 标签过滤条件
         /// </summary>
-        [JsonProperty("TagValueList")]
+        [Newtonsoft.Json.JsonProperty("TagValueList")]
         public ResourceTagValue[] TagValueList{ get; set; }
 
         /// <summary>
         /// 节点集合
         /// </summary>
-        [JsonProperty("Nodes")]
+        [Newtonsoft.Json.JsonProperty("Nodes")]
         public UserGroupTreeNodeDTO[] Nodes{ get; set; }
 
         /// <summary>
         /// 用户组id集合
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public long?[] GroupIds{ get; set; }
 
         /// <summary>
         /// 查询下一个code
         /// </summary>
-        [JsonProperty("QueryNextNode")]
+        [Newtonsoft.Json.JsonProperty("QueryNextNode")]
         public bool? QueryNextNode{ get; set; }
 
         /// <summary>
         /// 父id集合
         /// </summary>
-        [JsonProperty("ParentIds")]
+        [Newtonsoft.Json.JsonProperty("ParentIds")]
         public long?[] ParentIds{ get; set; }
 
         /// <summary>
         /// 是否查询所有节点
         /// </summary>
-        [JsonProperty("QueryAllNode")]
+        [Newtonsoft.Json.JsonProperty("QueryAllNode")]
         public bool? QueryAllNode{ get; set; }
 
         /// <summary>
         /// 过滤组id集合
         /// </summary>
-        [JsonProperty("FilterGroupIds")]
+        [Newtonsoft.Json.JsonProperty("FilterGroupIds")]
         public long?[] FilterGroupIds{ get; set; }
 
         /// <summary>
         /// 模糊搜索关键字
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

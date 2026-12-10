@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotifyAssetConfigItem : AbstractModel
+    public class NotifyAssetConfigItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模块名</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>子模块</p>
         /// </summary>
-        [JsonProperty("SubModule")]
+        [Newtonsoft.Json.JsonProperty("SubModule")]
         public string SubModule{ get; set; }
 
         /// <summary>
         /// <p>资产范围</p><p>枚举值：</p><ul><li>0： 无含义</li><li>1： 全部</li><li>2： 自选</li><li>3： 按标签</li></ul>
         /// </summary>
-        [JsonProperty("AssetRange")]
+        [Newtonsoft.Json.JsonProperty("AssetRange")]
         public long? AssetRange{ get; set; }
 
         /// <summary>
         /// <p>选中的实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>剔除的实例ID</p>
         /// </summary>
-        [JsonProperty("ExcludedInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludedInstanceIds")]
         public string[] ExcludedInstanceIds{ get; set; }
 
         /// <summary>
         /// <p>标签ID</p>
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public long?[] TagIds{ get; set; }
 
         /// <summary>
         /// <p>云标签</p>
         /// </summary>
-        [JsonProperty("CloudTags")]
+        [Newtonsoft.Json.JsonProperty("CloudTags")]
         public string[] CloudTags{ get; set; }
 
         /// <summary>
         /// <p>总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public ulong?[] ProjectIds{ get; set; }
 
 

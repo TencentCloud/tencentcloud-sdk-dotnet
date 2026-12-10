@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetPlaybackTokenRequest : AbstractModel
+    public class GetPlaybackTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>低代码平台的SdkAppId。</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>房间ID。</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// <p>用户ID。</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>token过期时间，单位秒。如果传0则表示不过期</p>
         /// </summary>
-        [JsonProperty("ExpireSeconds")]
+        [Newtonsoft.Json.JsonProperty("ExpireSeconds")]
         public ulong? ExpireSeconds{ get; set; }
 
 

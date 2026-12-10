@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStaticStoreRequest : AbstractModel
+    public class CreateStaticStoreRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 是否启用统一域名
         /// </summary>
-        [JsonProperty("EnableUnion")]
+        [Newtonsoft.Json.JsonProperty("EnableUnion")]
         public bool? EnableUnion{ get; set; }
 
         /// <summary>
         /// 外部存储源。
         /// </summary>
-        [JsonProperty("ExternalStorage")]
+        [Newtonsoft.Json.JsonProperty("ExternalStorage")]
         public ExternalStorage ExternalStorage{ get; set; }
 
 

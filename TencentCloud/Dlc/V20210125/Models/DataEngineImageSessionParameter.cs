@@ -17,106 +17,104 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataEngineImageSessionParameter : AbstractModel
+    public class DataEngineImageSessionParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置id
         /// </summary>
-        [JsonProperty("ParameterId")]
+        [Newtonsoft.Json.JsonProperty("ParameterId")]
         public string ParameterId{ get; set; }
 
         /// <summary>
         /// 小版本镜像ID
         /// </summary>
-        [JsonProperty("ChildImageVersionId")]
+        [Newtonsoft.Json.JsonProperty("ChildImageVersionId")]
         public string ChildImageVersionId{ get; set; }
 
         /// <summary>
         /// 集群类型：SparkSQL/PrestoSQL/SparkBatch
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// 参数key
         /// </summary>
-        [JsonProperty("KeyName")]
+        [Newtonsoft.Json.JsonProperty("KeyName")]
         public string KeyName{ get; set; }
 
         /// <summary>
         /// Key描述信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KeyDescription")]
+        [Newtonsoft.Json.JsonProperty("KeyDescription")]
         public string KeyDescription{ get; set; }
 
         /// <summary>
         /// value类型
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public string ValueType{ get; set; }
 
         /// <summary>
         /// value长度限制
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValueLengthLimit")]
+        [Newtonsoft.Json.JsonProperty("ValueLengthLimit")]
         public string ValueLengthLimit{ get; set; }
 
         /// <summary>
         /// value正则限制
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValueRegexpLimit")]
+        [Newtonsoft.Json.JsonProperty("ValueRegexpLimit")]
         public string ValueRegexpLimit{ get; set; }
 
         /// <summary>
         /// value默认值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValueDefault")]
+        [Newtonsoft.Json.JsonProperty("ValueDefault")]
         public string ValueDefault{ get; set; }
 
         /// <summary>
         /// 是否为公共版本：1：公共；2：私有
         /// </summary>
-        [JsonProperty("IsPublic")]
+        [Newtonsoft.Json.JsonProperty("IsPublic")]
         public ulong? IsPublic{ get; set; }
 
         /// <summary>
         /// 配置类型：1：session配置（默认）；2：common配置；3：cluster配置
         /// </summary>
-        [JsonProperty("ParameterType")]
+        [Newtonsoft.Json.JsonProperty("ParameterType")]
         public ulong? ParameterType{ get; set; }
 
         /// <summary>
         /// 提交方式：User(用户)、BackGround（后台）
         /// </summary>
-        [JsonProperty("SubmitMethod")]
+        [Newtonsoft.Json.JsonProperty("SubmitMethod")]
         public string SubmitMethod{ get; set; }
 
         /// <summary>
         /// 操作者
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 插入时间
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

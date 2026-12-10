@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentKnowledgeFilterTag : AbstractModel
+    public class AgentKnowledgeFilterTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签之间的关系;0:AND, 1:OR
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public ulong? Operator{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public AgentKnowledgeAttrLabel[] Labels{ get; set; }
 
 

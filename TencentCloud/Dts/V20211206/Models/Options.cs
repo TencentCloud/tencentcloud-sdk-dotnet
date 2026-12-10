@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Options : AbstractModel
+    public class Options : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>同步初始化选项，Data(全量数据初始化)、Structure(结构初始化)、Full(全量数据且结构初始化，默认)、None(仅增量)；mongodb链路只支持全量数据初始化或仅增量。</p>
         /// </summary>
-        [JsonProperty("InitType")]
+        [Newtonsoft.Json.JsonProperty("InitType")]
         public string InitType{ get; set; }
 
         /// <summary>
         /// <p>同名表的处理，ReportErrorAfterCheck(前置校验并报错，默认)、ExecuteAfterIgnore(忽略并继续执行)</p>
         /// </summary>
-        [JsonProperty("DealOfExistSameTable")]
+        [Newtonsoft.Json.JsonProperty("DealOfExistSameTable")]
         public string DealOfExistSameTable{ get; set; }
 
         /// <summary>
         /// <p>冲突处理选项，ReportError(报错，默认为该值)、Ignore(忽略)、Cover(覆盖)、ConditionCover(条件覆盖)</p>
         /// </summary>
-        [JsonProperty("ConflictHandleType")]
+        [Newtonsoft.Json.JsonProperty("ConflictHandleType")]
         public string ConflictHandleType{ get; set; }
 
         /// <summary>
         /// <p>是否添加附加列</p>
         /// </summary>
-        [JsonProperty("AddAdditionalColumn")]
+        [Newtonsoft.Json.JsonProperty("AddAdditionalColumn")]
         public bool? AddAdditionalColumn{ get; set; }
 
         /// <summary>
         /// <p>所要同步的DML和DDL的选项，Insert(插入操作)、Update(更新操作)、Delete(删除操作)、DDL(结构同步)， PartialDDL(自定义,和DdlOptions一起配合使用)。注意，这里至少需要包含DML中的一种。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OpTypes")]
+        [Newtonsoft.Json.JsonProperty("OpTypes")]
         public string[] OpTypes{ get; set; }
 
         /// <summary>
         /// <p>冲突处理的详细选项，如条件覆盖中的条件行和条件操作</p>
         /// </summary>
-        [JsonProperty("ConflictHandleOption")]
+        [Newtonsoft.Json.JsonProperty("ConflictHandleOption")]
         public ConflictHandleOption ConflictHandleOption{ get; set; }
 
         /// <summary>
         /// <p>DDL同步选项，具体描述要同步哪些DDL</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DdlOptions")]
+        [Newtonsoft.Json.JsonProperty("DdlOptions")]
         public DdlOption[] DdlOptions{ get; set; }
 
         /// <summary>
         /// <p>kafka同步选项</p>
         /// </summary>
-        [JsonProperty("KafkaOption")]
+        [Newtonsoft.Json.JsonProperty("KafkaOption")]
         public KafkaOption KafkaOption{ get; set; }
 
         /// <summary>
         /// <p>任务限速信息</p>
         /// </summary>
-        [JsonProperty("RateLimitOption")]
+        [Newtonsoft.Json.JsonProperty("RateLimitOption")]
         public RateLimitOption RateLimitOption{ get; set; }
 
         /// <summary>
         /// <p>自动重试的时间窗口设置</p>
         /// </summary>
-        [JsonProperty("AutoRetryTimeRangeMinutes")]
+        [Newtonsoft.Json.JsonProperty("AutoRetryTimeRangeMinutes")]
         public long? AutoRetryTimeRangeMinutes{ get; set; }
 
         /// <summary>
         /// <p>同步到kafka链路指定位点。目前只支持时间格式：2023-12-20T19:24:23+08:00。如果没有指定位点，为空。</p>
         /// </summary>
-        [JsonProperty("StartPosition")]
+        [Newtonsoft.Json.JsonProperty("StartPosition")]
         public string StartPosition{ get; set; }
 
         /// <summary>
         /// <p>同步到kafka链路是否过滤掉begin和commit消息。目前仅mysql2kafka链路支持</p>
         /// </summary>
-        [JsonProperty("FilterBeginCommit")]
+        [Newtonsoft.Json.JsonProperty("FilterBeginCommit")]
         public bool? FilterBeginCommit{ get; set; }
 
         /// <summary>
         /// <p>同步到kafka链路是否过滤掉checkpoint消息。目前仅mysql2kafka链路支持</p>
         /// </summary>
-        [JsonProperty("FilterCheckpoint")]
+        [Newtonsoft.Json.JsonProperty("FilterCheckpoint")]
         public bool? FilterCheckpoint{ get; set; }
 
         /// <summary>
         /// <p>跳过报错的DDL策略</p>
         /// </summary>
-        [JsonProperty("SkipDdlOnError")]
+        [Newtonsoft.Json.JsonProperty("SkipDdlOnError")]
         public SkipDdlOnError SkipDdlOnError{ get; set; }
 
 

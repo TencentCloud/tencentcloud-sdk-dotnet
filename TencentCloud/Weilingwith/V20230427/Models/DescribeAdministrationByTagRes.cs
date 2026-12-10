@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAdministrationByTagRes : AbstractModel
+    public class DescribeAdministrationByTagRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 行政区划列表
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public AdministrationData[] List{ get; set; }
 
 

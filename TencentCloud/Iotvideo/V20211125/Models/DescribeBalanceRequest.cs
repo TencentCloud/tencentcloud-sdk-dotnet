@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBalanceRequest : AbstractModel
+    public class DescribeBalanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账户类型：1-设备接入；2-云存。
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public ulong? AccountType{ get; set; }
 
 

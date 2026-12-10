@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetDetails : AbstractModel
+    public class NetDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量值（byte）
         /// </summary>
-        [JsonProperty("Current")]
+        [Newtonsoft.Json.JsonProperty("Current")]
         public float? Current{ get; set; }
 
         /// <summary>
         /// 时间点，单位：s
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
 

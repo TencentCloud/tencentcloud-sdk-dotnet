@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupInstanceStatus : AbstractModel
+    public class TargetGroupInstanceStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 后端rs的IP
         /// </summary>
-        [JsonProperty("InstanceIp")]
+        [Newtonsoft.Json.JsonProperty("InstanceIp")]
         public string InstanceIp{ get; set; }
 
         /// <summary>
@@ -37,26 +35,26 @@ namespace TencentCloud.Clb.V20180317.Models
         /// ● health：表示健康。
         /// ● unhealth：表示异常。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 网卡ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EniId")]
+        [Newtonsoft.Json.JsonProperty("EniId")]
         public string EniId{ get; set; }
 
 

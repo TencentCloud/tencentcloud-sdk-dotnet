@@ -17,210 +17,208 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDataEngineRequest : AbstractModel
+    public class CreateDataEngineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎类型spark/presto
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// 虚拟集群名称
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// 集群类型 spark_private/presto_private/presto_cu/spark_cu
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 计费模式 0=共享模式 1=按量计费 2=包年包月
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// 是否自动启动集群
         /// </summary>
-        [JsonProperty("AutoResume")]
+        [Newtonsoft.Json.JsonProperty("AutoResume")]
         public bool? AutoResume{ get; set; }
 
         /// <summary>
         /// 最小资源
         /// </summary>
-        [JsonProperty("MinClusters")]
+        [Newtonsoft.Json.JsonProperty("MinClusters")]
         public long? MinClusters{ get; set; }
 
         /// <summary>
         /// 最大资源
         /// </summary>
-        [JsonProperty("MaxClusters")]
+        [Newtonsoft.Json.JsonProperty("MaxClusters")]
         public long? MaxClusters{ get; set; }
 
         /// <summary>
         /// 是否为默认虚拟集群
         /// </summary>
-        [JsonProperty("DefaultDataEngine")]
+        [Newtonsoft.Json.JsonProperty("DefaultDataEngine")]
         [System.Obsolete]
         public bool? DefaultDataEngine{ get; set; }
 
         /// <summary>
         /// VPC网段
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 描述信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 集群规模
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 计费类型，后付费：0，预付费：1。当前只支持后付费，不填默认为后付费。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 资源使用时长，后付费：固定填1，预付费：最少填1，代表购买资源一个月，最长不超过120。默认1
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// 资源使用时长的单位，后付费：h，预付费：m。默认为h
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 资源的自动续费标志。后付费无需续费，固定填0；预付费下：0表示手动续费、1代表自动续费、2代表不续费，在0下如果是大客户，会自动帮大客户续费。默认为0
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public long? AutoRenew{ get; set; }
 
         /// <summary>
         /// 创建资源的时候需要绑定的标签信息
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 是否自定挂起集群：false（默认）：不自动挂起、true：自动挂起
         /// </summary>
-        [JsonProperty("AutoSuspend")]
+        [Newtonsoft.Json.JsonProperty("AutoSuspend")]
         public bool? AutoSuspend{ get; set; }
 
         /// <summary>
         /// 定时启停集群策略：0（默认）：关闭定时策略、1：开启定时策略（注：定时启停策略与自动挂起策略互斥）
         /// </summary>
-        [JsonProperty("CrontabResumeSuspend")]
+        [Newtonsoft.Json.JsonProperty("CrontabResumeSuspend")]
         public long? CrontabResumeSuspend{ get; set; }
 
         /// <summary>
         /// 定时启停策略，复杂类型：包含启停时间、挂起集群策略
         /// </summary>
-        [JsonProperty("CrontabResumeSuspendStrategy")]
+        [Newtonsoft.Json.JsonProperty("CrontabResumeSuspendStrategy")]
         public CrontabResumeSuspendStrategy CrontabResumeSuspendStrategy{ get; set; }
 
         /// <summary>
         /// 引擎执行任务类型，有效值：SQL/BATCH，标准引擎默认为BATCH
         /// </summary>
-        [JsonProperty("EngineExecType")]
+        [Newtonsoft.Json.JsonProperty("EngineExecType")]
         public string EngineExecType{ get; set; }
 
         /// <summary>
         /// 单个集群最大并发任务数，默认5
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public long? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// 可容忍的排队时间，默认0。当任务排队的时间超过可容忍的时间时可能会触发扩容。如果该参数为0，则表示一旦有任务排队就可能立即触发扩容。
         /// </summary>
-        [JsonProperty("TolerableQueueTime")]
+        [Newtonsoft.Json.JsonProperty("TolerableQueueTime")]
         public long? TolerableQueueTime{ get; set; }
 
         /// <summary>
         /// 集群自动挂起时间，默认10分钟
         /// </summary>
-        [JsonProperty("AutoSuspendTime")]
+        [Newtonsoft.Json.JsonProperty("AutoSuspendTime")]
         public long? AutoSuspendTime{ get; set; }
 
         /// <summary>
         /// 资源类型。Standard_CU：标准型；Memory_CU：内存型
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 集群高级配置
         /// </summary>
-        [JsonProperty("DataEngineConfigPairs")]
+        [Newtonsoft.Json.JsonProperty("DataEngineConfigPairs")]
         public DataEngineConfigPair[] DataEngineConfigPairs{ get; set; }
 
         /// <summary>
         /// 集群镜像版本名字。如SuperSQL-P 1.1;SuperSQL-S 3.2等,不传，默认创建最新镜像版本的集群
         /// </summary>
-        [JsonProperty("ImageVersionName")]
+        [Newtonsoft.Json.JsonProperty("ImageVersionName")]
         public string ImageVersionName{ get; set; }
 
         /// <summary>
         /// 主集群名称，创建容灾集群时指定
         /// </summary>
-        [JsonProperty("MainClusterName")]
+        [Newtonsoft.Json.JsonProperty("MainClusterName")]
         public string MainClusterName{ get; set; }
 
         /// <summary>
         /// spark jar 包年包月集群是否开启弹性
         /// </summary>
-        [JsonProperty("ElasticSwitch")]
+        [Newtonsoft.Json.JsonProperty("ElasticSwitch")]
         public bool? ElasticSwitch{ get; set; }
 
         /// <summary>
         /// spark jar 包年包月集群弹性上限
         /// </summary>
-        [JsonProperty("ElasticLimit")]
+        [Newtonsoft.Json.JsonProperty("ElasticLimit")]
         public long? ElasticLimit{ get; set; }
 
         /// <summary>
         /// spark作业集群session资源配置模板
         /// </summary>
-        [JsonProperty("SessionResourceTemplate")]
+        [Newtonsoft.Json.JsonProperty("SessionResourceTemplate")]
         public SessionResourceTemplate SessionResourceTemplate{ get; set; }
 
         /// <summary>
         /// 自动授权
         /// </summary>
-        [JsonProperty("AutoAuthorization")]
+        [Newtonsoft.Json.JsonProperty("AutoAuthorization")]
         public bool? AutoAuthorization{ get; set; }
 
         /// <summary>
         /// 引擎网络ID
         /// </summary>
-        [JsonProperty("EngineNetworkId")]
+        [Newtonsoft.Json.JsonProperty("EngineNetworkId")]
         public string EngineNetworkId{ get; set; }
 
         /// <summary>
         /// 引擎世代，SuperSQL：代表supersql引擎，Native：代表标准引擎。默认值为SuperSQL
         /// </summary>
-        [JsonProperty("EngineGeneration")]
+        [Newtonsoft.Json.JsonProperty("EngineGeneration")]
         public string EngineGeneration{ get; set; }
 
 

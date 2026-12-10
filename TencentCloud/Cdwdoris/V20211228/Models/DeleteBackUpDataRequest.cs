@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBackUpDataRequest : AbstractModel
+    public class DeleteBackUpDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("BackUpJobId")]
+        [Newtonsoft.Json.JsonProperty("BackUpJobId")]
         public long? BackUpJobId{ get; set; }
 
         /// <summary>
         /// 是否删除所有实例
         /// </summary>
-        [JsonProperty("IsDeleteAll")]
+        [Newtonsoft.Json.JsonProperty("IsDeleteAll")]
         public bool? IsDeleteAll{ get; set; }
 
         /// <summary>
         /// true代表恢复删除隔离中的job 默认false就是删除
         /// </summary>
-        [JsonProperty("IsRecover")]
+        [Newtonsoft.Json.JsonProperty("IsRecover")]
         public bool? IsRecover{ get; set; }
 
 

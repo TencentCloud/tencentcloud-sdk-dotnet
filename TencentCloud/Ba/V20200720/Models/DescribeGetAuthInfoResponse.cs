@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ba.V20200720.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGetAuthInfoResponse : AbstractModel
+    public class DescribeGetAuthInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实名认证状态：0未实名，1已实名
         /// </summary>
-        [JsonProperty("IsTenPayMasked")]
+        [Newtonsoft.Json.JsonProperty("IsTenPayMasked")]
         public string IsTenPayMasked{ get; set; }
 
         /// <summary>
         /// 实名认证类型：0个人，1企业
         /// </summary>
-        [JsonProperty("IsAuthenticated")]
+        [Newtonsoft.Json.JsonProperty("IsAuthenticated")]
         public string IsAuthenticated{ get; set; }
 
         /// <summary>
         /// 认证类型，个人0，企业1
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Ba.V20200720.Models
         /// 
         /// 其余为普通的用户
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCasterEmergencyStatusResponse : AbstractModel
+    public class DescribeCasterEmergencyStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1. 备播状态
         /// 2. 备播切换正常直播中，在配置了延播时长时出现
         /// </summary>
-        [JsonProperty("EmergencyStatus")]
+        [Newtonsoft.Json.JsonProperty("EmergencyStatus")]
         public long? EmergencyStatus{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

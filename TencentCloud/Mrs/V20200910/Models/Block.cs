@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Block : AbstractModel
+    public class Block : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 诊断信息
         /// </summary>
-        [JsonProperty("Check")]
+        [Newtonsoft.Json.JsonProperty("Check")]
         public Check[] Check{ get; set; }
 
         /// <summary>
         /// 病理报告
         /// </summary>
-        [JsonProperty("Pathology")]
+        [Newtonsoft.Json.JsonProperty("Pathology")]
         public PathologyReport[] Pathology{ get; set; }
 
         /// <summary>
         /// 医学资料
         /// </summary>
-        [JsonProperty("MedDoc")]
+        [Newtonsoft.Json.JsonProperty("MedDoc")]
         public MedDoc[] MedDoc{ get; set; }
 
         /// <summary>
         /// 诊断证明
         /// </summary>
-        [JsonProperty("DiagCert")]
+        [Newtonsoft.Json.JsonProperty("DiagCert")]
         public DiagCert[] DiagCert{ get; set; }
 
         /// <summary>
         /// 病案首页
         /// </summary>
-        [JsonProperty("FirstPage")]
+        [Newtonsoft.Json.JsonProperty("FirstPage")]
         public FirstPage[] FirstPage{ get; set; }
 
         /// <summary>
         /// 检验报告
         /// </summary>
-        [JsonProperty("Indicator")]
+        [Newtonsoft.Json.JsonProperty("Indicator")]
         public Indicator[] Indicator{ get; set; }
 
         /// <summary>
         /// 门诊病历信息
         /// </summary>
-        [JsonProperty("MedicalRecordInfo")]
+        [Newtonsoft.Json.JsonProperty("MedicalRecordInfo")]
         public MedicalRecordInfo[] MedicalRecordInfo{ get; set; }
 
         /// <summary>
         /// 出入院信息
         /// </summary>
-        [JsonProperty("Hospitalization")]
+        [Newtonsoft.Json.JsonProperty("Hospitalization")]
         public Hospitalization[] Hospitalization{ get; set; }
 
         /// <summary>
         /// 手术记录
         /// </summary>
-        [JsonProperty("Surgery")]
+        [Newtonsoft.Json.JsonProperty("Surgery")]
         public Surgery[] Surgery{ get; set; }
 
         /// <summary>
         /// 处方单
         /// </summary>
-        [JsonProperty("Prescription")]
+        [Newtonsoft.Json.JsonProperty("Prescription")]
         public Prescription[] Prescription{ get; set; }
 
         /// <summary>
         /// 免疫接种证明
         /// </summary>
-        [JsonProperty("VaccineCertificate")]
+        [Newtonsoft.Json.JsonProperty("VaccineCertificate")]
         public VaccineCertificate[] VaccineCertificate{ get; set; }
 
         /// <summary>
         /// 心电图
         /// </summary>
-        [JsonProperty("Electrocardiogram")]
+        [Newtonsoft.Json.JsonProperty("Electrocardiogram")]
         public Electrocardiogram[] Electrocardiogram{ get; set; }
 
         /// <summary>
         /// 病理报告v2
         /// </summary>
-        [JsonProperty("PathologyV2")]
+        [Newtonsoft.Json.JsonProperty("PathologyV2")]
         public PathologyV2[] PathologyV2{ get; set; }
 
         /// <summary>
         /// 内窥镜报告
         /// </summary>
-        [JsonProperty("Endoscopy")]
+        [Newtonsoft.Json.JsonProperty("Endoscopy")]
         public Endoscopy[] Endoscopy{ get; set; }
 
         /// <summary>
         /// C14检验报告
         /// </summary>
-        [JsonProperty("C14")]
+        [Newtonsoft.Json.JsonProperty("C14")]
         public Indicator[] C14{ get; set; }
 
         /// <summary>
         /// 体检结论
         /// </summary>
-        [JsonProperty("Exame")]
+        [Newtonsoft.Json.JsonProperty("Exame")]
         public Exame[] Exame{ get; set; }
 
         /// <summary>
         /// 出入院结构体
         /// </summary>
-        [JsonProperty("MedDocV2")]
+        [Newtonsoft.Json.JsonProperty("MedDocV2")]
         public DischargeInfoBlock[] MedDocV2{ get; set; }
 
         /// <summary>
         /// 检验报告v3
         /// </summary>
-        [JsonProperty("IndicatorV3")]
+        [Newtonsoft.Json.JsonProperty("IndicatorV3")]
         public IndicatorV3[] IndicatorV3{ get; set; }
 
         /// <summary>
         /// 孕产报告
         /// </summary>
-        [JsonProperty("Maternity")]
+        [Newtonsoft.Json.JsonProperty("Maternity")]
         public Maternity[] Maternity{ get; set; }
 
         /// <summary>
         /// 时间轴
         /// </summary>
-        [JsonProperty("Timeline")]
+        [Newtonsoft.Json.JsonProperty("Timeline")]
         public TimelineInformation[] Timeline{ get; set; }
 
         /// <summary>
         /// 核酸报告结论
         /// </summary>
-        [JsonProperty("Covid")]
+        [Newtonsoft.Json.JsonProperty("Covid")]
         public CovidItemsInfo[] Covid{ get; set; }
 
         /// <summary>
         /// 眼科报告结构体
         /// </summary>
-        [JsonProperty("Eye")]
+        [Newtonsoft.Json.JsonProperty("Eye")]
         public EyeItemsInfo[] Eye{ get; set; }
 
         /// <summary>
         /// 出生证明结构化信息
         /// </summary>
-        [JsonProperty("BirthCert")]
+        [Newtonsoft.Json.JsonProperty("BirthCert")]
         public BirthCert[] BirthCert{ get; set; }
 
         /// <summary>
         /// 文本类型列表
         /// </summary>
-        [JsonProperty("TextTypeListBlocks")]
+        [Newtonsoft.Json.JsonProperty("TextTypeListBlocks")]
         public TextTypeListBlock[] TextTypeListBlocks{ get; set; }
 
         /// <summary>
         /// 体检报告信息
         /// </summary>
-        [JsonProperty("PhysicalExamination")]
+        [Newtonsoft.Json.JsonProperty("PhysicalExamination")]
         public PhysicalExaminationV1 PhysicalExamination{ get; set; }
 
         /// <summary>
         /// 内窥镜报告V2
         /// </summary>
-        [JsonProperty("EndoscopyV2")]
+        [Newtonsoft.Json.JsonProperty("EndoscopyV2")]
         public Check[] EndoscopyV2{ get; set; }
 
 

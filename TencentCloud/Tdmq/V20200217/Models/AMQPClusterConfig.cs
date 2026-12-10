@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AMQPClusterConfig : AbstractModel
+    public class AMQPClusterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 单Vhost TPS上限
         /// </summary>
-        [JsonProperty("MaxTpsPerVHost")]
+        [Newtonsoft.Json.JsonProperty("MaxTpsPerVHost")]
         public ulong? MaxTpsPerVHost{ get; set; }
 
         /// <summary>
         /// 单Vhost客户端连接数上限
         /// </summary>
-        [JsonProperty("MaxConnNumPerVHost")]
+        [Newtonsoft.Json.JsonProperty("MaxConnNumPerVHost")]
         public ulong? MaxConnNumPerVHost{ get; set; }
 
         /// <summary>
         /// 最大Vhost数量
         /// </summary>
-        [JsonProperty("MaxVHostNum")]
+        [Newtonsoft.Json.JsonProperty("MaxVHostNum")]
         public ulong? MaxVHostNum{ get; set; }
 
         /// <summary>
         /// 最大exchange数量
         /// </summary>
-        [JsonProperty("MaxExchangeNum")]
+        [Newtonsoft.Json.JsonProperty("MaxExchangeNum")]
         public ulong? MaxExchangeNum{ get; set; }
 
         /// <summary>
         /// 最大Queue数量
         /// </summary>
-        [JsonProperty("MaxQueueNum")]
+        [Newtonsoft.Json.JsonProperty("MaxQueueNum")]
         public ulong? MaxQueueNum{ get; set; }
 
         /// <summary>
         /// 消息最大保留时间，以毫秒为单位
         /// </summary>
-        [JsonProperty("MaxRetentionTime")]
+        [Newtonsoft.Json.JsonProperty("MaxRetentionTime")]
         public ulong? MaxRetentionTime{ get; set; }
 
         /// <summary>
         /// 已使用Vhost数量
         /// </summary>
-        [JsonProperty("UsedVHostNum")]
+        [Newtonsoft.Json.JsonProperty("UsedVHostNum")]
         public ulong? UsedVHostNum{ get; set; }
 
         /// <summary>
         /// 已使用exchange数量
         /// </summary>
-        [JsonProperty("UsedExchangeNum")]
+        [Newtonsoft.Json.JsonProperty("UsedExchangeNum")]
         public ulong? UsedExchangeNum{ get; set; }
 
         /// <summary>
         /// 已使用queue数量
         /// </summary>
-        [JsonProperty("UsedQueueNum")]
+        [Newtonsoft.Json.JsonProperty("UsedQueueNum")]
         public ulong? UsedQueueNum{ get; set; }
 
 

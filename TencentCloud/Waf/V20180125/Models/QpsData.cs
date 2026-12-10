@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QpsData : AbstractModel
+    public class QpsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>弹性qps默认值</p>
         /// </summary>
-        [JsonProperty("ElasticBillingDefault")]
+        [Newtonsoft.Json.JsonProperty("ElasticBillingDefault")]
         public ulong? ElasticBillingDefault{ get; set; }
 
         /// <summary>
         /// <p>弹性qps最小值</p>
         /// </summary>
-        [JsonProperty("ElasticBillingMin")]
+        [Newtonsoft.Json.JsonProperty("ElasticBillingMin")]
         public ulong? ElasticBillingMin{ get; set; }
 
         /// <summary>
         /// <p>弹性qps最大值</p>
         /// </summary>
-        [JsonProperty("ElasticBillingMax")]
+        [Newtonsoft.Json.JsonProperty("ElasticBillingMax")]
         public ulong? ElasticBillingMax{ get; set; }
 
         /// <summary>
         /// <p>业务扩展包最大qps</p>
         /// </summary>
-        [JsonProperty("QPSExtendMax")]
+        [Newtonsoft.Json.JsonProperty("QPSExtendMax")]
         public ulong? QPSExtendMax{ get; set; }
 
         /// <summary>
         /// <p>境外业务扩展包最大qps</p>
         /// </summary>
-        [JsonProperty("QPSExtendIntlMax")]
+        [Newtonsoft.Json.JsonProperty("QPSExtendIntlMax")]
         public ulong? QPSExtendIntlMax{ get; set; }
 
         /// <summary>
         /// <p>预付费/后付费QPS扩容比</p>
         /// </summary>
-        [JsonProperty("ElasticPrepaidRatio")]
+        [Newtonsoft.Json.JsonProperty("ElasticPrepaidRatio")]
         public float? ElasticPrepaidRatio{ get; set; }
 
 

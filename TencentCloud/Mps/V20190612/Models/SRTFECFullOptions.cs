@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SRTFECFullOptions : AbstractModel
+    public class SRTFECFullOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启 FEC
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// FEC 数据包 Layout 列数量. 取值范围>0
         /// </summary>
-        [JsonProperty("Cols")]
+        [Newtonsoft.Json.JsonProperty("Cols")]
         public long? Cols{ get; set; }
 
         /// <summary>
         /// FEC 数据包 Layout 行数量. 取值范围 >=2 或者 <=-2
         /// </summary>
-        [JsonProperty("Rows")]
+        [Newtonsoft.Json.JsonProperty("Rows")]
         public long? Rows{ get; set; }
 
         /// <summary>
         /// FEC 开启的情况下，ARQ的策略。取值 "always", "onreq", "never"
         /// </summary>
-        [JsonProperty("ARQ")]
+        [Newtonsoft.Json.JsonProperty("ARQ")]
         public string ARQ{ get; set; }
 
         /// <summary>
         /// FEC 数据包 Layout 组织形式，取值 "even", "staircase" 
         /// </summary>
-        [JsonProperty("Layout")]
+        [Newtonsoft.Json.JsonProperty("Layout")]
         public string Layout{ get; set; }
 
 

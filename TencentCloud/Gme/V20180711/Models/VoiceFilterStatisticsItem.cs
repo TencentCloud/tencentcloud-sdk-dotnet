@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceFilterStatisticsItem : AbstractModel
+    public class VoiceFilterStatisticsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 语音过滤总时长，单位为min
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
 

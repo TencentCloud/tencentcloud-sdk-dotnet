@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCallDetailInfoRequest : AbstractModel
+    public class DescribeCallDetailInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通话 ID（唯一标识一次通话）： SdkAppId_RoomId（房间号）_ CreateTime（房间创建时间，unix时间戳，单位为s）例：1400xxxxxx_218695_1590065777。通过 DescribeRoomInfo（查询历史房间列表）接口获取（[查询历史房间列表](https://cloud.tencent.com/document/product/647/44050)）。
         /// </summary>
-        [JsonProperty("CommId")]
+        [Newtonsoft.Json.JsonProperty("CommId")]
         public string CommId{ get; set; }
 
         /// <summary>
         /// 查询开始时间，本地unix时间戳，单位为秒（如：1590065777），
         /// 注意：支持查询14天内的数据。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 查询结束时间，本地unix时间戳，单位为秒（如：1590065877）
         /// 注意：查询起止时间需小于1小时，超过则返回null，即与StartTime间隔时间不超过1小时。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// 用户SdkAppId（如：1400xxxxxx）。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 需查询的用户数组，默认不填返回6个用户。
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
@@ -76,14 +74,14 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// rtt：SDK到云端的往返延时；单位: ms
         /// bigvRecFps: 云端送达帧率；
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public string[] DataType{ get; set; }
 
         /// <summary>
         /// 当前页数，默认为0，
         /// 注意：PageNumber和PageSize 其中一个不填均默认返回6条数据。
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
@@ -92,7 +90,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 注意：DataType不为null，UserIds长度不能超过6，PageSize最大值不超过6；
         /// DataType 为null，UserIds长度不超过100，PageSize最大不超过100。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

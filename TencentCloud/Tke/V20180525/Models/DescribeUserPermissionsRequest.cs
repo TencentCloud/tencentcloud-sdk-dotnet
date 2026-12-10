@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserPermissionsRequest : AbstractModel
+    public class DescribeUserPermissionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要查询的用户的唯一标识符（支持子账号 UIN和角色UIN）
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public string TargetUin{ get; set; }
 
 

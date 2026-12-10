@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIOptimizerStatus : AbstractModel
+    public class AIOptimizerStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>状态。closing-关闭中，closed-关闭，opening-开启中，training-训练中，trained-训练完成，train_failed-训练失败。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>开启时间</p>
         /// </summary>
-        [JsonProperty("OpenTime")]
+        [Newtonsoft.Json.JsonProperty("OpenTime")]
         public string OpenTime{ get; set; }
 
         /// <summary>
         /// <p>训练进度</p>
         /// </summary>
-        [JsonProperty("TrainingProgress")]
+        [Newtonsoft.Json.JsonProperty("TrainingProgress")]
         public long? TrainingProgress{ get; set; }
 
 

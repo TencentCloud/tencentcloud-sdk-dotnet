@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillScanTaskItem : AbstractModel
+    public class SkillScanTaskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 上传时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// Skill 名称
         /// </summary>
-        [JsonProperty("SkillName")]
+        [Newtonsoft.Json.JsonProperty("SkillName")]
         public string SkillName{ get; set; }
 
         /// <summary>
         /// 消耗次数（总消耗次数）
         /// </summary>
-        [JsonProperty("DeductCount")]
+        [Newtonsoft.Json.JsonProperty("DeductCount")]
         public long? DeductCount{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserClbWafRegionsResponse : AbstractModel
+    public class DescribeUserClbWafRegionsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域（标准的ap-格式）列表
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string[] Data{ get; set; }
 
         /// <summary>
         /// 包含详细属性的地域信息
         /// </summary>
-        [JsonProperty("RichDatas")]
+        [Newtonsoft.Json.JsonProperty("RichDatas")]
         public ClbWafRegionItem[] RichDatas{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

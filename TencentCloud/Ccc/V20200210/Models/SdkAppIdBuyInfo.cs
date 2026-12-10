@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SdkAppIdBuyInfo : AbstractModel
+    public class SdkAppIdBuyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 座席购买数（还在有效期内）
         /// </summary>
-        [JsonProperty("StaffBuyNum")]
+        [Newtonsoft.Json.JsonProperty("StaffBuyNum")]
         public long? StaffBuyNum{ get; set; }
 
         /// <summary>
         /// 座席购买列表 （还在有效期内）
         /// </summary>
-        [JsonProperty("StaffBuyList")]
+        [Newtonsoft.Json.JsonProperty("StaffBuyList")]
         public StaffBuyInfo[] StaffBuyList{ get; set; }
 
         /// <summary>
         /// 号码购买列表
         /// </summary>
-        [JsonProperty("PhoneNumBuyList")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumBuyList")]
         public PhoneNumBuyInfo[] PhoneNumBuyList{ get; set; }
 
         /// <summary>
         /// 办公电话购买数（还在有效期内）
         /// </summary>
-        [JsonProperty("SipBuyNum")]
+        [Newtonsoft.Json.JsonProperty("SipBuyNum")]
         public long? SipBuyNum{ get; set; }
 
 

@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L2Tag : AbstractModel
+    public class L2Tag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 二级标签名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 从属于此二级标签的三级标签数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("L3TagSet")]
+        [Newtonsoft.Json.JsonProperty("L3TagSet")]
         public L3Tag[] L3TagSet{ get; set; }
 
         /// <summary>
         /// 二级标签出现信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppearIndexPairSet")]
+        [Newtonsoft.Json.JsonProperty("AppearIndexPairSet")]
         public AppearIndexPair[] AppearIndexPairSet{ get; set; }
 
         /// <summary>
         /// 二级标签首次出现信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstAppear")]
+        [Newtonsoft.Json.JsonProperty("FirstAppear")]
         public long? FirstAppear{ get; set; }
 
 

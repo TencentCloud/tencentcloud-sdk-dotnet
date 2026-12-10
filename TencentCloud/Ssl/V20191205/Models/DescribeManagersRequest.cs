@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeManagersRequest : AbstractModel
+    public class DescribeManagersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公司ID,可以从DescribeCompanies接口获取
         /// </summary>
-        [JsonProperty("CompanyId")]
+        [Newtonsoft.Json.JsonProperty("CompanyId")]
         public long? CompanyId{ get; set; }
 
         /// <summary>
         /// 分页偏移量，如果不传默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页每页数量，如果不传默认值为10，最大值为1000
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 管理人姓名（将废弃），请使用SearchKey
         /// </summary>
-        [JsonProperty("ManagerName")]
+        [Newtonsoft.Json.JsonProperty("ManagerName")]
         public string ManagerName{ get; set; }
 
         /// <summary>
         /// 模糊查询管理人邮箱（将废弃），请使用SearchKey
         /// </summary>
-        [JsonProperty("ManagerMail")]
+        [Newtonsoft.Json.JsonProperty("ManagerMail")]
         public string ManagerMail{ get; set; }
 
         /// <summary>
@@ -64,13 +62,13 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// 'expiring'  即将过期
         /// 'expired' 已过期
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 根据这样的格式:管理人姓|管理人名|邮箱|部门 ,进行精准匹配
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
 

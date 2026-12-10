@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseStudioProductRequest : AbstractModel
+    public class ReleaseStudioProductRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 产品DevStatus
         /// </summary>
-        [JsonProperty("DevStatus")]
+        [Newtonsoft.Json.JsonProperty("DevStatus")]
         public string DevStatus{ get; set; }
 
 

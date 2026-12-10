@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CasterDisplayInfo : AbstractModel
+    public class CasterDisplayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,35 +27,35 @@ namespace TencentCloud.Live.V20180801.Models
         /// 如果使用自定义布局，为自定义布局下标。
         /// 如果使用单输入布局，如使用输入1，则LayoutIndexType=1， 且LayoutIndex=1，以此类推。
         /// </summary>
-        [JsonProperty("LayoutIndex")]
+        [Newtonsoft.Json.JsonProperty("LayoutIndex")]
         public ulong? LayoutIndex{ get; set; }
 
         /// <summary>
         /// 使用的水印Index列表。
         /// 注：当作为入参使用时，列表中的水印Index需要已经存在。
         /// </summary>
-        [JsonProperty("MarkPicIndexList")]
+        [Newtonsoft.Json.JsonProperty("MarkPicIndexList")]
         public ulong?[] MarkPicIndexList{ get; set; }
 
         /// <summary>
         /// 使用的文字水印Index列表。
         /// 注：作为入参使用时，列表中的Index需要已经存在。
         /// </summary>
-        [JsonProperty("MarkWordIndexList")]
+        [Newtonsoft.Json.JsonProperty("MarkWordIndexList")]
         public ulong?[] MarkWordIndexList{ get; set; }
 
         /// <summary>
         /// 使用的转场类型。
         /// 注：支持的转场类型可通过DescribeCasterTransitionTypes接口获取。
         /// </summary>
-        [JsonProperty("TransitionType")]
+        [Newtonsoft.Json.JsonProperty("TransitionType")]
         public string TransitionType{ get; set; }
 
         /// <summary>
         /// 使用的音频输入Index列表。
         /// 注：当该字段非空时，表示使用布局中对应的输入源的视频，AudioIndexList中对应的输入源的音频。且这些输入源需已存在。
         /// </summary>
-        [JsonProperty("AudioIndexList")]
+        [Newtonsoft.Json.JsonProperty("AudioIndexList")]
         public ulong?[] AudioIndexList{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0代表不从头播放
         /// 1代表从头播放
         /// </summary>
-        [JsonProperty("InputStartType")]
+        [Newtonsoft.Json.JsonProperty("InputStartType")]
         public long? InputStartType{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0:默认类型，代表普通布局
         /// 1:单输入类型，代表单输入布局
         /// </summary>
-        [JsonProperty("LayoutIndexType")]
+        [Newtonsoft.Json.JsonProperty("LayoutIndexType")]
         public long? LayoutIndexType{ get; set; }
 
 

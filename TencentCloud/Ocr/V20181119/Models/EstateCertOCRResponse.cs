@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EstateCertOCRResponse : AbstractModel
+    public class EstateCertOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权利人
         /// </summary>
-        [JsonProperty("Obligee")]
+        [Newtonsoft.Json.JsonProperty("Obligee")]
         public string Obligee{ get; set; }
 
         /// <summary>
         /// 共有情况
         /// </summary>
-        [JsonProperty("Ownership")]
+        [Newtonsoft.Json.JsonProperty("Ownership")]
         public string Ownership{ get; set; }
 
         /// <summary>
         /// 坐落
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// 不动产单元号
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 权利类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 权利性质
         /// </summary>
-        [JsonProperty("Property")]
+        [Newtonsoft.Json.JsonProperty("Property")]
         public string Property{ get; set; }
 
         /// <summary>
         /// 用途
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public string Usage{ get; set; }
 
         /// <summary>
         /// 面积
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 使用期限
         /// </summary>
-        [JsonProperty("Term")]
+        [Newtonsoft.Json.JsonProperty("Term")]
         public string Term{ get; set; }
 
         /// <summary>
         /// 权利其他状况，多行会用换行符\n连接。
         /// </summary>
-        [JsonProperty("Other")]
+        [Newtonsoft.Json.JsonProperty("Other")]
         public string Other{ get; set; }
 
         /// <summary>
         /// 图片旋转角度
         /// </summary>
-        [JsonProperty("Angle")]
+        [Newtonsoft.Json.JsonProperty("Angle")]
         public float? Angle{ get; set; }
 
         /// <summary>
         /// 不动产权号
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

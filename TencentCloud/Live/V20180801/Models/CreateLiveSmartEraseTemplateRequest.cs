@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveSmartEraseTemplateRequest : AbstractModel
+    public class CreateLiveSmartEraseTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模板名称。长度上限：100字节。</p>
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// <p>擦除类型，如&quot;illegal audio|illegal image|logo|privacy protection 。</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>描述信息。<br>长度上限：1024字节。<br>仅支持中文、英文、数字、_、-。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>关联的审核模板id, 表audio_conf 。</p><p>取值为DescribeAuditTemplates接口返回的AuditTemplates里面的TemplateId字段</p>
         /// </summary>
-        [JsonProperty("AuditConfId")]
+        [Newtonsoft.Json.JsonProperty("AuditConfId")]
         public ulong? AuditConfId{ get; set; }
 
         /// <summary>
         /// <p>天御图片审核策略BizType  Image 。</p><p>取值为DescribeAuditTemplates返回的SceneInfos下BizInfos里面的对应的StrategyType为&quot;Image&quot;的BizType值</p>
         /// </summary>
-        [JsonProperty("ImageBizType")]
+        [Newtonsoft.Json.JsonProperty("ImageBizType")]
         public string ImageBizType{ get; set; }
 
         /// <summary>
         /// <p>天御音频审核策略BizType  ShortAudio 。</p><p>取值为DescribeAuditTemplates返回的SceneInfos下BizInfos里面的对应的StrategyType为&quot;ShortAudio&quot;的BizType值</p>
         /// </summary>
-        [JsonProperty("AudioBizType")]
+        [Newtonsoft.Json.JsonProperty("AudioBizType")]
         public string AudioBizType{ get; set; }
 
         /// <summary>
         /// <p>天御音频文本审核策略BizType  ShortAudio 。</p><p>取值为DescribeAuditTemplates返回的SceneInfos下BizInfos里面的对应的StrategyType为&quot;Text&quot;的BizType值</p>
         /// </summary>
-        [JsonProperty("AudioTextBizType")]
+        [Newtonsoft.Json.JsonProperty("AudioTextBizType")]
         public string AudioTextBizType{ get; set; }
 
         /// <summary>
         /// <p>展示模式，取值 1:延时稳态展示; 3.实时动态展示。默认1 。</p>
         /// </summary>
-        [JsonProperty("DisplayMode")]
+        [Newtonsoft.Json.JsonProperty("DisplayMode")]
         public long? DisplayMode{ get; set; }
 
         /// <summary>
         /// <p>字幕延迟展示时间,单位毫秒。默认10000。</p>
         /// </summary>
-        [JsonProperty("DisplayDelayTime")]
+        [Newtonsoft.Json.JsonProperty("DisplayDelayTime")]
         public long? DisplayDelayTime{ get; set; }
 
         /// <summary>
         /// <p>隐私保护可选的类型名，包括人脸模糊、车牌模糊</p><p>枚举值：</p><ul><li>blur face： 人脸模糊</li><li>blur license plate： 车牌模糊</li><li>blur face|blur license plate： 复选</li></ul>
         /// </summary>
-        [JsonProperty("PrivacyProtection")]
+        [Newtonsoft.Json.JsonProperty("PrivacyProtection")]
         public string PrivacyProtection{ get; set; }
 
         /// <summary>
         /// <p>音频处理可选项：静音擦除、哔音擦除，默认选择静音擦除</p><p>枚举值：</p><ul><li>0： 静音</li><li>1： 哔音</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("AudioErasureMode")]
+        [Newtonsoft.Json.JsonProperty("AudioErasureMode")]
         public ulong? AudioErasureMode{ get; set; }
 
 

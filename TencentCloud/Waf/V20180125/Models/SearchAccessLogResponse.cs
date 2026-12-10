@@ -17,58 +17,53 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchAccessLogResponse : AbstractModel
+    public class SearchAccessLogResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 新接口此字段失效，默认返回空字符串
+        /// <p>新接口此字段失效，默认返回空字符串</p>
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
-        /// 日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回
+        /// <p>日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回</p>
         /// </summary>
-        [JsonProperty("ListOver")]
+        [Newtonsoft.Json.JsonProperty("ListOver")]
         public bool? ListOver{ get; set; }
 
         /// <summary>
-        /// 返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果
+        /// <p>返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果</p>
         /// </summary>
-        [JsonProperty("Analysis")]
+        [Newtonsoft.Json.JsonProperty("Analysis")]
         public bool? Analysis{ get; set; }
 
         /// <summary>
-        /// 如果Analysis为True，则返回分析结果的列名，否则为空
-        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// <p>如果Analysis为True，则返回分析结果的列名，否则为空<br>注意：此字段可能返回 null，表示取不到有效值。</p>
         /// </summary>
-        [JsonProperty("ColNames")]
+        [Newtonsoft.Json.JsonProperty("ColNames")]
         [System.Obsolete]
         public string[] ColNames{ get; set; }
 
         /// <summary>
-        /// 日志查询结果；当Analysis为True时，可能返回为null
-        /// 注意：此字段可能返回 null，表示取不到有效值
+        /// <p>日志查询结果；当Analysis为True时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public AccessLogInfo[] Results{ get; set; }
 
         /// <summary>
-        /// 日志分析结果；当Analysis为False时，可能返回为null
-        /// 注意：此字段可能返回 null，表示取不到有效值
+        /// <p>日志分析结果；当Analysis为False时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
         /// </summary>
-        [JsonProperty("AnalysisResults")]
+        [Newtonsoft.Json.JsonProperty("AnalysisResults")]
         [System.Obsolete]
         public AccessLogItems[] AnalysisResults{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

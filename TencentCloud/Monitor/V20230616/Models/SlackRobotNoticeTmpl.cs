@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlackRobotNoticeTmpl : AbstractModel
+    public class SlackRobotNoticeTmpl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内容模板</p>
         /// </summary>
-        [JsonProperty("ContentTmpl")]
+        [Newtonsoft.Json.JsonProperty("ContentTmpl")]
         public string ContentTmpl{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterResourcesResponse : AbstractModel
+    public class DescribeClusterResourcesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群中资源列表。
         /// </summary>
-        [JsonProperty("ClusterResourceSet")]
+        [Newtonsoft.Json.JsonProperty("ClusterResourceSet")]
         public ClusterResource[] ClusterResourceSet{ get; set; }
 
         /// <summary>
         /// 集群中资源总数。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

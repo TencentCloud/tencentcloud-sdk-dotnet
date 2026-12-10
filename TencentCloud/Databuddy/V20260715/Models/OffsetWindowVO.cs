@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OffsetWindowVO : AbstractModel
+    public class OffsetWindowVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移窗口值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OffsetWindowValue")]
+        [Newtonsoft.Json.JsonProperty("OffsetWindowValue")]
         public string OffsetWindowValue{ get; set; }
 
         /// <summary>
         /// 时间单位: 1-NANOSECOND 2-MICROSECOND 3-MILLISECOND 4-SECOND 5-MINUTE 6-HOUR 7-DAY 8-WEEK 9-MONTH 10-QUARTER 11-YEAR -999-UNKNOW
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OffsetWindowUnit")]
+        [Newtonsoft.Json.JsonProperty("OffsetWindowUnit")]
         public long? OffsetWindowUnit{ get; set; }
 
 

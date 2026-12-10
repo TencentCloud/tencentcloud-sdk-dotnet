@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NoticeContentTmplItem : AbstractModel
+    public class NoticeContentTmplItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>官网通知渠道配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QCloudYehe")]
+        [Newtonsoft.Json.JsonProperty("QCloudYehe")]
         public QCloudYeheNoticeTmplMatcher[] QCloudYehe{ get; set; }
 
         /// <summary>
         /// <p>企业微信机器人通知渠道配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WeWorkRobot")]
+        [Newtonsoft.Json.JsonProperty("WeWorkRobot")]
         public WeWorkRobotNoticeTmplMatcher[] WeWorkRobot{ get; set; }
 
         /// <summary>
         /// <p>钉钉机器人通知渠道配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DingDingRobot")]
+        [Newtonsoft.Json.JsonProperty("DingDingRobot")]
         public DingDingRobotNoticeTmplMatcher[] DingDingRobot{ get; set; }
 
         /// <summary>
         /// <p>飞书机器人通知渠道配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FeiShuRobot")]
+        [Newtonsoft.Json.JsonProperty("FeiShuRobot")]
         public FeiShuRobotNoticeTmplMatcher[] FeiShuRobot{ get; set; }
 
         /// <summary>
         /// <p>自定义Webhook通知渠道配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Webhook")]
+        [Newtonsoft.Json.JsonProperty("Webhook")]
         public WebhookNoticeTmplMatcher[] Webhook{ get; set; }
 
         /// <summary>
         /// <p>Teams机器人通知渠道配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TeamsRobot")]
+        [Newtonsoft.Json.JsonProperty("TeamsRobot")]
         public TeamsRobotNoticeTmplMatcher[] TeamsRobot{ get; set; }
 
         /// <summary>
         /// <p>PagerDutyRobot机器人通知渠道配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PagerDutyRobot")]
+        [Newtonsoft.Json.JsonProperty("PagerDutyRobot")]
         public PagerDutyRobotNoticeTmplMatcher[] PagerDutyRobot{ get; set; }
 
         /// <summary>
         /// <p>GoogleChat</p>
         /// </summary>
-        [JsonProperty("GoogleChatRobot")]
+        [Newtonsoft.Json.JsonProperty("GoogleChatRobot")]
         public GoogleChatRobotNoticeTmplMatcher[] GoogleChatRobot{ get; set; }
 
         /// <summary>
         /// <p>Slack</p>
         /// </summary>
-        [JsonProperty("SlackRobot")]
+        [Newtonsoft.Json.JsonProperty("SlackRobot")]
         public SlackRobotNoticeTmplMatcher[] SlackRobot{ get; set; }
 
         /// <summary>
         /// <p>Teams 工作流渠道</p>
         /// </summary>
-        [JsonProperty("TeamsWorkflowRobot")]
+        [Newtonsoft.Json.JsonProperty("TeamsWorkflowRobot")]
         public TeamsWorkflowRobotNoticeTmplMatcher[] TeamsWorkflowRobot{ get; set; }
 
 

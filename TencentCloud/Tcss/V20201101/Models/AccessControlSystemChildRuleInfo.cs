@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessControlSystemChildRuleInfo : AbstractModel
+    public class AccessControlSystemChildRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子策略状态，true为开启，false为关闭
         /// </summary>
-        [JsonProperty("IsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsEnable")]
         public bool? IsEnable{ get; set; }
 
         /// <summary>
         /// 子策略Id
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         ///    RULE_MODE_ALERT: 告警
         ///    RULE_MODE_HOLDUP:拦截
         /// </summary>
-        [JsonProperty("RuleMode")]
+        [Newtonsoft.Json.JsonProperty("RuleMode")]
         public string RuleMode{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// CHANGE_SYS_BIN：篡改系统程序
         /// CHANGE_USRCFG：篡改用户配置
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
 

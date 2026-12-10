@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ViewBaseInfo : AbstractModel
+    public class ViewBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该视图所属数据库名字
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 视图名称
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// 视图创建人昵称
         /// </summary>
-        [JsonProperty("UserAlias")]
+        [Newtonsoft.Json.JsonProperty("UserAlias")]
         public string UserAlias{ get; set; }
 
         /// <summary>
         /// 视图创建人ID
         /// </summary>
-        [JsonProperty("UserSubUin")]
+        [Newtonsoft.Json.JsonProperty("UserSubUin")]
         public string UserSubUin{ get; set; }
 
 

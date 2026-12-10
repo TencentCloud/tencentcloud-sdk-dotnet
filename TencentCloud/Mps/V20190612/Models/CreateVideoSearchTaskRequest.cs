@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVideoSearchTaskRequest : AbstractModel
+    public class CreateVideoSearchTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用于检索任务的输入
         /// </summary>
-        [JsonProperty("SearchValueInput")]
+        [Newtonsoft.Json.JsonProperty("SearchValueInput")]
         public SearchValueInput SearchValueInput{ get; set; }
 
         /// <summary>
         /// 返回视频的最大数量，取值范围[1,20]，将返回最相近的前Limit条视频,默认为5
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 可选，用于检索任务完成后向回调方发送检索结果，目前仅支持URL方式
         /// </summary>
-        [JsonProperty("TaskNotifyConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskNotifyConfig")]
         public TaskNotifyConfig TaskNotifyConfig{ get; set; }
 
 

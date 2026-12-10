@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserRole : AbstractModel
+    public class UserRole : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色ID
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public long? RoleId{ get; set; }
 
         /// <summary>
         /// 用户app ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 角色权限
         /// </summary>
-        [JsonProperty("Arn")]
+        [Newtonsoft.Json.JsonProperty("Arn")]
         public string Arn{ get; set; }
 
         /// <summary>
         /// 最近修改时间戳
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public long? ModifyTime{ get; set; }
 
         /// <summary>
         /// 角色描述信息
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 角色名称
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// 创建者UIN
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// cos授权路径列表
         /// </summary>
-        [JsonProperty("CosPermissionList")]
+        [Newtonsoft.Json.JsonProperty("CosPermissionList")]
         public CosPermission[] CosPermissionList{ get; set; }
 
         /// <summary>
         /// cam策略json
         /// </summary>
-        [JsonProperty("PermissionJson")]
+        [Newtonsoft.Json.JsonProperty("PermissionJson")]
         public string PermissionJson{ get; set; }
 
         /// <summary>
         /// 是否设置为常驻：1非常驻（默认）、2常驻（仅能设置一个常驻）
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
 

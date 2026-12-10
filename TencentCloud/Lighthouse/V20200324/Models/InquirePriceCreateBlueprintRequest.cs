@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceCreateBlueprintRequest : AbstractModel
+    public class InquirePriceCreateBlueprintRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义镜像的个数。默认值为1。
         /// </summary>
-        [JsonProperty("BlueprintCount")]
+        [Newtonsoft.Json.JsonProperty("BlueprintCount")]
         public long? BlueprintCount{ get; set; }
 
 

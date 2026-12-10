@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMultiPathGatewayStatusRequest : AbstractModel
+    public class ModifyMultiPathGatewayStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关 ID。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 修改网关的启用停用状态，取值有：<li> offline：停用；</li><li> online：启用。</li>
         /// </summary>
-        [JsonProperty("GatewayStatus")]
+        [Newtonsoft.Json.JsonProperty("GatewayStatus")]
         public string GatewayStatus{ get; set; }
 
 

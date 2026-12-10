@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterSlaveData : AbstractModel
+    public class ClusterSlaveData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 旧主可用区
         /// </summary>
-        [JsonProperty("OldMasterZone")]
+        [Newtonsoft.Json.JsonProperty("OldMasterZone")]
         public string OldMasterZone{ get; set; }
 
         /// <summary>
         /// 旧从可用区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OldSlaveZone")]
+        [Newtonsoft.Json.JsonProperty("OldSlaveZone")]
         public string[] OldSlaveZone{ get; set; }
 
         /// <summary>
         /// 新主可用区
         /// </summary>
-        [JsonProperty("NewMasterZone")]
+        [Newtonsoft.Json.JsonProperty("NewMasterZone")]
         public string NewMasterZone{ get; set; }
 
         /// <summary>
         /// 新从可用区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NewSlaveZone")]
+        [Newtonsoft.Json.JsonProperty("NewSlaveZone")]
         public string[] NewSlaveZone{ get; set; }
 
         /// <summary>
         /// 新从可用区属性
         /// </summary>
-        [JsonProperty("NewSlaveZoneAttr")]
+        [Newtonsoft.Json.JsonProperty("NewSlaveZoneAttr")]
         public SlaveZoneAttrItem[] NewSlaveZoneAttr{ get; set; }
 
         /// <summary>
         /// 旧可用区属性
         /// </summary>
-        [JsonProperty("OldSlaveZoneAttr")]
+        [Newtonsoft.Json.JsonProperty("OldSlaveZoneAttr")]
         public SlaveZoneAttrItem[] OldSlaveZoneAttr{ get; set; }
 
 

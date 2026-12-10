@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteResourceData : AbstractModel
+    public class DeleteResourceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源类型 ,1:资源 2:资源组(只支持32位)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public ulong? ResourceType{ get; set; }
 
         /// <summary>
         /// 资源或资源组Id(只支持32位)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public ulong? ResourceId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDigitalDataSignResponse : AbstractModel
+    public class CreateDigitalDataSignResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加签签名值
         /// </summary>
-        [JsonProperty("SignValue")]
+        [Newtonsoft.Json.JsonProperty("SignValue")]
         public string SignValue{ get; set; }
 
         /// <summary>
         /// 加签时间戳
         /// </summary>
-        [JsonProperty("SignTimestamp")]
+        [Newtonsoft.Json.JsonProperty("SignTimestamp")]
         public string SignTimestamp{ get; set; }
 
         /// <summary>
         /// 签署证书信息
         /// </summary>
-        [JsonProperty("Certificate")]
+        [Newtonsoft.Json.JsonProperty("Certificate")]
         public SignCertificate Certificate{ get; set; }
 
         /// <summary>
         /// 签署算法
         /// </summary>
-        [JsonProperty("SignAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("SignAlgorithm")]
         public string SignAlgorithm{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

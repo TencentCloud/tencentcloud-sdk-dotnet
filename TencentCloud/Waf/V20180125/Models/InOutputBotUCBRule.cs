@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InOutputBotUCBRule : AbstractModel
+    public class InOutputBotUCBRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// UCB的具体规则项
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public InOutputUCBRuleEntry[] Rule{ get; set; }
 
         /// <summary>
         /// 处置动作
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 规则开关
         /// </summary>
-        [JsonProperty("OnOff")]
+        [Newtonsoft.Json.JsonProperty("OnOff")]
         public string OnOff{ get; set; }
 
         /// <summary>
         /// 规则类型
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// 规则优先级
         /// </summary>
-        [JsonProperty("Prior")]
+        [Newtonsoft.Json.JsonProperty("Prior")]
         public long? Prior{ get; set; }
 
         /// <summary>
         /// 修改时间戳
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 入参ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 场景ID
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
         /// <summary>
         /// 生效时间
         /// </summary>
-        [JsonProperty("ValidTime")]
+        [Newtonsoft.Json.JsonProperty("ValidTime")]
         public long? ValidTime{ get; set; }
 
         /// <summary>
         /// 传入的appid
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// 额外参数
         /// </summary>
-        [JsonProperty("AdditionArg")]
+        [Newtonsoft.Json.JsonProperty("AdditionArg")]
         public string AdditionArg{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// true-系统预设规则 false-自定义规则
         /// </summary>
-        [JsonProperty("PreDefine")]
+        [Newtonsoft.Json.JsonProperty("PreDefine")]
         public bool? PreDefine{ get; set; }
 
         /// <summary>
         /// 定时任务类型
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public string JobType{ get; set; }
 
         /// <summary>
         /// 定时任务配置
         /// </summary>
-        [JsonProperty("JobDateTime")]
+        [Newtonsoft.Json.JsonProperty("JobDateTime")]
         public JobDateTime JobDateTime{ get; set; }
 
         /// <summary>
         /// 生效截止时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// 生效-1,失效-0
         /// </summary>
-        [JsonProperty("ValidStatus")]
+        [Newtonsoft.Json.JsonProperty("ValidStatus")]
         public long? ValidStatus{ get; set; }
 
         /// <summary>
         /// 自定义拦截页面ID
         /// </summary>
-        [JsonProperty("BlockPageId")]
+        [Newtonsoft.Json.JsonProperty("BlockPageId")]
         public ulong? BlockPageId{ get; set; }
 
         /// <summary>
         /// 当Action=intercept时，此字段必填
         /// </summary>
-        [JsonProperty("ActionList")]
+        [Newtonsoft.Json.JsonProperty("ActionList")]
         public UCBActionProportion[] ActionList{ get; set; }
 
         /// <summary>
         /// 惩罚时间
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public long? DelayTime{ get; set; }
 
         /// <summary>
         /// 是否为批量规则：0表示场景规则，1表示批量规则
         /// </summary>
-        [JsonProperty("Batch")]
+        [Newtonsoft.Json.JsonProperty("Batch")]
         public long? Batch{ get; set; }
 
         /// <summary>
         /// 24小时内命中数
         /// </summary>
-        [JsonProperty("HitCount")]
+        [Newtonsoft.Json.JsonProperty("HitCount")]
         public ulong? HitCount{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HpaPolicy : AbstractModel
+    public class HpaPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略类型
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// 策略阈值
         /// </summary>
-        [JsonProperty("PolicyThreshold")]
+        [Newtonsoft.Json.JsonProperty("PolicyThreshold")]
         public long? PolicyThreshold{ get; set; }
 
 

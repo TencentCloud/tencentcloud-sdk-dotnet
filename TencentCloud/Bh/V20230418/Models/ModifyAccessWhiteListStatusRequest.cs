@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccessWhiteListStatusRequest : AbstractModel
+    public class ModifyAccessWhiteListStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// true：放开全部来源IP；false：不放开全部来源IP
         /// </summary>
-        [JsonProperty("AllowAny")]
+        [Newtonsoft.Json.JsonProperty("AllowAny")]
         public bool? AllowAny{ get; set; }
 
 

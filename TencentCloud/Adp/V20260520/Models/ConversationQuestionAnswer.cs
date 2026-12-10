@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationQuestionAnswer : AbstractModel
+    public class ConversationQuestionAnswer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>问题内容</p>
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// <p>已选择的选项标签列表</p>
         /// </summary>
-        [JsonProperty("SelectedLabelList")]
+        [Newtonsoft.Json.JsonProperty("SelectedLabelList")]
         public string[] SelectedLabelList{ get; set; }
 
         /// <summary>
         /// <p>已选择的选项标签列表</p>
         /// </summary>
-        [JsonProperty("SelectedLabels")]
+        [Newtonsoft.Json.JsonProperty("SelectedLabels")]
         public string[] SelectedLabels{ get; set; }
 
 

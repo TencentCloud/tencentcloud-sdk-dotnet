@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConflictQASummary : AbstractModel
+    public class ConflictQASummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>冲突组 ID</p>
         /// </summary>
-        [JsonProperty("ConflictGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConflictGroupId")]
         public string ConflictGroupId{ get; set; }
 
 

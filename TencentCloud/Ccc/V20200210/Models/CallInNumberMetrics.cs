@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallInNumberMetrics : AbstractModel
+    public class CallInNumberMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 线路号码
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// 线路相关指标
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public CallInMetrics Metrics{ get; set; }
 
         /// <summary>
         /// 所属技能组相关指标
         /// </summary>
-        [JsonProperty("SkillGroupMetrics")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupMetrics")]
         public CallInSkillGroupMetrics[] SkillGroupMetrics{ get; set; }
 
 

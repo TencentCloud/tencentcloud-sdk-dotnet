@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPackageAutoRenewRequest : AbstractModel
+    public class ModifyPackageAutoRenewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源ID，续费和变配的时候需要传
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 自动续费：1 开启自动续费；2 关闭自动续费
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public ulong? AutoRenew{ get; set; }
 
 

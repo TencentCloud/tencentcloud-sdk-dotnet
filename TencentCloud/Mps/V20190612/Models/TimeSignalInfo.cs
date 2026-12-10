@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeSignalInfo : AbstractModel
+    public class TimeSignalInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EventID。
         /// </summary>
-        [JsonProperty("EventID")]
+        [Newtonsoft.Json.JsonProperty("EventID")]
         public string EventID{ get; set; }
 
         /// <summary>
         /// UPIDType。
         /// </summary>
-        [JsonProperty("UPIDType")]
+        [Newtonsoft.Json.JsonProperty("UPIDType")]
         public string UPIDType{ get; set; }
 
         /// <summary>
         /// UPID。
         /// </summary>
-        [JsonProperty("UPID")]
+        [Newtonsoft.Json.JsonProperty("UPID")]
         public string UPID{ get; set; }
 
         /// <summary>
         /// TypeID。
         /// </summary>
-        [JsonProperty("TypeID")]
+        [Newtonsoft.Json.JsonProperty("TypeID")]
         public string TypeID{ get; set; }
 
         /// <summary>
         /// Num。
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public string Num{ get; set; }
 
         /// <summary>
         /// Expected。
         /// </summary>
-        [JsonProperty("Expected")]
+        [Newtonsoft.Json.JsonProperty("Expected")]
         public string Expected{ get; set; }
 
         /// <summary>
         /// SubsegmentNum。
         /// </summary>
-        [JsonProperty("SubsegmentNum")]
+        [Newtonsoft.Json.JsonProperty("SubsegmentNum")]
         public string SubsegmentNum{ get; set; }
 
         /// <summary>
         /// SubsegmentsExpected。
         /// </summary>
-        [JsonProperty("SubsegmentsExpected")]
+        [Newtonsoft.Json.JsonProperty("SubsegmentsExpected")]
         public string SubsegmentsExpected{ get; set; }
 
 

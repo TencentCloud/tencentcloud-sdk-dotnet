@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MySQLModifyConnectParam : AbstractModel
+    public class MySQLModifyConnectParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MySQL连接源的实例资源【不支持修改】
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// MySQL的连接port【不支持修改】
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// MySQL连接源的实例vip【不支持修改】
         /// </summary>
-        [JsonProperty("ServiceVip")]
+        [Newtonsoft.Json.JsonProperty("ServiceVip")]
         public string ServiceVip{ get; set; }
 
         /// <summary>
         /// MySQL连接源的vpcId【不支持修改】
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// MySQL连接源的用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// MySQL连接源的密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 是否更新到关联的Datahub任务
         /// </summary>
-        [JsonProperty("IsUpdate")]
+        [Newtonsoft.Json.JsonProperty("IsUpdate")]
         public bool? IsUpdate{ get; set; }
 
         /// <summary>
         /// 当type为TDSQL_C_MYSQL时
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 是否是自建的集群
         /// </summary>
-        [JsonProperty("SelfBuilt")]
+        [Newtonsoft.Json.JsonProperty("SelfBuilt")]
         public bool? SelfBuilt{ get; set; }
 
 

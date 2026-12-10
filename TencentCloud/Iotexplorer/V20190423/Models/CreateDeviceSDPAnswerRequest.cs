@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeviceSDPAnswerRequest : AbstractModel
+    public class CreateDeviceSDPAnswerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品ID</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>设备名称</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>SDP提议</p>
         /// </summary>
-        [JsonProperty("SDPOffer")]
+        [Newtonsoft.Json.JsonProperty("SDPOffer")]
         public string SDPOffer{ get; set; }
 
         /// <summary>
         /// <p>客户自定义拉流标识</p>
         /// </summary>
-        [JsonProperty("RequesterTag")]
+        [Newtonsoft.Json.JsonProperty("RequesterTag")]
         public string RequesterTag{ get; set; }
 
         /// <summary>
         /// <p>默认值：0，如果需要webrtc推流拉流在同一个SDP中，需要值为1，常用于单PC模式</p><p>枚举值：</p><ul><li>0： 默认值，传统多pc推流模式</li><li>1： 单pc模式，如果需要webrtc单pc推拉流，采用此模式，此模式下注意SDP需要包含推拉流全部信息</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("EnableSubPub")]
+        [Newtonsoft.Json.JsonProperty("EnableSubPub")]
         public ulong? EnableSubPub{ get; set; }
 
 

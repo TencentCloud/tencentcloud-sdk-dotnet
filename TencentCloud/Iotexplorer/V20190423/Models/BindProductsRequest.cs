@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindProductsRequest : AbstractModel
+    public class BindProductsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关产品ID。
         /// </summary>
-        [JsonProperty("GatewayProductId")]
+        [Newtonsoft.Json.JsonProperty("GatewayProductId")]
         public string GatewayProductId{ get; set; }
 
         /// <summary>
         /// 待绑定的子产品ID数组。
         /// </summary>
-        [JsonProperty("ProductIds")]
+        [Newtonsoft.Json.JsonProperty("ProductIds")]
         public string[] ProductIds{ get; set; }
 
 

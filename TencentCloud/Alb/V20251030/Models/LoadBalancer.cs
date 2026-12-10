@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancer : AbstractModel
+    public class LoadBalancer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP 地址版本，取值 IPv4 或 IPv6。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AddressIpVersion")]
+        [Newtonsoft.Json.JsonProperty("AddressIpVersion")]
         public string AddressIpVersion{ get; set; }
 
         /// <summary>
@@ -39,54 +37,54 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **Intranet**：负载均衡只有私网IP地址，DNS域名被解析到私网IP，因此只能被负载均衡所在VPC的内网环境访问。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
         /// <summary>
         /// 资源创建时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 删除保护设置信息。
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public DeletionProtectionConfig DeletionProtection{ get; set; }
 
         /// <summary>
         /// DNS域名。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 负载均衡实例计费配置。
         /// </summary>
-        [JsonProperty("LoadBalancerBillingConfig")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerBillingConfig")]
         public LoadBalancerBillingConfig LoadBalancerBillingConfig{ get; set; }
 
         /// <summary>
         /// 负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 负载均衡实例名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// 负载均衡操作锁配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancerOperationLocks")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerOperationLocks")]
         public LoadBalancerOperationLocksItem[] LoadBalancerOperationLocks{ get; set; }
 
         /// <summary>
@@ -102,27 +100,27 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **Abnormal**：异常状态，具体异常原因参见LoadBalancerOperationLocks字段。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancerStatus")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerStatus")]
         public string LoadBalancerStatus{ get; set; }
 
         /// <summary>
         /// 修改保护设置信息。
         /// </summary>
-        [JsonProperty("ModificationProtection")]
+        [Newtonsoft.Json.JsonProperty("ModificationProtection")]
         public ModificationProtectionInfo ModificationProtection{ get; set; }
 
         /// <summary>
         /// 标签列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 私有网络 ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

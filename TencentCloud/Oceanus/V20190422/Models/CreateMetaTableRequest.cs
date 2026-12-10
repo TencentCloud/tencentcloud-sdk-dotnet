@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMetaTableRequest : AbstractModel
+    public class CreateMetaTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Catalog Id</p>
         /// </summary>
-        [JsonProperty("CatalogId")]
+        [Newtonsoft.Json.JsonProperty("CatalogId")]
         public long? CatalogId{ get; set; }
 
         /// <summary>
         /// <p>库Id</p>
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public long? DatabaseId{ get; set; }
 
         /// <summary>
         /// <p>建表语句</p><p>参数格式：需要base64加密</p>
         /// </summary>
-        [JsonProperty("SqlCode")]
+        [Newtonsoft.Json.JsonProperty("SqlCode")]
         public string SqlCode{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>引用资源</p>
         /// </summary>
-        [JsonProperty("ResourceRefs")]
+        [Newtonsoft.Json.JsonProperty("ResourceRefs")]
         public ResourceRef[] ResourceRefs{ get; set; }
 
         /// <summary>
         /// <p>Flink版本</p>
         /// </summary>
-        [JsonProperty("FlinkVersion")]
+        [Newtonsoft.Json.JsonProperty("FlinkVersion")]
         public string FlinkVersion{ get; set; }
 
         /// <summary>
         /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// <p>异步id</p>
         /// </summary>
-        [JsonProperty("AsyncTaskId")]
+        [Newtonsoft.Json.JsonProperty("AsyncTaskId")]
         public string AsyncTaskId{ get; set; }
 
 

@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotebookSessionStatementBatchInformation : AbstractModel
+    public class NotebookSessionStatementBatchInformation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务详情列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotebookSessionStatementBatch")]
+        [Newtonsoft.Json.JsonProperty("NotebookSessionStatementBatch")]
         public NotebookSessionStatementInfo[] NotebookSessionStatementBatch{ get; set; }
 
         /// <summary>
         /// 当前批任务是否运行完成
         /// </summary>
-        [JsonProperty("IsAvailable")]
+        [Newtonsoft.Json.JsonProperty("IsAvailable")]
         public bool? IsAvailable{ get; set; }
 
         /// <summary>
         /// Session唯一标识
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Batch唯一标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
 

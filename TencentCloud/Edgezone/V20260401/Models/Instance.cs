@@ -17,144 +17,142 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instance : AbstractModel
+    public class Instance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>绑定的物理机ID</p>
         /// </summary>
-        [JsonProperty("MachineId")]
+        [Newtonsoft.Json.JsonProperty("MachineId")]
         public string MachineId{ get; set; }
 
         /// <summary>
         /// <p>机型规格</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>可用区代码</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>镜像ID</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>镜像版本号</p>
         /// </summary>
-        [JsonProperty("VersionNumber")]
+        [Newtonsoft.Json.JsonProperty("VersionNumber")]
         [System.Obsolete]
         public string VersionNumber{ get; set; }
 
         /// <summary>
         /// <p>实例状态，可选值：allocating、running、isolating、isolated、terminating、error</p>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>操作状态，可选值：normal、starting、stopping、stopped、rebooting</p>
         /// </summary>
-        [JsonProperty("OperateStatus")]
+        [Newtonsoft.Json.JsonProperty("OperateStatus")]
         public string OperateStatus{ get; set; }
 
         /// <summary>
         /// <p>私有网络ID</p>
         /// </summary>
-        [JsonProperty("PrivateNetworkId")]
+        [Newtonsoft.Json.JsonProperty("PrivateNetworkId")]
         public string PrivateNetworkId{ get; set; }
 
         /// <summary>
         /// <p>私有IPv4地址</p>
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// <p>私有IPv6地址</p>
         /// </summary>
-        [JsonProperty("PrivateIpV6")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpV6")]
         public string PrivateIpV6{ get; set; }
 
         /// <summary>
         /// <p>公网网络ID</p>
         /// </summary>
-        [JsonProperty("PublicNetworkId")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkId")]
         public string PublicNetworkId{ get; set; }
 
         /// <summary>
         /// <p>公网IPv4地址</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>公网IPv6地址</p>
         /// </summary>
-        [JsonProperty("PublicIpV6")]
+        [Newtonsoft.Json.JsonProperty("PublicIpV6")]
         public string PublicIpV6{ get; set; }
 
         /// <summary>
         /// <p>文件系统类型</p>
         /// </summary>
-        [JsonProperty("FileSystemType")]
+        [Newtonsoft.Json.JsonProperty("FileSystemType")]
         public string FileSystemType{ get; set; }
 
         /// <summary>
         /// <p>创建时间。按照ISO8601标准表示，并且使用UTC时间。格式为：YYYY-MM-DDThh:mm:ssZ。</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>机型族标识</p>
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// <p>机型族名称</p>
         /// </summary>
-        [JsonProperty("InstanceFamilyName")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamilyName")]
         public string InstanceFamilyName{ get; set; }
 
         /// <summary>
         /// <p>CPU 型号</p>
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
         /// <summary>
         /// <p>CPU 核数</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>内存大小</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Npp.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallBackPhoneCode : AbstractModel
+    public class CallBackPhoneCode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 国家码，统一以 00 开头
         /// </summary>
-        [JsonProperty("Nation")]
+        [Newtonsoft.Json.JsonProperty("Nation")]
         public string Nation{ get; set; }
 
         /// <summary>
         /// 号码（固话区号前加 0，如075586013388）
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
 

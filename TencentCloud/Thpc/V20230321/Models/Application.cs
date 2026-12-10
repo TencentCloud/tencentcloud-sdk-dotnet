@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Application : AbstractModel
+    public class Application : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待执行脚本命令。
         /// </summary>
-        [JsonProperty("Commands")]
+        [Newtonsoft.Json.JsonProperty("Commands")]
         public CommandItem[] Commands{ get; set; }
 
         /// <summary>
         /// 存储目录挂载配置。
         /// </summary>
-        [JsonProperty("StorageMounts")]
+        [Newtonsoft.Json.JsonProperty("StorageMounts")]
         public StorageMount[] StorageMounts{ get; set; }
 
         /// <summary>
         /// 用户自定义环境变量。
         /// </summary>
-        [JsonProperty("EnvVars")]
+        [Newtonsoft.Json.JsonProperty("EnvVars")]
         public EnvVar[] EnvVars{ get; set; }
 
         /// <summary>
         /// 容器配置信息。
         /// </summary>
-        [JsonProperty("Docker")]
+        [Newtonsoft.Json.JsonProperty("Docker")]
         public Docker Docker{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("OutputRedirect")]
+        [Newtonsoft.Json.JsonProperty("OutputRedirect")]
         public OutputRedirect OutputRedirect{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Thpc.V20230321.Models
         /// 
         /// 默认参数为：Custom
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         [System.Obsolete]
         public string JobType{ get; set; }
 
@@ -74,7 +72,7 @@ namespace TencentCloud.Thpc.V20230321.Models
         /// 
         /// 默认参数为：Custom
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
 

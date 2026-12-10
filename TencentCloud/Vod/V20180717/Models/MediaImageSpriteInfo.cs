@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaImageSpriteInfo : AbstractModel
+    public class MediaImageSpriteInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 特定规格的雪碧图信息集合，每个元素代表一套相同规格的雪碧图。
         /// </summary>
-        [JsonProperty("ImageSpriteSet")]
+        [Newtonsoft.Json.JsonProperty("ImageSpriteSet")]
         public MediaImageSpriteItem[] ImageSpriteSet{ get; set; }
 
 

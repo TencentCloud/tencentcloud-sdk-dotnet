@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Strategy : AbstractModel
+    public class Strategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -176,7 +174,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 	</tbody>
         /// </table>
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
@@ -212,13 +210,13 @@ namespace TencentCloud.Waf.V20180125.Models
         ///         cel （ CEL表达式）
         ///     各匹配字段对应的逻辑符号不同，详见上述匹配字段表格
         /// </summary>
-        [JsonProperty("CompareFunc")]
+        [Newtonsoft.Json.JsonProperty("CompareFunc")]
         public string CompareFunc{ get; set; }
 
         /// <summary>
         /// 匹配内容。验证码字段按 Field 表列出的控制台开放选项配置：CAPTCHA_RISK 支持 numeq、numneq、belong_to、not_belong_to、null、nnull；CAPTCHA_DEVICE_RISK 支持 belong_to、not_belong_to、null、nnull；CAPTCHAR_SCORE 支持 numeq、numgt、numlt、numge、numle、null、nnull。null/nnull 时 Content 必须为空字符串；数值比较传单个整数字符串；集合比较传 JSON 字符串数组的序列化字符串，元素范围和数量限制详见 Field。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
@@ -234,14 +232,14 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 		
         ///         ARGS_HEADER（Header参数值）
         /// </summary>
-        [JsonProperty("Arg")]
+        [Newtonsoft.Json.JsonProperty("Arg")]
         public string Arg{ get; set; }
 
         /// <summary>
         /// 0：大小写敏感
         /// 1：大小写不敏感
         /// </summary>
-        [JsonProperty("CaseNotSensitive")]
+        [Newtonsoft.Json.JsonProperty("CaseNotSensitive")]
         public ulong? CaseNotSensitive{ get; set; }
 
 

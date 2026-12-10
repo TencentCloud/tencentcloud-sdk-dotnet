@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGCJobRequest : AbstractModel
+    public class CreateGCJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 Id
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// GC 参数
         /// </summary>
-        [JsonProperty("GCParameters")]
+        [Newtonsoft.Json.JsonProperty("GCParameters")]
         public GCParameters GCParameters{ get; set; }
 
 

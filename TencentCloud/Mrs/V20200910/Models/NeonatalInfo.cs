@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NeonatalInfo : AbstractModel
+    public class NeonatalInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新生儿名字
         /// </summary>
-        [JsonProperty("NeonatalName")]
+        [Newtonsoft.Json.JsonProperty("NeonatalName")]
         public string NeonatalName{ get; set; }
 
         /// <summary>
         /// 新生儿性别
         /// </summary>
-        [JsonProperty("NeonatalGender")]
+        [Newtonsoft.Json.JsonProperty("NeonatalGender")]
         public string NeonatalGender{ get; set; }
 
         /// <summary>
         /// 出生身长
         /// </summary>
-        [JsonProperty("BirthLength")]
+        [Newtonsoft.Json.JsonProperty("BirthLength")]
         public string BirthLength{ get; set; }
 
         /// <summary>
         /// 出生体重
         /// </summary>
-        [JsonProperty("BirthWeight")]
+        [Newtonsoft.Json.JsonProperty("BirthWeight")]
         public string BirthWeight{ get; set; }
 
         /// <summary>
         /// 出生孕周
         /// </summary>
-        [JsonProperty("GestationalAge")]
+        [Newtonsoft.Json.JsonProperty("GestationalAge")]
         public string GestationalAge{ get; set; }
 
         /// <summary>
         /// 出生时间
         /// </summary>
-        [JsonProperty("BirthTime")]
+        [Newtonsoft.Json.JsonProperty("BirthTime")]
         public string BirthTime{ get; set; }
 
         /// <summary>
         /// 出生地点
         /// </summary>
-        [JsonProperty("BirthPlace")]
+        [Newtonsoft.Json.JsonProperty("BirthPlace")]
         public string BirthPlace{ get; set; }
 
         /// <summary>
         /// 医疗机构
         /// </summary>
-        [JsonProperty("MedicalInstitutions")]
+        [Newtonsoft.Json.JsonProperty("MedicalInstitutions")]
         public string MedicalInstitutions{ get; set; }
 
 

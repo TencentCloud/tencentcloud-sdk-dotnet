@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitVideoFaceFusionJobRequest : AbstractModel
+    public class SubmitVideoFaceFusionJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 输入视频建议：
         /// 姿态：人脸相对镜头水平方向角度转动不超过 90°,垂直方向角度转动不超过 20°。遮挡：脸部遮挡面积不超过 50%，不要完全遮挡五官，不要有半透明遮挡（强光，玻璃，透明眼镜等）、以及细碎离散的脸部遮挡（如飘落的花瓣）。妆容及光照：避免浓妆、复杂妆容，避免复杂光照、闪烁，这些属性无法完全恢复，并对稳定性有影响。针对特殊表情和微表情，针对局部肌肉控制下的微表情，以及过于夸张的特殊表情等不保证表情效果完全恢复。
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 4、如果用户图中未指定人脸且有多张人脸，  默认融合最大人脸  
         /// 输入图片建议：  包含上述视频中出现的人物的单人照，并且正面、清晰、无遮挡
         /// </summary>
-        [JsonProperty("TemplateInfos")]
+        [Newtonsoft.Json.JsonProperty("TemplateInfos")]
         public FaceTemplateInfo[] TemplateInfos{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 输入图建议：
         /// 正脸无遮挡
         /// </summary>
-        [JsonProperty("MergeInfos")]
+        [Newtonsoft.Json.JsonProperty("MergeInfos")]
         public FaceMergeInfo[] MergeInfos{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 1：添加标识。 0：不添加标识。 其他数值：默认按1处理。 
         /// 建议您使用显著标识来提示，该视频是 AI 生成的视频。
         /// </summary>
-        [JsonProperty("LogoAdd")]
+        [Newtonsoft.Json.JsonProperty("LogoAdd")]
         public long? LogoAdd{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 默认在融合结果图右下角添加“AI生成”类似字样，您可根据自身需要替换为其他的Logo图片。   
         /// 输入建议：输入水印图片宽高需小于视频宽高
         /// </summary>
-        [JsonProperty("LogoParam")]
+        [Newtonsoft.Json.JsonProperty("LogoParam")]
         public LogoParam LogoParam{ get; set; }
 
 

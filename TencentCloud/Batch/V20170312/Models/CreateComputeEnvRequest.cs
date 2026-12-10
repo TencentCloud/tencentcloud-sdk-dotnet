@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateComputeEnvRequest : AbstractModel
+    public class CreateComputeEnvRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计算环境信息
         /// </summary>
-        [JsonProperty("ComputeEnv")]
+        [Newtonsoft.Json.JsonProperty("ComputeEnv")]
         public NamedComputeEnv ComputeEnv{ get; set; }
 
         /// <summary>
         /// 位置信息
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// 用于保证请求幂等性的字符串。该字符串由用户生成，需保证不同请求之间唯一，最大值不超过64个ASCII字符。若不指定该参数，则无法保证请求的幂等性。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
 

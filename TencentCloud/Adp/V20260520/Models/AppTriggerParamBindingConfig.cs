@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppTriggerParamBindingConfig : AbstractModel
+    public class AppTriggerParamBindingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>绑定参数列表</p>
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public AppTriggerParamBinding[] ParamList{ get; set; }
 
 

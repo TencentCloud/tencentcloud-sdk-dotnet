@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApiAppRequest : AbstractModel
+    public class CreateApiAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户自定义应用名称。
         /// </summary>
-        [JsonProperty("ApiAppName")]
+        [Newtonsoft.Json.JsonProperty("ApiAppName")]
         public string ApiAppName{ get; set; }
 
         /// <summary>
         /// 应用描述
         /// </summary>
-        [JsonProperty("ApiAppDesc")]
+        [Newtonsoft.Json.JsonProperty("ApiAppDesc")]
         public string ApiAppDesc{ get; set; }
 
 

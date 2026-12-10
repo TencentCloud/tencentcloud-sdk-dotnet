@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceProcessFunctionInfo : AbstractModel
+    public class ServiceProcessFunctionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 探测告警级别
         /// </summary>
-        [JsonProperty("DetectAlert")]
+        [Newtonsoft.Json.JsonProperty("DetectAlert")]
         public string DetectAlert{ get; set; }
 
         /// <summary>
         /// 探测功能描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DetetcFunctionKey")]
+        [Newtonsoft.Json.JsonProperty("DetetcFunctionKey")]
         [System.Obsolete]
         public string DetetcFunctionKey{ get; set; }
 
@@ -42,7 +40,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// 探测功能结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DetetcFunctionValue")]
+        [Newtonsoft.Json.JsonProperty("DetetcFunctionValue")]
         [System.Obsolete]
         public string DetetcFunctionValue{ get; set; }
 
@@ -50,26 +48,26 @@ namespace TencentCloud.Emr.V20190103.Models
         /// 探测结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DetetcTime")]
+        [Newtonsoft.Json.JsonProperty("DetetcTime")]
         [System.Obsolete]
         public string DetetcTime{ get; set; }
 
         /// <summary>
         /// 探测功能描述
         /// </summary>
-        [JsonProperty("DetectFunctionKey")]
+        [Newtonsoft.Json.JsonProperty("DetectFunctionKey")]
         public string DetectFunctionKey{ get; set; }
 
         /// <summary>
         /// 探测功能结果
         /// </summary>
-        [JsonProperty("DetectFunctionValue")]
+        [Newtonsoft.Json.JsonProperty("DetectFunctionValue")]
         public string DetectFunctionValue{ get; set; }
 
         /// <summary>
         /// 探测结果
         /// </summary>
-        [JsonProperty("DetectTime")]
+        [Newtonsoft.Json.JsonProperty("DetectTime")]
         public string DetectTime{ get; set; }
 
 

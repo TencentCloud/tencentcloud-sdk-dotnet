@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceAuditLogFilters : AbstractModel
+    public class InstanceAuditLogFilters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// affectRows - 影响行数；
         /// sentRows - 返回行数。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// NEQ - 不等于,
         /// RA - 范围。
         /// </summary>
-        [JsonProperty("Compare")]
+        [Newtonsoft.Json.JsonProperty("Compare")]
         public string Compare{ get; set; }
 
         /// <summary>
         /// 过滤的值。反向查询时，多个值之前是且的关系，正向查询多个值是或的关系
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }
 
 

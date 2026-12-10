@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTagsRsp : AbstractModel
+    public class GetTagsRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 响应消息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 标签信息结果列表，与请求 QueryItems 保持顺序对应
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public TagInfoResult[] Items{ get; set; }
 
 

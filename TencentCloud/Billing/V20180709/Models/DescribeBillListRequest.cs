@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBillListRequest : AbstractModel
+    public class DescribeBillListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询范围的起始时间（包含）时间格式 yyyy-MM-dd HH:mm:ss 开始时间和结束时间差值小于等于六个月
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 查询范围的结束时间（包含）时间格式 yyyy-MM-dd HH:mm:ss ，开始时间和结束时间差值小于等于六个月
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 翻页偏移量，初始值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页的限制数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 交易类型： all所有交易类型，recharge充值，return退款，unblock解冻，agentin资金转入，advanced垫付，cash提现，deduct扣费，block冻结，agentout资金转出，repay垫付回款，repayment还款(仅国际信用账户)，adj_refund调增(仅国际信用账户)，adj_deduct调减(仅国际信用账户)
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public string[] PayType{ get; set; }
 
         /// <summary>
@@ -80,13 +78,13 @@ namespace TencentCloud.Billing.V20180709.Models
         /// 当所选的交易类型为扣费unblock时：
         /// other 第三方解冻;hour 按量解冻;month 按月解冻
         /// </summary>
-        [JsonProperty("SubPayType")]
+        [Newtonsoft.Json.JsonProperty("SubPayType")]
         public string[] SubPayType{ get; set; }
 
         /// <summary>
         /// 是否返回0元交易金额的交易项，取值：0-不返回，1-返回。不传该参数则不返回
         /// </summary>
-        [JsonProperty("WithZeroAmount")]
+        [Newtonsoft.Json.JsonProperty("WithZeroAmount")]
         public ulong? WithZeroAmount{ get; set; }
 
 

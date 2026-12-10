@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DismissRoomByStrRoomIdRequest : AbstractModel
+    public class DismissRoomByStrRoomIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TRTC的SDKAppId。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 字符串类型房间号。
         /// 本接口仅支持解散字符串类型房间号，如需解散数字类型房间号，请使用：DismissRoom
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
 

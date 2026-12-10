@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigKeyValue : AbstractModel
+    public class ConfigKeyValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// key
         /// </summary>
-        [JsonProperty("KeyName")]
+        [Newtonsoft.Json.JsonProperty("KeyName")]
         public string KeyName{ get; set; }
 
         /// <summary>
         /// 值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 1-只读，2-可修改但不可删除，3-可删除
         /// </summary>
-        [JsonProperty("Display")]
+        [Newtonsoft.Json.JsonProperty("Display")]
         public long? Display{ get; set; }
 
         /// <summary>
         /// 0不支持 1支持热更新
         /// </summary>
-        [JsonProperty("SupportHotUpdate")]
+        [Newtonsoft.Json.JsonProperty("SupportHotUpdate")]
         public long? SupportHotUpdate{ get; set; }
 
 

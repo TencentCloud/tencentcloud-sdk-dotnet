@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDomainRequest : AbstractModel
+    public class CreateDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器ID。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 需要创建的域名，一个监听器下最大支持100个域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 服务器证书，用于客户端与GAAP的HTTPS的交互。
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// 客户端CA证书，用于客户端与GAAP的HTTPS的交互。
         /// 仅当采用双向认证的方式时，需要设置该字段或PolyClientCertificateIds字段。
         /// </summary>
-        [JsonProperty("ClientCertificateId")]
+        [Newtonsoft.Json.JsonProperty("ClientCertificateId")]
         public string ClientCertificateId{ get; set; }
 
         /// <summary>
         /// 客户端CA证书，用于客户端与GAAP的HTTPS的交互。
         /// 仅当采用双向认证的方式时，需要设置该字段或ClientCertificateId字段。
         /// </summary>
-        [JsonProperty("PolyClientCertificateIds")]
+        [Newtonsoft.Json.JsonProperty("PolyClientCertificateIds")]
         public string[] PolyClientCertificateIds{ get; set; }
 
         /// <summary>
@@ -62,13 +60,13 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1，表示开启Http3。
         /// 默认不开启Http3。可以通过SetDomainHttp3开启。
         /// </summary>
-        [JsonProperty("Http3Supported")]
+        [Newtonsoft.Json.JsonProperty("Http3Supported")]
         public long? Http3Supported{ get; set; }
 
         /// <summary>
         /// 是否作为默认域名，默认为“否”
         /// </summary>
-        [JsonProperty("IsDefaultServer")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultServer")]
         public bool? IsDefaultServer{ get; set; }
 
 

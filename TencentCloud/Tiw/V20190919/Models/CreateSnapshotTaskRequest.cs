@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSnapshotTaskRequest : AbstractModel
+    public class CreateSnapshotTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 白板相关参数
         /// </summary>
-        [JsonProperty("Whiteboard")]
+        [Newtonsoft.Json.JsonProperty("Whiteboard")]
         public SnapshotWhiteboard Whiteboard{ get; set; }
 
         /// <summary>
         /// 白板房间 `SdkAppId`
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 白板房间号
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// 白板板书生成结果通知回调地址
         /// </summary>
-        [JsonProperty("CallbackURL")]
+        [Newtonsoft.Json.JsonProperty("CallbackURL")]
         public string CallbackURL{ get; set; }
 
         /// <summary>
         /// 白板板书文件 `COS` 存储参数， 不填默认存储在公共存储桶，公共存储桶的数据仅保存3天
         /// </summary>
-        [JsonProperty("COS")]
+        [Newtonsoft.Json.JsonProperty("COS")]
         public SnapshotCOS COS{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// （**注意：`LatestMarksOnly` 模式只有客户端使用v2.6.8及以上版本的白板SDK调用 `addSnapshotMark` 时才生效，否则即使在调用本API是指定了 `LatestMarksOnly` 模式，服务后台会使用默认的 `AllMarks` 模式生成白板板书**）
         /// </summary>
-        [JsonProperty("SnapshotMode")]
+        [Newtonsoft.Json.JsonProperty("SnapshotMode")]
         public string SnapshotMode{ get; set; }
 
 

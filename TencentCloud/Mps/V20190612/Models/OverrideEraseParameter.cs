@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverrideEraseParameter : AbstractModel
+    public class OverrideEraseParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>擦除类型</p><ul><li>subtitle 去字幕</li><li>watermark 去水印</li><li>privacy 隐私保护</li></ul>
         /// </summary>
-        [JsonProperty("EraseType")]
+        [Newtonsoft.Json.JsonProperty("EraseType")]
         public string EraseType{ get; set; }
 
         /// <summary>
         /// <p>字幕擦除配置；<br>当EraseType值为：subtitle，此字段为必填参数</p>
         /// </summary>
-        [JsonProperty("EraseSubtitleConfig")]
+        [Newtonsoft.Json.JsonProperty("EraseSubtitleConfig")]
         public UpdateSmartEraseSubtitleConfig EraseSubtitleConfig{ get; set; }
 
         /// <summary>
         /// <p>水印擦除配置；<br>当EraseType值为：watermark，此字段为必填参数</p>
         /// </summary>
-        [JsonProperty("EraseWatermarkConfig")]
+        [Newtonsoft.Json.JsonProperty("EraseWatermarkConfig")]
         public UpdateSmartEraseWatermarkConfig EraseWatermarkConfig{ get; set; }
 
         /// <summary>
         /// <p>隐私保护配置；<br>当EraseType值为：privacy，此字段为必填参数</p>
         /// </summary>
-        [JsonProperty("ErasePrivacyConfig")]
+        [Newtonsoft.Json.JsonProperty("ErasePrivacyConfig")]
         public UpdateSmartErasePrivacyConfig ErasePrivacyConfig{ get; set; }
 
         /// <summary>
         /// <p>擦除压制字幕模板id。</p>
         /// </summary>
-        [JsonProperty("SubtitleEmbedId")]
+        [Newtonsoft.Json.JsonProperty("SubtitleEmbedId")]
         public long? SubtitleEmbedId{ get; set; }
 
 

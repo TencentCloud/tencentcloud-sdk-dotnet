@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelDetail : AbstractModel
+    public class ChannelDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道名称
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// 通道唯一标识
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// 通道类型 0：未知；1：视频通道；2：音频通道；3：告警通道
         /// </summary>
-        [JsonProperty("ChannelType")]
+        [Newtonsoft.Json.JsonProperty("ChannelType")]
         public long? ChannelType{ get; set; }
 
         /// <summary>
         /// 20位国标通道编码
         /// </summary>
-        [JsonProperty("ChannelCode")]
+        [Newtonsoft.Json.JsonProperty("ChannelCode")]
         public string ChannelCode{ get; set; }
 
         /// <summary>
         /// 通道扩展信息
         /// </summary>
-        [JsonProperty("ExtraInformation")]
+        [Newtonsoft.Json.JsonProperty("ExtraInformation")]
         public string ExtraInformation{ get; set; }
 
         /// <summary>
         /// 通道在线状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 通道是否存在录像标识 0：无录像；1：有录像
         /// </summary>
-        [JsonProperty("IsRecord")]
+        [Newtonsoft.Json.JsonProperty("IsRecord")]
         public long? IsRecord{ get; set; }
 
         /// <summary>
         /// 通道所属设备唯一标识
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 通道所属虚拟组织的ID
         /// </summary>
-        [JsonProperty("BusinessGroupId")]
+        [Newtonsoft.Json.JsonProperty("BusinessGroupId")]
         public string BusinessGroupId{ get; set; }
 
 

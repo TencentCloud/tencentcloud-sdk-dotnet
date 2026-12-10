@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PortraitImageInfo : AbstractModel
+    public class PortraitImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>头像</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PortraitImage")]
+        [Newtonsoft.Json.JsonProperty("PortraitImage")]
         public string PortraitImage{ get; set; }
 
         /// <summary>
         /// <p>头像坐标</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageCoordinates")]
+        [Newtonsoft.Json.JsonProperty("ImageCoordinates")]
         public ImageCoordinates ImageCoordinates{ get; set; }
 
 

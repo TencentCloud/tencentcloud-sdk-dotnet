@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScanTaskStatusRequest : AbstractModel
+    public class DescribeScanTaskStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块类型 当前提供 Malware 木马 , Vul 漏洞 , Baseline 基线
         /// </summary>
-        [JsonProperty("ModuleType")]
+        [Newtonsoft.Json.JsonProperty("ModuleType")]
         public string ModuleType{ get; set; }
 
 

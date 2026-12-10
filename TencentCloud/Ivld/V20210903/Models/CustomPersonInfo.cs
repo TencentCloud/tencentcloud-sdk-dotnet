@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomPersonInfo : AbstractModel
+    public class CustomPersonInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义人物Id
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// 自定义人物姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 自定义人物简介信息
         /// </summary>
-        [JsonProperty("BasicInfo")]
+        [Newtonsoft.Json.JsonProperty("BasicInfo")]
         public string BasicInfo{ get; set; }
 
         /// <summary>
         /// 一级自定义人物类型
         /// </summary>
-        [JsonProperty("L1Category")]
+        [Newtonsoft.Json.JsonProperty("L1Category")]
         public string L1Category{ get; set; }
 
         /// <summary>
         /// 二级自定义人物类型
         /// </summary>
-        [JsonProperty("L2Category")]
+        [Newtonsoft.Json.JsonProperty("L2Category")]
         public string L2Category{ get; set; }
 
         /// <summary>
         /// 自定义人物图片信息
         /// </summary>
-        [JsonProperty("ImageInfoSet")]
+        [Newtonsoft.Json.JsonProperty("ImageInfoSet")]
         public PersonImageInfo[] ImageInfoSet{ get; set; }
 
         /// <summary>
         /// 自定义人物创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PGroup : AbstractModel
+    public class PGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限组ID
         /// </summary>
-        [JsonProperty("PGroupId")]
+        [Newtonsoft.Json.JsonProperty("PGroupId")]
         public string PGroupId{ get; set; }
 
         /// <summary>
         /// 权限组名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

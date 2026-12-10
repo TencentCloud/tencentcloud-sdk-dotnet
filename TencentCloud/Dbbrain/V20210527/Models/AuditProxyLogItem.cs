@@ -17,249 +17,247 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditProxyLogItem : AbstractModel
+    public class AuditProxyLogItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SQL 执行时间点（格式化字符串，yyyy-MM-dd HH:mm:ss）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// <p>集群 ID（dcdb/mariadb 集群标识，与 InstanceId 相同）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>影响行数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public long? AffectRows{ get; set; }
 
         /// <summary>
         /// <p>是否自动提交。1 表示开启，0 表示关闭。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Autocommit")]
+        [Newtonsoft.Json.JsonProperty("Autocommit")]
         public string Autocommit{ get; set; }
 
         /// <summary>
         /// <p>MySQL 网络协议命令类型（如 COM_QUERY、COM_CONNECT 等）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComType")]
+        [Newtonsoft.Json.JsonProperty("ComType")]
         public string ComType{ get; set; }
 
         /// <summary>
         /// <p>新建连接耗时。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConnTc")]
+        [Newtonsoft.Json.JsonProperty("ConnTc")]
         public long? ConnTc{ get; set; }
 
         /// <summary>
         /// <p>后端 DB 实例地址（多个用英文逗号分隔）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DBHost")]
+        [Newtonsoft.Json.JsonProperty("DBHost")]
         public string DBHost{ get; set; }
 
         /// <summary>
         /// <p>SQL 执行所在的数据库名。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string DBName{ get; set; }
 
         /// <summary>
         /// <p>SQL 执行返回的错误码，0 表示成功。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public string ErrCode{ get; set; }
 
         /// <summary>
         /// <p>错误信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrInfo")]
         public string ErrInfo{ get; set; }
 
         /// <summary>
         /// <p>SQL 执行耗时（微秒）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public long? ExecTime{ get; set; }
 
         /// <summary>
         /// <p>请求结束后仍占用的连接数（非事务请求通常为 0）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HoldConns")]
+        [Newtonsoft.Json.JsonProperty("HoldConns")]
         public string HoldConns{ get; set; }
 
         /// <summary>
         /// <p>客户端来源 IP。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>是否开启全局一致性读（0 否、1 是）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mc")]
+        [Newtonsoft.Json.JsonProperty("Mc")]
         public string Mc{ get; set; }
 
         /// <summary>
         /// <p>SQL 开始时间（微秒精度中的微秒部分）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlStartTimeUs")]
+        [Newtonsoft.Json.JsonProperty("SqlStartTimeUs")]
         public long? SqlStartTimeUs{ get; set; }
 
         /// <summary>
         /// <p>本次请求新建的连接数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NewConnNum")]
+        [Newtonsoft.Json.JsonProperty("NewConnNum")]
         public long? NewConnNum{ get; set; }
 
         /// <summary>
         /// <p>Proxy 代理节点地址。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProxyHost")]
+        [Newtonsoft.Json.JsonProperty("ProxyHost")]
         public string ProxyHost{ get; set; }
 
         /// <summary>
         /// <p>Proxy ID。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// <p>查询 ID（用于关联查询）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryId")]
+        [Newtonsoft.Json.JsonProperty("QueryId")]
         public string QueryId{ get; set; }
 
         /// <summary>
         /// <p>返回行数（扫描结果集行数）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SentRows")]
+        [Newtonsoft.Json.JsonProperty("SentRows")]
         public long? SentRows{ get; set; }
 
         /// <summary>
         /// <p>是否为 Proxy 改写后的查询：0 原始查询，1 改写后查询。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Splited")]
+        [Newtonsoft.Json.JsonProperty("Splited")]
         public long? Splited{ get; set; }
 
         /// <summary>
         /// <p>执行的 SQL 语句原文。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// <p>SQL 模板。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlTemplate")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplate")]
         public string SqlTemplate{ get; set; }
 
         /// <summary>
         /// <p>SQL 模板 ID。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlTemplateId")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplateId")]
         public string SqlTemplateId{ get; set; }
 
         /// <summary>
         /// <p>SQL 类型（如 Select、Insert、Create、Login、Set 等）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// <p>涉及的表（多表以英文逗号分隔）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public string Tables{ get; set; }
 
         /// <summary>
         /// <p>线程 ID。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThreadId")]
+        [Newtonsoft.Json.JsonProperty("ThreadId")]
         public string ThreadId{ get; set; }
 
         /// <summary>
         /// <p>SQL 开始时间（毫秒级时间戳）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlStartTime")]
+        [Newtonsoft.Json.JsonProperty("SqlStartTime")]
         public long? SqlStartTime{ get; set; }
 
         /// <summary>
         /// <p>执行 SQL 的数据库用户名。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// <p>客户端连接的 HostPort。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostPort")]
+        [Newtonsoft.Json.JsonProperty("HostPort")]
         public string HostPort{ get; set; }
 
         /// <summary>
         /// <p>Proxy 节点处理线程 ID。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProxyThread")]
+        [Newtonsoft.Json.JsonProperty("ProxyThread")]
         public string ProxyThread{ get; set; }
 
         /// <summary>
         /// <p>后端 DB Host 数量。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbHostNum")]
+        [Newtonsoft.Json.JsonProperty("DbHostNum")]
         public string DbHostNum{ get; set; }
 
         /// <summary>
         /// <p>业务码（由业务侧 SQL 注释中 i/o/p 等 KV 提取）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// <p>业务标签（根据业务码后置补齐）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BusinessTag")]
+        [Newtonsoft.Json.JsonProperty("BusinessTag")]
         public string BusinessTag{ get; set; }
 
 

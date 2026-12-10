@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplaceDirectConnectGatewayCcnRoutesRequest : AbstractModel
+    public class ReplaceDirectConnectGatewayCcnRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专线网关ID，形如：dcg-prpqlmg1
         /// </summary>
-        [JsonProperty("DirectConnectGatewayId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayId")]
         public string DirectConnectGatewayId{ get; set; }
 
         /// <summary>
         /// 需要连通的IDC网段列表
         /// </summary>
-        [JsonProperty("Routes")]
+        [Newtonsoft.Json.JsonProperty("Routes")]
         public DirectConnectGatewayCcnRoute[] Routes{ get; set; }
 
         /// <summary>
         /// 地址类型，支持：IPv4、IPv6。默认IPv4。
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
 

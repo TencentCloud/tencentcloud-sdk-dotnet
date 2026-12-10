@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateReceiverRequest : AbstractModel
+    public class CreateReceiverRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 收件人列表名称
         /// </summary>
-        [JsonProperty("ReceiversName")]
+        [Newtonsoft.Json.JsonProperty("ReceiversName")]
         public string ReceiversName{ get; set; }
 
         /// <summary>
         /// 收件人列表描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
 

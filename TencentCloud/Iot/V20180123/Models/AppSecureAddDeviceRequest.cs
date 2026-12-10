@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppSecureAddDeviceRequest : AbstractModel
+    public class AppSecureAddDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问Token
         /// </summary>
-        [JsonProperty("AccessToken")]
+        [Newtonsoft.Json.JsonProperty("AccessToken")]
         public string AccessToken{ get; set; }
 
         /// <summary>
         /// 设备签名
         /// </summary>
-        [JsonProperty("DeviceSignature")]
+        [Newtonsoft.Json.JsonProperty("DeviceSignature")]
         public string DeviceSignature{ get; set; }
 
 

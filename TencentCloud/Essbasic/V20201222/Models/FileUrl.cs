@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileUrl : AbstractModel
+    public class FileUrl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 下载文件的URL
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 下载文件的附加信息
         /// </summary>
-        [JsonProperty("Option")]
+        [Newtonsoft.Json.JsonProperty("Option")]
         public string Option{ get; set; }
 
         /// <summary>
         /// 下载文件所属的资源序号
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// 目录业务下，文件对应的流程
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
 

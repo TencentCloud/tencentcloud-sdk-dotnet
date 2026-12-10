@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UrlDecodeParam : AbstractModel
+    public class UrlDecodeParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 编码
         /// </summary>
-        [JsonProperty("CharsetName")]
+        [Newtonsoft.Json.JsonProperty("CharsetName")]
         public string CharsetName{ get; set; }
 
 

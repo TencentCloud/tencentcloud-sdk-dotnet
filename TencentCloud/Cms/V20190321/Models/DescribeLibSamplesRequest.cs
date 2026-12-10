@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLibSamplesRequest : AbstractModel
+    public class DescribeLibSamplesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 单页条数，最大为100条
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 条数偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 词库ID
         /// </summary>
-        [JsonProperty("LibID")]
+        [Newtonsoft.Json.JsonProperty("LibID")]
         public string LibID{ get; set; }
 
         /// <summary>
         /// 词内容过滤
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 违规类型列表过滤
         /// </summary>
-        [JsonProperty("EvilTypeList")]
+        [Newtonsoft.Json.JsonProperty("EvilTypeList")]
         public long?[] EvilTypeList{ get; set; }
 
         /// <summary>
         /// 样本词ID列表过滤
         /// </summary>
-        [JsonProperty("SampleIDs")]
+        [Newtonsoft.Json.JsonProperty("SampleIDs")]
         public string[] SampleIDs{ get; set; }
 
 

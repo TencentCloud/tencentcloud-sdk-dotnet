@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabaseProcedure : AbstractModel
+    public class DatabaseProcedure : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储过程名称
         /// </summary>
-        [JsonProperty("Proc")]
+        [Newtonsoft.Json.JsonProperty("Proc")]
         public string Proc{ get; set; }
 
 

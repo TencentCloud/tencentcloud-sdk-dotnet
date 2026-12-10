@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPromptTemplateRequest : AbstractModel
+    public class ModifyPromptTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>空间ID</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>提示词模板ID</p>
         /// </summary>
-        [JsonProperty("PromptTemplateId")]
+        [Newtonsoft.Json.JsonProperty("PromptTemplateId")]
         public string PromptTemplateId{ get; set; }
 
         /// <summary>
         /// <p>要更新的字段掩码</p>
         /// </summary>
-        [JsonProperty("UpdateMask")]
+        [Newtonsoft.Json.JsonProperty("UpdateMask")]
         public FieldMask UpdateMask{ get; set; }
 
         /// <summary>
         /// <p>提示词规格</p>
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public PromptTemplateSpec Spec{ get; set; }
 
 

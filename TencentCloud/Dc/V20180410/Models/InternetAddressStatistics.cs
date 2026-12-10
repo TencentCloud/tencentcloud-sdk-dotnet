@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternetAddressStatistics : AbstractModel
+    public class InternetAddressStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 互联网公网地址数量
         /// </summary>
-        [JsonProperty("SubnetNum")]
+        [Newtonsoft.Json.JsonProperty("SubnetNum")]
         public long? SubnetNum{ get; set; }
 
 

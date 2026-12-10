@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStatisticSummaryRequest : AbstractModel
+    public class DescribeStatisticSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定日期。格式【YYYY-MM-DD】
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutonomyEventVo : AbstractModel
+    public class AutonomyEventVo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自治事件ID。
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// 自治事件类型：支持RunningAutoRecovery，RedisAutoScale
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 自治事件状态：支持 RUNNING，FINISHED，TERMINATED
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 触发原因。	
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 自治任务触发时间。
         /// </summary>
-        [JsonProperty("TriggerTime")]
+        [Newtonsoft.Json.JsonProperty("TriggerTime")]
         public long? TriggerTime{ get; set; }
 
         /// <summary>
         /// 自治任务最后触发时间。
         /// </summary>
-        [JsonProperty("LastTriggerTime")]
+        [Newtonsoft.Json.JsonProperty("LastTriggerTime")]
         public long? LastTriggerTime{ get; set; }
 
         /// <summary>
         /// 自治任务创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 自治任务更新时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// 自治任务完成时间；非结束状态的时候，该值无意义。
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public long? FinishTime{ get; set; }
 
 

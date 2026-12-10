@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncBaselineDetectSummaryRequest : AbstractModel
+    public class SyncBaselineDetectSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用于计算检测中和进度的任务ID集合，一般不用传入
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public ulong?[] TaskIds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKTVSuggestionsResponse : AbstractModel
+    public class DescribeKTVSuggestionsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 联想词信息列表。返回总数最大为10。
         /// </summary>
-        [JsonProperty("KTVSuggestionInfoSet")]
+        [Newtonsoft.Json.JsonProperty("KTVSuggestionInfoSet")]
         public KTVSuggestionInfo[] KTVSuggestionInfoSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

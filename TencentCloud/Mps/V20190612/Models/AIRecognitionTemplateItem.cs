@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIRecognitionTemplateItem : AbstractModel
+    public class AIRecognitionTemplateItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频内容识别模板唯一标识。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// 视频内容识别模板名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 视频内容识别模板描述信息。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 人脸识别控制参数。
         /// </summary>
-        [JsonProperty("FaceConfigure")]
+        [Newtonsoft.Json.JsonProperty("FaceConfigure")]
         public FaceConfigureInfo FaceConfigure{ get; set; }
 
         /// <summary>
         /// 文本全文识别控制参数。
         /// </summary>
-        [JsonProperty("OcrFullTextConfigure")]
+        [Newtonsoft.Json.JsonProperty("OcrFullTextConfigure")]
         public OcrFullTextConfigureInfo OcrFullTextConfigure{ get; set; }
 
         /// <summary>
         /// 文本关键词识别控制参数。
         /// </summary>
-        [JsonProperty("OcrWordsConfigure")]
+        [Newtonsoft.Json.JsonProperty("OcrWordsConfigure")]
         public OcrWordsConfigureInfo OcrWordsConfigure{ get; set; }
 
         /// <summary>
         /// 语音全文识别控制参数。
         /// </summary>
-        [JsonProperty("AsrFullTextConfigure")]
+        [Newtonsoft.Json.JsonProperty("AsrFullTextConfigure")]
         public AsrFullTextConfigureInfo AsrFullTextConfigure{ get; set; }
 
         /// <summary>
         /// 语音关键词识别控制参数。
         /// </summary>
-        [JsonProperty("AsrWordsConfigure")]
+        [Newtonsoft.Json.JsonProperty("AsrWordsConfigure")]
         public AsrWordsConfigureInfo AsrWordsConfigure{ get; set; }
 
         /// <summary>
         /// 语音翻译控制参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TranslateConfigure")]
+        [Newtonsoft.Json.JsonProperty("TranslateConfigure")]
         public TranslateConfigureInfo TranslateConfigure{ get; set; }
 
         /// <summary>
         /// 模板创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 模板最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -97,7 +95,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// * Custom：用户自定义模板。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

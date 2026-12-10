@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateContent : AbstractModel
+    public class TemplateContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// base64之后的Html代码
         /// </summary>
-        [JsonProperty("Html")]
+        [Newtonsoft.Json.JsonProperty("Html")]
         public string Html{ get; set; }
 
         /// <summary>
         /// base64之后的文本内容
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

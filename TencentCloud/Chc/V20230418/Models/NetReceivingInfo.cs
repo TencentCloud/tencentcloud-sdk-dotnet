@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetReceivingInfo : AbstractModel
+    public class NetReceivingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备sn
         /// </summary>
-        [JsonProperty("DeviceSn")]
+        [Newtonsoft.Json.JsonProperty("DeviceSn")]
         public string DeviceSn{ get; set; }
 
         /// <summary>
         /// 设备型号-版本
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// 硬件备注
         /// </summary>
-        [JsonProperty("HardwareMemo")]
+        [Newtonsoft.Json.JsonProperty("HardwareMemo")]
         public string HardwareMemo{ get; set; }
 
         /// <summary>
         /// 厂商
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
 

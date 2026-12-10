@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnauthorizedCoresTendency : AbstractModel
+    public class UnauthorizedCoresTendency : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日期
         /// </summary>
-        [JsonProperty("DateTime")]
+        [Newtonsoft.Json.JsonProperty("DateTime")]
         public string DateTime{ get; set; }
 
         /// <summary>
         /// 未授权的核数
         /// </summary>
-        [JsonProperty("CoresCount")]
+        [Newtonsoft.Json.JsonProperty("CoresCount")]
         public long? CoresCount{ get; set; }
 
 

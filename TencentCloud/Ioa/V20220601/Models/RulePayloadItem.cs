@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RulePayloadItem : AbstractModel
+    public class RulePayloadItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段Key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FieldKey")]
+        [Newtonsoft.Json.JsonProperty("FieldKey")]
         public string FieldKey{ get; set; }
 
         /// <summary>
         /// 选项（eq:等于,neq:不等于,like,nlike,gt:大于,lt:小于,egt:大于等于,elt:小于等于）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Option")]
+        [Newtonsoft.Json.JsonProperty("Option")]
         public string Option{ get; set; }
 
         /// <summary>
         /// 值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }
 
         /// <summary>
         /// 嵌套条件组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Groups")]
+        [Newtonsoft.Json.JsonProperty("Groups")]
         public RulePayloadItem[] Groups{ get; set; }
 
         /// <summary>
         /// RelateOption 关系操作符（and/or），用于根级别条件关系
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelateOption")]
+        [Newtonsoft.Json.JsonProperty("RelateOption")]
         public string RelateOption{ get; set; }
 
         /// <summary>
         /// 值类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public string ValueType{ get; set; }
 
 

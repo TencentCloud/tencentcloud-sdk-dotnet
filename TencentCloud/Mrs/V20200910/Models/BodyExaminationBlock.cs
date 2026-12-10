@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BodyExaminationBlock : AbstractModel
+    public class BodyExaminationBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 体温
         /// </summary>
-        [JsonProperty("BodyTemperature")]
+        [Newtonsoft.Json.JsonProperty("BodyTemperature")]
         public BodyTemperatureBlock BodyTemperature{ get; set; }
 
         /// <summary>
         /// 脉搏
         /// </summary>
-        [JsonProperty("Pulse")]
+        [Newtonsoft.Json.JsonProperty("Pulse")]
         public BodyTemperatureBlock Pulse{ get; set; }
 
         /// <summary>
         /// 呼吸
         /// </summary>
-        [JsonProperty("Breathe")]
+        [Newtonsoft.Json.JsonProperty("Breathe")]
         public BodyTemperatureBlock Breathe{ get; set; }
 
         /// <summary>
         /// 血压
         /// </summary>
-        [JsonProperty("BloodPressure")]
+        [Newtonsoft.Json.JsonProperty("BloodPressure")]
         public BloodPressureBlock BloodPressure{ get; set; }
 
 

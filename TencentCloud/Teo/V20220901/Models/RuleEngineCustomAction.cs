@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleEngineCustomAction : AbstractModel
+    public class RuleEngineCustomAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>定制配置唯一 ID。</p>
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public string ActionId{ get; set; }
 
         /// <summary>
         /// <p>定制配置名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>定制配置描述。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>定制配置参数定义列表。</p>
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public RuleEngineCustomActionParameterSchema[] Parameters{ get; set; }
 
         /// <summary>
         /// <p>定制配置支持的匹配条件。</p><p>支持匹配条件参考官方文档 <a href="https://cloud.tencent.com/document/product/1552/125344">通用参考-配置语法-变量</a>。</p>
         /// </summary>
-        [JsonProperty("SupportedConditions")]
+        [Newtonsoft.Json.JsonProperty("SupportedConditions")]
         public string[] SupportedConditions{ get; set; }
 
 

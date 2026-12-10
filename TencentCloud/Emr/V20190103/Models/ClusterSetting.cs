@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterSetting : AbstractModel
+    public class ClusterSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,85 +27,85 @@ namespace TencentCloud.Emr.V20190103.Models
         /// PREPAID 包年包月。
         /// POSTPAID_BY_HOUR 按量计费，默认方式。
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// 是否为HA集群。
         /// </summary>
-        [JsonProperty("SupportHA")]
+        [Newtonsoft.Json.JsonProperty("SupportHA")]
         public bool? SupportHA{ get; set; }
 
         /// <summary>
         /// 集群所使用的安全组，目前仅支持一个。
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 实例位置。
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// 实例所在VPC。
         /// </summary>
-        [JsonProperty("VPCSettings")]
+        [Newtonsoft.Json.JsonProperty("VPCSettings")]
         public VPCSettings VPCSettings{ get; set; }
 
         /// <summary>
         /// 实例登录配置。
         /// </summary>
-        [JsonProperty("LoginSettings")]
+        [Newtonsoft.Json.JsonProperty("LoginSettings")]
         public LoginSettings LoginSettings{ get; set; }
 
         /// <summary>
         /// 实例标签，示例：["{\"TagKey\":\"test-tag1\",\"TagValue\":\"001\"}","{\"TagKey\":\"test-tag2\",\"TagValue\":\"002\"}"]。
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public string[] TagSpecification{ get; set; }
 
         /// <summary>
         /// 元数据库配置。
         /// </summary>
-        [JsonProperty("MetaDB")]
+        [Newtonsoft.Json.JsonProperty("MetaDB")]
         public MetaDbInfo MetaDB{ get; set; }
 
         /// <summary>
         /// 实例硬件配置。
         /// </summary>
-        [JsonProperty("ResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("ResourceSpec")]
         public JobFlowResourceSpec ResourceSpec{ get; set; }
 
         /// <summary>
         /// 是否申请公网IP，默认为false。
         /// </summary>
-        [JsonProperty("PublicIpAssigned")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAssigned")]
         public bool? PublicIpAssigned{ get; set; }
 
         /// <summary>
         /// 包年包月配置，只对包年包月集群生效。
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
         /// 集群置放群组。
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupIds")]
         public string DisasterRecoverGroupIds{ get; set; }
 
         /// <summary>
         /// 是否使用cbs加密。
         /// </summary>
-        [JsonProperty("CbsEncryptFlag")]
+        [Newtonsoft.Json.JsonProperty("CbsEncryptFlag")]
         public bool? CbsEncryptFlag{ get; set; }
 
         /// <summary>
         /// 是否使用远程登录，默认为false。
         /// </summary>
-        [JsonProperty("RemoteTcpDefaultPort")]
+        [Newtonsoft.Json.JsonProperty("RemoteTcpDefaultPort")]
         public bool? RemoteTcpDefaultPort{ get; set; }
 
 

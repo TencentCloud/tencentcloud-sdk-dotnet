@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserVpcConnectionRequest : AbstractModel
+    public class CreateUserVpcConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户vpcid
         /// </summary>
-        [JsonProperty("UserVpcId")]
+        [Newtonsoft.Json.JsonProperty("UserVpcId")]
         public string UserVpcId{ get; set; }
 
         /// <summary>
         /// 用户子网
         /// </summary>
-        [JsonProperty("UserSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UserSubnetId")]
         public string UserSubnetId{ get; set; }
 
         /// <summary>
         /// 用户终端节点名称
         /// </summary>
-        [JsonProperty("UserVpcEndpointName")]
+        [Newtonsoft.Json.JsonProperty("UserVpcEndpointName")]
         public string UserVpcEndpointName{ get; set; }
 
         /// <summary>
         /// 引擎网络ID
         /// </summary>
-        [JsonProperty("EngineNetworkId")]
+        [Newtonsoft.Json.JsonProperty("EngineNetworkId")]
         public string EngineNetworkId{ get; set; }
 
         /// <summary>
         /// 手动指定vip，不填自动分配子网下的一个ip
         /// </summary>
-        [JsonProperty("UserVpcEndpointVip")]
+        [Newtonsoft.Json.JsonProperty("UserVpcEndpointVip")]
         public string UserVpcEndpointVip{ get; set; }
 
 

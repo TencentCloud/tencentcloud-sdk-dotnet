@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendMessageCommandInput : AbstractModel
+    public class SendMessageCommandInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义消息，json格式字符串。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 消息重复次数，默认为 1。
         /// </summary>
-        [JsonProperty("Repeat")]
+        [Newtonsoft.Json.JsonProperty("Repeat")]
         public ulong? Repeat{ get; set; }
 
 

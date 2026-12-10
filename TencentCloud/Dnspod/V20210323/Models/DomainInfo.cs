@@ -17,227 +17,225 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainInfo : AbstractModel
+    public class DomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>域名ID</p>
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public ulong? DomainId{ get; set; }
 
         /// <summary>
         /// <p>域名状态，正常：ENABLE，暂停：PAUSE，封禁：SPAM</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>域名套餐等级</p>
         /// </summary>
-        [JsonProperty("Grade")]
+        [Newtonsoft.Json.JsonProperty("Grade")]
         public string Grade{ get; set; }
 
         /// <summary>
         /// <p>域名分组ID</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// <p>是否星标域名</p>
         /// </summary>
-        [JsonProperty("IsMark")]
+        [Newtonsoft.Json.JsonProperty("IsMark")]
         public string IsMark{ get; set; }
 
         /// <summary>
         /// <p>TTL(DNS记录缓存时间)，单位：秒</p>
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public ulong? TTL{ get; set; }
 
         /// <summary>
         /// <p>CNAME加速启用状态</p>
         /// </summary>
-        [JsonProperty("CnameSpeedup")]
+        [Newtonsoft.Json.JsonProperty("CnameSpeedup")]
         [System.Obsolete]
         public string CnameSpeedup{ get; set; }
 
         /// <summary>
         /// <p>域名备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>域名Punycode</p>
         /// </summary>
-        [JsonProperty("Punycode")]
+        [Newtonsoft.Json.JsonProperty("Punycode")]
         public string Punycode{ get; set; }
 
         /// <summary>
         /// <p>域名DNS状态，错误：dnserror，正常：空字符串</p>
         /// </summary>
-        [JsonProperty("DnsStatus")]
+        [Newtonsoft.Json.JsonProperty("DnsStatus")]
         [System.Obsolete]
         public string DnsStatus{ get; set; }
 
         /// <summary>
         /// <p>域名的NS列表</p>
         /// </summary>
-        [JsonProperty("DnspodNsList")]
+        [Newtonsoft.Json.JsonProperty("DnspodNsList")]
         public string[] DnspodNsList{ get; set; }
 
         /// <summary>
         /// <p>域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>域名等级代号</p>
         /// </summary>
-        [JsonProperty("GradeLevel")]
+        [Newtonsoft.Json.JsonProperty("GradeLevel")]
         public ulong? GradeLevel{ get; set; }
 
         /// <summary>
         /// <p>域名所属的用户ID</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public ulong? UserId{ get; set; }
 
         /// <summary>
         /// <p>是否为付费域名</p>
         /// </summary>
-        [JsonProperty("IsVip")]
+        [Newtonsoft.Json.JsonProperty("IsVip")]
         public string IsVip{ get; set; }
 
         /// <summary>
         /// <p>域名所有者的账号</p>
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// <p>域名等级的描述</p>
         /// </summary>
-        [JsonProperty("GradeTitle")]
+        [Newtonsoft.Json.JsonProperty("GradeTitle")]
         public string GradeTitle{ get; set; }
 
         /// <summary>
         /// <p>域名创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// <p>最后操作时间</p>
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public string UpdatedOn{ get; set; }
 
         /// <summary>
         /// <p>腾讯云账户Uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>域名实际使用的NS列表</p>
         /// </summary>
-        [JsonProperty("ActualNsList")]
+        [Newtonsoft.Json.JsonProperty("ActualNsList")]
         public string[] ActualNsList{ get; set; }
 
         /// <summary>
         /// <p>域名的记录数量</p>
         /// </summary>
-        [JsonProperty("RecordCount")]
+        [Newtonsoft.Json.JsonProperty("RecordCount")]
         public ulong? RecordCount{ get; set; }
 
         /// <summary>
         /// <p>域名所有者的账户昵称</p>
         /// </summary>
-        [JsonProperty("OwnerNick")]
+        [Newtonsoft.Json.JsonProperty("OwnerNick")]
         public string OwnerNick{ get; set; }
 
         /// <summary>
         /// <p>是否在付费套餐宽限期</p>
         /// </summary>
-        [JsonProperty("IsGracePeriod")]
+        [Newtonsoft.Json.JsonProperty("IsGracePeriod")]
         public string IsGracePeriod{ get; set; }
 
         /// <summary>
         /// <p>是否在付费套餐缓冲期</p>
         /// </summary>
-        [JsonProperty("VipBuffered")]
+        [Newtonsoft.Json.JsonProperty("VipBuffered")]
         public string VipBuffered{ get; set; }
 
         /// <summary>
         /// <p>VIP套餐有效期开始时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VipStartAt")]
+        [Newtonsoft.Json.JsonProperty("VipStartAt")]
         public string VipStartAt{ get; set; }
 
         /// <summary>
         /// <p>VIP套餐有效期结束时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VipEndAt")]
+        [Newtonsoft.Json.JsonProperty("VipEndAt")]
         public string VipEndAt{ get; set; }
 
         /// <summary>
         /// <p>VIP套餐自动续费标识。可能的值为：default-默认；no-不自动续费；yes-自动续费</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VipAutoRenew")]
+        [Newtonsoft.Json.JsonProperty("VipAutoRenew")]
         public string VipAutoRenew{ get; set; }
 
         /// <summary>
         /// <p>VIP套餐资源ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VipResourceId")]
+        [Newtonsoft.Json.JsonProperty("VipResourceId")]
         public string VipResourceId{ get; set; }
 
         /// <summary>
         /// <p>是否是子域名。</p>
         /// </summary>
-        [JsonProperty("IsSubDomain")]
+        [Newtonsoft.Json.JsonProperty("IsSubDomain")]
         public bool? IsSubDomain{ get; set; }
 
         /// <summary>
         /// <p>域名关联的标签列表</p>
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public TagItem[] TagList{ get; set; }
 
         /// <summary>
         /// <p>是否启用搜索引擎推送</p>
         /// </summary>
-        [JsonProperty("SearchEnginePush")]
+        [Newtonsoft.Json.JsonProperty("SearchEnginePush")]
         public string SearchEnginePush{ get; set; }
 
         /// <summary>
         /// <p>是否开启辅助 DNS</p>
         /// </summary>
-        [JsonProperty("SlaveDNS")]
+        [Newtonsoft.Json.JsonProperty("SlaveDNS")]
         public string SlaveDNS{ get; set; }
 
         /// <summary>
         /// <p>域名DNS状态，错误：dnserror，正常：空字符串</p>
         /// </summary>
-        [JsonProperty("DNSStatus")]
+        [Newtonsoft.Json.JsonProperty("DNSStatus")]
         public string DNSStatus{ get; set; }
 
         /// <summary>
         /// <p>CNAME加速启用状态</p>
         /// </summary>
-        [JsonProperty("CNAMESpeedup")]
+        [Newtonsoft.Json.JsonProperty("CNAMESpeedup")]
         public string CNAMESpeedup{ get; set; }
 
 

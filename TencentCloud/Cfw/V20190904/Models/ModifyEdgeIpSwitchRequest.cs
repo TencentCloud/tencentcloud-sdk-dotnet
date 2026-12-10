@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEdgeIpSwitchRequest : AbstractModel
+    public class ModifyEdgeIpSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>0 关闭开关<br>1 打开开关<br>2 不操作开关，此次切换模式</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>操作开关详情</p>
         /// </summary>
-        [JsonProperty("EdgeIpSwitchLst")]
+        [Newtonsoft.Json.JsonProperty("EdgeIpSwitchLst")]
         public EdgeIpSwitch[] EdgeIpSwitchLst{ get; set; }
 
         /// <summary>
         /// <p>0 不自动选择子网<br>1 自动选择子网创建私有连接</p>
         /// </summary>
-        [JsonProperty("AutoChooseSubnet")]
+        [Newtonsoft.Json.JsonProperty("AutoChooseSubnet")]
         public long? AutoChooseSubnet{ get; set; }
 
         /// <summary>
         /// <p>0 切换为旁路<br>1 切换为串行<br>2 不切换模式，此次操作开关</p>
         /// </summary>
-        [JsonProperty("SwitchMode")]
+        [Newtonsoft.Json.JsonProperty("SwitchMode")]
         public long? SwitchMode{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoRecordStreamRes : AbstractModel
+    public class VideoRecordStreamRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// FLV协议格式视频流
         /// </summary>
-        [JsonProperty("FLV")]
+        [Newtonsoft.Json.JsonProperty("FLV")]
         public string FLV{ get; set; }
 
         /// <summary>
         /// RTMP协议格式视频流
         /// </summary>
-        [JsonProperty("RTMP")]
+        [Newtonsoft.Json.JsonProperty("RTMP")]
         public string RTMP{ get; set; }
 
         /// <summary>
         /// HLS协议格式视频流
         /// </summary>
-        [JsonProperty("HLS")]
+        [Newtonsoft.Json.JsonProperty("HLS")]
         public string HLS{ get; set; }
 
         /// <summary>
         /// WebRtc协议格式视频流
         /// </summary>
-        [JsonProperty("WebRTC")]
+        [Newtonsoft.Json.JsonProperty("WebRTC")]
         public string WebRTC{ get; set; }
 
         /// <summary>
         /// RAW协议格式视频流
         /// </summary>
-        [JsonProperty("RAW")]
+        [Newtonsoft.Json.JsonProperty("RAW")]
         public RawInfo RAW{ get; set; }
 
         /// <summary>
         /// 视频流的唯一标识
         /// </summary>
-        [JsonProperty("Stream")]
+        [Newtonsoft.Json.JsonProperty("Stream")]
         public string Stream{ get; set; }
 
 

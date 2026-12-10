@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tsi.V20210325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TongChuanRecognizeRequest : AbstractModel
+    public class TongChuanRecognizeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一段完整的语音对应一个SessionUuid
         /// </summary>
-        [JsonProperty("SessionUuid")]
+        [Newtonsoft.Json.JsonProperty("SessionUuid")]
         public string SessionUuid{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Tsi.V20210325.Models
         /// ko：韩语
         /// yue：粤语
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
@@ -49,49 +47,49 @@ namespace TencentCloud.Tsi.V20210325.Models
         /// <li>ko（韩语）：zh（中文）</li>
         /// <li>yue（粤语）：zh（中文）</li>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// 语音编码类型，1-pcm
         /// </summary>
-        [JsonProperty("AudioFormat")]
+        [Newtonsoft.Json.JsonProperty("AudioFormat")]
         public ulong? AudioFormat{ get; set; }
 
         /// <summary>
         /// 语音分片的序号，从0开始
         /// </summary>
-        [JsonProperty("Seq")]
+        [Newtonsoft.Json.JsonProperty("Seq")]
         public ulong? Seq{ get; set; }
 
         /// <summary>
         /// 语音开始的时间戳
         /// </summary>
-        [JsonProperty("Utc")]
+        [Newtonsoft.Json.JsonProperty("Utc")]
         public ulong? Utc{ get; set; }
 
         /// <summary>
         /// 是否最后一片语音分片，0-否，1-是
         /// </summary>
-        [JsonProperty("IsEnd")]
+        [Newtonsoft.Json.JsonProperty("IsEnd")]
         public ulong? IsEnd{ get; set; }
 
         /// <summary>
         /// 翻译时机，0-不翻译 2-句子实时翻译
         /// </summary>
-        [JsonProperty("TranslateTime")]
+        [Newtonsoft.Json.JsonProperty("TranslateTime")]
         public ulong? TranslateTime{ get; set; }
 
         /// <summary>
         /// 语音分片内容进行 Base64 编码后的字符串。音频内容需包含有效并可识别的文本信息。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// TTS播报控制参数	
         /// </summary>
-        [JsonProperty("TTS")]
+        [Newtonsoft.Json.JsonProperty("TTS")]
         public TTS TTS{ get; set; }
 
 

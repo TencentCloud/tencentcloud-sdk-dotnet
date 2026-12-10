@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkGroupDetailInfo : AbstractModel
+    public class WorkGroupDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作组Id
         /// </summary>
-        [JsonProperty("WorkGroupId")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupId")]
         public long? WorkGroupId{ get; set; }
 
         /// <summary>
         /// 工作组名称
         /// </summary>
-        [JsonProperty("WorkGroupName")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupName")]
         public string WorkGroupName{ get; set; }
 
         /// <summary>
         /// 包含的信息类型。User：用户信息；DataAuth：数据权限；EngineAuth:引擎权限
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 工作组上绑定的用户集合
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public Users UserInfo{ get; set; }
 
         /// <summary>
         /// 数据权限集合
         /// </summary>
-        [JsonProperty("DataPolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("DataPolicyInfo")]
         public Policys DataPolicyInfo{ get; set; }
 
         /// <summary>
         /// 引擎权限集合
         /// </summary>
-        [JsonProperty("EnginePolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("EnginePolicyInfo")]
         public Policys EnginePolicyInfo{ get; set; }
 
         /// <summary>
         /// 工作组描述信息
         /// </summary>
-        [JsonProperty("WorkGroupDescription")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupDescription")]
         public string WorkGroupDescription{ get; set; }
 
         /// <summary>
         /// 行过滤信息集合
         /// </summary>
-        [JsonProperty("RowFilterInfo")]
+        [Newtonsoft.Json.JsonProperty("RowFilterInfo")]
         public Policys RowFilterInfo{ get; set; }
 
         /// <summary>
         /// 数据目录权限集
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogPolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("CatalogPolicyInfo")]
         public Policy CatalogPolicyInfo{ get; set; }
 
         /// <summary>
         /// 数据目录权限
         /// </summary>
-        [JsonProperty("DataCatalogPolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("DataCatalogPolicyInfo")]
         public Policys DataCatalogPolicyInfo{ get; set; }
 
         /// <summary>
         /// 模型权限
         /// </summary>
-        [JsonProperty("ModelPolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("ModelPolicyInfo")]
         public Policys ModelPolicyInfo{ get; set; }
 
 

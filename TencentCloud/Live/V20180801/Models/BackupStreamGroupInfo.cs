@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupStreamGroupInfo : AbstractModel
+    public class BackupStreamGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// 主备流信息。
         /// </summary>
-        [JsonProperty("BackupList")]
+        [Newtonsoft.Json.JsonProperty("BackupList")]
         public BackupStreamDetailData[] BackupList{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0 - 未开启。
         /// 1 - 已开启。
         /// </summary>
-        [JsonProperty("OptimalEnable")]
+        [Newtonsoft.Json.JsonProperty("OptimalEnable")]
         public long? OptimalEnable{ get; set; }
 
         /// <summary>
         /// 域名分组的分组名称。
         /// </summary>
-        [JsonProperty("HostGroupName")]
+        [Newtonsoft.Json.JsonProperty("HostGroupName")]
         public string HostGroupName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxDLPURLRuleItem : AbstractModel
+    public class TrafficSandboxDLPURLRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 外发对象列表（域名/URL）
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string[] URL{ get; set; }
 
         /// <summary>
         /// 排除对象列表
         /// </summary>
-        [JsonProperty("URLExcept")]
+        [Newtonsoft.Json.JsonProperty("URLExcept")]
         public string[] URLExcept{ get; set; }
 
 

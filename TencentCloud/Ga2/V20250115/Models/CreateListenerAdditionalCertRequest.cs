@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateListenerAdditionalCertRequest : AbstractModel
+    public class CreateListenerAdditionalCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全球加速实例ID。</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>监听器ID。</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>证书ID。</p><p>当前只能添加服务器证书。</p>
         /// </summary>
-        [JsonProperty("AdditionalCertificates")]
+        [Newtonsoft.Json.JsonProperty("AdditionalCertificates")]
         public string[] AdditionalCertificates{ get; set; }
 
 

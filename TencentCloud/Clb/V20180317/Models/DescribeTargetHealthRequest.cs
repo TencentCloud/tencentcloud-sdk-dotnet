@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTargetHealthRequest : AbstractModel
+    public class DescribeTargetHealthRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>要查询的负载均衡实例ID列表。数组大小最大支持30。</p>
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
         /// <summary>
         /// <p>要查询的监听器ID列表。</p>
         /// </summary>
-        [JsonProperty("ListenerIds")]
+        [Newtonsoft.Json.JsonProperty("ListenerIds")]
         public string[] ListenerIds{ get; set; }
 
         /// <summary>
         /// <p>要查询的转发规则ID列表。</p>
         /// </summary>
-        [JsonProperty("LocationIds")]
+        [Newtonsoft.Json.JsonProperty("LocationIds")]
         public string[] LocationIds{ get; set; }
 
 

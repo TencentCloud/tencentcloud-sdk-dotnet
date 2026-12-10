@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFullBackupSetDetailRequest : AbstractModel
+    public class DescribeFullBackupSetDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全量备份集 ID。可通过 DescribeFullBackupSets 接口获取。</p>
         /// </summary>
-        [JsonProperty("BackupSetId")]
+        [Newtonsoft.Json.JsonProperty("BackupSetId")]
         public string BackupSetId{ get; set; }
 
 

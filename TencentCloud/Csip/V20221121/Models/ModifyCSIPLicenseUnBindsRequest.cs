@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCSIPLicenseUnBindsRequest : AbstractModel
+    public class ModifyCSIPLicenseUnBindsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待解绑的实例ID列表（IsAll=true时可不传）</p>
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>是否解绑全部已绑定主机授权机器</p>
         /// </summary>
-        [JsonProperty("IsAll")]
+        [Newtonsoft.Json.JsonProperty("IsAll")]
         public bool? IsAll{ get; set; }
 
 

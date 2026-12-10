@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopInvocationRequest : AbstractModel
+    public class StopInvocationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云桌面实例ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>任务ID。</p>
         /// </summary>
-        [JsonProperty("InvokeId")]
+        [Newtonsoft.Json.JsonProperty("InvokeId")]
         public string InvokeId{ get; set; }
 
 

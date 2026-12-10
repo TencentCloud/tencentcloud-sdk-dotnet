@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskCenterOverviewTrendAnalysis : AbstractModel
+    public class RiskCenterOverviewTrendAnalysis : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 端口数
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 漏洞数
         /// </summary>
-        [JsonProperty("VUL")]
+        [Newtonsoft.Json.JsonProperty("VUL")]
         public long? VUL{ get; set; }
 
         /// <summary>
         /// 弱口令数
         /// </summary>
-        [JsonProperty("WeakPassword")]
+        [Newtonsoft.Json.JsonProperty("WeakPassword")]
         public long? WeakPassword{ get; set; }
 
         /// <summary>
         /// 网站数
         /// </summary>
-        [JsonProperty("Website")]
+        [Newtonsoft.Json.JsonProperty("Website")]
         public long? Website{ get; set; }
 
         /// <summary>
         /// 配置数
         /// </summary>
-        [JsonProperty("CFG")]
+        [Newtonsoft.Json.JsonProperty("CFG")]
         public long? CFG{ get; set; }
 
         /// <summary>
         /// 测绘风险数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public long? Server{ get; set; }
 
         /// <summary>
         /// 主机风险配置数量
         /// </summary>
-        [JsonProperty("HostCFG")]
+        [Newtonsoft.Json.JsonProperty("HostCFG")]
         public long? HostCFG{ get; set; }
 
         /// <summary>
         /// 容器基线风险配置数量
         /// </summary>
-        [JsonProperty("PodCFG")]
+        [Newtonsoft.Json.JsonProperty("PodCFG")]
         public long? PodCFG{ get; set; }
 
 

@@ -17,184 +17,182 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DedicatedClusterOrder : AbstractModel
+    public class DedicatedClusterOrder : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专用集群id
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
         /// <summary>
         /// 专用集群类型id（移到下一层级，已经废弃，后续将删除）
         /// </summary>
-        [JsonProperty("DedicatedClusterTypeId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterTypeId")]
         [System.Obsolete]
         public string DedicatedClusterTypeId{ get; set; }
 
         /// <summary>
         /// 支持的存储类型列表（移到下一层级，已经废弃，后续将删除）
         /// </summary>
-        [JsonProperty("SupportedStorageType")]
+        [Newtonsoft.Json.JsonProperty("SupportedStorageType")]
         [System.Obsolete]
         public string[] SupportedStorageType{ get; set; }
 
         /// <summary>
         /// 支持的上连交换机的链路传输速率(GiB)（移到下一层级，已经废弃，后续将删除）
         /// </summary>
-        [JsonProperty("SupportedUplinkSpeed")]
+        [Newtonsoft.Json.JsonProperty("SupportedUplinkSpeed")]
         [System.Obsolete]
         public long?[] SupportedUplinkSpeed{ get; set; }
 
         /// <summary>
         /// 支持的实例族列表（移到下一层级，已经废弃，后续将删除）
         /// </summary>
-        [JsonProperty("SupportedInstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("SupportedInstanceFamily")]
         [System.Obsolete]
         public string[] SupportedInstanceFamily{ get; set; }
 
         /// <summary>
         /// 地板承重要求(KG)
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// 功率要求(KW)
         /// </summary>
-        [JsonProperty("PowerDraw")]
+        [Newtonsoft.Json.JsonProperty("PowerDraw")]
         public float? PowerDraw{ get; set; }
 
         /// <summary>
         /// 订单状态
         /// </summary>
-        [JsonProperty("OrderStatus")]
+        [Newtonsoft.Json.JsonProperty("OrderStatus")]
         public string OrderStatus{ get; set; }
 
         /// <summary>
         /// 订单创建的时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 大订单ID
         /// </summary>
-        [JsonProperty("DedicatedClusterOrderId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterOrderId")]
         public string DedicatedClusterOrderId{ get; set; }
 
         /// <summary>
         /// 订单类型，创建CREATE或扩容EXTEND
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 子订单详情列表
         /// </summary>
-        [JsonProperty("DedicatedClusterOrderItems")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterOrderItems")]
         public DedicatedClusterOrderItem[] DedicatedClusterOrderItems{ get; set; }
 
         /// <summary>
         /// cpu值
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// mem值
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
         /// <summary>
         /// gpu值
         /// </summary>
-        [JsonProperty("Gpu")]
+        [Newtonsoft.Json.JsonProperty("Gpu")]
         public long? Gpu{ get; set; }
 
         /// <summary>
         /// 0代表未支付，1代表已支付
         /// </summary>
-        [JsonProperty("PayStatus")]
+        [Newtonsoft.Json.JsonProperty("PayStatus")]
         public long? PayStatus{ get; set; }
 
         /// <summary>
         /// 支付方式，一次性、按月、按年
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public string PayType{ get; set; }
 
         /// <summary>
         /// 购买时长的单位
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 购买时长
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// 订单类型
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
         /// <summary>
         /// 验收状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public string CheckStatus{ get; set; }
 
         /// <summary>
         /// 交付预期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeliverExpectTime")]
+        [Newtonsoft.Json.JsonProperty("DeliverExpectTime")]
         public string DeliverExpectTime{ get; set; }
 
         /// <summary>
         /// 交付实际完成时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeliverFinishTime")]
+        [Newtonsoft.Json.JsonProperty("DeliverFinishTime")]
         public string DeliverFinishTime{ get; set; }
 
         /// <summary>
         /// 验收预期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckExpectTime")]
+        [Newtonsoft.Json.JsonProperty("CheckExpectTime")]
         public string CheckExpectTime{ get; set; }
 
         /// <summary>
         /// 验收实际完成时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckFinishTime")]
+        [Newtonsoft.Json.JsonProperty("CheckFinishTime")]
         public string CheckFinishTime{ get; set; }
 
         /// <summary>
         /// 订单SLA
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrderSLA")]
+        [Newtonsoft.Json.JsonProperty("OrderSLA")]
         public string OrderSLA{ get; set; }
 
         /// <summary>
         /// 订单支付计划
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrderPayPlan")]
+        [Newtonsoft.Json.JsonProperty("OrderPayPlan")]
         public string OrderPayPlan{ get; set; }
 
 

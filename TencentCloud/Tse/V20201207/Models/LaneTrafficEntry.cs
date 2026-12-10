@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LaneTrafficEntry : AbstractModel
+    public class LaneTrafficEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,28 +28,28 @@ namespace TencentCloud.Tse.V20201207.Models
         ///    // type == "polarismesh.cn/service, 则 selector 为 ServiceSelector
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EntryType")]
+        [Newtonsoft.Json.JsonProperty("EntryType")]
         public string EntryType{ get; set; }
 
         /// <summary>
         /// TSE云原生网关选择器
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TSEGatewaySelector")]
+        [Newtonsoft.Json.JsonProperty("TSEGatewaySelector")]
         public TSEGatewaySelector TSEGatewaySelector{ get; set; }
 
         /// <summary>
         /// 微服务网关选择器
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceGatewaySelector")]
+        [Newtonsoft.Json.JsonProperty("ServiceGatewaySelector")]
         public ServiceGatewaySelector ServiceGatewaySelector{ get; set; }
 
         /// <summary>
         /// 普通微服务选择器
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceSelector")]
+        [Newtonsoft.Json.JsonProperty("ServiceSelector")]
         public ServiceSelector ServiceSelector{ get; set; }
 
 

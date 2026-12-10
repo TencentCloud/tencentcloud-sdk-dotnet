@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanDetailItem : AbstractModel
+    public class ScanDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户ID，也可以为手机号</p>
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public string Uid{ get; set; }
 
         /// <summary>
         /// <p>时间</p><p>参数格式：YYYYMMDDHHMMSS</p>
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// <p>省</p>
         /// </summary>
-        [JsonProperty("ProvinceName")]
+        [Newtonsoft.Json.JsonProperty("ProvinceName")]
         public string ProvinceName{ get; set; }
 
         /// <summary>
         /// <p>市</p>
         /// </summary>
-        [JsonProperty("CityName")]
+        [Newtonsoft.Json.JsonProperty("CityName")]
         public string CityName{ get; set; }
 
         /// <summary>
         /// <p>区</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>品牌</p>
         /// </summary>
-        [JsonProperty("BrandName")]
+        [Newtonsoft.Json.JsonProperty("BrandName")]
         public string BrandName{ get; set; }
 
         /// <summary>
         /// <p>品规</p>
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// <p>IP，可选，需符合IP格式</p>
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// <p>码</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// <p>Uid扩展字段</p>
         /// </summary>
-        [JsonProperty("ExtUid")]
+        [Newtonsoft.Json.JsonProperty("ExtUid")]
         public string ExtUid{ get; set; }
 
         /// <summary>
         /// <p>维度</p><p>取值范围：[-90, 90]</p>
         /// </summary>
-        [JsonProperty("Latitude")]
+        [Newtonsoft.Json.JsonProperty("Latitude")]
         public float? Latitude{ get; set; }
 
         /// <summary>
         /// <p>精度</p><p>取值范围：[-180, 180]</p>
         /// </summary>
-        [JsonProperty("Longitude")]
+        [Newtonsoft.Json.JsonProperty("Longitude")]
         public float? Longitude{ get; set; }
 
 

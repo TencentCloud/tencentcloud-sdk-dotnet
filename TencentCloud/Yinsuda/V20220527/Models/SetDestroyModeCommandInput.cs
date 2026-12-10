@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetDestroyModeCommandInput : AbstractModel
+    public class SetDestroyModeCommandInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Yinsuda.V20220527.Models
         /// <li>Expire：房间没人时过期自动销毁</li>
         /// <li>Never：不自动销毁，需手动销毁</li>默认为：Auto。
         /// </summary>
-        [JsonProperty("DestroyMode")]
+        [Newtonsoft.Json.JsonProperty("DestroyMode")]
         public string DestroyMode{ get; set; }
 
         /// <summary>
         /// 过期销毁时间，单位：秒，当DestroyMode取Expire时必填。
         /// </summary>
-        [JsonProperty("DestroyExpireTime")]
+        [Newtonsoft.Json.JsonProperty("DestroyExpireTime")]
         public long? DestroyExpireTime{ get; set; }
 
 

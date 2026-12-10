@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorOverview : AbstractModel
+    public class MonitorOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 近24小时调用数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InvocationCountOfDay")]
+        [Newtonsoft.Json.JsonProperty("InvocationCountOfDay")]
         public string InvocationCountOfDay{ get; set; }
 
         /// <summary>
         /// 总调用数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InvocationCount")]
+        [Newtonsoft.Json.JsonProperty("InvocationCount")]
         public string InvocationCount{ get; set; }
 
         /// <summary>
         /// 近24小时调用错误数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorCountOfDay")]
+        [Newtonsoft.Json.JsonProperty("ErrorCountOfDay")]
         public string ErrorCountOfDay{ get; set; }
 
         /// <summary>
         /// 总调用错误数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorCount")]
+        [Newtonsoft.Json.JsonProperty("ErrorCount")]
         public string ErrorCount{ get; set; }
 
         /// <summary>
         /// 近24小时调用成功率
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessRatioOfDay")]
+        [Newtonsoft.Json.JsonProperty("SuccessRatioOfDay")]
         public string SuccessRatioOfDay{ get; set; }
 
         /// <summary>
         /// 总调用成功率
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessRatio")]
+        [Newtonsoft.Json.JsonProperty("SuccessRatio")]
         public string SuccessRatio{ get; set; }
 
 

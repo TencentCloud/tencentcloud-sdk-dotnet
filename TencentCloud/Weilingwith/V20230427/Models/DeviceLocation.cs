@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceLocation : AbstractModel
+    public class DeviceLocation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 点位X坐标值
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public float? X{ get; set; }
 
         /// <summary>
         /// 点位Y坐标值
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public float? Y{ get; set; }
 
         /// <summary>
         /// 点位Z坐标值
         /// </summary>
-        [JsonProperty("Z")]
+        [Newtonsoft.Json.JsonProperty("Z")]
         public float? Z{ get; set; }
 
 

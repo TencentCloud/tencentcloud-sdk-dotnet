@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySuperPlayerConfigRequest : AbstractModel
+    public class ModifySuperPlayerConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 播放器配置名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Transcode：转码输出；</li>
         /// <li>Original：原始音视频。</li>
         /// </summary>
-        [JsonProperty("AudioVideoType")]
+        [Newtonsoft.Json.JsonProperty("AudioVideoType")]
         public string AudioVideoType{ get; set; }
 
         /// <summary>
@@ -50,43 +48,43 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON：开启，表示仅播放 DRM  保护的自适应码流输出；</li>
         /// <li>OFF：关闭，表示播放未加密的自适应码流输出。</li>
         /// </summary>
-        [JsonProperty("DrmSwitch")]
+        [Newtonsoft.Json.JsonProperty("DrmSwitch")]
         public string DrmSwitch{ get; set; }
 
         /// <summary>
         /// 允许输出的未加密的自适应码流模板 ID。
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingDefinition")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingDefinition")]
         public ulong? AdaptiveDynamicStreamingDefinition{ get; set; }
 
         /// <summary>
         /// 允许输出的 DRM 自适应码流模板内容。
         /// </summary>
-        [JsonProperty("DrmStreamingsInfo")]
+        [Newtonsoft.Json.JsonProperty("DrmStreamingsInfo")]
         public DrmStreamingsInfoForUpdate DrmStreamingsInfo{ get; set; }
 
         /// <summary>
         /// 允许输出的转码模板 ID。
         /// </summary>
-        [JsonProperty("TranscodeDefinition")]
+        [Newtonsoft.Json.JsonProperty("TranscodeDefinition")]
         public ulong? TranscodeDefinition{ get; set; }
 
         /// <summary>
         /// 允许输出的雪碧图模板 ID。
         /// </summary>
-        [JsonProperty("ImageSpriteDefinition")]
+        [Newtonsoft.Json.JsonProperty("ImageSpriteDefinition")]
         public ulong? ImageSpriteDefinition{ get; set; }
 
         /// <summary>
         /// 播放器对于不同分辨率的子流展示名字。
         /// </summary>
-        [JsonProperty("ResolutionNames")]
+        [Newtonsoft.Json.JsonProperty("ResolutionNames")]
         public ResolutionNameInfo[] ResolutionNames{ get; set; }
 
         /// <summary>
         /// 播放时使用的域名。填 Default 表示使用[默认分发配置](https://cloud.tencent.com/document/product/266/33373)中的域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
@@ -95,13 +93,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>HTTP；</li>
         /// <li>HTTPS。</li>
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
         /// <summary>
         /// 模板描述信息，长度限制：256 个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
 

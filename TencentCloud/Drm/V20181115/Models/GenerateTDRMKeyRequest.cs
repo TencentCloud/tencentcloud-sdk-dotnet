@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Drm.V20181115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateTDRMKeyRequest : AbstractModel
+    public class GenerateTDRMKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 使用的DRM方案类型，接口取值 NORMALAES 。
         /// </summary>
-        [JsonProperty("DrmType")]
+        [Newtonsoft.Json.JsonProperty("DrmType")]
         public string DrmType{ get; set; }
 
         /// <summary>
         /// 加密的track列表，接口取值 SD 。
         /// </summary>
-        [JsonProperty("Tracks")]
+        [Newtonsoft.Json.JsonProperty("Tracks")]
         public string[] Tracks{ get; set; }
 
         /// <summary>
         /// 一个加密内容的唯一标识。
         /// </summary>
-        [JsonProperty("ContentId")]
+        [Newtonsoft.Json.JsonProperty("ContentId")]
         public string ContentId{ get; set; }
 
         /// <summary>
         /// 内容类型。接口取值 LiveVideo 。
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
 

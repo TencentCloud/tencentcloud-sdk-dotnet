@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquireCkafkaPriceRequest : AbstractModel
+    public class InquireCkafkaPriceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 国内站标准版填写standards2, 国际站标准版填写standard,专业版填写profession,高级版填写premium
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 购买/续费付费类型(购买时不填的话, 默认获取购买包年包月一个月的费用)
         /// </summary>
-        [JsonProperty("InstanceChargeParam")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeParam")]
         public InstanceChargeParam InstanceChargeParam{ get; set; }
 
         /// <summary>
         /// 购买/续费时购买的实例数量(不填时, 默认为1个)
         /// </summary>
-        [JsonProperty("InstanceNum")]
+        [Newtonsoft.Json.JsonProperty("InstanceNum")]
         public long? InstanceNum{ get; set; }
 
         /// <summary>
         /// 实例内网带宽大小, 单位MB/s (购买时必填，专业版/高级版询价时带宽信息必填)
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// 实例的硬盘购买类型以及大小 (购买时必填，专业版/高级版询价时磁盘信息必填)
         /// </summary>
-        [JsonProperty("InquiryDiskParam")]
+        [Newtonsoft.Json.JsonProperty("InquiryDiskParam")]
         public InquiryDiskParam InquiryDiskParam{ get; set; }
 
         /// <summary>
         /// 实例消息保留时间大小, 单位小时 (购买时必填)
         /// </summary>
-        [JsonProperty("MessageRetention")]
+        [Newtonsoft.Json.JsonProperty("MessageRetention")]
         public long? MessageRetention{ get; set; }
 
         /// <summary>
         /// 购买实例topic数, 单位个 (购买时必填)
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public long? Topic{ get; set; }
 
         /// <summary>
@@ -71,37 +69,37 @@ namespace TencentCloud.Ckafka.V20190819.Models
         /// 分区上限 最大值: 40000,步长: 100
         /// 可以通过以下链接查看规格限制: https://cloud.tencent.com/document/product/597/122563
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public long? Partition{ get; set; }
 
         /// <summary>
         /// 购买地域, 可通过查看DescribeCkafkaZone这个接口获取ZoneId
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public long?[] ZoneIds{ get; set; }
 
         /// <summary>
         /// 标记操作, 新购填写purchase, 续费填写renew, (不填时, 默认为purchase)
         /// </summary>
-        [JsonProperty("CategoryAction")]
+        [Newtonsoft.Json.JsonProperty("CategoryAction")]
         public string CategoryAction{ get; set; }
 
         /// <summary>
         /// 国内站购买的版本, sv_ckafka_instance_s2_1(入门型), sv_ckafka_instance_s2_2(标准版), sv_ckafka_instance_s2_3(进阶型), 如果instanceType为standards2, 但该参数为空, 则默认值为sv_ckafka_instance_s2_1
         /// </summary>
-        [JsonProperty("BillType")]
+        [Newtonsoft.Json.JsonProperty("BillType")]
         public string BillType{ get; set; }
 
         /// <summary>
         /// 公网带宽计费模式, 目前只有专业版支持公网带宽 (购买公网带宽时必填),取值为3的倍数
         /// </summary>
-        [JsonProperty("PublicNetworkParam")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkParam")]
         public InquiryPublicNetworkParam PublicNetworkParam{ get; set; }
 
         /// <summary>
         /// 续费时的实例id, 续费时填写
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

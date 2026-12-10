@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLibraryRequest : AbstractModel
+    public class CreateLibraryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>媒体库名称，最多 50 个字符</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>备注，最多 250 个字符</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>存储桶全名，新建后不可更改。当前版本不再支持指定存储桶。</p>
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// <p>存储桶所在地域，新建后不可更改。当前版本不再支持指定存储桶所在地域。</p>
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// <p>媒体库配置项，部分参数新建后不可更改</p>
         /// </summary>
-        [JsonProperty("LibraryExtension")]
+        [Newtonsoft.Json.JsonProperty("LibraryExtension")]
         public LibraryExtension LibraryExtension{ get; set; }
 
         /// <summary>
         /// <p>媒体库标签列表。</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ResourceTag[] Tags{ get; set; }
 
 

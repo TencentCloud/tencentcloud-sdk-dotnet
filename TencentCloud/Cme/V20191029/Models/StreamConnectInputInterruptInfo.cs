@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamConnectInputInterruptInfo : AbstractModel
+    public class StreamConnectInputInterruptInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>Main：主源；</li>
         /// <li>Backup：备源。</li>
         /// </summary>
-        [JsonProperty("EndPoint")]
+        [Newtonsoft.Json.JsonProperty("EndPoint")]
         public string EndPoint{ get; set; }
 
 

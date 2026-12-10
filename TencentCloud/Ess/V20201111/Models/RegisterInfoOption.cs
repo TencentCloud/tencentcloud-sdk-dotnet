@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterInfoOption : AbstractModel
+    public class RegisterInfoOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 注意：
         /// RegisterInfo 中的LegalName值不为空的时候，才可设置为不可编辑。
         /// </summary>
-        [JsonProperty("LegalNameSame")]
+        [Newtonsoft.Json.JsonProperty("LegalNameSame")]
         public bool? LegalNameSame{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 注意：
         /// RegisterInfo 中的UnifiedSocialCreditCode值不为空的时候，才可设置为不可编辑。
         /// </summary>
-        [JsonProperty("UnifiedSocialCreditCodeCNameSame")]
+        [Newtonsoft.Json.JsonProperty("UnifiedSocialCreditCodeCNameSame")]
         [System.Obsolete]
         public bool? UnifiedSocialCreditCodeCNameSame{ get; set; }
 
@@ -57,7 +55,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 注意：
         /// RegisterInfo 中的OrganizationIdCardType值不为空的时候，才可设置为不可编辑。
         /// </summary>
-        [JsonProperty("OrganizationIdCardTypeSame")]
+        [Newtonsoft.Json.JsonProperty("OrganizationIdCardTypeSame")]
         public bool? OrganizationIdCardTypeSame{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 注意：
         /// RegisterInfo 中的UnifiedSocialCreditCode值不为空的时候，才可设置为不可编辑。
         /// </summary>
-        [JsonProperty("UnifiedSocialCreditCodeSame")]
+        [Newtonsoft.Json.JsonProperty("UnifiedSocialCreditCodeSame")]
         public bool? UnifiedSocialCreditCodeSame{ get; set; }
 
 

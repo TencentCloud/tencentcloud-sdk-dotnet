@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotIdDetail : AbstractModel
+    public class BotIdDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("BotId")]
+        [Newtonsoft.Json.JsonProperty("BotId")]
         public string BotId{ get; set; }
 
         /// <summary>
         /// 规则开关
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// 规则动作
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
@@ -65,43 +63,43 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 	"cbe-08": "竞争对手数据收集型BOT",
         /// 	"cbe-09": "恶意软件传播型BOT"
         /// </summary>
-        [JsonProperty("BotIdType")]
+        [Newtonsoft.Json.JsonProperty("BotIdType")]
         public string BotIdType{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public long? ModifyTime{ get; set; }
 
         /// <summary>
         /// 插入时间
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public long? InsertTime{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 影响
         /// </summary>
-        [JsonProperty("Influence")]
+        [Newtonsoft.Json.JsonProperty("Influence")]
         public string Influence{ get; set; }
 
         /// <summary>
         /// 重定向路径
         /// </summary>
-        [JsonProperty("Redirect")]
+        [Newtonsoft.Json.JsonProperty("Redirect")]
         public string Redirect{ get; set; }
 
         /// <summary>
         /// 是否关联事件
         /// </summary>
-        [JsonProperty("HasEvent")]
+        [Newtonsoft.Json.JsonProperty("HasEvent")]
         public bool? HasEvent{ get; set; }
 
 

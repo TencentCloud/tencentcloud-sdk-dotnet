@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtocolBlockConfig : AbstractModel
+    public class ProtocolBlockConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TCP封禁，取值[0(封禁关)，1(封禁开)]
         /// </summary>
-        [JsonProperty("DropTcp")]
+        [Newtonsoft.Json.JsonProperty("DropTcp")]
         public long? DropTcp{ get; set; }
 
         /// <summary>
         /// UDP封禁，取值[0(封禁关)，1(封禁开)]
         /// </summary>
-        [JsonProperty("DropUdp")]
+        [Newtonsoft.Json.JsonProperty("DropUdp")]
         public long? DropUdp{ get; set; }
 
         /// <summary>
         /// ICMP封禁，取值[0(封禁关)，1(封禁开)]
         /// </summary>
-        [JsonProperty("DropIcmp")]
+        [Newtonsoft.Json.JsonProperty("DropIcmp")]
         public long? DropIcmp{ get; set; }
 
         /// <summary>
         /// 其他协议封禁，取值[0(封禁关)，1(封禁开)]
         /// </summary>
-        [JsonProperty("DropOther")]
+        [Newtonsoft.Json.JsonProperty("DropOther")]
         public long? DropOther{ get; set; }
 
         /// <summary>
         /// 异常空连接防护，取值[0(防护关)，1(防护开)]
         /// </summary>
-        [JsonProperty("CheckExceptNullConnect")]
+        [Newtonsoft.Json.JsonProperty("CheckExceptNullConnect")]
         public long? CheckExceptNullConnect{ get; set; }
 
         /// <summary>
         /// ping of death防护，取值[0(防护关)，1(防护开)]
         /// </summary>
-        [JsonProperty("PingOfDeath")]
+        [Newtonsoft.Json.JsonProperty("PingOfDeath")]
         public long? PingOfDeath{ get; set; }
 
         /// <summary>
         /// tear drop防护，取值[0(防护关)，1(防护开)]
         /// </summary>
-        [JsonProperty("TearDrop")]
+        [Newtonsoft.Json.JsonProperty("TearDrop")]
         public long? TearDrop{ get; set; }
 
 

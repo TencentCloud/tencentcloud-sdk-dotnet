@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllNamespacesRequest : AbstractModel
+    public class DescribeAllNamespacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 根据使用场景过滤 目前仅有"ST_ALARM"=告警类型
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
         /// 固定值，为"monitor"
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 根据监控类型过滤 不填默认查所有类型 "MT_QCE"=云产品监控
         /// </summary>
-        [JsonProperty("MonitorTypes")]
+        [Newtonsoft.Json.JsonProperty("MonitorTypes")]
         public string[] MonitorTypes{ get; set; }
 
         /// <summary>
         /// 根据namespace的Id过滤 不填默认查询所有
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string[] Ids{ get; set; }
 
 

@@ -17,120 +17,118 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReadOnlyGroup : AbstractModel
+    public class ReadOnlyGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 只读组标识
         /// </summary>
-        [JsonProperty("ReadOnlyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupId")]
         public string ReadOnlyGroupId{ get; set; }
 
         /// <summary>
         /// 只读组名字
         /// </summary>
-        [JsonProperty("ReadOnlyGroupName")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupName")]
         public string ReadOnlyGroupName{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 主实例id
         /// </summary>
-        [JsonProperty("MasterDBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("MasterDBInstanceId")]
         public string MasterDBInstanceId{ get; set; }
 
         /// <summary>
         /// 最小保留实例数
         /// </summary>
-        [JsonProperty("MinDelayEliminateReserve")]
+        [Newtonsoft.Json.JsonProperty("MinDelayEliminateReserve")]
         public long? MinDelayEliminateReserve{ get; set; }
 
         /// <summary>
         /// 延迟空间大小阈值。单位MB。
         /// </summary>
-        [JsonProperty("MaxReplayLatency")]
+        [Newtonsoft.Json.JsonProperty("MaxReplayLatency")]
         public long? MaxReplayLatency{ get; set; }
 
         /// <summary>
         /// 延迟大小开关。0 - 关闭； 1 - 开启。
         /// </summary>
-        [JsonProperty("ReplayLatencyEliminate")]
+        [Newtonsoft.Json.JsonProperty("ReplayLatencyEliminate")]
         public long? ReplayLatencyEliminate{ get; set; }
 
         /// <summary>
         /// 延迟时间大小阈值，单位：秒。
         /// </summary>
-        [JsonProperty("MaxReplayLag")]
+        [Newtonsoft.Json.JsonProperty("MaxReplayLag")]
         public float? MaxReplayLag{ get; set; }
 
         /// <summary>
         /// 延迟时间开关。0 - 关闭； 1 - 开启。
         /// </summary>
-        [JsonProperty("ReplayLagEliminate")]
+        [Newtonsoft.Json.JsonProperty("ReplayLagEliminate")]
         public long? ReplayLagEliminate{ get; set; }
 
         /// <summary>
         /// 虚拟网络id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 地域id
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 地区id
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 状态。枚举值：creating、ok、modifying、deleting、deleted
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 实例详细信息
         /// </summary>
-        [JsonProperty("ReadOnlyDBInstanceList")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyDBInstanceList")]
         public DBInstance[] ReadOnlyDBInstanceList{ get; set; }
 
         /// <summary>
         /// 自动负载均衡开关
         /// </summary>
-        [JsonProperty("Rebalance")]
+        [Newtonsoft.Json.JsonProperty("Rebalance")]
         public long? Rebalance{ get; set; }
 
         /// <summary>
         /// 网络信息
         /// </summary>
-        [JsonProperty("DBInstanceNetInfo")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceNetInfo")]
         public DBInstanceNetInfo[] DBInstanceNetInfo{ get; set; }
 
         /// <summary>
         /// 只读组网络信息列表（此字段已废弃）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetworkAccessList")]
+        [Newtonsoft.Json.JsonProperty("NetworkAccessList")]
         public NetworkAccess[] NetworkAccessList{ get; set; }
 
 

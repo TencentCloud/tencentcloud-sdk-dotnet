@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HighlightsTaskResultItem : AbstractModel
+    public class HighlightsTaskResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 智能集锦地址。
         /// </summary>
-        [JsonProperty("HighlightUrl")]
+        [Newtonsoft.Json.JsonProperty("HighlightUrl")]
         public string HighlightUrl{ get; set; }
 
         /// <summary>
         /// 智能集锦封面地址。
         /// </summary>
-        [JsonProperty("CovImgUrl")]
+        [Newtonsoft.Json.JsonProperty("CovImgUrl")]
         public string CovImgUrl{ get; set; }
 
         /// <summary>
         /// 置信度，取值范围是 0 到 100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// 智能集锦持续时间，单位：秒。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// 智能集锦子片段结果集，集锦片段由这些子片段拼接生成。
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public HighlightsTaskResultItemSegment[] SegmentSet{ get; set; }
 
 

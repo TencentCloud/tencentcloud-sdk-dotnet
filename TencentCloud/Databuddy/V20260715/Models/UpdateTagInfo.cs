@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTagInfo : AbstractModel
+    public class UpdateTagInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签ID（必填）；来源：ListTags 返回的 Items[].TagId 或 CreateTags 返回的 TagIds[]
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public long? TagId{ get; set; }
 
         /// <summary>
         /// 标签名称（可选；系统标签 SourceType=1 不可改）
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 标签描述（可选）
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 管控状态（可选，不传则保持原值不变）；枚举值：1-UNCONTROLLED，2-SYSTEM_CONTROLLED，3-CUSTOMER_CONTROLLED
         /// </summary>
-        [JsonProperty("Control")]
+        [Newtonsoft.Json.JsonProperty("Control")]
         public long? Control{ get; set; }
 
         /// <summary>
         /// 标签值列表（可选；系统标签 SourceType=1 不可改）；TagValues[].TagValueId 来源：ListTags 返回的 Items[].TagValues[].TagValueId（0 表示新增）
         /// </summary>
-        [JsonProperty("TagValues")]
+        [Newtonsoft.Json.JsonProperty("TagValues")]
         public UpdateTagValueInfo[] TagValues{ get; set; }
 
         /// <summary>
         /// 安全规范变更（仅 Type=4 脱敏标签有效）；不传=保持原值；传 SecurityTypes.Values=[]（空数组）=显式清空；传非空=覆盖更新；枚举值：PII/GDPR/HIPAA/PCI-DSS/CCPA/PDPA
         /// </summary>
-        [JsonProperty("SecurityTypes")]
+        [Newtonsoft.Json.JsonProperty("SecurityTypes")]
         public UpdateSecurityTypes SecurityTypes{ get; set; }
 
         /// <summary>
         /// 脱敏策略关联变更（仅 Type=4 脱敏标签有效）；不传=保持原关联不动；PolicyId 非空=关联/更换；PolicyId 空字符串=解绑；⚠️ 一个脱敏标签同一时刻只能关联 1 个脱敏策略
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public UpdatePolicyAttaching Policy{ get; set; }
 
 

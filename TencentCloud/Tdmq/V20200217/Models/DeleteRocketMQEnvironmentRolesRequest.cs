@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRocketMQEnvironmentRolesRequest : AbstractModel
+    public class DeleteRocketMQEnvironmentRolesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间，4.x 通用集群命名空间固定为: tdmq_default
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 角色名称数组。
         /// </summary>
-        [JsonProperty("RoleNames")]
+        [Newtonsoft.Json.JsonProperty("RoleNames")]
         public string[] RoleNames{ get; set; }
 
         /// <summary>
         /// 集群的ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

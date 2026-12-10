@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditRuleFilters : AbstractModel
+    public class AuditRuleFilters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 单条审计规则。
         /// </summary>
-        [JsonProperty("RuleFilters")]
+        [Newtonsoft.Json.JsonProperty("RuleFilters")]
         public RuleFilters[] RuleFilters{ get; set; }
 
 

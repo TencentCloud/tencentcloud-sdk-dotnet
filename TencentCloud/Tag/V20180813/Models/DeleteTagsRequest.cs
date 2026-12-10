@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTagsRequest : AbstractModel
+    public class DeleteTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签列表。
         /// N取值范围：0~9
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

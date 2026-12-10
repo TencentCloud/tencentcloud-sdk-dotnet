@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolumeUsageDetail : AbstractModel
+    public class VolumeUsageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>防护IP数</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("PublicIpUsed")]
+        [Newtonsoft.Json.JsonProperty("PublicIpUsed")]
         public long? PublicIpUsed{ get; set; }
 
         /// <summary>
         /// <p>防护实例数</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("InstanceUsed")]
+        [Newtonsoft.Json.JsonProperty("InstanceUsed")]
         public long? InstanceUsed{ get; set; }
 
         /// <summary>
         /// <p>统计日期</p>
         /// </summary>
-        [JsonProperty("StatDate")]
+        [Newtonsoft.Json.JsonProperty("StatDate")]
         public string StatDate{ get; set; }
 
         /// <summary>
         /// <p>处理流量</p>
         /// </summary>
-        [JsonProperty("TodayTrafficGB")]
+        [Newtonsoft.Json.JsonProperty("TodayTrafficGB")]
         public float? TodayTrafficGB{ get; set; }
 
         /// <summary>
         /// <p>防护天数</p>
         /// </summary>
-        [JsonProperty("ProtectDays")]
+        [Newtonsoft.Json.JsonProperty("ProtectDays")]
         public long? ProtectDays{ get; set; }
 
 

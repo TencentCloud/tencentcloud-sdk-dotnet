@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AclRuleResp : AbstractModel
+    public class AclRuleResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数据条数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// AclRule列表
         /// </summary>
-        [JsonProperty("AclRuleList")]
+        [Newtonsoft.Json.JsonProperty("AclRuleList")]
         public AclRule[] AclRuleList{ get; set; }
 
 

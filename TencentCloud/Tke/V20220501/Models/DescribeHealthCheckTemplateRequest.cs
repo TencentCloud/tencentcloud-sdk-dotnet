@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHealthCheckTemplateRequest : AbstractModel
+    public class DescribeHealthCheckTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
 

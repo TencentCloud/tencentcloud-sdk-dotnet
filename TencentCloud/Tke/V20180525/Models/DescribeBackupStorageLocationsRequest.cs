@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupStorageLocationsRequest : AbstractModel
+    public class DescribeBackupStorageLocationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 多个备份仓库名称，如果不填写，默认返回当前地域所有存储仓库名称
         /// </summary>
-        [JsonProperty("Names")]
+        [Newtonsoft.Json.JsonProperty("Names")]
         public string[] Names{ get; set; }
 
 

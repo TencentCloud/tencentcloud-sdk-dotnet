@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCronJobsRequest : AbstractModel
+    public class DescribeCronJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID数组
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 定时任务ID数组
         /// </summary>
-        [JsonProperty("CronJobIds")]
+        [Newtonsoft.Json.JsonProperty("CronJobIds")]
         public string[] CronJobIds{ get; set; }
 
         /// <summary>
         /// 定时任务名字，模糊查询
         /// </summary>
-        [JsonProperty("CronJobName")]
+        [Newtonsoft.Json.JsonProperty("CronJobName")]
         public string CronJobName{ get; set; }
 
         /// <summary>
         /// 定时任务状态数组
         /// </summary>
-        [JsonProperty("CronJobStatus")]
+        [Newtonsoft.Json.JsonProperty("CronJobStatus")]
         public long?[] CronJobStatus{ get; set; }
 
         /// <summary>
         /// 排序的列
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 是否正序
         /// </summary>
-        [JsonProperty("Ascend")]
+        [Newtonsoft.Json.JsonProperty("Ascend")]
         public bool? Ascend{ get; set; }
 
 

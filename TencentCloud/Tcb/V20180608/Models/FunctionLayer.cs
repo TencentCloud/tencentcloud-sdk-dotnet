@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionLayer : AbstractModel
+    public class FunctionLayer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>层名称</p>
         /// </summary>
-        [JsonProperty("LayerName")]
+        [Newtonsoft.Json.JsonProperty("LayerName")]
         public string LayerName{ get; set; }
 
         /// <summary>
         /// <p>层版本号</p>
         /// </summary>
-        [JsonProperty("LayerVersion")]
+        [Newtonsoft.Json.JsonProperty("LayerVersion")]
         public long? LayerVersion{ get; set; }
 
 

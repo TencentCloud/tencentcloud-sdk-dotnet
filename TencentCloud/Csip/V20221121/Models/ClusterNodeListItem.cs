@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterNodeListItem : AbstractModel
+    public class ClusterNodeListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产 ID</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         [System.Obsolete]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>节点id</p>
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// <p>节点名称</p>
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// <p>公网ip</p>
         /// </summary>
-        [JsonProperty("PublicIP")]
+        [Newtonsoft.Json.JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
         /// <p>内网ip</p>
         /// </summary>
-        [JsonProperty("InternalIP")]
+        [Newtonsoft.Json.JsonProperty("InternalIP")]
         public string InternalIP{ get; set; }
 
         /// <summary>
         /// <p>节点类型</p>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>核数</p>
         /// </summary>
-        [JsonProperty("CoresCount")]
+        [Newtonsoft.Json.JsonProperty("CoresCount")]
         public long? CoresCount{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>运行状态</p>
         /// </summary>
-        [JsonProperty("RunStatus")]
+        [Newtonsoft.Json.JsonProperty("RunStatus")]
         public string RunStatus{ get; set; }
 
         /// <summary>
         /// <p>是否为新资产</p>
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public bool? IsNew{ get; set; }
 
         /// <summary>
         /// <p>节点唯一 ID</p>
         /// </summary>
-        [JsonProperty("UniqueID")]
+        [Newtonsoft.Json.JsonProperty("UniqueID")]
         public string UniqueID{ get; set; }
 
         /// <summary>
         /// <p>客户端状态</p><p>枚举值：</p><ul><li>ONLINE： 在线</li><li>OFFLINE： 离线</li><li>UNINSTALL： 未安装</li></ul>
         /// </summary>
-        [JsonProperty("ClientStatus")]
+        [Newtonsoft.Json.JsonProperty("ClientStatus")]
         public string ClientStatus{ get; set; }
 
         /// <summary>
         /// <p>节点实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

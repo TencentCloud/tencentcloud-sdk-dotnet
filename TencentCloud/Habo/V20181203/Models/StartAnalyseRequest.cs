@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Habo.V20181203.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartAnalyseRequest : AbstractModel
+    public class StartAnalyseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 购买服务后获得的授权帐号，用于保证请求有效性
         /// </summary>
-        [JsonProperty("Pk")]
+        [Newtonsoft.Json.JsonProperty("Pk")]
         public string Pk{ get; set; }
 
         /// <summary>
         /// 样本md5，用于对下载获得的样本完整性进行校验
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
         /// <summary>
         /// 待分析样本下载地址
         /// </summary>
-        [JsonProperty("DlUrl")]
+        [Newtonsoft.Json.JsonProperty("DlUrl")]
         public string DlUrl{ get; set; }
 
 

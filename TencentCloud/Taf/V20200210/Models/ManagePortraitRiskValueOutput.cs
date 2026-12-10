@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Taf.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagePortraitRiskValueOutput : AbstractModel
+    public class ManagePortraitRiskValueOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对应的IP
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
         /// 返回风险等级, 0 - 4，0代表无风险，数值越大，风险越高
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
 

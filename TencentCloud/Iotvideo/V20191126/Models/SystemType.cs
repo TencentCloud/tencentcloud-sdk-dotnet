@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SystemType : AbstractModel
+    public class SystemType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓系统
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Android")]
+        [Newtonsoft.Json.JsonProperty("Android")]
         public OsData[] Android{ get; set; }
 
         /// <summary>
         /// linux系统
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Linux")]
+        [Newtonsoft.Json.JsonProperty("Linux")]
         public OsData[] Linux{ get; set; }
 
         /// <summary>
         /// LiteOs系统
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LiteOs")]
+        [Newtonsoft.Json.JsonProperty("LiteOs")]
         public OsData[] LiteOs{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAggregatorRequest : AbstractModel
+    public class CreateAggregatorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账号组名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>账号组描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>账号组类型 </p><p>枚举值：</p><ul><li>RD： 全局账号组</li><li>CUSTOM： 自定义账号组</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>账号组成员信息列表，最多100个</p>
         /// </summary>
-        [JsonProperty("AggregatorAccounts")]
+        [Newtonsoft.Json.JsonProperty("AggregatorAccounts")]
         public AggregatorAccount[] AggregatorAccounts{ get; set; }
 
 

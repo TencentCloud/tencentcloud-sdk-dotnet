@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolumeSetting : AbstractModel
+    public class VolumeSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>NEW_PVC表示新建PVC</li>
         /// 组件角色支持的数据卷类型可参考 EMR on TKE 集群部署说明：[部署说明](https://cloud.tencent.com/document/product/589/94254)
         /// </summary>
-        [JsonProperty("VolumeType")]
+        [Newtonsoft.Json.JsonProperty("VolumeType")]
         public string VolumeType{ get; set; }
 
         /// <summary>
         /// 主机路径信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostPath")]
+        [Newtonsoft.Json.JsonProperty("HostPath")]
         public HostPathVolumeSource HostPath{ get; set; }
 
 

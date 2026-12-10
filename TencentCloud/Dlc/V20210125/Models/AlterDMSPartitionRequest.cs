@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlterDMSPartitionRequest : AbstractModel
+    public class AlterDMSPartitionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前名称，变更前db名称
         /// </summary>
-        [JsonProperty("CurrentDbName")]
+        [Newtonsoft.Json.JsonProperty("CurrentDbName")]
         public string CurrentDbName{ get; set; }
 
         /// <summary>
         /// 当前名称，变更前table名称
         /// </summary>
-        [JsonProperty("CurrentTableName")]
+        [Newtonsoft.Json.JsonProperty("CurrentTableName")]
         public string CurrentTableName{ get; set; }
 
         /// <summary>
         /// 当前名称，变更前Part名称
         /// </summary>
-        [JsonProperty("CurrentValues")]
+        [Newtonsoft.Json.JsonProperty("CurrentValues")]
         public string CurrentValues{ get; set; }
 
         /// <summary>
         /// 分区
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public DMSPartition Partition{ get; set; }
 
         /// <summary>
         /// 数据源连接名
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
 

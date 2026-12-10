@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentsRequest : AbstractModel
+    public class DescribeAgentsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询开始位置
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 列表查询数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 智能体ID，为空时查询所有，如果填写则会根据AgentId筛选
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// 智能体名称，为空时查询所有，如果填写则会根据AgentName筛选
         /// </summary>
-        [JsonProperty("AgentName")]
+        [Newtonsoft.Json.JsonProperty("AgentName")]
         public string AgentName{ get; set; }
 
         /// <summary>
         /// 智能体类型，为空时查询所有，如果填写则会根据AgentName筛选
         /// </summary>
-        [JsonProperty("AgentInternalName")]
+        [Newtonsoft.Json.JsonProperty("AgentInternalName")]
         public string AgentInternalName{ get; set; }
 
         /// <summary>
         /// 智能体状态，为空时查询所有，如果填写则会根据AgentStatus筛选
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// 架构，共享版-intranet，企业版-userVpc
         /// </summary>
-        [JsonProperty("DeployPlace")]
+        [Newtonsoft.Json.JsonProperty("DeployPlace")]
         public string DeployPlace{ get; set; }
 
 

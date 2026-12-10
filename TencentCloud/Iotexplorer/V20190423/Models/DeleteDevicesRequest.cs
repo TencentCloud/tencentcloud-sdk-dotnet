@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDevicesRequest : AbstractModel
+    public class DeleteDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 多个设备标识
         /// </summary>
-        [JsonProperty("DevicesItems")]
+        [Newtonsoft.Json.JsonProperty("DevicesItems")]
         public DevicesItem[] DevicesItems{ get; set; }
 
 

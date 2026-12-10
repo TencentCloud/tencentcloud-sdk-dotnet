@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumerContent : AbstractModel
+    public class ConsumerContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否投递 TAG 信息。<br>当EnableTag为true时，表示投递TAG元信息。</p>
         /// </summary>
-        [JsonProperty("EnableTag")]
+        [Newtonsoft.Json.JsonProperty("EnableTag")]
         public bool? EnableTag{ get; set; }
 
         /// <summary>
         /// <p>需要投递的元数据列表，目前仅支持：__SOURCE__，__FILENAME__，__TIMESTAMP__，__HOSTNAME__和__PKGID__</p>
         /// </summary>
-        [JsonProperty("MetaFields")]
+        [Newtonsoft.Json.JsonProperty("MetaFields")]
         public string[] MetaFields{ get; set; }
 
         /// <summary>
         /// <p>当EnableTag为true时，必须填写TagJsonNotTiled字段。<br>TagJsonNotTiled用于标识tag信息是否json平铺。</p><p>TagJsonNotTiled为true时不平铺，示例：<br>TAG信息：<code>{&quot;__TAG__&quot;:{&quot;fieldA&quot;:200,&quot;fieldB&quot;:&quot;text&quot;}}</code><br>不平铺：<code>{&quot;__TAG__&quot;:{&quot;fieldA&quot;:200,&quot;fieldB&quot;:&quot;text&quot;}}</code></p><p>TagJsonNotTiled为false时平铺，示例：<br>TAG信息：<code>{&quot;__TAG__&quot;:{&quot;fieldA&quot;:200,&quot;fieldB&quot;:&quot;text&quot;}}</code><br>平铺：<code>{&quot;__TAG__.fieldA&quot;:200,&quot;__TAG__.fieldB&quot;:&quot;text&quot;}</code></p>
         /// </summary>
-        [JsonProperty("TagJsonNotTiled")]
+        [Newtonsoft.Json.JsonProperty("TagJsonNotTiled")]
         public bool? TagJsonNotTiled{ get; set; }
 
         /// <summary>
         /// <p>投递时间戳精度，可选项 [1：秒；2：毫秒] ，默认是1。</p>
         /// </summary>
-        [JsonProperty("TimestampAccuracy")]
+        [Newtonsoft.Json.JsonProperty("TimestampAccuracy")]
         public long? TimestampAccuracy{ get; set; }
 
         /// <summary>
         /// <p>投递Json格式。</p><p>枚举值：</p><ul><li>0： 转义。示例：<br>日志原文：<code>{&quot;a&quot;:&quot;aa&quot;, &quot;b&quot;:{&quot;b1&quot;:&quot;b1b1&quot;, &quot;c1&quot;:&quot;c1c1&quot;}}</code><br>投递到Ckafka：<code>{&quot;a&quot;:&quot;aa&quot;,&quot;b&quot;:&quot;{\&quot;b1\&quot;:\&quot;b1b1\&quot;, \&quot;c1\&quot;:\&quot;c1c1\&quot;}&quot;}</code></li><li>1： 和原始日志一致，不转义。示例：<br>日志原文：<code>{&quot;a&quot;:&quot;aa&quot;, &quot;b&quot;:{&quot;b1&quot;:&quot;b1b1&quot;, &quot;c1&quot;:&quot;c1c1&quot;}}</code><br>投递到Ckafka：<code>{&quot;a&quot;:&quot;aa&quot;, &quot;b&quot;:{&quot;b1&quot;:&quot;b1b1&quot;, &quot;c1&quot;:&quot;c1c1&quot;}}</code></li></ul>
         /// </summary>
-        [JsonProperty("JsonType")]
+        [Newtonsoft.Json.JsonProperty("JsonType")]
         public long? JsonType{ get; set; }
 
         /// <summary>
         /// <p>数值类型自动转换开关</p><p>枚举值：</p><ul><li>true： JSON 结构中第一层级的 value 中的数字字符串（如 &quot;123&quot; ）会被自动转换为数值类型（int / float）。</li><li>false： JSON 结构中第一层级的 value 中的数字字符串（如 &quot;123&quot; ）为字符串。</li></ul><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("AutoConvertNumber")]
+        [Newtonsoft.Json.JsonProperty("AutoConvertNumber")]
         public bool? AutoConvertNumber{ get; set; }
 
 

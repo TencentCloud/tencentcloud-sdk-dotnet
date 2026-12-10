@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpTraceConfig : AbstractModel
+    public class IpTraceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求溯源开关
         /// </summary>
-        [JsonProperty("EnableRequest")]
+        [Newtonsoft.Json.JsonProperty("EnableRequest")]
         public bool? EnableRequest{ get; set; }
 
         /// <summary>
         /// 返回溯源开关
         /// </summary>
-        [JsonProperty("EnableResponse")]
+        [Newtonsoft.Json.JsonProperty("EnableResponse")]
         public bool? EnableResponse{ get; set; }
 
         /// <summary>
         /// 请求消息体溯源开关
         /// </summary>
-        [JsonProperty("EnableRequestBody")]
+        [Newtonsoft.Json.JsonProperty("EnableRequestBody")]
         public bool? EnableRequestBody{ get; set; }
 
         /// <summary>
         /// 返回消息体溯源开关
         /// </summary>
-        [JsonProperty("EnableResponseBody")]
+        [Newtonsoft.Json.JsonProperty("EnableResponseBody")]
         public bool? EnableResponseBody{ get; set; }
 
         /// <summary>
         /// 排除IP
         /// </summary>
-        [JsonProperty("RemoteIpInclude")]
+        [Newtonsoft.Json.JsonProperty("RemoteIpInclude")]
         public string[] RemoteIpInclude{ get; set; }
 
         /// <summary>
         /// 包含IP
         /// </summary>
-        [JsonProperty("RemoteIpExclude")]
+        [Newtonsoft.Json.JsonProperty("RemoteIpExclude")]
         public string[] RemoteIpExclude{ get; set; }
 
         /// <summary>
         /// 排除uri
         /// </summary>
-        [JsonProperty("UriInclude")]
+        [Newtonsoft.Json.JsonProperty("UriInclude")]
         public string[] UriInclude{ get; set; }
 
         /// <summary>
         /// 包含uri
         /// </summary>
-        [JsonProperty("UriExclude")]
+        [Newtonsoft.Json.JsonProperty("UriExclude")]
         public string[] UriExclude{ get; set; }
 
 

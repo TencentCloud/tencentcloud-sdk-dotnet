@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDsTaskVersionListRequest : AbstractModel
+    public class DescribeDsTaskVersionListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 是否仅返回当前编辑版本
         /// </summary>
-        [JsonProperty("IsOnlyCurrentEditingVersion")]
+        [Newtonsoft.Json.JsonProperty("IsOnlyCurrentEditingVersion")]
         public bool? IsOnlyCurrentEditingVersion{ get; set; }
 
         /// <summary>
         /// 是否仅只返回生产使用版本
         /// </summary>
-        [JsonProperty("IsOnlyProductVersion")]
+        [Newtonsoft.Json.JsonProperty("IsOnlyProductVersion")]
         public bool? IsOnlyProductVersion{ get; set; }
 
 

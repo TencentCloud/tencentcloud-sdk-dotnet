@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeJobInfo : AbstractModel
+    public class UpgradeJobInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人员库升级任务ID，用于查询、获取升级的进度和结果。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 人员库ID。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 当前算法模型版本。
         /// </summary>
-        [JsonProperty("FromFaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FromFaceModelVersion")]
         public string FromFaceModelVersion{ get; set; }
 
         /// <summary>
         /// 目标算法模型版本。
         /// </summary>
-        [JsonProperty("ToFaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ToFaceModelVersion")]
         public string ToFaceModelVersion{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Iai.V20180301.Models
         /// Unix 纪元时间是 1970 年 1 月 1 日星期四，协调世界时 (UTC) 00:00:00。 
         /// 有关更多信息，请参阅 Unix 时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 0表示升级中，1表示升级完毕，2表示回滚完毕。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

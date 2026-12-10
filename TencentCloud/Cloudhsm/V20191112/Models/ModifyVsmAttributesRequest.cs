@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVsmAttributesRequest : AbstractModel
+    public class ModifyVsmAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源Id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
@@ -36,37 +34,37 @@ namespace TencentCloud.Cloudhsm.V20191112.Models
         /// UpdateNetWork-修改网络,
         /// Default-默认不修改
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
         /// <summary>
         /// 资源名称
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 安全组Id
         /// </summary>
-        [JsonProperty("SgIds")]
+        [Newtonsoft.Json.JsonProperty("SgIds")]
         public string[] SgIds{ get; set; }
 
         /// <summary>
         /// 虚拟专网Id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网Id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 告警开关，0表示关闭告警，1表示启用告警
         /// </summary>
-        [JsonProperty("AlarmStatus")]
+        [Newtonsoft.Json.JsonProperty("AlarmStatus")]
         public long? AlarmStatus{ get; set; }
 
 

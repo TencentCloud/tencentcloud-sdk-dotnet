@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentModelInfo : AbstractModel
+    public class AgentModelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型名称
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 模型别名
         /// </summary>
-        [JsonProperty("ModelAliasName")]
+        [Newtonsoft.Json.JsonProperty("ModelAliasName")]
         public string ModelAliasName{ get; set; }
 
         /// <summary>
         /// 模型温度
         /// </summary>
-        [JsonProperty("Temperature")]
+        [Newtonsoft.Json.JsonProperty("Temperature")]
         public float? Temperature{ get; set; }
 
         /// <summary>
         /// 模型TopP
         /// </summary>
-        [JsonProperty("TopP")]
+        [Newtonsoft.Json.JsonProperty("TopP")]
         public float? TopP{ get; set; }
 
         /// <summary>
         /// 模型是否可用
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public bool? IsEnabled{ get; set; }
 
         /// <summary>
         /// 对话历史条数限制
         /// </summary>
-        [JsonProperty("HistoryLimit")]
+        [Newtonsoft.Json.JsonProperty("HistoryLimit")]
         public ulong? HistoryLimit{ get; set; }
 
         /// <summary>
         /// 模型上下文长度字符限制
         /// </summary>
-        [JsonProperty("ModelContextWordsLimit")]
+        [Newtonsoft.Json.JsonProperty("ModelContextWordsLimit")]
         public string ModelContextWordsLimit{ get; set; }
 
         /// <summary>
         /// 指令长度字符限制
         /// </summary>
-        [JsonProperty("InstructionsWordsLimit")]
+        [Newtonsoft.Json.JsonProperty("InstructionsWordsLimit")]
         public ulong? InstructionsWordsLimit{ get; set; }
 
         /// <summary>
         /// 单次会话最大推理轮数
         /// </summary>
-        [JsonProperty("MaxReasoningRound")]
+        [Newtonsoft.Json.JsonProperty("MaxReasoningRound")]
         public ulong? MaxReasoningRound{ get; set; }
 
         /// <summary>
         /// 模型参数
         /// </summary>
-        [JsonProperty("ModelParams")]
+        [Newtonsoft.Json.JsonProperty("ModelParams")]
         public ModelParams ModelParams{ get; set; }
 
 

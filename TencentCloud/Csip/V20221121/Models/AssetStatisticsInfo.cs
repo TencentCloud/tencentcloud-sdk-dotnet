@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetStatisticsInfo : AbstractModel
+    public class AssetStatisticsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产总数</p>
         /// </summary>
-        [JsonProperty("AssetTotalCount")]
+        [Newtonsoft.Json.JsonProperty("AssetTotalCount")]
         public ulong? AssetTotalCount{ get; set; }
 
         /// <summary>
         /// <p>近7天新增资产数量</p>
         /// </summary>
-        [JsonProperty("AssetAddCount")]
+        [Newtonsoft.Json.JsonProperty("AssetAddCount")]
         public ulong? AssetAddCount{ get; set; }
 
         /// <summary>
         /// <p>有风险资产数量</p>
         /// </summary>
-        [JsonProperty("RiskAssetCount")]
+        [Newtonsoft.Json.JsonProperty("RiskAssetCount")]
         public ulong? RiskAssetCount{ get; set; }
 
         /// <summary>
         /// <p>有告警资产数量</p>
         /// </summary>
-        [JsonProperty("AlarmAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmAssetCount")]
         public ulong? AlarmAssetCount{ get; set; }
 
         /// <summary>
         /// <p>公网资产数量</p>
         /// </summary>
-        [JsonProperty("PublicAssetCount")]
+        [Newtonsoft.Json.JsonProperty("PublicAssetCount")]
         public ulong? PublicAssetCount{ get; set; }
 
         /// <summary>
         /// <p>暴露资产数量</p>
         /// </summary>
-        [JsonProperty("ExposeAssetCount")]
+        [Newtonsoft.Json.JsonProperty("ExposeAssetCount")]
         public ulong? ExposeAssetCount{ get; set; }
 
         /// <summary>
         /// <p>主机资产数量</p>
         /// </summary>
-        [JsonProperty("CloudHostAssetCount")]
+        [Newtonsoft.Json.JsonProperty("CloudHostAssetCount")]
         public ulong? CloudHostAssetCount{ get; set; }
 
 

@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulStoreListInfo : AbstractModel
+    public class VulStoreListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// 漏洞级别
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// cve编号
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// 1: web-cms漏洞 2:应用漏洞  4: Linux软件漏洞 5: Windows系统漏洞 0= 应急漏洞
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public ulong? VulCategory{ get; set; }
 
         /// <summary>
         /// 发布时间
         /// </summary>
-        [JsonProperty("PublishDate")]
+        [Newtonsoft.Json.JsonProperty("PublishDate")]
         public string PublishDate{ get; set; }
 
         /// <summary>
         /// 漏洞检测方法 0 - 版本比对, 1 - POC验证
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public ulong? Method{ get; set; }
 
         /// <summary>
         /// 漏洞攻击热度
         /// </summary>
-        [JsonProperty("AttackLevel")]
+        [Newtonsoft.Json.JsonProperty("AttackLevel")]
         public ulong? AttackLevel{ get; set; }
 
         /// <summary>
         /// 漏洞是否支持自动修复
         /// 0-Windows/Linux均关闭; 1-Windows/Linux均打开; 2-仅Linux; 3-仅Windows
         /// </summary>
-        [JsonProperty("FixSwitch")]
+        [Newtonsoft.Json.JsonProperty("FixSwitch")]
         public ulong? FixSwitch{ get; set; }
 
         /// <summary>
         /// 漏洞是否支持防御
         /// 0:不支持 1:支持
         /// </summary>
-        [JsonProperty("SupportDefense")]
+        [Newtonsoft.Json.JsonProperty("SupportDefense")]
         public ulong? SupportDefense{ get; set; }
 
 

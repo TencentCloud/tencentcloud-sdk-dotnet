@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyContainerGroupRequest : AbstractModel
+    public class ModifyContainerGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部署组ID，可通过调用[DescribeContainerGroups](https://cloud.tencent.com/document/api/649/36068)查询已创建的部署组列表或登录控制台进行查看；也可以调用[CreateContainGroup](https://cloud.tencent.com/document/api/649/36075)创建新的部署组。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 0:公网 1:集群内访问 2：NodePort
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public long? AccessType{ get; set; }
 
         /// <summary>
         /// ProtocolPorts数组
         /// </summary>
-        [JsonProperty("ProtocolPorts")]
+        [Newtonsoft.Json.JsonProperty("ProtocolPorts")]
         public ProtocolPort[] ProtocolPorts{ get; set; }
 
         /// <summary>
         /// 更新方式：0:快速更新 1:滚动更新
         /// </summary>
-        [JsonProperty("UpdateType")]
+        [Newtonsoft.Json.JsonProperty("UpdateType")]
         public long? UpdateType{ get; set; }
 
         /// <summary>
         /// 更新间隔,单位秒
         /// </summary>
-        [JsonProperty("UpdateIvl")]
+        [Newtonsoft.Json.JsonProperty("UpdateIvl")]
         public long? UpdateIvl{ get; set; }
 
         /// <summary>
         /// 子网ID，可通过调用[DescribeSubnets](https://cloud.tencent.com/document/product/215/15784)查询已创建的子网列表或登录控制台进行查看；也可以调用[CreateSubnet](https://cloud.tencent.com/document/product/1108/43594)创建新的子网。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 部署组备注
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcImageTaskOutput : AbstractModel
+    public class AigcImageTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AIGC 生图任务的输出文件信息。</p>
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public AigcImageTaskOutputFileInfo[] FileInfos{ get; set; }
 
 

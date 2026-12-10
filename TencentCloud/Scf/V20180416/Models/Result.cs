@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Result : AbstractModel
+    public class Result : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表示执行过程中的日志输出，异步调用返回为空
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public string Log{ get; set; }
 
         /// <summary>
         /// 表示执行函数的返回，异步调用返回为空
         /// </summary>
-        [JsonProperty("RetMsg")]
+        [Newtonsoft.Json.JsonProperty("RetMsg")]
         public string RetMsg{ get; set; }
 
         /// <summary>
         /// 表示执行函数的错误返回信息，异步调用返回为空
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// 执行函数时的内存大小，单位为Byte，异步调用返回为空
         /// </summary>
-        [JsonProperty("MemUsage")]
+        [Newtonsoft.Json.JsonProperty("MemUsage")]
         public long? MemUsage{ get; set; }
 
         /// <summary>
         /// 表示执行函数的耗时，单位是毫秒，异步调用返回为空
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// 表示函数的计费耗时，单位是毫秒，异步调用返回为空
         /// </summary>
-        [JsonProperty("BillDuration")]
+        [Newtonsoft.Json.JsonProperty("BillDuration")]
         public long? BillDuration{ get; set; }
 
         /// <summary>
         /// 此次函数执行的Id
         /// </summary>
-        [JsonProperty("FunctionRequestId")]
+        [Newtonsoft.Json.JsonProperty("FunctionRequestId")]
         public string FunctionRequestId{ get; set; }
 
         /// <summary>
         /// 该参数不再维护，不推荐用户继续使用。
         /// </summary>
-        [JsonProperty("InvokeResult")]
+        [Newtonsoft.Json.JsonProperty("InvokeResult")]
         public long? InvokeResult{ get; set; }
 
 

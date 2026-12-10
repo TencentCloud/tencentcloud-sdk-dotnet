@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateNetworkConnectionRequest : AbstractModel
+    public class UpdateNetworkConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络配置描述
         /// </summary>
-        [JsonProperty("NetworkConnectionDesc")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionDesc")]
         public string NetworkConnectionDesc{ get; set; }
 
         /// <summary>
         /// 网络配置名称
         /// </summary>
-        [JsonProperty("NetworkConnectionName")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionName")]
         public string NetworkConnectionName{ get; set; }
 
 

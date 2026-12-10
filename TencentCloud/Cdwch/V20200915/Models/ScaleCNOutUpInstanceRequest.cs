@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleCNOutUpInstanceRequest : AbstractModel
+    public class ScaleCNOutUpInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例唯一ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// warehouse名称
         /// </summary>
-        [JsonProperty("VirtualCluster")]
+        [Newtonsoft.Json.JsonProperty("VirtualCluster")]
         public string VirtualCluster{ get; set; }
 
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("UserSubnetID")]
+        [Newtonsoft.Json.JsonProperty("UserSubnetID")]
         public string UserSubnetID{ get; set; }
 
         /// <summary>
         /// 新的warehouse的个数
         /// </summary>
-        [JsonProperty("NewCount")]
+        [Newtonsoft.Json.JsonProperty("NewCount")]
         public long? NewCount{ get; set; }
 
         /// <summary>
         /// 集群的规格2X-Small、X-Small、Small
         /// </summary>
-        [JsonProperty("NewSpecName")]
+        [Newtonsoft.Json.JsonProperty("NewSpecName")]
         public string NewSpecName{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadKnowledgeDocumentSetRequest : AbstractModel
+    public class UploadKnowledgeDocumentSetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 知识库标识
         /// </summary>
-        [JsonProperty("CollectionView")]
+        [Newtonsoft.Json.JsonProperty("CollectionView")]
         public string CollectionView{ get; set; }
 
         /// <summary>
         /// 状态;ENABLED启用；NOT_ENABLED不启用
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 腾讯云文件存储位置的可读地址
         /// </summary>
-        [JsonProperty("CosUrl")]
+        [Newtonsoft.Json.JsonProperty("CosUrl")]
         public string CosUrl{ get; set; }
 
         /// <summary>
         /// 文件类型，例如: .docx, .md
         /// </summary>
-        [JsonProperty("DocumentType")]
+        [Newtonsoft.Json.JsonProperty("DocumentType")]
         public string DocumentType{ get; set; }
 
         /// <summary>
         /// 对文件的描述
         /// </summary>
-        [JsonProperty("DocumentDesc")]
+        [Newtonsoft.Json.JsonProperty("DocumentDesc")]
         public string DocumentDesc{ get; set; }
 
         /// <summary>
         /// 文件标题
         /// </summary>
-        [JsonProperty("FileTitle")]
+        [Newtonsoft.Json.JsonProperty("FileTitle")]
         public string FileTitle{ get; set; }
 
         /// <summary>
         /// 文件元信息，为jsonstring
         /// </summary>
-        [JsonProperty("FileMetaData")]
+        [Newtonsoft.Json.JsonProperty("FileMetaData")]
         public string FileMetaData{ get; set; }
 
         /// <summary>
         /// 文件id
         /// </summary>
-        [JsonProperty("DocumentSetId")]
+        [Newtonsoft.Json.JsonProperty("DocumentSetId")]
         public string DocumentSetId{ get; set; }
 
         /// <summary>
         /// 使用 regex 分割文档
         /// </summary>
-        [JsonProperty("Delimiter")]
+        [Newtonsoft.Json.JsonProperty("Delimiter")]
         public string Delimiter{ get; set; }
 
         /// <summary>
         /// Cos存储文件ID
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
 

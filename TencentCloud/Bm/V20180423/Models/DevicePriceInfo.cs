@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DevicePriceInfo : AbstractModel
+    public class DevicePriceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 物理机ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 设备型号
         /// </summary>
-        [JsonProperty("DeviceClassCode")]
+        [Newtonsoft.Json.JsonProperty("DeviceClassCode")]
         public string DeviceClassCode{ get; set; }
 
         /// <summary>
         /// 是否是弹性机型，1：是，0：否
         /// </summary>
-        [JsonProperty("IsElastic")]
+        [Newtonsoft.Json.JsonProperty("IsElastic")]
         public ulong? IsElastic{ get; set; }
 
         /// <summary>
         /// 付费模式ID, 1:预付费; 2:后付费; 3:预付费转后付费中
         /// </summary>
-        [JsonProperty("CpmPayMode")]
+        [Newtonsoft.Json.JsonProperty("CpmPayMode")]
         public ulong? CpmPayMode{ get; set; }
 
         /// <summary>
         /// Cpu信息描述
         /// </summary>
-        [JsonProperty("CpuDescription")]
+        [Newtonsoft.Json.JsonProperty("CpuDescription")]
         public string CpuDescription{ get; set; }
 
         /// <summary>
         /// 内存信息描述
         /// </summary>
-        [JsonProperty("MemDescription")]
+        [Newtonsoft.Json.JsonProperty("MemDescription")]
         public string MemDescription{ get; set; }
 
         /// <summary>
         /// 硬盘信息描述
         /// </summary>
-        [JsonProperty("DiskDescription")]
+        [Newtonsoft.Json.JsonProperty("DiskDescription")]
         public string DiskDescription{ get; set; }
 
         /// <summary>
         /// 网卡信息描述
         /// </summary>
-        [JsonProperty("NicDescription")]
+        [Newtonsoft.Json.JsonProperty("NicDescription")]
         public string NicDescription{ get; set; }
 
         /// <summary>
         /// Gpu信息描述
         /// </summary>
-        [JsonProperty("GpuDescription")]
+        [Newtonsoft.Json.JsonProperty("GpuDescription")]
         public string GpuDescription{ get; set; }
 
         /// <summary>
         /// Raid信息描述
         /// </summary>
-        [JsonProperty("RaidDescription")]
+        [Newtonsoft.Json.JsonProperty("RaidDescription")]
         public string RaidDescription{ get; set; }
 
         /// <summary>
         /// 客户的单价
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public ulong? Price{ get; set; }
 
         /// <summary>
         /// 刊例单价
         /// </summary>
-        [JsonProperty("NormalPrice")]
+        [Newtonsoft.Json.JsonProperty("NormalPrice")]
         public ulong? NormalPrice{ get; set; }
 
         /// <summary>
         /// 原价
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public ulong? TotalCost{ get; set; }
 
         /// <summary>
         /// 折扣价
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public ulong? RealTotalCost{ get; set; }
 
         /// <summary>
         /// 计费时长
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         /// 计费时长单位, M:按月计费; D:按天计费
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 商品数量
         /// </summary>
-        [JsonProperty("GoodsCount")]
+        [Newtonsoft.Json.JsonProperty("GoodsCount")]
         public ulong? GoodsCount{ get; set; }
 
 

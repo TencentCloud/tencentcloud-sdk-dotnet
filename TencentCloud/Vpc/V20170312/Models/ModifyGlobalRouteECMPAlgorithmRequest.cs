@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGlobalRouteECMPAlgorithmRequest : AbstractModel
+    public class ModifyGlobalRouteECMPAlgorithmRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC唯一Id。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Ipv4目标网段。
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
         /// 支持的 ECMP算法有：ECMP_QUINTUPLE_HASH：五元组hash，ECMP_SOURCE_DESTINATION_IP_HASH：源和目的IP hash，ECMP_DESTINATION_IP_HASH：目的IP hash，ECMP_SOURCE_IP_HASH：源IP hash。
         /// </summary>
-        [JsonProperty("SubnetRouteAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("SubnetRouteAlgorithm")]
         public string SubnetRouteAlgorithm{ get; set; }
 
         /// <summary>
         /// CDC 集群唯一 ID。
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
 

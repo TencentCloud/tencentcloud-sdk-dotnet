@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccelerationDomainRequest : AbstractModel
+    public class ModifyAccelerationDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加速域名所属站点ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 加速域名名称。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 源站信息。
         /// </summary>
-        [JsonProperty("OriginInfo")]
+        [Newtonsoft.Json.JsonProperty("OriginInfo")]
         public OriginInfo OriginInfo{ get; set; }
 
         /// <summary>
@@ -49,19 +47,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>HTTPS: HTTPS协议回源。</li>
         /// <li>不填保持原有配置。</li>
         /// </summary>
-        [JsonProperty("OriginProtocol")]
+        [Newtonsoft.Json.JsonProperty("OriginProtocol")]
         public string OriginProtocol{ get; set; }
 
         /// <summary>
         /// HTTP回源端口，取值为1-65535，当OriginProtocol=FOLLOW/HTTP时生效, 不填保持原有配置。
         /// </summary>
-        [JsonProperty("HttpOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HttpOriginPort")]
         public ulong? HttpOriginPort{ get; set; }
 
         /// <summary>
         /// HTTPS回源端口，取值为1-65535，当OriginProtocol=FOLLOW/HTTPS时生效，不填保持原有配置。
         /// </summary>
-        [JsonProperty("HttpsOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HttpsOriginPort")]
         public ulong? HttpsOriginPort{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>off：关闭状态。</li>
         /// <li>不填保持原有配置。</li>
         /// </summary>
-        [JsonProperty("IPv6Status")]
+        [Newtonsoft.Json.JsonProperty("IPv6Status")]
         public string IPv6Status{ get; set; }
 
 

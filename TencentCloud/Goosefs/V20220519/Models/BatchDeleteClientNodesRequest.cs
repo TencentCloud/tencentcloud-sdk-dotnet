@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeleteClientNodesRequest : AbstractModel
+    public class BatchDeleteClientNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统id
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 删除的客户端节点列表
         /// </summary>
-        [JsonProperty("ClientNodes")]
+        [Newtonsoft.Json.JsonProperty("ClientNodes")]
         public LinuxNodeAttribute[] ClientNodes{ get; set; }
 
         /// <summary>
         /// 是否单集群，默认是false
         /// </summary>
-        [JsonProperty("SingleClusterFlag")]
+        [Newtonsoft.Json.JsonProperty("SingleClusterFlag")]
         public bool? SingleClusterFlag{ get; set; }
 
         /// <summary>
         /// 客户端集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

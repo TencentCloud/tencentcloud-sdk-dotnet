@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLoRaGatewayRequest : AbstractModel
+    public class CreateLoRaGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// LoRa 网关Id
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 网关名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 详情描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 位置坐标
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public LoRaGatewayLocation Location{ get; set; }
 
         /// <summary>
         /// 位置信息
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public string Position{ get; set; }
 
         /// <summary>
         /// 位置详情
         /// </summary>
-        [JsonProperty("PositionDetails")]
+        [Newtonsoft.Json.JsonProperty("PositionDetails")]
         public string PositionDetails{ get; set; }
 
         /// <summary>
         /// 是否公开
         /// </summary>
-        [JsonProperty("IsPublic")]
+        [Newtonsoft.Json.JsonProperty("IsPublic")]
         public bool? IsPublic{ get; set; }
 
         /// <summary>
         /// 频点ID
         /// </summary>
-        [JsonProperty("FrequencyId")]
+        [Newtonsoft.Json.JsonProperty("FrequencyId")]
         public string FrequencyId{ get; set; }
 
 

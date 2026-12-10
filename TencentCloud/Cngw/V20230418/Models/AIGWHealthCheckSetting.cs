@@ -17,54 +17,70 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWHealthCheckSetting : AbstractModel
+    public class AIGWHealthCheckSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>健康检查类型</p><p>枚举值：</p><ul><li>MCP： 标准mcp</li><li>HTTP： http</li></ul>
         /// </summary>
-        [JsonProperty("HealthCheckType")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckType")]
         public string HealthCheckType{ get; set; }
 
         /// <summary>
         /// <p>检查间隔</p>
         /// </summary>
-        [JsonProperty("HealthCheckIntervalSecond")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckIntervalSecond")]
         public ulong? HealthCheckIntervalSecond{ get; set; }
 
         /// <summary>
         /// <p>检查超时时间</p>
         /// </summary>
-        [JsonProperty("HealthCheckTimeout")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckTimeout")]
         public ulong? HealthCheckTimeout{ get; set; }
 
         /// <summary>
         /// <p>检查失败阈值</p>
         /// </summary>
-        [JsonProperty("HealthCheckFailThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckFailThreshold")]
         public ulong? HealthCheckFailThreshold{ get; set; }
 
         /// <summary>
         /// <p>检查恢复阈值</p>
         /// </summary>
-        [JsonProperty("HealthCheckRecoverThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckRecoverThreshold")]
         public ulong? HealthCheckRecoverThreshold{ get; set; }
 
         /// <summary>
         /// <p>检查路径</p>
         /// </summary>
-        [JsonProperty("HealthCheckPath")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPath")]
         public string HealthCheckPath{ get; set; }
 
         /// <summary>
         /// <p>检查方法</p>
         /// </summary>
-        [JsonProperty("HealthCheckMethod")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckMethod")]
         public string HealthCheckMethod{ get; set; }
+
+        /// <summary>
+        /// <p>健康检查自定义范围状态码，每项格式 ^\d{3}-\d{3}$；200 ≤ start ≤ end ≤ 599；最多 10 个</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HealthyHttpStatusRanges")]
+        public string[] HealthyHttpStatusRanges{ get; set; }
+
+        /// <summary>
+        /// <p>健康检查自定义状态码数组，200 ≤ code ≤ 599；最多 20 个；</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HealthyHttpStatuses")]
+        public long?[] HealthyHttpStatuses{ get; set; }
+
+        /// <summary>
+        /// <p>状态码模式</p><p>枚举值：</p><ul><li>default： 内置默认判定（2xx），不接受非空集合</li><li>custom： 自定义集合，集合为空表示全部不命中。不传=沿用存量</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HealthyStatusMode")]
+        public string HealthyStatusMode{ get; set; }
 
 
         /// <summary>
@@ -79,6 +95,9 @@ namespace TencentCloud.Cngw.V20230418.Models
             this.SetParamSimple(map, prefix + "HealthCheckRecoverThreshold", this.HealthCheckRecoverThreshold);
             this.SetParamSimple(map, prefix + "HealthCheckPath", this.HealthCheckPath);
             this.SetParamSimple(map, prefix + "HealthCheckMethod", this.HealthCheckMethod);
+            this.SetParamArraySimple(map, prefix + "HealthyHttpStatusRanges.", this.HealthyHttpStatusRanges);
+            this.SetParamArraySimple(map, prefix + "HealthyHttpStatuses.", this.HealthyHttpStatuses);
+            this.SetParamSimple(map, prefix + "HealthyStatusMode", this.HealthyStatusMode);
         }
     }
 }

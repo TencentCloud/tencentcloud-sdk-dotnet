@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDefenseSwitchResponse : AbstractModel
+    public class DescribeDefenseSwitchResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>基础防御开关</p>
         /// </summary>
-        [JsonProperty("BasicRuleSwitch")]
+        [Newtonsoft.Json.JsonProperty("BasicRuleSwitch")]
         public long? BasicRuleSwitch{ get; set; }
 
         /// <summary>
         /// <p>安全基线开关</p>
         /// </summary>
-        [JsonProperty("BaselineAllSwitch")]
+        [Newtonsoft.Json.JsonProperty("BaselineAllSwitch")]
         public long? BaselineAllSwitch{ get; set; }
 
         /// <summary>
         /// <p>威胁情报开关</p>
         /// </summary>
-        [JsonProperty("TiSwitch")]
+        [Newtonsoft.Json.JsonProperty("TiSwitch")]
         public long? TiSwitch{ get; set; }
 
         /// <summary>
         /// <p>虚拟补丁开关</p>
         /// </summary>
-        [JsonProperty("VirtualPatchSwitch")]
+        [Newtonsoft.Json.JsonProperty("VirtualPatchSwitch")]
         public long? VirtualPatchSwitch{ get; set; }
 
         /// <summary>
         /// <p>是否历史开启</p>
         /// </summary>
-        [JsonProperty("HistoryOpen")]
+        [Newtonsoft.Json.JsonProperty("HistoryOpen")]
         public long? HistoryOpen{ get; set; }
 
         /// <summary>
         /// <p>状态值，0：查询成功，非0：查询失败</p>
         /// </summary>
-        [JsonProperty("ReturnCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public long? ReturnCode{ get; set; }
 
         /// <summary>
         /// <p>状态信息，success：查询成功，fail：查询失败</p>
         /// </summary>
-        [JsonProperty("ReturnMsg")]
+        [Newtonsoft.Json.JsonProperty("ReturnMsg")]
         public string ReturnMsg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

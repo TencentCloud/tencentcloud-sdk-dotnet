@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateLLMSecAnswerRequest : AbstractModel
+    public class GenerateLLMSecAnswerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>消息结构体内容</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public SSEClientMessage Message{ get; set; }
 
         /// <summary>
         /// <p>消息id，传入 要回答的MsgID ，用于匹配自定义回答模板，最终可得到优化的代答结果</p>
         /// </summary>
-        [JsonProperty("MsgID")]
+        [Newtonsoft.Json.JsonProperty("MsgID")]
         public string MsgID{ get; set; }
 
 

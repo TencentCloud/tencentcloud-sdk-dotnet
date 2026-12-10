@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchedulingStrategy : AbstractModel
+    public class SchedulingStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NONE：不使用调度策略；CROSS_AZ：跨可用区部署
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("NodeScheduleStrategyType")]
+        [Newtonsoft.Json.JsonProperty("NodeScheduleStrategyType")]
         public string NodeScheduleStrategyType{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("NodeScheduleOptions")]
+        [Newtonsoft.Json.JsonProperty("NodeScheduleOptions")]
         public CommonOption[] NodeScheduleOptions{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("StrongAffinityList")]
+        [Newtonsoft.Json.JsonProperty("StrongAffinityList")]
         public CommonOption[] StrongAffinityList{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("WeakAffinityList")]
+        [Newtonsoft.Json.JsonProperty("WeakAffinityList")]
         public CommonOption[] WeakAffinityList{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("WeakAffinityWeight")]
+        [Newtonsoft.Json.JsonProperty("WeakAffinityWeight")]
         public long? WeakAffinityWeight{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("AvailableZoneScatterScheduleType")]
+        [Newtonsoft.Json.JsonProperty("AvailableZoneScatterScheduleType")]
         public string AvailableZoneScatterScheduleType{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("AvailableZoneScatterScheduleRules")]
+        [Newtonsoft.Json.JsonProperty("AvailableZoneScatterScheduleRules")]
         public AvailableZoneScatterScheduleRule[] AvailableZoneScatterScheduleRules{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("PodScheduleStrategyType")]
+        [Newtonsoft.Json.JsonProperty("PodScheduleStrategyType")]
         public string PodScheduleStrategyType{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("CustomPodSchedule")]
+        [Newtonsoft.Json.JsonProperty("CustomPodSchedule")]
         public CustomPodSchedule CustomPodSchedule{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("TolerateScheduleType")]
+        [Newtonsoft.Json.JsonProperty("TolerateScheduleType")]
         public string TolerateScheduleType{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("CustomTolerateSchedules")]
+        [Newtonsoft.Json.JsonProperty("CustomTolerateSchedules")]
         public CustomTolerateSchedule[] CustomTolerateSchedules{ get; set; }
 
 

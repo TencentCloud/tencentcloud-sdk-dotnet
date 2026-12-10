@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AndroidInstance : AbstractModel
+    public class AndroidInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例 ID</p>
         /// </summary>
-        [JsonProperty("AndroidInstanceId")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceId")]
         public string AndroidInstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例所在区域</p>
         /// </summary>
-        [JsonProperty("AndroidInstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceRegion")]
         public string AndroidInstanceRegion{ get; set; }
 
         /// <summary>
         /// <p>实例可用区</p>
         /// </summary>
-        [JsonProperty("AndroidInstanceZone")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceZone")]
         public string AndroidInstanceZone{ get; set; }
 
         /// <summary>
         /// <p>实例状态：INITIALIZING，NORMAL，PROCESSING</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>实例规格</p>
         /// </summary>
-        [JsonProperty("AndroidInstanceType")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceType")]
         public string AndroidInstanceType{ get; set; }
 
         /// <summary>
         /// <p>实例镜像 ID</p>
         /// </summary>
-        [JsonProperty("AndroidInstanceImageId")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceImageId")]
         public string AndroidInstanceImageId{ get; set; }
 
         /// <summary>
         /// <p>分辨率宽度</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// <p>分辨率高度</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// <p>每英寸像素点。</p>
         /// </summary>
-        [JsonProperty("DPI")]
+        [Newtonsoft.Json.JsonProperty("DPI")]
         public ulong? DPI{ get; set; }
 
         /// <summary>
         /// <p>帧率</p>
         /// </summary>
-        [JsonProperty("FPS")]
+        [Newtonsoft.Json.JsonProperty("FPS")]
         public ulong? FPS{ get; set; }
 
         /// <summary>
         /// <p>宿主机 ID</p>
         /// </summary>
-        [JsonProperty("HostSerialNumber")]
+        [Newtonsoft.Json.JsonProperty("HostSerialNumber")]
         public string HostSerialNumber{ get; set; }
 
         /// <summary>
         /// <p>分组 ID</p>
         /// </summary>
-        [JsonProperty("AndroidInstanceGroupId")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceGroupId")]
         public string AndroidInstanceGroupId{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("AndroidInstanceLabels")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceLabels")]
         public AndroidInstanceLabel[] AndroidInstanceLabels{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>用户ID</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>内网 IP</p>
         /// </summary>
-        [JsonProperty("PrivateIP")]
+        [Newtonsoft.Json.JsonProperty("PrivateIP")]
         public string PrivateIP{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>机箱 ID</p>
         /// </summary>
-        [JsonProperty("HostServerSerialNumber")]
+        [Newtonsoft.Json.JsonProperty("HostServerSerialNumber")]
         public string HostServerSerialNumber{ get; set; }
 
         /// <summary>
         /// <p>服务状态。<br>IDLE：未连接<br>ESTABLISHED：连接中</p>
         /// </summary>
-        [JsonProperty("ServiceStatus")]
+        [Newtonsoft.Json.JsonProperty("ServiceStatus")]
         public string ServiceStatus{ get; set; }
 
         /// <summary>
         /// <p>安卓实例型号。<br>YS1：默认值，基础型云手机<br>GC0、GC1、GC2：三种性能型云手机</p>
         /// </summary>
-        [JsonProperty("AndroidInstanceModel")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceModel")]
         public string AndroidInstanceModel{ get; set; }
 
 

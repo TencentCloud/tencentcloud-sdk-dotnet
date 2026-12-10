@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterOverview : AbstractModel
+    public class ClusterOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群状态。取值范围：<li>PENDING：创建中</li><li>INITING：初始化中</li><li>INIT_FAILED：初始化失败</li><li>RUNNING：运行中</li><li>TERMINATING：销毁中</li>
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// 集群名称。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群位置信息。
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// 集群创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 集群调度器。
         /// </summary>
-        [JsonProperty("SchedulerType")]
+        [Newtonsoft.Json.JsonProperty("SchedulerType")]
         public string SchedulerType{ get; set; }
 
         /// <summary>
         /// 集群调度器版本。
         /// </summary>
-        [JsonProperty("SchedulerVersion")]
+        [Newtonsoft.Json.JsonProperty("SchedulerVersion")]
         public string SchedulerVersion{ get; set; }
 
         /// <summary>
         /// 计算节点数量。
         /// </summary>
-        [JsonProperty("ComputeNodeCount")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeCount")]
         public long? ComputeNodeCount{ get; set; }
 
         /// <summary>
         /// 计算节点概览。
         /// </summary>
-        [JsonProperty("ComputeNodeSet")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeSet")]
         public ComputeNodeOverview[] ComputeNodeSet{ get; set; }
 
         /// <summary>
         /// 管控节点数量。
         /// </summary>
-        [JsonProperty("ManagerNodeCount")]
+        [Newtonsoft.Json.JsonProperty("ManagerNodeCount")]
         public long? ManagerNodeCount{ get; set; }
 
         /// <summary>
         /// 管控节点概览。
         /// </summary>
-        [JsonProperty("ManagerNodeSet")]
+        [Newtonsoft.Json.JsonProperty("ManagerNodeSet")]
         public ManagerNodeOverview[] ManagerNodeSet{ get; set; }
 
         /// <summary>
         /// 登录节点概览。
         /// </summary>
-        [JsonProperty("LoginNodeSet")]
+        [Newtonsoft.Json.JsonProperty("LoginNodeSet")]
         public LoginNodeOverview[] LoginNodeSet{ get; set; }
 
         /// <summary>
         /// 登录节点数量。
         /// </summary>
-        [JsonProperty("LoginNodeCount")]
+        [Newtonsoft.Json.JsonProperty("LoginNodeCount")]
         public long? LoginNodeCount{ get; set; }
 
         /// <summary>
         /// 弹性伸缩类型。
         /// </summary>
-        [JsonProperty("AutoScalingType")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingType")]
         public string AutoScalingType{ get; set; }
 
         /// <summary>
         /// 集群所属私有网络ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 集群类型
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
@@ -126,7 +124,7 @@ namespace TencentCloud.Thpc.V20230321.Models
         /// - ON: 集群销毁保护打开
         /// - OFF: 集群销毁保护关闭
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public string DeletionProtection{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSPolicyPacketFilter : AbstractModel
+    public class DDoSPolicyPacketFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协议，取值范围[tcp,udp,icmp,all]
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 开始源端口，取值范围[0,65535]
         /// </summary>
-        [JsonProperty("SportStart")]
+        [Newtonsoft.Json.JsonProperty("SportStart")]
         public ulong? SportStart{ get; set; }
 
         /// <summary>
         /// 结束源端口，取值范围[0,65535]
         /// </summary>
-        [JsonProperty("SportEnd")]
+        [Newtonsoft.Json.JsonProperty("SportEnd")]
         public ulong? SportEnd{ get; set; }
 
         /// <summary>
         /// 开始目的端口，取值范围[0,65535]
         /// </summary>
-        [JsonProperty("DportStart")]
+        [Newtonsoft.Json.JsonProperty("DportStart")]
         public ulong? DportStart{ get; set; }
 
         /// <summary>
         /// 结束目的端口，取值范围[0,65535]
         /// </summary>
-        [JsonProperty("DportEnd")]
+        [Newtonsoft.Json.JsonProperty("DportEnd")]
         public ulong? DportEnd{ get; set; }
 
         /// <summary>
         /// 最小包长，取值范围[0,1500]
         /// </summary>
-        [JsonProperty("PktlenMin")]
+        [Newtonsoft.Json.JsonProperty("PktlenMin")]
         public ulong? PktlenMin{ get; set; }
 
         /// <summary>
         /// 最大包长，取值范围[0,1500]
         /// </summary>
-        [JsonProperty("PktlenMax")]
+        [Newtonsoft.Json.JsonProperty("PktlenMax")]
         public ulong? PktlenMax{ get; set; }
 
         /// <summary>
@@ -74,43 +72,43 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// no_match(不检测)
         /// ]
         /// </summary>
-        [JsonProperty("MatchBegin")]
+        [Newtonsoft.Json.JsonProperty("MatchBegin")]
         public string MatchBegin{ get; set; }
 
         /// <summary>
         /// 是否是正则表达式，取值范围[sunday(表示关键字),pcre(表示正则表达式)]
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
         /// <summary>
         /// 关键字或正则表达式
         /// </summary>
-        [JsonProperty("Str")]
+        [Newtonsoft.Json.JsonProperty("Str")]
         public string Str{ get; set; }
 
         /// <summary>
         /// 检测深度，取值范围[0,1500]
         /// </summary>
-        [JsonProperty("Depth")]
+        [Newtonsoft.Json.JsonProperty("Depth")]
         public ulong? Depth{ get; set; }
 
         /// <summary>
         /// 检测偏移量，取值范围[0,1500]
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 是否包括，取值范围[0(表示不包含),1(表示包含)]
         /// </summary>
-        [JsonProperty("IsNot")]
+        [Newtonsoft.Json.JsonProperty("IsNot")]
         public ulong? IsNot{ get; set; }
 
         /// <summary>
         /// 策略动作，取值范围[drop，drop_black，drop_rst，drop_black_rst，transmit]
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
 

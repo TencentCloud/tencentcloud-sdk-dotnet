@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskFaceResultItem : AbstractModel
+    public class AiRecognitionTaskFaceResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人物唯一标识 ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Default：默认人物库；</li>
         /// <li>UserDefine：用户自定义人物库。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 人物名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 人物出现的片段结果集。
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public AiRecognitionTaskFaceSegmentItem[] SegmentSet{ get; set; }
 
         /// <summary>
@@ -55,37 +53,37 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Male：男性；</li>
         /// <li>Female：女性。</li>
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// 人物出生日期。
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// 人物职业或者职务。
         /// </summary>
-        [JsonProperty("Profession")]
+        [Newtonsoft.Json.JsonProperty("Profession")]
         public string Profession{ get; set; }
 
         /// <summary>
         /// 人物毕业院校。
         /// </summary>
-        [JsonProperty("SchoolOfGraduation")]
+        [Newtonsoft.Json.JsonProperty("SchoolOfGraduation")]
         public string SchoolOfGraduation{ get; set; }
 
         /// <summary>
         /// 人物简介。
         /// </summary>
-        [JsonProperty("Abstract")]
+        [Newtonsoft.Json.JsonProperty("Abstract")]
         public string Abstract{ get; set; }
 
         /// <summary>
         /// 人物出生地或者籍贯。
         /// </summary>
-        [JsonProperty("PlaceOfBirth")]
+        [Newtonsoft.Json.JsonProperty("PlaceOfBirth")]
         public string PlaceOfBirth{ get; set; }
 
         /// <summary>
@@ -93,7 +91,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Politician：官员；</li>
         /// <li>Artist：艺人。</li>
         /// </summary>
-        [JsonProperty("PersonType")]
+        [Newtonsoft.Json.JsonProperty("PersonType")]
         public string PersonType{ get; set; }
 
         /// <summary>
@@ -101,13 +99,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Normal：正常；</li>
         /// <li>Sensitive：敏感。</li>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 截图链接
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

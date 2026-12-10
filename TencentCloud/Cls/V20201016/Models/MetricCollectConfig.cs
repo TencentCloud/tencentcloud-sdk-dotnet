@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricCollectConfig : AbstractModel
+    public class MetricCollectConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 采集配置id
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// 日志主题id。
         /// </summary>
-        [JsonProperty("TopicIds")]
+        [Newtonsoft.Json.JsonProperty("TopicIds")]
         public string[] TopicIds{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 0:自建k8s
         /// - 1:TKE
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
         /// <summary>
         /// 机器组id。
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 0:基础监控
         /// - 1:自定义监控, 
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
@@ -64,42 +62,42 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 0:普通配置方式，Type字段只能为：`1`
         /// - 1:YAML导入方式，Type 可以是：`0`或者`1`
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public ulong? Flag{ get; set; }
 
         /// <summary>
         /// 名称：长度不超过253字符，校验格式  ` [a-z0-9]([-a-z0-9]*[a-z0-9])?(\.[a-z0-9]([-a-z0-9]*[a-z0-9])?)*`。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 采集对象, Flag=0时生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public MetricSpec Spec{ get; set; }
 
         /// <summary>
         /// 标签处理, Flag=0时生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricRelabels")]
+        [Newtonsoft.Json.JsonProperty("MetricRelabels")]
         public Relabeling[] MetricRelabels{ get; set; }
 
         /// <summary>
         /// 自定义元数据, Flag=0时生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricLabel")]
+        [Newtonsoft.Json.JsonProperty("MetricLabel")]
         public MetricConfigLabel MetricLabel{ get; set; }
 
         /// <summary>
         /// 通信协议 `http`、`https`；Flag=0时生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
         /// <summary>
@@ -107,7 +105,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 校验格式：`^(((\d+)y)?((\d+)w)?((\d+)d)?((\d+)h)?((\d+)m)?((\d+)s)?((\d+)ms)?|0)$`
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScrapeInterval")]
+        [Newtonsoft.Json.JsonProperty("ScrapeInterval")]
         public string ScrapeInterval{ get; set; }
 
         /// <summary>
@@ -116,7 +114,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScrapeTimeout")]
+        [Newtonsoft.Json.JsonProperty("ScrapeTimeout")]
         public string ScrapeTimeout{ get; set; }
 
         /// <summary>
@@ -126,32 +124,32 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - `true`:忽略冲突的服务器端标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HonorLabels")]
+        [Newtonsoft.Json.JsonProperty("HonorLabels")]
         public bool? HonorLabels{ get; set; }
 
         /// <summary>
         /// 采集配置yaml格式字符串, Flag=1时必填
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("YamlSpec")]
+        [Newtonsoft.Json.JsonProperty("YamlSpec")]
         public MetricYamlSpec YamlSpec{ get; set; }
 
         /// <summary>
         /// 操作状态,0:应用,1:暂停
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public ulong? Operate{ get; set; }
 
         /// <summary>
         /// 创建时间戳 秒级
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间戳 秒级
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionInfo : AbstractModel
+    public class RegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域名称，例如“ap-guangzhou"
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 地域描述，例如"广州”
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 地域唯一标记
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// 地域下所有可用区列表
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public ZoneInfo[] Zones{ get; set; }
 
         /// <summary>
         /// 该地域下集群数目
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 0代表是国际站 1代表不是
         /// </summary>
-        [JsonProperty("IsInternationalSite")]
+        [Newtonsoft.Json.JsonProperty("IsInternationalSite")]
         public ulong? IsInternationalSite{ get; set; }
 
         /// <summary>
         /// 桶
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// 存算分离集群数
         /// </summary>
-        [JsonProperty("SSCCount")]
+        [Newtonsoft.Json.JsonProperty("SSCCount")]
         public long? SSCCount{ get; set; }
 
         /// <summary>
         /// 是否开通存算分离
         /// </summary>
-        [JsonProperty("EnableSSC")]
+        [Newtonsoft.Json.JsonProperty("EnableSSC")]
         public bool? EnableSSC{ get; set; }
 
 

@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ctsdb.V20230202.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Spec : AbstractModel
+    public class Spec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 1：包年包月、2：按小时计费
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// 请求单元，为0则表示走资源配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestUnit")]
+        [Newtonsoft.Json.JsonProperty("RequestUnit")]
         public ulong? RequestUnit{ get; set; }
 
         /// <summary>
         /// CPU 核数最大限制
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuLimit")]
+        [Newtonsoft.Json.JsonProperty("CpuLimit")]
         public float? CpuLimit{ get; set; }
 
         /// <summary>
         /// 内存 最大限制(Gi)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemoryLimit")]
+        [Newtonsoft.Json.JsonProperty("MemoryLimit")]
         public float? MemoryLimit{ get; set; }
 
         /// <summary>
         /// 磁盘 最大限制(Gi)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskLimit")]
+        [Newtonsoft.Json.JsonProperty("DiskLimit")]
         public ulong? DiskLimit{ get; set; }
 
         /// <summary>
         /// 业务分片数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Shards")]
+        [Newtonsoft.Json.JsonProperty("Shards")]
         public ulong? Shards{ get; set; }
 
         /// <summary>
         /// 业务节点数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public ulong? Replicas{ get; set; }
 
 

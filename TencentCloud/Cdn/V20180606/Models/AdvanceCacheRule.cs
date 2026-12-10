@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvanceCacheRule : AbstractModel
+    public class AdvanceCacheRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// default：源站未返回 max-age 情况下的缓存规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CacheType")]
+        [Newtonsoft.Json.JsonProperty("CacheType")]
         public string CacheType{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// default 时填充 "no max-age"
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CacheContents")]
+        [Newtonsoft.Json.JsonProperty("CacheContents")]
         public string[] CacheContents{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 单位为秒，最大可设置为 365 天
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CacheTime")]
+        [Newtonsoft.Json.JsonProperty("CacheTime")]
         public long? CacheTime{ get; set; }
 
 

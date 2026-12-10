@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanPiece : AbstractModel
+    public class ScanPiece : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流检测时返回，音频转存地址，保留30min
         /// </summary>
-        [JsonProperty("DumpUrl")]
+        [Newtonsoft.Json.JsonProperty("DumpUrl")]
         public string DumpUrl{ get; set; }
 
         /// <summary>
         /// 是否违规
         /// </summary>
-        [JsonProperty("HitFlag")]
+        [Newtonsoft.Json.JsonProperty("HitFlag")]
         public bool? HitFlag{ get; set; }
 
         /// <summary>
         /// 违规主要类型
         /// </summary>
-        [JsonProperty("MainType")]
+        [Newtonsoft.Json.JsonProperty("MainType")]
         public string MainType{ get; set; }
 
         /// <summary>
         /// 语音检测详情
         /// </summary>
-        [JsonProperty("ScanDetail")]
+        [Newtonsoft.Json.JsonProperty("ScanDetail")]
         public ScanDetail[] ScanDetail{ get; set; }
 
         /// <summary>
         /// gme实时语音房间ID，透传任务传入时的RoomId
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// gme实时语音用户ID，透传任务传入时的OpenId
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         public string OpenId{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public string Info{ get; set; }
 
         /// <summary>
         /// 流检测时分片在流中的偏移时间，单位毫秒
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 流检测时分片时长
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 分片开始检测时间
         /// </summary>
-        [JsonProperty("PieceStartTime")]
+        [Newtonsoft.Json.JsonProperty("PieceStartTime")]
         public ulong? PieceStartTime{ get; set; }
 
 

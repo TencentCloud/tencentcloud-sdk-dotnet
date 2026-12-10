@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVLTemplateRequest : AbstractModel
+    public class DeleteVLTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模板 ID</p>
         /// </summary>
-        [JsonProperty("VLTemplateId")]
+        [Newtonsoft.Json.JsonProperty("VLTemplateId")]
         public string VLTemplateId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAlertCenterIsolateRequest : AbstractModel
+    public class CreateAlertCenterIsolateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 处置对象,资产列表
         /// </summary>
-        [JsonProperty("HandleAssetList")]
+        [Newtonsoft.Json.JsonProperty("HandleAssetList")]
         public string[] HandleAssetList{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 7   7天
         /// -2 永久
         /// </summary>
-        [JsonProperty("HandleTime")]
+        [Newtonsoft.Json.JsonProperty("HandleTime")]
         public long? HandleTime{ get; set; }
 
         /// <summary>
         /// 当前日志方向： 0 出向 1 入向
         /// </summary>
-        [JsonProperty("AlertDirection")]
+        [Newtonsoft.Json.JsonProperty("AlertDirection")]
         public long? AlertDirection{ get; set; }
 
         /// <summary>
@@ -51,13 +49,13 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 2 互联网出站
         /// 4 内网访问
         /// </summary>
-        [JsonProperty("IsolateType")]
+        [Newtonsoft.Json.JsonProperty("IsolateType")]
         public long?[] IsolateType{ get; set; }
 
         /// <summary>
         /// 运维模式 1 IP白名单 2 身份认证  0 非运维模式
         /// </summary>
-        [JsonProperty("OmMode")]
+        [Newtonsoft.Json.JsonProperty("OmMode")]
         public long? OmMode{ get; set; }
 
 

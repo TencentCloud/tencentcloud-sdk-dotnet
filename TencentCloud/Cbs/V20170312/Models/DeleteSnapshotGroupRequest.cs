@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSnapshotGroupRequest : AbstractModel
+    public class DeleteSnapshotGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 快照组ID。
         /// </summary>
-        [JsonProperty("SnapshotGroupId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupId")]
         public string SnapshotGroupId{ get; set; }
 
         /// <summary>
         /// 快照组ID 列表。此参数与快照组 ID 至少传 1 个，同时传会与快照组 ID 合并。
         /// </summary>
-        [JsonProperty("SnapshotGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupIds")]
         public string[] SnapshotGroupIds{ get; set; }
 
         /// <summary>
         /// 是否同时删除快照组关联的镜像；取值为false，表示不删除快照组绑定的镜像，此时，如果快照组有绑定的镜像，删除会失败；取值为true，表示同时删除快照组绑定的镜像；默认值为false。
         /// </summary>
-        [JsonProperty("DeleteBindImages")]
+        [Newtonsoft.Json.JsonProperty("DeleteBindImages")]
         public bool? DeleteBindImages{ get; set; }
 
 

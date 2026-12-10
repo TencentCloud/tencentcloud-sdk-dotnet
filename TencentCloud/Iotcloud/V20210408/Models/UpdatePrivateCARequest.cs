@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePrivateCARequest : AbstractModel
+    public class UpdatePrivateCARequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CA证书名称
         /// </summary>
-        [JsonProperty("CertName")]
+        [Newtonsoft.Json.JsonProperty("CertName")]
         public string CertName{ get; set; }
 
         /// <summary>
         /// CA证书内容
         /// </summary>
-        [JsonProperty("CertText")]
+        [Newtonsoft.Json.JsonProperty("CertText")]
         public string CertText{ get; set; }
 
         /// <summary>
         /// 校验CA证书的证书内容
         /// </summary>
-        [JsonProperty("VerifyCertText")]
+        [Newtonsoft.Json.JsonProperty("VerifyCertText")]
         public string VerifyCertText{ get; set; }
 
 

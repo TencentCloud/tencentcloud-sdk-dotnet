@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWQuotaSubItem : AbstractModel
+    public class AIGWQuotaSubItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>子资源 ID（如：模型服务 ID）</p>
         /// </summary>
-        [JsonProperty("SubResourceId")]
+        [Newtonsoft.Json.JsonProperty("SubResourceId")]
         public string SubResourceId{ get; set; }
 
         /// <summary>
         /// <p>该子资源独立配额上限，必须 &gt; 0；单位与 QuotaType 对齐（Cost=元 TotalToken=tokens RequestCount=次）</p>
         /// </summary>
-        [JsonProperty("QuotaLimit")]
+        [Newtonsoft.Json.JsonProperty("QuotaLimit")]
         public ulong? QuotaLimit{ get; set; }
 
 

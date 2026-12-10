@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindDeviceResourceRequest : AbstractModel
+    public class BindDeviceResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产ID集合
         /// </summary>
-        [JsonProperty("DeviceIdSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceIdSet")]
         public ulong?[] DeviceIdSet{ get; set; }
 
         /// <summary>
         /// 堡垒机服务ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 网络域ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// K8S集群托管账号维度。1-集群，2-命名空间，3-工作负载
         /// </summary>
-        [JsonProperty("ManageDimension")]
+        [Newtonsoft.Json.JsonProperty("ManageDimension")]
         public ulong? ManageDimension{ get; set; }
 
         /// <summary>
         /// K8S集群托管账号id
         /// </summary>
-        [JsonProperty("ManageAccountId")]
+        [Newtonsoft.Json.JsonProperty("ManageAccountId")]
         public long? ManageAccountId{ get; set; }
 
         /// <summary>
         /// K8S集群托管账号名称
         /// </summary>
-        [JsonProperty("ManageAccount")]
+        [Newtonsoft.Json.JsonProperty("ManageAccount")]
         public string ManageAccount{ get; set; }
 
         /// <summary>
         /// K8S集群托管账号凭证
         /// </summary>
-        [JsonProperty("ManageKubeconfig")]
+        [Newtonsoft.Json.JsonProperty("ManageKubeconfig")]
         public string ManageKubeconfig{ get; set; }
 
         /// <summary>
         /// K8S集群托管的namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// K8S集群托管的workload
         /// </summary>
-        [JsonProperty("Workload")]
+        [Newtonsoft.Json.JsonProperty("Workload")]
         public string Workload{ get; set; }
 
 

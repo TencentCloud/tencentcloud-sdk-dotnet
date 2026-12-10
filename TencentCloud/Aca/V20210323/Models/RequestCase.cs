@@ -17,103 +17,101 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestCase : AbstractModel
+    public class RequestCase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 处方类型 0:门诊处方；1:住院医嘱；2:急诊处方 
         /// </summary>
-        [JsonProperty("CaseType")]
+        [Newtonsoft.Json.JsonProperty("CaseType")]
         public long? CaseType{ get; set; }
 
         /// <summary>
         /// 主诉
         /// </summary>
-        [JsonProperty("ChiefComplaint")]
+        [Newtonsoft.Json.JsonProperty("ChiefComplaint")]
         public string ChiefComplaint{ get; set; }
 
         /// <summary>
         /// 科室
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public string Department{ get; set; }
 
         /// <summary>
         /// 病历文书ID
         /// 医生每次书写病历文书的ID，文书内容包含主诉，病史，当前诊断等内容<br />门诊场景：门诊病历文书（带有主诉、病史、诊断及药品的）只有一份，这个编号只有一个。<br/>住院场景：假设住院3天，医生每天都会写一份病历文书（带有主诉、病史、诊断及医嘱药品的文书），那么有对应三个病历文书编号，每次调用预测接口都要传入不同的病历文书编号。注意：如两次调用预测接口，传相同的caseid，则在药师端管理平台的上一次审方记录中的诊断会被本次接口传入的诊断更新。
         /// </summary>
-        [JsonProperty("CaseId")]
+        [Newtonsoft.Json.JsonProperty("CaseId")]
         public string CaseId{ get; set; }
 
         /// <summary>
         /// 病历更新时间
         /// </summary>
-        [JsonProperty("CaseTime")]
+        [Newtonsoft.Json.JsonProperty("CaseTime")]
         public string CaseTime{ get; set; }
 
         /// <summary>
         /// 就诊ID
         /// 门诊处方传门诊号，住院医嘱传住院号；备注：门诊场景：用户挂一次号，看一个医生，这时候会有一个代表变成就诊的编号，下一次挂号就诊，这个编号会变。<br/>住院场景：用户本次办理入院，会有一个住院编号，仅代表本次住院，如果下次再住院，这个编号会变。
         /// </summary>
-        [JsonProperty("VisitId")]
+        [Newtonsoft.Json.JsonProperty("VisitId")]
         public string VisitId{ get; set; }
 
         /// <summary>
         /// 患者信息
         /// </summary>
-        [JsonProperty("PatientBaseinfo")]
+        [Newtonsoft.Json.JsonProperty("PatientBaseinfo")]
         public PatientBaseInfo PatientBaseinfo{ get; set; }
 
         /// <summary>
         /// 医生信息
         /// </summary>
-        [JsonProperty("DoctorInfo")]
+        [Newtonsoft.Json.JsonProperty("DoctorInfo")]
         public DoctorInfo DoctorInfo{ get; set; }
 
         /// <summary>
         /// 现病史
         /// </summary>
-        [JsonProperty("PresentIllness")]
+        [Newtonsoft.Json.JsonProperty("PresentIllness")]
         public string PresentIllness{ get; set; }
 
         /// <summary>
         /// 患者其他信息，包含过敏史等
         /// </summary>
-        [JsonProperty("PatientOther")]
+        [Newtonsoft.Json.JsonProperty("PatientOther")]
         public string PatientOther{ get; set; }
 
         /// <summary>
         /// 患者过往病史
         /// </summary>
-        [JsonProperty("PatientHistory")]
+        [Newtonsoft.Json.JsonProperty("PatientHistory")]
         public PatientHistory PatientHistory{ get; set; }
 
         /// <summary>
         /// 患者家族病史
         /// </summary>
-        [JsonProperty("PatientFamilyHistory")]
+        [Newtonsoft.Json.JsonProperty("PatientFamilyHistory")]
         public PatientFamilyHistory PatientFamilyHistory{ get; set; }
 
         /// <summary>
         /// 体格检查
         /// </summary>
-        [JsonProperty("PhysicalExam")]
+        [Newtonsoft.Json.JsonProperty("PhysicalExam")]
         public PhysicalExam PhysicalExam{ get; set; }
 
         /// <summary>
         /// 诊断列表，第一个为首要诊断
         /// </summary>
-        [JsonProperty("EmrDiagnosises")]
+        [Newtonsoft.Json.JsonProperty("EmrDiagnosises")]
         public EmrDiagnosises[] EmrDiagnosises{ get; set; }
 
         /// <summary>
         /// 处方列表
         /// </summary>
-        [JsonProperty("Prescriptions")]
+        [Newtonsoft.Json.JsonProperty("Prescriptions")]
         public DrugUsage[] Prescriptions{ get; set; }
 
 

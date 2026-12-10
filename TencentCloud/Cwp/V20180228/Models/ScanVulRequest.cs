@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanVulRequest : AbstractModel
+    public class ScanVulRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 危害等级：1-低危；2-中危；3-高危；4-严重 (多选英文;分隔)
         /// </summary>
-        [JsonProperty("VulLevels")]
+        [Newtonsoft.Json.JsonProperty("VulLevels")]
         public string VulLevels{ get; set; }
 
         /// <summary>
         /// 服务器分类：1:专业版服务器；2:自选服务器
         /// </summary>
-        [JsonProperty("HostType")]
+        [Newtonsoft.Json.JsonProperty("HostType")]
         public ulong? HostType{ get; set; }
 
         /// <summary>
         /// 漏洞类型：1: web-cms漏洞 2:应用漏洞  4: Linux软件漏洞 5: Windows系统漏洞 (多选英文;分隔)
         /// </summary>
-        [JsonProperty("VulCategories")]
+        [Newtonsoft.Json.JsonProperty("VulCategories")]
         public string VulCategories{ get; set; }
 
         /// <summary>
         /// 自选服务器时生效，主机quuid的string数组
         /// </summary>
-        [JsonProperty("QuuidList")]
+        [Newtonsoft.Json.JsonProperty("QuuidList")]
         public string[] QuuidList{ get; set; }
 
         /// <summary>
         /// 是否是应急漏洞 0 否 1 是
         /// </summary>
-        [JsonProperty("VulEmergency")]
+        [Newtonsoft.Json.JsonProperty("VulEmergency")]
         public ulong? VulEmergency{ get; set; }
 
         /// <summary>
         /// 超时时长 单位秒 默认 3600 秒
         /// </summary>
-        [JsonProperty("TimeoutPeriod")]
+        [Newtonsoft.Json.JsonProperty("TimeoutPeriod")]
         public ulong? TimeoutPeriod{ get; set; }
 
         /// <summary>
         /// 需要扫描的漏洞id
         /// </summary>
-        [JsonProperty("VulIds")]
+        [Newtonsoft.Json.JsonProperty("VulIds")]
         public ulong?[] VulIds{ get; set; }
 
         /// <summary>
         /// 0版本比对，2版本比对+poc
         /// </summary>
-        [JsonProperty("ScanMethod")]
+        [Newtonsoft.Json.JsonProperty("ScanMethod")]
         public ulong? ScanMethod{ get; set; }
 
         /// <summary>
         /// kb编号
         /// </summary>
-        [JsonProperty("KBNumber")]
+        [Newtonsoft.Json.JsonProperty("KBNumber")]
         public string[] KBNumber{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePartitionQueueRequest : AbstractModel
+    public class CreatePartitionQueueRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分区编码</p>
         /// </summary>
-        [JsonProperty("PartitionCode")]
+        [Newtonsoft.Json.JsonProperty("PartitionCode")]
         public string PartitionCode{ get; set; }
 
         /// <summary>
         /// <p>资源规格列表，定义队列的资源类型及大小范围</p>
         /// </summary>
-        [JsonProperty("ResourceUsages")]
+        [Newtonsoft.Json.JsonProperty("ResourceUsages")]
         public ResourceUsage[] ResourceUsages{ get; set; }
 
         /// <summary>
         /// <p>队列类型：1-独占型，2-共享型</p>
         /// </summary>
-        [JsonProperty("QueueType")]
+        [Newtonsoft.Json.JsonProperty("QueueType")]
         public long? QueueType{ get; set; }
 
         /// <summary>
-        /// <p>队列名称</p>
+        /// <p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>队列别名（显示名）：用户可见、可修改；未提供时等于最终 QueueName。可与其它队列重复</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>队列描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>创建同时开通混合弹性（可选，仅 true 生效）：开通后队列可按需弹性扩容，超出包月配额部分按量计费。仅独占型（QueueType=1）且单一标准 CU 计费项的队列允许开通，共享型携带返回 InvalidParameterValue.HybridQueueNotExclusive</p>
         /// </summary>
-        [JsonProperty("HybridElasticEnabled")]
+        [Newtonsoft.Json.JsonProperty("HybridElasticEnabled")]
         public bool? HybridElasticEnabled{ get; set; }
 
         /// <summary>
         /// <p>混合弹性上限（CU，可选）：HybridElasticEnabled=true 时必传；须大于 0、为采购对齐单元的整数倍且不超过全局护栏 hybrid_elastic_max_cu</p>
         /// </summary>
-        [JsonProperty("MaxElasticCu")]
+        [Newtonsoft.Json.JsonProperty("MaxElasticCu")]
         public long? MaxElasticCu{ get; set; }
 
 

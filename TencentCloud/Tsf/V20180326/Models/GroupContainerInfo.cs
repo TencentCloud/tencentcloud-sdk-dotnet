@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupContainerInfo : AbstractModel
+    public class GroupContainerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像版本名称
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 容器名字
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// 镜像名
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// 仓库类型,tcr，address，personal，默认personal
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public string RepoType{ get; set; }
 
         /// <summary>
         /// tcr仓库信息
         /// </summary>
-        [JsonProperty("TcrRepoInfo")]
+        [Newtonsoft.Json.JsonProperty("TcrRepoInfo")]
         public TcrRepoInfo TcrRepoInfo{ get; set; }
 
         /// <summary>
         /// 镜像server
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string Server{ get; set; }
 
         /// <summary>
         /// 凭证名字
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// jvm 参数
         /// </summary>
-        [JsonProperty("JvmOpts")]
+        [Newtonsoft.Json.JsonProperty("JvmOpts")]
         public string JvmOpts{ get; set; }
 
         /// <summary>
         /// 容器最大的 CPU 核数，对应 K8S 的 limit
         /// </summary>
-        [JsonProperty("CpuLimit")]
+        [Newtonsoft.Json.JsonProperty("CpuLimit")]
         public string CpuLimit{ get; set; }
 
         /// <summary>
         /// 容器分配的 CPU 核数，对应 K8S 的 request
         /// </summary>
-        [JsonProperty("CpuRequest")]
+        [Newtonsoft.Json.JsonProperty("CpuRequest")]
         public string CpuRequest{ get; set; }
 
         /// <summary>
         /// 容器分配的内存 MiB 数，对应 K8S 的 request
         /// </summary>
-        [JsonProperty("MemRequest")]
+        [Newtonsoft.Json.JsonProperty("MemRequest")]
         public string MemRequest{ get; set; }
 
         /// <summary>
         /// 容器最大的内存 MiB 数，对应 K8S 的 limit
         /// </summary>
-        [JsonProperty("MemLimit")]
+        [Newtonsoft.Json.JsonProperty("MemLimit")]
         public string MemLimit{ get; set; }
 
         /// <summary>
         /// 健康检查配置信息
         /// </summary>
-        [JsonProperty("HealthCheckSettings")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckSettings")]
         public HealthCheckSettings HealthCheckSettings{ get; set; }
 
         /// <summary>
         /// 环境变量
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public Env[] Envs{ get; set; }
 
         /// <summary>
         /// 环境变量,作为入参时不用填
         /// </summary>
-        [JsonProperty("UserEnvs")]
+        [Newtonsoft.Json.JsonProperty("UserEnvs")]
         public Env[] UserEnvs{ get; set; }
 
         /// <summary>
         /// 数据卷挂载点信息
         /// </summary>
-        [JsonProperty("VolumeMountInfoList")]
+        [Newtonsoft.Json.JsonProperty("VolumeMountInfoList")]
         public VolumeMountInfo[] VolumeMountInfoList{ get; set; }
 
 

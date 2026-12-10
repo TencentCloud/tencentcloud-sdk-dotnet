@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMachineRegionsResponse : AbstractModel
+    public class DescribeMachineRegionsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CVM 云服务器地域列表
         /// </summary>
-        [JsonProperty("CVM")]
+        [Newtonsoft.Json.JsonProperty("CVM")]
         public RegionInfo[] CVM{ get; set; }
 
         /// <summary>
         /// BM 黑石机器地域列表
         /// </summary>
-        [JsonProperty("BM")]
+        [Newtonsoft.Json.JsonProperty("BM")]
         public RegionInfo[] BM{ get; set; }
 
         /// <summary>
         /// LH 轻量应用服务器地域列表
         /// </summary>
-        [JsonProperty("LH")]
+        [Newtonsoft.Json.JsonProperty("LH")]
         public RegionInfo[] LH{ get; set; }
 
         /// <summary>
         /// ECM 边缘计算服务器地域列表
         /// </summary>
-        [JsonProperty("ECM")]
+        [Newtonsoft.Json.JsonProperty("ECM")]
         public RegionInfo[] ECM{ get; set; }
 
         /// <summary>
         /// Other 混合云地域列表
         /// </summary>
-        [JsonProperty("Other")]
+        [Newtonsoft.Json.JsonProperty("Other")]
         public RegionInfo[] Other{ get; set; }
 
         /// <summary>
         /// 所有地域列表(包含以上所有地域)
         /// </summary>
-        [JsonProperty("ALL")]
+        [Newtonsoft.Json.JsonProperty("ALL")]
         public RegionInfo[] ALL{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

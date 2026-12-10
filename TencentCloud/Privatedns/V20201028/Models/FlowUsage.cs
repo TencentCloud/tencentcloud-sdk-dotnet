@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowUsage : AbstractModel
+    public class FlowUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量包类型：ZONE 私有域；TRAFFIC 解析流量包
         /// </summary>
-        [JsonProperty("FlowType")]
+        [Newtonsoft.Json.JsonProperty("FlowType")]
         public string FlowType{ get; set; }
 
         /// <summary>
         /// 流量包总额度
         /// </summary>
-        [JsonProperty("TotalQuantity")]
+        [Newtonsoft.Json.JsonProperty("TotalQuantity")]
         public long? TotalQuantity{ get; set; }
 
         /// <summary>
         /// 流量包可用额度
         /// </summary>
-        [JsonProperty("AvailableQuantity")]
+        [Newtonsoft.Json.JsonProperty("AvailableQuantity")]
         public long? AvailableQuantity{ get; set; }
 
 

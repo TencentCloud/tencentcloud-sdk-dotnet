@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class STTConfig : AbstractModel
+    public class STTConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -69,38 +67,38 @@ namespace TencentCloud.Gme.V20180711.Models
         /// **注意：**
         /// 如果缺少满足您需求的语言，请联系我们技术人员。
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// **发起模糊识别为高级版能力,默认按照高级版收费,仅支持填写基础版和高级版语言.**
         /// 注意：不支持填写"zh-dialect"
         /// </summary>
-        [JsonProperty("AlternativeLanguage")]
+        [Newtonsoft.Json.JsonProperty("AlternativeLanguage")]
         public string[] AlternativeLanguage{ get; set; }
 
         /// <summary>
         /// 自定义参数，联系后台使用
         /// </summary>
-        [JsonProperty("CustomParam")]
+        [Newtonsoft.Json.JsonProperty("CustomParam")]
         public string CustomParam{ get; set; }
 
         /// <summary>
         /// 语音识别vad的时间，范围为240-2000，默认为1000，单位为ms。更小的值会让语音识别分句更快。
         /// </summary>
-        [JsonProperty("VadSilenceTime")]
+        [Newtonsoft.Json.JsonProperty("VadSilenceTime")]
         public ulong? VadSilenceTime{ get; set; }
 
         /// <summary>
         /// 热词表：该参数用于提升识别准确率。 单个热词限制："热词|权重"，单个热词不超过30个字符（最多10个汉字），权重[1-11]或者100，如：“腾讯云|5” 或 “ASR|11”； 热词表限制：多个热词用英文逗号分割，最多支持128个热词，如：“腾讯云|10,语音识别|5,ASR|11”；
         /// </summary>
-        [JsonProperty("HotWordList")]
+        [Newtonsoft.Json.JsonProperty("HotWordList")]
         public string HotWordList{ get; set; }
 
         /// <summary>
         /// vad的远场人声抑制能力（不会对asr识别效果造成影响），范围为[0, 3]，默认为0。推荐设置为2，有较好的远场人声抑制能力。	
         /// </summary>
-        [JsonProperty("VadLevel")]
+        [Newtonsoft.Json.JsonProperty("VadLevel")]
         public ulong? VadLevel{ get; set; }
 
 

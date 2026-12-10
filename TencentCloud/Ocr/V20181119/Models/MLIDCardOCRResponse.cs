@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MLIDCardOCRResponse : AbstractModel
+    public class MLIDCardOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 身份证号
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 地址
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 性别
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// 该字段已废弃， 将固定返回空数组，不建议使用。
         /// </summary>
-        [JsonProperty("Warn")]
+        [Newtonsoft.Json.JsonProperty("Warn")]
         [System.Obsolete]
         public long?[] Warn{ get; set; }
 
         /// <summary>
         /// 证件图片
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// 该字段已废弃， 将固定返回"1"，不建议使用。
         /// </summary>
-        [JsonProperty("AdvancedInfo")]
+        [Newtonsoft.Json.JsonProperty("AdvancedInfo")]
         [System.Obsolete]
         public string AdvancedInfo{ get; set; }
 
@@ -78,19 +76,19 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// IKAD   劳工证
         /// MyKid 儿童卡
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 出生日期（目前该字段仅支持IKAD劳工证、MyKad 身份证）
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// 马来身份证背面号码
         /// </summary>
-        [JsonProperty("MyKadNumber")]
+        [Newtonsoft.Json.JsonProperty("MyKadNumber")]
         public string MyKadNumber{ get; set; }
 
         /// <summary>
@@ -103,13 +101,13 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// -9108 证件模糊告警
         /// -9109 告警能力未开通
         /// </summary>
-        [JsonProperty("WarnCardInfos")]
+        [Newtonsoft.Json.JsonProperty("WarnCardInfos")]
         public long?[] WarnCardInfos{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

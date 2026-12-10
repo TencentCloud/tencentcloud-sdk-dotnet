@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveStreamEventListRequest : AbstractModel
+    public class DescribeLiveStreamEventListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 起始时间。 UTC 格式，例如：2018-12-29T19:00:00Z。支持查询2个月内的历史记录。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间。UTC 格式，例如：2018-12-29T20:00:00Z。不超过当前时间，且和起始时间相差不得超过1个月。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 推流路径，与推流和播放地址中的AppName保持一致，默认为 live。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 推流域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 流名称，不支持通配符（*）查询，默认模糊匹配。
         /// 可使用IsStrict字段改为精确查询。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 默认值：1。
         /// 注： 目前只支持10000条内的查询。
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 默认值：10。
         /// 注： 目前只支持10000条内的查询。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0：不进行任何过滤。
         /// 1：过滤掉开播失败的，只返回开播成功的。
         /// </summary>
-        [JsonProperty("IsFilter")]
+        [Newtonsoft.Json.JsonProperty("IsFilter")]
         public long? IsFilter{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1：精确查询。
         /// 注：使用StreamName时该参数生效。
         /// </summary>
-        [JsonProperty("IsStrict")]
+        [Newtonsoft.Json.JsonProperty("IsStrict")]
         public long? IsStrict{ get; set; }
 
         /// <summary>
@@ -95,7 +93,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0：逆序。
         /// 1：正序。
         /// </summary>
-        [JsonProperty("IsAsc")]
+        [Newtonsoft.Json.JsonProperty("IsAsc")]
         public long? IsAsc{ get; set; }
 
 

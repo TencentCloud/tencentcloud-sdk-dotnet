@@ -17,198 +17,196 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserIdAndUserName : AbstractModel
+    public class UserIdAndUserName : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户ID</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>企业ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public string CorpId{ get; set; }
 
         /// <summary>
         /// <p>电子邮箱</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// <p>最后一次登录时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastLogin")]
+        [Newtonsoft.Json.JsonProperty("LastLogin")]
         public string LastLogin{ get; set; }
 
         /// <summary>
         /// <p>用户状态</p><p>枚举值：</p><ul><li>1： 启用</li><li>0： 停用</li></ul><p>默认值：1</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>首次登录是否修改密码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstModify")]
+        [Newtonsoft.Json.JsonProperty("FirstModify")]
         public long? FirstModify{ get; set; }
 
         /// <summary>
         /// <p>手机号码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// <p>手机区号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AreaCode")]
+        [Newtonsoft.Json.JsonProperty("AreaCode")]
         public string AreaCode{ get; set; }
 
         /// <summary>
         /// <p>创建人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedUser")]
+        [Newtonsoft.Json.JsonProperty("CreatedUser")]
         public string CreatedUser{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>修改人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedUser")]
+        [Newtonsoft.Json.JsonProperty("UpdatedUser")]
         public string UpdatedUser{ get; set; }
 
         /// <summary>
         /// <p>更改时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// <p>系统全局角色</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GlobalUserName")]
+        [Newtonsoft.Json.JsonProperty("GlobalUserName")]
         public string GlobalUserName{ get; set; }
 
         /// <summary>
         /// <p>系统全局角色编码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GlobalUserCode")]
+        [Newtonsoft.Json.JsonProperty("GlobalUserCode")]
         public string GlobalUserCode{ get; set; }
 
         /// <summary>
         /// <p>手机号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// <p>1</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>1</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppUserId")]
+        [Newtonsoft.Json.JsonProperty("AppUserId")]
         public string AppUserId{ get; set; }
 
         /// <summary>
         /// <p>1</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppUserAliasName")]
+        [Newtonsoft.Json.JsonProperty("AppUserAliasName")]
         public string AppUserAliasName{ get; set; }
 
         /// <summary>
         /// <p>1</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppUserName")]
+        [Newtonsoft.Json.JsonProperty("AppUserName")]
         public string AppUserName{ get; set; }
 
         /// <summary>
         /// <p>1</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InValidateAppRange")]
+        [Newtonsoft.Json.JsonProperty("InValidateAppRange")]
         public bool? InValidateAppRange{ get; set; }
 
         /// <summary>
         /// <p>-1 免激活  0 未激活  1 已激活 空代表待绑定</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EmailActivationStatus")]
+        [Newtonsoft.Json.JsonProperty("EmailActivationStatus")]
         public long? EmailActivationStatus{ get; set; }
 
         /// <summary>
         /// <p>1</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>飞书应用ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LarkAppId")]
+        [Newtonsoft.Json.JsonProperty("LarkAppId")]
         public string LarkAppId{ get; set; }
 
         /// <summary>
         /// <p>飞书UserId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LarkUserId")]
+        [Newtonsoft.Json.JsonProperty("LarkUserId")]
         public string LarkUserId{ get; set; }
 
         /// <summary>
         /// <p>飞书OpenId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LarkOpenId")]
+        [Newtonsoft.Json.JsonProperty("LarkOpenId")]
         public string LarkOpenId{ get; set; }
 
         /// <summary>
         /// <p>飞书UserName</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LarkUserName")]
+        [Newtonsoft.Json.JsonProperty("LarkUserName")]
         public string LarkUserName{ get; set; }
 
 

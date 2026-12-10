@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTableConfigRequest : AbstractModel
+    public class DeleteTableConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业ID</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>调试作业ID</p>
         /// </summary>
-        [JsonProperty("DebugId")]
+        [Newtonsoft.Json.JsonProperty("DebugId")]
         public long? DebugId{ get; set; }
 
         /// <summary>
         /// <p>表名</p>
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
 

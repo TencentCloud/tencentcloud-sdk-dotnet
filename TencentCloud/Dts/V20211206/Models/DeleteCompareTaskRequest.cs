@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCompareTaskRequest : AbstractModel
+    public class DeleteCompareTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 迁移任务 Id，可通过[DescribeMigrationJobs](https://cloud.tencent.com/document/product/571/82084)接口获取。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 对比任务 ID，形如：dts-8yv4w2i1-cmp-37skmii9。可通过[DescribeMigrationJobs](https://cloud.tencent.com/document/product/571/82084)接口获取。
         /// </summary>
-        [JsonProperty("CompareTaskId")]
+        [Newtonsoft.Json.JsonProperty("CompareTaskId")]
         public string CompareTaskId{ get; set; }
 
 

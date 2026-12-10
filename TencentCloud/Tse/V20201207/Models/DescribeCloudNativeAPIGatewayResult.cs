@@ -17,204 +17,202 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudNativeAPIGatewayResult : AbstractModel
+    public class DescribeCloudNativeAPIGatewayResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云原生API网关ID。</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>云原生API网关状态。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>云原生API网关名。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>云原生API网关类型。</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>实例版本：</p><ul><li>2.4.1</li><li>2.5.1</li></ul>
         /// </summary>
-        [JsonProperty("GatewayVersion")]
+        [Newtonsoft.Json.JsonProperty("GatewayVersion")]
         public string GatewayVersion{ get; set; }
 
         /// <summary>
         /// <p>云原生API网关节点信息。</p>
         /// </summary>
-        [JsonProperty("NodeConfig")]
+        [Newtonsoft.Json.JsonProperty("NodeConfig")]
         public CloudNativeAPIGatewayNodeConfig NodeConfig{ get; set; }
 
         /// <summary>
         /// <p>云原生API网关vpc配置。</p>
         /// </summary>
-        [JsonProperty("VpcConfig")]
+        [Newtonsoft.Json.JsonProperty("VpcConfig")]
         public CloudNativeAPIGatewayVpcConfig VpcConfig{ get; set; }
 
         /// <summary>
         /// <p>云原生API网关描述。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>云原生API网关创建时间。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>实例的标签信息</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public InstanceTagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>是否开启 cls 日志</p>
         /// </summary>
-        [JsonProperty("EnableCls")]
+        [Newtonsoft.Json.JsonProperty("EnableCls")]
         public bool? EnableCls{ get; set; }
 
         /// <summary>
         /// <p>付费模式，0表示后付费，1预付费</p>
         /// </summary>
-        [JsonProperty("TradeType")]
+        [Newtonsoft.Json.JsonProperty("TradeType")]
         public long? TradeType{ get; set; }
 
         /// <summary>
         /// <p>实例版本，当前支持开发版、标准版、专业版【TRIAL、STANDARD、PROFESSIONAL】</p>
         /// </summary>
-        [JsonProperty("FeatureVersion")]
+        [Newtonsoft.Json.JsonProperty("FeatureVersion")]
         public string FeatureVersion{ get; set; }
 
         /// <summary>
         /// <p>公网出流量带宽，[1,2048]Mbps</p>
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// <p>自动续费标记，0表示默认状态(用户未设置，即初始状态)；<br>1表示自动续费，2表示明确不自动续费(用户设置)，若业务无续费概念或无需自动续费，需要设置为0</p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>到期时间，预付费时使用</p>
         /// </summary>
-        [JsonProperty("CurDeadline")]
+        [Newtonsoft.Json.JsonProperty("CurDeadline")]
         public string CurDeadline{ get; set; }
 
         /// <summary>
         /// <p>隔离时间，实例隔离时使用</p>
         /// </summary>
-        [JsonProperty("IsolateTime")]
+        [Newtonsoft.Json.JsonProperty("IsolateTime")]
         public string IsolateTime{ get; set; }
 
         /// <summary>
         /// <p>是否开启客户端公网。</p>
         /// </summary>
-        [JsonProperty("EnableInternet")]
+        [Newtonsoft.Json.JsonProperty("EnableInternet")]
         public bool? EnableInternet{ get; set; }
 
         /// <summary>
         /// <p>实例实际的地域信息</p>
         /// </summary>
-        [JsonProperty("EngineRegion")]
+        [Newtonsoft.Json.JsonProperty("EngineRegion")]
         public string EngineRegion{ get; set; }
 
         /// <summary>
         /// <p>Ingress class名称</p>
         /// </summary>
-        [JsonProperty("IngressClassName")]
+        [Newtonsoft.Json.JsonProperty("IngressClassName")]
         public string IngressClassName{ get; set; }
 
         /// <summary>
         /// <p>公网计费方式。可选取值 BANDWIDTH | TRAFFIC ，表示按带宽和按流量计费。</p>
         /// </summary>
-        [JsonProperty("InternetPayMode")]
+        [Newtonsoft.Json.JsonProperty("InternetPayMode")]
         public string InternetPayMode{ get; set; }
 
         /// <summary>
         /// <p>云原生API网关小版本号</p>
         /// </summary>
-        [JsonProperty("GatewayMinorVersion")]
+        [Newtonsoft.Json.JsonProperty("GatewayMinorVersion")]
         public string GatewayMinorVersion{ get; set; }
 
         /// <summary>
         /// <p>实例监听的端口信息</p>
         /// </summary>
-        [JsonProperty("InstancePort")]
+        [Newtonsoft.Json.JsonProperty("InstancePort")]
         public InstancePort InstancePort{ get; set; }
 
         /// <summary>
         /// <p>公网CLB默认类型</p>
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
         /// <summary>
         /// <p>公网IP地址列表</p>
         /// </summary>
-        [JsonProperty("PublicIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddresses")]
         public string[] PublicIpAddresses{ get; set; }
 
         /// <summary>
         /// <p>是否开启删除保护</p>
         /// </summary>
-        [JsonProperty("DeleteProtect")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtect")]
         public bool? DeleteProtect{ get; set; }
 
         /// <summary>
         /// <p>表示可以升级的版本号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AvailableVersions")]
+        [Newtonsoft.Json.JsonProperty("AvailableVersions")]
         public string[] AvailableVersions{ get; set; }
 
         /// <summary>
         /// <p>网关可以升级的版本号列表</p>
         /// </summary>
-        [JsonProperty("AvailableUpgradeVersions")]
+        [Newtonsoft.Json.JsonProperty("AvailableUpgradeVersions")]
         public string[] AvailableUpgradeVersions{ get; set; }
 
         /// <summary>
         /// <p>是否提示可升级</p>
         /// </summary>
-        [JsonProperty("AvailableUpgrade")]
+        [Newtonsoft.Json.JsonProperty("AvailableUpgrade")]
         public bool? AvailableUpgrade{ get; set; }
 
         /// <summary>
         /// <p>可回退的版本</p>
         /// </summary>
-        [JsonProperty("AvailableRollbackVersion")]
+        [Newtonsoft.Json.JsonProperty("AvailableRollbackVersion")]
         public string AvailableRollbackVersion{ get; set; }
 
         /// <summary>
         /// <p>强制跳转HTTPS开关</p>
         /// </summary>
-        [JsonProperty("ForceHTTPSRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForceHTTPSRedirect")]
         public bool? ForceHTTPSRedirect{ get; set; }
 
         /// <summary>
         /// <p>内网IP地址列表</p>
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
 

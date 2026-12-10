@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateFileSystemBandwidthLimitRequest : AbstractModel
+    public class UpdateFileSystemBandwidthLimitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统 ID,可通过[DescribeCfsFileSystems](https://cloud.tencent.com/document/api/582/38170)接口获取
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 文件系统带宽，仅吞吐型可填。单位MiB/s，最小为1GiB/s，最大200GiB/s。
         /// </summary>
-        [JsonProperty("BandwidthLimit")]
+        [Newtonsoft.Json.JsonProperty("BandwidthLimit")]
         public long? BandwidthLimit{ get; set; }
 
 

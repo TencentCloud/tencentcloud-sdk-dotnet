@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomRulesRspRuleListItem : AbstractModel
+    public class DescribeCustomRulesRspRuleListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动作类型，1代表阻断，2代表人机识别，3代表观察，4代表重定向，5代表JS校验
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// 跳过的策略
         /// </summary>
-        [JsonProperty("Bypass")]
+        [Newtonsoft.Json.JsonProperty("Bypass")]
         public string Bypass{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 重定向地址
         /// </summary>
-        [JsonProperty("Redirect")]
+        [Newtonsoft.Json.JsonProperty("Redirect")]
         public string Redirect{ get; set; }
 
         /// <summary>
         /// 策略ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 优先级
         /// </summary>
-        [JsonProperty("SortId")]
+        [Newtonsoft.Json.JsonProperty("SortId")]
         public string SortId{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 策略详情
         /// </summary>
-        [JsonProperty("Strategies")]
+        [Newtonsoft.Json.JsonProperty("Strategies")]
         public Strategy[] Strategies{ get; set; }
 
         /// <summary>
         /// 事件id
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 生效状态
         /// </summary>
-        [JsonProperty("ValidStatus")]
+        [Newtonsoft.Json.JsonProperty("ValidStatus")]
         public long? ValidStatus{ get; set; }
 
         /// <summary>
         /// 来源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 定时任务类型
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public string JobType{ get; set; }
 
         /// <summary>
         /// 定时任务配置信息
         /// </summary>
-        [JsonProperty("JobDateTime")]
+        [Newtonsoft.Json.JsonProperty("JobDateTime")]
         public JobDateTime JobDateTime{ get; set; }
 
         /// <summary>
         /// 周期任务粒度
         /// </summary>
-        [JsonProperty("CronType")]
+        [Newtonsoft.Json.JsonProperty("CronType")]
         public string CronType{ get; set; }
 
         /// <summary>
         /// 自定义标签，风控规则用，用来表示是内置规则还是用户自定义的
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 拦截页面id
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public string PageId{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 匹配条件的逻辑关系，支持and、or，分别表示多个逻辑匹配条件是与、或的关系
         /// </summary>
-        [JsonProperty("LogicalOp")]
+        [Newtonsoft.Json.JsonProperty("LogicalOp")]
         public string LogicalOp{ get; set; }
 
         /// <summary>
         /// 规则灰度的比例，默认是100，不灰度
         /// </summary>
-        [JsonProperty("ActionRatio")]
+        [Newtonsoft.Json.JsonProperty("ActionRatio")]
         public ulong? ActionRatio{ get; set; }
 
         /// <summary>
@@ -162,7 +160,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0：关闭预览
         /// 1：开启预览
         /// </summary>
-        [JsonProperty("Preview")]
+        [Newtonsoft.Json.JsonProperty("Preview")]
         public long? Preview{ get; set; }
 
 

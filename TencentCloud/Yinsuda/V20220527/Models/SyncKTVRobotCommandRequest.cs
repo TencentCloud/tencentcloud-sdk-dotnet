@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncKTVRobotCommandRequest : AbstractModel
+    public class SyncKTVRobotCommandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 用户标识。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 机器人Id。
         /// </summary>
-        [JsonProperty("RobotId")]
+        [Newtonsoft.Json.JsonProperty("RobotId")]
         public string RobotId{ get; set; }
 
         /// <summary>
         /// 指令及指令参数数组。
         /// </summary>
-        [JsonProperty("SyncRobotCommands")]
+        [Newtonsoft.Json.JsonProperty("SyncRobotCommands")]
         public SyncRobotCommand[] SyncRobotCommands{ get; set; }
 
 

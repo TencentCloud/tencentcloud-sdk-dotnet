@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputMessage : AbstractModel
+    public class OutputMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 文本内容	
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 推理内容	
         /// </summary>
-        [JsonProperty("ReasoningContent")]
+        [Newtonsoft.Json.JsonProperty("ReasoningContent")]
         public string ReasoningContent{ get; set; }
 
         /// <summary>
         /// 模型生成的工具调用
         /// </summary>
-        [JsonProperty("ToolCalls")]
+        [Newtonsoft.Json.JsonProperty("ToolCalls")]
         public ToolCall[] ToolCalls{ get; set; }
 
 

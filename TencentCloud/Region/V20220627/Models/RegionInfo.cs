@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Region.V20220627.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionInfo : AbstractModel
+    public class RegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域名称，例如，ap-guangzhou
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 地域描述，例如，华南地区(广州)
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 地域是否可用状态
         /// </summary>
-        [JsonProperty("RegionState")]
+        [Newtonsoft.Json.JsonProperty("RegionState")]
         public string RegionState{ get; set; }
 
         /// <summary>
         /// 控制台类型，api调用时默认null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegionTypeMC")]
+        [Newtonsoft.Json.JsonProperty("RegionTypeMC")]
         public long? RegionTypeMC{ get; set; }
 
         /// <summary>
         /// 不同语言的地区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocationMC")]
+        [Newtonsoft.Json.JsonProperty("LocationMC")]
         public string LocationMC{ get; set; }
 
         /// <summary>
         /// 控制台展示的地域描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegionNameMC")]
+        [Newtonsoft.Json.JsonProperty("RegionNameMC")]
         public string RegionNameMC{ get; set; }
 
         /// <summary>
         /// 1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegionIdMC")]
+        [Newtonsoft.Json.JsonProperty("RegionIdMC")]
         public string RegionIdMC{ get; set; }
 
 

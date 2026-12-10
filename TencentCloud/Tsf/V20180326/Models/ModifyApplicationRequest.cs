@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationRequest : AbstractModel
+    public class ModifyApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID，可通过调用[DescribeApplications](https://cloud.tencent.com/document/api/649/36090)查询已创建的应用列表或登录控制台进行查看；也可以调用[CreateApplication](https://cloud.tencent.com/document/api/649/36094)创建新的应用。
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 应用备注
         /// </summary>
-        [JsonProperty("ApplicationDesc")]
+        [Newtonsoft.Json.JsonProperty("ApplicationDesc")]
         public string ApplicationDesc{ get; set; }
 
         /// <summary>
         /// 应用备注名
         /// </summary>
-        [JsonProperty("ApplicationRemarkName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationRemarkName")]
         public string ApplicationRemarkName{ get; set; }
 
         /// <summary>
         /// 服务配置信息列表
         /// </summary>
-        [JsonProperty("ServiceConfigList")]
+        [Newtonsoft.Json.JsonProperty("ServiceConfigList")]
         public ServiceConfig[] ServiceConfigList{ get; set; }
 
         /// <summary>
         /// 应用的微服务类型，N表示普通应用，M表示Mesh应用，G表示网关应用，NATIVE表示原生应用，RAW表示裸应用
         /// </summary>
-        [JsonProperty("MicroserviceType")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceType")]
         public string MicroserviceType{ get; set; }
 
         /// <summary>
         /// 注册配置治理信息
         /// </summary>
-        [JsonProperty("ServiceGovernanceConfig")]
+        [Newtonsoft.Json.JsonProperty("ServiceGovernanceConfig")]
         public ServiceGovernanceConfig ServiceGovernanceConfig{ get; set; }
 
         /// <summary>
         /// 应用开发框架，SpringCloud表示SpringCloud应用，Dubbo表示Dubbo应用，Go-GRPC表示Go-GRPC应用，Other表示其他应用
         /// </summary>
-        [JsonProperty("FrameworkType")]
+        [Newtonsoft.Json.JsonProperty("FrameworkType")]
         public string FrameworkType{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PeakBase : AbstractModel
+    public class PeakBase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CPU峰值
         /// </summary>
-        [JsonProperty("PeakCpuNum")]
+        [Newtonsoft.Json.JsonProperty("PeakCpuNum")]
         public long? PeakCpuNum{ get; set; }
 
         /// <summary>
         /// 内存峰值
         /// </summary>
-        [JsonProperty("PeakMemoryNum")]
+        [Newtonsoft.Json.JsonProperty("PeakMemoryNum")]
         public long? PeakMemoryNum{ get; set; }
 
         /// <summary>
         /// 硬盘峰值
         /// </summary>
-        [JsonProperty("PeakStorageNum")]
+        [Newtonsoft.Json.JsonProperty("PeakStorageNum")]
         public long? PeakStorageNum{ get; set; }
 
         /// <summary>
         /// 记录时间
         /// </summary>
-        [JsonProperty("RecordTime")]
+        [Newtonsoft.Json.JsonProperty("RecordTime")]
         public string RecordTime{ get; set; }
 
 

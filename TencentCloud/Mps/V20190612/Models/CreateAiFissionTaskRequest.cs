@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAiFissionTaskRequest : AbstractModel
+    public class CreateAiFissionTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ai视频裂变输入信息</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public AiFissionInput Input{ get; set; }
 
         /// <summary>
         /// <p>用户cos信息</p>
         /// </summary>
-        [JsonProperty("CosInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInfo")]
         public VideoDramaCosInfo CosInfo{ get; set; }
 
         /// <summary>
         /// <p>ai视频裂变任务信息</p>
         /// </summary>
-        [JsonProperty("TaskInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskInfo")]
         public FissionTaskInfo TaskInfo{ get; set; }
 
 

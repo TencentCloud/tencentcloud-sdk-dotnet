@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CamAuthConfig : AbstractModel
+    public class CamAuthConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>角色名称</p>
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// <p>密钥位置 HEADER/QUERY</p><p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 | 头鉴权 |<br>| 1 | 请求信息鉴权 |</p>
         /// </summary>
-        [JsonProperty("KeyLocation")]
+        [Newtonsoft.Json.JsonProperty("KeyLocation")]
         public long? KeyLocation{ get; set; }
 
         /// <summary>
         /// <p>SecretId字段名称</p>
         /// </summary>
-        [JsonProperty("SecretIdName")]
+        [Newtonsoft.Json.JsonProperty("SecretIdName")]
         public string SecretIdName{ get; set; }
 
         /// <summary>
         /// <p>SecretKey字段名称</p>
         /// </summary>
-        [JsonProperty("SecretKeyName")]
+        [Newtonsoft.Json.JsonProperty("SecretKeyName")]
         public string SecretKeyName{ get; set; }
 
         /// <summary>
         /// <p>CAM Access Key 字段配置</p>
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public AccessKeyParamConfig[] ParamList{ get; set; }
 
         /// <summary>
         /// <p>是否支持CAM角色授权</p>
         /// </summary>
-        [JsonProperty("SupportRoleAuth")]
+        [Newtonsoft.Json.JsonProperty("SupportRoleAuth")]
         public bool? SupportRoleAuth{ get; set; }
 
 

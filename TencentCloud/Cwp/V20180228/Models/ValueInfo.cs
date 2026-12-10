@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ValueInfo : AbstractModel
+    public class ValueInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段的分词符
         /// </summary>
-        [JsonProperty("Tokenizer")]
+        [Newtonsoft.Json.JsonProperty("Tokenizer")]
         public string Tokenizer{ get; set; }
 
         /// <summary>
         /// 字段类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 字段是否开启分析功能
         /// </summary>
-        [JsonProperty("SqlFlag")]
+        [Newtonsoft.Json.JsonProperty("SqlFlag")]
         public bool? SqlFlag{ get; set; }
 
         /// <summary>
         /// 是否包含中文
         /// </summary>
-        [JsonProperty("ContainZH")]
+        [Newtonsoft.Json.JsonProperty("ContainZH")]
         public bool? ContainZH{ get; set; }
 
 

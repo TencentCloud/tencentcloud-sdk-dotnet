@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachMediaSubtitlesRequest : AbstractModel
+    public class AttachMediaSubtitlesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体文件唯一标识。
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
@@ -35,31 +33,31 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Attach：关联字幕。</li>
         /// <li>Detach：解除关联字幕。</li>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// [转自适应码流模板号](https://cloud.tencent.com/document/product/266/34071#zsy)。
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingDefinition")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingDefinition")]
         public ulong? AdaptiveDynamicStreamingDefinition{ get; set; }
 
         /// <summary>
         /// 字幕的唯一标识。
         /// </summary>
-        [JsonProperty("SubtitleIds")]
+        [Newtonsoft.Json.JsonProperty("SubtitleIds")]
         public string[] SubtitleIds{ get; set; }
 
         /// <summary>
         /// 默认字幕的唯一标识。不填则不设置默认字幕。
         /// </summary>
-        [JsonProperty("DefaultSubtitleId")]
+        [Newtonsoft.Json.JsonProperty("DefaultSubtitleId")]
         public string DefaultSubtitleId{ get; set; }
 
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
 

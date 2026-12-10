@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerConfig : AbstractModel
+    public class TriggerConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>定时器配置</p>
         /// </summary>
-        [JsonProperty("ScheduledConfig")]
+        [Newtonsoft.Json.JsonProperty("ScheduledConfig")]
         public AppTriggerScheduleConfig ScheduledConfig{ get; set; }
 
         /// <summary>
         /// <p>Webhook配置</p>
         /// </summary>
-        [JsonProperty("WebhookConfig")]
+        [Newtonsoft.Json.JsonProperty("WebhookConfig")]
         public AppTriggerWebhookConfig WebhookConfig{ get; set; }
 
 

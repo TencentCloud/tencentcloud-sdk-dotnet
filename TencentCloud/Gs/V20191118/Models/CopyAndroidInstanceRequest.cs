@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyAndroidInstanceRequest : AbstractModel
+    public class CopyAndroidInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源安卓实例 ID
         /// </summary>
-        [JsonProperty("SourceAndroidInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SourceAndroidInstanceId")]
         public string SourceAndroidInstanceId{ get; set; }
 
         /// <summary>
         /// 目的安卓实例 ID
         /// </summary>
-        [JsonProperty("TargetAndroidInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TargetAndroidInstanceId")]
         public string TargetAndroidInstanceId{ get; set; }
 
         /// <summary>
         /// 包含的路径，支持仅含一个通配符*，通配符不能出现在路径开始
         /// </summary>
-        [JsonProperty("Includes")]
+        [Newtonsoft.Json.JsonProperty("Includes")]
         public string[] Includes{ get; set; }
 
         /// <summary>
         /// 需要排除路径，支持仅含一个通配符*，通配符不能出现在路径开始
         /// </summary>
-        [JsonProperty("Excludes")]
+        [Newtonsoft.Json.JsonProperty("Excludes")]
         public string[] Excludes{ get; set; }
 
 

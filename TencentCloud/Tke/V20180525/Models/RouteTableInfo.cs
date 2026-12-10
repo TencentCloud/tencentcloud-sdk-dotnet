@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RouteTableInfo : AbstractModel
+    public class RouteTableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由表名称。
         /// </summary>
-        [JsonProperty("RouteTableName")]
+        [Newtonsoft.Json.JsonProperty("RouteTableName")]
         public string RouteTableName{ get; set; }
 
         /// <summary>
         /// 路由表CIDR。
         /// </summary>
-        [JsonProperty("RouteTableCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("RouteTableCidrBlock")]
         public string RouteTableCidrBlock{ get; set; }
 
         /// <summary>
         /// VPC实例ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

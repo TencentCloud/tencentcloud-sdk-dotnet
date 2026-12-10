@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RulePayload : AbstractModel
+    public class RulePayload : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 条件组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Groups")]
+        [Newtonsoft.Json.JsonProperty("Groups")]
         public RulePayloadItem[] Groups{ get; set; }
 
         /// <summary>
         /// 条件关系 or/and
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelateOption")]
+        [Newtonsoft.Json.JsonProperty("RelateOption")]
         public string RelateOption{ get; set; }
 
 

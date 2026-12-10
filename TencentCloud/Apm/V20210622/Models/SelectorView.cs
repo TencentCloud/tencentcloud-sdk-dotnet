@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SelectorView : AbstractModel
+    public class SelectorView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组件数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public ComponentTopologyView Component{ get; set; }
 
 

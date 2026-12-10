@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndexPolicyField : AbstractModel
+    public class IndexPolicyField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启warm阶段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WarmEnable")]
+        [Newtonsoft.Json.JsonProperty("WarmEnable")]
         public string WarmEnable{ get; set; }
 
         /// <summary>
         /// warm阶段转入时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WarmMinAge")]
+        [Newtonsoft.Json.JsonProperty("WarmMinAge")]
         public string WarmMinAge{ get; set; }
 
         /// <summary>
         /// 是否开启cold阶段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColdEnable")]
+        [Newtonsoft.Json.JsonProperty("ColdEnable")]
         public string ColdEnable{ get; set; }
 
         /// <summary>
         /// cold阶段转入时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColdMinAge")]
+        [Newtonsoft.Json.JsonProperty("ColdMinAge")]
         public string ColdMinAge{ get; set; }
 
         /// <summary>
         /// 是否开启frozen阶段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FrozenEnable")]
+        [Newtonsoft.Json.JsonProperty("FrozenEnable")]
         public string FrozenEnable{ get; set; }
 
         /// <summary>
         /// frozen阶段转入时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FrozenMinAge")]
+        [Newtonsoft.Json.JsonProperty("FrozenMinAge")]
         public string FrozenMinAge{ get; set; }
 
         /// <summary>
         /// /
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColdAction")]
+        [Newtonsoft.Json.JsonProperty("ColdAction")]
         public string ColdAction{ get; set; }
 
 

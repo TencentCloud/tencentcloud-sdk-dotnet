@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQRouterRuleInfo : AbstractModel
+    public class RocketMQRouterRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>源类型。<br>OPEN_SOURCE_ROCKETMQ：开源rocketmq<br>ALI_ROCKETMQ：阿里云rocketmq<br>TENCENT_ROCKETMQ：腾讯云rocketmq<br>TENCENT_MQTT：腾讯云MQTT<br>ALI_MNS：阿里云mns</p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// <p>目标类型。<br>枚举和SourceType字段一样</p>
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// <p>规则备注，创建后任务后可以修改</p>
         /// </summary>
-        [JsonProperty("RemarkName")]
+        [Newtonsoft.Json.JsonProperty("RemarkName")]
         public string RemarkName{ get; set; }
 
         /// <summary>
         /// <p>阿里云rocketmq源信息</p>
         /// </summary>
-        [JsonProperty("AliRocketMQSource")]
+        [Newtonsoft.Json.JsonProperty("AliRocketMQSource")]
         public RouterRocketMQSource AliRocketMQSource{ get; set; }
 
         /// <summary>
         /// <p>阿里云rocketmq目标信息</p>
         /// </summary>
-        [JsonProperty("AliRocketMQTarget")]
+        [Newtonsoft.Json.JsonProperty("AliRocketMQTarget")]
         public RouterRocketMQTarget AliRocketMQTarget{ get; set; }
 
         /// <summary>
         /// <p>阿里云mns源信息</p>
         /// </summary>
-        [JsonProperty("AliMessageServiceSource")]
+        [Newtonsoft.Json.JsonProperty("AliMessageServiceSource")]
         public RouterMessageServiceSource AliMessageServiceSource{ get; set; }
 
         /// <summary>
         /// <p>阿里云mns目标信息</p>
         /// </summary>
-        [JsonProperty("AliMessageServiceTarget")]
+        [Newtonsoft.Json.JsonProperty("AliMessageServiceTarget")]
         public RouterMessageServiceTarget AliMessageServiceTarget{ get; set; }
 
         /// <summary>
         /// <p>腾讯云rocketmq源信息</p>
         /// </summary>
-        [JsonProperty("TenRocketMQSource")]
+        [Newtonsoft.Json.JsonProperty("TenRocketMQSource")]
         public RouterTencentRocketMQSource TenRocketMQSource{ get; set; }
 
         /// <summary>
         /// <p>腾讯云rocketmq目标信息</p>
         /// </summary>
-        [JsonProperty("TenRocketMQTarget")]
+        [Newtonsoft.Json.JsonProperty("TenRocketMQTarget")]
         public RouterTencentRocketMQTarget TenRocketMQTarget{ get; set; }
 
         /// <summary>
         /// <p>任务别名</p>
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// <p>腾讯云 MQTT 源集群信息</p>
         /// </summary>
-        [JsonProperty("TenMQTTSource")]
+        [Newtonsoft.Json.JsonProperty("TenMQTTSource")]
         public RouterTencentMQTTSource TenMQTTSource{ get; set; }
 
         /// <summary>
         /// <p>腾讯云 MQTT 目标集群信息</p>
         /// </summary>
-        [JsonProperty("TenMQTTTarget")]
+        [Newtonsoft.Json.JsonProperty("TenMQTTTarget")]
         public RouterTencentMQTTTarget TenMQTTTarget{ get; set; }
 
 

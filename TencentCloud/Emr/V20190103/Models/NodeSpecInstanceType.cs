@@ -17,177 +17,175 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeSpecInstanceType : AbstractModel
+    public class NodeSpecInstanceType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规格</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>4</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>8，单位G</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// <p>排序，越小排的越前</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// <p>数量</p>
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public long? Num{ get; set; }
 
         /// <summary>
         /// <p>售罄原因</p>
         /// </summary>
-        [JsonProperty("SellOutReason")]
+        [Newtonsoft.Json.JsonProperty("SellOutReason")]
         public string SellOutReason{ get; set; }
 
         /// <summary>
         /// <p>系统盘</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public NodeSpecDisk[] SystemDisk{ get; set; }
 
         /// <summary>
         /// <p>数据盘</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataDisk")]
+        [Newtonsoft.Json.JsonProperty("DataDisk")]
         public NodeSpecDisk[] DataDisk{ get; set; }
 
         /// <summary>
         /// <p>本地数据盘</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalDataDisk")]
+        [Newtonsoft.Json.JsonProperty("LocalDataDisk")]
         public NodeSpecDisk[] LocalDataDisk{ get; set; }
 
         /// <summary>
         /// <p>售罄原因</p>
         /// </summary>
-        [JsonProperty("SoldOutReason")]
+        [Newtonsoft.Json.JsonProperty("SoldOutReason")]
         public string SoldOutReason{ get; set; }
 
         /// <summary>
         /// <p>机型类别</p>
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// <p>节点名称</p>
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// <p>节点类型</p>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>类别</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>类别名称</p>
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// <p>类别分类</p>
         /// </summary>
-        [JsonProperty("FamilyName")]
+        [Newtonsoft.Json.JsonProperty("FamilyName")]
         public string FamilyName{ get; set; }
 
         /// <summary>
         /// <p>cpu类型</p>
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
         /// <summary>
         /// <p>售罄 RunOut、库存少 Less、充足 Enough</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>原价</p>
         /// </summary>
-        [JsonProperty("OriginPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginPrice")]
         public float? OriginPrice{ get; set; }
 
         /// <summary>
         /// <p>包销计费机型支持的购买时长</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrepaidUnderwritePeriods")]
+        [Newtonsoft.Json.JsonProperty("PrepaidUnderwritePeriods")]
         public long?[] PrepaidUnderwritePeriods{ get; set; }
 
         /// <summary>
         /// <p>GPU信息</p>
         /// </summary>
-        [JsonProperty("GpuDesc")]
+        [Newtonsoft.Json.JsonProperty("GpuDesc")]
         public string GpuDesc{ get; set; }
 
         /// <summary>
         /// <p>配额数量</p>
         /// </summary>
-        [JsonProperty("QuotaNum")]
+        [Newtonsoft.Json.JsonProperty("QuotaNum")]
         public long? QuotaNum{ get; set; }
 
         /// <summary>
         /// <p>配额单位</p>
         /// </summary>
-        [JsonProperty("QuotaUnit")]
+        [Newtonsoft.Json.JsonProperty("QuotaUnit")]
         public string QuotaUnit{ get; set; }
 
         /// <summary>
         /// <p>是否需要提供高性能计算集群</p>
         /// </summary>
-        [JsonProperty("NeedHpcClusterId")]
+        [Newtonsoft.Json.JsonProperty("NeedHpcClusterId")]
         public bool? NeedHpcClusterId{ get; set; }
 
         /// <summary>
         /// <p>是否是GPU机型</p>
         /// </summary>
-        [JsonProperty("IsGpuInstance")]
+        [Newtonsoft.Json.JsonProperty("IsGpuInstance")]
         public bool? IsGpuInstance{ get; set; }
 
         /// <summary>
         /// <p>K8S场景GPU资源定义</p>
         /// </summary>
-        [JsonProperty("GpuResourceKey")]
+        [Newtonsoft.Json.JsonProperty("GpuResourceKey")]
         public string GpuResourceKey{ get; set; }
 
         /// <summary>
         /// <p>GPU卡数</p>
         /// </summary>
-        [JsonProperty("GpuNum")]
+        [Newtonsoft.Json.JsonProperty("GpuNum")]
         public long? GpuNum{ get; set; }
 
 

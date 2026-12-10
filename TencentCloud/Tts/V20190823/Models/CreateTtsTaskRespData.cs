@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tts.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTtsTaskRespData : AbstractModel
+    public class CreateTtsTaskRespData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID，可通过此ID在轮询接口获取合成状态与结果。注意：TaskId数据类型为string
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyOfdVatInvoiceOCRRequest : AbstractModel
+    public class VerifyOfdVatInvoiceOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// OFD文件的 Url 地址。
         /// </summary>
-        [JsonProperty("OfdFileUrl")]
+        [Newtonsoft.Json.JsonProperty("OfdFileUrl")]
         public string OfdFileUrl{ get; set; }
 
         /// <summary>
         /// OFD文件的 Base64 值。OfdFileUrl 和 OfdFileBase64 必传其一，若两者都传，只使用OfdFileUrl。
         /// </summary>
-        [JsonProperty("OfdFileBase64")]
+        [Newtonsoft.Json.JsonProperty("OfdFileBase64")]
         public string OfdFileBase64{ get; set; }
 
         /// <summary>
         /// 需要识别的OFD发票页面的对应页码，默认值为1。 示例值：1
         /// </summary>
-        [JsonProperty("OfdPageNumber")]
+        [Newtonsoft.Json.JsonProperty("OfdPageNumber")]
         public long? OfdPageNumber{ get; set; }
 
 

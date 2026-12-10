@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskListItem : AbstractModel
+    public class TaskListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务标题</p>
         /// </summary>
-        [JsonProperty("TaskTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskTitle")]
         public string TaskTitle{ get; set; }
 
         /// <summary>
         /// <p>任务描述</p>
         /// </summary>
-        [JsonProperty("TaskDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskDescription")]
         public string TaskDescription{ get; set; }
 
         /// <summary>
         /// <p>任务标签</p>
         /// </summary>
-        [JsonProperty("TaskTag")]
+        [Newtonsoft.Json.JsonProperty("TaskTag")]
         public string TaskTag{ get; set; }
 
         /// <summary>
         /// <p>任务状态(1001 -- 未开始   1002 -- 进行中  1003 -- 暂停中   1004 -- 任务结束)</p>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>任务创建时间</p>
         /// </summary>
-        [JsonProperty("TaskCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskCreateTime")]
         public string TaskCreateTime{ get; set; }
 
         /// <summary>
         /// <p>任务更新时间</p>
         /// </summary>
-        [JsonProperty("TaskUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskUpdateTime")]
         public string TaskUpdateTime{ get; set; }
 
         /// <summary>
         /// <p>0--未开始，1--进行中，2--已完成</p>
         /// </summary>
-        [JsonProperty("TaskPreCheckStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskPreCheckStatus")]
         public long? TaskPreCheckStatus{ get; set; }
 
         /// <summary>
         /// <p>环境检查是否通过</p>
         /// </summary>
-        [JsonProperty("TaskPreCheckSuccess")]
+        [Newtonsoft.Json.JsonProperty("TaskPreCheckSuccess")]
         public bool? TaskPreCheckSuccess{ get; set; }
 
         /// <summary>
         /// <p>演练是否符合预期 1-符合预期 2-不符合预期</p>
         /// </summary>
-        [JsonProperty("TaskExpect")]
+        [Newtonsoft.Json.JsonProperty("TaskExpect")]
         public long? TaskExpect{ get; set; }
 
         /// <summary>
         /// <p>关联应用ID</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// <p>关联应用名称</p>
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// <p>验证项ID</p>
         /// </summary>
-        [JsonProperty("VerifyId")]
+        [Newtonsoft.Json.JsonProperty("VerifyId")]
         public ulong? VerifyId{ get; set; }
 
         /// <summary>
         /// <p>状态类型: 0 -- 无状态，1 -- 成功，2-- 失败，3--终止</p>
         /// </summary>
-        [JsonProperty("TaskStatusType")]
+        [Newtonsoft.Json.JsonProperty("TaskStatusType")]
         public ulong? TaskStatusType{ get; set; }
 
         /// <summary>
         /// <p>架构ID</p>
         /// </summary>
-        [JsonProperty("ArchId")]
+        [Newtonsoft.Json.JsonProperty("ArchId")]
         public string ArchId{ get; set; }
 
         /// <summary>
         /// <p>架构名称</p>
         /// </summary>
-        [JsonProperty("ArchName")]
+        [Newtonsoft.Json.JsonProperty("ArchName")]
         public string ArchName{ get; set; }
 
         /// <summary>
         /// <p>来源</p>
         /// </summary>
-        [JsonProperty("TaskSource")]
+        [Newtonsoft.Json.JsonProperty("TaskSource")]
         public long? TaskSource{ get; set; }
 
         /// <summary>
         /// <p>云资源标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagWithDescribe[] Tags{ get; set; }
 
 

@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSharedKnowledgeRequest : AbstractModel
+    public class CreateSharedKnowledgeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>共享知识库名称，字符数量范围：[1, 50]</p>
         /// </summary>
-        [JsonProperty("KnowledgeName")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeName")]
         public string KnowledgeName{ get; set; }
 
         /// <summary>
         /// <p>共享知识库描述，字符数量上限2000</p>
         /// </summary>
-        [JsonProperty("KnowledgeDescription")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeDescription")]
         public string KnowledgeDescription{ get; set; }
 
         /// <summary>
         /// <p>Embedding模型，字符数量上限128</p>
         /// </summary>
-        [JsonProperty("EmbeddingModel")]
+        [Newtonsoft.Json.JsonProperty("EmbeddingModel")]
         [System.Obsolete]
         public string EmbeddingModel{ get; set; }
 
         /// <summary>
         /// <p>共享知识库类型，0普通，1公众号</p>
         /// </summary>
-        [JsonProperty("KnowledgeType")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeType")]
         public long? KnowledgeType{ get; set; }
 
         /// <summary>
         /// <p>ES存储配置</p>
         /// </summary>
-        [JsonProperty("EsConfig")]
+        [Newtonsoft.Json.JsonProperty("EsConfig")]
         public ESConfig EsConfig{ get; set; }
 
 

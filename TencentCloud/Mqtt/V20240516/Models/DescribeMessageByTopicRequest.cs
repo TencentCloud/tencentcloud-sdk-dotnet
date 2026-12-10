@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMessageByTopicRequest : AbstractModel
+    public class DescribeMessageByTopicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>home/room</p>
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// <p>开始时间，毫秒级时间戳 。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>查询消息条数，最大1024，默认100.</p>
         /// </summary>
-        [JsonProperty("MaxNumber")]
+        [Newtonsoft.Json.JsonProperty("MaxNumber")]
         public long? MaxNumber{ get; set; }
 
         /// <summary>
         /// <p>消息 body 过滤表达式（Base64 编码），jq 1.6 语法</p><p>枚举值：</p><ul><li>LmxldmVsID09ICJFUlJPUiI=： .level == &quot;ERROR&quot; Base64编码后的字符串</li></ul>
         /// </summary>
-        [JsonProperty("FilterExpression")]
+        [Newtonsoft.Json.JsonProperty("FilterExpression")]
         public string FilterExpression{ get; set; }
 
 

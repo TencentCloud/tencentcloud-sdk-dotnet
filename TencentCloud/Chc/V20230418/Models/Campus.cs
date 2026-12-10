@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Campus : AbstractModel
+    public class Campus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 园区ID
         /// </summary>
-        [JsonProperty("CampusId")]
+        [Newtonsoft.Json.JsonProperty("CampusId")]
         public ulong? CampusId{ get; set; }
 
         /// <summary>
         /// 园区名称
         /// </summary>
-        [JsonProperty("CampusName")]
+        [Newtonsoft.Json.JsonProperty("CampusName")]
         public string CampusName{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceAccount : AbstractModel
+    public class DeviceAccount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 主机ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public ulong? DeviceId{ get; set; }
 
         /// <summary>
         /// 账号名
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// true-已托管密码，false-未托管密码
         /// </summary>
-        [JsonProperty("BoundPassword")]
+        [Newtonsoft.Json.JsonProperty("BoundPassword")]
         public bool? BoundPassword{ get; set; }
 
         /// <summary>
         /// true-已托管私钥，false-未托管私钥
         /// </summary>
-        [JsonProperty("BoundPrivateKey")]
+        [Newtonsoft.Json.JsonProperty("BoundPrivateKey")]
         public bool? BoundPrivateKey{ get; set; }
 
 

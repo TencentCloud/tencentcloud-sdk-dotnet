@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGBDeviceAddrRequest : AbstractModel
+    public class DescribeGBDeviceAddrRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID列表
         /// </summary>
-        [JsonProperty("DeviceIds")]
+        [Newtonsoft.Json.JsonProperty("DeviceIds")]
         public string[] DeviceIds{ get; set; }
 
 

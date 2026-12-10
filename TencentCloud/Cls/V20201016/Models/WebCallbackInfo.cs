@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebCallbackInfo : AbstractModel
+    public class WebCallbackInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警渠道回调配置id。
         /// </summary>
-        [JsonProperty("WebCallbackId")]
+        [Newtonsoft.Json.JsonProperty("WebCallbackId")]
         public string WebCallbackId{ get; set; }
 
         /// <summary>
         /// 告警渠道回调配置名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -41,49 +39,49 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// WeCom:企业微信;DingTalk:钉钉;Lark:飞书;Http:自定义回调;
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 回调地址。
         /// </summary>
-        [JsonProperty("Webhook")]
+        [Newtonsoft.Json.JsonProperty("Webhook")]
         public string Webhook{ get; set; }
 
         /// <summary>
         /// 请求方式。
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 秘钥信息。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 主账号。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// 子账号。
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public ulong? SubUin{ get; set; }
 
         /// <summary>
         /// 创建时间。秒(s)级时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间。秒(s)级时间戳
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
 

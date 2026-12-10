@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKBLicenseResponse : AbstractModel
+    public class DescribeKBLicenseResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 许可证列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LicenseList")]
+        [Newtonsoft.Json.JsonProperty("LicenseList")]
         public LicenseUnion[] LicenseList{ get; set; }
 
         /// <summary>
         /// 用于匹配的License表达式
         /// </summary>
-        [JsonProperty("NormalizedLicenseExpression")]
+        [Newtonsoft.Json.JsonProperty("NormalizedLicenseExpression")]
         public string NormalizedLicenseExpression{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

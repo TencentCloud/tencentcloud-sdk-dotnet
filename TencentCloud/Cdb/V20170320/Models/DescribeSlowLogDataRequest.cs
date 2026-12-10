@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSlowLogDataRequest : AbstractModel
+    public class DescribeSlowLogDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。可通过 [DescribeDBInstances](https://cloud.tencent.com/document/product/236/15872) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 开始时间戳。例如 1585142640。
         /// 说明：此参数单位为秒的时间戳。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间戳。例如 1585142640。
         /// 说明：此参数单位为秒的时间戳。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// 客户端 Host 列表。
         /// </summary>
-        [JsonProperty("UserHosts")]
+        [Newtonsoft.Json.JsonProperty("UserHosts")]
         public string[] UserHosts{ get; set; }
 
         /// <summary>
         /// 客户端 用户名 列表。
         /// </summary>
-        [JsonProperty("UserNames")]
+        [Newtonsoft.Json.JsonProperty("UserNames")]
         public string[] UserNames{ get; set; }
 
         /// <summary>
         /// 访问的 数据库 列表。
         /// </summary>
-        [JsonProperty("DataBases")]
+        [Newtonsoft.Json.JsonProperty("DataBases")]
         public string[] DataBases{ get; set; }
 
         /// <summary>
@@ -70,37 +68,37 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// 4. RowsExamined：扫描行数
         /// 5. RowsSent：结果集行数
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public string SortBy{ get; set; }
 
         /// <summary>
         /// 升序还是降序排列。当前支持值为 ASC - 升序，DESC - 降序 ，默认值为 ASC。
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0，最大为9999。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 一次性返回的记录数量，默认为100，最大为800。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 仅在实例为主实例或者灾备实例时生效，可选值：slave，代表拉取从机的日志。
         /// </summary>
-        [JsonProperty("InstType")]
+        [Newtonsoft.Json.JsonProperty("InstType")]
         public string InstType{ get; set; }
 
         /// <summary>
         /// 节点ID
         /// </summary>
-        [JsonProperty("OpResourceId")]
+        [Newtonsoft.Json.JsonProperty("OpResourceId")]
         public string OpResourceId{ get; set; }
 
 

@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyConfig : AbstractModel
+    public class ProxyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据库代理组节点个数。该参数不再建议使用,建议使用ProxyZones</p>
         /// </summary>
-        [JsonProperty("ProxyCount")]
+        [Newtonsoft.Json.JsonProperty("ProxyCount")]
         [System.Obsolete]
         public long? ProxyCount{ get; set; }
 
         /// <summary>
         /// <p>cpu核数</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>内存</p>
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
         /// <summary>
         /// <p>连接池类型:SessionConnectionPool(会话级别连接池 )</p>
         /// </summary>
-        [JsonProperty("ConnectionPoolType")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolType")]
         public string ConnectionPoolType{ get; set; }
 
         /// <summary>
         /// <p>是否开启连接池,yes-开启，no-不开启</p>
         /// </summary>
-        [JsonProperty("OpenConnectionPool")]
+        [Newtonsoft.Json.JsonProperty("OpenConnectionPool")]
         public string OpenConnectionPool{ get; set; }
 
         /// <summary>
         /// <p>连接池阈值:单位（秒）</p>
         /// </summary>
-        [JsonProperty("ConnectionPoolTimeOut")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolTimeOut")]
         public long? ConnectionPoolTimeOut{ get; set; }
 
         /// <summary>
         /// <p>描述说明</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>数据库节点信息（该参数与ProxyCount需要任选一个输入）</p>
         /// </summary>
-        [JsonProperty("ProxyZones")]
+        [Newtonsoft.Json.JsonProperty("ProxyZones")]
         public ProxyZone[] ProxyZones{ get; set; }
 
         /// <summary>
         /// <p>proxy版本号</p>
         /// </summary>
-        [JsonProperty("ProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("ProxyVersion")]
         public string ProxyVersion{ get; set; }
 
 

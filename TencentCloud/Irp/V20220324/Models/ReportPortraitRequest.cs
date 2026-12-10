@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Irp.V20220324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportPortraitRequest : AbstractModel
+    public class ReportPortraitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推荐平台上的业务id
         /// </summary>
-        [JsonProperty("Bid")]
+        [Newtonsoft.Json.JsonProperty("Bid")]
         public string Bid{ get; set; }
 
         /// <summary>
         /// 上报的用户画像数组，数量不超过50
         /// </summary>
-        [JsonProperty("PortraitList")]
+        [Newtonsoft.Json.JsonProperty("PortraitList")]
         public PortraitInfo[] PortraitList{ get; set; }
 
 

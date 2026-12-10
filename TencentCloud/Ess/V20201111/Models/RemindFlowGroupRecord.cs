@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemindFlowGroupRecord : AbstractModel
+    public class RemindFlowGroupRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>对应签署人出现的合同列表</p>
         /// </summary>
-        [JsonProperty("FlowIds")]
+        [Newtonsoft.Json.JsonProperty("FlowIds")]
         public string[] FlowIds{ get; set; }
 
         /// <summary>
         /// <p>对应签署人出现的合同名</p>
         /// </summary>
-        [JsonProperty("FlowNames")]
+        [Newtonsoft.Json.JsonProperty("FlowNames")]
         public string[] FlowNames{ get; set; }
 
         /// <summary>
         /// <p>签署人姓名</p>
         /// </summary>
-        [JsonProperty("ApproverName")]
+        [Newtonsoft.Json.JsonProperty("ApproverName")]
         public string ApproverName{ get; set; }
 
         /// <summary>
         /// <p>签署人手机号</p>
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// <p>催办合同组下签署人维度详细信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RemindMessageList")]
+        [Newtonsoft.Json.JsonProperty("RemindMessageList")]
         public RemindFlowGroupDetail[] RemindMessageList{ get; set; }
 
 

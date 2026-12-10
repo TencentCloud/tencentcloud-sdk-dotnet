@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EntrypointInfo : AbstractModel
+    public class EntrypointInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SQL 语句文本，须为 Base64 编码的 UTF-8 文本。仅 SPARK_SQL 模式可传且必填（解码后 ≤1MB）；SPARK_BATCH 模式禁止传。</p>
         /// </summary>
-        [JsonProperty("Statement")]
+        [Newtonsoft.Json.JsonProperty("Statement")]
         public string Statement{ get; set; }
 
         /// <summary>
         /// <p>作业文件路径（JAR/Python），须匹配配置的路径前缀白名单。以 .py 结尾判定为 Python 入口（EntryPoint 禁传），否则为 JAR 入口（EntryPoint 必填）。</p>
         /// </summary>
-        [JsonProperty("EntryFile")]
+        [Newtonsoft.Json.JsonProperty("EntryFile")]
         public string EntryFile{ get; set; }
 
         /// <summary>
         /// <p>入口类名（main class 全限定名）。JAR 入口（EntryFile 非 .py 结尾）必填；Python 入口（.py 结尾）禁传；SPARK_SQL 模式禁止传。</p>
         /// </summary>
-        [JsonProperty("EntryPoint")]
+        [Newtonsoft.Json.JsonProperty("EntryPoint")]
         public string EntryPoint{ get; set; }
 
         /// <summary>
         /// <p>主方法参数列表（JSON 数组字符串），仅 SPARK_BATCH 模式可传；SPARK_SQL 模式禁止传。</p>
         /// </summary>
-        [JsonProperty("MainArgs")]
+        [Newtonsoft.Json.JsonProperty("MainArgs")]
         public string MainArgs{ get; set; }
 
 

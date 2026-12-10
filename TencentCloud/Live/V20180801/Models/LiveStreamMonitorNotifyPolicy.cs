@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamMonitorNotifyPolicy : AbstractModel
+    public class LiveStreamMonitorNotifyPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0:代表不使用任何通知策略
         /// 1:代表使用全局回调策略，所有事件通知到CallbackUrl。
         /// </summary>
-        [JsonProperty("NotifyPolicyType")]
+        [Newtonsoft.Json.JsonProperty("NotifyPolicyType")]
         public ulong? NotifyPolicyType{ get; set; }
 
         /// <summary>
         /// 回调URL：长度[0,512]
         /// 只支持http和https类型的url。
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
 

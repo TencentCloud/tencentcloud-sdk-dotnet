@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetaDbInfo : AbstractModel
+    public class MetaDbInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 元数据类型。
         /// </summary>
-        [JsonProperty("MetaType")]
+        [Newtonsoft.Json.JsonProperty("MetaType")]
         public string MetaType{ get; set; }
 
         /// <summary>
         /// 统一元数据库实例ID。
         /// </summary>
-        [JsonProperty("UnifyMetaInstanceId")]
+        [Newtonsoft.Json.JsonProperty("UnifyMetaInstanceId")]
         public string UnifyMetaInstanceId{ get; set; }
 
         /// <summary>
         /// 自建元数据库信息。
         /// </summary>
-        [JsonProperty("MetaDBInfo")]
+        [Newtonsoft.Json.JsonProperty("MetaDBInfo")]
         public CustomMetaInfo MetaDBInfo{ get; set; }
 
 

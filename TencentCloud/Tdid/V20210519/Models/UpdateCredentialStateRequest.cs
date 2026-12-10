@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCredentialStateRequest : AbstractModel
+    public class UpdateCredentialStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DID应用Id
         /// </summary>
-        [JsonProperty("DAPId")]
+        [Newtonsoft.Json.JsonProperty("DAPId")]
         public ulong? DAPId{ get; set; }
 
         /// <summary>
         /// 更新VC状态的临时凭证内容，通过创建凭证接口(CreateCredential)生成并签名，凭证类型为：OperateCredential, 为安全起见凭证过期时间不适合太长，如设置为1分钟内
         /// </summary>
-        [JsonProperty("OperateCredential")]
+        [Newtonsoft.Json.JsonProperty("OperateCredential")]
         public string OperateCredential{ get; set; }
 
         /// <summary>
         /// 待更新凭证状态的原始凭证内容
         /// </summary>
-        [JsonProperty("OriginCredential")]
+        [Newtonsoft.Json.JsonProperty("OriginCredential")]
         public string OriginCredential{ get; set; }
 
         /// <summary>
         /// 凭证状态信息
         /// </summary>
-        [JsonProperty("CredentialStatus")]
+        [Newtonsoft.Json.JsonProperty("CredentialStatus")]
         public CredentialStatusInfo CredentialStatus{ get; set; }
 
 

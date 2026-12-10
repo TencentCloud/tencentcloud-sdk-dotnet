@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchUpdateIntegrationTasksRequest : AbstractModel
+    public class BatchUpdateIntegrationTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// 责任人（多个责任人用小写分号隔开；离线任务传入的是账号名，实时任务传入的是账号id）
         /// </summary>
-        [JsonProperty("Incharge")]
+        [Newtonsoft.Json.JsonProperty("Incharge")]
         public string Incharge{ get; set; }
 
         /// <summary>
         /// 任务类型
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 责任人Id（多个责任人用小写分号隔开）
         /// </summary>
-        [JsonProperty("InchargeIds")]
+        [Newtonsoft.Json.JsonProperty("InchargeIds")]
         public string InchargeIds{ get; set; }
 
         /// <summary>
         /// 本次批量操作涉及任务，用于审计
         /// </summary>
-        [JsonProperty("TaskNames")]
+        [Newtonsoft.Json.JsonProperty("TaskNames")]
         public string[] TaskNames{ get; set; }
 
 

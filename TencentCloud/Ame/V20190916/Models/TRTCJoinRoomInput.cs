@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TRTCJoinRoomInput : AbstractModel
+    public class TRTCJoinRoomInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 签名。
         /// </summary>
-        [JsonProperty("Sign")]
+        [Newtonsoft.Json.JsonProperty("Sign")]
         public string Sign{ get; set; }
 
         /// <summary>
         /// 房间号。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 推流应用ID。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public string SdkAppId{ get; set; }
 
         /// <summary>
         /// 用户唯一标识。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 进房钥匙，若需要权限控制请携带该参数。
         ///  [privateMapKey 权限设置](/document/product/647/32240) 
         /// </summary>
-        [JsonProperty("PrivateMapKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateMapKey")]
         public string PrivateMapKey{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Ame.V20190916.Models
         /// <li>anchor：主播</li>
         /// <li>audience：观众</li>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Ame.V20190916.Models
         /// <li> String：字符串类型</li>
         /// 默认为：Integer 。
         /// </summary>
-        [JsonProperty("RoomIdType")]
+        [Newtonsoft.Json.JsonProperty("RoomIdType")]
         public string RoomIdType{ get; set; }
 
 

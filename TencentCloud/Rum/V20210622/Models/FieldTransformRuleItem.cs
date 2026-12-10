@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FieldTransformRuleItem : AbstractModel
+    public class FieldTransformRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则 ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>规则名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>目标字段</p>
         /// </summary>
-        [JsonProperty("TargetField")]
+        [Newtonsoft.Json.JsonProperty("TargetField")]
         public string TargetField{ get; set; }
 
         /// <summary>
         /// <p>匹配方式：exact / prefix / contains / regex</p>
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
         /// <summary>
         /// <p>匹配模式</p>
         /// </summary>
-        [JsonProperty("MatchPattern")]
+        [Newtonsoft.Json.JsonProperty("MatchPattern")]
         public string MatchPattern{ get; set; }
 
         /// <summary>
         /// <p>替换动作：replace / regex_replace / mask</p>
         /// </summary>
-        [JsonProperty("TransformAction")]
+        [Newtonsoft.Json.JsonProperty("TransformAction")]
         public string TransformAction{ get; set; }
 
         /// <summary>
         /// <p>替换值</p>
         /// </summary>
-        [JsonProperty("ReplaceValue")]
+        [Newtonsoft.Json.JsonProperty("ReplaceValue")]
         public string ReplaceValue{ get; set; }
 
         /// <summary>
         /// <p>优先级</p>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// <p>是否启用</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>创建人</p>
         /// </summary>
-        [JsonProperty("CreatedBy")]
+        [Newtonsoft.Json.JsonProperty("CreatedBy")]
         public string CreatedBy{ get; set; }
 
         /// <summary>
         /// <p>更新人</p>
         /// </summary>
-        [JsonProperty("UpdatedBy")]
+        [Newtonsoft.Json.JsonProperty("UpdatedBy")]
         public string UpdatedBy{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

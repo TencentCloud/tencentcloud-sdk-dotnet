@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSCIMCredentialResponse : AbstractModel
+    public class CreateSCIMCredentialResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间ID。z-前缀开头，后面是12位随机数字/小写字母。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// SCIM密钥ID。scimcred-前缀开头，后面是12位随机数字/小写字母。
         /// </summary>
-        [JsonProperty("CredentialId")]
+        [Newtonsoft.Json.JsonProperty("CredentialId")]
         public string CredentialId{ get; set; }
 
         /// <summary>
         /// SCIM密钥类型。
         /// </summary>
-        [JsonProperty("CredentialType")]
+        [Newtonsoft.Json.JsonProperty("CredentialType")]
         public string CredentialType{ get; set; }
 
         /// <summary>
         /// SCIM 密钥的创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// SCIM 密钥的过期时间。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// SCIM密钥状态，Enabled已开启，Disabled已关闭。
         /// </summary>
-        [JsonProperty("CredentialStatus")]
+        [Newtonsoft.Json.JsonProperty("CredentialStatus")]
         public string CredentialStatus{ get; set; }
 
         /// <summary>
         /// SCIM密钥。
         /// </summary>
-        [JsonProperty("CredentialSecret")]
+        [Newtonsoft.Json.JsonProperty("CredentialSecret")]
         public string CredentialSecret{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

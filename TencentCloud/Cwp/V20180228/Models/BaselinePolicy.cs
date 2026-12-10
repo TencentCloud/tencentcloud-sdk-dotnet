@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselinePolicy : AbstractModel
+    public class BaselinePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略名称,长度不超过128英文字符
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 检测间隔[1:1天|3:3天|5:5天|7:7天]
         /// </summary>
-        [JsonProperty("DetectInterval")]
+        [Newtonsoft.Json.JsonProperty("DetectInterval")]
         public long? DetectInterval{ get; set; }
 
         /// <summary>
         /// 检测时间
         /// </summary>
-        [JsonProperty("DetectTime")]
+        [Newtonsoft.Json.JsonProperty("DetectTime")]
         public string DetectTime{ get; set; }
 
         /// <summary>
         /// 是否开启[0:未开启|1:开启]
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public long? IsEnabled{ get; set; }
 
         /// <summary>
         /// 资产类型[0:所有专业版旗舰版|1:id|2:ip]
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public long? AssetType{ get; set; }
 
         /// <summary>
         /// 策略Id
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// 关联基线项数目
         /// </summary>
-        [JsonProperty("RuleCount")]
+        [Newtonsoft.Json.JsonProperty("RuleCount")]
         public long? RuleCount{ get; set; }
 
         /// <summary>
         /// 关联基线项数目
         /// </summary>
-        [JsonProperty("ItemCount")]
+        [Newtonsoft.Json.JsonProperty("ItemCount")]
         public long? ItemCount{ get; set; }
 
         /// <summary>
         /// 关联基线主机数目
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// 规则Id
         /// </summary>
-        [JsonProperty("RuleIds")]
+        [Newtonsoft.Json.JsonProperty("RuleIds")]
         public long?[] RuleIds{ get; set; }
 
         /// <summary>
         /// 主机Id
         /// </summary>
-        [JsonProperty("HostIds")]
+        [Newtonsoft.Json.JsonProperty("HostIds")]
         public string[] HostIds{ get; set; }
 
         /// <summary>
         /// 主机Ip
         /// </summary>
-        [JsonProperty("HostIps")]
+        [Newtonsoft.Json.JsonProperty("HostIps")]
         public string[] HostIps{ get; set; }
 
         /// <summary>
         /// 是否是系统默认
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
 

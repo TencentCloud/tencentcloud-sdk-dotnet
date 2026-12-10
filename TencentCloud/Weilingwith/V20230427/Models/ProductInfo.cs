@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductInfo : AbstractModel
+    public class ProductInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 产品PID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public long? ProductId{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 设备类型
         /// </summary>
-        [JsonProperty("DeviceTypeName")]
+        [Newtonsoft.Json.JsonProperty("DeviceTypeName")]
         public string DeviceTypeName{ get; set; }
 
         /// <summary>
         /// 设备类型id
         /// </summary>
-        [JsonProperty("DeviceTypeId")]
+        [Newtonsoft.Json.JsonProperty("DeviceTypeId")]
         public string DeviceTypeId{ get; set; }
 
         /// <summary>
         /// 产品属性，如：网关（1）、直连设备（2）、子设备（3）
         /// </summary>
-        [JsonProperty("Attribute")]
+        [Newtonsoft.Json.JsonProperty("Attribute")]
         public long? Attribute{ get; set; }
 
         /// <summary>
         /// 产品型号
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
         /// <summary>
         /// 产品能力:信令数据、音视频。二进制数值中第0位表示信令数据、第1位表示音视频 。1（信令数据），3（具有信令数据以及音视频能力）。
         /// </summary>
-        [JsonProperty("ProductAbility")]
+        [Newtonsoft.Json.JsonProperty("ProductAbility")]
         public long? ProductAbility{ get; set; }
 
         /// <summary>
         /// 生产厂商
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// 维保厂商
         /// </summary>
-        [JsonProperty("MaintenanceMfr")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceMfr")]
         public string MaintenanceMfr{ get; set; }
 
         /// <summary>
         /// 物模型名称
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 物模型id
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// 物模型类型，产品模型/标准模型
         /// </summary>
-        [JsonProperty("ModelType")]
+        [Newtonsoft.Json.JsonProperty("ModelType")]
         public long? ModelType{ get; set; }
 
 

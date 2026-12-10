@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQConnection : AbstractModel
+    public class RabbitMQConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接名称
         /// </summary>
-        [JsonProperty("ConnectionName")]
+        [Newtonsoft.Json.JsonProperty("ConnectionName")]
         public string ConnectionName{ get; set; }
 
         /// <summary>
         /// 客户端ip
         /// </summary>
-        [JsonProperty("PeerHost")]
+        [Newtonsoft.Json.JsonProperty("PeerHost")]
         public string PeerHost{ get; set; }
 
         /// <summary>
         /// 连接状态，包括 starting、tuning、opening、running、flow、blocking、blocked、closing 和 closed
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 连接使用用户
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 是否开启ssl
         /// </summary>
-        [JsonProperty("SSL")]
+        [Newtonsoft.Json.JsonProperty("SSL")]
         public bool? SSL{ get; set; }
 
         /// <summary>
         /// 连接协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 连接下的channel数
         /// </summary>
-        [JsonProperty("Channels")]
+        [Newtonsoft.Json.JsonProperty("Channels")]
         public long? Channels{ get; set; }
 
         /// <summary>
         /// 入流量大小，单位 bytes
         /// </summary>
-        [JsonProperty("IncomingBytes")]
+        [Newtonsoft.Json.JsonProperty("IncomingBytes")]
         public float? IncomingBytes{ get; set; }
 
         /// <summary>
         /// 出流量大小，单位bytes
         /// </summary>
-        [JsonProperty("OutgoingBytes")]
+        [Newtonsoft.Json.JsonProperty("OutgoingBytes")]
         public float? OutgoingBytes{ get; set; }
 
         /// <summary>
         /// 心跳间隔时间，默认60s
         /// </summary>
-        [JsonProperty("Heartbeat")]
+        [Newtonsoft.Json.JsonProperty("Heartbeat")]
         public ulong? Heartbeat{ get; set; }
 
         /// <summary>
         /// 一个链接最大的channel数，默认1024
         /// </summary>
-        [JsonProperty("MaxChannel")]
+        [Newtonsoft.Json.JsonProperty("MaxChannel")]
         public ulong? MaxChannel{ get; set; }
 
         /// <summary>
         /// 空闲时间点
         /// </summary>
-        [JsonProperty("IdleSince")]
+        [Newtonsoft.Json.JsonProperty("IdleSince")]
         public string IdleSince{ get; set; }
 
 

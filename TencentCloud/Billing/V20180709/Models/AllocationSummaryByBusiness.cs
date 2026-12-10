@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationSummaryByBusiness : AbstractModel
+    public class AllocationSummaryByBusiness : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分账单元唯一标识
         /// </summary>
-        [JsonProperty("TreeNodeUniqKey")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKey")]
         public string TreeNodeUniqKey{ get; set; }
 
         /// <summary>
         /// 分账单元名称
         /// </summary>
-        [JsonProperty("TreeNodeUniqKeyName")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKeyName")]
         public string TreeNodeUniqKeyName{ get; set; }
 
         /// <summary>
         /// 日期：结算日期
         /// </summary>
-        [JsonProperty("BillDate")]
+        [Newtonsoft.Json.JsonProperty("BillDate")]
         public string BillDate{ get; set; }
 
         /// <summary>
         /// 归集费用(现金)：基于归集规则直接归集到分账单元的现金
         /// </summary>
-        [JsonProperty("GatherCashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("GatherCashPayAmount")]
         public string GatherCashPayAmount{ get; set; }
 
         /// <summary>
         /// 归集费用(优惠券)：基于归集规则直接归集到分账单元的资源优惠券
         /// </summary>
-        [JsonProperty("GatherVoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("GatherVoucherPayAmount")]
         public string GatherVoucherPayAmount{ get; set; }
 
         /// <summary>
         /// 归集费用(赠送金)：基于归集规则直接归集到分账单元的资源赠送金
         /// </summary>
-        [JsonProperty("GatherIncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("GatherIncentivePayAmount")]
         public string GatherIncentivePayAmount{ get; set; }
 
         /// <summary>
         /// 归集费用(分成金)：基于归集规则直接归集到分账单元的资源分成金
         /// </summary>
-        [JsonProperty("GatherTransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("GatherTransferPayAmount")]
         public string GatherTransferPayAmount{ get; set; }
 
         /// <summary>
         /// 分摊费用(现金)：基于分摊规则分摊到分账单元的资源现金
         /// </summary>
-        [JsonProperty("AllocateCashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("AllocateCashPayAmount")]
         public string AllocateCashPayAmount{ get; set; }
 
         /// <summary>
         /// 分摊费用(优惠券)：基于分摊规则分摊到分账单元的资源优惠券
         /// </summary>
-        [JsonProperty("AllocateVoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("AllocateVoucherPayAmount")]
         public string AllocateVoucherPayAmount{ get; set; }
 
         /// <summary>
         /// 分摊费用(赠送金)：基于分摊规则分摊到分账单元的资源赠送金
         /// </summary>
-        [JsonProperty("AllocateIncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("AllocateIncentivePayAmount")]
         public string AllocateIncentivePayAmount{ get; set; }
 
         /// <summary>
         /// 分摊费用(分成金)：基于分摊规则分摊到分账单元的资源分成金
         /// </summary>
-        [JsonProperty("AllocateTransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("AllocateTransferPayAmount")]
         public string AllocateTransferPayAmount{ get; set; }
 
         /// <summary>
         /// 合计费用(现金)：分账单元总费用，归集费用(现金) + 分摊费用(现金)
         /// </summary>
-        [JsonProperty("TotalCashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalCashPayAmount")]
         public string TotalCashPayAmount{ get; set; }
 
         /// <summary>
         /// 合计费用(优惠券)：分账单元总费用，归集费用(优惠券) + 分摊费用(优惠券)
         /// </summary>
-        [JsonProperty("TotalVoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalVoucherPayAmount")]
         public string TotalVoucherPayAmount{ get; set; }
 
         /// <summary>
         /// 合计费用(赠送金)：分账单元总费用，归集费用(赠送金) + 分摊费用(赠送金)
         /// </summary>
-        [JsonProperty("TotalIncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalIncentivePayAmount")]
         public string TotalIncentivePayAmount{ get; set; }
 
         /// <summary>
         /// 合计费用(分成金)：分账单元总费用，归集费用(分成金)+分摊费用(分成金)
         /// </summary>
-        [JsonProperty("TotalTransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalTransferPayAmount")]
         public string TotalTransferPayAmount{ get; set; }
 
         /// <summary>
         /// 归集费用(折后总额)：基于归集规则直接归集到分账单元的资源优惠后总价
         /// </summary>
-        [JsonProperty("GatherRealCost")]
+        [Newtonsoft.Json.JsonProperty("GatherRealCost")]
         public string GatherRealCost{ get; set; }
 
         /// <summary>
         /// 分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价
         /// </summary>
-        [JsonProperty("AllocateRealCost")]
+        [Newtonsoft.Json.JsonProperty("AllocateRealCost")]
         public string AllocateRealCost{ get; set; }
 
         /// <summary>
         /// 合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
 
         /// <summary>
         /// 占比(折后总额)：本分账单元合计费用(折后总额)/合计费用(折后总额)*100%
         /// </summary>
-        [JsonProperty("Ratio")]
+        [Newtonsoft.Json.JsonProperty("Ratio")]
         public string Ratio{ get; set; }
 
         /// <summary>
         /// 环比(折后总额)：[本月分账单元合计费用(折后总额) - 上月分账单元合计费用(折后总额)] / 上月分账单元合计费用(折后总额) * 100%
         /// </summary>
-        [JsonProperty("Trend")]
+        [Newtonsoft.Json.JsonProperty("Trend")]
         public string Trend{ get; set; }
 
         /// <summary>
@@ -150,67 +148,67 @@ namespace TencentCloud.Billing.V20180709.Models
         /// downward - 下降
         /// none - 平稳
         /// </summary>
-        [JsonProperty("TrendType")]
+        [Newtonsoft.Json.JsonProperty("TrendType")]
         public string TrendType{ get; set; }
 
         /// <summary>
         /// 产品编码
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// 产品名称：用户所采购的各类云产品
         /// </summary>
-        [JsonProperty("BusinessCodeName")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodeName")]
         public string BusinessCodeName{ get; set; }
 
         /// <summary>
         /// 组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public string TotalCost{ get; set; }
 
         /// <summary>
         /// 预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
         /// </summary>
-        [JsonProperty("RICost")]
+        [Newtonsoft.Json.JsonProperty("RICost")]
         public string RICost{ get; set; }
 
         /// <summary>
         /// 节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
         /// </summary>
-        [JsonProperty("SPCost")]
+        [Newtonsoft.Json.JsonProperty("SPCost")]
         public string SPCost{ get; set; }
 
         /// <summary>
         /// 现金账户支出(元)：通过现金账户支付的金额
         /// </summary>
-        [JsonProperty("CashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
         /// 代金券支出(元)：使用各类优惠券（如代金券、现金券等）支付的金额
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// 赠送账户支出(元)：使用赠送金支付的金额
         /// </summary>
-        [JsonProperty("IncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
         /// 分成账户支出(元)：通过分成金账户支付的金额
         /// </summary>
-        [JsonProperty("TransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TransferPayAmount")]
         public string TransferPayAmount{ get; set; }
 
         /// <summary>
         /// 优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
         /// </summary>
-        [JsonProperty("AllocationRealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("AllocationRealTotalCost")]
         public string AllocationRealTotalCost{ get; set; }
 
 

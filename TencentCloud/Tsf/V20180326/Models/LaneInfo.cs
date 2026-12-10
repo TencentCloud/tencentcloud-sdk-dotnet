@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LaneInfo : AbstractModel
+    public class LaneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 泳道ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LaneId")]
+        [Newtonsoft.Json.JsonProperty("LaneId")]
         public string LaneId{ get; set; }
 
         /// <summary>
         /// 泳道名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LaneName")]
+        [Newtonsoft.Json.JsonProperty("LaneName")]
         public string LaneName{ get; set; }
 
         /// <summary>
         /// 泳道备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// 泳道部署组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LaneGroupList")]
+        [Newtonsoft.Json.JsonProperty("LaneGroupList")]
         public LaneGroup[] LaneGroupList{ get; set; }
 
         /// <summary>
         /// 是否入口应用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Entrance")]
+        [Newtonsoft.Json.JsonProperty("Entrance")]
         public bool? Entrance{ get; set; }
 
         /// <summary>
         /// 泳道已经关联部署组的命名空间列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceIdList")]
+        [Newtonsoft.Json.JsonProperty("NamespaceIdList")]
         public string[] NamespaceIdList{ get; set; }
 
         /// <summary>
         /// 泳道部署组ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LaneGroupId")]
+        [Newtonsoft.Json.JsonProperty("LaneGroupId")]
         public string LaneGroupId{ get; set; }
 
         /// <summary>
@@ -92,13 +90,13 @@ namespace TencentCloud.Tsf.V20180326.Models
         /// true：禁用
         /// false：取消禁用
         /// </summary>
-        [JsonProperty("DeleteDisabled")]
+        [Newtonsoft.Json.JsonProperty("DeleteDisabled")]
         public bool? DeleteDisabled{ get; set; }
 
         /// <summary>
         /// 禁用原因
         /// </summary>
-        [JsonProperty("DeleteDisabledReason")]
+        [Newtonsoft.Json.JsonProperty("DeleteDisabledReason")]
         public string DeleteDisabledReason{ get; set; }
 
 

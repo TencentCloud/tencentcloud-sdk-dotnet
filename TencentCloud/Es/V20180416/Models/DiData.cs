@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiData : AbstractModel
+    public class DiData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据接入id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiId")]
+        [Newtonsoft.Json.JsonProperty("DiId")]
         public string DiId{ get; set; }
 
         /// <summary>
         /// 数据接入创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 数据接入状态，0处理中，1正常，-2删除中，-3已删除
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// cvm数据源信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiDataSourceCvm")]
+        [Newtonsoft.Json.JsonProperty("DiDataSourceCvm")]
         public DiDataSourceCvm DiDataSourceCvm{ get; set; }
 
         /// <summary>
         /// tke数据源信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiDataSourceTke")]
+        [Newtonsoft.Json.JsonProperty("DiDataSourceTke")]
         public DiDataSourceTke DiDataSourceTke{ get; set; }
 
         /// <summary>
         /// serverless目的端信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiDataSinkServerless")]
+        [Newtonsoft.Json.JsonProperty("DiDataSinkServerless")]
         public DiDataSinkServerless DiDataSinkServerless{ get; set; }
 
         /// <summary>
         /// 数据接入类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiDataSourceType")]
+        [Newtonsoft.Json.JsonProperty("DiDataSourceType")]
         public string DiDataSourceType{ get; set; }
 
 

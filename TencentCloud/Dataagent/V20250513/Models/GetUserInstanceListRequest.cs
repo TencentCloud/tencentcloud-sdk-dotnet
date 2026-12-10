@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetUserInstanceListRequest : AbstractModel
+    public class GetUserInstanceListRequest : TencentCloud.Common.AbstractModel
     {
         
 

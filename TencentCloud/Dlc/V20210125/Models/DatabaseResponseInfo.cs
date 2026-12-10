@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabaseResponseInfo : AbstractModel
+    public class DatabaseResponseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名称。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 数据库描述信息，长度 0~256。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 允许针对数据库的属性元数据信息进行指定。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
         /// 数据库创建时间戳，单位：s。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 数据库更新时间戳，单位：s。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// cos存储路径
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// 建库用户昵称
         /// </summary>
-        [JsonProperty("UserAlias")]
+        [Newtonsoft.Json.JsonProperty("UserAlias")]
         public string UserAlias{ get; set; }
 
         /// <summary>
         /// 建库用户ID
         /// </summary>
-        [JsonProperty("UserSubUin")]
+        [Newtonsoft.Json.JsonProperty("UserSubUin")]
         public string UserSubUin{ get; set; }
 
         /// <summary>
         /// 数据治理配置项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GovernPolicy")]
+        [Newtonsoft.Json.JsonProperty("GovernPolicy")]
         public DataGovernPolicy GovernPolicy{ get; set; }
 
         /// <summary>
         /// 数据库ID（无效字段）
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// 所属catalog名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// 所属catalog 类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogType")]
+        [Newtonsoft.Json.JsonProperty("CatalogType")]
         public string CatalogType{ get; set; }
 
         /// <summary>
         /// 是否InformationSchema
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsInformationSchema")]
+        [Newtonsoft.Json.JsonProperty("IsInformationSchema")]
         public bool? IsInformationSchema{ get; set; }
 
 

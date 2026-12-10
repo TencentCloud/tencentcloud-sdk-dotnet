@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrorSpan : AbstractModel
+    public class ErrorSpan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>异常SpanId</p>
         /// </summary>
-        [JsonProperty("SpanID")]
+        [Newtonsoft.Json.JsonProperty("SpanID")]
         public string SpanID{ get; set; }
 
         /// <summary>
         /// <p>异常信息</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClientSwitchTraTaskInfoRequest : AbstractModel
+    public class DescribeClientSwitchTraTaskInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代客UIN
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public string ClientUin{ get; set; }
 
         /// <summary>
         /// 1：代理，2：代采
         /// </summary>
-        [JsonProperty("SwitchType")]
+        [Newtonsoft.Json.JsonProperty("SwitchType")]
         public long? SwitchType{ get; set; }
 
 

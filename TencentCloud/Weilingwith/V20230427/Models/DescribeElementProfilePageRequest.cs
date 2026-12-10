@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeElementProfilePageRequest : AbstractModel
+    public class DescribeElementProfilePageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 建筑id
         /// </summary>
-        [JsonProperty("BuildingId")]
+        [Newtonsoft.Json.JsonProperty("BuildingId")]
         public string BuildingId{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 页容量
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 项目空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// 应用token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
         /// <summary>
         /// 父级构件id
         /// </summary>
-        [JsonProperty("ParentElementIds")]
+        [Newtonsoft.Json.JsonProperty("ParentElementIds")]
         public string[] ParentElementIds{ get; set; }
 
         /// <summary>
         /// 空间层级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 空间分类代码
         /// </summary>
-        [JsonProperty("SpaceTypeCode")]
+        [Newtonsoft.Json.JsonProperty("SpaceTypeCode")]
         public string SpaceTypeCode{ get; set; }
 
         /// <summary>
         /// 构件类型
         /// </summary>
-        [JsonProperty("EntityTypes")]
+        [Newtonsoft.Json.JsonProperty("EntityTypes")]
         public string[] EntityTypes{ get; set; }
 
         /// <summary>
         /// 是否包含已删除构件
         /// </summary>
-        [JsonProperty("IncludeDelete")]
+        [Newtonsoft.Json.JsonProperty("IncludeDelete")]
         public bool? IncludeDelete{ get; set; }
 
         /// <summary>
         /// 时间范围-开始
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 时间范围-结束
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
 

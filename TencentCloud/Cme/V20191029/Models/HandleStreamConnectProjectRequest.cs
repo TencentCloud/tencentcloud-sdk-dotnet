@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HandleStreamConnectProjectRequest : AbstractModel
+    public class HandleStreamConnectProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台 Id，指定访问的平台。关于平台概念，请参见文档 [平台](https://cloud.tencent.com/document/product/1156/43767)。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 云转推项目 Id 。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 请参考 [操作类型](#Operation)
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 转推输入源操作参数。具体操作方式详见 [操作类型](#Operation) 及下文示例。
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public StreamInputInfo InputInfo{ get; set; }
 
         /// <summary>
@@ -53,25 +51,25 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li> Main ：主源；</li>
         /// <li> Backup ：备源。</li>
         /// </summary>
-        [JsonProperty("InputEndpoint")]
+        [Newtonsoft.Json.JsonProperty("InputEndpoint")]
         public string InputEndpoint{ get; set; }
 
         /// <summary>
         /// 转推输出源操作参数。具体操作方式详见 [操作类型](#Operation) 及下文示例。
         /// </summary>
-        [JsonProperty("OutputInfo")]
+        [Newtonsoft.Json.JsonProperty("OutputInfo")]
         public StreamConnectOutput OutputInfo{ get; set; }
 
         /// <summary>
         /// 云转推当前预计结束时间，采用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。具体操作方式详见 [操作类型](#Operation) 及下文示例。
         /// </summary>
-        [JsonProperty("CurrentStopTime")]
+        [Newtonsoft.Json.JsonProperty("CurrentStopTime")]
         public string CurrentStopTime{ get; set; }
 
         /// <summary>
         /// 操作者。如不填，默认为 `cmeid_system`，表示平台管理员操作，可以操作所有云转推项目。如果指定操作者，则操作者必须为项目所有者。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

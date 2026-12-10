@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFolderRequest : AbstractModel
+    public class CreateFolderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新建文件夹名
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
         /// <summary>
         /// 新建文件夹的父目录ID（根目录为"root"）
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public string ParentId{ get; set; }
 
         /// <summary>
         /// 文件夹类型，0是任务文件夹，1是依赖文件夹
         /// </summary>
-        [JsonProperty("FolderType")]
+        [Newtonsoft.Json.JsonProperty("FolderType")]
         public long? FolderType{ get; set; }
 
         /// <summary>
         /// 工作空间 SerialId
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
 

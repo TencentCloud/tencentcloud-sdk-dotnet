@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySyncRateLimitRequest : AbstractModel
+    public class ModifySyncRateLimitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>同步任务ID，可通过<a href="https://cloud.tencent.com/document/product/571/82103">DescribeSyncJobs</a>接口获取。</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>同步任务全量导出线程数、有效值为 1-16</p>
         /// </summary>
-        [JsonProperty("DumpThread")]
+        [Newtonsoft.Json.JsonProperty("DumpThread")]
         public long? DumpThread{ get; set; }
 
         /// <summary>
         /// <p>同步任务全量导出的 Rps 限制、需要大于 0;对于mongodb最大值为20000，其他数据库最大值为50000000</p>
         /// </summary>
-        [JsonProperty("DumpRps")]
+        [Newtonsoft.Json.JsonProperty("DumpRps")]
         public long? DumpRps{ get; set; }
 
         /// <summary>
         /// <p>同步任务全量导入线程数、有效值为 1-16</p>
         /// </summary>
-        [JsonProperty("LoadThread")]
+        [Newtonsoft.Json.JsonProperty("LoadThread")]
         public long? LoadThread{ get; set; }
 
         /// <summary>
         /// <p>同步任务增量导入线程数、有效值为 1-128</p>
         /// </summary>
-        [JsonProperty("SinkerThread")]
+        [Newtonsoft.Json.JsonProperty("SinkerThread")]
         public long? SinkerThread{ get; set; }
 
         /// <summary>
         /// <p>同步任务全量导入的Rps</p>
         /// </summary>
-        [JsonProperty("LoadRps")]
+        [Newtonsoft.Json.JsonProperty("LoadRps")]
         public long? LoadRps{ get; set; }
 
 

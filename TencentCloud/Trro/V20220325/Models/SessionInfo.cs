@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionInfo : AbstractModel
+    public class SessionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 远端设备ID
         /// </summary>
-        [JsonProperty("RemoteDeviceId")]
+        [Newtonsoft.Json.JsonProperty("RemoteDeviceId")]
         public string RemoteDeviceId{ get; set; }
 
         /// <summary>
         /// 现场设备ID
         /// </summary>
-        [JsonProperty("FieldDeviceId")]
+        [Newtonsoft.Json.JsonProperty("FieldDeviceId")]
         public string FieldDeviceId{ get; set; }
 
         /// <summary>
         /// 分辨率
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// 会话开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 会话结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// 通话质量：good|normal|bad，对应优良差
         /// </summary>
-        [JsonProperty("Quality")]
+        [Newtonsoft.Json.JsonProperty("Quality")]
         public string Quality{ get; set; }
 
 

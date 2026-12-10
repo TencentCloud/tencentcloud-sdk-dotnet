@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillVersion : AbstractModel
+    public class SkillVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>检测信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnalysisInfo")]
+        [Newtonsoft.Json.JsonProperty("AnalysisInfo")]
         public SkillAnalysisInfo AnalysisInfo{ get; set; }
 
         /// <summary>
         /// <p>当前生效版本号</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>当前生效版本ID</p>
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// <p>Skill 版本发布流程状态：</p><pre><code>  - 0 INITIALIZED      初始化（版本初始态）  - 1 AUDITING         审核中（f_analysis_status ∈ {PENDING, RUNNING}）  - 2 PENDING_RELEASE  待发布（低/中风险，等用户确认上架）  - 3 RELEASED         已发布  - 4 UNRELEASED       未发布（HIGH / UNAVAILABLE / FAILED / 用户放弃，含历史&quot;不通过&quot;语义）与 SkillAnalysisStatus 解耦：前者是用户视角发布生命周期，后者是安全检测阶段。</code></pre>
         /// </summary>
-        [JsonProperty("VersionStatus")]
+        [Newtonsoft.Json.JsonProperty("VersionStatus")]
         public long? VersionStatus{ get; set; }
 
         /// <summary>
         /// <p>Skill包的md5信息</p>
         /// </summary>
-        [JsonProperty("SkillMd5")]
+        [Newtonsoft.Json.JsonProperty("SkillMd5")]
         public string SkillMd5{ get; set; }
 
         /// <summary>
         /// <p>版本包地址</p>
         /// </summary>
-        [JsonProperty("SkillUrl")]
+        [Newtonsoft.Json.JsonProperty("SkillUrl")]
         public string SkillUrl{ get; set; }
 
         /// <summary>
         /// <p>版本创建时间（Unix秒）</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>skill md文档</p>
         /// </summary>
-        [JsonProperty("SkillMarkdownUrl")]
+        [Newtonsoft.Json.JsonProperty("SkillMarkdownUrl")]
         public string SkillMarkdownUrl{ get; set; }
 
         /// <summary>
         /// <p>版本变更说明</p>
         /// </summary>
-        [JsonProperty("UpdateDesc")]
+        [Newtonsoft.Json.JsonProperty("UpdateDesc")]
         public string UpdateDesc{ get; set; }
 
         /// <summary>
         /// <p>变更用户</p>
         /// </summary>
-        [JsonProperty("Updater")]
+        [Newtonsoft.Json.JsonProperty("Updater")]
         public string Updater{ get; set; }
 
 

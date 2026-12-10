@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMsgRecordListResponse : AbstractModel
+    public class DescribeMsgRecordListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否有更多页</p>
         /// </summary>
-        [JsonProperty("HasMore")]
+        [Newtonsoft.Json.JsonProperty("HasMore")]
         public bool? HasMore{ get; set; }
 
         /// <summary>
         /// <p>消息记录列表</p>
         /// </summary>
-        [JsonProperty("MsgRecordList")]
+        [Newtonsoft.Json.JsonProperty("MsgRecordList")]
         public MsgRecord[] MsgRecordList{ get; set; }
 
         /// <summary>
         /// <p>下一页游标信息</p>
         /// </summary>
-        [JsonProperty("NextCursor")]
+        [Newtonsoft.Json.JsonProperty("NextCursor")]
         public string NextCursor{ get; set; }
 
         /// <summary>
         /// <p>上一页游标信息</p>
         /// </summary>
-        [JsonProperty("PrevCursor")]
+        [Newtonsoft.Json.JsonProperty("PrevCursor")]
         public string PrevCursor{ get; set; }
 
         /// <summary>
         /// <p>符合条件的总记录数，用于前端分页显示</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public string TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

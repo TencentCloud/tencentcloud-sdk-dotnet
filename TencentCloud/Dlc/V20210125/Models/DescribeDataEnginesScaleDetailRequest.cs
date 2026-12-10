@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataEnginesScaleDetailRequest : AbstractModel
+    public class DescribeDataEnginesScaleDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎名称列表
         /// </summary>
-        [JsonProperty("DataEngineNames")]
+        [Newtonsoft.Json.JsonProperty("DataEngineNames")]
         public string[] DataEngineNames{ get; set; }
 
         /// <summary>
         /// 开始时间，时间格式：yyyy-MM-dd HH:mm:ss，最长查询一个月内的记录
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间，时间格式：yyyy-MM-dd HH:mm:ss，最长查询一个月内的记录
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

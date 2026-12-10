@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FinancialBill : AbstractModel
+    public class FinancialBill : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 票据代码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 票据号码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// 缴款人纳税识别号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BuyerTaxID")]
+        [Newtonsoft.Json.JsonProperty("BuyerTaxID")]
         public string BuyerTaxID{ get; set; }
 
         /// <summary>
         /// 校验码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckCode")]
+        [Newtonsoft.Json.JsonProperty("CheckCode")]
         public string CheckCode{ get; set; }
 
         /// <summary>
         /// 缴款人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Buyer")]
+        [Newtonsoft.Json.JsonProperty("Buyer")]
         public string Buyer{ get; set; }
 
         /// <summary>
         /// 开票日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 收款单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SellerCompany")]
+        [Newtonsoft.Json.JsonProperty("SellerCompany")]
         public string SellerCompany{ get; set; }
 
         /// <summary>
         /// 复核人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Reviewer")]
+        [Newtonsoft.Json.JsonProperty("Reviewer")]
         public string Reviewer{ get; set; }
 
         /// <summary>
         /// 收款人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Seller")]
+        [Newtonsoft.Json.JsonProperty("Seller")]
         public string Seller{ get; set; }
 
         /// <summary>
         /// 票据名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 金额合计
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// 金额合计中文大写
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCn")]
+        [Newtonsoft.Json.JsonProperty("TotalCn")]
         public string TotalCn{ get; set; }
 
         /// <summary>
         /// 冲红
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RushRedStateCode")]
+        [Newtonsoft.Json.JsonProperty("RushRedStateCode")]
         public string RushRedStateCode{ get; set; }
 
         /// <summary>
         /// 冲红日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RushRedDate")]
+        [Newtonsoft.Json.JsonProperty("RushRedDate")]
         public string RushRedDate{ get; set; }
 
         /// <summary>
         /// 冲红时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RushRedTime")]
+        [Newtonsoft.Json.JsonProperty("RushRedTime")]
         public string RushRedTime{ get; set; }
 
         /// <summary>
         /// 冲红原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RushRedReason")]
+        [Newtonsoft.Json.JsonProperty("RushRedReason")]
         public string RushRedReason{ get; set; }
 
         /// <summary>
         /// 项目明细
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FinancialBillItems")]
+        [Newtonsoft.Json.JsonProperty("FinancialBillItems")]
         public FinancialBillItem[] FinancialBillItems{ get; set; }
 
         /// <summary>
         /// 项目清单
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FinancialBillItemDetails")]
+        [Newtonsoft.Json.JsonProperty("FinancialBillItemDetails")]
         public FinancialBillItemDetails[] FinancialBillItemDetails{ get; set; }
 
 

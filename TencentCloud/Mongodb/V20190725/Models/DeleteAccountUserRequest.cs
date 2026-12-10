@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAccountUserRequest : AbstractModel
+    public class DeleteAccountUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定待删除账号的实例 ID。例如：cmgo-p8vn****。请登录 [MongoDB 控制台](https://console.cloud.tencent.com/mongodb)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 配置待删除的账号名。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 配置 mongouser 对应的密码。mongouser为系统默认账号，输入其对应的密码。
         /// </summary>
-        [JsonProperty("MongoUserPassword")]
+        [Newtonsoft.Json.JsonProperty("MongoUserPassword")]
         public string MongoUserPassword{ get; set; }
 
 

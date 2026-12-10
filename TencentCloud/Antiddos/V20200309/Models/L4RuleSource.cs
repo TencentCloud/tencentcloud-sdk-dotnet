@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L4RuleSource : AbstractModel
+    public class L4RuleSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回源IP或域名
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 权重值，取值[0,100]，暂不支持
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// 8000
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 备份源站，1: 备份源站，0: 普通源站
         /// </summary>
-        [JsonProperty("Backup")]
+        [Newtonsoft.Json.JsonProperty("Backup")]
         public ulong? Backup{ get; set; }
 
 

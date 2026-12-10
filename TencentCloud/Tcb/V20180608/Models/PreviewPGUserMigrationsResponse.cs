@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreviewPGUserMigrationsResponse : AbstractModel
+    public class PreviewPGUserMigrationsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>将要执行的migration列表</p>
         /// </summary>
-        [JsonProperty("Pending")]
+        [Newtonsoft.Json.JsonProperty("Pending")]
         public MigrationPlanItem[] Pending{ get; set; }
 
         /// <summary>
         /// <p>已经应用的migration列表</p>
         /// </summary>
-        [JsonProperty("Applied")]
+        [Newtonsoft.Json.JsonProperty("Applied")]
         public MigrationPlanItem[] Applied{ get; set; }
 
         /// <summary>
         /// <p>版本相同但 checksum 不一致冲突的migration列表</p>
         /// </summary>
-        [JsonProperty("Conflicts")]
+        [Newtonsoft.Json.JsonProperty("Conflicts")]
         public MigrationConflict[] Conflicts{ get; set; }
 
         /// <summary>
         /// <p>是否可直接执行；当前仅表示没有 checksum 冲突</p>
         /// </summary>
-        [JsonProperty("Executable")]
+        [Newtonsoft.Json.JsonProperty("Executable")]
         public bool? Executable{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

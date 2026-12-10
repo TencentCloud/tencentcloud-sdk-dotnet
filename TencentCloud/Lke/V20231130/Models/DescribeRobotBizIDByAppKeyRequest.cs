@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRobotBizIDByAppKeyRequest : AbstractModel
+    public class DescribeRobotBizIDByAppKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用appkey
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
 

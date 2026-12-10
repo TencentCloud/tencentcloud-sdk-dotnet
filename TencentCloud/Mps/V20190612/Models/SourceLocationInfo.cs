@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceLocationInfo : AbstractModel
+    public class SourceLocationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID，唯一标识。</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>SourceLocation名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>地域。</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>BaseUrl信息。</p>
         /// </summary>
-        [JsonProperty("BaseUrl")]
+        [Newtonsoft.Json.JsonProperty("BaseUrl")]
         public string BaseUrl{ get; set; }
 
         /// <summary>
         /// <p>是否开启补片。</p>
         /// </summary>
-        [JsonProperty("SegmentDeliverEnable")]
+        [Newtonsoft.Json.JsonProperty("SegmentDeliverEnable")]
         public bool? SegmentDeliverEnable{ get; set; }
 
         /// <summary>
         /// <p>补片配置。</p>
         /// </summary>
-        [JsonProperty("SegmentDeliverConf")]
+        [Newtonsoft.Json.JsonProperty("SegmentDeliverConf")]
         public SegmentDeliverInfo SegmentDeliverConf{ get; set; }
 
         /// <summary>
         /// <p>绑定的直播source id列表。</p>
         /// </summary>
-        [JsonProperty("AttachedLiveSources")]
+        [Newtonsoft.Json.JsonProperty("AttachedLiveSources")]
         public string[] AttachedLiveSources{ get; set; }
 
         /// <summary>
         /// <p>绑定的点播source id列表。</p>
         /// </summary>
-        [JsonProperty("AttachedVodSources")]
+        [Newtonsoft.Json.JsonProperty("AttachedVodSources")]
         public string[] AttachedVodSources{ get; set; }
 
         /// <summary>
         /// <p>source location创建时间，Unix时间戳。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>source location最近一次修改时间，Unix时间戳。</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>是否开启package分发分片，默认开启。</p>
         /// </summary>
-        [JsonProperty("SegmentDeliverUsePackageEnable")]
+        [Newtonsoft.Json.JsonProperty("SegmentDeliverUsePackageEnable")]
         public bool? SegmentDeliverUsePackageEnable{ get; set; }
 
 

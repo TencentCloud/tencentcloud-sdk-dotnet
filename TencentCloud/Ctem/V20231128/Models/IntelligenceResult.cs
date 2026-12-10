@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntelligenceResult : AbstractModel
+    public class IntelligenceResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>客户ID</p>
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public long? CustomerId{ get; set; }
 
         /// <summary>
         /// <p>客户名称</p>
         /// </summary>
-        [JsonProperty("CustomerName")]
+        [Newtonsoft.Json.JsonProperty("CustomerName")]
         public string CustomerName{ get; set; }
 
         /// <summary>
         /// <p>标题</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>指纹</p>
         /// </summary>
-        [JsonProperty("Banner")]
+        [Newtonsoft.Json.JsonProperty("Banner")]
         public string Banner{ get; set; }
 
         /// <summary>
         /// <p>截图预览</p>
         /// </summary>
-        [JsonProperty("ScreenshotUrl")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotUrl")]
         public string ScreenshotUrl{ get; set; }
 
         /// <summary>
         /// <p>是否受影响</p>
         /// </summary>
-        [JsonProperty("IsAffected")]
+        [Newtonsoft.Json.JsonProperty("IsAffected")]
         public bool? IsAffected{ get; set; }
 
         /// <summary>
         /// <p>网址</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

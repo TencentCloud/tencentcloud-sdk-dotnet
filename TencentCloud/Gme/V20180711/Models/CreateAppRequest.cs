@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAppRequest : AbstractModel
+    public class CreateAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 腾讯云项目ID，默认为0，表示默认项目
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 需要支持的引擎列表，默认全选。
         /// 取值：android/ios/unity/cocos/unreal/windows
         /// </summary>
-        [JsonProperty("EngineList")]
+        [Newtonsoft.Json.JsonProperty("EngineList")]
         public string[] EngineList{ get; set; }
 
         /// <summary>
         /// 服务区域列表，默认全选。
         /// 取值：mainland-大陆地区，hmt-港澳台，sea-东南亚，na-北美，eu-欧洲，jpkr-日韩亚太，sa-南美，oc-澳洲，me-中东
         /// </summary>
-        [JsonProperty("RegionList")]
+        [Newtonsoft.Json.JsonProperty("RegionList")]
         public string[] RegionList{ get; set; }
 
         /// <summary>
         /// 实时语音服务配置数据
         /// </summary>
-        [JsonProperty("RealtimeSpeechConf")]
+        [Newtonsoft.Json.JsonProperty("RealtimeSpeechConf")]
         public RealtimeSpeechConf RealtimeSpeechConf{ get; set; }
 
         /// <summary>
         /// 语音消息服务配置数据
         /// </summary>
-        [JsonProperty("VoiceMessageConf")]
+        [Newtonsoft.Json.JsonProperty("VoiceMessageConf")]
         public VoiceMessageConf VoiceMessageConf{ get; set; }
 
         /// <summary>
         /// 语音分析服务配置数据
         /// </summary>
-        [JsonProperty("VoiceFilterConf")]
+        [Newtonsoft.Json.JsonProperty("VoiceFilterConf")]
         public VoiceFilterConf VoiceFilterConf{ get; set; }
 
         /// <summary>
         /// 语音转文本配置数据
         /// </summary>
-        [JsonProperty("AsrConf")]
+        [Newtonsoft.Json.JsonProperty("AsrConf")]
         public AsrConf AsrConf{ get; set; }
 
         /// <summary>
         /// 需要添加的标签列表
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

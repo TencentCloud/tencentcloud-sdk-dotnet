@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QACreateSpec : AbstractModel
+    public class QACreateSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>问题</p>
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// <p>答案</p>
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
         /// <summary>
         /// <p>分类 ID</p>
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// <p>关联文档 ID</p>
         /// </summary>
-        [JsonProperty("DocId")]
+        [Newtonsoft.Json.JsonProperty("DocId")]
         public string DocId{ get; set; }
 
         /// <summary>
         /// <p>知识生效作用域<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_UNKNOWN</td><td>0</td><td></td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_NONE</td><td>1</td><td>停用</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_DEV</td><td>2</td><td>仅开发域</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_RELEASE</td><td>3</td><td>仅发布域</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_ALL</td><td>4</td><td>全域</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("EffectiveDomain")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDomain")]
         public long? EffectiveDomain{ get; set; }
 
         /// <summary>
         /// <p>过期策略（有效时间与超过有效时间后的行为）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpirationPolicy")]
+        [Newtonsoft.Json.JsonProperty("ExpirationPolicy")]
         public ExpirationPolicy ExpirationPolicy{ get; set; }
 
         /// <summary>
         /// <p>适用范围（标签条件）</p>
         /// </summary>
-        [JsonProperty("LabelRefList")]
+        [Newtonsoft.Json.JsonProperty("LabelRefList")]
         public LabelRefIdentity[] LabelRefList{ get; set; }
 
         /// <summary>
         /// <p>问题描述</p>
         /// </summary>
-        [JsonProperty("QuestionDescription")]
+        [Newtonsoft.Json.JsonProperty("QuestionDescription")]
         public string QuestionDescription{ get; set; }
 
         /// <summary>
         /// <p>相似问列表</p>
         /// </summary>
-        [JsonProperty("SimilarQuestionList")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestionList")]
         public string[] SimilarQuestionList{ get; set; }
 
 

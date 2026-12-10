@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EncryptedPhoneVerificationRequest : AbstractModel
+    public class EncryptedPhoneVerificationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 身份证号，加密方式以EncryptionMode为准
         /// </summary>
-        [JsonProperty("IdCard")]
+        [Newtonsoft.Json.JsonProperty("IdCard")]
         public string IdCard{ get; set; }
 
         /// <summary>
         /// 姓名，加密方式以EncryptionMode为准
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 手机号，加密方式以EncryptionMode为准
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 2：使用SHA256
         /// 3：使用SM3加密
         /// </summary>
-        [JsonProperty("EncryptionMode")]
+        [Newtonsoft.Json.JsonProperty("EncryptionMode")]
         public string EncryptionMode{ get; set; }
 
 

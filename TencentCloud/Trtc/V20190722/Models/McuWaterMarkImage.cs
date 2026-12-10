@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuWaterMarkImage : AbstractModel
+    public class McuWaterMarkImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,43 +28,43 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 1，您需要确保图片链接的可访问性，后台单次下载超时时间为10秒，最多重试3次，若最终图片下载失败，水印图片将不会生效。
         /// 2，url可支持字符集：【'0-9','a-z','A-Z','-', '.', '_', '~', ':', '/', '?', '#', '[', ']','@', '!', '&', '(', ')', '*', '+', ',', '%', '=', ';', '|'】，您需要确保url字符在可支持字符集内，若存在可支持字符集外的字符，水印图片将不会生效。
         /// </summary>
-        [JsonProperty("WaterMarkUrl")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkUrl")]
         public string WaterMarkUrl{ get; set; }
 
         /// <summary>
         /// 水印在输出时的宽。单位为像素值。
         /// </summary>
-        [JsonProperty("WaterMarkWidth")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkWidth")]
         public ulong? WaterMarkWidth{ get; set; }
 
         /// <summary>
         /// 水印在输出时的高。单位为像素值。
         /// </summary>
-        [JsonProperty("WaterMarkHeight")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkHeight")]
         public ulong? WaterMarkHeight{ get; set; }
 
         /// <summary>
         /// 水印在输出时的X偏移。单位为像素值。
         /// </summary>
-        [JsonProperty("LocationX")]
+        [Newtonsoft.Json.JsonProperty("LocationX")]
         public ulong? LocationX{ get; set; }
 
         /// <summary>
         /// 水印在输出时的Y偏移。单位为像素值。
         /// </summary>
-        [JsonProperty("LocationY")]
+        [Newtonsoft.Json.JsonProperty("LocationY")]
         public ulong? LocationY{ get; set; }
 
         /// <summary>
         /// 水印在输出时的层级，不填默认为0。
         /// </summary>
-        [JsonProperty("ZOrder")]
+        [Newtonsoft.Json.JsonProperty("ZOrder")]
         public ulong? ZOrder{ get; set; }
 
         /// <summary>
         /// 动态水印类型，默认为0。0:关闭；1:随机位置，每秒变动一次；2:边界扫描反弹，每帧变动一次。
         /// </summary>
-        [JsonProperty("DynamicPosType")]
+        [Newtonsoft.Json.JsonProperty("DynamicPosType")]
         public ulong? DynamicPosType{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Library : AbstractModel
+    public class Library : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>媒体库 ID</p>
         /// </summary>
-        [JsonProperty("LibraryId")]
+        [Newtonsoft.Json.JsonProperty("LibraryId")]
         public string LibraryId{ get; set; }
 
         /// <summary>
         /// <p>媒体库友好名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>媒体库绑定的 COS 存储桶</p>
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// <p>媒体库绑定的 COS 存储桶所在的地域</p>
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// <p>该媒体库的业务 API 访问域名</p>
         /// </summary>
-        [JsonProperty("AccessDomain")]
+        [Newtonsoft.Json.JsonProperty("AccessDomain")]
         public string AccessDomain{ get; set; }
 
         /// <summary>
         /// <p>媒体库创建时间</p>
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// <p>媒体库配置项</p>
         /// </summary>
-        [JsonProperty("LibraryExtension")]
+        [Newtonsoft.Json.JsonProperty("LibraryExtension")]
         public LibraryExtension LibraryExtension{ get; set; }
 
         /// <summary>
         /// <p>媒体库用量，单位为 Bytes，由于数字类型精度限制，该字段为 String 类型。</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public string Size{ get; set; }
 
         /// <summary>
         /// <p>媒体库目录数，由于数字类型精度限制，该字段为 String 类型。</p>
         /// </summary>
-        [JsonProperty("DirNum")]
+        [Newtonsoft.Json.JsonProperty("DirNum")]
         public string DirNum{ get; set; }
 
         /// <summary>
         /// <p>媒体库文件数，由于数字类型精度限制，该字段为 String 类型。</p>
         /// </summary>
-        [JsonProperty("FileNum")]
+        [Newtonsoft.Json.JsonProperty("FileNum")]
         public string FileNum{ get; set; }
 
         /// <summary>
         /// <p>媒体库关联的标签列表。</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ResourceTag[] Tags{ get; set; }
 
 

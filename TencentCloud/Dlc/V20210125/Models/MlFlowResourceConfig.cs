@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MlFlowResourceConfig : AbstractModel
+    public class MlFlowResourceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源 ID（规格模式必填）</p>
         /// </summary>
-        [JsonProperty("BillingItem")]
+        [Newtonsoft.Json.JsonProperty("BillingItem")]
         public string BillingItem{ get; set; }
 
         /// <summary>
         /// <p>购买份数（规格模式必填，每 Pod 的规格倍数）</p>
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public long? Spec{ get; set; }
 
         /// <summary>
         /// <p>pod CPU 核数（手动模式必填，单 Pod 粒度）</p>
         /// </summary>
-        [JsonProperty("PodCpu")]
+        [Newtonsoft.Json.JsonProperty("PodCpu")]
         public long? PodCpu{ get; set; }
 
         /// <summary>
         /// <p>pod 内存大小 GB（手动模式必填，单 Pod 粒度）</p>
         /// </summary>
-        [JsonProperty("PodMem")]
+        [Newtonsoft.Json.JsonProperty("PodMem")]
         public long? PodMem{ get; set; }
 
 

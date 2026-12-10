@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateTopic : AbstractModel
+    public class MigrateTopic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// topic名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
@@ -47,14 +45,14 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// S_NA_D_RW 目标集群读写
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MigrationStatus")]
+        [Newtonsoft.Json.JsonProperty("MigrationStatus")]
         public string MigrationStatus{ get; set; }
 
         /// <summary>
         /// 是否完成健康检查
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheckPassed")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPassed")]
         public bool? HealthCheckPassed{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         ///     SourceTopicHasUnconsumedMessages 源集群主题存在未消费消息,
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheckError")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckError")]
         public string HealthCheckError{ get; set; }
 
 

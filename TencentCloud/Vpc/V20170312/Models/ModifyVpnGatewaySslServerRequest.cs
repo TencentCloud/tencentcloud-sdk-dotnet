@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpnGatewaySslServerRequest : AbstractModel
+    public class ModifyVpnGatewaySslServerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SSL-VPN SERVER 实例ID</p>
         /// </summary>
-        [JsonProperty("SslVpnServerId")]
+        [Newtonsoft.Json.JsonProperty("SslVpnServerId")]
         public string SslVpnServerId{ get; set; }
 
         /// <summary>
         /// <p>SSL-VPN SERVER NAME</p>
         /// </summary>
-        [JsonProperty("SslVpnServerName")]
+        [Newtonsoft.Json.JsonProperty("SslVpnServerName")]
         public string SslVpnServerName{ get; set; }
 
         /// <summary>
         /// <p>本端地址</p>
         /// </summary>
-        [JsonProperty("LocalAddress")]
+        [Newtonsoft.Json.JsonProperty("LocalAddress")]
         public string[] LocalAddress{ get; set; }
 
         /// <summary>
         /// <p>客户端地址</p>
         /// </summary>
-        [JsonProperty("RemoteAddress")]
+        [Newtonsoft.Json.JsonProperty("RemoteAddress")]
         public string RemoteAddress{ get; set; }
 
         /// <summary>
         /// <p>SSL VPN服务端监听协议。当前仅支持 UDP。默认UDP</p>
         /// </summary>
-        [JsonProperty("SslVpnProtocol")]
+        [Newtonsoft.Json.JsonProperty("SslVpnProtocol")]
         [System.Obsolete]
         public string SslVpnProtocol{ get; set; }
 
         /// <summary>
         /// <p>SSL VPN服务端监听协议端口。</p>
         /// </summary>
-        [JsonProperty("SslVpnPort")]
+        [Newtonsoft.Json.JsonProperty("SslVpnPort")]
         public long? SslVpnPort{ get; set; }
 
         /// <summary>
         /// <p>加密算法。可选值 &#39;AES-128-CBC&#39;, &#39;AES-192-CBC&#39;, &#39;AES-256-CBC&#39;, &#39;AES-128-GCM&#39;, &#39;AES-192-GCM&#39;, &#39;AES-256-GCM&#39;, 默认AES-128-CBC。</p>
         /// </summary>
-        [JsonProperty("EncryptAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("EncryptAlgorithm")]
         public string EncryptAlgorithm{ get; set; }
 
         /// <summary>
         /// <p>认证算法。可选 &#39;SHA1&#39;, &#39;MD5&#39;, &#39;SHA224&#39;, &#39;SHA256&#39;, &#39;SHA384&#39;, &#39;SHA512&#39;，默认SHA1。</p>
         /// </summary>
-        [JsonProperty("IntegrityAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("IntegrityAlgorithm")]
         public string IntegrityAlgorithm{ get; set; }
 
         /// <summary>
         /// <p>是否支持压缩。当前不支持压缩。默认False。</p>
         /// </summary>
-        [JsonProperty("Compress")]
+        [Newtonsoft.Json.JsonProperty("Compress")]
         public bool? Compress{ get; set; }
 
         /// <summary>
         /// <p>是否开启SSO认证。默认为False。该功能当前需要申请开白使用。</p>
         /// </summary>
-        [JsonProperty("SsoEnabled")]
+        [Newtonsoft.Json.JsonProperty("SsoEnabled")]
         public bool? SsoEnabled{ get; set; }
 
         /// <summary>
         /// <p>SAML-DATA</p>
         /// </summary>
-        [JsonProperty("SamlData")]
+        [Newtonsoft.Json.JsonProperty("SamlData")]
         public string SamlData{ get; set; }
 
         /// <summary>
         /// <p>DNS Server地址</p>
         /// </summary>
-        [JsonProperty("DnsServers")]
+        [Newtonsoft.Json.JsonProperty("DnsServers")]
         public DnsServers DnsServers{ get; set; }
 
 

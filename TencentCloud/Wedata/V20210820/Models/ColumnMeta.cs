@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ColumnMeta : AbstractModel
+    public class ColumnMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段英文名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NameEn")]
+        [Newtonsoft.Json.JsonProperty("NameEn")]
         public string NameEn{ get; set; }
 
         /// <summary>
         /// 字段中文名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NameCn")]
+        [Newtonsoft.Json.JsonProperty("NameCn")]
         public string NameCn{ get; set; }
 
         /// <summary>
         /// 字段类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 字段描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 字段序号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public long? Position{ get; set; }
 
         /// <summary>
         /// 是否为分区字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsPartition")]
+        [Newtonsoft.Json.JsonProperty("IsPartition")]
         public bool? IsPartition{ get; set; }
 
         /// <summary>
         /// 字段名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// HBase列簇属性集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColumnFamiliesFieldSet")]
+        [Newtonsoft.Json.JsonProperty("ColumnFamiliesFieldSet")]
         public Pair[] ColumnFamiliesFieldSet{ get; set; }
 
         /// <summary>
         /// 对应码表字典ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DictionaryId")]
+        [Newtonsoft.Json.JsonProperty("DictionaryId")]
         public string DictionaryId{ get; set; }
 
         /// <summary>
         /// 对应码表字典名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DictionaryName")]
+        [Newtonsoft.Json.JsonProperty("DictionaryName")]
         public string DictionaryName{ get; set; }
 
         /// <summary>
         /// 安全等级：名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LevelName")]
+        [Newtonsoft.Json.JsonProperty("LevelName")]
         public string LevelName{ get; set; }
 
         /// <summary>
         /// 安全等级：值范围1-10
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LevelRank")]
+        [Newtonsoft.Json.JsonProperty("LevelRank")]
         public long? LevelRank{ get; set; }
 
         /// <summary>
         /// influxdb字段类别
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InfluxCategory")]
+        [Newtonsoft.Json.JsonProperty("InfluxCategory")]
         public string InfluxCategory{ get; set; }
 
         /// <summary>
         /// 字段使用说明
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Specification")]
+        [Newtonsoft.Json.JsonProperty("Specification")]
         public string Specification{ get; set; }
 
         /// <summary>
         /// 目录名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// 源类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
         /// 列绑定的指标信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndicatorBase")]
+        [Newtonsoft.Json.JsonProperty("IndicatorBase")]
         public IndicatorBaseSimpleInfo IndicatorBase{ get; set; }
 
         /// <summary>
         /// 列绑定的维度信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetDim")]
+        [Newtonsoft.Json.JsonProperty("AssetDim")]
         public AssetDim AssetDim{ get; set; }
 
 

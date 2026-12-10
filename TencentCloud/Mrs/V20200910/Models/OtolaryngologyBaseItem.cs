@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtolaryngologyBaseItem : AbstractModel
+    public class OtolaryngologyBaseItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 耳朵
         /// </summary>
-        [JsonProperty("Ear")]
+        [Newtonsoft.Json.JsonProperty("Ear")]
         public OtolaryngologyEar Ear{ get; set; }
 
         /// <summary>
         /// 鼻
         /// </summary>
-        [JsonProperty("Nose")]
+        [Newtonsoft.Json.JsonProperty("Nose")]
         public OtolaryngologyNose Nose{ get; set; }
 
         /// <summary>
         /// 喉
         /// </summary>
-        [JsonProperty("Larynx")]
+        [Newtonsoft.Json.JsonProperty("Larynx")]
         public OtolaryngologyLarynx Larynx{ get; set; }
 
         /// <summary>
         /// 耳鼻喉其他
         /// </summary>
-        [JsonProperty("Others")]
+        [Newtonsoft.Json.JsonProperty("Others")]
         public KeyValueItem[] Others{ get; set; }
 
         /// <summary>
         /// 小结
         /// </summary>
-        [JsonProperty("BriefSummary")]
+        [Newtonsoft.Json.JsonProperty("BriefSummary")]
         public OtolaryngologyBriefSummary BriefSummary{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkloadGroupConfig : AbstractModel
+    public class WorkloadGroupConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源组名称</p>
         /// </summary>
-        [JsonProperty("WorkloadGroupName")]
+        [Newtonsoft.Json.JsonProperty("WorkloadGroupName")]
         public string WorkloadGroupName{ get; set; }
 
         /// <summary>
         /// <p>CPU权重</p>
         /// </summary>
-        [JsonProperty("CpuShare")]
+        [Newtonsoft.Json.JsonProperty("CpuShare")]
         public long? CpuShare{ get; set; }
 
         /// <summary>
         /// <p>内存限制，所有资源组的内存限制值之和应该小于等于100</p>
         /// </summary>
-        [JsonProperty("MemoryLimit")]
+        [Newtonsoft.Json.JsonProperty("MemoryLimit")]
         public long? MemoryLimit{ get; set; }
 
         /// <summary>
         /// <p>是否允许超配分配</p>
         /// </summary>
-        [JsonProperty("EnableMemoryOverCommit")]
+        [Newtonsoft.Json.JsonProperty("EnableMemoryOverCommit")]
         public bool? EnableMemoryOverCommit{ get; set; }
 
         /// <summary>
         /// <p>cpu硬限制</p>
         /// </summary>
-        [JsonProperty("CpuHardLimit")]
+        [Newtonsoft.Json.JsonProperty("CpuHardLimit")]
         public string CpuHardLimit{ get; set; }
 
         /// <summary>
         /// <p>资源组归属的计算组ID</p>
         /// </summary>
-        [JsonProperty("ComputeGroup")]
+        [Newtonsoft.Json.JsonProperty("ComputeGroup")]
         public string ComputeGroup{ get; set; }
 
         /// <summary>
         /// <p>4.1+ 新增；默认值为 0（不预留），根据业务可设为 5/10</p>
         /// </summary>
-        [JsonProperty("MinCpuPercent")]
+        [Newtonsoft.Json.JsonProperty("MinCpuPercent")]
         public long? MinCpuPercent{ get; set; }
 
         /// <summary>
         /// <p>4.1+ 新增；默认值为 0（不预留），根据业务可设为 5/10</p>
         /// </summary>
-        [JsonProperty("MinMemoryPercent")]
+        [Newtonsoft.Json.JsonProperty("MinMemoryPercent")]
         public long? MinMemoryPercent{ get; set; }
 
         /// <summary>
         /// <p>2.1+ 新增；不传走内核默认（Integer.MAX_VALUE=2147483647），建议按业务并发量配置</p>
         /// </summary>
-        [JsonProperty("MaxConcurrencyNum")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrencyNum")]
         public long? MaxConcurrencyNum{ get; set; }
 
         /// <summary>
         /// <p>2.1+ 新增；0=不排队，建议为 MaxConcurrencyNum 的 50%</p>
         /// </summary>
-        [JsonProperty("MaxQueueSize")]
+        [Newtonsoft.Json.JsonProperty("MaxQueueSize")]
         public long? MaxQueueSize{ get; set; }
 
         /// <summary>
         /// <p>2.1+ 新增；单位 ms，建议 5000（5s）</p>
         /// </summary>
-        [JsonProperty("QueueTimeout")]
+        [Newtonsoft.Json.JsonProperty("QueueTimeout")]
         public long? QueueTimeout{ get; set; }
 
 

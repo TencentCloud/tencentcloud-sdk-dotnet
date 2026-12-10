@@ -17,75 +17,73 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VmGroupOther : AbstractModel
+    public class VmGroupOther : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部署组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 程序包ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// 程序包名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 程序包版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageVersion")]
+        [Newtonsoft.Json.JsonProperty("PackageVersion")]
         public string PackageVersion{ get; set; }
 
         /// <summary>
         /// 部署组实例数
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// 部署组运行中实例数
         /// </summary>
-        [JsonProperty("RunInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("RunInstanceCount")]
         public long? RunInstanceCount{ get; set; }
 
         /// <summary>
         /// 部署组中停止实例数
         /// </summary>
-        [JsonProperty("OffInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("OffInstanceCount")]
         public long? OffInstanceCount{ get; set; }
 
         /// <summary>
         /// 部署组状态，Running运行中，Waiting等待中，Paused暂停中，Updating更新中，RollingBack回滚中，Abnormal异常，Unknown未知
         /// </summary>
-        [JsonProperty("GroupStatus")]
+        [Newtonsoft.Json.JsonProperty("GroupStatus")]
         public string GroupStatus{ get; set; }
 
         /// <summary>
         /// 服务配置信息是否匹配
         /// </summary>
-        [JsonProperty("IsNotEqualServiceConfig")]
+        [Newtonsoft.Json.JsonProperty("IsNotEqualServiceConfig")]
         public bool? IsNotEqualServiceConfig{ get; set; }
 
         /// <summary>
         /// HealthCheckSettings
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheckSettings")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckSettings")]
         public HealthCheckSettings HealthCheckSettings{ get; set; }
 
 

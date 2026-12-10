@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNewL4RulesErrHealthResponse : AbstractModel
+    public class DescribeNewL4RulesErrHealthResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异常规则的总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 异常规则列表，返回值说明: Key值为规则ID，Value值为异常IP，多个IP用","分割
         /// </summary>
-        [JsonProperty("ErrHealths")]
+        [Newtonsoft.Json.JsonProperty("ErrHealths")]
         public KeyValue[] ErrHealths{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

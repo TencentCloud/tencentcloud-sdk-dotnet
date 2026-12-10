@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HiveMetastoreInfo : AbstractModel
+    public class HiveMetastoreInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>hms serialId</p>
         /// </summary>
-        [JsonProperty("HiveMetastoreSerialId")]
+        [Newtonsoft.Json.JsonProperty("HiveMetastoreSerialId")]
         public string HiveMetastoreSerialId{ get; set; }
 
         /// <summary>
         /// <p>集群SerialId</p>
         /// </summary>
-        [JsonProperty("ClusterGroupSerialId")]
+        [Newtonsoft.Json.JsonProperty("ClusterGroupSerialId")]
         public string ClusterGroupSerialId{ get; set; }
 
         /// <summary>
         /// <p>状态枚举</p><p>枚举值：</p><ul><li>3： 运行中</li><li>1： 初始化中</li><li>2： 部署中</li><li>-2： 已删除</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>使用核数</p><p>单位：cu</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>使用内存资源</p><p>单位：GB</p>
         /// </summary>
-        [JsonProperty("MemGB")]
+        [Newtonsoft.Json.JsonProperty("MemGB")]
         public long? MemGB{ get; set; }
 
         /// <summary>
         /// <p>副本数</p>
         /// </summary>
-        [JsonProperty("Replica")]
+        [Newtonsoft.Json.JsonProperty("Replica")]
         public long? Replica{ get; set; }
 
         /// <summary>
         /// <p>hms 访问uri</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HiveUri")]
+        [Newtonsoft.Json.JsonProperty("HiveUri")]
         public string HiveUri{ get; set; }
 
         /// <summary>
         /// <p>命名空间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HiveNamespace")]
+        [Newtonsoft.Json.JsonProperty("HiveNamespace")]
         public string HiveNamespace{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Warehouse地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HiveMetastoreWarehouseDir")]
+        [Newtonsoft.Json.JsonProperty("HiveMetastoreWarehouseDir")]
         public string HiveMetastoreWarehouseDir{ get; set; }
 
         /// <summary>
         /// <p>高级参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public Property[] Config{ get; set; }
 
 

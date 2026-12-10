@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DesignVoiceAsyncRequest : AbstractModel
+    public class DesignVoiceAsyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>音色描述</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// <p>音色属性</p>
         /// </summary>
-        [JsonProperty("VoiceProfile")]
+        [Newtonsoft.Json.JsonProperty("VoiceProfile")]
         public VoiceProfile VoiceProfile{ get; set; }
 
         /// <summary>
         /// <p>试听音频文本。长度不超过500</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>扩展参数，json字符串</p>
         /// </summary>
-        [JsonProperty("ExtParam")]
+        [Newtonsoft.Json.JsonProperty("ExtParam")]
         public string ExtParam{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UDFPolicyInfo : AbstractModel
+    public class UDFPolicyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限类型
         /// 示例：select，alter，drop
         /// </summary>
-        [JsonProperty("Accesses")]
+        [Newtonsoft.Json.JsonProperty("Accesses")]
         public string[] Accesses{ get; set; }
 
         /// <summary>
         /// 拥有权限的用户信息
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public string[] Users{ get; set; }
 
         /// <summary>
         /// 拥有权限的工作组的信息
         /// </summary>
-        [JsonProperty("Groups")]
+        [Newtonsoft.Json.JsonProperty("Groups")]
         public string[] Groups{ get; set; }
 
 

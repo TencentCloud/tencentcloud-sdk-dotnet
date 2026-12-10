@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIPStatusListRequest : AbstractModel
+    public class DescribeIPStatusListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产Id
         /// </summary>
-        [JsonProperty("IPList")]
+        [Newtonsoft.Json.JsonProperty("IPList")]
         public string[] IPList{ get; set; }
 
 

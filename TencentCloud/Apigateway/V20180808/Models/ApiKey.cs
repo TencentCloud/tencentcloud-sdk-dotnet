@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiKey : AbstractModel
+    public class ApiKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建的 API 密钥 ID 。
         /// </summary>
-        [JsonProperty("AccessKeyId")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyId")]
         public string AccessKeyId{ get; set; }
 
         /// <summary>
         /// 创建的 API 密钥 Key。
         /// </summary>
-        [JsonProperty("AccessKeySecret")]
+        [Newtonsoft.Json.JsonProperty("AccessKeySecret")]
         public string AccessKeySecret{ get; set; }
 
         /// <summary>
         /// 密钥类型，auto 或者 manual。
         /// </summary>
-        [JsonProperty("AccessKeyType")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyType")]
         public string AccessKeyType{ get; set; }
 
         /// <summary>
         /// 用户自定义密钥名称。
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// 最后一次修改时间。按照 ISO8601 标准表示，并且使用 UTC 时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// 密钥状态。0表示禁用，1表示启用。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 创建时间。按照 ISO8601 标准表示，并且使用 UTC 时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

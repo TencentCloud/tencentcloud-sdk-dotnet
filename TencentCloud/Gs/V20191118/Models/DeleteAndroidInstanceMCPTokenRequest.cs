@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAndroidInstanceMCPTokenRequest : AbstractModel
+    public class DeleteAndroidInstanceMCPTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内部 ID，格式 k_ + 16 位 hex</p>
         /// </summary>
-        [JsonProperty("TokenId")]
+        [Newtonsoft.Json.JsonProperty("TokenId")]
         public string TokenId{ get; set; }
 
 

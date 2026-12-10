@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSourceBrief : AbstractModel
+    public class DataSourceBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>存储实例ID</p>
         /// </summary>
-        [JsonProperty("StorageId")]
+        [Newtonsoft.Json.JsonProperty("StorageId")]
         public string StorageId{ get; set; }
 
         /// <summary>
         /// <p>存储实例名称</p>
         /// </summary>
-        [JsonProperty("StorageName")]
+        [Newtonsoft.Json.JsonProperty("StorageName")]
         public string StorageName{ get; set; }
 
         /// <summary>
         /// <p>存储目录</p>
         /// </summary>
-        [JsonProperty("WorkDir")]
+        [Newtonsoft.Json.JsonProperty("WorkDir")]
         public string WorkDir{ get; set; }
 
         /// <summary>
         /// <p>数据源读写权限，RW/RO</p>
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public string Permission{ get; set; }
 
 

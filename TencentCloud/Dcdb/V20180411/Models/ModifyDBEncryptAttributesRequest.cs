@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBEncryptAttributesRequest : AbstractModel
+    public class ModifyDBEncryptAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id，形如：tdsqlshard-ow728lmc。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 是否启用数据加密，开启后暂不支持关闭。本接口的可选值为：1-开启数据加密。
         /// </summary>
-        [JsonProperty("EncryptEnabled")]
+        [Newtonsoft.Json.JsonProperty("EncryptEnabled")]
         public long? EncryptEnabled{ get; set; }
 
 

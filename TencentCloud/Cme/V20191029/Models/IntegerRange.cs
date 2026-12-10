@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntegerRange : AbstractModel
+    public class IntegerRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 按整形代表值的下限检索。
         /// </summary>
-        [JsonProperty("LowerBound")]
+        [Newtonsoft.Json.JsonProperty("LowerBound")]
         public long? LowerBound{ get; set; }
 
         /// <summary>
         /// 按整形代表值的上限检索。
         /// </summary>
-        [JsonProperty("UpperBound")]
+        [Newtonsoft.Json.JsonProperty("UpperBound")]
         public long? UpperBound{ get; set; }
 
 

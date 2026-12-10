@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrganizationAuthNodeRequest : AbstractModel
+    public class DescribeOrganizationAuthNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移量。取值是limit的整数倍。默认值 : 0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 限制数目。取值范围：1~50。默认值：10。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 互信主体名称。
         /// </summary>
-        [JsonProperty("AuthName")]
+        [Newtonsoft.Json.JsonProperty("AuthName")]
         public string AuthName{ get; set; }
 
 

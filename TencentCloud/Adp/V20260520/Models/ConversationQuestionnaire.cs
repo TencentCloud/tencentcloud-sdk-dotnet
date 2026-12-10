@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationQuestionnaire : AbstractModel
+    public class ConversationQuestionnaire : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>问卷标题</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>答案列表</p>
         /// </summary>
-        [JsonProperty("AnswerList")]
+        [Newtonsoft.Json.JsonProperty("AnswerList")]
         public ConversationQuestionAnswer[] AnswerList{ get; set; }
 
         /// <summary>
         /// <p>答案列表</p>
         /// </summary>
-        [JsonProperty("Answers")]
+        [Newtonsoft.Json.JsonProperty("Answers")]
         public ConversationQuestionAnswer[] Answers{ get; set; }
 
         /// <summary>
         /// <p>问题列表</p>
         /// </summary>
-        [JsonProperty("QuestionList")]
+        [Newtonsoft.Json.JsonProperty("QuestionList")]
         public ConversationQuestion[] QuestionList{ get; set; }
 
         /// <summary>
         /// <p>问题列表</p>
         /// </summary>
-        [JsonProperty("Questions")]
+        [Newtonsoft.Json.JsonProperty("Questions")]
         public ConversationQuestion[] Questions{ get; set; }
 
 

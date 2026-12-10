@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectTypeCount : AbstractModel
+    public class DetectTypeCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>检测方式，0：主机检测，1：网络检测</p>
         /// </summary>
-        [JsonProperty("DetectType")]
+        [Newtonsoft.Json.JsonProperty("DetectType")]
         public long? DetectType{ get; set; }
 
         /// <summary>
         /// <p>策略数量</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

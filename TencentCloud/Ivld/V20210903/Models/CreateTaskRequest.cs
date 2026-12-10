@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTaskRequest : AbstractModel
+    public class CreateTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒资文件ID
         /// </summary>
-        [JsonProperty("MediaId")]
+        [Newtonsoft.Json.JsonProperty("MediaId")]
         public string MediaId{ get; set; }
 
         /// <summary>
         /// 媒资素材先验知识，相关限制参考MediaPreknownInfo
         /// </summary>
-        [JsonProperty("MediaPreknownInfo")]
+        [Newtonsoft.Json.JsonProperty("MediaPreknownInfo")]
         public MediaPreknownInfo MediaPreknownInfo{ get; set; }
 
         /// <summary>
         /// 任务名称，最长100个中文字符
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 是否上传转码后的视频，仅设置true时上传，默认为false
         /// </summary>
-        [JsonProperty("UploadVideo")]
+        [Newtonsoft.Json.JsonProperty("UploadVideo")]
         public bool? UploadVideo{ get; set; }
 
         /// <summary>
         /// 自定义标签，可用于查询
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 任务分析完成的回调地址，该设置优先级高于控制台全局的设置；
         /// </summary>
-        [JsonProperty("CallbackURL")]
+        [Newtonsoft.Json.JsonProperty("CallbackURL")]
         public string CallbackURL{ get; set; }
 
 

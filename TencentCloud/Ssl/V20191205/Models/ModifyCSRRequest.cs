@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCSRRequest : AbstractModel
+    public class ModifyCSRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CSR ID标识</p>
         /// </summary>
-        [JsonProperty("CSRId")]
+        [Newtonsoft.Json.JsonProperty("CSRId")]
         public long? CSRId{ get; set; }
 
         /// <summary>
         /// <p>是否生成CSR内容。生成CSR内容后，此CSR记录不再支持修改</p>
         /// </summary>
-        [JsonProperty("Generate")]
+        [Newtonsoft.Json.JsonProperty("Generate")]
         public bool? Generate{ get; set; }
 
         /// <summary>
         /// <p>域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>企业/单位名称</p>
         /// </summary>
-        [JsonProperty("Organization")]
+        [Newtonsoft.Json.JsonProperty("Organization")]
         public string Organization{ get; set; }
 
         /// <summary>
         /// <p>部门</p>
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public string Department{ get; set; }
 
         /// <summary>
         /// <p>邮箱</p>
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// <p>省份</p>
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// <p>城市</p>
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// <p>国家</p>
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// <p>加密算法，支持 RSA及ECC。</p>
         /// </summary>
-        [JsonProperty("EncryptAlgo")]
+        [Newtonsoft.Json.JsonProperty("EncryptAlgo")]
         public string EncryptAlgo{ get; set; }
 
         /// <summary>
         /// <p>密钥参数，RSA仅支持2048，4096。ECC仅支持prime256v1</p>
         /// </summary>
-        [JsonProperty("KeyParameter")]
+        [Newtonsoft.Json.JsonProperty("KeyParameter")]
         public string KeyParameter{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>私钥密码</p>
         /// </summary>
-        [JsonProperty("KeyPassword")]
+        [Newtonsoft.Json.JsonProperty("KeyPassword")]
         public string KeyPassword{ get; set; }
 
         /// <summary>
         /// <p>SAN域名</p>
         /// </summary>
-        [JsonProperty("SubjectAltName")]
+        [Newtonsoft.Json.JsonProperty("SubjectAltName")]
         public string[] SubjectAltName{ get; set; }
 
 

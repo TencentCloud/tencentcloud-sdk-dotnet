@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocSwitch : AbstractModel
+    public class DocSwitch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否可下载</p>
         /// </summary>
-        [JsonProperty("DownloadEnabled")]
+        [Newtonsoft.Json.JsonProperty("DownloadEnabled")]
         public bool? DownloadEnabled{ get; set; }
 
         /// <summary>
         /// <p>是否在参考来源中展示</p>
         /// </summary>
-        [JsonProperty("ReferEnabled")]
+        [Newtonsoft.Json.JsonProperty("ReferEnabled")]
         public bool? ReferEnabled{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetRegionInfo : AbstractModel
+    public class TargetRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target所属地域，如 ap-guangzhou
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Target所属网络，私有网络格式如 vpc-abcd1234，如果是基础网络，则为"0"
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Target所属网络，私有网络格式如86323，如果是基础网络，则为0
         /// </summary>
-        [JsonProperty("NumericalVpcId")]
+        [Newtonsoft.Json.JsonProperty("NumericalVpcId")]
         public long? NumericalVpcId{ get; set; }
 
 

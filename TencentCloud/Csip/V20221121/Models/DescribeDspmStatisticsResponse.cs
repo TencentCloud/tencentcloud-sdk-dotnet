@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmStatisticsResponse : AbstractModel
+    public class DescribeDspmStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产统计信息</p>
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public DspmAssetCount AssetCount{ get; set; }
 
         /// <summary>
         /// <p>访问Ip统计信息</p>
         /// </summary>
-        [JsonProperty("IpCount")]
+        [Newtonsoft.Json.JsonProperty("IpCount")]
         public DspmIpCount IpCount{ get; set; }
 
         /// <summary>
         /// <p>用户账号统计信息</p>
         /// </summary>
-        [JsonProperty("UserCount")]
+        [Newtonsoft.Json.JsonProperty("UserCount")]
         public DspmAccountCount UserCount{ get; set; }
 
         /// <summary>
         /// <p>风险统计信息</p>
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public DspmRiskCount RiskCount{ get; set; }
 
         /// <summary>
         /// <p>资产安全分析统计信息</p>
         /// </summary>
-        [JsonProperty("AnalyseAssetStatusCount")]
+        [Newtonsoft.Json.JsonProperty("AnalyseAssetStatusCount")]
         public DspmSecurityAnalyseStatusCount AnalyseAssetStatusCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

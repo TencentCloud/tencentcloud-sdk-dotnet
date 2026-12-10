@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class S3Options : AbstractModel
+    public class S3Options : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储节点
         /// </summary>
-        [JsonProperty("EndPoint")]
+        [Newtonsoft.Json.JsonProperty("EndPoint")]
         public string EndPoint{ get; set; }
 
         /// <summary>
         /// 存储桶
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// 密钥 ID
         /// </summary>
-        [JsonProperty("AccessKeyId")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyId")]
         public string AccessKeyId{ get; set; }
 
         /// <summary>
         /// 密钥 Key
         /// </summary>
-        [JsonProperty("SecretAccessKey")]
+        [Newtonsoft.Json.JsonProperty("SecretAccessKey")]
         public string SecretAccessKey{ get; set; }
 
 

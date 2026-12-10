@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternalMedicineHeart : AbstractModel
+    public class InternalMedicineHeart : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 心脏总体描述
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public KeyValueItem Text{ get; set; }
 
         /// <summary>
         /// 心律
         /// </summary>
-        [JsonProperty("HeartRhythm")]
+        [Newtonsoft.Json.JsonProperty("HeartRhythm")]
         public KeyValueItem HeartRhythm{ get; set; }
 
         /// <summary>
         /// 心率
         /// </summary>
-        [JsonProperty("HeartRate")]
+        [Newtonsoft.Json.JsonProperty("HeartRate")]
         public ValueUnitItem HeartRate{ get; set; }
 
         /// <summary>
         /// 心脏听诊
         /// </summary>
-        [JsonProperty("HeartAuscultation")]
+        [Newtonsoft.Json.JsonProperty("HeartAuscultation")]
         public KeyValueItem HeartAuscultation{ get; set; }
 
 

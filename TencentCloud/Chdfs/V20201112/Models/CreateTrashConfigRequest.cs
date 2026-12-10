@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTrashConfigRequest : AbstractModel
+    public class CreateTrashConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件系统ID</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>数据保留时间（天）</p>
         /// </summary>
-        [JsonProperty("ReservedDays")]
+        [Newtonsoft.Json.JsonProperty("ReservedDays")]
         public ulong? ReservedDays{ get; set; }
 
         /// <summary>
         /// <p>规则状态（1：打开；2：关闭）</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <ol><li>字段为空表示开启普通用户回收站 </li><li>字段不为空表示开启HDFS原生回收站，且值必须为/user/*/.Trash</li></ol>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
 

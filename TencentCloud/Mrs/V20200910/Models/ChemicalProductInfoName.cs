@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChemicalProductInfoName : AbstractModel
+    public class ChemicalProductInfoName : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本内容
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 通用名
         /// </summary>
-        [JsonProperty("GenericName")]
+        [Newtonsoft.Json.JsonProperty("GenericName")]
         public string GenericName{ get; set; }
 
         /// <summary>
         /// 品牌名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BarndName")]
+        [Newtonsoft.Json.JsonProperty("BarndName")]
         [System.Obsolete]
         public string BarndName{ get; set; }
 
         /// <summary>
         /// 英文名
         /// </summary>
-        [JsonProperty("EnName")]
+        [Newtonsoft.Json.JsonProperty("EnName")]
         public string EnName{ get; set; }
 
         /// <summary>
         /// 拼音
         /// </summary>
-        [JsonProperty("Pinyin")]
+        [Newtonsoft.Json.JsonProperty("Pinyin")]
         public string Pinyin{ get; set; }
 
         /// <summary>
         /// 品牌名
         /// </summary>
-        [JsonProperty("BrandName")]
+        [Newtonsoft.Json.JsonProperty("BrandName")]
         public string BrandName{ get; set; }
 
 

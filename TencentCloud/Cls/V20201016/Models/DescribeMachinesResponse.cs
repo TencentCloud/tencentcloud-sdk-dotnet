@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMachinesResponse : AbstractModel
+    public class DescribeMachinesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器状态信息组
         /// </summary>
-        [JsonProperty("Machines")]
+        [Newtonsoft.Json.JsonProperty("Machines")]
         public MachineInfo[] Machines{ get; set; }
 
         /// <summary>
         /// 机器组是否开启自动升级功能。 0：未开启自动升级；1：开启了自动升级。
         /// </summary>
-        [JsonProperty("AutoUpdate")]
+        [Newtonsoft.Json.JsonProperty("AutoUpdate")]
         public long? AutoUpdate{ get; set; }
 
         /// <summary>
         /// 机器组自动升级功能预设开始时间
         /// </summary>
-        [JsonProperty("UpdateStartTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateStartTime")]
         public string UpdateStartTime{ get; set; }
 
         /// <summary>
         /// 机器组自动升级功能预设结束时间
         /// </summary>
-        [JsonProperty("UpdateEndTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateEndTime")]
         public string UpdateEndTime{ get; set; }
 
         /// <summary>
         /// 当前用户可用最新的Loglistener版本
         /// </summary>
-        [JsonProperty("LatestAgentVersion")]
+        [Newtonsoft.Json.JsonProperty("LatestAgentVersion")]
         public string LatestAgentVersion{ get; set; }
 
         /// <summary>
         /// 是否开启服务日志
         /// </summary>
-        [JsonProperty("ServiceLogging")]
+        [Newtonsoft.Json.JsonProperty("ServiceLogging")]
         public bool? ServiceLogging{ get; set; }
 
         /// <summary>
         /// 总数目
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

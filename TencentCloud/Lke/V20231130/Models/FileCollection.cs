@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileCollection : AbstractModel
+    public class FileCollection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最大上传文件的数量
         /// </summary>
-        [JsonProperty("MaxFileCount")]
+        [Newtonsoft.Json.JsonProperty("MaxFileCount")]
         public long? MaxFileCount{ get; set; }
 
         /// <summary>
         /// 支持的上传文件类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportedFileTypes")]
+        [Newtonsoft.Json.JsonProperty("SupportedFileTypes")]
         public string[] SupportedFileTypes{ get; set; }
 
 

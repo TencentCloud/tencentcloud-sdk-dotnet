@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExpertCounts : AbstractModel
+    public class ExpertCounts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内置专家数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Builtin")]
+        [Newtonsoft.Json.JsonProperty("Builtin")]
         public long? Builtin{ get; set; }
 
         /// <summary>
         /// <p>自建专家数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Custom")]
+        [Newtonsoft.Json.JsonProperty("Custom")]
         public long? Custom{ get; set; }
 
         /// <summary>
         /// <p>总数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
 

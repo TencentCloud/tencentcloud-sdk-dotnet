@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecLogCleanSettingInfoRequest : AbstractModel
+    public class ModifySecLogCleanSettingInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 触发清理的储量底线(50-99)
         /// </summary>
-        [JsonProperty("ReservesLimit")]
+        [Newtonsoft.Json.JsonProperty("ReservesLimit")]
         public ulong? ReservesLimit{ get; set; }
 
         /// <summary>
         /// 清理停止时的储量截至线(>0,小于ReservesLimit)
         /// </summary>
-        [JsonProperty("ReservesDeadline")]
+        [Newtonsoft.Json.JsonProperty("ReservesDeadline")]
         public ulong? ReservesDeadline{ get; set; }
 
         /// <summary>
         /// 触发清理的存储天数(>=1)
         /// </summary>
-        [JsonProperty("DayLimit")]
+        [Newtonsoft.Json.JsonProperty("DayLimit")]
         public ulong? DayLimit{ get; set; }
 
 

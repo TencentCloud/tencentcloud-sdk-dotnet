@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartDBInstancesRequest : AbstractModel
+    public class RestartDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID的数组
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 重启时间
         /// </summary>
-        [JsonProperty("RestartTime")]
+        [Newtonsoft.Json.JsonProperty("RestartTime")]
         public string RestartTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTDEMFunnelDetailRequest : AbstractModel
+    public class DescribeTDEMFunnelDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>漏斗id</p>
         /// </summary>
-        [JsonProperty("FunnelId")]
+        [Newtonsoft.Json.JsonProperty("FunnelId")]
         public string FunnelId{ get; set; }
 
 

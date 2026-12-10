@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddAlarmPolicyRequest : AbstractModel
+    public class AddAlarmPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警策略名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>事件类型 1：资源不合规事件</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>事件范围  1：当前账号  2：多账号</p>
         /// </summary>
-        [JsonProperty("EventScope")]
+        [Newtonsoft.Json.JsonProperty("EventScope")]
         public long?[] EventScope{ get; set; }
 
         /// <summary>
         /// <p>风险等级 1：高风险  2：中风险 3：低风险</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long?[] RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>通知时间段</p>
         /// </summary>
-        [JsonProperty("NoticeTime")]
+        [Newtonsoft.Json.JsonProperty("NoticeTime")]
         public string NoticeTime{ get; set; }
 
         /// <summary>
         /// <p>通知机制</p>
         /// </summary>
-        [JsonProperty("NotificationMechanism")]
+        [Newtonsoft.Json.JsonProperty("NotificationMechanism")]
         public string NotificationMechanism{ get; set; }
 
         /// <summary>
         /// <p>状态 1：启用 2：停用</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>通知周期</p>
         /// </summary>
-        [JsonProperty("NoticePeriod")]
+        [Newtonsoft.Json.JsonProperty("NoticePeriod")]
         public long?[] NoticePeriod{ get; set; }
 
         /// <summary>
         /// <p>策略描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

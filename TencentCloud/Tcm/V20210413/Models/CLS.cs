@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CLS : AbstractModel
+    public class CLS : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// 日志集
         /// </summary>
-        [JsonProperty("LogSet")]
+        [Newtonsoft.Json.JsonProperty("LogSet")]
         public string LogSet{ get; set; }
 
         /// <summary>
         /// 日志主题
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// 是否删除
         /// </summary>
-        [JsonProperty("NeedDelete")]
+        [Newtonsoft.Json.JsonProperty("NeedDelete")]
         public bool? NeedDelete{ get; set; }
 
         /// <summary>
         /// cls 主题创建的地域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

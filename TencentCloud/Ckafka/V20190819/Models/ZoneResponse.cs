@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneResponse : AbstractModel
+    public class ZoneResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>zone列表</p>
         /// </summary>
-        [JsonProperty("ZoneList")]
+        [Newtonsoft.Json.JsonProperty("ZoneList")]
         public ZoneInfo[] ZoneList{ get; set; }
 
         /// <summary>
         /// <p>最大购买实例个数</p>
         /// </summary>
-        [JsonProperty("MaxBuyInstanceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxBuyInstanceNum")]
         public long? MaxBuyInstanceNum{ get; set; }
 
         /// <summary>
         /// <p>最大购买带宽 单位Mb/s</p>
         /// </summary>
-        [JsonProperty("MaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidth")]
         public long? MaxBandwidth{ get; set; }
 
         /// <summary>
         /// <p>后付费单位价格</p>
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public Price UnitPrice{ get; set; }
 
         /// <summary>
         /// <p>后付费消息单价</p>
         /// </summary>
-        [JsonProperty("MessagePrice")]
+        [Newtonsoft.Json.JsonProperty("MessagePrice")]
         public Price MessagePrice{ get; set; }
 
         /// <summary>
         /// <p>用户独占集群信息</p>
         /// </summary>
-        [JsonProperty("ClusterInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterInfo")]
         public ClusterInfo[] ClusterInfo{ get; set; }
 
         /// <summary>
         /// <p>购买标准版配置</p>
         /// </summary>
-        [JsonProperty("Standard")]
+        [Newtonsoft.Json.JsonProperty("Standard")]
         public string Standard{ get; set; }
 
         /// <summary>
         /// <p>购买标准版S2配置</p>
         /// </summary>
-        [JsonProperty("StandardS2")]
+        [Newtonsoft.Json.JsonProperty("StandardS2")]
         public string StandardS2{ get; set; }
 
         /// <summary>
         /// <p>购买专业版配置</p>
         /// </summary>
-        [JsonProperty("Profession")]
+        [Newtonsoft.Json.JsonProperty("Profession")]
         public string Profession{ get; set; }
 
         /// <summary>
         /// <p>购买物理独占版配置</p>
         /// </summary>
-        [JsonProperty("Physical")]
+        [Newtonsoft.Json.JsonProperty("Physical")]
         public string Physical{ get; set; }
 
         /// <summary>
         /// <p>公网带宽 最小3Mbps  最大999Mbps 仅专业版支持填写   已废弃,无实际意义</p>
         /// </summary>
-        [JsonProperty("PublicNetwork")]
+        [Newtonsoft.Json.JsonProperty("PublicNetwork")]
         public string PublicNetwork{ get; set; }
 
         /// <summary>
         /// <p>公网带宽配置</p>
         /// </summary>
-        [JsonProperty("PublicNetworkLimit")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkLimit")]
         public string PublicNetworkLimit{ get; set; }
 
         /// <summary>
         /// <p>请求Id</p>
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// <p>分页offset</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>分页limit</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>是否必须录入tag</p>
         /// </summary>
-        [JsonProperty("ForceCheckTag")]
+        [Newtonsoft.Json.JsonProperty("ForceCheckTag")]
         public bool? ForceCheckTag{ get; set; }
 
 

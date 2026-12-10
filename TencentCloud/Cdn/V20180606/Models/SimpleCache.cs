@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimpleCache : AbstractModel
+    public class SimpleCache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 缓存过期时间规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CacheRules")]
+        [Newtonsoft.Json.JsonProperty("CacheRules")]
         public SimpleCacheRule[] CacheRules{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 与 CompareMaxAge 冲突，不能同时开启
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FollowOrigin")]
+        [Newtonsoft.Json.JsonProperty("FollowOrigin")]
         public string FollowOrigin{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 默认为关闭状态，开启后，源站返回的 no-store、no-cache 资源，也将按照 CacheRules 规则进行缓存
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IgnoreCacheControl")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCacheControl")]
         public string IgnoreCacheControl{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 默认为关闭状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IgnoreSetCookie")]
+        [Newtonsoft.Json.JsonProperty("IgnoreSetCookie")]
         public string IgnoreSetCookie{ get; set; }
 
         /// <summary>
@@ -69,14 +67,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 默认为关闭状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompareMaxAge")]
+        [Newtonsoft.Json.JsonProperty("CompareMaxAge")]
         public string CompareMaxAge{ get; set; }
 
         /// <summary>
         /// 总是回源站校验
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Revalidate")]
+        [Newtonsoft.Json.JsonProperty("Revalidate")]
         public Revalidate Revalidate{ get; set; }
 
 

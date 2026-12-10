@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlavorKingCycleBrandProvinceScanAnalysisResponse : AbstractModel
+    public class FlavorKingCycleBrandProvinceScanAnalysisResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>口味王全国份额</p>
         /// </summary>
-        [JsonProperty("MarketShare")]
+        [Newtonsoft.Json.JsonProperty("MarketShare")]
         public float? MarketShare{ get; set; }
 
         /// <summary>
         /// <p>上周期口味王市场份额</p>
         /// </summary>
-        [JsonProperty("LastCycleMarketShare")]
+        [Newtonsoft.Json.JsonProperty("LastCycleMarketShare")]
         public float? LastCycleMarketShare{ get; set; }
 
         /// <summary>
         /// <p>口味王全国周环比</p>
         /// </summary>
-        [JsonProperty("Provinces")]
+        [Newtonsoft.Json.JsonProperty("Provinces")]
         public FlavorKingCycleBrandProvinceScanAnalysisDataItem[] Provinces{ get; set; }
 
         /// <summary>
         /// <p>口味王环比</p>
         /// </summary>
-        [JsonProperty("GrowRatio")]
+        [Newtonsoft.Json.JsonProperty("GrowRatio")]
         public float? GrowRatio{ get; set; }
 
         /// <summary>
         /// <p>其他品牌环比</p>
         /// </summary>
-        [JsonProperty("OtherGrowRatio")]
+        [Newtonsoft.Json.JsonProperty("OtherGrowRatio")]
         public float? OtherGrowRatio{ get; set; }
 
 

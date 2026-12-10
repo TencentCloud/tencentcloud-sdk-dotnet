@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkInfo : AbstractModel
+    public class NetworkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网络类型。 0：公网，1：内网</p>
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public ulong? NetworkType{ get; set; }
 
         /// <summary>
         /// <p>私有网络id</p>
         /// </summary>
-        [JsonProperty("VpcID")]
+        [Newtonsoft.Json.JsonProperty("VpcID")]
         public string VpcID{ get; set; }
 
         /// <summary>
         /// <p>私有网络所属用户app id</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>网络服务类型。0：CVM，3：专线网关，11：云联网，1025：CLB</p>
         /// </summary>
-        [JsonProperty("VirtualGatewayType")]
+        [Newtonsoft.Json.JsonProperty("VirtualGatewayType")]
         public ulong? VirtualGatewayType{ get; set; }
 
         /// <summary>
         /// <p>专线网关id或者云联网id</p>
         /// </summary>
-        [JsonProperty("VpcGatewayIndex")]
+        [Newtonsoft.Json.JsonProperty("VpcGatewayIndex")]
         public string VpcGatewayIndex{ get; set; }
 
         /// <summary>
         /// <p>私有域名映射地址</p>
         /// </summary>
-        [JsonProperty("PrivateDomainNames")]
+        [Newtonsoft.Json.JsonProperty("PrivateDomainNames")]
         public PrivateDomainNames[] PrivateDomainNames{ get; set; }
 
 

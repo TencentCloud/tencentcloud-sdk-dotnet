@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmIdentifyRuleTestResultResponse : AbstractModel
+    public class DescribeDspmIdentifyRuleTestResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否匹配成功</p><p>枚举值：</p><ul><li>true： 匹配成功</li><li>false： 匹配失败</li></ul>
         /// </summary>
-        [JsonProperty("IsMatch")]
+        [Newtonsoft.Json.JsonProperty("IsMatch")]
         public bool? IsMatch{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

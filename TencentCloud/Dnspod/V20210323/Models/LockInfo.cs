@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LockInfo : AbstractModel
+    public class LockInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名 ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public ulong? DomainId{ get; set; }
 
         /// <summary>
         /// 域名解锁码
         /// </summary>
-        [JsonProperty("LockCode")]
+        [Newtonsoft.Json.JsonProperty("LockCode")]
         public string LockCode{ get; set; }
 
         /// <summary>
         /// 域名自动解锁日期
         /// </summary>
-        [JsonProperty("LockEnd")]
+        [Newtonsoft.Json.JsonProperty("LockEnd")]
         public string LockEnd{ get; set; }
 
 

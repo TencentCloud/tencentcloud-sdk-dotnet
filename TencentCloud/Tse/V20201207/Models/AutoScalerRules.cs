@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScalerRules : AbstractModel
+    public class AutoScalerRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 稳定窗口时间，扩容时默认0，缩容时默认300
         /// </summary>
-        [JsonProperty("StabilizationWindowSeconds")]
+        [Newtonsoft.Json.JsonProperty("StabilizationWindowSeconds")]
         public long? StabilizationWindowSeconds{ get; set; }
 
         /// <summary>
         /// 选择策略依据
         /// </summary>
-        [JsonProperty("SelectPolicy")]
+        [Newtonsoft.Json.JsonProperty("SelectPolicy")]
         public string SelectPolicy{ get; set; }
 
         /// <summary>
         /// 扩缩容策略
         /// </summary>
-        [JsonProperty("Policies")]
+        [Newtonsoft.Json.JsonProperty("Policies")]
         public AutoScalerPolicy[] Policies{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProjectRequest : AbstractModel
+    public class ProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目标识，英文名，以字母开头，可包含字母、数字和下划线，不能超过32个字符</p>
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// <p>项目显示名称，可以为中文名，以字母开头，可包含字母、数字和下划线，不能超过32个字符</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>项目模式，SIMPLE（默认）：简单模式 STANDARD：标准模式</p>
         /// </summary>
-        [JsonProperty("ProjectModel")]
+        [Newtonsoft.Json.JsonProperty("ProjectModel")]
         public string ProjectModel{ get; set; }
 
         /// <summary>
         /// <p>项目调度模式，task：任务模式 workflow：工作流模式</p>
         /// </summary>
-        [JsonProperty("ScheduleMode")]
+        [Newtonsoft.Json.JsonProperty("ScheduleMode")]
         public string ScheduleMode{ get; set; }
 
 

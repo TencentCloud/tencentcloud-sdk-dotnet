@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InOutputUCBRuleEntry : AbstractModel
+    public class InOutputUCBRuleEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 键
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 操作符
         /// </summary>
-        [JsonProperty("Op")]
+        [Newtonsoft.Json.JsonProperty("Op")]
         public string Op{ get; set; }
 
         /// <summary>
         /// 值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public UCBEntryValue Value{ get; set; }
 
         /// <summary>
         /// 可选的补充操作符
         /// </summary>
-        [JsonProperty("OpOp")]
+        [Newtonsoft.Json.JsonProperty("OpOp")]
         public string OpOp{ get; set; }
 
         /// <summary>
         /// 可选的补充参数
         /// </summary>
-        [JsonProperty("OpArg")]
+        [Newtonsoft.Json.JsonProperty("OpArg")]
         public string[] OpArg{ get; set; }
 
         /// <summary>
         /// 可选的补充值
         /// </summary>
-        [JsonProperty("OpValue")]
+        [Newtonsoft.Json.JsonProperty("OpValue")]
         public float? OpValue{ get; set; }
 
         /// <summary>
         /// Header参数值时使用
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 区域选择
         /// </summary>
-        [JsonProperty("Areas")]
+        [Newtonsoft.Json.JsonProperty("Areas")]
         public Area[] Areas{ get; set; }
 
         /// <summary>
         /// 语言环境
         /// </summary>
-        [JsonProperty("Lang")]
+        [Newtonsoft.Json.JsonProperty("Lang")]
         public string Lang{ get; set; }
 
         /// <summary>
         /// 参数匹配
         /// </summary>
-        [JsonProperty("ParamCompareList")]
+        [Newtonsoft.Json.JsonProperty("ParamCompareList")]
         public ParamCompareList[] ParamCompareList{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionEvent : AbstractModel
+    public class SessionEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件时间戳，Unix 秒级时间戳
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// 事件类型，目前支持 StaffHold StaffUnhold StaffMute StaffUnmute
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// 座席相关事件详情
         /// </summary>
-        [JsonProperty("StaffEventDetail")]
+        [Newtonsoft.Json.JsonProperty("StaffEventDetail")]
         public EventStaffDetail StaffEventDetail{ get; set; }
 
 

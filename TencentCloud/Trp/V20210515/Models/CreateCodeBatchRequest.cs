@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCodeBatchRequest : AbstractModel
+    public class CreateCodeBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 商户ID
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 批次类型 0:溯源 1:营销
         /// </summary>
-        [JsonProperty("BatchType")]
+        [Newtonsoft.Json.JsonProperty("BatchType")]
         public ulong? BatchType{ get; set; }
 
         /// <summary>
         /// 批次ID，留空时系统自动生成
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 模板ID，或者活动ID
         /// </summary>
-        [JsonProperty("MpTpl")]
+        [Newtonsoft.Json.JsonProperty("MpTpl")]
         public string MpTpl{ get; set; }
 
         /// <summary>
         /// 克隆批次ID，同时会复制溯源信息
         /// </summary>
-        [JsonProperty("CloneId")]
+        [Newtonsoft.Json.JsonProperty("CloneId")]
         public string CloneId{ get; set; }
 
         /// <summary>
         /// 批次编号，业务字段不判断唯一性
         /// </summary>
-        [JsonProperty("BatchCode")]
+        [Newtonsoft.Json.JsonProperty("BatchCode")]
         public string BatchCode{ get; set; }
 
         /// <summary>
         /// 有效期
         /// </summary>
-        [JsonProperty("ValidDate")]
+        [Newtonsoft.Json.JsonProperty("ValidDate")]
         public string ValidDate{ get; set; }
 
         /// <summary>
         /// 生产日期
         /// </summary>
-        [JsonProperty("ProductionDate")]
+        [Newtonsoft.Json.JsonProperty("ProductionDate")]
         public string ProductionDate{ get; set; }
 
 

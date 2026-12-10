@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVirusWhiteListRuleRequest : AbstractModel
+    public class DeleteVirusWhiteListRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID列表
         /// </summary>
-        [JsonProperty("RuleIdSet")]
+        [Newtonsoft.Json.JsonProperty("RuleIdSet")]
         public ulong?[] RuleIdSet{ get; set; }
 
 

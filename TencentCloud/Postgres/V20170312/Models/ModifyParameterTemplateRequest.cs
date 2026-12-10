@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyParameterTemplateRequest : AbstractModel
+    public class ModifyParameterTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数模板ID，用于唯一确认参数模板，不可修改。可通过[DescribeParameterTemplates](https://cloud.tencent.com/document/api/409/84067)接口获取
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 参数模板名称，长度为1～60个字符，仅支持数字,英文大小写字母、中文以及特殊字符_-./()（）[]+=：:@  注：若该字段为空    ，则保持原参数模板名称
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 参数模板描述，长度为0～60个字符，仅支持数字,英文大小写字母、中文以及特殊字符_-./()（）[]+=：:@  注：若不传入该参数，则保持原参数模板描述
         /// </summary>
-        [JsonProperty("TemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TemplateDescription")]
         public string TemplateDescription{ get; set; }
 
         /// <summary>
         /// 需要修改或添加的参数集合，注：同一参数不能同时出现在修改添加集合和删除集合中
         /// </summary>
-        [JsonProperty("ModifyParamEntrySet")]
+        [Newtonsoft.Json.JsonProperty("ModifyParamEntrySet")]
         public ParamEntry[] ModifyParamEntrySet{ get; set; }
 
         /// <summary>
         /// 需要从模板中删除的参数集合，注：同一参数不能同时出现在修改添加集合和删除集合中
         /// </summary>
-        [JsonProperty("DeleteParamSet")]
+        [Newtonsoft.Json.JsonProperty("DeleteParamSet")]
         public string[] DeleteParamSet{ get; set; }
 
 

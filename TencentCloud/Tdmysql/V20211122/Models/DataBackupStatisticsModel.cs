@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataBackupStatisticsModel : AbstractModel
+    public class DataBackupStatisticsModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动备份个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoBackupCount")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupCount")]
         public long? AutoBackupCount{ get; set; }
 
         /// <summary>
         /// 自动备份大小，单位Byte
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoBackupSize")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupSize")]
         public long? AutoBackupSize{ get; set; }
 
         /// <summary>
         /// 平均每个备份大小,单位Byte
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AverageSizePerBackup")]
+        [Newtonsoft.Json.JsonProperty("AverageSizePerBackup")]
         public long? AverageSizePerBackup{ get; set; }
 
         /// <summary>
         /// 平均每天备份大小,单位Byte
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AverageSizePerDay")]
+        [Newtonsoft.Json.JsonProperty("AverageSizePerDay")]
         public long? AverageSizePerDay{ get; set; }
 
         /// <summary>
         /// 手工备份个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ManualBackupCount")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupCount")]
         public long? ManualBackupCount{ get; set; }
 
         /// <summary>
         /// 手工备份大小，单位Byte
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ManualBackupSize")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupSize")]
         public long? ManualBackupSize{ get; set; }
 
         /// <summary>
         /// 数据备份个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 数据备份大小，单位Byte
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public long? TotalSize{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamLinkFlowRealtimeStatusRequest : AbstractModel
+    public class DescribeStreamLinkFlowRealtimeStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流ID。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 输入id数组，如果输入输出数组都为空，则代表全量查询。
         /// </summary>
-        [JsonProperty("InputIds")]
+        [Newtonsoft.Json.JsonProperty("InputIds")]
         public string[] InputIds{ get; set; }
 
         /// <summary>
         /// 输出id数组，如果输入输出数组都为空，则代表全量查询。
         /// </summary>
-        [JsonProperty("OutputIds")]
+        [Newtonsoft.Json.JsonProperty("OutputIds")]
         public string[] OutputIds{ get; set; }
 
 

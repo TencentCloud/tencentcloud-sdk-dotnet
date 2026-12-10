@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChargeDetail : AbstractModel
+    public class ChargeDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一比一时间时间戳，13位。
         /// </summary>
-        [JsonProperty("ReqTime")]
+        [Newtonsoft.Json.JsonProperty("ReqTime")]
         public string ReqTime{ get; set; }
 
         /// <summary>
         /// 一比一请求的唯一标记。
         /// </summary>
-        [JsonProperty("Seq")]
+        [Newtonsoft.Json.JsonProperty("Seq")]
         public string Seq{ get; set; }
 
         /// <summary>
         /// 一比一时使用的、脱敏后的身份证号。
         /// </summary>
-        [JsonProperty("IdCard")]
+        [Newtonsoft.Json.JsonProperty("IdCard")]
         public string IdCard{ get; set; }
 
         /// <summary>
         /// 已废弃。请使用“IdCard”字段
         /// </summary>
-        [JsonProperty("Idcard")]
+        [Newtonsoft.Json.JsonProperty("Idcard")]
         [System.Obsolete]
         public string Idcard{ get; set; }
 
         /// <summary>
         /// 一比一时使用的、脱敏后的姓名。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 一比一的相似度。0-100，保留2位小数。
         /// </summary>
-        [JsonProperty("Sim")]
+        [Newtonsoft.Json.JsonProperty("Sim")]
         public string Sim{ get; set; }
 
         /// <summary>
         /// 本次详情是否收费。
         /// </summary>
-        [JsonProperty("IsNeedCharge")]
+        [Newtonsoft.Json.JsonProperty("IsNeedCharge")]
         public bool? IsNeedCharge{ get; set; }
 
         /// <summary>
         /// 收费类型，比对、核身、混合部署。
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 本次活体一比一最终结果。
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// 本次活体一比一最终结果描述。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhysicalExaminationV1 : AbstractModel
+    public class PhysicalExaminationV1 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 体检报告信息
         /// </summary>
-        [JsonProperty("PhysicalExaminationMulti")]
+        [Newtonsoft.Json.JsonProperty("PhysicalExaminationMulti")]
         public PhysicalExamination PhysicalExaminationMulti{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
 

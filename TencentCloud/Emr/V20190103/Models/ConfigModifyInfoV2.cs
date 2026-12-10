@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigModifyInfoV2 : AbstractModel
+    public class ConfigModifyInfoV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,25 +32,25 @@ namespace TencentCloud.Emr.V20190103.Models
         /// - 4：克隆，与新建子队列的行为一样，特别的对于`fair`，可以复制子队列到新建队列
         /// - 6：编辑-增量更新
         /// </summary>
-        [JsonProperty("OpType")]
+        [Newtonsoft.Json.JsonProperty("OpType")]
         public ulong? OpType{ get; set; }
 
         /// <summary>
         /// 队列名称，不支持修改。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 新建队列 传root的MyId；新建子队列 传 选中队列的 myId；克隆 要传 选中队列 parentId
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public string ParentId{ get; set; }
 
         /// <summary>
         /// 编辑、删除 传选中队列的 myId。克隆只有在调度器是`fair`时才需要传，用来复制子队列到新队列。
         /// </summary>
-        [JsonProperty("MyId")]
+        [Newtonsoft.Json.JsonProperty("MyId")]
         public string MyId{ get; set; }
 
         /// <summary>
@@ -92,21 +90,21 @@ namespace TencentCloud.Emr.V20190103.Models
         /// ```
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BasicParams")]
+        [Newtonsoft.Json.JsonProperty("BasicParams")]
         public ItemSeq BasicParams{ get; set; }
 
         /// <summary>
         /// 配置集信息，取值见该复杂类型的参数说明。配置集是计划模式在队列中表现，表示的是不同时间段不同的配置值，所有队列的配置集名称都一样，对于单个队列，每个配置集中的标签与参数都一样，只是参数值不同。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigSetParams")]
+        [Newtonsoft.Json.JsonProperty("ConfigSetParams")]
         public ConfigSetInfo[] ConfigSetParams{ get; set; }
 
         /// <summary>
         /// 容量调度专用，`OpType`为`6`时才生效，表示要删除这个队列中的哪些标签。优先级高于ConfigSetParams中的LabelParams。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeleteLables")]
+        [Newtonsoft.Json.JsonProperty("DeleteLables")]
         public string[] DeleteLables{ get; set; }
 
 

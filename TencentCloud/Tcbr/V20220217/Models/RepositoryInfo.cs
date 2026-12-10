@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RepositoryInfo : AbstractModel
+    public class RepositoryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// git source
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 仓库名
         /// </summary>
-        [JsonProperty("Repo")]
+        [Newtonsoft.Json.JsonProperty("Repo")]
         public string Repo{ get; set; }
 
         /// <summary>
         /// 分支名
         /// </summary>
-        [JsonProperty("Branch")]
+        [Newtonsoft.Json.JsonProperty("Branch")]
         public string Branch{ get; set; }
 
 

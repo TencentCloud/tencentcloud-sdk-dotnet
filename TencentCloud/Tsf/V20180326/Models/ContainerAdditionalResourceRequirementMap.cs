@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerAdditionalResourceRequirementMap : AbstractModel
+    public class ContainerAdditionalResourceRequirementMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mesh 应用部署时需要的额外资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("M")]
+        [Newtonsoft.Json.JsonProperty("M")]
         public ContainerAdditionalResourceRequirement M{ get; set; }
 
         /// <summary>
         /// 普通应用部署时需要的额外资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("N")]
+        [Newtonsoft.Json.JsonProperty("N")]
         public ContainerAdditionalResourceRequirement N{ get; set; }
 
 

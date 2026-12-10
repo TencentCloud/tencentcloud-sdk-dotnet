@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePublicEncryptKeyData : AbstractModel
+    public class DescribePublicEncryptKeyData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>返回公钥，base64编码后返回，使用需要base64解码</p>
         /// </summary>
-        [JsonProperty("PublicEncryptKey")]
+        [Newtonsoft.Json.JsonProperty("PublicEncryptKey")]
         public string PublicEncryptKey{ get; set; }
 
 

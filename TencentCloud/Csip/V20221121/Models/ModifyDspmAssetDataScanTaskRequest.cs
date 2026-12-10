@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDspmAssetDataScanTaskRequest : AbstractModel
+    public class ModifyDspmAssetDataScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("AssetIds")]
+        [Newtonsoft.Json.JsonProperty("AssetIds")]
         public string[] AssetIds{ get; set; }
 
         /// <summary>
         /// 是否定时任务
         /// </summary>
-        [JsonProperty("IsScheduled")]
+        [Newtonsoft.Json.JsonProperty("IsScheduled")]
         public bool? IsScheduled{ get; set; }
 
         /// <summary>
         /// 是否同意一键授权
         /// </summary>
-        [JsonProperty("IsAgreeAuth")]
+        [Newtonsoft.Json.JsonProperty("IsAgreeAuth")]
         public bool? IsAgreeAuth{ get; set; }
 
         /// <summary>
         /// 是否立即执行
         /// </summary>
-        [JsonProperty("IsRunAtOnce")]
+        [Newtonsoft.Json.JsonProperty("IsRunAtOnce")]
         public bool? IsRunAtOnce{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// 调度周期配置
         /// </summary>
-        [JsonProperty("ScheduleConfig")]
+        [Newtonsoft.Json.JsonProperty("ScheduleConfig")]
         public DspmScheduleConfig ScheduleConfig{ get; set; }
 
 

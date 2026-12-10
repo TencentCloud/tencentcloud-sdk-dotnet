@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLinkTeleRequest : AbstractModel
+    public class ModifyLinkTeleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云兔ID
         /// </summary>
-        [JsonProperty("LinkID")]
+        [Newtonsoft.Json.JsonProperty("LinkID")]
         public long? LinkID{ get; set; }
 
         /// <summary>
         /// 运营商 1 移动 2 联通 3 电信
         /// </summary>
-        [JsonProperty("TeleOperator")]
+        [Newtonsoft.Json.JsonProperty("TeleOperator")]
         public long? TeleOperator{ get; set; }
 
 

@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateOrganizationMemberRequest : AbstractModel
+    public class UpdateOrganizationMemberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成员Uin。
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public ulong? MemberUin{ get; set; }
 
         /// <summary>
         /// 成员名称。最大长度为25个字符，支持英文字母、数字、汉字、符号+@、&._[]-:,
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 备注。最大长度为40个字符
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 关系策略类型。PolicyType不为空，PermissionIds不能为空。取值：Financial
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// 成员财务权限ID列表。PermissionIds不为空，PolicyType不能为空。
         /// 取值：1-查看账单、2-查看余额、3-资金划拨（若需要开启资金划拨权限，请联系您的商务经理内部开通。）、4-合并出账、5-开票、6-优惠继承、7-代付费、8-成本分析、9-预算管理、10-信用额度设置（若需要开启信用额度设置权限，请联系您的商务经理内部开通。），1、2 默认必须
         /// </summary>
-        [JsonProperty("PermissionIds")]
+        [Newtonsoft.Json.JsonProperty("PermissionIds")]
         public ulong?[] PermissionIds{ get; set; }
 
         /// <summary>
         /// 是否允许成员退出组织。取值：Allow-允许、Denied-不允许
         /// </summary>
-        [JsonProperty("IsAllowQuit")]
+        [Newtonsoft.Json.JsonProperty("IsAllowQuit")]
         public string IsAllowQuit{ get; set; }
 
         /// <summary>
         /// 代付者Uin。成员财务权限有代付费时需要，取值为成员对应主体的主体管理员Uin
         /// </summary>
-        [JsonProperty("PayUin")]
+        [Newtonsoft.Json.JsonProperty("PayUin")]
         public string PayUin{ get; set; }
 
         /// <summary>
         /// 是否同步组织成员名称到成员账号昵称。取值： 1-同步 0-不同步
         /// </summary>
-        [JsonProperty("IsModifyNickName")]
+        [Newtonsoft.Json.JsonProperty("IsModifyNickName")]
         public ulong? IsModifyNickName{ get; set; }
 
 

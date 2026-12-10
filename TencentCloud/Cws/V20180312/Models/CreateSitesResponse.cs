@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSitesResponse : AbstractModel
+    public class CreateSitesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新增站点数。
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public ulong? Number{ get; set; }
 
         /// <summary>
         /// 站点数组
         /// </summary>
-        [JsonProperty("Sites")]
+        [Newtonsoft.Json.JsonProperty("Sites")]
         public MiniSite[] Sites{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DryRunDIOfflineTaskResponse : AbstractModel
+    public class DryRunDIOfflineTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据时间
         /// </summary>
-        [JsonProperty("CurrentRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurrentRunDate")]
         public string CurrentRunDate{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 任务状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务实例唯一key
         /// </summary>
-        [JsonProperty("TaskInstanceKey")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceKey")]
         public string TaskInstanceKey{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

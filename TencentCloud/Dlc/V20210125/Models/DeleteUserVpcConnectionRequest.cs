@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUserVpcConnectionRequest : AbstractModel
+    public class DeleteUserVpcConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎网络ID
         /// </summary>
-        [JsonProperty("EngineNetworkId")]
+        [Newtonsoft.Json.JsonProperty("EngineNetworkId")]
         public string EngineNetworkId{ get; set; }
 
         /// <summary>
         /// 终端节点ID
         /// </summary>
-        [JsonProperty("UserVpcEndpointId")]
+        [Newtonsoft.Json.JsonProperty("UserVpcEndpointId")]
         public string UserVpcEndpointId{ get; set; }
 
 

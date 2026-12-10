@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TicketAuthInfo : AbstractModel
+    public class TicketAuthInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 授权用户
         /// </summary>
-        [JsonProperty("AuthUser")]
+        [Newtonsoft.Json.JsonProperty("AuthUser")]
         public string AuthUser{ get; set; }
 
 

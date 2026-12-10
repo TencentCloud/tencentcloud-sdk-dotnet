@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVLPlanResultRequest : AbstractModel
+    public class DescribeVLPlanResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分析结果 ID</p>
         /// </summary>
-        [JsonProperty("VLPlanResultId")]
+        [Newtonsoft.Json.JsonProperty("VLPlanResultId")]
         public string VLPlanResultId{ get; set; }
 
 

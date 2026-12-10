@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricSpec : AbstractModel
+    public class MetricSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义指标采集配置项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomSpecs")]
+        [Newtonsoft.Json.JsonProperty("CustomSpecs")]
         public CustomMetricSpec[] CustomSpecs{ get; set; }
 
 

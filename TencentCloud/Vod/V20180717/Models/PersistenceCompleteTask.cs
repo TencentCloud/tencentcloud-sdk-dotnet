@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersistenceCompleteTask : AbstractModel
+    public class PersistenceCompleteTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 固化生成的媒体 ID。
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>FastEditMedia：来自快速媒体编辑；</li>
         /// <li>LiveRealTimeClip:来自直播即时剪辑。</li>
         /// </summary>
-        [JsonProperty("PersistenceSource")]
+        [Newtonsoft.Json.JsonProperty("PersistenceSource")]
         public string PersistenceSource{ get; set; }
 
 

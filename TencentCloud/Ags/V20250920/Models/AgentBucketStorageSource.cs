@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentBucketStorageSource : AbstractModel
+    public class AgentBucketStorageSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用于传入 AgentBucket 的 LibraryID</p>
         /// </summary>
-        [JsonProperty("LibraryId")]
+        [Newtonsoft.Json.JsonProperty("LibraryId")]
         public string LibraryId{ get; set; }
 
         /// <summary>
         /// <p>用于传入 AgentBucket 的 spaceId</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>用于传入 AgentBucket 的 AccessDomain</p>
         /// </summary>
-        [JsonProperty("AccessDomain")]
+        [Newtonsoft.Json.JsonProperty("AccessDomain")]
         public string AccessDomain{ get; set; }
 
 

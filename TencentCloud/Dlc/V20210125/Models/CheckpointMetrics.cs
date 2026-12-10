@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckpointMetrics : AbstractModel
+    public class CheckpointMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前 checkpoint 对应的 epoch</p>
         /// </summary>
-        [JsonProperty("Epoch")]
+        [Newtonsoft.Json.JsonProperty("Epoch")]
         public float? Epoch{ get; set; }
 
         /// <summary>
         /// <p>全局训练步数</p>
         /// </summary>
-        [JsonProperty("Step")]
+        [Newtonsoft.Json.JsonProperty("Step")]
         public long? Step{ get; set; }
 
         /// <summary>
         /// <p>训练 loss（归一化后）</p>
         /// </summary>
-        [JsonProperty("Loss")]
+        [Newtonsoft.Json.JsonProperty("Loss")]
         public float? Loss{ get; set; }
 
         /// <summary>
         /// <p>评估 loss（归一化后）</p>
         /// </summary>
-        [JsonProperty("EvalLoss")]
+        [Newtonsoft.Json.JsonProperty("EvalLoss")]
         public float? EvalLoss{ get; set; }
 
         /// <summary>
         /// <p>学习率</p>
         /// </summary>
-        [JsonProperty("LearningRate")]
+        [Newtonsoft.Json.JsonProperty("LearningRate")]
         public float? LearningRate{ get; set; }
 
         /// <summary>
         /// <p>snapshot 中的原始 metrics 键值对列表（前端可展开查看）</p>
         /// </summary>
-        [JsonProperty("RawMetrics")]
+        [Newtonsoft.Json.JsonProperty("RawMetrics")]
         public MetricItem[] RawMetrics{ get; set; }
 
 

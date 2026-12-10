@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGlobalDomainDnsRequest : AbstractModel
+    public class ModifyGlobalDomainDnsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>解析记录ID</p>
         /// </summary>
-        [JsonProperty("DnsRecordId")]
+        [Newtonsoft.Json.JsonProperty("DnsRecordId")]
         public ulong? DnsRecordId{ get; set; }
 
         /// <summary>
         /// <p>域名ID</p>
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// <p>国家ID列表</p>
         /// </summary>
-        [JsonProperty("NationCountryInnerCodes")]
+        [Newtonsoft.Json.JsonProperty("NationCountryInnerCodes")]
         public string[] NationCountryInnerCodes{ get; set; }
 
         /// <summary>
         /// <p>通道ID列表</p>
         /// </summary>
-        [JsonProperty("ProxyIdList")]
+        [Newtonsoft.Json.JsonProperty("ProxyIdList")]
         public string[] ProxyIdList{ get; set; }
 
 

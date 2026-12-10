@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmDictionary : AbstractModel
+    public class DspmDictionary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字典id
         /// </summary>
-        [JsonProperty("DictId")]
+        [Newtonsoft.Json.JsonProperty("DictId")]
         public ulong? DictId{ get; set; }
 
         /// <summary>
         /// 字典名称
         /// </summary>
-        [JsonProperty("DictName")]
+        [Newtonsoft.Json.JsonProperty("DictName")]
         public string DictName{ get; set; }
 
 

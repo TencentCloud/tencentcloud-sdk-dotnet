@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClearRouteTableSelectionPoliciesRequest : AbstractModel
+    public class ClearRouteTableSelectionPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云联网ID。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
 

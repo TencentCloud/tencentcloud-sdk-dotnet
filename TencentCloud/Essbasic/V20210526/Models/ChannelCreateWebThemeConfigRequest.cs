@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelCreateWebThemeConfigRequest : AbstractModel
+    public class ChannelCreateWebThemeConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用相关信息。 此接口Agent.ProxyOrganizationOpenId、Agent. ProxyOperator.OpenId、Agent.AppId 必填。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
@@ -38,13 +36,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 目前支持的有，背景图替换，隐藏企业认证页面导航栏和隐藏企业认证顶部logo</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("ThemeType")]
+        [Newtonsoft.Json.JsonProperty("ThemeType")]
         public string ThemeType{ get; set; }
 
         /// <summary>
         /// 主题配置
         /// </summary>
-        [JsonProperty("WebThemeConfig")]
+        [Newtonsoft.Json.JsonProperty("WebThemeConfig")]
         public WebThemeConfig WebThemeConfig{ get; set; }
 
 

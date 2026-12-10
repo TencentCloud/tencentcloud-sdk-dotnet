@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotificationType : AbstractModel
+    public class NotificationType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯健康组学平台站点信息。
         /// </summary>
-        [JsonProperty("StationMessage")]
+        [Newtonsoft.Json.JsonProperty("StationMessage")]
         public bool? StationMessage{ get; set; }
 
         /// <summary>
         /// 邮箱列表。
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string[] Email{ get; set; }
 
         /// <summary>
         /// 当前用户邮箱。
         /// </summary>
-        [JsonProperty("CurrentUserEmail")]
+        [Newtonsoft.Json.JsonProperty("CurrentUserEmail")]
         public bool? CurrentUserEmail{ get; set; }
 
 

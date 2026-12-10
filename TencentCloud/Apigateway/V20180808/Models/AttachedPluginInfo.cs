@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachedPluginInfo : AbstractModel
+    public class AttachedPluginInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 插件ID。
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// 环境信息。
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
         /// 绑定时间。
         /// </summary>
-        [JsonProperty("AttachedTime")]
+        [Newtonsoft.Json.JsonProperty("AttachedTime")]
         public string AttachedTime{ get; set; }
 
         /// <summary>
         /// 插件名称。
         /// </summary>
-        [JsonProperty("PluginName")]
+        [Newtonsoft.Json.JsonProperty("PluginName")]
         public string PluginName{ get; set; }
 
         /// <summary>
         /// 插件类型。
         /// </summary>
-        [JsonProperty("PluginType")]
+        [Newtonsoft.Json.JsonProperty("PluginType")]
         public string PluginType{ get; set; }
 
         /// <summary>
         /// 插件描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 插件定义语句。
         /// </summary>
-        [JsonProperty("PluginData")]
+        [Newtonsoft.Json.JsonProperty("PluginData")]
         public string PluginData{ get; set; }
 
 

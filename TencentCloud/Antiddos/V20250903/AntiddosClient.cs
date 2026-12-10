@@ -18,25 +18,22 @@
 namespace TencentCloud.Antiddos.V20250903
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Antiddos.V20250903.Models;
 
-   public class AntiddosClient : AbstractClient{
+   public class AntiddosClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "antiddos.tencentcloudapi.com";
        private const string version = "2025-09-03";
-       private const string sdkVersion = "SDK_NET_3.0.1545";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public AntiddosClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public AntiddosClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Antiddos.V20250903
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public AntiddosClient(Credential credential, string region, ClientProfile profile)
+        public AntiddosClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;

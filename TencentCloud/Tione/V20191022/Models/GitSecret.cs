@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GitSecret : AbstractModel
+    public class GitSecret : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 无密钥，默认选项
         /// </summary>
-        [JsonProperty("NoSecret")]
+        [Newtonsoft.Json.JsonProperty("NoSecret")]
         public bool? NoSecret{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Tione.V20191022.Models
         /// 编码前的内容应为Json字符串，如
         /// {"UserName": "用户名", "Password":"密码"}
         /// </summary>
-        [JsonProperty("Secret")]
+        [Newtonsoft.Json.JsonProperty("Secret")]
         public string Secret{ get; set; }
 
 

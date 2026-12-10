@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunCommandRequest : AbstractModel
+    public class RunCommandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云桌面实例ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>执行的脚本内容，编码方式由ContentEncoding指定。<br>&lt;li&gt;脚本内容在Base64编码后的大小不能超过16 KB。</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>脚本种类。取值有：&lt;li&gt;PowerShellScript Powershell脚本 &lt;li&gt;BatScript Bat脚本</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>是否同步等待脚本的执行结果。&lt;li&gt;false为异步模式，通过此接口触发任务的执行，之后异步获取执行结果。默认为false。此为推荐的模式。&lt;li&gt;true为同步等待执行结果，只有当脚本执行时间在4秒之内时，才适合将该参数置为true。如果接口返回时任务尚未执行完毕的话，也需要通过异步接口来获取执行结果。</p>
         /// </summary>
-        [JsonProperty("WaitUntilDone")]
+        [Newtonsoft.Json.JsonProperty("WaitUntilDone")]
         public bool? WaitUntilDone{ get; set; }
 
         /// <summary>
         /// <p>Content的编码。&lt;li&gt;Base64 Base64编码。 默认为Base64</p>
         /// </summary>
-        [JsonProperty("ContentEncoding")]
+        [Newtonsoft.Json.JsonProperty("ContentEncoding")]
         public string ContentEncoding{ get; set; }
 
         /// <summary>
         /// <p>任务的输出内容是否合并成一个字符串。&lt;li&gt;true表示所有的输出行拼接在一起。默认为true。&lt;li&gt;false表示输出内容通过数组返回,数组的每一个元素为一行。</p>
         /// </summary>
-        [JsonProperty("MergeOutputLines")]
+        [Newtonsoft.Json.JsonProperty("MergeOutputLines")]
         public bool? MergeOutputLines{ get; set; }
 
         /// <summary>
         /// <p>执行任务的用户ID。&lt;li&gt;由SYSTEM身份执行。此场景下不需要指定该字段，这是默认情况。&lt;li&gt;需要以绑定到实例的用户执行任务，通过该字段指定用户ID。 &lt;li&gt;匿名访问，需要以实际登录系统的用户执行的场景，该字段填实例ID。</p>
         /// </summary>
-        [JsonProperty("RunAs")]
+        [Newtonsoft.Json.JsonProperty("RunAs")]
         public string RunAs{ get; set; }
 
         /// <summary>
         /// <p>任务是否为前台运行。仅在RunAs场景下有效。仅当任务会呼起图形界面时有意义。&lt;li&gt;true表示用户可以看到图形窗口。&lt;li&gt;false表示图形窗口不可见。默认为false。</p>
         /// </summary>
-        [JsonProperty("RunForeground")]
+        [Newtonsoft.Json.JsonProperty("RunForeground")]
         public bool? RunForeground{ get; set; }
 
 

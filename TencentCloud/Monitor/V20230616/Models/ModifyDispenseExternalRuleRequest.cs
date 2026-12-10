@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDispenseExternalRuleRequest : AbstractModel
+    public class ModifyDispenseExternalRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 云监控对外命名空间
         /// </summary>
-        [JsonProperty("ExtNamespace")]
+        [Newtonsoft.Json.JsonProperty("ExtNamespace")]
         public string ExtNamespace{ get; set; }
 
         /// <summary>
         /// 转发目标消信息
         /// </summary>
-        [JsonProperty("Producer")]
+        [Newtonsoft.Json.JsonProperty("Producer")]
         public Producer Producer{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// 转发部署地域列表
         /// </summary>
-        [JsonProperty("DispenseRegions")]
+        [Newtonsoft.Json.JsonProperty("DispenseRegions")]
         public string[] DispenseRegions{ get; set; }
 
         /// <summary>
         /// 云监控对外指标
         /// </summary>
-        [JsonProperty("ExtMetrics")]
+        [Newtonsoft.Json.JsonProperty("ExtMetrics")]
         public string[] ExtMetrics{ get; set; }
 
         /// <summary>
         /// 指标统计周期
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long?[] Period{ get; set; }
 
         /// <summary>
         /// 转发过滤信息
         /// </summary>
-        [JsonProperty("DispenseConditions")]
+        [Newtonsoft.Json.JsonProperty("DispenseConditions")]
         public DispenseCondition[] DispenseConditions{ get; set; }
 
 

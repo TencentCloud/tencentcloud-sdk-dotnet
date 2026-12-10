@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RelativeHistoryDetailBlock : AbstractModel
+    public class RelativeHistoryDetailBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 关系
         /// </summary>
-        [JsonProperty("Relation")]
+        [Newtonsoft.Json.JsonProperty("Relation")]
         public string Relation{ get; set; }
 
         /// <summary>
         /// 死亡时间
         /// </summary>
-        [JsonProperty("TimeOfDeath")]
+        [Newtonsoft.Json.JsonProperty("TimeOfDeath")]
         public string TimeOfDeath{ get; set; }
 
         /// <summary>
         /// 时间类型
         /// </summary>
-        [JsonProperty("TimeType")]
+        [Newtonsoft.Json.JsonProperty("TimeType")]
         public string TimeType{ get; set; }
 
 

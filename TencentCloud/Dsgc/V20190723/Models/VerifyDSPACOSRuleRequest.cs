@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyDSPACOSRuleRequest : AbstractModel
+    public class VerifyDSPACOSRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 待验证COS规则
         /// </summary>
-        [JsonProperty("COSRules")]
+        [Newtonsoft.Json.JsonProperty("COSRules")]
         public ScanTaskCOSRules COSRules{ get; set; }
 
         /// <summary>
         /// 待验证数据
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
 

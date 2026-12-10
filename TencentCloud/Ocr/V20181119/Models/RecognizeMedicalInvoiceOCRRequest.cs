@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizeMedicalInvoiceOCRRequest : AbstractModel
+    public class RecognizeMedicalInvoiceOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片的Base64 值。支持的文件格式：PNG、JPG、JPEG，暂不支持 GIF 格式。支持的图片大小：所下载文件经Base64编码后不超过 10M。文件下载时间不超过 3 秒。输入参数 ImageUrl、ImageBase64 必须提供一个，如果都提供，只使用 ImageUrl。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// 图片的Url 地址。支持的文件格式：PNG、JPG、JPEG，暂不支持 GIF 格式。支持的图片大小：所下载文件经 Base64 编码后不超过 10M。文件下载时间不超过 3 秒。图片存储于腾讯云的 Url 可保障更高的下载速度和稳定性，建议图片存储于腾讯云。非腾讯云存储的 Url 速度和稳定性可能受一定影响。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 是否需要返回识别出的文本行在原图上的四点坐标，默认不返回
         /// </summary>
-        [JsonProperty("ReturnVertex")]
+        [Newtonsoft.Json.JsonProperty("ReturnVertex")]
         public bool? ReturnVertex{ get; set; }
 
         /// <summary>
         /// 是否需要返回识别出的文本行在旋转纠正之后的图像中的四点坐标，默认不返回
         /// </summary>
-        [JsonProperty("ReturnCoord")]
+        [Newtonsoft.Json.JsonProperty("ReturnCoord")]
         public bool? ReturnCoord{ get; set; }
 
         /// <summary>
         /// 是否开启PDF识别，默认值为true，开启后可同时支持图片和PDF的识别。
         /// </summary>
-        [JsonProperty("IsPdf")]
+        [Newtonsoft.Json.JsonProperty("IsPdf")]
         public bool? IsPdf{ get; set; }
 
         /// <summary>
         /// 需要识别的PDF页面的对应页码，仅支持PDF单页识别，当上传文件为PDF且IsPdf参数值为true时有效，默认值为1。
         /// </summary>
-        [JsonProperty("PdfPageNumber")]
+        [Newtonsoft.Json.JsonProperty("PdfPageNumber")]
         public long? PdfPageNumber{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditKeywordDeleteDetail : AbstractModel
+    public class AuditKeywordDeleteDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关键词 Id。
         /// </summary>
-        [JsonProperty("KeywordId")]
+        [Newtonsoft.Json.JsonProperty("KeywordId")]
         public string KeywordId{ get; set; }
 
         /// <summary>
         /// 关键词内容。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 是否删除成功。
         /// </summary>
-        [JsonProperty("Deleted")]
+        [Newtonsoft.Json.JsonProperty("Deleted")]
         public bool? Deleted{ get; set; }
 
         /// <summary>
         /// 如果删除失败，错误信息。
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
 

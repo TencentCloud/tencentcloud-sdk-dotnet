@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SSHConfig : AbstractModel
+    public class SSHConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启ssh</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>公钥信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
         /// <p>端口号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>登录命令</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoginCommand")]
+        [Newtonsoft.Json.JsonProperty("LoginCommand")]
         public string LoginCommand{ get; set; }
 
         /// <summary>
         /// <p>登录地址是否改变</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsAddressChanged")]
+        [Newtonsoft.Json.JsonProperty("IsAddressChanged")]
         public bool? IsAddressChanged{ get; set; }
 
         /// <summary>
         /// <p>POD访问信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodSSHInfo")]
+        [Newtonsoft.Json.JsonProperty("PodSSHInfo")]
         public PodSSHInfo PodSSHInfo{ get; set; }
 
 

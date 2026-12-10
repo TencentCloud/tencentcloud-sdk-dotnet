@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserMediaStream : AbstractModel
+    public class UserMediaStream : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TRTC用户参数。
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public MixUserInfo UserInfo{ get; set; }
 
         /// <summary>
         /// 主辅路流类型，0为摄像头，1为屏幕分享，不填默认为0。
         /// </summary>
-        [JsonProperty("StreamType")]
+        [Newtonsoft.Json.JsonProperty("StreamType")]
         public ulong? StreamType{ get; set; }
 
 

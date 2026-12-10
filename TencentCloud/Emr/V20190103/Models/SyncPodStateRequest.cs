@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncPodStateRequest : AbstractModel
+    public class SyncPodStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EmrService中pod状态信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public PodState Message{ get; set; }
 
 

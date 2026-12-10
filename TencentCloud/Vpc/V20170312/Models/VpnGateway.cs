@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpnGateway : AbstractModel
+    public class VpnGateway : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例ID。</p>
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
         /// <summary>
         /// <p>VPC实例ID。</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>网关实例名称。</p>
         /// </summary>
-        [JsonProperty("VpnGatewayName")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayName")]
         public string VpnGatewayName{ get; set; }
 
         /// <summary>
         /// <p>网关实例类型</p><p>枚举值：</p><ul><li>IPSEC： IPSEC VPC类型VPN</li><li>SSL： SSL VPC类型VPN</li><li>CCN： IPSEC CCN类型VPN</li><li>SSL_CCN： SSL CCN类型VPN</li></ul><p>默认值：IPSEC</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>网关实例状态。</p><p>枚举值：</p><ul><li>PENDING： 生产中</li><li>PENDING_ERROR： 生产失败</li><li>DELETING： 删除中</li><li>DELETING_ERROR： 生产失败</li><li>AVAILABLE： 运行中</li></ul>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>网关公网IP。</p>
         /// </summary>
-        [JsonProperty("PublicIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddress")]
         public string PublicIpAddress{ get; set; }
 
         /// <summary>
         /// <p>网关续费类型：&#39;NOTIFY_AND_MANUAL_RENEW&#39;：手动续费，&#39;NOTIFY_AND_AUTO_RENEW&#39;：自动续费，&#39;NOT_NOTIFY_AND_NOT_RENEW&#39;：到期不续费。</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>网关付费类型：POSTPAID_BY_HOUR：按量计费，PREPAID：包年包月预付费。</p>
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// <p>网关出带宽</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>预付费网关过期时间。</p>
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// <p>公网IP是否被封堵。</p>
         /// </summary>
-        [JsonProperty("IsAddressBlocked")]
+        [Newtonsoft.Json.JsonProperty("IsAddressBlocked")]
         public bool? IsAddressBlocked{ get; set; }
 
         /// <summary>
         /// <p>计费模式变更，PREPAID_TO_POSTPAID：包年包月预付费到期转按小时后付费。</p>
         /// </summary>
-        [JsonProperty("NewPurchasePlan")]
+        [Newtonsoft.Json.JsonProperty("NewPurchasePlan")]
         public string NewPurchasePlan{ get; set; }
 
         /// <summary>
         /// <p>网关计费状态，PROTECTIVELY_ISOLATED：被安全隔离的实例，NORMAL：正常。</p>
         /// </summary>
-        [JsonProperty("RestrictState")]
+        [Newtonsoft.Json.JsonProperty("RestrictState")]
         public string RestrictState{ get; set; }
 
         /// <summary>
         /// <p>可用区，如：ap-guangzhou-2。</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>网关带宽配额信息。</p>
         /// </summary>
-        [JsonProperty("VpnGatewayQuotaSet")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayQuotaSet")]
         public VpnGatewayQuota[] VpnGatewayQuotaSet{ get; set; }
 
         /// <summary>
         /// <p>网关实例版本信息。</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>Type值为CCN/SSL_CCN时，该值表示云联网实例ID。</p>
         /// </summary>
-        [JsonProperty("NetworkInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceId")]
         public string NetworkInstanceId{ get; set; }
 
         /// <summary>
         /// <p>CDC 实例ID。</p>
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// <p>SSL-VPN 客户端连接数。</p>
         /// </summary>
-        [JsonProperty("MaxConnection")]
+        [Newtonsoft.Json.JsonProperty("MaxConnection")]
         public ulong? MaxConnection{ get; set; }
 
         /// <summary>
         /// <p>Bgp ASN</p>
         /// </summary>
-        [JsonProperty("BgpAsn")]
+        [Newtonsoft.Json.JsonProperty("BgpAsn")]
         public ulong? BgpAsn{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// <p>私网VPN标识</p>
         /// </summary>
-        [JsonProperty("IsPrivate")]
+        [Newtonsoft.Json.JsonProperty("IsPrivate")]
         public bool? IsPrivate{ get; set; }
 
 

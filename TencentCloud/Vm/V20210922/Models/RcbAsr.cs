@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RcbAsr : AbstractModel
+    public class RcbAsr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该字段用于返回音频文件识别出的对应文本内容，最大支持**前1000个字符**。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 该字段用于返回被查询任务创建的时间，格式采用 ISO 8601标准。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
 

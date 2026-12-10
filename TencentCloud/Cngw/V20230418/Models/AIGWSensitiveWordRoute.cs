@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWSensitiveWordRoute : AbstractModel
+    public class AIGWSensitiveWordRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>模型API ID列表</p>
         /// </summary>
-        [JsonProperty("ModelServiceRefs")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceRefs")]
         public string[] ModelServiceRefs{ get; set; }
 
         /// <summary>
         /// <p>查询接口会返回模型API的Name列表</p>
         /// </summary>
-        [JsonProperty("ModelServiceNames")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceNames")]
         public string[] ModelServiceNames{ get; set; }
 
         /// <summary>
         /// <p>路由方式</p><p>枚举值：</p><ul><li>Weighted： 权重路由</li><li>ModelName： 按模型名称路由</li></ul>
         /// </summary>
-        [JsonProperty("SelectedTypes")]
+        [Newtonsoft.Json.JsonProperty("SelectedTypes")]
         public string[] SelectedTypes{ get; set; }
 
         /// <summary>
         /// <p>权重路由配置</p>
         /// </summary>
-        [JsonProperty("WeightedConfig")]
+        [Newtonsoft.Json.JsonProperty("WeightedConfig")]
         public CloudNativeAPIGatewayLLMModelServiceRouteWeightedStrategy[] WeightedConfig{ get; set; }
 
         /// <summary>
         /// <p>路由名称路由配置</p>
         /// </summary>
-        [JsonProperty("ModelNameConfig")]
+        [Newtonsoft.Json.JsonProperty("ModelNameConfig")]
         public CloudNativeAPIGatewayLLMModelServiceRouteModelNameStrategy[] ModelNameConfig{ get; set; }
 
         /// <summary>
         /// <p>敏感词路由单模型直选时的标准模型名称。仅在 Enabled=true、SelectedTypes 为空且 ModelServiceRefs 只有一个模型服务时可设置；使用 Weighted 或 ModelName 策略时应在相应配置条目中填写。仅对应 TIONE 模型服务时可配置。非空值最长 256 字节，支持中文、英文、数字、下划线和短横线，须以中文、英文或数字开头。同一网关内不同模型 API 不得使用相同的标准模型名称；同一模型 API 内同一模型服务在多处配置时须保持一致。</p>
         /// </summary>
-        [JsonProperty("StandardModelName")]
+        [Newtonsoft.Json.JsonProperty("StandardModelName")]
         public string StandardModelName{ get; set; }
 
 

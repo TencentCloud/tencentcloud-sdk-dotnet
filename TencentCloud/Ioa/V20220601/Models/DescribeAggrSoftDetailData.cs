@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAggrSoftDetailData : AbstractModel
+    public class DescribeAggrSoftDetailData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 软件名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 平台
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public long? OsType{ get; set; }
 
         /// <summary>
         /// 盗版风险
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PiracyRisk")]
+        [Newtonsoft.Json.JsonProperty("PiracyRisk")]
         public long? PiracyRisk{ get; set; }
 
         /// <summary>
         /// 厂商
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Corp")]
+        [Newtonsoft.Json.JsonProperty("Corp")]
         public string Corp{ get; set; }
 
         /// <summary>
         /// 已安装版本分布
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SoftVersionDist")]
+        [Newtonsoft.Json.JsonProperty("SoftVersionDist")]
         public SoftVersionAndNum[] SoftVersionDist{ get; set; }
 
         /// <summary>
         /// 盗版版本安装
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PiracyVersionDist")]
+        [Newtonsoft.Json.JsonProperty("PiracyVersionDist")]
         public SoftVersionAndNum[] PiracyVersionDist{ get; set; }
 
         /// <summary>
         /// 安装设备数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstalledDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("InstalledDeviceNum")]
         public long? InstalledDeviceNum{ get; set; }
 
         /// <summary>
         /// 盗版安装设备数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PiracyInstalledDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("PiracyInstalledDeviceNum")]
         public long? PiracyInstalledDeviceNum{ get; set; }
 
         /// <summary>
         /// 安装用户数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstalledUserNum")]
+        [Newtonsoft.Json.JsonProperty("InstalledUserNum")]
         public long? InstalledUserNum{ get; set; }
 
         /// <summary>
         /// 盗版安装用户数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PiracyInstalledUserNum")]
+        [Newtonsoft.Json.JsonProperty("PiracyInstalledUserNum")]
         public long? PiracyInstalledUserNum{ get; set; }
 
         /// <summary>
         /// 授权数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthNum")]
+        [Newtonsoft.Json.JsonProperty("AuthNum")]
         public long? AuthNum{ get; set; }
 
         /// <summary>
         /// 正版率
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GenuineRate")]
+        [Newtonsoft.Json.JsonProperty("GenuineRate")]
         public float? GenuineRate{ get; set; }
 
         /// <summary>
         /// 有新版本可升级的设备数量
         /// </summary>
-        [JsonProperty("UpgradableDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("UpgradableDeviceNum")]
         public long? UpgradableDeviceNum{ get; set; }
 
         /// <summary>
         /// 当前可升级的最新版本信息, 每一项均为json字符串
         /// </summary>
-        [JsonProperty("UpgradableVersions")]
+        [Newtonsoft.Json.JsonProperty("UpgradableVersions")]
         public string[] UpgradableVersions{ get; set; }
 
 

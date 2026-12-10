@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tts.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Subtitle : AbstractModel
+    public class Subtitle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ⽂本信息。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// ⽂本对应tts语⾳开始时间戳，单位ms。
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
         /// ⽂本对应tts语⾳结束时间戳，单位ms。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 该文本在时间戳数组中的开始位置，从0开始。
         /// </summary>
-        [JsonProperty("BeginIndex")]
+        [Newtonsoft.Json.JsonProperty("BeginIndex")]
         public long? BeginIndex{ get; set; }
 
         /// <summary>
         /// 该文本在时间戳数组中的结束位置，从0开始。
         /// </summary>
-        [JsonProperty("EndIndex")]
+        [Newtonsoft.Json.JsonProperty("EndIndex")]
         public long? EndIndex{ get; set; }
 
         /// <summary>
         /// 该字的音素。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Phoneme")]
+        [Newtonsoft.Json.JsonProperty("Phoneme")]
         public string Phoneme{ get; set; }
 
 

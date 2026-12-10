@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageDetail : AbstractModel
+    public class UsageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>调用来源</p>
         /// </summary>
-        [JsonProperty("CallSource")]
+        [Newtonsoft.Json.JsonProperty("CallSource")]
         public CallSource CallSource{ get; set; }
 
         /// <summary>
         /// <p>MODEL 类型的文档解析明细</p>
         /// </summary>
-        [JsonProperty("DocumentParse")]
+        [Newtonsoft.Json.JsonProperty("DocumentParse")]
         public DocumentParseUsageDetail DocumentParse{ get; set; }
 
         /// <summary>
         /// <p>计量 ID，用于对账/回溯</p>
         /// </summary>
-        [JsonProperty("DosageId")]
+        [Newtonsoft.Json.JsonProperty("DosageId")]
         public string DosageId{ get; set; }
 
         /// <summary>
         /// <p>调用时间戳（Unix 秒）</p>
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public string EventTime{ get; set; }
 
         /// <summary>
         /// <p>MODEL 域专属</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public ModelUsageDetail Model{ get; set; }
 
         /// <summary>
         /// <p>PLUGIN 域专属</p>
         /// </summary>
-        [JsonProperty("Plugin")]
+        [Newtonsoft.Json.JsonProperty("Plugin")]
         public PluginUsageDetail Plugin{ get; set; }
 
         /// <summary>
         /// <p>调用链路追踪 ID</p>
         /// </summary>
-        [JsonProperty("TraceId")]
+        [Newtonsoft.Json.JsonProperty("TraceId")]
         public string TraceId{ get; set; }
 
         /// <summary>
         /// <p>用户 ID</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

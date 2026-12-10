@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceProtectedPropertyRequest : AbstractModel
+    public class ModifyInstanceProtectedPropertyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 0-允许删除，无销毁保护，1-禁止删除，有销毁保护
         /// </summary>
-        [JsonProperty("ProtectedProperty")]
+        [Newtonsoft.Json.JsonProperty("ProtectedProperty")]
         public long? ProtectedProperty{ get; set; }
 
 

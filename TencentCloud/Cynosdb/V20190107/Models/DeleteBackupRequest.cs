@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBackupRequest : AbstractModel
+    public class DeleteBackupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 备份文件ID，旧版本使用的字段，不推荐使用
         /// </summary>
-        [JsonProperty("SnapshotIdList")]
+        [Newtonsoft.Json.JsonProperty("SnapshotIdList")]
         public long?[] SnapshotIdList{ get; set; }
 
         /// <summary>
         /// 备份文件ID，推荐使用
         /// </summary>
-        [JsonProperty("BackupIds")]
+        [Newtonsoft.Json.JsonProperty("BackupIds")]
         public long?[] BackupIds{ get; set; }
 
 

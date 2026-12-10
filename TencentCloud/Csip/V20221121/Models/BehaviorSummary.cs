@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BehaviorSummary : AbstractModel
+    public class BehaviorSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 具体行为数据，用于渲染曲线图
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BehaviorInfo")]
+        [Newtonsoft.Json.JsonProperty("BehaviorInfo")]
         public BehaviorInfo[] BehaviorInfo{ get; set; }
 
         /// <summary>
         /// 异常行为个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AbnormalCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalCount")]
         public ulong? AbnormalCount{ get; set; }
 
         /// <summary>
         /// 是否接入
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsAccess")]
+        [Newtonsoft.Json.JsonProperty("IsAccess")]
         public bool? IsAccess{ get; set; }
 
 

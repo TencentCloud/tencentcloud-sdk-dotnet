@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBindingRequest : AbstractModel
+    public class CreateBindingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 终端用户在IoT Video上的唯一标识ID
         /// </summary>
-        [JsonProperty("AccessId")]
+        [Newtonsoft.Json.JsonProperty("AccessId")]
         public string AccessId{ get; set; }
 
         /// <summary>
         /// 设备TID
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
         /// <summary>
         /// 用户角色，owner：主人，guest：访客
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 是否踢掉之前的主人，true：踢掉；false：不踢掉。当role为guest时，可以不填
         /// </summary>
-        [JsonProperty("ForceBind")]
+        [Newtonsoft.Json.JsonProperty("ForceBind")]
         public bool? ForceBind{ get; set; }
 
         /// <summary>
         /// 设备昵称，最多不超过64个字符
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// 绑定过程中的会话token，由设备通过SDK接口确认是否允许绑定的token，用于增加设备被绑定的安全性
         /// </summary>
-        [JsonProperty("BindToken")]
+        [Newtonsoft.Json.JsonProperty("BindToken")]
         public string BindToken{ get; set; }
 
 

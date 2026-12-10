@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEdgePackTaskRequest : AbstractModel
+    public class CreateEdgePackTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// apk 所在的 cos 存储桶, 如 edgepack-xxxxxxxx
         /// </summary>
-        [JsonProperty("CosBucket")]
+        [Newtonsoft.Json.JsonProperty("CosBucket")]
         public string CosBucket{ get; set; }
 
         /// <summary>
         /// apk 源文件的存储路径, 如 /apk/xxxx.apk
         /// </summary>
-        [JsonProperty("CosUriFrom")]
+        [Newtonsoft.Json.JsonProperty("CosUriFrom")]
         public string CosUriFrom{ get; set; }
 
         /// <summary>
         /// BlockID 的值, WALLE为1903654775(0x71777777)，VasDolly为2282837503(0x881155ff),传0或不传时默认为 WALLE 方案
         /// </summary>
-        [JsonProperty("BlockID")]
+        [Newtonsoft.Json.JsonProperty("BlockID")]
         public ulong? BlockID{ get; set; }
 
         /// <summary>
         /// 拓展之后的 apk 目标存储路径,如 /out/xxxx.apk
         /// </summary>
-        [JsonProperty("CosUriTo")]
+        [Newtonsoft.Json.JsonProperty("CosUriTo")]
         public string CosUriTo{ get; set; }
 
 

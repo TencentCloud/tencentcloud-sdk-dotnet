@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStructureTaskInfo : AbstractModel
+    public class CreateStructureTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务类型:HealthReport(体检报告); BUltraReport(B超报告);MedCheckReport(检查报告);LaboratoryReport(检验报告); PathologyReport(病理报告);AdmissionReport(入院记录);DischargeReport(出院记录); DischargeSummary(出院小结);DiagnosisReport(诊断证明); MedicalRecordFront(病案首页);OperationReport(手术记录);OutpatientMedicalRecord(门诊病历)
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 报告文件上传的地址列表，需按顺序排列。如果使用ImageList参数，置为空数组即可
         /// </summary>
-        [JsonProperty("FileList")]
+        [Newtonsoft.Json.JsonProperty("FileList")]
         public string[] FileList{ get; set; }
 
         /// <summary>
         /// 客户号
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public string CustomerId{ get; set; }
 
         /// <summary>
         /// 客户姓名
         /// </summary>
-        [JsonProperty("CustomerName")]
+        [Newtonsoft.Json.JsonProperty("CustomerName")]
         public string CustomerName{ get; set; }
 
         /// <summary>
         /// 报告上传的图片内容数组，图片内容采用base64编码，需按顺序排列
         /// </summary>
-        [JsonProperty("ImageList")]
+        [Newtonsoft.Json.JsonProperty("ImageList")]
         public string[] ImageList{ get; set; }
 
         /// <summary>
         /// 报告年份
         /// </summary>
-        [JsonProperty("Year")]
+        [Newtonsoft.Json.JsonProperty("Year")]
         public string Year{ get; set; }
 
 

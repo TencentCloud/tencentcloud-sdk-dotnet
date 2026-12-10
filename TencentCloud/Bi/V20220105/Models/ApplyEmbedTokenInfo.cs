@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyEmbedTokenInfo : AbstractModel
+    public class ApplyEmbedTokenInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 申请结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
 

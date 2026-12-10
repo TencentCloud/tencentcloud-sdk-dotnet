@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalProcessEventTendencyInfo : AbstractModel
+    public class AbnormalProcessEventTendencyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 待处理代理软件事件数
         /// </summary>
-        [JsonProperty("ProxyToolEventCount")]
+        [Newtonsoft.Json.JsonProperty("ProxyToolEventCount")]
         public long? ProxyToolEventCount{ get; set; }
 
         /// <summary>
         /// 待处理横向参透事件数
         /// </summary>
-        [JsonProperty("TransferControlEventCount")]
+        [Newtonsoft.Json.JsonProperty("TransferControlEventCount")]
         public long? TransferControlEventCount{ get; set; }
 
         /// <summary>
         /// 待处理恶意命令事件数
         /// </summary>
-        [JsonProperty("AttackCmdEventCount")]
+        [Newtonsoft.Json.JsonProperty("AttackCmdEventCount")]
         public long? AttackCmdEventCount{ get; set; }
 
         /// <summary>
         /// 待处理反弹shell事件数
         /// </summary>
-        [JsonProperty("ReverseShellEventCount")]
+        [Newtonsoft.Json.JsonProperty("ReverseShellEventCount")]
         public long? ReverseShellEventCount{ get; set; }
 
         /// <summary>
         /// 待处理无文件程序执行事件数
         /// </summary>
-        [JsonProperty("FilelessEventCount")]
+        [Newtonsoft.Json.JsonProperty("FilelessEventCount")]
         public long? FilelessEventCount{ get; set; }
 
         /// <summary>
         /// 待处理高危命令事件数
         /// </summary>
-        [JsonProperty("RiskCmdEventCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCmdEventCount")]
         public long? RiskCmdEventCount{ get; set; }
 
         /// <summary>
         /// 待处理敏感服务异常子进程启动事件数
         /// </summary>
-        [JsonProperty("AbnormalChildProcessEventCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalChildProcessEventCount")]
         public long? AbnormalChildProcessEventCount{ get; set; }
 
         /// <summary>
         /// 待处理自定义规则事件数
         /// </summary>
-        [JsonProperty("UserDefinedRuleEventCount")]
+        [Newtonsoft.Json.JsonProperty("UserDefinedRuleEventCount")]
         public long? UserDefinedRuleEventCount{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteExportRequest : AbstractModel
+    public class DeleteExportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志导出ID，可以通过DescribeExports接口获取</p>
         /// </summary>
-        [JsonProperty("ExportId")]
+        [Newtonsoft.Json.JsonProperty("ExportId")]
         public string ExportId{ get; set; }
 
 

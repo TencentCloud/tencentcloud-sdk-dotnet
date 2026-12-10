@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatasetNameWithDatasetMetricsId : AbstractModel
+    public class DatasetNameWithDatasetMetricsId : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据集名称
         /// </summary>
-        [JsonProperty("DatasetName")]
+        [Newtonsoft.Json.JsonProperty("DatasetName")]
         public string DatasetName{ get; set; }
 
         /// <summary>
         /// 指标配置ID
         /// </summary>
-        [JsonProperty("DatasetMetricsId")]
+        [Newtonsoft.Json.JsonProperty("DatasetMetricsId")]
         public string DatasetMetricsId{ get; set; }
 
 

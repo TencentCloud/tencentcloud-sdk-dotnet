@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnboundDatasourceHouseRequest : AbstractModel
+    public class UnboundDatasourceHouseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络配置名称
         /// </summary>
-        [JsonProperty("NetworkConnectionName")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionName")]
         public string NetworkConnectionName{ get; set; }
 
 

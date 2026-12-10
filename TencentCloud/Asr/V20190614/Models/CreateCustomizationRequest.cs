@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomizationRequest : AbstractModel
+    public class CreateCustomizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自学习模型名称，需在1-20字符之间
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 文本文件的下载地址，服务会从该地址下载文件，目前仅支持腾讯云cos
         /// </summary>
-        [JsonProperty("TextUrl")]
+        [Newtonsoft.Json.JsonProperty("TextUrl")]
         public string TextUrl{ get; set; }
 
         /// <summary>
         /// 自学习模型类型，填写8k或者16k
         /// </summary>
-        [JsonProperty("ModelType")]
+        [Newtonsoft.Json.JsonProperty("ModelType")]
         public string ModelType{ get; set; }
 
         /// <summary>
         /// 标签信息
         /// </summary>
-        [JsonProperty("TagInfos")]
+        [Newtonsoft.Json.JsonProperty("TagInfos")]
         [System.Obsolete]
         public string[] TagInfos{ get; set; }
 

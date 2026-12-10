@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMigrateJobRequest : AbstractModel
+    public class ModifyMigrateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待修改的数据迁移任务ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 数据迁移任务名称
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// 迁移任务配置选项
         /// </summary>
-        [JsonProperty("MigrateOption")]
+        [Newtonsoft.Json.JsonProperty("MigrateOption")]
         public MigrateOption MigrateOption{ get; set; }
 
         /// <summary>
         /// 源实例接入类型，值包括：extranet(外网),cvm(CVM自建实例),dcg(专线接入的实例),vpncloud(云VPN接入的实例),cdb(云上CDB实例)
         /// </summary>
-        [JsonProperty("SrcAccessType")]
+        [Newtonsoft.Json.JsonProperty("SrcAccessType")]
         public string SrcAccessType{ get; set; }
 
         /// <summary>
         /// 源实例信息，具体内容跟迁移任务类型相关
         /// </summary>
-        [JsonProperty("SrcInfo")]
+        [Newtonsoft.Json.JsonProperty("SrcInfo")]
         public SrcInfo SrcInfo{ get; set; }
 
         /// <summary>
         /// 目标实例接入类型，值包括：extranet(外网),cvm(CVM自建实例),dcg(专线接入的实例),vpncloud(云VPN接入的实例)，cdb(云上CDB实例). 目前只支持cdb.
         /// </summary>
-        [JsonProperty("DstAccessType")]
+        [Newtonsoft.Json.JsonProperty("DstAccessType")]
         public string DstAccessType{ get; set; }
 
         /// <summary>
         /// 目标实例信息, 其中目标实例地域不允许修改.
         /// </summary>
-        [JsonProperty("DstInfo")]
+        [Newtonsoft.Json.JsonProperty("DstInfo")]
         public DstInfo DstInfo{ get; set; }
 
         /// <summary>
@@ -76,19 +74,19 @@ namespace TencentCloud.Dts.V20180330.Models
         /// 
         /// 如果是'整个实例'的迁移模式,不需设置该字段
         /// </summary>
-        [JsonProperty("DatabaseInfo")]
+        [Newtonsoft.Json.JsonProperty("DatabaseInfo")]
         public string DatabaseInfo{ get; set; }
 
         /// <summary>
         /// 源实例类型: ""或者"simple":主从节点，"cluster": 集群节点
         /// </summary>
-        [JsonProperty("SrcNodeType")]
+        [Newtonsoft.Json.JsonProperty("SrcNodeType")]
         public string SrcNodeType{ get; set; }
 
         /// <summary>
         /// 源实例信息，具体内容跟迁移任务类型相关
         /// </summary>
-        [JsonProperty("SrcInfoMulti")]
+        [Newtonsoft.Json.JsonProperty("SrcInfoMulti")]
         public SrcInfo[] SrcInfoMulti{ get; set; }
 
 

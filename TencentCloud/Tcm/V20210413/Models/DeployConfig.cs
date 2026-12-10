@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployConfig : AbstractModel
+    public class DeployConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Tcm.V20210413.Models
         /// - SPECIFIC：专有模式
         /// - AUTO：普通模式
         /// </summary>
-        [JsonProperty("NodeSelectType")]
+        [Newtonsoft.Json.JsonProperty("NodeSelectType")]
         public string NodeSelectType{ get; set; }
 
         /// <summary>
         /// 指定的节点
         /// </summary>
-        [JsonProperty("Nodes")]
+        [Newtonsoft.Json.JsonProperty("Nodes")]
         public string[] Nodes{ get; set; }
 
 

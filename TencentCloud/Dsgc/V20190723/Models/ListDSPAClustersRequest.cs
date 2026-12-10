@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListDSPAClustersRequest : AbstractModel
+    public class ListDSPAClustersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页步长，默认为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
@@ -44,13 +42,13 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// Version支持的可选值：trial、official。
         /// Channel支持的可选值：sp_cds_dsgc_pre（代表dsgc实例）、sp_cds_dsgc_wedata_dc（代表wedata实例）
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public DspaDataSourceMngFilter[] Filters{ get; set; }
 
         /// <summary>
         /// Tag键值过滤
         /// </summary>
-        [JsonProperty("TagFilter")]
+        [Newtonsoft.Json.JsonProperty("TagFilter")]
         public Tag[] TagFilter{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// 
         /// "simple"：不需要查询每个实例的配额信息，速度快，limit最大为1000
         /// </summary>
-        [JsonProperty("ListMode")]
+        [Newtonsoft.Json.JsonProperty("ListMode")]
         public string ListMode{ get; set; }
 
 

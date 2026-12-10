@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityRuleInfo : AbstractModel
+    public class QualityRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -38,35 +36,35 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 3：自定义SQL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 数据源Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 报警触发条件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompareRule")]
+        [Newtonsoft.Json.JsonProperty("CompareRule")]
         public QualityCompareRule CompareRule{ get; set; }
 
         /// <summary>
         /// 报警触发级别 1.低, 2.中, 3.高
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
@@ -84,49 +82,49 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 1024 - TCHouse-X
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceEngineTypes")]
+        [Newtonsoft.Json.JsonProperty("SourceEngineTypes")]
         public ulong?[] SourceEngineTypes{ get; set; }
 
         /// <summary>
         /// 表名称，TableId和TableName至少填一个
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 规则模板id，【条件必填】当Type≠3（自定义SQL）时必填
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateId")]
         public ulong? RuleTemplateId{ get; set; }
 
         /// <summary>
         /// 规则所属质量维度，Type=3（自定义SQL）时必填（1：准确性，2：唯一性，3：完整性，4：一致性，5：及时性，6：有效性）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QualityDim")]
+        [Newtonsoft.Json.JsonProperty("QualityDim")]
         public ulong? QualityDim{ get; set; }
 
         /// <summary>
         /// 项目id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 规则组Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// 数据表ID，TableId和TableName至少要有一个
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
@@ -135,14 +133,14 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 字段则是对应字段类型：int、string等（模板是字段级的）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceObjectDataTypeName")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectDataTypeName")]
         public string SourceObjectDataTypeName{ get; set; }
 
         /// <summary>
         /// 源数据对象（表、字段等）名称，【条件必填】当Type=1（系统模板）时必填
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceObjectValue")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectValue")]
         public string SourceObjectValue{ get; set; }
 
         /// <summary>
@@ -152,133 +150,133 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 注意：CompareType为2（波动值）或 使用用户自定义模板时包含过滤条件${FILTER}时，检测范围必须为2条件扫描
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConditionType")]
+        [Newtonsoft.Json.JsonProperty("ConditionType")]
         public ulong? ConditionType{ get; set; }
 
         /// <summary>
         /// 条件扫描WHERE条件表达式，【条件必填】ConditionType=2(条件扫描)时必填
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConditionExpression")]
+        [Newtonsoft.Json.JsonProperty("ConditionExpression")]
         public string ConditionExpression{ get; set; }
 
         /// <summary>
         /// 自定义SQL（Base64编码），【条件必填】Type=3（自定义SQL）时必填
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomSql")]
+        [Newtonsoft.Json.JsonProperty("CustomSql")]
         public string CustomSql{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 数据库Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// 目标库Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetDatabaseId")]
+        [Newtonsoft.Json.JsonProperty("TargetDatabaseId")]
         public string TargetDatabaseId{ get; set; }
 
         /// <summary>
         /// 目标表Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetTableId")]
+        [Newtonsoft.Json.JsonProperty("TargetTableId")]
         public string TargetTableId{ get; set; }
 
         /// <summary>
         /// 目标过滤条件表达式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetConditionExpr")]
+        [Newtonsoft.Json.JsonProperty("TargetConditionExpr")]
         public string TargetConditionExpr{ get; set; }
 
         /// <summary>
         /// 源字段与目标字段关联条件on表达式，【条件必填】仅在字段数据相关性规则时必填（ruleTemplate中qualityDim=4(一致性) 且 subQualityDim=3(字段数据相关性)），例如sourceTable.model_id=targetTable.model_id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelConditionExpr")]
+        [Newtonsoft.Json.JsonProperty("RelConditionExpr")]
         public string RelConditionExpr{ get; set; }
 
         /// <summary>
         /// 自定义模版sql表达式字段替换参数，【条件必填】Type=2（自定义模板）时必填
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FieldConfig")]
+        [Newtonsoft.Json.JsonProperty("FieldConfig")]
         public QualityRuleFieldConfig FieldConfig{ get; set; }
 
         /// <summary>
         /// 目标字段名称  CITY
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetObjectValue")]
+        [Newtonsoft.Json.JsonProperty("TargetObjectValue")]
         public string TargetObjectValue{ get; set; }
 
         /// <summary>
         /// 下标，新增时区分不同数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// 模式名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// 目标schema名称，【条件必填】仅在系统模板的“字段数据相关性”规则以及数据源为TCHouse-P时必填（ruleTemplate的qualityDim=4 且 subQualityDim=3）。用于校验和关联跨表数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetSchemaName")]
+        [Newtonsoft.Json.JsonProperty("TargetSchemaName")]
         public string TargetSchemaName{ get; set; }
 
         /// <summary>
         /// 目标库名称，【条件必填】仅在系统模板的“字段数据相关性”规则时必填（ruleTemplate的qualityDim=4 且 subQualityDim=3）。用于校验和关联跨表数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetDatabaseName")]
+        [Newtonsoft.Json.JsonProperty("TargetDatabaseName")]
         public string TargetDatabaseName{ get; set; }
 
         /// <summary>
         /// 目标表名称，【条件必填】仅在系统模板的“字段数据相关性”规则时必填（ruleTemplate的qualityDim=4 且 subQualityDim=3）。用于校验和关联跨表数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetTableName")]
+        [Newtonsoft.Json.JsonProperty("TargetTableName")]
         public string TargetTableName{ get; set; }
 
         /// <summary>
         /// 任务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 数据目录名称，主要用于dlc数据源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// 目标数据目录名称，【条件必填】仅在系统模板的“字段数据相关性”规则以及数据源为DLC时必填（ruleTemplate的qualityDim=4 且 subQualityDim=3）。用于校验和关联跨表数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetCatalogName")]
+        [Newtonsoft.Json.JsonProperty("TargetCatalogName")]
         public string TargetCatalogName{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LinearAssemblyChannelInfo : AbstractModel
+    public class LinearAssemblyChannelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>线性组装频道名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>定义channel的特性，Standard支持直播和点播源，Basic只支持点播源编排。</p>
         /// </summary>
-        [JsonProperty("Tier")]
+        [Newtonsoft.Json.JsonProperty("Tier")]
         public string Tier{ get; set; }
 
         /// <summary>
         /// <p>频道中的source切换的模式，分Linear线性和Loop循环，直播只支持Linear。</p>
         /// </summary>
-        [JsonProperty("PlaybackMode")]
+        [Newtonsoft.Json.JsonProperty("PlaybackMode")]
         public string PlaybackMode{ get; set; }
 
         /// <summary>
         /// <p>时移配置，vod有效。</p>
         /// </summary>
-        [JsonProperty("TimeShiftConf")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftConf")]
         public TimeShiftInfo TimeShiftConf{ get; set; }
 
         /// <summary>
         /// <p>垫片配置。</p>
         /// </summary>
-        [JsonProperty("SlateConf")]
+        [Newtonsoft.Json.JsonProperty("SlateConf")]
         public SlateInfo SlateConf{ get; set; }
 
         /// <summary>
         /// <p>output信息。</p>
         /// </summary>
-        [JsonProperty("Outputs")]
+        [Newtonsoft.Json.JsonProperty("Outputs")]
         public OutputInfo[] Outputs{ get; set; }
 
         /// <summary>
         /// <p>该channel绑定的program列表。</p>
         /// </summary>
-        [JsonProperty("AttachedPrograms")]
+        [Newtonsoft.Json.JsonProperty("AttachedPrograms")]
         public string[] AttachedPrograms{ get; set; }
 
         /// <summary>
         /// <p>program信息。</p>
         /// </summary>
-        [JsonProperty("ProgramSchedules")]
+        [Newtonsoft.Json.JsonProperty("ProgramSchedules")]
         public ProgramScheduleInfo[] ProgramSchedules{ get; set; }
 
         /// <summary>
         /// <p>Id。</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>Region。</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>State。</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>时移开启开关。</p>
         /// </summary>
-        [JsonProperty("TimeShiftEnable")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftEnable")]
         public bool? TimeShiftEnable{ get; set; }
 
         /// <summary>
         /// <p>channel创建时间，unix秒时间戳。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDataTransformRequest : AbstractModel
+    public class CreateDataTransformRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务类型. 1: 指定主题；2:动态创建。详情请参考[创建加工任务文档](https://cloud.tencent.com/document/product/614/63940)。
         /// </summary>
-        [JsonProperty("FuncType")]
+        [Newtonsoft.Json.JsonProperty("FuncType")]
         public long? FuncType{ get; set; }
 
         /// <summary>
         /// 日志主题ID
         /// - 通过[获取日志主题列表](https://cloud.tencent.com/document/product/614/56454)获取日志主题Id。
         /// </summary>
-        [JsonProperty("SrcTopicId")]
+        [Newtonsoft.Json.JsonProperty("SrcTopicId")]
         public string SrcTopicId{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 不能包含字符'|'
         /// - 最长128 个字符
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -55,14 +53,14 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - [创建加工任务](https://cloud.tencent.com/document/product/614/63940) 
         /// -  [函数总览](https://cloud.tencent.com/document/product/614/70395)
         /// </summary>
-        [JsonProperty("EtlContent")]
+        [Newtonsoft.Json.JsonProperty("EtlContent")]
         public string EtlContent{ get; set; }
 
         /// <summary>
         /// 加工类型。
         /// 1：使用源日志主题中的随机数据，进行加工预览；2：使用用户自定义测试数据，进行加工预览；3：创建真实加工任务。
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
@@ -70,20 +68,20 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 目标topic_id，通过[获取日志主题列表](https://cloud.tencent.com/document/product/614/56454)获取日志主题Id。
         /// 别名限制 1.不能为空字符串，2. 不能包含字符'|'。
         /// </summary>
-        [JsonProperty("DstResources")]
+        [Newtonsoft.Json.JsonProperty("DstResources")]
         public DataTransformResouceInfo[] DstResources{ get; set; }
 
         /// <summary>
         /// 任务启动状态.   默认为1:开启,  2:关闭
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public long? EnableFlag{ get; set; }
 
         /// <summary>
         /// 用于预览加工结果的测试数据
         /// 目标日志主题ID通过[获取日志主题列表](https://cloud.tencent.com/document/product/614/56454)获取日志主题Id。
         /// </summary>
-        [JsonProperty("PreviewLogStatistics")]
+        [Newtonsoft.Json.JsonProperty("PreviewLogStatistics")]
         public PreviewLogStatistic[] PreviewLogStatistics{ get; set; }
 
         /// <summary>
@@ -92,38 +90,38 @@ namespace TencentCloud.Cls.V20201016.Models
         /// false：创建兜底日志集、日志主题并将日志写入兜底主题；
         /// true：丢弃日志数据。
         /// </summary>
-        [JsonProperty("BackupGiveUpData")]
+        [Newtonsoft.Json.JsonProperty("BackupGiveUpData")]
         public bool? BackupGiveUpData{ get; set; }
 
         /// <summary>
         /// 是否开启投递服务日志。1：关闭，2：开启。
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// 数据加工类型。0：标准加工任务； 1：前置加工任务。前置加工任务将采集的日志处理完成后，再写入日志主题。
         /// </summary>
-        [JsonProperty("DataTransformType")]
+        [Newtonsoft.Json.JsonProperty("DataTransformType")]
         public ulong? DataTransformType{ get; set; }
 
         /// <summary>
         /// 保留失败日志状态，1:不保留(默认)，2:保留。
         /// </summary>
-        [JsonProperty("KeepFailureLog")]
+        [Newtonsoft.Json.JsonProperty("KeepFailureLog")]
         public ulong? KeepFailureLog{ get; set; }
 
         /// <summary>
         /// 失败日志的字段名称
         /// </summary>
-        [JsonProperty("FailureLogKey")]
+        [Newtonsoft.Json.JsonProperty("FailureLogKey")]
         public string FailureLogKey{ get; set; }
 
         /// <summary>
         /// 指定加工数据的开始时间, 秒级时间戳。
         ///  - 日志主题生命周期内的任意时间范围，如果超出了生命周期,只处理生命周期内有数据的部分。
         /// </summary>
-        [JsonProperty("ProcessFromTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ProcessFromTimestamp")]
         public ulong? ProcessFromTimestamp{ get; set; }
 
         /// <summary>
@@ -132,26 +130,26 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -  不可指定未来的时间
         /// -  不填则表示持续执行
         /// </summary>
-        [JsonProperty("ProcessToTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ProcessToTimestamp")]
         public ulong? ProcessToTimestamp{ get; set; }
 
         /// <summary>
         /// 对已经创建的并且使用了关联外部数据库能力的任务预览（TaskType 为 1 或 2）时，该值必传
         /// 数据加工任务ID- 通过[获取数据加工任务列表基本信息](https://cloud.tencent.com/document/product/614/72182)获取数据加工任务Id。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 关联的数据源信息
         /// </summary>
-        [JsonProperty("DataTransformSqlDataSources")]
+        [Newtonsoft.Json.JsonProperty("DataTransformSqlDataSources")]
         public DataTransformSqlDataSource[] DataTransformSqlDataSources{ get; set; }
 
         /// <summary>
         /// 设置的环境变量
         /// </summary>
-        [JsonProperty("EnvInfos")]
+        [Newtonsoft.Json.JsonProperty("EnvInfos")]
         public EnvInfo[] EnvInfos{ get; set; }
 
 

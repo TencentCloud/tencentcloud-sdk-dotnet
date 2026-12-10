@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOwaspRuleTypeActionRequest : AbstractModel
+    public class ModifyOwaspRuleTypeActionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 规则类型ID列表
         /// </summary>
-        [JsonProperty("TypeIDs")]
+        [Newtonsoft.Json.JsonProperty("TypeIDs")]
         public string[] TypeIDs{ get; set; }
 
         /// <summary>
         /// 规则类型的防护模式，0：观察、1：拦截
         /// </summary>
-        [JsonProperty("RuleTypeAction")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeAction")]
         public long? RuleTypeAction{ get; set; }
 
 

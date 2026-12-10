@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DirectoryConfigData : AbstractModel
+    public class DirectoryConfigData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业目录 ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>目录对应身份源类型</p><p>枚举值：</p><ul><li>WeCom： 企业微信</li><li>Lark： 飞书</li><li>DingTalk： 钉钉</li><li>MicrosoftEntraID： 微软 AAD</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>企业目录名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>使用 JSON 字符串表示的配置信息</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// <p>是否开启了定时同步</p>
         /// </summary>
-        [JsonProperty("SyncEnable")]
+        [Newtonsoft.Json.JsonProperty("SyncEnable")]
         public bool? SyncEnable{ get; set; }
 
         /// <summary>
         /// <p>定时同步的策略</p><p>枚举值：</p><ul><li>4hours： 按创建时间开始的每 4 小时</li><li>daily： 每日</li><li>weekly： 每周</li></ul>
         /// </summary>
-        [JsonProperty("SyncPolicy")]
+        [Newtonsoft.Json.JsonProperty("SyncPolicy")]
         public string SyncPolicy{ get; set; }
 
         /// <summary>
         /// <p>JSON 字符串，针对不同类型的同步策略，提取对应不同的值</p>
         /// </summary>
-        [JsonProperty("SyncPolicyParams")]
+        [Newtonsoft.Json.JsonProperty("SyncPolicyParams")]
         public string SyncPolicyParams{ get; set; }
 
         /// <summary>
         /// <p>是否配置了同步创建认证配置</p>
         /// </summary>
-        [JsonProperty("CreateAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("CreateAuthConfig")]
         public bool? CreateAuthConfig{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>对应 Config 的配置 ID</p>
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// <p>是否在登录页展示</p>
         /// </summary>
-        [JsonProperty("DisplayOnLoginPage")]
+        [Newtonsoft.Json.JsonProperty("DisplayOnLoginPage")]
         public bool? DisplayOnLoginPage{ get; set; }
 
         /// <summary>
         /// <p>名称多语言</p>
         /// </summary>
-        [JsonProperty("NameI18n")]
+        [Newtonsoft.Json.JsonProperty("NameI18n")]
         public I18nString[] NameI18n{ get; set; }
 
 

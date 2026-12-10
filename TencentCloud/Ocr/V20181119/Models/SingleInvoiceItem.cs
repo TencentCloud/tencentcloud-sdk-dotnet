@@ -17,277 +17,275 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SingleInvoiceItem : AbstractModel
+    public class SingleInvoiceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 增值税专用发票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VatSpecialInvoice")]
+        [Newtonsoft.Json.JsonProperty("VatSpecialInvoice")]
         public VatInvoiceInfo VatSpecialInvoice{ get; set; }
 
         /// <summary>
         /// 增值税普通发票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VatCommonInvoice")]
+        [Newtonsoft.Json.JsonProperty("VatCommonInvoice")]
         public VatInvoiceInfo VatCommonInvoice{ get; set; }
 
         /// <summary>
         /// 增值税电子普通发票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VatElectronicCommonInvoice")]
+        [Newtonsoft.Json.JsonProperty("VatElectronicCommonInvoice")]
         public VatInvoiceInfo VatElectronicCommonInvoice{ get; set; }
 
         /// <summary>
         /// 增值税电子专用发票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VatElectronicSpecialInvoice")]
+        [Newtonsoft.Json.JsonProperty("VatElectronicSpecialInvoice")]
         public VatInvoiceInfo VatElectronicSpecialInvoice{ get; set; }
 
         /// <summary>
         /// 区块链电子发票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VatElectronicInvoiceBlockchain")]
+        [Newtonsoft.Json.JsonProperty("VatElectronicInvoiceBlockchain")]
         public VatInvoiceInfo VatElectronicInvoiceBlockchain{ get; set; }
 
         /// <summary>
         /// 增值税电子普通发票(通行费)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VatElectronicInvoiceToll")]
+        [Newtonsoft.Json.JsonProperty("VatElectronicInvoiceToll")]
         public VatInvoiceInfo VatElectronicInvoiceToll{ get; set; }
 
         /// <summary>
         /// 电子发票(专用发票)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VatElectronicSpecialInvoiceFull")]
+        [Newtonsoft.Json.JsonProperty("VatElectronicSpecialInvoiceFull")]
         public VatElectronicInfo VatElectronicSpecialInvoiceFull{ get; set; }
 
         /// <summary>
         /// 电子发票(普通发票)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VatElectronicInvoiceFull")]
+        [Newtonsoft.Json.JsonProperty("VatElectronicInvoiceFull")]
         public VatElectronicInfo VatElectronicInvoiceFull{ get; set; }
 
         /// <summary>
         /// 通用机打发票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MachinePrintedInvoice")]
+        [Newtonsoft.Json.JsonProperty("MachinePrintedInvoice")]
         public MachinePrintedInvoice MachinePrintedInvoice{ get; set; }
 
         /// <summary>
         /// 汽车票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BusInvoice")]
+        [Newtonsoft.Json.JsonProperty("BusInvoice")]
         public BusInvoice BusInvoice{ get; set; }
 
         /// <summary>
         /// 轮船票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShippingInvoice")]
+        [Newtonsoft.Json.JsonProperty("ShippingInvoice")]
         public ShippingInvoice ShippingInvoice{ get; set; }
 
         /// <summary>
         /// 过路过桥费发票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TollInvoice")]
+        [Newtonsoft.Json.JsonProperty("TollInvoice")]
         public TollInvoice TollInvoice{ get; set; }
 
         /// <summary>
         /// 其他发票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OtherInvoice")]
+        [Newtonsoft.Json.JsonProperty("OtherInvoice")]
         public OtherInvoice OtherInvoice{ get; set; }
 
         /// <summary>
         /// 机动车销售统一发票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MotorVehicleSaleInvoice")]
+        [Newtonsoft.Json.JsonProperty("MotorVehicleSaleInvoice")]
         public MotorVehicleSaleInvoice MotorVehicleSaleInvoice{ get; set; }
 
         /// <summary>
         /// 二手车销售统一发票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsedCarPurchaseInvoice")]
+        [Newtonsoft.Json.JsonProperty("UsedCarPurchaseInvoice")]
         public UsedCarPurchaseInvoice UsedCarPurchaseInvoice{ get; set; }
 
         /// <summary>
         /// 增值税普通发票(卷票)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VatInvoiceRoll")]
+        [Newtonsoft.Json.JsonProperty("VatInvoiceRoll")]
         public VatInvoiceRoll VatInvoiceRoll{ get; set; }
 
         /// <summary>
         /// 出租车发票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaxiTicket")]
+        [Newtonsoft.Json.JsonProperty("TaxiTicket")]
         public TaxiTicket TaxiTicket{ get; set; }
 
         /// <summary>
         /// 定额发票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QuotaInvoice")]
+        [Newtonsoft.Json.JsonProperty("QuotaInvoice")]
         public QuotaInvoice QuotaInvoice{ get; set; }
 
         /// <summary>
         /// 机票行程单
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AirTransport")]
+        [Newtonsoft.Json.JsonProperty("AirTransport")]
         public AirTransport AirTransport{ get; set; }
 
         /// <summary>
         /// 非税收入通用票据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NonTaxIncomeGeneralBill")]
+        [Newtonsoft.Json.JsonProperty("NonTaxIncomeGeneralBill")]
         public NonTaxIncomeBill NonTaxIncomeGeneralBill{ get; set; }
 
         /// <summary>
         /// 非税收入一般缴款书(电子)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NonTaxIncomeElectronicBill")]
+        [Newtonsoft.Json.JsonProperty("NonTaxIncomeElectronicBill")]
         public NonTaxIncomeBill NonTaxIncomeElectronicBill{ get; set; }
 
         /// <summary>
         /// 火车票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainTicket")]
+        [Newtonsoft.Json.JsonProperty("TrainTicket")]
         public TrainTicket TrainTicket{ get; set; }
 
         /// <summary>
         /// 医疗门诊收费票据（电子）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MedicalOutpatientInvoice")]
+        [Newtonsoft.Json.JsonProperty("MedicalOutpatientInvoice")]
         public MedicalInvoice MedicalOutpatientInvoice{ get; set; }
 
         /// <summary>
         /// 医疗住院收费票据（电子）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MedicalHospitalizedInvoice")]
+        [Newtonsoft.Json.JsonProperty("MedicalHospitalizedInvoice")]
         public MedicalInvoice MedicalHospitalizedInvoice{ get; set; }
 
         /// <summary>
         /// 增值税销货清单
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VatSalesList")]
+        [Newtonsoft.Json.JsonProperty("VatSalesList")]
         public VatInvoiceInfo VatSalesList{ get; set; }
 
         /// <summary>
         /// 电子发票（火车票）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ElectronicTrainTicketFull")]
+        [Newtonsoft.Json.JsonProperty("ElectronicTrainTicketFull")]
         public ElectronicTrainTicketFull ElectronicTrainTicketFull{ get; set; }
 
         /// <summary>
         /// 电子发票（机票行程单）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ElectronicFlightTicketFull")]
+        [Newtonsoft.Json.JsonProperty("ElectronicFlightTicketFull")]
         public ElectronicFlightTicketFull ElectronicFlightTicketFull{ get; set; }
 
         /// <summary>
         /// 完税凭证
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaxPayment")]
+        [Newtonsoft.Json.JsonProperty("TaxPayment")]
         public TaxPayment TaxPayment{ get; set; }
 
         /// <summary>
         /// 海关缴款
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomsPaymentReceipt")]
+        [Newtonsoft.Json.JsonProperty("CustomsPaymentReceipt")]
         public CustomsPaymentReceipt CustomsPaymentReceipt{ get; set; }
 
         /// <summary>
         /// 银行回单
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BankSlip")]
+        [Newtonsoft.Json.JsonProperty("BankSlip")]
         public BankSlip BankSlip{ get; set; }
 
         /// <summary>
         /// 网约车行程单
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OnlineTaxiItinerary")]
+        [Newtonsoft.Json.JsonProperty("OnlineTaxiItinerary")]
         public OnlineTaxiItinerary OnlineTaxiItinerary{ get; set; }
 
         /// <summary>
         /// 海关进/出口货物报关单
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomsDeclaration")]
+        [Newtonsoft.Json.JsonProperty("CustomsDeclaration")]
         public CustomsDeclaration CustomsDeclaration{ get; set; }
 
         /// <summary>
         /// 海外发票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OverseasInvoice")]
+        [Newtonsoft.Json.JsonProperty("OverseasInvoice")]
         public OverseasInvoice OverseasInvoice{ get; set; }
 
         /// <summary>
         /// 购物小票
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShoppingReceipt")]
+        [Newtonsoft.Json.JsonProperty("ShoppingReceipt")]
         public ShoppingReceipt ShoppingReceipt{ get; set; }
 
         /// <summary>
         /// 销货清单
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SaleInventory")]
+        [Newtonsoft.Json.JsonProperty("SaleInventory")]
         public SaleInventory SaleInventory{ get; set; }
 
         /// <summary>
         /// 机动车销售统一发票（电子）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MotorVehicleSaleInvoiceElectronic")]
+        [Newtonsoft.Json.JsonProperty("MotorVehicleSaleInvoiceElectronic")]
         public MotorVehicleSaleInvoice MotorVehicleSaleInvoiceElectronic{ get; set; }
 
         /// <summary>
         /// 二手车销售统一发票（电子）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsedCarPurchaseInvoiceElectronic")]
+        [Newtonsoft.Json.JsonProperty("UsedCarPurchaseInvoiceElectronic")]
         public UsedCarPurchaseInvoice UsedCarPurchaseInvoiceElectronic{ get; set; }
 
         /// <summary>
         /// 通行费电子票据汇总单
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ElectronicTollSummary")]
+        [Newtonsoft.Json.JsonProperty("ElectronicTollSummary")]
         public ElectronicTollSummary ElectronicTollSummary{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePayTypeResponse : AbstractModel
+    public class DescribePayTypeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// bandwidth_sep：动静分离带宽计费
         /// 日结计费方式切换时，若当日产生消耗，则此字段表示第二天即将生效的计费方式，若未产生消耗，则表示已经生效的计费方式。
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public string PayType{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// month：月结计费
         /// hour：小时结计费
         /// </summary>
-        [JsonProperty("BillingCycle")]
+        [Newtonsoft.Json.JsonProperty("BillingCycle")]
         public string BillingCycle{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// sum：总流量/总请求数，日结或月结模式
         /// max：峰值带宽，日结模式
         /// </summary>
-        [JsonProperty("StatType")]
+        [Newtonsoft.Json.JsonProperty("StatType")]
         public string StatType{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// all：全地区统一计费
         /// multiple：分地区计费
         /// </summary>
-        [JsonProperty("RegionType")]
+        [Newtonsoft.Json.JsonProperty("RegionType")]
         public string RegionType{ get; set; }
 
         /// <summary>
@@ -72,13 +70,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// flux_sep：动静分离流量计费
         /// bandwidth_sep：动静分离带宽计费
         /// </summary>
-        [JsonProperty("CurrentPayType")]
+        [Newtonsoft.Json.JsonProperty("CurrentPayType")]
         public string CurrentPayType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

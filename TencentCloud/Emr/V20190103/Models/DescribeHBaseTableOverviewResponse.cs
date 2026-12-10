@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHBaseTableOverviewResponse : AbstractModel
+    public class DescribeHBaseTableOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 概览数据数组
         /// </summary>
-        [JsonProperty("TableMonitorList")]
+        [Newtonsoft.Json.JsonProperty("TableMonitorList")]
         public OverviewRow[] TableMonitorList{ get; set; }
 
         /// <summary>
         /// 概览数据数组长度
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 表schema信息
         /// </summary>
-        [JsonProperty("SchemaList")]
+        [Newtonsoft.Json.JsonProperty("SchemaList")]
         public TableSchemaItem[] SchemaList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

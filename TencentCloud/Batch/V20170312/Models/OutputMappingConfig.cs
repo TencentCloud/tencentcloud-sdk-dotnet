@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputMappingConfig : AbstractModel
+    public class OutputMappingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储类型，仅支持COS
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// 并行worker数量
         /// </summary>
-        [JsonProperty("WorkerNum")]
+        [Newtonsoft.Json.JsonProperty("WorkerNum")]
         public long? WorkerNum{ get; set; }
 
         /// <summary>
         /// worker分块大小，单位MB
         /// </summary>
-        [JsonProperty("WorkerPartSize")]
+        [Newtonsoft.Json.JsonProperty("WorkerPartSize")]
         public long? WorkerPartSize{ get; set; }
 
 

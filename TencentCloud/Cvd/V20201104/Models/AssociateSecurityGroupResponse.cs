@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateSecurityGroupResponse : AbstractModel
+    public class AssociateSecurityGroupResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关联成功的桌面列表
         /// </summary>
-        [JsonProperty("SuccessSet")]
+        [Newtonsoft.Json.JsonProperty("SuccessSet")]
         public string[] SuccessSet{ get; set; }
 
         /// <summary>
         /// 关联失败的桌面列表
         /// </summary>
-        [JsonProperty("FailureSet")]
+        [Newtonsoft.Json.JsonProperty("FailureSet")]
         public string[] FailureSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

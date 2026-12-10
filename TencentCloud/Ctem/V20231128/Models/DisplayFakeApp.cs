@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayFakeApp : AbstractModel
+    public class DisplayFakeApp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主键ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 公共字段
         /// </summary>
-        [JsonProperty("DisplayToolCommon")]
+        [Newtonsoft.Json.JsonProperty("DisplayToolCommon")]
         public DisplayToolCommon DisplayToolCommon{ get; set; }
 
         /// <summary>
         /// 仿冒应用名称
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 仿冒应用包名称
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 下载链接
         /// </summary>
-        [JsonProperty("DownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("DownloadUrl")]
         public string DownloadUrl{ get; set; }
 
         /// <summary>
         /// 处置状态：0-待处理 1-处理中 2-已处理
         /// </summary>
-        [JsonProperty("HandlingStatus")]
+        [Newtonsoft.Json.JsonProperty("HandlingStatus")]
         public long? HandlingStatus{ get; set; }
 
         /// <summary>
         /// 关停状态：0-(默认状态) 1-关停审核中 2-已拦截 3-已拒绝 4-下线流程中 5-已下线 6-下线失败
         /// </summary>
-        [JsonProperty("ShutdownStatus")]
+        [Newtonsoft.Json.JsonProperty("ShutdownStatus")]
         public long? ShutdownStatus{ get; set; }
 
         /// <summary>
         /// 关停时间
         /// </summary>
-        [JsonProperty("ShutdownTime")]
+        [Newtonsoft.Json.JsonProperty("ShutdownTime")]
         public string ShutdownTime{ get; set; }
 
 

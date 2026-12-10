@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRocketMQVipInstanceRequest : AbstractModel
+    public class DeleteRocketMQVipInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例的集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

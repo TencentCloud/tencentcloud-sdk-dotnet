@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocToVideoCosInfo : AbstractModel
+    public class DocToVideoCosInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>cos桶地域</p>
         /// </summary>
-        [JsonProperty("CosBucketRegion")]
+        [Newtonsoft.Json.JsonProperty("CosBucketRegion")]
         public string CosBucketRegion{ get; set; }
 
         /// <summary>
         /// <p>cos桶名称</p>
         /// </summary>
-        [JsonProperty("CosBucketName")]
+        [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
         /// <p>cos桶路径</p>
         /// </summary>
-        [JsonProperty("CosBucketPath")]
+        [Newtonsoft.Json.JsonProperty("CosBucketPath")]
         public string CosBucketPath{ get; set; }
 
 

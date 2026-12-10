@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelBillUsageDetail : AbstractModel
+    public class ChannelBillUsageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同流程ID，为32位字符串。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 合同经办人名称
         /// 如果有多个经办人用分号隔开。
         /// </summary>
-        [JsonProperty("OperatorName")]
+        [Newtonsoft.Json.JsonProperty("OperatorName")]
         public string OperatorName{ get; set; }
 
         /// <summary>
         /// 发起方组织机构名称
         /// </summary>
-        [JsonProperty("CreateOrganizationName")]
+        [Newtonsoft.Json.JsonProperty("CreateOrganizationName")]
         public string CreateOrganizationName{ get; set; }
 
         /// <summary>
         /// 合同流程的名称。
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li>**EXCEPTION**: 合同异常</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("FlowStatus")]
+        [Newtonsoft.Json.JsonProperty("FlowStatus")]
         public string FlowStatus{ get; set; }
 
         /// <summary>
@@ -86,26 +84,26 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li>**AuthService**: 企业工商信息查询</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("QuotaType")]
+        [Newtonsoft.Json.JsonProperty("QuotaType")]
         public string QuotaType{ get; set; }
 
         /// <summary>
         /// 合同使用量
         /// 注: `如果消耗类型是撤销返还，此值为负值代表返还的合同数量`
         /// </summary>
-        [JsonProperty("UseCount")]
+        [Newtonsoft.Json.JsonProperty("UseCount")]
         public long? UseCount{ get; set; }
 
         /// <summary>
         /// 消耗的时间戳，格式为Unix标准时间戳（秒）。
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public long? CostTime{ get; set; }
 
         /// <summary>
         /// 消耗的套餐名称
         /// </summary>
-        [JsonProperty("QuotaName")]
+        [Newtonsoft.Json.JsonProperty("QuotaName")]
         public string QuotaName{ get; set; }
 
         /// <summary>
@@ -113,13 +111,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// **1**.扣费 
         /// **2**.撤销返还
         /// </summary>
-        [JsonProperty("CostType")]
+        [Newtonsoft.Json.JsonProperty("CostType")]
         public long? CostType{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

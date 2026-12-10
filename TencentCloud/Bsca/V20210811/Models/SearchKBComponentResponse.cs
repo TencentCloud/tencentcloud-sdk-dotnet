@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchKBComponentResponse : AbstractModel
+    public class SearchKBComponentResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 满足搜索条件的组件列表
         /// </summary>
-        [JsonProperty("ComponentList")]
+        [Newtonsoft.Json.JsonProperty("ComponentList")]
         public Component[] ComponentList{ get; set; }
 
         /// <summary>
         /// 满足搜索条件的总个数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

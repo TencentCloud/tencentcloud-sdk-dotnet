@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRoleConfigurationApplyScopeRequest : AbstractModel
+    public class DeleteRoleConfigurationApplyScopeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>空间ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>权限配置 ID 列表</p>
         /// </summary>
-        [JsonProperty("RoleConfigurationIds")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationIds")]
         public string[] RoleConfigurationIds{ get; set; }
 
         /// <summary>
         /// <p>目标账号 UIN</p>
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public long? TargetUin{ get; set; }
 
         /// <summary>
         /// <p>身份 ID</p>
         /// </summary>
-        [JsonProperty("PrincipalId")]
+        [Newtonsoft.Json.JsonProperty("PrincipalId")]
         public string PrincipalId{ get; set; }
 
         /// <summary>
         /// <p>身份类型</p><p>枚举值：</p><ul><li>User： 用户</li><li>Group： 用户组</li></ul>
         /// </summary>
-        [JsonProperty("PrincipalType")]
+        [Newtonsoft.Json.JsonProperty("PrincipalType")]
         public string PrincipalType{ get; set; }
 
 

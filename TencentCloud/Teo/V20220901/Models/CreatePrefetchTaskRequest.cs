@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePrefetchTaskRequest : AbstractModel
+    public class CreatePrefetchTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// 若您希望快速提交不同站点下的 Targets Url，可以将其填写为 *，但前提是调用该 API 的账号必须具备主账号下全部站点资源的权限。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// http://www.example.com/example.txt。
         /// 注意：提交任务数受计费套餐配额限制，请查看 [EO计费套餐](https://cloud.tencent.com/document/product/1552/77380)。
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public string[] Targets{ get; set; }
 
         /// <summary>
@@ -49,20 +47,20 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 说明：
         /// 该参数为白名单功能，如有需要，请联系腾讯云工程师处理。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 是否对url进行encode，若内容含有非 ASCII 字符集的字符，请开启此开关进行编码转换（编码规则遵循 RFC3986）。
         /// </summary>
-        [JsonProperty("EncodeUrl")]
+        [Newtonsoft.Json.JsonProperty("EncodeUrl")]
         [System.Obsolete]
         public bool? EncodeUrl{ get; set; }
 
         /// <summary>
         /// 若需要携带 HTTP 头部信息预热，可入参该参数，否则放空即可。
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public Header[] Headers{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 说明：
         /// 该参数为白名单功能，如有需要，请联系腾讯云工程师处理。
         /// </summary>
-        [JsonProperty("PrefetchMediaSegments")]
+        [Newtonsoft.Json.JsonProperty("PrefetchMediaSegments")]
         public string PrefetchMediaSegments{ get; set; }
 
 

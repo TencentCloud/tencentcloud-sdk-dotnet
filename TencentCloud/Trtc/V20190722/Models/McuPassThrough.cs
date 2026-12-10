@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuPassThrough : AbstractModel
+    public class McuPassThrough : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 透传SEI的payload内容。
         /// </summary>
-        [JsonProperty("PayloadContent")]
+        [Newtonsoft.Json.JsonProperty("PayloadContent")]
         public string PayloadContent{ get; set; }
 
         /// <summary>
         /// SEI消息的PayloadType，取值范围5、100-254（244除外，244为我们内部自定义的时间戳SEI）。
         /// 注：部分播放器可能不支持PayloadType为5带PayloadUuid的标准类型，建议优先使用其他PayloadType。
         /// </summary>
-        [JsonProperty("PayloadType")]
+        [Newtonsoft.Json.JsonProperty("PayloadType")]
         public ulong? PayloadType{ get; set; }
 
         /// <summary>
         /// PayloadType为5，PayloadUuid必须填写。PayloadType不是5时，不需要填写，填写会被后台忽略。该值必须是32长度的十六进制。
         /// </summary>
-        [JsonProperty("PayloadUuid")]
+        [Newtonsoft.Json.JsonProperty("PayloadUuid")]
         public string PayloadUuid{ get; set; }
 
         /// <summary>
         /// SEI发送间隔，单位毫秒，默认值为1000。
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// 取值范围[0,1]，填1：发送关键帧时会确保带SEI；填0：发送关键帧时不确保带SEI。默认值为0。
         /// </summary>
-        [JsonProperty("FollowIdr")]
+        [Newtonsoft.Json.JsonProperty("FollowIdr")]
         public ulong? FollowIdr{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserInfo : AbstractModel
+    public class UserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号名。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 账号权限详情。
         /// </summary>
-        [JsonProperty("AuthRole")]
+        [Newtonsoft.Json.JsonProperty("AuthRole")]
         public Auth[] AuthRole{ get; set; }
 
         /// <summary>
         /// 账号创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 账号更新时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 备注信息。
         /// </summary>
-        [JsonProperty("UserDesc")]
+        [Newtonsoft.Json.JsonProperty("UserDesc")]
         public string UserDesc{ get; set; }
 
         /// <summary>
         /// 控制台密码更新时间
         /// </summary>
-        [JsonProperty("ConsolePassUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("ConsolePassUpdateTime")]
         public string ConsolePassUpdateTime{ get; set; }
 
 

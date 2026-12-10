@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteStreamLinkOutputRequest : AbstractModel
+    public class DeleteStreamLinkOutputRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流Id。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 输出Id。
         /// </summary>
-        [JsonProperty("OutputId")]
+        [Newtonsoft.Json.JsonProperty("OutputId")]
         public string OutputId{ get; set; }
 
 

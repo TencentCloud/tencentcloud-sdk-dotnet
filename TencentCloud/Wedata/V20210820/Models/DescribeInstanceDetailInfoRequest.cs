@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceDetailInfoRequest : AbstractModel
+    public class DescribeInstanceDetailInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 实例数据时间
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 实例的第几次执行
         /// </summary>
-        [JsonProperty("LifeRound")]
+        [Newtonsoft.Json.JsonProperty("LifeRound")]
         public long? LifeRound{ get; set; }
 
         /// <summary>
         /// 生命周期查询起始index
         /// </summary>
-        [JsonProperty("LifeRoundStartIndex")]
+        [Newtonsoft.Json.JsonProperty("LifeRoundStartIndex")]
         public long? LifeRoundStartIndex{ get; set; }
 
         /// <summary>
         /// 生命周期查询批次数量
         /// </summary>
-        [JsonProperty("LifeRoundSize")]
+        [Newtonsoft.Json.JsonProperty("LifeRoundSize")]
         public long? LifeRoundSize{ get; set; }
 
         /// <summary>
         /// 生命周期总数，可省略
         /// </summary>
-        [JsonProperty("TotalLifeRound")]
+        [Newtonsoft.Json.JsonProperty("TotalLifeRound")]
         public string TotalLifeRound{ get; set; }
 
         /// <summary>
         /// 动态加载日志标识
         /// </summary>
-        [JsonProperty("Dynamic")]
+        [Newtonsoft.Json.JsonProperty("Dynamic")]
         public bool? Dynamic{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChemicalProductInfoManufacturer : AbstractModel
+    public class ChemicalProductInfoManufacturer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 企业名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 生产地址
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 邮政编码
         /// </summary>
-        [JsonProperty("PostalCode")]
+        [Newtonsoft.Json.JsonProperty("PostalCode")]
         public string PostalCode{ get; set; }
 
         /// <summary>
         /// 电话，包含区号
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 传真，包含区号
         /// </summary>
-        [JsonProperty("Fax")]
+        [Newtonsoft.Json.JsonProperty("Fax")]
         public string Fax{ get; set; }
 
         /// <summary>
         /// 网址，如无则不填写
         /// </summary>
-        [JsonProperty("Website")]
+        [Newtonsoft.Json.JsonProperty("Website")]
         public string Website{ get; set; }
 
 

@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCaptchaAppIdInfoResponse : AbstractModel
+    public class DescribeCaptchaAppIdInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 界面风格
         /// </summary>
-        [JsonProperty("SchemeColor")]
+        [Newtonsoft.Json.JsonProperty("SchemeColor")]
         public string SchemeColor{ get; set; }
 
         /// <summary>
         /// 语言
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public long? Language{ get; set; }
 
         /// <summary>
         /// 场景
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public long? SceneType{ get; set; }
 
         /// <summary>
         /// 防控风险等级
         /// </summary>
-        [JsonProperty("EvilInterceptGrade")]
+        [Newtonsoft.Json.JsonProperty("EvilInterceptGrade")]
         public long? EvilInterceptGrade{ get; set; }
 
         /// <summary>
         /// 智能验证
         /// </summary>
-        [JsonProperty("SmartVerify")]
+        [Newtonsoft.Json.JsonProperty("SmartVerify")]
         public long? SmartVerify{ get; set; }
 
         /// <summary>
         /// 智能引擎
         /// </summary>
-        [JsonProperty("SmartEngine")]
+        [Newtonsoft.Json.JsonProperty("SmartEngine")]
         public long? SmartEngine{ get; set; }
 
         /// <summary>
         /// 验证码类型
         /// </summary>
-        [JsonProperty("CapType")]
+        [Newtonsoft.Json.JsonProperty("CapType")]
         public long? CapType{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 域名限制
         /// </summary>
-        [JsonProperty("DomainLimit")]
+        [Newtonsoft.Json.JsonProperty("DomainLimit")]
         public string DomainLimit{ get; set; }
 
         /// <summary>
         /// 邮件告警
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MailAlarm")]
+        [Newtonsoft.Json.JsonProperty("MailAlarm")]
         public string[] MailAlarm{ get; set; }
 
         /// <summary>
         /// 流量控制
         /// </summary>
-        [JsonProperty("TrafficThreshold")]
+        [Newtonsoft.Json.JsonProperty("TrafficThreshold")]
         public long? TrafficThreshold{ get; set; }
 
         /// <summary>
         /// 加密key
         /// </summary>
-        [JsonProperty("EncryptKey")]
+        [Newtonsoft.Json.JsonProperty("EncryptKey")]
         public string EncryptKey{ get; set; }
 
         /// <summary>
         /// 是否全屏
         /// </summary>
-        [JsonProperty("TopFullScreen")]
+        [Newtonsoft.Json.JsonProperty("TopFullScreen")]
         public long? TopFullScreen{ get; set; }
 
         /// <summary>
         /// 成功返回0 其它失败
         /// </summary>
-        [JsonProperty("CaptchaCode")]
+        [Newtonsoft.Json.JsonProperty("CaptchaCode")]
         public long? CaptchaCode{ get; set; }
 
         /// <summary>
         /// 返回操作信息
         /// </summary>
-        [JsonProperty("CaptchaMsg")]
+        [Newtonsoft.Json.JsonProperty("CaptchaMsg")]
         public string CaptchaMsg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

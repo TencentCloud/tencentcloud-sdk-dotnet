@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchParameterCreateRemoteDisksRequest : AbstractModel
+    public class SwitchParameterCreateRemoteDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例所在的位置。通过该参数可以指定实例所属可用区、所属项目等属性。</p>
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageDenyRule : AbstractModel
+    public class ImageDenyRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则RuleID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 规则类型 RULE_RISK：风险， RULE_PRIVILEGE：特权
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// 生效的镜像数量
         /// </summary>
-        [JsonProperty("EffectImageCount")]
+        [Newtonsoft.Json.JsonProperty("EffectImageCount")]
         public long? EffectImageCount{ get; set; }
 
         /// <summary>
         /// 是否对全部扫描镜像生效。0:全选镜像，1:自选镜像
         /// </summary>
-        [JsonProperty("IsEffectAllImage")]
+        [Newtonsoft.Json.JsonProperty("IsEffectAllImage")]
         public long? IsEffectAllImage{ get; set; }
 
         /// <summary>
         /// 规则开始生效时间
         /// </summary>
-        [JsonProperty("EffectTime")]
+        [Newtonsoft.Json.JsonProperty("EffectTime")]
         public string EffectTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 操作用户
         /// </summary>
-        [JsonProperty("OperationUin")]
+        [Newtonsoft.Json.JsonProperty("OperationUin")]
         public string OperationUin{ get; set; }
 
         /// <summary>
         /// 启用状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 生效状态 IN_THE_TEST ：观察中，IN_EFFECT：生效中
         /// </summary>
-        [JsonProperty("EffectStatus")]
+        [Newtonsoft.Json.JsonProperty("EffectStatus")]
         public string EffectStatus{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
 

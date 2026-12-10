@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUpgradePriceRequest : AbstractModel
+    public class DescribeUpgradePriceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待升级的实例ID。形如：tdsql-ow728lmc，可以通过 DescribeDBInstances 查询实例详情获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 内存大小，单位：GB，可以通过 DescribeDBInstanceSpecs
         ///  查询实例规格获得。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 存储空间大小，单位：GB，可以通过 DescribeDBInstanceSpecs
         ///  查询实例规格获得不同内存大小对应的磁盘规格下限和上限。
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// 新节点数，传0表示节点数不变
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Mariadb.V20170312.Models
         /// * pent：分
         /// * microPent：微分
         /// </summary>
-        [JsonProperty("AmountUnit")]
+        [Newtonsoft.Json.JsonProperty("AmountUnit")]
         public string AmountUnit{ get; set; }
 
 

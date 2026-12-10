@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Asw.V20200722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlowServiceDetailRequest : AbstractModel
+    public class DescribeFlowServiceDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态机所属服务资源名
         /// </summary>
-        [JsonProperty("FlowServiceResource")]
+        [Newtonsoft.Json.JsonProperty("FlowServiceResource")]
         public string FlowServiceResource{ get; set; }
 
 

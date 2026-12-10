@@ -17,24 +17,34 @@
 
 namespace TencentCloud.Svp.V20240125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SavingPlanCoverageRate : AbstractModel
+    public class SavingPlanCoverageRate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM
+        /// <p>聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM</p>
         /// </summary>
-        [JsonProperty("DatePoint")]
+        [Newtonsoft.Json.JsonProperty("DatePoint")]
         public string DatePoint{ get; set; }
 
         /// <summary>
-        /// 覆盖率结果，取值[0, 100]
+        /// <p>覆盖率结果，取值[0, 100]</p>
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public float? Rate{ get; set; }
+
+        /// <summary>
+        /// <p>节省计划覆盖金额（即节省计划支付金额）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SpCoveredAmount")]
+        public float? SpCoveredAmount{ get; set; }
+
+        /// <summary>
+        /// <p>节省计划未覆盖金额（即优惠后总价）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SpUncoveredAmount")]
+        public float? SpUncoveredAmount{ get; set; }
 
 
         /// <summary>
@@ -44,6 +54,8 @@ namespace TencentCloud.Svp.V20240125.Models
         {
             this.SetParamSimple(map, prefix + "DatePoint", this.DatePoint);
             this.SetParamSimple(map, prefix + "Rate", this.Rate);
+            this.SetParamSimple(map, prefix + "SpCoveredAmount", this.SpCoveredAmount);
+            this.SetParamSimple(map, prefix + "SpUncoveredAmount", this.SpUncoveredAmount);
         }
     }
 }

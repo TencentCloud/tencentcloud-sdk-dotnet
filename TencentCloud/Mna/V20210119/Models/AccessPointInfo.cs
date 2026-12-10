@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessPointInfo : AbstractModel
+    public class AccessPointInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>接入点运营商。</p>
         /// </summary>
-        [JsonProperty("Vendor")]
+        [Newtonsoft.Json.JsonProperty("Vendor")]
         public string Vendor{ get; set; }
 
         /// <summary>
         /// <p>接入点地址。</p>
         /// </summary>
-        [JsonProperty("PublicAddr")]
+        [Newtonsoft.Json.JsonProperty("PublicAddr")]
         public string PublicAddr{ get; set; }
 
         /// <summary>
         /// <p>接入点地域。</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>接入点大区。</p>
         /// </summary>
-        [JsonProperty("BigArea")]
+        [Newtonsoft.Json.JsonProperty("BigArea")]
         public string BigArea{ get; set; }
 
         /// <summary>
         /// <p>接入点是否可用。</p><p>枚举值：</p><ul><li>true： 接入点可用</li><li>false： 接入点不可用</li></ul>
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public bool? Available{ get; set; }
 
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("GwGroupId")]
+        [Newtonsoft.Json.JsonProperty("GwGroupId")]
         public string GwGroupId{ get; set; }
 
 

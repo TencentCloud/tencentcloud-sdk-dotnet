@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumerLabelRouteItem : AbstractModel
+    public class ConsumerLabelRouteItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Topic 名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// <p>匹配条件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MatchCondition")]
+        [Newtonsoft.Json.JsonProperty("MatchCondition")]
         public string MatchCondition{ get; set; }
 
         /// <summary>
         /// <p>目标消费组灰度标签名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetConsumerLabel")]
+        [Newtonsoft.Json.JsonProperty("TargetConsumerLabel")]
         public string TargetConsumerLabel{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBanStatusResponse : AbstractModel
+    public class DescribeBanStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>(已废弃) 阻断开关状态: 0 -- 关闭  1 -- 高级阻断 2 -- 基础阻断(只阻断情报库黑ip)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>是否弹窗提示信息 false: 关闭，true: 开启</p>
         /// </summary>
-        [JsonProperty("ShowTips")]
+        [Newtonsoft.Json.JsonProperty("ShowTips")]
         public bool? ShowTips{ get; set; }
 
         /// <summary>
         /// <p>是否开启智能过白模式</p>
         /// </summary>
-        [JsonProperty("OpenSmartMode")]
+        [Newtonsoft.Json.JsonProperty("OpenSmartMode")]
         public bool? OpenSmartMode{ get; set; }
 
         /// <summary>
         /// <p>是否开启情报IP阻断</p>
         /// </summary>
-        [JsonProperty("BanBlackIp")]
+        [Newtonsoft.Json.JsonProperty("BanBlackIp")]
         public bool? BanBlackIp{ get; set; }
 
         /// <summary>
         /// <p>是否开启漏洞IP阻断</p>
         /// </summary>
-        [JsonProperty("BanVulIp")]
+        [Newtonsoft.Json.JsonProperty("BanVulIp")]
         public bool? BanVulIp{ get; set; }
 
         /// <summary>
         /// <p>是否开启规则阻断</p>
         /// </summary>
-        [JsonProperty("BanByRule")]
+        [Newtonsoft.Json.JsonProperty("BanByRule")]
         public bool? BanByRule{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelResponseVO : AbstractModel
+    public class DescribeModelResponseVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>腾讯云AppID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>腾讯云Uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>模型ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>模型提供商</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>模型名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>凭据ID</p>
         /// </summary>
-        [JsonProperty("CredentialID")]
+        [Newtonsoft.Json.JsonProperty("CredentialID")]
         public string CredentialID{ get; set; }
 
         /// <summary>
         /// <p>凭据名称</p>
         /// </summary>
-        [JsonProperty("CredentialName")]
+        [Newtonsoft.Json.JsonProperty("CredentialName")]
         public string CredentialName{ get; set; }
 
         /// <summary>
         /// <p>http协议类型</p>
         /// </summary>
-        [JsonProperty("HttpProtocolType")]
+        [Newtonsoft.Json.JsonProperty("HttpProtocolType")]
         public string HttpProtocolType{ get; set; }
 
         /// <summary>
         /// <p>https时，是否校验目标证书</p>
         /// </summary>
-        [JsonProperty("CheckTargetCertsError")]
+        [Newtonsoft.Json.JsonProperty("CheckTargetCertsError")]
         public bool? CheckTargetCertsError{ get; set; }
 
         /// <summary>
         /// <p>http协议版本：1.1/2.0</p>
         /// </summary>
-        [JsonProperty("HttpProtocolVersion")]
+        [Newtonsoft.Json.JsonProperty("HttpProtocolVersion")]
         public string HttpProtocolVersion{ get; set; }
 
         /// <summary>
         /// <p>目标路径</p>
         /// </summary>
-        [JsonProperty("TargetPath")]
+        [Newtonsoft.Json.JsonProperty("TargetPath")]
         public string TargetPath{ get; set; }
 
         /// <summary>
         /// <p>目标器列表</p>
         /// </summary>
-        [JsonProperty("TargetHosts")]
+        [Newtonsoft.Json.JsonProperty("TargetHosts")]
         public TargetHostDTO[] TargetHosts{ get; set; }
 
         /// <summary>
         /// <p>被模型服务使用的个数</p>
         /// </summary>
-        [JsonProperty("ModelServiceCount")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceCount")]
         public long? ModelServiceCount{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>最后修改时间</p>
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public string LastUpdateTime{ get; set; }
 
         /// <summary>
         /// <p>model ID</p>
         /// </summary>
-        [JsonProperty("ModelID")]
+        [Newtonsoft.Json.JsonProperty("ModelID")]
         public string ModelID{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDataSourceRequest : AbstractModel
+    public class CreateDataSourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源名称，在相同SpaceName下，数据源名称不能为空
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 数据源类别：绑定引擎、绑定数据库
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 数据源类型:枚举值
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 归属项目ID
         /// </summary>
-        [JsonProperty("OwnerProjectId")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectId")]
         public string OwnerProjectId{ get; set; }
 
         /// <summary>
         /// 归属项目Name
         /// </summary>
-        [JsonProperty("OwnerProjectName")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectName")]
         public string OwnerProjectName{ get; set; }
 
         /// <summary>
         /// 归属项目Name中文
         /// </summary>
-        [JsonProperty("OwnerProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectIdent")]
         public string OwnerProjectIdent{ get; set; }
 
         /// <summary>
         /// 业务侧数据源的配置信息扩展
         /// </summary>
-        [JsonProperty("BizParams")]
+        [Newtonsoft.Json.JsonProperty("BizParams")]
         public string BizParams{ get; set; }
 
         /// <summary>
         /// 数据源的配置信息，以JSON KV存储，根据每个数据源类型不同，而KV存储信息不同
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
         /// <summary>
         /// 数据源描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 数据源展示名，为了可视化查看
         /// </summary>
-        [JsonProperty("Display")]
+        [Newtonsoft.Json.JsonProperty("Display")]
         public string Display{ get; set; }
 
         /// <summary>
         /// 若数据源列表为绑定数据库，则为db名称
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 数据源引擎的实例ID，如CDB实例ID
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public string Instance{ get; set; }
 
         /// <summary>
         /// 数据源数据源的可见性，1为可见、0为不可见。默认为1
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 数据源所属的业务空间名称
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 是否采集
         /// </summary>
-        [JsonProperty("Collect")]
+        [Newtonsoft.Json.JsonProperty("Collect")]
         public string Collect{ get; set; }
 
         /// <summary>
         /// cos桶信息
         /// </summary>
-        [JsonProperty("COSBucket")]
+        [Newtonsoft.Json.JsonProperty("COSBucket")]
         public string COSBucket{ get; set; }
 
         /// <summary>
         /// cos region
         /// </summary>
-        [JsonProperty("COSRegion")]
+        [Newtonsoft.Json.JsonProperty("COSRegion")]
         public string COSRegion{ get; set; }
 
         /// <summary>
         /// 连接测试结果
         /// </summary>
-        [JsonProperty("ConnectResult")]
+        [Newtonsoft.Json.JsonProperty("ConnectResult")]
         public string ConnectResult{ get; set; }
 
         /// <summary>
         /// 开发环境数据源配置
         /// </summary>
-        [JsonProperty("DevelopmentParams")]
+        [Newtonsoft.Json.JsonProperty("DevelopmentParams")]
         public string DevelopmentParams{ get; set; }
 
         /// <summary>
         /// 新建数据源的项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

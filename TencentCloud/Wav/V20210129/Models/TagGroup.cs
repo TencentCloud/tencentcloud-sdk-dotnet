@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagGroup : AbstractModel
+    public class TagGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企微标签组id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 标签组业务id
         /// </summary>
-        [JsonProperty("BizGroupId")]
+        [Newtonsoft.Json.JsonProperty("BizGroupId")]
         public string BizGroupId{ get; set; }
 
         /// <summary>
         /// 企微标签组名称，不能超过15个字符
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 标签组次序值。sort值大的排序靠前。有效的值范围是[0, 2^32)
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public ulong? Sort{ get; set; }
 
         /// <summary>
         /// 标签组创建时间,单位为秒
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 标签组内的标签列表, 上限为20
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagDetailInfo[] Tags{ get; set; }
 
 

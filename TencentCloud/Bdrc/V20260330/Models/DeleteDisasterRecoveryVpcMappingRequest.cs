@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDisasterRecoveryVpcMappingRequest : AbstractModel
+    public class DeleteDisasterRecoveryVpcMappingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除容灾vpc映射主键id列表
         /// </summary>
-        [JsonProperty("VpcMappingIds")]
+        [Newtonsoft.Json.JsonProperty("VpcMappingIds")]
         public ulong?[] VpcMappingIds{ get; set; }
 
 

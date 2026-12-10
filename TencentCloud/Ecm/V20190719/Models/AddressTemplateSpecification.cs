@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddressTemplateSpecification : AbstractModel
+    public class AddressTemplateSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP地址ID，例如：eipm-2uw6ujo6。
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
         /// IP地址组ID，例如：eipmg-2uw6ujo6。
         /// </summary>
-        [JsonProperty("AddressGroupId")]
+        [Newtonsoft.Json.JsonProperty("AddressGroupId")]
         public string AddressGroupId{ get; set; }
 
 

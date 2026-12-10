@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceNodesInfoResponse : AbstractModel
+    public class DescribeInstanceNodesInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Be节点
         /// </summary>
-        [JsonProperty("BeNodes")]
+        [Newtonsoft.Json.JsonProperty("BeNodes")]
         public string[] BeNodes{ get; set; }
 
         /// <summary>
         /// Fe节点
         /// </summary>
-        [JsonProperty("FeNodes")]
+        [Newtonsoft.Json.JsonProperty("FeNodes")]
         public string[] FeNodes{ get; set; }
 
         /// <summary>
         /// Fe master节点
         /// </summary>
-        [JsonProperty("FeMaster")]
+        [Newtonsoft.Json.JsonProperty("FeMaster")]
         public string FeMaster{ get; set; }
 
         /// <summary>
         /// Be节点信息
         /// </summary>
-        [JsonProperty("BeNodeInfos")]
+        [Newtonsoft.Json.JsonProperty("BeNodeInfos")]
         public NodeInfo[] BeNodeInfos{ get; set; }
 
         /// <summary>
         /// Fe节点信息
         /// </summary>
-        [JsonProperty("FeNodeInfos")]
+        [Newtonsoft.Json.JsonProperty("FeNodeInfos")]
         public NodeInfo[] FeNodeInfos{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

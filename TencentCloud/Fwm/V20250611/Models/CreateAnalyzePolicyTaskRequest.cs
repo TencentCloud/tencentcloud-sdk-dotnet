@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAnalyzePolicyTaskRequest : AbstractModel
+    public class CreateAnalyzePolicyTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品类型
         /// </summary>
-        [JsonProperty("Products")]
+        [Newtonsoft.Json.JsonProperty("Products")]
         public string[] Products{ get; set; }
 
         /// <summary>
         /// 成员Id 列表
         /// </summary>
-        [JsonProperty("MemberIdSet")]
+        [Newtonsoft.Json.JsonProperty("MemberIdSet")]
         public string[] MemberIdSet{ get; set; }
 
 

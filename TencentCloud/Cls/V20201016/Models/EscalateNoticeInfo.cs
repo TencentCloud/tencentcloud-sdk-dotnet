@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EscalateNoticeInfo : AbstractModel
+    public class EscalateNoticeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警通知模板接收者信息。
         /// </summary>
-        [JsonProperty("NoticeReceivers")]
+        [Newtonsoft.Json.JsonProperty("NoticeReceivers")]
         public NoticeReceiver[] NoticeReceivers{ get; set; }
 
         /// <summary>
         /// 告警通知模板回调信息。
         /// </summary>
-        [JsonProperty("WebCallbacks")]
+        [Newtonsoft.Json.JsonProperty("WebCallbacks")]
         public WebCallback[] WebCallbacks{ get; set; }
 
         /// <summary>
         /// 告警升级开关。`true`：开启告警升级、`false`：关闭告警升级，默认：false
         /// </summary>
-        [JsonProperty("Escalate")]
+        [Newtonsoft.Json.JsonProperty("Escalate")]
         public bool? Escalate{ get; set; }
 
         /// <summary>
         /// 告警升级间隔。单位：分钟，范围`[1，14400]`
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 无人认领且未恢复：告警没有恢复并且没有人认领则升级
         /// - 未恢复：当前告警持续未恢复则升级
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 告警升级后下一个环节的通知渠道配置，最多可配置5个环节。
         /// </summary>
-        [JsonProperty("EscalateNotice")]
+        [Newtonsoft.Json.JsonProperty("EscalateNotice")]
         public EscalateNoticeInfo EscalateNotice{ get; set; }
 
 

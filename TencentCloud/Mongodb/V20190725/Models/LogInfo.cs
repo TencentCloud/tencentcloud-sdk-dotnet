@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogInfo : AbstractModel
+    public class LogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志类别
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogComponent")]
+        [Newtonsoft.Json.JsonProperty("LogComponent")]
         public string LogComponent{ get; set; }
 
         /// <summary>
         /// 日志级别
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogLevel")]
+        [Newtonsoft.Json.JsonProperty("LogLevel")]
         public string LogLevel{ get; set; }
 
         /// <summary>
         /// 日志产生时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogTime")]
+        [Newtonsoft.Json.JsonProperty("LogTime")]
         public string LogTime{ get; set; }
 
         /// <summary>
         /// 日志详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogDetail")]
+        [Newtonsoft.Json.JsonProperty("LogDetail")]
         public string LogDetail{ get; set; }
 
         /// <summary>
         /// 日志连接信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogConnection")]
+        [Newtonsoft.Json.JsonProperty("LogConnection")]
         public string LogConnection{ get; set; }
 
         /// <summary>
         /// 日志id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogId")]
+        [Newtonsoft.Json.JsonProperty("LogId")]
         public string LogId{ get; set; }
 
 

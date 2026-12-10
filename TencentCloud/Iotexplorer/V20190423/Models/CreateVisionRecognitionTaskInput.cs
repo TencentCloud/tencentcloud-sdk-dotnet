@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVisionRecognitionTaskInput : AbstractModel
+    public class CreateVisionRecognitionTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 输入视频 / 图片的 URL
         /// </summary>
-        [JsonProperty("InputURL")]
+        [Newtonsoft.Json.JsonProperty("InputURL")]
         public string InputURL{ get; set; }
 
         /// <summary>
         /// 视频 / 图片文件的 Base64 编码字符串
         /// </summary>
-        [JsonProperty("InputBase64")]
+        [Newtonsoft.Json.JsonProperty("InputBase64")]
         public string InputBase64{ get; set; }
 
         /// <summary>
         /// 通道 ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
         /// <summary>
         /// 自定义事件 ID
         /// </summary>
-        [JsonProperty("CustomId")]
+        [Newtonsoft.Json.JsonProperty("CustomId")]
         public string CustomId{ get; set; }
 
         /// <summary>
         /// 是否保存该事件使其可被搜索
         /// </summary>
-        [JsonProperty("EnableSearch")]
+        [Newtonsoft.Json.JsonProperty("EnableSearch")]
         public bool? EnableSearch{ get; set; }
 
         /// <summary>
         /// 事件起始时间事件起始时间（毫秒级 UNIX 时间戳，若不传则默认为接口调用时间）
         /// </summary>
-        [JsonProperty("StartTimeMs")]
+        [Newtonsoft.Json.JsonProperty("StartTimeMs")]
         public ulong? StartTimeMs{ get; set; }
 
         /// <summary>
         /// 事件结束时间事件起始时间（毫秒级 UNIX 时间戳，若不传则默认为接口调用时间）
         /// </summary>
-        [JsonProperty("EndTimeMs")]
+        [Newtonsoft.Json.JsonProperty("EndTimeMs")]
         public ulong? EndTimeMs{ get; set; }
 
         /// <summary>
         /// 算法配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// 是否自定义设备，为 true 时不检查设备存在性，默认为 false
         /// </summary>
-        [JsonProperty("IsCustomDevice")]
+        [Newtonsoft.Json.JsonProperty("IsCustomDevice")]
         public bool? IsCustomDevice{ get; set; }
 
         /// <summary>
@@ -96,7 +94,7 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `video`：视频（默认值）
         /// - `image`：图片
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
         /// <summary>
@@ -105,13 +103,13 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `minutely`：分钟级（默认值）
         /// - `immediate`：立即
         /// </summary>
-        [JsonProperty("SummaryQOS")]
+        [Newtonsoft.Json.JsonProperty("SummaryQOS")]
         public string SummaryQOS{ get; set; }
 
         /// <summary>
         /// 摘要输出配置
         /// </summary>
-        [JsonProperty("SummaryConfig")]
+        [Newtonsoft.Json.JsonProperty("SummaryConfig")]
         public VisionSummaryConfig SummaryConfig{ get; set; }
 
         /// <summary>
@@ -119,13 +117,13 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `Summary`：视频/图片摘要
         /// - `ObjectDetect`：目标检测
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 目标检测配置
         /// </summary>
-        [JsonProperty("ObjectDetectConfig")]
+        [Newtonsoft.Json.JsonProperty("ObjectDetectConfig")]
         public VisionObjectDetectConfig ObjectDetectConfig{ get; set; }
 
 

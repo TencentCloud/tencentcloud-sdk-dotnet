@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogoParam : AbstractModel
+    public class LogoParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标识图片位于融合结果图中的坐标，将按照坐标对标识图片进行位置和大小的拉伸匹配。
         /// Width、Height <= 2160。
         /// </summary>
-        [JsonProperty("LogoRect")]
+        [Newtonsoft.Json.JsonProperty("LogoRect")]
         public FaceRect LogoRect{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// 专业版：base64 编码后大小不超过10M。
         /// 非专业版：base64 编码后大小不超过5M。
         /// </summary>
-        [JsonProperty("LogoUrl")]
+        [Newtonsoft.Json.JsonProperty("LogoUrl")]
         public string LogoUrl{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// 专业版：base64 编码后大小不超过10M。
         /// 非专业版：base64 编码后大小不超过5M。
         /// </summary>
-        [JsonProperty("LogoImage")]
+        [Newtonsoft.Json.JsonProperty("LogoImage")]
         public string LogoImage{ get; set; }
 
 

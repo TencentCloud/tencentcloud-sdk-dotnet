@@ -17,36 +17,46 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyBizLicenseEnterprise4Request : AbstractModel
+    public class VerifyBizLicenseEnterprise4Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>统一社会信用代码</p>
         /// </summary>
-        [JsonProperty("CreditCode")]
+        [Newtonsoft.Json.JsonProperty("CreditCode")]
         public string CreditCode{ get; set; }
 
         /// <summary>
         /// <p>企业名称</p>
         /// </summary>
-        [JsonProperty("EntName")]
+        [Newtonsoft.Json.JsonProperty("EntName")]
         public string EntName{ get; set; }
 
         /// <summary>
         /// <p>法人代表</p>
         /// </summary>
-        [JsonProperty("LrName")]
+        [Newtonsoft.Json.JsonProperty("LrName")]
         public string LrName{ get; set; }
 
         /// <summary>
         /// <p>注册登记证件号码</p>
         /// </summary>
-        [JsonProperty("IdNum")]
+        [Newtonsoft.Json.JsonProperty("IdNum")]
         public string IdNum{ get; set; }
+
+        /// <summary>
+        /// <p>请求体被加密后的密文（Base64 编码）。支持将 CreditCode、EntName、LrName、IdNum 中任意一个、多个或全部字段组成 JSON 后整包加密。启用加密时，本参数与 Encryption 均必填；已加密字段在外层传 &quot;&quot;，其余字段在外层传明文。不加密时无需传入。 示例值：/9j/cpA8uWgtLjDSY.....HmPx1Lt1A==</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EncryptedBody")]
+        public string EncryptedBody{ get; set; }
+
+        /// <summary>
+        /// <p>敏感数据加密信息，具体结构见左侧链接。对四要素中任意一个、多个或全部字段进行加密时，本参数与 EncryptedBody 均必填；不加密时无需传入。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Encryption")]
+        public Encryption Encryption{ get; set; }
 
 
         /// <summary>
@@ -58,6 +68,8 @@ namespace TencentCloud.Ocr.V20181119.Models
             this.SetParamSimple(map, prefix + "EntName", this.EntName);
             this.SetParamSimple(map, prefix + "LrName", this.LrName);
             this.SetParamSimple(map, prefix + "IdNum", this.IdNum);
+            this.SetParamSimple(map, prefix + "EncryptedBody", this.EncryptedBody);
+            this.SetParamObj(map, prefix + "Encryption.", this.Encryption);
         }
     }
 }

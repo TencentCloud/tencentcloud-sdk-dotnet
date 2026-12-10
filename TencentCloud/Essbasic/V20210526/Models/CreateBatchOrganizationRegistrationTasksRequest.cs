@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBatchOrganizationRegistrationTasksRequest : AbstractModel
+    public class CreateBatchOrganizationRegistrationTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,13 +30,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li>渠道应用标识:  Agent.AppId</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 当前应用下子企业的组织机构注册信息。最多支持查询10子企业。
         /// </summary>
-        [JsonProperty("RegistrationOrganizations")]
+        [Newtonsoft.Json.JsonProperty("RegistrationOrganizations")]
         public RegistrationOrganizationInfo[] RegistrationOrganizations{ get; set; }
 
         /// <summary>
@@ -51,13 +49,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li>**SHORT_H5**：第三方H5跳转到电子签H5短链接, 一般用于贵方H5跳转过来,  打开后进入腾讯电子签H5页面</li></ul>
         /// 
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
         /// 认证链接使用单链接还是多链接模式<ul><li>0 - 多链接(默认)，指批量生成链接， 每一个企业会拥有一个认证链接，然后分别认证</li><li>1 - 单链接 ， 指批量生成链接，然后会将多个链接聚合成一个链接，进行认证</li></ul>p.s.请注意， 如果使用单链接的模式并且认证方式是授权书方式的时候，必须在接口中传递超管授权书。
         /// </summary>
-        [JsonProperty("BatchAuthMethod")]
+        [Newtonsoft.Json.JsonProperty("BatchAuthMethod")]
         public ulong? BatchAuthMethod{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackageConsumeStat : AbstractModel
+    public class PackageConsumeStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云存套餐包id
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// 云存套餐包名称
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 消耗个数
         /// </summary>
-        [JsonProperty("Cnt")]
+        [Newtonsoft.Json.JsonProperty("Cnt")]
         public ulong? Cnt{ get; set; }
 
         /// <summary>
         /// 套餐包单价，单位分
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public long? Price{ get; set; }
 
         /// <summary>
         /// 消耗来源，1预付费
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
 

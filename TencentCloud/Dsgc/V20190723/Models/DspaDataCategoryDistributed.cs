@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaDataCategoryDistributed : AbstractModel
+    public class DspaDataCategoryDistributed : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据分类ID
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public long? CategoryId{ get; set; }
 
         /// <summary>
         /// 数据分类名称
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// 数据分类统计个数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 分类路径
         /// </summary>
-        [JsonProperty("CategoryFullPath")]
+        [Newtonsoft.Json.JsonProperty("CategoryFullPath")]
         public string CategoryFullPath{ get; set; }
 
 

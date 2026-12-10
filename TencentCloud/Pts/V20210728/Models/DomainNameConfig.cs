@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainNameConfig : AbstractModel
+    public class DomainNameConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名绑定配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostAliases")]
+        [Newtonsoft.Json.JsonProperty("HostAliases")]
         public HostAlias[] HostAliases{ get; set; }
 
         /// <summary>
         /// DNS 配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DNSConfig")]
+        [Newtonsoft.Json.JsonProperty("DNSConfig")]
         public DNSConfig DNSConfig{ get; set; }
 
 

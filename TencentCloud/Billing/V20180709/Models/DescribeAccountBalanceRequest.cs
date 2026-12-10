@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountBalanceRequest : AbstractModel
+    public class DescribeAccountBalanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否查询临时额度</p>
         /// </summary>
-        [JsonProperty("TempCredit")]
+        [Newtonsoft.Json.JsonProperty("TempCredit")]
         public bool? TempCredit{ get; set; }
 
 

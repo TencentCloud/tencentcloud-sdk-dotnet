@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableTrialVersionRequest : AbstractModel
+    public class EnableTrialVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID。
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 体验版本名称。
         /// </summary>
-        [JsonProperty("TrialVersion")]
+        [Newtonsoft.Json.JsonProperty("TrialVersion")]
         public string TrialVersion{ get; set; }
 
 

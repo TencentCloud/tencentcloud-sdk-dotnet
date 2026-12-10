@@ -17,179 +17,177 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyQualityRuleRequest : AbstractModel
+    public class ModifyQualityRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 规则类型 1.系统模版, 2.自定义模版, 3.自定义SQL
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 报警触发条件
         /// </summary>
-        [JsonProperty("CompareRule")]
+        [Newtonsoft.Json.JsonProperty("CompareRule")]
         public QualityCompareRule CompareRule{ get; set; }
 
         /// <summary>
         /// 报警触发级别 1.低, 2.中, 3.高
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// 数据表ID
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 规则模板ID，当Type≠3（自定义SQL）时必填
         /// </summary>
-        [JsonProperty("RuleTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateId")]
         public ulong? RuleTemplateId{ get; set; }
 
         /// <summary>
         /// 规则所属质量维度，Type=3（自定义SQL）时必填（1：准确性，2：唯一性，3：完整性，4：一致性，5：及时性，6：有效性）
         /// </summary>
-        [JsonProperty("QualityDim")]
+        [Newtonsoft.Json.JsonProperty("QualityDim")]
         public ulong? QualityDim{ get; set; }
 
         /// <summary>
         /// 规则组ID
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// 源字段详细类型，int、string
         /// </summary>
-        [JsonProperty("SourceObjectDataTypeName")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectDataTypeName")]
         public string SourceObjectDataTypeName{ get; set; }
 
         /// <summary>
         /// 源字段名称
         /// </summary>
-        [JsonProperty("SourceObjectValue")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectValue")]
         public string SourceObjectValue{ get; set; }
 
         /// <summary>
         /// 检测范围，当Type=1(系统模板)时必填。 1.全表 2.条件扫描
         /// </summary>
-        [JsonProperty("ConditionType")]
+        [Newtonsoft.Json.JsonProperty("ConditionType")]
         public ulong? ConditionType{ get; set; }
 
         /// <summary>
         /// 条件扫描WHERE条件表达式，ConditionType=2(条件扫描)时必填
         /// </summary>
-        [JsonProperty("ConditionExpression")]
+        [Newtonsoft.Json.JsonProperty("ConditionExpression")]
         public string ConditionExpression{ get; set; }
 
         /// <summary>
         /// 自定义SQL，Type=3（自定义SQL）时必填
         /// </summary>
-        [JsonProperty("CustomSql")]
+        [Newtonsoft.Json.JsonProperty("CustomSql")]
         public string CustomSql{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 目标库Id
         /// </summary>
-        [JsonProperty("TargetDatabaseId")]
+        [Newtonsoft.Json.JsonProperty("TargetDatabaseId")]
         public string TargetDatabaseId{ get; set; }
 
         /// <summary>
         /// 目标表Id
         /// </summary>
-        [JsonProperty("TargetTableId")]
+        [Newtonsoft.Json.JsonProperty("TargetTableId")]
         public string TargetTableId{ get; set; }
 
         /// <summary>
         /// 目标过滤条件表达式
         /// </summary>
-        [JsonProperty("TargetConditionExpr")]
+        [Newtonsoft.Json.JsonProperty("TargetConditionExpr")]
         public string TargetConditionExpr{ get; set; }
 
         /// <summary>
         /// 源字段与目标字段关联条件on表达式
         /// </summary>
-        [JsonProperty("RelConditionExpr")]
+        [Newtonsoft.Json.JsonProperty("RelConditionExpr")]
         public string RelConditionExpr{ get; set; }
 
         /// <summary>
         /// 自定义模版sql表达式字段替换参数，Type=2时必填
         /// </summary>
-        [JsonProperty("FieldConfig")]
+        [Newtonsoft.Json.JsonProperty("FieldConfig")]
         public QualityRuleFieldConfig FieldConfig{ get; set; }
 
         /// <summary>
         /// 目标字段名称  CITY
         /// </summary>
-        [JsonProperty("TargetObjectValue")]
+        [Newtonsoft.Json.JsonProperty("TargetObjectValue")]
         public string TargetObjectValue{ get; set; }
 
         /// <summary>
         /// 该规则支持的执行引擎列表，Type=3（自定义SQL）时必填，可选值如下：1 - MYSQL2 - HIVE4 - SPARK8 - LIVY16 - DLC32 - GBASE64 - TCHouse-P128 - DORIS256 - TCHouse-D512 - EMR_STARROCKS1024 - TCHouse-X
         /// </summary>
-        [JsonProperty("SourceEngineTypes")]
+        [Newtonsoft.Json.JsonProperty("SourceEngineTypes")]
         public ulong?[] SourceEngineTypes{ get; set; }
 
         /// <summary>
         /// 目标库名
         /// </summary>
-        [JsonProperty("TargetDatabaseName")]
+        [Newtonsoft.Json.JsonProperty("TargetDatabaseName")]
         public string TargetDatabaseName{ get; set; }
 
         /// <summary>
         /// 目标模式名
         /// </summary>
-        [JsonProperty("TargetSchemaName")]
+        [Newtonsoft.Json.JsonProperty("TargetSchemaName")]
         public string TargetSchemaName{ get; set; }
 
         /// <summary>
         /// 目标表名
         /// </summary>
-        [JsonProperty("TargetTableName")]
+        [Newtonsoft.Json.JsonProperty("TargetTableName")]
         public string TargetTableName{ get; set; }
 
         /// <summary>
         /// 数据目录名称，主要用于dlc数据源
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// 目标数据目录名称，主要用于dlc数据源
         /// </summary>
-        [JsonProperty("TargetCatalogName")]
+        [Newtonsoft.Json.JsonProperty("TargetCatalogName")]
         public string TargetCatalogName{ get; set; }
 
 

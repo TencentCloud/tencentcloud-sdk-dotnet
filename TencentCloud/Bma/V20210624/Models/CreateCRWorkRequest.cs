@@ -17,203 +17,201 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCRWorkRequest : AbstractModel
+    public class CreateCRWorkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作品名称
         /// </summary>
-        [JsonProperty("WorkName")]
+        [Newtonsoft.Json.JsonProperty("WorkName")]
         public string WorkName{ get; set; }
 
         /// <summary>
         /// 作品分类
         /// </summary>
-        [JsonProperty("WorkCategory")]
+        [Newtonsoft.Json.JsonProperty("WorkCategory")]
         public string WorkCategory{ get; set; }
 
         /// <summary>
         /// 作品内容类型
         /// </summary>
-        [JsonProperty("WorkType")]
+        [Newtonsoft.Json.JsonProperty("WorkType")]
         public string WorkType{ get; set; }
 
         /// <summary>
         /// 作品标签
         /// </summary>
-        [JsonProperty("WorkSign")]
+        [Newtonsoft.Json.JsonProperty("WorkSign")]
         public string WorkSign{ get; set; }
 
         /// <summary>
         /// 字段已废弃，作品图片
         /// </summary>
-        [JsonProperty("WorkPic")]
+        [Newtonsoft.Json.JsonProperty("WorkPic")]
         public string WorkPic{ get; set; }
 
         /// <summary>
         /// 作品描述
         /// </summary>
-        [JsonProperty("WorkDesc")]
+        [Newtonsoft.Json.JsonProperty("WorkDesc")]
         public string WorkDesc{ get; set; }
 
         /// <summary>
         /// 是否原创：0-否 1-是
         /// </summary>
-        [JsonProperty("IsOriginal")]
+        [Newtonsoft.Json.JsonProperty("IsOriginal")]
         public string IsOriginal{ get; set; }
 
         /// <summary>
         /// 是否发布：0-未发布 1-已发布
         /// </summary>
-        [JsonProperty("IsRelease")]
+        [Newtonsoft.Json.JsonProperty("IsRelease")]
         public string IsRelease{ get; set; }
 
         /// <summary>
         /// 字段已废弃，著作权人ID
         /// </summary>
-        [JsonProperty("ProducerID")]
+        [Newtonsoft.Json.JsonProperty("ProducerID")]
         public long? ProducerID{ get; set; }
 
         /// <summary>
         /// 创作时间
         /// </summary>
-        [JsonProperty("ProduceTime")]
+        [Newtonsoft.Json.JsonProperty("ProduceTime")]
         public string ProduceTime{ get; set; }
 
         /// <summary>
         /// 字段已废弃
         /// </summary>
-        [JsonProperty("SampleContentURL")]
+        [Newtonsoft.Json.JsonProperty("SampleContentURL")]
         public string SampleContentURL{ get; set; }
 
         /// <summary>
         /// 作品下载地址
         /// </summary>
-        [JsonProperty("SampleDownloadURL")]
+        [Newtonsoft.Json.JsonProperty("SampleDownloadURL")]
         public string SampleDownloadURL{ get; set; }
 
         /// <summary>
         /// 作品在线地址
         /// </summary>
-        [JsonProperty("SamplePublicURL")]
+        [Newtonsoft.Json.JsonProperty("SamplePublicURL")]
         public string SamplePublicURL{ get; set; }
 
         /// <summary>
         /// 字段已废弃，授予类型
         /// </summary>
-        [JsonProperty("GrantType")]
+        [Newtonsoft.Json.JsonProperty("GrantType")]
         public string GrantType{ get; set; }
 
         /// <summary>
         /// 是否监测：0-不监测 1-监测
         /// </summary>
-        [JsonProperty("IsMonitor")]
+        [Newtonsoft.Json.JsonProperty("IsMonitor")]
         public string IsMonitor{ get; set; }
 
         /// <summary>
         /// 是否存证：0-不存证  2-存证 注意是2
         /// </summary>
-        [JsonProperty("IsCert")]
+        [Newtonsoft.Json.JsonProperty("IsCert")]
         public string IsCert{ get; set; }
 
         /// <summary>
         /// 存证回调地址
         /// </summary>
-        [JsonProperty("CertUrl")]
+        [Newtonsoft.Json.JsonProperty("CertUrl")]
         public string CertUrl{ get; set; }
 
         /// <summary>
         /// 监测回调地址
         /// </summary>
-        [JsonProperty("MonitorUrl")]
+        [Newtonsoft.Json.JsonProperty("MonitorUrl")]
         public string MonitorUrl{ get; set; }
 
         /// <summary>
         /// 字段已废弃，创作性质
         /// </summary>
-        [JsonProperty("ProduceType")]
+        [Newtonsoft.Json.JsonProperty("ProduceType")]
         public string ProduceType{ get; set; }
 
         /// <summary>
         /// 白名单列表
         /// </summary>
-        [JsonProperty("WhiteLists")]
+        [Newtonsoft.Json.JsonProperty("WhiteLists")]
         public string[] WhiteLists{ get; set; }
 
         /// <summary>
         /// 作品ID，忽略该字段
         /// </summary>
-        [JsonProperty("WorkId")]
+        [Newtonsoft.Json.JsonProperty("WorkId")]
         public long? WorkId{ get; set; }
 
         /// <summary>
         /// 著作权人姓名
         /// </summary>
-        [JsonProperty("ProducerName")]
+        [Newtonsoft.Json.JsonProperty("ProducerName")]
         public string ProducerName{ get; set; }
 
         /// <summary>
         /// 作者，小说类型必填
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 授权书下载地址
         /// </summary>
-        [JsonProperty("Authorization")]
+        [Newtonsoft.Json.JsonProperty("Authorization")]
         public string Authorization{ get; set; }
 
         /// <summary>
         /// 授权书开始时间
         /// </summary>
-        [JsonProperty("AuthorizationStartTime")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationStartTime")]
         public string AuthorizationStartTime{ get; set; }
 
         /// <summary>
         /// 授权书结束时间
         /// </summary>
-        [JsonProperty("AuthorizationEndTime")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationEndTime")]
         public string AuthorizationEndTime{ get; set; }
 
         /// <summary>
         /// 内容格式，支持txt、doc等，表示Content的具体格式
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// 文件内容base64编码，该字段仅在无法提供下载链接时使用
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 监测结束时间
         /// </summary>
-        [JsonProperty("MonitorEndTime")]
+        [Newtonsoft.Json.JsonProperty("MonitorEndTime")]
         public string MonitorEndTime{ get; set; }
 
         /// <summary>
         /// 申请人ID，用于存证和取证
         /// </summary>
-        [JsonProperty("ApplierId")]
+        [Newtonsoft.Json.JsonProperty("ApplierId")]
         public string ApplierId{ get; set; }
 
         /// <summary>
         /// 申请人姓名，用于存证和取证
         /// </summary>
-        [JsonProperty("ApplierName")]
+        [Newtonsoft.Json.JsonProperty("ApplierName")]
         public string ApplierName{ get; set; }
 
         /// <summary>
         /// 是否自动续期
         /// </summary>
-        [JsonProperty("IsAutoRenew")]
+        [Newtonsoft.Json.JsonProperty("IsAutoRenew")]
         public string IsAutoRenew{ get; set; }
 
 

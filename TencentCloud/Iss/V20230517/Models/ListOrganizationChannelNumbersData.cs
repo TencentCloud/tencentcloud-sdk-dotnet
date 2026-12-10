@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListOrganizationChannelNumbersData : AbstractModel
+    public class ListOrganizationChannelNumbersData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组织下通道总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 组织下未添加到计划的通道总数
         /// </summary>
-        [JsonProperty("NotInPlanCount")]
+        [Newtonsoft.Json.JsonProperty("NotInPlanCount")]
         public long? NotInPlanCount{ get; set; }
 
 

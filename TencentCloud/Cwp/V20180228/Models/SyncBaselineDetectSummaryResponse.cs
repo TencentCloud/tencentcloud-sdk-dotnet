@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncBaselineDetectSummaryResponse : AbstractModel
+    public class SyncBaselineDetectSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 处理进度
         /// </summary>
-        [JsonProperty("ProgressRate")]
+        [Newtonsoft.Json.JsonProperty("ProgressRate")]
         public long? ProgressRate{ get; set; }
 
         /// <summary>
         /// 未通过策略总数
         /// </summary>
-        [JsonProperty("NotPassPolicyCount")]
+        [Newtonsoft.Json.JsonProperty("NotPassPolicyCount")]
         public long? NotPassPolicyCount{ get; set; }
 
         /// <summary>
         /// 主机总数
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 1:即将进行首次扫描   0:已经扫描过了
         /// </summary>
-        [JsonProperty("WillFirstScan")]
+        [Newtonsoft.Json.JsonProperty("WillFirstScan")]
         public long? WillFirstScan{ get; set; }
 
         /// <summary>
         /// 正在检测的任务ID
         /// </summary>
-        [JsonProperty("DetectingTaskIds")]
+        [Newtonsoft.Json.JsonProperty("DetectingTaskIds")]
         public long?[] DetectingTaskIds{ get; set; }
 
         /// <summary>
         /// 扫描中剩余时间(分钟)
         /// </summary>
-        [JsonProperty("LeftMins")]
+        [Newtonsoft.Json.JsonProperty("LeftMins")]
         public long? LeftMins{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

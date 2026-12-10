@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowRunBrief : AbstractModel
+    public class WorkflowRunBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作流运行ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
         /// <summary>
         /// 运行开始时间，单位：毫秒时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunStartTime")]
+        [Newtonsoft.Json.JsonProperty("RunStartTime")]
         public string RunStartTime{ get; set; }
 
         /// <summary>
         /// <p>运行状态。CREATE(&quot;初始化&quot;),     QUEUED(&quot;等待中&quot;),     PENDING(&quot;准备中&quot;),     RUNNING(&quot;运行中&quot;),     SKIPPED(&quot;跳过运行&quot;),     SUCCESS(&quot;成功&quot;),     FAILED(&quot;失败&quot;),     TERMINATING(&quot;终止中&quot;),     TERMINATED(&quot;终止&quot;),     CANCELLED(&quot;被手动终止&quot;)等</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunState")]
+        [Newtonsoft.Json.JsonProperty("RunState")]
         public string RunState{ get; set; }
 
         /// <summary>
         /// 运行错误码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorCodeString")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeString")]
         public string ErrorCodeString{ get; set; }
 
 

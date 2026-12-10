@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlowLogsRequest : AbstractModel
+    public class DescribeFlowLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私用网络唯一ID。可通过[DescribeVpcs](https://cloud.tencent.com/document/product/215/15778)接口获取。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 流日志唯一ID。可通过[CreateFlowLog](https://cloud.tencent.com/document/product/215/35015)接口创建。
         /// </summary>
-        [JsonProperty("FlowLogId")]
+        [Newtonsoft.Json.JsonProperty("FlowLogId")]
         public string FlowLogId{ get; set; }
 
         /// <summary>
         /// 流日志实例名称。长度不超过60个字符。
         /// </summary>
-        [JsonProperty("FlowLogName")]
+        [Newtonsoft.Json.JsonProperty("FlowLogName")]
         public string FlowLogName{ get; set; }
 
         /// <summary>
         /// 流日志所属资源类型，VPC（私有网络），SUBNET（子网），NETWORKINTERFACE（网卡），CCN（云联网），NAT（网络地址转化），DCG（专线网关）。
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 资源唯一ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 流日志采集类型，ACCEPT（允许），REJECT（拒绝），ALL（全部）。
         /// </summary>
-        [JsonProperty("TrafficType")]
+        [Newtonsoft.Json.JsonProperty("TrafficType")]
         public string TrafficType{ get; set; }
 
         /// <summary>
         /// 流日志存储ID。
         /// </summary>
-        [JsonProperty("CloudLogId")]
+        [Newtonsoft.Json.JsonProperty("CloudLogId")]
         public string CloudLogId{ get; set; }
 
         /// <summary>
         /// 流日志存储ID状态。SUCCESS（成功），DELETED（删除）
         /// </summary>
-        [JsonProperty("CloudLogState")]
+        [Newtonsoft.Json.JsonProperty("CloudLogState")]
         public string CloudLogState{ get; set; }
 
         /// <summary>
         /// 按某个字段排序,支持字段：flowLogName,createTime，默认按createTime。
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 升序（ASC）还是降序（DESC）,默认：DESC。
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页行数，默认为10。范围1-100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -101,13 +99,13 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>tag-key - String -是否必填：否- （过滤条件）按照标签键进行过滤。</li>
         /// <li>tag:tag-key - String - 是否必填：否 - （过滤条件）按照标签键值对进行过滤。 tag-key使用具体的标签键进行替换。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter Filters{ get; set; }
 
         /// <summary>
         /// 流日志存储ID对应的地域信息。
         /// </summary>
-        [JsonProperty("CloudLogRegion")]
+        [Newtonsoft.Json.JsonProperty("CloudLogRegion")]
         public string CloudLogRegion{ get; set; }
 
 

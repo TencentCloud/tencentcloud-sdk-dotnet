@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EngineSessionImage : AbstractModel
+    public class EngineSessionImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Spark镜像唯一id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SparkImageId")]
+        [Newtonsoft.Json.JsonProperty("SparkImageId")]
         public string SparkImageId{ get; set; }
 
         /// <summary>
         /// Spark镜像版本名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SparkImageVersion")]
+        [Newtonsoft.Json.JsonProperty("SparkImageVersion")]
         public string SparkImageVersion{ get; set; }
 
         /// <summary>
@@ -43,14 +41,14 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SparkImageType")]
+        [Newtonsoft.Json.JsonProperty("SparkImageType")]
         public long? SparkImageType{ get; set; }
 
         /// <summary>
         /// 镜像地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SparkImageTag")]
+        [Newtonsoft.Json.JsonProperty("SparkImageTag")]
         public string SparkImageTag{ get; set; }
 
 

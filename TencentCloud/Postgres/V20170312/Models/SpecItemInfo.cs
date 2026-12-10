@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecItemInfo : AbstractModel
+    public class SpecItemInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规格ID</p>
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
         /// <p>PostgreSQL的版本编号</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>内核编号对应的完整版本名称</p>
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// <p>CPU核数</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// <p>内存大小，单位：MB</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// <p>该规格所支持最大存储容量，单位：GB</p>
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public ulong? MaxStorage{ get; set; }
 
         /// <summary>
         /// <p>该规格所支持最小存储容量，单位：GB</p>
         /// </summary>
-        [JsonProperty("MinStorage")]
+        [Newtonsoft.Json.JsonProperty("MinStorage")]
         public ulong? MinStorage{ get; set; }
 
         /// <summary>
         /// <p>该规格的预估QPS</p>
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public ulong? Qps{ get; set; }
 
         /// <summary>
         /// <p>【该字段废弃】</p>
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public ulong? Pid{ get; set; }
 
         /// <summary>
         /// <p>机器类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>PostgreSQL的主要版本编号</p>
         /// </summary>
-        [JsonProperty("MajorVersion")]
+        [Newtonsoft.Json.JsonProperty("MajorVersion")]
         public string MajorVersion{ get; set; }
 
         /// <summary>
         /// <p>PostgreSQL的内核版本编号</p>
         /// </summary>
-        [JsonProperty("KernelVersion")]
+        [Newtonsoft.Json.JsonProperty("KernelVersion")]
         public string KernelVersion{ get; set; }
 
         /// <summary>
         /// <p>是否支持TDE数据加密功能，0-不支持，1-支持</p>
         /// </summary>
-        [JsonProperty("IsSupportTDE")]
+        [Newtonsoft.Json.JsonProperty("IsSupportTDE")]
         public long? IsSupportTDE{ get; set; }
 
 

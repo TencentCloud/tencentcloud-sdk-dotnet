@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBaselineWeakPasswordRequest : AbstractModel
+    public class DeleteBaselineWeakPasswordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 弱口令Id
         /// </summary>
-        [JsonProperty("PasswordIds")]
+        [Newtonsoft.Json.JsonProperty("PasswordIds")]
         public long?[] PasswordIds{ get; set; }
 
 

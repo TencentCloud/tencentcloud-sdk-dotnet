@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocateIpv6AddressesBandwidthRequest : AbstractModel
+    public class AllocateIpv6AddressesBandwidthRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECM 地域。
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// 需要开通公网访问能力的IPV6地址。
         /// </summary>
-        [JsonProperty("Ipv6Addresses")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Addresses")]
         public string[] Ipv6Addresses{ get; set; }
 
         /// <summary>
         /// 带宽，单位Mbps，默认是1Mbps。
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 网络计费模式，当前支持 BANDWIDTH_PACKAGE。
         /// </summary>
-        [JsonProperty("InternetChargeType")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeType")]
         public string InternetChargeType{ get; set; }
 
 

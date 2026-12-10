@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskDurationInfo : AbstractModel
+    public class TaskDurationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 拉流转推任务的时间点
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 拉流转推任务的时长，单位为分钟
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 拉流转推任务的时长，单位为秒
         /// </summary>
-        [JsonProperty("DurationSecond")]
+        [Newtonsoft.Json.JsonProperty("DurationSecond")]
         public ulong? DurationSecond{ get; set; }
 
 

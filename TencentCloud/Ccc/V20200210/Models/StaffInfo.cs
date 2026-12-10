@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaffInfo : AbstractModel
+    public class StaffInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 座席名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 座席邮箱
         /// </summary>
-        [JsonProperty("Mail")]
+        [Newtonsoft.Json.JsonProperty("Mail")]
         public string Mail{ get; set; }
 
         /// <summary>
         /// 座席电话号码
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 座席昵称
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// 座席工号
         /// </summary>
-        [JsonProperty("StaffNumber")]
+        [Newtonsoft.Json.JsonProperty("StaffNumber")]
         public string StaffNumber{ get; set; }
 
         /// <summary>
         /// 用户角色 ID，一个用户绑定了多个角色时以RoleIdList为准
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         [System.Obsolete]
         public ulong? RoleId{ get; set; }
 
         /// <summary>
         /// 用户角色id列表
         /// </summary>
-        [JsonProperty("RoleIdList")]
+        [Newtonsoft.Json.JsonProperty("RoleIdList")]
         [System.Obsolete]
         public ulong? RoleIdList{ get; set; }
 
         /// <summary>
         /// 用户角色id列表
         /// </summary>
-        [JsonProperty("RoleList")]
+        [Newtonsoft.Json.JsonProperty("RoleList")]
         public ulong?[] RoleList{ get; set; }
 
         /// <summary>
         /// 所属技能组列表
         /// </summary>
-        [JsonProperty("SkillGroupList")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupList")]
         public SkillGroupItem[] SkillGroupList{ get; set; }
 
         /// <summary>
         /// 最后修改时间
         /// </summary>
-        [JsonProperty("LastModifyTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTimestamp")]
         public long? LastModifyTimestamp{ get; set; }
 
         /// <summary>
         /// 座席分机号（1 到 8 打头，4 - 6 位）
         /// </summary>
-        [JsonProperty("ExtensionNumber")]
+        [Newtonsoft.Json.JsonProperty("ExtensionNumber")]
         public string ExtensionNumber{ get; set; }
 
         /// <summary>
         /// 呼叫转移配置
         /// </summary>
-        [JsonProperty("ForwardingConfig")]
+        [Newtonsoft.Json.JsonProperty("ForwardingConfig")]
         public ForwardingConfig ForwardingConfig{ get; set; }
 
 

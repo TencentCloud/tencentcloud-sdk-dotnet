@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabaseTableObject : AbstractModel
+    public class DatabaseTableObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 迁移对象类型 all(全实例)，partial(部分对象)
         /// </summary>
-        [JsonProperty("ObjectMode")]
+        [Newtonsoft.Json.JsonProperty("ObjectMode")]
         public string ObjectMode{ get; set; }
 
         /// <summary>
         /// 迁移对象，当 ObjectMode 为 partial 时，不为空
         /// </summary>
-        [JsonProperty("Databases")]
+        [Newtonsoft.Json.JsonProperty("Databases")]
         public DBItem[] Databases{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Dts.V20211206.Models
         /// > 当前支持高级对象迁移的场景为MySQL、TDSQL-CMySQL、MariaDB、Percona之间的数据迁移。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdvancedObjects")]
+        [Newtonsoft.Json.JsonProperty("AdvancedObjects")]
         public string[] AdvancedObjects{ get; set; }
 
 

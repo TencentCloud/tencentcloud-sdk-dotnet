@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateEventBusRequest : AbstractModel
+    public class UpdateEventBusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>事件集ID</p>
         /// </summary>
-        [JsonProperty("EventBusId")]
+        [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }
 
         /// <summary>
         /// <p>事件集描述，不限字符类型，200字符描述以内</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>事件集名称，只能包含字母、数字、下划线、连字符，以字母开头，以数字或字母结尾，2~60个字符</p>
         /// </summary>
-        [JsonProperty("EventBusName")]
+        [Newtonsoft.Json.JsonProperty("EventBusName")]
         public string EventBusName{ get; set; }
 
         /// <summary>
         /// <p>事件存储时长</p><p>单位：day</p>
         /// </summary>
-        [JsonProperty("SaveDays")]
+        [Newtonsoft.Json.JsonProperty("SaveDays")]
         public long? SaveDays{ get; set; }
 
         /// <summary>
         /// <p>事件存储主题ID</p>
         /// </summary>
-        [JsonProperty("LogTopicId")]
+        [Newtonsoft.Json.JsonProperty("LogTopicId")]
         public string LogTopicId{ get; set; }
 
         /// <summary>
         /// <p>是否开启存储</p>
         /// </summary>
-        [JsonProperty("EnableStore")]
+        [Newtonsoft.Json.JsonProperty("EnableStore")]
         public bool? EnableStore{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlobalDns : AbstractModel
+    public class GlobalDns : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解析记录ID
         /// </summary>
-        [JsonProperty("DnsRecordId")]
+        [Newtonsoft.Json.JsonProperty("DnsRecordId")]
         public ulong? DnsRecordId{ get; set; }
 
         /// <summary>
         /// 域名就近接入地域信息列表
         /// </summary>
-        [JsonProperty("CountryAreaList")]
+        [Newtonsoft.Json.JsonProperty("CountryAreaList")]
         public CountryAreaMap[] CountryAreaList{ get; set; }
 
         /// <summary>
         /// 域名解析对应的通道接入点信息列表
         /// </summary>
-        [JsonProperty("AccessList")]
+        [Newtonsoft.Json.JsonProperty("AccessList")]
         public ProxyAccessInfo[] AccessList{ get; set; }
 
         /// <summary>
         /// 解析状态：1表示运行中，2表示创建中，3表示修改中，4表示删除中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

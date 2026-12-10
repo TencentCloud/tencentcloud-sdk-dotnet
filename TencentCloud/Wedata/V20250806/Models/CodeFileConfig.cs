@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CodeFileConfig : AbstractModel
+    public class CodeFileConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高级运行参数,变量替换，map-json String,String
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
         /// <summary>
         /// notebook kernel session信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotebookSessionInfo")]
+        [Newtonsoft.Json.JsonProperty("NotebookSessionInfo")]
         public NotebookSessionInfo NotebookSessionInfo{ get; set; }
 
 

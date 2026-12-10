@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindEipsToNatGatewayRequest : AbstractModel
+    public class BindEipsToNatGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT网关ID，例如：nat-kdm476mp
         /// </summary>
-        [JsonProperty("NatId")]
+        [Newtonsoft.Json.JsonProperty("NatId")]
         public string NatId{ get; set; }
 
         /// <summary>
         /// 私有网络ID，例如：vpc-kd7d06of
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 已分配的EIP列表；AssignedEips和AutoAllocEipNum至少输入一个
         /// </summary>
-        [JsonProperty("AssignedEips")]
+        [Newtonsoft.Json.JsonProperty("AssignedEips")]
         public string[] AssignedEips{ get; set; }
 
         /// <summary>
         /// 新建EIP数目，系统将会按您的要求生产该数目个数EIP；AssignedEips和AutoAllocEipNum至少输入一个
         /// </summary>
-        [JsonProperty("AutoAllocEipNum")]
+        [Newtonsoft.Json.JsonProperty("AutoAllocEipNum")]
         public ulong? AutoAllocEipNum{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccountUserRequest : AbstractModel
+    public class CreateAccountUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。例如：cmgo-p8vn****。请登录 [MongoDB 控制台](https://console.cloud.tencent.com/mongodb)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 字符范围[1,64]。
         /// - 可输入[A,Z]、[a,z]、[1,9]范围的字符以及下划线“\_”与短划线“-”。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
@@ -43,25 +41,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 字符长度范围[8,32]。
         /// - 至少包含字母、数字和特殊字符（叹号“!”、at"@"、井号“#”、百分号“%”、插入符“^”、星号“\*”、小括号“()”、下划线“\_”）中的两种。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// mongouser 账号对应的密码。mongouser 为系统默认账号，即为创建实例时，设置的密码。
         /// </summary>
-        [JsonProperty("MongoUserPassword")]
+        [Newtonsoft.Json.JsonProperty("MongoUserPassword")]
         public string MongoUserPassword{ get; set; }
 
         /// <summary>
         /// 账号备注信息。
         /// </summary>
-        [JsonProperty("UserDesc")]
+        [Newtonsoft.Json.JsonProperty("UserDesc")]
         public string UserDesc{ get; set; }
 
         /// <summary>
         /// 账号的读写权限信息。
         /// </summary>
-        [JsonProperty("AuthRole")]
+        [Newtonsoft.Json.JsonProperty("AuthRole")]
         public Auth[] AuthRole{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelChargingInfo : AbstractModel
+    public class ModelChargingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计费类型。取值：Uniform（统一计费）、Tiered（阶梯计费）。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 计费名称，阶梯计费时表示区间标识，统一计费为空。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 计费场景，用于区分同一产品不同功能的计费。
         /// </summary>
-        [JsonProperty("Scenario")]
+        [Newtonsoft.Json.JsonProperty("Scenario")]
         public string Scenario{ get; set; }
 
         /// <summary>
         /// 计费条目列表，顺序即前端展示顺序。
         /// </summary>
-        [JsonProperty("ChargingItems")]
+        [Newtonsoft.Json.JsonProperty("ChargingItems")]
         public ModelChargingItem[] ChargingItems{ get; set; }
 
         /// <summary>
         /// 计费单位。取值：TOKEN（词元）、COUNT（次）、CREDIT（积分）、PICTURE（张）。
         /// </summary>
-        [JsonProperty("ChargeUnit")]
+        [Newtonsoft.Json.JsonProperty("ChargeUnit")]
         public string ChargeUnit{ get; set; }
 
         /// <summary>
         /// 计费参考链接。
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
 

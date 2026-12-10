@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendStatusStatisticsRequest : AbstractModel
+    public class SendStatusStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 拉取起始时间，yyyymmddhh 需要拉取的起始时间，精确到小时。
         /// </summary>
-        [JsonProperty("StartDateTime")]
+        [Newtonsoft.Json.JsonProperty("StartDateTime")]
         public ulong? StartDateTime{ get; set; }
 
         /// <summary>
         /// 结束时间，yyyymmddhh 需要拉取的截止时间，精确到小时
         /// 注：EndDataTime 必须大于等于 StartDateTime。
         /// </summary>
-        [JsonProperty("EndDataTime")]
+        [Newtonsoft.Json.JsonProperty("EndDataTime")]
         public ulong? EndDataTime{ get; set; }
 
         /// <summary>
         /// 短信SdkAppid在 [短信控制台](https://console.cloud.tencent.com/smsv2) 添加应用后生成的实际SdkAppid，示例如1400006666。
         /// </summary>
-        [JsonProperty("SmsSdkAppid")]
+        [Newtonsoft.Json.JsonProperty("SmsSdkAppid")]
         public string SmsSdkAppid{ get; set; }
 
         /// <summary>
         /// 最大上限。
         /// 注：目前固定设置为0。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量。
         /// 注：目前固定设置为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

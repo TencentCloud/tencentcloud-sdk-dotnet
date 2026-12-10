@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TalkWebhookAuth : AbstractModel
+    public class TalkWebhookAuth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 鉴权类型：none、hmac、static_headers、bearer
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// HMAC签名密钥，Type=hmac时必填
         /// </summary>
-        [JsonProperty("SignKey")]
+        [Newtonsoft.Json.JsonProperty("SignKey")]
         public string SignKey{ get; set; }
 
         /// <summary>
         /// 静态鉴权请求头，JSON对象字符串，仅允许白名单header名
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public string Headers{ get; set; }
 
         /// <summary>
         /// Bearer Token，Type=bearer时用于生成Authorization请求头
         /// </summary>
-        [JsonProperty("BearerToken")]
+        [Newtonsoft.Json.JsonProperty("BearerToken")]
         public string BearerToken{ get; set; }
 
 

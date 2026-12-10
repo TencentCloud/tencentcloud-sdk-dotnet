@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceCounterData : AbstractModel
+    public class ResourceCounterData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DID总数
         /// </summary>
-        [JsonProperty("DidCnt")]
+        [Newtonsoft.Json.JsonProperty("DidCnt")]
         public ulong? DidCnt{ get; set; }
 
         /// <summary>
         /// VC总数
         /// </summary>
-        [JsonProperty("VCCnt")]
+        [Newtonsoft.Json.JsonProperty("VCCnt")]
         public ulong? VCCnt{ get; set; }
 
         /// <summary>
         /// CPT总数
         /// </summary>
-        [JsonProperty("CPTCnt")]
+        [Newtonsoft.Json.JsonProperty("CPTCnt")]
         public ulong? CPTCnt{ get; set; }
 
         /// <summary>
         ///  VC验证总数 
         /// </summary>
-        [JsonProperty("VerifyCnt")]
+        [Newtonsoft.Json.JsonProperty("VerifyCnt")]
         public ulong? VerifyCnt{ get; set; }
 
         /// <summary>
         /// 权威机构数量
         /// </summary>
-        [JsonProperty("AuthCnt")]
+        [Newtonsoft.Json.JsonProperty("AuthCnt")]
         public ulong? AuthCnt{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnonymousComputeEnv : AbstractModel
+    public class AnonymousComputeEnv : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计算环境管理类型
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// 计算环境具体参数
         /// </summary>
-        [JsonProperty("EnvData")]
+        [Newtonsoft.Json.JsonProperty("EnvData")]
         public EnvData EnvData{ get; set; }
 
         /// <summary>
         /// 数据盘挂载选项
         /// </summary>
-        [JsonProperty("MountDataDisks")]
+        [Newtonsoft.Json.JsonProperty("MountDataDisks")]
         public MountDataDisk[] MountDataDisks{ get; set; }
 
         /// <summary>
         /// agent运行模式，适用于Windows系统
         /// </summary>
-        [JsonProperty("AgentRunningMode")]
+        [Newtonsoft.Json.JsonProperty("AgentRunningMode")]
         public AgentRunningMode AgentRunningMode{ get; set; }
 
 

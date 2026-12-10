@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Filter : AbstractModel
+    public class Filter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源筛选条件
         /// </summary>
-        [JsonProperty("ResourceFields")]
+        [Newtonsoft.Json.JsonProperty("ResourceFields")]
         public ResourceField[] ResourceFields{ get; set; }
 
 

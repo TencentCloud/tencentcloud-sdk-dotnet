@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LowercaseParam : AbstractModel
+    public class LowercaseParam : TencentCloud.Common.AbstractModel
     {
         
 

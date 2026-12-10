@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewInstanceRequest : AbstractModel
+    public class RenewInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 单位：月。
         /// - 取值范围 [1,2,3,4,5,6,7,8,9,10,11,12,24,36]。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// 实例 ID，请登录 [Redis 控制台](https://console.cloud.tencent.com/redis/instance/list)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 当前实例计费模式为按量计费方式，预转换为包年包月而续费，请指定该参数为 <b>prepaid</b>。
         /// - 当前实例计费模式为包年包月方式，可不设置该参数。
         /// </summary>
-        [JsonProperty("ModifyPayMode")]
+        [Newtonsoft.Json.JsonProperty("ModifyPayMode")]
         public string ModifyPayMode{ get; set; }
 
 

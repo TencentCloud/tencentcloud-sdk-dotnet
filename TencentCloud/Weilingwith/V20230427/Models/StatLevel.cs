@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatLevel : AbstractModel
+    public class StatLevel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 汇总数。在线（正常+故障） + 离线
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 正常数
         /// </summary>
-        [JsonProperty("NormalSum")]
+        [Newtonsoft.Json.JsonProperty("NormalSum")]
         public long? NormalSum{ get; set; }
 
         /// <summary>
         /// 离线数
         /// </summary>
-        [JsonProperty("OfflineSum")]
+        [Newtonsoft.Json.JsonProperty("OfflineSum")]
         public long? OfflineSum{ get; set; }
 
         /// <summary>
         /// 故障数
         /// </summary>
-        [JsonProperty("FaultSum")]
+        [Newtonsoft.Json.JsonProperty("FaultSum")]
         public long? FaultSum{ get; set; }
 
         /// <summary>
         /// 空间id
         /// </summary>
-        [JsonProperty("SpaceCode")]
+        [Newtonsoft.Json.JsonProperty("SpaceCode")]
         public string SpaceCode{ get; set; }
 
         /// <summary>
         /// 设备类型统计列表
         /// </summary>
-        [JsonProperty("StatDeviceTypeSet")]
+        [Newtonsoft.Json.JsonProperty("StatDeviceTypeSet")]
         public StatDeviceType[] StatDeviceTypeSet{ get; set; }
 
 

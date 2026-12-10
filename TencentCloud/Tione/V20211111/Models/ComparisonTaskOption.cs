@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComparisonTaskOption : AbstractModel
+    public class ComparisonTaskOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行记录ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 该执行记录所属的逻辑任务ID
         /// </summary>
-        [JsonProperty("MainTaskId")]
+        [Newtonsoft.Json.JsonProperty("MainTaskId")]
         public string MainTaskId{ get; set; }
 
         /// <summary>
         /// 是该 TaskId 中的模型下标，从 0 开始 同一模型在不同 execution 中的下标可以不同，前端必须原样回传，不能跨 execution 复用 与其它接口响应中从 1 开始的 ModelIndex 不是同一口径
         /// </summary>
-        [JsonProperty("ModelIndex")]
+        [Newtonsoft.Json.JsonProperty("ModelIndex")]
         public long? ModelIndex{ get; set; }
 
         /// <summary>
         /// 该执行记录中这个下标对应的模型身份
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public ComparisonModelIdentity Model{ get; set; }
 
         /// <summary>
         /// 评测类别，QUALITY 为效果评测、EFFICIENCY 为性能评测
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 该执行记录使用的评测模板ID
         /// </summary>
-        [JsonProperty("EvaluationTemplateId")]
+        [Newtonsoft.Json.JsonProperty("EvaluationTemplateId")]
         public string EvaluationTemplateId{ get; set; }
 
         /// <summary>
         /// 评测模板名称快照，查不到时为空，由前端退回展示模板ID
         /// </summary>
-        [JsonProperty("EvaluationTemplateName")]
+        [Newtonsoft.Json.JsonProperty("EvaluationTemplateName")]
         public string EvaluationTemplateName{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 执行记录结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 逻辑任务内的执行序号，从 1 开始
         /// </summary>
-        [JsonProperty("ExecutionSeq")]
+        [Newtonsoft.Json.JsonProperty("ExecutionSeq")]
         public long? ExecutionSeq{ get; set; }
 
 

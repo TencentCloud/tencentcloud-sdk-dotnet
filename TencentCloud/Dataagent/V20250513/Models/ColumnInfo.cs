@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ColumnInfo : AbstractModel
+    public class ColumnInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 列类型：int, bigint, double, date, datetime, string，decimal
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 列名称描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 列索引
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// 原始字段名称
         /// </summary>
-        [JsonProperty("OriginalName")]
+        [Newtonsoft.Json.JsonProperty("OriginalName")]
         public string OriginalName{ get; set; }
 
 

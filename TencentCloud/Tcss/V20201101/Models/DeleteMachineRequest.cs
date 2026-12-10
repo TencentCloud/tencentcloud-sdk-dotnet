@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMachineRequest : AbstractModel
+    public class DeleteMachineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户端Uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 超级节点唯一id
         /// </summary>
-        [JsonProperty("NodeUniqueIds")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueIds")]
         public string[] NodeUniqueIds{ get; set; }
 
         /// <summary>
         /// uuid列表
         /// </summary>
-        [JsonProperty("UUIDs")]
+        [Newtonsoft.Json.JsonProperty("UUIDs")]
         public string[] UUIDs{ get; set; }
 
 

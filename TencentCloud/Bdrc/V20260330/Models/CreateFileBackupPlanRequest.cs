@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFileBackupPlanRequest : AbstractModel
+    public class CreateFileBackupPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份策略ID</p>
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// <p>备份库ID</p>
         /// </summary>
-        [JsonProperty("BackupStorageId")]
+        [Newtonsoft.Json.JsonProperty("BackupStorageId")]
         public string BackupStorageId{ get; set; }
 
         /// <summary>
         /// <p>计划名称</p>
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// <p>实例配置列表，1~20 项，此参数必填。</p>
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public ResourcePlan[] Resources{ get; set; }
 
         /// <summary>
         /// <p>资源类型</p><p>枚举值：</p><ul><li>CVM_AGENT： CVM文件备份</li><li>CFS_AGENT： 文件系统备份</li><li>COS_AGENT： COS备份</li></ul><p>默认值：CVM_AGENT</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
 

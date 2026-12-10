@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPodNumRequest : AbstractModel
+    public class ModifyPodNumRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 服务编号
         /// </summary>
-        [JsonProperty("ServiceGroup")]
+        [Newtonsoft.Json.JsonProperty("ServiceGroup")]
         public long? ServiceGroup{ get; set; }
 
         /// <summary>
         /// 角色编号
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public long? ServiceType{ get; set; }
 
         /// <summary>
         /// 期望Pod数量
         /// </summary>
-        [JsonProperty("PodNum")]
+        [Newtonsoft.Json.JsonProperty("PodNum")]
         public long? PodNum{ get; set; }
 
 

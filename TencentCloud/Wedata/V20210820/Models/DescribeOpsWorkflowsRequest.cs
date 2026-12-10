@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOpsWorkflowsRequest : AbstractModel
+    public class DescribeOpsWorkflowsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 任务产品类型名称列表，以 ',' 号分割
         /// </summary>
-        [JsonProperty("ProductNameList")]
+        [Newtonsoft.Json.JsonProperty("ProductNameList")]
         public string ProductNameList{ get; set; }
 
         /// <summary>
         /// 文件id列表，以 ',' 号分割
         /// </summary>
-        [JsonProperty("FolderIdList")]
+        [Newtonsoft.Json.JsonProperty("FolderIdList")]
         public string FolderIdList{ get; set; }
 
         /// <summary>
         /// 工作流id，以 ',' 号分割
         /// </summary>
-        [JsonProperty("WorkFlowIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowIdList")]
         public string WorkFlowIdList{ get; set; }
 
         /// <summary>
         /// 工作流名称列表，以 ',' 号分割
         /// </summary>
-        [JsonProperty("WorkFlowNameList")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowNameList")]
         public string WorkFlowNameList{ get; set; }
 
         /// <summary>
         /// 任务名称列表，以 ',' 号分割
         /// </summary>
-        [JsonProperty("TaskNameList")]
+        [Newtonsoft.Json.JsonProperty("TaskNameList")]
         public string TaskNameList{ get; set; }
 
         /// <summary>
         /// 任务id列表，以 ',' 号分割
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string TaskIdList{ get; set; }
 
         /// <summary>
         /// 状态列表，以 ',' 号分割
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public string StatusList{ get; set; }
 
         /// <summary>
         /// 负责人列表，以 ',' 号分割
         /// </summary>
-        [JsonProperty("InChargeList")]
+        [Newtonsoft.Json.JsonProperty("InChargeList")]
         public string InChargeList{ get; set; }
 
         /// <summary>
         /// 分页页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 排序项
         /// </summary>
-        [JsonProperty("SortItem")]
+        [Newtonsoft.Json.JsonProperty("SortItem")]
         public string SortItem{ get; set; }
 
         /// <summary>
         /// 排序方式，DESC或ASC
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
         /// 项目ID列表，用于多项目工作流筛选
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
         /// 工作流类型列表 多个用英文逗号连接 cycle,manual. 默认只查询 cycle
         /// </summary>
-        [JsonProperty("WorkflowTypeList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowTypeList")]
         public string[] WorkflowTypeList{ get; set; }
 
         /// <summary>
         /// 工作流过滤keyword，支持工作流 id/name 模糊匹配， 多个用|分割
         /// </summary>
-        [JsonProperty("KeyWord")]
+        [Newtonsoft.Json.JsonProperty("KeyWord")]
         public string KeyWord{ get; set; }
 
         /// <summary>
         /// **时区** timeZone, 默认UTC+8
         /// </summary>
-        [JsonProperty("ScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeZone")]
         public string ScheduleTimeZone{ get; set; }
 
         /// <summary>
@@ -131,7 +129,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// true: 过滤无权限的仅返回有权限的工作流列表(默认)
         /// false： 返回所有的工作流列表
         /// </summary>
-        [JsonProperty("CheckPrivilege")]
+        [Newtonsoft.Json.JsonProperty("CheckPrivilege")]
         public bool? CheckPrivilege{ get; set; }
 
 

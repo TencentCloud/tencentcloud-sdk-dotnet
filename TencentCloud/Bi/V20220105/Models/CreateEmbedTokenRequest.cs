@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEmbedTokenRequest : AbstractModel
+    public class CreateEmbedTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分享项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 分享页面id，嵌出看板时此为空值0，ChatBI嵌出时不传
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public ulong? PageId{ get; set; }
 
         /// <summary>
         /// embed表示页面看板嵌出，chatBIEmbed表示ChatBI嵌出
         /// </summary>
-        [JsonProperty("Intention")]
+        [Newtonsoft.Json.JsonProperty("Intention")]
         public string Intention{ get; set; }
 
         /// <summary>
         /// page表示嵌出页面，panel表示嵌出整个看板，ChatBI嵌出时使用project
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// 过期时间。 单位：分钟 最大值：240。即，4小时 默认值：240
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 备用字段
         /// </summary>
-        [JsonProperty("ExtraParam")]
+        [Newtonsoft.Json.JsonProperty("ExtraParam")]
         public string ExtraParam{ get; set; }
 
         /// <summary>
         /// 使用者企业Id(仅用于多用户)
         /// </summary>
-        [JsonProperty("UserCorpId")]
+        [Newtonsoft.Json.JsonProperty("UserCorpId")]
         public string UserCorpId{ get; set; }
 
         /// <summary>
         /// 使用者Id(仅用于多用户)
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 访问次数限制，限制范围1-99999，为空则不设置访问次数限制
         /// </summary>
-        [JsonProperty("TicketNum")]
+        [Newtonsoft.Json.JsonProperty("TicketNum")]
         public long? TicketNum{ get; set; }
 
         /// <summary>
@@ -119,7 +117,7 @@ namespace TencentCloud.Bi.V20220105.Models
         /// -eq  等于=操作符
         /// -is     in操作符
         /// </summary>
-        [JsonProperty("GlobalParam")]
+        [Newtonsoft.Json.JsonProperty("GlobalParam")]
         public string GlobalParam{ get; set; }
 
         /// <summary>
@@ -127,19 +125,19 @@ namespace TencentCloud.Bi.V20220105.Models
         /// 200 单用户单token , 一次创建一个token， UserCorpId和UserId 必填
         /// 300 单用户多token, 一次创建多个token，UserCorpId和UserId 必填
         /// </summary>
-        [JsonProperty("TokenType")]
+        [Newtonsoft.Json.JsonProperty("TokenType")]
         public long? TokenType{ get; set; }
 
         /// <summary>
         /// 一次创建的token数
         /// </summary>
-        [JsonProperty("TokenNum")]
+        [Newtonsoft.Json.JsonProperty("TokenNum")]
         public long? TokenNum{ get; set; }
 
         /// <summary>
         /// 嵌出显示配置，目前为ChatBI嵌出场景用，TableFilter表示数据表列表过滤，SqlView表示sql查看功能
         /// </summary>
-        [JsonProperty("ConfigParam")]
+        [Newtonsoft.Json.JsonProperty("ConfigParam")]
         public string ConfigParam{ get; set; }
 
 

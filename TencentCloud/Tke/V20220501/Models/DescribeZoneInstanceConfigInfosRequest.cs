@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeZoneInstanceConfigInfosRequest : AbstractModel
+    public class DescribeZoneInstanceConfigInfosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机型过滤设置
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

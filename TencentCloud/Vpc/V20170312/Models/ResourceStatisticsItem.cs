@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceStatisticsItem : AbstractModel
+    public class ResourceStatisticsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源类型。比如，CVM，ENI等。
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 资源名称。
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 资源个数。
         /// </summary>
-        [JsonProperty("ResourceCount")]
+        [Newtonsoft.Json.JsonProperty("ResourceCount")]
         public ulong? ResourceCount{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateK8sApiAbnormalEventExportJobRequest : AbstractModel
+    public class CreateK8sApiAbnormalEventExportJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,25 +33,25 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// <li>ClusterName - string  - 是否必填: 否 -集群名称</li>
         /// <li>ClusterID - string  - 是否必填: 否 -集群ID</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public RunTimeFilters[] Filters{ get; set; }
 
         /// <summary>
         /// 排序方式
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// 导出字段
         /// </summary>
-        [JsonProperty("ExportField")]
+        [Newtonsoft.Json.JsonProperty("ExportField")]
         public string[] ExportField{ get; set; }
 
 

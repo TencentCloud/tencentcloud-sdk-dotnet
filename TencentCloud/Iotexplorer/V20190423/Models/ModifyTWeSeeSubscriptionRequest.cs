@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTWeSeeSubscriptionRequest : AbstractModel
+    public class ModifyTWeSeeSubscriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品 ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
@@ -41,43 +39,43 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// 
         /// - `VID_COMP`：视频理解
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 视觉理解配置（适用于视频理解、图片理解），不传则不修改
         /// </summary>
-        [JsonProperty("ComprehensionConfig")]
+        [Newtonsoft.Json.JsonProperty("ComprehensionConfig")]
         public SeeComprehensionConfig ComprehensionConfig{ get; set; }
 
         /// <summary>
         /// 视频语义浓缩配置（适用于视频语义浓缩），不传则不修改
         /// </summary>
-        [JsonProperty("CompHighlightConfig")]
+        [Newtonsoft.Json.JsonProperty("CompHighlightConfig")]
         public SeeCompHighlightConfig CompHighlightConfig{ get; set; }
 
         /// <summary>
         /// 每日与每周总结配置，不传则不修改
         /// </summary>
-        [JsonProperty("SummarizeConfig")]
+        [Newtonsoft.Json.JsonProperty("SummarizeConfig")]
         public SeeSummarizeConfig SummarizeConfig{ get; set; }
 
         /// <summary>
         /// 云存事件 ID 过滤规则配置，不传则不修改
         /// </summary>
-        [JsonProperty("EventIdFilterConfig")]
+        [Newtonsoft.Json.JsonProperty("EventIdFilterConfig")]
         public SeeEventIdFilterConfig EventIdFilterConfig{ get; set; }
 
         /// <summary>
         /// 通道 ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
         /// <summary>
         /// 功能开关。`true` 为开启，`false` 为关闭；不传表示不修改
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

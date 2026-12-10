@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationModelView : AbstractModel
+    public class EvaluationModelView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型配置
         /// </summary>
-        [JsonProperty("ModelInfo")]
+        [Newtonsoft.Json.JsonProperty("ModelInfo")]
         public EvalModelInfo ModelInfo{ get; set; }
 
         /// <summary>
         /// 该模型所属供应商的非敏感摘要
         /// </summary>
-        [JsonProperty("Supplier")]
+        [Newtonsoft.Json.JsonProperty("Supplier")]
         public EvaluationModelSupplierBrief Supplier{ get; set; }
 
 

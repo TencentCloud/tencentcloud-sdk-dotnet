@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAutoCalloutTaskRequest : AbstractModel
+    public class CreateAutoCalloutTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>任务起始时间戳，Unix 秒级时间戳</p>
         /// </summary>
-        [JsonProperty("NotBefore")]
+        [Newtonsoft.Json.JsonProperty("NotBefore")]
         public long? NotBefore{ get; set; }
 
         /// <summary>
         /// <p>被叫号码列表</p>
         /// </summary>
-        [JsonProperty("Callees")]
+        [Newtonsoft.Json.JsonProperty("Callees")]
         public string[] Callees{ get; set; }
 
         /// <summary>
         /// <p>主叫号码列表</p>
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// <p>呼叫使用的 IVR Id，不填时需要填写 AIAgentId</p>
         /// </summary>
-        [JsonProperty("IvrId")]
+        [Newtonsoft.Json.JsonProperty("IvrId")]
         public ulong? IvrId{ get; set; }
 
         /// <summary>
         /// <p>任务名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>任务描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>任务停止时间戳，Unix 秒级时间戳</p>
         /// </summary>
-        [JsonProperty("NotAfter")]
+        [Newtonsoft.Json.JsonProperty("NotAfter")]
         public long? NotAfter{ get; set; }
 
         /// <summary>
         /// <p>最大尝试次数，1-3 次</p>
         /// </summary>
-        [JsonProperty("Tries")]
+        [Newtonsoft.Json.JsonProperty("Tries")]
         public ulong? Tries{ get; set; }
 
         /// <summary>
         /// <p>自定义变量（仅高级版支持），CalleeAttributes 字段中使用相同变量会覆盖此处</p>
         /// </summary>
-        [JsonProperty("Variables")]
+        [Newtonsoft.Json.JsonProperty("Variables")]
         public Variable[] Variables{ get; set; }
 
         /// <summary>
         /// <p>用户自定义数据，CalleeAttributes 字段中使用 UUI 会覆盖此处</p>
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
         /// <summary>
         /// <p>被叫属性</p>
         /// </summary>
-        [JsonProperty("CalleeAttributes")]
+        [Newtonsoft.Json.JsonProperty("CalleeAttributes")]
         public CalleeAttribute[] CalleeAttributes{ get; set; }
 
         /// <summary>
         /// <p>IANA 时区名称，参考 https://datatracker.ietf.org/doc/html/draft-ietf-netmod-iana-timezones</p>
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// <p>可用时间段</p>
         /// </summary>
-        [JsonProperty("AvailableTime")]
+        [Newtonsoft.Json.JsonProperty("AvailableTime")]
         public TimeRange[] AvailableTime{ get; set; }
 
         /// <summary>
         /// <p>智能体 ID，不填写时需要填写 IvrId</p>
         /// </summary>
-        [JsonProperty("AIAgentId")]
+        [Newtonsoft.Json.JsonProperty("AIAgentId")]
         public long? AIAgentId{ get; set; }
 
         /// <summary>
         /// <p>任务失败重试时间间隔，重试间隔 600秒～86400 秒</p>
         /// </summary>
-        [JsonProperty("RetryInterval")]
+        [Newtonsoft.Json.JsonProperty("RetryInterval")]
         public long? RetryInterval{ get; set; }
 
         /// <summary>
         /// <p>最大振铃时长，达到时长阈值自动挂断。 仅自携号码支持当前参数</p>
         /// </summary>
-        [JsonProperty("MaxRingTimeoutSecond")]
+        [Newtonsoft.Json.JsonProperty("MaxRingTimeoutSecond")]
         public long? MaxRingTimeoutSecond{ get; set; }
 
         /// <summary>
         /// <p>根据限定的挂断原因(可选挂断状态码:202,203,204,205,206,207,208,210,212,213,215,216,217,218,219,221,222,234)进行重试，只对使用AIAgentID的任务有效，挂断状态码说明</p><p><a href="https://cloud.tencent.com/document/product/679/123938">详见</a></p>
         /// </summary>
-        [JsonProperty("RetryHangupTypes")]
+        [Newtonsoft.Json.JsonProperty("RetryHangupTypes")]
         public string[] RetryHangupTypes{ get; set; }
 
         /// <summary>
         /// <p>根据限定的话后标签进行重试，只对使用对话模型的AIAgentID任务有效，标签信息可在智能体配置中查询</p>
         /// </summary>
-        [JsonProperty("RetryTags")]
+        [Newtonsoft.Json.JsonProperty("RetryTags")]
         public RetryTagItem[] RetryTags{ get; set; }
 
         /// <summary>
         /// <p>生效的工作时间配置。建议使用此字段代替AvailableTime 字段，当同时使用时，优先生效AvailableTime。</p>
         /// </summary>
-        [JsonProperty("AvailableWorkTimeConfig")]
+        [Newtonsoft.Json.JsonProperty("AvailableWorkTimeConfig")]
         public AvailableTimeConfig[] AvailableWorkTimeConfig{ get; set; }
 
         /// <summary>
         /// <p>触发策略</p>
         /// </summary>
-        [JsonProperty("TriggerStrategy")]
+        [Newtonsoft.Json.JsonProperty("TriggerStrategy")]
         public TriggerStrategyItem[] TriggerStrategy{ get; set; }
 
         /// <summary>
         /// <p>智能体并发限制</p>
         /// </summary>
-        [JsonProperty("ConcurrencyLimit")]
+        [Newtonsoft.Json.JsonProperty("ConcurrencyLimit")]
         public long? ConcurrencyLimit{ get; set; }
 
         /// <summary>
         /// <p>国际节假日设置，暂支持以下18个国家和地区：巴西、美国、日本、埃及、菲律宾、马来西亚、西班牙、墨西哥、中国澳门、沙特阿拉伯、印尼、泰国、越南、新加坡、尼日利亚、中国香港、韩国、葡萄牙，使用此字段时AvailableWorkTimeConfig字段中DayType只能设置为EveryDay或Custom。</p>
         /// </summary>
-        [JsonProperty("HolidaySetting")]
+        [Newtonsoft.Json.JsonProperty("HolidaySetting")]
         public HolidaySetting HolidaySetting{ get; set; }
 
 

@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagementCommand : AbstractModel
+    public class ManagementCommand : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent 安装命令</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Install")]
+        [Newtonsoft.Json.JsonProperty("Install")]
         public string Install{ get; set; }
 
         /// <summary>
         /// <p>Agent 重启命令</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Restart")]
+        [Newtonsoft.Json.JsonProperty("Restart")]
         public string Restart{ get; set; }
 
         /// <summary>
         /// <p>Agent 停止命令</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Stop")]
+        [Newtonsoft.Json.JsonProperty("Stop")]
         public string Stop{ get; set; }
 
         /// <summary>
         /// <p>Agent 状态检测命令</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusCheck")]
+        [Newtonsoft.Json.JsonProperty("StatusCheck")]
         public string StatusCheck{ get; set; }
 
         /// <summary>
         /// <p>Agent 日志检测命令</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogCheck")]
+        [Newtonsoft.Json.JsonProperty("LogCheck")]
         public string LogCheck{ get; set; }
 
 

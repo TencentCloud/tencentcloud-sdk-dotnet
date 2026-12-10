@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocFilterFlag : AbstractModel
+    public class DocFilterFlag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标识位
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public string Flag{ get; set; }
 
         /// <summary>
         /// 标识值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public bool? Value{ get; set; }
 
 

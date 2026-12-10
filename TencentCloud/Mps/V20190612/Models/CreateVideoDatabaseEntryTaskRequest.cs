@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVideoDatabaseEntryTaskRequest : AbstractModel
+    public class CreateVideoDatabaseEntryTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待入库视频信息
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public MediaInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// 可选，入库任务完成后向指定的回调地址传递任务结果，目前仅支持URL
         /// </summary>
-        [JsonProperty("TaskNotifyConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskNotifyConfig")]
         public TaskNotifyConfig TaskNotifyConfig{ get; set; }
 
 

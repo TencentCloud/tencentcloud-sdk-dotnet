@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageModerationRequest : AbstractModel
+    public class ImageModerationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件地址
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// 文件MD5值
         /// </summary>
-        [JsonProperty("FileMD5")]
+        [Newtonsoft.Json.JsonProperty("FileMD5")]
         public string FileMD5{ get; set; }
 
         /// <summary>
         /// 文件内容 Base64,与FileUrl必须二填一
         /// </summary>
-        [JsonProperty("FileContent")]
+        [Newtonsoft.Json.JsonProperty("FileContent")]
         public string FileContent{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmulateMobileParams : AbstractModel
+    public class EmulateMobileParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 0: 手机
         /// 1: 平板
         /// </summary>
-        [JsonProperty("MobileDeviceType")]
+        [Newtonsoft.Json.JsonProperty("MobileDeviceType")]
         public ulong? MobileDeviceType{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 0: 竖屏，
         /// 1: 横屏
         /// </summary>
-        [JsonProperty("ScreenOrientation")]
+        [Newtonsoft.Json.JsonProperty("ScreenOrientation")]
         public ulong? ScreenOrientation{ get; set; }
 
 

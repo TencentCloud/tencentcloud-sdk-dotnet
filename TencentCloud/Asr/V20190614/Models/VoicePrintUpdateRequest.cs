@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoicePrintUpdateRequest : AbstractModel
+    public class VoicePrintUpdateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>音频格式 0: pcm, 1: wav</p>
         /// </summary>
-        [JsonProperty("VoiceFormat")]
+        [Newtonsoft.Json.JsonProperty("VoiceFormat")]
         public long? VoiceFormat{ get; set; }
 
         /// <summary>
         /// <p>音频采样率 目前仅支持16000 单位Hz</p>
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
         /// <p>说话人id， 说话人唯一标识</p>
         /// </summary>
-        [JsonProperty("VoicePrintId")]
+        [Newtonsoft.Json.JsonProperty("VoicePrintId")]
         public string VoicePrintId{ get; set; }
 
         /// <summary>
         /// <p>音频数据, base64 编码, 音频时长不能超过30s，数据大小不超过2M</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// <p>说话人昵称  不超过32字节</p>
         /// </summary>
-        [JsonProperty("SpeakerNick")]
+        [Newtonsoft.Json.JsonProperty("SpeakerNick")]
         public string SpeakerNick{ get; set; }
 
         /// <summary>
         /// <p>声纹cos url 注意:仅支持腾讯云cos url 地址</p>
         /// </summary>
-        [JsonProperty("AudioUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioUrl")]
         public string AudioUrl{ get; set; }
 
 

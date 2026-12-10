@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TccHive : AbstractModel
+    public class TccHive : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 终端节点服务ID
         /// </summary>
-        [JsonProperty("EndpointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndpointServiceId")]
         public string EndpointServiceId{ get; set; }
 
         /// <summary>
         /// thrift连接地址
         /// </summary>
-        [JsonProperty("MetaStoreUrl")]
+        [Newtonsoft.Json.JsonProperty("MetaStoreUrl")]
         public string MetaStoreUrl{ get; set; }
 
         /// <summary>
         /// hive版本
         /// </summary>
-        [JsonProperty("HiveVersion")]
+        [Newtonsoft.Json.JsonProperty("HiveVersion")]
         public string HiveVersion{ get; set; }
 
         /// <summary>
         /// 网络信息
         /// </summary>
-        [JsonProperty("TccConnection")]
+        [Newtonsoft.Json.JsonProperty("TccConnection")]
         public NetWork TccConnection{ get; set; }
 
         /// <summary>
         /// Hms终端节点服务ID
         /// </summary>
-        [JsonProperty("HmsEndpointServiceId")]
+        [Newtonsoft.Json.JsonProperty("HmsEndpointServiceId")]
         public string HmsEndpointServiceId{ get; set; }
 
 

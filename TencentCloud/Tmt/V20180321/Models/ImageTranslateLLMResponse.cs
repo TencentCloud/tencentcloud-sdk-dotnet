@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tmt.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageTranslateLLMResponse : AbstractModel
+    public class ImageTranslateLLMResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>图片数据的Base64字符串，输出格式为JPG。</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// <p>原文本主要源语言。</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>目标翻译语言。</p>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// <p>图片中的全部原文本。</p>
         /// </summary>
-        [JsonProperty("SourceText")]
+        [Newtonsoft.Json.JsonProperty("SourceText")]
         public string SourceText{ get; set; }
 
         /// <summary>
         /// <p>图片中全部译文。</p>
         /// </summary>
-        [JsonProperty("TargetText")]
+        [Newtonsoft.Json.JsonProperty("TargetText")]
         public string TargetText{ get; set; }
 
         /// <summary>
         /// <p>逆时针图片角度，取值范围为0-359</p>
         /// </summary>
-        [JsonProperty("Angle")]
+        [Newtonsoft.Json.JsonProperty("Angle")]
         public float? Angle{ get; set; }
 
         /// <summary>
         /// <p>翻译详情信息</p>
         /// </summary>
-        [JsonProperty("TransDetails")]
+        [Newtonsoft.Json.JsonProperty("TransDetails")]
         public TransDetail[] TransDetails{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

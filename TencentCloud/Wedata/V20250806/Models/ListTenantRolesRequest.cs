@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTenantRolesRequest : AbstractModel
+    public class ListTenantRolesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色中文展示名模糊查询，只能传一个值
         /// </summary>
-        [JsonProperty("RoleDisplayName")]
+        [Newtonsoft.Json.JsonProperty("RoleDisplayName")]
         public string RoleDisplayName{ get; set; }
 
 

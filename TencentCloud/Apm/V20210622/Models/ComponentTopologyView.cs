@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComponentTopologyView : AbstractModel
+    public class ComponentTopologyView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务纬度的节点数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public long? Service{ get; set; }
 
         /// <summary>
         /// 数据库节点数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public long? Database{ get; set; }
 
         /// <summary>
         /// 消息队列节点数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MQ")]
+        [Newtonsoft.Json.JsonProperty("MQ")]
         public long? MQ{ get; set; }
 
 

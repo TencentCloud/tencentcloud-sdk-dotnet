@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WarehouseProfileBriefInfo : AbstractModel
+    public class WarehouseProfileBriefInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规格编码（常见 XS / S / M / L / XL，租户自定义编码亦合法）.</p>
         /// </summary>
-        [JsonProperty("ProfileCode")]
+        [Newtonsoft.Json.JsonProperty("ProfileCode")]
         public string ProfileCode{ get; set; }
 
         /// <summary>
         /// <p>规格名称.</p>
         /// </summary>
-        [JsonProperty("ProfileName")]
+        [Newtonsoft.Json.JsonProperty("ProfileName")]
         public string ProfileName{ get; set; }
 
         /// <summary>
         /// <p>规格描述.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>规格展示文案（后端渲染后的字符串，如 "4CU"；前端直接展示，不做二次拼装）.</p>
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// <p>适用场景描述.</p>
         /// </summary>
-        [JsonProperty("Scenario")]
+        [Newtonsoft.Json.JsonProperty("Scenario")]
         public string Scenario{ get; set; }
 
 

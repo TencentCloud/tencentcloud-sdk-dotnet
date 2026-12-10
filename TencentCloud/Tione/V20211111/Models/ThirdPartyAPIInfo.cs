@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThirdPartyAPIInfo : AbstractModel
+    public class ThirdPartyAPIInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 第三方URL
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// 评测第三方服务鉴权HTTP Header信息
         /// </summary>
-        [JsonProperty("AuthorizationHTTPHeader")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationHTTPHeader")]
         public AuthorizationHTTPHeader AuthorizationHTTPHeader{ get; set; }
 
         /// <summary>
         /// 调用对话补全的 Path
         /// </summary>
-        [JsonProperty("PathSuffix")]
+        [Newtonsoft.Json.JsonProperty("PathSuffix")]
         public string PathSuffix{ get; set; }
 
 

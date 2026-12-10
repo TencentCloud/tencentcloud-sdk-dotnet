@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstallInstanceModelRequest : AbstractModel
+    public class InstallInstanceModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 客户上传到cos的模型地址，单次请求限制一个。cos文件为压缩文件，格式包括：zip、tgz和tar.gz
         /// </summary>
-        [JsonProperty("UsrCosModelUrlList")]
+        [Newtonsoft.Json.JsonProperty("UsrCosModelUrlList")]
         public string[] UsrCosModelUrlList{ get; set; }
 
         /// <summary>
         /// 客户指定安装的模型名称，可为空，默认为模型文件名
         /// </summary>
-        [JsonProperty("ModelNames")]
+        [Newtonsoft.Json.JsonProperty("ModelNames")]
         public string[] ModelNames{ get; set; }
 
         /// <summary>
         /// 模型使用的任务类型，包括：fill_mask, ner, question_answering, text_classification, text_embedding, text_expansion, text_similarity和zero_shot_classification，默认为text_embedding
         /// </summary>
-        [JsonProperty("TaskTypes")]
+        [Newtonsoft.Json.JsonProperty("TaskTypes")]
         public string[] TaskTypes{ get; set; }
 
         /// <summary>
         /// HuggingFace模型名称
         /// </summary>
-        [JsonProperty("HuggingFaceModelNames")]
+        [Newtonsoft.Json.JsonProperty("HuggingFaceModelNames")]
         public string[] HuggingFaceModelNames{ get; set; }
 
         /// <summary>
         /// 模型描述
         /// </summary>
-        [JsonProperty("ModelDescription")]
+        [Newtonsoft.Json.JsonProperty("ModelDescription")]
         public string ModelDescription{ get; set; }
 
         /// <summary>
         /// 模型来源：UserModel、HuggingFace和PlatformModel
         /// </summary>
-        [JsonProperty("ModelSourceType")]
+        [Newtonsoft.Json.JsonProperty("ModelSourceType")]
         public string ModelSourceType{ get; set; }
 
         /// <summary>
         /// 已上传的模型路径
         /// </summary>
-        [JsonProperty("UploadedCosPaths")]
+        [Newtonsoft.Json.JsonProperty("UploadedCosPaths")]
         public string[] UploadedCosPaths{ get; set; }
 
 

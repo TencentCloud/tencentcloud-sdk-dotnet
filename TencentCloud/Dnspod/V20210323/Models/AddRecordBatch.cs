@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddRecordBatch : AbstractModel
+    public class AddRecordBatch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 记录类型, 详见 DescribeRecordType 接口。
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
         /// <summary>
         /// 记录值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 子域名(主机记录)，默认为@。
         /// </summary>
-        [JsonProperty("SubDomain")]
+        [Newtonsoft.Json.JsonProperty("SubDomain")]
         public string SubDomain{ get; set; }
 
         /// <summary>
         /// 解析记录的线路，详见 DescribeRecordLineList 接口，RecordLine和RecordLineId都未填时，默认为「默认」线路。
         /// </summary>
-        [JsonProperty("RecordLine")]
+        [Newtonsoft.Json.JsonProperty("RecordLine")]
         public string RecordLine{ get; set; }
 
         /// <summary>
         /// 解析记录的线路 ID，RecordLine和RecordLineId都有时，系统优先取 RecordLineId。
         /// </summary>
-        [JsonProperty("RecordLineId")]
+        [Newtonsoft.Json.JsonProperty("RecordLineId")]
         public string RecordLineId{ get; set; }
 
         /// <summary>
         /// 记录的 MX 记录值，非 MX 记录类型，默认为 0，MX记录则必选。
         /// </summary>
-        [JsonProperty("MX")]
+        [Newtonsoft.Json.JsonProperty("MX")]
         public ulong? MX{ get; set; }
 
         /// <summary>
         /// 记录的 TTL 值，默认600。
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public ulong? TTL{ get; set; }
 
 

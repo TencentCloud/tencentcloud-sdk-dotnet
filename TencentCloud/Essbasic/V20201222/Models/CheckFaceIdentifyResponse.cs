@@ -17,69 +17,67 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckFaceIdentifyResponse : AbstractModel
+    public class CheckFaceIdentifyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 核身结果; 0:通过,1:不通过
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long? Result{ get; set; }
 
         /// <summary>
         /// 核身结果描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 渠道名
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// 认证通过时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VerifiedOn")]
+        [Newtonsoft.Json.JsonProperty("VerifiedOn")]
         public long? VerifiedOn{ get; set; }
 
         /// <summary>
         /// 核身流水号
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// 渠道核身服务器IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VerifyServerIp")]
+        [Newtonsoft.Json.JsonProperty("VerifyServerIp")]
         public string VerifyServerIp{ get; set; }
 
         /// <summary>
         /// 核身照片文件名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhotoFileName")]
+        [Newtonsoft.Json.JsonProperty("PhotoFileName")]
         public string PhotoFileName{ get; set; }
 
         /// <summary>
         /// 核身照片内容base64(文件格式见文件名后缀,一般为jpg)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhotoFileData")]
+        [Newtonsoft.Json.JsonProperty("PhotoFileData")]
         public string PhotoFileData{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

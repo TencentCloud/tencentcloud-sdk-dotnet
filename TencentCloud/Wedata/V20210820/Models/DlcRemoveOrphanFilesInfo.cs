@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcRemoveOrphanFilesInfo : AbstractModel
+    public class DlcRemoveOrphanFilesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用移除孤立文件治理项：enable、none
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RemoveOrphanFilesEnable")]
+        [Newtonsoft.Json.JsonProperty("RemoveOrphanFilesEnable")]
         public string RemoveOrphanFilesEnable{ get; set; }
 
         /// <summary>
         /// 用于运行移除孤立文件治理项的引擎名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// 移除指定天前的孤立文件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BeforeDays")]
+        [Newtonsoft.Json.JsonProperty("BeforeDays")]
         public ulong? BeforeDays{ get; set; }
 
         /// <summary>
         /// 移除孤立文件的并行数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxConcurrentDeletes")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrentDeletes")]
         public ulong? MaxConcurrentDeletes{ get; set; }
 
         /// <summary>
         /// 移除孤立文件治理运行周期，单位为分钟
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntervalMin")]
+        [Newtonsoft.Json.JsonProperty("IntervalMin")]
         public ulong? IntervalMin{ get; set; }
 
 

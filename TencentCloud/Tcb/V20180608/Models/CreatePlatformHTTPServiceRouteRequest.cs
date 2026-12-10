@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePlatformHTTPServiceRouteRequest : AbstractModel
+    public class CreatePlatformHTTPServiceRouteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>平台id</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// <p>域名路由信息</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public HTTPServiceDomainParam Domain{ get; set; }
 
 

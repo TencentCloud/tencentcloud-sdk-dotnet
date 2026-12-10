@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudRecordingResponse : AbstractModel
+    public class DescribeCloudRecordingResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录制任务的唯一Id。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -36,25 +34,25 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// InProgress：表示当前录制任务正在进行中。
         /// Exited：表示当前录制任务正在退出的过程中。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 录制文件信息。
         /// </summary>
-        [JsonProperty("StorageFileList")]
+        [Newtonsoft.Json.JsonProperty("StorageFileList")]
         public StorageFile[] StorageFileList{ get; set; }
 
         /// <summary>
         /// 转推录制任务发起时所填，标识一次录制
         /// </summary>
-        [JsonProperty("RecorderKey")]
+        [Newtonsoft.Json.JsonProperty("RecorderKey")]
         public string RecorderKey{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

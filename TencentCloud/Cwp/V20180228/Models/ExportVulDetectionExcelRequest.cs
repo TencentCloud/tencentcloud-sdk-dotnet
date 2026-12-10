@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportVulDetectionExcelRequest : AbstractModel
+    public class ExportVulDetectionExcelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本次漏洞检测任务id（不同于出参的导出本次漏洞检测Excel的任务Id）
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
 

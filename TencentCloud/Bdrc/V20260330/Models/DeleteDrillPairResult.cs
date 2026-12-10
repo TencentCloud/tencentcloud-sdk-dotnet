@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDrillPairResult : AbstractModel
+    public class DeleteDrillPairResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 演练对ID。
         /// </summary>
-        [JsonProperty("DrillPairId")]
+        [Newtonsoft.Json.JsonProperty("DrillPairId")]
         public string DrillPairId{ get; set; }
 
         /// <summary>
         /// 删除结果码。成功为 Success，失败为对应错误码（如 InternalError.ComponentError）。
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 删除结果描述信息，成功时为空串。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

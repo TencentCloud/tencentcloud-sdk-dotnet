@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteProtectDirRequest : AbstractModel
+    public class DeleteProtectDirRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除的目录ID 最大100条
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string[] Ids{ get; set; }
 
 

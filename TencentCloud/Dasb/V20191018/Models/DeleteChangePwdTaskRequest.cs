@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteChangePwdTaskRequest : AbstractModel
+    public class DeleteChangePwdTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 改密任务id列表
         /// </summary>
-        [JsonProperty("IdSet")]
+        [Newtonsoft.Json.JsonProperty("IdSet")]
         public long?[] IdSet{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCdbZoneConfigRequest : AbstractModel
+    public class DescribeCdbZoneConfigRequest : TencentCloud.Common.AbstractModel
     {
         
 

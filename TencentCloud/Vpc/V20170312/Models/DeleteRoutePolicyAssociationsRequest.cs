@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRoutePolicyAssociationsRequest : AbstractModel
+    public class DeleteRoutePolicyAssociationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由策略绑定对象列表，删除路由策略绑定时，仅需使用RoutePolicyAssociation的RouteTableId字段和RoutePolicyId字段（不需要填写Priority字段）。
         /// </summary>
-        [JsonProperty("RoutePolicyAssociationSet")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyAssociationSet")]
         public RoutePolicyAssociation[] RoutePolicyAssociationSet{ get; set; }
 
 

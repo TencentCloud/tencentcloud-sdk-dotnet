@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LayoutParams : AbstractModel
+    public class LayoutParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流画面宽，取值范围[2,3000]
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 流画面高，取值范围[2,3000]
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// 当前画面左上角顶点相对于Canvas左上角顶点的x轴偏移量，默认为0，取值范围[0,3000]
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public long? X{ get; set; }
 
         /// <summary>
         /// 当前画面左上角顶点相对于Canvas左上角顶点的y轴偏移量，默认为0， 取值范围[0,3000]
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public long? Y{ get; set; }
 
         /// <summary>
         /// 画面z轴位置，默认为0
         /// z轴确定了重叠画面的遮盖顺序，z轴值大的画面处于顶层
         /// </summary>
-        [JsonProperty("ZOrder")]
+        [Newtonsoft.Json.JsonProperty("ZOrder")]
         public long? ZOrder{ get; set; }
 
 

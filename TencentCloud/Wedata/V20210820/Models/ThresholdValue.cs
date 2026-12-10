@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThresholdValue : AbstractModel
+    public class ThresholdValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 阈值类型  1.低阈值  2.高阈值   3.普通阈值  4.枚举值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public ulong? ValueType{ get; set; }
 
         /// <summary>
         /// 阈值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

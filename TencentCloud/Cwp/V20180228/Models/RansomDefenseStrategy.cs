@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RansomDefenseStrategy : AbstractModel
+    public class RansomDefenseStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 操作uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 策略备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 开启状态：0关闭，1开启
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 是否对所有主机生效
         /// </summary>
-        [JsonProperty("IsAll")]
+        [Newtonsoft.Json.JsonProperty("IsAll")]
         public ulong? IsAll{ get; set; }
 
         /// <summary>
         /// 包含目录，用;分隔
         /// </summary>
-        [JsonProperty("IncludeDir")]
+        [Newtonsoft.Json.JsonProperty("IncludeDir")]
         public string IncludeDir{ get; set; }
 
         /// <summary>
         /// 包含目录，用;分隔
         /// </summary>
-        [JsonProperty("ExcludeDir")]
+        [Newtonsoft.Json.JsonProperty("ExcludeDir")]
         public string ExcludeDir{ get; set; }
 
         /// <summary>
         /// 备份模式： 0按周，1按天，2不备份
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public ulong? BackupType{ get; set; }
 
         /// <summary>
         /// 备份星期天数（1-7）：1;2;3;4
         /// </summary>
-        [JsonProperty("Weekday")]
+        [Newtonsoft.Json.JsonProperty("Weekday")]
         public string Weekday{ get; set; }
 
         /// <summary>
         /// 备份执行时间点(0-23): 11:00;12:00
         /// </summary>
-        [JsonProperty("Hour")]
+        [Newtonsoft.Json.JsonProperty("Hour")]
         public string Hour{ get; set; }
 
         /// <summary>
         /// 保存天数，0永久保存
         /// </summary>
-        [JsonProperty("SaveDay")]
+        [Newtonsoft.Json.JsonProperty("SaveDay")]
         public ulong? SaveDay{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 最近修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 绑定机器数
         /// </summary>
-        [JsonProperty("MachineCount")]
+        [Newtonsoft.Json.JsonProperty("MachineCount")]
         public ulong? MachineCount{ get; set; }
 
 

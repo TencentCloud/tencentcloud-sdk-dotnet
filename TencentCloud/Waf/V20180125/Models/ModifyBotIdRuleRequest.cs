@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBotIdRuleRequest : AbstractModel
+    public class ModifyBotIdRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 场景ID
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
         /// <summary>
         /// 配置信息，支持批量
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public BotIdConfig[] Data{ get; set; }
 
         /// <summary>
         /// 0-全局设置不生效 1-全局开关配置字段生效 2-全局动作配置字段生效 3-全局开关和动作字段都生效 4-只修改全局重定向路径 5-只修改全局防护等级
         /// </summary>
-        [JsonProperty("GlobalSwitch")]
+        [Newtonsoft.Json.JsonProperty("GlobalSwitch")]
         public long? GlobalSwitch{ get; set; }
 
         /// <summary>
         /// 全局开关
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// 全局动作
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
         /// 全局重定向路径
         /// </summary>
-        [JsonProperty("GlobalRedirect")]
+        [Newtonsoft.Json.JsonProperty("GlobalRedirect")]
         public string GlobalRedirect{ get; set; }
 
         /// <summary>
         /// 防护等级：normal-正常；strict-严格
         /// </summary>
-        [JsonProperty("ProtectLevel")]
+        [Newtonsoft.Json.JsonProperty("ProtectLevel")]
         public string ProtectLevel{ get; set; }
 
 

@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElectronicAirTransportDetail : AbstractModel
+    public class ElectronicAirTransportDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>航段序号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlightSegment")]
+        [Newtonsoft.Json.JsonProperty("FlightSegment")]
         public string FlightSegment{ get; set; }
 
         /// <summary>
         /// <p>始发站</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StationGetOn")]
+        [Newtonsoft.Json.JsonProperty("StationGetOn")]
         public string StationGetOn{ get; set; }
 
         /// <summary>
         /// <p>目的站</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StationGetOff")]
+        [Newtonsoft.Json.JsonProperty("StationGetOff")]
         public string StationGetOff{ get; set; }
 
         /// <summary>
         /// <p>承运人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Carrier")]
+        [Newtonsoft.Json.JsonProperty("Carrier")]
         public string Carrier{ get; set; }
 
         /// <summary>
         /// <p>航班号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlightNumber")]
+        [Newtonsoft.Json.JsonProperty("FlightNumber")]
         public string FlightNumber{ get; set; }
 
         /// <summary>
         /// <p>座位等级</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SeatLevel")]
+        [Newtonsoft.Json.JsonProperty("SeatLevel")]
         public string SeatLevel{ get; set; }
 
         /// <summary>
         /// <p>承运日期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlightDate")]
+        [Newtonsoft.Json.JsonProperty("FlightDate")]
         public string FlightDate{ get; set; }
 
         /// <summary>
         /// <p>起飞时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DepartureTime")]
+        [Newtonsoft.Json.JsonProperty("DepartureTime")]
         public string DepartureTime{ get; set; }
 
         /// <summary>
         /// <p>客票级别/客票类别</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FareBasis")]
+        [Newtonsoft.Json.JsonProperty("FareBasis")]
         public string FareBasis{ get; set; }
 
 

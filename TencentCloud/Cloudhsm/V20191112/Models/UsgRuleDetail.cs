@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsgRuleDetail : AbstractModel
+    public class UsgRuleDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 入站规则
         /// </summary>
-        [JsonProperty("InBound")]
+        [Newtonsoft.Json.JsonProperty("InBound")]
         public UsgPolicy[] InBound{ get; set; }
 
         /// <summary>
         /// 出站规则
         /// </summary>
-        [JsonProperty("OutBound")]
+        [Newtonsoft.Json.JsonProperty("OutBound")]
         public UsgPolicy[] OutBound{ get; set; }
 
         /// <summary>
         /// 安全组Id
         /// </summary>
-        [JsonProperty("SgId")]
+        [Newtonsoft.Json.JsonProperty("SgId")]
         public string SgId{ get; set; }
 
         /// <summary>
         /// 安全组名称
         /// </summary>
-        [JsonProperty("SgName")]
+        [Newtonsoft.Json.JsonProperty("SgName")]
         public string SgName{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("SgRemark")]
+        [Newtonsoft.Json.JsonProperty("SgRemark")]
         public string SgRemark{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public long? Version{ get; set; }
 
 

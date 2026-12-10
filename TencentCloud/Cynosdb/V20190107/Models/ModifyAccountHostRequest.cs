@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccountHostRequest : AbstractModel
+    public class ModifyAccountHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 新主机
         /// </summary>
-        [JsonProperty("NewHost")]
+        [Newtonsoft.Json.JsonProperty("NewHost")]
         public string NewHost{ get; set; }
 
         /// <summary>
         /// 账号信息
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public InputAccount Account{ get; set; }
 
 

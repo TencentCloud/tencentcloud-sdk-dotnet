@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineHostTopList : AbstractModel
+    public class BaselineHostTopList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件等级与次数列表
         /// </summary>
-        [JsonProperty("EventLevelList")]
+        [Newtonsoft.Json.JsonProperty("EventLevelList")]
         public BaselineEventLevelInfo[] EventLevelList{ get; set; }
 
         /// <summary>
         /// 主机名称
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 主机Quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 计算权重的分数
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
 

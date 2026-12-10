@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ds.V20180523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SignLocation : AbstractModel
+    public class SignLocation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 签名域页数
         /// </summary>
-        [JsonProperty("SignOnPage")]
+        [Newtonsoft.Json.JsonProperty("SignOnPage")]
         public string SignOnPage{ get; set; }
 
         /// <summary>
         /// 签名域左下角X轴坐标轴
         /// </summary>
-        [JsonProperty("SignLocationLBX")]
+        [Newtonsoft.Json.JsonProperty("SignLocationLBX")]
         public string SignLocationLBX{ get; set; }
 
         /// <summary>
         /// 签名域左下角Y轴坐标轴
         /// </summary>
-        [JsonProperty("SignLocationLBY")]
+        [Newtonsoft.Json.JsonProperty("SignLocationLBY")]
         public string SignLocationLBY{ get; set; }
 
         /// <summary>
         /// 签名域右上角X轴坐标轴
         /// </summary>
-        [JsonProperty("SignLocationRUX")]
+        [Newtonsoft.Json.JsonProperty("SignLocationRUX")]
         public string SignLocationRUX{ get; set; }
 
         /// <summary>
         /// 签名域右上角Y轴坐标轴
         /// </summary>
-        [JsonProperty("SignLocationRUY")]
+        [Newtonsoft.Json.JsonProperty("SignLocationRUY")]
         public string SignLocationRUY{ get; set; }
 
 

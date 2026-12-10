@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAccountsResponse : AbstractModel
+    public class ListAccountsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>子账号列表。</p>
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public ListAllUser[] Users{ get; set; }
 
         /// <summary>
         /// <p>当IsTruncated为true时才有此字段，当返回true时，需要继续调用此接口，并且使用Marker获取截断后的内容 。</p>
         /// </summary>
-        [JsonProperty("Marker")]
+        [Newtonsoft.Json.JsonProperty("Marker")]
         public string Marker{ get; set; }
 
         /// <summary>
         /// <p>请求返回结果是否被截断。</p>
         /// </summary>
-        [JsonProperty("IsTruncated")]
+        [Newtonsoft.Json.JsonProperty("IsTruncated")]
         public bool? IsTruncated{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

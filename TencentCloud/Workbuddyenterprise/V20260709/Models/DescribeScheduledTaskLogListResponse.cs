@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScheduledTaskLogListResponse : AbstractModel
+    public class DescribeScheduledTaskLogListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>执行日志列表（分页后）</p>
         /// </summary>
-        [JsonProperty("ScheduledTaskLogSet")]
+        [Newtonsoft.Json.JsonProperty("ScheduledTaskLogSet")]
         public ScheduledTaskLogSummary[] ScheduledTaskLogSet{ get; set; }
 
         /// <summary>
         /// <p>聚合统计（WithStats=true 时返回）</p>
         /// </summary>
-        [JsonProperty("Stats")]
+        [Newtonsoft.Json.JsonProperty("Stats")]
         public ScheduledTaskLogStats Stats{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

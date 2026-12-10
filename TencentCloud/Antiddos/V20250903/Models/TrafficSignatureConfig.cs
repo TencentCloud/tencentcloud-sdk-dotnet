@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSignatureConfig : AbstractModel
+    public class TrafficSignatureConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>流量签名配置开关。</p>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>流量签名密钥。</p>
         /// </summary>
-        [JsonProperty("TrafficSignatureKeys")]
+        [Newtonsoft.Json.JsonProperty("TrafficSignatureKeys")]
         public string[] TrafficSignatureKeys{ get; set; }
 
         /// <summary>
         /// <p>UDP 协议校验的端口范围，支持输入多个端口或端口范围。</p>
         /// </summary>
-        [JsonProperty("UdpCheckPortRanges")]
+        [Newtonsoft.Json.JsonProperty("UdpCheckPortRanges")]
         public PortRange[] UdpCheckPortRanges{ get; set; }
 
         /// <summary>
         /// <p>TCP 协议校验的端口范围，支持输入多个端口或端口范围。</p>
         /// </summary>
-        [JsonProperty("TcpCheckPortRanges")]
+        [Newtonsoft.Json.JsonProperty("TcpCheckPortRanges")]
         public PortRange[] TcpCheckPortRanges{ get; set; }
 
         /// <summary>
         /// <p>UDP 协议下签名在数据包负载中的起始偏移位置，支持 0 至 100 字节偏移量。默认为0。</p>
         /// </summary>
-        [JsonProperty("UdpTrafficSignatureOffset")]
+        [Newtonsoft.Json.JsonProperty("UdpTrafficSignatureOffset")]
         public ulong? UdpTrafficSignatureOffset{ get; set; }
 
         /// <summary>
         /// <p>TCP 协议下签名在数据包负载中的起始偏移位置，支持 0 至 100 字节偏移量。默认为0</p>
         /// </summary>
-        [JsonProperty("TcpTrafficSignatureOffset")]
+        [Newtonsoft.Json.JsonProperty("TcpTrafficSignatureOffset")]
         public long? TcpTrafficSignatureOffset{ get; set; }
 
 

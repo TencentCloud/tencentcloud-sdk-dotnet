@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TruncatePartitioning : AbstractModel
+    public class TruncatePartitioning : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段名
         /// </summary>
-        [JsonProperty("FiledName")]
+        [Newtonsoft.Json.JsonProperty("FiledName")]
         public string FiledName{ get; set; }
 
         /// <summary>
         /// 截取长度
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public string Width{ get; set; }
 
 

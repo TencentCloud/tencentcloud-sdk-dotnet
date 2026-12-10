@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetCustomizedConfigForLoadBalancerRequest : AbstractModel
+    public class SetCustomizedConfigForLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,39 +30,39 @@ namespace TencentCloud.Clb.V20180317.Models
         /// - BIND：绑定
         /// - UNBIND：解绑
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// 个性化配置ID。除了创建个性化配置外，必传此字段，如：pz-1234abcd
         /// </summary>
-        [JsonProperty("UconfigId")]
+        [Newtonsoft.Json.JsonProperty("UconfigId")]
         public string UconfigId{ get; set; }
 
         /// <summary>
         /// 个性化配置内容。创建个性化配置或修改个性化配置的内容时，必传此字段。
         /// 具体限制查看 [七层个性化配置](https://cloud.tencent.com/document/product/214/15171)
         /// </summary>
-        [JsonProperty("ConfigContent")]
+        [Newtonsoft.Json.JsonProperty("ConfigContent")]
         public string ConfigContent{ get; set; }
 
         /// <summary>
         /// 个性化配置名称。创建个性化配置或修改个性化配置的名字时，必传此字段。
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// 负载均衡实例ID。绑定解绑时，必传此字段。
         /// 可以通过 [DescribeLoadBalancers](https://cloud.tencent.com/document/product/1108/48459) 接口查询。
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
 

@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeDetailInfo : AbstractModel
+    public class KnowledgeDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 知识库信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Knowledge")]
+        [Newtonsoft.Json.JsonProperty("Knowledge")]
         public KnowledgeBaseInfo Knowledge{ get; set; }
 
         /// <summary>
         /// 应用列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppList")]
+        [Newtonsoft.Json.JsonProperty("AppList")]
         public AppBaseInfo[] AppList{ get; set; }
 
         /// <summary>
         /// 用户信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public UserBaseInfo User{ get; set; }
 
         /// <summary>
         /// 权限位信息
         /// </summary>
-        [JsonProperty("PermissionIds")]
+        [Newtonsoft.Json.JsonProperty("PermissionIds")]
         public string[] PermissionIds{ get; set; }
 
 

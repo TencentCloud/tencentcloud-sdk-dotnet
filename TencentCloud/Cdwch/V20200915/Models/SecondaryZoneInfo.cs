@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecondaryZoneInfo : AbstractModel
+    public class SecondaryZoneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 副可用区
         /// </summary>
-        [JsonProperty("SecondaryZone")]
+        [Newtonsoft.Json.JsonProperty("SecondaryZone")]
         public string SecondaryZone{ get; set; }
 
         /// <summary>
         /// 可用区可用的子网id
         /// </summary>
-        [JsonProperty("SecondarySubnet")]
+        [Newtonsoft.Json.JsonProperty("SecondarySubnet")]
         public string SecondarySubnet{ get; set; }
 
         /// <summary>
         /// 可用区可用的子网可用ip的数量
         /// </summary>
-        [JsonProperty("UserIpNum")]
+        [Newtonsoft.Json.JsonProperty("UserIpNum")]
         public string UserIpNum{ get; set; }
 
         /// <summary>
         /// 可用区可用的子网可用ip的数量
         /// </summary>
-        [JsonProperty("SecondaryUserSubnetIPNum")]
+        [Newtonsoft.Json.JsonProperty("SecondaryUserSubnetIPNum")]
         public long? SecondaryUserSubnetIPNum{ get; set; }
 
 

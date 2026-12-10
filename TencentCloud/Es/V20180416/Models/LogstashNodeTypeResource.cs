@@ -17,240 +17,238 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogstashNodeTypeResource : AbstractModel
+    public class LogstashNodeTypeResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规格名称</p>
         /// </summary>
-        [JsonProperty("NodeTypeName")]
+        [Newtonsoft.Json.JsonProperty("NodeTypeName")]
         public string NodeTypeName{ get; set; }
 
         /// <summary>
         /// <p>是否可售</p>
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public bool? Available{ get; set; }
 
         /// <summary>
         /// <p>规格信息</p>
         /// </summary>
-        [JsonProperty("NodeTypeInfo")]
+        [Newtonsoft.Json.JsonProperty("NodeTypeInfo")]
         public NodeTypeInfo NodeTypeInfo{ get; set; }
 
         /// <summary>
         /// <p>SSD盘是否可售</p>
         /// </summary>
-        [JsonProperty("SsdAvailable")]
+        [Newtonsoft.Json.JsonProperty("SsdAvailable")]
         public bool? SsdAvailable{ get; set; }
 
         /// <summary>
         /// <p>SSD磁盘取值范围</p>
         /// </summary>
-        [JsonProperty("SsdDiskSizeRange")]
+        [Newtonsoft.Json.JsonProperty("SsdDiskSizeRange")]
         public DiskSizeRange SsdDiskSizeRange{ get; set; }
 
         /// <summary>
         /// <p>SSD云硬盘售罄明细</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SsdSoldOutDetail")]
+        [Newtonsoft.Json.JsonProperty("SsdSoldOutDetail")]
         public FamilyResourceStat[] SsdSoldOutDetail{ get; set; }
 
         /// <summary>
         /// <p>SATA盘是否可售</p>
         /// </summary>
-        [JsonProperty("SataAvailable")]
+        [Newtonsoft.Json.JsonProperty("SataAvailable")]
         public bool? SataAvailable{ get; set; }
 
         /// <summary>
         /// <p>SATA磁盘取值范围</p>
         /// </summary>
-        [JsonProperty("SataDiskSizeRange")]
+        [Newtonsoft.Json.JsonProperty("SataDiskSizeRange")]
         public DiskSizeRange SataDiskSizeRange{ get; set; }
 
         /// <summary>
         /// <p>SSD机型售罄原因</p>
         /// </summary>
-        [JsonProperty("SsdSoldOutReason")]
+        [Newtonsoft.Json.JsonProperty("SsdSoldOutReason")]
         public string SsdSoldOutReason{ get; set; }
 
         /// <summary>
         /// <p>SATA机型售罄原因</p>
         /// </summary>
-        [JsonProperty("SataSoldOutReason")]
+        [Newtonsoft.Json.JsonProperty("SataSoldOutReason")]
         public string SataSoldOutReason{ get; set; }
 
         /// <summary>
         /// <p>高性能云硬盘售罄明细</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SataSoldOutDetail")]
+        [Newtonsoft.Json.JsonProperty("SataSoldOutDetail")]
         public FamilyResourceStat[] SataSoldOutDetail{ get; set; }
 
         /// <summary>
         /// <p>本地盘信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalDiskInfo")]
+        [Newtonsoft.Json.JsonProperty("LocalDiskInfo")]
         public LocalDiskInfo LocalDiskInfo{ get; set; }
 
         /// <summary>
         /// <p>云盘块数取值范围</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskCountRange")]
+        [Newtonsoft.Json.JsonProperty("DiskCountRange")]
         public DiskCountRange DiskCountRange{ get; set; }
 
         /// <summary>
         /// <p>增强型SSD是否可用</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HSsdAvailable")]
+        [Newtonsoft.Json.JsonProperty("HSsdAvailable")]
         public bool? HSsdAvailable{ get; set; }
 
         /// <summary>
         /// <p>增强型SSD机型售罄原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HSsdSoldOutReason")]
+        [Newtonsoft.Json.JsonProperty("HSsdSoldOutReason")]
         public string HSsdSoldOutReason{ get; set; }
 
         /// <summary>
         /// <p>增强型SSD售罄明细</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HSsdSoldOutDetail")]
+        [Newtonsoft.Json.JsonProperty("HSsdSoldOutDetail")]
         public FamilyResourceStat[] HSsdSoldOutDetail{ get; set; }
 
         /// <summary>
         /// <p>增强型SSD磁盘取值范围</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HSsdDiskSizeRange")]
+        [Newtonsoft.Json.JsonProperty("HSsdDiskSizeRange")]
         public DiskSizeRange HSsdDiskSizeRange{ get; set; }
 
         /// <summary>
         /// <p>吞吐型云盘是否可用</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThroughputAvailable")]
+        [Newtonsoft.Json.JsonProperty("ThroughputAvailable")]
         public bool? ThroughputAvailable{ get; set; }
 
         /// <summary>
         /// <p>吞吐型云盘售罄原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThroughputSoldOutReason")]
+        [Newtonsoft.Json.JsonProperty("ThroughputSoldOutReason")]
         public string ThroughputSoldOutReason{ get; set; }
 
         /// <summary>
         /// <p>吞吐型云硬盘售罄</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThroughputSoldOutDetail")]
+        [Newtonsoft.Json.JsonProperty("ThroughputSoldOutDetail")]
         public FamilyResourceStat[] ThroughputSoldOutDetail{ get; set; }
 
         /// <summary>
         /// <p>吞吐型云盘取值范围</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThroughputDiskSizeRange")]
+        [Newtonsoft.Json.JsonProperty("ThroughputDiskSizeRange")]
         public DiskSizeRange ThroughputDiskSizeRange{ get; set; }
 
         /// <summary>
         /// <p>BigData盘是否可售</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BigDataAvailable")]
+        [Newtonsoft.Json.JsonProperty("BigDataAvailable")]
         public bool? BigDataAvailable{ get; set; }
 
         /// <summary>
         /// <p>BigData盘售罄原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BigDataSoldOutReason")]
+        [Newtonsoft.Json.JsonProperty("BigDataSoldOutReason")]
         public string BigDataSoldOutReason{ get; set; }
 
         /// <summary>
         /// <p>大数据型云硬盘售罄明细</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BigDataSoldOutDetail")]
+        [Newtonsoft.Json.JsonProperty("BigDataSoldOutDetail")]
         public FamilyResourceStat[] BigDataSoldOutDetail{ get; set; }
 
         /// <summary>
         /// <p>BigData磁盘取值范围</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BigDataDiskSizeRange")]
+        [Newtonsoft.Json.JsonProperty("BigDataDiskSizeRange")]
         public DiskSizeRange BigDataDiskSizeRange{ get; set; }
 
         /// <summary>
         /// <p>HighIO盘是否可售</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HighIOAvailable")]
+        [Newtonsoft.Json.JsonProperty("HighIOAvailable")]
         public bool? HighIOAvailable{ get; set; }
 
         /// <summary>
         /// <p>HighIO盘售罄原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HighIOSoldOutReason")]
+        [Newtonsoft.Json.JsonProperty("HighIOSoldOutReason")]
         public string HighIOSoldOutReason{ get; set; }
 
         /// <summary>
         /// <p>高IO型云硬盘售罄明细</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HighIOSoldOutDetail")]
+        [Newtonsoft.Json.JsonProperty("HighIOSoldOutDetail")]
         public FamilyResourceStat[] HighIOSoldOutDetail{ get; set; }
 
         /// <summary>
         /// <p>HighIO磁盘取值范围</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HighIODiskSizeRange")]
+        [Newtonsoft.Json.JsonProperty("HighIODiskSizeRange")]
         public DiskSizeRange HighIODiskSizeRange{ get; set; }
 
         /// <summary>
         /// <p>Bssd盘是否可售</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BssdAvailable")]
+        [Newtonsoft.Json.JsonProperty("BssdAvailable")]
         public bool? BssdAvailable{ get; set; }
 
         /// <summary>
         /// <p>Bssd盘售罄原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BssdSoldOutReason")]
+        [Newtonsoft.Json.JsonProperty("BssdSoldOutReason")]
         public string BssdSoldOutReason{ get; set; }
 
         /// <summary>
         /// <p>Bssd盘取值范围</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BssdDiskSizeRange")]
+        [Newtonsoft.Json.JsonProperty("BssdDiskSizeRange")]
         public DiskSizeRange BssdDiskSizeRange{ get; set; }
 
         /// <summary>
         /// <p>通用型SSD云硬盘售罄明细</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BssdSoldOutDetail")]
+        [Newtonsoft.Json.JsonProperty("BssdSoldOutDetail")]
         public FamilyResourceStat[] BssdSoldOutDetail{ get; set; }
 
         /// <summary>
         /// <p>GpuInfo</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GpuInfo")]
+        [Newtonsoft.Json.JsonProperty("GpuInfo")]
         public GpuInfo GpuInfo{ get; set; }
 
 

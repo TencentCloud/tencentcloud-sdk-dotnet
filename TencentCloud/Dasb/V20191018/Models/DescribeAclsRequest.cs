@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAclsRequest : AbstractModel
+    public class DescribeAclsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问权限ID集合
         /// </summary>
-        [JsonProperty("IdSet")]
+        [Newtonsoft.Json.JsonProperty("IdSet")]
         public ulong?[] IdSet{ get; set; }
 
         /// <summary>
         /// 访问权限名称，模糊查询，最长64字符
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 分页偏移位置，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页条目数量，默认20，最大500
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 是否根据Name进行精确查询，默认值false
         /// </summary>
-        [JsonProperty("Exact")]
+        [Newtonsoft.Json.JsonProperty("Exact")]
         public bool? Exact{ get; set; }
 
         /// <summary>
         /// 有访问权限的用户ID集合
         /// </summary>
-        [JsonProperty("AuthorizedUserIdSet")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedUserIdSet")]
         public ulong?[] AuthorizedUserIdSet{ get; set; }
 
         /// <summary>
         /// 有访问权限的资产ID集合
         /// </summary>
-        [JsonProperty("AuthorizedDeviceIdSet")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedDeviceIdSet")]
         public ulong?[] AuthorizedDeviceIdSet{ get; set; }
 
         /// <summary>
         /// 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 部门ID，用于过滤属于某个部门的访问权限
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// 过滤数组
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

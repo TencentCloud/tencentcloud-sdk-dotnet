@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrganizationGroupInvitationLinkResponse : AbstractModel
+    public class CreateOrganizationGroupInvitationLinkResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加入集团二维码链接，子企业的管理员可以直接扫码进入。
         /// 注意:1. 该链接有效期时间为ExpireTime，同时需要注意保密，不要外泄给无关用户。2. 该链接不支持小程序嵌入，仅支持<b>移动端浏览器</b>打开。3. <font color="red">生成的链路后面不能再增加参数</font>（会出现覆盖链接中已有参数导致错误）
         /// </summary>
-        [JsonProperty("Link")]
+        [Newtonsoft.Json.JsonProperty("Link")]
         public string Link{ get; set; }
 
         /// <summary>
         /// 到期时间（以秒为单位的时间戳）
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 2. 该链接不支持小程序嵌入，仅支持<b>移动端浏览器</b>打开。
         /// 3. <font color="red">生成的链路后面不能再增加参数</font>（会出现覆盖链接中已有参数导致错误）
         /// </summary>
-        [JsonProperty("JumpUrl")]
+        [Newtonsoft.Json.JsonProperty("JumpUrl")]
         public string JumpUrl{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 注： <font color="red">生成的链路后面不能再增加参数</font>
         /// </summary>
-        [JsonProperty("MiniAppPath")]
+        [Newtonsoft.Json.JsonProperty("MiniAppPath")]
         public string MiniAppPath{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

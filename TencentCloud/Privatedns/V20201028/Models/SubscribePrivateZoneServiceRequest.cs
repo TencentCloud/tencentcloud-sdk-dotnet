@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribePrivateZoneServiceRequest : AbstractModel
+    public class SubscribePrivateZoneServiceRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BirthCert : AbstractModel
+    public class BirthCert : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新生儿信息
         /// </summary>
-        [JsonProperty("NeonatalInfo")]
+        [Newtonsoft.Json.JsonProperty("NeonatalInfo")]
         public NeonatalInfo NeonatalInfo{ get; set; }
 
         /// <summary>
         /// 母亲信息
         /// </summary>
-        [JsonProperty("MotherInfo")]
+        [Newtonsoft.Json.JsonProperty("MotherInfo")]
         public ParentInfo MotherInfo{ get; set; }
 
         /// <summary>
         /// 父亲信息
         /// </summary>
-        [JsonProperty("FatherInfo")]
+        [Newtonsoft.Json.JsonProperty("FatherInfo")]
         public ParentInfo FatherInfo{ get; set; }
 
         /// <summary>
         /// 签发信息
         /// </summary>
-        [JsonProperty("IssueInfo")]
+        [Newtonsoft.Json.JsonProperty("IssueInfo")]
         public IssueInfo IssueInfo{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

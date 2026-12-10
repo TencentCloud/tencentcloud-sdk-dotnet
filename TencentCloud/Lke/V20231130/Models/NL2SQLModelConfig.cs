@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NL2SQLModelConfig : AbstractModel
+    public class NL2SQLModelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public AppModelDetailInfo Model{ get; set; }
 
 

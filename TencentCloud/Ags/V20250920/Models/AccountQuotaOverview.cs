@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountQuotaOverview : AbstractModel
+    public class AccountQuotaOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主账号各资源维度的配额上限</p>
         /// </summary>
-        [JsonProperty("Quota")]
+        [Newtonsoft.Json.JsonProperty("Quota")]
         public QuotaResourceInfo Quota{ get; set; }
 
         /// <summary>
         /// <p>主账号各资源维度的当前用量</p>
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public QuotaResourceInfo Usage{ get; set; }
 
 

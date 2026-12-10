@@ -17,104 +17,102 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusNotificationItem : AbstractModel
+    public class PrometheusNotificationItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否启用</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>通道类型，默认为amp，支持以下<br>amp<br>webhook<br>alertmanager</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>如果Type为webhook, 则该字段为必填项</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebHook")]
+        [Newtonsoft.Json.JsonProperty("WebHook")]
         public string WebHook{ get; set; }
 
         /// <summary>
         /// <p>如果Type为alertmanager, 则该字段为必填项</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlertManager")]
+        [Newtonsoft.Json.JsonProperty("AlertManager")]
         public PrometheusAlertManagerConfig AlertManager{ get; set; }
 
         /// <summary>
         /// <p>收敛时间</p>
         /// </summary>
-        [JsonProperty("RepeatInterval")]
+        [Newtonsoft.Json.JsonProperty("RepeatInterval")]
         public string RepeatInterval{ get; set; }
 
         /// <summary>
         /// <p>生效起始时间</p>
         /// </summary>
-        [JsonProperty("TimeRangeStart")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeStart")]
         public string TimeRangeStart{ get; set; }
 
         /// <summary>
         /// <p>生效结束时间</p>
         /// </summary>
-        [JsonProperty("TimeRangeEnd")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeEnd")]
         public string TimeRangeEnd{ get; set; }
 
         /// <summary>
         /// <p>告警通知方式。目前有SMS、EMAIL、CALL、WECHAT方式。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotifyWay")]
+        [Newtonsoft.Json.JsonProperty("NotifyWay")]
         public string[] NotifyWay{ get; set; }
 
         /// <summary>
         /// <p>告警接收组（用户组）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiverGroups")]
+        [Newtonsoft.Json.JsonProperty("ReceiverGroups")]
         public string[] ReceiverGroups{ get; set; }
 
         /// <summary>
         /// <p>电话告警顺序。<br>注：NotifyWay选择CALL，采用该参数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneNotifyOrder")]
+        [Newtonsoft.Json.JsonProperty("PhoneNotifyOrder")]
         public ulong?[] PhoneNotifyOrder{ get; set; }
 
         /// <summary>
         /// <p>电话告警次数。<br>注：NotifyWay选择CALL，采用该参数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneCircleTimes")]
+        [Newtonsoft.Json.JsonProperty("PhoneCircleTimes")]
         public long? PhoneCircleTimes{ get; set; }
 
         /// <summary>
         /// <p>电话告警轮内间隔。单位：秒<br>注：NotifyWay选择CALL，采用该参数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneInnerInterval")]
+        [Newtonsoft.Json.JsonProperty("PhoneInnerInterval")]
         public long? PhoneInnerInterval{ get; set; }
 
         /// <summary>
         /// <p>电话告警轮外间隔。单位：秒<br>注：NotifyWay选择CALL，采用该参数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneCircleInterval")]
+        [Newtonsoft.Json.JsonProperty("PhoneCircleInterval")]
         public long? PhoneCircleInterval{ get; set; }
 
         /// <summary>
         /// <p>电话告警触达通知<br>注：NotifyWay选择CALL，采用该参数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhoneArriveNotice")]
+        [Newtonsoft.Json.JsonProperty("PhoneArriveNotice")]
         public bool? PhoneArriveNotice{ get; set; }
 
 

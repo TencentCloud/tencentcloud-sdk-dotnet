@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStationsResponse : AbstractModel
+    public class DescribeStationsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数量
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 分页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 当前页station数量
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// 剩余数量（total-offset-size），通过这个值判断是否还有下一页
         /// </summary>
-        [JsonProperty("HaveMore")]
+        [Newtonsoft.Json.JsonProperty("HaveMore")]
         public ulong? HaveMore{ get; set; }
 
         /// <summary>
         /// Stations 素材库列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Stations")]
+        [Newtonsoft.Json.JsonProperty("Stations")]
         public Station[] Stations{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Events : AbstractModel
+    public class Events : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间，秒级时间戳
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public long? EventTime{ get; set; }
 
         /// <summary>
         /// 事件类型 1:注册 2:心跳 4:录制异常 5:播放异常 6:流中断
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
         /// 事件描述
         /// </summary>
-        [JsonProperty("EventDesc")]
+        [Newtonsoft.Json.JsonProperty("EventDesc")]
         public string EventDesc{ get; set; }
 
         /// <summary>
         /// 设备类型
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public long? DeviceType{ get; set; }
 
         /// <summary>
         /// 设备地址
         /// </summary>
-        [JsonProperty("DeviceAddress")]
+        [Newtonsoft.Json.JsonProperty("DeviceAddress")]
         public string DeviceAddress{ get; set; }
 
         /// <summary>
         /// 设备Id
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 通道Id
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// 事件日志
         /// </summary>
-        [JsonProperty("EventLog")]
+        [Newtonsoft.Json.JsonProperty("EventLog")]
         public string EventLog{ get; set; }
 
         /// <summary>
         /// 设备备注名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
 

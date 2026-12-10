@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EncryptByWhiteBoxRequest : AbstractModel
+    public class EncryptByWhiteBoxRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 白盒密钥的全局唯一标识符
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 待加密的文本， base64编码，文本的原始长度最大不超过4KB
         /// </summary>
-        [JsonProperty("PlainText")]
+        [Newtonsoft.Json.JsonProperty("PlainText")]
         public string PlainText{ get; set; }
 
         /// <summary>
         /// 初始化向量，大小为 16 Bytes，加密算法会使用到, base64编码；如果不传，则由后端服务随机生成。用户需要自行保存该值，作为解密的参数。
         /// </summary>
-        [JsonProperty("InitializationVector")]
+        [Newtonsoft.Json.JsonProperty("InitializationVector")]
         public string InitializationVector{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Electrocardiogram : AbstractModel
+    public class Electrocardiogram : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 心电图详情
         /// </summary>
-        [JsonProperty("EcgDescription")]
+        [Newtonsoft.Json.JsonProperty("EcgDescription")]
         public EcgDescription EcgDescription{ get; set; }
 
         /// <summary>
         /// 心电图诊断
         /// </summary>
-        [JsonProperty("EcgDiagnosis")]
+        [Newtonsoft.Json.JsonProperty("EcgDiagnosis")]
         public EcgDiagnosis EcgDiagnosis{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

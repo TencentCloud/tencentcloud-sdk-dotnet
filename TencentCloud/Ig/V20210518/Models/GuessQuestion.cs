@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ig.V20210518.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GuessQuestion : AbstractModel
+    public class GuessQuestion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 问题标题
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
 

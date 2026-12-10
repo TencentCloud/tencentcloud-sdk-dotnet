@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchItem : AbstractModel
+    public class SearchItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支持搜索的类型
         /// </summary>
-        [JsonProperty("SearchType")]
+        [Newtonsoft.Json.JsonProperty("SearchType")]
         public string SearchType{ get; set; }
 
         /// <summary>
         /// 支持搜索的值
         /// </summary>
-        [JsonProperty("SearchValue")]
+        [Newtonsoft.Json.JsonProperty("SearchValue")]
         public string SearchValue{ get; set; }
 
 

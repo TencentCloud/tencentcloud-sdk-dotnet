@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupOrderIndexData : AbstractModel
+    public class SecurityGroupOrderIndexData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业安全组规则当前执行顺序
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public ulong? OrderIndex{ get; set; }
 
         /// <summary>
         /// 企业安全组规则更新目标执行顺序
         /// </summary>
-        [JsonProperty("NewOrderIndex")]
+        [Newtonsoft.Json.JsonProperty("NewOrderIndex")]
         public ulong? NewOrderIndex{ get; set; }
 
 

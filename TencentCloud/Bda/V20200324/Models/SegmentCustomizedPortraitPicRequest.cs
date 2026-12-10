@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bda.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SegmentCustomizedPortraitPicRequest : AbstractModel
+    public class SegmentCustomizedPortraitPicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 此参数为分割选项，请根据需要选择自己所想从图片中分割的部分。注意所有选项均为非必选，如未选择则值默认为false, 但是必须要保证多于一个选项的描述为true。
         /// </summary>
-        [JsonProperty("SegmentationOptions")]
+        [Newtonsoft.Json.JsonProperty("SegmentationOptions")]
         public SegmentationOptions SegmentationOptions{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Bda.V20200324.Models
         /// 图片分辨率须小于2000*2000。 
         /// 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Bda.V20200324.Models
         /// 非腾讯云存储的Url速度和稳定性可能受一定影响。 
         /// 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

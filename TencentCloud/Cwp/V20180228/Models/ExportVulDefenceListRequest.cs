@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportVulDefenceListRequest : AbstractModel
+    public class ExportVulDefenceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤条件：Keywords: 漏洞名称或CVE编号模糊匹配, Level精确匹配
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 导出字段，默认全导出
         /// </summary>
-        [JsonProperty("Where")]
+        [Newtonsoft.Json.JsonProperty("Where")]
         public string[] Where{ get; set; }
 
 

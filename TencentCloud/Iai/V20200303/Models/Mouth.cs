@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Mouth : AbstractModel
+    public class Mouth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否张嘴信息。
         /// AttributeItem对应的Type为 —— 0：不张嘴，1：张嘴。
         /// </summary>
-        [JsonProperty("MouthOpen")]
+        [Newtonsoft.Json.JsonProperty("MouthOpen")]
         public AttributeItem MouthOpen{ get; set; }
 
 

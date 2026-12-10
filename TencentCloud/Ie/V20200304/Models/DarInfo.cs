@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DarInfo : AbstractModel
+    public class DarInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 2：拉伸，对每一帧进行拉伸，填满整个画面，可能导致转码后的视频被“压扁“或者“拉长“。
         /// 默认为2。
         /// </summary>
-        [JsonProperty("FillMode")]
+        [Newtonsoft.Json.JsonProperty("FillMode")]
         public ulong? FillMode{ get; set; }
 
 

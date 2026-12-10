@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterTopology : AbstractModel
+    public class ClusterTopology : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RW 节点拓扑。
         /// 说明：NodeId 可通过 [DescribeDBInstances](https://cloud.tencent.com/document/product/236/15872) 获取。
         /// </summary>
-        [JsonProperty("ReadWriteNode")]
+        [Newtonsoft.Json.JsonProperty("ReadWriteNode")]
         public ReadWriteNode ReadWriteNode{ get; set; }
 
         /// <summary>
         /// RO 节点拓扑。
         /// 说明：NodeId 可通过 [DescribeDBInstances](https://cloud.tencent.com/document/product/236/15872) 获取。
         /// </summary>
-        [JsonProperty("ReadOnlyNodes")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyNodes")]
         public ReadonlyNode[] ReadOnlyNodes{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteEmailIdentityRequest : AbstractModel
+    public class DeleteEmailIdentityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发信域名
         /// </summary>
-        [JsonProperty("EmailIdentity")]
+        [Newtonsoft.Json.JsonProperty("EmailIdentity")]
         public string EmailIdentity{ get; set; }
 
 

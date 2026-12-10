@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Account : AbstractModel
+    public class Account : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 云镜客户端唯一Uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 主机内网IP。
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// 主机名称。
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 帐号名。
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// 帐号所属组。
         /// </summary>
-        [JsonProperty("Groups")]
+        [Newtonsoft.Json.JsonProperty("Groups")]
         public string Groups{ get; set; }
 
         /// <summary>
@@ -65,19 +63,19 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>ORDINARY：普通帐号</li>
         /// <li>SUPPER：超级管理员帐号</li>
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public string Privilege{ get; set; }
 
         /// <summary>
         /// 帐号创建时间。
         /// </summary>
-        [JsonProperty("AccountCreateTime")]
+        [Newtonsoft.Json.JsonProperty("AccountCreateTime")]
         public string AccountCreateTime{ get; set; }
 
         /// <summary>
         /// 帐号最后登录时间。
         /// </summary>
-        [JsonProperty("LastLoginTime")]
+        [Newtonsoft.Json.JsonProperty("LastLoginTime")]
         public string LastLoginTime{ get; set; }
 
 

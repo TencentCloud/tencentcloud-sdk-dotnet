@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetMsgRecordRequest : AbstractModel
+    public class GetMsgRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接入类型， 5-API 访客，目前仅支持传5
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 数量,  数量需大于2, 最大1000
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 会话sessionid。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 应用AppKey, 当Type=5[API访客]时, 该字段必填  :</br>  获取方式:</br>   1、应用发布后在应用页面[发布管理]-[调用信息]-[API管理]处获取</br>   2、参考 https://cloud.tencent.com/document/product/1759/109469 第二项
         /// </summary>
-        [JsonProperty("BotAppKey")]
+        [Newtonsoft.Json.JsonProperty("BotAppKey")]
         public string BotAppKey{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// 体验用于创建应用测试的时候使用，正式是应用发布后对外的时候使用
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public ulong? Scene{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// LastRecordId 和MidRecordId都不填的时候，默认从最新的消息ID开始取。
         /// </summary>
-        [JsonProperty("LastRecordId")]
+        [Newtonsoft.Json.JsonProperty("LastRecordId")]
         public string LastRecordId{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// LastRecordId 和MidRecordId都不填的时候，默认从最新的消息Id开始取
         /// </summary>
-        [JsonProperty("MidRecordId")]
+        [Newtonsoft.Json.JsonProperty("MidRecordId")]
         public string MidRecordId{ get; set; }
 
 

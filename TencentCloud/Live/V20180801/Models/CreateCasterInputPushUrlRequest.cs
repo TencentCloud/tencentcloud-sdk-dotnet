@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCasterInputPushUrlRequest : AbstractModel
+    public class CreateCasterInputPushUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导播台ID
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public ulong? CasterId{ get; set; }
 
         /// <summary>
         /// 请求生成推流地址的输入Index。
         /// 允许范围[1,24]。
         /// </summary>
-        [JsonProperty("InputIndex")]
+        [Newtonsoft.Json.JsonProperty("InputIndex")]
         public ulong? InputIndex{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 范围[rtmp,webrtc]。
         /// 注：获取webrtc推流地址时，需配合腾讯云快直播推流sdk才可成功推流。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
 

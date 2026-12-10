@@ -17,182 +17,180 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TreatmentRecord : AbstractModel
+    public class TreatmentRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 入院
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DmissionCondition")]
+        [Newtonsoft.Json.JsonProperty("DmissionCondition")]
         [System.Obsolete]
         public string DmissionCondition{ get; set; }
 
         /// <summary>
         /// 主诉
         /// </summary>
-        [JsonProperty("ChiefComplaint")]
+        [Newtonsoft.Json.JsonProperty("ChiefComplaint")]
         public string ChiefComplaint{ get; set; }
 
         /// <summary>
         /// 现病史
         /// </summary>
-        [JsonProperty("DiseasePresent")]
+        [Newtonsoft.Json.JsonProperty("DiseasePresent")]
         [System.Obsolete]
         public string DiseasePresent{ get; set; }
 
         /// <summary>
         /// 主要症状体征
         /// </summary>
-        [JsonProperty("SymptomsAndSigns")]
+        [Newtonsoft.Json.JsonProperty("SymptomsAndSigns")]
         public string SymptomsAndSigns{ get; set; }
 
         /// <summary>
         /// 辅助检查
         /// </summary>
-        [JsonProperty("AuxiliaryExamination")]
+        [Newtonsoft.Json.JsonProperty("AuxiliaryExamination")]
         public string AuxiliaryExamination{ get; set; }
 
         /// <summary>
         /// 体格检查
         /// </summary>
-        [JsonProperty("BodyExamination")]
+        [Newtonsoft.Json.JsonProperty("BodyExamination")]
         public string BodyExamination{ get; set; }
 
         /// <summary>
         /// 专科检查
         /// </summary>
-        [JsonProperty("SpecialistExamination")]
+        [Newtonsoft.Json.JsonProperty("SpecialistExamination")]
         public string SpecialistExamination{ get; set; }
 
         /// <summary>
         /// 精神检查
         /// </summary>
-        [JsonProperty("MentalExamination")]
+        [Newtonsoft.Json.JsonProperty("MentalExamination")]
         public string MentalExamination{ get; set; }
 
         /// <summary>
         /// 检查记录
         /// </summary>
-        [JsonProperty("CheckRecord")]
+        [Newtonsoft.Json.JsonProperty("CheckRecord")]
         public string CheckRecord{ get; set; }
 
         /// <summary>
         /// 化验结果
         /// </summary>
-        [JsonProperty("InspectResult")]
+        [Newtonsoft.Json.JsonProperty("InspectResult")]
         public string InspectResult{ get; set; }
 
         /// <summary>
         /// 切口愈合情况
         /// </summary>
-        [JsonProperty("IncisionHealing")]
+        [Newtonsoft.Json.JsonProperty("IncisionHealing")]
         public string IncisionHealing{ get; set; }
 
         /// <summary>
         /// 处理意见
         /// </summary>
-        [JsonProperty("TreatmentSuggestion")]
+        [Newtonsoft.Json.JsonProperty("TreatmentSuggestion")]
         public string TreatmentSuggestion{ get; set; }
 
         /// <summary>
         /// 门诊随访要求
         /// </summary>
-        [JsonProperty("FollowUpRequirements")]
+        [Newtonsoft.Json.JsonProperty("FollowUpRequirements")]
         public string FollowUpRequirements{ get; set; }
 
         /// <summary>
         /// 诊疗经过
         /// </summary>
-        [JsonProperty("CheckAndTreatmentProcess")]
+        [Newtonsoft.Json.JsonProperty("CheckAndTreatmentProcess")]
         public string CheckAndTreatmentProcess{ get; set; }
 
         /// <summary>
         /// 手术经过
         /// </summary>
-        [JsonProperty("SurgeryCondition")]
+        [Newtonsoft.Json.JsonProperty("SurgeryCondition")]
         public string SurgeryCondition{ get; set; }
 
         /// <summary>
         /// 入院情况
         /// </summary>
-        [JsonProperty("ConditionChanges")]
+        [Newtonsoft.Json.JsonProperty("ConditionChanges")]
         public string ConditionChanges{ get; set; }
 
         /// <summary>
         /// 出院情况
         /// </summary>
-        [JsonProperty("DischargeCondition")]
+        [Newtonsoft.Json.JsonProperty("DischargeCondition")]
         public string DischargeCondition{ get; set; }
 
         /// <summary>
         /// pTNM信息
         /// </summary>
-        [JsonProperty("PTNM")]
+        [Newtonsoft.Json.JsonProperty("PTNM")]
         public string PTNM{ get; set; }
 
         /// <summary>
         /// pTNMM信息
         /// </summary>
-        [JsonProperty("PTNMM")]
+        [Newtonsoft.Json.JsonProperty("PTNMM")]
         public string PTNMM{ get; set; }
 
         /// <summary>
         /// pTNMN信息
         /// </summary>
-        [JsonProperty("PTNMN")]
+        [Newtonsoft.Json.JsonProperty("PTNMN")]
         public string PTNMN{ get; set; }
 
         /// <summary>
         /// pTNMT信息
         /// </summary>
-        [JsonProperty("PTNMT")]
+        [Newtonsoft.Json.JsonProperty("PTNMT")]
         public string PTNMT{ get; set; }
 
         /// <summary>
         /// ECOG信息
         /// </summary>
-        [JsonProperty("ECOG")]
+        [Newtonsoft.Json.JsonProperty("ECOG")]
         public string ECOG{ get; set; }
 
         /// <summary>
         /// NRS信息
         /// </summary>
-        [JsonProperty("NRS")]
+        [Newtonsoft.Json.JsonProperty("NRS")]
         public string NRS{ get; set; }
 
         /// <summary>
         /// KPS信息
         /// </summary>
-        [JsonProperty("KPS")]
+        [Newtonsoft.Json.JsonProperty("KPS")]
         public string KPS{ get; set; }
 
         /// <summary>
         /// 死亡日期
         /// </summary>
-        [JsonProperty("DeathDate")]
+        [Newtonsoft.Json.JsonProperty("DeathDate")]
         public string DeathDate{ get; set; }
 
         /// <summary>
         /// 复发日期
         /// </summary>
-        [JsonProperty("RelapseDate")]
+        [Newtonsoft.Json.JsonProperty("RelapseDate")]
         public string RelapseDate{ get; set; }
 
         /// <summary>
         /// 观测天数
         /// </summary>
-        [JsonProperty("ObservationDays")]
+        [Newtonsoft.Json.JsonProperty("ObservationDays")]
         public string ObservationDays{ get; set; }
 
         /// <summary>
         /// 入院
         /// </summary>
-        [JsonProperty("AdmissionCondition")]
+        [Newtonsoft.Json.JsonProperty("AdmissionCondition")]
         public string AdmissionCondition{ get; set; }
 
 

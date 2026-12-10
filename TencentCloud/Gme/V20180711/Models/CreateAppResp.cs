@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAppResp : AbstractModel
+    public class CreateAppResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID，由后台自动生成。
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public ulong? BizId{ get; set; }
 
         /// <summary>
         /// 应用名称，透传输入参数的AppName
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 项目ID，透传输入的ProjectId
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 应用密钥，GME SDK初始化时使用
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// 服务创建时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 实时语音服务配置数据
         /// </summary>
-        [JsonProperty("RealtimeSpeechConf")]
+        [Newtonsoft.Json.JsonProperty("RealtimeSpeechConf")]
         public RealtimeSpeechConf RealtimeSpeechConf{ get; set; }
 
         /// <summary>
         /// 语音消息服务配置数据
         /// </summary>
-        [JsonProperty("VoiceMessageConf")]
+        [Newtonsoft.Json.JsonProperty("VoiceMessageConf")]
         public VoiceMessageConf VoiceMessageConf{ get; set; }
 
         /// <summary>
         /// 语音分析服务配置数据
         /// </summary>
-        [JsonProperty("VoiceFilterConf")]
+        [Newtonsoft.Json.JsonProperty("VoiceFilterConf")]
         public VoiceFilterConf VoiceFilterConf{ get; set; }
 
         /// <summary>
         /// 语音转文本服务配置数据
         /// </summary>
-        [JsonProperty("AsrConf")]
+        [Newtonsoft.Json.JsonProperty("AsrConf")]
         public AsrConf AsrConf{ get; set; }
 
 

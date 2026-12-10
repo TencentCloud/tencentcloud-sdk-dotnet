@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CatalogAutoCollectConfig : AbstractModel
+    public class CatalogAutoCollectConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计算资源ID，必填；目录落库后由采集编排校验，资源可用性及网络等由采集流程校验。
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// 采集调度配置，必填；复用现有 MetaCollectTriggerConfig，目录落库后由既有采集校验。
         /// </summary>
-        [JsonProperty("TriggerConfig")]
+        [Newtonsoft.Json.JsonProperty("TriggerConfig")]
         public MetaCollectTriggerConfig TriggerConfig{ get; set; }
 
 

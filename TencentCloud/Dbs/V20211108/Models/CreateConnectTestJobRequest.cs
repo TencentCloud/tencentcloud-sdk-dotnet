@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateConnectTestJobRequest : AbstractModel
+    public class CreateConnectTestJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份源实例信息。
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public BackupEndpoint Endpoint{ get; set; }
 
 

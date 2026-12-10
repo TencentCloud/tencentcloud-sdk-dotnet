@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchKnowledgeRequest : AbstractModel
+    public class SearchKnowledgeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>检索高级配置</p>
         /// </summary>
-        [JsonProperty("AdvancedConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvancedConfig")]
         public SearchAdvancedConfig AdvancedConfig{ get; set; }
 
         /// <summary>
         /// <p>检索输入</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public SearchInput Input{ get; set; }
 
         /// <summary>
         /// <p>检索上下文</p>
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public SearchContext Context{ get; set; }
 
         /// <summary>
         /// <p>计费信息</p>
         /// </summary>
-        [JsonProperty("SearchBilling")]
+        [Newtonsoft.Json.JsonProperty("SearchBilling")]
         public SearchBilling SearchBilling{ get; set; }
 
 

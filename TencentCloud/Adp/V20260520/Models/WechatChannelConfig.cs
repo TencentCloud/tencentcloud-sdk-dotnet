@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WechatChannelConfig : AbstractModel
+    public class WechatChannelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>授权二维码URL（创建后回填）</p>
         /// </summary>
-        [JsonProperty("QrcodeUrl")]
+        [Newtonsoft.Json.JsonProperty("QrcodeUrl")]
         public string QrcodeUrl{ get; set; }
 
         /// <summary>
         /// <p>公众号/小程序AppId（授权后回填）</p>
         /// </summary>
-        [JsonProperty("WechatAppId")]
+        [Newtonsoft.Json.JsonProperty("WechatAppId")]
         public string WechatAppId{ get; set; }
 
         /// <summary>
         /// <p>公众号/小程序RefreshToken（授权后回填）</p>
         /// </summary>
-        [JsonProperty("WechatRefreshToken")]
+        [Newtonsoft.Json.JsonProperty("WechatRefreshToken")]
         public string WechatRefreshToken{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayLLMModelFallbackRule : AbstractModel
+    public class CloudNativeAPIGatewayLLMModelFallbackRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备选模型，主模型不可用时将依次按顺序尝试。
         /// </summary>
-        [JsonProperty("FallbackModels")]
+        [Newtonsoft.Json.JsonProperty("FallbackModels")]
         public string[] FallbackModels{ get; set; }
 
 

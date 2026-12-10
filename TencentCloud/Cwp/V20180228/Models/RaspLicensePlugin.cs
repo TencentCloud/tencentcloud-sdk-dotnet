@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RaspLicensePlugin : AbstractModel
+    public class RaspLicensePlugin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// java进程pid
         /// </summary>
-        [JsonProperty("PID")]
+        [Newtonsoft.Json.JsonProperty("PID")]
         public ulong? PID{ get; set; }
 
         /// <summary>
         /// java主类
         /// </summary>
-        [JsonProperty("MainClass")]
+        [Newtonsoft.Json.JsonProperty("MainClass")]
         public string MainClass{ get; set; }
 
         /// <summary>
         /// 0: 注入中, 1: 注入成功, 2: 插件超时, 3: 插件退出, 4: 注入失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 错误详情
         /// </summary>
-        [JsonProperty("ErrorLog")]
+        [Newtonsoft.Json.JsonProperty("ErrorLog")]
         public string ErrorLog{ get; set; }
 
         /// <summary>
         /// 注入失败原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 注入时间
         /// </summary>
-        [JsonProperty("InjectTime")]
+        [Newtonsoft.Json.JsonProperty("InjectTime")]
         public string InjectTime{ get; set; }
 
 

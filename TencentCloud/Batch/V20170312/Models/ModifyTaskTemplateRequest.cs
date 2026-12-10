@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTaskTemplateRequest : AbstractModel
+    public class ModifyTaskTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务模板ID; 详见[任务模版](https://cloud.tencent.com/document/product/599/15902)。
         /// </summary>
-        [JsonProperty("TaskTemplateId")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateId")]
         public string TaskTemplateId{ get; set; }
 
         /// <summary>
         /// 任务模板名称；字节长度限制60。
         /// </summary>
-        [JsonProperty("TaskTemplateName")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateName")]
         public string TaskTemplateName{ get; set; }
 
         /// <summary>
         /// 任务模板描述；字节长度限制200。
         /// </summary>
-        [JsonProperty("TaskTemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateDescription")]
         public string TaskTemplateDescription{ get; set; }
 
         /// <summary>
         /// 任务模板信息
         /// </summary>
-        [JsonProperty("TaskTemplateInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateInfo")]
         public Task TaskTemplateInfo{ get; set; }
 
 

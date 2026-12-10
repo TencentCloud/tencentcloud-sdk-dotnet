@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadUpdateCertificateInstanceRequest : AbstractModel
+    public class UploadUpdateCertificateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>一键更新的旧证书ID。 通过查询该证书ID绑定的云资源，然后使用新证书对这些云资源进行更新</p>
         /// </summary>
-        [JsonProperty("OldCertificateId")]
+        [Newtonsoft.Json.JsonProperty("OldCertificateId")]
         public string OldCertificateId{ get; set; }
 
         /// <summary>
         /// <p>需要部署的资源类型，参数值可选（小写）：clb</p>
         /// </summary>
-        [JsonProperty("ResourceTypes")]
+        [Newtonsoft.Json.JsonProperty("ResourceTypes")]
         public string[] ResourceTypes{ get; set; }
 
         /// <summary>
         /// <p>公钥证书</p>
         /// </summary>
-        [JsonProperty("CertificatePublicKey")]
+        [Newtonsoft.Json.JsonProperty("CertificatePublicKey")]
         public string CertificatePublicKey{ get; set; }
 
         /// <summary>
         /// <p>私钥证书</p>
         /// </summary>
-        [JsonProperty("CertificatePrivateKey")]
+        [Newtonsoft.Json.JsonProperty("CertificatePrivateKey")]
         public string CertificatePrivateKey{ get; set; }
 
         /// <summary>
         /// <p>云资源需要部署的地域列表，支持地域的云资源类型必传，取值：clb</p>
         /// </summary>
-        [JsonProperty("ResourceTypesRegions")]
+        [Newtonsoft.Json.JsonProperty("ResourceTypesRegions")]
         public ResourceTypeRegions[] ResourceTypesRegions{ get; set; }
 
         /// <summary>
         /// <p>证书ID</p>
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
 

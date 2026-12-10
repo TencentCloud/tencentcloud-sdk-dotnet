@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmSampleConfig : AbstractModel
+    public class ApmSampleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
         /// 服务名
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 采样名字
         /// </summary>
-        [JsonProperty("SampleName")]
+        [Newtonsoft.Json.JsonProperty("SampleName")]
         public string SampleName{ get; set; }
 
         /// <summary>
         /// 接口名
         /// </summary>
-        [JsonProperty("OperationName")]
+        [Newtonsoft.Json.JsonProperty("OperationName")]
         public string OperationName{ get; set; }
 
         /// <summary>
         /// 采样的span数
         /// </summary>
-        [JsonProperty("SpanNum")]
+        [Newtonsoft.Json.JsonProperty("SpanNum")]
         public long? SpanNum{ get; set; }
 
         /// <summary>
         /// 采样配置开关 0 关 1 开
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// tags数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public APMKVItem[] Tags{ get; set; }
 
         /// <summary>
         /// 采样率
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
         /// 0=精确匹配（默认）；1=前缀匹配；2=后缀匹配
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public long? OperationType{ get; set; }
 
         /// <summary>
         /// 配置Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

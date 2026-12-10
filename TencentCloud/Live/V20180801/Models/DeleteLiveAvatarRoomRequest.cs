@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLiveAvatarRoomRequest : AbstractModel
+    public class DeleteLiveAvatarRoomRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 直播间ID。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
 

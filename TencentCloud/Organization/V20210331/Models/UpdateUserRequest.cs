@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateUserRequest : AbstractModel
+    public class UpdateUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 用户 ID。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户的名。
         /// </summary>
-        [JsonProperty("NewFirstName")]
+        [Newtonsoft.Json.JsonProperty("NewFirstName")]
         public string NewFirstName{ get; set; }
 
         /// <summary>
         /// 用户的姓。
         /// </summary>
-        [JsonProperty("NewLastName")]
+        [Newtonsoft.Json.JsonProperty("NewLastName")]
         public string NewLastName{ get; set; }
 
         /// <summary>
         /// 用户的显示名称。
         /// </summary>
-        [JsonProperty("NewDisplayName")]
+        [Newtonsoft.Json.JsonProperty("NewDisplayName")]
         public string NewDisplayName{ get; set; }
 
         /// <summary>
         /// 用户的描述。
         /// </summary>
-        [JsonProperty("NewDescription")]
+        [Newtonsoft.Json.JsonProperty("NewDescription")]
         public string NewDescription{ get; set; }
 
         /// <summary>
         /// 用户的电子邮箱。
         /// </summary>
-        [JsonProperty("NewEmail")]
+        [Newtonsoft.Json.JsonProperty("NewEmail")]
         public string NewEmail{ get; set; }
 
         /// <summary>
         /// 是否需要重置密码
         /// </summary>
-        [JsonProperty("NeedResetPassword")]
+        [Newtonsoft.Json.JsonProperty("NeedResetPassword")]
         public bool? NeedResetPassword{ get; set; }
 
 

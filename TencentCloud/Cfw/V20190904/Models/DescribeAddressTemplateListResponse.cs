@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAddressTemplateListResponse : AbstractModel
+    public class DescribeAddressTemplateListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模板总数</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// <p>模板列表数据</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public TemplateListInfo[] Data{ get; set; }
 
         /// <summary>
         /// <p>模板名称列表</p>
         /// </summary>
-        [JsonProperty("NameList")]
+        [Newtonsoft.Json.JsonProperty("NameList")]
         public string[] NameList{ get; set; }
 
         /// <summary>
         /// <p>Ip地址模板数量</p>
         /// </summary>
-        [JsonProperty("IpTemplateCount")]
+        [Newtonsoft.Json.JsonProperty("IpTemplateCount")]
         public long? IpTemplateCount{ get; set; }
 
         /// <summary>
         /// <p>域名地址模板数量</p>
         /// </summary>
-        [JsonProperty("DomainTemplateCount")]
+        [Newtonsoft.Json.JsonProperty("DomainTemplateCount")]
         public long? DomainTemplateCount{ get; set; }
 
         /// <summary>
         /// <p>协议端口模板数量</p>
         /// </summary>
-        [JsonProperty("PortTemplateCount")]
+        [Newtonsoft.Json.JsonProperty("PortTemplateCount")]
         public long? PortTemplateCount{ get; set; }
 
         /// <summary>
         /// <p>已使用的地址模板数</p>
         /// </summary>
-        [JsonProperty("UsedTemplateCount")]
+        [Newtonsoft.Json.JsonProperty("UsedTemplateCount")]
         public long? UsedTemplateCount{ get; set; }
 
         /// <summary>
         /// <p>地址模板配额数量</p>
         /// </summary>
-        [JsonProperty("TemplateQuotaCount")]
+        [Newtonsoft.Json.JsonProperty("TemplateQuotaCount")]
         public long? TemplateQuotaCount{ get; set; }
 
         /// <summary>
         /// <p>容器服务地址模板数量</p>
         /// </summary>
-        [JsonProperty("TkeTemplateCount")]
+        [Newtonsoft.Json.JsonProperty("TkeTemplateCount")]
         public long? TkeTemplateCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchResult : AbstractModel
+    public class SearchResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 索引
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// 链接地址
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 标题
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 摘要
         /// </summary>
-        [JsonProperty("Snippet")]
+        [Newtonsoft.Json.JsonProperty("Snippet")]
         public string Snippet{ get; set; }
 
         /// <summary>
         /// 图标
         /// </summary>
-        [JsonProperty("Icon")]
+        [Newtonsoft.Json.JsonProperty("Icon")]
         public string Icon{ get; set; }
 
         /// <summary>
         /// 站点
         /// </summary>
-        [JsonProperty("Site")]
+        [Newtonsoft.Json.JsonProperty("Site")]
         public string Site{ get; set; }
 
         /// <summary>
         /// 1740412800
         /// </summary>
-        [JsonProperty("PublishedTime")]
+        [Newtonsoft.Json.JsonProperty("PublishedTime")]
         public long? PublishedTime{ get; set; }
 
 

@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImpalaQuery : AbstractModel
+    public class ImpalaQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行语句
         /// </summary>
-        [JsonProperty("Statement")]
+        [Newtonsoft.Json.JsonProperty("Statement")]
         public string Statement{ get; set; }
 
         /// <summary>
         /// 查询ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 运行时间
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 执行状态
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 获取行数
         /// </summary>
-        [JsonProperty("RowsFetched")]
+        [Newtonsoft.Json.JsonProperty("RowsFetched")]
         public long? RowsFetched{ get; set; }
 
         /// <summary>
         /// 用户
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 默认DB
         /// </summary>
-        [JsonProperty("DefaultDB")]
+        [Newtonsoft.Json.JsonProperty("DefaultDB")]
         public string DefaultDB{ get; set; }
 
         /// <summary>
         /// 执行的Coordinator节点
         /// </summary>
-        [JsonProperty("Coordinator")]
+        [Newtonsoft.Json.JsonProperty("Coordinator")]
         public string Coordinator{ get; set; }
 
         /// <summary>
         /// 单节点内存峰值
         /// </summary>
-        [JsonProperty("MaxNodePeakMemoryUsage")]
+        [Newtonsoft.Json.JsonProperty("MaxNodePeakMemoryUsage")]
         public string MaxNodePeakMemoryUsage{ get; set; }
 
         /// <summary>
         /// 查询类型
         /// </summary>
-        [JsonProperty("QueryType")]
+        [Newtonsoft.Json.JsonProperty("QueryType")]
         public string QueryType{ get; set; }
 
         /// <summary>
         /// 扫描的HDFS行数
         /// </summary>
-        [JsonProperty("ScanHDFSRows")]
+        [Newtonsoft.Json.JsonProperty("ScanHDFSRows")]
         public long? ScanHDFSRows{ get; set; }
 
         /// <summary>
         /// 扫描的Kudu行数
         /// </summary>
-        [JsonProperty("ScanKUDURows")]
+        [Newtonsoft.Json.JsonProperty("ScanKUDURows")]
         public long? ScanKUDURows{ get; set; }
 
         /// <summary>
         /// 扫描的总行数
         /// </summary>
-        [JsonProperty("ScanRowsTotal")]
+        [Newtonsoft.Json.JsonProperty("ScanRowsTotal")]
         public long? ScanRowsTotal{ get; set; }
 
         /// <summary>
         /// 读取的总字节数
         /// </summary>
-        [JsonProperty("TotalBytesRead")]
+        [Newtonsoft.Json.JsonProperty("TotalBytesRead")]
         public long? TotalBytesRead{ get; set; }
 
         /// <summary>
         /// 发送的总字节数
         /// </summary>
-        [JsonProperty("TotalBytesSent")]
+        [Newtonsoft.Json.JsonProperty("TotalBytesSent")]
         public long? TotalBytesSent{ get; set; }
 
         /// <summary>
         /// CPU总时间
         /// </summary>
-        [JsonProperty("TotalCpuTime")]
+        [Newtonsoft.Json.JsonProperty("TotalCpuTime")]
         public long? TotalCpuTime{ get; set; }
 
         /// <summary>
         /// 内部数据发送总量(Bytes)
         /// </summary>
-        [JsonProperty("TotalInnerBytesSent")]
+        [Newtonsoft.Json.JsonProperty("TotalInnerBytesSent")]
         public long? TotalInnerBytesSent{ get; set; }
 
         /// <summary>
         /// 内部扫描数据发送总量(Bytes)
         /// </summary>
-        [JsonProperty("TotalScanBytesSent")]
+        [Newtonsoft.Json.JsonProperty("TotalScanBytesSent")]
         public long? TotalScanBytesSent{ get; set; }
 
         /// <summary>
         /// 预估单节点内存
         /// </summary>
-        [JsonProperty("EstimatedPerHostMemBytes")]
+        [Newtonsoft.Json.JsonProperty("EstimatedPerHostMemBytes")]
         public long? EstimatedPerHostMemBytes{ get; set; }
 
         /// <summary>
         /// 从缓存中获取的数据行数
         /// </summary>
-        [JsonProperty("NumRowsFetchedFromCache")]
+        [Newtonsoft.Json.JsonProperty("NumRowsFetchedFromCache")]
         public long? NumRowsFetchedFromCache{ get; set; }
 
         /// <summary>
         /// 会话ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 单节点内存峰值和(Bytes)
         /// </summary>
-        [JsonProperty("PerNodePeakMemoryBytesSum")]
+        [Newtonsoft.Json.JsonProperty("PerNodePeakMemoryBytesSum")]
         public long? PerNodePeakMemoryBytesSum{ get; set; }
 
         /// <summary>
         /// 后端个数
         /// </summary>
-        [JsonProperty("BackendsCount")]
+        [Newtonsoft.Json.JsonProperty("BackendsCount")]
         public long? BackendsCount{ get; set; }
 
         /// <summary>
         /// fragment数
         /// </summary>
-        [JsonProperty("FragmentInstancesCount")]
+        [Newtonsoft.Json.JsonProperty("FragmentInstancesCount")]
         public long? FragmentInstancesCount{ get; set; }
 
         /// <summary>
         /// 剩余未完成Fragment数
         /// </summary>
-        [JsonProperty("RemainingFragmentCount")]
+        [Newtonsoft.Json.JsonProperty("RemainingFragmentCount")]
         public long? RemainingFragmentCount{ get; set; }
 
 

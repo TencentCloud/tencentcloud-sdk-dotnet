@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainAccessRegionDict : AbstractModel
+    public class DomainAccessRegionDict : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 就近接入区域
         /// </summary>
-        [JsonProperty("NationCountryInnerList")]
+        [Newtonsoft.Json.JsonProperty("NationCountryInnerList")]
         public NationCountryInnerInfo[] NationCountryInnerList{ get; set; }
 
         /// <summary>
         /// 加速区域通道列表
         /// </summary>
-        [JsonProperty("ProxyList")]
+        [Newtonsoft.Json.JsonProperty("ProxyList")]
         public ProxyIdDict[] ProxyList{ get; set; }
 
         /// <summary>
         /// 加速区域ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 加速区域内部编码
         /// </summary>
-        [JsonProperty("GeographicalZoneInnerCode")]
+        [Newtonsoft.Json.JsonProperty("GeographicalZoneInnerCode")]
         public string GeographicalZoneInnerCode{ get; set; }
 
         /// <summary>
         /// 加速区域所属大洲内部编码
         /// </summary>
-        [JsonProperty("ContinentInnerCode")]
+        [Newtonsoft.Json.JsonProperty("ContinentInnerCode")]
         public string ContinentInnerCode{ get; set; }
 
         /// <summary>
         /// 加速区域别名
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
 

@@ -17,144 +17,142 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimpleDimensionVO : AbstractModel
+    public class SimpleDimensionVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>维度ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>维度标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>维度标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// <p>维度类型: 0-普通维度 1-时间维度 2-字典维度</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>维度描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>维度字段名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColName")]
+        [Newtonsoft.Json.JsonProperty("ColName")]
         public string ColName{ get; set; }
 
         /// <summary>
         /// <p>维度参数JSON</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeParam")]
+        [Newtonsoft.Json.JsonProperty("TypeParam")]
         public DimensionTypeParamVO TypeParam{ get; set; }
 
         /// <summary>
         /// <p>字典编码ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DictCodeId")]
+        [Newtonsoft.Json.JsonProperty("DictCodeId")]
         public string DictCodeId{ get; set; }
 
         /// <summary>
         /// <p>来源ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// <p>来源表信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public SourceVO Source{ get; set; }
 
         /// <summary>
         /// <p>负责人ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerId")]
+        [Newtonsoft.Json.JsonProperty("OwnerId")]
         public string OwnerId{ get; set; }
 
         /// <summary>
         /// <p>负责人名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// <p>更新时间（毫秒时间戳）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>逻辑视图ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogicalViewId")]
+        [Newtonsoft.Json.JsonProperty("LogicalViewId")]
         public string LogicalViewId{ get; set; }
 
         /// <summary>
         /// <p>逻辑视图名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogicalViewName")]
+        [Newtonsoft.Json.JsonProperty("LogicalViewName")]
         public string LogicalViewName{ get; set; }
 
         /// <summary>
         /// <p>来源类型: 0-数据表 1-逻辑视图</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceCategory")]
+        [Newtonsoft.Json.JsonProperty("SourceCategory")]
         public long? SourceCategory{ get; set; }
 
         /// <summary>
         /// <p>是否有该维度的查询权限</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasColumnPermission")]
+        [Newtonsoft.Json.JsonProperty("HasColumnPermission")]
         public bool? HasColumnPermission{ get; set; }
 
         /// <summary>
         /// 维度关联的全部来源字段（指标详情/模型详情的维度展示用），物理表和逻辑视图均支持多个、可混合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceList")]
+        [Newtonsoft.Json.JsonProperty("SourceList")]
         public DimensionSourceVO[] SourceList{ get; set; }
 
         /// <summary>
         /// 关联来源数量（= SourceList 长度，单来源维度为 1）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceCount")]
+        [Newtonsoft.Json.JsonProperty("SourceCount")]
         public long? SourceCount{ get; set; }
 
 

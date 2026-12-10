@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobGraph : AbstractModel
+    public class JobGraph : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 运行图的点集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Nodes")]
+        [Newtonsoft.Json.JsonProperty("Nodes")]
         public JobGraphNode[] Nodes{ get; set; }
 
         /// <summary>
         /// 运行图的边集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Edges")]
+        [Newtonsoft.Json.JsonProperty("Edges")]
         public JobGraphEdge[] Edges{ get; set; }
 
 

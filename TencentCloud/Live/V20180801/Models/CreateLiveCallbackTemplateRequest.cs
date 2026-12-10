@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveCallbackTemplateRequest : AbstractModel
+    public class CreateLiveCallbackTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 长度上限：255字节。
         /// 仅支持中文、英文、数字、_、-。
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
@@ -37,86 +35,86 @@ namespace TencentCloud.Live.V20180801.Models
         /// 长度上限：1024字节。
         /// 仅支持中文、英文、数字、_、-。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 开播回调 URL，
         /// 相关协议文档：[事件消息通知](/document/product/267/32744)。
         /// </summary>
-        [JsonProperty("StreamBeginNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamBeginNotifyUrl")]
         public string StreamBeginNotifyUrl{ get; set; }
 
         /// <summary>
         /// 断流回调 URL，
         /// 相关协议文档：[事件消息通知](/document/product/267/32744)。
         /// </summary>
-        [JsonProperty("StreamEndNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamEndNotifyUrl")]
         public string StreamEndNotifyUrl{ get; set; }
 
         /// <summary>
         /// 录制文件回调 URL，
         /// 相关协议文档：[事件消息通知](/document/product/267/32744)。
         /// </summary>
-        [JsonProperty("RecordNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordNotifyUrl")]
         public string RecordNotifyUrl{ get; set; }
 
         /// <summary>
         /// 录制状态回调 URL ，
         /// 相关协议文档：[事件消息通知](/document/product/267/32744)。
         /// </summary>
-        [JsonProperty("RecordStatusNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordStatusNotifyUrl")]
         public string RecordStatusNotifyUrl{ get; set; }
 
         /// <summary>
         /// 截图回调 URL，
         /// 相关协议文档：[事件消息通知](/document/product/267/32744)。
         /// </summary>
-        [JsonProperty("SnapshotNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("SnapshotNotifyUrl")]
         public string SnapshotNotifyUrl{ get; set; }
 
         /// <summary>
         /// 鉴黄回调 URL ，
         /// 相关协议文档：[事件消息通知](/document/product/267/32741)。
         /// </summary>
-        [JsonProperty("PornCensorshipNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("PornCensorshipNotifyUrl")]
         public string PornCensorshipNotifyUrl{ get; set; }
 
         /// <summary>
         /// 回调 Key，回调 URL 公用，回调签名详见事件消息通知文档。
         /// [事件消息通知](/document/product/267/32744)。
         /// </summary>
-        [JsonProperty("CallbackKey")]
+        [Newtonsoft.Json.JsonProperty("CallbackKey")]
         public string CallbackKey{ get; set; }
 
         /// <summary>
         /// 参数已弃用。
         /// </summary>
-        [JsonProperty("StreamMixNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamMixNotifyUrl")]
         public string StreamMixNotifyUrl{ get; set; }
 
         /// <summary>
         /// 推流异常回调 URL。
         /// </summary>
-        [JsonProperty("PushExceptionNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("PushExceptionNotifyUrl")]
         public string PushExceptionNotifyUrl{ get; set; }
 
         /// <summary>
         /// 音频审核回调 URL。
         /// </summary>
-        [JsonProperty("AudioAuditNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioAuditNotifyUrl")]
         public string AudioAuditNotifyUrl{ get; set; }
 
         /// <summary>
         /// 录制异常回调 URL。
         /// </summary>
-        [JsonProperty("RecordExceptionNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordExceptionNotifyUrl")]
         public string RecordExceptionNotifyUrl{ get; set; }
 
         /// <summary>
         /// 录制异常回调级别，可选择：error、warning、info。
         /// </summary>
-        [JsonProperty("RecordExceptionLevels")]
+        [Newtonsoft.Json.JsonProperty("RecordExceptionLevels")]
         public string[] RecordExceptionLevels{ get; set; }
 
 

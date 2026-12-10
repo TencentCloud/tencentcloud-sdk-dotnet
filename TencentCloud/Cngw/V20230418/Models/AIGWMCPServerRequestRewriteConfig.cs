@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWMCPServerRequestRewriteConfig : AbstractModel
+    public class AIGWMCPServerRequestRewriteConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>头部重写规则</p>
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public AIGWMCPServerParamRewriteRule[] Headers{ get; set; }
 
 

@@ -17,235 +17,233 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionDeviceDetail : AbstractModel
+    public class SessionDeviceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备类型：field或remote</p>
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// <p>起始点位时间，单位：秒</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束点位时间，单位：秒</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// <p>会话ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>码率，单位：kbps</p>
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public long?[] Rate{ get; set; }
 
         /// <summary>
         /// <p>帧率</p>
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long?[] Fps{ get; set; }
 
         /// <summary>
         /// <p>丢包率，单位：%</p>
         /// </summary>
-        [JsonProperty("Lost")]
+        [Newtonsoft.Json.JsonProperty("Lost")]
         public float?[] Lost{ get; set; }
 
         /// <summary>
         /// <p>网络时延，单位：ms</p>
         /// </summary>
-        [JsonProperty("NetworkLatency")]
+        [Newtonsoft.Json.JsonProperty("NetworkLatency")]
         public long?[] NetworkLatency{ get; set; }
 
         /// <summary>
         /// <p>视频时延，单位：ms</p>
         /// </summary>
-        [JsonProperty("VideoLatency")]
+        [Newtonsoft.Json.JsonProperty("VideoLatency")]
         public long?[] VideoLatency{ get; set; }
 
         /// <summary>
         /// <p>CPU使用率，单位：%</p>
         /// </summary>
-        [JsonProperty("CpuUsed")]
+        [Newtonsoft.Json.JsonProperty("CpuUsed")]
         public float?[] CpuUsed{ get; set; }
 
         /// <summary>
         /// <p>内存使用率，单位：%</p>
         /// </summary>
-        [JsonProperty("MemUsed")]
+        [Newtonsoft.Json.JsonProperty("MemUsed")]
         public float?[] MemUsed{ get; set; }
 
         /// <summary>
         /// <p>时间偏移量，单位：秒</p>
         /// </summary>
-        [JsonProperty("TimeOffset")]
+        [Newtonsoft.Json.JsonProperty("TimeOffset")]
         public ulong?[] TimeOffset{ get; set; }
 
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>设备ID</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>sdk版本</p>
         /// </summary>
-        [JsonProperty("Ver")]
+        [Newtonsoft.Json.JsonProperty("Ver")]
         public string Ver{ get; set; }
 
         /// <summary>
         /// <p>模式(p2p/server)</p>
         /// </summary>
-        [JsonProperty("SdkMode")]
+        [Newtonsoft.Json.JsonProperty("SdkMode")]
         public string SdkMode{ get; set; }
 
         /// <summary>
         /// <p>解码耗时，单位：ms</p>
         /// </summary>
-        [JsonProperty("DecodeCost")]
+        [Newtonsoft.Json.JsonProperty("DecodeCost")]
         public long?[] DecodeCost{ get; set; }
 
         /// <summary>
         /// <p>【已废弃，使用RenderCost】</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RenderConst")]
+        [Newtonsoft.Json.JsonProperty("RenderConst")]
         [System.Obsolete]
         public long?[] RenderConst{ get; set; }
 
         /// <summary>
         /// <p>卡顿k100</p>
         /// </summary>
-        [JsonProperty("K100")]
+        [Newtonsoft.Json.JsonProperty("K100")]
         public float?[] K100{ get; set; }
 
         /// <summary>
         /// <p>卡顿k150</p>
         /// </summary>
-        [JsonProperty("K150")]
+        [Newtonsoft.Json.JsonProperty("K150")]
         public float?[] K150{ get; set; }
 
         /// <summary>
         /// <p>nack请求数</p>
         /// </summary>
-        [JsonProperty("NACK")]
+        [Newtonsoft.Json.JsonProperty("NACK")]
         public long?[] NACK{ get; set; }
 
         /// <summary>
         /// <p>服务端调控码率,单位：kbps</p>
         /// </summary>
-        [JsonProperty("BitRateEstimate")]
+        [Newtonsoft.Json.JsonProperty("BitRateEstimate")]
         public long?[] BitRateEstimate{ get; set; }
 
         /// <summary>
         /// <p>宽度</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>高度</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// <p>编码耗时，单位：ms</p>
         /// </summary>
-        [JsonProperty("EncodeCost")]
+        [Newtonsoft.Json.JsonProperty("EncodeCost")]
         public long?[] EncodeCost{ get; set; }
 
         /// <summary>
         /// <p>采集耗时，单位：ms</p>
         /// </summary>
-        [JsonProperty("CaptureCost")]
+        [Newtonsoft.Json.JsonProperty("CaptureCost")]
         public long?[] CaptureCost{ get; set; }
 
         /// <summary>
         /// <p>渲染耗时，单位：ms</p>
         /// </summary>
-        [JsonProperty("RenderCost")]
+        [Newtonsoft.Json.JsonProperty("RenderCost")]
         public long?[] RenderCost{ get; set; }
 
         /// <summary>
         /// <p>配置宽度</p>
         /// </summary>
-        [JsonProperty("ConfigWidth")]
+        [Newtonsoft.Json.JsonProperty("ConfigWidth")]
         public long? ConfigWidth{ get; set; }
 
         /// <summary>
         /// <p>配置高度</p>
         /// </summary>
-        [JsonProperty("ConfigHeight")]
+        [Newtonsoft.Json.JsonProperty("ConfigHeight")]
         public long? ConfigHeight{ get; set; }
 
         /// <summary>
         /// <p>平均帧间隔</p>
         /// </summary>
-        [JsonProperty("FrameDelta")]
+        [Newtonsoft.Json.JsonProperty("FrameDelta")]
         public long?[] FrameDelta{ get; set; }
 
         /// <summary>
         /// <p>最大帧间隔</p>
         /// </summary>
-        [JsonProperty("MaxFrameDelta")]
+        [Newtonsoft.Json.JsonProperty("MaxFrameDelta")]
         public long?[] MaxFrameDelta{ get; set; }
 
         /// <summary>
         /// <p>总码率评估,单位：kbps</p>
         /// </summary>
-        [JsonProperty("TotalBitrateEstimate")]
+        [Newtonsoft.Json.JsonProperty("TotalBitrateEstimate")]
         public long?[] TotalBitrateEstimate{ get; set; }
 
         /// <summary>
         /// <p>帧间隔大于100ms的卡顿时长</p>
         /// </summary>
-        [JsonProperty("Lag100Duration")]
+        [Newtonsoft.Json.JsonProperty("Lag100Duration")]
         public long?[] Lag100Duration{ get; set; }
 
         /// <summary>
         /// <p>帧间隔大于150ms的卡顿时长</p>
         /// </summary>
-        [JsonProperty("Lag150Duration")]
+        [Newtonsoft.Json.JsonProperty("Lag150Duration")]
         public long?[] Lag150Duration{ get; set; }
 
         /// <summary>
         /// <p>是否开启多网：0 单网，1 多网</p>
         /// </summary>
-        [JsonProperty("MultiMode")]
+        [Newtonsoft.Json.JsonProperty("MultiMode")]
         public long? MultiMode{ get; set; }
 
         /// <summary>
         /// <p>多网卡信息</p>
         /// </summary>
-        [JsonProperty("MultiNet")]
+        [Newtonsoft.Json.JsonProperty("MultiNet")]
         public MultiNet[] MultiNet{ get; set; }
 
         /// <summary>
         /// <p>现场设备和远端设备消息通道往返延迟</p><p>单位：毫秒ms</p>
         /// </summary>
-        [JsonProperty("ControlLatency")]
+        [Newtonsoft.Json.JsonProperty("ControlLatency")]
         public long?[] ControlLatency{ get; set; }
 
 

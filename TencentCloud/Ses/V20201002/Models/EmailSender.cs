@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmailSender : AbstractModel
+    public class EmailSender : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发信地址
         /// </summary>
-        [JsonProperty("EmailAddress")]
+        [Newtonsoft.Json.JsonProperty("EmailAddress")]
         public string EmailAddress{ get; set; }
 
         /// <summary>
         /// 发信人别名
         /// </summary>
-        [JsonProperty("EmailSenderName")]
+        [Newtonsoft.Json.JsonProperty("EmailSenderName")]
         public string EmailSenderName{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CreatedTimestamp")]
         public ulong? CreatedTimestamp{ get; set; }
 
         /// <summary>
         /// smtp密码类型,0=没有设置密码,1=已经设置了密码
         /// </summary>
-        [JsonProperty("SmtpPwdType")]
+        [Newtonsoft.Json.JsonProperty("SmtpPwdType")]
         public ulong? SmtpPwdType{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ToolAdvanceConfig : AbstractModel
+    public class ToolAdvanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工具调用结果是否直接返回给用户
         /// </summary>
-        [JsonProperty("EnableDirectResultReturn")]
+        [Newtonsoft.Json.JsonProperty("EnableDirectResultReturn")]
         public bool? EnableDirectResultReturn{ get; set; }
 
         /// <summary>
         /// 输出样式 1-文本 2-json 3-widget
         /// </summary>
-        [JsonProperty("OutputType")]
+        [Newtonsoft.Json.JsonProperty("OutputType")]
         public long? OutputType{ get; set; }
 
         /// <summary>
         /// 原始结构化JSON输出
         /// </summary>
-        [JsonProperty("RawStructuredOutput")]
+        [Newtonsoft.Json.JsonProperty("RawStructuredOutput")]
         public string RawStructuredOutput{ get; set; }
 
         /// <summary>
         /// 自定义文本输出，多行展示
         /// </summary>
-        [JsonProperty("CustomTextOutputs")]
+        [Newtonsoft.Json.JsonProperty("CustomTextOutputs")]
         public string CustomTextOutputs{ get; set; }
 
         /// <summary>
         /// Widget输出配置
         /// </summary>
-        [JsonProperty("OutputWidgetConfig")]
+        [Newtonsoft.Json.JsonProperty("OutputWidgetConfig")]
         public OutputWidgetConfig OutputWidgetConfig{ get; set; }
 
 

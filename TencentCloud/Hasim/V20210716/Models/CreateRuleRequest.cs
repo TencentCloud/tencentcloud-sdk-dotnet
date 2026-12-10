@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRuleRequest : AbstractModel
+    public class CreateRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动化规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 规则类型：用量类(101 当月|102有效期内)、位置类(201行政区|202移动距离)、网络质量类(301网络盲点)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 是否激活
         /// </summary>
-        [JsonProperty("IsActive")]
+        [Newtonsoft.Json.JsonProperty("IsActive")]
         public bool? IsActive{ get; set; }
 
         /// <summary>
         /// 触发动作：1 邮件 2 API请求 3 微信 4 停卡 5 地图标识为盲点
         /// </summary>
-        [JsonProperty("Notice")]
+        [Newtonsoft.Json.JsonProperty("Notice")]
         public long? Notice{ get; set; }
 
         /// <summary>
         /// 邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 推送的API地址
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 用量阈值
         /// </summary>
-        [JsonProperty("DataThreshold")]
+        [Newtonsoft.Json.JsonProperty("DataThreshold")]
         public long? DataThreshold{ get; set; }
 
         /// <summary>
         /// 行政区类型：1. 省份 2. 城市 3. 区
         /// </summary>
-        [JsonProperty("District")]
+        [Newtonsoft.Json.JsonProperty("District")]
         public long? District{ get; set; }
 
         /// <summary>
         /// 心跳移动距离阈值
         /// </summary>
-        [JsonProperty("Distance")]
+        [Newtonsoft.Json.JsonProperty("Distance")]
         public long? Distance{ get; set; }
 
         /// <summary>
         /// 信号强度阈值
         /// </summary>
-        [JsonProperty("SignalStrength")]
+        [Newtonsoft.Json.JsonProperty("SignalStrength")]
         public long? SignalStrength{ get; set; }
 
         /// <summary>
         /// 盲点时间阈值，天
         /// </summary>
-        [JsonProperty("LostDay")]
+        [Newtonsoft.Json.JsonProperty("LostDay")]
         public long? LostDay{ get; set; }
 
         /// <summary>
         /// 标签ID集合
         /// </summary>
-        [JsonProperty("TagIDs")]
+        [Newtonsoft.Json.JsonProperty("TagIDs")]
         public long?[] TagIDs{ get; set; }
 
         /// <summary>
         /// 资费计划
         /// </summary>
-        [JsonProperty("SalePlan")]
+        [Newtonsoft.Json.JsonProperty("SalePlan")]
         public string SalePlan{ get; set; }
 
 

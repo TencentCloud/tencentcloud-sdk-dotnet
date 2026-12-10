@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomConfigurationDetail : AbstractModel
+    public class CustomConfigurationDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像地址</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库类型：<code>enterprise</code>、<code>personal</code>、<code>custom</code>。</p><p>枚举值：</p><ul><li>enterprise： TCR 企业容器镜像服务</li><li>personal： CCR 个人容器镜像服务</li></ul>
         /// </summary>
-        [JsonProperty("ImageRegistryType")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryType")]
         public string ImageRegistryType{ get; set; }
 
         /// <summary>
         /// <p>镜像 Digest</p>
         /// </summary>
-        [JsonProperty("ImageDigest")]
+        [Newtonsoft.Json.JsonProperty("ImageDigest")]
         public string ImageDigest{ get; set; }
 
         /// <summary>
         /// <p>启动命令</p>
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string[] Command{ get; set; }
 
         /// <summary>
         /// <p>启动参数</p>
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string[] Args{ get; set; }
 
         /// <summary>
         /// <p>环境变量</p>
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public EnvVar[] Env{ get; set; }
 
         /// <summary>
         /// <p>端口配置</p>
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public PortConfiguration[] Ports{ get; set; }
 
         /// <summary>
         /// <p>资源配置</p>
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public ResourceConfiguration Resources{ get; set; }
 
         /// <summary>
         /// <p>探针配置</p>
         /// </summary>
-        [JsonProperty("Probe")]
+        [Newtonsoft.Json.JsonProperty("Probe")]
         public ProbeConfiguration Probe{ get; set; }
 
         /// <summary>
         /// <p>沙箱 DNS 配置</p>
         /// </summary>
-        [JsonProperty("DNSConfig")]
+        [Newtonsoft.Json.JsonProperty("DNSConfig")]
         public DNSConfig DNSConfig{ get; set; }
 
         /// <summary>
         /// <p>沙箱安全上下文</p>
         /// </summary>
-        [JsonProperty("SecurityContext")]
+        [Newtonsoft.Json.JsonProperty("SecurityContext")]
         public SecurityContext SecurityContext{ get; set; }
 
 

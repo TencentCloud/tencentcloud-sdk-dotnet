@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRuleStatusRequest : AbstractModel
+    public class ModifyRuleStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动化规则ID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public ulong? RuleID{ get; set; }
 
         /// <summary>
         /// 是否激活
         /// </summary>
-        [JsonProperty("IsActive")]
+        [Newtonsoft.Json.JsonProperty("IsActive")]
         public bool? IsActive{ get; set; }
 
 

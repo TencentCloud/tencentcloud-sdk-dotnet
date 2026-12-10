@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WeightsOfDataset : AbstractModel
+    public class WeightsOfDataset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评测集索引，从1开始
         /// </summary>
-        [JsonProperty("DatasetIndex")]
+        [Newtonsoft.Json.JsonProperty("DatasetIndex")]
         public ulong? DatasetIndex{ get; set; }
 
         /// <summary>
         /// 该评测集分数占整体分数的权重
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public float? Weight{ get; set; }
 
         /// <summary>
         /// 指标的名称和权重
         /// </summary>
-        [JsonProperty("MetricsWeights")]
+        [Newtonsoft.Json.JsonProperty("MetricsWeights")]
         public WeightOfMetric[] MetricsWeights{ get; set; }
 
 

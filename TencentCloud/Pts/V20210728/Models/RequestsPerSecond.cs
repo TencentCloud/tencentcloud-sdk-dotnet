@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestsPerSecond : AbstractModel
+    public class RequestsPerSecond : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最大RPS
         /// </summary>
-        [JsonProperty("MaxRequestsPerSecond")]
+        [Newtonsoft.Json.JsonProperty("MaxRequestsPerSecond")]
         public long? MaxRequestsPerSecond{ get; set; }
 
         /// <summary>
         /// 施压时间
         /// </summary>
-        [JsonProperty("DurationSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationSeconds")]
         public long? DurationSeconds{ get; set; }
 
         /// <summary>
         /// deprecated
         /// </summary>
-        [JsonProperty("TargetVirtualUsers")]
+        [Newtonsoft.Json.JsonProperty("TargetVirtualUsers")]
         public long? TargetVirtualUsers{ get; set; }
 
         /// <summary>
         /// 资源数
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public long? Resources{ get; set; }
 
         /// <summary>
         /// 起始RPS
         /// </summary>
-        [JsonProperty("StartRequestsPerSecond")]
+        [Newtonsoft.Json.JsonProperty("StartRequestsPerSecond")]
         public long? StartRequestsPerSecond{ get; set; }
 
         /// <summary>
         /// 目标RPS，入参无效
         /// </summary>
-        [JsonProperty("TargetRequestsPerSecond")]
+        [Newtonsoft.Json.JsonProperty("TargetRequestsPerSecond")]
         public long? TargetRequestsPerSecond{ get; set; }
 
         /// <summary>
         /// 优雅关停的等待时间
         /// </summary>
-        [JsonProperty("GracefulStopSeconds")]
+        [Newtonsoft.Json.JsonProperty("GracefulStopSeconds")]
         public long? GracefulStopSeconds{ get; set; }
 
         /// <summary>
         /// 场景最大执行次数
         /// </summary>
-        [JsonProperty("IterationCount")]
+        [Newtonsoft.Json.JsonProperty("IterationCount")]
         public long? IterationCount{ get; set; }
 
 

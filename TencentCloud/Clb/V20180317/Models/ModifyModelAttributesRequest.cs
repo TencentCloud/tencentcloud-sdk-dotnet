@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModelAttributesRequest : AbstractModel
+    public class ModifyModelAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>BYOK的ID</p><p>参数格式：byok-kot39u7j</p>
         /// </summary>
-        [JsonProperty("ServiceProviderId")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviderId")]
         public string ServiceProviderId{ get; set; }
 
         /// <summary>
         /// <p>BYOK的自定义名字</p><p>入参限制：1～255个字符</p>
         /// </summary>
-        [JsonProperty("ServiceProviderName")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviderName")]
         public string ServiceProviderName{ get; set; }
 
         /// <summary>
         /// <p>多协议 Api Base URL</p>
         /// </summary>
-        [JsonProperty("ApiBases")]
+        [Newtonsoft.Json.JsonProperty("ApiBases")]
         public ApiBaseItem[] ApiBases{ get; set; }
 
         /// <summary>
         /// <p>非chat输出模态的Api Base URL</p>
         /// </summary>
-        [JsonProperty("ApiBase")]
+        [Newtonsoft.Json.JsonProperty("ApiBase")]
         public string ApiBase{ get; set; }
 
         /// <summary>
         /// <p>非chat输出模态的请求后缀</p>
         /// </summary>
-        [JsonProperty("EndpointPath")]
+        [Newtonsoft.Json.JsonProperty("EndpointPath")]
         public string EndpointPath{ get; set; }
 
         /// <summary>
         /// <p>所属厂商</p>
         /// </summary>
-        [JsonProperty("ModelProvider")]
+        [Newtonsoft.Json.JsonProperty("ModelProvider")]
         public string ModelProvider{ get; set; }
 
         /// <summary>
         /// <p>协议</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>所使用的CMR 私网管道 ID</p>
         /// </summary>
-        [JsonProperty("CMRPrivateNetworkTunnelId")]
+        [Newtonsoft.Json.JsonProperty("CMRPrivateNetworkTunnelId")]
         public string CMRPrivateNetworkTunnelId{ get; set; }
 
         /// <summary>
         /// <p>携带的Host Header</p>
         /// </summary>
-        [JsonProperty("HostHeader")]
+        [Newtonsoft.Json.JsonProperty("HostHeader")]
         public string HostHeader{ get; set; }
 
         /// <summary>
         /// <p>是否需要进行ssl校验</p>
         /// </summary>
-        [JsonProperty("VerifySSL")]
+        [Newtonsoft.Json.JsonProperty("VerifySSL")]
         public bool? VerifySSL{ get; set; }
 
 

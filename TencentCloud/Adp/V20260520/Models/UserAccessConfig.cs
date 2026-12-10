@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserAccessConfig : AbstractModel
+    public class UserAccessConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>客户自定义知识 ID</p>
         /// </summary>
-        [JsonProperty("CustomerKnowledgeId")]
+        [Newtonsoft.Json.JsonProperty("CustomerKnowledgeId")]
         public string CustomerKnowledgeId{ get; set; }
 
         /// <summary>
         /// <p>文档是否公开</p>
         /// </summary>
-        [JsonProperty("IsPublic")]
+        [Newtonsoft.Json.JsonProperty("IsPublic")]
         public bool? IsPublic{ get; set; }
 
 

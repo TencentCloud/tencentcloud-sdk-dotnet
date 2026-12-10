@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RejectJoinShareUnitInvitationRequest : AbstractModel
+    public class RejectJoinShareUnitInvitationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享单元ID。
         /// </summary>
-        [JsonProperty("UnitId")]
+        [Newtonsoft.Json.JsonProperty("UnitId")]
         public string UnitId{ get; set; }
 
 

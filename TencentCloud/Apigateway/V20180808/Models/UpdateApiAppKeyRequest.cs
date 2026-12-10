@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateApiAppKeyRequest : AbstractModel
+    public class UpdateApiAppKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用唯一 ID。
         /// </summary>
-        [JsonProperty("ApiAppId")]
+        [Newtonsoft.Json.JsonProperty("ApiAppId")]
         public string ApiAppId{ get; set; }
 
         /// <summary>
         /// 应用的Key。
         /// </summary>
-        [JsonProperty("ApiAppKey")]
+        [Newtonsoft.Json.JsonProperty("ApiAppKey")]
         public string ApiAppKey{ get; set; }
 
         /// <summary>
         /// 应用的Secret。
         /// </summary>
-        [JsonProperty("ApiAppSecret")]
+        [Newtonsoft.Json.JsonProperty("ApiAppSecret")]
         public string ApiAppSecret{ get; set; }
 
 

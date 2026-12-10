@@ -17,183 +17,181 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupPlanDetailResponse : AbstractModel
+    public class DescribeBackupPlanDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>地域。</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>备份计划 ID。</p>
         /// </summary>
-        [JsonProperty("BackupPlanId")]
+        [Newtonsoft.Json.JsonProperty("BackupPlanId")]
         public string BackupPlanId{ get; set; }
 
         /// <summary>
         /// <p>备份计划名称。</p>
         /// </summary>
-        [JsonProperty("BackupPlanName")]
+        [Newtonsoft.Json.JsonProperty("BackupPlanName")]
         public string BackupPlanName{ get; set; }
 
         /// <summary>
         /// <p>备份计划状态。取值：</p><ul><li>creating：创建中</li><li>notStarted：未启动</li><li>notConfigured：未配置</li><li>checkNotPass：校验未通过</li><li>checkPass：校验通过</li><li>checking：校验中</li><li>readyRun：待运行</li><li>running：运行中</li><li>fullBacking：全量备份中</li><li>paused：已暂停</li><li>isolating：隔离中</li><li>isolated：已隔离</li><li>offlining：下线中</li><li>offlined：已下线</li><li>completed：已完成</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>源库连接信息列表。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceEndPoint")]
+        [Newtonsoft.Json.JsonProperty("SourceEndPoint")]
         public Endpoint[] SourceEndPoint{ get; set; }
 
         /// <summary>
         /// <p>备份对象信息。</p>
         /// </summary>
-        [JsonProperty("BackupObject")]
+        [Newtonsoft.Json.JsonProperty("BackupObject")]
         public BackupObject BackupObject{ get; set; }
 
         /// <summary>
         /// <p>备份策略。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupStrategy")]
+        [Newtonsoft.Json.JsonProperty("BackupStrategy")]
         public BackupStrategyItem BackupStrategy{ get; set; }
 
         /// <summary>
         /// <p>备份进度信息。</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public BackupProgress Progress{ get; set; }
 
         /// <summary>
         /// <p>错误异常信息。</p>
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public ErrorInfo ErrorInfo{ get; set; }
 
         /// <summary>
         /// <p>创建时间。格式为 YYYY-MM-DD HH:mm:ss，如 2024-01-01 00:00:00。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>到期时间。格式为 YYYY-MM-DD HH:mm:ss，如 2024-01-01 00:00:00，后付费计划无到期时间时为空字符串。</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>下线时间。格式为 YYYY-MM-DD HH:mm:ss，如 2024-01-01 00:00:00，尚未下线时为空字符串。</p>
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// <p>自动续费标识。取值：</p><ul><li>0：不自动续费</li><li>1：自动续费</li></ul>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>主节点连接信息。云数据库实例为实例 ID，云服务器自建为实例 ID:端口，其余为 ip:port。</p>
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public string[] SourceInfo{ get; set; }
 
         /// <summary>
         /// <p>从节点连接信息，格式同 SourceInfo。</p>
         /// </summary>
-        [JsonProperty("SetSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SetSourceInfo")]
         public string[] SetSourceInfo{ get; set; }
 
         /// <summary>
         /// <p>标签信息列表。未绑定标签时返回 null。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>上次备份作业时间。格式为 YYYY-MM-DD HH:mm:ss，如 2024-01-01 00:00:00，尚未执行过备份作业时为空字符串。</p>
         /// </summary>
-        [JsonProperty("LastBackupJobTime")]
+        [Newtonsoft.Json.JsonProperty("LastBackupJobTime")]
         public string LastBackupJobTime{ get; set; }
 
         /// <summary>
         /// <p>上次全量备份作业状态。</p>
         /// </summary>
-        [JsonProperty("LastFullBackupJobStatus")]
+        [Newtonsoft.Json.JsonProperty("LastFullBackupJobStatus")]
         public string LastFullBackupJobStatus{ get; set; }
 
         /// <summary>
         /// <p>上次增量备份作业状态。</p>
         /// </summary>
-        [JsonProperty("LastIncBackupJobStatus")]
+        [Newtonsoft.Json.JsonProperty("LastIncBackupJobStatus")]
         public string LastIncBackupJobStatus{ get; set; }
 
         /// <summary>
         /// <p>下次备份作业时间。格式为 YYYY-MM-DD HH:mm:ss，如 2024-01-01 00:00:00，尚未确定时为空字符串。</p>
         /// </summary>
-        [JsonProperty("NextBackupJobTime")]
+        [Newtonsoft.Json.JsonProperty("NextBackupJobTime")]
         public string NextBackupJobTime{ get; set; }
 
         /// <summary>
         /// <p>上次恢复作业时间。格式为 YYYY-MM-DD HH:mm:ss，如 2024-01-01 00:00:00，尚未执行过恢复作业时为空字符串。</p>
         /// </summary>
-        [JsonProperty("LastRestoreJobTime")]
+        [Newtonsoft.Json.JsonProperty("LastRestoreJobTime")]
         public string LastRestoreJobTime{ get; set; }
 
         /// <summary>
         /// <p>上次恢复作业状态。</p>
         /// </summary>
-        [JsonProperty("LastRestoreJobStatus")]
+        [Newtonsoft.Json.JsonProperty("LastRestoreJobStatus")]
         public string LastRestoreJobStatus{ get; set; }
 
         /// <summary>
         /// <p>付费信息。</p>
         /// </summary>
-        [JsonProperty("PayInfo")]
+        [Newtonsoft.Json.JsonProperty("PayInfo")]
         public BackupPlanPayInfo PayInfo{ get; set; }
 
         /// <summary>
         /// <p>全量备份并行数上限。</p>
         /// </summary>
-        [JsonProperty("UpperParallel")]
+        [Newtonsoft.Json.JsonProperty("UpperParallel")]
         public long? UpperParallel{ get; set; }
 
         /// <summary>
         /// <p>带宽上限，单位：MB/s。</p>
         /// </summary>
-        [JsonProperty("UpperBandwidth")]
+        [Newtonsoft.Json.JsonProperty("UpperBandwidth")]
         public long? UpperBandwidth{ get; set; }
 
         /// <summary>
         /// <p>当前状态下允许的操作。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AllowedActions")]
+        [Newtonsoft.Json.JsonProperty("AllowedActions")]
         public string[] AllowedActions{ get; set; }
 
         /// <summary>
         /// <p>可恢复时间范围。</p>
         /// </summary>
-        [JsonProperty("RestoreRange")]
+        [Newtonsoft.Json.JsonProperty("RestoreRange")]
         public RestoreRange RestoreRange{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBCapacity : AbstractModel
+    public class KBCapacity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>最大字符数</p>
         /// </summary>
-        [JsonProperty("MaxCharSize")]
+        [Newtonsoft.Json.JsonProperty("MaxCharSize")]
         public string MaxCharSize{ get; set; }
 
         /// <summary>
         /// <p>超量字符数</p>
         /// </summary>
-        [JsonProperty("OverCharSize")]
+        [Newtonsoft.Json.JsonProperty("OverCharSize")]
         public string OverCharSize{ get; set; }
 
         /// <summary>
         /// <p>已用字符数</p>
         /// </summary>
-        [JsonProperty("UsedCharSize")]
+        [Newtonsoft.Json.JsonProperty("UsedCharSize")]
         public string UsedCharSize{ get; set; }
 
         /// <summary>
         /// <p>字符数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CharacterSize")]
+        [Newtonsoft.Json.JsonProperty("CharacterSize")]
         public CharacterSize CharacterSize{ get; set; }
 
         /// <summary>
         /// <p>容量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ByteCapacity")]
+        [Newtonsoft.Json.JsonProperty("ByteCapacity")]
         public ByteCapacity ByteCapacity{ get; set; }
 
         /// <summary>
         /// <p>知识库容量状态</p><p>枚举值：</p><ul><li>1： 正常</li><li>2： 超量但可用（pu 抵扣）</li><li>3： 超量不可用</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CapacityStatus")]
+        [Newtonsoft.Json.JsonProperty("CapacityStatus")]
         public long? CapacityStatus{ get; set; }
 
 

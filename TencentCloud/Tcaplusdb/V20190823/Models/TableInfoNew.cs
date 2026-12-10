@@ -17,191 +17,189 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableInfoNew : AbstractModel
+    public class TableInfoNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表格名称
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 表格实例ID
         /// </summary>
-        [JsonProperty("TableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TableInstanceId")]
         public string TableInstanceId{ get; set; }
 
         /// <summary>
         /// 表格数据结构类型，如：`GENERIC`或`LIST`
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// 表格数据描述语言（IDL）类型，如：`PROTO`或`TDR`
         /// </summary>
-        [JsonProperty("TableIdlType")]
+        [Newtonsoft.Json.JsonProperty("TableIdlType")]
         public string TableIdlType{ get; set; }
 
         /// <summary>
         /// 表格所属集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 表格所属集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 表格所属表格组ID
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// 表格所属表格组名称
         /// </summary>
-        [JsonProperty("TableGroupName")]
+        [Newtonsoft.Json.JsonProperty("TableGroupName")]
         public string TableGroupName{ get; set; }
 
         /// <summary>
         /// 表格主键字段结构json字符串
         /// </summary>
-        [JsonProperty("KeyStruct")]
+        [Newtonsoft.Json.JsonProperty("KeyStruct")]
         public string KeyStruct{ get; set; }
 
         /// <summary>
         /// 表格非主键字段结构json字符串
         /// </summary>
-        [JsonProperty("ValueStruct")]
+        [Newtonsoft.Json.JsonProperty("ValueStruct")]
         public string ValueStruct{ get; set; }
 
         /// <summary>
         /// 表格分表因子集合，对PROTO类型表格有效
         /// </summary>
-        [JsonProperty("ShardingKeySet")]
+        [Newtonsoft.Json.JsonProperty("ShardingKeySet")]
         public string ShardingKeySet{ get; set; }
 
         /// <summary>
         /// 表格索引键字段集合，对PROTO类型表格有效
         /// </summary>
-        [JsonProperty("IndexStruct")]
+        [Newtonsoft.Json.JsonProperty("IndexStruct")]
         public string IndexStruct{ get; set; }
 
         /// <summary>
         /// LIST类型表格元素个数
         /// </summary>
-        [JsonProperty("ListElementNum")]
+        [Newtonsoft.Json.JsonProperty("ListElementNum")]
         public ulong? ListElementNum{ get; set; }
 
         /// <summary>
         /// 表格所关联IDL文件信息列表
         /// </summary>
-        [JsonProperty("IdlFiles")]
+        [Newtonsoft.Json.JsonProperty("IdlFiles")]
         public IdlFileInfo[] IdlFiles{ get; set; }
 
         /// <summary>
         /// 表格预留容量（GB）
         /// </summary>
-        [JsonProperty("ReservedVolume")]
+        [Newtonsoft.Json.JsonProperty("ReservedVolume")]
         public long? ReservedVolume{ get; set; }
 
         /// <summary>
         /// 表格预留读CU
         /// </summary>
-        [JsonProperty("ReservedReadQps")]
+        [Newtonsoft.Json.JsonProperty("ReservedReadQps")]
         public long? ReservedReadQps{ get; set; }
 
         /// <summary>
         /// 表格预留写CU
         /// </summary>
-        [JsonProperty("ReservedWriteQps")]
+        [Newtonsoft.Json.JsonProperty("ReservedWriteQps")]
         public long? ReservedWriteQps{ get; set; }
 
         /// <summary>
         /// 表格实际数据量大小（MB）
         /// </summary>
-        [JsonProperty("TableSize")]
+        [Newtonsoft.Json.JsonProperty("TableSize")]
         public long? TableSize{ get; set; }
 
         /// <summary>
         /// 表格状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 表格创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 表格最后一次修改时间
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// 表格备注信息
         /// </summary>
-        [JsonProperty("Memo")]
+        [Newtonsoft.Json.JsonProperty("Memo")]
         public string Memo{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public ErrorInfo Error{ get; set; }
 
         /// <summary>
         /// TcaplusDB SDK数据访问接入ID
         /// </summary>
-        [JsonProperty("ApiAccessId")]
+        [Newtonsoft.Json.JsonProperty("ApiAccessId")]
         public string ApiAccessId{ get; set; }
 
         /// <summary>
         /// SORTLIST类型表格排序字段个数
         /// </summary>
-        [JsonProperty("SortFieldNum")]
+        [Newtonsoft.Json.JsonProperty("SortFieldNum")]
         public long? SortFieldNum{ get; set; }
 
         /// <summary>
         /// SORTLIST类型表格排序顺序
         /// </summary>
-        [JsonProperty("SortRule")]
+        [Newtonsoft.Json.JsonProperty("SortRule")]
         public long? SortRule{ get; set; }
 
         /// <summary>
         /// 表格分布式索引/缓写、kafka数据订阅信息
         /// </summary>
-        [JsonProperty("DbClusterInfoStruct")]
+        [Newtonsoft.Json.JsonProperty("DbClusterInfoStruct")]
         public string DbClusterInfoStruct{ get; set; }
 
         /// <summary>
         /// 表格Txh备份文件多少天后过期删除
         /// </summary>
-        [JsonProperty("TxhBackupExpireDay")]
+        [Newtonsoft.Json.JsonProperty("TxhBackupExpireDay")]
         public ulong? TxhBackupExpireDay{ get; set; }
 
         /// <summary>
         /// 表格的缓写信息
         /// </summary>
-        [JsonProperty("SyncTableInfo")]
+        [Newtonsoft.Json.JsonProperty("SyncTableInfo")]
         public SyncTableInfo SyncTableInfo{ get; set; }
 
         /// <summary>
         /// 表格分片数量
         /// </summary>
-        [JsonProperty("ShardNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNum")]
         public ulong? ShardNum{ get; set; }
 
 

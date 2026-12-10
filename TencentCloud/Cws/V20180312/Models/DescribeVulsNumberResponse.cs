@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulsNumberResponse : AbstractModel
+    public class DescribeVulsNumberResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 受影响的网站总数。
         /// </summary>
-        [JsonProperty("ImpactSiteNumber")]
+        [Newtonsoft.Json.JsonProperty("ImpactSiteNumber")]
         public ulong? ImpactSiteNumber{ get; set; }
 
         /// <summary>
         /// 已验证的网站总数。
         /// </summary>
-        [JsonProperty("SiteNumber")]
+        [Newtonsoft.Json.JsonProperty("SiteNumber")]
         public ulong? SiteNumber{ get; set; }
 
         /// <summary>
         /// 高风险漏洞总数。
         /// </summary>
-        [JsonProperty("VulsHighNumber")]
+        [Newtonsoft.Json.JsonProperty("VulsHighNumber")]
         public ulong? VulsHighNumber{ get; set; }
 
         /// <summary>
         /// 中风险漏洞总数。
         /// </summary>
-        [JsonProperty("VulsMiddleNumber")]
+        [Newtonsoft.Json.JsonProperty("VulsMiddleNumber")]
         public ulong? VulsMiddleNumber{ get; set; }
 
         /// <summary>
         /// 低高风险漏洞总数。
         /// </summary>
-        [JsonProperty("VulsLowNumber")]
+        [Newtonsoft.Json.JsonProperty("VulsLowNumber")]
         public ulong? VulsLowNumber{ get; set; }
 
         /// <summary>
         /// 风险提示总数。
         /// </summary>
-        [JsonProperty("VulsNoticeNumber")]
+        [Newtonsoft.Json.JsonProperty("VulsNoticeNumber")]
         public ulong? VulsNoticeNumber{ get; set; }
 
         /// <summary>
         /// 扫描页面总数。
         /// </summary>
-        [JsonProperty("PageCount")]
+        [Newtonsoft.Json.JsonProperty("PageCount")]
         public ulong? PageCount{ get; set; }
 
         /// <summary>
         /// 已验证的网站列表。
         /// </summary>
-        [JsonProperty("Sites")]
+        [Newtonsoft.Json.JsonProperty("Sites")]
         public MonitorMiniSite[] Sites{ get; set; }
 
         /// <summary>
         /// 受影响的网站列表。
         /// </summary>
-        [JsonProperty("ImpactSites")]
+        [Newtonsoft.Json.JsonProperty("ImpactSites")]
         public MonitorMiniSite[] ImpactSites{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

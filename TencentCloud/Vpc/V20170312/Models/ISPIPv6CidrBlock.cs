@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ISPIPv6CidrBlock : AbstractModel
+    public class ISPIPv6CidrBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>IPv6网段</p>
         /// </summary>
-        [JsonProperty("IPv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("IPv6CidrBlock")]
         public string IPv6CidrBlock{ get; set; }
 
         /// <summary>
         /// <p>网络运营商类型</p><p>枚举值：</p><ul><li>BGP： 默认</li><li>CMCC： 中国移动</li><li>CTCC： 中国电信</li><li>CUCC： 中国联通</li></ul>
         /// </summary>
-        [JsonProperty("ISPType")]
+        [Newtonsoft.Json.JsonProperty("ISPType")]
         public string ISPType{ get; set; }
 
         /// <summary>
         /// <p>IPv6网段类型</p><p>枚举值：</p><ul><li>GUA： 全球单播地址</li><li>ULA： 唯一本地地址</li></ul>
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
 

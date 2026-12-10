@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowTriggerAdvancedConfiguration : AbstractModel
+    public class WorkflowTriggerAdvancedConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>&lt;p&gt;该工作流下的所有任务重试模式，仅当TriggerMode为CONTINUE_RUN时有效。</p><p>枚举值：</p><ul><li>onFailure： 失败时自动重试</li><li>never： 从不重试</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskRetryMode")]
+        [Newtonsoft.Json.JsonProperty("TaskRetryMode")]
         public string TaskRetryMode{ get; set; }
 
 

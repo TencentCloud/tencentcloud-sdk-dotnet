@@ -17,222 +17,220 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterSession : AbstractModel
+    public class ClusterSession : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群SerialId</p>
         /// </summary>
-        [JsonProperty("ClusterGroupSerialId")]
+        [Newtonsoft.Json.JsonProperty("ClusterGroupSerialId")]
         public string ClusterGroupSerialId{ get; set; }
 
         /// <summary>
         /// <p>创建者appId</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>创建者主账号</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>创建者账号</p>
         /// </summary>
-        [JsonProperty("CreatorUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUin")]
         public string CreatorUin{ get; set; }
 
         /// <summary>
         /// <p>区域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>zone</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Session集群状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Session集群消耗的cu数量</p>
         /// </summary>
-        [JsonProperty("CuNum")]
+        [Newtonsoft.Json.JsonProperty("CuNum")]
         public float? CuNum{ get; set; }
 
         /// <summary>
         /// <p>Session集群的Flink版本</p>
         /// </summary>
-        [JsonProperty("FlinkVersion")]
+        [Newtonsoft.Json.JsonProperty("FlinkVersion")]
         public string FlinkVersion{ get; set; }
 
         /// <summary>
         /// <p>session集群FlinkUi地址</p>
         /// </summary>
-        [JsonProperty("WebUIUrl")]
+        [Newtonsoft.Json.JsonProperty("WebUIUrl")]
         public string WebUIUrl{ get; set; }
 
         /// <summary>
         /// <p>session集群高级参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
         /// <p>引用资源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceRefs")]
+        [Newtonsoft.Json.JsonProperty("ResourceRefs")]
         public SessionClusterRefItem[] ResourceRefs{ get; set; }
 
         /// <summary>
         /// <p>JobManager的规格</p>
         /// </summary>
-        [JsonProperty("JobManagerCuSpec")]
+        [Newtonsoft.Json.JsonProperty("JobManagerCuSpec")]
         public float? JobManagerCuSpec{ get; set; }
 
         /// <summary>
         /// <p>TaskManager的规格</p>
         /// </summary>
-        [JsonProperty("TaskManagerCuSpec")]
+        [Newtonsoft.Json.JsonProperty("TaskManagerCuSpec")]
         public float? TaskManagerCuSpec{ get; set; }
 
         /// <summary>
         /// <p>TaskManager启动的数量</p>
         /// </summary>
-        [JsonProperty("TaskManagerNum")]
+        [Newtonsoft.Json.JsonProperty("TaskManagerNum")]
         public long? TaskManagerNum{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>JobManagerCpu</p>
         /// </summary>
-        [JsonProperty("JobManagerCpu")]
+        [Newtonsoft.Json.JsonProperty("JobManagerCpu")]
         public float? JobManagerCpu{ get; set; }
 
         /// <summary>
         /// <p>JobManagerMem</p>
         /// </summary>
-        [JsonProperty("JobManagerMem")]
+        [Newtonsoft.Json.JsonProperty("JobManagerMem")]
         public float? JobManagerMem{ get; set; }
 
         /// <summary>
         /// <p>TaskManagerCpu</p>
         /// </summary>
-        [JsonProperty("TaskManagerCpu")]
+        [Newtonsoft.Json.JsonProperty("TaskManagerCpu")]
         public float? TaskManagerCpu{ get; set; }
 
         /// <summary>
         /// <p>TaskManagerMem</p>
         /// </summary>
-        [JsonProperty("TaskManagerMem")]
+        [Newtonsoft.Json.JsonProperty("TaskManagerMem")]
         public float? TaskManagerMem{ get; set; }
 
         /// <summary>
         /// <p>jdk版本</p>
         /// </summary>
-        [JsonProperty("JdkVersion")]
+        [Newtonsoft.Json.JsonProperty("JdkVersion")]
         public string JdkVersion{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>session集群SerialId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SerialId")]
+        [Newtonsoft.Json.JsonProperty("SerialId")]
         public string SerialId{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterGroupName")]
+        [Newtonsoft.Json.JsonProperty("ClusterGroupName")]
         public string ClusterGroupName{ get; set; }
 
         /// <summary>
         /// <p>cu</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCpu")]
+        [Newtonsoft.Json.JsonProperty("TotalCpu")]
         public float? TotalCpu{ get; set; }
 
         /// <summary>
         /// <p>使用Mem</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalMem")]
+        [Newtonsoft.Json.JsonProperty("TotalMem")]
         public float? TotalMem{ get; set; }
 
         /// <summary>
         /// <p>空间Id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// <p>空间名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkSpaceName")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceName")]
         public string WorkSpaceName{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>采集日志配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogConfig")]
+        [Newtonsoft.Json.JsonProperty("LogConfig")]
         public string LogConfig{ get; set; }
 
         /// <summary>
         /// <p>更新用户</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateUin")]
+        [Newtonsoft.Json.JsonProperty("UpdateUin")]
         public string UpdateUin{ get; set; }
 
 

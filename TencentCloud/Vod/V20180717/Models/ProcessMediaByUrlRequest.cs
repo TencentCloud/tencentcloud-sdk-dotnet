@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessMediaByUrlRequest : AbstractModel
+    public class ProcessMediaByUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// API 已经<font color='red'>不再维护</font>。推荐使用的替代 API 请参考接口描述。
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public MediaInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// 输出文件 COS 路径信息。
         /// </summary>
-        [JsonProperty("OutputInfo")]
+        [Newtonsoft.Json.JsonProperty("OutputInfo")]
         public MediaOutputInfo OutputInfo{ get; set; }
 
         /// <summary>
         /// 视频内容审核类型任务参数。
         /// </summary>
-        [JsonProperty("AiContentReviewTask")]
+        [Newtonsoft.Json.JsonProperty("AiContentReviewTask")]
         public AiContentReviewTaskInput AiContentReviewTask{ get; set; }
 
         /// <summary>
         /// 视频内容分析类型任务参数。
         /// </summary>
-        [JsonProperty("AiAnalysisTask")]
+        [Newtonsoft.Json.JsonProperty("AiAnalysisTask")]
         public AiAnalysisTaskInput AiAnalysisTask{ get; set; }
 
         /// <summary>
         /// 视频内容识别类型任务参数。
         /// </summary>
-        [JsonProperty("AiRecognitionTask")]
+        [Newtonsoft.Json.JsonProperty("AiRecognitionTask")]
         public AiRecognitionTaskInput AiRecognitionTask{ get; set; }
 
         /// <summary>
         /// 任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
         /// </summary>
-        [JsonProperty("TasksPriority")]
+        [Newtonsoft.Json.JsonProperty("TasksPriority")]
         public long? TasksPriority{ get; set; }
 
         /// <summary>
         /// 任务流状态变更通知模式，可取值有 Finish，Change 和 None，不填代表 Finish。
         /// </summary>
-        [JsonProperty("TasksNotifyMode")]
+        [Newtonsoft.Json.JsonProperty("TasksNotifyMode")]
         public string TasksNotifyMode{ get; set; }
 
         /// <summary>
         /// 来源上下文，用于透传用户请求信息，任务流状态变更回调将返回该字段值，最长 1000 个字符。
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
         /// <summary>
         /// 用于去重的识别码，如果三天内曾有过相同的识别码的请求，则本次的请求会返回错误。最长 50 个字符，不带或者带空字符串表示不做去重。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
 

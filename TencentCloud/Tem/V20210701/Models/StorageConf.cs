@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageConf : AbstractModel
+    public class StorageConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储卷名称
         /// </summary>
-        [JsonProperty("StorageVolName")]
+        [Newtonsoft.Json.JsonProperty("StorageVolName")]
         public string StorageVolName{ get; set; }
 
         /// <summary>
         /// 存储卷路径
         /// </summary>
-        [JsonProperty("StorageVolPath")]
+        [Newtonsoft.Json.JsonProperty("StorageVolPath")]
         public string StorageVolPath{ get; set; }
 
         /// <summary>
         /// 存储卷IP
         /// </summary>
-        [JsonProperty("StorageVolIp")]
+        [Newtonsoft.Json.JsonProperty("StorageVolIp")]
         public string StorageVolIp{ get; set; }
 
 

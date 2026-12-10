@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationsRequest : AbstractModel
+    public class DescribeApplicationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，用于获取指定集群的单据
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 分页，限制当前返回多少条记录，大于等于10
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页，从多少条数据开始返回
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 申请单状态，用于过滤，0-待审核 1-已经审核并提交任务 2-已驳回
         /// </summary>
-        [JsonProperty("CensorStatus")]
+        [Newtonsoft.Json.JsonProperty("CensorStatus")]
         public long? CensorStatus{ get; set; }
 
         /// <summary>
         /// 表格组id，用于过滤
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// 表格名，用于过滤
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 申请人uin，用于过滤
         /// </summary>
-        [JsonProperty("Applicant")]
+        [Newtonsoft.Json.JsonProperty("Applicant")]
         public string Applicant{ get; set; }
 
         /// <summary>
         /// 申请类型，用于过滤，0加表 1删除表 2清理表 3修改表 4表重建 5存储层扩缩容 6接入层扩缩容 7复制表数据 8key回档
         /// </summary>
-        [JsonProperty("ApplyType")]
+        [Newtonsoft.Json.JsonProperty("ApplyType")]
         public long? ApplyType{ get; set; }
 
 

@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchSessionRequest : AbstractModel
+    public class SearchSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内部Ip
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 外部Ip
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 用户名，长度不超过20
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 账号，长度不超过64
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// 来源Ip
         /// </summary>
-        [JsonProperty("FromIp")]
+        [Newtonsoft.Json.JsonProperty("FromIp")]
         public string FromIp{ get; set; }
 
         /// <summary>
         /// 搜索区间的开始时间。若入参是Id，则非必传，否则为必传。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 搜索区间的结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public ulong? Kind{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页的页内记录数，默认为20，最大200
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 姓名，长度不超过20
         /// </summary>
-        [JsonProperty("RealName")]
+        [Newtonsoft.Json.JsonProperty("RealName")]
         public string RealName{ get; set; }
 
         /// <summary>
         /// 主机名，长度不超过64
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 状态，1为活跃，2为结束，3为强制离线
         /// </summary>
-        [JsonProperty("StatusSet")]
+        [Newtonsoft.Json.JsonProperty("StatusSet")]
         public ulong?[] StatusSet{ get; set; }
 
         /// <summary>
         /// 若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 应用资产类型, 1-web
         /// </summary>
-        [JsonProperty("AppAssetKindSet")]
+        [Newtonsoft.Json.JsonProperty("AppAssetKindSet")]
         public ulong?[] AppAssetKindSet{ get; set; }
 
         /// <summary>
         /// 应用资产Url
         /// </summary>
-        [JsonProperty("AppAssetUrl")]
+        [Newtonsoft.Json.JsonProperty("AppAssetUrl")]
         public string AppAssetUrl{ get; set; }
 
         /// <summary>
         /// 资产类型
         /// </summary>
-        [JsonProperty("DeviceKind")]
+        [Newtonsoft.Json.JsonProperty("DeviceKind")]
         public string DeviceKind{ get; set; }
 
         /// <summary>
         /// 资产类型 Linux, EKS,TKE
         /// </summary>
-        [JsonProperty("DeviceKindSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceKindSet")]
         public string[] DeviceKindSet{ get; set; }
 
 

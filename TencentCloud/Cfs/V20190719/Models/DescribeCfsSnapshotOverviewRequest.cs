@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCfsSnapshotOverviewRequest : AbstractModel
+    public class DescribeCfsSnapshotOverviewRequest : TencentCloud.Common.AbstractModel
     {
         
 

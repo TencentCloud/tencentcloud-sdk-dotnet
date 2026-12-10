@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCRDesktopCodeRequest : AbstractModel
+    public class CreateCRDesktopCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// xxx
         /// </summary>
-        [JsonProperty("TortId")]
+        [Newtonsoft.Json.JsonProperty("TortId")]
         public long? TortId{ get; set; }
 
         /// <summary>
         /// xxx
         /// </summary>
-        [JsonProperty("DesktopCode")]
+        [Newtonsoft.Json.JsonProperty("DesktopCode")]
         public string DesktopCode{ get; set; }
 
 

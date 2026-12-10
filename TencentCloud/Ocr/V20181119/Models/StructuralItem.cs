@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StructuralItem : AbstractModel
+    public class StructuralItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别出的字段名称(关键字)。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 识别出的字段名称对应的值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 置信度 0 ~100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// 文本行在旋转纠正之后的图像中的像素
         /// 坐标。
         /// </summary>
-        [JsonProperty("ItemCoord")]
+        [Newtonsoft.Json.JsonProperty("ItemCoord")]
         public ItemCoord ItemCoord{ get; set; }
 
         /// <summary>
         /// 字段所在行号，下标从0开始，非行字段或未能识别行号的该值返回-1。
         /// </summary>
-        [JsonProperty("Row")]
+        [Newtonsoft.Json.JsonProperty("Row")]
         public long? Row{ get; set; }
 
 

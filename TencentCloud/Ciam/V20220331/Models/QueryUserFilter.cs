@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryUserFilter : AbstractModel
+    public class QueryUserFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 属性key
         /// </summary>
-        [JsonProperty("PropertyKey")]
+        [Newtonsoft.Json.JsonProperty("PropertyKey")]
         public string PropertyKey{ get; set; }
 
         /// <summary>
         /// 属性value
         /// </summary>
-        [JsonProperty("PropertyValue")]
+        [Newtonsoft.Json.JsonProperty("PropertyValue")]
         public string PropertyValue{ get; set; }
 
         /// <summary>
         /// 逻辑值，等于true，不等于false
         /// </summary>
-        [JsonProperty("Logic")]
+        [Newtonsoft.Json.JsonProperty("Logic")]
         public bool? Logic{ get; set; }
 
         /// <summary>
         /// 操作逻辑符（支持> < = >= <=  != between）
         /// </summary>
-        [JsonProperty("OperateLogic")]
+        [Newtonsoft.Json.JsonProperty("OperateLogic")]
         public string OperateLogic{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chdfs.V20190718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMountPointsResponse : AbstractModel
+    public class DescribeMountPointsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 挂载点列表
         /// </summary>
-        [JsonProperty("MountPoints")]
+        [Newtonsoft.Json.JsonProperty("MountPoints")]
         public MountPoint[] MountPoints{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

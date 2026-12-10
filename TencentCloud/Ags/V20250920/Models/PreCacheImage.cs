@@ -17,72 +17,88 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreCacheImage : AbstractModel
+    public class PreCacheImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像地址</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>镜像 Digest</p>
         /// </summary>
-        [JsonProperty("ImageDigest")]
+        [Newtonsoft.Json.JsonProperty("ImageDigest")]
         public string ImageDigest{ get; set; }
 
         /// <summary>
         /// <p>镜像仓库类型：<code>enterprise</code>、<code>personal</code>、<code>custom</code> 。</p><p>枚举值：</p><ul><li>enterprise： tcr 企业容器镜像服务</li><li>personal： ccr 个人容器镜像服务</li></ul>
         /// </summary>
-        [JsonProperty("ImageRegistryType")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryType")]
         public string ImageRegistryType{ get; set; }
 
         /// <summary>
         /// <p>镜像预热状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>镜像预热创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>镜像预热ID</p>
         /// </summary>
-        [JsonProperty("PreCacheImageId")]
+        [Newtonsoft.Json.JsonProperty("PreCacheImageId")]
         public string PreCacheImageId{ get; set; }
 
         /// <summary>
         /// <p>镜像预热来源</p><p>枚举值：</p><ul><li>AUTO： Sandbox Tool / Instance 自动预热</li><li>EXPLICIT： 手动预热</li><li>TCR_AUTO： TCR自动预热</li></ul>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// <p>镜像预热存储大小</p><p>单位：Byte</p>
         /// </summary>
-        [JsonProperty("CachedImageSizeBytes")]
+        [Newtonsoft.Json.JsonProperty("CachedImageSizeBytes")]
         public long? CachedImageSizeBytes{ get; set; }
 
         /// <summary>
         /// <p>镜像预热完成时间</p>
         /// </summary>
-        [JsonProperty("ReadyTime")]
+        [Newtonsoft.Json.JsonProperty("ReadyTime")]
         public string ReadyTime{ get; set; }
 
         /// <summary>
         /// <p>该预热镜像最近一次被沙箱实例使用时间</p>
         /// </summary>
-        [JsonProperty("LastUsedTime")]
+        [Newtonsoft.Json.JsonProperty("LastUsedTime")]
         public string LastUsedTime{ get; set; }
+
+        /// <summary>
+        /// <p>镜像预热闲置过期清理配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IdleTTL")]
+        public string IdleTTL{ get; set; }
+
+        /// <summary>
+        /// <p>预计镜像预热过期清理时间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
+        public string ExpireTime{ get; set; }
+
+        /// <summary>
+        /// <p>镜像仓库ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PreCacheImageRepositoryId")]
+        public string PreCacheImageRepositoryId{ get; set; }
 
 
         /// <summary>
@@ -100,6 +116,9 @@ namespace TencentCloud.Ags.V20250920.Models
             this.SetParamSimple(map, prefix + "CachedImageSizeBytes", this.CachedImageSizeBytes);
             this.SetParamSimple(map, prefix + "ReadyTime", this.ReadyTime);
             this.SetParamSimple(map, prefix + "LastUsedTime", this.LastUsedTime);
+            this.SetParamSimple(map, prefix + "IdleTTL", this.IdleTTL);
+            this.SetParamSimple(map, prefix + "ExpireTime", this.ExpireTime);
+            this.SetParamSimple(map, prefix + "PreCacheImageRepositoryId", this.PreCacheImageRepositoryId);
         }
     }
 }

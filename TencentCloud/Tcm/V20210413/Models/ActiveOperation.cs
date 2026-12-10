@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActiveOperation : AbstractModel
+    public class ActiveOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作Id
         /// </summary>
-        [JsonProperty("OperationId")]
+        [Newtonsoft.Json.JsonProperty("OperationId")]
         public string OperationId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Tcm.V20210413.Models
         /// - UNLINK_CLUSTERS: 解关联集群
         /// - INSTALL_MESH: 安装网格
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

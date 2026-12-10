@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlotReplacementInfo : AbstractModel
+    public class SlotReplacementInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 卡槽 Id。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li> TEXT ：文本。</li>
         /// 注意：这里必须保证替换的素材类型与模板轨道数据的素材类型一致。如果替换的类型为Text,，则必须保证模板轨道数据中相应卡槽的位置标记的是文本。
         /// </summary>
-        [JsonProperty("ReplacementType")]
+        [Newtonsoft.Json.JsonProperty("ReplacementType")]
         public string ReplacementType{ get; set; }
 
         /// <summary>
         /// 媒体替换信息，仅当要替换的媒体类型为音频、视频、图片时有效。
         /// </summary>
-        [JsonProperty("MediaReplacementInfo")]
+        [Newtonsoft.Json.JsonProperty("MediaReplacementInfo")]
         public MediaReplacementInfo MediaReplacementInfo{ get; set; }
 
         /// <summary>
         /// 文本替换信息，仅当要替换的卡槽类型为文本时有效。
         /// </summary>
-        [JsonProperty("TextReplacementInfo")]
+        [Newtonsoft.Json.JsonProperty("TextReplacementInfo")]
         public TextReplacementInfo TextReplacementInfo{ get; set; }
 
 

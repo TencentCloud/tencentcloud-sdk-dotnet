@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmSmsQuotaQuota : AbstractModel
+    public class DescribeAlarmSmsQuotaQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配额类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>配额名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>免费配额剩余量</p>
         /// </summary>
-        [JsonProperty("FreeLeft")]
+        [Newtonsoft.Json.JsonProperty("FreeLeft")]
         public long? FreeLeft{ get; set; }
 
         /// <summary>
         /// <p>付费配额剩余量</p>
         /// </summary>
-        [JsonProperty("PurchaseLeft")]
+        [Newtonsoft.Json.JsonProperty("PurchaseLeft")]
         public long? PurchaseLeft{ get; set; }
 
         /// <summary>
         /// <p>已使用量</p>
         /// </summary>
-        [JsonProperty("Used")]
+        [Newtonsoft.Json.JsonProperty("Used")]
         public long? Used{ get; set; }
 
 

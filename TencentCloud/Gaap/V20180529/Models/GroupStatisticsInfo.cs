@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupStatisticsInfo : AbstractModel
+    public class GroupStatisticsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 通道组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 通道组下通道列表
         /// </summary>
-        [JsonProperty("ProxySet")]
+        [Newtonsoft.Json.JsonProperty("ProxySet")]
         public ProxySimpleInfo[] ProxySet{ get; set; }
 
 

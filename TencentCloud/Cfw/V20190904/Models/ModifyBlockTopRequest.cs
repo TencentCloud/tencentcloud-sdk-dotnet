@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBlockTopRequest : AbstractModel
+    public class ModifyBlockTopRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作类型 1 置顶 0取消
         /// </summary>
-        [JsonProperty("OpeType")]
+        [Newtonsoft.Json.JsonProperty("OpeType")]
         public string OpeType{ get; set; }
 
         /// <summary>
         /// 记录id
         /// </summary>
-        [JsonProperty("UniqueId")]
+        [Newtonsoft.Json.JsonProperty("UniqueId")]
         public string UniqueId{ get; set; }
 
 

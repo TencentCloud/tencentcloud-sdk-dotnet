@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportInfo : AbstractModel
+    public class ReportInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 报告名称
         /// </summary>
-        [JsonProperty("ReportName")]
+        [Newtonsoft.Json.JsonProperty("ReportName")]
         public string ReportName{ get; set; }
 
         /// <summary>
         /// 报告类型（AssetSorting:资产梳理）
         /// </summary>
-        [JsonProperty("ReportType")]
+        [Newtonsoft.Json.JsonProperty("ReportType")]
         public string ReportType{ get; set; }
 
         /// <summary>
         /// 报告周期（0单次 1每天 2每周 3每月）
         /// </summary>
-        [JsonProperty("ReportPeriod")]
+        [Newtonsoft.Json.JsonProperty("ReportPeriod")]
         public ulong? ReportPeriod{ get; set; }
 
         /// <summary>
         /// 执行计划 （0:单次报告 1:定时报告）
         /// </summary>
-        [JsonProperty("ReportPlan")]
+        [Newtonsoft.Json.JsonProperty("ReportPlan")]
         public ulong? ReportPlan{ get; set; }
 
         /// <summary>
         /// 报告导出状态（Success 成功, Failed 失败, InProgress 进行中）
         /// </summary>
-        [JsonProperty("ReportStatus")]
+        [Newtonsoft.Json.JsonProperty("ReportStatus")]
         public string ReportStatus{ get; set; }
 
         /// <summary>
         /// 任务下次启动时间
         /// </summary>
-        [JsonProperty("TimingStartTime")]
+        [Newtonsoft.Json.JsonProperty("TimingStartTime")]
         public string TimingStartTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 完成时间
         /// </summary>
-        [JsonProperty("FinishedTime")]
+        [Newtonsoft.Json.JsonProperty("FinishedTime")]
         public string FinishedTime{ get; set; }
 
         /// <summary>
         /// 子账号uin
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// 失败信息
         /// </summary>
-        [JsonProperty("FailedMessage")]
+        [Newtonsoft.Json.JsonProperty("FailedMessage")]
         public string FailedMessage{ get; set; }
 
         /// <summary>
         /// 是否启用（0：否 1：是）
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// 识别模板名称
         /// </summary>
-        [JsonProperty("ComplianceName")]
+        [Newtonsoft.Json.JsonProperty("ComplianceName")]
         public string ComplianceName{ get; set; }
 
         /// <summary>
         /// 进度百分比
         /// </summary>
-        [JsonProperty("ProgressPercent")]
+        [Newtonsoft.Json.JsonProperty("ProgressPercent")]
         public ulong? ProgressPercent{ get; set; }
 
         /// <summary>
         /// 报告模板名称
         /// </summary>
-        [JsonProperty("ReportTemplateName")]
+        [Newtonsoft.Json.JsonProperty("ReportTemplateName")]
         public string ReportTemplateName{ get; set; }
 
 

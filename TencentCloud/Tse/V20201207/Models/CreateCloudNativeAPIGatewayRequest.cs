@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudNativeAPIGatewayRequest : AbstractModel
+    public class CreateCloudNativeAPIGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云原生API网关名字, 最多支持60个字符。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>云原生API网关类型, 目前只支持kong。</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>云原生API网关版本。参考值：</p><ul><li>2.4.1</li><li>2.5.1</li></ul>
         /// </summary>
-        [JsonProperty("GatewayVersion")]
+        [Newtonsoft.Json.JsonProperty("GatewayVersion")]
         public string GatewayVersion{ get; set; }
 
         /// <summary>
         /// <p>云原生API网关节点配置。</p>
         /// </summary>
-        [JsonProperty("NodeConfig")]
+        [Newtonsoft.Json.JsonProperty("NodeConfig")]
         public CloudNativeAPIGatewayNodeConfig NodeConfig{ get; set; }
 
         /// <summary>
         /// <p>云原生API网关vpc配置。</p>
         /// </summary>
-        [JsonProperty("VpcConfig")]
+        [Newtonsoft.Json.JsonProperty("VpcConfig")]
         public CloudNativeAPIGatewayVpcConfig VpcConfig{ get; set; }
 
         /// <summary>
         /// <p>云原生API网关描述信息, 最多支持120个字符。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public InstanceTagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>是否开启 CLS 日志。默认值：fasle</p>
         /// </summary>
-        [JsonProperty("EnableCls")]
+        [Newtonsoft.Json.JsonProperty("EnableCls")]
         public bool? EnableCls{ get; set; }
 
         /// <summary>
         /// <p>产品版本</p><p>枚举值：</p><ul><li>STANDARD： 标准版</li><li>PROFESSIONAL： 专业版</li></ul>
         /// </summary>
-        [JsonProperty("FeatureVersion")]
+        [Newtonsoft.Json.JsonProperty("FeatureVersion")]
         public string FeatureVersion{ get; set; }
 
         /// <summary>
         /// <p>公网出流量带宽，[1,2048]Mbps</p>
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// <p>实例实际的地域信息，默认值：ap-guangzhou</p>
         /// </summary>
-        [JsonProperty("EngineRegion")]
+        [Newtonsoft.Json.JsonProperty("EngineRegion")]
         public string EngineRegion{ get; set; }
 
         /// <summary>
         /// <p>ingress Class名称</p>
         /// </summary>
-        [JsonProperty("IngressClassName")]
+        [Newtonsoft.Json.JsonProperty("IngressClassName")]
         public string IngressClassName{ get; set; }
 
         /// <summary>
         /// <p>付费类型。参考值：<br>0：后付费（默认值）<br>1：预付费（接口暂不支持创建预付费实例）</p>
         /// </summary>
-        [JsonProperty("TradeType")]
+        [Newtonsoft.Json.JsonProperty("TradeType")]
         public long? TradeType{ get; set; }
 
         /// <summary>
         /// <p>公网相关配置</p>
         /// </summary>
-        [JsonProperty("InternetConfig")]
+        [Newtonsoft.Json.JsonProperty("InternetConfig")]
         public InternetConfig InternetConfig{ get; set; }
 
         /// <summary>
         /// <p>关联的prometheus ID</p>
         /// </summary>
-        [JsonProperty("PromId")]
+        [Newtonsoft.Json.JsonProperty("PromId")]
         public string PromId{ get; set; }
 
         /// <summary>
         /// <p>是否开启HTTP 80 端口的访问</p>
         /// </summary>
-        [JsonProperty("EnableHttpPort")]
+        [Newtonsoft.Json.JsonProperty("EnableHttpPort")]
         public bool? EnableHttpPort{ get; set; }
 
 

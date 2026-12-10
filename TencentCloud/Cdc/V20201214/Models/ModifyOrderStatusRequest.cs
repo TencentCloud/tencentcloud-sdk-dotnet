@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOrderStatusRequest : AbstractModel
+    public class ModifyOrderStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要更新成的状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 大订单ID，可以在本地专用集群的基础信息页获取大订单ID
         /// </summary>
-        [JsonProperty("DedicatedClusterOrderId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterOrderId")]
         public string DedicatedClusterOrderId{ get; set; }
 
         /// <summary>
         /// 小订单ID，进入大订单的详情页，可以看到小订单ID
         /// </summary>
-        [JsonProperty("SubOrderIds")]
+        [Newtonsoft.Json.JsonProperty("SubOrderIds")]
         public string[] SubOrderIds{ get; set; }
 
 

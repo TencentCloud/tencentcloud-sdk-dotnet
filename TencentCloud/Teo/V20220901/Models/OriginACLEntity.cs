@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginACLEntity : AbstractModel
+    public class OriginACLEntity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// - l7：七层加速域名；
         /// - l4：四层代理实例。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// - 当 Type = l7 时，请填写七层加速域名；
         /// - 当 Type = l4 时，请填写四层代理实例 ID。
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public string[] Instances{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>enable：启用；</li>
         /// <li>disable：停用。</li>
         /// </summary>
-        [JsonProperty("OperationMode")]
+        [Newtonsoft.Json.JsonProperty("OperationMode")]
         public string OperationMode{ get; set; }
 
 

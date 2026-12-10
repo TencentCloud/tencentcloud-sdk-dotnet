@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTreeJobsRequest : AbstractModel
+    public class DescribeTreeJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>筛选条件字段，使用了筛选字段后不支持分页，最多返回2000条记录</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>工作空间 Serialid</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// <p>返回形式</p><p>枚举值：</p><ul><li>0： 树形结构</li><li>1： 平铺结构</li></ul>
         /// </summary>
-        [JsonProperty("FlatMode")]
+        [Newtonsoft.Json.JsonProperty("FlatMode")]
         public long? FlatMode{ get; set; }
 
 

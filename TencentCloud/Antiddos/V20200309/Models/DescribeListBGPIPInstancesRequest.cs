@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListBGPIPInstancesRequest : AbstractModel
+    public class DescribeListBGPIPInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页起始偏移，取值为(页码-1)*一页条数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 一页条数，当Limit=0时，默认一页条数为20;最大取值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// IP搜索
         /// </summary>
-        [JsonProperty("FilterIp")]
+        [Newtonsoft.Json.JsonProperty("FilterIp")]
         public string FilterIp{ get; set; }
 
         /// <summary>
         /// 资产实例ID搜索，例如，bgpip-00000001
         /// </summary>
-        [JsonProperty("FilterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceId")]
         public string FilterInstanceId{ get; set; }
 
         /// <summary>
@@ -57,73 +55,73 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 99：第三方合作线路
         /// ]
         /// </summary>
-        [JsonProperty("FilterLine")]
+        [Newtonsoft.Json.JsonProperty("FilterLine")]
         public ulong? FilterLine{ get; set; }
 
         /// <summary>
         /// 地域搜索，例如，ap-guangzhou
         /// </summary>
-        [JsonProperty("FilterRegion")]
+        [Newtonsoft.Json.JsonProperty("FilterRegion")]
         public string FilterRegion{ get; set; }
 
         /// <summary>
         /// 名称搜索
         /// </summary>
-        [JsonProperty("FilterName")]
+        [Newtonsoft.Json.JsonProperty("FilterName")]
         public string FilterName{ get; set; }
 
         /// <summary>
         /// 是否只获取高防弹性公网IP实例。填写时，只能填写1或者0。当填写1时，表示返回高防弹性公网IP实例。当填写0时，表示返回非高防弹性公网IP实例。
         /// </summary>
-        [JsonProperty("FilterEipType")]
+        [Newtonsoft.Json.JsonProperty("FilterEipType")]
         public long? FilterEipType{ get; set; }
 
         /// <summary>
         /// 高防弹性公网IP实例的绑定状态搜索条件，取值范围 [BINDING、 BIND、UNBINDING、UNBIND]。该搜索条件只在FilterEipType=1时才有效。
         /// </summary>
-        [JsonProperty("FilterEipEipAddressStatus")]
+        [Newtonsoft.Json.JsonProperty("FilterEipEipAddressStatus")]
         public string[] FilterEipEipAddressStatus{ get; set; }
 
         /// <summary>
         /// 是否只获取安全加速实例。填写时，只能填写1或者0。当填写1时，表示返回安全加速实例。当填写0时，表示返回非安全加速实例。
         /// </summary>
-        [JsonProperty("FilterDamDDoSStatus")]
+        [Newtonsoft.Json.JsonProperty("FilterDamDDoSStatus")]
         public long? FilterDamDDoSStatus{ get; set; }
 
         /// <summary>
         /// 获取特定状态的资源，运行中填idle，攻击中填attacking，封堵中填blocking，试用资源填trial
         /// </summary>
-        [JsonProperty("FilterStatus")]
+        [Newtonsoft.Json.JsonProperty("FilterStatus")]
         public string FilterStatus{ get; set; }
 
         /// <summary>
         /// 获取特定的实例Cname
         /// </summary>
-        [JsonProperty("FilterCname")]
+        [Newtonsoft.Json.JsonProperty("FilterCname")]
         public string FilterCname{ get; set; }
 
         /// <summary>
         /// 批量查询实例ID对应的高防IP实例资源
         /// </summary>
-        [JsonProperty("FilterInstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceIdList")]
         public string[] FilterInstanceIdList{ get; set; }
 
         /// <summary>
         /// 标签搜索
         /// </summary>
-        [JsonProperty("FilterTag")]
+        [Newtonsoft.Json.JsonProperty("FilterTag")]
         public TagFilter FilterTag{ get; set; }
 
         /// <summary>
         /// 按照套餐类型进行过滤
         /// </summary>
-        [JsonProperty("FilterPackType")]
+        [Newtonsoft.Json.JsonProperty("FilterPackType")]
         public string[] FilterPackType{ get; set; }
 
         /// <summary>
         /// 重保护航搜索
         /// </summary>
-        [JsonProperty("FilterConvoy")]
+        [Newtonsoft.Json.JsonProperty("FilterConvoy")]
         public ulong? FilterConvoy{ get; set; }
 
 

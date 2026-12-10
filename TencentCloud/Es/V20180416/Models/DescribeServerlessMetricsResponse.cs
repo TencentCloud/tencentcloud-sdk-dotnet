@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServerlessMetricsResponse : AbstractModel
+    public class DescribeServerlessMetricsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// storage指标值，单位byte
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public float? Storage{ get; set; }
 
         /// <summary>
         /// IndexTraffic指标值，单位byte
         /// </summary>
-        [JsonProperty("IndexTraffic")]
+        [Newtonsoft.Json.JsonProperty("IndexTraffic")]
         public float? IndexTraffic{ get; set; }
 
         /// <summary>
         /// 读请求数，单位次数
         /// </summary>
-        [JsonProperty("ReadReqTimes")]
+        [Newtonsoft.Json.JsonProperty("ReadReqTimes")]
         public long? ReadReqTimes{ get; set; }
 
         /// <summary>
         /// 写请求数，单位次数
         /// </summary>
-        [JsonProperty("WriteReqTimes")]
+        [Newtonsoft.Json.JsonProperty("WriteReqTimes")]
         public long? WriteReqTimes{ get; set; }
 
         /// <summary>
         /// 文档数量，单位个数
         /// </summary>
-        [JsonProperty("DocCount")]
+        [Newtonsoft.Json.JsonProperty("DocCount")]
         public long? DocCount{ get; set; }
 
         /// <summary>
         /// 指标数据数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricMapList")]
+        [Newtonsoft.Json.JsonProperty("MetricMapList")]
         public MetricMapByIndexId[] MetricMapList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetContentIdentifierParameters : AbstractModel
+    public class SetContentIdentifierParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内容标识id
         /// </summary>
-        [JsonProperty("ContentIdentifier")]
+        [Newtonsoft.Json.JsonProperty("ContentIdentifier")]
         public string ContentIdentifier{ get; set; }
 
 

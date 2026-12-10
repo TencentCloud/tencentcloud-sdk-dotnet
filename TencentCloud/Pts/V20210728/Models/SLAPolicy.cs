@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SLAPolicy : AbstractModel
+    public class SLAPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SLA 规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SLARules")]
+        [Newtonsoft.Json.JsonProperty("SLARules")]
         public SLARule[] SLARules{ get; set; }
 
         /// <summary>
         /// 告警通知渠道
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlertChannel")]
+        [Newtonsoft.Json.JsonProperty("AlertChannel")]
         public AlertChannel AlertChannel{ get; set; }
 
 

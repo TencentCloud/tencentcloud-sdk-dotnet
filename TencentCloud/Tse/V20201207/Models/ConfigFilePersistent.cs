@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigFilePersistent : AbstractModel
+    public class ConfigFilePersistent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件编码
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public string Encoding{ get; set; }
 
         /// <summary>
         /// 文件下发路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 文件后置命令
         /// </summary>
-        [JsonProperty("PostCmd")]
+        [Newtonsoft.Json.JsonProperty("PostCmd")]
         public string PostCmd{ get; set; }
 
 

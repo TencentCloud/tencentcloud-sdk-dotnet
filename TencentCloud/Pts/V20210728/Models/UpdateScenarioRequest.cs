@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateScenarioRequest : AbstractModel
+    public class UpdateScenarioRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景ID
         /// </summary>
-        [JsonProperty("ScenarioId")]
+        [Newtonsoft.Json.JsonProperty("ScenarioId")]
         public string ScenarioId{ get; set; }
 
         /// <summary>
         /// 场景名；调用该接口时，请将 Scenario 中不需要修改的字段保持原样也作为接口的入参，否则场景可能会不可用。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 场景描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 压测场景的模式类型。取值范围：pts-http 代表简单模式，pts-js 代表脚本模式，pts-jmeter 代表 JMeter 模式。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 施压配置
         /// </summary>
-        [JsonProperty("Load")]
+        [Newtonsoft.Json.JsonProperty("Load")]
         public Load Load{ get; set; }
 
         /// <summary>
         /// deprecated
         /// </summary>
-        [JsonProperty("EncodedScripts")]
+        [Newtonsoft.Json.JsonProperty("EncodedScripts")]
         public string EncodedScripts{ get; set; }
 
         /// <summary>
         /// deprecated
         /// </summary>
-        [JsonProperty("Configs")]
+        [Newtonsoft.Json.JsonProperty("Configs")]
         public string[] Configs{ get; set; }
 
         /// <summary>
         /// 测试数据集
         /// </summary>
-        [JsonProperty("Datasets")]
+        [Newtonsoft.Json.JsonProperty("Datasets")]
         public TestData[] Datasets{ get; set; }
 
         /// <summary>
         /// deprecated
         /// </summary>
-        [JsonProperty("Extensions")]
+        [Newtonsoft.Json.JsonProperty("Extensions")]
         public string[] Extensions{ get; set; }
 
         /// <summary>
         /// SLA规则ID
         /// </summary>
-        [JsonProperty("SLAId")]
+        [Newtonsoft.Json.JsonProperty("SLAId")]
         public string SLAId{ get; set; }
 
         /// <summary>
         /// cron job ID
         /// </summary>
-        [JsonProperty("CronId")]
+        [Newtonsoft.Json.JsonProperty("CronId")]
         public string CronId{ get; set; }
 
         /// <summary>
         /// 场景状态（注：现已无需传递该参数）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 测试脚本路径
         /// </summary>
-        [JsonProperty("TestScripts")]
+        [Newtonsoft.Json.JsonProperty("TestScripts")]
         public ScriptInfo[] TestScripts{ get; set; }
 
         /// <summary>
         /// 协议文件路径
         /// </summary>
-        [JsonProperty("Protocols")]
+        [Newtonsoft.Json.JsonProperty("Protocols")]
         public ProtocolInfo[] Protocols{ get; set; }
 
         /// <summary>
         /// 请求文件路径
         /// </summary>
-        [JsonProperty("RequestFiles")]
+        [Newtonsoft.Json.JsonProperty("RequestFiles")]
         public FileInfo[] RequestFiles{ get; set; }
 
         /// <summary>
         /// SLA 策略
         /// </summary>
-        [JsonProperty("SLAPolicy")]
+        [Newtonsoft.Json.JsonProperty("SLAPolicy")]
         public SLAPolicy SLAPolicy{ get; set; }
 
         /// <summary>
         /// 拓展包文件路径
         /// </summary>
-        [JsonProperty("Plugins")]
+        [Newtonsoft.Json.JsonProperty("Plugins")]
         public FileInfo[] Plugins{ get; set; }
 
         /// <summary>
         /// 域名解析配置
         /// </summary>
-        [JsonProperty("DomainNameConfig")]
+        [Newtonsoft.Json.JsonProperty("DomainNameConfig")]
         public DomainNameConfig DomainNameConfig{ get; set; }
 
         /// <summary>
         /// WebHook请求配置
         /// </summary>
-        [JsonProperty("NotificationHooks")]
+        [Newtonsoft.Json.JsonProperty("NotificationHooks")]
         public Notification[] NotificationHooks{ get; set; }
 
         /// <summary>
         /// 创建人名
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
 

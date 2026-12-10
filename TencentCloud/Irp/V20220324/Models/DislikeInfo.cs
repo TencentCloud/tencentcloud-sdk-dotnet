@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Irp.V20220324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DislikeInfo : AbstractModel
+    public class DislikeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 不喜欢的物料类别，对应物料上传协议中的字段名，如authorId，keyword，topic等
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// type对应字段名的值，如具体的topic名，作者id等
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

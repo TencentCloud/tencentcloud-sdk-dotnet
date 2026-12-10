@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerLog : AbstractModel
+    public class ServerLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储时间。
         /// </summary>
-        [JsonProperty("SaveTime")]
+        [Newtonsoft.Json.JsonProperty("SaveTime")]
         public string SaveTime{ get; set; }
 
         /// <summary>
         /// 状态。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

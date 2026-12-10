@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncUserToIOARequest : AbstractModel
+    public class SyncUserToIOARequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要同步到ioa的本地用户的id集合
         /// </summary>
-        [JsonProperty("UserIdSet")]
+        [Newtonsoft.Json.JsonProperty("UserIdSet")]
         public ulong?[] UserIdSet{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityControlStrategy : AbstractModel
+    public class QualityControlStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略类型。取值：
         /// - TimeSpotCheck
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public string StrategyType{ get; set; }
 
         /// <summary>
         /// 根据时间的抽检策略。
         /// </summary>
-        [JsonProperty("TimeSpotCheck")]
+        [Newtonsoft.Json.JsonProperty("TimeSpotCheck")]
         public TimeSpotCheck TimeSpotCheck{ get; set; }
 
 

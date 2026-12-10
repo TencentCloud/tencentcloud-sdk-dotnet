@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RulesProperties : AbstractModel
+    public class RulesProperties : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 值为参数名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 数值参数的最小值，非数值参数或 Min 和 Max 值都为 0 则此项无意义。
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public long? Min{ get; set; }
 
         /// <summary>
         /// 参数值的可选值。
         /// 注意：若参数值为用户自定义则该数组为空数组。
         /// </summary>
-        [JsonProperty("ChoicesValue")]
+        [Newtonsoft.Json.JsonProperty("ChoicesValue")]
         public string[] ChoicesValue{ get; set; }
 
         /// <summary>
@@ -51,39 +49,39 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> CUSTOM_NUM：参数值用户自定义，整型类型；</li>
         /// <li> CUSTOM_STRING：参数值用户自定义，字符串类型。</li>注意：当参数类型为 OBJECT 类型时，请注意参考 [示例2 参数为 OBJECT 类型的创建](https://cloud.tencent.com/document/product/1552/80622#.E7.A4.BA.E4.BE.8B2-.E4.BF.AE.E6.94.B9.E6.BA.90.E7.AB.99.E4.B8.BAIP.E5.9F.9F.E5.90.8D)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 数值参数的最大值，非数值参数或 Min 和 Max 值都为 0 则此项无意义。
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public long? Max{ get; set; }
 
         /// <summary>
         /// 参数值是否支持多选或者填写多个。
         /// </summary>
-        [JsonProperty("IsMultiple")]
+        [Newtonsoft.Json.JsonProperty("IsMultiple")]
         public bool? IsMultiple{ get; set; }
 
         /// <summary>
         /// 是否允许为空。
         /// </summary>
-        [JsonProperty("IsAllowEmpty")]
+        [Newtonsoft.Json.JsonProperty("IsAllowEmpty")]
         public bool? IsAllowEmpty{ get; set; }
 
         /// <summary>
         /// 该参数对应的关联配置参数，属于调用接口的必填参数。
         /// 注意：如果可选参数无特殊新增参数则该数组为空数组。
         /// </summary>
-        [JsonProperty("ChoiceProperties")]
+        [Newtonsoft.Json.JsonProperty("ChoiceProperties")]
         public RuleChoicePropertiesItem[] ChoiceProperties{ get; set; }
 
         /// <summary>
         /// <li> 为 NULL：无特殊参数，RuleAction 选择 NormalAction；</li>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraParameter")]
+        [Newtonsoft.Json.JsonProperty("ExtraParameter")]
         public RuleExtraParameter ExtraParameter{ get; set; }
 
 

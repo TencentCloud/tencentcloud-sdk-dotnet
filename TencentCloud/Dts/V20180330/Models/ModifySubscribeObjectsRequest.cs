@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySubscribeObjectsRequest : AbstractModel
+    public class ModifySubscribeObjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据订阅实例的ID
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
         /// <summary>
         /// 数据订阅的类型，可选的值有：0 - 全实例订阅；1 - 数据订阅；2 - 结构订阅；3 - 数据订阅+结构订阅
         /// </summary>
-        [JsonProperty("SubscribeObjectType")]
+        [Newtonsoft.Json.JsonProperty("SubscribeObjectType")]
         public long? SubscribeObjectType{ get; set; }
 
         /// <summary>
         /// 订阅的数据库表信息
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public SubscribeObject[] Objects{ get; set; }
 
 

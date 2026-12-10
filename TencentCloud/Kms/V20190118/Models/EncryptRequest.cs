@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EncryptRequest : AbstractModel
+    public class EncryptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用CreateKey生成的CMK全局唯一标识符
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 被加密的明文数据，该字段必须使用base64编码，原文最大长度支持4K
         /// </summary>
-        [JsonProperty("Plaintext")]
+        [Newtonsoft.Json.JsonProperty("Plaintext")]
         public string Plaintext{ get; set; }
 
         /// <summary>
         /// key/value对的json字符串，如果指定了该参数，则在调用Decrypt API时需要提供同样的参数，最大支持1024个字符
         /// </summary>
-        [JsonProperty("EncryptionContext")]
+        [Newtonsoft.Json.JsonProperty("EncryptionContext")]
         public string EncryptionContext{ get; set; }
 
 

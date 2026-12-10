@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddTemplateStatus : AbstractModel
+    public class AddTemplateStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板参数
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

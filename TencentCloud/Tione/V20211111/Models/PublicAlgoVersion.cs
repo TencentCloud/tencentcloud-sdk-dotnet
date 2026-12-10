@@ -17,192 +17,190 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicAlgoVersion : AbstractModel
+    public class PublicAlgoVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公共算法版本Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicAlgoVersionId")]
+        [Newtonsoft.Json.JsonProperty("PublicAlgoVersionId")]
         public string PublicAlgoVersionId{ get; set; }
 
         /// <summary>
         /// 对应的公共算法组Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicAlgoGroupId")]
+        [Newtonsoft.Json.JsonProperty("PublicAlgoGroupId")]
         public string PublicAlgoGroupId{ get; set; }
 
         /// <summary>
         /// 版本号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 模型简介
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Introduction")]
+        [Newtonsoft.Json.JsonProperty("Introduction")]
         public string Introduction{ get; set; }
 
         /// <summary>
         /// 预览信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PreviewInfo")]
+        [Newtonsoft.Json.JsonProperty("PreviewInfo")]
         public string PreviewInfo{ get; set; }
 
         /// <summary>
         /// 预置训练镜像信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PresetTrainImageInfo")]
+        [Newtonsoft.Json.JsonProperty("PresetTrainImageInfo")]
         public ImageInfo PresetTrainImageInfo{ get; set; }
 
         /// <summary>
         /// 预置训练代码信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PresetTrainCodeInfo")]
+        [Newtonsoft.Json.JsonProperty("PresetTrainCodeInfo")]
         public MaterialInfo PresetTrainCodeInfo{ get; set; }
 
         /// <summary>
         /// 预置模型信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PresetModelInfo")]
+        [Newtonsoft.Json.JsonProperty("PresetModelInfo")]
         public MaterialInfo PresetModelInfo{ get; set; }
 
         /// <summary>
         /// 是否已经被导入到我的算法
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsImported")]
+        [Newtonsoft.Json.JsonProperty("IsImported")]
         public bool? IsImported{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 默认训练资源规格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("DefaultResourceSpec")]
         public ResourceSpec DefaultResourceSpec{ get; set; }
 
         /// <summary>
         /// 默认推理资源规格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultInferenceResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("DefaultInferenceResourceSpec")]
         public ResourceSpec DefaultInferenceResourceSpec{ get; set; }
 
         /// <summary>
         /// 是否支持直接部署推理服务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportDeploy")]
+        [Newtonsoft.Json.JsonProperty("SupportDeploy")]
         public bool? SupportDeploy{ get; set; }
 
         /// <summary>
         /// 内置训练数据集
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PresetTrainDataset")]
+        [Newtonsoft.Json.JsonProperty("PresetTrainDataset")]
         public MaterialInfo PresetTrainDataset{ get; set; }
 
         /// <summary>
         /// 训练代码包下载路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainCodeDownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("TrainCodeDownloadUrl")]
         public string TrainCodeDownloadUrl{ get; set; }
 
         /// <summary>
         /// 内置数据下载路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainDataDownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("TrainDataDownloadUrl")]
         public string TrainDataDownloadUrl{ get; set; }
 
         /// <summary>
         /// 训练参数列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainParams")]
+        [Newtonsoft.Json.JsonProperty("TrainParams")]
         public TrainParam[] TrainParams{ get; set; }
 
         /// <summary>
         /// 训练启动命令
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PresetTrainCodeStartCmd")]
+        [Newtonsoft.Json.JsonProperty("PresetTrainCodeStartCmd")]
         public string PresetTrainCodeStartCmd{ get; set; }
 
         /// <summary>
         /// 是否非公开模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsPrivateModel")]
+        [Newtonsoft.Json.JsonProperty("IsPrivateModel")]
         public bool? IsPrivateModel{ get; set; }
 
         /// <summary>
         /// 各种设备下的训练镜像
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PresetTrainImageInfoList")]
+        [Newtonsoft.Json.JsonProperty("PresetTrainImageInfoList")]
         public DeviceImageInfo[] PresetTrainImageInfoList{ get; set; }
 
         /// <summary>
         /// 各种设备下的推理镜像
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PresetInferenceImageInfoList")]
+        [Newtonsoft.Json.JsonProperty("PresetInferenceImageInfoList")]
         public DeviceImageInfo[] PresetInferenceImageInfoList{ get; set; }
 
         /// <summary>
         /// 各种设备下的训练代码信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PresetTrainCodeInfoList")]
+        [Newtonsoft.Json.JsonProperty("PresetTrainCodeInfoList")]
         public DeviceMaterialInfo[] PresetTrainCodeInfoList{ get; set; }
 
         /// <summary>
         /// 各种设备下的内置模型信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PresetModelInfoList")]
+        [Newtonsoft.Json.JsonProperty("PresetModelInfoList")]
         public DeviceMaterialInfo[] PresetModelInfoList{ get; set; }
 
         /// <summary>
         /// 模型类别，比如LLM/MultiModal
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelCategory")]
+        [Newtonsoft.Json.JsonProperty("ModelCategory")]
         public string ModelCategory{ get; set; }
 
         /// <summary>
         /// 公共算法Id
         /// </summary>
-        [JsonProperty("PublicAlgoSeriesId")]
+        [Newtonsoft.Json.JsonProperty("PublicAlgoSeriesId")]
         public string PublicAlgoSeriesId{ get; set; }
 
 

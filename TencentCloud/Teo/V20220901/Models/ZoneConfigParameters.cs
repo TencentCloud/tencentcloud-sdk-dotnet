@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneConfigParameters : AbstractModel
+    public class ZoneConfigParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点名称。
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 站点配置信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneConfig")]
+        [Newtonsoft.Json.JsonProperty("ZoneConfig")]
         public ZoneConfig ZoneConfig{ get; set; }
 
 

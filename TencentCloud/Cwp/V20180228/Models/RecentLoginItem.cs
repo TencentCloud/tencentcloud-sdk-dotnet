@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecentLoginItem : AbstractModel
+    public class RecentLoginItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>登录时间</p><p>参数格式：YYYY-MM-DD HH:MM:SS</p>
         /// </summary>
-        [JsonProperty("LoginTime")]
+        [Newtonsoft.Json.JsonProperty("LoginTime")]
         public string LoginTime{ get; set; }
 
         /// <summary>
         /// <p>登录方式</p><p>枚举值：</p><ul><li>0： 无效用户</li><li>1： 密码错误</li><li>2： 密码登录</li><li>3： 密钥登录</li><li>4： PAM 认证失败（sshd）</li><li>5： PAM 认证失败（tty）</li><li>6： 键盘交互登录</li><li>7： 键盘交互认证失败</li><li>8： PAM 认证失败</li></ul>
         /// </summary>
-        [JsonProperty("LoginType")]
+        [Newtonsoft.Json.JsonProperty("LoginType")]
         public long? LoginType{ get; set; }
 
         /// <summary>
         /// <p>登录方式描述</p>
         /// </summary>
-        [JsonProperty("LoginTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("LoginTypeDesc")]
         public string LoginTypeDesc{ get; set; }
 
 

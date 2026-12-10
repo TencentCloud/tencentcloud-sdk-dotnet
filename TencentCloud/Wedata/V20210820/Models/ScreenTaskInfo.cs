@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScreenTaskInfo : AbstractModel
+    public class ScreenTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 统计标示 0：全部、1：当前天、2：昨天
         /// </summary>
-        [JsonProperty("CountTag")]
+        [Newtonsoft.Json.JsonProperty("CountTag")]
         public ulong? CountTag{ get; set; }
 
         /// <summary>
         /// 总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// 运行中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunningNum")]
+        [Newtonsoft.Json.JsonProperty("RunningNum")]
         public ulong? RunningNum{ get; set; }
 
         /// <summary>
         /// 停止中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StoppingNum")]
+        [Newtonsoft.Json.JsonProperty("StoppingNum")]
         public ulong? StoppingNum{ get; set; }
 
         /// <summary>
         /// 已停止
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StoppedNum")]
+        [Newtonsoft.Json.JsonProperty("StoppedNum")]
         public ulong? StoppedNum{ get; set; }
 
         /// <summary>
         /// 暂停
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FrozenNum")]
+        [Newtonsoft.Json.JsonProperty("FrozenNum")]
         public ulong? FrozenNum{ get; set; }
 
         /// <summary>
         /// 无效任务数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InvalidNum")]
+        [Newtonsoft.Json.JsonProperty("InvalidNum")]
         public ulong? InvalidNum{ get; set; }
 
         /// <summary>
         /// 年任务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("YearNum")]
+        [Newtonsoft.Json.JsonProperty("YearNum")]
         public ulong? YearNum{ get; set; }
 
         /// <summary>
         /// 月任务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MonthNum")]
+        [Newtonsoft.Json.JsonProperty("MonthNum")]
         public ulong? MonthNum{ get; set; }
 
         /// <summary>
         /// 周任务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WeekNum")]
+        [Newtonsoft.Json.JsonProperty("WeekNum")]
         public ulong? WeekNum{ get; set; }
 
         /// <summary>
         /// 天任务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DayNum")]
+        [Newtonsoft.Json.JsonProperty("DayNum")]
         public ulong? DayNum{ get; set; }
 
         /// <summary>
         /// 小时任务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HourNum")]
+        [Newtonsoft.Json.JsonProperty("HourNum")]
         public ulong? HourNum{ get; set; }
 
         /// <summary>
         /// 分钟任务
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinuteNum")]
+        [Newtonsoft.Json.JsonProperty("MinuteNum")]
         public ulong? MinuteNum{ get; set; }
 
         /// <summary>
         /// 工作流总数
         /// </summary>
-        [JsonProperty("WorkflowNum")]
+        [Newtonsoft.Json.JsonProperty("WorkflowNum")]
         public ulong? WorkflowNum{ get; set; }
 
 

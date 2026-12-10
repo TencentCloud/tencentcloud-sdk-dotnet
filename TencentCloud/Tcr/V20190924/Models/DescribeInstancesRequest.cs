@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancesRequest : AbstractModel
+    public class DescribeInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID列表(为空时，
         /// 表示获取账号下所有实例)
         /// </summary>
-        [JsonProperty("Registryids")]
+        [Newtonsoft.Json.JsonProperty("Registryids")]
         public string[] Registryids{ get; set; }
 
         /// <summary>
         /// 偏移量,默认0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 最大输出条数，默认20，最大为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 过滤条件
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 获取所有地域的实例，默认为False
         /// </summary>
-        [JsonProperty("AllRegion")]
+        [Newtonsoft.Json.JsonProperty("AllRegion")]
         public bool? AllRegion{ get; set; }
 
 

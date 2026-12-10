@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BuildPacksInfo : AbstractModel
+    public class BuildPacksInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基础镜像
         /// </summary>
-        [JsonProperty("BaseImage")]
+        [Newtonsoft.Json.JsonProperty("BaseImage")]
         public string BaseImage{ get; set; }
 
         /// <summary>
         /// 启动命令
         /// </summary>
-        [JsonProperty("EntryPoint")]
+        [Newtonsoft.Json.JsonProperty("EntryPoint")]
         public string EntryPoint{ get; set; }
 
         /// <summary>
         /// 语言
         /// </summary>
-        [JsonProperty("RepoLanguage")]
+        [Newtonsoft.Json.JsonProperty("RepoLanguage")]
         public string RepoLanguage{ get; set; }
 
         /// <summary>
         /// 上传文件名
         /// </summary>
-        [JsonProperty("UploadFilename")]
+        [Newtonsoft.Json.JsonProperty("UploadFilename")]
         public string UploadFilename{ get; set; }
 
         /// <summary>
         /// 语言版本
         /// </summary>
-        [JsonProperty("LanguageVersion")]
+        [Newtonsoft.Json.JsonProperty("LanguageVersion")]
         public string LanguageVersion{ get; set; }
 
 

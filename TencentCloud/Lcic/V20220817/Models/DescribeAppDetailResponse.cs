@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppDetailResponse : AbstractModel
+    public class DescribeAppDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SDK 对应的AppId 
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public string SdkAppId{ get; set; }
 
         /// <summary>
         /// 应用配置
         /// </summary>
-        [JsonProperty("AppConfig")]
+        [Newtonsoft.Json.JsonProperty("AppConfig")]
         public AppConfig AppConfig{ get; set; }
 
         /// <summary>
         /// 场景配置
         /// </summary>
-        [JsonProperty("SceneConfig")]
+        [Newtonsoft.Json.JsonProperty("SceneConfig")]
         public SceneItem[] SceneConfig{ get; set; }
 
         /// <summary>
         /// 转存配置
         /// </summary>
-        [JsonProperty("TransferConfig")]
+        [Newtonsoft.Json.JsonProperty("TransferConfig")]
         public TransferItem TransferConfig{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

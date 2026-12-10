@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDDoSBlackWhiteIpListRequest : AbstractModel
+    public class ModifyDDoSBlackWhiteIpListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 当前配置的黑白名单类型，取值black时表示黑名单；取值white时表示白名单
         /// </summary>
-        [JsonProperty("OldIpType")]
+        [Newtonsoft.Json.JsonProperty("OldIpType")]
         public string OldIpType{ get; set; }
 
         /// <summary>
         /// 当前配置的Ip段，包含ip与掩码
         /// </summary>
-        [JsonProperty("OldIp")]
+        [Newtonsoft.Json.JsonProperty("OldIp")]
         public IpSegment OldIp{ get; set; }
 
         /// <summary>
         /// 修改后黑白名单类型，取值black时黑名单，取值white时白名单
         /// </summary>
-        [JsonProperty("NewIpType")]
+        [Newtonsoft.Json.JsonProperty("NewIpType")]
         public string NewIpType{ get; set; }
 
         /// <summary>
         /// 当前配置的Ip段，包含ip与掩码
         /// </summary>
-        [JsonProperty("NewIp")]
+        [Newtonsoft.Json.JsonProperty("NewIp")]
         public IpSegment NewIp{ get; set; }
 
 

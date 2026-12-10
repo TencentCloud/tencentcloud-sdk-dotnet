@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterConfig : AbstractModel
+    public class ClusterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动注入SideCar的NameSpace
         /// </summary>
-        [JsonProperty("AutoInjectionNamespaceList")]
+        [Newtonsoft.Json.JsonProperty("AutoInjectionNamespaceList")]
         public string[] AutoInjectionNamespaceList{ get; set; }
 
         /// <summary>
         /// Ingress配置列表
         /// </summary>
-        [JsonProperty("IngressGatewayList")]
+        [Newtonsoft.Json.JsonProperty("IngressGatewayList")]
         public IngressGateway[] IngressGatewayList{ get; set; }
 
         /// <summary>
         /// Egress配置列表
         /// </summary>
-        [JsonProperty("EgressGatewayList")]
+        [Newtonsoft.Json.JsonProperty("EgressGatewayList")]
         public EgressGateway[] EgressGatewayList{ get; set; }
 
         /// <summary>
         /// Istiod配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Istiod")]
+        [Newtonsoft.Json.JsonProperty("Istiod")]
         public IstiodConfig Istiod{ get; set; }
 
         /// <summary>
         /// 部署配置
         /// </summary>
-        [JsonProperty("DeployConfig")]
+        [Newtonsoft.Json.JsonProperty("DeployConfig")]
         public DeployConfig DeployConfig{ get; set; }
 
         /// <summary>
         /// 自动注入命名空间状态列表
         /// </summary>
-        [JsonProperty("AutoInjectionNamespaceStateList")]
+        [Newtonsoft.Json.JsonProperty("AutoInjectionNamespaceStateList")]
         public AutoInjectionNamespaceState[] AutoInjectionNamespaceStateList{ get; set; }
 
 

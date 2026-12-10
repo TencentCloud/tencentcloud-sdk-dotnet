@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleContentMemShellScan : AbstractModel
+    public class RuleContentMemShellScan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内存马扫描规则匹配字段逻辑符</p><p>枚举值：</p><ul><li>0： 表示and，已填写的正则全部命中</li><li>1： 表示or，已填写的正则任一命中</li></ul>
         /// </summary>
-        [JsonProperty("LogicalSymbol")]
+        [Newtonsoft.Json.JsonProperty("LogicalSymbol")]
         public long? LogicalSymbol{ get; set; }
 
         /// <summary>
         /// <p>类名匹配正则</p>
         /// </summary>
-        [JsonProperty("ClassNameRegexp")]
+        [Newtonsoft.Json.JsonProperty("ClassNameRegexp")]
         public string ClassNameRegexp{ get; set; }
 
         /// <summary>
         /// <p>父类名匹配正则</p>
         /// </summary>
-        [JsonProperty("SuperClassNameRegexp")]
+        [Newtonsoft.Json.JsonProperty("SuperClassNameRegexp")]
         public string SuperClassNameRegexp{ get; set; }
 
         /// <summary>
         /// <p>继承的接口匹配正则</p>
         /// </summary>
-        [JsonProperty("InterfacesRegexp")]
+        [Newtonsoft.Json.JsonProperty("InterfacesRegexp")]
         public string InterfacesRegexp{ get; set; }
 
         /// <summary>
         /// <p>注释匹配正则</p>
         /// </summary>
-        [JsonProperty("AnnotationsRegexp")]
+        [Newtonsoft.Json.JsonProperty("AnnotationsRegexp")]
         public string AnnotationsRegexp{ get; set; }
 
         /// <summary>
         /// <p>所属类加载器</p>
         /// </summary>
-        [JsonProperty("LoaderClassNameRegexp")]
+        [Newtonsoft.Json.JsonProperty("LoaderClassNameRegexp")]
         public string LoaderClassNameRegexp{ get; set; }
 
 

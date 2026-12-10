@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDSPADiscoveryRuleRequest : AbstractModel
+    public class ModifyDSPADiscoveryRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 规则名称，1-60个字符，仅允许输入中文、英文字母、数字、'_'、'-'，并且开头和结尾需为中文、英文字母或者数字，Name不可重复
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// 规则描述，最大长度为1024个字符
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// RDB类敏感数据识别规则
         /// </summary>
-        [JsonProperty("RDBRules")]
+        [Newtonsoft.Json.JsonProperty("RDBRules")]
         public ScanTaskRDBRules RDBRules{ get; set; }
 
         /// <summary>
         /// COS类敏感数据识别规则
         /// </summary>
-        [JsonProperty("COSRules")]
+        [Newtonsoft.Json.JsonProperty("COSRules")]
         public ScanTaskCOSRules COSRules{ get; set; }
 
         /// <summary>
         /// 规则状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

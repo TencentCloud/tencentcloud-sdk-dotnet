@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiSourceTke : AbstractModel
+    public class DiSourceTke : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源所属vpc id，创建后不允许修改
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// tke实例id，创建后不允许修改
         /// </summary>
-        [JsonProperty("TkeId")]
+        [Newtonsoft.Json.JsonProperty("TkeId")]
         public string TkeId{ get; set; }
 
         /// <summary>
         /// tke包含的命名空间
         /// </summary>
-        [JsonProperty("IncludeNamespaces")]
+        [Newtonsoft.Json.JsonProperty("IncludeNamespaces")]
         public string[] IncludeNamespaces{ get; set; }
 
         /// <summary>
         /// tke不包含的命名空间
         /// </summary>
-        [JsonProperty("ExcludeNamespaces")]
+        [Newtonsoft.Json.JsonProperty("ExcludeNamespaces")]
         public string[] ExcludeNamespaces{ get; set; }
 
         /// <summary>
         /// tke容器名称
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// tke日志内容过滤
         /// </summary>
-        [JsonProperty("LogFilters")]
+        [Newtonsoft.Json.JsonProperty("LogFilters")]
         public string LogFilters{ get; set; }
 
         /// <summary>
         /// tke beats配置项
         /// </summary>
-        [JsonProperty("ConfigContent")]
+        [Newtonsoft.Json.JsonProperty("ConfigContent")]
         public string ConfigContent{ get; set; }
 
         /// <summary>
         /// tke pod标签
         /// </summary>
-        [JsonProperty("PodLabel")]
+        [Newtonsoft.Json.JsonProperty("PodLabel")]
         public DiSourceTkePodLabel[] PodLabel{ get; set; }
 
         /// <summary>
         /// /
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
         /// <summary>
         /// tke 日志采集路径
         /// </summary>
-        [JsonProperty("InputPath")]
+        [Newtonsoft.Json.JsonProperty("InputPath")]
         public string InputPath{ get; set; }
 
 

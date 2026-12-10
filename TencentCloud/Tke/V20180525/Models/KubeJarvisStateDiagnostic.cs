@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KubeJarvisStateDiagnostic : AbstractModel
+    public class KubeJarvisStateDiagnostic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 诊断开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 诊断结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 诊断目录
         /// </summary>
-        [JsonProperty("Catalogues")]
+        [Newtonsoft.Json.JsonProperty("Catalogues")]
         public KubeJarvisStateCatalogue[] Catalogues{ get; set; }
 
         /// <summary>
         /// 诊断类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 诊断名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 诊断描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 诊断结果列表
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public KubeJarvisStateResultsItem[] Results{ get; set; }
 
         /// <summary>
         /// 诊断结果统计
         /// </summary>
-        [JsonProperty("Statistics")]
+        [Newtonsoft.Json.JsonProperty("Statistics")]
         public KubeJarvisStateStatistic[] Statistics{ get; set; }
 
 

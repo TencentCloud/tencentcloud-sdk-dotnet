@@ -17,312 +17,310 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndicatorBaseInfo : AbstractModel
+    public class IndicatorBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 指标编码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndicatorCode")]
+        [Newtonsoft.Json.JsonProperty("IndicatorCode")]
         public string IndicatorCode{ get; set; }
 
         /// <summary>
         /// 指标类型（1-原子指标 2-衍生指标 3-复合指标）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndicatorType")]
+        [Newtonsoft.Json.JsonProperty("IndicatorType")]
         public long? IndicatorType{ get; set; }
 
         /// <summary>
         /// 业务负责人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizOwner")]
+        [Newtonsoft.Json.JsonProperty("BizOwner")]
         public string BizOwner{ get; set; }
 
         /// <summary>
         /// 技术负责人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TechOwner")]
+        [Newtonsoft.Json.JsonProperty("TechOwner")]
         public string TechOwner{ get; set; }
 
         /// <summary>
         /// 业务口径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizCaliber")]
+        [Newtonsoft.Json.JsonProperty("BizCaliber")]
         public string BizCaliber{ get; set; }
 
         /// <summary>
         /// 指标描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 等级：40-L4核心 30-L3重要 20-L2一般 10-L1临时
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 计算逻辑
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CalLogic")]
+        [Newtonsoft.Json.JsonProperty("CalLogic")]
         public string CalLogic{ get; set; }
 
         /// <summary>
         /// 计算频次
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CalFreq")]
+        [Newtonsoft.Json.JsonProperty("CalFreq")]
         public string CalFreq{ get; set; }
 
         /// <summary>
         /// 度量单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MeasureUnit")]
+        [Newtonsoft.Json.JsonProperty("MeasureUnit")]
         public long? MeasureUnit{ get; set; }
 
         /// <summary>
         /// 精度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Accuracy")]
+        [Newtonsoft.Json.JsonProperty("Accuracy")]
         public long? Accuracy{ get; set; }
 
         /// <summary>
         /// 关联指标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceIndicatorIds")]
+        [Newtonsoft.Json.JsonProperty("SourceIndicatorIds")]
         public IndicatorBaseSimpleInfo[] SourceIndicatorIds{ get; set; }
 
         /// <summary>
         /// ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 维度列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DimensionIds")]
+        [Newtonsoft.Json.JsonProperty("DimensionIds")]
         public AssetDimSimpleVO[] DimensionIds{ get; set; }
 
         /// <summary>
         /// 文件夹ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public long? FolderId{ get; set; }
 
         /// <summary>
         /// 状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 业务负责人名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizOwnerName")]
+        [Newtonsoft.Json.JsonProperty("BizOwnerName")]
         public string BizOwnerName{ get; set; }
 
         /// <summary>
         /// 技术负责人名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TechOwnerName")]
+        [Newtonsoft.Json.JsonProperty("TechOwnerName")]
         public string TechOwnerName{ get; set; }
 
         /// <summary>
         /// 发布时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// 发布人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishAccount")]
+        [Newtonsoft.Json.JsonProperty("PublishAccount")]
         public string PublishAccount{ get; set; }
 
         /// <summary>
         /// 发布人名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishAccountName")]
+        [Newtonsoft.Json.JsonProperty("PublishAccountName")]
         public string PublishAccountName{ get; set; }
 
         /// <summary>
         /// 最后修订时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastModifyTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTime")]
         public string LastModifyTime{ get; set; }
 
         /// <summary>
         /// 最后修订人ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastModifyAccount")]
+        [Newtonsoft.Json.JsonProperty("LastModifyAccount")]
         public string LastModifyAccount{ get; set; }
 
         /// <summary>
         /// 最后修订人名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastModifyAccountName")]
+        [Newtonsoft.Json.JsonProperty("LastModifyAccountName")]
         public string LastModifyAccountName{ get; set; }
 
         /// <summary>
         /// 变更日志
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChangeLogList")]
+        [Newtonsoft.Json.JsonProperty("ChangeLogList")]
         public ChangeLog[] ChangeLogList{ get; set; }
 
         /// <summary>
         /// 字段列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableColumns")]
+        [Newtonsoft.Json.JsonProperty("TableColumns")]
         public AssetDimTableColumn[] TableColumns{ get; set; }
 
         /// <summary>
         /// 关联指标(包含多层级关联指标)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AllSourceIndicatorIds")]
+        [Newtonsoft.Json.JsonProperty("AllSourceIndicatorIds")]
         public IndicatorBaseInfo[] AllSourceIndicatorIds{ get; set; }
 
         /// <summary>
         /// 资产guid
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 资产编码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetCode")]
+        [Newtonsoft.Json.JsonProperty("AssetCode")]
         public string AssetCode{ get; set; }
 
         /// <summary>
         /// 被关联的指标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelatedIndicatorIds")]
+        [Newtonsoft.Json.JsonProperty("RelatedIndicatorIds")]
         public IndicatorBaseInfo[] RelatedIndicatorIds{ get; set; }
 
         /// <summary>
         /// 数据目录ID列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizCatalogIds")]
+        [Newtonsoft.Json.JsonProperty("BizCatalogIds")]
         public long?[] BizCatalogIds{ get; set; }
 
         /// <summary>
         /// 数据目录名称列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizCatalogNames")]
+        [Newtonsoft.Json.JsonProperty("BizCatalogNames")]
         public string[] BizCatalogNames{ get; set; }
 
         /// <summary>
         /// 资产等级
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetLevel")]
+        [Newtonsoft.Json.JsonProperty("AssetLevel")]
         public long? AssetLevel{ get; set; }
 
         /// <summary>
         /// 资产发布状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetStatus")]
+        [Newtonsoft.Json.JsonProperty("AssetStatus")]
         public long? AssetStatus{ get; set; }
 
         /// <summary>
         /// 资产发布时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetPublishTime")]
+        [Newtonsoft.Json.JsonProperty("AssetPublishTime")]
         public string AssetPublishTime{ get; set; }
 
         /// <summary>
         /// 资产发布人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetPublishAccount")]
+        [Newtonsoft.Json.JsonProperty("AssetPublishAccount")]
         public string AssetPublishAccount{ get; set; }
 
         /// <summary>
         /// 资产发布人名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetPublishAccountName")]
+        [Newtonsoft.Json.JsonProperty("AssetPublishAccountName")]
         public string AssetPublishAccountName{ get; set; }
 
         /// <summary>
         /// 指标权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndicatorPermission")]
+        [Newtonsoft.Json.JsonProperty("IndicatorPermission")]
         public PermissionStatus IndicatorPermission{ get; set; }
 
         /// <summary>
         /// 资产权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperateOption")]
+        [Newtonsoft.Json.JsonProperty("OperateOption")]
         public DataAssetOption OperateOption{ get; set; }
 
         /// <summary>
         /// 项目 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 项目名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
 

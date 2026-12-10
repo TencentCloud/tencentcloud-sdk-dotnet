@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceUrlsByFlowsResponse : AbstractModel
+    public class DescribeResourceUrlsByFlowsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同流程PDF下载链接
         /// </summary>
-        [JsonProperty("FlowResourceUrlInfos")]
+        [Newtonsoft.Json.JsonProperty("FlowResourceUrlInfos")]
         public FlowResourceUrlInfo[] FlowResourceUrlInfos{ get; set; }
 
         /// <summary>
         /// 如果某个序号的合同流程生成PDF下载链接成功, 对应序号的值为空
         /// 如果某个序号的合同流程生成PDF下载链接失败, 对应序号的值为错误的原因
         /// </summary>
-        [JsonProperty("ErrorMessages")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessages")]
         public string[] ErrorMessages{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

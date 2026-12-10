@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DLCClusterInfo : AbstractModel
+    public class DLCClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// dlc资源名称（需要添加角色Uin到dlc中，否则可能获取不到资源）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComputeResources")]
+        [Newtonsoft.Json.JsonProperty("ComputeResources")]
         public string[] ComputeResources{ get; set; }
 
         /// <summary>
         /// dlc地域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 指定DLC集群的默认数据库
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultDatabase")]
+        [Newtonsoft.Json.JsonProperty("DefaultDatabase")]
         public string DefaultDatabase{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - Prod  (生产环境)
         /// - Dev  (开发环境)
         /// </summary>
-        [JsonProperty("StandardModeEnvTag")]
+        [Newtonsoft.Json.JsonProperty("StandardModeEnvTag")]
         public string StandardModeEnvTag{ get; set; }
 
         /// <summary>
@@ -62,13 +60,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - OWNER （主账号模式）
         /// - SUB （子账号模式）
         /// </summary>
-        [JsonProperty("AccessAccount")]
+        [Newtonsoft.Json.JsonProperty("AccessAccount")]
         public string AccessAccount{ get; set; }
 
         /// <summary>
         /// 子账号id（ 仅对标准模式的项目生效），AccessAccount为子账号模式时，需要指定子账号的id信息，其他模式不需要指定
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
 

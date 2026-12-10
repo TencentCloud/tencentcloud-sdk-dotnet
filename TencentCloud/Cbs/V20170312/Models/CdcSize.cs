@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdcSize : AbstractModel
+    public class CdcSize : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 独享集群的总容量大小，单位GiB
         /// </summary>
-        [JsonProperty("DiskTotal")]
+        [Newtonsoft.Json.JsonProperty("DiskTotal")]
         public ulong? DiskTotal{ get; set; }
 
         /// <summary>
         /// 独享集群的可用容量大小，单位GiB
         /// </summary>
-        [JsonProperty("DiskAvailable")]
+        [Newtonsoft.Json.JsonProperty("DiskAvailable")]
         public ulong? DiskAvailable{ get; set; }
 
 

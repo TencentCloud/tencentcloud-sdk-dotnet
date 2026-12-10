@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchPublishMessageRequest : AbstractModel
+    public class BatchPublishMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品名称</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>设备名称</p>
         /// </summary>
-        [JsonProperty("DeviceNames")]
+        [Newtonsoft.Json.JsonProperty("DeviceNames")]
         public string[] DeviceNames{ get; set; }
 
         /// <summary>
         /// <p>主题</p>
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// <p>消息体</p>
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// <p>服务质量</p>
         /// </summary>
-        [JsonProperty("Qos")]
+        [Newtonsoft.Json.JsonProperty("Qos")]
         public long? Qos{ get; set; }
 
         /// <summary>
         /// <p>消息体编码</p>
         /// </summary>
-        [JsonProperty("PayloadEncoding")]
+        [Newtonsoft.Json.JsonProperty("PayloadEncoding")]
         public string PayloadEncoding{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OptionsItem : AbstractModel
+    public class OptionsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>中文值</p>
         /// </summary>
-        [JsonProperty("ValueCh")]
+        [Newtonsoft.Json.JsonProperty("ValueCh")]
         public string ValueCh{ get; set; }
 
         /// <summary>
         /// <p>英文值</p>
         /// </summary>
-        [JsonProperty("ValueEn")]
+        [Newtonsoft.Json.JsonProperty("ValueEn")]
         public string ValueEn{ get; set; }
 
         /// <summary>
         /// <p>每一项的Key值</p>
         /// </summary>
-        [JsonProperty("OptionKey")]
+        [Newtonsoft.Json.JsonProperty("OptionKey")]
         public long? OptionKey{ get; set; }
 
 

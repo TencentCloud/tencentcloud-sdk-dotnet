@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayLeakageCode : AbstractModel
+    public class DisplayLeakageCode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主键ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>公共字段</p>
         /// </summary>
-        [JsonProperty("DisplayToolCommon")]
+        [Newtonsoft.Json.JsonProperty("DisplayToolCommon")]
         public DisplayToolCommon DisplayToolCommon{ get; set; }
 
         /// <summary>
         /// <p>事件名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>事件描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>数据源</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>风险等级：1-低危 2-中危 3-高危 4-严重 5-误报</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>仓库名称</p>
         /// </summary>
-        [JsonProperty("HubName")]
+        [Newtonsoft.Json.JsonProperty("HubName")]
         public string HubName{ get; set; }
 
         /// <summary>
         /// <p>链接</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>截图</p>
         /// </summary>
-        [JsonProperty("Screenshot")]
+        [Newtonsoft.Json.JsonProperty("Screenshot")]
         public string Screenshot{ get; set; }
 
         /// <summary>
         /// <p>建议</p>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// <p>关键词</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>处置状态</p><p>枚举值：</p><ul><li>0： 待处理</li><li>1： 处理中</li><li>2： 已处理</li><li>3： 误报</li></ul>
         /// </summary>
-        [JsonProperty("HandlingStatus")]
+        [Newtonsoft.Json.JsonProperty("HandlingStatus")]
         public long? HandlingStatus{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>仓库命名空间</p>
         /// </summary>
-        [JsonProperty("RepoNamespace")]
+        [Newtonsoft.Json.JsonProperty("RepoNamespace")]
         public string RepoNamespace{ get; set; }
 
         /// <summary>
         /// <p>仓库名称</p>
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// <p>作者名称</p>
         /// </summary>
-        [JsonProperty("AuthorName")]
+        [Newtonsoft.Json.JsonProperty("AuthorName")]
         public string AuthorName{ get; set; }
 
 

@@ -17,228 +17,226 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListQualityRuleGroupExecResult : AbstractModel
+    public class ListQualityRuleGroupExecResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则组执行ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleGroupExecId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupExecId")]
         public ulong? RuleGroupExecId{ get; set; }
 
         /// <summary>
         /// 规则组ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// 执行触发类型（1：手动触发， 2：调度事中触发，3：周期调度触发）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public ulong? TriggerType{ get; set; }
 
         /// <summary>
         /// 执行时间 yyyy-MM-dd HH:mm:ss
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public string ExecTime{ get; set; }
 
         /// <summary>
         /// 执行状态（1.已提交 2.检测中 3.正常 4.异常）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 异常规则数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmRuleCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleCount")]
         public ulong? AlarmRuleCount{ get; set; }
 
         /// <summary>
         /// 总规则数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalRuleCount")]
+        [Newtonsoft.Json.JsonProperty("TotalRuleCount")]
         public ulong? TotalRuleCount{ get; set; }
 
         /// <summary>
         /// 源表负责人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableOwnerName")]
+        [Newtonsoft.Json.JsonProperty("TableOwnerName")]
         public string TableOwnerName{ get; set; }
 
         /// <summary>
         /// 源表名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 表id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 数据库id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// 数据源ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// 有无权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public bool? Permission{ get; set; }
 
         /// <summary>
         /// 执行详情，调度计划或者关联生产任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecDetail")]
+        [Newtonsoft.Json.JsonProperty("ExecDetail")]
         public string ExecDetail{ get; set; }
 
         /// <summary>
         /// 实际执行引擎
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// 规则执行结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleExecResultVOList")]
+        [Newtonsoft.Json.JsonProperty("RuleExecResultVOList")]
         public QualityRuleExecResult[] RuleExecResultVOList{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 本地规则表id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleGroupTableId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupTableId")]
         public long? RuleGroupTableId{ get; set; }
 
         /// <summary>
         /// 集群部署类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterDeployType")]
+        [Newtonsoft.Json.JsonProperty("ClusterDeployType")]
         public string ClusterDeployType{ get; set; }
 
         /// <summary>
         /// 实例id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 数据库所属环境，0.未定义，1.生产 2.开发
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DsEnvType")]
+        [Newtonsoft.Json.JsonProperty("DsEnvType")]
         public long? DsEnvType{ get; set; }
 
         /// <summary>
         /// 项目id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 项目名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 实例状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// 实例运行的开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 实例运行的结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// 监控名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleGroupName")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupName")]
         public string RuleGroupName{ get; set; }
 
         /// <summary>
         /// 判断是否屏蔽监控 0.屏蔽 1.不屏蔽
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleGroupExist")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupExist")]
         public long? RuleGroupExist{ get; set; }
 
         /// <summary>
         /// 类目名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizCatalogName")]
+        [Newtonsoft.Json.JsonProperty("BizCatalogName")]
         public string BizCatalogName{ get; set; }
 
         /// <summary>
         /// 类目id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizCatalogId")]
+        [Newtonsoft.Json.JsonProperty("BizCatalogId")]
         public string BizCatalogId{ get; set; }
 
         /// <summary>
         /// 失败原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailMsg")]
+        [Newtonsoft.Json.JsonProperty("FailMsg")]
         public string FailMsg{ get; set; }
 
 

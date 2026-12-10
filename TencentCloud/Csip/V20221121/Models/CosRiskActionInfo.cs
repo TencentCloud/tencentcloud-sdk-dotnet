@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosRiskActionInfo : AbstractModel
+    public class CosRiskActionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接口名
         /// </summary>
-        [JsonProperty("ActionName")]
+        [Newtonsoft.Json.JsonProperty("ActionName")]
         public string ActionName{ get; set; }
 
         /// <summary>
         /// 接口名中文
         /// </summary>
-        [JsonProperty("ActionNameCn")]
+        [Newtonsoft.Json.JsonProperty("ActionNameCn")]
         public string ActionNameCn{ get; set; }
 
         /// <summary>
         /// 调用次数
         /// </summary>
-        [JsonProperty("InvokeCount")]
+        [Newtonsoft.Json.JsonProperty("InvokeCount")]
         public long? InvokeCount{ get; set; }
 
         /// <summary>
         /// 最后访问时间Unix时间单位毫秒
         /// </summary>
-        [JsonProperty("ActionAccessTime")]
+        [Newtonsoft.Json.JsonProperty("ActionAccessTime")]
         public long? ActionAccessTime{ get; set; }
 
 

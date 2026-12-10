@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableIntranetAccessRequest : AbstractModel
+    public class EnableIntranetAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>堡垒机实例id</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>开通内网访问的vpc id</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>vpc名称</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>vpc地域</p>
         /// </summary>
-        [JsonProperty("VpcRegion")]
+        [Newtonsoft.Json.JsonProperty("VpcRegion")]
         public string VpcRegion{ get; set; }
 
         /// <summary>
         /// <p>vpc的网段</p>
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// <p>开通内网访问的subnet id</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         [System.Obsolete]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>内网ip的自定义域名，可为空</p>
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// <p>开通内网的子网信息</p>
         /// </summary>
-        [JsonProperty("IntranetSubnets")]
+        [Newtonsoft.Json.JsonProperty("IntranetSubnets")]
         public ParamInitResourceSubnet[] IntranetSubnets{ get; set; }
 
 

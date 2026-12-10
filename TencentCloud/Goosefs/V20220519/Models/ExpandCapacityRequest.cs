@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExpandCapacityRequest : AbstractModel
+    public class ExpandCapacityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统ID
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 新增扩容的系统容量(单位 GiB)
         /// </summary>
-        [JsonProperty("ExpandedCapacity")]
+        [Newtonsoft.Json.JsonProperty("ExpandedCapacity")]
         public ulong? ExpandedCapacity{ get; set; }
 
         /// <summary>
         /// 容量修改类型：add/sub
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public string ModifyType{ get; set; }
 
         /// <summary>
         /// 是否是快速扩容,只针对部分model有效
         /// </summary>
-        [JsonProperty("RapidExpansion")]
+        [Newtonsoft.Json.JsonProperty("RapidExpansion")]
         public bool? RapidExpansion{ get; set; }
 
 

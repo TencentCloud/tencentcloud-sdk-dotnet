@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ds.V20180523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendVcodeRequest : AbstractModel
+    public class SendVcodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名VerifyCode
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 操作名SendVcode
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 合同ID
         /// </summary>
-        [JsonProperty("ContractResId")]
+        [Newtonsoft.Json.JsonProperty("ContractResId")]
         public string ContractResId{ get; set; }
 
         /// <summary>
         /// 帐号ID
         /// </summary>
-        [JsonProperty("AccountResId")]
+        [Newtonsoft.Json.JsonProperty("AccountResId")]
         public string AccountResId{ get; set; }
 
 

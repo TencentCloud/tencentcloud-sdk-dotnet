@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LinkRuleInfo : AbstractModel
+    public class LinkRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 联动id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 联动名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 事件列表
         /// </summary>
-        [JsonProperty("EventSet")]
+        [Newtonsoft.Json.JsonProperty("EventSet")]
         public Event[] EventSet{ get; set; }
 
         /// <summary>
         /// 动作列表
         /// </summary>
-        [JsonProperty("ActionSet")]
+        [Newtonsoft.Json.JsonProperty("ActionSet")]
         public Action[] ActionSet{ get; set; }
 
         /// <summary>
         /// 状态：0开，-1关
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 起始时间
         /// </summary>
-        [JsonProperty("BeginDate")]
+        [Newtonsoft.Json.JsonProperty("BeginDate")]
         public string BeginDate{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// 有效周期内容,有效字段为x-json后的字段
         /// </summary>
-        [JsonProperty("ValidPeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidPeriod")]
         public string ValidPeriod{ get; set; }
 
 

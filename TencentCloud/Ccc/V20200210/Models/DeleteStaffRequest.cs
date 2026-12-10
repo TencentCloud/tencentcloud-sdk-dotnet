@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteStaffRequest : AbstractModel
+    public class DeleteStaffRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>待删除客服邮箱列表，一次最大支持200个。</p>
         /// </summary>
-        [JsonProperty("StaffList")]
+        [Newtonsoft.Json.JsonProperty("StaffList")]
         public string[] StaffList{ get; set; }
 
 

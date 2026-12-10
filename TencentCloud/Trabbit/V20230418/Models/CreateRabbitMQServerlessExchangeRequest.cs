@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRabbitMQServerlessExchangeRequest : AbstractModel
+    public class CreateRabbitMQServerlessExchangeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// VHost参数
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// exchange 名称
         /// </summary>
-        [JsonProperty("ExchangeName")]
+        [Newtonsoft.Json.JsonProperty("ExchangeName")]
         public string ExchangeName{ get; set; }
 
         /// <summary>
         /// exchange 类型, 支持 "fanout","direct","topic","headers"
         /// </summary>
-        [JsonProperty("ExchangeType")]
+        [Newtonsoft.Json.JsonProperty("ExchangeType")]
         public string ExchangeType{ get; set; }
 
         /// <summary>
         /// exchange 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否为持久化 exchange, 当集群重启时,将会清除所有该字段为"false"的 exchange
         /// </summary>
-        [JsonProperty("Durable")]
+        [Newtonsoft.Json.JsonProperty("Durable")]
         public bool? Durable{ get; set; }
 
         /// <summary>
         /// 是否自动删除该 exchange, 如果为 "true", 当解绑所有当前 exchange 上的路由关系时, 该 exchange 将会被自动删除
         /// </summary>
-        [JsonProperty("AutoDelete")]
+        [Newtonsoft.Json.JsonProperty("AutoDelete")]
         public bool? AutoDelete{ get; set; }
 
         /// <summary>
         /// 是否为内部 exchange, 如果为 "true", 则无法直接投递消息到该 exchange, 需要在路由设置中通过其他 exchange 进行转发
         /// </summary>
-        [JsonProperty("Internal")]
+        [Newtonsoft.Json.JsonProperty("Internal")]
         public bool? Internal{ get; set; }
 
         /// <summary>
         /// 替代 exchange, 如果消息无法发送到当前 exchange, 就会发送到该替代 exchange
         /// </summary>
-        [JsonProperty("AlternateExchange")]
+        [Newtonsoft.Json.JsonProperty("AlternateExchange")]
         public string AlternateExchange{ get; set; }
 
         /// <summary>
         /// 延迟类型的exchange背后对应的exchange类型, 支持 "fanout","direct","topic","headers"
         /// </summary>
-        [JsonProperty("DelayedExchangeType")]
+        [Newtonsoft.Json.JsonProperty("DelayedExchangeType")]
         public string DelayedExchangeType{ get; set; }
 
 

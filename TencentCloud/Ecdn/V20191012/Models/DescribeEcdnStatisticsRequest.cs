@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEcdnStatisticsRequest : AbstractModel
+    public class DescribeEcdnStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询起始时间，如：2019-12-13 00:00:00
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 查询结束时间，如：2019-12-13 23:59:59
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// 4xx：返回 4xx 状态码汇总或者 4 开头状态码数据，单位为 个
         /// 5xx：返回 5xx 状态码汇总或者 5 开头状态码数据，单位为 个
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public string[] Metrics{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// 4 ~ 7 天	30，60，120，240，1440
         /// 8 ~ 31 天	 60，120，240，1440
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
@@ -64,14 +62,14 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// 
         /// 最多可一次性查询30个加速域名。
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// 指定要查询的项目 ID，[前往查看项目 ID](https://console.cloud.tencent.com/project)
         /// 未填充域名情况下，指定项目查询，若填充了具体域名信息，以域名为主
         /// </summary>
-        [JsonProperty("Projects")]
+        [Newtonsoft.Json.JsonProperty("Projects")]
         public long?[] Projects{ get; set; }
 
         /// <summary>
@@ -81,7 +79,7 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// global: 全部
         /// 默认 global
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

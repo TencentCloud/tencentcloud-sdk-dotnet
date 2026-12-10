@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancePluginInfo : AbstractModel
+    public class DescribeInstancePluginInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 插件名
         /// </summary>
-        [JsonProperty("PluginName")]
+        [Newtonsoft.Json.JsonProperty("PluginName")]
         public string PluginName{ get; set; }
 
         /// <summary>
         /// 插件版本
         /// </summary>
-        [JsonProperty("PluginVersion")]
+        [Newtonsoft.Json.JsonProperty("PluginVersion")]
         public string PluginVersion{ get; set; }
 
         /// <summary>
         /// 插件描述
         /// </summary>
-        [JsonProperty("PluginDesc")]
+        [Newtonsoft.Json.JsonProperty("PluginDesc")]
         public string PluginDesc{ get; set; }
 
         /// <summary>
         /// 插件状态：-2 已卸载 -1 卸载中 0 安装中 1 已安装
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 插件是否可卸载
         /// </summary>
-        [JsonProperty("Removable")]
+        [Newtonsoft.Json.JsonProperty("Removable")]
         public bool? Removable{ get; set; }
 
         /// <summary>
         /// 0：系统插件
         /// </summary>
-        [JsonProperty("PluginType")]
+        [Newtonsoft.Json.JsonProperty("PluginType")]
         public long? PluginType{ get; set; }
 
         /// <summary>
         /// 插件变更时间
         /// </summary>
-        [JsonProperty("PluginUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("PluginUpdateTime")]
         public string PluginUpdateTime{ get; set; }
 
 

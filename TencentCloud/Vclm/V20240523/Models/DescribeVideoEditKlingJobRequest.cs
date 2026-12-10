@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVideoEditKlingJobRequest : AbstractModel
+    public class DescribeVideoEditKlingJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ExternalTaskId")]
+        [Newtonsoft.Json.JsonProperty("ExternalTaskId")]
         public string ExternalTaskId{ get; set; }
 
 

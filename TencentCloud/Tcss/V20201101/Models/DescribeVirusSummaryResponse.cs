@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVirusSummaryResponse : AbstractModel
+    public class DescribeVirusSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最近的一次扫描任务id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 木马影响容器个数
         /// </summary>
-        [JsonProperty("RiskContainerCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskContainerCnt")]
         public ulong? RiskContainerCnt{ get; set; }
 
         /// <summary>
         /// 待处理风险个数
         /// </summary>
-        [JsonProperty("RiskCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskCnt")]
         public ulong? RiskCnt{ get; set; }
 
         /// <summary>
         /// 病毒库更新时间
         /// </summary>
-        [JsonProperty("VirusDataBaseModifyTime")]
+        [Newtonsoft.Json.JsonProperty("VirusDataBaseModifyTime")]
         public string VirusDataBaseModifyTime{ get; set; }
 
         /// <summary>
         /// 木马影响容器个数较昨日增长
         /// </summary>
-        [JsonProperty("RiskContainerIncrease")]
+        [Newtonsoft.Json.JsonProperty("RiskContainerIncrease")]
         public long? RiskContainerIncrease{ get; set; }
 
         /// <summary>
         /// 待处理风险个数较昨日增长
         /// </summary>
-        [JsonProperty("RiskIncrease")]
+        [Newtonsoft.Json.JsonProperty("RiskIncrease")]
         public long? RiskIncrease{ get; set; }
 
         /// <summary>
         /// 隔离事件个数较昨日新增
         /// </summary>
-        [JsonProperty("IsolateIncrease")]
+        [Newtonsoft.Json.JsonProperty("IsolateIncrease")]
         public long? IsolateIncrease{ get; set; }
 
         /// <summary>
         /// 隔离事件总数
         /// </summary>
-        [JsonProperty("IsolateCnt")]
+        [Newtonsoft.Json.JsonProperty("IsolateCnt")]
         public long? IsolateCnt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

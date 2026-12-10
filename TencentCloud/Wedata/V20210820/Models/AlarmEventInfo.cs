@@ -17,212 +17,210 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmEventInfo : AbstractModel
+    public class AlarmEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警ID
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public string AlarmId{ get; set; }
 
         /// <summary>
         /// 告警时间
         /// </summary>
-        [JsonProperty("AlarmTime")]
+        [Newtonsoft.Json.JsonProperty("AlarmTime")]
         public string AlarmTime{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RegularName")]
+        [Newtonsoft.Json.JsonProperty("RegularName")]
         public string RegularName{ get; set; }
 
         /// <summary>
         /// 告警级别,0表示普通，1表示重要，2表示紧急
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// 告警方式,多个用逗号隔开（1:邮件，2:短信，3:微信，4:语音，5:代表企业微信，6:http）
         /// </summary>
-        [JsonProperty("AlarmWay")]
+        [Newtonsoft.Json.JsonProperty("AlarmWay")]
         public ulong? AlarmWay{ get; set; }
 
         /// <summary>
         /// 告警接收人Id，多个用逗号隔开
         /// </summary>
-        [JsonProperty("AlarmRecipientId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientId")]
         public string AlarmRecipientId{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 告警指标,0表示任务失败，1表示任务运行超时，2表示任务停止，3表示任务暂停
         /// </summary>
-        [JsonProperty("AlarmIndicator")]
+        [Newtonsoft.Json.JsonProperty("AlarmIndicator")]
         public ulong? AlarmIndicator{ get; set; }
 
         /// <summary>
         /// 告警指标描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmIndicatorDesc")]
+        [Newtonsoft.Json.JsonProperty("AlarmIndicatorDesc")]
         public string AlarmIndicatorDesc{ get; set; }
 
         /// <summary>
         /// 指标阈值，1表示离线任务第一次运行失败，2表示离线任务所有重试完成后失败
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public ulong? TriggerType{ get; set; }
 
         /// <summary>
         /// 预计的超时时间，分钟级别
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EstimatedTime")]
+        [Newtonsoft.Json.JsonProperty("EstimatedTime")]
         public ulong? EstimatedTime{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 0：部分成功，1：全部成功，2：全部失败
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsSendSuccess")]
+        [Newtonsoft.Json.JsonProperty("IsSendSuccess")]
         public ulong? IsSendSuccess{ get; set; }
 
         /// <summary>
         /// 是否在免打扰时间内，0:否, 1:是
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InQuitePeriods")]
+        [Newtonsoft.Json.JsonProperty("InQuitePeriods")]
         public ulong? InQuitePeriods{ get; set; }
 
         /// <summary>
         /// 告警记录id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public ulong? RecordId{ get; set; }
 
         /// <summary>
         /// 消息ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public string MessageId{ get; set; }
 
         /// <summary>
         /// 阈值计算算子，1 : 大于 2 ：小于
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public long? Operator{ get; set; }
 
         /// <summary>
         /// 告警规则ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegularId")]
+        [Newtonsoft.Json.JsonProperty("RegularId")]
         public string RegularId{ get; set; }
 
         /// <summary>
         /// 告警接收人昵称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmRecipientName")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientName")]
         public string AlarmRecipientName{ get; set; }
 
         /// <summary>
         /// 告警任务类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// 发送结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SendResult")]
+        [Newtonsoft.Json.JsonProperty("SendResult")]
         public string SendResult{ get; set; }
 
         /// <summary>
         /// 监控对象id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MonitorObjectId")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectId")]
         public string MonitorObjectId{ get; set; }
 
         /// <summary>
         /// 监控对象名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MonitorObjectName")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectName")]
         public string MonitorObjectName{ get; set; }
 
         /// <summary>
         /// 指标阈值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public float? Threshold{ get; set; }
 
         /// <summary>
         /// 告警原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmReason")]
+        [Newtonsoft.Json.JsonProperty("AlarmReason")]
         public string AlarmReason{ get; set; }
 
         /// <summary>
         /// 近范围值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndicatorTimeRangeValue")]
+        [Newtonsoft.Json.JsonProperty("IndicatorTimeRangeValue")]
         public long? IndicatorTimeRangeValue{ get; set; }
 
         /// <summary>
         /// 近范围单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndicatorTimeRangeUnit")]
+        [Newtonsoft.Json.JsonProperty("IndicatorTimeRangeUnit")]
         public string IndicatorTimeRangeUnit{ get; set; }
 
         /// <summary>
         /// 同步类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SyncType")]
+        [Newtonsoft.Json.JsonProperty("SyncType")]
         public long? SyncType{ get; set; }
 
 

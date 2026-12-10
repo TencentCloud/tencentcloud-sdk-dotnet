@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePathRewritesRequest : AbstractModel
+    public class DeletePathRewritesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路径重写规则IDs
         /// </summary>
-        [JsonProperty("PathRewriteIds")]
+        [Newtonsoft.Json.JsonProperty("PathRewriteIds")]
         public string[] PathRewriteIds{ get; set; }
 
 

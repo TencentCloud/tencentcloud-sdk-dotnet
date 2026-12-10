@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRefreshTaskRequest : AbstractModel
+    public class DescribeRefreshTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// 新任务ID
         /// </summary>
-        [JsonProperty("NewTaskID")]
+        [Newtonsoft.Json.JsonProperty("NewTaskID")]
         public string NewTaskID{ get; set; }
 
 

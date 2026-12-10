@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCurrentPlaylistRequest : AbstractModel
+    public class DescribeCurrentPlaylistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><b>点播<a href="/document/product/266/14574">应用</a> ID。</b></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>轮播播单唯一标识。</p>
         /// </summary>
-        [JsonProperty("RoundPlayId")]
+        [Newtonsoft.Json.JsonProperty("RoundPlayId")]
         public string RoundPlayId{ get; set; }
 
         /// <summary>
         /// <p>返回的播放列表的长度。最大10，默认值为5。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

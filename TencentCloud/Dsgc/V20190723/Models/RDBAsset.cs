@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RDBAsset : AbstractModel
+    public class RDBAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DB总数量
         /// </summary>
-        [JsonProperty("DbNums")]
+        [Newtonsoft.Json.JsonProperty("DbNums")]
         public long? DbNums{ get; set; }
 
         /// <summary>
         /// 敏感DB数量
         /// </summary>
-        [JsonProperty("SensitiveDbNums")]
+        [Newtonsoft.Json.JsonProperty("SensitiveDbNums")]
         public long? SensitiveDbNums{ get; set; }
 
         /// <summary>
         /// 表数量
         /// </summary>
-        [JsonProperty("TableNums")]
+        [Newtonsoft.Json.JsonProperty("TableNums")]
         public long? TableNums{ get; set; }
 
         /// <summary>
         /// 敏感表的数量
         /// </summary>
-        [JsonProperty("SensitiveTableNums")]
+        [Newtonsoft.Json.JsonProperty("SensitiveTableNums")]
         public long? SensitiveTableNums{ get; set; }
 
         /// <summary>
         /// 字段数量
         /// </summary>
-        [JsonProperty("FieldNums")]
+        [Newtonsoft.Json.JsonProperty("FieldNums")]
         public long? FieldNums{ get; set; }
 
         /// <summary>
         /// 敏感的字段数量
         /// </summary>
-        [JsonProperty("SensitiveFieldNums")]
+        [Newtonsoft.Json.JsonProperty("SensitiveFieldNums")]
         public long? SensitiveFieldNums{ get; set; }
 
 

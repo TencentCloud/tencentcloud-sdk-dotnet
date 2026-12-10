@@ -17,197 +17,195 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcFwInstanceInfo : AbstractModel
+    public class VpcFwInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>VPC防火墙实例名称</p>
         /// </summary>
-        [JsonProperty("FwInsName")]
+        [Newtonsoft.Json.JsonProperty("FwInsName")]
         public string FwInsName{ get; set; }
 
         /// <summary>
         /// <p>VPC防火墙实例ID</p>
         /// </summary>
-        [JsonProperty("FwInsId")]
+        [Newtonsoft.Json.JsonProperty("FwInsId")]
         public string FwInsId{ get; set; }
 
         /// <summary>
         /// <p>VPC防火墙实例模式 0: 旧VPC模式防火墙 1: CCN模式防火墙</p>
         /// </summary>
-        [JsonProperty("FwMode")]
+        [Newtonsoft.Json.JsonProperty("FwMode")]
         public long? FwMode{ get; set; }
 
         /// <summary>
         /// <p>VPC防火墙接入网络实例个数</p>
         /// </summary>
-        [JsonProperty("JoinInsNum")]
+        [Newtonsoft.Json.JsonProperty("JoinInsNum")]
         public long? JoinInsNum{ get; set; }
 
         /// <summary>
         /// <p>VPC防火墙开关个数</p>
         /// </summary>
-        [JsonProperty("FwSwitchNum")]
+        [Newtonsoft.Json.JsonProperty("FwSwitchNum")]
         public long? FwSwitchNum{ get; set; }
 
         /// <summary>
         /// <p>VPC防火墙状态 0:正常 ， 1：创建中 2: 变更中</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>VPC防火墙创建时间</p>
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// <p>VPC 相关云联网ID列表</p>
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string[] CcnId{ get; set; }
 
         /// <summary>
         /// <p>VPC 相关云联网名称列表</p>
         /// </summary>
-        [JsonProperty("CcnName")]
+        [Newtonsoft.Json.JsonProperty("CcnName")]
         public string[] CcnName{ get; set; }
 
         /// <summary>
         /// <p>VPC 相关对等连接ID列表</p>
         /// </summary>
-        [JsonProperty("PeerConnectionId")]
+        [Newtonsoft.Json.JsonProperty("PeerConnectionId")]
         public string[] PeerConnectionId{ get; set; }
 
         /// <summary>
         /// <p>VPC 相关对等连接名称列表</p>
         /// </summary>
-        [JsonProperty("PeerConnectionName")]
+        [Newtonsoft.Json.JsonProperty("PeerConnectionName")]
         public string[] PeerConnectionName{ get; set; }
 
         /// <summary>
         /// <p>VPC防火墙CVM的列表</p>
         /// </summary>
-        [JsonProperty("FwCvmLst")]
+        [Newtonsoft.Json.JsonProperty("FwCvmLst")]
         public VpcFwCvmInsInfo[] FwCvmLst{ get; set; }
 
         /// <summary>
         /// <p>VPC防火墙接入网络实例类型列表</p>
         /// </summary>
-        [JsonProperty("JoinInsLst")]
+        [Newtonsoft.Json.JsonProperty("JoinInsLst")]
         public VpcFwJoinInstanceType[] JoinInsLst{ get; set; }
 
         /// <summary>
         /// <p>防火墙网关信息</p>
         /// </summary>
-        [JsonProperty("FwGateway")]
+        [Newtonsoft.Json.JsonProperty("FwGateway")]
         public FwGateway[] FwGateway{ get; set; }
 
         /// <summary>
         /// <p>防火墙(组)ID</p>
         /// </summary>
-        [JsonProperty("FwGroupId")]
+        [Newtonsoft.Json.JsonProperty("FwGroupId")]
         public string FwGroupId{ get; set; }
 
         /// <summary>
         /// <p>已使用规则数</p>
         /// </summary>
-        [JsonProperty("RuleUsed")]
+        [Newtonsoft.Json.JsonProperty("RuleUsed")]
         public long? RuleUsed{ get; set; }
 
         /// <summary>
         /// <p>最大规则数</p>
         /// </summary>
-        [JsonProperty("RuleMax")]
+        [Newtonsoft.Json.JsonProperty("RuleMax")]
         public long? RuleMax{ get; set; }
 
         /// <summary>
         /// <p>防火墙实例带宽</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>用户VPC墙总带宽</p>
         /// </summary>
-        [JsonProperty("UserVpcWidth")]
+        [Newtonsoft.Json.JsonProperty("UserVpcWidth")]
         public long? UserVpcWidth{ get; set; }
 
         /// <summary>
         /// <p>接入的vpc列表</p>
         /// </summary>
-        [JsonProperty("JoinInsIdLst")]
+        [Newtonsoft.Json.JsonProperty("JoinInsIdLst")]
         public string[] JoinInsIdLst{ get; set; }
 
         /// <summary>
         /// <p>内网间峰值带宽 (单位 bps )</p>
         /// </summary>
-        [JsonProperty("FlowMax")]
+        [Newtonsoft.Json.JsonProperty("FlowMax")]
         public long? FlowMax{ get; set; }
 
         /// <summary>
         /// <p>实例引擎版本</p>
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
         /// <p>引擎是否可升级：0，不可升级；1，可升级</p>
         /// </summary>
-        [JsonProperty("UpdateEnable")]
+        [Newtonsoft.Json.JsonProperty("UpdateEnable")]
         public long? UpdateEnable{ get; set; }
 
         /// <summary>
         /// <p>引擎运行模式，Normal:正常, OnlyRoute:透明模式</p>
         /// </summary>
-        [JsonProperty("TrafficMode")]
+        [Newtonsoft.Json.JsonProperty("TrafficMode")]
         public string TrafficMode{ get; set; }
 
         /// <summary>
         /// <p>引擎预约升级时间</p>
         /// </summary>
-        [JsonProperty("ReserveTime")]
+        [Newtonsoft.Json.JsonProperty("ReserveTime")]
         public string ReserveTime{ get; set; }
 
         /// <summary>
         /// <p>预约引擎升级版本</p>
         /// </summary>
-        [JsonProperty("ReserveVersion")]
+        [Newtonsoft.Json.JsonProperty("ReserveVersion")]
         public string ReserveVersion{ get; set; }
 
         /// <summary>
         /// <p>引擎预约升级版本状态</p>
         /// </summary>
-        [JsonProperty("ReserveVersionState")]
+        [Newtonsoft.Json.JsonProperty("ReserveVersionState")]
         public string ReserveVersionState{ get; set; }
 
         /// <summary>
         /// <p>弹性开关 1打开 0关闭</p>
         /// </summary>
-        [JsonProperty("ElasticSwitch")]
+        [Newtonsoft.Json.JsonProperty("ElasticSwitch")]
         public long? ElasticSwitch{ get; set; }
 
         /// <summary>
         /// <p>弹性带宽，单位Mbps</p>
         /// </summary>
-        [JsonProperty("ElasticBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidth")]
         public long? ElasticBandwidth{ get; set; }
 
         /// <summary>
         /// <p>是否首次开通按量付费<br>1 是<br>0 不是</p>
         /// </summary>
-        [JsonProperty("IsFirstAfterPay")]
+        [Newtonsoft.Json.JsonProperty("IsFirstAfterPay")]
         public long? IsFirstAfterPay{ get; set; }
 
         /// <summary>
         /// <p>按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("ElasticTrafficSwitch")]
+        [Newtonsoft.Json.JsonProperty("ElasticTrafficSwitch")]
         public long? ElasticTrafficSwitch{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoAppearInfo : AbstractModel
+    public class VideoAppearInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视觉信息起始时间戳，从0开始
         /// </summary>
-        [JsonProperty("StartTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimeStamp")]
         public float? StartTimeStamp{ get; set; }
 
         /// <summary>
         /// 视觉信息终止时间戳，从0开始
         /// 关键词在视觉信息中的区间为[StartTimeStamp, EndTimeStamp)
         /// </summary>
-        [JsonProperty("EndTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimeStamp")]
         public float? EndTimeStamp{ get; set; }
 
         /// <summary>
         /// 关键词在视觉信息中的封面图片
         /// </summary>
-        [JsonProperty("ImageURL")]
+        [Newtonsoft.Json.JsonProperty("ImageURL")]
         public string ImageURL{ get; set; }
 
 

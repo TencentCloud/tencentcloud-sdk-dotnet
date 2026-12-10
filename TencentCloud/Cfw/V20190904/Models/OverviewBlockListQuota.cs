@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewBlockListQuota : AbstractModel
+    public class OverviewBlockListQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>封禁列表总配额数量。</p>
         /// </summary>
-        [JsonProperty("TotalCnt")]
+        [Newtonsoft.Json.JsonProperty("TotalCnt")]
         public long? TotalCnt{ get; set; }
 
         /// <summary>
         /// <p>封禁列表已使用数量。</p>
         /// </summary>
-        [JsonProperty("UsedCnt")]
+        [Newtonsoft.Json.JsonProperty("UsedCnt")]
         public long? UsedCnt{ get; set; }
 
         /// <summary>
         /// <p>入站方向已使用的封禁列表记录。</p>
         /// </summary>
-        [JsonProperty("InUsedCnt")]
+        [Newtonsoft.Json.JsonProperty("InUsedCnt")]
         public long? InUsedCnt{ get; set; }
 
         /// <summary>
         /// <p>出方向封禁列表已使用数量。</p>
         /// </summary>
-        [JsonProperty("OutUsedCnt")]
+        [Newtonsoft.Json.JsonProperty("OutUsedCnt")]
         public long? OutUsedCnt{ get; set; }
 
 

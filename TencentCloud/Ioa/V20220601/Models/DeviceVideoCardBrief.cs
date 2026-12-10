@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceVideoCardBrief : AbstractModel
+    public class DeviceVideoCardBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>显卡名称</p>
         /// </summary>
-        [JsonProperty("VideoCardName")]
+        [Newtonsoft.Json.JsonProperty("VideoCardName")]
         public string VideoCardName{ get; set; }
 
 

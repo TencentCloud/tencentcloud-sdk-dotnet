@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioEnhanceConfig : AbstractModel
+    public class AudioEnhanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频降噪配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Denoise")]
+        [Newtonsoft.Json.JsonProperty("Denoise")]
         public AudioDenoiseInfo Denoise{ get; set; }
 
         /// <summary>
         /// 音频分离配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Separate")]
+        [Newtonsoft.Json.JsonProperty("Separate")]
         public AudioSeparateInfo Separate{ get; set; }
 
         /// <summary>
         /// 音量均衡配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeBalance")]
+        [Newtonsoft.Json.JsonProperty("VolumeBalance")]
         public AudioVolumeBalanceInfo VolumeBalance{ get; set; }
 
         /// <summary>
         /// 音量美化配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Beautify")]
+        [Newtonsoft.Json.JsonProperty("Beautify")]
         public AudioBeautifyInfo Beautify{ get; set; }
 
 

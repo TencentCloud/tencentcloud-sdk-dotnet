@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePredictiveDialingCampaignRequest : AbstractModel
+    public class DescribePredictiveDialingCampaignRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>任务 ID</p>
         /// </summary>
-        [JsonProperty("CampaignId")]
+        [Newtonsoft.Json.JsonProperty("CampaignId")]
         public long? CampaignId{ get; set; }
 
 

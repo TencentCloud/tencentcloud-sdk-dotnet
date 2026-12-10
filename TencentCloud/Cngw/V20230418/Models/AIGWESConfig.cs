@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWESConfig : AbstractModel
+    public class AIGWESConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ip地址</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>端口</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// <p>ES用户名</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>ES密码</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>ES推理模型Id</p>
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// <p>ES 配置ID</p>
         /// </summary>
-        [JsonProperty("ESConfigId")]
+        [Newtonsoft.Json.JsonProperty("ESConfigId")]
         public string ESConfigId{ get; set; }
 
         /// <summary>
         /// <p>ES 配置名称</p>
         /// </summary>
-        [JsonProperty("ESConfigName")]
+        [Newtonsoft.Json.JsonProperty("ESConfigName")]
         public string ESConfigName{ get; set; }
 
 

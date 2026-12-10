@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cloudstudio.V20230508.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWorkspaceRequest : AbstractModel
+    public class CreateWorkspaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间名称, 长度限制 2~64</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>工作空间描述, 长度限制 0~255</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>工作空间规格。Standard: 2C4G, Calculation: 4C8G, Profession: 8C16G. 默认是 Standard。</p>
         /// </summary>
-        [JsonProperty("Specs")]
+        [Newtonsoft.Json.JsonProperty("Specs")]
         public string Specs{ get; set; }
 
         /// <summary>
         /// <p>工作空间基础镜像名称, 默认会使用 All In One 镜像, 长度限制 1~255</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>Git 仓库. 工作空间启动时会自动克隆该仓库</p>
         /// </summary>
-        [JsonProperty("Repository")]
+        [Newtonsoft.Json.JsonProperty("Repository")]
         public GitRepository Repository{ get; set; }
 
         /// <summary>
         /// <p>环境变量. 会被注入到工作空间中</p>
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public Env[] Envs{ get; set; }
 
         /// <summary>
         /// <p>预装插件. 工作空间启动时, 会自动安装这些插件。长度限制: 0~10</p>
         /// </summary>
-        [JsonProperty("Extensions")]
+        [Newtonsoft.Json.JsonProperty("Extensions")]
         public string[] Extensions{ get; set; }
 
         /// <summary>
         /// <p>工作空间生命周期钩子.  分为三个阶段 init, start, destroy. 分别表示工作空间数据初始化阶段, 工作空间启动阶段, 工作空间关闭阶段.  用户可以自定义 shell 命令.</p>
         /// </summary>
-        [JsonProperty("Lifecycle")]
+        [Newtonsoft.Json.JsonProperty("Lifecycle")]
         public LifeCycle Lifecycle{ get; set; }
 
         /// <summary>
         /// <p>应用名称</p>
         /// </summary>
-        [JsonProperty("TenantAppId")]
+        [Newtonsoft.Json.JsonProperty("TenantAppId")]
         public long? TenantAppId{ get; set; }
 
         /// <summary>
         /// <p>用户UIN</p>
         /// </summary>
-        [JsonProperty("TenantUin")]
+        [Newtonsoft.Json.JsonProperty("TenantUin")]
         public string TenantUin{ get; set; }
 
         /// <summary>
         /// <p>VPCID</p>
         /// </summary>
-        [JsonProperty("TenantUniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("TenantUniqVpcId")]
         public string TenantUniqVpcId{ get; set; }
 
         /// <summary>
         /// <p>子网ID</p>
         /// </summary>
-        [JsonProperty("TenantSubnetId")]
+        [Newtonsoft.Json.JsonProperty("TenantSubnetId")]
         public string TenantSubnetId{ get; set; }
 
 

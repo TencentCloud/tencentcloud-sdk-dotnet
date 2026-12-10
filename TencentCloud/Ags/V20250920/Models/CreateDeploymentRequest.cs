@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeploymentRequest : AbstractModel
+    public class CreateDeploymentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>唯一的 Deployment 名称，必须符合 DNS-1123 命名规范，创建后不可修改。</p>
         /// </summary>
-        [JsonProperty("DeploymentName")]
+        [Newtonsoft.Json.JsonProperty("DeploymentName")]
         public string DeploymentName{ get; set; }
 
         /// <summary>
         /// <p>用于关联 Sandbox Tool 的标识，格式为 sdt- 加 8 位小写 base36 字符。</p>
         /// </summary>
-        [JsonProperty("ToolId")]
+        [Newtonsoft.Json.JsonProperty("ToolId")]
         public string ToolId{ get; set; }
 
         /// <summary>
         /// <p>伸缩配置；省略的成员由服务端补全默认值。</p>
         /// </summary>
-        [JsonProperty("ScalingConfiguration")]
+        [Newtonsoft.Json.JsonProperty("ScalingConfiguration")]
         public ScalingConfiguration ScalingConfiguration{ get; set; }
 
         /// <summary>
         /// <p>空闲生命周期配置；省略的成员由服务端补全默认值。</p>
         /// </summary>
-        [JsonProperty("LifecycleConfiguration")]
+        [Newtonsoft.Json.JsonProperty("LifecycleConfiguration")]
         public LifecycleConfiguration LifecycleConfiguration{ get; set; }
 
         /// <summary>
         /// <p>Affinity 配置；省略或空 Mode 表示不启用。</p>
         /// </summary>
-        [JsonProperty("AffinityConfiguration")]
+        [Newtonsoft.Json.JsonProperty("AffinityConfiguration")]
         public AffinityConfiguration AffinityConfiguration{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

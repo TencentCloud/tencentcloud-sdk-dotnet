@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Authentication : AbstractModel
+    public class Authentication : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// off：关闭
         /// 开启时必须且只配置一种模式，其余模式需要设置为 null
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -40,35 +38,35 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 默认为 md5
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("AuthAlgorithm")]
         public string AuthAlgorithm{ get; set; }
 
         /// <summary>
         /// 时间戳防盗链模式 A 配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeA")]
+        [Newtonsoft.Json.JsonProperty("TypeA")]
         public AuthenticationTypeA TypeA{ get; set; }
 
         /// <summary>
         /// 时间戳防盗链模式 B 配置（模式 B 后台升级中，暂时不支持配置）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeB")]
+        [Newtonsoft.Json.JsonProperty("TypeB")]
         public AuthenticationTypeB TypeB{ get; set; }
 
         /// <summary>
         /// 时间戳防盗链模式 C 配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeC")]
+        [Newtonsoft.Json.JsonProperty("TypeC")]
         public AuthenticationTypeC TypeC{ get; set; }
 
         /// <summary>
         /// 时间戳防盗链模式 D 配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TypeD")]
+        [Newtonsoft.Json.JsonProperty("TypeD")]
         public AuthenticationTypeD TypeD{ get; set; }
 
 

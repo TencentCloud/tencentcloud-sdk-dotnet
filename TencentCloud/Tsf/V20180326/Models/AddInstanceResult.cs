@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddInstanceResult : AbstractModel
+    public class AddInstanceResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 添加集群失败的节点列表
         /// </summary>
-        [JsonProperty("FailedInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("FailedInstanceIds")]
         public string[] FailedInstanceIds{ get; set; }
 
         /// <summary>
         /// 添加集群成功的节点列表
         /// </summary>
-        [JsonProperty("SuccInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("SuccInstanceIds")]
         public string[] SuccInstanceIds{ get; set; }
 
         /// <summary>
         /// 添加集群超时的节点列表
         /// </summary>
-        [JsonProperty("TimeoutInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("TimeoutInstanceIds")]
         public string[] TimeoutInstanceIds{ get; set; }
 
         /// <summary>
         /// 失败的节点的失败原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailedReasons")]
+        [Newtonsoft.Json.JsonProperty("FailedReasons")]
         public string[] FailedReasons{ get; set; }
 
 

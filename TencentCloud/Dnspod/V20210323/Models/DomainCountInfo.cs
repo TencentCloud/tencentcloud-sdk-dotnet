@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainCountInfo : AbstractModel
+    public class DomainCountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合条件的域名数量
         /// </summary>
-        [JsonProperty("DomainTotal")]
+        [Newtonsoft.Json.JsonProperty("DomainTotal")]
         public ulong? DomainTotal{ get; set; }
 
         /// <summary>
         /// 用户可以查看的所有域名数量
         /// </summary>
-        [JsonProperty("AllTotal")]
+        [Newtonsoft.Json.JsonProperty("AllTotal")]
         public ulong? AllTotal{ get; set; }
 
         /// <summary>
         /// 用户账号添加的域名数量
         /// </summary>
-        [JsonProperty("MineTotal")]
+        [Newtonsoft.Json.JsonProperty("MineTotal")]
         public ulong? MineTotal{ get; set; }
 
         /// <summary>
         /// 共享给用户的域名数量
         /// </summary>
-        [JsonProperty("ShareTotal")]
+        [Newtonsoft.Json.JsonProperty("ShareTotal")]
         public ulong? ShareTotal{ get; set; }
 
         /// <summary>
         /// 付费域名数量
         /// </summary>
-        [JsonProperty("VipTotal")]
+        [Newtonsoft.Json.JsonProperty("VipTotal")]
         public ulong? VipTotal{ get; set; }
 
         /// <summary>
         /// 暂停的域名数量
         /// </summary>
-        [JsonProperty("PauseTotal")]
+        [Newtonsoft.Json.JsonProperty("PauseTotal")]
         public ulong? PauseTotal{ get; set; }
 
         /// <summary>
         /// dns设置错误的域名数量
         /// </summary>
-        [JsonProperty("ErrorTotal")]
+        [Newtonsoft.Json.JsonProperty("ErrorTotal")]
         public ulong? ErrorTotal{ get; set; }
 
         /// <summary>
         /// 锁定的域名数量
         /// </summary>
-        [JsonProperty("LockTotal")]
+        [Newtonsoft.Json.JsonProperty("LockTotal")]
         public ulong? LockTotal{ get; set; }
 
         /// <summary>
         /// 封禁的域名数量
         /// </summary>
-        [JsonProperty("SpamTotal")]
+        [Newtonsoft.Json.JsonProperty("SpamTotal")]
         public ulong? SpamTotal{ get; set; }
 
         /// <summary>
         /// 30天内即将到期的域名数量
         /// </summary>
-        [JsonProperty("VipExpire")]
+        [Newtonsoft.Json.JsonProperty("VipExpire")]
         public ulong? VipExpire{ get; set; }
 
         /// <summary>
         /// 分享给其它人的域名数量
         /// </summary>
-        [JsonProperty("ShareOutTotal")]
+        [Newtonsoft.Json.JsonProperty("ShareOutTotal")]
         public ulong? ShareOutTotal{ get; set; }
 
         /// <summary>
         /// 指定分组内的域名数量
         /// </summary>
-        [JsonProperty("GroupTotal")]
+        [Newtonsoft.Json.JsonProperty("GroupTotal")]
         public ulong? GroupTotal{ get; set; }
 
 

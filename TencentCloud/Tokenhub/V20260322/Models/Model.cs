@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Model : AbstractModel
+    public class Model : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型名称</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>模型 ID。</p>
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// <p>模型id别名列表</p>
         /// </summary>
-        [JsonProperty("ExtraModelIds")]
+        [Newtonsoft.Json.JsonProperty("ExtraModelIds")]
         public string[] ExtraModelIds{ get; set; }
 
         /// <summary>
         /// <p>模型显示名称。</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>模型描述。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>模型概要。</p>
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// <p>模型类型。取值：Text（文本）、Vision（视觉）、Multimodal（多模态）、Speech（语音）、Embedding（向量）。</p><p>枚举值：</p><ul><li>Text： 语言模型</li><li>Vision： 视觉模型</li><li>Multimodal： 多模态模型</li></ul>
         /// </summary>
-        [JsonProperty("ModelType")]
+        [Newtonsoft.Json.JsonProperty("ModelType")]
         public string ModelType{ get; set; }
 
         /// <summary>
         /// <p>模型品牌。</p>
         /// </summary>
-        [JsonProperty("Brand")]
+        [Newtonsoft.Json.JsonProperty("Brand")]
         public string Brand{ get; set; }
 
         /// <summary>
         /// <p>模型图标。</p>
         /// </summary>
-        [JsonProperty("ModelImage")]
+        [Newtonsoft.Json.JsonProperty("ModelImage")]
         public ModelImage ModelImage{ get; set; }
 
         /// <summary>
         /// <p>模型供应商。</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>markdown 原生内容的模型提供方详情</p>
         /// </summary>
-        [JsonProperty("ProviderIntroduction")]
+        [Newtonsoft.Json.JsonProperty("ProviderIntroduction")]
         public string ProviderIntroduction{ get; set; }
 
         /// <summary>
         /// <p>模型状态。取值：online（上线）、offline（下线）。</p><p>枚举值：</p><ul><li>online ： 上线</li><li>pre-offline： 预下线</li><li>discontinued： 停止新购</li><li>maintenance： 维护中</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>标签列表。</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>计费信息列表。</p>
         /// </summary>
-        [JsonProperty("ModelChargingInfo")]
+        [Newtonsoft.Json.JsonProperty("ModelChargingInfo")]
         public ModelChargingInfo[] ModelChargingInfo{ get; set; }
 
         /// <summary>
         /// <p>模型规格。</p>
         /// </summary>
-        [JsonProperty("ModelSpec")]
+        [Newtonsoft.Json.JsonProperty("ModelSpec")]
         public ModelSpec ModelSpec{ get; set; }
 
         /// <summary>
         /// <p>发布时间。</p>
         /// </summary>
-        [JsonProperty("ReleaseAt")]
+        [Newtonsoft.Json.JsonProperty("ReleaseAt")]
         public string ReleaseAt{ get; set; }
 
         /// <summary>
         /// <p>推荐顺序，值越小排序越靠前。</p>
         /// </summary>
-        [JsonProperty("RecommendWeight")]
+        [Newtonsoft.Json.JsonProperty("RecommendWeight")]
         public long? RecommendWeight{ get; set; }
 
         /// <summary>
         /// <p>模型访问信息。包含模型在各站点和地域的可用性配置。为空时表示未配置地域信息，模型不可用。</p>
         /// </summary>
-        [JsonProperty("ModelAccessInfo")]
+        [Newtonsoft.Json.JsonProperty("ModelAccessInfo")]
         public ModelAccessInfo ModelAccessInfo{ get; set; }
 
         /// <summary>
         /// <p>体验包信息。</p>
         /// </summary>
-        [JsonProperty("FreeTrialInfo")]
+        [Newtonsoft.Json.JsonProperty("FreeTrialInfo")]
         public ModelFreeTrialInfo FreeTrialInfo{ get; set; }
 
         /// <summary>
         /// <p>模型下线时间，Status=pre-offline 时，会配置模型下线时间</p>
         /// </summary>
-        [JsonProperty("OfflineAt")]
+        [Newtonsoft.Json.JsonProperty("OfflineAt")]
         public string OfflineAt{ get; set; }
 
         /// <summary>
         /// <p>停止新购时间</p>
         /// </summary>
-        [JsonProperty("DiscontinuedAt")]
+        [Newtonsoft.Json.JsonProperty("DiscontinuedAt")]
         public string DiscontinuedAt{ get; set; }
 
 

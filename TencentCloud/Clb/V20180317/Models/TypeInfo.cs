@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TypeInfo : AbstractModel
+    public class TypeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 运营商类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 规格可用性
         /// </summary>
-        [JsonProperty("SpecAvailabilitySet")]
+        [Newtonsoft.Json.JsonProperty("SpecAvailabilitySet")]
         public SpecAvailability[] SpecAvailabilitySet{ get; set; }
 
 

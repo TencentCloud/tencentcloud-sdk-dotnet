@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeregisterModelsFromServiceProviderRequest : AbstractModel
+    public class DeregisterModelsFromServiceProviderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>BYOK的ID</p>
         /// </summary>
-        [JsonProperty("ServiceProviderId")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviderId")]
         public string ServiceProviderId{ get; set; }
 
         /// <summary>
         /// <p>模型别名列表</p>
         /// </summary>
-        [JsonProperty("ModelAliases")]
+        [Newtonsoft.Json.JsonProperty("ModelAliases")]
         public string[] ModelAliases{ get; set; }
 
 

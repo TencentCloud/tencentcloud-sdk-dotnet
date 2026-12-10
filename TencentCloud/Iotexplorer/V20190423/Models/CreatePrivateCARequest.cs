@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePrivateCARequest : AbstractModel
+    public class CreatePrivateCARequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>证书名称，长度 1~32 个字符。</p>
         /// </summary>
-        [JsonProperty("CertName")]
+        [Newtonsoft.Json.JsonProperty("CertName")]
         public string CertName{ get; set; }
 
         /// <summary>
         /// <p>证书内容，PEM 格式文本，需为 CA 证书。</p>
         /// </summary>
-        [JsonProperty("CertText")]
+        [Newtonsoft.Json.JsonProperty("CertText")]
         public string CertText{ get; set; }
 
         /// <summary>
         /// <p>验证证书内容，PEM 格式文本。须由所上传的 CA 签发，且 CN 为 sha256(&quot;iothub_主账号Uin&quot;) 的小写十六进制值，用于验证您持有 CA 私钥。</p>
         /// </summary>
-        [JsonProperty("VerifyCertText")]
+        [Newtonsoft.Json.JsonProperty("VerifyCertText")]
         public string VerifyCertText{ get; set; }
 
 

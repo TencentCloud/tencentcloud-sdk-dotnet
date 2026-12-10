@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NormPart : AbstractModel
+    public class NormPart : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部位值
         /// </summary>
-        [JsonProperty("Part")]
+        [Newtonsoft.Json.JsonProperty("Part")]
         public string Part{ get; set; }
 
         /// <summary>
         /// 部位方向
         /// </summary>
-        [JsonProperty("PartDirection")]
+        [Newtonsoft.Json.JsonProperty("PartDirection")]
         public string PartDirection{ get; set; }
 
         /// <summary>
         /// 组织值
         /// </summary>
-        [JsonProperty("Tissue")]
+        [Newtonsoft.Json.JsonProperty("Tissue")]
         public string Tissue{ get; set; }
 
         /// <summary>
         /// 组织方向
         /// </summary>
-        [JsonProperty("TissueDirection")]
+        [Newtonsoft.Json.JsonProperty("TissueDirection")]
         public string TissueDirection{ get; set; }
 
         /// <summary>
         /// 上级部位
         /// </summary>
-        [JsonProperty("Upper")]
+        [Newtonsoft.Json.JsonProperty("Upper")]
         public string Upper{ get; set; }
 
         /// <summary>
         /// 部位详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PartDetail")]
+        [Newtonsoft.Json.JsonProperty("PartDetail")]
         [System.Obsolete]
         public PartDesc PartDetail{ get; set; }
 
         /// <summary>
         /// 部位详情
         /// </summary>
-        [JsonProperty("PartDetailList")]
+        [Newtonsoft.Json.JsonProperty("PartDetailList")]
         public PartDesc[] PartDetailList{ get; set; }
 
 

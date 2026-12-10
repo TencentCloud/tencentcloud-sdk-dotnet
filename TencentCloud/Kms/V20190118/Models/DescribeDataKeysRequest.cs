@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataKeysRequest : AbstractModel
+    public class DescribeDataKeysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId
+        /// <p>查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId。可通过数据密钥列表接口获取或在控制台查看。</p>
         /// </summary>
-        [JsonProperty("DataKeyIds")]
+        [Newtonsoft.Json.JsonProperty("DataKeyIds")]
         public string[] DataKeyIds{ get; set; }
 
         /// <summary>
-        /// 可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
+        /// <p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
         /// </summary>
-        [JsonProperty("MemberAccount")]
+        [Newtonsoft.Json.JsonProperty("MemberAccount")]
         public MemberAccount MemberAccount{ get; set; }
 
 

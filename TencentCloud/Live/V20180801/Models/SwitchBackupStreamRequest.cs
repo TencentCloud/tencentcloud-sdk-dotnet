@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchBackupStreamRequest : AbstractModel
+    public class SwitchBackupStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推流域名。
         /// </summary>
-        [JsonProperty("PushDomainName")]
+        [Newtonsoft.Json.JsonProperty("PushDomainName")]
         public string PushDomainName{ get; set; }
 
         /// <summary>
         /// 应用名称。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// 查询接口获取到该流所有在推的上行 Sequence。指定要切到的目标上行 Sequence。
         /// </summary>
-        [JsonProperty("UpstreamSequence")]
+        [Newtonsoft.Json.JsonProperty("UpstreamSequence")]
         public string UpstreamSequence{ get; set; }
 
 

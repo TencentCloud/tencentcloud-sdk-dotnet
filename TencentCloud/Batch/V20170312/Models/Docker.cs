@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Docker : AbstractModel
+    public class Docker : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Docker Hub填写“[user/repo]:[tag]”，Tencent Registry填写“ccr.ccs.tencentyun.com/[namespace/repo]:[tag]”
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// Docker Hub 用户名或 Tencent Registry 用户名；公共镜像可不填写此参数。
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Docker Hub 密码或 Tencent Registry 密码；公共镜像可不填写此参数。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Docker Hub 可以不填，但确保具有公网访问能力。或者是 Tencent Registry 服务地址“ccr.ccs.tencentyun.com”
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string Server{ get; set; }
 
         /// <summary>
         /// 拉取Docker镜像重试次数。默认值：0。
         /// </summary>
-        [JsonProperty("MaxRetryCount")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryCount")]
         public ulong? MaxRetryCount{ get; set; }
 
         /// <summary>
         /// 拉取Docker镜像失败时延迟时间。单位：秒。
         /// </summary>
-        [JsonProperty("DelayOnRetry")]
+        [Newtonsoft.Json.JsonProperty("DelayOnRetry")]
         public ulong? DelayOnRetry{ get; set; }
 
         /// <summary>
         /// Docker命令运行参数。
         /// </summary>
-        [JsonProperty("DockerRunOption")]
+        [Newtonsoft.Json.JsonProperty("DockerRunOption")]
         public string DockerRunOption{ get; set; }
 
 

@@ -17,115 +17,113 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterServerlessScalePlan : AbstractModel
+    public class ClusterServerlessScalePlan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>计划ID</p>
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public long? PlanId{ get; set; }
 
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>实例对象。具体是实例id或者类型。比如ro-即集群下的所有只读实例。</p>
         /// </summary>
-        [JsonProperty("ObjectInstance")]
+        [Newtonsoft.Json.JsonProperty("ObjectInstance")]
         public string ObjectInstance{ get; set; }
 
         /// <summary>
         /// <p>策略ID</p>
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// <p>策略类型</p>
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// <p>原规格下限</p>
         /// </summary>
-        [JsonProperty("SourceMinCpu")]
+        [Newtonsoft.Json.JsonProperty("SourceMinCpu")]
         public float? SourceMinCpu{ get; set; }
 
         /// <summary>
         /// <p>原规格上限</p>
         /// </summary>
-        [JsonProperty("SourceMaxCpu")]
+        [Newtonsoft.Json.JsonProperty("SourceMaxCpu")]
         public float? SourceMaxCpu{ get; set; }
 
         /// <summary>
         /// <p>原规格下限</p>
         /// </summary>
-        [JsonProperty("TargetMinCpu")]
+        [Newtonsoft.Json.JsonProperty("TargetMinCpu")]
         public float? TargetMinCpu{ get; set; }
 
         /// <summary>
         /// <p>原规格上限</p>
         /// </summary>
-        [JsonProperty("TargetMaxCpu")]
+        [Newtonsoft.Json.JsonProperty("TargetMaxCpu")]
         public float? TargetMaxCpu{ get; set; }
 
         /// <summary>
         /// <p>计划状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>弹性任务ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScaleTaskId")]
+        [Newtonsoft.Json.JsonProperty("ScaleTaskId")]
         public long? ScaleTaskId{ get; set; }
 
         /// <summary>
         /// <p>失败原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
         /// <p>计划预期开始执行时间</p>
         /// </summary>
-        [JsonProperty("ExpectedStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectedStartTime")]
         public string ExpectedStartTime{ get; set; }
 
         /// <summary>
         /// <p>计划预期结束时间</p>
         /// </summary>
-        [JsonProperty("ExpectedEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectedEndTime")]
         public string ExpectedEndTime{ get; set; }
 
         /// <summary>
         /// <p>恢复自动弹性任务</p>
         /// </summary>
-        [JsonProperty("ResetTaskId")]
+        [Newtonsoft.Json.JsonProperty("ResetTaskId")]
         public long? ResetTaskId{ get; set; }
 
         /// <summary>
         /// <p>恢复自动弹性任务执行方式</p>
         /// </summary>
-        [JsonProperty("ResetType")]
+        [Newtonsoft.Json.JsonProperty("ResetType")]
         public string ResetType{ get; set; }
 
         /// <summary>
         /// <p>恢复自动弹性任务执行时间</p>
         /// </summary>
-        [JsonProperty("ResetTime")]
+        [Newtonsoft.Json.JsonProperty("ResetTime")]
         public string ResetTime{ get; set; }
 
 

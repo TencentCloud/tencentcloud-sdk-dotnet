@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Nlp.V20190408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SentenceCorrectionRequest : AbstractModel
+    public class SentenceCorrectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待纠错的句子列表。可以以数组方式在一次请求中填写多个待纠错的句子。文本统一使用utf-8格式编码，每个中文句子的长度不超过150字符，每个英文句子的长度不超过100个单词，且数组长度需小于30，即句子总数需少于30句。
         /// </summary>
-        [JsonProperty("TextList")]
+        [Newtonsoft.Json.JsonProperty("TextList")]
         public string[] TextList{ get; set; }
 
 

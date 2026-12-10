@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDestRegionsRequest : AbstractModel
+    public class DescribeDestRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道质量:0表示金牌，1表示银牌。默认不传该参数，表示金牌。本参数确定查询指定通道质量的源站区域
         /// </summary>
-        [JsonProperty("QualityType")]
+        [Newtonsoft.Json.JsonProperty("QualityType")]
         public ulong? QualityType{ get; set; }
 
 

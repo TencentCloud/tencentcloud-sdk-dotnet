@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiToolConfig : AbstractModel
+    public class ApiToolConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>请求体参数</p>
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public RequestParam[] Body{ get; set; }
 
         /// <summary>
         /// <p>示例</p>
         /// </summary>
-        [JsonProperty("Example")]
+        [Newtonsoft.Json.JsonProperty("Example")]
         public ToolExample Example{ get; set; }
 
         /// <summary>
         /// <p>API插件外部调用地址</p>
         /// </summary>
-        [JsonProperty("ExternalApiUrl")]
+        [Newtonsoft.Json.JsonProperty("ExternalApiUrl")]
         public string ExternalApiUrl{ get; set; }
 
         /// <summary>
         /// <p>Header</p>
         /// </summary>
-        [JsonProperty("Header")]
+        [Newtonsoft.Json.JsonProperty("Header")]
         public RequestParam[] Header{ get; set; }
 
         /// <summary>
         /// <p>请求方式</p>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// <p>输出</p>
         /// </summary>
-        [JsonProperty("Outputs")]
+        [Newtonsoft.Json.JsonProperty("Outputs")]
         public ResponseParam[] Outputs{ get; set; }
 
         /// <summary>
         /// <p>查询参数</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public RequestParam[] Query{ get; set; }
 
         /// <summary>
         /// <table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>STREAM_MODE_UNARY</td><td>0</td><td>非流式</td></tr><tr><td>STREAM_MODE_STREAMING</td><td>1</td><td>流式</td></tr></tbody></table>
         /// </summary>
-        [JsonProperty("StreamMode")]
+        [Newtonsoft.Json.JsonProperty("StreamMode")]
         public long? StreamMode{ get; set; }
 
         /// <summary>
         /// <p>地址</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

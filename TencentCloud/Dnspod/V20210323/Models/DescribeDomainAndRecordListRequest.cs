@@ -17,73 +17,69 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDomainAndRecordListRequest : AbstractModel
+    public class DescribeDomainAndRecordListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain > GroupIdList  > DomainList > DomainIdList。
+        /// <p>搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain &gt; GroupIdList  &gt; DomainList &gt; DomainIdList。</p>
         /// </summary>
-        [JsonProperty("AllDomain")]
+        [Newtonsoft.Json.JsonProperty("AllDomain")]
         public string AllDomain{ get; set; }
 
         /// <summary>
-        /// 要搜索的域名列表。
+        /// <p>要搜索的域名列表。</p>
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
         /// <summary>
-        /// 要搜索的域名 ID 列表。
+        /// <p>要搜索的域名 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
         /// </summary>
-        [JsonProperty("DomainIdList")]
+        [Newtonsoft.Json.JsonProperty("DomainIdList")]
         public ulong?[] DomainIdList{ get; set; }
 
         /// <summary>
-        /// 要搜索的域名分组 ID 列表。
+        /// <p>要搜索的域名分组 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/80523">DescribeDomainGroupList</a></p>
         /// </summary>
-        [JsonProperty("GroupIdList")]
+        [Newtonsoft.Json.JsonProperty("GroupIdList")]
         public ulong?[] GroupIdList{ get; set; }
 
         /// <summary>
-        /// 记录类型筛选
+        /// <p>记录类型筛选</p>
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
         /// <summary>
-        /// 子域名筛选
+        /// <p>子域名筛选</p>
         /// </summary>
-        [JsonProperty("SubKeyword")]
+        [Newtonsoft.Json.JsonProperty("SubKeyword")]
         public string SubKeyword{ get; set; }
 
         /// <summary>
-        /// 记录值筛选
+        /// <p>记录值筛选</p>
         /// </summary>
-        [JsonProperty("ValueKeyword")]
+        [Newtonsoft.Json.JsonProperty("ValueKeyword")]
         public string ValueKeyword{ get; set; }
 
         /// <summary>
-        /// 线路筛选
+        /// <p>线路筛选</p>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
-        /// 备注筛选
+        /// <p>备注筛选</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// 记录状态筛选
-        /// 1：正常
-        /// 0：暂停
+        /// <p>记录状态筛选<br>1：正常<br>0：暂停</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
 

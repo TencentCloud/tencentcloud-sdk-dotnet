@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmbeddingUsage : AbstractModel
+    public class EmbeddingUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入 Token 数。
         /// </summary>
-        [JsonProperty("PromptTokens")]
+        [Newtonsoft.Json.JsonProperty("PromptTokens")]
         public long? PromptTokens{ get; set; }
 
         /// <summary>
         /// 总 Token 数。
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public long? TotalTokens{ get; set; }
 
 

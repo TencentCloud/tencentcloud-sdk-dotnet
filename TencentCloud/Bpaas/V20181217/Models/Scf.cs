@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Bpaas.V20181217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Scf : AbstractModel
+    public class Scf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scf函数地域id
         /// </summary>
-        [JsonProperty("ScfRegion")]
+        [Newtonsoft.Json.JsonProperty("ScfRegion")]
         public string ScfRegion{ get; set; }
 
         /// <summary>
         /// Scf函数地域
         /// </summary>
-        [JsonProperty("ScfRegionName")]
+        [Newtonsoft.Json.JsonProperty("ScfRegionName")]
         public string ScfRegionName{ get; set; }
 
         /// <summary>
         /// Scf函数名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScfName")]
+        [Newtonsoft.Json.JsonProperty("ScfName")]
         public string ScfName{ get; set; }
 
         /// <summary>
         /// Scf函数入参
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public ScfParam[] Params{ get; set; }
 
 

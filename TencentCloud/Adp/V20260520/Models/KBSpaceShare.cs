@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBSpaceShare : AbstractModel
+    public class KBSpaceShare : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否已被其他空间引用</p>
         /// </summary>
-        [JsonProperty("IsSpaceShared")]
+        [Newtonsoft.Json.JsonProperty("IsSpaceShared")]
         public bool? IsSpaceShared{ get; set; }
 
         /// <summary>
         /// <p>被引用空间信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SharedSpaceList")]
+        [Newtonsoft.Json.JsonProperty("SharedSpaceList")]
         public Identity[] SharedSpaceList{ get; set; }
 
         /// <summary>
         /// <p>共享状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubStatus")]
+        [Newtonsoft.Json.JsonProperty("SubStatus")]
         public KBShareStatus SubStatus{ get; set; }
 
         /// <summary>
         /// <p>是否允许操作</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
 

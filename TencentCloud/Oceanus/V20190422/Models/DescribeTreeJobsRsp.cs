@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTreeJobsRsp : AbstractModel
+    public class DescribeTreeJobsRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 父节点ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public string ParentId{ get; set; }
 
         /// <summary>
         /// 当前文件夹ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 当前文件夹名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 当前文件夹下的作业集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobSet")]
+        [Newtonsoft.Json.JsonProperty("JobSet")]
         public TreeJobSets[] JobSet{ get; set; }
 
         /// <summary>
         /// 迭代子目录
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public DescribeTreeJobsRsp[] Children{ get; set; }
 
         /// <summary>
         /// 请求ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// attach-000
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageAttach")]
+        [Newtonsoft.Json.JsonProperty("PageAttach")]
         public string PageAttach{ get; set; }
 
         /// <summary>
         /// bool
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasMore")]
+        [Newtonsoft.Json.JsonProperty("HasMore")]
         public bool? HasMore{ get; set; }
 
 

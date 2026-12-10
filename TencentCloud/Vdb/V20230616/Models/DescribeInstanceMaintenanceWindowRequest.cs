@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vdb.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceMaintenanceWindowRequest : AbstractModel
+    public class DescribeInstanceMaintenanceWindowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定查询维护时间窗的具体实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

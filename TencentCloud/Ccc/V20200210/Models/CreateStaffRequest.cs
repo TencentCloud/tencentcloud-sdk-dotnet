@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStaffRequest : AbstractModel
+    public class CreateStaffRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 客服信息，个数不超过 10
         /// </summary>
-        [JsonProperty("Staffs")]
+        [Newtonsoft.Json.JsonProperty("Staffs")]
         public SeatUserInfo[] Staffs{ get; set; }
 
         /// <summary>
         /// 是否发送密码邮件，默认true
         /// </summary>
-        [JsonProperty("SendPassword")]
+        [Newtonsoft.Json.JsonProperty("SendPassword")]
         public bool? SendPassword{ get; set; }
 
 

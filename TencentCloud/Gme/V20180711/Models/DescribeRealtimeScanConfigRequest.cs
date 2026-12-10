@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRealtimeScanConfigRequest : AbstractModel
+    public class DescribeRealtimeScanConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID。
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public ulong? BizId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrilledResourceStatus : AbstractModel
+    public class DrilledResourceStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 演练组关联的演练资源的状态
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public string ResourceStatus{ get; set; }
 
         /// <summary>
         /// 演练组关联演练资源处于某个状态的数量
         /// </summary>
-        [JsonProperty("ResourceCount")]
+        [Newtonsoft.Json.JsonProperty("ResourceCount")]
         public ulong? ResourceCount{ get; set; }
 
 

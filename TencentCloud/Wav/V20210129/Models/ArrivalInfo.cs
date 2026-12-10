@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ArrivalInfo : AbstractModel
+    public class ArrivalInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 线索id
         /// </summary>
-        [JsonProperty("ClueId")]
+        [Newtonsoft.Json.JsonProperty("ClueId")]
         public ulong? ClueId{ get; set; }
 
         /// <summary>
         /// 客户id
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public ulong? CustomerId{ get; set; }
 
         /// <summary>
         /// 客户姓名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 客户的手机号
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 是否首次到店，0否，1是
         /// </summary>
-        [JsonProperty("FirstArrival")]
+        [Newtonsoft.Json.JsonProperty("FirstArrival")]
         public long? FirstArrival{ get; set; }
 
         /// <summary>
         /// 到店时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ArrivalTime")]
+        [Newtonsoft.Json.JsonProperty("ArrivalTime")]
         public ulong? ArrivalTime{ get; set; }
 
         /// <summary>
         /// 发生事件
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
         /// 发生事件名称
         /// </summary>
-        [JsonProperty("EventTypeName")]
+        [Newtonsoft.Json.JsonProperty("EventTypeName")]
         public string EventTypeName{ get; set; }
 
         /// <summary>
         /// 跟进记录
         /// </summary>
-        [JsonProperty("FollowRecord")]
+        [Newtonsoft.Json.JsonProperty("FollowRecord")]
         public string FollowRecord{ get; set; }
 
 

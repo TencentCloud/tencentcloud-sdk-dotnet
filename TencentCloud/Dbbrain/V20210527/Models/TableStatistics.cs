@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableStatistics : AbstractModel
+    public class TableStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>表名。</p>
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>Schema 名。</p>
         /// </summary>
-        [JsonProperty("TableSchema")]
+        [Newtonsoft.Json.JsonProperty("TableSchema")]
         public string TableSchema{ get; set; }
 
         /// <summary>
         /// <p>库名（catalog）。</p>
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// <p>存储引擎。</p>
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// <p>数据空间。</p><p>单位：MB</p>
         /// </summary>
-        [JsonProperty("DataLength")]
+        [Newtonsoft.Json.JsonProperty("DataLength")]
         public float? DataLength{ get; set; }
 
         /// <summary>
         /// <p>索引空间。</p><p>单位：MB</p>
         /// </summary>
-        [JsonProperty("IndexLength")]
+        [Newtonsoft.Json.JsonProperty("IndexLength")]
         public float? IndexLength{ get; set; }
 
         /// <summary>
         /// <p>总分配空间。</p><p>单位：MB</p>
         /// </summary>
-        [JsonProperty("TotalLength")]
+        [Newtonsoft.Json.JsonProperty("TotalLength")]
         public float? TotalLength{ get; set; }
 
         /// <summary>
         /// <p>已用空间。</p><p>单位：MB</p>
         /// </summary>
-        [JsonProperty("UsedLength")]
+        [Newtonsoft.Json.JsonProperty("UsedLength")]
         public float? UsedLength{ get; set; }
 
         /// <summary>
         /// <p>碎片空间。</p><p>单位：MB</p>
         /// </summary>
-        [JsonProperty("DataFree")]
+        [Newtonsoft.Json.JsonProperty("DataFree")]
         public float? DataFree{ get; set; }
 
         /// <summary>
         /// <p>行数。</p>
         /// </summary>
-        [JsonProperty("TableRows")]
+        [Newtonsoft.Json.JsonProperty("TableRows")]
         public long? TableRows{ get; set; }
 
         /// <summary>
         /// <p>碎片率（%）。</p>
         /// </summary>
-        [JsonProperty("FragRatio")]
+        [Newtonsoft.Json.JsonProperty("FragRatio")]
         public float? FragRatio{ get; set; }
 
         /// <summary>
         /// <p>物理文件大小。</p><p>单位：MB</p>
         /// </summary>
-        [JsonProperty("PhysicalFileSize")]
+        [Newtonsoft.Json.JsonProperty("PhysicalFileSize")]
         public float? PhysicalFileSize{ get; set; }
 
 

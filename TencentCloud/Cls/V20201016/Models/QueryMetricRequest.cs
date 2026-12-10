@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryMetricRequest : AbstractModel
+    public class QueryMetricRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询语句，使用PromQL语法	
         /// - 参考 [语法规则](https://cloud.tencent.com/document/product/614/90334) 文档
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// 指标主题ID
         /// - 通过[获取日志主题列表](https://cloud.tencent.com/document/product/614/56454)获取日志主题Id。
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 查询时间，秒级Unix时间戳。为空时代表当前时间戳。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public ulong? Time{ get; set; }
 
 

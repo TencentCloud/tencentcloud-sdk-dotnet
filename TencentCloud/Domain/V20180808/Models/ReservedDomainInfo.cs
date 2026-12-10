@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReservedDomainInfo : AbstractModel
+    public class ReservedDomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 注册时间
         /// </summary>
-        [JsonProperty("RegTime")]
+        [Newtonsoft.Json.JsonProperty("RegTime")]
         public string RegTime{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 续费时间结束
         /// </summary>
-        [JsonProperty("RenewEndTime")]
+        [Newtonsoft.Json.JsonProperty("RenewEndTime")]
         public string RenewEndTime{ get; set; }
 
         /// <summary>
         /// 赎回结束时间
         /// </summary>
-        [JsonProperty("RestoreEndTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreEndTime")]
         public string RestoreEndTime{ get; set; }
 
         /// <summary>
         /// 域名预约结束时间
         /// </summary>
-        [JsonProperty("ReservedEndTime")]
+        [Newtonsoft.Json.JsonProperty("ReservedEndTime")]
         public string ReservedEndTime{ get; set; }
 
 

@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventTask : AbstractModel
+    public class EventTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 事件任务的id	
         /// </summary>
-        [JsonProperty("EventTaskId")]
+        [Newtonsoft.Json.JsonProperty("EventTaskId")]
         public long? EventTaskId{ get; set; }
 
         /// <summary>
         /// 处理人uin
         /// </summary>
-        [JsonProperty("HandleUser")]
+        [Newtonsoft.Json.JsonProperty("HandleUser")]
         public string HandleUser{ get; set; }
 
         /// <summary>
         /// 事件名称	
         /// </summary>
-        [JsonProperty("EventCode")]
+        [Newtonsoft.Json.JsonProperty("EventCode")]
         public string EventCode{ get; set; }
 
         /// <summary>
         /// CVM相关事件的维修id
         /// </summary>
-        [JsonProperty("RepairId")]
+        [Newtonsoft.Json.JsonProperty("RepairId")]
         public string RepairId{ get; set; }
 
         /// <summary>
         /// 事件名称描述	
         /// </summary>
-        [JsonProperty("EventNameDescribe")]
+        [Newtonsoft.Json.JsonProperty("EventNameDescribe")]
         public string EventNameDescribe{ get; set; }
 
         /// <summary>
         /// 事件等级（0-低；1-中；2-高；3-严重）	
         /// </summary>
-        [JsonProperty("EventPriority")]
+        [Newtonsoft.Json.JsonProperty("EventPriority")]
         public long? EventPriority{ get; set; }
 
         /// <summary>
         /// 事件详情	
         /// </summary>
-        [JsonProperty("EventDetail")]
+        [Newtonsoft.Json.JsonProperty("EventDetail")]
         public string EventDetail{ get; set; }
 
         /// <summary>
         /// 影响集群节点	
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// 事件触发时间	
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 事件状态(1-待处理;2-已预约;3-处理中;4-已完成;5-处理中;6-自动处理中;-1-已忽略;-2-已删除)	
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 是否需要授权维修：1-不需要，2-需要
         /// </summary>
-        [JsonProperty("NeedAuthorization")]
+        [Newtonsoft.Json.JsonProperty("NeedAuthorization")]
         public long? NeedAuthorization{ get; set; }
 
         /// <summary>
         /// 该事件涉及到的操作类型（OnlineMigrationForInstance-实例在线迁移,OnlineMaintenanceForInstance-实例在线维修,等）	
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string[] OperationType{ get; set; }
 
         /// <summary>
         /// 完成时间
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// 操作指引
         /// </summary>
-        [JsonProperty("OperationGuide")]
+        [Newtonsoft.Json.JsonProperty("OperationGuide")]
         public string OperationGuide{ get; set; }
 
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

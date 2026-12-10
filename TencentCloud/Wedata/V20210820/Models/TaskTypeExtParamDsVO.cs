@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskTypeExtParamDsVO : AbstractModel
+    public class TaskTypeExtParamDsVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TaskTypeExts的Key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskTypeExtKey")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeExtKey")]
         public string TaskTypeExtKey{ get; set; }
 
         /// <summary>
         /// TaskTypeExts的Value
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskTypeExtValue")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeExtValue")]
         public TaskTypeExtDsVO TaskTypeExtValue{ get; set; }
 
 

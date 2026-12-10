@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstallLogAgentRequest : AbstractModel
+    public class InstallLogAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TKE集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// kubelet根目录
         /// </summary>
-        [JsonProperty("KubeletRootDir")]
+        [Newtonsoft.Json.JsonProperty("KubeletRootDir")]
         public string KubeletRootDir{ get; set; }
 
         /// <summary>
         /// 集群类型 tke/eks，默认tke
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeProxyRequest : AbstractModel
+    public class UpgradeProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// cpu核数
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// 内存
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
         /// <summary>
         /// 数据库代理组节点个数
         /// </summary>
-        [JsonProperty("ProxyCount")]
+        [Newtonsoft.Json.JsonProperty("ProxyCount")]
         public long? ProxyCount{ get; set; }
 
         /// <summary>
         /// 数据库代理组ID（已废弃）
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// 重新负载均衡：auto（自动），manual（手动）
         /// </summary>
-        [JsonProperty("ReloadBalance")]
+        [Newtonsoft.Json.JsonProperty("ReloadBalance")]
         public string ReloadBalance{ get; set; }
 
         /// <summary>
         /// 升级时间 ：no（升级完成时）yes（实例维护时间）
         /// </summary>
-        [JsonProperty("IsInMaintainPeriod")]
+        [Newtonsoft.Json.JsonProperty("IsInMaintainPeriod")]
         public string IsInMaintainPeriod{ get; set; }
 
         /// <summary>
         /// 数据库代理节点信息
         /// </summary>
-        [JsonProperty("ProxyZones")]
+        [Newtonsoft.Json.JsonProperty("ProxyZones")]
         public ProxyZone[] ProxyZones{ get; set; }
 
         /// <summary>
         /// 是否滚动升级
         /// </summary>
-        [JsonProperty("IsRollUpgrade")]
+        [Newtonsoft.Json.JsonProperty("IsRollUpgrade")]
         public string IsRollUpgrade{ get; set; }
 
         /// <summary>
         /// 滚动升级等待时间，单位：秒
         /// </summary>
-        [JsonProperty("RollUpgradeWaitingTime")]
+        [Newtonsoft.Json.JsonProperty("RollUpgradeWaitingTime")]
         public long? RollUpgradeWaitingTime{ get; set; }
 
 

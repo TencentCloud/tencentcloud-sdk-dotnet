@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteApplicationTriggerPersonalRequest : AbstractModel
+    public class DeleteApplicationTriggerPersonalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 触发器名称
         /// </summary>
-        [JsonProperty("TriggerName")]
+        [Newtonsoft.Json.JsonProperty("TriggerName")]
         public string TriggerName{ get; set; }
 
 

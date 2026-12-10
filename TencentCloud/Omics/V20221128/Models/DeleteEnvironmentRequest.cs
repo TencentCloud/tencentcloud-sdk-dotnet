@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteEnvironmentRequest : AbstractModel
+    public class DeleteEnvironmentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID。
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
 

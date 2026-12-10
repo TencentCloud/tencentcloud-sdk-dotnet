@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DevicesBindInfoRule : AbstractModel
+    public class DevicesBindInfoRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 转发域名ID。
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// 转发路径列表。
         /// </summary>
-        [JsonProperty("LocationSet")]
+        [Newtonsoft.Json.JsonProperty("LocationSet")]
         public DevicesBindInfoLocation[] LocationSet{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvokerRecord : AbstractModel
+    public class InvokerRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行器ID。
         /// </summary>
-        [JsonProperty("InvokerId")]
+        [Newtonsoft.Json.JsonProperty("InvokerId")]
         public string InvokerId{ get; set; }
 
         /// <summary>
         /// 执行时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// </summary>
-        [JsonProperty("InvokeTime")]
+        [Newtonsoft.Json.JsonProperty("InvokeTime")]
         public string InvokeTime{ get; set; }
 
         /// <summary>
         /// 执行原因。
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 命令执行ID。
         /// </summary>
-        [JsonProperty("InvocationId")]
+        [Newtonsoft.Json.JsonProperty("InvocationId")]
         public string InvocationId{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - PARTIAL_FAILED：命令部分失败
         /// - PARTIAL_CANCELLED：命令部分取消
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
 

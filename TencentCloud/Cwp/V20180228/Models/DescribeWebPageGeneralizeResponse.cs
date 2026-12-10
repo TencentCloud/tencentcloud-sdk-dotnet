@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWebPageGeneralizeResponse : AbstractModel
+    public class DescribeWebPageGeneralizeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 防护监测 0 未开启 1 已开启 2 异常
         /// </summary>
-        [JsonProperty("ProtectMonitor")]
+        [Newtonsoft.Json.JsonProperty("ProtectMonitor")]
         public ulong? ProtectMonitor{ get; set; }
 
         /// <summary>
         /// 防护目录数
         /// </summary>
-        [JsonProperty("ProtectDirNum")]
+        [Newtonsoft.Json.JsonProperty("ProtectDirNum")]
         public ulong? ProtectDirNum{ get; set; }
 
         /// <summary>
         /// 防护文件数
         /// </summary>
-        [JsonProperty("ProtectFileNum")]
+        [Newtonsoft.Json.JsonProperty("ProtectFileNum")]
         public ulong? ProtectFileNum{ get; set; }
 
         /// <summary>
         /// 篡改文件数
         /// </summary>
-        [JsonProperty("TamperFileNum")]
+        [Newtonsoft.Json.JsonProperty("TamperFileNum")]
         public ulong? TamperFileNum{ get; set; }
 
         /// <summary>
         /// 篡改数
         /// </summary>
-        [JsonProperty("TamperNum")]
+        [Newtonsoft.Json.JsonProperty("TamperNum")]
         public ulong? TamperNum{ get; set; }
 
         /// <summary>
         /// 今日防护数
         /// </summary>
-        [JsonProperty("ProtectToday")]
+        [Newtonsoft.Json.JsonProperty("ProtectToday")]
         public ulong? ProtectToday{ get; set; }
 
         /// <summary>
         /// 防护主机数
         /// </summary>
-        [JsonProperty("ProtectHostNum")]
+        [Newtonsoft.Json.JsonProperty("ProtectHostNum")]
         public ulong? ProtectHostNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

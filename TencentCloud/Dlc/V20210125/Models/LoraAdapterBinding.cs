@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoraAdapterBinding : AbstractModel
+    public class LoraAdapterBinding : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>LoRA 模型版本 UID（ListModelVersions 返回的 VersionUid；该模型须以部署基座为 BaseModelUid）</p>
         /// </summary>
-        [JsonProperty("ModelVersionUid")]
+        [Newtonsoft.Json.JsonProperty("ModelVersionUid")]
         public string ModelVersionUid{ get; set; }
 
 

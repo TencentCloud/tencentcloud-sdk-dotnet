@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RouteRuleVersion : AbstractModel
+    public class RouteRuleVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>版本号</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public long? Version{ get; set; }
 
         /// <summary>
         /// <p>切流时间戳</p><p>单位：毫秒（ms）</p>
         /// </summary>
-        [JsonProperty("CutTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CutTimestamp")]
         public long? CutTimestamp{ get; set; }
 
         /// <summary>
         /// <p>更新时间戳</p><p>单位：毫秒（ms）</p>
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public long? UpdatedAt{ get; set; }
 
         /// <summary>
         /// <p>路由规则列表</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public RouteRule[] Rules{ get; set; }
 
 

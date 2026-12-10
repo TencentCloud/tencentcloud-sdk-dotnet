@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcVideoRedrawTaskInfo : AbstractModel
+    public class AigcVideoRedrawTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用于描述转绘风格。限制50字符。</p>
         /// </summary>
-        [JsonProperty("Style")]
+        [Newtonsoft.Json.JsonProperty("Style")]
         public string Style{ get; set; }
 
 

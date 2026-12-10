@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WedaRole : AbstractModel
+    public class WedaRole : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 角色标识
         /// </summary>
-        [JsonProperty("RoleIdentity")]
+        [Newtonsoft.Json.JsonProperty("RoleIdentity")]
         public string RoleIdentity{ get; set; }
 
         /// <summary>
         /// 角色id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 父角色id
         /// </summary>
-        [JsonProperty("ParentRoleId")]
+        [Newtonsoft.Json.JsonProperty("ParentRoleId")]
         public long? ParentRoleId{ get; set; }
 
         /// <summary>
         /// 子角色id
         /// </summary>
-        [JsonProperty("ChildRoleId")]
+        [Newtonsoft.Json.JsonProperty("ChildRoleId")]
         public long? ChildRoleId{ get; set; }
 
         /// <summary>
         /// 环境标识
         /// </summary>
-        [JsonProperty("EnvIdentity")]
+        [Newtonsoft.Json.JsonProperty("EnvIdentity")]
         public string EnvIdentity{ get; set; }
 
         /// <summary>
         /// 是否已发布
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsReleased")]
+        [Newtonsoft.Json.JsonProperty("IsReleased")]
         public bool? IsReleased{ get; set; }
 
 

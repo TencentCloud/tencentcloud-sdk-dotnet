@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceTypeConfig : AbstractModel
+    public class InstanceTypeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机型族配置信息
         /// </summary>
-        [JsonProperty("InstanceFamilyConfig")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamilyConfig")]
         public InstanceFamilyConfig InstanceFamilyConfig{ get; set; }
 
         /// <summary>
         /// 机型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// CPU核数
         /// </summary>
-        [JsonProperty("Vcpu")]
+        [Newtonsoft.Json.JsonProperty("Vcpu")]
         public long? Vcpu{ get; set; }
 
         /// <summary>
         /// 内存大小
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 主频
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public string Frequency{ get; set; }
 
         /// <summary>
         /// 处理器型号
         /// </summary>
-        [JsonProperty("CpuModelName")]
+        [Newtonsoft.Json.JsonProperty("CpuModelName")]
         public string CpuModelName{ get; set; }
 
         /// <summary>
         /// 机型族类别配置信息
         /// </summary>
-        [JsonProperty("InstanceFamilyTypeConfig")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamilyTypeConfig")]
         public InstanceFamilyTypeConfig InstanceFamilyTypeConfig{ get; set; }
 
         /// <summary>
         /// 机型额外信息 是一个json字符串，如果存在则表示特殊机型，格式如下：{"dataDiskSize":3200,"systemDiskSize":60, "systemDiskSizeShow":"系统盘默认60G","dataDiskSizeShow":"本地NVMe SSD 硬盘3200 GB"}
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
         /// <summary>
         /// GPU卡数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Vgpu")]
+        [Newtonsoft.Json.JsonProperty("Vgpu")]
         public float? Vgpu{ get; set; }
 
         /// <summary>
         /// GPU型号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GpuModelName")]
+        [Newtonsoft.Json.JsonProperty("GpuModelName")]
         public string GpuModelName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowPackageInfo : AbstractModel
+    public class FlowPackageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量包的唯一资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 流量包所属的用户AppId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
@@ -47,73 +45,73 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 100G：最多绑定3个设备
         /// 500G：最多绑定5个设备
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// 流量包状态，0：未生效，1：有效期内，2：已过期
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 购买时间，Unix时间戳格式，单位：秒
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 生效时间，Unix时间戳格式，单位：秒
         /// </summary>
-        [JsonProperty("ActiveTime")]
+        [Newtonsoft.Json.JsonProperty("ActiveTime")]
         public long? ActiveTime{ get; set; }
 
         /// <summary>
         /// 过期时间，Unix时间戳格式，单位：秒
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 流量包绑定的设备ID列表
         /// </summary>
-        [JsonProperty("DeviceList")]
+        [Newtonsoft.Json.JsonProperty("DeviceList")]
         public string[] DeviceList{ get; set; }
 
         /// <summary>
         /// 流量包总容量，单位：MB
         /// </summary>
-        [JsonProperty("CapacitySize")]
+        [Newtonsoft.Json.JsonProperty("CapacitySize")]
         public ulong? CapacitySize{ get; set; }
 
         /// <summary>
         /// 流量包余量，单位：MB
         /// </summary>
-        [JsonProperty("CapacityRemain")]
+        [Newtonsoft.Json.JsonProperty("CapacityRemain")]
         public ulong? CapacityRemain{ get; set; }
 
         /// <summary>
         /// 自动续费标识。true代表自动续费，false代表不自动续费
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public bool? RenewFlag{ get; set; }
 
         /// <summary>
         /// 资源包变更状态，0：未发生变配；1：变配中；2：已变配或已续费
         /// </summary>
-        [JsonProperty("ModifyStatus")]
+        [Newtonsoft.Json.JsonProperty("ModifyStatus")]
         public long? ModifyStatus{ get; set; }
 
         /// <summary>
         /// 流量截断标识。true代表开启流量截断，false代表不开启流量截断
         /// </summary>
-        [JsonProperty("TruncFlag")]
+        [Newtonsoft.Json.JsonProperty("TruncFlag")]
         public bool? TruncFlag{ get; set; }
 
         /// <summary>
         /// 流量包精确余量，单位：MB
         /// </summary>
-        [JsonProperty("CapacityRemainPrecise")]
+        [Newtonsoft.Json.JsonProperty("CapacityRemainPrecise")]
         public ulong? CapacityRemainPrecise{ get; set; }
 
 

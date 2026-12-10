@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDiskBackupsRequest : AbstractModel
+    public class DeleteDiskBackupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待删除的云硬盘备份点ID，可以通过[DescribeDiskBackups](/document/product/362/80278)接口查询。
         /// </summary>
-        [JsonProperty("DiskBackupIds")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupIds")]
         public string[] DiskBackupIds{ get; set; }
 
 

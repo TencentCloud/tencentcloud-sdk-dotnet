@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatisticInfo : AbstractModel
+    public class StatisticInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 统计分析的维度。
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public string Dimension{ get; set; }
 
         /// <summary>
         /// 统计分析的维度下的统计数据详情。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public StatisticDataInfo[] Data{ get; set; }
 
 

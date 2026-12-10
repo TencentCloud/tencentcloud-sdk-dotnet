@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixStatusInfo : AbstractModel
+    public class VulFixStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞id
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// 漏洞修复进度 1-100；
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// 漏洞对应主机修复状态
         /// </summary>
-        [JsonProperty("HostList")]
+        [Newtonsoft.Json.JsonProperty("HostList")]
         public VulFixStatusHostInfo[] HostList{ get; set; }
 
         /// <summary>
         /// 漏洞修复失败主机数量
         /// </summary>
-        [JsonProperty("FailCnt")]
+        [Newtonsoft.Json.JsonProperty("FailCnt")]
         public ulong? FailCnt{ get; set; }
 
         /// <summary>
         /// 修复成功的数量
         /// </summary>
-        [JsonProperty("FixSuccessCnt")]
+        [Newtonsoft.Json.JsonProperty("FixSuccessCnt")]
         public ulong? FixSuccessCnt{ get; set; }
 
         /// <summary>
         /// 修复方式 0组件更新或者安装补丁,1禁用服务
         /// </summary>
-        [JsonProperty("FixMethod")]
+        [Newtonsoft.Json.JsonProperty("FixMethod")]
         public ulong? FixMethod{ get; set; }
 
         /// <summary>
         /// kb的ID
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public ulong? KbId{ get; set; }
 
         /// <summary>
         /// kb号
         /// </summary>
-        [JsonProperty("KbNumber")]
+        [Newtonsoft.Json.JsonProperty("KbNumber")]
         public string KbNumber{ get; set; }
 
         /// <summary>
         /// kb名字
         /// </summary>
-        [JsonProperty("KbName")]
+        [Newtonsoft.Json.JsonProperty("KbName")]
         public string KbName{ get; set; }
 
         /// <summary>
         /// 前置kb列表
         /// </summary>
-        [JsonProperty("PreKbList")]
+        [Newtonsoft.Json.JsonProperty("PreKbList")]
         public string[] PreKbList{ get; set; }
 
 

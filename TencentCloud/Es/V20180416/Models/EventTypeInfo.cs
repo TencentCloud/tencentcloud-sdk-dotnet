@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventTypeInfo : AbstractModel
+    public class EventTypeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>事件类型</p>
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
         /// <p>事件名称</p>
         /// </summary>
-        [JsonProperty("EventTypeName")]
+        [Newtonsoft.Json.JsonProperty("EventTypeName")]
         public string EventTypeName{ get; set; }
 
 

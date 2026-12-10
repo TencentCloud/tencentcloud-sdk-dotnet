@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePluginsRequest : AbstractModel
+    public class UpdatePluginsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 需要安装的插件名列表
         /// </summary>
-        [JsonProperty("InstallPluginList")]
+        [Newtonsoft.Json.JsonProperty("InstallPluginList")]
         public string[] InstallPluginList{ get; set; }
 
         /// <summary>
         /// 需要卸载的插件名列表
         /// </summary>
-        [JsonProperty("RemovePluginList")]
+        [Newtonsoft.Json.JsonProperty("RemovePluginList")]
         public string[] RemovePluginList{ get; set; }
 
         /// <summary>
         /// 是否强制重启，默认值false
         /// </summary>
-        [JsonProperty("ForceRestart")]
+        [Newtonsoft.Json.JsonProperty("ForceRestart")]
         public bool? ForceRestart{ get; set; }
 
         /// <summary>
         /// 是否重新安装，默认值false
         /// </summary>
-        [JsonProperty("ForceUpdate")]
+        [Newtonsoft.Json.JsonProperty("ForceUpdate")]
         public bool? ForceUpdate{ get; set; }
 
         /// <summary>
         /// 0：系统插件
         /// </summary>
-        [JsonProperty("PluginType")]
+        [Newtonsoft.Json.JsonProperty("PluginType")]
         public ulong? PluginType{ get; set; }
 
 

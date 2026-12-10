@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSEmbedSubtitleTemplateForUpdate : AbstractModel
+    public class MPSEmbedSubtitleTemplateForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>字幕压制模板唯一标识</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>字幕压制名称<br>长度限制：64 个字符。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>字幕压制模板描述信息<br>长度限制：256 个字符。</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>字幕压制相关配置</p>
         /// </summary>
-        [JsonProperty("SubtitleEmbedConfig")]
+        [Newtonsoft.Json.JsonProperty("SubtitleEmbedConfig")]
         public MPSSubtitleEmbedConfig SubtitleEmbedConfig{ get; set; }
 
 

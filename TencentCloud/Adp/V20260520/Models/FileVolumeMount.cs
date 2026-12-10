@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileVolumeMount : AbstractModel
+    public class FileVolumeMount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>访问模式：RO=只读，RW=读写；必填。挂载到 /workdir 时只能使用 RW。</p>
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string AccessMode{ get; set; }
 
         /// <summary>
         /// <p>沙箱内的绝对挂载目录；/workdir 最多挂载一条且只能使用 RW。</p>
         /// </summary>
-        [JsonProperty("MountPath")]
+        [Newtonsoft.Json.JsonProperty("MountPath")]
         public string MountPath{ get; set; }
 
         /// <summary>
         /// <p>云盘标识</p>
         /// </summary>
-        [JsonProperty("VolumeId")]
+        [Newtonsoft.Json.JsonProperty("VolumeId")]
         public string VolumeId{ get; set; }
 
         /// <summary>
         /// <p>服务端生成的挂载标识，修改保留，新增可不传</p>
         /// </summary>
-        [JsonProperty("MountId")]
+        [Newtonsoft.Json.JsonProperty("MountId")]
         public string MountId{ get; set; }
 
         /// <summary>
         /// <p>相对云盘 data 根目录的路径；空字符串表示挂载整个 data 根目录。</p>
         /// </summary>
-        [JsonProperty("RelativePath")]
+        [Newtonsoft.Json.JsonProperty("RelativePath")]
         public string RelativePath{ get; set; }
 
         /// <summary>
         /// <p>云盘名称，仅在查询应用配置时由服务端补充，修改时忽略；不可获取时为空且不影响挂载配置</p>
         /// </summary>
-        [JsonProperty("VolumeName")]
+        [Newtonsoft.Json.JsonProperty("VolumeName")]
         public string VolumeName{ get; set; }
 
 

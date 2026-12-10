@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReverseShell : AbstractModel
+    public class ReverseShell : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 云镜UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 主机ID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 主机内网IP
         /// </summary>
-        [JsonProperty("Hostip")]
+        [Newtonsoft.Json.JsonProperty("Hostip")]
         public string Hostip{ get; set; }
 
         /// <summary>
         /// 目标IP
         /// </summary>
-        [JsonProperty("DstIp")]
+        [Newtonsoft.Json.JsonProperty("DstIp")]
         public string DstIp{ get; set; }
 
         /// <summary>
         /// 目标端口
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public ulong? DstPort{ get; set; }
 
         /// <summary>
         /// 进程名
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// 进程路径
         /// </summary>
-        [JsonProperty("FullPath")]
+        [Newtonsoft.Json.JsonProperty("FullPath")]
         public string FullPath{ get; set; }
 
         /// <summary>
         /// 命令详情
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
         /// <summary>
         /// 执行用户
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 执行用户组
         /// </summary>
-        [JsonProperty("UserGroup")]
+        [Newtonsoft.Json.JsonProperty("UserGroup")]
         public string UserGroup{ get; set; }
 
         /// <summary>
         /// 父进程名
         /// </summary>
-        [JsonProperty("ParentProcName")]
+        [Newtonsoft.Json.JsonProperty("ParentProcName")]
         public string ParentProcName{ get; set; }
 
         /// <summary>
         /// 父进程用户
         /// </summary>
-        [JsonProperty("ParentProcUser")]
+        [Newtonsoft.Json.JsonProperty("ParentProcUser")]
         public string ParentProcUser{ get; set; }
 
         /// <summary>
         /// 父进程用户组
         /// </summary>
-        [JsonProperty("ParentProcGroup")]
+        [Newtonsoft.Json.JsonProperty("ParentProcGroup")]
         public string ParentProcGroup{ get; set; }
 
         /// <summary>
         /// 父进程路径
         /// </summary>
-        [JsonProperty("ParentProcPath")]
+        [Newtonsoft.Json.JsonProperty("ParentProcPath")]
         public string ParentProcPath{ get; set; }
 
         /// <summary>
         /// 处理状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 产生时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 主机名
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 进程树
         /// </summary>
-        [JsonProperty("ProcTree")]
+        [Newtonsoft.Json.JsonProperty("ProcTree")]
         public string ProcTree{ get; set; }
 
 

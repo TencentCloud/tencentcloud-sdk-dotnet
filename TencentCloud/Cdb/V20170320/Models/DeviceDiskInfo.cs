@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceDiskInfo : AbstractModel
+    public class DeviceDiskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平均每秒有百分之几的时间用于IO操作
         /// </summary>
-        [JsonProperty("IoRatioPerSec")]
+        [Newtonsoft.Json.JsonProperty("IoRatioPerSec")]
         public long?[] IoRatioPerSec{ get; set; }
 
         /// <summary>
         /// 平均每次设备I/O操作的等待时间*100，单位为毫秒。例如：该值为201，表示平均每次I/O操作等待时间为：201/100=2.1毫秒
         /// </summary>
-        [JsonProperty("IoWaitTime")]
+        [Newtonsoft.Json.JsonProperty("IoWaitTime")]
         public long?[] IoWaitTime{ get; set; }
 
         /// <summary>
         /// 磁盘平均每秒完成的读操作次数总和*100。例如：该值为2002，表示磁盘平均每秒完成读操作为：2002/100=20.2次
         /// </summary>
-        [JsonProperty("Read")]
+        [Newtonsoft.Json.JsonProperty("Read")]
         public long?[] Read{ get; set; }
 
         /// <summary>
         /// 磁盘平均每秒完成的写操作次数总和*100。例如：该值为30001，表示磁盘平均每秒完成写操作为：30001/100=300.01次
         /// </summary>
-        [JsonProperty("Write")]
+        [Newtonsoft.Json.JsonProperty("Write")]
         public long?[] Write{ get; set; }
 
         /// <summary>
         /// 磁盘空间容量，每两个一组，第一个为已使用容量，第二个为磁盘总容量
         /// </summary>
-        [JsonProperty("CapacityRatio")]
+        [Newtonsoft.Json.JsonProperty("CapacityRatio")]
         public long?[] CapacityRatio{ get; set; }
 
 

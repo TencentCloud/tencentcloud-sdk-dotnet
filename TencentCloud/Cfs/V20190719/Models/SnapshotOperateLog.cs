@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotOperateLog : AbstractModel
+    public class SnapshotOperateLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Cfs.V20190719.Models
         /// CreateCfsFileSystem：创建文件系统
         /// UpdateCfsSnapshotAttribute：更新快照
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 操作时间
         /// </summary>
-        [JsonProperty("ActionTime")]
+        [Newtonsoft.Json.JsonProperty("ActionTime")]
         public string ActionTime{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Cfs.V20190719.Models
         /// CreateCfsFileSystem
         /// UpdateCfsSnapshotAttribute
         /// </summary>
-        [JsonProperty("ActionName")]
+        [Newtonsoft.Json.JsonProperty("ActionName")]
         public string ActionName{ get; set; }
 
         /// <summary>
         /// 操作者uin
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 1-任务进行中；2-任务成功；3-任务失败
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public ulong? Result{ get; set; }
 
 

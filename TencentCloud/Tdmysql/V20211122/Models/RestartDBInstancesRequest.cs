@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartDBInstancesRequest : AbstractModel
+    public class RestartDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要重启的实例ID的数组</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>重启时间，不传表示立即重启</p>
         /// </summary>
-        [JsonProperty("RestartTime")]
+        [Newtonsoft.Json.JsonProperty("RestartTime")]
         public string RestartTime{ get; set; }
 
 

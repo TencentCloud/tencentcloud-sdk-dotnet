@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaleZone : AbstractModel
+    public class SaleZone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区英文名
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 可用区数字ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// 可用区中文名
         /// </summary>
-        [JsonProperty("ZoneZh")]
+        [Newtonsoft.Json.JsonProperty("ZoneZh")]
         public string ZoneZh{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// 0:不支持<br>
         /// 1:支持
         /// </summary>
-        [JsonProperty("IsSupportServerless")]
+        [Newtonsoft.Json.JsonProperty("IsSupportServerless")]
         public long? IsSupportServerless{ get; set; }
 
         /// <summary>
@@ -55,31 +53,31 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// 0:不支持<br>
         /// 1:支持
         /// </summary>
-        [JsonProperty("IsSupportNormal")]
+        [Newtonsoft.Json.JsonProperty("IsSupportNormal")]
         public long? IsSupportNormal{ get; set; }
 
         /// <summary>
         /// 物理区
         /// </summary>
-        [JsonProperty("PhysicalZone")]
+        [Newtonsoft.Json.JsonProperty("PhysicalZone")]
         public string PhysicalZone{ get; set; }
 
         /// <summary>
         /// 用户是否有可用区权限
         /// </summary>
-        [JsonProperty("HasPermission")]
+        [Newtonsoft.Json.JsonProperty("HasPermission")]
         public bool? HasPermission{ get; set; }
 
         /// <summary>
         /// 是否为全链路RDMA可用区
         /// </summary>
-        [JsonProperty("IsWholeRdmaZone")]
+        [Newtonsoft.Json.JsonProperty("IsWholeRdmaZone")]
         public string IsWholeRdmaZone{ get; set; }
 
         /// <summary>
         /// 当前可用区是否允许新购集群，1:允许，0:不允许
         /// </summary>
-        [JsonProperty("IsSupportCreateCluster")]
+        [Newtonsoft.Json.JsonProperty("IsSupportCreateCluster")]
         public long? IsSupportCreateCluster{ get; set; }
 
 

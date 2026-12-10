@@ -17,263 +17,261 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceDashboard : AbstractModel
+    public class ResourceDashboard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vpc实例ID，例如：vpc-bq4bzxpj。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网实例ID，例如：subnet-bthucmmy。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 基础网络互通。
         /// </summary>
-        [JsonProperty("Classiclink")]
+        [Newtonsoft.Json.JsonProperty("Classiclink")]
         public ulong? Classiclink{ get; set; }
 
         /// <summary>
         /// 专线网关。
         /// </summary>
-        [JsonProperty("Dcg")]
+        [Newtonsoft.Json.JsonProperty("Dcg")]
         public ulong? Dcg{ get; set; }
 
         /// <summary>
         /// 对等连接。
         /// </summary>
-        [JsonProperty("Pcx")]
+        [Newtonsoft.Json.JsonProperty("Pcx")]
         public ulong? Pcx{ get; set; }
 
         /// <summary>
         /// 统计当前除云服务器 IP、弹性网卡IP和网络探测IP以外的所有已使用的IP总数。云服务器 IP、弹性网卡IP和网络探测IP单独计数。
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public ulong? Ip{ get; set; }
 
         /// <summary>
         /// NAT网关。
         /// </summary>
-        [JsonProperty("Nat")]
+        [Newtonsoft.Json.JsonProperty("Nat")]
         public ulong? Nat{ get; set; }
 
         /// <summary>
         /// VPN网关。
         /// </summary>
-        [JsonProperty("Vpngw")]
+        [Newtonsoft.Json.JsonProperty("Vpngw")]
         public ulong? Vpngw{ get; set; }
 
         /// <summary>
         /// 流日志。
         /// </summary>
-        [JsonProperty("FlowLog")]
+        [Newtonsoft.Json.JsonProperty("FlowLog")]
         public ulong? FlowLog{ get; set; }
 
         /// <summary>
         /// 网络探测。
         /// </summary>
-        [JsonProperty("NetworkDetect")]
+        [Newtonsoft.Json.JsonProperty("NetworkDetect")]
         public ulong? NetworkDetect{ get; set; }
 
         /// <summary>
         /// 网络ACL。
         /// </summary>
-        [JsonProperty("NetworkACL")]
+        [Newtonsoft.Json.JsonProperty("NetworkACL")]
         public ulong? NetworkACL{ get; set; }
 
         /// <summary>
         /// 云主机。
         /// </summary>
-        [JsonProperty("CVM")]
+        [Newtonsoft.Json.JsonProperty("CVM")]
         public ulong? CVM{ get; set; }
 
         /// <summary>
         /// 负载均衡。
         /// </summary>
-        [JsonProperty("LB")]
+        [Newtonsoft.Json.JsonProperty("LB")]
         public ulong? LB{ get; set; }
 
         /// <summary>
         /// 关系型数据库。
         /// </summary>
-        [JsonProperty("CDB")]
+        [Newtonsoft.Json.JsonProperty("CDB")]
         public ulong? CDB{ get; set; }
 
         /// <summary>
         /// 云数据库 TencentDB for Memcached。
         /// </summary>
-        [JsonProperty("Cmem")]
+        [Newtonsoft.Json.JsonProperty("Cmem")]
         public ulong? Cmem{ get; set; }
 
         /// <summary>
         /// 时序数据库。
         /// </summary>
-        [JsonProperty("CTSDB")]
+        [Newtonsoft.Json.JsonProperty("CTSDB")]
         public ulong? CTSDB{ get; set; }
 
         /// <summary>
         /// 数据库 TencentDB for MariaDB（TDSQL）。
         /// </summary>
-        [JsonProperty("MariaDB")]
+        [Newtonsoft.Json.JsonProperty("MariaDB")]
         public ulong? MariaDB{ get; set; }
 
         /// <summary>
         /// 数据库 TencentDB for SQL Server。
         /// </summary>
-        [JsonProperty("SQLServer")]
+        [Newtonsoft.Json.JsonProperty("SQLServer")]
         public ulong? SQLServer{ get; set; }
 
         /// <summary>
         /// 云数据库 TencentDB for PostgreSQL。
         /// </summary>
-        [JsonProperty("Postgres")]
+        [Newtonsoft.Json.JsonProperty("Postgres")]
         public ulong? Postgres{ get; set; }
 
         /// <summary>
         /// 网络附加存储。
         /// </summary>
-        [JsonProperty("NAS")]
+        [Newtonsoft.Json.JsonProperty("NAS")]
         public ulong? NAS{ get; set; }
 
         /// <summary>
         /// Snova云数据仓库。
         /// </summary>
-        [JsonProperty("Greenplumn")]
+        [Newtonsoft.Json.JsonProperty("Greenplumn")]
         public ulong? Greenplumn{ get; set; }
 
         /// <summary>
         /// 消息队列 CKAFKA。
         /// </summary>
-        [JsonProperty("Ckafka")]
+        [Newtonsoft.Json.JsonProperty("Ckafka")]
         public ulong? Ckafka{ get; set; }
 
         /// <summary>
         /// Grocery。
         /// </summary>
-        [JsonProperty("Grocery")]
+        [Newtonsoft.Json.JsonProperty("Grocery")]
         public ulong? Grocery{ get; set; }
 
         /// <summary>
         /// 数据加密服务。
         /// </summary>
-        [JsonProperty("HSM")]
+        [Newtonsoft.Json.JsonProperty("HSM")]
         public ulong? HSM{ get; set; }
 
         /// <summary>
         /// 游戏存储 Tcaplus。
         /// </summary>
-        [JsonProperty("Tcaplus")]
+        [Newtonsoft.Json.JsonProperty("Tcaplus")]
         public ulong? Tcaplus{ get; set; }
 
         /// <summary>
         /// Cnas。
         /// </summary>
-        [JsonProperty("Cnas")]
+        [Newtonsoft.Json.JsonProperty("Cnas")]
         public ulong? Cnas{ get; set; }
 
         /// <summary>
         /// HTAP 数据库 TiDB。
         /// </summary>
-        [JsonProperty("TiDB")]
+        [Newtonsoft.Json.JsonProperty("TiDB")]
         public ulong? TiDB{ get; set; }
 
         /// <summary>
         /// EMR 集群。
         /// </summary>
-        [JsonProperty("Emr")]
+        [Newtonsoft.Json.JsonProperty("Emr")]
         public ulong? Emr{ get; set; }
 
         /// <summary>
         /// SEAL。
         /// </summary>
-        [JsonProperty("SEAL")]
+        [Newtonsoft.Json.JsonProperty("SEAL")]
         public ulong? SEAL{ get; set; }
 
         /// <summary>
         /// 文件存储 CFS。
         /// </summary>
-        [JsonProperty("CFS")]
+        [Newtonsoft.Json.JsonProperty("CFS")]
         public ulong? CFS{ get; set; }
 
         /// <summary>
         /// Oracle。
         /// </summary>
-        [JsonProperty("Oracle")]
+        [Newtonsoft.Json.JsonProperty("Oracle")]
         public ulong? Oracle{ get; set; }
 
         /// <summary>
         /// ElasticSearch服务。
         /// </summary>
-        [JsonProperty("ElasticSearch")]
+        [Newtonsoft.Json.JsonProperty("ElasticSearch")]
         public ulong? ElasticSearch{ get; set; }
 
         /// <summary>
         /// 区块链服务。
         /// </summary>
-        [JsonProperty("TBaaS")]
+        [Newtonsoft.Json.JsonProperty("TBaaS")]
         public ulong? TBaaS{ get; set; }
 
         /// <summary>
         /// Itop。
         /// </summary>
-        [JsonProperty("Itop")]
+        [Newtonsoft.Json.JsonProperty("Itop")]
         public ulong? Itop{ get; set; }
 
         /// <summary>
         /// 云数据库审计。
         /// </summary>
-        [JsonProperty("DBAudit")]
+        [Newtonsoft.Json.JsonProperty("DBAudit")]
         public ulong? DBAudit{ get; set; }
 
         /// <summary>
         /// 企业级云数据库 CynosDB for Postgres。
         /// </summary>
-        [JsonProperty("CynosDBPostgres")]
+        [Newtonsoft.Json.JsonProperty("CynosDBPostgres")]
         public ulong? CynosDBPostgres{ get; set; }
 
         /// <summary>
         /// 数据库 TencentDB for Redis。
         /// </summary>
-        [JsonProperty("Redis")]
+        [Newtonsoft.Json.JsonProperty("Redis")]
         public ulong? Redis{ get; set; }
 
         /// <summary>
         /// 数据库 TencentDB for MongoDB。
         /// </summary>
-        [JsonProperty("MongoDB")]
+        [Newtonsoft.Json.JsonProperty("MongoDB")]
         public ulong? MongoDB{ get; set; }
 
         /// <summary>
         /// 分布式数据库 TencentDB for TDSQL。
         /// </summary>
-        [JsonProperty("DCDB")]
+        [Newtonsoft.Json.JsonProperty("DCDB")]
         public ulong? DCDB{ get; set; }
 
         /// <summary>
         /// 企业级云数据库 CynosDB for MySQL。
         /// </summary>
-        [JsonProperty("CynosDBMySQL")]
+        [Newtonsoft.Json.JsonProperty("CynosDBMySQL")]
         public ulong? CynosDBMySQL{ get; set; }
 
         /// <summary>
         /// 子网。
         /// </summary>
-        [JsonProperty("Subnet")]
+        [Newtonsoft.Json.JsonProperty("Subnet")]
         public ulong? Subnet{ get; set; }
 
         /// <summary>
         /// 路由表。
         /// </summary>
-        [JsonProperty("RouteTable")]
+        [Newtonsoft.Json.JsonProperty("RouteTable")]
         public ulong? RouteTable{ get; set; }
 
 

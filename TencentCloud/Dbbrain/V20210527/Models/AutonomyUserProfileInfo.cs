@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutonomyUserProfileInfo : AbstractModel
+    public class AutonomyUserProfileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,31 +28,31 @@ namespace TencentCloud.Dbbrain.V20210527.Models
         /// true - 开启
         /// false - 关闭
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 用户Uin。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 内存上限。
         /// </summary>
-        [JsonProperty("MemoryUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("MemoryUpperLimit")]
         public long? MemoryUpperLimit{ get; set; }
 
         /// <summary>
         /// 指标阈值规则。
         /// </summary>
-        [JsonProperty("ThresholdRule")]
+        [Newtonsoft.Json.JsonProperty("ThresholdRule")]
         public MetricThreshold ThresholdRule{ get; set; }
 
         /// <summary>
         /// 自治功能类型。
         /// </summary>
-        [JsonProperty("EnabledItems")]
+        [Newtonsoft.Json.JsonProperty("EnabledItems")]
         public string[] EnabledItems{ get; set; }
 
 

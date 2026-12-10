@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CfsConfig : AbstractModel
+    public class CfsConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统信息列表
         /// </summary>
-        [JsonProperty("CfsInsList")]
+        [Newtonsoft.Json.JsonProperty("CfsInsList")]
         public CfsInsInfo[] CfsInsList{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmIncidentNodesRequest : AbstractModel
+    public class DescribeAlarmIncidentNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 告警vid
         /// </summary>
-        [JsonProperty("AlarmVid")]
+        [Newtonsoft.Json.JsonProperty("AlarmVid")]
         public string AlarmVid{ get; set; }
 
         /// <summary>
         /// 告警时间
         /// </summary>
-        [JsonProperty("AlarmTime")]
+        [Newtonsoft.Json.JsonProperty("AlarmTime")]
         public long? AlarmTime{ get; set; }
 
         /// <summary>
         /// 告警来源表ID
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public long? TableId{ get; set; }
 
 

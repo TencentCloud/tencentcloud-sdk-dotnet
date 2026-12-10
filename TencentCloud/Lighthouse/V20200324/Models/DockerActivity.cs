@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DockerActivity : AbstractModel
+    public class DockerActivity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 活动ID。
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public string ActivityId{ get; set; }
 
         /// <summary>
         /// 活动名称。
         /// </summary>
-        [JsonProperty("ActivityName")]
+        [Newtonsoft.Json.JsonProperty("ActivityName")]
         public string ActivityName{ get; set; }
 
         /// <summary>
@@ -43,31 +41,31 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>SUCCESS：表示活动执行成功</li>
         /// <li>FAILED：表示活动执行失败</li>
         /// </summary>
-        [JsonProperty("ActivityState")]
+        [Newtonsoft.Json.JsonProperty("ActivityState")]
         public string ActivityState{ get; set; }
 
         /// <summary>
         /// 活动执行的命令输出，以base64编码。
         /// </summary>
-        [JsonProperty("ActivityCommandOutput")]
+        [Newtonsoft.Json.JsonProperty("ActivityCommandOutput")]
         public string ActivityCommandOutput{ get; set; }
 
         /// <summary>
         /// 容器ID列表。
         /// </summary>
-        [JsonProperty("ContainerIds")]
+        [Newtonsoft.Json.JsonProperty("ContainerIds")]
         public string[] ContainerIds{ get; set; }
 
         /// <summary>
         /// 创建时间。按照 ISO8601 标准表示，并且使用 UTC 时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 结束时间。按照 ISO8601 标准表示，并且使用 UTC 时间。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

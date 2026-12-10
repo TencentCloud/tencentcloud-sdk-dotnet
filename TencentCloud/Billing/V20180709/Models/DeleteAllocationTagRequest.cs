@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAllocationTagRequest : AbstractModel
+    public class DeleteAllocationTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户分账标签键
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string[] TagKey{ get; set; }
 
 

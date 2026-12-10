@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetNotifyUrlRequest : AbstractModel
+    public class SetNotifyUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警通知回调url</p>
         /// </summary>
-        [JsonProperty("NotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("NotifyUrl")]
         public string NotifyUrl{ get; set; }
 
         /// <summary>
         /// <p>告警通知回调key</p>
         /// </summary>
-        [JsonProperty("CallbackKey")]
+        [Newtonsoft.Json.JsonProperty("CallbackKey")]
         public string CallbackKey{ get; set; }
 
         /// <summary>
         /// <p>流量包的告警阈值，设置阈值时则Url和Key不能为空</p><p>单位：%</p>
         /// </summary>
-        [JsonProperty("AlarmValue")]
+        [Newtonsoft.Json.JsonProperty("AlarmValue")]
         public long? AlarmValue{ get; set; }
 
 

@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrganizationResponse : AbstractModel
+    public class DescribeOrganizationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业组织ID。</p>
         /// </summary>
-        [JsonProperty("OrgId")]
+        [Newtonsoft.Json.JsonProperty("OrgId")]
         public long? OrgId{ get; set; }
 
         /// <summary>
         /// <p>创建者UIN。</p>
         /// </summary>
-        [JsonProperty("HostUin")]
+        [Newtonsoft.Json.JsonProperty("HostUin")]
         public long? HostUin{ get; set; }
 
         /// <summary>
         /// <p>创建者昵称。</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>企业组织类型。</p>
         /// </summary>
-        [JsonProperty("OrgType")]
+        [Newtonsoft.Json.JsonProperty("OrgType")]
         public long? OrgType{ get; set; }
 
         /// <summary>
         /// <p>是否组织管理员。是：true ，否：false</p>
         /// </summary>
-        [JsonProperty("IsManager")]
+        [Newtonsoft.Json.JsonProperty("IsManager")]
         public bool? IsManager{ get; set; }
 
         /// <summary>
         /// <p>策略类型。财务管理：Financial</p>
         /// </summary>
-        [JsonProperty("OrgPolicyType")]
+        [Newtonsoft.Json.JsonProperty("OrgPolicyType")]
         public string OrgPolicyType{ get; set; }
 
         /// <summary>
         /// <p>策略名。</p>
         /// </summary>
-        [JsonProperty("OrgPolicyName")]
+        [Newtonsoft.Json.JsonProperty("OrgPolicyName")]
         public string OrgPolicyName{ get; set; }
 
         /// <summary>
         /// <p>成员财务权限列表。</p>
         /// </summary>
-        [JsonProperty("OrgPermission")]
+        [Newtonsoft.Json.JsonProperty("OrgPermission")]
         public OrgPermission[] OrgPermission{ get; set; }
 
         /// <summary>
         /// <p>组织根节点ID。</p>
         /// </summary>
-        [JsonProperty("RootNodeId")]
+        [Newtonsoft.Json.JsonProperty("RootNodeId")]
         public long? RootNodeId{ get; set; }
 
         /// <summary>
         /// <p>组织创建时间。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>成员加入时间。</p>
         /// </summary>
-        [JsonProperty("JoinTime")]
+        [Newtonsoft.Json.JsonProperty("JoinTime")]
         public string JoinTime{ get; set; }
 
         /// <summary>
         /// <p>成员是否允许退出。允许：Allow，不允许：Denied</p>
         /// </summary>
-        [JsonProperty("IsAllowQuit")]
+        [Newtonsoft.Json.JsonProperty("IsAllowQuit")]
         public string IsAllowQuit{ get; set; }
 
         /// <summary>
         /// <p>代付者Uin。</p>
         /// </summary>
-        [JsonProperty("PayUin")]
+        [Newtonsoft.Json.JsonProperty("PayUin")]
         public string PayUin{ get; set; }
 
         /// <summary>
         /// <p>代付者名称。</p>
         /// </summary>
-        [JsonProperty("PayName")]
+        [Newtonsoft.Json.JsonProperty("PayName")]
         public string PayName{ get; set; }
 
         /// <summary>
         /// <p>是否可信服务管理员。是：true，否：false</p>
         /// </summary>
-        [JsonProperty("IsAssignManager")]
+        [Newtonsoft.Json.JsonProperty("IsAssignManager")]
         public bool? IsAssignManager{ get; set; }
 
         /// <summary>
         /// <p>是否实名主体管理员。是：true，否：false</p>
         /// </summary>
-        [JsonProperty("IsAuthManager")]
+        [Newtonsoft.Json.JsonProperty("IsAuthManager")]
         public bool? IsAuthManager{ get; set; }
 
         /// <summary>
         /// <p>创建/邀请成员时可设置的财务权限列表</p>
         /// </summary>
-        [JsonProperty("MemberPermissionOptions")]
+        [Newtonsoft.Json.JsonProperty("MemberPermissionOptions")]
         public MemberPermissionOption[] MemberPermissionOptions{ get; set; }
 
         /// <summary>
         /// <p>创建/邀请成员时的默认付费方式。</p><p>枚举值：</p><ul><li>SelfPay： 自付</li><li>BehalfPay： 代付</li></ul>
         /// </summary>
-        [JsonProperty("DefaultPayType")]
+        [Newtonsoft.Json.JsonProperty("DefaultPayType")]
         public string DefaultPayType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

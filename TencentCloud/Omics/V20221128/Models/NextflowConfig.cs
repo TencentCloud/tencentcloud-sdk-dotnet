@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NextflowConfig : AbstractModel
+    public class NextflowConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作流任务并发数
         /// </summary>
-        [JsonProperty("ExecutorQueueSize")]
+        [Newtonsoft.Json.JsonProperty("ExecutorQueueSize")]
         public ulong? ExecutorQueueSize{ get; set; }
 
 

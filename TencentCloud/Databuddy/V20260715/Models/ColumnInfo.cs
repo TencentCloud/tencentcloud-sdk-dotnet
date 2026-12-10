@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ColumnInfo : AbstractModel
+    public class ColumnInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 字段类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 字段描述
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 字段设置
         /// </summary>
-        [JsonProperty("FieldSetting")]
+        [Newtonsoft.Json.JsonProperty("FieldSetting")]
         public string FieldSetting{ get; set; }
 
         /// <summary>
         /// 是否为主键
         /// </summary>
-        [JsonProperty("IsPrimaryKey")]
+        [Newtonsoft.Json.JsonProperty("IsPrimaryKey")]
         public bool? IsPrimaryKey{ get; set; }
 
         /// <summary>
         /// 字段策略
         /// </summary>
-        [JsonProperty("DataMaskStrategyInfo")]
+        [Newtonsoft.Json.JsonProperty("DataMaskStrategyInfo")]
         public DataMaskStrategyInfo DataMaskStrategyInfo{ get; set; }
 
         /// <summary>
         /// 字段级标签列表，仅当请求中FetchOption.FetchTags=true时返回，默认不返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public CommonTagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 字段关联的字典维度信息，仅当请求中FetchOption.FetchDictDimensions=true时返回，默认不返回；若该字段未关联任何字典维度则为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DictDimension")]
+        [Newtonsoft.Json.JsonProperty("DictDimension")]
         public DictDimensionInfo DictDimension{ get; set; }
 
 

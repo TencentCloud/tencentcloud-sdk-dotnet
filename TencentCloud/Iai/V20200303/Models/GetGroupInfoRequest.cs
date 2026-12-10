@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetGroupInfoRequest : AbstractModel
+    public class GetGroupInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人员库 ID，取值为创建人员库接口中的GroupId。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

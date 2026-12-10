@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConflictItem : AbstractModel
+    public class ConflictItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 冲突资源的ID。已废弃
         /// </summary>
-        [JsonProperty("ConfilctId")]
+        [Newtonsoft.Json.JsonProperty("ConfilctId")]
         [System.Obsolete]
         public string ConfilctId{ get; set; }
 
         /// <summary>
         /// 冲突目的资源
         /// </summary>
-        [JsonProperty("DestinationItem")]
+        [Newtonsoft.Json.JsonProperty("DestinationItem")]
         public string DestinationItem{ get; set; }
 
         /// <summary>
         /// 冲突资源的ID
         /// </summary>
-        [JsonProperty("ConflictId")]
+        [Newtonsoft.Json.JsonProperty("ConflictId")]
         public string ConflictId{ get; set; }
 
 

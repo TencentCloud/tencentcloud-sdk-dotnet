@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccessWhiteListRuleRequest : AbstractModel
+    public class CreateAccessWhiteListRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ip 10.10.10.1或者网段10.10.10.0/24，最小长度4字节，最大长度40字节。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 备注信息，最小长度0字符，最大长度40字符。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

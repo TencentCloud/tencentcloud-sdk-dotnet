@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAssetSortingReportRetryTaskRequest : AbstractModel
+    public class CreateAssetSortingReportRetryTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("ReportTaskId")]
+        [Newtonsoft.Json.JsonProperty("ReportTaskId")]
         public ulong? ReportTaskId{ get; set; }
 
         /// <summary>
         /// dspa实例id
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
 

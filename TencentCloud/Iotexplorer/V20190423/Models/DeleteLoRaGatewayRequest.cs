@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLoRaGatewayRequest : AbstractModel
+    public class DeleteLoRaGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// LoRa 网关 Id
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
 

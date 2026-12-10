@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudRecordingRequest : AbstractModel
+    public class DeleteCloudRecordingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录制任务的唯一Id，在启动录制成功后会返回。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

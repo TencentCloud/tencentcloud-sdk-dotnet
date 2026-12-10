@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsyncWorkflowMessage : AbstractModel
+    public class AsyncWorkflowMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内容数组，包含多个内容对象
         /// </summary>
-        [JsonProperty("Contents")]
+        [Newtonsoft.Json.JsonProperty("Contents")]
         public Content[] Contents{ get; set; }
 
 

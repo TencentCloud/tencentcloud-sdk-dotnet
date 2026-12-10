@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalConnectCondition : AbstractModel
+    public class AbnormalConnectCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SYN占比阈值（百分比）， 0为不检查。 同一连接中，SYN 包占比超过配置占比时，将被视为异常连接处置。</p><p>取值范围：[0, 100]</p>
         /// </summary>
-        [JsonProperty("SynRatioThreshold")]
+        [Newtonsoft.Json.JsonProperty("SynRatioThreshold")]
         public ulong? SynRatioThreshold{ get; set; }
 
         /// <summary>
         /// <p>SYN占比阈值（百分比）， 0为不检查。 同一连接中，SYN 包占比超过配置占比时，将被视为异常连接处置。</p><p>取值范围：[0, 65535]</p>
         /// </summary>
-        [JsonProperty("SynCountThreshold")]
+        [Newtonsoft.Json.JsonProperty("SynCountThreshold")]
         public ulong? SynCountThreshold{ get; set; }
 
         /// <summary>
         /// <p>连接超时（秒），0为不检查。 连接超过配置时间内未收到数据时，将被视为异常连接处置。</p><p>取值范围：[0, 65535]</p>
         /// </summary>
-        [JsonProperty("ConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnectTimeout")]
         public ulong? ConnectTimeout{ get; set; }
 
         /// <summary>
         /// <p>是否开启空连接防护。 同一客户端对应了较大数量的空连接时，将被视为异常连接处置。</p><p>枚举值：</p><ul><li>on： 开启</li><li>off： 关闭</li></ul>
         /// </summary>
-        [JsonProperty("EmptyConnection")]
+        [Newtonsoft.Json.JsonProperty("EmptyConnection")]
         public string EmptyConnection{ get; set; }
 
 

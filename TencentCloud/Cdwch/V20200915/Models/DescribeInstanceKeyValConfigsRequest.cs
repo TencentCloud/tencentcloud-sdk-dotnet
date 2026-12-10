@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceKeyValConfigsRequest : AbstractModel
+    public class DescribeInstanceKeyValConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 搜索的配置项名称
         /// </summary>
-        [JsonProperty("SearchConfigName")]
+        [Newtonsoft.Json.JsonProperty("SearchConfigName")]
         public string SearchConfigName{ get; set; }
 
 

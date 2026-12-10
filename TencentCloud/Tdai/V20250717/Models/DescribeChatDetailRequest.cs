@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeChatDetailRequest : AbstractModel
+    public class DescribeChatDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 智能体ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 会话Id
         /// </summary>
-        [JsonProperty("ChatId")]
+        [Newtonsoft.Json.JsonProperty("ChatId")]
         public string ChatId{ get; set; }
 
         /// <summary>
         /// 流ID
         /// </summary>
-        [JsonProperty("StreamingId")]
+        [Newtonsoft.Json.JsonProperty("StreamingId")]
         public string StreamingId{ get; set; }
 
         /// <summary>
         /// 开始拉取的流式TokenID。0表示从该流最早的TokenID开始获取
         /// </summary>
-        [JsonProperty("BeginStreamingTokenId")]
+        [Newtonsoft.Json.JsonProperty("BeginStreamingTokenId")]
         public long? BeginStreamingTokenId{ get; set; }
 
         /// <summary>
         /// 单次获取的token数量，默认2000
         /// </summary>
-        [JsonProperty("TokenLimit")]
+        [Newtonsoft.Json.JsonProperty("TokenLimit")]
         public long? TokenLimit{ get; set; }
 
 

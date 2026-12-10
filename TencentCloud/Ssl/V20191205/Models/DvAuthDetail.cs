@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DvAuthDetail : AbstractModel
+    public class DvAuthDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书域名验证记录Key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DvAuthKey")]
+        [Newtonsoft.Json.JsonProperty("DvAuthKey")]
         public string DvAuthKey{ get; set; }
 
         /// <summary>
         /// 证书域名验证记录值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DvAuthValue")]
+        [Newtonsoft.Json.JsonProperty("DvAuthValue")]
         public string DvAuthValue{ get; set; }
 
         /// <summary>
         /// 证书域名验证域名值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DvAuthDomain")]
+        [Newtonsoft.Json.JsonProperty("DvAuthDomain")]
         public string DvAuthDomain{ get; set; }
 
         /// <summary>
         /// 证书域名验证文件路径， 仅FILE、FILE_PROXY使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DvAuthPath")]
+        [Newtonsoft.Json.JsonProperty("DvAuthPath")]
         public string DvAuthPath{ get; set; }
 
         /// <summary>
         /// 证书域名验证子域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DvAuthKeySubDomain")]
+        [Newtonsoft.Json.JsonProperty("DvAuthKeySubDomain")]
         public string DvAuthKeySubDomain{ get; set; }
 
         /// <summary>
         /// 证书域名验证信息， 存在多个域名验证使用本字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DvAuths")]
+        [Newtonsoft.Json.JsonProperty("DvAuths")]
         public DvAuths[] DvAuths{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DropDBInstanceParamTplRequest : AbstractModel
+    public class DropDBInstanceParamTplRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数模板 ID。请通过接口 [DescribeDBInstanceParamTpl](https://cloud.tencent.com/document/product/240/109155) 获取模板 ID。
         /// </summary>
-        [JsonProperty("TplId")]
+        [Newtonsoft.Json.JsonProperty("TplId")]
         public string TplId{ get; set; }
 
 

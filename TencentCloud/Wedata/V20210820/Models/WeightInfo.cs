@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WeightInfo : AbstractModel
+    public class WeightInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权重
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// 维度类型 1：准确性，2：唯一性，3：完整性，4：一致性，5：及时性，6：有效性
         /// </summary>
-        [JsonProperty("QualityDim")]
+        [Newtonsoft.Json.JsonProperty("QualityDim")]
         public long? QualityDim{ get; set; }
 
 

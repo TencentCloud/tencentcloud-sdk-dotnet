@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneVoiceRequest : AbstractModel
+    public class CloneVoiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>克隆音频base64编码</p>
         /// </summary>
-        [JsonProperty("AudioData")]
+        [Newtonsoft.Json.JsonProperty("AudioData")]
         public string AudioData{ get; set; }
 
         /// <summary>
         /// <p>克隆音频Url，AudioData为空时有效</p>
         /// </summary>
-        [JsonProperty("AudioUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioUrl")]
         public string AudioUrl{ get; set; }
 
         /// <summary>
         /// <p>克隆音频语言，默认中文。 当前支持语言同语音合成TextLang</p>
         /// </summary>
-        [JsonProperty("AudioLang")]
+        [Newtonsoft.Json.JsonProperty("AudioLang")]
         public string AudioLang{ get; set; }
 
         /// <summary>
         /// <p>音色属性。音色查询和匹配使用</p>
         /// </summary>
-        [JsonProperty("VoiceProfile")]
+        [Newtonsoft.Json.JsonProperty("VoiceProfile")]
         public VoiceProfile VoiceProfile{ get; set; }
 
         /// <summary>
         /// <p>试听文本</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>试听文本语言，不填默认自动检测。当前支持语言同语音合成</p>
         /// </summary>
-        [JsonProperty("TextLang")]
+        [Newtonsoft.Json.JsonProperty("TextLang")]
         public string TextLang{ get; set; }
 
         /// <summary>
         /// <p>输出相关参数，可以指定输出音频形式等。默认输出音频base64。</p>
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public SyncDubbingOutputOption Output{ get; set; }
 
         /// <summary>
         /// <p>扩展参数，json字符串</p>
         /// </summary>
-        [JsonProperty("ExtParam")]
+        [Newtonsoft.Json.JsonProperty("ExtParam")]
         public string ExtParam{ get; set; }
 
 

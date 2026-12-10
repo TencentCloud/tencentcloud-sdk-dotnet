@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDMSPartitionsRequest : AbstractModel
+    public class DescribeDMSPartitionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 表名称
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// schema名称
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 单个分区名称，精准匹配
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
         /// 多个分区名称，精准匹配
         /// </summary>
-        [JsonProperty("PartitionNames")]
+        [Newtonsoft.Json.JsonProperty("PartitionNames")]
         public string[] PartitionNames{ get; set; }
 
         /// <summary>
         /// 多个分区字段的匹配，模糊匹配
         /// </summary>
-        [JsonProperty("PartValues")]
+        [Newtonsoft.Json.JsonProperty("PartValues")]
         public string[] PartValues{ get; set; }
 
         /// <summary>
         /// 过滤SQL
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
         /// <summary>
         /// 最大分区数量
         /// </summary>
-        [JsonProperty("MaxParts")]
+        [Newtonsoft.Json.JsonProperty("MaxParts")]
         public long? MaxParts{ get; set; }
 
         /// <summary>
         /// 翻页跳过数量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 页面数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 表达式
         /// </summary>
-        [JsonProperty("Expression")]
+        [Newtonsoft.Json.JsonProperty("Expression")]
         public string Expression{ get; set; }
 
         /// <summary>
         /// 数据源连接名
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
 

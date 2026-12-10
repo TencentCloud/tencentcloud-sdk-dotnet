@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeQuestionMarkAgentJobRequest : AbstractModel
+    public class DescribeQuestionMarkAgentJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务唯一ID。由服务端生成。</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

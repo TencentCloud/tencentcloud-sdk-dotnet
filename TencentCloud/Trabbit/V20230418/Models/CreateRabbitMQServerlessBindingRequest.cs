@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRabbitMQServerlessBindingRequest : AbstractModel
+    public class CreateRabbitMQServerlessBindingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例Id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Vhost参数</p>
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// <p>源exchange</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>目标类型,取值queue或exchange</p>
         /// </summary>
-        [JsonProperty("DestinationType")]
+        [Newtonsoft.Json.JsonProperty("DestinationType")]
         public string DestinationType{ get; set; }
 
         /// <summary>
         /// <p>目标队列或者交换机</p>
         /// </summary>
-        [JsonProperty("Destination")]
+        [Newtonsoft.Json.JsonProperty("Destination")]
         public string Destination{ get; set; }
 
         /// <summary>
         /// <p>绑定key</p>
         /// </summary>
-        [JsonProperty("RoutingKey")]
+        [Newtonsoft.Json.JsonProperty("RoutingKey")]
         public string RoutingKey{ get; set; }
 
         /// <summary>
         /// <p>创建 Header 类型 Exchange 的 Binding 时，可以传入参数。其它类型 Exchange 无需传入</p>
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public RabbitMQServerlessKeyValuePair[] Arguments{ get; set; }
 
 

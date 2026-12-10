@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWatermarkResponse : AbstractModel
+    public class GetWatermarkResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 老师视频区域的水印参数配置
         /// </summary>
-        [JsonProperty("TeacherLogo")]
+        [Newtonsoft.Json.JsonProperty("TeacherLogo")]
         public WatermarkConfig TeacherLogo{ get; set; }
 
         /// <summary>
         /// 白板区域的水印参数配置
         /// </summary>
-        [JsonProperty("BoardLogo")]
+        [Newtonsoft.Json.JsonProperty("BoardLogo")]
         public WatermarkConfig BoardLogo{ get; set; }
 
         /// <summary>
         /// 背景图片配置
         /// </summary>
-        [JsonProperty("BackgroundPicture")]
+        [Newtonsoft.Json.JsonProperty("BackgroundPicture")]
         public BackgroundPictureConfig BackgroundPicture{ get; set; }
 
         /// <summary>
         /// 文字水印配置
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public TextMarkConfig Text{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

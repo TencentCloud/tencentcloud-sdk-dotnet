@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMovingWorkOrderRequest : AbstractModel
+    public class CreateMovingWorkOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机房id
         /// </summary>
-        [JsonProperty("IdcId")]
+        [Newtonsoft.Json.JsonProperty("IdcId")]
         public ulong? IdcId{ get; set; }
 
         /// <summary>
         /// 设备类型，server, netDevice
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 上架后是否开电
         /// </summary>
-        [JsonProperty("WithPowerOn")]
+        [Newtonsoft.Json.JsonProperty("WithPowerOn")]
         public bool? WithPowerOn{ get; set; }
 
         /// <summary>
         /// 设备搬迁信息列表
         /// </summary>
-        [JsonProperty("DeviceMovingList")]
+        [Newtonsoft.Json.JsonProperty("DeviceMovingList")]
         public DeviceRackOn[] DeviceMovingList{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

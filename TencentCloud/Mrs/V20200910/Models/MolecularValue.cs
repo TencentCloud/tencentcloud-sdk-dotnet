@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MolecularValue : AbstractModel
+    public class MolecularValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 外显子
         /// </summary>
-        [JsonProperty("Exon")]
+        [Newtonsoft.Json.JsonProperty("Exon")]
         public string Exon{ get; set; }
 
         /// <summary>
         /// 点位
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public string Position{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 阳性或阴性
         /// </summary>
-        [JsonProperty("Positive")]
+        [Newtonsoft.Json.JsonProperty("Positive")]
         public string Positive{ get; set; }
 
         /// <summary>
         /// 基因名称原文
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public string Src{ get; set; }
 
 

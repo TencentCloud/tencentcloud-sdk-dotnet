@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCPrecisionPlyRecord : AbstractModel
+    public class CCPrecisionPlyRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置项类型，当前仅支持value
         /// </summary>
-        [JsonProperty("FieldType")]
+        [Newtonsoft.Json.JsonProperty("FieldType")]
         public string FieldType{ get; set; }
 
         /// <summary>
         /// 配置字段，可取值cgi， ua， cookie， referer， accept,  srcip
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// 配置取值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 配置项值比对方式，可取值equal：相等，not_equal：不相等， include：包含
         /// </summary>
-        [JsonProperty("ValueOperator")]
+        [Newtonsoft.Json.JsonProperty("ValueOperator")]
         public string ValueOperator{ get; set; }
 
 

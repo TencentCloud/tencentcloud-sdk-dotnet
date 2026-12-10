@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportFileTamperEventsRequest : AbstractModel
+    public class ExportFileTamperEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,27 +29,27 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>Uuid- String - 是否必填：否 - 主机uuid查询</li>
         /// <li>RuleCategory- string - 是否必填：否 - 规则类别 0 系统规则 1 自定义规则</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// 需要导出的字段
         /// </summary>
-        [JsonProperty("Fileds")]
+        [Newtonsoft.Json.JsonProperty("Fileds")]
         [System.Obsolete]
         public string[] Fileds{ get; set; }
 
         /// <summary>
         /// 需要导出的字段
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         [System.Obsolete]
         public string Fields{ get; set; }
 
         /// <summary>
         /// 需要导出的字段
         /// </summary>
-        [JsonProperty("Where")]
+        [Newtonsoft.Json.JsonProperty("Where")]
         public string[] Where{ get; set; }
 
 

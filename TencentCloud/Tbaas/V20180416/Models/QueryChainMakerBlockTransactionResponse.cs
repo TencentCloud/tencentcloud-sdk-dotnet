@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryChainMakerBlockTransactionResponse : AbstractModel
+    public class QueryChainMakerBlockTransactionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 区块交易
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public ChainMakerTransactionResult[] Result{ get; set; }
 
         /// <summary>
         /// 区块高度
         /// </summary>
-        [JsonProperty("BlockHeight")]
+        [Newtonsoft.Json.JsonProperty("BlockHeight")]
         public long? BlockHeight{ get; set; }
 
         /// <summary>
         /// 交易数量
         /// </summary>
-        [JsonProperty("TxCount")]
+        [Newtonsoft.Json.JsonProperty("TxCount")]
         public long? TxCount{ get; set; }
 
         /// <summary>
         /// 区块时间戳，单位是秒
         /// </summary>
-        [JsonProperty("BlockTimestamp")]
+        [Newtonsoft.Json.JsonProperty("BlockTimestamp")]
         public long? BlockTimestamp{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

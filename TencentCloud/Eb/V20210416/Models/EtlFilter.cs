@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EtlFilter : AbstractModel
+    public class EtlFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 语法Rule规则保持一致
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
 

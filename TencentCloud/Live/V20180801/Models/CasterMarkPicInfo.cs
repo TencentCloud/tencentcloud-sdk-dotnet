@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CasterMarkPicInfo : AbstractModel
+    public class CasterMarkPicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印图片Index。
         /// </summary>
-        [JsonProperty("MarkPicIndex")]
+        [Newtonsoft.Json.JsonProperty("MarkPicIndex")]
         public long? MarkPicIndex{ get; set; }
 
         /// <summary>
         /// 注：该字段已废弃。
         /// </summary>
-        [JsonProperty("MarkPicId")]
+        [Newtonsoft.Json.JsonProperty("MarkPicId")]
         public long? MarkPicId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 当该值为大于1的整数值时，单位为像素，允许范围[1,1920]。 
         /// 当该值为小于1大于0的小数时，单位为百分比，表示水印在最终画面上所占的比例值。
         /// </summary>
-        [JsonProperty("MarkPicWidth")]
+        [Newtonsoft.Json.JsonProperty("MarkPicWidth")]
         public float? MarkPicWidth{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 当该值为大于1的整数值时，单位为像素，允许范围[1,1080]。 
         /// 当该值为小于1大于0的小数时，单位为百分比，表示水印在输出上所占的比例值。
         /// </summary>
-        [JsonProperty("MarkPicHeight")]
+        [Newtonsoft.Json.JsonProperty("MarkPicHeight")]
         public float? MarkPicHeight{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 当该值为大于1的整数值时，单位为像素，允许范围[1,1920]。 
         /// 当该值为小于1大于0的小数时，单位为百分比，表示水印在最终画面上x坐标所占的比例值。
         /// </summary>
-        [JsonProperty("MarkPicLocationX")]
+        [Newtonsoft.Json.JsonProperty("MarkPicLocationX")]
         public float? MarkPicLocationX{ get; set; }
 
         /// <summary>
@@ -65,28 +63,28 @@ namespace TencentCloud.Live.V20180801.Models
         /// 当该值为大于1的整数值时，单位为像素，允许范围[1,1080]。 
         /// 当该值为小于1大于0的小数时，单位为百分比，表示水印在最终画面Y坐标上所占的比例值。
         /// </summary>
-        [JsonProperty("MarkPicLocationY")]
+        [Newtonsoft.Json.JsonProperty("MarkPicLocationY")]
         public float? MarkPicLocationY{ get; set; }
 
         /// <summary>
         /// 水印地址。
         /// 最大长度256字符，且url需以jpg、jpeg、png、bmp、gif后缀结尾。
         /// </summary>
-        [JsonProperty("MarkPicUrl")]
+        [Newtonsoft.Json.JsonProperty("MarkPicUrl")]
         public string MarkPicUrl{ get; set; }
 
         /// <summary>
         /// 水印描述。
         /// 最大允许长度为256。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 是否启用了等比例缩放。
         /// 注：该字段仅做状态保存，无实际效果。
         /// </summary>
-        [JsonProperty("IsEqualProportion")]
+        [Newtonsoft.Json.JsonProperty("IsEqualProportion")]
         public bool? IsEqualProportion{ get; set; }
 
 

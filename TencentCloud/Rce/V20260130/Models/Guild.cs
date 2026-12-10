@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Guild : AbstractModel
+    public class Guild : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>公会唯一ID</p>
         /// </summary>
-        [JsonProperty("GuildId")]
+        [Newtonsoft.Json.JsonProperty("GuildId")]
         public string GuildId{ get; set; }
 
         /// <summary>
         /// <p>公会名称，允许空串</p>
         /// </summary>
-        [JsonProperty("GuildName")]
+        [Newtonsoft.Json.JsonProperty("GuildName")]
         public string GuildName{ get; set; }
 
         /// <summary>
         /// <p>公会签名，允许空串</p>
         /// </summary>
-        [JsonProperty("GuildSignature")]
+        [Newtonsoft.Json.JsonProperty("GuildSignature")]
         public string GuildSignature{ get; set; }
 
         /// <summary>
         /// <p>公会会长账号ID</p>
         /// </summary>
-        [JsonProperty("PresidentUserId")]
+        [Newtonsoft.Json.JsonProperty("PresidentUserId")]
         public string PresidentUserId{ get; set; }
 
         /// <summary>
         /// <p>公会会长角色ID</p>
         /// </summary>
-        [JsonProperty("PresidentRoleId")]
+        [Newtonsoft.Json.JsonProperty("PresidentRoleId")]
         public string PresidentRoleId{ get; set; }
 
 

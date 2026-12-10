@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePrivateDNSAccountRequest : AbstractModel
+    public class DeletePrivateDNSAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有域解析账号
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public PrivateDNSAccount Account{ get; set; }
 
 

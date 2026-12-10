@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceDataHistoryRequest : AbstractModel
+    public class DescribeDeviceDataHistoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 区间开始时间（Unix 时间戳，毫秒级）
         /// </summary>
-        [JsonProperty("MinTime")]
+        [Newtonsoft.Json.JsonProperty("MinTime")]
         public ulong? MinTime{ get; set; }
 
         /// <summary>
         /// 区间结束时间（Unix 时间戳，毫秒级）
         /// </summary>
-        [JsonProperty("MaxTime")]
+        [Newtonsoft.Json.JsonProperty("MaxTime")]
         public ulong? MaxTime{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 属性字段名称，对应数据模板中功能属性的标识符
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// 返回条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong?[] Limit{ get; set; }
 
         /// <summary>
         /// 检索上下文
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
 

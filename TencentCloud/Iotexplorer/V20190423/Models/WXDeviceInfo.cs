@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WXDeviceInfo : AbstractModel
+    public class WXDeviceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 设备信息
         /// </summary>
-        [JsonProperty("WXIoTDeviceInfo")]
+        [Newtonsoft.Json.JsonProperty("WXIoTDeviceInfo")]
         public WXIoTDeviceInfo WXIoTDeviceInfo{ get; set; }
 
 

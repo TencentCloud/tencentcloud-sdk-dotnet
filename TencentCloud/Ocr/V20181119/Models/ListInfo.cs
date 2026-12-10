@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListInfo : AbstractModel
+    public class ListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>推理任务的完整提示词。注：仅当QueryType=1/2/3时有效，否则返回为null。</p>
         /// </summary>
-        [JsonProperty("QueryInfo")]
+        [Newtonsoft.Json.JsonProperty("QueryInfo")]
         public string QueryInfo{ get; set; }
 
         /// <summary>
         /// <p>根据QueryType对应任务的返回内容。注：仅当QueryType=1/2/3时有效，其他情况为null。</p>
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
         /// <summary>
         /// <p>结构化提取结果。注：仅当QueryType=4时有效，否则返回null。</p>
         /// </summary>
-        [JsonProperty("ExtractFields")]
+        [Newtonsoft.Json.JsonProperty("ExtractFields")]
         public FieldsInfo[] ExtractFields{ get; set; }
 
         /// <summary>
         /// <p>检测到的文本信息，包括内容、坐标以及旋转纠正后的坐标等，具体内容请参见 TextDetection。注：仅当QueryType=0时TextDetections不为空，否则返回null。</p>
         /// </summary>
-        [JsonProperty("TextDetections")]
+        [Newtonsoft.Json.JsonProperty("TextDetections")]
         public TextDetection[] TextDetections{ get; set; }
 
 

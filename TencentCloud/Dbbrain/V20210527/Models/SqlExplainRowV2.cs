@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SqlExplainRowV2 : AbstractModel
+    public class SqlExplainRowV2 : TencentCloud.Common.AbstractModel
     {
         
 

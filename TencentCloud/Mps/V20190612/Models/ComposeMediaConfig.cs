@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeMediaConfig : AbstractModel
+    public class ComposeMediaConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合成目标视频信息。
         /// </summary>
-        [JsonProperty("TargetInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetInfo")]
         public ComposeTargetInfo TargetInfo{ get; set; }
 
         /// <summary>
         /// 合成目标视频的画布信息。
         /// </summary>
-        [JsonProperty("Canvas")]
+        [Newtonsoft.Json.JsonProperty("Canvas")]
         public ComposeCanvas Canvas{ get; set; }
 
         /// <summary>
         /// 全局样式，和轨道 Tracks 配合使用，用于定于样式，如字幕样式。
         /// </summary>
-        [JsonProperty("Styles")]
+        [Newtonsoft.Json.JsonProperty("Styles")]
         public ComposeStyles[] Styles{ get; set; }
 
         /// <summary>
         /// 用于描述合成视频的轨道列表，包括：视频、音频、图片、文字等元素组成的多个轨道信息。关于轨道和时间：
         /// <ul><li>轨道时间轴即为目标视频时间轴。</li><li>时间轴上相同时间点的不同轨道上的元素会重叠：</li><ul><li>视频、图片、文字：按轨道顺序进行图像的叠加，轨道顺序靠前的在上面。</li><li>音频 ：进行混音。</li></ul></ul>注意：同一轨道中各个元素（除字幕元素外）的轨道时间不能重叠。
         /// </summary>
-        [JsonProperty("Tracks")]
+        [Newtonsoft.Json.JsonProperty("Tracks")]
         public ComposeMediaTrack[] Tracks{ get; set; }
 
 

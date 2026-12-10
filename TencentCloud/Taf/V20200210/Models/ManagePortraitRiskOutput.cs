@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Taf.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagePortraitRiskOutput : AbstractModel
+    public class ManagePortraitRiskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回码（0，成功，其他失败）
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// 返回码对应的信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public ManagePortraitRiskValueOutput Value{ get; set; }
 
 

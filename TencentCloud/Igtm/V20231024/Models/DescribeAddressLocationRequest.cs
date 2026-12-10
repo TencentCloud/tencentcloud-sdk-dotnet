@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAddressLocationRequest : AbstractModel
+    public class DescribeAddressLocationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地址数组
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string[] Address{ get; set; }
 
 

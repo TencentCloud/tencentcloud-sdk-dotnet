@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrugUsage : AbstractModel
+    public class DrugUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 药品ID
         /// </summary>
-        [JsonProperty("DrugId")]
+        [Newtonsoft.Json.JsonProperty("DrugId")]
         public string DrugId{ get; set; }
 
         /// <summary>
         /// 药品名称
         /// </summary>
-        [JsonProperty("DrugName")]
+        [Newtonsoft.Json.JsonProperty("DrugName")]
         public string DrugName{ get; set; }
 
         /// <summary>
         /// 日服药频次
         /// </summary>
-        [JsonProperty("TimePerDay")]
+        [Newtonsoft.Json.JsonProperty("TimePerDay")]
         public string TimePerDay{ get; set; }
 
         /// <summary>
         /// 给药途径
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public string Usage{ get; set; }
 
         /// <summary>
         /// 处方ID，药品不同分组是传不同的处方ID
         /// </summary>
-        [JsonProperty("PrescriptionId")]
+        [Newtonsoft.Json.JsonProperty("PrescriptionId")]
         public string PrescriptionId{ get; set; }
 
         /// <summary>
         /// 每次剂量
         /// </summary>
-        [JsonProperty("DosagePerTime")]
+        [Newtonsoft.Json.JsonProperty("DosagePerTime")]
         public string DosagePerTime{ get; set; }
 
         /// <summary>
         /// 每次剂量单位
         /// </summary>
-        [JsonProperty("DosagePerTimeUnit")]
+        [Newtonsoft.Json.JsonProperty("DosagePerTimeUnit")]
         public string DosagePerTimeUnit{ get; set; }
 
         /// <summary>
         /// 单次服药时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 给药周期
         /// </summary>
-        [JsonProperty("Cycle")]
+        [Newtonsoft.Json.JsonProperty("Cycle")]
         public string Cycle{ get; set; }
 
         /// <summary>
         /// 单日剂量
         /// </summary>
-        [JsonProperty("DosagePerDay")]
+        [Newtonsoft.Json.JsonProperty("DosagePerDay")]
         public string DosagePerDay{ get; set; }
 
         /// <summary>
         /// 疗程
         /// </summary>
-        [JsonProperty("Course")]
+        [Newtonsoft.Json.JsonProperty("Course")]
         public string Course{ get; set; }
 
         /// <summary>
         /// 给药速度
         /// </summary>
-        [JsonProperty("Speed")]
+        [Newtonsoft.Json.JsonProperty("Speed")]
         public string Speed{ get; set; }
 
         /// <summary>
         /// 处方生效时间戳，住院医嘱必须传(caseType =1)
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
         /// 处方失效时间戳，住院医嘱必须传(caseType =1)
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 开具数量
         /// </summary>
-        [JsonProperty("Package")]
+        [Newtonsoft.Json.JsonProperty("Package")]
         public string Package{ get; set; }
 
         /// <summary>
         /// 开具数量单位
         /// </summary>
-        [JsonProperty("PackageUnit")]
+        [Newtonsoft.Json.JsonProperty("PackageUnit")]
         public string PackageUnit{ get; set; }
 
         /// <summary>
         /// 相同标志液体间进行配伍禁忌审核，不同标志间液体不进行配伍禁忌审核
         /// </summary>
-        [JsonProperty("GroupInj")]
+        [Newtonsoft.Json.JsonProperty("GroupInj")]
         public string GroupInj{ get; set; }
 
         /// <summary>
         /// 处方金额
         /// </summary>
-        [JsonProperty("PrescriptionCharge")]
+        [Newtonsoft.Json.JsonProperty("PrescriptionCharge")]
         public string PrescriptionCharge{ get; set; }
 
         /// <summary>
         /// 用药天数
         /// </summary>
-        [JsonProperty("MedicationDays")]
+        [Newtonsoft.Json.JsonProperty("MedicationDays")]
         public string MedicationDays{ get; set; }
 
 

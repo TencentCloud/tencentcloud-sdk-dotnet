@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlgorithmInfo : AbstractModel
+    public class AlgorithmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 算法的标识
         /// </summary>
-        [JsonProperty("KeyUsage")]
+        [Newtonsoft.Json.JsonProperty("KeyUsage")]
         public string KeyUsage{ get; set; }
 
         /// <summary>
         /// 算法的名称
         /// </summary>
-        [JsonProperty("Algorithm")]
+        [Newtonsoft.Json.JsonProperty("Algorithm")]
         public string Algorithm{ get; set; }
 
 

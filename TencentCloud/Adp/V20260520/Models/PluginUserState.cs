@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginUserState : AbstractModel
+    public class PluginUserState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否已收藏该插件
         /// </summary>
-        [JsonProperty("IsFavorite")]
+        [Newtonsoft.Json.JsonProperty("IsFavorite")]
         public bool? IsFavorite{ get; set; }
 
         /// <summary>
         /// 是否在插件白名单内
         /// </summary>
-        [JsonProperty("IsInWhiteList")]
+        [Newtonsoft.Json.JsonProperty("IsInWhiteList")]
         public bool? IsInWhiteList{ get; set; }
 
         /// <summary>
         /// <p>白名单类型，用于表示当前用户是否可直接使用该插件。</p><p>枚举值：</p><ul><li>0：非白名单插件，全量开放</li><li>1：当前用户在白名单内</li><li>2：当前用户不在白名单内，需提交申请</li></ul>
         /// </summary>
-        [JsonProperty("WhiteListType")]
+        [Newtonsoft.Json.JsonProperty("WhiteListType")]
         public long? WhiteListType{ get; set; }
 
 

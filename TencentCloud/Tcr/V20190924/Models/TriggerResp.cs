@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerResp : AbstractModel
+    public class TriggerResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 触发器名称
         /// </summary>
-        [JsonProperty("TriggerName")]
+        [Newtonsoft.Json.JsonProperty("TriggerName")]
         public string TriggerName{ get; set; }
 
         /// <summary>
         /// 触发来源
         /// </summary>
-        [JsonProperty("InvokeSource")]
+        [Newtonsoft.Json.JsonProperty("InvokeSource")]
         public string InvokeSource{ get; set; }
 
         /// <summary>
         /// 触发动作
         /// </summary>
-        [JsonProperty("InvokeAction")]
+        [Newtonsoft.Json.JsonProperty("InvokeAction")]
         public string InvokeAction{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 触发条件
         /// </summary>
-        [JsonProperty("InvokeCondition")]
+        [Newtonsoft.Json.JsonProperty("InvokeCondition")]
         public TriggerInvokeCondition InvokeCondition{ get; set; }
 
         /// <summary>
         /// 触发器参数
         /// </summary>
-        [JsonProperty("InvokePara")]
+        [Newtonsoft.Json.JsonProperty("InvokePara")]
         public TriggerInvokePara InvokePara{ get; set; }
 
 

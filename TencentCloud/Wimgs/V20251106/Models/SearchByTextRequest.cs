@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wimgs.V20251106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchByTextRequest : AbstractModel
+    public class SearchByTextRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>查询词</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
 

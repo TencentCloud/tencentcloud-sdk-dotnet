@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWebhookPoliciesRequest : AbstractModel
+    public class DeleteWebhookPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略 ID 列表
         /// 入参限制：单次最多 100 个
         /// </summary>
-        [JsonProperty("IDList")]
+        [Newtonsoft.Json.JsonProperty("IDList")]
         public long?[] IDList{ get; set; }
 
 

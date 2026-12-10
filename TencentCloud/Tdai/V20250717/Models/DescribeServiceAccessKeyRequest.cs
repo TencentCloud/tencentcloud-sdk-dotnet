@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServiceAccessKeyRequest : AbstractModel
+    public class DescribeServiceAccessKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定 Memroy 实例 ID。</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosCapacity : AbstractModel
+    public class CosCapacity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 已购cos的总容量大小，单位GB
         /// </summary>
-        [JsonProperty("TotalCapacity")]
+        [Newtonsoft.Json.JsonProperty("TotalCapacity")]
         public float? TotalCapacity{ get; set; }
 
         /// <summary>
         /// 剩余可用cos的容量大小，单位GB
         /// </summary>
-        [JsonProperty("TotalFreeCapacity")]
+        [Newtonsoft.Json.JsonProperty("TotalFreeCapacity")]
         public float? TotalFreeCapacity{ get; set; }
 
         /// <summary>
         /// 已用cos的容量大小，单位GB
         /// </summary>
-        [JsonProperty("TotalUsedCapacity")]
+        [Newtonsoft.Json.JsonProperty("TotalUsedCapacity")]
         public float? TotalUsedCapacity{ get; set; }
 
 

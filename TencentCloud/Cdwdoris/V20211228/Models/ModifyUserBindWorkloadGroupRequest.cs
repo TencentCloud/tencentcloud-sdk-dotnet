@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserBindWorkloadGroupRequest : AbstractModel
+    public class ModifyUserBindWorkloadGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 需要绑定资源组的用户信息，如果一个账户拥有多个主机信息，需要将这些信息都传入
         /// </summary>
-        [JsonProperty("BindUsers")]
+        [Newtonsoft.Json.JsonProperty("BindUsers")]
         public BindUser[] BindUsers{ get; set; }
 
         /// <summary>
         /// 修改前绑定的资源组名称
         /// </summary>
-        [JsonProperty("OldWorkloadGroupName")]
+        [Newtonsoft.Json.JsonProperty("OldWorkloadGroupName")]
         public string OldWorkloadGroupName{ get; set; }
 
         /// <summary>
         /// 修改后绑定的资源组名称
         /// </summary>
-        [JsonProperty("NewWorkloadGroupName")]
+        [Newtonsoft.Json.JsonProperty("NewWorkloadGroupName")]
         public string NewWorkloadGroupName{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MenstrualMedicalHistory : AbstractModel
+    public class MenstrualMedicalHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 末次月经时间
         /// </summary>
-        [JsonProperty("LastMenstrualPeriod")]
+        [Newtonsoft.Json.JsonProperty("LastMenstrualPeriod")]
         public string LastMenstrualPeriod{ get; set; }
 
         /// <summary>
         /// 经量
         /// </summary>
-        [JsonProperty("MenstrualFlow")]
+        [Newtonsoft.Json.JsonProperty("MenstrualFlow")]
         public string MenstrualFlow{ get; set; }
 
         /// <summary>
         /// 月经初潮年龄
         /// </summary>
-        [JsonProperty("MenarcheAge")]
+        [Newtonsoft.Json.JsonProperty("MenarcheAge")]
         public string MenarcheAge{ get; set; }
 
         /// <summary>
         /// 是否来月经
         /// </summary>
-        [JsonProperty("MenstruationOrNot")]
+        [Newtonsoft.Json.JsonProperty("MenstruationOrNot")]
         public string MenstruationOrNot{ get; set; }
 
         /// <summary>
         /// 月经周期
         /// </summary>
-        [JsonProperty("MenstrualCycles")]
+        [Newtonsoft.Json.JsonProperty("MenstrualCycles")]
         public string MenstrualCycles{ get; set; }
 
         /// <summary>
         /// 月经持续天数
         /// </summary>
-        [JsonProperty("MenstrualPeriod")]
+        [Newtonsoft.Json.JsonProperty("MenstrualPeriod")]
         public string MenstrualPeriod{ get; set; }
 
 

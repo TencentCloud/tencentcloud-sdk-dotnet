@@ -17,99 +17,97 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckDomainResponse : AbstractModel
+    public class CheckDomainResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 所查询域名名称
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 是否能够注册
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public bool? Available{ get; set; }
 
         /// <summary>
         /// 不能注册原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 是否是溢价词
         /// </summary>
-        [JsonProperty("Premium")]
+        [Newtonsoft.Json.JsonProperty("Premium")]
         public bool? Premium{ get; set; }
 
         /// <summary>
         /// 域名价格
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public ulong? Price{ get; set; }
 
         /// <summary>
         /// 是否是敏感词
         /// </summary>
-        [JsonProperty("BlackWord")]
+        [Newtonsoft.Json.JsonProperty("BlackWord")]
         public bool? BlackWord{ get; set; }
 
         /// <summary>
         /// 溢价词描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// 溢价词的续费价格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FeeRenew")]
+        [Newtonsoft.Json.JsonProperty("FeeRenew")]
         public ulong? FeeRenew{ get; set; }
 
         /// <summary>
         /// 域名真实价格, 溢价词时价格跟年限有关，非溢价词时价格为1年的价格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RealPrice")]
+        [Newtonsoft.Json.JsonProperty("RealPrice")]
         public ulong? RealPrice{ get; set; }
 
         /// <summary>
         /// 溢价词的转入价格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FeeTransfer")]
+        [Newtonsoft.Json.JsonProperty("FeeTransfer")]
         public ulong? FeeTransfer{ get; set; }
 
         /// <summary>
         /// 溢价词的赎回价格
         /// </summary>
-        [JsonProperty("FeeRestore")]
+        [Newtonsoft.Json.JsonProperty("FeeRestore")]
         public ulong? FeeRestore{ get; set; }
 
         /// <summary>
         /// 检测年限
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// 是否支持北京备案  true 支持  false 不支持
         /// </summary>
-        [JsonProperty("RecordSupport")]
+        [Newtonsoft.Json.JsonProperty("RecordSupport")]
         public bool? RecordSupport{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

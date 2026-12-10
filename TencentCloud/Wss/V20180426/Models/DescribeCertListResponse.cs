@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wss.V20180426.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertListResponse : AbstractModel
+    public class DescribeCertListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 列表。
         /// </summary>
-        [JsonProperty("CertificateSet")]
+        [Newtonsoft.Json.JsonProperty("CertificateSet")]
         public SSLCertificate[] CertificateSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

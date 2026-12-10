@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQClusterDetail : AbstractModel
+    public class RocketMQClusterDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群基本信息
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public RocketMQClusterInfo Info{ get; set; }
 
         /// <summary>
         /// 集群配置信息
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public RocketMQClusterConfig Config{ get; set; }
 
         /// <summary>
         /// 集群状态，0:创建中，1:正常，2:销毁中，3:已删除，4: 隔离中，5:创建失败，6: 删除失败
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

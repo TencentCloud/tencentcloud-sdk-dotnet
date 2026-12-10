@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentAuditedClient : AbstractModel
+    public class AgentAuditedClient : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代理商账号ID
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 代客账号ID
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public string ClientUin{ get; set; }
 
         /// <summary>
         /// 代客审核通过时间戳
         /// </summary>
-        [JsonProperty("AgentTime")]
+        [Newtonsoft.Json.JsonProperty("AgentTime")]
         public string AgentTime{ get; set; }
 
         /// <summary>
         /// 代客类型，可能值为a/b/c
         /// </summary>
-        [JsonProperty("ClientFlag")]
+        [Newtonsoft.Json.JsonProperty("ClientFlag")]
         public string ClientFlag{ get; set; }
 
         /// <summary>
         /// 代客备注
         /// </summary>
-        [JsonProperty("ClientRemark")]
+        [Newtonsoft.Json.JsonProperty("ClientRemark")]
         public string ClientRemark{ get; set; }
 
         /// <summary>
         /// 代客名称（首选实名认证名称）
         /// </summary>
-        [JsonProperty("ClientName")]
+        [Newtonsoft.Json.JsonProperty("ClientName")]
         public string ClientName{ get; set; }
 
         /// <summary>
         /// 认证类型, 0：个人，1：企业；其他：未认证或无效值
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// 代客APPID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 上月消费金额
         /// </summary>
-        [JsonProperty("LastMonthAmt")]
+        [Newtonsoft.Json.JsonProperty("LastMonthAmt")]
         public long? LastMonthAmt{ get; set; }
 
         /// <summary>
         /// 本月消费金额
         /// </summary>
-        [JsonProperty("ThisMonthAmt")]
+        [Newtonsoft.Json.JsonProperty("ThisMonthAmt")]
         public long? ThisMonthAmt{ get; set; }
 
         /// <summary>
         /// 是否欠费,0：不欠费；1：欠费
         /// </summary>
-        [JsonProperty("HasOverdueBill")]
+        [Newtonsoft.Json.JsonProperty("HasOverdueBill")]
         public ulong? HasOverdueBill{ get; set; }
 
         /// <summary>
         /// 客户类型：可以为new(自拓)/assign(指派)/old(官网)/direct(直销)/direct_newopp(直销(新商机))/空
         /// </summary>
-        [JsonProperty("ClientType")]
+        [Newtonsoft.Json.JsonProperty("ClientType")]
         public string ClientType{ get; set; }
 
         /// <summary>
         /// 项目类型：可以为self(自拓项目)/platform(合作项目)/repeat(复算项目  )/空
         /// </summary>
-        [JsonProperty("ProjectType")]
+        [Newtonsoft.Json.JsonProperty("ProjectType")]
         public string ProjectType{ get; set; }
 
         /// <summary>
         /// 业务员ID
         /// </summary>
-        [JsonProperty("SalesUin")]
+        [Newtonsoft.Json.JsonProperty("SalesUin")]
         public string SalesUin{ get; set; }
 
         /// <summary>
         /// 业务员姓名
         /// </summary>
-        [JsonProperty("SalesName")]
+        [Newtonsoft.Json.JsonProperty("SalesName")]
         public string SalesName{ get; set; }
 
         /// <summary>
         /// 代客邮箱
         /// </summary>
-        [JsonProperty("Mail")]
+        [Newtonsoft.Json.JsonProperty("Mail")]
         public string Mail{ get; set; }
 
         /// <summary>
         /// 交易类型:交易类型 1-原类型 2-代理型  3-代采型
         /// </summary>
-        [JsonProperty("TransactionType")]
+        [Newtonsoft.Json.JsonProperty("TransactionType")]
         public string TransactionType{ get; set; }
 
 

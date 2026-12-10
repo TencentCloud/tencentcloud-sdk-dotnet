@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCcnRequest : AbstractModel
+    public class CreateCcnRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CCN名称，最大长度不能超过60个字节。
         /// </summary>
-        [JsonProperty("CcnName")]
+        [Newtonsoft.Json.JsonProperty("CcnName")]
         public string CcnName{ get; set; }
 
         /// <summary>
         /// CCN描述信息，最大长度不能超过100个字节。
         /// </summary>
-        [JsonProperty("CcnDescription")]
+        [Newtonsoft.Json.JsonProperty("CcnDescription")]
         public string CcnDescription{ get; set; }
 
         /// <summary>
         /// CCN服务质量，`PT`：白金，`AU`：金，`AG`：银，默认为`AU`。
         /// </summary>
-        [JsonProperty("QosLevel")]
+        [Newtonsoft.Json.JsonProperty("QosLevel")]
         public string QosLevel{ get; set; }
 
         /// <summary>
         /// 计费模式，`PREPAID`：表示预付费，即包年包月，`POSTPAID`：表示后付费，即按量计费。默认：`POSTPAID`。
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// 计量模式,`BANDWIDTH`：表示带宽,即带宽计量模式，`TRAFFIC`：表示流量,即流量计量模式。
         /// </summary>
-        [JsonProperty("InstanceMeteringType")]
+        [Newtonsoft.Json.JsonProperty("InstanceMeteringType")]
         public string InstanceMeteringType{ get; set; }
 
         /// <summary>
         /// 限速类型，`OUTER_REGION_LIMIT`表示地域出口限速，`INTER_REGION_LIMIT`为地域间限速，默认为`OUTER_REGION_LIMIT`。预付费模式仅支持地域间限速，后付费模式支持地域间限速和地域出口限速。
         /// </summary>
-        [JsonProperty("BandwidthLimitType")]
+        [Newtonsoft.Json.JsonProperty("BandwidthLimitType")]
         public string BandwidthLimitType{ get; set; }
 
         /// <summary>
         /// 指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

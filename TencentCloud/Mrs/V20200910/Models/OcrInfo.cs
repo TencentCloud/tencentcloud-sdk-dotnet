@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OcrInfo : AbstractModel
+    public class OcrInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片进行OCR之后得到的所有包含字块的OCR信息
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public OcrItem[] Items{ get; set; }
 
         /// <summary>
         /// 图片进行OCR之后得到的所有字符
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

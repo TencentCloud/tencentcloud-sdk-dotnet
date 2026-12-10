@@ -17,142 +17,140 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeliverServerItem : AbstractModel
+    public class DeliverServerItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务器id  (创建时忽略)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>服务器名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>转发服务器地址类型 4:syslog, 2:kafka, 3:http(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>服务器描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>syslog服务器地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetSyslogAddress")]
+        [Newtonsoft.Json.JsonProperty("TargetSyslogAddress")]
         public string TargetSyslogAddress{ get; set; }
 
         /// <summary>
         /// <p>syslog协议类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetSyslogProtocol")]
+        [Newtonsoft.Json.JsonProperty("TargetSyslogProtocol")]
         public string TargetSyslogProtocol{ get; set; }
 
         /// <summary>
         /// <p>syslog协议端口(只支持32位)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetSyslogPort")]
+        [Newtonsoft.Json.JsonProperty("TargetSyslogPort")]
         public ulong? TargetSyslogPort{ get; set; }
 
         /// <summary>
         /// <p>syslog设备/Facility</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SyslogFacility")]
+        [Newtonsoft.Json.JsonProperty("SyslogFacility")]
         public string SyslogFacility{ get; set; }
 
         /// <summary>
         /// <p>Kafka服务器地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetKafkaAddress")]
+        [Newtonsoft.Json.JsonProperty("TargetKafkaAddress")]
         public string TargetKafkaAddress{ get; set; }
 
         /// <summary>
         /// <p>Kafka主题</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetKafkaTopic")]
+        [Newtonsoft.Json.JsonProperty("TargetKafkaTopic")]
         public string TargetKafkaTopic{ get; set; }
 
         /// <summary>
         /// <p>Kafka版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KafkaVersion")]
+        [Newtonsoft.Json.JsonProperty("KafkaVersion")]
         public string KafkaVersion{ get; set; }
 
         /// <summary>
         /// <p>Kafka sasl用户名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KafkaSaslUserName")]
+        [Newtonsoft.Json.JsonProperty("KafkaSaslUserName")]
         public string KafkaSaslUserName{ get; set; }
 
         /// <summary>
         /// <p>Kafka sasl密码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KafkaSaslPassword")]
+        [Newtonsoft.Json.JsonProperty("KafkaSaslPassword")]
         public string KafkaSaslPassword{ get; set; }
 
         /// <summary>
         /// <p>http服务器地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetHttpUrl")]
+        [Newtonsoft.Json.JsonProperty("TargetHttpUrl")]
         public string TargetHttpUrl{ get; set; }
 
         /// <summary>
         /// <p>http服务超时时间(只支持32位)</p><p>单位：毫秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetHttpTimeout")]
+        [Newtonsoft.Json.JsonProperty("TargetHttpTimeout")]
         public ulong? TargetHttpTimeout{ get; set; }
 
         /// <summary>
         /// <p>连接器分组ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConnectorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConnectorGroupId")]
         public string ConnectorGroupId{ get; set; }
 
         /// <summary>
         /// <p>连接器分组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConnectorGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConnectorGroupName")]
         public string ConnectorGroupName{ get; set; }
 
         /// <summary>
         /// <p>KAFKA是否启用SSL</p>
         /// </summary>
-        [JsonProperty("KafkaSSLEnable")]
+        [Newtonsoft.Json.JsonProperty("KafkaSSLEnable")]
         public bool? KafkaSSLEnable{ get; set; }
 
         /// <summary>
         /// <p>跳过证书检查</p>
         /// </summary>
-        [JsonProperty("SSLSkipVerify")]
+        [Newtonsoft.Json.JsonProperty("SSLSkipVerify")]
         public bool? SSLSkipVerify{ get; set; }
 
 

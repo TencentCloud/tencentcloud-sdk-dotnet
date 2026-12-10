@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMSdkAccessItem : AbstractModel
+    public class LLMSdkAccessItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务id</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>服务名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>SDK接入来源，可不填</p>
         /// </summary>
-        [JsonProperty("SdkSource")]
+        [Newtonsoft.Json.JsonProperty("SdkSource")]
         public string SdkSource{ get; set; }
 
         /// <summary>
         /// <p>总开关</p>
         /// </summary>
-        [JsonProperty("MainStatus")]
+        [Newtonsoft.Json.JsonProperty("MainStatus")]
         public bool? MainStatus{ get; set; }
 
         /// <summary>
         /// <p>限速开关</p>
         /// </summary>
-        [JsonProperty("LimitRuleStatus")]
+        [Newtonsoft.Json.JsonProperty("LimitRuleStatus")]
         public bool? LimitRuleStatus{ get; set; }
 
         /// <summary>
         /// <p>内容安全开关</p>
         /// </summary>
-        [JsonProperty("ContentRuleStatus")]
+        [Newtonsoft.Json.JsonProperty("ContentRuleStatus")]
         public bool? ContentRuleStatus{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>限流规则数量</p>
         /// </summary>
-        [JsonProperty("LimitRuleCount")]
+        [Newtonsoft.Json.JsonProperty("LimitRuleCount")]
         public ulong? LimitRuleCount{ get; set; }
 
         /// <summary>
         /// <p>内容安全规则数量</p>
         /// </summary>
-        [JsonProperty("ContentRuleCount")]
+        [Newtonsoft.Json.JsonProperty("ContentRuleCount")]
         public ulong? ContentRuleCount{ get; set; }
 
         /// <summary>
         /// <p>toolcall防护开关</p>
         /// </summary>
-        [JsonProperty("ToolCallStatus")]
+        [Newtonsoft.Json.JsonProperty("ToolCallStatus")]
         public bool? ToolCallStatus{ get; set; }
 
         /// <summary>
         /// <p>llm推理防护开关</p>
         /// </summary>
-        [JsonProperty("LLMProtectStatus")]
+        [Newtonsoft.Json.JsonProperty("LLMProtectStatus")]
         public bool? LLMProtectStatus{ get; set; }
 
         /// <summary>
         /// <p>内容合规检测开关</p>
         /// </summary>
-        [JsonProperty("ContentComplianceStatus")]
+        [Newtonsoft.Json.JsonProperty("ContentComplianceStatus")]
         public bool? ContentComplianceStatus{ get; set; }
 
         /// <summary>
         /// <p>dlp防护开关</p>
         /// </summary>
-        [JsonProperty("DLPStatus")]
+        [Newtonsoft.Json.JsonProperty("DLPStatus")]
         public bool? DLPStatus{ get; set; }
 
         /// <summary>
         /// <p>skills防护开关</p>
         /// </summary>
-        [JsonProperty("SkillsStatus")]
+        [Newtonsoft.Json.JsonProperty("SkillsStatus")]
         public bool? SkillsStatus{ get; set; }
 
         /// <summary>
         /// <p>意图识别检测开关</p>
         /// </summary>
-        [JsonProperty("IntentStatus")]
+        [Newtonsoft.Json.JsonProperty("IntentStatus")]
         public bool? IntentStatus{ get; set; }
 
         /// <summary>
         /// <p>恶意URL检测开关</p>
         /// </summary>
-        [JsonProperty("UrlDetectStatus")]
+        [Newtonsoft.Json.JsonProperty("UrlDetectStatus")]
         public bool? UrlDetectStatus{ get; set; }
 
         /// <summary>
         /// <p>生效规则数量</p>
         /// </summary>
-        [JsonProperty("EffectiveRules")]
+        [Newtonsoft.Json.JsonProperty("EffectiveRules")]
         public long? EffectiveRules{ get; set; }
 
 

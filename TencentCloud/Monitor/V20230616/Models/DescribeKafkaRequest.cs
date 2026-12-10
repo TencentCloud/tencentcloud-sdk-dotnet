@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKafkaRequest : AbstractModel
+    public class DescribeKafkaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// kafka地址
         /// </summary>
-        [JsonProperty("Brokers")]
+        [Newtonsoft.Json.JsonProperty("Brokers")]
         public string Brokers{ get; set; }
 
         /// <summary>
         /// 转发部署地域列表
         /// </summary>
-        [JsonProperty("DispenseRegions")]
+        [Newtonsoft.Json.JsonProperty("DispenseRegions")]
         public string[] DispenseRegions{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAndroidInstanceBackupsRequest : AbstractModel
+    public class DeleteAndroidInstanceBackupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份ID列表
         /// </summary>
-        [JsonProperty("BackupIds")]
+        [Newtonsoft.Json.JsonProperty("BackupIds")]
         public string[] BackupIds{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecLogJoinObjectsRequest : AbstractModel
+    public class ModifySecLogJoinObjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 容器启动: container_launch
         /// k8sApi: k8s_api
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// 绑定列表
         /// </summary>
-        [JsonProperty("BindList")]
+        [Newtonsoft.Json.JsonProperty("BindList")]
         public string[] BindList{ get; set; }
 
         /// <summary>
         /// 待解绑列表，节点范围为全部时，含义为需剔除资产列表
         /// </summary>
-        [JsonProperty("UnBindList")]
+        [Newtonsoft.Json.JsonProperty("UnBindList")]
         public string[] UnBindList{ get; set; }
 
         /// <summary>
@@ -50,19 +48,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// NORMAL: 普通节点(默认值)
         /// SUPER: 超级节点
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 日志节点范围类型,0自选 1全部
         /// </summary>
-        [JsonProperty("RangeType")]
+        [Newtonsoft.Json.JsonProperty("RangeType")]
         public long? RangeType{ get; set; }
 
         /// <summary>
         /// 新增资产是否自动加入，节点范围为全部时生效
         /// </summary>
-        [JsonProperty("AutoJoin")]
+        [Newtonsoft.Json.JsonProperty("AutoJoin")]
         public bool? AutoJoin{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkClusterInfoItem : AbstractModel
+    public class NetworkClusterInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群名字
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群版本
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// 集群操作系统
         /// </summary>
-        [JsonProperty("ClusterOs")]
+        [Newtonsoft.Json.JsonProperty("ClusterOs")]
         public string ClusterOs{ get; set; }
 
         /// <summary>
         /// 集群类型
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 集群区域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 集群网络插件
         /// </summary>
-        [JsonProperty("NetworkPolicyPlugin")]
+        [Newtonsoft.Json.JsonProperty("NetworkPolicyPlugin")]
         public string NetworkPolicyPlugin{ get; set; }
 
         /// <summary>
         /// 集群状态
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// 总策略数量
         /// </summary>
-        [JsonProperty("TotalRuleCount")]
+        [Newtonsoft.Json.JsonProperty("TotalRuleCount")]
         public long? TotalRuleCount{ get; set; }
 
         /// <summary>
         /// 已开启策略数量
         /// </summary>
-        [JsonProperty("EnableRuleCount")]
+        [Newtonsoft.Json.JsonProperty("EnableRuleCount")]
         public long? EnableRuleCount{ get; set; }
 
         /// <summary>
         /// 集群网络插件状态，正常：Running 不正常：Error
         /// </summary>
-        [JsonProperty("NetworkPolicyPluginStatus")]
+        [Newtonsoft.Json.JsonProperty("NetworkPolicyPluginStatus")]
         public string NetworkPolicyPluginStatus{ get; set; }
 
         /// <summary>
         /// 集群网络插件错误信息
         /// </summary>
-        [JsonProperty("NetworkPolicyPluginError")]
+        [Newtonsoft.Json.JsonProperty("NetworkPolicyPluginError")]
         public string NetworkPolicyPluginError{ get; set; }
 
         /// <summary>
         /// 容器网络插件
         /// </summary>
-        [JsonProperty("ClusterNetworkSettings")]
+        [Newtonsoft.Json.JsonProperty("ClusterNetworkSettings")]
         public string ClusterNetworkSettings{ get; set; }
 
 

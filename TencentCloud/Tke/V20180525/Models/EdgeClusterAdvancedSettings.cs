@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgeClusterAdvancedSettings : AbstractModel
+    public class EdgeClusterAdvancedSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群自定义参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraArgs")]
+        [Newtonsoft.Json.JsonProperty("ExtraArgs")]
         public EdgeClusterExtraArgs ExtraArgs{ get; set; }
 
         /// <summary>
         /// 运行时类型，支持"docker"和"containerd"，默认为docker
         /// </summary>
-        [JsonProperty("Runtime")]
+        [Newtonsoft.Json.JsonProperty("Runtime")]
         public string Runtime{ get; set; }
 
         /// <summary>
         /// 集群kube-proxy转发模式，支持"iptables"和"ipvs"，默认为iptables
         /// </summary>
-        [JsonProperty("ProxyMode")]
+        [Newtonsoft.Json.JsonProperty("ProxyMode")]
         public string ProxyMode{ get; set; }
 
 

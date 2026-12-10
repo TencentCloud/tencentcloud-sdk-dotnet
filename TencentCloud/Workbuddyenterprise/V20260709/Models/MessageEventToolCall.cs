@@ -17,103 +17,101 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MessageEventToolCall : AbstractModel
+    public class MessageEventToolCall : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>调用ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ToolCallId")]
+        [Newtonsoft.Json.JsonProperty("ToolCallId")]
         public string ToolCallId{ get; set; }
 
         /// <summary>
         /// <p>工具名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ToolName")]
+        [Newtonsoft.Json.JsonProperty("ToolName")]
         public string ToolName{ get; set; }
 
         /// <summary>
         /// <p>状态 PENDING/IN_PROGRESS/SUCCEEDED/FAILED</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>工具调用Input（已递归脱敏，JSON 字符串）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// <p>工具调用Output（已递归脱敏，JSON 字符串）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndedAt")]
+        [Newtonsoft.Json.JsonProperty("EndedAt")]
         public string EndedAt{ get; set; }
 
         /// <summary>
         /// <p>耗时毫秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DurationMs")]
+        [Newtonsoft.Json.JsonProperty("DurationMs")]
         public long? DurationMs{ get; set; }
 
         /// <summary>
         /// <p>调用开始时间（RFC3339 格式）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartedAt")]
+        [Newtonsoft.Json.JsonProperty("StartedAt")]
         public string StartedAt{ get; set; }
 
         /// <summary>
         /// 本次调用对应的业务专家 ID。
         /// </summary>
-        [JsonProperty("ExpertId")]
+        [Newtonsoft.Json.JsonProperty("ExpertId")]
         public string ExpertId{ get; set; }
 
         /// <summary>
         /// 本次调用对应的专家名称。
         /// </summary>
-        [JsonProperty("ExpertName")]
+        [Newtonsoft.Json.JsonProperty("ExpertName")]
         public string ExpertName{ get; set; }
 
         /// <summary>
         /// 执行时解析到的专家资源版本。
         /// </summary>
-        [JsonProperty("ExpertVersion")]
+        [Newtonsoft.Json.JsonProperty("ExpertVersion")]
         public string ExpertVersion{ get; set; }
 
         /// <summary>
         /// CBC 子代理执行实例 ID，可用于查询该次专家调用的消息事件。
         /// </summary>
-        [JsonProperty("SubAgentId")]
+        [Newtonsoft.Json.JsonProperty("SubAgentId")]
         public string SubAgentId{ get; set; }
 
         /// <summary>
         /// CBC 子代理定义名称。
         /// </summary>
-        [JsonProperty("SubAgentName")]
+        [Newtonsoft.Json.JsonProperty("SubAgentName")]
         public string SubAgentName{ get; set; }
 
         /// <summary>
         /// 父会话中触发本次子代理执行的工具调用 ID。
         /// </summary>
-        [JsonProperty("ParentToolCallId")]
+        [Newtonsoft.Json.JsonProperty("ParentToolCallId")]
         public string ParentToolCallId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollbackTimeRange : AbstractModel
+    public class RollbackTimeRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例可回档开始时间，时间格式：2016-10-29 01:06:04
         /// </summary>
-        [JsonProperty("Begin")]
+        [Newtonsoft.Json.JsonProperty("Begin")]
         public string Begin{ get; set; }
 
         /// <summary>
         /// 实例可回档结束时间，时间格式：2016-11-02 11:44:47
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public string End{ get; set; }
 
 

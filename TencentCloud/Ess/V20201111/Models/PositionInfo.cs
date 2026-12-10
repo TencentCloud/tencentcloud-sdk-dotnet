@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PositionInfo : AbstractModel
+    public class PositionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// PDF文件页X坐标位置,以PDF单页左上角为坐标原点，单位是 “点”（Point，简称 pt）
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public float? X{ get; set; }
 
         /// <summary>
         /// PDF文件页Y坐标位置,以PDF单页左上角为坐标原点，单位是 “点”（Point，简称 pt）
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public float? Y{ get; set; }
 
         /// <summary>
         /// 距离X坐标的宽度，用于在PDF文件进行画框，单位是 “点”（Point，简称 pt）
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public float? Width{ get; set; }
 
         /// <summary>
         /// 距离Y坐标的高度，用于在PDF文件进行画框，单位是 “点”（Point，简称 pt）
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public float? Height{ get; set; }
 
         /// <summary>
         /// PDF文件页码索引，此值加1就是对应PDF文件的页码。
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
         /// <summary>
         /// 系统生成的唯一ID值
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 开始位置
         /// </summary>
-        [JsonProperty("Begin")]
+        [Newtonsoft.Json.JsonProperty("Begin")]
         public long? Begin{ get; set; }
 
         /// <summary>
         /// 结束位置
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public long? End{ get; set; }
 
         /// <summary>
         /// 文档类型，1：pdf，2：doc 文档
         /// </summary>
-        [JsonProperty("DocType")]
+        [Newtonsoft.Json.JsonProperty("DocType")]
         public long? DocType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PipelineDetailedResults : AbstractModel
+    public class PipelineDetailedResults : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分数
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// 裁判模型打分详情
         /// </summary>
-        [JsonProperty("PipelineItemResults")]
+        [Newtonsoft.Json.JsonProperty("PipelineItemResults")]
         public PipelineItemResult[] PipelineItemResults{ get; set; }
 
 

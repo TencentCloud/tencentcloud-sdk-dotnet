@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Irp.V20220805.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FeedRecommendRequest : AbstractModel
+    public class FeedRecommendRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，在控制台获取
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 场景ID，在控制台创建场景后获取
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
         /// <summary>
         /// 用户唯一ID，客户自定义用户ID，作为一个用户的唯一标识
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户设备ID数组，可传入用户的多个类型ID，用于关联画像信息
         /// </summary>
-        [JsonProperty("UserIdList")]
+        [Newtonsoft.Json.JsonProperty("UserIdList")]
         public UserIdInfo[] UserIdList{ get; set; }
 
         /// <summary>
         /// 推荐返回数量，默认10个，最多支持50个的内容返回。如果有更多数量要求，<a href="https://console.cloud.tencent.com/workorder/category" target="_blank">提单</a>沟通解决
         /// </summary>
-        [JsonProperty("ItemCnt")]
+        [Newtonsoft.Json.JsonProperty("ItemCnt")]
         public long? ItemCnt{ get; set; }
 
         /// <summary>
         /// 当场景是相关推荐时该值必填，场景是非相关推荐时该值无效
         /// </summary>
-        [JsonProperty("CurrentItemId")]
+        [Newtonsoft.Json.JsonProperty("CurrentItemId")]
         public string CurrentItemId{ get; set; }
 
         /// <summary>
         /// 扩展字段，json字符串，需要base64加密
         /// </summary>
-        [JsonProperty("Extension")]
+        [Newtonsoft.Json.JsonProperty("Extension")]
         public string Extension{ get; set; }
 
 

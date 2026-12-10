@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedConsumerConfiguration : AbstractModel
+    public class AdvancedConsumerConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - true：开启根据字段 Hash 值结果相等的信息投递到统一 ckafka 分区
         /// - false：关闭根据字段 Hash 值结果相等的信息投递到统一 ckafka 分区
         /// </summary>
-        [JsonProperty("PartitionHashStatus")]
+        [Newtonsoft.Json.JsonProperty("PartitionHashStatus")]
         public bool? PartitionHashStatus{ get; set; }
 
         /// <summary>
         /// 需要计算 hash 的字段列表。最大支持5个字段。
         /// </summary>
-        [JsonProperty("PartitionFields")]
+        [Newtonsoft.Json.JsonProperty("PartitionFields")]
         public string[] PartitionFields{ get; set; }
 
 

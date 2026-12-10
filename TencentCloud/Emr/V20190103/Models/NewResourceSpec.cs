@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NewResourceSpec : AbstractModel
+    public class NewResourceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 描述Master节点资源
         /// </summary>
-        [JsonProperty("MasterResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("MasterResourceSpec")]
         public Resource MasterResourceSpec{ get; set; }
 
         /// <summary>
         /// 描述Core节点资源
         /// </summary>
-        [JsonProperty("CoreResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("CoreResourceSpec")]
         public Resource CoreResourceSpec{ get; set; }
 
         /// <summary>
         /// 描述Task节点资源
         /// </summary>
-        [JsonProperty("TaskResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("TaskResourceSpec")]
         public Resource TaskResourceSpec{ get; set; }
 
         /// <summary>
         /// Master节点数量
         /// </summary>
-        [JsonProperty("MasterCount")]
+        [Newtonsoft.Json.JsonProperty("MasterCount")]
         public long? MasterCount{ get; set; }
 
         /// <summary>
         /// Core节点数量
         /// </summary>
-        [JsonProperty("CoreCount")]
+        [Newtonsoft.Json.JsonProperty("CoreCount")]
         public long? CoreCount{ get; set; }
 
         /// <summary>
         /// Task节点数量
         /// </summary>
-        [JsonProperty("TaskCount")]
+        [Newtonsoft.Json.JsonProperty("TaskCount")]
         public long? TaskCount{ get; set; }
 
         /// <summary>
         /// 描述Common节点资源
         /// </summary>
-        [JsonProperty("CommonResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("CommonResourceSpec")]
         public Resource CommonResourceSpec{ get; set; }
 
         /// <summary>
         /// Common节点数量
         /// </summary>
-        [JsonProperty("CommonCount")]
+        [Newtonsoft.Json.JsonProperty("CommonCount")]
         public long? CommonCount{ get; set; }
 
 

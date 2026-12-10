@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mmps.V20200710.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskFlowStepsInfo : AbstractModel
+    public class TaskFlowStepsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流程编号
         /// </summary>
-        [JsonProperty("FlowNo")]
+        [Newtonsoft.Json.JsonProperty("FlowNo")]
         public string FlowNo{ get; set; }
 
         /// <summary>
         /// 流程名称
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// 流程状态, 其他值:进行中, 2:成功, 3:失败
         /// </summary>
-        [JsonProperty("FlowStatus")]
+        [Newtonsoft.Json.JsonProperty("FlowStatus")]
         public long? FlowStatus{ get; set; }
 
         /// <summary>
         /// 流程状态描述
         /// </summary>
-        [JsonProperty("FlowStateDesc")]
+        [Newtonsoft.Json.JsonProperty("FlowStateDesc")]
         public string FlowStateDesc{ get; set; }
 
         /// <summary>
         /// 流程启动时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 流程完成时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

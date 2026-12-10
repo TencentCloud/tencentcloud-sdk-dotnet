@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlaySumStatInfo : AbstractModel
+    public class PlaySumStatInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名或流 ID。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// 单位: MB/s。
         /// 计算公式: 每分钟的下载速度求平均值。
         /// </summary>
-        [JsonProperty("AvgFluxPerSecond")]
+        [Newtonsoft.Json.JsonProperty("AvgFluxPerSecond")]
         public float? AvgFluxPerSecond{ get; set; }
 
         /// <summary>
         /// 总流量，单位: MB。
         /// </summary>
-        [JsonProperty("TotalFlux")]
+        [Newtonsoft.Json.JsonProperty("TotalFlux")]
         public float? TotalFlux{ get; set; }
 
         /// <summary>
         /// 总请求数。
         /// </summary>
-        [JsonProperty("TotalRequest")]
+        [Newtonsoft.Json.JsonProperty("TotalRequest")]
         public ulong? TotalRequest{ get; set; }
 
 

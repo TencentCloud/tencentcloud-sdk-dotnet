@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyUploadResponse : AbstractModel
+    public class ApplyUploadResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>存储桶，用于上传接口 URL 的 bucket_name。</p>
         /// </summary>
-        [JsonProperty("StorageBucket")]
+        [Newtonsoft.Json.JsonProperty("StorageBucket")]
         public string StorageBucket{ get; set; }
 
         /// <summary>
         /// <p>存储园区，用于上传接口 Host 的 Region。</p>
         /// </summary>
-        [JsonProperty("StorageRegion")]
+        [Newtonsoft.Json.JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
         /// <p>点播会话，用于确认上传接口的参数 VodSessionKey。</p>
         /// </summary>
-        [JsonProperty("VodSessionKey")]
+        [Newtonsoft.Json.JsonProperty("VodSessionKey")]
         public string VodSessionKey{ get; set; }
 
         /// <summary>
         /// <p>媒体存储路径，用于上传接口存储媒体的对象键（Key）。</p>
         /// </summary>
-        [JsonProperty("MediaStoragePath")]
+        [Newtonsoft.Json.JsonProperty("MediaStoragePath")]
         public string MediaStoragePath{ get; set; }
 
         /// <summary>
         /// <p>封面存储路径，用于上传接口存储封面的对象键（Key）。</p>
         /// </summary>
-        [JsonProperty("CoverStoragePath")]
+        [Newtonsoft.Json.JsonProperty("CoverStoragePath")]
         public string CoverStoragePath{ get; set; }
 
         /// <summary>
         /// <p>临时凭证，用于上传接口的权限验证。</p>
         /// </summary>
-        [JsonProperty("TempCertificate")]
+        [Newtonsoft.Json.JsonProperty("TempCertificate")]
         public TempCertificate TempCertificate{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeBase : AbstractModel
+    public class KnowledgeBase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>知识库id</p>
         /// </summary>
-        [JsonProperty("KnowledgeBaseId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseId")]
         public string KnowledgeBaseId{ get; set; }
 
         /// <summary>
         /// <p>知识库名称</p>
         /// </summary>
-        [JsonProperty("KnowledgeBaseName")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseName")]
         public string KnowledgeBaseName{ get; set; }
 
         /// <summary>
         /// <p>知识库描述</p>
         /// </summary>
-        [JsonProperty("KnowledgeBaseDesc")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseDesc")]
         public string KnowledgeBaseDesc{ get; set; }
 
         /// <summary>
         /// <p>创建者subuin</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>文件数量</p>
         /// </summary>
-        [JsonProperty("FileNum")]
+        [Newtonsoft.Json.JsonProperty("FileNum")]
         public long? FileNum{ get; set; }
 
         /// <summary>
         /// <p>知识库关联的数据库列表，目前是只绑定一个数据源，数组预留拓展</p>
         /// </summary>
-        [JsonProperty("DatasourceIds")]
+        [Newtonsoft.Json.JsonProperty("DatasourceIds")]
         public string[] DatasourceIds{ get; set; }
 
         /// <summary>
         /// <p>知识库任务配置</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public KnowledgeTaskConfig Config{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAccessKeysRequest : AbstractModel
+    public class ListAccessKeysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定用户Uin，不填默认列出当前用户访问密钥
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public ulong? TargetUin{ get; set; }
 
 

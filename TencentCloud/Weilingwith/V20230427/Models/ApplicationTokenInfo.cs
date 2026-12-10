@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationTokenInfo : AbstractModel
+    public class ApplicationTokenInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用申请调用API的令牌
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDSPAAssessmentRiskLevelRequest : AbstractModel
+    public class ModifyDSPAAssessmentRiskLevelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// dspa实例id
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 风险等级名称
         /// </summary>
-        [JsonProperty("RiskLevelName")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelName")]
         public string RiskLevelName{ get; set; }
 
         /// <summary>
         /// 风险的描述
         /// </summary>
-        [JsonProperty("RiskLevelDescription")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelDescription")]
         public string RiskLevelDescription{ get; set; }
 
         /// <summary>
         /// 风险id
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public long? RiskId{ get; set; }
 
         /// <summary>
         /// 需要修改的风险列表
         /// </summary>
-        [JsonProperty("ModifyRiskItem")]
+        [Newtonsoft.Json.JsonProperty("ModifyRiskItem")]
         public RiskLevelMatrix[] ModifyRiskItem{ get; set; }
 
 

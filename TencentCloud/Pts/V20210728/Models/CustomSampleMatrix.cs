@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomSampleMatrix : AbstractModel
+    public class CustomSampleMatrix : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标名字
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 聚合函数
         /// </summary>
-        [JsonProperty("Aggregation")]
+        [Newtonsoft.Json.JsonProperty("Aggregation")]
         public string Aggregation{ get; set; }
 
         /// <summary>
         /// 指标单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 指标序列数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Streams")]
+        [Newtonsoft.Json.JsonProperty("Streams")]
         public SampleStream[] Streams{ get; set; }
 
         /// <summary>
         /// 两个时间点的时间间隔，单位纳秒
         /// </summary>
-        [JsonProperty("Step")]
+        [Newtonsoft.Json.JsonProperty("Step")]
         public long? Step{ get; set; }
 
 

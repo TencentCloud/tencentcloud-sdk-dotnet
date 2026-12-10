@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComponentVersionInfo : AbstractModel
+    public class ComponentVersionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本发布时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// 当前版本的所有copyright
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CopyrightList")]
+        [Newtonsoft.Json.JsonProperty("CopyrightList")]
         public string[] CopyrightList{ get; set; }
 
         /// <summary>
         /// 版本标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public string[] TagList{ get; set; }
 
 

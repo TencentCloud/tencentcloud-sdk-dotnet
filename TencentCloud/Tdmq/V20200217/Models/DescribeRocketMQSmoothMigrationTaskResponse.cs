@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRocketMQSmoothMigrationTaskResponse : AbstractModel
+    public class DescribeRocketMQSmoothMigrationTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 目标集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 源集群名称
         /// </summary>
-        [JsonProperty("SourceClusterName")]
+        [Newtonsoft.Json.JsonProperty("SourceClusterName")]
         public string SourceClusterName{ get; set; }
 
         /// <summary>
@@ -48,48 +46,48 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// VPC 私有网络
         /// OTHER 其它
         /// </summary>
-        [JsonProperty("ConnectionType")]
+        [Newtonsoft.Json.JsonProperty("ConnectionType")]
         public string ConnectionType{ get; set; }
 
         /// <summary>
         /// 源集群NameServer地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceClusterNameServer")]
+        [Newtonsoft.Json.JsonProperty("SourceClusterNameServer")]
         public string SourceClusterNameServer{ get; set; }
 
         /// <summary>
         /// 源集群所在私有网络ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 源集群所在子网ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 是否开启ACL
         /// </summary>
-        [JsonProperty("EnableACL")]
+        [Newtonsoft.Json.JsonProperty("EnableACL")]
         public bool? EnableACL{ get; set; }
 
         /// <summary>
         /// 源集群AccessKey
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// 元集群SecretKey
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskError")]
+        [Newtonsoft.Json.JsonProperty("TaskError")]
         public string TaskError{ get; set; }
 
         /// <summary>
@@ -117,33 +115,33 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// Completed 已完成
         /// Cancelled 已取消
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 主题类型分布情况
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicTypeDistribution")]
+        [Newtonsoft.Json.JsonProperty("TopicTypeDistribution")]
         public RocketMQTopicDistribution[] TopicTypeDistribution{ get; set; }
 
         /// <summary>
         /// 主题迁移进度分布情况
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicStageDistribution")]
+        [Newtonsoft.Json.JsonProperty("TopicStageDistribution")]
         public RocketMQMigrationTopicDistribution[] TopicStageDistribution{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

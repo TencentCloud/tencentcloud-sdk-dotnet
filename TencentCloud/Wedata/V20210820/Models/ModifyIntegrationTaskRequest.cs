@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIntegrationTaskRequest : AbstractModel
+    public class ModifyIntegrationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务信息
         /// </summary>
-        [JsonProperty("TaskInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskInfo")]
         public IntegrationTaskInfo TaskInfo{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 默认false . 为true时表示走回滚节点逻辑
         /// </summary>
-        [JsonProperty("RollbackFlag")]
+        [Newtonsoft.Json.JsonProperty("RollbackFlag")]
         public bool? RollbackFlag{ get; set; }
 
 

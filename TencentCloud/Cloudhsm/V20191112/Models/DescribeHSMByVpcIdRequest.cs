@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHSMByVpcIdRequest : AbstractModel
+    public class DescribeHSMByVpcIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC标识符
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

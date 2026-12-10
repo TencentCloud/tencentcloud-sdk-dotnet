@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAsrVocabRequest : AbstractModel
+    public class UpdateAsrVocabRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 热词表ID
         /// </summary>
-        [JsonProperty("VocabId")]
+        [Newtonsoft.Json.JsonProperty("VocabId")]
         public string VocabId{ get; set; }
 
         /// <summary>
         /// 热词表名称，长度在1-255之间
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 词权重数组，包含全部的热词和对应的权重。每个热词的长度不大于10个汉字或30个英文字符，权重为[1,11]之间整数或100，数组长度不大于1000 (注意：如果仅更新热词表名称或者描述字段，请求不用带本参数）
         /// </summary>
-        [JsonProperty("WordWeights")]
+        [Newtonsoft.Json.JsonProperty("WordWeights")]
         public HotWord[] WordWeights{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 当用户传此参数（参数长度大于0），即以此参数解析词权重，WordWeights会被忽略
         ///  (注意：如果仅更新热词表名称或者描述字段，请求不用带本参数）
         /// </summary>
-        [JsonProperty("WordWeightStr")]
+        [Newtonsoft.Json.JsonProperty("WordWeightStr")]
         public string WordWeightStr{ get; set; }
 
         /// <summary>
         /// 热词表描述，长度在0-1000之间
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

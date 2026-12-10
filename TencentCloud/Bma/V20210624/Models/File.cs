@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class File : AbstractModel
+    public class File : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件下载地址
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// 文件类型 1-委托书 2-授权书 5-存证证书 11-营业执照
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public long? FileType{ get; set; }
 
         /// <summary>
         /// 文件有效开始日期
         /// </summary>
-        [JsonProperty("ValidStartDate")]
+        [Newtonsoft.Json.JsonProperty("ValidStartDate")]
         public string ValidStartDate{ get; set; }
 
         /// <summary>
         /// 文件有效截止日期
         /// </summary>
-        [JsonProperty("ValidEndDate")]
+        [Newtonsoft.Json.JsonProperty("ValidEndDate")]
         public string ValidEndDate{ get; set; }
 
 

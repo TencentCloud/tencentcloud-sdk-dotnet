@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEventsAuditTrackRequest : AbstractModel
+    public class CreateEventsAuditTrackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>跟踪集名称，仅支持大小写字母、数字、-以及_的组合，3-48个字符</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>跟踪集状态（未开启：0；开启：1）</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>数据投递存储（目前支持 cos、cls、ckafka）</p>
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public Storage Storage{ get; set; }
 
         /// <summary>
         /// <p>数据过滤条件</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter Filters{ get; set; }
 
         /// <summary>
         /// <p>是否开启将集团成员操作日志投递到集团管理账号或者可信服务管理账号(0：未开启，1：开启，只能集团管理账号或者可信服务管理账号开启此项功能)</p>
         /// </summary>
-        [JsonProperty("TrackForAllMembers")]
+        [Newtonsoft.Json.JsonProperty("TrackForAllMembers")]
         public ulong? TrackForAllMembers{ get; set; }
 
 

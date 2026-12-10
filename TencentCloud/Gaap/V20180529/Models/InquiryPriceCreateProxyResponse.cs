@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceCreateProxyResponse : AbstractModel
+    public class InquiryPriceCreateProxyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道基础费用价格，单位：元/天。
         /// </summary>
-        [JsonProperty("ProxyDailyPrice")]
+        [Newtonsoft.Json.JsonProperty("ProxyDailyPrice")]
         public float? ProxyDailyPrice{ get; set; }
 
         /// <summary>
         /// 通道带宽费用梯度价格。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BandwidthUnitPrice")]
+        [Newtonsoft.Json.JsonProperty("BandwidthUnitPrice")]
         public BandwidthPriceGradient[] BandwidthUnitPrice{ get; set; }
 
         /// <summary>
         /// 通道基础费用折扣价格，单位：元/天。
         /// </summary>
-        [JsonProperty("DiscountProxyDailyPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountProxyDailyPrice")]
         public float? DiscountProxyDailyPrice{ get; set; }
 
         /// <summary>
         /// 价格使用的货币，支持人民币，美元等。
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// 通道的流量费用价格，单位: 元/GB
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlowUnitPrice")]
+        [Newtonsoft.Json.JsonProperty("FlowUnitPrice")]
         public float? FlowUnitPrice{ get; set; }
 
         /// <summary>
         /// 通道的流量费用折扣价格，单位:元/GB
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiscountFlowUnitPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountFlowUnitPrice")]
         public float? DiscountFlowUnitPrice{ get; set; }
 
         /// <summary>
         /// 精品BGP的带宽费用价格，单位: 元/Mbps/天
         /// </summary>
-        [JsonProperty("Cn2BandwidthPrice")]
+        [Newtonsoft.Json.JsonProperty("Cn2BandwidthPrice")]
         public float? Cn2BandwidthPrice{ get; set; }
 
         /// <summary>
         /// 精品BGP的折后带宽费用价格，单位: 元/Mbps/天
         /// </summary>
-        [JsonProperty("Cn2BandwidthPriceWithDiscount")]
+        [Newtonsoft.Json.JsonProperty("Cn2BandwidthPriceWithDiscount")]
         public float? Cn2BandwidthPriceWithDiscount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

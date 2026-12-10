@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplatePolicy : AbstractModel
+    public class TemplatePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 保护策略ID列表
         /// </summary>
-        [JsonProperty("TemplatePolicyIdList")]
+        [Newtonsoft.Json.JsonProperty("TemplatePolicyIdList")]
         public string[] TemplatePolicyIdList{ get; set; }
 
         /// <summary>
         /// 策略规则
         /// </summary>
-        [JsonProperty("TemplatePolicyRule")]
+        [Newtonsoft.Json.JsonProperty("TemplatePolicyRule")]
         public string TemplatePolicyRule{ get; set; }
 
         /// <summary>
         /// 护栏策略生效处理策略 1:顺序执行，2:暂停
         /// </summary>
-        [JsonProperty("TemplatePolicyDealType")]
+        [Newtonsoft.Json.JsonProperty("TemplatePolicyDealType")]
         public long? TemplatePolicyDealType{ get; set; }
 
 

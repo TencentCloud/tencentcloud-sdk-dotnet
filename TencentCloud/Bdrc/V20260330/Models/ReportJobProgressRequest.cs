@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportJobProgressRequest : AbstractModel
+    public class ReportJobProgressRequest : TencentCloud.Common.AbstractModel
     {
         
 

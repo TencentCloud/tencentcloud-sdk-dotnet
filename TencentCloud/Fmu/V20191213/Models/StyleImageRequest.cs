@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Fmu.V20191213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StyleImageRequest : AbstractModel
+    public class StyleImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 滤镜类型，取值如下： 
         /// 1.白茶；2 白皙；3.初夏；4.东京；5.告白；6.暖阳；7.蔷薇；8.清澄；9.清透；10.甜薄荷；11.默认；12.心动；13.哑灰；14.樱桃布丁；15.自然；16.清逸；17.黑白；18.水果；19.爱情；20.冬日；21.相片；22.夏日；23.香氛；24.魅惑；25.悸动；26.沙滩；27.街拍；28.甜美；29.初吻；30.午后。
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public long? FilterType{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Fmu.V20191213.Models
         /// 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// 暂不支持带有alpha透明通道的图片。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Fmu.V20191213.Models
         /// 支持PNG、JPG、JPEG、BMP 等图片格式，不支持 GIF 图片。
         /// 暂不支持带有alpha透明通道的图片。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 滤镜效果，取值[0,100]，0表示无效果，100表示满滤镜效果。默认值为80。
         /// </summary>
-        [JsonProperty("FilterDegree")]
+        [Newtonsoft.Json.JsonProperty("FilterDegree")]
         public long? FilterDegree{ get; set; }
 
         /// <summary>
         /// 返回图像方式（base64 或 url ) ，二选一。url有效期为1天。默认值为base64。
         /// </summary>
-        [JsonProperty("RspImgType")]
+        [Newtonsoft.Json.JsonProperty("RspImgType")]
         public string RspImgType{ get; set; }
 
 

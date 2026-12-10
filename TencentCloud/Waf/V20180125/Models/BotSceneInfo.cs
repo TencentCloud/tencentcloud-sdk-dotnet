@@ -17,209 +17,207 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotSceneInfo : AbstractModel
+    public class BotSceneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景ID
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
         /// <summary>
         /// 场景类型，default:默认场景,custom:非默认场景
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 场景名
         /// </summary>
-        [JsonProperty("SceneName")]
+        [Newtonsoft.Json.JsonProperty("SceneName")]
         public string SceneName{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// 场景模板类型，登录: login  秒杀:seckill  爬内容：crawl 自定义: custom
         /// </summary>
-        [JsonProperty("BusinessType")]
+        [Newtonsoft.Json.JsonProperty("BusinessType")]
         public string[] BusinessType{ get; set; }
 
         /// <summary>
         /// 客户端类型，浏览器/H5 : browser  小程序: miniApp  App:
         /// </summary>
-        [JsonProperty("ClientType")]
+        [Newtonsoft.Json.JsonProperty("ClientType")]
         public string[] ClientType{ get; set; }
 
         /// <summary>
         /// 优先级
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 匹配范围
         /// </summary>
-        [JsonProperty("MatchCondition")]
+        [Newtonsoft.Json.JsonProperty("MatchCondition")]
         public BotSceneMatchCondition[] MatchCondition{ get; set; }
 
         /// <summary>
         /// 场景开关
         /// </summary>
-        [JsonProperty("SceneStatus")]
+        [Newtonsoft.Json.JsonProperty("SceneStatus")]
         public bool? SceneStatus{ get; set; }
 
         /// <summary>
         /// 前端对抗开关
         /// </summary>
-        [JsonProperty("JsInjectStatus")]
+        [Newtonsoft.Json.JsonProperty("JsInjectStatus")]
         public bool? JsInjectStatus{ get; set; }
 
         /// <summary>
         /// AI开关
         /// </summary>
-        [JsonProperty("AIStatus")]
+        [Newtonsoft.Json.JsonProperty("AIStatus")]
         public bool? AIStatus{ get; set; }
 
         /// <summary>
         /// TI开关
         /// </summary>
-        [JsonProperty("TIStatus")]
+        [Newtonsoft.Json.JsonProperty("TIStatus")]
         public bool? TIStatus{ get; set; }
 
         /// <summary>
         /// 智能统计开关
         /// </summary>
-        [JsonProperty("StatisticStatus")]
+        [Newtonsoft.Json.JsonProperty("StatisticStatus")]
         public bool? StatisticStatus{ get; set; }
 
         /// <summary>
         /// 动作策略数量
         /// </summary>
-        [JsonProperty("ActionRuleCount")]
+        [Newtonsoft.Json.JsonProperty("ActionRuleCount")]
         public long? ActionRuleCount{ get; set; }
 
         /// <summary>
         /// 自定义规则数量
         /// </summary>
-        [JsonProperty("UCBCount")]
+        [Newtonsoft.Json.JsonProperty("UCBCount")]
         public long? UCBCount{ get; set; }
 
         /// <summary>
         /// 场景的匹配范围，global-全部匹配 custom-自定义匹配范围
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
         /// <summary>
         /// 匹配条件间的与或关系
         /// </summary>
-        [JsonProperty("ActionMatchType")]
+        [Newtonsoft.Json.JsonProperty("ActionMatchType")]
         public string ActionMatchType{ get; set; }
 
         /// <summary>
         /// UA模块开关
         /// </summary>
-        [JsonProperty("UAStatus")]
+        [Newtonsoft.Json.JsonProperty("UAStatus")]
         public bool? UAStatus{ get; set; }
 
         /// <summary>
         /// 简易模式场景：前端对抗对应mysql的记录id
         /// </summary>
-        [JsonProperty("JsInjectRuleId")]
+        [Newtonsoft.Json.JsonProperty("JsInjectRuleId")]
         public long? JsInjectRuleId{ get; set; }
 
         /// <summary>
         /// 简易模式场景：前端对抗配置动作
         /// </summary>
-        [JsonProperty("JsInjectAction")]
+        [Newtonsoft.Json.JsonProperty("JsInjectAction")]
         public long? JsInjectAction{ get; set; }
 
         /// <summary>
         /// 简易模式场景：前端对抗重定向路径
         /// </summary>
-        [JsonProperty("JsInjectRedirect")]
+        [Newtonsoft.Json.JsonProperty("JsInjectRedirect")]
         public string JsInjectRedirect{ get; set; }
 
         /// <summary>
         /// 简易模式场景：动作策略信息  PS:简易模式只有一个动作策略
         /// </summary>
-        [JsonProperty("ActionRuleList")]
+        [Newtonsoft.Json.JsonProperty("ActionRuleList")]
         public BotSceneActionRule[] ActionRuleList{ get; set; }
 
         /// <summary>
         /// 简易模式场景：monitor-观察 intercept-拦截 custom-自定义
         /// </summary>
-        [JsonProperty("BotIdPattern")]
+        [Newtonsoft.Json.JsonProperty("BotIdPattern")]
         public string BotIdPattern{ get; set; }
 
         /// <summary>
         /// 简易模式场景：bot_id规则总数
         /// </summary>
-        [JsonProperty("BotIdCount")]
+        [Newtonsoft.Json.JsonProperty("BotIdCount")]
         public long? BotIdCount{ get; set; }
 
         /// <summary>
         /// 简易模式场景：观察动作的规则总数
         /// </summary>
-        [JsonProperty("BotIdMonitorCount")]
+        [Newtonsoft.Json.JsonProperty("BotIdMonitorCount")]
         public long? BotIdMonitorCount{ get; set; }
 
         /// <summary>
         /// 简易模式场景：拦截动作的规则总数
         /// </summary>
-        [JsonProperty("BotIdInterceptCount")]
+        [Newtonsoft.Json.JsonProperty("BotIdInterceptCount")]
         public long? BotIdInterceptCount{ get; set; }
 
         /// <summary>
         /// 创建场景时选择的规则集
         /// </summary>
-        [JsonProperty("RuleSetSelection")]
+        [Newtonsoft.Json.JsonProperty("RuleSetSelection")]
         public string[] RuleSetSelection{ get; set; }
 
         /// <summary>
         /// 改场景的bot token列表
         /// </summary>
-        [JsonProperty("TokenList")]
+        [Newtonsoft.Json.JsonProperty("TokenList")]
         public BotToken[] TokenList{ get; set; }
 
         /// <summary>
         /// 简易模式场景：重定向动作的规则总数
         /// </summary>
-        [JsonProperty("BotIdRedirectCount")]
+        [Newtonsoft.Json.JsonProperty("BotIdRedirectCount")]
         public long? BotIdRedirectCount{ get; set; }
 
         /// <summary>
         /// 简易模式场景：人机识别动作的规则总数
         /// </summary>
-        [JsonProperty("BotIdCaptchaCount")]
+        [Newtonsoft.Json.JsonProperty("BotIdCaptchaCount")]
         public long? BotIdCaptchaCount{ get; set; }
 
         /// <summary>
         /// 简易模式场景：防护等级
         /// </summary>
-        [JsonProperty("BotIdProtectLevel")]
+        [Newtonsoft.Json.JsonProperty("BotIdProtectLevel")]
         public string BotIdProtectLevel{ get; set; }
 
         /// <summary>
         /// 简易模式场景：全局重定向路径
         /// </summary>
-        [JsonProperty("BotIdGlobalRedirect")]
+        [Newtonsoft.Json.JsonProperty("BotIdGlobalRedirect")]
         public string BotIdGlobalRedirect{ get; set; }
 
         /// <summary>
         /// 简易模式场景：JS校验动作的规则总数
         /// </summary>
-        [JsonProperty("BotIdJsChallengeCount")]
+        [Newtonsoft.Json.JsonProperty("BotIdJsChallengeCount")]
         public long? BotIdJsChallengeCount{ get; set; }
 
 

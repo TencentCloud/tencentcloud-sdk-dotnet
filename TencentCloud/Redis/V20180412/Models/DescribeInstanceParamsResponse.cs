@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceParamsResponse : AbstractModel
+    public class DescribeInstanceParamsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数列表总数量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 实例枚举类型参数。
         /// </summary>
-        [JsonProperty("InstanceEnumParam")]
+        [Newtonsoft.Json.JsonProperty("InstanceEnumParam")]
         public InstanceEnumParam[] InstanceEnumParam{ get; set; }
 
         /// <summary>
         /// 实例整型参数。
         /// </summary>
-        [JsonProperty("InstanceIntegerParam")]
+        [Newtonsoft.Json.JsonProperty("InstanceIntegerParam")]
         public InstanceIntegerParam[] InstanceIntegerParam{ get; set; }
 
         /// <summary>
         /// 实例字符型参数。
         /// </summary>
-        [JsonProperty("InstanceTextParam")]
+        [Newtonsoft.Json.JsonProperty("InstanceTextParam")]
         public InstanceTextParam[] InstanceTextParam{ get; set; }
 
         /// <summary>
         /// 实例多选项型参数。
         /// </summary>
-        [JsonProperty("InstanceMultiParam")]
+        [Newtonsoft.Json.JsonProperty("InstanceMultiParam")]
         public InstanceMultiParam[] InstanceMultiParam{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

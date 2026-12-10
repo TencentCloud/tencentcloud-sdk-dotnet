@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigExtraInfo : AbstractModel
+    public class ConfigExtraInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 采集规则扩展配置ID
         /// </summary>
-        [JsonProperty("ConfigExtraId")]
+        [Newtonsoft.Json.JsonProperty("ConfigExtraId")]
         public string ConfigExtraId{ get; set; }
 
         /// <summary>
         /// 采集规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 日志主题ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
@@ -48,108 +46,108 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - container_file 标准文件
         /// - host_file 节点文件
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 节点文件配置信息
         /// </summary>
-        [JsonProperty("HostFile")]
+        [Newtonsoft.Json.JsonProperty("HostFile")]
         public HostFileInfo HostFile{ get; set; }
 
         /// <summary>
         /// 容器文件路径信息
         /// </summary>
-        [JsonProperty("ContainerFile")]
+        [Newtonsoft.Json.JsonProperty("ContainerFile")]
         public ContainerFileInfo ContainerFile{ get; set; }
 
         /// <summary>
         /// 容器标准输出信息
         /// </summary>
-        [JsonProperty("ContainerStdout")]
+        [Newtonsoft.Json.JsonProperty("ContainerStdout")]
         public ContainerStdoutInfo ContainerStdout{ get; set; }
 
         /// <summary>
         /// 日志格式化方式
         /// </summary>
-        [JsonProperty("LogFormat")]
+        [Newtonsoft.Json.JsonProperty("LogFormat")]
         public string LogFormat{ get; set; }
 
         /// <summary>
         /// 采集的日志类型，json_log代表json格式日志，delimiter_log代表分隔符格式日志，minimalist_log代表极简日志，multiline_log代表多行日志，fullregex_log代表完整正则，默认为minimalist_log
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// 提取规则，如果设置了ExtractRule，则必须设置LogType
         /// </summary>
-        [JsonProperty("ExtractRule")]
+        [Newtonsoft.Json.JsonProperty("ExtractRule")]
         public ExtractRuleInfo ExtractRule{ get; set; }
 
         /// <summary>
         /// 采集黑名单路径列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExcludePaths")]
+        [Newtonsoft.Json.JsonProperty("ExcludePaths")]
         public ExcludePathInfo[] ExcludePaths{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// - 时间格式：yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// - 时间格式：yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 用户自定义解析字符串
         /// </summary>
-        [JsonProperty("UserDefineRule")]
+        [Newtonsoft.Json.JsonProperty("UserDefineRule")]
         public string UserDefineRule{ get; set; }
 
         /// <summary>
         /// 机器组ID
         /// - 通过[获取机器组列表](https://cloud.tencent.com/document/api/614/56438)获取机器组Id。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 自建采集配置标
         /// </summary>
-        [JsonProperty("ConfigFlag")]
+        [Newtonsoft.Json.JsonProperty("ConfigFlag")]
         public string ConfigFlag{ get; set; }
 
         /// <summary>
         /// 日志集ID
         /// - 通过[获取日志集列表](https://cloud.tencent.com/document/api/614/58624)获取日志集Id。
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// 日志集name
         /// </summary>
-        [JsonProperty("LogsetName")]
+        [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
         /// <summary>
         /// 日志主题name
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 采集相关配置信息。详情见 CollectInfo复杂类型配置。
         /// </summary>
-        [JsonProperty("CollectInfos")]
+        [Newtonsoft.Json.JsonProperty("CollectInfos")]
         public CollectInfo[] CollectInfos{ get; set; }
 
         /// <summary>
@@ -159,7 +157,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - ClsAgentParseFailMerge(合并解析失败日志)，取值范围: true或false
         /// 样例：{"ClsAgentFileTimeout":0,"ClsAgentMaxDepth":10,"ClsAgentParseFailMerge":true}
         /// </summary>
-        [JsonProperty("AdvancedConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvancedConfig")]
         public string AdvancedConfig{ get; set; }
 
 

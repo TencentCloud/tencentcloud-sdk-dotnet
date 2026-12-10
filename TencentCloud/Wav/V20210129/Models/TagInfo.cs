@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagInfo : AbstractModel
+    public class TagInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签名称, 最大长度限制15个字符
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 标签组排序,值越大,排序越靠前
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public ulong? Sort{ get; set; }
 
 

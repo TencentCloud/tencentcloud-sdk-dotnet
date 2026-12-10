@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaterialMovedEvent : AbstractModel
+    public class MaterialMovedEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要移动的媒体 Id 列表。
         /// </summary>
-        [JsonProperty("MaterialIdSet")]
+        [Newtonsoft.Json.JsonProperty("MaterialIdSet")]
         public string[] MaterialIdSet{ get; set; }
 
         /// <summary>
         /// 源媒体归属。
         /// </summary>
-        [JsonProperty("SourceOwner")]
+        [Newtonsoft.Json.JsonProperty("SourceOwner")]
         public Entity SourceOwner{ get; set; }
 
         /// <summary>
         /// 源媒体分类路径。
         /// </summary>
-        [JsonProperty("SourceClassPath")]
+        [Newtonsoft.Json.JsonProperty("SourceClassPath")]
         public string SourceClassPath{ get; set; }
 
         /// <summary>
         /// 目标媒体分类归属。
         /// </summary>
-        [JsonProperty("DestinationOwner")]
+        [Newtonsoft.Json.JsonProperty("DestinationOwner")]
         public Entity DestinationOwner{ get; set; }
 
         /// <summary>
         /// 目标媒体分类路径。
         /// </summary>
-        [JsonProperty("DestinationClassPath")]
+        [Newtonsoft.Json.JsonProperty("DestinationClassPath")]
         public string DestinationClassPath{ get; set; }
 
 

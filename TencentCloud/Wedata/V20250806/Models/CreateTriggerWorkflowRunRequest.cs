@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTriggerWorkflowRunRequest : AbstractModel
+    public class CreateTriggerWorkflowRunRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 工作流ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 自定义运行参数，如果为空或者null则使用工作流最新配置
         /// </summary>
-        [JsonProperty("AdvancedParams")]
+        [Newtonsoft.Json.JsonProperty("AdvancedParams")]
         public SchedulingParameter[] AdvancedParams{ get; set; }
 
         /// <summary>
         /// 本次需要运行指定的任务ID集合，如果为null或为空则运行全部
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// 指定的调度资源组id，为空默认原资源组
         /// </summary>
-        [JsonProperty("SchedulingResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("SchedulingResourceGroupId")]
         public string SchedulingResourceGroupId{ get; set; }
 
         /// <summary>
         /// 指定的集成资源组id，为空默认原资源组
         /// </summary>
-        [JsonProperty("IntegrationResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroupId")]
         public string IntegrationResourceGroupId{ get; set; }
 
 

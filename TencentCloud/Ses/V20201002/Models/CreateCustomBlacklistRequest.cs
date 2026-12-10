@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomBlacklistRequest : AbstractModel
+    public class CreateCustomBlacklistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 添加到黑名单的邮件地址
         /// </summary>
-        [JsonProperty("Emails")]
+        [Newtonsoft.Json.JsonProperty("Emails")]
         public string[] Emails{ get; set; }
 
         /// <summary>
         /// 过期日期
         /// </summary>
-        [JsonProperty("ExpireDate")]
+        [Newtonsoft.Json.JsonProperty("ExpireDate")]
         public string ExpireDate{ get; set; }
 
 

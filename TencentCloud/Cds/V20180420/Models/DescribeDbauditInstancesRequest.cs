@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cds.V20180420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDbauditInstancesRequest : AbstractModel
+    public class DescribeDbauditInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询条件地域
         /// </summary>
-        [JsonProperty("SearchRegion")]
+        [Newtonsoft.Json.JsonProperty("SearchRegion")]
         public string SearchRegion{ get; set; }
 
         /// <summary>
         /// 限制数目，默认10， 最大50
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认1
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

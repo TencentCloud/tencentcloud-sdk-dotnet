@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationRecordSummary : AbstractModel
+    public class ConversationRecordSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>回复记录 ID，对应 messages 中回复消息的 record_id</p>
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// <p>用户提问记录 ID，对应 messages 中用户消息的 record_id</p>
         /// </summary>
-        [JsonProperty("RelatedRecordId")]
+        [Newtonsoft.Json.JsonProperty("RelatedRecordId")]
         public string RelatedRecordId{ get; set; }
 
         /// <summary>
         /// <p>单次对话耗时信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeUsage")]
+        [Newtonsoft.Json.JsonProperty("TimeUsage")]
         public ConversationRecordTimeUsage TimeUsage{ get; set; }
 
         /// <summary>
         /// <p>单次对话 token 消耗信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TokenUsage")]
+        [Newtonsoft.Json.JsonProperty("TokenUsage")]
         public ConversationRecordTokenUsage TokenUsage{ get; set; }
 
         /// <summary>
         /// <p>单次对话失败信息；成功时为空</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public ConversationRecordErrorInfo ErrorInfo{ get; set; }
 
         /// <summary>
         /// <p>单次员工助理对话当前状态</p><p>枚举值：</p><ul><li>pending： 待处理</li><li>processing： 处理中</li><li>success： 成功</li><li>failed： 失败</li><li>stop： 停止</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

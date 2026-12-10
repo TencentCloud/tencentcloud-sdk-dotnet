@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWeChatBillDetailsResponse : AbstractModel
+    public class GetWeChatBillDetailsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否还有下一页。
         /// - 该字段为true时，需要将NextCursor的值作为入参Cursor继续调用本接口。
         /// </summary>
-        [JsonProperty("HasNextPage")]
+        [Newtonsoft.Json.JsonProperty("HasNextPage")]
         public bool? HasNextPage{ get; set; }
 
         /// <summary>
         /// 下一页的游标，用于分页。
         /// </summary>
-        [JsonProperty("NextCursor")]
+        [Newtonsoft.Json.JsonProperty("NextCursor")]
         public ulong? NextCursor{ get; set; }
 
         /// <summary>
         /// 数据。
         /// </summary>
-        [JsonProperty("WeChatBillDetails")]
+        [Newtonsoft.Json.JsonProperty("WeChatBillDetails")]
         public WeChatBillDetail[] WeChatBillDetails{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

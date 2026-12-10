@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyJobItem : AbstractModel
+    public class CopyJobItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要复制的作业serial id</p>
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// <p>目标集群的cluster serial id</p>
         /// </summary>
-        [JsonProperty("TargetClusterId")]
+        [Newtonsoft.Json.JsonProperty("TargetClusterId")]
         public string TargetClusterId{ get; set; }
 
         /// <summary>
         /// <p>需要复制的作业名称</p>
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// <p>新作业的名称</p>
         /// </summary>
-        [JsonProperty("TargetName")]
+        [Newtonsoft.Json.JsonProperty("TargetName")]
         public string TargetName{ get; set; }
 
         /// <summary>
         /// <p>新作业的目录id</p>
         /// </summary>
-        [JsonProperty("TargetFolderId")]
+        [Newtonsoft.Json.JsonProperty("TargetFolderId")]
         public string TargetFolderId{ get; set; }
 
         /// <summary>
         /// <p>作业类型</p><p>枚举值：</p><ul><li>1： sql作业</li><li>2： jar作业</li><li>4： python作业</li></ul>
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public long? JobType{ get; set; }
 
 

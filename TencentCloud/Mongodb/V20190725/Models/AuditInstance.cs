@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditInstance : AbstractModel
+    public class AuditInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 审计状态。
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public string AuditStatus{ get; set; }
 
         /// <summary>
         /// 是否存在审计任务，0：无任务，1：创建中，2：关闭中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuditTask")]
+        [Newtonsoft.Json.JsonProperty("AuditTask")]
         public long? AuditTask{ get; set; }
 
         /// <summary>
         /// 审计日志过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LogExpireDay")]
         public long? LogExpireDay{ get; set; }
 
         /// <summary>
         /// 高频日志过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HighLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("HighLogExpireDay")]
         public long? HighLogExpireDay{ get; set; }
 
         /// <summary>
         /// 低频日志过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LowLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LowLogExpireDay")]
         public long? LowLogExpireDay{ get; set; }
 
         /// <summary>
         /// 费用信息。
         /// </summary>
-        [JsonProperty("BillingAmount")]
+        [Newtonsoft.Json.JsonProperty("BillingAmount")]
         public float? BillingAmount{ get; set; }
 
         /// <summary>
         /// 高频存储容量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HighRealStorage")]
+        [Newtonsoft.Json.JsonProperty("HighRealStorage")]
         public float? HighRealStorage{ get; set; }
 
         /// <summary>
         /// 低频存储容量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LowRealStorage")]
+        [Newtonsoft.Json.JsonProperty("LowRealStorage")]
         public float? LowRealStorage{ get; set; }
 
         /// <summary>
         /// 实例详情。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("InstanceInfo")]
         public InstanceInfo InstanceInfo{ get; set; }
 
         /// <summary>
         /// 性能分析
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PerformancesAnalyse")]
+        [Newtonsoft.Json.JsonProperty("PerformancesAnalyse")]
         public long? PerformancesAnalyse{ get; set; }
 
         /// <summary>
         /// true表示全审计，false表示规则审计
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuditAll")]
+        [Newtonsoft.Json.JsonProperty("AuditAll")]
         public bool? AuditAll{ get; set; }
 
         /// <summary>
         /// 实例审计最近一次的开通时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateAt")]
+        [Newtonsoft.Json.JsonProperty("CreateAt")]
         public string CreateAt{ get; set; }
 
         /// <summary>
         /// 实例绑定的规则模版ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateIds")]
         public string[] RuleTemplateIds{ get; set; }
 
         /// <summary>
         /// 是否开启投递：ON，OFF
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Deliver")]
+        [Newtonsoft.Json.JsonProperty("Deliver")]
         public string Deliver{ get; set; }
 
         /// <summary>
         /// 日志投递信息
         /// </summary>
-        [JsonProperty("DeliverSummary")]
+        [Newtonsoft.Json.JsonProperty("DeliverSummary")]
         public DeliverSummary[] DeliverSummary{ get; set; }
 
         /// <summary>
         /// 旧规则
         /// </summary>
-        [JsonProperty("OldRule")]
+        [Newtonsoft.Json.JsonProperty("OldRule")]
         public bool? OldRule{ get; set; }
 
         /// <summary>
         /// 实际存储容量
         /// </summary>
-        [JsonProperty("RealStorage")]
+        [Newtonsoft.Json.JsonProperty("RealStorage")]
         public float? RealStorage{ get; set; }
 
 

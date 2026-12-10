@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegistryMirror : AbstractModel
+    public class RegistryMirror : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>源仓库，例如 docker.io / registry.k8s.io</p>
         /// </summary>
-        [JsonProperty("Registry")]
+        [Newtonsoft.Json.JsonProperty("Registry")]
         public string Registry{ get; set; }
 
         /// <summary>
         /// <p>镜像加速地址列表，按顺序写入 hosts.toml</p>
         /// </summary>
-        [JsonProperty("Endpoints")]
+        [Newtonsoft.Json.JsonProperty("Endpoints")]
         public string[] Endpoints{ get; set; }
 
         /// <summary>
         /// <p>是否在 hosts.toml 中写入 override_path，为 true 时镜像 endpoints 路径不再追加 namespace 后缀</p>
         /// </summary>
-        [JsonProperty("OverridePath")]
+        [Newtonsoft.Json.JsonProperty("OverridePath")]
         public bool? OverridePath{ get; set; }
 
 

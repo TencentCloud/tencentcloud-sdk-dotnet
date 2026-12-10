@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClsAnonymousInfo : AbstractModel
+    public class ClsAnonymousInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作列表，支持 trackLog 和 realtimeProducer
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operations")]
+        [Newtonsoft.Json.JsonProperty("Operations")]
         public string[] Operations{ get; set; }
 
         /// <summary>
         /// 条件列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public ClsConditionInfo[] Conditions{ get; set; }
 
 

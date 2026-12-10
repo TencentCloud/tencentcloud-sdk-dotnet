@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomField : AbstractModel
+    public class CustomField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 字段内容
         /// </summary>
-        [JsonProperty("Val")]
+        [Newtonsoft.Json.JsonProperty("Val")]
         public string Val{ get; set; }
 
 

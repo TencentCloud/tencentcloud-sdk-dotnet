@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineComparisonModelSummary : AbstractModel
+    public class BaselineComparisonModelSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型身份
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public ComparisonModelIdentity Model{ get; set; }
 
         /// <summary>
         /// 该模型身份下的可对比基线，按更新时间降序、基线ID升序
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Baselines")]
+        [Newtonsoft.Json.JsonProperty("Baselines")]
         public BaselineComparisonBrief[] Baselines{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TelegramChannelConfig : AbstractModel
+    public class TelegramChannelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Telegram Bot Token</p>
         /// </summary>
-        [JsonProperty("BotToken")]
+        [Newtonsoft.Json.JsonProperty("BotToken")]
         public string BotToken{ get; set; }
 
 

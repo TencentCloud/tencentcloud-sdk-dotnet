@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TigaMainClassMode : AbstractModel
+    public class TigaMainClassMode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MainclassID
         /// </summary>
-        [JsonProperty("TypeID")]
+        [Newtonsoft.Json.JsonProperty("TypeID")]
         public string TypeID{ get; set; }
 
         /// <summary>
         /// 防护模式，0表示观察，1表示拦截
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
 

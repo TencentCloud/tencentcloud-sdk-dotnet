@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateImageRequest : AbstractModel
+    public class CreateImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云桌面实例ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>镜像名称。只支持中文、字母、数字或连接符号&quot;-&quot;，且最多60个字符。<br>默认值：空。</p>
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// <p>镜像的描述信息。支持英文或中文字符，最多60个字符。<br>默认值：空。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>基于实例创建整机镜像时，指定包含在镜像里的数据盘ID。</p>
         /// </summary>
-        [JsonProperty("DataDiskIds")]
+        [Newtonsoft.Json.JsonProperty("DataDiskIds")]
         public string[] DataDiskIds{ get; set; }
 
 

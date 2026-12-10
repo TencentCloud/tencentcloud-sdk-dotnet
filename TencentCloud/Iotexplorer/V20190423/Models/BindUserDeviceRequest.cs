@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindUserDeviceRequest : AbstractModel
+    public class BindUserDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 AppKey，用于解析 IotAppID 并完成签名校验</p>
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// <p>产品 ID</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>设备名（禁止使用虚拟设备名 ~virtualDev）</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>用户 OpenID，用于定位 / 兜底创建 App 用户</p>
         /// </summary>
-        [JsonProperty("OpenID")]
+        [Newtonsoft.Json.JsonProperty("OpenID")]
         public string OpenID{ get; set; }
 
         /// <summary>
         /// <p>家庭名，默认 default</p>
         /// </summary>
-        [JsonProperty("FamilyName")]
+        [Newtonsoft.Json.JsonProperty("FamilyName")]
         public string FamilyName{ get; set; }
 
         /// <summary>
         /// <p>房间 ID，默认 &quot;0&quot;</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// <p>用户昵称（仅首次创建用户时使用）</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceRegionInfo : AbstractModel
+    public class DescribeInstanceRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎部署地域信息
         /// </summary>
-        [JsonProperty("EngineRegion")]
+        [Newtonsoft.Json.JsonProperty("EngineRegion")]
         public string EngineRegion{ get; set; }
 
         /// <summary>
         /// 引擎在该地域的副本数
         /// </summary>
-        [JsonProperty("Replica")]
+        [Newtonsoft.Json.JsonProperty("Replica")]
         public long? Replica{ get; set; }
 
         /// <summary>
         /// 引擎在该地域的规格id
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public string SpecId{ get; set; }
 
         /// <summary>
         /// 客户端内网的网络信息
         /// </summary>
-        [JsonProperty("IntranetVpcInfos")]
+        [Newtonsoft.Json.JsonProperty("IntranetVpcInfos")]
         public VpcInfo[] IntranetVpcInfos{ get; set; }
 
         /// <summary>
         /// 控制台内网的网络信息
         /// </summary>
-        [JsonProperty("ConsoleIntranetVpcInfos")]
+        [Newtonsoft.Json.JsonProperty("ConsoleIntranetVpcInfos")]
         public VpcInfo[] ConsoleIntranetVpcInfos{ get; set; }
 
         /// <summary>
         /// 是否开公网
         /// </summary>
-        [JsonProperty("EnableClientInternet")]
+        [Newtonsoft.Json.JsonProperty("EnableClientInternet")]
         public bool? EnableClientInternet{ get; set; }
 
         /// <summary>
         /// 限流客户端内网的网络信息
         /// </summary>
-        [JsonProperty("LimiterIntranetVpcInfos")]
+        [Newtonsoft.Json.JsonProperty("LimiterIntranetVpcInfos")]
         public VpcInfo[] LimiterIntranetVpcInfos{ get; set; }
 
         /// <summary>
         /// 是否为主地域，仅在服务治理中心多地域有效
         /// </summary>
-        [JsonProperty("MainRegion")]
+        [Newtonsoft.Json.JsonProperty("MainRegion")]
         public bool? MainRegion{ get; set; }
 
         /// <summary>
         /// 该地域所在的EKS集群
         /// </summary>
-        [JsonProperty("EKSClusterID")]
+        [Newtonsoft.Json.JsonProperty("EKSClusterID")]
         public string EKSClusterID{ get; set; }
 
 

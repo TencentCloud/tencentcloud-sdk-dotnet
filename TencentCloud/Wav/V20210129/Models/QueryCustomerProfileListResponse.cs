@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryCustomerProfileListResponse : AbstractModel
+    public class QueryCustomerProfileListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页游标，下次调用带上该值，则从当前的位置继续往后拉，以实现增量拉取。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NextCursor")]
+        [Newtonsoft.Json.JsonProperty("NextCursor")]
         public string NextCursor{ get; set; }
 
         /// <summary>
         /// 潜客客户存档信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageData")]
+        [Newtonsoft.Json.JsonProperty("PageData")]
         public CustomerProfile[] PageData{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

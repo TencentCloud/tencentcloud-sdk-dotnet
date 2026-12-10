@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStrategiesRequest : AbstractModel
+    public class DescribeStrategiesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品类型</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>执行区域：pre是前区，post 是后区</p>
         /// </summary>
-        [JsonProperty("ExecArea")]
+        [Newtonsoft.Json.JsonProperty("ExecArea")]
         public string ExecArea{ get; set; }
 
         /// <summary>
         /// <p>筛选条件</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public CommonFilter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>条数限制</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

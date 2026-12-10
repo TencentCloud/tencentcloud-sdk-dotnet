@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFunctionRuleRequest : AbstractModel
+    public class CreateFunctionRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 规则条件列表，相同触发规则的不同条件匹配项之间为或关系。
         /// </summary>
-        [JsonProperty("FunctionRuleConditions")]
+        [Newtonsoft.Json.JsonProperty("FunctionRuleConditions")]
         public FunctionRuleCondition[] FunctionRuleConditions{ get; set; }
 
         /// <summary>
@@ -43,31 +41,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> region：基于客户端 IP 的国家/地区选择函数。</li>
         /// 不填时默认为 direct 。
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// 指定执行的函数 ID。当 TriggerType 为 direct 或 TriggerType 不填时生效。
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
         /// 基于客户端 IP 国家/地区的函数选择配置，当 TriggerType 为 region 时生效且 RegionMappingSelections 必填。RegionMappingSelections 中至少包含一项 Regions 为 Default 的配置。
         /// </summary>
-        [JsonProperty("RegionMappingSelections")]
+        [Newtonsoft.Json.JsonProperty("RegionMappingSelections")]
         public FunctionRegionSelection[] RegionMappingSelections{ get; set; }
 
         /// <summary>
         /// 基于权重的函数选择配置，当 TriggerType 为 weight 时生效且 WeightedSelections 必填。WeightedSelections 中的所有权重之和需要为100。
         /// </summary>
-        [JsonProperty("WeightedSelections")]
+        [Newtonsoft.Json.JsonProperty("WeightedSelections")]
         public FunctionWeightedSelection[] WeightedSelections{ get; set; }
 
         /// <summary>
         /// 规则描述，最大支持 60 个字符。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

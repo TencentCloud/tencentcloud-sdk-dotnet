@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficMirrorFilter : AbstractModel
+    public class TrafficMirrorFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤规则的源网段
         /// </summary>
-        [JsonProperty("SrcNet")]
+        [Newtonsoft.Json.JsonProperty("SrcNet")]
         public string SrcNet{ get; set; }
 
         /// <summary>
         /// 过滤规则的目的网段
         /// </summary>
-        [JsonProperty("DstNet")]
+        [Newtonsoft.Json.JsonProperty("DstNet")]
         public string DstNet{ get; set; }
 
         /// <summary>
         /// 过滤规则的协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 过滤规则的源端口，默认值1-65535
         /// </summary>
-        [JsonProperty("SrcPort")]
+        [Newtonsoft.Json.JsonProperty("SrcPort")]
         public string SrcPort{ get; set; }
 
         /// <summary>
         /// 过滤规则的目的端口，默认值1-65535
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public string DstPort{ get; set; }
 
         /// <summary>
         /// 流量镜像过滤规则唯一ID。
         /// </summary>
-        [JsonProperty("TrafficMirrorFilterRuleId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorFilterRuleId")]
         public string TrafficMirrorFilterRuleId{ get; set; }
 
         /// <summary>
         /// 流量镜像过滤规则优先级。
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
         /// 流量镜像过滤规则策略，支持类型："ACCEPT", "DROP"。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 流量镜像过滤规则描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
 

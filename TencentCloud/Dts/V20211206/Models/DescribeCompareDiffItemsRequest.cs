@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCompareDiffItemsRequest : AbstractModel
+    public class DescribeCompareDiffItemsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>迁移任务 Id</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>校验任务 Id</p>
         /// </summary>
-        [JsonProperty("CompareTaskId")]
+        [Newtonsoft.Json.JsonProperty("CompareTaskId")]
         public string CompareTaskId{ get; set; }
 
         /// <summary>
         /// <p>数据库名</p>
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string DBName{ get; set; }
 
         /// <summary>
         /// <p>schema名</p>
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// <p>数据表名</p>
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>数据分块号</p>
         /// </summary>
-        [JsonProperty("ChunkId")]
+        [Newtonsoft.Json.JsonProperty("ChunkId")]
         public long? ChunkId{ get; set; }
 
         /// <summary>
         /// <p>分页条件，查询结果返回条数</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页条件，查询的起始位置</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

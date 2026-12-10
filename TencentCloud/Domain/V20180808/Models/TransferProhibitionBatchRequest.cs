@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransferProhibitionBatchRequest : AbstractModel
+    public class TransferProhibitionBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量操作的域名。
         /// 一次提交不大于4000个
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// true: 开启禁止域名转移状态。
         /// false：关闭禁止域名转移状态。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

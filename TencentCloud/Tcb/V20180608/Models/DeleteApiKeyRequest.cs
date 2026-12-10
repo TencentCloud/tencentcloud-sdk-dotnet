@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteApiKeyRequest : AbstractModel
+    public class DeleteApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境 ID，用于标识该密钥归属的云开发环境，不同环境之间的数据相互隔离
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 密钥的唯一标识符，用于精确定位指定的 API 密钥。可通过查询密钥列表接口获取
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
 

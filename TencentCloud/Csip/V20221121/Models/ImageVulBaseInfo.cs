@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageVulBaseInfo : AbstractModel
+    public class ImageVulBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>受影响的组件信息</p>
         /// </summary>
-        [JsonProperty("AffectedComponents")]
+        [Newtonsoft.Json.JsonProperty("AffectedComponents")]
         public VulAffectedComponent[] AffectedComponents{ get; set; }
 
         /// <summary>
         /// <p>漏洞名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>漏洞CVEID</p>
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
         /// <p>漏洞类别</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>漏洞发布时间</p>
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// <p>漏洞检测方式</p>
         /// </summary>
-        [JsonProperty("CheckMethod")]
+        [Newtonsoft.Json.JsonProperty("CheckMethod")]
         public string CheckMethod{ get; set; }
 
         /// <summary>
         /// <p>是否支持防御</p><p>枚举值：</p><ul><li>ENABLED： 支持防御</li><li>NOT_ENABLED： 不支持防御</li></ul>
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public string DefendStatus{ get; set; }
 
         /// <summary>
         /// <p>是否支持修复</p>
         /// </summary>
-        [JsonProperty("SupportFix")]
+        [Newtonsoft.Json.JsonProperty("SupportFix")]
         public bool? SupportFix{ get; set; }
 
         /// <summary>
         /// <p>CVSS分数</p>
         /// </summary>
-        [JsonProperty("CvssScore")]
+        [Newtonsoft.Json.JsonProperty("CvssScore")]
         public string CvssScore{ get; set; }
 
         /// <summary>
         /// <p>漏洞危害描述</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>漏洞描述</p>
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// <p>危害等级</p>
         /// </summary>
-        [JsonProperty("CVSSLevel")]
+        [Newtonsoft.Json.JsonProperty("CVSSLevel")]
         public string CVSSLevel{ get; set; }
 
         /// <summary>
         /// <p>主要影响类型</p>
         /// </summary>
-        [JsonProperty("VulAffect")]
+        [Newtonsoft.Json.JsonProperty("VulAffect")]
         public string VulAffect{ get; set; }
 
         /// <summary>
         /// <p>是否存在在野利用</p>
         /// </summary>
-        [JsonProperty("KVERecord")]
+        [Newtonsoft.Json.JsonProperty("KVERecord")]
         public bool? KVERecord{ get; set; }
 
         /// <summary>
         /// <p>EPSS 概率分数</p>
         /// </summary>
-        [JsonProperty("EPSSScore")]
+        [Newtonsoft.Json.JsonProperty("EPSSScore")]
         public float? EPSSScore{ get; set; }
 
         /// <summary>
         /// <p>影响厂商</p>
         /// </summary>
-        [JsonProperty("AffectVendor")]
+        [Newtonsoft.Json.JsonProperty("AffectVendor")]
         public string AffectVendor{ get; set; }
 
         /// <summary>
         /// <p>影响目标产品</p>
         /// </summary>
-        [JsonProperty("AffectProduct")]
+        [Newtonsoft.Json.JsonProperty("AffectProduct")]
         public string AffectProduct{ get; set; }
 
         /// <summary>
         /// <p>漏洞原理</p>
         /// </summary>
-        [JsonProperty("Mechanism")]
+        [Newtonsoft.Json.JsonProperty("Mechanism")]
         public string Mechanism{ get; set; }
 
         /// <summary>
         /// <p>攻击前提条件</p>
         /// </summary>
-        [JsonProperty("Precondition")]
+        [Newtonsoft.Json.JsonProperty("Precondition")]
         public string Precondition{ get; set; }
 
         /// <summary>
         /// <p>漏洞修复建议</p>
         /// </summary>
-        [JsonProperty("FixSolution")]
+        [Newtonsoft.Json.JsonProperty("FixSolution")]
         public string FixSolution{ get; set; }
 
         /// <summary>
         /// <p>漏洞相关链接</p>
         /// </summary>
-        [JsonProperty("RefLink")]
+        [Newtonsoft.Json.JsonProperty("RefLink")]
         public string RefLink{ get; set; }
 
         /// <summary>
         /// <p>漏洞标签</p>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string[] Label{ get; set; }
 
         /// <summary>
         /// <p>漏洞Id</p>
         /// </summary>
-        [JsonProperty("PocId")]
+        [Newtonsoft.Json.JsonProperty("PocId")]
         public string PocId{ get; set; }
 
 

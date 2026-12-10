@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVpcPeerConnectionRequest : AbstractModel
+    public class CreateVpcPeerConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本端VPC唯一ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 对端VPC唯一ID
         /// </summary>
-        [JsonProperty("PeerVpcId")]
+        [Newtonsoft.Json.JsonProperty("PeerVpcId")]
         public string PeerVpcId{ get; set; }
 
         /// <summary>
         /// 对端地域，取值范围为gz,sh,bj,hk,cd,de,sh_bm,gz_bm,bj_bm,cq_bm等
         /// </summary>
-        [JsonProperty("PeerRegion")]
+        [Newtonsoft.Json.JsonProperty("PeerRegion")]
         public string PeerRegion{ get; set; }
 
         /// <summary>
         /// 对等连接名称
         /// </summary>
-        [JsonProperty("VpcPeerConnectionName")]
+        [Newtonsoft.Json.JsonProperty("VpcPeerConnectionName")]
         public string VpcPeerConnectionName{ get; set; }
 
         /// <summary>
         /// 对端账户OwnerUin（默认值为本端账户）
         /// </summary>
-        [JsonProperty("PeerUin")]
+        [Newtonsoft.Json.JsonProperty("PeerUin")]
         public string PeerUin{ get; set; }
 
         /// <summary>
         /// 跨地域必传，带宽上限值
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
 

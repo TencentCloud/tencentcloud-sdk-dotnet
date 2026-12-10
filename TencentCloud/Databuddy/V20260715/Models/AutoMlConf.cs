@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoMlConf : AbstractModel
+    public class AutoMlConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评估指标：acc/auc/f1/mse/mae/rmse
         /// </summary>
-        [JsonProperty("EvaluationMetric")]
+        [Newtonsoft.Json.JsonProperty("EvaluationMetric")]
         public string EvaluationMetric{ get; set; }
 
         /// <summary>
         /// 搜索空间列表
         /// </summary>
-        [JsonProperty("SearchSpace")]
+        [Newtonsoft.Json.JsonProperty("SearchSpace")]
         public string[] SearchSpace{ get; set; }
 
         /// <summary>
         /// 最大运行时间（分钟），默认60
         /// </summary>
-        [JsonProperty("MaxRuntimeMinutes")]
+        [Newtonsoft.Json.JsonProperty("MaxRuntimeMinutes")]
         public long? MaxRuntimeMinutes{ get; set; }
 
         /// <summary>
         /// 最大运行次数，默认100
         /// </summary>
-        [JsonProperty("MaxRunCount")]
+        [Newtonsoft.Json.JsonProperty("MaxRunCount")]
         public long? MaxRunCount{ get; set; }
 
         /// <summary>
         /// 最大运行并发，默认1，最大100
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public long? MaxConcurrency{ get; set; }
 
 

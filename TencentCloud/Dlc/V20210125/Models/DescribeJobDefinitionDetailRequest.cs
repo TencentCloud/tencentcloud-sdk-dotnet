@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobDefinitionDetailRequest : AbstractModel
+    public class DescribeJobDefinitionDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业定义 ID。必填。</p>
         /// </summary>
-        [JsonProperty("JobDefinitionId")]
+        [Newtonsoft.Json.JsonProperty("JobDefinitionId")]
         public string JobDefinitionId{ get; set; }
 
 

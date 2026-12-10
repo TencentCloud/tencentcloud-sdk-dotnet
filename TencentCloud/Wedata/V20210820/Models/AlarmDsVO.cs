@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmDsVO : AbstractModel
+    public class AlarmDsVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警策略id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public string AlarmId{ get; set; }
 
         /// <summary>
         /// 任务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 告警是否生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 告警类别，目前支持失败告警，超时告警
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public string AlarmType{ get; set; }
 
         /// <summary>
         /// 告警方式 ，目前支持email提醒，短信提醒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmWay")]
+        [Newtonsoft.Json.JsonProperty("AlarmWay")]
         public string AlarmWay{ get; set; }
 
         /// <summary>
         /// 告警创建人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 告警接收人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmRecipient")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipient")]
         public string AlarmRecipient{ get; set; }
 
         /// <summary>
         /// 告警接收人ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmRecipientId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientId")]
         public string AlarmRecipientId{ get; set; }
 
         /// <summary>
         /// 告警修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 最近失败告警实例数据时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastFailTime")]
+        [Newtonsoft.Json.JsonProperty("LastFailTime")]
         public string LastFailTime{ get; set; }
 
         /// <summary>
         /// 最近超时告警实例数据时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastOverTime")]
+        [Newtonsoft.Json.JsonProperty("LastOverTime")]
         public string LastOverTime{ get; set; }
 
         /// <summary>
         /// 最新告警时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastAlarmTime")]
+        [Newtonsoft.Json.JsonProperty("LastAlarmTime")]
         public string LastAlarmTime{ get; set; }
 
         /// <summary>
         /// AlarmExt信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmExt")]
+        [Newtonsoft.Json.JsonProperty("AlarmExt")]
         public AlarmExtDsVO[] AlarmExt{ get; set; }
 
         /// <summary>
         /// 告警创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

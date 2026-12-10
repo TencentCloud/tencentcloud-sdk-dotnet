@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InheritedForm : AbstractModel
+    public class InheritedForm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户所在的用户组ID列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("UserGroupIds")]
         public string[] UserGroupIds{ get; set; }
 
         /// <summary>
         /// 用户所在的机构节点ID列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OrgNodeIds")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeIds")]
         public string[] OrgNodeIds{ get; set; }
 
 

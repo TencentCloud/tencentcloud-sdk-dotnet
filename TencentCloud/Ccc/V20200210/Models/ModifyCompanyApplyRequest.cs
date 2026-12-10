@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCompanyApplyRequest : AbstractModel
+    public class ModifyCompanyApplyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 申请单ID(只能修改状态为“驳回”或者“待审核”的申请单)
         /// </summary>
-        [JsonProperty("ApplyId")]
+        [Newtonsoft.Json.JsonProperty("ApplyId")]
         public long? ApplyId{ get; set; }
 
         /// <summary>
         /// 企业资质信息
         /// </summary>
-        [JsonProperty("CompanyInfo")]
+        [Newtonsoft.Json.JsonProperty("CompanyInfo")]
         public CompanyApplyInfo CompanyInfo{ get; set; }
 
 

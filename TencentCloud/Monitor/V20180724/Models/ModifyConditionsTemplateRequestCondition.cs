@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyConditionsTemplateRequestCondition : AbstractModel
+    public class ModifyConditionsTemplateRequestCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>统计周期</p>
         /// </summary>
-        [JsonProperty("CalcPeriod")]
+        [Newtonsoft.Json.JsonProperty("CalcPeriod")]
         public string CalcPeriod{ get; set; }
 
         /// <summary>
         /// <p>统计方式</p>
         /// </summary>
-        [JsonProperty("CalcType")]
+        [Newtonsoft.Json.JsonProperty("CalcType")]
         public string CalcType{ get; set; }
 
         /// <summary>
         /// <p>持续周期</p>
         /// </summary>
-        [JsonProperty("ContinuePeriod")]
+        [Newtonsoft.Json.JsonProperty("ContinuePeriod")]
         public string ContinuePeriod{ get; set; }
 
         /// <summary>
         /// <p>指标ID</p>
         /// </summary>
-        [JsonProperty("MetricID")]
+        [Newtonsoft.Json.JsonProperty("MetricID")]
         public long? MetricID{ get; set; }
 
         /// <summary>
         /// <p>统计值</p>
         /// </summary>
-        [JsonProperty("CalcValue")]
+        [Newtonsoft.Json.JsonProperty("CalcValue")]
         public string CalcValue{ get; set; }
 
         /// <summary>
         /// <p>告警通知周期</p>
         /// </summary>
-        [JsonProperty("AlarmNotifyPeriod")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyPeriod")]
         public string AlarmNotifyPeriod{ get; set; }
 
         /// <summary>
         /// <p>告警通知方式</p>
         /// </summary>
-        [JsonProperty("AlarmNotifyType")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyType")]
         public long? AlarmNotifyType{ get; set; }
 
         /// <summary>
         /// <p>规则ID</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
 

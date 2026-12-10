@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListEmailAddressRequest : AbstractModel
+    public class ListEmailAddressRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferTemplateGroup : AbstractModel
+    public class InferTemplateGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 算法框架
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Framework")]
+        [Newtonsoft.Json.JsonProperty("Framework")]
         public string Framework{ get; set; }
 
         /// <summary>
         /// 版本号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FrameworkVersion")]
+        [Newtonsoft.Json.JsonProperty("FrameworkVersion")]
         public string FrameworkVersion{ get; set; }
 
         /// <summary>
         /// 支持的训练框架集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Groups")]
+        [Newtonsoft.Json.JsonProperty("Groups")]
         public string[] Groups{ get; set; }
 
         /// <summary>
         /// 镜像模板参数列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InferTemplates")]
+        [Newtonsoft.Json.JsonProperty("InferTemplates")]
         public InferTemplate[] InferTemplates{ get; set; }
 
 

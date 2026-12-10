@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceCreateModelRouterResourcePackageRequest : AbstractModel
+    public class InquirePriceCreateModelRouterResourcePackageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由资源包容量</p><p>取值范围：[1000, 10000000]</p><p>单次购买的模型路由资源包容量下限为1000，上限为10000000</p>
         /// </summary>
-        [JsonProperty("ModelRouterResourcePackageAmount")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterResourcePackageAmount")]
         public ulong? ModelRouterResourcePackageAmount{ get; set; }
 
 

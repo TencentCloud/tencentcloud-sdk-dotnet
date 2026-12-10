@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterMarkTimestamp : AbstractModel
+    public class WaterMarkTimestamp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间戳的位置，取值范围0-6，分别代表上左，上右，下左，下右，上居中，下居中，居中
         /// </summary>
-        [JsonProperty("Pos")]
+        [Newtonsoft.Json.JsonProperty("Pos")]
         public ulong? Pos{ get; set; }
 
         /// <summary>
         /// 显示时间戳的时区，默认东八区
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public ulong? TimeZone{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 1. Tencent （默认）
         /// 2. SourceHanSans
         /// </summary>
-        [JsonProperty("Font")]
+        [Newtonsoft.Json.JsonProperty("Font")]
         public string Font{ get; set; }
 
 

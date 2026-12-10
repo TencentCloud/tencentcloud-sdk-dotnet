@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SuperNodeListItem : AbstractModel
+    public class SuperNodeListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>超级节点ID</p>
         /// </summary>
-        [JsonProperty("NodeID")]
+        [Newtonsoft.Json.JsonProperty("NodeID")]
         public string NodeID{ get; set; }
 
         /// <summary>
         /// <p>超级节点名称</p>
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// <p>所属集群名</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>所属集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// <p>节点状态:Running,Ready,Notready,Initializing,Failed,Error</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>子网ID</p>
         /// </summary>
-        [JsonProperty("SubNetID")]
+        [Newtonsoft.Json.JsonProperty("SubNetID")]
         public string SubNetID{ get; set; }
 
         /// <summary>
         /// <p>子网名称</p>
         /// </summary>
-        [JsonProperty("SubNetName")]
+        [Newtonsoft.Json.JsonProperty("SubNetName")]
         public string SubNetName{ get; set; }
 
         /// <summary>
         /// <p>子网网段</p>
         /// </summary>
-        [JsonProperty("SubNetCidr")]
+        [Newtonsoft.Json.JsonProperty("SubNetCidr")]
         public string SubNetCidr{ get; set; }
 
         /// <summary>
         /// <p>可用区ID</p>
         /// </summary>
-        [JsonProperty("ZoneID")]
+        [Newtonsoft.Json.JsonProperty("ZoneID")]
         public string ZoneID{ get; set; }
 
         /// <summary>
         /// <p>可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>关联pod数</p>
         /// </summary>
-        [JsonProperty("RelatePodCount")]
+        [Newtonsoft.Json.JsonProperty("RelatePodCount")]
         public ulong? RelatePodCount{ get; set; }
 
         /// <summary>
         /// <p>关联容器数</p>
         /// </summary>
-        [JsonProperty("RelateContainerCount")]
+        [Newtonsoft.Json.JsonProperty("RelateContainerCount")]
         public ulong? RelateContainerCount{ get; set; }
 
         /// <summary>
         /// <p>agent安装状态UNINSTALL:未安装;INSTALLED:已安装;INSTALLING:安装中;</p>
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// <p>节点唯一id</p>
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
         /// <summary>
         /// <p>集群接入状态</p>
         /// </summary>
-        [JsonProperty("ClusterAccessedStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterAccessedStatus")]
         public string ClusterAccessedStatus{ get; set; }
 
         /// <summary>
         /// <p>计费核数</p>
         /// </summary>
-        [JsonProperty("ChargeCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("ChargeCoresCnt")]
         public ulong? ChargeCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>防护状态:<br>已防护: Defended<br>未防护: UnDefended</p>
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public string DefendStatus{ get; set; }
 
         /// <summary>
         /// <p>集群接入子状态</p><p>枚举值：</p><ul><li>AccessedSubNone： 无</li><li>AccessedSubUninstallException： 卸载异常</li><li>AccessedSubTimeout： 接入超时</li><li>AccessedSubUninstallTimeout： 卸载超时</li><li>AccessedSubResourceException： 集群组件检查异常-Deployment/DaemonSet等异常</li><li>AccessedSubCAMPermissionDenied： CAM权限不够</li></ul>
         /// </summary>
-        [JsonProperty("ClusterAccessedSubStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterAccessedSubStatus")]
         public string ClusterAccessedSubStatus{ get; set; }
 
         /// <summary>
         /// <p>失败具体原因描述</p>
         /// </summary>
-        [JsonProperty("ClusterAccessedErrorReason")]
+        [Newtonsoft.Json.JsonProperty("ClusterAccessedErrorReason")]
         public string ClusterAccessedErrorReason{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportAppMessage : AbstractModel
+    public class ReportAppMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间Id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 消息定义
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public MessageProfile Profile{ get; set; }
 
         /// <summary>
         /// 数据上报时间
         /// </summary>
-        [JsonProperty("ReportTs")]
+        [Newtonsoft.Json.JsonProperty("ReportTs")]
         public long? ReportTs{ get; set; }
 
         /// <summary>
         /// 属性定义 - KV，若为json格式，需在前加上x-json:，有效字段为x-json:后的字段
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public string Properties{ get; set; }
 
         /// <summary>
         /// 事件定义 - KKV，若为json格式，需在前加上x-json:，有效字段为x-json:后的字段
         /// </summary>
-        [JsonProperty("EventSet")]
+        [Newtonsoft.Json.JsonProperty("EventSet")]
         public string EventSet{ get; set; }
 
         /// <summary>
         /// 服务定义 - KKV,若为json格式，需在前加上x-json:，有效字段为x-json:后的字段
         /// </summary>
-        [JsonProperty("ServiceSet")]
+        [Newtonsoft.Json.JsonProperty("ServiceSet")]
         public string ServiceSet{ get; set; }
 
         /// <summary>
         /// 扩展字段2，如：算法上报id，若为json格式，需在前加上x-json:
         /// </summary>
-        [JsonProperty("ExtendTwo")]
+        [Newtonsoft.Json.JsonProperty("ExtendTwo")]
         public string ExtendTwo{ get; set; }
 
         /// <summary>
         /// 透传信息，若为json格式，需在前加上x-json:，有效字段为x-json:后的字段
         /// </summary>
-        [JsonProperty("Echo")]
+        [Newtonsoft.Json.JsonProperty("Echo")]
         public string Echo{ get; set; }
 
 

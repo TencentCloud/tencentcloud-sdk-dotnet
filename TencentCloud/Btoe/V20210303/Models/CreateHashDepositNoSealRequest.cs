@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Btoe.V20210303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHashDepositNoSealRequest : AbstractModel
+    public class CreateHashDepositNoSealRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据hash
         /// </summary>
-        [JsonProperty("EvidenceHash")]
+        [Newtonsoft.Json.JsonProperty("EvidenceHash")]
         public string EvidenceHash{ get; set; }
 
         /// <summary>
         /// 该字段为透传字段，方便调用方做业务处理， 长度最大不超过64
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
         /// <summary>
         /// 算法类型 0 SM3, 1 SHA256, 2 SHA384 默认0
         /// </summary>
-        [JsonProperty("HashType")]
+        [Newtonsoft.Json.JsonProperty("HashType")]
         public ulong? HashType{ get; set; }
 
         /// <summary>
         /// 业务扩展信息
         /// </summary>
-        [JsonProperty("EvidenceInfo")]
+        [Newtonsoft.Json.JsonProperty("EvidenceInfo")]
         public string EvidenceInfo{ get; set; }
 
 

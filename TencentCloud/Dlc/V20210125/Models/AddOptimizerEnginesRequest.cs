@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddOptimizerEnginesRequest : AbstractModel
+    public class AddOptimizerEnginesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据目录名称
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// 引擎信息列表
         /// </summary>
-        [JsonProperty("Engines")]
+        [Newtonsoft.Json.JsonProperty("Engines")]
         public OptimizerEngineInfo[] Engines{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// 数据表名称
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportAIGWCustomGuardrailHitsResult : AbstractModel
+    public class ExportAIGWCustomGuardrailHitsResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实际导出格式</p>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// <p>实际编码进导出内容的审核记录数，最多 1000。</p>
         /// </summary>
-        [JsonProperty("RowCount")]
+        [Newtonsoft.Json.JsonProperty("RowCount")]
         public long? RowCount{ get; set; }
 
         /// <summary>
         /// <p>是否达到单次最多 1000 条的导出截断条件；true 时可能还有更多记录，可缩小时间范围后分别导出。</p>
         /// </summary>
-        [JsonProperty("Truncated")]
+        [Newtonsoft.Json.JsonProperty("Truncated")]
         public bool? Truncated{ get; set; }
 
         /// <summary>
         /// <p>CSV/JSON 文件内容的 Base64 编码字符串，需 Base64 解码后保存，不是下载 URL。</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

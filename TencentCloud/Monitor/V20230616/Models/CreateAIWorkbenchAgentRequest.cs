@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAIWorkbenchAgentRequest : AbstractModel
+    public class CreateAIWorkbenchAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent 名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Agent 描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Agent 分类</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>Agent 标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Agent 提示词</p>
         /// </summary>
-        [JsonProperty("Instruction")]
+        [Newtonsoft.Json.JsonProperty("Instruction")]
         public InstructionConfig Instruction{ get; set; }
 
         /// <summary>
         /// <p>关联技能 ID 列表</p>
         /// </summary>
-        [JsonProperty("SkillIds")]
+        [Newtonsoft.Json.JsonProperty("SkillIds")]
         public string[] SkillIds{ get; set; }
 
         /// <summary>
         /// <p>来源: builtin / custom</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>关联的资源地图 ID</p>
         /// </summary>
-        [JsonProperty("ResourceMapId")]
+        [Newtonsoft.Json.JsonProperty("ResourceMapId")]
         public string ResourceMapId{ get; set; }
 
         /// <summary>
         /// <p>关联的mcp工具</p>
         /// </summary>
-        [JsonProperty("MCPIds")]
+        [Newtonsoft.Json.JsonProperty("MCPIds")]
         public string[] MCPIds{ get; set; }
 
         /// <summary>
         /// <p>资源标签</p>
         /// </summary>
-        [JsonProperty("CamTags")]
+        [Newtonsoft.Json.JsonProperty("CamTags")]
         public Tag[] CamTags{ get; set; }
 
         /// <summary>
         /// <p>agent运行时环境变量</p>
         /// </summary>
-        [JsonProperty("EnvVars")]
+        [Newtonsoft.Json.JsonProperty("EnvVars")]
         public EnvVar[] EnvVars{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetServiceStatusRequest : AbstractModel
+    public class GetServiceStatusRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComparisonEvaluationSetSelection : AbstractModel
+    public class ComparisonEvaluationSetSelection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评测项键；其中 Category 必须与执行记录的评测类别一致，否则报参数错误
         /// </summary>
-        [JsonProperty("EvaluationSet")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSet")]
         public ComparisonEvaluationSetKey EvaluationSet{ get; set; }
 
         /// <summary>
         /// 该评测项下要查询的指标名称；只返回请求指标与该评测项候选指标的交集
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
 

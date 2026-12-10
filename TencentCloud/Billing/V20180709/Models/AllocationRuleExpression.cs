@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationRuleExpression : AbstractModel
+    public class AllocationRuleExpression : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// instanceType - 实例类型,
         /// actionType - 交易类型
         /// </summary>
-        [JsonProperty("RuleKey")]
+        [Newtonsoft.Json.JsonProperty("RuleKey")]
         public string RuleKey{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Billing.V20180709.Models
         /// in - 是
         /// not in - 不是
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 分账维度值，例如当RuleKey为businessCode时，["p_cbs","p_sqlserver"]表示产品一层是"p_cbs","p_sqlserver"的费用
         /// </summary>
-        [JsonProperty("RuleValue")]
+        [Newtonsoft.Json.JsonProperty("RuleValue")]
         public string[] RuleValue{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Billing.V20180709.Models
         /// and - 且
         /// or - 或
         /// </summary>
-        [JsonProperty("Connectors")]
+        [Newtonsoft.Json.JsonProperty("Connectors")]
         public string Connectors{ get; set; }
 
         /// <summary>
         /// 嵌套规则
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public AllocationRuleExpression[] Children{ get; set; }
 
 

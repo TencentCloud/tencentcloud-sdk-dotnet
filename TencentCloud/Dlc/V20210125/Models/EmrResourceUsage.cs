@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmrResourceUsage : AbstractModel
+    public class EmrResourceUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CPU 用量，例如 2core</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public string Cpu{ get; set; }
 
         /// <summary>
         /// <p>内存用量，例如 4GB</p>
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public string Mem{ get; set; }
 
 

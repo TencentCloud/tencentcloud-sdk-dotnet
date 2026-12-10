@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyEmbedIntervalRequest : AbstractModel
+    public class ApplyEmbedIntervalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分享项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 分享页面id，嵌出看板时此为空值0，ChatBI嵌出时不传
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public ulong? PageId{ get; set; }
 
         /// <summary>
         /// 需要申请延期的Token
         /// </summary>
-        [JsonProperty("BIToken")]
+        [Newtonsoft.Json.JsonProperty("BIToken")]
         public string BIToken{ get; set; }
 
         /// <summary>
         /// 备用字段
         /// </summary>
-        [JsonProperty("ExtraParam")]
+        [Newtonsoft.Json.JsonProperty("ExtraParam")]
         public string ExtraParam{ get; set; }
 
         /// <summary>
         /// embed：页面/看板嵌出
         /// chatBIEmbed：ChatBI嵌出
         /// </summary>
-        [JsonProperty("Intention")]
+        [Newtonsoft.Json.JsonProperty("Intention")]
         public string Intention{ get; set; }
 
         /// <summary>
         /// panel, 看板；page，页面
         /// project，ChatBI嵌出时
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
 

@@ -17,72 +17,82 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateConsumerGroupRequest : AbstractModel
+    public class CreateConsumerGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云 RocketMQ 实例 ID，从 [DescribeFusionInstanceList](https://cloud.tencent.com/document/api/1493/106745) 接口或控制台获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>最大重试次数，取值范围0～1000</p>
         /// </summary>
-        [JsonProperty("MaxRetryTimes")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryTimes")]
         public long? MaxRetryTimes{ get; set; }
 
         /// <summary>
         /// <p>是否开启消费</p>
         /// </summary>
-        [JsonProperty("ConsumeEnable")]
+        [Newtonsoft.Json.JsonProperty("ConsumeEnable")]
         public bool? ConsumeEnable{ get; set; }
 
         /// <summary>
         /// <p>顺序投递：true<br>并发投递：false</p>
         /// </summary>
-        [JsonProperty("ConsumeMessageOrderly")]
+        [Newtonsoft.Json.JsonProperty("ConsumeMessageOrderly")]
         public bool? ConsumeMessageOrderly{ get; set; }
 
         /// <summary>
         /// 消费组名称，从 [DescribeConsumerGroupList](https://cloud.tencent.com/document/api/1493/101535) 接口返回的 [ConsumeGroupItem](https://cloud.tencent.com/document/api/1493/96031#ConsumeGroupItem) 或控制台获得。
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// <p>备注信息，最多 128 个字符</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
         /// <summary>
         /// <p>重试策略</p>
         /// </summary>
-        [JsonProperty("RetryPolicy")]
+        [Newtonsoft.Json.JsonProperty("RetryPolicy")]
         public RetryPolicy RetryPolicy{ get; set; }
 
         /// <summary>
         /// <p>轻量主题</p>
         /// </summary>
-        [JsonProperty("LiteTopic")]
+        [Newtonsoft.Json.JsonProperty("LiteTopic")]
         public string LiteTopic{ get; set; }
 
         /// <summary>
         /// <p>自定义死信 Topic</p><p>非必选，死信消息默认投递到系统死信 Topic</p>
         /// </summary>
-        [JsonProperty("DeadLetterTargetTopic")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterTargetTopic")]
         public string DeadLetterTargetTopic{ get; set; }
+
+        /// <summary>
+        /// <p>是否开启通配符订阅</p><p>默认值：false</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LiteSubWildcard")]
+        public bool? LiteSubWildcard{ get; set; }
+
+        /// <summary>
+        /// <p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LiteSubModel")]
+        public string LiteSubModel{ get; set; }
 
 
         /// <summary>
@@ -100,6 +110,8 @@ namespace TencentCloud.Trocket.V20230308.Models
             this.SetParamObj(map, prefix + "RetryPolicy.", this.RetryPolicy);
             this.SetParamSimple(map, prefix + "LiteTopic", this.LiteTopic);
             this.SetParamSimple(map, prefix + "DeadLetterTargetTopic", this.DeadLetterTargetTopic);
+            this.SetParamSimple(map, prefix + "LiteSubWildcard", this.LiteSubWildcard);
+            this.SetParamSimple(map, prefix + "LiteSubModel", this.LiteSubModel);
         }
     }
 }

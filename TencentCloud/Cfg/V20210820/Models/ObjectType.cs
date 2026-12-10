@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjectType : AbstractModel
+    public class ObjectType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对象类型ID
         /// </summary>
-        [JsonProperty("ObjectTypeId")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeId")]
         public long? ObjectTypeId{ get; set; }
 
         /// <summary>
         /// 对象类型名称
         /// </summary>
-        [JsonProperty("ObjectTypeTitle")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeTitle")]
         public string ObjectTypeTitle{ get; set; }
 
         /// <summary>
         /// 对象类型第一级
         /// </summary>
-        [JsonProperty("ObjectTypeLevelOne")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeLevelOne")]
         public string ObjectTypeLevelOne{ get; set; }
 
         /// <summary>
         /// 对象类型参数
         /// </summary>
-        [JsonProperty("ObjectTypeParams")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeParams")]
         public ObjectTypeConfig ObjectTypeParams{ get; set; }
 
         /// <summary>
         /// tke接口json解析规则，null不需要解析
         /// </summary>
-        [JsonProperty("ObjectTypeJsonParse")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeJsonParse")]
         public ObjectTypeJsonParse ObjectTypeJsonParse{ get; set; }
 
         /// <summary>
         /// 是否包含新动作
         /// </summary>
-        [JsonProperty("ObjectHasNewAction")]
+        [Newtonsoft.Json.JsonProperty("ObjectHasNewAction")]
         public bool? ObjectHasNewAction{ get; set; }
 
         /// <summary>
         /// 对应在平台架构图中的资源类型名称
         /// </summary>
-        [JsonProperty("ObjectPlatformName")]
+        [Newtonsoft.Json.JsonProperty("ObjectPlatformName")]
         public string ObjectPlatformName{ get; set; }
 
         /// <summary>
         /// 1：平台支持的对象 2：应用支持的部分对象
         /// </summary>
-        [JsonProperty("ObjectSupportType")]
+        [Newtonsoft.Json.JsonProperty("ObjectSupportType")]
         public long? ObjectSupportType{ get; set; }
 
         /// <summary>
         /// 1.接入层 2.逻辑层 3. 数据层
         /// </summary>
-        [JsonProperty("ArchLayer")]
+        [Newtonsoft.Json.JsonProperty("ArchLayer")]
         public long? ArchLayer{ get; set; }
 
         /// <summary>
         /// 是否支持演练生图
         /// </summary>
-        [JsonProperty("IsArchSvg")]
+        [Newtonsoft.Json.JsonProperty("IsArchSvg")]
         public bool? IsArchSvg{ get; set; }
 
 

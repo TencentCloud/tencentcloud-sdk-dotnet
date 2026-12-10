@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostedDeviceOutBandInfo : AbstractModel
+    public class HostedDeviceOutBandInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 物理机ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 带外IP
         /// </summary>
-        [JsonProperty("OutBandIp")]
+        [Newtonsoft.Json.JsonProperty("OutBandIp")]
         public string OutBandIp{ get; set; }
 
         /// <summary>
         /// VPN的IP
         /// </summary>
-        [JsonProperty("VpnIp")]
+        [Newtonsoft.Json.JsonProperty("VpnIp")]
         public string VpnIp{ get; set; }
 
         /// <summary>
         /// VPN的端口
         /// </summary>
-        [JsonProperty("VpnPort")]
+        [Newtonsoft.Json.JsonProperty("VpnPort")]
         public ulong? VpnPort{ get; set; }
 
 

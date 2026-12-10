@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DimensionInstance : AbstractModel
+    public class DimensionInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例的维度组合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public DimensionOpt[] Dimensions{ get; set; }
 
 

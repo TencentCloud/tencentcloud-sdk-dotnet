@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIModel : AbstractModel
+    public class AIModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型名
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// 是否开启MCP
         /// </summary>
-        [JsonProperty("EnableMCP")]
+        [Newtonsoft.Json.JsonProperty("EnableMCP")]
         public bool? EnableMCP{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
 

@@ -17,191 +17,189 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceInfo : AbstractModel
+    public class ResourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源Id</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>资源名称</p>
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// <p>资源状态，1-正常，2-隔离，3-销毁</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>资源IP</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>资源所属Vpc</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>资源所属子网</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>资源所属HSM规格</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>云加密机类型id</p>
         /// </summary>
-        [JsonProperty("VsmType")]
+        [Newtonsoft.Json.JsonProperty("VsmType")]
         public long? VsmType{ get; set; }
 
         /// <summary>
         /// <p>地域Id</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// <p>区域Id</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>过期时间（Epoch Unix Timestamp）</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>地域名</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>区域名</p>
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// <p>实例的安全组列表</p>
         /// </summary>
-        [JsonProperty("SgList")]
+        [Newtonsoft.Json.JsonProperty("SgList")]
         public SgUnit[] SgList{ get; set; }
 
         /// <summary>
         /// <p>子网名称</p>
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// <p>当前实例是否已经过期</p>
         /// </summary>
-        [JsonProperty("Expired")]
+        [Newtonsoft.Json.JsonProperty("Expired")]
         public bool? Expired{ get; set; }
 
         /// <summary>
         /// <p>为正数表示实例距离过期时间还剩余多少秒，为负数表示已经过期多少秒</p>
         /// </summary>
-        [JsonProperty("RemainSeconds")]
+        [Newtonsoft.Json.JsonProperty("RemainSeconds")]
         public long? RemainSeconds{ get; set; }
 
         /// <summary>
         /// <p>Vpc名称</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>创建者Uin账号</p>
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public string CreateUin{ get; set; }
 
         /// <summary>
         /// <p>自动续费状态标识， 0-手动续费，1-自动续费，2-到期不续</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>厂商</p>
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// <p>告警状态，0：停用，1：启用</p>
         /// </summary>
-        [JsonProperty("AlarmStatus")]
+        [Newtonsoft.Json.JsonProperty("AlarmStatus")]
         public long? AlarmStatus{ get; set; }
 
         /// <summary>
         /// <p>0不支持<br>1关闭<br>2开启</p>
         /// </summary>
-        [JsonProperty("PqcStatus")]
+        [Newtonsoft.Json.JsonProperty("PqcStatus")]
         public long? PqcStatus{ get; set; }
 
         /// <summary>
         /// <p>0关闭，1开启</p>
         /// </summary>
-        [JsonProperty("PqcFlag")]
+        [Newtonsoft.Json.JsonProperty("PqcFlag")]
         public long? PqcFlag{ get; set; }
 
         /// <summary>
         /// <p>环境</p><p>默认值：cloud</p><p>cloud或者cdc</p>
         /// </summary>
-        [JsonProperty("DeployEnv")]
+        [Newtonsoft.Json.JsonProperty("DeployEnv")]
         public string DeployEnv{ get; set; }
 
         /// <summary>
         /// <p>vsm版本号</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群角色，0-未加入集群 1-主 2-从</p>
         /// </summary>
-        [JsonProperty("ClusterRole")]
+        [Newtonsoft.Json.JsonProperty("ClusterRole")]
         public long? ClusterRole{ get; set; }
 
         /// <summary>
         /// <p>同步状态</p>
         /// </summary>
-        [JsonProperty("SyncStatus")]
+        [Newtonsoft.Json.JsonProperty("SyncStatus")]
         public string SyncStatus{ get; set; }
 
 

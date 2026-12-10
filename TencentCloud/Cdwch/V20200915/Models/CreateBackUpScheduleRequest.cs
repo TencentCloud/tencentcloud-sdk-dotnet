@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackUpScheduleRequest : AbstractModel
+    public class CreateBackUpScheduleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 策略类型 meta(元数据)  data (表数据)
         /// </summary>
-        [JsonProperty("ScheduleType")]
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
         public string ScheduleType{ get; set; }
 
         /// <summary>
         /// 操作类型 create(创建) update(编辑修改)
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// 保留天数 例如7
         /// </summary>
-        [JsonProperty("RetainDays")]
+        [Newtonsoft.Json.JsonProperty("RetainDays")]
         public long? RetainDays{ get; set; }
 
         /// <summary>
         /// 编辑时需要传
         /// </summary>
-        [JsonProperty("ScheduleId")]
+        [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public long? ScheduleId{ get; set; }
 
         /// <summary>
         /// 选择的星期 逗号分隔，例如 2 代表周二
         /// </summary>
-        [JsonProperty("WeekDays")]
+        [Newtonsoft.Json.JsonProperty("WeekDays")]
         public string WeekDays{ get; set; }
 
         /// <summary>
         /// 执行小时
         /// </summary>
-        [JsonProperty("ExecuteHour")]
+        [Newtonsoft.Json.JsonProperty("ExecuteHour")]
         public long? ExecuteHour{ get; set; }
 
         /// <summary>
         /// 备份表列表
         /// </summary>
-        [JsonProperty("BackUpTables")]
+        [Newtonsoft.Json.JsonProperty("BackUpTables")]
         public BackupTableContent[] BackUpTables{ get; set; }
 
 

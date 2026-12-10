@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCrossBackupStrategyRequest : AbstractModel
+    public class ModifyCrossBackupStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 跨地域备份开关(数据备份&日志备份) enable-开启，disable-关闭
         /// </summary>
-        [JsonProperty("CrossBackupEnabled")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupEnabled")]
         public string CrossBackupEnabled{ get; set; }
 
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例ID列表
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// 跨地域备份保留天数，取值：7~1830，默认7天
         /// </summary>
-        [JsonProperty("CrossBackupSaveDays")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupSaveDays")]
         public ulong? CrossBackupSaveDays{ get; set; }
 
         /// <summary>
         /// 跨地域备份的目标地域ID，最多两个，最少一个
         /// </summary>
-        [JsonProperty("CrossBackupRegion")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupRegion")]
         public string[] CrossBackupRegion{ get; set; }
 
         /// <summary>
         /// 是否立即清理跨地域备份(数据备份&日志备份) ，只有在BackupEnabled = disable时有效。1-是，0-否，默认：0
         /// </summary>
-        [JsonProperty("CleanUpCrossBackup")]
+        [Newtonsoft.Json.JsonProperty("CleanUpCrossBackup")]
         public ulong? CleanUpCrossBackup{ get; set; }
 
 

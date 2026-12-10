@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatingStepInfo : AbstractModel
+    public class CreatingStepInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>步骤名称</p>
         /// </summary>
-        [JsonProperty("StepName")]
+        [Newtonsoft.Json.JsonProperty("StepName")]
         public string StepName{ get; set; }
 
         /// <summary>
         /// <p>步骤描述</p>
         /// </summary>
-        [JsonProperty("StepDesc")]
+        [Newtonsoft.Json.JsonProperty("StepDesc")]
         public string StepDesc{ get; set; }
 
         /// <summary>
         /// <p>步骤状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>完成时间</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>错误信息描述</p>
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
 

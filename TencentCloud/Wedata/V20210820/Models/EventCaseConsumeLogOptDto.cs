@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventCaseConsumeLogOptDto : AbstractModel
+    public class EventCaseConsumeLogOptDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消费ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumeLogId")]
+        [Newtonsoft.Json.JsonProperty("ConsumeLogId")]
         public string ConsumeLogId{ get; set; }
 
         /// <summary>
         /// 事件案例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventCaseId")]
+        [Newtonsoft.Json.JsonProperty("EventCaseId")]
         public string EventCaseId{ get; set; }
 
         /// <summary>
         /// 消费者ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumerId")]
+        [Newtonsoft.Json.JsonProperty("ConsumerId")]
         public string ConsumerId{ get; set; }
 
         /// <summary>
         /// 消费时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreationTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CreationTimestamp")]
         public string CreationTimestamp{ get; set; }
 
         /// <summary>
         /// 任务详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumerDetail")]
+        [Newtonsoft.Json.JsonProperty("ConsumerDetail")]
         public TaskOpsDto ConsumerDetail{ get; set; }
 
 

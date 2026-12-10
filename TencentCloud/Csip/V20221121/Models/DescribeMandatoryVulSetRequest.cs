@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMandatoryVulSetRequest : AbstractModel
+    public class DescribeMandatoryVulSetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞披露所属年份
         /// </summary>
-        [JsonProperty("Year")]
+        [Newtonsoft.Json.JsonProperty("Year")]
         public long? Year{ get; set; }
 
         /// <summary>
         /// 漏洞披露所属月份
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public long? Month{ get; set; }
 
 

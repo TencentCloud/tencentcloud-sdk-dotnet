@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModuleIpDirectRequest : AbstractModel
+    public class ModifyModuleIpDirectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块ID。
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// true：表示关闭IP直通
         /// false：表示开通IP直通
         /// </summary>
-        [JsonProperty("CloseIpDirect")]
+        [Newtonsoft.Json.JsonProperty("CloseIpDirect")]
         public bool? CloseIpDirect{ get; set; }
 
 

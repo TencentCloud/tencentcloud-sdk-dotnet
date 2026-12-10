@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaVideoStreamItem : AbstractModel
+    public class MediaVideoStreamItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>视频流的码率，单位：bps。</p>
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// <p>视频流的高度，单位：px。</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// <p>视频流的宽度，单位：px。</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>视频流的编码格式，例如 h264。</p>
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// <p>帧率，单位：hz。</p>
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
         /// <p>色彩空间。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColorPrimaries")]
+        [Newtonsoft.Json.JsonProperty("ColorPrimaries")]
         public string ColorPrimaries{ get; set; }
 
         /// <summary>
         /// <p>色彩空间。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColorSpace")]
+        [Newtonsoft.Json.JsonProperty("ColorSpace")]
         public string ColorSpace{ get; set; }
 
         /// <summary>
         /// <p>色彩空间。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColorTransfer")]
+        [Newtonsoft.Json.JsonProperty("ColorTransfer")]
         public string ColorTransfer{ get; set; }
 
         /// <summary>
         /// <p>HDR类型。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HdrType")]
+        [Newtonsoft.Json.JsonProperty("HdrType")]
         public string HdrType{ get; set; }
 
         /// <summary>
         /// <p>视频Codecs。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Codecs")]
+        [Newtonsoft.Json.JsonProperty("Codecs")]
         public string Codecs{ get; set; }
 
         /// <summary>
         /// <p>视频时长。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// <p>帧率分子部分</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FpsNumerator")]
+        [Newtonsoft.Json.JsonProperty("FpsNumerator")]
         public long? FpsNumerator{ get; set; }
 
         /// <summary>
         /// <p>帧率分母部分</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FpsDenominator")]
+        [Newtonsoft.Json.JsonProperty("FpsDenominator")]
         public long? FpsDenominator{ get; set; }
 
 

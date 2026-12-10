@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class APIResource : AbstractModel
+    public class APIResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源 ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 资源名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// API 资源关联的 API 服务 ID 列表。
         /// </summary>
-        [JsonProperty("APIServiceIds")]
+        [Newtonsoft.Json.JsonProperty("APIServiceIds")]
         public string[] APIServiceIds{ get; set; }
 
         /// <summary>
         /// 资源路径。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 请求方法列表。支持以下取值：GET, POST, PUT, HEAD, PATCH, OPTIONS, DELETE。
         /// </summary>
-        [JsonProperty("Methods")]
+        [Newtonsoft.Json.JsonProperty("Methods")]
         public string[] Methods{ get; set; }
 
         /// <summary>
         /// 请求内容匹配规则的具体内容，需符合表达式语法，详细规范参见产品文档。
         /// </summary>
-        [JsonProperty("RequestConstraint")]
+        [Newtonsoft.Json.JsonProperty("RequestConstraint")]
         public string RequestConstraint{ get; set; }
 
 

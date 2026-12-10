@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageOsList : AbstractModel
+    public class ImageOsList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支持的Windows操作系统。
         /// </summary>
-        [JsonProperty("Windows")]
+        [Newtonsoft.Json.JsonProperty("Windows")]
         public string[] Windows{ get; set; }
 
         /// <summary>
         /// 支持的Linux操作系统
         /// </summary>
-        [JsonProperty("Linux")]
+        [Newtonsoft.Json.JsonProperty("Linux")]
         public string[] Linux{ get; set; }
 
 

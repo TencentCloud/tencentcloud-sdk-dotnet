@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConcurrencyTestConfig : AbstractModel
+    public class ConcurrencyTestConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 测试方式，取值为 `BY_DURATION`（按时间）或 `BY_REQUEST_COUNT`（按请求数量），默认 `BY_DURATION`
         /// </summary>
-        [JsonProperty("TestMethod")]
+        [Newtonsoft.Json.JsonProperty("TestMethod")]
         public string TestMethod{ get; set; }
 
         /// <summary>
         /// 并发数
         /// </summary>
-        [JsonProperty("Concurrency")]
+        [Newtonsoft.Json.JsonProperty("Concurrency")]
         public long?[] Concurrency{ get; set; }
 
         /// <summary>
         /// 上下文上限长度
         /// </summary>
-        [JsonProperty("ContextLength")]
+        [Newtonsoft.Json.JsonProperty("ContextLength")]
         public long? ContextLength{ get; set; }
 
         /// <summary>
         /// 输入长度（Token 数）
         /// </summary>
-        [JsonProperty("InputTokenNumber")]
+        [Newtonsoft.Json.JsonProperty("InputTokenNumber")]
         public long? InputTokenNumber{ get; set; }
 
         /// <summary>
         /// 输出长度（Token 数）
         /// </summary>
-        [JsonProperty("OutputTokenNumber")]
+        [Newtonsoft.Json.JsonProperty("OutputTokenNumber")]
         public long? OutputTokenNumber{ get; set; }
 
         /// <summary>
         /// 评测持续时间（秒），TestMethod 为 `BY_DURATION` 时生效
         /// </summary>
-        [JsonProperty("DurationInSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationInSeconds")]
         public long? DurationInSeconds{ get; set; }
 
         /// <summary>
         /// 请求数（与并发数对应），TestMethod 为 `BY_REQUEST_COUNT` 时生效
         /// </summary>
-        [JsonProperty("RequestNumber")]
+        [Newtonsoft.Json.JsonProperty("RequestNumber")]
         public long?[] RequestNumber{ get; set; }
 
         /// <summary>
         /// 预热配置
         /// </summary>
-        [JsonProperty("WarmupConfig")]
+        [Newtonsoft.Json.JsonProperty("WarmupConfig")]
         public WarmupConfig WarmupConfig{ get; set; }
 
         /// <summary>
         /// 终止条件
         /// </summary>
-        [JsonProperty("StoppingCondition")]
+        [Newtonsoft.Json.JsonProperty("StoppingCondition")]
         public EvaluationStoppingCondition StoppingCondition{ get; set; }
 
         /// <summary>
         /// 发送策略，`WAITING` 表示等待 worker 收到响应，`CONTINUOUS` 表示不等待持续发送
         /// </summary>
-        [JsonProperty("SendingStrategy")]
+        [Newtonsoft.Json.JsonProperty("SendingStrategy")]
         public string SendingStrategy{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrivateNatGatewayRegionsRequest : AbstractModel
+    public class DescribePrivateNatGatewayRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
 

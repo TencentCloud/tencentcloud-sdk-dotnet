@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDiskBackupsAttributeRequest : AbstractModel
+    public class ModifyDiskBackupsAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘备份点ID，可通过 [DescribeDiskBackups](https://cloud.tencent.com/document/api/1207/84379) 接口返回值中的 DiskBackupId 获取。列表长度最大值为100。
         /// </summary>
-        [JsonProperty("DiskBackupIds")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupIds")]
         public string[] DiskBackupIds{ get; set; }
 
         /// <summary>
         /// 云硬盘备份点名称，最大长度 90 。
         /// </summary>
-        [JsonProperty("DiskBackupName")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupName")]
         public string DiskBackupName{ get; set; }
 
 

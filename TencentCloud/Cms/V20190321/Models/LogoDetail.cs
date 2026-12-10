@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogoDetail : AbstractModel
+    public class LogoDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命中的Applogo详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppLogoDetail")]
+        [Newtonsoft.Json.JsonProperty("AppLogoDetail")]
         public Logo[] AppLogoDetail{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateExtensionRequest : AbstractModel
+    public class CreateExtensionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 分机号
         /// </summary>
-        [JsonProperty("ExtensionId")]
+        [Newtonsoft.Json.JsonProperty("ExtensionId")]
         public string ExtensionId{ get; set; }
 
         /// <summary>
         /// 分机名称
         /// </summary>
-        [JsonProperty("ExtensionName")]
+        [Newtonsoft.Json.JsonProperty("ExtensionName")]
         public string ExtensionName{ get; set; }
 
         /// <summary>
         /// 绑定的技能组列表
         /// </summary>
-        [JsonProperty("SkillGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupIds")]
         public ulong?[] SkillGroupIds{ get; set; }
 
         /// <summary>
         /// 绑定的坐席邮箱
         /// </summary>
-        [JsonProperty("Relation")]
+        [Newtonsoft.Json.JsonProperty("Relation")]
         public string Relation{ get; set; }
 
 

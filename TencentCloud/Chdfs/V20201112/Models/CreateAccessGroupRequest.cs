@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccessGroupRequest : AbstractModel
+    public class CreateAccessGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限组名称
         /// </summary>
-        [JsonProperty("AccessGroupName")]
+        [Newtonsoft.Json.JsonProperty("AccessGroupName")]
         public string AccessGroupName{ get; set; }
 
         /// <summary>
         /// VPC网络类型（1：CVM）
         /// </summary>
-        [JsonProperty("VpcType")]
+        [Newtonsoft.Json.JsonProperty("VpcType")]
         public ulong? VpcType{ get; set; }
 
         /// <summary>
         /// VPC网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 权限组描述，默认为空字符串
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

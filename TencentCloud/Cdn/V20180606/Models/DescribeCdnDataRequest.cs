@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCdnDataRequest : AbstractModel
+    public class DescribeCdnDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 根据指定时间粒度不同，会进行向前归整，如 2018-09-04 10:40:00 在按 1 小时的时间粒度查询时，返回的第一个数据对应时间点为 2018-09-04 10:00:00
         /// 起始时间与结束时间间隔小于等于 90 天
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 根据指定时间粒度不同，会进行向前归整，如 2018-09-04 10:40:00 在按 1 小时的时间粒度查询时，返回的最后一个数据对应时间点为 2018-09-04 10:00:00
         /// 起始时间与结束时间间隔小于等于 90 天
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 5xx：返回 5xx 状态码汇总及各 5 开头状态码数据，单位为 个
         /// 支持指定具体状态码查询，若未产生过，则返回为空
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
@@ -69,14 +67,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 查询多个域名：指定多个域名，最多可一次性查询 30 个
         /// 查询账号下所有域名：不传参，默认查询账号维度
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// 指定要查询的项目 ID，[前往查看项目 ID](https://console.cloud.tencent.com/project)
         /// 未填充域名情况下，指定项目查询，若填充了具体域名信息，以域名为主
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public long? Project{ get; set; }
 
         /// <summary>
@@ -86,14 +84,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// hour：1 小时粒度，指定查询区间 31 天内（含 31 天），可返回 1 小时粒度明细数据
         /// day：天粒度，指定查询区间大于 31 天，可返回天粒度明细数据
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
         /// <summary>
         /// 多域名查询时，默认（false)返回多个域名的汇总数据
         /// 可按需指定为 true，返回每一个 Domain 的明细数据（statusCode、2xx、3xx、4xx、5xx 指标暂不支持）
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public bool? Detail{ get; set; }
 
         /// <summary>
@@ -101,7 +99,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 运营商编码可以查看 [运营商编码映射](https://cloud.tencent.com/document/product/228/6316#.E5.8C.BA.E5.9F.9F-.2F-.E8.BF.90.E8.90.A5.E5.95.86.E6.98.A0.E5.B0.84.E8.A1.A8)
         /// 指定运营商查询时，不可同时指定省份、IP协议查询
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public long? Isp{ get; set; }
 
         /// <summary>
@@ -110,7 +108,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 省份、国家/地区编码可以查看 [省份编码映射](https://cloud.tencent.com/document/product/228/6316#.E5.8C.BA.E5.9F.9F-.2F-.E8.BF.90.E8.90.A5.E5.95.86.E6.98.A0.E5.B0.84.E8.A1.A8)
         /// 指定（中国境内）省份查询时，不可同时指定运营商、IP协议查询
         /// </summary>
-        [JsonProperty("District")]
+        [Newtonsoft.Json.JsonProperty("District")]
         public long? District{ get; set; }
 
         /// <summary>
@@ -120,14 +118,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// https：指定查询 HTTPS 对应指标
         /// quic：指定查询 QUIC 对应指标
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 指定数据源查询
         /// monitor：监控数据
         /// </summary>
-        [JsonProperty("DataSource")]
+        [Newtonsoft.Json.JsonProperty("DataSource")]
         public string DataSource{ get; set; }
 
         /// <summary>
@@ -138,7 +136,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 指定IP协议查询时，不可同时指定省份、运营商查询
         /// 注意：非IPv6白名单用户不可指定ipv4、ipv6进行查询
         /// </summary>
-        [JsonProperty("IpProtocol")]
+        [Newtonsoft.Json.JsonProperty("IpProtocol")]
         public string IpProtocol{ get; set; }
 
         /// <summary>
@@ -146,7 +144,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// mainland：指定查询中国境内 CDN 数据
         /// overseas：指定查询中国境外 CDN 数据
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -154,19 +152,19 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// server：指定查询服务地区（腾讯云 CDN 节点服务器所在地区）数据
         /// client：指定查询客户端地区（用户请求终端所在地区）数据
         /// </summary>
-        [JsonProperty("AreaType")]
+        [Newtonsoft.Json.JsonProperty("AreaType")]
         public string AreaType{ get; set; }
 
         /// <summary>
         /// 指定查询的产品数据，可选为cdn或者ecdn，默认为cdn
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 指定查询时间的时区，默认UTC+08:00
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

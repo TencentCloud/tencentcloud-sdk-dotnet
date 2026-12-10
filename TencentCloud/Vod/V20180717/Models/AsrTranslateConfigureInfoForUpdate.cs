@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsrTranslateConfigureInfoForUpdate : AbstractModel
+    public class AsrTranslateConfigureInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON：开启；</li>
         /// <li>OFF：关闭。</li><font color=red>注意：</font>语音翻译识别任务本身会返回 ASR 全文识别结果，为避免重复收费，因此禁止同时开启语音翻译识别和 ASR 全文识别功能项。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>hi：印地语；</li>
         /// <li>fr：法语。</li>
         /// </summary>
-        [JsonProperty("SrcLanguage")]
+        [Newtonsoft.Json.JsonProperty("SrcLanguage")]
         public string SrcLanguage{ get; set; }
 
         /// <summary>
@@ -137,19 +135,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ru：俄语；</li>
         /// <li>pt：葡萄牙语。</li>
         /// </summary>
-        [JsonProperty("DstLanguage")]
+        [Newtonsoft.Json.JsonProperty("DstLanguage")]
         public string DstLanguage{ get; set; }
 
         /// <summary>
         /// 字幕格式列表操作信息。
         /// </summary>
-        [JsonProperty("SubtitleFormatsOperation")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormatsOperation")]
         public SubtitleFormatsOperation SubtitleFormatsOperation{ get; set; }
 
         /// <summary>
         /// 指定字幕名称，长度限制：64 个字符。该值将用于播放器展示。
         /// </summary>
-        [JsonProperty("SubtitleName")]
+        [Newtonsoft.Json.JsonProperty("SubtitleName")]
         public string SubtitleName{ get; set; }
 
 

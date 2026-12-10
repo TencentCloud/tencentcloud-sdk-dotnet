@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivateDomainNames : AbstractModel
+    public class PrivateDomainNames : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名地址
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// ip地址
         /// </summary>
-        [JsonProperty("IpAddr")]
+        [Newtonsoft.Json.JsonProperty("IpAddr")]
         public string IpAddr{ get; set; }
 
 

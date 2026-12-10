@@ -17,418 +17,416 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstanceDetailResponse : AbstractModel
+    public class DescribeDBInstanceDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>区域</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>字符型vpcid</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>字符型subnetid</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>创建实例版本</p>
         /// </summary>
-        [JsonProperty("CreateVersion")]
+        [Newtonsoft.Json.JsonProperty("CreateVersion")]
         public string CreateVersion{ get; set; }
 
         /// <summary>
         /// <p>子网IP</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>子网端口</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// <p>实例状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>存储节点磁盘容量，单位GB</p>
         /// </summary>
-        [JsonProperty("Disk")]
+        [Newtonsoft.Json.JsonProperty("Disk")]
         public long? Disk{ get; set; }
 
         /// <summary>
         /// <p>存储节点数量</p>
         /// </summary>
-        [JsonProperty("StorageNodeNum")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeNum")]
         public long? StorageNodeNum{ get; set; }
 
         /// <summary>
         /// <p>初始化实例参数</p>
         /// </summary>
-        [JsonProperty("InitParams")]
+        [Newtonsoft.Json.JsonProperty("InitParams")]
         public InstanceParam[] InitParams{ get; set; }
 
         /// <summary>
         /// <p>实例标签信息</p>
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>存储节点副本数量</p>
         /// </summary>
-        [JsonProperty("Replications")]
+        [Newtonsoft.Json.JsonProperty("Replications")]
         public long? Replications{ get; set; }
 
         /// <summary>
         /// <p>全能型副本数</p>
         /// </summary>
-        [JsonProperty("FullReplications")]
+        [Newtonsoft.Json.JsonProperty("FullReplications")]
         public long? FullReplications{ get; set; }
 
         /// <summary>
         /// <p>字符集</p>
         /// </summary>
-        [JsonProperty("CharSet")]
+        [Newtonsoft.Json.JsonProperty("CharSet")]
         public string CharSet{ get; set; }
 
         /// <summary>
         /// <p>节点信息</p>
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public NodeInfo[] Node{ get; set; }
 
         /// <summary>
         /// <p>实例所属地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>实例规格</p>
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例状态中文描述</p>
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// <p>存储节点CPU核数</p>
         /// </summary>
-        [JsonProperty("StorageNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeCpu")]
         public long? StorageNodeCpu{ get; set; }
 
         /// <summary>
         /// <p>存储节点内存大小</p>
         /// </summary>
-        [JsonProperty("StorageNodeMem")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMem")]
         public long? StorageNodeMem{ get; set; }
 
         /// <summary>
         /// <p>续费标志</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>付费模式，0后付费，1预付费</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireAt")]
+        [Newtonsoft.Json.JsonProperty("ExpireAt")]
         public string ExpireAt{ get; set; }
 
         /// <summary>
         /// <p>隔离时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsolatedAt")]
+        [Newtonsoft.Json.JsonProperty("IsolatedAt")]
         public string IsolatedAt{ get; set; }
 
         /// <summary>
         /// <p>实例架构类型，separate:分离架构；hybrid:对等架构</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>磁盘类型，CLOUD_HSSD增强型SSD,CLOUD_TCS本地SSD盘</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>实例节点可用区列表。Zones[0]表示主可用区</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// <p>最大节点磁盘使用量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public long? DiskUsage{ get; set; }
 
         /// <summary>
         /// <p>binlog是否开启</p>
         /// </summary>
-        [JsonProperty("BinlogStatus")]
+        [Newtonsoft.Json.JsonProperty("BinlogStatus")]
         public long? BinlogStatus{ get; set; }
 
         /// <summary>
         /// <p>az模式，1: 单AZ 2: 多AZ非主AZ模式 3: 多AZ主AZ模式</p>
         /// </summary>
-        [JsonProperty("AZMode")]
+        [Newtonsoft.Json.JsonProperty("AZMode")]
         public long? AZMode{ get; set; }
 
         /// <summary>
         /// <p>灾备标志位，1: 无灾备关系；2: 灾备主实例；3: 灾备备实例</p>
         /// </summary>
-        [JsonProperty("StandbyFlag")]
+        [Newtonsoft.Json.JsonProperty("StandbyFlag")]
         public long? StandbyFlag{ get; set; }
 
         /// <summary>
         /// <p>cdc节点类型</p>
         /// </summary>
-        [JsonProperty("BinlogType")]
+        [Newtonsoft.Json.JsonProperty("BinlogType")]
         public string BinlogType{ get; set; }
 
         /// <summary>
         /// <p>1表示支持，0表示不支持</p>
         /// </summary>
-        [JsonProperty("TimingModifyInstanceFlag")]
+        [Newtonsoft.Json.JsonProperty("TimingModifyInstanceFlag")]
         public long? TimingModifyInstanceFlag{ get; set; }
 
         /// <summary>
         /// <p>列存节点cpu核数</p>
         /// </summary>
-        [JsonProperty("ColumnarNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("ColumnarNodeCpu")]
         public long? ColumnarNodeCpu{ get; set; }
 
         /// <summary>
         /// <p>列存节点mem内存大小</p>
         /// </summary>
-        [JsonProperty("ColumnarNodeMem")]
+        [Newtonsoft.Json.JsonProperty("ColumnarNodeMem")]
         public long? ColumnarNodeMem{ get; set; }
 
         /// <summary>
         /// <p>列存节点个数</p>
         /// </summary>
-        [JsonProperty("ColumnarNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ColumnarNodeNum")]
         public long? ColumnarNodeNum{ get; set; }
 
         /// <summary>
         /// <p>列存节点磁盘大小</p>
         /// </summary>
-        [JsonProperty("ColumnarNodeDisk")]
+        [Newtonsoft.Json.JsonProperty("ColumnarNodeDisk")]
         public long? ColumnarNodeDisk{ get; set; }
 
         /// <summary>
         /// <p>列存节点磁盘类型</p>
         /// </summary>
-        [JsonProperty("ColumnarNodeStorageType")]
+        [Newtonsoft.Json.JsonProperty("ColumnarNodeStorageType")]
         public string ColumnarNodeStorageType{ get; set; }
 
         /// <summary>
         /// <p>列存节点规格</p>
         /// </summary>
-        [JsonProperty("ColumnarNodeSpecCode")]
+        [Newtonsoft.Json.JsonProperty("ColumnarNodeSpecCode")]
         public string ColumnarNodeSpecCode{ get; set; }
 
         /// <summary>
         /// <p>列存 vip</p>
         /// </summary>
-        [JsonProperty("ColumnarVip")]
+        [Newtonsoft.Json.JsonProperty("ColumnarVip")]
         public string ColumnarVip{ get; set; }
 
         /// <summary>
         /// <p>列存 vport</p>
         /// </summary>
-        [JsonProperty("ColumnarVport")]
+        [Newtonsoft.Json.JsonProperty("ColumnarVport")]
         public long? ColumnarVport{ get; set; }
 
         /// <summary>
         /// <p>实例是否支持列存</p>
         /// </summary>
-        [JsonProperty("IsSupportColumnar")]
+        [Newtonsoft.Json.JsonProperty("IsSupportColumnar")]
         public bool? IsSupportColumnar{ get; set; }
 
         /// <summary>
         /// <p>实例类型</p>
         /// </summary>
-        [JsonProperty("InstanceCategory")]
+        [Newtonsoft.Json.JsonProperty("InstanceCategory")]
         public long? InstanceCategory{ get; set; }
 
         /// <summary>
         /// <p>兼容模式</p>
         /// </summary>
-        [JsonProperty("SQLMode")]
+        [Newtonsoft.Json.JsonProperty("SQLMode")]
         public string SQLMode{ get; set; }
 
         /// <summary>
         /// <p>是否支持修改全能型副本数量</p>
         /// </summary>
-        [JsonProperty("IsSwitchFullReplicationsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsSwitchFullReplicationsEnable")]
         public bool? IsSwitchFullReplicationsEnable{ get; set; }
 
         /// <summary>
         /// <p>实例类型</p>
         /// </summary>
-        [JsonProperty("InstanceMode")]
+        [Newtonsoft.Json.JsonProperty("InstanceMode")]
         public string InstanceMode{ get; set; }
 
         /// <summary>
         /// <p>dumper vip</p>
         /// </summary>
-        [JsonProperty("DumperVip")]
+        [Newtonsoft.Json.JsonProperty("DumperVip")]
         public string DumperVip{ get; set; }
 
         /// <summary>
         /// <p>dumper vport</p>
         /// </summary>
-        [JsonProperty("DumperVport")]
+        [Newtonsoft.Json.JsonProperty("DumperVport")]
         public long? DumperVport{ get; set; }
 
         /// <summary>
         /// <p>svls实例的ccu变配范围</p>
         /// </summary>
-        [JsonProperty("AutoScaleConfig")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleConfig")]
         public AutoScalingConfig AutoScaleConfig{ get; set; }
 
         /// <summary>
         /// <p>参数模板id</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>参数模板名称</p>
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// <p>实例分析引擎模式</p><p>枚举值：</p><ul><li>libra： LibraDB分析引擎实例</li></ul>
         /// </summary>
-        [JsonProperty("AnalysisMode")]
+        [Newtonsoft.Json.JsonProperty("AnalysisMode")]
         public string AnalysisMode{ get; set; }
 
         /// <summary>
         /// <p>分析引擎实例关系</p>
         /// </summary>
-        [JsonProperty("AnalysisRelationInfos")]
+        [Newtonsoft.Json.JsonProperty("AnalysisRelationInfos")]
         public AnalysisRelationInfo[] AnalysisRelationInfos{ get; set; }
 
         /// <summary>
         /// <p>分析引擎实例信息</p><p>Cpu、Memory、Disk复用顶层字段</p>
         /// </summary>
-        [JsonProperty("AnalysisInstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("AnalysisInstanceInfo")]
         public AnalysisInstanceInfo AnalysisInstanceInfo{ get; set; }
 
         /// <summary>
         /// <p>维护窗口配置</p>
         /// </summary>
-        [JsonProperty("MaintenanceWindow")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceWindow")]
         public MaintenanceWindowInfo MaintenanceWindow{ get; set; }
 
         /// <summary>
         /// <p>是否开启透明加密，0：未开启；1：已开启</p>
         /// </summary>
-        [JsonProperty("EncryptionEnable")]
+        [Newtonsoft.Json.JsonProperty("EncryptionEnable")]
         public long? EncryptionEnable{ get; set; }
 
         /// <summary>
         /// <p>真实使用的kms地域，用于后续调用kms服务</p>
         /// </summary>
-        [JsonProperty("EncryptionKmsRegion")]
+        [Newtonsoft.Json.JsonProperty("EncryptionKmsRegion")]
         public string EncryptionKmsRegion{ get; set; }
 
         /// <summary>
         /// <p>serverless自动变配配置</p>
         /// </summary>
-        [JsonProperty("AutoScaleConfigs")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleConfigs")]
         public AutoScalingConfig[] AutoScaleConfigs{ get; set; }
 
         /// <summary>
         /// <p>SSL开启状态</p>
         /// </summary>
-        [JsonProperty("SSLStatus")]
+        [Newtonsoft.Json.JsonProperty("SSLStatus")]
         public string SSLStatus{ get; set; }
 
         /// <summary>
         /// <p>字符集的排序规则</p>
         /// </summary>
-        [JsonProperty("Collation")]
+        [Newtonsoft.Json.JsonProperty("Collation")]
         public string Collation{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p>
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// <p>全部 hybrid 节点磁盘购买规格之和，单位 GB；等于 Disk × StorageNodeNum</p><p>单位：GB</p>
         /// </summary>
-        [JsonProperty("InstanceTotalDisk")]
+        [Newtonsoft.Json.JsonProperty("InstanceTotalDisk")]
         public long? InstanceTotalDisk{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

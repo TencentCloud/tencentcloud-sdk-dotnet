@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparseCheckoutConfig : AbstractModel
+    public class SparseCheckoutConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否启用稀疏检出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>是否使用 cone 模式（推荐 true，按目录匹配更高效）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConeMode")]
+        [Newtonsoft.Json.JsonProperty("ConeMode")]
         public bool? ConeMode{ get; set; }
 
         /// <summary>
         /// <p>稀疏检出路径列表（如 [&quot;src/module-a/&quot;, &quot;docs/&quot;]）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Patterns")]
+        [Newtonsoft.Json.JsonProperty("Patterns")]
         public string[] Patterns{ get; set; }
 
 

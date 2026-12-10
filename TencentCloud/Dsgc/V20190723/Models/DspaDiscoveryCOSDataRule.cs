@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaDiscoveryCOSDataRule : AbstractModel
+    public class DspaDiscoveryCOSDataRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 只能取and 、or两个值其中之一，and：字段和内容同时满足，or：字段和内容满足其一.
         /// 默认值为or
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 规则内容
         /// </summary>
-        [JsonProperty("Contents")]
+        [Newtonsoft.Json.JsonProperty("Contents")]
         public DspaDiscoveryDataContent[] Contents{ get; set; }
 
 

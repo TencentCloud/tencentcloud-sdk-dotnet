@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApiAnalyzeStatusRequest : AbstractModel
+    public class ModifyApiAnalyzeStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开关状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 需要批量开启的实体列表
         /// </summary>
-        [JsonProperty("TargetList")]
+        [Newtonsoft.Json.JsonProperty("TargetList")]
         public TargetEntity[] TargetList{ get; set; }
 
 

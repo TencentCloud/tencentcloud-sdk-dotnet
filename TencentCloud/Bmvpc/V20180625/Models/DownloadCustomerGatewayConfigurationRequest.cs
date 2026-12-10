@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadCustomerGatewayConfigurationRequest : AbstractModel
+    public class DownloadCustomerGatewayConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPN通道实例ID。形如：bmvpnx-f49l6u0z。
         /// </summary>
-        [JsonProperty("VpnConnectionId")]
+        [Newtonsoft.Json.JsonProperty("VpnConnectionId")]
         public string VpnConnectionId{ get; set; }
 
         /// <summary>
         /// 厂商,取值 h3c，cisco
         /// </summary>
-        [JsonProperty("VendorName")]
+        [Newtonsoft.Json.JsonProperty("VendorName")]
         public string VendorName{ get; set; }
 
 

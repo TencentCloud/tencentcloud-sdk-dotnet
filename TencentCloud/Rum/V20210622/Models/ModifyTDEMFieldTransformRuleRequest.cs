@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTDEMFieldTransformRuleRequest : AbstractModel
+    public class ModifyTDEMFieldTransformRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则 ID（必填）</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>应用 ID（必填）</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>目标字段（必填）</p>
         /// </summary>
-        [JsonProperty("TargetField")]
+        [Newtonsoft.Json.JsonProperty("TargetField")]
         public string TargetField{ get; set; }
 
         /// <summary>
         /// <p>匹配方式（必填）：exact / prefix / contains / regex</p>
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
         /// <summary>
         /// <p>匹配模式（必填）</p>
         /// </summary>
-        [JsonProperty("MatchPattern")]
+        [Newtonsoft.Json.JsonProperty("MatchPattern")]
         public string MatchPattern{ get; set; }
 
         /// <summary>
         /// <p>替换动作（必填）：replace / regex_replace / mask</p>
         /// </summary>
-        [JsonProperty("TransformAction")]
+        [Newtonsoft.Json.JsonProperty("TransformAction")]
         public string TransformAction{ get; set; }
 
         /// <summary>
         /// <p>规则名称（可选）</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>替换值</p>
         /// </summary>
-        [JsonProperty("ReplaceValue")]
+        [Newtonsoft.Json.JsonProperty("ReplaceValue")]
         public string ReplaceValue{ get; set; }
 
         /// <summary>
         /// <p>优先级</p>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// <p>是否启用</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

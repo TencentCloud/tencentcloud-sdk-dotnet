@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySubscribeVipVportRequest : AbstractModel
+    public class ModifySubscribeVipVportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据订阅实例的ID
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
         /// <summary>
         /// 指定目的子网，如果传此参数，DstIp必须在目的子网内
         /// </summary>
-        [JsonProperty("DstUniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("DstUniqSubnetId")]
         public string DstUniqSubnetId{ get; set; }
 
         /// <summary>
         /// 目标IP，与DstPort至少传一个
         /// </summary>
-        [JsonProperty("DstIp")]
+        [Newtonsoft.Json.JsonProperty("DstIp")]
         public string DstIp{ get; set; }
 
         /// <summary>
         /// 目标PORT，支持范围为：[1025-65535]
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public long? DstPort{ get; set; }
 
 

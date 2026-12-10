@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSTaskOutput : AbstractModel
+    public class MPSTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务返回结果中的文件类型结果。如智能擦除中，擦除后的视频文件将被存入媒资，并在此字段中给出 FileId；基于画面提取的字幕文件 Url 将在此字段中给出。
         /// </summary>
-        [JsonProperty("OutputFiles")]
+        [Newtonsoft.Json.JsonProperty("OutputFiles")]
         public MPSOutputFile[] OutputFiles{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// [智能字幕文字提取字幕结果](https://cloud.tencent.com/document/product/862/37615#SmartSubtitleTaskTextResultOutput)
         /// 
         /// </summary>
-        [JsonProperty("OutputText")]
+        [Newtonsoft.Json.JsonProperty("OutputText")]
         public string OutputText{ get; set; }
 
 

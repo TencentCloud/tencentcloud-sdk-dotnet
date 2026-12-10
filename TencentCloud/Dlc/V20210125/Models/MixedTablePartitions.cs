@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MixedTablePartitions : AbstractModel
+    public class MixedTablePartitions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据表格式
         /// </summary>
-        [JsonProperty("TableFormat")]
+        [Newtonsoft.Json.JsonProperty("TableFormat")]
         public string TableFormat{ get; set; }
 
         /// <summary>
         /// 分区总数
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public long? TotalSize{ get; set; }
 
         /// <summary>
         /// 分页查询的游标信息，在获取下一页信息时需要回传到服务端
         /// </summary>
-        [JsonProperty("NextCursor")]
+        [Newtonsoft.Json.JsonProperty("NextCursor")]
         public string NextCursor{ get; set; }
 
         /// <summary>
         /// iceberg表分区信息
         /// </summary>
-        [JsonProperty("IcebergPartitions")]
+        [Newtonsoft.Json.JsonProperty("IcebergPartitions")]
         public IcebergTablePartition[] IcebergPartitions{ get; set; }
 
         /// <summary>
         /// hive表分区信息
         /// </summary>
-        [JsonProperty("HivePartitions")]
+        [Newtonsoft.Json.JsonProperty("HivePartitions")]
         public HiveTablePartition[] HivePartitions{ get; set; }
 
 

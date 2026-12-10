@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MongoDBIndex : AbstractModel
+    public class MongoDBIndex : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 表名。
         /// </summary>
-        [JsonProperty("Collection")]
+        [Newtonsoft.Json.JsonProperty("Collection")]
         public string Collection{ get; set; }
 
         /// <summary>
         /// 库名。
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// 优化级别，1-4，优先级从高到低。
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 得分。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 推荐索引列表。
         /// </summary>
-        [JsonProperty("IndexesToBuild")]
+        [Newtonsoft.Json.JsonProperty("IndexesToBuild")]
         public IndexesToBuild[] IndexesToBuild{ get; set; }
 
         /// <summary>
         /// 无效索引列表。
         /// </summary>
-        [JsonProperty("IndexesToDrop")]
+        [Newtonsoft.Json.JsonProperty("IndexesToDrop")]
         public IndexesToDrop[] IndexesToDrop{ get; set; }
 
 

@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterFwPreAccessCheckResult : AbstractModel
+    public class ClusterFwPreAccessCheckResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检查状态，0：进行中，1：通过，2：失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 当前/最后所处检查项。Status=1（通过）时为 done，Status=2（失败）时为失败的检查项 key，Status=0（进行中）时为正在执行的检查项 key
         /// </summary>
-        [JsonProperty("CurrentStage")]
+        [Newtonsoft.Json.JsonProperty("CurrentStage")]
         public string CurrentStage{ get; set; }
 
         /// <summary>
         /// 逐条检查项结果列表，按执行顺序追加
         /// </summary>
-        [JsonProperty("Stages")]
+        [Newtonsoft.Json.JsonProperty("Stages")]
         public ClusterFwPreAccessCheckStage[] Stages{ get; set; }
 
         /// <summary>
         /// 策略路由配额核算报告，仅在 Status=1（通过）时非空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicyRouteReport")]
+        [Newtonsoft.Json.JsonProperty("PolicyRouteReport")]
         public PolicyRoutePreCheckReport PolicyRouteReport{ get; set; }
 
         /// <summary>
         /// 最近一次更新时间，格式：YYYY-MM-DD HH:MM:SS
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

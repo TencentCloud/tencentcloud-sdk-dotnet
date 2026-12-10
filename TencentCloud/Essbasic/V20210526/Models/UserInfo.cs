@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserInfo : AbstractModel
+    public class UserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,34 +32,34 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 3. **员工加入企业后**, 可以通过<a href="https://qian.tencent.com/developers/partnerApis/accounts/CreateConsoleLoginUrl" target="_blank">生成子客登录链接</a>登录子客控制台后, 在**组织架构**模块查看员工们的OpenId, 样式如下图
         /// ![image](https://qcloudimg.tencent-cloud.cn/raw/bb67fb66c926759df3a0af5838fdafd5.png)
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         public string OpenId{ get; set; }
 
         /// <summary>
         /// 内部参数，暂未开放使用
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         [System.Obsolete]
         public string Channel{ get; set; }
 
         /// <summary>
         /// 内部参数，暂未开放使用
         /// </summary>
-        [JsonProperty("CustomUserId")]
+        [Newtonsoft.Json.JsonProperty("CustomUserId")]
         [System.Obsolete]
         public string CustomUserId{ get; set; }
 
         /// <summary>
         /// 内部参数，暂未开放使用
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         [System.Obsolete]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// 内部参数，暂未开放使用
         /// </summary>
-        [JsonProperty("ProxyIp")]
+        [Newtonsoft.Json.JsonProperty("ProxyIp")]
         [System.Obsolete]
         public string ProxyIp{ get; set; }
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GooseFSConfig : AbstractModel
+    public class GooseFSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>goosefs集群id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>goosefs命名空间名称</p>
         /// </summary>
-        [JsonProperty("GooseFSPath")]
+        [Newtonsoft.Json.JsonProperty("GooseFSPath")]
         public string GooseFSPath{ get; set; }
 
         /// <summary>
         /// <p>主从节点信息</p>
         /// </summary>
-        [JsonProperty("MasterAddresses")]
+        [Newtonsoft.Json.JsonProperty("MasterAddresses")]
         public string[] MasterAddresses{ get; set; }
 
 

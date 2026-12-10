@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BrokerTopicFlowData : AbstractModel
+    public class BrokerTopicFlowData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主题名
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 主题Id
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Topic 流量(MB)
         /// </summary>
-        [JsonProperty("TopicTraffic")]
+        [Newtonsoft.Json.JsonProperty("TopicTraffic")]
         public string TopicTraffic{ get; set; }
 
 

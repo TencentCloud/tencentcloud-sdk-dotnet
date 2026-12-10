@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceAssetPolicyItem : AbstractModel
+    public class ComplianceAssetPolicyItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 为客户分配的唯一的检测项的ID。
         /// </summary>
-        [JsonProperty("CustomerPolicyItemId")]
+        [Newtonsoft.Json.JsonProperty("CustomerPolicyItemId")]
         public ulong? CustomerPolicyItemId{ get; set; }
 
         /// <summary>
         /// 检测项的原始ID
         /// </summary>
-        [JsonProperty("BasePolicyItemId")]
+        [Newtonsoft.Json.JsonProperty("BasePolicyItemId")]
         public ulong? BasePolicyItemId{ get; set; }
 
         /// <summary>
         /// 检测项的名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 检测项所属的类型的名称
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 所属的合规标准的ID
         /// </summary>
-        [JsonProperty("BenchmarkStandardId")]
+        [Newtonsoft.Json.JsonProperty("BenchmarkStandardId")]
         public ulong? BenchmarkStandardId{ get; set; }
 
         /// <summary>
         /// 所属的合规标准的名称
         /// </summary>
-        [JsonProperty("BenchmarkStandardName")]
+        [Newtonsoft.Json.JsonProperty("BenchmarkStandardName")]
         public string BenchmarkStandardName{ get; set; }
 
         /// <summary>
         /// 威胁等级
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// CHECK_FINISHED, 检测完成
         /// CHECK_FAILED, 检测失败
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public string CheckStatus{ get; set; }
 
         /// <summary>
@@ -81,31 +79,31 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// RESULT_PASSED: 通过
         /// RESULT_FAILED: 未通过
         /// </summary>
-        [JsonProperty("CheckResult")]
+        [Newtonsoft.Json.JsonProperty("CheckResult")]
         public string CheckResult{ get; set; }
 
         /// <summary>
         /// 检测项对应的白名单项的ID。如果存在且非0，表示检测项被用户忽略。
         /// </summary>
-        [JsonProperty("WhitelistId")]
+        [Newtonsoft.Json.JsonProperty("WhitelistId")]
         public ulong? WhitelistId{ get; set; }
 
         /// <summary>
         /// 处理建议。
         /// </summary>
-        [JsonProperty("FixSuggestion")]
+        [Newtonsoft.Json.JsonProperty("FixSuggestion")]
         public string FixSuggestion{ get; set; }
 
         /// <summary>
         /// 最近检测的时间。
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
         /// <summary>
         /// 验证信息
         /// </summary>
-        [JsonProperty("VerifyInfo")]
+        [Newtonsoft.Json.JsonProperty("VerifyInfo")]
         public string VerifyInfo{ get; set; }
 
 

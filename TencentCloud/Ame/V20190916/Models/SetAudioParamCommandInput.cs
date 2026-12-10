@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetAudioParamCommandInput : AbstractModel
+    public class SetAudioParamCommandInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Ame.V20190916.Models
         /// <li>audio/lo：中规格</li>
         /// <li>audio/hi：高规格</li>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public string Definition{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Ame.V20190916.Models
         /// <li>Original：原唱</li>
         /// <li>Accompaniment：伴奏</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

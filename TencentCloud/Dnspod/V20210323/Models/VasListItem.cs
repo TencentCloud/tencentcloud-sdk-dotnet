@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VasListItem : AbstractModel
+    public class VasListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规格总数
         /// </summary>
-        [JsonProperty("LimitNumber")]
+        [Newtonsoft.Json.JsonProperty("LimitNumber")]
         public ulong? LimitNumber{ get; set; }
 
         /// <summary>
         /// 购买时间
         /// </summary>
-        [JsonProperty("StartedAt")]
+        [Newtonsoft.Json.JsonProperty("StartedAt")]
         public string StartedAt{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// </summary>
-        [JsonProperty("EndedAt")]
+        [Newtonsoft.Json.JsonProperty("EndedAt")]
         public string EndedAt{ get; set; }
 
         /// <summary>
         /// 资源唯一 ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 自动续费标识
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public string AutoRenew{ get; set; }
 
         /// <summary>
         /// 已绑定的域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 绑定类型
         /// </summary>
-        [JsonProperty("BindType")]
+        [Newtonsoft.Json.JsonProperty("BindType")]
         public string BindType{ get; set; }
 
         /// <summary>
         /// 增值服务类型
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 增值服务名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 是否可续费
         /// </summary>
-        [JsonProperty("CanRenew")]
+        [Newtonsoft.Json.JsonProperty("CanRenew")]
         public bool? CanRenew{ get; set; }
 
         /// <summary>
         /// 是否只允许付费套餐域名可购买
         /// </summary>
-        [JsonProperty("VipDomain")]
+        [Newtonsoft.Json.JsonProperty("VipDomain")]
         public bool? VipDomain{ get; set; }
 
 

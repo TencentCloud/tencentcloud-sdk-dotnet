@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDetectInfoRequest : AbstractModel
+    public class GetDetectInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人脸核身流程的标识，调用DetectAuth接口时生成。
         /// </summary>
-        [JsonProperty("BizToken")]
+        [Newtonsoft.Json.JsonProperty("BizToken")]
         public string BizToken{ get; set; }
 
         /// <summary>
         /// 用于细分客户使用场景，申请开通服务后，可以在腾讯云慧眼人脸核身控制台（https://console.cloud.tencent.com/faceid） 自助接入里面创建，审核通过后即可调用。如有疑问，请加慧眼小助手微信（faceid001）进行咨询。
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 如 134表示拉取文本类、视频最佳截图照片、视频。
         /// 默认值：0
         /// </summary>
-        [JsonProperty("InfoType")]
+        [Newtonsoft.Json.JsonProperty("InfoType")]
         public string InfoType{ get; set; }
 
 

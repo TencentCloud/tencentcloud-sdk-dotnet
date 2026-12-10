@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceUpgradeCheckJobResponse : AbstractModel
+    public class DescribeInstanceUpgradeCheckJobResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 24小时内是否存在历史升级校验任务
         /// </summary>
-        [JsonProperty("ExistUpgradeCheckJob")]
+        [Newtonsoft.Json.JsonProperty("ExistUpgradeCheckJob")]
         public bool? ExistUpgradeCheckJob{ get; set; }
 
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

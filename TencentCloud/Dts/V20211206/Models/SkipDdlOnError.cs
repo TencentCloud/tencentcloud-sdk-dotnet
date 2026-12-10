@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkipDdlOnError : AbstractModel
+    public class SkipDdlOnError : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>按表名跳过，支持精确 &quot;db.tbl&quot;、库通配 &quot;db.*&quot;、表通配 &quot;<em>.tbl&quot;、全通配 &quot;</em>&quot;</p>
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public string[] Tables{ get; set; }
 
         /// <summary>
         /// <p>按 MySQL 错误码（1~65535）跳过</p><p>取值范围：[1, 65535]</p>
         /// </summary>
-        [JsonProperty("ErrorCodes")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodes")]
         public long?[] ErrorCodes{ get; set; }
 
 

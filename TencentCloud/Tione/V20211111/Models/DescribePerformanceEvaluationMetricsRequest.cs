@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePerformanceEvaluationMetricsRequest : AbstractModel
+    public class DescribePerformanceEvaluationMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 为 true 时跳过时序数据，响应不返回 TimeSeriesMetrics
         /// </summary>
-        [JsonProperty("SkipTimeSeriesMetrics")]
+        [Newtonsoft.Json.JsonProperty("SkipTimeSeriesMetrics")]
         public bool? SkipTimeSeriesMetrics{ get; set; }
 
         /// <summary>
         /// 为 true 时结合各配置的 ObservedMetrics 过滤，只返回被观察的指标； 某配置 ObservedMetrics 为空时该配置不过滤（返回全量）
         /// </summary>
-        [JsonProperty("FilterObservedMetrics")]
+        [Newtonsoft.Json.JsonProperty("FilterObservedMetrics")]
         public bool? FilterObservedMetrics{ get; set; }
 
 

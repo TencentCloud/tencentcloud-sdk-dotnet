@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskSyscallWhiteListInfo : AbstractModel
+    public class RiskSyscallWhiteListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像id数组，为空代表全部
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
         /// <summary>
         /// 系统调用名称，通过DescribeRiskSyscallNames接口获取枚举列表
         /// </summary>
-        [JsonProperty("SyscallNames")]
+        [Newtonsoft.Json.JsonProperty("SyscallNames")]
         public string[] SyscallNames{ get; set; }
 
         /// <summary>
         /// 目标进程
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// 白名单id，如果新建则id为空
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

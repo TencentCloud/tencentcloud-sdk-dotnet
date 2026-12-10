@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditInstanceInfo : AbstractModel
+    public class AuditInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>开启状态</p><p>枚举值：</p><ul><li>OFF： 关闭</li><li>ON： 打开</li></ul>
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public string AuditStatus{ get; set; }
 
         /// <summary>
         /// <p>日志存储有效期</p><p>单位：天</p>
         /// </summary>
-        [JsonProperty("LogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LogExpireDay")]
         public ulong? LogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>热存储有效期</p><p>单位：天</p>
         /// </summary>
-        [JsonProperty("HotLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("HotLogExpireDay")]
         public ulong? HotLogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>冷存储有效期</p><p>单位：天</p>
         /// </summary>
-        [JsonProperty("ColdLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("ColdLogExpireDay")]
         public ulong? ColdLogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>热存储大小</p><p>单位：MB</p>
         /// </summary>
-        [JsonProperty("HotLogSize")]
+        [Newtonsoft.Json.JsonProperty("HotLogSize")]
         public float? HotLogSize{ get; set; }
 
         /// <summary>
         /// <p>冷存储大小</p><p>单位：MB</p>
         /// </summary>
-        [JsonProperty("ColdLogSize")]
+        [Newtonsoft.Json.JsonProperty("ColdLogSize")]
         public float? ColdLogSize{ get; set; }
 
         /// <summary>
         /// <p>开启时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>投递状态</p>
         /// </summary>
-        [JsonProperty("Deliver")]
+        [Newtonsoft.Json.JsonProperty("Deliver")]
         public string Deliver{ get; set; }
 
         /// <summary>
         /// <p>投递信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeliverSummary")]
+        [Newtonsoft.Json.JsonProperty("DeliverSummary")]
         public DeliverSummary[] DeliverSummary{ get; set; }
 
         /// <summary>
         /// <p>实例信息</p>
         /// </summary>
-        [JsonProperty("InstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("InstanceInfo")]
         public LogInstanceInfo InstanceInfo{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoordList : AbstractModel
+    public class CoordList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>左上角坐标。</p>
         /// </summary>
-        [JsonProperty("TopLeft")]
+        [Newtonsoft.Json.JsonProperty("TopLeft")]
         public Coord TopLeft{ get; set; }
 
         /// <summary>
         /// <p>右上角坐标。</p>
         /// </summary>
-        [JsonProperty("TopRight")]
+        [Newtonsoft.Json.JsonProperty("TopRight")]
         public Coord TopRight{ get; set; }
 
         /// <summary>
         /// <p>左下角坐标。</p>
         /// </summary>
-        [JsonProperty("BottomLeft")]
+        [Newtonsoft.Json.JsonProperty("BottomLeft")]
         public Coord BottomLeft{ get; set; }
 
         /// <summary>
         /// <p>右下角坐标。</p>
         /// </summary>
-        [JsonProperty("BottomRight")]
+        [Newtonsoft.Json.JsonProperty("BottomRight")]
         public Coord BottomRight{ get; set; }
 
 

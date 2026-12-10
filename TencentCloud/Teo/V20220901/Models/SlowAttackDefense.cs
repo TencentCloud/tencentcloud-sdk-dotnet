@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowAttackDefense : AbstractModel
+    public class SlowAttackDefense : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 慢速攻击防护是否开启。取值有：<li>on：开启；</li><li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
         /// <summary>
         /// 慢速攻击防护的规则 ID，仅作为出参返回。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 慢速攻击防护的处置方式，当 Enabled 为 on 时，此字段必填。SecurityAction 的 Name 取值支持：<li>Monitor：观察；</li><li>Deny：拦截；</li>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public SecurityAction Action{ get; set; }
 
         /// <summary>
         /// 正文传输最小速率阈值的具体配置，当 Enabled 为 on 时，此字段必填。
         /// </summary>
-        [JsonProperty("MinimalRequestBodyTransferRate")]
+        [Newtonsoft.Json.JsonProperty("MinimalRequestBodyTransferRate")]
         public MinimalRequestBodyTransferRate MinimalRequestBodyTransferRate{ get; set; }
 
         /// <summary>
         /// 正文传输超时时长的具体配置，当 Enabled 为 on 时，此字段必填。
         /// </summary>
-        [JsonProperty("RequestBodyTransferTimeout")]
+        [Newtonsoft.Json.JsonProperty("RequestBodyTransferTimeout")]
         public RequestBodyTransferTimeout RequestBodyTransferTimeout{ get; set; }
 
 

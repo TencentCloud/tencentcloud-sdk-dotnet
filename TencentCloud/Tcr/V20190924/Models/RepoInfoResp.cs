@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RepoInfoResp : AbstractModel
+    public class RepoInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 仓库信息列表
         /// </summary>
-        [JsonProperty("RepoInfo")]
+        [Newtonsoft.Json.JsonProperty("RepoInfo")]
         public RepoInfo[] RepoInfo{ get; set; }
 
         /// <summary>
         /// Server信息
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string Server{ get; set; }
 
 

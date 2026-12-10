@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RebuildMediaTaskInput : AbstractModel
+    public class RebuildMediaTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体文件 ID。
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 起始偏移时间，单位：秒，不填表示从视频开始截取。
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// 结束偏移时间，单位：秒，不填表示截取到视频末尾。
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// 音画质重生模板号。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// 画质修复控制参数。
         /// </summary>
-        [JsonProperty("RepairInfo")]
+        [Newtonsoft.Json.JsonProperty("RepairInfo")]
         public RepairInfo RepairInfo{ get; set; }
 
         /// <summary>
         /// 智能插帧控制参数。
         /// </summary>
-        [JsonProperty("VideoFrameInterpolationInfo")]
+        [Newtonsoft.Json.JsonProperty("VideoFrameInterpolationInfo")]
         public VideoFrameInterpolationInfo VideoFrameInterpolationInfo{ get; set; }
 
         /// <summary>
         /// 画面超分控制参数。
         /// </summary>
-        [JsonProperty("SuperResolutionInfo")]
+        [Newtonsoft.Json.JsonProperty("SuperResolutionInfo")]
         public SuperResolutionInfo SuperResolutionInfo{ get; set; }
 
         /// <summary>
         /// 高动态范围类型控制参数。
         /// </summary>
-        [JsonProperty("HDRInfo")]
+        [Newtonsoft.Json.JsonProperty("HDRInfo")]
         public HDRInfo HDRInfo{ get; set; }
 
         /// <summary>
         /// 视频降噪控制参数。
         /// </summary>
-        [JsonProperty("VideoDenoiseInfo")]
+        [Newtonsoft.Json.JsonProperty("VideoDenoiseInfo")]
         public VideoDenoiseInfo VideoDenoiseInfo{ get; set; }
 
         /// <summary>
         /// 音频降噪控制参数。
         /// </summary>
-        [JsonProperty("AudioDenoiseInfo")]
+        [Newtonsoft.Json.JsonProperty("AudioDenoiseInfo")]
         public AudioDenoiseInfo AudioDenoiseInfo{ get; set; }
 
         /// <summary>
         /// 色彩增强控制参数。
         /// </summary>
-        [JsonProperty("ColorInfo")]
+        [Newtonsoft.Json.JsonProperty("ColorInfo")]
         public ColorEnhanceInfo ColorInfo{ get; set; }
 
         /// <summary>
         /// 细节增强控制参数。
         /// </summary>
-        [JsonProperty("SharpInfo")]
+        [Newtonsoft.Json.JsonProperty("SharpInfo")]
         public SharpEnhanceInfo SharpInfo{ get; set; }
 
         /// <summary>
         /// 人脸增强控制参数。
         /// </summary>
-        [JsonProperty("FaceInfo")]
+        [Newtonsoft.Json.JsonProperty("FaceInfo")]
         public FaceEnhanceInfo FaceInfo{ get; set; }
 
         /// <summary>
         /// 低光照控制参数。
         /// </summary>
-        [JsonProperty("LowLightInfo")]
+        [Newtonsoft.Json.JsonProperty("LowLightInfo")]
         public LowLightEnhanceInfo LowLightInfo{ get; set; }
 
         /// <summary>
         /// 去划痕控制参数。
         /// </summary>
-        [JsonProperty("ScratchRepairInfo")]
+        [Newtonsoft.Json.JsonProperty("ScratchRepairInfo")]
         public ScratchRepairInfo ScratchRepairInfo{ get; set; }
 
         /// <summary>
         /// 去伪影（毛刺）控制参数。
         /// </summary>
-        [JsonProperty("ArtifactRepairInfo")]
+        [Newtonsoft.Json.JsonProperty("ArtifactRepairInfo")]
         public ArtifactRepairInfo ArtifactRepairInfo{ get; set; }
 
         /// <summary>
         /// 音画质重生输出目标参数。
         /// </summary>
-        [JsonProperty("TargetInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetInfo")]
         public RebuildMediaTargetInfo TargetInfo{ get; set; }
 
 

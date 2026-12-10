@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmBackupLogListResponse : AbstractModel
+    public class DescribeDspmBackupLogListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总共多少条</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>备份日志列表</p>
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public BackupLog[] List{ get; set; }
 
         /// <summary>
         /// <p>当前是否存在恢复中任务</p>
         /// </summary>
-        [JsonProperty("HasRestoringTask")]
+        [Newtonsoft.Json.JsonProperty("HasRestoringTask")]
         public bool? HasRestoringTask{ get; set; }
 
         /// <summary>
         /// <p>最大恢复空间</p>
         /// </summary>
-        [JsonProperty("MaxRestoreSizeInGB")]
+        [Newtonsoft.Json.JsonProperty("MaxRestoreSizeInGB")]
         public long? MaxRestoreSizeInGB{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

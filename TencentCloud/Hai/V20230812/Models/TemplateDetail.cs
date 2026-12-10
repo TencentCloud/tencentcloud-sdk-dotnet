@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateDetail : AbstractModel
+    public class TemplateDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 部署方式
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
         /// <summary>
         /// 推理引擎
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// 算力详情
         /// </summary>
-        [JsonProperty("ComputeSet")]
+        [Newtonsoft.Json.JsonProperty("ComputeSet")]
         public ComputeDetail[] ComputeSet{ get; set; }
 
         /// <summary>
         /// 当前部署模板所支持的增强功能
         /// </summary>
-        [JsonProperty("SupportFunc")]
+        [Newtonsoft.Json.JsonProperty("SupportFunc")]
         public string[] SupportFunc{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RoleComputeSet")]
+        [Newtonsoft.Json.JsonProperty("RoleComputeSet")]
         public ComputeDetail[] RoleComputeSet{ get; set; }
 
 

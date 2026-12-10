@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceFilterConf : AbstractModel
+    public class VoiceFilterConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 语音过滤服务开关，取值：open/close
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 场景配置信息，如开关状态，回调地址。
         /// </summary>
-        [JsonProperty("SceneInfos")]
+        [Newtonsoft.Json.JsonProperty("SceneInfos")]
         public SceneInfo[] SceneInfos{ get; set; }
 
 

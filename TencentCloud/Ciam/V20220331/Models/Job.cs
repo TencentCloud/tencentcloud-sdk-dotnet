@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Job : AbstractModel
+    public class Job : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// <li> **COMPLETED** </li>  完成
         /// <li> **FAILED** </li>  失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// <li> **IMPORT_USER** </li>  用户导入
         /// <li> **EXPORT_USER** </li>  用户导出
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 任务创建时间
         /// </summary>
-        [JsonProperty("CreatedDate")]
+        [Newtonsoft.Json.JsonProperty("CreatedDate")]
         public long? CreatedDate{ get; set; }
 
         /// <summary>
@@ -63,27 +61,27 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// <li> **CSV** </li>  Comma-Separated Values
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// 任务结果下载地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// 失败详情
         /// </summary>
-        [JsonProperty("ErrorDetails")]
+        [Newtonsoft.Json.JsonProperty("ErrorDetails")]
         public ErrorDetails[] ErrorDetails{ get; set; }
 
         /// <summary>
         /// 失败的用户
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailedUsers")]
+        [Newtonsoft.Json.JsonProperty("FailedUsers")]
         public FailedUsers[] FailedUsers{ get; set; }
 
 

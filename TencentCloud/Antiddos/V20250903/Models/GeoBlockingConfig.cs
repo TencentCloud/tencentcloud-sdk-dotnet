@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeoBlockingConfig : AbstractModel
+    public class GeoBlockingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>封禁地域列表。采用<a href="https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2"> ISO 3166-1 alpha-2 </a>标准的两字代码。</p>
         /// </summary>
-        [JsonProperty("GeoCode")]
+        [Newtonsoft.Json.JsonProperty("GeoCode")]
         public string[] GeoCode{ get; set; }
 
 

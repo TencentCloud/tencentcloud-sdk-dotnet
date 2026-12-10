@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActivateTWeCallLicenseRequest : AbstractModel
+    public class ActivateTWeCallLicenseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>微信通话(TWeCall)激活码规格：0-体验套餐；1-基础版；3-高级版；5-纯音频</p><p>枚举值：</p><ul><li>0： 体验套餐</li><li>1： 基础版</li><li>2： 高级版</li><li>5： 纯音频</li></ul>
         /// </summary>
-        [JsonProperty("PkgType")]
+        [Newtonsoft.Json.JsonProperty("PkgType")]
         public long? PkgType{ get; set; }
 
         /// <summary>
         /// <p>参数已弃用，不用传参</p>
         /// </summary>
-        [JsonProperty("MiniProgramAppId")]
+        [Newtonsoft.Json.JsonProperty("MiniProgramAppId")]
         [System.Obsolete]
         public string MiniProgramAppId{ get; set; }
 
         /// <summary>
         /// <p>待激活的微信通话服务设备列表。每一个Sn必须是在平台创建的产品ID_设备名称的组合</p>
         /// </summary>
-        [JsonProperty("DeviceList")]
+        [Newtonsoft.Json.JsonProperty("DeviceList")]
         public TWeCallInfo[] DeviceList{ get; set; }
 
 

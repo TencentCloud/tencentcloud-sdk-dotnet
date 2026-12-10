@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceConfigItem : AbstractModel
+    public class InstanceConfigItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// key
         /// </summary>
-        [JsonProperty("ConfKey")]
+        [Newtonsoft.Json.JsonProperty("ConfKey")]
         public string ConfKey{ get; set; }
 
         /// <summary>
         /// value
         /// </summary>
-        [JsonProperty("ConfValue")]
+        [Newtonsoft.Json.JsonProperty("ConfValue")]
         public string ConfValue{ get; set; }
 
 

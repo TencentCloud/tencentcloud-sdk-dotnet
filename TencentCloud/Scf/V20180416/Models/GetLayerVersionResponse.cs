@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetLayerVersionResponse : AbstractModel
+    public class GetLayerVersionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 适配的运行时
+        /// <p>适配的运行时</p>
         /// </summary>
-        [JsonProperty("CompatibleRuntimes")]
+        [Newtonsoft.Json.JsonProperty("CompatibleRuntimes")]
         public string[] CompatibleRuntimes{ get; set; }
 
         /// <summary>
-        /// 层中版本文件的SHA256编码
+        /// <p>层中版本文件的SHA256编码</p>
         /// </summary>
-        [JsonProperty("CodeSha256")]
+        [Newtonsoft.Json.JsonProperty("CodeSha256")]
         public string CodeSha256{ get; set; }
 
         /// <summary>
-        /// 层中版本文件的下载地址
+        /// <p>层中版本文件的下载地址</p>
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// 版本的创建时间
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// 版本的描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 许可证信息
         /// </summary>
-        [JsonProperty("LicenseInfo")]
+        [Newtonsoft.Json.JsonProperty("LicenseInfo")]
         public string LicenseInfo{ get; set; }
 
         /// <summary>
-        /// 版本号
+        /// <p>版本号</p>
         /// </summary>
-        [JsonProperty("LayerVersion")]
+        [Newtonsoft.Json.JsonProperty("LayerVersion")]
         public long? LayerVersion{ get; set; }
 
         /// <summary>
-        /// 层名称
+        /// <p>层名称</p>
         /// </summary>
-        [JsonProperty("LayerName")]
+        [Newtonsoft.Json.JsonProperty("LayerName")]
         public string LayerName{ get; set; }
 
         /// <summary>
         /// 层的具体版本当前状态，状态值[参考此处](https://cloud.tencent.com/document/product/583/115197#.E5.B1.82.EF.BC.88Layer.EF.BC.89.E7.8A.B6.E6.80.81)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

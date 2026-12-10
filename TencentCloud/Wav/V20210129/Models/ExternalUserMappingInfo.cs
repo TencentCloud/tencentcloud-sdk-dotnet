@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalUserMappingInfo : AbstractModel
+    public class ExternalUserMappingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业主体对应的外部联系人userId
         /// </summary>
-        [JsonProperty("CorpExternalUserId")]
+        [Newtonsoft.Json.JsonProperty("CorpExternalUserId")]
         public string CorpExternalUserId{ get; set; }
 
         /// <summary>
         /// 乐销车应用主体对应的外部联系人, 当不存在好友关系时，该字段值为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExternalUserId")]
+        [Newtonsoft.Json.JsonProperty("ExternalUserId")]
         public string ExternalUserId{ get; set; }
 
 

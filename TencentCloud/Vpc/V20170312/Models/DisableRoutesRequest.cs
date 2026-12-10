@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableRoutesRequest : AbstractModel
+    public class DisableRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由表唯一ID。
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// 路由策略ID。不能和RouteItemIds同时使用，但至少输入一个。该参数取值可通过查询路由列表（[DescribeRouteTables](https://cloud.tencent.com/document/product/215/15763)）获取。
         /// </summary>
-        [JsonProperty("RouteIds")]
+        [Newtonsoft.Json.JsonProperty("RouteIds")]
         public ulong?[] RouteIds{ get; set; }
 
         /// <summary>
         /// 路由策略唯一ID。不能和RouteIds同时使用，但至少输入一个。该参数取值可通过查询路由列表（[DescribeRouteTables](https://cloud.tencent.com/document/product/215/15763)）获取。
         /// </summary>
-        [JsonProperty("RouteItemIds")]
+        [Newtonsoft.Json.JsonProperty("RouteItemIds")]
         public string[] RouteItemIds{ get; set; }
 
 

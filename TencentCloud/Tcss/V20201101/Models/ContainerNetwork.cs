@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerNetwork : AbstractModel
+    public class ContainerNetwork : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// endpoint id
         /// </summary>
-        [JsonProperty("EndpointID")]
+        [Newtonsoft.Json.JsonProperty("EndpointID")]
         public string EndpointID{ get; set; }
 
         /// <summary>
         /// 模式:bridge
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 网络名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 网络ID
         /// </summary>
-        [JsonProperty("NetworkID")]
+        [Newtonsoft.Json.JsonProperty("NetworkID")]
         public string NetworkID{ get; set; }
 
         /// <summary>
         /// 网关
         /// </summary>
-        [JsonProperty("Gateway")]
+        [Newtonsoft.Json.JsonProperty("Gateway")]
         public string Gateway{ get; set; }
 
         /// <summary>
         /// IPV4地址
         /// </summary>
-        [JsonProperty("Ipv4")]
+        [Newtonsoft.Json.JsonProperty("Ipv4")]
         public string Ipv4{ get; set; }
 
         /// <summary>
         /// IPV6地址
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public string Ipv6{ get; set; }
 
         /// <summary>
         /// MAC 地址
         /// </summary>
-        [JsonProperty("MAC")]
+        [Newtonsoft.Json.JsonProperty("MAC")]
         public string MAC{ get; set; }
 
 

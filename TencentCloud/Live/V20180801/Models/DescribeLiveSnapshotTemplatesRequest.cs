@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveSnapshotTemplatesRequest : AbstractModel
+    public class DescribeLiveSnapshotTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
 

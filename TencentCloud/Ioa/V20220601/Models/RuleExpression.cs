@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleExpression : AbstractModel
+    public class RuleExpression : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则元数据
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public RuleItem[] Items{ get; set; }
 
         /// <summary>
         /// 关系
         /// </summary>
-        [JsonProperty("Relation")]
+        [Newtonsoft.Json.JsonProperty("Relation")]
         public string Relation{ get; set; }
 
 

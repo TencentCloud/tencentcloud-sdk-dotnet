@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessSourceSetting : AbstractModel
+    public class AccessSourceSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>来源类型</p><p>枚举值：</p><ul><li>PUBLIC： 公网请求</li><li>VPC： VPC 请求</li></ul>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// <p>来源请求状态</p><p>枚举值：</p><ul><li>OPEN： 放通</li><li>CLOSE： 拦截</li></ul>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>是否开启 WOA 鉴权</p><p>枚举值：</p><ul><li>FORCE_AUTH： 强制鉴权</li><li>NO_AUTH： 不鉴权</li></ul><p>默认值：NO_AUTH</p><p>仅 SourceType = WOA 且 Action= OPEN 时生效</p>
         /// </summary>
-        [JsonProperty("WOAAuth")]
+        [Newtonsoft.Json.JsonProperty("WOAAuth")]
         public string WOAAuth{ get; set; }
 
         /// <summary>
         /// <p>WOA 鉴权需要的 Token</p><p>仅 Source Type=WOA 且 WOAAuth = FORCE_AUTH 时必填</p>
         /// </summary>
-        [JsonProperty("AuthToken")]
+        [Newtonsoft.Json.JsonProperty("AuthToken")]
         public string AuthToken{ get; set; }
 
         /// <summary>
         /// <p>VPC 白名单信息</p><p>仅 SourceType = VPC 时有效; 不传表示不修改</p>
         /// </summary>
-        [JsonProperty("VPCWhiteList")]
+        [Newtonsoft.Json.JsonProperty("VPCWhiteList")]
         public VPCWhiteListConfig VPCWhiteList{ get; set; }
 
 

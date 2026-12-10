@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaProcessTaskResult : AbstractModel
+    public class MediaProcessTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 编辑处理任务ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -39,14 +37,14 @@ namespace TencentCloud.Ie.V20200304.Models
         /// MediaRecognition：媒体识别；
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 处理进度，范围：[0,100]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
@@ -57,42 +55,42 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 5000：失败。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 任务错误码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// 任务错误信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// 剪切任务处理结果，当Type=MediaCutting时才有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MediaCuttingTaskResult")]
+        [Newtonsoft.Json.JsonProperty("MediaCuttingTaskResult")]
         public MediaCuttingTaskResult MediaCuttingTaskResult{ get; set; }
 
         /// <summary>
         /// 拼接任务处理结果，当Type=MediaJoining时才有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MediaJoiningTaskResult")]
+        [Newtonsoft.Json.JsonProperty("MediaJoiningTaskResult")]
         public MediaJoiningTaskResult MediaJoiningTaskResult{ get; set; }
 
         /// <summary>
         /// 媒体识别任务处理结果，当Type=MediaRecognition时才有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MediaRecognitionTaskResult")]
+        [Newtonsoft.Json.JsonProperty("MediaRecognitionTaskResult")]
         public MediaRecognitionTaskResult MediaRecognitionTaskResult{ get; set; }
 
 

@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComputeEnvCreateInfoResponse : AbstractModel
+    public class DescribeComputeEnvCreateInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计算环境 ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 计算环境名称
         /// </summary>
-        [JsonProperty("EnvName")]
+        [Newtonsoft.Json.JsonProperty("EnvName")]
         public string EnvName{ get; set; }
 
         /// <summary>
         /// 计算环境描述
         /// </summary>
-        [JsonProperty("EnvDescription")]
+        [Newtonsoft.Json.JsonProperty("EnvDescription")]
         public string EnvDescription{ get; set; }
 
         /// <summary>
         /// 计算环境类型，仅支持“MANAGED”类型
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// 计算环境参数
         /// </summary>
-        [JsonProperty("EnvData")]
+        [Newtonsoft.Json.JsonProperty("EnvData")]
         public EnvData EnvData{ get; set; }
 
         /// <summary>
         /// 数据盘挂载选项
         /// </summary>
-        [JsonProperty("MountDataDisks")]
+        [Newtonsoft.Json.JsonProperty("MountDataDisks")]
         public MountDataDisk[] MountDataDisks{ get; set; }
 
         /// <summary>
         /// 输入映射
         /// </summary>
-        [JsonProperty("InputMappings")]
+        [Newtonsoft.Json.JsonProperty("InputMappings")]
         public InputMapping[] InputMappings{ get; set; }
 
         /// <summary>
         /// 授权信息
         /// </summary>
-        [JsonProperty("Authentications")]
+        [Newtonsoft.Json.JsonProperty("Authentications")]
         public Authentication[] Authentications{ get; set; }
 
         /// <summary>
         /// 通知信息
         /// </summary>
-        [JsonProperty("Notifications")]
+        [Newtonsoft.Json.JsonProperty("Notifications")]
         public Notification[] Notifications{ get; set; }
 
         /// <summary>
         /// 计算节点期望个数
         /// </summary>
-        [JsonProperty("DesiredComputeNodeCount")]
+        [Newtonsoft.Json.JsonProperty("DesiredComputeNodeCount")]
         public long? DesiredComputeNodeCount{ get; set; }
 
         /// <summary>
         /// 计算环境绑定的标签列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

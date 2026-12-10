@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocumentParseConfig : AbstractModel
+    public class DocumentParseConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0:图片以链接形式返回
         /// 1:返回图片中提取的文本内容
         /// </summary>
-        [JsonProperty("ImageResponseType")]
+        [Newtonsoft.Json.JsonProperty("ImageResponseType")]
         public ulong? ImageResponseType{ get; set; }
 
 

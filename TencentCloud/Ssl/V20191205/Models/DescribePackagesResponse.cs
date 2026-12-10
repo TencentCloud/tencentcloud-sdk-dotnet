@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePackagesResponse : AbstractModel
+    public class DescribePackagesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权益包列表。
         /// </summary>
-        [JsonProperty("Packages")]
+        [Newtonsoft.Json.JsonProperty("Packages")]
         public PackageInfo[] Packages{ get; set; }
 
         /// <summary>
         /// 总条数。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 权益点总余额。
         /// </summary>
-        [JsonProperty("TotalBalance")]
+        [Newtonsoft.Json.JsonProperty("TotalBalance")]
         public ulong? TotalBalance{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateResourceGraphProductIngestTaskRequest : AbstractModel
+    public class CreateResourceGraphProductIngestTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源图谱id</p>
         /// </summary>
-        [JsonProperty("ResourceGraphId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGraphId")]
         public string ResourceGraphId{ get; set; }
 
         /// <summary>
         /// <p>接入任务名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>待接入的云产品；支持tke、cdb、mongodb、redis</p>
         /// </summary>
-        [JsonProperty("CloudProduct")]
+        [Newtonsoft.Json.JsonProperty("CloudProduct")]
         public string CloudProduct{ get; set; }
 
         /// <summary>
         /// <p>实例选择方案</p><p>枚举值：</p><ul><li>0： 所有示例</li><li>1： 按标签选择</li><li>2： 手动选择</li></ul>
         /// </summary>
-        [JsonProperty("SelectionMode")]
+        [Newtonsoft.Json.JsonProperty("SelectionMode")]
         public ulong? SelectionMode{ get; set; }
 
         /// <summary>
         /// <p>实例id。当选择方式使用“指定实例”时，需要填写</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>eBPF 采集规则</p>
         /// </summary>
-        [JsonProperty("EBPFCollectRule")]
+        [Newtonsoft.Json.JsonProperty("EBPFCollectRule")]
         public EBPFCollectRule EBPFCollectRule{ get; set; }
 
         /// <summary>
         /// <p>标签。当实例选择方案使用“按标签选择”时，需要填写</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

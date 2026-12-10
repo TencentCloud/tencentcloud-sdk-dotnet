@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryUserInfoListRequest : AbstractModel
+    public class QueryUserInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用于分页查询的游标，字符串类型，由上一次调用返回，首次调用可不填
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public string Cursor{ get; set; }
 
         /// <summary>
         /// 返回的最大记录数，整型，最大值100，默认值50，超过最大值时取最大值
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLLMKeywordLibraryRequest : AbstractModel
+    public class DeleteLLMKeywordLibraryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的词库 id 列表
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string[] Ids{ get; set; }
 
 

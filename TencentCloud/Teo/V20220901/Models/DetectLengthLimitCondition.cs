@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectLengthLimitCondition : AbstractModel
+    public class DetectLengthLimitCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 匹配条件的参数名称，取值有：
         /// <li>body_depth：请求正文包部分的检测深度。</li>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>64KB；</li>
         /// <li>128KB。</li>
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
 

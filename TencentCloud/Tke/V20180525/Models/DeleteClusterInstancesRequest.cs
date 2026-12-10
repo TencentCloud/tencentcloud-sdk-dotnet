@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteClusterInstancesRequest : AbstractModel
+    public class DeleteClusterInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID（请登录 [TKE 控制台](https://console.cloud.tencent.com/tke2) 获取集群 ID ）
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 主机 InstanceId 列表
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 集群实例删除时的策略：terminate（销毁实例，仅支持按量计费云主机实例） retain （仅移除，保留实例）
         /// </summary>
-        [JsonProperty("InstanceDeleteMode")]
+        [Newtonsoft.Json.JsonProperty("InstanceDeleteMode")]
         public string InstanceDeleteMode{ get; set; }
 
         /// <summary>
         /// 是否强制删除(当节点在初始化时，可以指定参数为TRUE)
         /// </summary>
-        [JsonProperty("ForceDelete")]
+        [Newtonsoft.Json.JsonProperty("ForceDelete")]
         public bool? ForceDelete{ get; set; }
 
         /// <summary>
         /// 集群删除时资源的删除策略，目前支持CBS（默认保留CBS）
         /// </summary>
-        [JsonProperty("ResourceDeleteOptions")]
+        [Newtonsoft.Json.JsonProperty("ResourceDeleteOptions")]
         public ResourceDeleteOption[] ResourceDeleteOptions{ get; set; }
 
 

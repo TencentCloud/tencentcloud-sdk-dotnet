@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrylockWorkerRequest : AbstractModel
+    public class TrylockWorkerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一用户身份标识，由业务方自定义，平台不予理解。（可根据业务需要决定使用用户的唯一身份标识或是使用时间戳随机生成；在用户重连时应保持UserId不变）
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 游戏ID
         /// </summary>
-        [JsonProperty("GameId")]
+        [Newtonsoft.Json.JsonProperty("GameId")]
         public string GameId{ get; set; }
 
         /// <summary>
         /// 游戏区域，ap-guangzhou、ap-shanghai、ap-beijing等，如果不为空，优先按照该区域进行调度分配机器
         /// </summary>
-        [JsonProperty("GameRegion")]
+        [Newtonsoft.Json.JsonProperty("GameRegion")]
         public string GameRegion{ get; set; }
 
         /// <summary>
         /// 【废弃】资源池编号
         /// </summary>
-        [JsonProperty("SetNo")]
+        [Newtonsoft.Json.JsonProperty("SetNo")]
         public ulong? SetNo{ get; set; }
 
         /// <summary>
         /// 【推荐填写】用户IP，用户客户端的公网IP，用于就近调度，不填将严重影响用户体验
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
         /// 分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

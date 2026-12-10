@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputDescribeDataListFront : AbstractModel
+    public class InputDescribeDataListFront : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名单ID
         /// </summary>
-        [JsonProperty("NameListId")]
+        [Newtonsoft.Json.JsonProperty("NameListId")]
         public long? NameListId{ get; set; }
 
         /// <summary>
         /// 当前页数
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页显示条数	
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 搜索关键字，按照名单数据名称或加密名单数据名称搜索
         /// </summary>
-        [JsonProperty("KeyWord")]
+        [Newtonsoft.Json.JsonProperty("KeyWord")]
         public string KeyWord{ get; set; }
 
         /// <summary>
         /// 黑白名单列表状态[1 启用 2 停用]
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

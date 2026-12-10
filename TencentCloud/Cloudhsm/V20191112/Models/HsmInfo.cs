@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HsmInfo : AbstractModel
+    public class HsmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加密机型号
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// 此类型的加密机所支持的VSM类型列表
         /// </summary>
-        [JsonProperty("VsmTypes")]
+        [Newtonsoft.Json.JsonProperty("VsmTypes")]
         public VsmInfo[] VsmTypes{ get; set; }
 
         /// <summary>
         /// 加密机母机类型：virtualization、GHSM、EHSM、SHSM
         /// </summary>
-        [JsonProperty("HsmType")]
+        [Newtonsoft.Json.JsonProperty("HsmType")]
         public string HsmType{ get; set; }
 
 

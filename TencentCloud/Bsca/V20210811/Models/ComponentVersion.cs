@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComponentVersion : AbstractModel
+    public class ComponentVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该组件的PURL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PURL")]
+        [Newtonsoft.Json.JsonProperty("PURL")]
         public PURL PURL{ get; set; }
 
         /// <summary>
         /// 该组件版本的许可证表达式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LicenseExpression")]
+        [Newtonsoft.Json.JsonProperty("LicenseExpression")]
         public string LicenseExpression{ get; set; }
 
         /// <summary>
         /// 组件的版本信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionInfo")]
+        [Newtonsoft.Json.JsonProperty("VersionInfo")]
         public ComponentVersionInfo VersionInfo{ get; set; }
 
 

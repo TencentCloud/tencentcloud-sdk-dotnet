@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceInfo : AbstractModel
+    public class ResourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源名称
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// 资源数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 磁盘信息
         /// </summary>
-        [JsonProperty("DiskSpec")]
+        [Newtonsoft.Json.JsonProperty("DiskSpec")]
         public CBSSpecInfo DiskSpec{ get; set; }
 
         /// <summary>
         /// 节点类型，cn 或dn
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

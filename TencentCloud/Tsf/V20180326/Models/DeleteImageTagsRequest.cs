@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteImageTagsRequest : AbstractModel
+    public class DeleteImageTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要删除的镜像版本列表，可通过调用[DescribeImageTags](https://cloud.tencent.com/document/api/649/36052)查询已创建的镜像版本列表或登录控制台进行查看。
         /// </summary>
-        [JsonProperty("ImageTags")]
+        [Newtonsoft.Json.JsonProperty("ImageTags")]
         public DeleteImageTag[] ImageTags{ get; set; }
 
         /// <summary>
         /// 企业: tcr ；个人: personal或者不填
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public string RepoType{ get; set; }
 
 

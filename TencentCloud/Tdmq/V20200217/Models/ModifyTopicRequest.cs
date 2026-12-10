@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTopicRequest : AbstractModel
+    public class ModifyTopicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境（命名空间）名称。
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 主题名。
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 分区数，必须大于或者等于原分区数，若想维持原分区数请输入原数目，修改分区数仅对非全局顺序消息起效果，不允许超过32个分区。
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public ulong? Partitions{ get; set; }
 
         /// <summary>
         /// Pulsar 集群的ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 备注，128字符以内。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 未消费消息过期时间，单位：秒，取值范围：60秒~15天。
         /// </summary>
-        [JsonProperty("MsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MsgTTL")]
         public ulong? MsgTTL{ get; set; }
 
         /// <summary>
         /// 不传默认是原生策略，DefaultPolicy表示当订阅下达到最大未确认消息数 5000 时，服务端将不再向当前订阅下的所有消费者推送消息，DynamicPolicy表示动态调整订阅下的最大未确认消息数，具体配额是在 5000 和消费者数量*20之间取最大值。每个消费者默认最大 unack 消息数为 20，超过该限制时仅影响该消费者，不影响其他消费者。
         /// </summary>
-        [JsonProperty("UnackPolicy")]
+        [Newtonsoft.Json.JsonProperty("UnackPolicy")]
         public string UnackPolicy{ get; set; }
 
         /// <summary>
         /// 是否开启异常消费者隔离
         /// </summary>
-        [JsonProperty("IsolateConsumerEnable")]
+        [Newtonsoft.Json.JsonProperty("IsolateConsumerEnable")]
         public bool? IsolateConsumerEnable{ get; set; }
 
         /// <summary>
         /// 消费者 Ack 超时时间，单位：秒，范围60-（3600*24
         /// </summary>
-        [JsonProperty("AckTimeOut")]
+        [Newtonsoft.Json.JsonProperty("AckTimeOut")]
         public long? AckTimeOut{ get; set; }
 
         /// <summary>
         /// defaultPolicy/timingwheelPolicy不传默认是社区版本延迟消息策略
         /// </summary>
-        [JsonProperty("DelayMessagePolicy")]
+        [Newtonsoft.Json.JsonProperty("DelayMessagePolicy")]
         public string DelayMessagePolicy{ get; set; }
 
 

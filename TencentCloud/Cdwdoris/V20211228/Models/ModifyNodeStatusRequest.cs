@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNodeStatusRequest : AbstractModel
+    public class ModifyNodeStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，例如cdwch-xxxx
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 节点信息
         /// </summary>
-        [JsonProperty("NodeInfos")]
+        [Newtonsoft.Json.JsonProperty("NodeInfos")]
         public NodeInfos[] NodeInfos{ get; set; }
 
         /// <summary>
         /// 节点操作
         /// </summary>
-        [JsonProperty("OperationCode")]
+        [Newtonsoft.Json.JsonProperty("OperationCode")]
         public string OperationCode{ get; set; }
 
         /// <summary>
         /// 超时时间（秒）
         /// </summary>
-        [JsonProperty("RestartTimeOut")]
+        [Newtonsoft.Json.JsonProperty("RestartTimeOut")]
         public string RestartTimeOut{ get; set; }
 
 

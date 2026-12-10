@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogData : AbstractModel
+    public class LogData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发生时间 UNIX时间戳，单位秒
         /// </summary>
-        [JsonProperty("Occurtime")]
+        [Newtonsoft.Json.JsonProperty("Occurtime")]
         public ulong? Occurtime{ get; set; }
 
         /// <summary>
         /// 日志类型 1在线状态变更 2FP变更 3SP变更 4CO控制 5ST变更 6EV事件
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public ulong? LogType{ get; set; }
 
         /// <summary>
         /// 物模型对象索引
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataObject")]
+        [Newtonsoft.Json.JsonProperty("DataObject")]
         public string DataObject{ get; set; }
 
         /// <summary>
         /// 物模型旧值  json串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OldValue")]
+        [Newtonsoft.Json.JsonProperty("OldValue")]
         public string OldValue{ get; set; }
 
         /// <summary>
         /// 物模型新值  json串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NewValue")]
+        [Newtonsoft.Json.JsonProperty("NewValue")]
         public string NewValue{ get; set; }
 
 

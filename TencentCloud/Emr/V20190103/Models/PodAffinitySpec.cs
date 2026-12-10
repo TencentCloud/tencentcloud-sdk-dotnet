@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodAffinitySpec : AbstractModel
+    public class PodAffinitySpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>调度硬关联规则</p>
         /// </summary>
-        [JsonProperty("RequiredDuringSchedulingIgnoredDuringExecution")]
+        [Newtonsoft.Json.JsonProperty("RequiredDuringSchedulingIgnoredDuringExecution")]
         public PodAffinityTerm[] RequiredDuringSchedulingIgnoredDuringExecution{ get; set; }
 
         /// <summary>
         /// <p>调度软关联规则</p>
         /// </summary>
-        [JsonProperty("PreferredDuringSchedulingIgnoredDuringExecution")]
+        [Newtonsoft.Json.JsonProperty("PreferredDuringSchedulingIgnoredDuringExecution")]
         public WeightedPodAffinityTerm[] PreferredDuringSchedulingIgnoredDuringExecution{ get; set; }
 
 

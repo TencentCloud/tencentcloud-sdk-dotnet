@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCallbackRequest : AbstractModel
+    public class ModifyCallbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务分析完成后回调地址
         /// </summary>
-        [JsonProperty("TaskFinishNotifyURL")]
+        [Newtonsoft.Json.JsonProperty("TaskFinishNotifyURL")]
         public string TaskFinishNotifyURL{ get; set; }
 
         /// <summary>
         /// 媒体导入完成后回调地址
         /// </summary>
-        [JsonProperty("MediaFinishNotifyURL")]
+        [Newtonsoft.Json.JsonProperty("MediaFinishNotifyURL")]
         public string MediaFinishNotifyURL{ get; set; }
 
 

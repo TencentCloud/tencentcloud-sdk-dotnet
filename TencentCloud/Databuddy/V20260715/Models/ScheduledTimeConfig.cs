@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduledTimeConfig : AbstractModel
+    public class ScheduledTimeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>调度时区，IANA 时区 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScheduledTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduledTimeZone")]
         public string ScheduledTimeZone{ get; set; }
 
         /// <summary>
         /// <p>调度生效开始时间</p><p>参数格式：毫秒时间戳（UTC）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>调度生效结束时间</p><p>参数格式：毫秒时间戳（UTC）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>周期类型</p><p>枚举值：</p><ul><li>DAY_CYCLE： 天</li><li>HOUR_CYCLE： 小时</li><li>MINUTE_CYCLE： 分钟</li><li>WEEK_CYCLE： 周</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// <p>周期步长</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CycleNum")]
+        [Newtonsoft.Json.JsonProperty("CycleNum")]
         public long? CycleNum{ get; set; }
 
 

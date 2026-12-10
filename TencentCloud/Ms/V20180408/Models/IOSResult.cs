@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IOSResult : AbstractModel
+    public class IOSResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加固任务结果Id
         /// </summary>
-        [JsonProperty("ResultId")]
+        [Newtonsoft.Json.JsonProperty("ResultId")]
         public string ResultId{ get; set; }
 
         /// <summary>
         /// 用户uid
         /// </summary>
-        [JsonProperty("OpUin")]
+        [Newtonsoft.Json.JsonProperty("OpUin")]
         public long? OpUin{ get; set; }
 
         /// <summary>
         /// 加固类型，这里为ios
         /// </summary>
-        [JsonProperty("EncryptType")]
+        [Newtonsoft.Json.JsonProperty("EncryptType")]
         public string EncryptType{ get; set; }
 
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 加固状态：0等待，1成功，2任务中，3失败，4重试中
         /// </summary>
-        [JsonProperty("EncryptState")]
+        [Newtonsoft.Json.JsonProperty("EncryptState")]
         public long? EncryptState{ get; set; }
 
         /// <summary>
         /// 业务错误码
         /// </summary>
-        [JsonProperty("EncryptErrno")]
+        [Newtonsoft.Json.JsonProperty("EncryptErrno")]
         public long? EncryptErrno{ get; set; }
 
         /// <summary>
         /// 业务错误信息
         /// </summary>
-        [JsonProperty("EncryptErrDesc")]
+        [Newtonsoft.Json.JsonProperty("EncryptErrDesc")]
         public string EncryptErrDesc{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatTime")]
+        [Newtonsoft.Json.JsonProperty("CreatTime")]
         public string CreatTime{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 消耗时间
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public long? CostTime{ get; set; }
 
         /// <summary>
         /// 加固（混淆）包结果url
         /// </summary>
-        [JsonProperty("EncryptPkgUrl")]
+        [Newtonsoft.Json.JsonProperty("EncryptPkgUrl")]
         public string EncryptPkgUrl{ get; set; }
 
 

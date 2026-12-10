@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ValueInfo : AbstractModel
+    public class ValueInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段类型，支持的类型有：long、text、double、json
         /// 注意：json 类型目前仅部分用户或日志主题支持，如需使用请联系我们开启功能白名单
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -37,39 +35,39 @@ namespace TencentCloud.Cls.V20201016.Models
         /// long及double类型字段需为空；
         /// 注意：\n\t\r本身已被转义，直接使用双引号包裹即可作为入参，无需再次转义。使用API Explorer进行调试时请使用JSON参数输入方式，以避免\n\t\r被重复转义
         /// </summary>
-        [JsonProperty("Tokenizer")]
+        [Newtonsoft.Json.JsonProperty("Tokenizer")]
         public string Tokenizer{ get; set; }
 
         /// <summary>
         /// 字段是否开启分析功能
         /// </summary>
-        [JsonProperty("SqlFlag")]
+        [Newtonsoft.Json.JsonProperty("SqlFlag")]
         public bool? SqlFlag{ get; set; }
 
         /// <summary>
         /// 是否包含中文，long及double类型字段需为false
         /// </summary>
-        [JsonProperty("ContainZH")]
+        [Newtonsoft.Json.JsonProperty("ContainZH")]
         public bool? ContainZH{ get; set; }
 
         /// <summary>
         /// 字段别名
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 仅为子节点开启索引，本字段不开启。
         /// 注意：仅json类型字段可配置该参数
         /// </summary>
-        [JsonProperty("OpenIndexForChildOnly")]
+        [Newtonsoft.Json.JsonProperty("OpenIndexForChildOnly")]
         public bool? OpenIndexForChildOnly{ get; set; }
 
         /// <summary>
         /// json子节点列表
         /// 注意：仅json类型字段可配置该参数
         /// </summary>
-        [JsonProperty("ChildNode")]
+        [Newtonsoft.Json.JsonProperty("ChildNode")]
         public KeyValueInfo[] ChildNode{ get; set; }
 
 

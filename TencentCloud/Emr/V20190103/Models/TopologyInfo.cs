@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopologyInfo : AbstractModel
+    public class TopologyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// 可用区信息
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 子网信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetInfoList")]
+        [Newtonsoft.Json.JsonProperty("SubnetInfoList")]
         public SubnetInfo[] SubnetInfoList{ get; set; }
 
         /// <summary>
         /// 节点信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeInfoList")]
+        [Newtonsoft.Json.JsonProperty("NodeInfoList")]
         public ShortNodeInfo[] NodeInfoList{ get; set; }
 
 

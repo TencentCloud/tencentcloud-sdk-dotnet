@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTokenPlanApiKeySecretResponse : AbstractModel
+    public class ModifyTokenPlanApiKeySecretResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API Key ID。
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
         /// 重置后的密钥版本号。
         /// </summary>
-        [JsonProperty("KeyVersion")]
+        [Newtonsoft.Json.JsonProperty("KeyVersion")]
         public long? KeyVersion{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

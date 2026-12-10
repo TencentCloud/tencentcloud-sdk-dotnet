@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConnectResource : AbstractModel
+    public class DescribeConnectResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>连接源的Id</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>连接源名称</p>
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// <p>连接源描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>连接源类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>连接源的状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>连接源的创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>连接源的异常信息</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>该连接源关联的Datahub任务数</p>
         /// </summary>
-        [JsonProperty("DatahubTaskCount")]
+        [Newtonsoft.Json.JsonProperty("DatahubTaskCount")]
         public long? DatahubTaskCount{ get; set; }
 
         /// <summary>
         /// <p>连接源的当前所处步骤</p>
         /// </summary>
-        [JsonProperty("CurrentStep")]
+        [Newtonsoft.Json.JsonProperty("CurrentStep")]
         public string CurrentStep{ get; set; }
 
         /// <summary>
         /// <p>创建进度百分比</p>
         /// </summary>
-        [JsonProperty("TaskProgress")]
+        [Newtonsoft.Json.JsonProperty("TaskProgress")]
         public float? TaskProgress{ get; set; }
 
         /// <summary>
         /// <p>步骤列表</p>
         /// </summary>
-        [JsonProperty("StepList")]
+        [Newtonsoft.Json.JsonProperty("StepList")]
         public string[] StepList{ get; set; }
 
         /// <summary>
         /// <p>Dts配置，Type为DTS时返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DtsConnectParam")]
+        [Newtonsoft.Json.JsonProperty("DtsConnectParam")]
         public DtsConnectParam DtsConnectParam{ get; set; }
 
         /// <summary>
         /// <p>MongoDB配置，Type为MONGODB时返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MongoDBConnectParam")]
+        [Newtonsoft.Json.JsonProperty("MongoDBConnectParam")]
         public MongoDBConnectParam MongoDBConnectParam{ get; set; }
 
         /// <summary>
         /// <p>Es配置，Type为ES时返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EsConnectParam")]
+        [Newtonsoft.Json.JsonProperty("EsConnectParam")]
         public EsConnectParam EsConnectParam{ get; set; }
 
         /// <summary>
         /// <p>ClickHouse配置，Type为CLICKHOUSE时返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClickHouseConnectParam")]
+        [Newtonsoft.Json.JsonProperty("ClickHouseConnectParam")]
         public ClickHouseConnectParam ClickHouseConnectParam{ get; set; }
 
         /// <summary>
         /// <p>MySQL配置，Type为MYSQL或TDSQL_C_MYSQL时返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MySQLConnectParam")]
+        [Newtonsoft.Json.JsonProperty("MySQLConnectParam")]
         public MySQLConnectParam MySQLConnectParam{ get; set; }
 
         /// <summary>
         /// <p>PostgreSQL配置，Type为POSTGRESQL或TDSQL_C_POSTGRESQL时返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PostgreSQLConnectParam")]
+        [Newtonsoft.Json.JsonProperty("PostgreSQLConnectParam")]
         public PostgreSQLConnectParam PostgreSQLConnectParam{ get; set; }
 
         /// <summary>
         /// <p>MariaDB配置，Type为MARIADB时返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MariaDBConnectParam")]
+        [Newtonsoft.Json.JsonProperty("MariaDBConnectParam")]
         public MariaDBConnectParam MariaDBConnectParam{ get; set; }
 
         /// <summary>
         /// <p>SQLServer配置，Type为SQLSERVER时返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SQLServerConnectParam")]
+        [Newtonsoft.Json.JsonProperty("SQLServerConnectParam")]
         public SQLServerConnectParam SQLServerConnectParam{ get; set; }
 
         /// <summary>
         /// <p>Ctsdb配置，Type为CTSDB时返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CtsdbConnectParam")]
+        [Newtonsoft.Json.JsonProperty("CtsdbConnectParam")]
         public CtsdbConnectParam CtsdbConnectParam{ get; set; }
 
         /// <summary>
         /// <p>Doris 配置，Type 为 DORIS 时返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DorisConnectParam")]
+        [Newtonsoft.Json.JsonProperty("DorisConnectParam")]
         public DorisConnectParam DorisConnectParam{ get; set; }
 
         /// <summary>
         /// <p>Kafka配置，Type 为 KAFKA 时返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KafkaConnectParam")]
+        [Newtonsoft.Json.JsonProperty("KafkaConnectParam")]
         public KafkaConnectParam KafkaConnectParam{ get; set; }
 
         /// <summary>
         /// <p>MQTT配置，Type 为 MQTT 时返回</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MqttConnectParam")]
+        [Newtonsoft.Json.JsonProperty("MqttConnectParam")]
         public MqttConnectParam MqttConnectParam{ get; set; }
 
         /// <summary>
         /// <p>Iceberg配置，Type为ICEBERG时返回</p>
         /// </summary>
-        [JsonProperty("IcebergConnectParam")]
+        [Newtonsoft.Json.JsonProperty("IcebergConnectParam")]
         public IcebergConnectParam IcebergConnectParam{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventList : AbstractModel
+    public class EventList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public EventMessage[] Content{ get; set; }
 
         /// <summary>
         /// 发送端的userId
         /// </summary>
-        [JsonProperty("PeerId")]
+        [Newtonsoft.Json.JsonProperty("PeerId")]
         public string PeerId{ get; set; }
 
 

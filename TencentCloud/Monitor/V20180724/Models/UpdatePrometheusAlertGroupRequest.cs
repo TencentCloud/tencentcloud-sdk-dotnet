@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePrometheusAlertGroupRequest : AbstractModel
+    public class UpdatePrometheusAlertGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// prometheus实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 告警分组ID，形如alert-xxxx
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 告警分组名称，不能与其他告警分组重名
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
@@ -48,31 +46,31 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// 3 -- 禁用
         /// 不为空时会覆盖 `Rules`字段下所有告警规则状态
         /// </summary>
-        [JsonProperty("GroupState")]
+        [Newtonsoft.Json.JsonProperty("GroupState")]
         public long? GroupState{ get; set; }
 
         /// <summary>
         /// 腾讯云可观测平台告警通知模板ID列表，形如Consumer-xxxx或notice-xxxx
         /// </summary>
-        [JsonProperty("AMPReceivers")]
+        [Newtonsoft.Json.JsonProperty("AMPReceivers")]
         public string[] AMPReceivers{ get; set; }
 
         /// <summary>
         /// 自定义告警通知模板
         /// </summary>
-        [JsonProperty("CustomReceiver")]
+        [Newtonsoft.Json.JsonProperty("CustomReceiver")]
         public PrometheusAlertCustomReceiver CustomReceiver{ get; set; }
 
         /// <summary>
         /// 告警通知周期（收敛时间），为空默认1h
         /// </summary>
-        [JsonProperty("RepeatInterval")]
+        [Newtonsoft.Json.JsonProperty("RepeatInterval")]
         public string RepeatInterval{ get; set; }
 
         /// <summary>
         /// 要创建的告警规则列表
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public PrometheusAlertGroupRuleSet[] Rules{ get; set; }
 
 

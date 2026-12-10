@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ca.V20230228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadFileRequest : AbstractModel
+    public class UploadFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 验签源文件信息列表
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public FileInfo[] FileInfos{ get; set; }
 
 

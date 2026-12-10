@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeDedicatedDBInstanceRequest : AbstractModel
+    public class UpgradeDedicatedDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待升级的实例ID。形如：tdsql-ow728lmc，可以通过 DescribeDBInstances 查询实例获得。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>内存大小，单位：GB，可以通过 DescribeFenceDBInstanceSpecs<br> 查询实例规格获得。</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// <p>存储空间大小，单位：GB，可以通过 DescribeFenceDBInstanceSpecs<br> 查询实例规格获得不同内存大小对应的磁盘规格下限和上限。</p>
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// <p>错过切换时间窗口时，是否自动重试一次，0-否，1-是</p>
         /// </summary>
-        [JsonProperty("SwitchAutoRetry")]
+        [Newtonsoft.Json.JsonProperty("SwitchAutoRetry")]
         public long? SwitchAutoRetry{ get; set; }
 
         /// <summary>
         /// <p>切换时间窗口开始时间</p>
         /// </summary>
-        [JsonProperty("SwitchStartTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchStartTime")]
         public string SwitchStartTime{ get; set; }
 
         /// <summary>
         /// <p>切换时间窗口结束时间</p>
         /// </summary>
-        [JsonProperty("SwitchEndTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchEndTime")]
         public string SwitchEndTime{ get; set; }
 
         /// <summary>
         /// <p>主节点的机器id，类似svr-xxx</p>
         /// </summary>
-        [JsonProperty("MasterHostId")]
+        [Newtonsoft.Json.JsonProperty("MasterHostId")]
         public string MasterHostId{ get; set; }
 
         /// <summary>
         /// <p>备节点的机器id组，类似[svr-xxx1, svr-xxx2]</p>
         /// </summary>
-        [JsonProperty("SlaveHostIds")]
+        [Newtonsoft.Json.JsonProperty("SlaveHostIds")]
         public string[] SlaveHostIds{ get; set; }
 
 

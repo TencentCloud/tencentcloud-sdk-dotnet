@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageVul : AbstractModel
+    public class ImageVul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞id
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
         /// 观点验证程序id
         /// </summary>
-        [JsonProperty("POCID")]
+        [Newtonsoft.Json.JsonProperty("POCID")]
         public string POCID{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 涉及组件信息
         /// </summary>
-        [JsonProperty("Components")]
+        [Newtonsoft.Json.JsonProperty("Components")]
         public ComponentsInfo[] Components{ get; set; }
 
         /// <summary>
         /// 分类
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 分类2
         /// </summary>
-        [JsonProperty("CategoryType")]
+        [Newtonsoft.Json.JsonProperty("CategoryType")]
         public string CategoryType{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Des")]
+        [Newtonsoft.Json.JsonProperty("Des")]
         public string Des{ get; set; }
 
         /// <summary>
         /// 解决方案
         /// </summary>
-        [JsonProperty("OfficialSolution")]
+        [Newtonsoft.Json.JsonProperty("OfficialSolution")]
         public string OfficialSolution{ get; set; }
 
         /// <summary>
         /// 引用
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
         /// <summary>
         /// 防御方案
         /// </summary>
-        [JsonProperty("DefenseSolution")]
+        [Newtonsoft.Json.JsonProperty("DefenseSolution")]
         public string DefenseSolution{ get; set; }
 
         /// <summary>
         /// 提交时间
         /// </summary>
-        [JsonProperty("SubmitTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitTime")]
         public string SubmitTime{ get; set; }
 
         /// <summary>
         /// Cvss分数
         /// </summary>
-        [JsonProperty("CvssScore")]
+        [Newtonsoft.Json.JsonProperty("CvssScore")]
         public string CvssScore{ get; set; }
 
         /// <summary>
         /// Cvss信息
         /// </summary>
-        [JsonProperty("CvssVector")]
+        [Newtonsoft.Json.JsonProperty("CvssVector")]
         public string CvssVector{ get; set; }
 
         /// <summary>
         /// 是否建议修复
         /// </summary>
-        [JsonProperty("IsSuggest")]
+        [Newtonsoft.Json.JsonProperty("IsSuggest")]
         public string IsSuggest{ get; set; }
 
         /// <summary>
         /// 修复版本号
         /// </summary>
-        [JsonProperty("FixedVersions")]
+        [Newtonsoft.Json.JsonProperty("FixedVersions")]
         public string FixedVersions{ get; set; }
 
         /// <summary>
         /// 漏洞标签:"CanBeFixed","DynamicLevelPoc","DynamicLevelExp"
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string[] Tag{ get; set; }
 
         /// <summary>
         /// 组件名
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
         /// <summary>
         /// 组件版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 攻击热度 0-3
         /// </summary>
-        [JsonProperty("AttackLevel")]
+        [Newtonsoft.Json.JsonProperty("AttackLevel")]
         public long? AttackLevel{ get; set; }
 
         /// <summary>
         /// 镜像层信息列表
         /// </summary>
-        [JsonProperty("LayerInfos")]
+        [Newtonsoft.Json.JsonProperty("LayerInfos")]
         public ImageVulLayerInfo[] LayerInfos{ get; set; }
 
 

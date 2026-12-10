@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcVideoReferenceAudioInfo : AbstractModel
+    public class AigcVideoReferenceAudioInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>参考音频URL信息。需外网可访问。</p>
         /// </summary>
-        [JsonProperty("AudioUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioUrl")]
         public string AudioUrl{ get; set; }
 
 

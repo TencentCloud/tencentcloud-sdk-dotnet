@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessRegionDomainConf : AbstractModel
+    public class AccessRegionDomainConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域ID。
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 就近接入区域国家内部编码，编码列表可通过DescribeCountryAreaMapping接口获取。
         /// </summary>
-        [JsonProperty("NationCountryInnerList")]
+        [Newtonsoft.Json.JsonProperty("NationCountryInnerList")]
         public string[] NationCountryInnerList{ get; set; }
 
 

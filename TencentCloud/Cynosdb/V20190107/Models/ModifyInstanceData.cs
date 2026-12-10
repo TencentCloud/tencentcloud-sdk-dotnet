@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceData : AbstractModel
+    public class ModifyInstanceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 变配后CPU
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// 变配后内存
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 变配后存储上限
         /// </summary>
-        [JsonProperty("StorageLimit")]
+        [Newtonsoft.Json.JsonProperty("StorageLimit")]
         public long? StorageLimit{ get; set; }
 
         /// <summary>
         /// 变配前CPU
         /// </summary>
-        [JsonProperty("OldCpu")]
+        [Newtonsoft.Json.JsonProperty("OldCpu")]
         public long? OldCpu{ get; set; }
 
         /// <summary>
         /// 变配前内存
         /// </summary>
-        [JsonProperty("OldMemory")]
+        [Newtonsoft.Json.JsonProperty("OldMemory")]
         public long? OldMemory{ get; set; }
 
         /// <summary>
         /// 变配前存储上限
         /// </summary>
-        [JsonProperty("OldStorageLimit")]
+        [Newtonsoft.Json.JsonProperty("OldStorageLimit")]
         public long? OldStorageLimit{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// 1. common，通用型。
         /// 2. exclusive，独享型。
         /// </summary>
-        [JsonProperty("OldDeviceType")]
+        [Newtonsoft.Json.JsonProperty("OldDeviceType")]
         public string OldDeviceType{ get; set; }
 
         /// <summary>
@@ -73,25 +71,25 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// 1. common，通用型。
         /// 2. exclusive，独享型。
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 升级方式。升级完成后切换或维护时间内切换
         /// </summary>
-        [JsonProperty("UpgradeType")]
+        [Newtonsoft.Json.JsonProperty("UpgradeType")]
         public string UpgradeType{ get; set; }
 
         /// <summary>
         /// libra节点数量
         /// </summary>
-        [JsonProperty("LibraNodeCount")]
+        [Newtonsoft.Json.JsonProperty("LibraNodeCount")]
         public long? LibraNodeCount{ get; set; }
 
         /// <summary>
         /// 原libra节点数量
         /// </summary>
-        [JsonProperty("OldLibraNodeCount")]
+        [Newtonsoft.Json.JsonProperty("OldLibraNodeCount")]
         public long? OldLibraNodeCount{ get; set; }
 
 

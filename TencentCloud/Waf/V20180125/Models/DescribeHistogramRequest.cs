@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHistogramRequest : AbstractModel
+    public class DescribeHistogramRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 起始时间
+        /// <p>起始时间</p>
         /// </summary>
-        [JsonProperty("FromTime")]
+        [Newtonsoft.Json.JsonProperty("FromTime")]
         public string FromTime{ get; set; }
 
         /// <summary>
-        /// 结束时间
+        /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("ToTime")]
+        [Newtonsoft.Json.JsonProperty("ToTime")]
         public string ToTime{ get; set; }
 
         /// <summary>
-        /// 聚类字段，ip为ip聚合，art为响应耗时聚合，url为url聚合，local为ip转化的城市聚合,qps为每秒请求数峰值的聚合，up为上行带宽峰值聚合，down为下行带峰值聚合
+        /// <p>聚类字段，ip为ip聚合，art为响应耗时聚合，url为url聚合，local为ip转化的城市聚合,qps为每秒请求数峰值的聚合，up为上行带宽峰值聚合，down为下行带峰值聚合</p>
         /// </summary>
-        [JsonProperty("QueryField")]
+        [Newtonsoft.Json.JsonProperty("QueryField")]
         public string QueryField{ get; set; }
 
         /// <summary>
-        /// 条件，access为访问日志，attack为攻击日志
+        /// <p>条件，access为访问日志，attack为攻击日志</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
-        /// 兼容Host，逐步淘汰Host字段
+        /// <p>兼容Host，逐步淘汰Host字段</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
-        /// 只有两个值有效，sparta-waf，clb-waf，不传则不过滤
+        /// <p>只有两个值有效，sparta-waf，clb-waf，不传则不过滤</p>
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
-        /// WAF实例ID，不传则不过滤
+        /// <p>WAF实例ID，不传则不过滤</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
-        /// 域名过滤，不传则不过滤，用于替代Host字段，逐步淘汰Host
+        /// <p>域名过滤，不传则不过滤，用于替代Host字段，逐步淘汰Host</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

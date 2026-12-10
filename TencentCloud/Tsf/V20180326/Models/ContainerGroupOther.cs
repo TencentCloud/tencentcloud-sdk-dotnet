@@ -17,86 +17,84 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerGroupOther : AbstractModel
+    public class ContainerGroupOther : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例总数
         /// </summary>
-        [JsonProperty("InstanceNum")]
+        [Newtonsoft.Json.JsonProperty("InstanceNum")]
         public long? InstanceNum{ get; set; }
 
         /// <summary>
         /// 已启动实例总数
         /// </summary>
-        [JsonProperty("CurrentNum")]
+        [Newtonsoft.Json.JsonProperty("CurrentNum")]
         public long? CurrentNum{ get; set; }
 
         /// <summary>
         /// 负载均衡DNS地址
         /// </summary>
-        [JsonProperty("LbDns")]
+        [Newtonsoft.Json.JsonProperty("LbDns")]
         public string LbDns{ get; set; }
 
         /// <summary>
         /// 负载均衡ip
         /// </summary>
-        [JsonProperty("LbIp")]
+        [Newtonsoft.Json.JsonProperty("LbIp")]
         public string LbIp{ get; set; }
 
         /// <summary>
         /// Service ip
         /// </summary>
-        [JsonProperty("ClusterIp")]
+        [Newtonsoft.Json.JsonProperty("ClusterIp")]
         public string ClusterIp{ get; set; }
 
         /// <summary>
         /// 服务状态，请参考后面的状态定义
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 服务状态，请参考后面的状态定义
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 环境变量
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public Env[] Envs{ get; set; }
 
         /// <summary>
         /// Service NodePort
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodePort")]
+        [Newtonsoft.Json.JsonProperty("NodePort")]
         public ulong? NodePort{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 健康检查相关字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheckSettings")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckSettings")]
         public HealthCheckSettings HealthCheckSettings{ get; set; }
 
         /// <summary>
         /// 服务配置信息是否匹配
         /// </summary>
-        [JsonProperty("IsNotEqualServiceConfig")]
+        [Newtonsoft.Json.JsonProperty("IsNotEqualServiceConfig")]
         public bool? IsNotEqualServiceConfig{ get; set; }
 
 

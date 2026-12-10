@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tccatalog.V20241024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindTccVpcEndPointServiceWhiteListRequest : AbstractModel
+    public class BindTccVpcEndPointServiceWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 终端节点服务Id
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
         /// <summary>
         /// 需要开白的用户Uin
         /// </summary>
-        [JsonProperty("UserUin")]
+        [Newtonsoft.Json.JsonProperty("UserUin")]
         public string UserUin{ get; set; }
 
         /// <summary>
         /// 用户描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

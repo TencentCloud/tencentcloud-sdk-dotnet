@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePositionSpaceRequest : AbstractModel
+    public class CreatePositionSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 空间名称
         /// </summary>
-        [JsonProperty("SpaceName")]
+        [Newtonsoft.Json.JsonProperty("SpaceName")]
         public string SpaceName{ get; set; }
 
         /// <summary>
         /// 授权类型，0：只读 1：读写
         /// </summary>
-        [JsonProperty("AuthorizeType")]
+        [Newtonsoft.Json.JsonProperty("AuthorizeType")]
         public long? AuthorizeType{ get; set; }
 
         /// <summary>
         /// 产品列表
         /// </summary>
-        [JsonProperty("ProductIdList")]
+        [Newtonsoft.Json.JsonProperty("ProductIdList")]
         public string[] ProductIdList{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 缩略图
         /// </summary>
-        [JsonProperty("Icon")]
+        [Newtonsoft.Json.JsonProperty("Icon")]
         public string Icon{ get; set; }
 
 

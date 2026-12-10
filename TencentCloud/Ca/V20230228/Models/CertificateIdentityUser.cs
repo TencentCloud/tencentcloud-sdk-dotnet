@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Ca.V20230228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertificateIdentityUser : AbstractModel
+    public class CertificateIdentityUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 唯一身份id
         /// </summary>
-        [JsonProperty("IdentityUniqueId")]
+        [Newtonsoft.Json.JsonProperty("IdentityUniqueId")]
         public string IdentityUniqueId{ get; set; }
 
         /// <summary>
         /// 身份证号
         /// </summary>
-        [JsonProperty("IdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("IdCardNumber")]
         public string IdCardNumber{ get; set; }
 
         /// <summary>
         /// 身份鉴别类型
         /// 1：授权金融机构身份鉴别
         /// </summary>
-        [JsonProperty("IdentificationType")]
+        [Newtonsoft.Json.JsonProperty("IdentificationType")]
         public string IdentificationType{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Ca.V20230228.Models
         /// 3、支付账户密码验证
         /// 4、人脸识别验证
         /// </summary>
-        [JsonProperty("IdentificationMeasures")]
+        [Newtonsoft.Json.JsonProperty("IdentificationMeasures")]
         public string[] IdentificationMeasures{ get; set; }
 
 

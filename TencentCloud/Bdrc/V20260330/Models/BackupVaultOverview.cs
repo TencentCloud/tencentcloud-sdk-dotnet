@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupVaultOverview : AbstractModel
+    public class BackupVaultOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份库总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 备份库总存储量（已用容量），单位 MB
         /// </summary>
-        [JsonProperty("TotalSizeMb")]
+        [Newtonsoft.Json.JsonProperty("TotalSizeMb")]
         public long? TotalSizeMb{ get; set; }
 
 

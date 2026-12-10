@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OphthalmologyCorrectedVisualAcuity : AbstractModel
+    public class OphthalmologyCorrectedVisualAcuity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 左眼矫正视力
         /// </summary>
-        [JsonProperty("LeftEyeVisual")]
+        [Newtonsoft.Json.JsonProperty("LeftEyeVisual")]
         public KeyValueItem LeftEyeVisual{ get; set; }
 
         /// <summary>
         /// 矫正视力
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public KeyValueItem Text{ get; set; }
 
         /// <summary>
         /// 右眼矫正视力
         /// </summary>
-        [JsonProperty("RightEyeVisual")]
+        [Newtonsoft.Json.JsonProperty("RightEyeVisual")]
         public KeyValueItem RightEyeVisual{ get; set; }
 
 

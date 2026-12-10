@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateKeywordsSamplesRequest : AbstractModel
+    public class CreateKeywordsSamplesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关键词库信息：单次限制写入2000个，词库总容量不可超过10000个。
         /// </summary>
-        [JsonProperty("UserKeywords")]
+        [Newtonsoft.Json.JsonProperty("UserKeywords")]
         public UserKeyword[] UserKeywords{ get; set; }
 
         /// <summary>
         /// 词库ID
         /// </summary>
-        [JsonProperty("LibID")]
+        [Newtonsoft.Json.JsonProperty("LibID")]
         public string LibID{ get; set; }
 
 

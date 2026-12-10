@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleIdConfig : AbstractModel
+    public class RuleIdConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 意愿核身过程中识别用户的回答意图，开启后除了IntentionQuestions的Answers列表中的标准回答会通过，近似意图的回答也会通过，默认开启。
         /// </summary>
-        [JsonProperty("IntentionRecognition")]
+        [Newtonsoft.Json.JsonProperty("IntentionRecognition")]
         public bool? IntentionRecognition{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 0：问答模式，DetectAuth接口需要传入IntentionQuestions字段；
         /// 1：点头模式，DetectAuth接口需要传入IntentionActions字段；
         /// </summary>
-        [JsonProperty("IntentionType")]
+        [Newtonsoft.Json.JsonProperty("IntentionType")]
         public long? IntentionType{ get; set; }
 
         /// <summary>
         /// 用户语音回答过程中是否开启张嘴识别检测，默认不开启，仅在意愿核身问答模式中使用。
         /// </summary>
-        [JsonProperty("MouthOpenRecognition")]
+        [Newtonsoft.Json.JsonProperty("MouthOpenRecognition")]
         public bool? MouthOpenRecognition{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 2：固定1.2倍速
         /// 3：固定1.5倍速
         /// </summary>
-        [JsonProperty("Speed")]
+        [Newtonsoft.Json.JsonProperty("Speed")]
         public ulong? Speed{ get; set; }
 
 

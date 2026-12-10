@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindInstanceInfo : AbstractModel
+    public class BindInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 绑定的集群ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 绑定的实例所在的地域
         /// </summary>
-        [JsonProperty("InstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
         public string InstanceRegion{ get; set; }
 
         /// <summary>
         /// 绑定的实例类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 绑定集群下的实例ID
         /// </summary>
-        [JsonProperty("ExtendIds")]
+        [Newtonsoft.Json.JsonProperty("ExtendIds")]
         public string[] ExtendIds{ get; set; }
 
 

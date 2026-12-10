@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerTaskLinkBrief : AbstractModel
+    public class TriggerTaskLinkBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LinkId")]
+        [Newtonsoft.Json.JsonProperty("LinkId")]
         public string LinkId{ get; set; }
 
         /// <summary>
         /// 所属工作流ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 所属工作流版本ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowVersionId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowVersionId")]
         public string WorkflowVersionId{ get; set; }
 
         /// <summary>
         /// 上游任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpstreamTaskId")]
+        [Newtonsoft.Json.JsonProperty("UpstreamTaskId")]
         public string UpstreamTaskId{ get; set; }
 
         /// <summary>
         /// 下游任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DownstreamTaskId")]
+        [Newtonsoft.Json.JsonProperty("DownstreamTaskId")]
         public string DownstreamTaskId{ get; set; }
 
 

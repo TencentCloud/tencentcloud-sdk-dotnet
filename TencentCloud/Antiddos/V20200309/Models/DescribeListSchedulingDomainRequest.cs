@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListSchedulingDomainRequest : AbstractModel
+    public class DescribeListSchedulingDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页起始偏移，取值为(页码-1)*一页条数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 一页条数，当Limit=0时，默认一页条数为20;最大取值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 调度域名搜索
         /// </summary>
-        [JsonProperty("FilterDomain")]
+        [Newtonsoft.Json.JsonProperty("FilterDomain")]
         public string FilterDomain{ get; set; }
 
         /// <summary>
         /// 运行状态 0 代表未运行  1 正在运行  2 运行异常 
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

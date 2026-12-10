@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageDetails : AbstractModel
+    public class UsageDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 商品名
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 商品细节
         /// </summary>
-        [JsonProperty("SubProductName")]
+        [Newtonsoft.Json.JsonProperty("SubProductName")]
         public string SubProductName{ get; set; }
 
         /// <summary>
         /// 产品码	
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// 子产品码	
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// 计费项码	
         /// </summary>
-        [JsonProperty("BillingItemCode")]
+        [Newtonsoft.Json.JsonProperty("BillingItemCode")]
         public string BillingItemCode{ get; set; }
 
         /// <summary>
         /// 计费细项码	
         /// </summary>
-        [JsonProperty("SubBillingItemCode")]
+        [Newtonsoft.Json.JsonProperty("SubBillingItemCode")]
         public string SubBillingItemCode{ get; set; }
 
         /// <summary>
         /// 产品英文名	
         /// </summary>
-        [JsonProperty("ProductEnName")]
+        [Newtonsoft.Json.JsonProperty("ProductEnName")]
         public string ProductEnName{ get; set; }
 
         /// <summary>
         /// 子产品英文名	
         /// </summary>
-        [JsonProperty("SubProductEnName")]
+        [Newtonsoft.Json.JsonProperty("SubProductEnName")]
         public string SubProductEnName{ get; set; }
 
         /// <summary>
         /// 结算周期	
         /// </summary>
-        [JsonProperty("CalcUnit")]
+        [Newtonsoft.Json.JsonProperty("CalcUnit")]
         public string CalcUnit{ get; set; }
 
         /// <summary>
         /// payMode为prepay 且 payScene为common的情况下存在
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
 

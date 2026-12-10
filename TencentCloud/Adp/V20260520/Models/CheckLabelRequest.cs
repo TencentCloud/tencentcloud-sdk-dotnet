@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckLabelRequest : AbstractModel
+    public class CheckLabelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>所属知识库 ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>待校验的标准词列表（数量：1~100）</p>
         /// </summary>
-        [JsonProperty("TermList")]
+        [Newtonsoft.Json.JsonProperty("TermList")]
         public string[] TermList{ get; set; }
 
         /// <summary>
         /// <p>标签 ID（在指定标签下校验标准词唯一性）</p>
         /// </summary>
-        [JsonProperty("LabelId")]
+        [Newtonsoft.Json.JsonProperty("LabelId")]
         public string LabelId{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskComplexityRouteDTO : AbstractModel
+    public class TaskComplexityRouteDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>倾向度</p><p>取值范围：[0, 1]</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComplexityBias")]
+        [Newtonsoft.Json.JsonProperty("ComplexityBias")]
         public float? ComplexityBias{ get; set; }
 
         /// <summary>
         /// <p>简单模型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SimpleTargetModels")]
+        [Newtonsoft.Json.JsonProperty("SimpleTargetModels")]
         public TargetModelDTO[] SimpleTargetModels{ get; set; }
 
         /// <summary>
         /// <p>复杂模型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComplexTargetModels")]
+        [Newtonsoft.Json.JsonProperty("ComplexTargetModels")]
         public TargetModelDTO[] ComplexTargetModels{ get; set; }
 
 

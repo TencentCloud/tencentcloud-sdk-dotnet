@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWCustomDesensitizeRule : AbstractModel
+    public class AIGWCustomDesensitizeRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规则名称，同一配置内唯一，最长 64</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>RE2 兼容的正则表达式</p>
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
         /// <summary>
         /// <p>日志场景为掩码格式，转发场景为占位符；最长 64</p>
         /// </summary>
-        [JsonProperty("MaskFormat")]
+        [Newtonsoft.Json.JsonProperty("MaskFormat")]
         public string MaskFormat{ get; set; }
 
         /// <summary>
         /// <p>单条自定义规则是否启用</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

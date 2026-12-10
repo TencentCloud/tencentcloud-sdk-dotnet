@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRuleGroupRequest : AbstractModel
+    public class DeleteRuleGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则组Id列表
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
 

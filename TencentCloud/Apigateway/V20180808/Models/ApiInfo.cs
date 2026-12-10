@@ -17,375 +17,373 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiInfo : AbstractModel
+    public class ApiInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API 所在的服务唯一 ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// API 所在的服务的名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// API 所在的服务的描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceDesc")]
+        [Newtonsoft.Json.JsonProperty("ServiceDesc")]
         public string ServiceDesc{ get; set; }
 
         /// <summary>
         /// API 接口唯一 ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// API 接口的描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiDesc")]
+        [Newtonsoft.Json.JsonProperty("ApiDesc")]
         public string ApiDesc{ get; set; }
 
         /// <summary>
         /// 创建时间，按照 ISO8601 标准表示，并且使用 UTC 时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 最后修改时间，按照 ISO8601 标准表示，并且使用 UTC 时间。格式为：YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// API 接口的名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// API 类型。可取值为NORMAL（普通API）、TSF（微服务API）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public string ApiType{ get; set; }
 
         /// <summary>
         /// API 的前端请求类型，如 HTTP 或 HTTPS 或者 HTTP 和 HTTPS。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// API 鉴权类型。可取值为 SECRET（密钥对鉴权）、NONE（免鉴权）、OAUTH。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// OAUTH API的类型。可取值为NORMAL（业务API）、OAUTH（授权API）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiBusinessType")]
+        [Newtonsoft.Json.JsonProperty("ApiBusinessType")]
         public string ApiBusinessType{ get; set; }
 
         /// <summary>
         /// OAUTH 业务API 关联的授权API 唯一 ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthRelationApiId")]
+        [Newtonsoft.Json.JsonProperty("AuthRelationApiId")]
         public string AuthRelationApiId{ get; set; }
 
         /// <summary>
         /// OAUTH配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OauthConfig")]
+        [Newtonsoft.Json.JsonProperty("OauthConfig")]
         public OauthConfig OauthConfig{ get; set; }
 
         /// <summary>
         /// 是否购买后调试（云市场预留参数）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsDebugAfterCharge")]
+        [Newtonsoft.Json.JsonProperty("IsDebugAfterCharge")]
         public bool? IsDebugAfterCharge{ get; set; }
 
         /// <summary>
         /// 请求的前端配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestConfig")]
+        [Newtonsoft.Json.JsonProperty("RequestConfig")]
         public RequestConfig RequestConfig{ get; set; }
 
         /// <summary>
         /// 返回类型。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseType")]
+        [Newtonsoft.Json.JsonProperty("ResponseType")]
         public string ResponseType{ get; set; }
 
         /// <summary>
         /// 自定义响应配置成功响应示例。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseSuccessExample")]
+        [Newtonsoft.Json.JsonProperty("ResponseSuccessExample")]
         public string ResponseSuccessExample{ get; set; }
 
         /// <summary>
         /// 自定义响应配置失败响应示例。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseFailExample")]
+        [Newtonsoft.Json.JsonProperty("ResponseFailExample")]
         public string ResponseFailExample{ get; set; }
 
         /// <summary>
         /// 用户自定义错误码配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseErrorCodes")]
+        [Newtonsoft.Json.JsonProperty("ResponseErrorCodes")]
         public ErrorCodes[] ResponseErrorCodes{ get; set; }
 
         /// <summary>
         /// 前端请求参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestParameters")]
+        [Newtonsoft.Json.JsonProperty("RequestParameters")]
         public ReqParameter[] RequestParameters{ get; set; }
 
         /// <summary>
         /// API 的后端服务超时时间，单位是秒。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceTimeout")]
+        [Newtonsoft.Json.JsonProperty("ServiceTimeout")]
         public long? ServiceTimeout{ get; set; }
 
         /// <summary>
         /// API 的后端服务类型。可取值为 HTTP、MOCK、TSF、CLB、SCF、WEBSOCKET、TARGET（内测）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// API 的后端服务配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceConfig")]
+        [Newtonsoft.Json.JsonProperty("ServiceConfig")]
         public ServiceConfig ServiceConfig{ get; set; }
 
         /// <summary>
         /// API的后端服务参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceParameters")]
+        [Newtonsoft.Json.JsonProperty("ServiceParameters")]
         public DescribeApiResultServiceParametersInfo[] ServiceParameters{ get; set; }
 
         /// <summary>
         /// 常量参数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConstantParameters")]
+        [Newtonsoft.Json.JsonProperty("ConstantParameters")]
         public ConstantParameter[] ConstantParameters{ get; set; }
 
         /// <summary>
         /// API 的后端 Mock 返回信息。如果 ServiceType 是 Mock，则此参数必传。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceMockReturnMessage")]
+        [Newtonsoft.Json.JsonProperty("ServiceMockReturnMessage")]
         public string ServiceMockReturnMessage{ get; set; }
 
         /// <summary>
         /// scf 函数名称。当后端类型是SCF时生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceScfFunctionName")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfFunctionName")]
         public string ServiceScfFunctionName{ get; set; }
 
         /// <summary>
         /// scf 函数命名空间。当后端类型是SCF时生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceScfFunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfFunctionNamespace")]
         public string ServiceScfFunctionNamespace{ get; set; }
 
         /// <summary>
         /// scf函数版本。当后端类型是SCF时生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceScfFunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfFunctionQualifier")]
         public string ServiceScfFunctionQualifier{ get; set; }
 
         /// <summary>
         /// 是否开启集成响应。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceScfIsIntegratedResponse")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfIsIntegratedResponse")]
         public bool? ServiceScfIsIntegratedResponse{ get; set; }
 
         /// <summary>
         /// scf websocket注册函数命名空间。当前端类型是WEBSOCKET且后端类型是SCF时生效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceWebsocketRegisterFunctionName")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketRegisterFunctionName")]
         public string ServiceWebsocketRegisterFunctionName{ get; set; }
 
         /// <summary>
         /// scf websocket注册函数命名空间。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceWebsocketRegisterFunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketRegisterFunctionNamespace")]
         public string ServiceWebsocketRegisterFunctionNamespace{ get; set; }
 
         /// <summary>
         /// scf websocket传输函数版本。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceWebsocketRegisterFunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketRegisterFunctionQualifier")]
         public string ServiceWebsocketRegisterFunctionQualifier{ get; set; }
 
         /// <summary>
         /// scf websocket清理函数。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceWebsocketCleanupFunctionName")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketCleanupFunctionName")]
         public string ServiceWebsocketCleanupFunctionName{ get; set; }
 
         /// <summary>
         /// scf websocket清理函数命名空间。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceWebsocketCleanupFunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketCleanupFunctionNamespace")]
         public string ServiceWebsocketCleanupFunctionNamespace{ get; set; }
 
         /// <summary>
         /// scf websocket清理函数版本。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceWebsocketCleanupFunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketCleanupFunctionQualifier")]
         public string ServiceWebsocketCleanupFunctionQualifier{ get; set; }
 
         /// <summary>
         /// WEBSOCKET 回推地址。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InternalDomain")]
+        [Newtonsoft.Json.JsonProperty("InternalDomain")]
         public string InternalDomain{ get; set; }
 
         /// <summary>
         /// scf websocket传输函数。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceWebsocketTransportFunctionName")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketTransportFunctionName")]
         public string ServiceWebsocketTransportFunctionName{ get; set; }
 
         /// <summary>
         /// scf websocket传输函数命名空间。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceWebsocketTransportFunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketTransportFunctionNamespace")]
         public string ServiceWebsocketTransportFunctionNamespace{ get; set; }
 
         /// <summary>
         /// scf websocket传输函数版本。当前端类型是WEBSOCKET且后端类型是SCF时生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceWebsocketTransportFunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketTransportFunctionQualifier")]
         public string ServiceWebsocketTransportFunctionQualifier{ get; set; }
 
         /// <summary>
         /// API绑定微服务列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MicroServices")]
+        [Newtonsoft.Json.JsonProperty("MicroServices")]
         public MicroService[] MicroServices{ get; set; }
 
         /// <summary>
         /// 微服务信息详情。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MicroServicesInfo")]
+        [Newtonsoft.Json.JsonProperty("MicroServicesInfo")]
         public long?[] MicroServicesInfo{ get; set; }
 
         /// <summary>
         /// 微服务的负载均衡配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceTsfLoadBalanceConf")]
+        [Newtonsoft.Json.JsonProperty("ServiceTsfLoadBalanceConf")]
         public TsfLoadBalanceConfResp ServiceTsfLoadBalanceConf{ get; set; }
 
         /// <summary>
         /// 微服务的健康检查配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceTsfHealthCheckConf")]
+        [Newtonsoft.Json.JsonProperty("ServiceTsfHealthCheckConf")]
         public HealthCheckConf ServiceTsfHealthCheckConf{ get; set; }
 
         /// <summary>
         /// 是否开启跨域。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableCORS")]
+        [Newtonsoft.Json.JsonProperty("EnableCORS")]
         public bool? EnableCORS{ get; set; }
 
         /// <summary>
         /// API绑定的tag信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// API已发布的环境信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Environments")]
+        [Newtonsoft.Json.JsonProperty("Environments")]
         public string[] Environments{ get; set; }
 
         /// <summary>
         /// 是否开启Base64编码，只有后端为scf时才会生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsBase64Encoded")]
+        [Newtonsoft.Json.JsonProperty("IsBase64Encoded")]
         public bool? IsBase64Encoded{ get; set; }
 
         /// <summary>
         /// 是否开启Base64编码的header触发，只有后端为scf时才会生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsBase64Trigger")]
+        [Newtonsoft.Json.JsonProperty("IsBase64Trigger")]
         public bool? IsBase64Trigger{ get; set; }
 
         /// <summary>
         /// Header触发规则，总规则数量不超过10。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Base64EncodedTriggerRules")]
+        [Newtonsoft.Json.JsonProperty("Base64EncodedTriggerRules")]
         public Base64EncodedTriggerRule[] Base64EncodedTriggerRules{ get; set; }
 
         /// <summary>
         /// 是否开启SCF Event异步调用。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceScfEventIsAsyncCall")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfEventIsAsyncCall")]
         public bool? ServiceScfEventIsAsyncCall{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DailySchedule : AbstractModel
+    public class DailySchedule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("TimeOfDay")]
+        [Newtonsoft.Json.JsonProperty("TimeOfDay")]
         public string TimeOfDay{ get; set; }
 
 

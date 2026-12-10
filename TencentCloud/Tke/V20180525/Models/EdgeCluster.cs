@@ -17,114 +17,112 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgeCluster : AbstractModel
+    public class EdgeCluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Vpc Id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 集群pod cidr
         /// </summary>
-        [JsonProperty("PodCIDR")]
+        [Newtonsoft.Json.JsonProperty("PodCIDR")]
         public string PodCIDR{ get; set; }
 
         /// <summary>
         /// 集群 service cidr
         /// </summary>
-        [JsonProperty("ServiceCIDR")]
+        [Newtonsoft.Json.JsonProperty("ServiceCIDR")]
         public string ServiceCIDR{ get; set; }
 
         /// <summary>
         /// k8s 版本号
         /// </summary>
-        [JsonProperty("K8SVersion")]
+        [Newtonsoft.Json.JsonProperty("K8SVersion")]
         public string K8SVersion{ get; set; }
 
         /// <summary>
         /// 集群状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 集群描述信息
         /// </summary>
-        [JsonProperty("ClusterDesc")]
+        [Newtonsoft.Json.JsonProperty("ClusterDesc")]
         public string ClusterDesc{ get; set; }
 
         /// <summary>
         /// 集群创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 边缘集群版本
         /// </summary>
-        [JsonProperty("EdgeClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("EdgeClusterVersion")]
         public string EdgeClusterVersion{ get; set; }
 
         /// <summary>
         /// 节点最大Pod数
         /// </summary>
-        [JsonProperty("MaxNodePodNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodePodNum")]
         public long? MaxNodePodNum{ get; set; }
 
         /// <summary>
         /// 集群高级设置
         /// </summary>
-        [JsonProperty("ClusterAdvancedSettings")]
+        [Newtonsoft.Json.JsonProperty("ClusterAdvancedSettings")]
         public EdgeClusterAdvancedSettings ClusterAdvancedSettings{ get; set; }
 
         /// <summary>
         /// 边缘容器集群级别
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 是否支持自动提升集群配置
         /// </summary>
-        [JsonProperty("AutoUpgradeClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("AutoUpgradeClusterLevel")]
         public bool? AutoUpgradeClusterLevel{ get; set; }
 
         /// <summary>
         /// 集群付费模式，支持POSTPAID_BY_HOUR或者PREPAID
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// 边缘集群组件的版本
         /// </summary>
-        [JsonProperty("EdgeVersion")]
+        [Newtonsoft.Json.JsonProperty("EdgeVersion")]
         public string EdgeVersion{ get; set; }
 
         /// <summary>
         /// 集群绑定的云标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification TagSpecification{ get; set; }
 
 

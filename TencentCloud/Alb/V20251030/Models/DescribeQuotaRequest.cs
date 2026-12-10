@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeQuotaRequest : AbstractModel
+    public class DescribeQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -52,19 +50,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - alb_quota_securitygroup_rules_per_sg_num：单个 ALB 实例中单个安全组支持的规则条目数。
         /// - alb_quota_security_policies_num：每个地域可创建的自定义安全策略数。
         /// </summary>
-        [JsonProperty("QuotaTypes")]
+        [Newtonsoft.Json.JsonProperty("QuotaTypes")]
         public string[] QuotaTypes{ get; set; }
 
         /// <summary>
         /// 显示字段列表，用于控制是否额外返回用量信息。支持 used、available：used 表示返回当前已使用量，available 表示返回当前剩余可用量。QuotaType 和 Limit 总是返回；ResourceId 会在请求传入 ResourceIds 时返回。
         /// </summary>
-        [JsonProperty("DisplayFields")]
+        [Newtonsoft.Json.JsonProperty("DisplayFields")]
         public string[] DisplayFields{ get; set; }
 
         /// <summary>
         /// 资源ID列表。用于查询具体资源维度的配额和用量；不传时查询账号或地域维度的默认配额配置。资源ID的类型由 QuotaTypes 决定，例如 ALB 实例级配额填写 ALB 实例 ID，监听器级配额填写监听器 ID，目标组级配额填写目标组 ID。
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
 

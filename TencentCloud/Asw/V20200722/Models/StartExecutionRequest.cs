@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Asw.V20200722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartExecutionRequest : AbstractModel
+    public class StartExecutionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态机资源名
         /// </summary>
-        [JsonProperty("StateMachineResourceName")]
+        [Newtonsoft.Json.JsonProperty("StateMachineResourceName")]
         public string StateMachineResourceName{ get; set; }
 
         /// <summary>
         /// 输入参数，内容为JsonObject，长度不大于524288字符。
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// 本次执行名。如果不填，系统会自动生成。如果填，应保证状态机下唯一
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

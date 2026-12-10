@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployServiceV2Request : AbstractModel
+    public class DeployServiceV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 容器端口
         /// </summary>
-        [JsonProperty("ContainerPort")]
+        [Newtonsoft.Json.JsonProperty("ContainerPort")]
         public ulong? ContainerPort{ get; set; }
 
         /// <summary>
         /// 初始化 pod 数
         /// </summary>
-        [JsonProperty("InitPodNum")]
+        [Newtonsoft.Json.JsonProperty("InitPodNum")]
         public ulong? InitPodNum{ get; set; }
 
         /// <summary>
         /// cpu规格
         /// </summary>
-        [JsonProperty("CpuSpec")]
+        [Newtonsoft.Json.JsonProperty("CpuSpec")]
         public float? CpuSpec{ get; set; }
 
         /// <summary>
         /// 内存规格
         /// </summary>
-        [JsonProperty("MemorySpec")]
+        [Newtonsoft.Json.JsonProperty("MemorySpec")]
         public float? MemorySpec{ get; set; }
 
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 镜像仓库
         /// </summary>
-        [JsonProperty("ImgRepo")]
+        [Newtonsoft.Json.JsonProperty("ImgRepo")]
         public string ImgRepo{ get; set; }
 
         /// <summary>
         /// 版本描述信息
         /// </summary>
-        [JsonProperty("VersionDesc")]
+        [Newtonsoft.Json.JsonProperty("VersionDesc")]
         public string VersionDesc{ get; set; }
 
         /// <summary>
         /// 启动参数
         /// </summary>
-        [JsonProperty("JvmOpts")]
+        [Newtonsoft.Json.JsonProperty("JvmOpts")]
         public string JvmOpts{ get; set; }
 
         /// <summary>
         /// 弹性伸缩配置，不传默认不启用弹性伸缩配置
         /// </summary>
-        [JsonProperty("EsInfo")]
+        [Newtonsoft.Json.JsonProperty("EsInfo")]
         public EsInfo EsInfo{ get; set; }
 
         /// <summary>
         /// 环境变量配置
         /// </summary>
-        [JsonProperty("EnvConf")]
+        [Newtonsoft.Json.JsonProperty("EnvConf")]
         public Pair[] EnvConf{ get; set; }
 
         /// <summary>
         /// 日志配置
         /// </summary>
-        [JsonProperty("LogConfs")]
+        [Newtonsoft.Json.JsonProperty("LogConfs")]
         public string[] LogConfs{ get; set; }
 
         /// <summary>
         /// 数据卷配置
         /// </summary>
-        [JsonProperty("StorageConfs")]
+        [Newtonsoft.Json.JsonProperty("StorageConfs")]
         public StorageConf[] StorageConfs{ get; set; }
 
         /// <summary>
         /// 数据卷挂载配置
         /// </summary>
-        [JsonProperty("StorageMountConfs")]
+        [Newtonsoft.Json.JsonProperty("StorageMountConfs")]
         public StorageMountConf[] StorageMountConfs{ get; set; }
 
         /// <summary>
@@ -114,20 +112,20 @@ namespace TencentCloud.Tem.V20201221.Models
         /// - WAR：通过 war 包部署
         /// - IMAGE：通过镜像部署
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
         /// <summary>
         /// 部署类型为 IMAGE 时，该参数表示镜像 tag。
         /// 部署类型为 JAR/WAR 时，该参数表示包版本号。
         /// </summary>
-        [JsonProperty("DeployVersion")]
+        [Newtonsoft.Json.JsonProperty("DeployVersion")]
         public string DeployVersion{ get; set; }
 
         /// <summary>
         /// 包名。使用 JAR 包或者 WAR 包部署的时候必填。
         /// </summary>
-        [JsonProperty("PkgName")]
+        [Newtonsoft.Json.JsonProperty("PkgName")]
         public string PkgName{ get; set; }
 
         /// <summary>
@@ -135,103 +133,103 @@ namespace TencentCloud.Tem.V20201221.Models
         /// - KONA：使用 kona jdk。
         /// - OPEN：使用 open jdk。
         /// </summary>
-        [JsonProperty("JdkVersion")]
+        [Newtonsoft.Json.JsonProperty("JdkVersion")]
         public string JdkVersion{ get; set; }
 
         /// <summary>
         /// 安全组ID s
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 日志输出配置
         /// </summary>
-        [JsonProperty("LogOutputConf")]
+        [Newtonsoft.Json.JsonProperty("LogOutputConf")]
         public LogOutputConf LogOutputConf{ get; set; }
 
         /// <summary>
         /// 来源渠道
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// 版本描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 镜像命令
         /// </summary>
-        [JsonProperty("ImageCommand")]
+        [Newtonsoft.Json.JsonProperty("ImageCommand")]
         public string ImageCommand{ get; set; }
 
         /// <summary>
         /// 镜像命令参数
         /// </summary>
-        [JsonProperty("ImageArgs")]
+        [Newtonsoft.Json.JsonProperty("ImageArgs")]
         public string[] ImageArgs{ get; set; }
 
         /// <summary>
         /// 服务端口映射
         /// </summary>
-        [JsonProperty("PortMappings")]
+        [Newtonsoft.Json.JsonProperty("PortMappings")]
         public PortMapping[] PortMappings{ get; set; }
 
         /// <summary>
         /// 是否添加默认注册中心配置
         /// </summary>
-        [JsonProperty("UseRegistryDefaultConfig")]
+        [Newtonsoft.Json.JsonProperty("UseRegistryDefaultConfig")]
         public bool? UseRegistryDefaultConfig{ get; set; }
 
         /// <summary>
         /// 挂载配置信息
         /// </summary>
-        [JsonProperty("SettingConfs")]
+        [Newtonsoft.Json.JsonProperty("SettingConfs")]
         public MountedSettingConf[] SettingConfs{ get; set; }
 
         /// <summary>
         /// eks 访问设置
         /// </summary>
-        [JsonProperty("EksService")]
+        [Newtonsoft.Json.JsonProperty("EksService")]
         public EksService EksService{ get; set; }
 
         /// <summary>
         /// 要回滚到的历史版本id
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// 启动后执行的脚本
         /// </summary>
-        [JsonProperty("PostStart")]
+        [Newtonsoft.Json.JsonProperty("PostStart")]
         public string PostStart{ get; set; }
 
         /// <summary>
         /// 停止前执行的脚本
         /// </summary>
-        [JsonProperty("PreStop")]
+        [Newtonsoft.Json.JsonProperty("PreStop")]
         public string PreStop{ get; set; }
 
         /// <summary>
         /// 分批发布策略配置
         /// </summary>
-        [JsonProperty("DeployStrategyConf")]
+        [Newtonsoft.Json.JsonProperty("DeployStrategyConf")]
         public DeployStrategyConf DeployStrategyConf{ get; set; }
 
         /// <summary>
         /// 存活探针配置
         /// </summary>
-        [JsonProperty("Liveness")]
+        [Newtonsoft.Json.JsonProperty("Liveness")]
         public HealthCheckConfig Liveness{ get; set; }
 
         /// <summary>
         /// 就绪探针配置
         /// </summary>
-        [JsonProperty("Readiness")]
+        [Newtonsoft.Json.JsonProperty("Readiness")]
         public HealthCheckConfig Readiness{ get; set; }
 
 

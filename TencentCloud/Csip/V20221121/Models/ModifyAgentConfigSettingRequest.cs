@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentConfigSettingRequest : AbstractModel
+    public class ModifyAgentConfigSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>日志采集类型列表，可选值：tcp_src_port/tcp_ingress/http_egress/http_ingress/app_access</p>
         /// </summary>
-        [JsonProperty("LogCollectSettings")]
+        [Newtonsoft.Json.JsonProperty("LogCollectSettings")]
         public string[] LogCollectSettings{ get; set; }
 
         /// <summary>
         /// <p>资产选择方式：all-全部付费资产，tag-按标签选择，direct-直接选择</p>
         /// </summary>
-        [JsonProperty("AssetSelectionType")]
+        [Newtonsoft.Json.JsonProperty("AssetSelectionType")]
         public string AssetSelectionType{ get; set; }
 
         /// <summary>
         /// <p>按标签选择时的标签ID数组（AssetSelectionType=tag时使用）</p>
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public string[] TagIds{ get; set; }
 
         /// <summary>
         /// <p>直接选择的主机instance_id列表（AssetSelectionType=direct时使用）</p>
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>排除的主机instance_id列表（AssetSelectionType=all时使用）</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDs")]
         public string[] ExcludeInstanceIDs{ get; set; }
 
 

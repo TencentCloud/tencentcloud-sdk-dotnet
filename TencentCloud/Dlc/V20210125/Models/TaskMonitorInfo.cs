@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskMonitorInfo : AbstractModel
+    public class TaskMonitorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 引擎名称
         /// </summary>
-        [JsonProperty("HouseName")]
+        [Newtonsoft.Json.JsonProperty("HouseName")]
         public string HouseName{ get; set; }
 
         /// <summary>
         /// sql语句
         /// </summary>
-        [JsonProperty("QuerySQL")]
+        [Newtonsoft.Json.JsonProperty("QuerySQL")]
         public string QuerySQL{ get; set; }
 
         /// <summary>
         /// 任务时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 执行时间
         /// </summary>
-        [JsonProperty("UsedTime")]
+        [Newtonsoft.Json.JsonProperty("UsedTime")]
         public string UsedTime{ get; set; }
 
         /// <summary>
         /// 数据扫描量
         /// </summary>
-        [JsonProperty("DataAmount")]
+        [Newtonsoft.Json.JsonProperty("DataAmount")]
         public string DataAmount{ get; set; }
 
         /// <summary>
         /// 指标信息
         /// </summary>
-        [JsonProperty("QueryStats")]
+        [Newtonsoft.Json.JsonProperty("QueryStats")]
         public string QueryStats{ get; set; }
 
 

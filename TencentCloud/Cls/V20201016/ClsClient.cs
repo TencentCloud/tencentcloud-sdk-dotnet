@@ -18,25 +18,22 @@
 namespace TencentCloud.Cls.V20201016
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Cls.V20201016.Models;
 
-   public class ClsClient : AbstractClient{
+   public class ClsClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "cls.tencentcloudapi.com";
        private const string version = "2020-10-16";
-       private const string sdkVersion = "SDK_NET_3.0.1550";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public ClsClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public ClsClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Cls.V20201016
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public ClsClient(Credential credential, string region, ClientProfile profile)
+        public ClsClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -320,6 +317,27 @@ namespace TencentCloud.Cls.V20201016
         public CreateAlarmShieldResponse CreateAlarmShieldSync(CreateAlarmShieldRequest req)
         {
             return InternalRequestAsync<CreateAlarmShieldResponse>(req, "CreateAlarmShield")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口用于创建API Key
+        /// </summary>
+        /// <param name="req"><see cref="CreateApiKeyRequest"/></param>
+        /// <returns><see cref="CreateApiKeyResponse"/></returns>
+        public Task<CreateApiKeyResponse> CreateApiKey(CreateApiKeyRequest req)
+        {
+            return InternalRequestAsync<CreateApiKeyResponse>(req, "CreateApiKey");
+        }
+
+        /// <summary>
+        /// 本接口用于创建API Key
+        /// </summary>
+        /// <param name="req"><see cref="CreateApiKeyRequest"/></param>
+        /// <returns><see cref="CreateApiKeyResponse"/></returns>
+        public CreateApiKeyResponse CreateApiKeySync(CreateApiKeyRequest req)
+        {
+            return InternalRequestAsync<CreateApiKeyResponse>(req, "CreateApiKey")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1214,6 +1232,27 @@ namespace TencentCloud.Cls.V20201016
         public DeleteAlarmShieldResponse DeleteAlarmShieldSync(DeleteAlarmShieldRequest req)
         {
             return InternalRequestAsync<DeleteAlarmShieldResponse>(req, "DeleteAlarmShield")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口用于删除API Key
+        /// </summary>
+        /// <param name="req"><see cref="DeleteApiKeyRequest"/></param>
+        /// <returns><see cref="DeleteApiKeyResponse"/></returns>
+        public Task<DeleteApiKeyResponse> DeleteApiKey(DeleteApiKeyRequest req)
+        {
+            return InternalRequestAsync<DeleteApiKeyResponse>(req, "DeleteApiKey");
+        }
+
+        /// <summary>
+        /// 本接口用于删除API Key
+        /// </summary>
+        /// <param name="req"><see cref="DeleteApiKeyRequest"/></param>
+        /// <returns><see cref="DeleteApiKeyResponse"/></returns>
+        public DeleteApiKeyResponse DeleteApiKeySync(DeleteApiKeyRequest req)
+        {
+            return InternalRequestAsync<DeleteApiKeyResponse>(req, "DeleteApiKey")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2159,6 +2198,48 @@ namespace TencentCloud.Cls.V20201016
         public DescribeAlertRecordHistoryResponse DescribeAlertRecordHistorySync(DescribeAlertRecordHistoryRequest req)
         {
             return InternalRequestAsync<DescribeAlertRecordHistoryResponse>(req, "DescribeAlertRecordHistory")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口用于查询API Key信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeApiKeyRequest"/></param>
+        /// <returns><see cref="DescribeApiKeyResponse"/></returns>
+        public Task<DescribeApiKeyResponse> DescribeApiKey(DescribeApiKeyRequest req)
+        {
+            return InternalRequestAsync<DescribeApiKeyResponse>(req, "DescribeApiKey");
+        }
+
+        /// <summary>
+        /// 本接口用于查询API Key信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeApiKeyRequest"/></param>
+        /// <returns><see cref="DescribeApiKeyResponse"/></returns>
+        public DescribeApiKeyResponse DescribeApiKeySync(DescribeApiKeyRequest req)
+        {
+            return InternalRequestAsync<DescribeApiKeyResponse>(req, "DescribeApiKey")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口用于查询API Key信息列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeApiKeysRequest"/></param>
+        /// <returns><see cref="DescribeApiKeysResponse"/></returns>
+        public Task<DescribeApiKeysResponse> DescribeApiKeys(DescribeApiKeysRequest req)
+        {
+            return InternalRequestAsync<DescribeApiKeysResponse>(req, "DescribeApiKeys");
+        }
+
+        /// <summary>
+        /// 本接口用于查询API Key信息列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeApiKeysRequest"/></param>
+        /// <returns><see cref="DescribeApiKeysResponse"/></returns>
+        public DescribeApiKeysResponse DescribeApiKeysSync(DescribeApiKeysRequest req)
+        {
+            return InternalRequestAsync<DescribeApiKeysResponse>(req, "DescribeApiKeys")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -3784,6 +3865,27 @@ namespace TencentCloud.Cls.V20201016
         public ModifyAlarmShieldResponse ModifyAlarmShieldSync(ModifyAlarmShieldRequest req)
         {
             return InternalRequestAsync<ModifyAlarmShieldResponse>(req, "ModifyAlarmShield")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口用于修改API Key状态
+        /// </summary>
+        /// <param name="req"><see cref="ModifyApiKeyStatusRequest"/></param>
+        /// <returns><see cref="ModifyApiKeyStatusResponse"/></returns>
+        public Task<ModifyApiKeyStatusResponse> ModifyApiKeyStatus(ModifyApiKeyStatusRequest req)
+        {
+            return InternalRequestAsync<ModifyApiKeyStatusResponse>(req, "ModifyApiKeyStatus");
+        }
+
+        /// <summary>
+        /// 本接口用于修改API Key状态
+        /// </summary>
+        /// <param name="req"><see cref="ModifyApiKeyStatusRequest"/></param>
+        /// <returns><see cref="ModifyApiKeyStatusResponse"/></returns>
+        public ModifyApiKeyStatusResponse ModifyApiKeyStatusSync(ModifyApiKeyStatusRequest req)
+        {
+            return InternalRequestAsync<ModifyApiKeyStatusResponse>(req, "ModifyApiKeyStatus")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

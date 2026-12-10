@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLifecycleDataTaskRequest : AbstractModel
+    public class DescribeLifecycleDataTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间。须早于 EndTime ，仅支持查询最近3个月内的任务数据。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间。须晚于 StartTime ，仅支持查询最近3个月内的任务数据。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Offset 分页码	
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Limit 页面大小	
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 过滤条件，TaskName，FileSystemId，Type
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 文件系统版本；v3.1: pcfs/hifs v4.0:Turbo
         /// </summary>
-        [JsonProperty("CfsVersion")]
+        [Newtonsoft.Json.JsonProperty("CfsVersion")]
         public string CfsVersion{ get; set; }
 
 

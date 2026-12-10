@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RealtimeRoutingStrategyArgs : AbstractModel
+    public class RealtimeRoutingStrategyArgs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>LeastBusy 路由策略的缓冲参数，仅 RoutingStrategy=LeastBusy 时允许设置。</p><p>取值范围：[0, 1000]</p><p>默认值：0</p><p>最多支持两位小数；不接受字符串、布尔值或 null。修改时未传保留旧值，显式 0 生效。</p>
         /// </summary>
-        [JsonProperty("LeastBusyBuffer")]
+        [Newtonsoft.Json.JsonProperty("LeastBusyBuffer")]
         public float? LeastBusyBuffer{ get; set; }
 
         /// <summary>
         /// <p>CostBasedRouting 路由策略的缓冲参数，仅 RoutingStrategy=CostBasedRouting 时允许设置。</p><p>取值范围：[0, 1000]</p><p>默认值：0</p><p>最多支持两位小数；不接受字符串、布尔值或 null。修改时未传保留旧值，显式 0 生效。</p>
         /// </summary>
-        [JsonProperty("LowestCostBuffer")]
+        [Newtonsoft.Json.JsonProperty("LowestCostBuffer")]
         public float? LowestCostBuffer{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JudgeModelDetail : AbstractModel
+    public class JudgeModelDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Prompt输入
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// 对应需求单区域3节点1的“模型评价”
         /// </summary>
-        [JsonProperty("Response")]
+        [Newtonsoft.Json.JsonProperty("Response")]
         public string Response{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
         /// <summary>
         /// 裁判模型名称
         /// </summary>
-        [JsonProperty("JudgeName")]
+        [Newtonsoft.Json.JsonProperty("JudgeName")]
         public string JudgeName{ get; set; }
 
 

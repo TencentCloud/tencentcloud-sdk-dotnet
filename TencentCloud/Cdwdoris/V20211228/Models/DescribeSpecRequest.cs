@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpecRequest : AbstractModel
+    public class DescribeSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域信息，例如"ap-guangzhou-1"
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 计费类型，PREPAID 包年包月，POSTPAID_BY_HOUR 按量计费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 多可用区
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// 机型名称
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// 是否存算分离
         /// </summary>
-        [JsonProperty("IsSSC")]
+        [Newtonsoft.Json.JsonProperty("IsSSC")]
         public bool? IsSSC{ get; set; }
 
 

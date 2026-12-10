@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Bma.V20221115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceData : AbstractModel
+    public class ServiceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网站保护关联资产数
         /// </summary>
-        [JsonProperty("ProtectURLCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectURLCount")]
         public long? ProtectURLCount{ get; set; }
 
         /// <summary>
         /// 网站保护服务到期时间
         /// </summary>
-        [JsonProperty("ProtectURLExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ProtectURLExpireTime")]
         public string ProtectURLExpireTime{ get; set; }
 
         /// <summary>
         /// 应用保护关联资产数
         /// </summary>
-        [JsonProperty("ProtectAPPCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectAPPCount")]
         public long? ProtectAPPCount{ get; set; }
 
         /// <summary>
         /// 应用保护服务到期时间
         /// </summary>
-        [JsonProperty("ProtectAPPExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ProtectAPPExpireTime")]
         public string ProtectAPPExpireTime{ get; set; }
 
         /// <summary>
         /// 公众号保护关联资产数
         /// </summary>
-        [JsonProperty("ProtectOfficialAccountCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectOfficialAccountCount")]
         public long? ProtectOfficialAccountCount{ get; set; }
 
         /// <summary>
         /// 公众号保护服务到期时间
         /// </summary>
-        [JsonProperty("ProtectOfficialAccountExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ProtectOfficialAccountExpireTime")]
         public string ProtectOfficialAccountExpireTime{ get; set; }
 
         /// <summary>
         /// 小程序保护关联资产数
         /// </summary>
-        [JsonProperty("ProtectMiniProgramCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectMiniProgramCount")]
         public long? ProtectMiniProgramCount{ get; set; }
 
         /// <summary>
         /// 小程序保护服务到期时间
         /// </summary>
-        [JsonProperty("ProtectMiniProgramExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ProtectMiniProgramExpireTime")]
         public string ProtectMiniProgramExpireTime{ get; set; }
 
         /// <summary>
         /// 关停下架使用次数
         /// </summary>
-        [JsonProperty("OfflineCount")]
+        [Newtonsoft.Json.JsonProperty("OfflineCount")]
         public long? OfflineCount{ get; set; }
 
 

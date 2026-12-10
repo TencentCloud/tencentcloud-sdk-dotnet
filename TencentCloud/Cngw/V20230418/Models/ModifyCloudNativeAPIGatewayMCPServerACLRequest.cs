@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudNativeAPIGatewayMCPServerACLRequest : AbstractModel
+    public class ModifyCloudNativeAPIGatewayMCPServerACLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>MCP服务ID</p>
         /// </summary>
-        [JsonProperty("ServerId")]
+        [Newtonsoft.Json.JsonProperty("ServerId")]
         public string ServerId{ get; set; }
 
         /// <summary>
         /// <p>ACL类型</p><p>枚举值：</p><ul><li>None： 不开启</li><li>Allow： 白名单</li><li>Deny： 黑名单</li></ul><p>默认值：None</p>
         /// </summary>
-        [JsonProperty("ACLType")]
+        [Newtonsoft.Json.JsonProperty("ACLType")]
         public string ACLType{ get; set; }
 
         /// <summary>
         /// <p>需要关联的消费者ID列表</p>
         /// </summary>
-        [JsonProperty("ACLConsumerIds")]
+        [Newtonsoft.Json.JsonProperty("ACLConsumerIds")]
         public string[] ACLConsumerIds{ get; set; }
 
         /// <summary>
         /// <p>需要关联的消费者组ID列表</p>
         /// </summary>
-        [JsonProperty("ACLConsumerGroupIds")]
+        [Newtonsoft.Json.JsonProperty("ACLConsumerGroupIds")]
         public string[] ACLConsumerGroupIds{ get; set; }
 
 

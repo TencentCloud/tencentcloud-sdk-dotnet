@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisteredDeviceTypeInfo : AbstractModel
+    public class RegisteredDeviceTypeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 已注册设备数
         /// </summary>
-        [JsonProperty("NormalDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("NormalDeviceNum")]
         public long? NormalDeviceNum{ get; set; }
 
         /// <summary>
         /// 已注册网关数
         /// </summary>
-        [JsonProperty("GatewayDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("GatewayDeviceNum")]
         public long? GatewayDeviceNum{ get; set; }
 
         /// <summary>
         /// 已注册子设备数
         /// </summary>
-        [JsonProperty("SubDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("SubDeviceNum")]
         public long? SubDeviceNum{ get; set; }
 
         /// <summary>
         /// 已注册视频设备数
         /// </summary>
-        [JsonProperty("VideoDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("VideoDeviceNum")]
         public long? VideoDeviceNum{ get; set; }
 
 

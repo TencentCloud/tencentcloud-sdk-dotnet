@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetUpgradeGroupFaceModelVersionJobListResponse : AbstractModel
+    public class GetUpgradeGroupFaceModelVersionJobListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人员库升级任务信息列表。
         /// </summary>
-        [JsonProperty("JobInfos")]
+        [Newtonsoft.Json.JsonProperty("JobInfos")]
         public UpgradeJobInfo[] JobInfos{ get; set; }
 
         /// <summary>
         /// 升级任务总数量。
         /// </summary>
-        [JsonProperty("JobNum")]
+        [Newtonsoft.Json.JsonProperty("JobNum")]
         public ulong? JobNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

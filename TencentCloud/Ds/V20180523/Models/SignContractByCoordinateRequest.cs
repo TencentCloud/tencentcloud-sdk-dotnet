@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ds.V20180523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SignContractByCoordinateRequest : AbstractModel
+    public class SignContractByCoordinateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名ContractMng
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 操作名SignContractByCoordinate
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 合同ID
         /// </summary>
-        [JsonProperty("ContractResId")]
+        [Newtonsoft.Json.JsonProperty("ContractResId")]
         public string ContractResId{ get; set; }
 
         /// <summary>
         /// 帐户ID
         /// </summary>
-        [JsonProperty("AccountResId")]
+        [Newtonsoft.Json.JsonProperty("AccountResId")]
         public string AccountResId{ get; set; }
 
         /// <summary>
         /// 签署坐标，坐标原点在文件左下角，坐标单位为磅，坐标不得超过合同文件边界
         /// </summary>
-        [JsonProperty("SignLocations")]
+        [Newtonsoft.Json.JsonProperty("SignLocations")]
         public SignLocation[] SignLocations{ get; set; }
 
         /// <summary>
         /// 授权时间（由平台自动填充）
         /// </summary>
-        [JsonProperty("AuthorizationTime")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationTime")]
         public string AuthorizationTime{ get; set; }
 
         /// <summary>
         /// 授权IP地址（由平台自动填充）
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public string Position{ get; set; }
 
         /// <summary>
         /// 签章ID
         /// </summary>
-        [JsonProperty("SealResId")]
+        [Newtonsoft.Json.JsonProperty("SealResId")]
         public string SealResId{ get; set; }
 
         /// <summary>
         /// 选用证书类型：1  表示RSA证书， 2 表示国密证书， 参数不传时默认为1
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public long? CertType{ get; set; }
 
         /// <summary>
         /// 签名图片，base64编码
         /// </summary>
-        [JsonProperty("ImageData")]
+        [Newtonsoft.Json.JsonProperty("ImageData")]
         public string ImageData{ get; set; }
 
 

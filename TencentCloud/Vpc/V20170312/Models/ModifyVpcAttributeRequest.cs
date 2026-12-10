@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpcAttributeRequest : AbstractModel
+    public class ModifyVpcAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC实例ID。形如：vpc-f49l6u0z。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络名称，可任意命名，但不得超过60个字符。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 是否开启组播。true: 开启, false: 关闭。
         /// </summary>
-        [JsonProperty("EnableMulticast")]
+        [Newtonsoft.Json.JsonProperty("EnableMulticast")]
         public string EnableMulticast{ get; set; }
 
         /// <summary>
         /// DNS地址，最多支持4个，第1个默认为主，其余为备。
         /// </summary>
-        [JsonProperty("DnsServers")]
+        [Newtonsoft.Json.JsonProperty("DnsServers")]
         public string[] DnsServers{ get; set; }
 
         /// <summary>
         /// 域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// vpc关联云联网时路由发布策略， true：开启cidr路由发布，false：开启subnet子网路由发布。创建vpc时默认为子网路由发布，当选择cidr路由发布时,请通过工单加入白名单
         /// </summary>
-        [JsonProperty("EnableRouteVpcPublish")]
+        [Newtonsoft.Json.JsonProperty("EnableRouteVpcPublish")]
         public bool? EnableRouteVpcPublish{ get; set; }
 
         /// <summary>
         /// 发布cdc 子网到云联网的开关。true: 发布, false: 不发布。
         /// </summary>
-        [JsonProperty("EnableCdcPublish")]
+        [Newtonsoft.Json.JsonProperty("EnableCdcPublish")]
         public bool? EnableCdcPublish{ get; set; }
 
         /// <summary>
         /// vpc关联云联网时IPv6类型路由发布策略， true：开启cidr路由发布，false：开启subnet子网路由发布。创建vpc时默认为子网路由发布，当选择cidr路由发布时，请通过工单加入白名单。
         /// </summary>
-        [JsonProperty("EnableRouteVpcPublishIpv6")]
+        [Newtonsoft.Json.JsonProperty("EnableRouteVpcPublishIpv6")]
         public bool? EnableRouteVpcPublishIpv6{ get; set; }
 
 

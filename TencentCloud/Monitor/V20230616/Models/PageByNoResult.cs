@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PageByNoResult : AbstractModel
+    public class PageByNoResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总共有多少数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 总共有多少个分页
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalPage")]
+        [Newtonsoft.Json.JsonProperty("TotalPage")]
         public long? TotalPage{ get; set; }
 
         /// <summary>
         /// 当前的分页号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurrentPageNo")]
+        [Newtonsoft.Json.JsonProperty("CurrentPageNo")]
         public long? CurrentPageNo{ get; set; }
 
         /// <summary>
         /// 【已弃用】是否遍历到末尾
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsEnd")]
+        [Newtonsoft.Json.JsonProperty("IsEnd")]
         [System.Obsolete]
         public bool? IsEnd{ get; set; }
 
         /// <summary>
         /// 是否遍历到末尾
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public bool? End{ get; set; }
 
 

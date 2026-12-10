@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComparisonModelIdentity : AbstractModel
+    public class ComparisonModelIdentity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 供应商名称，取基线中保存的快照，不读取配置管理中的模型当前值
         /// </summary>
-        [JsonProperty("SupplierName")]
+        [Newtonsoft.Json.JsonProperty("SupplierName")]
         public string SupplierName{ get; set; }
 
         /// <summary>
         /// 模型名称
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 模型版本，历史基线为空时按空值参与匹配，不与非空值合并
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 模型卡型，历史基线为空时按空值参与匹配，不与非空值合并
         /// </summary>
-        [JsonProperty("GPUType")]
+        [Newtonsoft.Json.JsonProperty("GPUType")]
         public string GPUType{ get; set; }
 
 

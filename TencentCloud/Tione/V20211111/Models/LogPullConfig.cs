@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogPullConfig : AbstractModel
+    public class LogPullConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>拉取方式</p>
         /// </summary>
-        [JsonProperty("PullMode")]
+        [Newtonsoft.Json.JsonProperty("PullMode")]
         public string PullMode{ get; set; }
 
         /// <summary>
         /// <p>跨账号拉取配置 【后端校验】 PullMode == <code>CROSS_ACCOUNT</code> 时必填</p>
         /// </summary>
-        [JsonProperty("CrossAccountConfig")]
+        [Newtonsoft.Json.JsonProperty("CrossAccountConfig")]
         public CrossAccountConfig CrossAccountConfig{ get; set; }
 
         /// <summary>
         /// <p>日志时间范围起始，RFC3339 格式，如 <code>2026-04-01T10:00:00+08:00</code></p>
         /// </summary>
-        [JsonProperty("LogStartTime")]
+        [Newtonsoft.Json.JsonProperty("LogStartTime")]
         public string LogStartTime{ get; set; }
 
         /// <summary>
         /// <p>日志时间范围结束，RFC3339 格式，如 <code>2026-04-01T11:00:00+08:00</code></p>
         /// </summary>
-        [JsonProperty("LogEndTime")]
+        [Newtonsoft.Json.JsonProperty("LogEndTime")]
         public string LogEndTime{ get; set; }
 
         /// <summary>
         /// <p>筛选条件，JSON 格式的字符串，用于过滤需要拉取的日志</p>
         /// </summary>
-        [JsonProperty("FilterQuery")]
+        [Newtonsoft.Json.JsonProperty("FilterQuery")]
         public string FilterQuery{ get; set; }
 
         /// <summary>
         /// <p>日志集 ID（CLS LogSet）</p>
         /// </summary>
-        [JsonProperty("LogSetId")]
+        [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
         /// <p>日志主题 ID（CLS LogTopic）</p>
         /// </summary>
-        [JsonProperty("LogTopicId")]
+        [Newtonsoft.Json.JsonProperty("LogTopicId")]
         public string LogTopicId{ get; set; }
 
         /// <summary>
         /// <p>拉取到的日志总条数</p>
         /// </summary>
-        [JsonProperty("LogTotalNumber")]
+        [Newtonsoft.Json.JsonProperty("LogTotalNumber")]
         public string LogTotalNumber{ get; set; }
 
         /// <summary>
         /// <p>CLS 日志所在地域（如 &#39;ap-guangzhou&#39; 广州、&#39;ap-shanghai&#39; 上海）</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

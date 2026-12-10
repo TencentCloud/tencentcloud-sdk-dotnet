@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KTVMatchRule : AbstractModel
+    public class KTVMatchRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AME 曲库 Id。
         /// </summary>
-        [JsonProperty("AMEMusicId")]
+        [Newtonsoft.Json.JsonProperty("AMEMusicId")]
         public string AMEMusicId{ get; set; }
 
         /// <summary>
         /// 歌曲匹配信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MusicInfo")]
+        [Newtonsoft.Json.JsonProperty("MusicInfo")]
         public KTVMatchRuleMusicInfo MusicInfo{ get; set; }
 
         /// <summary>
         /// 音速达歌曲 Id，用于匹配 AME 曲库歌曲。
         /// </summary>
-        [JsonProperty("MusicIdToMatchAME")]
+        [Newtonsoft.Json.JsonProperty("MusicIdToMatchAME")]
         public string MusicIdToMatchAME{ get; set; }
 
 

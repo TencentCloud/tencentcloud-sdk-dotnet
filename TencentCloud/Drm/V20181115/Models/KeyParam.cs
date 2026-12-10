@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Drm.V20181115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyParam : AbstractModel
+    public class KeyParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加密track类型。取值范围：
         /// SD、HD、UHD1、UHD2、AUDIO
         /// </summary>
-        [JsonProperty("Track")]
+        [Newtonsoft.Json.JsonProperty("Track")]
         public string Track{ get; set; }
 
         /// <summary>
         /// 请使用腾讯云DRM 提供的公钥，使用rsa加密算法，PKCS1填充方式对解密密钥进行加密，并对加密结果进行base64编码。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 密钥ID。
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 请使用腾讯云DRM 提供的公钥，使用rsa加密算法，PKCS1填充方式对解密密钥进行加密，并对加密结果进行base64编码。
         /// </summary>
-        [JsonProperty("Iv")]
+        [Newtonsoft.Json.JsonProperty("Iv")]
         public string Iv{ get; set; }
 
 

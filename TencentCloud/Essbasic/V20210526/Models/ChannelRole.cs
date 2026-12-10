@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelRole : AbstractModel
+    public class ChannelRole : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色ID,为32位字符串
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public string RoleId{ get; set; }
 
         /// <summary>
         /// 角色的名称
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 1: 已经启用
         /// 2: 已经禁用
         /// </summary>
-        [JsonProperty("RoleStatus")]
+        [Newtonsoft.Json.JsonProperty("RoleStatus")]
         public ulong? RoleStatus{ get; set; }
 
         /// <summary>
         /// 此角色对应的权限列表
         /// </summary>
-        [JsonProperty("PermissionGroups")]
+        [Newtonsoft.Json.JsonProperty("PermissionGroups")]
         public PermissionGroup[] PermissionGroups{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLogDownloadListRequest : AbstractModel
+    public class DescribeLogDownloadListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 格式：yyyy-mm-dd HH:MM:SS。
         /// 注：此字段为北京时间（UTC+8时区）。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// 注意：结束时间 - 开始时间 <=7天。
         /// 注：此字段为北京时间（UTC+8时区）。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 域名列表。
         /// </summary>
-        [JsonProperty("PlayDomains")]
+        [Newtonsoft.Json.JsonProperty("PlayDomains")]
         public string[] PlayDomains{ get; set; }
 
         /// <summary>
         /// 快直播还是标准直播，0：标准直播，1：快直播。默认为0。
         /// </summary>
-        [JsonProperty("IsFastLive")]
+        [Newtonsoft.Json.JsonProperty("IsFastLive")]
         public long? IsFastLive{ get; set; }
 
 

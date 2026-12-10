@@ -17,24 +17,28 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelRewriteRequest : AbstractModel
+    public class DescribeModelRewriteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由实例 ID。</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>选填，按源模型名精确过滤（大小写敏感）。</p><p>长度 1-255 字符；不传则返回该实例的全部重写规则；命中至多 1 条；未命中返回空列表（不报错）。</p>
         /// </summary>
-        [JsonProperty("SourceModel")]
+        [Newtonsoft.Json.JsonProperty("SourceModel")]
         public string SourceModel{ get; set; }
+
+        /// <summary>
+        /// <p>模型输出模态。不填写时默认为 chat。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Capability")]
+        public string Capability{ get; set; }
 
 
         /// <summary>
@@ -44,6 +48,7 @@ namespace TencentCloud.Clb.V20180317.Models
         {
             this.SetParamSimple(map, prefix + "ModelRouterId", this.ModelRouterId);
             this.SetParamSimple(map, prefix + "SourceModel", this.SourceModel);
+            this.SetParamSimple(map, prefix + "Capability", this.Capability);
         }
     }
 }

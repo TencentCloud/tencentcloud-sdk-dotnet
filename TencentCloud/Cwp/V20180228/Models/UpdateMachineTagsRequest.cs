@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateMachineTagsRequest : AbstractModel
+    public class UpdateMachineTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器 Quuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 标签ID，该操作会覆盖原有的标签列表
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public ulong?[] TagIds{ get; set; }
 
         /// <summary>
         /// 服务器地区 如: ap-guangzhou
         /// </summary>
-        [JsonProperty("MachineRegion")]
+        [Newtonsoft.Json.JsonProperty("MachineRegion")]
         public string MachineRegion{ get; set; }
 
         /// <summary>
         /// 服务器类型(CVM|BM|ECM|LH|Other)
         /// </summary>
-        [JsonProperty("MachineArea")]
+        [Newtonsoft.Json.JsonProperty("MachineArea")]
         public string MachineArea{ get; set; }
 
 

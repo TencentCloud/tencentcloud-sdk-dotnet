@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQClusterWhiteListInfo : AbstractModel
+    public class RabbitMQClusterWhiteListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 废弃
         /// </summary>
-        [JsonProperty("WhiteList")]
+        [Newtonsoft.Json.JsonProperty("WhiteList")]
         public string WhiteList{ get; set; }
 
         /// <summary>
         /// 公网管控台白名单
         /// </summary>
-        [JsonProperty("PublicControlConsoleWhiteList")]
+        [Newtonsoft.Json.JsonProperty("PublicControlConsoleWhiteList")]
         public string PublicControlConsoleWhiteList{ get; set; }
 
         /// <summary>
         /// 公网数据流白名单
         /// </summary>
-        [JsonProperty("PublicDataStreamWhiteList")]
+        [Newtonsoft.Json.JsonProperty("PublicDataStreamWhiteList")]
         public string PublicDataStreamWhiteList{ get; set; }
 
         /// <summary>
         /// 公网管控台白名单状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicControlConsoleWhiteListStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicControlConsoleWhiteListStatus")]
         public string PublicControlConsoleWhiteListStatus{ get; set; }
 
         /// <summary>
         /// 公网数据流白名单状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicDataStreamWhiteListStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicDataStreamWhiteListStatus")]
         public string PublicDataStreamWhiteListStatus{ get; set; }
 
 

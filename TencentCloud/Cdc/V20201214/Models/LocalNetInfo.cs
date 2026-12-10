@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LocalNetInfo : AbstractModel
+    public class LocalNetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 网络id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 路由信息
         /// </summary>
-        [JsonProperty("BGPRoute")]
+        [Newtonsoft.Json.JsonProperty("BGPRoute")]
         public string BGPRoute{ get; set; }
 
         /// <summary>
         /// 本地IP
         /// </summary>
-        [JsonProperty("LocalIp")]
+        [Newtonsoft.Json.JsonProperty("LocalIp")]
         public string LocalIp{ get; set; }
 
 

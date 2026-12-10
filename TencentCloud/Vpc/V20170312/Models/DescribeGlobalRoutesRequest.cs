@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGlobalRoutesRequest : AbstractModel
+    public class DescribeGlobalRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -42,25 +40,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         ///    - ECMP_SOURCE_IP_HASH：源IP hash
         /// </li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 请求对象个数。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 全局路由唯一Id列表。
         /// </summary>
-        [JsonProperty("GlobalRouteIds")]
+        [Newtonsoft.Json.JsonProperty("GlobalRouteIds")]
         public string[] GlobalRouteIds{ get; set; }
 
 

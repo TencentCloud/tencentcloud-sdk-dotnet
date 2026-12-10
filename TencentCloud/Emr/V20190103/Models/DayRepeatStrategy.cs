@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DayRepeatStrategy : AbstractModel
+    public class DayRepeatStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 重复任务执行的具体时刻，例如"01:02:00"
         /// </summary>
-        [JsonProperty("ExecuteAtTimeOfDay")]
+        [Newtonsoft.Json.JsonProperty("ExecuteAtTimeOfDay")]
         public string ExecuteAtTimeOfDay{ get; set; }
 
         /// <summary>
         /// 每隔Step天执行一次
         /// </summary>
-        [JsonProperty("Step")]
+        [Newtonsoft.Json.JsonProperty("Step")]
         public ulong? Step{ get; set; }
 
 

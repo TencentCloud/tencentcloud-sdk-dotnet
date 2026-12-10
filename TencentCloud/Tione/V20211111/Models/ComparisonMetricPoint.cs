@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComparisonMetricPoint : AbstractModel
+    public class ComparisonMetricPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该指标点来自哪条基线
         /// </summary>
-        [JsonProperty("BaselineId")]
+        [Newtonsoft.Json.JsonProperty("BaselineId")]
         public string BaselineId{ get; set; }
 
         /// <summary>
         /// 该基线的模型身份
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public ComparisonModelIdentity Model{ get; set; }
 
         /// <summary>
         /// 该指标点所属的评测项
         /// </summary>
-        [JsonProperty("EvaluationSet")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSet")]
         public ComparisonEvaluationSetKey EvaluationSet{ get; set; }
 
         /// <summary>
         /// 指标名称
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 指标值；IsInvalid 为 true 时是零值，不能当作真实值 0
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
         /// <summary>
         /// 指标单位，基线对比中恒为空，单位按既有约定包含在 MetricName 中
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 值是否缺失 true: 该基线在这个评测集下没有这个指标，Value 为零值，不能当作真实值 0 false: Value 是基线中保存的真实值
         /// </summary>
-        [JsonProperty("IsInvalid")]
+        [Newtonsoft.Json.JsonProperty("IsInvalid")]
         public bool? IsInvalid{ get; set; }
 
 

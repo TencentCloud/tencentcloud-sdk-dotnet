@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDatabaseObjectV2Response : AbstractModel
+    public class DescribeDatabaseObjectV2Response : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>索引 DDL 列表，每项为一条 CREATE INDEX 语句，无索引时为空数组。</p>
         /// </summary>
-        [JsonProperty("IndexDDLs")]
+        [Newtonsoft.Json.JsonProperty("IndexDDLs")]
         public IndexDDLInfo[] IndexDDLs{ get; set; }
 
         /// <summary>
         /// <p>建表 DDL 语句，对象不存在时为空串。</p>
         /// </summary>
-        [JsonProperty("TableDDL")]
+        [Newtonsoft.Json.JsonProperty("TableDDL")]
         public string TableDDL{ get; set; }
 
         /// <summary>
         /// <p>表名。</p>
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>库名。</p>
         /// </summary>
-        [JsonProperty("TableSchema")]
+        [Newtonsoft.Json.JsonProperty("TableSchema")]
         public string TableSchema{ get; set; }
 
         /// <summary>
         /// <p>表空间统计。</p>
         /// </summary>
-        [JsonProperty("TableStatistics")]
+        [Newtonsoft.Json.JsonProperty("TableStatistics")]
         public TableStatistics TableStatistics{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoutineMaintenanceTaskRequest : AbstractModel
+    public class ModifyRoutineMaintenanceTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ckafka集群实例id,可通过[DescribeInstances](https://cloud.tencent.com/document/product/597/40835)接口获取
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 自动化运维类别, 类别如下: QUOTA、ANALYSIS、RE_BALANCE、ELASTIC_BANDWIDTH
         /// </summary>
-        [JsonProperty("MaintenanceType")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceType")]
         public string MaintenanceType{ get; set; }
 
         /// <summary>
         /// INSTANCE_STORAGE_CAPACITY(磁盘自动扩容)/MESSAGE_RETENTION_PERIOD(磁盘动态消息保留策略)
         /// </summary>
-        [JsonProperty("MaintenanceSubtype")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceSubtype")]
         public string MaintenanceSubtype{ get; set; }
 
         /// <summary>
         /// 主题名
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 任务触发阈值
         /// </summary>
-        [JsonProperty("ConfigureThreshold")]
+        [Newtonsoft.Json.JsonProperty("ConfigureThreshold")]
         public long? ConfigureThreshold{ get; set; }
 
         /// <summary>
         /// 任务调整步长
         /// </summary>
-        [JsonProperty("ConfigureStepSize")]
+        [Newtonsoft.Json.JsonProperty("ConfigureStepSize")]
         public long? ConfigureStepSize{ get; set; }
 
         /// <summary>
         /// 任务调整上限
         /// </summary>
-        [JsonProperty("ConfigureLimit")]
+        [Newtonsoft.Json.JsonProperty("ConfigureLimit")]
         public long? ConfigureLimit{ get; set; }
 
         /// <summary>
         /// 任务预期触发时间，存储从当日 0AM 开始偏移的秒数
         /// </summary>
-        [JsonProperty("PlannedTime")]
+        [Newtonsoft.Json.JsonProperty("PlannedTime")]
         public long? PlannedTime{ get; set; }
 
         /// <summary>
         /// 任务额外信息
         /// </summary>
-        [JsonProperty("ExtraConfig")]
+        [Newtonsoft.Json.JsonProperty("ExtraConfig")]
         public string ExtraConfig{ get; set; }
 
         /// <summary>
         /// 任务状态,0 开启,1 关闭
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 执行week day
         /// </summary>
-        [JsonProperty("Week")]
+        [Newtonsoft.Json.JsonProperty("Week")]
         public string Week{ get; set; }
 
 

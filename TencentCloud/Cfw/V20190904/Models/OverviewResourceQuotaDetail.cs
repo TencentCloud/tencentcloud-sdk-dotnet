@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewResourceQuotaDetail : AbstractModel
+    public class OverviewResourceQuotaDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>南北向带宽与流量详情数据。</p>
         /// </summary>
-        [JsonProperty("NorthSouthDetail")]
+        [Newtonsoft.Json.JsonProperty("NorthSouthDetail")]
         public OverviewNorthSouthDetail NorthSouthDetail{ get; set; }
 
         /// <summary>
         /// <p>东西向带宽与流量详情数据。</p>
         /// </summary>
-        [JsonProperty("EastWestDetail")]
+        [Newtonsoft.Json.JsonProperty("EastWestDetail")]
         public OverviewEastWestDetail EastWestDetail{ get; set; }
 
         /// <summary>
         /// <p>NDR 带宽与流量详情数据。</p>
         /// </summary>
-        [JsonProperty("NDRDetail")]
+        [Newtonsoft.Json.JsonProperty("NDRDetail")]
         public OverviewNDRDetail NDRDetail{ get; set; }
 
         /// <summary>
         /// <p>账号下资源、实例、规则和扩容配额详情数据。</p>
         /// </summary>
-        [JsonProperty("QuotaDetail")]
+        [Newtonsoft.Json.JsonProperty("QuotaDetail")]
         public OverviewQuotaDetail QuotaDetail{ get; set; }
 
         /// <summary>
         /// <p>日志存储使用量、保留天数和各类日志容量详情数据。</p>
         /// </summary>
-        [JsonProperty("LogStorageDetail")]
+        [Newtonsoft.Json.JsonProperty("LogStorageDetail")]
         public OverviewLogStorageDetail LogStorageDetail{ get; set; }
 
 

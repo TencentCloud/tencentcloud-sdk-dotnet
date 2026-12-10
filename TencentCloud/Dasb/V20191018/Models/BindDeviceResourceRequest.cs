@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindDeviceResourceRequest : AbstractModel
+    public class BindDeviceResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产ID集合
         /// </summary>
-        [JsonProperty("DeviceIdSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceIdSet")]
         public ulong?[] DeviceIdSet{ get; set; }
 
         /// <summary>
         /// 堡垒机服务ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 网络域ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
 

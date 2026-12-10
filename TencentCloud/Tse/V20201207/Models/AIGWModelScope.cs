@@ -17,30 +17,46 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWModelScope : AbstractModel
+    public class AIGWModelScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>范围类型</p><p>枚举值：</p><ul><li>ALL： 允许全部访问</li><li>ALLOWLIST： 允许访问的模型列表</li><li>MAG： 模型访问组</li></ul>
         /// </summary>
-        [JsonProperty("ScopeType")]
+        [Newtonsoft.Json.JsonProperty("ScopeType")]
         public string ScopeType{ get; set; }
 
         /// <summary>
         /// <p>允许访问的模型列表，ScopeType=ALLOWLIST时设置</p>
         /// </summary>
-        [JsonProperty("AllowList")]
+        [Newtonsoft.Json.JsonProperty("AllowList")]
         public string[] AllowList{ get; set; }
 
         /// <summary>
         /// <p>模型访问组，ScopeType=MAG时设置</p>
         /// </summary>
-        [JsonProperty("MagRefs")]
+        [Newtonsoft.Json.JsonProperty("MagRefs")]
         public string[] MagRefs{ get; set; }
+
+        /// <summary>
+        /// <p>允许访问的模型与供应商列表；设置后以该列表作为模型范围。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AllowedModels")]
+        public AIGWAllowedModel[] AllowedModels{ get; set; }
+
+        /// <summary>
+        /// <p>ALL 或 MAG 范围的统一时间窗，与 ModelTimeWindows 互斥。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TimeWindow")]
+        public AIGWTimeWindowConfig TimeWindow{ get; set; }
+
+        /// <summary>
+        /// <p>ALLOWLIST 范围内各模型与供应商组合的时间窗。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ModelTimeWindows")]
+        public AIGWModelTimeWindow[] ModelTimeWindows{ get; set; }
 
 
         /// <summary>
@@ -51,6 +67,9 @@ namespace TencentCloud.Tse.V20201207.Models
             this.SetParamSimple(map, prefix + "ScopeType", this.ScopeType);
             this.SetParamArraySimple(map, prefix + "AllowList.", this.AllowList);
             this.SetParamArraySimple(map, prefix + "MagRefs.", this.MagRefs);
+            this.SetParamArrayObj(map, prefix + "AllowedModels.", this.AllowedModels);
+            this.SetParamObj(map, prefix + "TimeWindow.", this.TimeWindow);
+            this.SetParamArrayObj(map, prefix + "ModelTimeWindows.", this.ModelTimeWindows);
         }
     }
 }

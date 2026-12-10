@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppsRequest : AbstractModel
+    public class DescribeAppsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页每页个数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 环境id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 搜索关键词
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("AppIds")]
+        [Newtonsoft.Json.JsonProperty("AppIds")]
         public string[] AppIds{ get; set; }
 
         /// <summary>
         /// 来源类型
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// 1-自定义应用；2-模型应用
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 应用是否收藏
         /// </summary>
-        [JsonProperty("Favorite")]
+        [Newtonsoft.Json.JsonProperty("Favorite")]
         public bool? Favorite{ get; set; }
 
 

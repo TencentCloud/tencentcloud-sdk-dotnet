@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InterceptPerTrendObj : AbstractModel
+    public class InterceptPerTrendObj : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间参数
         /// </summary>
-        [JsonProperty("Ftime")]
+        [Newtonsoft.Json.JsonProperty("Ftime")]
         public string Ftime{ get; set; }
 
         /// <summary>
         /// 拦截率
         /// </summary>
-        [JsonProperty("RequestInterceptPer")]
+        [Newtonsoft.Json.JsonProperty("RequestInterceptPer")]
         public float? RequestInterceptPer{ get; set; }
 
         /// <summary>
         /// 答案拦截率
         /// </summary>
-        [JsonProperty("AnswerInterceptPer")]
+        [Newtonsoft.Json.JsonProperty("AnswerInterceptPer")]
         public float? AnswerInterceptPer{ get; set; }
 
         /// <summary>
         /// 策略拦截率
         /// </summary>
-        [JsonProperty("PolicyInterceptPer")]
+        [Newtonsoft.Json.JsonProperty("PolicyInterceptPer")]
         public float? PolicyInterceptPer{ get; set; }
 
 

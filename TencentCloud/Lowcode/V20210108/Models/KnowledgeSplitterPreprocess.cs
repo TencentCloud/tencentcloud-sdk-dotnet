@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeSplitterPreprocess : AbstractModel
+    public class KnowledgeSplitterPreprocess : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Lowcode.V20210108.Models
         /// false：不追加。
         /// true：将段落 Title 追加到切分后的段落。
         /// </summary>
-        [JsonProperty("AppendTitleToChunk")]
+        [Newtonsoft.Json.JsonProperty("AppendTitleToChunk")]
         public bool? AppendTitleToChunk{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Lowcode.V20210108.Models
         /// false：不追加。
         /// true：将全文的 keywords 追加到切分后的段落。
         /// </summary>
-        [JsonProperty("AppendKeywordsToChunk")]
+        [Newtonsoft.Json.JsonProperty("AppendKeywordsToChunk")]
         public bool? AppendKeywordsToChunk{ get; set; }
 
 

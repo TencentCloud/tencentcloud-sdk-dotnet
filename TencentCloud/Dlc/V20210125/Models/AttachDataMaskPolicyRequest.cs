@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachDataMaskPolicyRequest : AbstractModel
+    public class AttachDataMaskPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要绑定的数据脱敏策略权限对象集合
         /// </summary>
-        [JsonProperty("DataMaskStrategyPolicySet")]
+        [Newtonsoft.Json.JsonProperty("DataMaskStrategyPolicySet")]
         public DataMaskStrategyPolicy[] DataMaskStrategyPolicySet{ get; set; }
 
 

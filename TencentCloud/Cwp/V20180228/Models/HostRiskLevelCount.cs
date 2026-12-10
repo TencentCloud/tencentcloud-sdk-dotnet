@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostRiskLevelCount : AbstractModel
+    public class HostRiskLevelCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机ID
         /// </summary>
-        [JsonProperty("HostId")]
+        [Newtonsoft.Json.JsonProperty("HostId")]
         public string HostId{ get; set; }
 
         /// <summary>
         /// 主机名
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 严重个数
         /// </summary>
-        [JsonProperty("SeriousCount")]
+        [Newtonsoft.Json.JsonProperty("SeriousCount")]
         public long? SeriousCount{ get; set; }
 
         /// <summary>
         /// 高危个数
         /// </summary>
-        [JsonProperty("HighCount")]
+        [Newtonsoft.Json.JsonProperty("HighCount")]
         public long? HighCount{ get; set; }
 
         /// <summary>
         /// 中危个数
         /// </summary>
-        [JsonProperty("MediumCount")]
+        [Newtonsoft.Json.JsonProperty("MediumCount")]
         public long? MediumCount{ get; set; }
 
         /// <summary>
         /// 低危个数
         /// </summary>
-        [JsonProperty("LowCount")]
+        [Newtonsoft.Json.JsonProperty("LowCount")]
         public long? LowCount{ get; set; }
 
 

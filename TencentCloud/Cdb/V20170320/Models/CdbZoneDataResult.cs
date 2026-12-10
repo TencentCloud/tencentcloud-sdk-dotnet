@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdbZoneDataResult : AbstractModel
+    public class CdbZoneDataResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 售卖规格所有集合
         /// </summary>
-        [JsonProperty("Configs")]
+        [Newtonsoft.Json.JsonProperty("Configs")]
         public CdbSellConfig[] Configs{ get; set; }
 
         /// <summary>
         /// 售卖地域可用区集合
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public CdbRegionSellConf[] Regions{ get; set; }
 
 

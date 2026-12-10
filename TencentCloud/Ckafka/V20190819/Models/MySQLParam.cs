@@ -17,180 +17,178 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MySQLParam : AbstractModel
+    public class MySQLParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MySQL的数据库名称，"*"为全数据库
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// MySQL的数据表名称，"*"为所监听的所有数据库中的非系统表，可以","间隔，监听多个数据表，但数据表需要以"数据库名.数据表名"的格式进行填写，需要填入正则表达式时，格式为"数据库名\\.数据表名"
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// 该MySQL在连接管理内的Id
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// 复制存量信息(schema_only不复制, initial全量)，默认值initial
         /// </summary>
-        [JsonProperty("SnapshotMode")]
+        [Newtonsoft.Json.JsonProperty("SnapshotMode")]
         public string SnapshotMode{ get; set; }
 
         /// <summary>
         /// 存放MySQL的Ddl信息的Topic，为空则默认不存放
         /// </summary>
-        [JsonProperty("DdlTopic")]
+        [Newtonsoft.Json.JsonProperty("DdlTopic")]
         public string DdlTopic{ get; set; }
 
         /// <summary>
         /// "TABLE" 表示读取项为 table，"QUERY" 表示读取项为 query
         /// </summary>
-        [JsonProperty("DataSourceMonitorMode")]
+        [Newtonsoft.Json.JsonProperty("DataSourceMonitorMode")]
         public string DataSourceMonitorMode{ get; set; }
 
         /// <summary>
         /// 当 "DataMonitorMode"="TABLE" 时，传入需要读取的 Table；当 "DataMonitorMode"="QUERY" 时，传入需要读取的查询 sql 语句
         /// </summary>
-        [JsonProperty("DataSourceMonitorResource")]
+        [Newtonsoft.Json.JsonProperty("DataSourceMonitorResource")]
         public string DataSourceMonitorResource{ get; set; }
 
         /// <summary>
         /// "TIMESTAMP" 表示增量列为时间戳类型，"INCREMENT" 表示增量列为自增 id 类型
         /// </summary>
-        [JsonProperty("DataSourceIncrementMode")]
+        [Newtonsoft.Json.JsonProperty("DataSourceIncrementMode")]
         public string DataSourceIncrementMode{ get; set; }
 
         /// <summary>
         /// 传入需要监听的列名称
         /// </summary>
-        [JsonProperty("DataSourceIncrementColumn")]
+        [Newtonsoft.Json.JsonProperty("DataSourceIncrementColumn")]
         public string DataSourceIncrementColumn{ get; set; }
 
         /// <summary>
         /// "HEAD" 表示复制存量 + 增量数据，"TAIL" 表示只复制增量数据
         /// </summary>
-        [JsonProperty("DataSourceStartFrom")]
+        [Newtonsoft.Json.JsonProperty("DataSourceStartFrom")]
         public string DataSourceStartFrom{ get; set; }
 
         /// <summary>
         /// "INSERT" 表示使用 Insert 模式插入，"UPSERT" 表示使用 Upsert 模式插入
         /// </summary>
-        [JsonProperty("DataTargetInsertMode")]
+        [Newtonsoft.Json.JsonProperty("DataTargetInsertMode")]
         public string DataTargetInsertMode{ get; set; }
 
         /// <summary>
         /// 当 "DataInsertMode"="UPSERT" 时，传入当前 upsert 时依赖的主键
         /// </summary>
-        [JsonProperty("DataTargetPrimaryKeyField")]
+        [Newtonsoft.Json.JsonProperty("DataTargetPrimaryKeyField")]
         public string DataTargetPrimaryKeyField{ get; set; }
 
         /// <summary>
         /// 表与消息间的映射关系
         /// </summary>
-        [JsonProperty("DataTargetRecordMapping")]
+        [Newtonsoft.Json.JsonProperty("DataTargetRecordMapping")]
         public RecordMapping[] DataTargetRecordMapping{ get; set; }
 
         /// <summary>
         /// 事件路由到特定主题的正则表达式，默认为(.*)
         /// </summary>
-        [JsonProperty("TopicRegex")]
+        [Newtonsoft.Json.JsonProperty("TopicRegex")]
         public string TopicRegex{ get; set; }
 
         /// <summary>
         /// TopicRegex的引用组，指定$1、$2等
         /// </summary>
-        [JsonProperty("TopicReplacement")]
+        [Newtonsoft.Json.JsonProperty("TopicReplacement")]
         public string TopicReplacement{ get; set; }
 
         /// <summary>
         /// 格式：库1.表1:字段1,字段2;库2.表2:字段2，表之间;（分号）隔开，字段之间,（逗号）隔开。不指定的表默认取表的主键
         /// </summary>
-        [JsonProperty("KeyColumns")]
+        [Newtonsoft.Json.JsonProperty("KeyColumns")]
         public string KeyColumns{ get; set; }
 
         /// <summary>
         /// Mysql 是否抛弃解析失败的消息，默认为true
         /// </summary>
-        [JsonProperty("DropInvalidMessage")]
+        [Newtonsoft.Json.JsonProperty("DropInvalidMessage")]
         public bool? DropInvalidMessage{ get; set; }
 
         /// <summary>
         /// 当设置成员参数DropInvalidMessageToCls设置为true时,DropInvalidMessage参数失效
         /// </summary>
-        [JsonProperty("DropCls")]
+        [Newtonsoft.Json.JsonProperty("DropCls")]
         public DropCls DropCls{ get; set; }
 
         /// <summary>
         /// 输出格式，DEFAULT、CANAL_1、CANAL_2
         /// </summary>
-        [JsonProperty("OutputFormat")]
+        [Newtonsoft.Json.JsonProperty("OutputFormat")]
         public string OutputFormat{ get; set; }
 
         /// <summary>
         /// 当Table输入的是前缀时，该项值为true，否则为false
         /// </summary>
-        [JsonProperty("IsTablePrefix")]
+        [Newtonsoft.Json.JsonProperty("IsTablePrefix")]
         public bool? IsTablePrefix{ get; set; }
 
         /// <summary>
         /// 如果该值为all，则DDL数据以及DML数据也会写入到选中的topic；若该值为dml，则只有DML数据写入到选中的topic
         /// </summary>
-        [JsonProperty("IncludeContentChanges")]
+        [Newtonsoft.Json.JsonProperty("IncludeContentChanges")]
         public string IncludeContentChanges{ get; set; }
 
         /// <summary>
         /// 如果该值为true，且MySQL中"binlog_rows_query_log_events"配置项的值为"ON"，则流入到topic的数据包含原SQL语句；若该值为false，流入到topic的数据不包含原SQL语句
         /// </summary>
-        [JsonProperty("IncludeQuery")]
+        [Newtonsoft.Json.JsonProperty("IncludeQuery")]
         public bool? IncludeQuery{ get; set; }
 
         /// <summary>
         /// 如果该值为 true，则消息中会携带消息结构体对应的schema，如果该值为false则不会携带
         /// </summary>
-        [JsonProperty("RecordWithSchema")]
+        [Newtonsoft.Json.JsonProperty("RecordWithSchema")]
         public bool? RecordWithSchema{ get; set; }
 
         /// <summary>
         /// 存放信令表的数据库名称
         /// </summary>
-        [JsonProperty("SignalDatabase")]
+        [Newtonsoft.Json.JsonProperty("SignalDatabase")]
         public string SignalDatabase{ get; set; }
 
         /// <summary>
         /// 输入的table是否为正则表达式，如果该选项以及IsTablePrefix同时为true，该选项的判断优先级高于IsTablePrefix
         /// </summary>
-        [JsonProperty("IsTableRegular")]
+        [Newtonsoft.Json.JsonProperty("IsTableRegular")]
         public bool? IsTableRegular{ get; set; }
 
         /// <summary>
         /// 信号表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SignalTable")]
+        [Newtonsoft.Json.JsonProperty("SignalTable")]
         public string SignalTable{ get; set; }
 
         /// <summary>
         /// datetime 类型字段转换为时间戳的时区
         /// </summary>
-        [JsonProperty("DateTimeZone")]
+        [Newtonsoft.Json.JsonProperty("DateTimeZone")]
         public string DateTimeZone{ get; set; }
 
         /// <summary>
         /// 是否为自建集群
         /// </summary>
-        [JsonProperty("SelfBuilt")]
+        [Newtonsoft.Json.JsonProperty("SelfBuilt")]
         public bool? SelfBuilt{ get; set; }
 
 

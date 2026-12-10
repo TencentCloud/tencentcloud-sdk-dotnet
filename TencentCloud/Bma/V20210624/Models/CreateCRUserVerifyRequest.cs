@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCRUserVerifyRequest : AbstractModel
+    public class CreateCRUserVerifyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户真实姓名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 用户身份证号
         /// </summary>
-        [JsonProperty("UserID")]
+        [Newtonsoft.Json.JsonProperty("UserID")]
         public string UserID{ get; set; }
 
         /// <summary>
         /// 用户手机号码
         /// </summary>
-        [JsonProperty("UserPhone")]
+        [Newtonsoft.Json.JsonProperty("UserPhone")]
         public string UserPhone{ get; set; }
 
         /// <summary>
         /// 短信验证码，接口接入可以置空
         /// </summary>
-        [JsonProperty("VerificationCode")]
+        [Newtonsoft.Json.JsonProperty("VerificationCode")]
         public string VerificationCode{ get; set; }
 
         /// <summary>
         /// 字段已废弃，认证类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

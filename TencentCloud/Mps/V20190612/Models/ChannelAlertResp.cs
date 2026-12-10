@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelAlertResp : AbstractModel
+    public class ChannelAlertResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Program告警聚合信息。
         /// </summary>
-        [JsonProperty("ProgramAlertCounts")]
+        [Newtonsoft.Json.JsonProperty("ProgramAlertCounts")]
         public ProgramAlertCounts[] ProgramAlertCounts{ get; set; }
 
         /// <summary>
         /// Program告警明细信息。
         /// </summary>
-        [JsonProperty("ProgramAlertInfos")]
+        [Newtonsoft.Json.JsonProperty("ProgramAlertInfos")]
         public ProgramAlertInfos[] ProgramAlertInfos{ get; set; }
 
 

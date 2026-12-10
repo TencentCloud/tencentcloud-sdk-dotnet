@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionTargetInfo : AbstractModel
+    public class SessionTargetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>targetID</p>
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
         /// <p>targetType</p>
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// <p>target名称</p>
         /// </summary>
-        [JsonProperty("TargetName")]
+        [Newtonsoft.Json.JsonProperty("TargetName")]
         public string TargetName{ get; set; }
 
         /// <summary>
         /// <p>资源名称</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>最后活跃时间</p><p>参数格式：2026-11-05 14:30:00</p>
         /// </summary>
-        [JsonProperty("LastInteractionTime")]
+        [Newtonsoft.Json.JsonProperty("LastInteractionTime")]
         public string LastInteractionTime{ get; set; }
 
         /// <summary>
         /// <p>上下文</p>
         /// </summary>
-        [JsonProperty("SurfaceContext")]
+        [Newtonsoft.Json.JsonProperty("SurfaceContext")]
         public SurfaceContext SurfaceContext{ get; set; }
 
         /// <summary>
         /// <p>是否保存</p>
         /// </summary>
-        [JsonProperty("Saved")]
+        [Newtonsoft.Json.JsonProperty("Saved")]
         public bool? Saved{ get; set; }
 
         /// <summary>
         /// <p>保存时间</p>
         /// </summary>
-        [JsonProperty("SavedAt")]
+        [Newtonsoft.Json.JsonProperty("SavedAt")]
         public string SavedAt{ get; set; }
 
         /// <summary>
         /// <p>是否删除</p>
         /// </summary>
-        [JsonProperty("Deleted")]
+        [Newtonsoft.Json.JsonProperty("Deleted")]
         public bool? Deleted{ get; set; }
 
 

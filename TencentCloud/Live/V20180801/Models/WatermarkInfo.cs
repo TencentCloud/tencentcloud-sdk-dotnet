@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WatermarkInfo : AbstractModel
+    public class WatermarkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印 ID。
         /// </summary>
-        [JsonProperty("WatermarkId")]
+        [Newtonsoft.Json.JsonProperty("WatermarkId")]
         public long? WatermarkId{ get; set; }
 
         /// <summary>
         /// 水印图片 URL。
         /// </summary>
-        [JsonProperty("PictureUrl")]
+        [Newtonsoft.Json.JsonProperty("PictureUrl")]
         public string PictureUrl{ get; set; }
 
         /// <summary>
         /// 显示位置，X 轴偏移。
         /// </summary>
-        [JsonProperty("XPosition")]
+        [Newtonsoft.Json.JsonProperty("XPosition")]
         public long? XPosition{ get; set; }
 
         /// <summary>
         /// 显示位置，Y 轴偏移。
         /// </summary>
-        [JsonProperty("YPosition")]
+        [Newtonsoft.Json.JsonProperty("YPosition")]
         public long? YPosition{ get; set; }
 
         /// <summary>
         /// 水印名称。
         /// </summary>
-        [JsonProperty("WatermarkName")]
+        [Newtonsoft.Json.JsonProperty("WatermarkName")]
         public string WatermarkName{ get; set; }
 
         /// <summary>
         /// 当前状态。0：未使用，1:使用中。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 添加时间。
         /// 注：此字段为北京时间（UTC+8时区）。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 水印宽。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 水印高。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// 背景水印宽。
         /// </summary>
-        [JsonProperty("BackgroundWidth")]
+        [Newtonsoft.Json.JsonProperty("BackgroundWidth")]
         public long? BackgroundWidth{ get; set; }
 
         /// <summary>
         /// 背景水印高。
         /// </summary>
-        [JsonProperty("BackgroundHeight")]
+        [Newtonsoft.Json.JsonProperty("BackgroundHeight")]
         public long? BackgroundHeight{ get; set; }
 
 

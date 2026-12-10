@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateApmInstanceRequest : AbstractModel
+    public class TerminateApmInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务系统ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

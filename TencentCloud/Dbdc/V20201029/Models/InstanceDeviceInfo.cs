@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceDeviceInfo : AbstractModel
+    public class InstanceDeviceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 读写设备组
         /// </summary>
-        [JsonProperty("ReadWriteDevice")]
+        [Newtonsoft.Json.JsonProperty("ReadWriteDevice")]
         public DeviceInfo[] ReadWriteDevice{ get; set; }
 
         /// <summary>
         /// 只读设备组
         /// </summary>
-        [JsonProperty("ReadOnlyDevice")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyDevice")]
         public DeviceInfo[] ReadOnlyDevice{ get; set; }
 
         /// <summary>
         /// 空闲设备组
         /// </summary>
-        [JsonProperty("FreeDevice")]
+        [Newtonsoft.Json.JsonProperty("FreeDevice")]
         public DeviceInfo[] FreeDevice{ get; set; }
 
 

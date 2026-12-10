@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BinlogInfo : AbstractModel
+    public class BinlogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>binlog 日志备份文件名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>备份文件大小，单位：Byte</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// <p>文件存储时间，时间格式：2016-03-17 02:10:37</p>
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// <p>下载地址<br>说明：此下载地址和参数 InternetUrl 的下载地址一样。</p>
         /// </summary>
-        [JsonProperty("IntranetUrl")]
+        [Newtonsoft.Json.JsonProperty("IntranetUrl")]
         public string IntranetUrl{ get; set; }
 
         /// <summary>
         /// <p>下载地址<br>说明：此下载地址和参数 IntranetUrl 的下载地址一样。</p>
         /// </summary>
-        [JsonProperty("InternetUrl")]
+        [Newtonsoft.Json.JsonProperty("InternetUrl")]
         public string InternetUrl{ get; set; }
 
         /// <summary>
         /// <p>日志具体类型，可能的值有：binlog - 二进制日志</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>binlog 文件起始时间</p>
         /// </summary>
-        [JsonProperty("BinlogStartTime")]
+        [Newtonsoft.Json.JsonProperty("BinlogStartTime")]
         public string BinlogStartTime{ get; set; }
 
         /// <summary>
         /// <p>binlog 文件截止时间</p>
         /// </summary>
-        [JsonProperty("BinlogFinishTime")]
+        [Newtonsoft.Json.JsonProperty("BinlogFinishTime")]
         public string BinlogFinishTime{ get; set; }
 
         /// <summary>
         /// <p>本地binlog文件所在地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>备份任务状态。可能的值有 &quot;SUCCESS&quot;: 备份成功， &quot;FAILED&quot;: 备份失败， &quot;RUNNING&quot;: 备份进行中。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>binlog异地备份详细信息</p>
         /// </summary>
-        [JsonProperty("RemoteInfo")]
+        [Newtonsoft.Json.JsonProperty("RemoteInfo")]
         public RemoteBackupInfo[] RemoteInfo{ get; set; }
 
         /// <summary>
         /// <p>存储方式，0-常规存储，1-归档存储，2-标准存储，默认为0</p>
         /// </summary>
-        [JsonProperty("CosStorageType")]
+        [Newtonsoft.Json.JsonProperty("CosStorageType")]
         public long? CosStorageType{ get; set; }
 
         /// <summary>
         /// <p>实例 ID，格式如：cdb-c1nl9rpv。与云数据库控制台页面中显示的实例 ID 相同。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         [System.Obsolete]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>备份完成进度</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
 

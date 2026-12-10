@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SqlExplainResultV2 : AbstractModel
+    public class SqlExplainResultV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>EXPLAIN 列名顺序，与 Data 中每一行的字段一一对应。</p>
         /// </summary>
-        [JsonProperty("Names")]
+        [Newtonsoft.Json.JsonProperty("Names")]
         public string[] Names{ get; set; }
 
         /// <summary>
         /// <p>执行计划行列表。</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public SqlExplainRowV2[] Data{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVipUserInfoResponse : AbstractModel
+    public class DescribeVipUserInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否是会员。（0:不是会员 1:是会员）
         /// </summary>
-        [JsonProperty("IsVip")]
+        [Newtonsoft.Json.JsonProperty("IsVip")]
         public long? IsVip{ get; set; }
 
         /// <summary>
         /// 主播id
         /// </summary>
-        [JsonProperty("AnchorId")]
+        [Newtonsoft.Json.JsonProperty("AnchorId")]
         public string AnchorId{ get; set; }
 
         /// <summary>
         /// 房间id
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 会员过期时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 会员状态。（-1:未开通过；1:已开通，未过期；2:已开通，已过期）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

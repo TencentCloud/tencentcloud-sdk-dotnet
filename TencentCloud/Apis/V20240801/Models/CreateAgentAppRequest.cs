@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAgentAppRequest : AbstractModel
+    public class CreateAgentAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>认证类型</p>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// <p>OAuth2资源服务器ID</p>
         /// </summary>
-        [JsonProperty("OAuth2ResourceServerID")]
+        [Newtonsoft.Json.JsonProperty("OAuth2ResourceServerID")]
         public string OAuth2ResourceServerID{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>API认证列表</p>
         /// </summary>
-        [JsonProperty("ConnectorIDs")]
+        [Newtonsoft.Json.JsonProperty("ConnectorIDs")]
         public string[] ConnectorIDs{ get; set; }
 
 

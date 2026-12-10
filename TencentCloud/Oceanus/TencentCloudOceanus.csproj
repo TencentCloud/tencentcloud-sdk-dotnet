@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{BD8B9947-C847-3AEB-AD67-726BC5EFD4EE}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1537</VersionPrefix>
+    <VersionPrefix>3.0.1551</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -102,6 +102,7 @@
     <Compile Include="V20190422\Models\DeleteTableConfigResponse.cs" />
     <Compile Include="V20190422\Models\DeleteWorkSpaceRequest.cs" />
     <Compile Include="V20190422\Models\DeleteWorkSpaceResponse.cs" />
+    <Compile Include="V20190422\Models\DeletedTag.cs" />
     <Compile Include="V20190422\Models\DescribeClustersRequest.cs" />
     <Compile Include="V20190422\Models\DescribeClustersResponse.cs" />
     <Compile Include="V20190422\Models\DescribeFolderRequest.cs" />
@@ -157,6 +158,7 @@
     <Compile Include="V20190422\Models\JobGraphEdge.cs" />
     <Compile Include="V20190422\Models\JobGraphNode.cs" />
     <Compile Include="V20190422\Models\JobInstanceForSubmissionLog.cs" />
+    <Compile Include="V20190422\Models\JobRunningOrder.cs" />
     <Compile Include="V20190422\Models\JobRuntimeInfo.cs" />
     <Compile Include="V20190422\Models\JobV1.cs" />
     <Compile Include="V20190422\Models\LogContent.cs" />
@@ -176,6 +178,7 @@
     <Compile Include="V20190422\Models\ParseConnectorRequest.cs" />
     <Compile Include="V20190422\Models\ParseConnectorResponse.cs" />
     <Compile Include="V20190422\Models\Property.cs" />
+    <Compile Include="V20190422\Models\RecentInstance.cs" />
     <Compile Include="V20190422\Models\RefJobStatusCountItem.cs" />
     <Compile Include="V20190422\Models\RenewOceanusClusterRequest.cs" />
     <Compile Include="V20190422\Models\RenewOceanusClusterResponse.cs" />
@@ -195,6 +198,7 @@
     <Compile Include="V20190422\Models\RunJobsResponse.cs" />
     <Compile Include="V20190422\Models\RunSqlGatewayStatementRequest.cs" />
     <Compile Include="V20190422\Models\RunSqlGatewayStatementResponse.cs" />
+    <Compile Include="V20190422\Models\RuntimeVar.cs" />
     <Compile Include="V20190422\Models\Savepoint.cs" />
     <Compile Include="V20190422\Models\ScaleOceanusClusterRequest.cs" />
     <Compile Include="V20190422\Models\ScaleOceanusClusterResponse.cs" />

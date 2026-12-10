@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewDisksRequest : AbstractModel
+    public class RenewDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘ID列表。一个或多个待操作的云硬盘ID。可通过[DescribeDisks](https://cloud.tencent.com/document/product/1207/66093)接口返回值中的DiskId获取。每次请求续费数据盘数量总计上限为50。
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
         /// 续费云硬盘包年包月相关参数设置。
         /// </summary>
-        [JsonProperty("RenewDiskChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("RenewDiskChargePrepaid")]
         public RenewDiskChargePrepaid RenewDiskChargePrepaid{ get; set; }
 
         /// <summary>
         /// 是否自动使用代金券。默认不使用。
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public bool? AutoVoucher{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterCommonNamesRequest : AbstractModel
+    public class DescribeClusterCommonNamesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 子账户列表，不可超出最大值50
         /// </summary>
-        [JsonProperty("SubaccountUins")]
+        [Newtonsoft.Json.JsonProperty("SubaccountUins")]
         public string[] SubaccountUins{ get; set; }
 
         /// <summary>
         /// 角色ID列表，不可超出最大值50
         /// </summary>
-        [JsonProperty("RoleIds")]
+        [Newtonsoft.Json.JsonProperty("RoleIds")]
         public string[] RoleIds{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTDEMEventSearchSummaryResponse : AbstractModel
+    public class DescribeTDEMEventSearchSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>各分类窗口计数，Key 为分类 id</p>
         /// </summary>
-        [JsonProperty("CategoryCounts")]
+        [Newtonsoft.Json.JsonProperty("CategoryCounts")]
         public IntKeyValue[] CategoryCounts{ get; set; }
 
         /// <summary>
         /// <p>当前分类窗口条数</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// <p>访问用户（设备）</p>
         /// </summary>
-        [JsonProperty("Visitors")]
+        [Newtonsoft.Json.JsonProperty("Visitors")]
         public long? Visitors{ get; set; }
 
         /// <summary>
         /// <p>业务用户</p>
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public long? Users{ get; set; }
 
         /// <summary>
         /// <p>实际分桶秒数</p>
         /// </summary>
-        [JsonProperty("IntervalSec")]
+        [Newtonsoft.Json.JsonProperty("IntervalSec")]
         public long? IntervalSec{ get; set; }
 
         /// <summary>
         /// <p>分桶趋势</p>
         /// </summary>
-        [JsonProperty("Series")]
+        [Newtonsoft.Json.JsonProperty("Series")]
         public EventSearchSeriesPoint[] Series{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeRunDetail : AbstractModel
+    public class NodeRunDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点运行的ID
         /// </summary>
-        [JsonProperty("NodeRunId")]
+        [Newtonsoft.Json.JsonProperty("NodeRunId")]
         public string NodeRunId{ get; set; }
 
         /// <summary>
         /// 节点ID
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// 工作流运行实例的ID
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
@@ -70,103 +68,103 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 18: 批处理节点
         /// 19: 消息队列节点
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public ulong? NodeType{ get; set; }
 
         /// <summary>
         /// 运行状态。0: 初始状态；1: 运行中；2: 运行成功； 3: 运行失败； 4: 已取消
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public ulong? State{ get; set; }
 
         /// <summary>
         /// 错误码
         /// </summary>
-        [JsonProperty("FailCode")]
+        [Newtonsoft.Json.JsonProperty("FailCode")]
         public string FailCode{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("FailMessage")]
+        [Newtonsoft.Json.JsonProperty("FailMessage")]
         public string FailMessage{ get; set; }
 
         /// <summary>
         /// 消耗时间（毫秒）
         /// </summary>
-        [JsonProperty("CostMilliseconds")]
+        [Newtonsoft.Json.JsonProperty("CostMilliseconds")]
         public ulong? CostMilliseconds{ get; set; }
 
         /// <summary>
         /// 消耗的token总数
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public ulong? TotalTokens{ get; set; }
 
         /// <summary>
         /// 输入变量信息
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// 节点的输入的完整内容的链接。（当Input内容超过限制的时候此字段才有值）
         /// </summary>
-        [JsonProperty("InputRef")]
+        [Newtonsoft.Json.JsonProperty("InputRef")]
         public string InputRef{ get; set; }
 
         /// <summary>
         /// 输出变量信息
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// 节点的输出的完整内容的链接。（当Output内容超过限制的时候此字段才有值）
         /// </summary>
-        [JsonProperty("OutputRef")]
+        [Newtonsoft.Json.JsonProperty("OutputRef")]
         public string OutputRef{ get; set; }
 
         /// <summary>
         /// 原始输出信息。部分节点才有值，如工具节点、代码节点
         /// </summary>
-        [JsonProperty("TaskOutput")]
+        [Newtonsoft.Json.JsonProperty("TaskOutput")]
         public string TaskOutput{ get; set; }
 
         /// <summary>
         /// 任务的原始输出的完整内容的链接。（当TaskOutput内容超过限制的时候此字段才有值）
         /// </summary>
-        [JsonProperty("TaskOutputRef")]
+        [Newtonsoft.Json.JsonProperty("TaskOutputRef")]
         public string TaskOutputRef{ get; set; }
 
         /// <summary>
         /// 节点的日志
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public string Log{ get; set; }
 
         /// <summary>
         /// 节点的日志的完整内容的链接志（当Log内容超过限制的时候才有值）
         /// </summary>
-        [JsonProperty("LogRef")]
+        [Newtonsoft.Json.JsonProperty("LogRef")]
         public string LogRef{ get; set; }
 
         /// <summary>
         /// 开始时间戳（毫秒）
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间戳（毫秒）
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// LLM统计信息。
         /// </summary>
-        [JsonProperty("StatisticInfos")]
+        [Newtonsoft.Json.JsonProperty("StatisticInfos")]
         public StatisticInfo[] StatisticInfos{ get; set; }
 
 

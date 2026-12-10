@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TradePrice : AbstractModel
+    public class TradePrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预付费模式下资源总价，不包含优惠，单位:分
         /// </summary>
-        [JsonProperty("TotalPrice")]
+        [Newtonsoft.Json.JsonProperty("TotalPrice")]
         public long? TotalPrice{ get; set; }
 
         /// <summary>
         /// 总的折扣，100表示100%不打折
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public float? Discount{ get; set; }
 
         /// <summary>
         /// 预付费模式下的优惠后总价, 单位: 分,例如用户享有折扣 =TotalPrice × Discount
         /// </summary>
-        [JsonProperty("TotalPriceDiscount")]
+        [Newtonsoft.Json.JsonProperty("TotalPriceDiscount")]
         public long? TotalPriceDiscount{ get; set; }
 
         /// <summary>
         /// 后付费模式下的单位资源价格，不包含优惠，单位:分
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public long? UnitPrice{ get; set; }
 
         /// <summary>
         /// 优惠后后付费模式下的单位资源价格, 单位: 分,例如用户享有折扣=UnitPricet × Discount
         /// </summary>
-        [JsonProperty("UnitPriceDiscount")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscount")]
         public long? UnitPriceDiscount{ get; set; }
 
         /// <summary>
         /// 计费价格单位
         /// </summary>
-        [JsonProperty("ChargeUnit")]
+        [Newtonsoft.Json.JsonProperty("ChargeUnit")]
         public string ChargeUnit{ get; set; }
 
         /// <summary>
         /// 高精度下不包含优惠价格
         /// </summary>
-        [JsonProperty("UnitPriceHighPrecision")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceHighPrecision")]
         public string UnitPriceHighPrecision{ get; set; }
 
         /// <summary>
         /// 高精度下优惠后价格
         /// </summary>
-        [JsonProperty("UnitPriceDiscountHighPrecision")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscountHighPrecision")]
         public string UnitPriceDiscountHighPrecision{ get; set; }
 
         /// <summary>
         /// 货币单位
         /// </summary>
-        [JsonProperty("AmountUnit")]
+        [Newtonsoft.Json.JsonProperty("AmountUnit")]
         public string AmountUnit{ get; set; }
 
 

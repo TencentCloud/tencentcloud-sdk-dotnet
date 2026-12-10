@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Vm.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SegmentCosUrlList : AbstractModel
+    public class SegmentCosUrlList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全量图片片段的cos url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageAllUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageAllUrl")]
         public string ImageAllUrl{ get; set; }
 
         /// <summary>
         /// 全量音频片段的cos url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioAllUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioAllUrl")]
         public string AudioAllUrl{ get; set; }
 
         /// <summary>
         /// 违规图片片段的cos url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageBlockUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageBlockUrl")]
         public string ImageBlockUrl{ get; set; }
 
         /// <summary>
         /// 违规音频片段的cos url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioBlockUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioBlockUrl")]
         public string AudioBlockUrl{ get; set; }
 
         /// <summary>
         /// 全量音频识别文本的cos url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AsrUrl")]
+        [Newtonsoft.Json.JsonProperty("AsrUrl")]
         public string AsrUrl{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FilesDeletionsRequest : AbstractModel
+    public class FilesDeletionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件标识符。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
 

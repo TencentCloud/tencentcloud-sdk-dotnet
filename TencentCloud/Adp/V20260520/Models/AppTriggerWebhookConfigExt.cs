@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppTriggerWebhookConfigExt : AbstractModel
+    public class AppTriggerWebhookConfigExt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问外部平台的 OAuth 凭证 ID，不能为空。
         /// </summary>
-        [JsonProperty("CredentialId")]
+        [Newtonsoft.Json.JsonProperty("CredentialId")]
         public string CredentialId{ get; set; }
 
         /// <summary>
         /// <p>绑定凭证的只读摘要；创建和修改时忽略</p>
         /// </summary>
-        [JsonProperty("Credential")]
+        [Newtonsoft.Json.JsonProperty("Credential")]
         public AppTriggerWebhookCredential Credential{ get; set; }
 
         /// <summary>
         /// 工蜂配置，仅 WebhookProvider=1 时使用，与 TAPDConfig 互斥。
         /// </summary>
-        [JsonProperty("GongfengConfig")]
+        [Newtonsoft.Json.JsonProperty("GongfengConfig")]
         public AppTriggerGongfengWebhookConfig GongfengConfig{ get; set; }
 
         /// <summary>
         /// TAPD 配置，仅 WebhookProvider=2 时使用，与 GongfengConfig 互斥。
         /// </summary>
-        [JsonProperty("TAPDConfig")]
+        [Newtonsoft.Json.JsonProperty("TAPDConfig")]
         public AppTriggerTAPDWebhookConfig TAPDConfig{ get; set; }
 
 

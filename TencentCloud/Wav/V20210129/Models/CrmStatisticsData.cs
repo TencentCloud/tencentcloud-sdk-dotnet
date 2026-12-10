@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CrmStatisticsData : AbstractModel
+    public class CrmStatisticsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新增线索
         /// </summary>
-        [JsonProperty("LeadCnt")]
+        [Newtonsoft.Json.JsonProperty("LeadCnt")]
         public ulong? LeadCnt{ get; set; }
 
         /// <summary>
         /// 新增建档
         /// </summary>
-        [JsonProperty("BuildCnt")]
+        [Newtonsoft.Json.JsonProperty("BuildCnt")]
         public ulong? BuildCnt{ get; set; }
 
         /// <summary>
         /// 新增到店
         /// </summary>
-        [JsonProperty("InvitedCnt")]
+        [Newtonsoft.Json.JsonProperty("InvitedCnt")]
         public ulong? InvitedCnt{ get; set; }
 
         /// <summary>
         /// 新增下订
         /// </summary>
-        [JsonProperty("OrderedCnt")]
+        [Newtonsoft.Json.JsonProperty("OrderedCnt")]
         public ulong? OrderedCnt{ get; set; }
 
         /// <summary>
         /// 新增成交
         /// </summary>
-        [JsonProperty("DeliveredCnt")]
+        [Newtonsoft.Json.JsonProperty("DeliveredCnt")]
         public ulong? DeliveredCnt{ get; set; }
 
         /// <summary>
         /// 新增战败
         /// </summary>
-        [JsonProperty("DefeatCnt")]
+        [Newtonsoft.Json.JsonProperty("DefeatCnt")]
         public ulong? DefeatCnt{ get; set; }
 
         /// <summary>
         /// 新增好友
         /// </summary>
-        [JsonProperty("NewContactCnt")]
+        [Newtonsoft.Json.JsonProperty("NewContactCnt")]
         public ulong? NewContactCnt{ get; set; }
 
         /// <summary>
         /// 统计时间, 单位：天
         /// </summary>
-        [JsonProperty("StatisticalTime")]
+        [Newtonsoft.Json.JsonProperty("StatisticalTime")]
         public string StatisticalTime{ get; set; }
 
 

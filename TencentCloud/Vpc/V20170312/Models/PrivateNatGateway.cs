@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivateNatGateway : AbstractModel
+    public class PrivateNatGateway : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私网网关`ID`。
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// 私网网关名称。
         /// </summary>
-        [JsonProperty("NatGatewayName")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayName")]
         public string NatGatewayName{ get; set; }
 
         /// <summary>
         /// 私网网关关联`VPC`实例`ID`。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私网网关当前状态。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 私网网关跨域标志。
         /// </summary>
-        [JsonProperty("CrossDomain")]
+        [Newtonsoft.Json.JsonProperty("CrossDomain")]
         public bool? CrossDomain{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 标签键值对。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// 专线网关唯一`ID`
         /// </summary>
-        [JsonProperty("DirectConnectGatewayIds")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayIds")]
         public string[] DirectConnectGatewayIds{ get; set; }
 
         /// <summary>
         /// 私网网关类型。可选类型："DCG","VPC","CCN"，分别对应专线网关、私有网络、云联网。
         /// </summary>
-        [JsonProperty("NatType")]
+        [Newtonsoft.Json.JsonProperty("NatType")]
         public string NatType{ get; set; }
 
         /// <summary>
         /// 私网NAT跨域信息
         /// </summary>
-        [JsonProperty("CrossDomainInfo")]
+        [Newtonsoft.Json.JsonProperty("CrossDomainInfo")]
         public PrivateNatCrossDomainInfo CrossDomainInfo{ get; set; }
 
         /// <summary>
         /// 是否VPC型私网网关
         /// </summary>
-        [JsonProperty("VpcType")]
+        [Newtonsoft.Json.JsonProperty("VpcType")]
         public bool? VpcType{ get; set; }
 
         /// <summary>
         /// 跨域私网NAT关联的云联网ID	
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 私网NAT是否开启删除保护
         /// </summary>
-        [JsonProperty("DeletionProtectionEnabled")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtectionEnabled")]
         public bool? DeletionProtectionEnabled{ get; set; }
 
 

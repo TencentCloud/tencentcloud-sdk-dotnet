@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupTableContent : AbstractModel
+    public class BackupTableContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// 表
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// 表总字节数
         /// </summary>
-        [JsonProperty("TotalBytes")]
+        [Newtonsoft.Json.JsonProperty("TotalBytes")]
         public long? TotalBytes{ get; set; }
 
         /// <summary>
         /// 表单个副本的大小
         /// </summary>
-        [JsonProperty("SingleReplicaBytes")]
+        [Newtonsoft.Json.JsonProperty("SingleReplicaBytes")]
         public string SingleReplicaBytes{ get; set; }
 
         /// <summary>
         /// 备份状态
         /// </summary>
-        [JsonProperty("BackupStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupStatus")]
         public long? BackupStatus{ get; set; }
 
         /// <summary>
         /// 备份的错误信息
         /// </summary>
-        [JsonProperty("BackupErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("BackupErrorMsg")]
         public string BackupErrorMsg{ get; set; }
 
         /// <summary>
         /// 该库表是否绑定降冷策略
         /// </summary>
-        [JsonProperty("IsOpenCoolDown")]
+        [Newtonsoft.Json.JsonProperty("IsOpenCoolDown")]
         public bool? IsOpenCoolDown{ get; set; }
 
 

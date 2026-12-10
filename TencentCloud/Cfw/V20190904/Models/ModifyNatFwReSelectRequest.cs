@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNatFwReSelectRequest : AbstractModel
+    public class ModifyNatFwReSelectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模式 1：接入模式；0：新增模式</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// <p>防火墙实例id</p>
         /// </summary>
-        [JsonProperty("CfwInstance")]
+        [Newtonsoft.Json.JsonProperty("CfwInstance")]
         public string CfwInstance{ get; set; }
 
         /// <summary>
         /// <p>接入模式重新接入的nat网关列表，其中NatGwList和VpcList只能传递一个。</p>
         /// </summary>
-        [JsonProperty("NatGwList")]
+        [Newtonsoft.Json.JsonProperty("NatGwList")]
         public string[] NatGwList{ get; set; }
 
         /// <summary>
         /// <p>新增模式重新接入的vpc列表，其中NatGwList和NatgwList只能传递一个。</p>
         /// </summary>
-        [JsonProperty("VpcList")]
+        [Newtonsoft.Json.JsonProperty("VpcList")]
         public string[] VpcList{ get; set; }
 
         /// <summary>
         /// <p>指定防火墙使用网段信息</p>
         /// </summary>
-        [JsonProperty("FwCidrInfo")]
+        [Newtonsoft.Json.JsonProperty("FwCidrInfo")]
         public FwCidrInfo FwCidrInfo{ get; set; }
 
 

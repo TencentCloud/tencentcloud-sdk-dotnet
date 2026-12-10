@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Questionnaire : AbstractModel
+    public class Questionnaire : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>问卷的标题</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>问卷的问题列表</p>
         /// </summary>
-        [JsonProperty("Questions")]
+        [Newtonsoft.Json.JsonProperty("Questions")]
         public QuestionnaireQuestion[] Questions{ get; set; }
 
         /// <summary>
         /// <p>问卷的答案列表</p>
         /// </summary>
-        [JsonProperty("Answers")]
+        [Newtonsoft.Json.JsonProperty("Answers")]
         public QuestionnaireQuestionAnswer[] Answers{ get; set; }
 
 

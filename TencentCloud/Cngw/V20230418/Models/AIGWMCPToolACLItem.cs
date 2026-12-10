@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWMCPToolACLItem : AbstractModel
+    public class AIGWMCPToolACLItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>MCP工具ID</p>
         /// </summary>
-        [JsonProperty("ToolId")]
+        [Newtonsoft.Json.JsonProperty("ToolId")]
         public string ToolId{ get; set; }
 
         /// <summary>
         /// <p>MCP工具名称</p>
         /// </summary>
-        [JsonProperty("ToolName")]
+        [Newtonsoft.Json.JsonProperty("ToolName")]
         public string ToolName{ get; set; }
 
         /// <summary>
         /// <p>MCP工具鉴权类型</p><p>枚举值：</p><ul><li>None： 继承server鉴权类型</li><li>Allow： 白名单</li><li>Deny： 黑名单</li></ul>
         /// </summary>
-        [JsonProperty("ACLType")]
+        [Newtonsoft.Json.JsonProperty("ACLType")]
         public string ACLType{ get; set; }
 
         /// <summary>
         /// <p>关联的消费者ID列表</p>
         /// </summary>
-        [JsonProperty("ACLConsumers")]
+        [Newtonsoft.Json.JsonProperty("ACLConsumers")]
         public AIGWACLSubject[] ACLConsumers{ get; set; }
 
         /// <summary>
         /// <p>关联的消费者组ID列表</p>
         /// </summary>
-        [JsonProperty("ACLConsumerGroups")]
+        [Newtonsoft.Json.JsonProperty("ACLConsumerGroups")]
         public AIGWACLSubject[] ACLConsumerGroups{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BandwidthRange : AbstractModel
+    public class BandwidthRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// - PEAK_BANDWIDTH_POSTPAID_BY_DAY: 50
         /// - PRIMARY_TRAFFIC_POSTPAID_BY_HOUR: 50
         /// </summary>
-        [JsonProperty("BandwidthLowerLimit")]
+        [Newtonsoft.Json.JsonProperty("BandwidthLowerLimit")]
         public ulong? BandwidthLowerLimit{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// - PEAK_BANDWIDTH_POSTPAID_BY_DAY: 300
         /// - PRIMARY_TRAFFIC_POSTPAID_BY_HOUR: 2000
         /// </summary>
-        [JsonProperty("BandwidthUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("BandwidthUpperLimit")]
         public ulong? BandwidthUpperLimit{ get; set; }
 
 

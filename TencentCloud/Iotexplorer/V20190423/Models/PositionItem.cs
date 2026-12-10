@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PositionItem : AbstractModel
+    public class PositionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 位置点的时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 位置点的经度
         /// </summary>
-        [JsonProperty("Longitude")]
+        [Newtonsoft.Json.JsonProperty("Longitude")]
         public float? Longitude{ get; set; }
 
         /// <summary>
         /// 位置点的纬度
         /// </summary>
-        [JsonProperty("Latitude")]
+        [Newtonsoft.Json.JsonProperty("Latitude")]
         public float? Latitude{ get; set; }
 
         /// <summary>
         /// 位置点的定位类型
         /// </summary>
-        [JsonProperty("LocationType")]
+        [Newtonsoft.Json.JsonProperty("LocationType")]
         public string LocationType{ get; set; }
 
         /// <summary>
         /// 位置点的精度预估，单位为米
         /// </summary>
-        [JsonProperty("Accuracy")]
+        [Newtonsoft.Json.JsonProperty("Accuracy")]
         public float? Accuracy{ get; set; }
 
 

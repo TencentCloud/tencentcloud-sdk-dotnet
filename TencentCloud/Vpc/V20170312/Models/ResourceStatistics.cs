@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceStatistics : AbstractModel
+    public class ResourceStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vpc实例ID，例如：vpc-f1xjkw1b。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网实例ID，例如：subnet-bthucmmy。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 当前已使用的IP总数。
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public ulong? Ip{ get; set; }
 
         /// <summary>
         /// 资源统计信息。
         /// </summary>
-        [JsonProperty("ResourceStatisticsItemSet")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatisticsItemSet")]
         public ResourceStatisticsItem[] ResourceStatisticsItemSet{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVideoRedrawTaskRequest : AbstractModel
+    public class CreateVideoRedrawTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入待转绘视频url信息</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public VideoRedrawInput Input{ get; set; }
 
         /// <summary>
         /// <p>用户自定义cos信息</p>
         /// </summary>
-        [JsonProperty("CosInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInfo")]
         public VideoRedrawCosInfo CosInfo{ get; set; }
 
         /// <summary>
         /// <p>转绘任务参数</p>
         /// </summary>
-        [JsonProperty("TaskInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskInfo")]
         public VideoRedrawTaskInfo TaskInfo{ get; set; }
 
 

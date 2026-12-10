@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDomainsAnalyticsFileRequest : AbstractModel
+    public class CreateDomainsAnalyticsFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要查询解析量的域名数组。
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// 查询解析量的时间区间起点。如：2023-01-01。
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Dnspod.V20210323.Models
         /// DATE：按天统计
         /// HOUR：按小时统计
         /// </summary>
-        [JsonProperty("DNSFormat")]
+        [Newtonsoft.Json.JsonProperty("DNSFormat")]
         public string DNSFormat{ get; set; }
 
         /// <summary>
         /// 查询解析量的时间区间终点。如：2023-01-01。默认为当天。
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDatabaseACLRequest : AbstractModel
+    public class ModifyDatabaseACLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 集合名称
         /// </summary>
-        [JsonProperty("CollectionName")]
+        [Newtonsoft.Json.JsonProperty("CollectionName")]
         public string CollectionName{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// <li> ADMINWRITE：所有用户可读，仅管理员可写</li>
         /// <li> ADMINONLY：仅管理员可读写</li>
         /// </summary>
-        [JsonProperty("AclTag")]
+        [Newtonsoft.Json.JsonProperty("AclTag")]
         public string AclTag{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumeCustomMFATokenRequest : AbstractModel
+    public class ConsumeCustomMFATokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义多因子验证Token
         /// </summary>
-        [JsonProperty("MFAToken")]
+        [Newtonsoft.Json.JsonProperty("MFAToken")]
         public string MFAToken{ get; set; }
 
 

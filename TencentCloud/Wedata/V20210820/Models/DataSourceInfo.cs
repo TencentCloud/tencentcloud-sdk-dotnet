@@ -17,310 +17,308 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSourceInfo : AbstractModel
+    public class DataSourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 若数据源列表为绑定数据库，则为db名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 数据源描述信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 数据源ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// 数据源引擎的实例ID，如CDB实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public string Instance{ get; set; }
 
         /// <summary>
         /// 数据源名称，在相同SpaceName下，数据源名称不能为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 数据源引擎所属区域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 数据源类型:枚举值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 数据源所属的集群id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 应用ID AppId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 业务侧数据源的配置信息扩展
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizParams")]
+        [Newtonsoft.Json.JsonProperty("BizParams")]
         public string BizParams{ get; set; }
 
         /// <summary>
         /// 数据源类别：绑定引擎、绑定数据库
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 数据源展示名，为了可视化查看
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Display")]
+        [Newtonsoft.Json.JsonProperty("Display")]
         public string Display{ get; set; }
 
         /// <summary>
         /// 数据源责任人账号ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerAccount")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccount")]
         public string OwnerAccount{ get; set; }
 
         /// <summary>
         /// 数据源的配置信息，以JSON KV存储，根据每个数据源类型不同，而KV存储信息不同
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
         /// <summary>
         /// 数据源数据源的可见性，1为可见、0为不可见。默认为1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 数据源责任人账号名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 归属项目ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerProjectId")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectId")]
         public string OwnerProjectId{ get; set; }
 
         /// <summary>
         /// 归属项目Name
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerProjectName")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectName")]
         public string OwnerProjectName{ get; set; }
 
         /// <summary>
         /// 归属项目标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectIdent")]
         public string OwnerProjectIdent{ get; set; }
 
         /// <summary>
         /// 授权项目
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthorityProjectName")]
+        [Newtonsoft.Json.JsonProperty("AuthorityProjectName")]
         public string AuthorityProjectName{ get; set; }
 
         /// <summary>
         /// 授权用户
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthorityUserName")]
+        [Newtonsoft.Json.JsonProperty("AuthorityUserName")]
         public string AuthorityUserName{ get; set; }
 
         /// <summary>
         /// 是否有编辑权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Edit")]
+        [Newtonsoft.Json.JsonProperty("Edit")]
         public bool? Edit{ get; set; }
 
         /// <summary>
         /// 是否有授权权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Author")]
+        [Newtonsoft.Json.JsonProperty("Author")]
         public bool? Author{ get; set; }
 
         /// <summary>
         /// 是否有转交权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Deliver")]
+        [Newtonsoft.Json.JsonProperty("Deliver")]
         public bool? Deliver{ get; set; }
 
         /// <summary>
         /// 数据源状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataSourceStatus")]
+        [Newtonsoft.Json.JsonProperty("DataSourceStatus")]
         public string DataSourceStatus{ get; set; }
 
         /// <summary>
         /// 时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Params json字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamsString")]
+        [Newtonsoft.Json.JsonProperty("ParamsString")]
         public string ParamsString{ get; set; }
 
         /// <summary>
         /// BizParams json字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizParamsString")]
+        [Newtonsoft.Json.JsonProperty("BizParamsString")]
         public string BizParamsString{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public long? ModifiedTime{ get; set; }
 
         /// <summary>
         /// 数据源页面展示类型，与Type对应
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShowType")]
+        [Newtonsoft.Json.JsonProperty("ShowType")]
         public string ShowType{ get; set; }
 
         /// <summary>
         /// 当前数据源生产源Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public ulong? ProductId{ get; set; }
 
         /// <summary>
         /// 当前数据源开发源Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DevelopmentId")]
+        [Newtonsoft.Json.JsonProperty("DevelopmentId")]
         public ulong? DevelopmentId{ get; set; }
 
         /// <summary>
         /// 同params 内容为开发数据源的数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DevelopmentParams")]
+        [Newtonsoft.Json.JsonProperty("DevelopmentParams")]
         public string DevelopmentParams{ get; set; }
 
         /// <summary>
         /// 数据源连接状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConnectStatus")]
+        [Newtonsoft.Json.JsonProperty("ConnectStatus")]
         public DataSourceConnectStatus ConnectStatus{ get; set; }
 
         /// <summary>
         /// 数据源展示类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisplayType")]
+        [Newtonsoft.Json.JsonProperty("DisplayType")]
         public string DisplayType{ get; set; }
 
         /// <summary>
         /// 数据源环境
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
         /// 数据源唯一标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceUrn")]
+        [Newtonsoft.Json.JsonProperty("DatasourceUrn")]
         public string DatasourceUrn{ get; set; }
 
         /// <summary>
         /// 是否标准模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         ///  数据源环境信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataSourceEnvInfos")]
+        [Newtonsoft.Json.JsonProperty("DataSourceEnvInfos")]
         public DataSourceEnvInfo[] DataSourceEnvInfos{ get; set; }
 
         /// <summary>
         /// 禁止数据探查
         /// </summary>
-        [JsonProperty("ForbidProbe")]
+        [Newtonsoft.Json.JsonProperty("ForbidProbe")]
         public bool? ForbidProbe{ get; set; }
 
         /// <summary>
         /// 数据源类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceType")]
         public string DatasourceType{ get; set; }
 
         /// <summary>
         /// 是否开通tccatalog,默认没有开启
         /// </summary>
-        [JsonProperty("TcCatalogOpen")]
+        [Newtonsoft.Json.JsonProperty("TcCatalogOpen")]
         public bool? TcCatalogOpen{ get; set; }
 
 

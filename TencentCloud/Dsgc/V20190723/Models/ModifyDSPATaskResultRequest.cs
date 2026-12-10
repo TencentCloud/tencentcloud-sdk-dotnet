@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDSPATaskResultRequest : AbstractModel
+    public class ModifyDSPATaskResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 字段扫描结果ID
         /// </summary>
-        [JsonProperty("FieldResultId")]
+        [Newtonsoft.Json.JsonProperty("FieldResultId")]
         public long? FieldResultId{ get; set; }
 
         /// <summary>
         /// 合规组ID
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public long? ComplianceId{ get; set; }
 
         /// <summary>
         /// 是否设置为非敏感字段
         /// </summary>
-        [JsonProperty("IsSetNonSensitiveField")]
+        [Newtonsoft.Json.JsonProperty("IsSetNonSensitiveField")]
         public bool? IsSetNonSensitiveField{ get; set; }
 
         /// <summary>
         /// 调整后新的规则ID
         /// </summary>
-        [JsonProperty("DestRuleId")]
+        [Newtonsoft.Json.JsonProperty("DestRuleId")]
         public long? DestRuleId{ get; set; }
 
         /// <summary>
         /// 调整后新的分类ID
         /// </summary>
-        [JsonProperty("DestCategoryId")]
+        [Newtonsoft.Json.JsonProperty("DestCategoryId")]
         public long? DestCategoryId{ get; set; }
 
         /// <summary>
         /// 调整后新的分级ID
         /// </summary>
-        [JsonProperty("DestLevelId")]
+        [Newtonsoft.Json.JsonProperty("DestLevelId")]
         public long? DestLevelId{ get; set; }
 
         /// <summary>
         /// 调整前的规则ID
         /// </summary>
-        [JsonProperty("SrcRuleId")]
+        [Newtonsoft.Json.JsonProperty("SrcRuleId")]
         public long? SrcRuleId{ get; set; }
 
         /// <summary>
         /// 调整之前的分类id
         /// </summary>
-        [JsonProperty("SrcCategoryId")]
+        [Newtonsoft.Json.JsonProperty("SrcCategoryId")]
         public long? SrcCategoryId{ get; set; }
 
         /// <summary>
         /// 调整之前的分级id
         /// </summary>
-        [JsonProperty("SrcLevelId")]
+        [Newtonsoft.Json.JsonProperty("SrcLevelId")]
         public long? SrcLevelId{ get; set; }
 
         /// <summary>
         /// 识别方式
         /// 0-系统识别，1-人工打标
         /// </summary>
-        [JsonProperty("IdentifyType")]
+        [Newtonsoft.Json.JsonProperty("IdentifyType")]
         public long? IdentifyType{ get; set; }
 
 

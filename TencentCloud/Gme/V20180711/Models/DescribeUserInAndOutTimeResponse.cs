@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserInAndOutTimeResponse : AbstractModel
+    public class DescribeUserInAndOutTimeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户在房间得进出时间列表
         /// </summary>
-        [JsonProperty("InOutList")]
+        [Newtonsoft.Json.JsonProperty("InOutList")]
         public InOutTimeInfo[] InOutList{ get; set; }
 
         /// <summary>
         /// 用户在房间中总时长
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

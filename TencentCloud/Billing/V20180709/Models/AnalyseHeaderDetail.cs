@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalyseHeaderDetail : AbstractModel
+    public class AnalyseHeaderDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表头日期
         /// </summary>
-        [JsonProperty("HeadDetail")]
+        [Newtonsoft.Json.JsonProperty("HeadDetail")]
         public AnalyseHeaderTimeDetail[] HeadDetail{ get; set; }
 
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 总计
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
 

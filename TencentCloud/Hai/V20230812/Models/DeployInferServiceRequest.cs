@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployInferServiceRequest : AbstractModel
+    public class DeployInferServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务元数据信息，如服务名</p>
         /// </summary>
-        [JsonProperty("ServiceMetaData")]
+        [Newtonsoft.Json.JsonProperty("ServiceMetaData")]
         public ServiceMetaData ServiceMetaData{ get; set; }
 
         /// <summary>
         /// <p>资源相关信息</p>
         /// </summary>
-        [JsonProperty("ComputeInfo")]
+        [Newtonsoft.Json.JsonProperty("ComputeInfo")]
         public ComputeInfo ComputeInfo{ get; set; }
 
         /// <summary>
         /// <p>服务部署信息</p>
         /// </summary>
-        [JsonProperty("DeploymentConfigs")]
+        [Newtonsoft.Json.JsonProperty("DeploymentConfigs")]
         public DeploymentConfig[] DeploymentConfigs{ get; set; }
 
         /// <summary>
         /// <p>服务超参数配置</p>
         /// </summary>
-        [JsonProperty("HyperParam")]
+        [Newtonsoft.Json.JsonProperty("HyperParam")]
         public HyperParam HyperParam{ get; set; }
 
         /// <summary>
         /// <p>网络设置</p>
         /// </summary>
-        [JsonProperty("NetworkSetting")]
+        [Newtonsoft.Json.JsonProperty("NetworkSetting")]
         public NetworkSetting NetworkSetting{ get; set; }
 
         /// <summary>
         /// <p>安全类型</p><p>枚举值：</p><ul><li>STANDARD： 标准推理</li><li>CONFIDENTIAL： 可信推理</li></ul>
         /// </summary>
-        [JsonProperty("SecurityType")]
+        [Newtonsoft.Json.JsonProperty("SecurityType")]
         public string SecurityType{ get; set; }
 
         /// <summary>
         /// <p>包年包月参数(包月时必填)</p>
         /// </summary>
-        [JsonProperty("ServiceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("ServiceChargePrepaid")]
         public ServiceChargePrepaid ServiceChargePrepaid{ get; set; }
 
 

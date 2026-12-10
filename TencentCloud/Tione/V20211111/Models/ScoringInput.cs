@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScoringInput : AbstractModel
+    public class ScoringInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据集的一条输入
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// 该数据的推理结果
         /// </summary>
-        [JsonProperty("Responses")]
+        [Newtonsoft.Json.JsonProperty("Responses")]
         public string[] Responses{ get; set; }
 
 

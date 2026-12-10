@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIGWCustomGuardrailPolicyResult : AbstractModel
+    public class DescribeAIGWCustomGuardrailPolicyResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略 ID</p>
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// <p>策略名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>策略描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>策略期望启用状态；实际生效还需检查 EffectiveEnabled 和 SyncStatus。</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>当前控制面计算值：Enabled=true 且 SyncStatus=synced 时为 true。不代表一次真实业务请求已通过审核，也不替代 DP 同步/链路验证。</p>
         /// </summary>
-        [JsonProperty("EffectiveEnabled")]
+        [Newtonsoft.Json.JsonProperty("EffectiveEnabled")]
         public bool? EffectiveEnabled{ get; set; }
 
         /// <summary>
         /// <p>审核服务配置</p>
         /// </summary>
-        [JsonProperty("ServiceConfig")]
+        [Newtonsoft.Json.JsonProperty("ServiceConfig")]
         public CustomGuardrailServiceConfig ServiceConfig{ get; set; }
 
         /// <summary>
         /// <p>审核引擎鉴权的脱敏视图，仅返回鉴权类型、Header 名和密钥存在状态，不返回 ApiKey。</p>
         /// </summary>
-        [JsonProperty("AuthConfig")]
+        [Newtonsoft.Json.JsonProperty("AuthConfig")]
         public CustomGuardrailAuthConfig AuthConfig{ get; set; }
 
         /// <summary>
         /// <p>审核响应判定配置</p>
         /// </summary>
-        [JsonProperty("DecisionConfig")]
+        [Newtonsoft.Json.JsonProperty("DecisionConfig")]
         public CustomGuardrailDecisionConfig DecisionConfig{ get; set; }
 
         /// <summary>
         /// <p>处理行为配置</p>
         /// </summary>
-        [JsonProperty("BehaviorConfig")]
+        [Newtonsoft.Json.JsonProperty("BehaviorConfig")]
         public CustomGuardrailBehaviorConfig BehaviorConfig{ get; set; }
 
         /// <summary>
         /// <p>过滤与采样配置</p>
         /// </summary>
-        [JsonProperty("FilterConfig")]
+        [Newtonsoft.Json.JsonProperty("FilterConfig")]
         public CustomGuardrailFilterConfig FilterConfig{ get; set; }
 
         /// <summary>
         /// <p>生效范围</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public CustomGuardrailScope Scope{ get; set; }
 
         /// <summary>
         /// <p>业务资源到 Kong Route 的绑定及插件投影信息，一个业务资源可能对应多个 Route。</p>
         /// </summary>
-        [JsonProperty("Bindings")]
+        [Newtonsoft.Json.JsonProperty("Bindings")]
         public CustomGuardrailPolicyBinding[] Bindings{ get; set; }
 
         /// <summary>
         /// <p>同步状态：pending 待同步，synced 已完成本次配置同步，partial 部分失败，failed 失败。需结合 FailedResources/SyncError；synced 不等于已完成所有数据面实例的业务端到端验证。</p>
         /// </summary>
-        [JsonProperty("SyncStatus")]
+        [Newtonsoft.Json.JsonProperty("SyncStatus")]
         public string SyncStatus{ get; set; }
 
         /// <summary>
         /// <p>配置同步错误摘要，无错误时可能省略。</p>
         /// </summary>
-        [JsonProperty("SyncError")]
+        [Newtonsoft.Json.JsonProperty("SyncError")]
         public string SyncError{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>最后修改时间</p>
         /// </summary>
-        [JsonProperty("ModificationTime")]
+        [Newtonsoft.Json.JsonProperty("ModificationTime")]
         public string ModificationTime{ get; set; }
 
 

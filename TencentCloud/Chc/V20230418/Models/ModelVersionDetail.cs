@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelVersionDetail : AbstractModel
+    public class ModelVersionDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本号
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 0 代表在当前园区没评估过，1 代表完全满足IDC准入标准 2 代表存在托管风险 3 代表不满足IDC准入标准
         /// </summary>
-        [JsonProperty("CheckResult")]
+        [Newtonsoft.Json.JsonProperty("CheckResult")]
         public ulong? CheckResult{ get; set; }
 
         /// <summary>
         /// 型号各个配置项的详情
         /// </summary>
-        [JsonProperty("OptionSet")]
+        [Newtonsoft.Json.JsonProperty("OptionSet")]
         public TemplateOption[] OptionSet{ get; set; }
 
         /// <summary>
         /// 设备型号名称及版本
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
 

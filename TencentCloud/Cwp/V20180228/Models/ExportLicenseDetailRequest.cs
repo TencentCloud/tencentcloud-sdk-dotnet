@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportLicenseDetailRequest : AbstractModel
+    public class ExportLicenseDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li> LicenseType  授权类型, 0 专业版-按量计费, 1专业版-包年包月 , 2 旗舰版-包年包月</li>
         /// <li>ResourceId 资源ID</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// 是否导出全部授权详情
         /// </summary>
-        [JsonProperty("IsHistory")]
+        [Newtonsoft.Json.JsonProperty("IsHistory")]
         public bool? IsHistory{ get; set; }
 
         /// <summary>
         /// 标签筛选,平台标签能力,这里传入 标签键,标签值作为一个对象
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// 导出月份, 该参数仅在IsHistory 时可选.
         /// </summary>
-        [JsonProperty("ExportMonth")]
+        [Newtonsoft.Json.JsonProperty("ExportMonth")]
         public string ExportMonth{ get; set; }
 
 

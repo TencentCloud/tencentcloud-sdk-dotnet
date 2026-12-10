@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Thpc.V20220401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeActivity : AbstractModel
+    public class NodeActivity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点活动所在的实例ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NodeInstanceId")]
         public string NodeInstanceId{ get; set; }
 
         /// <summary>
         /// 节点活动状态。取值范围：<br><li>RUNNING：运行中</li><br><li>SUCCESSFUL：活动成功</li><br><li>FAILED：活动失败</li>	
         /// </summary>
-        [JsonProperty("NodeActivityStatus")]
+        [Newtonsoft.Json.JsonProperty("NodeActivityStatus")]
         public string NodeActivityStatus{ get; set; }
 
         /// <summary>
         /// 节点活动状态码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeActivityStatusCode")]
+        [Newtonsoft.Json.JsonProperty("NodeActivityStatusCode")]
         public string NodeActivityStatusCode{ get; set; }
 
         /// <summary>
         /// 节点活动状态原因。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeActivityStatusReason")]
+        [Newtonsoft.Json.JsonProperty("NodeActivityStatusReason")]
         public string NodeActivityStatusReason{ get; set; }
 
 

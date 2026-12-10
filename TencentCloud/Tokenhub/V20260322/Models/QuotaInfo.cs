@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuotaInfo : AbstractModel
+    public class QuotaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 限额包 ID。
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// 限额包状态。取值：1（正常）、3（已耗尽）、4（已销毁）。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 限额周期。取值：d（按日）、m（按月）、lifetime（总额度，不重置）。
         /// </summary>
-        [JsonProperty("CycleUnit")]
+        [Newtonsoft.Json.JsonProperty("CycleUnit")]
         public string CycleUnit{ get; set; }
 
         /// <summary>
         /// 维度当期限额总量（Token 数）。使用字符串避免大数精度丢失。
         /// </summary>
-        [JsonProperty("CycleCredits")]
+        [Newtonsoft.Json.JsonProperty("CycleCredits")]
         public string CycleCredits{ get; set; }
 
         /// <summary>
         /// 维度当期已使用量（Token 数）。使用字符串避免大数精度丢失。
         /// </summary>
-        [JsonProperty("CycleUsed")]
+        [Newtonsoft.Json.JsonProperty("CycleUsed")]
         public string CycleUsed{ get; set; }
 
         /// <summary>
         /// 限额生效起始时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 限额过期时间。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
 

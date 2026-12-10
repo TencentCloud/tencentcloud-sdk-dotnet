@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceSpecsRequest : AbstractModel
+    public class DescribeInstanceSpecsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据库类型，取值范围: </p><li> MYSQL </li>
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// <p>是否需要返回可用区信息</p>
         /// </summary>
-        [JsonProperty("IncludeZoneStocks")]
+        [Newtonsoft.Json.JsonProperty("IncludeZoneStocks")]
         public bool? IncludeZoneStocks{ get; set; }
 
         /// <summary>
         /// <p>实例机器类型</p>
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// <p>集群级别。例如 P0, P1。若未指定可用区，针对于不支持亲和性的可用区将降级查询非亲和性资源。</p>
         /// </summary>
-        [JsonProperty("ClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("ClusterLevel")]
         public string ClusterLevel{ get; set; }
 
         /// <summary>
         /// <p>可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

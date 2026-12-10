@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Drug : AbstractModel
+    public class Drug : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 医院药品id
         /// </summary>
-        [JsonProperty("DrugOrgId")]
+        [Newtonsoft.Json.JsonProperty("DrugOrgId")]
         public string DrugOrgId{ get; set; }
 
         /// <summary>
         /// 医院药品通用名
         /// </summary>
-        [JsonProperty("DrugName")]
+        [Newtonsoft.Json.JsonProperty("DrugName")]
         public string DrugName{ get; set; }
 
         /// <summary>
         /// 医院药品商品名
         /// </summary>
-        [JsonProperty("DrugCommodityName")]
+        [Newtonsoft.Json.JsonProperty("DrugCommodityName")]
         public string DrugCommodityName{ get; set; }
 
         /// <summary>
         /// 医院药品规格
         /// </summary>
-        [JsonProperty("Specifications")]
+        [Newtonsoft.Json.JsonProperty("Specifications")]
         public string Specifications{ get; set; }
 
         /// <summary>
         /// 医院药品批准文号
         /// </summary>
-        [JsonProperty("ApprovalNumber")]
+        [Newtonsoft.Json.JsonProperty("ApprovalNumber")]
         public string ApprovalNumber{ get; set; }
 
         /// <summary>
         /// 生产厂商
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// 剂型
         /// </summary>
-        [JsonProperty("DosageForm")]
+        [Newtonsoft.Json.JsonProperty("DosageForm")]
         public string DosageForm{ get; set; }
 
         /// <summary>
         /// 使用状态 0:启用 1:停用
         /// </summary>
-        [JsonProperty("Unuse")]
+        [Newtonsoft.Json.JsonProperty("Unuse")]
         public long? Unuse{ get; set; }
 
         /// <summary>
         /// 剂型编码
         /// </summary>
-        [JsonProperty("DosageFormCode")]
+        [Newtonsoft.Json.JsonProperty("DosageFormCode")]
         public string DosageFormCode{ get; set; }
 
         /// <summary>
         /// 抗菌药DDD值
         /// </summary>
-        [JsonProperty("DefinedDailyDose")]
+        [Newtonsoft.Json.JsonProperty("DefinedDailyDose")]
         public string DefinedDailyDose{ get; set; }
 
         /// <summary>
         /// 药品单价
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public string Amount{ get; set; }
 
         /// <summary>
         /// 国家医保编码
         /// </summary>
-        [JsonProperty("YbCode")]
+        [Newtonsoft.Json.JsonProperty("YbCode")]
         public string YbCode{ get; set; }
 
         /// <summary>
         /// 药品本位码
         /// </summary>
-        [JsonProperty("DrugBasicCode")]
+        [Newtonsoft.Json.JsonProperty("DrugBasicCode")]
         public string DrugBasicCode{ get; set; }
 
         /// <summary>
         /// 药品属性
         /// </summary>
-        [JsonProperty("PropertyInfo")]
+        [Newtonsoft.Json.JsonProperty("PropertyInfo")]
         public DurgPropertyInfo PropertyInfo{ get; set; }
 
 

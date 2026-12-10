@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRTMPPullSourceAddress : AbstractModel
+    public class DescribeRTMPPullSourceAddress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RTMP源站的TcUrl地址。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TcUrl")]
+        [Newtonsoft.Json.JsonProperty("TcUrl")]
         public string TcUrl{ get; set; }
 
         /// <summary>
         /// RTMP源站的StreamKey。
         /// RTMP源站地址拼接规则为：$TcUrl/$StreamKey。
         /// </summary>
-        [JsonProperty("StreamKey")]
+        [Newtonsoft.Json.JsonProperty("StreamKey")]
         public string StreamKey{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceRenewNodesRequest : AbstractModel
+    public class DescribeInstanceRenewNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例ID,实例ID形如: emr-xxxxxxxx
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

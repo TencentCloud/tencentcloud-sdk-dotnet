@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cii.V20201210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareMetricsData : AbstractModel
+    public class CompareMetricsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 短文准确率
         /// </summary>
-        [JsonProperty("ShortStructAccuracy")]
+        [Newtonsoft.Json.JsonProperty("ShortStructAccuracy")]
         public string ShortStructAccuracy{ get; set; }
 
         /// <summary>
         /// 短文召回率
         /// </summary>
-        [JsonProperty("ShortStructRecall")]
+        [Newtonsoft.Json.JsonProperty("ShortStructRecall")]
         public string ShortStructRecall{ get; set; }
 
         /// <summary>
         /// 长文结构化准确率
         /// </summary>
-        [JsonProperty("LongStructAccuracy")]
+        [Newtonsoft.Json.JsonProperty("LongStructAccuracy")]
         public string LongStructAccuracy{ get; set; }
 
         /// <summary>
         /// 长文结构化召回率
         /// </summary>
-        [JsonProperty("LongStructRecall")]
+        [Newtonsoft.Json.JsonProperty("LongStructRecall")]
         public string LongStructRecall{ get; set; }
 
         /// <summary>
         /// 长文提取准确率
         /// </summary>
-        [JsonProperty("LongContentAccuracy")]
+        [Newtonsoft.Json.JsonProperty("LongContentAccuracy")]
         public string LongContentAccuracy{ get; set; }
 
         /// <summary>
         /// 长文提取召回率
         /// </summary>
-        [JsonProperty("LongContentRecall")]
+        [Newtonsoft.Json.JsonProperty("LongContentRecall")]
         public string LongContentRecall{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskTemplatesRequest : AbstractModel
+    public class DescribeTaskTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务模板ID列表，与Filters参数不能同时指定。模版ID最大限制100.
         /// </summary>
-        [JsonProperty("TaskTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateIds")]
         public string[] TaskTemplateIds{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Batch.V20170312.Models
         /// <li> tag:tag-key - String - 是否必填：否 -（过滤条件）按照标签键值对进行过滤。 tag-key使用具体的标签键进行替换。</li>
         /// 与TaskTemplateIds参数不能同时指定。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量; 可选范围[1-100]；默认值为20。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

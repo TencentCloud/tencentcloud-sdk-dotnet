@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmTemplateRequest : AbstractModel
+    public class DescribeAlarmTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 搜索字段
         /// </summary>
-        [JsonProperty("TemplateNameRegexp")]
+        [Newtonsoft.Json.JsonProperty("TemplateNameRegexp")]
         public string TemplateNameRegexp{ get; set; }
 
         /// <summary>
         /// 返回限制长度，最大值: 50，默认值: 50
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏置，最大值: 无限制，默认值: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 服务产品类型，支持值："mysql" - 云数据库 MySQL；"cynosdb" - 云数据库 TDSQL-C for MySQL
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

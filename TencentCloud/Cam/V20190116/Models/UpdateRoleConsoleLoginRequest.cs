@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRoleConsoleLoginRequest : AbstractModel
+    public class UpdateRoleConsoleLoginRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否可登录，可登录：1，不可登录：0
         /// </summary>
-        [JsonProperty("ConsoleLogin")]
+        [Newtonsoft.Json.JsonProperty("ConsoleLogin")]
         public long? ConsoleLogin{ get; set; }
 
         /// <summary>
         /// 角色ID，入参 RoleId 与 RoleName 二选一
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public long? RoleId{ get; set; }
 
         /// <summary>
         /// 角色名，入参 RoleId 与 RoleName 二选一
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
 

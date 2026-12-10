@@ -17,42 +17,46 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplicationRule : AbstractModel
+    public class ReplicationRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 同步规则名称
+        /// <p>同步规则名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 目标命名空间
+        /// <p>目标命名空间</p>
         /// </summary>
-        [JsonProperty("DestNamespace")]
+        [Newtonsoft.Json.JsonProperty("DestNamespace")]
         public string DestNamespace{ get; set; }
 
         /// <summary>
-        /// 是否覆盖
+        /// <p>是否覆盖</p>
         /// </summary>
-        [JsonProperty("Override")]
+        [Newtonsoft.Json.JsonProperty("Override")]
         public bool? Override{ get; set; }
 
         /// <summary>
-        /// 同步过滤条件
+        /// <p>同步过滤条件</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ReplicationFilter[] Filters{ get; set; }
 
         /// <summary>
-        /// 是否同步删除事件
+        /// <p>是否同步删除事件</p>
         /// </summary>
-        [JsonProperty("Deletion")]
+        [Newtonsoft.Json.JsonProperty("Deletion")]
         public bool? Deletion{ get; set; }
+
+        /// <summary>
+        /// <p>是否开启配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Enabled")]
+        public bool? Enabled{ get; set; }
 
 
         /// <summary>
@@ -65,6 +69,7 @@ namespace TencentCloud.Tcr.V20190924.Models
             this.SetParamSimple(map, prefix + "Override", this.Override);
             this.SetParamArrayObj(map, prefix + "Filters.", this.Filters);
             this.SetParamSimple(map, prefix + "Deletion", this.Deletion);
+            this.SetParamSimple(map, prefix + "Enabled", this.Enabled);
         }
     }
 }

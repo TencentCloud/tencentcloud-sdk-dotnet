@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDLPFileDetectionTaskData : AbstractModel
+    public class CreateDLPFileDetectionTaskData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 提交任务生成的id，也即requestID。用于后续查询
         /// </summary>
-        [JsonProperty("DLPFileDetectionTaskID")]
+        [Newtonsoft.Json.JsonProperty("DLPFileDetectionTaskID")]
         public string DLPFileDetectionTaskID{ get; set; }
 
 

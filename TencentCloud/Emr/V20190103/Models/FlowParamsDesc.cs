@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowParamsDesc : AbstractModel
+    public class FlowParamsDesc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数key
         /// </summary>
-        [JsonProperty("PKey")]
+        [Newtonsoft.Json.JsonProperty("PKey")]
         public string PKey{ get; set; }
 
         /// <summary>
         /// 参数value
         /// </summary>
-        [JsonProperty("PValue")]
+        [Newtonsoft.Json.JsonProperty("PValue")]
         public string PValue{ get; set; }
 
 

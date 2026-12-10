@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulDetailRequest : AbstractModel
+    public class DescribeVulDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞唯一标识符
         /// </summary>
-        [JsonProperty("UniqId")]
+        [Newtonsoft.Json.JsonProperty("UniqId")]
         public string UniqId{ get; set; }
 
         /// <summary>
         /// 查看详情来源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
 

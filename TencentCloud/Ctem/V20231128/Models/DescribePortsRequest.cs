@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePortsRequest : AbstractModel
+    public class DescribePortsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业ID列表，可多选
         /// </summary>
-        [JsonProperty("CustomerIdList")]
+        [Newtonsoft.Json.JsonProperty("CustomerIdList")]
         public long?[] CustomerIdList{ get; set; }
 
         /// <summary>
         /// 是否聚合数据
         /// </summary>
-        [JsonProperty("IsAggregation")]
+        [Newtonsoft.Json.JsonProperty("IsAggregation")]
         public bool? IsAggregation{ get; set; }
 
         /// <summary>
         /// 是否新增数据
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public bool? IsNew{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public long? CustomerId{ get; set; }
 
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 子公司ID列表
         /// </summary>
-        [JsonProperty("EnterpriseUidList")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseUidList")]
         public string[] EnterpriseUidList{ get; set; }
 
         /// <summary>
         /// 数据输出格式：json、file，默认不填为json
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// 创建时间-开始
         /// </summary>
-        [JsonProperty("CreateAtStart")]
+        [Newtonsoft.Json.JsonProperty("CreateAtStart")]
         public string CreateAtStart{ get; set; }
 
         /// <summary>
         /// 创建时间-结束
         /// </summary>
-        [JsonProperty("CreateAtEnd")]
+        [Newtonsoft.Json.JsonProperty("CreateAtEnd")]
         public string CreateAtEnd{ get; set; }
 
         /// <summary>
         /// 更新时间-开始
         /// </summary>
-        [JsonProperty("UpdateAtStart")]
+        [Newtonsoft.Json.JsonProperty("UpdateAtStart")]
         public string UpdateAtStart{ get; set; }
 
         /// <summary>
         /// 更新时间-结束
         /// </summary>
-        [JsonProperty("UpdateAtEnd")]
+        [Newtonsoft.Json.JsonProperty("UpdateAtEnd")]
         public string UpdateAtEnd{ get; set; }
 
         /// <summary>
         /// 查询数组
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 是否显示被忽略的数据
         /// </summary>
-        [JsonProperty("Ignored")]
+        [Newtonsoft.Json.JsonProperty("Ignored")]
         public bool? Ignored{ get; set; }
 
 

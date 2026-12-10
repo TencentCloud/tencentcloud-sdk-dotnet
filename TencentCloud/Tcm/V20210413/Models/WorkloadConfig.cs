@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkloadConfig : AbstractModel
+    public class WorkloadConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作副本数
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
         /// <summary>
         /// 资源配置
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public ResourceRequirements Resources{ get; set; }
 
         /// <summary>
         /// HPA策略
         /// </summary>
-        [JsonProperty("HorizontalPodAutoscaler")]
+        [Newtonsoft.Json.JsonProperty("HorizontalPodAutoscaler")]
         public HorizontalPodAutoscalerSpec HorizontalPodAutoscaler{ get; set; }
 
         /// <summary>
         /// 部署到指定节点
         /// </summary>
-        [JsonProperty("SelectedNodeList")]
+        [Newtonsoft.Json.JsonProperty("SelectedNodeList")]
         public string[] SelectedNodeList{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Tcm.V20210413.Models
         /// IN_SHARED_NODE_POOL：共享节电池
         /// IN_EXCLUSIVE_NODE_POOL：独占节点池
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
 

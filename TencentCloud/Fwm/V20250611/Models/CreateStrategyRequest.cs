@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStrategyRequest : AbstractModel
+    public class CreateStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品类型</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>下发账号</p>
         /// </summary>
-        [JsonProperty("ReceiveAccount")]
+        [Newtonsoft.Json.JsonProperty("ReceiveAccount")]
         public string[] ReceiveAccount{ get; set; }
 
         /// <summary>
         /// <p>前区规则组</p>
         /// </summary>
-        [JsonProperty("PreStrategy")]
+        [Newtonsoft.Json.JsonProperty("PreStrategy")]
         public StrategyReq[] PreStrategy{ get; set; }
 
         /// <summary>
         /// <p>后区规则组</p>
         /// </summary>
-        [JsonProperty("PostStrategy")]
+        [Newtonsoft.Json.JsonProperty("PostStrategy")]
         public StrategyReq[] PostStrategy{ get; set; }
 
         /// <summary>
         /// <p>下发账号组</p>
         /// </summary>
-        [JsonProperty("ReceiveGroup")]
+        [Newtonsoft.Json.JsonProperty("ReceiveGroup")]
         public string[] ReceiveGroup{ get; set; }
 
 

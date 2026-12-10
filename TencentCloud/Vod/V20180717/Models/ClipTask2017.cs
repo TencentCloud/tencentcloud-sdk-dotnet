@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClipTask2017 : AbstractModel
+    public class ClipTask2017 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频剪辑任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 视频剪辑任务源文件 ID。
         /// </summary>
-        [JsonProperty("SrcFileId")]
+        [Newtonsoft.Json.JsonProperty("SrcFileId")]
         public string SrcFileId{ get; set; }
 
         /// <summary>
         /// 视频剪辑输出的文件信息。
         /// </summary>
-        [JsonProperty("FileInfo")]
+        [Newtonsoft.Json.JsonProperty("FileInfo")]
         public ClipFileInfo2017 FileInfo{ get; set; }
 
 

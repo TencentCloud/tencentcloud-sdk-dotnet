@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MQTTMessageItem : AbstractModel
+    public class MQTTMessageItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息ID
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// 消息tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
         /// <summary>
         /// 消息key
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public string Keys{ get; set; }
 
         /// <summary>
         /// 客户端地址	
         /// </summary>
-        [JsonProperty("ProducerAddr")]
+        [Newtonsoft.Json.JsonProperty("ProducerAddr")]
         public string ProducerAddr{ get; set; }
 
         /// <summary>
         /// 消息发送时间，格式 日期时间：YYYY-MM-DD hh:mm:ss
         /// </summary>
-        [JsonProperty("ProduceTime")]
+        [Newtonsoft.Json.JsonProperty("ProduceTime")]
         public string ProduceTime{ get; set; }
 
         /// <summary>
         /// 死信重发次数	
         /// </summary>
-        [JsonProperty("DeadLetterResendTimes")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterResendTimes")]
         [System.Obsolete]
         public long? DeadLetterResendTimes{ get; set; }
 
         /// <summary>
         /// 死信重发成功次数
         /// </summary>
-        [JsonProperty("DeadLetterResendSuccessTimes")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterResendSuccessTimes")]
         [System.Obsolete]
         public long? DeadLetterResendSuccessTimes{ get; set; }
 
         /// <summary>
         /// 子topic
         /// </summary>
-        [JsonProperty("SubTopic")]
+        [Newtonsoft.Json.JsonProperty("SubTopic")]
         [System.Obsolete]
         public string SubTopic{ get; set; }
 
@@ -81,7 +79,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// 1：至少一次
         /// 2：精确一次
         /// </summary>
-        [JsonProperty("Qos")]
+        [Newtonsoft.Json.JsonProperty("Qos")]
         public string Qos{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RerunTriggerWorkflowRunAsyncRequest : AbstractModel
+    public class RerunTriggerWorkflowRunAsyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 工作流ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 工作流运行ID
         /// </summary>
-        [JsonProperty("WorkflowExecutionId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowExecutionId")]
         public string WorkflowExecutionId{ get; set; }
 
         /// <summary>
         /// 运行方式：普通运行默认所有参数：1，高级运行可选任务范围和运行参数：2
         /// </summary>
-        [JsonProperty("ExecuteType")]
+        [Newtonsoft.Json.JsonProperty("ExecuteType")]
         public string ExecuteType{ get; set; }
 
         /// <summary>
         /// 运行类型为高级运行时填写的自定义运行参数
         /// </summary>
-        [JsonProperty("AdvancedParams")]
+        [Newtonsoft.Json.JsonProperty("AdvancedParams")]
         public SchedulingParameter[] AdvancedParams{ get; set; }
 
         /// <summary>
         /// 高级运行模式下本次需要运行指定的任务ID集合
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// 指定调度资源组,为空时默认使用配置的原调度资源组
         /// </summary>
-        [JsonProperty("SchedulingResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("SchedulingResourceGroup")]
         public string SchedulingResourceGroup{ get; set; }
 
         /// <summary>
         /// 指定集成资源组,为空时默认使用配置的原集成资源组
         /// </summary>
-        [JsonProperty("IntegrationResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroup")]
         public string IntegrationResourceGroup{ get; set; }
 
 

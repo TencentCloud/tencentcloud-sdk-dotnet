@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComputeNodeMetrics : AbstractModel
+    public class ComputeNodeMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 已经完成提交的计算节点数量
         /// </summary>
-        [JsonProperty("SubmittedCount")]
+        [Newtonsoft.Json.JsonProperty("SubmittedCount")]
         public ulong? SubmittedCount{ get; set; }
 
         /// <summary>
         /// 创建中的计算节点数量
         /// </summary>
-        [JsonProperty("CreatingCount")]
+        [Newtonsoft.Json.JsonProperty("CreatingCount")]
         public ulong? CreatingCount{ get; set; }
 
         /// <summary>
         /// 创建失败的计算节点数量
         /// </summary>
-        [JsonProperty("CreationFailedCount")]
+        [Newtonsoft.Json.JsonProperty("CreationFailedCount")]
         public ulong? CreationFailedCount{ get; set; }
 
         /// <summary>
         /// 完成创建的计算节点数量
         /// </summary>
-        [JsonProperty("CreatedCount")]
+        [Newtonsoft.Json.JsonProperty("CreatedCount")]
         public ulong? CreatedCount{ get; set; }
 
         /// <summary>
         /// 运行中的计算节点数量
         /// </summary>
-        [JsonProperty("RunningCount")]
+        [Newtonsoft.Json.JsonProperty("RunningCount")]
         public ulong? RunningCount{ get; set; }
 
         /// <summary>
         /// 销毁中的计算节点数量
         /// </summary>
-        [JsonProperty("DeletingCount")]
+        [Newtonsoft.Json.JsonProperty("DeletingCount")]
         public ulong? DeletingCount{ get; set; }
 
         /// <summary>
         /// 异常的计算节点数量
         /// </summary>
-        [JsonProperty("AbnormalCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalCount")]
         public ulong? AbnormalCount{ get; set; }
 
 

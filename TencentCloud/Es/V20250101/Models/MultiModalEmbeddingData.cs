@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiModalEmbeddingData : AbstractModel
+    public class MultiModalEmbeddingData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本特征向量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextEmbeddings")]
+        [Newtonsoft.Json.JsonProperty("TextEmbeddings")]
         public EmbeddingData[] TextEmbeddings{ get; set; }
 
         /// <summary>
         /// 图片特征向量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageEmbeddings")]
+        [Newtonsoft.Json.JsonProperty("ImageEmbeddings")]
         public EmbeddingData[] ImageEmbeddings{ get; set; }
 
 

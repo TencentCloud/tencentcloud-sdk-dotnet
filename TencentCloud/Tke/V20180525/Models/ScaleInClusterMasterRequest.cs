@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleInClusterMasterRequest : AbstractModel
+    public class ScaleInClusterMasterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群实例ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// master缩容选项
         /// </summary>
-        [JsonProperty("ScaleInMasters")]
+        [Newtonsoft.Json.JsonProperty("ScaleInMasters")]
         public ScaleInMaster[] ScaleInMasters{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntentionActionResult : AbstractModel
+    public class IntentionActionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 意愿核身结果详细数据，与每段点头确认过程一一对应
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public IntentionActionResultDetail[] Details{ get; set; }
 
 

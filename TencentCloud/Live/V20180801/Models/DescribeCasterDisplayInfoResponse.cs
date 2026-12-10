@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCasterDisplayInfoResponse : AbstractModel
+    public class DescribeCasterDisplayInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2：有预监，无主监 
         /// 3：有预监，有主监
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 预监使用的展示参数。
         /// </summary>
-        [JsonProperty("PvwDisplayInfo")]
+        [Newtonsoft.Json.JsonProperty("PvwDisplayInfo")]
         public CasterDisplayInfo PvwDisplayInfo{ get; set; }
 
         /// <summary>
         /// 主监使用的展示参数。
         /// </summary>
-        [JsonProperty("PgmDisplayInfo")]
+        [Newtonsoft.Json.JsonProperty("PgmDisplayInfo")]
         public CasterDisplayInfo PgmDisplayInfo{ get; set; }
 
         /// <summary>
         /// 启动直播的时间，值为unix时间戳。
         /// </summary>
-        [JsonProperty("StartLiveTime")]
+        [Newtonsoft.Json.JsonProperty("StartLiveTime")]
         public ulong? StartLiveTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

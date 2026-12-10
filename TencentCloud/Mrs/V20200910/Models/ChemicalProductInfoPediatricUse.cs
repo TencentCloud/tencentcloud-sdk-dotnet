@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChemicalProductInfoPediatricUse : AbstractModel
+    public class ChemicalProductInfoPediatricUse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

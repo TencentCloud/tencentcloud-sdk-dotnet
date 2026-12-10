@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineCustomItemConf : AbstractModel
+    public class BaselineCustomItemConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内置检测项规则 ID，与 CustomItemID 二选一传入。</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public ulong? RuleID{ get; set; }
 
         /// <summary>
         /// <p>用户自定义的判定值列表，需符合检测项 WebEditParam 定义的取值约束。</p>
         /// </summary>
-        [JsonProperty("CustomValueList")]
+        [Newtonsoft.Json.JsonProperty("CustomValueList")]
         public string[] CustomValueList{ get; set; }
 
         /// <summary>
         /// <p>已存在的自定义配置 ID；新增时可不传，编辑时回填。</p>
         /// </summary>
-        [JsonProperty("CustomItemID")]
+        [Newtonsoft.Json.JsonProperty("CustomItemID")]
         public ulong? CustomItemID{ get; set; }
 
 

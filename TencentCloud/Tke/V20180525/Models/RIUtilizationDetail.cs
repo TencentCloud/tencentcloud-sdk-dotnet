@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RIUtilizationDetail : AbstractModel
+    public class RIUtilizationDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预留券ID
         /// </summary>
-        [JsonProperty("ReservedInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ReservedInstanceId")]
         public string ReservedInstanceId{ get; set; }
 
         /// <summary>
         /// Pod唯一ID
         /// </summary>
-        [JsonProperty("EksId")]
+        [Newtonsoft.Json.JsonProperty("EksId")]
         public string EksId{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Pod的名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Pod的命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 工作负载类型，如 deployment、statefulset和pod等。
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// 工作负载名称
         /// </summary>
-        [JsonProperty("KindName")]
+        [Newtonsoft.Json.JsonProperty("KindName")]
         public string KindName{ get; set; }
 
         /// <summary>
         /// Pod的uid
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public string Uid{ get; set; }
 
         /// <summary>
         /// 用量开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 用量结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 抵扣资源所属产品
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

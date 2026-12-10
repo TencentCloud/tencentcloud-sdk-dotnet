@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSEraseArea : AbstractModel
+    public class MPSEraseArea : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>区域左上角X坐标。 如当Unit取1即使用百分比单位时，0.05表示区域左上角离整个画面左上角的横向距离为画面宽度的5%。</p>
         /// </summary>
-        [JsonProperty("LeftTopX")]
+        [Newtonsoft.Json.JsonProperty("LeftTopX")]
         public float? LeftTopX{ get; set; }
 
         /// <summary>
         /// <p>区域左上角Y坐标。 如当Unit取1即使用百分比单位时，0.1表示区域左上角离整个画面左上角的纵向距离为画面高度的10%。</p>
         /// </summary>
-        [JsonProperty("LeftTopY")]
+        [Newtonsoft.Json.JsonProperty("LeftTopY")]
         public float? LeftTopY{ get; set; }
 
         /// <summary>
         /// <p>区域右下角X坐标。 如当Unit取1即使用百分比单位时，0.75表示区域右下角离整个画面左上角的横向距离为画面宽度的75%。</p>
         /// </summary>
-        [JsonProperty("RightBottomX")]
+        [Newtonsoft.Json.JsonProperty("RightBottomX")]
         public float? RightBottomX{ get; set; }
 
         /// <summary>
         /// <p>区域右下角Y坐标。 如当Unit取1即使用百分比单位时，0.9表示区域右下角离整个画面左上角的纵向距离为画面高度的90%。</p>
         /// </summary>
-        [JsonProperty("RightBottomY")]
+        [Newtonsoft.Json.JsonProperty("RightBottomY")]
         public float? RightBottomY{ get; set; }
 
         /// <summary>
         /// <p>坐标单位 - 1 百分比 - 2 像素值</p>
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public ulong? Unit{ get; set; }
 
 

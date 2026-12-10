@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartMCUMixTranscodeRequest : AbstractModel
+    public class StartMCUMixTranscodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TRTC的SDKAppId。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 房间号。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// 混流输出控制参数。
         /// </summary>
-        [JsonProperty("OutputParams")]
+        [Newtonsoft.Json.JsonProperty("OutputParams")]
         public OutputParams OutputParams{ get; set; }
 
         /// <summary>
         /// 混流输出编码参数。
         /// </summary>
-        [JsonProperty("EncodeParams")]
+        [Newtonsoft.Json.JsonProperty("EncodeParams")]
         public EncodeParams EncodeParams{ get; set; }
 
         /// <summary>
         /// 混流输出布局参数。
         /// </summary>
-        [JsonProperty("LayoutParams")]
+        [Newtonsoft.Json.JsonProperty("LayoutParams")]
         public LayoutParams LayoutParams{ get; set; }
 
         /// <summary>
         /// 第三方CDN转推参数。如需转推至腾讯云云直播，此参数无需填写，会默认转推
         /// </summary>
-        [JsonProperty("PublishCdnParams")]
+        [Newtonsoft.Json.JsonProperty("PublishCdnParams")]
         public PublishCdnParams PublishCdnParams{ get; set; }
 
 

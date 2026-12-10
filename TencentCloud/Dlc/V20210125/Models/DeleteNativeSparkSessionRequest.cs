@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNativeSparkSessionRequest : AbstractModel
+    public class DeleteNativeSparkSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎id
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// 资源组id
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// spark session名称
         /// </summary>
-        [JsonProperty("EngineSessionName")]
+        [Newtonsoft.Json.JsonProperty("EngineSessionName")]
         public string EngineSessionName{ get; set; }
 
 

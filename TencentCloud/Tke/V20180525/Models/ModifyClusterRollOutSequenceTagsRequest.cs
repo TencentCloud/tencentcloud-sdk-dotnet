@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterRollOutSequenceTagsRequest : AbstractModel
+    public class ModifyClusterRollOutSequenceTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，可以从容器服务集群控制台获取（https://console.cloud.tencent.com/tke2/cluster）。
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// - 标签键："Env"，支持的标签值：["Test","Pre-Production","Production"]
         /// - 标签键："Protection-Level"，支持的标签值：["Low","Medium","High"]
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

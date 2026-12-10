@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceActionHistoryRequest : AbstractModel
+    public class DescribeDeviceActionHistoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品Id
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 开始范围的 unix 毫秒时间戳
         /// </summary>
-        [JsonProperty("MinTime")]
+        [Newtonsoft.Json.JsonProperty("MinTime")]
         public ulong? MinTime{ get; set; }
 
         /// <summary>
         /// 结束范围的 unix 毫秒时间戳
         /// </summary>
-        [JsonProperty("MaxTime")]
+        [Newtonsoft.Json.JsonProperty("MaxTime")]
         public ulong? MaxTime{ get; set; }
 
         /// <summary>
         /// 动作Id
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public string ActionId{ get; set; }
 
         /// <summary>
         /// 查询条数 默认为0 最大不超过500
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 游标，标识查询位置。
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
 

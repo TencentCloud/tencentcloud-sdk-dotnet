@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Region : AbstractModel
+    public class Region : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// 地域名称
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 区域名称
         /// </summary>
-        [JsonProperty("AreaName")]
+        [Newtonsoft.Json.JsonProperty("AreaName")]
         public string AreaName{ get; set; }
 
         /// <summary>
         /// 地域代码
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// 地域代码（V3版本）
         /// </summary>
-        [JsonProperty("RegionCodeV3")]
+        [Newtonsoft.Json.JsonProperty("RegionCodeV3")]
         public string RegionCodeV3{ get; set; }
 
         /// <summary>
         /// NONE:默认值不支持任何特殊类型 实例类型
         /// </summary>
-        [JsonProperty("Support")]
+        [Newtonsoft.Json.JsonProperty("Support")]
         public string Support{ get; set; }
 
         /// <summary>
         /// 是否支持ipv6, 0：表示不支持，1：表示支持
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public long? Ipv6{ get; set; }
 
         /// <summary>
         /// 是否支持跨可用区, 0：表示不支持，1：表示支持
         /// </summary>
-        [JsonProperty("MultiZone")]
+        [Newtonsoft.Json.JsonProperty("MultiZone")]
         public long? MultiZone{ get; set; }
 
 

@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIWorkbenchArtifactResponse : AbstractModel
+    public class DescribeAIWorkbenchArtifactResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产物信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Artifact")]
+        [Newtonsoft.Json.JsonProperty("Artifact")]
         public ArtifactInfo Artifact{ get; set; }
 
         /// <summary>
         /// <p>COS 预签名下载 URL</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DownloadURL")]
+        [Newtonsoft.Json.JsonProperty("DownloadURL")]
         public string DownloadURL{ get; set; }
 
         /// <summary>
         /// <p>下载 URL 过期时间（RFC3339 格式）</p>
         /// </summary>
-        [JsonProperty("DownloadURLExpiredAt")]
+        [Newtonsoft.Json.JsonProperty("DownloadURLExpiredAt")]
         public string DownloadURLExpiredAt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

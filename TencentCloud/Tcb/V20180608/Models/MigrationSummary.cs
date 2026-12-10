@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrationSummary : AbstractModel
+    public class MigrationSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>migration 版本号</p><p>参数格式：纯数字，14位时间格式</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>migration 版本名</p><p>参数格式：仅允许小写字母和下划线</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>migration query sql 语句checksum，服务端自动生成，同版本不同checksum会拒绝执行</p><p>deprecated</p>
         /// </summary>
-        [JsonProperty("Checksum")]
+        [Newtonsoft.Json.JsonProperty("Checksum")]
         public string Checksum{ get; set; }
 
         /// <summary>
         /// <p>应用时间</p><p>deprecated</p>
         /// </summary>
-        [JsonProperty("AppliedAt")]
+        [Newtonsoft.Json.JsonProperty("AppliedAt")]
         public string AppliedAt{ get; set; }
 
         /// <summary>
         /// <p>请求来源</p><p>deprecated</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>migration 创建时间</p><p>deprecated</p>
         /// </summary>
-        [JsonProperty("CreatedBy")]
+        [Newtonsoft.Json.JsonProperty("CreatedBy")]
         public string CreatedBy{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamConnectOutput : AbstractModel
+    public class StreamConnectOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云转推输出源标识，转推项目级别唯一。若不填则由后端生成。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 云转推输出源名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>URL ：URL类型</li>
         /// 不填默认为URL类型。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 云转推推流地址。
         /// </summary>
-        [JsonProperty("PushUrl")]
+        [Newtonsoft.Json.JsonProperty("PushUrl")]
         public string PushUrl{ get; set; }
 
 

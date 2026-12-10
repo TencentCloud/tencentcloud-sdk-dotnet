@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateChangePwdTaskRequest : AbstractModel
+    public class CreateChangePwdTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务名</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>资产id数组</p>
         /// </summary>
-        [JsonProperty("DeviceIdSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceIdSet")]
         public ulong?[] DeviceIdSet{ get; set; }
 
         /// <summary>
         /// <p>修改的账户数组</p>
         /// </summary>
-        [JsonProperty("AccountSet")]
+        [Newtonsoft.Json.JsonProperty("AccountSet")]
         public string[] AccountSet{ get; set; }
 
         /// <summary>
         /// <p>改密方式。1：使用执行账号修改密码；2：修改自身密码</p>
         /// </summary>
-        [JsonProperty("ChangeMethod")]
+        [Newtonsoft.Json.JsonProperty("ChangeMethod")]
         public long? ChangeMethod{ get; set; }
 
         /// <summary>
         /// <p>认证生成方式。 1:自动生成相同密码 2:自动生成不同密码 3:手动指定相同密码</p>
         /// </summary>
-        [JsonProperty("AuthGenerationStrategy")]
+        [Newtonsoft.Json.JsonProperty("AuthGenerationStrategy")]
         public long? AuthGenerationStrategy{ get; set; }
 
         /// <summary>
         /// <p>执行账号</p>
         /// </summary>
-        [JsonProperty("RunAccount")]
+        [Newtonsoft.Json.JsonProperty("RunAccount")]
         public string RunAccount{ get; set; }
 
         /// <summary>
         /// <p>手动指定密码时必传</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>密码限制长度，长度大于 12 位</p>
         /// </summary>
-        [JsonProperty("PasswordLength")]
+        [Newtonsoft.Json.JsonProperty("PasswordLength")]
         public long? PasswordLength{ get; set; }
 
         /// <summary>
         /// <p>密码包含小写字母。0：否，1：是</p>
         /// </summary>
-        [JsonProperty("SmallLetter")]
+        [Newtonsoft.Json.JsonProperty("SmallLetter")]
         public long? SmallLetter{ get; set; }
 
         /// <summary>
         /// <p>密码包含大写字母。0：否，1：是</p>
         /// </summary>
-        [JsonProperty("BigLetter")]
+        [Newtonsoft.Json.JsonProperty("BigLetter")]
         public long? BigLetter{ get; set; }
 
         /// <summary>
         /// <p>密码包含数字。0：否，1：是</p>
         /// </summary>
-        [JsonProperty("Digit")]
+        [Newtonsoft.Json.JsonProperty("Digit")]
         public long? Digit{ get; set; }
 
         /// <summary>
         /// <p>密码包含的特殊字符（base64编码），包含：^[-_#();%~!+=]*$</p>
         /// </summary>
-        [JsonProperty("Symbol")]
+        [Newtonsoft.Json.JsonProperty("Symbol")]
         public string Symbol{ get; set; }
 
         /// <summary>
         /// <p>改密完成通知。0：不通知<br>  1：通知</p>
         /// </summary>
-        [JsonProperty("CompleteNotify")]
+        [Newtonsoft.Json.JsonProperty("CompleteNotify")]
         public long? CompleteNotify{ get; set; }
 
         /// <summary>
         /// <p>通知邮箱</p>
         /// </summary>
-        [JsonProperty("NotifyEmails")]
+        [Newtonsoft.Json.JsonProperty("NotifyEmails")]
         public string[] NotifyEmails{ get; set; }
 
         /// <summary>
         /// <p>加密压缩文件密码</p>
         /// </summary>
-        [JsonProperty("FilePassword")]
+        [Newtonsoft.Json.JsonProperty("FilePassword")]
         public string FilePassword{ get; set; }
 
         /// <summary>
         /// <p>所属部门id。“1.2.3”</p>
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// <p>任务类型  4-手工执行  5-周期自动执行</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// <p>执行周期，单位天（大于等于 1，小于等于 365）</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// <p>周期任务首次执行时间</p>
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// <p>改密任务类别</p><p>枚举值：</p><ul><li>0： Linux 类型改密任务</li><li>1： Windows 类型改密任务</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public long? Category{ get; set; }
 
         /// <summary>
         /// <p>改密任务协议类型</p><p>枚举值：</p><ul><li>0： 未定义，Linux改密任务类型默认值</li><li>1： Windows OpenSSH 协议</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public long? Protocol{ get; set; }
 
         /// <summary>
         /// <p>改密协议端口号. Linux 改密类型协议端口号需设置为0</p><p>取值范围：[0, 65535]</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
 

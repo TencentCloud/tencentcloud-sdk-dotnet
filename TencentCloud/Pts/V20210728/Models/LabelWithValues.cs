@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelWithValues : AbstractModel
+    public class LabelWithValues : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签名称
         /// </summary>
-        [JsonProperty("LabelName")]
+        [Newtonsoft.Json.JsonProperty("LabelName")]
         public string LabelName{ get; set; }
 
         /// <summary>
         /// 标签值
         /// </summary>
-        [JsonProperty("LabelValues")]
+        [Newtonsoft.Json.JsonProperty("LabelValues")]
         public string[] LabelValues{ get; set; }
 
 

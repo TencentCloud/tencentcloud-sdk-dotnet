@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterVersion : AbstractModel
+    public class ClusterVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群主版本号列表，例如1.18.4
         /// </summary>
-        [JsonProperty("Versions")]
+        [Newtonsoft.Json.JsonProperty("Versions")]
         public string[] Versions{ get; set; }
 
 

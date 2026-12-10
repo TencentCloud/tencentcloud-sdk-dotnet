@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bma.V20221115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBPWhiteListRequest : AbstractModel
+    public class CreateBPWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业Id
         /// </summary>
-        [JsonProperty("CompanyId")]
+        [Newtonsoft.Json.JsonProperty("CompanyId")]
         public long? CompanyId{ get; set; }
 
         /// <summary>
         /// 白名单类型：0-网站 1-应用 2-公众号 3-小程
         /// </summary>
-        [JsonProperty("WhiteListType")]
+        [Newtonsoft.Json.JsonProperty("WhiteListType")]
         public long? WhiteListType{ get; set; }
 
         /// <summary>
         /// 白名单名称
         /// </summary>
-        [JsonProperty("WhiteLists")]
+        [Newtonsoft.Json.JsonProperty("WhiteLists")]
         public string[] WhiteLists{ get; set; }
 
         /// <summary>
         /// 白名单备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRemediationsRequest : AbstractModel
+    public class DeleteRemediationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 修正设置ID
         /// </summary>
-        [JsonProperty("RemediationIds")]
+        [Newtonsoft.Json.JsonProperty("RemediationIds")]
         public string[] RemediationIds{ get; set; }
 
 

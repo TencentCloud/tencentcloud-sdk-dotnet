@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Receiver : AbstractModel
+    public class Receiver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// id
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public ulong? Uid{ get; set; }
 
         /// <summary>
         /// 名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 手机号码
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// 手机号码是否验证
         /// </summary>
-        [JsonProperty("PhoneFlag")]
+        [Newtonsoft.Json.JsonProperty("PhoneFlag")]
         public long? PhoneFlag{ get; set; }
 
         /// <summary>
         /// 邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 邮箱是否验证
         /// </summary>
-        [JsonProperty("EmailFlag")]
+        [Newtonsoft.Json.JsonProperty("EmailFlag")]
         public long? EmailFlag{ get; set; }
 
         /// <summary>
         /// 是否主联系人
         /// </summary>
-        [JsonProperty("IsReceiverOwner")]
+        [Newtonsoft.Json.JsonProperty("IsReceiverOwner")]
         public long? IsReceiverOwner{ get; set; }
 
         /// <summary>
         /// 是否允许微信接收通知
         /// </summary>
-        [JsonProperty("WechatFlag")]
+        [Newtonsoft.Json.JsonProperty("WechatFlag")]
         public long? WechatFlag{ get; set; }
 
         /// <summary>
         /// 账号uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public long? Uin{ get; set; }
 
         /// <summary>
         /// 国家代码
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public string CountryCode{ get; set; }
 
 

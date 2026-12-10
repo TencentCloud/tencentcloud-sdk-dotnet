@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDSPAComplianceGroupRequest : AbstractModel
+    public class CreateDSPAComplianceGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 合规组名称，1-60个字符，仅允许输入中文、英文字母、数字、'_'、'-'，并且开头和结尾需为中文、英文字母或者数字，Name不可重复
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 合规组描述，最大长度为1024个字符
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 合规组规则配置（参数已废弃，请传空数组）
         /// </summary>
-        [JsonProperty("ComplianceGroupRules")]
+        [Newtonsoft.Json.JsonProperty("ComplianceGroupRules")]
         public ComplianceGroupRuleIdInfo[] ComplianceGroupRules{ get; set; }
 
         /// <summary>
         /// 分级组ID，默认值为1，新增参数，可选
         /// </summary>
-        [JsonProperty("LevelGroupId")]
+        [Newtonsoft.Json.JsonProperty("LevelGroupId")]
         public ulong? LevelGroupId{ get; set; }
 
         /// <summary>
         /// 1代表模板开启，0代表模板关闭
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 该complianceId的开启状态将被关闭
         /// </summary>
-        [JsonProperty("CloseComplianceId")]
+        [Newtonsoft.Json.JsonProperty("CloseComplianceId")]
         public long? CloseComplianceId{ get; set; }
 
 

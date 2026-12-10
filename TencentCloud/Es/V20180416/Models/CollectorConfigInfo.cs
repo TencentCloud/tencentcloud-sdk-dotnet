@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CollectorConfigInfo : AbstractModel
+    public class CollectorConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 采集器的主配置文件名，如filebeat.yml，metricbeat.yml等
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 采集器的主配置文件内容
         /// </summary>
-        [JsonProperty("FileContent")]
+        [Newtonsoft.Json.JsonProperty("FileContent")]
         public string FileContent{ get; set; }
 
 

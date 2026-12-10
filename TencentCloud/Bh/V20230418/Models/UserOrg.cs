@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserOrg : AbstractModel
+    public class UserOrg : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ioa用户组织id</p>
         /// </summary>
-        [JsonProperty("OrgId")]
+        [Newtonsoft.Json.JsonProperty("OrgId")]
         public ulong? OrgId{ get; set; }
 
         /// <summary>
         /// <p>ioa用户组织名称</p>
         /// </summary>
-        [JsonProperty("OrgName")]
+        [Newtonsoft.Json.JsonProperty("OrgName")]
         public string OrgName{ get; set; }
 
         /// <summary>
         /// <p>ioa用户组织id路径</p>
         /// </summary>
-        [JsonProperty("OrgIdPath")]
+        [Newtonsoft.Json.JsonProperty("OrgIdPath")]
         public string OrgIdPath{ get; set; }
 
         /// <summary>
         /// <p>ioa用户组织名称路径</p>
         /// </summary>
-        [JsonProperty("OrgNamePath")]
+        [Newtonsoft.Json.JsonProperty("OrgNamePath")]
         public string OrgNamePath{ get; set; }
 
         /// <summary>
         /// <p>ioa用户组织id下的用户数</p>
         /// </summary>
-        [JsonProperty("UserTotal")]
+        [Newtonsoft.Json.JsonProperty("UserTotal")]
         public ulong? UserTotal{ get; set; }
 
         /// <summary>
         /// <p>组织绑定的用户组 id 列表</p>
         /// </summary>
-        [JsonProperty("BindGroupIds")]
+        [Newtonsoft.Json.JsonProperty("BindGroupIds")]
         public ulong?[] BindGroupIds{ get; set; }
 
 

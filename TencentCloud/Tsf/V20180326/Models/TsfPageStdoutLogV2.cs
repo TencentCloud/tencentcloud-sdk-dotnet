@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TsfPageStdoutLogV2 : AbstractModel
+    public class TsfPageStdoutLogV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总条数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 标准输出日志列表
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public StdoutLogV2[] Content{ get; set; }
 
         /// <summary>
         /// 游标ID
         /// </summary>
-        [JsonProperty("ScrollId")]
+        [Newtonsoft.Json.JsonProperty("ScrollId")]
         public string ScrollId{ get; set; }
 
         /// <summary>
         /// 查询状态，SUCCESS：查询成功完成，ERROR_RANGE_EXCEED：查询范围过大异常，ERROR_COMPLEX_CONDITION：查询条件复杂异常，ERROR_OTHER_CAUSE：其他异常
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 查询es使用searchAfter时，游标
         /// </summary>
-        [JsonProperty("SearchAfter")]
+        [Newtonsoft.Json.JsonProperty("SearchAfter")]
         public string[] SearchAfter{ get; set; }
 
 

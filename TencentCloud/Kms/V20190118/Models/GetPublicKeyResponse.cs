@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetPublicKeyResponse : AbstractModel
+    public class GetPublicKeyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// CMK的唯一标识。
+        /// <p>CMK的唯一标识。</p>
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// 经过base64编码的公钥内容。
+        /// <p>经过base64编码的公钥内容。</p>
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
-        /// PEM格式的公钥内容。
+        /// <p>PEM格式的公钥内容。</p>
         /// </summary>
-        [JsonProperty("PublicKeyPem")]
+        [Newtonsoft.Json.JsonProperty("PublicKeyPem")]
         public string PublicKeyPem{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

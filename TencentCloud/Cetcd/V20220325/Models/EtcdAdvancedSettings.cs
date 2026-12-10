@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EtcdAdvancedSettings : AbstractModel
+    public class EtcdAdvancedSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全相关设置
         /// </summary>
-        [JsonProperty("SecuritySettings")]
+        [Newtonsoft.Json.JsonProperty("SecuritySettings")]
         public EtcdSecuritySettings SecuritySettings{ get; set; }
 
         /// <summary>
         /// 自动压缩设置
         /// </summary>
-        [JsonProperty("AutoCompactionSettings")]
+        [Newtonsoft.Json.JsonProperty("AutoCompactionSettings")]
         public EtcdAutoCompactionSettings AutoCompactionSettings{ get; set; }
 
         /// <summary>
         /// 监控设置
         /// </summary>
-        [JsonProperty("MonitorSettings")]
+        [Newtonsoft.Json.JsonProperty("MonitorSettings")]
         public EtcdMonitorSettings MonitorSettings{ get; set; }
 
         /// <summary>
         /// 备份相关设置
         /// </summary>
-        [JsonProperty("BackupSettings")]
+        [Newtonsoft.Json.JsonProperty("BackupSettings")]
         public EtcdBackupSettings BackupSettings{ get; set; }
 
         /// <summary>
         /// 自定义域名
         /// </summary>
-        [JsonProperty("CustomDomains")]
+        [Newtonsoft.Json.JsonProperty("CustomDomains")]
         public string CustomDomains{ get; set; }
 
         /// <summary>
         /// 自定义ip
         /// </summary>
-        [JsonProperty("CustomIPs")]
+        [Newtonsoft.Json.JsonProperty("CustomIPs")]
         public string CustomIPs{ get; set; }
 
 

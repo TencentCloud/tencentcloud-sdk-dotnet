@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubnetAllocationPolicy : AbstractModel
+    public class SubnetAllocationPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>子网分配列表</p>
         /// </summary>
-        [JsonProperty("Allocations")]
+        [Newtonsoft.Json.JsonProperty("Allocations")]
         public SubnetAllocation[] Allocations{ get; set; }
 
 

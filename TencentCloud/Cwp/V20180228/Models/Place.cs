@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Place : AbstractModel
+    public class Place : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 城市 ID。
         /// </summary>
-        [JsonProperty("CityId")]
+        [Newtonsoft.Json.JsonProperty("CityId")]
         public ulong? CityId{ get; set; }
 
         /// <summary>
         /// 省份 ID。
         /// </summary>
-        [JsonProperty("ProvinceId")]
+        [Newtonsoft.Json.JsonProperty("ProvinceId")]
         public ulong? ProvinceId{ get; set; }
 
         /// <summary>
         /// 国家ID，暂只支持境内：1。
         /// </summary>
-        [JsonProperty("CountryId")]
+        [Newtonsoft.Json.JsonProperty("CountryId")]
         public ulong? CountryId{ get; set; }
 
         /// <summary>
         /// 位置名称
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
 

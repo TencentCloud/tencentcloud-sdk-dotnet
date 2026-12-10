@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeleteVideoDownloadTaskRequest : AbstractModel
+    public class BatchDeleteVideoDownloadTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本地录像下载任务 ID 列表
         /// </summary>
-        [JsonProperty("DownloadTaskIds")]
+        [Newtonsoft.Json.JsonProperty("DownloadTaskIds")]
         public string[] DownloadTaskIds{ get; set; }
 
 

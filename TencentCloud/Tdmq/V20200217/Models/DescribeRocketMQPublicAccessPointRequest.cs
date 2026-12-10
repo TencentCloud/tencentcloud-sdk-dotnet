@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRocketMQPublicAccessPointRequest : AbstractModel
+    public class DescribeRocketMQPublicAccessPointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，当前只支持专享集群
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

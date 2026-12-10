@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentKnowledgeFilter : AbstractModel
+    public class AgentKnowledgeFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 知识检索筛选方式; 0: 全部知识; 1:按文档和问答; 2: 按标签
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public ulong? FilterType{ get; set; }
 
         /// <summary>
         /// 文档和问答过滤器
         /// </summary>
-        [JsonProperty("DocAndAnswer")]
+        [Newtonsoft.Json.JsonProperty("DocAndAnswer")]
         public AgentKnowledgeFilterDocAndAnswer DocAndAnswer{ get; set; }
 
         /// <summary>
         /// 标签过滤器
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public AgentKnowledgeFilterTag Tag{ get; set; }
 
         /// <summary>
         /// 知识库列表
         /// </summary>
-        [JsonProperty("KnowledgeList")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeList")]
         public AgentKnowledge[] KnowledgeList{ get; set; }
 
         /// <summary>
         /// 是否检索全部知识
         /// </summary>
-        [JsonProperty("AllKnowledge")]
+        [Newtonsoft.Json.JsonProperty("AllKnowledge")]
         public bool? AllKnowledge{ get; set; }
 
 

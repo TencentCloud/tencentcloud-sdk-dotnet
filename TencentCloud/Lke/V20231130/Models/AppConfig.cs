@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppConfig : AbstractModel
+    public class AppConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 知识问答管理应用配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgeQa")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeQa")]
         public KnowledgeQaConfig KnowledgeQa{ get; set; }
 
         /// <summary>
         /// 知识摘要应用配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public SummaryConfig Summary{ get; set; }
 
         /// <summary>
         /// 标签提取应用配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Classify")]
+        [Newtonsoft.Json.JsonProperty("Classify")]
         public ClassifyConfig Classify{ get; set; }
 
 

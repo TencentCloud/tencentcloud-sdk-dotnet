@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cds.V20180420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceDbauditInstanceRequest : AbstractModel
+    public class InquiryPriceDbauditInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例规格，取值范围： cdsaudit，cdsaudit_adv， cdsaudit_ent 分别为合规版，高级版，企业版
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public string InstanceVersion{ get; set; }
 
         /// <summary>
         /// 询价类型： renew，续费；newbuy，新购
         /// </summary>
-        [JsonProperty("InquiryType")]
+        [Newtonsoft.Json.JsonProperty("InquiryType")]
         public string InquiryType{ get; set; }
 
         /// <summary>
         /// 购买实例的时长。取值范围：1（y/m），2（y/m）,，3（y/m），4（m）， 5（m），6（m）， 7（m），8（m），9（m）， 10（m）
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         /// 购买时长单位，y：年；m：月
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 实例所在地域
         /// </summary>
-        [JsonProperty("ServiceRegion")]
+        [Newtonsoft.Json.JsonProperty("ServiceRegion")]
         public string ServiceRegion{ get; set; }
 
 

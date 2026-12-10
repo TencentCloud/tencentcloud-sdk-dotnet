@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{38CD7696-3B38-3CEA-932D-D1E86BA7D17A}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1550</VersionPrefix>
+    <VersionPrefix>3.0.1551</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -60,6 +60,12 @@
     <Compile Include="V20260709\Models\ChatEndpoint.cs" />
     <Compile Include="V20260709\Models\ConnectorInfo.cs" />
     <Compile Include="V20260709\Models\ConnectorRefInput.cs" />
+    <Compile Include="V20260709\Models\CreateAgentMemoryEditRequest.cs" />
+    <Compile Include="V20260709\Models\CreateAgentMemoryEditResponse.cs" />
+    <Compile Include="V20260709\Models\CreateAgentMemoryEvolutionReviewRequest.cs" />
+    <Compile Include="V20260709\Models\CreateAgentMemoryEvolutionReviewResponse.cs" />
+    <Compile Include="V20260709\Models\CreateAgentMemoryImportRequest.cs" />
+    <Compile Include="V20260709\Models\CreateAgentMemoryImportResponse.cs" />
     <Compile Include="V20260709\Models\CreateAgentRequest.cs" />
     <Compile Include="V20260709\Models\CreateAgentResponse.cs" />
     <Compile Include="V20260709\Models\CreateAgentSessionRequest.cs" />
@@ -79,6 +85,12 @@
     <Compile Include="V20260709\Models\DeliveryTarget.cs" />
     <Compile Include="V20260709\Models\DescribeAgentListRequest.cs" />
     <Compile Include="V20260709\Models\DescribeAgentListResponse.cs" />
+    <Compile Include="V20260709\Models\DescribeAgentMemoryEvolutionListRequest.cs" />
+    <Compile Include="V20260709\Models\DescribeAgentMemoryEvolutionListResponse.cs" />
+    <Compile Include="V20260709\Models\DescribeAgentMemoryEvolutionRequest.cs" />
+    <Compile Include="V20260709\Models\DescribeAgentMemoryEvolutionResponse.cs" />
+    <Compile Include="V20260709\Models\DescribeAgentMemorySummaryRequest.cs" />
+    <Compile Include="V20260709\Models\DescribeAgentMemorySummaryResponse.cs" />
     <Compile Include="V20260709\Models\DescribeAgentRequest.cs" />
     <Compile Include="V20260709\Models\DescribeAgentResponse.cs" />
     <Compile Include="V20260709\Models\DescribeAgentSessionListRequest.cs" />
@@ -99,6 +111,8 @@
     <Compile Include="V20260709\Models\DescribeExternalAgentListResponse.cs" />
     <Compile Include="V20260709\Models\DescribeExternalAgentRequest.cs" />
     <Compile Include="V20260709\Models\DescribeExternalAgentResponse.cs" />
+    <Compile Include="V20260709\Models\DescribeMemoryEvolutionReviewListRequest.cs" />
+    <Compile Include="V20260709\Models\DescribeMemoryEvolutionReviewListResponse.cs" />
     <Compile Include="V20260709\Models\DescribeMessageEventListRequest.cs" />
     <Compile Include="V20260709\Models\DescribeMessageEventListResponse.cs" />
     <Compile Include="V20260709\Models\DescribeScheduledTaskListRequest.cs" />
@@ -122,13 +136,28 @@
     <Compile Include="V20260709\Models\ExternalAgentInfo.cs" />
     <Compile Include="V20260709\Models\Filter.cs" />
     <Compile Include="V20260709\Models\Header.cs" />
+    <Compile Include="V20260709\Models\MemberRef.cs" />
+    <Compile Include="V20260709\Models\MemoryConflictDecision.cs" />
+    <Compile Include="V20260709\Models\MemoryEditStatus.cs" />
+    <Compile Include="V20260709\Models\MemoryEvolution.cs" />
+    <Compile Include="V20260709\Models\MemoryEvolutionChange.cs" />
+    <Compile Include="V20260709\Models\MemoryEvolutionConflict.cs" />
+    <Compile Include="V20260709\Models\MemoryEvolutionReview.cs" />
+    <Compile Include="V20260709\Models\MemoryEvolutionSide.cs" />
+    <Compile Include="V20260709\Models\MemoryEvolutionSource.cs" />
+    <Compile Include="V20260709\Models\MemoryEvolutionTodo.cs" />
+    <Compile Include="V20260709\Models\MemoryImportStatus.cs" />
+    <Compile Include="V20260709\Models\MemoryScopeSummary.cs" />
     <Compile Include="V20260709\Models\MessageEvent.cs" />
+    <Compile Include="V20260709\Models\MessageEventContentBlock.cs" />
     <Compile Include="V20260709\Models\MessageEventMessage.cs" />
     <Compile Include="V20260709\Models\MessageEventToolCall.cs" />
     <Compile Include="V20260709\Models\MigrateAgentSessionRequest.cs" />
     <Compile Include="V20260709\Models\MigrateAgentSessionResponse.cs" />
     <Compile Include="V20260709\Models\ModifyAgentA2AConfigRequest.cs" />
     <Compile Include="V20260709\Models\ModifyAgentA2AConfigResponse.cs" />
+    <Compile Include="V20260709\Models\ModifyAgentMemoryEvolutionChangeRequest.cs" />
+    <Compile Include="V20260709\Models\ModifyAgentMemoryEvolutionChangeResponse.cs" />
     <Compile Include="V20260709\Models\ModifyAgentRequest.cs" />
     <Compile Include="V20260709\Models\ModifyAgentResponse.cs" />
     <Compile Include="V20260709\Models\ModifyAgentRoutingRequest.cs" />
@@ -151,5 +180,8 @@
     <Compile Include="V20260709\Models\TriggerScheduledTaskResponse.cs" />
     <Compile Include="V20260709\Models\UnbindExternalAgentRequest.cs" />
     <Compile Include="V20260709\Models\UnbindExternalAgentResponse.cs" />
+    <Compile Include="V20260709\Models\UploadHeader.cs" />
+    <Compile Include="V20260709\Models\UploadSessionAttachmentRequest.cs" />
+    <Compile Include="V20260709\Models\UploadSessionAttachmentResponse.cs" />
   </ItemGroup>
 </Project>

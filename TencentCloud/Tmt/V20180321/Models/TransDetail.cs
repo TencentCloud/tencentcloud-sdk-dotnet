@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tmt.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransDetail : AbstractModel
+    public class TransDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前行的原文本</p>
         /// </summary>
-        [JsonProperty("SourceLineText")]
+        [Newtonsoft.Json.JsonProperty("SourceLineText")]
         public string SourceLineText{ get; set; }
 
         /// <summary>
         /// <p>当前行的译文</p>
         /// </summary>
-        [JsonProperty("TargetLineText")]
+        [Newtonsoft.Json.JsonProperty("TargetLineText")]
         public string TargetLineText{ get; set; }
 
         /// <summary>
         /// <p>段落文本框位置</p>
         /// </summary>
-        [JsonProperty("BoundingBox")]
+        [Newtonsoft.Json.JsonProperty("BoundingBox")]
         public BoundingBox BoundingBox{ get; set; }
 
         /// <summary>
         /// <p>行数</p>
         /// </summary>
-        [JsonProperty("LinesCount")]
+        [Newtonsoft.Json.JsonProperty("LinesCount")]
         public long? LinesCount{ get; set; }
 
         /// <summary>
         /// <p>行高</p><p>单位：px</p>
         /// </summary>
-        [JsonProperty("LineHeight")]
+        [Newtonsoft.Json.JsonProperty("LineHeight")]
         public long? LineHeight{ get; set; }
 
         /// <summary>
         /// <p>正常段落spam_code字段为0；如果存在spam_code字段且值大于0（1: 命中垃圾检查；2: 命中安全策略；3: 其他。），则命中安全检查被过滤。</p>
         /// </summary>
-        [JsonProperty("SpamCode")]
+        [Newtonsoft.Json.JsonProperty("SpamCode")]
         public long? SpamCode{ get; set; }
 
         /// <summary>
         /// <p>段落文本旋转信息，只在valid为true时表示坐标有效</p>
         /// </summary>
-        [JsonProperty("RotateParagraphRect")]
+        [Newtonsoft.Json.JsonProperty("RotateParagraphRect")]
         public RotateParagraphRect RotateParagraphRect{ get; set; }
 
 

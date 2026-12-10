@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreviewPGUserMigrationsRequest : AbstractModel
+    public class PreviewPGUserMigrationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云开发环境ID</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>预览要执行的migration 列表</p>
         /// </summary>
-        [JsonProperty("Migrations")]
+        [Newtonsoft.Json.JsonProperty("Migrations")]
         public MigrationInput[] Migrations{ get; set; }
 
         /// <summary>
         /// <p>标记请求来源</p><p>deprecated</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>是否允许 out-of-order local migrations</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("IncludeAll")]
+        [Newtonsoft.Json.JsonProperty("IncludeAll")]
         public bool? IncludeAll{ get; set; }
 
 

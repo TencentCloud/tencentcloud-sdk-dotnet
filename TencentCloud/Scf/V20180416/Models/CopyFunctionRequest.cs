@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyFunctionRequest : AbstractModel
+    public class CopyFunctionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要复制的函数的名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 新函数的名称
         /// </summary>
-        [JsonProperty("NewFunctionName")]
+        [Newtonsoft.Json.JsonProperty("NewFunctionName")]
         public string NewFunctionName{ get; set; }
 
         /// <summary>
         /// 要复制的函数所在的命名空间，默认为default
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 将函数复制到的命名空间，默认为default
         /// </summary>
-        [JsonProperty("TargetNamespace")]
+        [Newtonsoft.Json.JsonProperty("TargetNamespace")]
         public string TargetNamespace{ get; set; }
 
         /// <summary>
         /// 新函数的描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 要将函数复制到的地域，不填则默认为当前地域
         /// </summary>
-        [JsonProperty("TargetRegion")]
+        [Newtonsoft.Json.JsonProperty("TargetRegion")]
         public string TargetRegion{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// TRUE：覆盖同名函数
         /// FALSE：不覆盖同名函数
         /// </summary>
-        [JsonProperty("Override")]
+        [Newtonsoft.Json.JsonProperty("Override")]
         public bool? Override{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// TRUE：复制函数配置
         /// FALSE：不复制函数配置
         /// </summary>
-        [JsonProperty("CopyConfiguration")]
+        [Newtonsoft.Json.JsonProperty("CopyConfiguration")]
         public bool? CopyConfiguration{ get; set; }
 
 

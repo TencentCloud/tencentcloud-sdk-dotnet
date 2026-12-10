@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetMfaFlagRequest : AbstractModel
+    public class SetMfaFlagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设置用户的uin
         /// </summary>
-        [JsonProperty("OpUin")]
+        [Newtonsoft.Json.JsonProperty("OpUin")]
         public ulong? OpUin{ get; set; }
 
         /// <summary>
         /// 登录保护设置
         /// </summary>
-        [JsonProperty("LoginFlag")]
+        [Newtonsoft.Json.JsonProperty("LoginFlag")]
         public LoginActionMfaFlag LoginFlag{ get; set; }
 
         /// <summary>
         /// 操作保护设置
         /// </summary>
-        [JsonProperty("ActionFlag")]
+        [Newtonsoft.Json.JsonProperty("ActionFlag")]
         public LoginActionMfaFlag ActionFlag{ get; set; }
 
 

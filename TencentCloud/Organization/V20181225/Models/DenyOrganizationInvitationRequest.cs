@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Organization.V20181225.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DenyOrganizationInvitationRequest : AbstractModel
+    public class DenyOrganizationInvitationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 邀请ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

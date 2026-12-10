@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageOption : AbstractModel
+    public class StorageOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - TB：turbo标准型
         /// - TP：turbo性能型
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// 文件存储可用区。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
@@ -45,19 +43,19 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - turbo标准型起售40TiB，即40960GiB；扩容步长20TiB，即20480 GiB。
         /// - turbo性能型起售20TiB，即20480 GiB；扩容步长10TiB，即10240 GiB。
         /// </summary>
-        [JsonProperty("Capacity")]
+        [Newtonsoft.Json.JsonProperty("Capacity")]
         public ulong? Capacity{ get; set; }
 
         /// <summary>
         /// 是否开启默认扩容，仅turbo类型文件存储支持
         /// </summary>
-        [JsonProperty("EnableAutoScaleUp")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoScaleUp")]
         public bool? EnableAutoScaleUp{ get; set; }
 
         /// <summary>
         /// turbo文件系统元数据属性，basic：标准型元数据；enhanced：增强型元数据
         /// </summary>
-        [JsonProperty("MetaType")]
+        [Newtonsoft.Json.JsonProperty("MetaType")]
         public string MetaType{ get; set; }
 
 

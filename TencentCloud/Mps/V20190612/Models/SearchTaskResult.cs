@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchTaskResult : AbstractModel
+    public class SearchTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频在本次检索中的得分，得分越高和检索值越相似，取值范围[0,1]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// 检索获得的视频ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoId")]
+        [Newtonsoft.Json.JsonProperty("VideoId")]
         public string VideoId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedisInstanceConf : AbstractModel
+    public class RedisInstanceConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 副本数量
         /// </summary>
-        [JsonProperty("ReplicasNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicasNum")]
         public string ReplicasNum{ get; set; }
 
         /// <summary>
         /// 分片数量
         /// </summary>
-        [JsonProperty("ShardNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNum")]
         public string ShardNum{ get; set; }
 
         /// <summary>
         /// 分片内存大小，单位MB
         /// </summary>
-        [JsonProperty("ShardSize")]
+        [Newtonsoft.Json.JsonProperty("ShardSize")]
         public string ShardSize{ get; set; }
 
 

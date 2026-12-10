@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVpcFwGroupRequest : AbstractModel
+    public class CreateVpcFwGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>VPC防火墙(组)名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>模式 1：CCN云联网模式；0：私有网络模式 2: sase 模式 3：ccn 高级模式 4: 私有网络(跨租户单边模式)</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// <p>防火墙(组)下的防火墙实例列表</p>
         /// </summary>
-        [JsonProperty("VpcFwInstances")]
+        [Newtonsoft.Json.JsonProperty("VpcFwInstances")]
         public VpcFwInstance[] VpcFwInstances{ get; set; }
 
         /// <summary>
         /// <p>防火墙实例的开关模式<br>1: 单点互通<br>2: 多点互通<br>3: 全互通<br>4: 自定义路由</p>
         /// </summary>
-        [JsonProperty("SwitchMode")]
+        [Newtonsoft.Json.JsonProperty("SwitchMode")]
         public long? SwitchMode{ get; set; }
 
         /// <summary>
         /// <p>auto 自动选择防火墙网段<br>10.10.10.0/24 用户输入的防火墙网段</p>
         /// </summary>
-        [JsonProperty("FwVpcCidr")]
+        [Newtonsoft.Json.JsonProperty("FwVpcCidr")]
         public string FwVpcCidr{ get; set; }
 
         /// <summary>
         /// <p>云联网id ，适用于云联网模式</p>
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// <p>指定防火墙使用网段信息</p>
         /// </summary>
-        [JsonProperty("FwCidrInfo")]
+        [Newtonsoft.Json.JsonProperty("FwCidrInfo")]
         public FwCidrInfo FwCidrInfo{ get; set; }
 
         /// <summary>
         /// <p>跨租户管理员模式  1管理员 2多账号</p>
         /// </summary>
-        [JsonProperty("CrossUserMode")]
+        [Newtonsoft.Json.JsonProperty("CrossUserMode")]
         public string CrossUserMode{ get; set; }
 
 

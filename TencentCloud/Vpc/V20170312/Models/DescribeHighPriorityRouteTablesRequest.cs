@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHighPriorityRouteTablesRequest : AbstractModel
+    public class DescribeHighPriorityRouteTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -36,31 +34,31 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// NORMAL_CVM：普通云服务器；
         /// </li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 高优路由表实例ID，例如：hprtb-18mot1fm。
         /// </summary>
-        [JsonProperty("HighPriorityRouteTableIds")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityRouteTableIds")]
         public string[] HighPriorityRouteTableIds{ get; set; }
 
         /// <summary>
         /// 偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public string Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public string Limit{ get; set; }
 
         /// <summary>
         /// 是否需要获取路由策略信息，默认获取，当控制台不需要拉取路由策略信息时，改为False。
         /// </summary>
-        [JsonProperty("NeedRouterInfo")]
+        [Newtonsoft.Json.JsonProperty("NeedRouterInfo")]
         public bool? NeedRouterInfo{ get; set; }
 
 

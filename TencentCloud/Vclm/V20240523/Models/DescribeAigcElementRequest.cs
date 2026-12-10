@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAigcElementRequest : AbstractModel
+    public class DescribeAigcElementRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主体Id</p>
         /// </summary>
-        [JsonProperty("ElementId")]
+        [Newtonsoft.Json.JsonProperty("ElementId")]
         public string ElementId{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheParameters : AbstractModel
+    public class CacheParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 缓存遵循源站。不填表示不设置该配置，FollowOrigin、NoCache、CustomTime 最多只能配置一个 Switch 为 on。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FollowOrigin")]
+        [Newtonsoft.Json.JsonProperty("FollowOrigin")]
         public FollowOrigin FollowOrigin{ get; set; }
 
         /// <summary>
         /// 不缓存。不填表示不设置该配置，FollowOrigin、NoCache、CustomTime 最多只能配置一个 Switch 为 on。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NoCache")]
+        [Newtonsoft.Json.JsonProperty("NoCache")]
         public NoCache NoCache{ get; set; }
 
         /// <summary>
         /// 自定义缓存时间。不填表示不设置该配置，FollowOrigin、NoCache、CustomTime 最多只能配置一个 Switch 为 on。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomTime")]
+        [Newtonsoft.Json.JsonProperty("CustomTime")]
         public CustomTime CustomTime{ get; set; }
 
 

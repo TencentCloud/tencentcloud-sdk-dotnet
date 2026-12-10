@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDisasterRecoveryProtectGroupsRequest : AbstractModel
+    public class DeleteDisasterRecoveryProtectGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除容灾保护组ID列表，最多10个
         /// </summary>
-        [JsonProperty("ProtectGroups")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroups")]
         public string[] ProtectGroups{ get; set; }
 
 

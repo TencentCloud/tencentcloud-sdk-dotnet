@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextTranslationResponse : AbstractModel
+    public class TextTranslationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>翻译后的文本</p>
         /// </summary>
-        [JsonProperty("TargetText")]
+        [Newtonsoft.Json.JsonProperty("TargetText")]
         public string TargetText{ get; set; }
 
         /// <summary>
         /// <p>源语言，详见入参Source</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>目标语言，详见入参Target</p>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadChoice : AbstractModel
+    public class UploadChoice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息索引
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// 当前消息步骤
         /// </summary>
-        [JsonProperty("StepNo")]
+        [Newtonsoft.Json.JsonProperty("StepNo")]
         public long? StepNo{ get; set; }
 
         /// <summary>
         /// 当前步骤
         /// </summary>
-        [JsonProperty("CurrentStep")]
+        [Newtonsoft.Json.JsonProperty("CurrentStep")]
         public string CurrentStep{ get; set; }
 
         /// <summary>
         /// 增量信息
         /// </summary>
-        [JsonProperty("Delta")]
+        [Newtonsoft.Json.JsonProperty("Delta")]
         public UploadDelta Delta{ get; set; }
 
         /// <summary>
         /// 结束原因
         /// </summary>
-        [JsonProperty("FinishReason")]
+        [Newtonsoft.Json.JsonProperty("FinishReason")]
         public string FinishReason{ get; set; }
 
         /// <summary>
         /// 错误信息，FinishReason为error时有效
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

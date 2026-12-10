@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LockComponentInfo : AbstractModel
+    public class LockComponentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 表名称
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 分区
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public string Partition{ get; set; }
 
         /// <summary>
         /// 锁类型：SHARED_READ、SHARED_WRITE、EXCLUSIVE
         /// </summary>
-        [JsonProperty("LockType")]
+        [Newtonsoft.Json.JsonProperty("LockType")]
         public string LockType{ get; set; }
 
         /// <summary>
         /// 锁级别：DB、TABLE、PARTITION
         /// </summary>
-        [JsonProperty("LockLevel")]
+        [Newtonsoft.Json.JsonProperty("LockLevel")]
         public string LockLevel{ get; set; }
 
         /// <summary>
         /// 锁操作：SELECT,INSERT,UPDATE,DELETE,UNSET,NO_TXN
         /// </summary>
-        [JsonProperty("DataOperationType")]
+        [Newtonsoft.Json.JsonProperty("DataOperationType")]
         public string DataOperationType{ get; set; }
 
         /// <summary>
         /// 是否保持Acid
         /// </summary>
-        [JsonProperty("IsAcid")]
+        [Newtonsoft.Json.JsonProperty("IsAcid")]
         public bool? IsAcid{ get; set; }
 
         /// <summary>
         /// 是否动态分区写
         /// </summary>
-        [JsonProperty("IsDynamicPartitionWrite")]
+        [Newtonsoft.Json.JsonProperty("IsDynamicPartitionWrite")]
         public bool? IsDynamicPartitionWrite{ get; set; }
 
 

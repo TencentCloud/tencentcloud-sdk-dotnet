@@ -17,54 +17,55 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumerClient : AbstractModel
+    public class ConsumerClient : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 客户端ID
+        /// <p>客户端ID</p>
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
-        /// 客户端地址
+        /// <p>客户端地址</p>
         /// </summary>
-        [JsonProperty("ClientAddr")]
+        [Newtonsoft.Json.JsonProperty("ClientAddr")]
         public string ClientAddr{ get; set; }
 
         /// <summary>
-        /// 客户端SDK语言
+        /// <p>客户端SDK语言</p>
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
-        /// 客户端SDK版本
+        /// <p>客户端SDK版本</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
-        /// 客户端消费堆积
+        /// <p>客户端消费堆积</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConsumerLag")]
+        [Newtonsoft.Json.JsonProperty("ConsumerLag")]
         public long? ConsumerLag{ get; set; }
 
         /// <summary>
-        /// 消费者客户端类型，枚举值如下：
-        /// 
-        /// - grpc：GRPC协议
-        /// - remoting：Remoting协议
-        /// - http：HTTP协议
+        /// <p>消费者客户端类型，枚举值如下：</p><ul><li>grpc：GRPC协议</li><li>remoting：Remoting协议</li><li>http：HTTP协议</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChannelProtocol")]
+        [Newtonsoft.Json.JsonProperty("ChannelProtocol")]
         public string ChannelProtocol{ get; set; }
+
+        /// <summary>
+        /// <p>开启灰度消费特性后，此值为消费者实例的灰度标签</p><p>参数格式：gray-label</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConsumerLabel")]
+        public string ConsumerLabel{ get; set; }
 
 
         /// <summary>
@@ -78,6 +79,7 @@ namespace TencentCloud.Trocket.V20230308.Models
             this.SetParamSimple(map, prefix + "Version", this.Version);
             this.SetParamSimple(map, prefix + "ConsumerLag", this.ConsumerLag);
             this.SetParamSimple(map, prefix + "ChannelProtocol", this.ChannelProtocol);
+            this.SetParamSimple(map, prefix + "ConsumerLabel", this.ConsumerLabel);
         }
     }
 }

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndPointServiceInfo : AbstractModel
+    public class EndPointServiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ip
         /// </summary>
-        [JsonProperty("EndPointVip")]
+        [Newtonsoft.Json.JsonProperty("EndPointVip")]
         public string EndPointVip{ get; set; }
 
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// 网络侧状态，0 可用，1 待接受，3 拒绝
         /// </summary>
-        [JsonProperty("EndPointState")]
+        [Newtonsoft.Json.JsonProperty("EndPointState")]
         public ulong? EndPointState{ get; set; }
 
         /// <summary>
         /// 状态，1表示可用，0表示删除
         /// </summary>
-        [JsonProperty("EndPointStatus")]
+        [Newtonsoft.Json.JsonProperty("EndPointStatus")]
         public ulong? EndPointStatus{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("EndPointRemark")]
+        [Newtonsoft.Json.JsonProperty("EndPointRemark")]
         public string EndPointRemark{ get; set; }
 
         /// <summary>
         /// 网络侧隔离状态，1：已隔离，0：未隔离
         /// </summary>
-        [JsonProperty("EndPointIsolateFlag")]
+        [Newtonsoft.Json.JsonProperty("EndPointIsolateFlag")]
         public ulong? EndPointIsolateFlag{ get; set; }
 
 

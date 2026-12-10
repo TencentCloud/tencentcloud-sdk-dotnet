@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainAliasInfo : AbstractModel
+    public class DomainAliasInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名别名ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 域名别名
         /// </summary>
-        [JsonProperty("DomainAlias")]
+        [Newtonsoft.Json.JsonProperty("DomainAlias")]
         public string DomainAlias{ get; set; }
 
         /// <summary>
         /// 别名状态：1-DNS不正确；2-正常；3-封禁。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

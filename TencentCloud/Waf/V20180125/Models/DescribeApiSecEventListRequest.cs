@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApiSecEventListRequest : AbstractModel
+    public class DescribeApiSecEventListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 是否查询数量，默认不查询，为true则进行查询
         /// </summary>
-        [JsonProperty("NeedTotalCount")]
+        [Newtonsoft.Json.JsonProperty("NeedTotalCount")]
         public bool? NeedTotalCount{ get; set; }
 
         /// <summary>
         /// 过滤条件
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ApiDataFilter[] Filters{ get; set; }
 
         /// <summary>
         /// 查询当前的页
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public ulong? PageIndex{ get; set; }
 
         /// <summary>
         /// 每一页显示多少条数据
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 排序，第一个元素为排序的key，第二个元素为排序规则，其中1 为升序排列，而-1 是用于降序排列
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string[] Sort{ get; set; }
 
         /// <summary>
         /// 查询开始时间
         /// </summary>
-        [JsonProperty("StartTs")]
+        [Newtonsoft.Json.JsonProperty("StartTs")]
         public ulong? StartTs{ get; set; }
 
         /// <summary>
         /// 查询结束时间
         /// </summary>
-        [JsonProperty("EndTs")]
+        [Newtonsoft.Json.JsonProperty("EndTs")]
         public ulong? EndTs{ get; set; }
 
 

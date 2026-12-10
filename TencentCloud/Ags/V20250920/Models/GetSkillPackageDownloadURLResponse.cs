@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetSkillPackageDownloadURLResponse : AbstractModel
+    public class GetSkillPackageDownloadURLResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>COS GET 预签名 URL；带 response-content-disposition；默认 TTL 5 分钟；bearer 凭证禁止持久化。</p>
         /// </summary>
-        [JsonProperty("DownloadURL")]
+        [Newtonsoft.Json.JsonProperty("DownloadURL")]
         public string DownloadURL{ get; set; }
 
         /// <summary>
         /// <p>URL 过期时间。</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>服务端记录的 SHA-256；下载后应本地自检。</p>
         /// </summary>
-        [JsonProperty("SHA256")]
+        [Newtonsoft.Json.JsonProperty("SHA256")]
         public string SHA256{ get; set; }
 
         /// <summary>
         /// <p>解析出的 Version ID（Stable Version）。</p>
         /// </summary>
-        [JsonProperty("ResolvedVersionId")]
+        [Newtonsoft.Json.JsonProperty("ResolvedVersionId")]
         public string ResolvedVersionId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

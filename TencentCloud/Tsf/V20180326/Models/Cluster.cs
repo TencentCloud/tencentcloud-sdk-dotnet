@@ -17,179 +17,177 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cluster : AbstractModel
+    public class Cluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群描述
         /// </summary>
-        [JsonProperty("ClusterDesc")]
+        [Newtonsoft.Json.JsonProperty("ClusterDesc")]
         public string ClusterDesc{ get; set; }
 
         /// <summary>
         /// 集群类型
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 集群所属私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 集群状态
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// 集群CIDR
         /// </summary>
-        [JsonProperty("ClusterCIDR")]
+        [Newtonsoft.Json.JsonProperty("ClusterCIDR")]
         public string ClusterCIDR{ get; set; }
 
         /// <summary>
         /// 集群总CPU，单位: 核
         /// </summary>
-        [JsonProperty("ClusterTotalCpu")]
+        [Newtonsoft.Json.JsonProperty("ClusterTotalCpu")]
         public float? ClusterTotalCpu{ get; set; }
 
         /// <summary>
         /// 集群总内存，单位: G
         /// </summary>
-        [JsonProperty("ClusterTotalMem")]
+        [Newtonsoft.Json.JsonProperty("ClusterTotalMem")]
         public float? ClusterTotalMem{ get; set; }
 
         /// <summary>
         /// 集群已使用CPU，单位: 核
         /// </summary>
-        [JsonProperty("ClusterUsedCpu")]
+        [Newtonsoft.Json.JsonProperty("ClusterUsedCpu")]
         public float? ClusterUsedCpu{ get; set; }
 
         /// <summary>
         /// 集群已使用内存，单位: G
         /// </summary>
-        [JsonProperty("ClusterUsedMem")]
+        [Newtonsoft.Json.JsonProperty("ClusterUsedMem")]
         public float? ClusterUsedMem{ get; set; }
 
         /// <summary>
         /// 集群机器实例数量
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// 集群可用的机器实例数量
         /// </summary>
-        [JsonProperty("RunInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("RunInstanceCount")]
         public long? RunInstanceCount{ get; set; }
 
         /// <summary>
         /// 集群正常状态的机器实例数量
         /// </summary>
-        [JsonProperty("NormalInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("NormalInstanceCount")]
         public long? NormalInstanceCount{ get; set; }
 
         /// <summary>
         /// 删除标记：true：可以删除；false：不可删除
         /// </summary>
-        [JsonProperty("DeleteFlag")]
+        [Newtonsoft.Json.JsonProperty("DeleteFlag")]
         public bool? DeleteFlag{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 集群所属TSF地域ID
         /// </summary>
-        [JsonProperty("TsfRegionId")]
+        [Newtonsoft.Json.JsonProperty("TsfRegionId")]
         public string TsfRegionId{ get; set; }
 
         /// <summary>
         /// 集群所属TSF地域名称
         /// </summary>
-        [JsonProperty("TsfRegionName")]
+        [Newtonsoft.Json.JsonProperty("TsfRegionName")]
         public string TsfRegionName{ get; set; }
 
         /// <summary>
         /// 集群所属TSF可用区ID
         /// </summary>
-        [JsonProperty("TsfZoneId")]
+        [Newtonsoft.Json.JsonProperty("TsfZoneId")]
         public string TsfZoneId{ get; set; }
 
         /// <summary>
         /// 集群所属TSF可用区名称
         /// </summary>
-        [JsonProperty("TsfZoneName")]
+        [Newtonsoft.Json.JsonProperty("TsfZoneName")]
         public string TsfZoneName{ get; set; }
 
         /// <summary>
         /// 集群不可删除的原因
         /// </summary>
-        [JsonProperty("DeleteFlagReason")]
+        [Newtonsoft.Json.JsonProperty("DeleteFlagReason")]
         public string DeleteFlagReason{ get; set; }
 
         /// <summary>
         /// 集群最大CPU限制，单位：核
         /// </summary>
-        [JsonProperty("ClusterLimitCpu")]
+        [Newtonsoft.Json.JsonProperty("ClusterLimitCpu")]
         public float? ClusterLimitCpu{ get; set; }
 
         /// <summary>
         /// 集群最大内存限制，单位：G
         /// </summary>
-        [JsonProperty("ClusterLimitMem")]
+        [Newtonsoft.Json.JsonProperty("ClusterLimitMem")]
         public float? ClusterLimitMem{ get; set; }
 
         /// <summary>
         /// 集群可用的服务实例数量
         /// </summary>
-        [JsonProperty("RunServiceInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("RunServiceInstanceCount")]
         public long? RunServiceInstanceCount{ get; set; }
 
         /// <summary>
         /// 集群所属子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 返回给前端的控制信息
         /// </summary>
-        [JsonProperty("OperationInfo")]
+        [Newtonsoft.Json.JsonProperty("OperationInfo")]
         public OperationInfo OperationInfo{ get; set; }
 
         /// <summary>
         /// 集群版本
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
 

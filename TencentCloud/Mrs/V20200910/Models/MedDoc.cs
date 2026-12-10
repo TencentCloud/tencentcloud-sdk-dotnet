@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MedDoc : AbstractModel
+    public class MedDoc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 建议
         /// </summary>
-        [JsonProperty("Advice")]
+        [Newtonsoft.Json.JsonProperty("Advice")]
         public Advice Advice{ get; set; }
 
         /// <summary>
         /// 诊断结果
         /// </summary>
-        [JsonProperty("Diagnosis")]
+        [Newtonsoft.Json.JsonProperty("Diagnosis")]
         public DiagCertItem[] Diagnosis{ get; set; }
 
         /// <summary>
         /// 疾病史
         /// </summary>
-        [JsonProperty("DiseaseMedicalHistory")]
+        [Newtonsoft.Json.JsonProperty("DiseaseMedicalHistory")]
         public DiseaseMedicalHistory DiseaseMedicalHistory{ get; set; }
 
         /// <summary>
         /// 个人史
         /// </summary>
-        [JsonProperty("PersonalMedicalHistory")]
+        [Newtonsoft.Json.JsonProperty("PersonalMedicalHistory")]
         public PersonalMedicalHistory PersonalMedicalHistory{ get; set; }
 
         /// <summary>
         /// 婚孕史
         /// </summary>
-        [JsonProperty("ObstericalMedicalHistory")]
+        [Newtonsoft.Json.JsonProperty("ObstericalMedicalHistory")]
         public ObstericalMedicalHistory ObstericalMedicalHistory{ get; set; }
 
         /// <summary>
         /// 家族史
         /// </summary>
-        [JsonProperty("FamilyMedicalHistory")]
+        [Newtonsoft.Json.JsonProperty("FamilyMedicalHistory")]
         public FamilyMedicalHistory FamilyMedicalHistory{ get; set; }
 
         /// <summary>
         /// 月经史
         /// </summary>
-        [JsonProperty("MenstrualMedicalHistory")]
+        [Newtonsoft.Json.JsonProperty("MenstrualMedicalHistory")]
         public MenstrualMedicalHistory MenstrualMedicalHistory{ get; set; }
 
         /// <summary>
         /// 诊疗记录
         /// </summary>
-        [JsonProperty("TreatmentRecord")]
+        [Newtonsoft.Json.JsonProperty("TreatmentRecord")]
         public TreatmentRecord TreatmentRecord{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

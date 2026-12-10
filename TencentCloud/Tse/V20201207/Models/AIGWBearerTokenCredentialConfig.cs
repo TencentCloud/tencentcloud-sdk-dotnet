@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWBearerTokenCredentialConfig : AbstractModel
+    public class AIGWBearerTokenCredentialConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Token凭证</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
 

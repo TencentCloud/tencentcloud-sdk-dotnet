@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Module : AbstractModel
+    public class Module : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块Id。
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// 模块名称。
         /// </summary>
-        [JsonProperty("ModuleName")]
+        [Newtonsoft.Json.JsonProperty("ModuleName")]
         public string ModuleName{ get; set; }
 
         /// <summary>
@@ -42,92 +40,92 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// DELETING：删除中 
         /// DELETEFAILED：删除失败。
         /// </summary>
-        [JsonProperty("ModuleState")]
+        [Newtonsoft.Json.JsonProperty("ModuleState")]
         public string ModuleState{ get; set; }
 
         /// <summary>
         /// 默认系统盘大小。
         /// </summary>
-        [JsonProperty("DefaultSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DefaultSystemDiskSize")]
         public long? DefaultSystemDiskSize{ get; set; }
 
         /// <summary>
         /// 默认数据盘大小。
         /// </summary>
-        [JsonProperty("DefaultDataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DefaultDataDiskSize")]
         public long? DefaultDataDiskSize{ get; set; }
 
         /// <summary>
         /// 默认机型。
         /// </summary>
-        [JsonProperty("InstanceTypeConfig")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeConfig")]
         public InstanceTypeConfig InstanceTypeConfig{ get; set; }
 
         /// <summary>
         /// 默认镜像。
         /// </summary>
-        [JsonProperty("DefaultImage")]
+        [Newtonsoft.Json.JsonProperty("DefaultImage")]
         public Image DefaultImage{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 默认出带宽。
         /// </summary>
-        [JsonProperty("DefaultBandwidth")]
+        [Newtonsoft.Json.JsonProperty("DefaultBandwidth")]
         public long? DefaultBandwidth{ get; set; }
 
         /// <summary>
         /// 标签集合。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// 是否关闭IP直通。
         /// </summary>
-        [JsonProperty("CloseIpDirect")]
+        [Newtonsoft.Json.JsonProperty("CloseIpDirect")]
         public long? CloseIpDirect{ get; set; }
 
         /// <summary>
         /// 默认安全组id列表。
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 默认入带宽。
         /// </summary>
-        [JsonProperty("DefaultBandwidthIn")]
+        [Newtonsoft.Json.JsonProperty("DefaultBandwidthIn")]
         public long? DefaultBandwidthIn{ get; set; }
 
         /// <summary>
         /// 自定义脚本数据
         /// </summary>
-        [JsonProperty("UserData")]
+        [Newtonsoft.Json.JsonProperty("UserData")]
         public string UserData{ get; set; }
 
         /// <summary>
         /// 系统盘信息。
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public SystemDisk SystemDisk{ get; set; }
 
         /// <summary>
         /// 数据盘信息。
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DataDisk[] DataDisks{ get; set; }
 
         /// <summary>
         /// 是否禁止外网ip
         /// </summary>
-        [JsonProperty("DisableWanIp")]
+        [Newtonsoft.Json.JsonProperty("DisableWanIp")]
         public long? DisableWanIp{ get; set; }
 
 

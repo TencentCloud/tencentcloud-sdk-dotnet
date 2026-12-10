@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoudnessInfo : AbstractModel
+    public class LoudnessInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频整体响度
         /// </summary>
-        [JsonProperty("Loudness")]
+        [Newtonsoft.Json.JsonProperty("Loudness")]
         public float? Loudness{ get; set; }
 
         /// <summary>
         /// 音频响度范围
         /// </summary>
-        [JsonProperty("LoudnessRange")]
+        [Newtonsoft.Json.JsonProperty("LoudnessRange")]
         public float? LoudnessRange{ get; set; }
 
 

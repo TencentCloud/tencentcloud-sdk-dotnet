@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Source : AbstractModel
+    public class Source : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解析请求来源线路id
         /// </summary>
-        [JsonProperty("DnsLineId")]
+        [Newtonsoft.Json.JsonProperty("DnsLineId")]
         public ulong? DnsLineId{ get; set; }
 
         /// <summary>
         /// 解析请求来源线路名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

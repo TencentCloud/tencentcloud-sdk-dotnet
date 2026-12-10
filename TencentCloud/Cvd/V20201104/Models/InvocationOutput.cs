@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvocationOutput : AbstractModel
+    public class InvocationOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务的标准输出。</p>
         /// </summary>
-        [JsonProperty("Lines")]
+        [Newtonsoft.Json.JsonProperty("Lines")]
         public string[] Lines{ get; set; }
 
         /// <summary>
         /// <p>本次返回的输出第一行对应的索引编号。</p>
         /// </summary>
-        [JsonProperty("LinesOffset")]
+        [Newtonsoft.Json.JsonProperty("LinesOffset")]
         public ulong? LinesOffset{ get; set; }
 
         /// <summary>
         /// <p>本次返回的输出的行数。</p>
         /// </summary>
-        [JsonProperty("LinesNum")]
+        [Newtonsoft.Json.JsonProperty("LinesNum")]
         public ulong? LinesNum{ get; set; }
 
         /// <summary>
         /// <p>输出的编码方式：<br>&lt;li&gt;PlainText 未经过Base64编码。</p>
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public string Encoding{ get; set; }
 
         /// <summary>
         /// <p>当前有效的输出起始编号，从0开始。输出过多，会冲掉旧的输出。</p>
         /// </summary>
-        [JsonProperty("AllLinesOffset")]
+        [Newtonsoft.Json.JsonProperty("AllLinesOffset")]
         public ulong? AllLinesOffset{ get; set; }
 
         /// <summary>
         /// <p>当前有效的标准输出总行数。</p>
         /// </summary>
-        [JsonProperty("AllLinesNum")]
+        [Newtonsoft.Json.JsonProperty("AllLinesNum")]
         public ulong? AllLinesNum{ get; set; }
 
 

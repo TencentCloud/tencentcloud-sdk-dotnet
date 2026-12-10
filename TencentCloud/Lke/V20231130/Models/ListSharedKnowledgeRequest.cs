@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListSharedKnowledgeRequest : AbstractModel
+    public class ListSharedKnowledgeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页序号，编码从1开始
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 分页大小，有效范围为[1,200]
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 搜索关键字
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 共享知识库类型，0普通，1公众号
         /// </summary>
-        [JsonProperty("KnowledgeTypes")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeTypes")]
         public long?[] KnowledgeTypes{ get; set; }
 
 

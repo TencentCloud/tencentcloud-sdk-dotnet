@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableLimitRuleItem : AbstractModel
+    public class EnableLimitRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("LimitRuleId")]
+        [Newtonsoft.Json.JsonProperty("LimitRuleId")]
         public long? LimitRuleId{ get; set; }
 
         /// <summary>
         /// 规则开关，0开启，1关闭
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

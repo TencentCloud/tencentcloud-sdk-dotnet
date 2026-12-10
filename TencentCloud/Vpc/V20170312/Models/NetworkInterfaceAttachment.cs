@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkInterfaceAttachment : AbstractModel
+    public class NetworkInterfaceAttachment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网卡在云主机实例内的序号。
         /// </summary>
-        [JsonProperty("DeviceIndex")]
+        [Newtonsoft.Json.JsonProperty("DeviceIndex")]
         public ulong? DeviceIndex{ get; set; }
 
         /// <summary>
         /// 云主机所有者账户信息。
         /// </summary>
-        [JsonProperty("InstanceAccountId")]
+        [Newtonsoft.Json.JsonProperty("InstanceAccountId")]
         public string InstanceAccountId{ get; set; }
 
         /// <summary>
         /// 绑定时间。
         /// </summary>
-        [JsonProperty("AttachTime")]
+        [Newtonsoft.Json.JsonProperty("AttachTime")]
         public string AttachTime{ get; set; }
 
         /// <summary>
         /// 云主机实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

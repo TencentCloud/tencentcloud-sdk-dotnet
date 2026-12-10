@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyPairPriceDetail : AbstractModel
+    public class CopyPairPriceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计费项目标识名称。取值：InstanceCount（容灾CVM实例数）、InstanceDataCapacity（容灾CVM实例数据量）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PriceName")]
+        [Newtonsoft.Json.JsonProperty("PriceName")]
         public string PriceName{ get; set; }
 
         /// <summary>
         /// 计费项目展示名称（跟随语言环境翻译）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PriceTitle")]
+        [Newtonsoft.Json.JsonProperty("PriceTitle")]
         public string PriceTitle{ get; set; }
 
         /// <summary>
         /// 该计费项每小时原价，单位：元
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public float? UnitPrice{ get; set; }
 
         /// <summary>
         /// 该计费项每小时折扣价，单位：元
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnitPriceDiscount")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscount")]
         public float? UnitPriceDiscount{ get; set; }
 
         /// <summary>
         /// 该计费项的折扣，100 表示无折扣
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public long? Discount{ get; set; }
 
         /// <summary>
         /// 计价单元，固定为 HOUR
         /// </summary>
-        [JsonProperty("ChargeUnit")]
+        [Newtonsoft.Json.JsonProperty("ChargeUnit")]
         public string ChargeUnit{ get; set; }
 
 

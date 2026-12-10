@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEdgeHostVmRequest : AbstractModel
+    public class DescribeEdgeHostVmRequest : TencentCloud.Common.AbstractModel
     {
         
 

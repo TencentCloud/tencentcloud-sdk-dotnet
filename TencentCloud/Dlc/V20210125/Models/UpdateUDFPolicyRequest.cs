@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateUDFPolicyRequest : AbstractModel
+    public class UpdateUDFPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// UDF名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 数据库名
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 数据目录名
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// UDF权限信息
         /// </summary>
-        [JsonProperty("UDFPolicyInfos")]
+        [Newtonsoft.Json.JsonProperty("UDFPolicyInfos")]
         public UDFPolicyInfo[] UDFPolicyInfos{ get; set; }
 
 

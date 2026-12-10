@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsistencyParams : AbstractModel
+    public class ConsistencyParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据内容检测参数。表中选出用来数据对比的行，占表的总行数的百分比。取值范围是整数[1-100]
         /// </summary>
-        [JsonProperty("SelectRowsPerTable")]
+        [Newtonsoft.Json.JsonProperty("SelectRowsPerTable")]
         public long? SelectRowsPerTable{ get; set; }
 
         /// <summary>
         /// 数据内容检测参数。迁移库表中，要进行数据内容检测的表，占所有表的百分比。取值范围是整数[1-100]
         /// </summary>
-        [JsonProperty("TablesSelectAll")]
+        [Newtonsoft.Json.JsonProperty("TablesSelectAll")]
         public long? TablesSelectAll{ get; set; }
 
         /// <summary>
         /// 数据数量检测，检测表行数是否一致。迁移库表中，要进行数据数量检测的表，占所有表的百分比。取值范围是整数[1-100]
         /// </summary>
-        [JsonProperty("TablesSelectCount")]
+        [Newtonsoft.Json.JsonProperty("TablesSelectCount")]
         public long? TablesSelectCount{ get; set; }
 
 

@@ -17,213 +17,211 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterContainerDetailResponse : AbstractModel
+    public class DescribeClusterContainerDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主账号AppID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>容器ID</p>
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// <p>容器启动CMD</p>
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public string Cmd{ get; set; }
 
         /// <summary>
         /// <p>容器创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>运行状态</p>
         /// </summary>
-        [JsonProperty("RunStatus")]
+        [Newtonsoft.Json.JsonProperty("RunStatus")]
         public string RunStatus{ get; set; }
 
         /// <summary>
         /// <p>隔离状态</p>
         /// </summary>
-        [JsonProperty("IsolateStatus")]
+        [Newtonsoft.Json.JsonProperty("IsolateStatus")]
         public string IsolateStatus{ get; set; }
 
         /// <summary>
         /// <p>严重风险事件数</p>
         /// </summary>
-        [JsonProperty("RiskEventCriticalCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventCriticalCount")]
         [System.Obsolete]
         public long? RiskEventCriticalCount{ get; set; }
 
         /// <summary>
         /// <p>高风险事件数</p>
         /// </summary>
-        [JsonProperty("RiskEventHighCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventHighCount")]
         [System.Obsolete]
         public long? RiskEventHighCount{ get; set; }
 
         /// <summary>
         /// <p>中风险事件数</p>
         /// </summary>
-        [JsonProperty("RiskEventMiddleCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventMiddleCount")]
         [System.Obsolete]
         public long? RiskEventMiddleCount{ get; set; }
 
         /// <summary>
         /// <p>低风险事件数</p>
         /// </summary>
-        [JsonProperty("RiskEventLowCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventLowCount")]
         [System.Obsolete]
         public long? RiskEventLowCount{ get; set; }
 
         /// <summary>
         /// <p>镜像名称</p>
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// <p>镜像ID</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>镜像大小</p>
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public string ImageSize{ get; set; }
 
         /// <summary>
         /// <p>镜像创建时间</p>
         /// </summary>
-        [JsonProperty("ImageCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ImageCreateTime")]
         public string ImageCreateTime{ get; set; }
 
         /// <summary>
         /// <p>节点名称</p>
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// <p>节点内网IP</p>
         /// </summary>
-        [JsonProperty("NodeInternalIP")]
+        [Newtonsoft.Json.JsonProperty("NodeInternalIP")]
         public string NodeInternalIP{ get; set; }
 
         /// <summary>
         /// <p>节点运行状态</p>
         /// </summary>
-        [JsonProperty("NodeRunStatus")]
+        [Newtonsoft.Json.JsonProperty("NodeRunStatus")]
         public string NodeRunStatus{ get; set; }
 
         /// <summary>
         /// <p>挂载信息列表</p>
         /// </summary>
-        [JsonProperty("Mounts")]
+        [Newtonsoft.Json.JsonProperty("Mounts")]
         public ContainerMountItem[] Mounts{ get; set; }
 
         /// <summary>
         /// <p>网络名称</p>
         /// </summary>
-        [JsonProperty("NetworkName")]
+        [Newtonsoft.Json.JsonProperty("NetworkName")]
         public string NetworkName{ get; set; }
 
         /// <summary>
         /// <p>网络模式</p>
         /// </summary>
-        [JsonProperty("NetworkMode")]
+        [Newtonsoft.Json.JsonProperty("NetworkMode")]
         public string NetworkMode{ get; set; }
 
         /// <summary>
         /// <p>网络ID</p>
         /// </summary>
-        [JsonProperty("NetworkId")]
+        [Newtonsoft.Json.JsonProperty("NetworkId")]
         public string NetworkId{ get; set; }
 
         /// <summary>
         /// <p>端点ID</p>
         /// </summary>
-        [JsonProperty("EndpointId")]
+        [Newtonsoft.Json.JsonProperty("EndpointId")]
         public string EndpointId{ get; set; }
 
         /// <summary>
         /// <p>网关地址</p>
         /// </summary>
-        [JsonProperty("Gateway")]
+        [Newtonsoft.Json.JsonProperty("Gateway")]
         public string Gateway{ get; set; }
 
         /// <summary>
         /// <p>IPv4地址</p>
         /// </summary>
-        [JsonProperty("IPv4")]
+        [Newtonsoft.Json.JsonProperty("IPv4")]
         public string IPv4{ get; set; }
 
         /// <summary>
         /// <p>IPv6地址</p>
         /// </summary>
-        [JsonProperty("IPv6")]
+        [Newtonsoft.Json.JsonProperty("IPv6")]
         public string IPv6{ get; set; }
 
         /// <summary>
         /// <p>MAC地址</p>
         /// </summary>
-        [JsonProperty("MAC")]
+        [Newtonsoft.Json.JsonProperty("MAC")]
         public string MAC{ get; set; }
 
         /// <summary>
         /// <p>容器名称</p>
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// <p>节点实例ID</p>
         /// </summary>
-        [JsonProperty("NodeInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NodeInstanceId")]
         public string NodeInstanceId{ get; set; }
 
         /// <summary>
         /// <p>容器关联节点的节点类型</p>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>容器关联节点的节点唯一ID</p>
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
         /// <summary>
         /// <p>容器关联集群的集群ca证书md5值，集群的唯一标识</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5")]
         public string ClusterCaMD5{ get; set; }
 
         /// <summary>
         /// <p>容器镜像能否关联到镜像仓库中的记录</p>
         /// </summary>
-        [JsonProperty("EnableLinkImage")]
+        [Newtonsoft.Json.JsonProperty("EnableLinkImage")]
         public bool? EnableLinkImage{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

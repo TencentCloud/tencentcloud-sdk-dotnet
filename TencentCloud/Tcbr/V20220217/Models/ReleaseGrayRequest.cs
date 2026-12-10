@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseGrayRequest : AbstractModel
+    public class ReleaseGrayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境Id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 服务名
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
         /// 灰度类型
         /// </summary>
-        [JsonProperty("GrayType")]
+        [Newtonsoft.Json.JsonProperty("GrayType")]
         public string GrayType{ get; set; }
 
         /// <summary>
         /// 流量类型
         /// </summary>
-        [JsonProperty("TrafficType")]
+        [Newtonsoft.Json.JsonProperty("TrafficType")]
         public string TrafficType{ get; set; }
 
         /// <summary>
         /// 流量策略
         /// </summary>
-        [JsonProperty("VersionFlowItems")]
+        [Newtonsoft.Json.JsonProperty("VersionFlowItems")]
         public VersionFlowInfo[] VersionFlowItems{ get; set; }
 
         /// <summary>
         /// 操作标识
         /// </summary>
-        [JsonProperty("OperatorRemark")]
+        [Newtonsoft.Json.JsonProperty("OperatorRemark")]
         public string OperatorRemark{ get; set; }
 
         /// <summary>
         /// 流量比例
         /// </summary>
-        [JsonProperty("GrayFlowRatio")]
+        [Newtonsoft.Json.JsonProperty("GrayFlowRatio")]
         public long? GrayFlowRatio{ get; set; }
 
 

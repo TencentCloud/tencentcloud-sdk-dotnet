@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GrantResourcesByAccountsRequest : AbstractModel
+    public class GrantResourcesByAccountsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         ///  
         /// </summary>
-        [JsonProperty("Operations")]
+        [Newtonsoft.Json.JsonProperty("Operations")]
         public GrantResourceOperationByAccounts[] Operations{ get; set; }
 
 

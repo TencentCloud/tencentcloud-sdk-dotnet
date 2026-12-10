@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HPCGPUInfo : AbstractModel
+    public class HPCGPUInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// GPU类型
         /// </summary>
-        [JsonProperty("GPUType")]
+        [Newtonsoft.Json.JsonProperty("GPUType")]
         public string GPUType{ get; set; }
 
         /// <summary>
         /// GPU数量
         /// </summary>
-        [JsonProperty("GPUCount")]
+        [Newtonsoft.Json.JsonProperty("GPUCount")]
         public float? GPUCount{ get; set; }
 
 

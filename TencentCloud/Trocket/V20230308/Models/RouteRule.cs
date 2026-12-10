@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RouteRule : AbstractModel
+    public class RouteRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>路由匹配条件</p>
         /// </summary>
-        [JsonProperty("MatchCondition")]
+        [Newtonsoft.Json.JsonProperty("MatchCondition")]
         public string MatchCondition{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("TargetConsumerLabel")]
+        [Newtonsoft.Json.JsonProperty("TargetConsumerLabel")]
         public string TargetConsumerLabel{ get; set; }
 
 

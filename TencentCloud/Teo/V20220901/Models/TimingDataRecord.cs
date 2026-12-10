@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimingDataRecord : AbstractModel
+    public class TimingDataRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询维度值。
         /// </summary>
-        [JsonProperty("TypeKey")]
+        [Newtonsoft.Json.JsonProperty("TypeKey")]
         public string TypeKey{ get; set; }
 
         /// <summary>
         /// <code>Integer</code> 类型的详细时序数据，查询指标值类型为 <code>Integer</code> 指标会由本字段返回对应时序数据。<br> **注意**：若查询指标未明确说明指标值类型，默认由本字段返回数据。
         /// </summary>
-        [JsonProperty("TypeValue")]
+        [Newtonsoft.Json.JsonProperty("TypeValue")]
         public TimingTypeValue[] TypeValue{ get; set; }
 
         /// <summary>
         /// <code>Float</code> 类型的详细时序数据，查询指标值类型为 <code>Float</code> 指标会由本字段返回对应时序数据。
         /// </summary>
-        [JsonProperty("FloatTypeValue")]
+        [Newtonsoft.Json.JsonProperty("FloatTypeValue")]
         public FloatTimingTypeValue[] FloatTypeValue{ get; set; }
 
 

@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterCheckItem : AbstractModel
+    public class ClusterCheckItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一的检测项的ID
         /// </summary>
-        [JsonProperty("CheckItemId")]
+        [Newtonsoft.Json.JsonProperty("CheckItemId")]
         public long? CheckItemId{ get; set; }
 
         /// <summary>
         /// 风险项的名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 检测项详细描述。
         /// </summary>
-        [JsonProperty("ItemDetail")]
+        [Newtonsoft.Json.JsonProperty("ItemDetail")]
         public string ItemDetail{ get; set; }
 
         /// <summary>
         /// 威胁等级。严重Serious,高危High,中危Middle,提示Hint
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// 检查对象、风险对象.Runc,Kubelet,Containerd,Pods
         /// </summary>
-        [JsonProperty("RiskTarget")]
+        [Newtonsoft.Json.JsonProperty("RiskTarget")]
         public string RiskTarget{ get; set; }
 
         /// <summary>
         /// 风险类别,漏洞风险CVERisk,配置风险ConfigRisk
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// 检测项所属的风险类型,权限提升:PrivilegePromotion,拒绝服务:RefuseService,目录穿越:DirectoryEscape,未授权访问:UnauthorizedAccess,权限许可和访问控制问题:PrivilegeAndAccessControl,敏感信息泄露:SensitiveInfoLeak
         /// </summary>
-        [JsonProperty("RiskAttribute")]
+        [Newtonsoft.Json.JsonProperty("RiskAttribute")]
         public string RiskAttribute{ get; set; }
 
         /// <summary>
         /// 风险特征,Tag.存在EXP:ExistEXP,存在POD:ExistPOC,无需重启:NoNeedReboot, 服务重启:ServerRestart,远程信息泄露:RemoteInfoLeak,远程拒绝服务:RemoteRefuseService,远程利用:RemoteExploit,远程执行:RemoteExecute
         /// </summary>
-        [JsonProperty("RiskProperty")]
+        [Newtonsoft.Json.JsonProperty("RiskProperty")]
         public string RiskProperty{ get; set; }
 
         /// <summary>
         /// CVE编号
         /// </summary>
-        [JsonProperty("CVENumber")]
+        [Newtonsoft.Json.JsonProperty("CVENumber")]
         public string CVENumber{ get; set; }
 
         /// <summary>
         /// 披露时间
         /// </summary>
-        [JsonProperty("DiscoverTime")]
+        [Newtonsoft.Json.JsonProperty("DiscoverTime")]
         public string DiscoverTime{ get; set; }
 
         /// <summary>
         /// 解决方案
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// CVSS信息,用于画图
         /// </summary>
-        [JsonProperty("CVSS")]
+        [Newtonsoft.Json.JsonProperty("CVSS")]
         public string CVSS{ get; set; }
 
         /// <summary>
         /// CVSS分数
         /// </summary>
-        [JsonProperty("CVSSScore")]
+        [Newtonsoft.Json.JsonProperty("CVSSScore")]
         public string CVSSScore{ get; set; }
 
         /// <summary>
         /// 参考连接
         /// </summary>
-        [JsonProperty("RelateLink")]
+        [Newtonsoft.Json.JsonProperty("RelateLink")]
         public string RelateLink{ get; set; }
 
         /// <summary>
         /// 影响类型，为Node或者Workload
         /// </summary>
-        [JsonProperty("AffectedType")]
+        [Newtonsoft.Json.JsonProperty("AffectedType")]
         public string AffectedType{ get; set; }
 
         /// <summary>
         /// 受影响的版本信息
         /// </summary>
-        [JsonProperty("AffectedVersion")]
+        [Newtonsoft.Json.JsonProperty("AffectedVersion")]
         public string AffectedVersion{ get; set; }
 
         /// <summary>
         /// 忽略的资产数量
         /// </summary>
-        [JsonProperty("IgnoredAssetNum")]
+        [Newtonsoft.Json.JsonProperty("IgnoredAssetNum")]
         public long? IgnoredAssetNum{ get; set; }
 
         /// <summary>
         /// 是否忽略该检测项
         /// </summary>
-        [JsonProperty("IsIgnored")]
+        [Newtonsoft.Json.JsonProperty("IsIgnored")]
         public bool? IsIgnored{ get; set; }
 
         /// <summary>
         /// 受影响评估
         /// </summary>
-        [JsonProperty("RiskAssessment")]
+        [Newtonsoft.Json.JsonProperty("RiskAssessment")]
         public string RiskAssessment{ get; set; }
 
 

@@ -17,140 +17,138 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEDRScanTaskDetailResponse : AbstractModel
+    public class DescribeEDRScanTaskDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>整体状态：WAIT/SCANNING/FINISHED/FAILED/CANCELED/TERMINATED/TIMEOUT</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>任务类型：HOST/CONTAINER</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>触发方式：MANUAL/CYCLE</p>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// <p>任务开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>任务结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>检测模式：full/quick/include/exclude</p>
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string ScanType{ get; set; }
 
         /// <summary>
         /// <p>自选路径列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomPaths")]
+        [Newtonsoft.Json.JsonProperty("CustomPaths")]
         public string[] CustomPaths{ get; set; }
 
         /// <summary>
         /// <p>超时时间（秒）</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// <p>是否开启深度检测：0-否/1-是</p>
         /// </summary>
-        [JsonProperty("EnableMemShellScan")]
+        [Newtonsoft.Json.JsonProperty("EnableMemShellScan")]
         public long? EnableMemShellScan{ get; set; }
 
         /// <summary>
         /// <p>创建者账号AppId</p>
         /// </summary>
-        [JsonProperty("CreateAppID")]
+        [Newtonsoft.Json.JsonProperty("CreateAppID")]
         public ulong? CreateAppID{ get; set; }
 
         /// <summary>
         /// <p>任务创建者账号名称（后端富化）</p>
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// <p>创建者云类型</p>
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
         /// <p>任务总资产数</p>
         /// </summary>
-        [JsonProperty("TotalAssetCount")]
+        [Newtonsoft.Json.JsonProperty("TotalAssetCount")]
         public long? TotalAssetCount{ get; set; }
 
         /// <summary>
         /// <p>已完成资产数</p>
         /// </summary>
-        [JsonProperty("FinishedAssetCount")]
+        [Newtonsoft.Json.JsonProperty("FinishedAssetCount")]
         public long? FinishedAssetCount{ get; set; }
 
         /// <summary>
         /// <p>风险资产数</p>
         /// </summary>
-        [JsonProperty("RiskAssetCount")]
+        [Newtonsoft.Json.JsonProperty("RiskAssetCount")]
         public long? RiskAssetCount{ get; set; }
 
         /// <summary>
         /// <p>主机资产列表（TaskType=HOST时有值）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostList")]
+        [Newtonsoft.Json.JsonProperty("HostList")]
         public EDRScanTaskHostItem[] HostList{ get; set; }
 
         /// <summary>
         /// <p>容器资产列表（TaskType=CONTAINER时有值）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContainerList")]
+        [Newtonsoft.Json.JsonProperty("ContainerList")]
         public EDRScanTaskContainerItem[] ContainerList{ get; set; }
 
         /// <summary>
         /// <p>当前筛选条件下资产列表总条数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

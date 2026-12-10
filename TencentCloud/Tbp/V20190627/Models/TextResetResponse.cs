@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Tbp.V20190627.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextResetResponse : AbstractModel
+    public class TextResetResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前会话状态{会话开始: START; 会话中: COUTINUE; 会话结束: COMPLETE}。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DialogStatus")]
+        [Newtonsoft.Json.JsonProperty("DialogStatus")]
         public string DialogStatus{ get; set; }
 
         /// <summary>
         /// 匹配到的机器人名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BotName")]
+        [Newtonsoft.Json.JsonProperty("BotName")]
         public string BotName{ get; set; }
 
         /// <summary>
         /// 匹配到的意图名称。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntentName")]
+        [Newtonsoft.Json.JsonProperty("IntentName")]
         public string IntentName{ get; set; }
 
         /// <summary>
         /// 槽位信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SlotInfoList")]
+        [Newtonsoft.Json.JsonProperty("SlotInfoList")]
         public SlotInfo[] SlotInfoList{ get; set; }
 
         /// <summary>
         /// 原始的用户说法。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputText")]
+        [Newtonsoft.Json.JsonProperty("InputText")]
         public string InputText{ get; set; }
 
         /// <summary>
         /// 机器人应答。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseMessage")]
+        [Newtonsoft.Json.JsonProperty("ResponseMessage")]
         public ResponseMessage ResponseMessage{ get; set; }
 
         /// <summary>
         /// 透传字段，由用户自定义的WebService服务返回。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionAttributes")]
+        [Newtonsoft.Json.JsonProperty("SessionAttributes")]
         public string SessionAttributes{ get; set; }
 
         /// <summary>
         /// 结果类型 {中间逻辑出错:0; 任务型机器人:1; 问答型机器人:2; 闲聊型机器人:3; 未匹配上，返回预设兜底话术:5; 未匹配上，返回相似问题列表:6}。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultType")]
+        [Newtonsoft.Json.JsonProperty("ResultType")]
         public string ResultType{ get; set; }
 
         /// <summary>
         /// 机器人对话的应答文本。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseText")]
+        [Newtonsoft.Json.JsonProperty("ResponseText")]
         public string ResponseText{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcedureReviewAudioVideoTaskInput : AbstractModel
+    public class ProcedureReviewAudioVideoTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审核模板。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Cover：封面。</li>
         /// 不填或填空数组时，默认为审核 Media。
         /// </summary>
-        [JsonProperty("ReviewContents")]
+        [Newtonsoft.Json.JsonProperty("ReviewContents")]
         public string[] ReviewContents{ get; set; }
 
 

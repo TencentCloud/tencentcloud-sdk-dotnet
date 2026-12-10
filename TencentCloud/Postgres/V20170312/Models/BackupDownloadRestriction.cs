@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupDownloadRestriction : AbstractModel
+    public class BackupDownloadRestriction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份文件下载限制类型，NONE 无限制，内外网都可以下载；INTRANET 只允许内网下载；CUSTOMIZE 自定义限制下载的vpc或ip。当该参数取值为CUSTOMIZE 时，vpc或ip信息至少填写一项
         /// </summary>
-        [JsonProperty("RestrictionType")]
+        [Newtonsoft.Json.JsonProperty("RestrictionType")]
         public string RestrictionType{ get; set; }
 
         /// <summary>
         /// vpc限制效力，ALLOW 允许；DENY 拒绝。
         /// </summary>
-        [JsonProperty("VpcRestrictionEffect")]
+        [Newtonsoft.Json.JsonProperty("VpcRestrictionEffect")]
         public string VpcRestrictionEffect{ get; set; }
 
         /// <summary>
         /// 允许或拒绝下载备份文件的vpcId列表。
         /// </summary>
-        [JsonProperty("VpcIdSet")]
+        [Newtonsoft.Json.JsonProperty("VpcIdSet")]
         public string[] VpcIdSet{ get; set; }
 
         /// <summary>
         /// ip限制效力，ALLOW 允许；DENY 拒绝。
         /// </summary>
-        [JsonProperty("IpRestrictionEffect")]
+        [Newtonsoft.Json.JsonProperty("IpRestrictionEffect")]
         public string IpRestrictionEffect{ get; set; }
 
         /// <summary>
         /// 允许或拒绝下载备份文件的ip列表。
         /// </summary>
-        [JsonProperty("IpSet")]
+        [Newtonsoft.Json.JsonProperty("IpSet")]
         public string[] IpSet{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tms.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HitSnippetInfo : AbstractModel
+    public class HitSnippetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>命中的文本片段（明文），已还原到预处理前的原文，注意该字段内容在原文中可能不连续，需要结合HitSnippetInfos[].Positions来还原出所在原文位置</p>
         /// </summary>
-        [JsonProperty("Snippet")]
+        [Newtonsoft.Json.JsonProperty("Snippet")]
         public string Snippet{ get; set; }
 
         /// <summary>
         /// <p>原子能力类型，如果是业务自定义库命中，会给出词库名称</p>
         /// </summary>
-        [JsonProperty("AtomicName")]
+        [Newtonsoft.Json.JsonProperty("AtomicName")]
         public string AtomicName{ get; set; }
 
         /// <summary>
         /// <p>原子能力ID，如果是业务自定义库导致命中本次审核标签，该值是词库ID</p>
         /// </summary>
-        [JsonProperty("AtomicId")]
+        [Newtonsoft.Json.JsonProperty("AtomicId")]
         public string AtomicId{ get; set; }
 
         /// <summary>
         /// <p>该命中片段在原文中的位置列表，由于文本片段在原文中可能不连续，它可能是有多段位置信息</p>
         /// </summary>
-        [JsonProperty("Positions")]
+        [Newtonsoft.Json.JsonProperty("Positions")]
         public HitPosition[] Positions{ get; set; }
 
 

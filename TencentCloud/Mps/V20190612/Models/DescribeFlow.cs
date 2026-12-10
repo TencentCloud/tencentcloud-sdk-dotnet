@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlow : AbstractModel
+    public class DescribeFlow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>流Id。</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// <p>流名称。</p>
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// <p>流状态，目前有IDLE/RUNNING。</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>最大带宽值。</p>
         /// </summary>
-        [JsonProperty("MaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidth")]
         public long? MaxBandwidth{ get; set; }
 
         /// <summary>
         /// <p>输入组。</p>
         /// </summary>
-        [JsonProperty("InputGroup")]
+        [Newtonsoft.Json.JsonProperty("InputGroup")]
         public DescribeInput[] InputGroup{ get; set; }
 
         /// <summary>
         /// <p>输出组。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputGroup")]
+        [Newtonsoft.Json.JsonProperty("OutputGroup")]
         public DescribeOutput[] OutputGroup{ get; set; }
 
         /// <summary>
         /// <p>该Flow关联的媒体传输事件EventId。</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// <p>媒体传输输入流所属的区域，取值和InputRegion相同。</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>该Flow允许创建的输入协议</p>
         /// </summary>
-        [JsonProperty("AllowedInputProtocols")]
+        [Newtonsoft.Json.JsonProperty("AllowedInputProtocols")]
         public string[] AllowedInputProtocols{ get; set; }
 
         /// <summary>
         /// <p>该Flow允许创建的输出协议</p>
         /// </summary>
-        [JsonProperty("AllowedOutputProtocols")]
+        [Newtonsoft.Json.JsonProperty("AllowedOutputProtocols")]
         public string[] AllowedOutputProtocols{ get; set; }
 
 

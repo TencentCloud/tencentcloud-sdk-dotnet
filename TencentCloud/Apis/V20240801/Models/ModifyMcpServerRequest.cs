@@ -17,193 +17,191 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMcpServerRequest : AbstractModel
+    public class ModifyMcpServerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>mcp server ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>模式：proxy代理模式； wrap封装模式；</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>版本号：2024-11-05 2025-03-26</p>
         /// </summary>
-        [JsonProperty("McpVersion")]
+        [Newtonsoft.Json.JsonProperty("McpVersion")]
         public string McpVersion{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>封装服务列表</p>
         /// </summary>
-        [JsonProperty("WrapServices")]
+        [Newtonsoft.Json.JsonProperty("WrapServices")]
         public string[] WrapServices{ get; set; }
 
         /// <summary>
         /// <p>负载方式，robin random consistentHash</p>
         /// </summary>
-        [JsonProperty("TargetSelect")]
+        [Newtonsoft.Json.JsonProperty("TargetSelect")]
         public string TargetSelect{ get; set; }
 
         /// <summary>
         /// <p>目标服务器</p>
         /// </summary>
-        [JsonProperty("TargetHosts")]
+        [Newtonsoft.Json.JsonProperty("TargetHosts")]
         public TargetHostDTO[] TargetHosts{ get; set; }
 
         /// <summary>
         /// <p>后端协议：http https</p>
         /// </summary>
-        [JsonProperty("HttpProtocolType")]
+        [Newtonsoft.Json.JsonProperty("HttpProtocolType")]
         public string HttpProtocolType{ get; set; }
 
         /// <summary>
         /// <p>证书检查</p>
         /// </summary>
-        [JsonProperty("CheckTargetCertsError")]
+        [Newtonsoft.Json.JsonProperty("CheckTargetCertsError")]
         public bool? CheckTargetCertsError{ get; set; }
 
         /// <summary>
         /// <p>目标路径</p>
         /// </summary>
-        [JsonProperty("TargetPath")]
+        [Newtonsoft.Json.JsonProperty("TargetPath")]
         public string TargetPath{ get; set; }
 
         /// <summary>
         /// <p>流量控制开启状态</p>
         /// </summary>
-        [JsonProperty("InvokeLimitConfigStatus")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfigStatus")]
         [System.Obsolete]
         public bool? InvokeLimitConfigStatus{ get; set; }
 
         /// <summary>
         /// <p>流量控制配置</p>
         /// </summary>
-        [JsonProperty("InvokeLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfig")]
         [System.Obsolete]
         public InvokeLimitConfigDTO InvokeLimitConfig{ get; set; }
 
         /// <summary>
         /// <p>IP白名单开启状态</p>
         /// </summary>
-        [JsonProperty("IpWhiteStatus")]
+        [Newtonsoft.Json.JsonProperty("IpWhiteStatus")]
         public bool? IpWhiteStatus{ get; set; }
 
         /// <summary>
         /// <p>IP白名单配置</p>
         /// </summary>
-        [JsonProperty("IpWhiteConfig")]
+        [Newtonsoft.Json.JsonProperty("IpWhiteConfig")]
         public IpConfig IpWhiteConfig{ get; set; }
 
         /// <summary>
         /// <p>IP黑名单开启状态</p>
         /// </summary>
-        [JsonProperty("IpBlackStatus")]
+        [Newtonsoft.Json.JsonProperty("IpBlackStatus")]
         public bool? IpBlackStatus{ get; set; }
 
         /// <summary>
         /// <p>IP黑名单配置</p>
         /// </summary>
-        [JsonProperty("IpBlackConfig")]
+        [Newtonsoft.Json.JsonProperty("IpBlackConfig")]
         public IpConfig IpBlackConfig{ get; set; }
 
         /// <summary>
         /// <p>目标Host类型 0 默认 1 vpc</p>
         /// </summary>
-        [JsonProperty("TargetHostType")]
+        [Newtonsoft.Json.JsonProperty("TargetHostType")]
         public long? TargetHostType{ get; set; }
 
         /// <summary>
         /// <p>自定义host</p>
         /// </summary>
-        [JsonProperty("CustomHttpHost")]
+        [Newtonsoft.Json.JsonProperty("CustomHttpHost")]
         public string CustomHttpHost{ get; set; }
 
         /// <summary>
         /// <p>Http 请求host类型：useRequestHost 保持源请求；host targetHost 修正为源站host； customHost 自定义host</p>
         /// </summary>
-        [JsonProperty("HttpHostType")]
+        [Newtonsoft.Json.JsonProperty("HttpHostType")]
         public string HttpHostType{ get; set; }
 
         /// <summary>
         /// <p>请求的超时时间</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// <p>安全规则集</p>
         /// </summary>
-        [JsonProperty("McpSecurityRules")]
+        [Newtonsoft.Json.JsonProperty("McpSecurityRules")]
         public McpSecurityRule[] McpSecurityRules{ get; set; }
 
         /// <summary>
         /// <p>工具集配置（openapi可能会用到）</p>
         /// </summary>
-        [JsonProperty("ToolConfigs")]
+        [Newtonsoft.Json.JsonProperty("ToolConfigs")]
         public ToolConfigDTO[] ToolConfigs{ get; set; }
 
         /// <summary>
         /// <p>封装的API分组ID</p>
         /// </summary>
-        [JsonProperty("WrapPaasID")]
+        [Newtonsoft.Json.JsonProperty("WrapPaasID")]
         public string WrapPaasID{ get; set; }
 
         /// <summary>
         /// <p>插件配置</p>
         /// </summary>
-        [JsonProperty("PluginConfigs")]
+        [Newtonsoft.Json.JsonProperty("PluginConfigs")]
         public PluginConfigDTO[] PluginConfigs{ get; set; }
 
         /// <summary>
         /// <p>是否忽略健康检查</p>
         /// </summary>
-        [JsonProperty("IgnoreHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("IgnoreHealthCheck")]
         public bool? IgnoreHealthCheck{ get; set; }
 
         /// <summary>
         /// <p>凭据ID</p>
         /// </summary>
-        [JsonProperty("CredentialID")]
+        [Newtonsoft.Json.JsonProperty("CredentialID")]
         public string CredentialID{ get; set; }
 
         /// <summary>
         /// <p>访问域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>访问协议</p><p>枚举值：</p><ul><li>http： http</li><li>https： https</li></ul>
         /// </summary>
-        [JsonProperty("RequestProtocolType")]
+        [Newtonsoft.Json.JsonProperty("RequestProtocolType")]
         public string RequestProtocolType{ get; set; }
 
 

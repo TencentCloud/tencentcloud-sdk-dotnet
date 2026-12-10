@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTargetsInTargetGroupRequest : AbstractModel
+    public class ModifyTargetsInTargetGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标组 ID，格式为 lbtg- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// 需要修改的后端服务列表。
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public TargetToModify[] Targets{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **false**（默认）：发送普通请求，直接修改后端服务信息。 
         /// - **true**：发送预览请求，检查修改后端服务的参数、格式、业务限制等是否符合要求。
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisResult : AbstractModel
+    public class AiAnalysisResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,37 +30,37 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>FrameTag：智能按帧标签</li>
         /// <li>Highlight：智能精彩集锦</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 视频内容分析智能分类任务的查询结果，当任务类型为 Classification 时有效。
         /// </summary>
-        [JsonProperty("ClassificationTask")]
+        [Newtonsoft.Json.JsonProperty("ClassificationTask")]
         public AiAnalysisTaskClassificationResult ClassificationTask{ get; set; }
 
         /// <summary>
         /// 视频内容分析智能封面任务的查询结果，当任务类型为 Cover 时有效。
         /// </summary>
-        [JsonProperty("CoverTask")]
+        [Newtonsoft.Json.JsonProperty("CoverTask")]
         public AiAnalysisTaskCoverResult CoverTask{ get; set; }
 
         /// <summary>
         /// 视频内容分析智能标签任务的查询结果，当任务类型为 Tag 时有效。
         /// </summary>
-        [JsonProperty("TagTask")]
+        [Newtonsoft.Json.JsonProperty("TagTask")]
         public AiAnalysisTaskTagResult TagTask{ get; set; }
 
         /// <summary>
         /// 视频内容分析智能按帧标签任务的查询结果，当任务类型为 FrameTag 时有效。
         /// </summary>
-        [JsonProperty("FrameTagTask")]
+        [Newtonsoft.Json.JsonProperty("FrameTagTask")]
         public AiAnalysisTaskFrameTagResult FrameTagTask{ get; set; }
 
         /// <summary>
         /// 视频内容分析智能精彩集锦任务的查询结果，当任务类型为 Highlight 时有效。
         /// </summary>
-        [JsonProperty("HighlightTask")]
+        [Newtonsoft.Json.JsonProperty("HighlightTask")]
         public AiAnalysisTaskHighlightResult HighlightTask{ get; set; }
 
 

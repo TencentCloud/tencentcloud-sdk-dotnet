@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceCertificate : AbstractModel
+    public class DeviceCertificate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备TID
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
         /// <summary>
         /// 设备初始证书信息，base64编码
         /// </summary>
-        [JsonProperty("Certificate")]
+        [Newtonsoft.Json.JsonProperty("Certificate")]
         public string Certificate{ get; set; }
 
         /// <summary>
         /// 设备私钥下载地址
         /// </summary>
-        [JsonProperty("WhiteBoxSoUrl")]
+        [Newtonsoft.Json.JsonProperty("WhiteBoxSoUrl")]
         public string WhiteBoxSoUrl{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Score : AbstractModel
+    public class Score : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>风险分值，范围[1, 1000]，分值越大，风险越高</p>
         /// </summary>
-        [JsonProperty("RiskScore")]
+        [Newtonsoft.Json.JsonProperty("RiskScore")]
         public long? RiskScore{ get; set; }
 
         /// <summary>
         /// <p>风险标签</p>
         /// </summary>
-        [JsonProperty("RiskLabels")]
+        [Newtonsoft.Json.JsonProperty("RiskLabels")]
         public RiskLabel[] RiskLabels{ get; set; }
 
 

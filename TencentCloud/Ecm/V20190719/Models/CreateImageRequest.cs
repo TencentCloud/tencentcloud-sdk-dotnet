@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateImageRequest : AbstractModel
+    public class CreateImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像名称。
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 需要制作镜像的实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 镜像描述。
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// FALSE：表示开机状态制作，目前不支持，需要先手动关机
         /// 默认取值：FALSE。
         /// </summary>
-        [JsonProperty("ForcePoweroff")]
+        [Newtonsoft.Json.JsonProperty("ForcePoweroff")]
         public string ForcePoweroff{ get; set; }
 
 

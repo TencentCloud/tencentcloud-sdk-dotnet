@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bpaas.V20181217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetBpaasApproveDetailRequest : AbstractModel
+    public class GetBpaasApproveDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审批id
         /// </summary>
-        [JsonProperty("ApproveId")]
+        [Newtonsoft.Json.JsonProperty("ApproveId")]
         public ulong? ApproveId{ get; set; }
 
 

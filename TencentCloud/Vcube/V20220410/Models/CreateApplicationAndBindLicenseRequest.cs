@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationAndBindLicenseRequest : AbstractModel
+    public class CreateApplicationAndBindLicenseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用名</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>应用ID</p>
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// <p>包名</p>
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// <p>鸿蒙包包名</p>
         /// </summary>
-        [JsonProperty("BundleName")]
+        [Newtonsoft.Json.JsonProperty("BundleName")]
         public string BundleName{ get; set; }
 
         /// <summary>
         /// <p>资源包ID</p>
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
         /// <summary>
         /// <p>营业执照</p>
         /// </summary>
-        [JsonProperty("CompanyPermit")]
+        [Newtonsoft.Json.JsonProperty("CompanyPermit")]
         public string CompanyPermit{ get; set; }
 
         /// <summary>
         /// <p>公司类型</p>
         /// </summary>
-        [JsonProperty("CompanyType")]
+        [Newtonsoft.Json.JsonProperty("CompanyType")]
         public string CompanyType{ get; set; }
 
         /// <summary>
         /// <p>公司名称</p>
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// <p>优图资源id列表</p>
         /// </summary>
-        [JsonProperty("XMagicResourceIds")]
+        [Newtonsoft.Json.JsonProperty("XMagicResourceIds")]
         public string[] XMagicResourceIds{ get; set; }
 
         /// <summary>
         /// <p>Mac 进程名</p>
         /// </summary>
-        [JsonProperty("MacBundleId")]
+        [Newtonsoft.Json.JsonProperty("MacBundleId")]
         public string MacBundleId{ get; set; }
 
         /// <summary>
         /// <p>Windows 进程名</p>
         /// </summary>
-        [JsonProperty("WinProcessName")]
+        [Newtonsoft.Json.JsonProperty("WinProcessName")]
         public string WinProcessName{ get; set; }
 
         /// <summary>
         /// <p>要开通的域名列表</p>
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
         /// <summary>
         /// <p>要开通的端，web/mobile/pc</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
 

@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Condition : AbstractModel
+    public class Condition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警通知频率</p>
         /// </summary>
-        [JsonProperty("AlarmNotifyPeriod")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyPeriod")]
         public long? AlarmNotifyPeriod{ get; set; }
 
         /// <summary>
         /// <p>重复通知策略预定义（0 - 只告警一次， 1 - 指数告警，2 - 连接告警）</p>
         /// </summary>
-        [JsonProperty("AlarmNotifyType")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyType")]
         public long? AlarmNotifyType{ get; set; }
 
         /// <summary>
         /// <p>检测方式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CalcType")]
+        [Newtonsoft.Json.JsonProperty("CalcType")]
         public string CalcType{ get; set; }
 
         /// <summary>
         /// <p>检测值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CalcValue")]
+        [Newtonsoft.Json.JsonProperty("CalcValue")]
         public string CalcValue{ get; set; }
 
         /// <summary>
         /// <p>持续时间，单位秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContinueTime")]
+        [Newtonsoft.Json.JsonProperty("ContinueTime")]
         public string ContinueTime{ get; set; }
 
         /// <summary>
         /// <p>指标ID</p>
         /// </summary>
-        [JsonProperty("MetricID")]
+        [Newtonsoft.Json.JsonProperty("MetricID")]
         public long? MetricID{ get; set; }
 
         /// <summary>
         /// <p>指标展示名称（对外）</p>
         /// </summary>
-        [JsonProperty("MetricDisplayName")]
+        [Newtonsoft.Json.JsonProperty("MetricDisplayName")]
         public string MetricDisplayName{ get; set; }
 
         /// <summary>
         /// <p>周期</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// <p>规则ID</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// <p>指标单位</p>
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// <p>是否为高级指标，0：否；1：是</p>
         /// </summary>
-        [JsonProperty("IsAdvanced")]
+        [Newtonsoft.Json.JsonProperty("IsAdvanced")]
         public long? IsAdvanced{ get; set; }
 
         /// <summary>
         /// <p>是否开通高级指标，0：否；1：是</p>
         /// </summary>
-        [JsonProperty("IsOpen")]
+        [Newtonsoft.Json.JsonProperty("IsOpen")]
         public long? IsOpen{ get; set; }
 
         /// <summary>
         /// <p>产品ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>告警分级阈值配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HierarchicalValue")]
+        [Newtonsoft.Json.JsonProperty("HierarchicalValue")]
         public AlarmHierarchicalValue HierarchicalValue{ get; set; }
 
         /// <summary>
         /// <p>指标类型，用于区分动态指标</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
 

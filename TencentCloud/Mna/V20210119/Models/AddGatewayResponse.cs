@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddGatewayResponse : AbstractModel
+    public class AddGatewayResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关ID。</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>网关鉴权 Token。</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// <p>网关注册地址。</p>
         /// </summary>
-        [JsonProperty("RegisterCenterUrl")]
+        [Newtonsoft.Json.JsonProperty("RegisterCenterUrl")]
         public string RegisterCenterUrl{ get; set; }
 
         /// <summary>
         /// <p>网关上报地址。</p>
         /// </summary>
-        [JsonProperty("TelemetryUrl")]
+        [Newtonsoft.Json.JsonProperty("TelemetryUrl")]
         public string TelemetryUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

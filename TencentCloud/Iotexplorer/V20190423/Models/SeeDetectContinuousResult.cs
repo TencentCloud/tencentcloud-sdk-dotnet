@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeDetectContinuousResult : AbstractModel
+    public class SeeDetectContinuousResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测标签是否在当前区间内持续
         /// </summary>
-        [JsonProperty("IsContinuousInRange")]
+        [Newtonsoft.Json.JsonProperty("IsContinuousInRange")]
         public bool? IsContinuousInRange{ get; set; }
 
 

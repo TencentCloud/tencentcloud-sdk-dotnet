@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransferToAgentItem : AbstractModel
+    public class TransferToAgentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>转智能体的function calling 名称</p>
         /// </summary>
-        [JsonProperty("TransferToAgentName")]
+        [Newtonsoft.Json.JsonProperty("TransferToAgentName")]
         public string TransferToAgentName{ get; set; }
 
         /// <summary>
         /// <p>转智能体描述</p>
         /// </summary>
-        [JsonProperty("TransferToAgentDesc")]
+        [Newtonsoft.Json.JsonProperty("TransferToAgentDesc")]
         public string TransferToAgentDesc{ get; set; }
 
         /// <summary>
         /// <p>目标智能体ID</p>
         /// </summary>
-        [JsonProperty("TransferToAgentId")]
+        [Newtonsoft.Json.JsonProperty("TransferToAgentId")]
         public ulong? TransferToAgentId{ get; set; }
 
 

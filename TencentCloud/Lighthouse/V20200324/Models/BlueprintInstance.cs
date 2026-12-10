@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlueprintInstance : AbstractModel
+    public class BlueprintInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像信息。
         /// </summary>
-        [JsonProperty("Blueprint")]
+        [Newtonsoft.Json.JsonProperty("Blueprint")]
         public Blueprint Blueprint{ get; set; }
 
         /// <summary>
         /// 软件列表。
         /// </summary>
-        [JsonProperty("SoftwareSet")]
+        [Newtonsoft.Json.JsonProperty("SoftwareSet")]
         public Software[] SoftwareSet{ get; set; }
 
         /// <summary>
         /// 实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

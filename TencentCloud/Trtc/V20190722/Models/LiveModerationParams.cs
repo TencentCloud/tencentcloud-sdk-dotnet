@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveModerationParams : AbstractModel
+    public class LiveModerationParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AI 内容理解任务类型</p><p>枚举值：</p><ul><li>1： 音频切片理解</li><li>2： 视频截帧理解</li><li>3： 音视切片+视频截帧理解 </li></ul><p>默认值：3</p>
         /// </summary>
-        [JsonProperty("ModerationType")]
+        [Newtonsoft.Json.JsonProperty("ModerationType")]
         public ulong? ModerationType{ get; set; }
 
         /// <summary>
         /// <p>持续没有上行推流的状态超过MaxIdleTime的时长，自动停止切片。</p><p>取值范围：[30, 1800]</p><p>单位：秒</p><p>默认值：30</p>
         /// </summary>
-        [JsonProperty("MaxIdleTime")]
+        [Newtonsoft.Json.JsonProperty("MaxIdleTime")]
         public ulong? MaxIdleTime{ get; set; }
 
         /// <summary>
         /// <p>视频截帧间隔</p><p>取值范围：[1, 60]</p><p>单位：秒</p><p>默认值：5</p>
         /// </summary>
-        [JsonProperty("SliceVideo")]
+        [Newtonsoft.Json.JsonProperty("SliceVideo")]
         public ulong? SliceVideo{ get; set; }
 
         /// <summary>
         /// <p>音频切片时长</p><p>取值范围：[5, 60]</p><p>单位：秒</p><p>默认值：15</p>
         /// </summary>
-        [JsonProperty("SliceAudio")]
+        [Newtonsoft.Json.JsonProperty("SliceAudio")]
         public ulong? SliceAudio{ get; set; }
 
         /// <summary>
         /// <p>是否保存文件</p><p>枚举值：</p><ul><li>0： 0不保存</li><li>1： 1保存所有</li><li>2： 仅命中</li></ul><p>默认值：1</p>
         /// </summary>
-        [JsonProperty("SaveModerationFile")]
+        [Newtonsoft.Json.JsonProperty("SaveModerationFile")]
         public ulong? SaveModerationFile{ get; set; }
 
         /// <summary>
         /// <p>是否回调所有内容理解结果</p><p>枚举值：</p><ul><li>0： 回调所有结果</li><li>1： 仅回调命中结果</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("CallbackAllResults")]
+        [Newtonsoft.Json.JsonProperty("CallbackAllResults")]
         public ulong? CallbackAllResults{ get; set; }
 
 

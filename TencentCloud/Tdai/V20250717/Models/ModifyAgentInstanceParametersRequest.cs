@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentInstanceParametersRequest : AbstractModel
+    public class ModifyAgentInstanceParametersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 任务类型, 可选，默认default
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 更新的参数列表
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public Parameter Parameters{ get; set; }
 
         /// <summary>
         /// 风险SQL智能体参数列表
         /// </summary>
-        [JsonProperty("SqlAgentParameter")]
+        [Newtonsoft.Json.JsonProperty("SqlAgentParameter")]
         public SqlAgentParameter SqlAgentParameter{ get; set; }
 
 

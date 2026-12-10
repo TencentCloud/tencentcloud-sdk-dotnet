@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateContainGroupRequest : AbstractModel
+    public class CreateContainGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组所属【应用ID】，可通过调用[DescribeApplications](https://cloud.tencent.com/document/product/649/36090)查询已创建的应用列表或登录[控制台](https://console.cloud.tencent.com/tsf/app?rid=1)进行查看；也可以调用[CreateApplication](https://cloud.tencent.com/document/product/649/36094)创建新的应用。
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 分组所属【命名空间ID】，可通过调用[DescribeSimpleNamespaces](https://cloud.tencent.com/document/product/649/36096)查询已创建的命名空间列表或登录[控制台](https://console.cloud.tencent.com/tsf/resource?rid=1&tab=namespace)进行查看；也可以调用[CreateNamespace](https://cloud.tencent.com/document/product/649/36098)创建新的命名空间。
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 分组名称字段，长度1~60，字母或下划线开头，可包含字母数字下划线
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 实例数量
         /// </summary>
-        [JsonProperty("InstanceNum")]
+        [Newtonsoft.Json.JsonProperty("InstanceNum")]
         public long? InstanceNum{ get; set; }
 
         /// <summary>
         /// 0:公网 1:集群内访问 2：NodePort
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public long? AccessType{ get; set; }
 
         /// <summary>
         /// 数组对象，见下方定义
         /// </summary>
-        [JsonProperty("ProtocolPorts")]
+        [Newtonsoft.Json.JsonProperty("ProtocolPorts")]
         public ProtocolPort[] ProtocolPorts{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 最大分配 CPU 核数，对应 K8S limit
         /// </summary>
-        [JsonProperty("CpuLimit")]
+        [Newtonsoft.Json.JsonProperty("CpuLimit")]
         public string CpuLimit{ get; set; }
 
         /// <summary>
         /// 最大分配内存 MiB 数，对应 K8S limit
         /// </summary>
-        [JsonProperty("MemLimit")]
+        [Newtonsoft.Json.JsonProperty("MemLimit")]
         public string MemLimit{ get; set; }
 
         /// <summary>
         /// 分组备注字段，长度应不大于200字符
         /// </summary>
-        [JsonProperty("GroupComment")]
+        [Newtonsoft.Json.JsonProperty("GroupComment")]
         public string GroupComment{ get; set; }
 
         /// <summary>
         /// 更新方式：0:快速更新 1:滚动更新
         /// </summary>
-        [JsonProperty("UpdateType")]
+        [Newtonsoft.Json.JsonProperty("UpdateType")]
         public long? UpdateType{ get; set; }
 
         /// <summary>
         /// 滚动更新必填，更新间隔
         /// </summary>
-        [JsonProperty("UpdateIvl")]
+        [Newtonsoft.Json.JsonProperty("UpdateIvl")]
         public long? UpdateIvl{ get; set; }
 
         /// <summary>
         /// 初始分配的 CPU 核数，对应 K8S request
         /// </summary>
-        [JsonProperty("CpuRequest")]
+        [Newtonsoft.Json.JsonProperty("CpuRequest")]
         public string CpuRequest{ get; set; }
 
         /// <summary>
         /// 初始分配的内存 MiB 数，对应 K8S request
         /// </summary>
-        [JsonProperty("MemRequest")]
+        [Newtonsoft.Json.JsonProperty("MemRequest")]
         public string MemRequest{ get; set; }
 
         /// <summary>
         /// 部署组资源类型；DEF 表示默认资源类型
         /// </summary>
-        [JsonProperty("GroupResourceType")]
+        [Newtonsoft.Json.JsonProperty("GroupResourceType")]
         public string GroupResourceType{ get; set; }
 
         /// <summary>
         /// 分组所属【子网ID】，可前往私有网络[控制台](https://console.cloud.tencent.com/vpc/subnet?rid=1&unVpcId=vpc-6bs8ytjd)进行获取
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// agent 容器分配的 CPU 核数，对应 K8S 的 request
         /// </summary>
-        [JsonProperty("AgentCpuRequest")]
+        [Newtonsoft.Json.JsonProperty("AgentCpuRequest")]
         public string AgentCpuRequest{ get; set; }
 
         /// <summary>
         /// agent 容器最大的 CPU 核数，对应 K8S 的 limit
         /// </summary>
-        [JsonProperty("AgentCpuLimit")]
+        [Newtonsoft.Json.JsonProperty("AgentCpuLimit")]
         public string AgentCpuLimit{ get; set; }
 
         /// <summary>
         /// agent 容器分配的内存 MiB 数，对应 K8S 的 request
         /// </summary>
-        [JsonProperty("AgentMemRequest")]
+        [Newtonsoft.Json.JsonProperty("AgentMemRequest")]
         public string AgentMemRequest{ get; set; }
 
         /// <summary>
         /// agent 容器最大的内存 MiB 数，对应 K8S 的 limit
         /// </summary>
-        [JsonProperty("AgentMemLimit")]
+        [Newtonsoft.Json.JsonProperty("AgentMemLimit")]
         public string AgentMemLimit{ get; set; }
 
         /// <summary>
         /// istioproxy 容器分配的 CPU 核数，对应 K8S 的 request
         /// </summary>
-        [JsonProperty("IstioCpuRequest")]
+        [Newtonsoft.Json.JsonProperty("IstioCpuRequest")]
         public string IstioCpuRequest{ get; set; }
 
         /// <summary>
         /// istioproxy 容器最大的 CPU 核数，对应 K8S 的 limit
         /// </summary>
-        [JsonProperty("IstioCpuLimit")]
+        [Newtonsoft.Json.JsonProperty("IstioCpuLimit")]
         public string IstioCpuLimit{ get; set; }
 
         /// <summary>
         /// istioproxy 容器分配的内存 MiB 数，对应 K8S 的 request
         /// </summary>
-        [JsonProperty("IstioMemRequest")]
+        [Newtonsoft.Json.JsonProperty("IstioMemRequest")]
         public string IstioMemRequest{ get; set; }
 
         /// <summary>
         /// istioproxy 容器最大的内存 MiB 数，对应 K8S 的 limit
         /// </summary>
-        [JsonProperty("IstioMemLimit")]
+        [Newtonsoft.Json.JsonProperty("IstioMemLimit")]
         public string IstioMemLimit{ get; set; }
 
 

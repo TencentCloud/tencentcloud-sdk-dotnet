@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventDataDetail : AbstractModel
+    public class EventDataDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>事件名称</p>
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// <p>事件重要程度;0: 一般  1: 重要</p>
         /// </summary>
-        [JsonProperty("EventImportance")]
+        [Newtonsoft.Json.JsonProperty("EventImportance")]
         public long? EventImportance{ get; set; }
 
         /// <summary>
         /// <p>事件内容</p>
         /// </summary>
-        [JsonProperty("EventContent")]
+        [Newtonsoft.Json.JsonProperty("EventContent")]
         public string EventContent{ get; set; }
 
         /// <summary>
         /// <p>ES集群id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>节点Id</p>
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// <p>节点类型</p>
         /// </summary>
-        [JsonProperty("NodeRole")]
+        [Newtonsoft.Json.JsonProperty("NodeRole")]
         public string NodeRole{ get; set; }
 
         /// <summary>
         /// <p>事件状态,0:待处理，1:处理中，2:处理完成</p>
         /// </summary>
-        [JsonProperty("EventStatus")]
+        [Newtonsoft.Json.JsonProperty("EventStatus")]
         public long? EventStatus{ get; set; }
 
         /// <summary>
         /// <p>事件类型;1：硬件异常；2：用户变更；3：智能运维</p>
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
         /// <p>事件任务id</p>
         /// </summary>
-        [JsonProperty("EventTaskId")]
+        [Newtonsoft.Json.JsonProperty("EventTaskId")]
         public long? EventTaskId{ get; set; }
 
         /// <summary>
         /// <p>节点隔离状态，0:未隔离；1:已隔离</p>
         /// </summary>
-        [JsonProperty("EventIsolationStatus")]
+        [Newtonsoft.Json.JsonProperty("EventIsolationStatus")]
         public long? EventIsolationStatus{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>子事件异常类型</p>
         /// </summary>
-        [JsonProperty("SubEventType")]
+        [Newtonsoft.Json.JsonProperty("SubEventType")]
         public long? SubEventType{ get; set; }
 
         /// <summary>
         /// <p>cvm维修任务Id</p>
         /// </summary>
-        [JsonProperty("CvmRepairId")]
+        [Newtonsoft.Json.JsonProperty("CvmRepairId")]
         public string CvmRepairId{ get; set; }
 
         /// <summary>
         /// <p>处理类型</p>
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public string ProcessType{ get; set; }
 
         /// <summary>
         /// <p>子事件名称</p>
         /// </summary>
-        [JsonProperty("SubEventName")]
+        [Newtonsoft.Json.JsonProperty("SubEventName")]
         public string SubEventName{ get; set; }
 
 

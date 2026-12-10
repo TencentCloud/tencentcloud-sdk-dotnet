@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActivityResItem : AbstractModel
+    public class ActivityResItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>转码任务输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TranscodeTask")]
+        [Newtonsoft.Json.JsonProperty("TranscodeTask")]
         public MediaProcessTaskTranscodeResult TranscodeTask{ get; set; }
 
         /// <summary>
         /// <p>转动图任务输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnimatedGraphicTask")]
+        [Newtonsoft.Json.JsonProperty("AnimatedGraphicTask")]
         public MediaProcessTaskAnimatedGraphicResult AnimatedGraphicTask{ get; set; }
 
         /// <summary>
         /// <p>时间点截图任务输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SnapshotByTimeOffsetTask")]
+        [Newtonsoft.Json.JsonProperty("SnapshotByTimeOffsetTask")]
         public MediaProcessTaskSnapshotByTimeOffsetResult SnapshotByTimeOffsetTask{ get; set; }
 
         /// <summary>
         /// <p>采样截图任务输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SampleSnapshotTask")]
+        [Newtonsoft.Json.JsonProperty("SampleSnapshotTask")]
         public MediaProcessTaskSampleSnapshotResult SampleSnapshotTask{ get; set; }
 
         /// <summary>
         /// <p>雪碧图任务输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageSpriteTask")]
+        [Newtonsoft.Json.JsonProperty("ImageSpriteTask")]
         public MediaProcessTaskImageSpriteResult ImageSpriteTask{ get; set; }
 
         /// <summary>
         /// <p>自适应码流任务输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingTask")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingTask")]
         public MediaProcessTaskAdaptiveDynamicStreamingResult AdaptiveDynamicStreamingTask{ get; set; }
 
         /// <summary>
         /// <p>识别任务输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecognitionTask")]
+        [Newtonsoft.Json.JsonProperty("RecognitionTask")]
         public ScheduleRecognitionTaskResult RecognitionTask{ get; set; }
 
         /// <summary>
         /// <p>审核任务输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReviewTask")]
+        [Newtonsoft.Json.JsonProperty("ReviewTask")]
         public ScheduleReviewTaskResult ReviewTask{ get; set; }
 
         /// <summary>
         /// <p>分析任务输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnalysisTask")]
+        [Newtonsoft.Json.JsonProperty("AnalysisTask")]
         public ScheduleAnalysisTaskResult AnalysisTask{ get; set; }
 
         /// <summary>
         /// <p>媒体质检任务输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QualityControlTask")]
+        [Newtonsoft.Json.JsonProperty("QualityControlTask")]
         public ScheduleQualityControlTaskResult QualityControlTask{ get; set; }
 
         /// <summary>
         /// <p>条件判断任务输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecRuleTask")]
+        [Newtonsoft.Json.JsonProperty("ExecRuleTask")]
         public ScheduleExecRuleTaskResult ExecRuleTask{ get; set; }
 
         /// <summary>
         /// <p>智能字幕任务输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SmartSubtitlesTask")]
+        [Newtonsoft.Json.JsonProperty("SmartSubtitlesTask")]
         public ScheduleSmartSubtitleTaskResult SmartSubtitlesTask{ get; set; }
 
         /// <summary>
         /// <p>智能擦除任务输出</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SmartEraseTask")]
+        [Newtonsoft.Json.JsonProperty("SmartEraseTask")]
         public SmartEraseTaskResult SmartEraseTask{ get; set; }
 
         /// <summary>
         /// <p>AI配音任务输出。</p>
         /// </summary>
-        [JsonProperty("AIDubbingTask")]
+        [Newtonsoft.Json.JsonProperty("AIDubbingTask")]
         public AIDubbingTaskResult AIDubbingTask{ get; set; }
 
 

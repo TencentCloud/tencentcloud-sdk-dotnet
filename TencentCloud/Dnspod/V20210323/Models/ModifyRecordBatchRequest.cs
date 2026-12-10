@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRecordBatchRequest : AbstractModel
+    public class ModifyRecordBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>记录ID数组。可以通过接口DescribeRecordList查到所有的解析记录列表以及对应的RecordId。单次最多修改5000条记录。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56166">DescribeRecordList</a></p>
         /// </summary>
-        [JsonProperty("RecordIdList")]
+        [Newtonsoft.Json.JsonProperty("RecordIdList")]
         public ulong?[] RecordIdList{ get; set; }
 
         /// <summary>
         /// <p>要修改的字段，可选值为 [“sub_domain”、”record_type”、”area”、”value”、”mx”、”ttl”、”status”] 中的某一个。</p>
         /// </summary>
-        [JsonProperty("Change")]
+        [Newtonsoft.Json.JsonProperty("Change")]
         public string Change{ get; set; }
 
         /// <summary>
         /// <p>修改为，具体依赖 change 字段，必填参数。</p>
         /// </summary>
-        [JsonProperty("ChangeTo")]
+        [Newtonsoft.Json.JsonProperty("ChangeTo")]
         public string ChangeTo{ get; set; }
 
         /// <summary>
         /// <p>要修改到的记录值，仅当 change 字段为 “record_type” 时为必填参数。</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>MX 优先级，当记录类型是 MX、HTTPS、SVCB 时必填，范围0-65535。</p>
         /// </summary>
-        [JsonProperty("MX")]
+        [Newtonsoft.Json.JsonProperty("MX")]
         public string MX{ get; set; }
 
 

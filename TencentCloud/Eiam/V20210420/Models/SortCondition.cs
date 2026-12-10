@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SortCondition : AbstractModel
+    public class SortCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 排序属性。
         /// </summary>
-        [JsonProperty("SortKey")]
+        [Newtonsoft.Json.JsonProperty("SortKey")]
         public string SortKey{ get; set; }
 
         /// <summary>
         /// 排序顺序，ASC为正向排序，DESC为反向排序。
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
 

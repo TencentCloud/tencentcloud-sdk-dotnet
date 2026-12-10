@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OptimizerEngineInfo : AbstractModel
+    public class OptimizerEngineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎资源名称
         /// </summary>
-        [JsonProperty("HouseName")]
+        [Newtonsoft.Json.JsonProperty("HouseName")]
         public string HouseName{ get; set; }
 
         /// <summary>
         /// 引擎资源ID
         /// </summary>
-        [JsonProperty("HouseId")]
+        [Newtonsoft.Json.JsonProperty("HouseId")]
         public string HouseId{ get; set; }
 
         /// <summary>
         /// 该参数仅针对spark作业引擎有效，用于执行数据优化任务的资源大小，不填时将采用该引擎所有资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HouseSize")]
+        [Newtonsoft.Json.JsonProperty("HouseSize")]
         public long? HouseSize{ get; set; }
 
 

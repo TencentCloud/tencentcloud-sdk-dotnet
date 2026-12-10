@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServicePortMapping : AbstractModel
+    public class ServicePortMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务类型：如：EXTERNAL，VPC，CLUSTER
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 服务名称
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 集群内访问vip
         /// </summary>
-        [JsonProperty("ClusterIp")]
+        [Newtonsoft.Json.JsonProperty("ClusterIp")]
         public string ClusterIp{ get; set; }
 
         /// <summary>
         /// 集群外方位vip
         /// </summary>
-        [JsonProperty("ExternalIp")]
+        [Newtonsoft.Json.JsonProperty("ExternalIp")]
         public string ExternalIp{ get; set; }
 
         /// <summary>
         /// 子网id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// vpc id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// LoadBalance Id
         /// </summary>
-        [JsonProperty("LoadBalanceId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalanceId")]
         public string LoadBalanceId{ get; set; }
 
         /// <summary>
         /// yaml 内容
         /// </summary>
-        [JsonProperty("Yaml")]
+        [Newtonsoft.Json.JsonProperty("Yaml")]
         public string Yaml{ get; set; }
 
         /// <summary>
         /// 暴露端口列表
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public long?[] Ports{ get; set; }
 
         /// <summary>
         /// 端口映射数组
         /// </summary>
-        [JsonProperty("PortMappingItemList")]
+        [Newtonsoft.Json.JsonProperty("PortMappingItemList")]
         public ServicePortMappingItem[] PortMappingItemList{ get; set; }
 
         /// <summary>
         /// clb domain
         /// </summary>
-        [JsonProperty("ExternalDomain")]
+        [Newtonsoft.Json.JsonProperty("ExternalDomain")]
         public string ExternalDomain{ get; set; }
 
 

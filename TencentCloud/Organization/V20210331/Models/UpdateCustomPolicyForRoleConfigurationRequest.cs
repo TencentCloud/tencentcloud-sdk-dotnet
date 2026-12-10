@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCustomPolicyForRoleConfigurationRequest : AbstractModel
+    public class UpdateCustomPolicyForRoleConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间 ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 权限配置 ID
         /// </summary>
-        [JsonProperty("RoleConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationId")]
         public string RoleConfigurationId{ get; set; }
 
         /// <summary>
         /// 权限策略名称，长度最大为 32 个字符。
         /// </summary>
-        [JsonProperty("CustomPolicyName")]
+        [Newtonsoft.Json.JsonProperty("CustomPolicyName")]
         public string CustomPolicyName{ get; set; }
 
         /// <summary>
         /// 自定义策略内容。长度：最大 4096 个字符。当RolePolicyType为Inline时，该参数必须配置。关于权限策略的语法和结构，请参见权限策略语法和结构。
         /// </summary>
-        [JsonProperty("NewCustomPolicyDocument")]
+        [Newtonsoft.Json.JsonProperty("NewCustomPolicyDocument")]
         public string NewCustomPolicyDocument{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefererRule : AbstractModel
+    public class RefererRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// directory：指定路径生效
         /// path：指定绝对路径生效
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// directory 时填充路径，如 /xxx/test/
         /// path 时填充绝对路径，如 /xxx/test.html
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// whitelist：白名单
         /// blacklist：黑名单
         /// </summary>
-        [JsonProperty("RefererType")]
+        [Newtonsoft.Json.JsonProperty("RefererType")]
         public string RefererType{ get; set; }
 
         /// <summary>
         /// referer 内容列表
         /// </summary>
-        [JsonProperty("Referers")]
+        [Newtonsoft.Json.JsonProperty("Referers")]
         public string[] Referers{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 防盗链类型为白名单时，true表示允许空 referer，false表示不允许空 referer；
         /// 防盗链类型为黑名单时，true表示拒绝空referer，false表示不拒绝空referer；
         /// </summary>
-        [JsonProperty("AllowEmpty")]
+        [Newtonsoft.Json.JsonProperty("AllowEmpty")]
         public bool? AllowEmpty{ get; set; }
 
 

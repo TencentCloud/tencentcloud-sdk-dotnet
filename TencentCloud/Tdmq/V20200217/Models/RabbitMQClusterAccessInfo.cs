@@ -17,132 +17,130 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQClusterAccessInfo : AbstractModel
+    public class RabbitMQClusterAccessInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群公网接入地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicAccessEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicAccessEndpoint")]
         public string PublicAccessEndpoint{ get; set; }
 
         /// <summary>
         /// <p>集群 Web 控制台公网访问地址</p>
         /// </summary>
-        [JsonProperty("WebConsoleEndpoint")]
+        [Newtonsoft.Json.JsonProperty("WebConsoleEndpoint")]
         public string WebConsoleEndpoint{ get; set; }
 
         /// <summary>
         /// <p>集群 Web 控制台登录用户名</p>
         /// </summary>
-        [JsonProperty("WebConsoleUsername")]
+        [Newtonsoft.Json.JsonProperty("WebConsoleUsername")]
         public string WebConsoleUsername{ get; set; }
 
         /// <summary>
         /// <p>集群 Web 控制台登录密码</p>
         /// </summary>
-        [JsonProperty("WebConsolePassword")]
+        [Newtonsoft.Json.JsonProperty("WebConsolePassword")]
         public string WebConsolePassword{ get; set; }
 
         /// <summary>
         /// <p>已废弃</p>
         /// </summary>
-        [JsonProperty("PublicAccessEndpointStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicAccessEndpointStatus")]
         public bool? PublicAccessEndpointStatus{ get; set; }
 
         /// <summary>
         /// <p>已废弃</p>
         /// </summary>
-        [JsonProperty("PublicControlConsoleSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicControlConsoleSwitchStatus")]
         public bool? PublicControlConsoleSwitchStatus{ get; set; }
 
         /// <summary>
         /// <p>已废弃</p>
         /// </summary>
-        [JsonProperty("VpcControlConsoleSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("VpcControlConsoleSwitchStatus")]
         public bool? VpcControlConsoleSwitchStatus{ get; set; }
 
         /// <summary>
         /// <p>Web 管控台 VPC 访问地址</p>
         /// </summary>
-        [JsonProperty("VpcWebConsoleEndpoint")]
+        [Newtonsoft.Json.JsonProperty("VpcWebConsoleEndpoint")]
         public string VpcWebConsoleEndpoint{ get; set; }
 
         /// <summary>
         /// <p>Web 控制台公网访问开关状态</p><p>枚举值：</p><ul><li>OFF： 已关闭</li><li>ON： 已开启</li><li>CREATING： 创建中</li><li>DELETING： 删除中</li><li>CREATE_FAILURE： 创建失败</li><li>DELETE_FAILURE： 删除失败</li></ul>
         /// </summary>
-        [JsonProperty("PublicWebConsoleSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicWebConsoleSwitchStatus")]
         public string PublicWebConsoleSwitchStatus{ get; set; }
 
         /// <summary>
         /// <p>Web 控制台 VPC 访问开关状态</p><p>枚举值：</p><ul><li>OFF： 已关闭</li><li>ON： 已开启</li><li>CREATING： 创建中</li><li>DELETING： 删除中</li><li>CREATE_FAILURE： 创建失败</li><li>DELETE_FAILURE： 删除失败</li></ul>
         /// </summary>
-        [JsonProperty("VpcWebConsoleSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("VpcWebConsoleSwitchStatus")]
         public string VpcWebConsoleSwitchStatus{ get; set; }
 
         /// <summary>
         /// <p>公网接入点开关状态</p><p>枚举值：</p><ul><li>OFF： 已关闭</li><li>ON： 已开启</li><li>CREATING： 创建中</li><li>DELETING： 删除中</li><li>CREATE_FAILURE： 创建失败</li><li>DELETE_FAILURE： 删除失败</li></ul>
         /// </summary>
-        [JsonProperty("PublicDataStreamStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicDataStreamStatus")]
         public string PublicDataStreamStatus{ get; set; }
 
         /// <summary>
         /// <p>Prometheus信息</p>
         /// </summary>
-        [JsonProperty("PrometheusEndpointInfo")]
+        [Newtonsoft.Json.JsonProperty("PrometheusEndpointInfo")]
         public PrometheusEndpointInfo PrometheusEndpointInfo{ get; set; }
 
         /// <summary>
         /// <p>公网域名接入点</p>
         /// </summary>
-        [JsonProperty("WebConsoleDomainEndpoint")]
+        [Newtonsoft.Json.JsonProperty("WebConsoleDomainEndpoint")]
         public string WebConsoleDomainEndpoint{ get; set; }
 
         /// <summary>
         /// <p>控制面所使用的VPC信息</p>
         /// </summary>
-        [JsonProperty("ControlPlaneEndpointInfo")]
+        [Newtonsoft.Json.JsonProperty("ControlPlaneEndpointInfo")]
         public VpcEndpointInfo ControlPlaneEndpointInfo{ get; set; }
 
         /// <summary>
         /// <p>TLS加密的数据流公网接入点</p>
         /// </summary>
-        [JsonProperty("PublicTlsAccessEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicTlsAccessEndpoint")]
         public string PublicTlsAccessEndpoint{ get; set; }
 
         /// <summary>
         /// <p>公网IP是否复用</p>
         /// </summary>
-        [JsonProperty("PublicIpReused")]
+        [Newtonsoft.Json.JsonProperty("PublicIpReused")]
         public bool? PublicIpReused{ get; set; }
 
         /// <summary>
         /// <p>Web 控制台公网访问操作的错误信息</p>
         /// </summary>
-        [JsonProperty("PublicWebConsoleErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("PublicWebConsoleErrorMessage")]
         public string PublicWebConsoleErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>Web 控制台 VPC 访问操作的错误信息</p>
         /// </summary>
-        [JsonProperty("VpcWebConsoleErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("VpcWebConsoleErrorMessage")]
         public string VpcWebConsoleErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>公网接入点操作的错误信息</p>
         /// </summary>
-        [JsonProperty("PublicDataStreamErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("PublicDataStreamErrorMessage")]
         public string PublicDataStreamErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>公网Stream接入点</p>
         /// </summary>
-        [JsonProperty("PublicStreamAccessEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicStreamAccessEndpoint")]
         public string PublicStreamAccessEndpoint{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SAMLIdPCertificate : AbstractModel
+    public class SAMLIdPCertificate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书序列号。
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// 证书颁发者。
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// 证书版本。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public long? Version{ get; set; }
 
         /// <summary>
         /// 证书ID。
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// PEM 格式的公钥证书（Base64 编码）。
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
         /// 证书的签名算法。
         /// </summary>
-        [JsonProperty("SignatureAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("SignatureAlgorithm")]
         public string SignatureAlgorithm{ get; set; }
 
         /// <summary>
         /// 证书的过期时间。
         /// </summary>
-        [JsonProperty("NotAfter")]
+        [Newtonsoft.Json.JsonProperty("NotAfter")]
         public string NotAfter{ get; set; }
 
         /// <summary>
         /// 证书的创建时间。
         /// </summary>
-        [JsonProperty("NotBefore")]
+        [Newtonsoft.Json.JsonProperty("NotBefore")]
         public string NotBefore{ get; set; }
 
         /// <summary>
         /// 证书的主体。
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
         /// <summary>
         /// PEM 格式的 X509 证书。
         /// </summary>
-        [JsonProperty("X509Certificate")]
+        [Newtonsoft.Json.JsonProperty("X509Certificate")]
         public string X509Certificate{ get; set; }
 
 

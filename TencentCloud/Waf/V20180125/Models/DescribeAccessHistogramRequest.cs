@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccessHistogramRequest : AbstractModel
+    public class DescribeAccessHistogramRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 老版本查询的日志主题ID，新版本传空字符串即可
+        /// <p>老版本查询的日志主题ID，新版本传空字符串即可</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
-        /// 要查询的日志的起始时间，Unix时间戳，单位ms
+        /// <p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public long? From{ get; set; }
 
         /// <summary>
-        /// 要查询的日志的结束时间，Unix时间戳，单位ms
+        /// <p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public long? To{ get; set; }
 
         /// <summary>
-        /// 查询语句，语句长度最大为4096
+        /// <p>查询语句，语句长度最大为4096</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
-        /// 柱状图间隔时间差，单位ms
+        /// <p>柱状图间隔时间差，单位ms</p>
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
 

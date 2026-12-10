@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tchd.V20230306.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEventStatisticsRequest : AbstractModel
+    public class DescribeEventStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 1. 查询非区域性产品事件时，地域ID指定为：non-regional
         /// 2. 其他地域ID取值请参考：https://cloud.tencent.com/document/api/213/15692
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 1. 不指定产品列表时将查询所有产品。
         /// 2. 产品ID示例：cvm、lb、cdb、cdn、crs
         /// </summary>
-        [JsonProperty("ProductIds")]
+        [Newtonsoft.Json.JsonProperty("ProductIds")]
         public string[] ProductIds{ get; set; }
 
 

@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutomationAgentInfo : AbstractModel
+    public class AutomationAgentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Agent 版本号。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 上次心跳时间
         /// </summary>
-        [JsonProperty("LastHeartbeatTime")]
+        [Newtonsoft.Json.JsonProperty("LastHeartbeatTime")]
         public string LastHeartbeatTime{ get; set; }
 
         /// <summary>
         /// Agent状态，取值范围：
         /// Online：在线，Offline：离线
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// Agent运行环境，取值范围：Linux：Linux实例Windows：Windows实例
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
         /// Agent 支持的功能列表。
         /// </summary>
-        [JsonProperty("SupportFeatures")]
+        [Newtonsoft.Json.JsonProperty("SupportFeatures")]
         public string[] SupportFeatures{ get; set; }
 
 

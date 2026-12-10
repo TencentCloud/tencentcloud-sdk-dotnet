@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunGroupNotification : AbstractModel
+    public class RunGroupNotification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结果通知。
         /// </summary>
-        [JsonProperty("ResultNotification")]
+        [Newtonsoft.Json.JsonProperty("ResultNotification")]
         public RunGroupResultNotification ResultNotification{ get; set; }
 
         /// <summary>
         /// 超时通知。
         /// </summary>
-        [JsonProperty("TimeoutNotification")]
+        [Newtonsoft.Json.JsonProperty("TimeoutNotification")]
         public RunGroupTimeoutNotification TimeoutNotification{ get; set; }
 
 

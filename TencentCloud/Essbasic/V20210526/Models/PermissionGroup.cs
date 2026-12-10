@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PermissionGroup : AbstractModel
+    public class PermissionGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 权限组key
         /// </summary>
-        [JsonProperty("GroupKey")]
+        [Newtonsoft.Json.JsonProperty("GroupKey")]
         public string GroupKey{ get; set; }
 
         /// <summary>
         /// 是否隐藏分组，0否1是
         /// </summary>
-        [JsonProperty("Hide")]
+        [Newtonsoft.Json.JsonProperty("Hide")]
         public long? Hide{ get; set; }
 
         /// <summary>
         /// 权限集合
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public Permission[] Permissions{ get; set; }
 
 

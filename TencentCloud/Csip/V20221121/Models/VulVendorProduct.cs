@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulVendorProduct : AbstractModel
+    public class VulVendorProduct : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>供应商</p>
         /// </summary>
-        [JsonProperty("Vendor")]
+        [Newtonsoft.Json.JsonProperty("Vendor")]
         public string Vendor{ get; set; }
 
         /// <summary>
         /// <p>产品名称</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>影响版本</p>
         /// </summary>
-        [JsonProperty("VersionRange")]
+        [Newtonsoft.Json.JsonProperty("VersionRange")]
         public string[] VersionRange{ get; set; }
 
 

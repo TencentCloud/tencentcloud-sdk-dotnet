@@ -17,70 +17,68 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Component : AbstractModel
+    public class Component : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 第三方组件的PURL
         /// </summary>
-        [JsonProperty("PURL")]
+        [Newtonsoft.Json.JsonProperty("PURL")]
         public PURL PURL{ get; set; }
 
         /// <summary>
         /// 第三方组件的主页
         /// </summary>
-        [JsonProperty("Homepage")]
+        [Newtonsoft.Json.JsonProperty("Homepage")]
         public string Homepage{ get; set; }
 
         /// <summary>
         /// 第三方组件的简介
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// 第三方组件的别名列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NicknameList")]
+        [Newtonsoft.Json.JsonProperty("NicknameList")]
         public string[] NicknameList{ get; set; }
 
         /// <summary>
         /// 第三方组件的代码位置列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeLocationList")]
+        [Newtonsoft.Json.JsonProperty("CodeLocationList")]
         public string[] CodeLocationList{ get; set; }
 
         /// <summary>
         /// 第三方组件的许可证表达式
         /// </summary>
-        [JsonProperty("LicenseExpression")]
+        [Newtonsoft.Json.JsonProperty("LicenseExpression")]
         public string LicenseExpression{ get; set; }
 
         /// <summary>
         /// 第三方组件的版本信息(如果匹配到版本)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionInfo")]
+        [Newtonsoft.Json.JsonProperty("VersionInfo")]
         public ComponentVersionInfo VersionInfo{ get; set; }
 
         /// <summary>
         /// 第三方组件的最后更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public string LastUpdateTime{ get; set; }
 
         /// <summary>
         /// 第三方组件的类型标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public string[] TagList{ get; set; }
 
 

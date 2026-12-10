@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mmps.V20200710.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceUsageInfoData : AbstractModel
+    public class ResourceUsageInfoData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源名称, 具体名称请查看产品配置
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 资源总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 资源未使用次数
         /// </summary>
-        [JsonProperty("UnusedCount")]
+        [Newtonsoft.Json.JsonProperty("UnusedCount")]
         public long? UnusedCount{ get; set; }
 
 

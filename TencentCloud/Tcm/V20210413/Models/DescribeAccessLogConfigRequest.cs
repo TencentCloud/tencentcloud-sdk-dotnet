@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccessLogConfigRequest : AbstractModel
+    public class DescribeAccessLogConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// mesh名字
         /// </summary>
-        [JsonProperty("MeshId")]
+        [Newtonsoft.Json.JsonProperty("MeshId")]
         public string MeshId{ get; set; }
 
 

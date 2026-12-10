@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCcnRouteTablesRequest : AbstractModel
+    public class ModifyCcnRouteTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要修改的路由表列表。
         /// </summary>
-        [JsonProperty("RouteTableInfo")]
+        [Newtonsoft.Json.JsonProperty("RouteTableInfo")]
         public ModifyRouteTableInfo[] RouteTableInfo{ get; set; }
 
 

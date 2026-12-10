@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVideoSnapshotConfigRequest : AbstractModel
+    public class DeleteVideoSnapshotConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>截图配置Id</p>
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
 

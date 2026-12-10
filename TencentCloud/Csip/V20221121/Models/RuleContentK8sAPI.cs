@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleContentK8sAPI : AbstractModel
+    public class RuleContentK8sAPI : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>请求资源</p>
         /// </summary>
-        [JsonProperty("RequestURI")]
+        [Newtonsoft.Json.JsonProperty("RequestURI")]
         public string RequestURI{ get; set; }
 
         /// <summary>
         /// <p>操作类型</p>
         /// </summary>
-        [JsonProperty("Verb")]
+        [Newtonsoft.Json.JsonProperty("Verb")]
         public string Verb{ get; set; }
 
         /// <summary>
         /// <p>发起请求用户</p>
         /// </summary>
-        [JsonProperty("RequestUser")]
+        [Newtonsoft.Json.JsonProperty("RequestUser")]
         public string RequestUser{ get; set; }
 
         /// <summary>
         /// <p>用户代理</p>
         /// </summary>
-        [JsonProperty("UserAgent")]
+        [Newtonsoft.Json.JsonProperty("UserAgent")]
         public string UserAgent{ get; set; }
 
         /// <summary>
         /// <p>来源 IP</p>
         /// </summary>
-        [JsonProperty("SourceIPS")]
+        [Newtonsoft.Json.JsonProperty("SourceIPS")]
         public string SourceIPS{ get; set; }
 
         /// <summary>
         /// <p>响应状态码</p>
         /// </summary>
-        [JsonProperty("ResponseStatusCode")]
+        [Newtonsoft.Json.JsonProperty("ResponseStatusCode")]
         public string ResponseStatusCode{ get; set; }
 
         /// <summary>
         /// <p>请求数据</p>
         /// </summary>
-        [JsonProperty("RequestObject")]
+        [Newtonsoft.Json.JsonProperty("RequestObject")]
         public string RequestObject{ get; set; }
 
         /// <summary>
         /// <p>响应数据</p>
         /// </summary>
-        [JsonProperty("ResponseObject")]
+        [Newtonsoft.Json.JsonProperty("ResponseObject")]
         public string ResponseObject{ get; set; }
 
         /// <summary>
         /// <p>挂载宿主机目录</p>
         /// </summary>
-        [JsonProperty("MountHostDir")]
+        [Newtonsoft.Json.JsonProperty("MountHostDir")]
         public string MountHostDir{ get; set; }
 
         /// <summary>
         /// <p>Pod 名称或 IP</p>
         /// </summary>
-        [JsonProperty("PodNameIP")]
+        [Newtonsoft.Json.JsonProperty("PodNameIP")]
         public string PodNameIP{ get; set; }
 
         /// <summary>
         /// <p>审计日志 ID</p>
         /// </summary>
-        [JsonProperty("AuditID")]
+        [Newtonsoft.Json.JsonProperty("AuditID")]
         public string AuditID{ get; set; }
 
 

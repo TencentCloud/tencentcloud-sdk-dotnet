@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDescribeTWeSeeOrdersRequest : AbstractModel
+    public class BatchDescribeTWeSeeOrdersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待查询的订单列表，最多 200 条
         /// </summary>
-        [JsonProperty("Entries")]
+        [Newtonsoft.Json.JsonProperty("Entries")]
         public BatchDescribeTWeSeeOrdersEntry[] Entries{ get; set; }
 
 

@@ -17,51 +17,77 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataPoint : AbstractModel
+    public class DataPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 实例对象维度组合
+        /// <p>实例对象维度组合</p>
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public Dimension[] Dimensions{ get; set; }
 
         /// <summary>
-        /// 时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了
+        /// <p>时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了</p>
         /// </summary>
-        [JsonProperty("Timestamps")]
+        [Newtonsoft.Json.JsonProperty("Timestamps")]
         public float?[] Timestamps{ get; set; }
 
         /// <summary>
-        /// 监控值数组，该数组和Timestamps一一对应
+        /// <p>监控值数组，该数组和Timestamps一一对应</p>
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public float?[] Values{ get; set; }
 
         /// <summary>
-        /// 监控值数组，该数组和Timestamps一一对应
+        /// <p>监控值数组，该数组和Timestamps一一对应</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxValues")]
+        [Newtonsoft.Json.JsonProperty("MaxValues")]
         public float?[] MaxValues{ get; set; }
 
         /// <summary>
-        /// 监控值数组，该数组和Timestamps一一对应
+        /// <p>监控值数组，该数组和Timestamps一一对应</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinValues")]
+        [Newtonsoft.Json.JsonProperty("MinValues")]
         public float?[] MinValues{ get; set; }
 
         /// <summary>
-        /// 监控值数组，该数组和Timestamps一一对应
+        /// <p>监控值数组，该数组和Timestamps一一对应</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AvgValues")]
+        [Newtonsoft.Json.JsonProperty("AvgValues")]
         public float?[] AvgValues{ get; set; }
+
+        /// <summary>
+        /// <p>监控值数组，该数组和Timestamps一一对应</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("P50Values")]
+        public float?[] P50Values{ get; set; }
+
+        /// <summary>
+        /// <p>监控值数组，该数组和Timestamps一一对应</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("P90Values")]
+        public float?[] P90Values{ get; set; }
+
+        /// <summary>
+        /// <p>监控值数组，该数组和Timestamps一一对应</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("P95Values")]
+        public float?[] P95Values{ get; set; }
+
+        /// <summary>
+        /// <p>监控值数组，该数组和Timestamps一一对应</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("P99Values")]
+        public float?[] P99Values{ get; set; }
 
 
         /// <summary>
@@ -75,6 +101,10 @@ namespace TencentCloud.Monitor.V20180724.Models
             this.SetParamArraySimple(map, prefix + "MaxValues.", this.MaxValues);
             this.SetParamArraySimple(map, prefix + "MinValues.", this.MinValues);
             this.SetParamArraySimple(map, prefix + "AvgValues.", this.AvgValues);
+            this.SetParamArraySimple(map, prefix + "P50Values.", this.P50Values);
+            this.SetParamArraySimple(map, prefix + "P90Values.", this.P90Values);
+            this.SetParamArraySimple(map, prefix + "P95Values.", this.P95Values);
+            this.SetParamArraySimple(map, prefix + "P99Values.", this.P99Values);
         }
     }
 }

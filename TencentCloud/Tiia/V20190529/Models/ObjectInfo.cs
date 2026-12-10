@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjectInfo : AbstractModel
+    public class ObjectInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图像主体区域。
         /// </summary>
-        [JsonProperty("Box")]
+        [Newtonsoft.Json.JsonProperty("Box")]
         public Box Box{ get; set; }
 
         /// <summary>
         /// 主体类别ID。
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public long? CategoryId{ get; set; }
 
         /// <summary>
         /// 整张图颜色信息。
         /// </summary>
-        [JsonProperty("Colors")]
+        [Newtonsoft.Json.JsonProperty("Colors")]
         public ColorInfo[] Colors{ get; set; }
 
         /// <summary>
         /// 属性信息。
         /// </summary>
-        [JsonProperty("Attributes")]
+        [Newtonsoft.Json.JsonProperty("Attributes")]
         public Attribute[] Attributes{ get; set; }
 
         /// <summary>
         /// 图像的所有主体区域，置信度，以及主体区域类别ID。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AllBox")]
+        [Newtonsoft.Json.JsonProperty("AllBox")]
         public Box[] AllBox{ get; set; }
 
 

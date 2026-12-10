@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RepositoryInfo : AbstractModel
+    public class RepositoryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库ID
         /// </summary>
-        [JsonProperty("RepositoryId")]
+        [Newtonsoft.Json.JsonProperty("RepositoryId")]
         public string RepositoryId{ get; set; }
 
         /// <summary>
         /// 仓库名称
         /// </summary>
-        [JsonProperty("RepositoryName")]
+        [Newtonsoft.Json.JsonProperty("RepositoryName")]
         public string RepositoryName{ get; set; }
 
         /// <summary>
         /// 仓库类型（默认仓库：default，私有仓库：private）
         /// </summary>
-        [JsonProperty("RepositoryType")]
+        [Newtonsoft.Json.JsonProperty("RepositoryType")]
         public string RepositoryType{ get; set; }
 
         /// <summary>
         /// 仓库描述
         /// </summary>
-        [JsonProperty("RepositoryDesc")]
+        [Newtonsoft.Json.JsonProperty("RepositoryDesc")]
         public string RepositoryDesc{ get; set; }
 
         /// <summary>
         /// 仓库是否正在被使用
         /// </summary>
-        [JsonProperty("IsUsed")]
+        [Newtonsoft.Json.JsonProperty("IsUsed")]
         public bool? IsUsed{ get; set; }
 
         /// <summary>
         /// 仓库创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 仓库桶名称
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// 仓库桶所在地域
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// 仓库目录
         /// </summary>
-        [JsonProperty("Directory")]
+        [Newtonsoft.Json.JsonProperty("Directory")]
         public string Directory{ get; set; }
 
 

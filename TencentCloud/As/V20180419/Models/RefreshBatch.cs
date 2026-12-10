@@ -17,43 +17,41 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefreshBatch : AbstractModel
+    public class RefreshBatch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 刷新批次序号。例如，2 表示当前批次实例会在第二批次进行实例刷新。
         /// </summary>
-        [JsonProperty("RefreshBatchNum")]
+        [Newtonsoft.Json.JsonProperty("RefreshBatchNum")]
         public ulong? RefreshBatchNum{ get; set; }
 
         /// <summary>
         /// 刷新批次状态。取值如下：<li>WAITING：待刷新</li><li>INIT：初始化中</li><li>RUNNING：刷新中</li><li>FAILED:  刷新失败</li><li>PARTIALLY_SUCCESSFUL：批次部分成功</li><li>CANCELLED：已取消</li><li>SUCCESSFUL：刷新成功</li>
         /// </summary>
-        [JsonProperty("RefreshBatchStatus")]
+        [Newtonsoft.Json.JsonProperty("RefreshBatchStatus")]
         public string RefreshBatchStatus{ get; set; }
 
         /// <summary>
         /// 刷新批次关联实例列表。
         /// </summary>
-        [JsonProperty("RefreshBatchRelatedInstanceSet")]
+        [Newtonsoft.Json.JsonProperty("RefreshBatchRelatedInstanceSet")]
         public RefreshBatchRelatedInstance[] RefreshBatchRelatedInstanceSet{ get; set; }
 
         /// <summary>
         /// 刷新批次开始时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 刷新批次结束时间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

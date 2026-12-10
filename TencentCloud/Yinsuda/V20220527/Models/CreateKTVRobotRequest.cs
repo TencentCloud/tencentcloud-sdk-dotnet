@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateKTVRobotRequest : AbstractModel
+    public class CreateKTVRobotRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 用户标识。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// RTC厂商类型，取值有：
         /// <li>TRTC</li>
         /// </summary>
-        [JsonProperty("RTCSystem")]
+        [Newtonsoft.Json.JsonProperty("RTCSystem")]
         public string RTCSystem{ get; set; }
 
         /// <summary>
         /// 进房参数。
         /// </summary>
-        [JsonProperty("JoinRoomInput")]
+        [Newtonsoft.Json.JsonProperty("JoinRoomInput")]
         public JoinRoomInput JoinRoomInput{ get; set; }
 
         /// <summary>
         /// 创建机器人时初始化参数。
         /// </summary>
-        [JsonProperty("SyncRobotCommands")]
+        [Newtonsoft.Json.JsonProperty("SyncRobotCommands")]
         public SyncRobotCommand[] SyncRobotCommands{ get; set; }
 
 

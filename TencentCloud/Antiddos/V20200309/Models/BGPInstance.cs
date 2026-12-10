@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BGPInstance : AbstractModel
+    public class BGPInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产实例的详细信息
         /// </summary>
-        [JsonProperty("InstanceDetail")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetail")]
         public InstanceRelation InstanceDetail{ get; set; }
 
         /// <summary>
         /// 资产实例的规格信息
         /// </summary>
-        [JsonProperty("SpecificationLimit")]
+        [Newtonsoft.Json.JsonProperty("SpecificationLimit")]
         public BGPInstanceSpecification SpecificationLimit{ get; set; }
 
         /// <summary>
         /// 资产实例的使用统计信息
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public BGPInstanceUsages Usage{ get; set; }
 
         /// <summary>
         /// 资产实例所在的地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public RegionInfo Region{ get; set; }
 
         /// <summary>
@@ -57,25 +55,25 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// "deblocking"：解封中
         /// "isolate"：回收隔离中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 购买时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// 资产实例的名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -83,13 +81,13 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 注意：当资产实例不是套餐包的实例时，此字段为null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackInfo")]
+        [Newtonsoft.Json.JsonProperty("PackInfo")]
         public PackInfo PackInfo{ get; set; }
 
         /// <summary>
         /// 高防包绑定的EIP属于的云产品信息
         /// </summary>
-        [JsonProperty("EipProductInfos")]
+        [Newtonsoft.Json.JsonProperty("EipProductInfos")]
         public EipProductInfo[] EipProductInfos{ get; set; }
 
         /// <summary>
@@ -99,97 +97,97 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// "failed"：绑定失败
         /// ]
         /// </summary>
-        [JsonProperty("BoundStatus")]
+        [Newtonsoft.Json.JsonProperty("BoundStatus")]
         public string BoundStatus{ get; set; }
 
         /// <summary>
         /// 四层防护严格级别
         /// </summary>
-        [JsonProperty("DDoSLevel")]
+        [Newtonsoft.Json.JsonProperty("DDoSLevel")]
         public string DDoSLevel{ get; set; }
 
         /// <summary>
         /// CC防护开关
         /// </summary>
-        [JsonProperty("CCEnable")]
+        [Newtonsoft.Json.JsonProperty("CCEnable")]
         public long? CCEnable{ get; set; }
 
         /// <summary>
         /// 资源关联标签
         /// </summary>
-        [JsonProperty("TagInfoList")]
+        [Newtonsoft.Json.JsonProperty("TagInfoList")]
         public TagInfo[] TagInfoList{ get; set; }
 
         /// <summary>
         /// 新版本1ip高防包
         /// </summary>
-        [JsonProperty("IpCountNewFlag")]
+        [Newtonsoft.Json.JsonProperty("IpCountNewFlag")]
         public ulong? IpCountNewFlag{ get; set; }
 
         /// <summary>
         /// 攻击封堵套餐标记
         /// </summary>
-        [JsonProperty("VitalityVersion")]
+        [Newtonsoft.Json.JsonProperty("VitalityVersion")]
         public ulong? VitalityVersion{ get; set; }
 
         /// <summary>
         /// 网络线路
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public ulong? Line{ get; set; }
 
         /// <summary>
         /// 不计费的业务带宽
         /// </summary>
-        [JsonProperty("FreeServiceBandwidth")]
+        [Newtonsoft.Json.JsonProperty("FreeServiceBandwidth")]
         public ulong? FreeServiceBandwidth{ get; set; }
 
         /// <summary>
         /// 弹性业务带宽开关
         /// </summary>
-        [JsonProperty("ElasticServiceBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ElasticServiceBandwidth")]
         public ulong? ElasticServiceBandwidth{ get; set; }
 
         /// <summary>
         /// 赠送的业务带宽
         /// </summary>
-        [JsonProperty("GiftServiceBandWidth")]
+        [Newtonsoft.Json.JsonProperty("GiftServiceBandWidth")]
         public long? GiftServiceBandWidth{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 是否是基础防护加强版 0: 不是 1: 是
         /// </summary>
-        [JsonProperty("BasicPlusFlag")]
+        [Newtonsoft.Json.JsonProperty("BasicPlusFlag")]
         public ulong? BasicPlusFlag{ get; set; }
 
         /// <summary>
         /// 是否标准版2.0 0: 包含标准版2.0 1: 只查询标准版2.0 2: 不查标准版2.0
         /// </summary>
-        [JsonProperty("PlanCntFlag")]
+        [Newtonsoft.Json.JsonProperty("PlanCntFlag")]
         public ulong? PlanCntFlag{ get; set; }
 
         /// <summary>
         /// 是否跨区域产品 0: 不包含跨区域产品 1: 中国大陆跨区域产品 2: 非中国大陆跨区域产品
         /// </summary>
-        [JsonProperty("TransRegionFlag")]
+        [Newtonsoft.Json.JsonProperty("TransRegionFlag")]
         public ulong? TransRegionFlag{ get; set; }
 
         /// <summary>
         /// 是否为超级高防包
         /// </summary>
-        [JsonProperty("SuperPackFlag")]
+        [Newtonsoft.Json.JsonProperty("SuperPackFlag")]
         public ulong? SuperPackFlag{ get; set; }
 
         /// <summary>
         /// 所属ZoneId
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
 

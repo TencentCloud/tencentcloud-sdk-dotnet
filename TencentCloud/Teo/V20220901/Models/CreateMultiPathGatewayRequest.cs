@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMultiPathGatewayRequest : AbstractModel
+    public class CreateMultiPathGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -35,31 +33,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> cloud：云上网关，腾讯云创建和管理的网关；</li>
         /// <li> private：自有网关，用户部署的私有网关。</li>
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// 网关名称，16 个字符以内，可用字符（a-z,A-Z,0-9,-,_）。
         /// </summary>
-        [JsonProperty("GatewayName")]
+        [Newtonsoft.Json.JsonProperty("GatewayName")]
         public string GatewayName{ get; set; }
 
         /// <summary>
         /// 网关端口，范围 1～65535（除去 8888 ）。
         /// </summary>
-        [JsonProperty("GatewayPort")]
+        [Newtonsoft.Json.JsonProperty("GatewayPort")]
         public long? GatewayPort{ get; set; }
 
         /// <summary>
         /// 网关地域，GatewayType 取值为 cloud（云上网关）必填。可以从接口 DescribeMultiPathGatewayRegions 获取 RegionId 列表。
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 网关地址，GatewayType 取值为 private（自有网关）必填，使用该地址时，请确保该地址已录入腾讯云多通道安全加速网关系统。如未录入，需要在本接口调用前通过工单或者联系架构师把网关 IP 地址提前录入腾讯云多通道安全加速网关系统。
         /// </summary>
-        [JsonProperty("GatewayIP")]
+        [Newtonsoft.Json.JsonProperty("GatewayIP")]
         public string GatewayIP{ get; set; }
 
 

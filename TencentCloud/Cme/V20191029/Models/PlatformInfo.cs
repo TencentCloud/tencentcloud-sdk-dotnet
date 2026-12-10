@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlatformInfo : AbstractModel
+    public class PlatformInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台标识。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 平台描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 云点播子应用 Id。
         /// </summary>
-        [JsonProperty("VodSubAppId")]
+        [Newtonsoft.Json.JsonProperty("VodSubAppId")]
         public ulong? VodSubAppId{ get; set; }
 
         /// <summary>
         /// 平台绑定的 license Id。
         /// </summary>
-        [JsonProperty("LicenseId")]
+        [Newtonsoft.Json.JsonProperty("LicenseId")]
         public string LicenseId{ get; set; }
 
         /// <summary>
@@ -54,19 +52,19 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>Stopped：已停用，暂无法使用；</li>
         /// <li>Expired：已过期，需要重新购买会员包。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 创建时间，格式按照 ISO 8601 标准表示。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间，格式按照 ISO 8601 标准表示。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

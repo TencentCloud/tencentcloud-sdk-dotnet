@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BookingEvent : AbstractModel
+    public class BookingEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>预约场景。例如：预订机票、预订酒店</p>
         /// </summary>
-        [JsonProperty("BookingScene")]
+        [Newtonsoft.Json.JsonProperty("BookingScene")]
         public string BookingScene{ get; set; }
 
         /// <summary>
-        /// <p>预约时间。要求符合ISO-8601标准的带时区的毫秒级时间，格式&quot;YYYY-MM-DDTHH:mm:ss.sssZ&quot; ，例如&quot;2025-10-19T09:11:10.145+08:00&quot;。</p>
+        /// <p>预约时间。要求符合ISO-8601标准的带相对UTC时区偏移的毫秒级时间，格式&quot;YYYY-MM-DDTHH:mm:ss.sssZ&quot; ，例如&quot;2025-10-19T09:11:10.145+08:00&quot;。</p>
         /// </summary>
-        [JsonProperty("BookingTime")]
+        [Newtonsoft.Json.JsonProperty("BookingTime")]
         public string BookingTime{ get; set; }
 
         /// <summary>
         /// <p>预约单唯一ID。</p>
         /// </summary>
-        [JsonProperty("BookingId")]
+        [Newtonsoft.Json.JsonProperty("BookingId")]
         public string BookingId{ get; set; }
 
         /// <summary>
         /// <p>与RCE-PRO约定的定制化信息。为K:V 格式的对象数组。<br>示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

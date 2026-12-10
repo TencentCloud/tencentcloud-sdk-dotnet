@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrganizationSealsResponse : AbstractModel
+    public class DescribeOrganizationSealsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>在设定了SealId时，返回值为0或1；若未设定SealId，则返回公司的总印章数量</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>查询到的印章结果数组</p>
         /// </summary>
-        [JsonProperty("Seals")]
+        [Newtonsoft.Json.JsonProperty("Seals")]
         public OccupiedSeal[] Seals{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

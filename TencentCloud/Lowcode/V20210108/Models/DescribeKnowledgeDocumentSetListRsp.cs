@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKnowledgeDocumentSetListRsp : AbstractModel
+    public class DescribeKnowledgeDocumentSetListRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件集
         /// </summary>
-        [JsonProperty("DocumentSets")]
+        [Newtonsoft.Json.JsonProperty("DocumentSets")]
         public QureyKnowledgeDocumentSet[] DocumentSets{ get; set; }
 
         /// <summary>
         /// 条数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
 

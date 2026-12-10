@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetOpsAsyncJobRequest : AbstractModel
+    public class GetOpsAsyncJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 异步操作id
         /// </summary>
-        [JsonProperty("AsyncId")]
+        [Newtonsoft.Json.JsonProperty("AsyncId")]
         public string AsyncId{ get; set; }
 
 

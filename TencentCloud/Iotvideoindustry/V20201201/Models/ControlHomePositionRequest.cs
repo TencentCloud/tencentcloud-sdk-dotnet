@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlHomePositionRequest : AbstractModel
+    public class ControlHomePositionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// 设备Id
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 看守位使能 0-停用看守位 1-启用看守位
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// 预置位编码 范围1-8，启用看守位时必填
         /// </summary>
-        [JsonProperty("PresetId")]
+        [Newtonsoft.Json.JsonProperty("PresetId")]
         public long? PresetId{ get; set; }
 
         /// <summary>
         /// 看守位自动归位时间， 启用看守位时必填
         /// </summary>
-        [JsonProperty("ResetTime")]
+        [Newtonsoft.Json.JsonProperty("ResetTime")]
         public long? ResetTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendMessageRequest : AbstractModel
+    public class SendMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DataHub接入ID
         /// </summary>
-        [JsonProperty("DataHubId")]
+        [Newtonsoft.Json.JsonProperty("DataHubId")]
         public string DataHubId{ get; set; }
 
         /// <summary>
         /// 发送消息内容(单次请求最多500条)
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public BatchContent[] Message{ get; set; }
 
 

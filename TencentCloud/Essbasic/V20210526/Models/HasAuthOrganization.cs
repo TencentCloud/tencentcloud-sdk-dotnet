@@ -17,42 +17,52 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HasAuthOrganization : AbstractModel
+    public class HasAuthOrganization : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 授权企业openid，
+        /// <p>授权企业openid，</p>
         /// </summary>
-        [JsonProperty("OrganizationOpenId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationOpenId")]
         public string OrganizationOpenId{ get; set; }
 
         /// <summary>
-        /// 授权企业名称	
+        /// <p>授权企业名称</p>
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
-        /// 被授权企业openid，
+        /// <p>被授权企业openid，</p>
         /// </summary>
-        [JsonProperty("AuthorizedOrganizationOpenId")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedOrganizationOpenId")]
         public string AuthorizedOrganizationOpenId{ get; set; }
 
         /// <summary>
-        /// 被授权企业名称	
+        /// <p>被授权企业名称</p>
         /// </summary>
-        [JsonProperty("AuthorizedOrganizationName")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedOrganizationName")]
         public string AuthorizedOrganizationName{ get; set; }
 
         /// <summary>
-        /// 授权时间，格式为时间戳，单位s	
+        /// <p>授权时间，格式为时间戳，单位s</p>
         /// </summary>
-        [JsonProperty("AuthorizeTime")]
+        [Newtonsoft.Json.JsonProperty("AuthorizeTime")]
         public long? AuthorizeTime{ get; set; }
+
+        /// <summary>
+        /// <p>授权印章id（仅当授权方式为印章授权时有值）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SealIds")]
+        public string[] SealIds{ get; set; }
+
+        /// <summary>
+        /// <p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SealTypes")]
+        public string[] SealTypes{ get; set; }
 
 
         /// <summary>
@@ -65,6 +75,8 @@ namespace TencentCloud.Essbasic.V20210526.Models
             this.SetParamSimple(map, prefix + "AuthorizedOrganizationOpenId", this.AuthorizedOrganizationOpenId);
             this.SetParamSimple(map, prefix + "AuthorizedOrganizationName", this.AuthorizedOrganizationName);
             this.SetParamSimple(map, prefix + "AuthorizeTime", this.AuthorizeTime);
+            this.SetParamArraySimple(map, prefix + "SealIds.", this.SealIds);
+            this.SetParamArraySimple(map, prefix + "SealTypes.", this.SealTypes);
         }
     }
 }

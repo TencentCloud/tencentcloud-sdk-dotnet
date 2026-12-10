@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchLogTopics : AbstractModel
+    public class SearchLogTopics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 多日志主题检索对应的错误信息
         /// </summary>
-        [JsonProperty("Errors")]
+        [Newtonsoft.Json.JsonProperty("Errors")]
         public SearchLogErrors[] Errors{ get; set; }
 
         /// <summary>
         /// 多日志主题检索各日志主题信息
         /// </summary>
-        [JsonProperty("Infos")]
+        [Newtonsoft.Json.JsonProperty("Infos")]
         public SearchLogInfos[] Infos{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActivateTWeCallLicenseResponse : AbstractModel
+    public class ActivateTWeCallLicenseResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备激活返回数据</p>
         /// </summary>
-        [JsonProperty("DeviceList")]
+        [Newtonsoft.Json.JsonProperty("DeviceList")]
         [System.Obsolete]
         public DeviceActiveResult[] DeviceList{ get; set; }
 
         /// <summary>
         /// <p>设备激活失败返回数据</p>
         /// </summary>
-        [JsonProperty("FailureList")]
+        [Newtonsoft.Json.JsonProperty("FailureList")]
         public DeviceActiveResult[] FailureList{ get; set; }
 
         /// <summary>
         /// <p>设备激活成功返回数据</p>
         /// </summary>
-        [JsonProperty("SuccessList")]
+        [Newtonsoft.Json.JsonProperty("SuccessList")]
         public DeviceActiveResult[] SuccessList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

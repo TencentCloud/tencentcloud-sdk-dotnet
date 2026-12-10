@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthNode : AbstractModel
+    public class AuthNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 互信主体关系ID
         /// </summary>
-        [JsonProperty("RelationId")]
+        [Newtonsoft.Json.JsonProperty("RelationId")]
         public long? RelationId{ get; set; }
 
         /// <summary>
         /// 互信主体名称
         /// </summary>
-        [JsonProperty("AuthName")]
+        [Newtonsoft.Json.JsonProperty("AuthName")]
         public string AuthName{ get; set; }
 
         /// <summary>
         /// 主体管理员
         /// </summary>
-        [JsonProperty("Manager")]
+        [Newtonsoft.Json.JsonProperty("Manager")]
         public MemberMainInfo Manager{ get; set; }
 
 

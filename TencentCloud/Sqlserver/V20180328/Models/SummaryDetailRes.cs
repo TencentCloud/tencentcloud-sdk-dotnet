@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SummaryDetailRes : AbstractModel
+    public class SummaryDetailRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域标识
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// 实例状态。1：申请中2：运行中3：受限运行中 (主备切换中)4：已隔离5：回收中6：已回收7：任务执行中 (实例做备份、回档等操作)8：已下线9：实例扩容中10：实例迁移中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 备份空间
         /// </summary>
-        [JsonProperty("ActualUsedSpace")]
+        [Newtonsoft.Json.JsonProperty("ActualUsedSpace")]
         public ulong? ActualUsedSpace{ get; set; }
 
         /// <summary>
         /// 数据备份空间
         /// </summary>
-        [JsonProperty("DataBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("DataBackupSpace")]
         public ulong? DataBackupSpace{ get; set; }
 
         /// <summary>
         /// 数据备份文件总个数
         /// </summary>
-        [JsonProperty("DataBackupCount")]
+        [Newtonsoft.Json.JsonProperty("DataBackupCount")]
         public ulong? DataBackupCount{ get; set; }
 
         /// <summary>
         /// 日志备份空间
         /// </summary>
-        [JsonProperty("LogBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("LogBackupSpace")]
         public ulong? LogBackupSpace{ get; set; }
 
         /// <summary>
         /// 日志备份文件总个数
         /// </summary>
-        [JsonProperty("LogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("LogBackupCount")]
         public ulong? LogBackupCount{ get; set; }
 
         /// <summary>
         /// 自动备份空间
         /// </summary>
-        [JsonProperty("AutoBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupSpace")]
         public ulong? AutoBackupSpace{ get; set; }
 
         /// <summary>
         /// 自动备份文件总个数
         /// </summary>
-        [JsonProperty("AutoBackupCount")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupCount")]
         public ulong? AutoBackupCount{ get; set; }
 
         /// <summary>
         /// 手动备份空间
         /// </summary>
-        [JsonProperty("ManualBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupSpace")]
         public ulong? ManualBackupSpace{ get; set; }
 
         /// <summary>
         /// 手动备份文件总个数
         /// </summary>
-        [JsonProperty("ManualBackupCount")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupCount")]
         public ulong? ManualBackupCount{ get; set; }
 
         /// <summary>
         /// 实例所属地域码
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

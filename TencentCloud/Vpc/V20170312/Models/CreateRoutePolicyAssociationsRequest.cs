@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRoutePolicyAssociationsRequest : AbstractModel
+    public class CreateRoutePolicyAssociationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由接收策略绑定对象列表。
         /// </summary>
-        [JsonProperty("RoutePolicyAssociationSet")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyAssociationSet")]
         public RoutePolicyAssociation[] RoutePolicyAssociationSet{ get; set; }
 
 

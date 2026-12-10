@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SQLFilter : AbstractModel
+    public class SQLFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 任务状态，取值包括RUNNING - 运行中, FINISHED - 已完成, TERMINATED - 已终止。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// SQL类型，取值包括SELECT, UPDATE, DELETE, INSERT, REPLACE。
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// 筛选SQL的关键词，多个关键词用英文逗号拼接。
         /// </summary>
-        [JsonProperty("OriginKeys")]
+        [Newtonsoft.Json.JsonProperty("OriginKeys")]
         public string OriginKeys{ get; set; }
 
         /// <summary>
         /// 筛选SQL的规则。
         /// </summary>
-        [JsonProperty("OriginRule")]
+        [Newtonsoft.Json.JsonProperty("OriginRule")]
         public string OriginRule{ get; set; }
 
         /// <summary>
         /// 已拒绝SQL数目。
         /// </summary>
-        [JsonProperty("RejectedSqlCount")]
+        [Newtonsoft.Json.JsonProperty("RejectedSqlCount")]
         public long? RejectedSqlCount{ get; set; }
 
         /// <summary>
         /// 当前并发数。
         /// </summary>
-        [JsonProperty("CurrentConcurrency")]
+        [Newtonsoft.Json.JsonProperty("CurrentConcurrency")]
         public long? CurrentConcurrency{ get; set; }
 
         /// <summary>
         /// 最大并发数。
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public long? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// 任务创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 当前时间。
         /// </summary>
-        [JsonProperty("CurrentTime")]
+        [Newtonsoft.Json.JsonProperty("CurrentTime")]
         public string CurrentTime{ get; set; }
 
         /// <summary>
         /// 限流过期时间。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
 

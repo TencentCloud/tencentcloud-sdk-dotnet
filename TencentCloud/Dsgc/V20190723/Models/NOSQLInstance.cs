@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NOSQLInstance : AbstractModel
+    public class NOSQLInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源id
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// cdb, dcdb, mariadb, postgres, cynosdbpg, cynosdbmysql, cos, mysql_like_proto, postgre_like_proto,mongodb
         /// </summary>
-        [JsonProperty("DataSourceType")]
+        [Newtonsoft.Json.JsonProperty("DataSourceType")]
         public string DataSourceType{ get; set; }
 
         /// <summary>
         /// 资源所在地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// 根据实例创建的敏感数据识别扫描任务Id
         /// </summary>
-        [JsonProperty("DiscoveryTaskId")]
+        [Newtonsoft.Json.JsonProperty("DiscoveryTaskId")]
         public long? DiscoveryTaskId{ get; set; }
 
         /// <summary>
         /// 敏感数据识别任务实例id
         /// </summary>
-        [JsonProperty("DiscoveryTaskInstanceID")]
+        [Newtonsoft.Json.JsonProperty("DiscoveryTaskInstanceID")]
         public long? DiscoveryTaskInstanceID{ get; set; }
 
 

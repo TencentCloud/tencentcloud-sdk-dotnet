@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveAvatarRoomRequest : AbstractModel
+    public class CreateLiveAvatarRoomRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>直播间名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>操作者。</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// <p>形象ID</p>
         /// </summary>
-        [JsonProperty("AvatarKey")]
+        [Newtonsoft.Json.JsonProperty("AvatarKey")]
         public string AvatarKey{ get; set; }
 
         /// <summary>
         /// <p>音色ID</p>
         /// </summary>
-        [JsonProperty("TimbreKey")]
+        [Newtonsoft.Json.JsonProperty("TimbreKey")]
         public string TimbreKey{ get; set; }
 
         /// <summary>
         /// <p>房间模式</p><p>枚举值：</p><ul><li>INTERACT： 交互模式</li><li>FREE： 自由模式</li><li>NORMAL： 普通模式</li></ul>
         /// </summary>
-        [JsonProperty("LiveMode")]
+        [Newtonsoft.Json.JsonProperty("LiveMode")]
         public string LiveMode{ get; set; }
 
 

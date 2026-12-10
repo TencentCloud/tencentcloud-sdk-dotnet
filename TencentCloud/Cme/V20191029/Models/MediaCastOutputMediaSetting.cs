@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCastOutputMediaSetting : AbstractModel
+    public class MediaCastOutputMediaSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频配置。
         /// </summary>
-        [JsonProperty("VideoSetting")]
+        [Newtonsoft.Json.JsonProperty("VideoSetting")]
         public MediaCastVideoSetting VideoSetting{ get; set; }
 
         /// <summary>
         /// 视频配置是否和第一个输入源的视频配置相同，默认值：false。如果 FollowSourceInfo 的值为 true，忽略 VideoSetting 参数。
         /// </summary>
-        [JsonProperty("FollowSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("FollowSourceInfo")]
         public bool? FollowSourceInfo{ get; set; }
 
 

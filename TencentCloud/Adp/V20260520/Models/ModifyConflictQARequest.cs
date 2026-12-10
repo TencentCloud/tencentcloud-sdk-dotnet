@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyConflictQARequest : AbstractModel
+    public class ModifyConflictQARequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>所属知识库 ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>冲突组 ID（全局忽略时可不传）</p>
         /// </summary>
-        [JsonProperty("ConflictGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConflictGroupId")]
         public string ConflictGroupId{ get; set; }
 
         /// <summary>
         /// <p>是否全局忽略（忽略当前KB下所有待处理冲突问）</p>
         /// </summary>
-        [JsonProperty("IsIgnoreAll")]
+        [Newtonsoft.Json.JsonProperty("IsIgnoreAll")]
         public bool? IsIgnoreAll{ get; set; }
 
         /// <summary>
         /// <p>决策涉及的 QA ID 列表（KEEP 与 DELETE 必填）</p>
         /// </summary>
-        [JsonProperty("QaIdList")]
+        [Newtonsoft.Json.JsonProperty("QaIdList")]
         public string[] QaIdList{ get; set; }
 
         /// <summary>
         /// <p>冲突解决策略：1=保留，2=忽略，3=删除（全局忽略时可不传）<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>CONFLICT_RESOLUTION_UNKNOWN</td><td>0</td><td>-</td></tr><tr><td>CONFLICT_RESOLUTION_KEEP</td><td>1</td><td>保留</td></tr><tr><td>CONFLICT_RESOLUTION_IGNORE</td><td>2</td><td>忽略</td></tr><tr><td>CONFLICT_RESOLUTION_DELETE</td><td>3</td><td>删除</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public long? Resolution{ get; set; }
 
 

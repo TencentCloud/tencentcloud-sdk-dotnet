@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShortNodeInfo : AbstractModel
+    public class ShortNodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点类型，Master/Core/Task/Router/Common
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 节点数量
         /// </summary>
-        [JsonProperty("NodeSize")]
+        [Newtonsoft.Json.JsonProperty("NodeSize")]
         public ulong? NodeSize{ get; set; }
 
 

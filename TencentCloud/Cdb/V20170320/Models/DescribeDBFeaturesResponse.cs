@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBFeaturesResponse : AbstractModel
+    public class DescribeDBFeaturesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否支持数据库审计功能。</p>
         /// </summary>
-        [JsonProperty("IsSupportAudit")]
+        [Newtonsoft.Json.JsonProperty("IsSupportAudit")]
         public bool? IsSupportAudit{ get; set; }
 
         /// <summary>
         /// <p>开启审计是否需要升级内核版本。</p>
         /// </summary>
-        [JsonProperty("AuditNeedUpgrade")]
+        [Newtonsoft.Json.JsonProperty("AuditNeedUpgrade")]
         public bool? AuditNeedUpgrade{ get; set; }
 
         /// <summary>
         /// <p>是否支持数据库加密功能。</p>
         /// </summary>
-        [JsonProperty("IsSupportEncryption")]
+        [Newtonsoft.Json.JsonProperty("IsSupportEncryption")]
         public bool? IsSupportEncryption{ get; set; }
 
         /// <summary>
         /// <p>开启加密是否需要升级内核版本。</p>
         /// </summary>
-        [JsonProperty("EncryptionNeedUpgrade")]
+        [Newtonsoft.Json.JsonProperty("EncryptionNeedUpgrade")]
         public bool? EncryptionNeedUpgrade{ get; set; }
 
         /// <summary>
         /// <p>是否为异地只读实例。</p>
         /// </summary>
-        [JsonProperty("IsRemoteRo")]
+        [Newtonsoft.Json.JsonProperty("IsRemoteRo")]
         public bool? IsRemoteRo{ get; set; }
 
         /// <summary>
         /// <p>主实例所在地域。<br>说明：此参数可能返回空值，您可忽略此出参返回值。如需获取实例所在地域详情，您可调用 <a href="https://cloud.tencent.com/document/product/236/15872">查询实例列表</a> 接口查询。</p>
         /// </summary>
-        [JsonProperty("MasterRegion")]
+        [Newtonsoft.Json.JsonProperty("MasterRegion")]
         public string MasterRegion{ get; set; }
 
         /// <summary>
         /// <p>是否支持小版本升级。</p>
         /// </summary>
-        [JsonProperty("IsSupportUpdateSubVersion")]
+        [Newtonsoft.Json.JsonProperty("IsSupportUpdateSubVersion")]
         public bool? IsSupportUpdateSubVersion{ get; set; }
 
         /// <summary>
         /// <p>当前内核版本。</p>
         /// </summary>
-        [JsonProperty("CurrentSubVersion")]
+        [Newtonsoft.Json.JsonProperty("CurrentSubVersion")]
         public string CurrentSubVersion{ get; set; }
 
         /// <summary>
         /// <p>可供升级的内核版本。</p>
         /// </summary>
-        [JsonProperty("TargetSubVersion")]
+        [Newtonsoft.Json.JsonProperty("TargetSubVersion")]
         public string TargetSubVersion{ get; set; }
 
         /// <summary>
         /// <p>单点故障时是否自动从半同步降级成异步</p>
         /// </summary>
-        [JsonProperty("SemiSyncAuto")]
+        [Newtonsoft.Json.JsonProperty("SemiSyncAuto")]
         public bool? SemiSyncAuto{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

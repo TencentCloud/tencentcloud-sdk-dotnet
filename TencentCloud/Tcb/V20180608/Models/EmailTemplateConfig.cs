@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmailTemplateConfig : AbstractModel
+    public class EmailTemplateConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>注册登录模板</p><p>入参限制：模板中必须包含{{.VerificationCode}}变量，用于邮件中验证码的展示，可选变量有{{.Usage}}、{{.ExpireMinutes}}、{{.Email}}。邮件模板中禁止包含 script、javascript、onclick、onload、iframe、link 标签及 CSS expression、CSS url() 等</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegisterSignIn")]
+        [Newtonsoft.Json.JsonProperty("RegisterSignIn")]
         public LocalizedTemplate RegisterSignIn{ get; set; }
 
         /// <summary>
         /// <p>默认模板</p><p>入参限制：模板中必须包含{{.VerificationCode}}变量，用于邮件中验证码的展示，可选变量有{{.Usage}}、{{.ExpireMinutes}}、{{.Email}}。邮件模板中禁止包含 script、javascript、onclick、onload、iframe、link 标签及 CSS expression、CSS url() 等</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultTpl")]
+        [Newtonsoft.Json.JsonProperty("DefaultTpl")]
         public LocalizedTemplate DefaultTpl{ get; set; }
 
 

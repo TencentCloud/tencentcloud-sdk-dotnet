@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetTDidAttributeRequest : AbstractModel
+    public class SetTDidAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DID标识符
         /// </summary>
-        [JsonProperty("Did")]
+        [Newtonsoft.Json.JsonProperty("Did")]
         public string Did{ get; set; }
 
         /// <summary>
         /// 属性名值对数组
         /// </summary>
-        [JsonProperty("Attributes")]
+        [Newtonsoft.Json.JsonProperty("Attributes")]
         public DidAttribute[] Attributes{ get; set; }
 
         /// <summary>
         /// DID应用Id
         /// </summary>
-        [JsonProperty("DAPId")]
+        [Newtonsoft.Json.JsonProperty("DAPId")]
         public ulong? DAPId{ get; set; }
 
         /// <summary>
         /// 操作鉴权凭证
         /// </summary>
-        [JsonProperty("OperateCredential")]
+        [Newtonsoft.Json.JsonProperty("OperateCredential")]
         public string OperateCredential{ get; set; }
 
 

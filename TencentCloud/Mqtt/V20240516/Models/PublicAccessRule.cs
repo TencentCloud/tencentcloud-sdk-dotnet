@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicAccessRule : AbstractModel
+    public class PublicAccessRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ip网段信息
         /// </summary>
-        [JsonProperty("IpRule")]
+        [Newtonsoft.Json.JsonProperty("IpRule")]
         public string IpRule{ get; set; }
 
         /// <summary>
         /// 当前仅支持允许，默认允许（allow）
         /// </summary>
-        [JsonProperty("Allow")]
+        [Newtonsoft.Json.JsonProperty("Allow")]
         public bool? Allow{ get; set; }
 
         /// <summary>
         /// 备注信息，最多64个字符。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

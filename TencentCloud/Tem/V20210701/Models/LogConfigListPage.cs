@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogConfigListPage : AbstractModel
+    public class LogConfigListPage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 记录
         /// </summary>
-        [JsonProperty("Records")]
+        [Newtonsoft.Json.JsonProperty("Records")]
         public LogConfig[] Records{ get; set; }
 
         /// <summary>
         /// 翻页游标
         /// </summary>
-        [JsonProperty("ContinueToken")]
+        [Newtonsoft.Json.JsonProperty("ContinueToken")]
         public string ContinueToken{ get; set; }
 
 

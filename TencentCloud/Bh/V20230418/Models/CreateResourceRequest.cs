@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateResourceRequest : AbstractModel
+    public class CreateResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>部署region</p>
         /// </summary>
-        [JsonProperty("DeployRegion")]
+        [Newtonsoft.Json.JsonProperty("DeployRegion")]
         public string DeployRegion{ get; set; }
 
         /// <summary>
         /// <p>部署堡垒机的VpcId</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>部署堡垒机的SubnetId</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>资源类型。取值:standard/pro</p>
         /// </summary>
-        [JsonProperty("ResourceEdition")]
+        [Newtonsoft.Json.JsonProperty("ResourceEdition")]
         public string ResourceEdition{ get; set; }
 
         /// <summary>
         /// <p>资源节点数</p>
         /// </summary>
-        [JsonProperty("ResourceNode")]
+        [Newtonsoft.Json.JsonProperty("ResourceNode")]
         public long? ResourceNode{ get; set; }
 
         /// <summary>
         /// <p>计费周期</p>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// <p>计费时长</p>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// <p>计费模式 1预付费</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// <p>自动续费</p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>零信任堡垒机功能包</p><p>枚举值：</p><ul><li>0： 不开通</li><li>1： 付费版（含 20 用户 / 10Mbps 带宽）</li></ul>
         /// </summary>
-        [JsonProperty("IOAResource")]
+        [Newtonsoft.Json.JsonProperty("IOAResource")]
         public ulong? IOAResource{ get; set; }
 
         /// <summary>
         /// <p>零信任用户扩展包，1 个 = 20 用户</p><p>取值范围：[0, 999]</p>
         /// </summary>
-        [JsonProperty("PackageIOAUserCount")]
+        [Newtonsoft.Json.JsonProperty("PackageIOAUserCount")]
         public ulong? PackageIOAUserCount{ get; set; }
 
         /// <summary>
         /// <p>零信任带宽扩展包，1 个 = 4Mbps</p><p>取值范围：[0, 509]</p>
         /// </summary>
-        [JsonProperty("PackageIOABandwidth")]
+        [Newtonsoft.Json.JsonProperty("PackageIOABandwidth")]
         public ulong? PackageIOABandwidth{ get; set; }
 
         /// <summary>
         /// <p>部署zone</p>
         /// </summary>
-        [JsonProperty("DeployZone")]
+        [Newtonsoft.Json.JsonProperty("DeployZone")]
         public string DeployZone{ get; set; }
 
         /// <summary>
         /// <p>0非试用版，1试用版</p>
         /// </summary>
-        [JsonProperty("Trial")]
+        [Newtonsoft.Json.JsonProperty("Trial")]
         public ulong? Trial{ get; set; }
 
         /// <summary>
         /// <p>是否共享clb</p><p>枚举值：</p><ul><li>0： 不共享</li><li>1： 共享</li></ul><p>默认值：0</p><p>公有云传0</p>
         /// </summary>
-        [JsonProperty("ShareClb")]
+        [Newtonsoft.Json.JsonProperty("ShareClb")]
         public ulong? ShareClb{ get; set; }
 
 

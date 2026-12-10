@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAvatarRealtimeSessionRequest : AbstractModel
+    public class CreateAvatarRealtimeSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>通道ID，这里是待编辑的直播流的源ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// <p>各种编辑场景的参考图</p>
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// <p>创建的实时会话，是否支持动作设置</p><p>枚举值：</p><ul><li>true： 支持</li><li>false： 不支持</li></ul><p>默认值：true</p>
         /// </summary>
-        [JsonProperty("ActionEnabled")]
+        [Newtonsoft.Json.JsonProperty("ActionEnabled")]
         public bool? ActionEnabled{ get; set; }
 
         /// <summary>
         /// <p>动作库ID，其中0个系统自带动作库</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("ActionLibraryId")]
+        [Newtonsoft.Json.JsonProperty("ActionLibraryId")]
         public string ActionLibraryId{ get; set; }
 
         /// <summary>
         /// <p>内容安全审核</p><p>枚举值：</p><ul><li>disabled： 不审核</li><li>strict： 开启审核</li></ul><p>默认值：disabled</p>
         /// </summary>
-        [JsonProperty("Moderation")]
+        [Newtonsoft.Json.JsonProperty("Moderation")]
         public string Moderation{ get; set; }
 
         /// <summary>
         /// <p>待机动作</p><p>枚举值：</p><ul><li>true： 开启</li><li>false： 关闭</li></ul>
         /// </summary>
-        [JsonProperty("IdleMotionEnabled")]
+        [Newtonsoft.Json.JsonProperty("IdleMotionEnabled")]
         public string IdleMotionEnabled{ get; set; }
 
         /// <summary>
         /// <p>转推目标地址：把数字人画面推到客户自己直播账号的推流地址，只支持 rtmp</p>
         /// </summary>
-        [JsonProperty("PublishCdnUrl")]
+        [Newtonsoft.Json.JsonProperty("PublishCdnUrl")]
         public string PublishCdnUrl{ get; set; }
 
 

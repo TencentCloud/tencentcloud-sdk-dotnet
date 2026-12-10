@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Fmu.V20191213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetModelListResponse : AbstractModel
+    public class GetModelListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唇色素材总数量。
         /// </summary>
-        [JsonProperty("ModelIdNum")]
+        [Newtonsoft.Json.JsonProperty("ModelIdNum")]
         public long? ModelIdNum{ get; set; }
 
         /// <summary>
         /// 素材数据
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelInfos")]
+        [Newtonsoft.Json.JsonProperty("ModelInfos")]
         public ModelInfo[] ModelInfos{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackupManuallyRequest : AbstractModel
+    public class CreateBackupManuallyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待操作的实例 ID，可通过 DescribeInstance接口返回值中的 InstanceId 获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 本次备份的备注信息。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 备份文件保存天数。0代表指定默认保留时间
         /// </summary>
-        [JsonProperty("StorageDays")]
+        [Newtonsoft.Json.JsonProperty("StorageDays")]
         public long? StorageDays{ get; set; }
 
 

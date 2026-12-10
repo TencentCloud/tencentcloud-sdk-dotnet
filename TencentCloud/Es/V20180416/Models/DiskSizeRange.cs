@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskSizeRange : AbstractModel
+    public class DiskSizeRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最小值
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public ulong? Min{ get; set; }
 
         /// <summary>
         /// 小刻度值
         /// </summary>
-        [JsonProperty("Sml")]
+        [Newtonsoft.Json.JsonProperty("Sml")]
         public ulong? Sml{ get; set; }
 
         /// <summary>
         /// 中刻度值
         /// </summary>
-        [JsonProperty("Med")]
+        [Newtonsoft.Json.JsonProperty("Med")]
         public ulong? Med{ get; set; }
 
         /// <summary>
         /// 最大值
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public ulong? Max{ get; set; }
 
         /// <summary>
         /// 磁盘块数最小值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskCountMin")]
+        [Newtonsoft.Json.JsonProperty("DiskCountMin")]
         public ulong? DiskCountMin{ get; set; }
 
         /// <summary>
         /// 磁盘块数最大值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskCountMax")]
+        [Newtonsoft.Json.JsonProperty("DiskCountMax")]
         public ulong? DiskCountMax{ get; set; }
 
 

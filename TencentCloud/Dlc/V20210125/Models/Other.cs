@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Other : AbstractModel
+    public class Other : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 枚举类型，默认值为Json，可选值为[Json, Parquet, ORC, AVRD]之一。
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
 

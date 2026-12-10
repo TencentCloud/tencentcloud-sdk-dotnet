@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosConfig : AbstractModel
+    public class CosConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,21 +31,21 @@ namespace TencentCloud.Apigateway.V20180808.Models
         /// DELETE： DeleteObject。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// API后端COS的存储桶名。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// API调用后端COS的签名开关，默认为false。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Authorization")]
+        [Newtonsoft.Json.JsonProperty("Authorization")]
         public bool? Authorization{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Apigateway.V20180808.Models
         /// 默认值为：BackEndPath
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PathMatchMode")]
+        [Newtonsoft.Json.JsonProperty("PathMatchMode")]
         public string PathMatchMode{ get; set; }
 
 

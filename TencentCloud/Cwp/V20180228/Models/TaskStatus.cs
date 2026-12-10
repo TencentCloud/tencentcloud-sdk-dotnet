@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskStatus : AbstractModel
+    public class TaskStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 扫描中（包含初始化）
         /// </summary>
-        [JsonProperty("Scanning")]
+        [Newtonsoft.Json.JsonProperty("Scanning")]
         public string Scanning{ get; set; }
 
         /// <summary>
         /// 扫描终止（包含终止中）
         /// </summary>
-        [JsonProperty("Ok")]
+        [Newtonsoft.Json.JsonProperty("Ok")]
         public string Ok{ get; set; }
 
         /// <summary>
         /// 扫描失败
         /// </summary>
-        [JsonProperty("Fail")]
+        [Newtonsoft.Json.JsonProperty("Fail")]
         public string Fail{ get; set; }
 
         /// <summary>
         /// 扫描失败（提示具体原因：扫描超时、客户端版本低、客户端离线）
         /// </summary>
-        [JsonProperty("Stop")]
+        [Newtonsoft.Json.JsonProperty("Stop")]
         public string Stop{ get; set; }
 
 

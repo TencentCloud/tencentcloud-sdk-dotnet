@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FirstPartConfig : AbstractModel
+    public class FirstPartConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 首段包的统计时长，单位是秒，即期望首段包的统计时长是多少，默认5秒。
         /// </summary>
-        [JsonProperty("StatTime")]
+        [Newtonsoft.Json.JsonProperty("StatTime")]
         public ulong? StatTime{ get; set; }
 
 

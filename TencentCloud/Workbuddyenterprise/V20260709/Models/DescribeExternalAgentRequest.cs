@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExternalAgentRequest : AbstractModel
+    public class DescribeExternalAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TMA managed agent 业务 ID（CloudAgentID）</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>已绑定的外部 A2A agent ID</p>
         /// </summary>
-        [JsonProperty("A2AAgentId")]
+        [Newtonsoft.Json.JsonProperty("A2AAgentId")]
         public string A2AAgentId{ get; set; }
 
 

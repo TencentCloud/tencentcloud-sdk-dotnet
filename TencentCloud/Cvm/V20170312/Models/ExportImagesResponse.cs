@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportImagesResponse : AbstractModel
+    public class ExportImagesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导出镜像任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// * 系统盘：前缀名_镜像ID_system_快照ID.镜像格式
         /// * 数据盘：前缀名_镜像ID_data_快照ID.镜像格式
         /// </summary>
-        [JsonProperty("CosPaths")]
+        [Newtonsoft.Json.JsonProperty("CosPaths")]
         public string[] CosPaths{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

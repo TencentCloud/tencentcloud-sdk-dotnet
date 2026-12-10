@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackUpAndroidInstanceToStorageRequest : AbstractModel
+    public class BackUpAndroidInstanceToStorageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓实例ID
         /// </summary>
-        [JsonProperty("AndroidInstanceId")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceId")]
         public string AndroidInstanceId{ get; set; }
 
         /// <summary>
         /// 存储服务器类型，如 COS、S3。注意：使用 COS 和 S3 都将占用外网带宽。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// 自定义对象Key
         /// </summary>
-        [JsonProperty("ObjectKey")]
+        [Newtonsoft.Json.JsonProperty("ObjectKey")]
         public string ObjectKey{ get; set; }
 
         /// <summary>
         /// 包含的路径，支持仅含一个通配符*，通配符不能出现在路径开始
         /// </summary>
-        [JsonProperty("Includes")]
+        [Newtonsoft.Json.JsonProperty("Includes")]
         public string[] Includes{ get; set; }
 
         /// <summary>
         /// 需要排除路径，支持仅含一个通配符*，通配符不能出现在路径开始
         /// </summary>
-        [JsonProperty("Excludes")]
+        [Newtonsoft.Json.JsonProperty("Excludes")]
         public string[] Excludes{ get; set; }
 
         /// <summary>
         /// COS协议选项
         /// </summary>
-        [JsonProperty("COSOptions")]
+        [Newtonsoft.Json.JsonProperty("COSOptions")]
         public COSOptions COSOptions{ get; set; }
 
         /// <summary>
         /// S3存储协议选项
         /// </summary>
-        [JsonProperty("S3Options")]
+        [Newtonsoft.Json.JsonProperty("S3Options")]
         public S3Options S3Options{ get; set; }
 
 

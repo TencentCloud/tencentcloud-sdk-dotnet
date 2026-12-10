@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNoticeContentTmplsRequest : AbstractModel
+    public class DeleteNoticeContentTmplsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>要删除的模板id</p>
         /// </summary>
-        [JsonProperty("TmplIDs")]
+        [Newtonsoft.Json.JsonProperty("TmplIDs")]
         public string[] TmplIDs{ get; set; }
 
 

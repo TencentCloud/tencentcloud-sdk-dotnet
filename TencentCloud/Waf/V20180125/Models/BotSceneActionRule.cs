@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotSceneActionRule : AbstractModel
+    public class BotSceneActionRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动作策略ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 动作策略名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 策略优先级
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 策略生效状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// 分数范围
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public BotScoreRuleEntry[] Score{ get; set; }
 
         /// <summary>
         /// 100-宽松、200-中等、300-严格、0-自定义
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 生效范围，为空表示全部范围
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public BotActionScopeRuleEntry[] Scope{ get; set; }
 
         /// <summary>
         /// default：默认创建 custom：自定义创建
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 匹配范围类型：全局匹配 or 自定义匹配范围
         /// </summary>
-        [JsonProperty("ScopeType")]
+        [Newtonsoft.Json.JsonProperty("ScopeType")]
         public string ScopeType{ get; set; }
 
         /// <summary>
         /// 匹配条件间的与或关系
         /// </summary>
-        [JsonProperty("ActionMatchType")]
+        [Newtonsoft.Json.JsonProperty("ActionMatchType")]
         public string ActionMatchType{ get; set; }
 
 

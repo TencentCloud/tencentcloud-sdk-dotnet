@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigParams : AbstractModel
+    public class ConfigParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名字
         /// </summary>
-        [JsonProperty("ParameterName")]
+        [Newtonsoft.Json.JsonProperty("ParameterName")]
         public string ParameterName{ get; set; }
 
         /// <summary>
         /// 值
         /// </summary>
-        [JsonProperty("ParameterValue")]
+        [Newtonsoft.Json.JsonProperty("ParameterValue")]
         public string ParameterValue{ get; set; }
 
         /// <summary>
         /// 修改前的值
         /// </summary>
-        [JsonProperty("ParameterOldValue")]
+        [Newtonsoft.Json.JsonProperty("ParameterOldValue")]
         public string ParameterOldValue{ get; set; }
 
 

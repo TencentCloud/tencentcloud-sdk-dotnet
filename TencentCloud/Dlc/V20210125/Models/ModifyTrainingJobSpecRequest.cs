@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTrainingJobSpecRequest : AbstractModel
+    public class ModifyTrainingJobSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配置 ID</p>
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public string SpecId{ get; set; }
 
         /// <summary>
         /// <p>配置名称（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// <p>配置描述（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>启动命令（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("Entrypoint")]
+        [Newtonsoft.Json.JsonProperty("Entrypoint")]
         public string Entrypoint{ get; set; }
 
         /// <summary>
         /// <p>镜像地址（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>镜像拉取类型（BuiltIn / Custom / CustomCcr，不传则不更新）</p>
         /// </summary>
-        [JsonProperty("ImagePullType")]
+        [Newtonsoft.Json.JsonProperty("ImagePullType")]
         public string ImagePullType{ get; set; }
 
         /// <summary>
         /// <p>镜像拉取策略（Always / IfNotPresent / Never，不传则不更新）</p>
         /// </summary>
-        [JsonProperty("ImagePullPolicy")]
+        [Newtonsoft.Json.JsonProperty("ImagePullPolicy")]
         public string ImagePullPolicy{ get; set; }
 
         /// <summary>
         /// <p>代码包 COS URL（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("CodePackageUrl")]
+        [Newtonsoft.Json.JsonProperty("CodePackageUrl")]
         public string CodePackageUrl{ get; set; }
 
         /// <summary>
         /// <p>运行时环境配置 JSON（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("RuntimeEnv")]
+        [Newtonsoft.Json.JsonProperty("RuntimeEnv")]
         public string RuntimeEnv{ get; set; }
 
         /// <summary>
         /// <p>资源配置模板 ID（可选）</p>
         /// </summary>
-        [JsonProperty("ResourceConfigId")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfigId")]
         public string ResourceConfigId{ get; set; }
 
         /// <summary>
         /// <p>资源配置 JSON（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public string ResourceConfig{ get; set; }
 
         /// <summary>
         /// <p>资源分区 ID（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("ResourcePartitionId")]
+        [Newtonsoft.Json.JsonProperty("ResourcePartitionId")]
         public string ResourcePartitionId{ get; set; }
 
         /// <summary>
         /// <p>队列名称（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// <p>存储卷挂载配置 JSON（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// <p>作业优先级 1-9（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// <p>高级参数 JSON（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("AdvancedOptions")]
+        [Newtonsoft.Json.JsonProperty("AdvancedOptions")]
         public string AdvancedOptions{ get; set; }
 
         /// <summary>
         /// <p>MlFlow 实验追踪配置（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("MlFlowConfig")]
+        [Newtonsoft.Json.JsonProperty("MlFlowConfig")]
         public MlFlowConfig MlFlowConfig{ get; set; }
 
         /// <summary>
         /// <p>标签列表（TagKey-TagValue），null 不修改，空数组清空，非空全量替换</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>基础模型ID（用于模型挂载）</p>
         /// </summary>
-        [JsonProperty("BaseModelUid")]
+        [Newtonsoft.Json.JsonProperty("BaseModelUid")]
         public string BaseModelUid{ get; set; }
 
         /// <summary>
         /// <p>输出模型名（用于产出模型自动注册）</p>
         /// </summary>
-        [JsonProperty("OutputModelName")]
+        [Newtonsoft.Json.JsonProperty("OutputModelName")]
         public string OutputModelName{ get; set; }
 
         /// <summary>
         /// <p>训练模式：sft / dpo / cpt / grpo（仅 POST_TRAINING 有值）</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>数据集挂载列表（整体替换，不传则不更新）</p>
         /// </summary>
-        [JsonProperty("Datasets")]
+        [Newtonsoft.Json.JsonProperty("Datasets")]
         public DatasetMount[] Datasets{ get; set; }
 
         /// <summary>
         /// <p>Checkpoint 产出配置（整体替换，不传则不更新）</p>
         /// </summary>
-        [JsonProperty("Checkpoint")]
+        [Newtonsoft.Json.JsonProperty("Checkpoint")]
         public CheckpointConfig Checkpoint{ get; set; }
 
         /// <summary>
         /// <p>是否启用断点续训（创建时的意图声明；实际续训由实例级「断点续训」按钮触发，不传则不更新）</p>
         /// </summary>
-        [JsonProperty("ResumeTraining")]
+        [Newtonsoft.Json.JsonProperty("ResumeTraining")]
         public bool? ResumeTraining{ get; set; }
 
         /// <summary>
         /// <p>调优参数（整体替换，未填字段回模板默认值；不传则不更新；仅 POST_TRAINING）</p>
         /// </summary>
-        [JsonProperty("TuningParams")]
+        [Newtonsoft.Json.JsonProperty("TuningParams")]
         public TrainingTuningParams TuningParams{ get; set; }
 
         /// <summary>
         /// <p>用户网络配置(JSON，跨租户 ENI 等)</p>
         /// </summary>
-        [JsonProperty("NetworkConfig")]
+        [Newtonsoft.Json.JsonProperty("NetworkConfig")]
         public string NetworkConfig{ get; set; }
 
 

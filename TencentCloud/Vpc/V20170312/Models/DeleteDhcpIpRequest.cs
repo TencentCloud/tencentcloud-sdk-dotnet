@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDhcpIpRequest : AbstractModel
+    public class DeleteDhcpIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `DhcpIp`的`ID`，是`DhcpIp`的唯一标识。
         /// </summary>
-        [JsonProperty("DhcpIpId")]
+        [Newtonsoft.Json.JsonProperty("DhcpIpId")]
         public string DhcpIpId{ get; set; }
 
 

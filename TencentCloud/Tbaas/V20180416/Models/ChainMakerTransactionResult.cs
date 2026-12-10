@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChainMakerTransactionResult : AbstractModel
+    public class ChainMakerTransactionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 交易结果码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// 交易结果码含义
         /// </summary>
-        [JsonProperty("CodeMessage")]
+        [Newtonsoft.Json.JsonProperty("CodeMessage")]
         public string CodeMessage{ get; set; }
 
         /// <summary>
         /// 交易ID
         /// </summary>
-        [JsonProperty("TxId")]
+        [Newtonsoft.Json.JsonProperty("TxId")]
         public string TxId{ get; set; }
 
         /// <summary>
         /// Gas使用量
         /// </summary>
-        [JsonProperty("GasUsed")]
+        [Newtonsoft.Json.JsonProperty("GasUsed")]
         public long? GasUsed{ get; set; }
 
         /// <summary>
         /// 区块高度
         /// </summary>
-        [JsonProperty("BlockHeight")]
+        [Newtonsoft.Json.JsonProperty("BlockHeight")]
         public long? BlockHeight{ get; set; }
 
         /// <summary>
         /// 合约执行结果
         /// </summary>
-        [JsonProperty("ContractEvent")]
+        [Newtonsoft.Json.JsonProperty("ContractEvent")]
         public string ContractEvent{ get; set; }
 
         /// <summary>
         /// 合约返回信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 交易时间，单位是秒
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
 

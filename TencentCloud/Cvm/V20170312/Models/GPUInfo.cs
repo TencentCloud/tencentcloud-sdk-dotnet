@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GPUInfo : AbstractModel
+    public class GPUInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例GPU个数。值小于1代表VGPU类型，大于1代表GPU直通类型。
         /// </summary>
-        [JsonProperty("GPUCount")]
+        [Newtonsoft.Json.JsonProperty("GPUCount")]
         public float? GPUCount{ get; set; }
 
         /// <summary>
         /// 实例GPU地址。
         /// </summary>
-        [JsonProperty("GPUId")]
+        [Newtonsoft.Json.JsonProperty("GPUId")]
         public string[] GPUId{ get; set; }
 
         /// <summary>
         /// 实例GPU类型。
         /// </summary>
-        [JsonProperty("GPUType")]
+        [Newtonsoft.Json.JsonProperty("GPUType")]
         public string GPUType{ get; set; }
 
 

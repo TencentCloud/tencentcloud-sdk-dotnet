@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DockerContainerPublishPort : AbstractModel
+    public class DockerContainerPublishPort : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机端口
         /// </summary>
-        [JsonProperty("HostPort")]
+        [Newtonsoft.Json.JsonProperty("HostPort")]
         public long? HostPort{ get; set; }
 
         /// <summary>
         /// 容器端口
         /// </summary>
-        [JsonProperty("ContainerPort")]
+        [Newtonsoft.Json.JsonProperty("ContainerPort")]
         public long? ContainerPort{ get; set; }
 
         /// <summary>
         /// 对外绑定IP，默认0.0.0.0
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 协议，默认tcp，支持tcp/udp/sctp
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
 

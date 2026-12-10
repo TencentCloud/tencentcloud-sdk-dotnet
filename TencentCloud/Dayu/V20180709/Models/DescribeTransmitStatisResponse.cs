@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTransmitStatisResponse : AbstractModel
+    public class DescribeTransmitStatisResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当MetricName=traffic时，表示入流量带宽，单位bps；
         /// 当MetricName=pkg时，表示入包速率，单位pps；
         /// </summary>
-        [JsonProperty("InDataList")]
+        [Newtonsoft.Json.JsonProperty("InDataList")]
         public float?[] InDataList{ get; set; }
 
         /// <summary>
         /// 当MetricName=traffic时，表示出流量带宽，单位bps；
         /// 当MetricName=pkg时，表示出包速率，单位pps；
         /// </summary>
-        [JsonProperty("OutDataList")]
+        [Newtonsoft.Json.JsonProperty("OutDataList")]
         public float?[] OutDataList{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// traffic表示流量带宽；
         /// pkg表示包速率；
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

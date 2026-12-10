@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDevicePayModeRequest : AbstractModel
+    public class GetDevicePayModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID列表
         /// </summary>
-        [JsonProperty("DeviceIdList")]
+        [Newtonsoft.Json.JsonProperty("DeviceIdList")]
         public string[] DeviceIdList{ get; set; }
 
 

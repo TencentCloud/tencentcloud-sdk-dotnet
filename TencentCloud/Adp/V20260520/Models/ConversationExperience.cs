@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationExperience : AbstractModel
+    public class ConversationExperience : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AI通话配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AiCall")]
+        [Newtonsoft.Json.JsonProperty("AiCall")]
         public AICallConfig AiCall{ get; set; }
 
         /// <summary>
         /// <p>背景图片配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackgroundImage")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImage")]
         public BackgroundImage BackgroundImage{ get; set; }
 
         /// <summary>
         /// <p>兜底回复开关</p>
         /// </summary>
-        [JsonProperty("EnableFallbackReply")]
+        [Newtonsoft.Json.JsonProperty("EnableFallbackReply")]
         public bool? EnableFallbackReply{ get; set; }
 
         /// <summary>
         /// <p>是否使用推荐问</p>
         /// </summary>
-        [JsonProperty("EnableRecommended")]
+        [Newtonsoft.Json.JsonProperty("EnableRecommended")]
         public bool? EnableRecommended{ get; set; }
 
         /// <summary>
         /// <p>是否使用联网搜索</p>
         /// </summary>
-        [JsonProperty("EnableWebSearch")]
+        [Newtonsoft.Json.JsonProperty("EnableWebSearch")]
         public bool? EnableWebSearch{ get; set; }
 
         /// <summary>
         /// <p>兜底回复语</p>
         /// </summary>
-        [JsonProperty("FallbackReply")]
+        [Newtonsoft.Json.JsonProperty("FallbackReply")]
         public string FallbackReply{ get; set; }
 
         /// <summary>
         /// <p>输入框配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputBoxConfig")]
+        [Newtonsoft.Json.JsonProperty("InputBoxConfig")]
         public InputBoxConfig InputBoxConfig{ get; set; }
 
         /// <summary>
         /// <p>输出方式。枚举值: 1:流式, 2:非流式</p>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public long? Method{ get; set; }
 
         /// <summary>
         /// <p>推荐问生成prompt模式。枚举值: 1:仅结合知识库输出推荐问的prompt</p>
         /// </summary>
-        [JsonProperty("RecommendPromptMode")]
+        [Newtonsoft.Json.JsonProperty("RecommendPromptMode")]
         public long? RecommendPromptMode{ get; set; }
 
         /// <summary>
         /// <p>新消息中断正在进行的消息</p>
         /// </summary>
-        [JsonProperty("EnableNewMessageInterrupt")]
+        [Newtonsoft.Json.JsonProperty("EnableNewMessageInterrupt")]
         public bool? EnableNewMessageInterrupt{ get; set; }
 
 

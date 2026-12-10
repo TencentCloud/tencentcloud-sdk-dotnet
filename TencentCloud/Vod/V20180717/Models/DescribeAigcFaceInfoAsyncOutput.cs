@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAigcFaceInfoAsyncOutput : AbstractModel
+    public class DescribeAigcFaceInfoAsyncOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>人脸信息。</p>
         /// </summary>
-        [JsonProperty("FaceInfoSet")]
+        [Newtonsoft.Json.JsonProperty("FaceInfoSet")]
         public AigcFaceInfo[] FaceInfoSet{ get; set; }
 
 

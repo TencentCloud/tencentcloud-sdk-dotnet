@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceDetail : AbstractModel
+    public class InstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例类型（0 公共实例 1 标准企业实例 2新企业实例3新公共实例）
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
         /// <summary>
         /// 地域字母缩写
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 区域全拼
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 支持设备总数
         /// </summary>
-        [JsonProperty("TotalDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("TotalDeviceNum")]
         public long? TotalDeviceNum{ get; set; }
 
         /// <summary>
         /// 已注册设备数
         /// </summary>
-        [JsonProperty("UsedDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("UsedDeviceNum")]
         public long? UsedDeviceNum{ get; set; }
 
         /// <summary>
         /// 项目数
         /// </summary>
-        [JsonProperty("ProjectNum")]
+        [Newtonsoft.Json.JsonProperty("ProjectNum")]
         public long? ProjectNum{ get; set; }
 
         /// <summary>
         /// 产品数
         /// </summary>
-        [JsonProperty("ProductNum")]
+        [Newtonsoft.Json.JsonProperty("ProductNum")]
         public long? ProductNum{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 过期时间，公共实例过期时间 0001-01-01T00:00:00Z，公共实例是永久有效
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 总设备数
         /// </summary>
-        [JsonProperty("TotalDevice")]
+        [Newtonsoft.Json.JsonProperty("TotalDevice")]
         public long? TotalDevice{ get; set; }
 
         /// <summary>
         /// 激活设备数
         /// </summary>
-        [JsonProperty("ActivateDevice")]
+        [Newtonsoft.Json.JsonProperty("ActivateDevice")]
         public long? ActivateDevice{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 实例状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 消息上下行配置TPS
         /// </summary>
-        [JsonProperty("UpDownTPS")]
+        [Newtonsoft.Json.JsonProperty("UpDownTPS")]
         public long? UpDownTPS{ get; set; }
 
         /// <summary>
         /// 当前消息上下行TPS
         /// </summary>
-        [JsonProperty("UpDownCurrentTPS")]
+        [Newtonsoft.Json.JsonProperty("UpDownCurrentTPS")]
         public long? UpDownCurrentTPS{ get; set; }
 
         /// <summary>
         /// 消息转发配置TPS
         /// </summary>
-        [JsonProperty("ForwardTPS")]
+        [Newtonsoft.Json.JsonProperty("ForwardTPS")]
         public long? ForwardTPS{ get; set; }
 
         /// <summary>
         /// 消息转发当前TPS
         /// </summary>
-        [JsonProperty("ForwardCurrentTPS")]
+        [Newtonsoft.Json.JsonProperty("ForwardCurrentTPS")]
         public long? ForwardCurrentTPS{ get; set; }
 
         /// <summary>
         /// 实例单元数
         /// </summary>
-        [JsonProperty("CellNum")]
+        [Newtonsoft.Json.JsonProperty("CellNum")]
         public long? CellNum{ get; set; }
 
         /// <summary>
         /// 实例Tag，企业实例必传
         /// </summary>
-        [JsonProperty("BillingTag")]
+        [Newtonsoft.Json.JsonProperty("BillingTag")]
         public string BillingTag{ get; set; }
 
         /// <summary>
         /// 每日消息数
         /// </summary>
-        [JsonProperty("EverydayFreeMessageCount")]
+        [Newtonsoft.Json.JsonProperty("EverydayFreeMessageCount")]
         public long? EverydayFreeMessageCount{ get; set; }
 
         /// <summary>
         /// 最大在线设备数
         /// </summary>
-        [JsonProperty("MaxDeviceOnlineCount")]
+        [Newtonsoft.Json.JsonProperty("MaxDeviceOnlineCount")]
         public long? MaxDeviceOnlineCount{ get; set; }
 
 

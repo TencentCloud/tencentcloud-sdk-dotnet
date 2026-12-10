@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageData : AbstractModel
+    public class ImageData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片中出现的可视文本识别结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OcrSet")]
+        [Newtonsoft.Json.JsonProperty("OcrSet")]
         public ImageOcr[] OcrSet{ get; set; }
 
         /// <summary>
         /// 图片中出现的帧标签识别结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FrameTagSet")]
+        [Newtonsoft.Json.JsonProperty("FrameTagSet")]
         public MultiLevelTag FrameTagSet{ get; set; }
 
         /// <summary>
         /// 图片中出现的层级人物识别结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MultiLevelPersonInfoSet")]
+        [Newtonsoft.Json.JsonProperty("MultiLevelPersonInfoSet")]
         public MultiLevelPersonInfo[] MultiLevelPersonInfoSet{ get; set; }
 
         /// <summary>
         /// 图片中出现的台标识别结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TvLogo")]
+        [Newtonsoft.Json.JsonProperty("TvLogo")]
         public ImageLogo TvLogo{ get; set; }
 
         /// <summary>
         /// 图片中出现的来源信息识别结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceLogo")]
+        [Newtonsoft.Json.JsonProperty("SourceLogo")]
         public ImageLogo SourceLogo{ get; set; }
 
 

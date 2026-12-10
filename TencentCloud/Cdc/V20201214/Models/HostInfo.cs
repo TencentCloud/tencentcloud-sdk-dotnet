@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostInfo : AbstractModel
+    public class HostInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 宿主机IP（废弃）
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         [System.Obsolete]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 云服务类型
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 宿主机运行状态
         /// </summary>
-        [JsonProperty("HostStatus")]
+        [Newtonsoft.Json.JsonProperty("HostStatus")]
         public string HostStatus{ get; set; }
 
         /// <summary>
         /// 宿主机类型
         /// </summary>
-        [JsonProperty("HostType")]
+        [Newtonsoft.Json.JsonProperty("HostType")]
         public string HostType{ get; set; }
 
         /// <summary>
         /// cpu可用数
         /// </summary>
-        [JsonProperty("CpuAvailable")]
+        [Newtonsoft.Json.JsonProperty("CpuAvailable")]
         public ulong? CpuAvailable{ get; set; }
 
         /// <summary>
         /// cpu总数
         /// </summary>
-        [JsonProperty("CpuTotal")]
+        [Newtonsoft.Json.JsonProperty("CpuTotal")]
         public ulong? CpuTotal{ get; set; }
 
         /// <summary>
         /// 内存可用数
         /// </summary>
-        [JsonProperty("MemAvailable")]
+        [Newtonsoft.Json.JsonProperty("MemAvailable")]
         public ulong? MemAvailable{ get; set; }
 
         /// <summary>
         /// 内存总数
         /// </summary>
-        [JsonProperty("MemTotal")]
+        [Newtonsoft.Json.JsonProperty("MemTotal")]
         public ulong? MemTotal{ get; set; }
 
         /// <summary>
         /// 运行时间
         /// </summary>
-        [JsonProperty("RunTime")]
+        [Newtonsoft.Json.JsonProperty("RunTime")]
         public string RunTime{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 宿主机id
         /// </summary>
-        [JsonProperty("HostId")]
+        [Newtonsoft.Json.JsonProperty("HostId")]
         public string HostId{ get; set; }
 
 

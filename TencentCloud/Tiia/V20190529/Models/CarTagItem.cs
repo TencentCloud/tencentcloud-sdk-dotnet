@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CarTagItem : AbstractModel
+    public class CarTagItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 车系
         /// </summary>
-        [JsonProperty("Serial")]
+        [Newtonsoft.Json.JsonProperty("Serial")]
         public string Serial{ get; set; }
 
         /// <summary>
         /// 车辆品牌
         /// </summary>
-        [JsonProperty("Brand")]
+        [Newtonsoft.Json.JsonProperty("Brand")]
         public string Brand{ get; set; }
 
         /// <summary>
         /// 车辆类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 车辆颜色
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// 车系置信度，0-100
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// 年份，没识别出年份的时候返回0
         /// </summary>
-        [JsonProperty("Year")]
+        [Newtonsoft.Json.JsonProperty("Year")]
         public long? Year{ get; set; }
 
         /// <summary>
         /// 车辆在图片中的坐标信息
         /// </summary>
-        [JsonProperty("CarLocation")]
+        [Newtonsoft.Json.JsonProperty("CarLocation")]
         public Coord[] CarLocation{ get; set; }
 
         /// <summary>
         /// 车牌信息，仅车辆识别（增强版）支持
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PlateContent")]
+        [Newtonsoft.Json.JsonProperty("PlateContent")]
         public CarPlateContent PlateContent{ get; set; }
 
         /// <summary>
         /// 车牌信息置信度，0-100，仅车辆识别（增强版）支持
         /// </summary>
-        [JsonProperty("PlateConfidence")]
+        [Newtonsoft.Json.JsonProperty("PlateConfidence")]
         public long? PlateConfidence{ get; set; }
 
         /// <summary>
         /// 车辆类型置信度，0-100，仅车辆识别（增强版）支持
         /// </summary>
-        [JsonProperty("TypeConfidence")]
+        [Newtonsoft.Json.JsonProperty("TypeConfidence")]
         public long? TypeConfidence{ get; set; }
 
         /// <summary>
         /// 车辆颜色置信度，0-100，仅车辆识别（增强版）支持
         /// </summary>
-        [JsonProperty("ColorConfidence")]
+        [Newtonsoft.Json.JsonProperty("ColorConfidence")]
         public long? ColorConfidence{ get; set; }
 
         /// <summary>
         /// 车辆朝向，仅车辆识别（增强版）支持
         /// </summary>
-        [JsonProperty("Orientation")]
+        [Newtonsoft.Json.JsonProperty("Orientation")]
         public string Orientation{ get; set; }
 
         /// <summary>
         /// 车辆朝向置信度，0-100，仅车辆识别（增强版）支持
         /// </summary>
-        [JsonProperty("OrientationConfidence")]
+        [Newtonsoft.Json.JsonProperty("OrientationConfidence")]
         public long? OrientationConfidence{ get; set; }
 
 

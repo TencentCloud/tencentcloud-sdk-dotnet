@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowType : AbstractModel
+    public class FlowType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务类型名称，后续可以对 DescribeFlows 出参中的 FlowName 进行筛选</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// <p>任务类型中文描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlowDesc")]
+        [Newtonsoft.Json.JsonProperty("FlowDesc")]
         public string FlowDesc{ get; set; }
 
 

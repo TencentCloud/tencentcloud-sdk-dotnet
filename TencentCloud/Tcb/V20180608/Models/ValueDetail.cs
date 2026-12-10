@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ValueDetail : AbstractModel
+    public class ValueDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>时间</p>
         /// </summary>
-        [JsonProperty("CalcTime")]
+        [Newtonsoft.Json.JsonProperty("CalcTime")]
         public string CalcTime{ get; set; }
 
         /// <summary>
         /// <p>原始资源用量</p>
         /// </summary>
-        [JsonProperty("RawValue")]
+        [Newtonsoft.Json.JsonProperty("RawValue")]
         public long? RawValue{ get; set; }
 
         /// <summary>
         /// <p>资源点用量</p>
         /// </summary>
-        [JsonProperty("CreditsValue")]
+        [Newtonsoft.Json.JsonProperty("CreditsValue")]
         public float? CreditsValue{ get; set; }
 
         /// <summary>
         /// <p>资源点套餐内用量</p>
         /// </summary>
-        [JsonProperty("DeductValue")]
+        [Newtonsoft.Json.JsonProperty("DeductValue")]
         public float? DeductValue{ get; set; }
 
         /// <summary>
         /// <p>资源点资源包用量</p>
         /// </summary>
-        [JsonProperty("PackageDeductValue")]
+        [Newtonsoft.Json.JsonProperty("PackageDeductValue")]
         public float? PackageDeductValue{ get; set; }
 
         /// <summary>
         /// <p>资源点按量用量</p>
         /// </summary>
-        [JsonProperty("ReportValue")]
+        [Newtonsoft.Json.JsonProperty("ReportValue")]
         public float? ReportValue{ get; set; }
 
 

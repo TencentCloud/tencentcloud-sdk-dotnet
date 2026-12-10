@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElectronicTrainTicketFull : AbstractModel
+    public class ElectronicTrainTicketFull : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 电子发票类型
         /// </summary>
-        [JsonProperty("TypeOfVoucher")]
+        [Newtonsoft.Json.JsonProperty("TypeOfVoucher")]
         public string TypeOfVoucher{ get; set; }
 
         /// <summary>
         /// 电子客票号
         /// </summary>
-        [JsonProperty("ElectronicTicketNum")]
+        [Newtonsoft.Json.JsonProperty("ElectronicTicketNum")]
         public string ElectronicTicketNum{ get; set; }
 
         /// <summary>
         /// 开票日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 始发站
         /// </summary>
-        [JsonProperty("StationGetOn")]
+        [Newtonsoft.Json.JsonProperty("StationGetOn")]
         public string StationGetOn{ get; set; }
 
         /// <summary>
         /// 到达站
         /// </summary>
-        [JsonProperty("StationGetOff")]
+        [Newtonsoft.Json.JsonProperty("StationGetOff")]
         public string StationGetOff{ get; set; }
 
         /// <summary>
         /// 火车号
         /// </summary>
-        [JsonProperty("TrainNumber")]
+        [Newtonsoft.Json.JsonProperty("TrainNumber")]
         public string TrainNumber{ get; set; }
 
         /// <summary>
         /// 乘车日期
         /// </summary>
-        [JsonProperty("DateGetOn")]
+        [Newtonsoft.Json.JsonProperty("DateGetOn")]
         public string DateGetOn{ get; set; }
 
         /// <summary>
         /// 始发时间
         /// </summary>
-        [JsonProperty("TimeGetOn")]
+        [Newtonsoft.Json.JsonProperty("TimeGetOn")]
         public string TimeGetOn{ get; set; }
 
         /// <summary>
         /// 座位类型
         /// </summary>
-        [JsonProperty("Seat")]
+        [Newtonsoft.Json.JsonProperty("Seat")]
         public string Seat{ get; set; }
 
         /// <summary>
         /// 座位号
         /// </summary>
-        [JsonProperty("SeatNumber")]
+        [Newtonsoft.Json.JsonProperty("SeatNumber")]
         public string SeatNumber{ get; set; }
 
         /// <summary>
         /// 票价
         /// </summary>
-        [JsonProperty("Fare")]
+        [Newtonsoft.Json.JsonProperty("Fare")]
         public string Fare{ get; set; }
 
         /// <summary>
         /// 发票号码
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// 身份证号
         /// </summary>
-        [JsonProperty("UserID")]
+        [Newtonsoft.Json.JsonProperty("UserID")]
         public string UserID{ get; set; }
 
         /// <summary>
         /// 乘车人姓名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 金额
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// 税率
         /// </summary>
-        [JsonProperty("TaxRate")]
+        [Newtonsoft.Json.JsonProperty("TaxRate")]
         public string TaxRate{ get; set; }
 
         /// <summary>
         /// 税额
         /// </summary>
-        [JsonProperty("Tax")]
+        [Newtonsoft.Json.JsonProperty("Tax")]
         public string Tax{ get; set; }
 
         /// <summary>
         /// 购买方名称
         /// </summary>
-        [JsonProperty("Buyer")]
+        [Newtonsoft.Json.JsonProperty("Buyer")]
         public string Buyer{ get; set; }
 
         /// <summary>
         /// 统一社会信用代码
         /// </summary>
-        [JsonProperty("BuyerTaxID")]
+        [Newtonsoft.Json.JsonProperty("BuyerTaxID")]
         public string BuyerTaxID{ get; set; }
 
         /// <summary>
         /// 原发票号码
         /// </summary>
-        [JsonProperty("OriginalNumber")]
+        [Newtonsoft.Json.JsonProperty("OriginalNumber")]
         public string OriginalNumber{ get; set; }
 
         /// <summary>
         /// 标识信息
         /// </summary>
-        [JsonProperty("IDInfo")]
+        [Newtonsoft.Json.JsonProperty("IDInfo")]
         public string IDInfo{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Eis.V20210601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetRuntimeResourceMonitorMetricMCRequest : AbstractModel
+    public class GetRuntimeResourceMonitorMetricMCRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 运行时id
         /// </summary>
-        [JsonProperty("RuntimeId")]
+        [Newtonsoft.Json.JsonProperty("RuntimeId")]
         public long? RuntimeId{ get; set; }
 
         /// <summary>
         /// 起始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 指标类型：0:CPU, 1:MemUsageBytes, 2:K8sWorkloadNetworkReceiveBytesBw, 3:K8sWorkloadNetworkTransmitBytesBw
         /// </summary>
-        [JsonProperty("MetricType")]
+        [Newtonsoft.Json.JsonProperty("MetricType")]
         public long? MetricType{ get; set; }
 
         /// <summary>
         /// 是否返回百分比数值，仅支持CPU，Memory
         /// </summary>
-        [JsonProperty("RateType")]
+        [Newtonsoft.Json.JsonProperty("RateType")]
         public bool? RateType{ get; set; }
 
         /// <summary>
         /// 采样粒度：60(s), 300(s), 3600(s), 86400(s)
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
         /// 环境运行类型：0:运行时类型、1:api类型
         /// </summary>
-        [JsonProperty("RuntimeClass")]
+        [Newtonsoft.Json.JsonProperty("RuntimeClass")]
         public long? RuntimeClass{ get; set; }
 
         /// <summary>
         /// 资源指标聚合类型：0: 环境维度 1:执行引擎维度 2:datatwaypy维度 3.datawayjava维度
         /// </summary>
-        [JsonProperty("AggregationType")]
+        [Newtonsoft.Json.JsonProperty("AggregationType")]
         public long? AggregationType{ get; set; }
 
 

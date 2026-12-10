@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LocationInfo : AbstractModel
+    public class LocationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储位置名
         /// </summary>
-        [JsonProperty("LocationName")]
+        [Newtonsoft.Json.JsonProperty("LocationName")]
         public string LocationName{ get; set; }
 
         /// <summary>
         /// 存储位置URI
         /// </summary>
-        [JsonProperty("LocationUri")]
+        [Newtonsoft.Json.JsonProperty("LocationUri")]
         public string LocationUri{ get; set; }
 
         /// <summary>
         /// 存储位置描述
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 存储位置属性
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public KVPair[] Properties{ get; set; }
 
         /// <summary>
         /// 审计信息
         /// </summary>
-        [JsonProperty("Audit")]
+        [Newtonsoft.Json.JsonProperty("Audit")]
         public Audit Audit{ get; set; }
 
 

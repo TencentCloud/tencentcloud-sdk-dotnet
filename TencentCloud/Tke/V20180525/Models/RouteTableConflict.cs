@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RouteTableConflict : AbstractModel
+    public class RouteTableConflict : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由表类型。
         /// 枚举值：CcsCluster、Vpc、VpcRouteTable、CcsClusterRouteTable
         /// </summary>
-        [JsonProperty("RouteTableType")]
+        [Newtonsoft.Json.JsonProperty("RouteTableType")]
         public string RouteTableType{ get; set; }
 
         /// <summary>
         /// 路由表CIDR。
         /// </summary>
-        [JsonProperty("RouteTableCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("RouteTableCidrBlock")]
         public string RouteTableCidrBlock{ get; set; }
 
         /// <summary>
         /// 路由表名称。
         /// </summary>
-        [JsonProperty("RouteTableName")]
+        [Newtonsoft.Json.JsonProperty("RouteTableName")]
         public string RouteTableName{ get; set; }
 
         /// <summary>
         /// 路由表ID。
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
 

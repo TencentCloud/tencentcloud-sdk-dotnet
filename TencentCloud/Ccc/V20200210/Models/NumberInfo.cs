@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NumberInfo : AbstractModel
+    public class NumberInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>号码</p>
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// <p>绑定的外呼技能组</p>
         /// </summary>
-        [JsonProperty("CallOutSkillGroupIds")]
+        [Newtonsoft.Json.JsonProperty("CallOutSkillGroupIds")]
         public ulong?[] CallOutSkillGroupIds{ get; set; }
 
         /// <summary>
         /// <p>号码状态，1-正常，2-欠费停用，4-管理员停用，5-违规停用</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// <p>是否自携号码</p><p>枚举值：</p><ul><li>0： 非自携</li><li>1： 自携</li></ul>
         /// </summary>
-        [JsonProperty("CostType")]
+        [Newtonsoft.Json.JsonProperty("CostType")]
         public long? CostType{ get; set; }
 
 

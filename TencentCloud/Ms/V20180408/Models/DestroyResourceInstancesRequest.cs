@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DestroyResourceInstancesRequest : AbstractModel
+    public class DestroyResourceInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ResourceId 资源id，在创建订单时，返回的resourceId
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源绑定的包名，为了防止误删除，需要指定绑定时的包名
         /// </summary>
-        [JsonProperty("AppPkgName")]
+        [Newtonsoft.Json.JsonProperty("AppPkgName")]
         public string AppPkgName{ get; set; }
 
 

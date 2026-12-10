@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchemaList : AbstractModel
+    public class SchemaList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义需提取的字段名称。注：若需提取多个字段，可定义多个KeyName。</p>
         /// </summary>
-        [JsonProperty("KeyName")]
+        [Newtonsoft.Json.JsonProperty("KeyName")]
         public string KeyName{ get; set; }
 
         /// <summary>
         /// <p>字段类型。</p><p>枚举值：</p><ul><li>0： 表示KeyName为简单字段（如姓名、性别等）。</li><li>1： 表示KeyName为数组对象（如工作经历、教育经历列表）。</li></ul>
         /// </summary>
-        [JsonProperty("KeyType")]
+        [Newtonsoft.Json.JsonProperty("KeyType")]
         public long? KeyType{ get; set; }
 
         /// <summary>
         /// <p>补充提取字段的描述。</p>
         /// </summary>
-        [JsonProperty("KeyPrompt")]
+        [Newtonsoft.Json.JsonProperty("KeyPrompt")]
         public string KeyPrompt{ get; set; }
 
         /// <summary>
         /// <p>嵌套SchemaList结构，最多支持嵌套三层。注：仅当KeyType=1时生效。</p>
         /// </summary>
-        [JsonProperty("SubItems")]
+        [Newtonsoft.Json.JsonProperty("SubItems")]
         public SchemaList[] SubItems{ get; set; }
 
 

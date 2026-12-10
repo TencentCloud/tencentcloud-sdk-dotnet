@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdbZoneSellConf : AbstractModel
+    public class CdbZoneSellConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区状态。可能的返回值为：1-上线；3-停售；4-不展示
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 可用区中文名称
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 实例类型是否为自定义类型
         /// </summary>
-        [JsonProperty("IsCustom")]
+        [Newtonsoft.Json.JsonProperty("IsCustom")]
         public bool? IsCustom{ get; set; }
 
         /// <summary>
         /// 是否支持灾备
         /// </summary>
-        [JsonProperty("IsSupportDr")]
+        [Newtonsoft.Json.JsonProperty("IsSupportDr")]
         public bool? IsSupportDr{ get; set; }
 
         /// <summary>
         /// 是否支持私有网络
         /// </summary>
-        [JsonProperty("IsSupportVpc")]
+        [Newtonsoft.Json.JsonProperty("IsSupportVpc")]
         public bool? IsSupportVpc{ get; set; }
 
         /// <summary>
         /// 小时计费实例最大售卖数量
         /// </summary>
-        [JsonProperty("HourInstanceSaleMaxNum")]
+        [Newtonsoft.Json.JsonProperty("HourInstanceSaleMaxNum")]
         public long? HourInstanceSaleMaxNum{ get; set; }
 
         /// <summary>
         /// 是否为默认可用区
         /// </summary>
-        [JsonProperty("IsDefaultZone")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultZone")]
         public bool? IsDefaultZone{ get; set; }
 
         /// <summary>
         /// 是否为黑石区
         /// </summary>
-        [JsonProperty("IsBm")]
+        [Newtonsoft.Json.JsonProperty("IsBm")]
         public bool? IsBm{ get; set; }
 
         /// <summary>
         /// 支持的付费类型。可能的返回值为：0-包年包月；1-小时计费；2-后付费
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public string[] PayType{ get; set; }
 
         /// <summary>
         /// 数据复制类型。0-异步复制；1-半同步复制；2-强同步复制
         /// </summary>
-        [JsonProperty("ProtectMode")]
+        [Newtonsoft.Json.JsonProperty("ProtectMode")]
         public string[] ProtectMode{ get; set; }
 
         /// <summary>
         /// 可用区名称
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 多可用区信息
         /// </summary>
-        [JsonProperty("ZoneConf")]
+        [Newtonsoft.Json.JsonProperty("ZoneConf")]
         public ZoneConf ZoneConf{ get; set; }
 
         /// <summary>
         /// 可支持的灾备可用区信息
         /// </summary>
-        [JsonProperty("DrZone")]
+        [Newtonsoft.Json.JsonProperty("DrZone")]
         public string[] DrZone{ get; set; }
 
         /// <summary>
         /// 是否支持跨可用区只读
         /// </summary>
-        [JsonProperty("IsSupportRemoteRo")]
+        [Newtonsoft.Json.JsonProperty("IsSupportRemoteRo")]
         public bool? IsSupportRemoteRo{ get; set; }
 
         /// <summary>
         /// 可支持的跨可用区只读区信息
         /// </summary>
-        [JsonProperty("RemoteRoZone")]
+        [Newtonsoft.Json.JsonProperty("RemoteRoZone")]
         public string[] RemoteRoZone{ get; set; }
 
         /// <summary>
         /// 独享型可用区状态。可能的返回值为：1-上线；3-停售；4-不展示
         /// </summary>
-        [JsonProperty("ExClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ExClusterStatus")]
         public long? ExClusterStatus{ get; set; }
 
         /// <summary>
         /// 独享型可支持的跨可用区只读区信息
         /// </summary>
-        [JsonProperty("ExClusterRemoteRoZone")]
+        [Newtonsoft.Json.JsonProperty("ExClusterRemoteRoZone")]
         public string[] ExClusterRemoteRoZone{ get; set; }
 
         /// <summary>
         /// 独享型多可用区信息
         /// </summary>
-        [JsonProperty("ExClusterZoneConf")]
+        [Newtonsoft.Json.JsonProperty("ExClusterZoneConf")]
         public ZoneConf ExClusterZoneConf{ get; set; }
 
         /// <summary>
         /// 售卖实例类型数组，其中configIds的值与configs结构体中的id一一对应。
         /// </summary>
-        [JsonProperty("SellType")]
+        [Newtonsoft.Json.JsonProperty("SellType")]
         public CdbSellType[] SellType{ get; set; }
 
         /// <summary>
         /// 可用区id
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// 是否支持ipv6
         /// </summary>
-        [JsonProperty("IsSupportIpv6")]
+        [Newtonsoft.Json.JsonProperty("IsSupportIpv6")]
         public bool? IsSupportIpv6{ get; set; }
 
         /// <summary>
         /// 可支持的售卖数据库引擎类型
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string[] EngineType{ get; set; }
 
         /// <summary>
         /// 云盘版实例在当前可用区的售卖状态。可能的返回值为：1-上线；3-停售；4-不展示
         /// </summary>
-        [JsonProperty("CloudNativeClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("CloudNativeClusterStatus")]
         public long? CloudNativeClusterStatus{ get; set; }
 
         /// <summary>
         /// 云盘版或者单节点基础型支持的磁盘类型。
         /// </summary>
-        [JsonProperty("DiskTypeConf")]
+        [Newtonsoft.Json.JsonProperty("DiskTypeConf")]
         public DiskTypeConfigItem[] DiskTypeConf{ get; set; }
 
 

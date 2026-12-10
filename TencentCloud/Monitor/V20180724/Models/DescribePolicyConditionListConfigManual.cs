@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListConfigManual : AbstractModel
+    public class DescribePolicyConditionListConfigManual : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>检测方式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CalcType")]
+        [Newtonsoft.Json.JsonProperty("CalcType")]
         public DescribePolicyConditionListConfigManualCalcType CalcType{ get; set; }
 
         /// <summary>
         /// <p>检测阈值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CalcValue")]
+        [Newtonsoft.Json.JsonProperty("CalcValue")]
         public DescribePolicyConditionListConfigManualCalcValue CalcValue{ get; set; }
 
         /// <summary>
         /// <p>持续时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContinueTime")]
+        [Newtonsoft.Json.JsonProperty("ContinueTime")]
         public DescribePolicyConditionListConfigManualContinueTime ContinueTime{ get; set; }
 
         /// <summary>
         /// <p>数据周期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public DescribePolicyConditionListConfigManualPeriod Period{ get; set; }
 
         /// <summary>
         /// <p>持续周期个数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PeriodNum")]
+        [Newtonsoft.Json.JsonProperty("PeriodNum")]
         public DescribePolicyConditionListConfigManualPeriodNum PeriodNum{ get; set; }
 
         /// <summary>
         /// <p>聚合方式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatType")]
+        [Newtonsoft.Json.JsonProperty("StatType")]
         public DescribePolicyConditionListConfigManualStatType StatType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusClusterAgentPodConfig : AbstractModel
+    public class PrometheusClusterAgentPodConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否使用HostNetWork
         /// </summary>
-        [JsonProperty("HostNet")]
+        [Newtonsoft.Json.JsonProperty("HostNet")]
         public bool? HostNet{ get; set; }
 
         /// <summary>
         /// 指定pod运行节点
         /// </summary>
-        [JsonProperty("NodeSelector")]
+        [Newtonsoft.Json.JsonProperty("NodeSelector")]
         public Label[] NodeSelector{ get; set; }
 
         /// <summary>
         /// 容忍污点
         /// </summary>
-        [JsonProperty("Tolerations")]
+        [Newtonsoft.Json.JsonProperty("Tolerations")]
         public Toleration[] Tolerations{ get; set; }
 
 

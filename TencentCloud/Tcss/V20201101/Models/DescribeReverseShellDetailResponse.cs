@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReverseShellDetailResponse : AbstractModel
+    public class DescribeReverseShellDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件基本信息
         /// </summary>
-        [JsonProperty("EventBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("EventBaseInfo")]
         public RunTimeEventBaseInfo EventBaseInfo{ get; set; }
 
         /// <summary>
         /// 进程信息
         /// </summary>
-        [JsonProperty("ProcessInfo")]
+        [Newtonsoft.Json.JsonProperty("ProcessInfo")]
         public ProcessDetailInfo ProcessInfo{ get; set; }
 
         /// <summary>
         /// 父进程信息
         /// </summary>
-        [JsonProperty("ParentProcessInfo")]
+        [Newtonsoft.Json.JsonProperty("ParentProcessInfo")]
         public ProcessDetailBaseInfo ParentProcessInfo{ get; set; }
 
         /// <summary>
         /// 事件描述
         /// </summary>
-        [JsonProperty("EventDetail")]
+        [Newtonsoft.Json.JsonProperty("EventDetail")]
         public ReverseShellEventDescription EventDetail{ get; set; }
 
         /// <summary>
         /// 祖先进程信息
         /// </summary>
-        [JsonProperty("AncestorProcessInfo")]
+        [Newtonsoft.Json.JsonProperty("AncestorProcessInfo")]
         public ProcessBaseInfo AncestorProcessInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

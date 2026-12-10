@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAiAnalysisCoverItem : AbstractModel
+    public class MediaAiAnalysisCoverItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 智能封面存储路径。
         /// </summary>
-        [JsonProperty("CoverPath")]
+        [Newtonsoft.Json.JsonProperty("CoverPath")]
         public string CoverPath{ get; set; }
 
         /// <summary>
         /// 智能封面的可信度，取值范围是 0 到 100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
 

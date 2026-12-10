@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tbp.V20190311.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBotRequest : AbstractModel
+    public class CreateBotRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器人名称
         /// </summary>
-        [JsonProperty("BotName")]
+        [Newtonsoft.Json.JsonProperty("BotName")]
         public string BotName{ get; set; }
 
         /// <summary>
         /// 机器人中文名称
         /// </summary>
-        [JsonProperty("BotCnName")]
+        [Newtonsoft.Json.JsonProperty("BotCnName")]
         public string BotCnName{ get; set; }
 
 

@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Bma.V20210624.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorTort : AbstractModel
+    public class MonitorTort : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 侵权信息ID
         /// </summary>
-        [JsonProperty("TortId")]
+        [Newtonsoft.Json.JsonProperty("TortId")]
         public long? TortId{ get; set; }
 
         /// <summary>
         /// 侵权标题
         /// </summary>
-        [JsonProperty("TortTitle")]
+        [Newtonsoft.Json.JsonProperty("TortTitle")]
         public string TortTitle{ get; set; }
 
         /// <summary>
         /// 侵权平台
         /// </summary>
-        [JsonProperty("TortPlat")]
+        [Newtonsoft.Json.JsonProperty("TortPlat")]
         public string TortPlat{ get; set; }
 
         /// <summary>
         /// 侵权链接
         /// </summary>
-        [JsonProperty("TortURL")]
+        [Newtonsoft.Json.JsonProperty("TortURL")]
         public string TortURL{ get; set; }
 
         /// <summary>
         /// 侵权链接发布时间
         /// </summary>
-        [JsonProperty("PubTime")]
+        [Newtonsoft.Json.JsonProperty("PubTime")]
         public string PubTime{ get; set; }
 
         /// <summary>
         /// 作者
         /// </summary>
-        [JsonProperty("Author")]
+        [Newtonsoft.Json.JsonProperty("Author")]
         public string Author{ get; set; }
 
         /// <summary>
         /// 发现时间
         /// </summary>
-        [JsonProperty("DetectTime")]
+        [Newtonsoft.Json.JsonProperty("DetectTime")]
         public string DetectTime{ get; set; }
 
         /// <summary>
         /// 取证状态
         /// </summary>
-        [JsonProperty("ObtainStatus")]
+        [Newtonsoft.Json.JsonProperty("ObtainStatus")]
         public long? ObtainStatus{ get; set; }
 
         /// <summary>
         /// 维权状态
         /// </summary>
-        [JsonProperty("RightStatus")]
+        [Newtonsoft.Json.JsonProperty("RightStatus")]
         public long? RightStatus{ get; set; }
 
         /// <summary>
         /// 拦截状态
         /// </summary>
-        [JsonProperty("BlockStatus")]
+        [Newtonsoft.Json.JsonProperty("BlockStatus")]
         public long? BlockStatus{ get; set; }
 
         /// <summary>
         /// 侵权编号
         /// </summary>
-        [JsonProperty("TortNum")]
+        [Newtonsoft.Json.JsonProperty("TortNum")]
         public string TortNum{ get; set; }
 
         /// <summary>
         /// 取证状态说明
         /// </summary>
-        [JsonProperty("ObtainNote")]
+        [Newtonsoft.Json.JsonProperty("ObtainNote")]
         public string ObtainNote{ get; set; }
 
         /// <summary>
         /// 作品标题
         /// </summary>
-        [JsonProperty("WorkTitle")]
+        [Newtonsoft.Json.JsonProperty("WorkTitle")]
         public string WorkTitle{ get; set; }
 
         /// <summary>
         /// 侵权站点
         /// </summary>
-        [JsonProperty("TortSite")]
+        [Newtonsoft.Json.JsonProperty("TortSite")]
         public string TortSite{ get; set; }
 
         /// <summary>
         /// ICP备案信息
         /// </summary>
-        [JsonProperty("ICP")]
+        [Newtonsoft.Json.JsonProperty("ICP")]
         public string ICP{ get; set; }
 
         /// <summary>
         /// 维权状态说明
         /// </summary>
-        [JsonProperty("RightNote")]
+        [Newtonsoft.Json.JsonProperty("RightNote")]
         public string RightNote{ get; set; }
 
         /// <summary>
         /// 取证类型
         /// </summary>
-        [JsonProperty("ObtainType")]
+        [Newtonsoft.Json.JsonProperty("ObtainType")]
         public long? ObtainType{ get; set; }
 
         /// <summary>
         /// 拦截状态说明
         /// </summary>
-        [JsonProperty("BlockNote")]
+        [Newtonsoft.Json.JsonProperty("BlockNote")]
         public string BlockNote{ get; set; }
 
         /// <summary>
         /// 作品ID
         /// </summary>
-        [JsonProperty("WorkId")]
+        [Newtonsoft.Json.JsonProperty("WorkId")]
         public long? WorkId{ get; set; }
 
         /// <summary>
         /// 作品名称
         /// </summary>
-        [JsonProperty("WorkName")]
+        [Newtonsoft.Json.JsonProperty("WorkName")]
         public string WorkName{ get; set; }
 
         /// <summary>
         /// 授权书状态
         /// </summary>
-        [JsonProperty("AuthStatus")]
+        [Newtonsoft.Json.JsonProperty("AuthStatus")]
         public long? AuthStatus{ get; set; }
 
         /// <summary>
         /// 委托书状态
         /// </summary>
-        [JsonProperty("CommStatus")]
+        [Newtonsoft.Json.JsonProperty("CommStatus")]
         public long? CommStatus{ get; set; }
 
         /// <summary>
         /// 存证证书状态
         /// </summary>
-        [JsonProperty("EvidenceStatus")]
+        [Newtonsoft.Json.JsonProperty("EvidenceStatus")]
         public long? EvidenceStatus{ get; set; }
 
         /// <summary>
         /// 是否著作权人
         /// </summary>
-        [JsonProperty("IsProducer")]
+        [Newtonsoft.Json.JsonProperty("IsProducer")]
         public long? IsProducer{ get; set; }
 
         /// <summary>
         /// 是否境外网址
         /// </summary>
-        [JsonProperty("IsOverseas")]
+        [Newtonsoft.Json.JsonProperty("IsOverseas")]
         public long? IsOverseas{ get; set; }
 
         /// <summary>
         /// ip地理位置
         /// </summary>
-        [JsonProperty("IPLoc")]
+        [Newtonsoft.Json.JsonProperty("IPLoc")]
         public string IPLoc{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAlarmPolicyNoticeRequest : AbstractModel
+    public class ModifyAlarmPolicyNoticeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块名，这里填“monitor”。
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 告警策略 ID，如果该参数与PolicyIds参数同时存在，则以PolicyIds为准。
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// 告警通知模板 ID 列表。
         /// </summary>
-        [JsonProperty("NoticeIds")]
+        [Newtonsoft.Json.JsonProperty("NoticeIds")]
         public string[] NoticeIds{ get; set; }
 
         /// <summary>
         /// 告警策略ID数组，支持给多个告警策略批量绑定通知模板。最多30个。
         /// </summary>
-        [JsonProperty("PolicyIds")]
+        [Newtonsoft.Json.JsonProperty("PolicyIds")]
         public string[] PolicyIds{ get; set; }
 
         /// <summary>
         /// 告警分级通知规则配置
         /// </summary>
-        [JsonProperty("HierarchicalNotices")]
+        [Newtonsoft.Json.JsonProperty("HierarchicalNotices")]
         public AlarmHierarchicalNotice[] HierarchicalNotices{ get; set; }
 
         /// <summary>
         /// 通知内容模板绑定信息
         /// </summary>
-        [JsonProperty("NoticeContentTmplBindInfos")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentTmplBindInfos")]
         public NoticeContentTmplBindInfo[] NoticeContentTmplBindInfos{ get; set; }
 
 

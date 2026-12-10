@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBinlogDownloadUrlRequest : AbstractModel
+    public class DescribeBinlogDownloadUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Binlog文件ID</p>
         /// </summary>
-        [JsonProperty("BinlogId")]
+        [Newtonsoft.Json.JsonProperty("BinlogId")]
         public long? BinlogId{ get; set; }
 
         /// <summary>
         /// <p>备份下载来源限制条件</p>
         /// </summary>
-        [JsonProperty("DownloadRestriction")]
+        [Newtonsoft.Json.JsonProperty("DownloadRestriction")]
         public BackupLimitRestriction DownloadRestriction{ get; set; }
 
 

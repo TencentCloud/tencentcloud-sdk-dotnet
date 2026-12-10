@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Origin : AbstractModel
+    public class Origin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// <font color=red>修改源站时，需要同时填充对应的 OriginType</font>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Origins")]
+        [Newtonsoft.Json.JsonProperty("Origins")]
         public string[] Origins{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// IPv6 功能目前尚未全量，需要先申请试用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 若接入的是泛域名，则回源 Host 默认为访问时的子域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 注意：需要先授权 CDN 访问该私有 Bucket 的权限后，才可开启此配置。取值范围: on/off
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("CosPrivateAccess")]
         public string CosPrivateAccess{ get; set; }
 
         /// <summary>
@@ -89,7 +87,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// https：强制 https 回源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginPullProtocol")]
+        [Newtonsoft.Json.JsonProperty("OriginPullProtocol")]
         public string OriginPullProtocol{ get; set; }
 
         /// <summary>
@@ -97,7 +95,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// <font color=red>修改备源站时，需要同时填充对应的 BackupOriginType</font>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupOrigins")]
+        [Newtonsoft.Json.JsonProperty("BackupOrigins")]
         public string[] BackupOrigins{ get; set; }
 
         /// <summary>
@@ -112,49 +110,49 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// ip_ipv6_domain：源站列表为多个 IPv4 地址IPv6 地址以及域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupOriginType")]
+        [Newtonsoft.Json.JsonProperty("BackupOriginType")]
         public string BackupOriginType{ get; set; }
 
         /// <summary>
         /// 回备源站时 Host 头部，不填充则默认为主源站的 ServerName
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupServerName")]
+        [Newtonsoft.Json.JsonProperty("BackupServerName")]
         public string BackupServerName{ get; set; }
 
         /// <summary>
         /// 回源路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BasePath")]
+        [Newtonsoft.Json.JsonProperty("BasePath")]
         public string BasePath{ get; set; }
 
         /// <summary>
         /// 回源路径重写规则配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PathRules")]
+        [Newtonsoft.Json.JsonProperty("PathRules")]
         public PathRule[] PathRules{ get; set; }
 
         /// <summary>
         /// 分路径回源配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PathBasedOrigin")]
+        [Newtonsoft.Json.JsonProperty("PathBasedOrigin")]
         public PathBasedOriginRule[] PathBasedOrigin{ get; set; }
 
         /// <summary>
         /// HTTPS回源SNI配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sni")]
+        [Newtonsoft.Json.JsonProperty("Sni")]
         public OriginSni Sni{ get; set; }
 
         /// <summary>
         /// HTTPS回源高级配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdvanceHttps")]
+        [Newtonsoft.Json.JsonProperty("AdvanceHttps")]
         public AdvanceHttps AdvanceHttps{ get; set; }
 
         /// <summary>
@@ -168,7 +166,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// others: 其它厂商对象存储,仅支持兼容以AWS签名算法的对象存储，如腾讯云金融专区COS
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginCompany")]
+        [Newtonsoft.Json.JsonProperty("OriginCompany")]
         public string OriginCompany{ get; set; }
 
 

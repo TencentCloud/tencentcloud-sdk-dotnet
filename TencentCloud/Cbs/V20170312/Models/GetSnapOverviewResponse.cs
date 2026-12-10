@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetSnapOverviewResponse : AbstractModel
+    public class GetSnapOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户快照总大小
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public float? TotalSize{ get; set; }
 
         /// <summary>
         /// 用户快照总大小（用于计费）
         /// </summary>
-        [JsonProperty("RealTradeSize")]
+        [Newtonsoft.Json.JsonProperty("RealTradeSize")]
         public float? RealTradeSize{ get; set; }
 
         /// <summary>
         /// 快照免费额度
         /// </summary>
-        [JsonProperty("FreeQuota")]
+        [Newtonsoft.Json.JsonProperty("FreeQuota")]
         public float? FreeQuota{ get; set; }
 
         /// <summary>
         /// 快照总个数
         /// </summary>
-        [JsonProperty("TotalNums")]
+        [Newtonsoft.Json.JsonProperty("TotalNums")]
         public long? TotalNums{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L4Proxy : AbstractModel
+    public class L4Proxy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 四层代理实例 ID。
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// 四层代理实例名称。
         /// </summary>
-        [JsonProperty("ProxyName")]
+        [Newtonsoft.Json.JsonProperty("ProxyName")]
         public string ProxyName{ get; set; }
 
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>overseas： 全球可用区（不含中国大陆）；</li>
         ///  <li>global：全球可用区。</li>	
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 接入 CNAME。
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// 开启固定 IP 后，该值会返回对应的接入 IP；未开启时，该值为空。
         /// </summary>
-        [JsonProperty("Ips")]
+        [Newtonsoft.Json.JsonProperty("Ips")]
         public string[] Ips{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>banned：已封禁；</li>
         /// <li>fail：部署失败/停用失败。</li>	
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -80,21 +78,21 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li> 
         /// <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public string Ipv6{ get; set; }
 
         /// <summary>
         /// 是否开启固定 IP。
         ///  <li>on：开启；</li> <li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("StaticIp")]
+        [Newtonsoft.Json.JsonProperty("StaticIp")]
         public string StaticIp{ get; set; }
 
         /// <summary>
         /// 是否开启中国大陆网络优化。
         ///  <li>on：开启</li> <li>off：关闭</li>
         /// </summary>
-        [JsonProperty("AccelerateMainland")]
+        [Newtonsoft.Json.JsonProperty("AccelerateMainland")]
         public string AccelerateMainland{ get; set; }
 
         /// <summary>
@@ -102,20 +100,20 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 本字段已废弃。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DDosProtectionConfig")]
+        [Newtonsoft.Json.JsonProperty("DDosProtectionConfig")]
         [System.Obsolete]
         public DDosProtectionConfig DDosProtectionConfig{ get; set; }
 
         /// <summary>
         /// 四层代理实例下的转发规则数量。
         /// </summary>
-        [JsonProperty("L4ProxyRuleCount")]
+        [Newtonsoft.Json.JsonProperty("L4ProxyRuleCount")]
         public long? L4ProxyRuleCount{ get; set; }
 
         /// <summary>
         /// 最新变更时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

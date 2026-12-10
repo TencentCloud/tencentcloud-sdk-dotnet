@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosParam : AbstractModel
+    public class CosParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>cos 存储桶名称</p>
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// <p>地域代码</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>对象名称</p>
         /// </summary>
-        [JsonProperty("ObjectKey")]
+        [Newtonsoft.Json.JsonProperty("ObjectKey")]
         public string ObjectKey{ get; set; }
 
         /// <summary>
         /// <p>汇聚消息量的大小（单位：MB)</p>
         /// </summary>
-        [JsonProperty("AggregateBatchSize")]
+        [Newtonsoft.Json.JsonProperty("AggregateBatchSize")]
         public ulong? AggregateBatchSize{ get; set; }
 
         /// <summary>
         /// <p>汇聚的时间间隔（单位：小时）</p>
         /// </summary>
-        [JsonProperty("AggregateInterval")]
+        [Newtonsoft.Json.JsonProperty("AggregateInterval")]
         public ulong? AggregateInterval{ get; set; }
 
         /// <summary>
         /// <p>消息汇聚后的文件格式（支持csv, json）</p>
         /// </summary>
-        [JsonProperty("FormatOutputType")]
+        [Newtonsoft.Json.JsonProperty("FormatOutputType")]
         public string FormatOutputType{ get; set; }
 
         /// <summary>
         /// <p>转储的对象目录前缀</p>
         /// </summary>
-        [JsonProperty("ObjectKeyPrefix")]
+        [Newtonsoft.Json.JsonProperty("ObjectKeyPrefix")]
         public string ObjectKeyPrefix{ get; set; }
 
         /// <summary>
         /// <p>根据strptime 时间格式化的分区格式</p>
         /// </summary>
-        [JsonProperty("DirectoryTimeFormat")]
+        [Newtonsoft.Json.JsonProperty("DirectoryTimeFormat")]
         public string DirectoryTimeFormat{ get; set; }
 
         /// <summary>
         /// <p>时间时区, 默认 UTC+08:00</p><p>参数格式：UTC+08:00</p>
         /// </summary>
-        [JsonProperty("Timezone")]
+        [Newtonsoft.Json.JsonProperty("Timezone")]
         public string Timezone{ get; set; }
 
         /// <summary>
         /// <p>源数据解析格式</p><p>枚举值：</p><ul><li>JSON： JSON格式</li><li>Debezium： Debezium格式</li></ul>
         /// </summary>
-        [JsonProperty("SourceDataFormat")]
+        [Newtonsoft.Json.JsonProperty("SourceDataFormat")]
         public string SourceDataFormat{ get; set; }
 
 

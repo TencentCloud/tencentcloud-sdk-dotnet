@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FertilityHistoryBlock : AbstractModel
+    public class FertilityHistoryBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 原文
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public string Src{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 归一化值
         /// </summary>
-        [JsonProperty("Norm")]
+        [Newtonsoft.Json.JsonProperty("Norm")]
         public string Norm{ get; set; }
 
         /// <summary>
         /// 对外输出值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 妊娠次数
         /// </summary>
-        [JsonProperty("PregCount")]
+        [Newtonsoft.Json.JsonProperty("PregCount")]
         public string PregCount{ get; set; }
 
         /// <summary>
         /// 生产次数
         /// </summary>
-        [JsonProperty("ProduCount")]
+        [Newtonsoft.Json.JsonProperty("ProduCount")]
         public string ProduCount{ get; set; }
 
 

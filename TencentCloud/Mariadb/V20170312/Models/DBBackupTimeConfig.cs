@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DBBackupTimeConfig : AbstractModel
+    public class DBBackupTimeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 每天备份执行的区间的开始时间，格式 mm:ss，形如 22:00
         /// </summary>
-        [JsonProperty("StartBackupTime")]
+        [Newtonsoft.Json.JsonProperty("StartBackupTime")]
         public string StartBackupTime{ get; set; }
 
         /// <summary>
         /// 每天备份执行的区间的结束时间，格式 mm:ss，形如 23:00
         /// </summary>
-        [JsonProperty("EndBackupTime")]
+        [Newtonsoft.Json.JsonProperty("EndBackupTime")]
         public string EndBackupTime{ get; set; }
 
 

@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CasterLayoutParam : AbstractModel
+    public class CasterLayoutParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 布局层ID。
         /// 在画面最终渲染时，将按ID从小到大的顺序，由下至上渲染。
         /// </summary>
-        [JsonProperty("LayerId")]
+        [Newtonsoft.Json.JsonProperty("LayerId")]
         public long? LayerId{ get; set; }
 
         /// <summary>
         /// 布局层宽度。单位为百分比，范围[0.0,1.0]，表示该层在最终画面上所占的比例值。
         /// </summary>
-        [JsonProperty("LayerWidth")]
+        [Newtonsoft.Json.JsonProperty("LayerWidth")]
         public float? LayerWidth{ get; set; }
 
         /// <summary>
         /// 布局层高度。单位为百分比，范围[0.0,1.0]， 表示该层在最终画面上所占的比例值。
         /// </summary>
-        [JsonProperty("LayerHeight")]
+        [Newtonsoft.Json.JsonProperty("LayerHeight")]
         public float? LayerHeight{ get; set; }
 
         /// <summary>
         /// 布局层位置x坐标。单位为百分比，范围[0.0,1.0]，表示该层在最终画面上x坐标所占的比例值。
         /// </summary>
-        [JsonProperty("LayerLocationX")]
+        [Newtonsoft.Json.JsonProperty("LayerLocationX")]
         public float? LayerLocationX{ get; set; }
 
         /// <summary>
         /// 布局层位置Y坐标。单位为百分比，范围[0.0,1.0]， 表示该层在最终画面Y坐标上所占的比例值。
         /// </summary>
-        [JsonProperty("LayerLocationY")]
+        [Newtonsoft.Json.JsonProperty("LayerLocationY")]
         public float? LayerLocationY{ get; set; }
 
         /// <summary>
         /// 是否启用抠图。
         /// </summary>
-        [JsonProperty("UsePortraitSegment")]
+        [Newtonsoft.Json.JsonProperty("UsePortraitSegment")]
         public bool? UsePortraitSegment{ get; set; }
 
 

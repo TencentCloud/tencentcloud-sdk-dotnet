@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThreadMessageAttachmentObject : AbstractModel
+    public class ThreadMessageAttachmentObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileID")]
+        [Newtonsoft.Json.JsonProperty("FileID")]
         public string FileID{ get; set; }
 
 

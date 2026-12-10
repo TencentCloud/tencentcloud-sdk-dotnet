@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InjectConfig : AbstractModel
+    public class InjectConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 不需要进行代理的 ip 地址范围
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExcludeIPRanges")]
+        [Newtonsoft.Json.JsonProperty("ExcludeIPRanges")]
         public string[] ExcludeIPRanges{ get; set; }
 
         /// <summary>
         /// 是否等待sidecar启动
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HoldApplicationUntilProxyStarts")]
+        [Newtonsoft.Json.JsonProperty("HoldApplicationUntilProxyStarts")]
         public bool? HoldApplicationUntilProxyStarts{ get; set; }
 
         /// <summary>
         /// 是否允许sidecar等待
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HoldProxyUntilApplicationEnds")]
+        [Newtonsoft.Json.JsonProperty("HoldProxyUntilApplicationEnds")]
         public bool? HoldProxyUntilApplicationEnds{ get; set; }
 
 

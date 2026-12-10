@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChiefComplaintDetailBlock : AbstractModel
+    public class ChiefComplaintDetailBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 疾病名称
         /// </summary>
-        [JsonProperty("DiseaseName")]
+        [Newtonsoft.Json.JsonProperty("DiseaseName")]
         public string DiseaseName{ get; set; }
 
         /// <summary>
         /// 部位
         /// </summary>
-        [JsonProperty("Part")]
+        [Newtonsoft.Json.JsonProperty("Part")]
         public string Part{ get; set; }
 
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 时间类型
         /// </summary>
-        [JsonProperty("TimeType")]
+        [Newtonsoft.Json.JsonProperty("TimeType")]
         public string TimeType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Af.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAntiFraudRequest : AbstractModel
+    public class DescribeAntiFraudRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 原始业务入参(二选一）
         /// </summary>
-        [JsonProperty("BusinessSecurityData")]
+        [Newtonsoft.Json.JsonProperty("BusinessSecurityData")]
         public FinanceAntiFraudFilter BusinessSecurityData{ get; set; }
 
         /// <summary>
         /// 密文业务入参(二选一）
         /// </summary>
-        [JsonProperty("BusinessCryptoData")]
+        [Newtonsoft.Json.JsonProperty("BusinessCryptoData")]
         public FinanceAntiFraudCryptoFilter BusinessCryptoData{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWarningHostConfigResponse : AbstractModel
+    public class DescribeWarningHostConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警主机范围类型，0:全部主机，1:按所属项目选，2:按腾讯云标签选，3:按主机安全标签选，4:自选主机
         /// </summary>
-        [JsonProperty("HostRange")]
+        [Newtonsoft.Json.JsonProperty("HostRange")]
         public long? HostRange{ get; set; }
 
         /// <summary>
         /// 项目或标签的名称列表，自选主机时为空
         /// </summary>
-        [JsonProperty("ItemLabels")]
+        [Newtonsoft.Json.JsonProperty("ItemLabels")]
         public string[] ItemLabels{ get; set; }
 
         /// <summary>
         /// 机器列表
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
         /// <summary>
         /// 机器列表总数量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 项目或标签的id列表，自选主机时为空
         /// </summary>
-        [JsonProperty("ItemLabelIds")]
+        [Newtonsoft.Json.JsonProperty("ItemLabelIds")]
         public string[] ItemLabelIds{ get; set; }
 
         /// <summary>
         /// 需排除的机器列表
         /// </summary>
-        [JsonProperty("ExcludedQuuids")]
+        [Newtonsoft.Json.JsonProperty("ExcludedQuuids")]
         public string[] ExcludedQuuids{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcAndDomainInfo : AbstractModel
+    public class VpcAndDomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// tcr实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 私有网络id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// tcr内网访问链路ip
         /// </summary>
-        [JsonProperty("EniLBIp")]
+        [Newtonsoft.Json.JsonProperty("EniLBIp")]
         public string EniLBIp{ get; set; }
 
         /// <summary>
         /// true：use instance name as subdomain
         /// false: use instancename+"-vpc" as subdomain
         /// </summary>
-        [JsonProperty("UsePublicDomain")]
+        [Newtonsoft.Json.JsonProperty("UsePublicDomain")]
         public bool? UsePublicDomain{ get; set; }
 
         /// <summary>
         /// 解析地域，需要保证和vpc处于同一地域，如果不填则默认为主实例地域
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
 

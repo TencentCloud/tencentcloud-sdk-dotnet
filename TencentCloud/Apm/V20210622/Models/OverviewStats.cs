@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewStats : AbstractModel
+    public class OverviewStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用节点状态
         /// </summary>
-        [JsonProperty("ServiceStats")]
+        [Newtonsoft.Json.JsonProperty("ServiceStats")]
         public TopologyNodeStats ServiceStats{ get; set; }
 
         /// <summary>
         /// 数据库节点状态
         /// </summary>
-        [JsonProperty("DatabaseStats")]
+        [Newtonsoft.Json.JsonProperty("DatabaseStats")]
         public TopologyNodeStats DatabaseStats{ get; set; }
 
         /// <summary>
         /// 消息队列节点状态
         /// </summary>
-        [JsonProperty("MQStats")]
+        [Newtonsoft.Json.JsonProperty("MQStats")]
         public TopologyNodeStats MQStats{ get; set; }
 
         /// <summary>
         /// 节点总数
         /// </summary>
-        [JsonProperty("TotalNodes")]
+        [Newtonsoft.Json.JsonProperty("TotalNodes")]
         public long? TotalNodes{ get; set; }
 
         /// <summary>
         /// 健康节点总数
         /// </summary>
-        [JsonProperty("HealthyNodes")]
+        [Newtonsoft.Json.JsonProperty("HealthyNodes")]
         public long? HealthyNodes{ get; set; }
 
         /// <summary>
         /// 警告节点总数
         /// </summary>
-        [JsonProperty("WarningNodes")]
+        [Newtonsoft.Json.JsonProperty("WarningNodes")]
         public long? WarningNodes{ get; set; }
 
         /// <summary>
         /// 错误节点总数
         /// </summary>
-        [JsonProperty("ErrorNodes")]
+        [Newtonsoft.Json.JsonProperty("ErrorNodes")]
         public long? ErrorNodes{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddEditReverseShellWhiteListRequest : AbstractModel
+    public class AddEditReverseShellWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 增加或编辑白名单信息。新增白名单时WhiteListInfo.id为空，编辑白名单WhiteListInfo.id不能为空。
         /// </summary>
-        [JsonProperty("WhiteListInfo")]
+        [Newtonsoft.Json.JsonProperty("WhiteListInfo")]
         public ReverseShellWhiteListInfo WhiteListInfo{ get; set; }
 
         /// <summary>
         /// 仅在添加事件白名单时候使用
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
 

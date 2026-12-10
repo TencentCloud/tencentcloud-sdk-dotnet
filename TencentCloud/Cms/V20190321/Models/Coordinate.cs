@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Coordinate : AbstractModel
+    public class Coordinate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 宽度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 左上角纵坐标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cy")]
+        [Newtonsoft.Json.JsonProperty("Cy")]
         public long? Cy{ get; set; }
 
         /// <summary>
         /// 左上角横坐标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cx")]
+        [Newtonsoft.Json.JsonProperty("Cx")]
         public long? Cx{ get; set; }
 
         /// <summary>
         /// 高度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

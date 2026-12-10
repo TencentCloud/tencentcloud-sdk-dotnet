@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQConsumerTopic : AbstractModel
+    public class RocketMQConsumerTopic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主题名称
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// 主题类型，Normal表示普通，GlobalOrder表示全局顺序，PartitionedOrder表示局部顺序，Transaction表示事务，Retry表示重试，DeadLetter表示死信
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 分区数
         /// </summary>
-        [JsonProperty("PartitionNum")]
+        [Newtonsoft.Json.JsonProperty("PartitionNum")]
         public ulong? PartitionNum{ get; set; }
 
         /// <summary>
         /// 消息堆积数
         /// </summary>
-        [JsonProperty("Accumulative")]
+        [Newtonsoft.Json.JsonProperty("Accumulative")]
         public long? Accumulative{ get; set; }
 
         /// <summary>
         /// 最后消费时间，以毫秒为单位
         /// </summary>
-        [JsonProperty("LastConsumptionTime")]
+        [Newtonsoft.Json.JsonProperty("LastConsumptionTime")]
         public ulong? LastConsumptionTime{ get; set; }
 
         /// <summary>
         /// 订阅规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubRule")]
+        [Newtonsoft.Json.JsonProperty("SubRule")]
         public string SubRule{ get; set; }
 
 

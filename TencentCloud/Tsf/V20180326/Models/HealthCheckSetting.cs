@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthCheckSetting : AbstractModel
+    public class HealthCheckSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>健康检查方法。HTTP：通过 HTTP 接口检查；CMD：通过执行命令检查；TCP：通过建立 TCP 连接检查。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// <p>容器延时启动健康检查的时间，单位秒。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InitialDelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("InitialDelaySeconds")]
         public ulong? InitialDelaySeconds{ get; set; }
 
         /// <summary>
         /// <p>每次健康检查响应的最大超时时间，单位秒。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeoutSeconds")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSeconds")]
         public ulong? TimeoutSeconds{ get; set; }
 
         /// <summary>
         /// <p>进行健康检查的时间间隔，单位秒。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PeriodSeconds")]
+        [Newtonsoft.Json.JsonProperty("PeriodSeconds")]
         public ulong? PeriodSeconds{ get; set; }
 
         /// <summary>
         /// <p>表示后端容器从失败到成功的连续健康检查成功次数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessThreshold")]
+        [Newtonsoft.Json.JsonProperty("SuccessThreshold")]
         public ulong? SuccessThreshold{ get; set; }
 
         /// <summary>
         /// <p>表示后端容器从成功到失败的连续健康检查成功次数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailureThreshold")]
+        [Newtonsoft.Json.JsonProperty("FailureThreshold")]
         public ulong? FailureThreshold{ get; set; }
 
         /// <summary>
         /// <p>HTTP 健康检查方法使用的检查协议。支持HTTP、HTTPS。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
         /// <summary>
         /// <p>健康检查端口，范围 1~65535 。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// <p>HTTP 健康检查接口的请求路径。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>执行命令检查方式，执行的命令。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string[] Command{ get; set; }
 
         /// <summary>
         /// <p>TSF_DEFAULT：tsf 默认就绪探针。K8S_NATIVE：k8s 原生探针。不填默认为 k8s 原生探针。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

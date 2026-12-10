@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitTrainingJobRequest : AbstractModel
+    public class SubmitTrainingJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>训练作业配置名称（≤255 字符）</p>
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// <p>描述（≤1024 字符）</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>启动命令</p>
         /// </summary>
-        [JsonProperty("Entrypoint")]
+        [Newtonsoft.Json.JsonProperty("Entrypoint")]
         public string Entrypoint{ get; set; }
 
         /// <summary>
         /// <p>镜像地址</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>镜像拉取类型（BuiltIn: 内置, Custom: 自定义-TCR, CustomCcr: 自定义-CCR）</p>
         /// </summary>
-        [JsonProperty("ImagePullType")]
+        [Newtonsoft.Json.JsonProperty("ImagePullType")]
         public string ImagePullType{ get; set; }
 
         /// <summary>
         /// <p>镜像拉取策略（Always / IfNotPresent / Never）</p>
         /// </summary>
-        [JsonProperty("ImagePullPolicy")]
+        [Newtonsoft.Json.JsonProperty("ImagePullPolicy")]
         public string ImagePullPolicy{ get; set; }
 
         /// <summary>
         /// <p>代码包 COS URL</p>
         /// </summary>
-        [JsonProperty("CodePackageUrl")]
+        [Newtonsoft.Json.JsonProperty("CodePackageUrl")]
         public string CodePackageUrl{ get; set; }
 
         /// <summary>
         /// <p>Ray runtime_env 配置 JSON（含 pip 依赖、env_vars 等，结构参见 2.1）</p>
         /// </summary>
-        [JsonProperty("RuntimeEnv")]
+        [Newtonsoft.Json.JsonProperty("RuntimeEnv")]
         public string RuntimeEnv{ get; set; }
 
         /// <summary>
         /// <p>资源配置模板 ID(可选)</p>
         /// </summary>
-        [JsonProperty("ResourceConfigId")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfigId")]
         public string ResourceConfigId{ get; set; }
 
         /// <summary>
         /// <p>资源配置 JSON</p>
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public string ResourceConfig{ get; set; }
 
         /// <summary>
         /// <p>资源分区 ID</p>
         /// </summary>
-        [JsonProperty("ResourcePartitionId")]
+        [Newtonsoft.Json.JsonProperty("ResourcePartitionId")]
         public string ResourcePartitionId{ get; set; }
 
         /// <summary>
         /// <p>队列名称</p>
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// <p>存储卷挂载配置 JSON（含 Source 字段标记用途）</p>
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// <p>高级参数 JSON（不传则不更新）</p>
         /// </summary>
-        [JsonProperty("AdvancedOptions")]
+        [Newtonsoft.Json.JsonProperty("AdvancedOptions")]
         public string AdvancedOptions{ get; set; }
 
         /// <summary>
         /// <p>基础模型Uid</p>
         /// </summary>
-        [JsonProperty("BaseModelUid")]
+        [Newtonsoft.Json.JsonProperty("BaseModelUid")]
         public string BaseModelUid{ get; set; }
 
         /// <summary>
         /// <p>算法模式：sft / dpo / cpt / grpo（仅 POST_TRAINING 必填，CUSTOM_CODE / LAB 禁止传入）</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>数据集挂载列表（元素含 DatasetId 或 Catalog 二选一 + DatasetName + Eval 属性）</p>
         /// </summary>
-        [JsonProperty("Datasets")]
+        [Newtonsoft.Json.JsonProperty("Datasets")]
         public DatasetMount[] Datasets{ get; set; }
 
         /// <summary>
         /// <p>Checkpoint 产出配置（POST_TRAINING 必填；CUSTOM_CODE / LAB 可选）</p>
         /// </summary>
-        [JsonProperty("Checkpoint")]
+        [Newtonsoft.Json.JsonProperty("Checkpoint")]
         public CheckpointConfig Checkpoint{ get; set; }
 
         /// <summary>
         /// <p>是否启用断点续训</p>
         /// </summary>
-        [JsonProperty("ResumeTraining")]
+        [Newtonsoft.Json.JsonProperty("ResumeTraining")]
         public bool? ResumeTraining{ get; set; }
 
         /// <summary>
         /// <p>调优参数（高级参数，仅 POST_TRAINING 使用；CUSTOM_CODE / LAB 禁止传入）</p>
         /// </summary>
-        [JsonProperty("TuningParams")]
+        [Newtonsoft.Json.JsonProperty("TuningParams")]
         public TrainingTuningParams TuningParams{ get; set; }
 
         /// <summary>
         /// <p>作业优先级（1-9，数字越大优先级越高）</p>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// <p>提交来源标签：LAB / CUSTOM_CODE（可选，用于溯源，不影响处理逻辑）</p>
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// <p>MlFlow 实验追踪配置（可选，不传则不启用 MlFlow）</p>
         /// </summary>
-        [JsonProperty("MlFlowConfig")]
+        [Newtonsoft.Json.JsonProperty("MlFlowConfig")]
         public MlFlowConfig MlFlowConfig{ get; set; }
 
         /// <summary>
         /// <p>标签列表（TagKey-TagValue），用于将任务与腾讯云标签系统中的标签绑定</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>产出模型名称（用于后续模型注册，当前仅保存）</p>
         /// </summary>
-        [JsonProperty("OutputModelName")]
+        [Newtonsoft.Json.JsonProperty("OutputModelName")]
         public string OutputModelName{ get; set; }
 
         /// <summary>
         /// <p>用户网络配置(JSON，跨租户 ENI 等)</p>
         /// </summary>
-        [JsonProperty("NetworkConfig")]
+        [Newtonsoft.Json.JsonProperty("NetworkConfig")]
         public string NetworkConfig{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmPrometheusRules : AbstractModel
+    public class ApmPrometheusRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指标匹配规则ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>指标匹配规则名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>规则生效的应用。生效于全部应用就传空字符串</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>指标匹配规则状态：1(启用)、2（不启用）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>指标匹配规则</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricNameRule")]
+        [Newtonsoft.Json.JsonProperty("MetricNameRule")]
         public string MetricNameRule{ get; set; }
 
         /// <summary>
         /// <p>匹配类型：0精准匹配，1前缀匹配，2后缀匹配</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricMatchType")]
+        [Newtonsoft.Json.JsonProperty("MetricMatchType")]
         public long? MetricMatchType{ get; set; }
 
         /// <summary>
         /// <p>是否追加资源属性</p>
         /// </summary>
-        [JsonProperty("AppendResourceAttributes")]
+        [Newtonsoft.Json.JsonProperty("AppendResourceAttributes")]
         public bool? AppendResourceAttributes{ get; set; }
 
         /// <summary>
         /// 实际生效的关联记录 ID（存量 0 解析为默认关联）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssociationId")]
+        [Newtonsoft.Json.JsonProperty("AssociationId")]
         public long? AssociationId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRateLimitsV2Request : AbstractModel
+    public class DeleteRateLimitsV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 要删除的限流ID列表
         /// </summary>
-        [JsonProperty("LimitRuleIds")]
+        [Newtonsoft.Json.JsonProperty("LimitRuleIds")]
         public long?[] LimitRuleIds{ get; set; }
 
 

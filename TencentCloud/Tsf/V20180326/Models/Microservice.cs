@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Microservice : AbstractModel
+    public class Microservice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>微服务ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MicroserviceId")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceId")]
         public string MicroserviceId{ get; set; }
 
         /// <summary>
         /// <p>微服务名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MicroserviceName")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceName")]
         public string MicroserviceName{ get; set; }
 
         /// <summary>
         /// <p>微服务描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MicroserviceDesc")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceDesc")]
         public string MicroserviceDesc{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>命名空间ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// <p>微服务的运行实例数目</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("RunInstanceCount")]
         public long? RunInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>微服务的离线实例数目</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CriticalInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalInstanceCount")]
         public long? CriticalInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>是否禁用删除按钮，true：是；false：否。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeleteDisabled")]
+        [Newtonsoft.Json.JsonProperty("DeleteDisabled")]
         public bool? DeleteDisabled{ get; set; }
 
         /// <summary>
         /// <p>禁用删除原因。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeleteDisabledReason")]
+        [Newtonsoft.Json.JsonProperty("DeleteDisabledReason")]
         public string DeleteDisabledReason{ get; set; }
 
 

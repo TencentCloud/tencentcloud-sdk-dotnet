@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeleteTRTCVoicePrintRequest : AbstractModel
+    public class BatchDeleteTRTCVoicePrintRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待批量删除的声纹 ID 列表，最多 50 个；请求内自动去重；按 (AppId, SdkAppId, VoicePrintId) 做数据隔离
         /// </summary>
-        [JsonProperty("VoicePrintIds")]
+        [Newtonsoft.Json.JsonProperty("VoicePrintIds")]
         public string[] VoicePrintIds{ get; set; }
 
         /// <summary>
         /// SdkappId
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public string SdkAppId{ get; set; }
 
 

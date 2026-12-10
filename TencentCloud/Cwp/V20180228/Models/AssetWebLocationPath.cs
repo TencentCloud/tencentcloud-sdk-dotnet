@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetWebLocationPath : AbstractModel
+    public class AssetWebLocationPath : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 虚拟路径
         /// </summary>
-        [JsonProperty("VirtualPath")]
+        [Newtonsoft.Json.JsonProperty("VirtualPath")]
         public string VirtualPath{ get; set; }
 
         /// <summary>
         /// 物理路径
         /// </summary>
-        [JsonProperty("RealPath")]
+        [Newtonsoft.Json.JsonProperty("RealPath")]
         public string RealPath{ get; set; }
 
         /// <summary>
         /// 文件所有者
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 文件所属组
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// 文件权限
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public string Permission{ get; set; }
 
 

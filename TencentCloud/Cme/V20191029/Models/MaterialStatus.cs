@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaterialStatus : AbstractModel
+    public class MaterialStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>ABNORMAL : 异常，不可用于编辑；</li>
         /// <li>PROCESSING：处理中，暂不可用于编辑。</li>
         /// </summary>
-        [JsonProperty("EditorUsableStatus")]
+        [Newtonsoft.Json.JsonProperty("EditorUsableStatus")]
         public string EditorUsableStatus{ get; set; }
 
 

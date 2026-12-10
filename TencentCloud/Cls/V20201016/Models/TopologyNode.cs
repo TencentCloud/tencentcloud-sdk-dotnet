@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopologyNode : AbstractModel
+    public class TopologyNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实体 ID</p>
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// <p>实体名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>实体所属域</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>实体所在产品</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>实体类型</p>
         /// </summary>
-        [JsonProperty("EntityClassName")]
+        [Newtonsoft.Json.JsonProperty("EntityClassName")]
         public string EntityClassName{ get; set; }
 
         /// <summary>
         /// <p>距离中心节点深度</p>
         /// </summary>
-        [JsonProperty("Depth")]
+        [Newtonsoft.Json.JsonProperty("Depth")]
         public long? Depth{ get; set; }
 
 

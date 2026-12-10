@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeUpdateInfo : AbstractModel
+    public class KnowledgeUpdateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享知识库名称
         /// </summary>
-        [JsonProperty("KnowledgeName")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeName")]
         public string KnowledgeName{ get; set; }
 
         /// <summary>
         /// 共享知识库描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgeDescription")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeDescription")]
         public string KnowledgeDescription{ get; set; }
 
         /// <summary>
         /// Embedding模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EmbeddingModel")]
+        [Newtonsoft.Json.JsonProperty("EmbeddingModel")]
         [System.Obsolete]
         public string EmbeddingModel{ get; set; }
 
@@ -49,14 +47,14 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 问答提取模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QaExtractModel")]
+        [Newtonsoft.Json.JsonProperty("QaExtractModel")]
         [System.Obsolete]
         public string QaExtractModel{ get; set; }
 
         /// <summary>
         /// 拥有者id
         /// </summary>
-        [JsonProperty("OwnerStaffId")]
+        [Newtonsoft.Json.JsonProperty("OwnerStaffId")]
         public string OwnerStaffId{ get; set; }
 
 

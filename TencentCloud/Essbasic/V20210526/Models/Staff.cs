@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Staff : AbstractModel
+    public class Staff : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 员工在电子签平台的用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 显示的员工名
         /// 注意：该字段返回的是打码信息
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 员工手机号
         /// 注意：该字段返回的是打码信息
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 员工邮箱
         /// 注意：该字段返回的是打码信息
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 员工在第三方应用平台的用户ID
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         public string OpenId{ get; set; }
 
         /// <summary>
         /// 员工角色
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public StaffRole[] Roles{ get; set; }
 
         /// <summary>
         /// 员工部门
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public Department Department{ get; set; }
 
         /// <summary>
         /// 员工是否实名
         /// </summary>
-        [JsonProperty("Verified")]
+        [Newtonsoft.Json.JsonProperty("Verified")]
         public bool? Verified{ get; set; }
 
         /// <summary>
         /// 员工创建时间戳，单位秒
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public long? CreatedOn{ get; set; }
 
         /// <summary>
         /// 员工实名时间戳，单位秒
         /// </summary>
-        [JsonProperty("VerifiedOn")]
+        [Newtonsoft.Json.JsonProperty("VerifiedOn")]
         public long? VerifiedOn{ get; set; }
 
         /// <summary>
         /// 员工是否离职：0-未离职，1-离职
         /// </summary>
-        [JsonProperty("QuiteJob")]
+        [Newtonsoft.Json.JsonProperty("QuiteJob")]
         public long? QuiteJob{ get; set; }
 
 

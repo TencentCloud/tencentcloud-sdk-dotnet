@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerInfo : AbstractModel
+    public class ContainerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像相关信息</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public ImageInfo Image{ get; set; }
 
         /// <summary>
         /// <p>服务监听端口</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// <p>启动命令</p>
         /// </summary>
-        [JsonProperty("Scripts")]
+        [Newtonsoft.Json.JsonProperty("Scripts")]
         public string[] Scripts{ get; set; }
 
         /// <summary>
         /// <p>环境变量列表</p>
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public EnvParam[] Envs{ get; set; }
 
         /// <summary>
         /// <p>存储挂载配置</p>
         /// </summary>
-        [JsonProperty("Storages")]
+        [Newtonsoft.Json.JsonProperty("Storages")]
         public StorageInfo[] Storages{ get; set; }
 
         /// <summary>
         /// <p>探针信息</p>
         /// </summary>
-        [JsonProperty("Probe")]
+        [Newtonsoft.Json.JsonProperty("Probe")]
         public ProbeInfo Probe{ get; set; }
 
 

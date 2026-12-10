@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsrFullTextConfigureInfoForUpdate : AbstractModel
+    public class AsrFullTextConfigureInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,20 +27,20 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>ON：开启智能语音全文识别任务；</li>
         /// <li>OFF：关闭智能语音全文识别任务。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 生成的字幕文件格式，填空字符串表示不生成字幕文件，可选值：
         /// <li>vtt：生成 WebVTT 字幕文件。</li>
         /// </summary>
-        [JsonProperty("SubtitleFormat")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormat")]
         public string SubtitleFormat{ get; set; }
 
         /// <summary>
         /// 视频源语言。
         /// </summary>
-        [JsonProperty("SourceLanguage")]
+        [Newtonsoft.Json.JsonProperty("SourceLanguage")]
         public string SourceLanguage{ get; set; }
 
 

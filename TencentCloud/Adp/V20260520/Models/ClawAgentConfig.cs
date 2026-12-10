@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClawAgentConfig : AbstractModel
+    public class ClawAgentConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent团队协作配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentTeamConfig")]
+        [Newtonsoft.Json.JsonProperty("AgentTeamConfig")]
         public ClawAgentAgentTeamConfig AgentTeamConfig{ get; set; }
 
         /// <summary>
         /// <p>长期记忆配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LongMemoryConfig")]
+        [Newtonsoft.Json.JsonProperty("LongMemoryConfig")]
         public ClawAgentLongMemoryConfig LongMemoryConfig{ get; set; }
 
         /// <summary>
         /// <p>渠道上下文超时清空配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChannelContextTimeoutConfig")]
+        [Newtonsoft.Json.JsonProperty("ChannelContextTimeoutConfig")]
         public ClawAgentChannelContextTimeoutConfig ChannelContextTimeoutConfig{ get; set; }
 
 

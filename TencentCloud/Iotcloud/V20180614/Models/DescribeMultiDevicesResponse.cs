@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMultiDevicesResponse : AbstractModel
+    public class DescribeMultiDevicesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID，由批量创建设备接口返回
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 设备详细信息列表
         /// </summary>
-        [JsonProperty("DevicesInfo")]
+        [Newtonsoft.Json.JsonProperty("DevicesInfo")]
         public MultiDevicesInfo[] DevicesInfo{ get; set; }
 
         /// <summary>
         /// 该任务创建设备的总数
         /// </summary>
-        [JsonProperty("TotalDevNum")]
+        [Newtonsoft.Json.JsonProperty("TotalDevNum")]
         public ulong? TotalDevNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

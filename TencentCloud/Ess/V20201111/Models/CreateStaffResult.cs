@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStaffResult : AbstractModel
+    public class CreateStaffResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建员工的成功列表
         /// </summary>
-        [JsonProperty("SuccessEmployeeData")]
+        [Newtonsoft.Json.JsonProperty("SuccessEmployeeData")]
         public SuccessCreateStaffData[] SuccessEmployeeData{ get; set; }
 
         /// <summary>
         /// 创建员工的失败列表
         /// </summary>
-        [JsonProperty("FailedEmployeeData")]
+        [Newtonsoft.Json.JsonProperty("FailedEmployeeData")]
         public FailedCreateStaffData[] FailedEmployeeData{ get; set; }
 
 

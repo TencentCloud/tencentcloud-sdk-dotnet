@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrestoMonitorMetrics : AbstractModel
+    public class PrestoMonitorMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 	Alluxio本地缓存命中率
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalCacheHitRate")]
+        [Newtonsoft.Json.JsonProperty("LocalCacheHitRate")]
         public float? LocalCacheHitRate{ get; set; }
 
         /// <summary>
         /// Fragment缓存命中率
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FragmentCacheHitRate")]
+        [Newtonsoft.Json.JsonProperty("FragmentCacheHitRate")]
         public float? FragmentCacheHitRate{ get; set; }
 
 

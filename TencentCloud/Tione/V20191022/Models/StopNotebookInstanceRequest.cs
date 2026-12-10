@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopNotebookInstanceRequest : AbstractModel
+    public class StopNotebookInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Notebook实例名称
         /// </summary>
-        [JsonProperty("NotebookInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NotebookInstanceName")]
         public string NotebookInstanceName{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDLPEdgeNodeGroupsRspItem : AbstractModel
+    public class DescribeDLPEdgeNodeGroupsRspItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自增id，数据库中唯一</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>节点分组名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>节点分组id</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>包含边缘节点数量</p>
         /// </summary>
-        [JsonProperty("EdgeCount")]
+        [Newtonsoft.Json.JsonProperty("EdgeCount")]
         public long? EdgeCount{ get; set; }
 
         /// <summary>
         /// <p>分组中英文</p>
         /// </summary>
-        [JsonProperty("GroupNameI18n")]
+        [Newtonsoft.Json.JsonProperty("GroupNameI18n")]
         public I18nString[] GroupNameI18n{ get; set; }
 
 

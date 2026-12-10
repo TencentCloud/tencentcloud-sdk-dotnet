@@ -17,186 +17,184 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServiceResponse : AbstractModel
+    public class DescribeServiceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务唯一ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 服务 环境列表。
         /// </summary>
-        [JsonProperty("AvailableEnvironments")]
+        [Newtonsoft.Json.JsonProperty("AvailableEnvironments")]
         public string[] AvailableEnvironments{ get; set; }
 
         /// <summary>
         /// 服务名称。
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 服务描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceDesc")]
+        [Newtonsoft.Json.JsonProperty("ServiceDesc")]
         public string ServiceDesc{ get; set; }
 
         /// <summary>
         /// 服务支持协议，可选值为http、https、http&https。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 服务创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 服务修改时间。
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// 网络类型列表，INNER为内网访问，OUTER为外网访问。
         /// </summary>
-        [JsonProperty("NetTypes")]
+        [Newtonsoft.Json.JsonProperty("NetTypes")]
         public string[] NetTypes{ get; set; }
 
         /// <summary>
         /// 内网访问子域名。
         /// </summary>
-        [JsonProperty("InternalSubDomain")]
+        [Newtonsoft.Json.JsonProperty("InternalSubDomain")]
         public string InternalSubDomain{ get; set; }
 
         /// <summary>
         /// 外网访问子域名。
         /// </summary>
-        [JsonProperty("OuterSubDomain")]
+        [Newtonsoft.Json.JsonProperty("OuterSubDomain")]
         public string OuterSubDomain{ get; set; }
 
         /// <summary>
         /// 内网访问http服务端口号。
         /// </summary>
-        [JsonProperty("InnerHttpPort")]
+        [Newtonsoft.Json.JsonProperty("InnerHttpPort")]
         public long? InnerHttpPort{ get; set; }
 
         /// <summary>
         /// 内网访问https端口号。
         /// </summary>
-        [JsonProperty("InnerHttpsPort")]
+        [Newtonsoft.Json.JsonProperty("InnerHttpsPort")]
         public long? InnerHttpsPort{ get; set; }
 
         /// <summary>
         /// API总数。
         /// </summary>
-        [JsonProperty("ApiTotalCount")]
+        [Newtonsoft.Json.JsonProperty("ApiTotalCount")]
         public long? ApiTotalCount{ get; set; }
 
         /// <summary>
         /// API列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiIdStatusSet")]
+        [Newtonsoft.Json.JsonProperty("ApiIdStatusSet")]
         public ApiIdStatus[] ApiIdStatusSet{ get; set; }
 
         /// <summary>
         /// 使用计划总数量。
         /// </summary>
-        [JsonProperty("UsagePlanTotalCount")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanTotalCount")]
         public long? UsagePlanTotalCount{ get; set; }
 
         /// <summary>
         /// 使用计划数组。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsagePlanList")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanList")]
         public UsagePlan[] UsagePlanList{ get; set; }
 
         /// <summary>
         /// IP版本。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
         /// <summary>
         /// 此服务的用户类型。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
         /// <summary>
         /// 预留字段。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SetId")]
+        [Newtonsoft.Json.JsonProperty("SetId")]
         public long? SetId{ get; set; }
 
         /// <summary>
         /// 服务绑定的标签。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 独享实例id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 独享实例name
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 集群类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SetType")]
+        [Newtonsoft.Json.JsonProperty("SetType")]
         public string SetType{ get; set; }
 
         /// <summary>
         /// 服务部署的集群类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeploymentType")]
+        [Newtonsoft.Json.JsonProperty("DeploymentType")]
         public string DeploymentType{ get; set; }
 
         /// <summary>
         /// 特殊用途, NULL和DEFAULT表示无特殊用途，其他用途如HTTP_DNS等
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpecialUse")]
+        [Newtonsoft.Json.JsonProperty("SpecialUse")]
         public string SpecialUse{ get; set; }
 
         /// <summary>
         /// vpc属性，存量可能为空字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

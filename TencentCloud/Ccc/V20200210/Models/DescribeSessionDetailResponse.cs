@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSessionDetailResponse : AbstractModel
+    public class DescribeSessionDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主叫号码</p>
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public string Caller{ get; set; }
 
         /// <summary>
         /// <p>被叫号码</p>
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// <p>通话类型 1 呼出 2 呼入 3 音频呼入 5 预测式外呼 6 内线呼叫</p>
         /// </summary>
-        [JsonProperty("CallType")]
+        [Newtonsoft.Json.JsonProperty("CallType")]
         public long? CallType{ get; set; }
 
         /// <summary>
         /// <p>开始时间戳，Unix 秒级时间戳</p>
         /// </summary>
-        [JsonProperty("StartTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimeStamp")]
         public long? StartTimeStamp{ get; set; }
 
         /// <summary>
         /// <p>振铃时间戳，UNIX 秒级时间戳</p>
         /// </summary>
-        [JsonProperty("RingTimestamp")]
+        [Newtonsoft.Json.JsonProperty("RingTimestamp")]
         public long? RingTimestamp{ get; set; }
 
         /// <summary>
         /// <p>接听时间戳，UNIX 秒级时间戳</p>
         /// </summary>
-        [JsonProperty("AcceptTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AcceptTimestamp")]
         public long? AcceptTimestamp{ get; set; }
 
         /// <summary>
         /// <p>结束时间戳，UNIX 秒级时间戳</p>
         /// </summary>
-        [JsonProperty("EndedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("EndedTimestamp")]
         public long? EndedTimestamp{ get; set; }
 
         /// <summary>
         /// <p>进入排队时间，Unix 秒级时间戳</p>
         /// </summary>
-        [JsonProperty("QueuedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("QueuedTimestamp")]
         public long? QueuedTimestamp{ get; set; }
 
         /// <summary>
         /// <p>座席账号</p>
         /// </summary>
-        [JsonProperty("StaffUserId")]
+        [Newtonsoft.Json.JsonProperty("StaffUserId")]
         public string StaffUserId{ get; set; }
 
         /// <summary>
         /// <p>参考 DescribeTelCdr 接口 EndStatus 字段</p>
         /// </summary>
-        [JsonProperty("EndStatus")]
+        [Newtonsoft.Json.JsonProperty("EndStatus")]
         public long? EndStatus{ get; set; }
 
         /// <summary>
         /// <p>排队技能组 ID</p>
         /// </summary>
-        [JsonProperty("QueuedSkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("QueuedSkillGroupId")]
         public long? QueuedSkillGroupId{ get; set; }
 
         /// <summary>
         /// <p>排队技能组名称</p>
         /// </summary>
-        [JsonProperty("QueuedSkillGroupName")]
+        [Newtonsoft.Json.JsonProperty("QueuedSkillGroupName")]
         public string QueuedSkillGroupName{ get; set; }
 
         /// <summary>
         /// <p>录音链接，带鉴权和有效期，获取之后请在24 小时内拉取，不要持久化此链接。如此链接已过期，请重新调用此接口获取新的链接</p>
         /// </summary>
-        [JsonProperty("RecordURL")]
+        [Newtonsoft.Json.JsonProperty("RecordURL")]
         public string RecordURL{ get; set; }
 
         /// <summary>
         /// <p>录音转存第三方 COS 链接</p>
         /// </summary>
-        [JsonProperty("CustomRecordURL")]
+        [Newtonsoft.Json.JsonProperty("CustomRecordURL")]
         public string CustomRecordURL{ get; set; }
 
         /// <summary>
         /// <p>录音文本信息链接，带鉴权和有效期，获取之后请在24 小时拉取，不要持久化此链接。如此链接已过期，请重新调用此接口获取新的链接</p>
         /// </summary>
-        [JsonProperty("AsrURL")]
+        [Newtonsoft.Json.JsonProperty("AsrURL")]
         public string AsrURL{ get; set; }
 
         /// <summary>
         /// <p>语音留言录音链接</p>
         /// </summary>
-        [JsonProperty("VoicemailRecordURL")]
+        [Newtonsoft.Json.JsonProperty("VoicemailRecordURL")]
         public string[] VoicemailRecordURL{ get; set; }
 
         /// <summary>
         /// <p>语音留言录音文本信息链接，需在控制台购买离线语音识别套餐包并开启离线语音识别开关</p>
         /// </summary>
-        [JsonProperty("VoicemailAsrURL")]
+        [Newtonsoft.Json.JsonProperty("VoicemailAsrURL")]
         public string[] VoicemailAsrURL{ get; set; }
 
         /// <summary>
         /// <p>IVR 按键信息</p>
         /// </summary>
-        [JsonProperty("IVRKeyPressed")]
+        [Newtonsoft.Json.JsonProperty("IVRKeyPressed")]
         public IVRKeyPressedElement[] IVRKeyPressed{ get; set; }
 
         /// <summary>
         /// <p>满意度按键信息</p>
         /// </summary>
-        [JsonProperty("PostIVRKeyPressed")]
+        [Newtonsoft.Json.JsonProperty("PostIVRKeyPressed")]
         public IVRKeyPressedElement[] PostIVRKeyPressed{ get; set; }
 
         /// <summary>
         /// <p>挂机方 seat 座席 user 用户 system 系统</p>
         /// </summary>
-        [JsonProperty("HungUpSide")]
+        [Newtonsoft.Json.JsonProperty("HungUpSide")]
         public string HungUpSide{ get; set; }
 
         /// <summary>
         /// <p>客户自定义数据（User-to-User Interface）</p>
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
         /// <summary>
         /// <p>通话中的事件列表</p>
         /// </summary>
-        [JsonProperty("Events")]
+        [Newtonsoft.Json.JsonProperty("Events")]
         public SessionEvent[] Events{ get; set; }
 
         /// <summary>
         /// <p>服务参与者列表</p>
         /// </summary>
-        [JsonProperty("ServeParticipants")]
+        [Newtonsoft.Json.JsonProperty("ServeParticipants")]
         public ServeParticipant[] ServeParticipants{ get; set; }
 
         /// <summary>
         /// <p>接通后系统挂断原因状态码</p><p><a href="https://cloud.tencent.com/document/product/679/123938">详见</a></p>
         /// </summary>
-        [JsonProperty("SysHangupReason")]
+        [Newtonsoft.Json.JsonProperty("SysHangupReason")]
         public long? SysHangupReason{ get; set; }
 
         /// <summary>
         /// <p>接通后系统挂断原因</p><p><a href="https://cloud.tencent.com/document/product/679/123938">详见</a></p>
         /// </summary>
-        [JsonProperty("SysHangupReasonString")]
+        [Newtonsoft.Json.JsonProperty("SysHangupReasonString")]
         public string SysHangupReasonString{ get; set; }
 
         /// <summary>
         /// <p>通话结束状态V2（灰度中）</p>
         /// </summary>
-        [JsonProperty("EndStatusV2")]
+        [Newtonsoft.Json.JsonProperty("EndStatusV2")]
         public long? EndStatusV2{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

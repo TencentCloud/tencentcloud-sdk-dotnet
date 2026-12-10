@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeactivateTDidRequest : AbstractModel
+    public class DeactivateTDidRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DID标识符
         /// </summary>
-        [JsonProperty("Did")]
+        [Newtonsoft.Json.JsonProperty("Did")]
         public string Did{ get; set; }
 
         /// <summary>
         /// 设置DID禁用状态的临时凭证内容，通过创建凭证接口(CreateCredential)生成并签名，凭证类型为：OperateCredential, 为安全起见凭证过期时间不适合太长，建议设置为1分钟内
         /// </summary>
-        [JsonProperty("OperateCredential")]
+        [Newtonsoft.Json.JsonProperty("OperateCredential")]
         public string OperateCredential{ get; set; }
 
         /// <summary>
         /// DID应用Id
         /// </summary>
-        [JsonProperty("DAPId")]
+        [Newtonsoft.Json.JsonProperty("DAPId")]
         public ulong? DAPId{ get; set; }
 
         /// <summary>
         /// 是否禁用
         /// </summary>
-        [JsonProperty("Deactivated")]
+        [Newtonsoft.Json.JsonProperty("Deactivated")]
         public string Deactivated{ get; set; }
 
 

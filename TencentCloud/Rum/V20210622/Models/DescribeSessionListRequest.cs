@@ -17,197 +17,195 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSessionListRequest : AbstractModel
+    public class DescribeSessionListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p><p>单位：毫秒</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p><p>单位：毫秒</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>session类型</p><p>枚举值：</p><ul><li>all： 所有</li><li>error： 错</li><li>slow： 慢</li></ul>
         /// </summary>
-        [JsonProperty("SessionType")]
+        [Newtonsoft.Json.JsonProperty("SessionType")]
         public string SessionType{ get; set; }
 
         /// <summary>
         /// <p>页面号</p><p>默认值：1</p>
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// <p>每一页的数量</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>排序字段</p>
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public string SortBy{ get; set; }
 
         /// <summary>
         /// <p>排序方式，ASC或DESC</p>
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
         /// <summary>
         /// <p>用户id</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>session id</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>设备类型</p>
         /// </summary>
-        [JsonProperty("DeviceTypes")]
+        [Newtonsoft.Json.JsonProperty("DeviceTypes")]
         public string[] DeviceTypes{ get; set; }
 
         /// <summary>
         /// <p>浏览器</p>
         /// </summary>
-        [JsonProperty("Browsers")]
+        [Newtonsoft.Json.JsonProperty("Browsers")]
         public string[] Browsers{ get; set; }
 
         /// <summary>
         /// <p>操作系统</p>
         /// </summary>
-        [JsonProperty("OSList")]
+        [Newtonsoft.Json.JsonProperty("OSList")]
         public string[] OSList{ get; set; }
 
         /// <summary>
         /// <p>平台</p>
         /// </summary>
-        [JsonProperty("Platforms")]
+        [Newtonsoft.Json.JsonProperty("Platforms")]
         public string[] Platforms{ get; set; }
 
         /// <summary>
         /// <p>应用版本</p>
         /// </summary>
-        [JsonProperty("AppVersions")]
+        [Newtonsoft.Json.JsonProperty("AppVersions")]
         public string[] AppVersions{ get; set; }
 
         /// <summary>
         /// <p>国家</p>
         /// </summary>
-        [JsonProperty("Countries")]
+        [Newtonsoft.Json.JsonProperty("Countries")]
         public string[] Countries{ get; set; }
 
         /// <summary>
         /// <p>是否有挣扎事件</p>
         /// </summary>
-        [JsonProperty("HasStruggle")]
+        [Newtonsoft.Json.JsonProperty("HasStruggle")]
         public bool? HasStruggle{ get; set; }
 
         /// <summary>
         /// <p>挣扎等级</p>
         /// </summary>
-        [JsonProperty("StruggleRanks")]
+        [Newtonsoft.Json.JsonProperty("StruggleRanks")]
         public string[] StruggleRanks{ get; set; }
 
         /// <summary>
         /// <p>挣扎事件类型</p>
         /// </summary>
-        [JsonProperty("StruggleTypes")]
+        [Newtonsoft.Json.JsonProperty("StruggleTypes")]
         public string[] StruggleTypes{ get; set; }
 
         /// <summary>
         /// <p>是否有错误</p>
         /// </summary>
-        [JsonProperty("HasError")]
+        [Newtonsoft.Json.JsonProperty("HasError")]
         public bool? HasError{ get; set; }
 
         /// <summary>
         /// <p>访问页面</p>
         /// </summary>
-        [JsonProperty("VisitedPage")]
+        [Newtonsoft.Json.JsonProperty("VisitedPage")]
         public string VisitedPage{ get; set; }
 
         /// <summary>
         /// <p>包含事件</p>
         /// </summary>
-        [JsonProperty("ContainsEvent")]
+        [Newtonsoft.Json.JsonProperty("ContainsEvent")]
         public string ContainsEvent{ get; set; }
 
         /// <summary>
         /// <p>最小持续时间</p>
         /// </summary>
-        [JsonProperty("MinDuration")]
+        [Newtonsoft.Json.JsonProperty("MinDuration")]
         public long? MinDuration{ get; set; }
 
         /// <summary>
         /// <p>最大持续时间</p>
         /// </summary>
-        [JsonProperty("MaxDuration")]
+        [Newtonsoft.Json.JsonProperty("MaxDuration")]
         public long? MaxDuration{ get; set; }
 
         /// <summary>
         /// <p>性能过滤</p>
         /// </summary>
-        [JsonProperty("PerfFilter")]
+        [Newtonsoft.Json.JsonProperty("PerfFilter")]
         public string PerfFilter{ get; set; }
 
         /// <summary>
         /// <p>地区</p>
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public string[] Regions{ get; set; }
 
         /// <summary>
         /// <p>环境</p>
         /// </summary>
-        [JsonProperty("Environments")]
+        [Newtonsoft.Json.JsonProperty("Environments")]
         public string[] Environments{ get; set; }
 
         /// <summary>
         /// <p>筛选</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public string Filters{ get; set; }
 
         /// <summary>
         /// <p>旅程起点页面。可选。不传表示不过滤。</p>
         /// </summary>
-        [JsonProperty("StartPage")]
+        [Newtonsoft.Json.JsonProperty("StartPage")]
         public string StartPage{ get; set; }
 
         /// <summary>
         /// <p>旅程终点页面。可选。不传表示不过滤。</p>
         /// </summary>
-        [JsonProperty("EndPage")]
+        [Newtonsoft.Json.JsonProperty("EndPage")]
         public string EndPage{ get; set; }
 
         /// <summary>
         /// <p>旅程筛选条件 JSON 字符串，格式与 Filters 相同：[{Key,Op,Values}]。可选。不传表示不过滤。</p>
         /// </summary>
-        [JsonProperty("JourneyFilters")]
+        [Newtonsoft.Json.JsonProperty("JourneyFilters")]
         public string JourneyFilters{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamTpl : AbstractModel
+    public class ParamTpl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数模板名称。
         /// </summary>
-        [JsonProperty("TplName")]
+        [Newtonsoft.Json.JsonProperty("TplName")]
         public string TplName{ get; set; }
 
         /// <summary>
         /// 参数模板 ID。
         /// </summary>
-        [JsonProperty("TplId")]
+        [Newtonsoft.Json.JsonProperty("TplId")]
         public string TplId{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MONGO_70_WT：MongoDB 7.0 WiredTiger存储引擎版本。
         /// - MONGO_80_WT：MongoDB 8.0 WiredTiger存储引擎版本。
         /// </summary>
-        [JsonProperty("MongoVersion")]
+        [Newtonsoft.Json.JsonProperty("MongoVersion")]
         public string MongoVersion{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - SHARD：分片实例。
         /// - STANDALONE：单节点实例。
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 参数模板描述。
         /// </summary>
-        [JsonProperty("TplDesc")]
+        [Newtonsoft.Json.JsonProperty("TplDesc")]
         public string TplDesc{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - DEFAULT：系统默认模板。
         /// - CUSTOMIZE：自定义模板。
         /// </summary>
-        [JsonProperty("TplType")]
+        [Newtonsoft.Json.JsonProperty("TplType")]
         public string TplType{ get; set; }
 
 

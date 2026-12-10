@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageReviewUsageDataResponse : AbstractModel
+    public class DescribeImageReviewUsageDataResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片审核次数统计数据，展示查询时间范围内的图片审核次数的概览数据。
         /// </summary>
-        [JsonProperty("ImageReviewUsageDataSet")]
+        [Newtonsoft.Json.JsonProperty("ImageReviewUsageDataSet")]
         public ImageReviewUsageDataItem[] ImageReviewUsageDataSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

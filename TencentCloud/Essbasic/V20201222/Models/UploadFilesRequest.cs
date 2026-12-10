@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadFilesRequest : AbstractModel
+    public class UploadFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
@@ -39,19 +37,19 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 5. BUSINESSLICENSE - 营业执照 文件类型：.jpg/.jpeg/.png
         /// 6. IDCARD - 身份证 文件类型：.jpg/.jpeg/.png
         /// </summary>
-        [JsonProperty("BusinessType")]
+        [Newtonsoft.Json.JsonProperty("BusinessType")]
         public string BusinessType{ get; set; }
 
         /// <summary>
         /// 上传文件内容数组，最多支持20个文件
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public UploadFile[] FileInfos{ get; set; }
 
         /// <summary>
         /// 上传文件链接数组，最多支持20个URL
         /// </summary>
-        [JsonProperty("FileUrls")]
+        [Newtonsoft.Json.JsonProperty("FileUrls")]
         public string[] FileUrls{ get; set; }
 
         /// <summary>
@@ -59,20 +57,20 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// true--是，处理置白
         /// false--否，不处理
         /// </summary>
-        [JsonProperty("CoverRect")]
+        [Newtonsoft.Json.JsonProperty("CoverRect")]
         public bool? CoverRect{ get; set; }
 
         /// <summary>
         /// 特殊文件类型需要指定文件类型：
         /// HTML-- .html文件
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 用户自定义ID数组，与上传文件一一对应
         /// </summary>
-        [JsonProperty("CustomIds")]
+        [Newtonsoft.Json.JsonProperty("CustomIds")]
         public string[] CustomIds{ get; set; }
 
 

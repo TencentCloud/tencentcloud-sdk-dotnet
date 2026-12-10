@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLLMHealthCheckSetting : AbstractModel
+    public class AIGWLLMHealthCheckSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>检查失败阈值</p>
         /// </summary>
-        [JsonProperty("HealthCheckFailThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckFailThreshold")]
         public ulong? HealthCheckFailThreshold{ get; set; }
 
         /// <summary>
         /// <p>检查间隔</p>
         /// </summary>
-        [JsonProperty("HealthCheckIntervalSecond")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckIntervalSecond")]
         public ulong? HealthCheckIntervalSecond{ get; set; }
 
         /// <summary>
         /// <p>检查恢复阈值</p>
         /// </summary>
-        [JsonProperty("HealthCheckRecoverThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckRecoverThreshold")]
         public ulong? HealthCheckRecoverThreshold{ get; set; }
 
         /// <summary>
         /// <p>检查超时时间</p>
         /// </summary>
-        [JsonProperty("HealthCheckTimeout")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckTimeout")]
         public ulong? HealthCheckTimeout{ get; set; }
 
         /// <summary>
         /// <p>检查路径</p>
         /// </summary>
-        [JsonProperty("HealthCheckPath")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPath")]
         public string HealthCheckPath{ get; set; }
 
 

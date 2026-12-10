@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDSPAAssessmentTaskRequest : AbstractModel
+    public class CreateDSPAAssessmentTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例Id，格式“dspa-xxxxxxxx”
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 评估任务名称。1-20个字符，仅允许输入中文、英文字母、数字、'_'、'-'，并且开头和结尾需为中文、英文字母或者数字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 评估模板Id，格式“template-xxxxxxxx”
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 评估业务名称。1-60个字符，仅允许输入中文、英文字母、数字、'_'、'-'，并且开头和结尾需为中文、英文字母或者数字
         /// </summary>
-        [JsonProperty("BusinessName")]
+        [Newtonsoft.Json.JsonProperty("BusinessName")]
         [System.Obsolete]
         public string BusinessName{ get; set; }
 
         /// <summary>
         /// 业务所属部门。1-60个字符，仅允许输入中文、英文字母、数字、'_'、'-'，并且开头和结尾需为中文、英文字母或者数字
         /// </summary>
-        [JsonProperty("BusinessDept")]
+        [Newtonsoft.Json.JsonProperty("BusinessDept")]
         [System.Obsolete]
         public string BusinessDept{ get; set; }
 
         /// <summary>
         /// 业务负责人。1-60个字符，仅允许输入中文、英文字母、数字、'_'、'-'，并且开头和结尾需为中文、英文字母或者数字
         /// </summary>
-        [JsonProperty("BusinessOwner")]
+        [Newtonsoft.Json.JsonProperty("BusinessOwner")]
         [System.Obsolete]
         public string BusinessOwner{ get; set; }
 
         /// <summary>
         /// 分类分级模板Id
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public long? ComplianceId{ get; set; }
 
         /// <summary>
         /// 敏感数据扫描数据源条件。
         /// </summary>
-        [JsonProperty("DiscoveryCondition")]
+        [Newtonsoft.Json.JsonProperty("DiscoveryCondition")]
         public DiscoveryCondition DiscoveryCondition{ get; set; }
 
         /// <summary>
         /// 说明
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

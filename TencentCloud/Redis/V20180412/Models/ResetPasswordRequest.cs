@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetPasswordRequest : AbstractModel
+    public class ResetPasswordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，请登录[Redis控制台](https://console.cloud.tencent.com/redis/instance/list)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 不能以"/"开头。
         /// - 至少包含小写字母a- z、大写字母A - Z、数字0 - 9、特殊字符 ()~!@#$%^&*-+=_|{}[]:;<>,.?/中的两项。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - false：切换为非免密码实例。默认 false。
         /// - true：切换为免密码实例。
         /// </summary>
-        [JsonProperty("NoAuth")]
+        [Newtonsoft.Json.JsonProperty("NoAuth")]
         public bool? NoAuth{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - false：非加密密码。默认 false。
         /// - true：加密密码。
         /// </summary>
-        [JsonProperty("EncryptPassword")]
+        [Newtonsoft.Json.JsonProperty("EncryptPassword")]
         public bool? EncryptPassword{ get; set; }
 
 

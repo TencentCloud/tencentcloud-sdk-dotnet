@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Data : AbstractModel
+    public class Data : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节目粒度结构化结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShowInfo")]
+        [Newtonsoft.Json.JsonProperty("ShowInfo")]
         public ShowInfo ShowInfo{ get; set; }
 
 

@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackupPlanRequest : AbstractModel
+    public class CreateBackupPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。可通过[DescribeDBInstances](https://cloud.tencent.com/document/api/409/16773)接口获取
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// 备份计划名称。
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// 创建的备份计划类型，当前仅支持month创建。
         /// </summary>
-        [JsonProperty("BackupPeriodType")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriodType")]
         public string BackupPeriodType{ get; set; }
 
         /// <summary>
         /// 备份的日期，示例是每个月的2号开启备份。
         /// </summary>
-        [JsonProperty("BackupPeriod")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriod")]
         public string[] BackupPeriod{ get; set; }
 
         /// <summary>
         /// 备份开始时间，不传跟随默认备份计划。
         /// </summary>
-        [JsonProperty("MinBackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("MinBackupStartTime")]
         public string MinBackupStartTime{ get; set; }
 
         /// <summary>
         /// 备份结束时间，不传跟随默认计划。
         /// </summary>
-        [JsonProperty("MaxBackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaxBackupStartTime")]
         public string MaxBackupStartTime{ get; set; }
 
         /// <summary>
         /// 数据备份保留时长，单位：天。取值范围为：[0,30000)
         /// BackupPeriodType为week时默认是7,为month时默认为31。
         /// </summary>
-        [JsonProperty("BaseBackupRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("BaseBackupRetentionPeriod")]
         public ulong? BaseBackupRetentionPeriod{ get; set; }
 
 

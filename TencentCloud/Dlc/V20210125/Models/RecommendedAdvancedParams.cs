@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecommendedAdvancedParams : AbstractModel
+    public class RecommendedAdvancedParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否启用 trust_remote_code</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableRemoteCode")]
+        [Newtonsoft.Json.JsonProperty("EnableRemoteCode")]
         public bool? EnableRemoteCode{ get; set; }
 
         /// <summary>
         /// <p>GPU 显存利用率（百分比，例如 90 表示 90%）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GpuMemoryUtilization")]
+        [Newtonsoft.Json.JsonProperty("GpuMemoryUtilization")]
         public long? GpuMemoryUtilization{ get; set; }
 
         /// <summary>
         /// <p>Tensor 并行度</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TensorParallelSize")]
+        [Newtonsoft.Json.JsonProperty("TensorParallelSize")]
         public long? TensorParallelSize{ get; set; }
 
         /// <summary>
         /// <p>Pipeline 并行度</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PipelineParallelSize")]
+        [Newtonsoft.Json.JsonProperty("PipelineParallelSize")]
         public long? PipelineParallelSize{ get; set; }
 
         /// <summary>
         /// <p>Data 并行度</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataParallelSize")]
+        [Newtonsoft.Json.JsonProperty("DataParallelSize")]
         public long? DataParallelSize{ get; set; }
 
         /// <summary>
         /// <p>推理引擎参数列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineArgs")]
+        [Newtonsoft.Json.JsonProperty("EngineArgs")]
         public RecommendedKeyValue[] EngineArgs{ get; set; }
 
         /// <summary>
         /// <p>环境变量列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnvVars")]
+        [Newtonsoft.Json.JsonProperty("EnvVars")]
         public RecommendedKeyValue[] EnvVars{ get; set; }
 
         /// <summary>
         /// <p>Ray Actor Options 列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RayOptions")]
+        [Newtonsoft.Json.JsonProperty("RayOptions")]
         public RecommendedKeyValue[] RayOptions{ get; set; }
 
 

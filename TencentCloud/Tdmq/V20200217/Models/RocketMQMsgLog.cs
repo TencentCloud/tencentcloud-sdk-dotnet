@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQMsgLog : AbstractModel
+    public class RocketMQMsgLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息id
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// 消息tag
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgTag")]
+        [Newtonsoft.Json.JsonProperty("MsgTag")]
         public string MsgTag{ get; set; }
 
         /// <summary>
         /// 消息key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgKey")]
+        [Newtonsoft.Json.JsonProperty("MsgKey")]
         public string MsgKey{ get; set; }
 
         /// <summary>
         /// 客户端地址
         /// </summary>
-        [JsonProperty("ProducerAddr")]
+        [Newtonsoft.Json.JsonProperty("ProducerAddr")]
         public string ProducerAddr{ get; set; }
 
         /// <summary>
         /// 消息发送时间
         /// </summary>
-        [JsonProperty("ProduceTime")]
+        [Newtonsoft.Json.JsonProperty("ProduceTime")]
         public string ProduceTime{ get; set; }
 
         /// <summary>
         /// pulsar消息id
         /// </summary>
-        [JsonProperty("PulsarMsgId")]
+        [Newtonsoft.Json.JsonProperty("PulsarMsgId")]
         public string PulsarMsgId{ get; set; }
 
         /// <summary>
         /// 死信重发次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeadLetterResendTimes")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterResendTimes")]
         public long? DeadLetterResendTimes{ get; set; }
 
         /// <summary>
         /// 死信重发成功次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResendSuccessCount")]
+        [Newtonsoft.Json.JsonProperty("ResendSuccessCount")]
         public long? ResendSuccessCount{ get; set; }
 
 

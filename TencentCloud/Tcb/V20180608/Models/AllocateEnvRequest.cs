@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocateEnvRequest : AbstractModel
+    public class AllocateEnvRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分配请求ID，会按这个值做幂等</p><p>入参限制：长度不超过64</p>
         /// </summary>
-        [JsonProperty("AllocateId")]
+        [Newtonsoft.Json.JsonProperty("AllocateId")]
         public string AllocateId{ get; set; }
 
         /// <summary>
         /// <p>客户平台的应用标识，如果没有则不传</p>
         /// </summary>
-        [JsonProperty("ExternalAppId")]
+        [Newtonsoft.Json.JsonProperty("ExternalAppId")]
         public string ExternalAppId{ get; set; }
 
         /// <summary>
         /// <p>自定义标签</p><p>参数格式：逗号分隔的 key=value 对，key/value 仅允许字母、数字、下划线。k1=v1,k2=v2</p>
         /// </summary>
-        [JsonProperty("ExternalTag")]
+        [Newtonsoft.Json.JsonProperty("ExternalTag")]
         public string ExternalTag{ get; set; }
 
         /// <summary>
         /// <p>是否需要云函数</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("RequireFunction")]
+        [Newtonsoft.Json.JsonProperty("RequireFunction")]
         public bool? RequireFunction{ get; set; }
 
 

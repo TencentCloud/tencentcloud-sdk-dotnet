@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceStatusLogRequest : AbstractModel
+    public class DescribeDeviceStatusLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间（毫秒）
         /// </summary>
-        [JsonProperty("MinTime")]
+        [Newtonsoft.Json.JsonProperty("MinTime")]
         public ulong? MinTime{ get; set; }
 
         /// <summary>
         /// 结束时间（毫秒）
         /// </summary>
-        [JsonProperty("MaxTime")]
+        [Newtonsoft.Json.JsonProperty("MaxTime")]
         public ulong? MaxTime{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 返回条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 检索上下文
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
 

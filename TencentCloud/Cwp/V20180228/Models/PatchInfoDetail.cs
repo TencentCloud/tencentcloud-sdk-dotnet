@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PatchInfoDetail : AbstractModel
+    public class PatchInfoDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// KB编号
         /// </summary>
-        [JsonProperty("KBNo")]
+        [Newtonsoft.Json.JsonProperty("KBNo")]
         public string KBNo{ get; set; }
 
         /// <summary>
         /// KB名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 2025-05
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// KB影响的漏洞
         /// </summary>
-        [JsonProperty("RelatedCveId")]
+        [Newtonsoft.Json.JsonProperty("RelatedCveId")]
         public string[] RelatedCveId{ get; set; }
 
         /// <summary>
         /// KB说明文档
         /// </summary>
-        [JsonProperty("KbDocUrl")]
+        [Newtonsoft.Json.JsonProperty("KbDocUrl")]
         public string KbDocUrl{ get; set; }
 
         /// <summary>
         /// KB id编号
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

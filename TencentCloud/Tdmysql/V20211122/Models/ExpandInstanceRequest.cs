@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExpandInstanceRequest : AbstractModel
+    public class ExpandInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>存储节点扩容至多少个节点，如果没有变化，传当前节点数</p>
         /// </summary>
-        [JsonProperty("StorageNodeNum")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeNum")]
         public long? StorageNodeNum{ get; set; }
 
         /// <summary>
         /// <p>可用区列表</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// <p>az模式，1: 单AZ 2: 多AZ非主AZ模式 3: 多AZ主AZ模式</p>
         /// </summary>
-        [JsonProperty("AZMode")]
+        [Newtonsoft.Json.JsonProperty("AZMode")]
         public long? AZMode{ get; set; }
 
         /// <summary>
         /// <p>AZMode传3时，表示主AZ</p>
         /// </summary>
-        [JsonProperty("PrimaryAZ")]
+        [Newtonsoft.Json.JsonProperty("PrimaryAZ")]
         public string PrimaryAZ{ get; set; }
 
         /// <summary>
         /// <p>全能型副本数，取值范围包括1-3</p>
         /// </summary>
-        [JsonProperty("FullReplications")]
+        [Newtonsoft.Json.JsonProperty("FullReplications")]
         public long? FullReplications{ get; set; }
 
         /// <summary>
         /// <p>切换时间：0 立即执行（默认）；1 维护时间内执行闪断动作</p><p>取值范围：[0, 1]</p><p>单位：无</p>
         /// </summary>
-        [JsonProperty("WaitSwitch")]
+        [Newtonsoft.Json.JsonProperty("WaitSwitch")]
         public long? WaitSwitch{ get; set; }
 
 

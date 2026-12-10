@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectFaceAttributesRequest : AbstractModel
+    public class DetectFaceAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 默认值为1（仅检测图片中面积最大的那张人脸），最大值为120。 
         /// - 此参数用于控制处理待检测图片中的人脸个数，值越小，处理速度越快。
         /// </summary>
-        [JsonProperty("MaxFaceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxFaceNum")]
         public ulong? MaxFaceNum{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 所有格式的图片短边像素不小于64。
         /// - 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 非腾讯云存储的Url速度和稳定性可能受一定影响。 
         /// - 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 关于各属性的详细描述，参见下文出参。 
         /// - 最多返回面积最大的 5 张人脸属性信息，超过 5 张人脸（第 6 张及以后的人脸）的 AttributesInfo 不具备参考意义。
         /// </summary>
-        [JsonProperty("FaceAttributesType")]
+        [Newtonsoft.Json.JsonProperty("FaceAttributesType")]
         public string FaceAttributesType{ get; set; }
 
         /// <summary>
@@ -73,13 +71,13 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 本参数的作用为，当图片中的人脸被旋转且图片没有exif信息时，如果不开启图片旋转识别支持则无法正确检测、识别图片中的人脸。
         /// - 若您确认图片包含exif信息或者您确认输入图中人脸不会出现被旋转情况，请不要开启本参数。开启后，整体耗时将可能增加数百毫秒。
         /// </summary>
-        [JsonProperty("NeedRotateDetection")]
+        [Newtonsoft.Json.JsonProperty("NeedRotateDetection")]
         public ulong? NeedRotateDetection{ get; set; }
 
         /// <summary>
         /// 人脸识别服务所用的算法模型版本。本接口仅支持“3.0”输入
         /// </summary>
-        [JsonProperty("FaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FaceModelVersion")]
         public string FaceModelVersion{ get; set; }
 
 

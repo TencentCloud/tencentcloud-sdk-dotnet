@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuTencentVod : AbstractModel
+    public class McuTencentVod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体后续任务处理操作，即完成媒体上传后，可自动发起任务流操作。参数值为任务流模板名，云点播支持 创建任务流模板 并为模板命名。
         /// </summary>
-        [JsonProperty("Procedure")]
+        [Newtonsoft.Json.JsonProperty("Procedure")]
         public string Procedure{ get; set; }
 
         /// <summary>
         /// 媒体文件过期时间，为当前时间的绝对过期时间；保存一天，就填"86400"，永久保存就填"0"，默认永久保存。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// 指定上传园区，仅适用于对上传地域有特殊需求的用户。
         /// </summary>
-        [JsonProperty("StorageRegion")]
+        [Newtonsoft.Json.JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
         /// 分类ID，用于对媒体进行分类管理，可通过 创建分类 接口，创建分类，获得分类 ID。
         /// 默认值：0，表示其他分类。
         /// </summary>
-        [JsonProperty("ClassId")]
+        [Newtonsoft.Json.JsonProperty("ClassId")]
         public ulong? ClassId{ get; set; }
 
         /// <summary>
         /// 点播 子应用 ID。如果要访问子应用中的资源，则将该字段填写为子应用 ID；否则无需填写该字段。
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// 任务流上下文，任务完成回调时透传。
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
         /// <summary>
         /// 上传上下文，上传完成回调时透传。
         /// </summary>
-        [JsonProperty("SourceContext")]
+        [Newtonsoft.Json.JsonProperty("SourceContext")]
         public string SourceContext{ get; set; }
 
 

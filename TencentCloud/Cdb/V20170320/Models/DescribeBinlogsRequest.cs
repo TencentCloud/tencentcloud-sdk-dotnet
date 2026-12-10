@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBinlogsRequest : AbstractModel
+    public class DescribeBinlogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，格式如：cdb-c1nl9rpv。与云数据库控制台页面中显示的实例 ID 相同。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 偏移量，最小值为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页大小，默认值为20，最小值为1，最大值为1000。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// binlog最早开始时间，时间格式：2016-03-17 02:10:37
         /// </summary>
-        [JsonProperty("MinStartTime")]
+        [Newtonsoft.Json.JsonProperty("MinStartTime")]
         public string MinStartTime{ get; set; }
 
         /// <summary>
         /// binlog最晚开始时间，时间格式：2016-03-17 02:10:37
         /// </summary>
-        [JsonProperty("MaxStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaxStartTime")]
         public string MaxStartTime{ get; set; }
 
         /// <summary>
         /// 返回binlog列表是否包含MinStartTime起始节点，默认为否
         /// </summary>
-        [JsonProperty("ContainsMinStartTime")]
+        [Newtonsoft.Json.JsonProperty("ContainsMinStartTime")]
         public bool? ContainsMinStartTime{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineSystemCategory : AbstractModel
+    public class BaselineSystemCategory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>该父分类下的子分类列表（每个子分类含其内置检测项 ID 列表）。</p>
         /// </summary>
-        [JsonProperty("SubCategoryList")]
+        [Newtonsoft.Json.JsonProperty("SubCategoryList")]
         public BaselineSubCategory[] SubCategoryList{ get; set; }
 
         /// <summary>
         /// <p>系统父分类基础信息（ID、名称、描述、CheckAssetType）。</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public BaselineCategory Category{ get; set; }
 
         /// <summary>
         /// <p>检测项个数</p>
         /// </summary>
-        [JsonProperty("ItemCount")]
+        [Newtonsoft.Json.JsonProperty("ItemCount")]
         public ulong? ItemCount{ get; set; }
 
 

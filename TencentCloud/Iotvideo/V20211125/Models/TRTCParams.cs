@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TRTCParams : AbstractModel
+    public class TRTCParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用id，供TRTC SDK使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SDKAppId")]
+        [Newtonsoft.Json.JsonProperty("SDKAppId")]
         public long? SDKAppId{ get; set; }
 
         /// <summary>
         /// 用户id，供TRTC SDK使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户id签名，供TRTC SDK使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserSig")]
+        [Newtonsoft.Json.JsonProperty("UserSig")]
         public string UserSig{ get; set; }
 
         /// <summary>
         /// 房间id，供TRTC SDK使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StrRoomId")]
+        [Newtonsoft.Json.JsonProperty("StrRoomId")]
         public string StrRoomId{ get; set; }
 
         /// <summary>
         /// 权限票据，供TRTC SDK使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateMapKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateMapKey")]
         public string PrivateMapKey{ get; set; }
 
 

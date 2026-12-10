@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Aai.V20180522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SentenceRecognitionRequest : AbstractModel
+    public class SentenceRecognitionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云项目 ID，可填 0，总长度不超过 1024 字节。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 子服务类型。2，一句话识别。
         /// </summary>
-        [JsonProperty("SubServiceType")]
+        [Newtonsoft.Json.JsonProperty("SubServiceType")]
         public ulong? SubServiceType{ get; set; }
 
         /// <summary>
         /// 引擎类型。8k：电话 8k 通用模型；16k：16k 通用模型。只支持单声道音频识别。
         /// </summary>
-        [JsonProperty("EngSerViceType")]
+        [Newtonsoft.Json.JsonProperty("EngSerViceType")]
         public string EngSerViceType{ get; set; }
 
         /// <summary>
         /// 语音数据来源。0：语音 URL；1：语音数据（post body）。
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// 识别音频的音频格式（支持mp3,wav）。
         /// </summary>
-        [JsonProperty("VoiceFormat")]
+        [Newtonsoft.Json.JsonProperty("VoiceFormat")]
         public string VoiceFormat{ get; set; }
 
         /// <summary>
         /// 用户端对此任务的唯一标识，用户自助生成，用于用户查找识别结果。
         /// </summary>
-        [JsonProperty("UsrAudioKey")]
+        [Newtonsoft.Json.JsonProperty("UsrAudioKey")]
         public string UsrAudioKey{ get; set; }
 
         /// <summary>
         /// 语音 URL，公网可下载。当 SourceType 值为 0 时须填写该字段，为 1 时不填；URL 的长度大于 0，小于 2048，需进行urlencode编码。音频时间长度要小于60s。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 语音数据，当SourceType 值为1时必须填写，为0可不写。要base64编码(采用python语言时注意读取文件应该为string而不是byte，以byte格式读取后要decode()。编码后的数据不可带有回车换行符)。音频数据要小于600kB。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// 数据长度，当 SourceType 值为1时必须填写，为0可不写（此数据长度为数据未进行base64编码时的数据长度）。
         /// </summary>
-        [JsonProperty("DataLen")]
+        [Newtonsoft.Json.JsonProperty("DataLen")]
         public long? DataLen{ get; set; }
 
 

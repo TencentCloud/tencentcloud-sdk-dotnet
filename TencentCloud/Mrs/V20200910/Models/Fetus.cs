@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Fetus : AbstractModel
+    public class Fetus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 双顶径
         /// </summary>
-        [JsonProperty("BPD")]
+        [Newtonsoft.Json.JsonProperty("BPD")]
         public FieldInfo BPD{ get; set; }
 
         /// <summary>
         /// 腹前后径
         /// </summary>
-        [JsonProperty("APTD")]
+        [Newtonsoft.Json.JsonProperty("APTD")]
         public FieldInfo APTD{ get; set; }
 
         /// <summary>
         /// 腹左右径
         /// </summary>
-        [JsonProperty("TTD")]
+        [Newtonsoft.Json.JsonProperty("TTD")]
         public FieldInfo TTD{ get; set; }
 
         /// <summary>
         /// 头臀径
         /// </summary>
-        [JsonProperty("CRL")]
+        [Newtonsoft.Json.JsonProperty("CRL")]
         public FieldInfo CRL{ get; set; }
 
         /// <summary>
         /// 头围
         /// </summary>
-        [JsonProperty("HC")]
+        [Newtonsoft.Json.JsonProperty("HC")]
         public FieldInfo HC{ get; set; }
 
         /// <summary>
         /// 腹围
         /// </summary>
-        [JsonProperty("AC")]
+        [Newtonsoft.Json.JsonProperty("AC")]
         public FieldInfo AC{ get; set; }
 
         /// <summary>
         /// 股骨长
         /// </summary>
-        [JsonProperty("FL")]
+        [Newtonsoft.Json.JsonProperty("FL")]
         public FieldInfo FL{ get; set; }
 
         /// <summary>
         /// 肱骨长
         /// </summary>
-        [JsonProperty("HL")]
+        [Newtonsoft.Json.JsonProperty("HL")]
         public FieldInfo HL{ get; set; }
 
         /// <summary>
         /// 胎儿重量
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public FieldInfo Weight{ get; set; }
 
         /// <summary>
         /// 颈项透明层
         /// </summary>
-        [JsonProperty("NT")]
+        [Newtonsoft.Json.JsonProperty("NT")]
         public FieldInfo NT{ get; set; }
 
         /// <summary>
         /// 脐动脉血流
         /// </summary>
-        [JsonProperty("UmbilicalCord")]
+        [Newtonsoft.Json.JsonProperty("UmbilicalCord")]
         public FieldInfo UmbilicalCord{ get; set; }
 
         /// <summary>
         /// 羊水最大深度
         /// </summary>
-        [JsonProperty("WaterDeep")]
+        [Newtonsoft.Json.JsonProperty("WaterDeep")]
         public FieldInfo WaterDeep{ get; set; }
 
         /// <summary>
         /// 羊水四象限测量
         /// </summary>
-        [JsonProperty("WaterQuad")]
+        [Newtonsoft.Json.JsonProperty("WaterQuad")]
         public FieldInfo WaterQuad{ get; set; }
 
         /// <summary>
         /// 羊水指数
         /// </summary>
-        [JsonProperty("AFI")]
+        [Newtonsoft.Json.JsonProperty("AFI")]
         public FieldInfo AFI{ get; set; }
 
         /// <summary>
         /// 胎心
         /// </summary>
-        [JsonProperty("FHR")]
+        [Newtonsoft.Json.JsonProperty("FHR")]
         public FieldInfo FHR{ get; set; }
 
         /// <summary>
         /// 胎动
         /// </summary>
-        [JsonProperty("Movement")]
+        [Newtonsoft.Json.JsonProperty("Movement")]
         public FieldInfo Movement{ get; set; }
 
         /// <summary>
         /// 胎数
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public FieldInfo Num{ get; set; }
 
         /// <summary>
         /// 胎位
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public FieldInfo Position{ get; set; }
 
         /// <summary>
         /// 是否活胎
         /// </summary>
-        [JsonProperty("Alive")]
+        [Newtonsoft.Json.JsonProperty("Alive")]
         public FieldInfo Alive{ get; set; }
 
         /// <summary>
         /// 胎盘位置
         /// </summary>
-        [JsonProperty("PlacentaLocation")]
+        [Newtonsoft.Json.JsonProperty("PlacentaLocation")]
         public FieldInfo PlacentaLocation{ get; set; }
 
         /// <summary>
         /// 胎盘厚度
         /// </summary>
-        [JsonProperty("PlacentaThickness")]
+        [Newtonsoft.Json.JsonProperty("PlacentaThickness")]
         public FieldInfo PlacentaThickness{ get; set; }
 
         /// <summary>
         /// 胎盘成熟度
         /// </summary>
-        [JsonProperty("PlacentaGrade")]
+        [Newtonsoft.Json.JsonProperty("PlacentaGrade")]
         public FieldInfo PlacentaGrade{ get; set; }
 
         /// <summary>
         /// 妊娠时间
         /// </summary>
-        [JsonProperty("GestationTime")]
+        [Newtonsoft.Json.JsonProperty("GestationTime")]
         public FieldInfo GestationTime{ get; set; }
 
         /// <summary>
         /// 妊娠周期
         /// </summary>
-        [JsonProperty("GestationPeriod")]
+        [Newtonsoft.Json.JsonProperty("GestationPeriod")]
         public FieldInfo GestationPeriod{ get; set; }
 
         /// <summary>
         /// 绕颈
         /// </summary>
-        [JsonProperty("AroundNeck")]
+        [Newtonsoft.Json.JsonProperty("AroundNeck")]
         public FieldInfo AroundNeck{ get; set; }
 
         /// <summary>
         /// 病变
         /// </summary>
-        [JsonProperty("Sym")]
+        [Newtonsoft.Json.JsonProperty("Sym")]
         public FieldInfo[] Sym{ get; set; }
 
         /// <summary>
         /// 原文内容
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public string Src{ get; set; }
 
 

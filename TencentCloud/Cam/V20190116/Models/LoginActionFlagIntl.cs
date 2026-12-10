@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginActionFlagIntl : AbstractModel
+    public class LoginActionFlagIntl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>手机</p>
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public ulong? Phone{ get; set; }
 
         /// <summary>
         /// <p>硬token</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public ulong? Token{ get; set; }
 
         /// <summary>
         /// <p>软token</p>
         /// </summary>
-        [JsonProperty("Stoken")]
+        [Newtonsoft.Json.JsonProperty("Stoken")]
         public ulong? Stoken{ get; set; }
 
         /// <summary>
         /// <p>微信</p>
         /// </summary>
-        [JsonProperty("Wechat")]
+        [Newtonsoft.Json.JsonProperty("Wechat")]
         public ulong? Wechat{ get; set; }
 
         /// <summary>
         /// <p>自定义</p>
         /// </summary>
-        [JsonProperty("Custom")]
+        [Newtonsoft.Json.JsonProperty("Custom")]
         public ulong? Custom{ get; set; }
 
         /// <summary>
         /// <p>邮件</p>
         /// </summary>
-        [JsonProperty("Mail")]
+        [Newtonsoft.Json.JsonProperty("Mail")]
         public ulong? Mail{ get; set; }
 
         /// <summary>
         /// <p>u2f硬件token</p>
         /// </summary>
-        [JsonProperty("U2FToken")]
+        [Newtonsoft.Json.JsonProperty("U2FToken")]
         public ulong? U2FToken{ get; set; }
 
         /// <summary>
         /// <p>passkey通行密钥</p>
         /// </summary>
-        [JsonProperty("Passkey")]
+        [Newtonsoft.Json.JsonProperty("Passkey")]
         public ulong? Passkey{ get; set; }
 
 

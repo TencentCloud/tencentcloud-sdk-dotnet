@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskConfig : AbstractModel
+    public class DiskConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置是否可用。
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public bool? Available{ get; set; }
 
         /// <summary>
         /// 付费模式。取值范围：<br><li>PREPAID：表示预付费，即包年包月</li><br><li>POSTPAID_BY_HOUR：表示后付费，即按量计费。</li>
         /// </summary>
-        [JsonProperty("DiskChargeType")]
+        [Newtonsoft.Json.JsonProperty("DiskChargeType")]
         public string DiskChargeType{ get; set; }
 
         /// <summary>
         /// 云硬盘所属的[可用区](/document/product/213/15753#ZoneInfo)。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 实例机型系列。详见[实例类型](https://cloud.tencent.com/document/product/213/11518)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
@@ -58,51 +56,51 @@ namespace TencentCloud.Cbs.V20170312.Models
         /// CLOUD_HSSD：表示增强型SSD云硬盘<br>
         /// CLOUD_TSSD：表示极速型SSD云硬盘。
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 云盘大小变化的最小步长，单位GiB。
         /// </summary>
-        [JsonProperty("StepSize")]
+        [Newtonsoft.Json.JsonProperty("StepSize")]
         public ulong? StepSize{ get; set; }
 
         /// <summary>
         /// 额外的性能区间。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtraPerformanceRange")]
+        [Newtonsoft.Json.JsonProperty("ExtraPerformanceRange")]
         public long?[] ExtraPerformanceRange{ get; set; }
 
         /// <summary>
         /// 实例机型。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeviceClass")]
+        [Newtonsoft.Json.JsonProperty("DeviceClass")]
         public string DeviceClass{ get; set; }
 
         /// <summary>
         /// 云盘类型。取值范围：<br><li>SYSTEM_DISK：表示系统盘</li><br><li>DATA_DISK：表示数据盘。</li>
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
         /// 最小可配置云盘大小，单位GiB。
         /// </summary>
-        [JsonProperty("MinDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MinDiskSize")]
         public ulong? MinDiskSize{ get; set; }
 
         /// <summary>
         /// 最大可配置云盘大小，单位GiB。
         /// </summary>
-        [JsonProperty("MaxDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MaxDiskSize")]
         public ulong? MaxDiskSize{ get; set; }
 
         /// <summary>
         /// 描述预付费或后付费云盘的价格。
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public Price Price{ get; set; }
 
 

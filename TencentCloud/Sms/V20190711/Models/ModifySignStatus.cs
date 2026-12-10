@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySignStatus : AbstractModel
+    public class ModifySignStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 签名Id
         /// </summary>
-        [JsonProperty("SignId")]
+        [Newtonsoft.Json.JsonProperty("SignId")]
         public ulong? SignId{ get; set; }
 
         /// <summary>
         /// 签名修改申请Id
         /// </summary>
-        [JsonProperty("SignApplyId")]
+        [Newtonsoft.Json.JsonProperty("SignApplyId")]
         public string SignApplyId{ get; set; }
 
 

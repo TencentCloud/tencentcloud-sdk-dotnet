@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAutoScalerResourceStrategyRequest : AbstractModel
+    public class ModifyAutoScalerResourceStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关实例ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 策略ID
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// 策略描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 指标伸缩配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public CloudNativeAPIGatewayStrategyAutoScalerConfig Config{ get; set; }
 
         /// <summary>
         /// 定时伸缩配置
         /// </summary>
-        [JsonProperty("CronScalerConfig")]
+        [Newtonsoft.Json.JsonProperty("CronScalerConfig")]
         [System.Obsolete]
         public CloudNativeAPIGatewayStrategyCronScalerConfig CronScalerConfig{ get; set; }
 
         /// <summary>
         /// 最大节点数
         /// </summary>
-        [JsonProperty("MaxReplicas")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicas")]
         [System.Obsolete]
         public long? MaxReplicas{ get; set; }
 
         /// <summary>
         /// 指标伸缩配置
         /// </summary>
-        [JsonProperty("CronConfig")]
+        [Newtonsoft.Json.JsonProperty("CronConfig")]
         public CloudNativeAPIGatewayStrategyCronScalerConfig CronConfig{ get; set; }
 
 

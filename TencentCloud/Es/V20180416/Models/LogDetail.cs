@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogDetail : AbstractModel
+    public class LogDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志异常名
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 日志异常处理建议
         /// </summary>
-        [JsonProperty("Advise")]
+        [Newtonsoft.Json.JsonProperty("Advise")]
         public string Advise{ get; set; }
 
         /// <summary>
         /// 日志异常名出现次数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

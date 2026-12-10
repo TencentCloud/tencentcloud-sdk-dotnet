@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDashboardResponse : AbstractModel
+    public class DescribeDashboardResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有域解析总数
         /// </summary>
-        [JsonProperty("ZoneTotal")]
+        [Newtonsoft.Json.JsonProperty("ZoneTotal")]
         public long? ZoneTotal{ get; set; }
 
         /// <summary>
         /// 私有域关联VPC数量
         /// </summary>
-        [JsonProperty("ZoneVpcCount")]
+        [Newtonsoft.Json.JsonProperty("ZoneVpcCount")]
         public long? ZoneVpcCount{ get; set; }
 
         /// <summary>
         /// 历史请求量总数
         /// </summary>
-        [JsonProperty("RequestTotalCount")]
+        [Newtonsoft.Json.JsonProperty("RequestTotalCount")]
         public long? RequestTotalCount{ get; set; }
 
         /// <summary>
         /// 流量包用量
         /// </summary>
-        [JsonProperty("FlowUsage")]
+        [Newtonsoft.Json.JsonProperty("FlowUsage")]
         public FlowUsage[] FlowUsage{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

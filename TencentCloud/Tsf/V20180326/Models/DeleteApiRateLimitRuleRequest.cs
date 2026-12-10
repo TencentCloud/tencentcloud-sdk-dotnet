@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteApiRateLimitRuleRequest : AbstractModel
+    public class DeleteApiRateLimitRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 限流规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
 

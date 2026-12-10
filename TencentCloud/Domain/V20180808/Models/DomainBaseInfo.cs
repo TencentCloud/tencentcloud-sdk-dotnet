@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainBaseInfo : AbstractModel
+    public class DomainBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名资源ID。
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// 域名名称。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
@@ -44,13 +42,13 @@ namespace TencentCloud.Domain.V20180808.Models
         /// Reject：实名审核失败
         /// NoAudit: 无需实名认证
         /// </summary>
-        [JsonProperty("RealNameAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("RealNameAuditStatus")]
         public string RealNameAuditStatus{ get; set; }
 
         /// <summary>
         /// 域名实名认证不通过原因。<具体内容以实名审核机构返回为准>
         /// </summary>
-        [JsonProperty("RealNameAuditUnpassReason")]
+        [Newtonsoft.Json.JsonProperty("RealNameAuditUnpassReason")]
         public string RealNameAuditUnpassReason{ get; set; }
 
         /// <summary>
@@ -61,28 +59,28 @@ namespace TencentCloud.Domain.V20180808.Models
         /// Approved：域名命名审核通过
         /// Rejected：域名命名审核拒绝
         /// </summary>
-        [JsonProperty("DomainNameAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("DomainNameAuditStatus")]
         public string DomainNameAuditStatus{ get; set; }
 
         /// <summary>
         /// 域名命名审核不通过原因。<具体内容以实名审核机构返回为准>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DomainNameAuditUnpassReason")]
+        [Newtonsoft.Json.JsonProperty("DomainNameAuditUnpassReason")]
         public string DomainNameAuditUnpassReason{ get; set; }
 
         /// <summary>
         /// 注册时间。
         /// 格式:YYYY-MM-DD
         /// </summary>
-        [JsonProperty("CreationDate")]
+        [Newtonsoft.Json.JsonProperty("CreationDate")]
         public string CreationDate{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// 格式:YYYY-MM-DD
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// serverRenewProhibited: 注册局禁止续费
         /// clientRenewProhibited: 注册商禁止续费
         /// </summary>
-        [JsonProperty("DomainStatus")]
+        [Newtonsoft.Json.JsonProperty("DomainStatus")]
         public string[] DomainStatus{ get; set; }
 
         /// <summary>
@@ -121,7 +119,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// TransferTransing：转入中
         /// TransferFailed：转入失败
         /// </summary>
-        [JsonProperty("BuyStatus")]
+        [Newtonsoft.Json.JsonProperty("BuyStatus")]
         public string BuyStatus{ get; set; }
 
         /// <summary>
@@ -131,27 +129,27 @@ namespace TencentCloud.Domain.V20180808.Models
         /// yunxun: Guangzhou Yunxun Information Technology Co., Ltd.（广州云讯信息科技有限公司）
         /// xinnet: Xin Net Technology Corporation（北京新网数码信息技术有限公司）
         /// </summary>
-        [JsonProperty("RegistrarType")]
+        [Newtonsoft.Json.JsonProperty("RegistrarType")]
         public string RegistrarType{ get; set; }
 
         /// <summary>
         /// 域名绑定的ns
         /// </summary>
-        [JsonProperty("NameServer")]
+        [Newtonsoft.Json.JsonProperty("NameServer")]
         public string[] NameServer{ get; set; }
 
         /// <summary>
         /// true：开启锁定
         /// false：关闭锁定
         /// </summary>
-        [JsonProperty("LockTransfer")]
+        [Newtonsoft.Json.JsonProperty("LockTransfer")]
         public bool? LockTransfer{ get; set; }
 
         /// <summary>
         /// 锁定结束时间
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("LockEndTime")]
+        [Newtonsoft.Json.JsonProperty("LockEndTime")]
         public string LockEndTime{ get; set; }
 
 

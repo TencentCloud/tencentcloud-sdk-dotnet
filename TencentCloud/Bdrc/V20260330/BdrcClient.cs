@@ -18,25 +18,22 @@
 namespace TencentCloud.Bdrc.V20260330
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Bdrc.V20260330.Models;
 
-   public class BdrcClient : AbstractClient{
+   public class BdrcClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "bdrc.tencentcloudapi.com";
        private const string version = "2026-03-30";
-       private const string sdkVersion = "SDK_NET_3.0.1550";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public BdrcClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public BdrcClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Bdrc.V20260330
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public BdrcClient(Credential credential, string region, ClientProfile profile)
+        public BdrcClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;

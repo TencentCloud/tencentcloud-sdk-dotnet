@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateScriptRequest : AbstractModel
+    public class CreateScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 脚本名称，最大不能超过255个字符。
         /// </summary>
-        [JsonProperty("ScriptName")]
+        [Newtonsoft.Json.JsonProperty("ScriptName")]
         public string ScriptName{ get; set; }
 
         /// <summary>
         /// base64编码后的sql语句
         /// </summary>
-        [JsonProperty("SQLStatement")]
+        [Newtonsoft.Json.JsonProperty("SQLStatement")]
         public string SQLStatement{ get; set; }
 
         /// <summary>
         /// 脚本描述， 不能超过50个字符
         /// </summary>
-        [JsonProperty("ScriptDesc")]
+        [Newtonsoft.Json.JsonProperty("ScriptDesc")]
         public string ScriptDesc{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
 

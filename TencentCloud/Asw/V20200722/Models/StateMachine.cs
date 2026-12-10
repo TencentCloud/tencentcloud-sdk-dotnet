@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Asw.V20200722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StateMachine : AbstractModel
+    public class StateMachine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态机资源
         /// </summary>
-        [JsonProperty("FlowServiceResource")]
+        [Newtonsoft.Json.JsonProperty("FlowServiceResource")]
         public string FlowServiceResource{ get; set; }
 
         /// <summary>
         /// 状态机类型。EXPRESS，STANDARD
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 状态机名称
         /// </summary>
-        [JsonProperty("FlowServiceName")]
+        [Newtonsoft.Json.JsonProperty("FlowServiceName")]
         public string FlowServiceName{ get; set; }
 
         /// <summary>
         /// 状态机中文名
         /// </summary>
-        [JsonProperty("FlowServiceChineseName")]
+        [Newtonsoft.Json.JsonProperty("FlowServiceChineseName")]
         public string FlowServiceChineseName{ get; set; }
 
         /// <summary>
         /// 创建时间。timestamp
         /// </summary>
-        [JsonProperty("CreateDate")]
+        [Newtonsoft.Json.JsonProperty("CreateDate")]
         public string CreateDate{ get; set; }
 
         /// <summary>
         /// 修改时间。timestamp
         /// </summary>
-        [JsonProperty("ModifyDate")]
+        [Newtonsoft.Json.JsonProperty("ModifyDate")]
         public string ModifyDate{ get; set; }
 
         /// <summary>
         /// 状态机状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 创建者的subAccountUin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 修改者的subAccountUin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Modifier")]
+        [Newtonsoft.Json.JsonProperty("Modifier")]
         public string Modifier{ get; set; }
 
         /// <summary>
         /// 状态机id
         /// </summary>
-        [JsonProperty("FlowServiceId")]
+        [Newtonsoft.Json.JsonProperty("FlowServiceId")]
         public string FlowServiceId{ get; set; }
 
         /// <summary>
         /// 模板id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

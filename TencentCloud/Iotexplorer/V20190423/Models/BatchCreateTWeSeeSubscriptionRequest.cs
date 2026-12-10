@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchCreateTWeSeeSubscriptionRequest : AbstractModel
+    public class BatchCreateTWeSeeSubscriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待开通的订阅列表
         /// </summary>
-        [JsonProperty("Entries")]
+        [Newtonsoft.Json.JsonProperty("Entries")]
         public SeeCreateSubscriptionEntry[] Entries{ get; set; }
 
 

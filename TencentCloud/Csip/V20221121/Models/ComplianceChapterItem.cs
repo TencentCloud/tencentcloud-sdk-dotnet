@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceChapterItem : AbstractModel
+    public class ComplianceChapterItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>菜单ID</p>
         /// </summary>
-        [JsonProperty("MenuID")]
+        [Newtonsoft.Json.JsonProperty("MenuID")]
         public string MenuID{ get; set; }
 
         /// <summary>
         /// <p>条款分类名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>条款对应章节</p>
         /// </summary>
-        [JsonProperty("Terms")]
+        [Newtonsoft.Json.JsonProperty("Terms")]
         public ComplianceTermItem[] Terms{ get; set; }
 
 

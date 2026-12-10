@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeQaPlugin : AbstractModel
+    public class KnowledgeQaPlugin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 插件ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// 插件名称
         /// </summary>
-        [JsonProperty("PluginName")]
+        [Newtonsoft.Json.JsonProperty("PluginName")]
         public string PluginName{ get; set; }
 
         /// <summary>
         /// 插件图标
         /// </summary>
-        [JsonProperty("PluginIcon")]
+        [Newtonsoft.Json.JsonProperty("PluginIcon")]
         public string PluginIcon{ get; set; }
 
         /// <summary>
         /// 工具ID
         /// </summary>
-        [JsonProperty("ToolId")]
+        [Newtonsoft.Json.JsonProperty("ToolId")]
         public string ToolId{ get; set; }
 
         /// <summary>
         /// 工具名称
         /// </summary>
-        [JsonProperty("ToolName")]
+        [Newtonsoft.Json.JsonProperty("ToolName")]
         public string ToolName{ get; set; }
 
         /// <summary>
         /// 工具描述
         /// </summary>
-        [JsonProperty("ToolDesc")]
+        [Newtonsoft.Json.JsonProperty("ToolDesc")]
         public string ToolDesc{ get; set; }
 
         /// <summary>
         /// 工具输入参数
         /// </summary>
-        [JsonProperty("Inputs")]
+        [Newtonsoft.Json.JsonProperty("Inputs")]
         public PluginToolReqParam[] Inputs{ get; set; }
 
         /// <summary>
         /// 插件是否和知识库绑定
         /// </summary>
-        [JsonProperty("IsBindingKnowledge")]
+        [Newtonsoft.Json.JsonProperty("IsBindingKnowledge")]
         public bool? IsBindingKnowledge{ get; set; }
 
 

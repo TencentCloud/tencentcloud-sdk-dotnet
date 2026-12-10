@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhysicalPosition : AbstractModel
+    public class PhysicalPosition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PosId")]
+        [Newtonsoft.Json.JsonProperty("PosId")]
         public string PosId{ get; set; }
 
         /// <summary>
         /// 机架
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RackId")]
+        [Newtonsoft.Json.JsonProperty("RackId")]
         public string RackId{ get; set; }
 
         /// <summary>
         /// 交换机
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SwitchId")]
+        [Newtonsoft.Json.JsonProperty("SwitchId")]
         public string SwitchId{ get; set; }
 
 

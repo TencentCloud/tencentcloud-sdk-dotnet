@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparseBackupConfig : AbstractModel
+    public class SparseBackupConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 稀疏备份开关：ON/OFF
         /// </summary>
-        [JsonProperty("SparseBackupSwitch")]
+        [Newtonsoft.Json.JsonProperty("SparseBackupSwitch")]
         public string SparseBackupSwitch{ get; set; }
 
         /// <summary>
         /// 稀疏备份策略列表（1-3条）
         /// </summary>
-        [JsonProperty("SparseBackupConfigInfos")]
+        [Newtonsoft.Json.JsonProperty("SparseBackupConfigInfos")]
         public SparseBackupConfigInfo[] SparseBackupConfigInfos{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTasksRequest : AbstractModel
+    public class DescribeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 根据filter做过滤，支持ClusterId（取值示例：cls-xxxx）、TaskType（任务类型，取值示例：add_cluster_cidr、node_upgrade、node_upgrade_ctl等）其中任务类型必传
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter[] Filter{ get; set; }
 
         /// <summary>
         /// 表示最新的任务条目，此值为true的话，输出任务列表中只会有最新的一条
         /// </summary>
-        [JsonProperty("Latest")]
+        [Newtonsoft.Json.JsonProperty("Latest")]
         public bool? Latest{ get; set; }
 
 

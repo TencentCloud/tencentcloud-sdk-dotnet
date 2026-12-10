@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSparkAppTaskRequest : AbstractModel
+    public class CreateSparkAppTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>spark作业名</p>
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// <p>spark作业程序入参，以空格分隔；一般用于周期性调用使用</p>
         /// </summary>
-        [JsonProperty("CmdArgs")]
+        [Newtonsoft.Json.JsonProperty("CmdArgs")]
         public string CmdArgs{ get; set; }
 
         /// <summary>
         /// <p>任务来源信息</p>
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public KVPair[] SourceInfo{ get; set; }
 
 

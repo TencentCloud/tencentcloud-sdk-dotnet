@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateL7Listener : AbstractModel
+    public class CreateL7Listener : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 七层监听器端口，可选值1~65535。
         /// </summary>
-        [JsonProperty("LoadBalancerPort")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerPort")]
         public long? LoadBalancerPort{ get; set; }
 
         /// <summary>
         /// 七层监听器协议类型，可选值：http,https。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 七层监听器名称。
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// 认证方式：0（不认证，用于http），1（单向认证，用于https），2（双向认证，用于https）。当创建的是https类型的监听器时，此值必选。
         /// </summary>
-        [JsonProperty("SslMode")]
+        [Newtonsoft.Json.JsonProperty("SslMode")]
         public long? SslMode{ get; set; }
 
         /// <summary>
         /// 服务端证书ID。当创建的是https类型的监听器时，此值必选。
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// 服务端证书名称。
         /// </summary>
-        [JsonProperty("CertName")]
+        [Newtonsoft.Json.JsonProperty("CertName")]
         public string CertName{ get; set; }
 
         /// <summary>
         /// 服务端证书内容。
         /// </summary>
-        [JsonProperty("CertContent")]
+        [Newtonsoft.Json.JsonProperty("CertContent")]
         public string CertContent{ get; set; }
 
         /// <summary>
         /// 服务端证书密钥。
         /// </summary>
-        [JsonProperty("CertKey")]
+        [Newtonsoft.Json.JsonProperty("CertKey")]
         public string CertKey{ get; set; }
 
         /// <summary>
         /// 客户端证书ID。
         /// </summary>
-        [JsonProperty("CertCaId")]
+        [Newtonsoft.Json.JsonProperty("CertCaId")]
         public string CertCaId{ get; set; }
 
         /// <summary>
         /// 客户端证书名称。
         /// </summary>
-        [JsonProperty("CertCaName")]
+        [Newtonsoft.Json.JsonProperty("CertCaName")]
         public string CertCaName{ get; set; }
 
         /// <summary>
         /// 客户端证书内容。
         /// </summary>
-        [JsonProperty("CertCaContent")]
+        [Newtonsoft.Json.JsonProperty("CertCaContent")]
         public string CertCaContent{ get; set; }
 
         /// <summary>
         /// 用于计费模式为固定带宽计费，指定监听器最大带宽值，可选值：0-1000，单位：Mbps。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// 转发协议。当Protocol为https时并且SslMode为1或2时，有意义。可选的值为0：https，1：spdy，2：http2，3：spdy+http2。
         /// </summary>
-        [JsonProperty("ForwardProtocol")]
+        [Newtonsoft.Json.JsonProperty("ForwardProtocol")]
         public long? ForwardProtocol{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLinksRequest : AbstractModel
+    public class DescribeLinksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云兔卡ID
         /// </summary>
-        [JsonProperty("LinkID")]
+        [Newtonsoft.Json.JsonProperty("LinkID")]
         public long? LinkID{ get; set; }
 
         /// <summary>
         /// 运营商ICCID
         /// </summary>
-        [JsonProperty("ICCID")]
+        [Newtonsoft.Json.JsonProperty("ICCID")]
         public string ICCID{ get; set; }
 
         /// <summary>
         /// 设备码
         /// </summary>
-        [JsonProperty("IMEI")]
+        [Newtonsoft.Json.JsonProperty("IMEI")]
         public string IMEI{ get; set; }
 
         /// <summary>
         /// 卡片状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 运营商 1移动 2联通 3电信
         /// </summary>
-        [JsonProperty("TeleOperator")]
+        [Newtonsoft.Json.JsonProperty("TeleOperator")]
         public ulong? TeleOperator{ get; set; }
 
         /// <summary>
         /// 标签ID
         /// </summary>
-        [JsonProperty("TagID")]
+        [Newtonsoft.Json.JsonProperty("TagID")]
         public ulong? TagID{ get; set; }
 
         /// <summary>
         /// 策略ID
         /// </summary>
-        [JsonProperty("TacticID")]
+        [Newtonsoft.Json.JsonProperty("TacticID")]
         public ulong? TacticID{ get; set; }
 
         /// <summary>
         /// 设备在线状态 0 未激活 1 在线 2 离线
         /// </summary>
-        [JsonProperty("LinkedState")]
+        [Newtonsoft.Json.JsonProperty("LinkedState")]
         public long? LinkedState{ get; set; }
 
         /// <summary>
         /// 标签ID 集合
         /// </summary>
-        [JsonProperty("TagIDs")]
+        [Newtonsoft.Json.JsonProperty("TagIDs")]
         public long?[] TagIDs{ get; set; }
 
         /// <summary>
         /// 翻页大小, 默认翻页大小为10，最大数量为500
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 翻页起始
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

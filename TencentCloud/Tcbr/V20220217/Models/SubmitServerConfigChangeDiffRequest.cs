@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitServerConfigChangeDiffRequest : AbstractModel
+    public class SubmitServerConfigChangeDiffRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境Id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 服务名
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
         /// 配置信息 deprecated
         /// </summary>
-        [JsonProperty("Conf")]
+        [Newtonsoft.Json.JsonProperty("Conf")]
         public ServerBaseConfigDiff Conf{ get; set; }
 
         /// <summary>
         /// 配置信息
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public DiffConfigItem[] Items{ get; set; }
 
 

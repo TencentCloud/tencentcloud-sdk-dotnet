@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Thpc.V20211109.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterRequest : AbstractModel
+    public class CreateClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群中实例所在的位置。
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// 指定管理节点。
         /// </summary>
-        [JsonProperty("ManagerNode")]
+        [Newtonsoft.Json.JsonProperty("ManagerNode")]
         public ManagerNode ManagerNode{ get; set; }
 
         /// <summary>
         /// 指定管理节点的数量。默认取值：1。取值范围：1～2。
         /// </summary>
-        [JsonProperty("ManagerNodeCount")]
+        [Newtonsoft.Json.JsonProperty("ManagerNodeCount")]
         public long? ManagerNodeCount{ get; set; }
 
         /// <summary>
         /// 指定计算节点。
         /// </summary>
-        [JsonProperty("ComputeNode")]
+        [Newtonsoft.Json.JsonProperty("ComputeNode")]
         public ComputeNode ComputeNode{ get; set; }
 
         /// <summary>
         /// 指定计算节点的数量。默认取值：0。
         /// </summary>
-        [JsonProperty("ComputeNodeCount")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeCount")]
         public long? ComputeNodeCount{ get; set; }
 
         /// <summary>
         /// 调度器类型。<br><li>SLURM：SLURM调度器。</li>
         /// </summary>
-        [JsonProperty("SchedulerType")]
+        [Newtonsoft.Json.JsonProperty("SchedulerType")]
         public string SchedulerType{ get; set; }
 
         /// <summary>
         /// 指定有效的[镜像](https://cloud.tencent.com/document/product/213/4940)ID，格式形如`img-xxx`。目前仅支持公有镜像。
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 私有网络相关信息配置。
         /// </summary>
-        [JsonProperty("VirtualPrivateCloud")]
+        [Newtonsoft.Json.JsonProperty("VirtualPrivateCloud")]
         public VirtualPrivateCloud VirtualPrivateCloud{ get; set; }
 
         /// <summary>
         /// 集群登录设置。
         /// </summary>
-        [JsonProperty("LoginSettings")]
+        [Newtonsoft.Json.JsonProperty("LoginSettings")]
         public LoginSettings LoginSettings{ get; set; }
 
         /// <summary>
         /// 集群中实例所属安全组。该参数可以通过调用 [DescribeSecurityGroups](https://cloud.tencent.com/document/api/215/15808) 的返回值中的sgId字段来获取。若不指定该参数，则绑定默认安全组。
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 用于保证请求幂等性的字符串。该字符串由客户生成，需保证不同请求之间唯一，最大值不超过64个ASCII字符。若不指定该参数，则无法保证请求的幂等性。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
@@ -97,45 +95,45 @@ namespace TencentCloud.Thpc.V20211109.Models
         /// 如果检查通过，则返回RequestId.
         /// false（默认）：发送正常请求，通过检查后直接创建实例
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// 域名字服务类型。默认值：NIS<li>NIS：NIS域名字服务。</li>
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public string AccountType{ get; set; }
 
         /// <summary>
         /// 集群显示名称。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群存储选项
         /// </summary>
-        [JsonProperty("StorageOption")]
+        [Newtonsoft.Json.JsonProperty("StorageOption")]
         public StorageOption StorageOption{ get; set; }
 
         /// <summary>
         /// 已废弃。
         /// 指定登录节点。
         /// </summary>
-        [JsonProperty("LoginNode")]
+        [Newtonsoft.Json.JsonProperty("LoginNode")]
         public LoginNode[] LoginNode{ get; set; }
 
         /// <summary>
         /// 已废弃。
         /// 指定登录节点的数量。默认取值：0。取值范围：0～10。
         /// </summary>
-        [JsonProperty("LoginNodeCount")]
+        [Newtonsoft.Json.JsonProperty("LoginNodeCount")]
         public long? LoginNodeCount{ get; set; }
 
         /// <summary>
         /// 创建集群时同时绑定的标签对说明。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

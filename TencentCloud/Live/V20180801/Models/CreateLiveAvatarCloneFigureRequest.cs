@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveAvatarCloneFigureRequest : AbstractModel
+    public class CreateLiveAvatarCloneFigureRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>形象克隆场景类型</p><p>枚举值：</p><ul><li>PHOTO： 图生数字人</li><li>GREEN_SCREEN： 绿幕数字人</li><li>REAL_SHOT： 实景数字人</li></ul>
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
         /// <p>克隆的形象的名字</p>
         /// </summary>
-        [JsonProperty("FigureName")]
+        [Newtonsoft.Json.JsonProperty("FigureName")]
         public string FigureName{ get; set; }
 
         /// <summary>
         /// <p>克隆的形象的url</p>
         /// </summary>
-        [JsonProperty("MaterialUrl")]
+        [Newtonsoft.Json.JsonProperty("MaterialUrl")]
         public string MaterialUrl{ get; set; }
 
         /// <summary>
         /// <p>克隆的形象的性别</p><p>枚举值：</p><ul><li>MALE： 男</li><li>FEMALE： 女</li><li>UNKNOWN： 不知道</li></ul>
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// <p>授权pdf</p>
         /// </summary>
-        [JsonProperty("IdentityWrittenUrl")]
+        [Newtonsoft.Json.JsonProperty("IdentityWrittenUrl")]
         public string IdentityWrittenUrl{ get; set; }
 
         /// <summary>
         /// <p>授权视频</p>
         /// </summary>
-        [JsonProperty("IdentityVideoUrl")]
+        [Newtonsoft.Json.JsonProperty("IdentityVideoUrl")]
         public string IdentityVideoUrl{ get; set; }
 
         /// <summary>
         /// <p>图生视频时，动作训练幅度大小</p><p>枚举值：</p><ul><li>0： 只有头部轻微动</li><li>1： 头部跟身体均动</li></ul>
         /// </summary>
-        [JsonProperty("PhotoVersion")]
+        [Newtonsoft.Json.JsonProperty("PhotoVersion")]
         public ulong? PhotoVersion{ get; set; }
 
 

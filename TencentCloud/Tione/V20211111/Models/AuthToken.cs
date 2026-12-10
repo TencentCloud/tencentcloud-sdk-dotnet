@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthToken : AbstractModel
+    public class AuthToken : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AuthToken 基础信息
         /// </summary>
-        [JsonProperty("Base")]
+        [Newtonsoft.Json.JsonProperty("Base")]
         public AuthTokenBase Base{ get; set; }
 
         /// <summary>
         /// AuthToken 限流数组
         /// </summary>
-        [JsonProperty("Limits")]
+        [Newtonsoft.Json.JsonProperty("Limits")]
         public AuthTokenLimit[] Limits{ get; set; }
 
 

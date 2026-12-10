@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoutePolicyRequest : AbstractModel
+    public class ModifyRoutePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由表ID
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// 修改的路由
         /// </summary>
-        [JsonProperty("RoutePolicy")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicy")]
         public RoutePolicy RoutePolicy{ get; set; }
 
 

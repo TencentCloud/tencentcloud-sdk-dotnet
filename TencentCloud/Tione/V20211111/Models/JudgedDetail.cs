@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JudgedDetail : AbstractModel
+    public class JudgedDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Tione.V20211111.Models
         /// }
         /// ```
         /// </summary>
-        [JsonProperty("Request")]
+        [Newtonsoft.Json.JsonProperty("Request")]
         public string Request{ get; set; }
 
         /// <summary>
         /// 裁判模型打分详情
         /// </summary>
-        [JsonProperty("PipelineDetailedResults")]
+        [Newtonsoft.Json.JsonProperty("PipelineDetailedResults")]
         public PipelineDetailedResults PipelineDetailedResults{ get; set; }
 
         /// <summary>
         /// 待评测模型的回答，JSON字符串列表
         /// </summary>
-        [JsonProperty("Responses")]
+        [Newtonsoft.Json.JsonProperty("Responses")]
         public string[] Responses{ get; set; }
 
 

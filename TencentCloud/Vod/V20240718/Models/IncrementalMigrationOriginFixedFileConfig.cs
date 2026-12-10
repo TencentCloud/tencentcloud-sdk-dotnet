@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationOriginFixedFileConfig : AbstractModel
+    public class IncrementalMigrationOriginFixedFileConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 固定文件路径；如填充 `example/test.png`，则回源地址为： `http(s)://<回源域名>/example/test.png`。
         /// </summary>
-        [JsonProperty("FixedFilePath")]
+        [Newtonsoft.Json.JsonProperty("FixedFilePath")]
         public string FixedFilePath{ get; set; }
 
 

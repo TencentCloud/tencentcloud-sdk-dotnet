@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JavaMemShellDetail : AbstractModel
+    public class JavaMemShellDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 容器名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例状态：RUNNING,STOPPED,SHUTDOWN...
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// 内网IP
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 公共ip
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 内存马类型  0:Filter型 1:Listener型 2:Servlet型 3:Interceptors型 4:Agent型 5:其他
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 说明
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 首次发现时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 最近检测时间
         /// </summary>
-        [JsonProperty("RecentFoundTime")]
+        [Newtonsoft.Json.JsonProperty("RecentFoundTime")]
         public string RecentFoundTime{ get; set; }
 
         /// <summary>
         /// 处理状态  0 -- 待处理 1 -- 已加白 2 -- 已删除 3 - 已忽略  4 - 已手动处理
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// java加载器类名
         /// </summary>
-        [JsonProperty("ClassLoaderName")]
+        [Newtonsoft.Json.JsonProperty("ClassLoaderName")]
         public string ClassLoaderName{ get; set; }
 
         /// <summary>
         /// 父类名
         /// </summary>
-        [JsonProperty("SuperClassName")]
+        [Newtonsoft.Json.JsonProperty("SuperClassName")]
         public string SuperClassName{ get; set; }
 
         /// <summary>
         /// 类文件MD5
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
         /// <summary>
         /// 继承的接口
         /// </summary>
-        [JsonProperty("Interfaces")]
+        [Newtonsoft.Json.JsonProperty("Interfaces")]
         public string Interfaces{ get; set; }
 
         /// <summary>
         /// 注释
         /// </summary>
-        [JsonProperty("Annotations")]
+        [Newtonsoft.Json.JsonProperty("Annotations")]
         public string Annotations{ get; set; }
 
         /// <summary>
         /// 进程pid
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public ulong? Pid{ get; set; }
 
         /// <summary>
         /// java进程路径
         /// </summary>
-        [JsonProperty("Exe")]
+        [Newtonsoft.Json.JsonProperty("Exe")]
         public string Exe{ get; set; }
 
         /// <summary>
         /// java进程命令行参数
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string Args{ get; set; }
 
         /// <summary>
         /// 类名
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
         /// <summary>
         /// java内存马二进制代码(base64)
         /// </summary>
-        [JsonProperty("ClassContent")]
+        [Newtonsoft.Json.JsonProperty("ClassContent")]
         public string ClassContent{ get; set; }
 
         /// <summary>
         /// java内存马反编译代码
         /// </summary>
-        [JsonProperty("ClassContentPretty")]
+        [Newtonsoft.Json.JsonProperty("ClassContentPretty")]
         public string ClassContentPretty{ get; set; }
 
         /// <summary>
         /// 事件描述
         /// </summary>
-        [JsonProperty("EventDescription")]
+        [Newtonsoft.Json.JsonProperty("EventDescription")]
         public string EventDescription{ get; set; }
 
         /// <summary>
         /// 安全建议
         /// </summary>
-        [JsonProperty("SecurityAdvice")]
+        [Newtonsoft.Json.JsonProperty("SecurityAdvice")]
         public string SecurityAdvice{ get; set; }
 
         /// <summary>
         ///  主机额外信息
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// agent状态：OFFLINE,ONLINE
         /// </summary>
-        [JsonProperty("MachineState")]
+        [Newtonsoft.Json.JsonProperty("MachineState")]
         public string MachineState{ get; set; }
 
 

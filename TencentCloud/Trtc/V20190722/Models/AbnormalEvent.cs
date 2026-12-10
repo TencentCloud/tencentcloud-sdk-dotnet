@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalEvent : AbstractModel
+    public class AbnormalEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异常事件ID，具体值查看附录：异常体验ID映射表：https://cloud.tencent.com/document/product/647/44916
         /// </summary>
-        [JsonProperty("AbnormalEventId")]
+        [Newtonsoft.Json.JsonProperty("AbnormalEventId")]
         public ulong? AbnormalEventId{ get; set; }
 
         /// <summary>
         /// 远端用户ID,""：表示异常事件不是由远端用户产生
         /// </summary>
-        [JsonProperty("PeerId")]
+        [Newtonsoft.Json.JsonProperty("PeerId")]
         public string PeerId{ get; set; }
 
 

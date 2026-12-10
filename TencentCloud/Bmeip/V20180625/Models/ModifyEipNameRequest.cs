@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEipNameRequest : AbstractModel
+    public class ModifyEipNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Eip实例ID，可通过/v2/DescribeEip 接口返回字段中的 eipId获取
         /// </summary>
-        [JsonProperty("EipId")]
+        [Newtonsoft.Json.JsonProperty("EipId")]
         public string EipId{ get; set; }
 
         /// <summary>
         /// EIP 实例别名
         /// </summary>
-        [JsonProperty("EipName")]
+        [Newtonsoft.Json.JsonProperty("EipName")]
         public string EipName{ get; set; }
 
 

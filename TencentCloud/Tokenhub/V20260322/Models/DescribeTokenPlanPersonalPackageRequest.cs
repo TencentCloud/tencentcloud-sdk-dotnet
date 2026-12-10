@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTokenPlanPersonalPackageRequest : AbstractModel
+    public class DescribeTokenPlanPersonalPackageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品类型。取值：personal（个人版）、personal-hunyuan（个人版混元）。</p>
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
 

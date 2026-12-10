@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunVersionPod : AbstractModel
+    public class RunVersionPod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// shell地址
         /// </summary>
-        [JsonProperty("Webshell")]
+        [Newtonsoft.Json.JsonProperty("Webshell")]
         public string Webshell{ get; set; }
 
         /// <summary>
         /// pod的id
         /// </summary>
-        [JsonProperty("PodId")]
+        [Newtonsoft.Json.JsonProperty("PodId")]
         public string PodId{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 实例的ip
         /// </summary>
-        [JsonProperty("PodIp")]
+        [Newtonsoft.Json.JsonProperty("PodIp")]
         public string PodIp{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 部署版本
         /// </summary>
-        [JsonProperty("DeployVersion")]
+        [Newtonsoft.Json.JsonProperty("DeployVersion")]
         public string DeployVersion{ get; set; }
 
         /// <summary>
         /// 重启次数
         /// </summary>
-        [JsonProperty("RestartCount")]
+        [Newtonsoft.Json.JsonProperty("RestartCount")]
         public long? RestartCount{ get; set; }
 
         /// <summary>
         /// pod是否就绪
         /// </summary>
-        [JsonProperty("Ready")]
+        [Newtonsoft.Json.JsonProperty("Ready")]
         public bool? Ready{ get; set; }
 
         /// <summary>
         /// 容器状态
         /// </summary>
-        [JsonProperty("ContainerState")]
+        [Newtonsoft.Json.JsonProperty("ContainerState")]
         public string ContainerState{ get; set; }
 
         /// <summary>
         /// 实例所在节点信息
         /// </summary>
-        [JsonProperty("NodeInfo")]
+        [Newtonsoft.Json.JsonProperty("NodeInfo")]
         public NodeInfo NodeInfo{ get; set; }
 
         /// <summary>
         /// 启动时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 是否健康
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Unhealthy")]
+        [Newtonsoft.Json.JsonProperty("Unhealthy")]
         public bool? Unhealthy{ get; set; }
 
         /// <summary>
         /// 不健康时的提示信息
         /// </summary>
-        [JsonProperty("UnhealthyWarningMsg")]
+        [Newtonsoft.Json.JsonProperty("UnhealthyWarningMsg")]
         public string UnhealthyWarningMsg{ get; set; }
 
         /// <summary>
         /// 版本ID
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
 

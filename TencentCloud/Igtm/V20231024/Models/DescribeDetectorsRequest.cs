@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDetectorsRequest : AbstractModel
+    public class DescribeDetectorsRequest : TencentCloud.Common.AbstractModel
     {
         
 

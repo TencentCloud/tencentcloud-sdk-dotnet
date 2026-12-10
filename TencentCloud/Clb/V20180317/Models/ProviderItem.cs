@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProviderItem : AbstractModel
+    public class ProviderItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Provider 标识（如 openai）</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>显示名称（如 OpenAI）</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>模型协议列表</p>
         /// </summary>
-        [JsonProperty("Protocols")]
+        [Newtonsoft.Json.JsonProperty("Protocols")]
         public string[] Protocols{ get; set; }
 
         /// <summary>
         /// <p>英文显示名称</p>
         /// </summary>
-        [JsonProperty("EnglishDisplayName")]
+        [Newtonsoft.Json.JsonProperty("EnglishDisplayName")]
         public string EnglishDisplayName{ get; set; }
 
 

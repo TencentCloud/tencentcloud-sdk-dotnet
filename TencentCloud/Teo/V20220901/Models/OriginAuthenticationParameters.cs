@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginAuthenticationParameters : AbstractModel
+    public class OriginAuthenticationParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回源鉴权请求属性。
         /// </summary>
-        [JsonProperty("RequestProperties")]
+        [Newtonsoft.Json.JsonProperty("RequestProperties")]
         public OriginAuthenticationRequestProperties[] RequestProperties{ get; set; }
 
 

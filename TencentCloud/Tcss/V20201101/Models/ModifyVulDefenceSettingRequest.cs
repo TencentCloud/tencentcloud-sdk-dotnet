@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVulDefenceSettingRequest : AbstractModel
+    public class ModifyVulDefenceSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启:0: 关闭 1:开启
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public long? IsEnabled{ get; set; }
 
         /// <summary>
         /// 漏洞防御主机范围:0：自选 1: 全部主机
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// 自选漏洞防御主机
         /// </summary>
-        [JsonProperty("HostIDs")]
+        [Newtonsoft.Json.JsonProperty("HostIDs")]
         public string[] HostIDs{ get; set; }
 
         /// <summary>
         /// 漏洞防御超级节点范围:0：自选 1: 全部
         /// </summary>
-        [JsonProperty("SuperScope")]
+        [Newtonsoft.Json.JsonProperty("SuperScope")]
         public long? SuperScope{ get; set; }
 
         /// <summary>
         /// 超级节点Id列表
         /// </summary>
-        [JsonProperty("NodeIds")]
+        [Newtonsoft.Json.JsonProperty("NodeIds")]
         public string[] NodeIds{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleTargets : AbstractModel
+    public class RuleTargets : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发规则的 ID
         /// </summary>
-        [JsonProperty("LocationId")]
+        [Newtonsoft.Json.JsonProperty("LocationId")]
         public string LocationId{ get; set; }
 
         /// <summary>
         /// 转发规则的域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 转发规则的路径。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 后端服务的信息
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public Backend[] Targets{ get; set; }
 
         /// <summary>
         /// 后端云函数的信息
         /// </summary>
-        [JsonProperty("FunctionTargets")]
+        [Newtonsoft.Json.JsonProperty("FunctionTargets")]
         public FunctionTarget[] FunctionTargets{ get; set; }
 
 

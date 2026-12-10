@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChangePwdTaskDetail : AbstractModel
+    public class ChangePwdTaskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产信息
         /// </summary>
-        [JsonProperty("Device")]
+        [Newtonsoft.Json.JsonProperty("Device")]
         public Device Device{ get; set; }
 
         /// <summary>
         /// 资产账号
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// 上次改密结果。0-未改密  1-改密成功 2-改密失败,3-改密中，4-改密超时
         /// </summary>
-        [JsonProperty("LastChangeStatus")]
+        [Newtonsoft.Json.JsonProperty("LastChangeStatus")]
         public ulong? LastChangeStatus{ get; set; }
 
         /// <summary>
         /// 改密任务状态，0-待执行，1-执行完成，2-执行失败，3-执行中，4-执行超时
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public ulong? TaskStatus{ get; set; }
 
 

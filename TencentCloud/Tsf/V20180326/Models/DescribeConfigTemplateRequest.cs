@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConfigTemplateRequest : AbstractModel
+    public class DescribeConfigTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置模板ID。该参数可以通过调用 [DescribeConfigTemplate](https://cloud.tencent.com/document/product/649/85856) 的返回值中的 ConfigTemplateId 字段来获取或通过登录[控制台](https://console.cloud.tencent.com/tse/tsf-consul?subTab=template)查看；也可以调用[CreateConfigTemplate](https://cloud.tencent.com/document/product/649/85861)创建新的配置模板。
         /// </summary>
-        [JsonProperty("ConfigTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ConfigTemplateId")]
         public string ConfigTemplateId{ get; set; }
 
 

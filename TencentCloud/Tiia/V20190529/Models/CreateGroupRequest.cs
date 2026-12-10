@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGroupRequest : AbstractModel
+    public class CreateGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图库ID，不可重复，仅支持字母、数字和下划线。图库数量单个用户上限为30。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 图库名称描述。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 单个图片库容量最大可达亿级，达到容量限制后继续创建图片将会报错。
         /// 注意，包月计费下支持绑定的最小库容量为500万。
         /// </summary>
-        [JsonProperty("MaxCapacity")]
+        [Newtonsoft.Json.JsonProperty("MaxCapacity")]
         public ulong? MaxCapacity{ get; set; }
 
         /// <summary>
         /// 图库简介。
         /// </summary>
-        [JsonProperty("Brief")]
+        [Newtonsoft.Json.JsonProperty("Brief")]
         public string Brief{ get; set; }
 
         /// <summary>
         /// 访问限制默认为10qps，如需扩容请联系[在线客服](https://cloud.tencent.com/online-service)申请。
         /// </summary>
-        [JsonProperty("MaxQps")]
+        [Newtonsoft.Json.JsonProperty("MaxQps")]
         public ulong? MaxQps{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 6：图案花纹搜索1.0版。
         /// 1 - 3：通用图像搜索旧版，不推荐使用。
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public ulong? GroupType{ get; set; }
 
 

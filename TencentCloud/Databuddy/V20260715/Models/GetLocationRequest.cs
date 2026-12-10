@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetLocationRequest : AbstractModel
+    public class GetLocationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储位置名，必填
         /// </summary>
-        [JsonProperty("LocationName")]
+        [Newtonsoft.Json.JsonProperty("LocationName")]
         public string LocationName{ get; set; }
 
         /// <summary>
         /// 调用时所在workspace唯一id，必填
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
 

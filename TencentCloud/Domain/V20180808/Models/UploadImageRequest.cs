@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadImageRequest : AbstractModel
+    public class UploadImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资质照片，照片的base64编码。
         /// </summary>
-        [JsonProperty("ImageFile")]
+        [Newtonsoft.Json.JsonProperty("ImageFile")]
         public string ImageFile{ get; set; }
 
 

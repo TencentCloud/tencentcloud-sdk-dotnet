@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BudgetConfig : AbstractModel
+    public class BudgetConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>预算刷新周期。</p><p>枚举值：</p><ul><li>1d：按天刷新</li><li>7d：按周刷新</li><li>30d：按月刷新</li></ul><p>不传时默认30d。同一个Budget下每种刷新周期最多配置一次。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BudgetDuration")]
+        [Newtonsoft.Json.JsonProperty("BudgetDuration")]
         public string BudgetDuration{ get; set; }
 
         /// <summary>
         /// <p>下一次刷新的时间</p>
         /// </summary>
-        [JsonProperty("BudgetResetAt")]
+        [Newtonsoft.Json.JsonProperty("BudgetResetAt")]
         public string BudgetResetAt{ get; set; }
 
         /// <summary>
         /// <p>最大预算。</p><p>单位：credit。取值需大于0且不超过10000000000；不传时默认100000。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxBudget")]
+        [Newtonsoft.Json.JsonProperty("MaxBudget")]
         public float? MaxBudget{ get; set; }
 
 

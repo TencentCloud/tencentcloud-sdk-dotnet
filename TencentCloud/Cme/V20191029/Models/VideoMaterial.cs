@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoMaterial : AbstractModel
+    public class VideoMaterial : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 素材元信息。
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public MediaMetaData MetaData{ get; set; }
 
         /// <summary>
         /// 雪碧图信息。
         /// </summary>
-        [JsonProperty("ImageSpriteInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageSpriteInfo")]
         public MediaImageSpriteInfo ImageSpriteInfo{ get; set; }
 
         /// <summary>
         /// 素材媒体文件的播放 URL 地址。
         /// </summary>
-        [JsonProperty("MaterialUrl")]
+        [Newtonsoft.Json.JsonProperty("MaterialUrl")]
         public string MaterialUrl{ get; set; }
 
         /// <summary>
         /// 素材媒体文件的封面图片地址。
         /// </summary>
-        [JsonProperty("CoverUrl")]
+        [Newtonsoft.Json.JsonProperty("CoverUrl")]
         public string CoverUrl{ get; set; }
 
         /// <summary>
         /// 媒体文件分辨率。取值为：LD/SD/HD/FHD/2K/4K。
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// 素材状态。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaterialStatus")]
+        [Newtonsoft.Json.JsonProperty("MaterialStatus")]
         public MaterialStatus MaterialStatus{ get; set; }
 
         /// <summary>
         /// 素材媒体文件的原始 URL 地址。
         /// </summary>
-        [JsonProperty("OriginalUrl")]
+        [Newtonsoft.Json.JsonProperty("OriginalUrl")]
         public string OriginalUrl{ get; set; }
 
         /// <summary>
         /// 云点播媒资 FileId。
         /// </summary>
-        [JsonProperty("VodFileId")]
+        [Newtonsoft.Json.JsonProperty("VodFileId")]
         public string VodFileId{ get; set; }
 
 

@@ -17,123 +17,121 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogDiagnosisRules : AbstractModel
+    public class LogDiagnosisRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>errorCode</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public long? ErrorCode{ get; set; }
 
         /// <summary>
         /// <p>createTime</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>lastUpdate</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastUpdate")]
+        [Newtonsoft.Json.JsonProperty("LastUpdate")]
         public string LastUpdate{ get; set; }
 
         /// <summary>
         /// <p>owner</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// <p>异常概要</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorTitle")]
+        [Newtonsoft.Json.JsonProperty("ErrorTitle")]
         public string ErrorTitle{ get; set; }
 
         /// <summary>
         /// <p>异常关键字</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>异常原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorReason")]
+        [Newtonsoft.Json.JsonProperty("ErrorReason")]
         public string ErrorReason{ get; set; }
 
         /// <summary>
         /// <p>解决办法</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorSolution")]
+        [Newtonsoft.Json.JsonProperty("ErrorSolution")]
         public string ErrorSolution{ get; set; }
 
         /// <summary>
         /// <p>展示顺序</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorOrder")]
+        [Newtonsoft.Json.JsonProperty("ErrorOrder")]
         public string ErrorOrder{ get; set; }
 
         /// <summary>
         /// <p>例子</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorExample")]
+        [Newtonsoft.Json.JsonProperty("ErrorExample")]
         public string ErrorExample{ get; set; }
 
         /// <summary>
         /// <p>扩展说明</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtToolsUrl")]
+        [Newtonsoft.Json.JsonProperty("ExtToolsUrl")]
         public string ExtToolsUrl{ get; set; }
 
         /// <summary>
         /// <p>异常级别</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorLevel")]
+        [Newtonsoft.Json.JsonProperty("ErrorLevel")]
         public string ErrorLevel{ get; set; }
 
         /// <summary>
         /// <p>异常类型：用户/系统</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorTypeAggregation")]
+        [Newtonsoft.Json.JsonProperty("ErrorTypeAggregation")]
         public string ErrorTypeAggregation{ get; set; }
 
         /// <summary>
         /// <p>异常系统类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorSystem")]
+        [Newtonsoft.Json.JsonProperty("ErrorSystem")]
         public string ErrorSystem{ get; set; }
 
         /// <summary>
         /// <p>异常日志来源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorLogSystem")]
+        [Newtonsoft.Json.JsonProperty("ErrorLogSystem")]
         public string ErrorLogSystem{ get; set; }
 
 

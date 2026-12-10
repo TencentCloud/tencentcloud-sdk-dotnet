@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVulDefenceEventStatusRequest : AbstractModel
+    public class ModifyVulDefenceEventStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件IDs数组
         /// </summary>
-        [JsonProperty("EventIDs")]
+        [Newtonsoft.Json.JsonProperty("EventIDs")]
         public long?[] EventIDs{ get; set; }
 
         /// <summary>
         /// 操作状态：
         /// EVENT_DEALED：已处理，EVENT_IGNORE：忽略，EVENT_ISOLATE_CONTAINER：隔离容器，EVENT_DEL：删除
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

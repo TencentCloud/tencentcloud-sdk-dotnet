@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertificateOutput : AbstractModel
+    public class CertificateOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 认证类型，UNIDIRECTIONAL：单向认证，MUTUAL：双向认证
         /// </summary>
-        [JsonProperty("SSLMode")]
+        [Newtonsoft.Json.JsonProperty("SSLMode")]
         public string SSLMode{ get; set; }
 
         /// <summary>
         /// 是否开启客户端证书验证，只在双向认证时生效。
         /// </summary>
-        [JsonProperty("SSLVerifyClient")]
+        [Newtonsoft.Json.JsonProperty("SSLVerifyClient")]
         public string SSLVerifyClient{ get; set; }
 
         /// <summary>
         /// 服务端证书的ID。
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// 客户端证书的 ID。
         /// </summary>
-        [JsonProperty("CertCaId")]
+        [Newtonsoft.Json.JsonProperty("CertCaId")]
         public string CertCaId{ get; set; }
 
         /// <summary>
         /// 多本服务器证书场景扩展的服务器证书ID。
         /// </summary>
-        [JsonProperty("ExtCertIds")]
+        [Newtonsoft.Json.JsonProperty("ExtCertIds")]
         public string[] ExtCertIds{ get; set; }
 
 

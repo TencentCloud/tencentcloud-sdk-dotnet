@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudRunEnvRequest : AbstractModel
+    public class CreateCloudRunEnvRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Trial,Standard,Professional,Enterprise</p>
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// <p>环境别名，要以a-z开头，不能包含 a-z,0-9,- 以外的字符</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>用户享有的免费额度级别，目前只能为“basic”，不传该字段或该字段为空，标识不享受免费额度。</p>
         /// </summary>
-        [JsonProperty("FreeQuota")]
+        [Newtonsoft.Json.JsonProperty("FreeQuota")]
         public string FreeQuota{ get; set; }
 
         /// <summary>
         /// <p>订单标记。建议使用方统一转大小写之后再判断。QuickStart：快速启动来源Activity：活动来源</p>
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public string Flag{ get; set; }
 
         /// <summary>
         /// <p>私有网络Id</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网列表</p>
         /// </summary>
-        [JsonProperty("SubNetIds")]
+        [Newtonsoft.Json.JsonProperty("SubNetIds")]
         public string[] SubNetIds{ get; set; }
 
         /// <summary>
         /// <p>请求key 用于防重</p>
         /// </summary>
-        [JsonProperty("ReqKey")]
+        [Newtonsoft.Json.JsonProperty("ReqKey")]
         public string ReqKey{ get; set; }
 
         /// <summary>
         /// <p>来源：wechat | cloud | weda</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>渠道：wechat | cloud | weda</p>
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// <p>环境ID 云开发平台必填</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
 

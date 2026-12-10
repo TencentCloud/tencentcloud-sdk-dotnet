@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iap.V20240713.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIAPUserOIDCConfigRequest : AbstractModel
+    public class CreateIAPUserOIDCConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 身份提供商URL。OpenID Connect身份提供商标识。对应企业IdP提供的Openid-configuration中"issuer"字段的值。
         /// </summary>
-        [JsonProperty("IdentityUrl")]
+        [Newtonsoft.Json.JsonProperty("IdentityUrl")]
         public string IdentityUrl{ get; set; }
 
         /// <summary>
         /// 客户端ID，在OpenID Connect身份提供商注册的客户端ID。
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// 授权请求Endpoint，OpenID Connect身份提供商授权地址。对应企业IdP提供的Openid-configuration中"authorization_endpoint"字段的值。
         /// </summary>
-        [JsonProperty("AuthorizationEndpoint")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationEndpoint")]
         public string AuthorizationEndpoint{ get; set; }
 
         /// <summary>
         /// 授权请求Response type，固定值id_token
         /// </summary>
-        [JsonProperty("ResponseType")]
+        [Newtonsoft.Json.JsonProperty("ResponseType")]
         public string ResponseType{ get; set; }
 
         /// <summary>
         /// 授权请求Response mode。授权请求返回模式，form_post和fragment两种可选模式，推荐选择form_post模式。
         /// </summary>
-        [JsonProperty("ResponseMode")]
+        [Newtonsoft.Json.JsonProperty("ResponseMode")]
         public string ResponseMode{ get; set; }
 
         /// <summary>
         /// 映射字段名称。IdP的id_token中哪一个字段映射到子用户的用户名，通常是sub或者name字段
         /// </summary>
-        [JsonProperty("MappingFiled")]
+        [Newtonsoft.Json.JsonProperty("MappingFiled")]
         public string MappingFiled{ get; set; }
 
         /// <summary>
         /// 签名公钥，需要base64_encode。验证OpenID Connect身份提供商ID Token签名的公钥。为了您的账号安全，建议您定期轮换签名公钥。
         /// </summary>
-        [JsonProperty("IdentityKey")]
+        [Newtonsoft.Json.JsonProperty("IdentityKey")]
         public string IdentityKey{ get; set; }
 
         /// <summary>
         /// 授权请求Scope。openid; email;profile。授权请求信息范围。默认必选openid。
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string[] Scope{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

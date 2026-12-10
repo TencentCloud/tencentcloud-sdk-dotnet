@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricsData : AbstractModel
+    public class MetricsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>每秒请求数（QPS）</p>
         /// </summary>
-        [JsonProperty("RequestsPerSecond")]
+        [Newtonsoft.Json.JsonProperty("RequestsPerSecond")]
         public float? RequestsPerSecond{ get; set; }
 
         /// <summary>
         /// <p>错误率（0~1）</p>
         /// </summary>
-        [JsonProperty("ErrorRate")]
+        [Newtonsoft.Json.JsonProperty("ErrorRate")]
         public float? ErrorRate{ get; set; }
 
         /// <summary>
         /// <p>P95 延迟（毫秒）</p>
         /// </summary>
-        [JsonProperty("P95LatencyMs")]
+        [Newtonsoft.Json.JsonProperty("P95LatencyMs")]
         public float? P95LatencyMs{ get; set; }
 
         /// <summary>
         /// <p>P99 延迟（毫秒）</p>
         /// </summary>
-        [JsonProperty("P99LatencyMs")]
+        [Newtonsoft.Json.JsonProperty("P99LatencyMs")]
         public float? P99LatencyMs{ get; set; }
 
         /// <summary>
         /// <p>队列深度（排队中的请求数）</p>
         /// </summary>
-        [JsonProperty("QueueDepth")]
+        [Newtonsoft.Json.JsonProperty("QueueDepth")]
         public float? QueueDepth{ get; set; }
 
         /// <summary>
         /// <p>TTFT P99 延迟（毫秒，仅 vLLM）</p>
         /// </summary>
-        [JsonProperty("TimeToFirstTokenP99Ms")]
+        [Newtonsoft.Json.JsonProperty("TimeToFirstTokenP99Ms")]
         public float? TimeToFirstTokenP99Ms{ get; set; }
 
         /// <summary>
         /// <p>TPOT P99 延迟（毫秒，仅 vLLM）</p>
         /// </summary>
-        [JsonProperty("TimePerOutputTokenP99Ms")]
+        [Newtonsoft.Json.JsonProperty("TimePerOutputTokenP99Ms")]
         public float? TimePerOutputTokenP99Ms{ get; set; }
 
         /// <summary>
         /// <p>Token 吞吐量（tokens/s，仅 vLLM）</p>
         /// </summary>
-        [JsonProperty("TokenThroughput")]
+        [Newtonsoft.Json.JsonProperty("TokenThroughput")]
         public float? TokenThroughput{ get; set; }
 
         /// <summary>
         /// <p>GPU 利用率（0~100，百分比）</p>
         /// </summary>
-        [JsonProperty("GpuUtilization")]
+        [Newtonsoft.Json.JsonProperty("GpuUtilization")]
         public float? GpuUtilization{ get; set; }
 
         /// <summary>
         /// <p>GPU 显存已用（MB）</p>
         /// </summary>
-        [JsonProperty("GpuMemoryUsedMB")]
+        [Newtonsoft.Json.JsonProperty("GpuMemoryUsedMB")]
         public float? GpuMemoryUsedMB{ get; set; }
 
         /// <summary>
         /// <p>GPU 显存总量（MB）</p>
         /// </summary>
-        [JsonProperty("GpuMemoryTotalMB")]
+        [Newtonsoft.Json.JsonProperty("GpuMemoryTotalMB")]
         public float? GpuMemoryTotalMB{ get; set; }
 
         /// <summary>
         /// <p>CPU 利用率（0~100，百分比）</p>
         /// </summary>
-        [JsonProperty("CpuUtilization")]
+        [Newtonsoft.Json.JsonProperty("CpuUtilization")]
         public float? CpuUtilization{ get; set; }
 
         /// <summary>
         /// <p>内存已用（字节）</p>
         /// </summary>
-        [JsonProperty("MemoryUsedBytes")]
+        [Newtonsoft.Json.JsonProperty("MemoryUsedBytes")]
         public float? MemoryUsedBytes{ get; set; }
 
         /// <summary>
         /// <p>内存总量（字节）</p>
         /// </summary>
-        [JsonProperty("MemoryTotalBytes")]
+        [Newtonsoft.Json.JsonProperty("MemoryTotalBytes")]
         public float? MemoryTotalBytes{ get; set; }
 
         /// <summary>
         /// <p>网络接收速度（MB/s）</p>
         /// </summary>
-        [JsonProperty("NetworkReceiveMBPerSecond")]
+        [Newtonsoft.Json.JsonProperty("NetworkReceiveMBPerSecond")]
         public float? NetworkReceiveMBPerSecond{ get; set; }
 
         /// <summary>
         /// <p>网络发送速度（MB/s）</p>
         /// </summary>
-        [JsonProperty("NetworkSendMBPerSecond")]
+        [Newtonsoft.Json.JsonProperty("NetworkSendMBPerSecond")]
         public float? NetworkSendMBPerSecond{ get; set; }
 
 

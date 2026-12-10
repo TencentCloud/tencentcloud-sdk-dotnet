@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateActivityLicenseRequest : AbstractModel
+    public class CreateActivityLicenseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 活动Id
         /// </summary>
-        [JsonProperty("Activity")]
+        [Newtonsoft.Json.JsonProperty("Activity")]
         public string Activity{ get; set; }
 
 

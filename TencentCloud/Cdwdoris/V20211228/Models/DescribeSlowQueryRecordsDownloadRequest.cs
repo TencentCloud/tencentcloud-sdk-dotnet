@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSlowQueryRecordsDownloadRequest : AbstractModel
+    public class DescribeSlowQueryRecordsDownloadRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 慢查询时间
         /// </summary>
-        [JsonProperty("QueryDurationMs")]
+        [Newtonsoft.Json.JsonProperty("QueryDurationMs")]
         public long? QueryDurationMs{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 排序参数
         /// </summary>
-        [JsonProperty("DurationMs")]
+        [Newtonsoft.Json.JsonProperty("DurationMs")]
         public string DurationMs{ get; set; }
 
         /// <summary>
         /// 查询sql
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// 排序参数
         /// </summary>
-        [JsonProperty("ReadRows")]
+        [Newtonsoft.Json.JsonProperty("ReadRows")]
         public string ReadRows{ get; set; }
 
         /// <summary>
         /// 排序参数
         /// </summary>
-        [JsonProperty("ResultBytes")]
+        [Newtonsoft.Json.JsonProperty("ResultBytes")]
         public string ResultBytes{ get; set; }
 
         /// <summary>
         /// 排序参数
         /// </summary>
-        [JsonProperty("MemoryUsage")]
+        [Newtonsoft.Json.JsonProperty("MemoryUsage")]
         public string MemoryUsage{ get; set; }
 
         /// <summary>
         /// IsQuery条件
         /// </summary>
-        [JsonProperty("IsQuery")]
+        [Newtonsoft.Json.JsonProperty("IsQuery")]
         public long? IsQuery{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string[] DbName{ get; set; }
 
         /// <summary>
         /// catalog名称
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string[] CatalogName{ get; set; }
 
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("SortField")]
+        [Newtonsoft.Json.JsonProperty("SortField")]
         public string SortField{ get; set; }
 
         /// <summary>
         /// 排序方式
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
         /// <summary>
         /// user
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 计算组列表
         /// </summary>
-        [JsonProperty("ComputeGroups")]
+        [Newtonsoft.Json.JsonProperty("ComputeGroups")]
         public string[] ComputeGroups{ get; set; }
 
 

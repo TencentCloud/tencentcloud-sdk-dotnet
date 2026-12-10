@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListMetric : AbstractModel
+    public class DescribePolicyConditionListMetric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指标配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigManual")]
+        [Newtonsoft.Json.JsonProperty("ConfigManual")]
         public DescribePolicyConditionListConfigManual ConfigManual{ get; set; }
 
         /// <summary>
         /// <p>指标id</p>
         /// </summary>
-        [JsonProperty("MetricId")]
+        [Newtonsoft.Json.JsonProperty("MetricId")]
         public long? MetricId{ get; set; }
 
         /// <summary>
         /// <p>指标名称</p>
         /// </summary>
-        [JsonProperty("MetricShowName")]
+        [Newtonsoft.Json.JsonProperty("MetricShowName")]
         public string MetricShowName{ get; set; }
 
         /// <summary>
         /// <p>指标单位</p>
         /// </summary>
-        [JsonProperty("MetricUnit")]
+        [Newtonsoft.Json.JsonProperty("MetricUnit")]
         public string MetricUnit{ get; set; }
 
 

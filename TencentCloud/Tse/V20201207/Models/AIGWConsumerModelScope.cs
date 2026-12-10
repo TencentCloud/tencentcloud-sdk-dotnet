@@ -17,24 +17,28 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWConsumerModelScope : AbstractModel
+    public class AIGWConsumerModelScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>消费者模型生效范围类型</p><p>枚举值：</p><ul><li>INHERIT： 继承所在消费者组的生效模型范围</li><li>ALLOWLIST： 自定义白名单，必须 ⊆ 所在组针对该资源的生效模型集合</li></ul>
         /// </summary>
-        [JsonProperty("ScopeType")]
+        [Newtonsoft.Json.JsonProperty("ScopeType")]
         public string ScopeType{ get; set; }
 
         /// <summary>
         /// <p>模型授权白名单列表</p>
         /// </summary>
-        [JsonProperty("AllowList")]
+        [Newtonsoft.Json.JsonProperty("AllowList")]
         public string[] AllowList{ get; set; }
+
+        /// <summary>
+        /// <p>模型和供应商明细</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AllowedModels")]
+        public AIGWAllowedModel[] AllowedModels{ get; set; }
 
 
         /// <summary>
@@ -44,6 +48,7 @@ namespace TencentCloud.Tse.V20201207.Models
         {
             this.SetParamSimple(map, prefix + "ScopeType", this.ScopeType);
             this.SetParamArraySimple(map, prefix + "AllowList.", this.AllowList);
+            this.SetParamArrayObj(map, prefix + "AllowedModels.", this.AllowedModels);
         }
     }
 }

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePictureRequest : AbstractModel
+    public class CreatePictureRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 图片内容经base64编码后的string格式,最大长度为2M
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 图片后缀名
         /// </summary>
-        [JsonProperty("Suffix")]
+        [Newtonsoft.Json.JsonProperty("Suffix")]
         public string Suffix{ get; set; }
 
         /// <summary>
         /// 图片长度
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// 图片宽度
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// 显示位置x轴方向
         /// </summary>
-        [JsonProperty("XPosition")]
+        [Newtonsoft.Json.JsonProperty("XPosition")]
         public ulong? XPosition{ get; set; }
 
         /// <summary>
         /// 显示位置y轴方向
         /// </summary>
-        [JsonProperty("YPosition")]
+        [Newtonsoft.Json.JsonProperty("YPosition")]
         public ulong? YPosition{ get; set; }
 
 

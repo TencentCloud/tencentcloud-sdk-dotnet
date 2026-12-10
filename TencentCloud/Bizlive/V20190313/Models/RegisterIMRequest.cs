@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bizlive.V20190313.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterIMRequest : AbstractModel
+    public class RegisterIMRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户昵称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 用户唯一ID，建议采用用户小程序OpenID加盐形式
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户头像URL
         /// </summary>
-        [JsonProperty("HeadImgUrl")]
+        [Newtonsoft.Json.JsonProperty("HeadImgUrl")]
         public string HeadImgUrl{ get; set; }
 
         /// <summary>
         /// 用户身份，默认值：0，表示无特殊身份
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancesCountRequest : AbstractModel
+    public class DescribeInstancesCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 游戏ID
         /// </summary>
-        [JsonProperty("GameId")]
+        [Newtonsoft.Json.JsonProperty("GameId")]
         public string GameId{ get; set; }
 
         /// <summary>
         /// 实例分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 游戏区域
         /// </summary>
-        [JsonProperty("GameRegion")]
+        [Newtonsoft.Json.JsonProperty("GameRegion")]
         public string GameRegion{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Gs.V20191118.Models
         /// MOBILE：手游
         /// PC：默认值，端游
         /// </summary>
-        [JsonProperty("GameType")]
+        [Newtonsoft.Json.JsonProperty("GameType")]
         public string GameType{ get; set; }
 
 

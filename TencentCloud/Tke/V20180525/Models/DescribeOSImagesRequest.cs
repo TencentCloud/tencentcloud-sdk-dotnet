@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOSImagesRequest : AbstractModel
+    public class DescribeOSImagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像拉取接口增加过滤字段</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

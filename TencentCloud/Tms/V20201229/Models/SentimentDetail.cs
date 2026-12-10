@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tms.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SentimentDetail : AbstractModel
+    public class SentimentDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 正向分数，取值范围0到100
         /// </summary>
-        [JsonProperty("Positive")]
+        [Newtonsoft.Json.JsonProperty("Positive")]
         public long? Positive{ get; set; }
 
         /// <summary>
         /// 负向分数，取值范围0到100
         /// </summary>
-        [JsonProperty("Negative")]
+        [Newtonsoft.Json.JsonProperty("Negative")]
         public long? Negative{ get; set; }
 
 

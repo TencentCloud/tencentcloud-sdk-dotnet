@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddUserContactRequest : AbstractModel
+    public class AddUserContactRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 联系人姓名，由中英文、数字、空格、!@#$%^&*()_+-=（）组成，不能以下划线开头，长度在20以内。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 邮箱地址，支持大小写字母、数字、下划线、连字符及@字符， 只能以数字或字母开头，邮箱地址不可重复。
         /// </summary>
-        [JsonProperty("ContactInfo")]
+        [Newtonsoft.Json.JsonProperty("ContactInfo")]
         public string ContactInfo{ get; set; }
 
         /// <summary>
         /// 服务产品类型，固定值："mysql"。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

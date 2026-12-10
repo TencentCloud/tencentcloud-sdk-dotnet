@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserInAndOutTimeRequest : AbstractModel
+    public class DescribeUserInAndOutTimeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public long? BizId{ get; set; }
 
         /// <summary>
         /// 房间ID
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public long? RoomId{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public long? UserId{ get; set; }
 
         /// <summary>
         /// 字符串类型用户ID
         /// </summary>
-        [JsonProperty("UserIdStr")]
+        [Newtonsoft.Json.JsonProperty("UserIdStr")]
         public string UserIdStr{ get; set; }
 
         /// <summary>
         /// 字符串类型房间ID
         /// </summary>
-        [JsonProperty("RoomIdStr")]
+        [Newtonsoft.Json.JsonProperty("RoomIdStr")]
         public string RoomIdStr{ get; set; }
 
 

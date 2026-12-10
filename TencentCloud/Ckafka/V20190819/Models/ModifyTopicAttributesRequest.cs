@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTopicAttributesRequest : AbstractModel
+    public class ModifyTopicAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ckafka集群实例Id</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/597/40835">DescribeInstances</a></p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// <p>主题名</p>
+        /// <p>主题名</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/597/40847">DescribeTopic</a></p>
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// <p>主题备注</p><p>入参限制：不超过64个字符</p><p>默认值：&quot;&quot;</p>
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// <p>IP 白名单开关，1：打开；0：关闭。</p>
         /// </summary>
-        [JsonProperty("EnableWhiteList")]
+        [Newtonsoft.Json.JsonProperty("EnableWhiteList")]
         public long? EnableWhiteList{ get; set; }
 
         /// <summary>
         /// <p>最小同步副本数</p><p>默认值：1</p><p>最小值为1</p>
         /// </summary>
-        [JsonProperty("MinInsyncReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinInsyncReplicas")]
         public long? MinInsyncReplicas{ get; set; }
 
         /// <summary>
         /// <p>是否允许未同步的副本选为leader</p><p>枚举值：</p><ul><li>0： 不允许</li><li>1： 允许</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("UncleanLeaderElectionEnable")]
+        [Newtonsoft.Json.JsonProperty("UncleanLeaderElectionEnable")]
         public long? UncleanLeaderElectionEnable{ get; set; }
 
         /// <summary>
         /// <p>Segment分片滚动的时长</p><p>取值范围：[86400000, 31536000000]</p><p>单位：毫秒</p><p>默认值：86400000</p><p>最小值为86400000ms（1天）</p>
         /// </summary>
-        [JsonProperty("RetentionMs")]
+        [Newtonsoft.Json.JsonProperty("RetentionMs")]
         public long? RetentionMs{ get; set; }
 
         /// <summary>
         /// <p>主题消息最大值</p><p>取值范围：[1024, 12582912]</p><p>单位：Bytes</p>
         /// </summary>
-        [JsonProperty("MaxMessageBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxMessageBytes")]
         public long? MaxMessageBytes{ get; set; }
 
         /// <summary>
         /// <p>Segment 分片滚动的时长</p><p>单位：毫秒</p><p>最小值为86400000ms（1天）</p>
         /// </summary>
-        [JsonProperty("SegmentMs")]
+        [Newtonsoft.Json.JsonProperty("SegmentMs")]
         public long? SegmentMs{ get; set; }
 
         /// <summary>
         /// <p>消息删除策略，可以选择delete 或者compact</p><p>枚举值：</p><ul><li>delete： 按保留时间/大小删除旧消息</li><li>compact： 日志压缩，按 Key 保留最新值</li></ul>
         /// </summary>
-        [JsonProperty("CleanUpPolicy")]
+        [Newtonsoft.Json.JsonProperty("CleanUpPolicy")]
         public string CleanUpPolicy{ get; set; }
 
         /// <summary>
         /// <p>Ip白名单列表，配额限制，enableWhileList=1时必选</p>
         /// </summary>
-        [JsonProperty("IpWhiteList")]
+        [Newtonsoft.Json.JsonProperty("IpWhiteList")]
         public string[] IpWhiteList{ get; set; }
 
         /// <summary>
         /// <p>预设ACL规则, 1:打开  0:关闭，默认不打开</p>
         /// </summary>
-        [JsonProperty("EnableAclRule")]
+        [Newtonsoft.Json.JsonProperty("EnableAclRule")]
         public long? EnableAclRule{ get; set; }
 
         /// <summary>
         /// <p>ACL规则名</p>
         /// </summary>
-        [JsonProperty("AclRuleName")]
+        [Newtonsoft.Json.JsonProperty("AclRuleName")]
         public string AclRuleName{ get; set; }
 
         /// <summary>
-        /// <p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>默认值：-1</p><p>特殊值：-1表示无限制</p>
+        /// <p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>特殊值：-1表示无限制</p>
         /// </summary>
-        [JsonProperty("RetentionBytes")]
+        [Newtonsoft.Json.JsonProperty("RetentionBytes")]
         public long? RetentionBytes{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>生产限流，单位 MB/s；设置为-1，则生产不限流</p>
         /// </summary>
-        [JsonProperty("QuotaProducerByteRate")]
+        [Newtonsoft.Json.JsonProperty("QuotaProducerByteRate")]
         public long? QuotaProducerByteRate{ get; set; }
 
         /// <summary>
         /// <p>消费限流，单位 MB/s；设置为-1，则消费不限流</p>
         /// </summary>
-        [JsonProperty("QuotaConsumerByteRate")]
+        [Newtonsoft.Json.JsonProperty("QuotaConsumerByteRate")]
         public long? QuotaConsumerByteRate{ get; set; }
 
         /// <summary>
         /// <p>topic副本数  最小值 1,最大值 3</p>
         /// </summary>
-        [JsonProperty("ReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNum")]
         public long? ReplicaNum{ get; set; }
 
         /// <summary>
         /// <p>消息保存的时间类型：CreateTime/LogAppendTime</p>
         /// </summary>
-        [JsonProperty("LogMsgTimestampType")]
+        [Newtonsoft.Json.JsonProperty("LogMsgTimestampType")]
         public string LogMsgTimestampType{ get; set; }
 
 

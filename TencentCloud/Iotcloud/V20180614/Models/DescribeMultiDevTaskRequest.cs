@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMultiDevTaskRequest : AbstractModel
+    public class DescribeMultiDevTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID，由批量创建设备接口返回
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 产品 ID，创建产品时腾讯云为用户分配全局唯一的 ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
 

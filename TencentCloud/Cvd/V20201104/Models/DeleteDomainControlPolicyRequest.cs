@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDomainControlPolicyRequest : AbstractModel
+    public class DeleteDomainControlPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略唯一ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
 

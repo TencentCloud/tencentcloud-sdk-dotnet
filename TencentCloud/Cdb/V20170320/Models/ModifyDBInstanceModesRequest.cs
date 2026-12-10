@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceModesRequest : AbstractModel
+    public class ModifyDBInstanceModesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID，格式如：cdb-c1nl9rpv，与云数据库控制台页面中显示的实例ID相同。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>云数据库的模式，目前仅支持传入 &quot;protectMode&quot; 表示修改主从同步方式。</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>数据同步方式，可选值：0-异步复制，1-半同步复制，2-强同步复制。</p>
         /// </summary>
-        [JsonProperty("ProtectMode")]
+        [Newtonsoft.Json.JsonProperty("ProtectMode")]
         public long? ProtectMode{ get; set; }
 
         /// <summary>
         /// <p>支持半同步自定义降级</p>
         /// </summary>
-        [JsonProperty("SemiSyncAutoDegrade")]
+        [Newtonsoft.Json.JsonProperty("SemiSyncAutoDegrade")]
         public bool? SemiSyncAutoDegrade{ get; set; }
 
 

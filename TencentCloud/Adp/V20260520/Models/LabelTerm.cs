@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelTerm : AbstractModel
+    public class LabelTerm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>同义词列表</p>
         /// </summary>
-        [JsonProperty("SynonymList")]
+        [Newtonsoft.Json.JsonProperty("SynonymList")]
         public string[] SynonymList{ get; set; }
 
         /// <summary>
         /// <p>标准词</p>
         /// </summary>
-        [JsonProperty("Term")]
+        [Newtonsoft.Json.JsonProperty("Term")]
         public string Term{ get; set; }
 
         /// <summary>
         /// <p>标准词 ID（由后台生成，创建时不传）</p>
         /// </summary>
-        [JsonProperty("TermId")]
+        [Newtonsoft.Json.JsonProperty("TermId")]
         public string TermId{ get; set; }
 
 

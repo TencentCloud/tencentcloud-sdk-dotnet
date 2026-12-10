@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Bda.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSegmentationTaskResponse : AbstractModel
+    public class DescribeSegmentationTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,41 +28,41 @@ namespace TencentCloud.Bda.V20200324.Models
         /// PROCESSING 处理中
         /// FINISHED 处理完成
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// 分割后视频URL, 存储于腾讯云COS
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultVideoUrl")]
+        [Newtonsoft.Json.JsonProperty("ResultVideoUrl")]
         public string ResultVideoUrl{ get; set; }
 
         /// <summary>
         /// 分割后视频MD5，用于校验
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultVideoMD5")]
+        [Newtonsoft.Json.JsonProperty("ResultVideoMD5")]
         public string ResultVideoMD5{ get; set; }
 
         /// <summary>
         /// 视频基本信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoBasicInformation")]
+        [Newtonsoft.Json.JsonProperty("VideoBasicInformation")]
         public VideoBasicInformation VideoBasicInformation{ get; set; }
 
         /// <summary>
         /// 分割任务错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

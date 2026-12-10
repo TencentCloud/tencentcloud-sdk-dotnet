@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEsRechargeRequest : AbstractModel
+    public class CreateEsRechargeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,49 +27,49 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 通过 [获取日志主题列表](https://cloud.tencent.com/document/product/614/56454) 获取日志主题Id。
         /// - 通过 [创建日志主题](https://cloud.tencent.com/document/product/614/56456) 获取日志主题Id。
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 名称：长度不超过64字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 索引信息。不同索引可以通过英文逗号分隔，支持*通配符
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// es查询语句。
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// es集群配置信息。
         /// </summary>
-        [JsonProperty("EsInfo")]
+        [Newtonsoft.Json.JsonProperty("EsInfo")]
         public EsInfo EsInfo{ get; set; }
 
         /// <summary>
         /// es导入信息。
         /// </summary>
-        [JsonProperty("ImportInfo")]
+        [Newtonsoft.Json.JsonProperty("ImportInfo")]
         public EsImportInfo ImportInfo{ get; set; }
 
         /// <summary>
         /// es导入时间字段信息。
         /// </summary>
-        [JsonProperty("TimeInfo")]
+        [Newtonsoft.Json.JsonProperty("TimeInfo")]
         public EsTimeInfo TimeInfo{ get; set; }
 
         /// <summary>
         /// 是否开启投递服务日志。1：关闭，2：开启。默认开启。
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNotebookLifecycleScriptRequest : AbstractModel
+    public class DeleteNotebookLifecycleScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生命周期脚本名称
         /// </summary>
-        [JsonProperty("NotebookLifecycleScriptsName")]
+        [Newtonsoft.Json.JsonProperty("NotebookLifecycleScriptsName")]
         public string NotebookLifecycleScriptsName{ get; set; }
 
         /// <summary>
         /// 是否忽略已关联的 notebook 实例强行删除生命周期脚本，默认 false
         /// </summary>
-        [JsonProperty("Forcible")]
+        [Newtonsoft.Json.JsonProperty("Forcible")]
         public bool? Forcible{ get; set; }
 
 

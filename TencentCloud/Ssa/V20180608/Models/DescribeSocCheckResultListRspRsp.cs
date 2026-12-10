@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSocCheckResultListRspRsp : AbstractModel
+    public class DescribeSocCheckResultListRspRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 具体检查项详情
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public SocCheckResult[] List{ get; set; }
 
         /// <summary>
         /// 检查结果总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 低危个数
         /// </summary>
-        [JsonProperty("LowTotal")]
+        [Newtonsoft.Json.JsonProperty("LowTotal")]
         public long? LowTotal{ get; set; }
 
         /// <summary>
         /// 中危个数
         /// </summary>
-        [JsonProperty("MiddleTotal")]
+        [Newtonsoft.Json.JsonProperty("MiddleTotal")]
         public long? MiddleTotal{ get; set; }
 
         /// <summary>
         /// 高危个数
         /// </summary>
-        [JsonProperty("HighTotal")]
+        [Newtonsoft.Json.JsonProperty("HighTotal")]
         public long? HighTotal{ get; set; }
 
         /// <summary>
         /// 正常个数
         /// </summary>
-        [JsonProperty("NormalTotal")]
+        [Newtonsoft.Json.JsonProperty("NormalTotal")]
         public long? NormalTotal{ get; set; }
 
 

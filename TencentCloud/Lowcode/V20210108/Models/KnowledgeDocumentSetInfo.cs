@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeDocumentSetInfo : AbstractModel
+    public class KnowledgeDocumentSetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件的字符数。
         /// </summary>
-        [JsonProperty("TextLength")]
+        [Newtonsoft.Json.JsonProperty("TextLength")]
         public ulong? TextLength{ get; set; }
 
         /// <summary>
         /// 文件的字节数。
         /// </summary>
-        [JsonProperty("ByteLength")]
+        [Newtonsoft.Json.JsonProperty("ByteLength")]
         public ulong? ByteLength{ get; set; }
 
         /// <summary>
         /// 文件被预处理、Embedding 向量化的进度。
         /// </summary>
-        [JsonProperty("IndexedProgress")]
+        [Newtonsoft.Json.JsonProperty("IndexedProgress")]
         public ulong? IndexedProgress{ get; set; }
 
         /// <summary>
@@ -49,25 +47,25 @@ namespace TencentCloud.Lowcode.V20210108.Models
         /// Failure：文件解析、写入出错。
         /// Ready：文件解析、写入完成。
         /// </summary>
-        [JsonProperty("IndexedStatus")]
+        [Newtonsoft.Json.JsonProperty("IndexedStatus")]
         public string IndexedStatus{ get; set; }
 
         /// <summary>
         /// 文件创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 文件最后更新时间。
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public string LastUpdateTime{ get; set; }
 
         /// <summary>
         /// 文件关键字。
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string Keywords{ get; set; }
 
 

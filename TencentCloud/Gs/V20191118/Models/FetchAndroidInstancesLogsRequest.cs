@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FetchAndroidInstancesLogsRequest : AbstractModel
+    public class FetchAndroidInstancesLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓实例 ID 列表
         /// </summary>
-        [JsonProperty("AndroidInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceIds")]
         public string[] AndroidInstanceIds{ get; set; }
 
         /// <summary>
         /// cos 桶名称
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// cos 桶区域
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// cos 桶目录，默认为 /log/
         /// </summary>
-        [JsonProperty("BucketDirectory")]
+        [Newtonsoft.Json.JsonProperty("BucketDirectory")]
         public string BucketDirectory{ get; set; }
 
         /// <summary>
         /// 下载最近几天的日志，默认值为 1
         /// </summary>
-        [JsonProperty("RecentDays")]
+        [Newtonsoft.Json.JsonProperty("RecentDays")]
         public ulong? RecentDays{ get; set; }
 
 

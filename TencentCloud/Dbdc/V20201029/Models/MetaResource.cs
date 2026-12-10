@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetaResource : AbstractModel
+    public class MetaResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CPU核心</p><p>单位：核</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public float? Cpu{ get; set; }
 
         /// <summary>
         /// <p>内存</p><p>单位：GiB</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public float? Memory{ get; set; }
 
         /// <summary>
         /// <p>POD数量</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("Pods")]
+        [Newtonsoft.Json.JsonProperty("Pods")]
         public ulong? Pods{ get; set; }
 
 

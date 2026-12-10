@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RouteTable : AbstractModel
+    public class RouteTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>VPC实例ID。</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>路由表实例ID，例如：rtb-azd4dt1c。</p>
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// <p>路由表名称。</p>
         /// </summary>
-        [JsonProperty("RouteTableName")]
+        [Newtonsoft.Json.JsonProperty("RouteTableName")]
         public string RouteTableName{ get; set; }
 
         /// <summary>
         /// <p>路由表关联关系。</p>
         /// </summary>
-        [JsonProperty("AssociationSet")]
+        [Newtonsoft.Json.JsonProperty("AssociationSet")]
         public RouteTableAssociation[] AssociationSet{ get; set; }
 
         /// <summary>
         /// <p>IPv4路由策略集合。</p>
         /// </summary>
-        [JsonProperty("RouteSet")]
+        [Newtonsoft.Json.JsonProperty("RouteSet")]
         public Route[] RouteSet{ get; set; }
 
         /// <summary>
         /// <p>是否默认路由表。</p>
         /// </summary>
-        [JsonProperty("Main")]
+        [Newtonsoft.Json.JsonProperty("Main")]
         public bool? Main{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>标签键值对。</p>
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// <p>local路由是否发布云联网。</p>
         /// </summary>
-        [JsonProperty("LocalCidrForCcn")]
+        [Newtonsoft.Json.JsonProperty("LocalCidrForCcn")]
         public CidrForCcn[] LocalCidrForCcn{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindVirtualAccountResultData : AbstractModel
+    public class BindVirtualAccountResultData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账号Id（通过AccountIdList传入时回显）</p>
         /// </summary>
-        [JsonProperty("AccountId")]
+        [Newtonsoft.Json.JsonProperty("AccountId")]
         public long? AccountId{ get; set; }
 
         /// <summary>
         /// <p>目录ID（通过AccountUserList传入时回显，否则为0）</p>
         /// </summary>
-        [JsonProperty("MenuId")]
+        [Newtonsoft.Json.JsonProperty("MenuId")]
         public ulong? MenuId{ get; set; }
 
         /// <summary>
         /// <p>失败原因，仅失败项有值：ACCOUNT_NOT_FOUND / ACCOUNT_NOT_IN_GROUP / DB_ERROR</p>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// <p>登录账号（通过AccountUserList传入时回显，否则为空）</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

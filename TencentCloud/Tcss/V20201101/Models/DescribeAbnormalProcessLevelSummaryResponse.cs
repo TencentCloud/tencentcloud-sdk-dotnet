@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAbnormalProcessLevelSummaryResponse : AbstractModel
+    public class DescribeAbnormalProcessLevelSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异常进程高危待处理事件数
         /// </summary>
-        [JsonProperty("HighLevelEventCount")]
+        [Newtonsoft.Json.JsonProperty("HighLevelEventCount")]
         public long? HighLevelEventCount{ get; set; }
 
         /// <summary>
         /// 异常进程中危待处理事件数
         /// </summary>
-        [JsonProperty("MediumLevelEventCount")]
+        [Newtonsoft.Json.JsonProperty("MediumLevelEventCount")]
         public long? MediumLevelEventCount{ get; set; }
 
         /// <summary>
         /// 异常进程低危待处理事件数
         /// </summary>
-        [JsonProperty("LowLevelEventCount")]
+        [Newtonsoft.Json.JsonProperty("LowLevelEventCount")]
         public long? LowLevelEventCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

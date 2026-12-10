@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskExtDsVO : AbstractModel
+    public class TaskExtDsVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务属性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public ParamInfoDs[] Properties{ get; set; }
 
         /// <summary>
         /// 任务试运行扩展业务属性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DryRunExtAttributes")]
+        [Newtonsoft.Json.JsonProperty("DryRunExtAttributes")]
         public AttributeItemDsVO[] DryRunExtAttributes{ get; set; }
 
         /// <summary>
         /// 任务试运行动态传参
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DryRunParameter")]
+        [Newtonsoft.Json.JsonProperty("DryRunParameter")]
         public AttributeItemDsVO[] DryRunParameter{ get; set; }
 
 

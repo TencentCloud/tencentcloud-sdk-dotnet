@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileAttributeInfo : AbstractModel
+    public class FileAttributeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件类型
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 文件大小(字节)
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// 文件路径
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// 文件创建时间
         /// </summary>
-        [JsonProperty("FileCreateTime")]
+        [Newtonsoft.Json.JsonProperty("FileCreateTime")]
         public string FileCreateTime{ get; set; }
 
         /// <summary>
         /// 最近被篡改文件创建时间
         /// </summary>
-        [JsonProperty("LatestTamperedFileMTime")]
+        [Newtonsoft.Json.JsonProperty("LatestTamperedFileMTime")]
         public string LatestTamperedFileMTime{ get; set; }
 
         /// <summary>
         /// 新文件内容
         /// </summary>
-        [JsonProperty("NewFile")]
+        [Newtonsoft.Json.JsonProperty("NewFile")]
         public string NewFile{ get; set; }
 
         /// <summary>
         /// 新旧文件的差异
         /// </summary>
-        [JsonProperty("FileDiff")]
+        [Newtonsoft.Json.JsonProperty("FileDiff")]
         public string FileDiff{ get; set; }
 
 

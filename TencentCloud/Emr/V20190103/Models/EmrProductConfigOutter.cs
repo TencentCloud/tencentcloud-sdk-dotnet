@@ -17,144 +17,142 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmrProductConfigOutter : AbstractModel
+    public class EmrProductConfigOutter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 软件信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SoftInfo")]
+        [Newtonsoft.Json.JsonProperty("SoftInfo")]
         public string[] SoftInfo{ get; set; }
 
         /// <summary>
         /// Master节点个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MasterNodeSize")]
+        [Newtonsoft.Json.JsonProperty("MasterNodeSize")]
         public long? MasterNodeSize{ get; set; }
 
         /// <summary>
         /// Core节点个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CoreNodeSize")]
+        [Newtonsoft.Json.JsonProperty("CoreNodeSize")]
         public long? CoreNodeSize{ get; set; }
 
         /// <summary>
         /// Task节点个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskNodeSize")]
+        [Newtonsoft.Json.JsonProperty("TaskNodeSize")]
         public long? TaskNodeSize{ get; set; }
 
         /// <summary>
         /// Common节点个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComNodeSize")]
+        [Newtonsoft.Json.JsonProperty("ComNodeSize")]
         public long? ComNodeSize{ get; set; }
 
         /// <summary>
         /// Master节点资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MasterResource")]
+        [Newtonsoft.Json.JsonProperty("MasterResource")]
         public OutterResource MasterResource{ get; set; }
 
         /// <summary>
         /// Core节点资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CoreResource")]
+        [Newtonsoft.Json.JsonProperty("CoreResource")]
         public OutterResource CoreResource{ get; set; }
 
         /// <summary>
         /// Task节点资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskResource")]
+        [Newtonsoft.Json.JsonProperty("TaskResource")]
         public OutterResource TaskResource{ get; set; }
 
         /// <summary>
         /// Common节点资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ComResource")]
+        [Newtonsoft.Json.JsonProperty("ComResource")]
         public OutterResource ComResource{ get; set; }
 
         /// <summary>
         /// 是否使用COS
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OnCos")]
+        [Newtonsoft.Json.JsonProperty("OnCos")]
         public bool? OnCos{ get; set; }
 
         /// <summary>
         /// 收费类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public long? ChargeType{ get; set; }
 
         /// <summary>
         /// Router节点个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RouterNodeSize")]
+        [Newtonsoft.Json.JsonProperty("RouterNodeSize")]
         public long? RouterNodeSize{ get; set; }
 
         /// <summary>
         /// 是否支持HA
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportHA")]
+        [Newtonsoft.Json.JsonProperty("SupportHA")]
         public bool? SupportHA{ get; set; }
 
         /// <summary>
         /// 是否支持安全模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityOn")]
+        [Newtonsoft.Json.JsonProperty("SecurityOn")]
         public bool? SecurityOn{ get; set; }
 
         /// <summary>
         /// 集群初始安全组id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityGroup")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroup")]
         public string SecurityGroup{ get; set; }
 
         /// <summary>
         /// 是否开启Cbs加密
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CbsEncrypt")]
+        [Newtonsoft.Json.JsonProperty("CbsEncrypt")]
         public long? CbsEncrypt{ get; set; }
 
         /// <summary>
         /// 自定义应用角色。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationRole")]
+        [Newtonsoft.Json.JsonProperty("ApplicationRole")]
         public string ApplicationRole{ get; set; }
 
         /// <summary>
         /// 安全组id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityGroups")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroups")]
         public string[] SecurityGroups{ get; set; }
 
         /// <summary>
         /// SSH密钥Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicKeyId")]
+        [Newtonsoft.Json.JsonProperty("PublicKeyId")]
         public string PublicKeyId{ get; set; }
 
 

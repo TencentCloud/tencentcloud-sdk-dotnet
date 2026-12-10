@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeDistribution : AbstractModel
+    public class NodeDistribution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主实例Master节点所在主机ID或者只读实例所在主机ID
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public string Node{ get; set; }
 
         /// <summary>
         /// 主实例第一Slave节点所在主机ID
         /// </summary>
-        [JsonProperty("SlaveNodeOne")]
+        [Newtonsoft.Json.JsonProperty("SlaveNodeOne")]
         public string SlaveNodeOne{ get; set; }
 
         /// <summary>
         /// 主实例第二Slave节点所在主机ID
         /// </summary>
-        [JsonProperty("SlaveNodeTwo")]
+        [Newtonsoft.Json.JsonProperty("SlaveNodeTwo")]
         public string SlaveNodeTwo{ get; set; }
 
 

@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IDCardInfoResult : AbstractModel
+    public class IDCardInfoResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 警告代码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WarnCodes")]
+        [Newtonsoft.Json.JsonProperty("WarnCodes")]
         public long?[] WarnCodes{ get; set; }
 
         /// <summary>
         /// 地址（人像面）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 发证机关（国徽面）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Authority")]
+        [Newtonsoft.Json.JsonProperty("Authority")]
         public string Authority{ get; set; }
 
         /// <summary>
         /// 出生日期（人像面）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Birth")]
+        [Newtonsoft.Json.JsonProperty("Birth")]
         public string Birth{ get; set; }
 
         /// <summary>
         /// 身份证号（人像面）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IdNum")]
+        [Newtonsoft.Json.JsonProperty("IdNum")]
         public string IdNum{ get; set; }
 
         /// <summary>
         /// 名字（人像面）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 民族（人像面）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Nation")]
+        [Newtonsoft.Json.JsonProperty("Nation")]
         public string Nation{ get; set; }
 
         /// <summary>
         /// 性别（人像面）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// 证件有效期（国徽面）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValidDate")]
+        [Newtonsoft.Json.JsonProperty("ValidDate")]
         public string ValidDate{ get; set; }
 
         /// <summary>
         /// 请求的id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// 错误码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 原图地址
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 身份证头像照片的地址（人像面）
         /// </summary>
-        [JsonProperty("PortraitUrl")]
+        [Newtonsoft.Json.JsonProperty("PortraitUrl")]
         public string PortraitUrl{ get; set; }
 
         /// <summary>
         /// 整型错误码
         /// </summary>
-        [JsonProperty("IntErrorCode")]
+        [Newtonsoft.Json.JsonProperty("IntErrorCode")]
         public long? IntErrorCode{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrialFeatureRequest : AbstractModel
+    public class DescribeTrialFeatureRequest : TencentCloud.Common.AbstractModel
     {
         
 

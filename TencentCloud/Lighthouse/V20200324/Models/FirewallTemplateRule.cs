@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FirewallTemplateRule : AbstractModel
+    public class FirewallTemplateRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 防火墙模板规则ID。
         /// </summary>
-        [JsonProperty("TemplateRuleId")]
+        [Newtonsoft.Json.JsonProperty("TemplateRuleId")]
         public string TemplateRuleId{ get; set; }
 
         /// <summary>
         /// 防火墙规则。
         /// </summary>
-        [JsonProperty("FirewallRule")]
+        [Newtonsoft.Json.JsonProperty("FirewallRule")]
         public FirewallRule FirewallRule{ get; set; }
 
 

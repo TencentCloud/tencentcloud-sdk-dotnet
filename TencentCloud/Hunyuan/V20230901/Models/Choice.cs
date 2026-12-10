@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Choice : AbstractModel
+    public class Choice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,33 +28,33 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// sensitive 只在开启流式输出审核时会出现，表示安全审核未通过。
         /// tool_calls 标识函数调用。
         /// </summary>
-        [JsonProperty("FinishReason")]
+        [Newtonsoft.Json.JsonProperty("FinishReason")]
         public string FinishReason{ get; set; }
 
         /// <summary>
         /// 增量返回值，流式调用时使用该字段。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Delta")]
+        [Newtonsoft.Json.JsonProperty("Delta")]
         public Delta Delta{ get; set; }
 
         /// <summary>
         /// 返回值，非流式调用时使用该字段。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public Message Message{ get; set; }
 
         /// <summary>
         /// 索引值，流式调用时使用该字段。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// 多轮会话风险审核，值为1时，表明存在信息安全风险，建议终止客户多轮会话。
         /// </summary>
-        [JsonProperty("ModerationLevel")]
+        [Newtonsoft.Json.JsonProperty("ModerationLevel")]
         public string ModerationLevel{ get; set; }
 
 

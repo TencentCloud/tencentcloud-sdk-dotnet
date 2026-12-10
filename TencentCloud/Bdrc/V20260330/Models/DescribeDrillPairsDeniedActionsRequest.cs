@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDrillPairsDeniedActionsRequest : AbstractModel
+    public class DescribeDrillPairsDeniedActionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要查询演练对的类型，枚举值：DISK（云硬盘）、INSTANCE（云服务器）、CFS（文件存储）
         /// </summary>
-        [JsonProperty("DrillPairType")]
+        [Newtonsoft.Json.JsonProperty("DrillPairType")]
         public string DrillPairType{ get; set; }
 
         /// <summary>
         /// 演练对ID列表
         /// </summary>
-        [JsonProperty("DrillPairIds")]
+        [Newtonsoft.Json.JsonProperty("DrillPairIds")]
         public string[] DrillPairIds{ get; set; }
 
 

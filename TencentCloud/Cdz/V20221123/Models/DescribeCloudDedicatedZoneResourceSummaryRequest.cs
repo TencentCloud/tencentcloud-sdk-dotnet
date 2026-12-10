@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdz.V20221123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudDedicatedZoneResourceSummaryRequest : AbstractModel
+    public class DescribeCloudDedicatedZoneResourceSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专属可用区唯一标识
         /// </summary>
-        [JsonProperty("CdzId")]
+        [Newtonsoft.Json.JsonProperty("CdzId")]
         public string CdzId{ get; set; }
 
 

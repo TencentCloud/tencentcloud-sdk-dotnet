@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MappedBucket : AbstractModel
+    public class MappedBucket : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对象存储Bucket名
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// 映射到的文件系统路径, 默认为/
         /// </summary>
-        [JsonProperty("FileSystemPath")]
+        [Newtonsoft.Json.JsonProperty("FileSystemPath")]
         public string FileSystemPath{ get; set; }
 
         /// <summary>
@@ -46,43 +44,43 @@ namespace TencentCloud.Goosefs.V20220519.Models
         /// 周期沉降(PeriodExport)
         /// 立即沉降(ImmediateExport)
         /// </summary>
-        [JsonProperty("DataRepositoryTaskAutoStrategy")]
+        [Newtonsoft.Json.JsonProperty("DataRepositoryTaskAutoStrategy")]
         public string[] DataRepositoryTaskAutoStrategy{ get; set; }
 
         /// <summary>
         /// 绑定bucket的数据流动策略ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 规则备注与描述
         /// </summary>
-        [JsonProperty("RuleDescription")]
+        [Newtonsoft.Json.JsonProperty("RuleDescription")]
         public string RuleDescription{ get; set; }
 
         /// <summary>
         /// 桶关联状态 0：关联中 1：关联完成
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 是否使用全球加速域名
         /// </summary>
-        [JsonProperty("AccelerateFlag")]
+        [Newtonsoft.Json.JsonProperty("AccelerateFlag")]
         public bool? AccelerateFlag{ get; set; }
 
         /// <summary>
         /// 桶所在的园区
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// 自定义Endpoint
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
 

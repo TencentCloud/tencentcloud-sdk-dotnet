@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VLPlanResultInfo : AbstractModel
+    public class VLPlanResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分析结果 ID</p>
         /// </summary>
-        [JsonProperty("VLPlanResultId")]
+        [Newtonsoft.Json.JsonProperty("VLPlanResultId")]
         public string VLPlanResultId{ get; set; }
 
         /// <summary>
         /// <p>所属分析计划 ID</p>
         /// </summary>
-        [JsonProperty("VLPlanId")]
+        [Newtonsoft.Json.JsonProperty("VLPlanId")]
         public string VLPlanId{ get; set; }
 
         /// <summary>
         /// <p>计划名称</p>
         /// </summary>
-        [JsonProperty("VLPlanName")]
+        [Newtonsoft.Json.JsonProperty("VLPlanName")]
         public string VLPlanName{ get; set; }
 
         /// <summary>
         /// <p>通道 ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// <p>通道名称</p>
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// <p>分析模式：image=图片模式，video=视频模式（预留）</p>
         /// </summary>
-        [JsonProperty("AnalysisMode")]
+        [Newtonsoft.Json.JsonProperty("AnalysisMode")]
         public string AnalysisMode{ get; set; }
 
         /// <summary>
         /// <p>分析时间戳（秒）</p>
         /// </summary>
-        [JsonProperty("VLResultTimestamp")]
+        [Newtonsoft.Json.JsonProperty("VLResultTimestamp")]
         public long? VLResultTimestamp{ get; set; }
 
         /// <summary>
         /// <p>截图时间戳</p>
         /// </summary>
-        [JsonProperty("SnapshotTimestamp")]
+        [Newtonsoft.Json.JsonProperty("SnapshotTimestamp")]
         public long? SnapshotTimestamp{ get; set; }
 
         /// <summary>
         /// <p>视频开始时间戳</p>
         /// </summary>
-        [JsonProperty("VideoStartTimestamp")]
+        [Newtonsoft.Json.JsonProperty("VideoStartTimestamp")]
         public long? VideoStartTimestamp{ get; set; }
 
         /// <summary>
         /// <p>视频结束时间戳</p>
         /// </summary>
-        [JsonProperty("VideoEndTimestamp")]
+        [Newtonsoft.Json.JsonProperty("VideoEndTimestamp")]
         public long? VideoEndTimestamp{ get; set; }
 
         /// <summary>
         /// <p>视频模式计费帧数</p>
         /// </summary>
-        [JsonProperty("BilledFrameCount")]
+        [Newtonsoft.Json.JsonProperty("BilledFrameCount")]
         public long? BilledFrameCount{ get; set; }
 
         /// <summary>
         /// <p>AI 分析结果内容（JSON 字符串）</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>创建时间，格式 2006-01-02 15:04:05</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>更新时间，格式 2006-01-02 15:04:05</p>
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageMount : AbstractModel
+    public class StorageMount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>存储挂载配置名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>存储配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageSource")]
+        [Newtonsoft.Json.JsonProperty("StorageSource")]
         public StorageSource StorageSource{ get; set; }
 
         /// <summary>
         /// <p>沙箱实例本地挂载路径</p>
         /// </summary>
-        [JsonProperty("MountPath")]
+        [Newtonsoft.Json.JsonProperty("MountPath")]
         public string MountPath{ get; set; }
 
         /// <summary>
         /// <p>存储挂载读写权限配置，默认为false</p>
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public bool? ReadOnly{ get; set; }
 
         /// <summary>
         /// <p>Volume的引用</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public VolumeRef Volume{ get; set; }
 
         /// <summary>
         /// <p>VolumeTemplate 的引用以及派生规则</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeTemplate")]
+        [Newtonsoft.Json.JsonProperty("VolumeTemplate")]
         public VolumeTemplateRef VolumeTemplate{ get; set; }
 
 

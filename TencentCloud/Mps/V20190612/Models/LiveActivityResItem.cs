@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveActivityResItem : AbstractModel
+    public class LiveActivityResItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 直播录制任务输出
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LiveRecordTask")]
+        [Newtonsoft.Json.JsonProperty("LiveRecordTask")]
         public LiveScheduleLiveRecordTaskResult LiveRecordTask{ get; set; }
 
         /// <summary>
         /// 媒体质检任务输出
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LiveQualityControlTask")]
+        [Newtonsoft.Json.JsonProperty("LiveQualityControlTask")]
         public ScheduleQualityControlTaskResult LiveQualityControlTask{ get; set; }
 
 

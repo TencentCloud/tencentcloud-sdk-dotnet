@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CollectInfo : AbstractModel
+    public class CollectInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// <li>0：元数据配置。</li>
         /// <li>1：指定Pod Label。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// <li>当Type为0时，CollectConfigs不允许为空。</li>
         /// <li>当Type为1时，CollectConfigs为空时，表示选择所有Pod Label；否则CollectConfigs为指定Pod Label。</li>
         /// </summary>
-        [JsonProperty("CollectConfigs")]
+        [Newtonsoft.Json.JsonProperty("CollectConfigs")]
         public CollectConfig[] CollectConfigs{ get; set; }
 
 

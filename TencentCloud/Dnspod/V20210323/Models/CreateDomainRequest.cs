@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDomainRequest : AbstractModel
+    public class CreateDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 域名分组ID。可以通过接口DescribeDomainGroupList查看当前域名分组信息
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// 是否星标域名，"yes"、"no" 分别代表是和否。
         /// </summary>
-        [JsonProperty("IsMark")]
+        [Newtonsoft.Json.JsonProperty("IsMark")]
         public string IsMark{ get; set; }
 
         /// <summary>
         /// 添加子域名时，是否迁移相关父域名的解析记录。不传默认为 true
         /// </summary>
-        [JsonProperty("TransferSubDomain")]
+        [Newtonsoft.Json.JsonProperty("TransferSubDomain")]
         public bool? TransferSubDomain{ get; set; }
 
         /// <summary>
         /// 域名绑定的标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
 
 

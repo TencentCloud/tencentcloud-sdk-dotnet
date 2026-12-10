@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrderQuotaInfo : AbstractModel
+    public class OrderQuotaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配额键</p>
         /// </summary>
-        [JsonProperty("QuotaKey")]
+        [Newtonsoft.Json.JsonProperty("QuotaKey")]
         public string QuotaKey{ get; set; }
 
         /// <summary>
         /// <p>配额总量</p>
         /// </summary>
-        [JsonProperty("QuotaNum")]
+        [Newtonsoft.Json.JsonProperty("QuotaNum")]
         public long? QuotaNum{ get; set; }
 
         /// <summary>
         /// <p>配额已使用量（含共享给其他账号的消耗）。仅请求参数 NeedQuotaUsed 为 true 时采集；未传或为 false 时恒为 0；用量查询失败时恒为 0，错误提示见响应 QuotaUsedError 字段</p>
         /// </summary>
-        [JsonProperty("QuotaUsed")]
+        [Newtonsoft.Json.JsonProperty("QuotaUsed")]
         public long? QuotaUsed{ get; set; }
 
         /// <summary>
         /// <p>赠送配额。仅 CSPM 存在赠送额度，其余计费项为 0</p>
         /// </summary>
-        [JsonProperty("QuotaGranted")]
+        [Newtonsoft.Json.JsonProperty("QuotaGranted")]
         public long? QuotaGranted{ get; set; }
 
 

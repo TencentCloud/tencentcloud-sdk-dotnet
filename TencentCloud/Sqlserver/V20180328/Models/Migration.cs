@@ -17,114 +17,112 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Migration : AbstractModel
+    public class Migration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份导入任务ID 或 增量导入任务ID
         /// </summary>
-        [JsonProperty("MigrationId")]
+        [Newtonsoft.Json.JsonProperty("MigrationId")]
         public string MigrationId{ get; set; }
 
         /// <summary>
         /// 备份导入名称，增量导入任务该字段为空
         /// </summary>
-        [JsonProperty("MigrationName")]
+        [Newtonsoft.Json.JsonProperty("MigrationName")]
         public string MigrationName{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 迁移目标实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 迁移任务恢复类型
         /// </summary>
-        [JsonProperty("RecoveryType")]
+        [Newtonsoft.Json.JsonProperty("RecoveryType")]
         public string RecoveryType{ get; set; }
 
         /// <summary>
         /// 备份用户上传类型，COS_URL-备份放在用户的对象存储上，提供URL。COS_UPLOAD-备份放在业务的对象存储上，用户上传
         /// </summary>
-        [JsonProperty("UploadType")]
+        [Newtonsoft.Json.JsonProperty("UploadType")]
         public string UploadType{ get; set; }
 
         /// <summary>
         /// 备份文件列表，UploadType确定，COS_URL则保存URL，COS_UPLOAD则保存备份名称
         /// </summary>
-        [JsonProperty("BackupFiles")]
+        [Newtonsoft.Json.JsonProperty("BackupFiles")]
         public string[] BackupFiles{ get; set; }
 
         /// <summary>
         /// 迁移任务状态，2-创建完成，7-全量导入中，8-等待增量，9-导入成功，10-导入失败，12-增量导入中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 迁移任务创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 迁移任务开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 迁移任务结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 说明信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 迁移细节
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public MigrationDetail Detail{ get; set; }
 
         /// <summary>
         /// 当前状态允许的操作
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public MigrationAction Action{ get; set; }
 
         /// <summary>
         /// 是否是最终恢复，全量导入任务该字段为空
         /// </summary>
-        [JsonProperty("IsRecovery")]
+        [Newtonsoft.Json.JsonProperty("IsRecovery")]
         public string IsRecovery{ get; set; }
 
         /// <summary>
         /// 重命名的数据库名称集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DBRename")]
+        [Newtonsoft.Json.JsonProperty("DBRename")]
         public DBRenameRes[] DBRename{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaterialAddedEvent : AbstractModel
+    public class MaterialAddedEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 添加的媒体 Id 列表。
         /// </summary>
-        [JsonProperty("MaterialIdSet")]
+        [Newtonsoft.Json.JsonProperty("MaterialIdSet")]
         public string[] MaterialIdSet{ get; set; }
 
         /// <summary>
         /// 添加的媒体归属。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public Entity Owner{ get; set; }
 
         /// <summary>
         /// 添加的媒体分类路径。
         /// </summary>
-        [JsonProperty("ClassPath")]
+        [Newtonsoft.Json.JsonProperty("ClassPath")]
         public string ClassPath{ get; set; }
 
 

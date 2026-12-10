@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmPolicyTriggerTask : AbstractModel
+    public class AlarmPolicyTriggerTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>触发任务类型 AS=弹性伸缩</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>用 json 表示配置信息 {&quot;Key1&quot;:&quot;Value1&quot;,&quot;Key2&quot;:&quot;Value2&quot;}</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskConfig")]
         public string TaskConfig{ get; set; }
 
 

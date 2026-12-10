@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElementProfile : AbstractModel
+    public class ElementProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 建筑id
         /// </summary>
-        [JsonProperty("BuildingId")]
+        [Newtonsoft.Json.JsonProperty("BuildingId")]
         public string BuildingId{ get; set; }
 
         /// <summary>
         /// 构件id
         /// </summary>
-        [JsonProperty("ElementId")]
+        [Newtonsoft.Json.JsonProperty("ElementId")]
         public string ElementId{ get; set; }
 
         /// <summary>
         /// 构件类型
         /// </summary>
-        [JsonProperty("EntityType")]
+        [Newtonsoft.Json.JsonProperty("EntityType")]
         public string EntityType{ get; set; }
 
         /// <summary>
         /// 构件名称
         /// </summary>
-        [JsonProperty("ElementName")]
+        [Newtonsoft.Json.JsonProperty("ElementName")]
         public string ElementName{ get; set; }
 
         /// <summary>
         /// 构件空间级别
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 底部标高（单位mm）
         /// </summary>
-        [JsonProperty("BottomHeight")]
+        [Newtonsoft.Json.JsonProperty("BottomHeight")]
         public long? BottomHeight{ get; set; }
 
         /// <summary>
         /// 排序
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public ulong? Sort{ get; set; }
 
         /// <summary>
         /// 空间编码
         /// </summary>
-        [JsonProperty("SpaceCode")]
+        [Newtonsoft.Json.JsonProperty("SpaceCode")]
         public string SpaceCode{ get; set; }
 
         /// <summary>
         /// 空间分类编码
         /// </summary>
-        [JsonProperty("SpaceTypeCode")]
+        [Newtonsoft.Json.JsonProperty("SpaceTypeCode")]
         public string SpaceTypeCode{ get; set; }
 
         /// <summary>
         /// 空间分类名称
         /// </summary>
-        [JsonProperty("SpaceTypeName")]
+        [Newtonsoft.Json.JsonProperty("SpaceTypeName")]
         public string SpaceTypeName{ get; set; }
 
         /// <summary>
         /// 父级构件id
         /// </summary>
-        [JsonProperty("ParentElementId")]
+        [Newtonsoft.Json.JsonProperty("ParentElementId")]
         public string ParentElementId{ get; set; }
 
         /// <summary>
         /// 空间层级类型编码
         /// </summary>
-        [JsonProperty("SpacePoiId")]
+        [Newtonsoft.Json.JsonProperty("SpacePoiId")]
         public string SpacePoiId{ get; set; }
 
         /// <summary>
         /// 构件描述
         /// </summary>
-        [JsonProperty("ElementDesc")]
+        [Newtonsoft.Json.JsonProperty("ElementDesc")]
         public string ElementDesc{ get; set; }
 
         /// <summary>
         /// 删除标记
         /// </summary>
-        [JsonProperty("IsDelete")]
+        [Newtonsoft.Json.JsonProperty("IsDelete")]
         public ulong? IsDelete{ get; set; }
 
 

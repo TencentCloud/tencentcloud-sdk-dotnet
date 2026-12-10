@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EyeFinalItem : AbstractModel
+    public class EyeFinalItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>球镜</p>
         /// </summary>
-        [JsonProperty("Sph")]
+        [Newtonsoft.Json.JsonProperty("Sph")]
         public BaseItem3 Sph{ get; set; }
 
         /// <summary>
         /// <p>柱镜</p>
         /// </summary>
-        [JsonProperty("Cyl")]
+        [Newtonsoft.Json.JsonProperty("Cyl")]
         public BaseItem3 Cyl{ get; set; }
 
         /// <summary>
         /// <p>轴位</p>
         /// </summary>
-        [JsonProperty("Ax")]
+        [Newtonsoft.Json.JsonProperty("Ax")]
         public BaseItem3 Ax{ get; set; }
 
         /// <summary>
         /// <p>等效球镜</p>
         /// </summary>
-        [JsonProperty("Se")]
+        [Newtonsoft.Json.JsonProperty("Se")]
         public BaseItem2 Se{ get; set; }
 
 

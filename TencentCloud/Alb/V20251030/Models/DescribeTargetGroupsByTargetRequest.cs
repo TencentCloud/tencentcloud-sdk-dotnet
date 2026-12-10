@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTargetGroupsByTargetRequest : AbstractModel
+    public class DescribeTargetGroupsByTargetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 后端服务实例 ID，CVM 实例格式为 ins- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string[] TargetId{ get; set; }
 
 

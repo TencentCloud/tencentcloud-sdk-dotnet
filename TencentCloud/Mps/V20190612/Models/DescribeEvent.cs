@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEvent : AbstractModel
+    public class DescribeEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event的名称。
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// Event的Id，唯一标识一个event。
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// Event创建时间，格式为yyyy-MM-ddTHH:mm:ssZ。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Event的描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -53,14 +51,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 0：未运行
         /// 1：运行中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Event关联的Flow列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AttachedFlowGroup")]
+        [Newtonsoft.Json.JsonProperty("AttachedFlowGroup")]
         public DescribeFlowId[] AttachedFlowGroup{ get; set; }
 
 

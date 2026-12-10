@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudAppCosInfoRequest : AbstractModel
+    public class DescribeCloudAppCosInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 服务名
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 部署类型
         /// </summary>
-        [JsonProperty("DeployType")]
+        [Newtonsoft.Json.JsonProperty("DeployType")]
         public string DeployType{ get; set; }
 
         /// <summary>
         /// 时间戳
         /// </summary>
-        [JsonProperty("UnixTimestamp")]
+        [Newtonsoft.Json.JsonProperty("UnixTimestamp")]
         public string UnixTimestamp{ get; set; }
 
         /// <summary>
         /// 文件后缀
         /// </summary>
-        [JsonProperty("Suffix")]
+        [Newtonsoft.Json.JsonProperty("Suffix")]
         public string Suffix{ get; set; }
 
         /// <summary>
         /// 是否需要下载
         /// </summary>
-        [JsonProperty("NeedDownload")]
+        [Newtonsoft.Json.JsonProperty("NeedDownload")]
         public bool? NeedDownload{ get; set; }
 
 

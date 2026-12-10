@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayLLMModelServiceRouteWeightedStrategy : AbstractModel
+    public class CloudNativeAPIGatewayLLMModelServiceRouteWeightedStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型服务id</p>
         /// </summary>
-        [JsonProperty("ModelServiceId")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceId")]
         public string ModelServiceId{ get; set; }
 
         /// <summary>
         /// <p>权重值</p>
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// <p>当前权重路由条目中 ModelServiceId 对应的标准模型名称；为空表示未配置。仅对应 TIONE 模型服务时可配置。非空值最长 256 字节，支持中文、英文、数字、下划线和短横线，须以中文、英文或数字开头。同一网关内不同模型 API 不得使用相同的标准模型名称；同一模型 API 内同一模型服务在多处配置时须保持一致。</p>
         /// </summary>
-        [JsonProperty("StandardModelName")]
+        [Newtonsoft.Json.JsonProperty("StandardModelName")]
         public string StandardModelName{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PathologyV2 : AbstractModel
+    public class PathologyV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 报告类型
         /// </summary>
-        [JsonProperty("PathologicalReportType")]
+        [Newtonsoft.Json.JsonProperty("PathologicalReportType")]
         public Report PathologicalReportType{ get; set; }
 
         /// <summary>
         /// 描述段落
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public DescInfo Desc{ get; set; }
 
         /// <summary>
         /// 诊断结论
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public SummaryInfo Summary{ get; set; }
 
         /// <summary>
         /// 报告全文
         /// </summary>
-        [JsonProperty("ReportText")]
+        [Newtonsoft.Json.JsonProperty("ReportText")]
         public string ReportText{ get; set; }
 
         /// <summary>
         /// 淋巴结总计转移信息
         /// </summary>
-        [JsonProperty("LymphTotal")]
+        [Newtonsoft.Json.JsonProperty("LymphTotal")]
         public LymphTotal[] LymphTotal{ get; set; }
 
         /// <summary>
         /// 单淋巴结转移信息
         /// </summary>
-        [JsonProperty("LymphNodes")]
+        [Newtonsoft.Json.JsonProperty("LymphNodes")]
         public LymphNode[] LymphNodes{ get; set; }
 
         /// <summary>
         /// ihc信息
         /// </summary>
-        [JsonProperty("Ihc")]
+        [Newtonsoft.Json.JsonProperty("Ihc")]
         public IHCV2[] Ihc{ get; set; }
 
         /// <summary>
         /// 临床诊断
         /// </summary>
-        [JsonProperty("Clinical")]
+        [Newtonsoft.Json.JsonProperty("Clinical")]
         public BaseInfo Clinical{ get; set; }
 
         /// <summary>
         /// 是否癌前病变
         /// </summary>
-        [JsonProperty("Precancer")]
+        [Newtonsoft.Json.JsonProperty("Precancer")]
         public HistologyClass Precancer{ get; set; }
 
         /// <summary>
         /// 是否恶性肿瘤
         /// </summary>
-        [JsonProperty("Malignant")]
+        [Newtonsoft.Json.JsonProperty("Malignant")]
         public HistologyClass Malignant{ get; set; }
 
         /// <summary>
         /// 是否良性肿瘤
         /// </summary>
-        [JsonProperty("Benigntumor")]
+        [Newtonsoft.Json.JsonProperty("Benigntumor")]
         public HistologyClass Benigntumor{ get; set; }
 
         /// <summary>
         /// 送检材料
         /// </summary>
-        [JsonProperty("SampleType")]
+        [Newtonsoft.Json.JsonProperty("SampleType")]
         public BaseInfo SampleType{ get; set; }
 
         /// <summary>
         /// 淋巴结大小
         /// </summary>
-        [JsonProperty("LymphSize")]
+        [Newtonsoft.Json.JsonProperty("LymphSize")]
         public Size[] LymphSize{ get; set; }
 
         /// <summary>
         /// 分子病理
         /// </summary>
-        [JsonProperty("Molecular")]
+        [Newtonsoft.Json.JsonProperty("Molecular")]
         public Molecular[] Molecular{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRestoreTimeRangeResponse : AbstractModel
+    public class DescribeRestoreTimeRangeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 按照时间点可回档的最小时间
         /// </summary>
-        [JsonProperty("MinTime")]
+        [Newtonsoft.Json.JsonProperty("MinTime")]
         public string MinTime{ get; set; }
 
         /// <summary>
         /// 按照时间点可回档的最大时间
         /// </summary>
-        [JsonProperty("MaxTime")]
+        [Newtonsoft.Json.JsonProperty("MaxTime")]
         public string MaxTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

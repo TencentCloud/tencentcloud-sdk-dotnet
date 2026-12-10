@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceWorkOrderDetailResponse : AbstractModel
+    public class DescribeDeviceWorkOrderDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工单ID</p>
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// <p>服务类型</p>
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// <p>工单类型</p>
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
         /// <summary>
         /// <p>工单状态</p>
         /// </summary>
-        [JsonProperty("OrderStatus")]
+        [Newtonsoft.Json.JsonProperty("OrderStatus")]
         public string OrderStatus{ get; set; }
 
         /// <summary>
         /// <p>工单流程状态</p>
         /// </summary>
-        [JsonProperty("StepSet")]
+        [Newtonsoft.Json.JsonProperty("StepSet")]
         public OrderStep[] StepSet{ get; set; }
 
         /// <summary>
         /// <p>工单设备信息</p>
         /// </summary>
-        [JsonProperty("DeviceSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceSet")]
         public DeviceHistory[] DeviceSet{ get; set; }
 
         /// <summary>
         /// <p>工单的入参信息</p>
         /// </summary>
-        [JsonProperty("BaseInfo")]
+        [Newtonsoft.Json.JsonProperty("BaseInfo")]
         public DeviceOrderBaseInfo BaseInfo{ get; set; }
 
         /// <summary>
         /// <p>工单的拒绝原因，工单状态为reject的时候返回</p>
         /// </summary>
-        [JsonProperty("RejectReason")]
+        [Newtonsoft.Json.JsonProperty("RejectReason")]
         public string RejectReason{ get; set; }
 
         /// <summary>
         /// <p>工单 SLA 信息</p>
         /// </summary>
-        [JsonProperty("SLAInfo")]
+        [Newtonsoft.Json.JsonProperty("SLAInfo")]
         public SLAInfo SLAInfo{ get; set; }
 
         /// <summary>
         /// <p>前序未完成的工单号</p>
         /// </summary>
-        [JsonProperty("PreOrderSet")]
+        [Newtonsoft.Json.JsonProperty("PreOrderSet")]
         public string[] PreOrderSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranscriptionSubscribeParam : AbstractModel
+    public class TranscriptionSubscribeParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>转录用户白名单，为空或不填表示转录所有主播音频，填具体值表示转录指定主播音频。 使用黑白名单时，同一个用户同时在黑白名单时，以黑名单为主。</p>
         /// </summary>
-        [JsonProperty("SubscribeList")]
+        [Newtonsoft.Json.JsonProperty("SubscribeList")]
         public TranscriptionUserInfoParams[] SubscribeList{ get; set; }
 
         /// <summary>
         /// <p>转录用户黑名单，为空或不填表示无黑名单，填具体值表示不转录指定主播音频。 同一个用户同时在黑白名单时，以黑名单为主。</p>
         /// </summary>
-        [JsonProperty("UnSubscribeList")]
+        [Newtonsoft.Json.JsonProperty("UnSubscribeList")]
         public TranscriptionUserInfoParams[] UnSubscribeList{ get; set; }
 
 

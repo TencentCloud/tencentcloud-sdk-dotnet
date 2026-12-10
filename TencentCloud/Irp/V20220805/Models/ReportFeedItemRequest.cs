@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Irp.V20220805.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportFeedItemRequest : AbstractModel
+    public class ReportFeedItemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，在控制台获取
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 上报的信息流内容数组，一次数量不超过50
         /// </summary>
-        [JsonProperty("FeedItemList")]
+        [Newtonsoft.Json.JsonProperty("FeedItemList")]
         public DocItem[] FeedItemList{ get; set; }
 
 

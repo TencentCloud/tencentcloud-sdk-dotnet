@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmNotifyHistoriesRequest : AbstractModel
+    public class DescribeAlarmNotifyHistoriesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>监控类型</p>
         /// </summary>
-        [JsonProperty("MonitorType")]
+        [Newtonsoft.Json.JsonProperty("MonitorType")]
         public string MonitorType{ get; set; }
 
         /// <summary>
         /// <p>起始时间点，unix秒级时间戳</p>
         /// </summary>
-        [JsonProperty("QueryBaseTime")]
+        [Newtonsoft.Json.JsonProperty("QueryBaseTime")]
         public long? QueryBaseTime{ get; set; }
 
         /// <summary>
         /// <p>从 QueryBaseTime 开始，需要查询往前多久的时间，单位秒</p>
         /// </summary>
-        [JsonProperty("QueryBeforeSeconds")]
+        [Newtonsoft.Json.JsonProperty("QueryBeforeSeconds")]
         public long? QueryBeforeSeconds{ get; set; }
 
         /// <summary>
         /// <p>分页参数</p>
         /// </summary>
-        [JsonProperty("PageParams")]
+        [Newtonsoft.Json.JsonProperty("PageParams")]
         public PageByNoParams PageParams{ get; set; }
 
         /// <summary>
         /// <p>当监控类型为 MT_QCE 时候需要填写，归属的命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>当监控类型为 MT_QCE 时候需要填写， 告警策略类型</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>查询某个策略的通知历史</p>
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// <p>详情页展示所需id</p>
         /// </summary>
-        [JsonProperty("NotifyId")]
+        [Newtonsoft.Json.JsonProperty("NotifyId")]
         public string NotifyId{ get; set; }
 
         /// <summary>
         /// <p>通知渠道多选。按渠道过滤通知历史，多个取值之间为或关系。</p>
         /// </summary>
-        [JsonProperty("ChannelNames")]
+        [Newtonsoft.Json.JsonProperty("ChannelNames")]
         public string[] ChannelNames{ get; set; }
 
         /// <summary>
         /// <p>告警策略多选。按策略 ID 精确过滤通知历史，多个 ID 之间为或关系。</p>
         /// </summary>
-        [JsonProperty("PolicyIds")]
+        [Newtonsoft.Json.JsonProperty("PolicyIds")]
         public string[] PolicyIds{ get; set; }
 
         /// <summary>
         /// <p>字符串数组。每项为告警策略 ID，形如 policy- 开头。</p>
         /// </summary>
-        [JsonProperty("NoticeIds")]
+        [Newtonsoft.Json.JsonProperty("NoticeIds")]
         public string[] NoticeIds{ get; set; }
 
 

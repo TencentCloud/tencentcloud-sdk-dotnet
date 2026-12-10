@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillState : AbstractModel
+    public class SkillState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,20 +32,20 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 4：卸载中
         /// 5：卸载失败
         /// </summary>
-        [JsonProperty("SkillInstallStatus")]
+        [Newtonsoft.Json.JsonProperty("SkillInstallStatus")]
         public long? SkillInstallStatus{ get; set; }
 
         /// <summary>
         /// SKILL安装/卸载操作时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("SkillInstallTime")]
+        [Newtonsoft.Json.JsonProperty("SkillInstallTime")]
         public string SkillInstallTime{ get; set; }
 
         /// <summary>
         /// SKILL安装/卸载结果描述信息
         /// </summary>
-        [JsonProperty("SkillInstallResult")]
+        [Newtonsoft.Json.JsonProperty("SkillInstallResult")]
         public string SkillInstallResult{ get; set; }
 
 

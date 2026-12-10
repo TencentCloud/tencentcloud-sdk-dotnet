@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableFlowLogsRequest : AbstractModel
+    public class EnableFlowLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流日志Id。可通过[CreateFlowLog](https://cloud.tencent.com/document/product/215/35015)接口创建；可通过[DescribeFlowLogs](https://cloud.tencent.com/document/product/215/35012)接口获取。
         /// </summary>
-        [JsonProperty("FlowLogIds")]
+        [Newtonsoft.Json.JsonProperty("FlowLogIds")]
         public string[] FlowLogIds{ get; set; }
 
 

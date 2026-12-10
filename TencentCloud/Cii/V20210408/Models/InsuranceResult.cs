@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InsuranceResult : AbstractModel
+    public class InsuranceResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 险种:CriticalDiseaseInsurance(重疾险);LifeInsurance(寿险);AccidentInsurance(意外险);MedicalInsurance(医疗险)
         /// </summary>
-        [JsonProperty("InsuranceType")]
+        [Newtonsoft.Json.JsonProperty("InsuranceType")]
         public string InsuranceType{ get; set; }
 
         /// <summary>
         /// 对应险种的机器核保结果
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public MachinePredict[] Result{ get; set; }
 
 

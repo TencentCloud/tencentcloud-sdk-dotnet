@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionState : AbstractModel
+    public class SessionState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义状态 JSON 对象字符串</p>
         /// </summary>
-        [JsonProperty("CustomState")]
+        [Newtonsoft.Json.JsonProperty("CustomState")]
         public string CustomState{ get; set; }
 
 

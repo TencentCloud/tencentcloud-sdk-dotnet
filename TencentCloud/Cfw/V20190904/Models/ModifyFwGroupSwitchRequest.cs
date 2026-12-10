@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFwGroupSwitchRequest : AbstractModel
+    public class ModifyFwGroupSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>打开或关闭开关<br>0：关闭开关<br>1：打开开关</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>是否操作全部开关 0 不操作全部开关，1 操作全部开关</p>
         /// </summary>
-        [JsonProperty("AllSwitch")]
+        [Newtonsoft.Json.JsonProperty("AllSwitch")]
         public long? AllSwitch{ get; set; }
 
         /// <summary>
         /// <p>开关列表</p>
         /// </summary>
-        [JsonProperty("SwitchList")]
+        [Newtonsoft.Json.JsonProperty("SwitchList")]
         public FwGroupSwitch[] SwitchList{ get; set; }
 
 

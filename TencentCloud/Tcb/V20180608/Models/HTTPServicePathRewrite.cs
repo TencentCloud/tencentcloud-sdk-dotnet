@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPServicePathRewrite : AbstractModel
+    public class HTTPServicePathRewrite : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路径前缀重写。StaticStorePrefix、Prefix只能填一个
         /// </summary>
-        [JsonProperty("Prefix")]
+        [Newtonsoft.Json.JsonProperty("Prefix")]
         public string Prefix{ get; set; }
 
 

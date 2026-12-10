@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgeRelationVO : AbstractModel
+    public class EdgeRelationVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 来源字段名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceNodeColName")]
+        [Newtonsoft.Json.JsonProperty("SourceNodeColName")]
         public string SourceNodeColName{ get; set; }
 
         /// <summary>
         /// 目标字段名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetNodeColName")]
+        [Newtonsoft.Json.JsonProperty("TargetNodeColName")]
         public string TargetNodeColName{ get; set; }
 
         /// <summary>
         /// 关系类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelationType")]
+        [Newtonsoft.Json.JsonProperty("RelationType")]
         public string RelationType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserLogConfig : AbstractModel
+    public class UserLogConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 拉取模式
         /// </summary>
-        [JsonProperty("PullMode")]
+        [Newtonsoft.Json.JsonProperty("PullMode")]
         public string PullMode{ get; set; }
 
         /// <summary>
         /// 跨账号拉取配置 【后端校验】 PullMode == `CROSS_ACCOUNT` 时必填
         /// </summary>
-        [JsonProperty("CrossAccountConfig")]
+        [Newtonsoft.Json.JsonProperty("CrossAccountConfig")]
         public CrossAccountConfig CrossAccountConfig{ get; set; }
 
         /// <summary>
         /// 跨账号拉取的 CLS 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

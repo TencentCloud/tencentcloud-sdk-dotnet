@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelSpec : AbstractModel
+    public class ModelSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每分钟处理 Token 数（Tokens Per Minute）。
         /// </summary>
-        [JsonProperty("TPM")]
+        [Newtonsoft.Json.JsonProperty("TPM")]
         public string TPM{ get; set; }
 
         /// <summary>
         /// 每分钟请求数（Queries Per Minute）。
         /// </summary>
-        [JsonProperty("QPM")]
+        [Newtonsoft.Json.JsonProperty("QPM")]
         public string QPM{ get; set; }
 
         /// <summary>
         /// 最大输入 Token 长度。
         /// </summary>
-        [JsonProperty("MaxInputToken")]
+        [Newtonsoft.Json.JsonProperty("MaxInputToken")]
         public string MaxInputToken{ get; set; }
 
         /// <summary>
         /// 最大输出 Token 长度。
         /// </summary>
-        [JsonProperty("MaxOutputToken")]
+        [Newtonsoft.Json.JsonProperty("MaxOutputToken")]
         public string MaxOutputToken{ get; set; }
 
         /// <summary>
         /// 上下文窗口长度。
         /// </summary>
-        [JsonProperty("ContextLength")]
+        [Newtonsoft.Json.JsonProperty("ContextLength")]
         public string ContextLength{ get; set; }
 
         /// <summary>
         /// 并发数。
         /// </summary>
-        [JsonProperty("Concurrency")]
+        [Newtonsoft.Json.JsonProperty("Concurrency")]
         public string Concurrency{ get; set; }
 
         /// <summary>
         /// 输入要求描述。
         /// </summary>
-        [JsonProperty("InputDescription")]
+        [Newtonsoft.Json.JsonProperty("InputDescription")]
         public string InputDescription{ get; set; }
 
 

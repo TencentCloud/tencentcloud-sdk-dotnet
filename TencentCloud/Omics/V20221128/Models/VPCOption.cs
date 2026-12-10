@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VPCOption : AbstractModel
+    public class VPCOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>私有网络ID（VPCId和VPCCIDRBlock必选其一。若使用VPCId，则使用现用私有网络；若使用VPCCIDRBlock，则创建新的私有网络）</p>
         /// </summary>
-        [JsonProperty("VPCId")]
+        [Newtonsoft.Json.JsonProperty("VPCId")]
         public string VPCId{ get; set; }
 
         /// <summary>
         /// <p>子网ID（SubnetId和SubnetZone&amp;SubnetCIDRBlock必选其一。若使用SubnetId，则使用现用子网；若使用SubnetZone&amp;SubnetCIDRBlock，则创建新的子网）</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>子网可用区。</p>
         /// </summary>
-        [JsonProperty("SubnetZone")]
+        [Newtonsoft.Json.JsonProperty("SubnetZone")]
         public string SubnetZone{ get; set; }
 
         /// <summary>
         /// <p>私有网络CIDR。</p>
         /// </summary>
-        [JsonProperty("VPCCIDRBlock")]
+        [Newtonsoft.Json.JsonProperty("VPCCIDRBlock")]
         public string VPCCIDRBlock{ get; set; }
 
         /// <summary>
         /// <p>子网CIDR。</p>
         /// </summary>
-        [JsonProperty("SubnetCIDRBlock")]
+        [Newtonsoft.Json.JsonProperty("SubnetCIDRBlock")]
         public string SubnetCIDRBlock{ get; set; }
 
 

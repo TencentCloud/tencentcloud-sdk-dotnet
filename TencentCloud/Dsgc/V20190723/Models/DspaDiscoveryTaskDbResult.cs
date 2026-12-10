@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaDiscoveryTaskDbResult : AbstractModel
+    public class DspaDiscoveryTaskDbResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 扫描数据库结果ID
         /// </summary>
-        [JsonProperty("DbResultId")]
+        [Newtonsoft.Json.JsonProperty("DbResultId")]
         public long? DbResultId{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 扫描任务最新一次扫描结果ID
         /// </summary>
-        [JsonProperty("ResultId")]
+        [Newtonsoft.Json.JsonProperty("ResultId")]
         public long? ResultId{ get; set; }
 
         /// <summary>
         /// 数据源ID
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 总表数
         /// </summary>
-        [JsonProperty("TotalTables")]
+        [Newtonsoft.Json.JsonProperty("TotalTables")]
         public long? TotalTables{ get; set; }
 
         /// <summary>
         /// 敏感表数
         /// </summary>
-        [JsonProperty("SensitiveTables")]
+        [Newtonsoft.Json.JsonProperty("SensitiveTables")]
         public long? SensitiveTables{ get; set; }
 
         /// <summary>
         /// DB扫描的结束时间，格式如：2006-01-02 15:04:05
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// </summary>
-        [JsonProperty("DataSourceName")]
+        [Newtonsoft.Json.JsonProperty("DataSourceName")]
         public string DataSourceName{ get; set; }
 
         /// <summary>
         /// DB扫描状态，0待扫描 1扫描中 2扫描终止 3扫描成功 4扫描失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// DB扫描结果错误信息
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
         /// <summary>
         /// 资源所在地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// 敏感字段数
         /// </summary>
-        [JsonProperty("SensitiveField")]
+        [Newtonsoft.Json.JsonProperty("SensitiveField")]
         public long? SensitiveField{ get; set; }
 
         /// <summary>
         /// 总的字段数
         /// </summary>
-        [JsonProperty("TotalField")]
+        [Newtonsoft.Json.JsonProperty("TotalField")]
         public long? TotalField{ get; set; }
 
         /// <summary>
         /// 任务实例id
         /// </summary>
-        [JsonProperty("TaskInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceId")]
         public string TaskInstanceId{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 扫描范围（full:全量扫描 incre：变更扫描）
         /// </summary>
-        [JsonProperty("ScanRange")]
+        [Newtonsoft.Json.JsonProperty("ScanRange")]
         public string ScanRange{ get; set; }
 
 

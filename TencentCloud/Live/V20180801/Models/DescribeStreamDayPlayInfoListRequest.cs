@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamDayPlayInfoListRequest : AbstractModel
+    public class DescribeStreamDayPlayInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日期，格式：YYYY-mm-dd。
         /// 第二天凌晨3点出昨天的数据，建议在这个时间点之后查询最新数据。支持最近3个月的数据查询。
         /// </summary>
-        [JsonProperty("DayTime")]
+        [Newtonsoft.Json.JsonProperty("DayTime")]
         public string DayTime{ get; set; }
 
         /// <summary>
         /// 播放域名。
         /// </summary>
-        [JsonProperty("PlayDomain")]
+        [Newtonsoft.Json.JsonProperty("PlayDomain")]
         public string PlayDomain{ get; set; }
 
         /// <summary>
         /// 页号，范围[1,1000]，默认值是1。
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// 每页个数，范围[100,1000]，默认值是1000。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// Oversea：则查询国外数据，
         /// 默认：查询国内+国外的数据。
         /// </summary>
-        [JsonProperty("MainlandOrOversea")]
+        [Newtonsoft.Json.JsonProperty("MainlandOrOversea")]
         public string MainlandOrOversea{ get; set; }
 
         /// <summary>
         /// 服务名称，可选值包括LVB(标准直播)，LEB(快直播)，不填则查LVB+LEB总值。
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
 

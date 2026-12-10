@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProductRequest : AbstractModel
+    public class CreateProductRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产器型号(APP产品,为APP包名)
         /// </summary>
-        [JsonProperty("ProductModel")]
+        [Newtonsoft.Json.JsonProperty("ProductModel")]
         public string ProductModel{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// 仅支持中文、英文、数字、下划线，不超过32个字符
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 产品描述信息
         /// 不支持单引号、双引号、退格符、回车符、换行符、制表符、反斜杠、下划线、“%”、“#”、“$”，不超过128字符
         /// </summary>
-        [JsonProperty("ProductDescription")]
+        [Newtonsoft.Json.JsonProperty("ProductDescription")]
         public string ProductDescription{ get; set; }
 
         /// <summary>
         /// 设备功能码（ypsxth:音频双向通话 ，spdxth:视频单向通话）
         /// </summary>
-        [JsonProperty("Features")]
+        [Newtonsoft.Json.JsonProperty("Features")]
         public string[] Features{ get; set; }
 
         /// <summary>
         /// 主芯片产商ID
         /// </summary>
-        [JsonProperty("ChipManufactureId")]
+        [Newtonsoft.Json.JsonProperty("ChipManufactureId")]
         public string ChipManufactureId{ get; set; }
 
         /// <summary>
         /// 主芯片ID
         /// </summary>
-        [JsonProperty("ChipId")]
+        [Newtonsoft.Json.JsonProperty("ChipId")]
         public string ChipId{ get; set; }
 
         /// <summary>
@@ -70,31 +68,31 @@ namespace TencentCloud.Iotvideo.V20191126.Models
         /// Europe（欧洲）
         /// Other-Overseas（其他境外地区）
         /// </summary>
-        [JsonProperty("ProductRegion")]
+        [Newtonsoft.Json.JsonProperty("ProductRegion")]
         public string ProductRegion{ get; set; }
 
         /// <summary>
         /// 设备类型, 0-普通视频设备，1-NVR设备
         /// </summary>
-        [JsonProperty("ProductCate")]
+        [Newtonsoft.Json.JsonProperty("ProductCate")]
         public ulong? ProductCate{ get; set; }
 
         /// <summary>
         /// 接入模型，bit0是0：公版小程序未接入，bit0是1：公版小程序已接入
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public long? AccessMode{ get; set; }
 
         /// <summary>
         /// Linux,Android,Liteos等系统
         /// </summary>
-        [JsonProperty("Os")]
+        [Newtonsoft.Json.JsonProperty("Os")]
         public string Os{ get; set; }
 
         /// <summary>
         /// 芯片架构，只是针对操作系统为android的
         /// </summary>
-        [JsonProperty("ChipArch")]
+        [Newtonsoft.Json.JsonProperty("ChipArch")]
         public string ChipArch{ get; set; }
 
 

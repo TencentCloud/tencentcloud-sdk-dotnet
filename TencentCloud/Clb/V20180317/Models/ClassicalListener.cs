@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClassicalListener : AbstractModel
+    public class ClassicalListener : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>负载均衡监听器ID</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>负载均衡监听器端口</p>
         /// </summary>
-        [JsonProperty("ListenerPort")]
+        [Newtonsoft.Json.JsonProperty("ListenerPort")]
         public long? ListenerPort{ get; set; }
 
         /// <summary>
         /// <p>监听器后端转发端口</p>
         /// </summary>
-        [JsonProperty("InstancePort")]
+        [Newtonsoft.Json.JsonProperty("InstancePort")]
         public long? InstancePort{ get; set; }
 
         /// <summary>
         /// <p>监听器名称</p>
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// <p>监听器协议类型</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>会话保持时间</p>
         /// </summary>
-        [JsonProperty("SessionExpire")]
+        [Newtonsoft.Json.JsonProperty("SessionExpire")]
         public long? SessionExpire{ get; set; }
 
         /// <summary>
         /// <p>是否开启了健康检查：1（开启）、0（关闭）</p>
         /// </summary>
-        [JsonProperty("HealthSwitch")]
+        [Newtonsoft.Json.JsonProperty("HealthSwitch")]
         public long? HealthSwitch{ get; set; }
 
         /// <summary>
         /// <p>响应超时时间</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("TimeOut")]
+        [Newtonsoft.Json.JsonProperty("TimeOut")]
         public long? TimeOut{ get; set; }
 
         /// <summary>
         /// <p>检查间隔</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public long? IntervalTime{ get; set; }
 
         /// <summary>
         /// <p>健康阈值</p>
         /// </summary>
-        [JsonProperty("HealthNum")]
+        [Newtonsoft.Json.JsonProperty("HealthNum")]
         public long? HealthNum{ get; set; }
 
         /// <summary>
         /// <p>不健康阈值</p>
         /// </summary>
-        [JsonProperty("UnhealthNum")]
+        [Newtonsoft.Json.JsonProperty("UnhealthNum")]
         public long? UnhealthNum{ get; set; }
 
         /// <summary>
         /// <p>传统型公网负载均衡 监听器的请求均衡方法。空字符串或wrr 表示按权重轮询，ip_hash 表示根据访问的源 IP 进行一致性哈希方式来分发，least_conn表示按最小连接数。</p>
         /// </summary>
-        [JsonProperty("HttpHash")]
+        [Newtonsoft.Json.JsonProperty("HttpHash")]
         public string HttpHash{ get; set; }
 
         /// <summary>
         /// <p>传统型公网负载均衡的 HTTP、HTTPS 监听器的健康检查返回码。具体可参考创建监听器中对该字段的解释</p>
         /// </summary>
-        [JsonProperty("HttpCode")]
+        [Newtonsoft.Json.JsonProperty("HttpCode")]
         public long? HttpCode{ get; set; }
 
         /// <summary>
         /// <p>传统型公网负载均衡的 HTTP、HTTPS 监听器的健康检查路径</p>
         /// </summary>
-        [JsonProperty("HttpCheckPath")]
+        [Newtonsoft.Json.JsonProperty("HttpCheckPath")]
         public string HttpCheckPath{ get; set; }
 
         /// <summary>
         /// <p>传统型公网负载均衡的 HTTPS 监听器的认证方式</p>
         /// </summary>
-        [JsonProperty("SSLMode")]
+        [Newtonsoft.Json.JsonProperty("SSLMode")]
         public string SSLMode{ get; set; }
 
         /// <summary>
         /// <p>传统型公网负载均衡的 HTTPS 监听器的服务端证书 ID</p>
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// <p>传统型公网负载均衡的 HTTPS 监听器的客户端证书 ID</p>
         /// </summary>
-        [JsonProperty("CertCaId")]
+        [Newtonsoft.Json.JsonProperty("CertCaId")]
         public string CertCaId{ get; set; }
 
         /// <summary>
         /// <p>监听器的状态，0 表示创建中，1 表示运行中</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

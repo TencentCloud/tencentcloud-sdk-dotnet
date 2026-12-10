@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeRunExecution : AbstractModel
+    public class NodeRunExecution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>批次运行汇总</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BatchRunSummary")]
+        [Newtonsoft.Json.JsonProperty("BatchRunSummary")]
         public BatchRunSummary BatchRunSummary{ get; set; }
 
         /// <summary>
         /// <p>结束时间（毫秒时间戳）</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>开始时间（毫秒时间戳）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
 

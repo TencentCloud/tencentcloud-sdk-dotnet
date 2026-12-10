@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessImageAsyncInput : AbstractModel
+    public class ProcessImageAsyncInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>图片处理的FileId。</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>图片URL。</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>图片处理参数。</p>
         /// </summary>
-        [JsonProperty("ImageTaskInput")]
+        [Newtonsoft.Json.JsonProperty("ImageTaskInput")]
         public ProcessImageAsyncTaskInput ImageTaskInput{ get; set; }
 
         /// <summary>
         /// <p>图片处理任务的输出媒体文件配置。</p>
         /// </summary>
-        [JsonProperty("OutputConfig")]
+        [Newtonsoft.Json.JsonProperty("OutputConfig")]
         public ProcessImageAsyncOutputConfig OutputConfig{ get; set; }
 
 

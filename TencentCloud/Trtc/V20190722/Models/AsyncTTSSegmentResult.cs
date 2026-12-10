@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsyncTTSSegmentResult : AbstractModel
+    public class AsyncTTSSegmentResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>分段文本</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>音频下载url</p>
         /// </summary>
-        [JsonProperty("AudioDownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioDownloadUrl")]
         public string AudioDownloadUrl{ get; set; }
 
         /// <summary>
         /// <p>音频时长</p><p>单位：ms</p>
         /// </summary>
-        [JsonProperty("DurationMs")]
+        [Newtonsoft.Json.JsonProperty("DurationMs")]
         public ulong? DurationMs{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePeriodInfo : AbstractModel
+    public class UpdatePeriodInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文档更新频率类型：0不更新 -H 小时粒度,当前仅支持24(1天)，72(3天)，168(7天) 仅source=2 腾讯文档类型有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatePeriodH")]
+        [Newtonsoft.Json.JsonProperty("UpdatePeriodH")]
         public ulong? UpdatePeriodH{ get; set; }
 
 

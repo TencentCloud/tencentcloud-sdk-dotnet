@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtherConfig : AbstractModel
+    public class OtherConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// es的yml额外配置
         /// </summary>
-        [JsonProperty("EsConfig")]
+        [Newtonsoft.Json.JsonProperty("EsConfig")]
         public string EsConfig{ get; set; }
 
         /// <summary>
         /// es的jvm heap config
         /// </summary>
-        [JsonProperty("JvmHeapConfig")]
+        [Newtonsoft.Json.JsonProperty("JvmHeapConfig")]
         public string JvmHeapConfig{ get; set; }
 
 

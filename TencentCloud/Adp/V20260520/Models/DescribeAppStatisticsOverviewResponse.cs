@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppStatisticsOverviewResponse : AbstractModel
+    public class DescribeAppStatisticsOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>首 tokens 平均耗时（毫秒）</p>
         /// </summary>
-        [JsonProperty("AvgFirstTokenTime")]
+        [Newtonsoft.Json.JsonProperty("AvgFirstTokenTime")]
         public string AvgFirstTokenTime{ get; set; }
 
         /// <summary>
         /// <p>总 tokens 平均耗时（毫秒）</p>
         /// </summary>
-        [JsonProperty("AvgTotalTokenTime")]
+        [Newtonsoft.Json.JsonProperty("AvgTotalTokenTime")]
         public string AvgTotalTokenTime{ get; set; }
 
         /// <summary>
         /// <p>应用调用成功率（百分比，0~100）</p>
         /// </summary>
-        [JsonProperty("CallSuccessRate")]
+        [Newtonsoft.Json.JsonProperty("CallSuccessRate")]
         public float? CallSuccessRate{ get; set; }
 
         /// <summary>
         /// <p>回复类型分布列表；按 app_type 统计，已补全所有回复方式并按固定顺序返回，无数据的回复方式 call_count 为 0</p>
         /// </summary>
-        [JsonProperty("ReplyTypeDistributionList")]
+        [Newtonsoft.Json.JsonProperty("ReplyTypeDistributionList")]
         public Distribution[] ReplyTypeDistributionList{ get; set; }
 
         /// <summary>
         /// <p>总调用次数</p>
         /// </summary>
-        [JsonProperty("TotalCallCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCallCount")]
         public string TotalCallCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

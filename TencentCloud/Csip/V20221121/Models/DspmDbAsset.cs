@@ -17,247 +17,245 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmDbAsset : AbstractModel
+    public class DspmDbAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产实例Id</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>资产类型</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>资产名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>账号数</p>
         /// </summary>
-        [JsonProperty("AccountCount")]
+        [Newtonsoft.Json.JsonProperty("AccountCount")]
         public long? AccountCount{ get; set; }
 
         /// <summary>
         /// <p>公网访问地址，如果有多个，使用&#39;;&#39;分割</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>内网访问地址，如果有多个，使用&#39;;&#39;分割</p>
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// <p>广域网域名地址，如果有多个，使用&#39;;&#39;分割</p>
         /// </summary>
-        [JsonProperty("WanDomain")]
+        [Newtonsoft.Json.JsonProperty("WanDomain")]
         public string WanDomain{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>资产所在vpc的vpcid</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>资产所在vpc的vpc名</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>资产所在vpc子网的subnetid</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>资产所在vpc子网名</p>
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// <p>实例状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>管理者信息。</p>
         /// </summary>
-        [JsonProperty("Manager")]
+        [Newtonsoft.Json.JsonProperty("Manager")]
         public DspmUinUser[] Manager{ get; set; }
 
         /// <summary>
         /// <p>是否绑定身份。0-未绑定 1-已绑定</p>
         /// </summary>
-        [JsonProperty("BindIdentify")]
+        [Newtonsoft.Json.JsonProperty("BindIdentify")]
         public long? BindIdentify{ get; set; }
 
         /// <summary>
         /// <p>是否管理员</p>
         /// </summary>
-        [JsonProperty("IsManager")]
+        [Newtonsoft.Json.JsonProperty("IsManager")]
         public long? IsManager{ get; set; }
 
         /// <summary>
         /// <p>风险统计信息</p>
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public DspmRiskCount RiskCount{ get; set; }
 
         /// <summary>
         /// <p>安全建议。<br>Resolve 立即解决<br>Reinforcement 加固<br>None 暂无异常</p>
         /// </summary>
-        [JsonProperty("SafetyAdvice")]
+        [Newtonsoft.Json.JsonProperty("SafetyAdvice")]
         public string SafetyAdvice{ get; set; }
 
         /// <summary>
         /// <p>日志投递状态。<br>0-投递关闭 1-投递打开 2-投递开通中 3-投递关闭中</p>
         /// </summary>
-        [JsonProperty("LogDeliveryStatus")]
+        [Newtonsoft.Json.JsonProperty("LogDeliveryStatus")]
         public long? LogDeliveryStatus{ get; set; }
 
         /// <summary>
         /// <p>是否支持日志投递。0-不支持 1-支持</p>
         /// </summary>
-        [JsonProperty("LogDeliverySupported")]
+        [Newtonsoft.Json.JsonProperty("LogDeliverySupported")]
         public long? LogDeliverySupported{ get; set; }
 
         /// <summary>
         /// <p>数据扫描信息</p>
         /// </summary>
-        [JsonProperty("DataScanInfo")]
+        [Newtonsoft.Json.JsonProperty("DataScanInfo")]
         public DspmAssetDataScanDetail DataScanInfo{ get; set; }
 
         /// <summary>
         /// <p>资产所属账号app id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>账号昵称</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>资产所属账号uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>安全分析状态（0-关闭 1-打开 2-开通中 3-关闭中）</p>
         /// </summary>
-        [JsonProperty("SecurityAnalyseStatus")]
+        [Newtonsoft.Json.JsonProperty("SecurityAnalyseStatus")]
         public long? SecurityAnalyseStatus{ get; set; }
 
         /// <summary>
         /// <p>当前实例的总日志数</p>
         /// </summary>
-        [JsonProperty("TotalAuditLogs")]
+        [Newtonsoft.Json.JsonProperty("TotalAuditLogs")]
         public ulong? TotalAuditLogs{ get; set; }
 
         /// <summary>
         /// <p>日志审计禁止开通的原因，可选值：VersionNotSupportLogSubscription, InstanceIsUpgrading, CdbRuleAuditEnabled, AssetNotExists</p>
         /// </summary>
-        [JsonProperty("LogDeliveryDisableReason")]
+        [Newtonsoft.Json.JsonProperty("LogDeliveryDisableReason")]
         public string LogDeliveryDisableReason{ get; set; }
 
         /// <summary>
         /// <p>日志审计禁止开通时的详细说明</p>
         /// </summary>
-        [JsonProperty("LogDeliveryDisableMessage")]
+        [Newtonsoft.Json.JsonProperty("LogDeliveryDisableMessage")]
         public string LogDeliveryDisableMessage{ get; set; }
 
         /// <summary>
         /// <p>在线日志的起始时间戳，精确到秒</p>
         /// </summary>
-        [JsonProperty("OldestOnlineLogTimestamp")]
+        [Newtonsoft.Json.JsonProperty("OldestOnlineLogTimestamp")]
         public ulong? OldestOnlineLogTimestamp{ get; set; }
 
         /// <summary>
         /// <p>在线日志的最新时间戳，精确到秒</p>
         /// </summary>
-        [JsonProperty("NewestOnlineLogTimestamp")]
+        [Newtonsoft.Json.JsonProperty("NewestOnlineLogTimestamp")]
         public ulong? NewestOnlineLogTimestamp{ get; set; }
 
         /// <summary>
         /// <p>操作错误信息</p>
         /// </summary>
-        [JsonProperty("OperationErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("OperationErrorMsg")]
         public string OperationErrorMsg{ get; set; }
 
         /// <summary>
         /// <p>是否支持账号操作。0 不支持；1 支持</p>
         /// </summary>
-        [JsonProperty("AccountOptSupported")]
+        [Newtonsoft.Json.JsonProperty("AccountOptSupported")]
         public long? AccountOptSupported{ get; set; }
 
         /// <summary>
         /// <p>实例类型</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
         /// <summary>
         /// <p>集群类型（MongoDB），与云接口 DescribeDBInstances 的 ClusterType 一致：0-副本集 1-分片；非 MongoDB 资产固定 0</p>
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public long? ClusterType{ get; set; }
 
         /// <summary>
         /// <p>是否支持敏感数据识别。0 不支持；1 支持</p>
         /// </summary>
-        [JsonProperty("IdentifyScanSupported")]
+        [Newtonsoft.Json.JsonProperty("IdentifyScanSupported")]
         public long? IdentifyScanSupported{ get; set; }
 
         /// <summary>
         /// <p>集群ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>数据库版本</p>
         /// </summary>
-        [JsonProperty("DbVersion")]
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
         public string DbVersion{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRecordingRuleYamlTaskRequest : AbstractModel
+    public class DeleteRecordingRuleYamlTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("YamlId")]
+        [Newtonsoft.Json.JsonProperty("YamlId")]
         public string YamlId{ get; set; }
 
         /// <summary>
         /// <p>源指标主题id</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
 

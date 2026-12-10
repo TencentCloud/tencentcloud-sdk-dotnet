@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Chdfs.V20190718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMountPointRequest : AbstractModel
+    public class DeleteMountPointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 挂载点ID
         /// </summary>
-        [JsonProperty("MountPointId")]
+        [Newtonsoft.Json.JsonProperty("MountPointId")]
         public string MountPointId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CpuSummaryItem : AbstractModel
+    public class CpuSummaryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CPU 总核数（headCpu + cpu × replicas 的总和）</p>
         /// </summary>
-        [JsonProperty("TotalCpuCores")]
+        [Newtonsoft.Json.JsonProperty("TotalCpuCores")]
         public long? TotalCpuCores{ get; set; }
 
         /// <summary>
         /// <p>内存总量（headMem + mem × replicas 的总和，单位 GB）</p>
         /// </summary>
-        [JsonProperty("TotalMemoryGB")]
+        [Newtonsoft.Json.JsonProperty("TotalMemoryGB")]
         public long? TotalMemoryGB{ get; set; }
 
         /// <summary>
         /// <p>运行中的副本总数</p>
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
 

@@ -17,158 +17,156 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcResource : AbstractModel
+    public class VpcResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 私有网络的CIDR
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 子网个数
         /// </summary>
-        [JsonProperty("SubnetNum")]
+        [Newtonsoft.Json.JsonProperty("SubnetNum")]
         public ulong? SubnetNum{ get; set; }
 
         /// <summary>
         /// NAT个数
         /// </summary>
-        [JsonProperty("NatNum")]
+        [Newtonsoft.Json.JsonProperty("NatNum")]
         public ulong? NatNum{ get; set; }
 
         /// <summary>
         /// VPC状态
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 是否开启监控
         /// </summary>
-        [JsonProperty("MonitorFlag")]
+        [Newtonsoft.Json.JsonProperty("MonitorFlag")]
         public bool? MonitorFlag{ get; set; }
 
         /// <summary>
         /// 物理机个数
         /// </summary>
-        [JsonProperty("CpmNum")]
+        [Newtonsoft.Json.JsonProperty("CpmNum")]
         public ulong? CpmNum{ get; set; }
 
         /// <summary>
         /// 可用IP个数
         /// </summary>
-        [JsonProperty("LeaveIpNum")]
+        [Newtonsoft.Json.JsonProperty("LeaveIpNum")]
         public ulong? LeaveIpNum{ get; set; }
 
         /// <summary>
         /// 负载均衡个数
         /// </summary>
-        [JsonProperty("LbNum")]
+        [Newtonsoft.Json.JsonProperty("LbNum")]
         public ulong? LbNum{ get; set; }
 
         /// <summary>
         /// 流量镜像网关个数
         /// </summary>
-        [JsonProperty("TrafficMirrorNum")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorNum")]
         public ulong? TrafficMirrorNum{ get; set; }
 
         /// <summary>
         /// 弹性IP个数
         /// </summary>
-        [JsonProperty("EipNum")]
+        [Newtonsoft.Json.JsonProperty("EipNum")]
         public ulong? EipNum{ get; set; }
 
         /// <summary>
         /// 专线网关个数
         /// </summary>
-        [JsonProperty("PlgwNum")]
+        [Newtonsoft.Json.JsonProperty("PlgwNum")]
         public ulong? PlgwNum{ get; set; }
 
         /// <summary>
         /// 专线通道个数
         /// </summary>
-        [JsonProperty("PlvpNum")]
+        [Newtonsoft.Json.JsonProperty("PlvpNum")]
         public ulong? PlvpNum{ get; set; }
 
         /// <summary>
         /// ssl vpn网关个数
         /// </summary>
-        [JsonProperty("SslVpnGwNum")]
+        [Newtonsoft.Json.JsonProperty("SslVpnGwNum")]
         public ulong? SslVpnGwNum{ get; set; }
 
         /// <summary>
         /// 对等链接个数
         /// </summary>
-        [JsonProperty("VpcPeerNum")]
+        [Newtonsoft.Json.JsonProperty("VpcPeerNum")]
         public ulong? VpcPeerNum{ get; set; }
 
         /// <summary>
         /// ipsec vpn网关个数
         /// </summary>
-        [JsonProperty("IpsecVpnGwNum")]
+        [Newtonsoft.Json.JsonProperty("IpsecVpnGwNum")]
         public ulong? IpsecVpnGwNum{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 是否老专区VPC
         /// </summary>
-        [JsonProperty("IsOld")]
+        [Newtonsoft.Json.JsonProperty("IsOld")]
         public bool? IsOld{ get; set; }
 
         /// <summary>
         /// 云联网服务个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CcnServiceNum")]
+        [Newtonsoft.Json.JsonProperty("CcnServiceNum")]
         public ulong? CcnServiceNum{ get; set; }
 
         /// <summary>
         /// VPC允许创建的对等连接个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcPeerLimitToAllRegion")]
+        [Newtonsoft.Json.JsonProperty("VpcPeerLimitToAllRegion")]
         public ulong? VpcPeerLimitToAllRegion{ get; set; }
 
         /// <summary>
         /// VPC允许创建的同地域的对等连接的个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcPeerLimitToSameRegion")]
+        [Newtonsoft.Json.JsonProperty("VpcPeerLimitToSameRegion")]
         public ulong? VpcPeerLimitToSameRegion{ get; set; }
 
         /// <summary>
         /// 整型私有网络ID
         /// </summary>
-        [JsonProperty("IntVpcId")]
+        [Newtonsoft.Json.JsonProperty("IntVpcId")]
         public ulong? IntVpcId{ get; set; }
 
 

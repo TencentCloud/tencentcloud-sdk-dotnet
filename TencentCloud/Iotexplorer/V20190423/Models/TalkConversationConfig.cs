@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TalkConversationConfig : AbstractModel
+    public class TalkConversationConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 欢迎语
         /// </summary>
-        [JsonProperty("WelcomeMessage")]
+        [Newtonsoft.Json.JsonProperty("WelcomeMessage")]
         public string WelcomeMessage{ get; set; }
 
         /// <summary>
         /// 欢迎语优先级。`0`=默认，`1`=高优不可打断
         /// </summary>
-        [JsonProperty("WelcomeMessagePriority")]
+        [Newtonsoft.Json.JsonProperty("WelcomeMessagePriority")]
         public long? WelcomeMessagePriority{ get; set; }
 
         /// <summary>
         /// 智能打断模式。`0`=服务端自动打断，`1`=端上发送打断信令
         /// </summary>
-        [JsonProperty("InterruptMode")]
+        [Newtonsoft.Json.JsonProperty("InterruptMode")]
         public long? InterruptMode{ get; set; }
 
         /// <summary>
         /// 打断词列表。AI 说话期间，仅当用户说出列表中的词才打断 AI；不会触发新的回复
         /// </summary>
-        [JsonProperty("InterruptWordList")]
+        [Newtonsoft.Json.JsonProperty("InterruptWordList")]
         public string[] InterruptWordList{ get; set; }
 
 

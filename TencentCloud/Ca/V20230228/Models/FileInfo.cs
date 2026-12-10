@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ca.V20230228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileInfo : AbstractModel
+    public class FileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// BASE64编码后的文件内容
         /// </summary>
-        [JsonProperty("FileBody")]
+        [Newtonsoft.Json.JsonProperty("FileBody")]
         public string FileBody{ get; set; }
 
         /// <summary>
         /// 文件名及类型，最大长度不超过200字符
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
 

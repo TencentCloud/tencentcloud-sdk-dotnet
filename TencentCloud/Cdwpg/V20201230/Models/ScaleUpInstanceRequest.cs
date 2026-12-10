@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleUpInstanceRequest : AbstractModel
+    public class ScaleUpInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群唯一ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 变更资源类型
         /// </summary>
-        [JsonProperty("Case")]
+        [Newtonsoft.Json.JsonProperty("Case")]
         public string Case{ get; set; }
 
         /// <summary>
         /// 修改的参数
         /// </summary>
-        [JsonProperty("ModifySpec")]
+        [Newtonsoft.Json.JsonProperty("ModifySpec")]
         public CNResourceSpec ModifySpec{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
 

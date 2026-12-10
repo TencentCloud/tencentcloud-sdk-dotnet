@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeviceResponse : AbstractModel
+    public class CreateDeviceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备编码
         /// </summary>
-        [JsonProperty("DeviceCode")]
+        [Newtonsoft.Json.JsonProperty("DeviceCode")]
         public string DeviceCode{ get; set; }
 
         /// <summary>
         /// 设备唯一标识
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 设备虚拟组信息，仅在创建NVR时返回该值
         /// </summary>
-        [JsonProperty("VirtualGroupId")]
+        [Newtonsoft.Json.JsonProperty("VirtualGroupId")]
         public string VirtualGroupId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

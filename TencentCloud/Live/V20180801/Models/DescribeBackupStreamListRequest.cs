@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupStreamListRequest : AbstractModel
+    public class DescribeBackupStreamListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流名称，用于精确查询。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
 

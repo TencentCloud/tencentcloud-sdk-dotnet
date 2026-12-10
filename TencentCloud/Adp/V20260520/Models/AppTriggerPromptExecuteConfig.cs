@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppTriggerPromptExecuteConfig : AbstractModel
+    public class AppTriggerPromptExecuteConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>触发器执行提示词</p>
         /// </summary>
-        [JsonProperty("ExecutePrompt")]
+        [Newtonsoft.Json.JsonProperty("ExecutePrompt")]
         public string ExecutePrompt{ get; set; }
 
         /// <summary>
         /// <p>api参数绑定</p>
         /// </summary>
-        [JsonProperty("ParamBindingsApi")]
+        [Newtonsoft.Json.JsonProperty("ParamBindingsApi")]
         public AppTriggerParamBindingConfig ParamBindingsApi{ get; set; }
 
 

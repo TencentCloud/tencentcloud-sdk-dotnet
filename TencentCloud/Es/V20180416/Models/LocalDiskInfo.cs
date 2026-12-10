@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LocalDiskInfo : AbstractModel
+    public class LocalDiskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本地盘类型<li>LOCAL_SATA：大数据型</li><li>NVME_SSD：高IO型</li>
         /// </summary>
-        [JsonProperty("LocalDiskType")]
+        [Newtonsoft.Json.JsonProperty("LocalDiskType")]
         public string LocalDiskType{ get; set; }
 
         /// <summary>
         /// 本地盘单盘大小
         /// </summary>
-        [JsonProperty("LocalDiskSize")]
+        [Newtonsoft.Json.JsonProperty("LocalDiskSize")]
         public ulong? LocalDiskSize{ get; set; }
 
         /// <summary>
         /// 本地盘块数
         /// </summary>
-        [JsonProperty("LocalDiskCount")]
+        [Newtonsoft.Json.JsonProperty("LocalDiskCount")]
         public ulong? LocalDiskCount{ get; set; }
 
 

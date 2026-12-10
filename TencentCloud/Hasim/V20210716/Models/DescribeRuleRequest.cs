@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRuleRequest : AbstractModel
+    public class DescribeRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动化规则ID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
 

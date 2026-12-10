@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextOutputID : AbstractModel
+    public class TextOutputID : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接入业务的唯一ID
         /// </summary>
-        [JsonProperty("MsgID")]
+        [Newtonsoft.Json.JsonProperty("MsgID")]
         public string MsgID{ get; set; }
 
         /// <summary>
         /// 用户账号uin，对应请求协议里的Content.User.Uin。旁路结果有回带，串联结果无该字段
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
 

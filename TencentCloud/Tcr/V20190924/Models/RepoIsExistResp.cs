@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RepoIsExistResp : AbstractModel
+    public class RepoIsExistResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库是否存在
         /// </summary>
-        [JsonProperty("IsExist")]
+        [Newtonsoft.Json.JsonProperty("IsExist")]
         public bool? IsExist{ get; set; }
 
 

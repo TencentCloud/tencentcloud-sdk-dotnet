@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIpCount : AbstractModel
+    public class DspmIpCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问Ip个数
         /// </summary>
-        [JsonProperty("IpCount")]
+        [Newtonsoft.Json.JsonProperty("IpCount")]
         public long? IpCount{ get; set; }
 
         /// <summary>
         /// 未打标公网Ip个数
         /// </summary>
-        [JsonProperty("UnmarkedPublicIpCount")]
+        [Newtonsoft.Json.JsonProperty("UnmarkedPublicIpCount")]
         public long? UnmarkedPublicIpCount{ get; set; }
 
         /// <summary>
         /// 内网Ip个数
         /// </summary>
-        [JsonProperty("PrivateIpCount")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpCount")]
         public long? PrivateIpCount{ get; set; }
 
 

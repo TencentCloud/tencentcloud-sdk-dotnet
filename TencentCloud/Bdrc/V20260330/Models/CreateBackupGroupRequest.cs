@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackupGroupRequest : AbstractModel
+    public class CreateBackupGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要创建备份组的云硬盘ID列表。
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
         /// 备份组的名称
         /// </summary>
-        [JsonProperty("BackupGroupName")]
+        [Newtonsoft.Json.JsonProperty("BackupGroupName")]
         public string BackupGroupName{ get; set; }
 
         /// <summary>
         /// 指定备份组到期时间，ISO 8601 格式字符串，如 2026-01-01T00:00:00+08:00。如果未传入该参数，默认为永久保留。
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
 

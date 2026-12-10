@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficGray : AbstractModel
+    public class TrafficGray : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量灰度规则，按比例灰度或预热方式
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 按比例灰度的百分比值1-100
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public long? Percent{ get; set; }
 
         /// <summary>
         /// 预热的间隔
         /// </summary>
-        [JsonProperty("IntervalSecond")]
+        [Newtonsoft.Json.JsonProperty("IntervalSecond")]
         public long? IntervalSecond{ get; set; }
 
         /// <summary>
         /// 预热的曲度
         /// </summary>
-        [JsonProperty("Curvature")]
+        [Newtonsoft.Json.JsonProperty("Curvature")]
         public long? Curvature{ get; set; }
 
 

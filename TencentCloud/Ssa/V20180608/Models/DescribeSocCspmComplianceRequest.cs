@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSocCspmComplianceRequest : AbstractModel
+    public class DescribeSocCspmComplianceRequest : TencentCloud.Common.AbstractModel
     {
         
 

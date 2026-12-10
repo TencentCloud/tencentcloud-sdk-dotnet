@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceResponse : AbstractModel
+    public class DescribeInstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,123 +29,123 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// PRO  专业版
         /// PLATINUM 铂金版
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 主题数量
         /// </summary>
-        [JsonProperty("TopicNum")]
+        [Newtonsoft.Json.JsonProperty("TopicNum")]
         public long? TopicNum{ get; set; }
 
         /// <summary>
         /// 实例最大主题数量
         /// </summary>
-        [JsonProperty("TopicNumLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumLimit")]
         public long? TopicNumLimit{ get; set; }
 
         /// <summary>
         /// 消费组数量
         /// </summary>
-        [JsonProperty("GroupNum")]
+        [Newtonsoft.Json.JsonProperty("GroupNum")]
         public long? GroupNum{ get; set; }
 
         /// <summary>
         /// 实例最大消费组数量
         /// </summary>
-        [JsonProperty("GroupNumLimit")]
+        [Newtonsoft.Json.JsonProperty("GroupNumLimit")]
         public long? GroupNumLimit{ get; set; }
 
         /// <summary>
         /// 消息保留时间，小时为单位
         /// </summary>
-        [JsonProperty("MessageRetention")]
+        [Newtonsoft.Json.JsonProperty("MessageRetention")]
         public long? MessageRetention{ get; set; }
 
         /// <summary>
         /// 最大可调整消息保留时间，小时为单位
         /// </summary>
-        [JsonProperty("RetentionUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("RetentionUpperLimit")]
         public long? RetentionUpperLimit{ get; set; }
 
         /// <summary>
         /// 最小可调整消息保留时间，小时为单位
         /// </summary>
-        [JsonProperty("RetentionLowerLimit")]
+        [Newtonsoft.Json.JsonProperty("RetentionLowerLimit")]
         public long? RetentionLowerLimit{ get; set; }
 
         /// <summary>
         /// TPS限流值
         /// </summary>
-        [JsonProperty("TpsLimit")]
+        [Newtonsoft.Json.JsonProperty("TpsLimit")]
         public long? TpsLimit{ get; set; }
 
         /// <summary>
         /// 弹性TPS限流值
         /// </summary>
-        [JsonProperty("ScaledTpsLimit")]
+        [Newtonsoft.Json.JsonProperty("ScaledTpsLimit")]
         public long? ScaledTpsLimit{ get; set; }
 
         /// <summary>
         /// 延迟消息最长时间，小时为单位
         /// </summary>
-        [JsonProperty("MaxMessageDelay")]
+        [Newtonsoft.Json.JsonProperty("MaxMessageDelay")]
         public long? MaxMessageDelay{ get; set; }
 
         /// <summary>
         /// 创建时间，**Unix时间戳（毫秒）**
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public long? CreatedTime{ get; set; }
 
         /// <summary>
         /// 消息发送接收比例
         /// </summary>
-        [JsonProperty("SendReceiveRatio")]
+        [Newtonsoft.Json.JsonProperty("SendReceiveRatio")]
         public float? SendReceiveRatio{ get; set; }
 
         /// <summary>
         /// 标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
         /// <summary>
         /// 接入点列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndpointList")]
+        [Newtonsoft.Json.JsonProperty("EndpointList")]
         public Endpoint[] EndpointList{ get; set; }
 
         /// <summary>
         /// 主题队列数上限
         /// </summary>
-        [JsonProperty("TopicQueueNumUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicQueueNumUpperLimit")]
         public long? TopicQueueNumUpperLimit{ get; set; }
 
         /// <summary>
         /// 主题队列数下限
         /// </summary>
-        [JsonProperty("TopicQueueNumLowerLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicQueueNumLowerLimit")]
         public long? TopicQueueNumLowerLimit{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
@@ -163,13 +161,13 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// - MODIFY_FAILURE：变配失败
         /// - DELETING：删除中
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// 实例规格
         /// </summary>
-        [JsonProperty("SkuCode")]
+        [Newtonsoft.Json.JsonProperty("SkuCode")]
         public string SkuCode{ get; set; }
 
         /// <summary>
@@ -178,13 +176,13 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// - POSTPAID：后付费按量计费
         /// - PREPAID：预付费包年包月
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 是否开启弹性TPS
         /// </summary>
-        [JsonProperty("ScaledTpsEnabled")]
+        [Newtonsoft.Json.JsonProperty("ScaledTpsEnabled")]
         public bool? ScaledTpsEnabled{ get; set; }
 
         /// <summary>
@@ -193,66 +191,66 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// - 0: 不自动续费
         /// - 1: 自动续费
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// 到期时间，**Unix时间戳（毫秒）**
         /// </summary>
-        [JsonProperty("ExpiryTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiryTime")]
         public long? ExpiryTime{ get; set; }
 
         /// <summary>
         /// 角色数量限制
         /// </summary>
-        [JsonProperty("RoleNumLimit")]
+        [Newtonsoft.Json.JsonProperty("RoleNumLimit")]
         public long? RoleNumLimit{ get; set; }
 
         /// <summary>
         /// 是否开启 ACL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AclEnabled")]
+        [Newtonsoft.Json.JsonProperty("AclEnabled")]
         public bool? AclEnabled{ get; set; }
 
         /// <summary>
         /// topic个数免费额度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicNumLowerLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumLowerLimit")]
         public long? TopicNumLowerLimit{ get; set; }
 
         /// <summary>
         /// 最大可设置的topic个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TopicNumUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumUpperLimit")]
         public long? TopicNumUpperLimit{ get; set; }
 
         /// <summary>
         /// 所属可用区列表，参考 [DescribeZones](https://cloud.tencent.com/document/product/1596/77929) 接口返回中的 [ZoneInfo](https://cloud.tencent.com/document/api/1596/77932#ZoneInfo) 数据结构。
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public long?[] ZoneIds{ get; set; }
 
         /// <summary>
         /// proxy节点数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// proxy调度详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneScheduledList")]
+        [Newtonsoft.Json.JsonProperty("ZoneScheduledList")]
         public ZoneScheduledItem[] ZoneScheduledList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

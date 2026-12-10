@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecuteTaskRequest : AbstractModel
+    public class ExecuteTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要执行的任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
 

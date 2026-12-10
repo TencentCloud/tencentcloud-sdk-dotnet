@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceManualInstanceConfig : AbstractModel
+    public class InferenceManualInstanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 固定实例数量。
         /// </summary>
-        [JsonProperty("FixedInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("FixedInstanceCount")]
         public long? FixedInstanceCount{ get; set; }
 
 

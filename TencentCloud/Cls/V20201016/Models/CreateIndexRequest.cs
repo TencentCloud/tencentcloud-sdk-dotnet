@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIndexRequest : AbstractModel
+    public class CreateIndexRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志主题Id。
         /// - 通过[获取日志主题列表](https://cloud.tencent.com/document/product/614/56454)获取日志主题Id。
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 索引规则
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public RuleInfo Rule{ get; set; }
 
         /// <summary>
         /// 是否生效，默认为true
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// * false:不包含
         /// * true:包含
         /// </summary>
-        [JsonProperty("IncludeInternalFields")]
+        [Newtonsoft.Json.JsonProperty("IncludeInternalFields")]
         public bool? IncludeInternalFields{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// * 1:包含所有元数据字段
         /// * 2:不包含任何元数据字段
         /// </summary>
-        [JsonProperty("MetadataFlag")]
+        [Newtonsoft.Json.JsonProperty("MetadataFlag")]
         public ulong? MetadataFlag{ get; set; }
 
         /// <summary>
         /// 自定义日志解析异常存储字段。
         /// </summary>
-        [JsonProperty("CoverageField")]
+        [Newtonsoft.Json.JsonProperty("CoverageField")]
         public string CoverageField{ get; set; }
 
 

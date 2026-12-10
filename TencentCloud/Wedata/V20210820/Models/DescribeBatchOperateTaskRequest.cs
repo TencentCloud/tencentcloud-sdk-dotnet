@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBatchOperateTaskRequest : AbstractModel
+    public class DescribeBatchOperateTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public string Page{ get; set; }
 
         /// <summary>
         /// 页号
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public string Size{ get; set; }
 
         /// <summary>
@@ -50,49 +48,49 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 冻结：'O'
         /// 停止中：'T'
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public string[] StatusList{ get; set; }
 
         /// <summary>
         /// 责任人名列表
         /// </summary>
-        [JsonProperty("OwnerNameList")]
+        [Newtonsoft.Json.JsonProperty("OwnerNameList")]
         public string[] OwnerNameList{ get; set; }
 
         /// <summary>
         /// 工作流列表
         /// </summary>
-        [JsonProperty("WorkflowIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowIdList")]
         public string[] WorkflowIdList{ get; set; }
 
         /// <summary>
         /// 任务名称搜索
         /// </summary>
-        [JsonProperty("TaskNameFilter")]
+        [Newtonsoft.Json.JsonProperty("TaskNameFilter")]
         public string TaskNameFilter{ get; set; }
 
         /// <summary>
         /// 任务类型列表
         /// </summary>
-        [JsonProperty("TaskTypeList")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeList")]
         public string[] TaskTypeList{ get; set; }
 
         /// <summary>
         /// 文件夹列表
         /// </summary>
-        [JsonProperty("FordIdList")]
+        [Newtonsoft.Json.JsonProperty("FordIdList")]
         public string[] FordIdList{ get; set; }
 
         /// <summary>
         /// 任务Id搜索
         /// </summary>
-        [JsonProperty("TaskIdFilter")]
+        [Newtonsoft.Json.JsonProperty("TaskIdFilter")]
         public string TaskIdFilter{ get; set; }
 
         /// <summary>
         /// 责任人搜索
         /// </summary>
-        [JsonProperty("OwnerNameFilter")]
+        [Newtonsoft.Json.JsonProperty("OwnerNameFilter")]
         public string OwnerNameFilter{ get; set; }
 
         /// <summary>
@@ -100,14 +98,14 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// UpdateTime
         /// CreateTime
         /// </summary>
-        [JsonProperty("SortItem")]
+        [Newtonsoft.Json.JsonProperty("SortItem")]
         public string SortItem{ get; set; }
 
         /// <summary>
         /// asc:升序
         /// desc:降序
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
@@ -116,67 +114,67 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// SparkSql
         /// presto
         /// </summary>
-        [JsonProperty("DataEngineList")]
+        [Newtonsoft.Json.JsonProperty("DataEngineList")]
         public string[] DataEngineList{ get; set; }
 
         /// <summary>
         /// 操作人名
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("OwnerId")]
+        [Newtonsoft.Json.JsonProperty("OwnerId")]
         public string OwnerId{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// 数据源ID列表
         /// </summary>
-        [JsonProperty("DatasourceIdList")]
+        [Newtonsoft.Json.JsonProperty("DatasourceIdList")]
         public string[] DatasourceIdList{ get; set; }
 
         /// <summary>
         /// 数据源类型列表
         /// </summary>
-        [JsonProperty("DatasourceTypeList")]
+        [Newtonsoft.Json.JsonProperty("DatasourceTypeList")]
         public string[] DatasourceTypeList{ get; set; }
 
         /// <summary>
         /// 调度单位类型列表
         /// </summary>
-        [JsonProperty("CycleUnitList")]
+        [Newtonsoft.Json.JsonProperty("CycleUnitList")]
         public string[] CycleUnitList{ get; set; }
 
         /// <summary>
         /// 是否筛选出可提交的任务
         /// </summary>
-        [JsonProperty("CanSubmit")]
+        [Newtonsoft.Json.JsonProperty("CanSubmit")]
         public bool? CanSubmit{ get; set; }
 
         /// <summary>
         /// 返回时间字段需要转换的时区
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// 任务最后更新时间最小值，ISO8601格式，如2025-07-16T15:00:00+08:00
         /// </summary>
-        [JsonProperty("MinUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("MinUpdateTime")]
         public string MinUpdateTime{ get; set; }
 
         /// <summary>
         /// 任务最后更新时间最大值，ISO8601格式，如2025-07-17T15:00:00+08:00
         /// </summary>
-        [JsonProperty("MaxUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("MaxUpdateTime")]
         public string MaxUpdateTime{ get; set; }
 
 

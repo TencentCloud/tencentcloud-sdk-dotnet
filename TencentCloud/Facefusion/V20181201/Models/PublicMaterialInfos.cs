@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Facefusion.V20181201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicMaterialInfos : AbstractModel
+    public class PublicMaterialInfos : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 素材Id
         /// </summary>
-        [JsonProperty("MaterialId")]
+        [Newtonsoft.Json.JsonProperty("MaterialId")]
         public string MaterialId{ get; set; }
 
         /// <summary>
         /// 素材状态
         /// </summary>
-        [JsonProperty("MaterialStatus")]
+        [Newtonsoft.Json.JsonProperty("MaterialStatus")]
         public long? MaterialStatus{ get; set; }
 
         /// <summary>
         /// 脸型参数P图
         /// </summary>
-        [JsonProperty("BlendParamPtu")]
+        [Newtonsoft.Json.JsonProperty("BlendParamPtu")]
         public long? BlendParamPtu{ get; set; }
 
         /// <summary>
         /// 五官参数P图
         /// </summary>
-        [JsonProperty("PositionParamPtu")]
+        [Newtonsoft.Json.JsonProperty("PositionParamPtu")]
         public long? PositionParamPtu{ get; set; }
 
         /// <summary>
         /// 脸型参数优图
         /// </summary>
-        [JsonProperty("BlendParamYoutu")]
+        [Newtonsoft.Json.JsonProperty("BlendParamYoutu")]
         public long? BlendParamYoutu{ get; set; }
 
         /// <summary>
         /// 五官参数优图
         /// </summary>
-        [JsonProperty("PositionParamYoutu")]
+        [Newtonsoft.Json.JsonProperty("PositionParamYoutu")]
         public long? PositionParamYoutu{ get; set; }
 
         /// <summary>
         /// 素材COS地址
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 人脸信息
         /// </summary>
-        [JsonProperty("MaterialFaceList")]
+        [Newtonsoft.Json.JsonProperty("MaterialFaceList")]
         public MaterialFaceList[] MaterialFaceList{ get; set; }
 
 

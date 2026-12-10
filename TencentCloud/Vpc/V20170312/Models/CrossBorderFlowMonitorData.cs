@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CrossBorderFlowMonitorData : AbstractModel
+    public class CrossBorderFlowMonitorData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 入带宽，单位：`bps`。
         /// </summary>
-        [JsonProperty("InBandwidth")]
+        [Newtonsoft.Json.JsonProperty("InBandwidth")]
         public long?[] InBandwidth{ get; set; }
 
         /// <summary>
         /// 出带宽，单位：`bps`。
         /// </summary>
-        [JsonProperty("OutBandwidth")]
+        [Newtonsoft.Json.JsonProperty("OutBandwidth")]
         public long?[] OutBandwidth{ get; set; }
 
         /// <summary>
         /// 入包，单位：`pps`。
         /// </summary>
-        [JsonProperty("InPkg")]
+        [Newtonsoft.Json.JsonProperty("InPkg")]
         public long?[] InPkg{ get; set; }
 
         /// <summary>
         /// 出包，单位：`pps`。
         /// </summary>
-        [JsonProperty("OutPkg")]
+        [Newtonsoft.Json.JsonProperty("OutPkg")]
         public long?[] OutPkg{ get; set; }
 
 

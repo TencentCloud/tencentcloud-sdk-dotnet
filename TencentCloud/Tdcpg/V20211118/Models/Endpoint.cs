@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdcpg.V20211118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Endpoint : AbstractModel
+    public class Endpoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接点ID，集群内唯一
         /// </summary>
-        [JsonProperty("EndpointId")]
+        [Newtonsoft.Json.JsonProperty("EndpointId")]
         public string EndpointId{ get; set; }
 
         /// <summary>
         /// 连接点所属的集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 连接点名字，默认和连接点ID一致
         /// </summary>
-        [JsonProperty("EndpointName")]
+        [Newtonsoft.Json.JsonProperty("EndpointName")]
         public string EndpointName{ get; set; }
 
         /// <summary>
@@ -47,49 +45,49 @@ namespace TencentCloud.Tdcpg.V20211118.Models
         ///  - RW : 读写
         ///  - RO : 只读
         /// </summary>
-        [JsonProperty("EndpointType")]
+        [Newtonsoft.Json.JsonProperty("EndpointType")]
         public string EndpointType{ get; set; }
 
         /// <summary>
         /// 私有网络VPC实例ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络VPC下子网实例ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 私有网络VPC下用于访问数据库的IP
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// 私有网络VPC下用于访问数据库的端口
         /// </summary>
-        [JsonProperty("PrivatePort")]
+        [Newtonsoft.Json.JsonProperty("PrivatePort")]
         public ulong? PrivatePort{ get; set; }
 
         /// <summary>
         /// 公共网络用户访问数据库的IP
         /// </summary>
-        [JsonProperty("WanIp")]
+        [Newtonsoft.Json.JsonProperty("WanIp")]
         public string WanIp{ get; set; }
 
         /// <summary>
         /// 公共网络用户访问数据库的端口
         /// </summary>
-        [JsonProperty("WanPort")]
+        [Newtonsoft.Json.JsonProperty("WanPort")]
         public ulong? WanPort{ get; set; }
 
         /// <summary>
         /// 公共网络用户访问数据库的域名
         /// </summary>
-        [JsonProperty("WanDomain")]
+        [Newtonsoft.Json.JsonProperty("WanDomain")]
         public string WanDomain{ get; set; }
 
 

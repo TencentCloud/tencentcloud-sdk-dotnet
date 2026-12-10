@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLineGroupRequest : AbstractModel
+    public class DeleteLineGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 自定义线路分组ID
         /// </summary>
-        [JsonProperty("LineGroupId")]
+        [Newtonsoft.Json.JsonProperty("LineGroupId")]
         public ulong? LineGroupId{ get; set; }
 
         /// <summary>
         /// 域名ID，如果传了DomainId，系统将会忽略Domain参数，优先使用DomainId
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public ulong? DomainId{ get; set; }
 
 

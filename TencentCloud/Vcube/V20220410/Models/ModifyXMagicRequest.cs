@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyXMagicRequest : AbstractModel
+    public class ModifyXMagicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源Id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 优图licenseId
         /// </summary>
-        [JsonProperty("XMagicId")]
+        [Newtonsoft.Json.JsonProperty("XMagicId")]
         public string XMagicId{ get; set; }
 
 

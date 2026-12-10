@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AclRuleInfo : AbstractModel
+    public class AclRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Acl操作方式，枚举值(所有操作: All, 读：Read，写：Write)
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 权限类型，Deny：拒绝，Allow：允许。
         /// </summary>
-        [JsonProperty("PermissionType")]
+        [Newtonsoft.Json.JsonProperty("PermissionType")]
         public string PermissionType{ get; set; }
 
         /// <summary>
         /// 表示任何host都可以访问
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 用户，User:*表示任何user都可以访问，当前用户只能是用户列表中包含的用户。传入格式需要带【User:】前缀。例如用户A，传入为User:A。
         /// </summary>
-        [JsonProperty("Principal")]
+        [Newtonsoft.Json.JsonProperty("Principal")]
         public string Principal{ get; set; }
 
 

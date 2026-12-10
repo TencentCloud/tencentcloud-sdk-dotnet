@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Asw.V20200722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFlowServiceResponse : AbstractModel
+    public class ModifyFlowServiceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态机资源名
         /// </summary>
-        [JsonProperty("FlowServiceResource")]
+        [Newtonsoft.Json.JsonProperty("FlowServiceResource")]
         public string FlowServiceResource{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateDate")]
+        [Newtonsoft.Json.JsonProperty("UpdateDate")]
         public string UpdateDate{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

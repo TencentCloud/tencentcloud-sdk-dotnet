@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Operation : AbstractModel
+    public class Operation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>操作唯一id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>操作开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>操作类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>操作详情</p>
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public OperationDetail Detail{ get; set; }
 
         /// <summary>
         /// <p>操作结果</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// <p>流程任务信息</p>
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public TaskDetail[] Tasks{ get; set; }
 
         /// <summary>
         /// <p>操作进度</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// <p>回滚标记， 0未回滚 ，1回滚中，2已回滚</p>
         /// </summary>
-        [JsonProperty("RollbackTag")]
+        [Newtonsoft.Json.JsonProperty("RollbackTag")]
         public long? RollbackTag{ get; set; }
 
         /// <summary>
         /// <p>操作者Uin</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// <p>自动扩容标识：0-非自动，1-自动</p>
         /// </summary>
-        [JsonProperty("AutoScaleTag")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleTag")]
         public ulong? AutoScaleTag{ get; set; }
 
         /// <summary>
         /// <p>流程异常原因</p>
         /// </summary>
-        [JsonProperty("SuspendedReason")]
+        [Newtonsoft.Json.JsonProperty("SuspendedReason")]
         public string SuspendedReason{ get; set; }
 
 

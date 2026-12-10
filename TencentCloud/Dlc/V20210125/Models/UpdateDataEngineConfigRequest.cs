@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDataEngineConfigRequest : AbstractModel
+    public class UpdateDataEngineConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎ID
         /// </summary>
-        [JsonProperty("DataEngineIds")]
+        [Newtonsoft.Json.JsonProperty("DataEngineIds")]
         public string[] DataEngineIds{ get; set; }
 
         /// <summary>
         /// 引擎配置命令，支持UpdateSparkSQLLakefsPath（更新原生表配置）、UpdateSparkSQLResultPath（更新结果路径配置）
         /// </summary>
-        [JsonProperty("DataEngineConfigCommand")]
+        [Newtonsoft.Json.JsonProperty("DataEngineConfigCommand")]
         public string DataEngineConfigCommand{ get; set; }
 
         /// <summary>
         /// 是否使用lakefs作为结果存储
         /// </summary>
-        [JsonProperty("UseLakeFs")]
+        [Newtonsoft.Json.JsonProperty("UseLakeFs")]
         public bool? UseLakeFs{ get; set; }
 
         /// <summary>
         /// 用户自定义结果路径
         /// </summary>
-        [JsonProperty("CustomResultPath")]
+        [Newtonsoft.Json.JsonProperty("CustomResultPath")]
         public string CustomResultPath{ get; set; }
 
 

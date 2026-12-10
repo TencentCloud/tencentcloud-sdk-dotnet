@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PerformanceEvaluationMetricGroup : AbstractModel
+    public class PerformanceEvaluationMetricGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标组名称，例如 `TTFT（首Token耗时）`
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 指标简介，包含指标名、介绍和指标单位
         /// </summary>
-        [JsonProperty("MetricIntros")]
+        [Newtonsoft.Json.JsonProperty("MetricIntros")]
         public MetricIntro[] MetricIntros{ get; set; }
 
 

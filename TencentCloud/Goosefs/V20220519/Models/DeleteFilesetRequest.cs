@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteFilesetRequest : AbstractModel
+    public class DeleteFilesetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统id
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// Fileset id
         /// </summary>
-        [JsonProperty("FsetId")]
+        [Newtonsoft.Json.JsonProperty("FsetId")]
         public string FsetId{ get; set; }
 
 

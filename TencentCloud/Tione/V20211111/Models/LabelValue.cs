@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelValue : AbstractModel
+    public class LabelValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签名称
         /// </summary>
-        [JsonProperty("LabelName")]
+        [Newtonsoft.Json.JsonProperty("LabelName")]
         public string LabelName{ get; set; }
 
         /// <summary>
         /// 标签的颜色
         /// </summary>
-        [JsonProperty("LabelColor")]
+        [Newtonsoft.Json.JsonProperty("LabelColor")]
         public string LabelColor{ get; set; }
 
 

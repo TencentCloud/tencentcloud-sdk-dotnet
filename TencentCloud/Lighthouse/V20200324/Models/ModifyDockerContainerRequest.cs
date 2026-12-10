@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDockerContainerRequest : AbstractModel
+    public class ModifyDockerContainerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。可通过[DescribeInstances](https://cloud.tencent.com/document/product/1207/47573)接口返回值中的InstanceId获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 容器ID。可通过[DescribeDockerContainers](https://cloud.tencent.com/document/product/1207/95473)接口返回值中的ContainerId获取。
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// 环境变量列表
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public ContainerEnv[] Envs{ get; set; }
 
         /// <summary>
         /// 容器端口主机端口映射列表
         /// </summary>
-        [JsonProperty("PublishPorts")]
+        [Newtonsoft.Json.JsonProperty("PublishPorts")]
         public DockerContainerPublishPort[] PublishPorts{ get; set; }
 
         /// <summary>
         /// 容器加载本地卷列表
         /// </summary>
-        [JsonProperty("Volumes")]
+        [Newtonsoft.Json.JsonProperty("Volumes")]
         public DockerContainerVolume[] Volumes{ get; set; }
 
         /// <summary>
         /// 运行的命令
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// always: 只要容器退出就重启。
         /// unless-stopped: 始终重新启动容器，包括在守护进程启动时，除非容器在 Docker 守护进程停止之前进入停止状态。
         /// </summary>
-        [JsonProperty("RestartPolicy")]
+        [Newtonsoft.Json.JsonProperty("RestartPolicy")]
         public string RestartPolicy{ get; set; }
 
 

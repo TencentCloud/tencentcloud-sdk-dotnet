@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterCaCertificateRequest : AbstractModel
+    public class RegisterCaCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>CA证书内容</p>
         /// </summary>
-        [JsonProperty("CaCertificate")]
+        [Newtonsoft.Json.JsonProperty("CaCertificate")]
         public string CaCertificate{ get; set; }
 
         /// <summary>
         /// <p>验证证书内容</p>
         /// </summary>
-        [JsonProperty("VerificationCertificate")]
+        [Newtonsoft.Json.JsonProperty("VerificationCertificate")]
         public string VerificationCertificate{ get; set; }
 
         /// <summary>
         /// <p>证书格式，不传默认PEM格式，当前仅支持PEM格式</p>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// <p>证书状态，不传默认ACTIVE状态<br>    ACTIVE：激活<br>    INACTIVE：未激活</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

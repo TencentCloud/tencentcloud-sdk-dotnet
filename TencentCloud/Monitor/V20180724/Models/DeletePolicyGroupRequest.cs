@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePolicyGroupRequest : AbstractModel
+    public class DeletePolicyGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 固定值，为"monitor"
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 策略组id,即1.0的告警策略id,可以从策略详情获取
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long?[] GroupId{ get; set; }
 
 

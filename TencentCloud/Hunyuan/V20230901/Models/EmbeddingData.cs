@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmbeddingData : AbstractModel
+    public class EmbeddingData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Embedding 信息，目前为 1024 维浮点数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Embedding")]
+        [Newtonsoft.Json.JsonProperty("Embedding")]
         public float?[] Embedding{ get; set; }
 
         /// <summary>
         /// 下标，目前不支持批量，因此固定为 0。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// 目前固定为 "embedding"。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Object")]
+        [Newtonsoft.Json.JsonProperty("Object")]
         public string Object{ get; set; }
 
 

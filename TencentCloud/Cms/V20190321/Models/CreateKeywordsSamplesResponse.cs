@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateKeywordsSamplesResponse : AbstractModel
+    public class CreateKeywordsSamplesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 添加成功的关键词ID列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SampleIDs")]
+        [Newtonsoft.Json.JsonProperty("SampleIDs")]
         public string[] SampleIDs{ get; set; }
 
         /// <summary>
         /// 成功入库关键词列表
         /// </summary>
-        [JsonProperty("SuccessInfos")]
+        [Newtonsoft.Json.JsonProperty("SuccessInfos")]
         public UserKeywordInfo[] SuccessInfos{ get; set; }
 
         /// <summary>
         /// 重复关键词列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DupInfos")]
+        [Newtonsoft.Json.JsonProperty("DupInfos")]
         public UserKeywordInfo[] DupInfos{ get; set; }
 
         /// <summary>
         /// 无效关键词列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InvalidSamples")]
+        [Newtonsoft.Json.JsonProperty("InvalidSamples")]
         public InvalidSample[] InvalidSamples{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

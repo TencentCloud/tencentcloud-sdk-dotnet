@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportVideoByVideoSegmentationDataRequest : AbstractModel
+    public class ExportVideoByVideoSegmentationDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台 Id，指定访问的平台。关于平台概念，请参见文档 [平台](https://cloud.tencent.com/document/product/1156/43767)。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 视频拆条项目 Id 。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 指定需要导出的智能拆条片段的组 Id 。
         /// </summary>
-        [JsonProperty("SegmentGroupId")]
+        [Newtonsoft.Json.JsonProperty("SegmentGroupId")]
         public string SegmentGroupId{ get; set; }
 
         /// <summary>
         /// 指定需要导出的智能拆条片段 Id  集合。
         /// </summary>
-        [JsonProperty("SegmentIds")]
+        [Newtonsoft.Json.JsonProperty("SegmentIds")]
         public string[] SegmentIds{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>11：分辨率为 720P，输出视频格式为 MP4；</li>
         /// <li>12：分辨率为 1080P，输出视频格式为 MP4。</li>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -62,25 +60,25 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>CME：多媒体创作引擎，即导出为多媒体创作引擎媒资库，此导出目标在云点播媒资库依然可见；</li>
         /// <li>VOD：云点播，即导出为云点播媒资库，此导出目标在多媒体创作引擎媒资库将不可见。</li>
         /// </summary>
-        [JsonProperty("ExportDestination")]
+        [Newtonsoft.Json.JsonProperty("ExportDestination")]
         public string ExportDestination{ get; set; }
 
         /// <summary>
         /// 导出的多媒体创作引擎媒体信息。当导出目标为 CME 时必填。
         /// </summary>
-        [JsonProperty("CMEExportInfo")]
+        [Newtonsoft.Json.JsonProperty("CMEExportInfo")]
         public CMEExportInfo CMEExportInfo{ get; set; }
 
         /// <summary>
         /// 导出的云点播媒资信息。当导出目标为 VOD 时必填。
         /// </summary>
-        [JsonProperty("VODExportInfo")]
+        [Newtonsoft.Json.JsonProperty("VODExportInfo")]
         public VODExportInfo VODExportInfo{ get; set; }
 
         /// <summary>
         /// 操作者。如不填，默认为 `cmeid_system`，表示平台管理员操作，可以操作任意智能拆条项目。如果指定操作者，则操作者必须为项目所有。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

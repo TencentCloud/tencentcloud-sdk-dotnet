@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTaskVersionsRequest : AbstractModel
+    public class ListTaskVersionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>保存版本：SAVE<br>提交版本：SUBMIT<br>默认为SAVE</p>
         /// </summary>
-        [JsonProperty("TaskVersionType")]
+        [Newtonsoft.Json.JsonProperty("TaskVersionType")]
         public string TaskVersionType{ get; set; }
 
         /// <summary>
         /// <p>请求的数据页数。默认值为1，取值大于等于1。</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页显示的数据条数。默认值为10 ，最小值为10，最大值为200。</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// <p>是否为使用版本</p>
         /// </summary>
-        [JsonProperty("UsedVersion")]
+        [Newtonsoft.Json.JsonProperty("UsedVersion")]
         public bool? UsedVersion{ get; set; }
 
 

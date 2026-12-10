@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplexAdaptiveDynamicStreamingTask : AbstractModel
+    public class ComplexAdaptiveDynamicStreamingTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>PROCESSING：处理中；</li>
         /// <li>FINISH：已完成。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 自适应码流任务的执行状态与结果，每个元素对应一个自适应码流模板。
         /// </summary>
-        [JsonProperty("ComplexAdaptiveDynamicStreamingTaskResultSet")]
+        [Newtonsoft.Json.JsonProperty("ComplexAdaptiveDynamicStreamingTaskResultSet")]
         public ComplexAdaptiveDynamicStreamingTaskResult[] ComplexAdaptiveDynamicStreamingTaskResultSet{ get; set; }
 
 

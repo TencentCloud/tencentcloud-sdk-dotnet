@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAttackLogsRequest : AbstractModel
+    public class DeleteAttackLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志ID数组，最大100条。
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
 

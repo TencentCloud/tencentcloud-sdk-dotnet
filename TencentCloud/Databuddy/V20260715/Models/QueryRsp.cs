@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryRsp : AbstractModel
+    public class QueryRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>创建时间戳(毫秒)</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>SQL脚本创建人UIN</p>
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// <p>SQL脚本负责人UIN</p>
         /// </summary>
-        [JsonProperty("InchargeUserUin")]
+        [Newtonsoft.Json.JsonProperty("InchargeUserUin")]
         public string InchargeUserUin{ get; set; }
 
         /// <summary>
         /// <p>父文件夹ID，根目录为空</p>
         /// </summary>
-        [JsonProperty("ParentFolderId")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderId")]
         public string ParentFolderId{ get; set; }
 
         /// <summary>
         /// <p>节点全路径，由各节点名称组成，如 /aaa/bbb/ccc.sql</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>权限信息</p>
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public string Permissions{ get; set; }
 
         /// <summary>
         /// <p>SQL脚本配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryConfig")]
+        [Newtonsoft.Json.JsonProperty("QueryConfig")]
         public QueryConfig QueryConfig{ get; set; }
 
         /// <summary>
         /// <p>SQL脚本ID</p>
         /// </summary>
-        [JsonProperty("QueryId")]
+        [Newtonsoft.Json.JsonProperty("QueryId")]
         public string QueryId{ get; set; }
 
         /// <summary>
         /// <p>SQL脚本名称</p>
         /// </summary>
-        [JsonProperty("QueryName")]
+        [Newtonsoft.Json.JsonProperty("QueryName")]
         public string QueryName{ get; set; }
 
         /// <summary>
         /// <p>是否已发布</p>
         /// </summary>
-        [JsonProperty("ReleaseStatus")]
+        [Newtonsoft.Json.JsonProperty("ReleaseStatus")]
         public bool? ReleaseStatus{ get; set; }
 
         /// <summary>
         /// <p>状态：active(活跃) 或 deleted(已删除)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>SQL脚本存储信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public QueryStorage Storage{ get; set; }
 
         /// <summary>
         /// <p>更新时间戳(毫秒)</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>SQL脚本最近一次操作人UIN</p>
         /// </summary>
-        [JsonProperty("UpdateUserUin")]
+        [Newtonsoft.Json.JsonProperty("UpdateUserUin")]
         public string UpdateUserUin{ get; set; }
 
         /// <summary>
         /// <p>工作空间ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
 

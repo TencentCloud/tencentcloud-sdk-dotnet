@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewRemoteDiskRequest : AbstractModel
+    public class RenewRemoteDiskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月单副本SSD硬盘的续费时长。 在云硬盘与挂载的实例一起续费的场景下，可以指定参数CurInstanceDeadline，此时单副本SSD硬盘会按对齐到实例续费后的到期时间来续费。</p>
         /// </summary>
-        [JsonProperty("DiskChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("DiskChargePrepaid")]
         public RemoteDiskChargePrepaid DiskChargePrepaid{ get; set; }
 
         /// <summary>
         /// <p>单副本SSD硬盘ID。</p>
         /// </summary>
-        [JsonProperty("RemoteDiskId")]
+        [Newtonsoft.Json.JsonProperty("RemoteDiskId")]
         public string RemoteDiskId{ get; set; }
 
 

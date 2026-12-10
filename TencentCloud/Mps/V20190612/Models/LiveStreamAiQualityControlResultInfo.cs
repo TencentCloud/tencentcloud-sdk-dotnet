@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamAiQualityControlResultInfo : AbstractModel
+    public class LiveStreamAiQualityControlResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内容质检结果列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QualityControlResults")]
+        [Newtonsoft.Json.JsonProperty("QualityControlResults")]
         [System.Obsolete]
         public QualityControlResult[] QualityControlResults{ get; set; }
 
@@ -36,7 +34,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 格式诊断结果列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiagnoseResults")]
+        [Newtonsoft.Json.JsonProperty("DiagnoseResults")]
         [System.Obsolete]
         public DiagnoseResult[] DiagnoseResults{ get; set; }
 
@@ -44,14 +42,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 内容质检结果列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QualityControlResultSet")]
+        [Newtonsoft.Json.JsonProperty("QualityControlResultSet")]
         public QualityControlResult[] QualityControlResultSet{ get; set; }
 
         /// <summary>
         /// 格式诊断结果列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiagnoseResultSet")]
+        [Newtonsoft.Json.JsonProperty("DiagnoseResultSet")]
         public DiagnoseResult[] DiagnoseResultSet{ get; set; }
 
 

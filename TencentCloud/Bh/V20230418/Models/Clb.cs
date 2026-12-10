@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Clb : AbstractModel
+    public class Clb : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡IP	
         /// </summary>
-        [JsonProperty("ClbIp")]
+        [Newtonsoft.Json.JsonProperty("ClbIp")]
         public string ClbIp{ get; set; }
 
 

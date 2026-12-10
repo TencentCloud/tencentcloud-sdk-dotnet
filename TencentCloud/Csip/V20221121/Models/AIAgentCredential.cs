@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIAgentCredential : AbstractModel
+    public class AIAgentCredential : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>凭据 ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>凭据名称</p>
         /// </summary>
-        [JsonProperty("CredName")]
+        [Newtonsoft.Json.JsonProperty("CredName")]
         public string CredName{ get; set; }
 
         /// <summary>
         /// <p>凭据类型</p><p>枚举值：</p><ul><li>OAUTH： oauth 类型凭据</li><li>API_TOKEN： token 类型凭据</li><li>CLOUD_AK： aksk 类型凭据</li></ul>
         /// </summary>
-        [JsonProperty("CredType")]
+        [Newtonsoft.Json.JsonProperty("CredType")]
         public string CredType{ get; set; }
 
         /// <summary>
         /// <p>凭据所在位置标识</p>
         /// </summary>
-        [JsonProperty("Locations")]
+        [Newtonsoft.Json.JsonProperty("Locations")]
         public AIAgentCredentialLocation[] Locations{ get; set; }
 
         /// <summary>
         /// <p>最近扫描发现时间</p>
         /// </summary>
-        [JsonProperty("DetectTime")]
+        [Newtonsoft.Json.JsonProperty("DetectTime")]
         public string DetectTime{ get; set; }
 
         /// <summary>
         /// <p>该凭据的泄露位置总数</p>
         /// </summary>
-        [JsonProperty("HitCount")]
+        [Newtonsoft.Json.JsonProperty("HitCount")]
         public long? HitCount{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInputSRTSettings : AbstractModel
+    public class CreateInputSRTSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SRT模式，可选[LISTENER|CALLER]，默认为LISTENER。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 流Id，可选大小写字母、数字和特殊字符（.#!:&,=_-），长度为0~512。具体格式可以参考：https://github.com/Haivision/srt/blob/master/docs/features/access-control.md#standard-keys。
         /// </summary>
-        [JsonProperty("StreamId")]
+        [Newtonsoft.Json.JsonProperty("StreamId")]
         public string StreamId{ get; set; }
 
         /// <summary>
         /// 延迟，默认120，单位ms，范围为[0, 3000]。
         /// </summary>
-        [JsonProperty("Latency")]
+        [Newtonsoft.Json.JsonProperty("Latency")]
         public long? Latency{ get; set; }
 
         /// <summary>
         /// 接收延迟，默认120，单位ms，范围为[0, 3000]。
         /// </summary>
-        [JsonProperty("RecvLatency")]
+        [Newtonsoft.Json.JsonProperty("RecvLatency")]
         public long? RecvLatency{ get; set; }
 
         /// <summary>
         /// 对端延迟，默认120，单位ms，范围为[0, 3000]。
         /// </summary>
-        [JsonProperty("PeerLatency")]
+        [Newtonsoft.Json.JsonProperty("PeerLatency")]
         public long? PeerLatency{ get; set; }
 
         /// <summary>
         /// 对端超时时间，默认5000，单位ms，范围为[1000, 10000]。
         /// </summary>
-        [JsonProperty("PeerIdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("PeerIdleTimeout")]
         public long? PeerIdleTimeout{ get; set; }
 
         /// <summary>
         /// 解密密钥，默认为空，表示不加密。只可填ascii码值，长度为[10, 79]。
         /// </summary>
-        [JsonProperty("Passphrase")]
+        [Newtonsoft.Json.JsonProperty("Passphrase")]
         public string Passphrase{ get; set; }
 
         /// <summary>
         /// 密钥长度，默认为0，可选[0|16|24|32]。
         /// </summary>
-        [JsonProperty("PbKeyLen")]
+        [Newtonsoft.Json.JsonProperty("PbKeyLen")]
         public long? PbKeyLen{ get; set; }
 
         /// <summary>
         /// SRT对端地址，当Mode为CALLER时必填，且只能填1组。
         /// </summary>
-        [JsonProperty("SourceAddresses")]
+        [Newtonsoft.Json.JsonProperty("SourceAddresses")]
         public SRTSourceAddressReq[] SourceAddresses{ get; set; }
 
         /// <summary>
         /// SRT FEC 设置
         /// </summary>
-        [JsonProperty("FEC")]
+        [Newtonsoft.Json.JsonProperty("FEC")]
         public SRTFECSimpleOptions FEC{ get; set; }
 
 

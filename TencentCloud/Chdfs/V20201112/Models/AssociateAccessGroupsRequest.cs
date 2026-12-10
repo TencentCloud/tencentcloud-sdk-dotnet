@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateAccessGroupsRequest : AbstractModel
+    public class AssociateAccessGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 挂载点ID
         /// </summary>
-        [JsonProperty("MountPointId")]
+        [Newtonsoft.Json.JsonProperty("MountPointId")]
         public string MountPointId{ get; set; }
 
         /// <summary>
         /// 权限组ID列表
         /// </summary>
-        [JsonProperty("AccessGroupIds")]
+        [Newtonsoft.Json.JsonProperty("AccessGroupIds")]
         public string[] AccessGroupIds{ get; set; }
 
 

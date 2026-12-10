@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HorizontalAutoscaler : AbstractModel
+    public class HorizontalAutoscaler : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最小实例数（可以不传）
         /// </summary>
-        [JsonProperty("MinReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinReplicas")]
         public long? MinReplicas{ get; set; }
 
         /// <summary>
         /// 最大实例数（可以不传）
         /// </summary>
-        [JsonProperty("MaxReplicas")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicas")]
         public long? MaxReplicas{ get; set; }
 
         /// <summary>
@@ -53,25 +51,25 @@ namespace TencentCloud.Tem.V20210701.Models
         /// FS_SIZE_WRITE(磁盘写大小，MiB/s)
         /// FS_SIZE_READ(磁盘读大小，MiB/s)
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public string Metrics{ get; set; }
 
         /// <summary>
         /// 阈值（整数）
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public long? Threshold{ get; set; }
 
         /// <summary>
         /// 是否启用
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 阈值（小数，优先使用）
         /// </summary>
-        [JsonProperty("DoubleThreshold")]
+        [Newtonsoft.Json.JsonProperty("DoubleThreshold")]
         public float? DoubleThreshold{ get; set; }
 
 

@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class K8sApiAbnormalRuleListItem : AbstractModel
+    public class K8sApiAbnormalRuleListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否全部集群生效。true表示全部集群生效，false表示仅指定集群生效
         /// </summary>
-        [JsonProperty("EffectAllCluster")]
+        [Newtonsoft.Json.JsonProperty("EffectAllCluster")]
         public bool? EffectAllCluster{ get; set; }
 
         /// <summary>
         /// 受影响集群总数
         /// </summary>
-        [JsonProperty("EffectClusterCount")]
+        [Newtonsoft.Json.JsonProperty("EffectClusterCount")]
         public ulong? EffectClusterCount{ get; set; }
 
         /// <summary>
         /// 编辑账号
         /// </summary>
-        [JsonProperty("OprUin")]
+        [Newtonsoft.Json.JsonProperty("OprUin")]
         public string OprUin{ get; set; }
 
         /// <summary>
         /// 规则组中所有执行动作的去重列表。当前黑名单仅包含 RULE_MODE_ALERT（告警）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleActions")]
+        [Newtonsoft.Json.JsonProperty("RuleActions")]
         public string[] RuleActions{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// 子规则内容列表，从 rule_details JSON 反序列化
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleInfoList")]
+        [Newtonsoft.Json.JsonProperty("RuleInfoList")]
         public K8sApiAbnormalRuleScopeInfo[] RuleInfoList{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -73,19 +71,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// RT_SYSTEM 系统规则
         /// RT_USER 用户自定义
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

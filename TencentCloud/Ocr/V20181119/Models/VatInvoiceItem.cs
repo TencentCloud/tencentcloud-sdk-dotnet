@@ -17,148 +17,146 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VatInvoiceItem : AbstractModel
+    public class VatInvoiceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>行号</p>
         /// </summary>
-        [JsonProperty("LineNo")]
+        [Newtonsoft.Json.JsonProperty("LineNo")]
         public string LineNo{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>规格</p>
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// <p>单位</p>
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// <p>数量</p>
         /// </summary>
-        [JsonProperty("Quantity")]
+        [Newtonsoft.Json.JsonProperty("Quantity")]
         public string Quantity{ get; set; }
 
         /// <summary>
         /// <p>单价</p>
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public string UnitPrice{ get; set; }
 
         /// <summary>
         /// <p>不含税金额</p>
         /// </summary>
-        [JsonProperty("AmountWithoutTax")]
+        [Newtonsoft.Json.JsonProperty("AmountWithoutTax")]
         public string AmountWithoutTax{ get; set; }
 
         /// <summary>
         /// <p>税率</p>
         /// </summary>
-        [JsonProperty("TaxRate")]
+        [Newtonsoft.Json.JsonProperty("TaxRate")]
         public string TaxRate{ get; set; }
 
         /// <summary>
         /// <p>税额</p>
         /// </summary>
-        [JsonProperty("TaxAmount")]
+        [Newtonsoft.Json.JsonProperty("TaxAmount")]
         public string TaxAmount{ get; set; }
 
         /// <summary>
         /// <p>税收分类编码</p>
         /// </summary>
-        [JsonProperty("TaxClassifyCode")]
+        [Newtonsoft.Json.JsonProperty("TaxClassifyCode")]
         public string TaxClassifyCode{ get; set; }
 
         /// <summary>
         /// <p>运输工具类型</p>
         /// </summary>
-        [JsonProperty("VehicleType")]
+        [Newtonsoft.Json.JsonProperty("VehicleType")]
         public string VehicleType{ get; set; }
 
         /// <summary>
         /// <p>运输工具牌号</p>
         /// </summary>
-        [JsonProperty("VehicleBrand")]
+        [Newtonsoft.Json.JsonProperty("VehicleBrand")]
         public string VehicleBrand{ get; set; }
 
         /// <summary>
         /// <p>起始地</p>
         /// </summary>
-        [JsonProperty("DeparturePlace")]
+        [Newtonsoft.Json.JsonProperty("DeparturePlace")]
         public string DeparturePlace{ get; set; }
 
         /// <summary>
         /// <p>到达地</p>
         /// </summary>
-        [JsonProperty("ArrivalPlace")]
+        [Newtonsoft.Json.JsonProperty("ArrivalPlace")]
         public string ArrivalPlace{ get; set; }
 
         /// <summary>
         /// <p>运输货物名称</p>
         /// </summary>
-        [JsonProperty("TransportItemsName")]
+        [Newtonsoft.Json.JsonProperty("TransportItemsName")]
         public string TransportItemsName{ get; set; }
 
         /// <summary>
         /// <p>建筑服务发生地</p>
         /// </summary>
-        [JsonProperty("ConstructionPlace")]
+        [Newtonsoft.Json.JsonProperty("ConstructionPlace")]
         public string ConstructionPlace{ get; set; }
 
         /// <summary>
         /// <p>建筑项目名称</p>
         /// </summary>
-        [JsonProperty("ConstructionName")]
+        [Newtonsoft.Json.JsonProperty("ConstructionName")]
         public string ConstructionName{ get; set; }
 
         /// <summary>
         /// <p>原始税率</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginalTaxRate")]
+        [Newtonsoft.Json.JsonProperty("OriginalTaxRate")]
         public string OriginalTaxRate{ get; set; }
 
         /// <summary>
         /// <p>原始税额</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginalTaxAmount")]
+        [Newtonsoft.Json.JsonProperty("OriginalTaxAmount")]
         public string OriginalTaxAmount{ get; set; }
 
         /// <summary>
         /// <p>零税率标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZeroTaxRateMark")]
+        [Newtonsoft.Json.JsonProperty("ZeroTaxRateMark")]
         public string ZeroTaxRateMark{ get; set; }
 
         /// <summary>
         /// <p>含税单价</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaxIncludedUnitPrice")]
+        [Newtonsoft.Json.JsonProperty("TaxIncludedUnitPrice")]
         public string TaxIncludedUnitPrice{ get; set; }
 
         /// <summary>
         /// <p>含税金额</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaxIncludedAmount")]
+        [Newtonsoft.Json.JsonProperty("TaxIncludedAmount")]
         public float? TaxIncludedAmount{ get; set; }
 
 

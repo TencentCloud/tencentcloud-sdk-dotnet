@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkspaceInfoList : AbstractModel
+    public class WorkspaceInfoList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目空间列表
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public SpaceInfo[] List{ get; set; }
 
 

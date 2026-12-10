@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPStrategyApi : AbstractModel
+    public class IPStrategyApi : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API 唯一 ID。
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// 用户自定义的 API 名称。
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// API 类型。取值为NORMAL（普通API）和TSF （微服务API）。
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public string ApiType{ get; set; }
 
         /// <summary>
         /// API 的路径。如 /path。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// API 的请求方法。如 GET。
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// API 已经绑定的其他策略唯一ID。
         /// </summary>
-        [JsonProperty("OtherIPStrategyId")]
+        [Newtonsoft.Json.JsonProperty("OtherIPStrategyId")]
         public string OtherIPStrategyId{ get; set; }
 
         /// <summary>
         /// API 已经绑定的环境。
         /// </summary>
-        [JsonProperty("OtherEnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("OtherEnvironmentName")]
         public string OtherEnvironmentName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdcpg.V20211118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClustersAutoRenewFlagRequest : AbstractModel
+    public class ModifyClustersAutoRenewFlagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID列表
         /// </summary>
-        [JsonProperty("ClusterIdSet")]
+        [Newtonsoft.Json.JsonProperty("ClusterIdSet")]
         public string[] ClusterIdSet{ get; set; }
 
         /// <summary>
         /// 是否自动续费，0-不 1-是。默认为0，只有当集群的PayMode为PREPAID时生效。
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
 

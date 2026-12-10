@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Acp.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFileTicketResponse : AbstractModel
+    public class DescribeFileTicketResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回值, 0:成功, 其他值请查看“返回值”定义
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long? Result{ get; set; }
 
         /// <summary>
         /// 上传url(任务来源为2时:Post方法（100:apk,101:txt）, 任务来源为1时:put方法)
         /// </summary>
-        [JsonProperty("UploadUrl")]
+        [Newtonsoft.Json.JsonProperty("UploadUrl")]
         public string UploadUrl{ get; set; }
 
         /// <summary>
         /// 上传url鉴权信息(任务来源为1时上传需要, Authorization参数值)
         /// </summary>
-        [JsonProperty("UploadSign")]
+        [Newtonsoft.Json.JsonProperty("UploadSign")]
         public string UploadSign{ get; set; }
 
         /// <summary>
         /// 上传文件ID(任务来源为1时提交诊断任务需要)
         /// </summary>
-        [JsonProperty("FildID")]
+        [Newtonsoft.Json.JsonProperty("FildID")]
         public string FildID{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

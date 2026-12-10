@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEWRuleStatusRequest : AbstractModel
+    public class ModifyEWRuleStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc规则必填，边id
         /// </summary>
-        [JsonProperty("EdgeId")]
+        [Newtonsoft.Json.JsonProperty("EdgeId")]
         public string EdgeId{ get; set; }
 
         /// <summary>
         /// 是否开关开启，0：未开启，1：开启
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 规则方向，0：出站，1：入站，默认1
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
         /// <summary>
         /// 更改的规则当前执行顺序
         /// </summary>
-        [JsonProperty("RuleSequence")]
+        [Newtonsoft.Json.JsonProperty("RuleSequence")]
         public ulong? RuleSequence{ get; set; }
 
         /// <summary>
         /// 规则类型，vpc：VPC间规则、nat：Nat边界规则
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
 

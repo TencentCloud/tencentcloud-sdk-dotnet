@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceReturnable : AbstractModel
+    public class InstanceReturnable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例是否可退还。
         /// </summary>
-        [JsonProperty("IsReturnable")]
+        [Newtonsoft.Json.JsonProperty("IsReturnable")]
         public bool? IsReturnable{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 11: 涉及推广奖励渠道订单，请提工单咨询
         /// 12: 根据业务侧产品规定，该资源不允许退款
         /// </summary>
-        [JsonProperty("ReturnFailCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnFailCode")]
         public long? ReturnFailCode{ get; set; }
 
         /// <summary>
         /// 实例退还失败错误信息。
         /// </summary>
-        [JsonProperty("ReturnFailMessage")]
+        [Newtonsoft.Json.JsonProperty("ReturnFailMessage")]
         public string ReturnFailMessage{ get; set; }
 
 

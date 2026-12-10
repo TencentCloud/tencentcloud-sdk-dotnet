@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOverviewStatisticsResponse : AbstractModel
+    public class DescribeOverviewStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务器在线数。
         /// </summary>
-        [JsonProperty("OnlineMachineNum")]
+        [Newtonsoft.Json.JsonProperty("OnlineMachineNum")]
         public ulong? OnlineMachineNum{ get; set; }
 
         /// <summary>
         /// 专业服务器数。
         /// </summary>
-        [JsonProperty("ProVersionMachineNum")]
+        [Newtonsoft.Json.JsonProperty("ProVersionMachineNum")]
         public ulong? ProVersionMachineNum{ get; set; }
 
         /// <summary>
         /// 木马文件数。
         /// </summary>
-        [JsonProperty("MalwareNum")]
+        [Newtonsoft.Json.JsonProperty("MalwareNum")]
         public ulong? MalwareNum{ get; set; }
 
         /// <summary>
         /// 异地登录数。
         /// </summary>
-        [JsonProperty("NonlocalLoginNum")]
+        [Newtonsoft.Json.JsonProperty("NonlocalLoginNum")]
         public ulong? NonlocalLoginNum{ get; set; }
 
         /// <summary>
         /// 暴力破解成功数。
         /// </summary>
-        [JsonProperty("BruteAttackSuccessNum")]
+        [Newtonsoft.Json.JsonProperty("BruteAttackSuccessNum")]
         public ulong? BruteAttackSuccessNum{ get; set; }
 
         /// <summary>
         /// 漏洞数。
         /// </summary>
-        [JsonProperty("VulNum")]
+        [Newtonsoft.Json.JsonProperty("VulNum")]
         public ulong? VulNum{ get; set; }
 
         /// <summary>
         /// 安全基线数。
         /// </summary>
-        [JsonProperty("BaseLineNum")]
+        [Newtonsoft.Json.JsonProperty("BaseLineNum")]
         public ulong? BaseLineNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

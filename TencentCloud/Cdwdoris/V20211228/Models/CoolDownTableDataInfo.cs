@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoolDownTableDataInfo : AbstractModel
+    public class CoolDownTableDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列：DatabaseName
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 列：TableName
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 列：Size
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public string Size{ get; set; }
 
         /// <summary>
         /// 列：RemoteSize
         /// </summary>
-        [JsonProperty("RemoteSize")]
+        [Newtonsoft.Json.JsonProperty("RemoteSize")]
         public string RemoteSize{ get; set; }
 
 

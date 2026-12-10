@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tccatalog.V20241024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTccCatalogRequest : AbstractModel
+    public class DescribeTccCatalogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据目录Id
         /// </summary>
-        [JsonProperty("CatalogId")]
+        [Newtonsoft.Json.JsonProperty("CatalogId")]
         public string CatalogId{ get; set; }
 
 

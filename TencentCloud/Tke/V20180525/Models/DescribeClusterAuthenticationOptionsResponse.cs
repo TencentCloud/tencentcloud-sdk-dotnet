@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterAuthenticationOptionsResponse : AbstractModel
+    public class DescribeClusterAuthenticationOptionsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ServiceAccount认证配置
         /// </summary>
-        [JsonProperty("ServiceAccounts")]
+        [Newtonsoft.Json.JsonProperty("ServiceAccounts")]
         public ServiceAccountAuthenticationOptions ServiceAccounts{ get; set; }
 
         /// <summary>
         /// 最近一次修改操作结果，返回值可能为：Updating，Success，Failed，TimeOut
         /// </summary>
-        [JsonProperty("LatestOperationState")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationState")]
         public string LatestOperationState{ get; set; }
 
         /// <summary>
         /// OIDC认证配置
         /// </summary>
-        [JsonProperty("OIDCConfig")]
+        [Newtonsoft.Json.JsonProperty("OIDCConfig")]
         public OIDCConfigAuthenticationOptions OIDCConfig{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

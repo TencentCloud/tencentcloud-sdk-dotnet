@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStrategyRequest : AbstractModel
+    public class CreateStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 策略名称，不允许重复
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// 解析线路
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public Source[] Source{ get; set; }
 
         /// <summary>
         /// 主力地址池集合，最多允许配置四级
         /// </summary>
-        [JsonProperty("MainAddressPoolSet")]
+        [Newtonsoft.Json.JsonProperty("MainAddressPoolSet")]
         public MainAddressPool[] MainAddressPoolSet{ get; set; }
 
         /// <summary>
         /// 兜底地址池集合，只允许配置一级，且地址池数量为1
         /// </summary>
-        [JsonProperty("FallbackAddressPoolSet")]
+        [Newtonsoft.Json.JsonProperty("FallbackAddressPoolSet")]
         public MainAddressPool[] FallbackAddressPoolSet{ get; set; }
 
         /// <summary>
         /// 是否开启策略强制保留默认线路 disabled, enabled，默认不开启且只有一个策略能开启
         /// </summary>
-        [JsonProperty("KeepDomainRecords")]
+        [Newtonsoft.Json.JsonProperty("KeepDomainRecords")]
         public string KeepDomainRecords{ get; set; }
 
         /// <summary>
         /// 策略调度模式：AUTO默认切换；STOP仅暂停不切换
         /// </summary>
-        [JsonProperty("SwitchPoolType")]
+        [Newtonsoft.Json.JsonProperty("SwitchPoolType")]
         public string SwitchPoolType{ get; set; }
 
 

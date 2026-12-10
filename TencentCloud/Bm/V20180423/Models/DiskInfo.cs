@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskInfo : AbstractModel
+    public class DiskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 磁盘ID
         /// </summary>
-        [JsonProperty("DiskTypeId")]
+        [Newtonsoft.Json.JsonProperty("DiskTypeId")]
         public ulong? DiskTypeId{ get; set; }
 
         /// <summary>
         /// 磁盘的容量，单位为G
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// 磁盘信息描述
         /// </summary>
-        [JsonProperty("DiskDescription")]
+        [Newtonsoft.Json.JsonProperty("DiskDescription")]
         public string DiskDescription{ get; set; }
 
 

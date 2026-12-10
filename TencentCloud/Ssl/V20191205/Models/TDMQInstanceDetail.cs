@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TDMQInstanceDetail : AbstractModel
+    public class TDMQInstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例状态
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// 服务端证书ID
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// CA证书ID
         /// </summary>
-        [JsonProperty("CaCertId")]
+        [Newtonsoft.Json.JsonProperty("CaCertId")]
         public string CaCertId{ get; set; }
 
         /// <summary>
         /// 不匹配的域名列表
         /// </summary>
-        [JsonProperty("NoMatchDomains")]
+        [Newtonsoft.Json.JsonProperty("NoMatchDomains")]
         public string[] NoMatchDomains{ get; set; }
 
 

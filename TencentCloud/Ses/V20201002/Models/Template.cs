@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Template : AbstractModel
+    public class Template : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板ID。如果没有模板，请先新建一个
         /// </summary>
-        [JsonProperty("TemplateID")]
+        [Newtonsoft.Json.JsonProperty("TemplateID")]
         public ulong? TemplateID{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Ses.V20201002.Models
         /// 注意：参数值不能是html等复杂类型的数据。
         /// 示例：{"name":"xxx","age":"xx"}
         /// </summary>
-        [JsonProperty("TemplateData")]
+        [Newtonsoft.Json.JsonProperty("TemplateData")]
         public string TemplateData{ get; set; }
 
 

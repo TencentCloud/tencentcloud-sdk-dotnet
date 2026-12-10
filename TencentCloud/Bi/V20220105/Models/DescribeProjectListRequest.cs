@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectListRequest : AbstractModel
+    public class DescribeProjectListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页容，初版默认20，将来可能根据屏幕宽度动态变化
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 页标
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public ulong? PageNo{ get; set; }
 
         /// <summary>
         /// 检索模糊字段
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 是否全部展示，如果是ture，则忽略分页
         /// </summary>
-        [JsonProperty("AllPage")]
+        [Newtonsoft.Json.JsonProperty("AllPage")]
         public bool? AllPage{ get; set; }
 
         /// <summary>
         /// 角色信息
         /// </summary>
-        [JsonProperty("ModuleCollection")]
+        [Newtonsoft.Json.JsonProperty("ModuleCollection")]
         public string ModuleCollection{ get; set; }
 
         /// <summary>
         /// moduleId集合
         /// </summary>
-        [JsonProperty("ModuleIdList")]
+        [Newtonsoft.Json.JsonProperty("ModuleIdList")]
         public string[] ModuleIdList{ get; set; }
 
 

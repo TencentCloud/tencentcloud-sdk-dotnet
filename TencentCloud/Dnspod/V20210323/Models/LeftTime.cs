@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LeftTime : AbstractModel
+    public class LeftTime : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 剩余天数
         /// </summary>
-        [JsonProperty("Days")]
+        [Newtonsoft.Json.JsonProperty("Days")]
         public ulong? Days{ get; set; }
 
         /// <summary>
         /// 剩余小时数
         /// </summary>
-        [JsonProperty("Hours")]
+        [Newtonsoft.Json.JsonProperty("Hours")]
         public ulong? Hours{ get; set; }
 
         /// <summary>
         /// 剩余分钟数
         /// </summary>
-        [JsonProperty("Mins")]
+        [Newtonsoft.Json.JsonProperty("Mins")]
         public ulong? Mins{ get; set; }
 
 

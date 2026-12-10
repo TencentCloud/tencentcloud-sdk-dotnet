@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplyMessage : AbstractModel
+    public class ReplyMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息数组，包含多个消息对象
         /// </summary>
-        [JsonProperty("ContentList")]
+        [Newtonsoft.Json.JsonProperty("ContentList")]
         public ReplyContent[] ContentList{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Ip6RuleInfo : AbstractModel
+    public class Ip6RuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IPV6端口号，可在0~65535范围取值
         /// </summary>
-        [JsonProperty("Vport6")]
+        [Newtonsoft.Json.JsonProperty("Vport6")]
         public long? Vport6{ get; set; }
 
         /// <summary>
         /// 协议类型，支持TCP/UDP
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// IPV4地址
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// IPV4端口号，可在0~65535范围取值
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
 

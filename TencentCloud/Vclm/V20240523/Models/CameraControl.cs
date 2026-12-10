@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CameraControl : AbstractModel
+    public class CameraControl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// right_turn_forward：先右旋转后前进 -> 右旋推进，此类型下config参数无需填写
         /// left_turn_forward：先左旋并前进 -> 左旋推进，此类型下config参数无需填写
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// - 当运镜类型指定simple时必填，指定其他类型时不填
         /// - 参数6选1，即只能有一个参数不为0，其余参数为0
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public CameraControlConfig Config{ get; set; }
 
 

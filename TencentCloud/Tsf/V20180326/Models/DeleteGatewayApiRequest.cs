@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGatewayApiRequest : AbstractModel
+    public class DeleteGatewayApiRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Api ID 数组
         /// </summary>
-        [JsonProperty("ApiList")]
+        [Newtonsoft.Json.JsonProperty("ApiList")]
         public string[] ApiList{ get; set; }
 
 

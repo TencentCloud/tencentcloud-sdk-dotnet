@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLatencyPriorityRouteRule : AbstractModel
+    public class AIGWLatencyPriorityRouteRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型服务id</p>
         /// </summary>
-        [JsonProperty("ModelServiceId")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceId")]
         public string ModelServiceId{ get; set; }
 
 

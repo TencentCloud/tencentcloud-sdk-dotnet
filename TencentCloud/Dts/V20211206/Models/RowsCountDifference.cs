@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RowsCountDifference : AbstractModel
+    public class RowsCountDifference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库名
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// 集合
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// 源端行数
         /// </summary>
-        [JsonProperty("SrcCount")]
+        [Newtonsoft.Json.JsonProperty("SrcCount")]
         public long? SrcCount{ get; set; }
 
         /// <summary>
         /// 目标端行数
         /// </summary>
-        [JsonProperty("DstCount")]
+        [Newtonsoft.Json.JsonProperty("DstCount")]
         public long? DstCount{ get; set; }
 
 

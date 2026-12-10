@@ -17,192 +17,190 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageDenyRuleDetailResponse : AbstractModel
+    public class DescribeImageDenyRuleDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 规则类型 RULE_RISK：风险， RULE_PRIVILEGE：特权
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// 生效的镜像数量
         /// </summary>
-        [JsonProperty("EffectImageCount")]
+        [Newtonsoft.Json.JsonProperty("EffectImageCount")]
         public long? EffectImageCount{ get; set; }
 
         /// <summary>
         /// 是否对全部扫描镜像生效。0:全选镜像，1:自选镜像
         /// </summary>
-        [JsonProperty("IsEffectAllImage")]
+        [Newtonsoft.Json.JsonProperty("IsEffectAllImage")]
         public long? IsEffectAllImage{ get; set; }
 
         /// <summary>
         /// 规则开始生效时间
         /// </summary>
-        [JsonProperty("EffectTime")]
+        [Newtonsoft.Json.JsonProperty("EffectTime")]
         public string EffectTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 操作用户
         /// </summary>
-        [JsonProperty("OperationUin")]
+        [Newtonsoft.Json.JsonProperty("OperationUin")]
         public string OperationUin{ get; set; }
 
         /// <summary>
         /// 生效状态 IN_THE_TEST ：观察中，IN_EFFECT：生效中
         /// </summary>
-        [JsonProperty("EffectStatus")]
+        [Newtonsoft.Json.JsonProperty("EffectStatus")]
         public string EffectStatus{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("RuleDescription")]
+        [Newtonsoft.Json.JsonProperty("RuleDescription")]
         public string RuleDescription{ get; set; }
 
         /// <summary>
         /// 启用状态 0:开启，1:关闭
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 漏洞，0:未选中，1:选中
         /// </summary>
-        [JsonProperty("Vul")]
+        [Newtonsoft.Json.JsonProperty("Vul")]
         public long? Vul{ get; set; }
 
         /// <summary>
         /// cve编号
         /// </summary>
-        [JsonProperty("CVEIDSet")]
+        [Newtonsoft.Json.JsonProperty("CVEIDSet")]
         public string[] CVEIDSet{ get; set; }
 
         /// <summary>
         /// 组件编号
         /// </summary>
-        [JsonProperty("ComponentSet")]
+        [Newtonsoft.Json.JsonProperty("ComponentSet")]
         public string[] ComponentSet{ get; set; }
 
         /// <summary>
         /// 漏洞分类
         /// </summary>
-        [JsonProperty("VulClassSet")]
+        [Newtonsoft.Json.JsonProperty("VulClassSet")]
         public string[] VulClassSet{ get; set; }
 
         /// <summary>
         /// 漏洞等级
         /// </summary>
-        [JsonProperty("VulLevelSet")]
+        [Newtonsoft.Json.JsonProperty("VulLevelSet")]
         public string[] VulLevelSet{ get; set; }
 
         /// <summary>
         /// 漏洞标签
         /// </summary>
-        [JsonProperty("VulLabelSet")]
+        [Newtonsoft.Json.JsonProperty("VulLabelSet")]
         public string[] VulLabelSet{ get; set; }
 
         /// <summary>
         /// 木马，0:未选中，1:选中
         /// </summary>
-        [JsonProperty("Virus")]
+        [Newtonsoft.Json.JsonProperty("Virus")]
         public long? Virus{ get; set; }
 
         /// <summary>
         /// 木马md5列表
         /// </summary>
-        [JsonProperty("VirusMD5Set")]
+        [Newtonsoft.Json.JsonProperty("VirusMD5Set")]
         public string[] VirusMD5Set{ get; set; }
 
         /// <summary>
         /// 木马等级
         /// </summary>
-        [JsonProperty("VirusLevelSet")]
+        [Newtonsoft.Json.JsonProperty("VirusLevelSet")]
         public string[] VirusLevelSet{ get; set; }
 
         /// <summary>
         /// 病毒名
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string[] VirusName{ get; set; }
 
         /// <summary>
         /// 敏感信息，0:未选中，1:选中
         /// </summary>
-        [JsonProperty("Risk")]
+        [Newtonsoft.Json.JsonProperty("Risk")]
         public long? Risk{ get; set; }
 
         /// <summary>
         /// 敏感等级
         /// </summary>
-        [JsonProperty("RiskLevelSet")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelSet")]
         public string[] RiskLevelSet{ get; set; }
 
         /// <summary>
         /// 敏感信息分类
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string[] RiskType{ get; set; }
 
         /// <summary>
         /// 特权启动 0:不允许，1:允许
         /// </summary>
-        [JsonProperty("PrivilegeRun")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeRun")]
         public long? PrivilegeRun{ get; set; }
 
         /// <summary>
         /// 特权类型,
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivilegeDetail")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeDetail")]
         public string[] PrivilegeDetail{ get; set; }
 
         /// <summary>
         /// 镜像ID列表
         /// </summary>
-        [JsonProperty("EffectImageSet")]
+        [Newtonsoft.Json.JsonProperty("EffectImageSet")]
         public string[] EffectImageSet{ get; set; }
 
         /// <summary>
         /// 多少天后生效
         /// </summary>
-        [JsonProperty("EffectDay")]
+        [Newtonsoft.Json.JsonProperty("EffectDay")]
         public ulong? EffectDay{ get; set; }
 
         /// <summary>
         /// 规则RuelD
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

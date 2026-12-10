@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ams.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TravelResults : AbstractModel
+    public class TravelResults : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一级标签
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 二级标签
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// 出行音频角色
         /// </summary>
-        [JsonProperty("AudioRole")]
+        [Newtonsoft.Json.JsonProperty("AudioRole")]
         public string AudioRole{ get; set; }
 
         /// <summary>
         /// 出行语音文本
         /// </summary>
-        [JsonProperty("AudioText")]
+        [Newtonsoft.Json.JsonProperty("AudioText")]
         public string AudioText{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public float? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public float? EndTime{ get; set; }
 
 

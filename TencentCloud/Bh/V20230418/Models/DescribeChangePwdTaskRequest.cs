@@ -17,36 +17,40 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeChangePwdTaskRequest : AbstractModel
+    public class DescribeChangePwdTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 过滤数组。过滤数组。Name支持以下值: OperationId 任务ID TaskName 任务名
+        /// <p>过滤数组。过滤数组。Name支持以下值: OperationId 任务ID TaskName 任务名</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
-        /// 所属部门ID
+        /// <p>所属部门ID</p>
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
-        /// 分页偏移量，默认0
+        /// <p>分页偏移量，默认0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// 每页条目数量，默认20
+        /// <p>每页条目数量，默认20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
+
+        /// <summary>
+        /// <p>加密公钥</p><p>参数格式：SM2非压缩公钥</p><p>入参限制：130位HEX字符</p><p>传递此公钥时，会使用此公钥加密响应中的敏感信息，否则会使用默认加密策略加密。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ClientPublicKey")]
+        public string ClientPublicKey{ get; set; }
 
 
         /// <summary>
@@ -58,6 +62,7 @@ namespace TencentCloud.Bh.V20230418.Models
             this.SetParamSimple(map, prefix + "DepartmentId", this.DepartmentId);
             this.SetParamSimple(map, prefix + "Offset", this.Offset);
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
+            this.SetParamSimple(map, prefix + "ClientPublicKey", this.ClientPublicKey);
         }
     }
 }

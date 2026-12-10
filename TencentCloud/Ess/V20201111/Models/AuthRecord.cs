@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthRecord : AbstractModel
+    public class AuthRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 经办人姓名。
         /// </summary>
-        [JsonProperty("OperatorName")]
+        [Newtonsoft.Json.JsonProperty("OperatorName")]
         public string OperatorName{ get; set; }
 
         /// <summary>
         /// 经办人手机号。
         /// </summary>
-        [JsonProperty("OperatorMobile")]
+        [Newtonsoft.Json.JsonProperty("OperatorMobile")]
         public string OperatorMobile{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li> **2**：法人授权</li>
         /// <li> **3**：法人认证</li></ul>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public long? AuthType{ get; set; }
 
         /// <summary>
@@ -55,14 +53,14 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li> **4**：AI识别中</li>
         /// <li> **5**：客户确认AI信息</li></ul>
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public long? AuditStatus{ get; set; }
 
         /// <summary>
         /// 审核失败原因，
         /// 当 AuditStatus 返回2时，则会返回具体的原因。
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

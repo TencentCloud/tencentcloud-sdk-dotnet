@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaRDBDataAssetCount : AbstractModel
+    public class DspaRDBDataAssetCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数组资产类型，0代表关系型数据库资产，1代表对象存储COS资产
         /// </summary>
-        [JsonProperty("DataAssetType")]
+        [Newtonsoft.Json.JsonProperty("DataAssetType")]
         public long? DataAssetType{ get; set; }
 
         /// <summary>
         /// 已扫描的数据库的个数
         /// </summary>
-        [JsonProperty("TotalDbCnt")]
+        [Newtonsoft.Json.JsonProperty("TotalDbCnt")]
         public long? TotalDbCnt{ get; set; }
 
         /// <summary>
         /// 数据库表的个数
         /// </summary>
-        [JsonProperty("TotalTableCnt")]
+        [Newtonsoft.Json.JsonProperty("TotalTableCnt")]
         public long? TotalTableCnt{ get; set; }
 
         /// <summary>
         /// 敏感数据类型个数
         /// </summary>
-        [JsonProperty("SensitiveCategoryCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveCategoryCnt")]
         public long? SensitiveCategoryCnt{ get; set; }
 
         /// <summary>
         /// 敏感字段的个数
         /// </summary>
-        [JsonProperty("SensitiveFieldCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveFieldCnt")]
         public long? SensitiveFieldCnt{ get; set; }
 
         /// <summary>
         /// 敏感等级分布
         /// </summary>
-        [JsonProperty("SensitiveLevel")]
+        [Newtonsoft.Json.JsonProperty("SensitiveLevel")]
         public SensitiveLevel[] SensitiveLevel{ get; set; }
 
         /// <summary>
         /// 敏感数据库的个数
         /// </summary>
-        [JsonProperty("SensitiveDbCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveDbCnt")]
         public long? SensitiveDbCnt{ get; set; }
 
         /// <summary>
         /// 敏感数据库表的个数
         /// </summary>
-        [JsonProperty("SensitiveTableCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveTableCnt")]
         public long? SensitiveTableCnt{ get; set; }
 
         /// <summary>
         /// 扫描字段的个数
         /// </summary>
-        [JsonProperty("TotalFieldCnt")]
+        [Newtonsoft.Json.JsonProperty("TotalFieldCnt")]
         public long? TotalFieldCnt{ get; set; }
 
         /// <summary>
         /// 数据分类分布
         /// </summary>
-        [JsonProperty("CategoryDistributed")]
+        [Newtonsoft.Json.JsonProperty("CategoryDistributed")]
         public DspaDataCategoryDistributed[] CategoryDistributed{ get; set; }
 
 

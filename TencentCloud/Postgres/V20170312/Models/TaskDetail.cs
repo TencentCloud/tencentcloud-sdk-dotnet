@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskDetail : AbstractModel
+    public class TaskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前执行的子任务步骤名称。
         /// </summary>
-        [JsonProperty("CurrentStep")]
+        [Newtonsoft.Json.JsonProperty("CurrentStep")]
         public string CurrentStep{ get; set; }
 
         /// <summary>
         /// 当前任务所拥有的子步骤描述。
         /// </summary>
-        [JsonProperty("AllSteps")]
+        [Newtonsoft.Json.JsonProperty("AllSteps")]
         public string AllSteps{ get; set; }
 
         /// <summary>
         /// 任务的输入参数。
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// 任务的输出参数。
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
@@ -55,19 +53,19 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// 2：指定时间切换
         /// 3：维护时间窗口内切换。
         /// </summary>
-        [JsonProperty("SwitchTag")]
+        [Newtonsoft.Json.JsonProperty("SwitchTag")]
         public ulong? SwitchTag{ get; set; }
 
         /// <summary>
         /// 指定的切换时间。
         /// </summary>
-        [JsonProperty("SwitchTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchTime")]
         public string SwitchTime{ get; set; }
 
         /// <summary>
         /// 任务的提示信息。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

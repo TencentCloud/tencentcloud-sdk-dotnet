@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlanDetailInfo : AbstractModel
+    public class PlanDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 默认策略，1为默认，0为非默认
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public ulong? IsDefault{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public ulong? PlanId{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// 策略信息
         /// </summary>
-        [JsonProperty("PlanInfo")]
+        [Newtonsoft.Json.JsonProperty("PlanInfo")]
         public PlanInfo PlanInfo{ get; set; }
 
 

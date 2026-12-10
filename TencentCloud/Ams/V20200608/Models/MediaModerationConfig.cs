@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ams.V20200608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaModerationConfig : AbstractModel
+    public class MediaModerationConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频截帧频率。默认一分钟
         /// </summary>
-        [JsonProperty("AudioFrequency")]
+        [Newtonsoft.Json.JsonProperty("AudioFrequency")]
         public long? AudioFrequency{ get; set; }
 
         /// <summary>
         /// 图片取帧频率, 单位（秒/帧），默认 5， 可选 1 ～ 300
         /// </summary>
-        [JsonProperty("ImageFrequency")]
+        [Newtonsoft.Json.JsonProperty("ImageFrequency")]
         public long? ImageFrequency{ get; set; }
 
         /// <summary>
         /// 异步回调地址。
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// 临时文件存储位置
         /// </summary>
-        [JsonProperty("SegmentOutput")]
+        [Newtonsoft.Json.JsonProperty("SegmentOutput")]
         public FileOutput SegmentOutput{ get; set; }
 
         /// <summary>
         /// 是否使用OCR，默认为true
         /// </summary>
-        [JsonProperty("UseOCR")]
+        [Newtonsoft.Json.JsonProperty("UseOCR")]
         public bool? UseOCR{ get; set; }
 
         /// <summary>
         /// 是否使用音频。（音频场景下，该值永远为true）
         /// </summary>
-        [JsonProperty("UseAudio")]
+        [Newtonsoft.Json.JsonProperty("UseAudio")]
         public bool? UseAudio{ get; set; }
 
 

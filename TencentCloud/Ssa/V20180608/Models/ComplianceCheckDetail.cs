@@ -17,156 +17,154 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceCheckDetail : AbstractModel
+    public class ComplianceCheckDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检查项ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 检查项类别
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 检查项类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 不通过总数
         /// </summary>
-        [JsonProperty("ErrorCount")]
+        [Newtonsoft.Json.JsonProperty("ErrorCount")]
         public long? ErrorCount{ get; set; }
 
         /// <summary>
         /// 检查项英文名
         /// </summary>
-        [JsonProperty("NameEn")]
+        [Newtonsoft.Json.JsonProperty("NameEn")]
         public string NameEn{ get; set; }
 
         /// <summary>
         /// 检查项名称
         /// </summary>
-        [JsonProperty("CheckName")]
+        [Newtonsoft.Json.JsonProperty("CheckName")]
         public string CheckName{ get; set; }
 
         /// <summary>
         /// 检查项处置方式
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 帮助文档
         /// </summary>
-        [JsonProperty("Doc")]
+        [Newtonsoft.Json.JsonProperty("Doc")]
         public string Doc{ get; set; }
 
         /// <summary>
         /// 通过总数
         /// </summary>
-        [JsonProperty("SafeCount")]
+        [Newtonsoft.Json.JsonProperty("SafeCount")]
         public long? SafeCount{ get; set; }
 
         /// <summary>
         /// 检查项检查内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 是否通过检测
         /// </summary>
-        [JsonProperty("IsPass")]
+        [Newtonsoft.Json.JsonProperty("IsPass")]
         public long? IsPass{ get; set; }
 
         /// <summary>
         /// 忽略总数
         /// </summary>
-        [JsonProperty("IgnoreCount")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCount")]
         public long? IgnoreCount{ get; set; }
 
         /// <summary>
         /// 风险总数
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public long? RiskCount{ get; set; }
 
         /// <summary>
         /// 最近一次检测时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
         /// <summary>
         /// 资产组类型
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// res_count
         /// </summary>
-        [JsonProperty("ResCount")]
+        [Newtonsoft.Json.JsonProperty("ResCount")]
         public long? ResCount{ get; set; }
 
         /// <summary>
         /// 检查项UUID
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
         /// 标准项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StandardItem")]
+        [Newtonsoft.Json.JsonProperty("StandardItem")]
         public string StandardItem{ get; set; }
 
         /// <summary>
         /// 章节
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Chapter")]
+        [Newtonsoft.Json.JsonProperty("Chapter")]
         public string Chapter{ get; set; }
 
         /// <summary>
         /// 资产类型描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeDesc")]
         public string AssetTypeDesc{ get; set; }
 
         /// <summary>
         /// 是否忽略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsIgnore")]
+        [Newtonsoft.Json.JsonProperty("IsIgnore")]
         public ulong? IsIgnore{ get; set; }
 
         /// <summary>
         /// 风险项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RiskItem")]
+        [Newtonsoft.Json.JsonProperty("RiskItem")]
         public string RiskItem{ get; set; }
 
         /// <summary>
         /// 合规检查项完整名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputDataConfig : AbstractModel
+    public class OutputDataConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cos输出桶
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosOutputBucket")]
+        [Newtonsoft.Json.JsonProperty("CosOutputBucket")]
         public string CosOutputBucket{ get; set; }
 
         /// <summary>
         /// cos输出key前缀
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosOutputKeyPrefix")]
+        [Newtonsoft.Json.JsonProperty("CosOutputKeyPrefix")]
         public string CosOutputKeyPrefix{ get; set; }
 
         /// <summary>
         /// 文件系统输出，如果指定了文件系统，那么Cos输出会被忽略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSystemDataSource")]
+        [Newtonsoft.Json.JsonProperty("FileSystemDataSource")]
         public FileSystemDataSource FileSystemDataSource{ get; set; }
 
 

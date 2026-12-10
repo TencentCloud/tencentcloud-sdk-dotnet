@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupFile : AbstractModel
+    public class BackupFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份文件唯一标识
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 备份文件名称
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件大小(K)
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// 备份文件的库的名称
         /// </summary>
-        [JsonProperty("DBs")]
+        [Newtonsoft.Json.JsonProperty("DBs")]
         public string[] DBs{ get; set; }
 
         /// <summary>
         /// 下载地址
         /// </summary>
-        [JsonProperty("DownloadLink")]
+        [Newtonsoft.Json.JsonProperty("DownloadLink")]
         public string DownloadLink{ get; set; }
 
         /// <summary>
         /// 当前实例地域码
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 备份的跨地域region和所对应的下载地址
         /// </summary>
-        [JsonProperty("CrossBackupAddr")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupAddr")]
         public CrossBackupAddr[] CrossBackupAddr{ get; set; }
 
 

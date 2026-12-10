@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentProcedure : AbstractModel
+    public class AgentProcedure : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 索引
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public ulong? Index{ get; set; }
 
         /// <summary>
         /// 执行过程英语名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 中文名, 用于展示
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 状态常量: 使用中: processing, 成功: success, 失败: failed
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 图标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Icon")]
+        [Newtonsoft.Json.JsonProperty("Icon")]
         public string Icon{ get; set; }
 
         /// <summary>
         /// Agent调试信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Debugging")]
+        [Newtonsoft.Json.JsonProperty("Debugging")]
         public AgentProcedureDebugging Debugging{ get; set; }
 
         /// <summary>
         /// 是否切换Agent，取值为"main"或者"workflow",不切换为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 工作流名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// 当前请求执行时间, 单位 ms
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Elapsed")]
+        [Newtonsoft.Json.JsonProperty("Elapsed")]
         public ulong? Elapsed{ get; set; }
 
         /// <summary>
         /// 工作流节点名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// 用于展示思考放在哪个回复气泡中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReplyIndex")]
+        [Newtonsoft.Json.JsonProperty("ReplyIndex")]
         public ulong? ReplyIndex{ get; set; }
 
         /// <summary>
         /// 主agent
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceAgentName")]
+        [Newtonsoft.Json.JsonProperty("SourceAgentName")]
         public string SourceAgentName{ get; set; }
 
         /// <summary>
         /// 挂号agent
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetAgentName")]
+        [Newtonsoft.Json.JsonProperty("TargetAgentName")]
         public string TargetAgentName{ get; set; }
 
         /// <summary>
         /// Agent的图标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentIcon")]
+        [Newtonsoft.Json.JsonProperty("AgentIcon")]
         public string AgentIcon{ get; set; }
 
 

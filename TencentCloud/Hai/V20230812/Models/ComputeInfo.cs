@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComputeInfo : AbstractModel
+    public class ComputeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源类型及数量</p>
         /// </summary>
-        [JsonProperty("ComputeResources")]
+        [Newtonsoft.Json.JsonProperty("ComputeResources")]
         public ComputeResource[] ComputeResources{ get; set; }
 
         /// <summary>
         /// <p>副本数</p>
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
 

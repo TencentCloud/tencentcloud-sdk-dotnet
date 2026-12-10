@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AndroidInstanceAppInfo : AbstractModel
+    public class AndroidInstanceAppInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("AndroidAppId")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppId")]
         public string AndroidAppId{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 应用版本
         /// </summary>
-        [JsonProperty("AndroidAppVersion")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppVersion")]
         public string AndroidAppVersion{ get; set; }
 
         /// <summary>
         /// 应用包名
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 应用包版本
         /// </summary>
-        [JsonProperty("PackageVersion")]
+        [Newtonsoft.Json.JsonProperty("PackageVersion")]
         [System.Obsolete]
         public string PackageVersion{ get; set; }
 
         /// <summary>
         /// 应用包标签
         /// </summary>
-        [JsonProperty("PackageLabel")]
+        [Newtonsoft.Json.JsonProperty("PackageLabel")]
         public string PackageLabel{ get; set; }
 
         /// <summary>
         /// 应用包版本号
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
 

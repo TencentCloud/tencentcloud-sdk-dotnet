@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Bma.V20221115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BrandData : AbstractModel
+    public class BrandData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 品牌Id
         /// </summary>
-        [JsonProperty("CompanyId")]
+        [Newtonsoft.Json.JsonProperty("CompanyId")]
         public long? CompanyId{ get; set; }
 
         /// <summary>
         /// 企业名称
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// 品牌名称
         /// </summary>
-        [JsonProperty("BrandName")]
+        [Newtonsoft.Json.JsonProperty("BrandName")]
         public string BrandName{ get; set; }
 
         /// <summary>
         /// 联系电话
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 营业执照
         /// </summary>
-        [JsonProperty("License")]
+        [Newtonsoft.Json.JsonProperty("License")]
         public string License{ get; set; }
 
         /// <summary>
         /// 营业执照审核状态
         /// </summary>
-        [JsonProperty("LicenseStatus")]
+        [Newtonsoft.Json.JsonProperty("LicenseStatus")]
         public long? LicenseStatus{ get; set; }
 
         /// <summary>
         /// 营业执照审核状态说明
         /// </summary>
-        [JsonProperty("LicenseNote")]
+        [Newtonsoft.Json.JsonProperty("LicenseNote")]
         public string LicenseNote{ get; set; }
 
         /// <summary>
         /// 授权书
         /// </summary>
-        [JsonProperty("Authorization")]
+        [Newtonsoft.Json.JsonProperty("Authorization")]
         public string Authorization{ get; set; }
 
         /// <summary>
         /// 授权书审核状态
         /// </summary>
-        [JsonProperty("AuthorizationStatus")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationStatus")]
         public long? AuthorizationStatus{ get; set; }
 
         /// <summary>
         /// 授权书审核状态说明
         /// </summary>
-        [JsonProperty("AuthorizationNote")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationNote")]
         public string AuthorizationNote{ get; set; }
 
         /// <summary>
         /// 商标信息
         /// </summary>
-        [JsonProperty("Trademarks")]
+        [Newtonsoft.Json.JsonProperty("Trademarks")]
         public TrademarkData[] Trademarks{ get; set; }
 
         /// <summary>
         /// 新增时间
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// 服务信息
         /// </summary>
-        [JsonProperty("Services")]
+        [Newtonsoft.Json.JsonProperty("Services")]
         public ServiceData Services{ get; set; }
 
         /// <summary>
         /// 账号id
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
 

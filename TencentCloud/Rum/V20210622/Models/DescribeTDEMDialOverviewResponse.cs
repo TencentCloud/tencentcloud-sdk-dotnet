@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTDEMDialOverviewResponse : AbstractModel
+    public class DescribeTDEMDialOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务数</p>
         /// </summary>
-        [JsonProperty("TaskCount")]
+        [Newtonsoft.Json.JsonProperty("TaskCount")]
         public long? TaskCount{ get; set; }
 
         /// <summary>
         /// <p>执行批次数</p>
         /// </summary>
-        [JsonProperty("ExecutionCount")]
+        [Newtonsoft.Json.JsonProperty("ExecutionCount")]
         public long? ExecutionCount{ get; set; }
 
         /// <summary>
         /// <p>成功批次数</p>
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// <p>失败批次数</p>
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public long? FailCount{ get; set; }
 
         /// <summary>
         /// <p>平均时延，单位毫秒</p>
         /// </summary>
-        [JsonProperty("AvgDuration")]
+        [Newtonsoft.Json.JsonProperty("AvgDuration")]
         public float? AvgDuration{ get; set; }
 
         /// <summary>
         /// <p>平均丢包率，0 到 100</p>
         /// </summary>
-        [JsonProperty("AvgLoss")]
+        [Newtonsoft.Json.JsonProperty("AvgLoss")]
         public float? AvgLoss{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

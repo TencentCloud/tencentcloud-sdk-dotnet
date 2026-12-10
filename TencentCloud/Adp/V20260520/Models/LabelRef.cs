@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelRef : AbstractModel
+    public class LabelRef : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标签 ID</p>
         /// </summary>
-        [JsonProperty("LabelId")]
+        [Newtonsoft.Json.JsonProperty("LabelId")]
         public string LabelId{ get; set; }
 
         /// <summary>
         /// <p>标签名称</p>
         /// </summary>
-        [JsonProperty("LabelName")]
+        [Newtonsoft.Json.JsonProperty("LabelName")]
         public string LabelName{ get; set; }
 
         /// <summary>
         /// <p>标签标准词 ID 列表</p>
         /// </summary>
-        [JsonProperty("LabelTermIdList")]
+        [Newtonsoft.Json.JsonProperty("LabelTermIdList")]
         public string[] LabelTermIdList{ get; set; }
 
         /// <summary>
         /// <p>标签标准词列表</p>
         /// </summary>
-        [JsonProperty("LabelTermList")]
+        [Newtonsoft.Json.JsonProperty("LabelTermList")]
         public string[] LabelTermList{ get; set; }
 
 

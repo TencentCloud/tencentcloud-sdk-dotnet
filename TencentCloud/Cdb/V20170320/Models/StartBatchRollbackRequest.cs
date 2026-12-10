@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartBatchRollbackRequest : AbstractModel
+    public class StartBatchRollbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用于回档的实例详情信息。
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public RollbackInstancesInfo[] Instances{ get; set; }
 
 

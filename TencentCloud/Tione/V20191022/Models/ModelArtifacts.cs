@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelArtifacts : AbstractModel
+    public class ModelArtifacts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cos输出路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CosModelArtifacts")]
+        [Newtonsoft.Json.JsonProperty("CosModelArtifacts")]
         public string CosModelArtifacts{ get; set; }
 
 

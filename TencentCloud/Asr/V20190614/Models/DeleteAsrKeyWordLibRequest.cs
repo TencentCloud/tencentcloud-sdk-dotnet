@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAsrKeyWordLibRequest : AbstractModel
+    public class DeleteAsrKeyWordLibRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关键词表ID
         /// </summary>
-        [JsonProperty("KeyWordLibId")]
+        [Newtonsoft.Json.JsonProperty("KeyWordLibId")]
         public string KeyWordLibId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAPIKeyRequest : AbstractModel
+    public class CreateAPIKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API密钥名称，方便用户记忆
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

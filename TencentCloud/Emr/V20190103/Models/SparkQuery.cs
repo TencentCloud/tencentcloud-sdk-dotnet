@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparkQuery : AbstractModel
+    public class SparkQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行语句
         /// </summary>
-        [JsonProperty("Statement")]
+        [Newtonsoft.Json.JsonProperty("Statement")]
         public string Statement{ get; set; }
 
         /// <summary>
         /// 执行时长（单位毫秒）
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// 执行状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 查询ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 扫描分区数
         /// </summary>
-        [JsonProperty("ScanPartitionNum")]
+        [Newtonsoft.Json.JsonProperty("ScanPartitionNum")]
         public long? ScanPartitionNum{ get; set; }
 
         /// <summary>
         /// 扫描总行数
         /// </summary>
-        [JsonProperty("ScanRowNum")]
+        [Newtonsoft.Json.JsonProperty("ScanRowNum")]
         public long? ScanRowNum{ get; set; }
 
         /// <summary>
         /// 扫描总文件数
         /// </summary>
-        [JsonProperty("ScanFileNum")]
+        [Newtonsoft.Json.JsonProperty("ScanFileNum")]
         public long? ScanFileNum{ get; set; }
 
         /// <summary>
         /// 查询扫描总数据量(单位B)
         /// </summary>
-        [JsonProperty("ScanTotalData")]
+        [Newtonsoft.Json.JsonProperty("ScanTotalData")]
         public long? ScanTotalData{ get; set; }
 
         /// <summary>
         /// 应用ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string[] ApplicationId{ get; set; }
 
         /// <summary>
         /// 输出总行数
         /// </summary>
-        [JsonProperty("OutputRowNum")]
+        [Newtonsoft.Json.JsonProperty("OutputRowNum")]
         public long? OutputRowNum{ get; set; }
 
         /// <summary>
         /// 输出总文件数
         /// </summary>
-        [JsonProperty("OutputFileNum")]
+        [Newtonsoft.Json.JsonProperty("OutputFileNum")]
         public long? OutputFileNum{ get; set; }
 
         /// <summary>
         /// 输出分区数
         /// </summary>
-        [JsonProperty("OutputPartitionNum")]
+        [Newtonsoft.Json.JsonProperty("OutputPartitionNum")]
         public long? OutputPartitionNum{ get; set; }
 
         /// <summary>
         /// 输出总数据量（单位B）
         /// </summary>
-        [JsonProperty("OutputTotalData")]
+        [Newtonsoft.Json.JsonProperty("OutputTotalData")]
         public long? OutputTotalData{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

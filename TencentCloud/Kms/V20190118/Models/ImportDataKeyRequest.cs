@@ -17,54 +17,51 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportDataKeyRequest : AbstractModel
+    public class ImportDataKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 数据密钥的名称
+        /// <p>数据密钥的名称</p>
         /// </summary>
-        [JsonProperty("DataKeyName")]
+        [Newtonsoft.Json.JsonProperty("DataKeyName")]
         public string DataKeyName{ get; set; }
 
         /// <summary>
-        /// 如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。
+        /// <p>如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。</p>
         /// </summary>
-        [JsonProperty("ImportKeyMaterial")]
+        [Newtonsoft.Json.JsonProperty("ImportKeyMaterial")]
         public string ImportKeyMaterial{ get; set; }
 
         /// <summary>
-        /// 1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。
+        /// <p>1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。</p>
         /// </summary>
-        [JsonProperty("ImportType")]
+        [Newtonsoft.Json.JsonProperty("ImportType")]
         public ulong? ImportType{ get; set; }
 
         /// <summary>
-        /// 数据密钥 的描述，最大100字节
+        /// <p>数据密钥 的描述，最大100字节</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。
-        /// 当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。
+        /// <p>当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。<br>当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。</p>
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。
+        /// <p>KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。HsmClusterId可通过查询 HSM 集群列表接口获取或在控制台查看</p>
         /// </summary>
-        [JsonProperty("HsmClusterId")]
+        [Newtonsoft.Json.JsonProperty("HsmClusterId")]
         public string HsmClusterId{ get; set; }
 
         /// <summary>
-        /// 标签列表
+        /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

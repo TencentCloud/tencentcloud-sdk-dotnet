@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataServiceRequestParam : AbstractModel
+    public class DataServiceRequestParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// 绑定字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BindField")]
+        [Newtonsoft.Json.JsonProperty("BindField")]
         public string BindField{ get; set; }
 
         /// <summary>
         /// 参数类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamType")]
+        [Newtonsoft.Json.JsonProperty("ParamType")]
         public string ParamType{ get; set; }
 
         /// <summary>
         /// 参数位置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamPosition")]
+        [Newtonsoft.Json.JsonProperty("ParamPosition")]
         public string ParamPosition{ get; set; }
 
         /// <summary>
         /// 操作符
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 是否为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NonEmpty")]
+        [Newtonsoft.Json.JsonProperty("NonEmpty")]
         public ulong? NonEmpty{ get; set; }
 
         /// <summary>
         /// 默认值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// 示例值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExampleValue")]
+        [Newtonsoft.Json.JsonProperty("ExampleValue")]
         public string ExampleValue{ get; set; }
 
         /// <summary>
         /// 参数描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 关联标准编码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StdCode")]
+        [Newtonsoft.Json.JsonProperty("StdCode")]
         public string StdCode{ get; set; }
 
 

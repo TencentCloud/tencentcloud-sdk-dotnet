@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class K8sApiAbnormalEventInfo : AbstractModel
+    public class K8sApiAbnormalEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>命中规则名称</p>
         /// </summary>
-        [JsonProperty("MatchRuleName")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleName")]
         public string MatchRuleName{ get; set; }
 
         /// <summary>
         /// <p>命中规则类型</p>
         /// </summary>
-        [JsonProperty("MatchRuleType")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleType")]
         public string MatchRuleType{ get; set; }
 
         /// <summary>
         /// <p>告警等级</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>集群运行状态，CSR_RUNNING-运行中，CSR_EXCEPTION-异常，CSR_CREATING-创建中</p>
         /// </summary>
-        [JsonProperty("ClusterRunningStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterRunningStatus")]
         public string ClusterRunningStatus{ get; set; }
 
         /// <summary>
         /// <p>初次生成时间</p>
         /// </summary>
-        [JsonProperty("FirstCreateTime")]
+        [Newtonsoft.Json.JsonProperty("FirstCreateTime")]
         public string FirstCreateTime{ get; set; }
 
         /// <summary>
         /// <p>最近一次生成时间</p>
         /// </summary>
-        [JsonProperty("LastCreateTime")]
+        [Newtonsoft.Json.JsonProperty("LastCreateTime")]
         public string LastCreateTime{ get; set; }
 
         /// <summary>
         /// <p>告警数量</p>
         /// </summary>
-        [JsonProperty("AlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmCount")]
         public ulong? AlarmCount{ get; set; }
 
         /// <summary>
         /// <p>状态<br>&quot;EVENT_UNDEAL&quot;:未处理<br>&quot;EVENT_DEALED&quot;: 已处理<br>&quot;EVENT_IGNORE&quot;: 忽略<br>&quot;EVENT_DEL&quot;: 删除<br>&quot;EVENT_ADD_WHITE&quot;: 加白</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>集群masterIP</p>
         /// </summary>
-        [JsonProperty("ClusterMasterIP")]
+        [Newtonsoft.Json.JsonProperty("ClusterMasterIP")]
         public string ClusterMasterIP{ get; set; }
 
         /// <summary>
         /// <p>k8s版本</p>
         /// </summary>
-        [JsonProperty("K8sVersion")]
+        [Newtonsoft.Json.JsonProperty("K8sVersion")]
         public string K8sVersion{ get; set; }
 
         /// <summary>
         /// <p>运行时组件</p>
         /// </summary>
-        [JsonProperty("RunningComponent")]
+        [Newtonsoft.Json.JsonProperty("RunningComponent")]
         public string[] RunningComponent{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// <p>建议</p>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// <p>请求信息</p>
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public string Info{ get; set; }
 
         /// <summary>
         /// <p>规则ID</p>
         /// </summary>
-        [JsonProperty("MatchRuleID")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleID")]
         public string MatchRuleID{ get; set; }
 
         /// <summary>
         /// <p>高亮字段数组</p>
         /// </summary>
-        [JsonProperty("HighLightFields")]
+        [Newtonsoft.Json.JsonProperty("HighLightFields")]
         public string[] HighLightFields{ get; set; }
 
         /// <summary>
         /// <p>命中规则</p>
         /// </summary>
-        [JsonProperty("MatchRule")]
+        [Newtonsoft.Json.JsonProperty("MatchRule")]
         public K8sApiAbnormalRuleScopeInfo MatchRule{ get; set; }
 
         /// <summary>
         /// <p>高亮字段对应的命中规则内容(JSON字符串, 如: {&quot;field1&quot;:&quot;value1&quot;,&quot;field2&quot;:&quot;value2&quot;})</p><p>参数格式：{&quot;field1&quot;:&quot;value1&quot;,&quot;field2&quot;:&quot;value2&quot;}</p>
         /// </summary>
-        [JsonProperty("HighLightFieldsVal")]
+        [Newtonsoft.Json.JsonProperty("HighLightFieldsVal")]
         public string HighLightFieldsVal{ get; set; }
 
         /// <summary>
         /// <p>规则中文</p>
         /// </summary>
-        [JsonProperty("RuleTypeZH")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeZH")]
         public string RuleTypeZH{ get; set; }
 
 

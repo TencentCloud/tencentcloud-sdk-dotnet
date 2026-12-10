@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachAssetTagItem : AbstractModel
+    public class AttachAssetTagItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产类型（必填），如 TABLE、VIEW 等；来源：SearchAsset 返回的 Items[].AssetType
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 资产全局ID（必填）；来源：SearchAsset 返回的 Items[].AssetGuid
         /// </summary>
-        [JsonProperty("AssetGuid")]
+        [Newtonsoft.Json.JsonProperty("AssetGuid")]
         public string AssetGuid{ get; set; }
 
         /// <summary>
         /// 资产级标签列表（可选），单个资产上限50个
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public AttachTagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 字段级标签列表（可选），TagId=-1时视为清除标记
         /// </summary>
-        [JsonProperty("FieldTags")]
+        [Newtonsoft.Json.JsonProperty("FieldTags")]
         public AssetFieldTagInfo[] FieldTags{ get; set; }
 
 

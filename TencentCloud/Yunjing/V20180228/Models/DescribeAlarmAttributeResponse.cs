@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmAttributeResponse : AbstractModel
+    public class DescribeAlarmAttributeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>OPEN：告警已开启</li>
         /// <li>CLOSE： 告警已关闭</li>
         /// </summary>
-        [JsonProperty("Offline")]
+        [Newtonsoft.Json.JsonProperty("Offline")]
         public string Offline{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>OPEN：告警已开启</li>
         /// <li>CLOSE： 告警已关闭</li>
         /// </summary>
-        [JsonProperty("Malware")]
+        [Newtonsoft.Json.JsonProperty("Malware")]
         public string Malware{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>OPEN：告警已开启</li>
         /// <li>CLOSE： 告警已关闭</li>
         /// </summary>
-        [JsonProperty("NonlocalLogin")]
+        [Newtonsoft.Json.JsonProperty("NonlocalLogin")]
         public string NonlocalLogin{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>OPEN：告警已开启</li>
         /// <li>CLOSE： 告警已关闭</li>
         /// </summary>
-        [JsonProperty("CrackSuccess")]
+        [Newtonsoft.Json.JsonProperty("CrackSuccess")]
         public string CrackSuccess{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

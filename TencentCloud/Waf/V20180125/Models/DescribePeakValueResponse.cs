@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePeakValueResponse : AbstractModel
+    public class DescribePeakValueResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// QPS峰值
         /// </summary>
-        [JsonProperty("Access")]
+        [Newtonsoft.Json.JsonProperty("Access")]
         public ulong? Access{ get; set; }
 
         /// <summary>
         /// 上行带宽峰值，单位B
         /// </summary>
-        [JsonProperty("Up")]
+        [Newtonsoft.Json.JsonProperty("Up")]
         public ulong? Up{ get; set; }
 
         /// <summary>
         /// 下行带宽峰值，单位B
         /// </summary>
-        [JsonProperty("Down")]
+        [Newtonsoft.Json.JsonProperty("Down")]
         public ulong? Down{ get; set; }
 
         /// <summary>
         /// Web攻击总数
         /// </summary>
-        [JsonProperty("Attack")]
+        [Newtonsoft.Json.JsonProperty("Attack")]
         public ulong? Attack{ get; set; }
 
         /// <summary>
         /// CC攻击总数
         /// </summary>
-        [JsonProperty("Cc")]
+        [Newtonsoft.Json.JsonProperty("Cc")]
         public ulong? Cc{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHaVipRequest : AbstractModel
+    public class CreateHaVipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `HAVIP`所在私有网络`ID`。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// `HAVIP`名称。
         /// </summary>
-        [JsonProperty("HaVipName")]
+        [Newtonsoft.Json.JsonProperty("HaVipName")]
         public string HaVipName{ get; set; }
 
         /// <summary>
         /// `HAVIP`所在子网`ID`。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 指定虚拟IP地址，必须在`VPC`网段内且未被占用。不指定则自动分配。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// `HAVIP`所在弹性网卡`ID`。
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 是否开启`HAVIP`漂移时子机或网卡范围的校验。默认不开启。
         /// </summary>
-        [JsonProperty("CheckAssociate")]
+        [Newtonsoft.Json.JsonProperty("CheckAssociate")]
         public bool? CheckAssociate{ get; set; }
 
         /// <summary>
         /// 指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// HaVip绑定的子机或网卡。最多支持10个实例。
         /// </summary>
-        [JsonProperty("HaVipAssociationSet")]
+        [Newtonsoft.Json.JsonProperty("HaVipAssociationSet")]
         public HaVipAssociation[] HaVipAssociationSet{ get; set; }
 
         /// <summary>
         /// 用于保证请求幂等性的字符串。该字符串由客户生成，需保证不同请求之间唯一，最大值不超过64个ASCII字符。若不指定该参数，则无法保证请求的幂等性。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
 

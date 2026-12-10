@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Image : AbstractModel
+    public class Image : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CVM镜像 ID ，是Image的唯一标识。
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 镜像名称。
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 镜像描述。
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// 镜像大小。单位GB。
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public long? ImageSize{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>CREATE_IMAGE：自定义镜像</li>
         /// <li>EXTERNAL_IMPORT：外部导入镜像</li>
         /// </summary>
-        [JsonProperty("ImageSource")]
+        [Newtonsoft.Json.JsonProperty("ImageSource")]
         public string ImageSource{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>SystemImage：系统盘镜像</li>
         /// <li>InstanceImage：整机镜像</li>
         /// </summary>
-        [JsonProperty("ImageClass")]
+        [Newtonsoft.Json.JsonProperty("ImageClass")]
         public string ImageClass{ get; set; }
 
         /// <summary>
@@ -74,49 +72,49 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// IMPORTING:导入中
         /// IMPORTFAILED:导入失败
         /// </summary>
-        [JsonProperty("ImageState")]
+        [Newtonsoft.Json.JsonProperty("ImageState")]
         public string ImageState{ get; set; }
 
         /// <summary>
         /// 镜像是否支持Cloudinit。
         /// </summary>
-        [JsonProperty("IsSupportCloudinit")]
+        [Newtonsoft.Json.JsonProperty("IsSupportCloudinit")]
         public bool? IsSupportCloudinit{ get; set; }
 
         /// <summary>
         /// 镜像架构。
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string Architecture{ get; set; }
 
         /// <summary>
         /// 镜像操作系统。
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// 镜像来源平台。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 镜像创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 镜像是否可共享到轻量应用服务器。
         /// </summary>
-        [JsonProperty("IsShareable")]
+        [Newtonsoft.Json.JsonProperty("IsShareable")]
         public bool? IsShareable{ get; set; }
 
         /// <summary>
         /// 不可共享的原因。
         /// </summary>
-        [JsonProperty("UnshareableReason")]
+        [Newtonsoft.Json.JsonProperty("UnshareableReason")]
         public string UnshareableReason{ get; set; }
 
 

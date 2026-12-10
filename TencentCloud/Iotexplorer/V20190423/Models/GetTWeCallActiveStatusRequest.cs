@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTWeCallActiveStatusRequest : AbstractModel
+    public class GetTWeCallActiveStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数已弃用，不用传参
         /// </summary>
-        [JsonProperty("MiniProgramAppId")]
+        [Newtonsoft.Json.JsonProperty("MiniProgramAppId")]
         [System.Obsolete]
         public string MiniProgramAppId{ get; set; }
 
         /// <summary>
         /// 设备列表
         /// </summary>
-        [JsonProperty("DeviceList")]
+        [Newtonsoft.Json.JsonProperty("DeviceList")]
         public TWeCallInfo[] DeviceList{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckRoleAuthorizedRequest : AbstractModel
+    public class CheckRoleAuthorizedRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待检测的角色名字</p>
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
 

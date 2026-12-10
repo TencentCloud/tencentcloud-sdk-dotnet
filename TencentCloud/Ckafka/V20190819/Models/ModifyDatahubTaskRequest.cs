@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDatahubTaskRequest : AbstractModel
+    public class ModifyDatahubTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>任务描述信息</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>任务并发上限</p>
         /// </summary>
-        [JsonProperty("TasksMax")]
+        [Newtonsoft.Json.JsonProperty("TasksMax")]
         public long? TasksMax{ get; set; }
 
         /// <summary>
         /// <p>数据同步限流值上限</p>单位：MB/s
         /// </summary>
-        [JsonProperty("SyncThrottleLimit")]
+        [Newtonsoft.Json.JsonProperty("SyncThrottleLimit")]
         public long? SyncThrottleLimit{ get; set; }
 
         /// <summary>
         /// <p>开启自动扩容</p>枚举值：<ul><li> true： 自动扩容</li><li> false： 手动扩容</li></ul>
         /// </summary>
-        [JsonProperty("AutoExpandFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoExpandFlag")]
         public bool? AutoExpandFlag{ get; set; }
 
 

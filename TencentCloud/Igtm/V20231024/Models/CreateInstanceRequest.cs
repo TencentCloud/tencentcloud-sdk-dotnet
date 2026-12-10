@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstanceRequest : AbstractModel
+    public class CreateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// CUSTOM: 自定义接入域名
         /// SYSTEM: 系统接入域名
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// 解析生效时间	
         /// </summary>
-        [JsonProperty("GlobalTtl")]
+        [Newtonsoft.Json.JsonProperty("GlobalTtl")]
         public ulong? GlobalTtl{ get; set; }
 
         /// <summary>
@@ -49,37 +47,37 @@ namespace TencentCloud.Igtm.V20231024.Models
         /// STANDARD：标准版
         /// ULTIMATE：旗舰版
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 接入主域名
         /// </summary>
-        [JsonProperty("AccessDomain")]
+        [Newtonsoft.Json.JsonProperty("AccessDomain")]
         public string AccessDomain{ get; set; }
 
         /// <summary>
         /// 接入子域名
         /// </summary>
-        [JsonProperty("AccessSubDomain")]
+        [Newtonsoft.Json.JsonProperty("AccessSubDomain")]
         public string AccessSubDomain{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 套餐资源id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

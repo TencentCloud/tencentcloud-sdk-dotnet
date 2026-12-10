@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Dataagent.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileInfo : AbstractModel
+    public class FileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件名称</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>文件大小，字节</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public float? FileSize{ get; set; }
 
         /// <summary>
         /// <p>文件类型,0=文本,1=表格，默认0</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>文件ID</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>状态，0：数据处理中  1：可用 -1：错误</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>操作者</p>
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>分片策略</p>
         /// </summary>
-        [JsonProperty("ChunkConfig")]
+        [Newtonsoft.Json.JsonProperty("ChunkConfig")]
         public KnowledgeTaskConfig ChunkConfig{ get; set; }
 
         /// <summary>
         /// <p>文件来源0=unknow,1=user_cos,2=local</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
         /// <summary>
         /// <p>文件url</p>
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// <p>是否官方示例，0=否，1=是</p>
         /// </summary>
-        [JsonProperty("IsShowCase")]
+        [Newtonsoft.Json.JsonProperty("IsShowCase")]
         public long? IsShowCase{ get; set; }
 
         /// <summary>
         /// <p>文档摘要</p>
         /// </summary>
-        [JsonProperty("DocumentSummary")]
+        [Newtonsoft.Json.JsonProperty("DocumentSummary")]
         public string DocumentSummary{ get; set; }
 
         /// <summary>
         /// <p>网页地址</p>
         /// </summary>
-        [JsonProperty("WebUrl")]
+        [Newtonsoft.Json.JsonProperty("WebUrl")]
         public string WebUrl{ get; set; }
 
         /// <summary>
         /// <p>文件能力标识列表</p>
         /// </summary>
-        [JsonProperty("Capabilities")]
+        [Newtonsoft.Json.JsonProperty("Capabilities")]
         public string[] Capabilities{ get; set; }
 
         /// <summary>
         /// <p>0:关闭 1:开启图谱构建（入库时构建图谱），默认0</p>
         /// </summary>
-        [JsonProperty("EnableGraphBuild")]
+        [Newtonsoft.Json.JsonProperty("EnableGraphBuild")]
         public long? EnableGraphBuild{ get; set; }
 
         /// <summary>
         /// <p>0:关闭 1:开启树构建（入库时构建树），默认0</p>
         /// </summary>
-        [JsonProperty("EnableTreeBuild")]
+        [Newtonsoft.Json.JsonProperty("EnableTreeBuild")]
         public long? EnableTreeBuild{ get; set; }
 
         /// <summary>
         /// <p>图谱构建状态：null=未启用图谱; 0=待入库; 1=入库中; 2=入库成功; -1=入库失败（仅 EnableGraphBuild=1 时有意义）</p>
         /// </summary>
-        [JsonProperty("GraphBuildStatus")]
+        [Newtonsoft.Json.JsonProperty("GraphBuildStatus")]
         public long? GraphBuildStatus{ get; set; }
 
         /// <summary>
         /// <p>图谱构建状态：null=未启用图谱; 0=待入库; 1=入库中; 2=入库成功; -1=入库失败（仅 EnableGraphBuild=1 时有意义）</p>
         /// </summary>
-        [JsonProperty("TreeBuildStatus")]
+        [Newtonsoft.Json.JsonProperty("TreeBuildStatus")]
         public long? TreeBuildStatus{ get; set; }
 
 

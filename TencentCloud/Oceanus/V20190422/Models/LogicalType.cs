@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogicalType : AbstractModel
+    public class LogicalType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>是否允许为空</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NullAble")]
+        [Newtonsoft.Json.JsonProperty("NullAble")]
         public bool? NullAble{ get; set; }
 
         /// <summary>
         /// <p>长度</p><p>单位：字符数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Length")]
+        [Newtonsoft.Json.JsonProperty("Length")]
         public long? Length{ get; set; }
 
 

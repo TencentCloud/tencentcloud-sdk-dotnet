@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterMarkParams : AbstractModel
+    public class WaterMarkParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 混流-水印图片ID。取值为实时音视频控制台上传的图片ID。
         /// </summary>
-        [JsonProperty("WaterMarkId")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkId")]
         public ulong? WaterMarkId{ get; set; }
 
         /// <summary>
         /// 混流-水印宽。单位为像素值。水印宽+X偏移不能超过整个画布宽。
         /// </summary>
-        [JsonProperty("WaterMarkWidth")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkWidth")]
         public ulong? WaterMarkWidth{ get; set; }
 
         /// <summary>
         /// 混流-水印高。单位为像素值。水印高+Y偏移不能超过整个画布高。
         /// </summary>
-        [JsonProperty("WaterMarkHeight")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkHeight")]
         public ulong? WaterMarkHeight{ get; set; }
 
         /// <summary>
         /// 水印在输出时的X偏移。单位为像素值。水印宽+X偏移不能超过整个画布宽。
         /// </summary>
-        [JsonProperty("LocationX")]
+        [Newtonsoft.Json.JsonProperty("LocationX")]
         public ulong? LocationX{ get; set; }
 
         /// <summary>
         /// 水印在输出时的Y偏移。单位为像素值。水印高+Y偏移不能超过整个画布高。
         /// </summary>
-        [JsonProperty("LocationY")]
+        [Newtonsoft.Json.JsonProperty("LocationY")]
         public ulong? LocationY{ get; set; }
 
         /// <summary>
         /// 混流-水印图片URL地址，支持png、jpg、jpeg、bmp格式，暂不支持透明通道。URL链接长度限制为512字节。WaterMarkUrl和WaterMarkId参数都填时，以WaterMarkUrl为准。图片大小限制不超过2MB。
         /// </summary>
-        [JsonProperty("WaterMarkUrl")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkUrl")]
         public string WaterMarkUrl{ get; set; }
 
 

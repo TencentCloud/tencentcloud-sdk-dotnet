@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerModel : AbstractModel
+    public class ServerModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 型号名称
         /// </summary>
-        [JsonProperty("DevModel")]
+        [Newtonsoft.Json.JsonProperty("DevModel")]
         public string DevModel{ get; set; }
 
         /// <summary>
         /// 节点数
         /// </summary>
-        [JsonProperty("DevNode")]
+        [Newtonsoft.Json.JsonProperty("DevNode")]
         public string DevNode{ get; set; }
 
         /// <summary>
         /// 设备高度
         /// </summary>
-        [JsonProperty("DevHeight")]
+        [Newtonsoft.Json.JsonProperty("DevHeight")]
         public string DevHeight{ get; set; }
 
         /// <summary>
         /// 功耗
         /// </summary>
-        [JsonProperty("PowerEnergy")]
+        [Newtonsoft.Json.JsonProperty("PowerEnergy")]
         public string PowerEnergy{ get; set; }
 
         /// <summary>
         /// 电源接口型号
         /// </summary>
-        [JsonProperty("PowerportType")]
+        [Newtonsoft.Json.JsonProperty("PowerportType")]
         public string PowerportType{ get; set; }
 
         /// <summary>
         /// 电源模块数量
         /// </summary>
-        [JsonProperty("PowermoduleNum")]
+        [Newtonsoft.Json.JsonProperty("PowermoduleNum")]
         public string PowermoduleNum{ get; set; }
 
         /// <summary>
         /// 进风口位置
         /// </summary>
-        [JsonProperty("InwindPosition")]
+        [Newtonsoft.Json.JsonProperty("InwindPosition")]
         public string InwindPosition{ get; set; }
 
         /// <summary>
         /// 出风口位置
         /// </summary>
-        [JsonProperty("OutwindPosition")]
+        [Newtonsoft.Json.JsonProperty("OutwindPosition")]
         public string OutwindPosition{ get; set; }
 
         /// <summary>
         /// 网卡接口位置
         /// </summary>
-        [JsonProperty("NetportPosition")]
+        [Newtonsoft.Json.JsonProperty("NetportPosition")]
         public string NetportPosition{ get; set; }
 
         /// <summary>
         /// 宽度
         /// </summary>
-        [JsonProperty("DevWidth")]
+        [Newtonsoft.Json.JsonProperty("DevWidth")]
         public string DevWidth{ get; set; }
 
         /// <summary>
         /// 深度
         /// </summary>
-        [JsonProperty("DevDepth")]
+        [Newtonsoft.Json.JsonProperty("DevDepth")]
         public string DevDepth{ get; set; }
 
         /// <summary>
         /// 重量
         /// </summary>
-        [JsonProperty("DevWeight")]
+        [Newtonsoft.Json.JsonProperty("DevWeight")]
         public string DevWeight{ get; set; }
 
         /// <summary>
         /// 电源模块
         /// </summary>
-        [JsonProperty("PowerModule")]
+        [Newtonsoft.Json.JsonProperty("PowerModule")]
         public string PowerModule{ get; set; }
 
         /// <summary>
         /// 电源模块位置
         /// </summary>
-        [JsonProperty("PowermodulePosition")]
+        [Newtonsoft.Json.JsonProperty("PowermodulePosition")]
         public string PowermodulePosition{ get; set; }
 
         /// <summary>
         /// 网络接口类型
         /// </summary>
-        [JsonProperty("NetportType")]
+        [Newtonsoft.Json.JsonProperty("NetportType")]
         public string NetportType{ get; set; }
 
         /// <summary>
         /// 网卡速率
         /// </summary>
-        [JsonProperty("NetSpeed")]
+        [Newtonsoft.Json.JsonProperty("NetSpeed")]
         public string NetSpeed{ get; set; }
 
         /// <summary>
         /// 0 代表在当前园区没评估过，1 代表完全满足IDC准入标准 2 代表存在托管风险 3 代表不满足IDC准入标准
         /// </summary>
-        [JsonProperty("CheckResult")]
+        [Newtonsoft.Json.JsonProperty("CheckResult")]
         public ulong? CheckResult{ get; set; }
 
         /// <summary>
         /// 版本号
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 型号和版本的组合名称
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
 

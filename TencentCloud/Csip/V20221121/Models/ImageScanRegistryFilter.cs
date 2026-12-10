@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageScanRegistryFilter : AbstractModel
+    public class ImageScanRegistryFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>仓库类型</p>
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string[] RegistryType{ get; set; }
 
         /// <summary>
         /// <p>仓库命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string[] Namespace{ get; set; }
 
 

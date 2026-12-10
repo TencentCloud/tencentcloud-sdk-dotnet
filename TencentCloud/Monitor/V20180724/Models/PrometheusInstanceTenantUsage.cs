@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusInstanceTenantUsage : AbstractModel
+    public class PrometheusInstanceTenantUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 计费周期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CalcDate")]
+        [Newtonsoft.Json.JsonProperty("CalcDate")]
         public string CalcDate{ get; set; }
 
         /// <summary>
         /// 总用量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public float? Total{ get; set; }
 
         /// <summary>
         /// 基础指标用量个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Basic")]
+        [Newtonsoft.Json.JsonProperty("Basic")]
         public float? Basic{ get; set; }
 
         /// <summary>
         /// 付费指标用量个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Fee")]
+        [Newtonsoft.Json.JsonProperty("Fee")]
         public float? Fee{ get; set; }
 
 

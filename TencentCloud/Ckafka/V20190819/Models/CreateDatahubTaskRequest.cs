@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDatahubTaskRequest : AbstractModel
+    public class CreateDatahubTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务名称,只能以字母起始,允许包含字母、数字、- 、.  、 下划线且长度不超过64 (、为分割符号规则不包含)</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>任务类型，SOURCE数据接入，SINK数据流出</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>数据源</p>
         /// </summary>
-        [JsonProperty("SourceResource")]
+        [Newtonsoft.Json.JsonProperty("SourceResource")]
         public DatahubResource SourceResource{ get; set; }
 
         /// <summary>
         /// <p>数据目标</p>
         /// </summary>
-        [JsonProperty("TargetResource")]
+        [Newtonsoft.Json.JsonProperty("TargetResource")]
         public DatahubResource TargetResource{ get; set; }
 
         /// <summary>
         /// <p>数据处理规则</p>
         /// </summary>
-        [JsonProperty("TransformParam")]
+        [Newtonsoft.Json.JsonProperty("TransformParam")]
         public TransformParam TransformParam{ get; set; }
 
         /// <summary>
         /// <p>实例连接参数【已废弃】</p>
         /// </summary>
-        [JsonProperty("PrivateLinkParam")]
+        [Newtonsoft.Json.JsonProperty("PrivateLinkParam")]
         [System.Obsolete]
         public PrivateLinkParam PrivateLinkParam{ get; set; }
 
         /// <summary>
         /// <p>选择所要绑定的SchemaId</p>
         /// </summary>
-        [JsonProperty("SchemaId")]
+        [Newtonsoft.Json.JsonProperty("SchemaId")]
         public string SchemaId{ get; set; }
 
         /// <summary>
         /// <p>数据处理规则</p>
         /// </summary>
-        [JsonProperty("TransformsParam")]
+        [Newtonsoft.Json.JsonProperty("TransformsParam")]
         public TransformsParam TransformsParam{ get; set; }
 
         /// <summary>
         /// <p>任务Id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>任务描述信息</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

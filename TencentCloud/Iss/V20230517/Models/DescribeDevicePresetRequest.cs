@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDevicePresetRequest : AbstractModel
+    public class DescribeDevicePresetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道ID（从通道查询接口DescribeDeviceChannel中获取）
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
 

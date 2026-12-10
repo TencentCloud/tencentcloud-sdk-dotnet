@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpartaProtectionInfoResponse : AbstractModel
+    public class DescribeSpartaProtectionInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 域名ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// cname取值
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 源IP地址列表
         /// </summary>
-        [JsonProperty("SrcList")]
+        [Newtonsoft.Json.JsonProperty("SrcList")]
         public string[] SrcList{ get; set; }
 
         /// <summary>
         /// 证书类型
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public string CertType{ get; set; }
 
         /// <summary>
         /// 证书
         /// </summary>
-        [JsonProperty("Cert")]
+        [Newtonsoft.Json.JsonProperty("Cert")]
         public string Cert{ get; set; }
 
         /// <summary>
         /// 私有密钥
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// ssl的id
         /// </summary>
-        [JsonProperty("Sslid")]
+        [Newtonsoft.Json.JsonProperty("Sslid")]
         public string Sslid{ get; set; }
 
         /// <summary>
         /// 是否是cdn
         /// </summary>
-        [JsonProperty("IsCdn")]
+        [Newtonsoft.Json.JsonProperty("IsCdn")]
         public string IsCdn{ get; set; }
 
         /// <summary>
         /// 灰度区域列表
         /// </summary>
-        [JsonProperty("GrayAreas")]
+        [Newtonsoft.Json.JsonProperty("GrayAreas")]
         public string[] GrayAreas{ get; set; }
 
         /// <summary>
         /// 引擎
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// HTTPS重写
         /// </summary>
-        [JsonProperty("HttpsRewrite")]
+        [Newtonsoft.Json.JsonProperty("HttpsRewrite")]
         public string HttpsRewrite{ get; set; }
 
         /// <summary>
         /// upstreamType取值
         /// </summary>
-        [JsonProperty("UpstreamType")]
+        [Newtonsoft.Json.JsonProperty("UpstreamType")]
         public string UpstreamType{ get; set; }
 
         /// <summary>
         /// upstreamDomain取值
         /// </summary>
-        [JsonProperty("UpstreamDomain")]
+        [Newtonsoft.Json.JsonProperty("UpstreamDomain")]
         public string UpstreamDomain{ get; set; }
 
         /// <summary>
         /// upstreamScheme取值
         /// </summary>
-        [JsonProperty("UpstreamScheme")]
+        [Newtonsoft.Json.JsonProperty("UpstreamScheme")]
         public string UpstreamScheme{ get; set; }
 
         /// <summary>
         /// 是否是HTTP2
         /// </summary>
-        [JsonProperty("IsHttp2")]
+        [Newtonsoft.Json.JsonProperty("IsHttp2")]
         public string IsHttp2{ get; set; }
 
         /// <summary>
         /// 是否含有websocket
         /// </summary>
-        [JsonProperty("IsWebsocket")]
+        [Newtonsoft.Json.JsonProperty("IsWebsocket")]
         public string IsWebsocket{ get; set; }
 
         /// <summary>
         /// loadBalance信息
         /// </summary>
-        [JsonProperty("LoadBalance")]
+        [Newtonsoft.Json.JsonProperty("LoadBalance")]
         public string LoadBalance{ get; set; }
 
         /// <summary>
         /// httpsUpstreamPort取值
         /// </summary>
-        [JsonProperty("HttpsUpstreamPort")]
+        [Newtonsoft.Json.JsonProperty("HttpsUpstreamPort")]
         public string HttpsUpstreamPort{ get; set; }
 
         /// <summary>
         /// port信息
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public PortItem[] Ports{ get; set; }
 
         /// <summary>
         /// 是否灰度
         /// </summary>
-        [JsonProperty("IsGray")]
+        [Newtonsoft.Json.JsonProperty("IsGray")]
         public string IsGray{ get; set; }
 
         /// <summary>
         /// 模式
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 防御等级,100,200,300
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 与源站是否保持长连接
         /// </summary>
-        [JsonProperty("IsKeepAlive")]
+        [Newtonsoft.Json.JsonProperty("IsKeepAlive")]
         public string IsKeepAlive{ get; set; }
 
         /// <summary>
         /// 0：BGP 1：Anycast
         /// </summary>
-        [JsonProperty("Anycast")]
+        [Newtonsoft.Json.JsonProperty("Anycast")]
         public string Anycast{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

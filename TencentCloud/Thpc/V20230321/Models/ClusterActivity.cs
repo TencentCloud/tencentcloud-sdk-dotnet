@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterActivity : AbstractModel
+    public class ClusterActivity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群活动ID。
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public string ActivityId{ get; set; }
 
         /// <summary>
         /// 集群活动类型。取值范围：<br><li>CreateAndAddNodes：创建实例并添加进集群</li><br><li>RemoveNodesFromCluster：从集群移除实例</li><br><li>TerminateNodes：销毁实例</li><br><li>MountStorageOption：增加挂载选项并进行挂载</li><br><li>UmountStorageOption：删除集群挂载存储选项并解挂载</li>
         /// </summary>
-        [JsonProperty("ActivityType")]
+        [Newtonsoft.Json.JsonProperty("ActivityType")]
         public string ActivityType{ get; set; }
 
         /// <summary>
         /// 集群活动状态。取值范围：<br><li>PENDING：等待运行</li><br><li>RUNNING：运行中</li><br><li>SUCCESSFUL：活动成功</li><br><li>PARTIALLY_SUCCESSFUL：活动部分成功</li><br><li>FAILED：活动失败</li>
         /// </summary>
-        [JsonProperty("ActivityStatus")]
+        [Newtonsoft.Json.JsonProperty("ActivityStatus")]
         public string ActivityStatus{ get; set; }
 
         /// <summary>
         /// 集群活动状态码。
         /// </summary>
-        [JsonProperty("ActivityStatusCode")]
+        [Newtonsoft.Json.JsonProperty("ActivityStatusCode")]
         public string ActivityStatusCode{ get; set; }
 
         /// <summary>
         /// 集群活动结果详情。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultDetail")]
+        [Newtonsoft.Json.JsonProperty("ResultDetail")]
         public string ResultDetail{ get; set; }
 
         /// <summary>
         /// 集群活动起因。
         /// </summary>
-        [JsonProperty("Cause")]
+        [Newtonsoft.Json.JsonProperty("Cause")]
         public string Cause{ get; set; }
 
         /// <summary>
         /// 集群活动描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 集群活动相关节点活动集合。
         /// </summary>
-        [JsonProperty("RelatedNodeActivitySet")]
+        [Newtonsoft.Json.JsonProperty("RelatedNodeActivitySet")]
         public NodeActivity[] RelatedNodeActivitySet{ get; set; }
 
         /// <summary>
         /// 集群活动开始时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 集群活动结束时间。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 队列名称。集群级活动（如创建/删除集群）此字段为空，队列级活动（如扩容/缩容）为对应队列名。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancerStatus : AbstractModel
+    public class LoadBalancerStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例 ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 负载均衡实例名字
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// 负载均衡实例 VIP
         /// </summary>
-        [JsonProperty("LoadBalancerVip")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerVip")]
         public string LoadBalancerVip{ get; set; }
 
         /// <summary>
         /// 负载均衡实例 Hostname
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadBalancerHostname")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerHostname")]
         public string LoadBalancerHostname{ get; set; }
 
 

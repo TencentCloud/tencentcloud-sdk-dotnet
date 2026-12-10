@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiZoneSetting : AbstractModel
+    public class MultiZoneSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// "master"、"standby"、"third-party"
         /// </summary>
-        [JsonProperty("ZoneTag")]
+        [Newtonsoft.Json.JsonProperty("ZoneTag")]
         public string ZoneTag{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("VPCSettings")]
+        [Newtonsoft.Json.JsonProperty("VPCSettings")]
         public VPCSettings VPCSettings{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("ResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("ResourceSpec")]
         public NewResourceSpec ResourceSpec{ get; set; }
 
 

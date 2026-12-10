@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceInfo : AbstractModel
+    public class DeviceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 设备状态，offline为离线，ready为在线准备，connected为会话中
         /// </summary>
-        [JsonProperty("DeviceStatus")]
+        [Newtonsoft.Json.JsonProperty("DeviceStatus")]
         public string DeviceStatus{ get; set; }
 
         /// <summary>
         /// 设备类型，field为现场设备（受控方），remote为远端设备（操控方）
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 设备信息最近修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 设备状态最近更新时间
         /// </summary>
-        [JsonProperty("LastReportTime")]
+        [Newtonsoft.Json.JsonProperty("LastReportTime")]
         public string LastReportTime{ get; set; }
 
         /// <summary>
         /// 设备所属项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseUnion : AbstractModel
+    public class LicenseUnion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 许可证概览信息
         /// </summary>
-        [JsonProperty("LicenseSummary")]
+        [Newtonsoft.Json.JsonProperty("LicenseSummary")]
         public LicenseSummary LicenseSummary{ get; set; }
 
         /// <summary>
         /// 许可证详细信息
         /// </summary>
-        [JsonProperty("LicenseDetail")]
+        [Newtonsoft.Json.JsonProperty("LicenseDetail")]
         public LicenseDetail LicenseDetail{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiagCert : AbstractModel
+    public class DiagCert : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 建议
         /// </summary>
-        [JsonProperty("Advice")]
+        [Newtonsoft.Json.JsonProperty("Advice")]
         public Advice Advice{ get; set; }
 
         /// <summary>
         /// 诊断
         /// </summary>
-        [JsonProperty("Diagnosis")]
+        [Newtonsoft.Json.JsonProperty("Diagnosis")]
         public DiagCertItem[] Diagnosis{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebhookNoticeTmpl : AbstractModel
+    public class WebhookNoticeTmpl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求体
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
         /// <summary>
         /// 请求体的类型，非必填、默认为JSON
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BodyContentType")]
+        [Newtonsoft.Json.JsonProperty("BodyContentType")]
         public string BodyContentType{ get; set; }
 
         /// <summary>
         /// 请求头
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public WebhookNoticeTmplHeader[] Headers{ get; set; }
 
 

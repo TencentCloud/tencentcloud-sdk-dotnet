@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Extraction : AbstractModel
+    public class Extraction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// JsonPath, 不指定则使用默认值$.
         /// </summary>
-        [JsonProperty("ExtractionInputPath")]
+        [Newtonsoft.Json.JsonProperty("ExtractionInputPath")]
         public string ExtractionInputPath{ get; set; }
 
         /// <summary>
         /// 取值: TEXT/JSON
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// 仅在Text需要传递
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextParams")]
+        [Newtonsoft.Json.JsonProperty("TextParams")]
         public TextParams TextParams{ get; set; }
 
 

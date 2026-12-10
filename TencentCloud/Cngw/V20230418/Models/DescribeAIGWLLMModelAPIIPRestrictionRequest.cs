@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIGWLLMModelAPIIPRestrictionRequest : AbstractModel
+    public class DescribeAIGWLLMModelAPIIPRestrictionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例id</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>模型API ID</p>
         /// </summary>
-        [JsonProperty("ModelAPIId")]
+        [Newtonsoft.Json.JsonProperty("ModelAPIId")]
         public string ModelAPIId{ get; set; }
 
 

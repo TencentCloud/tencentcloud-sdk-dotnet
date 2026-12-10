@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSignUrlRequest : AbstractModel
+    public class CreateSignUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 签署人ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 文件签署截止时间戳
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public long? Deadline{ get; set; }
 
         /// <summary>
         /// 目录ID。当 SignUrlType 为 CATALOG 时必填
         /// </summary>
-        [JsonProperty("CatalogId")]
+        [Newtonsoft.Json.JsonProperty("CatalogId")]
         public string CatalogId{ get; set; }
 
         /// <summary>
         /// 流程ID。当 SignUrlType 为 FLOW 时必填
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
@@ -59,13 +57,13 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 1. FLOW - 单流程签署 (默认) 
         /// 2. CATALOG - 目录签署
         /// </summary>
-        [JsonProperty("SignUrlType")]
+        [Newtonsoft.Json.JsonProperty("SignUrlType")]
         public string SignUrlType{ get; set; }
 
         /// <summary>
         /// 发送流程或目录时生成的签署任务ID
         /// </summary>
-        [JsonProperty("SignId")]
+        [Newtonsoft.Json.JsonProperty("SignId")]
         public string SignId{ get; set; }
 
 

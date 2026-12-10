@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cds.V20180420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReportMissionListRequest : AbstractModel
+    public class DescribeReportMissionListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 报表名 可模糊查询
         /// </summary>
-        [JsonProperty("TplName")]
+        [Newtonsoft.Json.JsonProperty("TplName")]
         public string TplName{ get; set; }
 
         /// <summary>
         /// 报表类型 1:单次报表 2:周期报表 0全查
         /// </summary>
-        [JsonProperty("ReportType")]
+        [Newtonsoft.Json.JsonProperty("ReportType")]
         public long? ReportType{ get; set; }
 
         /// <summary>
         /// 报表模板 1:综合分析报告 2:等保合规报告 0全查
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// 任务状态0全查 1:生成中 2:待生成 3:已生成 4:生成失败 5:已暂停
         /// </summary>
-        [JsonProperty("MissionStatus")]
+        [Newtonsoft.Json.JsonProperty("MissionStatus")]
         public long? MissionStatus{ get; set; }
 
         /// <summary>
         /// 排序字段 支持“NextStartTime” 与 “MissionStatus”
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// ‘desc' | 'asc'
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// 限制条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

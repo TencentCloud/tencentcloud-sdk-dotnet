@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceAutoScalingConfig : AbstractModel
+    public class InferenceAutoScalingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>最小实例数量。当配置了伸缩策略并且策略处于有效期时，将不会生效。</p>
         /// </summary>
-        [JsonProperty("MinInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("MinInstanceCount")]
         public long? MinInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>伸缩策略列表。最多支持 5 个策略。</p>
         /// </summary>
-        [JsonProperty("ScalingPolicies")]
+        [Newtonsoft.Json.JsonProperty("ScalingPolicies")]
         public InferenceScalingPolicy[] ScalingPolicies{ get; set; }
 
 

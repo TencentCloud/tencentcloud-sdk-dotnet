@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PaymentResult : AbstractModel
+    public class PaymentResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>支付状态</p><p>枚举值：</p><ul><li>success： 成功</li><li>failure： 失败</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>支付失败原因</p>
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
         /// <summary>
         /// <p>是否使用3DS，枚举值：</p><ul><li>是：true</li><li>否：false</li></ul>
         /// </summary>
-        [JsonProperty("ThreeDomainSecure")]
+        [Newtonsoft.Json.JsonProperty("ThreeDomainSecure")]
         public bool? ThreeDomainSecure{ get; set; }
 
         /// <summary>
         /// <p>ECI返回码</p>
         /// </summary>
-        [JsonProperty("ECICode")]
+        [Newtonsoft.Json.JsonProperty("ECICode")]
         public string ECICode{ get; set; }
 
         /// <summary>
         /// <p>AVS响应结果（地址验证）</p>
         /// </summary>
-        [JsonProperty("AVSCode")]
+        [Newtonsoft.Json.JsonProperty("AVSCode")]
         public string AVSCode{ get; set; }
 
         /// <summary>
         /// <p>CVC验证结果（交易真实性验证）</p>
         /// </summary>
-        [JsonProperty("CVCCode")]
+        [Newtonsoft.Json.JsonProperty("CVCCode")]
         public string CVCCode{ get; set; }
 
 

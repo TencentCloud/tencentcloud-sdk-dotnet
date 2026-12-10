@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoCalloutTaskInfo : AbstractModel
+    public class AutoCalloutTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 被叫数量
         /// </summary>
-        [JsonProperty("CalleeCount")]
+        [Newtonsoft.Json.JsonProperty("CalleeCount")]
         public ulong? CalleeCount{ get; set; }
 
         /// <summary>
         /// 主叫号码列表
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// 起始时间戳
         /// </summary>
-        [JsonProperty("NotBefore")]
+        [Newtonsoft.Json.JsonProperty("NotBefore")]
         public long? NotBefore{ get; set; }
 
         /// <summary>
         /// 结束时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotAfter")]
+        [Newtonsoft.Json.JsonProperty("NotAfter")]
         public long? NotAfter{ get; set; }
 
         /// <summary>
         /// 任务使用的IvrId
         /// </summary>
-        [JsonProperty("IvrId")]
+        [Newtonsoft.Json.JsonProperty("IvrId")]
         public ulong? IvrId{ get; set; }
 
         /// <summary>
@@ -70,19 +68,19 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// 4已结束：任务到期终止
         /// 5已暂停：可恢复继续执行
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public ulong? State{ get; set; }
 
         /// <summary>
         /// 任务Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// 最大振铃时长，达到时长阈值自动挂断。 仅自携号码支持当前参数
         /// </summary>
-        [JsonProperty("MaxRingTimeoutSecond")]
+        [Newtonsoft.Json.JsonProperty("MaxRingTimeoutSecond")]
         public long? MaxRingTimeoutSecond{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetFunctionLogsRequest : AbstractModel
+    public class GetFunctionLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,73 +27,73 @@ namespace TencentCloud.Scf.V20180416.Models
         /// - 为保证[获取函数运行日志](https://cloud.tencent.com/document/product/583/18583)接口`GetFunctionLogs`兼容性，输入参数`FunctionName`仍为非必填项，但建议填写该参数，否则可能导致日志获取失败。
         /// - 函数关联日志服务后，建议使用[日志服务](https://cloud.tencent.com/document/product/614/16875)相关接口以获得最佳日志检索体验。
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 数据的偏移量，Offset+Limit不能大于10000
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数据的长度，Offset+Limit不能大于10000
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 以升序还是降序的方式对日志进行排序，可选值 desc和 asc
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 根据某个字段排序日志,支持以下字段：function_name, duration, mem_usage, start_time
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 日志过滤条件。可用来区分正确和错误日志，filter.RetCode=not0 表示只返回错误日志，filter.RetCode=is0 表示只返回正确日志，不传，则返回所有日志
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public LogFilter Filter{ get; set; }
 
         /// <summary>
         /// 函数的命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 函数的版本
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// 执行该函数对应的requestId
         /// </summary>
-        [JsonProperty("FunctionRequestId")]
+        [Newtonsoft.Json.JsonProperty("FunctionRequestId")]
         public string FunctionRequestId{ get; set; }
 
         /// <summary>
         /// 查询的具体日期，例如：2017-05-16 20:00:00，只能与endtime相差一天之内
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 查询的具体日期，例如：2017-05-16 20:59:59，只能与startTime相差一天之内
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 该字段已下线
         /// </summary>
-        [JsonProperty("SearchContext")]
+        [Newtonsoft.Json.JsonProperty("SearchContext")]
         public LogSearchContext SearchContext{ get; set; }
 
 

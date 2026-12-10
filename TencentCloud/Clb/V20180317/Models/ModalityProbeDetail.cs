@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModalityProbeDetail : AbstractModel
+    public class ModalityProbeDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>探测的模态</p>
         /// </summary>
-        [JsonProperty("Modality")]
+        [Newtonsoft.Json.JsonProperty("Modality")]
         public string Modality{ get; set; }
 
         /// <summary>
         /// <p>探测结果</p><p>枚举值：</p><ul><li>Supported： 模型支持该输入模态</li><li>Unsupported： 模型不支持该输入模态</li><li>Inconclusive： 模型未明确是否支持该模态，待重新探测</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>探测该模态请求的报错详情</p>
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public ProviderTestConnectionErrorInfo ErrorInfo{ get; set; }
 
 

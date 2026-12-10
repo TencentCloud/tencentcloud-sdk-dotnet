@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQRoleConfig : AbstractModel
+    public class RocketMQRoleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色名，对应SecretKey
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// accessKey
         /// </summary>
-        [JsonProperty("RoleToken")]
+        [Newtonsoft.Json.JsonProperty("RoleToken")]
         public string RoleToken{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 角色权限
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public string[] Permissions{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&消费组级别）
         /// </summary>
-        [JsonProperty("PermType")]
+        [Newtonsoft.Json.JsonProperty("PermType")]
         public string PermType{ get; set; }
 
         /// <summary>
         /// Topic和Group维度权限配置
         /// </summary>
-        [JsonProperty("DetailedRolePerms")]
+        [Newtonsoft.Json.JsonProperty("DetailedRolePerms")]
         public DetailedRolePerm[] DetailedRolePerms{ get; set; }
 
 

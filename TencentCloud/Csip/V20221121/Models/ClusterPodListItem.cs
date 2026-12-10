@@ -17,171 +17,169 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterPodListItem : AbstractModel
+    public class ClusterPodListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产id</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         [System.Obsolete]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>pod唯一id</p>
         /// </summary>
-        [JsonProperty("PodUid")]
+        [Newtonsoft.Json.JsonProperty("PodUid")]
         public string PodUid{ get; set; }
 
         /// <summary>
         /// <p>pod名称</p>
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// <p>podip数组</p>
         /// </summary>
-        [JsonProperty("PodIPs")]
+        [Newtonsoft.Json.JsonProperty("PodIPs")]
         public string[] PodIPs{ get; set; }
 
         /// <summary>
         /// <p>pod状态</p>
         /// </summary>
-        [JsonProperty("RunStatus")]
+        [Newtonsoft.Json.JsonProperty("RunStatus")]
         public string RunStatus{ get; set; }
 
         /// <summary>
         /// <p>防护核数</p>
         /// </summary>
-        [JsonProperty("DefendCoresCount")]
+        [Newtonsoft.Json.JsonProperty("DefendCoresCount")]
         [System.Obsolete]
         public long? DefendCoresCount{ get; set; }
 
         /// <summary>
         /// <p>节点id</p>
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// <p>节点类型</p>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>负载名称</p>
         /// </summary>
-        [JsonProperty("WorkloadName")]
+        [Newtonsoft.Json.JsonProperty("WorkloadName")]
         public string WorkloadName{ get; set; }
 
         /// <summary>
         /// <p>负载类型</p>
         /// </summary>
-        [JsonProperty("WorkloadType")]
+        [Newtonsoft.Json.JsonProperty("WorkloadType")]
         public string WorkloadType{ get; set; }
 
         /// <summary>
         /// <p>命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Pod唯一标识ID</p>
         /// </summary>
-        [JsonProperty("UniqueID")]
+        [Newtonsoft.Json.JsonProperty("UniqueID")]
         public string UniqueID{ get; set; }
 
         /// <summary>
         /// <p>严重风险数量</p>
         /// </summary>
-        [JsonProperty("RiskEventCriticalCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventCriticalCount")]
         [System.Obsolete]
         public ulong? RiskEventCriticalCount{ get; set; }
 
         /// <summary>
         /// <p>高危风险数量</p>
         /// </summary>
-        [JsonProperty("RiskEventHighCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventHighCount")]
         [System.Obsolete]
         public ulong? RiskEventHighCount{ get; set; }
 
         /// <summary>
         /// <p>中危风险数量</p>
         /// </summary>
-        [JsonProperty("RiskEventMiddleCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventMiddleCount")]
         [System.Obsolete]
         public ulong? RiskEventMiddleCount{ get; set; }
 
         /// <summary>
         /// <p>低危风险数量</p>
         /// </summary>
-        [JsonProperty("RiskEventLowCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventLowCount")]
         [System.Obsolete]
         public ulong? RiskEventLowCount{ get; set; }
 
         /// <summary>
         /// <p>严重告警数量</p>
         /// </summary>
-        [JsonProperty("AlarmEventCriticalCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventCriticalCount")]
         [System.Obsolete]
         public ulong? AlarmEventCriticalCount{ get; set; }
 
         /// <summary>
         /// <p>高危告警数量</p>
         /// </summary>
-        [JsonProperty("AlarmEventHighCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventHighCount")]
         [System.Obsolete]
         public ulong? AlarmEventHighCount{ get; set; }
 
         /// <summary>
         /// <p>中危告警数量</p>
         /// </summary>
-        [JsonProperty("AlarmEventMiddleCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventMiddleCount")]
         [System.Obsolete]
         public ulong? AlarmEventMiddleCount{ get; set; }
 
         /// <summary>
         /// <p>低危告警数量</p>
         /// </summary>
-        [JsonProperty("AlarmEventLowCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventLowCount")]
         [System.Obsolete]
         public ulong? AlarmEventLowCount{ get; set; }
 
         /// <summary>
         /// <p>关联容器列表</p>
         /// </summary>
-        [JsonProperty("ContainerList")]
+        [Newtonsoft.Json.JsonProperty("ContainerList")]
         public ClusterContainerListItem[] ContainerList{ get; set; }
 
         /// <summary>
         /// <p>关联告警数</p>
         /// </summary>
-        [JsonProperty("AlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmCount")]
         public ulong? AlarmCount{ get; set; }
 
         /// <summary>
         /// <p>核数</p><p>单位：毫核</p>
         /// </summary>
-        [JsonProperty("CoresCount")]
+        [Newtonsoft.Json.JsonProperty("CoresCount")]
         public long? CoresCount{ get; set; }
 
 

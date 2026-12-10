@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TradeDealDetail : AbstractModel
+    public class TradeDealDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单号ID，调用云API时使用此ID
         /// </summary>
-        [JsonProperty("DealId")]
+        [Newtonsoft.Json.JsonProperty("DealId")]
         [System.Obsolete]
         public string DealId{ get; set; }
 
         /// <summary>
         /// 长订单ID，反馈订单问题给官方客服使用此ID
         /// </summary>
-        [JsonProperty("DealName")]
+        [Newtonsoft.Json.JsonProperty("DealName")]
         public string DealName{ get; set; }
 
         /// <summary>
         /// 可用区id
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// 订单关联的实例数
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public long? GoodsNum{ get; set; }
 
         /// <summary>
         /// 创建用户uin
         /// </summary>
-        [JsonProperty("Creater")]
+        [Newtonsoft.Json.JsonProperty("Creater")]
         public string Creater{ get; set; }
 
         /// <summary>
         /// 订单创建时间
         /// </summary>
-        [JsonProperty("CreatTime")]
+        [Newtonsoft.Json.JsonProperty("CreatTime")]
         public string CreatTime{ get; set; }
 
         /// <summary>
         /// 订单超时时间
         /// </summary>
-        [JsonProperty("OverdueTime")]
+        [Newtonsoft.Json.JsonProperty("OverdueTime")]
         public string OverdueTime{ get; set; }
 
         /// <summary>
         /// 订单完成时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 订单状态 1：未支付 2:已支付，未发货 3:发货中 4:发货成功 5:发货失败 6:已退款 7:已关闭订单 8:订单过期 9:订单已失效 10:产品已失效 11:代付拒绝 12:支付中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 订单状态描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 订单实际总价，单位：分
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public long? Price{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

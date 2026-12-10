@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserProfile : AbstractModel
+    public class UserProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置的id。
         /// </summary>
-        [JsonProperty("ProfileId")]
+        [Newtonsoft.Json.JsonProperty("ProfileId")]
         public string ProfileId{ get; set; }
 
         /// <summary>
         /// 配置类型，支持值包括："dbScan_mail_configuration" - 数据库巡检邮件配置，"scheduler_mail_configuration" - 定期生成邮件配置。
         /// </summary>
-        [JsonProperty("ProfileType")]
+        [Newtonsoft.Json.JsonProperty("ProfileType")]
         public string ProfileType{ get; set; }
 
         /// <summary>
         /// 配置级别，支持值包括："User" - 用户级别，"Instance" - 实例级别，其中数据库巡检邮件配置为用户级别，定期生成邮件配置为实例级别。
         /// </summary>
-        [JsonProperty("ProfileLevel")]
+        [Newtonsoft.Json.JsonProperty("ProfileLevel")]
         public string ProfileLevel{ get; set; }
 
         /// <summary>
         /// 配置名称。
         /// </summary>
-        [JsonProperty("ProfileName")]
+        [Newtonsoft.Json.JsonProperty("ProfileName")]
         public string ProfileName{ get; set; }
 
         /// <summary>
         /// 配置详情。
         /// </summary>
-        [JsonProperty("ProfileInfo")]
+        [Newtonsoft.Json.JsonProperty("ProfileInfo")]
         public ProfileInfo ProfileInfo{ get; set; }
 
 

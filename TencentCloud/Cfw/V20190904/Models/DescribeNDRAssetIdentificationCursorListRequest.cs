@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNDRAssetIdentificationCursorListRequest : AbstractModel
+    public class DescribeNDRAssetIdentificationCursorListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>每页条数</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页游标</p><p>前一页返回的NextCursor</p>
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public string Cursor{ get; set; }
 
         /// <summary>
         /// <p>查询过滤条件，多个条件之间为AND的关系</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public OperatorFilter[] Filters{ get; set; }
 
 

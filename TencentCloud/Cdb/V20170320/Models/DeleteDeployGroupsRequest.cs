@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDeployGroupsRequest : AbstractModel
+    public class DeleteDeployGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的置放群组 ID 列表。
         /// </summary>
-        [JsonProperty("DeployGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DeployGroupIds")]
         public string[] DeployGroupIds{ get; set; }
 
 

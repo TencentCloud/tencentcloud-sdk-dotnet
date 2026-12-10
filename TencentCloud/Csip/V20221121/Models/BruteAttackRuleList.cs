@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BruteAttackRuleList : AbstractModel
+    public class BruteAttackRuleList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>爆破事件发生的时间范围，单位：秒</p>
         /// </summary>
-        [JsonProperty("TimeRange")]
+        [Newtonsoft.Json.JsonProperty("TimeRange")]
         public ulong? TimeRange{ get; set; }
 
         /// <summary>
         /// <p>爆破事件失败次数</p>
         /// </summary>
-        [JsonProperty("LoginFailTimes")]
+        [Newtonsoft.Json.JsonProperty("LoginFailTimes")]
         public ulong? LoginFailTimes{ get; set; }
 
         /// <summary>
         /// <p>规则是否为空，为空则填充默认规则</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>爆破事件发生的时间范围，单位：秒（默认规则）</p>
         /// </summary>
-        [JsonProperty("TimeRangeDefault")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeDefault")]
         public ulong? TimeRangeDefault{ get; set; }
 
         /// <summary>
         /// <p>爆破事件失败次数（默认规则）</p>
         /// </summary>
-        [JsonProperty("LoginFailTimesDefault")]
+        [Newtonsoft.Json.JsonProperty("LoginFailTimesDefault")]
         public ulong? LoginFailTimesDefault{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddCustomPersonImageRequest : AbstractModel
+    public class AddCustomPersonImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义人物Id
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// 自定义人物图片地址
         /// </summary>
-        [JsonProperty("ImageURL")]
+        [Newtonsoft.Json.JsonProperty("ImageURL")]
         public string ImageURL{ get; set; }
 
         /// <summary>
         /// 图片数据base64之后的结果
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
 

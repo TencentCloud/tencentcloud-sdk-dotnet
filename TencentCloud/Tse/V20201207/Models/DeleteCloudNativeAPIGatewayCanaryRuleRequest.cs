@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudNativeAPIGatewayCanaryRuleRequest : AbstractModel
+    public class DeleteCloudNativeAPIGatewayCanaryRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关 ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 服务 ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 优先级
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 优先级列表，如果配置了此参数，将以此参数为准，忽略Priority参数
         /// </summary>
-        [JsonProperty("PriorityList")]
+        [Newtonsoft.Json.JsonProperty("PriorityList")]
         public long?[] PriorityList{ get; set; }
 
 

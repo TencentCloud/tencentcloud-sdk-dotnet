@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisasterRecoveryOverview : AbstractModel
+    public class DisasterRecoveryOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域 ID
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 站点对总数
         /// </summary>
-        [JsonProperty("SitePairCount")]
+        [Newtonsoft.Json.JsonProperty("SitePairCount")]
         public long? SitePairCount{ get; set; }
 
         /// <summary>
         /// 跨地域站点对数
         /// </summary>
-        [JsonProperty("SitePairCrossRegionCount")]
+        [Newtonsoft.Json.JsonProperty("SitePairCrossRegionCount")]
         public long? SitePairCrossRegionCount{ get; set; }
 
         /// <summary>
         /// 跨可用区站点对数
         /// </summary>
-        [JsonProperty("SitePairCrossZoneCount")]
+        [Newtonsoft.Json.JsonProperty("SitePairCrossZoneCount")]
         public long? SitePairCrossZoneCount{ get; set; }
 
         /// <summary>
         /// 跨云站点对数
         /// </summary>
-        [JsonProperty("SitePairCrossCloudCount")]
+        [Newtonsoft.Json.JsonProperty("SitePairCrossCloudCount")]
         public long? SitePairCrossCloudCount{ get; set; }
 
         /// <summary>
         /// 保护组总数
         /// </summary>
-        [JsonProperty("ProtectGroupCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupCount")]
         public long? ProtectGroupCount{ get; set; }
 
         /// <summary>
         /// 跨地域保护组数
         /// </summary>
-        [JsonProperty("ProtectGroupCrossRegionCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupCrossRegionCount")]
         public long? ProtectGroupCrossRegionCount{ get; set; }
 
         /// <summary>
         /// 跨可用区保护组数
         /// </summary>
-        [JsonProperty("ProtectGroupCrossZoneCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupCrossZoneCount")]
         public long? ProtectGroupCrossZoneCount{ get; set; }
 
         /// <summary>
         /// 跨云保护组数
         /// </summary>
-        [JsonProperty("ProtectGroupCrossCloudCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupCrossCloudCount")]
         public long? ProtectGroupCrossCloudCount{ get; set; }
 
         /// <summary>
         /// 复制对总数
         /// </summary>
-        [JsonProperty("CopyPairCount")]
+        [Newtonsoft.Json.JsonProperty("CopyPairCount")]
         public long? CopyPairCount{ get; set; }
 
         /// <summary>
         /// RPO 正常的复制对数
         /// </summary>
-        [JsonProperty("CopyPairSuccessRPOCount")]
+        [Newtonsoft.Json.JsonProperty("CopyPairSuccessRPOCount")]
         public long? CopyPairSuccessRPOCount{ get; set; }
 
         /// <summary>
         /// RPO 异常的复制对数
         /// </summary>
-        [JsonProperty("CopyPairErrorRPOCount")]
+        [Newtonsoft.Json.JsonProperty("CopyPairErrorRPOCount")]
         public long? CopyPairErrorRPOCount{ get; set; }
 
         /// <summary>
         /// 演练对总数
         /// </summary>
-        [JsonProperty("DrillPairCount")]
+        [Newtonsoft.Json.JsonProperty("DrillPairCount")]
         public long? DrillPairCount{ get; set; }
 
         /// <summary>
         /// 演练中
         /// </summary>
-        [JsonProperty("DrillPairDrillingCount")]
+        [Newtonsoft.Json.JsonProperty("DrillPairDrillingCount")]
         public long? DrillPairDrillingCount{ get; set; }
 
         /// <summary>
         /// 演练失败
         /// </summary>
-        [JsonProperty("DrillPairFailedCount")]
+        [Newtonsoft.Json.JsonProperty("DrillPairFailedCount")]
         public long? DrillPairFailedCount{ get; set; }
 
         /// <summary>
         /// 演练成功
         /// </summary>
-        [JsonProperty("DrillPairSuccessCount")]
+        [Newtonsoft.Json.JsonProperty("DrillPairSuccessCount")]
         public long? DrillPairSuccessCount{ get; set; }
 
         /// <summary>
         /// 受保护资源总数
         /// </summary>
-        [JsonProperty("ProtectedResourceCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectedResourceCount")]
         public long? ProtectedResourceCount{ get; set; }
 
         /// <summary>
         /// 受保护资源-复制中
         /// </summary>
-        [JsonProperty("ProtectedResourceCopyingCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectedResourceCopyingCount")]
         public long? ProtectedResourceCopyingCount{ get; set; }
 
         /// <summary>
         /// 受保护资源-已停止/初始化
         /// </summary>
-        [JsonProperty("ProtectedResourceStoppedCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectedResourceStoppedCount")]
         public long? ProtectedResourceStoppedCount{ get; set; }
 
         /// <summary>
         /// 切换失败
         /// </summary>
-        [JsonProperty("FailoverFailedCount")]
+        [Newtonsoft.Json.JsonProperty("FailoverFailedCount")]
         public long? FailoverFailedCount{ get; set; }
 
 

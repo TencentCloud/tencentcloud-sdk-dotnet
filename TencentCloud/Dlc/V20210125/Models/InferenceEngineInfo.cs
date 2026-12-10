@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceEngineInfo : AbstractModel
+    public class InferenceEngineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>引擎标识符</p>
         /// </summary>
-        [JsonProperty("EngineId")]
+        [Newtonsoft.Json.JsonProperty("EngineId")]
         public string EngineId{ get; set; }
 
         /// <summary>
         /// <p>引擎名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>引擎版本</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>引擎描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>支持的模型类型</p>
         /// </summary>
-        [JsonProperty("ModelTypes")]
+        [Newtonsoft.Json.JsonProperty("ModelTypes")]
         public string[] ModelTypes{ get; set; }
 
         /// <summary>
         /// <p>是否独占，如果为 true，表示自定义模型看不到这个推理引擎，通常用于自研内置模型</p>
         /// </summary>
-        [JsonProperty("Exclusive")]
+        [Newtonsoft.Json.JsonProperty("Exclusive")]
         public bool? Exclusive{ get; set; }
 
         /// <summary>
         /// <p>是否启用</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>引擎能力声明</p>
         /// </summary>
-        [JsonProperty("Capabilities")]
+        [Newtonsoft.Json.JsonProperty("Capabilities")]
         public EngineCapabilities Capabilities{ get; set; }
 
 

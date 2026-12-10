@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusRegionsRequest : AbstractModel
+    public class DescribePrometheusRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 1-预付费，2-后付费，3-全地域（不填默认全地域）
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicFlowRankingResult : AbstractModel
+    public class TopicFlowRankingResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Topic 流量数组
         /// </summary>
-        [JsonProperty("TopicFlow")]
+        [Newtonsoft.Json.JsonProperty("TopicFlow")]
         public TopicFlowRanking[] TopicFlow{ get; set; }
 
         /// <summary>
         /// 消费者组消费速度排行速度
         /// </summary>
-        [JsonProperty("ConsumeSpeed")]
+        [Newtonsoft.Json.JsonProperty("ConsumeSpeed")]
         public ConsumerGroupSpeed[] ConsumeSpeed{ get; set; }
 
         /// <summary>
         /// Topic 消息堆积/占用磁盘排行
         /// </summary>
-        [JsonProperty("TopicMessageHeap")]
+        [Newtonsoft.Json.JsonProperty("TopicMessageHeap")]
         public TopicMessageHeapRanking[] TopicMessageHeap{ get; set; }
 
         /// <summary>
         /// Broker Ip 列表
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string[] BrokerIp{ get; set; }
 
         /// <summary>
         /// 单个broker 节点 Topic占用的数据大小
         /// </summary>
-        [JsonProperty("BrokerTopicData")]
+        [Newtonsoft.Json.JsonProperty("BrokerTopicData")]
         public BrokerTopicData[] BrokerTopicData{ get; set; }
 
         /// <summary>
         /// 单个Broker 节点Topic 流量的大小(单位MB)
         /// </summary>
-        [JsonProperty("BrokerTopicFlowData")]
+        [Newtonsoft.Json.JsonProperty("BrokerTopicFlowData")]
         public BrokerTopicFlowData[] BrokerTopicFlowData{ get; set; }
 
 

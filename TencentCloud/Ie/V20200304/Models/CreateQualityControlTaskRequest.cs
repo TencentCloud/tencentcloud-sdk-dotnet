@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateQualityControlTaskRequest : AbstractModel
+    public class CreateQualityControlTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 质检任务参数
         /// </summary>
-        [JsonProperty("QualityControlInfo")]
+        [Newtonsoft.Json.JsonProperty("QualityControlInfo")]
         public QualityControlInfo QualityControlInfo{ get; set; }
 
         /// <summary>
         /// 视频源信息
         /// </summary>
-        [JsonProperty("DownInfo")]
+        [Newtonsoft.Json.JsonProperty("DownInfo")]
         public DownInfo DownInfo{ get; set; }
 
         /// <summary>
         /// 任务结果回调地址信息
         /// </summary>
-        [JsonProperty("CallbackInfo")]
+        [Newtonsoft.Json.JsonProperty("CallbackInfo")]
         public CallbackInfo CallbackInfo{ get; set; }
 
 

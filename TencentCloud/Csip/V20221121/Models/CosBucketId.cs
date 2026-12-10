@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosBucketId : AbstractModel
+    public class CosBucketId : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>是否自动监测</p>
         /// </summary>
-        [JsonProperty("IsAutoMonitor")]
+        [Newtonsoft.Json.JsonProperty("IsAutoMonitor")]
         public ulong? IsAutoMonitor{ get; set; }
 
         /// <summary>
         /// <p>bucket id集合</p>
         /// </summary>
-        [JsonProperty("BucketIdSet")]
+        [Newtonsoft.Json.JsonProperty("BucketIdSet")]
         public string[] BucketIdSet{ get; set; }
 
 

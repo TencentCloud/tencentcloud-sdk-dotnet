@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BugInfoDetail : AbstractModel
+    public class BugInfoDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞编号
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 漏洞对应pocId
         /// </summary>
-        [JsonProperty("PatchId")]
+        [Newtonsoft.Json.JsonProperty("PatchId")]
         public string PatchId{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VULName")]
+        [Newtonsoft.Json.JsonProperty("VULName")]
         public string VULName{ get; set; }
 
         /// <summary>
         /// 漏洞严重性：high,middle，low，info
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// cvss评分
         /// </summary>
-        [JsonProperty("CVSSScore")]
+        [Newtonsoft.Json.JsonProperty("CVSSScore")]
         public string CVSSScore{ get; set; }
 
         /// <summary>
         /// cve编号
         /// </summary>
-        [JsonProperty("CVEId")]
+        [Newtonsoft.Json.JsonProperty("CVEId")]
         public string CVEId{ get; set; }
 
         /// <summary>
         /// 漏洞标签
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// 漏洞种类，1:web应用，2:系统组件漏洞，3:配置风险
         /// </summary>
-        [JsonProperty("VULCategory")]
+        [Newtonsoft.Json.JsonProperty("VULCategory")]
         public ulong? VULCategory{ get; set; }
 
         /// <summary>
         /// 漏洞影响系统
         /// </summary>
-        [JsonProperty("ImpactOs")]
+        [Newtonsoft.Json.JsonProperty("ImpactOs")]
         public string ImpactOs{ get; set; }
 
         /// <summary>
         /// 漏洞影响组件
         /// </summary>
-        [JsonProperty("ImpactCOMPENT")]
+        [Newtonsoft.Json.JsonProperty("ImpactCOMPENT")]
         public string ImpactCOMPENT{ get; set; }
 
         /// <summary>
         /// 漏洞影响版本
         /// </summary>
-        [JsonProperty("ImpactVersion")]
+        [Newtonsoft.Json.JsonProperty("ImpactVersion")]
         public string ImpactVersion{ get; set; }
 
         /// <summary>
         /// 链接
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
         /// <summary>
         /// 漏洞描述
         /// </summary>
-        [JsonProperty("VULDescribe")]
+        [Newtonsoft.Json.JsonProperty("VULDescribe")]
         public string VULDescribe{ get; set; }
 
         /// <summary>
         /// 修复建议
         /// </summary>
-        [JsonProperty("Fix")]
+        [Newtonsoft.Json.JsonProperty("Fix")]
         public string Fix{ get; set; }
 
         /// <summary>
         /// 产品支持状态，实时返回
         /// </summary>
-        [JsonProperty("ProSupport")]
+        [Newtonsoft.Json.JsonProperty("ProSupport")]
         public ulong? ProSupport{ get; set; }
 
         /// <summary>
         /// 是否公开，0为未发布，1为发布
         /// </summary>
-        [JsonProperty("IsPublish")]
+        [Newtonsoft.Json.JsonProperty("IsPublish")]
         public ulong? IsPublish{ get; set; }
 
         /// <summary>
         /// 释放时间
         /// </summary>
-        [JsonProperty("ReleaseTime")]
+        [Newtonsoft.Json.JsonProperty("ReleaseTime")]
         public string ReleaseTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 漏洞子类别
         /// </summary>
-        [JsonProperty("SubCategory")]
+        [Newtonsoft.Json.JsonProperty("SubCategory")]
         public string SubCategory{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupDownloadInfo : AbstractModel
+    public class BackupDownloadInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份文件名称。
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 备份文件大小，单位B，如果为0，表示无效。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// 备份文件外网下载地址。下载地址的有效时长为6小时，过期后请重新获取。
         /// </summary>
-        [JsonProperty("DownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("DownloadUrl")]
         public string DownloadUrl{ get; set; }
 
         /// <summary>
         /// 备份文件内网下载地址。下载地址的有效时长为6小时，过期后请重新获取。
         /// </summary>
-        [JsonProperty("InnerDownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("InnerDownloadUrl")]
         public string InnerDownloadUrl{ get; set; }
 
 

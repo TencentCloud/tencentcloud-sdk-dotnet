@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KTVSingerInfo : AbstractModel
+    public class KTVSingerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌手id
         /// </summary>
-        [JsonProperty("SingerId")]
+        [Newtonsoft.Json.JsonProperty("SingerId")]
         public string SingerId{ get; set; }
 
         /// <summary>
         /// 歌手名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 歌手性别: 男，女，组合
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// 地区: 大陆，港台，欧美，日本
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 歌曲数
         /// </summary>
-        [JsonProperty("MusicCount")]
+        [Newtonsoft.Json.JsonProperty("MusicCount")]
         public long? MusicCount{ get; set; }
 
         /// <summary>
         /// 歌曲总播放次数
         /// </summary>
-        [JsonProperty("PlayCount")]
+        [Newtonsoft.Json.JsonProperty("PlayCount")]
         public long? PlayCount{ get; set; }
 
 

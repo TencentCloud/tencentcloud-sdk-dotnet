@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySnapshotPoliciesRequest : AbstractModel
+    public class ModifySnapshotPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 快照策略修改信息。
         /// </summary>
-        [JsonProperty("SnapshotPoliciesInfo")]
+        [Newtonsoft.Json.JsonProperty("SnapshotPoliciesInfo")]
         public BatchModifySnapshotPolicy[] SnapshotPoliciesInfo{ get; set; }
 
 

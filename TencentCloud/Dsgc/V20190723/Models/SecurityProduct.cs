@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityProduct : AbstractModel
+    public class SecurityProduct : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 产品链接
         /// </summary>
-        [JsonProperty("ReferUrl")]
+        [Newtonsoft.Json.JsonProperty("ReferUrl")]
         public string ReferUrl{ get; set; }
 
 

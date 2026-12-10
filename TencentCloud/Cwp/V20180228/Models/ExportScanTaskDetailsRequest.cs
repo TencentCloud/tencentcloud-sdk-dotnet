@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportScanTaskDetailsRequest : AbstractModel
+    public class ExportScanTaskDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本次检测的任务id（不同于出参的导出本次检测Excel的任务Id）
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// 模块类型，当前提供：Malware 木马 , Vul 漏洞 , Baseline 基线
         /// </summary>
-        [JsonProperty("ModuleType")]
+        [Newtonsoft.Json.JsonProperty("ModuleType")]
         public string ModuleType{ get; set; }
 
         /// <summary>
         /// 过滤参数：ipOrAlias（服务器名/ip）
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

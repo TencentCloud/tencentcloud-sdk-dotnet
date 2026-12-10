@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateL3SwitchRequest : AbstractModel
+    public class UpdateL3SwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>互通规则ID</p>
         /// </summary>
-        [JsonProperty("L3ConnId")]
+        [Newtonsoft.Json.JsonProperty("L3ConnId")]
         public string L3ConnId{ get; set; }
 
         /// <summary>
         /// <p>互通规则开关</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
 

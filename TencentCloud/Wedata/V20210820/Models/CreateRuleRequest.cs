@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRuleRequest : AbstractModel
+    public class CreateRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 规则组Id
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 数据表ID
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 规则模板列表
         /// </summary>
-        [JsonProperty("RuleTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateId")]
         public ulong? RuleTemplateId{ get; set; }
 
         /// <summary>
         /// 规则类型：1-系统模版，2-自定义模版，3-自定义SQL
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 质量维度：1-准确性，2-唯一性，3-完整性，4-一致性，5-及时性，6-有效性
         /// </summary>
-        [JsonProperty("QualityDim")]
+        [Newtonsoft.Json.JsonProperty("QualityDim")]
         public ulong? QualityDim{ get; set; }
 
         /// <summary>
         /// 源字段详细类型，int、string
         /// </summary>
-        [JsonProperty("SourceObjectDataTypeName")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectDataTypeName")]
         public string SourceObjectDataTypeName{ get; set; }
 
         /// <summary>
         /// 源字段名称
         /// </summary>
-        [JsonProperty("SourceObjectValue")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectValue")]
         public string SourceObjectValue{ get; set; }
 
         /// <summary>
         /// 检测范围类型：1-全表，2-条件扫描
         /// </summary>
-        [JsonProperty("ConditionType")]
+        [Newtonsoft.Json.JsonProperty("ConditionType")]
         public ulong? ConditionType{ get; set; }
 
         /// <summary>
         /// 条件扫描WHERE条件表达式
         /// </summary>
-        [JsonProperty("ConditionExpression")]
+        [Newtonsoft.Json.JsonProperty("ConditionExpression")]
         public string ConditionExpression{ get; set; }
 
         /// <summary>
         /// 自定义SQL
         /// </summary>
-        [JsonProperty("CustomSql")]
+        [Newtonsoft.Json.JsonProperty("CustomSql")]
         public string CustomSql{ get; set; }
 
         /// <summary>
         /// 报警触发条件
         /// </summary>
-        [JsonProperty("CompareRule")]
+        [Newtonsoft.Json.JsonProperty("CompareRule")]
         public CompareRule CompareRule{ get; set; }
 
         /// <summary>
         /// 告警级别：1-低，2-中，3-高
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 数据源Id
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// 数据库Id
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// 目标库Id
         /// </summary>
-        [JsonProperty("TargetDatabaseId")]
+        [Newtonsoft.Json.JsonProperty("TargetDatabaseId")]
         public string TargetDatabaseId{ get; set; }
 
         /// <summary>
         /// 目标表Id
         /// </summary>
-        [JsonProperty("TargetTableId")]
+        [Newtonsoft.Json.JsonProperty("TargetTableId")]
         public string TargetTableId{ get; set; }
 
         /// <summary>
         /// 目标过滤条件表达式
         /// </summary>
-        [JsonProperty("TargetConditionExpr")]
+        [Newtonsoft.Json.JsonProperty("TargetConditionExpr")]
         public string TargetConditionExpr{ get; set; }
 
         /// <summary>
         /// 源字段与目标字段关联条件on表达式
         /// </summary>
-        [JsonProperty("RelConditionExpr")]
+        [Newtonsoft.Json.JsonProperty("RelConditionExpr")]
         public string RelConditionExpr{ get; set; }
 
         /// <summary>
         /// 自定义模版sql表达式字段替换参数
         /// </summary>
-        [JsonProperty("FieldConfig")]
+        [Newtonsoft.Json.JsonProperty("FieldConfig")]
         public RuleFieldConfig FieldConfig{ get; set; }
 
         /// <summary>
         /// 目标字段名称  CITY
         /// </summary>
-        [JsonProperty("TargetObjectValue")]
+        [Newtonsoft.Json.JsonProperty("TargetObjectValue")]
         public string TargetObjectValue{ get; set; }
 
         /// <summary>
         /// 执行引擎多选（位运算数组）：2-HIVE，4-SPARK，8-LIVY，16-DLC，64-TCHouse-P，128-DORIS，256-TCHouse-D，512-EMR-StarRocks，1024-TCHouse-X
         /// </summary>
-        [JsonProperty("SourceEngineTypes")]
+        [Newtonsoft.Json.JsonProperty("SourceEngineTypes")]
         public ulong?[] SourceEngineTypes{ get; set; }
 
 

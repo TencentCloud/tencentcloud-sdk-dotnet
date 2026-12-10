@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerPushText : AbstractModel
+    public class ServerPushText : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务端推送播报文本
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 是否允许该文本打断机器人说话
         /// </summary>
-        [JsonProperty("Interrupt")]
+        [Newtonsoft.Json.JsonProperty("Interrupt")]
         public bool? Interrupt{ get; set; }
 
         /// <summary>
         /// 播报完文本后，是否自动关闭对话任务
         /// </summary>
-        [JsonProperty("StopAfterPlay")]
+        [Newtonsoft.Json.JsonProperty("StopAfterPlay")]
         public bool? StopAfterPlay{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Gme.V20180711.Models
         ///     格式说明：音频必须为单声道，采样率必须跟对应TTS的采样率保持一致，编码为Base64字符串。
         ///     输入规则：当提供Audio字段时，将不接受Text字段的输入。系统将直接播放Audio字段中的音频内容。
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public string Audio{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Gme.V20180711.Models
         /// 
         /// 注意：DropMode为1时，允许缓存多个消息，如果后续出现了打断，缓存的消息会被清空
         /// </summary>
-        [JsonProperty("DropMode")]
+        [Newtonsoft.Json.JsonProperty("DropMode")]
         public ulong? DropMode{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Gme.V20180711.Models
         /// - Priority=1、Interrupt=true，会打断现有交互，立刻播报，播报过程中不会被打断
         /// - Priority=1、Interrupt=false、DropMode=1，会等待当前交互结束，再进行播报，播报过程中不会被打断
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
 

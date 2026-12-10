@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SSLConfig : AbstractModel
+    public class SSLConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,37 +31,37 @@ namespace TencentCloud.Sqlserver.V20180328.Models
         /// renew_doing-更新中
         /// wait_doing-等待维护时间内执行
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public string Encryption{ get; set; }
 
         /// <summary>
         /// SSL证书有效期，时间格式 YYYY-MM-DD HH:MM:SS
         /// </summary>
-        [JsonProperty("SSLValidityPeriod")]
+        [Newtonsoft.Json.JsonProperty("SSLValidityPeriod")]
         public string SSLValidityPeriod{ get; set; }
 
         /// <summary>
         /// SSL证书有效性，0-无效，1-有效
         /// </summary>
-        [JsonProperty("SSLValidity")]
+        [Newtonsoft.Json.JsonProperty("SSLValidity")]
         public ulong? SSLValidity{ get; set; }
 
         /// <summary>
         /// 是否是KMS的CMK证书
         /// </summary>
-        [JsonProperty("IsKMS")]
+        [Newtonsoft.Json.JsonProperty("IsKMS")]
         public long? IsKMS{ get; set; }
 
         /// <summary>
         /// KMS中购买的用户主密钥ID（CMK）
         /// </summary>
-        [JsonProperty("CMKId")]
+        [Newtonsoft.Json.JsonProperty("CMKId")]
         public string CMKId{ get; set; }
 
         /// <summary>
         /// CMK所属的地域，不同地域的CMK数据不互通
         /// </summary>
-        [JsonProperty("CMKRegion")]
+        [Newtonsoft.Json.JsonProperty("CMKRegion")]
         public string CMKRegion{ get; set; }
 
 

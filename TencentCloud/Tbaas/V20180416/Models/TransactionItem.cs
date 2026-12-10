@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransactionItem : AbstractModel
+    public class TransactionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 交易ID
         /// </summary>
-        [JsonProperty("TransactionId")]
+        [Newtonsoft.Json.JsonProperty("TransactionId")]
         public string TransactionId{ get; set; }
 
         /// <summary>
         /// 交易hash
         /// </summary>
-        [JsonProperty("TransactionHash")]
+        [Newtonsoft.Json.JsonProperty("TransactionHash")]
         public string TransactionHash{ get; set; }
 
         /// <summary>
         /// 创建交易的组织名
         /// </summary>
-        [JsonProperty("CreateOrgName")]
+        [Newtonsoft.Json.JsonProperty("CreateOrgName")]
         public string CreateOrgName{ get; set; }
 
         /// <summary>
         /// 交易所在区块号
         /// </summary>
-        [JsonProperty("BlockId")]
+        [Newtonsoft.Json.JsonProperty("BlockId")]
         public ulong? BlockId{ get; set; }
 
         /// <summary>
         /// 交易类型（普通交易和配置交易）
         /// </summary>
-        [JsonProperty("TransactionType")]
+        [Newtonsoft.Json.JsonProperty("TransactionType")]
         public string TransactionType{ get; set; }
 
         /// <summary>
         /// 交易创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 交易所在区块高度
         /// </summary>
-        [JsonProperty("BlockHeight")]
+        [Newtonsoft.Json.JsonProperty("BlockHeight")]
         public ulong? BlockHeight{ get; set; }
 
         /// <summary>
         /// 交易状态
         /// </summary>
-        [JsonProperty("TransactionStatus")]
+        [Newtonsoft.Json.JsonProperty("TransactionStatus")]
         public string TransactionStatus{ get; set; }
 
 

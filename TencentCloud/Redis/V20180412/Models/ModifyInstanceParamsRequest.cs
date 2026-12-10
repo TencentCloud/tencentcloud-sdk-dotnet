@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceParamsRequest : AbstractModel
+    public class ModifyInstanceParamsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，请登录[Redis控制台](https://console.cloud.tencent.com/redis/instance/list)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例修改的参数列表。
         /// </summary>
-        [JsonProperty("InstanceParams")]
+        [Newtonsoft.Json.JsonProperty("InstanceParams")]
         public InstanceParam[] InstanceParams{ get; set; }
 
 

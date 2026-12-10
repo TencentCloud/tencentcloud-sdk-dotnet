@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmbeddingObject : AbstractModel
+    public class EmbeddingObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入文本在 Inputs 列表中的索引，从 0 开始。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// 向量化结果，维度由所选模型决定。
         /// </summary>
-        [JsonProperty("Embedding")]
+        [Newtonsoft.Json.JsonProperty("Embedding")]
         public float?[] Embedding{ get; set; }
 
 

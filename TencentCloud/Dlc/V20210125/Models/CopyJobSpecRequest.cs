@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyJobSpecRequest : AbstractModel
+    public class CopyJobSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>原配置ID</p>
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public string SpecId{ get; set; }
 
         /// <summary>
         /// <p>新配置名称（可选，留空则自动命名为 &#39;原名-copy&#39;）</p>
         /// </summary>
-        [JsonProperty("NewName")]
+        [Newtonsoft.Json.JsonProperty("NewName")]
         public string NewName{ get; set; }
 
 

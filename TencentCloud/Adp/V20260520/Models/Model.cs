@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Model : AbstractModel
+    public class Model : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型徽章列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BadgeList")]
+        [Newtonsoft.Json.JsonProperty("BadgeList")]
         public ModelBadge[] BadgeList{ get; set; }
 
         /// <summary>
         /// <p>模型作者信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeveloperInfo")]
+        [Newtonsoft.Json.JsonProperty("DeveloperInfo")]
         public ModelDeveloperBasic DeveloperInfo{ get; set; }
 
         /// <summary>
         /// <p>模型限制信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LimitInfo")]
+        [Newtonsoft.Json.JsonProperty("LimitInfo")]
         public ModelLimit LimitInfo{ get; set; }
 
         /// <summary>
         /// <p>模型基本信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelBasic")]
+        [Newtonsoft.Json.JsonProperty("ModelBasic")]
         public ModelBasic ModelBasic{ get; set; }
 
         /// <summary>
         /// <p>模型超参配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParameterList")]
+        [Newtonsoft.Json.JsonProperty("ParameterList")]
         public ModelParameter[] ParameterList{ get; set; }
 
         /// <summary>
         /// <p>模型属性配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PropertyList")]
+        [Newtonsoft.Json.JsonProperty("PropertyList")]
         public ModelProperty[] PropertyList{ get; set; }
 
         /// <summary>
         /// <p>模型提供商信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProviderInfo")]
+        [Newtonsoft.Json.JsonProperty("ProviderInfo")]
         public ModelProviderBasic ProviderInfo{ get; set; }
 
         /// <summary>
         /// <p>模型状态信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusInfo")]
+        [Newtonsoft.Json.JsonProperty("StatusInfo")]
         public ModelStatus StatusInfo{ get; set; }
 
         /// <summary>
         /// <p>模型标签列表</p>
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public string[] TagList{ get; set; }
 
 

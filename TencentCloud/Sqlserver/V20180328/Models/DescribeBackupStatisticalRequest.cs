@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupStatisticalRequest : AbstractModel
+    public class DescribeBackupStatisticalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页返回，每页返回的数目，取值为1-100，默认值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页返回，页编号，默认值为第0页。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 一个或者多个实例ID。实例ID，格式如：mssql-si2823jyl。
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// 实例名称列表，模糊查询。
         /// </summary>
-        [JsonProperty("InstanceNameSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameSet")]
         public string[] InstanceNameSet{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Sqlserver.V20180328.Models
         /// auto 自动备份排序
         /// manual 手动备份排序
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 默认降序，[desc-降序，asc-升序]。
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

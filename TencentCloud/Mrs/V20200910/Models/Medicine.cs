@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Medicine : AbstractModel
+    public class Medicine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 药品名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 商品名
         /// </summary>
-        [JsonProperty("TradeName")]
+        [Newtonsoft.Json.JsonProperty("TradeName")]
         public string TradeName{ get; set; }
 
         /// <summary>
         /// 厂商
         /// </summary>
-        [JsonProperty("Firm")]
+        [Newtonsoft.Json.JsonProperty("Firm")]
         public string Firm{ get; set; }
 
         /// <summary>
         /// 医保类型
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 规格
         /// </summary>
-        [JsonProperty("Specification")]
+        [Newtonsoft.Json.JsonProperty("Specification")]
         public string Specification{ get; set; }
 
         /// <summary>
         /// 最小包装数量
         /// </summary>
-        [JsonProperty("MinQuantity")]
+        [Newtonsoft.Json.JsonProperty("MinQuantity")]
         public string MinQuantity{ get; set; }
 
         /// <summary>
         /// 最小制剂单位
         /// </summary>
-        [JsonProperty("DosageUnit")]
+        [Newtonsoft.Json.JsonProperty("DosageUnit")]
         public string DosageUnit{ get; set; }
 
         /// <summary>
         /// 最小包装单位
         /// </summary>
-        [JsonProperty("PackingUnit")]
+        [Newtonsoft.Json.JsonProperty("PackingUnit")]
         public string PackingUnit{ get; set; }
 
 

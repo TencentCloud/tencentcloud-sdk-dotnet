@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PicMarkInfoItem : AbstractModel
+    public class PicMarkInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片水印的X坐标。
         /// </summary>
-        [JsonProperty("PosX")]
+        [Newtonsoft.Json.JsonProperty("PosX")]
         public long? PosX{ get; set; }
 
         /// <summary>
         /// 图片水印的Y坐标 。
         /// </summary>
-        [JsonProperty("PosY")]
+        [Newtonsoft.Json.JsonProperty("PosY")]
         public long? PosY{ get; set; }
 
         /// <summary>
         /// 图片水印路径,，如果不从Cos拉取水印，则必填
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 图片水印的Cos 信息，从Cos上拉取图片水印时必填。
         /// </summary>
-        [JsonProperty("CosInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInfo")]
         public CosInfo CosInfo{ get; set; }
 
         /// <summary>
         /// 图片水印宽度，不填为图片原始宽度。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 图片水印高度，不填为图片原始高度。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// 添加图片水印的开始时间,单位：ms。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 添加图片水印的结束时间,单位：ms。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

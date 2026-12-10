@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PromptTemplate : AbstractModel
+    public class PromptTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>提示词模板Profile</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public PromptTemplateProfile Profile{ get; set; }
 
         /// <summary>
         /// <p>自定义变量列表</p>
         /// </summary>
-        [JsonProperty("CustomVariableList")]
+        [Newtonsoft.Json.JsonProperty("CustomVariableList")]
         public string[] CustomVariableList{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("LabelList")]
+        [Newtonsoft.Json.JsonProperty("LabelList")]
         public PromptTemplateLabel[] LabelList{ get; set; }
 
         /// <summary>
         /// <p>提示词内容</p>
         /// </summary>
-        [JsonProperty("PromptContent")]
+        [Newtonsoft.Json.JsonProperty("PromptContent")]
         public string PromptContent{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ft.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceCartoonPicRequest : AbstractModel
+    public class FaceCartoonPicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片 base64 数据，base64 编码后大小不可超过5M。
         /// 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Ft.V20200304.Models
         /// 非腾讯云存储的Url速度和稳定性可能受一定影响。
         /// 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 返回图像方式（base64 或 url ) ，二选一。url有效期为1天。
         /// </summary>
-        [JsonProperty("RspImgType")]
+        [Newtonsoft.Json.JsonProperty("RspImgType")]
         public string RspImgType{ get; set; }
 
         /// <summary>
         /// 关闭全图动漫化，传入true（不分大小写）即关闭全图动漫化。
         /// </summary>
-        [JsonProperty("DisableGlobalEffect")]
+        [Newtonsoft.Json.JsonProperty("DisableGlobalEffect")]
         public string DisableGlobalEffect{ get; set; }
 
 

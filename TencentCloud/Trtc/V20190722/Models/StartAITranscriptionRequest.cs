@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartAITranscriptionRequest : AbstractModel
+    public class StartAITranscriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TRTC的[SdkAppId](https://cloud.tencent.com/document/product/647/46351#sdkappid)，和开启转录任务的房间使用的SdkAppId相同。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// TRTC的[RoomId](https://cloud.tencent.com/document/product/647/46351#roomid)，表示开启转录任务的房间号。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 转录机器人的参数。
         /// </summary>
-        [JsonProperty("TranscriptionParams")]
+        [Newtonsoft.Json.JsonProperty("TranscriptionParams")]
         public TranscriptionParams TranscriptionParams{ get; set; }
 
         /// <summary>
@@ -47,25 +45,25 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 注意：
         /// TranscriptionMode为0时，需要保证一个房间内只发起一个任务，如果发起多个任务，则机器人之间会相互订阅，除非主动停止任务，否则只有10小时后任务才会超时退出，这种情况下建议填写SessionId，保证后续重复发起的任务失败。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// TRTC房间号的类型，0代表数字房间号，1代表字符串房间号。不填默认是数字房间号。
         /// </summary>
-        [JsonProperty("RoomIdType")]
+        [Newtonsoft.Json.JsonProperty("RoomIdType")]
         public ulong? RoomIdType{ get; set; }
 
         /// <summary>
         /// 语音识别配置。
         /// </summary>
-        [JsonProperty("RecognizeConfig")]
+        [Newtonsoft.Json.JsonProperty("RecognizeConfig")]
         public RecognizeConfig RecognizeConfig{ get; set; }
 
         /// <summary>
         /// 翻译相关配置
         /// </summary>
-        [JsonProperty("TranslationConfig")]
+        [Newtonsoft.Json.JsonProperty("TranslationConfig")]
         public TranslationConfig TranslationConfig{ get; set; }
 
 

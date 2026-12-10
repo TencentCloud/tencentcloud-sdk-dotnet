@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataTransformResouceInfo : AbstractModel
+    public class DataTransformResouceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志主题ID</p><ul><li>通过<a href="https://cloud.tencent.com/document/product/614/56454">获取日志主题列表</a>获取日志主题Id。</li></ul>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>别名<br>限制：不能包含字符 |。</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>是否是跨账号主题，false不是跨账号主题，true是跨账号主题</p><p>默认值：false</p>
         /// </summary>
-        [JsonProperty("IsCrossAccount")]
+        [Newtonsoft.Json.JsonProperty("IsCrossAccount")]
         public bool? IsCrossAccount{ get; set; }
 
         /// <summary>
         /// <p>跨账号场景下，被投递账号给投递账号创建的角色ARN值，在被投递账号的角色里查找</p>
         /// </summary>
-        [JsonProperty("RoleARN")]
+        [Newtonsoft.Json.JsonProperty("RoleARN")]
         public string RoleARN{ get; set; }
 
         /// <summary>
         /// <p>外部ID值，可以在被投递账号的角色-载体里找到该值</p>
         /// </summary>
-        [JsonProperty("ExternalId")]
+        [Newtonsoft.Json.JsonProperty("ExternalId")]
         public string ExternalId{ get; set; }
 
         /// <summary>
         /// <p>目标日志主题的名称,当DataTransformType=1(前置加工任务)时, 该值和源日志主题名称的值相同.</p>
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// <p>日志集的名称</p>
         /// </summary>
-        [JsonProperty("LogsetName")]
+        [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
 

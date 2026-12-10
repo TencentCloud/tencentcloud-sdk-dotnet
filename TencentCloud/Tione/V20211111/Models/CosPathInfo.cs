@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosPathInfo : AbstractModel
+    public class CosPathInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>存储桶</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// <p>所在地域</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>路径列表，目前只支持单个</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public string[] Paths{ get; set; }
 
         /// <summary>
         /// <p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
         /// </summary>
-        [JsonProperty("MountParams")]
+        [Newtonsoft.Json.JsonProperty("MountParams")]
         public string MountParams{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SoftDependInfo : AbstractModel
+    public class SoftDependInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组件名称
         /// </summary>
-        [JsonProperty("SoftName")]
+        [Newtonsoft.Json.JsonProperty("SoftName")]
         public string SoftName{ get; set; }
 
         /// <summary>
         /// 是否必选
         /// </summary>
-        [JsonProperty("Required")]
+        [Newtonsoft.Json.JsonProperty("Required")]
         public bool? Required{ get; set; }
 
 

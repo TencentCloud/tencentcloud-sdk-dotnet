@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplicaGroup : AbstractModel
+    public class ReplicaGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点组 ID。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// 节点组的名称，主节点为空。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 节点的可用区ID，比如ap-guangzhou-1
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 节点组类型，master为主节点，replica为副本节点。
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 节点组节点列表
         /// </summary>
-        [JsonProperty("RedisNodes")]
+        [Newtonsoft.Json.JsonProperty("RedisNodes")]
         public RedisNode[] RedisNodes{ get; set; }
 
 

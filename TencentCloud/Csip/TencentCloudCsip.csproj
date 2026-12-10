@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{F0564498-7F3D-381A-922E-7C32C8AFCB36}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1548</VersionPrefix>
+    <VersionPrefix>3.0.1551</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -1214,6 +1214,8 @@
     <Compile Include="V20221121\Models\DescribeLighthouseFirewallRulesResponse.cs" />
     <Compile Include="V20221121\Models\DescribeListenerListRequest.cs" />
     <Compile Include="V20221121\Models\DescribeListenerListResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeLogAnalysisAccessConfigRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeLogAnalysisAccessConfigResponse.cs" />
     <Compile Include="V20221121\Models\DescribeLoginTypeGlobalConfRequest.cs" />
     <Compile Include="V20221121\Models\DescribeLoginTypeGlobalConfResponse.cs" />
     <Compile Include="V20221121\Models\DescribeLoginTypeHostRequest.cs" />
@@ -1667,6 +1669,8 @@
     <Compile Include="V20221121\Models\LicenseUnbindFailedItem.cs" />
     <Compile Include="V20221121\Models\LighthouseFirewallRule.cs" />
     <Compile Include="V20221121\Models\Location.cs" />
+    <Compile Include="V20221121\Models\LogAnalysisDeliveryCategory.cs" />
+    <Compile Include="V20221121\Models\LogAnalysisDeliveryRuleGroup.cs" />
     <Compile Include="V20221121\Models\LogAppCollectPath.cs" />
     <Compile Include="V20221121\Models\LogCLSFilter.cs" />
     <Compile Include="V20221121\Models\LogColumn.cs" />
@@ -1874,6 +1878,10 @@
     <Compile Include="V20221121\Models\ModifyImageVirusWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\ModifyImageVulWhitelistRequest.cs" />
     <Compile Include="V20221121\Models\ModifyImageVulWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\ModifyLogAnalysisCLSDeliveryDetailRequest.cs" />
+    <Compile Include="V20221121\Models\ModifyLogAnalysisCLSDeliveryDetailResponse.cs" />
+    <Compile Include="V20221121\Models\ModifyLogAnalysisStoreRegionRequest.cs" />
+    <Compile Include="V20221121\Models\ModifyLogAnalysisStoreRegionResponse.cs" />
     <Compile Include="V20221121\Models\ModifyLoginTypeFailInfo.cs" />
     <Compile Include="V20221121\Models\ModifyLoginWhiteCustomEDRRequest.cs" />
     <Compile Include="V20221121\Models\ModifyLoginWhiteCustomEDRResponse.cs" />

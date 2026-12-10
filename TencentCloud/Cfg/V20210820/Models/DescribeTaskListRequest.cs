@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskListRequest : AbstractModel
+    public class DescribeTaskListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页Limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 演练名称
         /// </summary>
-        [JsonProperty("TaskTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskTitle")]
         public string TaskTitle{ get; set; }
 
         /// <summary>
         /// 标签键
         /// </summary>
-        [JsonProperty("TaskTag")]
+        [Newtonsoft.Json.JsonProperty("TaskTag")]
         public string[] TaskTag{ get; set; }
 
         /// <summary>
         /// 任务状态(1001 -- 未开始 1002 -- 进行中 1003 -- 暂停中 1004 -- 任务结束)
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }
 
         /// <summary>
         /// 开始时间，固定格式%Y-%m-%d %H:%M:%S
         /// </summary>
-        [JsonProperty("TaskStartTime")]
+        [Newtonsoft.Json.JsonProperty("TaskStartTime")]
         public string TaskStartTime{ get; set; }
 
         /// <summary>
         /// 结束时间，固定格式%Y-%m-%d %H:%M:%S
         /// </summary>
-        [JsonProperty("TaskEndTime")]
+        [Newtonsoft.Json.JsonProperty("TaskEndTime")]
         public string TaskEndTime{ get; set; }
 
         /// <summary>
         /// 更新时间，固定格式%Y-%m-%d %H:%M:%S
         /// </summary>
-        [JsonProperty("TaskUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskUpdateTime")]
         public string TaskUpdateTime{ get; set; }
 
         /// <summary>
         /// 标签对
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagWithDescribe[] Tags{ get; set; }
 
         /// <summary>
         /// 筛选条件
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ActionFilter[] Filters{ get; set; }
 
         /// <summary>
         /// 演练ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong?[] TaskId{ get; set; }
 
         /// <summary>
         /// 关联应用ID筛选
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string[] ApplicationId{ get; set; }
 
         /// <summary>
         /// 关联应用筛选
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string[] ApplicationName{ get; set; }
 
         /// <summary>
         /// 任务状态筛选--支持多选 任务状态(1001 -- 未开始 1002 -- 进行中 1003 -- 暂停中 1004 -- 任务结束)
         /// </summary>
-        [JsonProperty("TaskStatusList")]
+        [Newtonsoft.Json.JsonProperty("TaskStatusList")]
         public ulong?[] TaskStatusList{ get; set; }
 
         /// <summary>
         /// 架构ID
         /// </summary>
-        [JsonProperty("ArchId")]
+        [Newtonsoft.Json.JsonProperty("ArchId")]
         public string ArchId{ get; set; }
 
         /// <summary>
         /// 架构名称
         /// </summary>
-        [JsonProperty("ArchName")]
+        [Newtonsoft.Json.JsonProperty("ArchName")]
         public string ArchName{ get; set; }
 
 

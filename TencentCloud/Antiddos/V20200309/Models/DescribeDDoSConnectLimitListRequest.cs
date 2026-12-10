@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDDoSConnectLimitListRequest : AbstractModel
+    public class DescribeDDoSConnectLimitListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页起始偏移，取值为(页码-1)*一页条数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 一页条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 可选参数，按照IP进行过滤
         /// </summary>
-        [JsonProperty("FilterIp")]
+        [Newtonsoft.Json.JsonProperty("FilterIp")]
         public string FilterIp{ get; set; }
 
         /// <summary>
         /// 可选参数，按照实例id进行过滤
         /// </summary>
-        [JsonProperty("FilterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceId")]
         public string FilterInstanceId{ get; set; }
 
 

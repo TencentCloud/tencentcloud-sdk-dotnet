@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vdb.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Network : AbstractModel
+    public class Network : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>VpcId(VPC网络下有效)</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网Id(VPC网络下有效)。</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>内网访问IP。</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>内网访问Port。</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>旧 ip 保留时长，单位天</p>
         /// </summary>
-        [JsonProperty("PreserveDuration")]
+        [Newtonsoft.Json.JsonProperty("PreserveDuration")]
         public long? PreserveDuration{ get; set; }
 
         /// <summary>
         /// <p>旧 ip 到期时间</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>是否是ssl网络</p>
         /// </summary>
-        [JsonProperty("IsSSL")]
+        [Newtonsoft.Json.JsonProperty("IsSSL")]
         public bool? IsSSL{ get; set; }
 
 

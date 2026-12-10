@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddOrModifyVirusWhiteListRuleRequest : AbstractModel
+    public class AddOrModifyVirusWhiteListRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>MD5列表</p>
         /// </summary>
-        [JsonProperty("Md5List")]
+        [Newtonsoft.Json.JsonProperty("Md5List")]
         public string[] Md5List{ get; set; }
 
         /// <summary>
         /// <p>生效范围：1=全部镜像，0=自选镜像</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// <p>规则ID，有值为修改，无值为新增</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>镜像ID列表，最大1000个。Scope为0（自选镜像）时必填</p>
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
         /// <summary>
         /// <p>规则备注，最大256字符</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>事件id</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
 

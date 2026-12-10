@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActionFieldConfigDetail : AbstractModel
+    public class ActionFieldConfigDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,25 +33,25 @@ namespace TencentCloud.Cfg.V20210820.Models
         /// radio  单选
         /// time   时间选择
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 组件label
         /// </summary>
-        [JsonProperty("Lable")]
+        [Newtonsoft.Json.JsonProperty("Lable")]
         public string Lable{ get; set; }
 
         /// <summary>
         /// 组件唯一标识， 传回后端时的key
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// 默认值
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
@@ -85,13 +83,13 @@ namespace TencentCloud.Cfg.V20210820.Models
         /// 通过调接口获取选项                                                                                                                                       { api: string(接口地址),                                                                                                                                       params: string[] (接口参数,对应于参数配置的field，前端根据field对应的所有组件的输入值作为参数查询数据， 为空时在组件加载时直接请求数据)                                                                                                    }
         /// }
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// 是否必填 (0 -- 否   1-- 是)
         /// </summary>
-        [JsonProperty("Required")]
+        [Newtonsoft.Json.JsonProperty("Required")]
         public ulong? Required{ get; set; }
 
         /// <summary>
@@ -103,13 +101,13 @@ namespace TencentCloud.Cfg.V20210820.Models
         /// 
         /// ]
         /// </summary>
-        [JsonProperty("Validate")]
+        [Newtonsoft.Json.JsonProperty("Validate")]
         public string Validate{ get; set; }
 
         /// <summary>
         /// 是否可见
         /// </summary>
-        [JsonProperty("Visible")]
+        [Newtonsoft.Json.JsonProperty("Visible")]
         public string Visible{ get; set; }
 
 

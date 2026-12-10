@@ -17,115 +17,113 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentAppResp : AbstractModel
+    public class DescribeAgentAppResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>租户appID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>租户ID</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>应用ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>认证类型</p>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// <p>apiKeys列表，脱敏</p>
         /// </summary>
-        [JsonProperty("ApiKeys")]
+        [Newtonsoft.Json.JsonProperty("ApiKeys")]
         public string[] ApiKeys{ get; set; }
 
         /// <summary>
         /// <p>secretKey列表，脱敏</p>
         /// </summary>
-        [JsonProperty("SecretKeys")]
+        [Newtonsoft.Json.JsonProperty("SecretKeys")]
         public AgentAppSecretKeyVO[] SecretKeys{ get; set; }
 
         /// <summary>
         /// <p>OAuth2 Resource Server ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OAuth2ResourceServerID")]
+        [Newtonsoft.Json.JsonProperty("OAuth2ResourceServerID")]
         public string OAuth2ResourceServerID{ get; set; }
 
         /// <summary>
         /// <p>绑定mcpServer数量</p>
         /// </summary>
-        [JsonProperty("McpServersNum")]
+        [Newtonsoft.Json.JsonProperty("McpServersNum")]
         public long? McpServersNum{ get; set; }
 
         /// <summary>
         /// <p>绑定的模型服务数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelServicesNum")]
+        [Newtonsoft.Json.JsonProperty("ModelServicesNum")]
         public long? ModelServicesNum{ get; set; }
 
         /// <summary>
         /// <p>API认证列表</p>
         /// </summary>
-        [JsonProperty("ConnectorIDs")]
+        [Newtonsoft.Json.JsonProperty("ConnectorIDs")]
         public string[] ConnectorIDs{ get; set; }
 
         /// <summary>
         /// <p>关联API数量</p>
         /// </summary>
-        [JsonProperty("ServicesNum")]
+        [Newtonsoft.Json.JsonProperty("ServicesNum")]
         public long? ServicesNum{ get; set; }
 
 

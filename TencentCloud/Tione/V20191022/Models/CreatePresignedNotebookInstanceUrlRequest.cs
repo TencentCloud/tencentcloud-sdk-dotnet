@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePresignedNotebookInstanceUrlRequest : AbstractModel
+    public class CreatePresignedNotebookInstanceUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Notebook实例名称
         /// 规则：“^\[a-zA-Z0-9\](-\*\[a-zA-Z0-9\])\*$”
         /// </summary>
-        [JsonProperty("NotebookInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NotebookInstanceName")]
         public string NotebookInstanceName{ get; set; }
 
         /// <summary>
         /// session有效时间，秒，取值范围[1800, 43200]
         /// </summary>
-        [JsonProperty("SessionExpirationDurationInSeconds")]
+        [Newtonsoft.Json.JsonProperty("SessionExpirationDurationInSeconds")]
         public long? SessionExpirationDurationInSeconds{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEmployeeChangeUrlResponse : AbstractModel
+    public class CreateEmployeeChangeUrlResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>修改员工信息的小程序链接<br>跳转到腾讯电子签小程序的实现可以参考微信的官方文档:<a href="https://developers.weixin.qq.com/miniprogram/dev/framework/open-ability/launchApp.html" target="_blank">开放能力/打开 App</a></p>
         /// </summary>
-        [JsonProperty("MiniAppPath")]
+        [Newtonsoft.Json.JsonProperty("MiniAppPath")]
         public string MiniAppPath{ get; set; }
 
         /// <summary>
         /// <p>H5跳转到电子签小程序链接, 一般用于发送短信中带的链接, 打开后进入腾讯电子签小程序</p>
         /// </summary>
-        [JsonProperty("LongUrl")]
+        [Newtonsoft.Json.JsonProperty("LongUrl")]
         public string LongUrl{ get; set; }
 
         /// <summary>
         /// <p>H5跳转到电子签小程序链接的短链形式, 一般用于发送短信中带的链接, 打开后进入腾讯电子签小程序</p>
         /// </summary>
-        [JsonProperty("ShortUrl")]
+        [Newtonsoft.Json.JsonProperty("ShortUrl")]
         public string ShortUrl{ get; set; }
 
         /// <summary>
         /// <p>链接过期时间以 Unix 时间戳格式表示，从生成链接时间起，往后7天有效期。过期后短链将失效，无法打开。</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

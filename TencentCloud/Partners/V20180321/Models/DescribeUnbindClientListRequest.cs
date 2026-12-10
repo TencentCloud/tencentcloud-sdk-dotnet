@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUnbindClientListRequest : AbstractModel
+    public class DescribeUnbindClientListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解绑状态：0:所有,1:审核中,2已解绑
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 限制数目
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 解绑账号ID
         /// </summary>
-        [JsonProperty("UnbindUin")]
+        [Newtonsoft.Json.JsonProperty("UnbindUin")]
         public string UnbindUin{ get; set; }
 
         /// <summary>
         /// 解绑申请时间范围起始点
         /// </summary>
-        [JsonProperty("ApplyTimeStart")]
+        [Newtonsoft.Json.JsonProperty("ApplyTimeStart")]
         public string ApplyTimeStart{ get; set; }
 
         /// <summary>
         /// 解绑申请时间范围终止点
         /// </summary>
-        [JsonProperty("ApplyTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("ApplyTimeEnd")]
         public string ApplyTimeEnd{ get; set; }
 
         /// <summary>
         /// 对申请时间的升序降序，值：asc，desc
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
 

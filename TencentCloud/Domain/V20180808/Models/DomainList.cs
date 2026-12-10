@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainList : AbstractModel
+    public class DomainList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Domain.V20180808.Models
         /// ture 是    
         /// false 不是
         /// </summary>
-        [JsonProperty("IsPremium")]
+        [Newtonsoft.Json.JsonProperty("IsPremium")]
         public bool? IsPremium{ get; set; }
 
         /// <summary>
         /// 域名资源ID。
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// 域名名称。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
@@ -50,21 +48,21 @@ namespace TencentCloud.Domain.V20180808.Models
         /// 1：已设置
         /// 2：设置后，关闭
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public ulong? AutoRenew{ get; set; }
 
         /// <summary>
         /// 注册时间。
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("CreationDate")]
+        [Newtonsoft.Json.JsonProperty("CreationDate")]
         public string CreationDate{ get; set; }
 
         /// <summary>
         /// 到期时间。
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// 123.com.cn 后缀则为.com.cn
         /// 123.中国 后缀则为.中国
         /// </summary>
-        [JsonProperty("Tld")]
+        [Newtonsoft.Json.JsonProperty("Tld")]
         public string Tld{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// 123.com.cn 后缀则为.com.cn
         /// 123.中国 后缀则为.xn--fiqs8s
         /// </summary>
-        [JsonProperty("CodeTld")]
+        [Newtonsoft.Json.JsonProperty("CodeTld")]
         public string CodeTld{ get; set; }
 
         /// <summary>
@@ -102,7 +100,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// TransferTransing：转入中
         /// TransferFailed：转入失败
         /// </summary>
-        [JsonProperty("BuyStatus")]
+        [Newtonsoft.Json.JsonProperty("BuyStatus")]
         public string BuyStatus{ get; set; }
 
 

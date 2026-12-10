@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivateIPAddressInfo : AbstractModel
+    public class PrivateIPAddressInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例的内网ip。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateIPAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIPAddress")]
         public string PrivateIPAddress{ get; set; }
 
 

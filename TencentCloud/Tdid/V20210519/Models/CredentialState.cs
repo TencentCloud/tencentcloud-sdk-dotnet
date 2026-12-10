@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CredentialState : AbstractModel
+    public class CredentialState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 凭证唯一id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 凭证状态（0：吊销；1：有效）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 凭证颁发者Did
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// VC摘要，对应凭证Proof的vcDigest字段
         /// </summary>
-        [JsonProperty("VCDigest")]
+        [Newtonsoft.Json.JsonProperty("VCDigest")]
         public string VCDigest{ get; set; }
 
         /// <summary>
         /// 交易摘要，对应凭证Proof的txDigest字段 
         /// </summary>
-        [JsonProperty("TXDigest")]
+        [Newtonsoft.Json.JsonProperty("TXDigest")]
         public string TXDigest{ get; set; }
 
         /// <summary>
         /// 颁布凭证的UTC时间戳
         /// </summary>
-        [JsonProperty("IssueTime")]
+        [Newtonsoft.Json.JsonProperty("IssueTime")]
         public ulong? IssueTime{ get; set; }
 
         /// <summary>
         /// 凭证过期的UTC时间戳
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// 凭证模板id
         /// </summary>
-        [JsonProperty("CPTId")]
+        [Newtonsoft.Json.JsonProperty("CPTId")]
         public ulong? CPTId{ get; set; }
 
         /// <summary>
         /// 凭证签名
         /// </summary>
-        [JsonProperty("Signature")]
+        [Newtonsoft.Json.JsonProperty("Signature")]
         public string Signature{ get; set; }
 
         /// <summary>
         /// 元数据摘要
         /// </summary>
-        [JsonProperty("MetaDigest")]
+        [Newtonsoft.Json.JsonProperty("MetaDigest")]
         public string MetaDigest{ get; set; }
 
 

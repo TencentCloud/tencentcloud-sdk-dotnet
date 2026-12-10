@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyRoutePreCheckReport : AbstractModel
+    public class PolicyRoutePreCheckReport : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本次编排生成的下一跳数量
         /// </summary>
-        [JsonProperty("NextHopCount")]
+        [Newtonsoft.Json.JsonProperty("NextHopCount")]
         public long? NextHopCount{ get; set; }
 
         /// <summary>
         /// 下一跳上限
         /// </summary>
-        [JsonProperty("NextHopLimit")]
+        [Newtonsoft.Json.JsonProperty("NextHopLimit")]
         public long? NextHopLimit{ get; set; }
 
         /// <summary>
         /// 本次编排生成的匹配规则数
         /// </summary>
-        [JsonProperty("MatchRuleCount")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleCount")]
         public long? MatchRuleCount{ get; set; }
 
         /// <summary>
         /// 匹配规则上限
         /// </summary>
-        [JsonProperty("MatchRuleLimit")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleLimit")]
         public long? MatchRuleLimit{ get; set; }
 
         /// <summary>
         /// 云上已有匹配规则数（其他防火墙类型占用）
         /// </summary>
-        [JsonProperty("CloudExistingRuleCount")]
+        [Newtonsoft.Json.JsonProperty("CloudExistingRuleCount")]
         public long? CloudExistingRuleCount{ get; set; }
 
         /// <summary>
         /// 云上已有下一跳数（其他防火墙类型占用）
         /// </summary>
-        [JsonProperty("CloudExistingNextHopCount")]
+        [Newtonsoft.Json.JsonProperty("CloudExistingNextHopCount")]
         public long? CloudExistingNextHopCount{ get; set; }
 
         /// <summary>
         /// 可用匹配规则配额 = MatchRuleLimit - CloudExistingRuleCount - MatchRuleCount
         /// </summary>
-        [JsonProperty("AvailableRuleQuota")]
+        [Newtonsoft.Json.JsonProperty("AvailableRuleQuota")]
         public long? AvailableRuleQuota{ get; set; }
 
         /// <summary>
         /// 可用下一跳配额 = NextHopLimit - CloudExistingNextHopCount - NextHopCount
         /// </summary>
-        [JsonProperty("AvailableNextHopQuota")]
+        [Newtonsoft.Json.JsonProperty("AvailableNextHopQuota")]
         public long? AvailableNextHopQuota{ get; set; }
 
 

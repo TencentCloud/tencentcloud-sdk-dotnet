@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupDailyUseStatistics : AbstractModel
+    public class GroupDailyUseStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总调用数
         /// </summary>
-        [JsonProperty("TopReqAmount")]
+        [Newtonsoft.Json.JsonProperty("TopReqAmount")]
         public GroupUseStatisticsEntity[] TopReqAmount{ get; set; }
 
         /// <summary>
         /// 平均错误率
         /// </summary>
-        [JsonProperty("TopFailureRate")]
+        [Newtonsoft.Json.JsonProperty("TopFailureRate")]
         public GroupUseStatisticsEntity[] TopFailureRate{ get; set; }
 
         /// <summary>
         /// 平均响应耗时
         /// </summary>
-        [JsonProperty("TopAvgTimeCost")]
+        [Newtonsoft.Json.JsonProperty("TopAvgTimeCost")]
         public GroupUseStatisticsEntity[] TopAvgTimeCost{ get; set; }
 
 

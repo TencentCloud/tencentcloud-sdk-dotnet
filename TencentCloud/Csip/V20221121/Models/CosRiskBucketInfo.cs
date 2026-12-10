@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosRiskBucketInfo : AbstractModel
+    public class CosRiskBucketInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 桶名
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// 桶地域
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// 桶备注信息
         /// </summary>
-        [JsonProperty("BucketMarker")]
+        [Newtonsoft.Json.JsonProperty("BucketMarker")]
         public string BucketMarker{ get; set; }
 
         /// <summary>
         /// 桶uin
         /// </summary>
-        [JsonProperty("BucketUin")]
+        [Newtonsoft.Json.JsonProperty("BucketUin")]
         public string BucketUin{ get; set; }
 
         /// <summary>
         /// uin昵称
         /// </summary>
-        [JsonProperty("BucketNickName")]
+        [Newtonsoft.Json.JsonProperty("BucketNickName")]
         public string BucketNickName{ get; set; }
 
         /// <summary>
         /// uin主账号昵称
         /// </summary>
-        [JsonProperty("BucketMainNickName")]
+        [Newtonsoft.Json.JsonProperty("BucketMainNickName")]
         public string BucketMainNickName{ get; set; }
 
         /// <summary>
         /// uin身份
         /// </summary>
-        [JsonProperty("BucketIdentify")]
+        [Newtonsoft.Json.JsonProperty("BucketIdentify")]
         public long? BucketIdentify{ get; set; }
 
         /// <summary>
         /// 风险检出时间Unix时间单位毫秒
         /// </summary>
-        [JsonProperty("LastScanTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastScanTimestamp")]
         public long? LastScanTimestamp{ get; set; }
 
         /// <summary>
         /// 状态信息
         /// </summary>
-        [JsonProperty("HandleStatus")]
+        [Newtonsoft.Json.JsonProperty("HandleStatus")]
         public long? HandleStatus{ get; set; }
 
         /// <summary>
         /// 风险名称
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 风险类型
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public long? PolicyType{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// 策略级别
         /// </summary>
-        [JsonProperty("PolicyLevel")]
+        [Newtonsoft.Json.JsonProperty("PolicyLevel")]
         public long? PolicyLevel{ get; set; }
 
         /// <summary>
         /// 策略描述
         /// </summary>
-        [JsonProperty("PolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("PolicyDescription")]
         public string PolicyDescription{ get; set; }
 
         /// <summary>
         /// 访问方式
         /// </summary>
-        [JsonProperty("BucketAccessWay")]
+        [Newtonsoft.Json.JsonProperty("BucketAccessWay")]
         public string BucketAccessWay{ get; set; }
 
         /// <summary>
         /// 标签信息
         /// </summary>
-        [JsonProperty("BucketTagInfo")]
+        [Newtonsoft.Json.JsonProperty("BucketTagInfo")]
         public string BucketTagInfo{ get; set; }
 
         /// <summary>
         /// 风险id
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public long? RiskId{ get; set; }
 
         /// <summary>
         /// cos地域码值
         /// </summary>
-        [JsonProperty("BucketRegionCode")]
+        [Newtonsoft.Json.JsonProperty("BucketRegionCode")]
         public string BucketRegionCode{ get; set; }
 
         /// <summary>
         /// 是否开启自动监测状态 0 关闭 1 开启
         /// </summary>
-        [JsonProperty("BucketMonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("BucketMonitorStatus")]
         public ulong? BucketMonitorStatus{ get; set; }
 
 

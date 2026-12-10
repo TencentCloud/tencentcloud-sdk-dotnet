@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchDrInstanceToMasterRequest : AbstractModel
+    public class SwitchDrInstanceToMasterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>灾备实例 ID，格式如：cdb-c1nl9rpv，与云数据库控制台页面中显示的实例 ID 相同。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>忽略同步延迟的阈值，不填默认为0表示完全等待追平</p><p>取值范围：[0, 104857600]</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("IgnoreSyncDelay")]
+        [Newtonsoft.Json.JsonProperty("IgnoreSyncDelay")]
         public long? IgnoreSyncDelay{ get; set; }
 
 

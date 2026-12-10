@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTDEMBusinessSystemRequest : AbstractModel
+    public class DeleteTDEMBusinessSystemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>业务系统 ID（必填）</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

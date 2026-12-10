@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWebPageProtectStatRequest : AbstractModel
+    public class DescribeWebPageProtectStatRequest : TencentCloud.Common.AbstractModel
     {
         
 

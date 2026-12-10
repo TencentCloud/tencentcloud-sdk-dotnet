@@ -17,198 +17,196 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceGroup : AbstractModel
+    public class ServiceGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务组id</p>
         /// </summary>
-        [JsonProperty("ServiceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ServiceGroupId")]
         public string ServiceGroupId{ get; set; }
 
         /// <summary>
         /// <p>服务组名</p>
         /// </summary>
-        [JsonProperty("ServiceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ServiceGroupName")]
         public string ServiceGroupName{ get; set; }
 
         /// <summary>
         /// <p>创建者</p>
         /// </summary>
-        [JsonProperty("CreatedBy")]
+        [Newtonsoft.Json.JsonProperty("CreatedBy")]
         public string CreatedBy{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>主账号</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>服务组下服务总数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceCount")]
+        [Newtonsoft.Json.JsonProperty("ServiceCount")]
         public ulong? ServiceCount{ get; set; }
 
         /// <summary>
         /// <p>服务组下在运行的服务数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunningServiceCount")]
+        [Newtonsoft.Json.JsonProperty("RunningServiceCount")]
         public ulong? RunningServiceCount{ get; set; }
 
         /// <summary>
         /// <p>服务描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Services")]
+        [Newtonsoft.Json.JsonProperty("Services")]
         public Service[] Services{ get; set; }
 
         /// <summary>
         /// <p>服务组状态，与服务一致<br> CREATING 创建中<br>     CREATE_FAILED 创建失败<br>     Normal    正常运行中<br>     Stopped  已停止<br>     Stopping 停止中<br>     Abnormal 异常<br>     Pending 启动中<br>     Waiting 就绪中</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>服务组标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>服务组下最高版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatestVersion")]
+        [Newtonsoft.Json.JsonProperty("LatestVersion")]
         public string LatestVersion{ get; set; }
 
         /// <summary>
         /// <p>服务的业务状态<br>CREATING 创建中<br>     CREATE_FAILED 创建失败<br>     ARREARS_STOP 因欠费被强制停止<br>     BILLING 计费中<br>     WHITELIST_USING 白名单试用中<br>     WHITELIST_STOP 白名单额度不足</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BusinessStatus")]
+        [Newtonsoft.Json.JsonProperty("BusinessStatus")]
         public string BusinessStatus{ get; set; }
 
         /// <summary>
         /// <p>服务的计费信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BillingInfo")]
+        [Newtonsoft.Json.JsonProperty("BillingInfo")]
         public string BillingInfo{ get; set; }
 
         /// <summary>
         /// <p>服务的创建来源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateSource")]
+        [Newtonsoft.Json.JsonProperty("CreateSource")]
         public string CreateSource{ get; set; }
 
         /// <summary>
         /// <p>服务组的权重更新状态<br>UPDATING 更新中<br>     UPDATED 更新成功<br>     UPDATE_FAILED 更新失败</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WeightUpdateStatus")]
+        [Newtonsoft.Json.JsonProperty("WeightUpdateStatus")]
         public string WeightUpdateStatus{ get; set; }
 
         /// <summary>
         /// <p>服务组下运行的pod数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReplicasCount")]
+        [Newtonsoft.Json.JsonProperty("ReplicasCount")]
         public ulong? ReplicasCount{ get; set; }
 
         /// <summary>
         /// <p>服务组下期望的pod数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AvailableReplicasCount")]
+        [Newtonsoft.Json.JsonProperty("AvailableReplicasCount")]
         public ulong? AvailableReplicasCount{ get; set; }
 
         /// <summary>
         /// <p>服务组的subuin</p>
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// <p>服务组的app_id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>是否开启鉴权</p>
         /// </summary>
-        [JsonProperty("AuthorizationEnable")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationEnable")]
         public bool? AuthorizationEnable{ get; set; }
 
         /// <summary>
         /// <p>限流鉴权 token 列表</p>
         /// </summary>
-        [JsonProperty("AuthTokens")]
+        [Newtonsoft.Json.JsonProperty("AuthTokens")]
         public AuthToken[] AuthTokens{ get; set; }
 
         /// <summary>
         /// <p>用于监控的创建来源字段</p>
         /// </summary>
-        [JsonProperty("MonitorSource")]
+        [Newtonsoft.Json.JsonProperty("MonitorSource")]
         public string MonitorSource{ get; set; }
 
         /// <summary>
         /// <p>子用户的 nickname</p>
         /// </summary>
-        [JsonProperty("SubUinName")]
+        [Newtonsoft.Json.JsonProperty("SubUinName")]
         public string SubUinName{ get; set; }
 
         /// <summary>
         /// <p>网关日志投递相关配置</p>
         /// </summary>
-        [JsonProperty("GatewayLogConfig")]
+        [Newtonsoft.Json.JsonProperty("GatewayLogConfig")]
         public LogConfig GatewayLogConfig{ get; set; }
 
         /// <summary>
         /// <p>网关路由相关配置</p>
         /// </summary>
-        [JsonProperty("GatewayConfig")]
+        [Newtonsoft.Json.JsonProperty("GatewayConfig")]
         public GatewayConfig GatewayConfig{ get; set; }
 
         /// <summary>
         /// <p>变更服务的子账户</p>
         /// </summary>
-        [JsonProperty("Changer")]
+        [Newtonsoft.Json.JsonProperty("Changer")]
         public string Changer{ get; set; }
 
         /// <summary>
         /// <p>变更服务的子账户名称</p>
         /// </summary>
-        [JsonProperty("ChangerName")]
+        [Newtonsoft.Json.JsonProperty("ChangerName")]
         public string ChangerName{ get; set; }
 
         /// <summary>
         /// <p>智能路由（SmartRouter）配置与运行时状态。未开启时该字段为空</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SmartRouter")]
+        [Newtonsoft.Json.JsonProperty("SmartRouter")]
         public SmartRouter SmartRouter{ get; set; }
 
 

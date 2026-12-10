@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vtc.V20240223.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitVideoTranslateJobRequest : AbstractModel
+    public class SubmitVideoTranslateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Vtc.V20240223.Models
         /// fps 要求：【15-60】fps
         /// 分辨率要求：单边像素要求在 【540~1920】 之间。
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
         /// 源语言：zh(中文), en(英文)
         /// </summary>
-        [JsonProperty("SrcLang")]
+        [Newtonsoft.Json.JsonProperty("SrcLang")]
         public string SrcLang{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Vtc.V20240223.Models
         /// zh(简体中文)、en(英语)、ar(阿拉伯语)、de(德语)、es(西班牙语)、fr(法语)、id(印尼语)、it(意大利语)、ja(日语)、ko(韩语)、ms(马来语)、pt(葡萄牙语)、ru(俄语)、th(泰语)、tr(土耳其语)、vi(越南语)
         /// 示例值：ar(阿拉伯语)
         /// </summary>
-        [JsonProperty("DstLang")]
+        [Newtonsoft.Json.JsonProperty("DstLang")]
         public string DstLang{ get; set; }
 
         /// <summary>
@@ -55,25 +53,25 @@ namespace TencentCloud.Vtc.V20240223.Models
         /// 大小要求：不超过 100M。
         /// 示例值：http://xxx/audio.mp3
         /// </summary>
-        [JsonProperty("AudioUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioUrl")]
         public string AudioUrl{ get; set; }
 
         /// <summary>
         /// 是否需要去除VideoUrl或AudioUrl中背景音，取值范围：0-不需要，1-需要，默认0 。
         /// </summary>
-        [JsonProperty("RemoveVocal")]
+        [Newtonsoft.Json.JsonProperty("RemoveVocal")]
         public long? RemoveVocal{ get; set; }
 
         /// <summary>
         /// 是否需要确认翻译结果0：不需要，1：需要
         /// </summary>
-        [JsonProperty("Confirm")]
+        [Newtonsoft.Json.JsonProperty("Confirm")]
         public long? Confirm{ get; set; }
 
         /// <summary>
         /// 是否开启口型驱动，0：不开启，1：开启。默认开启。
         /// </summary>
-        [JsonProperty("LipSync")]
+        [Newtonsoft.Json.JsonProperty("LipSync")]
         public long? LipSync{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Vtc.V20240223.Models
         /// 
         /// 具体音色包含请见“支持音色种别列表”
         /// </summary>
-        [JsonProperty("VoiceType")]
+        [Newtonsoft.Json.JsonProperty("VoiceType")]
         public string VoiceType{ get; set; }
 
 

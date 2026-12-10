@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployResourceRequest : AbstractModel
+    public class DeployResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要开通服务的资源ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>需要开通服务的地域</p>
         /// </summary>
-        [JsonProperty("ApCode")]
+        [Newtonsoft.Json.JsonProperty("ApCode")]
         public string ApCode{ get; set; }
 
         /// <summary>
         /// <p>子网所在可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>需要开通服务的VPC</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>需要开通服务的子网ID，此字段即将废除，请填写DeploySubnets包含的子网</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>需要开通服务的子网网段，此字段即将废除，请填写DeploySubnets包含的子网</p>
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// <p>需要开通服务的VPC名称</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>需要开通服务的VPC对应的网段</p>
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// <p>需要开通服务的子网名称，此字段即将废除，请填写DeploySubnets包含的子网</p>
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// <p>需要开通实例所属的CDC集群ID</p>
         /// </summary>
-        [JsonProperty("CdcClusterId")]
+        [Newtonsoft.Json.JsonProperty("CdcClusterId")]
         public string CdcClusterId{ get; set; }
 
         /// <summary>
         /// <p>开通堡垒机指定共享的clbId</p>
         /// </summary>
-        [JsonProperty("ShareClbId")]
+        [Newtonsoft.Json.JsonProperty("ShareClbId")]
         public string ShareClbId{ get; set; }
 
         /// <summary>
         /// <p>0-关闭web访问堡垒机，1-开启web访问堡垒机</p>
         /// </summary>
-        [JsonProperty("WebAccess")]
+        [Newtonsoft.Json.JsonProperty("WebAccess")]
         public ulong? WebAccess{ get; set; }
 
         /// <summary>
         /// <p>0-关闭客户端访问堡垒机，1-开启客户端访问堡垒机</p>
         /// </summary>
-        [JsonProperty("ClientAccess")]
+        [Newtonsoft.Json.JsonProperty("ClientAccess")]
         public ulong? ClientAccess{ get; set; }
 
         /// <summary>
         /// <p>0-关闭内网访问堡垒机，1-开启内网访问堡垒机</p>
         /// </summary>
-        [JsonProperty("IntranetAccess")]
+        [Newtonsoft.Json.JsonProperty("IntranetAccess")]
         public ulong? IntranetAccess{ get; set; }
 
         /// <summary>
         /// <p>0-关闭公网访问堡垒机，1-开启公网访问堡垒机</p>
         /// </summary>
-        [JsonProperty("ExternalAccess")]
+        [Newtonsoft.Json.JsonProperty("ExternalAccess")]
         public ulong? ExternalAccess{ get; set; }
 
         /// <summary>
         /// <p>开通堡垒机的子网信息，最多支持2个子网</p>
         /// </summary>
-        [JsonProperty("DeploySubnets")]
+        [Newtonsoft.Json.JsonProperty("DeploySubnets")]
         public ParamInitResourceSubnet[] DeploySubnets{ get; set; }
 
         /// <summary>
         /// <p>开通内网访问的VPC ID</p>
         /// </summary>
-        [JsonProperty("IntranetVpcId")]
+        [Newtonsoft.Json.JsonProperty("IntranetVpcId")]
         public string IntranetVpcId{ get; set; }
 
         /// <summary>
         /// <p>开通内网访问的VPC 网段</p>
         /// </summary>
-        [JsonProperty("IntranetVpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("IntranetVpcCidrBlock")]
         public string IntranetVpcCidrBlock{ get; set; }
 
         /// <summary>
         /// <p>开通内网访问的VPC名称</p>
         /// </summary>
-        [JsonProperty("IntranetVpcName")]
+        [Newtonsoft.Json.JsonProperty("IntranetVpcName")]
         public string IntranetVpcName{ get; set; }
 
         /// <summary>
         /// <p>开通内网访问的子网信息，最多支持2个子网</p>
         /// </summary>
-        [JsonProperty("IntranetSubnets")]
+        [Newtonsoft.Json.JsonProperty("IntranetSubnets")]
         public ParamInitResourceSubnet[] IntranetSubnets{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneCapacityConf : AbstractModel
+    public class ZoneCapacityConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区ID：如ap-guangzhou-3
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 可用区名称。
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 可用区是否售罄。
         /// </summary>
-        [JsonProperty("IsSaleout")]
+        [Newtonsoft.Json.JsonProperty("IsSaleout")]
         public bool? IsSaleout{ get; set; }
 
         /// <summary>
         /// 是否为默认可用区。
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
@@ -53,19 +51,19 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - basenet：基础网络。
         /// - vpcnet -- VPC网络。
         /// </summary>
-        [JsonProperty("NetWorkType")]
+        [Newtonsoft.Json.JsonProperty("NetWorkType")]
         public string[] NetWorkType{ get; set; }
 
         /// <summary>
         /// 可用区内产品规格等信息
         /// </summary>
-        [JsonProperty("ProductSet")]
+        [Newtonsoft.Json.JsonProperty("ProductSet")]
         public ProductConf[] ProductSet{ get; set; }
 
         /// <summary>
         /// 可用区ID：如100003
         /// </summary>
-        [JsonProperty("OldZoneId")]
+        [Newtonsoft.Json.JsonProperty("OldZoneId")]
         public long? OldZoneId{ get; set; }
 
 

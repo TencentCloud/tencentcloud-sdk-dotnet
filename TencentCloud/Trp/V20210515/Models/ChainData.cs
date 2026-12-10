@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChainData : AbstractModel
+    public class ChainData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 区块hash
         /// </summary>
-        [JsonProperty("BlockHash")]
+        [Newtonsoft.Json.JsonProperty("BlockHash")]
         public string BlockHash{ get; set; }
 
         /// <summary>
         /// 区块高度
         /// </summary>
-        [JsonProperty("BlockHeight")]
+        [Newtonsoft.Json.JsonProperty("BlockHeight")]
         public string BlockHeight{ get; set; }
 
         /// <summary>
         /// 区块时间
         /// </summary>
-        [JsonProperty("BlockTime")]
+        [Newtonsoft.Json.JsonProperty("BlockTime")]
         public string BlockTime{ get; set; }
 
 

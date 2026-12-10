@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateUserPrivileges : AbstractModel
+    public class UpdateUserPrivileges : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否设置catalog权限
         /// </summary>
-        [JsonProperty("IsSetGlobalCatalog")]
+        [Newtonsoft.Json.JsonProperty("IsSetGlobalCatalog")]
         public bool? IsSetGlobalCatalog{ get; set; }
 
 

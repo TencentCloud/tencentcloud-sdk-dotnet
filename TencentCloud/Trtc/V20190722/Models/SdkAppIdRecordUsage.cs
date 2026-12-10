@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SdkAppIdRecordUsage : AbstractModel
+    public class SdkAppIdRecordUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId的值。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public string SdkAppId{ get; set; }
 
         /// <summary>
         /// 统计的时间点数据。
         /// </summary>
-        [JsonProperty("Usages")]
+        [Newtonsoft.Json.JsonProperty("Usages")]
         public RecordUsage[] Usages{ get; set; }
 
 

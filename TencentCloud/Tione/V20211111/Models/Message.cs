@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Message : AbstractModel
+    public class Message : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色名。支持三个角色：system、user、assistant，其中system仅开头可出现一次，也可忽略。
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 对话输入内容。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 多模态对话输入内容，Content与MultiModalContents两者只需要填写其中一个即可，当对话中包含多模态对话信息时，则填写本参数
         /// </summary>
-        [JsonProperty("MultiModalContents")]
+        [Newtonsoft.Json.JsonProperty("MultiModalContents")]
         public MultiModalContent[] MultiModalContents{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCommonMixStreamRequest : AbstractModel
+    public class CreateCommonMixStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 混流会话（申请混流开始到取消混流结束）标识 ID。80字节以内，仅含字母、数字以及下划线的字符串。
         /// </summary>
-        [JsonProperty("MixStreamSessionId")]
+        [Newtonsoft.Json.JsonProperty("MixStreamSessionId")]
         public string MixStreamSessionId{ get; set; }
 
         /// <summary>
         /// 混流输入流列表。
         /// </summary>
-        [JsonProperty("InputStreamList")]
+        [Newtonsoft.Json.JsonProperty("InputStreamList")]
         public CommonMixInputParam[] InputStreamList{ get; set; }
 
         /// <summary>
         /// 混流输出流参数。
         /// </summary>
-        [JsonProperty("OutputParams")]
+        [Newtonsoft.Json.JsonProperty("OutputParams")]
         public CommonMixOutputParams OutputParams{ get; set; }
 
         /// <summary>
@@ -51,13 +49,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 五输入源支持510，590。
         /// 六输入源支持610。
         /// </summary>
-        [JsonProperty("MixStreamTemplateId")]
+        [Newtonsoft.Json.JsonProperty("MixStreamTemplateId")]
         public long? MixStreamTemplateId{ get; set; }
 
         /// <summary>
         /// 混流的特殊控制参数。如无特殊需求，无需填写。
         /// </summary>
-        [JsonProperty("ControlParams")]
+        [Newtonsoft.Json.JsonProperty("ControlParams")]
         public CommonMixControlParams ControlParams{ get; set; }
 
 

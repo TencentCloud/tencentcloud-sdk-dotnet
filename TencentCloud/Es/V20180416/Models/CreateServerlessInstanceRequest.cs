@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateServerlessInstanceRequest : AbstractModel
+    public class CreateServerlessInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 索引名，需以-AppId结尾
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 私有网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 创建的索引元数据JSON，如mappings、settings
         /// </summary>
-        [JsonProperty("IndexMetaJson")]
+        [Newtonsoft.Json.JsonProperty("IndexMetaJson")]
         public string IndexMetaJson{ get; set; }
 
         /// <summary>
         /// 创建索引的空间ID
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// 创建索引的用户名
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// 创建索引的密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 创建数据接入
         /// </summary>
-        [JsonProperty("ServerlessDi")]
+        [Newtonsoft.Json.JsonProperty("ServerlessDi")]
         public ServerlessDi ServerlessDi{ get; set; }
 
         /// <summary>
         /// 是否自行添加白名单ip
         /// </summary>
-        [JsonProperty("AutoGetIp")]
+        [Newtonsoft.Json.JsonProperty("AutoGetIp")]
         public ulong? AutoGetIp{ get; set; }
 
         /// <summary>
         /// 标签信息
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public TagInfo[] TagList{ get; set; }
 
         /// <summary>
         /// kibana公网白名单
         /// </summary>
-        [JsonProperty("KibanaWhiteIpList")]
+        [Newtonsoft.Json.JsonProperty("KibanaWhiteIpList")]
         public string[] KibanaWhiteIpList{ get; set; }
 
 

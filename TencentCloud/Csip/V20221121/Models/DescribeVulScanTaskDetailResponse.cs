@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulScanTaskDetailResponse : AbstractModel
+    public class DescribeVulScanTaskDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务详情列表</p>
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public VulScanTaskDetail[] List{ get; set; }
 
         /// <summary>
         /// <p>总数</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// <p>漏洞数量</p>
         /// </summary>
-        [JsonProperty("Vuls")]
+        [Newtonsoft.Json.JsonProperty("Vuls")]
         public ulong? Vuls{ get; set; }
 
         /// <summary>
         /// <p>扫描数量</p>
         /// </summary>
-        [JsonProperty("Scanned")]
+        [Newtonsoft.Json.JsonProperty("Scanned")]
         public ulong? Scanned{ get; set; }
 
         /// <summary>
         /// <p>风险数量</p>
         /// </summary>
-        [JsonProperty("Risk")]
+        [Newtonsoft.Json.JsonProperty("Risk")]
         public ulong? Risk{ get; set; }
 
         /// <summary>
         /// <p>失败数量</p>
         /// </summary>
-        [JsonProperty("Failed")]
+        [Newtonsoft.Json.JsonProperty("Failed")]
         public ulong? Failed{ get; set; }
 
         /// <summary>
         /// <p>扫描进度（0-100）</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// <p>任务pdf报告地址</p>
         /// </summary>
-        [JsonProperty("TaskPdf")]
+        [Newtonsoft.Json.JsonProperty("TaskPdf")]
         public string TaskPdf{ get; set; }
 
         /// <summary>
         /// <p>任务excel报告地址</p>
         /// </summary>
-        [JsonProperty("TaskExcel")]
+        [Newtonsoft.Json.JsonProperty("TaskExcel")]
         public string TaskExcel{ get; set; }
 
         /// <summary>
         /// <p>任务开始时间，格式：2006-01-02T15:04:05+08:00</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>任务结束时间，格式：2006-01-02T15:04:05+08:00</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>漏洞ID</p>
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong?[] VulId{ get; set; }
 
         /// <summary>
         /// <p>KB编号</p>
         /// </summary>
-        [JsonProperty("KbNo")]
+        [Newtonsoft.Json.JsonProperty("KbNo")]
         public string[] KbNo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

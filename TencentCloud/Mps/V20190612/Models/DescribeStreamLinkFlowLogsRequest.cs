@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamLinkFlowLogsRequest : AbstractModel
+    public class DescribeStreamLinkFlowLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 传输流Id。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 统计的开始时间，默认为前一小时，最多支持查询近7天。
         /// UTC时间，如'2020-01-01T12:00:00Z'。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 统计的结束时间，默认为StartTime后一小时，最多支持查询24小时的数据。
         /// UTC时间，如'2020-01-01T12:00:00Z'。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 输入或输出类型，可选[input|output]。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
         /// <summary>
         /// 主通道或备通道，可选[0|1]。
         /// </summary>
-        [JsonProperty("Pipeline")]
+        [Newtonsoft.Json.JsonProperty("Pipeline")]
         public string[] Pipeline{ get; set; }
 
         /// <summary>
         /// 每页大小，默认100，范围为[1, 1000]。
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 按Timestamp升序或降序排序，默认降序，可选[desc|asc]。
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
         /// 页码，默认1，范围为[1, 1000]。
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
 

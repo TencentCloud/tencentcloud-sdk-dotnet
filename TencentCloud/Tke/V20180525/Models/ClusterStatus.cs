@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterStatus : AbstractModel
+    public class ClusterStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 集群销毁：ResourceDestroyed
         /// 集群变配交易中：ClusterLevelTrading
         /// </summary>
-        [JsonProperty("ClusterState")]
+        [Newtonsoft.Json.JsonProperty("ClusterState")]
         public string ClusterState{ get; set; }
 
         /// <summary>
@@ -60,55 +58,55 @@ namespace TencentCloud.Tke.V20180525.Models
         /// AllAbnormal
         /// 节点部分异常：PartialAbnormal
         /// </summary>
-        [JsonProperty("ClusterInstanceState")]
+        [Newtonsoft.Json.JsonProperty("ClusterInstanceState")]
         public string ClusterInstanceState{ get; set; }
 
         /// <summary>
         /// 集群是否开启监控
         /// </summary>
-        [JsonProperty("ClusterBMonitor")]
+        [Newtonsoft.Json.JsonProperty("ClusterBMonitor")]
         public bool? ClusterBMonitor{ get; set; }
 
         /// <summary>
         /// 集群创建中的节点数，-1表示获取节点状态超时，-2表示获取节点状态失败
         /// </summary>
-        [JsonProperty("ClusterInitNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterInitNodeNum")]
         public long? ClusterInitNodeNum{ get; set; }
 
         /// <summary>
         /// 集群运行中的节点数，-1表示获取节点状态超时，-2表示获取节点状态失败
         /// </summary>
-        [JsonProperty("ClusterRunningNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterRunningNodeNum")]
         public long? ClusterRunningNodeNum{ get; set; }
 
         /// <summary>
         /// 集群异常的节点数，-1表示获取节点状态超时，-2表示获取节点状态失败
         /// </summary>
-        [JsonProperty("ClusterFailedNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterFailedNodeNum")]
         public long? ClusterFailedNodeNum{ get; set; }
 
         /// <summary>
         /// 集群已关机的节点数，-1表示获取节点状态超时，-2表示获取节点状态失败
         /// </summary>
-        [JsonProperty("ClusterClosedNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterClosedNodeNum")]
         public long? ClusterClosedNodeNum{ get; set; }
 
         /// <summary>
         /// 集群关机中的节点数，-1表示获取节点状态超时，-2表示获取节点状态失败
         /// </summary>
-        [JsonProperty("ClusterClosingNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterClosingNodeNum")]
         public long? ClusterClosingNodeNum{ get; set; }
 
         /// <summary>
         /// 集群是否开启删除保护
         /// </summary>
-        [JsonProperty("ClusterDeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("ClusterDeletionProtection")]
         public bool? ClusterDeletionProtection{ get; set; }
 
         /// <summary>
         /// 集群是否可审计
         /// </summary>
-        [JsonProperty("ClusterAuditEnabled")]
+        [Newtonsoft.Json.JsonProperty("ClusterAuditEnabled")]
         public bool? ClusterAuditEnabled{ get; set; }
 
 

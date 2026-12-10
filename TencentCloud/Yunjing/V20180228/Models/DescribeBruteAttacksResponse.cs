@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBruteAttacksResponse : AbstractModel
+    public class DescribeBruteAttacksResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件数量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 暴力破解事件列表
         /// </summary>
-        [JsonProperty("BruteAttacks")]
+        [Newtonsoft.Json.JsonProperty("BruteAttacks")]
         public BruteAttack[] BruteAttacks{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

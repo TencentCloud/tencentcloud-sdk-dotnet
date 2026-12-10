@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperateOption : AbstractModel
+    public class OperateOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否有修改归属项目权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasProjectPermission")]
+        [Newtonsoft.Json.JsonProperty("HasProjectPermission")]
         public bool? HasProjectPermission{ get; set; }
 
 

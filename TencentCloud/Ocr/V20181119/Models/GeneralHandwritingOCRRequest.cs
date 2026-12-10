@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralHandwritingOCRRequest : AbstractModel
+    public class GeneralHandwritingOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片的 Base64 值。支持的图片格式：PNG、JPG、JPEG，暂不支持 GIF 格式。支持的图片大小：所下载图片经Base64编码后不超过 10M。图片的 ImageUrl、ImageBase64 必须提供一个，如果都提供，只使用 ImageUrl。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// 图片的 Url 地址。支持的图片格式：PNG、JPG、JPEG，暂不支持 GIF 格式。支持的图片大小：所下载图片经 Base64 编码后不超过 10M。图片下载时间不超过 3 秒。图片存储于腾讯云的 Url 可保障更高的下载速度和稳定性，建议图片存储于腾讯云。非腾讯云存储的 Url 速度和稳定性可能受一定影响。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 场景字段，默认不用填写。
         /// 可选值:only_hw  表示只输出手写体识别结果，过滤印刷体。
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// 是否开启单字的四点定位坐标输出，默认值为false。
         /// </summary>
-        [JsonProperty("EnableWordPolygon")]
+        [Newtonsoft.Json.JsonProperty("EnableWordPolygon")]
         public bool? EnableWordPolygon{ get; set; }
 
         /// <summary>
         /// 文本检测开关，默认值为true。
         /// 设置为false表示直接进行单行识别，可适用于识别单行手写体签名场景。
         /// </summary>
-        [JsonProperty("EnableDetectText")]
+        [Newtonsoft.Json.JsonProperty("EnableDetectText")]
         public bool? EnableDetectText{ get; set; }
 
 

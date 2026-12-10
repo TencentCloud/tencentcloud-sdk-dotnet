@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TablePartition : AbstractModel
+    public class TablePartition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分区名称
         /// </summary>
-        [JsonProperty("PartitionName")]
+        [Newtonsoft.Json.JsonProperty("PartitionName")]
         public string PartitionName{ get; set; }
 
         /// <summary>
         /// 分区记录数
         /// </summary>
-        [JsonProperty("RecordCount")]
+        [Newtonsoft.Json.JsonProperty("RecordCount")]
         public long? RecordCount{ get; set; }
 
         /// <summary>
         /// 分区数据存储大小，字节数
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public string StorageSize{ get; set; }
 
         /// <summary>
         /// 分区创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 分区修改时间
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// 分区数据存储大小，已转为适合的单位
         /// </summary>
-        [JsonProperty("StorageSizeWithUnit")]
+        [Newtonsoft.Json.JsonProperty("StorageSizeWithUnit")]
         public string StorageSizeWithUnit{ get; set; }
 
         /// <summary>
         /// 文件数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NumFiles")]
+        [Newtonsoft.Json.JsonProperty("NumFiles")]
         public long? NumFiles{ get; set; }
 
         /// <summary>
         /// 平均文件大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AverageFileSizeWithUnit")]
+        [Newtonsoft.Json.JsonProperty("AverageFileSizeWithUnit")]
         public string AverageFileSizeWithUnit{ get; set; }
 
 

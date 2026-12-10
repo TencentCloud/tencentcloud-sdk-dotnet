@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Asw.V20200722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopExecutionRequest : AbstractModel
+    public class StopExecutionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行名称
         /// </summary>
-        [JsonProperty("ExecutionQrn")]
+        [Newtonsoft.Json.JsonProperty("ExecutionQrn")]
         public string ExecutionQrn{ get; set; }
 
 

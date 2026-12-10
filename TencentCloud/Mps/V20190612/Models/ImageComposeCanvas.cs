@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageComposeCanvas : AbstractModel
+    public class ImageComposeCanvas : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>画布宽度，取值范围 [1, 10240]，需与 Height 同时设置。</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>画布高度，取值范围 [1, 10240]，需与 Width 同时设置。</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// <p>画布底色，统一为 8 位十六进制 #RRGGBBAA（含 alpha），原样作为画布底色。缺省 #00000000（全透明）。示例：#FFFFFFFF 不透明白、#FFFFFF80 半透明白。</p><p>输出格式不支持透明通道时（如 JPEG），透明区域按该底色的 RGB 塌陷；缺省值会得到黑底，需要白底请显式传    #FFFFFFFF。</p>
         /// </summary>
-        [JsonProperty("Background")]
+        [Newtonsoft.Json.JsonProperty("Background")]
         public string Background{ get; set; }
 
 

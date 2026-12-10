@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportOpenApiRequest : AbstractModel
+    public class ImportOpenApiRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API所在的服务唯一ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// openAPI正文内容。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Content格式，只能是YAML或者JSON，默认是YAML。
         /// </summary>
-        [JsonProperty("EncodeType")]
+        [Newtonsoft.Json.JsonProperty("EncodeType")]
         public string EncodeType{ get; set; }
 
         /// <summary>
         /// Content版本，默认是openAPI，目前只支持openAPI。
         /// </summary>
-        [JsonProperty("ContentVersion")]
+        [Newtonsoft.Json.JsonProperty("ContentVersion")]
         public string ContentVersion{ get; set; }
 
 

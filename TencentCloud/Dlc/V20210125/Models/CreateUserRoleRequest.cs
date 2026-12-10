@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserRoleRequest : AbstractModel
+    public class CreateUserRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色Arn信息
         /// </summary>
-        [JsonProperty("Arn")]
+        [Newtonsoft.Json.JsonProperty("Arn")]
         public string Arn{ get; set; }
 
         /// <summary>
         /// 角色描述信息
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 角色名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// cos授权路径列表
         /// </summary>
-        [JsonProperty("CosPermissionList")]
+        [Newtonsoft.Json.JsonProperty("CosPermissionList")]
         public CosPermission[] CosPermissionList{ get; set; }
 
         /// <summary>
         /// cam策略json
         /// </summary>
-        [JsonProperty("PermissionJson")]
+        [Newtonsoft.Json.JsonProperty("PermissionJson")]
         public string PermissionJson{ get; set; }
 
         /// <summary>
         /// 是否设置为常驻：1非常驻（默认）、2常驻（仅能设置一个常驻）
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
 

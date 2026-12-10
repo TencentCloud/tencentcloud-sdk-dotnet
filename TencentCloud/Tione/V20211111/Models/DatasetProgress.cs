@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatasetProgress : AbstractModel
+    public class DatasetProgress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据集配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasetCFSConfig")]
+        [Newtonsoft.Json.JsonProperty("DatasetCFSConfig")]
         public SimpleCFSConfig DatasetCFSConfig{ get; set; }
 
         /// <summary>
         /// 已标注数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScoredCount")]
+        [Newtonsoft.Json.JsonProperty("ScoredCount")]
         public ulong? ScoredCount{ get; set; }
 
         /// <summary>
         /// 总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

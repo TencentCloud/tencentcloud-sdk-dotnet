@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommandDetail : AbstractModel
+    public class CommandDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 租户 Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 租户 APPID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
@@ -41,56 +39,56 @@ namespace TencentCloud.Cvd.V20201104.Models
         /// PowerShellScript
         /// Bat
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// RUNNING - 执行中；FINISHED - 执行完成
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 任务脚本，Base64 编码
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 任务唯一 ID
         /// </summary>
-        [JsonProperty("CommandId")]
+        [Newtonsoft.Json.JsonProperty("CommandId")]
         public string CommandId{ get; set; }
 
         /// <summary>
         /// 任务完成时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务完成时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// 各实例运行结果集
         /// </summary>
-        [JsonProperty("Invocations")]
+        [Newtonsoft.Json.JsonProperty("Invocations")]
         public InvocationDetail[] Invocations{ get; set; }
 
         /// <summary>
         /// 是否以绑定用户运行任务，默认 false：system 用户执行
         /// </summary>
-        [JsonProperty("RunAsBoundUser")]
+        [Newtonsoft.Json.JsonProperty("RunAsBoundUser")]
         public bool? RunAsBoundUser{ get; set; }
 
         /// <summary>
         /// 是否前台运行任务，默认 false：后台运行任务
         /// </summary>
-        [JsonProperty("RunForeground")]
+        [Newtonsoft.Json.JsonProperty("RunForeground")]
         public bool? RunForeground{ get; set; }
 
 

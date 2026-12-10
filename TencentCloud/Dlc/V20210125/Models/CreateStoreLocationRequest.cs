@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStoreLocationRequest : AbstractModel
+    public class CreateStoreLocationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计算结果存储cos路径，如：cosn://bucketname/
         /// </summary>
-        [JsonProperty("StoreLocation")]
+        [Newtonsoft.Json.JsonProperty("StoreLocation")]
         public string StoreLocation{ get; set; }
 
 

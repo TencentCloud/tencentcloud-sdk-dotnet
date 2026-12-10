@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskType : AbstractModel
+    public class TaskType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 故障类ID
         /// </summary>
-        [JsonProperty("TypeId")]
+        [Newtonsoft.Json.JsonProperty("TypeId")]
         public ulong? TypeId{ get; set; }
 
         /// <summary>
         /// 故障类中文名
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// 故障类型父类
         /// </summary>
-        [JsonProperty("TaskSubType")]
+        [Newtonsoft.Json.JsonProperty("TaskSubType")]
         public string TaskSubType{ get; set; }
 
 

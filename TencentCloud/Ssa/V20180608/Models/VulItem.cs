@@ -17,219 +17,217 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulItem : AbstractModel
+    public class VulItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标识
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// 漏洞类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 处理状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 发现时间
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 影响资产数
         /// </summary>
-        [JsonProperty("ImpactAssetNum")]
+        [Newtonsoft.Json.JsonProperty("ImpactAssetNum")]
         public long? ImpactAssetNum{ get; set; }
 
         /// <summary>
         /// 影响资产id
         /// </summary>
-        [JsonProperty("ImpactAsset")]
+        [Newtonsoft.Json.JsonProperty("ImpactAsset")]
         public string ImpactAsset{ get; set; }
 
         /// <summary>
         /// 影响资产名称
         /// </summary>
-        [JsonProperty("ImpactAssetName")]
+        [Newtonsoft.Json.JsonProperty("ImpactAssetName")]
         public string ImpactAssetName{ get; set; }
 
         /// <summary>
         /// 漏洞描述
         /// </summary>
-        [JsonProperty("VulDetail")]
+        [Newtonsoft.Json.JsonProperty("VulDetail")]
         public string VulDetail{ get; set; }
 
         /// <summary>
         /// 参考链接
         /// </summary>
-        [JsonProperty("VulRefLink")]
+        [Newtonsoft.Json.JsonProperty("VulRefLink")]
         public string VulRefLink{ get; set; }
 
         /// <summary>
         /// Md5值
         /// </summary>
-        [JsonProperty("OldIdMd5")]
+        [Newtonsoft.Json.JsonProperty("OldIdMd5")]
         public string OldIdMd5{ get; set; }
 
         /// <summary>
         /// 漏洞唯一标识
         /// </summary>
-        [JsonProperty("UniqId")]
+        [Newtonsoft.Json.JsonProperty("UniqId")]
         public string UniqId{ get; set; }
 
         /// <summary>
         /// 忽略时间
         /// </summary>
-        [JsonProperty("OperateTime")]
+        [Newtonsoft.Json.JsonProperty("OperateTime")]
         public string OperateTime{ get; set; }
 
         /// <summary>
         /// 受影响资产是否下线
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsAssetDeleted")]
+        [Newtonsoft.Json.JsonProperty("IsAssetDeleted")]
         public string IsAssetDeleted{ get; set; }
 
         /// <summary>
         /// 漏洞首次发现时间
         /// </summary>
-        [JsonProperty("DiscoverTime")]
+        [Newtonsoft.Json.JsonProperty("DiscoverTime")]
         public string DiscoverTime{ get; set; }
 
         /// <summary>
         /// 主机源信息标识符
         /// </summary>
-        [JsonProperty("OriginId")]
+        [Newtonsoft.Json.JsonProperty("OriginId")]
         public ulong? OriginId{ get; set; }
 
         /// <summary>
         /// 资产区域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 资产所属网络
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Vpcid")]
+        [Newtonsoft.Json.JsonProperty("Vpcid")]
         public string Vpcid{ get; set; }
 
         /// <summary>
         /// 资产类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 资产子类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetSubType")]
+        [Newtonsoft.Json.JsonProperty("AssetSubType")]
         public string AssetSubType{ get; set; }
 
         /// <summary>
         /// 资产IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetIpAll")]
+        [Newtonsoft.Json.JsonProperty("AssetIpAll")]
         public string[] AssetIpAll{ get; set; }
 
         /// <summary>
         /// cvm类型的公网ip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddresses")]
         public string[] PublicIpAddresses{ get; set; }
 
         /// <summary>
         /// cvm类型的内网ip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
         /// <summary>
         /// 漏洞来源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VulSource")]
+        [Newtonsoft.Json.JsonProperty("VulSource")]
         public string VulSource{ get; set; }
 
         /// <summary>
         /// 影响URL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AffectedUrl")]
+        [Newtonsoft.Json.JsonProperty("AffectedUrl")]
         public string AffectedUrl{ get; set; }
 
         /// <summary>
         /// 资产归属
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SsaAssetCategory")]
+        [Newtonsoft.Json.JsonProperty("SsaAssetCategory")]
         public long? SsaAssetCategory{ get; set; }
 
         /// <summary>
         /// 影响url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VulUrl")]
+        [Newtonsoft.Json.JsonProperty("VulUrl")]
         public string VulUrl{ get; set; }
 
         /// <summary>
         /// 是否扫描
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsOpen")]
+        [Newtonsoft.Json.JsonProperty("IsOpen")]
         public bool? IsOpen{ get; set; }
 
         /// <summary>
         /// 御知主机id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("YzHostId")]
+        [Newtonsoft.Json.JsonProperty("YzHostId")]
         public ulong? YzHostId{ get; set; }
 
         /// <summary>
         /// 漏洞描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VulRepairPlan")]
+        [Newtonsoft.Json.JsonProperty("VulRepairPlan")]
         public string VulRepairPlan{ get; set; }
 
         /// <summary>
         /// 漏洞文件路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VulPath")]
+        [Newtonsoft.Json.JsonProperty("VulPath")]
         public string VulPath{ get; set; }
 
 

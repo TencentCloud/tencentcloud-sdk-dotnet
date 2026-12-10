@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateReconstructDocumentFlowConfig : AbstractModel
+    public class CreateReconstructDocumentFlowConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Markdown文件中表格返回的形式<br>0，表格以MD形式返回<br>1，表格以HTML形式返回<br>默认为0</p>
         /// </summary>
-        [JsonProperty("TableResultType")]
+        [Newtonsoft.Json.JsonProperty("TableResultType")]
         public string TableResultType{ get; set; }
 
         /// <summary>
         /// <p>智能文档解析返回结果的格式<br>0：只返回全文MD；<br>1：只返回每一页的OCR原始Json；<br>2：只返回每一页的MD，<br>3：返回全文MD + 每一页的OCR原始Json；<br>4：返回全文MD + 每一页的MD<br>5: 返回全文md，每一页ocr原始json，每一页md<br>默认值为0</p>
         /// </summary>
-        [JsonProperty("ResultType")]
+        [Newtonsoft.Json.JsonProperty("ResultType")]
         public string ResultType{ get; set; }
 
         /// <summary>
         /// <p>是否忽略失败页，返回已成功的页数据。默认为true。</p>
         /// </summary>
-        [JsonProperty("IgnoreFailedPage")]
+        [Newtonsoft.Json.JsonProperty("IgnoreFailedPage")]
         public bool? IgnoreFailedPage{ get; set; }
 
         /// <summary>
         /// <p>Markdown文件中是否包含页码信息</p>
         /// </summary>
-        [JsonProperty("ReturnPageFormat")]
+        [Newtonsoft.Json.JsonProperty("ReturnPageFormat")]
         public bool? ReturnPageFormat{ get; set; }
 
         /// <summary>
         /// <p>自定义输出页码样式,{{p}}为页码占位符，开启ReturnPageFormat生效。未填默认样式:<page_num>page {{p}}</page_num></p>
         /// </summary>
-        [JsonProperty("PageFormat")]
+        [Newtonsoft.Json.JsonProperty("PageFormat")]
         public string PageFormat{ get; set; }
 
 

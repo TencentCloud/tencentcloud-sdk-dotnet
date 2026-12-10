@@ -17,197 +17,195 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTrainingTaskRequest : AbstractModel
+    public class CreateTrainingTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>训练任务名称，不超过256个字符，仅支持中英文、数字、下划线&quot;_&quot;、短横&quot;-&quot;，只能以中英文、数字开头</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>计费模式，eg：PREPAID 包年包月（资源组）;<br>POSTPAID_BY_HOUR 按量计费</p>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// <p>资源配置，需填写对应算力规格ID和节点数量，算力规格ID查询接口为DescribeBillingSpecsPrice，eg：[{&quot;Role&quot;:&quot;WORKER&quot;, &quot;InstanceType&quot;: &quot;TI.S.MEDIUM.POST&quot;, &quot;InstanceNum&quot;: 1}]</p>
         /// </summary>
-        [JsonProperty("ResourceConfigInfos")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfigInfos")]
         public ResourceConfigInfo[] ResourceConfigInfos{ get; set; }
 
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// <p>训练框架名称，通过DescribeTrainingFrameworks接口查询，eg：SPARK、PYSPARK、TENSORFLOW、PYTORCH</p>
         /// </summary>
-        [JsonProperty("FrameworkName")]
+        [Newtonsoft.Json.JsonProperty("FrameworkName")]
         public string FrameworkName{ get; set; }
 
         /// <summary>
         /// <p>训练框架版本，通过DescribeTrainingFrameworks接口查询，eg：1.15、1.9</p>
         /// </summary>
-        [JsonProperty("FrameworkVersion")]
+        [Newtonsoft.Json.JsonProperty("FrameworkVersion")]
         public string FrameworkVersion{ get; set; }
 
         /// <summary>
         /// <p>训练框架环境，通过DescribeTrainingFrameworks接口查询，eg：tf1.15-py3.7-cpu、torch1.9-py3.8-cuda11.1-gpu</p>
         /// </summary>
-        [JsonProperty("FrameworkEnvironment")]
+        [Newtonsoft.Json.JsonProperty("FrameworkEnvironment")]
         public string FrameworkEnvironment{ get; set; }
 
         /// <summary>
         /// <p>预付费专用资源组ID，通过DescribeBillingResourceGroups接口查询</p>
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// <p>标签配置</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>自定义镜像信息</p>
         /// </summary>
-        [JsonProperty("ImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageInfo")]
         public ImageInfo ImageInfo{ get; set; }
 
         /// <summary>
         /// <p>COS代码包路径</p>
         /// </summary>
-        [JsonProperty("CodePackagePath")]
+        [Newtonsoft.Json.JsonProperty("CodePackagePath")]
         public CosPathInfo CodePackagePath{ get; set; }
 
         /// <summary>
         /// <p>任务的启动命令，按任务训练模式输入，如遇特殊字符导致配置失败，可使用EncodedStartCmdInfo参数</p>
         /// </summary>
-        [JsonProperty("StartCmdInfo")]
+        [Newtonsoft.Json.JsonProperty("StartCmdInfo")]
         public StartCmdInfo StartCmdInfo{ get; set; }
 
         /// <summary>
         /// <p>训练模式，通过DescribeTrainingFrameworks接口查询，eg：PS_WORKER、DDP、MPI、HOROVOD</p>
         /// </summary>
-        [JsonProperty("TrainingMode")]
+        [Newtonsoft.Json.JsonProperty("TrainingMode")]
         public string TrainingMode{ get; set; }
 
         /// <summary>
         /// <p>数据配置，数量不超过10个</p>
         /// </summary>
-        [JsonProperty("DataConfigs")]
+        [Newtonsoft.Json.JsonProperty("DataConfigs")]
         public DataConfig[] DataConfigs{ get; set; }
 
         /// <summary>
         /// <p>VPC Id</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网Id</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>COS训练输出路径</p>
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public CosPathInfo Output{ get; set; }
 
         /// <summary>
         /// <p>CLS日志配置</p>
         /// </summary>
-        [JsonProperty("LogConfig")]
+        [Newtonsoft.Json.JsonProperty("LogConfig")]
         public LogConfig LogConfig{ get; set; }
 
         /// <summary>
         /// <p>调优参数，不超过2048个字符</p>
         /// </summary>
-        [JsonProperty("TuningParameters")]
+        [Newtonsoft.Json.JsonProperty("TuningParameters")]
         public string TuningParameters{ get; set; }
 
         /// <summary>
         /// <p>是否上报日志</p>
         /// </summary>
-        [JsonProperty("LogEnable")]
+        [Newtonsoft.Json.JsonProperty("LogEnable")]
         public bool? LogEnable{ get; set; }
 
         /// <summary>
         /// <p>备注，不超过1024个字符</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>数据来源，eg：DATASET、COS、CFS、CFSTurbo、HDFS、GooseFSx</p>
         /// </summary>
-        [JsonProperty("DataSource")]
+        [Newtonsoft.Json.JsonProperty("DataSource")]
         public string DataSource{ get; set; }
 
         /// <summary>
         /// <p>回调地址，用于创建/启动/停止训练任务的异步回调。回调格式&amp;内容详见：<a href="https://cloud.tencent.com/document/product/851/84292">[TI-ONE接口回调说明]</a></p>
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// <p>配置调度策略</p>
         /// </summary>
-        [JsonProperty("SchedulePolicy")]
+        [Newtonsoft.Json.JsonProperty("SchedulePolicy")]
         public SchedulePolicy SchedulePolicy{ get; set; }
 
         /// <summary>
         /// <p>编码后的任务启动命令，与StartCmdInfo同时配置时，仅当前参数生效</p>
         /// </summary>
-        [JsonProperty("EncodedStartCmdInfo")]
+        [Newtonsoft.Json.JsonProperty("EncodedStartCmdInfo")]
         public EncodedStartCmdInfo EncodedStartCmdInfo{ get; set; }
 
         /// <summary>
         /// <p>代码仓库配置</p>
         /// </summary>
-        [JsonProperty("CodeRepos")]
+        [Newtonsoft.Json.JsonProperty("CodeRepos")]
         public CodeRepoConfig[] CodeRepos{ get; set; }
 
         /// <summary>
         /// <p>网络暴露配置</p>
         /// </summary>
-        [JsonProperty("ExposeNetworkConfig")]
+        [Newtonsoft.Json.JsonProperty("ExposeNetworkConfig")]
         public ExposeNetworkConfig ExposeNetworkConfig{ get; set; }
 
         /// <summary>
         /// <p>环境变量</p>
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public EnvVar[] Envs{ get; set; }
 
         /// <summary>
         /// <p>训练诊断工具配置</p>
         /// </summary>
-        [JsonProperty("TrainToolConfig")]
+        [Newtonsoft.Json.JsonProperty("TrainToolConfig")]
         public TrainToolConfig TrainToolConfig{ get; set; }
 
         /// <summary>
         /// <p>资源供应属性</p>
         /// </summary>
-        [JsonProperty("ResourceSupplyAttribute")]
+        [Newtonsoft.Json.JsonProperty("ResourceSupplyAttribute")]
         public ResourceSupplyAttribute ResourceSupplyAttribute{ get; set; }
 
         /// <summary>
         /// <p>队列ID</p>
         /// </summary>
-        [JsonProperty("Queues")]
+        [Newtonsoft.Json.JsonProperty("Queues")]
         public string[] Queues{ get; set; }
 
 

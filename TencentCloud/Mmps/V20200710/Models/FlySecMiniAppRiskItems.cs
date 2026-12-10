@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mmps.V20200710.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlySecMiniAppRiskItems : AbstractModel
+    public class FlySecMiniAppRiskItems : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代码防护(基础诊断)
         /// </summary>
-        [JsonProperty("RiskItem1Score")]
+        [Newtonsoft.Json.JsonProperty("RiskItem1Score")]
         public long? RiskItem1Score{ get; set; }
 
         /// <summary>
         /// 开发测试信息泄露(基础诊断)
         /// </summary>
-        [JsonProperty("RiskItem2Score")]
+        [Newtonsoft.Json.JsonProperty("RiskItem2Score")]
         public long? RiskItem2Score{ get; set; }
 
         /// <summary>
         /// 编码规范(基础诊断)
         /// </summary>
-        [JsonProperty("RiskItem3Score")]
+        [Newtonsoft.Json.JsonProperty("RiskItem3Score")]
         public long? RiskItem3Score{ get; set; }
 
         /// <summary>
         /// 配置风险(基础诊断)
         /// </summary>
-        [JsonProperty("RiskItem4Score")]
+        [Newtonsoft.Json.JsonProperty("RiskItem4Score")]
         public long? RiskItem4Score{ get; set; }
 
         /// <summary>
         /// 账号安全(基础诊断)
         /// </summary>
-        [JsonProperty("RiskItem5Score")]
+        [Newtonsoft.Json.JsonProperty("RiskItem5Score")]
         public long? RiskItem5Score{ get; set; }
 
         /// <summary>
         /// 用户信息安全(基础诊断)
         /// </summary>
-        [JsonProperty("RiskItem6Score")]
+        [Newtonsoft.Json.JsonProperty("RiskItem6Score")]
         public long? RiskItem6Score{ get; set; }
 
         /// <summary>
         /// 内部信息泄露(基础诊断)
         /// </summary>
-        [JsonProperty("RiskItem7Score")]
+        [Newtonsoft.Json.JsonProperty("RiskItem7Score")]
         public long? RiskItem7Score{ get; set; }
 
         /// <summary>
         /// 其他安全(基础诊断)
         /// </summary>
-        [JsonProperty("RiskItem8Score")]
+        [Newtonsoft.Json.JsonProperty("RiskItem8Score")]
         public long? RiskItem8Score{ get; set; }
 
 

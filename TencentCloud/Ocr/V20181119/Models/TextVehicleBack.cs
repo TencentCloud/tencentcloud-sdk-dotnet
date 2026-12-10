@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextVehicleBack : AbstractModel
+    public class TextVehicleBack : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 号牌号码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PlateNo")]
+        [Newtonsoft.Json.JsonProperty("PlateNo")]
         public string PlateNo{ get; set; }
 
         /// <summary>
         /// 档案编号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileNo")]
+        [Newtonsoft.Json.JsonProperty("FileNo")]
         public string FileNo{ get; set; }
 
         /// <summary>
         /// 核定人数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AllowNum")]
+        [Newtonsoft.Json.JsonProperty("AllowNum")]
         public string AllowNum{ get; set; }
 
         /// <summary>
         /// 总质量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalMass")]
+        [Newtonsoft.Json.JsonProperty("TotalMass")]
         public string TotalMass{ get; set; }
 
         /// <summary>
         /// 整备质量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurbWeight")]
+        [Newtonsoft.Json.JsonProperty("CurbWeight")]
         public string CurbWeight{ get; set; }
 
         /// <summary>
         /// 核定载质量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoadQuality")]
+        [Newtonsoft.Json.JsonProperty("LoadQuality")]
         public string LoadQuality{ get; set; }
 
         /// <summary>
         /// 外廓尺寸
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExternalSize")]
+        [Newtonsoft.Json.JsonProperty("ExternalSize")]
         public string ExternalSize{ get; set; }
 
         /// <summary>
         /// 备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Marks")]
+        [Newtonsoft.Json.JsonProperty("Marks")]
         public string Marks{ get; set; }
 
         /// <summary>
         /// 检验记录
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Record")]
+        [Newtonsoft.Json.JsonProperty("Record")]
         public string Record{ get; set; }
 
         /// <summary>
         /// 准牵引总质量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalQuasiMass")]
+        [Newtonsoft.Json.JsonProperty("TotalQuasiMass")]
         public string TotalQuasiMass{ get; set; }
 
         /// <summary>
         /// 副页编码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubPageCode")]
+        [Newtonsoft.Json.JsonProperty("SubPageCode")]
         public string SubPageCode{ get; set; }
 
         /// <summary>
@@ -106,25 +104,25 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FuelType")]
+        [Newtonsoft.Json.JsonProperty("FuelType")]
         public string FuelType{ get; set; }
 
         /// <summary>
         /// 住址
         /// </summary>
-        [JsonProperty("AddressElectronic")]
+        [Newtonsoft.Json.JsonProperty("AddressElectronic")]
         public string AddressElectronic{ get; set; }
 
         /// <summary>
         /// 发证机关
         /// </summary>
-        [JsonProperty("IssueAuthorityElectronic")]
+        [Newtonsoft.Json.JsonProperty("IssueAuthorityElectronic")]
         public string IssueAuthorityElectronic{ get; set; }
 
         /// <summary>
         /// 车身颜色
         /// </summary>
-        [JsonProperty("CarBodyColor")]
+        [Newtonsoft.Json.JsonProperty("CarBodyColor")]
         public string CarBodyColor{ get; set; }
 
 

@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VersionInfo : AbstractModel
+    public class VersionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本名
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// 流量比例
         /// </summary>
-        [JsonProperty("FlowRatio")]
+        [Newtonsoft.Json.JsonProperty("FlowRatio")]
         public long? FlowRatio{ get; set; }
 
         /// <summary>
         /// 版本状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// 构建Id
         /// </summary>
-        [JsonProperty("BuildId")]
+        [Newtonsoft.Json.JsonProperty("BuildId")]
         public long? BuildId{ get; set; }
 
         /// <summary>
         /// 上传方式
         /// </summary>
-        [JsonProperty("UploadType")]
+        [Newtonsoft.Json.JsonProperty("UploadType")]
         public string UploadType{ get; set; }
 
         /// <summary>
         /// 操作标识
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 测试参数
         /// </summary>
-        [JsonProperty("UrlParam")]
+        [Newtonsoft.Json.JsonProperty("UrlParam")]
         public ObjectKV UrlParam{ get; set; }
 
         /// <summary>
         /// 权重
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 是否默认
         /// </summary>
-        [JsonProperty("IsDefaultPriority")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultPriority")]
         public bool? IsDefaultPriority{ get; set; }
 
         /// <summary>
         /// 流量参数
         /// </summary>
-        [JsonProperty("FlowParams")]
+        [Newtonsoft.Json.JsonProperty("FlowParams")]
         public ObjectKVPriority[] FlowParams{ get; set; }
 
         /// <summary>
         /// 最小副本数
         /// </summary>
-        [JsonProperty("MinReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinReplicas")]
         public long? MinReplicas{ get; set; }
 
         /// <summary>
         /// 最大副本数
         /// </summary>
-        [JsonProperty("MaxReplicas")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicas")]
         public long? MaxReplicas{ get; set; }
 
         /// <summary>
         /// 操作Id
         /// </summary>
-        [JsonProperty("RunId")]
+        [Newtonsoft.Json.JsonProperty("RunId")]
         public string RunId{ get; set; }
 
         /// <summary>
         /// 百分比
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public long? Percent{ get; set; }
 
         /// <summary>
         /// 当前副本数
         /// </summary>
-        [JsonProperty("CurrentReplicas")]
+        [Newtonsoft.Json.JsonProperty("CurrentReplicas")]
         public long? CurrentReplicas{ get; set; }
 
         /// <summary>
         /// 架构类型
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string Architecture{ get; set; }
 
 

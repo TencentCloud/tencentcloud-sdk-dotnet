@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElementProfileTreeNode : AbstractModel
+    public class ElementProfileTreeNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 构件概要信息
         /// </summary>
-        [JsonProperty("ElementProfile")]
+        [Newtonsoft.Json.JsonProperty("ElementProfile")]
         public ElementProfile ElementProfile{ get; set; }
 
         /// <summary>
         /// 子节点信息
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public ElementProfileTreeNode[] Children{ get; set; }
 
 

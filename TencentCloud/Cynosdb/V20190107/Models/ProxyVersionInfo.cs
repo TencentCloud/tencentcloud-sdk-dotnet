@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyVersionInfo : AbstractModel
+    public class ProxyVersionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// proxy版本号
         /// </summary>
-        [JsonProperty("ProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("ProxyVersion")]
         public string ProxyVersion{ get; set; }
 
         /// <summary>
         /// 版本描述：GA:稳定版  BETA:尝鲜版，DEPRECATED:过旧，
         /// </summary>
-        [JsonProperty("ProxyVersionType")]
+        [Newtonsoft.Json.JsonProperty("ProxyVersionType")]
         public string ProxyVersionType{ get; set; }
 
 

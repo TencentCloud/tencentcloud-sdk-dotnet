@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateCustomizedConfigRequest : AbstractModel
+    public class AssociateCustomizedConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置ID
         /// </summary>
-        [JsonProperty("UconfigId")]
+        [Newtonsoft.Json.JsonProperty("UconfigId")]
         public string UconfigId{ get; set; }
 
         /// <summary>
         /// 关联的server或location
         /// </summary>
-        [JsonProperty("BindList")]
+        [Newtonsoft.Json.JsonProperty("BindList")]
         public BindItem[] BindList{ get; set; }
 
 

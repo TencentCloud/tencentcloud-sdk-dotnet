@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNotifyAgentOfflineDurationRequest : AbstractModel
+    public class ModifyNotifyAgentOfflineDurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>离线时长，分钟级20-50m，步长10；小时级1-24h，步长1</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
 

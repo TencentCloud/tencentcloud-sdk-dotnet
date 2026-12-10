@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PutReservedConcurrencyConfigRequest : AbstractModel
+    public class PutReservedConcurrencyConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 需要设置最大独占配额的函数的名称
+        /// <p>需要设置最大独占配额的函数的名称</p>
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
-        /// 函数最大独占配额，注：函数的最大独占配额内存总和上限：用户总并发内存配额 - 12800
+        /// <p>函数最大独占配额，取值为非负整数，单位为 MB。实际可配置额度受账号、命名空间的可用配额和函数当前并发配置限制。传入 0 表示尝试将最大独占配额设为 0。如需解除最大独占配额，请调用 DeleteReservedConcurrencyConfig。</p>
         /// </summary>
-        [JsonProperty("ReservedConcurrencyMem")]
+        [Newtonsoft.Json.JsonProperty("ReservedConcurrencyMem")]
         public ulong? ReservedConcurrencyMem{ get; set; }
 
         /// <summary>
-        /// 函数所属命名空间，默认为default
+        /// <p>函数所属命名空间，默认为default</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
 

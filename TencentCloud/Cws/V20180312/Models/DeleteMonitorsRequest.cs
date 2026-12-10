@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMonitorsRequest : AbstractModel
+    public class DeleteMonitorsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监控任务ID列表
         /// </summary>
-        [JsonProperty("MonitorIds")]
+        [Newtonsoft.Json.JsonProperty("MonitorIds")]
         public ulong?[] MonitorIds{ get; set; }
 
 

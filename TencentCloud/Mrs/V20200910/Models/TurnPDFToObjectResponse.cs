@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TurnPDFToObjectResponse : AbstractModel
+    public class TurnPDFToObjectResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 报告结构化结果
         /// </summary>
-        [JsonProperty("Template")]
+        [Newtonsoft.Json.JsonProperty("Template")]
         public Template Template{ get; set; }
 
         /// <summary>
         /// 多级分类结果
         /// </summary>
-        [JsonProperty("TextTypeList")]
+        [Newtonsoft.Json.JsonProperty("TextTypeList")]
         public TextType[] TextTypeList{ get; set; }
 
         /// <summary>
         /// 报告结构化结果(体检报告PDF结构化接口返回的 json 内容非常多，建议通过本地代码调用)
         /// </summary>
-        [JsonProperty("Block")]
+        [Newtonsoft.Json.JsonProperty("Block")]
         public Block Block{ get; set; }
 
         /// <summary>
         /// 是否使用Block字段
         /// </summary>
-        [JsonProperty("IsBlock")]
+        [Newtonsoft.Json.JsonProperty("IsBlock")]
         public bool? IsBlock{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

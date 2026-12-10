@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAlarmShieldsRequest : AbstractModel
+    public class DeleteAlarmShieldsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模块名，这里填“monitor”</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>屏蔽策略Id列表</p>
         /// </summary>
-        [JsonProperty("Shields")]
+        [Newtonsoft.Json.JsonProperty("Shields")]
         public string[] Shields{ get; set; }
 
 

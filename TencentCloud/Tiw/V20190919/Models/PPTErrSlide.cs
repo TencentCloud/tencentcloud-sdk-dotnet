@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PPTErrSlide : AbstractModel
+    public class PPTErrSlide : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异常元素存在的页面，由页面类型+页码组成，页码类型包括：幻灯片、幻灯片母版、幻灯片布局等
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public string Page{ get; set; }
 
         /// <summary>
         /// 错误元素列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Errs")]
+        [Newtonsoft.Json.JsonProperty("Errs")]
         public PPTErr[] Errs{ get; set; }
 
 

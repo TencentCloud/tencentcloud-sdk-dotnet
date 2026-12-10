@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusDynamicAPIResponseHTTP : AbstractModel
+    public class PrometheusDynamicAPIResponseHTTP : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>HTTP 状态码</p>
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// <p>HTTP 响应体</p>
         /// </summary>
-        [JsonProperty("ResponseBody")]
+        [Newtonsoft.Json.JsonProperty("ResponseBody")]
         public string ResponseBody{ get; set; }
 
 

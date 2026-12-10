@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Controlcenter.V20230110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineInfoItem : AbstractModel
+    public class BaselineInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号工厂基线项唯一标识，只能包含英文字母、数字和@、,._[]-:()（）【】+=，。，长度2-128个字符。
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
         /// 账号工厂基线项配置，不同的基线项配置参数不同。
         /// </summary>
-        [JsonProperty("Configuration")]
+        [Newtonsoft.Json.JsonProperty("Configuration")]
         public string Configuration{ get; set; }
 
         /// <summary>
         /// 基线应用的账号数量。
         /// </summary>
-        [JsonProperty("ApplyCount")]
+        [Newtonsoft.Json.JsonProperty("ApplyCount")]
         public long? ApplyCount{ get; set; }
 
 

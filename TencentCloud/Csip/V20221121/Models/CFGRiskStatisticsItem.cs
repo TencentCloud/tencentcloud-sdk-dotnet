@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CFGRiskStatisticsItem : AbstractModel
+    public class CFGRiskStatisticsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>风险总数</p>
         /// </summary>
-        [JsonProperty("TotalRiskCount")]
+        [Newtonsoft.Json.JsonProperty("TotalRiskCount")]
         public ulong? TotalRiskCount{ get; set; }
 
         /// <summary>
         /// <p>近7天新增风险数量</p>
         /// </summary>
-        [JsonProperty("RiskAddCount")]
+        [Newtonsoft.Json.JsonProperty("RiskAddCount")]
         public ulong? RiskAddCount{ get; set; }
 
         /// <summary>
         /// <p>全部云资源配置风险的待修复项</p>
         /// </summary>
-        [JsonProperty("CheckViewCount")]
+        [Newtonsoft.Json.JsonProperty("CheckViewCount")]
         public ulong? CheckViewCount{ get; set; }
 
         /// <summary>
         /// <p>高优待修复风险</p>
         /// </summary>
-        [JsonProperty("HighPriorityRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityRiskCount")]
         public ulong? HighPriorityRiskCount{ get; set; }
 
         /// <summary>
         /// <p>近7天新增的待修复项</p>
         /// </summary>
-        [JsonProperty("CheckViewAddCount")]
+        [Newtonsoft.Json.JsonProperty("CheckViewAddCount")]
         public ulong? CheckViewAddCount{ get; set; }
 
         /// <summary>
         /// <p>全部云资源配置风险的待修复项，高优待修复</p>
         /// </summary>
-        [JsonProperty("HighPriorityCheckViewCount")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityCheckViewCount")]
         public ulong? HighPriorityCheckViewCount{ get; set; }
 
         /// <summary>
         /// <p>资产视角下的展示条数</p>
         /// </summary>
-        [JsonProperty("AssetViewCount")]
+        [Newtonsoft.Json.JsonProperty("AssetViewCount")]
         public ulong? AssetViewCount{ get; set; }
 
         /// <summary>
         /// <p>近7天新增的待修复资产条数</p>
         /// </summary>
-        [JsonProperty("AssetViewAddCount")]
+        [Newtonsoft.Json.JsonProperty("AssetViewAddCount")]
         public ulong? AssetViewAddCount{ get; set; }
 
         /// <summary>
         /// <p>资产视角下的展示条数，高优待修复量</p>
         /// </summary>
-        [JsonProperty("HighPriorityAssetViewCount")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityAssetViewCount")]
         public ulong? HighPriorityAssetViewCount{ get; set; }
 
 

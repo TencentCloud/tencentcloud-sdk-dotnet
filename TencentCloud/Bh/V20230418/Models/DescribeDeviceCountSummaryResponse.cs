@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceCountSummaryResponse : AbstractModel
+    public class DescribeDeviceCountSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 各种类型的资产总数
         /// </summary>
-        [JsonProperty("DeviceCountSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceCountSet")]
         public DeviceCount[] DeviceCountSet{ get; set; }
 
         /// <summary>
         /// 各种类型应用资产总数
         /// </summary>
-        [JsonProperty("AppAssetCountSet")]
+        [Newtonsoft.Json.JsonProperty("AppAssetCountSet")]
         public DeviceCount[] AppAssetCountSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

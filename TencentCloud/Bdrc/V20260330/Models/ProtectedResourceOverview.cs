@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectedResourceOverview : AbstractModel
+    public class ProtectedResourceOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>受保护资源总数</p>
         /// </summary>
-        [JsonProperty("TotalProtectedCount")]
+        [Newtonsoft.Json.JsonProperty("TotalProtectedCount")]
         public long? TotalProtectedCount{ get; set; }
 
         /// <summary>
         /// <p>总资源数</p>
         /// </summary>
-        [JsonProperty("TotalResourceCount")]
+        [Newtonsoft.Json.JsonProperty("TotalResourceCount")]
         public long? TotalResourceCount{ get; set; }
 
         /// <summary>
         /// <p>CVM整机备份受保护统计</p>
         /// </summary>
-        [JsonProperty("Cvm")]
+        [Newtonsoft.Json.JsonProperty("Cvm")]
         public ResourceProtectStat Cvm{ get; set; }
 
         /// <summary>
         /// <p>CVM文件备份受保护统计</p>
         /// </summary>
-        [JsonProperty("CFS")]
+        [Newtonsoft.Json.JsonProperty("CFS")]
         public ResourceProtectStat CFS{ get; set; }
 
         /// <summary>
         /// <p>CFS文件备份受保护统计</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CFSAgent")]
+        [Newtonsoft.Json.JsonProperty("CFSAgent")]
         public ResourceProtectStat CFSAgent{ get; set; }
 
         /// <summary>
         /// <p>COS备份受保护统计</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("COSAgent")]
+        [Newtonsoft.Json.JsonProperty("COSAgent")]
         public ResourceProtectStat COSAgent{ get; set; }
 
         /// <summary>
         /// <p>非腾讯云虚拟机备份受保护统计</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalCVMAgent")]
+        [Newtonsoft.Json.JsonProperty("LocalCVMAgent")]
         public ResourceProtectStat LocalCVMAgent{ get; set; }
 
         /// <summary>
         /// <p>非腾讯云文件存储备份受保护统计</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalCFSAgent")]
+        [Newtonsoft.Json.JsonProperty("LocalCFSAgent")]
         public ResourceProtectStat LocalCFSAgent{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomPodSchedule : AbstractModel
+    public class CustomPodSchedule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("ForceSchedule")]
+        [Newtonsoft.Json.JsonProperty("ForceSchedule")]
         public ForceSchedule ForceSchedule{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("TrySchedule")]
+        [Newtonsoft.Json.JsonProperty("TrySchedule")]
         public TrySchedule TrySchedule{ get; set; }
 
 

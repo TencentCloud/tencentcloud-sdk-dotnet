@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCosMigrateToServerlessInstanceRequest : AbstractModel
+    public class CreateCosMigrateToServerlessInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 快照名
         /// </summary>
-        [JsonProperty("Snapshot")]
+        [Newtonsoft.Json.JsonProperty("Snapshot")]
         public string Snapshot{ get; set; }
 
         /// <summary>
         /// 索引 id
         /// </summary>
-        [JsonProperty("ServerlessId")]
+        [Newtonsoft.Json.JsonProperty("ServerlessId")]
         public string ServerlessId{ get; set; }
 
         /// <summary>
         /// cos 桶名
         /// </summary>
-        [JsonProperty("CosBucket")]
+        [Newtonsoft.Json.JsonProperty("CosBucket")]
         public string CosBucket{ get; set; }
 
         /// <summary>
         /// BasePath 路径
         /// </summary>
-        [JsonProperty("BasePath")]
+        [Newtonsoft.Json.JsonProperty("BasePath")]
         public string BasePath{ get; set; }
 
         /// <summary>
         /// 云上集群 id
         /// </summary>
-        [JsonProperty("ClusterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ClusterInstanceId")]
         public string ClusterInstanceId{ get; set; }
 
         /// <summary>
         /// 待迁移普通索引名列表
         /// </summary>
-        [JsonProperty("CommonIndexArr")]
+        [Newtonsoft.Json.JsonProperty("CommonIndexArr")]
         public string[] CommonIndexArr{ get; set; }
 
         /// <summary>
         /// 待迁移自治索引名列表
         /// </summary>
-        [JsonProperty("DataStreamArr")]
+        [Newtonsoft.Json.JsonProperty("DataStreamArr")]
         public string[] DataStreamArr{ get; set; }
 
 

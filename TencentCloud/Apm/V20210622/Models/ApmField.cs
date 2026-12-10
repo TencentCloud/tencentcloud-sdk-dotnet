@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmField : AbstractModel
+    public class ApmField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标名
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 指标数值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
         /// <summary>
         /// 指标所对应的单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 同比结果数组，推荐使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompareVals")]
+        [Newtonsoft.Json.JsonProperty("CompareVals")]
         public APMKVItem[] CompareVals{ get; set; }
 
         /// <summary>
         /// 同比上一个周期的具体指标数值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastPeriodValue")]
+        [Newtonsoft.Json.JsonProperty("LastPeriodValue")]
         public APMKV[] LastPeriodValue{ get; set; }
 
         /// <summary>
         /// 同比指标值，已弃用，不建议使用
         /// </summary>
-        [JsonProperty("CompareVal")]
+        [Newtonsoft.Json.JsonProperty("CompareVal")]
         public string CompareVal{ get; set; }
 
         /// <summary>
         /// 指标中文名
         /// </summary>
-        [JsonProperty("NameCN")]
+        [Newtonsoft.Json.JsonProperty("NameCN")]
         public string NameCN{ get; set; }
 
         /// <summary>
         /// 指标英文名
         /// </summary>
-        [JsonProperty("NameEN")]
+        [Newtonsoft.Json.JsonProperty("NameEN")]
         public string NameEN{ get; set; }
 
 

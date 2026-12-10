@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAuthMiniProgramAppListRequest : AbstractModel
+    public class GetAuthMiniProgramAppListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appId
         /// </summary>
-        [JsonProperty("MiniProgramAppId")]
+        [Newtonsoft.Json.JsonProperty("MiniProgramAppId")]
         public string MiniProgramAppId{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 每页大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

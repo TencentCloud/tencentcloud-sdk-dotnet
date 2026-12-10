@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskStatusRequest : AbstractModel
+    public class DescribeTaskStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务描述
         /// </summary>
-        [JsonProperty("TaskSet")]
+        [Newtonsoft.Json.JsonProperty("TaskSet")]
         public TaskInput[] TaskSet{ get; set; }
 
 

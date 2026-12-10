@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportImageDataDisk : AbstractModel
+    public class ImportImageDataDisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据盘镜像 COS 链接
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
 

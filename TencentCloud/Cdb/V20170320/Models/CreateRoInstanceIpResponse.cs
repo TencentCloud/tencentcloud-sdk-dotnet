@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRoInstanceIpResponse : AbstractModel
+    public class CreateRoInstanceIpResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 只读实例的私有网络的ID。
         /// </summary>
-        [JsonProperty("RoVpcId")]
+        [Newtonsoft.Json.JsonProperty("RoVpcId")]
         public long? RoVpcId{ get; set; }
 
         /// <summary>
         /// 只读实例的子网ID。
         /// </summary>
-        [JsonProperty("RoSubnetId")]
+        [Newtonsoft.Json.JsonProperty("RoSubnetId")]
         public long? RoSubnetId{ get; set; }
 
         /// <summary>
         /// 只读实例的内网IP地址。
         /// </summary>
-        [JsonProperty("RoVip")]
+        [Newtonsoft.Json.JsonProperty("RoVip")]
         public string RoVip{ get; set; }
 
         /// <summary>
         /// 只读实例的内网端口号。
         /// </summary>
-        [JsonProperty("RoVport")]
+        [Newtonsoft.Json.JsonProperty("RoVport")]
         public long? RoVport{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

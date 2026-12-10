@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityControlItemConfig : AbstractModel
+    public class QualityControlItemConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -91,7 +89,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>HLSMediaSegmentsDTSJitterDeviation：切片间DTS跳变且没有EXT-X-DISCONTINUITY</li>
         /// <li>TimecodeTrackExist：MP4存在tmcd轨道</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -101,7 +99,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 默认值：ON。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -109,28 +107,28 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - Time：根据时间间隔采样。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sampling")]
+        [Newtonsoft.Json.JsonProperty("Sampling")]
         public string Sampling{ get; set; }
 
         /// <summary>
         /// 采样间隔时间，单位：ms。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public ulong? IntervalTime{ get; set; }
 
         /// <summary>
         /// 异常持续时间，单位：ms。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 检测项对应的阈值，不同检测项对应阈值不同。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public string Threshold{ get; set; }
 
 

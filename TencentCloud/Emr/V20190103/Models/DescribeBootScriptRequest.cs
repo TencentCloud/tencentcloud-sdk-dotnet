@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBootScriptRequest : AbstractModel
+    public class DescribeBootScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EMR实例序列号
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 引导脚本类型，resourceAfter,clusterAfter,clusterBefore不填时表示全部时机
         /// </summary>
-        [JsonProperty("BootType")]
+        [Newtonsoft.Json.JsonProperty("BootType")]
         public string BootType{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSchedulesRequest : AbstractModel
+    public class DescribeSchedulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 编排 ID 过滤条件，数组长度限制：100。
         /// </summary>
-        [JsonProperty("ScheduleIds")]
+        [Newtonsoft.Json.JsonProperty("ScheduleIds")]
         public long?[] ScheduleIds{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>AwsS3FileUpload：Aws S3 文件上传触发。</li>
         /// 不填或者为空表示全部。
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
@@ -45,19 +43,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Disabled：已禁用。</li>
         /// 不填此参数，则不区编排状态。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 分页偏移量，默认值：0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回记录条数，默认值：10，最大值：100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

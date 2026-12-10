@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ig.V20210518.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetLLMDiagnosisDrugChatRequest : AbstractModel
+    public class GetLLMDiagnosisDrugChatRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>合作方ID</p>
         /// </summary>
-        [JsonProperty("PartnerId")]
+        [Newtonsoft.Json.JsonProperty("PartnerId")]
         public string PartnerId{ get; set; }
 
         /// <summary>
         /// <p>合作方密钥</p>
         /// </summary>
-        [JsonProperty("PartnerSecret")]
+        [Newtonsoft.Json.JsonProperty("PartnerSecret")]
         public string PartnerSecret{ get; set; }
 
         /// <summary>
         /// <p>医院应用ID</p>
         /// </summary>
-        [JsonProperty("HospitalAppId")]
+        [Newtonsoft.Json.JsonProperty("HospitalAppId")]
         public string HospitalAppId{ get; set; }
 
         /// <summary>
         /// <p>对话ID，由接入方生成，相同对话ID会保持相同的上下文，接入方根据业务场景使用相同或新建对话ID（建议使用UUID值）</p><p>入参限制：长度限制10-50</p>
         /// </summary>
-        [JsonProperty("DialogueId")]
+        [Newtonsoft.Json.JsonProperty("DialogueId")]
         public string DialogueId{ get; set; }
 
         /// <summary>
         /// <p>本次问答用户输入的问题，（最大长度1000）</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>返回类型：0:正常返回； 1:流式返回； 默认：0</p>
         /// </summary>
-        [JsonProperty("ResultType")]
+        [Newtonsoft.Json.JsonProperty("ResultType")]
         public long? ResultType{ get; set; }
 
         /// <summary>
         /// <p>提示词</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
 

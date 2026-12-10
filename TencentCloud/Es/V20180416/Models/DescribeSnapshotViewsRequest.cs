@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSnapshotViewsRequest : AbstractModel
+    public class DescribeSnapshotViewsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string[] InstanceId{ get; set; }
 
         /// <summary>
         /// <p>快照状态，IN_PROGRESS,SUCCESS,FAILED,PARTIAL</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string[] State{ get; set; }
 
         /// <summary>
         /// <p>创建方式: true(手动备份); false(自动备份); 空字符串表示全部</p>
         /// </summary>
-        [JsonProperty("UserBackUp")]
+        [Newtonsoft.Json.JsonProperty("UserBackUp")]
         public string UserBackUp{ get; set; }
 
         /// <summary>
         /// <p>时间范围, 最近多少天, 0表示查询所有时间范围</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
 

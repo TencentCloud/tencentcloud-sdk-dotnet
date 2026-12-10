@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iap.V20240713.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableIAPUserSSORequest : AbstractModel
+    public class DisableIAPUserSSORequest : TencentCloud.Common.AbstractModel
     {
         
 

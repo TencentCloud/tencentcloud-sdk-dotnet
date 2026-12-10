@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSignFaceVideoResponse : AbstractModel
+    public class DescribeSignFaceVideoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 核身视频结果。
         /// </summary>
-        [JsonProperty("VideoData")]
+        [Newtonsoft.Json.JsonProperty("VideoData")]
         public DetectInfoVideoData VideoData{ get; set; }
 
         /// <summary>
         /// 意愿核身问答模式结果。若未使用该意愿核身功能，该字段返回值可以不处理。
         /// </summary>
-        [JsonProperty("IntentionQuestionResult")]
+        [Newtonsoft.Json.JsonProperty("IntentionQuestionResult")]
         public IntentionQuestionResult IntentionQuestionResult{ get; set; }
 
         /// <summary>
         /// 意愿核身点头确认模式的结果信息，若未使用该意愿核身功能，该字段返回值可以不处理。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntentionActionResult")]
+        [Newtonsoft.Json.JsonProperty("IntentionActionResult")]
         public IntentionActionResult IntentionActionResult{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

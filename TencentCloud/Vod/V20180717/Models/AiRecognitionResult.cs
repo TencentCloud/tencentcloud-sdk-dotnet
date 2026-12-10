@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionResult : AbstractModel
+    public class AiRecognitionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,69 +33,69 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>HeadTailRecognition：视频片头片尾识别，</li>
         /// <li>ObjectRecognition：物体识别。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 视频片头片尾识别结果，当 Type 为
         ///  HeadTailRecognition 时有效。
         /// </summary>
-        [JsonProperty("HeadTailTask")]
+        [Newtonsoft.Json.JsonProperty("HeadTailTask")]
         public AiRecognitionTaskHeadTailResult HeadTailTask{ get; set; }
 
         /// <summary>
         /// 视频拆条识别结果，当 Type 为
         ///  SegmentRecognition 时有效。
         /// </summary>
-        [JsonProperty("SegmentTask")]
+        [Newtonsoft.Json.JsonProperty("SegmentTask")]
         public AiRecognitionTaskSegmentResult SegmentTask{ get; set; }
 
         /// <summary>
         /// 人脸识别结果，当 Type 为 
         ///  FaceRecognition 时有效。
         /// </summary>
-        [JsonProperty("FaceTask")]
+        [Newtonsoft.Json.JsonProperty("FaceTask")]
         public AiRecognitionTaskFaceResult FaceTask{ get; set; }
 
         /// <summary>
         /// 语音关键词识别结果，当 Type 为
         ///  AsrWordsRecognition 时有效。
         /// </summary>
-        [JsonProperty("AsrWordsTask")]
+        [Newtonsoft.Json.JsonProperty("AsrWordsTask")]
         public AiRecognitionTaskAsrWordsResult AsrWordsTask{ get; set; }
 
         /// <summary>
         /// 语音全文识别结果，当 Type 为
         ///  AsrFullTextRecognition 时有效。
         /// </summary>
-        [JsonProperty("AsrFullTextTask")]
+        [Newtonsoft.Json.JsonProperty("AsrFullTextTask")]
         public AiRecognitionTaskAsrFullTextResult AsrFullTextTask{ get; set; }
 
         /// <summary>
         /// 语音翻译结果，当 Type 为 AsrTranslateRecognition 时有效。
         /// </summary>
-        [JsonProperty("AsrTranslateTask")]
+        [Newtonsoft.Json.JsonProperty("AsrTranslateTask")]
         public AiRecognitionTaskAsrTranslateResult AsrTranslateTask{ get; set; }
 
         /// <summary>
         /// 文本关键词识别结果，当 Type 为
         ///  OcrWordsRecognition 时有效。
         /// </summary>
-        [JsonProperty("OcrWordsTask")]
+        [Newtonsoft.Json.JsonProperty("OcrWordsTask")]
         public AiRecognitionTaskOcrWordsResult OcrWordsTask{ get; set; }
 
         /// <summary>
         /// 文本全文识别结果，当 Type 为
         ///  OcrFullTextRecognition 时有效。
         /// </summary>
-        [JsonProperty("OcrFullTextTask")]
+        [Newtonsoft.Json.JsonProperty("OcrFullTextTask")]
         public AiRecognitionTaskOcrFullTextResult OcrFullTextTask{ get; set; }
 
         /// <summary>
         /// 物体识别结果，当 Type 为
         ///  ObjectRecognition 时有效。
         /// </summary>
-        [JsonProperty("ObjectTask")]
+        [Newtonsoft.Json.JsonProperty("ObjectTask")]
         public AiRecognitionTaskObjectResult ObjectTask{ get; set; }
 
 

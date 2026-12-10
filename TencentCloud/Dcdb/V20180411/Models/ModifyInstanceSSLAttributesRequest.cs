@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceSSLAttributesRequest : AbstractModel
+    public class ModifyInstanceSSLAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 是否开启实例的SSL认证。0-关闭；1-开启
         /// </summary>
-        [JsonProperty("SSLEnabled")]
+        [Newtonsoft.Json.JsonProperty("SSLEnabled")]
         public long? SSLEnabled{ get; set; }
 
 

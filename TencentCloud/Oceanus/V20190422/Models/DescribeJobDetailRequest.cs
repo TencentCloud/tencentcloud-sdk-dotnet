@@ -17,30 +17,34 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobDetailRequest : AbstractModel
+    public class DescribeJobDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// flink rest api 路径
+        /// <p>flink rest api 路径</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
-        /// 作业id
+        /// <p>作业id</p>
         /// </summary>
-        [JsonProperty("JobSerialId")]
+        [Newtonsoft.Json.JsonProperty("JobSerialId")]
         public string JobSerialId{ get; set; }
 
         /// <summary>
-        /// 请求rest api 方法
+        /// <p>请求rest api 方法</p>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
+
+        /// <summary>
+        /// <p>作业实例id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("JobInstanceSerialId")]
+        public string JobInstanceSerialId{ get; set; }
 
 
         /// <summary>
@@ -51,6 +55,7 @@ namespace TencentCloud.Oceanus.V20190422.Models
             this.SetParamSimple(map, prefix + "Path", this.Path);
             this.SetParamSimple(map, prefix + "JobSerialId", this.JobSerialId);
             this.SetParamSimple(map, prefix + "Method", this.Method);
+            this.SetParamSimple(map, prefix + "JobInstanceSerialId", this.JobInstanceSerialId);
         }
     }
 }

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DialogCustomConfig : AbstractModel
+    public class DialogCustomConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启对话端动态修改配置</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

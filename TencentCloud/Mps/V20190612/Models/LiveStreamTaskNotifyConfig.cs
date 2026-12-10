@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamTaskNotifyConfig : AbstractModel
+    public class LiveStreamTaskNotifyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,44 +29,44 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// <font color="red"> 注：不填或为空时不发送回调，如需回调需填写对应类型值。 </font>
         /// </summary>
-        [JsonProperty("NotifyType")]
+        [Newtonsoft.Json.JsonProperty("NotifyType")]
         public string NotifyType{ get; set; }
 
         /// <summary>
         /// HTTP回调地址，NotifyType为URL时必填。
         /// </summary>
-        [JsonProperty("NotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("NotifyUrl")]
         public string NotifyUrl{ get; set; }
 
         /// <summary>
         /// 有 Queue 和 Topic 两种模型。
         /// </summary>
-        [JsonProperty("CmqModel")]
+        [Newtonsoft.Json.JsonProperty("CmqModel")]
         public string CmqModel{ get; set; }
 
         /// <summary>
         /// TDMQ-CMQ 的园区，如 sh，bj 等。
         /// </summary>
-        [JsonProperty("CmqRegion")]
+        [Newtonsoft.Json.JsonProperty("CmqRegion")]
         public string CmqRegion{ get; set; }
 
         /// <summary>
         /// 当模型为 Queue 时有效，表示接收事件通知的 TDMQ-CMQ 的队列名。
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// 当模型为 Topic 时有效，表示接收事件通知的 TDMQ-CMQ 的主题名。
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 用于生成回调签名的 Key。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotifyKey")]
+        [Newtonsoft.Json.JsonProperty("NotifyKey")]
         public string NotifyKey{ get; set; }
 
 

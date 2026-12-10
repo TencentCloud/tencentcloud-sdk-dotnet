@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLLMQuotaFallbackTrigger : AbstractModel
+    public class AIGWLLMQuotaFallbackTrigger : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配额感知阈值百分比（RPM 与 TPM 共用）</p><p>取值范围：[0, 99]</p>
         /// </summary>
-        [JsonProperty("ThresholdPercent")]
+        [Newtonsoft.Json.JsonProperty("ThresholdPercent")]
         public long? ThresholdPercent{ get; set; }
 
         /// <summary>
         /// <p>检查维度策略</p><p>枚举值：</p><ul><li>AnyInsufficient：  RPM 或 TPM 任一不足即触发</li><li>AllInsufficient： RPM 和 TPM 同时不足才触发</li></ul>
         /// </summary>
-        [JsonProperty("CheckDimension")]
+        [Newtonsoft.Json.JsonProperty("CheckDimension")]
         public string CheckDimension{ get; set; }
 
 

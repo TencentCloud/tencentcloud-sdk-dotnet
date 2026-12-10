@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntegrationStatisticsTrendResult : AbstractModel
+    public class IntegrationStatisticsTrendResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 统计属性名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatisticName")]
+        [Newtonsoft.Json.JsonProperty("StatisticName")]
         public string[] StatisticName{ get; set; }
 
         /// <summary>
         /// 统计值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatisticValue")]
+        [Newtonsoft.Json.JsonProperty("StatisticValue")]
         public long?[] StatisticValue{ get; set; }
 
         /// <summary>
         /// 统计项目
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatisticType")]
+        [Newtonsoft.Json.JsonProperty("StatisticType")]
         public string StatisticType{ get; set; }
 
 

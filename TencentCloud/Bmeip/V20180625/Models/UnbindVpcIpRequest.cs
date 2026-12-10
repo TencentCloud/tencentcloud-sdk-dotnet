@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindVpcIpRequest : AbstractModel
+    public class UnbindVpcIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Eip实例ID
         /// </summary>
-        [JsonProperty("EipId")]
+        [Newtonsoft.Json.JsonProperty("EipId")]
         public string EipId{ get; set; }
 
         /// <summary>
         /// EIP归属VpcId，例如vpc-k7j1t2x1
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 绑定的VPC内IP地址
         /// </summary>
-        [JsonProperty("VpcIp")]
+        [Newtonsoft.Json.JsonProperty("VpcIp")]
         public string VpcIp{ get; set; }
 
 

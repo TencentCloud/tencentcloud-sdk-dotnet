@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyAgentFromAppRequest : AbstractModel
+    public class CopyAgentFromAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用Id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>目标应用ID，kind=0时需传入</p>
         /// </summary>
-        [JsonProperty("TargetAppId")]
+        [Newtonsoft.Json.JsonProperty("TargetAppId")]
         public string TargetAppId{ get; set; }
 
         /// <summary>
         /// <p>Agent 类型，区分 B 端配置态 Agent 与 C 端用户态 Agent</p><p>枚举值：</p><ul><li>0：  配置端Agent </li><li>1：  用户态 Agent</li></ul>
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public long? Kind{ get; set; }
 
 

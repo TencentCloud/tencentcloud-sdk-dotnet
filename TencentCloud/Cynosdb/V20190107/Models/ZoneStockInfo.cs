@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneStockInfo : AbstractModel
+    public class ZoneStockInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 是否有库存
         /// </summary>
-        [JsonProperty("HasStock")]
+        [Newtonsoft.Json.JsonProperty("HasStock")]
         public bool? HasStock{ get; set; }
 
         /// <summary>
         /// 库存数量
         /// </summary>
-        [JsonProperty("StockCount")]
+        [Newtonsoft.Json.JsonProperty("StockCount")]
         public long? StockCount{ get; set; }
 
         /// <summary>
         /// 备可用区库存信息
         /// </summary>
-        [JsonProperty("SlaveZoneStockInfos")]
+        [Newtonsoft.Json.JsonProperty("SlaveZoneStockInfos")]
         public SlaveZoneStockInfo[] SlaveZoneStockInfos{ get; set; }
 
 

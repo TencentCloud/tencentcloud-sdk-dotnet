@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectInfoBestFrame : AbstractModel
+    public class DetectInfoBestFrame : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 活体比对最佳帧Base64编码。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BestFrame")]
+        [Newtonsoft.Json.JsonProperty("BestFrame")]
         public string BestFrame{ get; set; }
 
         /// <summary>
         /// 自截帧Base64编码数组。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BestFrames")]
+        [Newtonsoft.Json.JsonProperty("BestFrames")]
         public string[] BestFrames{ get; set; }
 
 

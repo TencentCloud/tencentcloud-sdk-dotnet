@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextSegMatchShotScore : AbstractModel
+    public class TextSegMatchShotScore : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数组第 i 个值表示该文本摘要和第 i 个镜头的匹配度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScoreSet")]
+        [Newtonsoft.Json.JsonProperty("ScoreSet")]
         public float?[] ScoreSet{ get; set; }
 
 

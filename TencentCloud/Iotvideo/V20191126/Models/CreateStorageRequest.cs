@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStorageRequest : AbstractModel
+    public class CreateStorageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云存套餐ID
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// 设备TID
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
         /// <summary>
         /// 用户唯一标识，由厂商保证内部唯一性
         /// </summary>
-        [JsonProperty("UserTag")]
+        [Newtonsoft.Json.JsonProperty("UserTag")]
         public string UserTag{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskConfig : AbstractModel
+    public class TaskConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动作组配置，需要保证配置个数和经验中的动作组个数一致
         /// </summary>
-        [JsonProperty("TaskGroupsConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupsConfig")]
         public TaskGroupConfig[] TaskGroupsConfig{ get; set; }
 
         /// <summary>
         /// 更改后的演练名称，不填则默认取经验名称
         /// </summary>
-        [JsonProperty("TaskTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskTitle")]
         public string TaskTitle{ get; set; }
 
         /// <summary>
         /// 更改后的演练描述，不填则默认取经验描述
         /// </summary>
-        [JsonProperty("TaskDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskDescription")]
         public string TaskDescription{ get; set; }
 
         /// <summary>
         /// 演练执行模式：1----手工执行/ 2 ---自动执行，不填则默认取经验执行模式
         /// </summary>
-        [JsonProperty("TaskMode")]
+        [Newtonsoft.Json.JsonProperty("TaskMode")]
         public ulong? TaskMode{ get; set; }
 
         /// <summary>
         /// 演练自动暂停时间，单位分钟, 不填则默认取经验自动暂停时间
         /// </summary>
-        [JsonProperty("TaskPauseDuration")]
+        [Newtonsoft.Json.JsonProperty("TaskPauseDuration")]
         public ulong? TaskPauseDuration{ get; set; }
 
         /// <summary>
         /// 演练标签信息，不填则默认取经验标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagWithCreate[] Tags{ get; set; }
 
         /// <summary>
         /// 护栏处理方式，1--顺序回滚，2--演练暂停
         /// </summary>
-        [JsonProperty("PolicyDealType")]
+        [Newtonsoft.Json.JsonProperty("PolicyDealType")]
         public long? PolicyDealType{ get; set; }
 
 

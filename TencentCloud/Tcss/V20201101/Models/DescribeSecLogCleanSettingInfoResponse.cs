@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecLogCleanSettingInfoResponse : AbstractModel
+    public class DescribeSecLogCleanSettingInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 触发清理的储量底线
         /// </summary>
-        [JsonProperty("ReservesLimit")]
+        [Newtonsoft.Json.JsonProperty("ReservesLimit")]
         public ulong? ReservesLimit{ get; set; }
 
         /// <summary>
         /// 清理停止时的储量截至线
         /// </summary>
-        [JsonProperty("ReservesDeadline")]
+        [Newtonsoft.Json.JsonProperty("ReservesDeadline")]
         public ulong? ReservesDeadline{ get; set; }
 
         /// <summary>
         /// 触发清理的存储天数
         /// </summary>
-        [JsonProperty("DayLimit")]
+        [Newtonsoft.Json.JsonProperty("DayLimit")]
         public ulong? DayLimit{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

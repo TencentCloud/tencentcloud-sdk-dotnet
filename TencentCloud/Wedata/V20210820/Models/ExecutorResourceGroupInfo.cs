@@ -17,157 +17,155 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecutorResourceGroupInfo : AbstractModel
+    public class ExecutorResourceGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行组id, 仅更新资源时需要传
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
         /// <summary>
         /// 执行组名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutorGroupName")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupName")]
         public string ExecutorGroupName{ get; set; }
 
         /// <summary>
         /// 执行组描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutorGroupDesc")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupDesc")]
         public string ExecutorGroupDesc{ get; set; }
 
         /// <summary>
         /// SCHEDULER （标准调度资源组），CUSTOM_SCHEDULER （自定义调度资源），INTEGRATION（集成资源组），DATA_SERVICE（数据服务资源组）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutorResourceType")]
+        [Newtonsoft.Json.JsonProperty("ExecutorResourceType")]
         public long? ExecutorResourceType{ get; set; }
 
         /// <summary>
         /// 区域中文
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// vpcId, 托管服务时需要传递
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// subnetId, 托管服务时需要传递
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 项目id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 基础资源包，资源组至少包含一个基础资源包
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BasicResourcePackage")]
+        [Newtonsoft.Json.JsonProperty("BasicResourcePackage")]
         public ExecutorResourcePackageInfo BasicResourcePackage{ get; set; }
 
         /// <summary>
         /// 增强资源包
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdvanceResourcePackage")]
+        [Newtonsoft.Json.JsonProperty("AdvanceResourcePackage")]
         public ExecutorResourcePackageInfo AdvanceResourcePackage{ get; set; }
 
         /// <summary>
         /// 是否自动续费
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 区域英文
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegionEn")]
+        [Newtonsoft.Json.JsonProperty("RegionEn")]
         public string RegionEn{ get; set; }
 
         /// <summary>
         /// 区域Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// 项目名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 项目展示名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectDisplayName")]
+        [Newtonsoft.Json.JsonProperty("ProjectDisplayName")]
         public string ProjectDisplayName{ get; set; }
 
         /// <summary>
         /// 资源组关联项目数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssociateProjectNums")]
+        [Newtonsoft.Json.JsonProperty("AssociateProjectNums")]
         public long? AssociateProjectNums{ get; set; }
 
         /// <summary>
         /// 是否锁定，false为未锁定，true为锁定
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsLocked")]
+        [Newtonsoft.Json.JsonProperty("IsLocked")]
         public bool? IsLocked{ get; set; }
 
         /// <summary>
         /// 来源类型，0为系统默认，1为自定义
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }
 
         /// <summary>
         /// 队列资源包
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MQPackageVO")]
+        [Newtonsoft.Json.JsonProperty("MQPackageVO")]
         public MQPackageVO MQPackageVO{ get; set; }
 
         /// <summary>
         /// 是否首选
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstChoice")]
+        [Newtonsoft.Json.JsonProperty("FirstChoice")]
         public bool? FirstChoice{ get; set; }
 
         /// <summary>
         /// 资源组python版本绑定详情
         /// </summary>
-        [JsonProperty("PythonSubVersions")]
+        [Newtonsoft.Json.JsonProperty("PythonSubVersions")]
         public string[] PythonSubVersions{ get; set; }
 
 

@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgeVO : AbstractModel
+    public class EdgeVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EdgeId")]
+        [Newtonsoft.Json.JsonProperty("EdgeId")]
         public string EdgeId{ get; set; }
 
         /// <summary>
         /// 来源节点ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceNodeId")]
+        [Newtonsoft.Json.JsonProperty("SourceNodeId")]
         public string SourceNodeId{ get; set; }
 
         /// <summary>
         /// 来源handle
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceHandle")]
+        [Newtonsoft.Json.JsonProperty("SourceHandle")]
         public string SourceHandle{ get; set; }
 
         /// <summary>
         /// 目标节点ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetNodeId")]
+        [Newtonsoft.Json.JsonProperty("TargetNodeId")]
         public string TargetNodeId{ get; set; }
 
         /// <summary>
         /// 目标handle
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetHandle")]
+        [Newtonsoft.Json.JsonProperty("TargetHandle")]
         public string TargetHandle{ get; set; }
 
         /// <summary>
         /// 关系列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EdgeRelationList")]
+        [Newtonsoft.Json.JsonProperty("EdgeRelationList")]
         public EdgeRelationVO[] EdgeRelationList{ get; set; }
 
         /// <summary>
         /// 连接类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EdgeType")]
+        [Newtonsoft.Json.JsonProperty("EdgeType")]
         public string EdgeType{ get; set; }
 
         /// <summary>
         /// join别名（YAML模型中joins[].name物化到edge的值；本体关系join_ref.name按此引用。非YAML创建或未命名时为空串）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JoinName")]
+        [Newtonsoft.Json.JsonProperty("JoinName")]
         public string JoinName{ get; set; }
 
         /// <summary>
         /// join描述（YAML模型中joins[].description物化到edge的值，可为空串）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JoinDescription")]
+        [Newtonsoft.Json.JsonProperty("JoinDescription")]
         public string JoinDescription{ get; set; }
 
 

@@ -17,56 +17,54 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SystemCompliancePack : AbstractModel
+    public class SystemCompliancePack : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>合规包ID</p>
         /// </summary>
-        [JsonProperty("CompliancePackId")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackId")]
         public string CompliancePackId{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("CompliancePackName")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackName")]
         public string CompliancePackName{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>合规包风险等级1：高风险。<br>2：中风险。<br>3：低风险。</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public ulong? RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>合规包规则信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigRules")]
+        [Newtonsoft.Json.JsonProperty("ConfigRules")]
         public CompliancePackRuleForManage[] ConfigRules{ get; set; }
 
         /// <summary>
         /// <p>合规包英文字段</p>
         /// </summary>
-        [JsonProperty("CompliancePackNameEn")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackNameEn")]
         public string CompliancePackNameEn{ get; set; }
 
         /// <summary>
         /// <p>描述英文字段</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DescriptionEn")]
+        [Newtonsoft.Json.JsonProperty("DescriptionEn")]
         public string DescriptionEn{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrackSelector : AbstractModel
+    public class TrackSelector : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频轨道序号，从1开始.
         /// </summary>
-        [JsonProperty("VideoIndex")]
+        [Newtonsoft.Json.JsonProperty("VideoIndex")]
         public long?[] VideoIndex{ get; set; }
 
         /// <summary>
         /// 音频轨道序号，从1开始.
         /// </summary>
-        [JsonProperty("AudioIndex")]
+        [Newtonsoft.Json.JsonProperty("AudioIndex")]
         public long?[] AudioIndex{ get; set; }
 
 

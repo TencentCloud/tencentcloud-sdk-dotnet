@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmAgentInfo : AbstractModel
+    public class ApmAgentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent 下载地址
         /// </summary>
-        [JsonProperty("AgentDownloadURL")]
+        [Newtonsoft.Json.JsonProperty("AgentDownloadURL")]
         public string AgentDownloadURL{ get; set; }
 
         /// <summary>
         /// Collector 上报地址
         /// </summary>
-        [JsonProperty("CollectorURL")]
+        [Newtonsoft.Json.JsonProperty("CollectorURL")]
         public string CollectorURL{ get; set; }
 
         /// <summary>
         /// Token 信息
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// 外网上报地址
         /// </summary>
-        [JsonProperty("PublicCollectorURL")]
+        [Newtonsoft.Json.JsonProperty("PublicCollectorURL")]
         public string PublicCollectorURL{ get; set; }
 
         /// <summary>
         /// 自研 VPC 上报地址
         /// </summary>
-        [JsonProperty("InnerCollectorURL")]
+        [Newtonsoft.Json.JsonProperty("InnerCollectorURL")]
         public string InnerCollectorURL{ get; set; }
 
         /// <summary>
         /// 内网上报地址( Private Link 上报地址)
         /// </summary>
-        [JsonProperty("PrivateLinkCollectorURL")]
+        [Newtonsoft.Json.JsonProperty("PrivateLinkCollectorURL")]
         public string PrivateLinkCollectorURL{ get; set; }
 
 

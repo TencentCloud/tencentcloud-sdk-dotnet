@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetProductsForbiddenStatusRequest : AbstractModel
+    public class SetProductsForbiddenStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要设置禁用状态的产品列表
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string[] ProductId{ get; set; }
 
         /// <summary>
         /// 0启用，1禁用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

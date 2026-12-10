@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Device : AbstractModel
+    public class Device : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>设备ID</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>App版本信息</p>
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// <p>品牌</p>
         /// </summary>
-        [JsonProperty("Brand")]
+        [Newtonsoft.Json.JsonProperty("Brand")]
         public string Brand{ get; set; }
 
         /// <summary>
         /// <p>客户端IP</p>
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// <p>机型</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>网络类型</p>
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// <p>应用包名</p>
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// <p>平台</p><p>枚举值：</p><ul><li>2： Android</li><li>3： IOS</li><li>4： H5</li><li>5： 微信小程序</li></ul>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>系统版本</p>
         /// </summary>
-        [JsonProperty("SystemVersion")]
+        [Newtonsoft.Json.JsonProperty("SystemVersion")]
         public string SystemVersion{ get; set; }
 
         /// <summary>
         /// <p>SDK版本</p>
         /// </summary>
-        [JsonProperty("SdkBuildVersion")]
+        [Newtonsoft.Json.JsonProperty("SdkBuildVersion")]
         public string SdkBuildVersion{ get; set; }
 
         /// <summary>
         /// <p>验签token，验签功能启用请联系我们。</p>
         /// </summary>
-        [JsonProperty("SignToken")]
+        [Newtonsoft.Json.JsonProperty("SignToken")]
         public string SignToken{ get; set; }
 
         /// <summary>
         /// <p>token生成时间戳，毫秒级。</p>
         /// </summary>
-        [JsonProperty("TokenTime")]
+        [Newtonsoft.Json.JsonProperty("TokenTime")]
         public string TokenTime{ get; set; }
 
         /// <summary>
         /// <p>隐私浏览器类型，当检测到隐私浏览器时返回，仅H5。</p>
         /// </summary>
-        [JsonProperty("PrivacyBrowser")]
+        [Newtonsoft.Json.JsonProperty("PrivacyBrowser")]
         public string PrivacyBrowser{ get; set; }
 
 

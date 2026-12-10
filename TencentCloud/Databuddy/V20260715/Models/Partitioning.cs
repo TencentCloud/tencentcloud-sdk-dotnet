@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Partitioning : AbstractModel
+    public class Partitioning : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转换策略
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public string Strategy{ get; set; }
 
         /// <summary>
         /// 分桶策略参数
         /// </summary>
-        [JsonProperty("NumBuckets")]
+        [Newtonsoft.Json.JsonProperty("NumBuckets")]
         public long? NumBuckets{ get; set; }
 
         /// <summary>
         /// 字段名称
         /// </summary>
-        [JsonProperty("FieldNames")]
+        [Newtonsoft.Json.JsonProperty("FieldNames")]
         public string[] FieldNames{ get; set; }
 
         /// <summary>
         /// 策略参数
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 字段名称
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string[] FieldName{ get; set; }
 
         /// <summary>
         /// 按年分区策略
         /// </summary>
-        [JsonProperty("YearPartitioning")]
+        [Newtonsoft.Json.JsonProperty("YearPartitioning")]
         public SingleFieldPartitioning YearPartitioning{ get; set; }
 
         /// <summary>
         /// 按月分区策略
         /// </summary>
-        [JsonProperty("MonthPartitioning")]
+        [Newtonsoft.Json.JsonProperty("MonthPartitioning")]
         public SingleFieldPartitioning MonthPartitioning{ get; set; }
 
         /// <summary>
         /// 按天分区策略
         /// </summary>
-        [JsonProperty("DayPartitioning")]
+        [Newtonsoft.Json.JsonProperty("DayPartitioning")]
         public SingleFieldPartitioning DayPartitioning{ get; set; }
 
         /// <summary>
         /// 按小时分区策略
         /// </summary>
-        [JsonProperty("HourPartitioning")]
+        [Newtonsoft.Json.JsonProperty("HourPartitioning")]
         public SingleFieldPartitioning HourPartitioning{ get; set; }
 
         /// <summary>
         /// 按字段分区策略
         /// </summary>
-        [JsonProperty("IdentityPartitioning")]
+        [Newtonsoft.Json.JsonProperty("IdentityPartitioning")]
         public SingleFieldPartitioning IdentityPartitioning{ get; set; }
 
         /// <summary>
         /// 列表分区策略
         /// </summary>
-        [JsonProperty("ListPartitioning")]
+        [Newtonsoft.Json.JsonProperty("ListPartitioning")]
         public ListPartitioning ListPartitioning{ get; set; }
 
         /// <summary>
         /// 范围分区策略
         /// </summary>
-        [JsonProperty("RangePartitioning")]
+        [Newtonsoft.Json.JsonProperty("RangePartitioning")]
         public RangePartitioning RangePartitioning{ get; set; }
 
         /// <summary>
         /// 分桶分区策略
         /// </summary>
-        [JsonProperty("BucketPartitioning")]
+        [Newtonsoft.Json.JsonProperty("BucketPartitioning")]
         public BucketPartitioning BucketPartitioning{ get; set; }
 
         /// <summary>
         /// 截断分区策略
         /// </summary>
-        [JsonProperty("TruncatePartitioning")]
+        [Newtonsoft.Json.JsonProperty("TruncatePartitioning")]
         public TruncatePartitioning TruncatePartitioning{ get; set; }
 
 

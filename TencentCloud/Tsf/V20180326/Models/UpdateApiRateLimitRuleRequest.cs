@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateApiRateLimitRuleRequest : AbstractModel
+    public class UpdateApiRateLimitRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 限流规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 开启/禁用，enabled/disabled
         /// </summary>
-        [JsonProperty("UsableStatus")]
+        [Newtonsoft.Json.JsonProperty("UsableStatus")]
         public string UsableStatus{ get; set; }
 
         /// <summary>
         /// qps值，开启限流规则时，必填
         /// </summary>
-        [JsonProperty("MaxQps")]
+        [Newtonsoft.Json.JsonProperty("MaxQps")]
         public long? MaxQps{ get; set; }
 
 

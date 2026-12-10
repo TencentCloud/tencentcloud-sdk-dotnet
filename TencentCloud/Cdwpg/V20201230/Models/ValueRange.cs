@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ValueRange : AbstractModel
+    public class ValueRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数类型，可以为 enum，string，section; 其中enum表示枚举，类似： utf8,latin1,gbk; string表示返回的参数值是字符串; section表示返回的参数值是一个取值范围，类似：[4-8]
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// type 取section的时候，返回的参数值
         /// </summary>
-        [JsonProperty("Range")]
+        [Newtonsoft.Json.JsonProperty("Range")]
         public Range Range{ get; set; }
 
         /// <summary>
         /// type 取enum的时候，返回参数值
         /// </summary>
-        [JsonProperty("Enum")]
+        [Newtonsoft.Json.JsonProperty("Enum")]
         public string[] Enum{ get; set; }
 
         /// <summary>
         /// type 取string的时候，返回的参数值
         /// </summary>
-        [JsonProperty("String")]
+        [Newtonsoft.Json.JsonProperty("String")]
         public string String{ get; set; }
 
 

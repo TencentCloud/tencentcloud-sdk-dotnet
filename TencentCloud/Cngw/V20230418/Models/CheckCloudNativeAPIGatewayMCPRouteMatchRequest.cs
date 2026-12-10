@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckCloudNativeAPIGatewayMCPRouteMatchRequest : AbstractModel
+    public class CheckCloudNativeAPIGatewayMCPRouteMatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关 ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>MCP Server ID</p>
         /// </summary>
-        [JsonProperty("ServerId")]
+        [Newtonsoft.Json.JsonProperty("ServerId")]
         public string ServerId{ get; set; }
 
         /// <summary>
         /// <p>Modify时用于排除自身的Route ID</p>
         /// </summary>
-        [JsonProperty("ExcludeRouteId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeRouteId")]
         public string ExcludeRouteId{ get; set; }
 
         /// <summary>
         /// <p>Head匹配规则</p>
         /// </summary>
-        [JsonProperty("HeaderMatch")]
+        [Newtonsoft.Json.JsonProperty("HeaderMatch")]
         public AIGWHeaderRule[] HeaderMatch{ get; set; }
 
         /// <summary>
         /// <p>http method</p>
         /// </summary>
-        [JsonProperty("Methods")]
+        [Newtonsoft.Json.JsonProperty("Methods")]
         public string[] Methods{ get; set; }
 
         /// <summary>
         /// <p>路径</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>path的匹配方式</p><p>枚举值：</p><ul><li>Exact： 精确</li><li>Prefix： 前缀</li><li>Regex： 正则</li></ul>
         /// </summary>
-        [JsonProperty("PathMatchType")]
+        [Newtonsoft.Json.JsonProperty("PathMatchType")]
         public string PathMatchType{ get; set; }
 
 

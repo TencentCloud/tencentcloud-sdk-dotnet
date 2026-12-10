@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIAnalysisDataScope : AbstractModel
+    public class AIAnalysisDataScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警AI诊断时查询的数据范围（查询哪些日志主题）</p>
         /// </summary>
-        [JsonProperty("DataScopeEntry")]
+        [Newtonsoft.Json.JsonProperty("DataScopeEntry")]
         public AIAnalysisDataScopeEntry[] DataScopeEntry{ get; set; }
 
         /// <summary>
         /// <p>告警AI诊断的数据范围类型</p><p>枚举值：</p><ul><li>CLSLogTopic： 日志主题</li></ul><p>默认值：CLSLogTopic</p>
         /// </summary>
-        [JsonProperty("DataScopeType")]
+        [Newtonsoft.Json.JsonProperty("DataScopeType")]
         public string DataScopeType{ get; set; }
 
 

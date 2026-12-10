@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportVulDefencePluginEventRequest : AbstractModel
+    public class ExportVulDefencePluginEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Keywords: ip或者主机名模糊匹配，Quuid，Exception、Status精确匹配
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 导出字段，默认全导出
         /// </summary>
-        [JsonProperty("Where")]
+        [Newtonsoft.Json.JsonProperty("Where")]
         public string[] Where{ get; set; }
 
 

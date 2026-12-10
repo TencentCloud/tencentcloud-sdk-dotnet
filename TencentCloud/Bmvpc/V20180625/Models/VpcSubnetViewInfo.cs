@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcSubnetViewInfo : AbstractModel
+    public class VpcSubnetViewInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 子网名称
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// 子网CIDR
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 子网下设备个数
         /// </summary>
-        [JsonProperty("CpmNum")]
+        [Newtonsoft.Json.JsonProperty("CpmNum")]
         public ulong? CpmNum{ get; set; }
 
         /// <summary>
         /// 内网负载均衡个数
         /// </summary>
-        [JsonProperty("LbNum")]
+        [Newtonsoft.Json.JsonProperty("LbNum")]
         public ulong? LbNum{ get; set; }
 
         /// <summary>
         /// 子网所在可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

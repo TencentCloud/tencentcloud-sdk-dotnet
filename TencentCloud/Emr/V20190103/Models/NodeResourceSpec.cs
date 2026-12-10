@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeResourceSpec : AbstractModel
+    public class NodeResourceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规格类型，如S2.MEDIUM8</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>系统盘，系统盘个数不超过1块</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public DiskSpecInfo[] SystemDisk{ get; set; }
 
         /// <summary>
         /// <p>需要绑定的标签列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>云数据盘，云数据盘总个数不超过15块</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataDisk")]
+        [Newtonsoft.Json.JsonProperty("DataDisk")]
         public DiskSpecInfo[] DataDisk{ get; set; }
 
         /// <summary>
         /// <p>本地数据盘</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalDataDisk")]
+        [Newtonsoft.Json.JsonProperty("LocalDataDisk")]
         public DiskSpecInfo[] LocalDataDisk{ get; set; }
 
         /// <summary>
         /// <p>节点配置信息，目前仅提供给terraform平台校验参数使用</p>
         /// </summary>
-        [JsonProperty("SoftwareConfig")]
+        [Newtonsoft.Json.JsonProperty("SoftwareConfig")]
         public ServiceDeploy[] SoftwareConfig{ get; set; }
 
         /// <summary>
         /// <p>自定义主机名</p>
         /// </summary>
-        [JsonProperty("CustomNodeName")]
+        [Newtonsoft.Json.JsonProperty("CustomNodeName")]
         public string CustomNodeName{ get; set; }
 
 

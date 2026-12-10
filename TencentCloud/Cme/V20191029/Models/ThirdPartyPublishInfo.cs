@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThirdPartyPublishInfo : AbstractModel
+    public class ThirdPartyPublishInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发布通道  ID。
         /// </summary>
-        [JsonProperty("ChannelMaterialId")]
+        [Newtonsoft.Json.JsonProperty("ChannelMaterialId")]
         public string ChannelMaterialId{ get; set; }
 
         /// <summary>
         /// 企鹅号发布信息，如果使用的发布通道为企鹅号时必填。
         /// </summary>
-        [JsonProperty("PenguinMediaPlatformPublishInfo")]
+        [Newtonsoft.Json.JsonProperty("PenguinMediaPlatformPublishInfo")]
         public PenguinMediaPlatformPublishInfo PenguinMediaPlatformPublishInfo{ get; set; }
 
         /// <summary>
         /// 新浪微博发布信息，如果使用的发布通道为新浪微博时必填。
         /// </summary>
-        [JsonProperty("WeiboPublishInfo")]
+        [Newtonsoft.Json.JsonProperty("WeiboPublishInfo")]
         public WeiboPublishInfo WeiboPublishInfo{ get; set; }
 
         /// <summary>
         /// 快手发布信息，如果使用的发布通道为快手时必填。
         /// </summary>
-        [JsonProperty("KuaishouPublishInfo")]
+        [Newtonsoft.Json.JsonProperty("KuaishouPublishInfo")]
         public KuaishouPublishInfo KuaishouPublishInfo{ get; set; }
 
         /// <summary>
         /// 腾讯云对象存储发布信息， 如果使用的发布通道为腾讯云对象存储时必填。
         /// </summary>
-        [JsonProperty("CosPublishInfo")]
+        [Newtonsoft.Json.JsonProperty("CosPublishInfo")]
         public CosPublishInputInfo CosPublishInfo{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunRerankRequest : AbstractModel
+    public class RunRerankRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>选择模型。<br>0：Rerank-2b<br>1：Rerank-0.6b</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>查询内容。用于匹配的query，即用户检索意图。</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>文档内容列表。</p>
         /// </summary>
-        [JsonProperty("Docs")]
+        [Newtonsoft.Json.JsonProperty("Docs")]
         public string[] Docs{ get; set; }
 
 

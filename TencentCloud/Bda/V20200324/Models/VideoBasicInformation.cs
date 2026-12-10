@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bda.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoBasicInformation : AbstractModel
+    public class VideoBasicInformation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频宽度
         /// </summary>
-        [JsonProperty("FrameWidth")]
+        [Newtonsoft.Json.JsonProperty("FrameWidth")]
         public long? FrameWidth{ get; set; }
 
         /// <summary>
         /// 视频高度
         /// </summary>
-        [JsonProperty("FrameHeight")]
+        [Newtonsoft.Json.JsonProperty("FrameHeight")]
         public long? FrameHeight{ get; set; }
 
         /// <summary>
         /// 视频帧速率(FPS)
         /// </summary>
-        [JsonProperty("FramesPerSecond")]
+        [Newtonsoft.Json.JsonProperty("FramesPerSecond")]
         public long? FramesPerSecond{ get; set; }
 
         /// <summary>
         /// 视频时长
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// 视频帧数
         /// </summary>
-        [JsonProperty("TotalFrames")]
+        [Newtonsoft.Json.JsonProperty("TotalFrames")]
         public long? TotalFrames{ get; set; }
 
 

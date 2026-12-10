@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteModuleRequest : AbstractModel
+    public class DeleteModuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模块ID。如：em-qn46snq8
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
 

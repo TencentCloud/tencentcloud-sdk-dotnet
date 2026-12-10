@@ -17,174 +17,172 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PerformanceEvaluation : AbstractModel
+    public class PerformanceEvaluation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>模型配置</p>
         /// </summary>
-        [JsonProperty("Models")]
+        [Newtonsoft.Json.JsonProperty("Models")]
         public EvalModel[] Models{ get; set; }
 
         /// <summary>
         /// <p>任务描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>压测配置</p>
         /// </summary>
-        [JsonProperty("PerformanceEvaluationConfigList")]
+        [Newtonsoft.Json.JsonProperty("PerformanceEvaluationConfigList")]
         public PerformanceEvaluationConfig[] PerformanceEvaluationConfigList{ get; set; }
 
         /// <summary>
         /// <p>任务资源</p>
         /// </summary>
-        [JsonProperty("JobResource")]
+        [Newtonsoft.Json.JsonProperty("JobResource")]
         public EvaluationResource JobResource{ get; set; }
 
         /// <summary>
         /// <p>评测配置模版ID</p>
         /// </summary>
-        [JsonProperty("EvaluationTemplateId")]
+        [Newtonsoft.Json.JsonProperty("EvaluationTemplateId")]
         public string EvaluationTemplateId{ get; set; }
 
         /// <summary>
         /// <p>评测状态</p><p>枚举值：</p><ul><li>FAILED： 评测失败</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>运行时长</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("DurationInSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationInSeconds")]
         public long? DurationInSeconds{ get; set; }
 
         /// <summary>
         /// <p>失败原因</p>
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
         /// <summary>
         /// <p>失败错误码</p>
         /// </summary>
-        [JsonProperty("FailureCode")]
+        [Newtonsoft.Json.JsonProperty("FailureCode")]
         public string FailureCode{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p><p>参数格式：2026-04-23 12:23:10</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p><p>参数格式：2026-04-23 12:23:10</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>评测事件详情</p>
         /// </summary>
-        [JsonProperty("Events")]
+        [Newtonsoft.Json.JsonProperty("Events")]
         public ObjevalEvent[] Events{ get; set; }
 
         /// <summary>
         /// <p>日志查询参数</p>
         /// </summary>
-        [JsonProperty("LogParams")]
+        [Newtonsoft.Json.JsonProperty("LogParams")]
         public LogParam[] LogParams{ get; set; }
 
         /// <summary>
         /// <p>用户uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>用户subuin</p>
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// <p>用户subuin名称</p>
         /// </summary>
-        [JsonProperty("SubUinName")]
+        [Newtonsoft.Json.JsonProperty("SubUinName")]
         public string SubUinName{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>评测模式</p><p>枚举值：</p><ul><li>EVALUATION_TEMPLATE：  从评测模板创建</li></ul>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>计费详情</p>
         /// </summary>
-        [JsonProperty("BillingInfo")]
+        [Newtonsoft.Json.JsonProperty("BillingInfo")]
         public string BillingInfo{ get; set; }
 
         /// <summary>
         /// <p>计费状态</p>
         /// </summary>
-        [JsonProperty("BusinessStatus")]
+        [Newtonsoft.Json.JsonProperty("BusinessStatus")]
         public string BusinessStatus{ get; set; }
 
         /// <summary>
         /// 逻辑任务 ID；CAM / 标签资源 ID，规则与 TaskId 一致
         /// </summary>
-        [JsonProperty("MainTaskId")]
+        [Newtonsoft.Json.JsonProperty("MainTaskId")]
         public string MainTaskId{ get; set; }
 
         /// <summary>
         /// 逻辑任务内的执行序号，从 1 开始
         /// </summary>
-        [JsonProperty("ExecutionSeq")]
+        [Newtonsoft.Json.JsonProperty("ExecutionSeq")]
         public long? ExecutionSeq{ get; set; }
 
         /// <summary>
         /// 本次 execution 进入终态的时间，RFC3339；未终态时为空
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 是否为该逻辑任务下最新 execution（冗余展示字段）
         /// </summary>
-        [JsonProperty("IsLatest")]
+        [Newtonsoft.Json.JsonProperty("IsLatest")]
         public bool? IsLatest{ get; set; }
 
         /// <summary>
         /// 同逻辑任务下全部 execution 摘要；详情接口返回，列表仅当请求 DetailLevel 为 RECORD_BRIEF 时返回，按 ExecutionSeq 降序（最新在前）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionRecords")]
+        [Newtonsoft.Json.JsonProperty("ExecutionRecords")]
         public ExecutionRecord[] ExecutionRecords{ get; set; }
 
 

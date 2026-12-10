@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnswerStat : AbstractModel
+    public class AnswerStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 选项（按照位表示是否选择，如0x1表示选择A，0x11表示选择AB）
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public long? Answer{ get; set; }
 
         /// <summary>
         /// 答题人数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SensitiveDetail : AbstractModel
+    public class SensitiveDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段分类
         /// </summary>
-        [JsonProperty("CategoryRule")]
+        [Newtonsoft.Json.JsonProperty("CategoryRule")]
         public string CategoryRule{ get; set; }
 
         /// <summary>
         /// 字段分级
         /// </summary>
-        [JsonProperty("LevelRisk")]
+        [Newtonsoft.Json.JsonProperty("LevelRisk")]
         public string LevelRisk{ get; set; }
 
         /// <summary>
         /// 1:敏感信息字段
         /// 0:非敏感字段
         /// </summary>
-        [JsonProperty("IsSensitive")]
+        [Newtonsoft.Json.JsonProperty("IsSensitive")]
         public ulong? IsSensitive{ get; set; }
 
 

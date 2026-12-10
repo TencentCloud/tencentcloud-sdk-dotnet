@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudNativeAPIGatewaySecretKeyStatusRequest : AbstractModel
+    public class ModifyCloudNativeAPIGatewaySecretKeyStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例 ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
-
-        /// <summary>
-        /// <p>密钥状态。</p><p>枚举值：</p><ul><li>Enable：启用</li><li>Disable：禁用</li></ul>
-        /// </summary>
-        [JsonProperty("Status")]
-        public string Status{ get; set; }
 
         /// <summary>
         /// <p>密钥 ID（以 secret- 开头）。</p>
         /// </summary>
-        [JsonProperty("SecretKeyId")]
+        [Newtonsoft.Json.JsonProperty("SecretKeyId")]
         public string SecretKeyId{ get; set; }
+
+        /// <summary>
+        /// <p>密钥状态。</p><p>枚举值：</p><ul><li>Enable：启用</li><li>Disable：禁用</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Status")]
+        public string Status{ get; set; }
 
 
         /// <summary>
@@ -49,8 +47,8 @@ namespace TencentCloud.Tse.V20201207.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "GatewayId", this.GatewayId);
-            this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "SecretKeyId", this.SecretKeyId);
+            this.SetParamSimple(map, prefix + "Status", this.Status);
         }
     }
 }

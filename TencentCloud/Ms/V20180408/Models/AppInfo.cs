@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppInfo : AbstractModel
+    public class AppInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// app的url，必须保证不用权限校验就可以下载
         /// </summary>
-        [JsonProperty("AppUrl")]
+        [Newtonsoft.Json.JsonProperty("AppUrl")]
         public string AppUrl{ get; set; }
 
         /// <summary>
         /// app的md5，需要正确传递
         /// </summary>
-        [JsonProperty("AppMd5")]
+        [Newtonsoft.Json.JsonProperty("AppMd5")]
         public string AppMd5{ get; set; }
 
         /// <summary>
         /// app的大小
         /// </summary>
-        [JsonProperty("AppSize")]
+        [Newtonsoft.Json.JsonProperty("AppSize")]
         public ulong? AppSize{ get; set; }
 
         /// <summary>
         /// app的文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// app的包名，需要正确的传递此字段
         /// </summary>
-        [JsonProperty("AppPkgName")]
+        [Newtonsoft.Json.JsonProperty("AppPkgName")]
         public string AppPkgName{ get; set; }
 
         /// <summary>
         /// app的版本号
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// app的图标url
         /// </summary>
-        [JsonProperty("AppIconUrl")]
+        [Newtonsoft.Json.JsonProperty("AppIconUrl")]
         public string AppIconUrl{ get; set; }
 
         /// <summary>
         /// app的名称
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
 

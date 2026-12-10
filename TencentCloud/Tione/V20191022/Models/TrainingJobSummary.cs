@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tione.V20191022.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrainingJobSummary : AbstractModel
+    public class TrainingJobSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 最近修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedTime")]
         public string LastModifiedTime{ get; set; }
 
         /// <summary>
         /// 训练任务名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainingJobName")]
+        [Newtonsoft.Json.JsonProperty("TrainingJobName")]
         public string TrainingJobName{ get; set; }
 
         /// <summary>
@@ -54,28 +52,28 @@ namespace TencentCloud.Tione.V20191022.Models
         /// Stopped：已停止
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainingJobStatus")]
+        [Newtonsoft.Json.JsonProperty("TrainingJobStatus")]
         public string TrainingJobStatus{ get; set; }
 
         /// <summary>
         /// 完成时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainingEndTime")]
+        [Newtonsoft.Json.JsonProperty("TrainingEndTime")]
         public string TrainingEndTime{ get; set; }
 
         /// <summary>
         /// 算了实例Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 资源配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public ResourceConfig ResourceConfig{ get; set; }
 
 

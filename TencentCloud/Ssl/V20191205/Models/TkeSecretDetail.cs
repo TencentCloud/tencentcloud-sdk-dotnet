@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TkeSecretDetail : AbstractModel
+    public class TkeSecretDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// secret名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 证书ID
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// ingress列表
         /// </summary>
-        [JsonProperty("IngressList")]
+        [Newtonsoft.Json.JsonProperty("IngressList")]
         public TkeIngressDetail[] IngressList{ get; set; }
 
         /// <summary>
         /// 和新证书不匹配的域名列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NoMatchDomains")]
+        [Newtonsoft.Json.JsonProperty("NoMatchDomains")]
         public string[] NoMatchDomains{ get; set; }
 
 

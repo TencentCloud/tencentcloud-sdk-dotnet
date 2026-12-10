@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationDataStatistics : AbstractModel
+    public class ApplicationDataStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public ulong? BizId{ get; set; }
 
         /// <summary>
         /// Dau统计项数目
         /// </summary>
-        [JsonProperty("DauDataNum")]
+        [Newtonsoft.Json.JsonProperty("DauDataNum")]
         public ulong? DauDataNum{ get; set; }
 
         /// <summary>
         /// 大陆地区Dau统计数据，单位人
         /// </summary>
-        [JsonProperty("DauDataMainland")]
+        [Newtonsoft.Json.JsonProperty("DauDataMainland")]
         public StatisticsItem[] DauDataMainland{ get; set; }
 
         /// <summary>
         /// 海外地区Dau统计数据，单位人
         /// </summary>
-        [JsonProperty("DauDataOversea")]
+        [Newtonsoft.Json.JsonProperty("DauDataOversea")]
         public StatisticsItem[] DauDataOversea{ get; set; }
 
         /// <summary>
         /// 大陆和海外地区Dau统计数据汇总，单位人
         /// </summary>
-        [JsonProperty("DauDataSum")]
+        [Newtonsoft.Json.JsonProperty("DauDataSum")]
         public StatisticsItem[] DauDataSum{ get; set; }
 
         /// <summary>
         /// 实时语音时长统计项数目
         /// </summary>
-        [JsonProperty("DurationDataNum")]
+        [Newtonsoft.Json.JsonProperty("DurationDataNum")]
         public ulong? DurationDataNum{ get; set; }
 
         /// <summary>
         /// 大陆地区实时语音时长统计数据，单位分钟
         /// </summary>
-        [JsonProperty("DurationDataMainland")]
+        [Newtonsoft.Json.JsonProperty("DurationDataMainland")]
         public StatisticsItem[] DurationDataMainland{ get; set; }
 
         /// <summary>
         /// 海外地区实时语音时长统计数据，单位分钟
         /// </summary>
-        [JsonProperty("DurationDataOversea")]
+        [Newtonsoft.Json.JsonProperty("DurationDataOversea")]
         public StatisticsItem[] DurationDataOversea{ get; set; }
 
         /// <summary>
         /// 大陆和海外地区实时语音时长统计数据汇总，单位分钟
         /// </summary>
-        [JsonProperty("DurationDataSum")]
+        [Newtonsoft.Json.JsonProperty("DurationDataSum")]
         public StatisticsItem[] DurationDataSum{ get; set; }
 
         /// <summary>
         /// Pcu统计项数目
         /// </summary>
-        [JsonProperty("PcuDataNum")]
+        [Newtonsoft.Json.JsonProperty("PcuDataNum")]
         public ulong? PcuDataNum{ get; set; }
 
         /// <summary>
         /// 大陆地区Pcu统计数据，单位人
         /// </summary>
-        [JsonProperty("PcuDataMainland")]
+        [Newtonsoft.Json.JsonProperty("PcuDataMainland")]
         public StatisticsItem[] PcuDataMainland{ get; set; }
 
         /// <summary>
         /// 海外地区Pcu统计数据，单位人
         /// </summary>
-        [JsonProperty("PcuDataOversea")]
+        [Newtonsoft.Json.JsonProperty("PcuDataOversea")]
         public StatisticsItem[] PcuDataOversea{ get; set; }
 
         /// <summary>
         /// 大陆和海外地区Pcu统计数据汇总，单位人
         /// </summary>
-        [JsonProperty("PcuDataSum")]
+        [Newtonsoft.Json.JsonProperty("PcuDataSum")]
         public StatisticsItem[] PcuDataSum{ get; set; }
 
         /// <summary>
         /// 小游戏时长统计项数目
         /// </summary>
-        [JsonProperty("MiniGameDataNum")]
+        [Newtonsoft.Json.JsonProperty("MiniGameDataNum")]
         public ulong? MiniGameDataNum{ get; set; }
 
         /// <summary>
         /// 大陆地区小游戏时长统计数据，单位分钟
         /// </summary>
-        [JsonProperty("MiniGameDataMainland")]
+        [Newtonsoft.Json.JsonProperty("MiniGameDataMainland")]
         public StatisticsItem[] MiniGameDataMainland{ get; set; }
 
         /// <summary>
         /// 海外地区小游戏时长统计数据，单位分钟
         /// </summary>
-        [JsonProperty("MiniGameDataOversea")]
+        [Newtonsoft.Json.JsonProperty("MiniGameDataOversea")]
         public StatisticsItem[] MiniGameDataOversea{ get; set; }
 
         /// <summary>
         /// 大陆和海外地区小游戏时长统计数据汇总，单位分钟
         /// </summary>
-        [JsonProperty("MiniGameDataSum")]
+        [Newtonsoft.Json.JsonProperty("MiniGameDataSum")]
         public StatisticsItem[] MiniGameDataSum{ get; set; }
 
 

@@ -17,168 +17,166 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyZoneSettingRequest : AbstractModel
+    public class ModifyZoneSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待变更的站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 缓存过期时间配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("CacheConfig")]
+        [Newtonsoft.Json.JsonProperty("CacheConfig")]
         public CacheConfig CacheConfig{ get; set; }
 
         /// <summary>
         /// 节点缓存键配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("CacheKey")]
+        [Newtonsoft.Json.JsonProperty("CacheKey")]
         public CacheKey CacheKey{ get; set; }
 
         /// <summary>
         /// 浏览器缓存配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public MaxAge MaxAge{ get; set; }
 
         /// <summary>
         /// 离线缓存配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("OfflineCache")]
+        [Newtonsoft.Json.JsonProperty("OfflineCache")]
         public OfflineCache OfflineCache{ get; set; }
 
         /// <summary>
         /// Quic 访问配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("Quic")]
+        [Newtonsoft.Json.JsonProperty("Quic")]
         public Quic Quic{ get; set; }
 
         /// <summary>
         /// Post 请求传输配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("PostMaxSize")]
+        [Newtonsoft.Json.JsonProperty("PostMaxSize")]
         public PostMaxSize PostMaxSize{ get; set; }
 
         /// <summary>
         /// 智能压缩配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public Compression Compression{ get; set; }
 
         /// <summary>
         /// Http2 回源配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("UpstreamHttp2")]
+        [Newtonsoft.Json.JsonProperty("UpstreamHttp2")]
         public UpstreamHttp2 UpstreamHttp2{ get; set; }
 
         /// <summary>
         /// 访问协议强制 Https 跳转配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("ForceRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForceRedirect")]
         public ForceRedirect ForceRedirect{ get; set; }
 
         /// <summary>
         /// Https 加速配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("Https")]
+        [Newtonsoft.Json.JsonProperty("Https")]
         public Https Https{ get; set; }
 
         /// <summary>
         /// 源站配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public Origin Origin{ get; set; }
 
         /// <summary>
         /// 智能加速配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("SmartRouting")]
+        [Newtonsoft.Json.JsonProperty("SmartRouting")]
         public SmartRouting SmartRouting{ get; set; }
 
         /// <summary>
         /// WebSocket 配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("WebSocket")]
+        [Newtonsoft.Json.JsonProperty("WebSocket")]
         public WebSocket WebSocket{ get; set; }
 
         /// <summary>
         /// 客户端 IP 回源请求头配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("ClientIpHeader")]
+        [Newtonsoft.Json.JsonProperty("ClientIpHeader")]
         public ClientIpHeader ClientIpHeader{ get; set; }
 
         /// <summary>
         /// 缓存预刷新配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("CachePrefresh")]
+        [Newtonsoft.Json.JsonProperty("CachePrefresh")]
         public CachePrefresh CachePrefresh{ get; set; }
 
         /// <summary>
         /// Ipv6 访问配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public Ipv6 Ipv6{ get; set; }
 
         /// <summary>
         /// 回源时是否携带客户端 IP 所属地域信息的配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("ClientIpCountry")]
+        [Newtonsoft.Json.JsonProperty("ClientIpCountry")]
         public ClientIpCountry ClientIpCountry{ get; set; }
 
         /// <summary>
         /// Grpc 协议支持配置。
         /// 不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("Grpc")]
+        [Newtonsoft.Json.JsonProperty("Grpc")]
         public Grpc Grpc{ get; set; }
 
         /// <summary>
         /// 网络错误日志记录配置。不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("NetworkErrorLogging")]
+        [Newtonsoft.Json.JsonProperty("NetworkErrorLogging")]
         public NetworkErrorLogging NetworkErrorLogging{ get; set; }
 
         /// <summary>
         /// 图片优化配置。
         /// 不填写表示关闭。
         /// </summary>
-        [JsonProperty("ImageOptimize")]
+        [Newtonsoft.Json.JsonProperty("ImageOptimize")]
         public ImageOptimize ImageOptimize{ get; set; }
 
         /// <summary>
         /// 标准 Debug 配置。
         /// </summary>
-        [JsonProperty("StandardDebug")]
+        [Newtonsoft.Json.JsonProperty("StandardDebug")]
         public StandardDebug StandardDebug{ get; set; }
 
         /// <summary>
         /// 视频即时处理配置。不填写表示保持原有配置。
         /// </summary>
-        [JsonProperty("JITVideoProcess")]
+        [Newtonsoft.Json.JsonProperty("JITVideoProcess")]
         public JITVideoProcess JITVideoProcess{ get; set; }
 
 

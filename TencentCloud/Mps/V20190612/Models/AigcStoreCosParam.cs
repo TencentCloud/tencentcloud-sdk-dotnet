@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcStoreCosParam : AbstractModel
+    public class AigcStoreCosParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储至 cos 的 bucket 桶名称。需要cos存储时，该值必填。 示例值：bucket。
         /// </summary>
-        [JsonProperty("CosBucketName")]
+        [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
         /// 存储至 cos 的 bucket 区域。与bucket所属区域相同，上传cos时必填。 示例值：ap-guangzhou
         /// </summary>
-        [JsonProperty("CosBucketRegion")]
+        [Newtonsoft.Json.JsonProperty("CosBucketRegion")]
         public string CosBucketRegion{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 可选。
         /// 示例值：my_file
         /// </summary>
-        [JsonProperty("CosBucketPath")]
+        [Newtonsoft.Json.JsonProperty("CosBucketPath")]
         public string CosBucketPath{ get; set; }
 
 

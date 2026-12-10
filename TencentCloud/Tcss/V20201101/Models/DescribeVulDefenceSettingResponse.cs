@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulDefenceSettingResponse : AbstractModel
+    public class DescribeVulDefenceSettingResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启:0: 关闭 1:开启
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public long? IsEnabled{ get; set; }
 
         /// <summary>
         /// 漏洞防御主机范围: 0:自选主机节点，1:全部
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// 漏洞防御主机数量
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// 开启漏洞防御异常主机数量
         /// </summary>
-        [JsonProperty("ExceptionHostCount")]
+        [Newtonsoft.Json.JsonProperty("ExceptionHostCount")]
         public long? ExceptionHostCount{ get; set; }
 
         /// <summary>
         /// 自选漏洞防御主机
         /// </summary>
-        [JsonProperty("HostIDs")]
+        [Newtonsoft.Json.JsonProperty("HostIDs")]
         public string[] HostIDs{ get; set; }
 
         /// <summary>
         /// 开通容器安全的主机总数
         /// </summary>
-        [JsonProperty("HostTotalCount")]
+        [Newtonsoft.Json.JsonProperty("HostTotalCount")]
         public long? HostTotalCount{ get; set; }
 
         /// <summary>
         /// 支持防御的漏洞数
         /// </summary>
-        [JsonProperty("SupportDefenseVulCount")]
+        [Newtonsoft.Json.JsonProperty("SupportDefenseVulCount")]
         public long? SupportDefenseVulCount{ get; set; }
 
         /// <summary>
         /// 普通节点个数
         /// </summary>
-        [JsonProperty("HostNodeCount")]
+        [Newtonsoft.Json.JsonProperty("HostNodeCount")]
         public long? HostNodeCount{ get; set; }
 
         /// <summary>
         /// 超级节点范围
         /// </summary>
-        [JsonProperty("SuperScope")]
+        [Newtonsoft.Json.JsonProperty("SuperScope")]
         public long? SuperScope{ get; set; }
 
         /// <summary>
         /// 超级节点个数
         /// </summary>
-        [JsonProperty("SuperNodeCount")]
+        [Newtonsoft.Json.JsonProperty("SuperNodeCount")]
         public long? SuperNodeCount{ get; set; }
 
         /// <summary>
         /// 超级节点Id列表
         /// </summary>
-        [JsonProperty("SuperNodeIds")]
+        [Newtonsoft.Json.JsonProperty("SuperNodeIds")]
         public string[] SuperNodeIds{ get; set; }
 
         /// <summary>
         /// 开通容器安全的超级结点总数
         /// </summary>
-        [JsonProperty("NodeTotalCount")]
+        [Newtonsoft.Json.JsonProperty("NodeTotalCount")]
         public long? NodeTotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

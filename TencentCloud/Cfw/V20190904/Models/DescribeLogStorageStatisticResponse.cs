@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLogStorageStatisticResponse : AbstractModel
+    public class DescribeLogStorageStatisticResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>返回状态码 0 成功 非0不成功</p>
         /// </summary>
-        [JsonProperty("ReturnCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public long? ReturnCode{ get; set; }
 
         /// <summary>
         /// <p>返回信息  success 成功 其他 不成功</p>
         /// </summary>
-        [JsonProperty("ReturnMsg")]
+        [Newtonsoft.Json.JsonProperty("ReturnMsg")]
         public string ReturnMsg{ get; set; }
 
         /// <summary>
         /// <p>已使用存储量，单位B</p>
         /// </summary>
-        [JsonProperty("UsedSize")]
+        [Newtonsoft.Json.JsonProperty("UsedSize")]
         public long? UsedSize{ get; set; }
 
         /// <summary>
         /// <p>配额存储总量，单位B</p>
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public long? TotalSize{ get; set; }
 
         /// <summary>
         /// <p>存储天数</p>
         /// </summary>
-        [JsonProperty("StorageDay")]
+        [Newtonsoft.Json.JsonProperty("StorageDay")]
         public long? StorageDay{ get; set; }
 
         /// <summary>
         /// <p>访问控制日志存储量，单位B</p>
         /// </summary>
-        [JsonProperty("AclSize")]
+        [Newtonsoft.Json.JsonProperty("AclSize")]
         public long? AclSize{ get; set; }
 
         /// <summary>
         /// <p>入侵防御日志存储量，单位B</p>
         /// </summary>
-        [JsonProperty("IdsSize")]
+        [Newtonsoft.Json.JsonProperty("IdsSize")]
         public long? IdsSize{ get; set; }
 
         /// <summary>
         /// <p>流量日志存储量，单位B</p>
         /// </summary>
-        [JsonProperty("NetFlowSize")]
+        [Newtonsoft.Json.JsonProperty("NetFlowSize")]
         public long? NetFlowSize{ get; set; }
 
         /// <summary>
         /// <p>操作日志存储量，单位B</p>
         /// </summary>
-        [JsonProperty("OperateSize")]
+        [Newtonsoft.Json.JsonProperty("OperateSize")]
         public long? OperateSize{ get; set; }
 
         /// <summary>
         /// <p>剩余存储量，单位B</p>
         /// </summary>
-        [JsonProperty("LeftSize")]
+        [Newtonsoft.Json.JsonProperty("LeftSize")]
         public long? LeftSize{ get; set; }
 
         /// <summary>
         /// <p>计费模式，0后付费，1预付费</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// <p>每日增加日志存储量柱状图</p>
         /// </summary>
-        [JsonProperty("TimeHistogram")]
+        [Newtonsoft.Json.JsonProperty("TimeHistogram")]
         public StorageHistogram[] TimeHistogram{ get; set; }
 
         /// <summary>
         /// <p>柱形图格式数据</p>
         /// </summary>
-        [JsonProperty("TimeHistogramShow")]
+        [Newtonsoft.Json.JsonProperty("TimeHistogramShow")]
         public StorageHistogramShow TimeHistogramShow{ get; set; }
 
         /// <summary>
         /// <p>后付费模式存储状态，0正常，1欠费停止写入</p>
         /// </summary>
-        [JsonProperty("ArrearsStopWriting")]
+        [Newtonsoft.Json.JsonProperty("ArrearsStopWriting")]
         public long? ArrearsStopWriting{ get; set; }
 
         /// <summary>
         /// <p>NDR流量日志存储量，单位B</p>
         /// </summary>
-        [JsonProperty("NDRNetFlowSize")]
+        [Newtonsoft.Json.JsonProperty("NDRNetFlowSize")]
         public long? NDRNetFlowSize{ get; set; }
 
         /// <summary>
         /// <p>NDR风险日志存储量，单位B</p>
         /// </summary>
-        [JsonProperty("NDRRiskSize")]
+        [Newtonsoft.Json.JsonProperty("NDRRiskSize")]
         public long? NDRRiskSize{ get; set; }
 
         /// <summary>
         /// <p>NDR日志存储天数</p>
         /// </summary>
-        [JsonProperty("NDRStorageDay")]
+        [Newtonsoft.Json.JsonProperty("NDRStorageDay")]
         public long? NDRStorageDay{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

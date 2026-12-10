@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWafThreatenIntelligenceRequest : AbstractModel
+    public class ModifyWafThreatenIntelligenceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置WAF威胁情报封禁模块详情
         /// </summary>
-        [JsonProperty("WafThreatenIntelligenceDetails")]
+        [Newtonsoft.Json.JsonProperty("WafThreatenIntelligenceDetails")]
         public WafThreatenIntelligenceDetails WafThreatenIntelligenceDetails{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePersonnelVisitWorkOrderRequest : AbstractModel
+    public class CreatePersonnelVisitWorkOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 到访人员信息
         /// </summary>
-        [JsonProperty("PersonnelSet")]
+        [Newtonsoft.Json.JsonProperty("PersonnelSet")]
         public Personnel[] PersonnelSet{ get; set; }
 
         /// <summary>
         /// 机房 ID
         /// </summary>
-        [JsonProperty("IdcId")]
+        [Newtonsoft.Json.JsonProperty("IdcId")]
         public ulong? IdcId{ get; set; }
 
         /// <summary>
         /// 机房管理单元列表
         /// </summary>
-        [JsonProperty("IdcUnitIdSet")]
+        [Newtonsoft.Json.JsonProperty("IdcUnitIdSet")]
         public ulong?[] IdcUnitIdSet{ get; set; }
 
         /// <summary>
         /// 到访开始时间
         /// </summary>
-        [JsonProperty("EnterStartTime")]
+        [Newtonsoft.Json.JsonProperty("EnterStartTime")]
         public string EnterStartTime{ get; set; }
 
         /// <summary>
         /// 到访结束时间
         /// </summary>
-        [JsonProperty("EnterEndTime")]
+        [Newtonsoft.Json.JsonProperty("EnterEndTime")]
         public string EnterEndTime{ get; set; }
 
         /// <summary>
         /// 到访原因，映射关系：IT_OPERATION IT运维 OTHER 其他
         /// </summary>
-        [JsonProperty("VisitReason")]
+        [Newtonsoft.Json.JsonProperty("VisitReason")]
         public string[] VisitReason{ get; set; }
 
         /// <summary>
         /// 到访说明
         /// </summary>
-        [JsonProperty("VisitRemark")]
+        [Newtonsoft.Json.JsonProperty("VisitRemark")]
         public string VisitRemark{ get; set; }
 
         /// <summary>
         /// 到访人员车辆信息
         /// </summary>
-        [JsonProperty("CarSet")]
+        [Newtonsoft.Json.JsonProperty("CarSet")]
         public PersonnelVisitCar[] CarSet{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceCountSummaryRequest : AbstractModel
+    public class DescribeDeviceCountSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
 

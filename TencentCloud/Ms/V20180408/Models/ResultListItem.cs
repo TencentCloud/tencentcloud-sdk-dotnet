@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResultListItem : AbstractModel
+    public class ResultListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// banner广告软件标记，分别为-1-不确定，0-否，1-是
         /// </summary>
-        [JsonProperty("Banner")]
+        [Newtonsoft.Json.JsonProperty("Banner")]
         public string Banner{ get; set; }
 
         /// <summary>
         /// 精品推荐列表广告标记，分别为-1-不确定，0-否，1-是
         /// </summary>
-        [JsonProperty("BoutiqueRecommand")]
+        [Newtonsoft.Json.JsonProperty("BoutiqueRecommand")]
         public string BoutiqueRecommand{ get; set; }
 
         /// <summary>
         /// 悬浮窗图标广告标记,分别为-1-不确定，0-否，1-是
         /// </summary>
-        [JsonProperty("FloatWindows")]
+        [Newtonsoft.Json.JsonProperty("FloatWindows")]
         public string FloatWindows{ get; set; }
 
         /// <summary>
         /// 积分墙广告软件标记，分别为 -1 -不确定，0-否，1-是
         /// </summary>
-        [JsonProperty("IntegralWall")]
+        [Newtonsoft.Json.JsonProperty("IntegralWall")]
         public string IntegralWall{ get; set; }
 
         /// <summary>
         /// 安装包的md5
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
         /// <summary>
         /// 通知栏广告软件标记，分别为-1-不确定，0-否，1-是
         /// </summary>
-        [JsonProperty("NotifyBar")]
+        [Newtonsoft.Json.JsonProperty("NotifyBar")]
         public string NotifyBar{ get; set; }
 
         /// <summary>
         /// 1表示官方，0表示非官方
         /// </summary>
-        [JsonProperty("Official")]
+        [Newtonsoft.Json.JsonProperty("Official")]
         public string Official{ get; set; }
 
         /// <summary>
         /// 广告插件结果列表
         /// </summary>
-        [JsonProperty("PluginList")]
+        [Newtonsoft.Json.JsonProperty("PluginList")]
         public PluginListItem[] PluginList{ get; set; }
 
         /// <summary>
         /// 非广告插件结果列表(SDK、风险插件等)
         /// </summary>
-        [JsonProperty("OptPluginList")]
+        [Newtonsoft.Json.JsonProperty("OptPluginList")]
         public OptPluginListItem[] OptPluginList{ get; set; }
 
         /// <summary>
         /// 数字类型，分别为0-未知， 1-安全软件，2-风险软件，3-病毒软件
         /// </summary>
-        [JsonProperty("SafeType")]
+        [Newtonsoft.Json.JsonProperty("SafeType")]
         public string SafeType{ get; set; }
 
         /// <summary>
         /// Session id，合作方可以用来区分回调数据，需要唯一。
         /// </summary>
-        [JsonProperty("Sid")]
+        [Newtonsoft.Json.JsonProperty("Sid")]
         public string Sid{ get; set; }
 
         /// <summary>
         /// 安装包名称
         /// </summary>
-        [JsonProperty("SoftName")]
+        [Newtonsoft.Json.JsonProperty("SoftName")]
         public string SoftName{ get; set; }
 
         /// <summary>
         /// 插播广告软件标记，取值：-1 不确定，0否， 1 是
         /// </summary>
-        [JsonProperty("Spot")]
+        [Newtonsoft.Json.JsonProperty("Spot")]
         public string Spot{ get; set; }
 
         /// <summary>
         /// 病毒名称，utf8编码
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string VirusName{ get; set; }
 
         /// <summary>
         /// 病毒描述，utf8编码
         /// </summary>
-        [JsonProperty("VirusDesc")]
+        [Newtonsoft.Json.JsonProperty("VirusDesc")]
         public string VirusDesc{ get; set; }
 
         /// <summary>
         /// 二次打包状态：0-表示默认；1-表示二次
         /// </summary>
-        [JsonProperty("RepackageStatus")]
+        [Newtonsoft.Json.JsonProperty("RepackageStatus")]
         public string RepackageStatus{ get; set; }
 
         /// <summary>
@@ -145,14 +143,14 @@ namespace TencentCloud.Ms.V20180408.Models
         /// 
         /// 1002表示App md5 uncollect, please offer downloadlink.
         /// </summary>
-        [JsonProperty("Errno")]
+        [Newtonsoft.Json.JsonProperty("Errno")]
         [System.Obsolete]
         public string Errno{ get; set; }
 
         /// <summary>
         /// 对应errno的错误信息描述
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
@@ -180,7 +178,7 @@ namespace TencentCloud.Ms.V20180408.Models
         /// 
         /// 1002表示App md5 uncollect, please offer downloadlink.
         /// </summary>
-        [JsonProperty("ErrNo")]
+        [Newtonsoft.Json.JsonProperty("ErrNo")]
         public string ErrNo{ get; set; }
 
 

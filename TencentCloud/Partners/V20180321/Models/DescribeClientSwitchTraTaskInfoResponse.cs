@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClientSwitchTraTaskInfoResponse : AbstractModel
+    public class DescribeClientSwitchTraTaskInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户UIN
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public string ClientUin{ get; set; }
 
         /// <summary>
         /// 切换类型：代理,代采
         /// </summary>
-        [JsonProperty("SwitchType")]
+        [Newtonsoft.Json.JsonProperty("SwitchType")]
         public string SwitchType{ get; set; }
 
         /// <summary>
         /// ok，符合，fail，不符合
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 切换链接
         /// </summary>
-        [JsonProperty("SwitchUrl")]
+        [Newtonsoft.Json.JsonProperty("SwitchUrl")]
         public string SwitchUrl{ get; set; }
 
         /// <summary>
         /// 不符合的原因
         /// </summary>
-        [JsonProperty("ResultMsg")]
+        [Newtonsoft.Json.JsonProperty("ResultMsg")]
         public string ResultMsg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

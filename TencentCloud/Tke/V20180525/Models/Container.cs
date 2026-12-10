@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Container : AbstractModel
+    public class Container : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// 容器名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 容器启动参数
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string[] Args{ get; set; }
 
         /// <summary>
         /// 容器启动命令
         /// </summary>
-        [JsonProperty("Commands")]
+        [Newtonsoft.Json.JsonProperty("Commands")]
         public string[] Commands{ get; set; }
 
         /// <summary>
         /// CPU，制改容器最多可使用的核数，该值不可超过容器实例的总核数。单位：核。
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public float? Cpu{ get; set; }
 
         /// <summary>
         /// 当前状态
         /// </summary>
-        [JsonProperty("CurrentState")]
+        [Newtonsoft.Json.JsonProperty("CurrentState")]
         public ContainerState CurrentState{ get; set; }
 
         /// <summary>
         /// 容器内操作系统的环境变量
         /// </summary>
-        [JsonProperty("EnvironmentVars")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentVars")]
         public EnvironmentVariable[] EnvironmentVars{ get; set; }
 
         /// <summary>
         /// Gpu限制
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GpuLimit")]
+        [Newtonsoft.Json.JsonProperty("GpuLimit")]
         public ulong? GpuLimit{ get; set; }
 
         /// <summary>
         /// 存活探针
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LivenessProbe")]
+        [Newtonsoft.Json.JsonProperty("LivenessProbe")]
         public LivenessOrReadinessProbe LivenessProbe{ get; set; }
 
         /// <summary>
         /// 内存，限制该容器最多可使用的内存值，该值不可超过容器实例的总内存值。单位：GiB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public float? Memory{ get; set; }
 
         /// <summary>
         /// 就绪探针
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReadinessProbe")]
+        [Newtonsoft.Json.JsonProperty("ReadinessProbe")]
         public LivenessOrReadinessProbe ReadinessProbe{ get; set; }
 
         /// <summary>
         /// 重启次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RestartCount")]
+        [Newtonsoft.Json.JsonProperty("RestartCount")]
         public ulong? RestartCount{ get; set; }
 
         /// <summary>
         /// 容器的安全上下文
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecurityContext")]
+        [Newtonsoft.Json.JsonProperty("SecurityContext")]
         public SecurityContext SecurityContext{ get; set; }
 
         /// <summary>
         /// 数据卷挂载信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeMounts")]
+        [Newtonsoft.Json.JsonProperty("VolumeMounts")]
         public VolumeMount[] VolumeMounts{ get; set; }
 
         /// <summary>
         /// 容器工作目录
         /// </summary>
-        [JsonProperty("WorkingDir")]
+        [Newtonsoft.Json.JsonProperty("WorkingDir")]
         public string WorkingDir{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineDetectParam : AbstractModel
+    public class BaselineDetectParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测的策略集合
         /// </summary>
-        [JsonProperty("PolicyIds")]
+        [Newtonsoft.Json.JsonProperty("PolicyIds")]
         public long?[] PolicyIds{ get; set; }
 
         /// <summary>
         /// 检测的规则集合
         /// </summary>
-        [JsonProperty("RuleIds")]
+        [Newtonsoft.Json.JsonProperty("RuleIds")]
         public long?[] RuleIds{ get; set; }
 
         /// <summary>
         /// 检测项集合
         /// </summary>
-        [JsonProperty("ItemIds")]
+        [Newtonsoft.Json.JsonProperty("ItemIds")]
         public long?[] ItemIds{ get; set; }
 
         /// <summary>
         /// 检测的主机ID集合
         /// </summary>
-        [JsonProperty("HostIds")]
+        [Newtonsoft.Json.JsonProperty("HostIds")]
         public string[] HostIds{ get; set; }
 
 

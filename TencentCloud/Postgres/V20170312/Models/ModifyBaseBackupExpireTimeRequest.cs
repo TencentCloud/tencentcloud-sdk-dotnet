@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBaseBackupExpireTimeRequest : AbstractModel
+    public class ModifyBaseBackupExpireTimeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。可通过[DescribeDBInstances](https://cloud.tencent.com/document/api/409/16773)接口获取
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// 数据备份ID。可通过[DescribeBaseBackups](https://cloud.tencent.com/document/api/409/89022)接口获取
         /// </summary>
-        [JsonProperty("BaseBackupId")]
+        [Newtonsoft.Json.JsonProperty("BaseBackupId")]
         public string BaseBackupId{ get; set; }
 
         /// <summary>
         /// 新过期时间。
         /// </summary>
-        [JsonProperty("NewExpireTime")]
+        [Newtonsoft.Json.JsonProperty("NewExpireTime")]
         public string NewExpireTime{ get; set; }
 
 

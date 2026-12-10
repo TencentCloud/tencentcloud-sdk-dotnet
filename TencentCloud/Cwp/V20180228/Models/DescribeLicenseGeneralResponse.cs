@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLicenseGeneralResponse : AbstractModel
+    public class DescribeLicenseGeneralResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总授权数 (包含隔离,过期等不可用状态)</p>
         /// </summary>
-        [JsonProperty("LicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("LicenseCnt")]
         public ulong? LicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>可用授权数</p>
         /// </summary>
-        [JsonProperty("AvailableLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("AvailableLicenseCnt")]
         public ulong? AvailableLicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>可用专业版授权数(包含后付费).</p>
         /// </summary>
-        [JsonProperty("AvailableProVersionLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("AvailableProVersionLicenseCnt")]
         public ulong? AvailableProVersionLicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>可用旗舰版授权数</p>
         /// </summary>
-        [JsonProperty("AvailableFlagshipVersionLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("AvailableFlagshipVersionLicenseCnt")]
         public ulong? AvailableFlagshipVersionLicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>即将到期授权数 (15天内到期的)</p>
         /// </summary>
-        [JsonProperty("NearExpiryLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("NearExpiryLicenseCnt")]
         public ulong? NearExpiryLicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>已到期授权数(不包含已删除的记录)</p>
         /// </summary>
-        [JsonProperty("ExpireLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("ExpireLicenseCnt")]
         public ulong? ExpireLicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>自动升级开关状态,默认 false,  true 开启, false 关闭</p>
         /// </summary>
-        [JsonProperty("AutoOpenStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoOpenStatus")]
         public bool? AutoOpenStatus{ get; set; }
 
         /// <summary>
         /// <p>PROVERSION_POSTPAY 专业版-后付费, PROVERSION_PREPAY 专业版-预付费, FLAGSHIP_PREPAY 旗舰版-预付费</p>
         /// </summary>
-        [JsonProperty("ProtectType")]
+        [Newtonsoft.Json.JsonProperty("ProtectType")]
         public string ProtectType{ get; set; }
 
         /// <summary>
         /// <p>历史是否开通过自动升级开关</p>
         /// </summary>
-        [JsonProperty("IsOpenStatusHistory")]
+        [Newtonsoft.Json.JsonProperty("IsOpenStatusHistory")]
         public bool? IsOpenStatusHistory{ get; set; }
 
         /// <summary>
         /// <p>已使用授权数</p>
         /// </summary>
-        [JsonProperty("UsedLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("UsedLicenseCnt")]
         public ulong? UsedLicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>未到期授权数</p>
         /// </summary>
-        [JsonProperty("NotExpiredLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("NotExpiredLicenseCnt")]
         public ulong? NotExpiredLicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>旗舰版总授权数(有效订单)</p>
         /// </summary>
-        [JsonProperty("FlagshipVersionLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("FlagshipVersionLicenseCnt")]
         public ulong? FlagshipVersionLicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>专业版总授权数(有效订单)</p>
         /// </summary>
-        [JsonProperty("ProVersionLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("ProVersionLicenseCnt")]
         public ulong? ProVersionLicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>轻量版总授权数(有效订单的授权数)</p>
         /// </summary>
-        [JsonProperty("CwpVersionLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("CwpVersionLicenseCnt")]
         public ulong? CwpVersionLicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>可用惠普版授权数</p>
         /// </summary>
-        [JsonProperty("AvailableLHLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("AvailableLHLicenseCnt")]
         public ulong? AvailableLHLicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>自动加购开关, true 开启, false 关闭</p>
         /// </summary>
-        [JsonProperty("AutoRepurchaseSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoRepurchaseSwitch")]
         public bool? AutoRepurchaseSwitch{ get; set; }
 
         /// <summary>
         /// <p>自动加购订单是否自动续费 ,true 开启, false 关闭</p>
         /// </summary>
-        [JsonProperty("AutoRepurchaseRenewSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoRepurchaseRenewSwitch")]
         public bool? AutoRepurchaseRenewSwitch{ get; set; }
 
         /// <summary>
         /// <p>已销毁订单数</p>
         /// </summary>
-        [JsonProperty("DestroyOrderNum")]
+        [Newtonsoft.Json.JsonProperty("DestroyOrderNum")]
         public ulong? DestroyOrderNum{ get; set; }
 
         /// <summary>
         /// <p>自动加购是否自动续费开关,true 开启,false 关闭</p>
         /// </summary>
-        [JsonProperty("RepurchaseRenewSwitch")]
+        [Newtonsoft.Json.JsonProperty("RepurchaseRenewSwitch")]
         public bool? RepurchaseRenewSwitch{ get; set; }
 
         /// <summary>
         /// <p>是否自动新增机器绑定rasp防护,false 关闭 true 开启</p>
         /// </summary>
-        [JsonProperty("AutoBindRaspSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoBindRaspSwitch")]
         public bool? AutoBindRaspSwitch{ get; set; }
 
         /// <summary>
         /// <p>是否自动新增机器开启rasp防护,false 关闭 true 开启</p>
         /// </summary>
-        [JsonProperty("AutoOpenRaspSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoOpenRaspSwitch")]
         public bool? AutoOpenRaspSwitch{ get; set; }
 
         /// <summary>
         /// <p>是否自动缩容开关开启</p>
         /// </summary>
-        [JsonProperty("AutoDowngradeSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoDowngradeSwitch")]
         public bool? AutoDowngradeSwitch{ get; set; }
 
         /// <summary>
         /// <p>可使用的AI防护版授权数</p>
         /// </summary>
-        [JsonProperty("AvailableAISecurityLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("AvailableAISecurityLicenseCnt")]
         public ulong? AvailableAISecurityLicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>AI 防护版总授权数</p>
         /// </summary>
-        [JsonProperty("AISecurityVersionLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("AISecurityVersionLicenseCnt")]
         public ulong? AISecurityVersionLicenseCnt{ get; set; }
 
         /// <summary>
         /// <p>应用防护授权数+旗舰版授权数相加后的可使用授权数</p>
         /// </summary>
-        [JsonProperty("ApplicationAvailableLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("ApplicationAvailableLicenseCnt")]
         public ulong? ApplicationAvailableLicenseCnt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

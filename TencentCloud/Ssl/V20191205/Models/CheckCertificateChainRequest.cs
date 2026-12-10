@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckCertificateChainRequest : AbstractModel
+    public class CheckCertificateChainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待检查的证书链
         /// </summary>
-        [JsonProperty("CertificateChain")]
+        [Newtonsoft.Json.JsonProperty("CertificateChain")]
         public string CertificateChain{ get; set; }
 
 

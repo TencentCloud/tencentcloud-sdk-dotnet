@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateClassicalLoadBalancersRequest : AbstractModel
+    public class MigrateClassicalLoadBalancersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 传统型负载均衡ID数组
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
         /// <summary>
         /// 独占集群信息
         /// </summary>
-        [JsonProperty("ExclusiveCluster")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveCluster")]
         public ExclusiveCluster ExclusiveCluster{ get; set; }
 
 

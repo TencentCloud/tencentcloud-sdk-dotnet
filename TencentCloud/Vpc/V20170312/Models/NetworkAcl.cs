@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkAcl : AbstractModel
+    public class NetworkAcl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><code>VPC</code>实例<code>ID</code>。</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>网络ACL实例<code>ID</code>。</p>
         /// </summary>
-        [JsonProperty("NetworkAclId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclId")]
         public string NetworkAclId{ get; set; }
 
         /// <summary>
         /// <p>网络ACL名称，最大长度为60。</p>
         /// </summary>
-        [JsonProperty("NetworkAclName")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclName")]
         public string NetworkAclName{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>网络ACL关联的子网数组。</p>
         /// </summary>
-        [JsonProperty("SubnetSet")]
+        [Newtonsoft.Json.JsonProperty("SubnetSet")]
         public Subnet[] SubnetSet{ get; set; }
 
         /// <summary>
         /// <p>该参数仅对三元组ACL有效，网络ACl入站规则。</p>
         /// </summary>
-        [JsonProperty("IngressEntries")]
+        [Newtonsoft.Json.JsonProperty("IngressEntries")]
         public NetworkAclEntry[] IngressEntries{ get; set; }
 
         /// <summary>
         /// <p>该参数仅对三元组ACL有效，网络ACL出站规则。</p>
         /// </summary>
-        [JsonProperty("EgressEntries")]
+        [Newtonsoft.Json.JsonProperty("EgressEntries")]
         public NetworkAclEntry[] EgressEntries{ get; set; }
 
         /// <summary>
         /// <p>网络ACL类型。三元组：&#39;TRIPLE&#39;   五元组：&#39;QUINTUPLE&#39;</p>
         /// </summary>
-        [JsonProperty("NetworkAclType")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclType")]
         public string NetworkAclType{ get; set; }
 
         /// <summary>
         /// <p>标签键值对</p>
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

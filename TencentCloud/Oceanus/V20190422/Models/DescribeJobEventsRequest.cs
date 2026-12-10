@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobEventsRequest : AbstractModel
+    public class DescribeJobEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业的 ID</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>筛选条件：起始 Unix 时间戳（秒）</p>
         /// </summary>
-        [JsonProperty("StartTimestamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimestamp")]
         public ulong? StartTimestamp{ get; set; }
 
         /// <summary>
         /// <p>筛选条件：结束 Unix 时间戳（秒）</p>
         /// </summary>
-        [JsonProperty("EndTimestamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimestamp")]
         public ulong? EndTimestamp{ get; set; }
 
         /// <summary>
         /// <p>事件类型。如果不传则返回所有类型的数据</p>
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public string[] Types{ get; set; }
 
         /// <summary>
         /// <p>运行实例 ID 数组</p>
         /// </summary>
-        [JsonProperty("RunningOrderIds")]
+        [Newtonsoft.Json.JsonProperty("RunningOrderIds")]
         public ulong?[] RunningOrderIds{ get; set; }
 
         /// <summary>
         /// <p>工作空间 SerialId</p>
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// <p>返回条数</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>起始偏移个数</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CmdCostGroup : AbstractModel
+    public class CmdCostGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该延迟区间内命令数占总命令数百分比
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public float? Percent{ get; set; }
 
         /// <summary>
         /// 延迟区间上界，单位ms
         /// </summary>
-        [JsonProperty("CostUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("CostUpperLimit")]
         public string CostUpperLimit{ get; set; }
 
         /// <summary>
         /// 延迟区间下界，单位ms
         /// </summary>
-        [JsonProperty("CostLowerLimit")]
+        [Newtonsoft.Json.JsonProperty("CostLowerLimit")]
         public string CostLowerLimit{ get; set; }
 
         /// <summary>
         /// 该延迟区间内命令次数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

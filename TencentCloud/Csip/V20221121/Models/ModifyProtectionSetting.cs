@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProtectionSetting : AbstractModel
+    public class ModifyProtectionSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产唯一ID
         /// </summary>
-        [JsonProperty("QUUID")]
+        [Newtonsoft.Json.JsonProperty("QUUID")]
         public string QUUID{ get; set; }
 
         /// <summary>
         /// 总开关 0关闭 1开启
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// 漏洞防护开关 0: 关闭 1:开启
         /// </summary>
-        [JsonProperty("VulDefEnable")]
+        [Newtonsoft.Json.JsonProperty("VulDefEnable")]
         public ulong? VulDefEnable{ get; set; }
 
         /// <summary>
         /// 漏洞防护模式 0: 标准 1: 重保
         /// </summary>
-        [JsonProperty("VulDefMode")]
+        [Newtonsoft.Json.JsonProperty("VulDefMode")]
         public ulong? VulDefMode{ get; set; }
 
         /// <summary>
         /// 漏洞防护动作 0: 仅检测 1: 检测+防御
         /// </summary>
-        [JsonProperty("VulDefAction")]
+        [Newtonsoft.Json.JsonProperty("VulDefAction")]
         public ulong? VulDefAction{ get; set; }
 
         /// <summary>
         /// 内存马防御开关 0: 关闭 1:开启
         /// </summary>
-        [JsonProperty("MemShellDefEnable")]
+        [Newtonsoft.Json.JsonProperty("MemShellDefEnable")]
         public ulong? MemShellDefEnable{ get; set; }
 
         /// <summary>
         /// 性能限制开关 0: 关闭 1:开启
         /// </summary>
-        [JsonProperty("PerformanceLimit")]
+        [Newtonsoft.Json.JsonProperty("PerformanceLimit")]
         public ulong? PerformanceLimit{ get; set; }
 
         /// <summary>
         /// CPU阈值 取值1-99
         /// </summary>
-        [JsonProperty("PerformanceLimitCpu")]
+        [Newtonsoft.Json.JsonProperty("PerformanceLimitCpu")]
         public ulong? PerformanceLimitCpu{ get; set; }
 
         /// <summary>
         /// 内存阈值 取值1-99
         /// </summary>
-        [JsonProperty("PerformanceLimitMem")]
+        [Newtonsoft.Json.JsonProperty("PerformanceLimitMem")]
         public ulong? PerformanceLimitMem{ get; set; }
 
         /// <summary>
         /// 内存剩余阈值
         /// </summary>
-        [JsonProperty("PerformanceLimitMemAmount")]
+        [Newtonsoft.Json.JsonProperty("PerformanceLimitMemAmount")]
         public ulong? PerformanceLimitMemAmount{ get; set; }
 
         /// <summary>
         /// 更多防护, 0: 不注入会重启的进程 1: 注入会重启的进程
         /// </summary>
-        [JsonProperty("SafeInject")]
+        [Newtonsoft.Json.JsonProperty("SafeInject")]
         public ulong? SafeInject{ get; set; }
 
 

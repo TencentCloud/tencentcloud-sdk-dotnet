@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExposureTrendResponse : AbstractModel
+    public class DescribeExposureTrendResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>暴露周期趋势数量统计信息</p>
         /// </summary>
-        [JsonProperty("ExposeTrendList")]
+        [Newtonsoft.Json.JsonProperty("ExposeTrendList")]
         public ExposeTrendItem[] ExposeTrendList{ get; set; }
 
         /// <summary>
         /// <p>暴露周期新增数量统计</p>
         /// </summary>
-        [JsonProperty("ExposeIncrement")]
+        [Newtonsoft.Json.JsonProperty("ExposeIncrement")]
         public ulong? ExposeIncrement{ get; set; }
 
         /// <summary>
         /// <p>近1天（24h）完全开放数量</p>
         /// </summary>
-        [JsonProperty("OpenCount")]
+        [Newtonsoft.Json.JsonProperty("OpenCount")]
         public ulong? OpenCount{ get; set; }
 
         /// <summary>
         /// <p>近1天（24h）受限访问数量</p>
         /// </summary>
-        [JsonProperty("AclCount")]
+        [Newtonsoft.Json.JsonProperty("AclCount")]
         public ulong? AclCount{ get; set; }
 
         /// <summary>
         /// <p>近1天（24h）无法访问数量</p>
         /// </summary>
-        [JsonProperty("CloseCount")]
+        [Newtonsoft.Json.JsonProperty("CloseCount")]
         public ulong? CloseCount{ get; set; }
 
         /// <summary>
         /// <p>互联网边界总数</p>
         /// </summary>
-        [JsonProperty("ExposeTotalCount")]
+        [Newtonsoft.Json.JsonProperty("ExposeTotalCount")]
         public ulong? ExposeTotalCount{ get; set; }
 
         /// <summary>
         /// <p>待处理边界数量</p>
         /// </summary>
-        [JsonProperty("ToGovernRiskCount")]
+        [Newtonsoft.Json.JsonProperty("ToGovernRiskCount")]
         public ulong? ToGovernRiskCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

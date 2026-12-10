@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextParams : AbstractModel
+    public class TextParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 逗号、| 、制表符、空格、换行符、%、#，限制长度为 1。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Separator")]
+        [Newtonsoft.Json.JsonProperty("Separator")]
         public string Separator{ get; set; }
 
         /// <summary>
         /// 填写正则表达式：长度128
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Regex")]
+        [Newtonsoft.Json.JsonProperty("Regex")]
         public string Regex{ get; set; }
 
 

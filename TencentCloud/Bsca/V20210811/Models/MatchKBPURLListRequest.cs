@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MatchKBPURLListRequest : AbstractModel
+    public class MatchKBPURLListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SHA1。
         /// </summary>
-        [JsonProperty("SHA1")]
+        [Newtonsoft.Json.JsonProperty("SHA1")]
         public string SHA1{ get; set; }
 
 

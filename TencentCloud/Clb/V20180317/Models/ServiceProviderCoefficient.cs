@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceProviderCoefficient : AbstractModel
+    public class ServiceProviderCoefficient : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>该 BYOK 实例（ServiceProvider）维度的积分系数。</p><p>可选字段：仅当该实例单独配置了 ServiceProvider 维度系数时返回，返回值即该实例的生效系数；未返回时表示该实例继承所属 ModelAlias 的 <code>Coefficient</code>。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Coefficient")]
+        [Newtonsoft.Json.JsonProperty("Coefficient")]
         public Coefficient Coefficient{ get; set; }
 
         /// <summary>
         /// <p>BYOK 实例（ServiceProvider）ID。</p>
         /// </summary>
-        [JsonProperty("ServiceProviderId")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviderId")]
         public string ServiceProviderId{ get; set; }
 
         /// <summary>
         /// <p>BYOK 实例（ServiceProvider）名称。</p>
         /// </summary>
-        [JsonProperty("ServiceProviderName")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviderName")]
         public string ServiceProviderName{ get; set; }
 
         /// <summary>
         /// <p>分级积分系数设置</p>
         /// </summary>
-        [JsonProperty("CoefficientTiers")]
+        [Newtonsoft.Json.JsonProperty("CoefficientTiers")]
         public CoefficientTier[] CoefficientTiers{ get; set; }
 
         /// <summary>
         /// <p>峰谷积分系数设置</p>
         /// </summary>
-        [JsonProperty("CoefficientSchedule")]
+        [Newtonsoft.Json.JsonProperty("CoefficientSchedule")]
         public CoefficientScheduleRule[] CoefficientSchedule{ get; set; }
 
 

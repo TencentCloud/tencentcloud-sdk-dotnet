@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaRecognitionTaskResult : AbstractModel
+    public class MediaRecognitionTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 帧标签识别结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FrameTagResults")]
+        [Newtonsoft.Json.JsonProperty("FrameTagResults")]
         public FrameTagResult FrameTagResults{ get; set; }
 
         /// <summary>
         /// 语音字幕识别结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubtitleResults")]
+        [Newtonsoft.Json.JsonProperty("SubtitleResults")]
         public SubtitleResult SubtitleResults{ get; set; }
 
 

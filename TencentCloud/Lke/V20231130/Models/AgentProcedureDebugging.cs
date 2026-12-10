@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentProcedureDebugging : AbstractModel
+    public class AgentProcedureDebugging : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型思考内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 展示的具体文本内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisplayContent")]
+        [Newtonsoft.Json.JsonProperty("DisplayContent")]
         public string DisplayContent{ get; set; }
 
         /// <summary>
         /// 1：搜索引擎参考来源；2：知识库参考来源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisplayType")]
+        [Newtonsoft.Json.JsonProperty("DisplayType")]
         public ulong? DisplayType{ get; set; }
 
         /// <summary>
         /// 搜索引擎展示的索引
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QuoteInfos")]
+        [Newtonsoft.Json.JsonProperty("QuoteInfos")]
         public QuoteInfo[] QuoteInfos{ get; set; }
 
         /// <summary>
         /// 具体的参考来源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public AgentReference[] References{ get; set; }
 
         /// <summary>
         /// 展示正在执行的状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisplayStatus")]
+        [Newtonsoft.Json.JsonProperty("DisplayStatus")]
         public string DisplayStatus{ get; set; }
 
         /// <summary>
         /// 云桌面的URL地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SandboxUrl")]
+        [Newtonsoft.Json.JsonProperty("SandboxUrl")]
         public string SandboxUrl{ get; set; }
 
         /// <summary>
         /// 云桌面里面通过浏览器打开的URL地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisplayUrl")]
+        [Newtonsoft.Json.JsonProperty("DisplayUrl")]
         public string DisplayUrl{ get; set; }
 
 

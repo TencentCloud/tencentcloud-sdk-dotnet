@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonMixOutputParams : AbstractModel
+    public class CommonMixOutputParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输出流名称。
         /// </summary>
-        [JsonProperty("OutputStreamName")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamName")]
         public string OutputStreamName{ get; set; }
 
         /// <summary>
@@ -37,55 +35,55 @@ namespace TencentCloud.Live.V20180801.Models
         /// 当期望生成的混流结果成为一条新流时，该值填为1。
         /// 该值为1时，output_stream_id 不能出现在 input_stram_list 中，且直播后台中，不能存在相同 ID 的流。
         /// </summary>
-        [JsonProperty("OutputStreamType")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamType")]
         public long? OutputStreamType{ get; set; }
 
         /// <summary>
         /// 输出流比特率。取值范围[1，10000]。
         /// 不填的情况下，系统会自动判断。
         /// </summary>
-        [JsonProperty("OutputStreamBitRate")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamBitRate")]
         public long? OutputStreamBitRate{ get; set; }
 
         /// <summary>
         /// 输出流GOP大小。取值范围[1,10]。
         /// 不填的情况下，系统会自动判断。
         /// </summary>
-        [JsonProperty("OutputStreamGop")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamGop")]
         public long? OutputStreamGop{ get; set; }
 
         /// <summary>
         /// 输出流帧率大小。取值范围[1,60]。
         /// 不填的情况下，系统会自动判断。
         /// </summary>
-        [JsonProperty("OutputStreamFrameRate")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamFrameRate")]
         public long? OutputStreamFrameRate{ get; set; }
 
         /// <summary>
         /// 输出流音频比特率。取值范围[1,500]
         /// 不填的情况下，系统会自动判断。
         /// </summary>
-        [JsonProperty("OutputAudioBitRate")]
+        [Newtonsoft.Json.JsonProperty("OutputAudioBitRate")]
         public long? OutputAudioBitRate{ get; set; }
 
         /// <summary>
         /// 输出流音频采样率。取值范围[96000, 88200, 64000, 48000, 44100, 32000,24000, 22050, 16000, 12000, 11025, 8000]。
         /// 不填的情况下，系统会自动判断。
         /// </summary>
-        [JsonProperty("OutputAudioSampleRate")]
+        [Newtonsoft.Json.JsonProperty("OutputAudioSampleRate")]
         public long? OutputAudioSampleRate{ get; set; }
 
         /// <summary>
         /// 输出流音频声道数。取值范围[1,2]。
         /// 不填的情况下，系统会自动判断。
         /// </summary>
-        [JsonProperty("OutputAudioChannels")]
+        [Newtonsoft.Json.JsonProperty("OutputAudioChannels")]
         public long? OutputAudioChannels{ get; set; }
 
         /// <summary>
         /// 输出流中的sei信息。如果无特殊需要，不填。
         /// </summary>
-        [JsonProperty("MixSei")]
+        [Newtonsoft.Json.JsonProperty("MixSei")]
         public string MixSei{ get; set; }
 
 

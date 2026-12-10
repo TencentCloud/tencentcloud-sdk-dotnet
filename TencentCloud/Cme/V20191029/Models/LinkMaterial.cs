@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LinkMaterial : AbstractModel
+    public class LinkMaterial : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>CLASS: 分类链接;</li>
         /// <li> MATERIAL：素材链接。</li>
         /// </summary>
-        [JsonProperty("LinkType")]
+        [Newtonsoft.Json.JsonProperty("LinkType")]
         public string LinkType{ get; set; }
 
         /// <summary>
@@ -37,21 +35,21 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li> Normal：正常 ；</li>
         /// <li>NotFound：链接目标不存在；</li> <li>Forbidden：无权限。</li>
         /// </summary>
-        [JsonProperty("LinkStatus")]
+        [Newtonsoft.Json.JsonProperty("LinkStatus")]
         public string LinkStatus{ get; set; }
 
         /// <summary>
         /// 素材链接详细信息，当LinkType="MATERIAL"时有值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LinkMaterialInfo")]
+        [Newtonsoft.Json.JsonProperty("LinkMaterialInfo")]
         public LinkMaterialInfo LinkMaterialInfo{ get; set; }
 
         /// <summary>
         /// 分类链接目标信息，当LinkType=“CLASS”时有值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LinkClassInfo")]
+        [Newtonsoft.Json.JsonProperty("LinkClassInfo")]
         public ClassInfo LinkClassInfo{ get; set; }
 
 

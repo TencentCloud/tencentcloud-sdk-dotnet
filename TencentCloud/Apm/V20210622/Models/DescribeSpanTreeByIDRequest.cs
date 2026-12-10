@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpanTreeByIDRequest : AbstractModel
+    public class DescribeSpanTreeByIDRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>业务系统 ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>TraceID</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Span查询开始时间戳（单位:秒）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>Span查询结束时间戳（单位:秒）</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>代表请求的是否为完整瀑布图</p>
         /// </summary>
-        [JsonProperty("IsFold")]
+        [Newtonsoft.Json.JsonProperty("IsFold")]
         public bool? IsFold{ get; set; }
 
         /// <summary>
         /// <p>开启关键调用视图</p>
         /// </summary>
-        [JsonProperty("EntrySpanSelected")]
+        [Newtonsoft.Json.JsonProperty("EntrySpanSelected")]
         public bool? EntrySpanSelected{ get; set; }
 
         /// <summary>
         /// <p>关注的SpanId</p>
         /// </summary>
-        [JsonProperty("FocusSpanId")]
+        [Newtonsoft.Json.JsonProperty("FocusSpanId")]
         public string FocusSpanId{ get; set; }
 
         /// <summary>
         /// <p>过滤视图的Tag列表</p>
         /// </summary>
-        [JsonProperty("FilterViewTagKeyList")]
+        [Newtonsoft.Json.JsonProperty("FilterViewTagKeyList")]
         public string[] FilterViewTagKeyList{ get; set; }
 
         /// <summary>
         /// <p>是否开启云资源关联</p>
         /// </summary>
-        [JsonProperty("EnableResourceLink")]
+        [Newtonsoft.Json.JsonProperty("EnableResourceLink")]
         public bool? EnableResourceLink{ get; set; }
 
         /// <summary>
         /// <p>字符串数组，tagstag里面的key</p>
         /// </summary>
-        [JsonProperty("FilterTagKeys")]
+        [Newtonsoft.Json.JsonProperty("FilterTagKeys")]
         public string[] FilterTagKeys{ get; set; }
 
 

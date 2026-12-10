@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SensitiveDataCheckConfigDTO : AbstractModel
+    public class SensitiveDataCheckConfigDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>执行动作</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>响应拦截内容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InterceptMessage")]
+        [Newtonsoft.Json.JsonProperty("InterceptMessage")]
         public string InterceptMessage{ get; set; }
 
         /// <summary>
         /// <p>检测项</p><p>枚举值：</p><ul><li>birthday： 生日</li><li>email： 邮箱</li><li>identity_number： 身份证</li><li>phone_number： 电话号码</li><li>secret： 秘钥</li><li>password： 密码</li><li>private_key： 私钥</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckItems")]
+        [Newtonsoft.Json.JsonProperty("CheckItems")]
         public string[] CheckItems{ get; set; }
 
         /// <summary>
         /// <p>检测上下文</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContextScope")]
+        [Newtonsoft.Json.JsonProperty("ContextScope")]
         public string ContextScope{ get; set; }
 
 

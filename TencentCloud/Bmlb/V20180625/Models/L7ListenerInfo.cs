@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L7ListenerInfo : AbstractModel
+    public class L7ListenerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 七层监听器实例ID。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 七层监听器名称。
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// 七层监听器协议类型，可选值：http,https。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 七层监听器的监听端口。
         /// </summary>
-        [JsonProperty("LoadBalancerPort")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerPort")]
         public long? LoadBalancerPort{ get; set; }
 
         /// <summary>
         /// 计费模式为按固定带宽方式时监听器的限速值，单位：Mbps。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// 监听器的类别：L4Listener（四层监听器），L7Listener（七层监听器）。
         /// </summary>
-        [JsonProperty("ListenerType")]
+        [Newtonsoft.Json.JsonProperty("ListenerType")]
         public string ListenerType{ get; set; }
 
         /// <summary>
         /// 七层监听器的认证方式：0（不认证，用于http），1（单向认证，用于https），2（双向认证，用于https）。
         /// </summary>
-        [JsonProperty("SslMode")]
+        [Newtonsoft.Json.JsonProperty("SslMode")]
         public long? SslMode{ get; set; }
 
         /// <summary>
         /// 七层监听器关联的服务端证书ID。
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// 七层监听器关联的客户端证书ID。
         /// </summary>
-        [JsonProperty("CertCaId")]
+        [Newtonsoft.Json.JsonProperty("CertCaId")]
         public string CertCaId{ get; set; }
 
         /// <summary>
         /// 当前绑定关系的健康检查状态（Dead代表不健康，Alive代表健康）。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 创建时间戳。
         /// </summary>
-        [JsonProperty("AddTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AddTimestamp")]
         public string AddTimestamp{ get; set; }
 
         /// <summary>
         /// 返回的转发规则列表。
         /// </summary>
-        [JsonProperty("RuleSet")]
+        [Newtonsoft.Json.JsonProperty("RuleSet")]
         public L7ListenerInfoRule[] RuleSet{ get; set; }
 
         /// <summary>
         /// https转发类型。0：https。1：spdy。2：http2。3：spdy+http2。
         /// </summary>
-        [JsonProperty("ForwardProtocol")]
+        [Newtonsoft.Json.JsonProperty("ForwardProtocol")]
         public long? ForwardProtocol{ get; set; }
 
 

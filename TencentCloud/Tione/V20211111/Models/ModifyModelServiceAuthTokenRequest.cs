@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModelServiceAuthTokenRequest : AbstractModel
+    public class ModifyModelServiceAuthTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务组 id</p>
         /// </summary>
-        [JsonProperty("ServiceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ServiceGroupId")]
         public string ServiceGroupId{ get; set; }
 
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// <p>是否需要重置，如果为 true，重置 token 值</p>
         /// </summary>
-        [JsonProperty("NeedReset")]
+        [Newtonsoft.Json.JsonProperty("NeedReset")]
         public bool? NeedReset{ get; set; }
 
         /// <summary>
         /// <p>AuthToken 数据</p>
         /// </summary>
-        [JsonProperty("AuthToken")]
+        [Newtonsoft.Json.JsonProperty("AuthToken")]
         public AuthToken AuthToken{ get; set; }
 
 

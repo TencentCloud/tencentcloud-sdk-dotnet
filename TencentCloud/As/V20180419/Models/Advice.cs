@@ -17,29 +17,27 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Advice : AbstractModel
+    public class Advice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 问题描述。
         /// </summary>
-        [JsonProperty("Problem")]
+        [Newtonsoft.Json.JsonProperty("Problem")]
         public string Problem{ get; set; }
 
         /// <summary>
         /// 问题详情。
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// 建议解决方案。
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>WARNING：警告级别</li>
         /// <li>CRITICAL：严重级别</li>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
 

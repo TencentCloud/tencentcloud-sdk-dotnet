@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UseDefaultRepoParameters : AbstractModel
+    public class UseDefaultRepoParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业版实例名
         /// </summary>
-        [JsonProperty("EnterpriseInstanceName")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseInstanceName")]
         public string EnterpriseInstanceName{ get; set; }
 
         /// <summary>
         /// 企业版收费类型  0 按量收费   1 包年包月
         /// </summary>
-        [JsonProperty("EnterpriseInstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseInstanceChargeType")]
         public long? EnterpriseInstanceChargeType{ get; set; }
 
         /// <summary>
         /// 企业版规格：basic-基础班 ，standard-标准版，premium-高级版
         /// </summary>
-        [JsonProperty("EnterpriseInstanceType")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseInstanceType")]
         public string EnterpriseInstanceType{ get; set; }
 
 

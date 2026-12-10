@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupEndpoint : AbstractModel
+    public class BackupEndpoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库类型。目前支持的值["mysql", "mariadb", "percona"]。注意，该值必须和备份计划的类型一致。
         /// </summary>
-        [JsonProperty("DatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DatabaseType")]
         public string DatabaseType{ get; set; }
 
         /// <summary>
@@ -39,97 +37,97 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// "cdb" - 腾讯云数据库实例;
         /// "ccn" - 云联网接入。
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// 用户名。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 登录密码。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 接入地域。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 服务提供商，支持的值包括["aliyun", "aws", "others"]。
         /// </summary>
-        [JsonProperty("Supplier")]
+        [Newtonsoft.Json.JsonProperty("Supplier")]
         public string Supplier{ get; set; }
 
         /// <summary>
         /// 实例 Ip。
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 实例端口号。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 云数据库实例ID，格式如：cdb-qcloudtest。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// CVM 实例ID，格式如：ins-olgl39y8，与云服务器控制台页面显示的实例ID相同。如果是CVM自建实例，需要填写该字段。
         /// </summary>
-        [JsonProperty("CvmInstanceId")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceId")]
         public string CvmInstanceId{ get; set; }
 
         /// <summary>
         /// 专线网关ID，格式如：dcg-0rxtqqxb。
         /// </summary>
-        [JsonProperty("UniqDcgId")]
+        [Newtonsoft.Json.JsonProperty("UniqDcgId")]
         public string UniqDcgId{ get; set; }
 
         /// <summary>
         /// VPN网关ID，格式如：vpngw-9ghexg7q。
         /// </summary>
-        [JsonProperty("UniqVpnGwId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpnGwId")]
         public string UniqVpnGwId{ get; set; }
 
         /// <summary>
         /// 私有网络ID，格式如：vpc-92jblxto。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID，格式如：subnet-3paxmkdz。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 云联网ID，如：ccn-afp6kltc。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 数据库版本，当实例为 RDS 或 AWS 实例时才有效，格式如：5.6或者5.7，默认为5.6。
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
         /// mariadb三引擎版本。
         /// </summary>
-        [JsonProperty("DBKernel")]
+        [Newtonsoft.Json.JsonProperty("DBKernel")]
         public string DBKernel{ get; set; }
 
 
